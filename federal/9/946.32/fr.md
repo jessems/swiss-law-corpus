@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/393"
 title: "Ordonnance du 23 mai 2012 sur la délivrance des preuves d'origine (ODPO)"
 short: "ODPO"
 lang: "fr"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/393/20120701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-393-20120701-fr-pdf-a.pdf"
+version: "2014-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/393/20140401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-393-20140401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la délivrance des preuves d’origine
 946.32
 
 (ODPO)
-du 23 mai 2012 (Etat le 1er juillet 2012)
+du 23 mai 2012 (Etat le 1er avril 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 3, al. 2, 4, 5 et 7, al. 5, de la loi fédérale du 25 juin 1982
@@ -131,15 +131,9 @@ a.
 
 disposer des indications nécessaires et pouvoir prouver leur exactitude, et
 
-b.
-
-conserver les justificatifs relatifs aux indications figurant sur les preuves
-d’origine pendant au moins trois ans; sont réservés des délais de conservation plus longs prévus dans les bases juridiques visées à l’art. 1.
-
-2 Quiconque demande ou établit une preuve d’origine, ou charge un tiers de le faire,
-
-et constate a posteriori que la preuve d’origine a été délivrée à tort doit le signaler à
-l’Administration fédérale des douanes (AFD).
+b.9 conserver les justificatifs relatifs aux indications figurant sur les preuves
+d’origine pendant trois ans; sont réservées des durées de conservation plus
+longues prévues dans les bases juridiques visées à l’art. 1.
 
 5
 
@@ -147,6 +141,7 @@ l’Administration fédérale des douanes (AFD).
 7
 
 8
+9
 
 2
 
@@ -160,10 +155,20 @@ coopération administrative: non publié dans le RO; le protocole peut être con
 français et en anglais sur le site Internet du secrétariat de l’AELE http://secretariat.efta.int
 ou sur le site Internet de l’administration des douanes www.ezv.admin.ch > Documentation > Prescriptions > D. 30.
 RS 0.632.317.581
+Nouvelle teneur selon le ch. I de l’O du 7 mars 2014, en vigueur depuis le 1er avril 2014
+(RO 2014 713).
 
-Délivrance des preuves d’origine
+Délivrance des preuves d’origine. O
 
 946.32
+
+1bis Les durées de conservation valables pour les justificatifs relatifs aux indications
+figurant sur les preuves d’origine s’appliquent également aux justificatifs relatifs aux
+indications figurant sur les déclarations du fournisseur visées à l’art. 4, let. f.10
+2 Quiconque demande ou établit une preuve d’origine, ou charge un tiers de le faire,
+
+et constate a posteriori que la preuve d’origine a été délivrée à tort doit le signaler à
+l’Administration fédérale des douanes (AFD).
 
 Section 2
 
@@ -204,6 +209,9 @@ Renseignements et inspections
 Dans la mesure où l’élucidation de l’origine le requiert, l’AFD est habilitée, auprès
 des personnes qui demandent ou établissent une preuve d’origine, ou chargent un
 tiers de le faire:
+
+10
+
 a.
 
 à demander des renseignements;
@@ -217,7 +225,15 @@ c.
 
 à procéder en tout temps et sans préavis à des inspections.
 
+Introduit par le ch. I de l’O du 7 mars 2014, en vigueur depuis le 1er avril 2014
+(RO 2014 713).
+
+3
+
+946.32
 Art. 9
+
+Commerce extérieur
 
 Responsabilité et obligations des chambres de commerce
 
@@ -233,12 +249,6 @@ négligence réitérée.
 
 une infraction à la présente ordonnance, elles en avisent sans délai la direction
 d’arrondissement des douanes compétente.
-3
-
-946.32
-
-Commerce extérieur
-
 Art. 10
 
 Tâches de l’AFD
@@ -261,7 +271,7 @@ Emoluments
 
 1 Les émoluments perçus par l’AFD se fondent sur l’ordonnance du 4 avril 2007 sur
 
-les émoluments de l’Administration fédérale des douanes9.
+les émoluments de l’Administration fédérale des douanes11.
 2 Les chambres de commerce perçoivent, pour les prestations fournies en exécution
 
 de la présente ordonnance, les émoluments prévus par l’ordonnance du 4 avril 2007
@@ -278,17 +288,23 @@ Autorisation
 
 Quiconque désire établir des preuves d’origine en qualité d’exportateur agréé a
 besoin à cet effet de l’autorisation de l’AFD.
+
+11
+
+4
+
+RS 631.035
+
+Délivrance des preuves d’origine. O
+
 Art. 13
+
+946.32
 
 Conditions
 
 Pour obtenir une autorisation au sens de l’art. 12, l’exportateur doit remplir les
 conditions suivantes:
-
-9
-
-4
-
 a.
 
 il achemine ou fait acheminer régulièrement hors du territoire douanier des
@@ -313,13 +329,7 @@ e.
 il est en mesure de prouver que la marchandise exportée a le caractère de
 produit originaire.
 
-RS 631.035
-
-Délivrance des preuves d’origine
-
 Art. 14
-
-946.32
 
 Octroi de l’autorisation
 
@@ -376,7 +386,12 @@ Refus de l’autorisation
 
 Si l’exportateur ne remplit pas les conditions d’octroi d’une autorisation, la direction
 d’arrondissement des douanes le lui notifie sur demande par voie de décision.
+5
+
+946.32
 Art. 16
+
+Commerce extérieur
 
 Droits de l’exportateur agréé
 
@@ -396,12 +411,6 @@ b.
 
 il veille à ce que les personnes responsables visées à l’art. 13, let. c, disposent des connaissances nécessaires et se perfectionnent régulièrement sur le
 plan technique;
-
-5
-
-946.32
-
-Commerce extérieur
 
 c.
 
@@ -457,8 +466,13 @@ remplir de nouveau les conditions énoncées à l’art. 13 et pouvoir remplir s
 
 teur agréé commet des infractions répétées au droit fédéral, dans la mesure où son
 exécution incombe à l’AFD.
+6
+
+Délivrance des preuves d’origine. O
 
 Section 4
+
+946.32
 
 Infractions
 
@@ -467,25 +481,16 @@ Art. 19
 
 a.
 
-6
-
 donne des indications inexactes, passe sous silence des faits importants ou
 présente des pièces inexactes concernant des faits importants en relation
 avec la délivrance d’un CCM EUR. 1, d’un CCM EUR-MED ou d’un certificat d’origine de remplacement (formule A);
 
-Délivrance des preuves d’origine
-
 b.
-
-946.32
 
 demande ou établit des preuves d’origine inexactes, charge un tiers de le
 faire ou en utilise;
 
-c.
-
-ne se conforme pas à l’obligation énoncée à l’art. 5, al. 1, let. b;
-
+c.12 ne se conforme pas à l’obligation énoncée à l’art. 5, al. 1, let. b, et 1bis;
 d.
 
 refuse à l’AFD les droits énoncés à l’art. 8;
@@ -505,7 +510,7 @@ l’examen préalable.
 négligence, l’amende se monte à 20 000 francs au plus.
 3 Les infractions sont poursuivies et jugées par l’AFD conformément à la loi fédé-
 
-rale du 22 mars 1974 sur le droit pénal administratif10.
+rale du 22 mars 1974 sur le droit pénal administratif13.
 4 La prescription de la poursuite est régie par l’art. 11, al. 2, de la loi fédérale du
 22 mars 1974 sur le droit pénal administratif.
 
@@ -524,12 +529,27 @@ Abrogation et modification du droit en vigueur
 
 1 L’ordonnance
 
-du 28 mai 1997 sur l’établissement des preuves d’origine11 est
+du 28 mai 1997 sur l’établissement des preuves d’origine14 est
 
 abrogée.
 2 La modification du droit en vigueur est réglée en annexe.
 
+12
+13
+14
+
+Nouvelle teneur selon le ch. I de l’O du 7 mars 2014, en vigueur depuis le 1er avril 2014
+(RO 2014 713).
+RS 313.0
+[RO 1997 1382, 2005 2289 ch. II, 2006 1079, 2007 1469 annexe 4 ch. 21, 2008 1833
+annexe ch. 2]
+
+7
+
+946.32
 Art. 22
+
+Commerce extérieur
 
 Disposition transitoire
 
@@ -544,28 +564,26 @@ Art. 23
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2012.
-10
-11
 
-RS 313.0
-[RO 1997 1382, 2005 2289 ch. II, 2006 1079, 2007 1469 annexe 4 ch. 21, 2008 1833
-annexe ch. 2]
+8
 
-7
+Délivrance des preuves d’origine. O
 
 946.32
-
-Commerce extérieur
-
 Annexe
 (art. 21, al. 2)
 
 Modification du droit en vigueur
-Les ordonnances suivantes sont modifiées comme suit:
-…12
+…15
 
-12
-
-8
+15
 
 Les mod. peuvent être consultées au RO 2012 3477.
+
+9
+
+946.32
+
+10
+
+Commerce extérieur

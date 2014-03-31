@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/393"
 title: "Verordnung vom 23. Mai 2012 über das Ausstellen von Ursprungsnachweisen (VAU)"
 short: "VAU"
 lang: "de"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/393/20120701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-393-20120701-de-pdf-a.pdf"
+version: "2014-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/393/20140401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-393-20140401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 946.32
 
 (VAU)
-vom 23. Mai 2012 (Stand am 1. Juli 2012)
+vom 23. Mai 2012 (Stand am 1. April 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 2, Artikel 4, 5 und 7 Absatz 5 des Bundesgesetzes
@@ -117,17 +117,20 @@ Pflichten
 muss:
 a.
 
+über die notwendigen Angaben verfügen und deren Richtigkeit nachweisen
+können; und
+
+b.9 Belege zu den Angaben auf Ursprungsnachweisen während dreier Jahre aufbewahren; vorbehalten bleiben längere Aufbewahrungsfristen nach den
+rechtlichen Grundlagen nach Artikel 1.
 5
 
 6
 7
 
 8
+9
 
 2
-
-über die notwendigen Angaben verfügen und deren Richtigkeit nachweisen
-können; und
 
 Ursprungsregeln und Zusammenarbeit der Verwaltungen: In der AS nicht veröffentlicht;
 Anhang C kann auf den Internetseiten des EFTA-Sekretariats unter
@@ -136,24 +139,23 @@ der Zollverwaltung unter www.ezv.admin.ch > Dokumentation > Vorschriften > D.30
 abgerufen werden.
 SR 0.632.312.32
 Protokoll B über die Bestimmungen des Begriffs Erzeugnisse mit Ursprung oder Ursprungserzeugnisse und über Methoden der Zusammenarbeit der Verwaltungen:
-In der AS nicht veröffentlicht; das Protokoll kann auf den Internetseiten des EFTA Sekretariats unter http://secretariat.efta.int in französischer und englischer Sprache oder auf der
+In der AS nicht veröffentlicht; das Protokoll kann auf den Internetseiten des EFTA-Sekretariats unter http://secretariat.efta.int in französischer und englischer Sprache oder auf der
 Internetseite der Zollverwaltung unter www.ezv.admin.ch > Dokumentation > Vorschriften > D.30 abgerufen werden.
 SR 0.632.317.581
+Fassung gemäss Ziff. I der V vom 7. März 2014, in Kraft seit 1. April 2014
+(AS 2014 713).
 
 Ausstellen von Ursprungsnachweisen
 
-b.
-
 946.32
-
-Belege zu den Angaben auf Ursprungsnachweisen während mindestens drei
-Jahren aufbewahren; vorbehalten bleiben längere Aufbewahrungsfristen
-nach den rechtlichen Grundlagen nach Artikel 1.
 
 2 Wer einen Ursprungsnachweis beantragt, ausfertigt oder den Auftrag dazu gibt und
 
 nachträglich feststellt, dass der Ursprungsnachweis zu Unrecht ausgestellt worden
 ist, muss dies der Eidgenössischen Zollverwaltung (EZV) melden.
+1bis Die Aufbewahrungsfristen für Belege zu den Angaben auf Ursprungsnachweisen
+gelten auch für Belege zu den Angaben auf Lieferantenerklärungen nach Artikel 4
+Buchstabe f.10
 
 2. Abschnitt: Verfahren
 Art. 6
@@ -185,6 +187,9 @@ Auskünfte und Augenschein
 Soweit es die Abklärung der Ursprungsverhältnisse erfordert, kann die EZV bei
 Personen, die einen Ursprungsnachweis beantragen, ausfertigen oder den Auftrag
 dazu geben:
+
+10
+
 a.
 
 Auskünfte einholen;
@@ -197,7 +202,15 @@ c.
 
 jederzeit ohne Voranmeldung einen Augenschein vornehmen.
 
+Eingefügt durch Ziff. I der V vom 7. März 2014, in Kraft seit 1. April 2014
+(AS 2014 713).
+
+3
+
+946.32
 Art. 9
+
+Aussenhandel
 
 Verantwortlichkeit und Pflichten der Handelskammern
 
@@ -205,12 +218,6 @@ Verantwortlichkeit und Pflichten der Handelskammern
 
 Vorschriften über die straf- und vermögensrechtliche Verantwortung und die
 Schweigepflicht der Angestellten des Bundes, wie sie Artikel 4 Absatz 3 des Bundesgesetzes vom 25. Juni 1982 über aussenwirtschaftliche Massnahmen vorsieht.
-3
-
-946.32
-
-Aussenhandel
-
 2 Die Handelskammern müssen Personen, die als ihre Organe, Angestellten oder
 
 Beauftragten vorsätzlich oder wiederholt fahrlässig eine strafbare Handlung im
@@ -241,7 +248,7 @@ Art. 11
 
 Gebühren
 
-1 Die Gebühren der EZV richten sich nach der Verordnung vom 4. April 20079 über
+1 Die Gebühren der EZV richten sich nach der Verordnung vom 4. April 200711 über
 
 die Gebühren der Zollverwaltung.
 2 Die Handelskammern erheben für Leistungen im Rahmen des Vollzugs dieser
@@ -262,20 +269,20 @@ Voraussetzungen
 
 Um eine Bewilligung nach Artikel 12 zu erhalten, muss der Ausführer folgende
 Voraussetzungen erfüllen:
-a.
-
-9
+11
 
 4
-
-Er verbringt regelmässig Waren, für die ein Ursprungsnachweis ausgestellt
-werden kann, aus dem Zollgebiet oder lässt solche verbringen.
 
 SR 631.035
 
 Ausstellen von Ursprungsnachweisen
 
 946.32
+
+a.
+
+Er verbringt regelmässig Waren, für die ein Ursprungsnachweis ausgestellt
+werden kann, aus dem Zollgebiet oder lässt solche verbringen.
 
 b.
 
@@ -346,7 +353,13 @@ Verweigerung der Bewilligung
 
 Erfüllt der Ausführer die Voraussetzungen für die Erteilung einer Bewilligung nicht,
 so eröffnet die Zollkreisdirektion ihm dies auf Verlangen mit einer Verfügung.
+
+5
+
+946.32
 Art. 16
+
+Aussenhandel
 
 Rechte des ermächtigten Ausführers
 
@@ -354,13 +367,7 @@ Der ermächtigte Ausführer kann nach Massgabe der rechtlichen Grundlagen nach
 Artikel 1 Ursprungserklärungen ausfertigen. Er muss diese nicht unterzeichnen, ist
 aber in jedem Fall für die Richtigkeit der ausgefertigten Ursprungserklärungen
 verantwortlich.
-
-5
-
-946.32
 Art. 17
-
-Aussenhandel
 
 Pflichten des ermächtigten Ausführers
 
@@ -422,17 +429,16 @@ Bedingungen und Auflagen der EZV nicht einhält.
 
 eine angemessene Frist gewährt werden, damit er erforderliche Massnahmen treffen
 kann, um die Voraussetzungen nach Artikel 13 wieder zu erfüllen sowie die Pflichten, Bedingungen und Auflagen einhalten zu können.
-3 Die
-
-Zollkreisdirektion kann die Bewilligung entziehen, wenn der ermächtigte
-Ausführer wiederholt Widerhandlungen gegen Bundesrecht begeht, soweit dessen
-Vollzug der EZV obliegt.
 
 6
 
 Ausstellen von Ursprungsnachweisen
 
 946.32
+
+3 Die Zollkreisdirektion kann die Bewilligung entziehen, wenn der ermächtigte
+Ausführer wiederholt Widerhandlungen gegen Bundesrecht begeht, soweit dessen
+Vollzug der EZV obliegt.
 
 4. Abschnitt: Widerhandlungen
 Art. 19
@@ -448,10 +454,7 @@ b.
 unrichtige Ursprungsnachweise beantragt, ausfertigt oder den Auftrag dazu
 gibt oder solche verwendet;
 
-c.
-
-der Pflicht nach Artikel 5 Absatz 1 Buchstabe b nicht nachkommt;
-
+c.12 der Pflicht nach Artikel 5 Absätze 1 Buchstabe b und 1bis nicht nachkommt;
 d.
 
 der EZV die Rechte nach Artikel 8 verweigert;
@@ -471,7 +474,7 @@ visiert.
 beträgt die Busse bis zu 20 000 Franken.
 3 Widerhandlungen werden von der EZV nach dem Bundesgesetz vom 22. März
 
-197410 über das Verwaltungsstrafrecht verfolgt und beurteilt.
+197413 über das Verwaltungsstrafrecht verfolgt und beurteilt.
 4 Die Verfolgungsverjährung richtet sich nach Artikel 11 Absatz 2 des Bundesgeset-
 
 zes vom 22. März 1974 über das Verwaltungsstrafrecht.
@@ -482,28 +485,29 @@ Art. 20
 Vollzug
 
 Die EZV ist mit dem Vollzug beauftragt.
-Art. 21
 
-Aufhebung und Änderung bisherigen Rechts
+12
+13
 
-1 Die Verordnung vom 28. Mai 199711 über die Ausstellung von Ursprungsnachwei-
-
-sen wird aufgehoben.
-2 Die Änderung bisherigen Rechts wird im Anhang geregelt.
-
-10
-11
-
+Fassung gemäss Ziff. I der V vom 7. März 2014, in Kraft seit 1. April 2014
+(AS 2014 713).
 SR 313.0
-[AS 1997 1382, 2005 2289 Ziff. II, 2006 1079, 2007 1469 Anhang 4 Ziff. 21, 2008 1833
-Anhang Ziff. 2]
 
 7
 
 946.32
-Art. 22
+Art. 21
 
 Aussenhandel
+
+Aufhebung und Änderung bisherigen Rechts
+
+1 Die Verordnung vom 28. Mai 199714 über die Ausstellung von Ursprungsnachwei-
+
+sen wird aufgehoben.
+2 Die Änderung bisherigen Rechts wird im Anhang geregelt.
+
+Art. 22
 
 Übergangsbestimmung
 
@@ -518,7 +522,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2012 in Kraft.
 
+14
+
 8
+
+[AS 1997 1382, 2005 2289 Ziff. II, 2006 1079, 2007 1469 Anhang 4 Ziff. 21, 2008 1833
+Anhang Ziff. 2]
 
 Ausstellen von Ursprungsnachweisen
 
@@ -528,9 +537,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…12
+…15
 
-12
+15
 
 Die Änderungen können unter AS 2012 3477 konsultiert werden.
 
