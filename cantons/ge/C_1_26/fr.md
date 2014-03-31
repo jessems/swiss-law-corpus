@@ -1,555 +1,418 @@
 ---
 jurisdiction: "GE"
 number: "C 1 26"
-title: "Loi cantonale sur les Hautes écoles spécialisées"
+title: "Loi sur la Haute école spécialisée de Suisse occidentale – Genève"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/171397/fr"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/171398/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31032"
 format: "pdf"
 ---
 
-Loi cantonale sur les Hautes écoles
-spécialisées(2)
-(LHES-GE)
+Loi sur la Haute école spécialisée de Suisse
+occidentale – Genève
+(LHES-SO-GE)
 
 C 1 26
 
 Tableau historique
-du 19 mars 1998
-(Entrée en vigueur : 16 mai 1998)
+du 29 août 2013
+(Entrée en vigueur : 1 er avril 2014)
 
-Le GRAND CONSEIL de la République et canton de Genève,
-vu les articles 68, 99 et 161 de la constitution de la République et canton de Genève, du 24 mai 1847; (2)
-vu la loi fédérale sur les Hautes écoles spécialisées (LHES), du 6 octobre 1995, et ses ordonnances d’exécution; (2)
-vu la loi autorisant le Conseil d’Etat à adhérer à la convention relative à la négociation, à la ratification, à l’exécution et à la modification des conventions intercantonales et des traités
-des cantons avec l’étranger, du 14 juin 2001; (2)
-vu le concordat intercantonal créant une Haute école spécialisée de Suisse occidentale, du 9 janvier 1997 (ci-après : le concordat); (2)
-vu l’acceptation par le Conseil général le 8 juin 1997 du contreprojet « Offrir aux jeunes une meilleure chance de formation et d’emploi » à l’initiative 106 « Pour le maintien et le
-développement des formations professionnelles supérieures à Genève »;(2)
-vu la convention intercantonale créant la Haute école spécialisée santé-social de Suisse romande (HES-S2), du 6 juillet 2001 (ci-après : la convention); (2)
-vu la loi autorisant le Conseil d’Etat à adhérer à la convention intercantonale créant la Haute école spécialisée santé-social de Suisse romande, du 5 octobre 2001; (2)
-vu le règlement de la Conférence suisse des directeurs cantonaux de l’instruction publique (CDIP) concernant la reconnaissance des diplômes cantonaux des Hautes écoles
-spécialisées, du 10 juin 1999;(2)
-vu l’ordonnance de la Conférence suisse des directeurs cantonaux des affaires sanitaires (CDS), du 17 mai 2001; (2)
-vu la décision de la Conférence suisse des directeurs cantonaux de l’instruction publique (CDIP) approuvant le Profil des Hautes écoles d’arts visuels et d’arts appliqués (HEAA), du 10
-juin 1999;(2)
-vu la décision de la Conférence suisse des directeurs cantonaux de l'instruction publique (CDIP) approuvant le Profil des hautes écoles de musique (HEM), du 10 juin 1999,
+Le GRAND CONSEIL de la République et canton de Genève
 décrète ce qui suit :
 
-(7)
+Chapitre I Dispositions générales
+Art. 1 Nature juridique et autonomie
+1 La Haute école spécialisée de Suisse occidentale – Genève (ci-après : la HES‑SO Genève) fait partie intégrante de la Haute école spécialisée de Suisse occidentale (ci-après : la
+HES-SO).
+2 La HES-SO Genève constitue une haute école au sens de la convention intercantonale sur la Haute école spécialisée de Suisse occidentale, du 26 mai 2011 (ci-après : la convention
+intercantonale).
+3 La HES-SO Genève est un établissement autonome de droit public doté de la personnalité morale placé sous la surveillance du Conseil d’Etat qui l’exerce par l’intermédiaire du
+département de l’instruction publique, de la culture et du sport.
+4 La HES-SO Genève s’organise elle-même, fixe ses priorités et ses modalités d’action et est responsable de sa gestion dans le cadre des orientations, principes et règles stipulés par
+la présente loi, dans le respect des dispositions pertinentes du droit fédéral, de la convention intercantonale, et du cadre normatif fixé par la HES‑SO.
+Art. 2 Missions
+1 La HES-SO Genève est un service public dédié à l’enseignement de niveau tertiaire universitaire axé sur la pratique et qui s’inscrit prioritairement dans le prolongement d’une
+formation professionnelle initiale.
+2 Les formations sont sanctionnées par un diplôme de bachelor et de master HES-SO. L’offre comprend également des études postgrades et de perfectionnement professionnel avec
+les titres y relatifs.
+3 La HES-SO Genève réalise des projets de recherche appliquée et de développement dont elle intègre les résultats à ses enseignements. Elle fournit des prestations à des tiers et
+assure les échanges avec les milieux professionnels.
+4 Elle encourage le transfert des connaissances et des technologies.
+5 Pluridisciplinaire, elle est orientée vers l’innovation et la créativité.
+6 Elle contribue à l’élargissement des connaissances et à leur mise en valeur.
+7 Dans l’accomplissement de ses missions, elle veille à assurer un développement économique, social, écologique, environnemental et culturel durable.
 
-Chapitre I Buts et généralités
-Art. 1 (2) Buts des formations en Haute école spécialisée
-La formation en Haute école spécialisée (ci-après : formation HES) a pour buts :
-a) d’offrir aux jeunes une formation professionnelle et/ou artistique supérieure de qualité, sanctionnée par un diplôme, afin de favoriser leur insertion professionnelle et sociale;
-b) de renforcer le tissu social, économique, sanitaire et culturel, local et régional;
-c) de favoriser la recherche appliquée et l’échange de savoir-faire avec les entreprises de toutes tailles, notamment avec les petites et moyennes entreprises, avec les institutions
-et associations ainsi qu’avec les milieux professionnels et artistiques concernés;
-d) de garantir la reconnaissance des diplômes au plan européen et international;
-e) d’adapter constamment la formation à l’évolution de la science, de la technique et des arts, en favorisant le développement durable local et régional;
-f) d’offrir des possibilités de perfectionnement professionnel et/ou artistique et de formation postgraduée;
-g) de promouvoir l'égalité entre femmes et hommes.
-Art. 1A (2) Définitions
-Au sens de la présente loi, on entend par école de formation HES :
-a) les écoles au sens du Concordat intercantonal créant une Haute école spécialisée de Suisse occidentale (HES-SO);
-b) les sites de formations au sens de la Convention intercantonale créant la Haute école spécialisée santé-social de Suisse romande (HES-S2);
-c) la Haute école d'art et de design : filière arts visuels; (6)
-d) la Haute école de musique – Conservatoire supérieur de musique de Genève (HEM-CSMG). (7)
-Art. 2 (2) Statut des écoles de formation HES
-1 Dans les domaines de l’industrie, des arts et métiers, des services ainsi que de l’agriculture et de l’économie forestière, les écoles de formation HES sont créées et gérées
-conformément à la loi fédérale sur les Hautes écoles spécialisées (LHES, ci-après : loi fédérale).
-2 A cette fin, elles participent à la Haute école spécialisée de Suisse occidentale (HES-SO).
-3 Dans les domaines de la santé et du travail social, les filières de formation HES satisfont aux conditions de la convention intercantonale créant la Haute école spécialisée santé-social
-de Suisse romande (HES-S2), du 6 juillet 2001.
-4 Elles participent à la Haute école spécialisée santé-social de Suisse romande (HES-S2), dès l’entrée en vigueur de la convention précitée.
-5 Dans le domaine artistique, le canton de Genève met en place, en collaboration avec d’autres cantons ou d’autres instances régionales compétentes, des filières de formation de
-niveau HES.
-Art. 3 (2) Collaboration avec d’autres Hautes écoles
-Les écoles de formation HES collaborent avec d’autres institutions de formation et de recherche, et notamment avec les universités, les écoles polytechniques et les HES en Suisse et à
-l’étranger.
-Art. 4 (2) Collaboration avec d’autres milieux
-Les écoles de formation HES collaborent avec les milieux professionnels, économiques, artistiques et culturels, institutionnels et associatifs, l’administration, et d’autres milieux
-intéressés :
-a) en se chargeant de travaux de recherche-développement et en fournissant des prestations à des tiers;
-b) en organisant avec ces milieux des stages de formation en entreprise ou sur des lieux de pratique au profit de leurs étudiantes et étudiants;
-c) en veillant à la compatibilité de leurs différentes missions, dans le respect de l’article 1.
-Art. 5 (2) Objectifs généraux des formations HES
-Les écoles de formation HES transmettent aux étudiantes et étudiants une formation générale et des connaissances fondamentales qui les rendent notamment aptes à :
-a) développer et appliquer dans leur vie professionnelle et/ou artistique, et de manière autonome ou en groupe, des méthodes leur permettant de résoudre les problèmes qu’ils
-doivent affronter;
-b) exercer leur activité professionnelle et/ou artistique en tenant compte des connaissances scientifiques, techniques, économiques et artistiques les plus récentes;
-c) assumer des fonctions d’encadrement, faire preuve de responsabilité sur le plan social et à communiquer;
-d) raisonner et agir globalement et dans une perspective pluridisciplinaire;
-e) faire preuve de responsabilité en matière de défense de l’environnement et de gestion des ressources naturelles.
-Art. 5A (2) Perfectionnement
-Les écoles de formation HES proposent des possibilités de perfectionnement professionnel en ouvrant notamment des cours postgradués et des études postgraduées au sens de la
-législation fédérale.
-Art. 6 (2) Egalité
-1 Dans l’accomplissement de leurs missions, les écoles de formation HES contribuent à la mise en œuvre et à la promotion du principe de l’égalité des droits et des chances entre
-femmes et hommes, notamment par des mesures positives en faveur du sexe sous-représenté.
-2 Elles mettent tout en œuvre pour atteindre l’équilibre de la représentation des deux sexes :
-a) au niveau de corps enseignant, des assistantes et assistants, ainsi que du personnel administratif et technique;
-b) dans leurs organes légaux et statutaires.
-3 Elles prennent des mesures visant à augmenter, parmi les étudiantes et étudiants, la proportion du sexe sous-représenté.
-4 Elles prennent des mesures visant à éliminer les inégalités frappant les personnes handicapées.
-5 L’organisation des programmes d’enseignements et de recherche, de même que la promotion de la relève, prennent en compte les spécificités de la condition féminine.
+Chapitre II Principes de fonctionnement
+Art. 3 Egalité
+1 La HES-SO Genève contribue à la démocratisation du savoir et promeut l’égalité des chances.
+2 Elle garantit l’égalité des femmes et des hommes.
+3 Elle encourage la parité dans les fonctions représentatives et de responsabilité. A cette fin, elle prend les mesures adéquates en faveur du sexe sous-représenté et elle tend à
+atteindre la parité dans chaque organe de la HES‑SO Genève.
+4 Elle encourage le recrutement et la formation des étudiantes et des étudiants du sexe sous-représenté dans les écoles ou les filières.
+Art. 4 Liberté académique
+La liberté de l’enseignement et de la recherche est garantie dans les limites des devoirs inhérents aux différentes fonctions.
+Art. 5 Ethique et déontologie
+La HES-SO Genève se donne des règles d’éthique et de déontologie conformes à ses missions et les moyens de veiller à leur respect.
+Art. 6 Respect de la personne et transparence
+La HES-SO Genève organise ses procédures et son fonctionnement de manière à garantir les principes de respect de la personne, de transparence, d’équité et d’impartialité. Elle met
+en place des voies de médiation, de réclamation et de recours dont les modalités sont fixées par règlements internes.
+Art. 7 Collaborations et réseaux
+1 La HES-SO Genève participe aux efforts de collaboration, de coordination et de planification déployés dans l’espace suisse de formation et collabore activement avec les autres
+hautes écoles, notamment celles de la HES-SO, et avec l’Université de Genève.
+2 Elle collabore également avec les institutions et les milieux professionnels concernés sur le plan régional, national et international.
+3 Elle recherche et favorise la collaboration avec les institutions de l’espace européen et international de l’enseignement supérieur et de la recherche dans un but de complémentarité et
+d’émulation.
+4 Elle promeut la mobilité nationale et internationale des étudiantes, des étudiants, des enseignantes et des enseignants de la HES-SO Genève.
+Art. 8 Participation
+1 La participation des étudiantes et étudiants ainsi que du personnel est garantie par la voie des instances participatives définies dans les règlements internes.
+2 Les membres de la communauté de la HES-SO Genève ont le droit et le devoir de contribuer à l’orientation et au fonctionnement de la HES-SO Genève dans la mesure prévue par la
+présente loi et les règlements internes.
+Art. 9 Propriété intellectuelle
+1 A l’exception des droits d’auteur sur les publications et les créations artistiques, la HES-SO Genève est titulaire des droits de propriété intellectuelle portant sur toutes les créations
+intellectuelles ainsi que les résultats de recherches, y compris les programmes informatiques, obtenus dans l’exercice de leurs fonctions par les personnes ayant une relation de travail
+avec la HES‑SO Genève ou par les étudiantes et les étudiants dans le cadre de leur formation ou d’un mandat de recherche.
+2 Les droits sur les biens immatériels résultant de collaborations font l’objet de contrats spécifiques.
+3 La HES-SO Genève peut assurer la protection et la valorisation des résultats de la recherche, notamment par le dépôt de demandes de brevets et l’octroi de licences.
+4 Les modalités de répartition des droits de propriété intellectuelle au sein de la HES-SO Genève sont définies par le règlement d’organisation.
+5 Le règlement d’organisation prévoit les modalités de la cession éventuelle aux intéressés des droits de propriété intellectuelle prévus à l’alinéa 1 ainsi que la participation des
+personnes concernées aux revenus nets générés par la valorisation de leurs recherches.
+Art. 10 Qualité
+La HES-SO Genève applique les dispositions en matière de qualité prévues par la HES-SO.
 
-Chapitre II(16) Participation à la HES-SO
-Art. 7 (16)
+Chapitre III Moyens de la politique de la HES-SO Genève
+Art. 11 Ressources financières
+1 La HES-SO Genève reçoit à titre de moyens nécessaires à l’accomplissement de ses missions notamment :
+a) les contributions de la HES-SO soumises au droit intercantonal;
+b) les indemnités allouées par l’Etat de Genève qui font l’objet du contrat de prestations défini à l’article 12. Ces indemnités sont soumises aux dispositions de la loi sur les
+indemnités et les aides financières, du 15 décembre 2005, et comprennent :
+1° une part destinée à la couverture des charges en lien avec les conditions locales particulières,
+2° une part destinée au financement des activités de recherche et autres missions relevant de la stratégie cantonale ainsi que les autres engagements à la charge de l’Etat;
+c) les éventuelles aides financières octroyées par la Confédération;
+d) les taxes d’études et contributions aux frais d’études.
+2 La HES-SO Genève peut bénéficier de subventions d’investissements attribuées conformément à la législation cantonale applicable.
+3 La HES-SO Genève recherche activement des sources de financements complémentaires, publics, institutionnels et privés.
 
-Art. 8 (2) Ecoles participant à la HES-SO
-1 La HES-SO comprend à Genève :
-a) la Haute école du paysage, d’ingénierie et d’architecture de Genève (HEPIA); (11)
-b) la Haute école de gestion et d’information documentaire de Genève; (11)
-c) la Haute école d'art et de design : filières architecture d'intérieur, communication visuelle et design industriel et de produit. (11)
-2 Pour tout ce qui a trait à l’enseignement et à la recherche dans leurs filières HES, ainsi qu’aux relations avec les organes de la HES-SO, ces écoles sont subordonnées à la direction
-générale HES.
-Art. 9 (2) Comité stratégique de la HES-SO
-La conseillère ou le conseiller d’Etat chargé du département de l’instruction publique, de la culture et du sport (14) représente le canton de Genève au comité stratégique de la HES-SO.
+4 Elle dispose des ressources qui découlent des activités de recherche, deservices ou d’engagements contractuels ainsi que d’autres éléments de patrimoine provenant des dons et
+legs.
+5 L’indépendance des activités d’enseignement, de recherche et de publication doit être garantie quelle que soit l’origine du financement.
+Art. 12 Contrat de prestations
+1 Sur une base pluriannuelle, en principe quadriennale, et en adéquation avec la convention d’objectifs de la HES-SO, l’Etat et la HES-SO Genève définissent la part destinée à la
+couverture des conditions locales particulières, établies conformément à la convention intercantonale, négocient les objectifs assignés à la HES-SO Genève pour les activités de
+recherche et autres missions relevant de la stratégie cantonale et déterminent les autres engagements à la charge de l’Etat. Ils fixent les modalités que la HES-SO Genève entend
+mettre en œuvre pour atteindre les objectifs relevant de la stratégie cantonale, les méthodes et les critères permettant de déterminer si ces objectifs ont été atteints.
+2 Ces éléments sont consignés dans un contrat de prestations, en principe quadriennal, qui comprend un plan financier regroupant l’ensemble des ressources financières de la HESSO Genève définies à l’article 11.
+3 Le contrat de prestations et ses avenants éventuels sont soumis à la procédure prévue par la loi sur les indemnités et aides financières, du 15 décembre 2005.
+4 Les éléments définis dans la convention d’objectifs adoptée par la HES-SO sont réservés, de même que ceux définis dans le mandat de prestations établi entre le rectorat de la
+HES-SO et la HES-SO Genève.
+Art. 13 Immeubles
+1 Les ressources et moyens nécessaires à l’entretien courant des immeubles, y compris les installations techniques, que l’Etat met à la disposition de la HES‑SO Genève lui sont
+alloués.
+2 La HES-SO Genève assume cet entretien dans une perspective de développement durable.
+Art. 14 Planification et gestion
+1 La HES-SO Genève se dote des outils nécessaires à sa gestion et informe les autorités, le public et la communauté de la HES-SO Genève sur ses orientations, sa gestion et ses
+résultats.
+2 La HES-SO Genèvegère ses ressources et définit, dans son budget, la répartition entre les différentes écoles et les services communs.
+3 Elle établit et publie en particulier les documents suivants, qui sont transmis pour information au Grand Conseil par l’intermédiaire du Conseil d’Etat :
+a) un plan stratégique à long terme, périodiquement actualisé;
+b) un budget inscrit dans un plan financier pluriannuel;
+c) un rapport annuel de gestion comprenant les comptes de l’exercice écoulé et le bilan financier ainsi que des informations sur la mise en œuvre du contrat de prestations entre
+l’Etat et la HES-SO Genève.
+Art. 15 Modalités de la gestion financière
+1 La HES-SO Genève établit un règlement interne sur les finances, approuvé par le Conseil d’Etat et conforme aux dispositions édictées par la HES-SO.
+2 Conformément à l’article 17, alinéa 2, de la loi sur les indemnités et les aides financières, du 15 décembre 2005, la HES-SO Genève dispose d’une réserve qui est alimentée par une
+quote-part des excédents antérieurs qui lui reviennent, reportés sur l’exercice suivant et comptabilisés au bilan dans un compte spécifique intitulé « fonds de réserve » figurant dans ses
+fonds propres.
+3 Afin de financer les projets prévus par le plan stratégique à long terme, la HES-SO Genève constitue une réserve pour un fonds d’innovation et de développement qui est alimentée
+par une autre quote-part comptabilisée au bilan dans un compte spécifique, prélevée sur la part des excédents antérieurs qui lui reviennent et intitulée « réserve pour fonds d’innovation
+et de développement ».
+4 Le règlement interne sur les finances fixe les parts relatives d’attribution aux réserves prévues aux alinéas 2 et 3.
+5 La HES-SO Genève est responsable de la gestion de sa trésorerie. Elle peut emprunter sur le marché des capitaux, l’autorisation du Conseil d’Etat étant toutefois nécessaire pour les
+emprunts supérieurs à 5 millions de francs. Le Conseil d’Etat est autorisé à garantir les emprunts de la HES-SO Genève; l’autorisation du Grand Conseil est nécessaire pour la garantie
+des emprunts dépassant 50 millions de francs.
 
-Chapitre IIA(2) Participation à la HES-S2
-Art. 9A (2) Sites participant à la HES-S2
-1 La HES-S2 comprend à Genève :
-a) la Haute école de travail social, pour les filières HES du domaine du « travail social »;
-b) la Haute école de santé, pour les filières HES du domaine de la « santé ».
-2 A ce titre, les fondations de droit public exploitant ces écoles sont soumises à la présente loi et à ses règlements d’application.
-Art. 9B (2) Instance cantonale
-L’instance cantonale regroupant les sites de formation sis dans le canton de Genève, au sens de l’article 26 de la convention, est la direction générale HES.
-Art. 9C (2) Comité stratégique de la HES-S2
-La conseillère ou le conseiller d’Etat chargé du département de l’instruction publique, de la culture et du sport (14) représente le canton de Genève au comité stratégique de la HES-S2.
+Chapitre IV La communauté de la HES-SO Genève
+Art. 16 Composition
+La communauté de la HES-SO Genève est composée :
+a) des membres du conseil de direction;
+b) des enseignantes et enseignants;
+c) des collaboratrices et collaborateurs de l’enseignement et de la recherche;
+d) des étudiantes et étudiants;
+e) des membres du personnel administratif et technique.
+Art. 17 Nature des rapports de travail
+1 La HES-SO Genève est l’employeur de son personnel.
+2 Les rapports de travail sont des rapports d’emploi de droit public, à l’exception des cas prévus par l’article 19, alinéa 4.
+Art. 18 Statut des membres du conseil de direction
+1 Les conditions d’engagement, les droits et les devoirs, les conditions de fin de mandat et, le cas échéant, de retour à leur activité antérieure de la directrice générale ou du directeur
+général et des autres membres du conseil de direction ainsi que les conditions de leur révocation sont fixées par règlement du Conseil d’Etat. Pour le surplus, les membres du conseil
+de direction sont soumis aux dispositions de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du
+4 décembre 1997, et de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers,
+du 21 décembre 1973.
+2 Le Conseil d’Etat fixe le traitement des membres du conseil de direction par voie d’arrêté.
+Art. 19 Statut des enseignantes et enseignants, des collaboratrices et collaborateurs de l’enseignement et de la recherche et statut du personnel administratif et technique
+1 Les enseignantes et enseignants ainsi que les collaboratrices et collaborateurs de l’enseignement et de la recherche sont soumis aux dispositions de la loi sur l’instruction publique,
+du 6 novembre 1940, et de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements
+hospitaliers, du 21 décembre 1973.
+2 Le personnel administratif et technique est soumis aux dispositions de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements
+publics médicaux, du 4 décembre 1997, et de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des
+établissements hospitaliers, du 21 décembre 1973, et de leurs règlements d’application.
+3 Pour ce qui a trait au personnel de la HES-SO Genève, les compétences qui appartiennent au Conseil d’Etat, respectivement à l’office du personnel, à teneur de la loi sur l’instruction
+publique, du 6 novembre 1940, de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997,
+et de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre
+1973, sont transférées aux organes de la HES-SO Genève selon les modalités définies par le règlement interne sur le personnel.
+4 Le rapport d’emploi des personnes engagées au sein de la HES-SO Genève pour exercer des activités temporaires est soumis au droit privé lorsque ces dernières sont liées à des
+fonds extérieurs, publics ou privés; la HES-SO Genève favorise leur engagement prioritaire au titre des alinéas 1 et 2.
+5 La HES-SO Genève encourage la formation continue et le développement de la carrière des membres du personnel.
+Art. 20 Règlement interne sur le personnel
+1 Les prescriptions nécessaires concernant le statut de l’ensemble du personnel, ainsi que la composition et la mission de l’instance participative, sont fixées dans un règlement interne
+sur le personnel de la HES-SO Genève. Le conseil de direction élabore et adopte ce règlement, après avoir consulté l’instance participative du personnel, sous réserve de l’approbation
+du Conseil d’Etat. Les dispositions prévues à l’article 38, alinéa 4, et à l’article 39 sont réservées. Sont également réservées les conditions et les règles communes concernant les
+qualifications à l’engagement, les fonctions et les missions des personnels de l’enseignement et de la recherche édictées par la HES-SO.
+2 Sauf dérogation prévue par le règlement interne sur le personnel, la procédure d’engagement de celui-ci s’ouvre par une inscription publique. Pour les postes de cadres ainsi que pour
+les postes d’enseignement et de recherche, à compétences et à qualités équivalentes, la préférence est donnée à la personne qui appartient au sexe sous-représenté.
+3 Les membres du personnel disposent d’un cahier des charges établi préalablement et revu régulièrement avec leur collaboration; les postes et leurs titulaires font l’objet d’évaluations
+régulières.
+4 A titre exceptionnel et avec l’autorisation du Conseil d’Etat, la HES-SO Genève peut, sur dérogation et dans l’intérêt de l’enseignement et de la recherche, procéder à un rachat de
+caisse de pension, autoriser un membre du personnel à dépasser l’âge de la retraite ou le montant maximum du traitement pour la fonction afin de s’assurer ou de conserver la
+collaboration d’une enseignante éminente ou d’un enseignant éminent.
+Art. 21 Activités accessoires et extérieures
+1 Les membres du personnel à plein temps peuvent avoir des activités accessoires rémunérées, les membres du personnel à temps partiel des activités extérieures.
+2 Les activités accessoires et extérieures des membres du personnel doivent être compatibles avec leurs fonctions et les règles d’éthique et de déontologie de la HES-SO Genève.
+3 Les activités extérieures doivent être annoncées à la direction de l’école ou des services communs.
 
-Chapitre IIB(2) Autres formations HES
-Art. 9D (6) Haute école d'art et de design – filière arts visuels
-La Haute école d'art et de design dispense également une formation en arts visuels qui peut être complétée par une formation à l'enseignement et à l'éducation dans ces domaines. Ces
-formations de niveau HES sont axées sur la pratique et impliquent des activités de recherche et développement, ainsi que des projets artistiques. Elles répondent à la réglementation
-intercantonale sur la reconnaissance des diplômes de fin d'études et satisfont au profil des Hautes écoles d'arts visuels et d'arts appliqués (HEAA), du 10 juin 1999, édicté par la
-Conférence suisse des directeurs cantonaux de l'instruction publique.
-Art. 9E(7) Haute école de musique – Conservatoire supérieur de musique de Genève
-1 La Haute école de musique – Conservatoire supérieur de musique de Genève (HEM-CSMG) dispense une formation en musique dans les filières reconnues par les autorités
-fédérales compétentes. Ces formations, de niveau HES, sont axées sur la pratique et impliquent notamment de la création artistique, des activités de recherche et développement et
-des prestations de service à des tiers. Elles répondent à la législation fédérale ainsi qu'à la réglementation intercantonale sur la reconnaissance des diplômes de fin d'études et satisfont
-au Profil des hautes écoles de musique (HEM), du 10 juin 1999, édicté par la Conférence suisse des directeurs cantonaux de l’instruction publique et reconnu par l'instance fédérale
-compétente. Elles sont soumises à la présente loi et ses règlements d'application, ainsi qu'à la réglementation intercantonale de la HES-SO dès le rattachement du domaine musique,
-au sens de l'article 1, alinéa 1, lettre i, de la loi fédérale sur les hautes écoles spécialisées, du 6 octobre 1995, à cette institution.
-2 La Haute école de musique – Conservatoire supérieur de musique de Genève (HEM-CSMG) est rattachée à la direction générale HES et participe au conseil de direction cantonal
-HES.
+4 Les activités accessoires ainsi que les revenus qui en découlent doivent être annoncés à la direction de l’école ou aux services communs qui donnent leur autorisation préalable. La
+direction de la HES-SO Genève est informée et peut prévoir une rétrocession sur les revenus de ces activités.
+5 Les frais encourus par la HES-SO Genève pour l’utilisation de ses ressources dans l’exercice d’une activité accessoire ou extérieure doivent lui être remboursés.
+Art. 22 Etudiantes et étudiants
+1 La HES-SO Genève est ouverte à toute personne remplissant les conditions d’immatriculation et d’inscription. Ces conditions répondent aux exigences de la loi fédérale sur les
+hautes écoles spécialisées, du 6 octobre 1995, et de la convention intercantonale.
+2 Les admissions peuvent être régulées à titre exceptionnel en fonction des places de formation disponibles.
+3 Le libre choix des études est garanti dans les limites des règlements de la HES-SO et des programmes d’études. Pour favoriser l’égalité des chances, la HES-SO Genève autorise
+les études à temps partiel.
+4 Les auditrices et auditeurs sont les personnes qui, sans être immatriculées, sont autorisées à suivre certains enseignements.
+5 Les recours des candidates et candidats et des étudiantes et étudiants de filières de formation HES sont, après la procédure de réclamation, soumis en première instance à la
+direction de la HES-SO Genève.
 
-Chapitre III(2) Organisation de l'établissement HES Genève
-Art. 10(2) Haute école de Genève
-1 Conformément à l'article 4 du concordat HES-SO et à l'article 26 de la convention HES-S2, il est créé un regroupement des écoles genevoises de formation HES sous le nom de
-Haute école de Genève.
-2 La Haute école de Genève regroupe les écoles mentionnées aux articles 8, 9A, 9D et 9E. (7)
-3 Les organes de la Haute école de Genève sont :
-1° le conseil de la Haute école de Genève (ci-après : conseil);
-2° le conseil de direction de la Haute école de Genève (ci-après : conseil de direction);
-3° la direction générale de la Haute école de Genève (ci-après : la direction générale).
-Art. 11(2) Conseil de la Haute école de Genève
-1 En application de l’article 24 du concordat et de l'article 27 de la convention, il est institué un conseil de la Haute école de Genève.
-2 Ce conseil est composé de 26 membres. Il comprend : (11)
-a) 1 président, nommé par le Conseil d'Etat;
-b) 5 personnalités issues des milieux professionnels et des Hautes écoles, nommées par le Conseil d'Etat;
-c) 2 membres désignés par les milieux professionnels employeurs;
-d) 2 membres désignés par les syndicats d'employés;
-e) 6 représentants du corps professoral, élus par leurs pairs et provenant d’écoles différentes; (11)
-f) 2 représentants du corps intermédiaires, élus par leurs pairs et provenant d’écoles différentes;
-g) 2 représentants du corps administratif, élus par leurs pairs et provenant d’écoles différentes;
-h) 6 représentants des étudiantes et étudiants, élus par leurs pairs et provenant d’écoles différentes, ainsi que deux suppléantes ou suppléants. (11)
-3 La directrice générale ou le directeur général assiste aux séances avec voix consultative. Il est accompagné des membres du conseil de direction.
-4 Sous réserve des compétences attribuées aux organes de la HES-SO, à ceux de la HES-S2 et aux autorités cantonales, le conseil a notamment la compétence de :
-a) approuver ou rejeter le budget annuel de la Haute école de Genève, dans le cadre du budget général décidé par les comités stratégiques;
-b) préaviser les comptes annuels de la Haute école de Genève à l'attention du département de l'instruction publique, de la culture et du sport (14) et des comités directeurs HES;
-c) préaviser les projets de plans financiers et de développement de la Haute école de Genève, pour la formation en études principales, la recherche appliquée et les formations
-post-graduées, particulièrement dans la perspective d’approches interdisciplinaires et du soutien au développement économique, social, sanitaire et culturel;
-d) se prononcer sur l'organisation du contrôle de gestion interne et sur l'évaluation des écoles, sites, domaines et filières de formation HES;
-e) entretenir et favoriser les liens entre les HES et les milieux universitaires, professionnels, économiques, artistiques de la cité, ainsi qu'avec les milieux spécialisés des
-institutions sociales et de la santé;
-f) préaviser les rapports visés à l'article 39 de la présente loi à l'intention du Conseil d'Etat;
-g) préaviser l'engagement de la directrice générale ou du directeur général, de la directrice générale adjointe ou du directeur général adjoint et des directrices ou directeurs de la
-Haute école de Genève, à l'intention du Conseil d'Etat;
-h) préaviser les dispositions réglementaires genevoises d'application du concordat et de la convention;
-i) préaviser les dispositions genevoises relatives aux modalités d'application du fonctionnement du fonds de formation pratique de la HES-S2;
-j) débattre de toutes les questions et propositions qui lui sont soumises par l'un de ses membres, par la direction générale, l'un des membres du conseil de direction ou le
-département de l’instruction publique, de la culture et du sport(14);
-k) organiser ses travaux et constituer les commissions nécessaires à son fonctionnement.
-Art. 12(2) Conseil de direction de la Haute école de Genève
-1 Le conseil de direction de la Haute école de Genève (ci-après : conseil de direction) comprend :
-a) la directrice générale ou le directeur général qui le préside;
-b) la directrice générale adjointe ou le directeur général adjoint;
-c) la directrice ou le directeur de la Haute école du paysage, d’ingénierie et d’architecture de Genève (HEPIA); (11)
-d) (11)
-e) la directrice ou le directeur de la Haute école de gestion et d'information documentaire de Genève;
-f) la directrice ou le directeur de la Haute école d'art et de design; (6)
-g) (6)
-h) la directrice ou le directeur de la Haute école de travail social;
+Chapitre V Organisation de la HES-SO Genève
+Section 1 Dispositions générales
+Art. 23 Organes
+1 Les organes de la HES-SO Genève sont :
+a) le conseil de direction;
+b) le conseil d’orientation stratégique;
+c) le conseil représentatif.
+2 Les organes sont assistés par un comité d’éthique et de déontologie indépendant de la HES-SO Genève.
+3 Les organes de chaque école sont :
+a) la direction;
+b) le conseil académique;
+c) la commission mixte.
 
-i) la directrice ou le directeur de la Haute école de santé;
-j) la directrice ou le directeur de la Haute école de musique – Conservatoire supérieur de musique de Genève. (7)
-2 En fonction de l’ordre du jour, les responsables des services communs de la Haute école de Genève participent aux séances du conseil de direction, avec voix consultative.
-3 Sous réserve des compétences des organes de la HES-SO, de ceux de la HES-S2, du conseil de la Haute école de Genève et des autorités cantonales, le conseil de direction a
-notamment la compétence de :
-a) élaborer le programme de politique générale de la Haute école de Genève;
-b) collaborer avec la direction générale dans la réalisation des missions définies à l'article 12A de la présente loi;
-c) se prononcer sur l'organisation des services communs;
-d) préaviser toutes les questions qui lui sont soumises par la direction générale et émettre des propositions concernant l'organisation, le fonctionnement et l'évolution de la Haute
-école de Genève, notamment dans les domaines de l'enseignement, de la recherche et du développement, des prestations à des tiers, de l'administration et des finances.
-4 Le conseil peut s'adjoindre des commissions consultatives permanentes ou temporaires; ces commissions sont présidées par un membre du conseil de direction qui en définit la
-composition. Les commissions procèdent à l'étude et à la préparation des décisions dans les domaines particuliers qui leur ont été confiés et en assurent, le cas échéant, l'application.
-Art. 12A(2) Direction générale de la Haute école de Genève
-1 Afin d’assurer la mise en œuvre des dispositions du concordat HES-SO, de la convention HES-S2 et de garantir la réalisation des objectifs de la formation HES, il est institué au sein
-du département de l’instruction publique, de la culture et du sport (14) une direction générale de la Haute école de Genève (ci-après : la direction générale), composée d'une directrice
-générale ou d'un directeur général et d'une directrice générale adjointe ou d'un directeur général adjoint.
-2 En liaison avec le conseil de direction, la direction générale favorise, en particulier, la collaboration entre les écoles et leurs filières de formation dans une perspective
-interdisciplinaire; elle exerce une activité de coordination et prend à cet effet toutes les mesures nécessaires, en liaison avec les directions des écoles et des sites.
-3 Sous réserve des compétences des organes de la HES-SO, de ceux de la HES-S2, du conseil de la Haute école de Genève et des autorités cantonales, la direction générale
-dispose notamment des compétences suivantes :
-a) représenter le canton de Genève au sein du comité directeur de la HES-SO et de celui de la HES-S2;
-b) soumettre au conseil de la Haute école de Genève les budgets annuels des écoles, sur la base des budgets généraux acceptés par les comités stratégiques de la HES-SO et
-de la HES-S2;
-c) élaborer et soumettre au conseil de la Haute école de Genève les comptes des écoles, et les transmettre ensuite aux comités directeurs et au département de l'instruction
-publique, de la culture et du sport(14);
-d) élaborer et soumettre au conseil de la Haute école de Genève les projets de plans financiers et de développement, notamment dans la perspective d'une adéquation aux
-besoins de la société, de l'économie et des professionnels concernés, et les transmettre ensuite aux comités directeurs;
-e) organiser et coordonner les relations avec les milieux universitaires, professionnels, économiques et artistiques, avec l'administration et avec d'autres milieux intéressés;
-f) élaborer les rapports visés à l'article 39 de la présente loi, à l'attention du Conseil d'Etat;
-g) proposer l'engagement des directrices ou directeurs et autres cadres supérieurs des écoles genevoises concernées;
-h) élaborer et proposer au conseil de la Haute école de Genève les dispositions réglementaires genevoises d'application du concordat et de la convention;
-i) traiter les recours conformément à l’article 28A de la présente loi;
-j) organiser le contrôle de gestion interne et l’évaluation des écoles, sites, domaines et filières de formation HES;
-k) prélever les contributions forfaitaires prévues à l'article 48 de la convention intercantonale créant la HES-S2;
-l) établir une concertation permanente avec les directions d'école pour assurer la gestion de la Haute école de Genève.
-Art. 12B(2) Délégation à l'égalité
-1 Une délégation aux questions d'égalité composée d'au moins trois personnes est désignée par la direction générale.
-2 La délégation assiste le conseil de direction et les écoles dans l'accomplissement des mission définies à l'article 6 de la présente loi.
-Art. 13(2) Direction des écoles de la Haute école de Genève
-1 Les directrices et directeurs des écoles HES sont responsables de la direction pédagogique, scientifique et administrative ainsi que de la gestion des ressources humaines et
-matérielles de leur école, sous réserve des compétences des organes de la HES-SO, respectivement de ceux de la HES-S2.
-2 Ils mettent en œuvre, dans leur école, les missions spécifiques des HES, en particulier les études principales, le perfectionnement professionnel, la recherche appliquée et
-développement, ainsi que les transferts de technologies. A cet effet, ils intensifient les relations avec les milieux professionnels et des Hautes écoles, économiques, artistiques et sociosanitaires.
-3 Les directrices et directeurs des écoles de la HES-SO participent, chacun dans son domaine, aux conférences des directeurs instituées par l’article 21 du concordat HES-SO.
-4 Les directions des écoles peuvent être appelées à coordonner des services communs pour l'ensemble de la Haute école de Genève
-Art. 14 Liberté d’enseignement et de recherche
-1 La liberté d’enseignement et de recherche des écoles HES est garantie. (2)
-2 La liberté d’enseignement et de recherche inclut, outre la liberté de pensée et d’expression, la liberté des études.
-3 Cette liberté s’exerce dans les limites découlant notamment des domaines de spécialisation et des centres de compétences attribués à chaque école HES et de sa participation à des
-programmes communs de recherche appliquée et de développement avec d’autres écoles ou avec des entreprises, ainsi que du devoir de fidélité que lui impose l’exécution de mandats
-pour le compte de tiers.(2)
-4 En particulier, les membres du corps enseignant, dans les limites de leur statut et des programmes d’enseignement et de recherche des écoles dans lesquelles ils enseignent, peuvent
-concevoir leur enseignement et leur recherche selon les exigences de leur pensée scientifique.
-5 De même, les étudiantes et étudiants peuvent, compte tenu des programmes d’étude établis par l’école, choisir librement les études qu’ils veulent entreprendre, sous réserve, pour
-les étudiantes et étudiants de la HES-S2, des mesures de régulation prévues à l’article 9, lettre, b, de la convention. (2)
-Art. 15 Participation du personnel et des étudiants
-1 Il est institué, pour chaque école HES, une commission mixte composée des membres du Conseil de direction et de représentants élus du corps professoral, du corps intermédiaire,
-du personnel administratif et technique et des étudiantes et étudiants.(2)
-2 Le règlement d’application de la présente loi précise la composition et les compétences de la commission mixte, la fréquence de ses réunions et le mode d’élection des représentants
-des différents corps.
-3 La commission mixte peut se saisir de tous les problèmes que la direction, d’une part, le personnel et les étudiants, d’autre part, désirent étudier.
+Section 2 Conseil de direction
+Art. 24 Composition et mode de désignation
+1 Le conseil de direction est composé de la directrice générale ou du directeur général et des directrices et directeurs d’écoles qui en sont membres de droit.
+2 La directrice générale ou le directeur général est nommé par le Conseil d’Etat sur préavis du conseil représentatif de la HES-SO Genève et sur préavis du rectorat de la HES-SO.
+Son mandat est de 4 ans, renouvelable. Le Conseil d’Etat peut révoquer la directrice générale ou le directeur général.
+3 Les directrices ou directeurs d’écoles sont engagés par la directrice générale ou le directeur général sur préavis du conseil académique de l’école. Leur mandat est de 4 ans,
+renouvelable.
+4 Présidé par la directrice générale ou le directeur général, le conseil de direction s’organise lui-même.
+Art. 25 Attributions de la directrice générale ou du directeur général
+1 La directrice générale ou le directeur général dirige la HES-SO Genève.
+2 La directrice générale ou le directeur général représente la HES-SO Genève vis-à-vis de l’extérieur et en particulier au niveau du comité directeur de la HES-SO.
+3 Les attributions de la directrice générale ou du directeur général sont les suivantes :
+a) sur préavis du conseil de direction, décider de l’allocation des ressources dans le cadre du budget global;
+b) sur préavis du conseil de direction, décider de l’affectation du fonds de réserve, du fonds d’innovation et de développement et, le cas échéant, de la part allouée du fonds de
+recherche et d’impulsion de la HES-SO;
+c) décider de l’engagement, du renouvellement et de la révocation des directrices et directeurs d’écoles;
+d) sur proposition de la direction de l’école, décider de l’engagement, du renouvellement et de la fin des rapports de service du personnel de l’enseignement et de la recherche;
+e) sur proposition de la direction de l’école, décider de l’engagement, de la nomination et de la fin des rapports de service du personnel administratif et technique;
+f) décider de l’organisation des services communs pour toutes les écoles notamment en matière de ressources humaines, de services informatiques et de finances;
+g) mettre en œuvre les décisions des organes de la HES-SO en particulier s’agissant de l’application du système de contrôle interne et de gestion par la qualité;
+h) gérer sur le plan administratif et financier les budgets attribués ainsi que les ressources humaines;
+i) gérer les équipements mobiles, les locaux et l’entretien des immeubles dont la HES-SO Genève est propriétaire ou locataire, ou que l’Etat met à sa disposition;
+j) prendre toute décision sur recours, sous réserve de dispositions particulières;
+k) sur préavis du conseil de direction, négocier et signer le mandat de prestations avec la HES-SO ou tout autre contrat avec la HES-SO.
+Art. 26 Attributions du conseil de direction
+1 Les attributions du conseil de direction sont les suivantes :
+a) élaborer et adopter un plan stratégique à long terme en prenant en considération la stratégie globale de développement de la HES-SO;
+b) élaborer et adopter le plan financier et de développement;
+c) élaborer et négocier avec le Conseil d’Etat le contrat de prestations de la HES-SO Genève;
+d) élaborer et transmettre au Conseil d’Etat des propositions concernant la convention d’objectifs de la HES-SO;
+e) élaborer et adopter le budget, les comptes et le rapport de gestion de la HES-SO Genève;
+f) décider de la création et de la suppression des écoles sous réserve de l’approbation du Conseil d’Etat;
+g) décider des mesures en faveur de l’égalité des chances;
+h) assurer la qualité des formations dispensées et celle des formations continues offertes;
+i) exercer la surveillance des activités de recherche et développement ainsi que des mandats de prestations et favoriser le transfert de technologies;
+j) encourager la mise en œuvre de projets transversaux avec les différentes écoles;
+k) initier puis assurer le développement des collaborations avec d’autres institutions, notamment l’université, aux niveaux régional, national et international;
+l) définir la stratégie de communication globale et assurer la cohérence de la communication des différentes écoles;
+m) élaborer et adopter les règlements internes sur le personnel et les finances ainsi que le règlement d’organisation, sous réserve de l’approbation du Conseil d’Etat;
+n) adopter la charte éthique et déontologique de la HES-SO Genève;
+o) édicter des règlements internes;
+p) donner à la directrice générale ou au directeur général les préavis prévus à l’article 25.
+2 Le conseil de direction exerce toutes les tâches et prend toutes les décisions que la loi n’attribue pas à un autre organe ou que lui-même n’a pas déléguées.
 
-Chapitre IV Haute école de gestion et d’information documentaire
-Art. 16 Création d’une fondation de droit public
-1 Sous le nom de « Fondation de la Haute école de gestion et d’information documentaire » (ci-après : la fondation), il est créé une fondation de droit public dotée de la personnalité
-juridique.
-2 La fondation est placée sous le contrôle du Conseil d’Etat.
-Art. 17 But de la fondation
-1 La fondation a pour but d’exploiter la Haute école de gestion et d’information documentaire.
-2 Ses statuts définissent les filières de formation au sens de la LHES qu’elle offre dans le domaine de l’économie et des services.
-3 La fondation reprend l’ensemble des activités :
-a) de l’Association pour une Haute école de gestion – Genève qui poursuivait le même but jusqu’à la constitution par le Grand Conseil d’une fondation de droit public entraînant
-sa dissolution;
-b) de l’école supérieure d’information documentaire précédemment rattachée à la Fondation de l’institut d’études sociales.
-Art. 18 Reprise d’actifs et de passifs
-La fondation s’engage à reprendre à sa charge l’ensemble des biens actifs et passifs, l’ensemble des droits et avoirs matériels, ainsi que la totalité des engagements contractés par
-l’Association pour une Haute école de gestion – Genève.
-Art. 19 Financement
-La Haute école de gestion et d’information documentaire est financée conformément à l’article 41 du concordat.
-Art. 20 Approbation des statuts
-Les statuts de la fondation, tels qu’ils sont annexés à la présente loi, sont approuvés.
+Section 3 Conseil d’orientation stratégique
+Art. 27 Composition et désignation
+1 Le conseil d’orientation stratégique est composé d’une représentante ou d’un représentant externe des conseils académiques de chaque école et de 3 personnalités bénéficiant d’une
+expérience externe et d’une expertise indépendante.
+2 Les représentantes ou les représentants des conseils académiques de chaque école sont élus par leur conseil respectif. Les autres membres dont le président ou la présidente sont
+nommés par le Conseil d’Etat.
+Art. 28 Attribution
+1 Le conseil de direction sollicite l’avis du conseil d’orientation stratégique sur :
+a) le plan stratégique à long terme et sur la cohérence des plans stratégiques des différentes unités d’enseignement et de recherche;
+b) le contrat de prestations de la HES-SO Genève négocié avec le Conseil d’Etat;
+c) les propositions concernant la convention d’objectifs de la HES-SO;
+d) la politique de recherche et de développement et les prestations de services;
+e) les collaborations institutionnelles.
+2 Le conseil d’orientation stratégique se prononce sur des questions relevant de l’orientation de la politique des Hautes écoles spécialisées dont il est saisi par le Conseil d’Etat.
 
-Chapitre IVA(7) Haute école de musique – Conservatoire supérieur de musique de Genève
-Art. 20A(7) Création d'une fondation de droit public
+Section 4 Conseil représentatif
+Art. 29 Composition
+1 Le conseil représentatif est composé des élus suivants :
+a) 1 représentante ou 1 représentant des enseignantes et enseignants de chaque école;
+b) 2 représentantes ou représentants des collaboratrices et collaborateurs de l’enseignement et de la recherche;
 
-1 Sous le nom de « Haute école de musique – Conservatoire supérieur de musique de Genève (HEM-CSMG) », il est créé une fondation de droit public dotée de la personnalité
-juridique.
-2 La fondation est placée sous le contrôle du Conseil d'Etat.
-Art. 20B(7) But de la fondation
-1 La fondation a pour but l'exploitation d'une Haute école de musique, conformément à la législation fédérale, intercantonale et cantonale relative aux Hautes écoles spécialisées, ainsi
-qu'à la réglementation intercantonale de la HES-SO dès rattachement du domaine musique à cette institution.
-2 La fondation reprend l’ensemble des activités de l’enseignement professionnel HEM :
-a) de la fondation « Le Conservatoire de musique de Genève »;
-b) de la fondation de « l’Institut Jaques-Dalcroze ».
-3 Elle peut exploiter un site de formation HEM dans un autre canton de la HES-SO. Dans ce cas, le Conseil d'Etat fixe les conditions d'exploitations spécifiques, en liaison avec le
-canton du site.
-Art. 20C(7) Reprise d'actifs et de passifs
-La fondation s'engage à reprendre à sa charge l'ensemble des biens actifs et passifs, l'ensemble des droits et avoirs matériels, ainsi que la totalité des engagements contractés,
-découlant de la séparation entre la partie de l'enseignement non professionnel (école de musique) et la partie professionnelle (HEM) du Conservatoire de musique de Genève, selon
-accord convenu d'entente entre ces parties.
-Art. 20D(11)
-Art. 20E (7) Approbation des statuts
-Les statuts de la fondation, tels qu'ils sont annexés à la présente loi, sont approuvés.
+c) 2 représentantes ou représentants du personnel administratif et technique;
+d) 4 représentantes ou représentants des étudiantes et étudiants.
+2 Les membres du conseil de direction participent aux séances avec voix consultative.
+Art. 30 Désignation
+Les membres du conseil représentatif sont désignés par leurs pairs selon les modalités fixées par le règlement d’organisation.
+Art. 31 Attributions
+1 Le conseil représentatif est l’autorité représentative de la communauté de la HES-SO Genève habilitée à se déterminer sur les grandes orientations de la politique et le
+fonctionnement de la HES-SO Genève, dans les limites de l’alinéa 2.
+2 Les attributions du conseil représentatif sont les suivantes :
+a) donner son préavis sur le plan stratégique à long terme avant son adoption par le conseil de direction;
+b) donner son préavis dans le cadre de la négociation du contrat de prestations de la HES-SO Genève avec le Conseil d’Etat;
+c) donner son préavis sur le plan financier et de développement ainsi que sur le budget de la HES-SO Genève;
+d) donner son préavis sur la nomination de la directrice générale ou du directeur général à l’attention du Conseil d’Etat;
+e) donner son préavis sur la charte éthique et déontologique;
+f) se prononcer à titre consultatif sur tous les objets dont il est saisi.
+3 Le conseil représentatif reçoit toutes informations utiles, en particulier les rapports d’évaluation internes ou externes concernant la HES-SO Genève.
+4 Le conseil représentatif, dans le cas des attributions fixées à l’alinéa 2, peut formuler des recommandations à l’intention du conseil de direction.
 
-Chapitre V Personnel
-Art. 21 Statut
-1 Le corps enseignant des écoles HES est soumis au statut de droit public des fonctionnaires de l’instruction publique genevoise. (2)
-2 Leur personnel administratif et technique est soumis à la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics
-médicaux (15), du 4 décembre 1997. (2)
-3 Les conditions de rémunération sont celles définies par la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et
-des établissements hospitaliers (15), du 21 décembre 1973.
-4 Pour le personnel administratif et technique, les mesures disciplinaires et les voies de recours sont celles instituées par la loi générale relative au personnel de l'administration
-cantonale, du pouvoir judiciaire et des établissements publics médicaux(15), du 4 décembre 1997. (2)
-Art. 21A(5) Domicile
-1 Le Conseil d’Etat peut exiger des membres du corps professoral occupant une fonction permanente l’obligation de résidence dans le canton de Genève si l'intérêt public le
-commande, notamment quand l’éloignement de leur domicile porte préjudice à l’accomplissement de leurs devoirs de service ou de fonction.
-2 Le Conseil d’Etat peut déléguer cette compétence au département de l'instruction publique, de la culture et du sport (14) agissant d’entente avec l’office du personnel de l’Etat.
-Art. 21B(5) Protection de la personnalité
-1 Il est veillé à la protection de la personnalité des membre du corps enseignant des écoles HES, notamment en matière de harcèlement psychologique et de harcèlement sexuel.
-2 Des mesures sont prises pour prévenir, constater et faire cesser toute atteinte à la personnalité.
-3 Les modalités sont fixées par règlement.
-Art. 22(2) Corps enseignant
-1 Le corps enseignant se compose :
-a) des membres du corps professoral;
-b) des membres du corps intermédiaire.
-2 Les membres du corps professoral sont responsables de l’enseignement et de la recherche.
-3 Les membres du corps intermédiaire collaborent à l’enseignement et à la recherche.
-4 Le règlement du Conseil d’Etat fixe les différentes catégories et précise notamment leurs responsabilités respectives.
-Art. 22A(2) Engagement du corps enseignant
-1 La direction d'école est compétente pour engager les membres du corps enseignant, d'entente avec le service du personnel compétent du département de l’instruction publique, de la
-culture et du sport(14), conformément aux conditions-cadres intercantonales de la HES-SO ou au statut-cadre de la HES-S2 et au règlement du Conseil d'Etat. (5)
-2 Lors de l’ouverture de l’inscription et de l’appréciation des candidatures, la direction se préoccupe en particulier de l’équilibre de la représentation des deux sexes au sein du corps
-enseignant.
-3 Sous réserve des dispositions de l’article 23, l’engagement des membres du corps enseignant correspond en règle générale à une année académique, renouvelable; il peut être
-d’une durée inférieure dûment précisée.
-4 Le règlement du Conseil d’Etat fixe les conditions de renouvellement de l’engagement du corps enseignant.
-Art. 22B(2) Fin des rapports de service du corps professoral en période probatoire et du corps intermédiaire
-1 Le règlement du Conseil d’Etat fixe les conditions de non-renouvellement du corps professoral en période probatoire.
-2 Il en va de même des conditions de résiliation des rapports de services du corps professoral en période probatoire et du corps intermédiaire avant l’échéance prévue dans
-l’engagement.
-3 Les articles 126A, alinéa 2, et 131A de la loi sur l'instruction publique, du 6 novembre 1940, s'appliquent au non-renouvellement et à la résiliation des rapports de service. (5)
-Art. 23(2) Nomination des membres du corps professoral
-1 Le Conseil d'Etat est l'autorité de nomination. Il peut déléguer cette compétence à la conseillère ou au conseiller d'Etat chargé du département de l’instruction publique, de la culture et
-du sport(14) agissant d'entente avec l'office du personnel de l'Etat. (5)
-2 En principe, la nomination intervient après deux années passées au service de l'école HES et dans la mesure où les résultats de l'analyse des prestations portant notamment sur les
-aptitudes professionnelles et pédagogiques de la candidate ou du candidat sont jugés satisfaisants.(5)
-3 En cas de prestations insuffisantes, la période probatoire peut être prolongée d’une année au plus.
-4 Une commission de 5 membres au plus, nommée par le département de l’instruction publique, de la culture et du sport (14) sur proposition de la direction générale, émet un préavis
-sur les aptitudes professionnelles et pédagogiques de la candidate ou du candidat à la nomination. Cette commission doit comprendre au moins la directrice ou le directeur de l’école
-concernée, une experte ou un expert du domaine d’enseignement extérieur aux écoles HES ainsi qu’une représentante ou un représentant de l’association professionnelle de l’école ou
-des écoles concernées. La commission comprend en principe au moins une personne appartenant au sexe sous-représenté.
-Art. 23A(13) Sanctions disciplinaires, fin des rapports de service du corps professoral nommé et retraite
-1 Pour le corps professoral nommé, les articles 128 à 132 de la loi sur l’instruction publique, du 6 novembre 1940, relatifs à la fin des rapports de service et aux sanctions disciplinaires,
-s’appliquent par analogie.
-2 La limite d’âge est fixée à 65 ans.
-3 Dans des cas particuliers, le Conseil d’Etat peut, en accord avec le membre du corps professoral, retarder la cessation des rapports de service au-delà de l’âge limite, mais pas audelà de l’âge de 70 ans.
-4 Les membres du corps professoral qui ont atteint la limite d’âge peuvent rester en fonction jusqu’à la fin de l’année scolaire.
-Art. 23B(5) Sanctions disciplinaires du corps professoral en période probatoire et du corps intermédiaire
-Pour le corps professoral en période probatoire et le corps intermédiaire, le blâme peut être infligé selon les articles 130, 130A, alinéa 1, et 131, alinéa 5, de la loi sur l'instruction
-publique, du 6 novembre 1940.
-Art. 24(2) Propriété intellectuelle et droit d’usage
+Section 5 Comité d’éthique et de déontologie
+Art. 32 Comité d’éthique et de déontologie
+1 Le comité d’éthique et de déontologie fait bénéficier le conseil de direction d’une expérience externe et d’une expertise indépendante.
+2 Le comité d’éthique et de déontologie est composé de 5 à 9 personnalités suisses et étrangères des deux sexes, en principe indépendantes de la HES-SO Genève, et présentant des
+compétences particulières au regard de la mission de celle-ci. Ses membres sont nommés, pour une durée de 4 ans renouvelable, par le Conseil d’Etat, qui fixe leur rémunération sur
+proposition du conseil de direction.
+3 Les attributions du comité d’éthique et de déontologie sont les suivantes :
+a) proposer la charte éthique et déontologique de la HES-SO Genève, touchant notamment aux contenus et auxméthodes de recherche scientifique, au financement externe et au
+respect de la personne, en vue de son adoption par le conseil de direction;
+b) donner son préavis sur les règlements éthiques de la HES-SO Genève et de ses écoles;
+c) donner son avis sur les mesures prises en vue du respect de la charte éthique et déontologique et favoriser la prise de conscience des principes éthiques et déontologiques
+par la communauté de la HES-SO Genève.
+4 Le comité d’éthique et de déontologie peut également de sa propre initiative saisir le conseil de direction d’une proposition ou d’un rapport.
+5 Le comité d’éthique et de déontologie peut être saisi par le Conseil d’Etat de questions relevant de son expérience et de son expertise.
+6 Le comité d’éthique et de déontologie rend un rapport annuel au Conseil d’Etat et au Grand Conseil.
+7 Le Conseil d’Etat peut décider de mettre en place un comité d’éthique et de déontologie commun à l’université et à la HES-SO Genève.
 
-1 Sous réserve des dispositions émises par les autorités intercantonales HES compétentes, les manuels, le matériel didactique, les œuvres, les créations et les inventions (ci-après :
-inventions), brevetables ou non, réalisés par un membre du corps enseignant dans le cadre de ses fonctions, sont propriété du canton, qui acquiert également les droits de propriété
-intellectuelle afférents et en dispose librement, dans les limites de la législation fédérale y relative.
-2 Sont réservés les droits de tiers en cas de participation à des programmes communs de recherche appliquée et de développement, notamment avec d'autres hautes écoles,
-institutions, entreprises ou partenaires de l'économie.
-3 Si une invention est d'une réelle importance économique, son auteur a droit à une rétribution équitable fixée par le Conseil d'Etat, tenant notamment compte de la collaboration
-d'autres membres du personnel ou du corps enseignant et de l'usage qui a pu être fait des installations des écoles.
-Art. 25(2)
+Section 6 Ecoles
+Art. 33 Direction
+1 Les directrices et directeurs d’écoles sont engagés par la directrice générale ou le directeur général de la HES-SO Genève sur préavis du conseil académique de l’école concernée.
+2 Les attributions des directions sont les suivantes :
+a) élaborer la stratégie et les politiques d’enseignement, de recherche et de développement de leur école;
+b) mettre en œuvre les mandats de prestations découlant de la convention d’objectifs de la HES-SO;
+c) mettre en œuvre les objectifs découlant du contrat de prestations entre la HES-SO Genève et l’Etat;
+d) représenter leur école dans les conseils de domaine de la HES-SO;
+e) avec le préavis du conseil de direction, proposer les nouveaux projets de bachelors et de masters concernant leurs domaines aux instances compétentes;
+f) conduire les activités d’enseignement, de recherche, de prestations de services et de formation continue ainsi que les collaborations avec d’autres institutions;
+g) élaborer les plans d’étude des filières dans le cadre des dispositions fédérales et intercantonales;
+h) mettre en œuvre les mesures prises en faveur de l’égalité des chances;
+i) décider de la stratégie de communication de l’école dans le cadre de la stratégie globale de communication de la HES-SO Genève;
+j) garantir la bonne application des conditions d’admission.
+Art. 34 Conseil académique
+1 Dans chaque école, le conseil académique est composé de :
+a) 8 représentantes ou représentants externes de la HES-SO Genève représentant les milieux professionnels et institutionnels, la communauté scientifique et artistique en
+fonction de l’identité de chaque école, nommés par le Conseil d’Etat qui fixe leur rémunération sur proposition du conseil de direction.
+b) 1 membre des enseignantes ou des enseignantsélu par ses pairs;
+c) 1 membre des collaboratrices ou des collaborateursde l’enseignement et de la recherche élu par ses pairs;
+d) 1 membre du personnel administratif et technique élu par ses pairs;
+e) 1 étudiante ou 1 étudiant élu par ses pairs avec 1 suppléante ou 1 suppléant qui peut participer aux séances avec voix consultative lorsque le titulaire siège.
+La présidence du conseil académique est assurée par un membre externe désigné par le Conseil d’Etat.
+2 La direction de l’école participe aux séances avec voix consultative.
+3 Les attributions du conseil académique sont les suivantes :
+a) se prononcer sur l’orientation stratégique de la politique de développement et de la politique de recherche de l’école;
+b) préaviser l’engagement de la directrice ou du directeur de l’école à l’attention de la directrice générale ou du directeur général de la HES-SO Genève;
+c) renforcer le tissu social, économique, sanitaire et culturel de la région ainsi que les liens avec les différents milieux professionnels;
+d) désigner une représentante ou un représentant externe au conseil d’orientation stratégique de la HES-SO Genève.
+4 Les membres internes du conseil académique sont élus suivant les modalités fixées par le règlement d’organisation.
+Art. 35 Commission mixte
+1 La commission mixte est composée d’une représentation équitable des enseignantes et enseignants, des collaboratrices et collaborateurs de l’enseignement et de la recherche, des
+étudiantes et étudiants et du personnel administratif et technique.
+2 La commission mixte peut se saisir de toutes les questions que la direction, le personnel ou les étudiants désirent aborder en commun.
+3 Le règlement d’organisation précise les modalités d’application du présent article.
 
-Chapitre VI(2) Etudiantes et étudiants
-Art. 25A(2) Définitions
-1 Sont étudiantes ou étudiants les personnes immatriculées dans les écoles HES en vue de l’obtention d’un titre HES; il en est de même de celles et ceux qui suivent des études
-postgraduées en vue de l’obtention d’un diplôme conformément aux prescriptions fédérales.
-2 Les auditrices et auditeurs sont les personnes qui, sans être immatriculées, sont autorisées à suivre certains enseignements.
-Art. 26(2) Encouragement aux études
-1 Les dispositions de la loi sur les bourses et prêts d'études, du 17 décembre 2009, s'appliquent aux étudiantes et étudiants immatriculés dans une école HES, dans la mesure où ils
-répondent aux conditions définies dans la dite loi.(12)
-2 La gratuité de la formation est garantie aux étudiantes et étudiants qui remplissent les conditions fixées dans le règlement de l'enseignement secondaire, du 14 octobre 1998. (12)
-3 Demeure réservé l’article 8 de la loi fédérale sur les HES (LHES).
-Art. 27(6)
-Art. 28(2) Travaux d’étudiantes et étudiants
-1 Les travaux, les œuvres littéraires ou artistiques, les inventions et les dessins et modèles industriels réalisés par les étudiantes et étudiants dans le cadre de l’enseignement ou d’un
-mandat de recherche confié à leur école, restent propriété du canton; sont réservés les droits des tiers en cas de participation de l’école à des programmes communs de recherche et de
-développement avec d’autres écoles, institutions, associations ou entreprises.
-2 Les recettes perçues par le canton en relation avec les travaux d’étudiantes et étudiants entrent dans les ressources de l’école concernée.
-3 A titre exceptionnel, le département de l’instruction publique, de la culture et du sport (14) peut concéder à une étudiante ou un étudiant la propriété de ses travaux.
-4 L’utilisation et la publication des travaux des étudiantes et étudiants, et notamment de leur travail de diplôme, sont subordonnées à l’accord de l’école concernée.
-5 Lorsqu’une invention effectuée par une étudiante ou un étudiant dans le cadre de l’enseignement ou d’un mandat de recherche confié à son école présente une réelle importance
-économique, le département de l’instruction publique, de la culture et du sport(14) détermine dans quelle mesure une rétribution spéciale équitable peut lui être allouée.
-Art. 28A(2) Voies de recours
-1 Les recours des candidates et candidats et des étudiantes et étudiants des filières de formation HES sont soumis, en première instance, à la direction générale HES. (8)
-2 Pour les candidates et candidats et les étudiantes et étudiants des filières de formation genevoises de la HES-S2 les décisions prises par la direction générale HES peuvent être
-soumises, en seconde instance, à la commission de recours instituée conformément à l'article 52 de la convention. (8)
+Chapitre VI Compétences réservées au Conseil d’Etat
+Art. 36 Attributions
+1 Le Conseil d’Etat nomme :
+a) la directrice générale ou le directeur général de la HES-SO Genève;
+b) les 3 membres externes du conseil d’orientation stratégique;
+c) les membres du comité d’éthique et de déontologie;
+d) les membres externes des conseils académiques des écoles.
+2 Le Conseil d’Etat négocie avec le conseil de direction le contrat de prestations pluriannuel soumis à la procédure instituée par la loi sur les indemnités et les aides financières, du 15
+décembre 2005.
+3 Le Conseil d’Etat approuve, sur proposition de la HES-SO Genève :
+a) le règlement interne sur le personnel;
+b) le règlement interne sur les finances;
+c) le règlement d’organisation de la HES-SO Genève.
+4 Le Conseil d’Etat ratifie la création et la suppression des écoles.
+5 Le Conseil d’Etat fixe dans un règlement le statut des membres du conseil de direction.
 
-Chapitre VII(2) Soutien à l'économie et aux institutions locales et régionales
-Art. 29(2) Rôle des écoles
-1 Les écoles HES contribuent au renforcement du tissu social, économique, sanitaire et culturel, local et régional, par leurs activités de recherche appliquée, de développement et de
-prestations de service.
-2 Les prestations de service à des tiers sont facturées par les écoles aux prix pratiqués sur le marché.
-3 Les recettes perçues en contrepartie de ces prestations entrent dans les ressources de l’école concernée, conformément à l’article 41 du concordat, respectivement à l’article 44 de la
-convention.
-Art. 30(2) Responsabilité de la direction générale HES
-1 La direction générale HES s’assure que les institutions et associations, les entreprises de toutes tailles, notamment les petites et moyennes entreprises, bénéficient des savoir-faire,
-des connaissances et des expériences acquises au sein de la HES-SO et de la HES-S2 et profitent ainsi de l’évolution la plus récente de la science, des techniques et des arts.
-2 Elle facilite aux entreprises, institutions et associations genevoises l’accès aux prestations fournies par les écoles HES.
-3 En collaboration avec les comités directeurs, elle édicte des directives afin de garantir la transparence des prix appliqués aux prestations fournies à des tiers.
+Chapitre VII Dispositions finales et transitoires
+Art. 37 Propriété intellectuelle
+Les droits sur les biens immatériels acquis sous l’ancien droit sont garantis à la personne physique ou morale qui les avait acquis. Les droits sur les biens immatériels non encore
 
-Chapitre VIII(2) Autres filières de formation HES
-Art. 31 Compétence du département de l’instruction publique, de la culture et du sport (14)
-1 Le département de l’instruction publique, de la culture et du sport (14) représente le canton de Genève dans les groupes de travail chargés de préparer, avec d’autres cantons ou avec
-d’autres instances régionales compétentes des collaborations en vue de la création de nouvelles filières de formation HES dans les domaines artistiques. (2)
-2 Il veille à ce que les structures qui seront mises en place à cette fin permettent d’assurer et de développer une offre de formation de qualité, diversifiée et coordonnée avec les autres
-cantons.
-
-Chapitre IX(2)
-Art. 32(2)
-Art. 33(1)
-
-Chapitre X Compétences du Conseil d’Etat
-Art. 34(2) Compétences réservées aux cantons
-Le Conseil d’Etat exerce toutes les compétences qui sont réservées aux cantons par le concordat ou par la convention, dans la mesure où le droit cantonal ne désigne pas une autre
-autorité.
-Art. 35(2) Compétences particulières du Conseil d’Etat
-Le Conseil d’Etat est notamment compétent pour :
-a) nommer, sur préavis du comité directeur romand et du conseil de la Haute école de Genève, la directrice ou le directeur général et les directrices et directeurs des écoles
-HES;
-b) nommer les directrices et directeurs adjoints, les doyennes et doyens ainsi que le personnel d’enseignement et de recherche conformément aux conditions-cadres de la HESSO et au statut-cadre de la HES-S2;
-c) établir le classement des fonctions des directrices et directeurs et du personnel d’enseignement et de recherches des écoles HES;
-d) désigner les membres du conseil de la Haute école de Genève;
-e) approuver en vue de l’inscrire au projet de budget de l’Etat le montant des contributions financières du canton de Genève au budget de la HES‑SO et de la HES-S2;
-f) adresser chaque année au Grand Conseil un rapport portant sur la participation du canton de Genève à la HES-SO et à la HES-S2 et sur l’évaluation de leurs résultats.
-Art. 36(2)
-
-Chapitre XI Compétences du Grand Conseil
-Art. 37(2) Contrôle parlementaire
-
-1 Le Grand Conseil participe aux commissions interparlementaires prévues par l’article 2 de la convention relative au contrôle parlementaire sur la HES-SO, du 13 septembre 2002, et
-par l’article 57 de la convention intercantonale créant la HES-S2, du 6 juillet 2001.
-2 Il exerce la haute surveillance sur les écoles de la Haute école de Genève.
-3 Les députés désignés par le Grand Conseil au sein des commissions interparlementaires sont pris au sein de la commission de l'enseignement supérieur.
-Art. 38(2) Approbation du Grand Conseil
-1 Les contributions du canton de Genève au budget des écoles HES sont soumises à l’approbation du Grand Conseil, conformément aux procédures budgétaires.
-2 En outre, la conseillère d'Etat ou le conseiller d'Etat chargé du département de l'instruction publique, de la culture et du sport (14) représentant le canton de Genève au comité
-stratégique de la HES-SO doit faire soumettre à l'approbation du Grand Conseil, avant d'y donner son accord, tout projet de décision soumis au comité stratégique portant sur :
-a) la suppression de l'une des écoles genevoises participant au sens de l'article 8 à la HES-SO ainsi que la suppression de toute filière d'enseignement de l'une de ces écoles;
-b) la conclusion d'accords avec d'autres cantons, institutions ou organismes de droit public ou de droit privé, en particulier avec les autres HES de Suisse.
-Art. 39 Rapports du Conseil d’Etat
-1 Le Grand Conseil est saisi chaque année par le Conseil d’Etat de rapports portant sur :
-a) les objectifs stratégiques de la HES-SO et de la HES-S2 et leur réalisation;
-b) la détermination envisagée des filières d’études;
-c) la répartition envisagée des centres de compétences;
-d) le budget annuel et le plan financier pluriannuel de la HES-SO et de la HES-S2;
-e) les montants des contributions cantonales et de la redistribution aux HES;
-f) le montant prévu des taxes de cours;
-g) les comptes annuels de la HES-SO et de la HES-S2;
-h) les plans de développement des écoles HES;
-i) l’évaluation des écoles HES et des résultats de l’application du concordat de la HES-SO et de la convention HES-S2;
-j) la mise en œuvre du principe de l’égalité des sexes;
-k) les mesures prises dans l’application de l’article 9, alinéa 1, lettre b, de la convention HES-S2;
-l) les conventions projetées avec les écoles de droit privé. (2)
-2 Dès la mise en place par les cantons concordataires d’une commission de contrôle interparlementaire, le rapport annuel du Conseil d’Etat peut être remplacé par un rapport du comité
-stratégique de la HES-SO et de celui de la HES-S2, complété par le Conseil d’Etat de considérations sur les écoles HES et sur les résultats de l’application du concordat et de la
-conventionpour le canton. (2)
-3 Le rapport du comité stratégique est renvoyé à l’examen de la commission interparlementaire avant d’être porté à l’ordre du jour du Grand Conseil.
-
-Chapitre XII Dispositions pénales, finales et transitoires(4)
-Art. 39A(4) Dispositions pénales
-1 Le département de l'instruction publique, de la culture et du sport (14) prononce l'amende prévue par l'article 22 de la loi fédérale; il peut déléguer cette compétence à l'un de ses
-services.
-2 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (9)
-Art. 40(2) Règlements d’application
-1 Le Conseil d’Etat est chargé d’édicter les règlements d’application de la présente loi.
-2 La délégation des articles 21A, alinéa 2, et 23, alinéa 1, est fixée par règlement. (5)
-Art. 41 Entrée en vigueur
-La présente loi entre en vigueur le lendemain de sa promulgation.
-Art. 42(2) Dispositions transitoires
-Les étudiantes et étudiants ayant commencé leur formation avant octobre 2002 demeurent soumis aux dispositions réglementaires et aux voies de recours en vigueur au début de leurs
-études.
+acquis mais qui faisaient l’objet d’un contrat spécifique sont garantis selon les clauses de ce contrat.
+Art. 38 Fondation « Haute école de musique – Conservatoire supérieur de musique de Genève »
+1 La Fondation « Haute école de musique – Conservatoire supérieur de musique de Genève » (ci-après : HEM-CSMG), fondation de droit public créée par la loi cantonale sur les
+Hautes écoles spécialisées, du 19 mars 1998, est intégrée à la HES-SO Genève.
+2 La fondation a pour but l’exploitation d’une Haute école de musique, conformément à la législation fédérale, intercantonale et cantonale relative aux Hautes écoles spécialisées, ainsi
+qu’à la réglementation intercantonale de la HES-SO.
+3 Elle peut exploiter un site de formation HEM dans un autre canton de la HES‑SO. Dans ce cas, le Conseil d’Etat fixe les conditions d’exploitation spécifiques, en liaison avec le canton
+du site.
+4 Les statuts tels qu’approuvés par le Grand Conseil le 22 mai 2008 restent en vigueur jusqu’à l’entrée en vigueur de nouveaux statuts.
+5 La fondation HEM-CSMG adapte ses statuts aux dispositions de la HES-SO Genève et de la convention intercantonale en matière de gestion et de ressources financières, ainsi qu’en
+ce qui concerne sa participation dans les organes de la HES-SO Genève.
+6 La Fondation HEM-CSMG conclut avec le Conseil d’Etat une convention portant sur l’intégration progressive en son sein de la Haute école d’art et de design.
+7 Le Conseil de fondation de la HEM-CSMG exerce les compétences du conseil académique.
+Art. 39 Régime transitoire
+1 Le conseil de direction, la directrice générale ou le directeur général et la direction des écoles exercent les compétences prévues par la présente loi dès l’entrée en vigueur de celleci.
+2 Les autres organes institués par la présente loi sont mis en place au plus tard 12 mois après l’entrée en vigueur de celle-ci, conformément au règlement d’organisation approuvé par
+le Conseil d’Etat.
+3 Le Conseil de la Haute école de Genève est dissous à l’entrée en vigueur de la présente loi.
+4 Le personnel de la HES-SO Genève participe à l’élaboration du règlement interne sur le personnel par l’intermédiaire d’une commission statutaire équitablement composée des
+partenaires concernés.
+Art. 40 Règlements et personnel
+1 La HES-SO Genève et le Conseil d’Etat disposent d’un délai de 24 mois dès l’entrée en vigueur de la présente loi pour édicter le règlement interne sur le personnel et le règlement
+interne sur les finances.
+2 Dans l’attente de l’entrée en vigueur du règlement interne sur le personnel, les dispositions de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire
+et des établissements publics médicaux, du 4 décembre 1997, de son règlement d’application, du 24 février 1999, et du règlement fixant le statut du corps enseignant HES, du 10
+octobre 2001, sont seules applicables.
+3 Le règlement d’organisation et le règlement fixant le statut des membres du conseil de direction entrent en vigueur simultanément à la présente loi.
+Art. 41 Clause abrogatoire
+1 La loi cantonale sur les Hautes écoles spécialisées, du 19 mars 1998, est abrogée.
+2 La loi relative à la Fondation de l’école genevoise d’infirmières « Le Bon Secours », du 25 février 1966, est abrogée.
+3 La loi relative à la Fondation de l’institut d’études sociales, du 13 décembre 1984, est abrogée.
+Art. 42 Actifs et passifs des fondations
+1 Les actifs et les passifs de la Fondation de l’école genevoise d’infirmières « Le Bon Secours » sont transférés à la HES-SO Genève.
+2 Les actifs et les passifs de la Fondation de l’institut d’études sociales sont transférés à la HES-SO Genève.
+3 Les actifs et les passifs de la Haute école de gestion et d’information documentaire sont transférés à la HES-SO Genève.
+Art. 43 Entrée en vigueur
+Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 RSG
 
 Intitulé
 
-Date
-d'adoption
-
-Entrée en
-vigueur
-
 C 1 26
 
-L cantonale sur les Hautes écoles spécialisées
+L sur la Haute école spécialisée de Suisse occidentale – Genève
 
-19.03.1998
+Modification : néant
 
-16.05.1998
+Date d'adoption
+29.08.2013
 
-11.06.1999
-11.06.2004
-
-01.01.2000
-24.08.2004
-
-23.01.2004
-17.11.2006
-23.03.2007
-
-01.01.2005
-27.01.2007
-31.05.2007
-
-25.01.2008
-
-08.04.2008
-
-22.05.2008
-
-01.01.2009
-
-18.09.2008
-
-01.01.2009
-
-27.08.2009
-18.09.2009
-04.12.2009
-
-01.01.2011
-24.11.2009
-02.02.2010
-
-17.12.2009
-07.05.2010
-18.05.2010
-31.08.2010
-16.03.2012
-
-01.06.2012
-06.07.2010
-18.05.2010
-31.08.2010
-01.01.2013
-
-Modifications :
-1. n.t. : 32; a. : 33
-2. n. : 1A, chap. IIA, 9A-9C, chap. IIB, 9D, 12A-12B, 22A-22B, 23A-23B, 25A, 28A, 42;
-n.t. : intitulé de la loi, 1°-10° cons., 1, 2-5, 5A, 6, 8-9, chap. III, 10-12, 13, 14/1, 14/3, 14/5, 15/1, 21/1, 21/2, 21/4, 22, 23, 24, chap. VI, 26, 28, chap. VII, 29-30, chap.
-VIII, 31/1, 34-35, 37-38, 39/1-2, 40;
-a. : 25, chap. IX, 32, 36
-3. n. : 7/2
-4. n. : 39A; n.t. : chap. XII
-5. n. : 21A, 21B, 22B/3, 40/2;
-n.t. : 22A/1, 23/1, 23/2, 23B
-6. n.t. : 1A/c, 8/1d, 9D, 11/2 phr. 1, 11/2e, 11/2h, 12/1f, 28A/2;
-a. : 12/1g, 27
-7. n. : 11° cons., 1A/d, 9E, 12/1j, chap. IVA, 20A, 20B, 20C, 20D, 20E;
-n.t. : 10/2, 11/2 phr. 1, 11/2e, 11/2h
-8. n.t. : 28A/1;
-a. : 28A/2 (d. : 28A/3 >> 28A/2)
-9. n.t. : 39A/2
-10. a. : 17/3c, 19/2
-11. n.t. : 8/1a, 11/2 phr. 1, 11/2e, 11/2h, 12/1c;
-a. : 8/1b (d. : 8/1c-d >> 8/1b-c), 9D/2, 9E/3, 12/1d, 20D
-12. n.t. : 26/1, 26/2
-13. n.t. : 23A
-14. n.t. : rectification selon 7C/1, B 2 05 (9, 9C, 11/4b, 11/4j, 12A/1, 12A/3c, 21A/2, 22A/1, 23/1, 23/4, 28/3, 28/5, 31 (note), 31/1, 38/2, 39A/1)
-15. n.t. : rectification selon 7C/1, B 2 05 (21/2, 21/3, 21/4)
-16. n.t. : chap. II; a. : 7
+Entrée en vigueur
+01.04.2014
