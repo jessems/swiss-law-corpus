@@ -4,8 +4,8 @@ sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/455"
 title: "Ordinanza del 18 giugno 2008 sulle aliquote di dazio per le merci nel traffico con gli Stati membri dell'UE e dell'AELS (Ordinanza sul libero scambio 1)"
 lang: "it"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-455-20130701-it-pdf-a.pdf"
+version: "2014-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20140401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-455-20140401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,24 +16,29 @@ con gli Stati membri dell’UE e dell’AELS
 632.421.0
 
 (Ordinanza sul libero scambio 1)
-del 18 giugno 2008 (Stato 1° luglio 2013)
+del 18 giugno 2008 (Stato 1° aprile 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 3 della legge federale del 25 giugno 19821 sulle misure
 economiche esterne;
 visto l’articolo 130 della legge del 18 marzo 20052 sulle dogane;
-visti gli articoli 4, 5 e 10 della legge del 9 ottobre 19863 sulla tariffa delle dogane;
+visti gli articoli 4 e 10 della legge del 9 ottobre 19863 sulla tariffa delle dogane;
 viste le disposizioni delle convenzioni, degli accordi e degli scambi di lettere
-menzionati nell’allegato 1,
+menzionati nell’allegato 1,4
 decreta:
 Art. 1
 
 Dazi d’importazione
 
-Per le merci provenienti dall’Unione europea (UE) e dall’Associazione europea di
+1 Per le merci provenienti dall’Unione europea (UE) e dall’Associazione europea di
+
 libero scambio (AELS) cui è accordato il trattamento preferenziale ai sensi delle
 convenzioni, degli accordi e degli scambi di lettere menzionati nell’allegato 1 fanno
 stato le aliquote di dazio fissate nell’allegato 2.
+2 Per i prodotti agricoli contrassegnati dalla dicitura «em» nell’allegato 2, si applicano le aliquote di dazio stabilite dal Dipartimento federale delle finanze secondo
+l’articolo 3 dell’ordinanza del 23 novembre 20115 concernente gli elementi di protezione industriale e gli elementi mobili applicabili all’importazione di prodotti
+agricoli trasformati.6
+
 Art. 2
 
 Contingenti doganali
@@ -46,12 +51,6 @@ Contingenti doganali
 essere effettuata per via elettronica. D’intesa con l’Ufficio federale dell’agricoltura,
 l’Amministrazione federale delle dogane può concedere deroghe alla dichiarazione
 doganale elettronica, ad esempio in caso di piccoli invii e importazioni occasionali.
-3 Per le importazioni di merci appartenenti ai contingenti doganali, le aliquote di
-
-dazio preferenziali riportate nell’allegato 2 sono attribuite in funzione dell’ordine di
-accettazione delle dichiarazioni doganali d’importazione fino ad esaurimento del
-rispettivo contingente. Sono fatte salve le disposizioni speciali previste dall’ordinanza del 26 ottobre 20114 sulle importazioni agricole (OIAgr) e dalle rispettive
-regolamentazioni di mercato della legislazione in materia di agricoltura.5
 
 RU 2008 3519
 1
@@ -61,10 +60,12 @@ RS 631.0
 3
 RS 632.10
 4
-RS 916.01
+Nuovo testo giusta il n. I dell’O del 7 mar. 2014, in vigore dal 1° apr. 2014
+(RU 2014 607).
 5
-Nuovo testo giusta il n. 5 dell’all. 7 all’O del 26 ott. 2011 sulle importazioni agricole,
-in vigore dal 1° gen. 2012 (RU 2011 5325).
+RS 632.111.722
+6
+Introdotto dal n. I dell’O del 7 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 607).
 
 1
 
@@ -72,6 +73,12 @@ in vigore dal 1° gen. 2012 (RU 2011 5325).
 
 Tariffe doganali
 
+3 Per le importazioni di merci appartenenti ai contingenti doganali, le aliquote di
+
+dazio preferenziali riportate nell’allegato 2 sono attribuite in funzione dell’ordine di
+accettazione delle dichiarazioni doganali d’importazione fino ad esaurimento del
+rispettivo contingente. Sono fatte salve le disposizioni speciali previste dall’ordinanza del 26 ottobre 20117 sulle importazioni agricole (OIAgr) e dalle rispettive
+regolamentazioni di mercato della legislazione in materia di agricoltura.8
 4 Se sono applicabili disposizioni speciali ai sensi del capoverso 3, le quote di con-
 
 tingenti doganali sono attribuite solo se una quota di contingente doganale è stata
@@ -83,28 +90,7 @@ dell’agricoltura può autorizzare l’importazione di una merce all’aliquota
 6 L’Amministrazione federale delle dogane pubblica periodicamente, per via elettro-
 
 nica, il saldo dei contingenti doganali.
-Art. 3
-
-Dazi d’esportazione
-
-Per le merci esportate nell’UE o nell’AELS e quivi utilizzate o utilizzate nel territorio di un altro partner di libero scambio, che fruiscono del trattamento preferenziale
-giusta le convenzioni, gli accordi e gli scambi di lettere menzionati nell’allegato 1
-sono applicabili le aliquote di dazio fissate nell’allegato 4.
-Art. 4
-
-Misure protezionistiche all’esportazione
-
-1 D’intesa
-
-con il Dipartimento federale delle finanze, il Dipartimento federale
-dell’economia, della formazione e della ricerca6 può sospendere l’applicazione delle
-aliquote di dazio fissate nell’allegato 4 o far dipendere l’esportazione delle merci da
-certe condizioni, o oneri al fine di evitare che, riesportando le stesse in Stati non
-appartenenti all’UE o all’AELS o in Stati che non sono partner di libero scambio,
-siano elusi i dazi della tariffa svizzera d’esportazione validi per questi Stati.
-2 La sospensione delle aliquote di dazio o le altre misure giusta il capoverso 1 ven-
-
-gono soppresse non appena le circostanze lo permettono.
+Art. 3 e 49
 Art. 5
 
 Disposizioni in materia d’origine
@@ -118,11 +104,6 @@ nell’allegato 1.
 
 voci di tariffa 2309.1021 e 2309.1029, qualora la domanda di attribuzione di una
 quota del contingente doganale n. 32 sia corredata del rispettivo titolo d’esportazione UE AGREX, fornendo la prova che:
-
-6
-
-2
-
 a.
 
 tutte le materie prime utilizzate sono state prodotte interamente nell’UE; e
@@ -131,43 +112,51 @@ b.
 
 l’UE non ha accordato sovvenzioni per l’esportazione delle merci in questione.
 
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
-con effetto dal 1° gen. 2013.
-
-Ordinanza sul libero scambio 1
-
 Art. 6
-
-632.421.0
 
 Preferenza doganale in base all’utilizzo della merce
 
 Se l’attribuzione di preferenze doganali è vincolata a un determinato utilizzo della
 merce, si applicano le disposizioni degli articoli 50–54 dell’ordinanza del
-1° novembre 20067 sulle dogane.
+1° novembre 200610 sulle dogane.
+
+7
+8
+9
+10
+
+2
+
+RS 916.01
+Nuovo testo giusta il n. 5 dell’all. 7 all’O del 26 ott. 2011 sulle importazioni agricole,
+in vigore dal 1° gen. 2012 (RU 2011 5325).
+Abrogati dal n. I dell’O del 7 mar. 2014, con effetto dal 1° apr. 2014 (RU 2014 607).
+RS 631.01
+
+O sul libero scambio 1
+
 Art. 7
+
+632.421.0
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 8 marzo 20028 sulle aliquote di dazio per le merci nel traffico con
+L’ordinanza del 8 marzo 200211 sulle aliquote di dazio per le merci nel traffico con
 l’AELS e la CE è abrogata.
 Art. 8
 
 Modifica del diritto vigente
 
-…9
+…12
 Art. 9
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2008.
 
-7
-8
-9
+11
+12
 
-RS 631.01
 [RU 2002 1158, 2004 4599 4971, 2005 569, 2006 867 all. n. 3 2901 2995 all. 4 n. II 8
 4659, 2007 1469 all. 4 n. 22 2273 3417]
 Le mod. possono essere consultate alla RU 2008 3519
@@ -178,79 +167,50 @@ Le mod. possono essere consultate alla RU 2008 3519
 
 Tariffe doganali
 
-Allegato 1
-(art. 1)
+Allegato 113
+(art. 1 cpv. 1, 5 cpv. 1)
 
 Elenco delle convenzioni, degli accordi e degli scambi di lettere
 1.
 
-10
-11
-12
+Accordi e scambi di lettere con l’Unione europea (UE):
+a. Accordo del 22 luglio 197214 tra la Confederazione Svizzera e la Comunità Economica Europea (con allegati e scambio di lettere);
+b. Scambio di lettere del 14 luglio 198615 tra la Svizzera e la Commissione delle CE relativo agli adeguamenti degli accordi agricoli esistenti e
+alle concessioni reciproche su taluni prodotti agricoli (con allegato);
+c. Scambio di lettere del 30 giugno 199616 tra la Svizzera e la Commissione delle Comunità europee relativo ai negoziati tra la Svizzera e la
+Comunità europea nel quadro dell’OMC;
+d. Accordo del 21 giugno 199917 tra la Confederazione Svizzera e la
+Comunità europea sul commercio di prodotti agricoli (con allegati e
+Atto finale).
+
+2.
+
+Convenzione del 4 gennaio 196018 istitutiva dell’Associazione europea di
+libero scambio (con allegati, atto finale e dichiarazioni) incluso l’emendamento del 21 giugno 2001.
+
 13
 14
 15
 16
 17
+18
 
 4
 
-Accordi e scambi di lettere con l’Unione europea (UE):
-a. Accordo del 22 luglio 197210 tra la Confederazione Svizzera e la Comunità Economica Europea (con allegati e scambio di lettere);
-b. Accordo del 22 luglio 197211 tra la Confederazione Svizzera e gli Stati
-membri della Comunità Europea del Carbone e dell’Acciaio;
-c. Protocollo addizionale del 14 luglio 198612 all’accordo tra la Confederazione Svizzera e la Comunità economica europea a seguito dell’adesione del Regno di Spagna e della Repubblica Portoghese alla Comunità (con allegati);
-d. Scambio di lettere del 14 luglio 198613 tra la Svizzera e la Commissione delle CE relativo agli adeguamenti degli accordi agricoli esistenti
-e alle concessioni reciproche su taluni prodotti agricoli (con allegato);
-e. Secondo protocollo aggiuntivo del 20 marzo 198914 all’accordo tra la
-Confederazione Svizzera e la Comunità economica europea, a seguito
-dell’adesione del Regno di Spagna e della Repubblica portoghese alla
-Comunità;
-f. Terzo Protocollo aggiuntivo del 23 giugno 198915 all’Accordo tra la
-Confederazione Svizzera e la Comunità Economica Europea, a seguito
-dell’adesione del Regno di Spagna e della Repubblica portoghese alla
-Comunità;
-g. Scambio di lettere del 30 giugno 199616 tra la Svizzera e la Commissione delle Comunità europee relativo ai negoziati tra la Svizzera e la
-Comunità europea nel quadro dell’OMC;
-h. Accordo del 21 giugno 199917 tra la Confederazione Svizzera e la
-Comunità europea sul commercio di prodotti agricoli (con allegati e
-Atto finale).
-
+Nuovo testo giusta il n. II cpv. 1 dell’O del 7 mar. 2014, in vigore dal 1° apr. 2014
+(RU 2014 607).
 RS 0.632.401
-[RU 1973 2057. RU 2010 567]
-RS 0.632.401.81
 RS 0.632.401.813
-RS 0.632.401.82
-RS 0.632.401.83
 FF 1997 II 592
 RS 0.916.026.81
-
-Ordinanza sul libero scambio 1
-
-2.
-
-18
-19
-
-632.421.0
-
-Convenzioni e accordi nell’ambito dell’Associazione europea di libero
-scambio (AELS):
-a. Convenzione del 4 gennaio 196018 istitutiva dell’Associazione europea
-di libero scambio (con allegati, alto finale e dichiarazioni);
-b. Accordo del 21 giugno 200119 di emendamento della Convenzione istitutiva dell’Associazione europea di libero scambio.
-
 RS 0.632.31
-RU 2003 2685
-
-5
 
 632.421.0
 
-Tariffe doganali
+O sul libero scambio 1
 
-Allegato 220
-(art. 1)
+Allegato 219
+(art. 1 cpv. 1 e 2, 2 cpv. 3 e 5, 5 cpv. 1 e 2)
 
 Aliquote di dazio all’importazione: merci e aliquote
 Voce di tariffa
@@ -276,18 +236,17 @@ applicabile
 1020
 2010
 2020
-0105. 1100/1500
-20
+19
 
-6
+5
 
 esente
 
-aliquota
-normale meno
-
 Contingenti doganali; disposizioni particolari
 AELS
+
+aliquota
+normale meno
 
 applicabile
 
@@ -312,16 +271,16 @@ esente
 30.—
 20.—
 40.—
-esente
 
 5.—
 3.—
 
-Nuovo testo giusta il n. I cpv. 1 dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1879).
+Nuovo testo giusta il n. I cpv. 1 dell’O del 14 giu. 2013 (RU 2013 1879). Aggiornato dal n. II cpv. 2 dell’O del 7 mar. 2014, in vigore dal 1° apr. 2014
+(RU 2014 607).
 
 632.421.0
 
-Ordinanza sul libero scambio 1
+Tariffe doganali
 
 Voce di tariffa
 
@@ -329,6 +288,7 @@ Aliquota preferenziale
 UE
 applicabile
 
+0105. 1100/1500
 0106. 1100/3200
 3990/9000
 0201. 1011
@@ -356,20 +316,20 @@ applicabile
 2910
 2981
 0204. 1010
-2110
 
-7
-
-aliquota
-normale meno
+6
 
 Contingenti doganali; disposizioni particolari
 AELS
+
+aliquota
+normale meno
 
 applicabile
 
 esente
 esente
+esente
 85.—
 
 85.—
@@ -386,7 +346,6 @@ esente
 40.—
 esente
 40.—
-esente
 esente
 
 aliquota
@@ -405,7 +364,7 @@ normale meno
 
 632.421.0
 
-Tariffe doganali
+O sul libero scambio 1
 
 Voce di tariffa
 
@@ -413,6 +372,7 @@ Aliquota preferenziale
 UE
 applicabile
 
+2110
 2210
 2310
 3010
@@ -448,19 +408,20 @@ applicabile
 
 15.—
 
-8
-
-aliquota
-normale meno
+7
 
 Contingenti doganali; disposizioni particolari
 AELS
+
+aliquota
+normale meno
 
 applicabile
 
 aliquota
 normale meno
 
+esente
 esente
 esente
 esente
@@ -491,14 +452,13 @@ esente
 15.—
 15.—
 15.—
-15.—
 
 contingente doganale n. 120
 contingente doganale n. 121
 
 632.421.0
 
-Ordinanza sul libero scambio 1
+Tariffe doganali
 
 Voce di tariffa
 
@@ -554,21 +514,21 @@ applicabile
 11.—
 
 3000/4000
-6000
 
-9
-
-aliquota
-normale meno
+8
 
 Contingenti doganali; disposizioni particolari
 AELS
+
+aliquota
+normale meno
 
 applicabile
 
 aliquota
 normale meno
 
+15.—
 6.—
 6.—
 15.—
@@ -588,7 +548,6 @@ esente
 30.—
 11.—
 esente
-esente
 
 contingente doganale n. 122
 contingente doganale n. 123
@@ -605,7 +564,7 @@ contingente doganale n. 127
 
 632.421.0
 
-Tariffe doganali
+O sul libero scambio 1
 
 Voce di tariffa
 
@@ -613,6 +572,7 @@ Aliquota preferenziale
 UE
 applicabile
 
+6000
 9010
 
 esente
@@ -660,20 +620,17 @@ em
 em
 esente
 
-4021
-
-esente
-
-10
-
-aliquota
-normale meno
+9
 
 Contingenti doganali; disposizioni particolari
 AELS
 
+aliquota
+normale meno
+
 applicabile
 
+esente
 esente
 esente
 esente
@@ -706,7 +663,7 @@ carne secca; contingente doganale n. 102
 
 632.421.0
 
-Ordinanza sul libero scambio 1
+Tariffe doganali
 
 Voce di tariffa
 
@@ -714,8 +671,10 @@ Aliquota preferenziale
 UE
 applicabile
 
+4021
 4029/9099
 
+esente
 esente
 
 0407. 1110
@@ -746,20 +705,19 @@ esente
 0508. 0099/
 0510.0000
 0511. 1010
-9190
 
-11
+10
 
 8.—
 26.—
 
 esente
 
-aliquota
-normale meno
-
 Contingenti doganali; disposizioni particolari
 AELS
+
+aliquota
+normale meno
 
 applicabile
 
@@ -789,7 +747,6 @@ esente
 
 esente
 esente
-esente
 
 aliquota
 normale meno
@@ -803,7 +760,7 @@ diverso dal miele d’acacia; contingente doganale n. 131
 
 632.421.0
 
-Tariffe doganali
+O sul libero scambio 1
 
 Voce di tariffa
 
@@ -811,6 +768,7 @@ Aliquota preferenziale
 UE
 applicabile
 
+9190
 9980
 0601. 1010
 1090/2099
@@ -862,19 +820,20 @@ esente
 
 esente
 
-12
-
-aliquota
-normale meno
+11
 
 Contingenti doganali; disposizioni particolari
 AELS
+
+aliquota
+normale meno
 
 applicabile
 
 aliquota
 normale meno
 
+esente
 esente
 esente
 esente
@@ -899,7 +858,6 @@ esente
 esente
 esente
 esente
-20.—
 
 contingente doganale n. 105
 contingente doganale n. 105
@@ -909,7 +867,7 @@ contingente doganale n. 105
 
 632.421.0
 
-Ordinanza sul libero scambio 1
+Tariffe doganali
 
 Voce di tariffa
 
@@ -928,8 +886,6 @@ esente
 0604. 2010/9099
 0701. 1010
 0702. 0010
-
-esente
 
 esente
 
@@ -957,21 +913,22 @@ esente
 9090
 0704. 1010/1011
 1020/1021
-1090/1091
 
-13
+12
 
-aliquota
-normale meno
+esente
 
 Contingenti doganali; disposizioni particolari
 AELS
 
+aliquota
+normale meno
+
 applicabile
 
-esente
 20.—
 esente
+20.—
 esente
 esente
 esente
@@ -1005,7 +962,7 @@ contingente doganale n. 106
 
 632.421.0
 
-Tariffe doganali
+O sul libero scambio 1
 
 Voce di tariffa
 
@@ -1013,6 +970,7 @@ Aliquota preferenziale
 UE
 applicabile
 
+1090/1091
 2010/2011
 9011/9018
 9020/9021
@@ -1045,21 +1003,21 @@ esente
 0706. 1010/1011
 1020/1021
 1030/1031
-9011/9018
 
-14
-
-aliquota
-normale meno
+13
 
 Contingenti doganali; disposizioni particolari
 AELS
+
+aliquota
+normale meno
 
 applicabile
 
 aliquota
 normale meno
 
+esente
 esente
 esente
 esente
@@ -1086,7 +1044,6 @@ esente
 esente
 esente
 esente
-esente
 
 contingente doganale n. 107
 
@@ -1094,7 +1051,7 @@ contingente doganale n. 108
 
 632.421.0
 
-Ordinanza sul libero scambio 1
+Tariffe doganali
 
 Voce di tariffa
 
@@ -1102,6 +1059,7 @@ Aliquota preferenziale
 UE
 applicabile
 
+9011/9018
 9021/9028
 9030/9031
 9040/9041
@@ -1141,13 +1099,13 @@ applicabile
 
 esente
 
-15
-
-aliquota
-normale meno
+14
 
 Contingenti doganali; disposizioni particolari
 AELS
+
+aliquota
+normale meno
 
 applicabile
 
@@ -1159,8 +1117,8 @@ esente
 esente
 esente
 esente
-5.—
 esente
+5.—
 esente
 esente
 esente
@@ -1189,7 +1147,7 @@ contingente doganale n. 109
 
 632.421.0
 
-Tariffe doganali
+O sul libero scambio 1
 
 Voce di tariffa
 
@@ -1236,21 +1194,21 @@ esente
 esente
 
 3100/3900
-9021
 
-16
+15
 
 esente
 esente
-
-aliquota
-normale meno
 
 Contingenti doganali; disposizioni particolari
 AELS
 
+aliquota
+normale meno
+
 applicabile
 
+esente
 esente
 esente
 esente
@@ -1275,7 +1233,6 @@ esente
 esente
 esente
 esente
-10.—
 
 aliquota
 normale meno
@@ -1291,7 +1248,7 @@ contingente doganale n. 137
 
 632.421.0
 
-Ordinanza sul libero scambio 1
+Tariffe doganali
 
 Voce di tariffa
 
@@ -1299,6 +1256,7 @@ Aliquota preferenziale
 UE
 applicabile
 
+9021
 9081/9089
 0713. 1011
 1019
@@ -1326,9 +1284,8 @@ applicabile
 9029
 9089
 0714. 1090
-2090
 
-17
+16
 
 Contingenti doganali; disposizioni particolari
 AELS
@@ -1338,11 +1295,11 @@ normale meno
 
 applicabile
 
+10.—
 esente
 esente
 
 –.90
-esente
 esente
 esente
 esente
@@ -1378,7 +1335,7 @@ contingente doganale n. 139
 
 632.421.0
 
-Tariffe doganali
+O sul libero scambio 1
 
 Voce di tariffa
 
@@ -1386,6 +1343,7 @@ Aliquota preferenziale
 UE
 applicabile
 
+2090
 3090
 4090
 5090
@@ -1411,24 +1369,23 @@ applicabile
 3021/3022
 3031/3032
 4011
-4021/4022
 
-18
+17
 
 esente
 esente
 esente
-esente
-
 esente
 
 esente
 
-aliquota
-normale meno
+esente
 
 Contingenti doganali; disposizioni particolari
 AELS
+
+aliquota
+normale meno
 
 applicabile
 
@@ -1467,7 +1424,7 @@ pinoli
 
 632.421.0
 
-Ordinanza sul libero scambio 1
+Tariffe doganali
 
 Voce di tariffa
 
@@ -1475,6 +1432,7 @@ Aliquota preferenziale
 UE
 applicabile
 
+4021/4022
 4031/4032
 0809. 1011
 
@@ -1517,42 +1475,43 @@ esente
 
 esente
 
-aliquota
-normale meno
+18
 
 Contingenti doganali; disposizioni particolari
 AELS
 
+aliquota
+normale meno
+
 applicabile
 
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
+aliquota
+normale meno
+
 esente
 esente
 
 10.—
-15.—
 
-19
-
-aliquota
-normale meno
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
 
 contingente doganale n. 111
 contingente doganale n. 111
@@ -1568,7 +1527,7 @@ contingente doganale n. 143
 
 632.421.0
 
-Tariffe doganali
+O sul libero scambio 1
 
 Voce di tariffa
 
@@ -1607,24 +1566,24 @@ esente
 0903. 0000
 0904. 1100/2100
 2200
-0905. 1000/
 
-20
+19
 
 esente
 esente
 esente
 esente
 esente
-
-aliquota
-normale meno
 
 Contingenti doganali; disposizioni particolari
 AELS
 
+aliquota
+normale meno
+
 applicabile
 
+15.—
 26.—
 15.—
 esente
@@ -1658,7 +1617,7 @@ contingente doganale n. 147
 
 632.421.0
 
-Ordinanza sul libero scambio 1
+Tariffe doganali
 
 Voce di tariffa
 
@@ -1666,6 +1625,7 @@ Aliquota preferenziale
 UE
 applicabile
 
+0905. 1000/
 0910.1200
 0910. 2000
 3000/9900
@@ -1691,9 +1651,8 @@ applicabile
 6090
 9024
 9090
-1101. 0090
 
-21
+20
 
 Contingenti doganali; disposizioni particolari
 AELS
@@ -1732,7 +1691,6 @@ esente
 esente
 esente
 esente
-esente
 
 aliquota
 normale meno
@@ -1743,7 +1701,7 @@ contingente doganale n. 149
 
 632.421.0
 
-Tariffe doganali
+O sul libero scambio 1
 
 Voce di tariffa
 
@@ -1751,6 +1709,7 @@ Aliquota preferenziale
 UE
 applicabile
 
+1101. 0090
 1102. 2090
 9018
 9048
@@ -1776,16 +1735,14 @@ applicabile
 1061/1069
 9031/9039
 9061/9069
-1206. 0031/0039
-0061/0069
 
-22
-
-aliquota
-normale meno
+21
 
 Contingenti doganali; disposizioni particolari
 AELS
+
+aliquota
+normale meno
 
 applicabile
 
@@ -1799,10 +1756,9 @@ esente
 esente
 esente
 esente
+esente
 5.—
 5.—
-esente
-esente
 esente
 esente
 esente
@@ -1822,7 +1778,7 @@ esente
 
 632.421.0
 
-Ordinanza sul libero scambio 1
+Tariffe doganali
 
 Voce di tariffa
 
@@ -1830,6 +1786,8 @@ Aliquota preferenziale
 UE
 applicabile
 
+1206. 0031/0039
+0061/0069
 1207. 1091/2100
 2991/2999
 3091/3099
@@ -1856,16 +1814,14 @@ applicabile
 9990
 1213. 0010
 1214. 1090
-9090
-1301. 2000/9080
 
-23
-
-aliquota
-normale meno
+22
 
 Contingenti doganali; disposizioni particolari
 AELS
+
+aliquota
+normale meno
 
 applicabile
 
@@ -1887,9 +1843,9 @@ esente
 esente
 esente
 esente
+esente
+esente
 
-esente
-esente
 esente
 esente
 esente
@@ -1903,7 +1859,7 @@ normale meno
 
 632.421.0
 
-Tariffe doganali
+O sul libero scambio 1
 
 Voce di tariffa
 
@@ -1911,6 +1867,8 @@ Aliquota preferenziale
 UE
 applicabile
 
+9090
+1301. 2000/9080
 1302. 1100
 1200/3900
 1401. 1000/
@@ -1935,29 +1893,29 @@ applicabile
 1099
 9091
 9099
-1515. 9021
-9028/9029
 
-24
-
-esente
-esente
-esente
-esente
-
-esente
-esente
-
-aliquota
-normale meno
+23
 
 Contingenti doganali; disposizioni particolari
 AELS
+
+aliquota
+normale meno
 
 applicabile
 
 aliquota
 normale meno
+
+esente
+esente
+esente
+esente
+esente
+esente
+
+esente
+esente
 
 esente
 esente
@@ -1992,15 +1950,10 @@ per usi tecnici
 77.75
 54.55
 77.75
-esente
-
-12. —
-
-per usi tecnici
 
 632.421.0
 
-Ordinanza sul libero scambio 1
+Tariffe doganali
 
 Voce di tariffa
 
@@ -2008,6 +1961,8 @@ Aliquota preferenziale
 UE
 applicabile
 
+1515. 9021
+9028/9029
 1516. 1010
 1091/1099
 2010
@@ -2034,32 +1989,31 @@ applicabile
 0097
 1520. 0000/
 1522.0000
-1601. 0011
 
-25
-
-esente
-esente
-esente
-em
-em
-em
-em
-em
-em
-em
-em
-esente
-em
-em
+24
 
 esente
+esente
+esente
+em
+em
+em
+em
+em
+em
+em
+em
+esente
+em
+em
 
-aliquota
-normale meno
+esente
 
 Contingenti doganali; disposizioni particolari
 AELS
+
+aliquota
+normale meno
 
 applicabile
 
@@ -2070,6 +2024,7 @@ esente
 esente
 esente
 esente
+esente
 em
 em
 em
@@ -2087,11 +2042,15 @@ esente
 esente
 
 esente
+
 esente
 
 aliquota
 normale meno
 
+12. —
+
+per usi tecnici
 ottenuti esclusivamente da pesci o mammiferi marini
 per usi tecnici, ottenuti esclusivamente da pesci o mammiferi marini
 olio di ricino idrogenato («opal-wax»)
@@ -2099,19 +2058,13 @@ per usi tecnici
 per usi tecnici
 
 5.—
+40.—
 
 per usi tecnici
 
-40.—
-
-esente
-esente
-
-contingente doganale n. 301
-
 632.421.0
 
-Tariffe doganali
+O sul libero scambio 1
 
 Voce di tariffa
 
@@ -2119,7 +2072,14 @@ Aliquota preferenziale
 UE
 applicabile
 
+1601. 0011
+
+esente
+
 0021
+
+esente
+
 0031
 0049
 1602. 1010
@@ -2129,21 +2089,31 @@ applicabile
 3910
 4910
 
-esente
-
 1704. 1010/9031
 9032
 9041/9093
 1801. 0000
 1803. 1000/
-1805.0000
-1806. 1010/9069
 
-26
+25
+
+aliquota
+normale meno
 
 applicabile
 
 esente
+
+em
+em
+em
+
+contingente doganale n. 301
+contingente doganale n. 301
+
+esente
+60.—
+110.—
 
 esente
 esente
@@ -2154,11 +2124,8 @@ esente
 aliquota
 normale meno
 
-contingente doganale n. 301
-
 esente
-60.—
-110.—
+
 esente
 
 5011
@@ -2168,9 +2135,6 @@ esente
 1605.6900
 1702. 5000
 9024
-
-aliquota
-normale meno
 
 Contingenti doganali; disposizioni particolari
 AELS
@@ -2189,28 +2153,17 @@ acquatici
 
 esente
 esente
-
-em
-em
-em
-
 esente
 em
 em
 em
 esente
-
-esente
-em
-
-esente
-em
 
 non destinati all'alimentazione di animali
 
 632.421.0
 
-Ordinanza sul libero scambio 1
+Tariffe doganali
 
 Voce di tariffa
 
@@ -2218,14 +2171,16 @@ Aliquota preferenziale
 UE
 applicabile
 
-aliquota
-normale meno
-
 Contingenti doganali; disposizioni particolari
 AELS
 
+aliquota
+normale meno
+
 applicabile
 
+1805.0000
+1806. 1010/9069
 1901. 1011/9096
 9099
 1902. 1110/4090
@@ -2238,6 +2193,8 @@ applicabile
 9020
 9090
 
+esente
+em
 em
 esente
 em
@@ -2251,6 +2208,8 @@ esente
 4.80
 em
 
+esente
+em
 em
 esente
 em
@@ -2275,7 +2234,6 @@ em
 2002. 1010
 1020
 9010/9029
-2003. 1000
 
 em
 em
@@ -2294,18 +2252,12 @@ esente
 4.50
 esente
 
-9010/9090
-
-27
+26
 
 esente
 esente
 2.50
 4.50
-esente
-esente
-
-esente
 esente
 
 aliquota
@@ -2315,11 +2267,9 @@ cereali, frantumati e preparati, per la fabbricazione di corn flakes e prodotti 
 diversi dai cereali, frantumati e preparati, per la fabbricazione di corn flakes e prodotti
 simili
 
-contingente doganale n. 150
-
 632.421.0
 
-Tariffe doganali
+O sul libero scambio 1
 
 Voce di tariffa
 
@@ -2327,27 +2277,30 @@ Aliquota preferenziale
 UE
 applicabile
 
+2003. 1000
+
+esente
+
+9010/9090
 2004. 1012
+em
 1014
+em
 1092
+em
 1094
+em
 9011
 9012
 9013
+esente
 9018
+17.50
 9039
 9041
 9042
 9043
 9049
-
-em
-em
-em
-em
-esente
-
-17.50
 
 esente
 24.50
@@ -2369,24 +2322,20 @@ esente
 
 24.50
 
-9969
-2006. 0010
-0020
-
-esente
-
-28
+27
 
 em
-
-aliquota
-normale meno
 
 Contingenti doganali; disposizioni particolari
 AELS
 
+aliquota
+normale meno
+
 applicabile
 
+esente
+esente
 em
 em
 em
@@ -2409,12 +2358,11 @@ esente
 17.50
 17.50
 24.50
-24.50
-esente
-esente
 
 aliquota
 normale meno
+
+contingente doganale n. 150
 
 carciofi
 
@@ -2425,7 +2373,7 @@ capperi e carciofi
 
 632.421.0
 
-Ordinanza sul libero scambio 1
+Tariffe doganali
 
 Voce di tariffa
 
@@ -2433,6 +2381,9 @@ Aliquota preferenziale
 UE
 applicabile
 
+9969
+2006. 0010
+0020
 0080
 2007. 1000
 9110
@@ -2459,12 +2410,10 @@ applicabile
 9919
 9996
 9997
-9998
-2009. 1110
-1120
 
-29
+28
 
+esente
 esente
 esente
 esente
@@ -2479,16 +2428,17 @@ esente
 esente
 esente
 
-esente
+Contingenti doganali; disposizioni particolari
+AELS
 
 aliquota
 normale meno
 
-Contingenti doganali; disposizioni particolari
-AELS
-
 applicabile
 
+24.50
+esente
+esente
 9.50
 em
 esente
@@ -2513,9 +2463,6 @@ esente
 13.—
 esente
 20.—
-esente
-esente
-35.—
 
 aliquota
 normale meno
@@ -2524,7 +2471,7 @@ arachidi tostate
 
 632.421.0
 
-Tariffe doganali
+O sul libero scambio 1
 
 Voce di tariffa
 
@@ -2532,6 +2479,9 @@ Aliquota preferenziale
 UE
 applicabile
 
+9998
+2009. 1110
+1120
 1210
 1220
 1930
@@ -2558,12 +2508,10 @@ applicabile
 2101. 1100
 1211
 1219
-1291
-1299
-2011
-2019
 
-30
+29
+
+esente
 
 6.—
 14.—
@@ -2571,19 +2519,18 @@ applicabile
 esente
 em
 esente
-em
-esente
-em
-esente
-
-aliquota
-normale meno
 
 Contingenti doganali; disposizioni particolari
 AELS
 
+aliquota
+normale meno
+
 applicabile
 
+esente
+esente
+35.—
 esente
 35.—
 esente
@@ -2610,10 +2557,6 @@ esente
 esente
 em
 esente
-em
-esente
-em
-esente
 
 aliquota
 normale meno
@@ -2622,7 +2565,7 @@ concentrati
 
 632.421.0
 
-Ordinanza sul libero scambio 1
+Tariffe doganali
 
 Voce di tariffa
 
@@ -2630,6 +2573,10 @@ Aliquota preferenziale
 UE
 applicabile
 
+1291
+1299
+2011
+2019
 2091
 2099
 3000
@@ -2653,6 +2600,10 @@ applicabile
 
 em
 esente
+em
+esente
+em
+esente
 esente
 esente
 esente
@@ -2664,20 +2615,12 @@ esente
 9024
 9029
 9030
-9040
-9050
-9060/9096
-9099
 
 esente
 esente
 esente
-esente
-em
-em
-esente
 
-31
+30
 
 esente
 esente
@@ -2689,12 +2632,12 @@ em
 esente
 esente
 em
-
-aliquota
-normale meno
 
 Contingenti doganali; disposizioni particolari
 AELS
+
+aliquota
+normale meno
 
 applicabile
 
@@ -2703,6 +2646,10 @@ normale meno
 
 em
 esente
+em
+esente
+em
+esente
 esente
 esente
 esente
@@ -2723,17 +2670,13 @@ esente
 em
 esente
 esente
-esente
-esente
-em
-em
 esente
 
 diversi dagli sciroppi di zucchero colorati o aromatizzati
 
 632.421.0
 
-Tariffe doganali
+O sul libero scambio 1
 
 Voce di tariffa
 
@@ -2741,6 +2684,10 @@ Aliquota preferenziale
 UE
 applicabile
 
+9040
+9050
+9060/9096
+9099
 2201. 1000/9000
 2202. 1000
 9031
@@ -2751,7 +2698,8 @@ applicabile
 2121
 
 esente
-esente
+em
+em
 esente
 esente
 esente
@@ -2772,32 +2720,35 @@ esente
 
 3000
 2205. 1010/9020
-2207. 1000
-2000
+2207. 1000/2000
 2208. 2011/7000
 9010/9022
 9099
-2209. 0000
-2301. 1090
 
 esente
 esente
 esente
 esente
 esente
+
+31
+
 esente
 esente
-
-32
-
-aliquota
-normale meno
+esente
 
 Contingenti doganali; disposizioni particolari
 AELS
 
+aliquota
+normale meno
+
 applicabile
 
+esente
+em
+em
+esente
 esente
 esente
 4.—
@@ -2806,8 +2757,6 @@ esente
 esente
 65.—
 
-esente
-esente
 esente
 esente
 esente
@@ -2835,7 +2784,7 @@ riguarda solo i prodotti ai sensi dell’allegato 7 dell’accordo
 
 632.421.0
 
-Ordinanza sul libero scambio 1
+Tariffe doganali
 
 Voce di tariffa
 
@@ -2843,6 +2792,8 @@ Aliquota preferenziale
 UE
 applicabile
 
+2209. 0000
+2301. 1090
 2090
 2302. 1090
 3090
@@ -2866,19 +2817,16 @@ applicabile
 2307. 0000
 2308. 0090
 2309. 1010
-1021/1029
-1091/9030
-9049
 
-33
+32
 
 esente
 
-aliquota
-normale meno
-
 Contingenti doganali; disposizioni particolari
 AELS
+
+aliquota
+normale meno
 
 applicabile
 
@@ -2907,16 +2855,13 @@ esente
 esente
 esente
 esente
-esente
 
 aliquota
 normale meno
 
-contingente doganale n. 32
-
 632.421.0
 
-Tariffe doganali
+O sul libero scambio 1
 
 Voce di tariffa
 
@@ -2924,6 +2869,9 @@ Aliquota preferenziale
 UE
 applicabile
 
+1021/1029
+1091/9030
+9049
 9081/9090
 2401. 1010
 2010
@@ -2947,11 +2895,10 @@ applicabile
 3505. 2090
 3506. 1000/
 3808.9900
-3809. 1010
-3809. 1090/
-3822.0000
 
-34
+33
+
+esente
 
 Contingenti doganali; disposizioni particolari
 AELS
@@ -2968,6 +2915,10 @@ esente
 esente
 esente
 esente
+esente
+esente
+
+esente
 em
 
 esente
@@ -2983,10 +2934,6 @@ em
 esente
 
 esente
-esente
-
-esente
-esente
 
 esente
 esente
@@ -2994,7 +2941,7 @@ esente
 esente
 
 esente
-4.50
+esente
 
 esente
 
@@ -3003,9 +2950,11 @@ esente
 aliquota
 normale meno
 
+contingente doganale n. 32
+
 632.421.0
 
-Ordinanza sul libero scambio 1
+Tariffe doganali
 
 Voce di tariffa
 
@@ -3013,6 +2962,9 @@ Aliquota preferenziale
 UE
 applicabile
 
+3809. 1010
+3809. 1090/
+3822.0000
 3823. 1190
 1290
 1300
@@ -3024,25 +2976,26 @@ applicabile
 5303. 1000/
 9706.0000
 
-35
-
-aliquota
-normale meno
+34
 
 Contingenti doganali; disposizioni particolari
 AELS
 
+aliquota
+normale meno
+
 applicabile
 
-esente
-
-esente
+4.50
 esente
 esente
 esente
 
 esente
-
+esente
+esente
+esente
+esente
 esente
 esente
 
@@ -3055,14 +3008,14 @@ normale meno
 
 632.421.0
 
-Tariffe doganali
+O sul libero scambio 1
 
-Allegato 321
+Allegato 320
 (art. 2 cpv. 1)
 
 Contingenti doganali
 N. del
-Voce di tariffa22
+Voce di tariffa21
 contingente
 doganale
 
@@ -3074,11 +3027,9 @@ doganale
 
 105
 
+20
+
 21
-
-22
-
-36
 
 Designazione della merce
 
@@ -3161,7 +3112,11 @@ doganale (RU 2011 3331) e dal n. I cpv. 2 dell’O del 14 giu. 2013, in vigore d
 1° lug. 2013 (RU 2013 1879).
 RS 632.10 all.
 
-Ordinanza sul libero scambio 1
+35
+
+632.421.0
+
+Tariffe doganali
 
 N. del
 Voce di tariffa
@@ -3275,10 +3230,11 @@ ex 2204.2922
 125
 
 0207.4210
+
+36
+
 0207.4300
 0207.5300
-
-632.421.0
 
 Volume del
 contingente
@@ -3305,11 +3261,9 @@ doganale
 700 t nette
 20 t nette
 
-37
-
 632.421.0
 
-Tariffe doganali
+O sul libero scambio 1
 
 N. del
 Voce di tariffa
@@ -3436,8 +3390,6 @@ ex 0409.0000
 0810.2011
 ex 0811.1000
 
-38
-
 1 700 t nette
 100 t nette
 150 t nette
@@ -3458,7 +3410,9 @@ ex 0811.1000
 250 t nette
 1 000 t nette
 
-Ordinanza sul libero scambio 1
+37
+
+632.421.0
 
 N. del
 Voce di tariffa
@@ -3479,7 +3433,11 @@ doganale
 153
 301
 
+38
+
 ex 0811.2090
+
+Tariffe doganali
 
 Designazione della merce
 
@@ -3526,8 +3484,6 @@ bovina, suina, ovina, caprina, esclusi i cinghiali
 ex 1602.4910
 Coppa
 
-632.421.0
-
 Volume del
 contingente
 doganale
@@ -3546,76 +3502,20 @@ doganale
 100 t nette
 3715 t nette
 
+O sul libero scambio 1
+
+632.421.0
+Allegato 422
+
+22
+
+Abrogato dal n. II cpv. 3 dell’O del 7 mar. 2014, con effetto dal 1° apr. 2014
+(RU 2014 607).
+
 39
 
 632.421.0
 
-Tariffe doganali
-
-Allegato 4
-(art. 3)
-
-Aliquote di dazio all’esportazione
-Voce di tariffa all’esportazione
-
-2
-3
-5
-6
-7
-8
-35
-36
-37
-38
-41
-42
-43
-44
-45
-46
-
 40
 
-Aliquota
-UE
-
-AELS
-
-fr. per 100 kg lordi
-
-fr. per 100 kg lordi
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
+Tariffe doganali
