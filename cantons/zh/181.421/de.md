@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.421"
 title: "Verordnung über die Ergänzungspfarrstellen"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/130729/de"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/130734/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23236"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ B. Errichtung
 a. Grundsatz
 für die pfarramtliche Tätigkeit besondere Verhältnisse vorliegen.
 
-1. 7. 11 - 73
+1. 4. 14 - 84
 
 1
 
@@ -52,34 +52,37 @@ Verordnung über die Ergänzungspfarrstellen
 b. Besondere
 Verhältnisse
 
-§ 6. Als besondere Verhältnisse für die pfarramtliche Tätigkeit gelten:
+§ 6.5 Als besondere Verhältnisse für die pfarramtliche Tätigkeit
+gelten:
 a. eine besonders anspruchsvolle soziale Struktur der Kirchgemeinde,
 insbesondere aufgrund einer ausgeprägten Fluktuation unter den
 Gemeindegliedern oder eines ausgeprägt multireligiösen Umfelds,
 b. durch die Gemeindestruktur bedingte Aufteilung der kirchlichen
 Dienste und Veranstaltungen auf verschiedene Gemeindeteile,
-c. mehrere oder grosse Alters- und Pflegeheime mit einem erheblichen Anteil von auswärtigen Bewohnerinnen und Bewohnern,
+c. mehrere oder grosse Alters- und Pflegeheime mit einem erheblichen Anteil an auswärtigen Bewohnerinnen und Bewohnern,
 soweit die Betreuung vom Pfarramt der gesuchstellenden Kirchgemeinde aus zu geschehen hat,
 d. Spitäler, Pflegezentren und Kliniken ohne Reformierte Spitalseelsorge, soweit die Betreuung vom Pfarramt der gesuchstellenden
 Kirchgemeinde aus zu geschehen hat,
 e. ausgeprägte Zentrumsfunktion der Kirchgemeinde mit Aufgaben
 von übergemeindlicher Bedeutung,
 f. andere aussergewöhnliche Anforderungen an die pfarramtliche
-Tätigkeit in der Kirchgemeinde.
+Tätigkeit in der Kirchgemeinde,
+g. die Verfolgung eines oder mehrerer Projekte im Rahmen eines
+besonders nachhaltigen Gemeindeaufbaus mit überprüfbaren Ergebnissen und Ausstrahlung über die Kirchgemeinde hinaus.
 
 Zuteilungskriterien
 
 § 7. 1 Eine Ergänzungspfarrstelle kann errichtet oder verlängert
-werden, wenn
+werden, wenn5
 a. die Mitgliederzahl einer Kirchgemeinde nahe der Grenze liegt, die
 gemäss Art. 116 Abs. 3 KO den Anspruch auf eine weitere volle
 Pfarrstelle begründet,
-b. in einer Kirchgemeinde mindestens zwei Voraussetzungen gemäss
-§ 6 gegeben sind,
+b. in einer Kirchgemeinde die Voraussetzung gemäss § 6 lit. g oder
+mindestens zwei Voraussetzungen gemäss § 6 lit. a–f gegeben sind,
 c. in einer Kirchgemeinde die Mitgliederzahl pro volle Pfarrstelle
 erheblich über der Zahl liegt, die sich aus dem Verhältnis der Mitgliederzahl der Landeskirche zur Zahl der vollen Pfarrstellen in der
 Landeskirche ergibt, und mindestens eine Voraussetzung gemäss
-§ 6 gegeben ist.
+§ 6 lit. a–f gegeben ist.
 2 Berücksichtigt wird:
 a. die Anzahl bestehender ordentlicher Pfarrstellen in der betreffenden Kirchgemeinde,
 b. die Anzahl und der Umfang bestehender Stellen im diakonischen
@@ -87,20 +90,24 @@ oder katechetischen Dienst in der betreffenden Kirchgemeinde,
 c. ob sich eine Kirchgemeinde in besonderem Mass nachhaltig für den
 Aufbau der Gemeinde einsetzt und dabei überprüfbare Ergebnisse
 ausweist,
-d. in den Fällen von Abs. 1 lit. b und c sowie Abs. 2 lit. a–c die Mitgliederzahl der Kirchgemeinde im Verhältnis zu den nachgewiesenen
-besonderen Verhältnissen.
 2
 
 Verordnung über die Ergänzungspfarrstellen
 
 181.421
 
-§ 8. 1 Die Errichtung oder Verlängerung einer Ergänzungspfarr- Zeitpunkt und
-Dauer
-stelle erfolgt auf Beginn einer Amtsdauer.
-2 Ergänzungspfarrstellen werden auf Amtsdauer oder auf bestimmte
-Dauer errichtet, längstens aber bis zum Ablauf der Amtsdauer gemäss
-Art. 21 Abs. 1 KO.
+d. in den Fällen von Abs. 1 lit. b und c sowie Abs. 2 lit. a–c die Mitgliederzahl der Kirchgemeinde im Verhältnis zu den nachgewiesenen
+besonderen Verhältnissen.
+§ 8.5 1 Ergänzungspfarrstellen, denen besondere Verhältnisse ge- Zeitpunkt und
+mäss § 6 lit. a–f zugrunde liegen, werden auf Beginn einer Amtsdauer Dauer
+errichtet oder verlängert. Entfällt während der Amtsdauer der Anspruch gemäss Art. 116 Abs. 3 KO auf eine weitere volle Pfarrstelle, so
+kann anstelle dieser Pfarrstelle eine Ergänzungspfarrstelle gemäss § 7
+Abs. 1 lit. a während der laufenden Amtsdauer errichtet werden.
+2 Die Errichtung oder Verlängerung einer Ergänzungspfarrstelle
+gemäss Abs. 1 erfolgt auf Amtsdauer oder auf bestimmte Dauer, längstens aber bis zum Ablauf der Amtsdauer.
+3 Ergänzungspfarrstellen, denen besondere Verhältnisse gemäss
+§ 6 lit. g zugrunde liegen, werden ungeachtet von Beginn und Ende der
+Amtsdauer längstens für zwei Jahre errichtet oder jeweils verlängert.
 § 9. 1 Das Stellenpensum einer Ergänzungspfarrstelle beträgt min- Stellenpensum
 destens 30%.
 2 Ein tieferes Stellenpensum ist zulässig, wenn das Pensum der
@@ -113,27 +120,37 @@ das Zusammenwirken nötigen Anordnungen.
 C. Verfahren
 § 11. Der Kirchenrat errichtet und verlängert Ergänzungspfarr- Zuständigkeit
 stellen auf Gesuch hin und legt ihren Umfang im Einzelfall fest.
-§ 12. 1 Die Kirchenpflege reicht ein Gesuch um Errichtung oder Gesuche
-Verlängerung einer Ergänzungspfarrstelle dem Kirchenrat bis spätestens 15. Juni vor dem Jahr ein, in dem die Stelle errichtet oder verlängert werden soll.
-2 Dem Gesuch sind beizugeben:
-a. der Protokollauszug über den Beschluss der Kirchgemeindeversammlung betreffend die Übernahme der Leistungen im Zusammenhang mit der Wohnsitzpflicht sowie der Amtswohnung und den
-Amtsräumen gemäss Art. 122 und 247 KO,
-b. eine Aufstellung über die Anzahl und die Stellenpensen der Angestellten im kirchenmusikalischen, diakonischen und katechetischen
-Dienst der Kirchgemeinde,
-c. eine Darlegung der besonderen Verhältnisse gemäss § 6 und ein
-Bericht im Sinn von § 7 Abs. 2 lit. b.
-§ 13. 1 Der Kirchenrat holt zu einem Gesuch um Errichtung oder BezirksVerlängerung einer Ergänzungspfarrstelle bei der zuständigen Bezirks- kirchenpflege
-kirchenpflege eine Stellungnahme ein.
-2 Die Bezirkskirchenpflege überprüft insbesondere das Vorliegen
-der geltend gemachten besonderen Verhältnisse gemäss § 6.
+§ 12.5 1 Die Kirchenpflege reicht dem Kirchenrat ein Gesuch um Gesuche
+Errichtung oder Verlängerung einer Ergänzungspfarrstelle gemäss § 8
+Abs. 1 bis spätestens 15. Juni vor dem Jahr ein, in dem die Stelle errichtet oder verlängert werden soll.
+2 Die Kirchenpflege kann beim Kirchenrat jederzeit ein Gesuch auf
+Errichtung einer Ergänzungspfarrstelle gemäss § 8 Abs. 3 stellen. Sie
+reicht ihm ein Gesuch um Verlängerung einer solchen Ergänzungspfarrstelle mindestens zehn Monate vor Ablauf der bestimmten Dauer
+der Ergänzungspfarrstelle ein.
 
-1. 7. 11 - 73
+1. 4. 14 - 84
 
 3
 
 181.421
 
 Verordnung über die Ergänzungspfarrstellen
+
+3
+
+Dem Gesuch sind beizugeben:
+a. der Protokollauszug über den Beschluss der Kirchgemeindeversammlung betreffend die Übernahme der Leistungen im Zusammenhang mit der Wohnsitzpflicht sowie der Amtswohnung und den
+Amtsräumen gemäss Art. 122 und 247 KO,
+b. eine Aufstellung über die Anzahl und die Stellenpensen der Angestellten im kirchenmusikalischen, diakonischen und katechetischen
+Dienst der Kirchgemeinde,
+c. eine Darlegung der besonderen Verhältnisse gemäss § 6 und ein
+Bericht im Sinn von § 7 Abs. 2 lit. c.
+Bezirkskirchenpflege
+
+§ 13. 1 Der Kirchenrat holt zu einem Gesuch um Errichtung oder
+Verlängerung einer Ergänzungspfarrstelle bei der zuständigen Bezirkskirchenpflege eine Stellungnahme ein.
+2 Die Bezirkskirchenpflege überprüft insbesondere das Vorliegen
+der geltend gemachten besonderen Verhältnisse gemäss § 6.
 
 Entscheid
 a. Inhalt
@@ -144,8 +161,11 @@ fest.
 
 b. Zeitpunkt
 
-§ 15. Der Kirchenrat beschliesst spätestens acht Monate vor Beginn der Amtsdauer der Ergänzungspfarrstellen über deren Errichtung
-oder Verlängerung.
+§ 15.5 1 Der Kirchenrat beschliesst spätestens acht Monate vor
+Beginn der Amtsdauer oder bestimmten Dauer von Ergänzungspfarrstellen über deren Errichtung oder Verlängerung.
+2 Den Entscheid über die Errichtung von Ergänzungspfarrstellen,
+denen besondere Verhältnisse gemäss § 6 lit. g zugrunde liegen, trifft
+er binnen angemessener Frist.
 
 c. Mitteilung
 
@@ -164,17 +184,18 @@ kann die Kirchenpflege beim Kirchenrat binnen 30 Tagen seit der Mitteilung Einsp
 uneingeschränkt zu überprüfen und über das Gesuch nochmals zu entscheiden.
 3 Der Einspracheentscheid unterliegt dem Rekurs.
 
-D. Überprüfung und Aufhebung
-Überprüfung
+4
 
-§ 18. Eine Ergänzungspfarrstelle wird während der Amtsdauer
+Verordnung über die Ergänzungspfarrstellen
+
+181.421
+
+D. Überprüfung und Aufhebung
+§ 18. Eine Ergänzungspfarrstelle wird während der Amtsdauer Überprüfung
 oder der bewilligten Dauer überprüft, wenn
 a. die Voraussetzungen wegfallen, die gemäss §§ 6 und 7 zur Errichtung der Ergänzungspfarrstelle geführt haben,
-b. sie infolge Entlassung der Stelleninhaberin oder des Stelleninhabers aus dem Amt gemäss Art. 132 und 133 KO frei wird.
-
-Aufhebung
-
-§ 19. 1 Eine Ergänzungspfarrstelle wird während der Amtsdauer
+b.5 sie infolge Entlassung der Stelleninhaberin oder des Stelleninhabers aus dem Amt gemäss Art. 132 und 133 KO oder Tod der Stelleninhaberin oder des Stelleninhabers frei wird.
+§ 19. 1 Eine Ergänzungspfarrstelle wird während der Amtsdauer Aufhebung
 oder der bewilligten Dauer auf den Zeitpunkt aufgehoben,
 a. in dem die Überprüfung nach § 18 ergeben hat, dass die Voraussetzungen gemäss §§ 6 und 7 nicht mehr erfüllt sind,
 b. auf den hin eine ordentliche Pfarrstelle gemäss Art. 116 Abs. 3 KO
@@ -183,14 +204,7 @@ errichtet werden kann.
 Kirchgemeinde während mehr als sechs Monaten Schritte im Blick auf
 die Besetzung dieser Ergänzungspfarrstelle, so kann der Kirchenrat
 diese aufheben.
-
-4
-
-Verordnung über die Ergänzungspfarrstellen
-
-181.421
-
-§ 20. 1 Der Kircherat hört die betreffende Kirchenpflege und die Verfahren
+§ 20. 1 Der Kirchenrat hört die betreffende Kirchenpflege und die Verfahren
 zuständige Bezirkskirchenpflege an, bevor er gemäss § 19 Abs. 1 lit. a
 über die Aufhebung einer Ergänzungspfarrstelle beschliesst.
 2 Inhalt, Zeitpunkt und Mitteilung des Beschlusses des Kirchenrates richten sich nach §§ 14–16.
@@ -207,7 +221,16 @@ aufgehoben.
 § 22. Diese Verordnung ist auf die im Zeitpunkt ihres Inkraft- Hängige
 tretens hängigen Gesuche um Errichtung oder Verlängerung einer Gesuche
 Ergänzungspfarrstelle anwendbar.
-§ 23. Diese Verordnung tritt nach der Genehmigung durch die Inkrafttreten
+1. 4. 14 - 84
+
+5
+
+181.421
+Inkrafttreten
+
+Verordnung über die Ergänzungspfarrstellen
+
+§ 23. Diese Verordnung tritt nach der Genehmigung durch die
 Kirchensynode2 auf den vom Kirchenrat bestimmten Zeitpunkt in
 Kraft3.
 
@@ -217,8 +240,8 @@ OS 66, 339; Begründung siehe ABl 2011, 378.
 Von der Kirchensynode genehmigt am 15. Juni 2010.
 3 Inkrafttreten: 1. Juli 2011.
 4 LS 181.10.
+5 Fassung gemäss B vom 10. Juli 2013 (OS 69, 101; ABl 2013-07-26). In Kraft seit
+1. April 2014.
 2
 
-1. 7. 11 - 73
-
-5
+6
