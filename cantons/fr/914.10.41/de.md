@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "914.10.41"
 title: "Verordnung über die Sömmerungsbedingungen"
 lang: "de"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/26441/de"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/26442/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5776"
 format: "pdf"
 ---
 
 914.10.41
 Verordnung
-vom 26. März 2013
+vom 18. März 2014
 
 über die Sömmerungsbedingungen
 Der Staatsrat des Kantons Freiburg
@@ -34,29 +34,21 @@ den Schutz von Tieren beim internationalen Transport;
 gestützt auf das Tierschutzgesetz des Bundes vom 16. Dezember 2005
 (TSchG) und die dazugehörige Tierschutzverordnung vom 23. April 2008
 (TSchV);
-gestützt auf das Gesetz vom 2. November 2006 über die Hundehaltung
-(HHG);
 gestützt auf die Entscheidung 2001/672/EG vom 20. August 2001 mit
 besonderen Regeln für die Bewegungen von Rindern im Fall des Auftriebs
 auf die Sommerweide in Berggebieten;
 gestützt auf die Verordnung des Bundes vom 18. April 2007 über die Ein-,
 Durch- und Ausfuhr von Tieren und Tierprodukten (EDAV);
+gestützt auf die Empfehlungen des Bundesamtes für Lebensmittelsicherheit
+und Veterinärwesen BLV vom 4. Februar 2014 zur Harmonisierung der
+kantonalen Sömmerungsvorschriften;
 
 1
 
-Sömmerungsbedingungen – V
-
 914.10.41
 
-gestützt auf die Empfehlungen des Bundesamtes für Veterinärwesen vom
-30.
-Januar
-2013
-zur
-Harmonisierung
-der
-kantonalen
-Sömmerungsvorschriften;
+Sömmerungsbedingungen – V
+
 gestützt auf die Stellungnahme des Amtes für Lebensmittelsicherheit und
 Veterinärwesen (LSVW);
 auf Antrag der Direktion der Institutionen und der Land- und
@@ -90,12 +82,23 @@ der Sömmerung.
 1
 
 Art. 2
+
 Aufzeichnungspflicht für Tierarzneimittel
-1
+
 Werden Tierarzneimittel, für die nach der TAMV eine
 Aufzeichnungspflicht gilt, Nutztieren auf der Alp verabreicht, so müssen in
 einem Behandlungsjournal die folgenden Angaben aufgezeichnet werden:
+1
+
 a) das Datum der ersten und der letzten Anwendung;
+b) die Kennzeichnung der behandelten Tiere
+beispielsweise die Ohrmarke;
+
+oder
+
+Tiergruppe,
+
+c) die therapeutische Indikation;
 
 2
 
@@ -103,16 +106,6 @@ a) das Datum der ersten und der letzten Anwendung;
 
 Sömmerungsbedingungen – V
 
-b) die Kennzeichnung der behandelten
-beispielsweise die Ohrmarke;
-
-Tiere
-
-oder
-
-Tiergruppe,
-
-c) die therapeutische Indikation;
 d) der Handelsname des Tierarzneimittels;
 e) die Menge;
 f) die Absetzfristen;
@@ -153,25 +146,21 @@ d) Ziegen aus nicht als CAE-frei anerkannten Beständen.
 Alpfahrt noch nicht abgeschlossen sind, dürfen nicht aufgeführt werden.
 3 Schweine müssen getrennt von Tieren der Rindergattung gehalten werden.
 
+Art. 4
+Sömmerung in anderen Kantonen
+Viehhalter, die Tiere auf ausserkantonalen Alpen und Weiden sömmern
+wollen, müssen sich selber nach den dort geltenden Bestimmungen
+erkundigen.
 3
 
 Sömmerungsbedingungen – V
 
 914.10.41
 
-Art. 4
-Sömmerung in anderen Kantonen
-Viehhalter, die Tiere auf ausserkantonalen Alpen und Weiden sömmern
-wollen, müssen sich selber nach den dort geltenden Bestimmungen
-erkundigen.
 Art. 5
-
 Weiden, Ställe und Futtervorrat
-
 1 Die Weiden müssen mit Zäunen versehen werden, die ein Ausbrechen der
-
 Tiere verunmöglichen.
-
 2 Die Zäune müssen stets in Stand gehalten werden.
 3 Die Ställe müssen vor der Ankunft der Tiere gesäubert und desinfiziert
 
@@ -213,23 +202,21 @@ Aufgaben gemäss der Gesetzgebung in diesem Bereich.
 2. KAPITEL
 Tierverkehrskontrolle
 Art. 7
-
 Allgemeines
-
 Für die Sömmerung gelten alle Gesetze, Verordnungen und Weisungen wie
 für den übrigen Tierverkehr.
-4
-
-Sömmerungsbedingungen – V
-
-914.10.41
-
 Art. 8
 
 Aufgaben des für den Sömmerungsbetrieb verantwortlichen
 Tierhalters
 1 Jeder Sömmerungsbetrieb muss einen verantwortlichen Tierhalter
 bezeichnen. Der verantwortliche Tierhalter ist zuständig für folgende Punkte:
+4
+
+Sömmerungsbedingungen – V
+
+914.10.41
+
 a) Er muss am Tag der Auffuhr von den Tierhaltern die vorgeschriebenen
 Begleitdokumente, Tierlisten und Zeugnisse einziehen.
 b) Er muss ein Tierverzeichnis gemäss Artikel 8 der TSV erstellen. Das
@@ -253,22 +240,24 @@ zurück.
 2 Die Anzahl Tiere darf die für die jeweilige Alp zugelassene Anzahl
 Normalstösse (NST) nicht überschreiten.
 Art. 9
-
 Begleitdokument – Tierliste
-
-Klauentiere dürfen nur mit einem Begleitdokument versehen in einen
+1 Klauentiere dürfen nur mit einem Begleitdokument versehen in einen
 anderen Betrieb transportiert werden.
 2 Werden mehrere Tiere transportiert, können diese auf einer Tierliste
 aufgeführt werden.
 3 Eine Tierliste kann nur zusammen mit einem Begleitdokument verwendet
 werden.
-1
-
 Art. 10
 
 Melden von Tierbewegungen an die TVD
 
 a) Tiere der Rindergattung:
+Sämtliche Zu- und Abgänge von Tieren der Rindergattung zu und von
+den
+Sömmerungsbetrieben,
+Hirtenbetrieben,
+Gemeinschaftsweidebetrieben und zur Sömmerung im Ausland müssen
+an die Tierverkehrsdatenbank (TVD) über das Portal www.agate.ch
 
 5
 
@@ -276,12 +265,6 @@ Sömmerungsbedingungen – V
 
 914.10.41
 
-Sämtliche Zu- und Abgänge von Tieren der Rindergattung zu und von
-den
-Sömmerungsbetrieben,
-Hirtenbetrieben,
-Gemeinschaftsweidebetrieben und zur Sömmerung im Ausland müssen
-an die Tierverkehrsdatenbank (TVD) über das Portal www.agate.ch
 gemeldet werden. Die Informationen der TVD zu den verschiedenen
 Meldearten und -möglichkeiten sind zu beachten.
 b) Tiere der Schweinegattung:
@@ -298,40 +281,37 @@ auch die Identifikationsnummern der Tiere (UELN) gemeldet werden.
 3. KAPITEL
 Schutzmassnahmen
 Art. 11
+
 Verwerfen vor der Sömmerung
+
 Tiere, die verworfen haben und deren sanitarische Kontrollen zur Zeit der
 Alpfahrt noch nicht abgeschlossen sind, dürfen nicht aufgeführt werden.
 Art. 12
+
 Rauschbrandimpfung bei Rindern
-1 Die Schutzimpfung gegen den Rauschbrand ist für die Tiere der
+
+Die Schutzimpfung gegen den Rauschbrand ist für die Tiere der
 Rindergattung, die auf Weiden im Kanton gesömmert werden, fakultativ,
 für Weiden mit erhöhtem Risiko jedoch sehr empfohlen.
 2 Ungeimpfte Tiere, die wegen Rauschbrand verenden, werden von der
 Nutztierversicherungsanstalt (Sanima) nur dann entschädigt, wenn der
 Schadenfall ausserhalb der folgenden Risikogebiete stattgefunden hat:
+1
+
 a) Greyerzbezirk
-– Cerniat: Le Sapallex, La Chia, Lanthermannli, Stöck, Chüersch,
-Hammerboden-du-Milieu,
-Gross-Hammerboden,
-KleinHammerboden, Bösingerhubel, Gros Kapberg, Kapbergli;
-– Charmey: La Chaux-du-Vent, Poyet-Riond, La Chapalleyre,
-Felesinaz-Derrey (Petit-Mont), Tissiniva, Banderettes-Dessous;
-
-6
-
-Sömmerungsbedingungen – V
-
-914.10.41
-
-–
-
-Estavannens: Les Rosys, Sciernes-aux-Bœufs, Lite-Marie, Les
+– Val-de-Charmey: Le Sapallex, La Chia, Lanthermannli, Stöck,
+Chüersch, Hammerboden-du-Milieu, Gross-Hammerboden, KleinHammerboden, Bösingerhubel, Gros Kapberg, Kapbergli, La
+Chaux-du-Vent, Poyet-Riond, La Chapalleyre, Felesinaz-Derrey
+(Petit-Mont), Tissiniva, Banderettes-Dessous;
+– Estavannens: Les Rosys, Sciernes-aux-Bœufs, Lite-Marie, Les
 Murs-Blancs, Le Bourgoz, Le Leyti, La Foreyre, Le Vajux,
 Vacheresse;
-
 –
 
 Gruyères: Les Groins;
+6
+
+Sömmerungsbedingungen – V
 
 –
 
@@ -344,6 +324,8 @@ La Roche: Brunisholzena;
 –
 
 Villarvolard: La Guille;
+
+914.10.41
 
 b) Sensebezirk
 – Plaffeien: Birchera, Oberer Krautboden, Mittlerer Krautboden,
@@ -384,9 +366,11 @@ Dasselkrankheit bei Rindern
 1 Es ist untersagt, von der Dasselkrankheit befallene Rinder im Kanton zu
 
 sömmern.
-2 Die Rinder mit sichtbaren Anzeichen von Dasselkrankheit sind
+Die Rinder mit sichtbaren Anzeichen von Dasselkrankheit sind
 unverzüglich von der Sömmerung auszuschliessen und dem Kantonstierarzt
 zu melden.
+2
+
 Art. 14
 
 Aborte bei Rindern während der Alpung
@@ -397,6 +381,9 @@ Der während der Sömmerung verantwortliche Tierhalter muss jeden
 Abort von Tieren der Rindergattung dem Kontrolltierarzt melden. Gemäss
 Artikel 129 TSV müssen Föten, Nachgeburten und das Blut der Mutter auf
 Brucella abortus, Coxiella burnetii, Infektiöse bovine Rhinotracheitis
+(IBR)/Infektiöse pustulöse Vulvovaginitis (serologisch) und Bovine
+Virusdiarrhöe (BVD) untersucht werden. Totgeburten müssen ebenfalls auf
+BVD untersucht werden.
 2
 
 7
@@ -405,10 +392,8 @@ Sömmerungsbedingungen – V
 
 914.10.41
 
-(IBR)/Infektiöse pustulöse Vulvovaginitis (serologisch) und Bovine
-Virusdiarrhöe (BVD) untersucht werden. Totgeburten müssen ebenfalls auf
-BVD untersucht werden.
 3 Tiere mit Anzeichen von Verwerfen oder Tiere, die bereits verworfen
+
 haben, müssen sofort von der Herde abgesondert werden. Sie müssen so
 lange von der Herde abgesondert bleiben, bis die tierärztlichen
 Untersuchungen abgeschlossen sind.
@@ -424,28 +409,36 @@ insbesondere die Laboruntersuchungen, die Vernichtung des Fötus und der
 Nachgeburt und die Desinfektion. Die Tierarzt- und Laborkosten werden
 von der Sanima übernommen.
 Art. 15
+
 Bovine Virusdiarrhöe (BVD)
-In Hirten-, Sömmerungs- und Gemeinschaftsweidebetrieben im Sinne der
-Artikel 7–9 LBV, in denen Rinder aus verschiedenen Tierhaltungen
-gehalten werden oder Kontakt zu Rindern anderer Tierhaltungen möglich
-ist, müssen folgende Punkte beachtet werden:
-a) Hirten-, Sömmerungs- und Gemeinschaftsweidebetriebe, die unter
+
+In Sömmerungs- und Gemeinschaftsweidebetrieben im Sinne der Artikel 7–
+9 LBV, in denen Rinder aus verschiedenen Tierhaltungen gehalten werden
+oder Kontakt zu Rindern anderer Tierhaltungen möglich ist, müssen
+folgende Punkte beachtet werden:
+a) Es dürfen nur Rinder verbracht werden, die keiner Sperre unterliegen.
+Es wird den für die Sömmerung verantwortlichen Tierhaltern
+empfohlen, den BVD-Status der Tiere aus der Tierverkehrsdatenbank
+zu kontrollieren.
+b) Sömmerungsund
+Gemeinschaftsweidebetriebe,
+die
+unter
 Verbringungssperre stehende trächtige Tiere aufnehmen, müssen durch
 die für die Sömmerung verantwortlichen Tierhalter dem Amt für
 Lebensmittelsicherheit und Veterinärwesen (LSVW), Chemin de la
-Madeleine 1, 1763 Granges-Paccot, bis zum 10. April 2013 gemeldet
+Madeleine 1, 1763 Granges-Paccot, bis zum 15. April 2014 gemeldet
 werden.
-b) Alle Tierbesitzer, die Tiere auf Sömmerungsbetriebe gemäss Buchstabe
+c) Alle Tierbesitzer, die Tiere auf Sömmerungsbetriebe gemäss Buchstabe
 c verbringen, müssen von den für die Sömmerung verantwortlichen
 Tierhaltern darüber informiert werden, dass verbringungsgesperrte
 Tiere aufgenommen werden und dass ein erhöhtes Risiko besteht.
-c) Die unter Verbringungssperre stehenden trächtigen Tiere müssen von
+d) Die unter Verbringungssperre stehenden trächtigen Tiere müssen von
 einem roten Begleitdokument, auf dem die Belegungsdaten eingetragen
 sind, begleitet sein.
-d) Am Ende der Trächtigkeit stehende Tiere müssen zum Abkalben vom
+e) Am Ende der Trächtigkeit stehende Tiere müssen zum Abkalben vom
 Rest der Herde isoliert oder in den Ursprungsbetrieb zurückgeführt
 werden.
-
 8
 
 Sömmerungsbedingungen – V
@@ -563,7 +556,7 @@ TVD.
 zolltechnischer Kontrolle. Der Tierbesitzer muss sich beim Zoll über die
 entsprechenden Vorschriften und Abläufe orientieren.
 6 Aufgrund der nachgeführten bilateralen Verträge erhebt der Schweizer Zoll
-keine «veterinärtechnischen» Gebühren mehr im Auftrag des BVET.
+keine «veterinärtechnischen» Gebühren mehr im Auftrag des BLV.
 7 Der Tierhalter muss sich schriftlich verpflichten, jeden Kontakt seiner Tiere
 mit Tieren aus dem Nachbarland sowohl dem LSVW als auch den
 Veterinärbehörden im Ausland unverzüglich zu melden und die
@@ -573,7 +566,7 @@ Art. 20
 Massnahmen am Bestimmungsort im Ausland
 
 1 Die Tiere dürfen keinen Kontakt mit ausländischen Herden haben.
-
+2
 Die Tiere werden am Bestimmungsort von den zuständigen
 Veterinärbehörden unverzüglich amtstierärztlich kontrolliert. Der Tierhalter
 muss die ausländischen Behörden rechtzeitig über die Ankunft der Tiere
@@ -598,7 +591,6 @@ geplante Rückkehr zu informieren.
 5
 Die Gesundheitsbescheinigung für die vom Grenzweidegang
 zurückkehrenden Rinder muss folgende Angaben enthalten:
-2
 
 a) das Datum des Abtransportes;
 b) die Anzahl der Rinder und ihre Kennzeichnung (Ohrmarke);
@@ -640,8 +632,11 @@ sobald eine entsprechende TRACES-Meldung vorliegt.
 1
 
 2 Der Tierhalter meldet der TVD den Zugang von Tieren der Rindergattung.
-3 In begründeten Fällen kann der Kantonstierarzt IBR- oder andere
+
+In begründeten Fällen kann der Kantonstierarzt IBR- oder andere
 Untersuchungen anordnen.
+
+3
 
 Art. 22
 
@@ -677,13 +672,13 @@ Sömmerungsbedingungen – V
 
 Art. 25
 Aufhebung bisherigen Rechts
-Die Verordnung vom 3. April 2012 über die Sömmerungsbedingungen
+Die Verordnung vom 26. März 2013 über die Sömmerungsbedingungen
 (SGF 914.10.41) wird aufgehoben.
 Art. 26
 
 Inkrafttreten
 
-1 Diese Verordnung tritt am 1. April 2013 in Kraft.
+1 Diese Verordnung tritt am 1. April 2014 in Kraft.
 2 Sie wird den Oberämtern, den Tierärzten, dem Verantwortlichen des
 Sömmerungsgebiets, den für die Alpkreise zuständigen örtlichen
 Landwirtschaftsverantwortlichen,
