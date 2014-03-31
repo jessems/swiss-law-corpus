@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/211.1/versions/4067/show_as_json"
+version: "2014-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/211.1/versions/4286/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15678"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches
 
-Vom 04.04.1954 (Stand 01.01.2013)
+Vom 04.04.1954 (Stand 01.04.2014)
 
 Der Kantonsrat von Solothurn
 
@@ -1725,19 +1725,15 @@ beschliesst:
 - b) die Kosten für die Nachführung der amtlichen Vermessung trägt jene Person oder Behörde, die sie verursacht, soweit diese bestimmbar ist;
 - c) die nach Abzug der Bundesbeiträge verbleibenden übrigen Kosten der amtlichen Vermessung trägt der Kanton.
 
-<sup>3</sup> Der Regierungsrat regelt die Vermarkung und die amtliche Vermessung, die Erstellung des Basisplans, die Vermarkung der Hoheitsgrenzen, die Nachführung der amtlichen Vermessung und die geografischen Namen in einer Verordnung. Er kann auch die Zuständigkeiten und Verfahren regeln.\*
+<sup>3</sup> Der Regierungsrat regelt die Vermarkung und die amtliche Vermessung, die Erstellung des Basisplans, die Vermarkung der Hoheitsgrenzen, die Nachführung der amtlichen Vermessung und die geografischen Namen in einer Verordnung. Er kann auch die Zuständigkeiten und Verfahren regeln. Er kann den Nachführungsgeometer oder die Nachführungsgeometerin als Vermessungsbehörde bezeichnen, welche über Einsprachen gegen die amtliche Vermessung entscheidet. Gegen solche Entscheide kann beim zuständigen Departement Beschwerde erhoben werden.\*
 
 <sup>4</sup> Der Regierungsrat kann die Ausführung von Arbeiten der amtlichen Vermessung patentierten und im Geometerregister eingetragenen Ingenieur-Geometerinnen und Ingenieur-Geometern sowie qualifizierten Vermessungsfachleuten übertragen.\*
 
 <sup>5</sup> Der Nachführungsgeometer kann die Rechnung für Kosten und Kostenvorschuss für gesetzlich vorgeschriebene Arbeiten als Verfügung erlassen. Gegen die Verfügung kann beim zuständigen Departement Beschwerde erhoben werden. Rechtskräftige Verfügungen des Nachführungsgeometers stehen vollstreckbaren gerichtlichen Urteilen gleich; der Nachführungsgeometer kann hierfür das gesetzliche Pfandrecht nach § 283 litera a geltend machen.\*
 
-<sup>6</sup> Die Abgabe von Auszügen, Auswertungen und Daten der amtlichen Vermessung erfolgt gegen Entgelt für den bei der Aufbereitung anfallenden Aufwand. Für die Beglaubigung wird zusätzlich eine vom Regierungsrat durch Verordnung festgelegte Gebühr erhoben. Im Übrigen sind Zugang, Nutzung und Weitergabe der Daten der amtlichen Vermessung frei.\*
+<sup>6</sup> …\*
 
-###### § 250<sup>bis</sup>\* C<sup>bis</sup>. Geoinformation
-
-<sup>1</sup> Der Regierungsrat regelt die Erhebung, den Unterhalt, die Speicherung und die Ausgabe von geografischen Informationen in einer Verordnung. Er regelt die Abgabe von geografischen Informationen gegen Entgelt für den bei der Aufbereitung anfallenden Aufwand. Im Übrigen sind Zugang, Nutzung und Weitergabe von geografischen Informationen frei.
-
-<sup>2</sup> Er erlässt eine Verordnung über die Führung des Katasters der öffentlich-rechtlichen Eigentumsbeschränkungen.
+###### § 250<sup>bis</sup>\* …
 
 ###### § 251 D. Nachbarrecht I. Bauten Art. 686 ZGB 1. Grenzabstand a) Neubauten
 
@@ -3146,6 +3142,9 @@ GS 79, 186
 | 25.01.2012 | 01.01.2013 | § 196 Abs. 1 | geändert | GS 2012, 8 |
 | 25.01.2012 | 01.01.2013 | § 205 Abs. 2 | geändert | GS 2012, 8 |
 | 25.01.2012 | 01.01.2013 | § 365 | aufgehoben | GS 2012, 8 |
+| 03.07.2013 | 01.04.2014 | § 250 Abs. 3 | geändert | GS 2013, 28 |
+| 03.07.2013 | 01.04.2014 | § 250 Abs. 6 | aufgehoben | GS 2013, 28 |
+| 03.07.2013 | 01.04.2014 | § 250<sup>bis</sup> | aufgehoben | GS 2013, 28 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -3617,10 +3616,13 @@ GS 79, 186
 | § 250 Abs. 2 | 10.12.2008 | 01.07.2009 | geändert | - |
 | § 250 Abs. 2<sup>bis</sup> | 10.12.2008 | 01.07.2009 | eingefügt | - |
 | § 250 Abs. 3 | 10.12.2008 | 01.07.2009 | geändert | - |
+| § 250 Abs. 3 | 03.07.2013 | 01.04.2014 | geändert | GS 2013, 28 |
 | § 250 Abs. 4 | 10.12.2008 | 01.07.2009 | geändert | - |
 | § 250 Abs. 5 | 04.05.1997 | 01.07.1997 | eingefügt | - |
 | § 250 Abs. 6 | 10.12.2008 | 01.07.2009 | eingefügt | - |
+| § 250 Abs. 6 | 03.07.2013 | 01.04.2014 | aufgehoben | GS 2013, 28 |
 | § 250<sup>bis</sup> | 10.12.2008 | 01.07.2009 | eingefügt | - |
+| § 250<sup>bis</sup> | 03.07.2013 | 01.04.2014 | aufgehoben | GS 2013, 28 |
 | § 252 | 03.12.1978 | 01.07.1979 | aufgehoben | - |
 | § 257 Abs. 1 | 05.04.1981 | 01.01.1982 | geändert | - |
 | § 257 Abs. 2 | 20.05.1979 | 01.01.1980 | geändert | - |
