@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.218"
 title: "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen"
 lang: "de"
-version: "2013-04-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/4203/show_as_json"
+version: "2014-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/4292/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15438"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen
 
-Vom 25.05.2004 (Stand 01.04.2013)
+Vom 25.05.2004 (Stand 01.04.2014)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -62,7 +62,9 @@ beschliesst:
   -  Gesetzgebung über die Rechte am Wasser;
   -  Strassengesetz und Einführungsgesetz zum Bundesgesetz über die Nationalstrassen;
   -  Umweltschutzgesetzgebung;
-  -  Verordnung über den Strassenverkehr.
+  -  Verordnung über den Strassenverkehr;
+  -  Verfügungen in Anwendung von § 5 Verordnung über die Schifffahrt[^3];
+  -  Verfügungen in Anwendung von § 4 Verordnung über den Strassenverkehr[^4].
 - b)\* vom Departementssekretär oder von der Departementssekretärin
   -  Leistungsvereinbarungen mit Unternehmen des öffentlichen Verkehrs;
   -  Verfügungen nach § 30 Absatz 2 Buchstabe b des Submissionsgesetzes.
@@ -71,7 +73,9 @@ beschliesst:
 - d)\* …
 - e)\* vom Chef des Amtes für Denkmalpflege und Archäologie:
   -  Verwendung von Mitteln für Beiträge an Restaurierungen und der damit verbundenen Bauuntersuchungen und Dokumentationen historischer Kulturdenkmäler bis 20’000 Franken, sofern der festgelegte Betrag vom Empfänger oder von der Empfängerin nicht bestritten wird. Ist der Betrag bestritten, so entscheidet der Regierungsrat;
-  -  Verfügungen nach der Verordnung über den Bevölkerungsschutz und den Zivilschutz[^3] im Bereich des Kulturgüterschutzes.
+  -  Verfügungen nach der Verordnung über den Bevölkerungsschutz und den Zivilschutz[^5] im Bereich des Kulturgüterschutzes.
+- f)\* vom Leiter oder von der Leiterin, vom stellvertretenden Leiter oder von der stellvertretenden Leiterin oder vom Verwaltungsjuristen oder von der Verwaltungsjuristin der Administrativmassnahmen im Strassenverkehr:
+  -  Verfügungen in Anwendung von § 8 Verordnung über den Strassenverkehr[^6].
 
 ### 2.2.2. Geschäftskreis des Departementes des Innern
 
@@ -143,20 +147,22 @@ beschliesst:
   -  Vollstreckungen;
   -  die Hundehaltung.
 - k)\* …
-- l) vom Chef oder von der Chefin des Amtes für öffentliche Sicherheit:
+- l)\* vom Chef oder von der Chefin des Migrationsamtes:
   -  die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
   -  die den einzelnen Leitern oder Leiterinnen der Abteilungen des Amtes zugewiesenen Verrichtungen;
-  -  Verfügungen in Anwendung von § 5 Verordnung über die Schifffahrt[^4];
-  -  Verfügungen in Anwendung von § 4 Verordnung über den Strassenverkehr;
-  -  Verfügungen in Anwendung von § 45 - 48 Gesetz über die Kantonspolizei (Bewilligungen für Privatdetektive und private Sicherheitsunternehmen[^5]);
-  -  Verfügungen in Anwendung von § 3 ff. Verordnung über das Filmwesen[^6].
   -  …
+  -  …
+  -  …
+  -  …
+  -  …
+- l<sup>bis</sup>)\* von den Leitern oder Leiterinnen der Abteilungen und vom Leiter oder von der Leiterin Rechtsdienst des Migrationsamtes
+  -  Verfügungen nach der Gesetzgebung über die Ausländerinnen und Ausländer und nach der Asylgesetzgebung;
+  -  Verfügungen nach der Gesetzgebung über die Ausweise für Schweizerische Staatsangehörige.
+- l<sup>ter</sup>)\* vom Verwaltungsjuristen oder von der Verwaltungsjuristin des Migrationsamtes
+  -  Verfügungen nach der Gesetzgebung über die Ausländerinnen und Ausländer.
 - m)\* …
-- n)\* vom Leiter oder von der Leiterin, vom stellvertretenden Leiter oder von der stellvertretenden Leiterin oder vom Verwaltungsjuristen oder von der Verwaltungsjuristin der Administrativmassnahmen im Strassenverkehr:
-  -  Verfügungen in Anwendung von § 8 Verordnung über den Strassenverkehr[^7].
-- o)\* vom Leiter oder von der Leiterin, dem Stellvertreter oder der Stellvertreterin, dem Dienststellenleiter oder der Dienststellenleiterin der Abteilung Migration und Schweizer Ausweise, Verfügungen nach dem:
-  -  Bundesgesetz über die Ausländerinnen und Ausländer und dem Asylgesetz;
-  -  Bundesgesetz über die Ausweise für Schweizerische Staatsangehörige.
+- n)\* …
+- o)\* …
 - p)\* vom Chef oder von der Chefin Amt für Justizvollzug
   -  die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
   -  Verfügungen in Anwendung von § 3 Buchstabe a Gesetz über den Vollzug von Freiheitsstrafen;
@@ -165,6 +171,8 @@ beschliesst:
   -  Strafanträge wegen Sachbeschädigung.
 - r)\* vom Kommandanten oder von der Kommandantin, vom Leiter oder von der Leiterin der Sicherheitsabteilung, vom Leiter oder von der Leiterin der Kriminalabteilung oder vom Leiter oder von der Leiterin der Kommandoabteilung der Polizei Kanton Solothurn
   -  Strafanträge wegen Sachbeschädigung.
+- s)\* vom Leiter oder von der Leiterin Rechtsdienst der Polizei Kanton Solothurn
+  -  Bewilligungen für private Sicherheitsdienstleistungen.
 
 ### 2.2.3. Geschäftskreis des Departementes für Bildung und Kultur
 
@@ -210,6 +218,10 @@ beschliesst:
   -  Genehmigung von Steuerreglementen der Gemeinden.
 - d)\* vom Leiter oder von der Leiterin der Erlassabteilung oder vom Departementsekretär oder von der Departementssekretärin:
   -  Erlass von Steuern und Gebühren.
+- e)\* vom Chef oder von der Chefin des Amtes für Finanzen
+  -  Verfügungen zur Rückforderung der unentgeltlichen Rechtspflege.
+- f)\* vom Amtsschreiberei-Inspektor oder der Amtsschreiberei-Inspektorin
+  -  die Verzichtserklärung, gegen die Erteilung von Bewilligungen der kantonalen Bewilligungsbehörde gemäss Artikel 83 Absatz 3 Bundesgesetz über das bäuerliche Bodenrecht[^7] beim Verwaltungsgericht Beschwerde zu erheben.
 
 ### 2.2.5. Geschäftskreis des Volkswirtschaftsdepartementes
 
@@ -223,9 +235,10 @@ beschliesst:
   -  Verfügungen nach der Bundesgesetzgebung über die Energie;
   -  …
   -  Verfügungen nach der Gesetzgebung über das Militär und den Bevölkerungsschutz mit Ausnahme des Bereichs Kulturgüterschutz;
-  -  Verfügungen in Anwendung von § 4 Absatz 7 der Verordnung über den Ladenschluss[^8].
+  -  Verfügungen in Anwendung von § 4 Absatz 7 der Verordnung über den Ladenschluss[^8];
+  -  Verfügungen nach der Einführungsverordnung zum Bundesgesetz über den Konsumkredit[^9].
 - b)\* vom Departementssekretär oder von der Departementssekretärin oder vom Chef oder von der Chefin Amt für Wald, Jagd und Fischerei:
-  -  Verfügungen nach der Wald-, Jagd- und Fischereigesetzgebung.
+  -  Verfügungen nach der Wald-, Jagd- und Fischereigesetzgebung. Verfügungen nach der Jagd- und Fischereigesetzgebung können auch vom Leiter oder von der Leiterin der Abteilung Jagd und Fischerei unterzeichnet werden.
 - c)\* vom Chef oder von der Chefin Amt für Wald, Jagd und Fischerei oder vom Kantonsoberförster oder von der Kantonsoberförsterin oder vom Kreisförster oder von der Kreisförsterin:
   -  Verfügungen nach § 16 Absatz 3 der Verordnung über die Abfälle.
 - d)\* vom Departementssekretär oder von der Departementssekretärin, vom Amtsvorsteher oder von der Amtsvorsteherin:
@@ -233,7 +246,7 @@ beschliesst:
   -  Verfügungen nach der Landwirtschaftsgesetzgebung.
 - e)\* vom Kantonstierarzt oder von der Kantonstierärztin:
   -  Erteilung der Viehhandelspatente;
-  -  Erteilung der Fähigkeitsausweise für Tierpfleger und Tierpflegerinnen;
+  -  …
   -  Erteilung der Fähigkeitsausweise für Bieneninspektoren und Bieneninspektorinnen;
   -  Wahl der Schätzungsexperten und Schätzungsexpertinnen;
   -  Wahl der Bieneninspektoren und Bieneninspektorinnen.
@@ -262,13 +275,13 @@ beschliesst:
   -  Bewilligungen nach § 10 Absatz 2 des Anwaltsgesetzes;
   -  Verfügungen über die Entbindung von Notaren von der Schweigepflicht.
 - d) Verfügungen nach der Verordnung über die juristische Grundausbildung;
-- e)\* Verfügungen nach der Übergangsverordnung zum Verfahren bei medizinischer Staatshaftung.
+- e)\* Verfügungen über Schadenersatzbegehren aus medizinischer Staatshaftung nach § 19<sup>ter</sup> Absatz 2 des Spitalgesetzes.
 
 # 3. Schlussbestimmungen
 
 ###### § 8
 
-<sup>1</sup> Diese Verordnung tritt am 1. August 2004 in Kraft und ersetzt die Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen vom 18. Dezember 1995[^9]. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
+<sup>1</sup> Diese Verordnung tritt am 1. August 2004 in Kraft und ersetzt die Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen vom 18. Dezember 1995[^10]. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
 
 Die Einspruchsfrist ist am 12. August 2004 unbenutzt abgelaufen.
 
@@ -402,6 +415,27 @@ GS 99, 156
 | 18.12.2012 | 01.04.2013 | § 5 Abs. 1, b) | geändert | GS 2012, 87 |
 | 06.05.2013 | 01.01.2012 | § 4 Abs. 1, l), 7. | aufgehoben | GS 2013, 13 |
 | 06.05.2013 | 01.01.2012 | § 7 Abs. 1, a), 6. | eingefügt | GS 2013, 13 |
+| 14.01.2014 | 01.04.2014 | § 3 Abs. 1, a), 7. | geändert | GS 2014, 1 |
+| 14.01.2014 | 01.04.2014 | § 3 Abs. 1, a), 8. | eingefügt | GS 2014, 1 |
+| 14.01.2014 | 01.04.2014 | § 3 Abs. 1, a), 9. | eingefügt | GS 2014, 1 |
+| 14.01.2014 | 01.04.2014 | § 3 Abs. 1, f) | eingefügt | GS 2014, 1 |
+| 14.01.2014 | 01.04.2014 | § 4 Abs. 1, l) | geändert | GS 2014, 1 |
+| 14.01.2014 | 01.04.2014 | § 4 Abs. 1, l), 3. | aufgehoben | GS 2014, 1 |
+| 14.01.2014 | 01.04.2014 | § 4 Abs. 1, l), 4. | aufgehoben | GS 2014, 1 |
+| 14.01.2014 | 01.04.2014 | § 4 Abs. 1, l), 5. | aufgehoben | GS 2014, 1 |
+| 14.01.2014 | 01.04.2014 | § 4 Abs. 1, l), 6. | aufgehoben | GS 2014, 1 |
+| 14.01.2014 | 01.04.2014 | § 4 Abs. 1, l<sup>bis</sup>) | eingefügt | GS 2014, 1 |
+| 14.01.2014 | 01.04.2014 | § 4 Abs. 1, l<sup>ter</sup>) | eingefügt | GS 2014, 1 |
+| 14.01.2014 | 01.04.2014 | § 4 Abs. 1, n) | aufgehoben | GS 2014, 1 |
+| 14.01.2014 | 01.04.2014 | § 4 Abs. 1, o) | aufgehoben | GS 2014, 1 |
+| 14.01.2014 | 01.04.2014 | § 4 Abs. 1, s) | eingefügt | GS 2014, 1 |
+| 14.01.2014 | 01.04.2014 | § 6 Abs. 1, e) | eingefügt | GS 2014, 1 |
+| 14.01.2014 | 01.04.2014 | § 6 Abs. 1, f) | eingefügt | GS 2014, 1 |
+| 14.01.2014 | 01.04.2014 | § 7 Abs. 1, a), 6. | geändert | GS 2014, 1 |
+| 14.01.2014 | 01.04.2014 | § 7 Abs. 1, a), 7. | eingefügt | GS 2014, 1 |
+| 14.01.2014 | 01.04.2014 | § 7 Abs. 1, b), 1. | geändert | GS 2014, 1 |
+| 14.01.2014 | 01.04.2014 | § 7 Abs. 1, e), 2. | aufgehoben | GS 2014, 1 |
+| 14.01.2014 | 01.04.2014 | § 7<sup>bis</sup> Abs. 1, e) | geändert | GS 2014, 1 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -410,10 +444,14 @@ GS 99, 156
 | Erlass | 25.05.2004 | 01.08.2004 | Erstfassung | GS 99, 156 |
 | § 2 Abs. 1, b), 2. | 01.04.2008 | 01.08.2008 | geändert | - |
 | § 3 Abs. 1, a), 7. | 05.04.2011 | 01.07.2011 | eingefügt | GS 2011,12 |
+| § 3 Abs. 1, a), 7. | 14.01.2014 | 01.04.2014 | geändert | GS 2014, 1 |
+| § 3 Abs. 1, a), 8. | 14.01.2014 | 01.04.2014 | eingefügt | GS 2014, 1 |
+| § 3 Abs. 1, a), 9. | 14.01.2014 | 01.04.2014 | eingefügt | GS 2014, 1 |
 | § 3 Abs. 1, b) | 28.09.2010 | 01.01.2011 | geändert | - |
 | § 3 Abs. 1, d) | 28.09.2010 | 01.01.2011 | aufgehoben | - |
 | § 3 Abs. 1, e) | 07.06.2011 | 01.08.2011 | geändert | GS 2011, 25 |
 | § 3 Abs. 1, e), 2. | 07.06.2011 | 01.08.2011 | eingefügt | GS 2011, 25 |
+| § 3 Abs. 1, f) | 14.01.2014 | 01.04.2014 | eingefügt | GS 2014, 1 |
 | § 4 Abs. 1, a), 1. | 01.04.2008 | 01.08.2008 | geändert | - |
 | § 4 Abs. 1, a), 1<sup>bis</sup>. | 17.01.2012 | 01.04.2012 | eingefügt | GS 2012, 1 |
 | § 4 Abs. 1, a), 6. | 21.09.2010 | 01.01.2011 | eingefügt | - |
@@ -469,23 +507,33 @@ GS 99, 156
 | § 4 Abs. 1, j), 4. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 4 Abs. 1, j), 5. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 4 Abs. 1, k) | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
+| § 4 Abs. 1, l) | 14.01.2014 | 01.04.2014 | geändert | GS 2014, 1 |
 | § 4 Abs. 1, l), 3. | 21.09.2010 | 01.01.2011 | eingefügt | - |
+| § 4 Abs. 1, l), 3. | 14.01.2014 | 01.04.2014 | aufgehoben | GS 2014, 1 |
 | § 4 Abs. 1, l), 4. | 21.09.2010 | 01.01.2011 | eingefügt | - |
 | § 4 Abs. 1, l), 4. | 05.04.2011 | 01.07.2011 | geändert | GS 2011,12 |
+| § 4 Abs. 1, l), 4. | 14.01.2014 | 01.04.2014 | aufgehoben | GS 2014, 1 |
 | § 4 Abs. 1, l), 5. | 21.09.2010 | 01.01.2011 | eingefügt | - |
+| § 4 Abs. 1, l), 5. | 14.01.2014 | 01.04.2014 | aufgehoben | GS 2014, 1 |
 | § 4 Abs. 1, l), 6. | 21.09.2010 | 01.01.2011 | eingefügt | - |
+| § 4 Abs. 1, l), 6. | 14.01.2014 | 01.04.2014 | aufgehoben | GS 2014, 1 |
 | § 4 Abs. 1, l), 7. | 21.09.2010 | 01.01.2011 | eingefügt | - |
 | § 4 Abs. 1, l), 7. | 06.05.2013 | 01.01.2012 | aufgehoben | GS 2013, 13 |
+| § 4 Abs. 1, l<sup>bis</sup>) | 14.01.2014 | 01.04.2014 | eingefügt | GS 2014, 1 |
+| § 4 Abs. 1, l<sup>ter</sup>) | 14.01.2014 | 01.04.2014 | eingefügt | GS 2014, 1 |
 | § 4 Abs. 1, m) | 21.09.2010 | 01.01.2011 | aufgehoben | - |
 | § 4 Abs. 1, n) | 13.12.2011 | 01.04.2012 | geändert | GS 2011, 66 |
+| § 4 Abs. 1, n) | 14.01.2014 | 01.04.2014 | aufgehoben | GS 2014, 1 |
 | § 4 Abs. 1, n), 1. | 13.12.2011 | 01.04.2012 | geändert | GS 2011, 66 |
 | § 4 Abs. 1, o) | 17.01.2012 | 01.04.2012 | geändert | GS 2012, 1 |
+| § 4 Abs. 1, o) | 14.01.2014 | 01.04.2014 | aufgehoben | GS 2014, 1 |
 | § 4 Abs. 1, o), 1. | 17.01.2012 | 01.04.2012 | geändert | GS 2012, 1 |
 | § 4 Abs. 1, o), 2. | 17.01.2012 | 01.04.2012 | geändert | GS 2012, 1 |
 | § 4 Abs. 1, p) | 21.09.2010 | 01.01.2011 | eingefügt | - |
 | § 4 Abs. 1, p), 3. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 4 Abs. 1, q) | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 4 Abs. 1, r) | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
+| § 4 Abs. 1, s) | 14.01.2014 | 01.04.2014 | eingefügt | GS 2014, 1 |
 | § 5 Abs. 1, a) | 01.04.2008 | 01.08.2008 | aufgehoben | - |
 | § 5 Abs. 1, a<sup>bis</sup>) | 18.12.2012 | 01.04.2013 | eingefügt | GS 2012, 87 |
 | § 5 Abs. 1, b) | 06.06.2006 | 01.08.2006 | geändert | - |
@@ -512,30 +560,38 @@ GS 99, 156
 | § 6 Abs. 1, b) | 01.04.2008 | 01.08.2008 | aufgehoben | - |
 | § 6 Abs. 1, c) | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 6 Abs. 1, d) | 01.04.2008 | 01.08.2008 | geändert | - |
+| § 6 Abs. 1, e) | 14.01.2014 | 01.04.2014 | eingefügt | GS 2014, 1 |
+| § 6 Abs. 1, f) | 14.01.2014 | 01.04.2014 | eingefügt | GS 2014, 1 |
 | § 7 Abs. 1, a), 1. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 7 Abs. 1, a), 2. | 25.09.2012 | 01.01.2013 | geändert | GS 2012, 68 |
 | § 7 Abs. 1, a), 4. | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
 | § 7 Abs. 1, a), 5. | 06.06.2006 | 01.08.2006 | eingefügt | - |
 | § 7 Abs. 1, a), 5. | 07.06.2011 | 01.08.2011 | geändert | GS 2011, 25 |
 | § 7 Abs. 1, a), 6. | 06.05.2013 | 01.01.2012 | eingefügt | GS 2013, 13 |
+| § 7 Abs. 1, a), 6. | 14.01.2014 | 01.04.2014 | geändert | GS 2014, 1 |
+| § 7 Abs. 1, a), 7. | 14.01.2014 | 01.04.2014 | eingefügt | GS 2014, 1 |
 | § 7 Abs. 1, b) | 06.06.2006 | 01.08.2006 | geändert | - |
 | § 7 Abs. 1, b) | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 7 Abs. 1, b), 1. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 7 Abs. 1, b), 1. | 14.01.2014 | 01.04.2014 | geändert | GS 2014, 1 |
 | § 7 Abs. 1, c) | 06.06.2006 | 01.08.2006 | geändert | - |
 | § 7 Abs. 1, d) | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 7 Abs. 1, e) | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 7 Abs. 1, e), 2. | 14.01.2014 | 01.04.2014 | aufgehoben | GS 2014, 1 |
 | § 7 Abs. 1, g), 2. | 06.06.2006 | 01.08.2006 | geändert | - |
 | § 7 Abs. 1, g), 3. | 06.06.2006 | 01.08.2006 | eingefügt | - |
 | Titel 2.2.6. | 28.09.2010 | 01.01.2011 | eingefügt | - |
 | § 7<sup>bis</sup> | 28.09.2010 | 01.01.2011 | eingefügt | - |
 | § 7<sup>bis</sup> Abs. 1, e) | 21.03.2011 | 01.01.2011 | eingefügt | GS 2011,11 |
+| § 7<sup>bis</sup> Abs. 1, e) | 14.01.2014 | 01.04.2014 | geändert | GS 2014, 1 |
 
 [^1]: BGS 111.1.
 [^2]: BGS 122.111.
-[^3]: BGS 531.2.
-[^4]: BGS 736.12.
-[^5]: BGS 511.11.
-[^6]: BGS 434.54.
-[^7]: BGS 733.11.
+[^3]: BGS 736.12.
+[^4]: BGS 733.11.
+[^5]: BGS 531.2.
+[^6]: BGS 733.11.
+[^7]: SR 211.412.11.
 [^8]: BGS 513.431.
-[^9]: GS 93, 734 (BGS 122.218).
+[^9]: BGS 944.11.
+[^10]: GS 93, 734 (BGS 122.218).
