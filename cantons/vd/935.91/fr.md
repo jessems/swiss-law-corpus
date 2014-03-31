@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "935.91"
 title: "CONCORDAT sur les entreprises de sécurité"
 lang: "fr"
-version: "2004-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2d535250-9a34-48df-b62f-b951bcab250c/html"
+version: "2014-04-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/98481300-7214-4113-8a6a-5f01fc6a97da/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32153"
 format: "portal-html"
 ---
@@ -29,12 +29,14 @@ décrète
 
 <sup>1</sup> Sont parties au concordat les cantons qui déclarent leur adhésion.
 
-###### Art. 2 Buts[^1]
+###### Art. 2 But[^1]
 
 <sup>1</sup> Le présent concordat a pour buts:
 
 - a. de fixer des règles communes régissant l'activité des entreprises de sécurité et de leurs agents;
 - b. d'assurer la validité intercantonale des autorisations accordées par les cantons.
+
+<sup>2</sup> L'article 5 est réservé.
 
 ###### Art. 3 Réserve des législations fédérale et cantonale
 
@@ -44,31 +46,39 @@ décrète
 
 ###### Art. 4 En général[^2]
 
-<sup>1</sup> Le présent concordat régit les activités suivantes exercées à titre principal ou accessoire soit par du personnel soit au moyen d'installations adéquates :
+<sup>1</sup> Le présent concordat régit les activités suivantes, exercées, sur le domaine public ou sur le domaine privé, à titre principal ou accessoire, rémunérées ou non, soit par du personnel, soit au moyen d'installations adéquates (notamment centrales d'alarmes) :
 
 - a. la surveillance ou la garde de biens mobiliers ou immobiliers ;
 - b. la protection des personnes ;
 - c. le transport de sécurité de biens ou de valeurs.
 
-###### Art. 5 Exceptions[^3]
+<sup>2</sup> Il ne régit que les activités pratiquées par des entreprises de sécurité pour des tiers, sous contrat de mandat. L'article 5 est réservé.
 
-<sup>1</sup> Les tâches de protection et de surveillance exercées par le personnel engagé par une personne physique ou morale au seul profit de celle-ci n'entrent pas dans le champ d'application du présent concordat. Il en va de même pour les tâches exercées par les membres de la personne morale elle-même.
+###### Art. 5 Extension[^3]
 
-<sup>2</sup> Les cantons sont compétents pour soumettre au présent concordat les activités visées à l'alinéa 1.
+<sup>1</sup> Par extension, sont soumises au présent concordat les tâches de protection et de surveillance exercées, sous contrat de travail, par les employés engagés par un employeur (personne physique ou morale), dans les établissements publics et les commerces. La Commission concordataire précise les endroits concernés.
+
+<sup>2</sup> Les employeurs visés par l'alinéa 1 doivent obtenir une autorisation d'engager du personnel conformément aux articles 9 et 10a par le canton où l'activité s'exerce. Les dispositions des articles 10a, 10b, 11, alinéa 1, 11a, 12, 12a, alinéas 1, 2 et 3, 13, 14, 14a, 15, 15a, 16, alinéas 1 et 2, 17, 18, 22, 23 et 24 s'appliquent par analogie aux employeurs et aux employés visés par le présent article.
+
+<sup>3</sup> Les cantons sont en outre compétents pour soumettre au concordat :
+
+- a. La protection et la surveillance exercée, sous contrat de travail, par les employés engagés par un employeur dans des stades ou des autres lieux où sont exercées des activités sportives ;
+- b. La recherche de renseignements effectuée sous contrat de mandat (recherche de renseignements commerciaux ou privés).
 
 ###### Art. 6 Définitions[^4]
 
 <sup>1</sup> Au sens du présent concordat, on entend par :
 
-- a. entreprise de sécurité, toute entreprise, quelle qu'en soit la forme juridique, employant ou non du personnel, et exerçant une activité soumise au présent concordat ;
-- b. agent de sécurité, toute personne physique chargée, comme membre d'une entreprise de sécurité, d'assurer des activités de surveillance, de protection ou des transports de sécurité ;
+- a. entreprise de sécurité, toute entreprise, quelle qu'en soit la forme juridique (entreprise individuelle, personne morale, …), employant ou non du personnel et pratiquant sous contrat de mandat des activités soumises au présent concordat ;
+- abis. responsable d'entreprise celui qui, à titre individuel ou comme responsable désigné par une personne morale, exploite une entreprise de sécurité, en la forme commerciale ou non. Le responsable doit avoir les pouvoirs de représenter et d'engager l'entreprise auprès des agents de sécurité, des clients et des autorités. La Commission concordataire précise les exigences en la matière ;
+- b. agent de sécurité, toute personne physique chargée, à titre principal ou accessoire, d'une façon rémunérée ou non, employée comme membre d'une entreprise de sécurité, d'assurer des activités de surveillance, de protection ou des transports de sécurité ;
 - c. chef de succursale, la personne responsable d'un secteur d'activité géographiquement décentralisé de l'entreprise de sécurité, pour autant qu'elle dispose de compétences étendues dans la direction dudit secteur et dans la conduite des collaborateurs qui lui sont subordonnés.
 
 # Chapitre III Autorisation
 
 ###### Art. 7 Principes[^5]
 
-<sup>1</sup> Une autorisation est nécessaire pour :
+<sup>1</sup> Une autorisation préalable est nécessaire pour :
 
 - a. exploiter une entreprise de sécurité ou une succursale de celle-ci dans les cantons concordataires et engager du personnel à cet effet ;
 - b. exercer, sur le territoire des cantons concordataires, une activité visée à l'article 4 du présent concordat ;
@@ -76,50 +86,58 @@ décrète
 
 <sup>2</sup> Elle est délivrée par l'autorité compétente du canton où l'entreprise a son siège ou, dans le cas de l'article 10, par l'autorité du canton où l'activité s'exerce ou, si plusieurs cantons sont concernés, par l'autorité compétente du canton qui assume le secrétariat de la Commission concordataire.
 
-<sup>3</sup> L'entreprise constituée en personne morale doit désigner un responsable auquel elle confère les pouvoirs pour la représenter et l'engager auprès des tiers. Celui-ci doit être en situation de pouvoir exercer ses responsabilités.
+<sup>2bis</sup> L'autorité compétente peut exiger en tout temps que l'entreprise de sécurité s'inscrive au Registre du commerce.
 
-###### Art. 8 Conditions[^6] – a) autorisation d'exploiter
+<sup>3</sup> L'entreprise constituée en personne morale doit désigner un responsable auquel elle confère les pouvoirs pour la représenter. Ce responsable doit être en situation de pouvoir exercer ses responsabilités et avoir la signature sociale individuelle ; une signature collective à deux est possible, pour autant qu'une signature individuelle n'existe pas.
 
-<sup>1</sup> L'autorisation d'exploiter ne peut être accordée que si le responsable :
+###### Art. 8 Conditions[^6] – a) Autorisation d'exploiter
+
+<sup>1</sup> L'autorisation d'exploiter ne peut être accordée à l'entreprise de sécurité que si le responsable :
 
 - a. est de nationalité suisse, ressortissant d'un Etat membre de l'Union européenne ou de l'Association européenne de libre-échange ou, pour les ressortissants d'autres Etats étrangers, titulaire d'un permis d'établissement ;
 - b. a l'exercice des droits civils ;
 - c. est solvable ou ne fait pas l'objet d'actes de défaut de biens définitifs ;
-- d. offre, par ses antécédents, par son caractère et son comportement, toute garantie d'honorabilité concernant la sphère d'activité envisagée. La Commission concordataire édicte des directives à cet égard ;
-- e. est assuré en responsabilité civile à concurrence d'un montant de couverture de trois millions de francs au minimum ;
-- f. a subi avec succès l'examen portant sur la connaissance de la législation applicable en la matière.
+- d. offre, par ses antécédents, par son caractère et son comportement, toute garantie d'honorabilité concernant la sphère d'activité envisagée. La Commission concordataire édicte une directive fixant les exigences à cet égard ; elle tient essentiellement compte de la gravité des actes commis précédemment à la requête d'autorisation, des circonstances subjectives de ces actes et du temps écoulé depuis ceux-ci ;
+- e. ...
+- f. a subi avec succès l'examen de responsable d'entreprise portant sur la connaissance de la législation applicable en la matière.
 
-<sup>2</sup> L'examen est organisé par le canton de siège de l'entreprise ou de sa succursale. Ses modalités sont réglées par la commission concordataire.
+<sup>1bis</sup> En outre, elle ne peut être accordée que si l'entreprise de sécurité :
 
-###### Art. 9 b) autorisation d'engager du personnel[^7]
+- a. n'est pas en faillite ;
+- b. offre toute garantie concernant le respect, par ses organes, des dispositions concordataires et des dispositions du droit fédéral applicables à l'entreprise et à ses agents (cf. art. 15 à 21) ;
+- c. est assurée en responsabilité civile, à concurrence d'un montant de couverture de 5 millions de francs au minimum.
+
+<sup>2</sup> L'examen est organisé par le canton de siège de l'entreprise ou de sa succursale. Son contenu et ses modalités sont fixés par une directive de la commission concordataire.
+
+###### Art. 9 b) Autorisation d'engager du personnel[^7]
 
 <sup>1</sup> L'autorisation d'engager du personnel n'est accordée que si l'agent de sécurité ou le chef de succursale :
 
 - a. est de nationalité suisse, ressortissant d'un Etat membre de l'Union européenne ou de l'Association européenne de libre-échange ou, pour les ressortissants d'autres Etats étrangers, titulaire d'un permis d'établissement ou d'un permis de séjour depuis deux ans au moins ;
 - b. a l'exercice des droits civils ;
-- c. offre, par ses antécédents, par son caractère et son comportement, toute garantie d'honorabilité concernant la sphère d'activité envisagée. La Commission concordataire édicte des directives à cet égard ;
-- d. est solvable ou ne fait pas fait l'objet d'actes de défaut de biens définitifs.
+- c. est solvable ou ne fait pas l'objet d'actes de défaut de biens définitifs ;
+- d. offre, par ses antécédents, par son caractère et son comportement, toute garantie d'honorabilité concernant la sphère d'activité envisagée. La commission concordataire édicte une directive à cet égard (cf. art. 8, al. 1, let. d, 2e phr.) ;
 
 <sup>2</sup> En outre, le chef de succursale doit avoir subi avec succès l'examen prévu à l'article 8, alinéa 1, lettre f.
 
-###### Art. 10 c) autorisation d'exercer[^8]
+###### Art. 10 c) Autorisation d'exercer[^8]
 
-<sup>1</sup> Les responsables et les agents des entreprises de sécurité qui n'ont ni siège ni succursale dans l'un des cantons concordataires ne peuvent y exercer une activité qu'après autorisation délivrée aux conditions de l'article 9 du présent concordat.
+<sup>1</sup> Les agents des entreprises de sécurité qui n'ont ni siège, ni succursale dans l'un des cantons concordataires ne peuvent y exercer une activité qu'après autorisation délivrée aux conditions des articles 9 et 10a du présent concordat. Si l'entreprise pratique en tout ou en majeure partie dans les cantons concordataires, le chef de l'entreprise, ou un responsable désigné par celui-ci, doit en outre remplir les conditions prévues par l'article 8, alinéa 1 du présent concordat.
 
 <sup>2</sup> La demande est présentée par l'entreprise de sécurité.
 
-<sup>3</sup> L'autorité compétente examine l'équivalence des autorisations qui ne sont pas délivrées par les cantons concordataires. Elle détermine, au vu des attestations produites, si les requérants doivent à nouveau démontrer la réalisation des conditions personnelles des autorisations.
+<sup>3</sup> L'autorité compétente examine l'équivalence des autorisations qui ne sont pas délivrées par les cantons concordataires. Elle détermine, au vu des attestations produites, si les requérants doivent à nouveau démontrer la réalisation des conditions personnelles des autorisations. Les modalités de la reconnaissance sont fixées par une directive de la Commission concordataire.
 
-###### Art. 10a d) autorisation d'utiliser un chien[^9]
+###### Art. 10a d) Autorisation d'utiliser un chien[^9]
 
-<sup>1</sup> Les agents de sécurité qui utilisent des chiens pour l'exécution des activités régies par le concordat doivent être au bénéfice d'une autorisation délivrée à cet effet.
+<sup>1</sup> Les agents de sécurité qui utilisent des chiens pour l'exécution des activités régies par le concordat doivent être au bénéfice d'une autorisation délivrée à cet effet. L'autorisation est valable deux ans ; elle est renouvelable sur demande du titulaire.
 
 <sup>2</sup> L'autorisation n'est accordée que si, par un test d'aptitudes, il est démontré que:
 
 - a. le maître-chien est apte à conduire son chien;
 - b. le chien utilisé est formé à exercer les activités régies par le concordat.
 
-<sup>3</sup> Le test d'aptitudes est organisé par le canton de siège de l'entreprise ou de sa succursale. Ses modalités sont réglées par la Commission concordataire.
+<sup>3</sup> Le test d'aptitudes est organisé par le canton de siège de l'entreprise ou de sa succursale. Ses modalités sont réglées par la Commission concordataire. Le contenu et les modalités de ce test sont fixés par une directive de la Commission concordataire.
 
 <sup>4</sup> L'autorité compétente examine l'équivalence des éventuelles attestations d'aptitudes ou autorisations déjà délivrées au maître-chien. Elle détermine, au vu des attestations produites, si les requérants doivent à nouveau passer, en tout ou en partie, le test d'aptitudes.
 
@@ -133,67 +151,126 @@ décrète
 
 <sup>4</sup> L'autorité compétente peut suspendre la procédure si la décision dépend de l'issue d'une procédure pénale concernant le requérant.
 
-###### Art. 11 Communications[^11] – a) des entreprises de sécurité
+<sup>5</sup> Elle peut exiger le paiement des émoluments préalablement au traitement de la requête d'autorisation.
 
-<sup>1</sup> Les entreprises de sécurité communiquent immédiatement aux autorités cantonales compétentes toute modification de l'état de leur personnel ainsi que tout fait pouvant justifier le retrait d'une autorisation.
+###### Art. 11 Communications[^11] – a) Des entreprises de sécurité
+
+<sup>1</sup> Les entreprises de sécurité communiquent immédiatement aux autorités cantonales compétentes :
+
+- a. la cessation d'activité des responsables d'entreprises, des chefs de succursales et des agents de sécurité ;
+- b. la perte, le vol, la destruction ou la détérioration des cartes de légitimation ;
+- c. tout fait pouvant justifier une mesure administrative ;
+- d. toute modification de leurs coordonnées et de leur organisation.
 
 <sup>2</sup> L'exploitation d'une succursale dans un canton concordataire doit être annoncée à l'autorité du canton où elle se situe.
 
-###### Art. 11a b) des autorités cantonales[^12]
+###### Art. 11a b) Des autorités cantonales[^12]
 
 <sup>1</sup> Les autorités judiciaires des cantons concordataires communiquent aux autorités cantonales compétentes, sous une forme appropriée, les décisions et jugements pénaux rendus, ainsi que toute information sur la procédure pénale en cours concernant les personnes soumises au présent concordat.
 
 <sup>2</sup> Les autorités cantonales compétentes ont accès aux données de police, conservées par les polices des cantons concordataires, concernant les personnes soumises au présent concordat.
 
+<sup>2bis</sup> Toutes les autres autorités doivent, sur requête des autorités compétentes, donner à celles-ci toutes les informations en leur possession, nécessaires pour l'application du présent concordat.
+
 <sup>3</sup> Les données concernées sont celles dont l'autorité compétente a besoin pour l'accomplissement de sa tâche.
 
-###### Art. 12 Validité des décisions[^13]
+###### Art. 11b c) Des tiers[^13]
 
-<sup>1</sup> L'autorisation accordée par une autorité compétente est valable dans l'ensemble des cantons concordataires. Elle est valable quatre ans et renouvelable sur demande du titulaire.
+<sup>1</sup> Les tiers doivent, sur requête des autorités compétentes, donner à celles-ci toutes les informations en leur possession, nécessaires pour l'application du présent concordat.
 
-<sup>2</sup> L'autorité compétente peut, s'il s'agit d'une manifestation déterminée, accorder pour les agents de sécurité une autorisation limitée dans le temps. Dans ce cas, aucune carte de légitimation n'est délivrée et un émolument réduit est perçu.
+<sup>2</sup> Ils ne peuvent refuser de donner des renseignements que s'ils sont légalement dispensés de témoigner.
 
-<sup>3</sup> Les décisions de refus ou de retrait d'autorisations ainsi que les autres mesures prises par les autorités compétentes des cantons concordataires ont force de chose décidée ou jugée dans tous les cantons concordataires.
+###### Art. 12 Validité des décisions[^14] – a) Généralités
+
+<sup>1</sup> L'autorisation accordée par une autorité compétente est valable dans l'ensemble des cantons concordataires.
+
+<sup>2</sup> Les décisions de refus ou de retrait ainsi que les autres mesures prises par les autorités compétentes des cantons concordataires ont force de chose décidée ou jugée dans tous les cantons concordataires.
+
+<sup>3</sup> L'autorité compétente peut assortir sa décision de charges destinées à assurer le respect de la législation concernant les entreprises de sécurité.
 
 <sup>4</sup> L'autorité compétente peut assortir sa décision de charges destinées à assurer le respect de la législation concernant les entreprises de sécurité.
 
-###### Art. 13 Mesures administratives[^14]
+###### Art. 12a b) Durée et renouvellement[^15]
 
-<sup>1</sup> L'autorité qui a accordé l'autorisation doit la retirer lorsque les conditions prévues aux articles 8, 9 et 10a ne sont plus remplies ou lorsque son titulaire contrevient gravement ou à de réitérées reprises aux dispositions du présent concordat ou de la législation cantonale d'application.
+<sup>1</sup> L'autorisation est en principe valable quatre ans ; l'article 10a, alinéa 1, 2e phrase est réservé. L'autorité compétente peut prévoir une durée moins longue si les circonstances le justifient.
 
-<sup>2</sup> L'autorisation est en outre retirée lorsqu'elle cesse d'être utilisée ou lorsqu'il n'en est pas fait usage dans les six mois à compter de sa délivrance.
+<sup>2</sup> L'autorisation est renouvelable sur requête ; celle-ci doit être déposée au moins 2 mois avant la date d'échéance de l'autorisation. L'autorité compétente n'entre pas en matière si l'entreprise de sécurité a un arriéré d'émoluments.
 
-<sup>3</sup> L'autorité peut également prononcer un avertissement ou une suspension de l'autorisation de un à six mois.
+<sup>3</sup> L'autorité compétente peut, s'il s'agit d'une manifestation déterminée, accorder pour les agents de sécurité une autorisation limitée dans le temps. Dans ce cas, aucune carte de légitimation n'est délivrée et un émolument réduit est perçu. La requête doit être déposée au plus tard 2 semaines avant la manifestation.
 
-<sup>4</sup> Demeurent réservées les mesures provisionnelles, notamment la suspension de l'autorisation ou l'interdiction de pratiquer, que peut prendre l'autorité décisionnelle compétente ou l'autorité du canton où s'exerce l'activité lorsque l'entreprise ou l'un de ses agents viole gravement la loi ou le concordat.
+<sup>4</sup> En cas de renouvellement d'une autorisation d'exploiter, le chef d'entreprise n'a pas à repasser l'examen concordataire, sauf si les circonstances démontrent que la personne autorisée ne maîtrise plus les connaissances requises ; une décision spéciale est prise à cet égard par l'autorité compétente.
 
-###### Art. 14 Collaboration intercantonale[^15]
+###### Art. 13 Mesures administratives[^16]
+
+<sup>1</sup> L'autorité qui a accordé la décision doit la retirer :
+
+- a. lorsque les conditions de son octroi, prévues aux articles 8, 9, 10 et 10a ne sont plus remplies ;
+- b. lorsque les charges y relatives, prévues à l'article 12, alinéa 3, ne sont plus remplies ;
+- c. lorsque l'autorisation cesse d'être utilisée ou lorsqu'il n'en est pas fait usage dans les six mois à compter de sa délivrance.
+
+<sup>2</sup> Elle peut retirer l'autorisation lorsque son titulaire ou l'agent concerné contrevient aux dispositions du présent concordat, de ses directives d'application ou de la législation cantonale applicable.
+
+<sup>3</sup> L'autorité peut également, dans les cas visés à l'alinéa 2 :
+
+- a. prononcer un avertissement ;
+- b. suspendre l'autorisation pour une durée de un à six mois ;
+- c. prononcer une amende administrative d'un montant maximum de 60'000 francs ; l'amende peut être cumulée avec les sanctions prévues aux lettres a et b.
+
+<sup>4</sup> Les dispositions pénales prévues à l'article 22 du présent concordat sont réservées.
+
+<sup>5</sup> Demeurent réservées les mesures provisionnelles, notamment la suspension de l'autorisation ou l'interdiction de pratiquer, que peut prendre l'autorité décisionnelle compétente ou l'autorité du canton où s'exerce l'activité lorsque l'entreprise ou l'un de ses agents viole gravement la loi ou le concordat.
+
+###### Art. 14 Collaboration intercantonale[^17]
 
 <sup>1</sup> Les autorités compétentes des cantons concordataires dans lesquels pratiquent des agents ou une entreprise de sécurité communiquent à l'autorité compétente pour prendre des mesures tout fait pouvant entraîner le refus ou le retrait de l'autorisation ainsi que toutes les décisions prises à leur égard en vertu du droit cantonal.
 
-<sup>1bis</sup> Les décisions de refus ou de retrait d'autorisations sont communiquées, sous une forme appropriée, aux autorités compétentes des autres cantons concordataires.
+<sup>1bis</sup> Les décisions de refus ou de mesures administratives prises sont communiquées, sous une forme appropriée, aux autorités compétentes des autres cantons concordataires.
 
-<sup>2</sup> Les dispositions cantonales relatives à la protection des données personnelles et à l'échange d'informations[^16] s'appliquent pour le surplus.
+<sup>2</sup> Les dispositions cantonales relatives à la protection des données personnelles et à l'échange d'informations[^18] s'appliquent pour le surplus.
 
-###### Art. 14a Contrôles[^17]
+###### Art. 14a Contrôles[^19]
 
-<sup>1</sup> L'autorité compétente peut en tout temps faire procéder à des contrôles dans les locaux des centrales d'alarme afin d'y vérifier l'application du présent concordat.
+<sup>1</sup> L'autorité compétente peut en tout temps faire procéder à des contrôles dans les locaux des entreprises de sécurité, de leurs succursales et de leurs centrales d'alarme afin d'y vérifier l'application du présent concordat et de ses directives.
+
+<sup>2</sup> Elle peut à cet égard collaborer avec d'autres autorités chargées du respect des prescriptions du droit fédéral applicables aux entreprises de sécurité.
+
+<sup>3</sup> Au besoin, les contrôles peuvent être effectués avec l'aide de la force publique.
 
 # Chapitre IV Obligations des entreprises et des agents de sécurité
 
-###### Art. 15 Respect de la législation[^18]
+###### Art. 15 Respect de la législation[^20]
 
-<sup>1</sup> Les entreprises de sécurité et leur personnel doivent exercer leur activité dans le respect de la législation.
+<sup>1</sup> Les entreprises de sécurité et leur personnel administratif ou opérationnel doivent exercer leur activité dans le respect de la législation. Par législation, l'on entend notamment les dispositions concordataires, les dispositions de la législation cantonale d'application, les dispositions de la législation fédérale et cantonale régissant les assurances sociales et les étrangers, ainsi que les dispositions de la convention collective de travail pour la branche de la sécurité.
 
-<sup>2</sup> En particulier, le recours à la force doit être limité à la légitime défense et à l'état de nécessité au sens du Code pénal suisse.
+<sup>2</sup> Le recours à la force doit être limité à la légitime défense et à l'état de nécessité.
 
 <sup>3</sup> Toute personne soumise au présent concordat a l'interdiction d'accepter des missions dont l'exécution l'expose à enfreindre la législation.
 
-###### Art. 15a Formation continue des agents[^19]
+###### Art. 15a Formation continue[^21]
 
-<sup>1</sup> Les entreprises de sécurité garantissent à leur personnel des cours de sensibilisation à la profession en cours d'emploi.
+<sup>1</sup> Les entreprises de sécurité ont l'obligation de prodiguer à leur agent une formation initiale avant la prise d'emploi et une formation continue en cours d'emploi. Ces formations sont certifiées par des tests écrits passés sous la responsabilité des chefs d'entreprise.
 
-###### Art. 16 Rapports avec l'autorité[^20] – a) collaboration
+<sup>2</sup> Les entreprises de sécurité doivent confier des tâches de sécurité uniquement aux agents de sécurité suffisamment formés conformément à l'alinéa 1.
+
+<sup>3</sup> La Commission concordataire édicte une directive fixant le contenu, les modalités et le contrôle de ces formations. Elle peut prendre l'avis d'organismes privés offrant des formations en la matière.
+
+###### Art. 15b Sous-traitance[^22]
+
+<sup>1</sup> Les entreprises de sécurité peuvent sous-traiter des tâches de protection et de surveillance à d'autres entreprises de sécurité.
+
+<sup>2</sup> La sous-traitance n'est admissible qu'aux conditions suivantes :
+
+- a. le mandant y a donné son autorisation (cf. art. 398, al. 3 CO) ;
+- b. le contrat de sous-mandat est passé en la forme écrite ;
+- c. les entreprises et les agents concernés sont autorisés conformément au présent concordat.
+
+###### Art. 15c Etat de l'effectif[^23]
+
+<sup>1</sup> Les entreprises de sécurité doivent tenir à jour la liste des personnes soumises au présent concordat (responsable d'entreprise, chefs de succursales, agents de sécurité).
+
+<sup>2</sup> Cette obligation concerne au moins les noms, les prénoms, la date de naissance, le domicile, les permis de port d'armes délivrés et les chiens utilisés par les agents.
+
+###### Art. 16 Rapports avec l'autorité[^24] – a) collaboration
 
 <sup>1</sup> Toute personne soumise au présent concordat a l'interdiction d'entraver l'action des autorités et des organes de police.
 
@@ -205,11 +282,13 @@ décrète
 
 <sup>1</sup> Les personnes soumises au présent concordat ont l'obligation de dénoncer sans délai à l'autorité pénale compétente tout fait pouvant constituer un crime ou un délit poursuivi d'office qui parviendrait à leur connaissance.
 
-###### Art. 18 Légitimation et publicité[^21]
+###### Art. 18 Légitimation et publicité[^25]
 
-<sup>1</sup> Les personnes exerçant leur activité en dehors des locaux de l'entreprise doivent être munies d'une carte de légitimation, délivrée par l'autorité compétente, exposant le dispositif de l'autorisation. L'article 12, alinéa 2 est réservé.
+<sup>1</sup> Les personnes exerçant leur activité en dehors des locaux de l'entreprise doivent être munies d'une carte de légitimation, délivrée par l'autorité compétente, exposant le dispositif de l'autorisation. L'article 12a, alinéa 3 est réservé.
 
-<sup>2</sup> Les personnes concernées présentent ce document sur réquisition de la police ou de tout intéressé.
+<sup>2</sup> Les personnes concernées présentent ce document sur simple réquisition de la police ou de toute personne avec laquelle elles entrent en contact dans le cadre de leurs tâches de sécurité.
+
+<sup>2bis</sup> Les entreprises de sécurité doivent restituer aux autorités compétentes les cartes de légitimation de leurs agents en cas de cessation définitive de l'activité de ceux-ci.
 
 <sup>3</sup> Les cartes de visite, le matériel de correspondance et la publicité commerciale ne doivent pas faire naître l'idée qu'une fonction officielle est exercée.
 
@@ -235,18 +314,24 @@ décrète
 
 # Chapitre V Dispostions pénales et administratives
 
-###### Art. 22 Contraventions[^22]
+###### Art. 22 Contraventions[^26]
 
-<sup>1</sup> Est passible des arrêts ou de l'amende celui qui :
+<sup>1</sup> Est passible de l'amende celui qui :
 
-- a. pratique, emploie du personnel ou utilise un chien, sans être au bénéfice d'une autorisation ;
-- b. contrevient aux dispositions des articles 11, 15a, 16, 17, 18, 19, 20 et 21, alinéa 2.
+- a. pratique, comme agent de sécurité, comme chef de succursale ou comme responsable d'entreprise, sans y être autorisé en application des articles 8, 9 ou 10 ;
+- b. utilise un chien sans être au bénéfice d'une autorisation en application de l'article 10a ;
+- c. emploie, en sa qualité de responsable d'entreprise, des personnes ou des chiens non autorisés ;
+- d. contrevient aux dispositions des articles 11, 15, 15a, 15b, 15c, 16, 17, 18, 19, 20 et 21, alinéa 2.
 
-<sup>2</sup> Les dispositions du Code pénal suisse relatives aux contraventions sont applicables au présent concordat. La négligence, la tentative et la complicité sont toutefois punissables.
+<sup>2</sup> L'amende pénale (cf. al. 1, let. d) ne peut être cumulée avec l'amende administrative prévue à l'article 13, alinéa 3, lettre c.
 
-###### Art. 23 Procédure[^23]
+<sup>3</sup> Les dispositions du Code pénal suisse relatives aux contraventions sont applicables au présent concordat. Toutefois la négligence, la tentative et la complicité sont punissables et l'action pénale se prescrit pour cinq ans.
 
-<sup>1</sup> Les cantons poursuivent et jugent les infractions conformément à leur droit interne.
+<sup>4</sup> Les dispositions pénales prévues par la législation spéciale fédérale ainsi que les dispositions de l'article 13 sont réservées.
+
+###### Art. 23 Procédure[^27]
+
+<sup>1</sup> Les cantons poursuivent et jugent les infractions conformément au Code de procédure pénale suisse et à leur droit interne.
 
 <sup>2</sup> Les dispositions du droit fédéral relatives au for et à l'entraide judiciaire sont applicables par analogie.
 
@@ -264,9 +349,9 @@ décrète
 - b. désigner les autorités compétentes;
 - c. fixer les émoluments, les voies de droit et la procédure de recours.
 
-###### Art. 26 Organe directeur[^24]
+###### Art. 26 Organe directeur[^28]
 
-<sup>1</sup> La Conférence des chefs des Départements de police de Suisse romande (ci-après : la Conférence) est l'organe directeur du présent concordat. Elle désigne les membres d'une commission concordataire.
+<sup>1</sup> La Conférence latine des chefs des Départements de justice et police, cas échéant complétée par les représentants d'autres cantons parties (ci-après : la Conférence), est l'organe directeur du présent concordat. Elle désigne les membres d'une commission concordataire.
 
 ###### Art. 27 Commission concordataire – a) composition et organisation
 
@@ -274,13 +359,19 @@ décrète
 
 <sup>2</sup> Le secrétariat est assuré par le canton dont provient le président.
 
-###### Art. 28 b) tâches[^25]
+###### Art. 28 b) Tâches[^29]
 
-<sup>1</sup> La Commission concordataire veille à une application uniforme du concordat dans les cantons concordataires. A cet effet, elle prend les directives nécessaires et donne aux autorités compétentes, sur requête, des instructions dans des cas d'espèce.
+<sup>1</sup> La Commission concordataire veille à une application uniforme du concordat dans les cantons concordataires. A cet effet, elle prend les directives nécessaires et donne aux autorités compétentes, sur requête, des instructions dans des cas d'espèce. Le concordat et les directives sont publiés sur le site Internet de la Conférence.
 
 <sup>2</sup> La Commission concordataire informe périodiquement la Conférence et peut lui proposer de nouvelles dispositions ou lui adresser des recommandations concernant les améliorations à apporter au concordat. Elle peut informer les administrés sur les questions liées à l'application du concordat.
 
 <sup>3</sup> La Conférence peut charger la commission concordataire d'effectuer des tâches particulières en relation avec le concordat.
+
+###### Art. 28a c) Droit complémentaire[^30]
+
+<sup>1</sup> La Conférence peut, si le nombre ou l'étendue des cantons parties l'exige, adapter la composition, l'organisation et les tâches de la Commission concordataire.
+
+<sup>2</sup> Elle peut aussi prévoir des commissions concordataires à caractère régional.
 
 # Chapitre VII Dispositions finales et transitoires
 
@@ -292,32 +383,44 @@ décrète
 
 <sup>1</sup> Les entreprises de sécurité existantes et leur personnel ont un délai de huit mois dès l'entrée en vigueur du présent concordat pour se conformer aux articles 8, 9, 10 et 20 du présent concordat.
 
+###### Art. 30a Adaptation au concordat de la CCDJP[^31]
+
+<sup>1</sup> Les modifications du présent concordat, nécessitées par l'entrée en vigueur du concordat du 12 novembre 2010 sur les prestations de sécurité effectuées par des personnes privées, émanant de la Conférence des Directrices et Directeurs des Départements cantonaux de justice et police (ci-après : le concordat de la CCDJP), figurent dans un avenant annexé au présent concordat (Avenant no1).
+
+<sup>2</sup> La Conférence décide de l'entrée en vigueur de tout ou partie des modifications prévues par cet Avenant, en fonction du nombre et de l'importance des cantons ayant adhéré au concordat de la CCDJP.
+
 ###### Art. 31 Dénonciation
 
 <sup>1</sup> Un canton signataire peut dénoncer le concordat moyennant préavis d'un an, pour la fin d'une année. Les autres cantons décident s'il y a lieu de le maintenir en vigueur.
 
-[^1]: Historique: Modif. 2 du 05.10.2012 (Modification tArt; entrée en vigueur au 01.04.2014; Introduction Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 5, Al. 3; entrée en vigueur au 01.04.2014; Introduction Art. 6, Al. 1, abis; entrée en vigueur au 01.04.2014; Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 8, Al. 1bis; entrée en vigueur au 01.04.2014; Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 10b, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 11, Al. 1, a-d; entrée en vigueur au 01.04.2014; Introduction Art. 11a, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 11b; entrée en vigueur au 01.04.2014; Introduction Art. 12a; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 1, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 3, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 14a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15b; entrée en vigueur au 01.04.2014; Introduction Art. 15c; entrée en vigueur au 01.04.2014; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 1, c-d; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 3-4; entrée en vigueur au 01.04.2014; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée; Introduction Art. 28a; entrée en vigueur au 01.04.2014; Introduction Art. 30a; entrée en vigueur au 01.04.2014)
-[^2]: Historique: Modif. 2 du 05.10.2012 (Introduction Art. 2, Al. 2; entrée en vigueur au 01.04.2014; Modification Al. 1; entrée en vigueur au 01.04.2014; Introduction Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 5, Al. 3; entrée en vigueur au 01.04.2014; Introduction Art. 6, Al. 1, abis; entrée en vigueur au 01.04.2014; Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 8, Al. 1bis; entrée en vigueur au 01.04.2014; Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 10b, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 11, Al. 1, a-d; entrée en vigueur au 01.04.2014; Introduction Art. 11a, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 11b; entrée en vigueur au 01.04.2014; Introduction Art. 12a; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 1, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 3, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 14a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15b; entrée en vigueur au 01.04.2014; Introduction Art. 15c; entrée en vigueur au 01.04.2014; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 1, c-d; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 3-4; entrée en vigueur au 01.04.2014; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée; Introduction Art. 28a; entrée en vigueur au 01.04.2014; Introduction Art. 30a; entrée en vigueur au 01.04.2014)
-[^3]: Historique: Modif. 1 du 03.07.2003 (Modification Art. 5; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Introduction Art. 2, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2014; Modification tArt; entrée en vigueur au 01.04.2014; Modification Al. 1-2; entrée en vigueur au 01.04.2014; Introduction Al. 3; entrée en vigueur au 01.04.2014; Introduction Art. 6, Al. 1, abis; entrée en vigueur au 01.04.2014; Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 8, Al. 1bis; entrée en vigueur au 01.04.2014; Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 10b, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 11, Al. 1, a-d; entrée en vigueur au 01.04.2014; Introduction Art. 11a, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 11b; entrée en vigueur au 01.04.2014; Introduction Art. 12a; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 1, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 3, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 14a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15b; entrée en vigueur au 01.04.2014; Introduction Art. 15c; entrée en vigueur au 01.04.2014; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 1, c-d; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 3-4; entrée en vigueur au 01.04.2014; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée; Introduction Art. 28a; entrée en vigueur au 01.04.2014; Introduction Art. 30a; entrée en vigueur au 01.04.2014)
-[^4]: Historique: Modif. 1 du 03.07.2003 (Introduction Al. 1 c; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Introduction Art. 2, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 5, Al. 3; entrée en vigueur au 01.04.2014; Modification Al. 1; entrée en vigueur au 01.04.2014; Modification Al. 1, a; entrée en vigueur au 01.04.2014; Introduction Al. 1, abis; entrée en vigueur au 01.04.2014; Modification Al. 1, b; entrée en vigueur au 01.04.2014; Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 8, Al. 1bis; entrée en vigueur au 01.04.2014; Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 10b, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 11, Al. 1, a-d; entrée en vigueur au 01.04.2014; Introduction Art. 11a, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 11b; entrée en vigueur au 01.04.2014; Introduction Art. 12a; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 1, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 3, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 14a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15b; entrée en vigueur au 01.04.2014; Introduction Art. 15c; entrée en vigueur au 01.04.2014; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 1, c-d; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 3-4; entrée en vigueur au 01.04.2014; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée; Introduction Art. 28a; entrée en vigueur au 01.04.2014; Introduction Art. 30a; entrée en vigueur au 01.04.2014)
-[^5]: Historique: Modif. 1 du 03.07.2003 (Introduction Al. 1 c; entrée en vigueur au 01.07.2004; Modification Al. 2,3; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Introduction Art. 2, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 5, Al. 3; entrée en vigueur au 01.04.2014; Introduction Art. 6, Al. 1, abis; entrée en vigueur au 01.04.2014; Modification Al. 1; entrée en vigueur au 01.04.2014; Introduction Al. 2bis; entrée en vigueur au 01.04.2014; Modification Al. 3; entrée en vigueur au 01.04.2014; Introduction Art. 8, Al. 1bis; entrée en vigueur au 01.04.2014; Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 10b, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 11, Al. 1, a-d; entrée en vigueur au 01.04.2014; Introduction Art. 11a, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 11b; entrée en vigueur au 01.04.2014; Introduction Art. 12a; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 1, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 3, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 14a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15b; entrée en vigueur au 01.04.2014; Introduction Art. 15c; entrée en vigueur au 01.04.2014; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 1, c-d; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 3-4; entrée en vigueur au 01.04.2014; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée; Introduction Art. 28a; entrée en vigueur au 01.04.2014; Introduction Art. 30a; entrée en vigueur au 01.04.2014)
-[^6]: Historique: Modif. 1 du 03.07.2003 (Modification Al. 1 a,c,d,f; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Introduction Art. 2, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 5, Al. 3; entrée en vigueur au 01.04.2014; Introduction Art. 6, Al. 1, abis; entrée en vigueur au 01.04.2014; Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.04.2014; Modification tArt; entrée en vigueur au 01.04.2014; Modification Al. 1; entrée en vigueur au 01.04.2014; Modification Al. 1, d; entrée en vigueur au 01.04.2014; Abrogation Al. 1, e; entrée en vigueur au 01.04.2014; Modification Al. 1, f; entrée en vigueur au 01.04.2014; Introduction Al. 1bis; entrée en vigueur au 01.04.2014; Modification Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 10b, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 11, Al. 1, a-d; entrée en vigueur au 01.04.2014; Introduction Art. 11a, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 11b; entrée en vigueur au 01.04.2014; Introduction Art. 12a; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 1, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 3, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 14a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15b; entrée en vigueur au 01.04.2014; Introduction Art. 15c; entrée en vigueur au 01.04.2014; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 1, c-d; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 3-4; entrée en vigueur au 01.04.2014; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée; Introduction Art. 28a; entrée en vigueur au 01.04.2014; Introduction Art. 30a; entrée en vigueur au 01.04.2014)
-[^7]: Historique: Modif. 1 du 03.07.2003 (Modification Al. 1 a,c,2; entrée en vigueur au 01.07.2004; Introduction Al. 1 d; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Introduction Art. 2, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 5, Al. 3; entrée en vigueur au 01.04.2014; Introduction Art. 6, Al. 1, abis; entrée en vigueur au 01.04.2014; Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 8, Al. 1bis; entrée en vigueur au 01.04.2014; Modification tArt; entrée en vigueur au 01.04.2014; Modification Al. 1; entrée en vigueur au 01.04.2014; Modification Al. 1, c-d; entrée en vigueur au 01.04.2014; Introduction Al. 1, e; entrée en vigueur pas fixée; Introduction Al. 3; entrée en vigueur pas fixée; Introduction Art. 10b, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 11, Al. 1, a-d; entrée en vigueur au 01.04.2014; Introduction Art. 11a, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 11b; entrée en vigueur au 01.04.2014; Introduction Art. 12a; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 1, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 3, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 14a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15b; entrée en vigueur au 01.04.2014; Introduction Art. 15c; entrée en vigueur au 01.04.2014; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 1, c-d; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 3-4; entrée en vigueur au 01.04.2014; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée; Introduction Art. 28a; entrée en vigueur au 01.04.2014; Introduction Art. 30a; entrée en vigueur au 01.04.2014) / Modif. 3 du 21.03.2024 (Abrogation Al. 1, c; entrée en vigueur au 05.05.2025)
-[^8]: Historique: Modif. 1 du 03.07.2003 (Modification Al. 1,3; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Introduction Art. 2, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 5, Al. 3; entrée en vigueur au 01.04.2014; Introduction Art. 6, Al. 1, abis; entrée en vigueur au 01.04.2014; Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 8, Al. 1bis; entrée en vigueur au 01.04.2014; Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Modification tArt; entrée en vigueur au 01.04.2014; Modification Al. 1,3; entrée en vigueur au 01.04.2014; Introduction Art. 10b, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 11, Al. 1, a-d; entrée en vigueur au 01.04.2014; Introduction Art. 11a, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 11b; entrée en vigueur au 01.04.2014; Introduction Art. 12a; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 1, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 3, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 14a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15b; entrée en vigueur au 01.04.2014; Introduction Art. 15c; entrée en vigueur au 01.04.2014; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 1, c-d; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 3-4; entrée en vigueur au 01.04.2014; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée; Introduction Art. 28a; entrée en vigueur au 01.04.2014; Introduction Art. 30a; entrée en vigueur au 01.04.2014)
-[^9]: Historique: Modif. 1 du 03.07.2003 (Introduction Art. 10a; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Introduction Art. 2, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 5, Al. 3; entrée en vigueur au 01.04.2014; Introduction Art. 6, Al. 1, abis; entrée en vigueur au 01.04.2014; Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 8, Al. 1bis; entrée en vigueur au 01.04.2014; Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Modification tArt; entrée en vigueur au 01.04.2014; Modification Al. 1,3; entrée en vigueur au 01.04.2014; Introduction Art. 10b, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 11, Al. 1, a-d; entrée en vigueur au 01.04.2014; Introduction Art. 11a, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 11b; entrée en vigueur au 01.04.2014; Introduction Art. 12a; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 1, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 3, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 14a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15b; entrée en vigueur au 01.04.2014; Introduction Art. 15c; entrée en vigueur au 01.04.2014; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 1, c-d; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 3-4; entrée en vigueur au 01.04.2014; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée; Introduction Art. 28a; entrée en vigueur au 01.04.2014; Introduction Art. 30a; entrée en vigueur au 01.04.2014)
-[^10]: Historique: Modif. 1 du 03.07.2003 (Introduction Art. 10b; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Introduction Art. 2, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 5, Al. 3; entrée en vigueur au 01.04.2014; Introduction Art. 6, Al. 1, abis; entrée en vigueur au 01.04.2014; Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 8, Al. 1bis; entrée en vigueur au 01.04.2014; Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 11, Al. 1, a-d; entrée en vigueur au 01.04.2014; Introduction Art. 11a, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 11b; entrée en vigueur au 01.04.2014; Introduction Art. 12a; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 1, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 3, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 14a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15b; entrée en vigueur au 01.04.2014; Introduction Art. 15c; entrée en vigueur au 01.04.2014; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 1, c-d; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 3-4; entrée en vigueur au 01.04.2014; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée; Introduction Art. 28a; entrée en vigueur au 01.04.2014; Introduction Art. 30a; entrée en vigueur au 01.04.2014)
-[^11]: Historique: Modif. 1 du 03.07.2003 (Modification Al. t; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Introduction Art. 2, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 5, Al. 3; entrée en vigueur au 01.04.2014; Introduction Art. 6, Al. 1, abis; entrée en vigueur au 01.04.2014; Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 8, Al. 1bis; entrée en vigueur au 01.04.2014; Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 10b, Al. 5; entrée en vigueur au 01.04.2014; Modification tArt; entrée en vigueur au 01.04.2014; Modification Al. 1; entrée en vigueur au 01.04.2014; Introduction Al. 1, a-d; entrée en vigueur au 01.04.2014; Introduction Art. 11a, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 11b; entrée en vigueur au 01.04.2014; Introduction Art. 12a; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 1, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 3, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 14a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15b; entrée en vigueur au 01.04.2014; Introduction Art. 15c; entrée en vigueur au 01.04.2014; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 1, c-d; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 3-4; entrée en vigueur au 01.04.2014; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée; Introduction Art. 28a; entrée en vigueur au 01.04.2014; Introduction Art. 30a; entrée en vigueur au 01.04.2014)
-[^12]: Historique: Modif. 1 du 03.07.2003 (Introduction Art. 11a; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Introduction Art. 2, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 5, Al. 3; entrée en vigueur au 01.04.2014; Introduction Art. 6, Al. 1, abis; entrée en vigueur au 01.04.2014; Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 8, Al. 1bis; entrée en vigueur au 01.04.2014; Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 10b, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 11, Al. 1, a-d; entrée en vigueur au 01.04.2014; Modification tArt; entrée en vigueur au 01.04.2014; Introduction Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 11b; entrée en vigueur au 01.04.2014; Introduction Art. 12a; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 1, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 3, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 14a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15b; entrée en vigueur au 01.04.2014; Introduction Art. 15c; entrée en vigueur au 01.04.2014; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 1, c-d; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 3-4; entrée en vigueur au 01.04.2014; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée; Introduction Art. 28a; entrée en vigueur au 01.04.2014; Introduction Art. 30a; entrée en vigueur au 01.04.2014)
-[^13]: Historique: Modif. 1 du 03.07.2003 (Modification Art. 12; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Introduction Art. 2, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 5, Al. 3; entrée en vigueur au 01.04.2014; Introduction Art. 6, Al. 1, abis; entrée en vigueur au 01.04.2014; Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 8, Al. 1bis; entrée en vigueur au 01.04.2014; Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 10b, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 11, Al. 1, a-d; entrée en vigueur au 01.04.2014; Introduction Art. 11a, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 11b; entrée en vigueur au 01.04.2014; Modification tArt; entrée en vigueur au 01.04.2014; Modification Al. 1-3; entrée en vigueur au 01.04.2014; Introduction Art. 12a; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 1, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 3, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 14a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15b; entrée en vigueur au 01.04.2014; Introduction Art. 15c; entrée en vigueur au 01.04.2014; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 1, c-d; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 3-4; entrée en vigueur au 01.04.2014; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée; Introduction Art. 28a; entrée en vigueur au 01.04.2014; Introduction Art. 30a; entrée en vigueur au 01.04.2014)
-[^14]: Historique: Modif. 1 du 03.07.2003 (Modification Al. 1,4; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Introduction Art. 2, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 5, Al. 3; entrée en vigueur au 01.04.2014; Introduction Art. 6, Al. 1, abis; entrée en vigueur au 01.04.2014; Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 8, Al. 1bis; entrée en vigueur au 01.04.2014; Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 10b, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 11, Al. 1, a-d; entrée en vigueur au 01.04.2014; Introduction Art. 11a, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 11b; entrée en vigueur au 01.04.2014; Introduction Art. 12a; entrée en vigueur au 01.04.2014; Modification Al. 1; entrée en vigueur au 01.04.2014; Introduction Al. 1, a-c; entrée en vigueur au 01.04.2014; Modification Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Al. 3, a-c; entrée en vigueur au 01.04.2014; Modification Al. 4; entrée en vigueur au 01.04.2014; Introduction Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 14a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15b; entrée en vigueur au 01.04.2014; Introduction Art. 15c; entrée en vigueur au 01.04.2014; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 1, c-d; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 3-4; entrée en vigueur au 01.04.2014; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée; Introduction Art. 28a; entrée en vigueur au 01.04.2014; Introduction Art. 30a; entrée en vigueur au 01.04.2014)
-[^15]: Historique: Modif. 1 du 03.07.2003 (Modification Al. 1; entrée en vigueur au 01.07.2004; Introduction Al. 1bis; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Introduction Art. 2, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 5, Al. 3; entrée en vigueur au 01.04.2014; Introduction Art. 6, Al. 1, abis; entrée en vigueur au 01.04.2014; Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 8, Al. 1bis; entrée en vigueur au 01.04.2014; Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 10b, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 11, Al. 1, a-d; entrée en vigueur au 01.04.2014; Introduction Art. 11a, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 11b; entrée en vigueur au 01.04.2014; Introduction Art. 12a; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 1, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 3, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 5; entrée en vigueur au 01.04.2014; Modification Al. 1bis; entrée en vigueur au 01.04.2014; Introduction Art. 14a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15b; entrée en vigueur au 01.04.2014; Introduction Art. 15c; entrée en vigueur au 01.04.2014; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 1, c-d; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 3-4; entrée en vigueur au 01.04.2014; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée; Introduction Art. 28a; entrée en vigueur au 01.04.2014; Introduction Art. 30a; entrée en vigueur au 01.04.2014)
-[^16]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
-[^17]: Historique: Modif. 1 du 03.07.2003 (Introduction Art. 14a; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Introduction Art. 2, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 5, Al. 3; entrée en vigueur au 01.04.2014; Introduction Art. 6, Al. 1, abis; entrée en vigueur au 01.04.2014; Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 8, Al. 1bis; entrée en vigueur au 01.04.2014; Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 10b, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 11, Al. 1, a-d; entrée en vigueur au 01.04.2014; Introduction Art. 11a, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 11b; entrée en vigueur au 01.04.2014; Introduction Art. 12a; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 1, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 3, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 5; entrée en vigueur au 01.04.2014; Modification Al. 1; entrée en vigueur au 01.04.2014; Introduction Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15b; entrée en vigueur au 01.04.2014; Introduction Art. 15c; entrée en vigueur au 01.04.2014; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 1, c-d; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 3-4; entrée en vigueur au 01.04.2014; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée; Introduction Art. 28a; entrée en vigueur au 01.04.2014; Introduction Art. 30a; entrée en vigueur au 01.04.2014)
-[^18]: Historique: Modif. 1 du 03.07.2003 (Introduction Al. 3; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Introduction Art. 2, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 5, Al. 3; entrée en vigueur au 01.04.2014; Introduction Art. 6, Al. 1, abis; entrée en vigueur au 01.04.2014; Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 8, Al. 1bis; entrée en vigueur au 01.04.2014; Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 10b, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 11, Al. 1, a-d; entrée en vigueur au 01.04.2014; Introduction Art. 11a, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 11b; entrée en vigueur au 01.04.2014; Introduction Art. 12a; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 1, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 3, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 14a, Al. 2-3; entrée en vigueur au 01.04.2014; Modification Al. 1-2; entrée en vigueur au 01.04.2014; Introduction Art. 15a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15b; entrée en vigueur au 01.04.2014; Introduction Art. 15c; entrée en vigueur au 01.04.2014; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 1, c-d; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 3-4; entrée en vigueur au 01.04.2014; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée; Introduction Art. 28a; entrée en vigueur au 01.04.2014; Introduction Art. 30a; entrée en vigueur au 01.04.2014)
-[^19]: Historique: Modif. 1 du 03.07.2003 (Introduction Art. 15a; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Introduction Art. 2, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 5, Al. 3; entrée en vigueur au 01.04.2014; Introduction Art. 6, Al. 1, abis; entrée en vigueur au 01.04.2014; Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 8, Al. 1bis; entrée en vigueur au 01.04.2014; Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 10b, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 11, Al. 1, a-d; entrée en vigueur au 01.04.2014; Introduction Art. 11a, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 11b; entrée en vigueur au 01.04.2014; Introduction Art. 12a; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 1, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 3, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 14a, Al. 2-3; entrée en vigueur au 01.04.2014; Modification tArt; entrée en vigueur au 01.04.2014; Modification Al. 1; entrée en vigueur au 01.04.2014; Introduction Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15b; entrée en vigueur au 01.04.2014; Introduction Art. 15c; entrée en vigueur au 01.04.2014; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 1, c-d; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 3-4; entrée en vigueur au 01.04.2014; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée; Introduction Art. 28a; entrée en vigueur au 01.04.2014; Introduction Art. 30a; entrée en vigueur au 01.04.2014)
-[^20]: Historique: Modif. 1 du 03.07.2003 (Modification Al. 1; entrée en vigueur au 01.07.2004)
-[^21]: Historique: Modif. 1 du 03.07.2003 (Modification Al. 1,3; entrée en vigueur au 01.07.2004; Introduction Al. 4; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Introduction Art. 2, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 5, Al. 3; entrée en vigueur au 01.04.2014; Introduction Art. 6, Al. 1, abis; entrée en vigueur au 01.04.2014; Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 8, Al. 1bis; entrée en vigueur au 01.04.2014; Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 10b, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 11, Al. 1, a-d; entrée en vigueur au 01.04.2014; Introduction Art. 11a, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 11b; entrée en vigueur au 01.04.2014; Introduction Art. 12a; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 1, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 3, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 14a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15b; entrée en vigueur au 01.04.2014; Introduction Art. 15c; entrée en vigueur au 01.04.2014; Modification Al. 1-2; entrée en vigueur au 01.04.2014; Introduction Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 1, c-d; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 3-4; entrée en vigueur au 01.04.2014; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée; Introduction Art. 28a; entrée en vigueur au 01.04.2014; Introduction Art. 30a; entrée en vigueur au 01.04.2014)
-[^22]: Historique: Modif. 1 du 03.07.2003 (Modification Al. 1; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Introduction Art. 2, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 5, Al. 3; entrée en vigueur au 01.04.2014; Introduction Art. 6, Al. 1, abis; entrée en vigueur au 01.04.2014; Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 8, Al. 1bis; entrée en vigueur au 01.04.2014; Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 10b, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 11, Al. 1, a-d; entrée en vigueur au 01.04.2014; Introduction Art. 11a, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 11b; entrée en vigueur au 01.04.2014; Introduction Art. 12a; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 1, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 3, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 14a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15b; entrée en vigueur au 01.04.2014; Introduction Art. 15c; entrée en vigueur au 01.04.2014; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.04.2014; Modification Al. 1; entrée en vigueur au 01.04.2014; Modification Al. 1, a-b; entrée en vigueur au 01.04.2014; Introduction Al. 1, c-d; entrée en vigueur au 01.04.2014; Modification Al. 2; entrée en vigueur au 01.04.2014; Introduction Al. 3-4; entrée en vigueur au 01.04.2014; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée; Introduction Art. 28a; entrée en vigueur au 01.04.2014; Introduction Art. 30a; entrée en vigueur au 01.04.2014)
-[^23]: Historique: Modif. 2 du 05.10.2012 (Introduction Art. 2, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 5, Al. 3; entrée en vigueur au 01.04.2014; Introduction Art. 6, Al. 1, abis; entrée en vigueur au 01.04.2014; Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 8, Al. 1bis; entrée en vigueur au 01.04.2014; Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 10b, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 11, Al. 1, a-d; entrée en vigueur au 01.04.2014; Introduction Art. 11a, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 11b; entrée en vigueur au 01.04.2014; Introduction Art. 12a; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 1, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 3, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 14a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15b; entrée en vigueur au 01.04.2014; Introduction Art. 15c; entrée en vigueur au 01.04.2014; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 1, c-d; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 3-4; entrée en vigueur au 01.04.2014; Modification Al. 1; entrée en vigueur au 01.04.2014; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée; Introduction Art. 28a; entrée en vigueur au 01.04.2014; Introduction Art. 30a; entrée en vigueur au 01.04.2014)
-[^24]: Historique: Modif. 2 du 05.10.2012 (Introduction Art. 2, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 5, Al. 3; entrée en vigueur au 01.04.2014; Introduction Art. 6, Al. 1, abis; entrée en vigueur au 01.04.2014; Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 8, Al. 1bis; entrée en vigueur au 01.04.2014; Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 10b, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 11, Al. 1, a-d; entrée en vigueur au 01.04.2014; Introduction Art. 11a, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 11b; entrée en vigueur au 01.04.2014; Introduction Art. 12a; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 1, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 3, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 14a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15b; entrée en vigueur au 01.04.2014; Introduction Art. 15c; entrée en vigueur au 01.04.2014; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 1, c-d; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 3-4; entrée en vigueur au 01.04.2014; Modification Al. 1; entrée en vigueur au 01.04.2014; Introduction Al. 2; entrée en vigueur pas fixée; Introduction Art. 28a; entrée en vigueur au 01.04.2014; Introduction Art. 30a; entrée en vigueur au 01.04.2014)
-[^25]: Historique: Modif. 1 du 03.07.2003 (Modification Al. 1,2; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Introduction Art. 2, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2014; Introduction Art. 5, Al. 3; entrée en vigueur au 01.04.2014; Introduction Art. 6, Al. 1, abis; entrée en vigueur au 01.04.2014; Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 8, Al. 1bis; entrée en vigueur au 01.04.2014; Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 10b, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 11, Al. 1, a-d; entrée en vigueur au 01.04.2014; Introduction Art. 11a, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 11b; entrée en vigueur au 01.04.2014; Introduction Art. 12a; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 1, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 3, a-c; entrée en vigueur au 01.04.2014; Introduction Art. 13, Al. 5; entrée en vigueur au 01.04.2014; Introduction Art. 14a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15a, Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Art. 15b; entrée en vigueur au 01.04.2014; Introduction Art. 15c; entrée en vigueur au 01.04.2014; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 1, c-d; entrée en vigueur au 01.04.2014; Introduction Art. 22, Al. 3-4; entrée en vigueur au 01.04.2014; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée; Modification tArt; entrée en vigueur au 01.04.2014; Modification Al. 1; entrée en vigueur au 01.04.2014; Introduction Art. 28a; entrée en vigueur au 01.04.2014; Introduction Art. 30a; entrée en vigueur au 01.04.2014)
+[^1]: Historique: Modif. 2 du 05.10.2012 (Modification tArt; entrée en vigueur au 01.04.2014; Introduction Al. 2; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée)
+[^2]: Historique: Modif. 2 du 05.10.2012 (Modification Al. 1; entrée en vigueur au 01.04.2014; Introduction Al. 2; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée)
+[^3]: Historique: Modif. 1 du 03.07.2003 (Modification Art. 5; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Modification tArt; entrée en vigueur au 01.04.2014; Modification Al. 1-2; entrée en vigueur au 01.04.2014; Introduction Al. 3; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée)
+[^4]: Historique: Modif. 1 du 03.07.2003 (Introduction Al. 1 c; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Modification Al. 1; entrée en vigueur au 01.04.2014; Modification Al. 1, a; entrée en vigueur au 01.04.2014; Introduction Al. 1, abis; entrée en vigueur au 01.04.2014; Modification Al. 1, b; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée)
+[^5]: Historique: Modif. 1 du 03.07.2003 (Introduction Al. 1 c; entrée en vigueur au 01.07.2004; Modification Al. 2,3; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Modification Al. 1; entrée en vigueur au 01.04.2014; Introduction Al. 2bis; entrée en vigueur au 01.04.2014; Modification Al. 3; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée)
+[^6]: Historique: Modif. 1 du 03.07.2003 (Modification Al. 1 a,c,d,f; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Modification tArt; entrée en vigueur au 01.04.2014; Modification Al. 1; entrée en vigueur au 01.04.2014; Modification Al. 1, d; entrée en vigueur au 01.04.2014; Abrogation Al. 1, e; entrée en vigueur au 01.04.2014; Modification Al. 1, f; entrée en vigueur au 01.04.2014; Introduction Al. 1bis; entrée en vigueur au 01.04.2014; Modification Al. 2; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée)
+[^7]: Historique: Modif. 1 du 03.07.2003 (Modification Al. 1 a,c,2; entrée en vigueur au 01.07.2004; Introduction Al. 1 d; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Modification tArt; entrée en vigueur au 01.04.2014; Modification Al. 1; entrée en vigueur au 01.04.2014; Modification Al. 1, c-d; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Al. 1, e; entrée en vigueur pas fixée; Introduction Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée) / Modif. 3 du 21.03.2024 (Abrogation Al. 1, c; entrée en vigueur au 05.05.2025)
+[^8]: Historique: Modif. 1 du 03.07.2003 (Modification Al. 1,3; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Modification tArt; entrée en vigueur au 01.04.2014; Modification Al. 1,3; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée)
+[^9]: Historique: Modif. 1 du 03.07.2003 (Introduction Art. 10a; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Modification tArt; entrée en vigueur au 01.04.2014; Modification Al. 1,3; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée)
+[^10]: Historique: Modif. 1 du 03.07.2003 (Introduction Art. 10b; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Introduction Al. 5; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée)
+[^11]: Historique: Modif. 1 du 03.07.2003 (Modification Al. t; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Modification tArt; entrée en vigueur au 01.04.2014; Modification Al. 1; entrée en vigueur au 01.04.2014; Introduction Al. 1, a-d; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée)
+[^12]: Historique: Modif. 1 du 03.07.2003 (Introduction Art. 11a; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Modification tArt; entrée en vigueur au 01.04.2014; Introduction Al. 2bis; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée)
+[^13]: Historique: Modif. 2 du 05.10.2012 (Introduction tArt; entrée en vigueur au 01.04.2014; Introduction Al. 1-2; entrée en vigueur au 01.04.2014; Introduction Art. 11b; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée)
+[^14]: Historique: Modif. 1 du 03.07.2003 (Modification Art. 12; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Modification tArt; entrée en vigueur au 01.04.2014; Modification Al. 1-3; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée)
+[^15]: Historique: Modif. 2 du 05.10.2012 (Introduction tArt; entrée en vigueur au 01.04.2014; Introduction Al. 1-4; entrée en vigueur au 01.04.2014; Introduction Art. 12a; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée)
+[^16]: Historique: Modif. 1 du 03.07.2003 (Modification Al. 1,4; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Modification Al. 1; entrée en vigueur au 01.04.2014; Introduction Al. 1, a-c; entrée en vigueur au 01.04.2014; Modification Al. 2-3; entrée en vigueur au 01.04.2014; Introduction Al. 3, a-c; entrée en vigueur au 01.04.2014; Modification Al. 4; entrée en vigueur au 01.04.2014; Introduction Al. 5; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée)
+[^17]: Historique: Modif. 1 du 03.07.2003 (Modification Al. 1; entrée en vigueur au 01.07.2004; Introduction Al. 1bis; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Modification Al. 1bis; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée)
+[^18]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
+[^19]: Historique: Modif. 1 du 03.07.2003 (Introduction Art. 14a; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Modification Al. 1; entrée en vigueur au 01.04.2014; Introduction Al. 2-3; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée)
+[^20]: Historique: Modif. 1 du 03.07.2003 (Introduction Al. 3; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Modification Al. 1-2; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée)
+[^21]: Historique: Modif. 1 du 03.07.2003 (Introduction Art. 15a; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Modification tArt; entrée en vigueur au 01.04.2014; Modification Al. 1; entrée en vigueur au 01.04.2014; Introduction Al. 2-3; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée)
+[^22]: Historique: Modif. 2 du 05.10.2012 (Introduction tArt; entrée en vigueur au 01.04.2014; Introduction Al. 1-2; entrée en vigueur au 01.04.2014; Introduction Art. 15b; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée)
+[^23]: Historique: Modif. 2 du 05.10.2012 (Introduction tArt; entrée en vigueur au 01.04.2014; Introduction Al. 1-2; entrée en vigueur au 01.04.2014; Introduction Art. 15c; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée)
+[^24]: Historique: Modif. 1 du 03.07.2003 (Modification Al. 1; entrée en vigueur au 01.07.2004)
+[^25]: Historique: Modif. 1 du 03.07.2003 (Modification Al. 1,3; entrée en vigueur au 01.07.2004; Introduction Al. 4; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Modification Al. 1-2; entrée en vigueur au 01.04.2014; Introduction Al. 2bis; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée)
+[^26]: Historique: Modif. 1 du 03.07.2003 (Modification Al. 1; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Modification Al. 1; entrée en vigueur au 01.04.2014; Modification Al. 1, a-b; entrée en vigueur au 01.04.2014; Introduction Al. 1, c-d; entrée en vigueur au 01.04.2014; Modification Al. 2; entrée en vigueur au 01.04.2014; Introduction Al. 3-4; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée)
+[^27]: Historique: Modif. 2 du 05.10.2012 (Modification Al. 1; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée)
+[^28]: Historique: Modif. 2 du 05.10.2012 (Modification Al. 1; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Al. 2; entrée en vigueur pas fixée)
+[^29]: Historique: Modif. 1 du 03.07.2003 (Modification Al. 1,2; entrée en vigueur au 01.07.2004) / Modif. 2 du 05.10.2012 (Modification tArt; entrée en vigueur au 01.04.2014; Modification Al. 1; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée)
+[^30]: Historique: Modif. 2 du 05.10.2012 (Introduction Art. 28a; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée)
+[^31]: Historique: Modif. 2 du 05.10.2012 (Introduction Art. 30a; entrée en vigueur au 01.04.2014) / Modif. 2 du 05.10.2012 (Introduction Art. 9, Al. 1, e; entrée en vigueur pas fixée; Introduction Art. 9, Al. 3; entrée en vigueur pas fixée; Introduction Art. 26, Al. 2; entrée en vigueur pas fixée)
