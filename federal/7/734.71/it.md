@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/226"
 title: "Ordinanza del 14 marzo 2008 sull'approvvigionamento elettrico (OAEl)"
 short: "OAEl"
 lang: "it"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20130701-it-pdf-a.pdf"
+version: "2014-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20140401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20140401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’approvvigionamento elettrico
 734.71
 
 (OAEl)
-del 14 marzo 2008 (Stato 1° luglio 2013)
+del 14 marzo 2008 (Stato 1° aprile 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 30 capoverso 2 della legge del 23 marzo 20071
@@ -52,7 +52,7 @@ b.
 preleva per il fabbisogno proprio e per azionare le pompe (art. 4 cpv. 1 lett. b
 secondo periodo LAEl).2
 
-3bis I punti di immissione e di prelievo della rete di trasporto gestita con una frequenza di 16,7 Hz e un livello di tensione di 132 kV, collegati con la rete di trasporto a 50 Hz, sono considerati singolo punto di immissione o di prelievo. 3
+3bis I punti di immissione e di prelievo della rete di trasporto gestita con una frequenza di 16,7 Hz e un livello di tensione di 132 kV, collegati con la rete di trasporto a 50 Hz, sono considerati singolo punto di immissione o di prelievo.3
 4 La LAEl e la presente ordinanza si applicano anche alle linee elettriche transfronta-
 
 liere a corrente continua della rete di trasporto e ai necessari impianti accessori.
@@ -67,10 +67,9 @@ Introdotto dal n. I dell’O del 30 gen. 2013, in vigore dal 1° mar. 2013 (RU 2
 
 1
 
-734.71
-Art. 2
+Istallazioni elettriche
 
-Energia
+Art. 2
 
 Definizioni
 
@@ -212,9 +211,7 @@ Nuovo testo giusta il n. I dell’O del 30 gen. 2013, in vigore dal 1° mar. 201
 
 3
 
-734.71
-
-Energia
+Istallazioni elettriche
 
 nazionale di rete non è rispettata, questa può adottare una misura sostitutiva a spese
 del destinatario della disposizione.
@@ -373,9 +370,7 @@ RS 730.01
 
 5
 
-734.71
-
-Energia
+Istallazioni elettriche
 
 beneficiari in aggiunta al corrispettivo per l’utilizzazione della rete. Se le prestazioni
 ai sensi del presente paragrafo sono fornite da terzi, i gestori di rete sono tenuti ad
@@ -490,9 +485,7 @@ Introdotto dal n. I dell’O del 30 gen. 2013, in vigore dal 1° mar. 2013 (RU 2
 
 7
 
-734.71
-
-Energia
+Istallazioni elettriche
 
 4 Nel caso in cui eccezionalmente non fosse più possibile determinare i costi iniziali
 
@@ -636,10 +629,9 @@ RS 730.0
 
 9
 
-734.71
-Art. 17
+Istallazioni elettriche
 
-Energia
+Art. 17
 
 Imputazione dei costi tra reti e determinazione
 della potenza massima
@@ -653,11 +645,19 @@ Tariffe per l’utilizzazione della rete
 1 I gestori di rete sono responsabili della determinazione delle tariffe per l’utilizza-
 
 zione della rete.
-2 A livelli di tensione inferiori a 1 kV per immobili usati tutto l’anno senza misura-
+1bis All’interno di un livello di tensione, i consumatori finali con caratteristiche di
 
-zione della potenza, la tariffa per l’utilizzazione della rete per i consumatori finali
+consumo comparabili costituiscono un gruppo di clienti. La costituzione di gruppi di
+clienti separati per consumatori finali comparabili è ammessa soltanto se i loro
+profili di acquisto differiscono tra loro in misura considerevole. Per i consumatori
+finali che utilizzano tutta o parte dell’energia prodotta per il consumo proprio ai
+sensi dell’articolo 2 capoverso 2 lettera a dell’ordinanza sull’energia del 7 dicembre
+199818, con un impianto di potenza allacciata inferiore a 10 kW, ai fini della creazione di gruppi di clienti sono determinanti esclusivamente le caratteristiche di
+consumo.19
+2 A livelli di tensione inferiori a 1 kV per immobili usati tutto l’anno senza misurazione della potenza, la tariffa per l’utilizzazione della rete per i consumatori finali
 deve consistere per almeno il 70 per cento in una tariffa di lavoro non decrescente
 (centesimi per kWh).
+
 Art. 19
 
 Studi comparativi di efficienza, verifica delle tariffe per
@@ -672,6 +672,18 @@ ammortamento. Nella verifica fa riferimento ai valori comparativi internazionali
 
 rete o a tariffe dell’elettricità troppo elevati siano compensati mediante riduzione
 delle tariffe per l’utilizzazione della rete o delle tariffe dell’elettricità.
+
+18
+19
+
+10
+
+RS 730.01
+Introdotto dal n. III 2 dell’O del 7 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 611).
+
+Approvvigionamento elettrico. O
+
+734.71
 
 Sezione 3:
 Congestioni nelle forniture transfrontaliere, eccezioni all’accesso alla
@@ -690,13 +702,7 @@ con servizio universale secondo l’articolo 17 capoverso 2 LAEl, solo se dimost
 che senza importazioni non potrebbero adempiere all’obbligo di fornitura e che nel
 frattempo non hanno notificato forniture a terzi all’estero.
 
-10
-
-Approvvigionamento elettrico. O
-
 Art. 21
-
-734.71
 
 Eccezioni all’accesso alla rete e al calcolo dei costi
 di rete computabili
@@ -721,11 +727,20 @@ importo deve essere preso in considerazione nel calcolo dei costi di cui all’a
 3 I potenziamenti della rete resi necessari dalle immissioni di elettricità da parte di
 
 produttori di energia conformemente agli articoli 7, 7a e 7b della legge del
-26 giugno 199818 sull’energia fanno parte delle prestazioni di servizio relative al
+26 giugno 199820 sull’energia fanno parte delle prestazioni di servizio relative al
 sistema della società nazionale di rete.
 4 Le rimunerazioni per i potenziamenti necessari della rete di cui al capoverso 3
 
 necessitano dell’approvazione della ElCom.
+
+20
+
+RS 730.0
+
+11
+
+Istallazioni elettriche
+
 5 La società nazionale di rete retribuisce al gestore di rete, sulla base dell’appro-
 
 vazione della ElCom, i costi per i necessari potenziamenti della rete di cui al capoverso 3.
@@ -745,25 +760,14 @@ deve essere attribuito a un solo gruppo di bilancio.
 bilancio secondo criteri trasparenti e non discriminatori. A tale riguardo tiene conto
 degli interessi di piccoli gruppi di bilancio.
 3 Stipula un contratto con ogni gruppo di bilancio.
-
-18
-
-RS 730.0
-
-11
-
-734.71
-
-Energia
-
 4 Ogni gruppo di bilancio designa un partecipante che rappresenti il gruppo di bilan-
 
 cio dinanzi alla società nazionale di rete e a terzi (responsabile del gruppo di bilancio).
 5 I gruppi di bilancio sono tenuti a pagare al gruppo di bilancio per le energie
 
-rinnovabili l’elettricità ritirata secondo l’articolo 7a della legge del 26 giugno 199819
+rinnovabili l’elettricità ritirata secondo l’articolo 7a della legge del 26 giugno 199821
 sull’energia in base al prezzo di mercato secondo l’articolo 3f capoverso 3
-dell’ordinanza del 7 dicembre 199820 sull’energia21.
+dell’ordinanza del 7 dicembre 199822 sull’energia23.
 Art. 24
 
 Gruppo di bilancio per le energie rinnovabili
@@ -774,17 +778,35 @@ dopo aver consultato la società nazionale di rete.
 2 Il responsabile del gruppo di bilancio per le energie rinnovabili fissa in direttive
 
 regole trasparenti e non discriminatorie per l’immissione di elettricità ai sensi
-dell’articolo 7a della legge del 26 giugno 199822 sull’energia. Tali direttive necessitano dell’approvazione dell’UFE. Il responsabile del gruppo di bilancio per le energie rinnovabili può stabilire rimunerazioni basate sul piano previsionale per le tecnologie a produzione comandabile. Il prezzo medio annuo deve tuttavia corrispondere
+dell’articolo 7a della legge del 26 giugno 199824 sull’energia. Tali direttive necessitano dell’approvazione dell’UFE. Il responsabile del gruppo di bilancio per le energie rinnovabili può stabilire rimunerazioni basate sul piano previsionale per le tecnologie a produzione comandabile. Il prezzo medio annuo deve tuttavia corrispondere
 almeno alle rimunerazioni secondo le appendici 1.1 fino a 1.5 dell’ordinanza del
-7 dicembre 199823 sull’energia.
+7 dicembre 199825 sull’energia.
 3 Può rifiutarsi di rimunerare l’elettricità ritirata ai sensi degli articoli 7a della legge
 del 26 giugno 1998 sull’energia, se il produttore non presenta in tempo utile le
 informazioni richieste o se infrange le regole.
-4
 
-Elabora i piani previsionali e li consegna agli altri gruppi di bilancio e alla società
+21
+22
+23
+24
+25
+
+12
+
+RS 730.0
+RS 730.01
+Nuova espr. giusta n. III dall’O del 17 ago. 2011, in vigore dal 1° ott. 2011 (RU 2011
+4067). Di detta mod. é tenuto conto in tutto il presente testo.
+RS 730.0
+RS 730.01
+
+Approvvigionamento elettrico. O
+
+734.71
+
+4 Elabora i piani previsionali e li consegna agli altri gruppi di bilancio e alla società
+
 nazionale di rete.
-
 5 I gruppi di bilancio sono tenuti secondo il piano previsionale a ritirare l’elettricità
 
 del gruppo di bilancio per le energie rinnovabili proporzionalmente all’energia
@@ -795,39 +817,17 @@ gruppo di bilancio, viene valutata l’energia elettrica ricevuta dai consumator
 
 nazionale di rete la differenza tra le rimunerazioni per l’immissione di elettricità ai
 sensi dell’articolo 7a della legge del 26 giugno 1998 sull’energia e il prezzo di
-mercato secondo l’articolo 3f capoverso 3 dell’ordinanza del 7 dicembre 199824
+mercato secondo l’articolo 3f capoverso 3 dell’ordinanza del 7 dicembre 199826
 sull’energia, i costi per l’energia di compensazione del suo gruppo di bilancio e i
 costi di esecuzione.
-
-19
-20
-21
-22
-23
-24
-
-12
-
-RS 730.0
-RS 730.01
-Nuova espr. giusta n. III dall’O del 17 ago. 2011, in vigore dal 1° ott. 2011 (RU 2011
-4067). Di detta mod. é tenuto conto in tutto il presente testo.
-RS 730.0
-RS 730.01
-RS 730.01
-
-Approvvigionamento elettrico. O
-
 Art. 25
-
-734.71
 
 Attribuzione dei punti d’immissione
 
 1 I punti di immissione con una potenza di allacciamento di non oltre 30 kVA,
 
 mediante i quali viene ritirata elettricità ai sensi dell’articolo 7a della legge del 26
-giugno 199825 sull’energia e che non sono muniti di un dispositivo per la misurazione del profilo di carico con trasmissione automatica dei dati, nonché i punti di
+giugno 199827 sull’energia e che non sono muniti di un dispositivo per la misurazione del profilo di carico con trasmissione automatica dei dati, nonché i punti di
 immissione, mediante i quali viene ritirata elettricità ai sensi dell’articolo 28a della
 legge del 26 giugno 1998 sull’energia, sono attribuiti in misura equivalente al gruppo di bilancio che rifornisce i consumatori finali fissi in questo comprensorio.
 2 I punti di immissione, mediante i quali viene ritirata elettricità ai sensi dell’arti-
@@ -852,7 +852,17 @@ prezzi dell’energia di compensazione si basano su quelli dell’energia di reg
 Se dalla vendita di energia di compensazione risulta un guadagno, il relativo importo
 deve essere preso in considerazione nel calcolo dei costi di cui all’articolo 15 capoverso 2 lettera a.
 
-Capitolo 4a:26
+26
+27
+
+RS 730.01
+RS 730.0
+
+13
+
+Istallazioni elettriche
+
+Capitolo 4a:28
 Informazioni sul mercato all’ingrosso dell’energia elettrica
 Art. 26a
 
@@ -862,28 +872,15 @@ Obbligo d’informazione
 
 elettrica dell’UE ed è tenuto a rilasciare informazioni alle autorità dell’UE o degli
 Stati membri ai sensi del Regolamento (UE) n. 1227/2011 (Regolamento UE
-REMIT)27 deve fornire contemporaneamente le medesime informazioni, nella stessa
+REMIT)29 deve fornire contemporaneamente le medesime informazioni, nella stessa
 forma, anche alla ElCom.
 2 Alla ElCom devono essere forniti, in particolare, dati concernenti:
 
 a.
-25
-26
-27
 
 le transazioni di prodotti all’ingrosso;
-RS 730.0
-Introdotto dal n. I dell’O del 30 gen. 2013, in vigore dal 1° lug. 2013 (RU 2013 559).
-R (UE) n. 1227/2011 del Parlamento europeo e del Consiglio del 25 ott. 2011 concernente
-l’integrità e la trasparenza del mercato dell’energia all’ingrosso, testo conformemente a
-GU L 326 dell’8.12.2011, pag. 1.
 
-13
-
-734.71
 b.
-
-Energia
 
 la capacità, la disponibilità e l’indisponibilità, nonché l’impiego di impianti
 per la produzione e il trasporto di energia elettrica.
@@ -923,7 +920,21 @@ Elaborazione dei dati da parte della ElCom
 mazione.
 2 La ElCom stabilisce il momento della prima fornitura dei dati.
 
+28
+29
+
+14
+
+Introdotto dal n. I dell’O del 30 gen. 2013, in vigore dal 1° lug. 2013 (RU 2013 559).
+R (UE) n. 1227/2011 del Parlamento europeo e del Consiglio del 25 ott. 2011 concernente
+l’integrità e la trasparenza del mercato dell’energia all’ingrosso, testo conformemente a
+GU L 326 dell’8.12.2011, pag. 1.
+
+Approvvigionamento elettrico. O
+
 Art. 26c
+
+734.71
 
 Sistema informativo
 
@@ -937,12 +948,6 @@ non autorizzato mediante misure organizzative e tecniche.
 loro fornitura. Successivamente, li mette a disposizione dell’Archivio federale. I dati
 di cui l’Archivio federale non ritiene necessaria l’archiviazione sono cancellati.
 
-14
-
-Approvvigionamento elettrico. O
-
-734.71
-
 Capitolo 5: Disposizioni finali
 Sezione 1: Esecuzione
 Art. 27
@@ -954,21 +959,27 @@ cui non sia affidata a un’altra autorità.
 
 vigore della presente ordinanza, riferisce al Consiglio federale sull’adeguatezza,
 efficacia e efficienza dei provvedimenti previsti nella LAEl e nella presente ordinanza.
-4
+4 Prima di emanare le direttive di cui agli articoli 3 capoversi 1 e 2, 7 capoverso 2, 8
 
-Prima di emanare le direttive di cui agli articoli 3 capoversi 1 e 2, 7 capoverso 2, 8
 capoverso 2, 12 capoverso 2, 13 capoverso 1, 17 e 23 capoverso 2, i gestori di rete
 consultano in particolare i rappresentanti dei consumatori finali e dei produttori.
 Pubblicano le direttive su un unico sito Internet liberamente accessibile. Se non
 riescono ad accordarsi su queste direttive in tempo utile o se queste non sono adeguate, l’UFE può emanare disposizioni di esecuzione in questi settori.
-
 5 Per il ricorso a organizzazioni private si applicano per analogia gli articoli 23–25
 
-dell’ordinanza del 7 dicembre 199828 sull’energia.
+dell’ordinanza del 7 dicembre 199830 sull’energia.
 
 Sezione 2: Modifica del diritto vigente
 Art. 28
 Le modifiche del diritto vigente sono disciplinate nell’allegato.
+
+30
+
+RS 730.01
+
+15
+
+Istallazioni elettriche
 
 Sezione 3: Disposizioni transitorie
 Art. 29
@@ -977,21 +988,9 @@ Misurazione del profilo di carico con trasmissione automatica
 dei dati
 
 I produttori con condizioni di raccordo di cui all’articolo 28a della legge del
-26 giugno 199829 sull’energia sono esentati dall’obbligo di installazione di un dispositivo per la misurazione del profilo di carico con trasmissione automatica dei dati di
+26 giugno 199831 sull’energia sono esentati dall’obbligo di installazione di un dispositivo per la misurazione del profilo di carico con trasmissione automatica dei dati di
 cui all’articolo 8 capoverso 5, indipendentemente dalla loro potenza di allacciamento.
-
-28
-29
-
-RS 730.01
-RS 730.0
-
-15
-
-734.71
 Art. 30
-
-Energia
 
 Adeguamento dei contratti esistenti
 
@@ -1012,7 +1011,7 @@ ElCom secondo l’articolo 20 capoverso 1 deve riportare gli altri costi nella r
 trasporto e illustrare in che modo questi non sono coperti dal corrispettivo per
 l’utilizzazione della rete.
 
-Sezione 4:30
+Sezione 4:32
 Disposizioni transitorie della modifica del 12 dicembre 2008
 Art. 31a
 
@@ -1029,10 +1028,23 @@ valutazione o che sono stati ammortizzati in modo lineare durante una durata di
 utilizzazione uniforme e adeguata fissata secondo l’articolo 13 capoverso 1 oppure
 durante un periodo più lungo, possono chiedere alla ElCom che il tasso d’interesse
 per questi impianti possa essere computato senza la riduzione di cui al capoverso 1.
+
+31
+32
+
+16
+
+RS 730.0
+Introdotta dal n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6467).
+
+Approvvigionamento elettrico. O
+
+734.71
+
 3 Se il corrispettivo per l’utilizzazione della rete per il 2009 è inferiore a quello
 
 dichiarato per il 2008, la ElCom può approvare per il 2009 l’applicazione del corrispettivo del 2008.
-Art. 31b31
+Art. 31b33
 Art. 31c
 
 Applicazione delle nuove tariffe, pubblicazione e rimborso
@@ -1041,18 +1053,6 @@ Applicazione delle nuove tariffe, pubblicazione e rimborso
 
 probabili tariffe risultanti dagli articoli 13, 31a e 31b.
 2 Pubblicano queste tariffe secondo l’articolo 10 al più tardi entro il 1° aprile 2009.
-30
-31
-
-16
-
-Introdotta dal n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6467).
-Abrogato dal n. I dell’O del 30 gen. 2013, con effetto dal 1° mar. 2013 (RU 2013 559).
-
-Approvvigionamento elettrico. O
-
-734.71
-
 3 Rimborsano al più presto la differenza rispetto alle tariffe fatturate fino alla fine di
 
 marzo 2009, al più tardi nel conteggio definitivo successivo al 1° luglio 2009.
@@ -1069,18 +1069,19 @@ agli organi giudiziari.
 possono essere adeguate agli articoli 13 capoverso 4, 15 capoverso 2 lettera a, 31a–
 31c, se l’interesse pubblico per l’applicazione di queste disposizioni prevale sull’interesse privato per l’attuazione della decisione.
 
-Sezione 5: Entrata in vigore32
+Sezione 5: Entrata in vigore34
 Art. 32
 
-…33
+…35
 
 1 Fatti salvi i capoversi 2–4, la presente ordinanza entra in vigore il 1° aprile 2008.
 2 L’articolo 11 capoversi 1 e 4 entra in vigore il 1° gennaio 2009.
 3 L’articolo 2 capoverso 2 lettera d entra in vigore il 1° gennaio 2010.
 4 Il numero 2 dell’allegato (ordinanza sull’energia) entra in vigore come segue:
 
-32
 33
+34
+35
 
 a.
 
@@ -1096,16 +1097,15 @@ c.
 
 le altre disposizioni del numero 2 dell’allegato entrano in vigore il 1° gennaio 2009.
 
+Abrogato dal n. I dell’O del 30 gen. 2013, con effetto dal 1° mar. 2013 (RU 2013 559).
 Introdotta dal n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6467).
 Abrogata dal n. I dell’O del 12 dic. 2008, con effetto dal 1° gen. 2009 (RU 2008 6467).
 
 17
 
-734.71
+Istallazioni elettriche
 
-Energia
-
-Allegato 134
+Allegato 136
 (art. 13 cpv. 3bis)
 
 Determinazione del costo medio ponderato del capitale
@@ -1171,7 +1171,7 @@ rischi per il capitale di terzi. Se quest’ultimo è uguale o inferiore al 2 pe
 cento, il valore del supplemento di solvibilità è determinato in base alla
 media degli ultimi cinque anni. Se il tasso d’interesse esente da rischi per il
 
-34
+36
 
 18
 
@@ -1251,14 +1251,14 @@ del 5,5 per cento,
 5,0 per cento;
 c. uguale o maggiore del 5,5 per cento,
 5,5 per cento.
+
 19
 
-734.71
+Istallazioni elettriche
+
 4.4
 
 5
-
-Energia
 
 I valori limite il cui superamento, in senso positivo o negativo, deve essere
 preso in considerazione (n. 2.2) sono: 4,5 e 5,5 per cento.
@@ -1323,6 +1323,7 @@ e. uguale o maggiore del 3,5 per cento e minore
 del 4,0 per cento,
 f. uguale o maggiore del 4,0 per cento e minore
 del 4,5 per cento,
+g. uguale o maggiore del 4,5 per cento e minore
 
 20
 
@@ -1335,15 +1336,12 @@ del 4,5 per cento,
 
 Approvvigionamento elettrico. O
 
-g.
 h.
 
-uguale o maggiore del 4,5 per cento e minore
 del 5,0 per cento,
 uguale o maggiore del 5,0 per cento,
 
 734.71
-
 4,75 per cento;
 5,00 per cento.
 
@@ -1395,21 +1393,19 @@ preso in considerazione (n. 2.3) sono: 0,625, 0,875, 1,125 e 1,375 per cento.
 
 21
 
-734.71
+Istallazioni elettriche
 
-Energia
-
-Allegato 235
+Allegato 237
 (art. 28)
 
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
-…36
+…38
 
-35
-36
+37
+38
 
 22
 
-Originario allegato
+Originario all.
 Le mod. possono essere consultate alla RU 2008 1223.
