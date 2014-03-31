@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.112"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/76351/de"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/76355/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15276"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Organisation des
 Regierungsrates und der Verwaltung
 (RVOV)
-Vom 11. April 2000 (Stand 1. Juli 2011)
+Vom 11. April 2000 (Stand 1. April 2014)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf das Gesetz über die Organisation des Regierungsrates und der
@@ -64,10 +64,10 @@ GS 95, 112
 1
 
 122.112
-Das Antragsrecht steht den Mitgliedern des Regierungsrates, für die Geschäfte der Staatskanzlei dem Staatsschreiber oder der Staatsschreiberin
-zu.
 2
 
+Das Antragsrecht steht den Mitgliedern des Regierungsrates, für die Geschäfte der Staatskanzlei dem Staatsschreiber oder der Staatsschreiberin
+zu.
 § 5*
 
 …
@@ -164,29 +164,31 @@ Das Finanzdepartement führt die Amtschreibereien (einschliesslich die Betreibun
 1
 Das Finanzdepartement lädt die Amtschreiber und die Amtschreiberinnen
 zur Sicherstellung der Führung der Amtschreibereien und des kantonalen
-Konkursamtes nach § 18 bis Absatz 2 bei Bedarf zu einer Konferenz ein. Die
+Konkursamtes nach § 18bis Absatz 2 bei Bedarf zu einer Konferenz ein. Die
 Einladung ist dem Obergericht und dem Amtschreiberei-Inspektorat zur
 Kenntnis zu bringen.
-
+2
+Das Amtschreiberei-Inspektorat führt zur Sicherstellung der Fachaufsicht
+nach § 22 Absatz 2 des Gesetzes über die Organisation des Regierungsrates
+und der Verwaltung2) sowie zur Sicherstellung der Fachausbildung nach Bedarf Fach-Amtschreiberkonferenzen durch. Grundlage bildet das Pflichtenheft des Obergerichtes für den Amtschreiberei-Inspektor oder die Amtschreiberei-Inspektorin. In der Regel nehmen auch die übrigen Notare und
+Notarinnen der Amtschreibereien und des kantonalen Konkursamtes an
+diesen Konferenzen teil. Die Einladung ist dem Obergericht und dem Finanzdepartement zur Kenntnis zu bringen.
 1)
+2)
 
+BGS 122.111.
 BGS 122.111.
 
 3
 
 122.112
-Das Amtschreiberei-Inspektorat führt zur Sicherstellung der Fachaufsicht
-nach § 22 Absatz 2 des Gesetzes über die Organisation des Regierungsrates
-und der Verwaltung1) sowie zur Sicherstellung der Fachausbildung nach Bedarf Fach-Amtschreiberkonferenzen durch. Grundlage bildet das Pflichtenheft des Obergerichtes für den Amtschreiberei-Inspektor oder die Amtschreiberei-Inspektorin. In der Regel nehmen auch die übrigen Notare und
-Notarinnen der Amtschreibereien und des kantonalen Konkursamtes an
-diesen Konferenzen teil. Die Einladung ist dem Obergericht und dem Fi nanzdepartement zur Kenntnis zu bringen.
 3
+
 Zur Erledigung von Aufträgen aus den Amtschreiberkonferenzen nach
 den Absätzen 1 und 2 sowie zur Besprechung von fachlichen und betrieblichen Problemen aus der Praxis der Amtschreibereien und des kantonalen
 Konkursamtes versammeln sich die Amtschreiber und die Amtschreiberinnen nach Bedarf zu einer internen Amtschreiberkonferenz. Diese konstituiert sich selbst. Nach Bedarf sind auch die übrigen Notare und Notarinnen
 der Amtschreibereien und des kantonalen Konkursamtes einzuladen. Die
 Einladung ist dem Obergericht, dem Finanzdepartement und dem Amtschreiberei-Inspektorat zur Kenntnis zu bringen.
-2
 
 4. Schlussbestimmungen
 § 19
@@ -212,30 +214,27 @@ Inkrafttreten
 Diese Verordnung tritt am 1. August 2000 in Kraft; ausgenommen sind
 die §§ 16-18 und § 20; diese treten am 1. August 2001 in Kraft. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
 
-1)
+5. Schluss- und Übergangsbestimmungen der
+Teilrevision vom 20. März 2006*
+§ 22* Schrittweiser Umzug der Konkursämter
+1
+Der Sitz des Konkursamtes Olten für die Amteien Olten-Gösgen sowie
+Thal-Gäu und des Konkursamtes Dornach für die Amtei Dorneck-Thierstein
+befindet sich ab 1. Juli 2006 in Oensingen. Die beiden Konkursämter werden vom 1. Juli 2006 bis am 31. Dezember 2006 vom Chef des Konkursamtes Olten geführt und per 1. Januar 2007 in das kantonale Konkursamt integriert.
+2
+Das Konkursamt Solothurn wird per 1. Januar 2007 nach Oensingen verlegt und in das kantonale Konkursamt integriert.
+
 2)
 3)
 4)
 
 4
 
-BGS 122.111.
 GS 91, 904 (BGS 122.221).
 BGS 122.51.
 BGS 122.222.71.
 
 122.112
-
-5. Schluss- und Übergangsbestimmungen der
-Teilrevision vom 20. März 2006*
-
-§ 22* Schrittweiser Umzug der Konkursämter
-1
-Der Sitz des Konkursamtes Olten für die Amteien Olten-Gösgen sowie
-Thal-Gäu und des Konkursamtes Dornach für die Amtei Dorneck-Thierstein
-befindet sich ab 1. Juli 2006 in Oensingen. Die beiden Konkursämter werden vom 1. Juli 2006 bis am 31. Dezember 2006 vom Chef des Konkursamtes Olten geführt und per 1. Januar 2007 in das kantonale Konkursamt in tegriert.
-2
-Das Konkursamt Solothurn wird per 1. Januar 2007 nach Oensingen verlegt und in das kantonale Konkursamt integriert.
 § 23*
 
 Führung des Betreibungsamtes Olten-Gösgen vom 1. Juli 2006 bis
@@ -254,7 +253,7 @@ Publiziert im Amtsblatt vom 15. September 2000.
 5
 
 122.112
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 06.07.2004
 06.07.2004
@@ -274,49 +273,58 @@ Beschluss
 14.11.2006
 22.10.2007
 22.10.2007
+05.04.2011
+
+Inkrafttreten
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2007
+01.01.2007
+01.07.2006
+01.07.2006
+01.07.2006
+01.07.2006
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2008
+01.01.2008
+01.07.2011
+
+Element
+§ 4 Abs. 1
+§5
+§ 10
+§ 11
+§ 12
+§ 13
+§ 17
+§ 18
+Titel 5.
+§ 22
+§ 23
+§ 24
+§ 14
+§ 15
+§ 18bis
+§ 18ter
+§ 14 Abs. 2
+§ 14 Abs. 3
+Anhang 1
+
+24.03.2014
+
+01.04.2014
+
+Anhang 1
 
 6
 
-Inkrafttreten
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2007
-01.01.2007
-01.07.2006
-01.07.2006
-01.07.2006
-01.07.2006
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2008
-01.01.2008
-
-Element
-§ 4 Abs. 1
-§5
-§ 10
-§ 11
-§ 12
-§ 13
-§ 17
-§ 18
-Titel 5.
-§ 22
-§ 23
-§ 24
-§ 14
-§ 15
-§ 18bis
-§ 18ter
-§ 14 Abs. 2
-§ 14 Abs. 3
-
 Änderung
 geändert
 aufgehoben
@@ -336,12 +344,15 @@ eingefügt
 eingefügt
 geändert
 aufgehoben
+Inhalt geändert
+Inhalt geändert
 
 GS Fundstelle
--
+GS 2011,12
+GS 2014, 7
 
 122.112
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 § 4 Abs. 1
 §5
@@ -361,6 +372,7 @@ Titel 5.
 § 22
 § 23
 § 24
+Anhang 1
 
 Beschluss
 06.07.2004
@@ -381,6 +393,7 @@ Beschluss
 20.03.2006
 20.03.2006
 20.03.2006
+05.04.2011
 
 Inkrafttreten
 01.01.2005
@@ -401,6 +414,13 @@ Inkrafttreten
 01.07.2006
 01.07.2006
 01.07.2006
+01.07.2011
+
+Anhang 1
+
+24.03.2014
+
+01.04.2014
 
 Änderung
 geändert
@@ -421,9 +441,12 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+Inhalt geändert
+Inhalt geändert
 
 GS Fundstelle
--
+GS 2011,12
+GS 2014, 7
 
 7
 
@@ -504,6 +527,7 @@ BAU- UND JUSTIZDEPARTEMENT (BJD)
 - Amtliche Vermessung; SO!GIS-Koordination8)
 - Denkmalpflege, Archäologie, Kulturgüterschutz9)
 - Verkehrssicherheit bei Strassen10)
+- Verkehrssicherheit bei Motorfahrzeugen und Führern11)
 
 DEPARTEMENT FÜR
 BILDUNG UND KULTUR
@@ -520,10 +544,10 @@ Studienberatung)
 - Berufsbildung
 - Fachschul-, Fachhochschul- und Hochschulwesen
 - Kulturpflege
-- ...11)
+- ...12)
 - Kirchenwesen
 - Sport
-- Bildungswesen im Bereich der Gesundheitsberufe12)
+- Bildungswesen im Bereich der Gesundheitsberufe13)
 
 1)
 2)
@@ -536,11 +560,13 @@ Studienberatung)
 9)
 10)
 11)
+
 12)
+13)
 
 2
 
-BJD Inkrafttreten der Neuorg. 'Umweltschutz unter einem Dach': 1. Januar 2001.
+BJD Inkrafttreten der Neuorganisation 'Umweltschutz unter einem Dach': 1. Januar 2001.
 BJD Lemma 10 Fassung vom 12. Juli 2005.
 BJD Lemma 11 aufgehoben am 28. September 2010.
 BJD Lemma 12 aufgehoben am 28. September 2010.
@@ -550,6 +576,7 @@ BJD Lemma 15 aufgehoben am 28. September 2010.
 BJD Lemma 16 angefügt am 12. Juli 2005.
 BJD Lemma 17 Fassung vom 28. September 2010.
 BJD Lemma 18 angefügt am 5. April 2011.
+BJD Lemma 19 angefügt am 24. März 2014.
 DBK Lemma 11 aufgehoben am 12. Juli 2005.
 DBK Lemma 14 angefügt am 12. Juli 2005.
 
@@ -614,7 +641,7 @@ und -tarife
 - Soziale Sicherheit (Sozial- und Krankenversicherung, soziale
 Dienste, Sozialhilfe, Sozialprojekte und soziale Dienstleistungen)
 - Freiheitsentziehung und Betreuung
-- Verkehrssicherheit bei Motorfahrzeugen und Führern3)
+- …3)
 - Ausländerwesen
 - Aufrechterhaltung der öffentlichen Sicherheit und Ordnung
 - Verhütung und Verfolgung von Straftaten
@@ -639,7 +666,7 @@ VOLKSWIRTSCHAFTSDEPARTEMENT (VWD)
 - Sozialversicherungen (AHV/IV/EL/EO/FAK/IPV)
 - Gebäudeversicherung, Feuerwehr, Brandschutz
 - Aufsicht über berufliche Vorsorge und Stiftungen6)
-- Gemeinden (inkl. Zivilstand und Bürgerrecht, Finanzausgleich
+- Gemeinden (inkl. Zivilstand und Bürgerrecht, Finanzausgleich)
 
 1)
 2)
@@ -652,7 +679,7 @@ VOLKSWIRTSCHAFTSDEPARTEMENT (VWD)
 
 DDI Lemma 4 aufgehoben am 12. Juli 2005.
 DDI Lemma 6 aufgehoben am 12. Juli 2005.
-DDI Lemma 9 Fassung vom 5. April 2011.
+DDI Lemma 9 aufgehoben am 24. März 2014.
 DDI Lemma 13 aufgehoben am 12. Juli 2005.
 VWD Lemma 13 Fassung vom 28. September 2010.
 VWD Lemma 16 angefügt am 21. Oktober 2003.
