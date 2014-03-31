@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/393"
 title: "Ordinanza del 23 maggio 2012 sul rilascio di prove dell'origine (ORPO)"
 short: "OAPO"
 lang: "it"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/393/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-393-20120701-it-pdf-a.pdf"
+version: "2014-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/393/20140401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-393-20140401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul rilascio di prove dell’origine
 946.32
 
 (ORPO)
-del 23 maggio 2012 (Stato 1° luglio 2012)
+del 23 maggio 2012 (Stato 1° aprile 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 capoverso 2, 4, 5 e 7 capoverso 5 della legge federale
@@ -119,23 +119,25 @@ a.
 
 disporre delle necessarie indicazioni e comprovarne l’esattezza; e
 
-b.
+b.9 conservare per tre anni i giustificativi delle indicazioni relative alle prove
+dell’origine; sono fatti salvi termini di conservazione più lunghi secondo le
+basi giuridiche di cui all’articolo 1.
+1bis I termini di conservazione valevoli per i giustificativi delle indicazioni relative
 
-conservare per almeno tre anni i giustificativi delle indicazioni relative alle
-prove dell’origine; sono fatti salvi termini di conservazione più lunghi
-secondo le basi giuridiche di cui all’articolo 1.
-
+alle prove dell’origine si applicano anche ai giustificativi delle indicazioni relative
+alle dichiarazioni dei fornitori di cui all’articolo 4 lettera f.10
 2 Chiunque richiede, allestisce o commissiona una prova dell’origine e successiva-
 
 mente constata che tale prova è stata rilasciata indebitamente, deve notificarlo
 all’Amministrazione federale delle dogane (AFD).
-
 5
 
 6
 7
 
 8
+9
+10
 
 2
 
@@ -149,8 +151,11 @@ cooperazione amministrativa: non pubblicato nella RU; il Protocollo può essere 
 in inglese oppure su quelle dell’Amministrazione delle dogane (www.ezv.admin.ch >
 Documentazione > Prescrizioni > D. 30).
 RS 0.632.317.581
+Nuovo testo giusta il n. I dell’O del 7 mar. 2014, in vigore dal 1° apr. 2014
+(RU 2014 713).
+Introdotto dal n. I dell’O del 7 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 713).
 
-Rilascio di prove dell’origine
+Rilascio di prove dell’origine. O
 
 946.32
 
@@ -241,9 +246,11 @@ Art. 11
 
 Emolumenti
 
-1 Gli emolumenti dell’AFD si fondano sull’ordinanza del 4 aprile 20079 sugli emo-
+1 Gli
 
-lumenti dell’Amministrazione federale delle dogane.
+emolumenti dell’AFD si fondano sull’ordinanza del 4 aprile 200711 sugli
+emolumenti dell’Amministrazione federale delle dogane.
+
 2 Per le prestazioni fornite nel quadro dell’esecuzione della presente ordinanza, le
 
 camere di commercio riscuotono emolumenti conformemente all’ordinanza del
@@ -264,7 +271,7 @@ Condizioni
 Per ottenere un’autorizzazione secondo l’articolo 12, l’esportatore deve adempiere le
 seguenti condizioni:
 
-9
+11
 
 4
 
@@ -294,7 +301,7 @@ originario.
 
 RS 631.035
 
-Rilascio di prove dell’origine
+Rilascio di prove dell’origine. O
 
 Art. 14
 
@@ -449,14 +456,11 @@ b.
 
 richiede, allestisce, commissiona o utilizza prove dell’origine inesatte;
 
-c.
-
-non adempie l’obbligo di cui all’articolo 5 capoverso 1 lettera b;
-
-Rilascio di prove dell’origine
+Rilascio di prove dell’origine. O
 
 946.32
 
+c.12 non adempie l’obbligo di cui all’articolo 5 capoversi 1 lettera b e 1bis;
 d.
 
 nega all’AFD i diritti di cui all’articolo 8;
@@ -477,7 +481,7 @@ genza, la pena è della multa sino a 20 000 franchi.
 3 Le
 
 infrazioni sono perseguite e giudicate dall’AFD conformemente alla legge
-federale del 22 marzo 197410 sul diritto penale amministrativo.
+federale del 22 marzo 197413 sul diritto penale amministrativo.
 
 4 La prescrizione del perseguimento è retta dall’articolo 11 capoverso 2 della legge
 
@@ -493,7 +497,7 @@ Art. 21
 
 Abrogazione e modifica del diritto vigente
 
-1 L’ordinanza del 28 maggio 199711 sull’approntamento delle prove d’origine è
+1 L’ordinanza del 28 maggio 199714 sull’approntamento delle prove d’origine è
 
 abrogata.
 2 La modifica del diritto vigente è disciplinata nell’allegato.
@@ -507,9 +511,12 @@ valide e sono considerate autorizzazioni secondo l’articolo 12 della presente 
 adempie le condizioni di cui all’articolo 13, gli impartisce un termine adeguato per
 conformarsi.
 
-10
-11
+12
+13
+14
 
+Nuovo testo giusta il n. I dell’O del 7 mar. 2014, in vigore dal 1° apr. 2014
+(RU 2014 713).
 RS 313.0
 [RU 1997 1382, 2005 2289 n. II, 2006 1079, 2007 1469 all. 4 n. 21, 2008 1833 all. n. 2]
 
@@ -526,7 +533,7 @@ La presente ordinanza entra in vigore il 1° luglio 2012.
 
 8
 
-Rilascio di prove dell’origine
+Rilascio di prove dell’origine. O
 
 946.32
 Allegato
@@ -534,9 +541,9 @@ Allegato
 
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
-...12
+...15
 
-12
+15
 
 Le mod. possono essere consultate alla RU 2012 3477.
 
