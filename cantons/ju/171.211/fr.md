@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "171.211"
 title: "Règlement du Parlement de la République et Canton du Jura"
 lang: "fr"
-version: "2013-04-24"
-source: "https://www.lexfind.ch/tolv/45854/fr"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/45858/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8565"
 format: "pdf"
 ---
@@ -274,10 +274,10 @@ Toute proposition peut être retirée par l’auteur jusqu’au vote y relatif.
 5
 
 Les amendements tendent à introduire une modification du texte de la
-proposition principale émanant du Gouvernement et de la commission. Ils
+proposition principale émanant du Gouvernement ou de la commission. Ils
 ne peuvent porter sur des dispositions autres que celles visées par le texte
 de la proposition principale, à moins qu'ils se rapportent directement à une
-intervention parlementaire dont le délai de réalisation est dépassé.3)
+intervention parlementaire dont le délai de réalisation est dépassé.3)11)
 Orateurs
 
 Art. 18 1 Tout orateur doit s’annoncer au président et ne peut s’exprimer
@@ -487,12 +487,12 @@ les règles suivantes :
 a) le nombre total des députés de l’ensemble des groupes est divisé par le
 nombre des sièges à répartir, augmenté d’un; le résultat, arrondi au
 nombre entier immédiatement supérieur, est le quotient;
+b) chaque groupe obtient autant de sièges que le nombre de ses députés
+contient de fois le quotient;
 
 8
 
 171.211
-b) chaque groupe obtient autant de sièges que le nombre de ses députés
-contient de fois le quotient;
 c) si tous les sièges ne sont pas répartis, le nombre des députés de
 chaque groupe est divisé par le nombre des sièges qu’il a déjà
 obtenus, augmenté d’un; un siège est attribué au groupe qui a le plus
@@ -553,9 +553,11 @@ besoin pour l’application du droit ou pour une recherche scientifique.
 L’article 14, alinéa 3, de la loi d’organisation du Parlement est réservé.
 5
 
-Lorsqu’une commission veut renvoyer un dossier au Gouvernement, elle
-en saisit le Bureau, qui le renvoie au Gouvernement.
-
+Lorsqu’une commission veut renvoyer un dossier au Gouvernement afin
+d'obtenir des compléments, elle en saisit le Bureau. Avant de transmettre
+le dossier au Gouvernement, le Bureau doit s'assurer que le renvoi ne peut
+être assimilé à un refus d'entrée en matière. Si tel n'est pas le cas, il
+retourne le dossier à la commission.11)
 6
 
 Le procès-verbal de la dernière séance d’une commission est accepté
@@ -579,8 +581,7 @@ b) la commission de l’environnement et de l’équipement;
 c)3) la commission de la justice;
 d)3) la commission des affaires extérieures et de la réunification;
 e) la commission de l’économie;
-f)
-la commission de la santé;
+f)11) la commission de la santé et des affaires sociales;
 g) la commission de l’éducation et de la formation.
 2
 
@@ -592,16 +593,17 @@ Parlement peut leur déléguer d’autres affaires.
 Les présidents des commissions permanentes sont élus par le Parlement
 pour une législature ou pour la fin d’icelle si l’élection a lieu en cours de
 législature. Chaque commission désigne son vice-président.
+
+10
+
+171.211
+
 Commission
 de gestion et
 des finances
 
 Art 38 1 La commission de gestion et des finances se compose de onze
 membres.
-
-10
-
-171.211
 2
 
 La commission :
@@ -655,15 +657,16 @@ planification, de l’urgence, du coût et de l’utilisation des crédits voté
 affaires dont le Parlement doit connaître et qui ont trait à l’environnement,
 aux travaux publics, aux constructions, aux transports et à l’énergie. Elle
 fait ses propositions au plénum du Parlement.3)
+
+11
+
+171.211
+
 3
 
 Les affaires qui ne concernent que des mesures de financement sont
 traitées par la commission de gestion et des finances, qui fait ses
 propositions au Parlement.
-
-11
-
-171.211
 
 Commission de
 la justice
@@ -718,28 +721,29 @@ Commission de
 l’économie
 
 Art. 42 1 La commission de l’économie se compose de sept membres.
+
+12
+
+171.211
 2
 
 Elle examine les affaires dont le Parlement doit connaître et qui ont trait à
 l’économie publique et à la fiscalité. Elle fait ses propositions au plénum du
 Parlement.3)
 
-12
-
-171.211
-
 Commission
-de la santé
+de la santé et
+des affaires
+sociales
 
-Art. 43 1 La commission de la santé se compose de sept membres.
+Art. 4311) 1 La commission de la santé et des affaires sociales se compose
+de sept membres.
 2
 
 Elle examine les affaires dont le Parlement doit connaître et qui ont trait à
-la santé publique, notamment l’enveloppe budgétaire annuelle, les
-comptes et le rapport d'activité de l'Hôpital du Jura, les crédits
-d’investissements pour les constructions hospitalières et la planification
-sanitaire et hospitalière. Elle fait ses propositions au plénum du
-Parlement.3)
+la santé publique, aux assurances sociales et à l'action sociale, notamment
+les comptes et le rapport d'activité de l'Hôpital du Jura ainsi que la
+planification sanitaire. Elle fait ses propositions au plénum du Parlement.
 
 Commission de
 la formation
@@ -780,14 +784,14 @@ Forme
 
 Art. 48 1 L’initiative parlementaire est déposée par écrit, signée et
 accompagnée d’un exposé des motifs, sur le bureau du président.
-2
-
-Elle est traitée au plus tard lors de la séance qui suit un délai de quatre
-mois après son dépôt, sous réserve de l'article 59a du présent règlement.7)
 
 13
 
 171.211
+2
+
+Elle est traitée au plus tard lors de la séance qui suit un délai de quatre
+mois après son dépôt, sous réserve de l'article 59a du présent règlement.7)
 
 Commission
 
@@ -942,7 +946,10 @@ Le député développe son interpellation lors de la séance suivante.
 
 3
 
-Le Gouvernement répond immédiatement ou à la prochaine séance.
+Le Gouvernement répond en principe immédiatement. S'il le juge
+nécessaire, il peut répondre à la prochaine séance. Cas échéant, il en
+informe au préalable l'interpellateur, qui peut demander de reporter le
+développement de son interpellation à la même séance.11)
 
 4
 
@@ -970,16 +977,18 @@ dans un délai de deux mois.
 
 L’auteur d’une question écrite déclare ensuite s’il est satisfait,
 partiellement satisfait ou non satisfait de la réponse.
-4
-
-La discussion est ouverte si douze députés le demandent à main levée.
 
 16
 
 171.211
-5
 
 Question orale
+
+4
+
+La discussion est ouverte si douze députés le demandent à main levée.
+
+5
 
 La question écrite ne donne lieu à aucun vote.
 
@@ -1028,16 +1037,16 @@ mais peut participer à la discussion.
 
 La motion interne acceptée est transmise, pour rapport et propositions,
 au Bureau ou à une commission qui doit statuer dans les deux ans.
-3
-
-Lorsque le Parlement veut exercer ses compétences en matière fédérale,
-prévues à l’article 84, lettres o et p, de la Constitution cantonale2), il adopte
-une motion interne.
 
 17
 
 171.211
 
+3
+
+Lorsque le Parlement veut exercer ses compétences en matière fédérale,
+prévues à l’article 84, lettres o et p, de la Constitution cantonale2), il adopte
+une motion interne.
 SECTION 7bis : Procédure d'urgence8)
 
 Urgence
@@ -1086,15 +1095,15 @@ d’elles obtienne la majorité absolue. Lorsqu’un objet est susceptible de
 fractionnement, on procède à des votes séparés si la demande en est
 faite.
 
+18
+
+171.211
+
 Vote final
 
 Art. 62 Lorsqu’aucune proposition n’est faite et que la discussion n’est pas
 demandée lors de la deuxième lecture, le Parlement procède
 immédiatement au vote final.
-
-18
-
-171.211
 
 Mode de vote
 
@@ -1146,15 +1155,13 @@ En ce qui concerne les recours en grâce, le vote a lieu au scrutin secret
 lorsque le Parlement est saisi de propositions divergentes. L’entrée en
 matière n’est pas sanctionnée par un vote.
 
+19
+
+171.211
 11
 
 Le vote a lieu au scrutin secret pour lever l’immunité d’un parlementaire.
 L’entrée en matière n’est pas sanctionnée par un vote.
-
-19
-
-171.211
-
 Vote du
 président
 a) au Parlement
@@ -1251,21 +1258,18 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : André Henzelin
 Le vice-chancelier : Jean-Claude Montavon
 
-1)
-2)
-3)
-
-RSJU 171.21
-RSJU 101
-Nouvelle teneur selon le ch. l du règlement du 13 décembre 2006, en vigueur depuis le
-1er mars 2007
-
 21
 
 171.211
 
-4)
+1)
 
+RSJU 171.21
+RSJU 101
+3)
+Nouvelle teneur selon le ch. l du règlement du 13 décembre 2006, en vigueur depuis le
+1er mars 2007
+4)
 Introduit par le ch. l du règlement du 13 décembre 2006, en vigueur depuis le 1er mars
 2007
 5)
@@ -1283,6 +1287,10 @@ Introduit(e) par le ch. l du règlement du 28 mars 2012, en vigueur depuis le 1e
 Introduit par le ch. l du règlement du 24 avril 2013
 10)
 RSJU 611
+11)
+Nouvelle teneur selon le ch. l du règlement du 26 février 2014, en vigueur depuis le
+1er avril 2014
+2)
 
 22
 
@@ -1343,7 +1351,7 @@ Commission de l’environnement et de l’équipement ..........................
 Commission de la justice..............................................................................................40
 Commission des affaires extérieures et de la réunification ..........................................41
 Commission de l’économie...........................................................................................42
-Commission de la santé ...............................................................................................43
+Commission de la santé et des affaires sociales..........................................................43
 Commission de la formation .........................................................................................44
 Commissions spéciales................................................................................................45
 (article 46 abrogé)
