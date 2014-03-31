@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "841.311"
 title: "Einführungsverordnung zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/103572/fr"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/103580/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19943"
 format: "pdf"
 ---
@@ -284,27 +284,33 @@ bénéficient d'une allocation pour impotent et
 
 b
 
-présentent un certificat médical détaillé indiquant dans quelle mesure elles remplissent les
-conditions énumérées à l'alinéa 1.
+démontrent, en présentant une attestation du besoin (al. 3) signée par un ou une médecin,
+qu'elles remplissent les conditions énumérées à l'alinéa 1. [Teneur du 12. 3. 2014]
 
-3 Ont également droit à la prestation prévue à l'alinéa 1, lettre d les personnes qui ne bénéficient pas
+3 L'attestation du besoin est établie au moyen de l'instrument d'évaluation des besoins de l'Association
+
+cantonale bernoise d'aide et de soins à domicile ou du Resident Assessment Instrument–Home-Care
+(RAI-HC). Une attestation est présentée lorsqu'un nouveau besoin se manifeste ou que le besoin se
+modifie, mais au plus tard une année après la présentation de la dernière attestation. [Teneur du 12. 3.
+2014]
+4 Ont également droit à la prestation prévue à l'alinéa 1, lettre d les personnes qui ne bénéficient pas
 
 d'une allocation pour impotent, lorsqu'elles souffrent d'une maladie progressive, à un stade très avancé et
 qui, au moment où la maladie ne réagit plus à un traitement curatif, n'ont plus qu'une espérance de vie
 limitée. Il convient de prouver la nécessité de recourir à cette prestation au moyen d'un certificat médical
-détaillé qui précise dans quelle mesure les conditions prévues à l'alinéa 1, lettre d sont remplies. [Teneur
-du 17. 10. 2012]
-4 Si le tarif d'un établissement public ou reconnu d'utilité publique est échelonné selon les conditions de
+détaillé qui précise dans quelle mesure les conditions prévues à l'alinéa 1, lettre d sont remplies. [Ancien
+alinéa 3]
+5 Lorsque l'attestation du besoin est établie conformément aux alinéas 2, lettre b et 3, les frais pour les
 
-revenu et de fortune, seul le tarif le plus bas est pris en compte. [Anciens alinéas 2 à 4]
-5 Les frais d'aide ainsi que les frais découlant de tâches d'assistance dispensées par des institutions
+prestations au sens de l'alinéa 1 sont remboursés à un tarif horaire de 46 francs au maximum, avec un
+forfait de déplacement journalier de 5 francs. [Teneur du 12. 3. 2014]
+6 Si la personne assurée vit dans un appartement protégé rattaché à un foyer qui fournit les prestations,
 
-privées sont remboursés dans la mesure où ils correspondent aux frais encourus dans un établissement
-public ou reconnu d'utilité publique. [Anciens alinéas 2 à 4]
-6 Les frais d'aide ainsi que les frais découlant des tâches d'assistance dispensées par des membres de la
+aucun forfait de déplacement au sens de l'alinéa 5 n'est remboursé. [Teneur du 12. 3. 2014]
+7 Les frais d'aide ainsi que les frais découlant des tâches d'assistance dispensées par des membres de la
 
 famille sont remboursés au tarif horaire de 25 francs et jusqu'à concurrence de la perte de gain au plus si
-lesdits membres de la famille [Anciens alinéas 2 à 4]
+lesdits membres de la famille [Ancien alinéa 6]
 a
 
 ne sont pas pris en compte dans le calcul de la prestation complémentaire;
@@ -318,20 +324,42 @@ c
 
 n'ont pas encore atteint l'âge ordinaire donnant droit à la rente de l'AVS.
 
+8 La personne assurée a droit au remboursement des frais au sens de l'alinéa 7 sur présentation d'un
+
+certificat médical détaillé indiquant dans quelle mesure les conditions énumérées à l'alinéa 1 sont
+remplies. [Introduuit le 12. 3. 2014]
 Art. 17
-3. Aide et tâches d’assistance au ménage
-1 Les frais, dûment établis, inhérents à l’aide nécessaire ainsi qu’aux tâches d’assistance apportées dans
+3. Aide et tâches d'assistance au ménage
+1 Les frais, dûment établis, inhérents à l'aide nécessaire ainsi qu'aux tâches d'assistance apportées dans
 
 la tenue du ménage sont remboursés.
-2 L’article 16, alinéa 2, régit le remboursement de frais découlant de prestations dispensées par des
+2 Lorsqu'une attestation du besoin signée par un ou une médecin (al. 3) confirme que ces prestations sont
 
-services publics ou reconnus d’utilité publique et l’article 16, alinéa 3 régit le remboursement de frais
-assumés par des institutions privées.
-3 Les frais inhérents à l’aide fournie par les membres de la famille ou par des tiers qui ne sont pas
+nécessaires pour la personne assurée, les frais pour les prestations au sens de l'alinéa 1 sont remboursés
+à un tarif horaire de 46 francs au maximum, avec un forfait de déplacement journalier de 5 francs. [Teneur
+du 12. 3. 2014]
+3 L'attestation du besoin est établie au moyen de l'instrument d'évaluation des besoins de l'Association
 
-engagés par une organisation de maintien à domicile reconnue sont remboursés uniquement si le membre
-de la famille ou le tiers ne vit pas dans le même ménage que la personne assurée. Les frais sont pris en
-compte jusqu’à concurrence de 25 francs l’heure et de 4800 francs par année.
+cantonale bernoise d'aide et de soins à domicile ou du Resident Assessment Instrument–Home-Care
+(RAI-HC). Une attestation est présentée lorsqu'un nouveau besoin se manifeste ou que le besoin se
+modifie, mais au plus tard une année après la présentation de la dernière attestation. [Teneur du 12. 3.
+2014]
+4 Si la personne assurée vit dans un appartement protégé rattaché à un foyer qui fournit les prestations,
+
+aucun forfait de déplacement au sens de l'alinéa 2 n'est remboursé. [Introduit le 12. 3. 2014]
+5 Si une organisation fournit lors de la même intervention des prestations d'assistance et des prestations
+
+d'aide ménagère, un seul forfait de déplacement est remboursé. [Introduit le 12. 3. 2014]
+6 Les frais inhérents à l'aide fournie par les membres de la famille ou par des tiers ne sont remboursés
+
+que si le membre de la famille ou le tiers ne vit pas dans le même ménage que la personne assurée. Ces
+frais sont pris en compte jusqu'à concurrence de 25 francs l'heure et de 4800 francs par année. [Introduit
+le 12. 3. 2014]
+7 La personne assurée a droit au remboursement des frais au sens de l'alinéa 6 sur présentation d'un
+
+certificat médical détaillé indiquant dans quelle mesure les prestations d'aide ménagère lui sont
+nécessaires. [Introduit le 12. 3. 2014]
+
 Art. 18
 4. Aide, soins et tâches d’assistance à des personnes d’un degré d’impotence moyen ou grave par du
 personnel engagé directement
@@ -358,7 +386,6 @@ Aide, soins et tâches d’assistance à des invalides séjournant dans des stru
 1 Les frais d’aide, de soins et de tâches d’assistance afférents à des invalides séjournant dans un foyer de
 
 jour, un atelier d’occupation ou une structure de jour analogue sont remboursés
-
 a
 
 si la personne invalide y séjourne plus de cinq heures par jour et
@@ -480,6 +507,7 @@ moyens auxiliaires par l’assurance-invalidité (OMAI) [RS 831.232.51].
 Art. 28
 6. Frais de réparation, d’adaptation, de renouvellement et dépenses résultant d’un entraînement particulier
 Les dispositions de l’ordonnance concernant la remise de moyens auxiliaires par l’assurance-invalidité
+
 s’appliquent par analogie au remboursement des frais de réparation, d’adaptation et de renouvellement
 ainsi qu’à celui des dépenses résultant d’un entraînement particulier à l’emploi de moyens auxiliaires ou
 d’appareils de soins.
@@ -501,7 +529,6 @@ Compétence et requête
 1 La Caisse de compensation du canton de Berne (CCB) est compétente pour fixer et verser les
 
 prestations complémentaires.
-
 2 Toute personne requérante doit faire valoir son droit aux prestations complémentaires par écrit auprès
 
 de l’agence AVS de son lieu de domicile.
@@ -544,6 +571,7 @@ Remboursement volontaire
 
 peuvent rembourser les subventions d'investissement versées entre le 1er janvier 1991 et le 31 décembre
 2010 par le canton au sens de la législation sur l'aide sociale. Les subventions d'investissement qui sont
+
 versées pour des cas particuliers tels que le respect du standard Minergie 2010 ou des mesures de
 confortement parasismique ne sont pas concernées.
 2 Les foyers et les hôpitaux qui veulent rembourser les subventions d'investissement doivent conclure une
@@ -577,7 +605,6 @@ le taux hypothécaire de référence du mois de mars de l'année précédente, a
 2012, le supplément s'élève à 0,25 pour cent puis s'accroît pour chacune des années suivantes de 0,25
 pour cent. A partir de 2017, le supplément n'augmente plus.
 Art. 33b [Introduit le 11. 8. 2010]
-
 Caducité de l'obligation de rembourser sous condition
 L'obligation de rembourser imposée lors de l'octroi d'une subvention d'investissement pour les cas où le
 foyer ou l'hôpital ferait l'objet d'une aliénation totale ou partielle, changerait d'affectation ou verrait son
@@ -630,6 +657,7 @@ comme rattaché à un foyer reconnu. [Teneur du 17. 10. 2012]
 Art. 35
 Modification d’actes législatifs
 Les actes législatifs suivants sont modifiés:
+
 1. Ordonnance du 10 septembre 1980 sur l’aide au recouvrement et les avances de contributions
 d’entretien pour enfants: [RSB 213.221]
 2. Ordonnance du 18 décembre 2002 concernant le système d’information sur les données
@@ -758,6 +786,10 @@ a
 
 Cannes longues d'aveugles
 
+Retouches orthopédiques
+coûteuses aux chaussures de
+confection.
+
 b
 
 Chiens-guides pour aveugles
@@ -782,23 +814,6 @@ avec son entourage
 a
 
 Machines à écrire automatiques
-
-Retouches orthopédiques
-coûteuses aux chaussures de
-confection.
-
-S'il est établi que la personne
-assurée saura s'occuper d'un
-chien-guide et que, grâce à celuici, elle sera capable de se
-déplacer seule hors de son
-domicile.
-
-Lorsque la personne assurée est
-incapable de parler et d'écrire
-par suite de paralysie et ne peut
-établir des contacts avec son
-entourage qu'à l'aide de cet
-appareil.
 
 b
 
@@ -876,6 +891,20 @@ Potences
 
 Légende:
 *: Les frais d'achat sont remboursés.
+
+S'il est établi que la personne
+assurée saura s'occuper d'un
+chien-guide et que, grâce à celuici, elle sera capable de se
+déplacer seule hors de son
+domicile.
+
+Lorsque la personne assurée est
+incapable de parler et d'écrire
+par suite de paralysie et ne peut
+établir des contacts avec son
+entourage qu'à l'aide de cet
+appareil.
+
 Appendice
 16.9.2009 Oi
 ROB 09–108; en vigueur dès le 1. 1. 2010
@@ -893,7 +922,6 @@ ROB 12–87; en vigueur dès le 1. 1. 2013 [Approuvée par le Département féd�
 2012 (ROB 12–107)]
 
 Dispositions transitoires
-
 a
 
 Le remboursement de l'aide et des tâches d'assistance à domicile qui ont fait l'objet d'une
@@ -908,3 +936,5 @@ sont facturées entre le 1er janvier 2013 et le 31 décembre 2014.
 
 4.12.2013 Oi
 ROB 14–9; en vigueur dès le 1. 1. 2014
+12.3.2014 Oi
+ROB 14–35; en vigueur dès le 1. 4. 2014
