@@ -3,1019 +3,658 @@ jurisdiction: "LU"
 number: "725a"
 title: "Kantonale Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/60407/de"
+version: "2014-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/725a/versions/2655/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11430"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 725a
-Kantonale Verordnung
-über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Kantonale Jagdverordnung)
-vom 28. Juni 1990* (Stand 1. Januar 2010)
+725a
+
+Kantonale Verordnung<br>über die Jagd und den Schutz wildlebender Säugetiere und Vögel
+
+(Kantonale Jagdverordnung)
+
+vom 08.06.1990 (Stand 01.04.2014)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 2 Absatz 1, 8 Absatz 1, 18 Absatz 6, 20 Absatz 2, 21 Absätze 4 und
-6, 23 Absatz 1, 24, 31 Absätze 1 und 2, 32 Absätze 1 und 2, 39 Absatz 2, 41, 47 Absatz
-3, 48 Absatz 2, 49 Absatz 2d und 50 Absatz 1c des Kantonalen Jagdgesetzes vom 5. Dezember 19891, 2
-auf Antrag des Volkswirtschaftsdepartementes,
+
+gestützt auf die §§ 2 Absatz 1, 8 Absatz 1, 18 Absatz 6, 20 Absatz 2, 21 Absätze 4 und 6, 23 Absatz 1, 24, 31 Absätze 1 und 2, 32 Absätze 1 und 2, 39 Absatz 2, 41, 47 Absatz 3, 48 Absatz 2, 49 Absatz 2d und 50 Absatz 1c des Kantonalen Jagdgesetzes vom 5. Dezember 1989[^1],
+
+auf Antrag des Volkswirtschaftsdepartementes, \*
+
 beschliesst:
 
-1. Allgemeine Bestimmungen 3
-§ 14
+# 1 Allgemeine Bestimmungen \*
 
-Zuständige Behörden
-Das Bau-, Umwelt- und Wirtschaftsdepartement ist das zuständige Departement nach
-dem Kantonalen Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Kantonales Jagdgesetz) vom 5. Dezember 19895.
+###### § 1 \* Zuständige Behörden
 
-1
+<sup>1</sup> Das Bau-, Umwelt- und Wirtschaftsdepartement ist das zuständige Departement nach dem Kantonalen Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Kantonales Jagdgesetz) vom 5. Dezember 1989[^2].
 
-2
-Die Dienststelle Landwirtschaft und Wald nimmt die im Kantonalen Jagdgesetz der zuständigen Dienststelle übertragenen Aufgaben und Befugnisse wahr.
+<sup>2</sup> Die Dienststelle Landwirtschaft und Wald nimmt die im Kantonalen Jagdgesetz der zuständigen Dienststelle übertragenen Aufgaben und Befugnisse wahr.
 
-* G 1990 432; Abkürzung JV. Vom Bundesrat am 28. Juni 1990 genehmigt.
-1
-SRL Nr. 725
-2
-Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004
-(G 2004 208).
-3
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
-4
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
-5
-SRL Nr. 725. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+###### § 1a \* Jagdreviere
 
-2
+<sup>1</sup> Die Dienststelle Landwirtschaft und Wald führt ein Verzeichnis über die von ihr festgelegten Jagdreviere.
 
-Nr. 725a
+# 2 Verpachtung der Jagdreviere
 
-§ 1a6
+###### § 2 Vergabe
 
-Jagdreviere
-Die Dienststelle Landwirtschaft und Wald führt ein Verzeichnis über die von ihr festgelegten Jagdreviere.
+<sup>1</sup> Die Jagdreviere werden bis spätestens Ende Februar des letzten Jagdpachtjahres verpachtet.
 
-2. Verpachtung der Jagdreviere
-§2
+<sup>2</sup> Die Dienststelle Landwirtschaft und Wald stellt für alle Jagdgesellschaften einen einheitlichen Jagdpachtvertrag auf. Die Jagdpachtverträge enthalten im Anhang eine Karte im Massstab 1:25000 mit den rechtsgültigen Grenzen der Jagdreviere. \*
 
-Vergabe
-Die Jagdreviere werden bis spätestens Ende Februar des letzten Jagdpachtjahres verpachtet.
-1
+###### § 3 Anzahl Jagdpächter
 
-2
-Die Dienststelle Landwirtschaft und Wald stellt für alle Jagdgesellschaften einen einheitlichen Jagdpachtvertrag auf. Die Jagdpachtverträge enthalten im Anhang eine Karte
-im Massstab 1:25 000 mit den rechtsgültigen Grenzen der Jagdreviere. 7
+<sup>1</sup> Die Anzahl Mitglieder einer Jagdgesellschaft beträgt bei einer Revierfläche \*
 
-§3
-1
+| Revierfläche | mindestens | höchstens |
+|---|---|---|
+| bis zu 500 ha | 3 | 5 |
+| bis zu 800 ha | 5 | 9 |
+| bis zu 1200 ha | 6 | 12 |
+| bis zu 1500 ha | 7 | 14 |
+| über 1500 ha | 9 | 17 |
 
-Anzahl Jagdpächter
-Die Anzahl Mitglieder einer Jagdgesellschaft beträgt bei einer Revierfläche
+<sup>2</sup> Die Dienststelle Landwirtschaft und Wald kann auf Gesuch einer Jagdgesellschaft feststellen, dass Seeflächen eines Jagdreviers bei der Mitgliederzahl nicht zu berücksichtigen sind. \*
 
-a.
-b.
-c.
-d.
-e.
+###### § 4 Personelle Veränderungen
 
-bis zu 500 ha
-bis zu 800 ha
-bis zu 1200 ha
-bis zu 1500 ha
-über 1500 ha
+<sup>1</sup> Personelle Veränderungen im Pachtverhältnis gemäss § 8 Absatz 4 des Kantonalen Jagdgesetzes sind der Gemeinde und der Dienststelle Landwirtschaft und Wald zu melden. \*
 
-mindestens
+<sup>2</sup> Scheidet ein Mitglied der Jagdgesellschaft aus, bleibt der Jagdpachtvertrag mit den übrigen Mitgliedern in Kraft.
 
-3
-5
-6
-7
-9
+###### § 5 \* Ausschreibungsverfahren
 
-höchstens
+<sup>1</sup> Die Dienststelle Landwirtschaft und Wald schreibt die Neuverpachtung der Jagdreviere spätestens im Januar des letzten Jagdpachtjahres im Kantonsblatt aus.
 
-4
-8
-10
-12
-15
+<sup>2</sup> Die Pachtangebote der Jagdgesellschaften sind an die zuständige Gemeinde zu richten.
 
-2
+<sup>3</sup> Die Dienststelle legt mit der Ausschreibung der Jagdreviere im Kantonsblatt jeweils fest, bis zu welchem Termin die Pachtangebote bei der zuständigen Gemeinde einzureichen sind. Die Pachtangebote müssen wenigstens den Schatzungswert erreichen und der Vorschrift betreffend Mindest- und Höchstpächterzahlen entsprechen (§ 3). Verspätet eingereichte Pachtangebote sind bei der Versteigerung beziehungsweise Vergabe der Jagdreviere nicht zu berücksichtigen.
 
-Die Dienststelle Landwirtschaft und Wald kann auf Gesuch einer Jagdgesellschaft feststellen, dass Seeflächen eines Jagdreviers bei der Mitgliederzahl nicht zu berücksichtigen sind. 8
+<sup>4</sup> Die zuständige Gemeinde teilt den Bewerbern Ort und Zeit der Versteigerung unter Angabe der Steigerungs- und Pachtbedingungen mit.
 
-§4
+<sup>5</sup> Bewirbt sich nur eine Jagdgesellschaft um die Pacht des Jagdreviers, kann die zuständige Gemeinde das Jagdrevier ohne öffentliche Versteigerung durch Abschluss eines schriftlichen Pachtvertrags verpachten.
 
-Personelle Veränderungen
-Personelle Veränderungen im Pachtverhältnis gemäss § 8 Absatz 4 des Kantonalen
-Jagdgesetzes sind der Gemeinde und der Dienststelle Landwirtschaft und Wald zu melden. 9
-1
+###### § 6 \* Zuständige Gemeinde
 
-2
+<sup>1</sup> Zuständige Gemeinde ist die Einwohnergemeinde mit dem grössten Gebietsanteil am Jagdrevier.
 
-Scheidet ein Mitglied der Jagdgesellschaft aus, bleibt der Jagdpachtvertrag mit den übrigen Mitgliedern in Kraft.
+###### § 7 Versteigerungsverfahren
 
-6
+<sup>1</sup> Die Versteigerung erfolgt nach den Steigerungsbedingungen der Dienststelle Landwirtschaft und Wald. Diese sind an der Versteigerungsverhandlung vorzulesen. \*
 
-Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
-9
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-7
-8
+<sup>2</sup> Wer bei der Steigerung ein Angebot macht, hat anzugeben, für wen er bietet. Er hat zudem den Nachweis zu erbringen, dass die vorgeschriebene Mindestzahl der Mitglieder der Jagdgesellschaft hinter dem Steigerungsangebot steht.
 
-Nr. 725a
+<sup>3</sup> Auf das Pachtprivileg kann eine Jagdgesellschaft Anspruch erheben, wenn die Mindestpächterzahl gemäss § 3 dieser Verordnung
 
-3
+- a. aus bisherigen Pächtern besteht oder
+- b. sich aus andern in der Reviergemeinde wohnhaften Bewerbern zusammensetzt.
 
-§ 510
+###### § 8 \* Zweite Versteigerung, freihändige Verpachtung
 
-Ausschreibungsverfahren
-Die Dienststelle Landwirtschaft und Wald schreibt die Neuverpachtung der Jagdreviere
-spätestens im Januar des letzten Jagdpachtjahres im Kantonsblatt aus.
-1
+<sup>1</sup> Erfolgt kein oder kein genügendes Angebot, kann die Gemeinde eine zweite Versteigerung anordnen. Wird auch hier kein oder kein genügendes Angebot gemacht, kann das Jagdrevier zum Schatzungswert freihändig vergeben werden.
 
-2
+###### § 9 \* Protokoll
 
-Die Pachtangebote der Jagdgesellschaften sind an die zuständige Gemeinde zu richten.
+<sup>1</sup> Über die Versteigerung ist ein Protokoll zu führen, das der Dienststelle Landwirtschaft und Wald innert zehn Tagen seit der Verhandlung zuzustellen ist.
 
-3
+###### § 10 Jagdpachtzins
 
-Die Dienststelle legt mit der Ausschreibung der Jagdreviere im Kantonsblatt jeweils
-fest, bis zu welchem Termin die Pachtangebote bei der zuständigen Gemeinde einzureichen sind. Die Pachtangebote müssen wenigstens den Schatzungswert erreichen und der
-Vorschrift betreffend Mindest- und Höchstpächterzahlen entsprechen (§ 3). Verspätet
-eingereichte Pachtangebote sind bei der Versteigerung beziehungsweise Vergabe der
-Jagdreviere nicht zu berücksichtigen.
-4
+<sup>1</sup> Der jährliche Jagdpachtzins ist zusammen mit dem jährlichen Zinszuschlag nach § 54 Absatz 2 des Kantonalen Jagdgesetzes bei der Gemeinde, welche die öffentliche Versteigerung der Jagdpacht durchgeführt beziehungsweise den schriftlichen Jagdpachtvertrag für den Kanton abgeschlossen hat, bis zum 1. April im voraus zu bezahlen. \*
 
-Die zuständige Gemeinde teilt den Bewerbern Ort und Zeit der Versteigerung unter
-Angabe der Steigerungs- und Pachtbedingungen mit.
-5
+<sup>2</sup> Die Gemeinde liefert den Anteil des Kantons am jährlichen Jagdpachtzins samt dem jährlichen Zuschlag nach § 54 Absatz 2 des Kantonalen Jagdgesetzes bis 15. April der Staatskasse ab.
 
-Bewirbt sich nur eine Jagdgesellschaft um die Pacht des Jagdreviers, kann die zuständige Gemeinde das Jagdrevier ohne öffentliche Versteigerung durch Abschluss eines
-schriftlichen Pachtvertrags verpachten.
+<sup>3</sup> Die Staatskasse schreibt den Zuschlag der kantonalen Jagdkasse gut.
 
-§ 611
+<sup>4</sup> Wer vorzeitig aus der Jagdgesellschaft austritt, hat keinen Anspruch auf Rückerstattung des von ihm bezahlten Anteils am Jagdpachtzins und am Zuschlag.
 
-Zuständige Gemeinde
-Zuständige Gemeinde ist die Einwohnergemeinde mit dem grössten Gebietsanteil am
-Jagdrevier.
+<sup>5</sup> Als Veränderungen im Sinn von § 14 Absatz 2 des Kantonalen Jagdgesetzes gelten Beeinträchtigungen, die den jagdlichen Wert eines Reviers nachhaltig beeinflussen und bei der Festsetzung des Schatzungswerts nicht berücksichtigt werden konnten.
 
-§7
+# 3 Jagdberechtigung
 
-Versteigerungsverfahren
-Die Versteigerung erfolgt nach den Steigerungsbedingungen der Dienststelle Landwirtschaft und Wald. Diese sind an der Versteigerungsverhandlung vorzulesen. 12
-1
+###### § 10a \* Anerkennung ausländischer Fähigkeitsausweise
 
-2
-Wer bei der Steigerung ein Angebot macht, hat anzugeben, für wen er bietet. Er hat
-zudem den Nachweis zu erbringen, dass die vorgeschriebene Mindestzahl der Mitglieder
-der Jagdgesellschaft hinter dem Steigerungsangebot steht.
-3
+<sup>1</sup> Ausländische Fähigkeitsausweise werden anerkannt, wenn sie gleichwertig sind und der Inhaber zum Zeitpunkt der Ausstellung mindestens zwei Jahre im betreffenden Land Wohnsitz hatte.
 
-Auf das Pachtprivileg kann eine Jagdgesellschaft Anspruch erheben, wenn die Mindestpächterzahl gemäss § 3 dieser Verordnung
-a. aus bisherigen Pächtern besteht oder
-b. sich aus andern in der Reviergemeinde wohnhaften Bewerbern zusammensetzt.
+###### § 11 \* Jagdpass
 
-10
-11
-12
+<sup>1</sup> Der Jagdpass ist nicht übertragbar. Er ist nur gültig, wenn der Inhaber gemäss den bundesrechtlichen Vorschriften versichert, die Passgebühr bezahlt und der Nachweis der Treffsicherheit erbracht ist. \*
 
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+<sup>2</sup> Der Jagdpass enthält die Personalien des Inhabers und der Tagesjagdpass zusätzlich die Angaben über Ort und Dauer der Gültigkeit. Der Jahresjagdpass ist mit einer Fotografie des Inhabers zu versehen und von diesem zu unterzeichnen.
 
-4
+###### § 12 Abgabe der Jagdpässe
 
-Nr. 725a
+<sup>1</sup> Die Dienststelle Landwirtschaft und Wald gibt die Jagdpässe ab. \*
 
-§ 813
+<sup>2</sup> Jagdpässe können auch auf dem Korrespondenzweg abgegeben werden.
 
-Zweite Versteigerung, freihändige Verpachtung
-Erfolgt kein oder kein genügendes Angebot, kann die Gemeinde eine zweite Versteigerung anordnen. Wird auch hier kein oder kein genügendes Angebot gemacht, kann das
-Jagdrevier zum Schatzungswert freihändig vergeben werden.
+###### § 13 Gebühren
 
-§ 914
+<sup>1</sup> Die Jagdpassgebühren betragen \*
 
-Protokoll
-Über die Versteigerung ist ein Protokoll zu führen, das der Dienststelle Landwirtschaft
-und Wald innert zehn Tagen seit der Verhandlung zuzustellen ist.
+- 1. für Jagdpächter und Jagdaufseher:
+  -  mit Wohnsitz im Kanton Luzern:
+  -  ohne Wohnsitz im Kanton Luzern:
+- 2. für Jagdgäste:
+  -  mit Wohnsitz im Kanton Luzern:
+  -  ohne Wohnsitz im Kanton Luzern:
 
-§ 10
+<sup>2</sup> Die Jagdpassgebühren fallen zu zwei Drittel in die Staatskasse und zu einem Drittel in die Jagdkasse.
 
-Jagdpachtzins
-Der jährliche Jagdpachtzins ist zusammen mit dem jährlichen Zinszuschlag nach § 54
-Absatz 2 des Kantonalen Jagdgesetzes bei der Gemeinde, welche die öffentliche Versteigerung der Jagdpacht durchgeführt beziehungsweise den schriftlichen Jagdpachtvertrag für den Kanton abgeschlossen hat, bis zum 1. April im voraus zu bezahlen. 15
-1
+###### § 14 Unfallversicherung
 
-2
+<sup>1</sup> Die Unfallversicherung nach § 20 des Kantonalen Jagdgesetzes muss mindestens für folgende Versicherungsleistungen abgeschlossen werden:
 
-Die Gemeinde liefert den Anteil des Kantons am jährlichen Jagdpachtzins samt dem
-jährlichen Zuschlag nach § 54 Absatz 2 des Kantonalen Jagdgesetzes bis 15. April der
-Staatskasse ab.
+- a. Fr. 20 000.– im Todesfall,
+- b. Fr. 100 000.– bei gänzlicher Invalidität,
+- c. Fr. 40.– Taggeld bei vorübergehender Arbeitsunfähigkeit nebst unbegrenzten Heilungskosten während 5 Jahren.
 
-3
+###### § 14a \* Nachweis der Treffsicherheit
 
-Die Staatskasse schreibt den Zuschlag der kantonalen Jagdkasse gut.
+<sup>1</sup> Der Nachweis der Treffsicherheit ist in einer behördlich bewilligten Jagdschiessanlage oder an einem behördlich zugelassenen Schiessanlass zu erbringen.
 
-4
+<sup>2</sup> Für den Bezug eines Jagdpasses ist die Treffsicherheit für die auf der Jagd verwendete Jagdwaffe (Kugel- und/oder Schrotschuss) nachzuweisen. Der Nachweis darf nicht älter als ein Jahr sein.
 
-Wer vorzeitig aus der Jagdgesellschaft austritt, hat keinen Anspruch auf Rückerstattung
-des von ihm bezahlten Anteils am Jagdpachtzins und am Zuschlag.
-5
+<sup>3</sup> Es ist folgendes Schiessprogramm zu erfüllen:
 
-Als Veränderungen im Sinn von § 14 Absatz 2 des Kantonalen Jagdgesetzes gelten Beeinträchtigungen, die den jagdlichen Wert eines Reviers nachhaltig beeinflussen und bei
-der Festsetzung des Schatzungswerts nicht berücksichtigt werden konnten.
+- a. Kugelschiessen auf Scheibe mit Zehnerwertung:
+  -  Scheibendistanz: 90–150 m,
+  -  Mindestanforderung: 4 Treffer in Folge, als Treffer gelten die Punkte 10, 9 und 8,
+  -  Stellung: frei wählbar, Schiessgestelle sind nicht erlaubt,
+- b. Schrotschiessen auf dreiteilige Kippscheibe oder Scheibe mit gleichwertiger elektronischer Trefferanzeige auf eine Distanz von maximal 30 m oder auf Rollhase oder Tontaube:
+  -  Mindestanforderung: 4 Treffer in Folge, als Treffer gelten bei Scheiben die beiden vorderen Sektoren,
+  -  Doublieren gestattet.
 
-3. Jagdberechtigung
-§ 1116
+<sup>4</sup> Das Schiessprogramm kann bis zur Erfüllung wiederholt werden.
 
-Jagdpass
-Der Jagdpass ist nicht übertragbar. Er ist nur gültig, wenn der Inhaber gemäss den bundesrechtlichen Vorschriften versichert ist und sowohl der Pachtzins wie auch die Passgebühr bezahlt sind.
-1
+<sup>5</sup> Die Dienststelle Landwirtschaft und Wald stellt ein Formular zur Verfügung, auf welchem der Schütze sowie der Standwart oder ein Mitglied der Jagdprüfungskommission die Erfüllung des Schiessprogramms mit ihrer Unterschrift bestätigen.
 
-2
-Der Jagdpass enthält die Personalien des Inhabers und der Tagesjagdpass zusätzlich die
-Angaben über Ort und Dauer der Gültigkeit. Der Jahresjagdpass ist mit einer Fotografie
-des Inhabers zu versehen und von diesem zu unterzeichnen.
-13
+<sup>6</sup> Als Nachweis der Treffsicherheit gilt auch die erfolgreich absolvierte Schiessprüfung während der Jagdausbildung.
 
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-16
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
-14
-15
+<sup>7</sup> Die Dienststelle Landwirtschaft und Wald kann gleichwertige ausserkantonale und ausländische Nachweise der Treffsicherheit anerkennen.
 
-Nr. 725a
+# 4 Ausübung der Jagd
 
-5
+###### § 15 Wild- und Jagdstatistik
 
-§ 12
-1
-2
+<sup>1</sup> Die Schalenwildbestände sind von der Jagdgesellschaft zu erheben. Die Dienststelle Landwirtschaft und Wald erlässt Weisungen über die Durchführung. \*
 
-Abgabe der Jagdpässe
-Die Dienststelle Landwirtschaft und Wald gibt die Jagdpässe ab. 17
-Jagdpässe können auch auf dem Korrespondenzweg abgegeben werden.
+<sup>2</sup> Die Jagdgesellschaft hat eine laufende Kontrolle zu führen, über
 
-§ 13
-1
+- a. das im Jagdrevier erlegte Wild,
+- b. das Fallwild.
 
-Gebühren
-Die Jagdpassgebühren betragen
+###### § 16 \* Abschussplan
 
-1.
-2.
-3.
+<sup>1</sup> Gestützt auf die Wildbestandeserhebungen hat die Jagdgesellschaft einen Abschussplan zu erstellen, der die wald- und landwirtschaftlichen sowie die naturschützerischen Anliegen berücksichtigt.
 
-für Jagdpächter:
-a. mit Wohnsitz im Kanton Luzern
-b. ohne Wohnsitz im Kanton Luzern
-für Jagdaufseher und Wildhüter:
-für Jagdgäste:
-a. mit Wohnsitz im Kanton Luzern
-b. ohne Wohnsitz im Kanton Luzern
+<sup>2</sup> Der Abschussplan für Rehe ist auf Verlangen der Dienststelle Landwirtschaft und Wald vorzulegen.
 
-pro Tag
+<sup>3</sup> Der Abschussplan für Gemsen ist der Dienststelle Landwirtschaft und Wald zur Genehmigung einzureichen.
 
-pro Jahr
+<sup>4</sup> Der Abschussplan für Rothirsche wird durch die Dienststelle Landwirtschaft und Wald revierübergreifend festgelegt und mit den Nachbarkantonen abgestimmt. Festgelegt werden insbesondere die Jagdzeiten mit den zum Abschuss freigegebenen Alters- und Geschlechtsklassen sowie die Reihenfolge des Abschusses. \*
 
-Fr.
+<sup>5</sup> Die Dienststelle Landwirtschaft und Wald kann nach Anhören der zuständigen Revierkommission wenn nötig die Abschusszahlen auch für andere Tierarten festsetzen.
 
-Fr.
+###### § 17 Örtliche Jagdbeschränkungen
 
-70.–
-220.–
-70.–
-30.–
-40.–
+<sup>1</sup> In nächster Umgebung von Gebäuden sowie in Baumschulen, Park- und Gartenanlagen, Weinbergen, Obstgärten, Gemüsepflanzungen darf nur mit Bewilligung des Besitzers gejagt werden.
 
-140.–
-280.–18
+<sup>2</sup> In Friedhöfen darf nicht gejagt werden.
 
-2
+###### § 18 Zeitliche Jagdbeschränkungen
 
-Die Jagdpassgebühren fallen zu zwei Drittel in die Staatskasse und zu einem Drittel in
-die Jagdkasse.
+<sup>1</sup> Es gelten folgende Jagdzeiten:
 
-§ 14
+- a. \* Rehbock: Vom 1. Mai bis 30. September darf nur mit der Kugel auf Ansitz und Pirsch gejagt werden. Vom 1. Oktober bis 15. Dezember darf mit der Kugel oder mit Schrot gejagt werden.
+- b. Rehgeiss: Vom 1. bis 30. September darf nur mit der Kugel auf Ansitz und Pirsch gejagt werden. Vom 1. Oktober bis 15. Dezember darf mit der Kugel oder mit Schrot gejagt werden.
+- c. Rehkitz: Vom 1. Oktober bis 15. Dezember.
+- d. \* Feldhase: Vom 1. November bis 15. Dezember.
+- e. Gemse: Vom 1. September bis 15. Dezember.
 
-Unfallversicherung
-Die Unfallversicherung nach § 20 des Kantonalen Jagdgesetzes muss mindestens für
-folgende Versicherungsleistungen abgeschlossen werden:
-a. Fr. 20 000.– im Todesfall,
-b. Fr. 100 000.– bei gänzlicher Invalidität,
-c. Fr. 40.– Taggeld bei vorübergehender Arbeitsunfähigkeit nebst unbegrenzten Heilungskosten während 5 Jahren.
+###### § 19 Treibjagd
 
-4. Ausübung der Jagd
-§ 15
+<sup>1</sup> Treib- und Drückjagden dürfen nur vom 1. Oktober bis 15. Dezember durchgeführt werden.
 
-Wild- und Jagdstatistik
-Die Schalenwildbestände sind von der Jagdgesellschaft zu erheben. Die Dienststelle
-Landwirtschaft und Wald erlässt Weisungen über die Durchführung. 19
-1
+<sup>2</sup> Die Dienststelle Landwirtschaft und Wald kann im Einzelfall zur Erfüllung des Abschussplans einzelne Jagdtage zusätzlich bewilligen. \*
 
-2
+###### § 20 \* Gems- und Rothirschjagd
 
-Die Jagdgesellschaft hat eine laufende Kontrolle zu führen, über
-a. das im Jagdrevier erlegte Wild,
-b. das Fallwild.
-17
-18
-19
+<sup>1</sup> Gemsen und Rothirsche dürfen nur mit der Kugel erlegt werden.
 
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
-Fassung gemäss Änderung vom 23. Mai 1995, in Kraft seit dem 1. Januar 1996 (G 1995 245).
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+<sup>2</sup> Die Erlegung von Gemsen und Rothirschen ist innert 24 Stunden nach dem Abschuss der Dienststelle Landwirtschaft und Wald schriftlich zu melden. \*
 
-6
+###### § 20a \* Wildschweinjagd
 
-Nr. 725a
+<sup>1</sup> Wildschweine dürfen nur mit der Kugel oder mit Flintenlaufgeschossen erlegt werden.
 
-§ 1620
+<sup>2</sup> … \*
 
-Abschussplan
-Gestützt auf die Wildbestandeserhebungen hat die Jagdgesellschaft einen Abschussplan zu erstellen, der die wald- und landwirtschaftlichen sowie die naturschützerischen
-Anliegen berücksichtigt.
-1
+<sup>3</sup> Die Erlegung von Wildschweinen ist innert 24 Stunden nach dem Abschuss der Dienststelle Landwirtschaft und Wald schriftlich zu melden.
 
-2
+###### § 21 \* Jagdwaffen und Hilfsmittel
 
-Der Abschussplan für Rehe ist auf Verlangen der Dienststelle Landwirtschaft und
-Wald vorzulegen.
-3
+<sup>1</sup> Für den Fangschuss sind Faustfeuerwaffen und Fangschussgeber (Mindestkaliber 22) gestattet. Für Wild, das nur mit der Kugel erlegt werden darf, ist ausser bei Fallwild der Fangschuss mit Schrot verboten.
 
-Der Abschussplan für Gemsen ist der Dienststelle Landwirtschaft und Wald zur Genehmigung einzureichen.
-4
+<sup>2</sup> Jagdpächter und Jagdaufseher sind berechtigt, Rabenkrähen, Elstern, Eichelhäher, Ringeltauben, Türkentauben, verwilderte Haustauben und verwilderte Katzen auch mit der Kleinkaliberwaffe (Schonzeitbüchse) abzuschiessen.
 
-Der Abschussplan für Rothirsche wird durch die Dienststelle Landwirtschaft und Wald
-revierübergreifend festgelegt und mit den Nachbarkantonen abgestimmt.
-5
+###### § 22 \* Munition und Schussdistanz
 
-Die Dienststelle Landwirtschaft und Wald kann nach Anhören der zuständigen Revierkommission wenn nötig die Abschusszahlen auch für andere Tierarten festsetzen.
+<sup>1</sup> Für die Jagdkugelpatronen gelten folgende Anforderungen und Schussdistanzen:
 
-§ 17
+| Wildart | Minimalenergie in Joule | bei Distanz in m | maximale Schussdistanz in m |
+|---|---|---|---|
+| Rothirsch und Steinbock | 2000 | 200 | 220 |
+| Gemse | 1500 | 200 | 220 |
+| Wildschwein | 2000 | 200 | 200 |
+| Reh | 1000 | 150 | 150 |
 
-Örtliche Jagdbeschränkungen
-In nächster Umgebung von Gebäuden sowie in Baumschulen, Park- und Gartenanlagen, Weinbergen, Obstgärten, Gemüsepflanzungen darf nur mit Bewilligung des Besitzers gejagt werden.
-1
+Für andere Wildarten dürfen Jagdkugelpatronen mit einem Mindestkaliber .22 Hornet auf maximal 150 m eingesetzt werden.
 
-2
+<sup>2</sup> Vollmantelgeschosse sind nicht erlaubt.
 
-In Friedhöfen darf nicht gejagt werden.
+<sup>3</sup> Flintenlaufgeschosse sind für die Jagd auf Wildschweine auf eine maximale Distanz von 50 m erlaubt.
 
-§ 18
+<sup>4</sup> Für Schrotschüsse beträgt die maximale Schussdistanz 30 m. Patronen mit Schrotkörnern von mehr als 4,5 mm Durchmesser sind verboten.
 
-Zeitliche Jagdbeschränkungen
-Es gelten folgende Jagdzeiten:
-a. Rehbock:
-Vom 1. Mai bis 30. September darf nur mit der Kugel auf Ansitz und Pirsch gejagt
-werden. Vom 1. Oktober bis 15. Dezember darf mit der Kugel oder mit Schrot gejagt werden. 21
-b. Rehgeiss:
-Vom 1. bis 30. September darf nur mit der Kugel auf Ansitz und Pirsch gejagt werden. Vom 1. Oktober bis 15. Dezember darf mit der Kugel oder mit Schrot gejagt
-werden.
-c. Rehkitz:
-Vom 1. Oktober bis 15. Dezember.
-d. Feldhase:
-Vom 1. Oktober bis 15. Dezember.
-e. Gemse:
-Vom 1. September bis 15. Dezember.
+<sup>5</sup> Bei der maximalen Schussdistanz wird ein Schätzfehler von höchstens 10 Prozent toleriert.
 
-20
-21
+###### § 23 \* Beizjagd
 
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
-Fassung gemäss Änderung vom 15. April 1997, in Kraft seit dem 1. Mai 1997 (G 1997 131).
+<sup>1</sup> Die Beizjagd (Falknerei) bedarf einer Bewilligung der Dienststelle Landwirtschaft und Wald. Diese legt die Auflagen und Bedingungen fest.
 
-Nr. 725a
+###### § 24 \* …
 
-7
+###### § 25 Kontrollgänge im Jagdrevier
 
-§ 19
+<sup>1</sup> Jagdpächter und Jagdaufseher dürfen auf ihren Kontrollgängen das Jagdrevier das ganze Jahr mit der Jagdwaffe begehen.
 
-Treibjagd
-Treib- und Drückjagden dürfen nur vom 1. Oktober bis 15. Dezember durchgeführt
-werden.
-1
+# 5 Einschränkung der Jagdausübung
 
-2
+###### § 26 Geschützte Tierarten
 
-Die Dienststelle Landwirtschaft und Wald kann im Einzelfall zur Erfüllung des Abschussplans einzelne Jagdtage zusätzlich bewilligen. 22
+<sup>1</sup> Zusätzlich zum Bundesgesetz sind folgende Tierarten geschützt:
 
-§ 2023
-1
+- a. Birkhuhn (Hahn und Henne),
+- b. Schneehuhn (Hahn und Henne),
+- c. \* …
+- d. Haubentaucher,
+- e. Waldschnepfe,
+- f. Schneehase,
+- g. Murmeltier,
+- h. Gemskitze und sie begleitende Muttertiere.
 
-Gems- und Rothirschjagd
-Gemsen und Rothirsche dürfen nur mit der Kugel erlegt werden.
+<sup>2</sup> Die Jagd auf die in Absatz 1 genannten Tierarten ist ohne Berechtigung verboten.
 
-2
-Die Erlegung von Gemsen und Rothirschen ist innert 24 Stunden nach dem Abschuss
-der Dienststelle Landwirtschaft und Wald schriftlich zu melden. 24
+###### § 27 \* Haltung geschützter Tiere
 
-§ 20a25
-1
+<sup>1</sup> Die Dienststelle Landwirtschaft und Wald bewilligt das Halten geschützter Tiere (Art. 10 des eidgenössischen Jagdgesetzes vom 20. Juni 1986[^3]).
 
-Wildschweinjagd
-Wildschweine dürfen nur mit der Kugel oder mit Flintenlaufgeschossen erlegt werden.
+###### § 28 Jagdbanngebiete
 
-2
-Die Erlegung von Wildschweinen während der Schonzeit (Art. 3bis Abs. 2 der eidgenössischen Jagdverordnung vom 29. Februar 198826) ist nur mit einer Bewilligung der
-Dienststelle Landwirtschaft und Wald erlaubt. Diese kann die Bewilligung mit Auflagen
-und Bedingungen verknüpfen.
-3
-Die Erlegung von Wildschweinen ist innert 24 Stunden nach dem Abschuss der
-Dienststelle Landwirtschaft und Wald schriftlich zu melden.
+<sup>1</sup> Die Jagdbanngebiete sind im Anhang zu dieser Verordnung umschrieben.
 
-§ 21
+<sup>2</sup> Bezeichnet der Regierungsrat während der Jagdpachtperiode Jagdbanngebiete, kann die Dienststelle Landwirtschaft und Wald den Jagdpachtzins angemessen reduzieren. \*
 
-Jagdwaffen und Hilfsmittel
-Als Jagdwaffen dürfen verwendet werden
-a. ein- oder zweiläufige Büchsen,
-b. Repetierbüchsen,
-c. kombinierte Waffen mit ein oder zwei Kugelläufen und ein oder zwei Schrotläufen,
-d. ein- oder zweiläufige Flinten,
-e. zweischüssige Selbstladewaffen,
-f. Faustfeuerwaffen (nur für Fangschuss).
-1
+# 6 Jagdaufsicht
 
-2
+###### § 29 \* Private Jagdaufseher
 
-Schusswaffen, die zum Zweck der Verheimlichung konstruiert wurden, sind verboten.
+<sup>1</sup> In jedem Jagdrevier hat mindestens ein privater Jagdaufseher die Jagdaufsicht auszuüben. \*
 
-3
+<sup>2</sup> In grossen Jagdrevieren oder bei besondern Verhältnissen kann die Dienststelle Landwirtschaft und Wald die Anstellung mehrerer privater Jagdaufseher bewilligen.
 
-Für den Fangschuss sind Faustfeuerwaffen und Einsatzpatronen in Flinten (Mindestkaliber 22) gestattet. Für Wild, das nur mit der Kugel erlegt werden darf, ist der Fangschuss mit Schrot verboten.
+<sup>3</sup> Die Jagdgesellschaften regeln das Anstellungsverhältnis und die Entschädigung der Jagdaufseher.
 
-22
+<sup>4</sup> Die Dienststelle Landwirtschaft und Wald bestätigt die Wahl der privaten Jagdaufseher durch die Abgabe des Jahresjagdpasses für Jagdaufseher. \*
 
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
-Fassung gemäss Änderung vom 30. Juni 2000, in Kraft seit dem 1. August 2000 (G 2000 254).
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
-25
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
-26
-SR 922.01
-23
-24
+<sup>5</sup> Jagdaufseher, die ihren gesetzlichen Pflichten nicht nachkommen oder sich als untauglich erweisen, sind auf Weisung der Dienststelle zu entlassen.
 
-8
+###### § 30 \* Kantonale Jagdaufseher
 
-Nr. 725a
+<sup>1</sup> Das Bau-, Umwelt- und Wirtschaftsdepartement legt die Aufsichtskreise der kantonalen Jagdaufseher im Ernennungsakt fest.
 
-4
-Jagdpächter und Jagdaufseher sind berechtigt, Rabenkrähen, Elstern und Eichelhäher,
-Ringeltauben, Türkentauben, Haussperlinge, verwilderte Haustauben und verwilderte
-Katzen auch mit der Kleinkaliberwaffe (Schonzeitbüchse) abzuschiessen.
+###### § 31 Befugnisse und Pflichten der Jagdaufsichtsorgane
 
-§ 22
-1
+<sup>1</sup> Die Jagdaufsichtsorgane sind verpflichtet, alle ihnen zur Kenntnis gelangenden Verletzungen jagdlicher Vorschriften der zuständigen Behörde anzuzeigen. Sie ergreifen alle Massnahmen, die zur Feststellung des Täters und des Tatbestandes und zur Abwehr eines allfälligen Schadens erforderlich sind.
 
-Munition
-Für die Jagdkugelpatronen gelten folgende Anforderungen:
+<sup>2</sup> Die Jagdaufsichtsorgane können die Jagdaufsicht auch an Sonn- und öffentlichen Ruhetagen und zur Nachtzeit ausüben. Sie dürfen während dieser Zeit von der Waffe und von den Hunden nur soweit Gebrauch machen, als es notwendig ist, um wertvolles Jagdgut vor einer unmittelbaren Gefahr zu schützen.
 
-Wildart
+<sup>3</sup> … \*
 
-Hirsch- und Schwarzwild
-Gemswild
-Rehwild
+# 7 Schutz vor Störung
 
-Minimalenergie
+###### § 31a \* Leinenpflicht für Hunde
 
-bei Distanz
+<sup>1</sup> Hunde sind vom 1. April bis 31. Juli im Wald und am Waldrand an der Leine zu führen.
 
-E/in mkg
+<sup>2</sup> Die Einschränkung gilt nicht für Jagd-, Herdenschutz- sowie Diensthunde des Polizei- und Rettungswesens.
 
-in m
+###### § 32 \* Abschuss streunender oder wildernder Hunde
 
-200
-150
-100
+<sup>1</sup> Wildernde Hunde, die nicht eingefangen werden können, dürfen nach erfolgloser schriftlicher Verwarnung des Halters oder wenn der Halter nicht bekannt ist, von den Jagdpächtern und den Jagdaufsehern abgeschossen werden. Dasselbe gilt für streunende Hunde, wenn sie für das Wild eine unmittelbare Gefahr darstellen. Beim Reissen von Wild angetroffene Hunde dürfen auf der Stelle abgeschossen werden.
 
-200
-150
-100
+###### § 33 Abschuss von Katzen
 
-2
+<sup>1</sup> Hauskatzen, die im Wald angetroffen werden, dürfen abgeschossen werden.
 
-Für andere Wildarten sind die Jagdpatronen nach weidmännischen Grundsätzen auszuwählen.
+###### § 33a \* Wildruhezonen
 
-3
-Die Verwendung von Flintenlaufgeschossen ist nur für die Jagd auf Wildschweine gestattet.
-4
+<sup>1</sup> Wildruhezonen können festgesetzt werden, wenn es für den ausreichenden Schutz der wildlebenden Säugetiere und Vögel vor Freizeitaktivitäten und Tourismus erforderlich ist. Die zur Benutzung erlaubten Routen und Wege sind zu bezeichnen.
 
-… 27
+<sup>2</sup> Die Festsetzung von Wildruhezonen durch die Gemeinden richtet sich nach den Bestimmungen des Planungs- und Baugesetzes vom 7. März 1989[^4].
 
-§ 2328
+<sup>3</sup> Die Dienststelle Landwirtschaft und Wald kann das Betreten bestimmter Gebiete kleinräumig und zeitlich einschränken, wenn dies zum Schutz der Wildtiere erforderlich ist. Dabei hört sie die betroffenen Gemeinden, die Jagdgesellschaften sowie die Grundeigentümer an.
 
-Beizjagd
-Die Beizjagd (Falknerei) bedarf einer Bewilligung der Dienststelle Landwirtschaft und
-Wald. Diese legt die Auflagen und Bedingungen fest.
+# 8 Verhütung von Wildschaden
 
-§ 24
+###### § 34 Revierkommission
 
-Jagdhunde
-Für die laute Jagd dürfen ausser Stöberer-Hunden und Laufhunden nur Jagdhunde mit
-einer Widerristhöhe bis 42 cm verwendet werden. 29
+<sup>1</sup> Die zuständige Einwohnergemeinde wählt die Mitglieder und den Präsidenten der Revierkommission.
 
-1
+<sup>2</sup> Sie bestimmt den zuständigen Revierförster im Sinn von § 46 Absatz 1 des Kantonalen Jagdgesetzes. Der zuständige Revierförster vertritt die Förster weiterer betroffener Forstreviere.
 
-2
+###### § 35 Entschädigung
 
-Für die Schweiss- und Vorsteharbeit dürfen grössere Hunde verwendet werden. 30
+<sup>1</sup> Eine allfällige Entschädigung der Mitglieder der Revierkommission richtet sich
 
-3
+- a. für den Vertreter der Einwohnergemeinde und der Grundbesitzer nach kommunalem Recht,
+- b. für den Vertreter der Jagdgesellschaft nach Vereinbarung,
+- c. für den Revierförster nach kantonalem Recht.
 
-Für die Raubwildjagd ist der Einsatz geeigneter Jagdhunde gestattet. 31
+###### § 35a \* Beitragsverfahren
 
-4
+<sup>1</sup> Der Grundbesitzer, der Beiträge an die Kosten von Schutzvorkehren beansprucht, hat bei der zuständigen Gemeinde ein Beitragsgesuch einzureichen und einen Augenschein der Revierkommission zu beantragen. Das Gesuch ist jeweils bis spätestens Ende Februar einzureichen. Später eingereichte Gesuche sind im laufenden Kalenderjahr nicht mehr zu berücksichtigen. \*
 
-Für die Sommerbockjagd dürfen Hunde nur zu Schweissarbeit verwendet werden. 32
+<sup>2</sup> Die zuständige Gemeinde setzt die Revierkommission über das Gesuch des Grundbesitzers in Kenntnis. \*
 
-27
+<sup>3</sup> Die Revierkommission setzt rechtzeitig einen Augenschein mit dem Grundbesitzer an. Nach dem Augenschein gibt sie ihre Empfehlungen ab und beziffert die beitragsberechtigte Summe für die empfohlenen Schutzvorkehren, was in einem Protokoll festzuhalten ist.
 
-Aufgehoben durch Änderung vom 30. Juni 2000, in Kraft seit dem 1. August 2000 (G 2000 254).
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
-29
-Gemäss Änderung vom 15. April 1997, in Kraft seit dem 1. Mai 1997 (G 1997 131), wurde Absatz 1
-neu gefasst und Absatz 2 aufgehoben, die Absätze 3–7 wurden zu den Absätzen 2–6.
-30
-Gemäss Änderung vom 15. April 1997, in Kraft seit dem 1. Mai 1997 (G 1997 131), wurde Absatz 1
-neu gefasst und Absatz 2 aufgehoben, die Absätze 3–7 wurden zu den Absätzen 2–6.
-31
-Gemäss Änderung vom 15. April 1997, in Kraft seit dem 1. Mai 1997 (G 1997 131), wurde Absatz 1
-neu gefasst und Absatz 2 aufgehoben, die Absätze 3–7 wurden zu den Absätzen 2–6.
-32
-Gemäss Änderung vom 15. April 1997, in Kraft seit dem 1. Mai 1997 (G 1997 131), wurde Absatz 1
-neu gefasst und Absatz 2 aufgehoben, die Absätze 3–7 wurden zu den Absätzen 2–6.
-28
+<sup>4</sup> Sind Wildschäden vorwiegend wegen übersetzter Wildbestände zu befürchten, beantragt die Revierkommission der Dienststelle Landwirtschaft und Wald die Anordnung eines vermehrten Abschusses. \*
 
-Nr. 725a
+<sup>5</sup> Sind Schutzvorkehren empfohlen und ausgeführt worden, werden sie von der Revierkommission kontrolliert. Danach nimmt diese Stellung zum Beitragsgesuch und stellt der zuständigen Gemeinde einen Antrag. \*
 
-9
+<sup>6</sup> Vor der Beitragsverfügung gewährt die zuständige Gemeinde dem Gesuchsteller das rechtliche Gehör. \*
 
-5
+<sup>7</sup> Die zuständige Gemeinde lässt die Beitragsverfügung mit Abschriften des Gesuchs und der detaillierten und quittierten Kostenbelege der Dienststelle Landwirtschaft und Wald und der Jagdgesellschaft zukommen. \*
 
-Jede Jagdgesellschaft muss jederzeit einen zur Nachsuche geeigneten, mit Prüfungsausweis versehenen Jagdhund anfordern können. 33
+###### § 36 \* Beiträge an Schutzvorkehren für landwirtschaftliche Kulturen \*
 
-6
+<sup>1</sup> Der Beitrag des Kantons an die Kosten für Arbeit und Material zur Errichtung von Schutzvorkehren und für deren Unterhalt zu Lasten der Jagdkasse beträgt 10 Prozent.
 
-Der Regierungsrat ordnet die Prüfung von Schweisshunden in einem Reglement. 34
+<sup>2</sup> Den Rest der Kosten tragen die Einwohnergemeinden, der Grundbesitzer und die Jagdgesellschaft zu gleichen Teilen.
 
-§ 25
+<sup>3</sup> Der Kanton und die Jagdgesellschaft bezahlen ihre Beiträge aufgrund der Beitragsverfügung an die zuständige Gemeinde. Diese leitet die Beiträge zusammen mit ihrem Kostenanteil dem Grundbesitzer weiter. \*
 
-Kontrollgänge im Jagdrevier
-Jagdpächter und Jagdaufseher dürfen auf ihren Kontrollgängen das Jagdrevier das ganze
-Jahr mit der Jagdwaffe begehen.
+###### § 36a \* Beiträge an Schutzvorkehren für Erwerbsobstkulturen
 
-5. Einschränkung der Jagdausübung
-§ 26
+<sup>1</sup> Die Revierkommission zieht zur fachtechnischen Beratung die Dienststelle Landwirtschaft und Wald bei. \*
 
-Geschützte Tierarten
-Zusätzlich zum Bundesgesetz sind folgende Tierarten geschützt:
-a. Birkhuhn (Hahn und Henne),
-b. Schneehuhn (Hahn und Henne),
-c. Rebhuhn (Hahn und Henne),
-d. Haubentaucher,
-e. Waldschnepfe,
-f. Schneehase,
-g. Murmeltier,
-h. Gemskitze und sie begleitende Muttertiere.
-1
+<sup>2</sup> An die Kosten für das Drahtgeflecht zum Schutz von Erwerbsobstkulturen leisten die Jagdgesellschaft 10, die Einwohnergemeinde 60 und die Jagdkasse 30 Prozent.
 
-2
+<sup>3</sup> Die Kosten für die Arbeit und das übrige Material trägt der Grundbesitzer.
 
-Die Jagd auf die in Absatz 1 genannten Tierarten ist ohne Berechtigung verboten.
+###### § 36b \* Nicht beitragsberechtigte Schutzvorkehren
 
-§ 2735
+<sup>1</sup> Nicht beitragsberechtigt sind
 
-Haltung geschützter Tiere
-Die Dienststelle Landwirtschaft und Wald bewilligt das Halten geschützter Tiere
-(Art. 10 des eidgenössischen Jagdgesetzes vom 20. Juni 198636).
+- a. Vorkehren zum Schutz von Gemüse-, Beeren- und Christbaumkulturen, wenn die Kulturen in der Nähe des Waldes angelegt werden,
+- b. Schutzvorkehren mit flexiblen Zaunsystemen wie Flexinet und Ähnliches.
 
-§ 28
-1
+###### § 36c \* Ausführung der empfohlenen Schutzvorkehren
 
-Jagdbanngebiete
-Die Jagdbanngebiete sind im Anhang zu dieser Verordnung umschrieben.
+<sup>1</sup> Die Ausführung der empfohlenen Schutzvorkehren ist Sache des Grundbesitzers.
 
-2
+<sup>2</sup> Die Ausführung durch andere Personen setzt das Einverständnis des Grundbesitzers voraus.
 
-Bezeichnet der Regierungsrat während der Jagdpachtperiode Jagdbanngebiete, kann
-die Dienststelle Landwirtschaft und Wald den Jagdpachtzins angemessen reduzieren. 37
+<sup>3</sup> Führt die Jagdgesellschaft die empfohlenen Schutzvorkehren aus, darf die Entschädigung für ihre Arbeitsleistung einen Drittel der Gesamtkosten nicht überschreiten.
 
-33
-Gemäss Änderung vom 15. April 1997, in Kraft seit dem 1. Mai 1997 (G 1997 131), wurde Absatz 1
-neu gefasst und Absatz 2 aufgehoben, die Absätze 3–7 wurden zu den Absätzen 2–6.
-34
-Gemäss Änderung vom 15. April 1997, in Kraft seit dem 1. Mai 1997 (G 1997 131), wurde Absatz 1
-neu gefasst und Absatz 2 aufgehoben, die Absätze 3–7 wurden zu den Absätzen 2–6.
-35
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
-36
-SR 922.0
-37
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+###### § 37 \* Selbsthilfemassnahmen
 
-10
+<sup>1</sup> Als jagdbare Tiere, gegen die Selbsthilfemassnahmen zulässig sind, gelten Dachs, Fuchs, Marder und Rabenkrähe.
 
-Nr. 725a
+<sup>2</sup> Während der Schonzeit sind Selbsthilfemassnahmen gegen Dachs, Fuchs, Marder und Rabenkrähe nicht erlaubt. Die Dienststelle Landwirtschaft und Wald kann, wenn diese Tiere erheblichen Schaden anrichten, Ausnahmen bewilligen.
 
-6. Jagdaufsicht
-§ 2938
+<sup>3</sup> Als geschützte Vögel, gegen die Selbsthilfemassnahmen zulässig sind, gelten Stare und Amseln. Selbsthilfemassnahmen gegen Vögel sind nur ausserhalb der Brutzeit zulässig.
 
-Private Jagdaufseher
-In jedem Jagdrevier hat mindestens ein vereidigter privater Jagdaufseher die Jagdaufsicht auszuüben.
-1
+<sup>4</sup> Als Hilfsmittel dürfen die gemäss Bundesrecht erlaubten Jagdwaffen und die Kastenfalle verwendet werden.
 
-2
+<sup>5</sup> Selbsthilfemassnahmen gegen jagdbare Tiere (Absatz 1) und geschützte Vögel (Absatz 3) sind auf nicht bewaldetem Grund und Boden in einem Umkreis der Wohn- und Ökonomiegebäude von 100 m gestattet.
 
-In grossen Jagdrevieren oder bei besondern Verhältnissen kann die Dienststelle Landwirtschaft und Wald die Anstellung mehrerer privater Jagdaufseher bewilligen.
-3
-Die Jagdgesellschaften regeln das Anstellungsverhältnis und die Entschädigung der
-Jagdaufseher.
-4
+<sup>6</sup> Im Umkreis abgelegener Gebäude ist der Abschuss nur gestattet, wenn sie dauernd bewohnt oder mit Nutztieren besetzt sind.
 
-Die Dienststelle Landwirtschaft und Wald bestätigt die Wahl der privaten Jagdaufseher
-nach deren Vereidigung durch die Abgabe des Jahresjagdpasses.
-5
+<sup>7</sup> Das Anlocken von Tieren ist verboten.
 
-Jagdaufseher, die ihren gesetzlichen Pflichten nicht nachkommen oder sich als untauglich erweisen, sind auf Weisung der Dienststelle zu entlassen.
+# 9 Entschädigung von Wildschaden
 
-§ 3039
+###### § 38 Bagatellschaden
 
-Kantonale Jagdaufseher
-Das Bau-, Umwelt- und Wirtschaftsdepartement legt die Aufsichtskreise der kantonalen
-Jagdaufseher im Ernennungsakt fest.
+<sup>1</sup> Für Schäden unter Fr. 100.– pro Jahr, die von jagdbaren Tieren verursacht werden, entfällt die Entschädigungspflicht.
 
-§ 31
+###### § 39 \* Entschädigungspflicht des Kantons
 
-Befugnisse und Pflichten der Jagdaufsichtsorgane
-Die Jagdaufsichtsorgane sind verpflichtet, alle ihnen zur Kenntnis gelangenden Verletzungen jagdlicher Vorschriften der zuständigen Behörde anzuzeigen. Sie ergreifen alle
-Massnahmen, die zur Feststellung des Täters und des Tatbestandes und zur Abwehr eines allfälligen Schadens erforderlich sind.
-1
+<sup>1</sup> Gesuche um Entschädigung von Wildschaden nach den §§ 50 und 51 des Kantonalen Jagdgesetzes sind sofort nach Wahrnehmung des Schadens unter Angabe von Schaden-ort und Schadenhöhe bei der Dienststelle Landwirtschaft und Wald einzureichen.
 
-2
+<sup>2</sup> ... \*
 
-Die Jagdaufsichtsorgane können die Jagdaufsicht auch an Sonn- und öffentlichen
-Ruhetagen und zur Nachtzeit ausüben. Sie dürfen während dieser Zeit von der Waffe
-und von den Hunden nur soweit Gebrauch machen, als es notwendig ist, um wertvolles
-Jagdgut vor einer unmittelbaren Gefahr zu schützen.
-3
+<sup>3</sup> Tiere im Sinn von § 50 Absatz 1c des Kantonalen Jagdgesetzes sind Taggreifvögel.
 
-… 40
+###### § 40 Entschädigungspflicht der Jagdgesellschaft
 
-38
-39
-40
+<sup>1</sup> Entschädigungsforderungen gemäss § 49 des Kantonalen Jagdgesetzes sind sofort nach Wahrnehmung des Schadens und der Angabe von Schadenort und Schadenhöhe an die Jagdgesellschaft zu richten, in deren Jagdrevier der Schaden entstanden ist.
 
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
-Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+<sup>2</sup> Gesuche um Entschädigungen für Schaden, der von Wildschweinen und Hirschen verursacht wurde, sind von der Jagdgesellschaft an die Dienststelle Landwirtschaft und Wald zu richten. \*
 
-Nr. 725a
+# 10 Kantonale Jagdkasse
 
-11
+###### § 41 \* Beiträge aus der kantonalen Jagdkasse
 
-7. Schutz vor Störung
-§ 32
+<sup>1</sup> Gesuche um Ausrichtung von Beiträgen aus der kantonalen Jagdkasse sind bei der Dienststelle Landwirtschaft und Wald einzureichen.
 
-Abschuss wildernder Hunde
-Hunde, die nicht eingefangen werden können, dürfen von den Organen der Jagdaufsicht und den Jagdpächtern abgeschossen werden, wenn sie beim Wildern angetroffen
-werden oder für das Wild eine unmittelbare Gefahr darstellen.
-1
+<sup>2</sup> Die Dienststelle entscheidet über die Gesuche.
 
-2
-Die Halter herrenlos herumstreunender Hunde sind von der Jagdgesellschaft schriftlich
-zu verwarnen.
+<sup>3</sup> Die Mittel, über die in einem Rechnungsjahr nicht verfügt werden muss, bleiben zweckgebunden in der kantonalen Jagdkasse.
 
-§ 33
-Abschuss von Katzen
-Hauskatzen, die im Wald angetroffen werden, dürfen abgeschossen werden.
+# 11 Strafbestimmungen
 
-8. Verhütung von Wildschaden
-§ 34
+###### § 42 \* Übertretungen
 
-Revierkommission
-Die zuständige Einwohnergemeinde wählt die Mitglieder und den Präsidenten der Revierkommission.
-1
+<sup>1</sup> Übertretungen der §§ 17, 18, 19, 20, 20a, 21, 22, 26 Absatz 2, 31a Absatz 1 und 37 werden mit Busse bestraft.
 
-2
+# 12. Übergangs- und Schlussbestimmungen \*
 
-Sie bestimmt den zuständigen Revierförster im Sinn von § 46 Absatz 1 des Kantonalen
-Jagdgesetzes. Der zuständige Revierförster vertritt die Förster weiterer betroffener
-Forstreviere.
+###### § 42a \* Übergangsbestimmung
 
-§ 35
-Entschädigung
-Eine allfällige Entschädigung der Mitglieder der Revierkommission richtet sich
-a. für den Vertreter der Einwohnergemeinde und der Grundbesitzer nach kommunalem
-Recht,
-b. für den Vertreter der Jagdgesellschaft nach Vereinbarung,
-c. für den Revierförster nach kantonalem Recht.
-§ 35a41
+<sup>1</sup> Der Nachweis der Treffsicherheit ist erstmals für den Bezug eines Jagdpasses für das Jagdjahr 2015/2016 zu erbringen.
 
-Beitragsverfahren
-Der Grundbesitzer, der Beiträge an die Kosten von Schutzvorkehren beansprucht, hat
-bei der zuständigen Gemeinde ein Beitragsgesuch einzureichen und einen Augenschein
-der Revierkommission zu beantragen. Das Gesuch ist jeweils bis spätestens Ende Februar einzureichen. Später eingereichte Gesuche sind im laufenden Kalenderjahr nicht mehr
-zu berücksichtigen. 42
-1
+###### § 43 Aufhebung eines Erlasses
 
-41
-42
+<sup>1</sup> Die Verordnung über Jagd und Vogelschutz vom 23. März 1961[^5] wird aufgehoben.
 
-Eingefügt durch Änderung vom 12. Februar 1993, in Kraft seit dem 1. April 1993 (G 1993 157).
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+###### § 44 Inkrafttreten
 
-12
+<sup>1</sup> Die Verordnung tritt rückwirkend auf den 1. April 1990 in Kraft.
 
-Nr. 725a
+<sup>2</sup> Die Vorschriften über die Jagdpassgebühren gemäss § 12 dieser Verordnung treten erst am 1. Januar 1991 in Kraft.
 
-2
-Die zuständige Gemeinde setzt die Revierkommission über das Gesuch des Grundbesitzers in Kenntnis. 43
-3
+<sup>3</sup> Die Verordnung ist zu veröffentlichen.
 
-Die Revierkommission setzt rechtzeitig einen Augenschein mit dem Grundbesitzer an.
-Nach dem Augenschein gibt sie ihre Empfehlungen ab und beziffert die beitragsberechtigte Summe für die empfohlenen Schutzvorkehren, was in einem Protokoll festzuhalten
-ist.
+# Anhang 1: Kantonale Jagdbanngebiete \*
 
-4
-Sind Wildschäden vorwiegend wegen übersetzter Wildbestände zu befürchten, beantragt die Revierkommission der Dienststelle Landwirtschaft und Wald die Anordnung
-eines vermehrten Abschusses. 44
-5
+###### § A1-1 \*
 
-Sind Schutzvorkehren empfohlen und ausgeführt worden, werden sie von der Revierkommission kontrolliert. Danach nimmt diese Stellung zum Beitragsgesuch und stellt
-der zuständigen Gemeinde einen Antrag. 45
-6
+<sup>1</sup> Jagdbanngebiete gemäss § 28 Absatz 1 sind:
 
-Vor der Beitragsverfügung gewährt die zuständige Gemeinde dem Gesuchsteller das
-rechtliche Gehör. 46
-7
+- a. Jagdbanngebiet am oberen Ende des Sempachersees (Gemeinde Sempach),
+- b. Jagdbannbezirk der Stadt Luzern (Gemeinde Luzern),
+- c. \* Jagdbannbezirk Flusspartie der Reuss von der Einmündung der Emme aufwärts bis zur Reussinsel, soweit die Reuss in diesem Abschnitt im Ortsteil Littau der Gemeinde Luzern liegt.
 
-Die zuständige Gemeinde lässt die Beitragsverfügung mit Abschriften des Gesuchs und
-der detaillierten und quittierten Kostenbelege der Dienststelle Landwirtschaft und Wald
-und der Jagdgesellschaft zukommen. 47
+<sup>2</sup> Die geografische Umschreibung der Jagdbanngebiete ergibt sich aus den entsprechenden Regierungsratsbeschlüssen.
 
-§ 3648
+G 1990 432
 
-Beiträge an Schutzvorkehren für landwirtschaftliche Kulturen49
-1
-Der Beitrag des Kantons an die Kosten für Arbeit und Material zur Errichtung von
-Schutzvorkehren und für deren Unterhalt zu Lasten der Jagdkasse beträgt 10 Prozent.
-2
+# Änderungstabelle - nach Paragraf
 
-Den Rest der Kosten tragen die Einwohnergemeinden, der Grundbesitzer und die Jagdgesellschaft zu gleichen Teilen.
-3
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 08.06.1990 | 01.04.1990 | Erstfassung | G 1990 432 |
+| Ingress | 23.03.2004 | 01.04.2004 | geändert | G 2004 208 |
+| Titel 1 | 23.03.2004 | 01.04.2004 | geändert | G 2004 208 |
+| § 1 | 23.03.2004 | 01.04.2004 | geändert | G 2004 208 |
+| § 1a | 23.03.2004 | 01.04.2004 | eingefügt | G 2004 208 |
+| § 2 Abs. 2 | 23.03.2004 | 01.04.2004 | geändert | G 2004 208 |
+| § 3 Abs. 1 | 26.11.2013 | 01.04.2014 | geändert | G 2013 609 |
+| § 3 Abs. 2 | 23.03.2004 | 01.04.2004 | geändert | G 2004 208 |
+| § 4 Abs. 1 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
+| § 5 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
+| § 6 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
+| § 7 Abs. 1 | 23.03.2004 | 01.04.2004 | geändert | G 2004 208 |
+| § 8 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
+| § 9 | 23.03.2004 | 01.04.2004 | geändert | G 2004 208 |
+| § 10 Abs. 1 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
+| § 10a | 26.11.2013 | 01.04.2014 | eingefügt | G 2013 609 |
+| § 11 | 23.03.2004 | 01.04.2004 | geändert | G 2004 208 |
+| § 11 Abs. 1 | 26.11.2013 | 01.04.2014 | geändert | G 2013 609 |
+| § 12 Abs. 1 | 23.03.2004 | 01.04.2004 | geändert | G 2004 208 |
+| § 13 Abs. 1 | 26.11.2013 | 01.04.2014 | geändert | G 2013 609 |
+| § 14a | 26.11.2013 | 01.04.2014 | eingefügt | G 2013 609 |
+| § 15 Abs. 1 | 23.03.2004 | 01.04.2004 | geändert | G 2004 208 |
+| § 16 | 23.03.2004 | 01.04.2004 | geändert | G 2004 208 |
+| § 16 Abs. 4 | 26.11.2013 | 01.04.2014 | geändert | G 2013 609 |
+| § 18 Abs. 1, a. | 15.04.1997 | 01.05.1997 | geändert | G 1997 131 |
+| § 18 Abs. 1, d. | 15.04.1997 | 01.05.1997 | geändert | G 1997 131 |
+| § 19 Abs. 2 | 23.03.2004 | 01.04.2004 | geändert | G 2004 208 |
+| § 20 | 30.06.2000 | 01.08.2000 | geändert | G 2000 254 |
+| § 20 Abs. 2 | 23.03.2004 | 01.04.2004 | geändert | G 2004 208 |
+| § 20a | 23.03.2004 | 01.04.2004 | geändert | G 2004 208 |
+| § 20a Abs. 2 | 26.11.2013 | 01.04.2014 | aufgehoben | G 2013 609 |
+| § 21 | 26.11.2013 | 01.04.2014 | geändert | G 2013 609 |
+| § 22 | 26.11.2013 | 01.04.2014 | geändert | G 2013 609 |
+| § 23 | 23.03.2004 | 01.04.2004 | geändert | G 2004 208 |
+| § 24 | 26.11.2013 | 01.04.2014 | aufgehoben | G 2013 609 |
+| § 26 Abs. 1, c. | 26.11.2013 | 01.04.2014 | aufgehoben | G 2013 609 |
+| § 27 | 23.03.2004 | 01.04.2004 | geändert | G 2004 208 |
+| § 28 Abs. 2 | 23.03.2004 | 01.04.2004 | geändert | G 2004 208 |
+| § 29 | 23.03.2004 | 01.04.2004 | geändert | G 2004 208 |
+| § 29 Abs. 1 | 26.11.2013 | 01.04.2014 | geändert | G 2013 609 |
+| § 29 Abs. 4 | 26.11.2013 | 01.04.2014 | geändert | G 2013 609 |
+| § 30 | 23.03.2004 | 01.04.2004 | geändert | G 2004 208 |
+| § 31 Abs. 3 | 23.03.2004 | 01.04.2004 | aufgehoben | G 2004 208 |
+| § 31a | 26.11.2013 | 01.04.2014 | eingefügt | G 2013 609 |
+| § 32 | 26.11.2013 | 01.04.2014 | geändert | G 2013 609 |
+| § 33a | 26.11.2013 | 01.04.2014 | eingefügt | G 2013 609 |
+| § 35a | 12.02.1993 | 01.04.1993 | eingefügt | G 1993 157 |
+| § 35a Abs. 1 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
+| § 35a Abs. 2 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
+| § 35a Abs. 4 | 23.03.2004 | 01.04.2004 | geändert | G 2004 208 |
+| § 35a Abs. 5 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
+| § 35a Abs. 6 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
+| § 35a Abs. 7 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
+| § 36 | 12.02.1993 | 01.04.1993 | geändert | G 1993 157 |
+| § 36 | 20.01.1995 | 01.02.1995 | Titel geändert | G 1995 34 |
+| § 36 Abs. 3 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
+| § 36a | 12.02.1993 | 01.04.1993 | eingefügt | G 1993 157 |
+| § 36a | 20.01.1995 | 01.02.1995 | geändert | G 1995 34 |
+| § 36a Abs. 1 | 23.03.2004 | 01.04.2004 | geändert | G 2004 208 |
+| § 36b | 12.02.1993 | 01.04.1993 | eingefügt | G 1993 157 |
+| § 36b | 20.01.1995 | 01.02.1995 | geändert | G 1995 34 |
+| § 36b | 26.11.2013 | 01.04.2014 | geändert | G 2013 609 |
+| § 36c | 20.01.1995 | 01.02.1995 | eingefügt | G 1995 34 |
+| § 37 | 26.11.2013 | 01.04.2014 | geändert | G 2013 609 |
+| § 39 | 23.03.2004 | 01.04.2004 | geändert | G 2004 208 |
+| § 39 Abs. 2 | 18.12.2009 | 01.01.2010 | aufgehoben | G 2009 470 |
+| § 40 Abs. 2 | 23.03.2004 | 01.04.2004 | geändert | G 2004 208 |
+| § 41 | 23.03.2004 | 01.04.2004 | geändert | G 2004 208 |
+| § 42 | 26.11.2013 | 01.04.2014 | geändert | G 2013 609 |
+| Titel 12. | 26.11.2013 | 01.04.2014 | geändert | G 2013 609 |
+| § 42a | 26.11.2013 | 01.04.2014 | eingefügt | G 2013 609 |
+| Titel Anhang 1: | 23.03.2004 | 01.04.2004 | geändert | G 2004 208 |
+| § A1-1 | 23.03.2004 | 01.04.2004 | geändert | G 2004 208 |
+| § A1-1 Abs. 1, c. | 15.12.2009 | 01.01.2010 | geändert | G 2009 460 |
 
-Der Kanton und die Jagdgesellschaft bezahlen ihre Beiträge aufgrund der Beitragsverfügung an die zuständige Gemeinde. Diese leitet die Beiträge zusammen mit ihrem Kostenanteil dem Grundbesitzer weiter. 50
+# Änderungstabelle - nach Beschlussdatum
 
-43
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 08.06.1990 | 01.04.1990 | Erlass | Erstfassung | G 1990 432 |
+| 12.02.1993 | 01.04.1993 | § 35a | eingefügt | G 1993 157 |
+| 12.02.1993 | 01.04.1993 | § 36 | geändert | G 1993 157 |
+| 12.02.1993 | 01.04.1993 | § 36a | eingefügt | G 1993 157 |
+| 12.02.1993 | 01.04.1993 | § 36b | eingefügt | G 1993 157 |
+| 20.01.1995 | 01.02.1995 | § 36 | Titel geändert | G 1995 34 |
+| 20.01.1995 | 01.02.1995 | § 36a | geändert | G 1995 34 |
+| 20.01.1995 | 01.02.1995 | § 36b | geändert | G 1995 34 |
+| 20.01.1995 | 01.02.1995 | § 36c | eingefügt | G 1995 34 |
+| 15.04.1997 | 01.05.1997 | § 18 Abs. 1, a. | geändert | G 1997 131 |
+| 15.04.1997 | 01.05.1997 | § 18 Abs. 1, d. | geändert | G 1997 131 |
+| 30.06.2000 | 01.08.2000 | § 20 | geändert | G 2000 254 |
+| 23.03.2004 | 01.04.2004 | Ingress | geändert | G 2004 208 |
+| 23.03.2004 | 01.04.2004 | Titel 1 | geändert | G 2004 208 |
+| 23.03.2004 | 01.04.2004 | § 1 | geändert | G 2004 208 |
+| 23.03.2004 | 01.04.2004 | § 1a | eingefügt | G 2004 208 |
+| 23.03.2004 | 01.04.2004 | § 2 Abs. 2 | geändert | G 2004 208 |
+| 23.03.2004 | 01.04.2004 | § 3 Abs. 2 | geändert | G 2004 208 |
+| 23.03.2004 | 01.04.2004 | § 7 Abs. 1 | geändert | G 2004 208 |
+| 23.03.2004 | 01.04.2004 | § 9 | geändert | G 2004 208 |
+| 23.03.2004 | 01.04.2004 | § 11 | geändert | G 2004 208 |
+| 23.03.2004 | 01.04.2004 | § 12 Abs. 1 | geändert | G 2004 208 |
+| 23.03.2004 | 01.04.2004 | § 15 Abs. 1 | geändert | G 2004 208 |
+| 23.03.2004 | 01.04.2004 | § 16 | geändert | G 2004 208 |
+| 23.03.2004 | 01.04.2004 | § 19 Abs. 2 | geändert | G 2004 208 |
+| 23.03.2004 | 01.04.2004 | § 20 Abs. 2 | geändert | G 2004 208 |
+| 23.03.2004 | 01.04.2004 | § 20a | geändert | G 2004 208 |
+| 23.03.2004 | 01.04.2004 | § 23 | geändert | G 2004 208 |
+| 23.03.2004 | 01.04.2004 | § 27 | geändert | G 2004 208 |
+| 23.03.2004 | 01.04.2004 | § 28 Abs. 2 | geändert | G 2004 208 |
+| 23.03.2004 | 01.04.2004 | § 29 | geändert | G 2004 208 |
+| 23.03.2004 | 01.04.2004 | § 30 | geändert | G 2004 208 |
+| 23.03.2004 | 01.04.2004 | § 31 Abs. 3 | aufgehoben | G 2004 208 |
+| 23.03.2004 | 01.04.2004 | § 35a Abs. 4 | geändert | G 2004 208 |
+| 23.03.2004 | 01.04.2004 | § 36a Abs. 1 | geändert | G 2004 208 |
+| 23.03.2004 | 01.04.2004 | § 39 | geändert | G 2004 208 |
+| 23.03.2004 | 01.04.2004 | § 40 Abs. 2 | geändert | G 2004 208 |
+| 23.03.2004 | 01.04.2004 | § 41 | geändert | G 2004 208 |
+| 23.03.2004 | 01.04.2004 | Titel Anhang 1: | geändert | G 2004 208 |
+| 23.03.2004 | 01.04.2004 | § A1-1 | geändert | G 2004 208 |
+| 11.12.2007 | 01.01.2008 | § 4 Abs. 1 | geändert | G 2007 445 |
+| 11.12.2007 | 01.01.2008 | § 5 | geändert | G 2007 445 |
+| 11.12.2007 | 01.01.2008 | § 6 | geändert | G 2007 445 |
+| 11.12.2007 | 01.01.2008 | § 8 | geändert | G 2007 445 |
+| 11.12.2007 | 01.01.2008 | § 10 Abs. 1 | geändert | G 2007 445 |
+| 11.12.2007 | 01.01.2008 | § 35a Abs. 1 | geändert | G 2007 445 |
+| 11.12.2007 | 01.01.2008 | § 35a Abs. 2 | geändert | G 2007 445 |
+| 11.12.2007 | 01.01.2008 | § 35a Abs. 5 | geändert | G 2007 445 |
+| 11.12.2007 | 01.01.2008 | § 35a Abs. 6 | geändert | G 2007 445 |
+| 11.12.2007 | 01.01.2008 | § 35a Abs. 7 | geändert | G 2007 445 |
+| 11.12.2007 | 01.01.2008 | § 36 Abs. 3 | geändert | G 2007 445 |
+| 15.12.2009 | 01.01.2010 | § A1-1 Abs. 1, c. | geändert | G 2009 460 |
+| 18.12.2009 | 01.01.2010 | § 39 Abs. 2 | aufgehoben | G 2009 470 |
+| 26.11.2013 | 01.04.2014 | § 3 Abs. 1 | geändert | G 2013 609 |
+| 26.11.2013 | 01.04.2014 | § 10a | eingefügt | G 2013 609 |
+| 26.11.2013 | 01.04.2014 | § 11 Abs. 1 | geändert | G 2013 609 |
+| 26.11.2013 | 01.04.2014 | § 13 Abs. 1 | geändert | G 2013 609 |
+| 26.11.2013 | 01.04.2014 | § 14a | eingefügt | G 2013 609 |
+| 26.11.2013 | 01.04.2014 | § 16 Abs. 4 | geändert | G 2013 609 |
+| 26.11.2013 | 01.04.2014 | § 20a Abs. 2 | aufgehoben | G 2013 609 |
+| 26.11.2013 | 01.04.2014 | § 21 | geändert | G 2013 609 |
+| 26.11.2013 | 01.04.2014 | § 22 | geändert | G 2013 609 |
+| 26.11.2013 | 01.04.2014 | § 24 | aufgehoben | G 2013 609 |
+| 26.11.2013 | 01.04.2014 | § 26 Abs. 1, c. | aufgehoben | G 2013 609 |
+| 26.11.2013 | 01.04.2014 | § 29 Abs. 1 | geändert | G 2013 609 |
+| 26.11.2013 | 01.04.2014 | § 29 Abs. 4 | geändert | G 2013 609 |
+| 26.11.2013 | 01.04.2014 | § 31a | eingefügt | G 2013 609 |
+| 26.11.2013 | 01.04.2014 | § 32 | geändert | G 2013 609 |
+| 26.11.2013 | 01.04.2014 | § 33a | eingefügt | G 2013 609 |
+| 26.11.2013 | 01.04.2014 | § 36b | geändert | G 2013 609 |
+| 26.11.2013 | 01.04.2014 | § 37 | geändert | G 2013 609 |
+| 26.11.2013 | 01.04.2014 | § 42 | geändert | G 2013 609 |
+| 26.11.2013 | 01.04.2014 | Titel 12. | geändert | G 2013 609 |
+| 26.11.2013 | 01.04.2014 | § 42a | eingefügt | G 2013 609 |
 
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
-45
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-46
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-47
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-48
-Fassung gemäss Änderung vom 12. Februar 1993, in Kraft seit dem 1. April 1993 (G 1993 157).
-49
-Fassung gemäss Änderung vom 20. Januar 1995, in Kraft seit dem 1. Februar 1995 (G 1995 34).
-50
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-44
-
-Nr. 725a
-
-13
-
-§ 36a51
-
-Beiträge an Schutzvorkehren für Erwerbsobstkulturen
-Die Revierkommission zieht zur fachtechnischen Beratung die Dienststelle Landwirtschaft und Wald bei. 52
-1
-
-2
-
-An die Kosten für das Drahtgeflecht zum Schutz von Erwerbsobstkulturen leisten die
-Jagdgesellschaft 10, die Einwohnergemeinde 60 und die Jagdkasse 30 Prozent.
-3
-
-Die Kosten für die Arbeit und das übrige Material trägt der Grundbesitzer.
-
-§ 36b53
-
-Nicht beitragsberechtigte Schutzvorkehren
-Vorkehren zum Schutz von Gemüse-, Beeren- und Christbaumkulturen sind nicht beitragsberechtigt, wenn die Kulturen in der Nähe des Waldes angelegt werden.
-
-§ 36c 54
-1
-
-Ausführung der empfohlenen Schutzvorkehren
-Die Ausführung der empfohlenen Schutzvorkehren ist Sache des Grundbesitzers.
-
-2
-Die Ausführung durch andere Personen setzt das Einverständnis des Grundbesitzers
-voraus.
-3
-
-Führt die Jagdgesellschaft die empfohlenen Schutzvorkehren aus, darf die Entschädigung für ihre Arbeitsleistung einen Drittel der Gesamtkosten nicht überschreiten.
-
-§ 37
-
-Selbsthilfemassnahmen
-Als jagdbare Tiere, gegen die Selbsthilfemassnahmen zulässig sind, gelten Dachs,
-Fuchs, Marder und Rabenkrähe.
-1
-
-2
-
-Während der Schonzeit sind Selbsthilfemassnahmen gegen Dachse, Füchse und Marder nicht erlaubt. Die Dienststelle Landwirtschaft und Wald kann, wenn diese Tiere erheblichen Schaden anrichten, Ausnahmen bewilligen. 55
-3
-
-Als geschützte Vögel, gegen die Selbsthilfemassnahmen zulässig sind, gelten Haussperlinge, Stare, Wacholderdrosseln und Amseln. 56
-51
-Gemäss Änderung vom 20. Januar 1995, in Kraft seit dem 1. Februar 1995 (G 1995 34), wurde
-§ 36a eingefügt. Die bisherigen §§ 36a und b, eingefügt durch Änderung vom 12. Februar 1993, in
-Kraft seit dem 1. April 1993 (G 1993 157), wurden neu zu §§ 36b und c.
-52
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
-53
-Gemäss Änderung vom 20. Januar 1995, in Kraft seit dem 1. Februar 1995 (G 1995 34), wurde
-§ 36a eingefügt. Die bisherigen §§ 36a und b, eingefügt durch Änderung vom 12. Februar 1993, in
-Kraft seit dem 1. April 1993 (G 1993 157), wurden neu zu §§ 36b und c.
-54
-Gemäss Änderung vom 20. Januar 1995, in Kraft seit dem 1. Februar 1995 (G 1995 34), wurde
-§ 36a eingefügt. Die bisherigen §§ 36a und b, eingefügt durch Änderung vom 12. Februar 1993, in
-Kraft seit dem 1. April 1993 (G 1993 157), wurden neu zu §§ 36b und c.
-55
-Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208), wurde ein neuer Absatz 2 eingefügt; die bisherigen Absätze 2–8 wurden zu den Absätzen 3–9.
-56
-Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208), wurde ein neuer Absatz 2 eingefügt; die bisherigen Absätze 2–8 wurden zu den Absätzen 3–9.
-
-14
-4
-
-Nr. 725a
-
-Selbsthilfemassnahmen gegen Vögel sind nur ausserhalb der Brutzeit zulässig. 57
-
-5
-
-Als Hilfsmittel dürfen die gemäss § 21 erlaubten Jagdwaffen und die Kastenfalle verwendet werden. 58
-6
-Selbsthilfemassnahmen gegen jagdbare Tiere (Absatz 1) und geschützte Vögel (Absatz
-2) sind auf nicht bewaldetem Grund und Boden in einem Umkreis der Wohn- und Ökonomiegebäude von 100 m gestattet. 59
-7
-
-Im Umkreis abgelegener Gebäude ist der Abschuss nur gestattet, wenn sie dauernd bewohnt oder mit Nutztieren besetzt sind. 60
-8
-
-Das Anlocken von Tieren ist verboten. 61
-
-9
-
-Der Abschuss von Haarraubwild ist innert zweier Tage der Jagdgesellschaft zu melden. 62
-
-9. Entschädigung von Wildschaden
-§ 38
-Bagatellschaden
-Für Schäden unter Fr. 100.– pro Jahr, die von jagdbaren Tieren verursacht werden, entfällt die Entschädigungspflicht.
-§ 3963
-
-Entschädigungspflicht des Kantons
-Gesuche um Entschädigung von Wildschaden nach den §§ 50 und 51 des Kantonalen
-Jagdgesetzes sind sofort nach Wahrnehmung des Schadens unter Angabe von Schadenort und Schadenhöhe bei der Dienststelle Landwirtschaft und Wald einzureichen.
-1
-
-2
-
-... 64
-
-3
-
-Tiere im Sinn von § 50 Absatz 1c des Kantonalen Jagdgesetzes sind Taggreifvögel.
-
-57
-Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208), wurde ein neuer Absatz 2 eingefügt; die bisherigen Absätze 2–8 wurden zu den Absätzen 3–9.
-58
-Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208), wurde ein neuer Absatz 2 eingefügt; die bisherigen Absätze 2–8 wurden zu den Absätzen 3–9.
-59
-Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208), wurde ein neuer Absatz 2 eingefügt; die bisherigen Absätze 2–8 wurden zu den Absätzen 3–9.
-60
-Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208), wurde ein neuer Absatz 2 eingefügt; die bisherigen Absätze 2–8 wurden zu den Absätzen 3–9.
-61
-Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208), wurde ein neuer Absatz 2 eingefügt; die bisherigen Absätze 2–8 wurden zu den Absätzen 3–9.
-62
-Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208), wurde ein neuer Absatz 2 eingefügt; die bisherigen Absätze 2–8 wurden zu den Absätzen 3–9.
-63
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
-64
-Aufgehoben durch Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010
-(G 2009 470).
-
-Nr. 725a
-
-15
-
-§ 40
-
-Entschädigungspflicht der Jagdgesellschaft
-Entschädigungsforderungen gemäss § 49 des Kantonalen Jagdgesetzes sind sofort nach
-Wahrnehmung des Schadens und der Angabe von Schadenort und Schadenhöhe an die
-Jagdgesellschaft zu richten, in deren Jagdrevier der Schaden entstanden ist.
-1
-
-2
-
-Gesuche um Entschädigungen für Schaden, der von Wildschweinen und Hirschen verursacht wurde, sind von der Jagdgesellschaft an die Dienststelle Landwirtschaft und
-Wald zu richten. 65
-
-10. Kantonale Jagdkasse
-§ 4166
-
-Beiträge aus der kantonalen Jagdkasse
-Gesuche um Ausrichtung von Beiträgen aus der kantonalen Jagdkasse sind bei der
-Dienststelle Landwirtschaft und Wald einzureichen.
-1
-
-2
-
-Die Dienststelle entscheidet über die Gesuche.
-
-3
-
-Die Mittel, über die in einem Rechnungsjahr nicht verfügt werden muss, bleiben
-zweckgebunden in der kantonalen Jagdkasse.
-
-11. Strafbestimmungen
-§ 4267
-
-Übertretungen
-Übertretungen der §§ 17, 18, 19, 20, 20a, 21, 22, 26 Absatz 2 und § 37 werden mit Busse68 bestraft.
-
-12. Schlussbestimmungen
-§ 43
-
-Aufhebung eines Erlasses
-Die Verordnung über Jagd und Vogelschutz vom 23. März 196169 wird aufgehoben.
-
-65
-
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
-Fassung gemäss Änderung vom 30. Juni 2000, in Kraft seit dem 1. August 2000 (G 2000 254).
-68
-Gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451), wurde
-der Ausdruck «Haft oder Busse» durch «Busse» ersetzt.
-69
-V XVI 171 (SRL Nr. 725a)
-66
-67
-
-16
-
-Nr. 725a
-
-§ 44
-1
-
-Inkrafttreten
-Die Verordnung tritt rückwirkend auf den 1. April 1990 in Kraft.
-
-2
-Die Vorschriften über die Jagdpassgebühren gemäss § 12 dieser Verordnung treten erst
-am 1. Januar 1991 in Kraft.
-3
-
-Die Verordnung ist zu veröffentlichen.
-
-Luzern, 28. Juni 1990
-Im Namen des Regierungsrates
-Der Schultheiss: Muff
-Der Staatsschreiber: Baumeler
-
-Nr. 725a
-
-17
-Anhang70
-
-Kantonale Jagdbanngebiete
-Jagdbanngebiete gemäss § 28 Absatz 1 sind:
-a. Jagdbanngebiet am oberen Ende des Sempachersees (Gemeinde Sempach),
-b. Jagdbannbezirk der Stadt Luzern (Gemeinde Luzern),
-c. Jagdbannbezirk Flusspartie der Reuss von der Einmündung der Emme aufwärts bis
-zur Reussinsel, soweit die Reuss in diesem Abschnitt im Ortsteil Littau der Gemeinde Luzern liegt 71.
-Die geografische Umschreibung der Jagdbanngebiete ergibt sich aus den entsprechenden
-Regierungsratsbeschlüssen.
-
-70
-71
-
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
-Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 460).
+[^1]: SRL Nr. 725
+[^2]: SRL Nr. 725. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^3]: SR 922.0
+[^4]: SRL Nr. 735
+[^5]: V XVI 171 (SRL Nr. 725a)
