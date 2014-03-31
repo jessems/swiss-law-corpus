@@ -1,209 +1,356 @@
 ---
 jurisdiction: "SZ"
 number: "573.411"
-title: "Vollziehungsverordnung zum Bundesgesetz über die Betäubungsmittel"
+title: "Vollzugsverordnung zum Betäubungsmittelgesetz"
 lang: "de"
-version: "2001-07-13"
-source: "https://www.lexfind.ch/tolv/85463/de"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/85465/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17377"
 format: "pdf"
 ---
 
 573.411
-Vollziehungsverordnung zum Bundesgesetz über die Betäubungsmittel
+Vollzugsverordnung zum Betäubungsmittelgesetz
 
 1
 
-(Vom 24. Juli 1978)
+(Vom 11. Februar 2014)
 
 Der Regierungsrat des Kantons Schwyz,
-in Ausführung des Bundesgesetzes über die Betäubungsmittel vom 3. Oktober
-1951, gestützt auf § 1 Abs. 2 Buchstabe e der Verordnung über das Gesund2
-heitswesen im Kanton Schwyz vom 9. September 1971
+in Ausführung des Bundesgesetzes über die Betäubungsmittel und die psychotropen Stoffe vom 3. Oktober 1951 (Betäubungsmittelgesetz, BetmG), 2 der
+Verordnung über die Betäubungsmittelkontrolle vom 25. Mai 2011 (Betäubungsmittelkontrollverordnung, BetmKV), 3 der Verordnung über Betäubungsmittelsucht und andere suchtbedingte Störungen vom 25. Mai 2011 (Betäubungsmittelsuchtverordnung, BetmSV), 4 sowie gestützt auf § 4 Abs. 2 Bst. b und e
+des Gesundheitsgesetzes vom 16. Oktober 2002 (GesG), 5
 
 beschliesst:
-I. Zuständigkeiten
+I. Allgemeine Bestimmungen
 §1
 
-Regierungsrat
+Geltungsbereich
 
-1
-
-Der Regierungsrat führt die Oberaufsicht über den Vollzug des Bundesgesetzes.
-Er bezeichnet die für die Aufklärung und Beratung sowie für die Betreuung und
-Wiedereingliederung von betäubungsmittelabhängigen Personen zuständigen
-Stellen und trifft hiefür die erforderlichen Vereinbarungen.
+Diese Verordnung regelt den Vollzug der Bundesgesetzgebung über die Betäubungsmittel und psychotropen Stoffe.
 2
+Für Betäubungsmittel, die als Heilmittel verwendet werden, sind die Bestimmungen der vorliegenden Verordnung anwendbar, soweit das Heilmittelrecht
+keine oder eine weniger weitgehende Regelung enthält.
+1
 
 §2
 
-3
+Organisation und Zuständigkeit
 
-Zuständiges Departement
+Soweit diese Verordnung nichts anderes bestimmt, vollzieht der Kantonsapotheker die Betäubungsmittelgesetzgebung, insbesondere im Bereich von Aufbewahrung, Abgabe, Bezug und Verwendung von Betäubungsmitteln. Er kann
+Weisungen und Richtlinien erlassen.
+2
+Der Kantonsapotheker berät das Departement des Innern in Fragen über die
+Betäubungsmittel und nimmt namentlich folgende Aufgaben wahr:
+a) Kontrolle über die Betäubungsmittel im Rahmen seiner Zuständigkeit
+(Art. 16-18 BetmG);
+b) Erteilung von Betriebsbewilligungen (Art. 5 BetmKV);
+c) Erteilung von Bewilligungen an Krankenanstalten oder Institute, welche
+Betäubungsmittel nach Massgabe des Bedarfs beziehen, lagern und verwenden (Art. 14 Abs. 1 und 2 BetmG);
+d) Entgegennahme der Meldungen über Abgaben und Verordnungen von Betäubungsmitteln
+zu
+anderen
+als
+den
+zugelassenen
+Indikationen
+(Art. 29d BetmG);
+e) Entzug der Berechtigung zum Verkehr mit Betäubungsmitteln
+(Art. 12 BetmG).
+3
+Er informiert den Kantonsarzt über Massnahmen gemäss Abs. 2 Bst. e.
+1
+
+SRSZ 1.1.2015
 
 1
 
-Soweit weder das Bundesrecht noch das kantonale Recht etwas anderes vorschreiben, vollzieht das für das Gesundheitswesen zuständige Departement das
-Bundesgesetz und erlässt die darin vorgesehenen Verfügungen.
-2
-Das Departement übt namentlich die Aufsicht über die zugelassenen Behandlungs- und Fürsorgestellen aus.
-3
-Es ist zuständig für die Erteilung und den Entzug:
-a) der Handels- und Herstellungsbewilligung (Art. 4 des Bundesgesetzes);
-b) der Ermächtigung zum Verkehr mit Betäubungsmitteln (Art. 9 Abs. 2a und
-Art. 12 des Bundesgesetzes);
-c) der Bewilligung an Krankenanstalten und Institute (Art. 14 des Bundesgesetzes);
-d) der Bewilligung von Betäubungsmitteln zur Behandlung (Art. 15a Abs. 5 des
-Bundesgesetzes).
+II. Prävention, Therapie und Schadenminderung
 §3
 
-Kantonsarzt
+Prävention und Betreuung
 
-1
-
-Der Kantonsarzt berät das zuständige Departement und nimmt Meldungen über
-Fälle von Betäubungsmittelabhängigen entgegen (Art. 15 Abs. 1 des Bundesgesetzes).
-2
-Er stellt überdies Antrag in folgenden Fällen:
-a) für Betreuungsmassnahmen (Art. 15a Abs. 2 des Bundesgesetzes);
-b) zur Sperrung des Bezuges von Betäubungsmitteln (Art. 15a Abs. 4 des
-Bundesgesetzes);
-
-SRSZ 31.1.2002
-
-1
-
-573.411
-c) für die Bewilligung von Betäubungsmitteln zur Behandlung (Art. 15a Abs. 5
-des Bundesgesetzes);
-d) zur Hospitalisation, Nachbehandlung und Nachkontrolle (Art. 15b Abs. 1
-des Bundesgesetzes).
+Der Regierungsrat bezeichnet die Behandlungs- und Sozialhilfestellen, die für
+die Betreuung der ihnen gemeldeten Personen mit vorliegenden oder drohenden
+suchtbedingten Störungen zuständig sind (Art. 3c BetmG).
 §4
 
-Kantonsapotheker
-
-Der Kantonsapotheker berät das Departement in Fragen der Betäubungsmittel
-und nimmt namentlich folgende Aufgaben wahr:
-a) Aufsicht über verbotene Betäubungsmittel (Art. 8 Abs. 4 des Bundesgesetzes);
-b) Kontrolle über die Betäubungsmittel (Art. 16 bis 18 des Bundesgesetzes);
-c) Anordnung über Verwertung, Verwahrung und Vernichtung von Betäubungsmitteln (Art. 33 des Bundesgesetzes).
-
-II. Bewilligungen und Kontrollen
-§5
-
-Behandlung Betäubungsmittelabhängiger mit Betäubungsmitteln
-
-1
+Betäubungsmittelgestützte (substitutionsgestützte) Behandlung
 
 Zur Verschreibung, Abgabe und Verabreichung von Betäubungsmitteln zur
-Behandlung von betäubungsmittelabhängigen Personen sind nur Ärzte befugt,
-die eine allgemeine Bewilligung oder eine Einzelbewilligung haben (Art. 15a
-Abs. 5 des Bundesgesetzes).
+Behandlung von betäubungsmittelabhängigen Personen sind Ärzte befugt, die
+über eine Bewilligung gemäss Art. 3e Abs. 1 BetmG verfügen.
 2
-Allgemeine Bewilligungen werden nur Ärzten erteilt, die über spezielle Kenntnisse in der Behandlung von betäubungsmittelabhängigen Personen verfügen.
+Die Abgabe und Verabreichung von Substitutionsmedikamenten kann einem
+Apotheker übertragen werden, der über eine entsprechende Bewilligung verfügt.
 3
-Die Ärzte, die eine allgemeine Bewilligung besitzen, haben dem Kantonsarzt
-den Namen jedes Patienten sowie Beginn, Art und Ende der Behandlung zu
-melden.
-4
-Der Kantonsarzt führt ein Verzeichnis über die erteilten Einzelbewilligungen
-gemäss Abs. 1 und über die Meldungen gemäss Abs. 3. Er ist berechtigt, darüber anderen Ärzten Auskünfte zu geben, sofern medizinische Gründe dies
-erfordern.
-§6
-
-Lieferscheine
-
-Die Apotheker erstellen für sämtliche Lieferungen von Betäubungsmitteln an
-Ärzte, Zahnärzte, Tierärzte und Spitäler drei Lieferscheine. Ein Exemplar ist dem
-Empfänger zu übergeben; die zwei anderen sind jeweils auf den ersten Tag eines
-Monats an das Eidgenössische Gesundheitsamt einzusenden.
-§7
+Der Kantonsarzt:
+a) erteilt gestützt auf die eingereichten Angaben gemäss Art. 9 BetmSV und
+nach Überprüfung der Indikation durch die vom Regierungsrat bezeichnete
+Fachstelle die Bewilligung;
+b) erlässt Richtlinien zur Indikationsstellung, Umsetzung und Überprüfung
+derselben;
+c) führt ein Verzeichnis über die erteilten Bewilligungen;
+d) erteilt anderen Ärzten über die Bewilligungen Auskunft, sofern medizinische
+Gründe dies erfordern.
 1
 
-Lagerkontrolle und Rezepte
+§5
 
-Apotheker, Krankenanstalten und Pflegeheime haben für sämtliche Betäubungsmittel eine laufende Lagerkontrolle zu führen. Den Pflegeheimen sind
-Pflegestationen in Altersheimen gleichgestellt.
+Heroingestützte (diacetylmorphingestützte) Behandlung
+
+Die heroingestützte Behandlung ist eine Sonderform der betäubungsmittelgestützten Behandlung. Neben der kantonalen Bewilligung nach § 4 bedarf es
+dafür einer Arzt-, Institutions- und Patientenbewilligung des Bundesamtes für
+Gesundheit (Art. 10 ff. BetmSV).
+2
+Der Kantonsarzt arbeitet bei der Kontrolle der Institutionen, welche heroingestützte Behandlungen durchführen, mit dem Bundesamt für Gesundheit zusammen (Art. 25 Abs. 1 BetmSV).
+3
+Er kann seine Kontrollaufgaben der vom Regierungsrat bezeichneten Fachstelle
+übertragen, die ihm jährlich Bericht abzulegen hat.
+1
+
+III. Abgabe, Bezug und Verwendung von Betäubungsmitteln
+§6
+
+Aufbewahrung
+
+Die Aufbewahrung der Betäubungsmittel richtet sich nach Art. 54 BetmKV.
+In Arztpraxen und Apotheken, wo betäubungsmittelabhängige Personen betreut
+wer-den, müssen die Betäubungsmittel in diebstahlsicheren Behältnissen aufbewahrt werden, welche entweder fest mit dem Gebäude verbunden oder mindestens 300 Kilogramm schwer sind.
+1
+2
+
 2
 
 573.411
-2
+Der Kantonsapotheker kann eine andere Art der Aufbewahrung zulassen, sofern
+sie mindestens den gleichen Schutz vor Diebstahl bietet. Von Herstellungs- und
+Grosshandelsbetrieben, die grössere Mengen von Betäubungsmitteln lagern,
+kann er weitergehende Sicherheitsvorkehrungen verlangen.
 
-Die Leiter von öffentlichen Apotheken haben Betäubungsmittelverordnungen
-im Rezeptbuch einzutragen und mit roter Farbe kenntlich zu machen. Alljährlich
-melden sie dem zuständigen Departement bis Ende Januar den Bestand der
-vorhandenen Betäubungsmittel am Ende des Vorjahres. Dabei sind die Bezüge
-und Abgaben von Betäubungsmitteln während des Vorjahres auszuweisen.
 3
-Ärzte, Zahnärzte und Tierärzte haben über Betäubungsmittelabgaben eine
-separate Kontrolle zu führen.
-III. Gebühren, Rechtsmittel, Strafen
+
+§7
+
+Kranke Reisende
+
+Bescheinigungskopien nach Art. 42 Abs. 3 und 4 BetmKV sind dem Kantonsapotheker zuzustellen.
+2
+Die in diesem Zusammenhang stehenden Auskünfte an das Schweizerische
+Heil-mittelinstitut oder ausländische Behörden werden vom Kantonsapotheker
+erteilt.
+1
+
 §8
+
+Andere Verwendungen (Off Label Use)
+
+Ärzte und Zahnärzte melden dem Kantonsapotheker innert 30 Tagen die Anwendung von Betäubungsmitteln, welche für eine andere als die zugelassene
+Indikation angewendet, abgegeben oder verordnet werden (Art. 11 Abs. 1bis
+BetmG).
+2
+Auf Verlangen sind ihm alle Angaben über Art und Zweck der Behandlung zu
+machen.
+1
+
+§9
+
+Notfälle
+
+Apotheker reichen Protokolle über Notfallabgaben von Betäubungsmitteln gemäss Art. 52 Abs. 1 BetmKV innert fünf Tagen dem Kantonsapotheker ein.
+§ 10
+
+Auskunftspflicht
+
+Inhaber einer Betriebsbewilligung des Bundes gemäss Art. 4 BetmG sind auf
+Verlangen des Kantonsapothekers verpflichtet, Auskünfte über Betäubungsmittellieferungen an Inhaber von Betriebsbewilligungen des betreffenden Kantons
+zu erteilen.
+§ 11
+
+Entsorgung
+
+Der Kantonsapotheker regelt die Entsorgung veränderter, verfallener und nicht
+mehr verwendeter oder beschlagnahmter kontrollierter Substanzen der Verzeichnisse a, d und e gemäss Art. 3 BetmKV.
+2
+Er überwacht die Entsorgung der kontrollierten Substanzen der Verzeichnisse
+b, c, f und g gemäss Art. 3 BetmKV unter Gewährleistung der Rückverfolgbarkeit.
+1
+
+§ 12
+
+Datenbekanntgabe
+
+Zur Bekämpfung des Missbrauchs von Betäubungsmitteln und psychotropen
+Stoffen dürfen der Kantonsapotheker und der Kantonsarzt den Apothekern und
+Ärzten folgende Informationen über betäubungsmittelabhängige Personen bekanntgeben:
+
+1
+
+SRSZ 1.1.2015
+
+3
+
+a) Name und Vorname;
+b) Adresse, Wohnort und Wohnkanton;
+c) Geburtsdatum und Geschlecht;
+d) laufende oder abgeschlossene betäubungsmittelgestützte Behandlung;
+e) Kopie des gefälschten oder mehrfach beschafften Rezepts.
+2
+Der Datenaustausch kann im Abrufverfahren erfolgen.
+3
+Das zuständige Departement erlässt die notwendigen organisatorischen und
+technischen Vorschriften. Diese regeln mindestens folgende Punkte:
+a) Bezeichnung der Zugriffsberechtigten;
+b) Sorgfaltspflichten der Zugriffsberechtigten;
+c) Zuständigkeit für Erteilung, Aktualisierung und Entzug der Zugriffsberechtigungen;
+d) technische Massnahmen zum Schutz vor unbefugtem Zugriff;
+e) Verantwortung für den technischen Betrieb der Datenplattform.
+§ 13
+
+Krankenanstalten, Institute und Kantonsbehörden
+
+Krankenanstalten und Institutionen ohne eigene Apotheke sowie Behörden des
+Kantons wie die Kantonspolizei bedürfen zum Bezug, zur Lagerung und Verwendung von Betäubungsmitteln einer Bewilligung des Kantons.
+2
+Die Bewilligung setzt eine fachtechnisch verantwortliche Person voraus, die
+über eine Berufsausübungsbewilligung für Medizinalpersonen verfügt.
+3
+Die Bewilligung ist höchstens fünf Jahre gültig.
+1
+
+IV. Verfahren und Rechtsschutz
+§ 14
+
+Befugnisse der Kontrollorgane
+
+Dem Kantonsapotheker und den weiteren Kontrollorganen ist bei Inspektionen
+Auskunft zu geben und sie haben Zutritt zu allen Geschäfts-, Betriebs-, Lagerund Praxisräumen und können Einsicht in die Unterlagen nehmen.
+§ 15
+
+Verwaltungsmassnahmen
+
+Bei Beanstandungen treffen die zuständigen Stellen insbesondere die im Gesundheitsgesetz vorgesehenen Verwaltungsmassnahmen.
+2
+Bei Beschlagnahme wird eine Quittung ausgestellt.
+3
+Die durch eine Beschlagnahme oder Probeentnahme entstehenden Kosten
+trägt der Betrieb, sofern sich der Verdacht, welcher der Massnahme zugrunde
+liegt, bestätigt.
+1
+
+§ 16
+
+Verfahren und Rechtsschutz
+
+Das Verfahren für den Erlass und die Anfechtung von Verfügungen richtet sich
+nach dem Verwaltungsrechtspflegegesetz. 6
+2
+Gegen Verfügungen des Kantonsapothekers und des Kantonsarztes kann innert
+20 Tagen seit Eröffnung beim Regierungsrat Beschwerde erhoben werden.
+1
+
+4
+
+573.411
+§ 17
 
 Gebühren
 
-Das zuständige Departement erhebt für die von ihm zu erlassenden Verfügungen
-und Kontrollen die in der Gebührenordnung vorgesehenen Gebühren.
-§9
+Der Regierungsrat legt die Gebühren für die Erteilung von Bewilligungen sowie
+für andere Verrichtungen fest.
+V. Schlussbestimmungen
+§ 18
 
-4
+Übergangsbestimmung
 
-Rechtsmittel
+Bewilligungen, die vor Inkrafttreten dieser Verordnung erteilt worden sind, bleiben weiterhin gültig.
+§ 19
 
-Verfügungen des Departements können nach den Bestimmungen über die Verwaltungsrechtspflege angefochten werden.
-§ 10
+Änderungen von Erlassen
 
-Strafbestimmungen
+Die Verordnung betreffend den Vollzug des Ordnungsbussengesetzes vom
+27. November 1972 7 wird wie folgt geändert:
 
+Erlasstitel
+Vollzugsverordnung zur Bundesgesetzgebung über die Ordnungsbussen
+Ingress
+Der Regierungsrat des Kantons Schwyz,
+in Ausführung des Ordnungsbussengesetzes vom 24. Juni 1970 8 und des Betäubungsmittelgesetzes vom 3. Oktober 1951 9 sowie gestützt auf § 30 des
+Polizeigesetzes vom 22. März 2000, 10
+beschliesst:
+§ 1 Abs. 1
+1
+Der Vollzug der Ordnungsbussen nach dem Ordnungsbussen- und Betäubungsmittelgesetz obliegt der Kantonspolizei.
+Die Heilmittelverordnung vom 14. Dezember 2010 11 wird wie folgt geändert:
+
+§ 9a
+
+Datenbekanntgabe (neu)
+
+Zur Bekämpfung des Missbrauchs mit gefälschten oder mehrfach beschafften
+Rezepten dürfen der Kantonsapotheker und der Kantonsarzt den Apothekern und
+Ärzten folgende Informationen bekanntgeben:
+a) Name und Vorname;
+b) Adresse, Wohnort und Wohnkanton;
+c) Geburtsdatum und Geschlecht;
+d) Kopie des gefälschten oder mehrfach beschafften Rezepts.
+2
+Der Datenaustausch kann im Abrufverfahren erfolgen.
+3
+Das zuständige Departement erlässt die notwendigen organisatorischen und
+technischen Vorschriften. Diese regeln mindestens folgende Punkte:
 1
 
-Übertretungen der §§ 5 bis 7 dieser Verordnung werden mit Haft oder mit
-Busse bestraft.
-2
-Soweit das Bundesrecht die Zustellung von Entscheiden in Strafsachen an die
-Bundesanwaltschaft vorsieht (Art. 28 Abs. 2 des Bundesgesetzes), sind diese
-auch dem Departement unverzüglich zuzustellen.
-IV. Schlussbestimmungen
-§ 11
+SRSZ 1.1.2015
+
+5
+
+a) Bezeichnung der Zugriffsberechtigten;
+b) Sorgfaltspflichten der Zugriffsberechtigten;
+c) Zuständigkeit für Erteilung, Aktualisierung und Entzug der Zugriffsberechtigungen;
+d) technische Massnahmen zum Schutz vor unbefugtem Zugriff;
+e) Verantwortung für den technischen Betrieb der Datenplattform.
+§ 20
 
 Aufhebung früherer Erlasse
 
-Mit dem Inkrafttreten dieser Verordnung wird die kantonale Vollziehungsverord5
-nung vom 13. Januar 1954 zum Bundesgesetz über die Betäubungsmittel aufgehoben.
-§ 12
+Mit dem Inkrafttreten dieser Verordnung wird die kantonale Vollziehungsverordnung vom 24. Juli 1978 zum Bundesgesetz über die Betäubungsmittel aufgehoben. 12
+§ 21
 
-Veröffentlichung und Inkrafttreten
+Inkrafttreten
+
+Diese Verordnung tritt am 1. April 2014 in Kraft. 13
+Sie wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
 
 1
-
-Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
-aufgenommen.
 2
-6
-Sie tritt nach der Genehmigung durch den Bundesrat und mit der Veröffentli7
-chung im Amtsblatt in Kraft.
+
 1
 
-GS 17-68 mit Änderung vom 26. Juni 2001 (Abl 2001 1124).
-
-SRSZ 31.1.2002
-
+GS 24-1.
+SR 812.121.
 3
-
-573.411
-2
-
-SRSZ 571.110.
-Abs. 4 aufgehoben am 26. Juni 2001.
+SR 812.121.1.
 4
-Abs. 2 aufgehoben am 26. Juni 2001.
+SR 812.121.6.
 5
-GS 13-501.
+SRSZ 571.110.
 6
-Vom Bundesrat genehmigt am 20. März 1979.
+SRSZ 234.110.
 7
-In Kraft getreten am 6. April 1979; Änderung vom 26. Juni am 13. Juli 2001 (Abl 2001
-1124).
-3
+SRSZ 233.411.
+8
+SR 741.03.
+9
+SR 812.121.
+10
+SRSZ 520.110.
+11
+SRSZ 573.211.
+12
+GS 17-68.
+13
+Abl 2014 534.
+2
 
-4
+6
