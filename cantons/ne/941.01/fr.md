@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.01"
 title: "Loi sur la police du commerce"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/62449/fr"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/62450/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11801"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Loi
 sur la police du commerce (LPCom)
 
 Etat au
-1er janvier 2013
+er
+1 avril 2014
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 26 août 1987, et d'une commission
@@ -92,253 +93,15 @@ répondre aux prescriptions légales en vigueur.
 
 CHAPITRE 2
 Ouverture des magasins
-Définition
-
-Art. 8 Est considéré comme magasin tout local ou installation accessible au
-public et utilisé de manière permanente ou occasionnelle pour la vente de
-marchandises au détail ou la fourniture de services, qui dispose d'un accès
-indépendant ou qui se trouve à l'intérieur d'une entreprise d'une autre nature
-ou d'un appartement.
-
-Heures
-d'ouverture
-
-Art. 9
-
-1
-
-Du lundi au samedi, les magasins peuvent être ouverts dès 6 heures.
-
-2
-
-Ils doivent être fermés:
-
-Ouvertures
-tardives et
-prolongées
-
-a) à 18 h 30
-
-du lundi au vendredi;
-
-b) à 17 h 00
-
-le samedi;
-
-c) à 18 h 00
-
-au plus tard la veille des jours fériés, lorsque ces jours ne
-tombent pas un dimanche.
-
-Art. 101)
-
-1
-
-Les magasins peuvent être ouverts:
-
-a) jusqu'à 22 heures un soir par semaine dans les quinze jours précédant
-Noël;
-b) deux autres soirs de l'année;
-c) jusqu'à 20 heures le jeudi soir.
-2
-
-A la requête des commerçants et après avoir pris l'avis des milieux intéressés,
-notamment des associations professionnelles, le Conseil communal
-réglemente la prolongation d'ouverture du jeudi soir et désigne chaque année
-ces quatre soirs d'ouverture tardive.
-3
-
-L'article 9, alinéa 2, lettre c, est réservé.
-
-Fin du service
-
-Art. 11 Les personnes qui se trouvent dans le magasin à l'heure de fermeture
-peuvent encore être servies dans la demi-heure qui suit.
-
-Fermeture
-hebdomadaire
-a) principe
-
-Art. 12 1Dans les semaines comptant six jours ouvrables, mais en dehors de
-la période comprise entre le 15 décembre et le 5 janvier, les magasins doivent
-rester fermés une demi-journée, soit le matin jusqu'à 13 heures au moins, soit
-l'après-midi dès 13 heures au plus tard.
-2
-
-Après avoir pris l'avis des associations professionnelles intéressées, le
-Conseil communal fixe ce demi-jour de fermeture hebdomadaire pour chaque
-branche d'activité. Toutefois, le commerçant peut porter son choix sur un autre
-1)
-
-2
-
-Teneur selon L du 5 février 1996 (FO 1996 No 13)
-
-941.01
-demi-jour de la semaine; il doit alors l'annoncer au Conseil communal et il est
-lié par sa décision pendant douze mois.
-3
-
-Le demi-jour de fermeture hebdomadaire doit être indiqué de manière
-permanente et visible à la porte ou dans les vitrines du magasin.
-b) succursales
-
-Art. 13 Sur le territoire communal, les succursales d'une même entreprise
-doivent rester fermées le même demi-jour ouvrable de la semaine.
-
-Dimanches et
-jours fériés
-a) principe
-
-Art. 14 Les magasins sont fermés le dimanche et les jours fériés, ainsi que le
-2 janvier, le lundi de Pâques, le lundi de Pentecôte, le lundi du Jeûne fédéral et
-le 26 décembre.
-
-b) exceptions
-
-Art. 15 Cette disposition n'est pas applicable aux magasins d'alimentation qui
-sont autorisés à ouvrir, moyennant compensation, de 6 heures à 17 heures.
-
-c) compensation
-
-Art. 16 1La compensation s'opère par demi-journées de fermeture dans la
-semaine qui précède ou qui suit l'ouverture du dimanche ou des autres jours
-mentionnés à l'article 14, éventuellement dans les quatre semaines qui
-précèdent ou qui suivent, s'il y a plusieurs jours d'ouverture à compenser dans
-la même semaine.
-2
-
-L'ouverture d'un magasin durant moins de deux heures ne donne pas lieu à
-compensation.
-Cas particuliers
-
-Art. 17 1Pour répondre aux exigences du tourisme ou à certaines
-particularités locales, le Conseil communal peut, après avoir pris l'avis des
-associations professionnelles intéressées, autoriser l'ouverture, le dimanche et
-les autres jours mentionnés à l'article 14, ou retarder jusqu'à 22 heures, du
-lundi au samedi, l'heure de fermeture des magasins:
-a) affectés essentiellement à la vente de produits de première nécessité ou
-d'autres articles de peu de valeur;
-b) de caractère typiquement frontalier situés aux points de pénétration
-importants entre la Suisse et la France;
-c) exploités sous la forme d'entreprises familiales et situés en dehors des
-agglomérations urbaines et des centres commerciaux.
-2
-
-Le Conseil communal peut en outre retarder jusqu'à 19 heures la fermeture
-des laiteries qui fonctionnent comme centres collecteurs de lait.
-Circonstances
-exceptionnelles
-
-Art. 18 En cas de circonstances exceptionnelles de caractère commercial ou
-touristique et sur préavis du Conseil communal et des associations
-professionnelles intéressées, le Conseil d'Etat peut autoriser les magasins
-d'une commune, ou certains d'entre eux, à ouvrir le dimanche, ou l'un des
-autres jours mentionnés à l'article 14, ou à rester ouverts jusqu'à 22 heures,
-indépendamment des quatre soirs de fermeture tardive prévus à l'article 10.
-
-Magasins à
-caractère
-accessoire
-
-Art. 19 En tant qu'ils revêtent un caractère accessoire et sont essentiellement
-destinés à la clientèle et au personnel des établissements ou institutions
-auxquels ils se rattachent, les magasins installés dans les hôpitaux et les
-homes, dans les établissements publics, dans les institutions à but culturel ou
-sportif et dans les autres institutions analogues peuvent rester ouverts tant et
-3
-
-941.01
-aussi longtemps que ces établissements et institutions demeurent accessibles
-au public.
-Exploitations non
-réglementées
-
-Art. 20 Ne sont pas soumises à la réglementation concernant l'ouverture et la
-fermeture des magasins:
-a) la distribution d'essence;
-b) l'exploitation des distributeurs et appareils automatiques.
-
-Régimes spéciaux
-
-Art. 21 Sont en outre réservées:
-a) les dispositions du droit fédéral concernant l'exploitation des magasins sur
-le domaine des chemins de fer;
-b) les dispositions du droit cantonal concernant l'exploitation des pharmacies
-et des drogueries.
-
-Expositions
-commerciales
-a) définition
-
-Art. 22 1Les expositions commerciales sont celles où les articles exposés
-peuvent faire l'objet d'achats ou de prises de commandes au détail, à
-l'exclusion des ventes de bienfaisance et des manifestations analogues.
-2
-
-Elles peuvent être organisées par un ou plusieurs commerçants, dans les
-locaux de vente ou à l'extérieur de ceux-ci.
-b) autorisation
-
-Art. 232) 1L'organisation d'une exposition commerciale en dehors des heures
-d'ouverture prévues pour les magasins vendant les articles exposés est
-soumise à l'autorisation du Conseil communal.
-2
-
-Cette autorisation peut être accordée deux fois par année, pour une durée de
-trois jours au maximum, y compris le dimanche, sauf en décembre.
-c) ouverture
-
-Art. 24 Les expositions commerciales peuvent être ouvertes:
-a) jusqu'à 22 heures ....................................................
-b) de 10 heures à 20 heures ........................................
-
-d) dérogations
-
-durant la semaine;
-le dimanche.
-
-Art. 25 1Le Conseil communal peut accorder des dérogations concernant la
-durée et les heures d'ouverture des expositions commerciales collectives qui
-revêtent en outre un caractère culturel ou touristique.
-2
-
-La durée de telles expositions ne saurait toutefois excéder deux semaines.
-
-e) interdiction de
-vente directe
-
-Art. 26 1La vente directe des articles exposés est interdite, sauf autorisation
-spéciale du Conseil communal:
-a) lors des expositions commerciales organisées à l'extérieur des locaux de
-vente;
-b) en dehors des heures d'ouverture prévues pour les magasins vendant les
-articles exposés, lors des expositions organisées dans les locaux de vente.
-2
-
-Les dispositions concernant le commerce ambulant et le commerce
-temporaire sont réservées.
-
-2)
-
-4
-
-Teneur selon L du 8 mars 2000 (FO 2000 N° 21)
-
-941.01
-Protection des
-travailleurs
-
-Art. 27 La présente réglementation sur l'ouverture des magasins s'applique
-sans préjudice des dispositions légales, réglementaires ou conventionnelles
-concernant la durée du travail et le repos du personnel.
+Art. 8 à 271)
 
 CHAPITRE 3
 Régime de l'autorisation
-Activités soumises Art. 283) Une autorisation de l'autorité désignée par le Conseil d'Etat est
+Activités soumises
 à autorisation
-nécessaire:
 
+Art. 282) Une autorisation de l'autorité désignée par le Conseil d'Etat est
+nécessaire:
 a) pour exercer professionnellement le commerce et le courtage en matière
 immobilière;
 b) pour exercer une activité relevant du commerce ambulant ou temporaire;
@@ -356,6 +119,7 @@ un établissement public, ou un autre lieu accessible au public;
 j) pour exercer toute autre activité commerciale lorsque des dispositions
 spéciales le prévoient;
 k) pour exercer professionnellement une activité de traiteur.
+
 Conditions
 personnelles
 
@@ -373,6 +137,21 @@ Durée
 
 Art. 30 1L'autorisation est en principe délivrée pour une durée de quatre ans
 commençant au début de la période administrative cantonale.
+
+1)
+2)
+
+2
+
+er
+
+Abrogés par L du 19 février 2013 (RSN 941.011; FO 2013 N° 10) avec effet au 1 avril 2014
+er
+Teneur selon L du 1 février 1993 (FO 1993 N° 12), L du 17 novembre 1999 (FO 1999 N°
+er
+92) et L du 25 juin 2003 (FO 2003 N° 49) avec effet au 1 janvier 2004
+
+941.01
 2
 
 L'autorisation délivrée au cours d'une telle période est valable jusqu'à la fin de
@@ -387,23 +166,13 @@ Motifs de refus
 Art. 31 L'autorisation n'est pas accordée aux personnes:
 a) qui n'ont pas l'exercice des droits civils;
 b) qui ne présentent pas des garanties suffisantes de probité et d'honorabilité;
-
-3)
-
-er
-
-Teneur selon L du 1 février 1993 (FO 1993 N° 12), L du 17 novembre 1999 (FO 1999 N°
-92) et L du 25 juin 2003 (FO 2003 N° 49) avec effet au 1er janvier 2004
-
-5
-
-941.01
 c) qui ont été condamnées pour un crime ou un délit intentionnel, tant que le
 jugement n'a pas été radié du casier judiciaire;
 d) qui ont été condamnées à plus de deux reprises, dans les cinq ans
 précédant la demande d'autorisation, pour des infractions en matière de
 police du commerce, de concurrence déloyale, de protection des travailleurs
 et de salubrité ou de sécurité publiques.
+
 Redevance
 
 Art. 32 1L'autorisation est accordée contre paiement d'un émolument fixé par
@@ -443,8 +212,11 @@ d'autres personnes que celles qui les fabriquent ou les vendent, à intervenir
 comme intermédiaire dans le commerce de tels objets, ou à prendre de tels
 objets en consignation pour les vendre au profit d'un tiers.
 
+3
+
+941.01
 Obligations du
-Art. 354) 1Le commerçant est tenu de relever l'identité et le domicile de ses
+Art. 353) 1Le commerçant est tenu de relever l'identité et le domicile de ses
 commerçant
 fournisseurs; il doit en outre s'assurer qu'ils ont le droit de disposer des objets
 a) provenance des
@@ -464,16 +236,6 @@ des marques
 Art. 36 Le commerçant est en outre tenu de ne modifier en aucune façon les
 marques de fabrique ou les numéros de fabrication sur les objets acquis.
 
-4)
-
-6
-
-er
-
-Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1 septembre 2007 et L du 6
-novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1er janvier 2013
-
-941.01
 Section 2: Commerce ambulant ou temporaire
 Définitions
 
@@ -532,6 +294,17 @@ ont une relation directe avec la manifestation;
 c) le commerce ambulant ou temporaire des denrées alimentaires, des fleurs
 naturelles, du tabac et des journaux;
 d) le déballage de marchandises devant le magasin du vendeur;
+3)
+
+4
+
+er
+
+Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1 septembre 2007 et L du 6
+er
+novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1 janvier 2013
+
+941.01
 e) la participation à une exposition commerciale, à une foire ou à un marché.
 2
 
@@ -550,10 +323,6 @@ du prix affiché de la marchandise mise en vente ou des services offerts.
 Cette redevance est en principe de 10 à 100 francs par jour ou de 150 à 1500
 francs pour trente jours. Elle est toutefois:
 a) de 10 à 250 francs par jour pour les activités foraines;
-
-7
-
-941.01
 b) de 1% du prix affiché de la marchandise mise en vente, lorsque celui-ci
 dépasse 10.000 francs;
 c) de 2% du chiffre d'affaires réalisé pour les camions-magasins.
@@ -614,6 +383,10 @@ ne pas importuner le public.
 Il n'est permis dans les maisons, terrains clos, établissements publics, salles
 de spectacles et autres lieux de réunions publics qu'avec l'assentiment du
 propriétaire, du tenancier ou de l'exploitant.
+
+5
+
+941.01
 3
 
 Tout acte accompli en violation d'une interdiction affichée à cet effet constitue
@@ -631,13 +404,10 @@ Marchandises
 exclues de la
 vente
 
-8
-
 Art. 45 Le Conseil d'Etat arrête la liste des marchandises dont l'offre ou la
 vente peuvent facilement donner lieu à des abus et doivent être exclues sous
 forme de colportage ou de déballage.
 
-941.01
 Section 3: Foires et marchés
 Principe
 
@@ -696,6 +466,10 @@ L'autorisation est délivrée pour le commerce de détail:
 
 a) des boissons fermentées;
 b) des boissons distillées et autres boissons alcooliques.
+
+6
+
+941.01
 2
 
 Elle n'est pas nécessaire pour les personnes qui exercent le commerce de
@@ -715,10 +489,6 @@ alcooliques.
 Cette redevance s'élève au minimum à 100 francs par an. Elle est réduite de
 moitié si le titulaire de l'autorisation cesse son activité durant le premier
 semestre, ou si l'autorisation n'est accordée qu'au cours du second.
-
-9
-
-941.01
 3
 
 La redevance est fixée lors de l'octroi de l'autorisation pour la fin de la période
@@ -761,6 +531,9 @@ Régime spécial
 Art. 55 Les producteurs de vin du canton peuvent vendre le produit de leur
 propre récolte sans autorisation et sans payer de redevance.
 
+7
+
+941.01
 Section 5: Distributeurs et appareils automatiques
 Définition
 
@@ -770,7 +543,7 @@ de monnaie, d'un jeton ou d'un autre titre de paiement.
 
 Appareils interdits
 
-Art. 575) Sont interdits les appareils:
+Art. 574) Sont interdits les appareils:
 a) de jeux d'adresse offrant la chance de réaliser un gain en argent ou
 d'obtenir tout autre avantage matériel;
 b) distribuant des boissons alcooliques;
@@ -788,13 +561,6 @@ Peuvent être installés et exploités sans autorisation:
 
 a) les distributeurs de timbres-poste et de billets ou autres titres de transport
 public;
-5)
-
-10
-
-Teneur selon L du 24 octobre 2000 (FO 2000 N° 84)
-
-941.01
 b) les distributeurs et appareils automatiques exploités dans les locaux de
 vente, pour des marchandises que le commerçant est autorisé à vendre ou
 des prestations de service directement en rapport avec son activité
@@ -812,7 +578,7 @@ a) perçue par
 l'Etat
 
 Art. 59 1Pour chaque appareil soumis à autorisation, l'Etat perçoit une
-redevance annuelle de 100 à 1000 francs.
+redevance annuelle de 100 à 1.000 francs.
 2
 
 Cette redevance est fixée en fonction du rendement probable de l'appareil.
@@ -841,6 +607,13 @@ d'exploitation
 Art. 61 Le Conseil d'Etat fixe pour le surplus les conditions d'exploitation des
 distributeurs et appareils automatiques.
 
+4)
+
+8
+
+Teneur selon L du 24 octobre 2000 (FO 2000 N° 84)
+
+941.01
 Section 6: Taxis
 Définition
 
@@ -869,9 +642,6 @@ portant notamment sur le comportement des chauffeurs et l'équipement des
 véhicules, percevoir des émoluments pour les autorisations qu'elle délivre et
 les décisions qu'elle prend.
 
-11
-
-941.01
 Section 7: Opérations de crédit
 Etablissement de
 prêts sur gages
@@ -897,10 +667,10 @@ c) responsabilité
 
 Art. 66 L'Etat répond subsidiairement des engagements que l'établissement
 ne pourrait honorer.
-Art. 67 à 706)
+Art. 67 à 705)
 
 Section 8: Liquidations et opérations analogues
-Art. 71 à 777)
+Art. 71 à 776)
 
 Section 9: Délégation de compétence au Conseil d'Etat
 Substances
@@ -908,6 +678,18 @@ explosibles
 
 Art. 78 1Le Conseil d'Etat prend les mesures d'application de la législation
 fédérale sur les substances explosibles.
+
+5)
+6)
+
+er
+
+Abrogés par L du 25 juin 2003 (FO 2003 N° 49) avec effet au 1 janvier 2004
+Abrogés par L du 5 février 1996 (FO 1996 N° 13)
+
+9
+
+941.01
 2
 
 Il arrête les dispositions nécessaires dans les domaines qui sont restés du
@@ -931,25 +713,12 @@ définit les tâches et l'organisation.
 Section 10: Activité de traiteur
 Définition
 
-Art. 80a8) 1Exerce une activité de traiteur, au sens de la présente loi, celui
+Art. 80a7) 1Exerce une activité de traiteur, au sens de la présente loi, celui
 qui, sans être titulaire de l'une des patentes prévues par la loi sur les
-établissements publics, du 1 er février 1993, organise des repas en faveur de
+établissements publics, du 1er février 1993, organise des repas en faveur de
 tiers, au domicile de ces derniers ou dans d'autres locaux, en leur fournissant
 des prestations équivalentes à celles d'un restaurateur, consistant notamment
 en la préparation, la livraison et le service de mets et de boissons.
-6)
-7)
-8)
-
-12
-
-er
-
-Abrogés par L du 25 juin 2003 (FO 2003 N° 49) avec effet au 1 janvier 2004
-Abrogés par L du 5 février 1996 (FO 1996 N° 13)
-Introduit par L du 1er février 1993 (FO 1993 N° 12)
-
-941.01
 2
 
 L'autorisation d'exercer l'activité de traiteur indique si et dans quelle mesure
@@ -957,7 +726,7 @@ elle confère le droit de vendre des boissons alcooliques.
 Exigences
 professionnelles
 
-Art. 80b9) Celui qui veut exercer une activité de traiteur doit être titulaire d'un
+Art. 80b8) Celui qui veut exercer une activité de traiteur doit être titulaire d'un
 certificat de formation professionnelle en relation avec les branches de
 l'hôtellerie, de la restauration ou du secteur alimentation, tel que CFC de
 cuisinier, boucher, boulanger, etc., ou de tout autre titre reconnu équivalent par
@@ -965,7 +734,7 @@ le Conseil d'Etat.
 
 Redevance
 
-Art. 80c10) 1L'autorisation d'exercer une activité de traiteur est soumise à une
+Art. 80c9) 1L'autorisation d'exercer une activité de traiteur est soumise à une
 redevance annuelle calculée par l'autorité compétente sur la base du chiffre
 d'affaires réalisé l'année précédente.
 2
@@ -981,13 +750,28 @@ boissons alcooliques.
 
 Les montants minimums et maximums prévus au deuxième alinéa sont
 indexés à l'indice suisse des prix à la consommation établi par le Département
-fédéral de l'économie publique. Ils seront réadaptés par le Conseil d'Etat, le 1 er
+fédéral de l'économie publique. Ils seront réadaptés par le Conseil d'Etat, le 1er
 janvier de chaque année, sur la base de cet indice au 30 novembre précédent,
 à condition que l'adaptation soit égale ou supérieure à 5% depuis le moment
 où les montants minimums et maximums ont été fixés pour la dernière fois.
 Les montants obtenus sont arrondis à la dizaine de francs supérieure pour le
 minimum et à la centaine de francs supérieure pour le maximum.
 
+7)
+8)
+9)
+
+10
+
+er
+
+Introduit par L du 1 février 1993 (FO 1993 N° 12)
+er
+Introduit par L du 1 février 1993 (FO 1993 N° 12)
+er
+Introduit par L du 1 février 1993 (FO 1993 N° 12)
+
+941.01
 CHAPITRE 5
 Exécution
 Compétence du
@@ -1025,27 +809,16 @@ a) visite des lieux
 
 Art. 83 Dans la mesure nécessaire à l'exécution de la présente loi, les
 représentants de l'autorité compétente ont accès aux locaux affectés à
-
-9)
-10)
-
-er
-
-Introduit par L du 1 février 1993 (FO 1993 N° 12)
-Introduit par L du 1er février 1993 (FO 1993 N° 12)
-
-13
-
-941.01
 l'exercice du commerce et à leurs dépendances, pendant leurs heures
 d'ouverture, et sont autorisés:
 a) à inspecter les locaux, ainsi que les objets, registres, livres comptables et
 pièces justificatives qui s'y trouvent;
 b) à prélever des échantillons;
 c) à saisir et à emporter le matériel pouvant servir de pièce à conviction.
+
 b) autres mesures
 
-Art. 8411) 1Indépendamment des autres mesures prévues par la législation
+Art. 8410) 1Indépendamment des autres mesures prévues par la législation
 fédérale ou cantonale, ou par la présente loi et ses dispositions d'exécution,
 l'autorité compétente prend toute mesure propre à faire cesser un état de fait
 contraire au droit.
@@ -1055,9 +828,9 @@ Elle peut notamment ordonner la fermeture de locaux ou l'enlèvement
 d'installation.
 Séquestre
 
-Art. 8512) 1Les agents de la police judiciaire peuvent séquestrer des objets ou
+Art. 8511) 1Les agents de la police judiciaire peuvent séquestrer des objets ou
 des valeurs patrimoniales, conformément aux articles 263 et suivants du code
-de procédure pénale suisse (CPP), du 5 octobre 200713).
+de procédure pénale suisse (CPP), du 5 octobre 200712).
 2
 
 Abrogé
@@ -1072,6 +845,20 @@ nécessaires.
 
 Il répond administrativement des actes commis par les membres de son
 personnel ou par ses auxiliaires.
+10)
+
+er
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+12)
+RS 312.0
+11)
+
+11
+
+941.01
 Responsabilité du
 propriétaire du
 commerce
@@ -1086,9 +873,9 @@ Art. 88 Les redevances, émoluments et autres droits éludés pour une activité
 soumise à la présente loi sont perçus après coup, sans préjudice de toute
 autre sanction administrative ou pénale.
 
-Procédure et voies Art. 8914) 1La procédure et les voies de droit sont régies par la loi sur la
+Procédure et voies Art. 8913) 1La procédure et les voies de droit sont régies par la loi sur la
 de droit
-procédure et la juridiction administratives (LPJA), du 27 juin 1979 15).
+procédure et la juridiction administratives (LPJA), du 27 juin 197914).
 2
 
 Les décisions prises en application de la présente loi et de ses dispositions
@@ -1098,29 +885,11 @@ d'exécution peuvent faire l'objet d'un recours au département.
 Les décisions du département peuvent faire l'objet d'un recours au Tribunal
 cantonal.
 
-11)
-
-er
-
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
-13)
-RS 312.0
-14)
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-15)
-RSN 152.130
-12)
-
-14
-
-941.01
 CHAPITRE 6
 Dispositions pénales
 Contraventions
 
-Art. 9016)
+Art. 9015)
 
 1
 
@@ -1171,8 +940,23 @@ solidaire
 Art. 92 Dans la même mesure, le titulaire de l'autorisation ou l'exploitant du
 commerce répondent solidairement de l'amende et des frais auxquels ont été
 condamnés les membres de leur personnel ou leurs auxiliaires.
-Art. 9317)
 
+13)
+
+er
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+RSN 152.130
+15)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
+er
+45) avec effet au 1 janvier 2011
+14)
+
+12
+
+941.01
+Art. 9316)
 Communication
 des décisions
 
@@ -1187,17 +971,6 @@ communal.
 Si l'administration cantonale ou le Conseil communal en font la demande, le
 dossier doit leur être soumis.
 
-16)
-
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
-er
-45) avec effet au 1 janvier 2011
-17)
-Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
-
-15
-
-941.01
 CHAPITRE 7
 Dispositions transitoires et finales
 Dispositions
@@ -1230,60 +1003,56 @@ Art. 97 Pour autant qu'ils n'entrent pas en conflit avec la présente loi, les
 arrêtés et règlements édictés par le Conseil d'Etat dans le domaine de la police
 du commerce demeurent en vigueur jusqu'à leur remplacement par de
 nouvelles dispositions.
-Art. 98 à 10018)
+Art. 98 à 10017)
 
 Abrogation du droit Art. 101
 antérieur
 
 Sont abrogés dès l'entrée en vigueur de la présente loi:
 
-a) la loi sur les prêteurs sur gage et les fripiers, du 15 février 1883 19);
+a) la loi sur les prêteurs sur gage et les fripiers, du 15 février 188318);
 b) le décret concernant un article additionnel à la loi sur les prêteurs sur gage
-et les fripiers, du 2 novembre 189220);
+et les fripiers, du 2 novembre 189219);
 c) l'article 103 de la loi concernant l'introduction du code civil suisse, du 22
-mars 191021);
+mars 191020);
 d) l'article 26 de la loi pour l'exécution de la loi fédérale sur la poursuite pour
-dettes et la faillite, du 22 mars 191022);
-e) la loi sur l'exercice des professions ambulantes, du 13 avril 1937 23);
-f) l'article 62 du code pénal neuchâtelois, du 20 novembre 1940 24);
+dettes et la faillite, du 22 mars 191021);
+16)
+
+er
+
+Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+er
+Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+18)
+RLN I 58
+19)
+RLN I 66
+20)
+RSN 211.1
+21)
+RLN I 196; actuellement L du 12 novembre 1996 (RSN 261.1)
+17)
+
+13
+
+941.01
+e) la loi sur l'exercice des professions ambulantes, du 13 avril 193722);
+f) l'article 62 du code pénal neuchâtelois, du 20 novembre 194023);
 g) les articles premier, alinéa 1, chiffres 3 et 4, 2, chiffre 2, 3, 4, alinéa 1,
 chiffre 4, 46, 69 à 73 de la loi sur les établissements publics, les cercles, les
 débits de boissons alcooliques et autres établissements analogues, du 2
-juillet 196225);
+juillet 196224);
 h) le décret concernant les distributeurs et les appareils automatiques, du 17
-juin 196326);
-i) la loi sur la fermeture des magasins durant la semaine, du 1 er octobre
-196827);
-18)
-
-Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
-RLN I 58
-20)
-RLN I 66
-21)
-RSN 211.1
-22)
-RLN I 196; actuellement L du 12 novembre 1996 (RSN 261.1)
-23)
-RLN I 667
-24)
-RSN 312.0
-25)
-er
-RLN III 146; actuellement L du 1 février 1993 (RSN 933.10)
-26)
-RLN III 313
-19)
-
-16
-
-941.01
+juin 196325);
+i) la loi sur la fermeture des magasins durant la semaine, du 1er octobre
+196826);
 j) la loi concernant la création d'un office de vérification en métrologie, du 19
-octobre 198228);
+octobre 198227);
 k) la loi d'introduction de la loi fédérale sur les substances explosibles, du 15
-octobre 198429);
+octobre 198428);
 l) la loi d'introduction de la loi fédérale contre la concurrence déloyale (LCD),
-du 4 octobre 198830).
+du 4 octobre 198829).
 Référendum
 
 Art. 102 La présente loi est soumise au référendum facultatif.
@@ -1301,17 +1070,26 @@ avec effet au 1er décembre 1992 pour les articles 8 à 27 et 101, lettre i;
 au 1er juillet 1993 pour le reste de la loi, soit les articles 1 à 7, 28 à 100, lettres
 a à h et j à l, 102, et 103.
 
-27)
+22)
 
+RLN I 667
+RSN 312.0
+24)
+er
+RLN III 146; actuellement L du 1 février 1993 (RSN 933.10)
+25)
+RLN III 313
+26)
 RLN IV 95
+27)
 RLN IX 106
-29)
-RLN X 434
-30)
-RLN XIV 26
 28)
+RLN X 434
+29)
+RLN XIV 26
+23)
 
-17
+14
 
 941.01
 TABLE DES MATIERES
@@ -1329,29 +1107,7 @@ c) publicité ..................................................................
 d) locaux ........................................................................................
 CHAPITRE 2
 Ouverture des magasins
-Définition ........................................................................................
-Heures d'ouverture .........................................................................
-Ouvertures tardives et prolongées .................................................
-Fin du service .................................................................................
-Fermeture hebdomadaire ...............................................................
-a) principe ......................................................................................
-b) succursales ...............................................................................
-Dimanches et jours fériés ...............................................................
-a) principe ......................................................................................
-b) exceptions .................................................................................
-c) compensation ............................................................................
-Cas particuliers ..............................................................................
-Circonstances exceptionnelles .......................................................
-Magasins à caractère accessoire ...................................................
-Exploitations non réglementées .....................................................
-Régimes spéciaux ..........................................................................
-Expositions commerciales ..............................................................
-a) définition ....................................................................................
-b) autorisation ................................................................................
-c) ouverture ...................................................................................
-d) dérogations ................................................................................
-e) interdiction de vente directe .......................................................
-Protection des travailleurs ..............................................................
+Abrogés .........................................................................................
 CHAPITRE 3
 Régime de l'autorisation
 Activités soumises à autorisation ...................................................
@@ -1365,53 +1121,6 @@ Prescriptions pour certains commerces
 Section 1: Commerce d'occasions
 Définition ........................................................................................
 Obligations du commerçant ............................................................
-18
-
-Article
-1
-2
-3
-4
-4
-5
-6
-7
-
-8
-9
-10
-11
-12
-12
-13
-14
-14
-15
-16
-17
-18
-19
-20
-21
-22
-22
-23
-24
-25
-26
-27
-
-28
-29
-30
-31
-32
-33
-
-34
-35
-
-941.01
 a) provenance des objets acquis ...................................................
 b) conservation des marques .........................................................
 Section 2: Commerce ambulant ou temporaire
@@ -1433,6 +1142,49 @@ Autres dispositions ............................................................
 Section 4: Commerce des boissons alcooliques
 Définition ........................................................................................
 Catégories d'autorisations ..............................................................
+
+Article
+1
+2
+3
+4
+4
+5
+6
+7
+
+8 à 27
+
+28
+29
+30
+31
+32
+33
+
+34
+35
+35
+36
+37
+38
+39
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+15
+
+941.01
 Redevance annuelle ......................................................................
 Accords de réciprocité ....................................................................
 Obligations du vendeur ..................................................................
@@ -1463,25 +1215,29 @@ Métrologie ....................................................................
 Section 10: Activité de traiteur
 Définition ........................................................................................
 Exigences professionnelles ............................................................
+Redevance .....................................................................................
+CHAPITRE 5
+Exécution
+Compétence du Conseil d'Etat .......................................................
+Collaboration ..................................................................................
+Mesures administratives ................................................................
+a) visite des lieux ...........................................................................
+b) autres mesures ..........................................................................
+c) séquestre ..................................................................................
+Obligations du commerçant ............................................................
+Responsabilité du propriétaire du commerce .................................
+Droits éludés ..................................................................................
+Procédure et voies de droit ............................................................
+CHAPITRE 6
+Dispositions pénales
+Contraventions ...............................................................................
+Infraction commise dans la gestion d'une entreprise ......................
+Responsabilité solidaire .................................................................
+Abrogé ...........................................................................................
+Communication des décisions ........................................................
 
-35
-36
-37
-38
-39
-39
-40
-41
-42
-43
-44
-45
-46
-47
-48
-49
-50
-51
+16
+
 52
 53
 54
@@ -1506,37 +1262,28 @@ Exigences professionnelles .....................................................
 80
 80a
 80b
-19
-
-941.01
-
-20
-
-Redevance .....................................................................................
-CHAPITRE 5
-Exécution
-Compétence du Conseil d'Etat .......................................................
-Collaboration ..................................................................................
-Mesures administratives ................................................................
-a) visite des lieux ...........................................................................
-b) autres mesures ..........................................................................
-c) séquestre ..................................................................................
-Obligations du commerçant ............................................................
-Responsabilité du propriétaire du commerce .................................
-Droits éludés ..................................................................................
-Procédure et voies de droit ............................................................
-CHAPITRE 6
-Dispositions pénales
-Contraventions ...............................................................................
-Infraction commise dans la gestion d'une entreprise ......................
-Responsabilité solidaire .................................................................
-Abrogé ...........................................................................................
-Communication des décisions ........................................................
-CHAPITRE 7
-Dispositions transitoires et finales
-
 80c
 
+81
+82
+83
+83
+84
+85
+86
+87
+88
+89
+
+90
+91
+92
+93
+94
+
+941.01
+CHAPITRE 7
+Dispositions transitoires et finales
 Dispositions transitoires .................................................................
 a) autorisations délivrées ...............................................................
 b) activités nouvellement réglementées .........................................
@@ -1555,19 +1302,4 @@ Promulgation ...................................................................
 102
 103
 
-81
-82
-83
-83
-84
-85
-86
-87
-88
-89
-
-90
-91
-92
-93
-94
+17
