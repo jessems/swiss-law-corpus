@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "321.1"
 title: "Verordnung über die Zuständigkeit der Gemeinden im Übertretungsstrafrecht"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/321.1-075.html"
+version: "2014-04-01"
+source: "https://zh.odat.ch/cc/321.1-084.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22644"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -44,7 +44,8 @@ Den Städten Zürich und Winterthur kann auf Gesuch hin (§ 89 GOG[^3]) die Verf
   - 4. Personen, die Tierfuhrwerke oder Handwagen führen,
   - 5. Führerinnen, Führer, Halterinnen oder Halter von Fahrrädern oder von Fahrzeugen, die bundesrechtlich den Fahrrädern gleichgestellt sind, jedoch unter Ausschluss der Motorfahrräder;
 - d. signalisierten Fahrverboten, einschliesslich des Befahrens von Einbahnstrassen in verbotener Richtung;
-- e. Vorschriften über das Anhalten und das Parkieren im Strassenverkehr.
+- e. Vorschriften über das Anhalten und das Parkieren im Strassenverkehr;
+- f. [^4] gerichtlichen Verboten gemäss Art. 258 ZPO[^5].
 
 <sup>2</sup> Von der Befugnis gemäss Abs. 1 lit. c–e ausgenommen sind alle Übertretungen, die im Bereich von Autobahnen, Autostrassen sowie deren Nebenanlagen und signalisierten Anschlüssen begangen werden.
 
@@ -58,7 +59,7 @@ Gemeinden, denen die Verfolgung und Beurteilung von Übertretungen des Bundesrec
 
 Hält die zuständige Behörde eine ihre Kompetenz übersteigende Busse für angemessen, überweist sie die Akten dem Statthalteramt. Eine Rückweisung findet nicht statt.
 
-# Anhang[^4]
+# Anhang[^6]
 
 Gemeinden mit Befugnis zur Verfolgung und Beurteilung von Übertretungen:
 
@@ -67,11 +68,13 @@ Gemeinden mit Befugnis zur Verfolgung und Beurteilung von Übertretungen:
 - 3. Uster
 - 4. Winterthur
 - 5. Zürich
-- 6. [^5] Dietikon
-- 7. [^5] Schlieren
+- 6. [^7] Dietikon
+- 7. [^7] Schlieren
 
 [^1]: OS 65, 761; Begründung siehe ABl 2010, 2429.
 [^2]: Inkrafttreten: 1. Januar 2011.
 [^3]: LS 211.1.
-[^4]: Eingefügt durch RRB vom 2. November 2011 (OS 66, 954; ABl 2011, 3213). In Kraft seit 1. Januar 2012.
-[^5]: Eingefügt durch RRB vom 30. November 2011 (OS 66, 984; ABl 2011, 3524). In Kraft seit 1. Januar 2012.
+[^4]: Eingefügt durch RRB vom 7. Januar 2014 (OS 69, 97; ABl 2014-01-17). In Kraft seit 1. April 2014.
+[^5]: SR 272.
+[^6]: Eingefügt durch RRB vom 2. November 2011 (OS 66, 954; ABl 2011, 3213). In Kraft seit 1. Januar 2012.
+[^7]: Eingefügt durch RRB vom 30. November 2011 (OS 66, 984; ABl 2011, 3524). In Kraft seit 1. Januar 2012.
