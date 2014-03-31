@@ -1,87 +1,75 @@
 ---
 jurisdiction: "LU"
 number: "726a"
-title: "Reglement über die Meldung und den Einsatz von Schweisshunden"
+title: "Reglement über die Zulassung und den Einsatz von Jagdhunden"
 lang: "de"
-version: "2004-04-01"
-source: "https://www.lexfind.ch/tolv/60378/de"
+version: "2014-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/726a/versions/2194/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11424"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 726a
-Reglement
-über die Meldung und den Einsatz von Schweisshunden
-vom 15. Juni 1993* (Stand 1. April 2004)
+726a
+
+Reglement<br>über die Zulassung und den Einsatz von Jagdhunden
+
+vom 26.11.2013 (Stand 01.04.2014)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 24 des kantonalen Gesetzes über die Jagd und den Schutz wildlebender
-Säugetiere und Vögel vom 5. Dezember 19891,
-auf Antrag des Volkswirtschaftsdepartementes,
+
+gestützt auf § 24 des Kantonalen Jagdgesetzes vom 5. Dezember 1989[^1],
+
+auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
+
 beschliesst:
 
-§1
+###### § 1 Nachsuche, Vorstehen, Apportieren, Baujagd, Wildschweinjagd
 
-Meldung von Schweisshunden
-Jede Jagdgesellschaft hat ihren Schweisshund und dessen Führer der Dienststelle
-Landwirtschaft und Wald2 bekanntzugeben.
-1
+<sup>1</sup> Für die Nachsuche, das Vorstehen, das Apportieren, die Baujagd und die Wildschweinjagd sind Hunde zugelassen, die eine Prüfung nach den Prüfungsordnungen der Arbeitsgemeinschaft für das Jagdhundewesen oder eine gleichwertige Prüfung erfolgreich abgelegt haben.
 
-2
+<sup>2</sup> In begründeten Fällen kann die Dienststelle Landwirtschaft und Wald die Wiederholung der Prüfung anordnen.
 
-Der Führer muss nicht Pächter oder Jagdaufseher der betreffenden Jagdgesellschaft
-sein.
+###### § 2 Laute Jagd, Wasservogeljagd, Sommerbockjagd
 
-§2
-1
+<sup>1</sup> Für die laute Jagd dürfen ausser Stöberer-Hunden und Laufhunden nur Jagdhunde mit einer Widerristhöhe bis 42 cm eingesetzt werden.
 
-Zulassung von Schweisshunden
-Schweisshunde dürfen nur eingesetzt werden, wenn sie zugelassen sind.
+<sup>2</sup> Für die Wasservogeljagd gilt diese Einschränkung nicht.
 
-2
+<sup>3</sup> Für die Sommerbockjagd dürfen Hunde nur für die Nachsuche eingesetzt werden.
 
-Die Dienststelle Landwirtschaft und Wald entscheidet über die Zulassung von
-Schweisshunden.
-3
-Zugelassen werden Schweisshunde, die mit ihrem Führer eine Prüfung auf der 500-mFährte nach dem Reglement der Arbeitsgemeinschaft für das Jagdhundewesen der
-Schweizerischen Kynologischen Gesellschaft (AGJ) oder eine gleichwertige Prüfung erfolgreich abgelegt haben.
-*
+###### § 3 Nachsuche
 
-G 1993 264
-SRL Nr. 725
-Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und
-der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April
-2004 (G 2004 76), wurde in den §§ 1, 2 und 4 die Bezeichnung «Jagdverwaltung» bzw. «kantonale
-Jagdverwaltung» durch «Dienststelle Landwirtschaft und Wald» ersetzt.
-1
-2
+<sup>1</sup> Auf beschossenes Wild ist zeitgerecht und fachmännisch nachzusuchen. Jede Jagdgesellschaft muss jederzeit einen zur Nachsuche geeigneten Schweisshund mit Prüfungsausweis anfordern können.
 
-2
+<sup>2</sup> Der Hundeführer oder die Hundeführerin muss nicht Pächter oder Pächterin oder Jagdaufseher oder -aufseherin der betreffenden Jagdgesellschaft sein.
 
-Nr. 726a
+<sup>3</sup> Jede Jagdgesellschaft hat ihren Schweisshund und dessen Führer oder Führerin der Dienststelle Landwirtschaft und Wald bis jeweils 31. März bekannt zu geben.
 
-§3
-1
+###### § 4 Aufhebung eines Erlasses
 
-Nachsuche
-Auf beschossenes Wild ist zeitgerecht und fachmännisch nachzusuchen.
+<sup>1</sup> Das Reglement über die Meldung und den Einsatz von Schweisshunden vom 15. Juni 1993[^2] wird aufgehoben.
 
-2
-Zur Nachsuche dürfen in der Regel nur Schweisshunde, die durch ständigen Einsatz
-praktisch erprobt sind, verwendet werden.
+###### § 5 Übergangsbestimmung
 
-§4
+<sup>1</sup> Jagdhunde, die am 1. April 2014 das dritte Altersjahr vollendet haben, dürfen für das Vorstehen, das Apportieren, die Baujagd und die Wildschweinjagd ohne Prüfungsausweis eingesetzt werden.
 
-Wiederholung der Prüfung
-In begründeten Fällen kann die Dienststelle Landwirtschaft und Wald die Wiederholung
-der Schweisshundeprüfung nach Ablauf von vier Jahren nach dem Datum der letzten
-Prüfung anordnen.
+###### § 6 Inkrafttreten
 
-§5
-Inkrafttreten
-Das Reglement tritt am 1. Juli 1993 in Kraft. Es ist zu veröffentlichen.
+<sup>1</sup> Das Reglement tritt am 1. April 2014 in Kraft. Es ist zu veröffentlichen.
 
-Luzern, 15. Juni 1993
-Im Namen des Regierungsrates
-Der Schultheiss: Huber
-Der Staatsschreiber: Baumeler
+G 2013 61
+
+# Änderungstabelle - nach Paragraf
+
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 26.11.2013 | 01.04.2014 | Erstfassung | G 2013 61 |
+
+# Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 26.11.2013 | 01.04.2014 | Erlass | Erstfassung | G 2013 61 |
+
+[^1]: SRL Nr. 725
+[^2]: G 1993 264 (SRL Nr. 726a)
