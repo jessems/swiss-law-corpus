@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "841.311"
 title: "Einführungsverordnung zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/103572/de"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/103580/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19943"
 format: "pdf"
 ---
@@ -273,26 +273,35 @@ eine Hilflosenentschädigung beziehen und
 
 b
 
-mit einem detaillierten Arztzeugnis nachweisen, inwieweit sie die Voraussetzungen nach Absatz
-1 erfüllen.
+mit einem von einer Ärztin oder einem Arzt unterzeichneten Bedarfsnachweis (Abs. 3) belegen,
+dass sie die Voraussetzungen nach Absatz 1 erfüllen. [Fassung vom 12. 3. 2014]
 
-3 Anspruch auf die Leistung nach Absatz 1 Buchstabe d haben auch Personen, die keine
+3 Der Bedarfsnachweis muss mit dem Bedarfsabklärungsinstrument des SPITEX-Verbands des Kantons
+
+Bern oder mit RAI-HC (Resident Assessment Instrument–Home-Care) erbracht werden. Er muss vorgelegt
+werden, wenn ein neuer Bedarf besteht oder der Bedarf sich ändert, spätestens aber ein Jahr nach
+Ausstellung eines früheren Bedarfsnachweises. [Fassung vom 12. 3. 2014]
+4 Anspruch auf die Leistung nach Absatz 1 Buchstabe d haben auch Personen, die keine
 
 Hilflosenentschädigung beziehen, wenn sie an einer progredienten, weit fortgeschrittenen Krankheit leiden
+
 und zu der Zeit, in der die Erkrankung nicht mehr auf eine kurative Behandlung anspricht, nur noch eine
 begrenzte Lebenserwartung haben. Der Bedarf an dieser Leistung ist mit einem detaillierten Arztzeugnis
 nachzuweisen, aus dem hervorgeht, inwieweit die Voraussetzungen nach Absatz 1 Buchstabe d erfüllt
-sind.
+sind. [Entspricht dem bisherigen Absatz 3]
+5 Die Kosten für Leistungen nach Absatz 1 werden mit höchstens 46 Franken pro Stunde und mit einer
 
-4 Hat ein öffentlicher oder gemeinnütziger Träger einen nach Einkommens- und Vermögensverhältnissen
+Wegpauschale von 5 Franken vergütet, wenn der Bedarfsnachweis nach Absatz 2 Buchstabe b und
+Absatz 3 erbracht wird. Die Wegpauschale wird pro Tag höchstens einmal vergütet. [Fassung vom 12. 3.
+2014]
+6 Lebt die versicherte Person in einer an ein Heim angegliederten Wohnung und erbringt das Heim die
 
-abgestuften Tarif, wird der tiefste Tarif angewendet.
-5 Die Kosten für Leistungen von privaten Trägern werden vergütet, wenn die Kosten jenen von
+Leistungen, wird keine Wegpauschale nach Absatz 5 vergütet. [Fassung vom 12. 3. 2014]
+7 Die Kosten für Leistungen von Familienangehörigen werden mit 25 Franken pro Stunde und höchstens
 
-öffentlichen oder gemeinnützigen Trägern entsprechen.
-6 Die Kosten für Leistungen von Familienangehörigen werden mit 25 Franken pro Stunde und höchstens
+im Umfang der Erwerbseinbusse vergütet, wenn die oder der Familienangehörige [Entspricht dem
+bisherigen Absatz 6]
 
-im Umfang der Erwerbseinbusse vergütet, wenn die oder der Familienangehörige
 a
 
 nicht in die EL-Berechnung eingeschlossen ist,
@@ -305,17 +314,39 @@ c
 
 das ordentliche AHV-Alter noch nicht erreicht hat.
 
-Art. 17
+8 Ein Anspruch auf eine Vergütung nach Absatz 7 besteht, wenn die versicherte Person mit einem
+
+detaillierten Arztzeugnis nachweist, inwieweit sie die Voraussetzungen nach Absatz 1 erfüllt. [Eingefügt am
+12. 3. 2014]
+
+Art. 17 [Fassung vom 12. 3. 2014]
 3. Hilfe und Betreuung im Haushalt
-1 Ausgewiesene Kosten für die notwendige Hilfe und Betreuung im Haushalt werden vergütet.
-2 Die Vergütung von Kosten für Leistungen von öffentlichen oder gemeinnützigen Trägern richtet sich
+1 Ausgewiesene Kosten für die notwendige Hilfe und Betreuung im Haushalt werden vergütet. [Fassung
 
-nach Artikel 16 Absatz 2, jene für Leistungen von privaten Trägern nach Artikel 16 Absatz 3.
-3 Die Kosten für Leistungen von Familienangehörigen oder Drittpersonen, die nicht über eine anerkannte
+vom 16. 9. 2009]
+2 Die Kosten für Leistungen nach Absatz 1 werden mit höchstens 46 Franken pro Stunde und mit einer
 
-Spitex-Organisation eingesetzt sind, werden nur vergütet, wenn die oder der Familienangehörige oder die
-Drittperson nicht im gleichen Haushalt wie die versicherte Person lebt. Vergütet werden höchstens 25
-Franken pro Stunde und höchstens 4800 Franken pro Jahr.
+Wegpauschale von 5 Franken vergütet, wenn mit einem von einer Ärztin oder einem Arzt unterzeichneten
+Bedarfsnachweis (Abs. 3) belegt wird, dass diese Leistungen für die versicherte Person notwendig sind.
+Die Wegpauschale wird höchstens einmal pro Tag vergütet.
+3 Der Bedarfsnachweis muss mit dem Bedarfsabklärungsinstrument des SPITEX Verbands des Kantons
+
+Bern oder mit RAI-HC (Resident Assessment Instrument–Home-Care) erbracht werden. Er muss vorgelegt
+werden, wenn ein neuer Bedarf besteht oder der Bedarf sich ändert, spätestens aber ein Jahr nach
+Ausstellung eines früheren Bedarfsnachweises.
+4 Lebt die versicherte Person in einer an ein Heim angegliederten Wohnung und erbringt das Heim die
+
+Leistungen, wird keine Wegpauschale nach Absatz 1 vergütet.
+5 Erbringt eine Organisation in einem Einsatz hauswirtschaftliche und sozialbetreuerische Leistungen,
+
+wird nur eine Wegpauschale vergütet.
+6 Die Kosten für Leistungen von Familienangehörigen oder Drittpersonen werden nur vergütet, wenn die
+
+oder der Familienangehörige oder die Drittperson nicht im gleichen Haushalt wie die versicherte Person
+lebt. Vergütet werden höchstens 25 Franken pro Stunde und höchstens 4800 Franken pro Jahr.
+7 Ein Anspruch auf eine Vergütung nach Absatz 6 besteht, wenn die versicherte Person mit einem
+
+detaillierten Arztzeugnis nachweist, inwieweit für sie hauswirtschaftliche Leistungen notwendig sind.
 Art. 18
 4. Hilfe, Pflege und Betreuung von Personen mit schwerer oder mittelschwerer Hilflosigkeit durch direkt
 angestelltes Personal
@@ -414,6 +445,7 @@ Hilfsmittel und Pflegehilfsgeräte
 1 Für Hilfsmittel und Pflegehilfsgeräte nach Anhang 2 werden die Abgabegebühren oder Mietkosten
 
 vergütet.
+
 2 Anstelle der Abgabegebühren oder Mietkosten werden die Anschaffungskosten vergütet, wenn
 
 a
@@ -443,7 +475,6 @@ Art. 25
 3. Vergütung bei Hilfsmitteln der AHV
 Bezügerinnen und Bezüger von Altersrenten der AHV haben Anspruch auf die Vergütung eines Drittels
 des von der AHV geleisteten Kostenbeitrags für Hilfsmittel, die im Anhang zur Verordnung des EDI vom
-
 28. August 1978 über die Abgabe von Hilfsmitteln durch die Altersversicherung (HVA) [SR 831.135.1]
 aufgeführt sind.
 Art. 26
@@ -478,6 +509,7 @@ Absatz 1 KVV gewählt, so wird ihr eine Kostenbeteiligung von höchstens 1000 Fr
 vergütet.
 3. Organisation und Verfahren
 Art. 30
+
 Zuständigkeit und Anmeldung
 1 Für die Festsetzung und Auszahlung der Ergänzungsleistungen ist die Ausgleichskasse des Kantons
 
@@ -501,7 +533,6 @@ Entscheid mit Verfügung.
 2 Die AKB überweist die Ergänzungsleistungen grundsätzlich auf ein Bank- oder Postkonto. In einzelnen
 
 Fällen kann sie
-
 a
 
 die Ergänzungsleistungen bar über die Post oder die AHV-Zweigstelle auszahlen und die
@@ -555,6 +586,7 @@ Die Rückerstattung muss bis spätestens Ende 2020 erfolgen.
 4 Die Höhe des Verzugszinses richtet sich im 2011 nach dem hypothekarischen Referenzzinssatz gemäss
 
 Bundesamt für Wohnungswesen. In den Folgejahren richtet sich die Höhe des Verzugszinses nach dem
+
 hypothekarischen Referenzzinssatz vom März des jeweiligen Vorjahres und wird um einen Zuschlag
 erhöht. Der Zuschlag beträgt im 2012 0.25 Prozent und erhöht sich in den Folgejahren um jeweils weitere
 0.25 Prozent. Ab 2017 erhöht sich der Zuschlag nicht mehr.
@@ -624,6 +656,7 @@ Der Staatsschreiber: Nuspliger
 Vom Eidgenössischen Departement des Innern genehmigt am 6. November 2009
 Anhang 1 [Fassung vom 11. 8. 2010]
 zu Artikel 3
+
 Pflegestufen des zentralen
 Systems
 (Art. 3)
@@ -763,6 +796,18 @@ a
 
 Automatische Schreibgeräte
 
+Sofern die Eignung der
+versicherten Person als
+Führhundehalterin oder -halter
+erwiesen ist und sie sich dank
+dieser Hilfe ausserhalb des
+Hauses selbstständig
+fortbewegen kann.
+
+Zum Abspielen von auf
+Tonträgern gesprochener
+Literatur.
+
 Sofern eine versicherte Person
 wegen Lähmung sprech- und
 schreibunfähig ist und nur mit
@@ -806,18 +851,6 @@ kann.
 2.
 
 Pflegehilfsgeräte
-
-Sofern die Eignung der
-versicherten Person als
-Führhundehalterin oder -halter
-erwiesen ist und sie sich dank
-dieser Hilfe ausserhalb des
-Hauses selbstständig
-fortbewegen kann.
-
-Zum Abspielen von auf
-Tonträgern gesprochener
-Literatur.
 
 a
 
@@ -873,6 +906,7 @@ BAG 12–87, in Kraft am 1. 1. 2013 [Vom Eidgenössischen Departement des Innern
 November 2012 (BAG 12–107)]
 
 Übergangsbestimmungen
+
 1. Die Vergütung der Hilfe und Betreuung zu Hause, für die die Rechnungsstellung bis am 31.
 Dezember 2012 erfolgt ist, richtet sich nach dem bisherigen Artikel 16 EV ELG.
 2. Personen, bei denen für die Hilfe und Betreuung zu Hause eine Rechnungsstellung im Jahr 2012
@@ -881,4 +915,8 @@ Rechnungsstellung zwischen dem 1. Januar 2013 und dem 31. Dezember 2014 erfolgt,
 Voraussetzung nach Artikel 16 Absatz 2 Buchstabe a EV ELG nicht erfüllen.
 4.12.2013 EV
 BAG 14–9, in Kraft am 1. 1. 2014 [Die Genehmigung durch das zuständige eidgenössische Departement liegt
+noch nicht vor.]
+
+12.3.2014 EV
+BAG 14–35, in Kraft am 1. 4. 2014 [Die Genehmigung durch das zuständige eidgenössische Departement liegt
 noch nicht vor.]
