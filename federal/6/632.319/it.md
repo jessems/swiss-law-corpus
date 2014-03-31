@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Ordinanza del 27 giugno 1995 sulle aliquote di dazio per le merci nel traffico con partner di libero scambio (esclusi gli Stati membri dell'UE e dell'AELS) (Ordinanza sul libero scambio 2)"
 lang: "it"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20130701-it-pdf-a.pdf"
+version: "2014-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20140401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20140401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,21 +17,23 @@ nel traffico con partner di libero scambio
 632.319
 
 (Ordinanza sul libero scambio 2)1
-del 27 giugno 1995 (Stato 1° luglio 2013)
+del 27 giugno 1995 (Stato 1° aprile 2014)
 
 Il Consiglio federale svizzero,
-visto l’articolo 3 della legge federale del 25 giugno 19822 sulle misure
-economiche esterne;
+visto l’articolo 3 della legge federale del 25 giugno 19822 sulle misure economiche
+esterne;
 visto l’articolo 130 della legge del 18 marzo 20053 sulle dogane;
-visti gli articoli 4, 5 e 10 della legge del 9 ottobre 19864 sulla tariffa delle dogane;
-viste le disposizioni degli accordi e delle convenzioni sotto forma di scambio di
-lettere menzionati nell’allegato 1,5
+visti gli articoli 4 e 10 della legge del 9 ottobre 19864 sulla tariffa delle dogane;
+viste le disposizioni degli accordi e delle convenzioni sotto forma di scambio
+di lettere menzionati nell’allegato 1,5
 ordina:
 Art. 16
 
 Dazi d’importazione
 
-Il trattamento preferenziale giusta gli accordi e le convenzioni menzionati nell’allegato 1 è concesso come segue:
+1 Il trattamento preferenziale giusta gli accordi e le convenzioni menzionati nell’alle-
+
+gato 1 è concesso come segue:
 a.7 per le merci menzionate nell’allegato 2 provenienti da Turchia (TR), Israele
 (IL), Isole Färöer (FO), Marocco (MA), Cisgiordania e Striscia di Gaza (PS),
 Macedonia (MK), Messico (MX), Giordania (JO), Singapore (SG), Cile
@@ -53,8 +55,8 @@ RS 631.0
 4
 RS 632.10
 5
-Nuovo testo giusta il n. I dell’O del 4 lug. 2007, in vigore dal 1° ago. 2007
-(RU 2007 3483).
+Nuovo testo giusta il n. I dell’O del 7 mar. 2014, in vigore dal 1° apr. 2014
+(RU 2014 605).
 6
 Nuovo testo giusta il n. I dell’O dell’11 giu. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2669), dal 1° ott. per la Serbia (RU 2010 4095) e dal 1° nov. 2010 per
@@ -72,7 +74,7 @@ Arabia Saudita, Bahrain, Emirati Arabi Uniti, Kuwait, Oman, Qatar.
 
 632.319
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 b.10 per le merci menzionate nell’allegato 3 provenienti dalla Colombia (CO) e
 dal Perù (PE) sono applicabili le aliquote di dazio addizionali fissate in tale
@@ -82,7 +84,13 @@ c.
 per i prodotti agricoli e le altre merci destinate all’alimentazione di animali
 menzionati nell’allegato 4 provenienti dal Lesotho sono applicabili le aliquote di dazio fissate in tale allegato.
 
-Art. 1a11
+2 Per i prodotti agricoli contrassegnati dalla dicitura «em» negli allegati 2 e 3, si
+
+applicano le aliquote di dazio stabilite dal Dipartimento federale delle finanze
+secondo l’articolo 3 dell’ordinanza del 23 novembre 201111 concernente gli elementi
+di protezione industriale e gli elementi mobili applicabili all’importazione di prodotti
+agricoli trasformati.12
+Art. 1a13
 
 Contingenti doganali
 
@@ -97,7 +105,7 @@ doganale elettronica, ad esempio in caso di piccoli invii e importazioni occasio
 3 Per le importazioni di merci appartenenti ai contingenti doganali, le aliquote di
 dazio preferenziali riportate nell’allegato 2 sono attribuite nell’ordine di accettazione
 delle dichiarazioni doganali d’importazione fino ad esaurimento del rispettivo contingente. Sono fatte salve le disposizioni speciali previste dall’ordinanza del
-26 ottobre 201112 sulle importazioni agricole (OIAgr) e dalle rispettive regolamentazioni di mercato della legislazione in materia di agricoltura.13
+26 ottobre 201114 sulle importazioni agricole (OIAgr) e dalle rispettive regolamentazioni di mercato della legislazione in materia di agricoltura.15
 4 Se sono applicabili disposizioni speciali ai sensi del capoverso 3, le quote di con-
 
 tingenti doganali sono attribuite solo se una quota di contingente doganale è stata
@@ -105,21 +113,22 @@ previamente attribuita in virtù dell’OIAgr e delle rispettive regolamentazion
 mercato della legislazione in materia di agricoltura.
 5 All’esaurimento di un contingente doganale ai sensi dell’OIAgr, l’Ufficio federale
 
-dell’agricoltura autorizza, sempre che obblighi convenzionali lo prevedano, l’importazione di una merce all’aliquota preferenziale di cui all’allegato 2 fino ad esaurimento del contingente corrispondente.14
-6 L’Amministrazione federale delle dogane pubblica periodicamente, per via elettro-
-
-nica, il saldo dei contingenti doganali.
+dell’agricoltura autorizza, sempre che obblighi convenzionali lo prevedano, l’importazione di una merce all’aliquota preferenziale di cui all’allegato 2 fino ad esaurimento del contingente corrispondente.16
 
 10
 11
 12
 13
 14
+15
+16
 
 2
 
 Nuovo testo giusta il n. I dell’O del 10 giu. 2011, in vigore dal 1° lug. 2011
 (RU 2011 2455).
+RS 632.111.722
+Introdotto dal n. I dell’O del 7 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 605).
 Introdotto dal n. I dell’O del 22 ago. 2001 (RU 2001 2130). Nuovo testo giusta il n. I
 dell’O del 2 apr. 2008, in vigore dal 15 apr. 2008 (RU 2008 1661).
 RS 916.01
@@ -128,45 +137,27 @@ in vigore dal 1° gen. 2012 (RU 2011 5325).
 Nuovo testo giusta l’art. 8 dell’O del 18 giu. 2008 sul libero scambio 1, in vigore dal
 1° ago. 2008 (RU 2008 3519).
 
-Ordinanza sul libero scambio 2
-
-Art. 215
+O sul libero scambio 2
 
 632.319
 
-Dazi d’esportazione
+6 L’Amministrazione federale delle dogane pubblica periodicamente, per via elettro-
 
-Per le merci esportate negli Stati menzionati nell’articolo 1, nell’Unione europea
-(UE) o nell’Associazione europea di libero scambio (AELS) e quivi utilizzate, che
-fruiscono del trattamento preferenziale giusta gli accordi e le convenzioni menzionati nell’allegato 1, sono applicabili le aliquote di dazio fissate nell’allegato 5.
-Art. 316
-
-Misure protezionistiche all’esportazione
-
-1 D’intesa
-
-con il Dipartimento federale delle finanze, il Dipartimento federale
-dell’economia, della formazione e della ricerca17 può sospendere l’applicazione
-delle aliquote di dazio fissate nell’allegato 4 o far dipendere l’esportazione delle
-merci da certe condizioni, o oneri al fine di evitare che, riesportando le stesse in Stati
-non appartenenti all’UE o all’AELS o in Stati che non sono partner di libero scambio, siano elusi i dazi della tariffa svizzera d’esportazione validi per questi Stati.18
-
-2 La sospensione delle aliquote di dazio o le altre misure giusta il capoverso 1 ven-
-
-gono soppresse non appena le circostanze lo permettono.
-Art. 419
+nica, il saldo dei contingenti doganali.
+Art. 2 e 317
+Art. 418
 
 Disposizioni in materia d’origine
 
 Le aliquote di dazio fissate negli allegati alla presente ordinanza sono applicabili
 solo alle merci che adempiono le condizioni d’origine stabilite negli accordi e le
 convenzioni menzionati nell’allegato 1.
-Art. 4a20
+Art. 4a19
 
 Preferenza doganale in base all’utilizzo della merce
 
 Se l’attribuzione di preferenze doganali è vincolata a un determinato utilizzo della
-merce, si applicano le disposizioni degli articoli 50–54 dell’ordinanza del 1° novembre 200621 sulle dogane.
+merce, si applicano le disposizioni degli articoli 50–54 dell’ordinanza del 1° novembre 200620 sulle dogane.
 Art. 5
 
 Modificazioni di questa ordinanza
@@ -174,81 +165,79 @@ Modificazioni di questa ordinanza
 Il Dipartimento federale delle finanze, il Dipartimento federale dell’economia, della
 formazione e della ricerca è abilitato a modificare gli allegati nella misura in cui tale
 competenza sia fissata da una legge o da un’ordinanza.
+Art. 6
 
-15
-16
+Diritto previgente: abrogazione
+
+Sono abrogate le seguenti ordinanze:
+
 17
-
 18
 19
+
 20
-
 21
+22
+23
+24
+25
 
-Nuovo testo giusta il n. I dell’O dell’11 giu. 2010, in vigore dal 1° lug. 2010
-(RU 2010 2669).
-Nuovo testo giusta il n. I dell’O del 4 lug. 2007, in vigore dal 1° ago. 2007
-(RU 2007 3483).
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
-con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-Nuovo testo giusta l’art. 8 dell’O del 18 giu. 2008 sul libero scambio 1, in vigore dal
-1° ago. 2008 (RU 2008 3519).
+a.
+
+ordinanza del 25 marzo 199221 sulle aliquote di dazio per le merci nel traffico con la Turchia;
+
+b.
+
+ordinanza del 24 giugno 199222 sulle aliquote di dazio per le merci nel traffico con la Repubblica federativa ceca e slovacca;
+
+c.
+
+ordinanza del 14 dicembre 199223 sulle aliquote di dazio per le merci nel
+traffico con Israele;
+
+d.
+
+ordinanza del 31 marzo 199324 sulle aliquote di dazio per le merci nel traffico con gli Stati Baltici (Estonia, Lettonia, Lituania);
+
+e.
+
+ordinanza del 26 aprile 199325 sulle aliquote di dazio per le merci nel traffico con la Romania;
+Abrogati dal n. I dell’O del 7 mar. 2014, con effetto dal 1° apr. 2014 (RU 2014 605).
 Nuovo testo giusta il n. I dell’O del 4 lug. 2007, in vigore dal 1° ago. 2007
 (RU 2007 3483).
 Introdotto dal n. III 1 dell’O del 18 ago. 2004 (RU 2004 4599). Nuovo testo giusta il
 n. 20 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007
 (RU 2007 1469).
 RS 631.01
+[RU 1992 823 1315 art. 5 n. 3, 1994 1430 art. 5]
+[RU 1992 1315, 1994 1430 art. 7]
+[RU 1993 18, 1994 1430 art. 6]
+[RU 1993 1319, 1994 1430 art. 7, 1995 1466]
+[RU 1993 1482, 1994 1430 art. 7]
 
 3
 
 632.319
-Art. 6
 
-Ordinamento tariffale AELS
-
-Diritto previgente: abrogazione
-
-Sono abrogate le seguenti ordinanze:
-a.
-
-ordinanza del 25 marzo 199222 sulle aliquote di dazio per le merci nel traffico con la Turchia;
-
-b.
-
-ordinanza del 24 giugno 199223 sulle aliquote di dazio per le merci nel traffico con la Repubblica federativa ceca e slovacca;
-
-c.
-
-ordinanza del 14 dicembre 199224 sulle aliquote di dazio per le merci nel
-traffico con Israele;
-
-d.
-
-ordinanza del 31 marzo 199325 sulle aliquote di dazio per le merci nel traffico con gli Stati Baltici (Estonia, Lettonia, Lituania);
-
-e.
-
-ordinanza del 26 aprile 199326 sulle aliquote di dazio per le merci nel traffico con la Romania;
+Tariffe doganali
 
 f.
 
-ordinanza del 14 giugno 199327 sulle aliquote di dazio per le merci nel traffico con la Bulgaria;
+ordinanza del 14 giugno 199326 sulle aliquote di dazio per le merci nel traffico con la Bulgaria;
 
 g.
 
-ordinanza del 30 settembre 199328 sulle aliquote di dazio per le merci nel
+ordinanza del 30 settembre 199327 sulle aliquote di dazio per le merci nel
 traffico con l’Ungheria;
 
 h.
 
-ordinanza del 12 novembre 199329 sulle aliquote di dazio per le merci nel
+ordinanza del 12 novembre 199328 sulle aliquote di dazio per le merci nel
 traffico con la Polonia;
 
 i.
 
-ordinanza del 14 marzo 199430 sulle aliquote di dazio per le merci nel traffico con le Isole Färöer
+ordinanza del 14 marzo 199429 sulle aliquote di dazio per le merci nel traffico con le Isole Färöer
 
 Art. 7
 
@@ -256,23 +245,13 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1995.
 
-22
-23
-24
-25
 26
 27
 28
 29
-30
 
 4
 
-[RU 1992 823 1315 art. 5 n. 3, 1994 1430 art. 5]
-[RU 1992 1315, 1994 1430 art. 7]
-[RU 1993 18, 1994 1430 art. 6]
-[RU 1993 1319, 1994 1430 art. 7, 1995 1466]
-[RU 1993 1482, 1994 1430 art. 7]
 [RU 1993 2272, 1994 1430 art. 7]
 [RU 1993 2773, 1994 1430 art. 7]
 [RU 1993 2970, 1994 1430 art. 7]
@@ -280,56 +259,70 @@ La presente ordinanza entra in vigore il 1° luglio 1995.
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 
-Allegato 131
+Allegato 130
 (art. 1)
 
 Elenco degli accordi e delle convenzioni in forma di scambi
 di lettere
 1.
 
-Accordo del 10 dicembre 199132 tra i Paesi dell’AELS e la Turchia (art. 3–
-6), e Accordo in forma di scambio di lettere del 10 dicembre 199133 tra la
+Accordo del 10 dicembre 199131 tra i Paesi dell’AELS e la Turchia (art. 3–
+6), e Accordo in forma di scambio di lettere del 10 dicembre 199132 tra la
 Confederazione Svizzera e la Turchia relativo al commercio dei prodotti agricoli;
 
 2.
 
-Accordo del 17 settembre 199234 tra gli Stati dell’AELS e Israele (art. 3–6),
-e Accordo in forma di scambio di lettere del 17 settembre 199235 tra la Confederazione Svizzera e Israele relativo al commercio di prodotti agricoli;
+Accordo del 17 settembre 199233 tra gli Stati dell’AELS e Israele (art. 3–6),
+e Accordo in forma di scambio di lettere del 17 settembre 199234 tra la Confederazione Svizzera e Israele relativo al commercio di prodotti agricoli;
 
 3.
 
-Accordo del 12 gennaio 199436 tra il Governo Svizzero da una parte, il
+Accordo del 12 gennaio 199435 tra il Governo Svizzero da una parte, il
 Governo della Danimarca ed il Governo autonomo delle Isole Färöer
 dall’altra, sul libero scambio tra la Svizzera e le Isole Färöer (art. 3–4);
 
 4.
 
-Accordo del 19 giugno 199737 tra gli Stati dell’AELS e il Regno del Marocco (art. 3–7), e Accordo in forma di scambio di lettere del 19 giugno 199738
+Accordo del 19 giugno 199736 tra gli Stati dell’AELS e il Regno del Marocco (art. 3–7), e Accordo in forma di scambio di lettere del 19 giugno 199737
 tra la Confederazione Svizzera e il Regno del Marocco relativo al commercio dei prodotti agricoli;
 
 5.
 
-Accordo interinale del 30 novembre 199839 tra gli Stati dell’AELS e l’OLP
+Accordo interinale del 30 novembre 199838 tra gli Stati dell’AELS e l’OLP
 per conto dell’Autorità palestinese (art. 3–7), e Accordo in forma di scambio
-di lettere del 30 novembre 199840 tra la Confederazione Svizzera e
+di lettere del 30 novembre 199839 tra la Confederazione Svizzera e
 l’Autorità palestinese relativo al commercio dei prodotti agricoli;
 
 6.
 
-Accordo del 19 giugno 200041 tra gli Stati dell’AELS e la Repubblica di
+Accordo del 19 giugno 200040 tra gli Stati dell’AELS e la Repubblica di
 Macedonia (art. 3–7), e Accordo in forma di scambio di lettere del 19 giugno
-200042 tra la Confederazione Svizzera e la Repubblica di Macedonia relativo
+200041 tra la Confederazione Svizzera e la Repubblica di Macedonia relativo
 al commercio dei prodotti agricoli;
 
 7.
 
-Accordo di libero scambio del 27 novembre 200043 tra gli Stati dell’AELS e
+Accordo di libero scambio del 27 novembre 200042 tra gli Stati dell’AELS e
 gli Stati Uniti del Messico (art. 3–7), e Accordo agricolo del 27 novembre
-200044 tra la Confederazione Svizzera e gli Stati Uniti del Messico;
+200043 tra la Confederazione Svizzera e gli Stati Uniti del Messico;
+
+30
 
 31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
 
 Nuovo testo giusta il n. II dell’O del 10 giu. 2011 (RU 2011 2455). Aggiornato dal
 n. II cpv. 1 delle O del 15 ago. 2012 (RU 2012 4247), del 14 set. 2012 (RU 2012 4909) e
@@ -348,25 +341,11 @@ RS 0.632.315.201.11
 RS 0.632.315.631.1
 RS 0.632.315.631.11
 
-32
-33
-34
-35
-36
-37
-38
-39
-40
-41
-42
-43
-44
-
 5
 
 632.319
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 8.
 
@@ -374,55 +353,56 @@ Ordinamento tariffale AELS
 
 9.
 
-Accordo di libero scambio del 21 giugno 200145 tra gli Stati dell’AELS e il
+Accordo di libero scambio del 21 giugno 200144 tra gli Stati dell’AELS e il
 Regno ascemita di Giordania (art. 4–8), e Accordo in forma di scambio di
-lettere del 21 giugno 200146 tra la Confederazione Svizzera e il Regno
+lettere del 21 giugno 200145 tra la Confederazione Svizzera e il Regno
 ascemita di Giordania relativo al commercio di prodotti agricoli;
 
 10.
 
-Accordo di libero scambio del 26 giugno 200247 tra gli Stati dell’AELS e la
+Accordo di libero scambio del 26 giugno 200246 tra gli Stati dell’AELS e la
 Repubblica di Singapore (art. 3–11), e Accordo agricolo del 26 giugno
-200248 fra la Confederazione Svizzera e la Repubblica di Singapore;
+200247 fra la Confederazione Svizzera e la Repubblica di Singapore;
 
 11.
 
-Accordo di libero scambio del 26 giugno 200349 tra gli Stati dell’AELS e la
-Repubblica del Cile (art. 4–15), e Accordo aggiuntivo del 26 giugno 200350
+Accordo di libero scambio del 26 giugno 200348 tra gli Stati dell’AELS e la
+Repubblica del Cile (art. 4–15), e Accordo aggiuntivo del 26 giugno 200349
 tra la Confederazione Svizzera e la Repubblica del Cile relativo al commercio di prodotti agricoli;
 
 12.
 
-Accordo di libero scambio del 17 dicembre 200451 tra gli Stati dell’AELS e
+Accordo di libero scambio del 17 dicembre 200450 tra gli Stati dell’AELS e
 la Repubblica Tunisina (art. 2–10), e Accordo in forma di scambio di lettere
-del 17 dicembre 200452 tra la Confederazione Svizzera e la Repubblica
+del 17 dicembre 200451 tra la Confederazione Svizzera e la Repubblica
 Tunisina relativo al commercio di prodotti agricoli;
 
 13.
 
-Accordo di libero scambio del 24 giugno 200453 tra gli Stati dell’AELS e la
-Repubblica del Libano (art. 2–10), e Accordo agricolo del 24 giugno 200454
+Accordo di libero scambio del 24 giugno 200452 tra gli Stati dell’AELS e la
+Repubblica del Libano (art. 2–10), e Accordo agricolo del 24 giugno 200453
 tra la Svizzera e il Libano;
 
 14.
 
-Accordo di libero scambio del 15 dicembre 200555 tra gli Stati dell’AELS e
+Accordo di libero scambio del 15 dicembre 200554 tra gli Stati dell’AELS e
 la Repubblica di Corea (art. 1.3 e 1.5–2.6), e Accordo agricolo del
-15 dicembre 200556 tra la Confederazione Svizzera e la Repubblica di
+15 dicembre 200555 tra la Confederazione Svizzera e la Repubblica di
 Corea;
 
 15.
 
-Accordo di libero scambio del 7 agosto 200657 tra gli Stati dell’AELS e gli
-Stati della SACU (art. 2–10), e Accordo agricolo del 7 agosto 200658 tra la
+Accordo di libero scambio del 7 agosto 200656 tra gli Stati dell’AELS e gli
+Stati della SACU (art. 2–10), e Accordo agricolo del 7 agosto 200657 tra la
 Svizzera e gli Stati della SACU;
 
 16.
 
-Accordo di libero scambio del 27 gennaio 200759 tra gli Stati dell’AELS e la
-Repubblica araba d’Egitto (art. 2–10), e Accordo del 27 gennaio 200760 tra
+Accordo di libero scambio del 27 gennaio 200758 tra gli Stati dell’AELS e la
+Repubblica araba d’Egitto (art. 2–10), e Accordo del 27 gennaio 200759 tra
 la Confederazione Svizzera e la Repubblica araba d’Egitto relativo al commercio di prodotti agricoli;
 
+44
 45
 46
 47
@@ -438,7 +418,6 @@ la Confederazione Svizzera e la Repubblica araba d’Egitto relativo al commerci
 57
 58
 59
-60
 
 6
 
@@ -459,65 +438,66 @@ RS 0.632.311.181.1
 RS 0.632.313.211
 RS 0.632.313.211.1
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 
 632.319
 
 17.
 
-Accordo di libero scambio del 26 gennaio 200861 tra gli Stati dell’AELS e il
-Canada (art. 2–11), e Accordo agricolo del 26 gennaio 200862 tra la Confederazione Svizzera e il Canada;
+Accordo di libero scambio del 26 gennaio 200860 tra gli Stati dell’AELS e il
+Canada (art. 2–11), e Accordo agricolo del 26 gennaio 200861 tra la Confederazione Svizzera e il Canada;
 
 18.
 
 Accordo di libero scambio e di partenariato economico del 19 febbraio
-200963 tra la Confederazione Svizzera e il Giappone (art. 2–23);
+200962 tra la Confederazione Svizzera e il Giappone (art. 2–23);
 
 19.
 
-Accordo di libero scambio del 22 giugno 200964 tra gli Stati dell’AELS e gli
+Accordo di libero scambio del 22 giugno 200963 tra gli Stati dell’AELS e gli
 Stati membri del Consiglio di cooperazione degli Stati Arabi del Golfo
-(art. 1.2–2.3), e Accordo agricolo del 22 giugno 200965 tra la Svizzera e gli
+(art. 1.2–2.3), e Accordo agricolo del 22 giugno 200964 tra la Svizzera e gli
 Stati membri del CCG;
 
 20.
 
-Accordo di libero scambio del 25 novembre 200866 tra la Repubblica di
+Accordo di libero scambio del 25 novembre 200865 tra la Repubblica di
 Colombia (art. 1.3–2.10) e gli Stati dell’AELS, e Accordo agricolo del
-25 novembre 200867 tra la Confederazione Svizzera e la Repubblica di
+25 novembre 200866 tra la Confederazione Svizzera e la Repubblica di
 Colombia;
 
 21.
 
-Accordo di libero scambio del 17 dicembre 200968 tra gli Stati dell’AELS e
+Accordo di libero scambio del 17 dicembre 200967 tra gli Stati dell’AELS e
 la Repubblica di Albania (art. 2–9), e Accordo agricolo del 17 dicembre
-200969 tra la Confederazione Svizzera e la Repubblica di Albania;
+200968 tra la Confederazione Svizzera e la Repubblica di Albania;
 
 22.
 
-Accordo di libero scambio del 17 dicembre 200970 tra gli Stati dell’AELS e
+Accordo di libero scambio del 17 dicembre 200969 tra gli Stati dell’AELS e
 la Repubblica di Serbia (art. 2–10), e Accordo agricolo del 17 dicembre
-200971 tra la Confederazione Svizzera e la Repubblica di Serbia;
+200970 tra la Confederazione Svizzera e la Repubblica di Serbia;
 
 23.
 
-Accordo di libero scambio del 14 luglio 201072 tra gli Stati dell’AELS e la
-Repubblica del Perù (art. 2.1–2.12), e Accordo agricolo del 14 luglio 201073
+Accordo di libero scambio del 14 luglio 201071 tra gli Stati dell’AELS e la
+Repubblica del Perù (art. 2.1–2.12), e Accordo agricolo del 14 luglio 201072
 tra la Confederazione Svizzera e la Repubblica del Perù;
 
 24.
 
-Accordo di libero scambio del 24 giugno 201074 tra gli Stati dell’AELS e la
+Accordo di libero scambio del 24 giugno 201073 tra gli Stati dell’AELS e la
 Repubblica dell’Ucraina (art. 2.1–2.7 e 2.10–2.11), e Accordo agricolo del
-24 giugno 201075 tra la Confederazione Svizzera e la Repubblica
+24 giugno 201074 tra la Confederazione Svizzera e la Repubblica
 dell’Ucraina;
 
 25.
 
-Accordo di libero scambio del 14 novembre 201176 tra gli Stati dell’AELS e
-il Montenegro (art. 2–10), e Accordo agricolo del 14 novembre 201177 tra la
+Accordo di libero scambio del 14 novembre 201175 tra gli Stati dell’AELS e
+il Montenegro (art. 2–10), e Accordo agricolo del 14 novembre 201176 tra la
 Confederazione Svizzera e il Montenegro;
 
+60
 61
 62
 63
@@ -534,7 +514,6 @@ Confederazione Svizzera e il Montenegro;
 74
 75
 76
-77
 
 RS 0.632.312.32
 RS 0.632.312.321
@@ -559,15 +538,15 @@ RS 0.632.315.731.1
 632.319
 26.
 
+77
 78
-79
 
 8
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
-Accordo di libero scambio del 21 giugno 201178 tra gli Stati dell’AELS e
-Hongkong, Cina (art. 1.2–2.4), e Accordo agricolo del 21 giugno 201179 tra
+Accordo di libero scambio del 21 giugno 201177 tra gli Stati dell’AELS e
+Hongkong, Cina (art. 1.2–2.4), e Accordo agricolo del 21 giugno 201178 tra
 la Confederazione Svizzera e Hongkong, Cina.
 
 RS 0.632.314.161
@@ -575,9 +554,9 @@ RS 0.632.314.161.1
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 
-Allegato 280
+Allegato 279
 (art. 1 lett. a)
 
 Aliquote di dazio all’importazione: merci, aliquote e paesi beneficianti
@@ -605,7 +584,7 @@ applicabile
 20 20
 0105. 11 00
 12 00/15 00
-80
+79
 
 9
 
@@ -758,7 +737,7 @@ Contingenti doganali; disposizioni particolari
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -931,7 +910,7 @@ Contingenti doganali; disposizioni particolari
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -1116,7 +1095,7 @@ cosce di rana
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -1317,7 +1296,7 @@ per la ricerca
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -1507,7 +1486,7 @@ KR
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -1726,7 +1705,7 @@ bonsai d’ornamento
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -1930,7 +1909,7 @@ Contingenti doganali; disposizioni particolari
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -2145,7 +2124,7 @@ Contingenti doganali; disposizioni particolari
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -2346,7 +2325,7 @@ KR, SACU, JP, CO, RS, AL, PE, ME
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -2556,7 +2535,7 @@ AL, UA, PE, ME
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -2768,7 +2747,7 @@ diversi dai tartufi
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -2984,7 +2963,7 @@ EG
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -3196,7 +3175,7 @@ Contingenti doganali; disposizioni particolari
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -3378,7 +3357,7 @@ HK, ME
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -3587,7 +3566,7 @@ MA, MK
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -3794,7 +3773,7 @@ HK, ME
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -3975,8 +3954,8 @@ agrumi; lamponi, ribes
 5.— MX
 CL, SACU, EG , RS, AL
 fragole
-CL, KR, SACU, EG, CO, RS, AL, PE
 diversi dalle fragole
+CL, KR, SACU, EG, CO, RS, AL, PE
 TR, IL, MA, MK, MX, SG, CL, TN, LB, SACU, EG, JP, CO, RS,
 AL, UA, PE, ME
 MA, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
@@ -4010,7 +3989,7 @@ contenenti frutta tropicali
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -4209,7 +4188,7 @@ HK, ME
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -4413,7 +4392,7 @@ farina di banane
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -4452,6 +4431,10 @@ esente
 esente
 
 41 99
+
+esente
+
+42 91
 
 esente
 
@@ -4499,6 +4482,8 @@ TR, IL, MX, SG, KR, SACU, EG, CA, JP, GCC, CO, RS, AL,
 UA, PE, HK, ME
 TR, IL, SG, EG, CA, RS, AL, UA, ME
 –.10 KR, SACU, JP, GCC, CO, PE
+TR, IL, MX, SG, KR, SACU, EG, CA, JP, GCC, CO, RS, AL,
+UA, PE, HK, ME
 
 Contingenti doganali; disposizioni particolari
 
@@ -4510,10 +4495,6 @@ Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
 applicabile
-
-42 91
-
-esente
 
 42 99
 
@@ -4564,12 +4545,15 @@ esente
 
 esente
 
+60 91/60 99
+70 91/70 99
+
+esente
+
 48
 
 Aliq. normale meno
 
-TR, IL, MX, SG, KR, SACU, EG, CA, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME
 TR, IL, SG, EG, CA, RS, AL, UA, ME
 –.10 KR, SACU, JP, GCC, CO, PE
 TR, IL
@@ -4598,21 +4582,18 @@ TR, IL, CA
 –.10 KR, LB, SACU, JP, CO, PE
 TR, IL
 –.10 KR, LB, SACU, JP, CO, PE
+–.10 KR, LB, SACU, JP
+TR, IL
 
 Contingenti doganali; disposizioni particolari
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
 applicabile
-
-60 91/60 99
-70 91/70 99
-
-esente
 
 91 18/91 19
 99 27/99 29
@@ -4670,12 +4651,14 @@ esente
 
 esente
 
+99 99
+
+esente
+
 49
 
 Aliq. normale meno
 
-–.10 KR, LB, SACU, JP
-TR, IL
 –.10 KR, LB, SACU, JP, CO, PE
 –.10 KR, LB, SACU, JP, CO, PE
 TR, IL
@@ -4706,6 +4689,8 @@ MX, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL, UA,
 PE, HK, ME
 MX, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL, UA,
 PE, HK, ME
+MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
+PE, HK, ME
 
 Contingenti doganali; disposizioni particolari
 
@@ -4717,10 +4702,6 @@ Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
 applicabile
-
-99 99
-
-esente
 
 1210. 10 00
 20 00
@@ -4776,6 +4757,7 @@ esente
 
 esente
 esente
+esente
 
 50
 
@@ -4783,8 +4765,6 @@ Contingenti doganali; disposizioni particolari
 
 Aliq. normale meno
 
-MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, HK, ME
 MX, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, HK, ME
 MX, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, HK, ME
 TR, IL, MX, SG, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS,
@@ -4817,39 +4797,19 @@ noccioli e mandorle di albicocche, di pesche
 (comprese le pesche noci) o di prugne
 JO
 foglie di vite, fresche, per l’alimentazione umana
+SG
+diversi dai noccioli e dalle mandorle di albicocche, di
+pesche (comprese le pesche noci) o di prugne
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
 applicabile
 
 esente
-
-SG
-
-esente
-
-MX, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME
-MX, KR, JP, RS, AL, HK, ME
-MX, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE, HK,
-ME
-MX, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE, HK,
-ME
-MX, SG, CL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME
-TR, IL, MX, SG, CL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME
-TR, IL, MX, SG, KR, SACU, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME
-CL
-diversi dalla gomma lacca
-TR, IL, MA, MX, SACU, EG, JP, UA
-TR, IL, MA, MX, CL, KR, SACU, EG, SG, CA, PS, JP, GCC,
-CO, RS, AL, MK, LB, UA, PE, HK, ME
-
 1213. 00 10
 1214. 10 90
 
@@ -4888,17 +4848,36 @@ esente
 
 20 11
 20 19
+20 21/20 29
 
 51
+
+esente
+esente
+esente
+esente
 
 Contingenti doganali; disposizioni particolari
 
 Aliq. normale meno
 
-esente
-esente
-esente
-
+MX, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME
+MX, KR, JP, RS, AL, HK, ME
+MX, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE, HK,
+ME
+MX, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE, HK,
+ME
+MX, SG, CL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME
+TR, IL, MX, SG, CL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME
+TR, IL, MX, SG, KR, SACU, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME
+CL
+diversi dalla gomma lacca
+TR, IL, MA, MX, SACU, EG, JP, UA
+TR, IL, MA, MX, CL, KR, SACU, EG, SG, CA, PS, JP, GCC,
+CO, RS, AL, MK, LB, UA, PE, HK, ME
 TR, IL, MA, MX, CL, KR, SACU, EG, SG, CA, PS, JP, GCC,
 CO, RS, AL, MK, LB, UA, PE, HK, ME
 TR, MX, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS,
@@ -4910,9 +4889,8 @@ MK, LB, UA, PE, HK, ME
 26.— MX
 KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
 LB, UA, PE, HK, ME
-
-diversi dai noccioli e dalle mandorle di albicocche, di
-pesche (comprese le pesche noci) o di prugne
+MX, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME
 
 per la preparazione di bevande; di piretro o di radici
 delle piante da rotenone
@@ -4926,10 +4904,6 @@ Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
 applicabile
-
-20 21/20 29
-
-esente
 
 20 90
 
@@ -4981,6 +4955,7 @@ esente
 10 99
 
 esente
+esente
 
 52
 
@@ -4988,8 +4963,6 @@ Contingenti doganali; disposizioni particolari
 
 Aliq. normale meno
 
-MX, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME
 TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
 AL, MK, LB, UA, PE, HK, ME
 IL, MA, JO, TN
@@ -5023,16 +4996,18 @@ TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, per usi tecnici
 EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, per usi tecnici
 EG, JP, GCC, CO, RS, AL, UA, PE, HK, ME
+per usi tecnici o per l’alimentazione umana sotto forma
+CA
+di capsule condizionate per la vendita al minuto
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
 applicabile
 
-esente
 20 10
 
 esente
@@ -5079,6 +5054,7 @@ esente
 90 98
 90 99
 1509. 10 10
+10 91
 
 esente
 esente
@@ -5088,14 +5064,11 @@ esente
 
 53
 
+esente
+
 Contingenti doganali; disposizioni particolari
 
 Aliq. normale meno
-
-CA
-
-per usi tecnici o per l’alimentazione umana sotto forma
-di capsule condizionate per la vendita al minuto
 
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
 EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME
@@ -5123,23 +5096,25 @@ TR, IL
 olio di piede di bue, grassi e oli di ossa, per usi tecnici
 148.— LB, EG
 per usi tecnici
-KR, JP, CO, UA, PE
 per usi tecnici
+KR, JP, CO, UA, PE
 TR, IL
 olio di piede di bue, grassi e oli di ossa, per usi tecnici
 158.20 LB, EG
 per usi tecnici
+per usi tecnici
 TR, IL, KR, CO, RS, AL, PE, ME
-per usi tecnici
-TR, IL, KR, CO, RS, AL, PE, HK, ME
-per usi tecnici
 TR, IL, KR, CO, RS, AL, PE, HK, ME
 per usi tecnici
 TR, IL, KR, CO, RS, AL, PE, HK, ME
 per usi tecnici
 per usi tecnici
 TR, IL, KR, CO, RS, AL, PE, HK, ME
+TR, IL, KR, CO, RS, AL, PE, HK, ME
+per usi tecnici
 5.50 TR, IL, MA, PS, JO, JP
+per usi tecnici
+TR, IL, MA, JO, TN, LB, RS, AL, UA, ME
 
 632.319
 
@@ -5150,12 +5125,8 @@ Voce di tariffa
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
 applicabile
 
-10 91
-
-esente
 esente
 
-TR, IL, MA, JO, TN, LB, RS, AL, UA, ME
 JO
 
 esente
@@ -5216,8 +5187,8 @@ TR, IL, MA, JO, TN, LB, EG, RS, AL, UA, ME
 5.50 TR, IL, MA, JO, TN, LB, EG
 5.50 PS
 CL, CO, PE
+40.60 KR, SACU, JP
 
-per usi tecnici
 per l’alimentazione umana: contingente doganale
 annuo di 200 t
 per l’alimentazione umana: contingente doganale
@@ -5243,7 +5214,7 @@ non per usi tecnici
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -5275,6 +5246,7 @@ esente
 19 19
 19 98
 19 99
+21 90
 
 55
 
@@ -5293,7 +5265,6 @@ Contingenti doganali; disposizioni particolari
 
 Aliq. normale meno
 
-40.60 KR, SACU, JP
 TR, IL, MA, JO, TN, LB, EG, RS, AL, ME
 5.50 TR, IL, MA, JO, TN, LB, EG
 5.50 PS
@@ -5326,6 +5297,7 @@ esente
 esente
 esente
 esente
+esente
 
 TR, IL, KR, LB, CO, RS, AL, PE, ME
 TR, IL, KR, LB, CO, RS, AL, PE, ME
@@ -5334,6 +5306,7 @@ TR, IL, KR, LB, CO, RS, AL, PE, ME
 TR, IL, KR, LB, CO, RS, AL, UA, PE, ME
 TR, IL, KR, LB, CO, RS, AL, UA, PE, ME
 TR, IL, KR, LB, CO, RS, AL, UA, PE, ME
+TR, IL, KR, JP, CO, RS, AL, UA, PE, ME
 TR, IL, KR, JP, CO, RS, AL, UA, PE, ME
 TR, IL, KR, JP, CO, RS, AL, UA, PE, ME
 TR, IL, KR, JP, CO, RS, AL, UA, PE, ME
@@ -5368,6 +5341,7 @@ per usi tecnici
 per usi tecnici
 per usi tecnici
 per usi tecnici
+per usi tecnici
 
 632.319
 
@@ -5378,7 +5352,6 @@ Voce di tariffa
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
 applicabile
 
-21 90
 29 18
 29 19
 29 98
@@ -5413,14 +5386,15 @@ esente
 90 38
 90 39
 90 98
+90 99
 
+esente
 esente
 esente
 esente
 
 56
 
-esente
 esente
 esente
 esente
@@ -5452,7 +5426,6 @@ TR, IL, KR, JP, CO, RS, AL, UA, PE, ME
 TR, IL, KR, JP, CO, RS, AL, UA, PE, ME
 TR, IL, KR, JP, CO, RS, AL, UA, PE, ME
 TR, IL, KR, JP, CO, RS, AL, UA, PE, ME
-TR, IL, KR, JP, CO, RS, AL, UA, PE, ME
 TR, IL, KR, CA, CO, RS, AL, PE, ME
 TR, IL, KR, CA, CO, RS, AL, PE, ME
 TR, IL, KR, CA, CO, RS, AL, PE, ME
@@ -5479,6 +5452,7 @@ TR, MA, KR, LB, EG, JP, CO, RS, AL, PE, ME
 TR, IL, KR, LB, EG, JP, RS, AL, UA, ME
 TR, IL, KR, LB, EG, JP, RS, AL, UA, ME
 TR, IL, KR, LB, EG, JP, CO, RS, AL, PE, ME
+TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME
 
 per usi tecnici
 per usi tecnici
@@ -5511,17 +5485,15 @@ per usi tecnici
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
 applicabile
 
-90 99
 1516. 10 10
 10 91
 
-esente
 esente
 esente
 esente
@@ -5568,7 +5540,6 @@ Contingenti doganali; disposizioni particolari
 
 Aliq. normale meno
 
-TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME
 KR
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
 EG, CA, GCC, CO, RS, AL, UA, PE, HK, ME
@@ -5597,7 +5568,6 @@ LB, UA, PE, HK, ME
 KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
 LB, UA, PE, HK, ME
 
-per usi tecnici
 olio di Perilla, presentato sotto forma galenica
 ottenuti esclusivamente da pesci o mammiferi marini
 ottenuti esclusivamente da pesci
@@ -5727,7 +5697,7 @@ AL, MK, LB, UA, PE, HK, ME
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -5932,7 +5902,7 @@ TR, IL
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -6144,7 +6114,7 @@ frattaglie, sangue o combinazioni di tali prodotti
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -6340,7 +6310,7 @@ LB, UA, PE, HK, ME
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -6538,7 +6508,7 @@ pimenti del genere «Capsicum», capperi e carciofi
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -6730,7 +6700,7 @@ ananassi
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -6830,8 +6800,8 @@ CA, PS, CO, RS, AL, PE, HK, ME
 arachidi tostate
 TR, IL, MA, MK, MX, SG, CL, KR, LB, SACU, EG, JP, GCC,
 CO, RS, AL, UA, PE, HK, ME
-nocciole, pistacchi
 7.50 TR, IL, MA, MK
+nocciole, pistacchi
 7.50 MX
 CL, KR, LB, SACU, EG, JP, CO, RS, AL, PE, ME
 
@@ -6925,7 +6895,7 @@ di banane
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -7110,7 +7080,7 @@ RS, AL, UA, ME
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -7321,7 +7291,7 @@ concentrati
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -7526,7 +7496,7 @@ MK, LB, UA, PE, HK, ME
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -7728,7 +7698,7 @@ zuccherati o contenenti uova
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -7925,8 +7895,8 @@ contingente doganale annuo di 1000 t
 SACU
 IL, FO, MX, SG, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME
 MX, SG, KR, JP
-MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
 solubles di pesci
+MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
 GCC, RS, AL, UA, HK, ME
 JP, CO, PE
 CO
@@ -7942,7 +7912,7 @@ HK, ME
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -8136,7 +8106,7 @@ non atte o rese inadatte all’alimentazione umana
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -8332,7 +8302,7 @@ Contingenti doganali; disposizioni particolari
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -8405,7 +8375,7 @@ Contingenti doganali; disposizioni particolari
 
 Ordinamento tariffale AELS
 
-Allegato 381
+Allegato 380
 (art. 1 lett. b)
 
 Aliquote di dazio all’importazione addizionali: merci, aliquote e paesi beneficianti
@@ -8430,7 +8400,7 @@ applicabile
 90 91
 90 99
 
-81
+80
 
 86
 
@@ -8471,7 +8441,7 @@ doganale negli allegati 1 e 2 della legge sulla tariffa delle dogane e concernen
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -8679,7 +8649,7 @@ non a base di frutta a granella, ciliegie o prugne
 
 632.319
 
-Ordinanza sul libero scambio 2
+O sul libero scambio 2
 Voce di tariffa
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
@@ -8716,7 +8686,7 @@ non a base di frutta a granella
 
 Ordinamento tariffale AELS
 
-Allegato 482
+Allegato 481
 (art. 1 lett. c)
 
 Aliquote di dazio all’importazione per il Lesotho:
@@ -8778,7 +8748,7 @@ esente
 
 esente
 
-82
+81
 
 90
 
@@ -8814,7 +8784,9 @@ n. 9 dell’all. 3 all’O del 22 giu. 2011 concernente la modifica della tariff
 allegati 1 e 2 della legge sulla tariffa delle dogane e concernente l’adeguamento di atti
 normativi connessi a tale modifica, in vigore dal 1° gen. 2012 (RU 2011 3331).
 
-Ordinanza sul libero scambio 2
+632.319
+
+O sul libero scambio 2
 Voce di tariffa
 
 5001.00 00/
@@ -8825,8 +8797,6 @@ Voce di tariffa
 5203.00 00
 5301.10 00/
 5302.90 00
-
-632.319
 
 Aliquota preferenziale Disposizioni particolari
 
@@ -8843,60 +8813,11 @@ Le aliquote di dazio menzionate sono applicabili solo se le prove dell’origine
 
 Ordinamento tariffale AELS
 
-Allegato 583
-(art. 2)
+Allegato 582
 
-Aliquote di dazio all’esportazione
-Voce della tariffa
-d’esportazione
-
-Aliquota di dazio
-
-Voce della tariffa
-d’esportazione
-
-fr. per
-100 kg lordi
-
-5
-6
-7
-8
-35
-36
-37
-
-83
+82
 
 92
 
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-Aliquota di dazio
-fr. per
-100 kg lordi
-
-38
-41
-42
-43
-44
-45
-46
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-Introdotto dal n. II cpv. 2 dell’O dell’11 giu. 2010, in vigore dal 1° lug. 2010
-(RU 2010 2669).
+Introdotto dal n. II cpv. 2 dell’O dell’11 giu. 2010 (RU 2010 2669). Abrogato dal n. II
+dell’O del 7 mar. 2014, con effetto dal 1° apr. 2014 (RU 2014 605).
