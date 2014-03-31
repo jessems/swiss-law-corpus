@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "151.53"
 title: "Verordnung über den Finanzhaushalt der Gemeinden"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/74781/de"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/74786/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14833"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über den Finanzhaushalt der Gemeinden
-vom 10. November 2009 (Stand 1. Januar 2013)
+vom 10. November 2009 (Stand 1. April 2014)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -251,6 +251,7 @@ Folgebewertungen erfolgen höchstens zum Verkehrswert am Bilanzierungsstichtag.
 Art. 16
 
 b) Verwaltungsvermögen
+1. Grundsätze*
 
 Anlagen im Verwaltungsvermögen werden zu Anschaffungs- oder Herstellkosten
 in die Bestandesrechnung eingesetzt. Entsteht kein Aufwand, ist der Verkehrswert
@@ -266,6 +267,31 @@ festgehalten. Sie können nach dem für den Voranschlag vorgesehenen Verfahren
 geändert werden.
 3
 
+Art. 16a*
+
+2. Vermögenswerte von Betagten- und Pflegeheimen
+
+Die Gemeinde kann:
+a) auf die Abschreibung von Investitionen für Grundstücke von Betagten- und
+Pflegeheimen, einschliesslich Grundstücke im Baurecht, verzichten;
+b) für langfristige Vermögenswerte von Betagten- und Pflegeheimen, wie Gebäude einschliesslich Vorbereitungsarbeiten und Baunebenkosten, in Abweichung von Art. 111 Abs. 2 erstem Satz des Gemeindegesetzes vom 21. April
+20094 eine Abschreibungsdauer von höchstens 33 Jahren festlegen.
+1
+
+Der Rat teilt dem Departement des Innern Beschlüsse über Verzicht und Abweichungen schriftlich mit. Er fügt die für die Beurteilung der Beschlüsse notwendigen Unterlagen bei.
+2
+
+Erlässt das Departement des Innern innert 30 Tagen seit Eingang der Mitteilung
+keine anderslautende Verfügung, gelten die Beschlüsse als genehmigt.
+3
+
+4
+
+sGS 151.2.
+
+5
+
+151.53
 Art. 17
 
 c) Verpflichtungen
@@ -292,9 +318,6 @@ bestimmten Zweck. Sie bedarf eines rechtsetzenden Erlasses.
 Zuweisungen aus allgemeinen öffentlichen Mitteln erfolgen höchstens im Umfang der im Voranschlag eingestellten Beträge.
 2
 
-5
-
-151.53
 Vorschüsse an Spezialfnanzierungen sind ausnahmsweise zulässig, wenn die
 zweckgebundenen Mittel den Aufwand vorübergehend nicht decken. Vorschüsse
 und Verpflichtungen werden verzinst.
@@ -326,6 +349,9 @@ Zuwendungen Privater
 Zweckgebundene Zuwendungen Privater dürfen nur in sachgemässer Anwendung der zivilrechtlichen Vorschriften über die Stiftungen anders verwendet werden.
 1
 
+6
+
+151.53
 4. Anhang zur Jahresrechnung
 Art. 22
 
@@ -350,9 +376,6 @@ Millionen Franken in drei aufeinanderfolgenden Jahren nicht übersteigt, und in
 Spezialgemeinden kann auf die Angaben nach Abs. 1 Bst. b und c dieser Bestimmung verzichtet werden.
 2
 
-6
-
-151.53
 Art. 23
 
 Geldflussrechnung
@@ -386,6 +409,9 @@ d) Kommentar zur Veränderung;
 e) Begründung für den Weiterbestand.
 2
 
+7
+
+151.53
 Art. 26
 
 Beteiligungsspiegel
@@ -410,9 +436,6 @@ Gewährleistungsspiegel
 Im Gewährleistungsspiegel werden Tatbestände aufgeführt, die künftig eine wesentliche Verpflichtung der Gemeinde bewirken können.
 1
 
-7
-
-151.53
 Der Gewährleistungsspiegel umfasst insbesondere:
 a) die Eventualverbindlichkeiten, bei denen die Gemeinde zugunsten Dritter
 eine Verpflichtung eingeht, wie Bürgschaften, Garantieverpflichtungen oder
@@ -435,6 +458,10 @@ Wertverlusten entstehen;
 c) Abschreibungen;
 d) andere Veränderungen.
 2
+
+8
+
+151.53
 
 II. Führung des Haushalts
 1. Buchhaltung
@@ -480,11 +507,8 @@ Bei der Anlage von Kapitalien wird auf Sicherheit und angemessene Risikoverteilu
 
 2
 
-8
-
 Das Departement des Innern erlässt ergänzende Weisungen.
 
-151.53
 3. Internes Kontrollsystem
 Art. 32
 
@@ -508,6 +532,9 @@ Der Rat berücksichtigt bei der Festlegung der Massnahmen die Verhältnisse in
 der Gemeinde, die Risikolage und das Kosten-Nutzen-Verhältnis.
 3
 
+9
+
+151.53
 Art. 33
 
 Mindestvorschriften
@@ -541,12 +568,9 @@ c) Nachführung der Buchhaltung;
 d) Einzug von Forderungen;
 e) Angemessenheit der Mittelbewirtschaftung;
 f) Wertschriften auf Vollständigkeit und Sicherheit;
+g) Einhaltung des internen Kontrollsystems.
 2
 
-9
-
-151.53
-g) Einhaltung des internen Kontrollsystems.
 Er kann die Durchführung Ratsmitgliedern, der Finanzkontrolle oder fachkundigen Dritten übertragen.
 3
 
@@ -562,6 +586,10 @@ einem schriftlichen Bericht fest.
 
 Der Rat nimmt vom Bericht Kenntnis.
 
+10
+
+151.53
+
 III. Kontrolle durch die Geschäftsprüfungskommission
 Art. 36
 
@@ -571,7 +599,7 @@ Vorbereitung
 
 Der Rat stellt der Geschäftsprüfungskommission Jahresrechnung, Anträge über
 Voranschlag und Steuerfuss sowie Geschäfte nach Art. 55 Abs. 2 Bst. b des
-Gemeindegesetzes vom 21. April 20094 so rechtzeitig zu, dass eine sorgfältige Prüfung gewährleistet ist und genügend Zeit für die Antragstellung verbleibt.
+Gemeindegesetzes vom 21. April 20095 so rechtzeitig zu, dass eine sorgfältige Prüfung gewährleistet ist und genügend Zeit für die Antragstellung verbleibt.
 1
 
 Art. 37*
@@ -595,14 +623,6 @@ Bei Verwaltungsstellen, deren Amtsführung durch besondere Aufsichtsbehörden
 regelmässig geprüft wird, beschränkt sich die Prüfung auf die Erhebung von Gebühren und Steuern.
 1
 
-4
-
-10
-
-sGS 151.2.
-
-151.53
-
 IV. Besondere Bestimmungen
 Art. 39
 
@@ -617,6 +637,13 @@ Unterlagen zu Perimeterbeiträgen und anderen öffentlich-rechtlichen Abgaben
 werden so lange aufbewahrt, als es zur Feststellung von Leistungen erforderlich ist.
 2
 
+5
+
+sGS 151.2.
+
+11
+
+151.53
 Art. 40
 
 Aufzeichnung auf Bild- oder Datenträger
@@ -655,17 +682,10 @@ Art. 43*
 a) Jahresrechnungen 2009 bis 2014
 
 Der Rat kann beschliessen, dass der Anhang der Jahresrechnungen 2009 bis 2014
-nach Art. 3 Abs. 2 der Haushaltverordnung vom 12. Oktober 19815 in der Fassung
+nach Art. 3 Abs. 2 der Haushaltverordnung vom 12. Oktober 19816 in der Fassung
 vor Aufhebung durch diesen Erlass erstellt wird.
 1
 
-5
-
-nGS 40–52.
-
-11
-
-151.53
 Art. 44
 
 b) Darlehen und Beteiligungen des Verwaltungsvermögens
@@ -675,9 +695,18 @@ kaufmännischen Grundsätzen abgeschrieben und für die bisher keine Abschreibun
 1
 
 Die Abschreibungsdauer nach Art. 111 Abs. 2 des Gemeindegesetzes vom
-21. April 20096 beginnt am 1. Januar 2010.
+21. April 20097 beginnt am 1. Januar 2010.
 2
 
+6
+7
+
+12
+
+nGS 40–52.
+sGS 151.2.
+
+151.53
 Art. 45
 
 c) Internes Kontrollsystem
@@ -693,41 +722,49 @@ Vollzugsbeginn
 
 Dieser Erlass wird ab 1. Januar 2010 angewendet.
 
-6
-
-12
-
-sGS 151.2.
+13
 
 151.53
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 16
+
+Änderungstyp
+Grunderlass
+Artikeltitel geändert
+eingefügt
+geändert
+geändert
+geändert
+
+Art. 16a
 Art. 37
 Art. 43
 Art. 43
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-
 nGS-Fundstelle
 45–4
+2014-042
+
+Erlassdatum Vollzugsbeginn
+10.11.2009
+01.01.2010
+18.03.2014
+01.04.2014
+
+2014-042
 48–47
 46-88
 47–113
 
-Erlassdatum
-10.11.2009
+18.03.2014
 11.12.2012
 21.06.2011
 23.10.2012
 
-Vollzugsbeginn
-01.01.2010
+01.04.2014
 01.01.2013
 01.07.2011
 01.01.2013
@@ -737,12 +774,15 @@ Grunderlass
 geändert
 geändert
 geändert
+Artikeltitel geändert
+eingefügt
 
 nGS-Fundstelle
 45–4
 46-88
 47–113
 48–47
+2014-042
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -750,20 +790,31 @@ Erlassdatum
 21.06.2011
 23.10.2012
 11.12.2012
+18.03.2014
 
 Vollzugsbeginn
 01.01.2010
 01.07.2011
 01.01.2013
 01.01.2013
+01.04.2014
 
 Bestimmung
 Erlass
 Art. 43
 Art. 43
 Art. 37
+Art. 16
 
-13
+18.03.2014
+
+01.04.2014
+
+Art. 16a
+
+14
+
+2014-042
 
 151.53
 Anhang
