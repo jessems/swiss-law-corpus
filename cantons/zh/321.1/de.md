@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "321.1"
 title: "Verordnung über die Zuständigkeit der Gemeinden im Übertretungsstrafrecht"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/126617/de"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/126619/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22644"
 format: "pdf"
 ---
@@ -46,8 +46,8 @@ c. Vorschriften über den Strassenverkehr, soweit die Zuwiderhandlung begangen w
 5. Führerinnen, Führer, Halterinnen oder Halter von Fahrrädern
 oder von Fahrzeugen, die bundesrechtlich den Fahrrädern gleichgestellt sind, jedoch unter Ausschluss der Motorfahrräder;
 d. signalisierten Fahrverboten, einschliesslich des Befahrens von Einbahnstrassen in verbotener Richtung;
-e. Vorschriften über das Anhalten und das Parkieren im Strassenverkehr.
-1. 1. 12 - 75
+
+1. 4. 14 - 84
 
 1
 
@@ -55,11 +55,12 @@ e. Vorschriften über das Anhalten und das Parkieren im Strassenverkehr.
 
 Zuständigkeit der Gemeinden im Übertretungsstrafrecht – V
 
+e. Vorschriften über das Anhalten und das Parkieren im Strassenverkehr;
+f.7 gerichtlichen Verboten gemäss Art. 258 ZPO4.
 2 Von der Befugnis gemäss Abs. 1 lit. c–e ausgenommen sind alle
 Übertretungen, die im Bereich von Autobahnen, Autostrassen sowie
 deren Nebenanlagen und signalisierten Anschlüssen begangen werden.
 3 Die Gemeinden, denen die Verfolgung und Beurteilung der Übertretungen übertragen wird, werden im Anhang aufgeführt.
-
 Zuständigkeit
 bei Übertretungen des
 kantonalen und
@@ -77,10 +78,13 @@ Rechts
 OS 65, 761; Begründung siehe ABl 2010, 2429.
 Inkrafttreten: 1. Januar 2011.
 3 LS 211.1.
-4 Eingefügt durch RRB vom 2. November 2011 (OS 66, 954; ABl 2011, 3213).
+4 SR 272.
+5 Eingefügt durch RRB vom 2. November 2011 (OS 66, 954; ABl 2011, 3213).
 In Kraft seit 1. Januar 2012.
-5 Eingefügt durch RRB vom 30. November 2011 (OS 66, 984; ABl 2011, 3524).
+6 Eingefügt durch RRB vom 30. November 2011 (OS 66, 984; ABl 2011, 3524).
 In Kraft seit 1. Januar 2012.
+7 Eingefügt durch RRB vom 7. Januar 2014 (OS 69, 97; ABl 2014-01-17). In
+Kraft seit 1. April 2014.
 2
 
 2
@@ -89,15 +93,15 @@ Zuständigkeit der Gemeinden im Übertretungsstrafrecht – V
 
 321.1
 
-Anhang4
+Anhang5
 Gemeinden mit Befugnis zur Verfolgung und Beurteilung von Übertretungen:
 1.
 2.
 3.
 4.
 5.
-6.5
-7.5
+6.6
+7.6
 
 Dübendorf
 Kloten
@@ -107,6 +111,6 @@ Zürich
 Dietikon
 Schlieren
 
-1. 1. 12 - 75
+1. 4. 14 - 84
 
 3
