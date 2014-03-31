@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 14.0"
 title: "Loi concernant le concordat sur les entreprises de sécurité"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/172936/fr"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/172937/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31190"
 format: "pdf"
 ---
@@ -29,15 +29,18 @@ Chapitre I Adhésion au concordat
 Art. 1 (1) Adhésion
 1 Le Conseil d'Etat est autorisé, au nom de la République et canton de Genève, à adhérer au concordat sur les entreprises de sécurité, du 18 octobre 1996.
 2 Il est autorisé à adhérer à la convention portant révision du concordat, du 3 juillet 2003.
-Art. 2 Compétence
-Le département de la sécurité (4) (ci-après : département) est chargé des relations avec les cantons concordataires.
+3 Il est autorisé à adhérer à la convention portant révision du concordat, du 5 octobre 2012. (5)
+Art. 2 (5) Compétence
+1 Le Conseil d'Etat est compétent pour soumettre aux règles du concordat la protection et la surveillance exercée, sous contrat de travail, par les employés engagés par un employeur
+dans des stades ou des autres lieux où sont exercées des activités sportives (art. 5, al. 3, lettre a, du concordat).
+2 Le département de la sécurité et de l’économie (6) (ci-après : département) est chargé de l'application du concordat et de la présente loi, ainsi que des relations avec les cantons
+concordataires.
 
 Chapitre II Dispositions particulières
 Art. 3 (1)
 Art. 4 Amende administrative
-1 Le département peut infliger une amende administrative de 100 F à 60 000 F à celui qui :
-a) pratique, emploie du personnel ou utilise un chien, sans être au bénéfice d'une autorisation; (1)
-b) contrevient aux dispositions des articles 11, 15A, 16, 17, 18, 19, 20 et 21, alinéa 2, du concordat. (1)
+1 Le département peut infliger une amende administrative d'un montant maximum de 60 000 F à celui qui contrevient aux dispositions du concordat, de ses directives d'application ou de
+la législation cantonale applicable (art. 13, al. 3, lettre c, du concordat).(5)
 2 Si l’infraction a été commise dans la gestion d’une personne morale, d’une société en commandite, d’une société en nom collectif ou d’une entreprise à raison individuelle, les
 sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom. La personne morale, la société ou le propriétaire de l’entreprise individuelle répondent
 solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu’il n’apparaît pas de prime abord quelles sont les personnes
@@ -63,6 +66,14 @@ Modifications du 11 juin 2004
 3 Les attestations d'aptitude et les éventuelles autorisations déjà délivrées par les autorités compétentes aux maîtres-chiens sur la base de l'ancien droit sont reconnues comme
 équivalentes aux autorisations prévues par l'article 10A introduit par la convention. Le nouveau droit concordataire s'applique à l'échéance des attestations et des autorisations délivrées
 sur la base de l'ancien droit.
+Modifications du 7 juin 2013
+
+4 Les procédures administratives et judiciaires pendantes à l'entrée en vigueur de la convention portant révision du concordat, du 5 octobre 2012, sont régies par le nouveau droit. (5)
+5 Les autorisations d'utiliser un chien, accordées sur la base de l'ancien droit, conservent, à l'entrée en vigueur du nouveau droit, leur validité jusqu'à leur échéance (4 ans). (5)
+6 Les entreprises de sécurité disposent d'un délai de 6 mois dès l'entrée en vigueur du nouveau droit pour se conformer aux exigences de l'article 8, alinéa 1bis, de la convention
+révisée.(5)
+7 Les établissements publics et les commerces disposent d'un délai de 6 mois dès l'entrée en vigueur du nouveau droit pour se conformer aux exigences de l'article 5, alinéa 2, de la
+convention révisée.(5)
 
 RSG
 
@@ -84,14 +95,19 @@ Entrée en vigueur
 30.05.2006
 18.05.2010
 03.09.2012
+07.06.2013
+15.05.201415.05.2014
 
 01.09.2004
 30.05.2006
 18.05.2010
 03.09.2012
+01.04.2014
 
 Modifications :
 1. n.t. : 1°-3°cons., 1, 4/1a-b, 8; a. : 3
 2. n.t. : rectification selon 7C/1, B 2 05 (2)
 3. n.t. : rectification selon 7C/1, B 2 05 (2)
 4. n.t. : rectification selon 7C/1, B 2 05 (2)
+5. n. : 1/3, 8/4, 8/5, 8/6, 8/7; n.t. : 2, 4/1
+6. n.t. : rectification selon 7C/1, B 2 05 (2)
