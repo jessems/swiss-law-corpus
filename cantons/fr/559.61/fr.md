@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "559.61"
 title: "Ausführungsbeschluss zum Konkordat über die Sicherheitsunternehmen"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/20884/fr"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/20890/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4776"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Arrêté
 du 15 décembre 1998
 
 d’exécution du concordat sur les entreprises de sécurité
-
 Le Conseil d’Etat du canton de Fribourg
 Vu le concordat du 18 octobre 1996 sur les entreprises de sécurité ;
 Vu le décret du 21 mai 1997 portant adhésion du canton de Fribourg au
@@ -25,14 +24,10 @@ militaires,
 Arrête :
 I. But et organisation
 Art. 1
-
 Objet
-
 1 Le présent arrêté règle l’exécution du concordat du 18 octobre 1996 sur
 les entreprises de sécurité (ci-après : le concordat).
-2 Il soumet en outre à autorisation, conformément à l’article 2 al. 2 du
-décret portant adhésion du canton de Fribourg au concordat, l’engagement
-de personnes chargées de maintenir l’ordre dans les établissements publics.
+2…
 3 Sont réservées les prescriptions cantonales concernant l’exploitation des
 centres collecteurs d’alarmes.
 
@@ -46,18 +41,18 @@ l’application du concordat et du présent arrêté.
 de sécurité.
 3 Elle prend les mesures administratives prévues par l’article 13 du
 concordat.
+Art. 3
+
+b) Service
+
+…
 
 1
 
 Entreprises de sécurité – A
 
-Art. 3
-
 559.61
 
-b) Service
-
-…
 Art. 4
 c) Commission d’examen pour les entreprises de sécurité
 1 La Commission d’examen pour les entreprises de sécurité (ci-après : la
@@ -68,6 +63,7 @@ représentant la Police cantonale.
 Le secrétariat de la Commission d’examen est assumé par la Police
 cantonale.
 3 La Commission d’examen est notamment compétente pour :
+
 a) organiser les examens portant sur la connaissance de la législation
 applicable aux entreprises et aux agents de sécurité (art. 8 al. 1 let. f et 9
 al. 2 du concordat) ;
@@ -81,11 +77,12 @@ d) Police cantonale
 1 La Police cantonale est l’organe d’exécution de la Direction de la sécurité
 
 et de la justice.
+
 2 Elle est compétente pour :
 
 a) délivrer les autorisations régies par le concordat (art. 7 à 10a du
 concordat) ;
-b) délivrer les autorisations régies par l’article 6 du présent arrêté ;
+b) délivrer les autorisations régies par l’article 5 al. 2 du concordat ;
 c) reconnaître les autorisations ou les certificats de capacité ou d’aptitude
 délivrés par les cantons non concordataires (art. 10 al. 3 et 10a du
 concordat) ;
@@ -96,40 +93,38 @@ communiquer à celles-là tout fait pouvant entraîner le retrait d’une
 autorisation ainsi que toute autre décision prise à l’encontre d’une
 personne soumise au concordat (art. 14 al. 1 du concordat) ;
 f) recevoir les communications des entreprises de sécurité (art. 11 du
-concordat) et des autorités judiciaires (art. 11a du concordat) ;
+concordat) et des autorités cantonales (art. 11a du concordat) ;
 g) organiser le test d’aptitude pour les chiens et les maîtres chiens ;
+h) contrôler l’application du concordat, notamment en vérifiant si les
+personnes soumises au concordat sont autorisées.
+
 2
 
 Entreprises de sécurité – A
 
 559.61
 
-h) contrôler l’application du concordat, notamment en vérifiant si les
-personnes soumises au concordat sont autorisées.
 3 Elle prend en outre toutes les décisions et les mesures qui ne sont pas
+
 attribuées par le présent arrêté à une autre autorité.
+
 II. Personnel de surveillance d’établissements publics
 Art. 6
-1 Les personnes chargées du maintien de l’ordre dans les établissements
-
-publics, notamment dans les dancings et les restaurants de nuit, ne peuvent
-exercer cette tâche que si l’exploitant a obtenu, en application du présent
-arrêté, une autorisation d’engager ce personnel conformément à l’article 9
-al. 1 du concordat.
-2 Les dispositions des articles 10a, 10b, 11 al. 1, 12 al. 1, 1re phr., al. 2 et al.
-4, 13, 15, 16 et 22 du concordat s’appliquent par analogie.
-Art. 7
 …
+Art. 7
 
 Utilisation de chiens
 
+…
 III. Procédure d’autorisation
 Art. 8
+
 Généralités
+
 Les demandes d’autorisations d’exploiter, d’engager du personnel,
 d’exercer et d’utiliser un chien doivent être adressées à la Police cantonale
-par l’entreprise de sécurité ou par l’exploitant de l’établissement public, au
-moyen de la formule prévue à cet effet.
+par l’entreprise de sécurité ou par l’exploitant de l’établissement public ou
+du commerce, au moyen de la formule prévue à cet effet.
 Art. 9 et 10
 …
 Art. 11
@@ -141,41 +136,44 @@ année.
 3 Le contenu, le barème et les conditions de réussite de l’examen sont réglés
 par une directive de la Commission concordataire (art. 8 al. 2 du
 concordat).
-
-3
-
-Entreprises de sécurité – A
-
 Art. 12
-
-559.61
 
 Renouvellement des autorisations
 
 1 Les requêtes de renouvellement d’autorisations doivent être adressées à la
 
 Police cantonale par l’entreprise de sécurité ou par l’exploitant de
-l’établissement public, au moyen de la formule prévue à cet effet.
-2 La demande de renouvellement doit être présentée à l’autorité compétente
-au moins quatre mois avant l’échéance de l’autorisation.
+l’établissement public ou du commerce, au moyen de la formule prévue à
+cet effet.
+2 La demande de renouvellement doit être présentée à la Police cantonale au
+moins deux mois avant la date d’échéance de l’autorisation (art. 12a al. 2
+du concordat).
+
+3
+
+Entreprises de sécurité – A
+
+559.61
+
 3 La Police cantonale détermine si et pour quelle matière l’examen doit être
+
 à nouveau effectué par les chefs d’entreprises et de succursales.
+
 Art. 13
 
 Traitement des données concernant les personnes soumises au
 concordat
 1 La Police cantonale tient le fichier des entreprises, des succursales
 d’entreprises et de leurs représentants ainsi que des agents de sécurité et des
-surveillants d’établissements publics titulaires d’une autorisation délivrée
-par le canton. Le fichier des entreprises de sécurité et des succursales
-d’entreprises est publié sur le site Internet de la Police cantonale.
-2 La Police cantonale communique régulièrement à la Commission
-concordataire concernant les entreprises de sécurité (CES) la liste des
-personnes soumises au concordat et autorisées dans le canton qui ont fait
-l’objet de mesures administratives au sens de l’article 13 du concordat ;
-l’accès à ces données peut être accordé au moyen d’une procédure d’appel.
+surveillants d’établissements publics ou de commerces titulaires d’une
+autorisation délivrée par le canton. Le fichier des entreprises de sécurité et
+des succursales d’entreprises est publié sur le site Internet de la Police
+cantonale.
+2…
 3 Les dispositions de la loi sur la protection des données s’appliquent pour
+
 le surplus.
+
 IV. Emoluments et voies de droit
 Art. 14
 
@@ -186,8 +184,9 @@ Emoluments
 a) octroi, renouvellement, refus ou retrait d’autorisations
 d’exploiter ou d’engager un chef de succursale
 b) octroi, renouvellement, refus ou retrait de l’autorisation
-d’engager un agent de sécurité ou de l’autorisation
-d’exercer
+d’engager un agent de sécurité, un surveillant
+d’établissement public ou de commerce, ou de
+l’autorisation d’exercer
 c) reconnaissance d’autorisations ou de certificats de
 capacité émanant d’autres cantons non concordataires
 (sous réserve de l’application de la loi fédérale sur le
@@ -203,34 +202,62 @@ Fr.
 
 200 à 300.–
 100.–
+
+e) examens
+–
+
+1 partie
+
+200.–
+
+–
+
+2 parties
+
+400.–
+
+–
+
+3 parties
+
+500.–
+
+f) avertissements ou suspensions d’autorisations
+–
+
+chef d’entreprise ou chef d’établissement en cause
+
+200 à 500.–
+
+–
+
+agent ou surveillant en cause
+
+200 à 300.–
 4
 
 Entreprises de sécurité – A
 
-559.61
-
-e) examens
-– 1 partie
-200.–
-– 2 parties
-400.–
-– 3 parties
-500.–
-f) avertissements ou suspensions d’autorisations
-– chefs d’entreprises en cause
-200 à 500.–
-– agents en cause
-200 à 300.–
 g) octroi, renouvellement, refus ou retrait de l’autorisation
 d’utiliser un chien
+
+559.61
 50 à 100.–
+
 h) test d’aptitude pour les chiens et maîtres chiens
+
 300.–
+
 i) approbation ou refus des matériels utilisés
+
 100.–
+
+j) duplicata d’une carte de légitimation
+20.–
 2 Le montant de l’émolument est fixé en tenant compte de l’importance du
 travail et des frais.
 3 Les préavis négatifs non suivis de décisions sont facturés 100 francs.
+
 Art. 15
 
 Voies de droit
@@ -249,9 +276,3 @@ Art. 17
 imprimé en livrets.
 
 5
-
-Entreprises de sécurité – A
-
-559.61
-
-6
