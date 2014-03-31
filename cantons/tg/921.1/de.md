@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "921.1"
 title: "Waldgesetz"
 lang: "de"
-version: "2012-04-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/921.1/versions/715/show_as_json"
+version: "2014-04-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/921.1/versions/2308/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18335"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Waldgesetz
 
-vom 14.09.1994 (Stand 01.04.2012)
+(TG WaldG)
+
+vom 14.09.1994 (Stand 01.04.2014)
 
 # 1. Geltungsbereich
 
@@ -55,7 +57,7 @@ vom 14.09.1994 (Stand 01.04.2012)
 
 <sup>4</sup> Der Regierungsrat erlässt Rahmenvorschriften über Anstellung und Besoldung der Revierförster und Revierförsterinnen.
 
-<sup>5</sup> Die Körperschaft schliesst mit dem Kanton Leistungsvereinbarungen gemäss den §§ 31 und 33 ab. \*
+<sup>5</sup> Die Körperschaft schliesst mit dem Kanton Leistungsvereinbarungen gemäss § 31 und § 33 ab. \*
 
 ###### § 6 Staatsforstbetrieb
 
@@ -91,15 +93,15 @@ vom 14.09.1994 (Stand 01.04.2012)
 
 <sup>2</sup> Der Regierungsrat verwendet die Mittel des Fonds für Walderhaltungsmassnahmen. Er kann diese Befugnis an das Departement delegieren.
 
-###### § 11 Abgrenzung von Wald und Bauzonen
+###### § 11 Abgrenzung von Wald und Nutzungszonen \*
 
-<sup>1</sup> Waldfeststellungen zur Abgrenzung von Wald und Bauzonen werden durch den Kanton in Form von Plänen erlassen. Sind nur wenige Grundstücke innerhalb der Bauzone betroffen, können nach Anhörung der Gemeinde und der Grundeigentümer Einzelentscheide erlassen werden. \*
+<sup>1</sup> Waldfeststellungen zur Abgrenzung von Wald und Nutzungszonen werden durch den Kanton in Form von Plänen erlassen. Sind nur wenige Grundeigentümer betroffen, können nach Anhörung der Gemeinde und der Grundeigentümer Einzelentscheide erlassen werden. \*
 
-<sup>2</sup> Die Pläne sind in den Gemeinden während 20 Tagen öffentlich aufzulegen. Der Kanton sorgt für die Koordination mit Planauflagen der Gemeinden. \*
+<sup>2</sup> Die Pläne sind in den Gemeinden während 20 Tagen öffentlich aufzulegen. Die Auflagefrist kann auf maximal 30 Tage verlängert werden, um die Koordination mit anderen Verfahren sicherzustellen. Der Kanton sorgt für die Koordination mit Planauflagen der Gemeinden. \*
 
 <sup>3</sup> Wer durch die Pläne berührt ist und ein schutzwürdiges Interesse hat, kann während der Auflagefrist bei der zuständigen kantonalen Behörde schriftlich Einsprache erheben. Die Einsprache ist zu begründen.
 
-<sup>4</sup> Die Gemeinden sind verpflichtet, die gemäss Absatz 1 festgelegten Waldgrenzen in ihren Nutzungsplänen einzutragen.
+<sup>4</sup> Die Gemeinden sind verpflichtet, die gemäss Abs. 1 festgelegten Waldgrenzen in ihren Nutzungsplänen einzutragen.
 
 ###### § 12 Zugänglichkeit des Waldes
 
@@ -127,7 +129,7 @@ vom 14.09.1994 (Stand 01.04.2012)
 
 <sup>1</sup> Bewilligungen für Bauten oder Anlagen im Wald dürfen nur mit Zustimmung des Kantons erteilt werden.
 
-<sup>2</sup> Für nicht-forstliche Bauten oder Anlagen darf die Zustimmung nur erteilt werden, sofern das Gefüge des Waldbestandes nicht beeinträchtigt wird und die Rodungsvoraussetzungen nach Artikel 5 des Bundesgesetzes[^3] sinngemäss erfüllt sind.
+<sup>2</sup> Für nicht-forstliche Bauten oder Anlagen darf die Zustimmung nur erteilt werden, sofern das Gefüge des Waldbestandes nicht beeinträchtigt wird und die Rodungsvoraussetzungen nach Art. 5 des Bundesgesetzes[^3] sinngemäss erfüllt sind.
 
 <sup>3</sup> Der Regierungsrat regelt, unter welchen Voraussetzungen der Erstellung von einfachen, offenen und der Allgemeinheit dienenden Erholungseinrichtungen im Wald zugestimmt werden kann.
 
@@ -207,7 +209,7 @@ vom 14.09.1994 (Stand 01.04.2012)
 
 <sup>2</sup> Der Regierungsrat erlässt Vorschriften über die Äufnung des Fonds und die Verwendung der Mittel.
 
-<sup>3</sup> Forstbetriebe von Vereinen, Stiftungen oder anderen juristischen Personen können nach Zustimmung des Kantons einen Ausgleichsfonds führen, sofern sie das Flächenerfordernis nach Absatz 1 erfüllen und die Vorschriften gemäss Absatz 2 einhalten.
+<sup>3</sup> Forstbetriebe von Vereinen, Stiftungen oder anderen juristischen Personen können nach Zustimmung des Kantons einen Ausgleichsfonds führen, sofern sie das Flächenerfordernis nach Abs. 1 erfüllen und die Vorschriften gemäss Abs. 2 einhalten.
 
 ###### § 27 Wildschäden
 
@@ -227,7 +229,7 @@ vom 14.09.1994 (Stand 01.04.2012)
 
 <sup>1</sup> Der Kanton sorgt für die Erhebungen, die der Forstdienst benötigt.
 
-<sup>2</sup> Die Bestimmungen von Artikel 33 des Bundesgesetzes[^5] sind sinngemäss anwendbar.
+<sup>2</sup> Die Bestimmungen von Art. 33 des Bundesgesetzes[^5] sind sinngemäss anwendbar.
 
 ###### § 30 Verwendung von Holz
 
@@ -271,7 +273,7 @@ vom 14.09.1994 (Stand 01.04.2012)
 
 ###### § 35 Höhe
 
-<sup>1</sup> Der Regierungsrat legt den Rahmen für Beiträge gemäss den §§ 31 bis 33 fest.
+<sup>1</sup> Der Regierungsrat legt den Rahmen für Beiträge gemäss § 31 bis § 33 fest.
 
 # 7. Strafbestimmungen \*
 
@@ -279,7 +281,7 @@ vom 14.09.1994 (Stand 01.04.2012)
 
 ###### § 37 \* Strafbestimmung
 
-<sup>1</sup> Wer gegen das Verbot nach § 13a verstösst, wird mit Busse bis zu 20 000.– Franken bestraft.
+<sup>1</sup> Wer gegen das Verbot nach § 13a verstösst, wird mit Busse bis zu Fr. 20'000 bestraft.
 
 # 8. Übergangs- und Schlussbestimmungen \*
 
@@ -289,7 +291,7 @@ vom 14.09.1994 (Stand 01.04.2012)
 
 ###### § 39 Bildung von betrieblichen Ausgleichsfonds
 
-<sup>1</sup> Forstbetriebe gemäss § 26 Absatz 1 haben innert fünf Jahren nach Inkrafttreten dieses Gesetzes die bisherigen Forstreservekassen aufzulösen und mit den frei werdenden Mitteln einen betrieblichen Ausgleichsfonds zu bilden.
+<sup>1</sup> Forstbetriebe gemäss § 26 Abs. 1 haben innert fünf Jahren nach Inkrafttreten dieses Gesetzes die bisherigen Forstreservekassen aufzulösen und mit den frei werdenden Mitteln einen betrieblichen Ausgleichsfonds zu bilden.
 
 ###### § 40 Hängige Verfahren
 
@@ -309,8 +311,11 @@ ABl. 38/1994
 | § 3 Abs. 1 | 23.11.2011 | 01.04.2012 | geändert | 48/2011 |
 | § 4 Abs. 1 | 23.11.2011 | 01.04.2012 | geändert | 48/2011 |
 | § 5 Abs. 5 | 25.04.2007 | 01.01.2008 | eingefügt | 18/2007 |
+| § 11 | 20.11.2013 | 01.04.2014 | Titel geändert | 48/2013 |
 | § 11 Abs. 1 | 25.04.2007 | 01.01.2008 | geändert | 18/2007 |
+| § 11 Abs. 1 | 20.11.2013 | 01.04.2014 | geändert | 48/2013 |
 | § 11 Abs. 2 | 16.08.2006 | 01.01.2007 | geändert | 34/2006 |
+| § 11 Abs. 2 | 20.11.2013 | 01.04.2014 | geändert | 48/2013 |
 | § 13a | 23.11.2011 | 01.04.2012 | eingefügt | 48/2011 |
 | § 14 Abs. 2 | 25.04.2007 | 01.01.2008 | geändert | 18/2007 |
 | § 20 Abs. 2 | 25.04.2007 | 01.01.2008 | geändert | 18/2007 |
@@ -326,10 +331,10 @@ ABl. 38/1994
 | § 37 | 23.11.2011 | 01.04.2012 | geändert | 48/2011 |
 | Titel 8. | 23.11.2011 | 01.04.2012 | eingefügt | 48/2011 |
 
-[^1]: 210.1
+[^1]: RB 210.1
 [^2]: SR 921.0
 [^3]: SR 921.0
-[^4]: 700 ff.
+[^4]: RB 700 ff.
 [^5]: SR 921.0
 [^6]: Änderung und Aufhebung bisherigen Rechtes, ABl. 1994, Seite 1833.
-[^7]: §§ 16 und 18 - 22 vom Bund genehmigt am 31. August 1995, in Kraft gesetzt auf den 1. April 1996.
+[^7]: § 16 und § 18 bis § 22 vom Bund genehmigt am 31. August 1995, in Kraft gesetzt auf den 1. April 1996.
