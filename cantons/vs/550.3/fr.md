@@ -1,516 +1,1791 @@
 ---
 jurisdiction: "VS"
 number: "550.3"
-title: "Gesetz betreffend den Beitritt des Kantons Wallis zum Konkordat über die Sicherheitsunternehmen"
+title: "Konkordat über die Sicherheitsunternehmen"
 lang: "fr"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/97355/fr"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/244495/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19136"
 format: "pdf"
 ---
 
 550.3
--1-
 
-Loi
-concernant l'adhésion du canton du Valais au
-concordat sur les entreprises de sécurité
-du 11 février 1998
-Le Grand Conseil du canton du Valais
-vu les articles 7, alinéa 2, et 102, chiffre 7 de la Constitution fédérale;
-vu les articles 31, alinéa 1, chiffre 2, et 42, alinéa 1 de la Constitution
-cantonale;
-sur la proposition du Conseil d'Etat,
-ordonne:
-Article premier
-Le canton du Valais adhère au concordat du 18 octobre 1996 sur les
-entreprises de sécurité, concordat approuvé par le Conseil fédéral le 17
-décembre 1996 et dont le texte est reproduit au pied de la présente loi.
-Art. 2
-Le Conseil d'Etat édictera toutes prescriptions utiles en vue de l'exécution de
-la présente loi. Celle-ci sera communiquée au Conseil fédéral pour valoir
-adhésion du canton du Valais au concordat.
-Art. 3
+Concordat sur les entreprises de sécurité1)
+du 18.10.1996 (état 01.04.2014)
+
+Les cantons de Fribourg, Vaud, Valais, Neuchâtel, Genève et Jura,
+considérant la nécessité de se doter d'une législation commune dans le domaine des entreprises de sécurité,
+conviennent du présent concordat sur les entreprises de sécurité (ci-après le
+concordat) exerçant leurs activités dans les cantons romands parties:
+
+1 Généralités
+Art. 1
 1
-La présente loi est soumise au référendum facultatif.
+
+Sont parties au concordat les cantons qui déclarent leur adhésion.
+
+Art. 2 *
+1
+
+Buts
+
+Le présent concordat a pour buts:
+
+a)
+b)
 2
-Le Conseil d'Etat fixe l'entrée en vigueur1 .
-Ainsi adopté en deuxièmes débats en séance du Grand Conseil à Sion, le 11
-février 1998.
-Le président du Grand Conseil: Daniel Perruchoud
-Les secrétaires: Grégoire Dayer, Hans-Peter Constantin
-Intitulé et modifications
-L concernant l'adhésion du canton du
-Valais au concordat sur les entreprises de
-sécurité
+
+Parties
+
+de fixer des règles communes régissant l'activité des entreprises de
+sécurité et de leurs agents;
+d'assurer la validité intercantonale des autorisations accordées par les
+cantons.
+
+L'article 5 est réservé.
+
+Art. 3
+
+Réserve des législations fédérale et cantonale
+
+Sont réservées les dispositions fédérales ainsi que les prescriptions plus rigoureuses édictées par un canton concordataire pour les entreprises dont le
+siège ou la succursale est sis sur son territoire ou pour les agents de ces entreprises qui y pratiquent.
 1
-Concordat du 3 juillet 2003: n.: art. 10a, 10b,
-11b, 14a, 15a; n.t.: art. 5 - 16, 18, 22, 28
-a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
-Publication
-RO/VS 1999, 3
+Adhésion par le canton du Valais le 11.02.1998. Entrée en vigueur le 01.10.1999.
+* Tableaux des modifications à la fin du document
+1)
 
-Entrée en
-vigueur
-1.10.1999
-
-BO No 7/2004
-
-1.7.2004
+1
 
 550.3
--2-
+2 Champ d'application
+Art. 4 *
 
-Concordat sur les entreprises de sécurité
-du 18 octobre 1996
-Les cantons de Fribourg, Vaud, Valais, Neuchâtel, Genève et Jura,
-considérant la nécessité de se doter d'une législation commune dans le
-domaine des entreprises de sécurité,
-conviennent du présent concordat sur les entreprises de sécurité (ci-après le
-concordat) exerçant leurs activités dans les cantons romands parties.
-
-Chapitre 1: Généralités
-Article premier
-Parties
-Le présent concordat a pour buts:
-Art. 2
-Buts
-a) de fixer des règles communes régissant l'activité des entreprises de sécurité
-et de leurs agents;
-b) d'assurer la validité intercantonale des autorisations accordées par les
-cantons.
-Art. 3
-Réserve des législations fédérale et cantonale
-Sont réservées les dispositions fédérales ainsi que les prescriptions plus
-rigoureuses édictées par un canton concordataire pour les entreprises dont le
-siège ou la succursale est sis sur son territoire ou pour les agents de ces
-entreprises qui y pratiquent.
-
-Chapitre 2: Champ d'application
-Art. 4
 En général
-Le présent concordat régit les activités suivantes exercées à titre principal ou
-accessoire soit par du personnel soit au moyen d'installations adéquates:
-a) la surveillance ou la garde de biens mobiliers ou immobiliers;
-b) la protection des personnes;
-c) le transport de sécurité de biens ou de valeurs.
-Art. 5 1
 
-Exceptions
-
+Le présent concordat régit les activités suivantes, exercées, sur le domaine
+public ou sur le domaine privé, à titre principal ou accessoire, rémunérées
+ou non, soit par du personnel, soit au moyen d'installations adéquates (notamment centrales d'alarmes):
 1
 
-Les tâches de protection et de surveillance exercées par le personnel engagé
-par une personne physique ou morale au seul profit de celle-ci n’entrent pas
-dans le champ d’application du présent concordat. Il en va de même pour les
-tâches exercées par les membres de la personne morale elle-même.
+a)
+b)
+c)
+
+la surveillance ou la garde de biens mobiliers ou immobiliers;
+la protection des personnes;
+le transport de sécurité de biens ou de valeurs.
+
+Il ne régit que les activités pratiquées par des entreprises de sécurité pour
+des tiers, sous contrat de mandat. L'article 5 est réservé.
 2
-Les cantons sont compétents pour soumettre au présent concordat les
-activités visées à l’alinéa 1.
-Art. 6 1
+
+Art. 5 *
+
+Extension
+
+Par extension, sont soumises au présent concordat les tâches de protection et de surveillance exercées, sous contrat de travail, par les employés
+engagés par un employeur (personne physique ou morale), dans les établissements publics et les commerces. La Commission concordataire précise
+les endroits concernés.
+1
+
+Les employeurs visés par l'alinéa 1 doivent obtenir une autorisation d'engager du personnel conformément aux articles 9 et 10a par le canton où l'activité s'exerce. Les dispositions des articles 10a, 10b, 11 al. 1, 11a, 12, 12a
+al. 1, 2 et 3, 13, 14, 14a, 15, 15a, 16 al. 1 et 2, 17, 18, 22, 23 et 24 s'ap pliquent par analogie aux employeurs et aux employés visés par le présent
+article.
+2
+
+3
+
+Les cantons sont en outre compétents pour soumettre au concordat:
+
+a)
+
+b)
+
+2
+
+La protection et la surveillance exercée, sous contrat de travail, par les
+employés engagés par un employeur dans des stades ou des autres
+lieux où sont exercées des activités sportives;
+La recherche de renseignements effectuée sous contrat de mandat
+(recherche de renseignements commerciaux ou privés).
+
+550.3
+Art. 6
+1
+
 Définitions
+
 Au sens du présent concordat, on entend par:
 
-550.3
--3a) entreprise de sécurité, toute entreprise, quelle qu'en soit la forme juridique,
-employant ou non du personnel, et exerçant une activité soumise au
-présent concordat;
-b) agent de sécurité, toute personne physique chargée, comme membre d'une
-entreprise de sécurité, d'assurer des activités de surveillance, de protection
-ou des transports de sécurité;
-c) chef de succursale, la personne responsable d’un secteur d’activité
+a) * entreprise de sécurité: toute entreprise, qu’elle qu’en soit la forme juridique (entreprise individuelle, personne morale, …), employant ou non
+du personnel et pratiquant sous contrat de mandat des activités soumises au présent concordat;
+abis) * responsable d’entreprise: celui qui, à titre individuel ou comme responsable désigné par une personne morale, exploite une entreprise de sécurité, en la forme commerciale ou non. Le responsable doit avoir les
+pouvoirs de représenter et d’engager l’entreprise auprès des agents
+de sécurité, des clients et des autorités. La Commission concordataire
+précise les exigences en la matière;
+b) * agent de sécurité: toute personne physique chargée, à titre principal
+ou accessoire, d’une façon rémunérée ou non, employée comme
+membre d’une entreprise de sécurité, d’assurer des activités de surveillance ou de protection ou des transports de sécurité;
+c) * chef de succursale: la personne responsable d’un secteur d’activité
 géographiquement décentralisé de l’entreprise de sécurité, pour autant
-qu’elle dispose de compétences étendues dans la direction dudit secteur et
-dans la conduite des collaborateurs qui lui sont subordonnés.
+qu’elle dispose de compétences étendues dans la direction dudit secteur et dans la conduite des collaborateurs qui lui sont subordonnés.
 
-Chapitre 3: Autorisation
-Art. 7 1
+3 Autorisation
+Art. 7
+1
 
 Principes
 
-1
+Une autorisation préalable est nécessaire pour: *
 
-Une autorisation est nécessaire pour:
-a) exploiter une entreprise de sécurité ou une succursale de celle-ci dans les
-cantons concordataires et engager du personnel à cet effet;
-b) exercer, sur le territoire des cantons concordataires, une activité visée à
-l'article 4 du présent concordat;
-c) utiliser un chien pour l’exécution d’activités régies par le présent
+a)
+b)
+c) *
+
+exploiter une entreprise de sécurité ou une succursale de celle-ci dans
+les cantons concordataires et engager du personnel à cet effet;
+exercer, sur le territoire des cantons concordataires, une activité visée
+à l'article 4 du présent concordat;
+utiliser un chien pour l’exécution d’activités régies par le présent
 concordat.
-2
+
 Elle est délivrée par l’autorité compétente du canton où l’entreprise a son
 siège ou, dans le cas de l’article 10, par l’autorité du canton où l’activité
-s’exerce ou, si plusieurs cantons sont concernés, par l’autorité compétente du
-canton qui assume le secrétariat de la Commission concordataire.
-3
-L’entreprise constituée en personne morale doit désigner un responsable
-auquel elle confère les pouvoirs pour la représenter et l’engager auprès des
-tiers. Celui-ci doit être en situation de pouvoir exercer ses responsabilités.
-Art. 8 1
-1
-
-Conditions: a) autorisation d'exploiter
-
-L'autorisation d'exploiter ne peut être accordée que si le responsable:
-a) est de nationalité suisse, ressortissant d’un Etat membre de l’Union
-européenne ou de l’Association européenne de libre-échange ou, pour les
-ressortissants d’autres Etats étrangers, titulaire d’un permis
-d’établissement;
-b) a l'exercice des droits civils;
-c) est solvable ou ne fait pas l’objet d’actes de défaut de biens définitifs;
-d) offre, par ses antécédents, par son caractère et son comportement, toute
-garantie d’honorabilité concernant la sphère d’activité envisagée. La
-Commission concordataire édicte des directives à cet égard;
-e) est assuré en responsabilité civile à concurrence d'un montant de
-couverture de trois millions de francs au minimum;
-f) a subi avec succès l’examen portant sur la connaissance de la législation
-applicable en la matière.
+s’exerce ou, si plusieurs cantons sont concernés, par l’autorité compétente
+du canton qui assume le secrétariat de la Commission concordataire. *
 2
-L'examen est organisé par le canton de siège de l'entreprise ou de sa
-succursale. Ses modalités sont réglées par la commission concordataire.
+
+L'autorité compétente peut exiger en tout temps que l'entreprise de sécurité s'inscrive au Registre du commerce. *
+2bis
+
+3
 
 550.3
--4Art. 9
-
-1
-
-b) autorisation d'engager du personnel
-
-1
-
-L'autorisation d'engager du personnel n'est accordée que si l'agent de sécurité
-ou le chef de succursale:
-a) est de nationalité suisse, ressortissant d’un Etat membre de l’Union
-européenne ou de l’Association européenne de libre-échange ou, pour les
-ressortissants d’autres Etats étrangers, titulaire d’un permis d’établissement
-ou d’un permis de séjour depuis deux ans au moins;
-b) a l'exercice des droits civils;
-c) offre, par ses antécédents, par son caractère et son comportement, toute
-garantie d’honorabilité concernant la sphère d’activité envisagée. La
-Commission concordataire édicte des directives à cet égard;
-d) est solvable ou ne fait pas l’objet d’actes de défaut de biens définitifs.
-2
-En outre, le chef de succursale doit avoir subi avec succès l’examen prévu à
-l’article 8 alinéa 1 lettre f.
-Art. 10 1
-
-c) autorisation d'exercer
-
-1
-
-Les responsables et les agents des entreprises de sécurité qui n’ont ni siège ni
-succursale dans l’un des cantons concordataires ne peuvent y exercer une
-activité qu’après autorisation délivrée aux conditions de l’article 9 du présent
-concordat.
-2
-La demande est présentée par l'entreprise de sécurité.
+L'entreprise constituée en personne morale doit désigner un responsable
+auquel elle confère les pouvoirs pour la représenter. Ce responsable doit
+être en situation de pouvoir exercer ses responsabilités et avoir la signature
+sociale individuelle; une signature collective à deux est possible, pour autant
+qu'une signature individuelle n'existe pas. *
 3
+
+Art. 8
+
+Conditions
+a) Autorisation d'exploiter
+
+L'autorisation d'exploiter ne peut être accordée à l'entreprise de sécurité
+que si le responsable: *
+1
+
+a) * est de nationalité suisse, ressortissant d’un Etat membre de l’Union
+européenne ou de l’Association européenne de libre-échange ou, pour
+les ressortissants d’autres Etats étrangers, titulaire d’un permis d’établissement;
+b)
+a l’exercice des droits civils;
+c) * est solvable ou ne fait pas l’objet d’actes de défaut de biens définitifs;
+d) * offre, par ses antécédents, par son caractère et son comportement,
+toute garantie d’honorabilité concernant la sphère d’activité envisagée.
+La Commission concordataire édicte une directive fixant les exigences
+à cet égard; elle tient essentiellement compte de la gravité des actes
+commis précédemment à la requête d’autorisation, des circonstances
+subjectives de ces actes et du temps écoulé depuis ceux-ci;
+e) * …
+f) * a subi avec succès l’examen de responsable d’entreprise portant sur
+la connaissance de la législation applicable en la matière.
+1bis
+
+a)
+b)
+
+c)
+
+En outre, elle ne peut être accordée que si l'entreprise de sécurité: *
+n'est pas en faillite;
+offre toute garantie concernant le respect, par ses organes, des dispositions concordataires et des dispositions du droit fédéral applicables à
+l'entreprise et à ses agents (cf. art. 15 à 21);
+est assurée en responsabilité civile, à concurrence d'un montant de
+couverture de 5 millions de francs au minimum.
+
+L'examen est organisé par le canton de siège de l'entreprise ou de sa succursale. Son contenu et ses modalités sont fixés par une directive de la
+commission concordataire. *
+2
+
+4
+
+550.3
+Art. 9
+
+b) Autorisation d'engager du personnel
+
+L’autorisation d’engager du personnel n’est accordée que si l’agent de sécurité ou le chef de succursale:
+1
+
+a) * est de nationalité suisse, ressortissant d’un Etat membre de l’Union
+européenne ou de l’Association européenne de libre-échange ou, pour
+les ressortissants d’autres Etats étrangers, titulaire d’un permis d’établissement ou d’un permis de séjour depuis deux ans au moins;
+b)
+a l’exercice des droits civils;
+c) * est solvable ou ne fait pas l’objet d’actes de défaut de biens définitifs;
+d) * offre, par ses antécédents, par son caractère et son comportement,
+toute garantie d’honorabilité concernant la sphère d’activité envisagée.
+La Commission concordataire édicte une directive à cet égard (cf. art.
+8 al. 1 let. d, 2e phr.).
+En outre, le chef de succursale doit avoir subi avec succès l’examen prévu
+à l’article 8 al. 1 let. f. *
+2
+
+Art. 10
+
+c) Autorisation d'exercer
+
+Les agents des entreprises de sécurité qui n'ont ni siège ni succursale
+dans l'un des cantons concordataires ne peuvent y exercer une activité
+qu'après autorisation délivrée aux conditions des articles 9 et 10a du présent
+concordat. Si l'entreprise pratique en tout ou en majeure partie dans les cantons concordataires, le chef de l'entreprise, ou un responsable désigné par
+celui-ci, doit en outre remplir les conditions prévues par l'article 8 al. 1 du
+présent concordat. *
+1
+
+2
+
+La demande est présentée par l'entreprise de sécurité.
+
 L’autorité compétente examine l’équivalence des autorisations qui ne sont
 pas délivrées par les cantons concordataires. Elle détermine, sur le vu des
-attestations produites, si les requérants doivent à nouveau démontrer la
-réalisation des conditions personnelles des autorisations.
-Art. 10a 1 d) Autorisation d’utiliser un chien
-1
-
-Les agents de sécurité qui utilisent des chiens pour l’exécution des activités
-régies par le concordat doivent être au bénéfice d’une autorisation délivrée à
-cet effet.
-2
-L’autorisation n’est accordée que si, par un test d’aptitudes, il est démontré
-que:
-a) le maître-chien est apte à conduire son chien;
-b) le chien utilisé est formé à exercer les activités régies par le concordat.
+attestations produites, si les requérants doivent à nouveau démontrer la réalisation des conditions personnelles des autorisations. Les modalités de la
+reconnaissance sont fixées par une directive de la Commission concordataire. *
 3
-Le test d’aptitudes est organisé par le canton de siège de l’entreprise ou de sa
-succursale. Ses modalités sont réglées par la Commission concordataire.
-4
-L’autorité compétente examine l’équivalence des éventuelles attestations
-d’aptitudes ou autorisations déjà délivrées au maître-chien. Elle détermine, sur
-le vu des attestations produites, si les requérants doivent à nouveau passer, en
-tout ou en partie, le test d’aptitudes.
-Art. 10b 1 Procédure
+
+Art. 10a * d) Autorisation d’utiliser un chien
+Les agents de sécurité qui utilisent des chiens pour l’exécution des activités régies par le concordat doivent être au bénéfice d’une autorisation délivrée à cet effet. L’autorisation est valable deux ans ; elle est renouvelable
+sur demande du titulaire. *
 1
 
-Les entreprises de sécurité, les chefs de succursales et les agents de sécurité
-sont tenus de collaborer à l’établissement des faits.
-2
-Les entreprises de sécurité produisent, à l’appui de leur requête d’engager du
-personnel, une attestation, émanant de la personne concernée, selon laquelle
+5
 
 550.3
--5cette dernière consent à ce que l’autorité compétente fasse si nécessaire état,
-dans la décision, de données ressortant des dossiers de police. A ce défaut,
-l’autorité compétente n’entre pas en matière.
+L’autorisation n’est accordée que si, par un test d’aptitudes, il est démontré
+que:
+2
+
+a)
+b)
+
+le maître-chien est apte à conduire son chien;
+le chien utilisé est formé à exercer les activités régies par le concordat.
+
+Le test d’aptitudes est organisé par le canton de siège de l’entreprise ou de
+sa succursale. Le contenu et les modalités de ce test sont fixés par une directive de la Commission concordataire. *
 3
-Les documents produits à l’appui des requêtes ne doivent pas dater, lors de
-leur production, de plus de trois mois. Les requérants étrangers produisent les
-documents et les attestations nécessaires délivrées par l’autorité compétente du
-pays d’origine ou de provenance.
+
+L’autorité compétente examine l’équivalence des éventuelles attestations
+d’aptitudes ou autorisations déjà délivrées au maître-chien. Elle détermine,
+sur le vu des attestations produites, si les requérants doivent à nouveau
+passer, en tout ou en partie, le test d’aptitudes.
 4
-L’autorité compétente peut suspendre la procédure si la décision dépend de
-l’issue d’une procédure pénale concernant le requérant.
-Art. 11 1
 
-Communications a) des entreprises de sécurité
-
+Art. 10b * Procédure
+Les entreprises de sécurité, les chefs de succursales et les agents de sécurité sont tenus de collaborer à l’établissement des faits.
 1
+
+Les entreprises de sécurité produisent, à l’appui de leur requête d’engager
+du personnel, une attestation, émanant de la personne concernée, selon laquelle cette dernière consent à ce que l’autorité compétente fasse si nécessaire état, dans la décision, de données ressortant des dossiers de police. A
+ce défaut, l’autorité compétente n’entre pas en matière.
+2
+
+Les documents produits à l’appui des requêtes ne doivent pas dater, lors
+de leur production, de plus de trois mois. Les requérants étrangers produisent les documents et les attestations nécessaires délivrées par l’autorité
+compétente du pays d’origine ou de provenance.
+3
+
+L’autorité compétente peut suspendre la procédure si la décision dépend
+de l’issue d’une procédure pénale concernant le requérant.
+4
+
+Elle peut exiger le paiement des émoluments préalablement au traitement
+de la requête d’autorisation. *
+5
+
+Art. 11
+
+Communications
+a) Des entreprises de sécurité *
 
 Les entreprises de sécurité communiquent immédiatement aux autorités
-cantonales compétentes toute modification de l'état de leur personnel ainsi que
-tout fait pouvant justifier le retrait d'une autorisation.
-2
-L'exploitation d'une succursale dans un canton concordataire doit être
-annoncée à l'autorité du canton où elle se situe.
-Art. 11a 1 b) des autorités cantonales
+cantonales compétentes: *
 1
 
-Les autorités judiciaires des cantons concordataires communiquent aux
-autorités cantonales compétentes, sous une forme appropriée, les décisions et
-jugements pénaux rendus, ainsi que toute information sur la procédure pénale
-en cours concernant les personnes soumises au présent concordat.
+a) * la cessation d'activité des responsables d'entreprises, des chefs de
+succursales et des agents de sécurité;
+b) * la perte, le vol, la destruction ou la détérioration des cartes de légitimation;
+6
+
+550.3
+c) * tout fait pouvant justifier une mesure administrative;
+d) * toute modification de leurs coordonnées et de leur organisation.
+L'exploitation d'une succursale dans un canton concordataire doit être annoncée à l'autorité du canton où elle se situe.
 2
+
+Art. 11a * b) Des autorités cantonales
+Les autorités judiciaires des cantons concordataires communiquent aux
+autorités cantonales compétentes, sous une forme appropriée, les décisions
+et jugements pénaux rendus, ainsi que toute information sur la procédure
+pénale en cours concernant les personnes soumises au présent concordat.
+1
+
 Les autorités cantonales compétentes ont accès aux données de police,
-conservées par les polices des cantons concordataires, concernant les
-personnes soumises au présent concordat.
+conservées par les polices des cantons concordataires, concernant les personnes soumises au présent concordat.
+2
+
+Toutes les autres autorités doivent, sur requête des autorités compétentes, donner à celles-ci toutes les informations en leur possession, nécessaires pour l'application du présent concordat. *
+2bis
+
+Les données concernées sont celles dont l’autorité compétente a besoin
+pour l’accomplissement de sa tâche.
 3
-Les données concernées sont celles dont l’autorité compétente a besoin pour
-l’accomplissement de sa tâche.
-Art. 12 1
+
+Art. 11b * c) Des tiers
+Les tiers doivent, sur requête des autorités compétentes, donner à celles-ci
+toutes les informations en leur possession, nécessaires pour l’application du
+présent concordat.
+1
+
+Ils ne peuvent refuser de donner des renseignements que s'ils sont légalement dispensés de témoigner.
+2
+
+Art. 12 *
 
 Validité des décisions
+a) Généralités
 
+L'autorisation accordée par une autorité compétente est valable dans l'ensemble des cantons concordataires.
 1
 
-L’autorisation accordée par une autorité compétente est valable dans
-l’ensemble des cantons concordataires. Elle est valable quatre ans et
-renouvelable sur demande du titulaire.
+Les décisions de refus ou de retrait ainsi que les autres mesures prises par
+les autorités compétentes des cantons concordataires ont force de chose
+décidée ou jugée dans tous les cantons concordataires.
 2
-L’autorité compétente peut, s’il s’agit d’une manifestation déterminée,
-accorder pour les agents de sécurité une autorisation limitée dans le temps.
-Dans ce cas, aucune carte de légitimation n’est délivrée et un émolument
-réduit est perçu.
+
+L'autorité compétente peut assortir sa décision de charges destinées à assurer le respect de la législation concernant les entreprises de sécurité.
 3
-Les décisions de refus ou de retrait d’autorisations ainsi que les autres
-mesures prises par les autorités compétentes des cantons concordataires ont
-force de chose décidée ou jugée dans tous les cantons concordataires.
+
+7
+
+550.3
 4
-L’autorité compétente peut assortir sa décision de charges destinées à assurer
-le respect de la législation concernant les entreprises de sécurité.
-Art. 13 1
+
+…
+
+Art. 12a * b) Durée et renouvellement
+L'autorisation est en principe valable quatre ans; l'article 10a al. 1, 2 e phr.
+est réservé. L'autorité compétente peut prévoir une durée moins longue si
+les circonstances le justifient.
+1
+
+L'autorisation est renouvelable sur requête; celle-ci doit être déposée au
+moins deux mois avant la date d'échéance de l'autorisation. L'autorité compétente n'entre pas en matière si l'entreprise de sécurité a un arriéré d'émoluments.
+2
+
+L'autorité compétente peut, s'il s'agit d'une manifestation déterminée, accorder pour les agents de sécurité une autorisation limitée dans le temps.
+Dans ce cas, aucune carte de légitimation n'est délivrée et un émolument réduit est perçu. La requête doit être déposée au plus tard deux semaines
+avant la manifestation.
+3
+
+En cas de renouvellement d'une autorisation d'exploiter, le chef d'entreprise n'a pas à repasser l'examen concordataire, sauf si les circonstances
+démontrent que la personne autorisée ne maîtrise plus les connaissances
+requises; une décision spéciale est prise à cet égard par l'autorité compétente.
+4
+
+Art. 13 *
 1
 
 Mesures administratives
 
-L’autorité qui a accordé l’autorisation doit la retirer lorsque les conditions
-prévues aux articles 8, 9 et 10a ne sont plus remplies ou lorsque son titulaire
+L'autorité qui a accordé la décision doit la retirer: *
+
+a)
+b)
+c)
+
+lorsque les conditions de son octroi, prévues aux articles 8, 9, 10 et
+10a ne sont plus remplies;
+lorsque les charges y relatives, prévues à l'article 12 al. 3, ne sont plus
+remplies;
+lorsque l'autorisation cesse d'être utilisée ou lorsqu'il n'en est pas fait
+usage dans les six mois à compter de sa délivrance.
+
+Elle peut retirer l'autorisation lorsque son titulaire ou l'agent concerné
+contrevient aux dispositions du présent concordat, de ses directives d'application ou de la législation cantonale applicable.
+2
+
+3
+
+L'autorité peut également, dans les cas visés à l'alinéa 2:
+
+a)
+b)
+
+8
+
+prononcer un avertissement;
+suspendre l'autorisation pour une durée de un à six mois;
 
 550.3
--6contrevient gravement ou à de réitérées reprises aux dispositions du présent
-concordat ou de la législation cantonale d’application.
-2
-L'autorisation est en outre retirée lorsqu'elle cesse d'être utilisée ou lorsqu'il
-n'en est pas fait usage dans les six mois à compter de sa délivrance.
-3
-L'autorité peut également prononcer un avertissement ou une suspension de
-l'autorisation de un à six mois.
-4
-Demeurent réservées les mesures provisionnelles, notamment la suspension
-de l’autorisation ou l’interdiction de pratiquer, que peut prendre l’autorité
-décisionnelle compétente ou l’autorité du canton où s’exerce l’activité lorsque
-l’entreprise ou l’un de ses agents viole gravement la loi ou le concordat.
-Art. 14
-Collaboration intercantonale
-1
-Les autorités compétentes des cantons concordataires dans lesquels
-pratiquent des agents ou une entreprise de sécurité communiquent à l’autorité
-compétente pour prendre des mesures tout fait pouvant entraîner le refus ou le
-retrait de l’autorisation ainsi que toutes les décisions prises à leur égard en
-vertu du droit cantonal.
-1bis
-Les décisions de refus ou de retrait d’autorisations sont communiquées,
-sous une forme appropriée, aux autorités compétentes des autres cantons
-concordataires.
-2
-Les dispositions cantonales relatives à la protection des données personnelles
-et à l'échange d'information s'appliquent pour le surplus.
-Art. 14a 1 Contrôles
-L’autorité compétente peut en tout temps faire procéder à des contrôles dans
-les locaux des centrales d’alarme afin d’y vérifier l’application du présent
-concordat.
+c)
 
-Chapitre 4: Obligations des entreprises et des agents de sécurité
-Art. 15 1
+prononcer une amende administrative d'un montant maximum de
+60'000 francs; l'amende peut être cumulée avec les sanctions prévues
+aux lettres a et b.
+
+Les dispositions pénales prévues à l'article 22 du présent concordat sont
+réservées. *
+4
+
+Demeurent réservées les mesures provisionnelles, notamment la suspension de l'autorisation ou l'interdiction de pratiquer, que peut prendre l'autorité
+décisionnelle compétente ou l'autorité du canton où s'exerce l'activité
+lorsque l'entreprise ou l'un de ses agents viole gravement la loi ou le concordat.
+5
+
+Art. 14
+
+Collaboration intercantonale
+
+Les autorités compétentes des cantons concordataires dans lesquels pratiquent des agents ou une entreprise de sécurité communiquent à l’autorité
+compétente pour prendre des mesures tout fait pouvant entraîner le refus ou
+le retrait de l’autorisation ainsi que toutes les décisions prises à leur égard
+en vertu du droit cantonal. *
+1
+
+Les décisions de refus ou de mesures administratives prises sont communiquées, sous une forme appropriée, aux autorités compétentes des
+autres cantons concordataires. *
+1bis
+
+Les dispositions cantonales relatives à la protection des données personnelles et à l'échange d'information s'appliquent pour le surplus.
+2
+
+Art. 14a * Contrôles
+L'autorité compétente peut en tout temps faire procéder à des contrôles
+dans les locaux des entreprises de sécurité, de leurs succursales et de leurs
+centrales d'alarme afin d'y vérifier l'application du présent concordat et de
+ses directives.
+1
+
+Elle peut à cet égard collaborer avec d'autres autorités chargées du respect des prescriptions du droit fédéral applicables aux entreprises de sécurité.
+2
+
+Au besoin, les contrôles peuvent être effectués avec l'aide de la force publique.
+3
+
+9
+
+550.3
+4 Obligations des entreprises et des agents de sécurité
+Art. 15
 
 Respect de la législation
 
+Les entreprises de sécurité et leur personnel administratif ou opérationnel
+doivent exercer leur activité dans le respect de la législation. Par législation,
+l'on entend notamment les dispositions concordataires, les dispositions de la
+législation cantonale d'application, les dispositions de la législation fédérale
+et cantonale régissant les assurances sociales et les étrangers, ainsi que les
+dispositions de la convention collective de travail pour la branche de la sécurité. *
 1
 
-Les entreprises de sécurité et leur personnel doivent exercer leur activité dans
-le respect de la législation.
+Le recours à la force doit être limité à la légitime défense et à l'état de nécessité. *
 2
-En particulier, le recours à la force doit être limité à la légitime défense et à
-l'état de nécessité au sens du Code pénal suisse
+
+Toute personne soumise au présent concordat a l’interdiction d’accepter
+des missions dont l’exécution l’expose à enfreindre la législation. *
 3
-Toute personne soumise au présent concordat a l’interdiction d’accepter des
-missions dont l’exécution l’expose à enfreindre la législation.
-Art. 15a 1 Formation continue
-Les entreprises de sécurité garantissent à leur personnel des cours de
-sensibilisation à la profession en cours d’emploi.
-Art. 16 1
+
+Art. 15a * Formation continue
+Les entreprises de sécurité ont l'obligation de prodiguer à leur agent une
+formation initiale avant la prise d'emploi et une formation continue en cours
+d'emploi. Ces formations sont certifiées par des tests écrits passés sous la
+responsabilité des chefs d'entreprise.
 1
 
-Rapports avec l'autorité: a) collaboration
+Les entreprises de sécurité doivent confier des tâches de sécurité uniquement aux agents de sécurité suffisamment formés conformément à l'alinéa
+1.
+2
 
-Toute personne soumise au présent concordat a l’interdiction d’entraver
-l’action des autorités et des organes de police.
+La Commission concordataire édicte une directive fixant le contenu, les
+modalités et le contrôle de ces formations. Elle peut prendre l'avis d'orga nismes privés offrant des formations en la matière.
+3
+
+Art. 15b * Sous-traitance
+Les entreprises de sécurité peuvent sous-traiter des tâches de protection
+et de surveillance à d'autres entreprises de sécurité.
+1
+
+2
+
+La sous-traitance n'est admissible qu'aux conditions suivantes:
+
+a)
+b)
+c)
+
+10
+
+le mandant y a donné son autorisation (cf. art. 398 al. 3 CO);
+le contrat de sous-mandat est passé en la forme écrite;
+les entreprises et les agents concernés sont autorisés conformément
+au présent concordat.
 
 550.3
--7Elle prête assistance à la police spontanément ou sur requête, conformé-ment
-aux prescriptions légales en la matière.
-3
-La délégation de tâches d'intérêt public aux entreprises de sécurité demeure
-réservée.
+Art. 15c * Etat de l'effectif
+Les entreprises de sécurité doivent tenir à jour la liste des personnes soumises au présent concordat (responsables d’entreprises, chefs de succursales, agents de sécurité).
+1
+
+Cette obligation concerne au moins les noms, les prénoms, la date de naissance, le domicile, les permis de port d'armes délivrés et les chiens utilisés
+par les agents.
 2
 
+Art. 16
+
+Rapports avec l'autorité
+a) Collaboration
+
+Toute personne soumise au présent concordat a l’interdiction d’entraver
+l’action des autorités et des organes de police. *
+1
+
+Elle prête assistance à la police spontanément ou sur requête, conformément aux prescriptions légales en la matière.
+2
+
+La délégation de tâches d’intérêt public aux entreprises de sécurité demeure réservée.
+3
+
 Art. 17
-b) obligation de dénoncer
+
+b) Obligation de dénoncer
+
 Les personnes soumises au présent concordat ont l'obligation de dénoncer
-sans délai à l'autorité pénale compétente tout fait pouvant constituer un crime
-ou un délit poursuivi d'office qui parviendrait à leur connaissance.
-Art. 18 1
+sans délai à l'autorité pénale compétente tout fait pouvant constituer un
+crime ou un délit poursuivi d'office qui parviendrait à leur connaissance.
+1
+
+Art. 18
 
 Légitimation et publicité
 
-1
-
 Les personnes exerçant leur activité en dehors des locaux de l’entreprise
-doivent être munies d’une carte de légitimation, délivrée par l’autorité
-compétente, exposant le dispositif de l’autorisation. L’article 12 alinéa 2 est
-réservé.
-2
-Les personnes concernées présentent ce document sur réquisition de la police
-ou de tout intéressé.
-3
-Les cartes de visite, le matériel de correspondance et la publicité
-commerciale ne doivent pas faire naître l’idée qu’une fonction officielle est
-exercée.
-4
-Toute forme de publicité inconvenante ou fondée sur l’exacerbation d’un
-sentiment d’insécurité est interdite.
-Art. 19
-Uniformes et véhicules
+doivent être munies d’une carte de légitimation, délivrée par l’autorité compétente, exposant le dispositif de l’autorisation. L’article 12a al. 3 est réservé. *
 1
-Les uniformes utilisés doivent être distincts de ceux de la police cantonale et
-des polices locales.
-2
-La même règle vaut pour le marquage et l'équipement des véhicules.
-Art. 20
-Approbation du matériel utilisé
-1
-Les matériels désignés aux articles 18 et 19 doivent être soumis à
-l'approbation de l'autorité compétente.
-2
-La Commission concordataire peut émettre des directives dans ce domaine.
-Art. 21
-Armes
-1
-L'achat et le port d'arme sont régis par la législation spéciale, sous réserve
-des dispositions qui suivent.
-2
-A l'exception des armes longues utilisées pour assurer les transports de
-sécurité, lesquelles doivent rester dans le véhicule, les armes sont portées de
-manière non apparente sur la voie publique ou dans d'autres lieux ouverts au
-public.
 
-Chapitre 5: Dispositions pénales et administratives
-Art. 22
-Contraventions
-1
-Est passible des arrêts ou de l'amende celui qui:
+Les personnes concernées présentent ce document sur simple réquisition
+de la police ou de toute personne avec laquelle ils entrent en contact dans le
+cadre de leurs tâches de sécurité. *
+2
+
+Les entreprises de sécurité doivent restituer aux autorités compétentes
+les cartes de légitimation de leurs agents en cas de cessation définitive de
+l'activité de ceux-ci. *
+2bis
+
+Les cartes de visite, le matériel de correspondance et la publicité commerciale ne doivent pas faire naître l’idée qu’une fonction officielle est exercée. *
+3
+
+11
 
 550.3
--8a) pratique, emploie du personnel ou utilise un chien, sans être au bénéfice
-d’une autorisation;
-b) contrevient aux dispositions des articles 11, 15a, 16, 17, 18, 19, 20 et 21
-alinéa 2.
-2
-Les dispositions du Code pénal suisse relatives aux contraventions sont
-applicables au présent concordat. La négligence, la tentative et la complicité
-sont toutefois punissables.
-Art. 23
-Procédure
-1
-Les cantons poursuivent et jugent les infractions conformément à leur droit
-interne.
-2
-Les dispositions du droit fédéral relatives au for et à l'entraide judiciaire sont
-applicables par analogie.
-Art. 24
-Communications
-Les autorités judiciaires des cantons concordataires communiquent à l'autorité
-administrative cantonale compétente les jugements prononcés sur la base du
-présent concordat ou de la législation cantonale spéciale.
+Toute forme de publicité inconvenante ou fondée sur l’exacerbation d’un
+sentiment d’insécurité est interdite. *
+4
 
-Chapitre 6: Application du concordat
-Art. 25
-Aufgaben der Kantone
-Die Konkordatskantone sorgen für die Anwendung des vorliegenden
-Konkordates. Sie sind insbesondere zuständig für:
-a) régler la procédure applicable;
-b) désigner les autorités compétentes;
-c) fixer les émoluments, les voies de droit et la procédure de recours.
-Art. 26
-Organe directeur
-La Conférence des chefs des départements de police de Suisse romande
-(ci-après, la Conférence) est l'organe directeur du présent concordat. Elle
-désigne les membres d'une Commission concordataire.
-Art. 27
-Commission concordataire: a) composition et organisation
+Art. 19
+
+Uniformes et véhicules
+
+Les uniformes utilisés doivent être distincts de ceux de la police cantonale
+et des polices locales.
 1
+
+2
+
+La même règle vaut pour le marquage et l'équipement des véhicules.
+
+Art. 20
+
+Approbation du matériel utilisé
+
+Les matériels désignés aux articles 18 et 19 doivent être soumis à l'approbation de l'autorité compétente.
+1
+
+La Commission concordataire peut émettre des directives dans ce domaine.
+2
+
+Art. 21
+
+Armes
+
+L'achat et le port d'arme sont régis par la législation spéciale, sous réserve
+des dispositions qui suivent.
+1
+
+A l'exception des armes longues utilisées pour assurer les transports de
+sécurité, lesquelles doivent rester dans le véhicule, les armes sont portées
+de manière non apparente sur la voie publique ou dans d'autres lieux ou verts au public.
+2
+
+5 Dispositions pénales et administratives
+Art. 22 *
+1
+
+Contraventions
+
+Est passible de l'amende celui qui: *
+
+a) * pratique, comme agent de sécurité, comme chef de succursale ou
+comme responsable d'entreprise, sans y être autorisé en application
+des articles 8, 9 ou 10;
+b) * utilise un chien sans être au bénéfice d'une autorisation en application
+de l'article 10a;
+c)
+emploie, en sa qualité de responsable d'entreprise, des personnes ou
+des chiens non autorisés;
+
+12
+
+550.3
+d)
+
+contrevient aux dispositions des articles 11, 15, 15a, 15b, 15c, 16, 17,
+18, 19, 20 et 21 al. 2.
+
+L'amende pénale (cf. al. 1 let. d) ne peut être cumulée avec l'amende administrative prévue à l'article 13 al. 3 let.c.
+2
+
+Les dispositions du Code pénal suisse relatives aux contraventions sont
+applicables au présent concordat. Toutefois la négligence, la tentative et la
+complicité sont punissables et l'action pénale se prescrit pour cinq ans.
+3
+
+Les dispositions pénales prévues par la législation spéciale fédérale ainsi
+que les dispositions de l'article 13 sont réservées.
+4
+
+Art. 23 *
+
+Procédure
+
+Les cantons poursuivent et jugent les infractions conformément au Code
+de procédure pénale suisse et à leur droit interne.
+1
+
+Art. 24
+
+Communications
+
+Les autorités judiciaires des cantons concordataires communiquent à l'autorité administrative cantonale compétente les jugements prononcés sur la
+base du présent concordat ou de la législation cantonale spéciale.
+1
+
+6 Application du concordat
+Art. 25
+
+Tâches des cantons
+
+Les cantons concordataires veillent à l’application du présent concordat. Ils
+sont en particulier compétents pour:
+1
+
+a)
+b)
+c)
+
+régler la procédure applicable;
+désigner les autorités compétentes;
+fixer les émoluments, les voies de droit et la procédure de recours.
+
+Art. 26
+
+Organe directeur
+
+La Conférence latine des chefs des Départements de justice et police, cas
+échéant complétée par les représentants d'autres cantons parties (ci-après:
+la Conférence), est l'organe directeur du présent concordat. Elle désigne les
+membres d'une Commission concordataire. *
+1
+
+13
+
+550.3
+Art. 27
+
+Commission concordataire
+a) Composition et organisation
+
 La Commission concordataire est composée d'un représentant par canton
 concordataire et elle est présidée par un membre de la Conférence nommée
 par celle-ci à cet effet.
-2
-La Commission concordataire se réunit au moins une fois par année et fixe
-elle-même sa procédure. Elle peut notamment constituer des
-sous-commissions chargées de tâches spéciales.
-3
-Le secrétariat est assuré par le canton dont provient le président.
-Art. 28 1
 1
 
-b) tâches
-
-La Commission concordataire veille à une application uniforme du concordat
-dans les cantons concordataires. A cet effet, elle prend les directives
-nécessaires et donne aux autorités compétentes, sur requête, des instructions
-dans des cas d’espèce.
-
-550.3
--9La Commission concordataire informe périodiquement la Conférence et peut
-lui proposer de nouvelles dispositions ou lui adresser des recommandations
-concernant les améliorations à apporter au concordat. Elle peut informer les
-administrés sur les questions liées à l’application du concordat.
-3
-La Conférence peut charger la Commission concordataire d'effectuer des
-tâches particulières en relation avec le concordat.
+La Commission concordataire se réunit au moins une fois par année et fixe
+elle-même sa procédure. Elle peut notamment constituer des sous-commissions chargées de tâches spéciales.
 2
 
-Chapitre 7: Dispositions finales et transitoires
-Art. 29
-Entrée en vigueur
-Le présent concordat, après avoir été approuvé par le Conseil fédéral, entre en
-vigueur lorsque trois cantons au moins y ont adhéré.
-Art. 30
-Droit transitoire
-Les entreprises de sécurité existantes et leur personnel ont un délai de huit
-mois dès l'entrée en vigueur du présent concordat pour se conformer aux
-articles 8, 9, 10 et 20 du présent concordat.
-Art. 31
-Dénonciation
-Un canton signataire peut dénoncer le concordat moyennant préavis d'un an,
-pour la fin d'une année. Les autres cantons décident s'il y a lieu de le maintenir
-en vigueur.
+3
 
-Powered by TCPDF (www.tcpdf.org)
+Le secrétariat est assuré par le canton dont provient le président.
+
+Art. 28
+
+b) Tâches
+
+La Commission concordataire veille à une application uniforme du concordat dans les cantons concordataires. A cet effet, elle prend les directives nécessaires et donne aux autorités compétentes, sur requête, des instructions
+dans des cas d’espèce. Le concordat et les directives sont publiés sur le site
+internet de la Conférence. *
+1
+
+La Commission concordataire informe périodiquement la Conférence et
+peut lui proposer de nouvelles dispositions ou lui adresser des recommandations concernant les améliorations à apporter au concordat. Elle peut informer les administrés sur les questions liées à l’application du concordat. *
+2
+
+La Conférence peut charger la Commission concordataire d'effectuer des
+tâches particulières en relation avec le concordat.
+3
+
+Art. 28a * c) Droit complémentaire
+La Conférence peut, si le nombre ou l'étendue des cantons parties l'exige,
+adapter la composition, l'organisation et les tâches de la Commission
+concordataire.
+1
+
+Elle peut aussi prévoir des commissions concordataires à caractère régional.
+2
+
+7 Dispositions finales et transitoires
+Art. 29
+
+Entrée en vigueur
+
+Le présent concordat, après avoir été approuvé par le Conseil fédéral,
+entre en vigueur lorsque trois cantons au moins y ont adhéré.
+1
+
+14
+
+550.3
+Art. 30
+
+Droit transitoire
+
+Les entreprises de sécurité existantes et leur personnel ont un délai de huit
+mois dès l'entrée en vigueur du présent concordat pour se conformer aux articles 8, 9, 10 et 20 du présent concordat.
+1
+
+Art. 30a * Adaptation au concordat de la CCDJP
+Les modifications du présent concordat, nécessitées par l'entrée en vigueur du concordat du 12 novembre 2010 sur les prestations de sécurité effectuées par des personnes privées, émanant de la Conférence des directrices et directeurs des Départements cantonaux de justice et police (ciaprès: le concordat de la CCDJP), figurent dans un avenant annexé au présent concordat (Avenant no 1).
+1
+
+La Conférence décide de l'entrée en vigueur de tout ou partie des modifi cations prévues par cet Avenant, en fonction du nombre et de l'importance
+des cantons ayant adhéré au concordat de la CCDJP.
+2
+
+Art. 31
+
+Dénonciation
+
+Un canton signataire peut dénoncer le concordat moyennant préavis d'un
+an, pour la fin d'une année. Les autres cantons décident s'il y a lieu de le
+maintenir en vigueur.
+1
+
+T1 Droit transitoire de la révision du Concordat sur les
+entreprises de sécurité du 05.10.2012 *
+Art. T1-1 *
+Les autorisations d'utiliser un chien, accordées sur la base de l'ancien
+droit, conservent, à l'entrée en vigueur du nouveau droit, leur validité jusqu'à
+leur échéance (4 ans).
+1
+
+Les entreprises de sécurité disposent d'un délai de six mois dès l'entrée en
+vigueur du nouveau droit pour se conformer aux exigences de l'article
+8 al. 1bis.
+2
+
+Les établissements publics et les commerces disposent d'un délai de six
+mois dès l'entrée en vigueur du nouveau droit pour se conformer aux exigences de l'article 5 al. 2.
+3
+
+15
+
+550.3
+A1 Annexe 1 *
+Art. A1-1 * Avenant no 1
+Le concordat du 18 octobre 1996 sur les entreprises de sécurité est modifié comme il suit:
+1
+
+a)
+
+b)
+
+16
+
+Art. 9 al. 1 let. e (nouvelle) et al. 3 (nouveau):
+1.
+[l'autorisation d'engager du personnel n'est accordée que si
+l'agent de sécurité ou le chef de succursale:] e) a subi avec succès l'examen portant sur les connaissances théoriques de base
+applicables en la matière;
+2.
+l'examen d'agent de sécurité est organisé par le canton du siège
+de l'entreprise ou de la succursale. Son contenu et ses modalités
+sont fixés par une directive de la Commission concordataire, laquelle peut prendre l'avis d'organismes privés offrant des formations en la matière. L'article 26 al. 2 est réservé.
+Art. 26 al. 2 (nouveau)
+1.
+Elle peut déléguer à des tiers l'organisation des examens prévus
+à l'article 9 al. 1 let. e.
+
+550.3
+
+Tableau des modifications par date de décision
+Adoption
+Entrée en vigueur Elément
+18.10.1996 01.10.1999
+Acte législatif
+
+Modification
+première version
+
+03.07.2003
+03.07.2003
+03.07.2003
+03.07.2003
+03.07.2003
+03.07.2003
+03.07.2003
+03.07.2003
+03.07.2003
+03.07.2003
+03.07.2003
+03.07.2003
+03.07.2003
+03.07.2003
+03.07.2003
+03.07.2003
+03.07.2003
+03.07.2003
+03.07.2003
+03.07.2003
+03.07.2003
+03.07.2003
+03.07.2003
+03.07.2003
+03.07.2003
+03.07.2003
+03.07.2003
+03.07.2003
+03.07.2003
+03.07.2003
+03.07.2003
+03.07.2003
+03.07.2003
+03.07.2003
+03.07.2003
+03.07.2003
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+
+révisé totalement
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+titre modifié
+introduit
+révisé totalement
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+révisé totalement
+révisé totalement
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+abrogé
+modifié
+introduit
+
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+
+Art. 5
+Art. 6 al. 1, c)
+Art. 7 al. 1, c)
+Art. 7 al. 2
+Art. 7 al. 3
+Art. 8 al. 1, a)
+Art. 8 al. 1, c)
+Art. 8 al. 1, d)
+Art. 8 al. 1, f)
+Art. 9 al. 1, a)
+Art. 9 al. 1, c)
+Art. 9 al. 1, d)
+Art. 9 al. 2
+Art. 10 al. 1
+Art. 10 al. 3
+Art. 10a
+Art. 10b
+Art. 11
+Art. 11a
+Art. 12
+Art. 13 al. 1
+Art. 13 al. 4
+Art. 14 al. 1
+Art. 14 al. 1bis
+Art. 14a
+Art. 15 al. 3
+Art. 15a
+Art. 16 al. 1
+Art. 18 al. 1
+Art. 18 al. 3
+Art. 18 al. 4
+Art. 22 al. 1
+Art. 22 al. 1, a)
+Art. 22 al. 1, b)
+Art. 28 al. 1
+Art. 28 al. 2
+Art. 2
+Art. 4
+Art. 6 al. 1, a)
+Art. 6 al. 1, abis)
+Art. 6 al. 1, b)
+Art. 7 al. 1
+Art. 7 al. 2bis
+Art. 7 al. 3
+Art. 8 al. 1
+Art. 8 al. 1, d)
+Art. 8 al. 1, e)
+Art. 8 al. 1, f)
+Art. 8 al. 1bis
+
+Source publication
+RO/AGS 1999 f 3, 374 |
+d 3, 380
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+
+17
+
+550.3
+Adoption
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+
+18
+
+Entrée en vigueur
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+
+Elément
+Art. 8 al. 2
+Art. 9 al. 1, c)
+Art. 9 al. 1, d)
+Art. 10 al. 1
+Art. 10 al. 3
+Art. 10b al. 5
+Art. 11 al. 1
+Art. 11 al. 1, a)
+Art. 11 al. 1, b)
+Art. 11 al. 1, c)
+Art. 11 al. 1, d)
+Art. 11b
+Art. 12
+Art. 12a
+Art. 13
+Art. 14 al. 1bis
+Art. 14a
+Art. 15 al. 1
+Art. 15 al. 2
+Art. 15a
+Art. 15b
+Art. 15c
+Art. 18 al. 1
+Art. 18 al. 2
+Art. 18 al. 2bis
+Art. 22
+Art. 23
+Art. 26 al. 1
+Art. 28 al. 1
+Art. 28a
+Art. 30a
+Art. T1-1
+Titre A1
+Art. A1-1
+Art. 5
+Art. 10a al. 1
+Art. 10a al. 3
+Art. 11a al. 2bis
+Titre T1
+
+Modification
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+révisé totalement
+introduit
+révisé totalement
+modifié
+révisé totalement
+modifié
+modifié
+révisé totalement
+introduit
+introduit
+modifié
+modifié
+introduit
+révisé totalement
+révisé totalement
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+révisé totalement
+modifié
+modifié
+introduit
+introduit
+
+Source publication
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014; 34/2014
+BO/Abl. 4/2014; 34/2014
+BO/Abl. 4/2014; 34/2014
+BO/Abl. 4/2014; 34/2014
+BO/Abl. 4/2014; 34/2014
+
+550.3
+
+Tableau des modifications par disposition
+Elément
+Acte législatif
+
+Adoption
+Entrée en vigueur Modification
+18.10.1996 01.10.1999
+première version
+
+Art. 2
+Art. 4
+Art. 5
+Art. 5
+Art. 6 al. 1, a)
+Art. 6 al. 1, abis)
+Art. 6 al. 1, b)
+Art. 6 al. 1, c)
+Art. 7 al. 1
+Art. 7 al. 1, c)
+Art. 7 al. 2
+Art. 7 al. 2bis
+Art. 7 al. 3
+Art. 7 al. 3
+Art. 8 al. 1
+Art. 8 al. 1, a)
+Art. 8 al. 1, c)
+Art. 8 al. 1, d)
+Art. 8 al. 1, d)
+Art. 8 al. 1, e)
+Art. 8 al. 1, f)
+Art. 8 al. 1, f)
+Art. 8 al. 1bis
+Art. 8 al. 2
+Art. 9 al. 1, a)
+Art. 9 al. 1, c)
+Art. 9 al. 1, c)
+Art. 9 al. 1, d)
+Art. 9 al. 1, d)
+Art. 9 al. 2
+Art. 10 al. 1
+Art. 10 al. 1
+Art. 10 al. 3
+Art. 10 al. 3
+Art. 10a
+Art. 10a al. 1
+Art. 10a al. 3
+Art. 10b
+Art. 10b al. 5
+Art. 11
+Art. 11 al. 1
+Art. 11 al. 1, a)
+Art. 11 al. 1, b)
+Art. 11 al. 1, c)
+Art. 11 al. 1, d)
+Art. 11a
+Art. 11a al. 2bis
+Art. 11b
+Art. 12
+
+05.10.2012
+05.10.2012
+03.07.2003
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+03.07.2003
+05.10.2012
+03.07.2003
+03.07.2003
+05.10.2012
+03.07.2003
+05.10.2012
+05.10.2012
+03.07.2003
+03.07.2003
+03.07.2003
+05.10.2012
+05.10.2012
+03.07.2003
+05.10.2012
+05.10.2012
+05.10.2012
+03.07.2003
+03.07.2003
+05.10.2012
+03.07.2003
+05.10.2012
+03.07.2003
+03.07.2003
+05.10.2012
+03.07.2003
+05.10.2012
+03.07.2003
+05.10.2012
+05.10.2012
+03.07.2003
+05.10.2012
+03.07.2003
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+03.07.2003
+05.10.2012
+05.10.2012
+03.07.2003
+
+01.04.2014
+01.04.2014
+01.07.2004
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.07.2004
+01.04.2014
+01.07.2004
+01.07.2004
+01.04.2014
+01.07.2004
+01.04.2014
+01.04.2014
+01.07.2004
+01.07.2004
+01.07.2004
+01.04.2014
+01.04.2014
+01.07.2004
+01.04.2014
+01.04.2014
+01.04.2014
+01.07.2004
+01.07.2004
+01.04.2014
+01.07.2004
+01.04.2014
+01.07.2004
+01.07.2004
+01.04.2014
+01.07.2004
+01.04.2014
+01.07.2004
+01.04.2014
+01.04.2014
+01.07.2004
+01.04.2014
+01.07.2004
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.07.2004
+01.04.2014
+01.04.2014
+01.07.2004
+
+révisé totalement
+révisé totalement
+révisé totalement
+révisé totalement
+modifié
+introduit
+modifié
+introduit
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+révisé totalement
+
+Source publication
+RO/AGS 1999 f 3, 374 |
+d 3, 380
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 4/2014; 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 4/2014; 34/2014
+BO/Abl. 4/2014; 34/2014
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 4/2014; 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 7/2004, 22/2004
+
+19
+
+550.3
+Elément
+Art. 12
+Art. 12a
+Art. 13
+Art. 13 al. 1
+Art. 13 al. 4
+Art. 14 al. 1
+Art. 14 al. 1bis
+Art. 14 al. 1bis
+Art. 14a
+Art. 14a
+Art. 15 al. 1
+Art. 15 al. 2
+Art. 15 al. 3
+Art. 15a
+Art. 15a
+Art. 15b
+Art. 15c
+Art. 16 al. 1
+Art. 18 al. 1
+Art. 18 al. 1
+Art. 18 al. 2
+Art. 18 al. 2bis
+Art. 18 al. 3
+Art. 18 al. 4
+Art. 22
+Art. 22 al. 1
+Art. 22 al. 1, a)
+Art. 22 al. 1, b)
+Art. 23
+Art. 26 al. 1
+Art. 28 al. 1
+Art. 28 al. 1
+Art. 28 al. 2
+Art. 28a
+Art. 30a
+Titre T1
+Art. T1-1
+Titre A1
+Art. A1-1
+
+20
+
+Adoption
+05.10.2012
+05.10.2012
+05.10.2012
+03.07.2003
+03.07.2003
+03.07.2003
+03.07.2003
+05.10.2012
+03.07.2003
+05.10.2012
+05.10.2012
+05.10.2012
+03.07.2003
+03.07.2003
+05.10.2012
+05.10.2012
+05.10.2012
+03.07.2003
+03.07.2003
+05.10.2012
+05.10.2012
+05.10.2012
+03.07.2003
+03.07.2003
+05.10.2012
+03.07.2003
+03.07.2003
+03.07.2003
+05.10.2012
+05.10.2012
+03.07.2003
+05.10.2012
+03.07.2003
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+05.10.2012
+
+Entrée en vigueur
+01.04.2014
+01.04.2014
+01.04.2014
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.04.2014
+01.07.2004
+01.04.2014
+01.04.2014
+01.04.2014
+01.07.2004
+01.07.2004
+01.04.2014
+01.04.2014
+01.04.2014
+01.07.2004
+01.07.2004
+01.04.2014
+01.04.2014
+01.04.2014
+01.07.2004
+01.07.2004
+01.04.2014
+01.07.2004
+01.07.2004
+01.07.2004
+01.04.2014
+01.04.2014
+01.07.2004
+01.04.2014
+01.07.2004
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+
+Modification
+révisé totalement
+introduit
+révisé totalement
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+révisé totalement
+modifié
+modifié
+introduit
+introduit
+révisé totalement
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+révisé totalement
+modifié
+modifié
+modifié
+révisé totalement
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+
+Source publication
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 7/2004, 22/2004
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014; 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
+BO/Abl. 4/2014, 34/2014
