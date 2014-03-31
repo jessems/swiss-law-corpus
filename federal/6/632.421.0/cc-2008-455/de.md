@@ -4,8 +4,8 @@ sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/455"
 title: "Verordnung vom 18. Juni 2008 über die Zollansätze für Waren im Verkehr mit EU- und EFTA-Mitgliedstaaten (Freihandelsverordnung 1)"
 lang: "de"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-455-20130701-de-pdf-a.pdf"
+version: "2014-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20140401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-455-20140401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,23 +16,30 @@ mit EU- und EFTA-Mitgliedstaaten
 632.421.0
 
 (Freihandelsverordnung 1)
-vom 18. Juni 2008 (Stand am 1. Juli 2013)
+vom 18. Juni 2008 (Stand am 1. April 2014)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 3 des Bundesgesetzes vom 25. Juni 19821
-über aussenwirtschaftliche Massnahmen,
-auf Artikel 130 des Zollgesetzes vom 18. März 20052
-und auf die Artikel 4, 5 und 10 des Zolltarifgesetzes vom 9. Oktober 19863
+gestützt auf Artikel 3 des Bundesgesetzes vom 25. Juni 19821 über
+aussenwirtschaftliche Massnahmen,
+auf Artikel 130 des Zollgesetzes vom 18. März 20052 und
+auf die Artikel 4 und 10 des Zolltarifgesetzes vom 9. Oktober 19863
 sowie in Ausführung der in Anhang 1 aufgeführten Bestimmungen der
-Übereinkommen, Abkommen und Abmachungen in Form von Briefwechseln,
+Übereinkommen, Abkommen und Vereinbarungen in Form von Briefwechseln,4
 verordnet:
 Art. 1
 
 Einfuhrzölle
 
-Für Waren aus der Europäischen Union (EU) und der Europäischen Freihandelsassoziation (EFTA), denen die Präferenzbehandlung im Sinne der in Anhang 1
+1 Für Waren aus der Europäischen Union (EU) und der Europäischen Freihandels-
+
+assoziation (EFTA), denen die Präferenzbehandlung im Sinne der in Anhang 1
 genannten Übereinkommen, Abkommen und Abmachungen gewährt wird, gelten
 die Zollansätze nach Anhang 2.
+2 Für Erzeugnisse aus Landwirtschaftsprodukten, die in Anhang 2 mit dem Vermerk
+
+«bT» gekennzeichnet sind, gelten die vom Eidgenössischen Finanzdepartement
+gestützt auf Artikel 3 der Verordnung vom 23. November 20115 über die Industrieschutzelemente und die beweglichen Teilbeträge bei der Einfuhr von Erzeugnissen
+aus Landwirtschaftsprodukten festgelegten Zollansätze.6
 Art. 2
 
 Zollkontingente
@@ -44,13 +51,6 @@ sind mit den betreffenden Mengen in Anhang 3 festgelegt.
 
 ronischer Datenverarbeitung zu erfolgen. Die Eidgenössische Zollverwaltung kann
 im Einvernehmen mit dem Bundesamt für Landwirtschaft Ausnahmen, wie bei
-Kleinsendungen und gelegentlichen Einfuhren, von der elektronischen Zollanmeldung gestatten.
-3 Für Einfuhren im Rahmen der Zollkontingente wird der Präferenz-Zollansatz nach
-
-Anhang 2 in der Reihenfolge der Annahme der Einfuhrzollanmeldungen gewährt,
-bis das entsprechende Kontingent ausgeschöpft ist. Vorbehalten bleiben besondere
-Bestimmungen nach der Agrareinfuhrverordnung vom 26. Oktober 20114 (AEV)
-und den entsprechenden Marktordnungen der Landwirtschaftsgesetzgebung.5
 
 AS 2008 3519
 1
@@ -60,10 +60,13 @@ SR 631.0
 3
 SR 632.10
 4
-SR 916.01
+Fassung gemäss Ziff. I der V vom 7. März 2014, in Kraft seit 1. April 2014
+(AS 2014 607).
 5
-Fassung gemäss Anhang 7 Ziff. 5 der Agrareinfuhrverordnung vom 26. Okt. 2011, in
-Kraft seit 1. Jan. 2012 (AS 2011 5325).
+SR 632.111.722
+6
+Eingefügt durch Ziff. I der V vom 7. März 2014, in Kraft seit 1. April 2014
+(AS 2014 607).
 
 1
 
@@ -71,6 +74,13 @@ Kraft seit 1. Jan. 2012 (AS 2011 5325).
 
 Zolltarife
 
+Kleinsendungen und gelegentlichen Einfuhren, von der elektronischen Zollanmeldung gestatten.
+3 Für Einfuhren im Rahmen der Zollkontingente wird der Präferenz-Zollansatz nach
+
+Anhang 2 in der Reihenfolge der Annahme der Einfuhrzollanmeldungen gewährt,
+bis das entsprechende Kontingent ausgeschöpft ist. Vorbehalten bleiben besondere
+Bestimmungen nach der Agrareinfuhrverordnung vom 26. Oktober 20117 (AEV)
+und den entsprechenden Marktordnungen der Landwirtschaftsgesetzgebung.8
 4 Sind besondere Bestimmungen nach Absatz 3 anwendbar, so werden Zollkontin-
 
 gentsanteile im Rahmen der Zollkontingente nur zugeteilt, wenn ein Zollkontingentsanteil nach der AEV und den entsprechenden Marktordnungen der Landwirtschaftsgesetzgebung zugeteilt worden ist.
@@ -81,27 +91,7 @@ das entsprechende Zollkontingent ebenfalls ausgeschöpft ist.
 6 Die Eidgenössische Zollverwaltung veröffentlicht den Stand der Ausschöpfung der
 
 Zollkontingente periodisch auf elektronischem Weg.
-Art. 3
-
-Ausfuhrzölle
-
-Für Waren, die zur Ausfuhr in die EU oder die EFTA und dort oder bei anderen
-Freihandelspartnern zur Verwendung bestimmt sind und denen die Präferenzbehandlung im Sinne der in Anhang 1 genannten Übereinkommen, Abkommen und Abmachungen gewährt wird, gelten die Zollansätze nach Anhang 4.
-Art. 4
-
-Schutzmassnahmen bei der Ausfuhr
-
-1 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung6 kann im
-
-Einvernehmen mit dem Eidgenössischen Finanzdepartement die Zollansätze nach
-Anhang 4 sistieren oder die Ausfuhr der Waren von Bedingungen abhängig machen
-oder mit Auflagen versehen, damit verhindert wird, dass durch Wiederausfuhr in
-Länder, die weder EU- oder EFTA-Mitgliedstaaten noch Freihandelspartner sind,
-die für die betreffenden Länder gültigen Zölle des schweizerischen Ausfuhrtarifs
-umgangen werden.
-2 Die Sistierung der Zollansätze oder die anderen Massnahmen nach Absatz 1 wer-
-
-den aufgehoben, sobald es die Umstände erlauben.
+Art. 3 und 49
 Art. 5
 
 Ursprungsbestimmungen
@@ -115,11 +105,6 @@ Anhang 2 nur für Waren, die den Ursprungsbedingungen der in Anhang 1 genannten
 der Tarifnummern 2309.1021 und 2309.1029 werden zum «PräferenzZollansatz EU» nach Anhang 2 zugelassen, wenn dem Gesuch um Zuteilung eines
 Anteils am Zollkontingent Nr. 32 die entsprechende Ausfuhrlizenz AGREX der EU
 beigelegt wird und nachgewiesen wird, dass:
-
-6
-
-2
-
 a.
 
 alle verwendeten Rohstoffe vollständig in der EU erzeugt worden sind; und
@@ -128,42 +113,53 @@ b.
 
 für die betreffenden landwirtschaftlichen Erzeugnisse keine Exporterstattungen der EU ausgerichtet worden sind.
 
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-
-Freihandelsverordnung 1
-
 Art. 6
-
-632.421.0
 
 Zollpräferenzen für Waren je nach Verwendungszweck
 
 Ist die Gewährung von Zollpräferenzen von einem bestimmten Verwendungszweck
-der Ware abhängig, so sind die Bestimmungen der Artikel 50–54 der Zollverordnung vom 1. November 20067 anwendbar.
+der Ware abhängig, so sind die Bestimmungen der Artikel 50–54 der Zollverordnung vom 1. November 200610 anwendbar.
+
+7
+8
+9
+10
+
+2
+
+SR 916.01
+Fassung gemäss Anhang 7 Ziff. 5 der Agrareinfuhrverordnung vom 26. Okt. 2011, in
+Kraft seit 1. Jan. 2012 (AS 2011 5325).
+Aufgehoben durch Ziff. I der V vom 7. März 2014, mit Wirkung seit 1. April 2014
+(AS 2014 607).
+SR 631.01
+
+Freihandelsverordnung 1
+
 Art. 7
+
+632.421.0
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 8. März 20028 über die Zollansätze für Waren im Verkehr mit
+Die Verordnung vom 8. März 200211 über die Zollansätze für Waren im Verkehr mit
 der EFTA und der EG wird aufgehoben.
 Art. 8
 
 Änderung bisherigen Rechts
 
-…9
+…12
 Art. 9
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2008 in Kraft.
 
-7
-8
-9
+11
+12
 
-SR 631.01
-[AS 2002 1158, 2004 4599 4971, 2005 569, 2006 867 Anhang Ziff. 3 2901 2995 Anhang 4 Ziff. II 8 4659, 2007 1469 Anhang 4 Ziff. 22 2273 3417].
+[AS 2002 1158, 2004 4599 4971, 2005 569, 2006 867 Anhang Ziff. 3 2901 2995 Ahang 4
+Ziff. II 8 4659, 2007 1469 Anhang 4 Ziff. 22 2273 3417].
 Die Änderungen können unter AS 2008 3519 konsultiert werden.
 
 3
@@ -172,84 +168,53 @@ Die Änderungen können unter AS 2008 3519 konsultiert werden.
 
 Zolltarife
 
-Anhang 1
-(Art. 1)
+Anhang 113
+(Art. 1 Abs. 1, 5 Abs. 1)
 
-Liste der Übereinkommen, Abkommen und Abmachungen
+Liste der Übereinkommen, Abkommen und Vereinbarungen
 in Form von Briefwechseln
 1.
 
-10
-11
-12
+Abkommen und Vereinbarungen in Form von Briefwechseln mit der Europäischen Union (EU):
+a. Abkommen vom 22. Juli 197214 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft (mit
+Anhängen und Briefwechseln);
+b. Briefwechsel vom 14. Juli 198615 zwischen der Schweiz und der EGKommission über die Anpassung der bestehenden Agrarvereinbarungen
+und die gegenseitigen Zugeständnisse für bestimmte Landwirtschaftserzeugnisse (mit Anhang);
+c. Briefwechsel vom 30. Juni 199616 zwischen der Schweiz und der
+EG-Kommission über Konsultationen, welche im Rahmen der WTO
+zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
+Gemeinschaft stattgefunden haben;
+d. Abkommen vom 21. Juni 199917 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel
+mit landwirtschaftlichen Erzeugnissen (mit Anhängen und Schlussakte).
+
+2.
+
+Übereinkommen vom 4. Januar 196018 zur Errichtung der Europäischen
+Freihandelsassoziation (mit Anhängen, Schlussakte und Erklärung) einschliesslich der Änderungen vom 21. Juni 2001.
+
 13
 14
 15
 16
+17
+18
 
 4
 
-Abkommen und Abmachungen in Form von Briefwechseln mit der Europäischen Union (EU):
-a. Abkommen vom 22. Juli 197210 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft (mit
-Anhängen und Briefwechseln);
-b. Abkommen vom 22. Juli 197211 und den Mitgliedstaaten der Europäischen Gemeinschaft zwischen der Schweizerischen Eidgenossenschaft
-für Kohle und Stahl;
-c. Zusatzprotokoll vom 14. Juli 198612 zum Abkommen zwischen der
-Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft im Anschluss an den Beitritt des Königreichs Spanien
-und der Portugiesischen Republik zur Gemeinschaft (mit Anhängen);
-d. Briefwechsel vom 14. Juli 198613 zwischen der Schweiz und der EGKommission über die Anpassung der bestehenden Agrarvereinbarungen
-und die gegenseitigen Zugeständnisse für bestimmte Landwirtschaftserzeugnisse (mit Anhang);
-e. Zweites Zusatzprotokoll vom 20. März 198914 zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
-Wirtschaftsgemeinschaft im Anschluss an den Beitritt des Königreichs
-Spanien und der Portugiesischen Republik zur Gemeinschaft;
-f. Drittes Zusatzprotokoll vom 23. Juni 198915 zum Abkommen zwischen
-der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft im Anschluss an den Beitritt des Königreichs Spanien und der Portugiesischen Republik zur Gemeinschaft;
-g. Briefwechsel vom 30. Juni 199616 zwischen der Schweiz und der
-EG-Kommission über Konsultationen, welche im Rahmen der WTO
-zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
-Gemeinschaft stattgefunden haben;
-
+Fassung gemäss Ziff. II Abs. 1 der V vom 7. März 2014, in Kraft seit 1. April 2014
+(AS 2014 607).
 SR 0.632.401
-[AS 1973 2057. AS 2010 567]
-SR 0.632.401.81
 SR 0.632.401.813
-SR 0.632.401.82
-SR 0.632.401.83
 BBl 1997 II 714
+SR 0.916.026.81
+SR 0.632.31
+
+632.421.0
 
 Freihandelsverordnung 1
 
-h.
-
-2.
-
-17
-18
-19
-
-632.421.0
-
-Abkommen vom 21. Juni 199917 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel
-mit landwirtschaftlichen Erzeugnissen (mit Anhängen und Schlussakte).
-
-Übereinkommen und Abkommen im Rahmen der Europäischen Freihandelsassoziation (EFTA):
-a. Übereinkommen vom 4. Januar 196018 zur Errichtung der Europäischen
-Freihandelsassoziation (mit Anhängen, Schlussakte und Erklärung);
-b. Abkommen vom 21. Juni 200119 zur Änderung des Übereinkommens
-vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation.
-
-SR 0.916.026.81
-SR 0.632.31
-AS 2003 2685
-
-5
-
-632.421.0
-
-Zolltarife
-
-Anhang 220
-(Art. 1)
+Anhang 219
+(Art. 1 Abs. 1 und 2, 2 Abs. 3 und 5, 5 Abs. 1 und 2)
 
 Einfuhrzölle: Waren und Zollansätze
 Tarif-Nr.
@@ -275,10 +240,9 @@ anwendbarer
 1020
 2010
 2020
-0105. 1100/1500
-20
+19
 
-6
+5
 
 frei
 
@@ -311,16 +275,16 @@ frei
 30.—
 20.—
 40.—
-frei
 
 5.—
 3.—
 
-Fassung gemäss Ziff. I Abs. 1 der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1879).
+Fassung gemäss Ziff. I Abs. 1 der V vom 14. Juni 2013 (AS 2013 1879). Bereinigt gemäss Ziff. II Abs. 2 der V vom 7. März 2014, in Kraft seit 1. April 2014
+(AS 2014 607).
 
 632.421.0
 
-Freihandelsverordnung 1
+Zolltarife
 
 Tarif-Nr.
 
@@ -328,6 +292,7 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
+0105. 1100/1500
 0106. 1100/3200
 3990/9000
 0201. 1011
@@ -354,10 +319,8 @@ anwendbarer
 2291
 2910
 2981
-0204. 1010
-2110
 
-7
+6
 
 Zollkontingente; besondere Bestimmungen
 EFTA
@@ -369,6 +332,7 @@ anwendbarer
 
 frei
 frei
+frei
 85.—
 
 85.—
@@ -385,8 +349,6 @@ frei
 40.—
 frei
 40.—
-frei
-frei
 
 Normalansatz
 minus
@@ -404,7 +366,7 @@ minus
 
 632.421.0
 
-Zolltarife
+Freihandelsverordnung 1
 
 Tarif-Nr.
 
@@ -412,6 +374,8 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
+0204. 1010
+2110
 2210
 2310
 3010
@@ -419,9 +383,6 @@ anwendbarer
 4210
 4310
 5010
-
-40.—
-
 0205. 0010
 0206. 1011
 1021
@@ -441,13 +402,9 @@ anwendbarer
 1210
 1481
 
-15.—
+7
 
-1491
-
-15.—
-
-8
+40.—
 
 Zollkontingente; besondere Bestimmungen
 EFTA
@@ -457,9 +414,8 @@ minus
 
 anwendbarer
 
-Normalansatz
-minus
-
+frei
+frei
 frei
 frei
 frei
@@ -481,6 +437,11 @@ frei
 frei
 38.—
 
+15.—
+
+Normalansatz
+minus
+
 20.—
 40.—
 80.—
@@ -490,20 +451,22 @@ frei
 15.—
 15.—
 15.—
-15.—
 
 Zollkontingent Nr. 120
-Zollkontingent Nr. 121
 
 632.421.0
 
-Freihandelsverordnung 1
+Zolltarife
 
 Tarif-Nr.
 
 Präferenz-Zollansatz
 EU
 anwendbarer
+
+1491
+
+15.—
 
 2410
 2510
@@ -552,10 +515,7 @@ anwendbarer
 
 11.—
 
-3000/4000
-6000
-
-9
+8
 
 Zollkontingente; besondere Bestimmungen
 EFTA
@@ -568,6 +528,7 @@ anwendbarer
 Normalansatz
 minus
 
+15.—
 6.—
 6.—
 15.—
@@ -586,8 +547,8 @@ frei
 15.—
 30.—
 11.—
-frei
-frei
+
+Zollkontingent Nr. 121
 
 Zollkontingent Nr. 122
 Zollkontingent Nr. 123
@@ -604,7 +565,7 @@ Zollkontingent Nr. 127
 
 632.421.0
 
-Zolltarife
+Freihandelsverordnung 1
 
 Tarif-Nr.
 
@@ -612,19 +573,18 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
+3000/4000
+6000
 9010
-
-frei
-
 9090
 0210. 1110
 1191
-
-frei
-
 1910
 1991
 
+frei
+
+frei
 frei
 frei
 
@@ -645,7 +605,6 @@ frei
 9079
 0405. 2011
 2091
-0406. 1010/4010
 
 bT
 bT
@@ -657,13 +616,8 @@ bT
 bT
 bT
 bT
-frei
 
-4021
-
-frei
-
-10
+9
 
 Zollkontingente; besondere Bestimmungen
 EFTA
@@ -673,6 +627,8 @@ minus
 
 anwendbarer
 
+frei
+frei
 frei
 frei
 frei
@@ -691,8 +647,6 @@ bT
 bT
 bT
 
-frei
-
 Normalansatz
 minus
 
@@ -705,7 +659,7 @@ Trockenfleisch; Zollkontingent Nr. 102
 
 632.421.0
 
-Freihandelsverordnung 1
+Zolltarife
 
 Tarif-Nr.
 
@@ -713,8 +667,14 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
+0406. 1010/4010
+
+frei
+
+4021
 4029/9099
 
+frei
 frei
 
 0407. 1110
@@ -742,12 +702,8 @@ frei
 0505. 1010/1090
 9019/
 0508.0010
-0508. 0099/
-0510.0000
-0511. 1010
-9190
 
-11
+10
 
 8.—
 26.—
@@ -762,6 +718,10 @@ minus
 
 anwendbarer
 
+Normalansatz
+minus
+
+frei
 frei
 47.—
 47.—
@@ -784,15 +744,6 @@ frei
 
 frei
 
-frei
-
-frei
-frei
-frei
-
-Normalansatz
-minus
-
 Zum Konsum; Zollkontingent Nr. 129
 Zum Konsum; Zollkontingent Nr. 129
 Zum Konsum; Zollkontingent Nr. 129
@@ -802,7 +753,7 @@ anderer als Akazienhonig; Zollkontingent Nr. 131
 
 632.421.0
 
-Zolltarife
+Freihandelsverordnung 1
 
 Tarif-Nr.
 
@@ -810,11 +761,17 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
+0508. 0099/
+0510.0000
+0511. 1010
+9190
 9980
 0601. 1010
 1090/2099
 0602. 1000
 2011/2039
+
+frei
 
 frei
 frei
@@ -852,16 +809,8 @@ frei
 frei
 
 1330
-1410
 
-frei
-
-1430
-1510
-
-frei
-
-12
+11
 
 Zollkontingente; besondere Bestimmungen
 EFTA
@@ -874,6 +823,9 @@ anwendbarer
 Normalansatz
 minus
 
+frei
+frei
+frei
 frei
 frei
 frei
@@ -896,25 +848,29 @@ frei
 frei
 20.—
 frei
-frei
-frei
-20.—
 
-Zollkontingent Nr. 105
-Zollkontingent Nr. 105
 Zollkontingent Nr. 105
 Zollkontingent Nr. 105
 Zollkontingent Nr. 105
 
 632.421.0
 
-Freihandelsverordnung 1
+Zolltarife
 
 Tarif-Nr.
 
 Präferenz-Zollansatz
 EU
 anwendbarer
+
+1410
+
+frei
+
+1430
+1510
+
+frei
 
 1530
 1911/1918
@@ -951,12 +907,8 @@ frei
 1070/1071
 1080/9011
 9020/9021
-9090
-0704. 1010/1011
-1020/1021
-1090/1091
 
-13
+12
 
 frei
 
@@ -969,11 +921,10 @@ minus
 anwendbarer
 
 frei
+frei
 20.—
 frei
-frei
-frei
-frei
+20.—
 frei
 frei
 frei
@@ -996,6 +947,8 @@ Normalansatz
 minus
 
 Zollkontingent Nr. 105
+Zollkontingent Nr. 105
+Zollkontingent Nr. 105
 
 Zollkontingent Nr. 106
 Zollkontingent Nr. 106
@@ -1004,7 +957,7 @@ Zollkontingent Nr. 106
 
 632.421.0
 
-Zolltarife
+Freihandelsverordnung 1
 
 Tarif-Nr.
 
@@ -1012,6 +965,10 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
+9090
+0704. 1010/1011
+1020/1021
+1090/1091
 2010/2011
 9011/9018
 9020/9021
@@ -1041,12 +998,8 @@ frei
 frei
 
 2111
-0706. 1010/1011
-1020/1021
-1030/1031
-9011/9018
 
-14
+13
 
 Zollkontingente; besondere Bestimmungen
 EFTA
@@ -1059,6 +1012,10 @@ anwendbarer
 Normalansatz
 minus
 
+frei
+frei
+frei
+frei
 frei
 frei
 frei
@@ -1082,10 +1039,6 @@ frei
 frei
 frei
 frei
-frei
-frei
-frei
-frei
 
 Zollkontingent Nr. 107
 
@@ -1093,7 +1046,7 @@ Zollkontingent Nr. 108
 
 632.421.0
 
-Freihandelsverordnung 1
+Zolltarife
 
 Tarif-Nr.
 
@@ -1101,6 +1054,10 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
+0706. 1010/1011
+1020/1021
+1030/1031
+9011/9018
 9021/9028
 9030/9031
 9040/9041
@@ -1134,13 +1091,8 @@ anwendbarer
 2091/2098
 9080/9081
 9090
-0709. 2010/2011
-2090
-3010
 
-frei
-
-15
+14
 
 Zollkontingente; besondere Bestimmungen
 EFTA
@@ -1158,10 +1110,11 @@ frei
 frei
 frei
 frei
+frei
+frei
+frei
+frei
 5.—
-frei
-frei
-frei
 frei
 frei
 frei
@@ -1184,17 +1137,21 @@ Zollkontingent Nr. 132
 Zollkontingent Nr. 133
 Zollkontingent Nr. 134
 
-Zollkontingent Nr. 109
-
 632.421.0
 
-Zolltarife
+Freihandelsverordnung 1
 
 Tarif-Nr.
 
 Präferenz-Zollansatz
 EU
 anwendbarer
+
+0709. 2010/2011
+2090
+3010
+
+frei
 
 3011
 4010/4011
@@ -1227,18 +1184,10 @@ frei
 9020
 9090
 
-frei
-frei
-
-0712. 2000
+15
 
 frei
-
-3100/3900
-9021
-
-16
-
+frei
 frei
 frei
 
@@ -1250,6 +1199,9 @@ minus
 
 anwendbarer
 
+frei
+frei
+frei
 frei
 frei
 frei
@@ -1272,12 +1224,11 @@ frei
 frei
 frei
 frei
-frei
-frei
-10.—
 
 Normalansatz
 minus
+
+Zollkontingent Nr. 109
 
 Zollkontingent Nr. 135
 
@@ -1286,11 +1237,10 @@ Zollkontingent Nr. 110
 essbare Pilze
 
 Zollkontingent Nr. 136
-Zollkontingent Nr. 137
 
 632.421.0
 
-Freihandelsverordnung 1
+Zolltarife
 
 Tarif-Nr.
 
@@ -1298,6 +1248,9 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
+0712. 2000
+3100/3900
+9021
 9081/9089
 0713. 1011
 1019
@@ -1322,24 +1275,25 @@ anwendbarer
 5099
 6019
 6099
-9029
-9089
-0714. 1090
-2090
 
-17
-
-Zollkontingente; besondere Bestimmungen
-EFTA
+16
 
 Normalansatz
 minus
+
+frei
+
+frei
+
+Zollkontingente; besondere Bestimmungen
+EFTA
 
 anwendbarer
 
 frei
 frei
-
+10.—
+frei
 –.90
 frei
 frei
@@ -1363,13 +1317,11 @@ frei
 frei
 frei
 frei
-frei
-frei
-frei
-frei
 
 Normalansatz
 minus
+
+Zollkontingent Nr. 137
 
 Knoblauch, Tomaten, Kerbel, Rauke, Estragon, Petersilie
 Zollkontingent Nr. 138
@@ -1377,7 +1329,7 @@ Zollkontingent Nr. 139
 
 632.421.0
 
-Zolltarife
+Freihandelsverordnung 1
 
 Tarif-Nr.
 
@@ -1385,6 +1337,10 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
+9029
+9089
+0714. 1090
+2090
 3090
 4090
 5090
@@ -1406,13 +1362,8 @@ anwendbarer
 0808. 1011
 1021/1022
 1031/1032
-3011
-3021/3022
-3031/3032
-4011
-4021/4022
 
-18
+17
 
 frei
 frei
@@ -1431,7 +1382,6 @@ minus
 
 anwendbarer
 
-frei
 frei
 frei
 frei
@@ -1466,7 +1416,7 @@ Pinienkerne
 
 632.421.0
 
-Freihandelsverordnung 1
+Zolltarife
 
 Tarif-Nr.
 
@@ -1474,6 +1424,11 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
+3011
+3021/3022
+3031/3032
+4011
+4021/4022
 4031/4032
 0809. 1011
 
@@ -1510,11 +1465,8 @@ frei
 2020/2021
 2030/3022
 4000
-5000
-6000/9098
-0811. 1000
 
-frei
+18
 
 Zollkontingente; besondere Bestimmungen
 EFTA
@@ -1524,34 +1476,32 @@ minus
 
 anwendbarer
 
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-
-10.—
-15.—
-
-19
-
 Normalansatz
 minus
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
 
 Zollkontingent Nr. 111
 Zollkontingent Nr. 111
@@ -1562,12 +1512,9 @@ Zollkontingent Nr. 112
 Zollkontingent Nr. 141
 Zollkontingent Nr. 142
 
-ohne Zusatz von Zucker oder anderen Süssstoffen, en gros, zur Weiterverarbeitung;
-Zollkontingent Nr. 143
-
 632.421.0
 
-Zolltarife
+Freihandelsverordnung 1
 
 Tarif-Nr.
 
@@ -1575,8 +1522,14 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-2010
-2090
+5000
+6000/9098
+0811. 1000
+
+Normalansatz
+minus
+
+anwendbarer
 
 10.—
 
@@ -1588,6 +1541,21 @@ frei
 9090
 
 frei
+
+frei
+frei
+frei
+
+Normalansatz
+minus
+
+frei
+frei
+
+10.—
+
+2010
+2090
 
 0812. 9010
 9080
@@ -1603,27 +1571,15 @@ frei
 9011
 9019/
 0902.4000
-0903. 0000
-0904. 1100/2100
-2200
-0905. 1000/
 
-20
+19
 
-frei
-frei
-frei
-frei
 frei
 
 Zollkontingente; besondere Bestimmungen
 EFTA
 
-Normalansatz
-minus
-
-anwendbarer
-
+15.—
 26.—
 15.—
 frei
@@ -1640,24 +1596,18 @@ frei
 frei
 frei
 frei
+frei
 
-Normalansatz
-minus
-
+ohne Zusatz von Zucker oder anderen Süssstoffen, en gros, zur Weiterverarbeitung;
+Zollkontingent Nr. 143
 ohne Zusatz von Zucker oder anderen Süssstoffen, en gros, zur Weiterverarbeitung;
 Zollkontingent Nr. 144
 Zollkontingent Nr. 145
 Zollkontingent Nr. 146
 
-frei
-frei
-frei
-
-Zollkontingent Nr. 147
-
 632.421.0
 
-Freihandelsverordnung 1
+Zolltarife
 
 Tarif-Nr.
 
@@ -1665,6 +1615,10 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
+0903. 0000
+0904. 1100/2100
+2200
+0905. 1000/
 0910.1200
 0910. 2000
 3000/9900
@@ -1686,13 +1640,8 @@ anwendbarer
 2990
 3090
 4090
-5090
-6090
-9024
-9090
-1101. 0090
 
-21
+20
 
 Zollkontingente; besondere Bestimmungen
 EFTA
@@ -1702,6 +1651,15 @@ minus
 
 anwendbarer
 
+Normalansatz
+minus
+
+frei
+frei
+
+frei
+
+frei
 frei
 frei
 frei
@@ -1727,14 +1685,8 @@ frei
 frei
 frei
 frei
-frei
-frei
-frei
-frei
-frei
 
-Normalansatz
-minus
+Zollkontingent Nr. 147
 
 Zollkontingent Nr. 148
 
@@ -1742,7 +1694,7 @@ Zollkontingent Nr. 149
 
 632.421.0
 
-Zolltarife
+Freihandelsverordnung 1
 
 Tarif-Nr.
 
@@ -1750,6 +1702,11 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
+5090
+6090
+9024
+9090
+1101. 0090
 1102. 2090
 9018
 9048
@@ -1772,13 +1729,8 @@ anwendbarer
 1203. 0090
 1204. 0091/0099
 1205. 1031/1039
-1061/1069
-9031/9039
-9061/9069
-1206. 0031/0039
-0061/0069
 
-22
+21
 
 Zollkontingente; besondere Bestimmungen
 EFTA
@@ -1798,13 +1750,13 @@ frei
 frei
 frei
 frei
+frei
+frei
+frei
+frei
+frei
 5.—
 5.—
-frei
-frei
-frei
-frei
-frei
 frei
 frei
 frei
@@ -1821,7 +1773,7 @@ frei
 
 632.421.0
 
-Freihandelsverordnung 1
+Zolltarife
 
 Tarif-Nr.
 
@@ -1829,6 +1781,11 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
+1061/1069
+9031/9039
+9061/9069
+1206. 0031/0039
+0061/0069
 1207. 1091/2100
 2991/2999
 3091/3099
@@ -1852,13 +1809,8 @@ anwendbarer
 9299
 9390
 9490
-9990
-1213. 0010
-1214. 1090
-9090
-1301. 2000/9080
 
-23
+22
 
 Zollkontingente; besondere Bestimmungen
 EFTA
@@ -1886,12 +1838,12 @@ frei
 frei
 frei
 frei
+frei
+frei
+frei
+frei
+frei
 
-frei
-frei
-frei
-frei
-frei
 frei
 frei
 frei
@@ -1902,7 +1854,7 @@ minus
 
 632.421.0
 
-Zolltarife
+Freihandelsverordnung 1
 
 Tarif-Nr.
 
@@ -1910,6 +1862,11 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
+9990
+1213. 0010
+1214. 1090
+9090
+1301. 2000/9080
 1302. 1100
 1200/3900
 1401. 1000/
@@ -1930,22 +1887,8 @@ anwendbarer
 0099
 1506. 0091/0099
 1507. 1090
-1509. 1091
-1099
-9091
-9099
-1515. 9021
-9028/9029
 
-24
-
-frei
-frei
-frei
-frei
-
-frei
-frei
+23
 
 Zollkontingente; besondere Bestimmungen
 EFTA
@@ -1957,6 +1900,19 @@ anwendbarer
 
 Normalansatz
 minus
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+
+frei
+frei
 
 frei
 frei
@@ -1987,19 +1943,9 @@ zu technischen Zwecken
 zu technischen Zwecken
 67.—
 
-54.55
-77.75
-54.55
-77.75
-frei
-
-12. —
-
-zu technischen Zwecken
-
 632.421.0
 
-Freihandelsverordnung 1
+Zolltarife
 
 Tarif-Nr.
 
@@ -2007,6 +1953,12 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
+1509. 1091
+1099
+9091
+9099
+1515. 9021
+9028/9029
 1516. 1010
 1091/1099
 2010
@@ -2029,30 +1981,8 @@ anwendbarer
 0081
 0089
 0092
-0093
-0097
-1520. 0000/
-1522.0000
-1601. 0011
 
-25
-
-frei
-frei
-frei
-bT
-bT
-bT
-bT
-bT
-bT
-bT
-bT
-frei
-bT
-bT
-
-frei
+24
 
 Zollkontingente; besondere Bestimmungen
 EFTA
@@ -2062,35 +1992,57 @@ minus
 
 anwendbarer
 
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-bT
-bT
-bT
-bT
-bT
-bT
-bT
-bT
-frei
-bT
-bT
-frei
-frei
-frei
-frei
-
-frei
-frei
-
 Normalansatz
 minus
 
+54.55
+77.75
+54.55
+77.75
+
+frei
+frei
+frei
+bT
+bT
+bT
+bT
+bT
+bT
+bT
+bT
+frei
+bT
+bT
+
+frei
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+bT
+bT
+bT
+bT
+bT
+bT
+bT
+bT
+frei
+bT
+bT
+frei
+frei
+frei
+
+12. —
+
+zu technischen Zwecken
 vollständig aus Fischen oder Meeressäugetieren hergestellt
 zu technischen Zwecken, vollständig aus Fischen oder Meeressäugetieren hergestellt
 hydriertes Rizinusöl (sog. Opalwachs)
@@ -2101,16 +2053,9 @@ zu technischen Zwecken
 
 zu technischen Zwecken
 
-40.—
-
-frei
-frei
-
-Zollkontingent Nr. 301
-
 632.421.0
 
-Zolltarife
+Freihandelsverordnung 1
 
 Tarif-Nr.
 
@@ -2118,7 +2063,19 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
+0093
+0097
+1520. 0000/
+1522.0000
+1601. 0011
+
+frei
+frei
+
 0021
+
+frei
+
 0031
 0049
 1602. 1010
@@ -2128,18 +2085,6 @@ anwendbarer
 3910
 4910
 
-frei
-
-1704. 1010/9031
-9032
-9041/9093
-1801. 0000
-1803. 1000/
-1805.0000
-1806. 1010/9069
-
-26
-
 Normalansatz
 minus
 
@@ -2148,28 +2093,48 @@ anwendbarer
 frei
 
 frei
-frei
 
 frei
 frei
 
-Normalansatz
-minus
+1704. 1010/9031
+9032
+
+bT
+bT
+
+40.—
+
+Zollkontingent Nr. 301
+
+frei
 
 Zollkontingent Nr. 301
 
 frei
 60.—
 110.—
+
+frei
+frei
+
+1604. 1100/
+1605.6900
+1702. 5000
+9024
+
+Normalansatz
+minus
+
+frei
+
 frei
 
 5011
 5091
 1603. 0000
-1604. 1100/
-1605.6900
-1702. 5000
-9024
+
+25
 
 Zollkontingente; besondere Bestimmungen
 EFTA
@@ -2188,28 +2153,15 @@ anderen wirbellosen Wassertieren
 
 frei
 frei
-
-bT
-bT
-bT
-
 frei
 bT
-bT
-bT
-frei
-
-frei
-bT
-
-frei
 bT
 
 nicht zu Futterzwecken
 
 632.421.0
 
-Freihandelsverordnung 1
+Zolltarife
 
 Tarif-Nr.
 
@@ -2217,6 +2169,11 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
+9041/9093
+1801. 0000
+1803. 1000/
+1805.0000
+1806. 1010/9069
 1901. 1011/9096
 9099
 1902. 1110/4090
@@ -2237,12 +2194,8 @@ anwendbarer
 9020
 9092
 9098
-2002. 1010
-1020
-9010/9029
-2003. 1000
 
-27
+26
 
 Zollkontingente; besondere Bestimmungen
 EFTA
@@ -2253,17 +2206,12 @@ minus
 anwendbarer
 
 bT
-frei
-bT
-frei
-bT
-bT
-bT
-bT
-bT
-frei
-4.80
 
+bT
+frei
+
+frei
+bT
 bT
 frei
 bT
@@ -2276,11 +2224,25 @@ bT
 frei
 4.80
 
+frei
 bT
+bT
+frei
+bT
+frei
+bT
+bT
+bT
+bT
+bT
+frei
+4.80
 
 bT
 
 bT
+
+bT
 bT
 frei
 bT
@@ -2293,17 +2255,8 @@ frei
 frei
 frei
 frei
-2.50
-4.50
-frei
 
 frei
-frei
-2.50
-4.50
-frei
-frei
-
 frei
 
 Normalansatz
@@ -2314,11 +2267,9 @@ dergleichen
 andere als Getreidekörner, gebrochen und zubereitet für die Herstellung von Cornflakes und
 dergleichen
 
-Zollkontingent Nr. 150
-
 632.421.0
 
-Zolltarife
+Freihandelsverordnung 1
 
 Tarif-Nr.
 
@@ -2326,6 +2277,10 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
+2002. 1010
+1020
+9010/9029
+2003. 1000
 9010/9090
 2004. 1012
 1014
@@ -2341,17 +2296,6 @@ frei
 9042
 9043
 9049
-
-bT
-bT
-bT
-bT
-
-17.50
-
-frei
-24.50
-
 9069
 2005. 2011/2012
 4090
@@ -2360,21 +2304,25 @@ frei
 8000
 9911
 
+27
+
+2.50
+4.50
+frei
+frei
+bT
+bT
+bT
+bT
+
+17.50
+
+frei
+24.50
+bT
 frei
 frei
 17.50
-
-9939
-9941
-
-24.50
-
-9969
-2006. 0010
-
-28
-
-bT
 
 Zollkontingente; besondere Bestimmungen
 EFTA
@@ -2384,6 +2332,13 @@ minus
 
 anwendbarer
 
+Normalansatz
+minus
+
+2.50
+4.50
+frei
+frei
 frei
 bT
 bT
@@ -2405,24 +2360,18 @@ bT
 frei
 frei
 17.50
-17.50
-24.50
-24.50
-frei
 
-Normalansatz
-minus
+Zollkontingent Nr. 150
 
 Artischocken
 
 Artischocken
 
-Kapern und Artischocken
 Kapern und Artischocken
 
 632.421.0
 
-Freihandelsverordnung 1
+Zolltarife
 
 Tarif-Nr.
 
@@ -2430,6 +2379,10 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
+9939
+9941
+9969
+2006. 0010
 0020
 0080
 2007. 1000
@@ -2454,13 +2407,10 @@ anwendbarer
 9711
 9799
 9911
-9919
-9996
-9997
-9998
-2009. 1110
 
-29
+28
+
+24.50
 
 frei
 frei
@@ -2477,8 +2427,6 @@ frei
 frei
 frei
 
-frei
-
 Zollkontingente; besondere Bestimmungen
 EFTA
 
@@ -2487,6 +2435,10 @@ minus
 
 anwendbarer
 
+17.50
+24.50
+24.50
+frei
 frei
 9.50
 bT
@@ -2509,20 +2461,17 @@ frei
 frei
 8.—
 frei
-13.—
-frei
-20.—
-frei
-frei
 
 Normalansatz
 minus
+
+Kapern und Artischocken
 
 geröstete Erdnüsse
 
 632.421.0
 
-Zolltarife
+Freihandelsverordnung 1
 
 Tarif-Nr.
 
@@ -2530,6 +2479,11 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
+9919
+9996
+9997
+9998
+2009. 1110
 1120
 1210
 1220
@@ -2554,24 +2508,13 @@ anwendbarer
 9029
 9061/9069
 9098/9099
-2101. 1100
-1211
-1219
-1291
-1299
-2011
 
-30
+29
+
+frei
 
 6.—
 14.—
-
-frei
-bT
-frei
-bT
-frei
-bT
 
 Zollkontingente; besondere Bestimmungen
 EFTA
@@ -2581,6 +2524,11 @@ minus
 
 anwendbarer
 
+13.—
+frei
+20.—
+frei
+frei
 35.—
 frei
 35.—
@@ -2605,12 +2553,6 @@ frei
 13.—
 frei
 frei
-frei
-bT
-frei
-bT
-frei
-bT
 
 Normalansatz
 minus
@@ -2619,7 +2561,7 @@ eingedickt
 
 632.421.0
 
-Freihandelsverordnung 1
+Zolltarife
 
 Tarif-Nr.
 
@@ -2627,6 +2569,12 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
+2101. 1100
+1211
+1219
+1291
+1299
+2011
 2019
 2091
 2099
@@ -2649,6 +2597,14 @@ anwendbarer
 9010
 9021/9023
 
+30
+
+frei
+bT
+frei
+bT
+frei
+bT
 frei
 bT
 frei
@@ -2659,23 +2615,6 @@ frei
 frei
 frei
 frei
-
-9024
-9029
-9030
-9040
-9050
-9060/9096
-
-frei
-frei
-frei
-frei
-bT
-bT
-
-31
-
 frei
 frei
 frei
@@ -2701,6 +2640,12 @@ minus
 frei
 bT
 frei
+bT
+frei
+bT
+frei
+bT
+frei
 frei
 frei
 frei
@@ -2718,19 +2663,13 @@ bT
 bT
 frei
 frei
-bT
-frei
-frei
-frei
-frei
-bT
 bT
 
 andere als gefärbte oder aromatisierte Zuckersirupe
 
 632.421.0
 
-Zolltarife
+Freihandelsverordnung 1
 
 Tarif-Nr.
 
@@ -2738,6 +2677,12 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
+9024
+9029
+9030
+9040
+9050
+9060/9096
 9099
 2201. 1000/9000
 2202. 1000
@@ -2748,6 +2693,12 @@ anwendbarer
 2204. 1000
 2121
 
+frei
+frei
+frei
+frei
+bT
+bT
 frei
 frei
 frei
@@ -2771,22 +2722,12 @@ frei
 
 3000
 2205. 1010/9020
-2207. 1000
-2000
-2208. 2011/7000
-9010/9022
-9099
-2209. 0000
+2207. 1000/2000
 
 frei
 frei
-frei
-frei
-frei
-frei
-frei
 
-32
+31
 
 Zollkontingente; besondere Bestimmungen
 EFTA
@@ -2799,16 +2740,18 @@ anwendbarer
 frei
 frei
 frei
+frei
+bT
+bT
+frei
+frei
+frei
 4.—
 7. —
 frei
 frei
 65.—
 
-frei
-frei
-frei
-frei
 frei
 frei
 frei
@@ -2833,7 +2776,7 @@ gilt nur für Erzeugnisse im Sinne von Anhang 7 des Abkommens
 
 632.421.0
 
-Freihandelsverordnung 1
+Zolltarife
 
 Tarif-Nr.
 
@@ -2841,6 +2784,10 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
+2208. 2011/7000
+9010/9022
+9099
+2209. 0000
 2301. 1090
 2090
 2302. 1090
@@ -2862,11 +2809,86 @@ anwendbarer
 6090
 9019
 9029
+
+32
+
+frei
+frei
+frei
+frei
+
+Zollkontingente; besondere Bestimmungen
+EFTA
+
+Normalansatz
+minus
+
+anwendbarer
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+
+Normalansatz
+minus
+
+632.421.0
+
+Freihandelsverordnung 1
+
+Tarif-Nr.
+
+Präferenz-Zollansatz
+EU
+anwendbarer
+
 2307. 0000
 2308. 0090
 2309. 1010
 1021/1029
 1091/9030
+9049
+9081/9090
+2401. 1010
+2010
+3010
+2402. 1000/9000
+2403. 9100/9940
+2501. 0010/
+2905.4200
+2905. 4300
+4400/
+3407.0000
+3501. 1010/1090
+9011
+9019
+9091
+9099
+3502. 2000
+9000
+3503. 0000/
 
 33
 
@@ -2892,18 +2914,24 @@ frei
 frei
 frei
 frei
+
 frei
+bT
+
 frei
+bT
+
 frei
+bT
 frei
+bT
 frei
+bT
+
 frei
+
 frei
-frei
-frei
-frei
-frei
-frei
+
 frei
 frei
 
@@ -2922,92 +2950,12 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-9049
-9081/9090
-2401. 1010
-2010
-3010
-2402. 1000/9000
-2403. 9100/9940
-2501. 0010/
-2905.4200
-2905. 4300
-4400/
-3407.0000
-3501. 1010/1090
-9011
-9019
-9091
-9099
-3502. 2000
-9000
-3503. 0000/
 3504.0000
 3505. 2090
 3506. 1000/
 3808.9900
 3809. 1010
 3809. 1090/
-
-34
-
-Zollkontingente; besondere Bestimmungen
-EFTA
-
-Normalansatz
-minus
-
-anwendbarer
-
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-bT
-
-frei
-bT
-
-frei
-bT
-frei
-bT
-frei
-bT
-
-frei
-
-frei
-frei
-
-frei
-frei
-
-frei
-frei
-
-frei
-
-frei
-4.50
-
-Normalansatz
-minus
-
-632.421.0
-
-Freihandelsverordnung 1
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-EU
-anwendbarer
-
 3822.0000
 3823. 1190
 1290
@@ -3020,11 +2968,7 @@ anwendbarer
 5303. 1000/
 9706.0000
 
-35
-
-frei
-frei
-frei
+34
 
 Zollkontingente; besondere Bestimmungen
 EFTA
@@ -3032,7 +2976,21 @@ EFTA
 Normalansatz
 minus
 
+frei
+
 anwendbarer
+
+frei
+frei
+
+frei
+
+frei
+4.50
+
+frei
+frei
+frei
 
 frei
 frei
@@ -3051,9 +3009,9 @@ minus
 
 632.421.0
 
-Zolltarife
+Freihandelsverordnung 1
 
-Anhang 321
+Anhang 320
 (Art. 2 Abs. 1)
 
 Zollkontingente
@@ -3069,9 +3027,7 @@ Zollkontingents
 
 105
 
-21
-
-36
+20
 
 Bezeichnung der Ware
 
@@ -3149,13 +3105,15 @@ Bereinigt gemäss Anhang 3 Ziff. 10 der V vom 22. Juni 2011 über die Änderung 
 Zolltarifs (AS 2011 3331) und Ziff. I Abs. 2 der V vom 14. Juni 2013, in Kraft seit
 1. Juli 2013 (AS 2013 1879).
 
-632.421.0
+35
 
-Freihandelsverordnung 1
+632.421.0
 
 Nr. des
 Tarif-Nr.
 Zollkontingents
+
+Zolltarife
 
 Bezeichnung der Ware
 
@@ -3275,6 +3233,8 @@ ex 2204.2922
 
 0207.4210
 
+36
+
 2 000 t netto
 2 000 t netto
 1 000 t netto
@@ -3293,11 +3253,9 @@ ex 2204.2922
 600 t netto
 700 t netto
 
-37
-
 632.421.0
 
-Zolltarife
+Freihandelsverordnung 1
 
 Nr. des
 Tarif-Nr.
@@ -3353,6 +3311,7 @@ und nicht zur Herstellung von Bier
 Pflaumen (einschliesslich Zwetschgen), frisch,
 in offener Packung, vom 1. Juli bis
 30. September
+Erdbeeren, frisch, vom 15. Mai bis 31. August
 
 0207.4300
 0207.5300
@@ -3413,7 +3372,9 @@ ex 0409.0000
 
 0809.4013
 
-38
+141
+
+0810.1011
 
 Umfang des
 Zollkontingents
@@ -3437,16 +3398,16 @@ Zollkontingents
 1 000 t netto
 1 000 t netto
 600 t netto
+200 t netto
+
+37
 
 632.421.0
-
-Freihandelsverordnung 1
 
 Nr. des
 Tarif-Nr.
 Zollkontingents
 
-141
 142
 143
 
@@ -3464,12 +3425,14 @@ Zollkontingents
 153
 301
 
-0810.1011
+38
+
 0810.2011
+
+Zolltarife
 
 Bezeichnung der Ware
 
-Erdbeeren, frisch, vom 15. Mai bis 31. August
 Himbeeren, frisch, vom 1. Juni bis
 14. September
 ex 0811.1000
@@ -3524,7 +3487,6 @@ Coppa
 Umfang des
 Zollkontingents
 
-200 t netto
 250 t netto
 1 000 t netto
 
@@ -3542,76 +3504,20 @@ Zollkontingents
 100 t netto
 3715 t netto
 
+Freihandelsverordnung 1
+
+632.421.0
+Anhang 421
+
+21
+
+Aufgehoben durch Ziff. II Abs. 3 der V vom 7. März 2014, mit Wirkung seit
+1. April 2014 (AS 2014 607).
+
 39
 
 632.421.0
 
-Zolltarife
-
-Anhang 4
-(Art. 3)
-
-Ausfuhrzölle
-Nr. des Ausfuhrtarifs
-
-2
-3
-5
-6
-7
-8
-35
-36
-37
-38
-41
-42
-43
-44
-45
-46
-
 40
 
-Zollansatz
-EU
-
-EFTA
-
-Fr. je 100 kg brutto
-
-Fr. je 100 kg brutto
-
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
+Zolltarife
