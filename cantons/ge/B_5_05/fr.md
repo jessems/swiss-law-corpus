@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05"
 title: "Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/174234/fr"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/174235/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31310"
 format: "pdf"
 ---
@@ -38,6 +38,8 @@ g) au personnel de l'Institution de maintien, d'aide et de soins à domicile. (2
 2 Les fonctions qui relèvent des lois :
 a) sur l’instruction publique, du 6 novembre 1940;
 b) sur l’université, du 13 juin 2008, en tant qu’elles ne sont pas exercées par des membres du corps administratif et technique,
+c) sur la Haute école spécialisée de Suisse occidentale – Genève, du 29 août 2013, en tant qu’elles ne sont pas exercées par des membres du corps administratif et
+technique,(23)
 font l’objet d’une réglementation particulière.
 Art. 2 (3) But – Autorité compétente
 1 La présente loi définit les droits et devoirs des membres du personnel de la fonction publique qui lui sont assujettis.
@@ -89,8 +91,8 @@ durée limitée.
 Art. 9 Personnel en formation
 1 Est un apprenti le membre du personnel engagé en cette qualité pour acquérir une formation professionnelle définie dans un règlement fédéral ou cantonal d’apprentissage.
 2 Est un stagiaire le membre du personnel engagé en cette qualité pour, notamment, acquérir ou compléter une formation professionnelle.
-Art. 9A (4) Secret de fonction
 
+Art. 9A (4) Secret de fonction
 1 Les membres du personnel de la fonction publique sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la
 mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(18), du 5 octobre 2001, ne leur permet pas de les communiquer à autrui.
 2 L’obligation de garder le secret subsiste après la cessation des rapports de service.
@@ -170,9 +172,9 @@ personnel de l’Etat pour les membres du personnel n’ayant pas la qualité de
 6 Le conseil d’administration peut autoriser la sous-délégation de cette compétence en faveur des services de l’établissement pour les membres du personnel n’ayant pas la qualité de
 fonctionnaire.(12)
 Art. 18 Non-licenciement d’une femme enceinte
+
 1 Une femme enceinte ne peut pas être licenciée pendant la grossesse et au cours des 16 semaines qui suivent l’accouchement, période portée à 20 semaines en cas d’allaitement.
 2 Les cas de licenciement avec effet immédiat sont réservés.
-
 Art. 19 Non-licenciement pour fait syndical
 Nul ne peut être licencié pour activité syndicale.
 Art. 20 Délais de résiliation
@@ -250,9 +252,9 @@ l'intéressé.(12)
 4 A l’issue de l’enquête administrative, il est veillé à ce que l’intéressé ne subisse aucun préjudice réel autre que celui qui découle de la décision finale. Une décision de révocation avec
 effet immédiat peut cependant agir rétroactivement au jour de l'ouverture de l'enquête administrative.(9)
 Art. 29 Coordination avec d’autres procédures administrative, civile et pénale
+
 1 Lorsque les faits reprochés à un membre du personnel relèvent également d’une autre autorité disciplinaire administrative, celle-ci est saisie préalablement.
 2 Lorsque les faits reprochés à un membre du personnel peuvent faire l’objet d’une sanction civile ou pénale, l’autorité disciplinaire administrative applique, dans les meilleurs délais, les
-
 dispositions des articles 16, 21 et 27, sans préjudice de la décision de l’autorité judiciaire civile ou pénale saisie.
 
 Section 2 Contentieux
@@ -362,6 +364,8 @@ n.t. : intitulé de la loi, 2A phr. 1, 6/2, 10, 15/1, 16, 17/1, 23/1, 23/5, 26, 
 01.01.2011
 22. n. : 1/1g
 18.03.2011
+23. n. : 1/2c
+29.08.2013
 
 01.01.2000
 16.08.2001
@@ -389,3 +393,4 @@ Modifications :
 01.01.2011
 01.01.2011
 01.01.2012
+01.04.2014
