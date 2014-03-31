@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/226"
 title: "Stromversorgungsverordnung vom 14. März 2008 (StromVV)"
 short: "StromVV"
 lang: "de"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20130701-de-pdf-a.pdf"
+version: "2014-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20140401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20140401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Stromversorgungsverordnung
 734.71
 
 (StromVV)
-vom 14. März 2008 (Stand am 1. Juli 2013)
+vom 14. März 2008 (Stand am 1. April 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 30 Absatz 2 des Stromversorgungsgesetzes vom 23. März 20071
@@ -70,7 +70,7 @@ Eingefügt durch Ziff. I der V vom 30. Jan. 2013, in Kraft seit 1. März 2013
 
 734.71
 
-Energie
+Elektrische Anlagen
 
 4 Das StromVG und diese Verordnung gelten auch für grenzüberschreitende Elektri-
 
@@ -211,7 +211,7 @@ Fassung gemäss Ziff. I der V vom 30. Jan. 2013, in Kraft seit 1. März 2013
 
 734.71
 
-Energie
+Elektrische Anlagen
 
 4 Bei einer Gefährdung des stabilen Netzbetriebs hat die nationale Netzgesellschaft
 
@@ -367,7 +367,7 @@ Eingefügt durch Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
 
 734.71
 
-Energie
+Elektrische Anlagen
 
 giegesetz vom 26. Juni 199810 und der Energieverordnung vom 7. Dezember 199811
 notwendigen Messdaten und Informationen fristgerecht, einheitlich und diskriminierungsfrei zur Verfügung. Diese Leistungen dürfen den Bezügern nicht zusätzlich
@@ -489,7 +489,7 @@ Fassung gemäss Ziff. I der V vom 30. Jan. 2013, in Kraft seit 1. März 2013
 
 734.71
 
-Energie
+Elektrische Anlagen
 
 3bis Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) legt den WACC jährlich nach Anhang 1 fest.14
 4 Können
@@ -597,10 +597,6 @@ Anlastung von Kosten des Verteilnetzes
 Leistungen an Gemeinwesen sowie der Anteil für ein Netz der höheren Netzebene
 werden den am betreffenden Netz direkt angeschlossenen Endverbrauchern und
 Netzbetreibern wie folgt angelastet:
-
-16
-17
-
 a.
 
 zu 30 Prozent entsprechend der elektrischen Energie, die von am Netz direkt
@@ -612,6 +608,12 @@ b.
 zu 70 Prozent entsprechend dem jährlichen Mittelwert der tatsächlichen monatlichen Höchstleistungen, welche direkt angeschlossene Endverbraucher
 und die Netze der tieferen Netzebene vom Netz der höheren Netzebene beanspruchen.
 
+2 Das Entgelt für die Netznutzung darf pro Netzebene die anrechenbaren Kosten
+
+sowie Abgaben und Leistungen an Gemeinwesen dieser Netzebene nicht übersteigen.
+16
+17
+
 Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6467).
 SR 730.0
@@ -620,11 +622,8 @@ SR 730.0
 
 734.71
 
-Energie
+Elektrische Anlagen
 
-2 Das Entgelt für die Netznutzung darf pro Netzebene die anrechenbaren Kosten so-
-
-wie Abgaben und Leistungen an Gemeinwesen dieser Netzebene nicht übersteigen.
 3 Entstehen in Verteilnetzen durch Anschluss oder Betrieb von Erzeugungsanlagen
 
 unverhältnismässige Mehrkosten, sind diese nicht Teil der Netzkosten, sondern sie
@@ -642,6 +641,13 @@ Art. 18
 Netznutzungstarife
 
 1 Die Netzbetreiber sind verantwortlich für die Festlegung der Netznutzungstarife.
+1bis Innerhalb einer Spannungsebene bilden Endverbraucher mit vergleichbarer
+Verbrauchscharakteristik eine Kundengruppe. Die Bildung separater Kundengruppen für Endverbraucher mit vergleichbarer Verbrauchscharakteristik ist nur dann
+zulässig, wenn deren Bezugsprofile in erheblichem Mass voneinander abweichen.
+Für Endverbraucher mit Eigenverbrauch nach Artikel 2 Absatz 2 Buchstabe a der
+Energieverordnung vom 7. Dezember 199818, deren Anlage eine Anschlussleistung
+von unter 10 kW hat, ist für die Bildung von Kundengruppen ausschliesslich die
+Verbrauchscharakteristik massgebend.19
 2 Der Netznutzungstarif muss bei Spannungsebenen unter 1 kV für Endverbraucher
 
 in ganzjährig genutzten Liegenschaften ohne Leistungsmessung zu mindestens
@@ -663,6 +669,19 @@ Vergleichswerte in die Überprüfung ein.
 
 Elektrizitätstarifen durch Senkung der Netznutzungs- bzw. Elektrizitätstarife kompensiert werden.
 
+18
+19
+
+10
+
+SR 730.01
+Eingefügt durch Ziff. III 2 der V vom 7. März 2014, in Kraft seit 1. April 2014
+(AS 2014 611).
+
+Stromversorgungsverordnung
+
+734.71
+
 3. Abschnitt:
 Engpässe bei grenzüberschreitenden Lieferungen, Ausnahmen beim
 Netzzugang und bei der Berechnung der anrechenbaren Netzkosten
@@ -676,12 +695,6 @@ bei grenzüberschreitenden Lieferungen
 der Vorrangregelung nach Artikel 13 Absatz 3 und 17 Absatz 2 StromVG und stellt
 ihr einen Antrag für die Verwendung der Einnahmen nach Artikel 17 Absatz 5
 StromVG.
-10
-
-Stromversorgungsverordnung
-
-734.71
-
 2 Importeure können bei der Zuteilung der Kapazitäten im grenzüberschreitenden
 
 Übertragungsnetz den Vorrang für Lieferungen an Endverbraucher mit Grundversorgung nach Artikel 17 Absatz 2 StromVG nur geltend machen, wenn sie nachweisen, dass sie ohne Importe diese Lieferpflicht nicht erfüllen können und dass sie
@@ -715,12 +728,22 @@ oder ein Verlust, so ist er mit den Kosten nach Artikel 15 Absatz 2 Buchstabe a 
 verrechnen.
 3 Die Netzverstärkungen, welche durch Einspeisungen von Erzeugern von Energie
 
-nach Artikel 7, 7a und 7b des Energiegesetzes vom 26. Juni 199818 notwendig
+nach Artikel 7, 7a und 7b des Energiegesetzes vom 26. Juni 199820 notwendig
 werden, sind Teil der Systemdienstleistungen der nationalen Netzgesellschaft.
 4 Vergütungen
 
 für notwendige Netzverstärkungen nach Absatz 3 bedürfen einer
 Bewilligung der ElCom.
+
+20
+
+SR 730.0
+
+11
+
+734.71
+
+Elektrische Anlagen
 
 5 Die nationale Netzgesellschaft vergütet dem Netzbetreiber gestützt auf die Bewil-
 
@@ -736,17 +759,6 @@ Bilanzgruppen
 1 Alle einer Bilanzgruppe zugeordneten Ein- bzw. Ausspeisepunkte müssen sich in
 
 der Regelzone Schweiz befinden. Jeder Ein- bzw. Ausspeisepunkt muss einer einzigen Bilanzgruppe zugeordnet werden.
-
-18
-
-SR 730.0
-
-11
-
-734.71
-
-Energie
-
 2 Die nationale Netzgesellschaft legt in Richtlinien die Mindestanforderung an die
 
 Bilanzgruppen nach transparenten und diskriminierungsfreien Kriterien fest. Sie
@@ -757,8 +769,8 @@ berücksichtigt dabei die Anliegen von kleinen Bilanzgruppen.
 gruppe gegenüber der nationalen Netzgesellschaft und Dritten vertritt (Bilanzgruppenverantwortlicher).
 5 Die Bilanzgruppen sind verpflichtet, der Bilanzgruppe für erneuerbare Energien
 
-für Elektrizität, die nach Artikel 7a des Energiegesetzes vom 26. Juni 199819 abgenommen wird, den Marktpreis nach Artikel 3f Absatz 3 der Energieverordnung vom
-7. Dezember 199820 21 zu vergüten.
+für Elektrizität, die nach Artikel 7a des Energiegesetzes vom 26. Juni 199821 abgenommen wird, den Marktpreis nach Artikel 3f Absatz 3 der Energieverordnung vom
+7. Dezember 199822 23 zu vergüten.
 Art. 24
 
 Bilanzgruppe für erneuerbare Energien
@@ -769,10 +781,10 @@ wortlichen der Bilanzgruppe für erneuerbare Energien.
 2 Der Verantwortliche der Bilanzgruppe für erneuerbare Energien legt in Richtlinien
 
 transparente und diskriminierungsfreie Regeln für die Einspeisung von Elektrizität
-nach Artikel 7a des Energiegesetzes vom 26. Juni 199822 fest. Diese Richtlinien
+nach Artikel 7a des Energiegesetzes vom 26. Juni 199824 fest. Diese Richtlinien
 müssen vom BFE genehmigt werden. Der Verantwortliche der Bilanzgruppe für
 erneuerbare Energien kann für Technologien mit steuerbarer Produktion fahrplanorientierte Vergütungen festlegen. Der Jahresmittelpreis muss jedoch mindestens
-den Vergütungen nach den Anhängen 1.1–1.5 der Energieverordnung vom 7. Dezember 199823 entsprechen.
+den Vergütungen nach den Anhängen 1.1–1.5 der Energieverordnung vom 7. Dezember 199825 entsprechen.
 3 Er kann die Vergütung der gemäss Artikel 7a des Energiegesetzes vom 26. Juni
 
 1998 abgenommenen Elektrizität verweigern, solange der Erzeuger die benötigten
@@ -780,21 +792,11 @@ Informationen nicht fristgerecht einreicht oder die Regeln missachtet.
 4 Er erstellt Fahrpläne und stellt diese den anderen Bilanzgruppen und der nationalen
 
 Netzgesellschaft zu.
-5 Die Bilanzgruppen sind verpflichtet, die Elektrizität der Bilanzgruppe für erneuer-
-
-bare Energien gemäss Fahrplan anteilsmässig entsprechend der bezogenen elektrischen Energie von ihnen zugeordneten Endverbrauchern abzunehmen und der
-Bilanzgruppe für erneuerbare Energien den Marktpreis nach Artikel 3f Absatz 3 der
-Energieverordnung vom 7. Dezember 1998 zu vergüten. Bei einer neu gegründeten
-Bilanzgruppe wird die bezogene elektrische Energie der Endverbraucher geschätzt.
-6 Der Verantwortliche der Bilanzgruppe für erneuerbare Energien fordert die Diffe-
-
-renz zwischen den Einspeisevergütungen nach Artikel 7a des Energiegesetzes vom
-26. Juni 1998 und dem Marktpreis nach Artikel 3f Absatz 3 der Energieverordnung
-19
-20
 21
 22
 23
+24
+25
 
 12
 
@@ -809,6 +811,16 @@ Stromversorgungsverordnung
 
 734.71
 
+5 Die Bilanzgruppen sind verpflichtet, die Elektrizität der Bilanzgruppe für erneuer-
+
+bare Energien gemäss Fahrplan anteilsmässig entsprechend der bezogenen elektrischen Energie von ihnen zugeordneten Endverbrauchern abzunehmen und der
+Bilanzgruppe für erneuerbare Energien den Marktpreis nach Artikel 3f Absatz 3 der
+Energieverordnung vom 7. Dezember 1998 zu vergüten. Bei einer neu gegründeten
+Bilanzgruppe wird die bezogene elektrische Energie der Endverbraucher geschätzt.
+6 Der Verantwortliche der Bilanzgruppe für erneuerbare Energien fordert die Diffe-
+
+renz zwischen den Einspeisevergütungen nach Artikel 7a des Energiegesetzes vom
+26. Juni 1998 und dem Marktpreis nach Artikel 3f Absatz 3 der Energieverordnung
 vom 7. Dezember 1998, die Kosten für die Ausgleichsenergie seiner Bilanzgruppe
 und seine Vollzugskosten bei der nationalen Netzgesellschaft ein.
 Art. 25
@@ -817,7 +829,7 @@ Zuordnung der Einspeisepunkte
 
 1 Einspeisepunkte mit einer Anschlussleistung von höchstens 30 kVA, über welche
 
-Elektrizität nach Artikel 7a des Energiegesetzes vom 26. Juni 199824 abgenommen
+Elektrizität nach Artikel 7a des Energiegesetzes vom 26. Juni 199826 abgenommen
 wird und die nicht mit einer Lastgangmessung mit automatischer Datenübermittlung
 ausgestattet sind, sowie Einspeisepunkte, über welche Elektrizität nach Artikel 28a
 des Energiegesetzes vom 26. Juni 1998 abgenommen wird, sind in diesem Umfang
@@ -843,32 +855,25 @@ und Regelleistungsvorhaltung besteht und Missbräuche verhindert werden. Die
 Preise für Ausgleichsenergie orientieren sich an den Kosten für Regelenergie. Resultiert aus dem Verkauf von Ausgleichsenergie ein Gewinn, ist er mit den Kosten nach
 Artikel 15 Absatz 2 Buchstabe a zu verrechnen.
 
-4a. Kapitel:25 Informationen zum Elektrizitätsgrosshandelsmarkt
+26
+
+SR 730.0
+
+13
+
+734.71
+
+Elektrische Anlagen
+
+4a. Kapitel:27 Informationen zum Elektrizitätsgrosshandelsmarkt
 Art. 26a
 
 Informationspflicht
 
 1 Wer Sitz oder Wohnsitz in der Schweiz hat, an einem Elektrizitätsgrosshandels-
 
-markt in der EU teilnimmt und aufgrund der Verordnung (EU) Nr. 1227/2011 (EUREMIT-Verordnung)26 verpflichtet ist, den Behörden der EU oder der Mitgliedstaaten Informationen zu liefern, muss die gleichen Informationen gleichzeitig und in
+markt in der EU teilnimmt und aufgrund der Verordnung (EU) Nr. 1227/2011 (EUREMIT-Verordnung)28 verpflichtet ist, den Behörden der EU oder der Mitgliedstaaten Informationen zu liefern, muss die gleichen Informationen gleichzeitig und in
 gleicher Form auch der ElCom liefern.
-24
-25
-26
-
-SR 730.0
-Eingefügt durch Ziff. I der V vom 30. Jan. 2013, in Kraft seit 1. Juli 2013
-(AS 2013 559).
-Verordnung (EU) Nr. 1227/2011 des Europäischen Parlaments und des Rates vom
-25. Okt. 2011 über die Integrität und Transparenz des Energiegrosshandelsmarkts,
-Fassung gemäss ABl. L 326 vom 8.12.2011, S. 1.
-
-13
-
-734.71
-
-Energie
-
 2 Der ElCom zu liefern sind insbesondere Angaben:
 
 a.
@@ -914,7 +919,22 @@ Bearbeitung durch die ElCom
 bearbeiten.
 2 Sie bestimmt den Zeitpunkt der erstmaligen Datenlieferung.
 
+27
+28
+
+14
+
+Eingefügt durch Ziff. I der V vom 30. Jan. 2013, in Kraft seit 1. Juli 2013
+(AS 2013 559).
+Verordnung (EU) Nr. 1227/2011 des Europäischen Parlaments und des Rates vom
+25. Okt. 2011 über die Integrität und Transparenz des Energiegrosshandelsmarkts,
+Fassung gemäss ABl. L 326 vom 8.12.2011, S. 1.
+
+Stromversorgungsverordnung
+
 Art. 26c
+
+734.71
 
 Informationssystem
 
@@ -928,12 +948,6 @@ organisatorischen und technischen Mitteln vor unberechtigtem Zugriff.
 
 nach der Datenlieferung. Danach bietet sie sie dem Bundesarchiv an. Daten, die das
 Bundesarchiv nicht für archivierungswürdig hält, werden gelöscht.
-
-14
-
-Stromversorgungsverordnung
-
-734.71
 
 5. Kapitel: Schlussbestimmungen
 1. Abschnitt: Vollzug
@@ -952,11 +966,21 @@ einigen oder sind diese nicht sachgerecht, so kann das BFE in diesen Bereichen
 Ausführungsbestimmungen erlassen.
 5 Für den Beizug von privaten Organisationen gelten die Artikel 23–25 der Energie-
 
-verordnung vom 7. Dezember 199827 sinngemäss.
+verordnung vom 7. Dezember 199829 sinngemäss.
 
 2. Abschnitt: Änderung bisherigen Rechts
 Art. 28
 Die Änderungen bisherigen Rechts werden im Anhang geregelt.
+
+29
+
+SR 730.01
+
+15
+
+734.71
+
+Elektrische Anlagen
 
 3. Abschnitt: Übergangsbestimmungen
 Art. 29
@@ -964,7 +988,7 @@ Art. 29
 Lastgangmessung mit automatischer Datenübermittlung
 
 Erzeuger mit Anschlussbedingungen nach Artikel 28a des Energiegesetzes vom
-26. Juni 199828 sind unabhängig von ihrer Anschlussleistung von der Pflicht zur
+26. Juni 199830 sind unabhängig von ihrer Anschlussleistung von der Pflicht zur
 Installation einer Lastgangmessung mit automatischer Datenübermittlung nach
 Artikel 8 Absatz 5 befreit.
 Art. 30
@@ -974,19 +998,6 @@ Anpassung bestehender Vertragverhältnisse
 1 Verstossen Bestimmungen von bestehenden Verträgen gegen die Vorschriften über
 
 den Netzzugang oder das Netznutzungsentgelt, sind sie ungültig.
-
-27
-28
-
-SR 730.01
-SR 730.0
-
-15
-
-734.71
-
-Energie
-
 2 Führt das Wegfallen von nicht mehr rechtmässigen Bestimmungen zu einer unver-
 
 hältnismässigen Benachteiligung der einen Vertragspartei, so hat sie Anspruch auf
@@ -996,7 +1007,7 @@ Die Verwendung von Einnahmen aus marktorientierten Zuteilungsverfahren gemäss
 Artikel 32 StromVG bedarf einer Bewilligung der ElCom. Der Antrag nach Artikel 20 Absatz 1 an die ElCom muss die weiteren Kosten im Übertragungsnetz ausweisen und darlegen, inwiefern diese nicht durch das Netznutzungsentgelt gedeckt
 sind.
 
-4. Abschnitt:29
+4. Abschnitt:31
 Übergangsbestimmungen zur Änderung vom 12. Dezember 2008
 Art. 31a
 
@@ -1014,10 +1025,24 @@ gilt der Zinssatz nach Artikel 13 Absatz 3 Buchstabe b.
 wurde, oder die über eine nach Artikel 13 Absatz 1 festgelegte, einheitliche und
 sachgerechte Nutzungsdauer oder über einen längeren Zeitraum linear abgeschrieben wurden, können bei der ElCom beantragen, dass für diese Anlagen der Zinssatz
 ohne die Reduktion nach Absatz 1 verrechnet werden darf.
+
+30
+31
+
+16
+
+SR 730.0
+Eingefügt durch Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6467).
+
+Stromversorgungsverordnung
+
+734.71
+
 3 Ist das Netznutzungsentgelt für das Jahr 2009 kleiner als das ausgewiesene Netz-
 
 nutzungsentgelt für das Jahr 2008, so kann die ElCom für das Jahr 2009 die Anwendung des Netznutzungsentgelts des Jahres 2008 genehmigen.
-Art. 31b30
+Art. 31b32
 Art. 31c
 
 Anwendung der neuen Tarife, Veröffentlichung und Rückerstattung
@@ -1026,21 +1051,6 @@ Anwendung der neuen Tarife, Veröffentlichung und Rückerstattung
 
 aus Artikel 13, 31a und 31b ergebenden voraussichtlichen Tarife.
 2 Sie veröffentlichen diese Tarife gemäss Artikel 10 bis spätestens zum 1. April 2009.
-
-29
-30
-
-16
-
-Eingefügt durch Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6467).
-Aufgehoben durch Ziff. I der V vom 30. Jan. 2013, mit Wirkung seit 1. März 2013
-(AS 2013 559).
-
-Stromversorgungsverordnung
-
-734.71
-
 3 Sie erstatten die Differenz zu den bis Ende März 2009 in Rechnung gestellten
 
 Tarifen so schnell als möglich, spätestens mit der nach dem 1. Juli 2009 folgenden
@@ -1056,18 +1066,19 @@ Verfahren.
 2 Verfügungen von Behörden, gegen die kein Rechtsmittel ergriffen wurde, können
 auf Antrag oder von Amtes wegen an die Artikel 13 Absatz 4, 15 Absatz 2 Buchstabe a, 31a–31c angepasst werden, wenn das öffentliche Interesse an der Anwendbarkeit dieser Bestimmungen das private Interesse am Bestand der Verfügung überwiegt.
 
-5. Abschnitt: Inkrafttreten31
+5. Abschnitt: Inkrafttreten33
 Art. 32
 
-…32
+…34
 
 1 Diese Verordnung tritt unter Vorbehalt der Absätze 2–4 am 1. April 2008 in Kraft.
 2 Artikel 11 Absätze 1 und 4 tritt am 1. Januar 2009 in Kraft.
 3 Artikel 2 Absatz 2 Buchstabe d tritt am 1. Januar 2010 in Kraft.
 4 Anhang Ziff. 2 (Energieverordnung) tritt wie folgt in Kraft:
 
-31
 32
+33
+34
 
 a.
 
@@ -1077,11 +1088,8 @@ b.
 
 Artikel 3b, 3f–3i, 3j Absätze 1 und 2, 5 Absatz 1, 17c Absatz 1 und 29 Absätze 4 und 5 treten am 1. Mai 2008 in Kraft.
 
-c.
-
-Die übrigen Bestimmungen von Anhang Ziff. 2 treten am 1. Januar 2009 in
-Kraft.
-
+Aufgehoben durch Ziff. I der V vom 30. Jan. 2013, mit Wirkung seit 1. März 2013
+(AS 2013 559).
 Eingefügt durch Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6467).
 Aufgehoben durch Ziff. I der V vom 12. Dez. 2008, mit Wirkung seit 1. Jan. 2009
@@ -1090,10 +1098,20 @@ Aufgehoben durch Ziff. I der V vom 12. Dez. 2008, mit Wirkung seit 1. Jan. 2009
 17
 
 734.71
+c.
 
-Energie
+18
 
-Anhang 133
+Elektrische Anlagen
+
+Die übrigen Bestimmungen von Anhang Ziff. 2 treten am 1. Januar 2009 in
+Kraft.
+
+734.71
+
+Stromversorgungsverordnung
+
+Anhang 135
 (Art. 13 Abs. 3bis)
 
 Bestimmung des durchschnittlichen Kapitalkostensatzes
@@ -1154,16 +1172,16 @@ der Höhe des risikolosen Zinssatzes für das Fremdkapital festgelegt. Liegt
 dieser bei 2 Prozent oder darunter, so kommt für den Bonitätszuschlag ein
 5-Jahres-Durchschnitt zur Anwendung. Liegt er über 2 Prozent, so wird der
 
-33
-
-18
+35
 
 Eingefügt durch Ziff. II der V vom 30. Jan. 2013, in Kraft seit 1. März 2013
 (AS 2013 559).
 
-Stromversorgungsverordnung
+19
 
 734.71
+
+Elektrische Anlagen
 
 Bonitätszuschlag über den Jahresdurchschnitt des vorangegangenen Kalenderjahres ermittelt.
 2.4
@@ -1229,13 +1247,13 @@ c. 5,5 Prozent oder mehr:
 Die Grenzwerte, deren Über- oder Unterschreitung zu berücksichtigen ist
 (Ziff. 2.2), liegen bei 4,5 und 5,5 Prozent.
 
-19
+20
 
-734.71
+Stromversorgungsverordnung
 
 5
 
-Energie
+734.71
 
 Levered Beta
 
@@ -1298,11 +1316,11 @@ h. 5,0 Prozent oder mehr:
 Die Grenzwerte, deren Über- oder Unterschreitung zu berücksichtigen ist
 (Ziff. 2.3), liegen bei 2,0, 2,5, 3,0, 3,5, 4,0, 4,5 und 5,0 Prozent.
 
-20
-
-Stromversorgungsverordnung
+21
 
 734.71
+
+Elektrische Anlagen
 
 7
 
@@ -1337,23 +1355,28 @@ e. 1,375 Prozent und mehr:
 Die Grenzwerte, deren Über- oder Unterschreitung zu berücksichtigen ist
 (Ziff. 2.3), liegen bei 0,625, 0,875, 1,125 und 1,375 Prozent.
 
-21
+22
+
+Stromversorgungsverordnung
 
 734.71
-
-Energie
-
-Anhang 234
+Anhang 236
 (Art. 28)
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…35
+…37
 
-34
-35
-
-22
+36
+37
 
 Usprünglich: Anhang.
 Die Änderungen können unter AS 2008 1223 konsultiert werden.
+
+23
+
+734.71
+
+24
+
+Elektrische Anlagen
