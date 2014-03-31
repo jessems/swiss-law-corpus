@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 08"
 title: "Loi sur l’information du public, l’accès aux documents et la protection des données personnelles"
 lang: "fr"
-version: "2014-02-01"
-source: "https://www.lexfind.ch/tolv/175052/fr"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/175053/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31380"
 format: "pdf"
 ---
@@ -78,7 +78,7 @@ g) personne concernée, la personne physique ou morale au sujet de laquelle des 
 h) organe, tout membre ou tout mandataire d'une institutionvisée à l’article 3 et assumant, pour le compte de celle-ci, la diffusion active des informations prévue à l’article 18, le
 traitement des demandes d’accès aux documents régies par la présente loi, ou celui de données personnelles;
 i) numéro d’identification personnel commun, le numéro commun à deux ou plusieurs institutions constitué d’une suite de chiffres, comprenant cas échéant des lettres et signes,
-qui est destiné à identifier des personnes physiques ou morales recensées auprès de ces institutions.(8)
+qui est destiné à identifier des personnes physiques ou morales recensées auprès de ces institutions.(9)
 
 Titre II(2) Information du public et accès aux documents
 Chapitre I(2) Publicité des séances
@@ -465,7 +465,7 @@ Art. 48(2) Accès et autres droits
 justifient d’un intérêt digne de protection l’emportant sur les éventuels intérêts opposés d’autres proches de la personne décédée et sur la volonté connue ou présumable que cette
 dernière avait à ce propos de son vivant.
 2 L’article 44, alinéas 2 et 3, ainsi que les articles 45 et 46, s’appliquent par analogie.
-3 L’article 55A de la loi sur la santé, du 7 avril 2006, est réservé. (9)
+3 L’article 55A de la loi sur la santé, du 7 avril 2006, est réservé. (10)
 
 Section 4(2) Mise en œuvre
 Art. 49(2) Phases non contentieuses
@@ -525,12 +525,12 @@ Art. 52(2) Coordination
 Afin de garantir une application coordonnée des principes applicables en matière d’information relative aux activités des institutions et de ceux régissant la protection des données
 personnelles, il est institué la fonction de préposé cantonal à la protection des données et à la transparence.
 
-Art. 53(7) Désignation
+Art. 53(8) Désignation
 1 Le Grand Conseil élit pour 5 ans, sur proposition du Conseil d’Etat, un préposé cantonal à la protection des données et à la transparence ainsi qu’un préposé adjoint. Ils sont
 immédiatement rééligibles.
 2 L’article 115A de la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985, est applicable.
 3 Pour le surplus, le Conseil d’Etat règle les modalités de l’élection.
-Art. 53A(7) Incompatibilité
+Art. 53A(8) Incompatibilité
 1 La qualité de préposé cantonal ou de préposé adjoint est incompatible avec celles :
 a) de membre, d’organe, de salarié ou de mandataire d’une institution publique ou d’une personne morale de droit privé entrant dans le champ d’application de la présente loi en
 application de l’article 3;
@@ -554,13 +554,13 @@ Art. 54(2) Statut
 Indépendance et autonomie
 
 1 Le préposé cantonal et le préposé adjoint s’acquittent de leurs tâches en toute indépendance et de manière autonome. Ils sont toutefois rattachés administrativement au département
-présidentiel, aux fins de l’exercice des droits et de l’allocation des moyens garantis par la présente loi, en vue de l’accomplissement de leurs tâches légales.(7)
+présidentiel, aux fins de l’exercice des droits et de l’allocation des moyens garantis par la présente loi, en vue de l’accomplissement de leurs tâches légales.(8)
 Récusation
 
 2 Il doit se récuser aux conditions fixées par l’article 15, alinéa 2, de la loi sur la procédure administrative, du 12 septembre 1985.
 Rémunération
 
-3 Le Conseil d’Etat fixe le mode de rémunération du préposé cantonal et du préposé adjoint. (7)
+3 Le Conseil d’Etat fixe le mode de rémunération du préposé cantonal et du préposé adjoint. (8)
 4 Ils peuvent être mis au bénéfice de la même protection sociale que celle accordée aux agents de la fonction publique cantonale.
 Art. 55(2) Ressources
 Budget spécifique
@@ -571,7 +571,7 @@ contrôle instaurés par la loi sur la surveillance de la gestion administrative
 comptes, du 10 juin 2005.
 Secrétariat permanent
 
-3 Il dispose d’un secrétariat permanent rattaché administrativement au département présidentiel et doté de personnel administratif et technique (PAT). (7)
+3 Il dispose d’un secrétariat permanent rattaché administrativement au département présidentiel et doté de personnel administratif et technique (PAT). (8)
 Imputation à des tiers
 
 4 Le financement de l’activité du préposé cantonal peut être mis à la charge des institutions publiques ou des personnes morales et privées visées à l’article 3, alinéas 1 et 2. Le Conseil
@@ -664,8 +664,9 @@ c) pour le contrevenant relevant d'un autre service de l'administration cantonal
 ou, pour la chancellerie d'Etat, par le chancelier d'Etat;
 d) pour le contrevenant relevant d'une commune, par l'exécutif communal;
 e) pour le contrevenant relevant d'un établissement public autonome, par l’instance directrice supérieure de l’établissement ou, pour l'université, par le rectorat;
-f) pour le contrevenant relevant d'une fondation de droit public, par le Conseil de fondation;
-g) pour le contrevenant ne relevant pas de l'une des entités ci-dessus, par le Conseil d'Etat.
+f) pour le contrevenant relevant de la Haute école spécialisée de Suisse occidentale – Genève, par le conseil de direction; (7)
+g) pour le contrevenant relevant d'une fondation de droit public, par le Conseil de fondation; (7)
+h) pour le contrevenant ne relevant pas de l'une des entités ci-dessus, par le Conseil d'Etat. (7)
 4 Les contrevenants à la présente loi sont en outre passibles des sanctions disciplinaires prévues par leur statut spécifique.
 
 Titre VI(2) Dispositions finales et transitoires
@@ -696,7 +697,7 @@ préposé cantonal avec les mentions requises par l’article 43, alinéa 1.(2)
 Modifications du 20 septembre 2013
 
 6 En dérogation à l’article 53, alinéa 1, la première période de fonction du préposé cantonal et du préposé adjoint après l’entrée en vigueur de la loi 11036, du 20 septembre 2013,
-s’étendra du 1er janvier 2014 au 30 juin 2018. (7)
+s’étendra du 1er janvier 2014 au 30 juin 2018. (8)
 Art. 69(3) Disposition expérimentale relative à l’administration en ligne
 Dérogations
 
@@ -708,9 +709,9 @@ a) l’exigence de tâches « légales », en application de l’article 35, ali
 b) le caractère « nécessaire » du traitement en vue de l’accomplissement des tâches légales, au sens des articles 35, alinéas 1 et 2, 36, alinéa 1, lettre a, et 41, alinéa 1, lettre a;
 c) le caractère « absolument indispensable » du traitement pour l’accomplissement de la tâche légale, en application de l’article 35, alinéa 2;
 d) l’exigence d’un « lien matériel étroit » entre différentes tâches prévues par des législations différentes en vue de permettre l’utilisation du numéro AVS, au sens de l’article 35,
+
 alinéa 4, 2e phrase;
 e) le caractère « reconnaissable » de la collecte prévue par l’article 38, alinéa 1;
-
 f) la démonstration par l’institution requérante d’un traitement conforme aux articles 35 à 38 entre institutions publiques soumises à la loi, en application de l’article 39, alinéa 1,
 lettre a, et sa vérification par l’autorité requise, en application de l’article 39, alinéa 2 ab initio;
 g) la communication subséquente au responsable, au sens de l’article 39, alinéa 2;
@@ -789,11 +790,13 @@ a. : chap. I (d. : chap. II-VI >> chap. I-V du titre II), 30-31 ( d. : 32-36 >> 
 27.05.2011 27.09.2011
 6. n.t. : rectification selon 7C/1, B 2 05 (29/2)
 04.03.2013 04.03.2013
-7. n. : 53A, 68/6; n.t. : 53, 54/3;
+7. n. : (d. : 64/3f-g >> 64/3g-h) 64/3f
+29.08.2013 01.04.2014
+8. n. : 53A, 68/6; n.t. : 53, 54/3;
 20.09.2013 16.11.2013
 n.t. : 54/1, 55/3
 11.12.2013
-8. n. : 4/i
+9. n. : 4/i
 20.09.2013 01.12.2013
-9. n. : 48/3
+10. n. : 48/3
 29.11.2013 01.02.2014
