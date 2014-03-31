@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.25"
 title: "Reglement über den Finanzhaushalt und den Finanzausgleich der Römisch-katholischen Körperschaft des Kantons Zürich (Finanzreglement)"
 lang: "de"
-version: "2013-07-01"
-source: "https://zh.odat.ch/cc/182.25-082.html"
+version: "2014-04-01"
+source: "https://zh.odat.ch/cc/182.25-084.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23036"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -53,15 +53,23 @@ Die Kirchgemeinden verwenden den vom Synodalrat festgelegten Kontenplan. Im Übr
 
 Die kantonalen Bestimmungen zur Bildung von Rückstellungen für Finanzausgleichsbeiträge sind sinngemäss auch für die Zentralkassenbeiträge der Kirchgemeinden anwendbar. Der Synodalrat regelt die Einzelheiten und das Verfahren.
 
-###### § 7 Finanzhaushalts- und Rechnungsprüfung
+###### § 7[^3] Finanzhaushalts- und Rechnungsprüfung
 
-Die Prüfung der Finanzhaushalte der Kirchgemeinden erfolgt durch die Rechnungsprüfungskommission (RPK). Als Mitglieder der RPK sind alle stimmberechtigten Mitglieder der Kirchgemeinde wählbar.
+<sup>1</sup> Die Rechnungsprüfungskommission ist zuständig für die Kontrolle des Finanzhaushaltes der Kirchgemeinde. Sie hat die Prüfung des Finanzhaushaltes und des Rechnungswesens nach finanzpolitischen und finanztechnischen Gesichtspunkten vorzunehmen.
+
+<sup>2</sup> Sie besteht aus mindestens drei Mitgliedern, einschliesslich der Präsidentin oder des Präsidenten.
+
+<sup>3</sup> Als Mitglied der Rechnungsprüfungskommission ist wählbar, wer im Zeitpunkt der Wahl stimm- und wahlberechtigtes Mitglied der Kirchgemeinde ist. Die Kirchgemeindeordnung kann den Wohnsitz in einer anderen römisch-katholischen Kirchgemeinde des Kantons Zürich vorsehen.
+
+<sup>4</sup> Die Wahl der Rechnungsprüfungskommission und der Präsidentin oder des Präsidenten findet durch die Kirchgemeindeversammlung statt, sofern die Kirchgemeindeordnung nicht die Wahl an der Urne vorsieht. Mit Ausnahme der Präsidentin oder des Präsidenten konstituiert sie sich selber.
+
+<sup>5</sup> Die finanztechnische Prüfung des Kirchgemeindehaushaltes muss durch eine Person geleitet werden, die über die notwendige Fachkunde verfügt. Erfüllt kein Mitglied der Rechnungsprüfungskommission diese Anforderung, ist eine externe Prüfstelle nach den Vorschriften des kantonalen Rechts für die politischen Gemeinden einzusetzen. Der Synodalrat legt zusammen mit der Rekurskommission in einem Merkblatt die Anforderungen an die Fachkunde fest.
 
 ###### § 8 Gesamtrechnung
 
 <sup>1</sup> Die Gesamtrechnung fasst die Aufwendungen und Erträge der Kirchgemeinden und der kantonalen Körperschaft unter Weglassung der Beiträge der Kirchgemeinden an die Zentralkasse, der Finanzausgleichsbeiträge und der Baubeiträge pauschal zusammen.
 
-<sup>2</sup> Sie bildet die Grundlage für den Nachweis, dass die Erträge der Kirchensteuern der juristischen Personen entsprechend der negativen Zweckbindung gemäss § 25 Abs. 2 des Kirchengesetzes[^3] nicht für kultische Zwecke verwendet werden.
+<sup>2</sup> Sie bildet die Grundlage für den Nachweis, dass die Erträge der Kirchensteuern der juristischen Personen entsprechend der negativen Zweckbindung gemäss § 25 Abs. 2 des Kirchengesetzes[^4] nicht für kultische Zwecke verwendet werden.
 
 <sup>3</sup> Der Synodalrat erstellt jährlich die Gesamtrechnung. Er leitet diese bis spätestens Ende Juni des auf das Rechnungsjahr folgenden Jahres an die Revisionsstelle der kantonalen Körperschaft weiter.
 
@@ -232,7 +240,7 @@ Der Synodalrat bestellt auf Amtsdauer Rechnungsrevisorinnen oder -revisoren zur 
 
 ###### § 35 Gliederung
 
-<sup>1</sup> Das Tätigkeitsprogramm gemäss § 19 Abs. 2 des Kirchengesetzes[^3] umfasst die Bereiche Bildung, Soziales, Kultur und weitere Tätigkeiten.
+<sup>1</sup> Das Tätigkeitsprogramm gemäss § 19 Abs. 2 des Kirchengesetzes[^4] umfasst die Bereiche Bildung, Soziales, Kultur und weitere Tätigkeiten.
 
 <sup>2</sup> Der Synodalrat kann die einzelnen Bereiche unterteilen, sofern die bereichsweise Zusammenfassung der Tätigkeiten gewahrt bleibt.
 
@@ -250,7 +258,7 @@ Der Synodalrat bestellt auf Amtsdauer Rechnungsrevisorinnen oder -revisoren zur 
 
 ###### § 37 Berichterstattung
 
-<sup>1</sup> Die Berichterstattung über die Verwendung der Kostenbeiträge einer Beitragsperiode von sechs Jahren gemäss § 20 Abs. 1 des Kirchengesetzes[^3] und über die Wirksamkeit des Tätigkeitsprogramms folgt dessen Gliederung.
+<sup>1</sup> Die Berichterstattung über die Verwendung der Kostenbeiträge einer Beitragsperiode von sechs Jahren gemäss § 20 Abs. 1 des Kirchengesetzes[^4] und über die Wirksamkeit des Tätigkeitsprogramms folgt dessen Gliederung.
 
 <sup>2</sup> Sie gibt insbesondere Auskunft über allfällige Abweichungen zwischen beabsichtigter und tatsächlicher Wirkung der erfassten Tätigkeiten.
 
@@ -258,7 +266,7 @@ Der Synodalrat bestellt auf Amtsdauer Rechnungsrevisorinnen oder -revisoren zur 
 
 ###### § 38 Zuständigkeit
 
-<sup>1</sup> Der Synodalrat entscheidet, welche Tätigkeiten der Kirchgemeinden und der kantonalen Körperschaft Bedeutung für die ganze Gesellschaft im Sinn von § 19 Abs. 2 des Kirchengesetzes[^3] haben.
+<sup>1</sup> Der Synodalrat entscheidet, welche Tätigkeiten der Kirchgemeinden und der kantonalen Körperschaft Bedeutung für die ganze Gesellschaft im Sinn von § 19 Abs. 2 des Kirchengesetzes[^4] haben.
 
 <sup>2</sup> Er erstellt das Tätigkeitsprogramm auf die Dauer von sechs Jahren und besorgt die Berichterstattung über die Verwendung der Kostenbeiträge einer Beitragsperiode. Er reicht Tätigkeitsprogramm und Berichterstattung der zuständigen Direktion des Regierungsrates ein.
 
@@ -268,7 +276,7 @@ Der Synodalrat bestellt auf Amtsdauer Rechnungsrevisorinnen oder -revisoren zur 
 
 ###### § 39 Grundsatz
 
-Die Erträge aus den Kirchensteuern der juristischen Personen unterliegen gemäss § 25 Abs. 2 des Kirchengesetzes[^3] der negativen Zweckbindung. Sie dürfen nicht für kultische Zwecke verwendet werden.
+Die Erträge aus den Kirchensteuern der juristischen Personen unterliegen gemäss § 25 Abs. 2 des Kirchengesetzes[^4] der negativen Zweckbindung. Sie dürfen nicht für kultische Zwecke verwendet werden.
 
 ###### § 40 Nachweis
 
@@ -364,7 +372,7 @@ Neutrale Aufwendungen, zusätzliche Abschreibungen und allfällige weitere Aufwe
 
 ###### § 50 Sonderaufwendungen
 
-<sup>1</sup> In Ausnahmefällen kann die Synode auf Antrag des Synodalrates den Normaufwand einer Kirchgemeinde um Sonderaufwendungen erhöhen. Diese können insbesondere übergemeindliche Aufgaben oder ausserordentliche Sanierungsleistungen enthalten, wie z. B. Abschreibungen Bilanzfehlbetrag.
+<sup>1</sup> In Ausnahmefällen kann die Synode auf Antrag des Synodalrates den Normaufwand einer Kirchgemeinde um Sonderaufwendungen erhöhen. Diese können insbesondere übergemeindliche Aufgaben oder ausserordentliche Sanierungsleistungen enthalten, wie z.B. Abschreibungen Bilanzfehlbetrag.
 
 <sup>2</sup> Sonderaufwendungen können auf Gesuch hin dem Normaufwand auch angerechnet werden, wenn zur Erfüllung des seelsorgerischen Auftrags die Kirchgemeinde einen Steuerfuss erheben muss, der mehr als drei Prozentpunkte über dem Normsteuerfuss liegt. Der Synodalrat überprüft zusammen mit der Kirchenpflege und dem Seelsorgeteam die Finanzsituation der Kirchgemeinde und entscheidet im Einvernehmen mit dem Generalvikar über die Höhe eines anrechenbaren Sonderbeitrags.
 
@@ -397,8 +405,8 @@ Der Synodalrat teilt den Kirchgemeinden die Normaufwandsausgleichsbeiträge bis 
 - a. um 20%, wenn der Kirchgemeindesteuerfuss den Normsteuerfuss um 0,5 bis 1,0 Prozentpunkte unterschreitet,
 - b. um 55%, wenn der Kirchgemeindesteuerfuss den Normsteuerfuss um 1,1 bis 2,0 Prozentpunkte unterschreitet,
 - c. um 100%, wenn der Kirchgemeindesteuerfuss den Normsteuerfuss um mehr als 2,0 Prozentpunkte unterschreitet,
-- d. [^4] um 50%, wenn das Eigenkapital der Kirchgemeinde in Staatssteuerprozenten gerechnet den Normsteuerfuss um das 2-Fache überschreitet,
-- e. [^4] um 100%, wenn das Eigenkapital der Kirchgemeinde in Staatssteuerprozenten gerechnet den Normsteuerfuss um das 2,5-Fache überschreitet.
+- d. [^5] um 50%, wenn das Eigenkapital der Kirchgemeinde in Staatssteuerprozenten gerechnet den Normsteuerfuss um das 2-Fache überschreitet,
+- e. [^5] um 100%, wenn das Eigenkapital der Kirchgemeinde in Staatssteuerprozenten gerechnet den Normsteuerfuss um das 2,5-Fache überschreitet.
 
 <sup>3</sup> Die Kürzung erfolgt nachträglich im Zusammenhang mit der Aufarbeitung der Rechnungswerte der Kirchgemeinden für die Publikation der Berechnungsgrundlagen für den Finanzausgleich.
 
@@ -460,5 +468,6 @@ Die kantonale Körperschaft richtet für das Jahr 2010 aus der Zentralkasse sinn
 
 [^1]: OS 64, 815.
 [^2]: LS 182.10.
-[^3]: LS 180.1.
-[^4]: Eingefügt durch B vom 18. April 2013 (OS 68, 271; ABl 2013-07-19). In Kraft seit 1. Juli 2013.
+[^3]: Fassung gemäss B vom 5. Dezember 2013 (OS 69, 105; ABl 2013-12-13). In Kraft seit 1. April 2014.
+[^4]: LS 180.1.
+[^5]: Eingefügt durch B vom 18. April 2013 (OS 68, 271; ABl 2013-05-03). In Kraft seit 1. Juli 2013.
