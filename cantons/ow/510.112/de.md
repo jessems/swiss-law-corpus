@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "510.112"
 title: "Ausführungsbestimmungen über Kosten für Polizeidienste"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/67609/de"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/67611/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13178"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 510.112
 Ausführungsbestimmungen
 über Kosten für Polizeidienste
-vom 11. Januar 2005 (Stand 1. Januar 2012)
+vom 11. Januar 2005 (Stand 1. April 2014)
 Der Regierungsrat des Kantons Obwalden,
 in Ausführung des Allgemeinen Gebührengesetzes vom 21. April 2005 1)
 und von Artikel 16 Absatz 3 Buchstabe a der Gebührenordnung für die
@@ -31,33 +31,28 @@ Die Ausführungsbestimmungen regeln die Erhebung von Kosten für die
 Einsätze und Dienstleistungen der Polizei.
 2
 
-Sie werden im Rahmen und nach den Grundsätzen der Allgemeinen
-Gebührengesetzgebung in Rechnung gestellt. *
+Sie werden im Rahmen und nach den Grundsätzen der Allgemeinen Gebührengesetzgebung in Rechnung gestellt. *
 Art. 2
 
 Verzicht
 
 1
 
-Auf die Erhebung von Kosten wird verzichtet bei Einsätzen und
-Dienstleistungen für kirchliche, patriotische und gemeinnützige Anlässe,
-Veranstaltungen an den ordentlichen Fasnachtstagen sowie Anlässe,
-welche der Kanton veranstaltet oder mitträgt.
+Auf die Erhebung von Kosten wird verzichtet bei Einsätzen und Dienstleistungen für kirchliche, patriotische und gemeinnützige Anlässe, Veranstaltungen an den ordentlichen Fasnachtstagen sowie Anlässe, welche
+der Kanton veranstaltet oder mitträgt.
 2
 
 Im Übrigen kann das Sicherheits- und Justizdepartement 4) von sich aus
-oder auf Gesuch auf die Erhebung von Kosten ganz oder teilweise
-verzichten.
-1
-2
-3
-4
+oder auf Gesuch auf die Erhebung von Kosten ganz oder teilweise verzichten.
+1)
+2)
+3)
+4)
 
 GDB 643.1
 GDB 134.15
 GDB 501.1
-Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des
-Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst
+Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst
 
 OGS 2005, 6
 
@@ -80,15 +75,7 @@ Mannschaftseinsatz
 
 1
 
-Ausserordentliche Mannschaftseinsätze im Dienstleistungs-, Bergungsund Rettungsbereich sowie zu Gunsten von Drittpersonen,
-Organisationen,
-Vereinen
-und
-Anlässen
-werden
-je
-Polizeiangestellte/Polizeiangestellten und Stunde wie folgt in Rechnung
-gestellt (Beträge in Fr.):
+Ausserordentliche Mannschaftseinsätze im Dienstleistungs-, Bergungsund Rettungsbereich sowie zu Gunsten von Drittpersonen, Organisationen, Vereinen und Anlässen werden je Polizeiangestellte/Polizeiangestellten und Stunde wie folgt in Rechnung gestellt (Beträge in Fr.):
 a.
 Polizeibegleitung von Ausnahmetransporten
 110.–
@@ -119,37 +106,32 @@ Kadaverbeseitigung Kleintier
 k.
 andere verrechenbare Einsätze
 100.– bis 150.–
+2
+
+Die Gebühren für die Polizeibegleitung von kantonsüberschreitenden
+Ausnahmetransporten in der Zentralschweiz richten sich nach der Tarifordnung über die Gebühren zur Interkantonalen Vereinbarung über die
+Zusammenarbeit im Bereich der polizeilichen Begleitung von Ausnahmetransporten vom 31. Oktober 20135). *
 Art. 5
 
 Fahrzeugeinsätze
 
 1
 
-Für den Einsatz von Fahrzeugen wird eine Grundgebühr und die
-Kilometerleistung verrechnet. Für Spezialfahrzeuge (Motorboot usw.) gilt
-ein Kostenansatz pro Einsatzstunde.
+Für den Einsatz von Fahrzeugen wird eine Grundgebühr und die Kilometerleistung verrechnet. Für Spezialfahrzeuge (Motorboot usw.) gilt ein
+Kostenansatz pro Einsatzstunde.
 2
 
-Pro Einsatzfahrzeug wird folgende Grund- und Kilometergebühr in
-Rechnung gestellt (Beträge in Fr.):
-a.
-b.
+Pro Einsatzfahrzeug wird folgende Grund- und Kilometergebühr in Rechnung gestellt (Beträge in Fr.):
+5)
 
 2
 
-Einsatzfahrzeug Grundgebühr
-Motorrad
-15.–
-allgemeine
-25.–
-Einsatzfahrzeuge
-(Zivilfahrzeuge)
-
-Kilometergebühr
-1.–
-1.–
+GDB 510.211
 
 510.112
+
+a.
+b.
 
 c.
 
@@ -162,27 +144,29 @@ g.
 Art. 6
 
 Einsatzfahrzeug
-Patrouillenfahrze
-ug VSP,
-Spezialfahrzeug
-KTD
+Motorrad
+allgemeine Einsatzfahrzeuge
+(Zivilfahrzeuge)
+Patrouillenfahrzeug VSP, Spezialfahrzeug KTD
 Geländefahrzeug
 samt Anhänger
-Unfallpikettfahrze
-ug
-Motorboot (je
-Einsatzstunde,
-exkl.
+Unfallpikettfahrzeug
+Motorboot (je Einsatzstunde, exkl.
 Zugfahrzeug)
 Schlauchboot (je
 Einsatzstunde,
-exkl.
-Zugfahrzeug)
+exkl. Zugfahrzeug)
 
 Grundgebühr
+15.–
 25.–
 
 Kilometergebühr
+1.–
+1.–
+
+25.–
+
 2.–
 
 35.–
@@ -206,9 +190,7 @@ Signalisations-, Absperr- und Beleuchtungsmaterial
 1
 
 Der Einsatz und die leihweise Abgabe von Signalisations-, Absperr- und
-Beleuchtungsmaterial wird je Stück und Tag verrechnet. Muss das
-Material transportiert werden, so wird der Transport zusätzlich in
-Rechnung gestellt.
+Beleuchtungsmaterial wird je Stück und Tag verrechnet. Muss das Material transportiert werden, so wird der Transport zusätzlich in Rechnung gestellt.
 2
 
 Pro Stück und Tag wird folgende Gebühr in Rechnung gestellt (Beträge
@@ -246,22 +228,21 @@ anderes Material oder andere Gegenstände
 h.
 Tachoscheibenauswertungen
 nach Aufwand
+
+3
+
+510.112
 3
 
 Für verlorenes oder beschädigtes Material werden der Ersatzwert oder
 die Reparaturkosten in Rechnung gestellt.
-3
-
-510.112
 Art. 7
 
 Verbrauchsmaterial
 
 1
 
-Verbrauchsmaterial wird grundsätzlich nach Aufwand (Ersatz) in
-Rechnung gestellt. Die damit verbundenen Umtriebe sind in den
-Gebühren enthalten.
+Verbrauchsmaterial wird grundsätzlich nach Aufwand (Ersatz) in Rechnung gestellt. Die damit verbundenen Umtriebe sind in den Gebühren enthalten.
 2
 
 Es werden folgende Gebühren in Rechnung gestellt (Beträge in Fr.):
@@ -291,8 +272,7 @@ Foto, Pläne und Skizzen
 
 1
 
-Foto, Pläne und Skizzen werden grundsätzlich nach Aufwand in
-Rechnung gestellt.
+Foto, Pläne und Skizzen werden grundsätzlich nach Aufwand in Rechnung gestellt.
 2
 
 Es gelten folgende Grundgebühren (Beträge in Fr.):
@@ -328,51 +308,38 @@ Pläne und Skizzen (nach Aufwand)
 g.
 Farbkopie, Farbausdruck
 17.–
+
+4
+
+510.112
 Art. 9
 
 Erkennungsdienst und Kriminaltechnik
 
 1
 
-Erkennungsdienstliche und kriminaltechnische
-grundsätzlich nach Aufwand in Rechnung gestellt.
-
-Arbeiten
-
-werden
-
+Erkennungsdienstliche und kriminaltechnische Arbeiten werden grundsätzlich nach Aufwand in Rechnung gestellt.
 2
 
 Es gelten folgende Gebühren (Beträge in Fr.):
 a.
 Drogentest
-4
-
 35.– bis 220.–
-
-510.112
 b.
-c.
-d.
-e.
-f.
-
 Mikrospurenuntersuch
 35.– bis 220.–
+c.
 übrige spezielle Tätigkeiten
 35.– bis 220.–
+d.
 Identitätskontrolle bei Einsargung
 110.–
-Ausweisprüfung;
-Dakty;
-Forens.
-Datensicherungen
-(exkl.
-Materialkosten)
+e.
+Ausweisprüfung; Dakty; Forens. Datensicherungen (exkl. Materialkosten)
 nach Aufwand
+f.
 Materialkosten Spurensicherung (Folien, Kontrastmittel usw.) nach
 Aufwand
-
 3. Verwaltungsgebühren
 Art. 10
 
@@ -380,10 +347,9 @@ Alarmanlagen und Diebesfallen
 
 1
 
-Die Aufschaltbedingungen für Alarm- und Überwachungsanlagen
-werden besonders geregelt. Der Verwaltungsaufwand für Aufschaltung
-und Überwachung sowie die Installation von Diebesfallen werden in
-Rechnung gestellt.
+Die Aufschaltbedingungen für Alarm- und Überwachungsanlagen werden besonders geregelt. Der Verwaltungsaufwand für Aufschaltung und
+Überwachung sowie die Installation von Diebesfallen werden in Rechnung
+gestellt.
 2
 
 Es werden folgende Gebühren belastet (Beträge in Fr.):
@@ -400,8 +366,7 @@ c1. Ändern des Alarmdossiers (nach Aufwand)
 d.
 Fehlalarme mit Ausrücken der Polizei je
 160.– bis 530.–
-d1. Fehlalarme für Anlagen, die nicht direkt auf die Polizeizentrale
-aufgeschaltet sind, je
+d1. Fehlalarme für Anlagen, die nicht direkt auf die Polizeizentrale aufgeschaltet sind, je
 320.– bis 530.–
 e.
 Diebesfallen samt Überwachung (nach Aufwand)
@@ -412,15 +377,18 @@ chemische Fangmittel (nach Aufwand)
 g.
 Überwachungssysteme (exkl. Arbeitsaufwand)
 150.– bis 1 200.–
+
+5
+
+510.112
 Art. 11
 
 Verwaltungstätigkeit und -vollzug
 
 1
 
-Für folgende Verwaltungstätigkeiten und -vollzüge sowie für die
-Lagerung nicht fristgerecht abgeholter Fahrzeuge werden in Rechnung
-gestellt (Beträge in Fr.):
+Für folgende Verwaltungstätigkeiten und -vollzüge sowie für die Lagerung nicht fristgerecht abgeholter Fahrzeuge werden in Rechnung gestellt
+(Beträge in Fr.):
 a.
 Einholen Strafregisterauszug
 Bundestarif plus 20 Prozent
@@ -435,18 +403,6 @@ in Halle / im Freien
 1.
 Lastwagen/Car
 35.– / 25.–
-5
-
-510.112
-
-d.
-
-e.
-f.
-g.
-h.
-i.
-
 2.
 Personenwagen
 20.– / 15.–
@@ -465,6 +421,7 @@ Motorboot
 7.
 Boot
 15.– / 10.–
+d.
 Stückgut, je Tag
 1.
 pro m³ bis 1 000 kg
@@ -472,23 +429,21 @@ pro m³ bis 1 000 kg
 2.
 je weitere Tonne
 15.–
+e.
 Zustellung eines Fahrrades/Motorfahrrades
 15.– bis 55.–
+f.
 Zustellungen und Verfügungen (Fahrzeug- und Kilometerkosten)
 nach Aufwand
-Fahrzeug-Blockierung
-mit
-Hemmschuh,
-ohne
-Zeit
-und
-Fahrzeugeinsatz
+g.
+Fahrzeug-Blockierung mit Hemmschuh, ohne Zeit und Fahrzeugeinsatz
 30.–
+h.
 Vermittlungen durch Fundbüro
 15.– bis 55.–
+i.
 Hundesteuer, Einzug
 55.– bis 110.–
-
 Art. 12
 
 Übermittlungskosten
@@ -496,8 +451,7 @@ Art. 12
 1
 
 Die Aufwendungen für Telefon, Fax, Telex und Funk sind nach Tarif
-bzw. Grundgebühr in Rechnung zu stellen. Die Kosten sind in der
-Rechnung detailliert aufzuführen.
+bzw. Grundgebühr in Rechnung zu stellen. Die Kosten sind in der Rechnung detailliert aufzuführen.
 2
 
 Es werden folgende Gebühren belastet (Beträge in Fr.):
@@ -510,6 +464,10 @@ Tarif plus 20 Prozent
 c.
 Funk, Pauschale
 15.– bis 210.–
+
+6
+
+510.112
 Art. 13
 
 Rapporte, Berichte und Bewilligungen
@@ -536,9 +494,6 @@ Bewilligungen (nach Aufwand)
 e.
 Bestätigung für Versicherungen (ohne Rapport)
 20.– bis 55.–
-6
-
-510.112
 4. Schlussbestimmungen
 Art. 14
 
@@ -547,7 +502,7 @@ Aufhebung bisherigen Rechts
 1
 
 Die Ausführungsbestimmungen über Kosten für Polizeidienste vom 29.
-Juni 19935) werden aufgehoben.
+Juni 19936) werden aufgehoben.
 Art. 15
 1
 
@@ -560,15 +515,14 @@ Ursprüngliche Fundstelle: OGS 2005, 6
 geändert durch
 - Nachtrag vom 20. Dezember 2005, in Kraft seit 1. Januar 2006 (OGS
 2006, 1),
-- die Ausführungsbestimmungen über die Bereinigung des
-Verordnungsrechts des Regierungsrats vom 1. Mai 2007, in Kraft seit 1.
-August 2007 (OGS 2007, 26 und 35),
+- die Ausführungsbestimmungen über die Bereinigung des Verordnungsrechts des Regierungsrats vom 1. Mai 2007, in Kraft seit 1. August 2007
+(OGS 2007, 26 und 35),
 - Nachtrag vom 23. August 2010, in Kraft seit 1. Januar 2011 (OGS 2010,
 55),
-- die Ausführungsbestimmungen zur Bürgerrechtsverordnung vom 8.
-November 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 63)
+- die Ausführungsbestimmungen zur Bürgerrechtsverordnung vom 8. November 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 63)
+- Nachtrag vom 4. Februar 2014, in Kraft seit 1. April 2014 (OGS 2014, 8)
 
-5
+6)
 
 OGS 1993, 112, OGS 2000, 19
 7
@@ -601,10 +555,12 @@ OGS 2006, 1
 01.05.2007
 23.08.2010
 08.11.2011
+04.02.2014
 
 01.08.2007
 01.01.2011
 01.01.2012
+01.04.2014
 
 Erlass
 Art. 10 Abs. 2,
@@ -612,14 +568,17 @@ b.
 Art. 1 Abs. 2
 Ingress
 Art. 13 Abs. 2
+Art. 4 Abs. 2
 
 geändert
 geändert
 geändert
+eingefügt
 
 OGS 2007, 26
 OGS 2010, 55
 OGS 2011, 63
+OGS 2014, 8
 
 8
 
@@ -639,6 +598,7 @@ Fundstelle
 Erlass
 Ingress
 Art. 1 Abs. 2
+Art. 4 Abs. 2
 Art. 10 Abs. 2,
 b.
 Art. 13 Abs. 2
@@ -646,21 +606,25 @@ Art. 13 Abs. 2
 11.01.2005
 23.08.2010
 01.05.2007
+04.02.2014
 20.12.2005
 
 01.01.2005
 01.01.2011
 01.08.2007
+01.04.2014
 01.01.2006
 
 Erstfassung
 geändert
 geändert
+eingefügt
 geändert
 
 OGS 2005, 6
 OGS 2010, 55
 OGS 2007, 26
+OGS 2014, 8
 OGS 2006, 1
 
 08.11.2011
