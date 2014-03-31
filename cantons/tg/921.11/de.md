@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "921.11"
 title: "Verordnung des Regierungsrates zum Waldgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/921.11/versions/893/show_as_json"
+version: "2014-04-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/921.11/versions/2309/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17443"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Verordnung des Regierungsrates zum Waldgesetz
 
-vom 26.03.1996 (Stand 01.01.2008)
+(TG WaldV)
+
+vom 26.03.1996 (Stand 01.04.2014)
 
 # 1. Allgemeine Bestimmungen
 
@@ -24,8 +26,8 @@ vom 26.03.1996 (Stand 01.01.2008)
 <sup>2</sup> Es ist zuständig für: \*
 
 - 1. den Entscheid über Bewilligungsgesuche für Veranstaltungen im Wald;
-- 2. Entnahmen aus dem Waldfonds bis zu einer Höhe von Fr. 50 000.–;
-- 3. Abgrenzungen von Wald und Bauzonen;
+- 2. Entnahmen aus dem Waldfonds bis zu einer Höhe von Fr. 50'000;
+- 3. \* Abgrenzungen von Wald und Nutzungszonen;
 - 4. den Erlass forstlicher Planungs- und Bewirtschaftungsvorschriften.
 
 ###### § 2 Zuständigkeit des Forstdienstes
@@ -36,7 +38,7 @@ vom 26.03.1996 (Stand 01.01.2008)
 
 ###### § 3 Ufergehölze
 
-<sup>1</sup> Ufergehölze im Sinne von § 2 Absatz 2 des Gesetzes sind Bestockungen, die
+<sup>1</sup> Ufergehölze im Sinne von § 2 Abs. 2 des Gesetzes sind Bestockungen, die
 
 - 1. aus Waldbäumen oder Waldsträuchern zusammengesetzt sind,
 - 2. entlang oberirdischer Gewässer stehen,
@@ -50,7 +52,7 @@ vom 26.03.1996 (Stand 01.01.2008)
 
 <sup>2</sup> Für Rodungsgesuche und Waldfeststellungen sind die betroffenen Waldeigentümer mit Wohnsitz ausserhalb des Kantons und schweizerischem Zustelldomizil auf die Auflage hinzuweisen.
 
-<sup>3</sup> Die Auflagefrist für Waldfeststellungen, die nicht der Abgrenzung von Wald und Bauzonen dienen, beträgt 20 Tage.
+<sup>3</sup> Die Auflagefrist für Waldfeststellungen, die nicht der Abgrenzung von Wald und Nutzungszonen dienen, beträgt 20 Tage. \*
 
 <sup>4</sup> Regionale Waldpläne werden während 30 Tagen öffentlich bekanntgemacht.
 
@@ -88,7 +90,7 @@ vom 26.03.1996 (Stand 01.01.2008)
 
 - 1. einen Kartenausschnitt 1:25 000 mit Eintrag der Rodungs- und Ersatzflächen;
 - 2. einen Grundbuchplan, der die Rodungsfläche und die Ersatzleistungen bezeichnet;
-- 3. den Nachweis, dass die Rodungsvoraussetzungen gemäss Artikel 5 des Bundesgesetzes[^1] erfüllt sind;
+- 3. den Nachweis, dass die Rodungsvoraussetzungen gemäss Art. 5 des Bundesgesetzes[^1] erfüllt sind;
 - 4. den Nachweis, dass Rodung und Ersatzleistung flächenmässig und qualitativ gleichwertig sind;
 - 5. ein Gestaltungskonzept für das Rodungs- und Aufforstungsgebiet.
 
@@ -100,15 +102,17 @@ vom 26.03.1996 (Stand 01.01.2008)
 
 <sup>1</sup> Wer ein schutzwürdiges Interesse hat, kann vom Kantonsforstamt auf eigene Kosten feststellen lassen, ob eine Fläche Wald ist.
 
-###### § 11 Abgrenzung von Wald und Bauzonen
+###### § 11 Abgrenzung von Wald und Nutzungszonen \*
 
-<sup>1</sup> Waldfeststellungen nach § 11 des Gesetzes sind vorzunehmen bei Zonenplanänderungen, die den unmittelbaren Anstoss von Bauzonen an das Waldareal betreffen. Bestehen in diesen Bereichen rechtskräftige Waldfeststellungspläne, sind sie im Rahmen der Zonenplanänderung zu überprüfen. \*
+<sup>1</sup> Waldfeststellungen nach § 11 des Gesetzes sind vorzunehmen bei Zonenplanänderungen, die den unmittelbaren Anstoss von Nutzungszonen an das Waldareal betreffen. Bestehen in diesen Bereichen rechtskräftige Waldfeststellungspläne, sind sie im Rahmen der Zonenplanänderung zu überprüfen. \*
 
 <sup>2</sup> Die Behörde der betroffenen Gemeinde veranlasst nach den Weisungen des Kantonsforstamtes die koordinatenmässige Aufnahme der Waldfläche und soweit erforderlich den Eintrag in besondere Waldfeststellungspläne.
 
-<sup>3</sup> Die Waldfeststellungspläne zur Abgrenzung von Wald und Bauzonen werden mit Ablauf der Auflagefrist rechtskräftig, sofern keine Einsprache erfolgt.
+<sup>3</sup> Das Departement bestimmt, nach Ablauf der Auflagefrist oder nach rechtskräftiger Erledigung allfälliger Rechtsmittel, den Zeitpunkt des Inkrafttretens der Waldfeststellungspläne zur Abgrenzung von Wald und Nutzungszonen und meldet diesen der für die Führung des Katasters der öffentlich-rechtlichen Eigentumsbeschränkungen zuständigen kantonalen Stelle. \*
 
 <sup>4</sup> Die Gemeinden tragen die Kosten für Waldfeststellungen zur Abgrenzung von Wald und Bauzonen.
+
+<sup>5</sup> Der Kanton trägt die Kosten für die von ihm veranlasste erstinstanzliche Festlegung statischer Waldgrenzen ausserhalb der Bauzonen. \*
 
 ###### § 12 Nachführung von Waldgrenzen
 
@@ -116,17 +120,17 @@ vom 26.03.1996 (Stand 01.01.2008)
 
 ###### § 13 Zugänglichkeit
 
-<sup>1</sup> Ausnahmen im Sinne von § 12 Absatz 2 des Gesetzes können örtlich und zeitlich begrenzt bewilligt werden, wenn es insbesondere die Sicherheit der Waldbenützer, der Schutz von Biotopen oder Überbeanspruchungen des Waldes erfordern.
+<sup>1</sup> Ausnahmen im Sinne von § 12 Abs. 2 des Gesetzes können örtlich und zeitlich begrenzt bewilligt werden, wenn es insbesondere die Sicherheit der Waldbenützer, der Schutz von Biotopen oder Überbeanspruchungen des Waldes erfordern.
 
 ###### § 14 Meldepflicht für Veranstaltungen im Wald
 
-<sup>1</sup> Veranstaltungen, die Wald beanspruchen, sind dem Kantonsforstamt zu melden, sofern mehr als 100 Beteiligte erwartet werden oder technische Hilfsmittel wie Licht- oder Verstärkeranlagen zum Einsatz gelangen. Vorbehalten bleiben die §§ 16 und 17. \*
+<sup>1</sup> Veranstaltungen, die Wald beanspruchen, sind dem Kantonsforstamt zu melden, sofern mehr als 100 Beteiligte erwartet werden oder technische Hilfsmittel wie Licht- oder Verstärkeranlagen zum Einsatz gelangen. Vorbehalten bleiben § 16 und § 17. \*
 
 <sup>2</sup> Die Meldung hat in der Regel drei Monate vor der Durchführung zu erfolgen sowie Angaben über die Art der Veranstaltung, die voraussichtliche Anzahl der Beteiligten und eine Karte mit den beanspruchten Flächen zu enthalten.
 
 ###### § 15 \* Bewilligungspflicht für Veranstaltungen im Wald
 
-<sup>1</sup> Unter Vorbehalt der §§ 16 und 17 unterstehen der Bewilligungspflicht:
+<sup>1</sup> Unter Vorbehalt von § 16 und § 17 unterstehen der Bewilligungspflicht:
 
 - 1. alle meldepflichtigen Veranstaltungen, die in den regionalen Waldplänen ausgewiesene Schutzgebiete oder Flächen in Reservaten beanspruchen;
 - 2. Sportveranstaltungen im Wald, sofern die Bewilligungspflicht in den gemeinsamen Richtlinien des Departementes für Bau und Umwelt und des Departementes für Erziehung und Kultur vorgesehen ist;
@@ -144,7 +148,7 @@ vom 26.03.1996 (Stand 01.01.2008)
 
 ###### § 17 \* Ausnahmen von der Bewilligungs- und Meldepflicht
 
-<sup>1</sup> Von der Melde- und Bewilligungspflicht nach den §§ 14 und 15 sind ausgenommen:
+<sup>1</sup> Von der Melde- und Bewilligungspflicht nach § 14 und § 15 sind ausgenommen:
 
 - 1. Veranstaltungen, die nur Waldstrassen oder Waldwege beanspruchen;
 - 2. Veranstaltungen, deren Auswirkungen örtlich eng begrenzt sind.
@@ -169,7 +173,7 @@ vom 26.03.1996 (Stand 01.01.2008)
 
 ###### § 20 Nachteilige Nutzungen
 
-<sup>1</sup> Unzulässige nachteilige Nutzungen im Sinne von Artikel 16 Absatz 1 des Bundesgesetzes[^3] sind insbesondere:
+<sup>1</sup> Unzulässige nachteilige Nutzungen im Sinne von Art. 16 Abs. 1 des Bundesgesetzes[^3] sind insbesondere:
 
 - 1. das Niederhalten von Bäumen;
 - 2. die Waldweide;
@@ -182,12 +186,12 @@ vom 26.03.1996 (Stand 01.01.2008)
 
 <sup>1</sup> Die Zustimmung für forstliche Bauten oder Anlagen wird erteilt, wenn ihre Erstellung für eine sachgerechte Waldbewirtschaftung erforderlich ist. Für geschlossene Waldhütten ist hierfür insbesondere ein arrondiertes Waldeigentum von mindestens 15 ha erforderlich.
 
-<sup>2</sup> Für Erholungseinrichtungen ist es neben den Voraussetzungen von § 15 Absatz 2 des Gesetzes erforderlich, dass
+<sup>2</sup> Für Erholungseinrichtungen ist es neben den Voraussetzungen von § 15 Abs. 2 des Gesetzes erforderlich, dass
 
 - 1. eine öffentlich-rechtliche Körperschaft als Gesuchstellerin auftritt
 - 2. das Vorhaben keine zusätzliche Erschliessung nach sich zieht.
 
-<sup>3</sup> Als Kleinbauten im Sinne von Artikel 14 der Bundesverordnung[^4] gelten eingeschossige Bauten von höchstens 40 m² Grundfläche.
+<sup>3</sup> Als Kleinbauten im Sinne von Art. 14 der Bundesverordnung[^4] gelten eingeschossige Bauten von höchstens 40 m² Grundfläche.
 
 ###### § 22 Abstände
 
@@ -227,19 +231,19 @@ vom 26.03.1996 (Stand 01.01.2008)
 
 <sup>2</sup> Regionale Waldpläne (Waldentwicklungspläne) werden flächendeckend und eigentumsübergreifend erstellt.
 
-<sup>3</sup> Betriebspläne im Sinne von § 21 Absätze 2 und 3 des Gesetzes werden in einem Ausführungsplan für das ganze Forstrevier zusammengefasst. Daten und Planung für Waldeigentümer mit einer Fläche von mehr als 40 ha werden dabei gesondert ausgewiesen. \*
+<sup>3</sup> Betriebspläne im Sinne von § 21 Abs. 2 und Abs. 3 des Gesetzes werden in einem Ausführungsplan für das ganze Forstrevier zusammengefasst. Daten und Planung für Waldeigentümer mit einer Fläche von mehr als 40 ha werden dabei gesondert ausgewiesen. \*
 
 ###### § 25 \* …
 
 ###### § 26 Bewilligungen für Holznutzungen
 
-<sup>1</sup> Bewilligungen gemäss § 25 Absatz 1 des Gesetzes werden erteilt, wenn die Holznutzung den Zielen der forstlichen Planung entspricht und keine Gefährdung für Nachbarbestände entsteht.
+<sup>1</sup> Bewilligungen gemäss § 25 Abs. 1 des Gesetzes werden erteilt, wenn die Holznutzung den Zielen der forstlichen Planung entspricht und keine Gefährdung für Nachbarbestände entsteht.
 
-<sup>2</sup> Ausnahmen vom Kahlschlagverbot nach Artikel 22 des Bundesgesetzes[^5] werden nur bewilligt, soweit dies für Sicherheitsschläge zum Schutze von Menschen oder von erheblichen Sachwerten oder für die Verjüngung von Lichtbaumarten notwendig ist.
+<sup>2</sup> Ausnahmen vom Kahlschlagverbot nach Art. 22 des Bundesgesetzes[^5] werden nur bewilligt, soweit dies für Sicherheitsschläge zum Schutze von Menschen oder von erheblichen Sachwerten oder für die Verjüngung von Lichtbaumarten notwendig ist.
 
 ###### § 27 Betrieblicher Ausgleichsfonds
 
-<sup>1</sup> Forstbetriebe im Sinne von § 26 Absatz 1 des Gesetzes haben ab einer Waldfläche von 40 ha einen betrieblichen Ausgleichsfonds zu führen.
+<sup>1</sup> Forstbetriebe im Sinne von § 26 Abs. 1 des Gesetzes haben ab einer Waldfläche von 40 ha einen betrieblichen Ausgleichsfonds zu führen.
 
 <sup>2</sup> Einlagepflichtig sind:
 
@@ -269,7 +273,7 @@ vom 26.03.1996 (Stand 01.01.2008)
 
 <sup>1</sup> Die periodische Überprüfung der Wildschadensituation umfasst insbesondere Erhebungen zur Verbissbelastung sowie die Beurteilung der Notwendigkeit von Einzäunungen.
 
-<sup>2</sup> Das Kantonsforstamt beantragt dem Departement für Justiz und Sicherheit die notwendigen Massnahmen zur Regulierung des Wildbestandes im Sinne von Artikel 27 Absatz 2 des Bundesgesetzes[^7].
+<sup>2</sup> Das Kantonsforstamt beantragt dem Departement für Justiz und Sicherheit die notwendigen Massnahmen zur Regulierung des Wildbestandes im Sinne von Art. 27 Abs. 2 des Bundesgesetzes[^7].
 
 # 4a. Waldreservate \*
 
@@ -291,7 +295,7 @@ vom 26.03.1996 (Stand 01.01.2008)
 
 ###### § 29d \* Einspracheverfahren
 
-<sup>1</sup> Wer ein schutzwürdiges Interesse hat, kann während der Auflagefrist Einsprache erheben. Das Verfahren richtet sich unter Vorbehalt von Absatz 2 nach den §§ 29 bis 31 des Planungs- und Baugesetzes[^8] sowie den §§ 23 und 24 des Gesetzes zum Schutz und zur Pflege der Natur und der Heimat[^9].
+<sup>1</sup> Wer ein schutzwürdiges Interesse hat, kann während der Auflagefrist Einsprache erheben. Das Verfahren richtet sich unter Vorbehalt von Abs. 2 nach § 29 bis § 31 des Planungs- und Baugesetzes[^8] sowie § 23 und § 24 des Gesetzes zum Schutz und zur Pflege der Natur und der Heimat[^9].
 
 <sup>2</sup> Bei kantonalen Waldreservaten führt das Departement das Einspracheverfahren durch, bei kommunalen Waldreservaten die zuständige Gemeindebehörde.
 
@@ -313,7 +317,7 @@ vom 26.03.1996 (Stand 01.01.2008)
 
 <sup>2</sup> Das Departement erlässt ein Reglement für die Aus-, Fort- und Weiterbildung der Waldarbeiter und Waldarbeiterinnen.
 
-<sup>3</sup> Forstbetriebe im Sinne von § 28 Absatz 1 des Gesetzes sind Betriebe von Bund, Kanton, Gemeinden, Korporationen oder Forstrevierkörperschaften.
+<sup>3</sup> Forstbetriebe im Sinne von § 28 Abs. 1 des Gesetzes sind Betriebe von Bund, Kanton, Gemeinden, Korporationen oder Forstrevierkörperschaften.
 
 ###### § 30a \* Forstwarte
 
@@ -330,7 +334,7 @@ vom 26.03.1996 (Stand 01.01.2008)
 
 <sup>1</sup> In Ergänzung der Bestimmungen der Verordnung des Regierungsrates über die Berufsbildung[^10] und nach Abzug allfälliger Beiträge Dritter trägt der Kanton:
 
-- 1. 50 % der Kosten der vom Kanton anerkannten Kurse im Rahmen der Aus-, Fort- und Weiterbildung des Forstpersonals sowie der Waldarbeiter und Waldarbeiterinnen einschliesslich der Prüfungskosten gemäss § 28 Absatz 2 des Gesetzes;
+- 1. 50 % der Kosten der vom Kanton anerkannten Kurse im Rahmen der Aus-, Fort- und Weiterbildung des Forstpersonals sowie der Waldarbeiter und Waldarbeiterinnen einschliesslich der Prüfungskosten gemäss § 28 Abs. 2 des Gesetzes;
 - 2. die Kosten der obligatorischen Fortbildungskurse für Revierförster und Revierförsterinnen.
 
 ###### § 32 Verwendung von Holz
@@ -349,7 +353,7 @@ vom 26.03.1996 (Stand 01.01.2008)
 
 <sup>2</sup> Die Abgeltungen des Kantons werden nach Massgabe der bewilligten Kredite ausgerichtet und nach Waldfläche, Privatwaldanteil, Nutzungsmenge, Funktionen des Waldes und Sonderaufgaben des Revieres abgestuft.
 
-<sup>3</sup> Die Gemeindeanteile werden aufgrund der Einwohnerzahlen des Vorjahres ermittelt, vom Kantonsforstamt eingezogen und den Forstrevierkörperschaften zusammen mit den Abgeltungen des Kantons nach dem Verteilschlüssel gemäss Absatz 2 vergütet.
+<sup>3</sup> Die Gemeindeanteile werden aufgrund der Einwohnerzahlen des Vorjahres ermittelt, vom Kantonsforstamt eingezogen und den Forstrevierkörperschaften zusammen mit den Abgeltungen des Kantons nach dem Verteilschlüssel gemäss Abs. 2 vergütet.
 
 ###### § 35 Beitragskürzung
 
@@ -400,7 +404,7 @@ vom 26.03.1996 (Stand 01.01.2008)
 
 ###### § 39 \* Signalisation der Fahrverbote auf Waldstrassen
 
-<sup>1</sup> Anordnung, Kosten und periodische Überprüfung der Signalisation von Fahrverboten auf Waldstrassen sind Sache des Departementes. Vorbehalten ist Absatz 2.
+<sup>1</sup> Anordnung, Kosten und periodische Überprüfung der Signalisation von Fahrverboten auf Waldstrassen sind Sache des Departementes. Vorbehalten ist Abs. 2.
 
 <sup>2</sup> Die Kosten der erstmaligen Signalisation tragen die Gemeinden.
 
@@ -418,9 +422,15 @@ vom 26.03.1996 (Stand 01.01.2008)
 |---|---|---|---|---|
 | Erlass | 26.03.1996 | 01.04.1996 | Erstfassung | 13/1996 |
 | § 1 Abs. 2 | 03.08.2004 | 30.10.2004 | geändert | 43/2004 |
+| § 1 Abs. 2, 3. | 25.02.2014 | 01.04.2014 | geändert | 10/2014 |
+| § 4 Abs. 3 | 25.02.2014 | 01.04.2014 | geändert | 10/2014 |
 | § 6 Abs. 1 | 18.12.2007 | 01.01.2008 | geändert | 51/2007 |
 | § 6 Abs. 2 | 03.08.2004 | 30.10.2004 | geändert | 43/2004 |
+| § 11 | 25.02.2014 | 01.04.2014 | Titel geändert | 10/2014 |
 | § 11 Abs. 1 | 18.12.2007 | 01.01.2008 | geändert | 51/2007 |
+| § 11 Abs. 1 | 25.02.2014 | 01.04.2014 | geändert | 10/2014 |
+| § 11 Abs. 3 | 25.02.2014 | 01.04.2014 | geändert | 10/2014 |
+| § 11 Abs. 5 | 25.02.2014 | 01.04.2014 | eingefügt | 10/2014 |
 | § 14 Abs. 1 | 03.08.2004 | 30.10.2004 | geändert | 43/2004 |
 | § 15 | 03.08.2004 | 30.10.2004 | geändert | 43/2004 |
 | § 16 Abs. 2 | 03.08.2004 | 30.10.2004 | geändert | 43/2004 |
@@ -452,14 +462,14 @@ vom 26.03.1996 (Stand 01.01.2008)
 | § 40a | 03.08.2004 | 30.10.2004 | aufgehoben | 43/2004 |
 
 [^1]: SR 921.0
-[^2]: 741.2
+[^2]: RB 741.2
 [^3]: SR 921.0
 [^4]: SR 921.01
 [^5]: SR 921.0
 [^6]: SR 211.412.11
 [^7]: SR 921.0
-[^8]: 700
-[^9]: 450.1
-[^10]: 412.211
+[^8]: RB 700
+[^9]: RB 450.1
+[^10]: RB 412.211
 [^11]: Änderung und Aufhebung bisherigen Rechtes, ABl. 1996, Seite 675.
 [^12]: Änderung und Aufhebung bisherigen Rechtes, ABl. 1996, Seite 675.
