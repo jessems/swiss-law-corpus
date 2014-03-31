@@ -1,570 +1,606 @@
 ---
 jurisdiction: "VS"
 number: "550.3"
-title: "Gesetz betreffend den Beitritt des Kantons Wallis zum Konkordat über die Sicherheitsunternehmen"
+title: "Konkordat über die Sicherheitsunternehmen"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/97355/de"
+version: "2014-04-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.3/versions/1541/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19136"
-format: "pdf"
+format: "lexwork"
 ---
 
 550.3
--1-
 
-Gesetz
-betreffend den Beitritt des Kantons Wallis zum
-Konkordat über die Sicherheitsunternehmen
-vom 11. Februar 1998
-Der Grosse Rat des Kantons Wallis
-eingesehen die Artikel 7, Absatz 2 und 102, Ziffer 7 der Bundesverfassung;
-eingesehen die Artikel 31, Absatz 1, Ziffer 2 und 42, Absatz 1 der
-Kantonsverfassung;
-auf Antrag des Staatsrates,
-verordnet:
-Art. 1
-Der Kanton Wallis tritt dem Konkordat vom 18. Oktober 1996 über die
-Sicherheitsunternehmen bei, welches durch den Bundesrat am 17. Dezember
-1996 genehmigt wurde und dessen Wortlaut nachstehend wiedergegeben
-wird.
-Art. 2
-Der Staatsrat erlässt alle zweckdienlichen Bestimmungen für den Vollzug des
-vorliegenden Gesetzes. Dieses wird dem Bundesrat unterbreitet, um dem
-Beitritt des Kantons Wallis zum Konkordat Gültigkeit zu verleihen.
-Art. 3
-1
-Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
-2
-Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens1 .
-So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 11.
-Februar 1998.
-Der Präsident des Grossen Rates: Daniel Perruchoud
-Die Schriftführer: Hans-Peter Constantin, Grégoire Dayer
-Titel und Änderungen
-G über den Beitritt des Kantons Wallis zum
-Konkordat über die
-Sicherheitsunternehmen
-1
-Konkordat vom 3. Juli 2003: n.: Art. 10a,
-10b, 11b, 14a, 15a; n.W.: Art. 5 - 16, 18, 22,
-28
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+Konkordat über die Sicherheitsunternehmen[^1]
 
-Veröffentlichung
-GS/VS 1999, 3
+vom 18.10.1996 (Stand 01.04.2014)
 
-Inkrafftreten
-1.10.1999
-
-Abl. Nr. 7/2004
-
-1.7.2004
-
-550.3
--2-
-
-Konkordat über die Sicherheitsunternehmen
-vom 18. Oktober 1996
 Die Kantone Freiburg, Waadt, Wallis, Neuenburg, Genf und Jura,
-erwägend, die Notwendigkeit, im Bereiche der Sicherheitsunternehmen über
-eine gemeinsame Gesetzgebung zu verfügen,
-vereinbaren das vorliegende Konkordat über die Sicherheitsunternehmen (das
-Konkordat), die ihre Tätigkeiten in den Westschweizer Kantonen ausüben
 
-1. Allgemeines
-Art. 1
-Mitglieder
-Mitglieder des Konkordates sind jene Kantone, die ihren Beitritt erklären.
-Art. 2
-Zweck
-a) die Festsetzung gemeinsamer Regeln, welche die Tätigkeit der
-Sicherheitsunternehmen und ihrer Agenten bestimmen;
-b) die Gewährleistung der interkantonalen Rechtsgültigkeit der von den
-Kantonen erteilten Bewilligungen.
-Art. 3
-Vorbehalt der eidgenössischen und kantonalen Gesetzgebung
-Vorbehalten bleiben die eidgenössischen Bestimmungen sowie die strengeren
-Vorschriften,
-die
-von
-einem
-Konkordatskanton
-für
-die
-Sicherheitsunternehmen, deren Sitz oder Zweigstelle auf seinem Gebiet liegt,
-oder für die Agenten der dort praktizierenden Sicherheitsunternehmen
-erlassen werden.
+erwägend, die Notwendigkeit, im Bereiche der Sicherheitsunternehmen über eine gemeinsame Gesetzgebung zu verfügen,
 
-2. Geltungsbereich
-Art. 4
-Im Allgemeinen
-Das vorliegende Konkordat regelt folgende Tätigkeiten, die haupt- oder
-nebenamtlich entweder von Personen oder mittels geeigneter Anlagen
-ausgeübt werden:
-a) die Überwachung oder Bewachung von beweglichen oder unbeweglichen
-Gütern;
-b) der Schutz von Personen;
-c) der Sicherheitstransport von Gütern oder Wertsachen.
-Art. 5 1
-1
+vereinbaren das vorliegende Konkordat über die Sicherheitsunternehmen (das Konkordat), die ihre Tätigkeiten in den Westschweizer Kantonen ausüben:
 
-Ausnahmen
+# 1 Allgemeines
 
-Die Schutz- und Überwachungsaufgaben, die vom Personal nur für die
-natürliche oder juristische Person, von der es angestellt wurde, ausgeübt
-werden, gehören nicht zum Geltungsbereich dieses Konkordats. Dasselbe gilt
-für die Aufgaben, die von Mitgliedern der juristischen Person selber
-ausgeführt werden
-2
-Die Kantone sind zuständig, um die Tätigkeiten nach Absatz 1 diesem
-Konkordat zu unterstellen.
+###### Art. 1 Mitglieder
 
-550.3
--31
+<sup>1</sup> Mitglieder des Konkordates sind jene Kantone, die ihren Beitritt erklären.
 
-Art. 6
-Begriffe
-In diesem Konkordat versteht man unter:
-a) Sicherheitsunternehmen, jedes Unternehmen irgendeiner juristischen
-Form, das Personal beschäftigt oder nicht und eine Tätigkeit ausübt, die
-diesem Konkordat untersteht;
-b) Sicherheitsagent, jede natürliche Person, die als Mitglied des
-Sicherheitsunternehmens beauftragt ist, eine Überwachungs- und
-Schutztätigkeit oder Sicherheitstransporte auszuüben;
-c) Leiter einer Zweigstelle diejenige Person, die für einen vom
-Sicherheitsunternehmen geografisch dezentralisierten Tätigkeitssektor
-verantwortlich ist, sofern sie über umfassende Kompetenzen in der
-Leitung dieses Sektors und in der Führung der ihr unterstellten Mitarbeiter
-verfügt.
+###### Art. 2 \* Zweck
 
-3. Bewilligung
-Art. 7 1
+<sup>1</sup> Das vorliegende Konkordat bezweckt:
 
-Grundsätze
+- a) die Festsetzung gemeinsamer Regeln, welche die Tätigkeit der Sicherheitsunternehmen und ihrer Agenten bestimmen;
+- b) die Gewährleistung der interkantonalen Rechtsgültigkeit der von den Kantonen erteilten Bewilligungen.
 
-1
+<sup>2</sup> Artikel 5 bleibt vorbehalten.
 
-Eine Bewilligung ist erforderlich für:
-a) den Betrieb eines Sicherheitsunternehmens oder einer Zweigstelle des
-letzteren in den Konkordatskantonen und die Anstellung von Personal zu
-diesem Zwecke;;
-b) die Ausübung auf dem Gebiet der Konkordatskantone einer unter Artikel 4
-dieses Konkordates erwähnten Tätigkeit;
-c) den Einsatz von Hunden bei der Ausübung einer in diesem Konkordat
-geregelten Tätigkeit
-2
-Sie wird erteilt durch die zuständige Behörde des Kantons, in dem das
-Sicherheitsunternehmen seinen Sitz hat oder, im Falle nach Artikel 10, durch
-die Behörde des Kantons, in dem die Tätigkeit ausgeübt wird, oder, wenn
-mehrere Kantone betroffen sind, durch die zuständige Behörde des Kantons,
-die das Sekretariat der Konkordatskommission führt.
-3
-Das als juristische Person errichtete Sicherheitsunternehmen muss eine
-verantwortliche Person bestimmen, der die Befugnis übertragen wird, es zu
-vertreten und bei Dritten zu verpflichten. Diese Person muss in der Lage sein,
-ihre diesbezügliche Verantwortung wahrzunehmen.
-Art. 8 1
-1
+###### Art. 3 Vorbehalt der eidgenössischen und kantonalen Gesetzgebung
 
-Bedingungen: a) Betriebsbewilligung
+<sup>1</sup> Vorbehalten bleiben die eidgenössischen Bestimmungen sowie die strengeren Vorschriften, die von einem Konkordatskanton für die Sicherheitsunternehmen, deren Sitz oder Zweigstelle auf seinem Gebiet liegt, oder für das Personal der dort praktizierenden Sicherheitsunternehmen erlassen werden.
 
-Die Betriebsbewilligung wird einer Person nur erteilt, wenn:
-a) sie Schweizer Bürgerin, Staatsangehörige eines Mitgliedstaates der
-Europäischen Union oder der Europäischen Freihandelsassoziation oder,
-für Angehörige anderer ausländischer Staaten, Inhaberin einer
-Niederlassungsbewilligung ist;
-b) sie handlungsfähig ist;
-c) sie zahlungsfähig ist oder gegen sie keine definitiven Verlustscheine
-ausgestellt worden sind;
-d) durch ihr Vorleben, ihren Charakter und ihr Verhalten ihre Ehrenhaftigkeit
-in Bezug auf das geplante Tätigkeitsumfeld vollständig gewährleistet ist.
-Die Konkordatskommission erlässt diesbezüglich Richtlinien;
+# 2 Geltungsbereich
 
-550.3
--4e) sie über eine Haftpflichtversicherung bis zu einer Deckungssumme von
-mindestens drei Millionen verfügt;
-f) sie mit Erfolg die Prüfung über die Kenntnisse der anwendbaren
-einschlägigen Gesetzgebung abgelegt hat.
-2
-Die Prüfung wird vom Kanton, in welchem das Sicherheitsunternehmen oder
-dessen Zweigstelle ihren Sitz hat, organisiert. Deren Modalitäten werden
-durch die Konkordatskommission geregelt.
-Art. 9 1
+###### Art. 4 \* Im Allgemeinen
 
-b) Bewilligung für die Anstellung von Personal
+<sup>1</sup> Das vorliegende Konkordat regelt folgende Tätigkeiten, die im öffentlichen oder privaten Raum, haupt- oder nebenamtlich, bezahlt oder unbezahlt, entweder von Personen oder mittels geeigneter Anlagen (namentlich Alarmzentralen) ausgeübt werden:
 
-1
+- a) die Überwachung oder Bewachung von beweglichen oder unbeweglichen Gütern;
+- b) den Schutz von Personen;
+- c) den Sicherheitstransport von Gütern oder Wertsachen.
 
-Die Bewilligung für die Anstellung von Personal wird nur erteilt, wenn der
-Sicherheitsagent oder der Leiter der Zweigstelle:
-a) Schweizer Bürger, Staatsangehöriger eines Mitgliedstaates der
-Europäischen Union oder der Europäischen Freihandelsassoziation oder,
-für Angehörige anderer ausländischer Staaten, seit mindestens zwei Jahren
-Inhaber einer Niederlassungs- oder Aufenthaltsbewilligung ist;
-b) handlungsfähig ist;
-c) durch sein Vorleben, seinen Charakter und sein Verhalten vollständige
-Gewähr für seine Ehrenhaftigkeit in Bezug auf das geplante
-Tätigkeitsumfeld leistet. Die Konkordatskommission erlässt diesbezüglich
-Richtlinien;
-d) zahlungsfähig ist oder gegen ihn keine definitiven Verlustscheine
-ausgestellt worden sind.
-2
-Ausserdem muss der Leiter einer Zweigstelle die in Artikel 8 Absatz 1
-Buchstabe f vorgesehene Prüfung mit Erfolg abgelegt haben.
-Art. 10 1
+<sup>2</sup> Es regelt ausschliesslich Tätigkeiten, die von Sicherheitsunternehmen in einem Auftragsverhältnis für Dritte ausgeübt werden. Artikel 5 bleibt vorbehalten.
 
-c) Ausübungsbewilligung
+###### Art. 5 \* Ausdehnung
 
-1
+<sup>1</sup> Im weiteren Sinne werden Schutz- und Überwachungsaufgaben diesem Konkordat unterstellt, die vom Personal eines Arbeitgebers (natürliche oder juristische Person) im Rahmen eines Arbeitsverhältnisses in öffentlichen Gaststätten und Geschäften ausgeübt werden. Die Konkordatskommission bestimmt die betroffenen Örtlichkeiten näher.
 
-Die Leiter und das Sicherheitspersonal von Sicherheitsunternehmen, die
-weder ihren Sitz noch eine Zweigstelle in einem der Konkordatskantone
-haben, dürfen eine Tätigkeit dort nur nach Erhalt einer zu den Bedingungen
-des Artikels 9 dieses Konkordats erteilten Bewilligung ausüben.
-2
-Das Bewilligungsgesuch ist vom Sicherheitsunternehmen einzureichen.
-3
-Die zuständige Behörde prüft die Gleichwertigkeit der nicht durch
-Konkordatskantone erteilten Bewilligungen. Sie bestimmt unter
-Berücksichtigung der vorgelegten Bescheinigungen, ob die Gesuchsteller
-erneut nachzuweisen haben, dass die persönlichen Voraussetzungen für eine
-Bewilligung erfüllt sind.
-Art. 10a 1 d) Bewilligung für den Einsatz von Hunden
-1
+<sup>2</sup> Die in Absatz 1 genannten Arbeitgeber müssen gemäss Artikel 9 und 10a vom Kanton, in welchem die Tätigkeit ausgeübt wird, eine Bewilligung für die Anstellung von Personal erlangen. Die Bestimmungen der Artikel 10a, 10b, 11 Abs. 1, 11a, 12, 12a Abs. 1-3, 13, 14, 14a, 15, 15a, 16 Abs. 1 und 2, 17, 18, 22, 23 und 24 sind sinngemäss für die Arbeitgeber und das Personal anwendbar, die in diesem Artikel genannt werden.
 
-Das Sicherheitspersonal, das für Tätigkeiten im Sinne des Konkordats Hunde
-einsetzt, muss im Besitz einer entsprechenden Bewilligung sein.
-2
-Die Bewilligung wird nur erteilt, wenn durch einen Eignungstest erwiesen
-ist:
-a) dass der Hundeführer fähig ist, seinen Hund zu führen;
-b) dass der Hund für den Einsatz bei Tätigkeiten im Sinne des Konkordats
-ausgebildet ist.
+<sup>3</sup> Die Kantone sind ausserdem zuständig, folgende Tätigkeiten dem Konkordat zu unterstellen:
 
-550.3
--5Der Eignungstest wird durch jenen Kanton organisiert, in welchem sich der
-Sitz des Unternehmens oder seiner Zweigstelle befindet. Die
-Konkordatskommission regelt die Modalitäten des Tests.
-4
-Die zuständige Behörde prüft, ob die dem Hundeführer allenfalls bereits
-erteilten Befähigungsbescheinigungen oder Bewilligungen als gleichwertig
-anerkannt werden können. Sie bestimmt unter Berücksichtigung der
-vorgelegten Bescheinigungen, ob die Gesuchsteller den Eignungstest erneut
-vollständig oder teilweise abzulegen haben.
-3
+- a) die Schutz- und Überwachungsaufgaben, die vom Personal eines Arbeitgebers im Rahmen eines Arbeitsvertrags in Stadien oder anderen Örtlichkeiten ausgeübt werden, an oder in welchen sportliche Tätigkeiten stattfinden;
+- b) ermittlungsdienstliche Tätigkeiten, die im Auftragsverhältnis ausgeübt werden (Ermittlung von Handels- oder Privatinformationen).
 
-Art. 10b 1 Verfahren
-1
+###### Art. 6 Begriffe
 
-Die Sicherheitsunternehmen, die Leiter von Zweigstellen und das
-Sicherheitspersonal haben an der Feststellung des Sachverhalts mitzuwirken.
-2
-Die Sicherheitsunternehmen legen ihrem Gesuch um Erteilung einer
-Bewilligung für die Anstellung von Personal eine Erklärung der betroffenen
-Person bei, wonach diese einwilligt, dass die zuständige Behörde wenn nötig
-in ihrem Entscheid Daten aus den Polizeiakten bekannt gibt. Fehlt diese
-Erklärung, so tritt die zuständige Behörde auf das Gesuch nicht ein.
-3
-Die den Gesuchen beigelegten Dokumente dürfen bei ihrer Einreichung nicht
-älter als drei Monate sein. Die ausländischen Gesuchsteller haben die durch
-die zuständige Behörde des Heimat- oder Herkunftsstaates erteilten
-Dokumente und Bescheinigungen einzureichen.
-4
-Die zuständige Behörde kann das Verfahren suspendieren, wenn der
-Entscheid vom Ausgang eines den Gesuchsteller betreffenden Strafverfahrens
-abhängt.
-Art. 11 1
+<sup>1</sup> In diesem Konkordat versteht man unter:
 
-Meldungen a) der Sicherheitsunternehmen
+- a) \* Sicherheitsunternehmen: jedes Unternehmen, ungeachtet seiner Rechtsform (Einzelunternehmen, juristische Person, ...), ob es Personal beschäftigt oder nicht, das im Auftragsverhältnis eine Tätigkeit ausübt, die diesem Konkordat untersteht;
+- a<sup>bis</sup>) \* der verantwortlichen Person des Unternehmens: die Person, die als Einzelperson oder als von einer juristischen Person bestimmte verantwortliche Person ein Sicherheitsunternehmen betreibt, unabhängig davon, ob dieses nach kaufmännischer Art geführt wird oder nicht. Die verantwortliche Person muss die Befugnis haben, das Unternehmen dem Sicherheitspersonal, den Behörden und Kunden gegenüber zu vertreten und zu verpflichten. Die Konkordatskommission führt die Anforderungen diesbezüglich näher aus;
+- b) \* Sicherheitspersonal: jede natürliche Person, die haupt- oder nebenamtlich, bezahlt oder unbezahlt, als Mitglied eines Sicherheitsunternehmens beauftragt ist, eine Überwachungs- oder Schutztätigkeit auszuüben oder Sicherheitstransporte durchzuführen;
+- c) \* Leiter einer Zweigstelle: diejenige Person, die für einen vom Sicherheitsunternehmen geografisch dezentralisierten Tätigkeitssektor verantwortlich ist, sofern sie über umfassende Kompetenzen in der Leitung dieses Sektors und in der Führung der ihr unterstellten Mitarbeiter verfügt.
 
-1
+# 3 Bewilligung
 
-Die Sicherheitsunternehmen melden den zuständigen kantonalen Behörden
-unverzüglich jegliche Änderung ihres Personalbestandes sowie jede
-Handlung, die einen Bewilligungsentzug rechtfertigen könnte.
-2
-Der Betrieb einer Zweigstelle in einem Konkordatskanton ist der zuständigen
-Behörde des Standortkantons zu melden.
-Art. 11a 1 b) der kantonalen Behörden
-1
+###### Art. 7 Grundsätze
 
-Die Gerichtsbehörden der Konkordatskantone teilen den zuständigen
-kantonalen Behörden in geeigneter Form die ergangenen Strafentscheide und
--urteile sowie alle Informationen über laufende Strafverfahren betreffend
-Personen, die diesem Konkordat unterstellt sind, mit.
-2
-Die zuständigen Behörden haben Zugriff auf die polizeilichen Daten, die von
-den Polizeistellen der Konkordatskantone über die diesem Konkordat
-unterstellten Personen angelegt werden.
-3
-Bei den betreffenden Daten handelt es sich um Angaben, welche die
-zuständige Behörde für die Ausübung ihrer Tätigkeit benötigt.
-Art. 12 1
-1
+<sup>1</sup> Eine vorgängige Bewilligung ist erforderlich für: \*
 
-Gültigkeit der Entscheide
+- a) den Betrieb eines Sicherheitsunternehmens oder einer Zweigstelle des letzteren in den Konkordatskantonen und die Anstellung von Personal zu diesem Zweck;
+- b) die Ausübung einer unter Artikel 4 dieses Konkordats erwähnten Tätigkeit auf dem Gebiet der Konkordatskantone;
+- c) \* den Einsatz von Hunden bei der Ausübung einer in diesem Konkordat geregelten Tätigkeit.
 
-Die von einer zuständigen Behörde erteilte Bewilligung ist in allen
-Konkordatskantonen gültig. Sie ist für vier Jahre gültig und kann auf
+<sup>2</sup> Sie wird erteilt durch die zuständige Behörde des Kantons, in dem das Sicherheitsunternehmen seinen Sitz hat oder, im Falle nach Artikel 10, durch die Behörde des Kantons, in dem die Tätigkeit ausgeübt wird, oder, wenn mehrere Kantone betroffen sind, durch die zuständige Behörde des Kantons, die das Sekretariat der Konkordatskommission führt. \*
 
-550.3
--6Verlangen des Inhabers erneuert werden.
-2
-Die zuständige Behörde kann für eine bestimmte Veranstaltung dem
-Sicherheitspersonal eine zeitweilige Bewilligung erteilen. In diesem Fall wird
-kein Legitimationsausweis ausgestellt und eine reduzierte Gebühr erhoben.
-3
-Entscheide über die Ablehnung oder den Entzug einer Bewilligung sowie die
-übrigen von den zuständigen Behörden der Konkordatskantone getroffenen
-Massnahmen sind in allen Konkordatskantonen rechtskräftig.
-4
-Die zuständige Behörde kann ihren Entscheid mit Auflagen für die
-Sicherstellung
-der
-Einhaltung
-der
-Gesetzgebung
-über
-die
-Sicherheitsunternehmen versehen.
-Art. 13 1
+<sup>2<sup>bis</sup></sup> Die zuständige Behörde kann jederzeit die Eintragung des Sicherheitsunternehmens ins Handelsregister verlangen. \*
 
-Verwaltungsmassnahmen
+<sup>3</sup> Das als juristische Person errichtete Sicherheitsunternehmen muss eine verantwortliche Person bezeichnen, die über die Vertretungsbefugnis verfügt. Die verantwortliche Person muss in der Lage sein, ihre diesbezügliche Verantwortung wahrzunehmen und muss über die Einzelzeichnungsberechtigung verfügen; Kollektivunterschrift zu zweien ist möglich, soweit keine Einzelzeichnungsberechtigung besteht. \*
 
-1
+###### Art. 8 Bedingungen a) Betriebsbewilligung
 
-Die Behörde, welche die Bewilligung erteilt hat, muss diese entziehen, wenn
-die in den Artikeln 8, 9 und 10a vorgesehenen Bedingungen nicht mehr erfüllt
-sind oder wenn der Bewilligungsinhaber schwer oder mehrmals gegen die
-Bestimmungen
-dieses
-Konkordats
-oder
-die
-kantonale
-Ausführungsgesetzgebung verstösst.
-2
-Die Bewilligung wird überdies entzogen, wenn sie nicht mehr benutzt wird
-oder wenn sie nicht innert sechs Monate nach ihrer Erteilung benutzt wird.
-3
-Die Behörde kann ausserdem eine Verwarnung oder eine Einstellung der
-Bewilligung von einem bis sechs Monaten aussprechen.
-4
-Vorbehalten bleiben die vorsorglichen Massnahmen, insbesondere die
-Sus-pendierung der Bewilligung oder das Berufsausübungsverbot, welche die
-zuständige Entscheidbehörde oder die Behörde des Kantons, in dem die
-Tätigkeit ausgeübt wird, anordnen kann, wenn das Sicherheitsunternehmen
-oder dessen Personal in schwerwiegender Weise gegen das Gesetz oder das
-Konkordat verstösst.
-Art. 14
-Interkantonale Zusammenarbeit
-1
-Die zuständigen Behörden der Konkordatskantone, in denen das
-Sicherheitspersonal oder ein Sicherheitsunternehmen tätig ist, melden der für
-die Anordnung von Massnahmen zuständigen Behörde jede Tatsache, welche
-die Verweigerung oder den Entzug der Bewilligung zur Folge haben könnte,
-sowie jede weitere gegen diese in Anwendung des kantonalen Rechts
-getroffene Verfügung.
-1bis
-Bewilligungsverweigerungen oder -entzüge werden in geeigneter Form den
-zuständigen Behörden der übrigen Konkordatskantone mitgeteilt.
-2
-Für das übrige gelten die kantonalen Bestimmungen betreffend den
-Datenschutz und den Informationsaustausch
-Art. 14a 1 Kontrollen
-Die zuständige Behörde kann in den Räumlichkeiten der Alarmzentralen
-jederzeit Kontrollen zur Überprüfung der Anwendung dieses Konkordats
-vornehmen lassen.
+<sup>1</sup> Die Betriebsbewilligung wird dem Sicherheitsunternehmen nur erteilt, wenn die verantwortliche Person: \*
 
-550.3
--7-
+- a) \* Schweizer Bürgerin, Staatsangehörige eines Mitgliedstaates der Europäischen Union oder der Europäischen Freihandelsassoziation oder, für Angehörige anderer ausländischer Staaten, Inhaberin einer Niederlassungsbewilligung ist;
+- b) handlungsfähig ist;
+- c) \* zahlungsfähig ist oder gegen sie keine definitiven Verlustscheine ausgestellt worden sind;
+- d) \* durch ihr Vorleben, ihren Charakter und ihr Verhalten ihre Ehrenhaftigkeit in Bezug auf das geplante Tätigkeitsumfeld vollständig gewährleistet ist. Die Konkordatskommission erlässt diesbezüglich eine Richtlinie, in welcher die Anforderungen festgelegt sind; sie berücksichtigt im Wesentlichen die Schwere der Delikte, die vor dem Bewilligungsgesuch begangen worden sind, die subjektiven Gegebenheiten der Delikte und die Zeit, die seither vergangen ist;
+- e) \* …
+- f) \* mit Erfolg die Prüfung für die verantwortlichen Personen des Unternehmens über die Kenntnisse der anwendbaren einschlägigen Gesetzgebung abgelegt hat.
 
-4. Verpflichtungen der Sicherheitsunternehmen und der
-Sicherheitsagenten
-Art. 15 1
+<sup>1<sup>bis</sup></sup> Sie wird ausserdem nur erteilt, wenn das Sicherheitsunternehmen: \*
 
-Beachtung der Gesetzgebung
+- a) nicht in Konkurs geraten ist;
+- b) die vollständige Garantie leisten kann, dass seine Organe die für Sicherheitsunternehmen und deren Personal anwendbaren Bestimmungen des Konkordats und des Bundesrechts einhalten (s. Art. 15-21);
+- c) eine Haftpflichtversicherung mit einer Deckungssumme von mindestens 5 Millionen Franken abgeschlossen hat.
 
-1
+<sup>2</sup> Die Prüfung wird vom Kanton, in dem das Sicherheitsunternehmen oder dessen Zweigstelle den Sitz hat, organisiert. Der Inhalt und die Modalitäten werden durch die Konkordatskommission in einer Richtlinie festgelegt. \*
 
-Die Sicherheitsunternehmen und ihr Personal haben ihre Tätigkeit in
-Beachtung der Gesetzgebung auszuüben.
-2
-Insbesondere ist die Gewaltanwendung auf die Notwehr und auf den
-Notstand im Sinne des Strafgesetzbuches zu beschränken.
-3
-Die Personen, die diesem Konkordat unterstellt sind, dürfen keine Aufträge
-annehmen, deren Erfüllung sie veranlassen könnte, gegen die Gesetzgebung
-zu verstossen.
-Art. 15a 1 Weiterbildung
-Die Sicherheitsunternehmen sorgen dafür, dass das Sicherheitspersonal
-während des Anstellungsverhältnisses fachbezogene Weiterbildungskurse
-besuchen kann.
-Art. 16 1
+###### Art. 9 b) Bewilligung für die Anstellung von Personal
 
-Beziehungen zur Behörde: a) Zusammenarbeit
+<sup>1</sup> Die Bewilligung für die Anstellung von Personal wird nur erteilt, wenn das Sicherheitspersonal oder der Leiter der Zweigstelle:
 
-1
+- a) \* Schweizer Bürger, Staatsangehöriger eines Mitgliedstaates der Europäischen Union oder der Europäischen Freihandelsassoziation oder, für Angehörige anderer ausländischer Staaten, seit mindestens zwei Jahren Inhaber einer Niederlassungs- oder Aufenthaltsbewilligung ist;
+- b) handlungsfähig ist;
+- c) \* zahlungsfähig ist oder gegen es beziehungsweise ihn keine definitiven Verlustscheine ausgestellt worden sind;
+- d) \* durch sein Vorleben, seinen Charakter und sein Verhalten vollständige Gewähr für seine Ehrenhaftigkeit in Bezug auf das geplante Tätigkeitsumfeld leistet. Die Konkordatskommission erlässt diesbezüglich eine Richtlinie (s. Art. 8 Abs. 1 Bst. d, 2. Satz).
 
-Die diesem Konkordat unterstellten Personen dürfen die Aktion der
-Behörden und der Polizeiorgane nicht behindern.
-2
-Sie haben der Polizei spontan und auf Verlangen gemäss den einschlägigen
-gesetzlichen Vorschriften Hilfe zu leisten.
-3
-Die Übertragung von Aufgaben von öffentlichem Interesse auf die
-Sicherheitsunternehmen bleibt vorbehalten.
-Art. 17
-b) Anzeigepflicht
-Die Personen, welche dem vorliegenden Konkordat unterstellt sind, sind
-verpflichtet, der zuständigen Strafbehörde unverzüglich jede Handlung von
-der sie Kenntnis erhalten, die ein Verbrechen oder ein von Amtes wegen
-verfolgtes Vergehen darstellen kann, anzuzeigen.
-Art. 18 1
-1
+<sup>2</sup> Ausserdem muss der Leiter einer Zweigstelle die in Artikel 8 Absatz 1 Buchstabe f vorgesehene Prüfung mit Erfolg abgelegt haben. \*
 
-Legitimation und Werbung
+###### Art. 10 c) Ausübungsbewilligung
 
-Personen, die ihre Tätigkeit ausserhalb der Räume des Unternehmens
-ausüben, haben einen von der zuständigen Behörde ausgestellten, das
-Dispositiv der Bewilligung enthaltenden Legitimationsausweis bei sich zu
-tragen. Artikel 12 Absatz 2 bleibt vorbehalten.
-2
-Sie haben dieses Dokument auf Verlangen der Polizei oder jedes
-Interessierten vorzuweisen.
-3
-Die Visitenkarten, das Briefmaterial und die geschäftliche Werbung dürfen
-nicht den Eindruck entstehen lassen, dass eine amtliche Funktion ausgeübt
-wird.
-4
-Jede Form von unpassender oder auf Bestärkung eines Unsicherheitsgefühls
-beruhender Webung ist untersagt.
+<sup>1</sup> Das Personal von Sicherheitsunternehmen, die weder ihren Sitz noch eine Zweigstelle in einem der Konkordatskantone haben, darf eine Tätigkeit dort nur nach Erhalt einer nach den Artikeln 9 und 10a dieses Konkordats erteilten Bewilligung ausüben. Ist das Unternehmen ausschliesslich oder zu einem grossen Teil in Konkordatskantonen tätig, muss der Leiter des Unternehmens oder eine von ihm bezeichnete verantwortliche Person zudem die Bedingungen nach Artikel 8 Abs. 1 dieses Konkordats erfüllen. \*
 
-550.3
--8Art. 19
-Uniformen und Fahrzeuge
-1
-Die benutzten Uniformen müssen von jenen der Kantonspolizei und der
-Ortspolizei deutlich verschieden sein.
-2
-Dieselbe Regel gilt auch für die Kennzeichnung und Ausrüstung der
-Fahrzeuge.
-Art. 20
-Genehmigung des benutzten Materials
-1
-Die in Artikel 18 und 19 bezeichneten Gegenstände sind der Genehmigung
-der zuständigen Behörde zu unterbreiten.
-2
-Die Konkordatskommission kann diesbezüglich Richtlinien erlassen.
-Art. 21
-Bewaffnung
-1
-Die Beschaffung und das Tragen von Waffen werden durch die
-Sondergesetzgebung geregelt, unter Vorbehalt folgender Bestimmungen.
-2
-Mit Ausnahme von Handfeuerwaffen, die zur Sicherung von
-Sicherheitstransporten benutzt werden und die im Fahrzeug bleiben müssen,
-sind die Waffen auf öffentlichen Strassen oder in anderen öffentlich
-zugänglichen Lokalen nicht sichtbar zu tragen.
+<sup>2</sup> Das Bewilligungsgesuch ist vom Sicherheitsunternehmen einzureichen.
 
-5. Straf- und Verwaltungsbestimmungen
-Art. 22
-Übertretungen
-1
-Mit Haft oder Busse wird bestraft, wer:
-a) ohne Bewilligung Sicherheitstätigkeiten ausübt, Personal anstellt oder
-Hunde einsetzt;
-b) gegen die Bestimmungen der Artikel 11, 15a, 16, 17, 18, 19, 20 und 21
-Absatz 2 verstösst.
-2
-Die Bestimmungen des Schweizerischen Strafgesetzbuches betreffend die
-Übertretungen sind beim vorliegenden Konkordat anwendbar. Die
-Fahrlässigkeit, der Versuch und die Gehilfenschaft sind jedoch strafbar.
-Art. 23
-Verfahren
-1
-Die Kantone verfolgen und urteilen über die Übertretungen gemäss ihrem
-internen Recht.
-2
-Die Bestimmungen des Bundesrechts betreffend den Gerichtsstand und die
-Rechtshilfe sind sinngemäss anwendbar.
-Art. 24
-Mitteilungen
-Die Gerichtsbehörden der Konkordatskantone teilen der zuständigen
-kantonalen Verwaltungsbehörde die aufgrund des vorliegenden Konkordates
-oder der speziellen kantonalen Gesetzgebung gefällten Urteile mit.
+<sup>3</sup> Die zuständige Behörde prüft die Gleichwertigkeit der nicht durch Konkordatskantone erteilten Bewilligungen. Sie bestimmt unter Berücksichtigung der vorgelegten Bescheinigungen, ob die Gesuchsteller erneut nachzuweisen haben, dass die persönlichen Voraussetzungen für eine Bewilligung erfüllt sind. Die Modalitäten der Anerkennung werden in einer Richtlinie der Konkordatskommission festgelegt. \*
 
-550.3
--9-
+###### Art. 10a \* d) Bewilligung für den Einsatz von Hunden
 
-6. Anwendung des Konkordates
-Art. 25
-Aufgaben der Kantone
-Die Konkordatskantone sorgen für die Anwendung des vorliegenden
-Konkordates. Sie sind insbesondere zuständig für:
-a) die Regelung des anwendbaren Verfahrens;
-b) die Bezeichnung der zuständigen Behörden;
-c) die Festsetzung der Gebühren, der Rechtsmittel und des
-Beschwerdeverfahrens.
-Art. 26
-Direktionsorgan
-Die Konferenz der Kantonalen Justiz- und Polizeidirektoren der Westschweiz
-(nachstehend die Konferenz) ist das Direktionsorgan des vorliegenden
-Konkordates. Sie bezeichnet die Mitglieder einer Konkordatskommission.
-Art. 27
-Konkordatskommission: a) Zusammensetzung und Organisation
-1
-Die Konkordatskommission besteht aus einem Vertreter pro
-Konkordatskanton,
-und
-sie
-steht
-unter
-dem
-Vorsitz
-eines
-Konferenzmitgliedes, das hierzu ernannt wird.
-2
-Die Konkordatskommission tritt mindestens einmal pro Jahr zusammen und
-legt selbst ihr Verfahren fest. Sie kann insbesondere Unterkommissionen
-bilden, die mit Spezialaufgaben beauftragt sind.
-3
-Das Sekretariat wird vom Kanton geführt, der den Präsidenten stellt.
-Art. 28 1
+<sup>1</sup> Das Sicherheitspersonal, das für Tätigkeiten im Sinne des Konkordats Hunde einsetzt, muss im Besitz einer entsprechenden Bewilligung sein. Die Bewilligung (für den Einsatz von Hunden) ist für zwei Jahre gültig; sie kann auf Verlangen des Inhabers erneuert werden. \*
 
-b) Aufgaben
+<sup>2</sup> Die Bewilligung wird nur erteilt, wenn durch einen Eignungstest erwiesen ist:
 
-1
+- a) dass der Hundeführer fähig ist, seinen Hund zu führen;
+- b) dass der Hund für den Einsatz bei Tätigkeiten im Sinne des Konkordats ausgebildet ist.
 
-Die Konkordatskommission sorgt für eine einheitliche Anwendung des
-Konkordats in den Konkordatskantonen. Sie erlässt hierzu die notwendigen
-Richtlinien und erteilt den zuständigen Behörden auf Verlangen Weisungen in
-Einzelfällen.
-2
-Die Konkordatskommission informiert die Konferenz periodisch und kann
-ihr neue Bestimmungen beantragen oder Empfehlungen hinsichtlich
-Verbesserungen des Konkordats unterbreiten. Sie kann die Bürger über
-Fragen in Zusammenhang mit der Anwendung des Konkordats informieren.
-3
-Die Konferenz kann die Konkordatskommission mit der Ausführung von
-Sonderaufgaben im Zusammenhang mit dem Konkordat beauftragen.
+<sup>3</sup> Der Eignungstest wird durch jenen Kanton organisiert, in welchem sich der Sitz des Unternehmens oder seiner Zweigstelle befindet. Der Inhalt und die Modalitäten des Tests (des Eignungstests, einen Hund zu führen) werden in einer Richtlinie der Konkordatskommission festgelegt. \*
 
-7. Schluss- und Übergangsbestimmungen
-Art. 29
-Inkrafttreten
-Nach der Genehmigung durch den Bundesrat tritt dieses Konkordat in Kraft,
-wenn ihm wenigstens drei Kantone beigetreten sind.
-Art. 30
-Übergangsrecht
-Die bestehenden Sicherheitsunternehmen und ihr Personal haben eine Frist
-von acht Monaten ab Inkrafttreten dieses Konkordates, um sich den Artikeln
-8, 9, 10 und 20 des vorliegenden Konkordates anzupassen.
+<sup>4</sup> Die zuständige Behörde prüft, ob die dem Hundeführer allenfalls bereits erteilten Befähigungsbescheinigungen oder Bewilligungen als gleichwertig anerkannt werden können. Sie bestimmt unter Berücksichtigung der vorgelegten Bescheinigungen, ob die Gesuchsteller den Eignungstest erneut vollständig oder teilweise abzulegen haben.
 
-550.3
-- 10 Art. 31
-Kündigung
-Ein Mitgliedkanton kann das Konkordat mittels einjähriger Vorankündigung
-auf Ende eines Jahres kündigen. Die anderen Kantone entscheiden darüber, ob
-dieses in Kraft zu lassen ist.
+###### Art. 10b \* Verfahren
 
-Powered by TCPDF (www.tcpdf.org)
+<sup>1</sup> Die Sicherheitsunternehmen, die Leiter von Zweigstellen und das Sicherheitspersonal haben an der Feststellung des Sachverhalts mitzuwirken.
+
+<sup>2</sup> Die Sicherheitsunternehmen legen ihrem Gesuch um Erteilung einer Bewilligung für die Anstellung von Personal eine Erklärung der betroffenen Person bei, wonach diese einwilligt, dass die zuständige Behörde wenn nötig in ihrem Entscheid Daten aus den Polizeiakten bekannt gibt. Fehlt diese Erklärung, so tritt die zuständige Behörde auf das Gesuch nicht ein.
+
+<sup>3</sup> Die den Gesuchen beigelegten Dokumente dürfen bei ihrer Einreichung nicht älter als drei Monate sein. Die ausländischen Gesuchsteller haben die durch die zuständige Behörde des Heimat- oder Herkunftsstaates erteilten Dokumente und Bescheinigungen einzureichen.
+
+<sup>4</sup> Die zuständige Behörde kann das Verfahren suspendieren, wenn der Entscheid vom Ausgang eines den Gesuchsteller betreffenden Strafverfahrens abhängt.
+
+<sup>5</sup> Sie (die zuständige Behörde) kann die Zahlung der Gebühren vor der Bearbeitung des Bewilligungsgesuchs verlangen. \*
+
+###### Art. 11 Meldungen a) Der Sicherheitsunternehmen \*
+
+<sup>1</sup> Die Sicherheitsunternehmen melden den zuständigen kantonalen Behörden unverzüglich: \*
+
+- a) \* die Aufgabe der Tätigkeit der verantwortlichen Personen des Unternehmens, der Leiter von Zweigstellen und des Sicherheitspersonals;
+- b) \* den Verlust, den Diebstahl, die Zerstörung oder Beschädigung von Legitimationsausweisen;
+- c) \* alle Sachverhalte, die eine Verwaltungsmassnahme nach sich ziehen können;
+- d) \* alle Änderungen der Angaben und der Organisation des Unternehmens.
+
+<sup>2</sup> Der Betrieb einer Zweigstelle in einem Konkordatskanton ist der zuständigen Behörde des Standortkantons zu melden.
+
+###### Art. 11a \* b) Der kantonalen Behörden
+
+<sup>1</sup> Die Gerichtsbehörden der Konkordatskantone teilen den zuständigen kantonalen Behörden in geeigneter Form die ergangenen Strafentscheide und -urteile sowie alle Informationen über laufende Strafverfahren betreffend Personen, die diesem Konkordat unterstellt sind, mit.
+
+<sup>2</sup> Die zuständigen Behörden haben Zugriff auf die polizeilichen Daten, die von den Polizeistellen der Konkordatskantone über die diesem Konkordat unterstellten Personen angelegt werden.
+
+<sup>2<sup>bis</sup></sup> Alle weiteren Behörden teilen den zuständigen Behörden auf deren Verlangen alle Informationen in ihrem Besitz mit, die für die Anwendung dieses Konkordats erforderlich sind. \*
+
+<sup>3</sup> Bei den betreffenden Daten handelt es sich um Angaben, welche die zuständige Behörde für die Ausübung ihrer Tätigkeit benötigt.
+
+###### Art. 11b \* Meldungen c) Von Dritten
+
+<sup>1</sup> Dritte teilen den zuständigen Behörden auf deren Verlangen alle Informationen in ihrem Besitz mit, die für die Anwendung dieses Konkordats erforderlich sind.
+
+<sup>2</sup> Sie können die Auskünfte nur verweigern, wenn sie gesetzlich von der Aussagepflicht befreit sind.
+
+###### Art. 12 \* Gültigkeit der Entscheide a) Allgemein
+
+<sup>1</sup> Die von einer zuständigen Behörde erteilte Bewilligung ist in allen Konkordatskantonen gültig.
+
+<sup>2</sup> Entscheide über die Ablehnung oder den Entzug sowie die übrigen von den zuständigen Behörden der Konkordatskantone getroffenen Massnahmen sind in allen Konkordatskantonen rechtskräftig.
+
+<sup>3</sup> Die zuständige Behörde kann ihren Entscheid mit Auflagen versehen, um sicherzustellen, dass die Gesetzgebung über die Sicherheitsunternehmen eingehalten wird.
+
+<sup>4</sup> …
+
+###### Art. 12a \* b) Dauer und Erneuerung
+
+<sup>1</sup> Die Bewilligung ist grundsätzlich für vier Jahre gültig; Artikel 10a Abs. 1, 2. Satz, bleibt vorbehalten. Die zuständige Behörde kann eine kürzere Dauer vorsehen, wenn dies durch die Umstände gerechtfertigt ist.
+
+<sup>2</sup> Die Bewilligung kann auf Verlangen erneuert werden; das Gesuch um Erneuerung muss mindestens zwei Monate vor Ablauf der Bewilligung eingereicht werden. Die zuständige Behörde tritt nicht auf das Gesuch ein, wenn das Sicherheitsunternehmen mit den Gebühren im Rückstand ist.
+
+<sup>3</sup> Die zuständige Behörde kann für eine bestimmte Veranstaltung dem Sicherheitspersonal eine zeitweilige Bewilligung erteilen. In diesem Fall wird kein Legitimationsausweis ausgestellt und eine reduzierte Gebühr erhoben. Das Gesuch muss mindestens zwei Wochen vor der Veranstaltung eingereicht werden.
+
+<sup>4</sup> Für die Erneuerung einer Betriebsbewilligung ist nicht erforderlich, dass der Leiter des Unternehmens die Konkordatsprüfung nochmals ablegt, es sei denn, dass aufgrund der Umstände angenommen werden muss, dass die betreffende Person nicht mehr über die nötigen Kenntnisse verfügt; die zuständige Behörde trifft diesbezüglich einen besonderen Entscheid.
+
+###### Art. 13 \* Verwaltungsmassnahmen
+
+<sup>1</sup> Die Behörde, welche die Bewilligung erteilt hat, muss diese entziehen, wenn: \*
+
+- a) die Bedingungen der Artikel 8, 9, 10 und 10a nicht mehr erfüllt sind;
+- b) die betreffenden Auflagen nach Artikel 12 Abs. 3 nicht mehr erfüllt sind;
+- c) die Bewilligung nicht mehr benutzt oder innert sechs Monaten nach ihrer Erteilung nicht benutzt wird.
+
+<sup>2</sup> Sie kann die Bewilligung entziehen, wenn der Bewilligungsinhaber oder der betreffende Sicherheitsangestellte gegen die Bestimmungen dieses Konkordats, die Anwendungsrichtlinien zum Konkordat oder die anwendbare kantonale Gesetzgebung verstösst.
+
+<sup>3</sup> Die Behörde kann ausserdem in den in Absatz 2 vorgesehenen Fällen:
+
+- a) eine Verwarnung aussprechen;
+- b) die Bewilligung für eine Dauer von einem Monat bis zu sechs Monaten suspendieren;
+- c) eine Verwaltungsbusse bis zu einem Maximalbetrag von 60'000 Franken aussprechen; zusätzlich zur Busse können die in den Buchstaben a und b vorgesehenen Sanktionen verhängt werden.
+
+<sup>4</sup> Die Strafbestimmungen nach Artikel 22 dieses Konkordats bleiben vorbehalten. \*
+
+<sup>5</sup> Vorbehalten bleiben die vorsorglichen Massnahmen, insbesondere die Suspendierung der Bewilligung oder das Berufsausübungsverbot, welche die zuständige Entscheidbehörde oder die Behörde des Kantons, in dem die Tätigkeit ausgeübt wird, anordnen kann, wenn das Sicherheitsunternehmen oder dessen Personal in schwerwiegender Weise gegen das Gesetz oder das Konkordat verstösst.
+
+###### Art. 14 Interkantonale Zusammenarbeit
+
+<sup>1</sup> Die zuständigen Behörden der Konkordatskantone, in denen das Sicherheitspersonal oder ein Sicherheitsunternehmen tätig ist, melden der für die Anordnung von Massnahmen zuständigen Behörde jede Tatsache, welche die Verweigerung oder den Entzug der Bewilligung zur Folge haben könnte, sowie jede weitere gegen diese in Anwendung des kantonalen Rechts getroffene Verfügung. \*
+
+<sup>1<sup>bis</sup></sup> Bewilligungsverweigerungen oder getroffene Verwaltungsmassnahmen werden in geeigneter Form den zuständigen Behörden der übrigen Konkordatskantone mitgeteilt. \*
+
+<sup>2</sup> Für das übrige gelten die kantonalen Bestimmungen betreffend den Datenschutz und den Informationsaustausch
+
+###### Art. 14a \* Kontrollen
+
+<sup>1</sup> Die zuständige Behörde kann in den Räumlichkeiten, Zweigstellen und Alarmzentralen der Sicherheitsunternehmen jederzeit Kontrollen zur Überprüfung der Anwendung dieses Konkordats und der konkordats- rechtlichen Richtlinien vornehmen lassen.
+
+<sup>2</sup> Sie kann dazu mit anderen Behörden zusammenarbeiten, die für die Einhaltung von bundesrechtlichen Vorschriften über die Sicherheitsunternehmen zuständig sind.
+
+<sup>3</sup> Nötigenfalls kann zur Durchführung der Kontrollen die Polizeigewalt beansprucht werden.
+
+# 4 Pflichten der Sicherheitsunternehmen und des Sicherheitspersonals
+
+###### Art. 15 Beachtung der Gesetzgebung
+
+<sup>1</sup> Die Sicherheitsunternehmen und ihr Verwaltungs- und Betriebspersonal haben ihre Tätigkeit in Beachtung der Gesetzgebung auszuüben. Unter Gesetzgebung werden die konkordatsrechtlichen Bestimmungen, die Bestimmungen der kantonalen Ausführungsgesetzgebung, die Bestimmungen der kantonalen und eidgenössischen Gesetzgebung über die Sozialversicherungen und über die Ausländerinnen und Ausländer sowie die Bestimmungen des Gesamtarbeitsvertrages für den Bereich Sicherheitsdienstleistungen verstanden. \*
+
+<sup>2</sup> Die Gewaltanwendung ist auf die Notwehr und auf den Notstand zu beschränken. \*
+
+<sup>3</sup> Die Personen, die diesem Konkordat unterstellt sind, dürfen keine Aufträge annehmen, deren Erfüllung sie veranlassen könnte, gegen die Gesetzgebung zu verstossen. \*
+
+###### Art. 15a \* Weiterbildung
+
+<sup>1</sup> Die Sicherheitsunternehmen sind verpflichtet, ihrem Personal vor dem Stellenantritt eine Grundausbildung sowie während des Anstellungsverhältnisses eine Weiterbildung zu vermitteln. Diese Ausbildungen werden anhand von schriftlichen Tests bestätigt, die unter der Verantwortung der Leiter des Unternehmens durchgeführt werden.
+
+<sup>2</sup> Die Sicherheitsunternehmen übertragen Sicherheitsaufgaben ausschliesslich an Sicherheitspersonal, das gemäss Absatz 1 über eine genügende Ausbildung verfügt.
+
+<sup>3</sup> Die Konkordatskommission erlässt eine Richtlinie, in welcher der Inhalt, die Modalitäten und die Kontrolle dieser Ausbildungen festgelegt sind. Sie kann private Organisationen anhören, die Ausbildungen in diesem Bereich anbieten.
+
+###### Art. 15b \* Weitergabe von Tätigkeiten
+
+<sup>1</sup> Die Sicherheitsunternehmen können Schutz- und Überwachungsaufgaben anderen Sicherheitsunternehmen übertragen.
+
+<sup>2</sup> Die Weitergabe von Tätigkeiten ist nur zulässig, wenn:
+
+- a) der Auftraggeber seine Ermächtigung dazu gegeben hat (s. Art. 398 Abs. 3 OR);
+- b) der Vertrag über die Auftragsübertragung in schriftlicher Form ausgefertigt ist;
+- c) die betreffenden Sicherheitsunternehmen und das betreffende Sicherheitspersonal über eine Bewilligung gemäss diesem Konkordat verfügen.
+
+###### Art. 15c \* Personalbestand
+
+<sup>1</sup> Die Sicherheitsunternehmen halten die Liste der Personen, die diesem Konkordat unterstehen, auf dem aktuellen Stand (verantwortliche Personen des Unternehmens, Leiter von Zweigstellen, Sicherheitspersonal).
+
+<sup>2</sup> Diese Pflicht betrifft mindestens den Namen, den Vornamen, das Geburtsdatum, den Wohnort, die ausgestellten Waffentragscheine sowie die vom Personal eingesetzten Hunde.
+
+###### Art. 16 Beziehungen zur Behörde a) Zusammenarbeit
+
+<sup>1</sup> Die diesem Konkordat unterstellten Personen dürfen die Aktion der Behörden und der Polizeiorgane nicht behindern. \*
+
+<sup>2</sup> Sie haben der Polizei spontan und auf Verlangen gemäss den einschlägigen gesetzlichen Vorschriften Hilfe zu leisten.
+
+<sup>3</sup> Die Übertragung von Aufgaben von öffentlichem Interesse auf die Sicherheitsunternehmen bleibt vorbehalten.
+
+###### Art. 17 b) Anzeigepflicht
+
+<sup>1</sup> Die Personen, die diesem Konkordat unterstellt sind, sind verpflichtet, der zuständigen Strafbehörde unverzüglich jede Handlung anzuzeigen, die ein Verbrechen oder ein von Amtes wegen verfolgtes Vergehen darstellen könnte und von der sie Kenntnis erhalten.
+
+###### Art. 18 Legitimation und Werbung
+
+<sup>1</sup> Personen, die ihre Tätigkeit ausserhalb der Räume des Unternehmens ausüben, haben einen von der zuständigen Behörde ausgestellten, das Dispositiv der Bewilligung enthaltenden Legitimationsausweis bei sich zu tragen. Artikel 12a Abs. 3 bleibt vorbehalten. \*
+
+<sup>2</sup> Die betreffenden Personen haben dieses Dokument [den Legitimationsausweis] auf Verlangen der Polizei oder jeder Person, mit der sie im Rahmen ihrer Sicherheitsaufgaben in Kontakt treten, vorzuweisen. \*
+
+<sup>2<sup>bis</sup></sup> Bei endgültiger Aufgabe der Tätigkeit ihres Sicherheitspersonals müssen die Sicherheitsunternehmen den zuständigen Behörden die betreffenden Legitimationsausweise zurückgeben. \*
+
+<sup>3</sup> Die Visitenkarten, das Briefmaterial und die geschäftliche Werbung dürfen nicht den Eindruck entstehen lassen, dass eine amtliche Funktion ausgeübt wird. \*
+
+<sup>4</sup> Jede Form von unpassender oder auf Bestärkung eines Unsicherheitsgefühls beruhender Werbung ist untersagt. \*
+
+###### Art. 19 Uniformen und Fahrzeuge
+
+<sup>1</sup> Die benutzten Uniformen müssen sich von jenen der Kantonspolizei und der Ortspolizei deutlich unterscheiden.
+
+<sup>2</sup> Dieselbe Regel gilt auch für die Kennzeichnung und Ausrüstung der Fahrzeuge.
+
+###### Art. 20 Genehmigung des benutzten Materials
+
+<sup>1</sup> Die in den Artikeln 18 und 19 bezeichneten Gegenstände sind der Genehmigung der zuständigen Behörde zu unterbreiten.
+
+<sup>2</sup> Die Konkordatskommission kann diesbezüglich Richtlinien erlassen.
+
+###### Art. 21 Bewaffnung
+
+<sup>1</sup> Die Beschaffung und das Tragen von Waffen werden durch die Sondergesetzgebung geregelt, unter Vorbehalt der folgenden Bestimmungen.
+
+<sup>2</sup> Mit Ausnahme von langen Handfeuerwaffen, die zur Sicherung von Sicherheitstransporten benutzt werden und im Fahrzeug bleiben müssen, sind die Waffen auf öffentlichen Strassen oder an anderen öffentlich zugänglichen Orten nicht sichtbar zu tragen.
+
+# 5 Straf- und Verwaltungsbestimmungen
+
+###### Art. 22 \* Übertretungen
+
+<sup>1</sup> Mit Busse wird bestraft, wer: \*
+
+- a) \* als Sicherheitsangestellter, als Leiter einer Zweigstelle oder als Verantwortlicher eines Unternehmens Sicherheitstätigkeiten ausübt, ohne dafür über eine Bewilligung nach den Artikeln 8, 9 oder 10 zu verfügen;
+- b) \* Hunde einsetzt, ohne dafür über eine Bewilligung nach Artikel 10a zu verfügen;
+- c) in seiner Eigenschaft als Verantwortlicher eines Unternehmens Personen oder Hunde ohne Bewilligung anstellt;
+- d) gegen die Bestimmungen der Artikel 11, 15, 15a, 15b, 15c, 16, 17, 18, 19, 20 und 21 Abs. 2 verstösst.
+
+<sup>2</sup> Die Kumulierung der strafrechtlichen Busse (s. Abs. 1 Bst. d) mit der Verwaltungsbusse nach Artikel 13 Abs. 3 Bst. c ist nicht zulässig.
+
+<sup>3</sup> Die Bestimmungen des Schweizerischen Strafgesetzbuches über die Übertretungen sind auf dieses Konkordat anwendbar. Die Fahrlässigkeit, der Versuch und die Gehilfenschaft sind strafbar, und die Übertretung verjährt in fünf Jahren.
+
+<sup>4</sup> Die strafrechtlichen Bestimmungen der Spezialgesetzgebung des Bundes sowie die Bestimmungen von Artikel 13 bleiben vorbehalten.
+
+###### Art. 23 \* Verfahren
+
+<sup>1</sup> Die Kantone verfolgen und beurteilen Übertretungen gemäss der Schweizerischen Strafprozessordnung und ihrem internen Recht.
+
+###### Art. 24 Mitteilungen
+
+<sup>1</sup> Die Gerichtsbehörden der Konkordatskantone teilen der zuständigen kantonalen Verwaltungsbehörde die aufgrund dieses Konkordats oder der kantonalen Sondergesetzgebung gefällten Urteile mit.
+
+# 6 Anwendung des Konkordates
+
+###### Art. 25 Aufgaben der Kantone
+
+<sup>1</sup> Die Konkordatskantone sorgen für die Anwendung dieses Konkordats. Sie sind insbesondere zuständig für:
+
+- a) die Regelung des anwendbaren Verfahrens;
+- b) die Bezeichnung der zuständigen Behörden;
+- c) die Festsetzung der Gebühren, der Rechtsmittel und des Beschwerdeverfahrens.
+
+###### Art. 26 Direktionsorgan
+
+<sup>1</sup> Die Lateinische Konferenz der Justiz- und Polizeidirektoren, gegebenenfalls ergänzt durch Vertreter anderer Mitgliedskantone (die Konferenz), ist das Direktionsorgan dieses Konkordats. Sie bezeichnet die Mitglieder einer Konkordatskommission. \*
+
+###### Art. 27 Konkordatskommission a) Zusammensetzung und Organisation
+
+<sup>1</sup> Die Konkordatskommission besteht aus einem Vertreter pro Konkordatskanton, und sie steht unter dem Vorsitz eines Konferenzmitgliedes, das hierzu ernannt wird.
+
+<sup>2</sup> Die Konkordatskommission tritt mindestens einmal pro Jahr zusammen und setzt ihr Verfahren selber fest. Sie kann namentlich Unterkommissionen bilden, die mit Sonderaufgaben beauftragt sind.
+
+<sup>3</sup> Das Sekretariat wird vom Kanton geführt, der den Präsidenten stellt.
+
+###### Art. 28 b) Aufgaben
+
+<sup>1</sup> Die Konkordatskommission sorgt für eine einheitliche Anwendung des Konkordats in den Konkordatskantonen. Sie erlässt hierzu die notwendigen Richtlinien und erteilt den zuständigen Behörden auf Verlangen Weisungen in Einzelfällen. Das Konkordat und die Richtlinien werden auf der Internetseite der Konferenz veröffentlicht. \*
+
+<sup>2</sup> Die Konkordatskommission informiert die Konferenz periodisch und kann ihr neue Bestimmungen beantragen oder Empfehlungen hinsichtlich Verbesserungen des Konkordats unterbreiten. Sie kann die Bürger über Fragen in Zusammenhang mit der Anwendung des Konkordats informieren. \*
+
+<sup>3</sup> Die Konferenz kann die Konkordatskommission mit Sonderaufgaben in Zusammenhang mit dem Konkordat beauftragen.
+
+###### Art. 28a \* c) Ergänzendes Recht
+
+<sup>1</sup> Die Konferenz kann, wenn die Anzahl oder der Umfang der Mitgliedskantone dies erfordert, die Zusammensetzung, die Organisation und die Aufgaben der Konkordatskommission anpassen.
+
+<sup>2</sup> Sie kann auch regionale Konkordatskommissionen vorsehen.
+
+# 7 Schluss- und Übergangsbestimmungen
+
+###### Art. 29 Inkrafttreten
+
+<sup>1</sup> Nach der Genehmigung durch den Bundesrat tritt dieses Konkordat in Kraft, wenn ihm wenigstens drei Kantone beigetreten sind.
+
+###### Art. 30 Übergangsrecht
+
+<sup>1</sup> Die bestehenden Sicherheitsunternehmen und ihr Personal haben eine Frist von acht Monaten ab Inkrafttreten dieses Konkordates, um sich den Artikeln 8, 9, 10 und 20 des vorliegenden Konkordates anzupassen.
+
+###### Art. 30a \* Anpassung an das Konkordat der KKJPD
+
+<sup>1</sup> Die Änderungen dieses Konkordats, die aufgrund des Inkrafttretens des Konkordats der Konferenz der Kantonalen Justiz- und Polizeidirektorinnen und direktoren über private Sicherheitsdienstleistungen vom 12. November 2010 (das Konkordat der KKJPD) erforderlich sind, werden in einer Zusatzvereinbarung zu diesem Konkordat aufgeführt (Zusatzvereinbarung 1).
+
+<sup>2</sup> Die Konferenz entscheidet je nach Anzahl und Grösse der Kantone, die dem Konkordat der KKJPD beigetreten sind, über das Inkrafttreten aller in der Zusatzvereinbarung vorgesehenen Änderungen oder eines Teils davon.
+
+###### Art. 31 Kündigung
+
+<sup>1</sup> Ein Mitgliedkanton kann das Konkordat mittels einjähriger Vorankündigung auf Ende eines Jahres kündigen. Die anderen Kantone entscheiden darüber, ob dieses in Kraft zu lassen ist.
+
+# T1 Übergangsbestimmungen der Revision des Konkordats über die Sicherheitsunternehmen vom 05.10.012 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Die Bewilligungen für den Einsatz von Hunden, die gemäss altem Recht erteilt worden sind, bleiben beim Inkrafttreten des neuen Rechts für ihre Gültigkeitsdauer in Kraft (4 Jahre).
+
+<sup>2</sup> Die Sicherheitsunternehmen verfügen über eine Frist von sechs Monaten ab Inkrafttreten des neuen Rechts, um sich den Anforderungen nach Artikel 8 Abs. 1<sup>bis</sup> anzupassen.
+
+<sup>3</sup> Die öffentlichen Gaststätten und die Geschäfte verfügen über eine Frist von sechs Monaten ab Inkrafttreten des neuen Rechts, um sich den Anforderungen nach Artikel 5 Abs. 2 anzupassen.
+
+# A1 Anhang 1 \*
+
+###### Art. A1-1 \* Zusatzvereinbarung
+
+<sup>1</sup> Das Konkordat vom 18. Oktober 1996 über die Sicherheitsunternehmen (SGF 559.6) wird wie folgt geändert:
+
+- a) Art. 9 Abs. 1 Bst. e (neu) und Abs. 3 (neu):
+  -  [die Bewilligung für die Anstellung von Personal wird nur erteilt, wenn das Sicherheitspersonal oder der Leiter der Zweigstelle:] e) erfolgreich die Prüfung über die in diesem Bereich anwendbaren theoretischen Grundkenntnisse abgelegt hat;
+  -  die Prüfung für Sicherheitspersonal wird vom Kanton organisiert, in welchem das Unternehmen oder die Zweigstelle den Sitz hat. Der Inhalt und die Modalitäten der Prüfung werden in einer Richtlinie der Konkordatskommission festgelegt, die private Organisationen anhören kann, die Ausbildungen in diesem Bereich anbieten. Artikel 26 Abs. 2 bleibt vorbehalten;
+- b) Art. 26 Abs. 2 (neu):
+  -  Sie [die Lateinische Konferenz der Justiz- und Polizeidirektoren] kann die Organisation der Prüfung nach Artikel 9 Abs. 1 Bst. e Dritten übertragen.
+
+CSW RO/AGS 1999 f 3, 374 | d 3, 380
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 18.10.1996 | 01.10.1999 | Erlass | Erstfassung | RO/AGS 1999 f 3, 374 \| d 3, 380 |
+| 03.07.2003 | 01.07.2004 | Art. 5 | totalrevidiert | BO/Abl. 7/2004, 22/2004 |
+| 03.07.2003 | 01.07.2004 | Art. 6 Abs. 1, c) | eingefügt | BO/Abl. 7/2004, 22/2004 |
+| 03.07.2003 | 01.07.2004 | Art. 7 Abs. 1, c) | eingefügt | BO/Abl. 7/2004, 22/2004 |
+| 03.07.2003 | 01.07.2004 | Art. 7 Abs. 2 | geändert | BO/Abl. 7/2004, 22/2004 |
+| 03.07.2003 | 01.07.2004 | Art. 7 Abs. 3 | geändert | BO/Abl. 7/2004, 22/2004 |
+| 03.07.2003 | 01.07.2004 | Art. 8 Abs. 1, a) | geändert | BO/Abl. 7/2004, 22/2004 |
+| 03.07.2003 | 01.07.2004 | Art. 8 Abs. 1, c) | geändert | BO/Abl. 7/2004, 22/2004 |
+| 03.07.2003 | 01.07.2004 | Art. 8 Abs. 1, d) | geändert | BO/Abl. 7/2004, 22/2004 |
+| 03.07.2003 | 01.07.2004 | Art. 8 Abs. 1, f) | geändert | BO/Abl. 7/2004, 22/2004 |
+| 03.07.2003 | 01.07.2004 | Art. 9 Abs. 1, a) | geändert | BO/Abl. 7/2004, 22/2004 |
+| 03.07.2003 | 01.07.2004 | Art. 9 Abs. 1, c) | geändert | BO/Abl. 7/2004, 22/2004 |
+| 03.07.2003 | 01.07.2004 | Art. 9 Abs. 1, d) | eingefügt | BO/Abl. 7/2004, 22/2004 |
+| 03.07.2003 | 01.07.2004 | Art. 9 Abs. 2 | geändert | BO/Abl. 7/2004, 22/2004 |
+| 03.07.2003 | 01.07.2004 | Art. 10 Abs. 1 | geändert | BO/Abl. 7/2004, 22/2004 |
+| 03.07.2003 | 01.07.2004 | Art. 10 Abs. 3 | geändert | BO/Abl. 7/2004, 22/2004 |
+| 03.07.2003 | 01.07.2004 | Art. 10a | eingefügt | BO/Abl. 7/2004, 22/2004 |
+| 03.07.2003 | 01.07.2004 | Art. 10b | eingefügt | BO/Abl. 7/2004, 22/2004 |
+| 03.07.2003 | 01.07.2004 | Art. 11 | Titel geändert | BO/Abl. 7/2004, 22/2004 |
+| 03.07.2003 | 01.07.2004 | Art. 11a | eingefügt | BO/Abl. 7/2004, 22/2004 |
+| 03.07.2003 | 01.07.2004 | Art. 12 | totalrevidiert | BO/Abl. 7/2004, 22/2004 |
+| 03.07.2003 | 01.07.2004 | Art. 13 Abs. 1 | geändert | BO/Abl. 7/2004, 22/2004 |
+| 03.07.2003 | 01.07.2004 | Art. 13 Abs. 4 | geändert | BO/Abl. 7/2004, 22/2004 |
+| 03.07.2003 | 01.07.2004 | Art. 14 Abs. 1 | geändert | BO/Abl. 7/2004, 22/2004 |
+| 03.07.2003 | 01.07.2004 | Art. 14 Abs. 1<sup>bis</sup> | eingefügt | BO/Abl. 7/2004, 22/2004 |
+| 03.07.2003 | 01.07.2004 | Art. 14a | eingefügt | BO/Abl. 7/2004, 22/2004 |
+| 03.07.2003 | 01.07.2004 | Art. 15 Abs. 3 | eingefügt | BO/Abl. 7/2004, 22/2004 |
+| 03.07.2003 | 01.07.2004 | Art. 15a | eingefügt | BO/Abl. 7/2004, 22/2004 |
+| 03.07.2003 | 01.07.2004 | Art. 16 Abs. 1 | geändert | BO/Abl. 7/2004, 22/2004 |
+| 03.07.2003 | 01.07.2004 | Art. 18 Abs. 1 | geändert | BO/Abl. 7/2004, 22/2004 |
+| 03.07.2003 | 01.07.2004 | Art. 18 Abs. 3 | geändert | BO/Abl. 7/2004, 22/2004 |
+| 03.07.2003 | 01.07.2004 | Art. 18 Abs. 4 | eingefügt | BO/Abl. 7/2004, 22/2004 |
+| 03.07.2003 | 01.07.2004 | Art. 22 Abs. 1 | geändert | BO/Abl. 7/2004, 22/2004 |
+| 03.07.2003 | 01.07.2004 | Art. 22 Abs. 1, a) | geändert | BO/Abl. 7/2004, 22/2004 |
+| 03.07.2003 | 01.07.2004 | Art. 22 Abs. 1, b) | geändert | BO/Abl. 7/2004, 22/2004 |
+| 03.07.2003 | 01.07.2004 | Art. 28 Abs. 1 | geändert | BO/Abl. 7/2004, 22/2004 |
+| 03.07.2003 | 01.07.2004 | Art. 28 Abs. 2 | geändert | BO/Abl. 7/2004, 22/2004 |
+| 05.10.2012 | 01.04.2014 | Art. 2 | totalrevidiert | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 4 | totalrevidiert | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 6 Abs. 1, a) | geändert | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 6 Abs. 1, a<sup>bis</sup>) | eingefügt | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 6 Abs. 1, b) | geändert | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 7 Abs. 1 | geändert | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 7 Abs. 2<sup>bis</sup> | eingefügt | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 7 Abs. 3 | geändert | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 8 Abs. 1 | geändert | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 8 Abs. 1, d) | geändert | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 8 Abs. 1, e) | aufgehoben | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 8 Abs. 1, f) | geändert | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 8 Abs. 1<sup>bis</sup> | eingefügt | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 8 Abs. 2 | geändert | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 9 Abs. 1, c) | geändert | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 9 Abs. 1, d) | geändert | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 10 Abs. 1 | geändert | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 10 Abs. 3 | geändert | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 10b Abs. 5 | eingefügt | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 11 Abs. 1 | geändert | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 11 Abs. 1, a) | geändert | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 11 Abs. 1, b) | geändert | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 11 Abs. 1, c) | geändert | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 11 Abs. 1, d) | geändert | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 11b | eingefügt | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 12 | totalrevidiert | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 12a | eingefügt | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 13 | totalrevidiert | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 14 Abs. 1<sup>bis</sup> | geändert | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 14a | totalrevidiert | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 15 Abs. 1 | geändert | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 15 Abs. 2 | geändert | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 15a | totalrevidiert | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 15b | eingefügt | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 15c | eingefügt | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 18 Abs. 1 | geändert | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 18 Abs. 2 | geändert | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 18 Abs. 2<sup>bis</sup> | eingefügt | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 22 | totalrevidiert | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 23 | totalrevidiert | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 26 Abs. 1 | geändert | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 28 Abs. 1 | geändert | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 28a | eingefügt | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 30a | eingefügt | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. T1-1 | eingefügt | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Titel A1 | eingefügt | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. A1-1 | eingefügt | BO/Abl. 4/2014, 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 5 | totalrevidiert | BO/Abl. 4/2014; 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 10a Abs. 1 | geändert | BO/Abl. 4/2014; 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 10a Abs. 3 | geändert | BO/Abl. 4/2014; 34/2014 |
+| 05.10.2012 | 01.04.2014 | Art. 11a Abs. 2<sup>bis</sup> | eingefügt | BO/Abl. 4/2014; 34/2014 |
+| 05.10.2012 | 01.04.2014 | Titel T1 | eingefügt | BO/Abl. 4/2014; 34/2014 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 18.10.1996 | 01.10.1999 | Erstfassung | RO/AGS 1999 f 3, 374 \| d 3, 380 |
+| Art. 2 | 05.10.2012 | 01.04.2014 | totalrevidiert | BO/Abl. 4/2014, 34/2014 |
+| Art. 4 | 05.10.2012 | 01.04.2014 | totalrevidiert | BO/Abl. 4/2014, 34/2014 |
+| Art. 5 | 03.07.2003 | 01.07.2004 | totalrevidiert | BO/Abl. 7/2004, 22/2004 |
+| Art. 5 | 05.10.2012 | 01.04.2014 | totalrevidiert | BO/Abl. 4/2014; 34/2014 |
+| Art. 6 Abs. 1, a) | 05.10.2012 | 01.04.2014 | geändert | BO/Abl. 4/2014, 34/2014 |
+| Art. 6 Abs. 1, a<sup>bis</sup>) | 05.10.2012 | 01.04.2014 | eingefügt | BO/Abl. 4/2014, 34/2014 |
+| Art. 6 Abs. 1, b) | 05.10.2012 | 01.04.2014 | geändert | BO/Abl. 4/2014, 34/2014 |
+| Art. 6 Abs. 1, c) | 03.07.2003 | 01.07.2004 | eingefügt | BO/Abl. 7/2004, 22/2004 |
+| Art. 7 Abs. 1 | 05.10.2012 | 01.04.2014 | geändert | BO/Abl. 4/2014, 34/2014 |
+| Art. 7 Abs. 1, c) | 03.07.2003 | 01.07.2004 | eingefügt | BO/Abl. 7/2004, 22/2004 |
+| Art. 7 Abs. 2 | 03.07.2003 | 01.07.2004 | geändert | BO/Abl. 7/2004, 22/2004 |
+| Art. 7 Abs. 2<sup>bis</sup> | 05.10.2012 | 01.04.2014 | eingefügt | BO/Abl. 4/2014, 34/2014 |
+| Art. 7 Abs. 3 | 03.07.2003 | 01.07.2004 | geändert | BO/Abl. 7/2004, 22/2004 |
+| Art. 7 Abs. 3 | 05.10.2012 | 01.04.2014 | geändert | BO/Abl. 4/2014, 34/2014 |
+| Art. 8 Abs. 1 | 05.10.2012 | 01.04.2014 | geändert | BO/Abl. 4/2014, 34/2014 |
+| Art. 8 Abs. 1, a) | 03.07.2003 | 01.07.2004 | geändert | BO/Abl. 7/2004, 22/2004 |
+| Art. 8 Abs. 1, c) | 03.07.2003 | 01.07.2004 | geändert | BO/Abl. 7/2004, 22/2004 |
+| Art. 8 Abs. 1, d) | 03.07.2003 | 01.07.2004 | geändert | BO/Abl. 7/2004, 22/2004 |
+| Art. 8 Abs. 1, d) | 05.10.2012 | 01.04.2014 | geändert | BO/Abl. 4/2014, 34/2014 |
+| Art. 8 Abs. 1, e) | 05.10.2012 | 01.04.2014 | aufgehoben | BO/Abl. 4/2014, 34/2014 |
+| Art. 8 Abs. 1, f) | 03.07.2003 | 01.07.2004 | geändert | BO/Abl. 7/2004, 22/2004 |
+| Art. 8 Abs. 1, f) | 05.10.2012 | 01.04.2014 | geändert | BO/Abl. 4/2014, 34/2014 |
+| Art. 8 Abs. 1<sup>bis</sup> | 05.10.2012 | 01.04.2014 | eingefügt | BO/Abl. 4/2014, 34/2014 |
+| Art. 8 Abs. 2 | 05.10.2012 | 01.04.2014 | geändert | BO/Abl. 4/2014, 34/2014 |
+| Art. 9 Abs. 1, a) | 03.07.2003 | 01.07.2004 | geändert | BO/Abl. 7/2004, 22/2004 |
+| Art. 9 Abs. 1, c) | 03.07.2003 | 01.07.2004 | geändert | BO/Abl. 7/2004, 22/2004 |
+| Art. 9 Abs. 1, c) | 05.10.2012 | 01.04.2014 | geändert | BO/Abl. 4/2014, 34/2014 |
+| Art. 9 Abs. 1, d) | 03.07.2003 | 01.07.2004 | eingefügt | BO/Abl. 7/2004, 22/2004 |
+| Art. 9 Abs. 1, d) | 05.10.2012 | 01.04.2014 | geändert | BO/Abl. 4/2014, 34/2014 |
+| Art. 9 Abs. 2 | 03.07.2003 | 01.07.2004 | geändert | BO/Abl. 7/2004, 22/2004 |
+| Art. 10 Abs. 1 | 03.07.2003 | 01.07.2004 | geändert | BO/Abl. 7/2004, 22/2004 |
+| Art. 10 Abs. 1 | 05.10.2012 | 01.04.2014 | geändert | BO/Abl. 4/2014, 34/2014 |
+| Art. 10 Abs. 3 | 03.07.2003 | 01.07.2004 | geändert | BO/Abl. 7/2004, 22/2004 |
+| Art. 10 Abs. 3 | 05.10.2012 | 01.04.2014 | geändert | BO/Abl. 4/2014, 34/2014 |
+| Art. 10a | 03.07.2003 | 01.07.2004 | eingefügt | BO/Abl. 7/2004, 22/2004 |
+| Art. 10a Abs. 1 | 05.10.2012 | 01.04.2014 | geändert | BO/Abl. 4/2014; 34/2014 |
+| Art. 10a Abs. 3 | 05.10.2012 | 01.04.2014 | geändert | BO/Abl. 4/2014; 34/2014 |
+| Art. 10b | 03.07.2003 | 01.07.2004 | eingefügt | BO/Abl. 7/2004, 22/2004 |
+| Art. 10b Abs. 5 | 05.10.2012 | 01.04.2014 | eingefügt | BO/Abl. 4/2014, 34/2014 |
+| Art. 11 | 03.07.2003 | 01.07.2004 | Titel geändert | BO/Abl. 7/2004, 22/2004 |
+| Art. 11 Abs. 1 | 05.10.2012 | 01.04.2014 | geändert | BO/Abl. 4/2014, 34/2014 |
+| Art. 11 Abs. 1, a) | 05.10.2012 | 01.04.2014 | geändert | BO/Abl. 4/2014, 34/2014 |
+| Art. 11 Abs. 1, b) | 05.10.2012 | 01.04.2014 | geändert | BO/Abl. 4/2014, 34/2014 |
+| Art. 11 Abs. 1, c) | 05.10.2012 | 01.04.2014 | geändert | BO/Abl. 4/2014, 34/2014 |
+| Art. 11 Abs. 1, d) | 05.10.2012 | 01.04.2014 | geändert | BO/Abl. 4/2014, 34/2014 |
+| Art. 11a | 03.07.2003 | 01.07.2004 | eingefügt | BO/Abl. 7/2004, 22/2004 |
+| Art. 11a Abs. 2<sup>bis</sup> | 05.10.2012 | 01.04.2014 | eingefügt | BO/Abl. 4/2014; 34/2014 |
+| Art. 11b | 05.10.2012 | 01.04.2014 | eingefügt | BO/Abl. 4/2014, 34/2014 |
+| Art. 12 | 03.07.2003 | 01.07.2004 | totalrevidiert | BO/Abl. 7/2004, 22/2004 |
+| Art. 12 | 05.10.2012 | 01.04.2014 | totalrevidiert | BO/Abl. 4/2014, 34/2014 |
+| Art. 12a | 05.10.2012 | 01.04.2014 | eingefügt | BO/Abl. 4/2014, 34/2014 |
+| Art. 13 | 05.10.2012 | 01.04.2014 | totalrevidiert | BO/Abl. 4/2014, 34/2014 |
+| Art. 13 Abs. 1 | 03.07.2003 | 01.07.2004 | geändert | BO/Abl. 7/2004, 22/2004 |
+| Art. 13 Abs. 4 | 03.07.2003 | 01.07.2004 | geändert | BO/Abl. 7/2004, 22/2004 |
+| Art. 14 Abs. 1 | 03.07.2003 | 01.07.2004 | geändert | BO/Abl. 7/2004, 22/2004 |
+| Art. 14 Abs. 1<sup>bis</sup> | 03.07.2003 | 01.07.2004 | eingefügt | BO/Abl. 7/2004, 22/2004 |
+| Art. 14 Abs. 1<sup>bis</sup> | 05.10.2012 | 01.04.2014 | geändert | BO/Abl. 4/2014, 34/2014 |
+| Art. 14a | 03.07.2003 | 01.07.2004 | eingefügt | BO/Abl. 7/2004, 22/2004 |
+| Art. 14a | 05.10.2012 | 01.04.2014 | totalrevidiert | BO/Abl. 4/2014, 34/2014 |
+| Art. 15 Abs. 1 | 05.10.2012 | 01.04.2014 | geändert | BO/Abl. 4/2014, 34/2014 |
+| Art. 15 Abs. 2 | 05.10.2012 | 01.04.2014 | geändert | BO/Abl. 4/2014, 34/2014 |
+| Art. 15 Abs. 3 | 03.07.2003 | 01.07.2004 | eingefügt | BO/Abl. 7/2004, 22/2004 |
+| Art. 15a | 03.07.2003 | 01.07.2004 | eingefügt | BO/Abl. 7/2004, 22/2004 |
+| Art. 15a | 05.10.2012 | 01.04.2014 | totalrevidiert | BO/Abl. 4/2014, 34/2014 |
+| Art. 15b | 05.10.2012 | 01.04.2014 | eingefügt | BO/Abl. 4/2014, 34/2014 |
+| Art. 15c | 05.10.2012 | 01.04.2014 | eingefügt | BO/Abl. 4/2014, 34/2014 |
+| Art. 16 Abs. 1 | 03.07.2003 | 01.07.2004 | geändert | BO/Abl. 7/2004, 22/2004 |
+| Art. 18 Abs. 1 | 03.07.2003 | 01.07.2004 | geändert | BO/Abl. 7/2004, 22/2004 |
+| Art. 18 Abs. 1 | 05.10.2012 | 01.04.2014 | geändert | BO/Abl. 4/2014, 34/2014 |
+| Art. 18 Abs. 2 | 05.10.2012 | 01.04.2014 | geändert | BO/Abl. 4/2014, 34/2014 |
+| Art. 18 Abs. 2<sup>bis</sup> | 05.10.2012 | 01.04.2014 | eingefügt | BO/Abl. 4/2014, 34/2014 |
+| Art. 18 Abs. 3 | 03.07.2003 | 01.07.2004 | geändert | BO/Abl. 7/2004, 22/2004 |
+| Art. 18 Abs. 4 | 03.07.2003 | 01.07.2004 | eingefügt | BO/Abl. 7/2004, 22/2004 |
+| Art. 22 | 05.10.2012 | 01.04.2014 | totalrevidiert | BO/Abl. 4/2014, 34/2014 |
+| Art. 22 Abs. 1 | 03.07.2003 | 01.07.2004 | geändert | BO/Abl. 7/2004, 22/2004 |
+| Art. 22 Abs. 1, a) | 03.07.2003 | 01.07.2004 | geändert | BO/Abl. 7/2004, 22/2004 |
+| Art. 22 Abs. 1, b) | 03.07.2003 | 01.07.2004 | geändert | BO/Abl. 7/2004, 22/2004 |
+| Art. 23 | 05.10.2012 | 01.04.2014 | totalrevidiert | BO/Abl. 4/2014, 34/2014 |
+| Art. 26 Abs. 1 | 05.10.2012 | 01.04.2014 | geändert | BO/Abl. 4/2014, 34/2014 |
+| Art. 28 Abs. 1 | 03.07.2003 | 01.07.2004 | geändert | BO/Abl. 7/2004, 22/2004 |
+| Art. 28 Abs. 1 | 05.10.2012 | 01.04.2014 | geändert | BO/Abl. 4/2014, 34/2014 |
+| Art. 28 Abs. 2 | 03.07.2003 | 01.07.2004 | geändert | BO/Abl. 7/2004, 22/2004 |
+| Art. 28a | 05.10.2012 | 01.04.2014 | eingefügt | BO/Abl. 4/2014, 34/2014 |
+| Art. 30a | 05.10.2012 | 01.04.2014 | eingefügt | BO/Abl. 4/2014, 34/2014 |
+| Titel T1 | 05.10.2012 | 01.04.2014 | eingefügt | BO/Abl. 4/2014; 34/2014 |
+| Art. T1-1 | 05.10.2012 | 01.04.2014 | eingefügt | BO/Abl. 4/2014, 34/2014 |
+| Titel A1 | 05.10.2012 | 01.04.2014 | eingefügt | BO/Abl. 4/2014, 34/2014 |
+| Art. A1-1 | 05.10.2012 | 01.04.2014 | eingefügt | BO/Abl. 4/2014, 34/2014 |
+
+[^1]: Beitritt des Kantons Wallis am 11.02.1998. Inkrafttreten am 01.10.1999.
