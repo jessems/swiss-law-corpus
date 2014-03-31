@@ -4,8 +4,8 @@ sr: "0.632.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/590_635_621"
 title: "Übereinkommen vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (EFTA) (mit Anhängen, Schlussakte und Erkl.)"
 lang: "de"
-version: "2013-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/590_635_621/20131204/de/pdf-a/fedlex-data-admin-ch-eli-cc-1960-590_635_621-20131204-de-pdf-a.pdf"
+version: "2014-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/590_635_621/20140401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1960-590_635_621-20140401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -1662,6 +1662,7 @@ Kulturarten.
 Möglichkeit zu prüfen, diesen neuen Bereich in den vorliegenden Anhang einzubeziehen.
 3. Die Mitgliedstaaten verpflichten sich, bei Änderung einer Rechtsvorschrift für
 einen den Bestimmungen dieses Anhangs unterliegenden Bereich deren Auswirkungen zu prüfen.
+
 34
 
 Errichtung der EFTA. Übereink.
@@ -1759,7 +1760,6 @@ Errichtung der EFTA. Übereink.
 Anhang E – Anlage 124
 
 Rechtsvorschriften
-
 Teil 1 (Gleichstellung der Rechtserlasse)
 A. Auf die EWR-EFTA-Staaten anwendbare Rechtserlasse:
 Nationale Regelungen zu den folgenden, im EWR-Abkommen integrierten Erlassen:
@@ -2676,15 +2676,14 @@ Unter den Begriff «technische Spezifikation» fallen ferner die Herstellungsmet
 und -verfahren für die Erzeugnisse, die zur menschlichen und tierischen Ernährung
 bestimmt sind, für die Arzneimittel sowie die Herstellungsmethoden und -verfahren
 für andere Erzeugnisse, sofern sie die Merkmale dieser Erzeugnisse beeinflussen.
-
+4. «Sonstige Vorschrift»: eine Vorschrift für ein Erzeugnis, die keine technische
+Spezifikation ist und insbesondere zum Schutz der Verbraucher oder der Umwelt
 56
 
 Errichtung der EFTA. Übereink.
 
 0.632.31
 
-4. «Sonstige Vorschrift»: eine Vorschrift für ein Erzeugnis, die keine technische
-Spezifikation ist und insbesondere zum Schutz der Verbraucher oder der Umwelt
 erlassen wird und den Lebenszyklus des Erzeugnisses nach dem Inverkehrbringen
 betrifft, wie Vorschriften für Gebrauch, Wiederverwertung, Wiederverwendung oder
 Beseitigung, sofern diese Vorschriften die Zusammensetzung oder die Art des
@@ -2729,14 +2728,14 @@ angenommen wird und der Öffentlichkeit zugänglich ist;
 
 nationale Norm: Norm, die von einem nationalen Normungsgremium angenommen wird und der Öffentlichkeit zugänglich ist.
 
+7. «Technische Vorschrift»: technische Spezifikationen oder sonstige Vorschriften
+oder Vorschriften betreffend Dienste, einschliesslich der einschlägigen Verwaltungsvorschriften, deren Beachtung rechtlich oder de facto für das Inverkehrbringen,
 57
 
 0.632.31
 
 Zolltarife
 
-7. «Technische Vorschrift»: technische Spezifikationen oder sonstige Vorschriften
-oder Vorschriften betreffend Dienste, einschliesslich der einschlägigen Verwaltungsvorschriften, deren Beachtung rechtlich oder de facto für das Inverkehrbringen,
 die Erbringung des Dienstes, die Niederlassung eines Erbringers von Diensten oder
 die Verwendung in einem Mitgliedstaat oder in einem grossen Teil dieses Staates
 verbindlich ist, sowie – vorbehaltlich der in Artikel 4 dieses Anhangs genannten
@@ -2779,13 +2778,14 @@ Stadium der Ausarbeitung befindet, in dem noch wesentliche Änderungen möglich
 sind.
 Dieser Anhang gilt nicht für Massnahmen, die die Mitgliedstaaten zum Schutz von
 Personen, insbesondere der Arbeitnehmer, bei der Verwendung von Erzeugnissen
+für erforderlich halten, sofern diese Massnahmen keine Auswirkungen auf die Erzeugnisse haben.
+
 58
 
 Errichtung der EFTA. Übereink.
 
 0.632.31
 
-für erforderlich halten, sofern diese Massnahmen keine Auswirkungen auf die Erzeugnisse haben.
 Art. 2
 1. Vorbehaltlich des Artikels 4 übermitteln die Mitgliedstaaten dem Rat unverzüglich jeden Entwurf einer technischen Vorschrift, sofern es sich nicht um eine vollständige Übertragung einer internationalen oder europäischen Norm handelt; in
 diesem Fall reicht die Mitteilung aus, um welche Norm es sich handelt. Sie unterrichten den Rat gleichzeitig in einer Mitteilung über die Gründe, die die Festlegung
@@ -2811,16 +2811,16 @@ zuständigen Ausschuss zur Stellungnahme vorlegen.
 (f) In Bezug auf die technischen Spezifikationen oder sonstigen Vorschriften
 oder Vorschriften betreffend Dienste nach Artikel 1 Ziffer 7 Unterabsatz 2
 dritter Gedankenstrich können die Bemerkungen oder ausführlichen Stellungnahmen der Mitgliedstaaten sich nur auf den Aspekt der Massnahme,
+der möglicherweise ein Handelshemmnis oder – in Bezug auf Vorschriften
+betreffend Dienste – ein Hindernis für den freien Dienstleistungsverkehr
+oder die Niederlassungsfreiheit von Betreibern darstellt, nicht aber auf den
+steuerlichen oder finanziellen Aspekt der Massnahme beziehen.
 59
 
 0.632.31
 
 Zolltarife
 
-der möglicherweise ein Handelshemmnis oder – in Bezug auf Vorschriften
-betreffend Dienste – ein Hindernis für den freien Dienstleistungsverkehr
-oder die Niederlassungsfreiheit von Betreibern darstellt, nicht aber auf den
-steuerlichen oder finanziellen Aspekt der Massnahme beziehen.
 2. Die Mitgliedstaaten können bei dem Mitgliedstaat, der einen Entwurf einer technischen Vorschrift unterbreitet hat, Bemerkungen vorbringen, die dieser Mitgliedstaat bei der weiteren Ausarbeitung der technischen Vorschrift so weit wie möglich
 berücksichtigt.
 3. Die Mitgliedstaaten teilen dem Rat unverzüglich den endgültigen Wortlaut einer
@@ -2862,14 +2862,15 @@ von den Mitgliedstaaten im Einklang mit den internationalen Verpflichtungen unte
 Berücksichtigung ihrer sprachlichen Vielfalt, der nationalen und regionalen Besonderheiten sowie ihres Kulturerbes getroffen werden.
 4. Der betroffene Mitgliedstaat unterrichtet den Rat über die Massnahmen, die er auf
 Grund der ausführlichen Stellungnahmen zu ergreifen beabsichtigt.
+5. Im Hinblick auf die Vorschriften betreffend Dienste nennt der betreffende Mitgliedstaat gegebenenfalls die Gründe, aus denen die ausführlichen Stellungnahmen
+nicht berücksichtigt werden können.
+
 60
 
 Errichtung der EFTA. Übereink.
 
 0.632.31
 
-5. Im Hinblick auf die Vorschriften betreffend Dienste nennt der betreffende Mitgliedstaat gegebenenfalls die Gründe, aus denen die ausführlichen Stellungnahmen
-nicht berücksichtigt werden können.
 6. Die Absätze 1 und 2 gelten nicht, wenn ein Mitgliedstaat
 (a) aus dringenden Gründen, die durch eine ernste und unvorhersehbare Situation entstanden sind und sich auf den Schutz der Gesundheit von Menschen
 und Tieren, die Erhaltung von Pflanzen oder die Sicherheit und im Falle von
@@ -2897,19 +2898,13 @@ Art. 5
 2. Zu diesem Zweck kann der Ausschuss dem Rat Empfehlungen unterbreiten.
 3. Der Ausschuss kann dem Rat insbesondere die Anpassung der Bestimmungen
 dieses Anhangs empfehlen.
+4. Zur Untersuchung von Fragen im Zusammenhang mit Diensten der Informationsgesellschaft trifft sich der Ausschuss in besonderer Zusammensetzung.
+
 61
 
 0.632.31
 
 Zolltarife
-
-4. Zur Untersuchung von Fragen im Zusammenhang mit Diensten der Informationsgesellschaft trifft sich der Ausschuss in besonderer Zusammensetzung.
-
-62
-
-0.632.31
-
-Errichtung der EFTA. Übereink.
 
 Anhang I36
 
@@ -2945,19 +2940,18 @@ Begriffsbestimmungen
 
 36
 
+62
+
 «EWR-EFTA-Staaten» jene Mitglieder der Europäischen Freihandelsassoziation, welche sich am Europäischen Wirtschaftsraum beteiligen, d.h. die
 Republik Island, das Fürstentum Liechtenstein und das Königreich Norwegen;
 
 Fassung gemäss Ziff. 2 des Beschlusses Nr. 2/2009 des Rates vom 16. Juni 2009
 (AS 2010 4063). Bereinigt gemäss Ziff. 1 des Beschlusses Nr. 1/2011 des Rates vom
-31. März 2011 (AS 2011 2983) und Nr. 1/2013 vom 4. Dez. 2013, in Kraft getreten für
-die Schweiz am 4. Dez. 2013 (AS 2014 2263).
+31. März 2011, in Kraft getreten für die Schweiz am 31. März 2011 (AS 2011 2983).
 
-63
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 –
 
@@ -2982,8 +2976,8 @@ Geltungsbereich und Inhalt
 
 1. Der Geltungsbereich dieses Anhangs ist mit demjenigen des Abkommens zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft
 über die gegenseitige Anerkennung von Konformitätsbewertungen37 identisch, wie
-zuletzt geändert durch den Beschluss des Gemischten Ausschusses Nr. 1/2012 vom
-17. Dezember 201238.
+zuletzt geändert durch den Beschluss des Gemischten Ausschusses Nr. 1/2009 vom
+21. Dezember 200938.
 2. Wird der Inhalt des Abkommens zwischen der Europäischen Gemeinschaft und
 der Schweizerischen Eidgenossenschaft über die gegenseitige Anerkennung von
 Konformitätsbewertungen angepasst, erwägen die Parteien dieses Abkommens eine
@@ -3003,18 +2997,17 @@ Gesetzgebung auch als gleichwertig mit der EWR-Gesetzgebung beurteilt.39
 38
 39
 
-64
-
 SR 0.946.526.81; ABl L 114, 30.4.2002, S. 369.
-ABl. L 136 23.5.2013, S. 17.
+AS 2010 4003; ABl L 147, 12.6.2010, S. 11.
 Betreffend die als gleichwertig beurteilte Gesetzgebung, siehe Abs. 2 von Art. 1 des MRA
 EG–Schweiz.
 
-Errichtung der EFTA. Übereink.
-
-Art. 540
+63
 
 0.632.31
+Art. 540
+
+Zolltarife
 
 Ursprung
 
@@ -3058,16 +3051,17 @@ Ausschuss ausgesetzt.
 40
 41
 
+64
+
 Gemäss Änderung durch Beschluss Nr. 1/2007 vom 23. April 2007 des unter Anhang I
 eingesetzten Ausschusses.
 http://www.efta.int/mra/recognised-cabs
 
-65
+Errichtung der EFTA. Übereink.
 
-0.632.31
 Art. 9
 
-Zolltarife
+0.632.31
 
 Durchführung des Anhangs
 
@@ -3107,11 +3101,11 @@ auch an die zuständige Behörde der anderen Mitgliedstaaten oder direkt an den
 Hersteller oder gegebenenfalls an seinen im Gebiet der anderen Mitgliedstaaten
 ansässigen Bevollmächtigten wenden, um diese Informationen zu erhalten.
 
-66
-
-Errichtung der EFTA. Übereink.
+65
 
 0.632.31
+
+Zolltarife
 
 4. Jeder Mitgliedstaat unterrichtet unverzüglich die anderen Mitgliedstaaten über
 die in seinem Gebiet getroffenen Schutzmassnahmen.
@@ -3149,11 +3143,11 @@ der Konvention erteilt wurde; und
 (b) die Berichte, Bescheinigungen, Zulassungen, Konformitätskennzeichen und
 Konformitätserklärungen des Herstellers ausgestellt wurden, bevor die Aussetzung oder die Kündigung in Kraft trat.
 
-67
+66
 
 0.632.31
 
-Zolltarife
+Errichtung der EFTA. Übereink.
 
 Anhang I – Anlage 1
 
@@ -3204,20 +3198,16 @@ Elektrische Betriebsmittel und elektromagnetische Verträglichkeit
 der Chargen
 16. Bauprodukte
 17. Aufzüge
-18. und 19.43 …
-20. Explosivstoffe für zivile Zwecke (ausgenommen Munition)
 
 42
-43
-
-68
 
 Die Regierung von Liechtenstein ist befugt, künftig die geeigneten nationalen Verwaltungsgremien als Konformitätsbewertungsstellen zu bezeichnen.
-In der AS noch nicht veröffentlicht.
 
-Errichtung der EFTA. Übereink.
+67
 
 0.632.31
+
+Zolltarife
 
 1. Maschinen
 EWR-EFTA-Staaten
@@ -3277,11 +3267,11 @@ Schweiz:
 
 Swissmedic, Schweizerisches Heilmittelinstitut
 
-69
+68
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 5. Gasverbrauchseinrichtungen und Heizkessel
 Bestimmungen des Artikels 1 Absatz 1 (Warmwasserheizkessel)
@@ -3343,11 +3333,11 @@ Schweiz:
 
 Staatssekretariat für Wirtschaft (SECO)
 
-70
-
-Errichtung der EFTA. Übereink.
+69
 
 0.632.31
+
+Zolltarife
 
 7. Radiogeräte und Telekommunikationsendgeräte
 EWR-EFTA-Staaten
@@ -3386,6 +3376,8 @@ Norwegen:
 
 Schweiz:
 
+70
+
 Ministry of Business Affairs
 Ministry of Transport and Communication
 Die Regierung von Liechtenstein
@@ -3398,11 +3390,9 @@ Bundesamt für Kommunikation (BAKOM) (für Fragen der
 elektromagnetischen Verträglichkeit von Radiogeräten und
 Telekommunikationsendgeräten)
 
-71
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 10. Baugeräte und Baumaschinen
 EWR-EFTA-Staaten
@@ -3461,11 +3451,11 @@ Schweiz:
 
 Bundesamt für Strassen (ASTRA)
 
-72
-
-Errichtung der EFTA. Übereink.
+71
 
 0.632.31
+
+Zolltarife
 
 13. Land- und forstwirtschaftliche Zugmaschinen
 EWR-EFTA-Staaten
@@ -3522,11 +3512,11 @@ von immunbiologischen Tierarzneimitteln)
 Institut für Viruskrankheiten und Immunprophylaxe
 (für immunbiologische Tierarzneimittel)
 
-73
+72
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 16. Bauprodukte
 EWR-EFTA-Staaten
@@ -3556,30 +3546,12 @@ Schweiz:
 
 Staatssekretariat für Wirtschaft (SECO)
 
-18. und 19.44 …
-20. Explosivstoffe für zivile Zwecke (ausgenommen Munition)
-EWR-EFTA-Staaten
-Island:
-Liechtenstein:
-Norwegen:
-
-Ministry of the Interior (Innanríkisráðuneytið)
-Amt für Volkswirtschaft (Office of Economic Affairs)
-Norwegian Directorate for Civil Protection
-
-Schweiz:
-
-Bundesamt für Polizei (Fedpol)
-
-44
-
-74
-
-In der AS noch nicht veröffentlicht.
-
-Errichtung der EFTA. Übereink.
+73
 
 0.632.31
+
+Zolltarife
+
 Anhang J
 
 Schutz des geistigen Eigentums
@@ -3600,36 +3572,38 @@ Abkommen, deren Partei sie sind, namentlich aber aus folgenden multilateralen
 Abkommen:
 –
 
-WTO-Abkommen vom 15. April 199445 über handelsbezogene Aspekte der
+WTO-Abkommen vom 15. April 199443 über handelsbezogene Aspekte der
 Rechte des geistigen Eigentums (TRIPS-Abkommen);
 
 –
 
-Pariser Verbandsübereinkunft vom 20. März 188346 zum Schutz des gewerblichen Eigentums (Stockholmer Fassung, 1967);
+Pariser Verbandsübereinkunft vom 20. März 188344 zum Schutz des gewerblichen Eigentums (Stockholmer Fassung, 1967);
 
 –
 
-Berner Übereinkunft vom 9. September 188647 zum Schutz von Werken der
+Berner Übereinkunft vom 9. September 188645 zum Schutz von Werken der
 Literatur und Kunst (Pariser Fassung, 1971); und
 
 –
 
-Internationales Abkommen vom 26. Oktober 196148 über den Schutz der
+Internationales Abkommen vom 26. Oktober 196146 über den Schutz der
 ausübenden Künstler, der Hersteller von Tonträgern und der Sendeunternehmen (Rom-Abkommen).
 
 2. Die Mitgliedstaaten, welche nicht Partei eines oder mehrerer der nachfolgend
 aufgeführten multilateralen Abkommen sind, verpflichten sich, diesen Abkommen
 vor dem 1. Januar 2005 beizutreten:
 
+43
+44
 45
 46
 47
-48
-49
+
+74
 
 –
 
-Genfer Akte (1999) des Haager Abkommens über die internationale Eintragung gewerblicher Muster und Modelle49;
+Genfer Akte (1999) des Haager Abkommens über die internationale Eintragung gewerblicher Muster und Modelle47;
 
 –
 
@@ -3645,11 +3619,9 @@ SR 0.231.15
 SR 0.231.171
 SR 0.232.121.4
 
-75
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 3. Die Mitgliedstaaten vereinbaren, auf Ersuchen eines jeden Mitgliedstaates umgehend Konsultationen auf Expertenebene über Aktivitäten in Zusammenhang mit
 bezeichneten oder künftigen internationalen Abkommen über Harmonisierung,
@@ -3668,7 +3640,7 @@ a)
 einen angemessenen und wirkungsvollen Patentschutz für Erfindungen auf
 allen Gebieten der Technik. Für Liechtenstein und die Schweiz bedeutet dies
 einen Schutz auf dem Niveau, der dem Europäischen Patentübereinkommen
-vom 5. Oktober 197350 entspricht, wie es in der nationalen Gesetzgebung
+vom 5. Oktober 197348 entspricht, wie es in der nationalen Gesetzgebung
 umgesetzt ist. Für Island und Norwegen bedeutet dies einen Schutz auf dem
 Niveau, der dem Abkommen vom 2. Mai 1992 über den Europäischen Wirtschaftsraum entspricht, wie es in der nationalen Gesetzgebung umgesetzt ist.
 
@@ -3693,16 +3665,16 @@ Designs
 Die Mitgliedstaaten gewährleisten in ihrer nationalen Gesetzgebung einen angemessenen und wirkungsvollen Schutz von Designs, indem sie namentlich eine Schutzdauer von fünf Jahren ab dem Datum der Hinterlegung mit der Möglichkeit einer
 Verlängerung um mindestens vier weitere Schutzperioden von je fünf Jahren vor-
 
-50
-
-76
+48
 
 [AS 1977 1711, 1979 621 Art. 1, 1995 4187, 1996 793, 1997 1647 Art. 1, 2007 3673 I,
 II]. Siehe heute: das Übereink. vom 29. Nov. 2000 (RS 0.232.142.2)
 
-Errichtung der EFTA. Übereink.
+75
 
 0.632.31
+
+Zolltarife
 
 sehen. Die Mitgliedstaaten können eine kürzere Schutzdauer für Designs von Bestandteilen zur Reparatur eines Erzeugnisses vorsehen.
 Art. 5
@@ -3727,13 +3699,13 @@ Die Mitgliedstaaten sehen in ihrer nationalen Gesetzgebung Bestimmungen über di
 Durchsetzung der Rechte des geistigen Eigentums vor, welche dem Standard des
 TRIPS-Abkommens, namentlich dessen Artikel 41 bis 61 entsprechen.
 
-77
+76
 
 0.632.31
 
-Zolltarife
+Errichtung der EFTA. Übereink.
 
-Anhang K
+Anhang K49
 
 Freizügigkeit (Freier Personenverkehr)
 (Kapitel VIII des Übereinkommens)
@@ -3786,19 +3758,24 @@ Recht auf Aufenthalt und Zugang zu einer Erwerbstätigkeit
 Das Recht auf Aufenthalt und Zugang zu einer Erwerbstätigkeit wird vorbehaltlich
 des Artikels 10 nach Massgabe der Anlage 1 eingeräumt.
 
-78
+49
 
-Errichtung der EFTA. Übereink.
+Bereinigt gemäss den am 13. Juli 2004 angenommenen Änd. (AS 2005 1525), den am
+19. April 2007 angenommenen Änd. (AS 2007 4553, 2012 2373) und den am 27. Nov.
+2007 angenommenen Änd., in Kraft seit 1. Jan. 2008 (AS 2009 605).
 
-Art. 5
+77
 
 0.632.31
+Art. 5
+
+Zolltarife
 
 Dienstleistungserbringer
 
 1. Unbeschadet besonderer Abkommen über die Erbringung von Dienstleistungen
 zwischen den Mitgliedstaaten (einschliesslich des Abkommens über das öffentliche
-Beschaffungswesen51, sofern es die Erbringung von Dienstleistungen umfasst) wird
+Beschaffungswesen50, sofern es die Erbringung von Dienstleistungen umfasst) wird
 einem Dienstleistungserbringer einschliesslich Gesellschaften gemäss Anlage 1 das
 Recht eingeräumt, Dienstleistungen im Hoheitsgebiet des anderen Mitgliedstaates zu
 erbringen, deren tatsächliche Dauer 90 Arbeitstage pro Kalenderjahr nicht überschreitet.
@@ -3832,7 +3809,9 @@ Sonstige Rechte
 
 Die Mitgliedstaaten regeln insbesondere die folgenden mit der Freizügigkeit zusammenhängenden Rechte gemäss Anlage 1:
 
-51
+50
+
+78
 
 a)
 
@@ -3850,11 +3829,9 @@ einer Erwerbstätigkeit;
 
 SR 0.632.231.422
 
-79
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 d)
 
@@ -3914,20 +3891,20 @@ und sonstigen Befähigungsnachweise und zur Koordinierung ihrer Rechts- und
 Verwaltungsvorschriften über den Zugang zur unselbständigen und selbständigen
 Erwerbstätigkeiten und deren Ausübung sowie die Erbringung von Dienstleistungen.
 
-80
-
-Errichtung der EFTA. Übereink.
+79
 
 0.632.31
+
+Zolltarife
 
 II. Allgemeine und Schlussbestimmungen
 Art. 10
 
 Übergangsbestimmungen und Weiterentwicklung dieses Anhangs
 
-1. Während eines Zeitraums von fünf Jahren52 nach Inkrafttreten des Abkommens
+1. Während eines Zeitraums von fünf Jahren51 nach Inkrafttreten des Abkommens
 zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und
-der Schweiz andererseits über den freien Personenverkehr53 (nachfolgend Freizügigkeitsabkommen genannt) kann die Schweiz für die beiden Kategorien der Aufenthalte von mehr als vier Monaten und weniger als einem Jahr und der Aufenthalte von
+der Schweiz andererseits über den freien Personenverkehr52 (nachfolgend Freizügigkeitsabkommen genannt) kann die Schweiz für die beiden Kategorien der Aufenthalte von mehr als vier Monaten und weniger als einem Jahr und der Aufenthalte von
 einem Jahr oder mehr, Höchstzahlen für den Zugang zu einer Erwerbstätigkeit
 aufrechterhalten werden. Die Aufenthalte von weniger als vier Monaten unterliegen
 keiner Beschränkung.
@@ -3949,21 +3926,22 @@ Höchstzahlen nicht ausreichen, wird der Rat Massnahmen treffen.
 der Mitgliedstaaten für Aufenthalte als Arbeitnehmer oder selbständig Erwerbstätige
 mit einer Gültigkeitsdauer von einem Jahr oder mehr ausstellt, darf nicht auf weniger als 300 pro Jahr, bzw. die Zahl der Aufenthaltserlaubnisse mit einer Gültigkeitsdauer von mehr als vier Monaten und weniger als einem Jahr für Arbeitnehmer und
 Selbständige darf nicht auf weniger als 200 pro Jahr begrenzt werden.
-5. Die Übergangsbestimmungen der Absätze 1 bis 4, insbesondere die des Absatzes 2 über den Vorrang der in den regulären Arbeitsmarkt integrierten Arbeitnehmer
-und die Kontrolle der Entlohnungs- und Arbeitsbedingungen, gelten nicht für Ar52
-53
+
+51
+52
+
+80
 
 Die Übergangsfristen sollten im gleichen Zeitpunkt ablaufen wie diejenigen, die im
 Freizügigkeitsabkommen zwischen der Schweiz und der EG festgesetzt wurden.
 SR 0.142.112.681
 
-81
+Errichtung der EFTA. Übereink.
 
 0.632.31
 
-Zolltarife
-
-beitnehmer und Selbständige, die zum Zeitpunkt des Inkrafttretens des Freizügigkeitsabkommens Schweiz–EG zur Ausübung einer Erwerbstätigkeit im Gebiet
+5. Die Übergangsbestimmungen der Absätze 1 bis 4, insbesondere die des Absatzes 2 über den Vorrang der in den regulären Arbeitsmarkt integrierten Arbeitnehmer
+und die Kontrolle der Entlohnungs- und Arbeitsbedingungen, gelten nicht für Arbeitnehmer und Selbständige, die zum Zeitpunkt des Inkrafttretens des Freizügigkeitsabkommens Schweiz–EG zur Ausübung einer Erwerbstätigkeit im Gebiet
 der Mitgliedstaaten berechtigt sind. Sie haben insbesondere ein Recht auf geografische und berufliche Mobilität. Inhaber einer Aufenthaltserlaubnis mit einer Gültigkeitsdauer von weniger als einem Jahr haben ein Recht auf Erneuerung ihrer Aufenthaltserlaubnis; die Ausschöpfung der Höchstzahlen kann ihnen gegenüber nicht
 geltend gemacht werden. Inhaber einer Aufenthaltserlaubnis mit einer Gültigkeitsdauer von einem Jahr oder mehr haben automatisch ein Recht auf Verlängerung
 ihrer Aufenthaltserlaubnis; diesen Arbeitnehmern und Selbständigen werden folglich
@@ -4000,13 +3978,12 @@ Stand still
 Die Mitgliedstaaten verpflichten sich, in den unter diesen Anhang fallenden Bereichen keine neuen Beschränkungen für Staatsangehörige der anderen Mitgliedstaaten
 einzuführen.
 
-82
-
-Errichtung der EFTA. Übereink.
-
-Art. 14
+81
 
 0.632.31
+Art. 14
+
+Zolltarife
 
 Ausschuss für den freien Personenverkehr
 
@@ -4032,7 +4009,7 @@ Bezugnahme auf das Gemeinschaftsrecht
 
 1. Zur Erreichung der Ziele dieses Anhangs treffen die Mitgliedstaaten alle erforderlichen Massnahmen, damit in ihren Beziehungen gleichwertige Rechte und Pflichten
 wie in den Rechtsakten der Europäischen Gemeinschaft, auf die Bezug genommen
-wird, Anwendung finden, so wie sie in den EWR und in das Freizügigkeitsabkommen Schweiz–EG54 aufgenommen wurden.
+wird, Anwendung finden, so wie sie in den EWR und in das Freizügigkeitsabkommen Schweiz–EG53 aufgenommen wurden.
 2. Soweit für die Anwendung dieses Anhangs Begriffe des Gemeinschaftsrechts
 herangezogen werden, wird hierfür die einschlägige Rechtsprechung vor dem
 21. Juni 1999 berücksichtigt. Um das ordnungsgemässe Funktionieren dieses Anhangs sicherzustellen, stellt der Rat auf Antrag eines Mitgliedstaates die Auswirkungen der nach dem 21. Juni 1999 ergangenen Rechtsprechung fest.
@@ -4046,15 +4023,15 @@ des innerstaatlichen Rechts angefochten werden können, in einem unter diesen
 Anhang fallenden Bereich eintritt, unterrichtet der betroffene Mitgliedstaat die
 anderen Mitgliedstaaten im Rahmen des Ausschusses hiervon.
 
-54
+53
+
+82
 
 SR 0.142.112.681
 
-83
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 2. Der Ausschuss führt einen Meinungsaustausch über die Auswirkungen einer
 solchen Änderung auf das ordnungsgemässe Funktionieren dieses Anhangs.
@@ -4098,11 +4075,12 @@ Erworbene Ansprüche
 Im Falle der Kündigung oder der Nichtverlängerung bleiben die erworbenen Ansprüche von Einzelnen unberührt. Die Mitgliedstaaten treffen im gegenseitigen
 Einvernehmen eine Regelung für die Anwartschaften.
 
-84
-
-Errichtung der EFTA. Übereink.
+83
 
 0.632.31
+
+Zolltarife
+
 Anhang K – Anlage 1
 
 Freizügigkeit
@@ -4138,11 +4116,11 @@ Die Staatsangehörigen der Mitgliedstaaten haben ferner das Recht, sich in das H
 Arbeitsverhältnisses mit einer Dauer von weniger als einem Jahr dort zu bleiben, um
 sich eine Beschäftigung zu suchen, und sich während eines angemessenen Zeitraums
 von bis zu sechs Monaten dort aufzuhalten, sofern dies erforderlich ist, um von den
-85
+84
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 ihrer beruflichen Befähigung entsprechenden Stellenangeboten Kenntnis zu nehmen
 und gegebenenfalls die erforderlichen Massnahmen im Hinblick auf ihre Einstellung
@@ -4187,11 +4165,11 @@ Gemeinschaft lebt.
 3. Für die Erteilung der Aufenthaltserlaubnis für Familienangehörige eines Staatsangehörigen eines Mitgliedstaates dürfen die Mitgliedstaaten nur folgende Unterlagen
 verlangen:
 
-86
-
-Errichtung der EFTA. Übereink.
+85
 
 0.632.31
+
+Zolltarife
 
 a)
 
@@ -4229,7 +4207,7 @@ anderen Mitgliedstaates.
 2. Gemäss Artikel 16 dieses Anhangs wird auf die Verordnung (EWG) Nr. 1251/70
 (ABl. Nr. L 142, 1970, S. 24) und auf die Richtlinie 75/34/EWG (ABl. Nr. L 14,
 1975, S. 10) Bezug genommen, so wie sie in das EWR-Abkommen und in das
-Freizügigkeitsabkommen Schweiz–EG55 aufgenommen wurden und am 21. Juni
+Freizügigkeitsabkommen Schweiz–EG54 aufgenommen wurden und am 21. Juni
 1999 gültig waren.
 Art. 5
 
@@ -4240,19 +4218,19 @@ gerechtfertigt sind, eingeschränkt werden.
 2. Gemäss Artikel 16 des Anhangs wird auf die Richtlinien 64/221/EWG (ABl.
 Nr. 56, 1964, S. 850) 72/194/EWG (ABI. Nr. L 121, 1972, S. 32) und 75/35/EWG
 (ABl. Nr. L 14, 1975, S. 10) Bezug genommen, so wie sie in das EWR-Abkommen
-und in das Freizügigkeitsabkommen Schweiz-EG56 aufgenommen wurden und am
+und in das Freizügigkeitsabkommen Schweiz-EG55 aufgenommen wurden und am
 21. Juni 1999 gültig waren.
+54
 55
-56
+
+86
 
 SR 0.142.112.681
 SR 0.142.112.681
 
-87
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 II. Arbeitnehmer
 Art. 6
@@ -4296,11 +4274,11 @@ Abhängig beschäftigte Grenzgänger
 1. Ein abhängig beschäftigter Grenzgänger ist ein Staatsangehöriger eines Mitgliedstaates mit Wohnsitz im Hoheitsgebiet eines Mitgliedstaates, der eine Erwerbstätigkeit als Arbeitnehmer im Hoheitsgebiet des anderen Mitgliedstaates ausübt und in
 der Regel täglich oder mindestens einmal in der Woche an seinen Wohnort zurückkehrt.
 
-88
-
-Errichtung der EFTA. Übereink.
+87
 
 0.632.31
+
+Zolltarife
 
 2. Die Grenzgänger benötigen keine Aufenthaltserlaubnis.
 Die zuständige Behörde des beschäftigenden Staates kann dem abhängig beschäftigten Grenzgänger jedoch eine Sonderbescheinigung mit einer Gültigkeitsdauer von
@@ -4343,11 +4321,11 @@ gleiche Behandlung hinsichtlich der Zugehörigkeit zu Gewerkschaften und der
 Ausübung gewerkschaftlicher Rechte, einschliesslich des Wahlrechts und des Zugangs zu Verwaltungs- oder Führungsämtern in einer Gewerkschaft; er kann von der
 Teilnahme an der Verwaltung von Körperschaften des öffentlichen Rechts und der
 
-89
+88
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 Ausübung eines öffentlich-rechtlichen Amtes ausgeschlossen werden. Er hat ferner
 das Recht auf Wählbarkeit zu den Arbeitnehmervertretungen in den Betrieben.
@@ -4386,9 +4364,6 @@ sofern der Selbständige den zuständigen nationalen Behörden nachweist, dass e
 eine selbständige Erwerbstätigkeit ausübt.
 3. Für die Erteilung der Aufenthaltserlaubnisse dürfen die Mitgliedstaaten vom
 Selbständigen nur folgende Unterlagen verlangen:
-
-90
-
 a)
 
 den Ausweis, mit dem er in ihr Hoheitsgebiet eingereist ist;
@@ -4396,10 +4371,11 @@ den Ausweis, mit dem er in ihr Hoheitsgebiet eingereist ist;
 b)
 
 den in den Absätzen 1 und 2 genannten Nachweis.
-
-Errichtung der EFTA. Übereink.
+89
 
 0.632.31
+
+Zolltarife
 
 4. Die Aufenthaltserlaubnis gilt für das gesamte Hoheitsgebiet des Staates, der sie
 erteilt hat.
@@ -4439,12 +4415,13 @@ nicht weniger günstig ist als die den eigenen Staatsangehörigen gewährte Beha
 2. Artikel 9 dieser Anlage gilt sinngemäss für die in diesem Kapitel genannten
 Selbständigen.
 
-91
+90
 
-0.632.31
+Errichtung der EFTA. Übereink.
+
 Art. 15
 
-Zolltarife
+0.632.31
 
 Ausübung hoheitlicher Befugnisse
 
@@ -4485,11 +4462,11 @@ Art. 19
 Dienstleistungen berechtigt sind, benötigen für Aufenthalte von höchstens 90 Tagen
 keine Aufenthaltserlaubnis. Der Ausweis nach Artikel 1, mit dem sie eingereist sind,
 ist auch für ihren Aufenthalt gültig.
-92
-
-Errichtung der EFTA. Übereink.
+91
 
 0.632.31
+
+Zolltarife
 
 2. Die Personen nach Artikel 16 Buchstabe b dieser Anlage, die zur Erbringung von
 Dienstleistungen mit einer Dauer von mehr als 90 Tagen berechtigt sind oder denen
@@ -4519,25 +4496,26 @@ Art. 21
 ausgenommen sind die Tätigkeiten, die auch nur gelegentlich die Ausübung hoheitlicher Befugnisse im Gebiet des betroffenen Mitgliedstaates umfassen.
 2. Die Artikel 16 und 18 dieser Anlage sowie die auf Grund dieser Artikel getroffenen Massnahmen lassen die Rechts- und Verwaltungsvorschriften über die Arbeitsund Beschäftigungsbedingungen für die im Rahmen der Erbringung von Dienstleistungen entsandten Arbeitnehmer unberührt. Gemäss Artikel 16 dieses Anhangs wird
 auf die Richtlinie 96/71/EG vom 16. Dezember 1996 (ABl. Nr. L 18, 1997, S. 1)
-über die Entsendung von Arbeitnehmern im Rahmen der Erbringung von Dienstleistungen Bezug genommen, so wie sie in das EWR-Abkommen und in das Freizügigkeitsabkommen Schweiz–EG57 aufgenommen wurden und am 21. Juni 1999 gültig
+über die Entsendung von Arbeitnehmern im Rahmen der Erbringung von Dienstleistungen Bezug genommen, so wie sie in das EWR-Abkommen und in das Freizügigkeitsabkommen Schweiz–EG56 aufgenommen wurden und am 21. Juni 1999 gültig
 war.
 3. Artikel 16 Buchstabe a und Artikel 18 dieser Anlage lassen die zum Zeitpunkt des
 Inkrafttretens des Anhangs bestehenden Rechts- und Verwaltungsvorschriften jedes
 Mitgliedstaates in folgenden Bereichen unberührt:
 i)
 
-57
+56
+
+92
 
 Tätigkeiten der Arbeitsvermittlungs- und -verleihunternehmen;
 
 SR 0.142.112.681
 
-93
+Errichtung der EFTA. Übereink.
 
-0.632.31
 ii)
 
-Zolltarife
+0.632.31
 
 Finanzdienstleistungen, für die im Hoheitsgebiet eines Mitgliedstaates eine
 vorherige Genehmigung erforderlich ist und deren Erbringer der Aufsicht
@@ -4574,7 +4552,7 @@ keine Sozialhilfe in Anspruch nehmen müssen;
 
 b)
 
-einen Krankenversicherungsschutz verfügt, der sämtliche Risiken abdeckt58.
+einen Krankenversicherungsschutz verfügt, der sämtliche Risiken abdeckt57.
 
 Die Mitgliedstaaten können, wenn sie dies für erforderlich erachten, nach Ablauf
 der beiden ersten Jahre des Aufenthalts eine Erneuerung der Aufenthaltserlaubnis
@@ -4583,16 +4561,16 @@ verlangen.
 unterhalb dessen die eigenen Staatsangehörigen auf Grund ihrer persönlichen Situation und gegebenenfalls derjenigen ihrer Familienangehörigen Anspruch auf Fürsorgeleistungen haben. Ist diese Bedingung nicht anwendbar, so gelten die finanziellen
 Mittel des Antragstellers als ausreichend, wenn sie die von der Sozialversicherung
 des Aufnahmestaates gezahlte Mindestrente übersteigen.
-58
-
-94
+57
 
 In der Schweiz muss die Krankenversicherung für Personen, die ihren Wohnsitz nicht dort
 wählen, auch Leistungen bei Unfall und Mutterschaft abdecken.
 
-Errichtung der EFTA. Übereink.
+93
 
 0.632.31
+
+Zolltarife
 
 3. Die Personen, die ein Arbeitsverhältnis mit einer Dauer von weniger als einem
 Jahr im Hoheitsgebiet eines Mitgliedstaates innehatten, dürfen sich dort aufhalten,
@@ -4632,11 +4610,11 @@ Immobilien die gleichen Rechte wie die Inländer. Er kann unabhängig von der
 Dauer seiner Beschäftigung jederzeit nach den geltenden innerstaatlichen Regeln
 seinen Hauptwohnsitz im Aufnahmestaat nehmen. Das Verlassen des Aufnahmestaates bedingt keine Veräusserungspflicht.
 
-95
+94
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 2. Der Staatsangehörige eines Mitgliedstaates, der ein Aufenthaltsrecht hat und
 seinen Hauptwohnsitz nicht im Aufnahmestaat nimmt, hat hinsichtlich des Erwerbs
@@ -4674,16 +4652,16 @@ Land zwischen zwei Arbeitsverhältnissen zu verlassen.
 ein Mitgliedstaat für die Erteilung einer Aufenthaltserlaubnis die Vorlage eines
 schriftlichen Arbeitsvertrags oder einer Einstellungszusage verlangen.
 
-96
-
-Errichtung der EFTA. Übereink.
+95
 
 0.632.31
+
+Zolltarife
 
 3. a)
 
 Die Personen, die zuvor im Hoheitsgebiet des Aufnahmestaates befristete
-Arbeitsverhältnisse während mindestens 30 Monaten innehatten, haben automatisch das Recht, ein unbefristetes Arbeitsverhältnis einzugehen.59 Eine
+Arbeitsverhältnisse während mindestens 30 Monaten innehatten, haben automatisch das Recht, ein unbefristetes Arbeitsverhältnis einzugehen.58 Eine
 etwaige Ausschöpfung der garantierten Anzahl Aufenthaltserlaubnisse kann
 ihnen gegenüber nicht geltend gemacht werden.
 
@@ -4721,17 +4699,18 @@ von mindestens fünf Jahren vor Vollendung ihres 21. Lebensjahres verlassen, hab
 innerhalb einer Frist von vier Jahren ein Anrecht auf Rückkehr und Ausübung einer
 Erwerbstätigkeit.
 
-59
+58
+
+96
 
 Sie unterliegen weder dem Vorrang der inländischen Erwerbstätigen noch der Kontrolle
 der Einhaltung der branchen- und ortsüblichen Arbeits- und Entlohnungsbedingungen.
 
-97
+Errichtung der EFTA. Übereink.
 
-0.632.31
 Art. 29
 
-Zolltarife
+0.632.31
 
 Geografische und berufliche Mobilität der Arbeitnehmer
 
@@ -4769,13 +4748,12 @@ Monate verlängert werden, wenn echte Aussichten auf die Erbringung dieses Nachw
 3. Die Sonderbescheinigung gilt für das gesamte Grenzgebiet des Staates, der sie
 ausgestellt hat.
 
-98
-
-Errichtung der EFTA. Übereink.
-
-Art. 32
+97
 
 0.632.31
+Art. 32
+
+Zolltarife
 
 Rückkehrrecht der Selbständigen
 
@@ -4799,27 +4777,27 @@ Schweiz und ihrer Nachbarstaaten. Die im Voraus erteilte Aufenthaltserlaubnis
 (bzw. Sonderbescheinigung für Grenzgänger) mit einer Gültigkeitsdauer von sechs
 Monaten berechtigt nur zur geografischen Mobilität.
 
-99
+98
 
 0.632.31
 
-Zolltarife
+Errichtung der EFTA. Übereink.
 
-Anhang K – Anlage 260
+Anhang K – Anlage 2
 
 Koordinierung der Systeme der sozialen Sicherheit
 (Art. 21 des Übereinkommens)
 Art. 1
 1. Die Mitgliedstaaten kommen überein, im Bereich der Koordinierung der Systeme
 der sozialen Sicherheit untereinander die gemeinschaftlichen Rechtsakte, auf die
-Bezug genommen wird, so wie sie ins EWR-Abkommen und ins Freizügigkeitsabkommen zwischen der Schweiz und der EG61 aufgenommen worden sind, in der
+Bezug genommen wird, so wie sie ins EWR-Abkommen und ins Freizügigkeitsabkommen zwischen der Schweiz und der EG59 aufgenommen worden sind, in der
 am 21. Juni 1999 geltenden Fassung einschliesslich der in Abschnitt A dieser Anlage genannten Änderungen oder gleichwertige Vorschriften anzuwenden.
 2. Der Begriff «Mitgliedstaat(en)» in den Rechtsakten, auf die in Abschnitt A dieser
 Anlage Bezug genommen wird, bezieht sich auf die Mitgliedstaaten dieses Abkommens.
 Art. 2
 1. Bei der Anwendung der Bestimmungen dieser Anlage werden die Mitgliedstaaten
 die gemeinschaftlichen Rechtsakte berücksichtigen, auf welche in Abschnitt B dieser
-Anlage Bezug genommen wird oder welche geändert werden, so wie sie ins EWRAbkommen und ins Freizügigkeitsabkommen zwischen der Schweiz und der EG62
+Anlage Bezug genommen wird oder welche geändert werden, so wie sie ins EWRAbkommen und ins Freizügigkeitsabkommen zwischen der Schweiz und der EG60
 aufgenommen worden sind, in der am 21. Juni 1999 geltenden Fassung.
 2. Bei der Anwendung der Bestimmungen dieser Anlage nehmen die Mitgliedstaaten
 die gemeinschaftlichen Rechtsakte zur Kenntnis, auf die in Abschnitt C dieser Anlage Bezug genommen wird, so wie sie ins EWR-Abkommen und ins Freizügigkeitsabkommen zwischen der Schweiz und der EG aufgenommen worden sind, in der am
@@ -4830,30 +4808,24 @@ Protokoll 1 zu dieser Anlage.
 2. Die Abschnitte A und B sind in den Beziehungen zwischen Liechtenstein und der
 Schweiz unter den in Protokoll 2 zu dieser Anlage dargelegten Voraussetzungen
 anwendbar.
-
-60
-
-61
-62
-
-100
-
-Bereinigt gemäss der am 13. Juli 2004 angenommenen Änd. (AS 2005 1525) und
-dem Beschluss Nr. 4/2007 vom 27. Nov. 2007, in Kraft getreten für die Schweiz am
-1. Jan. 2008 (AS 2009 605).
-SR 0.142.112.681
-SR 0.142.112.681
-
-Errichtung der EFTA. Übereink.
-
-0.632.31
-
 3. Die Abschnitte A und B sind in den Beziehungen zwischen Norwegen und der
 Schweiz unter den in Protokoll 3 zu dieser Anlage dargelegten Voraussetzungen
 anwendbar.
 
+59
+60
+
+SR 0.142.112.681
+SR 0.142.112.681
+
+99
+
+0.632.31
+
+Zolltarife
+
 Abschnitt A: Rechtsakte, auf die Bezug genommen wird
-1. 371 R 140863: Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 über
+1. 371 R 140861: Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 über
 die Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und
 abwandern,
 geändert und aktualisiert durch:
@@ -4862,7 +4834,9 @@ geändert und aktualisiert durch:
 (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern, und der Verordnung (EWG) Nr. 574/72 über die
 Durchführung der Verordnung (EWG) Nr. 1408/71.
 
-63
+61
+
+100
 
 Die Grundsätze der Zusammenrechnung der Ansprüche auf Arbeitslosengeld und die
 Erbringung dieser Leistung im Land der letzten Beschäftigung werden unabhängig von
@@ -4882,11 +4856,9 @@ Nr. 1408/71.
 Grenzgänger können sich dem Arbeitsmarkt ihres Wohnlandes oder des Landes ihrer letzten Beschäftigung zur Verfügung stellen, falls sie dort weiterhin persönliche und berufliche Bindungen solcher Art aufrechterhalten, dass sie dort über die besten Voraussetzungen für eine berufliche Wiedereingliederung verfügen. Sie erhalten Arbeitslosengeld in
 dem Staat, in dem sie sich dem Arbeitsmarkt zur Verfügung stellen.
 
-101
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 397 R 1290: Verordnung (EG) Nr. 1290/97 des Rates vom 27. Juni 1997
 (ABl. L 176 vom 4.7.1998, S. 1) zur Änderung der Verordnung (EWG) Nr. 1408/71
@@ -4926,11 +4898,11 @@ zu- und abwandern, und der Verordnung (EWG) Nr. 574/72 des Rates über die
 Durchführung der Verordnung (EWG) Nr. 1408/71 bezüglich der Angleichung der
 Ansprüche und Vereinfachung der Verfahren (ABl. L 100 vom 6.4.2004, S. 1).
 
-102
-
-Errichtung der EFTA. Übereink.
+101
 
 0.632.31
+
+Zolltarife
 
 Die Verordnung gilt für die Zwecke dieses Abkommens mit folgenden Anpassungen:
 1. Der dritte Unterabsatz von Artikel 1(j) findet keine Anwendung.
@@ -4955,7 +4927,7 @@ Wenn ein schweizerischer Träger zuständiger Träger für die Gewährung von Le
 a)
 
 Als Arbeitnehmer im Sinne des Artikel 1 Buchstabe a Ziffer ii der Verordnung gilt jede Person, die im Sinne des Bundesgesetzes über die Alters- und
-Hinterlassenenversicherung64 Arbeitnehmer ist.
+Hinterlassenenversicherung62 Arbeitnehmer ist.
 
 b)
 
@@ -4968,15 +4940,15 @@ Für die Feststellung des Anspruchs auf Sachleistungen nach Titel III Kapitel 1 
 Verordnung bezeichnet der Ausdruck ’Familienangehöriger’ den Ehegatten oder ein
 Kind unter 25 Jahren.
 
-64
+62
+
+102
 
 SR 831.10
 
-103
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 ZB. Liechtenstein
 Für die Feststellung des Anspruchs auf Sachleistungen nach Titel III Kapitel 1 der
@@ -5014,11 +4986,11 @@ b)
 
 Pauschale, zahlbar bei Adoption eines Kindes, gemäss nationalem Versicherungsgesetz.
 
-104
-
-Errichtung der EFTA. Übereink.
+103
 
 0.632.31
+
+Zolltarife
 
 ZD. Schweiz
 Die Geburtszulagen und die Adoptionszulagen nach den einschlägigen kantonalen
@@ -5057,16 +5029,16 @@ Hilflosenentschädigung (Gesetz über Ergänzungsleistungen zur Alters-, Hinterl
 ZC. Norwegen
 a)
 
+104
+
 Grundbeihilfe und Pflegebeihilfe gemäss den Artikeln 6–1 bis 6–8 des nationalen Versicherungsgesetzes vom 28. Februar 1997 Nr. 19 zur Deckung ausserordentlicher Ausgaben für besondere Betreuung, Pflege oder Hilfe im
 Haushalt auf Grund der Behinderung, mit Ausnahmen der Fälle, in denen
 der Begünstigte Alters-, Invaliden- oder Hinterlassenenrenten der nationalen
 Versicherung erhält.
 
-105
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 b)
 
@@ -5083,13 +5055,13 @@ ZD. Schweiz
 a)
 
 Ergänzungsleistungen (Bundesgesetz über die Ergänzungsleistungen vom
-19. März 196565) und gleichartige in den kantonalen Rechtsvorschriften vorgesehene Leistungen.
+19. März 196563) und gleichartige in den kantonalen Rechtsvorschriften vorgesehene Leistungen.
 
 a1) Hilflosenentschädigung [Bundesgesetz über die Invalidenversicherung
-(IVG) vom 19. Juni 195966 sowie Bundesgesetz über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 194667 in geänderter Fassung vom 8. Oktober 1999].
+(IVG) vom 19. Juni 195964 sowie Bundesgesetz über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 194665 in geänderter Fassung vom 8. Oktober 1999].
 b)
 
-Härtefallrenten der Invalidenversicherung (Art. 28 Abs. 1bis des Bundesgesetzes über die Invalidenversicherung vom 19. Juni 195968 in seiner geänderten Fassung vom 7. Oktober 1994).
+Härtefallrenten der Invalidenversicherung (Art. 28 Abs. 1bis des Bundesgesetzes über die Invalidenversicherung vom 19. Juni 195966 in seiner geänderten Fassung vom 7. Oktober 1994).
 
 c)
 
@@ -5105,13 +5077,11 @@ Gegenstandslos.
 109. Liechtenstein–Norwegen
 Gegenstandslos.
 
+63
+
+64
 65
-
 66
-67
-68
-
-106
 
 [AS 1965 537, 1971 32, 1972 2483 Ziff. III, 1974 1589 Ziff. II, 1978 391 Ziff. II 2,
 1985 2017, 1986 699, 1996 2466 Anhang Ziff. 4, 1997 2952, 2000 2687, 2002 701
@@ -5121,15 +5091,17 @@ SR 831.20
 SR 831.10
 SR 831.20
 
-Errichtung der EFTA. Übereink.
+105
 
 0.632.31
+
+Zolltarife
 
 110. Liechtenstein–Schweiz
 a)
 
-Artikel 4 des Abkommens vom 8. März 198969 über soziale Sicherheit, geändert durch die Zusatzabkommen Nr. 1 vom 9. Februar 199670 und Nr. 2
-vom 29. November 200071 in Bezug auf die Zahlung von Geldleistungen an
+Artikel 4 des Abkommens vom 8. März 198967 über soziale Sicherheit, geändert durch die Zusatzabkommen Nr. 1 vom 9. Februar 199668 und Nr. 2
+vom 29. November 200069 in Bezug auf die Zahlung von Geldleistungen an
 Personen, die in einem Drittstaat wohnen,
 Artikel 14 Absatz 1 des genannten Abkommens, mit der Massgabe, dass die
 Eingliederungsmassnahmen nach der Gesetzgebung des letzten Beschäftigungslandes längstens für die Dauer von drei Jahren gewährt werden; hernach führt die Versicherung des Wohnsitzstaates die Massnahmen so weiter,
@@ -5141,10 +5113,10 @@ Absatz 3 des genannten Zusatzabkommens Nr. 2.
 b)
 
 Artikel 6 des Abkommens über die Arbeitslosenversicherung vom 15. Januar
-197972.
+197970.
 
 111. Norwegen–Schweiz
-Artikel 6 Absatz 2 des Abkommens vom 21. Februar 197973 über soziale Sicherheit.»
+Artikel 6 Absatz 2 des Abkommens vom 21. Februar 197971 über soziale Sicherheit.»
 13. Anhang III (B) wird wie folgt ergänzt:
 «106. Island–Liechtenstein
 Gegenstandslos.
@@ -5155,11 +5127,13 @@ Gegenstandslos.
 109. Liechtenstein–Norwegen
 Gegenstandslos.
 
+67
+68
 69
 70
 71
-72
-73
+
+106
 
 SR 0.831.109.514.1
 SR 0.831.109.514.11
@@ -5167,26 +5141,24 @@ SR 0.831.109.514.13
 SR 0.837.951.4
 SR 0.831.109.598.1
 
-107
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 110. Liechtenstein–Schweiz
 a)
 
-Artikel 4 des Abkommens vom 8. März 198974 über soziale Sicherheit, geändert durch die Zusatzabkommen Nr. 1 vom 9. Februar 199675 und Nr. 2
-vom 29. November 200076 in Bezug auf die Zahlung von Geldleistungen an
+Artikel 4 des Abkommens vom 8. März 198972 über soziale Sicherheit, geändert durch die Zusatzabkommen Nr. 1 vom 9. Februar 199673 und Nr. 2
+vom 29. November 200074 in Bezug auf die Zahlung von Geldleistungen an
 Personen, die in einem Drittstaat wohnen.
 
 b)
 
 Artikel 6 des Abkommens über Arbeitslosenversicherung vom 15. Januar
-197977.
+197975.
 
 111. Norwegen–Schweiz
-Artikel 6 Absatz 2 des Abkommens vom 21. Februar 197978 über soziale Sicherheit.»
+Artikel 6 Absatz 2 des Abkommens vom 21. Februar 197976 über soziale Sicherheit.»
 14. Anhang IV (A) wird wie folgt ergänzt:
 «ZA. Island
 Keine.
@@ -5205,13 +5177,11 @@ ZC. Norwegen
 Keine.
 ZD. Schweiz
 Keine.»
+72
+73
 74
 75
 76
-77
-78
-
-108
 
 SR 0.831.109.514.1
 SR 0.831.109.514.11
@@ -5219,9 +5189,11 @@ SR 0.831.109.514.13
 SR 0.837.951.4
 SR 0.831.109.598.1
 
-Errichtung der EFTA. Übereink.
+107
 
 0.632.31
+
+Zolltarife
 
 16. Anhang IV (C) wird wie folgt ergänzt:
 «ZA. Island
@@ -5242,7 +5214,7 @@ sowie auf Altersrenten des Systems der beruflichen Vorsorge.»
 beruhen.
 (h) Schweizerische Hinterlassenen- und Invalidenrenten nach dem Bundesgesetz
 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom
-25. Juni 198279.»
+25. Juni 198277.»
 18. Anhang VI wird wie folgt ergänzt:
 «ZA. Island
 1. Ist eine Beschäftigung oder selbständige Erwerbstätigkeit in Island beendet und
@@ -5252,15 +5224,15 @@ unter den Rechtsvorschriften eines anderen Staates, für den diese Verordnung gi
 zurückgelegten Versicherungszeiten für die Forderung des künftigen Zeitraums so
 berücksichtigt, als handle es sich um in Island zurückgelegte Versicherungszeiten.
 
-79
+77
+
+108
 
 SR 831.40
 
-109
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 2. Eine von einem Sondersystem für Beamte erfasste Person mit Wohnsitz in Island,
 a)
@@ -5306,13 +5278,12 @@ b)
 oder in Liechtenstein als Grenzgänger erwerbstätig war und in den drei Jahren, die dem Zeitpunkt des Versicherungsfalls gemäss den liechtensteinischen Rechtsvorschriften unmittelbar vorangehen, für mindestens zwölf
 Monate Beiträge gemäss diesen Rechtsvorschriften entrichtet hat; oder
 
-110
-
-Errichtung der EFTA. Übereink.
-
-c)
+109
 
 0.632.31
+c)
+
+Zolltarife
 
 wenn er seine Beschäftigung als Arbeitnehmer oder seine selbständige Erwerbstätigkeit in Liechtenstein infolge Unfall oder Erkrankung aufgeben
 muss, solange er in Liechtenstein verbleibt; dabei muss er Beiträge auf der
@@ -5344,18 +5315,18 @@ oder Schweden absolviert, so muss der Studierende auch im norwegischen Melderegi
 von der Dauer des Studiums. Nimmt der Studierende eine Beschäftigung in einem
 anderen Staat auf, für den diese Verordnung gilt, so geniesst er keinen Versicherungsschutz mehr.
 ZD. Schweiz
-1. Artikel 2 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung80
-sowie Artikel 1 des Bundesgesetzes über die Invalidenversicherung81, die die frei80
-81
+1. Artikel 2 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung78
+sowie Artikel 1 des Bundesgesetzes über die Invalidenversicherung79, die die frei78
+79
+
+110
 
 SR 831.10
 SR 831.20
 
-111
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 willige Versicherung in diesen Versicherungszweigen regeln, sind anwendbar auf
 Staatsangehörige der anderen Mitgliedstaaten, die ausserhalb der Schweiz, des
@@ -5401,11 +5372,11 @@ gestellten Kosten.
 6. Die bei der Versicherung eines anderen Mitgliedstaates zurückgelegten Krankengeldversicherungszeiten werden berücksichtigt, um einen etwaigen Vorbehalt in der
 Krankengeldversicherung bei Mutterschaft oder Krankheit zu verringern oder aufzuheben, wenn sich die betreffende Person innerhalb von drei Monaten nach Beendi-
 
-112
-
-Errichtung der EFTA. Übereink.
+111
 
 0.632.31
+
+Zolltarife
 
 gung des ausländischen Versicherungsverhältnisses bei einem schweizerischen
 Versicherer versichert.
@@ -5440,11 +5411,11 @@ Keine.
 ZD. Schweiz
 Keine.»
 
-113
+112
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 2. 372 R 574: Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die
 Durchführung der Verordnung (EWG) Nr. 1408/71 über die Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern.
@@ -5481,11 +5452,11 @@ sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienang
 (EWG) Nr. 574/72 über die Durchführung der Verordnung (EWG) Nr. 1408/71
 (ABl. L 164 vom 30.6.1999, S. 1).
 
-114
-
-Errichtung der EFTA. Übereink.
+113
 
 0.632.31
+
+Zolltarife
 
 32001 R 1386: Verordnung (EG) Nr. 1386/2001 des Europäischen Parlaments und
 des Rates vom 5. Juni 2001 zur Änderung der Verordnung (EWG) Nr. 1408/71 des
@@ -5520,11 +5491,11 @@ Sicherheit), Reykjavík
 2. Félagsmálaráðherra (Minister für Soziale Angelegenheiten), Reykjavík
 3. Fjármálaráðherra (Minister der Finanzen), Reykjavík.
 
-115
+114
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 ZB. Liechtenstein
 Die Regierung des Fürstentums Liechtenstein, Vaduz
@@ -5536,7 +5507,7 @@ ZC. Norwegen
 5. Justisdepartementet (Justizministerium), Oslo
 6. Utenriksdepartementet (Aussenministerium) Oslo
 ZD. Schweiz
-1. Bundesamt für Sozialversicherungen82, Bern – Office fédéral des assurances
+1. Bundesamt für Sozialversicherungen80, Bern – Office fédéral des assurances
 sociales, Berne – Ufficio federale delle assicurazioni sociali, Berna (Federal Social
 Insurance Office, Berne).
 2. Staatssekretariat für Wirtschaft, Direktion für Arbeit, Bern – Secrétariat d’Etat à
@@ -5566,17 +5537,17 @@ Renten im Rahmen des Gesetzes über die Rentenpflichtversicherung und
 
 Tryggingastofnun ríkisins (Sozialversicherungsverwaltung), Reykjavík
 
-82
-
-116
+80
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
 wurde im ganzen Text vorgenommen.
 
-Errichtung der EFTA. Übereink.
+115
 
 0.632.31
+
+Zolltarife
 
 Rentenkasse, in die eingezahlt wurde.
 Die Verbindungsstelle für die Rentenkasse ist Tryggingastofnun ríkisins
@@ -5638,11 +5609,11 @@ b)
 Betriebliche Personalvorsorge:
 die Pensionskasse, der der letzte Arbeitgeber angeschlossen ist
 
-117
+116
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 4. Arbeitsunfälle und Berufskrankheiten:
 –
@@ -5680,15 +5651,15 @@ Der Versicherer, bei dem der Arbeitgeber versichert ist.
 staatliche Pensionskasse (lov av 28. juli 1949 nr 26 om Statens Pensjonskasse):
 Statens Pensjonskasse (die norwegische staatliche Pensionskasse).
 
-118
-
-Errichtung der EFTA. Übereink.
+117
 
 0.632.31
 
+Zolltarife
+
 ZD. Schweiz
 1. Krankheit und Mutterschaft:
-Versicherer – Assureur – Assicuratore nach dem Bundesgesetz über die Krankenversicherung83, bei dem die betreffende Person versichert ist.
+Versicherer – Assureur – Assicuratore nach dem Bundesgesetz über die Krankenversicherung81, bei dem die betreffende Person versichert ist.
 2. Invalidität
 a)
 
@@ -5741,15 +5712,15 @@ b)
 Bei Teilarbeitslosigkeit:
 Vom Arbeitgeber gewählte Arbeitslosenkasse.
 
-83
+81
+
+118
 
 SR 831.10
 
-119
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 6. Familienleistungen:
 a)
@@ -5796,13 +5767,12 @@ a)
 Alters- und Hinterlassenenversicherung:
 Liechtensteinische Alters- und Hinterlassenenversicherung.
 
-120
-
-Errichtung der EFTA. Übereink.
-
-b)
+119
 
 0.632.31
+b)
+
+Zolltarife
 
 Betriebliche Personalvorsorge:
 FMA Finanzmarktaufsicht Liechtenstein
@@ -5848,11 +5818,11 @@ Arbeitgeber wenden. Vom Wohn- oder Aufenthaltsort aus muss sich der Arbeitnehmer
 staatliche Pensionskasse (lov av 28. juli 1949 nr 26 om Statens Pensjonskasse):
 Statens Pensjonskasse (Norwegische staatliche Pensionskasse).
 
-121
+120
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 ZD. Schweiz
 1. Krankheit und Mutterschaft:
@@ -5904,11 +5874,11 @@ Vom Wohn- oder Aufenthaltskanton bestimmter Träger.»
 Tryggingastofnun ríkisins (Sozialversicherungsverwaltung), Reykjavík
 2. Arbeitslosigkeit:
 Vinnumálastofnun (Direktion für Arbeit), Reykjavík
-122
-
-Errichtung der EFTA. Übereink.
+121
 
 0.632.31
+
+Zolltarife
 
 3. Familienleistungen:
 a)
@@ -5962,11 +5932,11 @@ Arbeidsdirektoratet (Arbeitsdirektion), Oslo
 staatliche Pensionskasse (lov av 28. juli 1949 nr 26 om Statens Pensjonskasse):
 Statens Pensjonskasse (Norwegische staatliche Pensionskasse).
 
-123
+122
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 2. In allen übrigen Fällen:
 Rikstrygdeverket (staatliche Versicherungsverwaltung), Oslo
@@ -6012,11 +5982,11 @@ Berne – Ufficio federale delle assicurazioni sociali, Berna.»
 «106. Island–Liechtenstein
 Gegenstandslos.
 
-124
-
-Errichtung der EFTA. Übereink.
+123
 
 0.632.31
+
+Zolltarife
 
 107. Island–Norwegen
 Artikel 23 des Nordischen Übereinkommens vom 15. Juni 1992 über die soziale
@@ -6050,11 +6020,11 @@ ZB. Liechtenstein:
 Liechtensteinische Landesbank, Vaduz.
 ZC. Norwegen:
 Sparbanken NOR (Unionsbank von Norwegen), Oslo.
-125
+124
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 ZD. Schweiz
 UBS S.A., Genf – Genève – Ginevra – Geneva.»
@@ -6077,7 +6047,7 @@ der Leistungen berechnet, die im Kapitel 5 des nationalen Versicherungsgesetzes
 Gesundheitspflege, im Gesetz vom 2. Juli 1999 über spezialisierte Gesundheitsleistungen usw. vorgesehen sind.
 ZD. Schweiz
 Die Jahresdurchschnittskosten für Sachleistungen werden unter Berücksichtigung
-der Leistungen berechnet, die die Versicherer gemäss den Bestimmungen des Bundesgesetzes über die Krankenversicherung84 gewähren.»
+der Leistungen berechnet, die die Versicherer gemäss den Bestimmungen des Bundesgesetzes über die Krankenversicherung82 gewähren.»
 10. Anhang 10 wird wie folgt ergänzt:
 «ZA. Island
 1. Für die Zwecke der Anwendung der Artikel 13 Absatz 2 Buchstabe d), 14 Absatz 1
@@ -6087,15 +6057,15 @@ der Verordnung und die Artikel 11, 11a, 12a Absatz 2 Buchstabe a), 12a Absatz 5
 Buchstabe c), 12a Absatz 7 Buchstabe a) und 12b der Durchführungsverordnung:
 AlÞjóðadeild Trygging-astofnunar ríkisins (Auslandsabteilung der staatlichen Sozialversicherungsanstalt), Reykjavik.
 
-84
-
-126
+82
 
 SR 832.10
 
-Errichtung der EFTA. Übereink.
+125
 
 0.632.31
+
+Zolltarife
 
 2. Für die Zwecke der Anwendung des Artikels 17 der Verordnung:
 Heilbrigðis- og tryggingamálaráðuneytið (Ministerium für Volksgesundheit und
@@ -6140,11 +6110,11 @@ Gemeindeverwaltung des Wohnortes.
 5. Für die Anwendung von Artikel 80 Absatz 2 und Artikel 81 der Durchführungsverordnung:
 Amt für Gesundheit.
 
-127
+126
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 6. Für die Anwendung von Artikel 102 Absatz 2 der Durchführungsverordnung in
 Bezug auf die Artikel 36, 63 und 70 der Verordnung:
@@ -6183,13 +6153,13 @@ b)
 Stavanger trygdekontor (das örtliche Versicherungsbüro Stavanger), Stavanger
 i) für Personen, die in Norwegen für einen ausländischen Arbeitgeber arbeiten, der nicht in Norwegen registriert ist,
 
-128
-
-Errichtung der EFTA. Übereink.
-
-ii)
+127
 
 0.632.31
+
+Zolltarife
+
+ii)
 
 für Personen, die in Norwegen für einen Arbeitgeber arbeiten, der in
 Stavanger registriert ist.
@@ -6236,11 +6206,12 @@ b)
 in Verbindung mit Artikel 17 der Verordnung:
 Bundesamt für Sozialversicherungen, Bern – Office fédéral des assurances
 sociales, Berne – Ufficio federale delle assicurazioni sociali, Berna.
-129
+
+128
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 2. Für die Anwendung von Artikel 11a Absatz 1 der Durchführungsverordnung:
 a)
@@ -6289,11 +6260,11 @@ Staatssekretariat für Wirtschaft, Direktion für Arbeit, Bern – Secrétariat
 d’Etat à l’économie, Direction du travail, Berne – Segretariato di Stato
 dell’economia, Direzione del lavoro, Berna.
 
-130
-
-Errichtung der EFTA. Übereink.
+129
 
 0.632.31
+
+Zolltarife
 
 8. Für die Anwendung von Artikel 113 Absatz 2 der Durchführungsverordnung:
 a)
@@ -6321,11 +6292,11 @@ Keine.»
 25.7.98, S. 46) zur Wahrung ergänzender Rentenansprüche von Arbeitnehmern und
 Selbständigen, die innerhalb der Europäischen Gemeinschaft zu- und abwandern.
 
-131
+130
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 Abschnitt B: Beschlüsse, die die Mitgliedstaaten berücksichtigen
 4.1
@@ -6391,11 +6362,11 @@ geändert durch:
 Artikels 16 Absätze 1 und 2 der Verordnung (EWG) Nr. 1408/71 des Rates
 bezüglich der Mitglieder des Geschäftspersonals der diplomatischen Vertretungen oder konsularischen Dienststellen (ABl. C 86 vom 20.7.1974, S. 7).
 
-132
-
-Errichtung der EFTA. Übereink.
+131
 
 0.632.31
+
+Zolltarife
 
 4.10 374 Y 0720(07): Beschluss Nr. 91 vom 12. Juli 1973 zur Auslegung des
 Artikels 46 Absatz 3 der Verordnung (EWG) Nr. 1408/71 des Rates über die
@@ -6438,11 +6409,11 @@ Liechtensteinische Alters-, Hinterlassenen- und Invalidenversicherung, Vaduz.
 Norwegen
 Rikstrygdeverket (staatliche Versicherungsverwaltung), Oslo.
 
-133
+132
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 Schweiz
 Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
@@ -6486,11 +6457,11 @@ Artikel 2 Absatz 2 wird wie folgt ergänzt:
 «500 Euro für den Träger des Wohnortes in Island, Liechtenstein und in
 Norwegen.»
 
-134
-
-Errichtung der EFTA. Übereink.
+133
 
 0.632.31
+
+Zolltarife
 
 4.27 388 Y 0309(01): Beschluss Nr. 136 vom 1. Juli 1987 zur Auslegung des
 Artikels 45 Absätze 1 bis 3 der Verordnung (EWG) Nr. 1408/71 des Rates
@@ -6531,11 +6502,11 @@ Staat bezogene Entgelt anzuwenden ist (ABl. C 94 vom 12.4.1990, S. 4).
 4.33 390 Y 0330(01): Beschluss Nr. 142 vom 13. Februar 1990 zur Durchführung
 der Artikel 73, 74 und 75 der Verordnung (EWG) Nr. 1408/71 des Rates
 (ABl. C 80 vom 30.3.1990, S. 7).
-135
+134
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 Der Beschluss gilt für die Zwecke dieses Abkommens
 mit folgenden Anpassungen:
@@ -6580,11 +6551,11 @@ ZD. Schweiz
 Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
 Genève – Cassa svizzera di compensazione, Ginevra.»
 
-136
-
-Errichtung der EFTA. Übereink.
+135
 
 0.632.31
+
+Zolltarife
 
 4.38 394 D 0602: Beschluss Nr. 151 vom 22. April 1993 zur Anwendung des
 Artikels 10a der Verordnung (EWG) Nr. 1408/71 und des Artikels 2 der
@@ -6633,11 +6604,11 @@ sociales, Berne – Ufficio federale delle assicurazioni sociali, Berna.»
 4.39 394 D 0604: Beschluss Nr. 153 vom 7. Oktober 1993 über die zur Durchführung der Verordnungen (EWG) Nr. 1408/71 und (EWG) Nr. 574/72 des
 Rates erforderlichen Vordrucke (E 001, E 103–E 127) (ABl. L 244 vom
 19.9.1994, S. 22).
-137
+136
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 4.40 394 D 0605: Beschluss Nr. 154 vom 8. Februar 1994 über die zur Durchführung der Verordnungen (EWG) Nr. 1408/71 und (EWG) Nr. 574/72 des
 Rates erforderlichen Vordrucke (E 301, E 302, E 303) (ABl. L 244 vom
@@ -6674,11 +6645,11 @@ Wanderarbeitnehmer zur Änderung des Beschlusses Nr. 146 vom
 10. Oktober 1990 zur Auslegung des Artikels 94 Absatz 9 der Verordnung
 (EWG) Nr. 1408/71 (ABl. L 195 vom 11.7.1998, S. 35).
 
-138
-
-Errichtung der EFTA. Übereink.
+137
 
 0.632.31
+
+Zolltarife
 
 4.53 398 D 0443: Beschluss Nr. 168 vom 11. Juni 1998 der Verwaltungskommission der Europäischen Gemeinschaften für die soziale Sicherheit der Wanderarbeitnehmer zur Änderung der Vordrucke E 121 et E 127 und die Aufhebung
 des Vordrucks E 122 (ABl. L 195 vom 11.7.1998, S. 37).
@@ -6719,11 +6690,11 @@ der bei Aufenthalt in einem anderen Mitgliedstaat verauslagten Kosten durch
 den zuständigen Träger eines Mitgliedstaats nach dem in Artikel 34 Absatz 4
 der Verordnung (EWG) Nr. 574/72 angegebenen Verfahren 96/249/EG
 (ABl. L 243 vom 28.9.2000, S. 42).
-139
+138
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 4.62 32000 D 0748: Beschluss Nr. 177 vom 5. Oktober 1999 über die Muster
 der zur Durchführung der Verordnungen (EWG) Nr. 1408/71 und (EWG)
@@ -6766,11 +6737,11 @@ des Rates erforderlichen Vordrucke (E 111 und E 111B) (ABl. L 93 vom
 4.73 32003 D 0306: Beschluss Nr. 188 vom 10. Dezember 2002 über die Muster
 der zur Durchführung der Verordnungen (EWG) Nr. 574/72 des Rates erforderlichen Vordrucke (E 210 und
 E 211) (ABl. L 112 vom 6.5.2003, S. 12).
-140
-
-Errichtung der EFTA. Übereink.
+139
 
 0.632.31
+
+Zolltarife
 
 4.74 32003 D 0751: Beschluss Nr. 189 vom 18. Juni 2003 zur Ersetzung der zur
 Durchführung der Verordnungen (EWG) Nr. 1408/71 und (EWG) Nr. 574/72
@@ -6802,11 +6773,11 @@ compensation, Genève – Cassa svizzera di compensazione, Ginevra.».
 4.78 32004 D 0325: Beschluss Nr. 193 vom 29. Oktober 2003 über die Bearbeitung
 von Rentenanträgen (ABl. L 104 vom 8.4.2004, S. 123).
 
-141
+140
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 4.79 32004 D 0327: Beschluss Nr. 194 vom 17. Dezember 2003 zur einheitlichen
 Anwendung von Artikel 22 Absatz 1 Buchstabe a Ziffer i der Verordnung
@@ -6827,11 +6798,11 @@ Aufhebung der Muster der zur Durchführung der Verordnungen (EWG) Nr.
 111, E 111 B, E 113, E 114, E 119, E 128 und E 128 B) (ABl. L 259 vom
 5.8.2004, S. 1).
 
-142
-
-Errichtung der EFTA. Übereink.
+141
 
 0.632.31
+
+Zolltarife
 
 Abschnitt C:
 Rechtsakte, welche die Mitgliedstaaten zur Kenntnis nehmen
@@ -6891,11 +6862,11 @@ deren Familien, die innerhalb der Gemeinschaft zu- und abwandern
 381 Y 0613(01): Erklärungen Griechenlands zu Artikel 5 der Verordnung
 (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und deren Familien, die innerhalb der Gemeinschaft zu- und abwandern (ABl. C 143 vom 13.6.1981, S. 1).
 
-143
+142
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 6.1
 
@@ -6935,18 +6906,18 @@ zu- und abwandern (ABl. L 90 vom 2.4.1987, S. 39).
 
 32003 H 0023: Empfehlung Nr. 23 vom 29. Oktober 2003 über die Bearbeitung von Rentenanträgen (ABl. L 104 vom 8.4.2004, S. 125).
 
-144
-
-Errichtung der EFTA. Übereink.
+143
 
 0.632.31
+
+Zolltarife
 
 Protokoll 1 zu Anlage 2
 Arbeitslosenversicherung
 1. Betreffend die Arbeitslosenversicherung der Arbeitnehmer mit einer Aufenthaltserlaubnis mit einer Gültigkeitsdauer von weniger als einem Jahr gilt folgende Regelung:
 1.1 Nur die Arbeitnehmer, die während des vom schweizerischen Bundesgesetz über
 die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung
-(AVIG)85 vorgesehenen Mindestzeitraums in der Schweiz Beiträge entrichtet haben
+(AVIG)83 vorgesehenen Mindestzeitraums in der Schweiz Beiträge entrichtet haben
 und auch die übrigen Voraussetzungen für den Anspruch auf Arbeitslosenentschädigung erfüllen, haben gemäss den gesetzlichen Vorschriften Anspruch auf die Leistungen der Arbeitslosenversicherung.
 1.2 Ein Teil aller eingenommenen Beiträge für die Arbeitnehmer, die während eines
 zu kurzen Zeitraums Beiträge entrichtet haben, um gemäss Nummer 1.1 Anspruch
@@ -6958,10 +6929,6 @@ Anspruch auf Leistungen der Arbeitslosenversicherung. Dagegen haben sie Anspruch
 Heimatstaat unter der Voraussetzung, dass sich die betreffenden Arbeitnehmer dort
 den Arbeitsämtern zur Verfügung stellen. Die in der Schweiz zurückgelegten Versicherungszeiten werden dabei so angerechnet, als ob sie im Herkunftsland zurückgelegt worden wären.
 1.3 Der Teil der für die Arbeitnehmer gemäss Nummer 1.2 eingenommenen Beiträge wird jedes Jahr gemäss den nachfolgenden Bestimmungen erstattet.
-
-85
-86
-
 a)
 
 Der Gesamtbetrag der Beiträge dieser Arbeitnehmer wird für jedes Land anhand der Anzahl der pro Jahr beschäftigten Arbeitnehmer und der für jeden
@@ -6971,7 +6938,12 @@ Arbeitgeber und der Arbeitnehmer) berechnet.
 b)
 
 Von dem so errechneten Betrag wird der Teil, der dem Prozentsatz der Arbeitslosenentschädigung verglichen mit allen übrigen unter Nummer 1.2 genannten Entschädigung entspricht, den Heimatstaaten der Arbeitnehmer erstattet, während die Schweiz für spätere Leistungen eine Rücklage
-einbehält.86
+einbehält.84
+
+83
+84
+
+144
 
 SR 837.0. Derzeit 6 Monate, 12 Monate bei wiederholter Arbeitslosigkeit.
 Erstattete Leistungen für die Arbeitnehmer, die ihren Anspruch auf Leistungen der
@@ -6979,12 +6951,11 @@ Arbeitslosenversicherung in der Schweiz geltend machen werden, nachdem sie –
 während mehrerer Aufenthalte – innerhalb eines Zeitraums von zwei Jahren, mindestens
 sechs Monate lang Beiträge bezahlt haben.
 
-145
+Errichtung der EFTA. Übereink.
 
-0.632.31
 c)
 
-Zolltarife
+0.632.31
 
 Die Schweiz übermittelt jedes Jahr eine Abrechnung der erstatteten Beiträge.
 Auf Anfrage gibt sie den Heimatstaaten die Berechnungsgrundlagen sowie
@@ -6993,14 +6964,14 @@ jährlich die Zahl der Empfänger von Arbeitslosenleistungen gemäss Nummer 1.2 
 
 1.4 Ziffer 1.2 erster Satz sowie Ziffer 1.3 finden keine Anwendung in Bezug auf
 Liechtenstein.
-2. Artikel 9 des schweizerisch–liechtensteinischen Abkommens über die Arbeitslosenversicherung vom 15. Januar 197987 findet weiterhin Anwendung.
+2. Artikel 9 des schweizerisch–liechtensteinischen Abkommens über die Arbeitslosenversicherung vom 15. Januar 197985 findet weiterhin Anwendung.
 3. Die unter Ziffer 1 und 2 vorgesehene Regelung gilt für die Dauer von sieben
 Jahren ab Inkrafttreten dieses Abkommens. Ergeben sich am Ende des Zeitraumes
 von sieben Jahren für einen Mitgliedstaat wegen der Beendigung der Rückerstattungsregelung oder für die Schweiz wegen der Zusammenrechnung Schwierigkeiten,
 so kann die in Artikel 14 des Anhangs erwähnte Arbeitsgruppe über Soziale Sicherheit von einer Vertragspartei damit befasst werden.
 
 Hilflosenentschädigung
-Die Hilflosenentschädigungen des Bundesgesetzes über die Alters- und Hinterlassenenversicherung88 sowie des Bundesgesetzes über die Invalidenversicherung89
+Die Hilflosenentschädigungen des Bundesgesetzes über die Alters- und Hinterlassenenversicherung86 sowie des Bundesgesetzes über die Invalidenversicherung87
 werden mit Beschluss des Rates in die Anlage 2 zum Anhang über die Freizügigkeit,
 in Anhang IIa zur Verordnung (EWG) Nr. 1408/71, aufgenommen, sobald eine
 Änderung dieser Gesetze in Kraft tritt, wonach diese Leistungen ausschliesslich
@@ -7010,27 +6981,27 @@ Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 Ungeachtet des Artikels 10 Absatz 2 der Verordnung (EWG) Nr. 1408/71 wird die
 Austrittsleistung nach dem schweizerischen Bundesgesetz über die Freizügigkeit in
 der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge vom 17. Dezember
-199390 auf Antrag einem Arbeitnehmer oder Selbständigen, der beabsichtigt, die
+199388 auf Antrag einem Arbeitnehmer oder Selbständigen, der beabsichtigt, die
 Schweiz endgültig zu verlassen, und der den schweizerischen Rechtsvorschriften
 nach den Bestimmungen des Titels II der Verordnung nicht mehr unterworfen ist,
 ausgezahlt, sofern er die Schweiz innerhalb von fünf Jahren nach Inkrafttreten des
 Anhangs verlässt.
 
+85
+86
 87
 88
-89
-90
-
-146
 
 SR 0.837.951.4
 SR 831.10
 SR 831.20
 SR 831.42
 
-Errichtung der EFTA. Übereink.
+145
 
 0.632.31
+
+Zolltarife
 
 Protokoll 2 zu Anlage 2
 Im Verhältnis zwischen Liechtenstein und der Schweiz gelten die Abschnitte A und
@@ -7080,11 +7051,11 @@ Waisenrenten, mit Ausnahme von Waisenrenten aus der Versicherung bei
 Arbeitsunfällen und Berufskrankheiten, wenn für den verstorbenen Arbeitnehmer oder Selbständigen ausschliesslich die schweizerischen und die
 liechtensteinischen Rechtsvorschriften gegolten haben.
 
-147
+146
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 3. Arbeitslosenversicherung
 Ein voll arbeitsloser Arbeitnehmer oder Selbständiger, der im Sinne von Artikel 69
@@ -7107,13 +7078,13 @@ b)
 Waisenrenten, mit Ausnahme von Waisenrenten aus der Versicherung bei
 Arbeitsunfällen und Berufskrankheiten, wenn für den verstorbenen Arbeitnehmer oder Selbständigen ausschliesslich die schweizerischen und die norwegischen Rechtsvorschriften gegolten haben.
 
-148
+147
 
 0.632.31
 
-Errichtung der EFTA. Übereink.
+Zolltarife
 
-Anhang K – Anlage 391
+Anhang K – Anlage 3
 
 Gegenseitige Anerkennung beruflicher Qualifikationen
 (Diplome, Prüfungszeugnisse und sonstige Befähigungsnachweise)
@@ -7121,7 +7092,7 @@ Gegenseitige Anerkennung beruflicher Qualifikationen
 1. Die Mitgliedstaaten kommen überein, im Bereich der gegenseitigen Anerkennung
 beruflicher Qualifikationen untereinander die gemeinschaftlichen Rechtsakte, auf die
 Bezug genommen wird, so wie sie in das Abkommen über den EWR und in das
-Abkommen über die Freizügigkeit Schweiz–EG92 aufgenommen sind, und so wie
+Abkommen über die Freizügigkeit Schweiz–EG89 aufgenommen sind, und so wie
 sie am 21. Juni 1999 in Kraft standen, einschliesslich der in Abschnitt A dieses
 Anhangs genannten Änderungen, oder gleichwertige Vorschriften anzuwenden.
 2. Zwecks Anwendung der Vorschriften dieser Anlage berücksichtigen die Mitgliedstaaten die gemeinschaftlichen Rechtsakte, auf die in Abschnitt B dieser Anlage
@@ -7132,34 +7103,84 @@ dieser Anlage Bezug genommen wird, sind die Mitgliedstaaten des vorliegenden
 Übereinkommens zu verstehen.
 
 Abschnitt A – Rechtsakte, auf die Bezug genommen wird
-A. Generelles Anerkennungssystem, Anerkennung der Berufserfahrung,
-automatische Anerkennung
-1. 32005 L 0036: Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates
-vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. L
-255 vom 30.9.2005, S. 22), Berichtigung ABl. L 271 vom 16.10.2007, S. 18 und
-ABl. L 93 vom 4.4.2008, S. 28, geändert durch:
-
-91
-
-92
-
+A. Allgemeine Regelung
+1. 389 L 0048: Richtlinie 89/48/EWG des Rates vom 21. Dezember 1988 über eine
+allgemeine Regelung zur Anerkennung der Hochschuldiplome, die eine mindestens
+dreijährige Berufsausbildung abschliessen (ABl. L 19 vom 24.1.1989, S. 16), geändert durch:
 –
 
-32006 L 0100: Richtlinie 2006/100/EG des Rates vom 20. November 2006
-zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich
-des Beitritts Bulgariens und Rumäniens (ABl. L 363 vom 20.12.2006,
-S. 141),
+89
 
-–
+148
 
-32007 R 1430: Verordnung (EG) Nr. 1430/2007 der Kommission vom
-5. Dezember 2007 zur Änderung der Anhänge II und III der Richtlinie
-2005/36/EG des Europäischen Parlaments und des Rates über die Anerkennung von Berufsqualifikationen (ABl. L 320 vom 6.12.2007, S. 3),
+32001 L 0019: Richtlinie 2001/19/EG des Europäischen Parlaments und des
+Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG und
+92/51/EWG des Rates über eine allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise und der Richtlinien 77/452/EWG,
+77/453/EWG, 78/686/EWG, 78/687/EWG, 78/1026/EWG, 78/1027/EWG,
+80/154/EWG, 80/155/EWG, 85/384/EWG, 85/432/EWG, 85/433/EWG und
+93/16/EWG des Rates über die Tätigkeiten der Krankenschwester und des
+Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, des
+Zahnarztes, des Tierarztes, der Hebamme, des Architekten, des Apothekers
+und des Arztes (ABl. L 206 vom 31.7.2001, S. 1)
 
-Bereinigt gemäss Beschluss Nr. 1/2013 vom 18. April 2013, in Kraft getreten für die
-Schweiz am 18. April 2013, mit Ausnahme von Titel II der Richtlinie 2005/36/EG, in
-Kraft seit 2. Sept. 2013 (AS 2014 803).
 SR 0.142.112.681
+
+Errichtung der EFTA. Übereink.
+
+0.632.31
+
+2. 392 L 0051: Richtlinie 92/51/EWG des Rates vom 18. Juni 1992 über eine zweite
+allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise in Ergänzung zur Richtlinie 89/48/EWG (ABl. L 209 vom 24.7.1992, S. 25), geändert durch:
+–
+
+394 L 0038: Richtlinie 94/38/EG der Kommission vom 26. Juli 1994 zur
+Änderung der Anhänge C und D der Richtlinie 92/51/EWG des Rates über
+eine zweite allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise in Ergänzung zur Richtlinie 89/48/EWG (ABl. L 217 vom
+23.8.1994, S. 8).
+
+–
+
+395 L 0043: Richtlinie 95/43/EG der Kommission vom 20. Juli 1995 zur
+Änderung der Anhänge C und D der Richtlinie 92/51/EWG des Rates über
+eine zweite allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise in Ergänzung zur Richtlinie 89/48/EWG (ABl. L 184 vom
+3.8.1995, S. 21).
+
+–
+
+395 D 0001: 95/1/EG, Euratom, EGKS: Beschluss des Rates der Europäischen Union vom 1. Januar 1995 zur Anpassung der Dokumente betreffend
+den Beitritt neuer Mitgliedstaaten zur Europäischen Union (ABl. L 1 vom
+1.1.1995, S. 1).
+
+–
+
+397 L 0038: Richtlinie 97/38/EG der Kommission vom 20. Juni 1997 zur
+Änderung des Anhangs C der Richtlinie 92/51/EWG des Rates über eine
+zweite allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise in Ergänzung zur Richtlinie 89/48/EWG (ABl. L 184 vom
+3.8.1997, S. 31).
+
+–
+
+32000 L 0005: Richtlinie 2000/5/EG der Kommission vom 25. Februar 2000
+zur Änderung der Anhänge C und D der Richtlinie 92/51/EWG des Rates
+über eine zweite allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise in Ergänzung zur Richtlinie 89/48/EWG (ABl. L 54 vom
+26.2.2000, S. 42).
+
+–
+
+32001 L 0019: Richtlinie 2001/19/EG des Europäischen Parlaments und des
+Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG und
+92/51/EWG des Rates über eine allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise und der Richtlinien 77/452/EWG,
+77/453/EWG, 78/686/EWG, 78/687/EWG, 78/1026/EWG, 78/1027/EWG,
+80/154/EWG, 80/155/EWG, 85/384/EWG, 85/432/EWG, 85/433/EWG und
+93/16/EWG des Rates über die Tätigkeiten der Krankenschwester und des
+Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, des
+Zahnarztes, des Tierarztes, der Hebamme, des Architekten, des Apothekers
+und des Arztes (ABl. L 206 vom 31.7.2001, S. 1).
+
+Die Richtlinie gilt für die Zwecke dieses Übereinkommens mit folgenden Anpassungen:
+(I) Der Anhang C (Liste von Ausbildungsgängen mit einer besonderen Struktur wie
+in Punkt (ii) der zweiten Einrückung des ersten Unterparagraphen von Artikel 1[a]
+genannt) ist wie folgt zu ergänzen:
 
 149
 
@@ -7167,174 +7188,167 @@ SR 0.142.112.681
 
 Zolltarife
 
-–
+(a) Unter dem Titel «2. Sektor Handwerksmeister («Mester/Meister/Maître»),
+welcher Ausbildungsgänge betreffend Fertigkeiten darstellt, die durch die
+Richtlinien gemäss Anhang A» nicht abgedeckt sind, ist Folgendes einzufügen:
+«In Norwegen
+Ausbildung für:
+– Landschaftsgärtner («anleggsgartner»)
+– Zahntechniker («tanntekniker»)
+Diese Ausbildungsgänge dauern mindestens vierzehn Jahre einschliesslich
+mindestens fünf Jahre Schulung im Rahmen einer strukturierten Ausbildung,
+die unterteilt ist in eine mindestens dreijährige Lehre, enthaltend eine teilweise am Arbeitsplatz und teilweise in einer Berufsbildungseinrichtung
+vermittelte Ausbildung, und eine zweijährige berufliche Praxis mit praktischer Schulung, endend mit einer Meisterprüfung bezüglich handwerklichem
+Können, welche das Recht verleiht, Lehrlinge auszubilden und den Titel
+«Mester» zu verwenden.»
+(b) Unter dem Titel «3. Sektor Seefahrt» ist Folgendes einzufügen:
+(i) Unter dem Untertitel «(a) Seetransport»:
+«In Island
+Ausbildung für:
+– Schiffskapitän («skipstjóri»),
+– Erster Steuermann («stýrimaður»),
+– Wachthabender Offizier («undirstýrimaður»),
+– Marineingenieur, erster Grad («vélstjóri 1. stigs»).
+In Norwegen
+Ausbildung für:
+– Schiffsführer/Deckoffizier 1. Klasse («skipsfører»),
+– Obersteuermann («overstyrmann»),
+– Küstenschiffer/Deckoffizier 3. Klasse («kystskipper»),
+– Steuermann/Deckoffizier 4. Klasse («styrmann»),
+– Chefingenieuroffizier/ Ingenieuroffizier 1. Klasse («maskinsjef»),
+– Zweiter Ingenieuroffizier/Ingenieuroffizier 2. Klasse («1. maskinist»),
+– Soloingenieur/Ingenieuroffizier 3. Klasse («enemaskinist»)
+– Wachthabender Ingenieur/Ingenieuroffizier 4. Klasse
+(«maskinoffiser»),
+welche eine Ausbildung beinhalten
+– in Island, von neun oder zehn Jahren Primarschulunterricht, gefolgt von zwei Jahren Dienst auf See, ergänzt durch drei Jahre
+Fachausbildung (für den Marineingenieur fünf Jahre)
+– in Norwegen, von neun Jahren Primarschulunterricht gefolgt von
+einem Grundkurs und Dienst auf See von drei Jahren Dauer (für
+Ingenieuroffizier zweieinhalb Jahre), ergänzt durch
+– für Wachthabende Offiziere, ein Jahr Fachausbildung
 
-32008 R 0755: Verordnung (EG) Nr. 755/2008 der Kommission vom
-31. Juli 2008 zur Änderung des Anhangs II der Richtlinie 2005/36/EG des
-Europäischen Parlaments und des Rates über die Anerkennung von Berufsqualifikationen (ABl. L 205 vom 1.8.2008, S. 10),
-
-–
-
-32009 R 0279: Verordnung (EG) Nr. 279/2009 der Kommission vom
-6. April 2009 zur Änderung des Anhangs II der Richtlinie 2005/36/EG des
-Europäischen Parlaments und des Rates über die Anerkennung von Berufsqualifikationen (ABl. L 93 vom 7.4.2009, S. 11),
-
-–
-
-32011 R 0213: Verordnung (EU) Nr. 213/2011 der Kommission vom
-3. März 2011 zur Änderung der Anhänge II und V der Richtlinie 2005/
-36/EG des Europäischen Parlaments und des Rates über die Anerkennung
-von Berufsqualifikationen (ABl. L 59 vom 4.3.2011, S. 4),
-
-Die Richtlinie gilt für die Zwecke dieses Übereinkommens mit folgenden Anpassungen:
-(A) Artikel 9(e) findet keine Anwendung.
-(B) In Artikel 49 Absatz 2 wird Folgendes eingefügt:
-«(d) 1. Januar 1994 für Island und Norwegen;
-(e) 1. Mai 1995 für Liechtenstein;
-(f) 1. Juni für die Schweiz.»
-(C) Im Anhang II «Verzeichnis der besonders strukturierten Ausbildungsgänge
-gemäss Artikel 11 Buchstabe c Ziffer ii» wird Folgendes eingefügt:
-(a) Unter der Überschrift «1. Fachberufe im Gesundheitswesen sowie im
-sozialpädagogischen Bereich»:
-«In der Schweiz:
-– diplomierter Augenoptiker, Opticien diplômé, ottico diplomato
-Erforderlich ist eine Schul- und Ausbildungszeit von insgesamt
-mindestens 17 Jahren, einschliesslich einer mindestens neunjährigen allgemeinen Schulbildung, einer vierjährigen beruflichen
-Ausbildung, die zum Teil im Unternehmen und zum Teil in einer
-berufsbildenden Einrichtung absolviert wird, vier Jahren Lehrausbildung oder Berufspraktikum, von denen zwei im Anschluss an
-eine Privatausbildung auf Vollzeitbasis absolviert werden können,
-sowie einer höheren Fachprüfung. Das Bestehen dieser Prüfung
-berechtigt den Inhaber des Diploms, als Selbständiger oder abhängig Beschäftigter Kontaktlinsenanpassungen und Sehtests durchzuführen.
-– Hörgeräte-Akustiker mit eidg. Fachausweis, Audioprothésiste avec
-brevet fédéral, audioprotesista con attestato professionale federale
-Erforderlich ist eine Schul- und Ausbildungszeit von insgesamt
-mindestens 15 Jahren, einschliesslich einer mindestens neunjährigen allgemeinen Schulbildung und einer dreijährigen beruflichen Ausbildung, die zum Teil im Unternehmen und zum Teil in
-einer berufsbildenden Einrichtung absolviert wird, sowie drei Jahren Lehrausbildung oder Berufspraktikum, einschliesslich Privat150
+150
 
 Errichtung der EFTA. Übereink.
 
 0.632.31
 
-ausbildung, sowie einer Berufsprüfung. Das Bestehen dieser Prüfung berechtigt den Inhaber des Fachausweises, diesen Beruf als
-Selbständiger oder abhängig Beschäftigter auszuüben.
-– diplomierter Orthopädie-Schuhmachermeister, Bottier-orthopédiste diplômé, calzolaio ortopedico diplomato
-Erforderlich ist eine Schul- und Ausbildungszeit von insgesamt
-mindestens 17 Jahren, einschliesslich einer mindestens neunjährigen allgemeinen Schulbildung und einer vierjährigen beruflichen
-Ausbildung, die zum Teil im Unternehmen und zum Teil in einer
-berufsbildenden Einrichtung absolviert wird, sowie vier Jahren
-Lehrausbildung oder Berufspraktikum, einschliesslich Privatausbildung, sowie einer höheren Fachprüfung. Das Bestehen dieser
-Prüfung berechtigt den Inhaber des Diploms, diesen Beruf als
-Selbständiger oder abhängig Beschäftigter auszuüben.
-– diplomierter Zahntechnikermeister, Technicien dentiste, maître,
-odontotecnico, maestro
-Erforderlich ist eine Schul- und Ausbildungszeit von insgesamt
-mindestens 18 Jahren, einschliesslich einer mindestens neunjährigen allgemeinen Schulbildung und einer vierjährigen beruflichen
-Ausbildung, die zum Teil im Unternehmen und zum Teil in einer
-berufsbildenden Einrichtung absolviert wird, sowie fünf Jahren
-Lehrausbildung oder Berufspraktikum, einschliesslich Privatausbildung, sowie einer höheren Fachprüfung. Das Bestehen dieser
-Prüfung berechtigt den Inhaber des Diploms, diesen Beruf als
-Selbständiger oder abhängig Beschäftigter auszuüben.
-– diplomierter Orthopädist, Orthopédiste diplômé, ortopedista diplomato
-Erforderlich ist eine Schul- und Ausbildungszeit von insgesamt
-mindestens 18 Jahren, einschliesslich einer mindestens neunjährigen allgemeinen Schulbildung und einer vierjährigen beruflichen
-Ausbildung, die zum Teil im Unternehmen und zum Teil in einer
-berufsbildenden Einrichtung absolviert wird, sowie fünf Jahren
-Lehrausbildung oder Berufspraktikum, einschliesslich Privatausbildung, sowie einer höheren Fachprüfung. Das Bestehen dieser
-Prüfung berechtigt den Inhaber des Diploms, diesen Beruf als
-Selbständiger oder abhängig Beschäftigter auszuüben.»
-(b) Unter der Überschrift «2. Mester/Meister/Maître (schulische und berufliche Bildung, die zum ‹Meister› für die nicht unter Titel III Kapitel II
-dieser Richtlinien fallenden handwerklichen Tätigkeiten führt):
+–
+
+für die andern, zwei Jahre Fachausbildung.
+und weiteren Dienst auf See, der nach der International STCW
+Convention (International Convention on Standards of Training,
+Certfication and Watchkeeping for Seafarers, 1978) anerkannt ist.
+In Norwegen
+Ausbildung für:
+– Elektro-Automationsoffizier (Schiffselektriker), («elektro-automasjonstekniker/ skipselektriker»),
+welche eine Ausbildung von neun Jahren Primarschulunterricht gefolgt
+von einem zweijährigen Grundkurs, ergänzt durch ein Jahr Praxiserfahrung und Dienst auf See sowie ein Jahr Fachausbildung umfasst.»
+(ii) Unter dem Untertitel «(b) Seefischerei»:
+«In Island
+Ausbildung für:
+– Schiffskapitän («skipstjóri»),
+– Erster Steuermann («stýrimaður»),
+– Wachthabender Offizier («undirstýrimaður»),
+welche eine Ausbildung von neun oder zehn Jahren Primarschulunterricht gefolgt von zwei Jahren Dienst auf See, ergänzt durch zwei
+Jahre Fachausbildung und Dienst auf See sowie ein Jahr Fachausbildung umfasst, die mit einer Prüfung endet und die nach der Torremolinos Convention (1977) International Convention for the Safety of Fishing Vessels) anerkannt ist.»
+(iii) Unter dem Untertitel «(c) Personal mobiler Bohrinseln»
 «In Norwegen:
-– Berufsfachlehrer (yrkesfaglærer),
-Erforderlich ist eine Schul- und Ausbildungszeit von insgesamt 18
-bis 20 Jahren, die Folgendes umfasst: neun bis zehn Jahre Primarstufe und Sekundarstufe I, mindestens drei bis vier Jahre Lehre –
-alternativ dazu zwei Jahre berufsbildende Sekundarstufe II und
-zwei Jahre Lehre –, die mit einem Facharbeiter- oder Gesellenbrief
-abgeschlossen wird, sowie eine mindestens vierjährige entspre151
+Ausbildung für:
+– Plattformchef («plattformsjef»),
+– Chef Bereich Stabilität («stabilitetssjef»),
+– Kontrollraumoperateur («kontrollromoperator»),
+– Chef Bereich Technik («teknisk sjef»),
+– Assistent Bereich Technik («teknisk assistent»),
+welche eine Ausbildung von neun Jahren Primarschulunterricht, gefolgt
+von einem zweijährigen Grundkurs und ergänzt durch einen mindestens
+einjährigen Dienst «off-shore» und
+– für den Kontrollraumoperateur, ein Jahr Fachausbildung,
+– für die andern, zweieinhalb Jahre Fachausbildung.»
+(c) Unter dem Titel «4. Technischer Bereich» ist Folgendes einzufügen:
+«In Liechtenstein
+Ausbildung für:
+– Treuhänder («fiduciary expert»)
+Dauer, Niveau und Anforderungen:
+Die Ausbildung beruht auf einer neunjährigen obligatorischen Schulzeit
+und – ausser wenn ein Maturitätszeugnis erworben wurde – auf einer
+dreijährigen kaufmännischen Lehre mit Schulung der praktischen Fer151
 
 0.632.31
 
 Zolltarife
 
-chende Berufserfahrung, mindestens ein Jahr weitere fachtheoretische Ausbildung und einen einjährigen Ausbildungsgang in theoretischer und praktischer Erziehungswissenschaft.»
-(c) Unter der Überschrift «3. Schifffahrt»:
-(i) Unter der Überschrift «a) Schiffsführung»:
-«In Norwegen:
-– Schiffskoch (skipskokk),
-Erforderlich ist eine neunjährige Primarschulzeit, an die sich ein
-Grundausbildungsgang und eine mindestens dreijährige berufliche
-Fachausbildung einschliesslich einer mindestens dreimonatigen
-Seefahrtszeit anschliesst.»
-(ii) Unter der Überschrift «b) Hochseefischerei»:
-«In Island:
-– Kapitän der Handelsmarine (skipstjóri),
-– Erster Offizier (stýrimaður),
-– Wachoffizier (undirstýrimaður),
-Erforderlich ist eine neun- oder zehnjährige Primarschulzeit, an die
-sich ein zweijähriger Dienst auf See anschliesst, ergänzt durch eine
-zweijährige berufliche Fachausbildung, die durch eine Prüfung abgeschlossen wird; diese Ausbildungsgänge müssen im Rahmen des
-Übereinkommens von Torremolinos (Internationales Übereinkommen von 1977 über die Sicherheit von Fischereifahrzeugen)
-anerkannt sein.»
-(iii) Unter der neuen Überschrift «c) Personal mobiler Bohrinseln»:
-«In Norwegen:
-– Plattformleiter (plattformsjef),
-– Bereichsleiter Stabilität (stabilitetssjef),
-– Kontrollraumbediener (kontrollromoperatør),
-– technischer Leiter (teknisk sjef),
-– technischer Assistent (teknisk assistent),
-Erforderlich ist eine neunjährige Primarschulzeit, an die sich ein
-zweijähriger Grundausbildungsgang anschliesst, ergänzt durch einen mindestens einjährigen Dienst auf einer Bohrinsel und
-– im Falle des Kontrollraumbedieners durch eine einjährige berufliche Fachausbildung,
-– im Falle der anderen Berufe durch eine zweieinhalbjährige berufliche Fachausbildung.»
-(d) Unter der Überschrift «4. Technischer Bereich»:
-«In Liechtenstein:
-– Treuhänder
+–
+
+tigkeiten in einem Lehrbetrieb, während die erforderlichen theoretischen Berufskenntnisse sowie Allgemeinbildung in einer Berufsschule
+vermittelt werden; die Ausbildung wird abgeschlossen mit einem staatlichen Examen («Lehrabschlussprüfung»), deren erfolgreiches Bestehen
+zum eidgenössischen Fähigkeitszeugnis für kaufmännische Angestellte
+führt.
+Nach drei Jahren praktischer Erfahrung in einer Unternehmung kombiniert mit einer berufsbegleitenden Weiterbildung von vier Jahren Dauer
+kann mit der staatlichen Berufsprüfung der eidgenössische Fachausweis
+als Treuhänder erworben werden.
+In der Regel liegt die Gesamtdauer dieser Ausbildung zwischen 16 und
+19 Jahren.
+Vorschriften:
+Der Beruf ist durch die staatliche Gesetzgebung geregelt. Es ist jedem
+Kandidaten freigestellt, wie er sich auf die Berufsprüfung vorbereiten
+will (Berufsschulen, private Schulen, Fernunterricht),
+Wirtschaftsprüfer («auditing expert»)
 Dauer, Niveau und Anforderungen:
-Die Ausbildung erfolgt auf der Grundlage einer neunjährigen
-Pflichtschulzeit und – sofern nicht ein Reifezeugnis erworben wird
-– einer dreijährigen kaufmännischen Lehre mit Erwerb praktischer
-Fähigkeiten in einem Unternehmen, während der gleichzeitig das
-fachtheoretische Grundwissen und die Allgemeinbildung durch ei152
+Die Ausbildung beruht auf einer neunjährigen obligatorischen Schulzeit, gefolgt von einer dreijährigen kaufmännischen Lehre mit Schulung
+der praktischen Fertigkeiten in einem Lehrbetrieb, während die erforderlichen theoretischen Berufskenntnisse sowie Allgemeinbildung in
+einer Berufsschule vermittelt werden.
+Nach drei weiteren Jahren praktischer Erfahrung in einer Unternehmung und einer berufsbegleitenden Weiterbildung von fünf Jahren kann
+die staatliche Höhere Fachprüfung abgelegt werden, welche zum Diplom als Wirtschaftsprüfer führt.
+Die gesamte Dauer dieser Ausbildung liegt zwischen 17 und 18 Jahren.
+Kandidaten, welche ihre praktische Erfahrung im Ausland erworben
+haben, müssen lediglich den Nachweis eines zusätzlichen Jahres beruflicher Praxis in Liechtenstein erbringen.
+Vorschriften:
+Der Beruf ist durch die staatliche Gesetzgebung geregelt.»
+
+(II) Die in der Anpassung I aufgeführten Zusätze zu Anhang C gelten in Verbindung mit der in Anhang II zur Richtlinie 95/43/EG der Kommission enthaltenen
+Liste, so wie diese durch die Richtlinie 97/38//EG der Kommission revidiert wurde
+und so wie sie im Abkommen über den EWR und im Abkommen über die Freizügigkeit Schweiz–EG enthalten sind.
+(III) Die schweizerischen Listen, welche sich auf die Anhänge C und D der Richtlinie 92/51/EWG beziehen, werden im Rahmen der Anwendung des vorliegenden
+Abkommens erstellt werden.
+2a. 399 L 0042: Richtlinie 1999/42/EG des Europäischen Parlaments und des Rates
+vom 7. Juni 1999 über ein Verfahren zur Anerkennung der Befähigungsnachweise
+für die unter die Liberalisierungs- und Übergangsrichtlinien fallenden Berufstätig152
 
 Errichtung der EFTA. Übereink.
 
-–
-
 0.632.31
 
-ne Berufsschule vermittelt werden; die zwei miteinander kombinierten Ausbildungsbereiche werden durch eine staatliche Prüfung
-abgeschlossen (Staatliches Zeugnis über die Befähigung zum
-kaufmännischen Angestellten).
-Nach dreijähriger praktischer Erfahrung in einem Unternehmen in
-Verbindung mit einer zusätzlichen theoretischen Ausbildung von
-vier Jahren, die gleichzeitig erfolgen kann, kann das staatliche
-Diplom erworben werden, das zur Führung der obengenannten Berufsbezeichnung berechtigt.
-Die Gesamtdauer dieser Ausbildung liegt in der Regel zwischen 16
-und 19 Jahren.
-Regelungen:
-Der Beruf ist durch staatliche Rechtsvorschriften reglementiert.
-Jeder Anwärter kann frei wählen, wie er sich auf die Prüfung vorbereiten will (Berufsschulen, Privatschulen, Fernunterricht).
-Wirtschaftsprüfer
-Dauer, Niveau und Anforderungen:
-Die Ausbildung erfolgt auf der Grundlage einer neunjährigen
-Pflichtschulzeit, gefolgt von einer dreijährigen kaufmännischen
-Lehre mit dem Erwerb praktischer Fähigkeiten in einem Unternehmen, während der gleichzeitig das fachtheoretische Grundwissen und die Allgemeinbildung durch eine Berufsschule vermittelt
-werden.
-Nach weiterer dreijähriger praktischer Erfahrung in einem Unternehmen und einer zusätzlichen theoretischen Ausbildung von fünf
-Jahren, die gleichzeitig im Wege des Fernunterrichts erfolgen
-kann, kann das staatliche Diplom erworben werden, das zur Führung der obengenannten Berufsbezeichnung berechtigt.
-Die Gesamtdauer dieser Ausbildung liegt zwischen 17 und 18 Jahren. Anwärter, die ihre praktische Erfahrung im Ausland erworben
-haben, müssen in Liechtenstein nur noch ein weiteres Jahr beruflicher Tätigkeit nachweisen.
-Regelungen:
-Der Beruf ist durch staatliche Rechtsvorschriften reglementiert.
-
-In der Schweiz:
-– Bergführer mit eidg. Fachausweis, Guide de montagne avec brevet
-fédéral, guida alpina con attestato professionale federale
-Erforderlich ist eine Schul- und Ausbildungszeit von insgesamt
-mindestens 13 Jahren, einschliesslich einer mindestens neunjährigen allgemeinen Schulbildung und einer vierjährigen beruflichen
-Ausbildung unter Aufsicht eines qualifizierten Bergführers, einschliesslich Privatausbildung, sowie einer Berufsprüfung. Das Bestehen dieser Prüfung berechtigt den Inhaber des Fachausweises
-zur unabhängigen Ausübung dieses Berufes.
+keiten in Ergänzung der allgemeinen Regelung zur Anerkennung der Befähigungsnachweise (ABl. L 201 vom 31.7.1999, S. 77).
+Die Richtlinie gilt für die Zwecke dieses Übereinkommens mit folgenden Anpassungen:
+Artikel 1 Absatz 1 erhält folgende Fassung:
+Diese Richtlinie gilt für die Niederlassung der folgenden natürlichen Personen und
+Gesellschaften (im Folgenden «Begünstigte» genannt), die die in Anhang A aufgeführten Tätigkeiten ausüben wollen, sowie für die Erbringung von Dienstleistungen
+durch diese Personen und Gesellschaften:
+bezüglich der Erbringung von Dienstleistungen:
+Angehörige der EG-Mitgliedstaaten und der EFTA-Staaten, die im Europäischen
+Wirtschaftsraum ansässig sind;
+Gesellschaften, die nach dem Recht eines EG-Mitgliedstaates oder eines EFTAStaates gegründet wurden und ihren satzungsmässigen Sitz, ihre Hauptverwaltung
+oder ihre Hauptniederlassung im Europäischen Wirtschaftsraum haben; hat die
+Gesellschaft nur ihren satzungsmässigen Sitz im Europäischen Wirtschaftsraum, so
+muss ihre Geschäftstätigkeit eine echte und kontinuierliche Verbindung mit der
+Wirtschaft eines EG-Mitgliedstaates oder eines EFTA-Staates aufweisen; für diese
+Verbindung ist die Staatsangehörigkeit der Gesellschafter, Geschäftsführer, Aufsichtsratmitglieder und Kapitaleigner unerheblich;
+dies gilt unter der Bedingung, dass die Dienstleistung entweder von der Person, die
+sich hierzu vertraglich verpflichtet hat, persönlich erbracht wird oder von einer ihrer
+Agenturen oder Zweigniederlassungen im Europäischen Wirtschaftsraum;
+bezüglich der Niederlassung:
+Angehörige der EG-Mitgliedstaaten und der EFTA-Staaten und Gesellschaften, die
+nach dem Recht eines EG-Mitgliedstaates oder eines EFTA-Staates gegründet
+wurden und ihren satzungsmässigen Sitz, ihre Hauptverwaltung oder ihre Hauptniederlassung im Europäischen Wirtschaftsraum haben; dies gilt für die Niederlassung
+mit dem Ziel, in einem EG-Mitgliedstaat oder einem EFTA-Staat eine selbständige
+Erwerbstätigkeit auszuüben;
+Angehörige der EG-Mitgliedstaaten und der EFTA-Staaten, die in einem EGMitgliedstaat oder einem EFTA-Staat ansässig sind, und die genannten Gesellschaften; hat die Gesellschaft nur ihren satzungsmässigen Sitz im Europäischen Wirtschaftsraum, so muss ihre Geschäftstätigkeit eine echte und kontinuierliche Verbindung mit der Wirtschaft eines EG-Mitgliedstaates oder eines EFTA-Staates
+aufweisen; für diese Verbindung ist die Staatsangehörigkeit der Gesellschafter,
+Geschäftsführer, Aufsichtsratsmitglieder und Kapitaleigner unerheblich; dies gilt für
+die Gründung von Agenturen, Zweigniederlassungen oder Tochtergesellschaften in
+einem EG-Mitgliedstaat oder einem EFTA-Staat.
 
 153
 
@@ -7342,1884 +7356,8 @@ zur unabhängigen Ausübung dieses Berufes.
 
 Zolltarife
 
-–
-
-Schneesportlehrer mit eidg. Fachausweis, Professeur de sports de
-neige avec brevet fédéral, Maestro di sport sulla neve con attestato
-professionale federale
-Erforderlich ist eine Schul- und Ausbildungszeit von insgesamt
-mindestens 15 Jahren, einschliesslich einer mindestens neunjährigen allgemeinen Schulbildung und einer vierjährigen beruflichen
-Ausbildung, die zum Teil im Unternehmen und zum Teil an einer
-berufsbildenden Einrichtung absolviert wird, bzw. eine vierjährige
-Berufserfahrung sowie eine zweijährige Lehrausbildung und eine
-Berufsprüfung. Das Bestehen dieser Prüfung berechtigt den Inhaber des Fachausweises zur unabhängigen Ausübung dieses Berufes.»
-
-(D) In Anhang V «Anerkennung auf der Grundlage der Koordinierung der Mindestanforderungen an die Ausbildung» wird Folgendes eingefügt:
-(a) Unter der Überschrift «V.1. ARZT»:
-(i) Unter der Überschrift «5.1.1. Ausbildungsnachweise für die ärztliche Grundausbildung»:
-Land
-
-Ausbildungsnachweis
-
-Ausstellende Stelle
-
-Zusätzliche
-Bescheinigung
-
-Island
-
-Embættispróf í læknisfræði,
-candidatus medicinae (cand.
-med.)
-
-Háskóli Íslands
-
-Vottorð um viðbótar- 1. Januar
-nám (kandidatsár)
-1994
-útgefið af Landlækni
-
-Liechtenstein
-
-Diplome, Prüfungszeugnisse Autorités
-und sonstige Befähigungscompétentes
-nachweise, die in einem
-anderen Staat ausgestellt
-wurden, für den diese
-Richtlinie gilt, und die in
-diesem Anhang aufgeführt
-sind
-
-Norwegen Vitnemål for fullført grad
-candidata/candidatus
-medicinae, verkürzte Form:
-cand.med.
-
-Medisinsk
-universitetsfakultet
-
-Schweiz
-
-Département
-fédéral
-de l’intérieur
-Eidgenössisches
-Departement
-des Innern
-Dipartimento
-federale
-dell’interno
-
-Diplôme fédéral
-de médecin
-Eidgenössisches
-Arztdiplom
-Diploma federale
-di medico
-
-Stichtag
-
-Certificat de stage
-1. Mai
-délivré par les autori- 1995
-tés compétentes
-
-Bekreftelse på prak- 1. Januar
-tisk tjeneste som lege 1994
-utstedt av kompetent
-offentlig myndighet
-1. Juni
-2002
-
-(ii) Unter der Überschrift «5.1.2. Ausbildungsnachweise für den Facharzt»:
-
-154
-
-0.632.31
-
-Errichtung der EFTA. Übereink.
-
-Land
-
-Ausbildungsnachweis
-
-Ausstellende Stelle
-
-Stichtag
-
-Island
-
-Sérfræðileyfi
-
-Landlæknir
-
-1. Januar
-1994
-
-Liechtenstein
-
-Diplome, Prüfungszeugnisse
-Autorités compétentes
-und sonstige Befähigungsnachweise, die in einem anderen Staat
-ausgestellt wurden, für den diese
-Richtlinie gilt, und die in diesem
-Anhang aufgeführt sind
-
-1. Mai
-1995
-
-Norwegen Spesialistgodkjenning
-
-Den norske lægeforening
-
-1. Januar
-1994
-
-Schweiz
-
-Eidgenössisches Departement
-des Innern und Verbindung der
-Schweizer Ärztinnen und Ärzte
-Département fédéral de l’intérieur
-et Fédération des médecins suisses
-Dipartimento federale dell’interno
-e Federazione dei medici svizzeri
-
-1. Juni
-2002
-
-Diplom als Facharzt
-Diplôme de médecin spécialiste
-Diploma di medico specialista
-
-(iii) Unter der Überschrift «5.1.3. Bezeichnungen der fachärztlichen
-Weiterbildungen»:
-Anästhesiologie
-Mindestdauer der fachärztlichen
-Weiterbildung:
-3 Jahre
-
-Chirurgie
-Mindestdauer der fachärztlichen
-Weiterbildung:
-5 Jahre
-
-Bezeichnung
-
-Bezeichnung
-
-Island
-
-Svæfinga- og
-gjörgæslulæknisfræði
-
-Skurðlækningar
-
-Liechtenstein
-
-Anästhesiologie
-
-Chirurgie
-
-Norwegen
-
-Anestesiologi
-
-Generell kirurgi
-
-Schweiz
-
-Anästhesiologie
-Anesthésiologie
-Anestesiologia
-
-Chirurgie
-Chirurgie
-Chirurgia
-
-Land
-
-Neurochirurgie
-Mindestdauer der fachärztlichen
-Weiterbildung:
-5 Jahre
-
-Geburtshilfe und Frauenheilkunde
-Mindestdauer der fachärztlichen
-Weiterbildung:
-4 Jahre
-
-Bezeichnung
-
-Bezeichnung
-
-Island
-
-Taugaskurðlækningar
-
-Fæðingar- og kvenlækningar
-
-Liechtenstein
-
-Neurochirurgie
-
-Gynäkologie und Geburtshilfe
-
-Norwegen
-
-Nevrokirurgi
-
-Fødselshjelp og kvinnesykdommer
-
-Land
-
-155
-
-0.632.31
-
-Zolltarife
-
-Schweiz
-
-Neurochirurgie
-Neurochirurgie
-Neurochirurgia
-
-Gynäkologie und Geburtshilfe
-Gynécologie et obstétrique
-Ginecologia e ostetricia
-
-Land
-
-Allgemeine (innere) Medizin
-Mindestdauer der fachärztlichen
-Weiterbildung:
-5 Jahre
-
-Augenheilkunde
-Mindestdauer der fachärztlichen
-Weiterbildung:
-3 Jahre
-
-Bezeichnung
-
-Bezeichnung
-
-Island
-
-Lyflækningar
-
-Augnlækningar
-
-Liechtenstein
-
-Innere Medizin
-
-Augenheilkunde
-
-Norwegen
-
-Indremedisin
-
-Øyesykdommer
-
-Schweiz
-
-Innere Medizin
-Médecine interne
-Medicina interna
-
-Ophthalmologie
-Ophtalmologie
-Oftalmologia
-
-Land
-
-Hals-Nasen-Ohren-Heilkunde
-Mindestdauer der fachärztlichen
-Weiterbildung:
-3 Jahre
-
-Kinderheilkunde
-Mindestdauer der fachärztlichen
-Weiterbildung:
-4 Jahre
-
-Bezeichnung
-
-Bezeichnung
-
-Island
-
-Háls-, nef- og eyrnalækningar
-
-Barnalækningar
-
-Liechtenstein
-
-Hals-, Nasen- und Ohrenkrankheiten
-
-Kinderheilkunde
-
-Norwegen
-
-Øre-nese-halssykdommer
-
-Barnesykdommer
-
-Schweiz
-
-Oto-Rhino-Laryngologie
-Oto-rhino-laryngologie
-Otorinolaringoiatria
-
-Kinder- und Jugendmedizin
-Pédiatrie
-Pediatria
-
-Land
-
-Lungen- und Bronchialheilkunde
-Mindestdauer der fachärztlichen
-Weiterbildung:
-4 Jahre
-
-Urologie
-Mindestdauer der fachärztlichen
-Weiterbildung:
-5 Jahre
-
-Bezeichnung
-
-Bezeichnung
-
-Island
-
-Lungnalækningar
-
-Þvagfæraskurðlækningar
-
-Liechtenstein
-
-Pneumologie
-
-Urologie
-
-Norwegen
-
-Lungesykdommer
-
-Urologi
-
-Schweiz
-
-Pneumologie
-Pneumologie
-Pneumologia
-
-Urologie
-Urologie
-Urologia
-
-156
-
-0.632.31
-
-Errichtung der EFTA. Übereink.
-
-Orthopädie
-Mindestdauer der fachärztlichen
-Weiterbildung:
-5 Jahre
-
-Pathologie
-Mindestdauer der fachärztlichen
-Weiterbildung:
-4 Jahre
-
-Bezeichnung
-
-Bezeichnung
-
-Island
-
-Bæklunarskurðlækningar
-
-Vefjameinafræði
-
-Liechtenstein
-
-Orthopädische Chirurgie
-
-Pathologie
-
-Norwegen
-
-Ortopedisk kirurgi
-
-Patologi
-
-Schweiz
-
-Orthopädische Chirurgie und Trau- Pathologie
-matologie des Bewegungsapparates Pathologie
-Chirurgie orthopédique et traumato- Patologia
-logie de l’appareil locomoteur
-Chirurgia ortopedica e traumatologia
-del sistema motorio
-
-Land
-
-Neurologie
-Mindestdauer der fachärztlichen
-Weiterbildung:
-4 Jahre
-
-Psychiatrie
-Mindestdauer der fachärztlichen
-Weiterbildung:
-4 Jahre
-
-Bezeichnung
-
-Bezeichnung
-
-Island
-
-Taugalækningar
-
-Geðlækningar
-
-Liechtenstein
-
-Neurologie
-
-Psychiatrie und Psychotherapie
-
-Norwegen
-
-Nevrologi
-
-Psykiatri
-
-Schweiz
-
-Neurologie
-Neurologie
-Neurologia
-
-Psychiatrie und Psychotherapie
-Psychiatrie et psychothérapie
-Psichiatria e psicoterapia
-
-Land
-
-Diagnostische Radiologie
-Mindestdauer der fachärztlichen
-Weiterbildung:
-4 Jahre
-
-Strahlentherapie
-Mindestdauer der fachärztlichen
-Weiterbildung:
-4 Jahre
-
-Bezeichnung
-
-Bezeichnung
-
-Land
-
-Island
-
-Geislagreining
-
-Liechtenstein
-
-Medizinische Radiologie/
-Radiodiagnostik
-
-Norwegen
-
-Radiologi
-
-Schweiz
-
-Radiologie
-Radiologie
-Radiologia
-
-Medizinische Radiologie/
-Radio-Onkologie
-
-Radio-Onkologie/Strahlentherapie
-Radio-oncologie/radiothérapie
-Radio-oncologia/radioterapia
-
-157
-
-0.632.31
-
-Land
-
-Zolltarife
-
-Plastische Chirurgie
-Mindestdauer der fachärztlichen
-Weiterbildung:
-5 Jahre
-
-Klinische Biologie
-Mindestdauer der fachärztlichen
-Weiterbildung:
-4 Jahre
-
-Bezeichnung
-
-Bezeichnung
-
-Island
-
-Lýtalækningar
-
-Húð- og kynsjúkdómalækningar
-
-Liechtenstein
-
-Plastische- und Wiederherstellungs- Dermatologie und Venereologie
-chirurgie
-
-Norwegen
-
-Plastikkirurgi
-
-Hud- og veneriske sykdommer
-
-Schweiz
-
-Plastische, Rekonstruktive und
-Ästhetische Chirurgie
-Chirurgie plastique, reconstructive
-et esthétique
-Chirurgia plastica, ricostruttiva ed
-estetica
-
-Dermatologie und Venerologie
-Dermatologie et vénéréologie
-Dermatologia e venerologia
-
-Land
-
-Mikrobiologie und
-Infektionsepidemiologie
-Mindestdauer der fachärztlichen
-Weiterbildung:
-4 Jahre
-
-Medizinische und chemische
-Labordiagnostik
-Mindestdauer der fachärztlichen
-Weiterbildung:
-4 Jahre
-
-Bezeichnung
-
-Bezeichnung
-
-Sýklafræði
-
-Klínísk lífefnafræði
-
-Medisinsk mikrobiologi
-
-Klinisk kjemi
-
-Immunologie
-Mindestdauer der fachärztlichen
-Weiterbildung:
-4 Jahre
-
-Thoraxchirurgie
-Mindestdauer der fachärztlichen
-Weiterbildung:
-5 Jahre
-
-Bezeichnung
-
-Bezeichnung
-
-Island
-
-Ónæmisfræði
-
-Brjóstholsskurðlækningar
-
-Liechtenstein
-
-Allergologie und klinische
-Immunologie
-
-Herz- und thorakale Gefässchirurgie
-
-Norwegen
-
-Immunologi og transfusjonsmedisin
-
-Thoraxkirurgi
-
-Island
-Liechtenstein
-Norwegen
-Schweiz
-Land
-
-Schweiz
-
-158
-
-Herz- und thorakale Gefässchirurgie
-Chirurgie cardiaque et vasculaire
-thoracique
-Chirurgia del cuore e dei vasi
-toracici
-
-0.632.31
-
-Errichtung der EFTA. Übereink.
-
-Kinderchirurgie
-Mindestdauer der fachärztlichen
-Weiterbildung:
-4 Jahre
-
-Gefässchirurgie
-Mindestdauer der fachärztlichen
-Weiterbildung:
-5 Jahre
-
-Bezeichnung
-
-Bezeichnung
-
-Island
-
-Barnaskurðlækningar
-
-Æðaskurðlækningar
-
-Liechtenstein
-
-Kinderchirurgie
-
-Norwegen
-
-Barnekirurgi
-
-Schweiz
-
-Kinderchirurgie
-Chirurgie pédiatrique
-Chirurgia pediatrica
-
-Land
-
-Kardiologie
-Mindestdauer der fachärztlichen
-Weiterbildung:
-4 Jahre
-
-Gastroenterologie
-Mindestdauer der fachärztlichen
-Weiterbildung:
-4 Jahre
-
-Bezeichnung
-
-Bezeichnung
-
-Island
-
-Hjartalækningar
-
-Meltingarlækningar
-
-Liechtenstein
-
-Kardiologie
-
-Gastroenterologie
-
-Norwegen
-
-Hjertesykdommer
-
-Fordøyelsessykdommer
-
-Schweiz
-
-Kardiologie
-Cardiologie
-Cardiologia
-
-Gastroenterologie
-Gastroentérologie
-Gastroenterologia
-
-Land
-
-Rheumatologie
-Mindestdauer der fachärztlichen
-Weiterbildung:
-4 Jahre
-
-Allgemeine Hämatologie
-Mindestdauer der fachärztlichen
-Weiterbildung:
-3 Jahre
-
-Bezeichnung
-
-Bezeichnung
-
-Island
-
-Gigtarlækningar
-
-Blóðmeinafræði
-
-Liechtenstein
-
-Rheumatologie
-
-Hämatologie
-
-Norwegen
-
-Revmatologi
-
-Blodsykdommer
-
-Schweiz
-
-Rheumatologie
-Rhumatologie
-Reumatologia
-
-Hämatologie
-Hématologie
-Ematologia
-
-Land
-
-Karkirurgi
-
-159
-
-0.632.31
-
-Land
-
-Zolltarife
-
-Endokrinologie
-Mindestdauer der fachärztlichen
-Weiterbildung:
-3 Jahre
-
-Physiotherapie
-Mindestdauer der fachärztlichen
-Weiterbildung:
-3 Jahre
-
-Bezeichnung
-
-Bezeichnung
-
-Island
-
-Efnaskipta- og innkirtlalækningar
-
-Orku- og endurhæfingarlækningar
-
-Liechtenstein
-
-Endokrinologie-Diabetologie
-
-Physikalische Medizin und
-Rehabilitation
-
-Norwegen
-
-Endokrinologi
-
-Fysikalsk medisin og rehabilitering
-
-Schweiz
-
-Endokrinologie-Diabetologie
-Endocrinologie-diabétologie
-Endocrinologia-diabetologia
-
-Physikalische Medizin und
-Rehabilitation
-Médecine physique et réadaptation
-Medicina fisica e riabilitazione
-
-Land
-
-Tropenmedizin
-Mindestdauer der fachärztlichen
-Weiterbildung:
-4 Jahre
-
-Kinder- und Jugendpsychiatrie
-Mindestdauer der fachärztlichen
-Weiterbildung:
-4 Jahre
-
-Bezeichnung
-
-Bezeichnung
-
-Island
-Liechtenstein
-
-Barna- og unglingageðlækningar
-Tropenmedizin
-
-Norwegen
-
-Kinder- und Jugendpsychiatrie und
--psychotherapie
-Barne- og ungdomspsykiatri
-
-Schweiz
-
-Tropen- und Reisemedizin
-Kinder- und Jugendpsychiatrie und
-Médecine tropicale et médecine des -psychotherapie
-voyages
-Psychiatrie et psychothérapie
-Medicina tropicale e medicina di
-d’enfants et d’adolescents
-viaggio
-Psichiatria e psicoterapia infantile e
-dell’adolescenza
-
-Land
-
-Geriatrie
-Mindestdauer der fachärztlichen
-Weiterbildung:
-4 Jahre
-
-Nierenkrankheiten
-Mindestdauer der fachärztlichen
-Weiterbildung:
-4 Jahre
-
-Bezeichnung
-
-Bezeichnung
-
-Island
-
-Öldrunarlækningar
-
-Nýrnalækningar
-
-Liechtenstein
-
-Geriatrie
-
-Nephrologie
-
-Norwegen
-
-Geriatri
-
-Nyresykdommer
-
-Schweiz
-
-160
-
-Nephrologie
-Néphrologie
-Nefralogia
-
-0.632.31
-
-Errichtung der EFTA. Übereink.
-
-Mindestdauer der fachärztlichen
-Weiterbildung:
-4 Jahre
-
-Öffentliches Gesundheitswesen und
-Sozialmedizin
-Mindestdauer der fachärztlichen
-Weiterbildung:
-4 Jahre
-
-Bezeichnung
-
-Bezeichnung
-
-Island
-
-Smitsjúkdómar
-
-Félagslækningar
-
-Liechtenstein
-
-Infektiologie
-
-Prävention und Gesundheitswesen
-
-Norwegen
-
-Infeksjonssykdommer
-
-Samfunnsmedisin
-
-Schweiz
-
-Infektiologie
-Infectiologie
-Malattie infettive
-
-Prävention und Gesundheitswesen
-Prévention et santé publique
-Prevenzione e salute pubblica
-
-Land
-
-Pharmakologie
-Mindestdauer der fachärztlichen
-Weiterbildung:
-4 Jahre
-
-Arbeitsmedizin
-Mindestdauer der fachärztlichen
-Weiterbildung:
-4 Jahre
-
-Bezeichnung
-
-Bezeichnung
-
-Island
-
-Lyfjafræði
-
-Atvinnulækningar
-
-Liechtenstein
-
-Klinische Pharmakologie und
-Toxikologie
-
-Arbeitsmedizin
-
-Norwegen
-
-Klinisk farmakologi
-
-Arbeidsmedisin
-
-Schweiz
-
-Klinische Pharmakologie und
-Toxikologie
-Pharmacologie et toxicologie
-cliniques
-Farmacologia e tossicologia
-cliniche
-
-Arbeitsmedizin
-Médecine du travail
-Medicina del lavoro
-
-Land
-
-Allergologie
-Mindestdauer der fachärztlichen
-Weiterbildung:
-3 Jahre
-
-Nuklearmedizin
-Mindestdauer der fachärztlichen
-Weiterbildung:
-4 Jahre
-
-Bezeichnung
-
-Bezeichnung
-
-Island
-
-Ofnæmislækningar
-
-Ísótópagreining
-
-Liechtenstein
-
-Allergologie und klinische Immuno- Nuklearmedizin
-logie
-
-Land
-
-Norwegen
-
-Ansteckende Krankheiten
-
-Nukleærmedisin
-
-161
-
-0.632.31
-
-Zolltarife
-
-Schweiz
-
-Allergologie und klinische
-Nuklearmedizin
-Immunologie
-Médecine nucléaire
-Allergologie et immunologie
-Medicina nucleare
-clinique
-Allergologia e immunologia clinica
-
-Land
-
-Klinische Neurophysiologie
-
-Island
-
-Mindestdauer der fachärztlichen
-Weiterbildung:
-4 Jahre
-
-Zahn-, Mund-, Kiefer- und Gesichtschirurgie
-(Grundausbildung des Arztes und des
-Zahnarztes)
-Mindestdauer der fachärztlichen
-Weiterbildung:
-4 Jahre
-
-Bezeichnung
-
-Bezeichnung
-
-Klínísk taugalífeðlisfræði
-
-Liechtenstein
-Norwegen
-
-Kiefer- und Gesichtschirurgie
-Klinisk nevrofysiologi
-
-Schweiz
-
-Kjevekirurgi og munnhulesykdommer
-Mund-, Kiefer- und Gesichtschirurgie
-Chirurgie orale et maxillo-faciale
-Chirurgia oro-maxillo-facciale
-
-(iv) Unter der Überschrift «5.1.4. Ausbildungsnachweise für den Allgemeinmediziner»:
-Land
-
-Ausbildungsnachweis
-
-Berufsbezeichnung
-
-Stichtag
-
-Island
-
-Almennt heimilislækningaleyfi
-(Evrópulækningaleyfi)
-
-Almennur heimilislæknir
-(Evrópulæknir)
-
-31. Dezember 1994
-
-Norwegen
-
-Bevis for kompetanse som
-allmennpraktiserende lege
-
-Allmennpraktiserende lege
-
-31. Dezember 1994
-
-Schweiz
-
-Diplôme de médecin praticien
-Diplom als praktischer
-Arzt/praktische Ärztin
-Diploma di medico generico
-
-Médecin praticien
-Praktischer Arzt
-
-1. Juni 2002
-
-Liechtenstein
-
-162
-
-Medico generico
-
-0.632.31
-
-Errichtung der EFTA. Übereink.
-
-(b) Unter der Überschrift «5.2.2 Ausbildungsnachweise für die Krankenschwester und den Krankenpfleger, die für die allgemeine Pflege verantwortlich sind, unter der Überschrift «V.2 Krankenschwester und
-Krankenpfleger, die für die allgemeine Pflege verantwortlich sind»:
-Land
-
-Ausbildungsnachweis
-
-Ausstellende Stelle
-
-Berufsbezeichnung
-
-Stichtag
-
-Island
-
-1. B.Sc. í hjúkrunarfræði
-2. B.Sc. í hjúkrunarfræði
-3. Hjúkrunarpróf
-
-1. Háskóli Íslands
-
-Hjúkrunarfræðingur
-
-1. Januar
-1994
-
-Krankenschwester –
-Krankenpfleger
-
-1. Mai
-1995
-
-Sykepleier
-
-1. Januar
-1994
-
-Liechtenstein
-
-3. Hjúkrunarskóli
-Íslands
-
-Diplome, PrüfungsZuständige Behörden
-zeugnisse und sonstige
-Befähigungsnachweise,
-die in einem anderen
-Staat ausgestellt wurden, für den diese
-Richtlinie gilt, und die
-in diesem Anhang
-aufgeführt sind
-
-Norwegen Vitnemål for bestått
-sykepleier-utdanning
-Schweiz
-
-2. Háskólinn á Akureyri
-
-Høgskole
-
-1. Diplomierte Pflege- Schulen, die staatlich Pflegefachfrau,
-1. Juni
-fachfrau, diplomier- anerkannte Bildungs- Pflegefachmann
-2002
-ter Pflegefachmann gänge durchführen
-Infirmière diplômée Ecoles qui proposent
-Infirmière, infirmier
-et infirmier diplômé des filières de formation reconnues par
-l’État
-Scuole che propongono Infermiera, infermiere
-Infermiera diplomata e infermiere dei cicli di formazione
-riconosciuti dallo Stato
-diplomato
-2. Bachelor of Science Schulen, die staatlich Pflegefachfrau,
-30. Sepin Pflege
-anerkannte Bildungs- Pflegefachmann
-tember
-gänge durchführen
-2011
-Infirmière, infirmier
-Ecoles qui proposent
-des filières de formation
-reconnues par l’Etat
-Scuole che propongono Infermiera, infermiere
-dei cicli di formazione
-riconosciuti dallo Stato
-
-163
-
-0.632.31
-
-Zolltarife
-
-(c) Unter der Überschrift «V.3. Zahnarzt»:
-(i) Unter der Überschrift «5.3.2. Ausbildungsnachweise des Zahnarztes (Grundausbildung)»
-Land
-
-Ausbildungsnachweis
-
-Ausstellende
-Stelle
-
-Island
-
-Próf frá
-tannlæknadeild
-Háskóla Ísland
-
-Tannlæknadeild
-Háskóla Íslands
-
-Liechtenstein
-
-Zuständige
-Diplome, Prüfungszeugnisse Behörden
-und sonstige
-Befähigungsnachweise, die in
-einem anderen
-Staat ausgestellt
-wurden, für den
-diese Richtlinie
-gilt, und die in
-diesem Anhang
-aufgeführt sind
-
-Norwegen Vitnemål for
-fullført grad
-candidata/candidatus
-odontologiae,
-Kurzform:
-cand.odont.
-Schweiz
-
-164
-
-Odontologisk
-universitetsfakultet
-
-EidgenösEidgenössisches
-sisches Zahnarzt- Departement des
-diplom
-Innern
-Diplôme fédéral Département
-de médecinfédéral de
-dentiste
-l’intérieur
-Diploma federale Dipartimento
-di medicofederale
-dentista
-dell’interno
-
-Zusätzliche
-Bescheinigung
-
-Berufsbezeichnung
-
-Stichtag
-
-Tannlæknir
-
-1. Januar
-1994
-
-Bescheinigung Zahnarzt
-über eine abgeschlossene
-praktische
-Ausbildung,
-ausgestellt von
-den zuständigen
-Behörden
-
-1. Mai
-1995
-
-Tannlege
-
-1. Januar
-1994
-
-Zahnarzt
-
-1. Juni
-2002
-
-Médecindentiste
-Medicodentista
-
-0.632.31
-
-Errichtung der EFTA. Übereink.
-
-(ii) Unter der Überschrift «5.3.3. Ausbildungsnachweise der Fachzahnärzte»:
-Kieferorthopädie
-Land
-
-Ausbildungsnachweis
-
-Ausstellende Stelle
-
-Stichtag
-
-Norwegen
-
-Bevis for gjennomgått spesialistutdanning i kjeveortopedi
-
-Odontologisk universitetsfakultet
-
-1. Januar
-1994
-
-Schweiz
-
-Diplom für Kieferorthopädie
-
-Eidgenössisches Departement
-des Innern und Schweizerische
-Zahnärzte-Gesellschaft
-Département fédéral
-de l’intérieur et Société Suisse
-d’Odontostomatologie
-Dipartimento federale
-dell’interno e Società Svizzera
-di Odontologia e Stomatologia
-
-1. Juni 2002
-
-Ausbildungsnachweis
-
-Ausstellende Stelle
-
-Stichtag
-
-Norwegen
-
-Bevis for gjennomgått spesialistutdanning i oralkirurgi
-
-Odontologisk universitetsfakultet
-
-1. Januar
-1994
-
-Schweiz
-
-Diplom für Oralchirurgie
-
-Eidgenössisches Departement
-des Innern und Schweizerische
-Zahnärzte-Gesellschaft
-Département fédéral
-de l’intérieur et Société Suisse
-d’Odonto-stomatologie
-Dipartimento federale
-dell’interno e Società Svizzera
-di Odontologia e Stomatologia
-
-30. April
-2004
-
-Island
-Liechtenstein
-
-Diplôme fédéral
-d’orthodontiste
-Diploma di ortodontista
-
-Oralchirurgie/Mundchirurgie
-Land
-
-Island
-Liechtenstein
-
-Diplôme fédéral
-de chirurgie orale
-Diploma di chirurgia orale
-
-165
-
-0.632.31
-
-Zolltarife
-
-(d) Unter der Überschrift «5.4.2. Ausbildungsnachweise für den Tierarzt»,
-unter der Überschrift «V.4. Tierarzt»:
-Land
-
-Ausbildungsnachweis
-
-Ausstellende Stelle
-
-Zusätzliche
-Bescheinigung
-
-Stichtag
-
-Island
-
-Diplome, PrüfungsZuständige
-zeugnisse und sonstige Behörden
-Befähigungsnachweise,
-die in einem anderen
-Staat ausgestellt wurden, für den diese
-Richtlinie gilt, und die
-in diesem Anhang
-aufgeführt sind
-
-1. Januar
-Bescheinigung über
-eine abgeschlossene 1994
-praktische Ausbildung,
-ausgestellt von den
-zuständigen Behörden
-
-Liechtenstein
-
-Zuständige
-Diplome, Prüfungszeugnisse und sonstige Behörden
-Befähigungsnachweise,
-die in einem anderen
-Staat ausgestellt wurden, für den diese
-Richtlinie gilt, und die
-in diesem Anhang
-aufgeführt sind
-
-1. Mai
-Bescheinigung über
-eine abgeschlossene 1995
-praktische Ausbildung,
-ausgestellt von den
-zuständigen Behörden
-
-Norwegen Vitnemål for fullført
-Norges veterinærgrad candidata/candida- høgskole
-tus medicinae veterinariae, verkürzte Form:
-cand. med. vet.
-
-1. Januar
-1994
-
-Schweiz
-
-1. Juni
-2002
-
-Eidgenössisches
-Tierarztdiplom
-Diplôme fédéral
-de vétérinaire
-Diploma federale
-di veterinario
-
-166
-
-Eidgenössisches
-Departement
-des Innern
-Département fédéral
-de l’intérieur
-Dipartimento federale
-dell’interno
-
-0.632.31
-
-Errichtung der EFTA. Übereink.
-
-(e) Unter der Überschrift «5.5.2. Ausbildungsnachweise für die Hebamme», unter der Überschrift «V.5. Hebamme»:
-Land
-
-Ausbildungsnachweis
-
-Ausstellende Stelle
-
-Berufsbezeichnung
-
-Stichtag
-
-Island
-
-1. Embættispróf í
-ljósmóðurfræði
-2. Próf í
-ljósmæðrafræðum
-
-1. Háskóli Íslands
-
-Ljósmóðir
-
-1. Januar
-1994
-
-Hebamme
-
-1. Mai
-1995
-
-Liechtenstein
-
-2. Ljósmæðraskóli
-Íslands
-
-Diplome, PrüfungsZuständige Behörden
-zeugnisse und sonstige
-Befähigungsnachweise,
-die in einem anderen
-Staat ausgestellt wurden, für den diese
-Richtlinie gilt, und die
-in diesem Anhang
-aufgeführt sind
-
-Norwegen Vitnemål for bestått
-jordmorutdanning
-
-Høgskole
-
-Jordmor
-
-1. Januar
-1994
-
-Schweiz
-
-Schulen, die staatlich
-anerkannte Bildungsgänge durchführen
-Ecoles qui proposent des filières de
-formation reconnues
-par l’État
-Scuole che propongono dei cicli di
-formazione
-riconosciuti dallo
-Stato
-
-Hebamme
-
-1. Juni
-2002
-
-Diplomierte
-Hebamme
-Sage-femme
-diplômée
-Levatrice diplomata
-
-Sage-femme
-
-Levatrice
-
-167
-
-0.632.31
-
-Zolltarife
-
-(f) Unter der Überschrift «5.6.2. Ausbildungsnachweise für den Apotheker», unter der Überschrift «V.6. Apotheker»:
-Land
-
-Ausbildungsnachweis
-
-Ausstellende Stelle
-
-Island
-
-Próf í lyfjafræði
-
-Háskóli Íslands
-
-Liechtenstein
-
-Zuständige Behörden
-Diplome, Prüfungszeugnisse und sonstige
-Befähigungsnachweise,
-die in einem anderen
-Staat ausgestellt wurden, für den diese
-Richtlinie gilt, und die
-in diesem Anhang
-aufgeführt sind
-
-Universitetsfakultet
-Norwegen Vitnemål for fullført
-grad candidata/candidatus pharmaciae, Kurzform: cand.pharm.
-Schweiz
-
-Eidgenössisches Apothekerdiplom
-Diplôme fédéral de
-pharmacien
-Diploma federale di
-farmacista
-
-Eidgenössisches Departement des Innern
-Département fédéral
-de l’intérieur
-Dipartimento federale
-dell’interno
-
-Zusätzliche Bescheinigung Stichtag
-
-1. Januar
-1994
-Bescheinigung über
-1. Mai
-eine abgeschlossene 1995
-praktische Ausbildung,
-ausgestellt von den
-zuständigen Behörden
-
-1. Januar
-1994
-
-1. Juni
-2002
-
-(g) Unter der Überschrift «5.7.1. Nach Artikel 46 anerkannte Ausbildungsnachweise für den Architekten»:, unter der Überschrift «V.7. Architekt»:
-Land
-
-Ausbildungsnachweis
-
-Island
-
-Diplome, PrüfungsZuständige Behörden
-zeugnisse und sonstige
-Befähigungsnachweise,
-die in einem anderen
-Staat ausgestellt wurden,
-für den diese Richtlinie
-gilt, und die in diesem
-Anhang aufgeführt sind
-
-168
-
-Ausstellende Stelle
-
-Zusätzliche Bescheinigung Stichtag
-
-Bescheinigung über
-eine abgeschlossene
-praktische Ausbildung,
-ausgestellt von den
-zuständigen Behörden
-
-0.632.31
-
-Errichtung der EFTA. Übereink.
-
-Land
-
-Ausbildungsnachweis
-
-Liechtenstein
-
-Fachhochschule LiechDipl.-Arch. FH
-Für Architekturstudien- tenstein
-kurse, die im akademischen Jahr 1999/2000
-aufgenommen wurden,
-einschliesslich für Studenten, die das Studienprogramm Model B bis
-zum akademischen Jahr
-2000/2001 belegten, vorausgesetzt dass sie sich
-im akademischen Jahr
-2001/2002 einer zusätzlichen und kompensatorischen Ausbildung
-unterzogen.
-– Master of Science in Hochschule LiechtenArchitecture
-stein
-(MScArch)
-
-Norwegen – Sivilarkitekt
-
-– Master i arkitektur
-
-Schweiz
-
-Ausstellende Stelle
-
-Zusätzliche Bescheinigung Stichtag
-
-1. Norges teknisknaturvitenskaplige universitet (NTNU);
-2. Arkitektur- og
-designhøgskolen i
-Oslo (AHO) (avant le
-29 octobre 2004 Arkitekthøgskolen i Oslo);
-3. Bergen Arkitekt
-Skole (BAS)
-1. Norges teknisknaturvitenskaplige universitet (NTNU);
-2. Arkitektur- og
-designhøgskolen i
-Oslo (AHO) (avant le
-29 octobre 2004 Arkitekthøgskolen i Oslo);
-3. Bergen ArkitektSkole
-(BAS)
-
-Diploma di architettura Accademia di Archi(Arch. Dipl. USI)
-tettura dell’Università
-della Svizzera Italiana
-Master of Arts
-Haute école spécialisée –
-BFH/HES-SO en archi- de Suisse occidentale
-tecture, Master of Arts (HES-SO), en collaboraBFH/HES-SO in Archi- tion avec la Haute école
-tecture
-spécialisée bernoise
-(Berner Fachhochschule
-BFH)
-
-1999/
-2000
-
-2002/
-2003
-1997/
-1998
-
-1999/
-2000
-1998/
-1999
-
-2001/
-2002
-1996–
-1997
-2007–
-2008
-
-169
-
-0.632.31
-
-Land
-
-Zolltarife
-
-Ausbildungsnachweis
-
-Ausstellende Stelle
-
-Zusätzliche Bescheinigung Stichtag
-
-Master of Arts BFH/
-Haute école spécialisée
-HES-SO in Architekde Suisse occidentale
-tur, Master of Arts
-(HES-SO) en collaboraBFH/HES-SO in Archi- tion avec la Haute école
-tecture
-spécialisée bernoise
-(Berner Fachhochschule
-BFH)
-Master of Arts FHNW in Fachhochschule Nord- –
-Architektur
-westschweiz FHNW
-Master of Arts FHZ in Fachhochschule Zentral- –
-Architektur
-schweiz (FHZ)
-Master of Arts ZFH in Zürcher Fachhochschule –
-Architektur
-(ZFH), Zürcher Hochschule für Angewandte
-Wissenschaften
-(ZHAW), Departement
-Architektur, Gestaltung
-und Bauingenieurwesen
-Master of Science MSc Ecole Polytechnique
-Fédérale de Lausanne
-in Architecture,
-Architecte (arch. dipl.
-EPF)
-Master of Science ETH Eidgenössische Techniin Architektur, «MSc
-sche Hochschule Zürich
-ETH Arch»
-
-2007–
-2008
-
-2007–
-2008
-2007–
-2008
-2007–
-2008
-
-2007–
-2008
-2007–
-2008
-
-(E) In Anhang VI «Erworbene Rechte von Angehörigen der Berufe, die auf der
-Grundlage der Koordinierung der Mindestanforderungen an die Ausbildung
-anerkannt werden» wird Folgendes angefügt:
-Land
-
-Ausbildungsnachweis
-
-Island
-
-Diplome, Prüfungszeugnisse und sonstige Befähigungsnachweise, die in einem anderen Staat ausgestellt wurden, für
-den diese Richtlinie gilt, und die in diesem Anhang aufgeführt
-sind, zusammen mit einer Bescheinigung über eine abgeschlossene praktische Ausbildung, ausgestellt von den zuständigen
-Behörden
-
-Liechtenstein
-Norwegen
-
-die von der Fachhochschule ausgestellten Diplome
-[Dipl.-Arch. (FH)]
-– die von der «Norges tekniske høgskole (NTH)» und seit
-1. Januar 1996 von der «Norges teknisk-naturvitenskaplige universitet (NTNU)», der «Arkitekt-høgskolen i Oslo»
-und der «Bergen Arkitekt Skole (BAS)» ausgestellten
-Diplome (sivilarkitekt),
-– die Mitgliedsbescheinigungen des «Norske Arkitekters
-Landsforbund (NAL)», sofern die betreffenden Personen
-ihre Ausbildung in einem Staat absolviert haben, für den
-diese Richtlinie gilt
-
-170
-
-Akademisches
-Bezugsjahr
-
-1997/1998
-1996/1997
-
-Errichtung der EFTA. Übereink.
-
-0.632.31
-
-Land
-
-Ausbildungsnachweis
-
-Akademisches
-Bezugsjahr
-
-Schweiz
-
-1. arch. dipl. EPF,
-Dipl. Arch. ETH,
-arch. dipl. PF
-2. Architecte diplômé EAUG
-3. Architecte REG A
-Architekt REG A
-Architetto REG A
-
-2004/2005
-2004/2005
-2004/2005
-
 B. Rechtsberufe
-2. 377 L 0249: Richtlinie 77/249/EWG des Rates vom 22. März 1977 zur Erleichterung der tatsächlichen Ausübung des freien Dienstleistungsverkehrs der Rechtsanwälte (ABl. L 78 vom 26.3.1977, S. 17),
-geändert durch:
+3. 377 L 0249: Richtlinie 77/249/EWG des Rates vom 22. März 1977 zur Erleichterung der tatsächlichen Ausübung des freien Dienstleistungsverkehrs der Rechtsanwälte (ABl. L 78 vom 26.3.1977, S. 17), geändert durch:
 –
 
 1 79 H: Akte über die Bedingungen des Beitritts der Republik Griechenland
@@ -9233,85 +7371,1305 @@ L 302 vom 15.11.1985, S. 160),
 
 –
 
-395 D 0001: Euratom, EGKS: Beschluss des Rates der Europäischen Union
-vom 1. Januar 1995 zur Anpassung der Dokumente betreffend den Beitritt
-neuer Mitgliedstaaten zur Europäischen Union.
-
-–
-
-1 03 T: Akte über die Bedingungen des Beitritts der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der
-Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik
-Polen, der Republik Slowenien und der Slowakischen Republik und die Anpassungen der Verträge auf denen die Europäische Union beruht (ABl. L
-236 vom 23.9.2003, S. 33),
-
-–
-
-32206 L 0100: Richtlinie 2006/100/EG des Rates vom 20. November 2006
-zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich
-des Beitritts Bulgariens und Rumäniens (ABl. L 363 vom 20.12.2006,
-S. 141).
-
-Die Richtlinie gilt für die Zwecke dieses Übereinkommens mit folgenden Anpassungen:
-In Artikel 1 Absatz 2 wird folgender Wortlaut angefügt:
+395 D 0001: 95/1/EG, Euratom, EGKS, zur Anpassung der Dokumente
+betreffend den Beitritt neuer Mitgliedstaaten zur Europäischen Union
+(Abl. L 1 vom 1.1.1995, S. 1).
+Die Vorschriften dieser Richtlinie gelten für die Zwecke dieses Übereinkommens mit der folgenden Anpassung:
+Artikel 1(2) wird wie folgt ergänzt:
 «In Island:
-Lögmaður,
+«Lögmaður»,
 In Liechtenstein:
-Rechtsanwalt,
+«Rechtsanwalt»,
 In Norwegen:
-Advokat
+«Advokat»
+In der Schweiz:
+«Avocat/Advokat, Rechtsanwalt, Anwalt,
+Fürsprecher, Fürsprech/Avvocato».
+
+3a. 398 L 0005: Richtlinie 98/5/EG des Europäischen Parlaments und des Rates vom
+16. Februar 1998 zur Erleichterung der ständigen Ausübung des Rechtsanwaltsberufs in einem anderen Mitgliedstaat als dem, in dem die Qualifikation erworben
+wurde (ABl. L 77 vom 14.3.1998, S. 36).
+Die Richtlinie gilt für die Zwecke dieses Übereinkommens mit folgenden Anpassungen:
+Dem Artikel 1 Absatz 2 wird folgendes angefügt:
+In Island:
+In Liechtenstein:
+In Norwegen:
+In der Schweiz:
+
+«Lögmaður»,
+«Rechtsanwalt»,
+«Advokat»,
+«Avocat, Advokat, Rechtsanwalt, Anwalt,
+Fürsprecher, Fürsprech, Avvocato».
+
+C. Medizinische und paramedizinische Tätigkeiten
+4. 381 L 1057: Richtlinie 81/1057/EWG des Rates vom 14. Dezember 1981 zur
+Ergänzung der Richtlinien 75/362/EWG, 77/452/EWG, 78/686/EWG und 78/1026/
+EWG über die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und
+sonstigen Befähigungsnachweise der Ärzte, der Krankenschwestern und Krankenpfleger, die für die allgemeine Pflege verantwortlich sind, der Zahnärzte und der
+Tierärzte hinsichtlich der erworbenen Rechte (ABl. L 385 vom 31.12.1981, S. 25).
+
+154
+
+Errichtung der EFTA. Übereink.
+
+0.632.31
+
+Ärzte
+5. 393 L 0016: Richtlinie 93/16/EWG des Rates vom 5. April 1993 zur Erleichterung der Freizügigkeit für Ärzte und zur gegenseitigen Anerkennung ihrer Diplome,
+Prüfungszeugnisse und sonstigen Befähigungsnachweise (ABl. L 165 vom 7.7.1993,
+S. 1), geändert durch:
+–
+
+398 L 0021: Richtlinie 98/21/EG der Kommission vom 8. April 1998 zur
+Änderung der Richtlinie 93/16/EWG des Rates zur Erleichterung der Freizügigkeit für Ärzte und zur gegenseitigen Anerkennung ihrer Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise (ABl. L 119 vom
+22.4.1998, S. 15),
+
+–
+
+398 L 0063: Richtlinie 98/63/EG der Kommission vom 3. September 1998
+zur Änderung der Richtlinie 93/16/EWG des Rates zur Erleichterung der
+Freizügigkeit für Ärzte und zur gegenseitigen Anerkennung ihrer Diplome,
+Prüfungszeugnisse und sonstigen Befähigungsnachweise (ABl. L 253 vom
+15.9.1998, S. 24).
+
+–
+
+32001 L 0019: Richtlinie 2001/19/EG des Europäischen Parlaments und des
+Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG und
+92/51/EWG des Rates über eine allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise und der Richtlinien 77/452/EWG,
+77/453/EWG, 78/686/EWG, 78/687/EWG, 78/1026/EWG, 78/1027/EWG,
+80/154/EWG, 80/155/EWG, 85/384/EWG, 85/432/EWG, 85/433/EWG und
+93/16/EWG des Rates über die Tätigkeiten der Krankenschwester und des
+Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, des
+Zahnarztes, des Tierarztes, der Hebamme, des Architekten, des Apothekers
+und des Arztes (ABl. L 206 vom 31.7.2001, S. 1).
+
+–
+
+399 L 0046: Richtlinie 1999/46/EG der Kommission vom 21. Mai 1999 zur
+Änderung der Richtlinie 93/16/EWG des Rates zur Erleichterung der Freizügigkeit für Ärzte und zur gegenseitigen Anerkennung ihrer Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise (ABl. L 139 vom
+2.6.1999, S. 25).
+
+Die Vorschriften dieser Richtlinie gelten für die Zwecke dieses Übereinkommens
+mit folgenden Anpassungen:
+(I) Die in der folgenden Tabelle aufgeführten Titel von Diplomen, Prüfungszeugnissen und sonstigen Befähigungsnachweisen des Arztes in
+den EFTA-Staaten, werden Anhang A der Richtlinie angefügt:
+
+155
+
+0.632.31
+
+Zolltarife
+
+Land
+
+Titel des
+Befähigungsnachweises
+
+Ausstellende Stelle
+
+Zusätzliche
+Bescheinigung
+
+Island
+
+Lækningaleyfi
+
+Heilbrigðis- og tryggingamálaráðuneyti
+
+Liechtenstein
+
+The diplomas, certificates
+and other titles awarded in
+another State to which
+this Directive applies and
+listed in the present
+Annex
+
+Certificate on the
+completed practical
+training issued by the
+competent authorities
+
+Norwegen
+
+Vitnemål for fullført
+Medisinsk universitetsgrad candidata/candida- fakultet
+tus medicinae, short
+form cand.med.
+
+Bekreftelse på praktisk
+tjeneste som lege utstedt
+av kompetent offentlig
+myndighet
+
+Schweiz
+
+Eidgenössisches Arztdiplom
+Diplôme fédéral de
+médecin
+Diploma federale di
+medico
+
+Eidgenössisches Departement des Innern
+Département fédéral de
+l’intérieur
+Dipartimento federale
+dell’interno
+
+(II) Die in der folgenden Tabelle aufgeführten Titel von Diplomen, Prüfungszeugnissen und sonstigen Befähigungsnachweisen des Facharztes
+in den EFTA-Staaten, werden Anhang B der Richtlinie angefügt:
+Land
+
+Titel des Befähigungsnachwei- Ausstellende Stelle
+ses
+
+Island
+
+Sérfræðileyfi
+
+Liechtenstein
+
+The diplomas, certifiCompetent authorities
+cates and other titles
+awarded in another State
+to which this Directive
+applies and listed in the
+present Annex
+
+Norwegen
+
+Spesialistgodkjenning
+
+Den norske lægeforening
+ihht. delegert myndighet
+
+Schweiz
+
+Diplom als Facharzt
+
+Eidgenössisches Departement des Innern und
+Verbindung der Schweizer
+Ärztinnen und Ärzte
+Département fédéral de
+l’intérieur et Fédération
+des médecins suisses
+Dipartimento federale
+dell’interno e Federazione
+dei medici svizzeri
+
+Diplôme de médecin
+spécialiste
+Diploma di medico
+specilista
+
+156
+
+Zusätzliche Bescheinigung
+
+Heilbrigðis- og tryggingamálaráðuneyti
+Certificate on the
+completed practical
+training issued by the
+competent authorities
+
+Errichtung der EFTA. Übereink.
+
+0.632.31
+
+(III) Die in der folgenden Tabelle aufgeführten Titel der fachärztlichen Weiterbildungen in den EFTA-Staaten, werden Anhang C der Richtlinie
+angefügt:
+Land
+
+Titel des Befähigungsnachweises
+
+Ausstellende Stelle
+
+Anästhesiologie
+Mindestdauer der fachärztlichen Weiterbildung:
+3 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Svæfinga- og gjörgæslulæknisfræði
+Anästhesiologie
+Anestesiologi
+Anästhesiologie
+Anesthésiologie
+Anestesiologia
+
+Land
+
+Titel des Befähigungsnachweises
+
+Ausstellende Stelle
+
+Chirurgie
+Mindestdauer der fachärztlichen Weiterbildung:
+5 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Skurðlækningar
+Chirurgie
+Generell kirurgi
+Chirurgie
+Chirurgie
+Chirurgia
+
+Land
+
+Titel des Befähigungsnachweises
+
+Ausstellende Stelle
+
+Neurochirurgie
+Mindestdauer der fachärztlichen Weiterbildung:
+5 Jahre
+Island
+Liechtenstein
+Norwegen
+
+Taugaskurðlækningar
+Neurochirurgie
+Nevrokirurgi
+Neurochirurgie
+Neurochirurgia
+
+157
+
+0.632.31
+
+Land
+
+Zolltarife
+
+Titel des Befähigungsnachweises
+
+Ausstellende Stelle
+
+Frauenheilkunde und Geburtshilfe
+Mindestdauer der fachärztlichen Weiterbildung:
+4 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Fæðingar- og kvenlækningar
+Gynäkologie und Geburtshilfe
+Fødselshjelp og kvinnesykdommer
+Gynäkologie und Geburtshilfe
+Gynécologie et obstétrique
+Ginecologia e ostetricia
+
+Land
+
+Titel des Befähigungsnachweises
+
+Ausstellende Stelle
+
+Innere Medizin
+Mindestdauer der fachärztlichen Weiterbildung:
+5 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Lyflækningar
+Innere Medizin
+Indremedisin
+Innere Medizin
+Médecine interne
+Medicina interna
+
+Land
+
+Titel des Befähigungsnachweises
+
+Augenheilkunde
+Mindestdauer der fachärztlichen Weiterbildung:
+3 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+158
+
+Augnlækningar
+Augenheilkunde
+Øyesykdommer
+Ophtalmologie
+Ophtalmologie
+Oftalmologia
+
+Ausstellende Stelle
+
+Errichtung der EFTA. Übereink.
+
+Land
+
+Titel des Befähigungsnachweises
+
+0.632.31
+
+Ausstellende Stelle
+
+Hals-Nase-Ohrenheilkunde
+Mindestdauer der fachärztlichen Weiterbildung:
+3 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Háls-, nef- og eyrnalækningar
+Hals-, Nasen- und Ohrenkrankheiten
+Øre-nese-halssykdommer
+Oto-Rhino-Laryngologie
+Oto-rhino-laryngologie
+Otorinolaringoiatria
+
+Land
+
+Titel des Befähigungsnachweises
+
+Ausstellende Stelle
+
+Kinderheilkunde
+Mindestdauer der fachärztlichen Weiterbildung:
+4 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Barnalækningar
+Kinderheilkunde
+Barnesykdommer
+Kinder- und Jugendmedizin
+Pédiatrie
+Pediatria
+
+Land
+
+Titel des Befähigungsnachweises
+
+Ausstellende Stelle
+
+Lungen- und Bronchialheilkunde
+Mindestdauer der fachärztlichen Weiterbildung:
+4 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Lungnalækningar
+Pneumologie
+Lungesykdommer
+Pneumologie
+Pneumologie
+Pneumologia
+
+159
+
+0.632.31
+
+Land
+
+Zolltarife
+
+Titel des Befähigungsnachweises
+
+Ausstellende Stelle
+
+Urologie
+Mindestdauer der fachärztlichen Weiterbildung:
+5 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Þvagfæraskurðlækningar
+Urologie
+Urologi
+Urologie
+Urologie
+Urologia
+
+Land
+
+Titel des Befähigungsnachweises
+
+Ausstellende Stelle
+
+Orthopädie
+Mindestdauer der fachärztlichen Weiterbildung:
+5 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Bæklunarskurðlækningar
+Orthopädische Chirurgie
+Ortopedisk kirurgi
+Orthopädische Chirurgie und Traumatologie des Bewegungsapparates
+Chirurgie orthopédique et traumatologie de l’appareil
+locomoteur
+Chirurgia ortopedica e traumatologia del sistema motorio
+
+Land
+
+Titel des Befähigungsnachweises
+
+Pathologie
+Mindestdauer der fachärztlichen Weiterbildung:
+4 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+160
+
+Vefjameinafræði
+Pathologie
+Patologi
+Pathologie
+Pathologie
+Patologia
+
+Ausstellende Stelle
+
+Errichtung der EFTA. Übereink.
+
+Land
+
+Titel des Befähigungsnachweises
+
+0.632.31
+
+Ausstellende Stelle
+
+Neurologie
+Mindestdauer der fachärztlichen Weiterbildung:
+4 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Taugalækningar
+Neurologie
+Nevrologi
+Neurologie
+Neurologie
+Neurologia
+
+Land
+
+Titel des Befähigungsnachweises
+
+Ausstellende Stelle
+
+Psychiatrie
+Mindestdauer der fachärztlichen Weiterbildung:
+4 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Geðlækningar
+Psychiatrie und Psychotherapie
+Psykiatri
+Psychiatrie und Psychotherapie
+Psychiatrie et psychothérapie
+Psichiatria e psicoterapia
+
+Land
+
+Titel des Befähigungsnachweises
+
+Ausstellende Stelle
+
+Diagnostische Radiologie
+Mindestdauer der fachärztlichen Weiterbildung:
+4 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Geislagreining
+Medizinische Radiologie/Radiodiagnostik
+Radiologi
+Radiologie
+Radiologie
+Radiologia
+
+161
+
+0.632.31
+
+Land
+
+Zolltarife
+
+Titel des Befähigungsnachweises
+
+Ausstellende Stelle
+
+Strahlentherapie
+Mindestdauer der fachärztlichen Weiterbildung:
+4 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Land
+
+Medizinische Radiologie/Radio-Onkologie
+Radio-Onkologie/Strahlentherapie
+Radio-oncologie/radiothérapie
+Radio-oncologia/radioterapia
+
+Titel des Befähigungsnachweises
+
+Ausstellende Stelle
+
+Mikrobiologie und Infektionsepidemiologie
+Mindestdauer der fachärztlichen Weiterbildung:
+4 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Sýklafræði
+
+Land
+
+Titel des Befähigungsnachweises
+
+Medisinsk mikrobiologi
+
+Ausstellende Stelle
+
+Medizinische und chemische Labordiagnostik
+Mindestdauer der fachärztlichen Weiterbildung:
+4 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Klínísk lífefnafræði
+
+Land
+
+Titel des Befähigungsnachweises
+
+Medisinsk biokjemi
+
+Immunologie
+Mindestdauer der fachärztlichen Weiterbildung:
+4 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+162
+
+Ónæmisfræði
+Allergologie und klinische Immunologie
+Immunologi og transfusjonsmedisin
+
+Ausstellende Stelle
+
+Errichtung der EFTA. Übereink.
+
+Land
+
+Titel des Befähigungsnachweises
+
+0.632.31
+
+Ausstellende Stelle
+
+Plastische Chirurgie
+Mindestdauer der fachärztlichen Weiterbildung:
+5 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Land
+
+Lýtalækningar
+Plastische- und Wiederherstellungschirurgie
+Plastikkirurgi
+Plastische, rekonstruktive und ästhetische Chirurgie
+Chirurgie plastique, reconstructive et esthétique
+Chirurgia plastica, ricostruttiva ed estetica
+
+Titel des Befähigungsnachweises
+
+Ausstellende Stelle
+
+Thoraxchirurgie
+Mindestdauer der fachärztlichen Weiterbildung:
+5 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Brjóstholsskurðlækningar
+Herz- und thorakale Gefässchirurgie
+Thoraxkirurgi
+Herz- und thorakale Gefässchirurgie
+Chirurgie cardiaque et vasculaire thoracique
+Chirurgia del cuore e dei vasi toracici
+
+Land
+
+Titel des Befähigungsnachweises
+
+Ausstellende Stelle
+
+Kinderchirurgie
+Mindestdauer der fachärztlichen Weiterbildung:
+5 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Barnaskurðlækningar
+Kinderchirurgie
+Barnekirurgi
+Kinderchirurgie
+Chirurgie pédiatrique
+Chirurgia pediatrica
+
+163
+
+0.632.31
+
+Land
+
+Zolltarife
+
+Titel des Befähigungsnachweises
+
+Ausstellende Stelle
+
+Gefässchirurgie
+Mindestdauer der fachärztlichen Weiterbildung:
+5 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Æðaskurðlækningar
+
+Land
+
+Titel des Befähigungsnachweises
+
+Karkirurgi
+
+Ausstellende Stelle
+
+Kardiologie
+Mindestdauer der fachärztlichen Weiterbildung:
+4 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Hjartalækningar
+Kardiologie
+Hjertesykdommer
+Kardiologie
+Cardiologie
+Cardiologia
+
+Land
+
+Titel des Befähigungsnachweises
+
+Gastroenterologie
+Mindestdauer der fachärztlichen Weiterbildung:
+4 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+164
+
+Meltingarlækningar
+Gastroenterologie
+Fordøyelsessykdommer
+Gastroenterologie
+Gastro-entérologie
+Gastroenterologia
+
+Ausstellende Stelle
+
+Errichtung der EFTA. Übereink.
+
+Land
+
+Titel des Befähigungsnachweises
+
+0.632.31
+
+Ausstellende Stelle
+
+Rheumatologie
+Mindestdauer der fachärztlichen Weiterbildung:
+4 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Land
+
+Gigtarlækningar
+Rheumatologie
+Revmatologi
+Rheumatologie
+Rhumatologie
+Reumatologia
+
+Titel des Befähigungsnachweises
+
+Ausstellende Stelle
+
+Allgemeine Hämatologie
+Mindestdauer der fachärztlichen Weiterbildung:
+3 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Blóðmeinafræði
+Hämatologie
+Blodsykdommer
+Hämatologie
+Hématologie
+Ematologia
+
+Land
+
+Titel des Befähigungsnachweises
+
+Ausstellende Stelle
+
+Endokrinologie
+Mindestdauer der fachärztlichen Weiterbildung:
+3 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Efnaskipta- og innkirtlalækningar
+Endokrinologie-Diabetologie
+Endokrinologi
+Endokrinologie-Diabetologie
+Endocrinologie-diabétologie
+Endocrinologia-diabetologia
+
+165
+
+0.632.31
+
+Land
+
+Zolltarife
+
+Titel des Befähigungsnachweises
+
+Ausstellende Stelle
+
+Physiotherapie
+Mindestdauer der fachärztlichen Weiterbildung:
+3 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Orku- og endurhæfingarlækningar
+Physikalische Medizin und Rehabilitation
+Fysikalsk medisin og rehabilitering
+Physikalische Medizin und Rehabilitation
+Médecine physique et réadaptation
+Medicina fisica e riabilitazione
+
+Land
+
+Titel des Befähigungsnachweises
+
+Ausstellende Stelle
+
+Haut- und Geschlechtskrankheiten
+Mindestdauer der fachärztlichen Weiterbildung:
+3 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Húð- og kynsjúkdómalækningar
+Dermatologie und Venereologie
+Hud- og veneriske sykdommer
+Dermatologie und Venerologie
+Dermatologie et vénéréologie
+Dermatologia e venereologia
+
+Land
+
+Titel des Befähigungsnachweises
+
+Radiologie
+Mindestdauer der fachärztlichen Weiterbildung:
+4 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+166
+
+Geislalækningar
+
+Ausstellende Stelle
+
+Errichtung der EFTA. Übereink.
+
+Land
+
+Titel des Befähigungsnachweises
+
+0.632.31
+
+Ausstellende Stelle
+
+Tropenmedizin
+Mindestdauer der fachärztlichen Weiterbildung:
+4 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Land
+
+Tropenmedizin
+Tropen- und Reisemedizin
+Médecine tropicale et médecine des voyages
+Medicina tropicale e medicina di viaggio
+
+Titel des Befähigungsnachweises
+
+Ausstellende Stelle
+
+Kinder- und Jugendpsychiatrie
+Mindestdauer der fachärztlichen Weiterbildung:
+4 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Barna- og unglingageðlækningar
+Kinder- und Jugendpsychiatrie und -psychotherapie
+Barne- og ungdomspsykiatri
+Kinder- und Jugendpsychiatrie und – psychotherapie
+Psychiatrie et psychothérapie d’enfants et d’adolescents
+Psichiatria e psicoterapia infantile e dell’adolescenza
+
+Land
+
+Titel des Befähigungsnachweises
+
+Ausstellende Stelle
+
+Geriatrie
+Mindestdauer der fachärztlichen Weiterbildung:
+4 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Öldrunarlækningar
+Geriatrie
+Geriatri
+
+167
+
+0.632.31
+
+Land
+
+Zolltarife
+
+Titel des Befähigungsnachweises
+
+Ausstellende Stelle
+
+Nierenkrankheiten
+Mindestdauer der fachärztlichen Weiterbildung:
+4 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Nýrnalækningar
+Nephrologie
+Nyresykdommer
+Nephrologie
+Néphrologie
+Nefralogia
+
+Land
+
+Titel des Befähigungsnachweises
+
+Ausstellende Stelle
+
+Ansteckende Krankheiten
+Mindestdauer der fachärztlichen Weiterbildung:
+4 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Smitsjúkdómar
+Infektiologie
+Infeksjonssykdommer
+
+Land
+
+Titel des Befähigungsnachweises
+
+Öffentliches Gesundheitswesen und Sozialmedizin
+Mindestdauer der fachärztlichen Weiterbildung:
+4 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+168
+
+Félagslækningar
+Prävention und Gesundheitswesen
+Samfunnsmedisin
+Prävention und Gesundheitswesen
+Prévention et santé publique
+Prevenzione e salute pubblica
+
+Ausstellende Stelle
+
+Errichtung der EFTA. Übereink.
+
+Land
+
+Titel des Befähigungsnachweises
+
+0.632.31
+
+Ausstellende Stelle
+
+Pharmakologie
+Mindestdauer der fachärztlichen Weiterbildung:
+4 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Lyfjafræði
+Klinische Pharmakologie und Toxikologie
+Klinisk farmakologi
+Klinische Pharmakologie und Toxikologie
+Pharmacologie clinique et toxicologie
+Farmacologia clinica e tossicologia
+
+Land
+
+Titel des Befähigungsnachweises
+
+Ausstellende Stelle
+
+Arbeitsmedizin
+Mindestdauer der fachärztlichen Weiterbildung:
+4 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Atvinnulækningar
+Arbeitsmedizin
+Arbeidsmedisin
+Arbeitsmedizin
+Médecine du travail
+Medicina del lavoro
+
+Land
+
+Titel des Befähigungsnachweises
+
+Ausstellende Stelle
+
+Allergologie
+Mindestdauer der fachärztlichen Weiterbildung:
+3 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Ofnæmislækningar
+Allergologie und klinische Immunologie
+Allergologie und klinische Immunologie
+Allergologie et immunologie clinique
+Allergologia e immunologia clinica
+
+169
+
+0.632.31
+
+Land
+
+Zolltarife
+
+Titel des Befähigungsnachweises
+
+Ausstellende Stelle
+
+Gastroenterologische Chirurgie
+Mindestdauer der fachärztlichen Weiterbildung:
+5 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Land
+
+Gastroenterologisk kirurgi
+
+Titel des Befähigungsnachweises
+
+Ausstellende Stelle
+
+Nuklearmedizin
+Mindestdauer der fachärztlichen Weiterbildung:
+4 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Ísótópagreining
+Nuklearmedizin
+Nukleærmedisin
+Nuklearmedizin
+Médecine nucléaire
+Medicina nucleare
+
+Land
+
+Titel des Befähigungsnachweises
+
+Klinische Neurophysiologie
+Mindestdauer der fachärztlichen Weiterbildung:
+4 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+170
+
+Klínísk taugalífeðlisfræði
+Klinisk nevrofysiologi
+
+Ausstellende Stelle
+
+Errichtung der EFTA. Übereink.
+
+Land
+
+Titel des Befähigungsnachweises
+
+0.632.31
+
+Ausstellende Stelle
+
+Mund-Kiefer- und Gesichtschirurgie
+(Grundausbildung des Arztes und des Zahnartzes)
+Mindestdauer der fachärztlichen Weiterbildung:
+4 Jahre
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Kiefer- und Gesichtschirurgie
+Kjevekirurgi og munnhulesykdommer
+Kiefer- und Gesichtschirurgie
+Chirurgie maxillo-faciale
+Chirurgia mascello-facciale
+
+Krankenpflegepersonal
+6. 377 L 0452: Richtlinie 77/452/EWG des Rates vom 27. Juni 1977 über die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise der Krankenschwester und des Krankenpflegers, die für die allgemeine
+Pflege verantwortlich sind, und über Massnahmen zur Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts und des Rechts auf freien Dienstleistungsverkehr (ABl. L 176 vom 15.7.1977, S. 1), geändert durch:
+–
+
+1 79 H: Akte über die Bedingungen des Beitritts der Republik Griechenland
+und die Anpassungen der Verträge (ABl. L 291 vom 19.11.1979, S. 91),
+
+–
+
+1 85 I: Akte über die Bedingungen des Beitritts des Königreichs Spanien
+und der Portugiesischen Republik und die Anpassungen der Verträge (ABl.
+L 302 vom 15.11.1985, S. 160),
+
+–
+
+389 L 0594: Richtlinie 89/594/EWG des Rates vom 30. Oktober 1989 (ABl.
+L 341 vom 23.11.1989, S. 19),
+
+–
+
+389 L 0595: Richtlinie 89/595/EWG des Rates vom 30. Oktober 1989 (ABl.
+L 341 vom 23.11.1989, S. 30),
+
+–
+
+390 L 0658: Richtlinie 90/658/EWG des Rates vom 4. Dezember 1990
+(ABl. L 353 vom 17.12.1990, S. 73),
+
+–
+
+395 D 0001: 95/1/EG, Euratom, EGKS: Beschluss des Rates der Europäischen Union vom 1. Januar 1995 zur Anpassung der Dokumente betreffend
+den Beitritt neuer Mitgliedstaaten zur Europäischen Union (ABl. L 1 vom
+1.1.1995).
+
+–
+
+32001 L 0019: Richtlinie 2001/19/EG des Europäischen Parlaments und des
+Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG und
+92/51/EWG des Rates über eine allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise und der Richtlinien 77/452/EWG,
+77/453/EWG, 78/686/EWG, 78/687/EWG, 78/1026/EWG, 78/1027/EWG,
+80/154/EWG, 80/155/EWG, 85/384/EWG, 85/432/EWG, 85/433/EWG und
+93/16/EWG des Rates über die Tätigkeiten der Krankenschwester und des
+Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, des
 
 171
 
 0.632.31
 
-In der Schweiz:
-
 Zolltarife
 
-Advokat, Rechtsanwalt, Anwalt, Fürsprecher,
-Fürsprech
-Avocat
-Avvocato»
-
-3. 398 L 0005: Richtlinie 98/5/EG des Europäischen Parlaments und des Rates
-vom 16. Februar 1998 zur Erleichterung der ständigen Ausübung des Rechtsanwaltsberufs in einem anderen Mitgliedstaat als dem, in dem die Qualifikation erworben wurde (ABl. L 77 vom 14.3.1998, S. 36), geändert durch:
-–
-
-1 03 T: Akte über die Bedingungen des Beitritts der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der
-Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik
-Polen, der Republik Slowenien und der Slowakischen Republik und die Anpassungen der Verträge auf denen die Europäische Union beruht (ABl. L
-236 vom 23.09.2003, S. 33),
-
-–
-
-32206 L 0100: Richtlinie 2006/100/EG des Rates vom 20. November 2006
-zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich
-des Beitritts Bulgariens und Rumäniens (ABl. L 363 vom 20.12.2006,
-S. 141).
-
-Die Richtlinie gilt für die Zwecke dieses Übereinkommens mit folgenden Anpassungen:
-In Artikel 1 Absatz 2 wird folgender Wortlaut angefügt:
+Zahnarztes, des Tierarztes, der Hebamme, des Architekten, des Apothekers
+und des Arztes (ABl. L 206 vom 31.7.2001, S. 1).
+Die Vorschriften dieser Richtlinie gelten für die Zwecke dieses Übereinkommens mit folgenden Anpassungen:
+(a) Artikel 1(2) wird wie folgt ergänzt:
 «In Island:
-Lögmaður,
-In Liechtenstein:
-Rechtsanwalt,
-In Norwegen:
-Advokat
-In der Schweiz:
-Advokat, Rechtsanwalt, Anwalt, Fürsprecher,
-Fürsprech
-Avocat
-Avvocato»
+«hjúkrunarfræðingur»;
+«In Liechtenstein:
+«Krankenschwester – Krankenpfleger»;
+«In Norwegen:
+«sykepleier»;
+«In der Schweiz:
+«infirmière, infirmier»,
+«Krankenschwester, Krankenpfleger»,
+«infermiera, infermiere».»
+(b) Die in der folgenden Tabelle aufgeführten Titel von Diplomen, Prüfungszeugnissen und sonstigen Befähigungsnachweisen der Krankenschwester und des Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, in den EFTA-Staaten, werden zum Anhang der
+Richtlinie angefügt:
+Land
 
-C. Handels- und Vermittlungstätigkeiten
-Handel mit und Verteilung von Giftstoffen
-4. 374 L 0556: Richtlinie 74/556/EWG des Rates vom 4. Juni 1974 über die Einzelheiten der Übergangsmassnahmen auf dem Gebiet der Tätigkeiten des Handels mit
-und der Verteilung von Giftstoffen und der Tätigkeiten, die die berufliche Verwendung dieser Stoffe umfassen, einschliesslich der Vermittlertätigkeiten (ABl. L 307
-vom 18.11.1974, S. 1).
-5. 374 L 0557: Richtlinie 74/557/EWG des Rates vom 4. Juni 1974 über die Verwirklichung der Niederlassungsfreiheit und des freien Dienstleistungsverkehrs für
-die selbständigen Tätigkeiten und die Vermittlertätigkeiten des Handels mit und der
-Verteilung von Giftstoffen (ABl. L 307 vom 18.11.1974, S. 5), geändert durch:
+Titel des Befähigungsnachweises
 
+Ausstellende Stelle
+
+Island
+
+1. B.Sc. í hjúkrunarfræði
+2. B.Sc. í hjúkrunarfræði
+3. Hjúkrunarpróf
+
+1. Háskóli Islands
+2. Háskólinn á Akureyri
+3. Hjúkrunarskóli Islands
+
+Liechtenstein
+
+The diplomas, certificates and
+other titles awarded in another State
+to which this Directive applies and
+listed in the present Annex
+
+Norwegen
+
+1. Vitnemål for bestått sykepleierut- 1. Høgskole
+2. Universitet
+danning
+2. Vitnemål for fullført grad
+bachelor i sykepleie
+
+Schweiz
+
+diplomierte Pflegefachfrau HF,
+diplomierter Pflegefachmann HF
+Infirmière diplômée ES,
+infirmier diplômé ES
+infermiera diplomata SSS,
+infermiere diplomato SSS
+
+Zusätzliche
+Bescheinigung
+
+Höhere Fachschulen
+für Gesundheit
+Ecoles supérieures
+de la santé
+Scuole specializzate
+superiori per le
+professioni sanitarie
+
+7. 377 L 0453: Richtlinie 77/453/EWG des Rates vom 27. Juni 1977 zur Koordinierung der Rechts- und Verwaltungsvorschriften für die Tätigkeiten der Krankenschwester und des Krankenpflegers, die für die allgemeine Pflege verantwortlich
+sind (ABl. L 176 vom 15.7.1977, S. 8), geändert durch:
 172
 
 Errichtung der EFTA. Übereink.
@@ -9320,67 +8678,802 @@ Errichtung der EFTA. Übereink.
 
 –
 
-395 D 001: Euratom, EGKS: Beschluss des Rates der Europäischen Union
-vom 1. Januar 1995 zur Anpassung der Dokumente betreffend den Beitritt
-neuer Mitgliedstaaten zur Europäischen Union.
+389 L 0595: Richtlinie 89/595/EWG des Rates vom 30. Oktober 1989 (ABl.
+L 341 vom 23.11.1989, S. 30).
 
 –
 
-1 03 T: Akte über die Bedingungen des Beitritts der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der
-Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik
-Polen, der Republik Slowenien und der Slowakischen Republik und die Anpassungen der Verträge auf denen die Europäische Union beruht (ABl.
-L 236 vom 23.09.2003, S. 33),
+32001 L 0019: Richtlinie 2001/19/EG des Europäischen Parlaments und des
+Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG und
+92/51/EWG des Rates über eine allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise und der Richtlinien 77/452/EWG,
+77/453/EWG, 78/686/EWG, 78/687/EWG, 78/1026/EWG, 78/1027/EWG,
+80/154/EWG, 80/155/EWG, 85/384/EWG, 85/432/EWG, 85/433/EWG und
+93/16/EWG des Rates über die Tätigkeiten der Krankenschwester und des
+Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, des
+Zahnarztes, des Tierarztes, der Hebamme, des Architekten, des Apothekers
+und des Arztes (ABl. L 206 vom 31.7.2001, S. 1).
+
+Zahnärzte
+8. 378 L 0686: Richtlinie 78/686/EWG des Rates vom 25. Juli 1978 für die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise des Zahnarztes und für Massnahmen zur Erleichterung der tatsächlichen
+Ausübung des Niederlassungsrechts und des Rechts auf freien Dienstleistungsverkehr (ABl. L 233 vom 24.8.1978, S. 1), geändert durch:
+–
+
+1 79 H: Akte über die Bedingungen des Beitritts der Republik Griechenland
+und die Anpassungen der Verträge (ABl. L 291 vom 19.11.1979, S. 91),
 
 –
 
-32006 L 0101: Richtlinie 2006/100/EG des Rates vom 20. November 2006
-zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich
-des Beitritts Bulgariens und Rumäniens (ABl. L 363 vom 20.12.2006,
-S. 141).
+1 85 I: Akte über die Bedingungen des Beitritts des Königreichs Spanien
+und der Portugiesischen Republik und die Anpassungen der Verträge (ABl.
+L 302 vom 15.11.1985, S. 160),
 
-Die Richtlinie gilt für die Zwecke dieses Übereinkommens mit folgenden Anpassungen:
-Der Anhang wird wie folgt ergänzt:
-«In Liechtenstein:
-1. Benzol und Tetrachlorkohlenstoff (Verordnung Nr. 23 vom 1. Juni
-1964);
-2. Alle Giftstoffe und Produkte gemäss Artikel 2 des Giftstoffgesetzes (SR
-814.80), insbesondere diejenigen, die in dem Verzeichnis der Giftstoffe
-oder Produkte der Klassen 1, 2 und 3 gemäss Artikel 3 der Verordnung
-über Giftstoffe (SR 814.801) (anzuwenden gemäss Zollvertrag, Mitteilung Nr. 47 vom 28. August 1979) aufgeführt sind.
-In Norwegen:
-1. Schädlingsbekämpfungsmittel, die dem Gesetz über Schädlingsbekämpfungsmittel vom 5. April 1963 und den entsprechenden Verordnungen unterliegen;
-2. Chemikalien nach Massgabe der Verordnung vom 1. Juni 1990 über
-die Kennzeichnung von und den Handel mit Chemikalien, die für den
-Menschen gesundheitsschädlich sein können, sowie der entsprechenden
-Verordnung über das Verzeichnis der Chemikalien.
-In der Schweiz:
-Alle Giftstoffe und Produkte, die im Chemikaliengesetz aufgeführt sind
-(systematische Sammlung des Bundesrechts [SR 813.1]), insbesondere
-diejenigen, die in den betreffenden Verordnungen (SR 813) und in
-den Verordnungen über umweltgefährdende Stoffe (SR 814.812.31,
-814.812.32 und 814.812.33) aufgeführt sind.»
-Selbstständige Handelsvertreter
-6. 386 L 0653: Richtlinie 86/653/EWG des Rates vom 18. Dezember 1986 zur
-Koordinierung der Rechtsvorschriften der Mitgliedstaaten betreffend die selbständigen Handelsvertreter (ABl. L 382 vom 31.12.1986, S. 17).
+–
 
+389 L 0594: Richtlinie 89/594/EWG des Rates vom 30. Oktober 1989 (ABl.
+L 341 vom 23.11.1989, S. 19),
+
+–
+
+390 L 0658: Richtlinie 90/658/EWG des Rates vom 4. Dezember 1990
+(ABl. L 353 vom 17.12.1990, S. 73),
+
+–
+
+395 D 0001: 95/1/EG, Euratom, EGKS: Beschluss des Rates der Europäischen Union vom 1. Januar 1995 zur Anpassung der Dokumente betreffend
+den Beitritt neuer Mitgliedstaaten zur Europäischen Union (ABl. L 1 vom
+1.1.1995).
+
+–
+
+32001 L 0019: Richtlinie 2001/19/EG des Europäischen Parlaments und des
+Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG und
+92/51/EWG des Rates über eine allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise und der Richtlinien 77/452/EWG,
+77/453/EWG, 78/686/EWG, 78/687/EWG, 78/1026/EWG, 78/1027/EWG,
+80/154/EWG, 80/155/EWG, 85/384/EWG, 85/432/EWG, 85/433/EWG und
+93/16/EWG des Rates über die Tätigkeiten der Krankenschwester und des
+Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, des
+Zahnarztes, des Tierarztes, der Hebamme, des Architekten, des Apothekers
+und des Arztes (ABl. L 206 vom 31.7.2001, S. 1).
+Die Vorschriften dieser Richtlinie gelten für die Zwecke dieses Übereinkommens mit folgenden Anpassungen:
 173
 
 0.632.31
 
 Zolltarife
 
-Abschnitt B:
-Rechtsakte, die die Mitgliedstaaten zur Kenntnis nehmen
-Die vertragsschliessenden Parteien nehmen folgende Rechtsakte zur Kenntnis:
-7. 389 X 0601: 89/601/EWG: Empfehlung der Kommission vom 8. November 1989
-über die Ausbildung des Gesundheitspersonals in Krebsfragen (ABl. L 346 vom
-27.11.1989, S. 1).
+(a) Artikel 1 wird wie folgt ergänzt:
+«In Island:
+«tannlæknir»,
+In Liechtenstein:
+«Zahnarzt»,
+In Norwegen:
+«tannlege»,
+In der Schweiz:
+«médecin-dentiste»,
+«Zahnarzt»,
+«medico-dentista».»
+‹(b) Die in der folgenden Tabelle aufgeführten Titel von Diplomen, Prüfungszeugnissen und sonstigen Befähigungsnachweisen des Zahnarztes
+in den EWR und EFTA-Staaten, werden Anhang A der Richtlinie angefügt:
+Land
+
+Titel des Befähigungsnachweises
+
+Ausstellende Stelle
+
+Island
+
+Próf frá tannlæknadeild Háskóla
+Islands
+
+Tannlæknadeild
+Háskóla Islands
+
+Liechtenstein
+
+The diplomas, certificates and
+other titles awarded in another State
+to which this Directive applies and
+listed in the present Annex, accompanied by a certificate on the completed practical training issued by
+the competent authorities
+
+Norwegen
+
+Vitnemål for fullført grad candidata/candidatus odontologiae, short
+form: cand.odont. or master i
+odontologi
+
+Odontologisk
+universitetsfakultet
+
+Schweiz
+
+Eidgenössisches Zahnarztdiplom
+
+Eidgenössisches
+Departement des Innern
+Département fédéral de
+l’intérieur
+Dipartimento federale
+dell’interno
+
+Diplôme fédéral de médecindentiste
+Diploma federale di medicodentista
+
+Zusätzliche
+Bescheinigung
+
+(c) Die in der folgenden Tabelle aufgeführten Titel von Diplomen, Prüfungszeugnissen und sonstigen Befähigungsnachweisen des Fachzahnarztes in den EFTA-Staaten, werden Anhang B der Richtlinie angefügt:
 
 174
+
+0.632.31
+
+Errichtung der EFTA. Übereink.
+
+1. Kieferorthopädie
+Land
+
+Titel des Befähigungsnachweises
+
+Ausstellende Stelle
+
+Norwegen
+
+Bevis for gjennomgått spesialistutdanning i kjeveortopedi
+
+Odontologisk
+universitetsfakultet
+
+Schweiz
+
+Diplom für Kieferorthopädie
+
+Eidgenössisches
+Departement des Innern
+und Schweizerische
+Zahnärzte-Gesellschaft
+Département fédéral de
+l’intérieur et Société
+Suisse d’Odonto-stomatologie
+Dipartimento federale
+dell’interno e Società
+Svizzera di Odontologia
+e Stomatologia
+
+Zusätzliche
+Bescheinigung
+
+Island
+Liechtenstein
+
+Diplôme fédéral d’orthodontiste
+
+Diploma di ortodontista
+
+2. Oralchirurgie/Mundchirurgie
+Land
+
+Titel des Befähigungsnachweises
+
+Ausstellende Stelle
+
+Diplom für Oralchirurgie
+
+Eidgenössisches
+Departement des Innern
+und Schweizerische
+Zahnärzte-Gesellschaft
+Département fédéral de
+l’intérieur et Société
+Suisse d’Odonto-stomatologie
+Dipartimento federale
+dell’interno e Società
+Svizzera di Odontologia
+e Stomatologia
+
+Zusätzliche
+Bescheinigung
+
+Island
+Liechtenstein
+Norwegen
+Schweiz
+
+Diplôme fédéral de chirurgie orale
+
+Diploma di chirurgia orale
+
+175
+
+0.632.31
+
+Zolltarife
+
+9. 378 L 0687: Richtlinie 78/687/EWG des Rates vom 25. Juli 1978 zur Koordinierung der Rechts- und Verwaltungsvorschriften für die Tätigkeiten des Zahnarztes
+(ABl. L 233 vom 24.8.1978, S. 10), geändert durch:
+–
+
+395 D 0001: 95/1/EG, Euratom, EGKS: Beschluss des Rates der Europäischen Union vom 1. Januar 1995 zur Anpassung der Dokumente betreffend
+den Beitritt neuer Mitgliedstaaten zur Europäischen Union (Abl. L 1 vom
+1.1.1995, S. 1).
+
+–
+
+32001 L 0019: Richtlinie 2001/19/EG des Europäischen Parlaments und des
+Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG und
+92/51/EWG des Rates über eine allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise und der Richtlinien 77/452/EWG,
+77/453/EWG, 78/686/EWG, 78/687/EWG, 78/1026/EWG, 78/1027/EWG,
+80/154/EWG, 80/155/EWG, 85/384/EWG, 85/432/EWG, 85/433/EWG und
+93/16/EWG des Rates über die Tätigkeiten der Krankenschwester und des
+Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, des
+Zahnarztes, des Tierarztes, der Hebamme, des Architekten, des Apothekers
+und des Arztes (ABl. L 206 vom 31.7.2001, S. 1).
+
+Tierärzte
+10. 378 L 1026: Richtlinie 78/1026/EWG des Rates vom 18. Dezember 1978 für die
+gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise des Tierarztes und für Massnahmen zur Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts und des Rechts auf freien Dienstleistungsverkehr (ABl. L 362 vom 23.12.1978, S. 1), geändert durch:
+–
+
+1 79 H: Akte über die Bedingungen des Beitritts der Republik Griechenland
+und die Anpassungen der Verträge (ABl. L 291 vom 19.11.1979, S. 91),
+
+–
+
+1 85 I: Akte über die Bedingungen des Beitritts des Königreichs Spanien
+und der Portugiesischen Republik und die Anpassungen der Verträge (ABl.
+L 302 vom 15.11.1985, S. 160),
+
+–
+
+389 L 0594: Richtlinie 89/594/EWG des Rates vom 30. Oktober 1989 (ABl.
+L 341 vom 23.11.1989, S. 19),
+
+–
+
+390 L 0658: Richtlinie 90/658/EWG des Rates vom 4. Dezember 1990
+(ABl. L 353 vom 17.12.1990, S. 73),
+
+–
+
+395 D 0001: 95/1/EG, Euratom, EGKS: Beschluss des Rates der Europäischen Union vom 1. Januar 1995 zur Anpassung der Dokumente betreffend
+den Beitritt neuer Mitgliedstaaten zur Europäischen Union (ABl. L 1 vom
+1.1.1995).
+
+–
+
+32001 L 0019: Richtlinie 2001/19/EG des Europäischen Parlaments und des
+Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG und
+92/51/EWG des Rates über eine allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise und der Richtlinien 77/452/EWG,
+77/453/EWG, 78/686/EWG, 78/687/EWG, 78/1026/EWG, 78/1027/EWG,
+
+176
+
+0.632.31
+
+Errichtung der EFTA. Übereink.
+
+80/154/EWG, 80/155/EWG, 85/384/EWG, 85/432/EWG, 85/433/EWG und
+93/16/EWG des Rates über die Tätigkeiten der Krankenschwester und des
+Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, des
+Zahnarztes, des Tierarztes, der Hebamme, des Architekten, des Apothekers
+und des Arztes (ABl. L 206 vom 31.7.2001, S. 1).
+Die Vorschriften dieser Richtlinie gelten für die Zwecke dieses Übereinkommens
+mit folgenden Anpassungen:
+Die in der folgenden Tabelle aufgeführten Titel von Diplomen, Prüfungszeugnissen
+und sonstigen Befähigungsnachweisen des Tierarztes in den EFTA-Staaten, werden
+zum Anhang der Richtlinie angefügt:
+Land
+
+Titel des Befähigungsnachweises
+
+Island
+
+The diplomas, certificates and other
+titles awarded in another State to
+which this Directive applies and
+listed in the present Annex, accompanied by a certificate on the completed practical training issued by
+the competent authorities
+
+Liechtenstein
+
+The diplomas, certificates and other
+titles awarded in another State to
+which this Directive applies and
+listed in the present Annex, accompanied by a certificate on the completed practical training issued by
+the competent authorities
+
+Norwegen
+
+Vitnemål for fullført grad candiNorwegens
+data/candidatus medicinae veterina- veterinærhøgskole
+riae, short form: cand.med.vet.
+
+Schweiz
+
+Eidgenössisches Tierarztdiplom
+Diplôme fédéral de vétérinaire
+Diploma federale di veterinario
+
+Ausstellende Stelle
+
+Zusätzliche
+Bescheinigung
+
+Eidgenössisches
+Departement des Innern
+Département fédéral de
+l’intérieur
+Dipartimento federale
+dell’interno
+
+11. 378 L 1027: Richtlinie 78/1027/EWG des Rates vom 18. Dezember 1978 zur
+Koordinierung der Rechts- und Verwaltungsvorschriften für die Tätigkeiten des
+Tierarztes (ABl. L 362 vom 23.12.1978, S. 7), geändert durch:
+–
+
+389 L 0594: Richtlinie 89/594/EWG des Rates vom 30. Oktober 1989 (ABl.
+L 341 vom 23.11.1989, S. 19).
+
+–
+
+32001 L 0019: Richtlinie 2001/19/EG des Europäischen Parlaments und des
+Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG und
+92/51/EWG des Rates über eine allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise und der Richtlinien 77/452/EWG,
+77/453/EWG, 78/686/EWG, 78/687/EWG, 78/1026/EWG, 78/1027/EWG,
+177
+
+0.632.31
+
+Zolltarife
+
+80/154/EWG, 80/155/EWG, 85/384/EWG, 85/432/EWG, 85/433/EWG und
+93/16/EWG des Rates über die Tätigkeiten der Krankenschwester und des
+Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, des
+Zahnarztes, des Tierarztes, der Hebamme, des Architekten, des Apothekers
+und des Arztes (ABl. L 206 vom 31.7.2001, S. 1).
+
+Hebammen
+12. 380 L 0154: Richtlinie 80/154/EWG des Rates vom 21. Januar 1980 über die
+gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise für Hebammen und über Massnahmen zur Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts und des Rechts auf freien Dienstleistungsverkehr (ABl. L 33 vom 11.2.1980, S. 1), geändert durch:
+–
+
+380 L 1273: Richtlinie 80/1273/EWG des Rates vom 22. Dezember 1980
+(ABl. L 375 vom 31.12.1980, S. 74),
+
+–
+
+1 85 I: Akte über die Bedingungen des Beitritts des Königreichs Spanien
+und der Portugiesischen Republik und die Anpassungen der Verträge (ABl.
+L 302 vom 15.11.1985, S. 160),
+
+–
+
+89 L 0594: Richtlinie 89/594/EWG des Rates vom 30. Oktober 1989 (ABl.
+L 341 vom 23.11.1989, S. 19),
+
+–
+
+390 L 0658: Richtlinie 90/658/EWG des Rates vom 4. Dezember 1990
+(ABl. L 353 vom 17.12.1990, S. 73).
+
+–
+
+395 D 0001: 95/1/EG, Euratom, EGKS: Beschluss des Rates der Europäischen Union vom 1. Januar 1995 zur Anpassung der Dokumente betreffend
+den Beitritt neuer Mitgliedstaaten zur Europäischen Union (ABl. L 1 vom
+1.1.1995).
+
+–
+
+32001 L 0019: Richtlinie 2001/19/EG des Europäischen Parlaments und des
+Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG und
+92/51/EWG des Rates über eine allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise und der Richtlinien 77/452/EWG,
+77/453/EWG, 78/686/EWG, 78/687/EWG, 78/1026/EWG, 78/1027/EWG,
+80/154/EWG, 80/155/EWG, 85/384/EWG, 85/432/EWG, 85/433/EWG und
+93/16/EWG des Rates über die Tätigkeiten der Krankenschwester und des
+Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, des
+Zahnarztes, des Tierarztes, der Hebamme, des Architekten, des Apothekers
+und des Arztes (ABl. L 206 vom 31.7.2001, S. 1).
+
+Die Vorschriften dieser Richtlinie gelten für die Zwecke dieses Übereinkommens
+mit folgenden Anpassungen:
+(a) Artikel 1 wird wie folgt ergänzt:
+«In Island:
+«ljósmóðir»,
+In Liechtenstein:
+«Hebamme»
+178
+
+0.632.31
+
+Errichtung der EFTA. Übereink.
+
+In Norwegen:
+«jordmor»,
+In der Schweiz:
+«sage-femme»,
+«Hebamme»,
+«levatrice».».
+(b) Die in der folgenden Tabelle aufgeführten Titel von Diplomen, Prüfungszeugnissen und sonstigen Befähigungsnachweisen der Hebamme in den
+EFTA-Staaten, werden zum Anhang der Richtlinie angefügt:
+Land
+
+Titel des Befähigungsnachweises
+
+Ausstellende Stelle
+
+Island
+
+1. Embættispróf í ljósmóðurfræði
+2. Próf í ljósmæðrafræðum
+
+1. Háskóli Islands
+2. Ljósmæðraskóli
+Islands
+
+Liechtenstein
+
+The diplomas, certificates and other
+titles awarded in another State to
+which this Directive applies and
+listed in the present Annex
+
+Norwegen
+
+Vitnemål for bestått jordmorutdanning
+
+Høgskole
+
+Schweiz
+
+Diplomierte Hebamme HF,
+Dipl. Entbindungspfleger HF
+Sage-femme diplômé ES
+sage-femme diplômée ES, homme
+Levatrice/ostetrica dipl. SSS,
+ostetrico dipl. SSS
+
+Höhere Fachschulen für
+Gesundheit
+Ecoles supérieures de la
+santé
+Scuole specializzate
+superiori per le
+professioni sanitarie
+
+Zusätzliche
+Bescheinigung
+
+13. 380 L 0155: Richtlinie 80/155/EWG des Rates vom 21. Januar 1980 zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend die Aufnahme und
+Ausübung der Tätigkeiten der Hebamme (ABl. L 33 vom 11.2.1980, S. 8), geändert
+durch:
+–
+
+389 L 0594: Richtlinie 89/594/EWG des Rates vom 30. Oktober 1989 (Abl.
+L 341 vom 23.11.1989, S. 19).
+
+–
+
+32001 L 0019: Richtlinie 2001/19/EG des Europäischen Parlaments und des
+Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG und
+92/51/EWG des Rates über eine allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise und der Richtlinien 77/452/EWG,
+77/453/EWG, 78/686/EWG, 78/687/EWG, 78/1026/EWG, 78/1027/EWG,
+80/154/EWG, 80/155/EWG, 85/384/EWG, 85/432/EWG, 85/433/EWG und
+93/16/EWG des Rates über die Tätigkeiten der Krankenschwester und des
+Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, des
+Zahnarztes, des Tierarztes, der Hebamme, des Architekten, des Apothekers
+und des Arztes (ABl. L 206 vom 31.7.2001, S. 1).
+
+179
+
+0.632.31
+
+Zolltarife
+
+Pharmazie
+14. 385 L 0432: Richtlinie 85/432/EWG des Rates vom 16. September 1985 zur
+Koordinierung der Rechts- und Verwaltungsvorschriften über bestimmte pharmazeutische Tätigkeiten (ABl. L 253 vom 24.9.1985, S. 34), geändert durch:
+–
+
+32001 L 0019: Richtlinie 2001/19/EG des Europäischen Parlaments und des
+Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG und
+92/51/EWG des Rates über eine allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise und der Richtlinien 77/452/EWG,
+77/453/EWG, 78/686/EWG, 78/687/EWG, 78/1026/EWG, 78/1027/EWG,
+80/154/EWG, 80/155/EWG, 85/384/EWG, 85/432/EWG, 85/433/EWG und
+93/16/EWG des Rates über die Tätigkeiten der Krankenschwester und des
+Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, des
+Zahnarztes, des Tierarztes, der Hebamme, des Architekten, des Apothekers
+und des Arztes (ABl. L 206 vom 31.7.2001, S. 1).
+
+15. 385 L 0433: Richtlinie 85/433/EWG des Rates vom 16. September 1985 über
+die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise des Apothekers und über Massnahmen zur Erleichterung der
+tatsächlichen Ausübung des Niederlassungsrechts für bestimmte pharmazeutische
+Tätigkeiten (ABl. L 253 vom 24.9.1985, S. 37), geändert durch:
+–
+
+385 L 0584: Richtlinie 85/584/EWG des Rates vom 20. Dezember 1985
+(ABl. L 372 vom 31.12.1985, S. 42),
+
+–
+
+390 L 0658: Richtlinie 90/658/EWG des Rates vom 4. Dezember 1990
+(ABl. L 353 vom 17.12.1990, S. 73),
+
+–
+
+395 D 0001: 95/1/EG, Euratom, EGKS: Beschluss des Rates der Europäischen Union vom 1. Januar 1995 zur Anpassung der Dokumente betreffend
+den Beitritt neuer Mitgliedstaaten zur Europäischen Union (ABl. L 1 vom
+1.1.1995).
+
+–
+
+32001 L 0019: Richtlinie 2001/19/EG des Europäischen Parlaments und des
+Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG und
+92/51/EWG des Rates über eine allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise und der Richtlinien 77/452/EWG,
+77/453/EWG, 78/686/EWG, 78/687/EWG, 78/1026/EWG, 78/1027/EWG,
+80/154/EWG, 80/155/EWG, 85/384/EWG, 85/432/EWG, 85/433/EWG und
+93/16/EWG des Rates über die Tätigkeiten der Krankenschwester und des
+Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, des
+Zahnarztes, des Tierarztes, der Hebamme, des Architekten, des Apothekers
+und des Arztes (ABl. L 206 vom 31.7.2001, S. 1).
+
+Die Vorschriften dieser Richtlinie gelten für die Zwecke dieses Übereinkommens
+mit folgenden Anpassungen:
+Die in der folgenden Tabelle aufgeführten Titel von Diplomen, Prüfungszeugnissen
+und sonstigen Befähigungsnachweisen des Apothekers in den EFTA-Staaten, werden zum Anhang der Richtlinie angefügt:
+180
+
+0.632.31
+
+Errichtung der EFTA. Übereink.
+
+Land
+
+Titel des Befähigungsnachweises
+
+Ausstellende Stelle
+
+Island
+
+Próf í lyfjafræði
+
+Háskóli Islands
+
+Liechtenstein
+
+The diplomas, certificates and other titles
+awarded in another State to which this Directive applies and listed in the present Annex,
+accompanied by a certificate on the completed
+practical training issued by the competent
+authorities
+
+Norwegen
+
+Vitnemål for fullført grad candidata/candidatus pharmaciae, short form: cand.pharm.
+or master I farmaci
+
+Universitetsfakultet
+
+Schweiz
+
+Diplôme de pharmacien
+
+Département fédéral de
+l’intérieur
+Eidgenössisches Departement
+des Innern
+Dipartimento federale
+dell’interno
+
+Eidgenössisches Apothekerdiplom
+Diploma federale di farmacista
+
+D. Architektur
+16. 385 L 0384: Richtlinie 85/384/EWG des Rates vom 10. Juni 1985 für die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise auf dem Gebiet der Architektur und für Massnahmen zur Erleichterung
+der tatsächlichen Ausübung des Niederlassungsrechts und des Rechts auf freien
+Dienstleistungsverkehr (ABl. L 223 vom 21.8.1985, S. 15), geändert durch:
+–
+
+385 L 0614: Richtlinie 85/614/EWG des Rates vom 20. Dezember 1985
+(ABl. L 376 vom 31.12.1985, S. 1),
+
+–
+
+386 L 0017: Richtlinie 86/17/EWG des Rates vom 27. Januar 1986 (ABl.
+L 27 vom 1.2.1986, S. 71),
+
+–
+
+390 L 0658: Richtlinie 90/658/EWG des Rates vom 4. Dezember 1990
+(ABl. L 353 vom 17.12.1990, S. 73),
+
+–
+
+395 D 0001: 95/1/EG, Euratom, EGKS: Beschluss des Rates der Europäischen Union vom 1. Januar 1995 zur Anpassung der Dokumente betreffend
+den Beitritt neuer Mitgliedstaaten zur Europäischen Union (ABl. L 1 vom
+1.1.1995).
+
+–
+
+32001 L 0019: Richtlinie 2001/19/EG des Europäischen Parlaments und des
+Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG und
+92/51/EWG des Rates über eine allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise und der Richtlinien 77/452/EWG,
+77/453/EWG, 78/686/EWG, 78/687/EWG, 78/1026/EWG, 78/1027/EWG,
+80/154/EWG, 80/155/EWG, 85/384/EWG, 85/432/EWG, 85/433/EWG und
+93/16/EWG des Rates über die Tätigkeiten der Krankenschwester und des
+Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, des
+
+181
+
+0.632.31
+
+Zolltarife
+
+Zahnarztes, des Tierarztes, der Hebamme, des Architekten, des Apothekers
+und des Arztes (ABl. L 206 vom 31.7.2001, S. 1).
+Die Vorschriften dieser Richtlinie gelten für die Zwecke dieses Übereinkommens mit folgenden Anpassungen:
+(a) Artikel 11 wird wie folgt ergänzt:
+«(l) In Island:
+die Diplome, Prüfungszeugnisse und anderen Titel, die von einem
+anderen diese Richtlinie anwendenden Staat verliehen wurden und
+die im vorliegenden Artikel aufgeführt sind, ergänzt durch einen
+von den zuständigen Behörden ausgestellten Nachweis einer abgeschlossenen praktischen Ausbildung;
+(m) In Liechtenstein:
+die von der «Fachhochschule» verliehenen Diplome (Dipl.-Arch.
+[FH]);
+«(n) In Norwegen:
+– die Diplome («sivilarkitekt»), die vom Norwegischen Institut
+für Technologie der Universität Trondheim, dem Oslo Kolleg
+für Architektur und vom Bergen Kolleg für Architektur verliehen werden,
+– die Bescheinigungen über die Mitgliedschaft im «Norske Arkitekters Landsforbund» (NAL), wenn die betreffenden Personen ihre Ausbildung in einem Staat erhalten haben, welcher
+diese Richtlinie anwendet;
+«(o) In der Schweiz:
+– die von den Ecoles Polytechniques Fédérales, Eidgenössischen Technischen Hochschulen, Politecnici Federali ausgestellten Diplome (arch. dipl. EPF, dipl. Arch. ETH, arch. dipl.
+PF),
+– die von der Fakultät für Architektur der Universität
+Genf/Ecole d’architecture de l’Université de Genève (architecte diplômé EAUG) ausgestellten Diplome,
+– die Bescheinigungen der Fondation des registres suisses des
+ingénieurs, des architectes et des techniciens, Stiftung der
+Schweizerischen Register der Ingenieure, der Architekten und
+der Techniker, Fondazione dei Registri svizzeri degli ingegneri, degli architetti e dei tecnici (REG): architecte REG
+A, Architekt REG A, architetto REG A.»
+(b) Artikel 15 findet keine Anwendung.
+16a. 98/C/217: Diplome, Prüfungszeugnisse und sonstige Befähigungsnachweise auf
+dem Gebiet der Architektur, die von den Mitgliedstaaten gegenseitig anerkannt
+werden (neue Fassung der Mitteilung 96/C 205/05 vom 16. Juli 1996) (ABl. C 217
+vom 11.7.1998) (neu gefasst durch die Mitteilungen 99/C/351/10 vom 4. Dezember
+1999 (ABl. C 351 vom 4. Dezember 1999), 2001 C/333/02 vom 28. November 2001
+(ABl. C 333 vom 28. November 2001), 2002/C 214/03 vom 10. September 2002 mit
+der Berichtigung im ABl. C 80 vom 3.4.2003 und 2003/C/294/02 vom 4. Dezember
+2003, mit der Berechtigung im Abl. C 297 vom 9. Dezember 2003.
+182
 
 Errichtung der EFTA. Übereink.
 
 0.632.31
+
+In die neue Fassung 2003/C 294/02 vom 4. Dezember 2003, ABl. C 294 vom 4. Dezember 2003 (mit der Berichtigung im ABl C 297 vom 9. Dezember 2003) wird für
+die Zwecke dieses Abkommens Folgendes eingefügt:
+‹in der Schweiz:
+–
+
+die Diplome der Accademia di Architettura dell’Università della Svizzera
+Italiana: diploma di architettura (arch. dipl. USI).
+
+E. Handels- und Vermittlungstätigkeiten
+Handel mit und Verteilung von Giftstoffen
+17. 374 L 0556: Richtlinie 74/556/EWG des Rates vom 4. Juni 1974 über die Einzelheiten der Übergangsmassnahmen auf dem Gebiet der Tätigkeiten des Handels
+mit und der Verteilung von Giftstoffen und der Tätigkeiten, die die berufliche Verwendung dieser Stoffe umfassen, einschliesslich der Vermittlertätigkeiten (ABl. L
+307 vom 18.11.1974, S. 1).
+18. 374 L 0557: Richtlinie 74/557/EWG des Rates vom 4. Juni 1974 über die Verwirklichung der Niederlassungsfreiheit und des freien Dienstleistungsverkehrs für
+die selbständigen Tätigkeiten und die Vermittlertätigkeiten des Handels mit und der
+Verteilung von Giftstoffen (ABl. L 307 vom 18.11.1974, S. 5), geändert durch:
+–
+
+395 D 0001: 95/1/EG, Euratom, EGKS: Beschluss des Rates der Europäischen Union vom 1. Januar 1995 zur Anpassung der Dokumente betreffend
+den Beitritt neuer Mitgliedstaaten zur Europäischen Union (ABl. L 1 vom
+1.1.1995).
+Die Vorschriften dieser Richtlinie gelten für die Zwecke dieses Übereinkommens mit folgenden Anpassungen:
+Der Anhang wird wie folgt ergänzt:
+«In Liechtenstein:
+1. Benzol und Tetrachlorocarbon (Verordnung Nr. 23 vom 1. Juni 1964);
+2. Alle Giftstoffe und Produkte gemäss Artikel 2 des Giftstoffgesetzes
+(SR 814.8090), insbesondere diejenigen, die in dem Verzeichnis der
+Giftstoffe oder Produkte, Teil 1, 2 und 3 gemäss Artikel 3 der Verordnung über Giftstoffe (SR 814.80191) aufgeführt sind (anwendbar gemäss Customs Treaty, Public Notice Nr. 47 vom 28. August 1979).
+In Norwegen:
+1. Pestizide, die unter die Akte über Pestizide vom 5. April 1963 und deren Verordnungen fallen;
+2. Chemikalien, die unter die Verordnung vom 1. Juni 1990 über die
+Kennzeichnung von und den Handel mit Chemikalien fallen, welche für
+die Gesundheit des Menschen eine Gefahr darstellen können, mit der
+entsprechenden Verordnung über die Liste von Chemikalien.
+
+90
+91
+
+Heute: das Chemikaliengesetz (SR 813.1)
+Heute: die Chemikalienverordnung (SR 813.11)
+
+183
+
+0.632.31
+
+Zolltarife
+
+In der Schweiz:
+Alle Produkte und Giftstoffe gemäss Artikel 2 des Giftstoffgesetzes
+(SR 814.8092), insbesondere diejenigen, die in dem Verzeichnis der Giftstoffe oder Produkte, Teil 1, 2 und 3 gemäss Artikel 3 der Verordnung über
+Giftstoffe (SR 814.80193) aufgeführt sind.».
+Selbständige Handelsvertreter
+19. 386 L 0653: Richtlinie 86/653/EWG des Rates vom 18. Dezember 1986 zur
+Koordinierung der Rechtsvorschriften der Mitgliedstaaten betreffend die selbständigen Handelsvertreter (ABl. L 382 vom 31.12.1986, S. 17).
+F. Sonstiges
+20. 385 D 0368: 85/368/EWG: Entscheidung des Rates vom 16. Juli 1985 über die
+Entsprechungen der beruflichen Befähigungsnachweise zwischen Mitgliedstaaten
+der Europäischen Gemeinschaften (ABl. L 199 vom 31.7.1985, S. 56).
+
+Abschnitt B:
+Rechtsakte, die die Mitgliedstaaten zur Kenntnis nehmen
+Die Mitgliedstaaten nehmen folgende Rechtsakte zur Kenntnis:
+Allgemein
+21. …
+22. 374 Y 0820(01): Entschliessung des Rates vom 6. Juni 1974 über die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise (ABl. C 98 vom 20.8.1974, S. 1).
+Allgemeine Regelung
+23. 389 L 0048: Erklärung des Rates und der Kommission zur Richtlinie 89/48/EWG
+des Rates vom 21. Dezember 1988 über eine allgemeine Regelung zur Anerkennung
+der Hochschuldiplome, die eine mindestens dreijährige Berufsausbildung abschliessen (ABl. L 19 vom 24.1.1989, S. 23).
+Ärzte
+24. 375 X 0366: 75/366/EWG: Empfehlung des Rates vom 16. Juni 1975 betreffend
+die Staatsangehörigen des Grossherzogtums Luxemburg, die Inhaber eines in einem
+Drittland ausgestellten ärztlichen Diploms sind (ABl. L 167 vom 30.6.1975, S. 20).
+25. 375 X 0367: 75/367/EWG: Empfehlung des Rates vom 16. Juni 1975 zur klinischen Ausbildung des Arztes (ABl. L 167 vom 30.6.1975, S. 21).
+
+92
+93
+
+184
+
+Heute: das Chemikaliengesetz (SR 813.1)
+Heute: die Chemikalienverordnung (SR 813.11)
+
+Errichtung der EFTA. Übereink.
+
+0.632.31
+
+26. 375 Y 0701(01): Erklärungen des Rates bei der Annahme der Texte über die
+Niederlassungsfreiheit und den freien Dienstleistungsverkehr für Ärzte in der Gemeinschaft (ABl. C 146 vom 1.7.1975, S. 1).
+27. 386 X 0458: 86/458/EWG: Empfehlung des Rates vom 15. September 1986
+betreffend die Staatsangehörigen des Grossherzogtums Luxemburg, die Inhaber
+eines in einem Drittstaat ausgestellten Diploms als praktischer Arzt sind (ABl. L 267
+vom 19.9.1986, S. 30).
+28. 389 X 0601: 89/601/EWG: Empfehlung der Kommission vom 8. November
+1989 über die Ausbildung des Gesundheitspersonals in Krebsfragen (ABl. L 346
+vom 27.11.1989, S. 1).
+Zahnärzte
+29. 378 Y 0824(01): Erklärung zur Richtlinie zur Koordinierung der Rechts- und
+Verwaltungsvorschriften für die Tätigkeit des Zahnarztes (ABl. C 202 vom
+24.8.1978, S. 1).
+Tierärzte
+30. 378 X 1029: 78/1029/EWG: Empfehlung des Rates vom 18. Dezember 1978
+betreffend die Staatsangehörigen des Grossherzogtums Luxemburg, die Inhaber
+eines in einem Drittstaat ausgestellten tierärztlichen Diploms sind (ABl. L 362 vom
+23.12.1978, S. 12).
+31. 378 Y 1223(01): Erklärungen zur Richtlinie über die gegenseitige Anerkennung
+der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise des Tierarztes und über Massnahmen zur Erleichterung der tatsächlichen Ausübung des
+Niederlassungsrechts und des Rechts auf freien Dienstleistungsverkehr (ABl. C 308
+vom 23.12.1978, S. 1).
+Apotheker
+32. 385 X 0435: 85/435/EWG: Empfehlung des Rates vom 16. September 1985
+betreffend die Staatsangehörigen des Grossherzogtums Luxemburg, die Inhaber
+eines in einem Drittstaat ausgestellten Apothekerdiploms sind (ABl. L 253 vom
+24.9.1985, S. 45).
+Architektur
+33. 385 X 0386: 85/386/EWG: Empfehlung des Rates vom 10. Juni 1985 betreffend
+die Inhaber eines in einem Drittland erteilten Diploms auf dem Gebiet der Architektur (ABl. L 223 vom 21.8.1985, S. 28).
+
+185
+
+0.632.31
+
+Zolltarife
 
 Protokoll
 betreffend den freien Personenverkehr
@@ -9426,11 +9519,11 @@ zur Änderung des EFTA-Übereinkommens unterzeichneten Erklärung der
 Delegationen Liechtensteins und der Schweiz über den freien Personenverkehr;
 sind wie folgt übereingekommen:
 
-175
+186
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 A) Betreffend Punkt 29 (Personenverkehr) und Anhang VIII
 des Abkommens zur Änderung des Übereinkommens zur Errichtung
@@ -9462,11 +9555,11 @@ Partei gegenüber der anderen angemessene Ausgleichsmassnahmen treffen, die für
 die Behebung des Ungleichgewichts unbedingt erforderlich sind. Es sind vorzugsweise Massnahmen zu wählen, die das Funktionieren dieses Abkommens so wenig
 wie möglich stören.
 
-176
-
-Errichtung der EFTA. Übereink.
+187
 
 0.632.31
+
+Zolltarife
 
 2. Umsetzung
 2.1. Liechtenstein wird ein Jahr nach Inkrafttreten des Abkommens zur Änderung
@@ -9496,11 +9589,11 @@ In den Beziehungen zwischen der Schweiz und Liechtenstein finden die Bestimmunge
 EFTA-Übereinkommens) des Abkommens zur Änderung des Übereinkommens zur
 Errichtung der Europäischen Freihandelsassoziation Anwendung.
 
-177
+188
 
 0.632.31
 
-Zolltarife
+Errichtung der EFTA. Übereink.
 
 C) Betreffend Punkt 29 (Diplomanerkennung) sowie Anhang VIII und
 Anlage 3 zu Anhang VIII des Abkommens zur Änderung
@@ -9529,11 +9622,11 @@ Pascal Couchepin
 
 Ernst Walch
 
-178
+189
 
 0.632.31
 
-Errichtung der EFTA. Übereink.
+Zolltarife
 
 Erklärung
 der Regierungen der Schweiz und Liechtensteins
@@ -9558,30 +9651,14 @@ Pascal Couchepin
 
 Ernst Walch
 
-179
-
-0.632.31
-
-Zolltarife
-
-Anhang L93
-
-Vorbehalte von Island betreffend Investitionen
-und Dienstleistungen
-
-93
-
-180
-
-Von einer Veröffentlichung dieses Anhangs wird abgesehen. Separatdrucke können
-bezogen werden beim SECO, 3003 Bern.
+190
 
 Errichtung der EFTA. Übereink.
 
 0.632.31
-Anhang M94
+Anhang L94
 
-Vorbehalte von Liechtenstein betreffend Investitionen
+Vorbehalte von Island betreffend Investitionen
 und Dienstleistungen
 
 94
@@ -9589,20 +9666,20 @@ und Dienstleistungen
 Von einer Veröffentlichung dieses Anhangs wird abgesehen. Separatdrucke können
 bezogen werden beim SECO, 3003 Bern.
 
-181
+191
 
 0.632.31
 
 Zolltarife
 
-Anhang N95
+Anhang M95
 
-Vorbehalte von Norwegen betreffend Investitionen
+Vorbehalte von Liechtenstein betreffend Investitionen
 und Dienstleistungen
 
 95
 
-182
+192
 
 Von einer Veröffentlichung dieses Anhangs wird abgesehen. Separatdrucke können
 bezogen werden beim SECO, 3003 Bern.
@@ -9610,9 +9687,9 @@ bezogen werden beim SECO, 3003 Bern.
 Errichtung der EFTA. Übereink.
 
 0.632.31
-Anhang O96
+Anhang N96
 
-Vorbehalte der Schweiz betreffend Investitionen
+Vorbehalte von Norwegen betreffend Investitionen
 und Dienstleistungen
 
 96
@@ -9620,12 +9697,27 @@ und Dienstleistungen
 Von einer Veröffentlichung dieses Anhangs wird abgesehen. Separatdrucke können
 bezogen werden beim SECO, 3003 Bern.
 
-183
+193
 
 0.632.31
 
 Zolltarife
 
+Anhang O97
+
+Vorbehalte der Schweiz betreffend Investitionen
+und Dienstleistungen
+
+97
+
+194
+
+Von einer Veröffentlichung dieses Anhangs wird abgesehen. Separatdrucke können
+bezogen werden beim SECO, 3003 Bern.
+
+Errichtung der EFTA. Übereink.
+
+0.632.31
 Anhang P
 
 Landverkehr
@@ -9646,7 +9738,7 @@ Grundsätzen der Gegenseitigkeit, der Territorialität, der Transparenz und der 
 Wahl des Verkehrsträgers.
 3. Die Mitgliedstaaten verpflichten sich, im Rahmen der Anwendung dieses Anhangs keine diskriminierenden Massnahmen zu ergreifen.
 4. Die Anwendung dieses Anhangs beruht im Rahmen der Kompetenz der Mitgliedstaaten gleichzeitig auf den Grundsätzen und Zielen einer nachhaltigen Mobilität
-und einer koordinierten Verkehrspolitik in den Alpen, wie in Kapitel 4 des Landverkehrsabkommens vom 21. Juni 199997 zwischen der Schweiz und der EG (im Folgenden «Abkommen Schweiz–EG» genannt) vereinbart ist.
+und einer koordinierten Verkehrspolitik in den Alpen, wie in Kapitel 4 des Landverkehrsabkommens vom 21. Juni 199998 zwischen der Schweiz und der EG (im Folgenden «Abkommen Schweiz–EG» genannt) vereinbart ist.
 Art. 2
 
 Geltungsbereich
@@ -9662,17 +9754,16 @@ Regionalverkehr beschränkt ist.
 Eisenbahnunternehmen durchgeführt wird, die in einem Mitgliedstaat niedergelassen
 sind.
 
-97
-
-184
+98
 
 SR 0.740.72
 
-Errichtung der EFTA. Übereink.
-
-Art. 3
+195
 
 0.632.31
+Art. 3
+
+Zolltarife
 
 Begriffsbestimmungen
 
@@ -9722,11 +9813,11 @@ durch das Gebiet des Zulassungsstaates fährt oder nicht;
 Genehmigung: eine Genehmigung, Lizenz oder Konzession, die nach den
 Rechtsvorschriften des Mitgliedstaates erforderlich ist.
 
-185
+196
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 2. Eisenbahnverkehr
 Im Sinne dieses Anhangs gilt als:
@@ -9792,11 +9883,11 @@ Bestehende bilaterale Abkommen
 Verpflichtungen der Mitgliedstaaten, die aus den bilateralen Abkommen zwischen
 ihnen hervorgehen, von den Bestimmungen dieses Anhangs nicht betroffen.
 
-186
-
-Errichtung der EFTA. Übereink.
+197
 
 0.632.31
+
+Zolltarife
 
 2. Die zwischen Liechtenstein und der Schweiz bestehenden bilateralen Abkommen,
 die in der Beilage 9 aufgelistet sind, sind in den Bereichen des internationalen
@@ -9848,12 +9939,13 @@ gegebenenfalls Nacht- und Sonntagsfahrverbot die gleichen Regeln an, die für ih
 eigenen Fahrzeuge gelten.
 4. Die Ausnahmen bezüglich der Schweizer Bestimmungen über die Gewichtsbegrenzung und das Nacht- und Sonntagsfahrverbot sind in der Beilage 6 aufgelistet.
 
-187
+198
 
-0.632.31
+Errichtung der EFTA. Übereink.
+
 Art. 8
 
-Zolltarife
+0.632.31
 
 Übergangsregelung für das Fahrzeuggewicht
 
@@ -9894,13 +9986,12 @@ Genehmigungen sowie die Amtshilfeverfahren unterliegen den Bestimmungen der
 Verordnung (EWG) Nr. 881/92, wie im EWR-Abkommen und im Abkommen
 Schweiz–EG vereinbart ist, sowie gleichwertigen schweizerischen Bestimmungen.
 
-188
-
-Errichtung der EFTA. Übereink.
-
-Art. 10
+199
 
 0.632.31
+Art. 10
+
+Zolltarife
 
 Güterverkehr im Transit durch das Gebiet der Mitgliedstaaten
 
@@ -9950,11 +10041,11 @@ Grund seiner Staatsangehörigkeit oder seines Niederlassungsortes zur Erbringung
 von Verkehrsdiensten gemäss Beilage 7 Artikel 1 Punkt 3 unter der Voraussetzung
 zugelassen, dass er
 
-189
+200
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 –
 
@@ -9995,11 +10086,11 @@ eine auf Gegenseitigkeit beruhende Behandlung zwischen den Betreibern der Mitgli
 2. Bis zum Abschluss von Abkommen zwischen den Mitgliedstaaten und den betroffenen Drittländern bleiben die in den bilateralen Abkommen über den Verkehr mit
 Drittländern zwischen den Mitgliedstaaten enthaltenen Bestimmungen über die
 
-190
-
-Errichtung der EFTA. Übereink.
+201
 
 0.632.31
+
+Zolltarife
 
 genannten Beförderungen von diesem Anhang unberührt. Beilage 8 dieses Anhangs
 enthält eine Aufstellung dieser Rechte.
@@ -10050,12 +10141,13 @@ führen;
 den Betrieb des Eisenbahnfahrwegs und die Erbringung von Verkehrsleistungen durch die Eisenbahnunternehmen zumindest im Bereich der Rechnungsführung voneinander zu trennen; die für einen dieser beiden Tätigkeitsbereiche gewährten Beihilfen können nicht auf den anderen Bereich
 übertragen werden.
 
-191
+202
 
-0.632.31
+Errichtung der EFTA. Übereink.
+
 Art. 20
 
-Zolltarife
+0.632.31
 
 Zugangsrechte zum Eisenbahnfahrweg und Transitrechte
 
@@ -10087,13 +10179,12 @@ hierfür geltenden Vorschriften sind in Abschnitt 4 der Beilage 1 aufgeführt.
 7. Die Verfahren für die Überprüfung, Änderung, Aussetzung oder den Entzug einer
 Genehmigung unterliegen den oben erwähnten Rechtsvorschriften.
 
-192
-
-Errichtung der EFTA. Übereink.
-
-Art. 22
+203
 
 0.632.31
+Art. 22
+
+Zolltarife
 
 Erteilung der Sicherheitsbescheinigung
 
@@ -10141,11 +10232,11 @@ Verkehrsdiensten, die ganz oder teilweise auf einem speziell für diese Verkehrs
 
 4. Die Mitgliedstaaten können die Zuweisungsstelle beauftragen, den Eisenbahnunternehmen, die bestimmte Arten von Verkehrsdiensten erbringen oder diese in
 bestimmten Gebieten erbringen, bei der Zuweisung von Fahrwegkapazität auf der
-193
+204
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 Grundlage der Nichtdiskriminierung besondere Rechte zu gewähren, wenn diese zur
 Sicherstellung eines angemessenen öffentlichen Verkehrsdienstes oder einer effizienten Nutzung der Fahrwegkapazität oder zur Finanzierung neuer Fahrwege unentbehrlich sind.
@@ -10184,11 +10275,11 @@ sachdienlichen Angaben.
 2. Die Mitgliedstaaten treffen die erforderlichen Massnahmen, um sicherzustellen,
 dass die Entscheidungen nach oben stehendem Absatz 1 und nach Artikel 21 Absatz 3 der richterlichen Überprüfung unterliegen.
 
-194
-
-Errichtung der EFTA. Übereink.
+205
 
 0.632.31
+
+Zolltarife
 
 Titel IV
 Diverses
@@ -10230,13 +10321,12 @@ in den in diesem Anhang vorgesehenen Fällen.
 3. Er kann dem Rat insbesondere empfehlen, die Bestimmungen in den Beilagen 1
 und 3 bis 9 dieses Anhangs zu ändern.
 
-195
+206
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
-
-Anhang P – Beilage 198
+Anhang P – Beilage 199
 
 Anwendbare Bestimmungen
 Um die in diesem Anhang erwähnten Ziele zu erreichen, treffen die Mitgliedstaaten
@@ -10265,9 +10355,7 @@ im Abkommen Schweiz–EG vereinbart ist.
 Abschnitt 2:
 –
 
-98
-
-196
+99
 
 Verordnung (EWG) Nr. 3821/85 des Rates vom 20. Dezember 1985
 über das Kontrollgerät im Strassenverkehr (ABl. Nr. L 370 vom
@@ -10278,9 +10366,11 @@ Bereinigt gemäss Ziff. 1 der Beschlüsse des Rates Nr. 3/2010 vom 20. Sept. 201
 (AS 2011 1551) und Nr. 6/2011 vom 4. Okt. 2011, in Kraft getreten für die Schweiz am
 4. Okt. 2011 (AS 2012 6929).
 
+207
+
 0.632.31
 
-Errichtung der EFTA. Übereink.
+Zolltarife
 
 Die Bestimmungen der Verordnung sind mit den folgenden Anpassungen zu
 lesen:
@@ -10339,11 +10429,11 @@ Nr. 3820/85 des Rates und der Richtlinie 91/439/EWG des Rates
 sowie zur Aufhebung der Richtlinie 76/914/EWG des Rates (ABl.
 L 226 vom 10.9.2003, S. 4).
 
-197
+208
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 Die Bestimmungen der Richtlinie sind mit den folgenden Anpassungen zu
 lesen:
@@ -10381,13 +10471,13 @@ der Karte folgender Absatz hinzugefügt:
 «Eine Bezugnahme auf die norwegische Sprachfassung ist als Bezugnahme sowohl auf die schriftsprachliche norwegische Sprachfassung (‹yrkessjåførbevis›) als auch auf die neunorwegische
 Sprachfassung (‹yrkessjåførprov›) zu verstehen.»
 
-198
-
-Errichtung der EFTA. Übereink.
-
-–
+209
 
 0.632.31
+
+Zolltarife
+
+–
 
 Verordnung (EG) Nr. 561/2006 des Europäischen Parlaments und des
 Rates vom 15. März 2006 zur Harmonisierung bestimmter Sozialvorschriften im Strassenverkehr und zur Änderung der Verordnungen
@@ -10408,6 +10498,8 @@ Abschnitt 3:
 –
 
 –
+
+210
 
 Verordnung (EG) Nr. 2411/98 des Rates vom 3. November 1998 über
 die Anerkennung des Unterscheidungszeichens des Zulassungsmitgliedstaats von Kraftfahrzeugen und Kraftfahrzeuganhängern im innergemeinschaftlichen Verkehr (ABl. L 299 vom 10.11.1998, S. 1).
@@ -10434,13 +10526,19 @@ Richtlinie 2000/30/EG des Europäischen Parlaments und des Rates vom
 6. Juni 2000 über die technische Unterwegskontrolle von Nutzfahrzeugen, die in der Gemeinschaft am Strassenverkehr teilnehmen (ABl.
 L 203 vom 10.8.2000, S. 1).
 
-199
-
-0.632.31
-
-Zolltarife
+Errichtung der EFTA. Übereink.
 
 –
+
+–
+
+–
+
+–
+
+–
+
+0.632.31
 
 Richtlinie 2003/20/EG des Europäischen Parlaments und des Rates vom
 8. April 2003 zur Änderung der Richtlinie 91/671/EWG des Rates zur
@@ -10460,14 +10558,6 @@ S. 12).
 Richtlinie 2008/68/EG des Europäischen Parlaments und des Rates vom
 24. September 2008 über die Beförderung gefährlicher Güter im Binnenland (ABl. L 260 vom 30.9.2008, S. 13).
 
-–
-
-–
-
-–
-
-–
-
 Die Bestimmungen der Richtlinie sind mit den folgenden Anpassungen zu
 lesen:
 
@@ -10485,11 +10575,11 @@ und über einen Fassungsraum von kleiner oder gleich 1210 l verfügen, mit denen
 Heizöl oder Dieselkraftstoff mit der UN-Nummer 1202 transportiert wird, können
 die Ausnahmeregelungen gemäss 1.1.3.6 ADR gelten.
 
-200
-
-Errichtung der EFTA. Übereink.
+211
 
 0.632.31
+
+Zolltarife
 
 Ursprüngliche Bezugnahme auf die nationalen Rechtsvorschriften: Anhang 1 Absätze 1.1.3.6.3 (b) und 6.14 der Verordnung über die Beförderung gefährlicher Güter
 auf der Strasse (SDR; SR 741.621).
@@ -10523,11 +10613,11 @@ Ablauf der Geltungsdauer: 1. Januar 2017.
 Ausnahmeregelungen für die Schweiz auf der Grundlage von Artikel 6 Absatz 2
 Buchstabe b Ziffer i der Richtlinie 2008/68/EG vom 24. September 2008 über die
 Beförderung gefährlicher Güter im Binnenland.
-201
+212
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 RO-bi-CH-1
 Betrifft: Beförderung von Haushaltsabfällen, die gefährliche Güter enthalten, zu
@@ -10562,11 +10652,11 @@ Produkts in jeder einzelnen Verpackung ist bei für den Einzelhandel bestimmten
 Produkten praktisch unmöglich.
 Ablauf der Geltungsdauer: 1. Januar 2017.
 
-202
-
-Errichtung der EFTA. Übereink.
+213
 
 0.632.31
+
+Zolltarife
 
 RO-bi-CH-3
 Betrifft: ADR-Ausbildungsbescheinigung für Fahrten zum Transport liegengebliebener Fahrzeuge, im Zusammenhang mit Reparaturen und zum Sammeln von Erfahrung mit Tankfahrzeugen/Tanks sowie für Fahrten von Sachverständigen in Tankfahrzeugen, die sie überprüfen sollen.
@@ -10599,11 +10689,11 @@ und über einen Fassungsraum von kleiner oder gleich 1210 l verfügen, mit denen
 Heizöl oder Dieselkraftstoff mit der UN-Nummer 1202 transportiert wird, sind
 zugelassen.
 
-203
+214
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 Ursprüngliche Bezugnahme auf die nationalen Rechtsvorschriften: Anhang der
 Verordnung des UVEK vom 3. Dezember 1996 über die Beförderung gefährlicher
@@ -10645,15 +10735,16 @@ S. 25).
 Abschnitt 5:
 –
 
-204
-
 Richtlinie 2004/54/EG des Europäischen Parlaments und des Rates vom 29.
 April 2004 über Mindestanforderungen an die Sicherheit von Tunneln im
 transeuropäischen Strassennetz (ABl. L 167 vom 30.4.2004, S. 39).
 
-Errichtung der EFTA. Übereink.
+215
 
 0.632.31
+
+Zolltarife
+
 Anhang P – Beilage 2
 
 Anwendungsmodalitäten für die Gebühren gemäss Artikel 8
@@ -10668,11 +10759,11 @@ alpenquerende Strecke von 300 km zurücklegen, beträgt 300 SFR, wenn die Fahrze
 EURO-Norm I entsprechen und 210 SFR, wenn die Fahrzeuge der EURO-Norm II
 entsprechen.
 
-205
+216
 
 0.632.31
 
-Zolltarife
+Errichtung der EFTA. Übereink.
 
 Anhang P – Beilage 3
 
@@ -10685,10 +10776,10 @@ Staat,
 der
 die
 Genehmigung
-Nationalitätszeichen99
+Nationalitätszeichen100
 
-erteiltBezeichnung
 der
+erteiltBezeichnung
 Behörde oder Stelle
 
 zuständigen
@@ -10702,7 +10793,7 @@ Diese Genehmigung berechtigt … … … … … … … … … … … … …
 ………………………………………………………………………
 ………………………………………………
 auf allen Verkehrsverbindungen für die Wegstrecken oder Teile von Wegstrecken in
-der Europäischen Gemeinschaft, Island, Liechtenstein und Norwegen100 zum grenzüberschreitenden gewerblichen Güterkraftverkehr im Sinne der Verordnung (EWG)
+der Europäischen Gemeinschaft, Island, Liechtenstein und Norwegen101 zum grenzüberschreitenden gewerblichen Güterkraftverkehr im Sinne der Verordnung (EWG)
 Nr. 881/92 des Rates vom 26. März 1992, gemäss dem Zweck des Abkommens über
 den Europäischen Wirtschaftsaum (EWR-Abkommen) und den allgemeinen Bestimmungen dieser Genehmigung.
 Besondere Bemerkungen:
@@ -10714,25 +10805,24 @@ Besondere Bemerkungen:
 ………………………………………………
 ………………………………………………………………………
 ………………………………………………
-
-99
+Diese Genehmigung gilt vom … … … … … … … … … … … … … … bis zum
+…………………………
 100
-
-206
+101
 
 Nationalitätszeichen: IS (Island), FL (Liechtenstein), N (Norwegen).
 Im Folgenden «die EFTA-Staaten» genannt.
 
-Errichtung der EFTA. Übereink.
+217
 
 0.632.31
 
-Diese Genehmigung gilt vom … … … … … … … … … … … … … … bis zum
-…………………………
+Zolltarife
+
 Erteilt in … … … … … … … … … … … … … … … … … … … … … …, am
 ………………………………………
 ………………………………………………………………………
-… … … … … … … … … … … … … … … … …101
+… … … … … … … … … … … … … … … … …102
 (Zweite Seite der Genehmigung)
 Diese Genehmigung wird gemäss der Verordnung (EWG) Nr. 881/92 des Rates vom
 26. März 1992, dem Zweck des EWR-Abkommens angepasst, erteilt.
@@ -10771,19 +10861,22 @@ zu erfüllen,
 zu Tatsachen, die für die Erteilung bzw. Erneuerung der Genehmigung wesentlich waren, unrichtige Angaben gemacht hat.
 
 Das Original der Genehmigung ist vom Transportunternehmen aufzubewahren.
-Eine beglaubigte Abschrift der Genehmigung ist im Fahrzeug mitzuführen102.
-101
+Eine beglaubigte Abschrift der Genehmigung ist im Fahrzeug mitzuführen103.
+
+102
 
 Unterschrift und Dienststempel der zuständigen Behörde oder Stelle, welche die
 Genehmigung erteilt.
-102 Unter «Fahrzeug» ist ein in einem EFTA-Staat amtlich zugelassenes Kraftfahrzeug oder
+103 Unter «Fahrzeug» ist ein in einem EFTA-Staat amtlich zugelassenes Kraftfahrzeug oder
 eine Fahrzeugkombination zu verstehen, bei der zumindest das Kraftfahrzeug in einem
+EFTA-Staat amtlich zugelassen ist, sofern sie ausschließlich für die Güterbeförderung
+bestimmt sind.
 
-207
+218
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 Bei Fahrzeugkombinationen ist sie im Kraftfahrzeug mitzuführen. Sie gilt für die
 gesamte Fahrzeugkombination auch dann, wenn der Anhänger oder Sattelanhänger
@@ -10793,14 +10886,12 @@ Die Genehmigung ist den Kontrollberechtigten auf Verlangen vorzuzeigen.
 Der Genehmigungsinhaber ist verpflichtet, im Gebiet eines jeden EG- und EFTAMitgliedstaates dessen Rechts- und Verwaltungsvorschriften insbesondere für die
 Durchführung von Beförderungen und für den Strassenverkehr einzuhalten.
 
-EFTA-Staat amtlich zugelassen ist, sofern sie ausschließlich für die Güterbeförderung
-bestimmt sind.
-
-208
-
-Errichtung der EFTA. Übereink.
+219
 
 0.632.31
+
+Zolltarife
+
 Anhang P – Beilage 4
 
 Liste der Beförderungen, die von allen die Genehmigung
@@ -10844,11 +10935,11 @@ die Beförderung darf nur eine Hilfstätigkeit im Rahmen der gesamten Tätigkeit
 5. Die Beförderung von Medikamenten, medizinischen Geräten und Ausrüstungen
 sowie anderen zur Hilfsleistung in dringenden Notfällen (insbesondere bei Naturkatastrophen) bestimmten Gütern.
 
-209
+220
 
 0.632.31
 
-Zolltarife
+Errichtung der EFTA. Übereink.
 
 Anhang P – Beilage 5
 
@@ -10858,19 +10949,19 @@ zwischen den verschiedenen Mitgliedstaaten
 über die Güterbeförderung im Dreiländerverkehr
 –
 
-Abkommen vom 26. Mai 1998103 zwischen dem schweizerischen Bundesrat
+Abkommen vom 26. Mai 1998104 zwischen dem schweizerischen Bundesrat
 und der Regierung des Königreichs Norwegen über den internationalen Personen- und Güterverkehr auf der Strasse:
 Art. 4: Güterverkehr.
 
-103
-
-210
+104
 
 SR 0.741.619.598
 
+221
+
 0.632.31
 
-Errichtung der EFTA. Übereink.
+Zolltarife
 
 Anhang P – Beilage 6
 
@@ -10925,23 +11016,22 @@ die Beförderungen von Gütern, die auf Grund ihrer Beschaffenheit Nachtfahrten 
 – verderbliche landwirtschaftliche Erzeugnisse (z. B. Beeren, Obst und
 Gemüse, Pflanzen [einschliesslich Schnittblumen] und frisch gepresste
 Obstsäfte) während des gesamten Kalenderjahrs,
-211
+– Schlachtschweine und Geflügel,
+
+222
+
+Errichtung der EFTA. Übereink.
+
+–
+–
+–
 
 0.632.31
 
-Zolltarife
-
-–
-–
-–
-
-Schlachtschweine und Geflügel,
 frische Milch und verderbliche Milcherzeugnisse,
 Zirkusmaterial, die Musikinstrumente eines Orchesters, Bühnenausstattungen für Theater usw.,
 Tageszeitungen mit einem redaktionellen Teil und Postsendungen, die
 im Rahmen des gesetzlichen Dienstleistungsauftrags befördert werden.
-
-–
 
 Zur Vereinfachung der Genehmigungsverfahren können für eine beliebige Zahl von
 Fahrten Genehmigungen mit einer Geltungsdauer von bis zu zwölf Monaten erteilt
@@ -10950,11 +11040,11 @@ werden, sofern alle diese Fahrten gleichartig sind.
 genehmigt und von einem einzigen Amt gewährt. Sie werden gegen Bezahlung einer
 Gebühr für Verwaltungskosten gewährt.
 
-212
+223
 
 0.632.31
 
-Errichtung der EFTA. Übereink.
+Zolltarife
 
 Anhang P – Beilage 7
 
@@ -11002,11 +11092,12 @@ werden.
 Die Durchführung von parallelen oder zeitlich befristeten Verkehrsdiensten, die mit
 bestehenden Liniendiensten vergleichbar und auf deren Benutzer ausgerichtet sind,
 unterliegt der Pflicht zur Genehmigung nach dem in Abschnitt I festlegten Verfahren.
-213
+
+224
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 2.2 Die in diesem Punkt 2 genannten Fahrten verlieren die Eigenschaft des Gelegenheitsverkehrs auch dann nicht, wenn sie mit einer gewissen Häufigkeit ausgeführt
 werden.
@@ -11061,11 +11152,11 @@ d)
 
 die Haltestellen und die Fahrpläne.
 
-214
-
-Errichtung der EFTA. Übereink.
+225
 
 0.632.31
+
+Zolltarife
 
 4. Die Genehmigung muss dem in der Verordnung (EG) Nr. 2121/98 enthaltenen
 Muster entsprechen Verordnung (EG) Nr. 2121/98 der Kommission vom 2. Oktober
@@ -11100,7 +11191,7 @@ Mitgliedstaaten mit Ausnahme der Schweiz erfolgt gemäss den Bestimmungen des
 Artikels 6 der Verordnung (EWG) 684/92, geändert durch die Verordnung (EG)
 Nr. 11/98, wie im EWR-Abkommen und im Landverkehrsabkommen Schweiz–EG
 vereinbart ist, und die Einreichung der Genehmigungsanträge durch schweizerische
-Verkehrsunternehmer erfolgt gemäss den Bestimmungen des Kapitels 5 der Verordnung vom 25. November 1998104 über die Personenbeförderungskonzession (VPK).
+Verkehrsunternehmer erfolgt gemäss den Bestimmungen des Kapitels 5 der Verordnung vom 25. November 1998105 über die Personenbeförderungskonzession (VPK).
 Für Verkehrsdienste, die in einem Mitgliedsstaat genehmigungsfrei, in einem andern
 jedoch genehmigungspflichtig sind, beantragen die Verkehrsunternehmer die Genehmigung bei den zuständigen Behörden des Staates, in dem sich der Ausgangspunkt befindet.
 2. Die Genehmigung muss dem in der Verordnung (EG) Nr. 2121/98 enthaltenen
@@ -11108,17 +11199,17 @@ Muster entsprechen.
 3. Der Antragsteller legt zur Begründung seines Genehmigungsantrags alle zusätzlichen Informationen vor, die er für zweckdienlich hält oder um welche die Genehmigungsbehörde ersucht, insbesondere einen Fahrplan, anhand dessen die Einhaltung der Rechtsvorschriften über die Lenk- und Ruhezeiten überprüft werden kann.
 Verkehrsunternehmer von Mitgliedstaaten mit Ausnahme der Schweiz sollen eine
 Kopie der Gemeinschaftslizenz für die gewerbliche Personenbeförderung im grenzüberschreitenden Verkehr auf der Strasse, wie im EWR-Abkommen vereinbart ist,
-104
+105
+
+226
 
 [AS 1999 721, 2000 2103 Anhang Ziff. II 5, 2005 1167 Anhang Ziff. II 5, 2008 3547.
 AS 2009 6027 Art. 82 Ziff. 1]. Siehe heute: die V vom 4. November 2009 über die
 Personenbeförderung (SR 745.11).
 
-215
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 vorzeigen; Schweizer Verkehrsunternehmer sollen eine Kopie der vergleichbaren
 Schweizer Lizenz, die dem Betreiber des Liniendienstes erteilt wird, vorzeigen.
@@ -11171,12 +11262,11 @@ f)
 
 die zuständige Behörde eines Mitgliedstaates entscheidet auf Grund einer
 eingehenden Analyse, dass der genannte Verkehrsdienst die Funktionsfähigkeit eines vergleichbaren Eisenbahndienstes auf den betreffenden direkten
-
-216
-
-Errichtung der EFTA. Übereink.
+227
 
 0.632.31
+
+Zolltarife
 
 Teilstrecken ernsthaft beeinträchtigen würde. Jede auf Grund dieser Bestimmung getroffene Entscheidung wird zusammen mit ihrer Begründung
 den betroffenen Verkehrsunternehmern mitgeteilt. Ab dem 1. Januar 2000
@@ -11214,12 +11304,13 @@ Bei Erlöschen einer Genehmigung gilt das Verfahren gemäss den Bestimmungen des
 Artikels 9 der Verordnung (EWG) Nr. 684/92, wie im EWR-Abkommen vereinbart
 ist, und des Artikels 44 der VPK.
 
-217
+228
 
-0.632.31
+Errichtung der EFTA. Übereink.
+
 Art. 7
 
-Zolltarife
+0.632.31
 
 Pflichten des Beförderungsunternehmens
 
@@ -11264,9 +11355,11 @@ Fahrausweise
 1. Fahrgäste, die einen Linienverkehrsdienst – mit Ausnahme der Sonderformen des
 Linienverkehrs – benutzen, müssen während der ganzen Fahrt einen Einzel- oder
 Sammelfahrausweis mit sich führen, der folgende Angaben enthält:
-218
+229
 
-Errichtung der EFTA. Übereink.
+0.632.31
+
+Zolltarife
 
 –
 
@@ -11279,8 +11372,6 @@ die Gültigkeitsdauer des Fahrausweises,
 –
 
 den Beförderungspreis.
-
-0.632.31
 
 2. Die Fahrausweise nach Absatz 1 sind den Kontrollberechtigten auf Verlangen
 vorzuzeigen.
@@ -11331,11 +11422,11 @@ Lizenz wesentlich waren, unrichtige Angaben gemacht hat.
 Voraussetzungen, die für deren Erteilung Ausschlag gebend waren, nicht mehr
 erfüllt, insbesondere auf Verlangen der zuständigen Behörden des Mitgliedstaates, in
 deren Land der Verkehrsunternehmer ansässig ist. Sie unterrichtet davon unverzüglich die zuständigen Behörden des anderen Mitgliedstaates.
-219
+230
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 4. Bei einem schwerwiegenden Verstoss oder wiederholten geringfügigen Verstössen gegen die Vorschriften über die Sicherheit im Strassenverkehr, insbesondere die
 Bestimmungen betreffend die Fahrzeuge, die Lenk- und Ruhezeiten der Fahrer
@@ -11349,11 +11440,11 @@ erteilten Genehmigung verfügen.
 Diese Sanktionen bestimmen sich nach der Schwere des vom Inhaber der Genehmigung begangenen Verstosses und nach der Gesamtzahl der beglaubigten Kopien,
 über die dieser für seine grenzüberschreitenden Verkehrsdienste verfügt.
 
-220
+231
 
 0.632.31
 
-Errichtung der EFTA. Übereink.
+Zolltarife
 
 Anhang P – Beilage 8
 
@@ -11363,87 +11454,87 @@ Mitgliedstaaten über die Erteilung von Genehmigungen
 für die Personenbeförderung im Dreiländerverkehr
 –
 
-Abkommen vom 4. März 1999105 zwischen dem Schweizerischen Bundesrat
+Abkommen vom 4. März 1999106 zwischen dem Schweizerischen Bundesrat
 und der Regierung des Fürstentums Liechtenstein über den grenzübeschreitenden Personenverkehr auf der Strasse:
 Art. 3: Gelegentliche Personenbeförderungen.
 Art. 4: Regelmässige Personenbeförderungen und Pendelfahrten.
-Art. 5: Landesinterne Beförderungen106
+Art. 5: Landesinterne Beförderungen107
 
 –
 
-Abkommen vom 26. Mai 1998107 zwischen dem Schweizerischen Bundesrat
+Abkommen vom 26. Mai 1998108 zwischen dem Schweizerischen Bundesrat
 und der Regierung des Königreichs Norwegen über den grenzüberschreitenden Personen- und Güterverkehr auf der Strasse.
 Art. 3: Personenbeförderungen.
 Art. 6: Verbot landesinterner Beförderungen.
 
-105
 106
 107
+108
+
+232
 
 SR 0.741.619.514.1
 Kabotagerechte; im englischen Text wird dies mit «international transport» ausgedrückt.
 SR 0.741.619.598
 
-221
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
-
 Anhang P – Beilage 9
 
 Verzeichnis der bilateralen Abkommen zwischen den
 Mitgliedstaaten, die vollständig oder teilweise Aufgaben
 betreffen, die in den materiellen Geltungsbereich des Anhangs
 fallen
+
+109
+110
+111
+
 –
 
-Abkommen vom 26. Mai 1998108 zwischen dem Schweizerischen Bundesrat
+Abkommen vom 26. Mai 1998109 zwischen dem Schweizerischen Bundesrat
 und der Regierung des Königreichs Norwegen über den grenzüberschreitenden Personen- und Güterverkehr auf der Strasse.
 
 –
 
-Zollunion mit Liechtenstein: Abkommen vom 29. März 1923109 zwischen
+Zollunion mit Liechtenstein: Abkommen vom 29. März 1923110 zwischen
 der Schweiz und der Regierung des Fürstentums Liechtenstein über den Anschluss des Fürstentums Liechtenstein an das schweizerische Zollgebiet.
 
 –
 
-Abkommen vom 4. März 1999110 zwischen dem Schweizerischen Bundesrat
+Abkommen vom 4. März 1999111 zwischen dem Schweizerischen Bundesrat
 und der Regierung des Fürstentums Liechtenstein über den grenzüberschreitenden Personenverkehr auf der Strasse.
-
-108
-109
-110
-
-222
 
 SR 0.741.619.598
 SR 0.631.112.514
 SR 0.741.619.514.1
 
-Errichtung der EFTA. Übereink.
+233
 
 0.632.31
+
+Zolltarife
+
 Anhang P – Beilage 10
 
 Schweizer Grenzgebiet
 Das Grenzgebiet wird in Anhang 4 des Sitzungsberichts der 5. Sitzung des gemäss
 dem Abkommen von 1992 eingesetzten Gemischten Ausschusses definiert, die am
 2. April 1998 in Brüssel stattgefunden hat. In der Regel handelt es sich um das
-Gebiet im Umkreis von 10 km einer Zollstelle111.
+Gebiet im Umkreis von 10 km einer Zollstelle112.
 
-111
+112
+
+234
 
 Dieses Dokument ist bei den Verkehrsministerien der einzelnen Staaten erhältlich.
 (in der Schweiz: Bundesamt für Verkehr, 3003 Bern)
 
-223
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
-
-Anhang Q112
+Anhang Q113
 
 Luftverkehr
 (Art. 29 des Übereinkommens)
@@ -11480,9 +11571,8 @@ Gesellschaften
 
 1. Im Anwendungsbereich dieses Anhangs stehen nach dem Recht eines Mitgliedstaats gegründete Gesellschaften, die ihren satzungsmässigen Sitz, ihre Hauptverwaltung oder ihre Hauptniederlassung im Hoheitsgebiet eines Mitgliedstaats haben,
 natürlichen Personen gleich, die Staatsangehörige eines Mitgliedstaats sind.
-112
 
-224
+113
 
 Bereinigt durch die Beschlüsse des Rates Nr. 3/2004 vom 5. Nov. 2004 (AS 2005 1639
 2201), Nr. 1/2006 vom 3. Febr. 2006 (AS 2009 297), Nr. 5/2007 vom 13. Dez. 2007
@@ -11491,9 +11581,11 @@ Bereinigt durch die Beschlüsse des Rates Nr. 3/2004 vom 5. Nov. 2004 (AS 2005 1
 Nr. 4/2012 vom 6. Nov. 2012 (AS 2013 961) und Nr. 2/2013 vom 18. April 2013, in Kraft
 getreten für die Schweiz am 18. April 2013 (AS 2013 2097).
 
-Errichtung der EFTA. Übereink.
+235
 
 0.632.31
+
+Zolltarife
 
 2. Als Gesellschaften gelten die Gesellschaften des bürgerlichen Rechts und des
 Handelsrechts einschliesslich der Genossenschaften und die sonstigen juristischen
@@ -11553,11 +11645,11 @@ Aufsicht
 Die zuständigen Behörden werden alle im betreffenden Mitgliedstaat bestehenden
 Beihilferegelungen fortlaufend prüfen. Jeder Mitgliedstaat trägt Sorge, dass die
 anderen Mitgliedstaaten über Verfahren in Kenntnis gesetzt werden, mit denen die
-Einhaltung der Regeln von Artikel 6 sichergestellt werden soll, und sich gegebenen225
+Einhaltung der Regeln von Artikel 6 sichergestellt werden soll, und sich gegebenen236
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 falls vor einer endgültigen Entscheidung äussern können. Auf Verlangen eines
 Mitgliedstaats erörtert der Rat alle geeigneten Massnahmen, die im Hinblick auf den
@@ -11595,11 +11687,12 @@ wie sie in der Anlage zu diesem Anhang angeführt ist, erworben wurden, bleiben
 vom Ausserkrafttreten dieses Abkommens oder vom Rücktritt eines Mitgliedstaats
 unberührt.
 
-226
-
-Errichtung der EFTA. Übereink.
+237
 
 0.632.31
+
+Zolltarife
+
 Anhang Q – Anlage
 
 Im Sinne dieser Anlage gilt Folgendes:
@@ -11636,11 +11729,11 @@ Polen, der Republik Slowenien und der Slowakischen Republik und die Anpassungen 
 16. April 2003 (Abl. L 236 vom 23.9.2006, S. 33).
 (Art. 1–12, 14–18)
 
-227
+238
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 Nr. 2000/79
 Richtlinie des Rates vom 27. November 2000 über die Durchführung der von der
@@ -11672,11 +11765,11 @@ Nr. 96/67
 Richtlinie des Rates vom 15. Oktober 1996 über den Zugang zum Markt der Bodenabfertigungsdienste auf den Flughäfen der Gemeinschaft.
 (Art. 1–9, 11–23, 25)
 
-228
-
-Errichtung der EFTA. Übereink.
+239
 
 0.632.31
+
+Zolltarife
 
 Nr. 2027/97
 Verordnung des Rates vom 9. Oktober 1997 über die Haftung von Luftfahrtunternehmen bei Unfällen.
@@ -11710,11 +11803,11 @@ Verordnung des Europäischen Parlaments und des Rates vom 20. Dezember 2006
 zur Änderung der Verordnung (EWG) Nr. 3922/91 des Rates zur Harmonisierung
 der technischen Vorschriften und der Verwaltungsverfahren in der Zivilluftfahrt.
 
-229
+240
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 Nr. 8/2008
 Verordnung der Kommission vom 11. Dezember 2007 zur Änderung der Verordnung (EWG) Nr. 3922/91 des Rates in Bezug auf gemeinsame technische Vorschriften und Verwaltungsverfahren für den gewerblichen Luftverkehr mit Flächenflugzeugen.
@@ -11747,11 +11840,11 @@ Nr. 593/2007
 Verordnung der Kommission vom 31. Mai 2007 über die von der Europäischen
 Agentur für Flugsicherheit erhobenen Gebühren und Entgelte.
 
-230
-
-Errichtung der EFTA. Übereink.
+241
 
 0.632.31
+
+Zolltarife
 
 Nr. 736/2006
 Verordnung der Kommission vom 16. Mai 2006 über die Arbeitsweise der Europäischen Agentur für Flugsicherheit bei Inspektionen zur Kontrolle der Normung.
@@ -11783,11 +11876,11 @@ der Lufttüchtigkeit von Luftfahrzeugen und luftfahrttechnischen Erzeugnissen,
 Teilen und Ausrüstungen und die Erteilung von Genehmigungen für Organisationen
 und Personen, die diese Tätigkeiten ausführen.
 
-231
+242
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 Nr. 707/2006
 Verordnung der Kommission vom 8. Mai 2006 zur Änderung der Verordnung (EG)
@@ -11819,11 +11912,11 @@ Verordnung der Kommission vom 24. September 2007 zur Festlegung von Durchführun
 Zivilluftfahrt an interessierte Kreise nach Artikel 7 Absatz 2 der Richtlinie
 2003/42/EG des Europäischen Parlaments und des Rates.
 
-232
-
-Errichtung der EFTA. Übereink.
+243
 
 0.632.31
+
+Zolltarife
 
 Nr. 1321/2007
 Verordnung der Kommission vom 12. November 2007 zur Festlegung von Durchführungsbestimmungen für die Zusammenführung der gemäss der Richtlinie
@@ -11856,11 +11949,11 @@ Richtlinie 2004/36/EG des Europäischen Parlaments und des Rates in Bezug auf di
 Durchführung von Flugfeldinspektionen an Luftfahrzeugen, die Flughäfen in der
 Gemeinschaft anfliegen.
 
-233
+244
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 Nr. 127/2010
 Verordnung der Kommission vom 5. Februar 2010 zur Änderung der Verordnung
@@ -11893,11 +11986,11 @@ Festlegung der Durchführungsbestimmungen für die Erteilung von Lufttüchtigkei
 – A/c – [HB-IMJ, HB-IVZ, HB-JES] – Typ Gulfstream G-V
 – A/c – [HB-XJF, HB-ZCW, HB-ZDF] – Typ MD 900.
 
-234
-
-Errichtung der EFTA. Übereink.
+245
 
 0.632.31
+
+Zolltarife
 
 Nr. 690/2009
 Verordnung der Kommission vom 30. Juli 2009 zur Änderung der Verordnung (EG)
@@ -11931,11 +12024,11 @@ Verordnung 300/2008 des Europäischen Parlaments und des Rates vom 11. März
 2008 über gemeinsame Vorschriften für die Sicherheit in der Zivilluftfahrt und zur
 Aufhebung der Verordnung 2320/2002.
 
-235
+246
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 Nr. 272/2009
 Verordnung der Kommission vom 2 April 2009 zur Ergänzung der im Anhang der
@@ -11971,11 +12064,11 @@ Verordnung der Kommission vom 30. Juni 2010 zur Änderung der Verordnung (EU)
 Nr. 185/2010 zur Festlegung von detaillierten Massnahmen für die Durchführung
 der gemeinsamen Grundstandards für die Luftsicherheit.
 
-236
-
-Errichtung der EFTA. Übereink.
+247
 
 0.632.31
+
+Zolltarife
 
 Nr. 334/2011
 Verordnung der Kommission vom 7. April 2011 zur Änderung der Verordnung (EU)
@@ -12010,11 +12103,11 @@ Verordnung der Kommission vom 3. November 2010 zur Änderung der Verordnung
 Nr. 1087/2011
 Durchführungsverordnung der Kommission vom 27. Oktober 2011 zur Änderung
 der Verordnung (EU) Nr. 185/2010 zur Festlegung von detaillierten Massnahmen
-237
+248
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 für die Durchführung der gemeinsamen Grundstandards für die Luftsicherheit in
 bezug auf Sprengstoffdetektoren.
@@ -12048,11 +12141,11 @@ Durchführungsbeschluss der Kommission vom 17. August 2011 zur Änderung des
 Beschlusses 2010/774/EU der Kommission zur Festlegung detaillierter Massnahmen für die Durchführung der gemeinsamen Grundstandards für die Luftsicherheit
 bezüglich bezüglich Fracht und Postsendungen.
 
-238
-
-Errichtung der EFTA. Übereink.
+249
 
 0.632.31
+
+Zolltarife
 
 Nr. 9407/2011
 Durchführungsbeschluss der Kommission vom 21. Dezember 2011 zur Änderung
@@ -12084,18 +12177,19 @@ die Erbringung von Flugsicherungsdiensten im einheitlichen europäischen Luftrau
 Im Sinne dieser Konvention sind die Bestimmungen der Verordnung folgendermassen zu verstehen:
 a)
 
+250
+
 In den Artikel 3, Absatz 2, 7, Absatz 1 und 6, 8 Absatz 1 und 10, Absatz 1
 wird der Ausdruck ‹und die EFTA-Mitgliedstaaten› hinter den Begriff ‹Gemeinschaft› eingefügt.
 
-239
+Errichtung der EFTA. Übereink.
 
-0.632.31
 b)
 
-Zolltarife
+0.632.31
 
 Betreffend Island wird der letzte Satz von Artikel 14 wie folgt gelesen:
-‹Dieses System ist kompatibel mit Artikel 15 der Chicago Konvention113
+‹Dieses System ist kompatibel mit Artikel 15 der Chicago Konvention114
 betreffend der zivilen Luftfahrt und mit dem Abgabesystem der Eurocontrol
 in Bezug auf das von der ICAO verwaltete Abgabesystem der Nord-Atlantik
 Vereinbarung.›
@@ -12140,15 +12234,15 @@ Nr. 2006/23
 Richtlinie des Europäischen Parlaments und des Rates vom 5. April 2006 über eine
 gemeinschaftliche Fluglotsenlizenz
 
-113
-
-240
+114
 
 SR 0.748.0
 
-Errichtung der EFTA. Übereink.
+251
 
 0.632.31
+
+Zolltarife
 
 Nr. 730/2006
 Verordnung der Kommission vom 11. Mai 2006 über die Luftraumklassifizierung
@@ -12180,11 +12274,11 @@ Verordnung (EG) Nr. 2096/2005 der Kommission zur Festlegung gemeinsamer
 Anforderungen bezüglich der Erbringung von Flugsicherungsdiensten, betreffend
 Arbeitsmethoden und Betriebsverfahren.
 
-241
+252
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 Nr. 29/2009
 Verordnung der Kommission vom 16. Januar 2009 zur Festlegung der Anforderungen der Anforderungen an Datalink-Dienste im einheitlichen europäischen Luftraum.
@@ -12214,11 +12308,11 @@ Nr. 283/2011
 Verordnung der Kommission vom 22. März 2011 zur Änderung der Verordnung
 (EG) Nr. 633/2007 hinsichtlich der in Artikel 7 genannten Übergangsbestimmungen.
 
-242
-
-Errichtung der EFTA. Übereink.
+253
 
 0.632.31
+
+Zolltarife
 
 6. Sonstiges
 Nr. 90/314
@@ -12247,14 +12341,15 @@ Nr. 437/2003 des Europäischen Parlaments und des Rates über die statistische E
 Im Sinne dieser Konvention sind die Bestimmungen der Verordnung folgendermassen zu verstehen:
 a)
 
+254
+
 Diese Verordnung ist nicht anwendbar auf dem Territorium Liechtensteins.
 
-243
-
 0.632.31
-b)
 
-Zolltarife
+Errichtung der EFTA. Übereink.
+
+b)
 
 Für Island und Norwegen gilt folgende Tabelle:
 Island: Liste der gemeinschaftlichen Flughäfen
@@ -12289,9 +12384,6 @@ Bakki
 1
 
 Norwegen: Liste der gemeinschaftlichen Flughäfen
-
-244
-
 ICAO Code
 
 Name des Flughafens
@@ -12390,10 +12482,13 @@ Sogndal Haukåsen
 1
 1
 1
+255
 
 0.632.31
 
-Errichtung der EFTA. Übereink.
+256
+
+Zolltarife
 
 ICAO Code
 
@@ -12440,12 +12535,9 @@ Stavanger Sola
 1
 3
 
-245
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
-
 Anhang R
 
 Öffentliches Beschaffungswesen
@@ -12475,15 +12567,15 @@ Tätigkeit von einer zuständigen Behörde eines Mitgliedstaates gewährt wurden
 Verteilung von Gas oder Wärme oder die Versorgung dieser Netze mit
 Gas oder Wärme;
 
-246
-
-Errichtung der EFTA. Übereink.
+257
 
 0.632.31
 
+Zolltarife
+
 (ii) Nutzung eines geografisch abgegrenzten Gebietes zum Zwecke der Suche
-oder Förderung von Erdöl, Gas, Kohle oder anderen Festbrennstoffen114;
-(c) «private Vergabestellen, die öffentliche Dienstleistungen erbringen»: Vergabestellen, die nicht unter das GPA115 fallen, jedoch mit ausschliesslichen
+oder Förderung von Erdöl, Gas, Kohle oder anderen Festbrennstoffen115;
+(c) «private Vergabestellen, die öffentliche Dienstleistungen erbringen»: Vergabestellen, die nicht unter das GPA116 fallen, jedoch mit ausschliesslichen
 oder besonderen Rechten ausgestattet sind, die ihnen für die Ausübung dieser Tätigkeit von einer zuständigen Behörde eines Mitgliedstaates verliehen
 wurden und zu deren Tätigkeiten eine oder mehrere der unter den Ziffern i
 bis v genannten Tätigkeiten gehören:
@@ -12507,7 +12599,7 @@ Art. 3
 Wettbewerb
 
 Dieser Anhang gilt nicht für Aufträge, die Anbieter im Bereich des Schienenverkehrs, im Bereich der Energieversorgung mit Ausnahme der Stromversorgung sowie
-114
+115
 
 Infolge von Änderungen der nationalen Regeln für Beschaffungen durch private Vergabestellen in Norwegen und nach Festlegung alternativer Regeln, die sicherstellen, dass
 Beschaffungsstellen, die in der Nutzung von Erdöl oder Gas tätig sind, Beschaffungen auf
@@ -12517,13 +12609,13 @@ die geografisch abgegrenzte Gebiete zum Zwecke der Suche oder Förderung von Erd
 oder Gas nutzen. Die Ausnahme wurde auf Gesuch Norwegens erteilt, nachdem die
 EFTA-Überwachungsbehörde zum Schluss gekommen war, dass Norwegen die Ratsrichtlinie 94/22/EG korrekt umgesetzt hatte, was eine Voraussetzung für die Erteilung dieser
 Ausnahme ist.
-115 SR 0.632.231.422. Wie in Kraft am 21. Juni 2001
+116 SR 0.632.231.422. Wie in Kraft am 21. Juni 2001
 
-247
+258
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 private Vergabestellen, die öffentliche Dienstleistungen erbringen, tätigen, sobald
 diese Sektoren für Aufträge liberalisiert sind, die diese Anbieter ausschliesslich in
@@ -12567,19 +12659,19 @@ unter den in Artikel 5 festgesetzten Schwellenwerten liegt, anbelangt, so verpfl
 sich die Mitgliedstaaten, ihre Vergabestellen aufzufordern, die Lieferanten und
 Dienstleistungserbringer der anderen Mitgliedstaaten gemäss den Bestimmungen
 von Artikel 37 Absatz 2 der Konvention zu behandeln. Dieser Grundsatz berührt
-nicht Massnahmen, die durch die Entwicklung des Binnenmarktes116 der Schweiz
+nicht Massnahmen, die durch die Entwicklung des Binnenmarktes117 der Schweiz
 
-116
-
-248
+117
 
 Diese Ausnahme deckt nur Rechtsmittelverfahren ab, die durch das BG vom 6. Okt. 1995
 über den Binnenmarkt (SR 943.02) für Beschaffungen unterhalb der Schwellenwerte eingeführt worden sind. Das Gesetz behandelt die Entwicklung des Binnenmarkts Schweiz,
 unter Berücksichtigung des bundesstaatlichen Aufbaus der Schweiz.
 
-Errichtung der EFTA. Übereink.
+259
 
 0.632.31
+
+Zolltarife
 
 erforderlich werden oder andere Massnahmen, die durch Mitgliedstaaten notifiziert
 und in Anlage 12 aufgelistet sind.
@@ -12614,11 +12706,11 @@ Anhangs sicherstellen soll.
 Anlagen vorschlagen.
 3. Der Rat kann Artikel 5 dieses Anhangs und die dazugehörigen Anlagen ändern.
 
-249
+260
 
 0.632.31
 
-Zolltarife
+Errichtung der EFTA. Übereink.
 
 Anhang R – Anlage 1
 
@@ -12637,11 +12729,11 @@ oder lokalem Recht oder auf Grund von Vereinbarungen, die in Übereinstimmung
 mit diesem Recht stehen, tätig sind.
 Beispiele: Wasserversorgung Zug AG, Wasserversorgung Düdingen.
 
-250
+261
 
 0.632.31
 
-Errichtung der EFTA. Übereink.
+Zolltarife
 
 Anhang R – Anlage 2
 
@@ -12663,26 +12755,26 @@ erverv av vannfall, bergverk og annen fast eiendom m.v., kap. I, if. kap. V (LOV
 Vassdragsreguleringsloven (LOV 1917-12-14 17) oder Energiloven (LOV 1990-0629 50).
 Schweiz
 Stellen, die Elektrizität fortleiten und verteilen und denen gemäss Bundesgesetz vom
-24. Juni 1902117 betreffend die elektrischen Schwach- und Starkstromanlagen das
+24. Juni 1902118 betreffend die elektrischen Schwach- und Starkstromanlagen das
 Enteignungsrecht erteilt werden kann.
-Stellen, die Elektrizität erzeugen gemäss Bundesgesetz vom 22. Dezember 1916118
+Stellen, die Elektrizität erzeugen gemäss Bundesgesetz vom 22. Dezember 1916119
 über die Nutzbarmachung der Wasserkräfte und Bundesgesetz vom 23. Dezember
-1959119 über die friedliche Verwendung der Atomenergie.
+1959120 über die friedliche Verwendung der Atomenergie.
 Beispiele: CKW, ATEL, EGL.
 
-117
 118
 119
+120
+
+262
 
 SR 734.0
 SR 721.80
 [AS 1979 816, 2001 283. AS 2004 4719 Anhang Ziff. I 2]. Siehe heute: das Kernenergiegesetz vom 21. März 2003 (SR 732.1).
 
-251
-
 0.632.31
 
-Zolltarife
+Errichtung der EFTA. Übereink.
 
 Anhang R – Anlage 3
 
@@ -12698,21 +12790,22 @@ Stellen, die Wärme transportieren oder verteilen gemäss Lov om produksjon, omf
 (Energiloven).
 Schweiz
 Stellen, die gestützt auf eine Konzession gemäss Artikel 2 des Rohrleitungsgesetzes
-vom 4. Oktober 1963120 Gas befördern oder verteilen.
+vom 4. Oktober 1963121 Gas befördern oder verteilen.
 Stellen, die gestützt auf eine kantonale Konzession Fernwärme befördern oder
 verteilen.
 Beispiele: SWISSGAS AG, Gaznat SA, Gasverbund Ostschweiz AG, REFUNA
 AG, Cadbar SA.
 
-120
-
-252
+121
 
 SR 746.1
 
-Errichtung der EFTA. Übereink.
+263
 
 0.632.31
+
+Zolltarife
+
 Anhang R – Anlage 4
 
 Schürfen und Gewinnung von Öl und Gas
@@ -12724,20 +12817,20 @@ Norwegen
 Stellen gemäss Lov om petroleumsvirksomhet (LOV 1996-11-29 72) (Erdölgesetz)
 und Vorschriften gemäss dem Erdölgesetz oder Lov om undersøkelse etter og utvinning av petroleum i grunnen under norsk landområde (LOV 1973-05-04 21).
 Schweiz
-Stellen, die gestützt auf das Interkantonale Konkordat vom 24. September 1955121
+Stellen, die gestützt auf das Interkantonale Konkordat vom 24. September 1955122
 betreffend die Schürfung und Ausbeutung von Erdöl zwischen den Kantonen Zürich,
 Schwyz, Glarus, Zug, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St. Gallen, Aargau und Thurgau Öl und Gas gewinnen.
 Beispiel: Seag AG.
 
-121
+122
+
+264
 
 AS 1957 158
 
-253
-
 0.632.31
 
-Zolltarife
+Errichtung der EFTA. Übereink.
 
 Anhang R – Anlage 5
 
@@ -12752,11 +12845,11 @@ Norwegen
 Schweiz
 –
 
-254
+265
 
 0.632.31
 
-Errichtung der EFTA. Übereink.
+Zolltarife
 
 Anhang R – Anlage 6
 
@@ -12771,21 +12864,21 @@ jernbane, herunder sporvei, tunnelbane og forstadsbane m.m (LOV 1993-06-11 100)
 (Jernbaneloven).
 Schweiz
 Schweizerische Bundesbahnen (SBB)
-Stellen im Sinn von Artikel 1 Absatz 2 und Artikel 2 Absatz 1 des Eisenbahngesetzes vom 20. Dezember 1957122 (EBG), soweit sie öffentliche Transportdienstleistungen auf normalspurigen Bahnen und Schmalspurbahnen anbieten.123
+Stellen im Sinn von Artikel 1 Absatz 2 und Artikel 2 Absatz 1 des Eisenbahngesetzes vom 20. Dezember 1957123 (EBG), soweit sie öffentliche Transportdienstleistungen auf normalspurigen Bahnen und Schmalspurbahnen anbieten.124
 Beispiele: BLS, MthB, chemin de fer du Jura, RhB, FO, TPF.
 
-122
 123
+124
+
+266
 
 SR 742.101
 Ausgenommen sind Finanzbeteiligungen und Beteiligungen an Unternehmen, die nicht
 unmittelbar im Verkehrsbereich tätig sind.
 
-255
-
 0.632.31
 
-Zolltarife
+Errichtung der EFTA. Übereink.
 
 Anhang R – Anlage 7
 
@@ -12803,31 +12896,32 @@ Norwegen
 NSB BA und Stellen, die Landtransporte tätigen auf Grund von Lov om anlegg og
 drift av jernbane, herunder sporvei, tunnelbane og forstadsbane m.m (LOV 1993-0611 100) (Jernbaneloven).
 Schweiz
-Stellen, die Strassenbahnen gemäss Artikel 2 Absatz 1 Eisenbahngesetz vom 20. Dezember 1957124 (EBG) betreiben.
-Stellen, die öffentliche Verkehrsleistungen gemäss Artikel 4 Absatz 1 des Bundesgesetzes vom 29. März 1950125 über die Trolleybusunternehmungen bereitstellen.
+Stellen, die Strassenbahnen gemäss Artikel 2 Absatz 1 Eisenbahngesetz vom 20. Dezember 1957125 (EBG) betreiben.
+Stellen, die öffentliche Verkehrsleistungen gemäss Artikel 4 Absatz 1 des Bundesgesetzes vom 29. März 1950126 über die Trolleybusunternehmungen bereitstellen.
 Stellen, die gewerbsmässig mit regelmässigen Fahrten nach Fahrplan Reisende
 befördern auf Grund einer Konzession gemäss Artikel 4 des Bundesgesetzes vom
-18. Juni 1993126 über die Personenbeförderung und die Zulassung als Strassentransportunterneh-mung, wenn für deren Linien eine Erschliessungsfunktion nach Artikel
-5 Absatz 3 der Verordnung vom 18. Dezember 1995127 über Abgeltungen, Darlehen
+18. Juni 1993127 über die Personenbeförderung und die Zulassung als Strassentransportunterneh-mung, wenn für deren Linien eine Erschliessungsfunktion nach Artikel
+5 Absatz 3 der Verordnung vom 18. Dezember 1995128 über Abgeltungen, Darlehen
 und Finanzhilfen nach Eisenbahngesetz gegeben ist.
 
-124
 125
 126
+127
 
 SR 742.101
 SR 744.21
 [AS 1993 3128, 1997 2452, 1998 2859, 2000 2877. AS 2009 5631 Art. 64]. Siehe heute:
 das BG vom 20. März 2009 (SR 745.1).
-127 [AS 1996 443 2747, 1999 1070. AS 2009 5981 Art. 26 Bst. a]. Siehe heute: die V vom
+128 [AS 1996 443 2747, 1999 1070. AS 2009 5981 Art. 26 Bst. a]. Siehe heute: die V vom
 4. Nov. 2009 über die Konzessionierung und Finanzierung der Eisenbahninfrastruktur
 (SR 742.120).
 
-256
-
-Errichtung der EFTA. Übereink.
+267
 
 0.632.31
+
+Zolltarife
+
 Anhang R – Anlage 8
 
 Beschaffungsstellen im Bereich der Flughäfen
@@ -12838,19 +12932,18 @@ Liechtenstein
 Norwegen
 Flughäfen gemäss Luftfartsloven (LOV 1993-06-11 101).
 Schweiz
-Stellen, die auf Grund einer Konzession gemäss Artikel 37 Absatz 1 des Bundesgesetzes vom 21. Dezember 1948128 über die Luftfahrt Flughäfen betreiben.
+Stellen, die auf Grund einer Konzession gemäss Artikel 37 Absatz 1 des Bundesgesetzes vom 21. Dezember 1948129 über die Luftfahrt Flughäfen betreiben.
 Beispiele: Bern-Belp, Birrfeld, Grenchen, Samedan.
 
-128
+129
+
+268
 
 SR 748.0
 
-257
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
-
 Anhang R – Anlage 9
 
 Auftraggeber im Bereich des See- oder Binnenhafenverkehrs
@@ -12866,11 +12959,12 @@ Stellen gemäss Havneloven (LOV 1984-06-08 51).
 Schweiz
 –
 
-258
-
-Errichtung der EFTA. Übereink.
+269
 
 0.632.31
+
+Zolltarife
+
 Anhang R – Anlage 10
 
 Dienstleistungen
@@ -12883,7 +12977,7 @@ Codes der CPC
 
 Instandhaltung und Reparatur
 6112, 6122, 633, 886
-Landverkehr129 einschliesslich Geldtransport
+Landverkehr130 einschliesslich Geldtransport
 712 (ohne 71235) 7512,
 und Kurierdienste,
 87304
@@ -12895,19 +12989,19 @@ Postbeförderung im Landverkehr
 71235, 7321
 (ohne Eisenbahnverkehr) sowie Luftpostbeförderung
 Fernmeldewesen
-752130
+752131
 Finanzdienstleistungen:
 ex 81
 a) Versicherungsleistungen
 812, 814
-b) Bankleistungen und Wertpapiergeschäfte131
+b) Bankleistungen und Wertpapiergeschäfte132
 Datenverarbeitung und verbundene Dienstleistungen
 84
 Buchführung und Buchprüfung
 862
 Markt- und Meinungsforschung
 864
-Unternehmensberatung und verbundene Dienstleistungen 865, 866132
+Unternehmensberatung und verbundene Dienstleistungen 865, 866133
 Dienstleistungen von Architektur- und Ingenieurbüros; 867
 Stadt- und Landschaftsplanung; zugehörige wissenschaftliche und technische Beratung;
 technische Versuche und Analysen
@@ -12921,37 +13015,42 @@ vertraglicher Grundlage
 Abwasser- und Abfallbeseitigung sowie sonstige Ent94
 sorgung
 
-129
 130
 131
+132
 
 Ohne Eisenbahnverkehr.
 Ohne Fernsprech-, Telex-, Sprechfunk-, Funkruf- und Satellitenkommunikationsdienste.
 Ohne Verträge über Finanzdienstleistungen im Zusammenhang mit Ausgabe, Ankauf,
 Verkauf und Übertragung von Wertpapieren oder anderen Finanzinstrumenten sowie
 Dienstleistungen der Zentralbanken.
-132 Ohne Schiedsgerichts- und Schlichtungsleistungen.
+133 Ohne Schiedsgerichts- und Schlichtungsleistungen.
 
-259
+270
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 Die im Rahmen dieses Anhangs von den Mitgliedstaaten im Dienstleistungsbereich
 eingegangenen Verpflichtungen beschränken sich auf die anfänglichen Verpflichtungen, spezifiziert in den Verpflichtungslisten vom 15. April 1994, die von den
 Mitgliedstaaten im Rahmen des allgemeinen Abkommens über den Handel mit
-Dienstleistungen (GATS)133 unterbreitet worden sind.
+Dienstleistungen (GATS)134 unterbreitet worden sind.
 Dieser Anhang gilt nicht für:
+
+134
+135
+136
+
 1.
 
-die Vergabe von öffentlichen Dienstleistungsaufträgen an eine Stelle, die ihrerseits öffentlicher Auftraggeber im Sinne dieses Abkommens und der Anhänge 1, 2 oder 3 des GPA134 ist und diese Aufträge auf Grund eines ausschliesslichen Rechts erhält, das sie gemäss veröffentlichter Rechts- oder
+die Vergabe von öffentlichen Dienstleistungsaufträgen an eine Stelle, die ihrerseits öffentlicher Auftraggeber im Sinne dieses Abkommens und der Anhänge 1, 2 oder 3 des GPA135 ist und diese Aufträge auf Grund eines ausschliesslichen Rechts erhält, das sie gemäss veröffentlichter Rechts- oder
 Verwaltungsvorschriften innehat;
 
 2.
 
 die Vergabe von öffentlichen Dienstleistungsaufträgen an verbundene Unternehmen oder die Vergabe von öffentlichen Dienstleistungsaufträgen durch
-ein Gemeinschaftsunternehmen, das zum Zwecke der Ausführung von Tätigkeiten im Sinne von Artikel 3 dieses Abkommens135 aus mehreren Vergabestellen gebildet wurde, an eine dieser Vergabestellen oder ein mit ihr
+ein Gemeinschaftsunternehmen, das zum Zwecke der Ausführung von Tätigkeiten im Sinne von Artikel 3 dieses Abkommens136 aus mehreren Vergabestellen gebildet wurde, an eine dieser Vergabestellen oder ein mit ihr
 verbundenes Unternehmen, sofern mindestens 80% des durchschnittlichen
 Umsatzes dieses Unternehmens in den letzten drei Jahren aus der Erbringung
 dieser Dienstleistungen an verbundene Unternehmen stammen. Falls die
@@ -12972,19 +13071,15 @@ Arbeitsverträge;
 Verträge über Erwerb, Entwicklung, Produktion oder Koproduktion von
 Programmelementen durch Sendeanstalten sowie Verträge über Sendezeiten.
 
-133
-134
-135
-
-260
-
 SR 0.632.20 Anhang 1B
 SR 0.632.231.422
 Im englischen und französischen Text lautet der Verweis: Artikel 3 dieses Anhangs.
 
+271
+
 0.632.31
 
-Errichtung der EFTA. Übereink.
+Zolltarife
 
 Anhang R – Anlage 11
 
@@ -13012,17 +13107,17 @@ Sonstige Bauleistungen
 Die im Rahmen dieses Anhangs von den Mitgliedstaaten in den Bauleistungen
 eingegangenen Verpflichtungen beschränken sich auf die anfänglichen Verpflichtungen, spezifiziert in den Verpflichtungslisten vom 15. April 1994, die von den
 Mitgliedstaaten im Rahmen des Allgemeinen Abkommens über den Handel mit
-Dienstleistungen (GATS)136 unterbreitet worden sind.
+Dienstleistungen (GATS)137 unterbreitet worden sind.
 
-136
+137
+
+272
 
 SR 0.632.20 Anhang 1B
 
-261
-
 0.632.31
 
-Zolltarife
+Errichtung der EFTA. Übereink.
 
 Anhang R – Anlage 12
 
@@ -13030,19 +13125,19 @@ Von den Mitgliedstaaten notifizierte Massnahmen
 Von der Schweiz notifizierte Massnahmen:
 –
 
-137
-
-262
+138
 
 Die Rechtsmittel gemäss Artikel 9 des Anhangs, die auf der Grundlage des
-Bundesgesetzes über den Binnenmarkt vom 6. Oktober 1995137 in den Kantonen und Gemeinden für Aufträge unterhalb der Schwellenwerte eingeführt
+Bundesgesetzes über den Binnenmarkt vom 6. Oktober 1995138 in den Kantonen und Gemeinden für Aufträge unterhalb der Schwellenwerte eingeführt
 wurden.
 
 SR 943.02
 
+273
+
 0.632.31
 
-Errichtung der EFTA. Übereink.
+Zolltarife
 
 Anhang R – Anlage 13
 
@@ -13074,11 +13169,11 @@ Die Bestimmungen des Anhangs finden keine Anwendung auf Verträge oder Wettbewer
 Tätigkeiten gemäss Artikel 2 des Anhangs oder zu deren Ausübung ausserhalb jedes
 Mitgliedstaates vergeben, falls kein Netz oder das geografische Gebiet des entsprechenden Mitgliedstaates nicht benützt wird.
 
-263
+274
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
 
 Weiterverkauf oder Vermietung an Dritte
 Die Bestimmungen des Anhangs sind nicht anwendbar auf Vergaben von Aufträgen
@@ -13109,15 +13204,16 @@ Besondere Bedeutung für Anbieter im Bereich des Schienenverkehrs
 Die Bestimmungen dieses Anhangs sind nicht anwendbar auf Verträge von Beschaffungsstellen, die eine Tätigkeit gemäss Artikel 2(a) des Anhangs ausüben, falls der
 Vertrag die Refinanzierung mittels «sale and lease back» eines gemäss den Bestimmungen dieses Abkommens vergebenen Lieferauftrages zum Gegenstand hat.
 
-264
-
-Errichtung der EFTA. Übereink.
+275
 
 0.632.31
+
+Zolltarife
+
 Anhang R – Anlage 14
 
 Beschaffungs- und Beschwerdeverfahren
-Die folgenden Bestimmungen des GPA138 sind auf den Anhang anwendbar:
+Die folgenden Bestimmungen des GPA139 sind auf den Anhang anwendbar:
 Art. II
 Auftragsbewertung
 Art. III
@@ -13156,34 +13252,33 @@ Art. XXIII
 Ausnahmebestimmungen zum Übereinkommen
 Art. XXIV(6)(a & b) Schlussbestimmungen (Berichtigungen oder Änderungen)
 
-138
+139
+
+276
 
 SR 0.632.231.422
 
-265
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
-
 Anhang S
 
 Organe, Ausschüsse und andere Gremien,
 die den Rat unterstützen
 (Artikel 43 Absatz 3 des Übereinkommens)
 Ausschüsse
-1. …139
-2. Ausschuss für technische Handelshemmnisse140
-3. Ausschuss für Ursprungsbezeichnung und Zollsachverständige141
-4. …142
-5. Ausschuss für Wirtschaftsfragen143
-6. …144
-7. Ausschuss für die Abgeordneten des Parlamentes145
-8. Konsultativer Ausschuss146
-9. Budgetausschuss147
-10. Rechnungsprüfungsausschuss148
-11. …149
-12. Ausschuss für Drittlandbeziehungen150
+1. …140
+2. Ausschuss für technische Handelshemmnisse141
+3. Ausschuss für Ursprungsbezeichnung und Zollsachverständige142
+4. …143
+5. Ausschuss für Wirtschaftsfragen144
+6. …145
+7. Ausschuss für die Abgeordneten des Parlamentes146
+8. Konsultativer Ausschuss147
+9. Budgetausschuss148
+10. Rechnungsprüfungsausschuss149
+11. …150
+12. Ausschuss für Drittlandbeziehungen151
 13. Saatgutausschuss (Anhang E)
 14. Ausschuss für ökologischer Landbau (Anhang F)
 15. Unter Annex I geschaffener Ausschuss
@@ -13191,7 +13286,6 @@ Ausschüsse
 17. Ausschuss für Landverkehr (Anhang P)
 18. Ausschuss für Luftverkehr (Anhang Q)
 
-139
 140
 141
 142
@@ -13203,8 +13297,7 @@ Ausschüsse
 148
 149
 150
-
-266
+151
 
 Ratsentscheid Nr. 2/2010 vom 17. Mai 2010 (AS 2010 3531).
 Ratsentscheid Nr. 10/84, ergänzt durch die Ratsentscheide Nr. 8/88 und 4/94.
@@ -13220,29 +13313,30 @@ EFTA/C.SR 14/92 (EFTA/EEA 46/92 Abs. 14) und Ratsentscheid Nr. 6/98.
 Ratsentscheid Nr. 2/2010 vom 17. Mai 2010 (AS 2010 3531).
 Ratsentscheid Nr. 2/96.
 
-Errichtung der EFTA. Übereink.
-
-0.632.31
-
-19. Ausschuss für öffentliches Beschaffungswesen (Anhang R)
-20. Ausschuss über Handelserleichterung151
-Expertengruppen
-1.–6.
-
-151
-152
-
-…152
-
-Ratsentscheid Nr. 1/2010 vom 17. Mai 2010 (AS 2010 3989).
-Ratsentscheid Nr. 2/2010 vom 17. Mai 2010 (AS 2010 3531).
-
-267
+277
 
 0.632.31
 
 Zolltarife
 
+19. Ausschuss für öffentliches Beschaffungswesen (Anhang R)
+20. Ausschuss über Handelserleichterung152
+Expertengruppen
+1.–6.
+
+152
+153
+
+278
+
+…153
+
+Ratsentscheid Nr. 1/2010 vom 17. Mai 2010 (AS 2010 3989).
+Ratsentscheid Nr. 2/2010 vom 17. Mai 2010 (AS 2010 3531).
+
+Errichtung der EFTA. Übereink.
+
+0.632.31
 Anhang T
 
 Schiedsgerichtsbarkeit
@@ -13280,11 +13374,11 @@ höchstens drei Monate verlängert werden.
 10. Die Ausgaben des Schiedsgerichts inklusive die Entschädigung seiner Mitglieder
 werden von den Streitparteien zu gleichen Teilen getragen. An die Mitglieder eines
 unter diesen Artikeln eingesetzten Schiedsgerichtes ausgerichtete Honorare und
-268
-
-Errichtung der EFTA. Übereink.
+279
 
 0.632.31
+
+Zolltarife
 
 Spesen werden gemäss den im Zeitpunkt der Einsetzung des Schiedsgerichtes massgebenden Tabellen des Rates geregelt.
 Art. 2
@@ -13324,12 +13418,11 @@ gemäss Absatz 1 von gleichem Umfang sind.
 Ersuchen um Schiedsgerichtsbarkeit gemäss Absatz 2 oder innerhalb einer von den
 Streitparteien vereinbarten Frist bekannt.
 
-269
+280
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
-
 Anhang U
 
 Territoriale Anwendung
@@ -13350,9 +13443,10 @@ im Folgenden die «EFTA-Staaten»,
 am 21. Juni 2001 in Vaduz zur Unterzeichnung des Abkommens zur Änderung des
 Übereinkommens zur Errichtung der Europäischen Freihandelsassoziation versammelt, haben die folgenden Erlasse verabschiedet:
 1.
-2.
 
 das Abkommen zur Änderung des Übereinkommens zur Errichtung der Europäischen Freihandelsassoziation;
+
+2.
 
 die unten stehenden Erlasse, welche dem Abkommen zur Änderung des
 Übereinkommens zur Errichtung der Europäischen Freihandelsassoziation
@@ -13372,9 +13466,9 @@ Anhang H des Übereinkommens – Notifikationsverfahren für
 Entwürfe von technischen Vorschriften und Vorschriften betreffend
 Dienste der Informationsgesellschaft
 
-270
+281
 
-Errichtung der EFTA. Übereink.
+0.632.31
 
 Anhang VI
 
@@ -13387,7 +13481,9 @@ Anhang XI
 Anhang XII
 Anhang XIII
 
-0.632.31
+282
+
+Zolltarife
 
 Anhang M des Übereinkommens – Gegenseitige Anerkennung von
 Konformitätsbewertungen
@@ -13442,16 +13538,17 @@ Strassenverkehrsabkommen zwischen den Mitgliedstaaten über die Erteilung von Ge
 Personenbeförderung im Dreiländerverkehr
 Beilage 9
 Verzeichnis der bilateralen Abkommen zwischen den
-271
-
-0.632.31
-
-Zolltarife
-
 Mitgliedstaaten, die vollständig oder teilweise
 Aufgaben betreffen, die in den materiellen Geltungsbereich des Anhangs fallen
 Beilage 10 Schweizer Grenzgebiet
-Anhang XIV Anhang U des Übereinkommens – Luftverkehr
+
+Errichtung der EFTA. Übereink.
+
+0.632.31
+
+Anhang XIV
+
+Anhang U des Übereinkommens – Luftverkehr
 Anlage
 Anhang XV Anlange V des Übereinkommens – Öffentliches Beschaffungswesen
 Anlage 1
@@ -13508,16 +13605,16 @@ Wettbewerb;
 
 Gegenseitige Anerkennung der Konformitätsbewertungen;
 
-272
-
-Errichtung der EFTA. Übereink.
-
-0.632.31
-
 4.
 
 Gleichzeitige Anwendung des Anhangs I (konsolidierte Fassung) über die
 gegenseitige Anerkennung der Konformitätsbewertungen und des Abkommens über die gegenseitige Anerkennung zwischen der Schweiz und der EG;
+
+283
+
+0.632.31
+
+Zolltarife
 
 5.
 
@@ -13540,20 +13637,17 @@ Geschehen zu Vaduz am 21. Juni 2001, in einer einzigen authentischen Fassung in
 englischer Sprache, welche bei der Regierung von Norwegen hinterlegt wird.
 (Es folgen die Unterschriften)
 
-273
+284
+
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
-
-Anhang V153
+Anhang V154
 (Art. 8)
 
 Basisagrarprodukte
 
-153
-
-274
+154
 
 Eingefügt durch Ziff. II des Beschlusses Nr. 2/2012 des Rates vom 21. Juni 2012, von der
 BVers genehmigt am 13. März 2013 (AS 2013 2033; BBl 2013 1257 1377). Bereinigt
@@ -13564,15 +13658,20 @@ kann eingesehen werden auf der Internetseite der EFTA unter folgender Adresse:
 www.efta.int > Legal Texts > EFTA Convention > Annexes and Protocols oder:
 www.efta.int/legal-texts/efta-convention/annexes.
 
-Errichtung der EFTA. Übereink.
+285
 
 0.632.31
-Anhang W154
+
+Zolltarife
+
+Anhang W155
 (Art. 8)
 
 Verarbeitete Landwirtschaftsprodukte
 
-154
+155
+
+286
 
 Eingefügt durch Ziff. II des Beschlusses Nr. 2/2012 des Rates vom 21. Juni 2012, von der
 BVers genehmigt am 13. März 2013 und in Kraft getreten für die Schweiz am 1. Juli 2013
@@ -13581,19 +13680,16 @@ Anhang W des Übereinkommens ist nur in englischer Originalsprache verfügbar un
 eingesehen werden auf der Internetseite der EFTA unter folgender Adresse: www.efta.int
 > Legal Texts > EFTA Convention > Annexes and Protocols.
 
-275
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
-
-Anhang X155
+Anhang X156
 (Art. 8)
 
 Landwirtschaftliche Erzeugnisse, welche nicht in
-die Kapitel 1–24 des Harmonisierten Systems (HS)156 fallen
+die Kapitel 1–24 des Harmonisierten Systems (HS)157 fallen
 
-155
+156
 
 Eingefügt durch Ziff. II des Beschlusses Nr. 2/2012 des Rates vom 21. Juni 2012, von der
 BVers genehmigt am 13. März 2013 und in Kraft getreten für die Schweiz am 1. Juli 2013
@@ -13601,13 +13697,13 @@ BVers genehmigt am 13. März 2013 und in Kraft getreten für die Schweiz am 1. J
 Anhang X des Übereinkommens ist nur in englischer Originalsprache verfügbar und
 kann eingesehen werden auf der Internetseite der EFTA unter folgender Adresse:
 www.efta.int > Legal Texts > EFTA Convention > Annexes and Protocols.
-156 SR 0.632.11
+157 SR 0.632.11
 
-276
+287
 
 0.632.31
 
-Errichtung der EFTA. Übereink.
+Zolltarife
 
 Geltungsbereich der Änderung am 1. Juni 2002
 Vertragsstaaten
@@ -13623,6 +13719,8 @@ Schweiz
 24 April
 8. März
 12. April
+
+288
 
 Inkrafttreten
 
@@ -13641,12 +13739,9 @@ Inkrafttreten
 2002
 2002
 
-277
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
-
 Gemeinsame Erklärung
 
 Weiterentwicklung des Rechts
@@ -13659,11 +13754,12 @@ vom 21. Juni 2001 zur Ergänzung des EFTA-Übereinkommens das Übereinkommen
 mit den gemeinsamen Entwicklungen des EWR-Abkommens und der sektoriellen
 Abkommen Schweiz–EG in Übereinstimmung bringen.
 
-278
-
-Errichtung der EFTA. Übereink.
+289
 
 0.632.31
+
+Zolltarife
+
 Gemeinsame Erklärung
 
 Wettbewerb
@@ -13675,11 +13771,11 @@ Austausch von Informationen für die Erleichterung der wirksamen Umsetzung von
 Artikel 18 (ex-Artikel 15) des Übereinkommens. Soweit wünschbar kommt es zum
 Abschluss von Kooperationsabkommen.
 
-279
+290
 
 0.632.31
 
-Zolltarife
+Errichtung der EFTA. Übereink.
 
 Gemeinsame Erklärung
 
@@ -13689,11 +13785,12 @@ von Konformitätsbewertungen in das Übereinkommen aufzunehmen. Sie stimmen
 darin überein, dass die in Artikel 53 und 59 des Übereinkommens (konsolidierte
 Fassung) und Artikel 10 des Anhangs I getroffenen Lösungen das gute Funktionieren der Zusammenarbeit auf diesem Gebiet, einschliesslich derjenigen mit der Europäischen Gemeinschaft, nicht behindern wird. Bei Bedarf werden die Mitgliedstaaten diese Bestimmungen überprüfen.
 
-280
-
-Errichtung der EFTA. Übereink.
+291
 
 0.632.31
+
+Zolltarife
+
 Gemeinsame Erklärung
 
 Parallele Anwendung des Anhangs I (konsolidierte Fassung)
@@ -13702,7 +13799,7 @@ Anerkennung zwischen der Schweiz und
 der Europäischen Gemeinschaft
 Es besteht Einigkeit zwischen den Mitgliedstaaten, dass dieser Anhang parallel zum
 Abkommen zwischen der Schweiz und der Europäischen Gemeinschaft über die
-gegenseitige Anerkennung von Konformitätsbewertungen157 angewendet wird.
+gegenseitige Anerkennung von Konformitätsbewertungen158 angewendet wird.
 Die Mitgliedstaaten verpflichten sich, die Anlagen des Anhangs I (konsolidierte
 Fassung) spätestens einen Monat nach dessen Inkrafttreten zu aktualisieren.
 Um allfällige Zweifel zu vermeiden, bestätigen die Mitgliedstaaten, dass Berichte,
@@ -13711,16 +13808,15 @@ Abkommens über die gegenseitige Anerkennung zwischen der Schweiz und der
 Europäischen Gemeinschaft anerkannten Stellen unter diesem Anhang anerkannt
 werden.
 
-157
+158
+
+292
 
 SR 0.946.526.81
 
-281
+Errichtung der EFTA. Übereink.
 
 0.632.31
-
-Zolltarife
-
 Gemeinsame Erklärung
 
 Gegenseitige Anerkennung der Guten Klinischen Praxis (GCP)
@@ -13736,11 +13832,12 @@ bald als möglich detaillierte Vereinbarungen über die gegenseitige Anerkennung
 amtlichen Überwachung dieser Prüfungen erwogen und die praktischen Modalitäten
 in einem besonderen Kapitel festgelegt werden.
 
-282
-
-Errichtung der EFTA. Übereink.
+293
 
 0.632.31
+
+Zolltarife
+
 Gemeinsame Erklärung
 
 Kontingente für den Schwerverkehr
@@ -13750,11 +13847,11 @@ dass ihre Vereinbarungen im Lichte ihrer Erfahrungen und Bedürfnisse nochmals
 überdacht werden. Die Schweiz wird dem Rat regelmässig entsprechende Statistiken
 und Informationen über die tatsächliche Verwendung solcher Kontingente zukommen lassen.
 
-283
+294
 
 0.632.31
 
-Zolltarife
+Errichtung der EFTA. Übereink.
 
 Gemeinsame Erklärung
 
@@ -13762,11 +13859,12 @@ Investitionsschutz in Beziehung zu Drittländern
 Die Mitgliedstaaten sind bestrebt, sich auf gemeinsame Leitlinien zu einigen, um die
 Kapitalanlagen ihrer jeweiligen Investoren in Drittstaaten zu schützen.
 
-284
-
-Errichtung der EFTA. Übereink.
+295
 
 0.632.31
+
+Zolltarife
+
 Erklärung
 
 Erklärung von Norwegen und der Schweiz zu Protokoll 1 zur
@@ -13776,21 +13874,27 @@ Die in den Ziffern 1.2 und 1.3 des Protokolls zur Anlage 2 zu Anhang K des EFTA�
 der Beiträge an die Arbeitslosenversicherung sollen vor Inkrafttreten des Abkommens vom 21. Juni 2001 zur Änderung des Übereinkommens zur Errichtung der
 Europäischen Freihandelsassoziation zwischen den Arbeitsmarktbehörden Norwegens und der Schweiz festgelegt werden.
 
-285
+296
 
 0.632.31
 
-Zolltarife
+Errichtung der EFTA. Übereink.
 
-Gemeinsame Erklärung158
+Gemeinsame Erklärung159
 
 Weitere Liberalisierung in Bezug auf Basisagrarprodukte
 
-158
-
-286
+159
 
 Eingefügt durch Ziff. III des Beschlusses Nr. 2/2012 des Rates vom 21. Juni 2012, mit
 Wirkung für die Schweiz am 1. Juli 2013 (AS 2013 2033; BBl 2013 1257 1377).
 Die gemeinsame Erklärung ist nur in englischer Originalsprache verfügbar und kann eingesehen werden auf der Internetseite der EFTA unter folgender Adresse:
 www.efta.int > LegalTexts > EFTA Convention > Annexes and Protocols.
+
+297
+
+0.632.31
+
+298
+
+Zolltarife
