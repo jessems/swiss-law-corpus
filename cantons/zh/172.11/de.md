@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.11"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/123549/de"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/123553/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22227"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ leitet und koordiniert das Verfahren.
 § 3. 1 Vor Ablauf der Legislatur erstellt der Regierungsrat einen c. Legislaturbericht
 Legislaturbericht.
 
-1. 1. 14 - 83
+1. 4. 14 - 84
 
 1
 
@@ -138,7 +138,7 @@ laufenden Jahres erforderlichen Korrekturmassnahmen.
 4 Die Staatskanzlei stellt die Berichtsentwürfe der Finanzdirektion
 zur Besonderen Stellungnahme zu.
 
-1. 1. 14 - 83
+1. 4. 14 - 84
 
 3
 
@@ -234,7 +234,7 @@ c. Beziehungspflege mit Regierungen des In- und Auslands,
 d. Mitwirkung bei aussenpolitischen Entscheiden des Bundes im
 Rahmen des Bundesrechts.
 
-1. 1. 14 - 83
+1. 4. 14 - 84
 
 5
 
@@ -322,7 +322,7 @@ des Regierungsrates die Öffentlichkeit.
 Regierungsrates teil.
 3 Sie oder er leitet die Kommunikationsabteilung des Regierungsrates und ist der Staatsschreiberin oder dem Staatsschreiber unterstellt.
 
-1. 1. 14 - 83
+1. 4. 14 - 84
 
 7
 
@@ -412,7 +412,7 @@ Vorstössen, zu Initiativen und zu Ergebnissen von Kommissionsberatungen, ausgen
 d. Erlass, Änderung und Aufhebung von Verordnungen,
 e. Vernehmlassungen an die Bundesversammlung sowie den Bundesrat und seine Departemente,
 
-1. 1. 14 - 83
+1. 4. 14 - 84
 
 9
 
@@ -500,7 +500,7 @@ Verwaltungseinheit delegiert, gilt deren Eingabe als solche der Direktion.
 2 Die Eingaben werden den Akten beigelegt.
 3 Die Konferenz der Generalsekretärinnen und -sekretäre regelt
 die Einzelheiten.
-1. 1. 14 - 83
+1. 4. 14 - 84
 
 11
 
@@ -598,7 +598,7 @@ besondere Vollmachten erteilen.
 Beschlüssen
 oder ausnahmsweise durch besondere Mitteilung eröffnet.
 
-1. 1. 14 - 83
+1. 4. 14 - 84
 
 13
 
@@ -694,7 +694,7 @@ Einheiten aus.
 4 Sie gewährleisten die Aufgabenerfüllung der in ihrem Zuständigkeitsbereich liegenden Anstalten und die zweckmässige Verwendung
 der Mittel von Fonds.
 
-1. 1. 14 - 83
+1. 4. 14 - 84
 
 15
 
@@ -780,7 +780,7 @@ b. in den Aufgabenbereichen gemäss Anhang 3 dieser Verordnung.
 2 Die Direktionsvorsteherin oder der Direktionsvorsteher kann Verwaltungseinheiten und Mitarbeitende ermächtigen, in bestimmten
 Aufgabenbereichen namens der Direktion zu entscheiden.
 
-1. 1. 14 - 83
+1. 4. 14 - 84
 
 17
 
@@ -866,7 +866,7 @@ Regierungsrates und der Staatskanzlei.
 2 Die Mitglieder bezeichnen ihre Stellvertretung.
 3 Vertretungen der obersten kantonalen Gerichte und der Finanzkontrolle werden zu den Sitzungen des Forums eingeladen.
 
-1. 1. 14 - 83
+1. 4. 14 - 84
 
 19
 
@@ -961,7 +961,7 @@ seit 1. Januar 2012.
 In Kraft seit 1. Januar 2012.
 2
 
-1. 1. 14 - 83
+1. 4. 14 - 84
 
 21
 
@@ -989,6 +989,8 @@ Kraft seit 1. Januar 2014.
 Kraft seit 1. Januar 2014.
 27 Eingefügt durch RRB vom 23. Oktober 2013 (OS 68, 456; ABl 2013-11-01). In
 Kraft seit 1. Januar 2014.
+28 Eingefügt durch RRB vom 29. Januar 2014 (OS 69, 117; ABl 2014-02-14). In
+Kraft seit 1. April 2014.
 
 22
 
@@ -1049,7 +1051,7 @@ Enteignungsrecht
 Rechtsetzungstechnik
 Übertretungsstrafrecht und Aufsicht über die Statthalterämter
 
-1. 1. 14 - 83
+1. 4. 14 - 84
 
 23
 
@@ -1139,7 +1141,7 @@ weiterer Risikoaktivitäten
 19. Wirtschaftliche Landesversorgung
 20. Gastgewerbe, Ruhetage und Ladenöffnung
 
-1. 1. 14 - 83
+1. 4. 14 - 84
 
 25
 
@@ -1219,20 +1221,21 @@ Beiträge)
 12. Vermessungswesen und Kantonsgrenzen
 13. Geographisches Informationssystem (GIS)
 14.13 Datenlogistik
-15. Energie und Lufthygiene
-16. Wasserbau, Gewässernutzung, Gewässerschutz
-17. Abfallwirtschaft
-18. Störfallvorsorge und biologische Sicherheit
-19. Schutz vor Naturgefahren
-20. Naturschutz
-21. Bodenschutz
-22. Landwirtschaft einschliesslich Meliorationswesen
-23. Landwirtschaftliche Berufsbildung
-24. Forstwesen
-25. Fischerei und Jagd
-26. Lärmschutz
+15.28 Gebäude- und Wohnungsregister
+16. Energie und Lufthygiene
+17. Wasserbau, Gewässernutzung, Gewässerschutz
+18. Abfallwirtschaft
+19. Störfallvorsorge und biologische Sicherheit
+20. Schutz vor Naturgefahren
+21. Naturschutz
+22. Bodenschutz
+23. Landwirtschaft einschliesslich Meliorationswesen
+24. Landwirtschaftliche Berufsbildung
+25. Forstwesen
+26. Fischerei und Jagd
+27. Lärmschutz
 
-1. 1. 14 - 83
+1. 4. 14 - 84
 
 27
 
@@ -1300,7 +1303,7 @@ b. Amt für Verkehr
 4.2 Administrativ angegliederte Einheiten
 a. Zürcher Verkehrsverbund ZVV
 
-1. 1. 14 - 83
+1. 4. 14 - 84
 
 29
 
@@ -1386,7 +1389,7 @@ Verordnungen
 
 4.2 Amt für Verkehr
 
-1. 1. 14 - 83
+1. 4. 14 - 84
 
 Gesamter Aufgabenbereich, einschliesslich
 Anordnungen betreffend die Erwerbstätigkeit
@@ -1481,7 +1484,7 @@ b. Aufsicht über die Adoptionsvermittlung.
 7. Baudirektion
 7.114, 19 Amt für Landschaft und Natur
 
-1. 1. 14 - 83
+1. 4. 14 - 84
 
 a. Anordnungen im Bereich Bodenschutz,
 b. Anordnungen im Bereich Direktzahlungen,
