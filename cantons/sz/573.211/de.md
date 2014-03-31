@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "573.211"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/86078/de"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/86080/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17510"
 format: "pdf-layout"
 ---
@@ -97,6 +97,25 @@ Sämtliche Personenbezeichnungen beziehen sich gleichermassen auf Frauen und Mä
 
 <sup>3</sup> Der Kantonsapotheker ist zuständig zur Erteilung von Ausnahmebewilligungen für den Versandhandel (Art. 27 Abs. 4 HMG).
 
+###### § 9a[^5] Datenbekanntgabe
+
+<sup>1</sup> Zur Bekämpfung des Missbrauchs mit gefälschten oder mehrfach beschafften Rezepten dürfen der Kantonsapotheker und der Kantonsarzt den Apothekern und Ärzten folgende Informationen bekanntgeben:
+
+- a) Name und Vorname;
+- b) Adresse, Wohnort und Wohnkanton;
+- c) Geburtsdatum und Geschlecht;
+- d) Kopie des gefälschten oder mehrfach beschafften Rezepts.
+
+<sup>2</sup> Der Datenaustausch kann im Abrufverfahren erfolgen.
+
+<sup>3</sup> Das zuständige Departement erlässt die notwendigen organisatorischen und technischen Vorschriften. Diese regeln mindestens folgende Punkte:
+
+- a) Bezeichnung der Zugriffsberechtigten;
+- b) Sorgfaltspflichten der Zugriffsberechtigten;
+- c) Zuständigkeit für Erteilung, Aktualisierung und Entzug der Zugriffsberechtigungen;
+- d) technische Massnahmen zum Schutz vor unbefugtem Zugriff;
+- e) Verantwortung für den technischen Betrieb der Datenplattform.
+
 ## B. Öffentliche Apotheken
 
 ###### § 10 Betriebsbewilligung
@@ -175,7 +194,7 @@ Dem Kantonsapotheker und den weiteren Kontrollorganen ist bei Inspektionen Ausku
 
 ###### § 20 Verfahren und Rechtsschutz
 
-<sup>1</sup> Das Verfahren für den Erlass und die Anfechtung von Verfügungen richtet sich nach dem Verwaltungsrechtspflegegesetz[^5].
+<sup>1</sup> Das Verfahren für den Erlass und die Anfechtung von Verfügungen richtet sich nach dem Verwaltungsrechtspflegegesetz[^6].
 
 <sup>2</sup> Gegen Verfügungen des Amtes für Gesundheit und Soziales sowie des Kantonsapothekers kann innert 20 Tagen seit Eröffnung beim Regierungsrat Beschwerde erhoben werden.
 
@@ -195,7 +214,7 @@ Der Regierungsrat legt die Gebühren für die Erteilung von Bewilligungen sowie 
 
 ###### § 23 Änderung eines Erlasses
 
-Die Vollzugsverordnung zur Gesundheitsverordnung[^6] wird wie folgt geändert:
+Die Vollzugsverordnung zur Gesundheitsverordnung[^7] wird wie folgt geändert:
 
 § 7 Bst. s (neu) [Eine Berufsausübungsbewilligung benötigen folgende medizinische Fachpersonen, sofern sie ihre Tätigkeit in eigener fachlicher Verantwortung ausüben (§ 18 Abs. 2 GesV):]
 
@@ -221,14 +240,15 @@ Die Vollzugsverordnung zur Gesundheitsverordnung[^6] wird wie folgt geändert:
 
 ###### § 24 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2011 in Kraft.[^7]
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2011 in Kraft.[^8]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 22-133.
+[^1]: GS 22-133 mit Änderungen vom 11. Februar 2014 (GS 24-1b).
 [^2]: Bundesgesetz über die Arzneimittel und Medizinprodukte vom 15. Dezember 2000, HMG, SR 812.21, und gestützt darauf erlassenes Verordnungsrecht.
 [^3]: SRSZ 571.110.
 [^4]: Verordnung über die Bewilligungen im Arzneimittelbereich vom 17. Oktober 2001 (Arzneimittel-Bewilligungsverordnung), AMBV, SR 812.212.1.
-[^5]: SRSZ 234.110.
-[^6]: SRSZ 571.111; GS 20-492.
-[^7]: Abl 2010 2777.
+[^5]: Neu eingefügt am 11. Februar 2014.
+[^6]: SRSZ 234.110.
+[^7]: SRSZ 571.111; GS 20-492.
+[^8]: Abl 2010 2777; Änderungen vom 11. Februar 2014 am 1. April 2014 in Kraft getreten (Abl 2014 534).
