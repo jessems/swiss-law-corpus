@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/320"
 title: "Geschäftsreglement vom 17. April 2008 für das Bundesverwaltungsgericht (VGR)"
 short: "VGR"
 lang: "de"
-version: "2008-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20080601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-320-20080601-de-pdf-a.pdf"
+version: "2014-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20140401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-320-20140401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für das Bundesverwaltungsgericht
 173.320.1
 
 (VGR)
-Vom 17. April 2008 (Stand am 1. Juni 2008)
+Vom 17. April 2008 (Stand am 1. April 2014)
 
 Das Bundesverwaltungsgericht,
 gestützt auf Artikel 16 Absatz 1 Buchstabe a des Verwaltungsgerichtsgesetzes vom
@@ -580,23 +580,33 @@ Organisation
 
 Soweit die Aufgaben und die Organisation nicht durch das VGG oder dieses
 Geschäftsreglement festgelegt sind, organisieren sich die Abteilungen selbst.
-Art. 22
+Art. 224
 
 Vereinigte Abteilungen
 
-1 Bei Geschäften der vereinigten Abteilungen (Art. 25 VGG) führt der amtsälteste
+1 Der
 
-Abteilungspräsident oder die amtsälteste Abteilungspräsidentin, bei gleichem
-Dienstalter der älteste Abteilungspräsident oder die älteste Abteilungspräsidentin
-den Vorsitz. Sind sämtliche Abteilungen betroffen, so führt der Präsident oder die
-Präsidentin des Bundesverwaltungsgerichts den Vorsitz.
-2 Der oder die Vorsitzende bezeichnet ein Gerichtsmitglied, welches einen Bericht
+oder die Vorsitzende der Präsidentenkonferenz präsidiert die Sitzung der
+vereinigten Abteilungen.
 
-über die zu entscheidende Rechtsfrage erstellt. Es kann ein zweiter Berichterstatter
-oder eine zweite Berichterstatterin bestimmt werden.
-3 Stimmenthaltung ist nicht zulässig. Bei Stimmengleichheit gibt die Stimme des
+2 Er oder sie bezeichnet ein Gerichtsmitglied, welches einen Bericht über die zu
 
-oder der Vorsitzenden den Ausschlag.
+entscheidende Rechtsfrage erstellt. Es kann ein zweiter Berichterstatter oder eine
+zweite Berichterstatterin bestimmt werden.
+3 Stimmenthaltung ist nicht zulässig. Der oder die Vorsitzende stimmt mit, wenn er
+
+oder sie einer beteiligten Abteilung angehört.
+4 Bei Stimmengleichheit gibt die Stimme des oder der Vorsitzenden den Ausschlag,
+
+wenn er oder sie mitstimmt; ansonsten fällt er oder sie den Stichentscheid.
+5 Die
+
+Präsidentenkonferenz regelt das Verfahren der vereinigten Abteilungen in
+einer Richtlinie.
+
+6 Die Abteilungen IV und V regeln das Verfahren der vereinigten Abteilungen IV
+
+und V. In diesem Verfahren findet Absatz 1 keine Anwendung.
 Art. 23
 
 Zuständigkeiten
@@ -612,6 +622,18 @@ chen Wirtschaft, Wettbewerb und Bildung haben.
 3 Die dritte Abteilung behandelt Geschäfte, die ihren Schwerpunkt in den Bereichen
 
 Ausländerrecht, Sozialversicherungen und Gesundheit haben.
+
+4
+
+Fassung gemäss Ziff. I des Beschlusses des BVGer vom 18. März 2014, in Kraft seit 1.
+April 2014 (AS 2014 695).
+
+9
+
+173.320.1
+
+Eidgenössische richterliche Behörden
+
 4 Die vierte und fünfte Abteilung behandeln Geschäfte im Bereich des Asylrechts.
 5 Im Einzelnen wird die Geschäftsverteilung im Anhang geregelt.
 
@@ -622,13 +644,6 @@ Zuteilung der Geschäfte und Ausgleichung der Geschäftslast
 1 Für die Zuteilung eines Geschäfts an eine Abteilung ist die Rechtsfrage mass-
 
 gebend, auf der das Schwergewicht der Entscheidung liegt.
-
-9
-
-173.320.1
-
-Eidgenössische richterliche Behörden
-
 2 Von der Zuteilung der Geschäfte nach Artikel 23 und dem Anhang kann aufgrund
 
 der Natur des Geschäfts, seinem Zusammenhang mit andern Geschäften sowie zur
@@ -676,6 +691,8 @@ b.
 
 die Bestimmung des Spruchkörpers nach Artikel 32 Absatz 1;
 
+Geschäftsreglement für das BVGer
+
 c.
 
 die Anordnung einer öffentlichen Parteiverhandlung;
@@ -683,6 +700,8 @@ die Anordnung einer öffentlichen Parteiverhandlung;
 d.
 
 die Anordnung einer mündlichen Beratung;
+
+173.320.1
 
 e.
 
@@ -692,11 +711,7 @@ f.
 
 die Übertragung von Aufgaben an die Gerichtsschreiber und Gerichtsschreiberinnen.
 
-Geschäftsreglement für das BVGer
-
 Art. 26
-
-173.320.1
 
 Geschäftsverteilung
 
@@ -742,6 +757,13 @@ Aufgaben
 1 Die Gerichtsschreiber und Gerichtsschreiberinnen sind zuständig für die Aufgaben
 
 nach Artikel 26 Absätze 1 und 2 VGG.
+
+11
+
+173.320.1
+
+Eidgenössische richterliche Behörden
+
 2 Sie sind ausserdem zuständig für:
 
 a.
@@ -757,12 +779,6 @@ c.
 
 die schriftliche Mitteilung des Urteilsdispositivs im Falle einer öffentlichen
 Beratung.
-
-11
-
-173.320.1
-
-Eidgenössische richterliche Behörden
 
 3 Der Instruktionsrichter oder die Instruktionsrichterin kann einen Gerichtsschreiber
 
@@ -810,15 +826,15 @@ sinngemäss anwendbar.
 2 Solange das Urteil noch nicht zustande gekommen ist, kann jedes Mitglied des
 
 Spruchkörpers beantragen, dass das Urteil in Fünferbesetzung zu fällen sei. Sofern
-der Kammerpräsident oder die Kammerpräsidentin nicht gleichzeitig Abteilungspräsident oder Abteilungspräsidentin ist, leitet er oder sie den Antrag nach Anhörung des Instruktionsrichters oder der Instruktionsrichterin mit der eigenen Empfehlung an den Abteilungspräsidenten oder die Abteilungspräsidentin zur Entscheidung
-gemäss Artikel 21 Absatz 2 VGG.
-3 Die Fünferbesetzung besteht aus:
-
 12
 
 Geschäftsreglement für das BVGer
 
 173.320.1
+
+der Kammerpräsident oder die Kammerpräsidentin nicht gleichzeitig Abteilungspräsident oder Abteilungspräsidentin ist, leitet er oder sie den Antrag nach Anhörung des Instruktionsrichters oder der Instruktionsrichterin mit der eigenen Empfehlung an den Abteilungspräsidenten oder die Abteilungspräsidentin zur Entscheidung
+gemäss Artikel 21 Absatz 2 VGG.
+3 Die Fünferbesetzung besteht aus:
 
 a.
 
@@ -875,17 +891,16 @@ Unterzeichnung der Entscheide
 1 Die Urteile werden von dem oder der Vorsitzenden des Spruchkörpers und vom
 
 Gerichtsschreiber oder von der Gerichtsschreiberin unterzeichnet. Im Verhinderungsfalle unterzeichnet ein anderes Mitglied des Spruchkörpers.
-2 Einzelrichterliche Entscheide (Art. 23 VGG) werden vom urteilenden Richter oder
-
-von der urteilenden Richterin und vom Gerichtsschreiber oder von der Gerichtsschreiberin unterzeichnet. Im Verhinderungsfalle unterzeichnet ein vom urteilenden
-Richter oder von der urteilenden Richterin als Stellvertretung bezeichnetes Gerichtsmitglied.
-
 13
 
 173.320.1
 
 Eidgenössische richterliche Behörden
 
+2 Einzelrichterliche Entscheide (Art. 23 VGG) werden vom urteilenden Richter oder
+
+von der urteilenden Richterin und vom Gerichtsschreiber oder von der Gerichtsschreiberin unterzeichnet. Im Verhinderungsfalle unterzeichnet ein vom urteilenden
+Richter oder von der urteilenden Richterin als Stellvertretung bezeichnetes Gerichtsmitglied.
 3 Instruktionsverfügungen werden vom Instruktionsrichter oder von der Instruktions-
 
 richterin unterzeichnet; vorbehalten bleibt Artikel 29 Absatz 3. Im Verhinderungsfalle unterzeichnet ein vom Instruktionsrichter oder von der Instruktionsrichterin als
@@ -913,30 +928,27 @@ Art. 38
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Das Geschäftsreglement vom 11. Dezember 20064 für das Bundesverwaltungs-
+1 Das Geschäftsreglement vom 11. Dezember 20065 für das Bundesverwaltungs-
 
 gericht wird aufgehoben.
-2 Das Reglement vom 6. August 20075 über die Schlichtungsstelle des Bundesver-
+2 ...6
 
-waltungsgerichts wird wie folgt geändert:
-Ingress
-...
 Art. 39
 
 Übergangsbestimmung zu Artikel 19
 
 Die Zuteilung der Richter und Richterinnen an die Abteilungen durch die Gerichtskommission gemäss Artikel 173 Ziffer 5 des Parlamentsgesetzes vom 13. Dezember
-20026 (Übergangsbestimmung zu Art. 40a) ist bis 31. Dezember 2008 verbindlich.
+20027 (Übergangsbestimmung zu Art. 40a) ist bis 31. Dezember 2008 verbindlich.
 Vorbehalten bleiben Umteilungen nach Artikel 19 Absatz 3.
 
-4
 5
 6
+7
 
 14
 
 [AS 2006 5287]
-SR 173.320.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten R.
+Die Änderung kann unter AS 2008 2189 konsultiert werden.
 SR 171.10
 
 Geschäftsreglement für das BVGer
@@ -954,16 +966,16 @@ Art. 41
 Übergangsbestimmungen zu den Artikeln 32 und 35
 
 1 Auf hängige Verfahren ist das neue Recht anwendbar.
-2 Spruchkörper, die vor Inkrafttreten dieses Reglements nach Artikel 25 Absätze 1−3
+2 Spruchkörper, die vor Inkrafttreten dieses Reglements nach Artikel 25 Absätze 13
 
-des Geschäftsreglements vom 11. Dezember 20067 für das Bundesverwaltungsgericht bestimmt wurden, bleiben bestehen.
+des Geschäftsreglements vom 11. Dezember 20068 für das Bundesverwaltungsgericht bestimmt wurden, bleiben bestehen.
 Art. 42
 
 Inkrafttreten
 
 Dieses Reglement tritt am 1. Juni 2008 in Kraft.
 
-7
+8
 
 [AS 2006 5287]
 
@@ -1233,7 +1245,7 @@ Dritte Abteilung
 
 –
 
-8
+9
 
 18
 
@@ -1257,7 +1269,7 @@ Sicherheitsleistungen und Abrechnungen über Sicherheitskonti
 
 –
 
-Fürsorge nach dem Asylgesetz vom 26. Juni 19988
+Fürsorge nach dem Asylgesetz vom 26. Juni 19989
 
 –
 
@@ -1347,7 +1359,7 @@ Geschäftsreglement für das BVGer
 
 –
 
-Fürsorge nach dem Bundesgesetz vom 21. März 19739 über Fürsorgeleistungen an Auslandschweizer
+Fürsorge nach dem Bundesgesetz vom 21. März 197310 über Fürsorgeleistungen an Auslandschweizer
 
 –
 
@@ -1385,7 +1397,7 @@ Aufteilung der Geschäfte auf die beiden Abteilungen erfolgt zu gleichen
 Anteilen und nach Zufallsprinzip. Vorbehalten bleiben Zuteilungen aus Sprachgründen sowie besondere Regelungen nach Vereinbarung zwischen den beiden
 Abteilungen.
 
-9
+10
 
 SR 852.1
 

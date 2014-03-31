@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/320"
 title: "Règlement du 17 avril 2008 du Tribunal administratif fédéral (RTAF)"
 short: "RTAF"
 lang: "fr"
-version: "2008-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20080601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-320-20080601-fr-pdf-a.pdf"
+version: "2014-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20140401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-320-20140401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ du Tribunal administratif fédéral
 173.320.1
 
 (RTAF)
-du 17 avril 2008 (Etat le 1er juin 2008)
+du 17 avril 2008 (Etat le 1er avril 2014)
 
 Le Tribunal administratif fédéral,
 vu l’art. 16, al. 1, let. a, de la loi du 17 juin 2005 sur le Tribunal administratif fédéral
@@ -120,9 +120,7 @@ un cinquième au moins des membres de la Cour plénière.
 
 2 Les membres de la Cour plénière sont convoqués aux séances par écrit. La convo-
 
-cation doit leur être adressée avec l’ordre du jour au moins cinq jours avant la
-séance. La documentation éventuelle doit y être jointe ou mise à disposition pour
-consultation.
+cation doit leur être adressée avec l’ordre du jour au moins cinq jours avant la séance. La documentation éventuelle doit y être jointe ou mise à disposition pour consultation.
 Art. 4
 
 Décisions
@@ -159,7 +157,7 @@ plus tard cinq jours avant l’élection.
 
 2
 
-Règlement du Tribunal administratif fédéral
+Tribunal administratif fédéral. R
 
 173.320.1
 
@@ -317,7 +315,7 @@ h.
 
 assurer une formation continue adéquate du personnel;
 
-Règlement du Tribunal administratif fédéral
+Tribunal administratif fédéral. R
 
 i.
 
@@ -345,9 +343,9 @@ second président de chambre (art. 25, al. 3),
 3. la clé de répartition des affaires (art. 31, al. 3);
 
 m. traiter les autres affaires administratives qui ne relèvent pas de la compétence de la Cour plénière ou de la Conférence des présidents.
-4 Sous réserve des cas prévus à l’al. 3, let. a, c, d, f et j, la Commission administra-
+4 Sous réserve des cas prévus à l’al. 3, let. a, c, d, f et j, la Commission administrati-
 
-tive peut déléguer certaines affaires au président, au secrétariat général ou aux cours.
+ve peut déléguer certaines affaires au président, au secrétariat général ou aux cours.
 5 Les membres de la Commission administrative sont déchargés de leurs tâches judi-
 
 ciaires, dans la mesure où leur activité de direction l’exige.
@@ -472,7 +470,7 @@ d’assurer la sécurité;
 
 RS 173.320.4
 
-Règlement du Tribunal administratif fédéral
+Tribunal administratif fédéral. R
 
 173.320.1
 
@@ -583,20 +581,39 @@ Organisation
 
 Les cours s’organisent elles-mêmes, dans la mesure où les tâches et l’organisation ne
 sont pas définies par la LTAF ou le présent règlement.
-Art. 22
+Art. 224
 
 Cours réunies
 
-1 Dans les affaires qui doivent être traitées par les cours réunies (art. 25 LTAF), la
+1 La séance des cours réunies est présidée par le président de la Conférence des
 
-présidence est assumée par le président de cour doyen de fonction et, à ancienneté
-égale, par le doyen d’âge. Lorsque toutes les cours sont concernées, la présidence est
-assumée par le président du tribunal.
+présidents.
 2 Le président désigne le membre du tribunal chargé du rapport sur la question
 
 juridique à trancher. Il est possible de nommer un second rapporteur.
-3 L’abstention est exclue. En cas d’égalité des voix, le président tranche.
+3 L’abstention est exclue. Le président participe au vote s’il est membre de l’une des
 
+cours réunies.
+4 En cas d’égalité des voix, la voix du président est prépondérante s’il vote; si tel
+
+n’est pas le cas, il lui appartient de trancher.
+5 La Conférence des présidents règle dans une directive la procédure des cours
+
+réunies.
+4
+
+8
+
+Nouvelle teneur selon le ch. I de la D du TAF du 18 mars 2014, en vigueur depuis le
+1er avril 2014 (RO 2014 695).
+
+Tribunal administratif fédéral. R
+
+173.320.1
+
+6 Les Cours IV et V règlent la procédure de leurs cours réunies. L’al. 1 ne s’applique
+
+pas à cette procédure.
 Art. 23
 
 Compétences
@@ -604,13 +621,6 @@ Compétences
 1 La première cour traite les affaires concernant principalement les infrastructures,
 
 l’environnement, les redevances et le personnel. Elle exerce la surveillance de l’activité des commissions d’estimation et de leurs présidents.
-
-8
-
-Règlement du Tribunal administratif fédéral
-
-173.320.1
-
 2 La
 
 deuxième cour traite les affaires concernant principalement l’économie, la
@@ -659,6 +669,13 @@ constitution des chambres est soumise à l’approbation de la Commission admini
 
 chambre est choisi par les juges de la cour conformément à l’art. 20 LTAF; sa nomination doit être approuvée par la Commission administrative. Les chambres peuvent
 en outre désigner un remplaçant à leur président.
+
+9
+
+173.320.1
+
+Autorités judiciaires fédérales
+
 4 La limitation de la durée de fonction du président d’une cour (art. 20, al. 3, LTAF)
 
 s’applique aussi aux présidents de chambre. Lorsque l’un d’eux est nommé président
@@ -673,12 +690,6 @@ b.
 
 désigner le collège de juges appelé à statuer sur une affaire conformément à
 l’art. 32, al. 1;
-
-9
-
-173.320.1
-
-Autorités judiciaires fédérales
 
 c.
 
@@ -736,6 +747,10 @@ autorisation à sa cour.
 saire à son exécution, n’empêche pas le juge de se consacrer pleinement à sa fonction. Les règles concernant l’incompatibilité (art. 6 LTAF) doivent dans tous les cas
 être respectées.
 
+10
+
+Tribunal administratif fédéral. R
+
 Section 4
 
 Greffiers
@@ -744,16 +759,11 @@ Art. 29
 
 Tâches
 
+173.320.1
+
 1 Les greffiers sont compétents pour les tâches que leur confère l’art. 26, al. 1 et 2,
 
 LTAF.
-
-10
-
-Règlement du Tribunal administratif fédéral
-
-173.320.1
-
 2 Ils sont également compétents pour:
 
 a.
@@ -810,6 +820,12 @@ Composition du collège de juges
 
 bre désigne le deuxième et le troisième juge du collège appelé à statuer. L’art. 31,
 al. 3, est applicable par analogie.
+11
+
+173.320.1
+
+Autorités judiciaires fédérales
+
 2 Tant
 
 que le jugement n’a pas été prononcé, chaque membre du collège peut
@@ -817,12 +833,6 @@ demander à ce qu’il soit rendu à cinq juges. Lorsque le président de chambr
 pas simultanément président de la cour, il lui soumet cette requête, après avoir
 entendu le juge instructeur et avec son préavis, afin que le président de cour se
 prononce conformément à l’art. 21, al. 2, LTAF.
-
-11
-
-173.320.1
-
-Autorités judiciaires fédérales
 
 3 Le collège de cinq juges est composé:
 
@@ -867,9 +877,10 @@ Approbation de la motivation du jugement
 
 peut être modifiée à l’issue de la circulation qu’avec l’accord de tous les juges
 concernés, sauf s’il s’agit de corrections de nature rédactionnelle.
-2 Lorsqu’un arrêt est rendu en audience, la motivation écrite du jugement est soumise par voie de circulation aux juges concernés pour approbation; l’al. 1 s’applique
-par analogie.
+2 Lorsqu’un arrêt est rendu en audience, la motivation écrite du jugement est soumi-
 
+se par voie de circulation aux juges concernés pour approbation; l’al. 1 s’applique
+par analogie.
 Art. 35
 
 Signature des arrêts
@@ -881,18 +892,18 @@ d’empêchement, un autre membre du collège signe.
 
 statué et par le greffier. En cas d’empêchement, l’arrêt est signé par un membre du
 tribunal désigné par le juge qui a statué.
+
+12
+
+Tribunal administratif fédéral. R
+
+173.320.1
+
 3 Les décisions incidentes sont signées par le juge instructeur, sous réserve du cas
 
 prévu par l’art. 29, al. 3. En cas d’empêchement, la décision incidente est signée par
 un membre du tribunal désigné par le juge instructeur.
-
-12
-
-Règlement du Tribunal administratif fédéral
-
 Art. 36
-
-173.320.1
 
 Tenue vestimentaire
 
@@ -918,18 +929,17 @@ Art. 38
 
 Abrogation et modification du droit en vigueur
 
-1 Le règlement du 11 décembre 2006 du Tribunal administratif fédéral4 est abrogé.
+1 Le règlement du 11 décembre 2006 du Tribunal administratif fédéral5 est abrogé.
 2 Le règlement du 6 août 2007 du Comité de conciliation du Tribunal administratif
 
-fédéral5 est modifié comme suit:
-Préambule
-...
+fédéral6 est modifié comme suit:
+…7
 Art. 39
 
 Disposition transitoire concernant l’art. 19
 
 L’affectation des juges aux cours par la Commission judiciaire en vertu de l’art. 173,
-ch. 5, de la loi du 13 décembre 2002 sur le Parlement6 (disposition transitoire
+ch. 5, de la loi du 13 décembre 2002 sur le Parlement8 (disposition transitoire
 concernant l’art. 40a) est valable jusqu’au 31 décembre 2008. Sont réservés les
 transferts au sens de l’art. 19, al. 3.
 Art. 40
@@ -939,12 +949,14 @@ Disposition transitoire concernant l’art. 31
 Il peut être dérogé à la clé de répartition prévue à l’art. 31, al. 3, lors de l’attribution
 des affaires reprises par le tribunal des commissions fédérales de recours ou d’arbitrage et des services de recours des départements en vertu de l’art. 53, al. 2, LTAF.
 
-4
 5
 6
+7
+8
 
 [RO 2006 5287]
-RS 173.320.11. La modification mentionnée ci-dessous est insérée dans ledit règlement.
+RS 173.320.11.
+La mod. mentionnée ci-dessous est insérée dans ledit R.
 RS 171.10
 
 13
@@ -959,7 +971,7 @@ Disposition transitoire concernant les art. 32 et 35
 1 Le nouveau droit est applicable aux affaires pendantes.
 2 La composition des collèges de juges désignés selon l’art. 25, al. 1 à 3, du règle-
 
-ment du 11 décembre 2006 du Tribunal administratif fédéral7 avant l’entrée en
+ment du 11 décembre 2006 du Tribunal administratif fédéral9 avant l’entrée en
 vigueur du présent règlement n’est pas modifiée.
 Art. 42
 
@@ -967,13 +979,13 @@ Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1er juin 2008.
 
-7
+9
 
 14
 
 [RO 2006 5287]
 
-Règlement du Tribunal administratif fédéral
+Tribunal administratif fédéral. R
 
 173.320.1
 Annexe
@@ -1086,6 +1098,7 @@ radio et télévision
 –
 
 forêts
+
 15
 
 173.320.1
@@ -1209,9 +1222,7 @@ explosifs
 
 commerce extérieur (y compris l’encouragement à l’exportation)
 
-Règlement du Tribunal administratif fédéral
-
-173.320.1
+Tribunal administratif fédéral. R
 
 –
 
@@ -1220,6 +1231,8 @@ Banque nationale
 –
 
 surveillance des instituts de crédit et des bourses
+
+173.320.1
 
 –
 
@@ -1242,7 +1255,7 @@ Troisième cour
 
 suivants:
 
-8
+10
 
 –
 
@@ -1266,7 +1279,7 @@ sûretés et décomptes des comptes sûretés
 
 –
 
-assistance conformément à la loi du 26 juin 1998 sur l’asile8
+assistance conformément à la loi du 26 juin 1998 sur l’asile10
 
 –
 
@@ -1329,6 +1342,7 @@ assistée, denrées alimentaires, lutte contre les maladies et les épidémies
 –
 
 AVS/AI pour les personnes domiciliées à l’étranger
+
 RS 142.31
 
 17
@@ -1360,7 +1374,7 @@ assurance-chômage
 –
 
 assistance au sens de la loi fédérale du 21 mars 1973 sur l’assistance des
-Suisses de l’étranger9
+Suisses de l’étranger11
 
 –
 
@@ -1399,7 +1413,7 @@ de la compétence des quatrième et cinquième cours.
 un mode aléatoire. Sont réservés les impératifs linguistiques et les accords spéciaux
 entre les deux cours.
 
-9
+11
 
 18
 

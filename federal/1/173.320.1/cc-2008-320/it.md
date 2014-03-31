@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/320"
 title: "Regolamento del 17 aprile 2008 del Tribunale amministrativo federale (RTAF)"
 short: "RTAF"
 lang: "it"
-version: "2008-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20080601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-320-20080601-it-pdf-a.pdf"
+version: "2014-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20140401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-320-20140401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ del Tribunale amministrativo federale
 
 173.320.1
 
-del 17 aprile 2008 (Stato 1° giugno 2008)
+del 17 aprile 2008 (Stato 1° aprile 2014)
 
 Il Tribunale amministrativo federale,
 visto l’articolo 16 capoverso 1 lettera a della legge del 17 giugno 20051
@@ -564,23 +564,26 @@ Le corti si organizzano autonomamente nella misura in cui i compiti e l’organi
 
 Regolamento del Tribunale amministrativo federale
 
-Art. 22
+Art. 224
 
 173.320.1
 
 Corti riunite
 
-1 Nelle cause che devono essere giudicate da più corti riunite (art. 25 LTAF), la
-
-presidenza è assunta dal presidente della corte con più anni di servizio, altrimenti dal
-più anziano di loro. Se tutte le corti sono interessate, la presidenza è assunta dal
-presidente del Tribunale amministrativo federale.
+1 Il presidente della Conferenza dei presidenti presiede le sedute delle corti riunite.
 2 Il presidente designa un membro del Tribunale che allestisce un rapporto sulla
 
 questione di diritto da giudicare. È possibile designare un secondo relatore.
-3 L’astensione è esclusa. In caso di parità di voti, quello del presidente è preponde-
+3 L’astensione è esclusa. Il presidente partecipa alla votazione se fa parte di una
 
-rante.
+corte interessata.
+4 In caso di parità di voti è determinante il voto del presidente se egli partecipa alla
+
+votazione; altrimenti, la decisione gli spetta.
+5 La Conferenza dei presidenti regola la procedura delle corti riunite in una direttiva.
+6 Le Corti IV e V regolano la procedura delle corti IV e V riunite. A questa proce-
+
+dura non si applica il capoverso 1.
 Art. 23
 
 Competenze
@@ -615,6 +618,17 @@ capoverso 1 e 2. In caso di disaccordo, decide il presidente del Tribunale ammin
 ripartire temporaneamente anche interi gruppi di cause, in deroga all’articolo 23 e
 relativo allegato, allo scopo d’equilibrare il volume del lavoro.
 
+4
+
+Nuovo testo giusta il n. I della D del TAF del 18 mar. 2014, in vigore dal 1° apr. 2014
+(RU 2014 695).
+
+9
+
+173.320.1
+
+Autorità giudiziarie federali
+
 Sezione 2: Camere
 Art. 25
 
@@ -624,12 +638,6 @@ Numero e composizione
 
 rinuncia alla costituzione di camere, necessita dell’approvazione della Commissione
 amministrativa.
-9
-
-173.320.1
-
-Autorità giudiziarie federali
-
 2 I giudici delle corti costituiscono le camere secondo l’articolo 19 LTAF; la costitu-
 
 zione necessita dell’approvazione della Commissione amministrativa.
@@ -691,7 +699,13 @@ domanda, con il suo preavviso, alla Commissione amministrativa a destinazione
 della Corte plenaria.
 3 Non vi è alcun diritto alla modifica del grado d’occupazione.
 
+10
+
+Regolamento del Tribunale amministrativo federale
+
 Art. 28
+
+173.320.1
 
 Esercizio di un’attività al di fuori del Tribunale
 
@@ -701,13 +715,8 @@ presentare una domanda d’autorizzazione alla propria corte.
 2 La corte trasmette la domanda, con il proprio preavviso, alla Commissione ammi-
 
 nistrativa.
-10
-
-Regolamento del Tribunale amministrativo federale
-
-173.320.1
-
 3 L’autorizzazione può essere rilasciata soltanto se l’attività, conto tenuto del tempo
+
 necessario al suo adempimento, non impedisce al giudice di dedicarsi pienamente ai
 suoi doveri d’ufficio. In ogni caso, devono essere rispettate le regole sull’incompatibilità (art. 6 LTAF).
 
@@ -757,17 +766,17 @@ mento, attribuiscono le cause ad un giudice ai fini dell’istruzione e dell’e
 
 di riparto stabilita in precedenza dalle corti medesime. Questa chiave di riparto è
 sottoposta alla Commissione amministrativa per approvazione. L’ordine d’entrata
+11
+
+173.320.1
+
+Autorità giudiziarie federali
+
 delle cause è decisivo per stabilire la chiave di riparto. Occorre inoltre tenere adeguatamente conto delle lingue ufficiali, del grado d’occupazione dei giudici, della
 mole di lavoro loro occasionata da compiti che sono chiamati a svolgere in seno ad
 organi del Tribunale, nonché di altri criteri come le competenze specifiche di una
 camera od eventuali impedimenti derivanti dalle norme sulla prevenzione.
-
-11
-
-173.320.1
 Art. 32
-
-Autorità giudiziarie federali
 
 Composizione dei collegi giudicanti
 
@@ -823,17 +832,16 @@ Approvazione della motivazione della sentenza
 1 Se una sentenza è resa in procedura per circolazione degli atti, è possibile modifi-
 
 care la motivazione della sentenza soltanto con il consenso di tutti i giudici interessati, riservate le modifiche di carattere meramente redazionale.
-2 Se una sentenza è pronunciata nell’ambito di una deliberazione, la motivazione
-
-scritta è messa in circolazione per approvazione presso i membri del collegio giudicante. Il capoverso 1 si applica per analogia.
-
 12
 
 Regolamento del Tribunale amministrativo federale
 
-Art. 35
-
 173.320.1
+
+2 Se una sentenza è pronunciata nell’ambito di una deliberazione, la motivazione
+
+scritta è messa in circolazione per approvazione presso i membri del collegio giudicante. Il capoverso 1 si applica per analogia.
+Art. 35
 
 Firma delle sentenze e delle decisioni
 
@@ -870,20 +878,19 @@ Art. 38
 
 Diritto previgente: abrogazione e modifica
 
-1 Il regolamento del Tribunale amministrativo federale dell’11 dicembre 20064 è
+1 Il regolamento del Tribunale amministrativo federale dell’11 dicembre 20065 è
 
 abrogato.
-2 Il regolamento del 6 agosto 20075 concernente l’organo di conciliazione del Tribu-
+2 Il regolamento del 6 agosto 2007 concernente l’organo di conciliazione del Tribu-
 
 nale amministrativo federale qui appresso è modificato come segue:
-Ingresso
-…
+…6
 
-4
 5
+6
 
 [RU 2006 5287]
-RS 173.320.11. La modifica qui appresso é inserita nel Reg. menzionato.
+La mod. può essere consultata alla RU 2008 2189.
 
 13
 
@@ -894,7 +901,7 @@ Autorità giudiziarie federali
 
 Disposizione transitoria dell’articolo 19
 
-L’attribuzione dei giudici alle Corti da parte della Commissione giudiziaria conformemente all’articolo 173 numero 5 della legge del 13 dicembre 20026 sul Parlamento (disposizione transitoria dell’art. 40a) è vincolante fino al 31 dicembre 2008.
+L’attribuzione dei giudici alle Corti da parte della Commissione giudiziaria conformemente all’articolo 173 numero 5 della legge del 13 dicembre 20027 sul Parlamento (disposizione transitoria dell’art. 40a) è vincolante fino al 31 dicembre 2008.
 Sono fatti salvi trasferimenti per motivi rilevanti secondo l’articolo 19 capoverso 3.
 Art. 40
 
@@ -911,7 +918,7 @@ Disposizioni transitorie degli articoli 32 e 35
 1 Ai procedimenti pendenti si applica il nuovo diritto.
 2 I collegi giudicanti costituiti secondo l’articolo 25 capoversi 1–3 del regolamento
 
-dell’11 dicembre 20067 del Tribunale amministrativo federale prima dell’entrata in
+dell’11 dicembre 20068 del Tribunale amministrativo federale prima dell’entrata in
 vigore del presente regolamento rimangono intatti.
 Art. 42
 
@@ -919,8 +926,8 @@ Entrata in vigore
 
 Il presente regolamento entra in vigore il 1° giugno 2008.
 
-6
 7
+8
 
 14
 
@@ -1190,7 +1197,7 @@ Terza corte
 
 1 La terza corte giudica le cause in materia di:
 
-8
+9
 
 –
 
@@ -1214,7 +1221,7 @@ garanzie e conteggi dei conti di garanzia;
 
 –
 
-assistenza ai sensi della legge del 26 giugno 19988 sull’asilo (LAsi);
+assistenza ai sensi della legge del 26 giugno 19989 sull’asilo (LAsi);
 
 –
 
@@ -1307,7 +1314,7 @@ assicurazione contro la disoccupazione;
 
 –
 
-assistenza ai sensi della legge federale del 21 marzo 19739 su prestazioni
+assistenza ai sensi della legge federale del 21 marzo 197310 su prestazioni
 assistenziali agli Svizzeri all’estero;
 
 –
@@ -1343,7 +1350,7 @@ quarta e quinta corte).
 3 Le cause sono ripartite, di norma, in egual numero tra le due corti secondo il principio della casualità, fatti salvi determinate esigenze linguistiche e accordi speciali
 tra le due corti.
 
-9
+10
 
 18
 
