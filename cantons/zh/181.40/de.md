@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.40"
 title: "Personalverordnung der Evangelisch-reformierten Landeskirche des Kantons Zürich"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/133732/de"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/133740/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23858"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ B. Begriffe
 nierte Theologinnen und Theologen, die mit einem vollen oder teilzeit- Pfarrer
 lichen Pensum in einem Wahl- oder Anstellungsverhältnis in einem
 Pfarramt tätig sind.
-1. 1. 12 - 75
+1. 4. 14 - 84
 
 1
 
@@ -116,7 +116,7 @@ verbänden und der Kirchenrat sorgen gegenüber Pfarrerinnen, Pfarrern und Anges
 Anforderungen
 und Anforderungen fest.
 
-1. 1. 12 - 75
+1. 4. 14 - 84
 
 3
 
@@ -204,7 +204,7 @@ mehr als zweimal oder über die Höchstdauer hinaus verlängert, so hat
 es die Wirkungen eines unbefristeten Anstellungsverhältnisses. Vorbehalten bleiben besondere Bestimmungen über die Anstellungsdauer
 und die Kündigungsfristen für Anstellungsverhältnisse mit Ausbildungscharakter oder mit aus anderen Gründen zeitlich begrenzten Aufgaben.
 
-1. 1. 12 - 75
+1. 4. 14 - 84
 
 5
 
@@ -224,6 +224,14 @@ und Pfarrer
 § 24. Das Arbeitsverhältnis gewählter Pfarrerinnen und Pfarrer
 ist durch die Amtsdauer begrenzt. Bei Wiederwahl verlängert es sich
 entsprechend.
+
+Weiterbeschäftigung
+
+§ 24 a.11 1 Pfarrerinnen, Pfarrer und Angestellte können über die
+Beendigung des Arbeitsverhältnisses gemäss Art. 132 Abs. 2 der Kirchenordnung5 und § 26 Abs. 2 lit. b hinaus weiterbeschäftigt werden,
+wenn die Bestimmungen der zuständigen Einrichtung der beruflichen
+Vorsorge dies nicht ausschliessen.
+2 Der Kirchenrat regelt die Einzelheiten in der Vollzugsverordnung.
 
 Dienstjahre
 
@@ -246,12 +254,7 @@ e.
 f.
 a.
 
-b.
-
-c.
-b. Gewählte
-Pfarrerinnen
-und Pfarrer
+6
 
 § 26. 1 Das Anstellungsverhältnis endet durch:
 Auflösung in gegenseitigem Einvernehmen,
@@ -262,36 +265,32 @@ Beendigung invaliditätshalber,
 vorzeitigen Altersrücktritt und Beendigung altershalber.
 2 Es endet ohne Weiteres:
 durch Ablauf der Befristung des Anstellungsverhältnisses, bei
-Stellvertreterinnen und Stellvertretern gemäss Art. 121 Abs. 1 der
-Kirchenordnung5 zudem durch Wegfall des Grundes, welcher der
-Errichtung einer Stellvertretung zugrunde liegt,
-am Ende des Monats, in welchem das Altersjahr vollendet wird,
-das den Anspruch auf eine Altersrente der Alters- und Hinterlassenenversicherung begründet, unter Vorbehalt der Bestimmungen
-der zuständigen Einrichtung der beruflichen Vorsorge,
-durch Tod.
-
-§ 27. Das Arbeitsverhältnis gewählter Pfarrerinnen und Pfarrer
-endet durch:
-a. Nichtwiederwahl oder Verzicht auf Wiederwahl bei Ablauf der
-Amtsdauer,
-6
+Stellvertreterinnen und Stellvertretern gemäss Art. 121 Abs. 1
+der Kirchenordnung5 zudem durch Wegfall des Grundes, welcher
+der Errichtung einer Stellvertretung zugrunde liegt,
 
 Personalverordnung der Evangelisch-reformierten Landeskirche
 
-b.
-c.
-d.
-e.
-f.
-
 181.40
 
-Rücktritt gemäss Art. 132 der Kirchenordnung5,
-Abberufung gemäss Art. 133 der Kirchenordnung5,
-Beendigung invaliditätshalber,
-vorzeitigen Altersrücktritt und Beendigung altershalber,
-Tod.
-
+b.12 am Ende des Monats und bei Angestellten im katechetischen
+Dienst und in der Mittelschulseelsorge am Ende des Schuljahres,
+in welchem das Altersjahr vollendet wird, das den Anspruch auf
+eine Altersrente der Alters- und Hinterlassenenversicherung
+begründet, unter Vorbehalt der Bestimmungen der zuständigen
+Einrichtung der beruflichen Vorsorge,
+c. durch Tod.
+§ 27. Das Arbeitsverhältnis gewählter Pfarrerinnen und Pfarrer b. Gewählte
+Pfarrerinnen
+endet durch:
+und Pfarrer
+a. Nichtwiederwahl oder Verzicht auf Wiederwahl bei Ablauf der
+Amtsdauer,
+b. Rücktritt gemäss Art. 132 der Kirchenordnung5,
+c. Abberufung gemäss Art. 133 der Kirchenordnung5,
+d. Beendigung invaliditätshalber,
+e. vorzeitigen Altersrücktritt und Beendigung altershalber,
+f. Tod.
 § 28. 1 Ein Anstellungsverhältnis kann im gegenseitigen Einver- Auflösung im
 nehmen abweichend von den Bestimmungen dieser Verordnung auf- gegenseitigen
 Einvernehmen
@@ -313,21 +312,24 @@ c. im Übrigen auf das Ende eines Monats.
 § 30. Die Anstellungsinstanz belegt Gründe, die Anlass zu einer b. Form
 Kündigung geben. Sie teilt die Kündigung versehen mit einer Begrün- und Inhalt
 dung und einer Rechtsmittelbelehrung schriftlich mit.
-§ 31. 1 Eine Kündigung aus wichtigen Gründen kann beidseitig, c. Fristlos aus
-wichtigen
-ohne Einhaltung von Fristen, jederzeit erfolgen.
-Gründen
-2 Als wichtiger Grund gilt jeder Umstand, bei dessen Vorhandensein nach Treu und Glauben die Fortsetzung des Anstellungsverhältnisses nicht zumutbar ist.
-3 Tatbestand und Rechtsfolgen der Kündigung aus wichtigen Gründen richten sich nach den Bestimmungen des Obligationenrechts8 über
-die fristlose Auflösung des Arbeitsverhältnisses.
 
-1. 1. 12 - 75
+1. 4. 14 - 84
 
 7
 
 181.40
 
 Personalverordnung der Evangelisch-reformierten Landeskirche
+
+c. Fristlos aus
+wichtigen
+Gründen
+
+§ 31. 1 Eine Kündigung aus wichtigen Gründen kann beidseitig,
+ohne Einhaltung von Fristen, jederzeit erfolgen.
+2 Als wichtiger Grund gilt jeder Umstand, bei dessen Vorhandensein nach Treu und Glauben die Fortsetzung des Anstellungsverhältnisses nicht zumutbar ist.
+3 Tatbestand und Rechtsfolgen der Kündigung aus wichtigen Gründen richten sich nach den Bestimmungen des Obligationenrechts8 über
+die fristlose Auflösung des Arbeitsverhältnisses.
 
 Kündigungsschutz
 a. Im
@@ -361,10 +363,6 @@ oder Verhalten
 § 34. 1 Vor einer Kündigung aufgrund mangelnder Leistung oder
 unbefriedigenden Verhaltens spricht die Anstellungsinstanz im Rahmen einer Mitarbeiterbeurteilung schriftlich eine Ermahnung aus, zusammen mit der Androhung der Kündigung des Arbeitsverhältnisses.
 Die Anstellungsinstanz kann überdies eine Bewährungsfrist von mindestens zwei und höchstens sechs Monaten ansetzen.
-2 Bleibt die Leistung mangelhaft oder das Verhalten unbefriedigend, so kann die Anstellungsinstanz nach der Anhörung gemäss § 47
-die Kündigung aussprechen.
-3 Wurde eine Bewährungsfrist eingeräumt, so ist nach deren Ablauf
-eine Mitarbeiterbeurteilung durchzuführen. Eine vorher ausgesprochene Kündigung ist nichtig.
 
 8
 
@@ -372,6 +370,10 @@ Personalverordnung der Evangelisch-reformierten Landeskirche
 
 181.40
 
+2 Bleibt die Leistung mangelhaft oder das Verhalten unbefriedigend, so kann die Anstellungsinstanz nach der Anhörung gemäss § 47
+die Kündigung aussprechen.
+3 Wurde eine Bewährungsfrist eingeräumt, so ist nach deren Ablauf
+eine Mitarbeiterbeurteilung durchzuführen. Eine vorher ausgesprochene Kündigung ist nichtig.
 4 Die Anstellungsinstanz kann auf die schriftliche Ermahnung oder
 die Ansetzung einer Bewährungsfrist gemäss Abs. 1 verzichten, wenn
 absehbar ist, dass diese ihren Zweck nicht erfüllen kann, namentlich
@@ -408,14 +410,11 @@ Invalidität
 § 97 voran.
 2 Ergibt sich aus dem vertrauensärztlichen Bericht, dass die volle
 Arbeitsfähigkeit in absehbarer Zeit voraussichtlich nicht wieder erlangt
-wird, ist das Arbeitsverhältnis je nach dem Grad der Invalidität ganz
-oder teilweise aufzulösen.
-3 Die Auflösung erfolgt in der Regel auf das Ende des dritten der
-Invaliderklärung folgenden Monats oder, falls der Feststellung der Invalidität eine Dienstaussetzung von mehr als drei Monaten vorausgegangen ist, auf das Ende des nächsten Monats der Dienstaussetzung.
-Eine Auflösung ist der betreffenden Person mindestens einen Monat
-im Voraus mitzuteilen.
+wird, so ist das Arbeitsverhältnis aufgrund der Invaliderklärung durch
+die zuständige Einrichtung der beruflichen Vorsorge je nach dem Grad
+der Invalidität ganz oder teilweise aufzulösen.12
 
-1. 1. 12 - 75
+1. 4. 14 - 84
 
 9
 
@@ -423,32 +422,62 @@ im Voraus mitzuteilen.
 
 Personalverordnung der Evangelisch-reformierten Landeskirche
 
+3 Die Auflösung erfolgt in der Regel auf das Ende des dritten der
+Invaliderklärung folgenden Monats oder, falls der Feststellung der Invalidität eine Dienstaussetzung von mehr als drei Monaten vorausgegangen ist, auf das Ende des nächsten Monats der Dienstaussetzung.
+Eine Auflösung ist der betreffenden Person mindestens einen Monat
+im Voraus mitzuteilen.
 4 Die Leistungen aus Lohnfortzahlung bei Krankheit und Unfall
 sind gewährleistet. Die Leistungen wegen Invalidität richten sich nach
 den Bestimmungen der zuständigen Einrichtung der beruflichen Vorsorge.
 
 Vorzeitiger
-Altersrücktritt,
+Altersrücktritt
+
+§ 40.12 Der vorzeitige Altersrücktritt von Pfarrerinnen, Pfarrern
+und Angestellten richtet sich nach den Bestimmungen der zuständigen
+Einrichtung der beruflichen Vorsorge.
+
 Beendigung
 altershalber
 
-§ 40. Der vorzeitige Altersrücktritt und die Beendigung des Arbeitsverhältnisses altershalber von Pfarrerinnen, Pfarrern und Angestellten richten sich nach den Bestimmungen der zuständigen Einrichtung der beruflichen Vorsorge.
+§ 40 a.11 1 Das Arbeitsverhältnis von Pfarrerinnen, Pfarrern und
+Angestellten wird altershalber beendigt, wenn die folgenden Voraussetzungen erfüllt sind:
+a. Es erfolgt eine Abberufung gemäss Art. 133 der Kirchenordnung5
+oder die Anstellungsinstanz spricht nach Ablauf der Probezeit eine
+Kündigung aus.
+b. Das Arbeitsverhältnis endet nach Vollendung des 58. Altersjahres
+oder im Fall eines Stellenabbaus nach Vollendung des 55. Altersjahres, unter Vorbehalt abweichender Altersgrenzen der zuständigen Einrichtung der beruflichen Vorsorge.
+c. Dem Arbeitsverhältnis liegt keine Weiterbeschäftigung gemäss
+§ 24 a* Abs. 1 zugrunde.
+d. Die Beendigung des Arbeitsverhältnisses ist nicht auf ein Verschulden der Pfarrerin, des Pfarrers, der oder des Angestellten zurückzuführen.
+e. Der Pfarrerin, dem Pfarrer, der oder dem Angestellten kann keine
+andere zumutbare Arbeit angeboten werden.
+f. Gegenüber der Pfarrerin, dem Pfarrer, der oder dem Angestellten
+wurde vorgängig noch keine Beendigung des Arbeitsverhältnisses
+altershalber ausgesprochen.
+2 Die Leistungen bei einer Beendigung altershalber richten sich
+nach den Bestimmungen der zuständigen Einrichtung der beruflichen
+Vorsorge.
+
+* Redaktionell berichtigt.
+
+10
+
+Personalverordnung der Evangelisch-reformierten Landeskirche
+
+181.40
+
+3 Die Auflösung des Arbeitsverhältnisses im gegenseitigen Einvernehmen und die Nichtwiederwahl sind unter den Voraussetzungen von
+Abs. 1* lit. b–f einer Beendigung altershalber gleichgestellt.
 
 D. Folgen der Beendigung
-Freistellung
-während der
-Kündigungsfrist
-
-§ 41. 1 Die Anstellungsinstanz kann Pfarrerinnen, Pfarrer und
-Angestellte während der Kündigungsfrist ohne Auswirkung auf die
-Lohnfortzahlung freistellen. Vorbehalten bleibt die Anrechnung eines
+§ 41. 1 Die Anstellungsinstanz kann Pfarrerinnen, Pfarrer und Freistellung
+Angestellte während der Kündigungsfrist ohne Auswirkung auf die während der
+Lohnfortzahlung freistellen. Vorbehalten bleibt die Anrechnung eines Kündigungsfrist
 anderweitig erzielten Verdienstes.
 2 Die Freistellung ist schriftlich anzuordnen oder zu vereinbaren.
-
-Abfindung
-a. Anspruch
-
-§ 42. 1 Pfarrerinnen, Pfarrern und Angestellten, deren Stelle unverschuldet auf Veranlassung der Anstellungsinstanz aufgehoben wird,
+§ 42. 1 Pfarrerinnen, Pfarrern und Angestellten, deren Stelle unver- Abfindung
+schuldet auf Veranlassung der Anstellungsinstanz aufgehoben wird, a. Anspruch
 bietet diese nach Möglichkeit eine andere zumutbare Stelle an.
 2 Kann die Anstellungsinstanz keine andere zumutbare Stelle anbieten, so haben Pfarrerinnen, Pfarrer und Angestellte Anspruch auf
 eine Abfindung, sofern sie wenigstens zehn Dienstjahre aufweisen und
@@ -461,23 +490,31 @@ a. Beendigung des Anstellungsverhältnisses wegen Kündigung des
 oder der Angestellten,
 b. Rücktritt gemäss Art. 132 der Kirchenordnung5,
 c. Ablauf eines befristeten Anstellungsverhältnisses,
-d. Nichtwiederwahl oder Verzicht auf Wiederwahl bei Ablauf der
+d.11 bei Beendigung eines gemäss § 24 a Abs. 1 begründeten Arbeitsverhältnisses,
+e. Nichtwiederwahl oder Verzicht auf Wiederwahl bei Ablauf der
 Amtsdauer,
-e. Kündigung aus wichtigen Gründen durch die Anstellungsinstanz,
-f. Abberufung gemäss Art. 133 der Kirchenordnung5,
-g. Aufhebung einer ordentlichen Pfarrstelle oder einer Ergänzungspfarrstelle,
+f.
+Kündigung aus wichtigen Gründen durch die Anstellungsinstanz,
+g. Abberufung gemäss Art. 133 der Kirchenordnung5,
+h. Aufhebung einer ordentlichen Pfarrstelle oder einer Ergänzungspfarrstelle,
+i.
+Beendigung invaliditätshalber,
+j.
+vorzeitigem Altersrücktritt,
+k. Tod.
 
-10
+* Redaktionell berichtigt.
+1. 4. 14 - 84
 
-Personalverordnung der Evangelisch-reformierten Landeskirche
+11
 
 181.40
 
-h. Beendigung invaliditätshalber,
-i. vorzeitigem Altersrücktritt,
-j. Tod.
-§ 43. 1 Die Anstellungsinstanz setzt die Abfindung mit schrift- b. Leistungen
-licher Anordnung fest.
+Personalverordnung der Evangelisch-reformierten Landeskirche
+
+b. Leistungen
+
+§ 43. 1 Die Anstellungsinstanz setzt die Abfindung mit schriftlicher Anordnung fest.
 2 Die Abfindung beträgt:
 a. bis zum 50. Altersjahr einen bis sechs Monatslöhne,
 b. ab dem 51. Altersjahr zwei bis zwölf Monatslöhne.
@@ -488,38 +525,36 @@ Arbeitsverhältnisses sowie die Wahrscheinlichkeit, eine neue Arbeitsstelle zu f
 gewähren. Bei Antritt einer neuen Stelle wird das Anstellungsverhältnis aufgelöst und die Abfindung gemäss § 44 gekürzt. Pfarrerinnen und
 Pfarrer in Institutionen sowie Angestellte sind vorbehältlich einer anders
 lautenden Vereinbarung während der Abfindungsdauer freigestellt.
-§ 44. 1 Pfarrerinnen, Pfarrern und Angestellten wird die Abfin- c. Kürzung
-dung um die Hälfte des während der Abfindungsdauer erzielten Erwerbseinkommens gekürzt.
+
+c. Kürzung
+
+§ 44. 1 Pfarrerinnen, Pfarrern und Angestellten wird die Abfindung um die Hälfte des während der Abfindungsdauer erzielten Erwerbseinkommens gekürzt.
 2 Wer eine Abfindung zugesprochen erhalten hat, ist verpflichtet,
 die Anstellungsinstanz über das weitere während der Abfindungsdauer erzielte Einkommen zu informieren. Die Anstellungsinstanz
 fordert Abfindungen zurück, die sich als ungerechtfertigt erweisen.
+
 E. Versetzung
-§ 45. 1 Die Anstellungsinstanz kann Pfarrerinnen, Pfarrer und Versetzung
+Versetzung
+
+§ 45. 1 Die Anstellungsinstanz kann Pfarrerinnen, Pfarrer und
 Angestellte versetzen, wenn
 a. die Aufgabe oder der Personaleinsatz nach wirtschaftlichen Gesichtspunkten dies erfordert,
 b. ihnen eine andere zumutbare, ihrer fachlichen und persönlichen
 Eignung entsprechende Tätigkeit zugewiesen wird,
 c. der bisherige Lohn für die Dauer der Kündigungsfrist beibehalten
 wird.
-
-1. 1. 12 - 75
-
-11
-
-181.40
-
-Personalverordnung der Evangelisch-reformierten Landeskirche
-
 2 Bei gewählten Pfarrerinnen und Pfarrern ist die Versetzung unzulässig.
 3 Ist die Versetzung endgültig, so wird das Anstellungsverhältnis
 nach Ablauf der Kündigungsfrist neu geregelt.
+12
+
+Personalverordnung der Evangelisch-reformierten Landeskirche
+
+181.40
 
 F. Vorsorgliche Massnahmen
-Vorsorgliche
-Massnahmen
-
-§ 46. 1 Die Anstellungsinstanz kann Pfarrerinnen, Pfarrer und
-Angestellte jederzeit vorsorglich im Amt oder Dienst einstellen, wenn
+§ 46. 1 Die Anstellungsinstanz kann Pfarrerinnen, Pfarrer und Vorsorgliche
+Angestellte jederzeit vorsorglich im Amt oder Dienst einstellen, wenn Massnahmen
 a. genügende Hinweise auf das Vorliegen eines wichtigen Grundes
 zur Kündigung des Anstellungsverhältnisses gemäss § 31 bestehen,
 b. die Voraussetzungen für eine Abberufung gemäss Art. 133 der
@@ -535,24 +570,13 @@ Kirchenordnung5.
 
 3. Abschnitt: Rechtsschutz und Datenschutz
 A. Rechtsschutz
-Anhörungsrecht
-
-§ 47. 1 Pfarrerinnen, Pfarrer und Angestellte sind vor dem Erlass
+§ 47. 1 Pfarrerinnen, Pfarrer und Angestellte sind vor dem Erlass Anhörungsrecht
 einer sie belastenden Anordnung anzuhören.
 2 Von einer vorgängigen Anhörung kann abgesehen werden, wenn
 ein sofortiger Entscheid im kirchlichen oder öffentlichen Interesse
 notwendig ist. Die Anhörung ist sobald als möglich nachzuholen.
-
-Rechtsweg
-
-§ 48. Der Weiterzug von personalrechtlichen Anordnungen richtet sich nach dem Kirchengesetz4 und der Kirchenordnung5.
-
-12
-
-Personalverordnung der Evangelisch-reformierten Landeskirche
-
-181.40
-
+§ 48. Der Weiterzug von personalrechtlichen Anordnungen rich- Rechtsweg
+tet sich nach dem Kirchengesetz4 und der Kirchenordnung5.
 § 49. 1 Die Anstellungsinstanz übernimmt auf vorgängiges Gesuch Schutz vor ungehin mindestens die Kosten des erstinstanzlichen Rechtsschutzes von rechtfertigten
 Pfarrerinnen, Pfarrern und Angestellten, wenn im Zusammenhang mit Angriffen,
 Kostenersatz
@@ -562,6 +586,15 @@ b. sich zur Wahrung ihrer Rechte gegenüber Dritten die Beschreitung
 des Rechtsweges als notwendig erweist,
 c. diese Betroffene eines Deliktes, von Diskriminierung oder von
 sexueller Belästigung am Arbeitsplatz sind.
+
+1. 4. 14 - 84
+
+13
+
+181.40
+
+Personalverordnung der Evangelisch-reformierten Landeskirche
+
 2 Ausgenommen sind Auseinandersetzungen, die für Pfarrerinnen,
 Pfarrer und Angestellte hinsichtlich der Ausübung ihres Amtes oder
 Dienstes keine nachteiligen Folgen haben.
@@ -571,17 +604,23 @@ zur Rückerstattung der Kosten verpflichten, wenn diese ihre Amtsoder Dienstpfli
 anwendbar.
 
 B. Datenschutz
-§ 50. 1 Personendaten von Pfarrerinnen, Pfarrern und Angestell- Bearbeiten von
-ten dürfen bearbeitet werden, soweit sie für das Arbeitsverhältnis Personendaten
-notwendig und geeignet sind. Das weiter gehende Bearbeiten solcher a. Im
+Bearbeiten von
+Personendaten
+a. Im
 Allgemeinen
+
+§ 50. 1 Personendaten von Pfarrerinnen, Pfarrern und Angestellten dürfen bearbeitet werden, soweit sie für das Arbeitsverhältnis
+notwendig und geeignet sind. Das weiter gehende Bearbeiten solcher
 Personendaten bedarf der Zustimmung der betreffenden Person.
 2 Personendaten müssen richtig und, soweit es der Zweck des
 Bearbeitens verlangt, vollständig sein. Sie sind nach Möglichkeit bei
 der betreffenden Person einzuholen.
 3 Der Kirchenrat erlässt ergänzende Bestimmungen über die Bearbeitung von Personendaten.
-§ 51. 1 Die Anstellungsinstanz darf Personendaten im Hinblick b. Im Bewerauf die Besetzung einer Stelle beschaffen, soweit diese für die Beur- bungsverfahren
-teilung der Eignung, der Leistung und des Verhaltens notwendig und
+
+b. Im Bewerbungsverfahren
+
+§ 51. 1 Die Anstellungsinstanz darf Personendaten im Hinblick
+auf die Besetzung einer Stelle beschaffen, soweit diese für die Beurteilung der Eignung, der Leistung und des Verhaltens notwendig und
 geeignet sind.
 2 Sie darf Referenzen nur bei Auskunftsstellen einholen, welche die
 Bewerberin oder der Bewerber bezeichnet hat.
@@ -589,14 +628,6 @@ Bewerberin oder der Bewerber bezeichnet hat.
 der Bewerberin oder des Bewerbers.
 4 Die Anstellungsinstanz gibt solche Daten bei Nichtanstellung
 zurück oder vernichtet sie.
-
-1. 1. 12 - 75
-
-13
-
-181.40
-
-Personalverordnung der Evangelisch-reformierten Landeskirche
 
 Bekanntgabe
 von Personendaten
@@ -611,18 +642,23 @@ dem Austritt
 § 53. 1 Die Anstellungsinstanz entfernt bei Beendigung des Arbeitsverhältnisses alle Unterlagen aus dem Personaldossier, die nicht
 für das Erteilen von Referenzauskünften oder im Zusammenhang mit
 Ansprüchen der Pfarrerinnen, Pfarrer und Angestellten aus dem Arbeitsverhältnis notwendig oder geeignet sind.
+
+14
+
+Personalverordnung der Evangelisch-reformierten Landeskirche
+
+181.40
+
 2 Die Anstellungsinstanz bewahrt die noch notwendigen Unterlagen nach Ablauf des Austrittsjahres während zehn Jahren verschlossen auf. Sie vernichtet diese danach vorbehältlich der Bestimmungen
 über die Archivierung.
 3 Der Kirchenrat ist berechtigt, die für die Weiterführung der
 Geschichte des Ministeriums notwendigen Unterlagen aus den Personaldossiers von Pfarrerinnen und Pfarrern unbefristet aufzubewahren und zu bearbeiten.
 
-Rechte von
+§ 54. 1 Pfarrerinnen, Pfarrer und Angestellte haben das Recht auf: Rechte von
 Pfarrerinnen,
+a. Einsicht in die sie betreffenden Personendaten,
 Pfarrern und
 Angestellten
-
-§ 54. 1 Pfarrerinnen, Pfarrer und Angestellte haben das Recht auf:
-a. Einsicht in die sie betreffenden Personendaten,
 b. Berichtigung oder Vernichtung unrichtiger Personendaten,
 c. Anbringung eines Vermerks, wenn weder die Richtigkeit noch die
 Unrichtigkeit von Personendaten bewiesen werden kann.
@@ -636,16 +672,8 @@ geben.
 
 4. Abschnitt: Rechte und Pflichten
 A. Lohn
-Grundsatz
-
-§ 55. 1 Der Lohn richtet sich nach den Anforderungen der Arbeitsstelle, der vorausgesetzten Aus- und Weiterbildung und der übertragenen Verantwortung.
-
-14
-
-Personalverordnung der Evangelisch-reformierten Landeskirche
-
-181.40
-
+§ 55. 1 Der Lohn richtet sich nach den Anforderungen der Arbeits- Grundsatz
+stelle, der vorausgesetzten Aus- und Weiterbildung und der übertragenen Verantwortung.
 2 Die Anstellungsinstanz berücksichtigt bei der Festsetzung des
 Lohns die Leistung, die in Bezug auf die Stelle getätigte Weiterbildung
 sowie die nutzbare Erfahrung aus Berufs-, Behörden-, Familien- und
@@ -653,42 +681,55 @@ Freiwilligentätigkeit. Sie kann überdies der Situation auf dem Arbeitsmarkt Re
 3 Die Anstellungsinstanz kann den Lohn und weitere Vergütungen
 jederzeit unter Beachtung der Kündigungsfristen gemäss § 29 ändern.
 
-§ 56. 1 Der Lohn bildet das Entgelt für die gesamte Tätigkeit.
-Gesamt2 Pfarrerinnen, Pfarrer und Angestellte haben bezüglich Verrich- vergütung
-tungen, die zu ihren Aufgaben gehören und während der Arbeitszeit
-erfolgen, keinen Anspruch auf Sitzungs- und Taggelder sowie andere
-Entschädigungen. Werden an Pfarrerinnen, Pfarrer und Angestellte
-solche Entschädigungen geleistet, so fallen sie der Anstellungsinstanz
-zu.
-3 Vorbehalten bleibt der Ersatz dienstlicher Auslagen.
-§ 57. 1 Der Lohnanspruch beginnt und endet mit dem Arbeits- Anspruch
-verhältnis.
-a. Im
-2 Der Kirchenrat regelt in der Vollzugsverordnung6 den Anspruch Allgemeinen
-auf Lohnzahlung bei Erfüllung obligatorischer Militär- und Bevölkerungsschutzdienste, bei humanitären Einsätzen und bei Zivildienst
-sowie die Leistungen im Todesfall.
-§ 58. 1 Bei ganzer oder teilweiser Arbeitsunfähigkeit wegen Krank- b. Krankheit
-heit oder Unfall wird der Lohn im ersten Dienstjahr während drei, im und Unfall
-zweiten Dienstjahr während sechs und vom dritten Dienstjahr an während längstens zwölf Monaten weiter ausgerichtet.
-2 Nach Beendigung der Lohnfortzahlung gemäss Abs. 1 stehen die
-Taggelder der Krankentaggeldversicherung und der Unfallversicherung der erkrankten Person zu.
-3 Der Kirchenrat regelt die Einzelheiten in der Vollzugsverordnung6.
-§ 59. 1 Der Jahreslohn wird in 13 gleichen Teilen ausbezahlt, zwölf Lohnzahlung
-davon monatlich.
-2 Der Kirchenrat regelt die Einzelheiten der Lohnzahlung in der
-Vollzugsverordnung6.
-§ 60. 1 Der Kirchenrat legt den Einreihungsplan für die Funk- Festsetzung
-tionen in den Kirchgemeinden und der Landeskirche in der Vollzugs- a. Einreihungsplan
-verordnung6 fest.
-2 Der Einreihungsplan gliedert sich nach der Zahl der Lohnklassen.
-3 Der Kirchenrat reiht jede Funktion entsprechend ihren Anforderungen in eine oder mehrere Lohnklassen ein.
-1. 1. 12 - 75
+1. 4. 14 - 84
 
 15
 
 181.40
 
 Personalverordnung der Evangelisch-reformierten Landeskirche
+
+Gesamtvergütung
+
+§ 56. 1 Der Lohn bildet das Entgelt für die gesamte Tätigkeit.
+2 Pfarrerinnen, Pfarrer und Angestellte haben bezüglich Verrichtungen, die zu ihren Aufgaben gehören und während der Arbeitszeit
+erfolgen, keinen Anspruch auf Sitzungs- und Taggelder sowie andere
+Entschädigungen. Werden an Pfarrerinnen, Pfarrer und Angestellte
+solche Entschädigungen geleistet, so fallen sie der Anstellungsinstanz
+zu.
+3 Vorbehalten bleibt der Ersatz dienstlicher Auslagen.
+
+Anspruch
+a. Im
+Allgemeinen
+
+§ 57. 1 Der Lohnanspruch beginnt und endet mit dem Arbeitsverhältnis.
+2 Der Kirchenrat regelt in der Vollzugsverordnung6 den Anspruch
+auf Lohnzahlung bei Erfüllung obligatorischer Militär- und Bevölkerungsschutzdienste, bei humanitären Einsätzen und bei Zivildienst
+sowie die Leistungen im Todesfall.
+
+b. Krankheit
+und Unfall
+
+§ 58. 1 Bei ganzer oder teilweiser Arbeitsunfähigkeit wegen Krankheit oder Unfall wird der Lohn im ersten Dienstjahr während drei, im
+zweiten Dienstjahr während sechs und vom dritten Dienstjahr an während längstens zwölf Monaten weiter ausgerichtet.
+2 Nach Beendigung der Lohnfortzahlung gemäss Abs. 1 stehen die
+Taggelder der Krankentaggeldversicherung und der Unfallversicherung der erkrankten Person zu.
+3 Der Kirchenrat regelt die Einzelheiten in der Vollzugsverordnung6.
+
+Lohnzahlung
+
+§ 59. 1 Der Jahreslohn wird in 13 gleichen Teilen ausbezahlt, zwölf
+davon monatlich.
+2 Der Kirchenrat regelt die Einzelheiten der Lohnzahlung in der
+Vollzugsverordnung6.
+
+Festsetzung
+a. Einreihungsplan
+
+§ 60. 1 Der Kirchenrat legt den Einreihungsplan für die Funktionen in den Kirchgemeinden und der Landeskirche in der Vollzugsverordnung6 fest.
+2 Der Einreihungsplan gliedert sich nach der Zahl der Lohnklassen.
+3 Der Kirchenrat reiht jede Funktion entsprechend ihren Anforderungen in eine oder mehrere Lohnklassen ein.
 
 b. Lohnklassen
 und Stufen
@@ -697,6 +738,13 @@ und Stufen
 2 In jeder Lohnklasse bestehen ein unterer Bereich mit 14 Stufen
 sowie ein mittlerer Bereich und ein oberer Bereich mit je 10 Stufen.
 Dem unteren Bereich ist eine Anlaufstufe vorangestellt.
+
+16
+
+Personalverordnung der Evangelisch-reformierten Landeskirche
+
+181.40
+
 3 Innerhalb einer Lohnklasse beträgt das Maximum des unteren
 Bereichs rund 117%, des mittleren Bereichs rund 129% und des oberen Bereichs rund 141% des Minimums. Die Anlaufstufe liegt 2,4%
 unter dem Minimum der betreffenden Lohnklasse.
@@ -704,14 +752,9 @@ unter dem Minimum der betreffenden Lohnklasse.
 Bereichs sind im Anhang zu dieser Verordnung festgelegt. Im Übrigen
 bestimmt der Kirchenrat die Beträge der einzelnen Stufen in der Vollzugsverordnung6.
 
-c. Zusatzklasse
-
-§ 62. Für Funktionen bis und mit der Lohnklasse 20 gilt jeweils
+§ 62. Für Funktionen bis und mit der Lohnklasse 20 gilt jeweils c. Zusatzklasse
 die nächsthöhere Lohnklasse als Zusatzklasse.
-
-d. Anfangslohn
-
-§ 63. 1 Die Anstellungsinstanz setzt den Anfangslohn fest. Die
+§ 63. 1 Die Anstellungsinstanz setzt den Anfangslohn fest. Die d. Anfangslohn
 Einzelheiten regelt die Vollzugsverordnung6.
 2 Die Anstellungsinstanz setzt den Lohn in der Anlaufstufe fest,
 wenn die betreffende Person
@@ -722,46 +765,47 @@ c. die Funktion anfänglich nur mit beschränkter Verantwortung übernimmt.
 3 Wird der Lohn in der Anlaufstufe festgesetzt, so ist er binnen
 dreier Jahre in den unteren Bereich der betreffenden Lohnklasse zu
 führen.
-
-e. Individuelle
-Lohnerhöhungen und Rückstufungen
-
-§ 64. 1 Individuelle Lohnerhöhungen und Rückstufungen erfolgen
-durch die Anstellungsinstanz.
-2 Auf individuelle Lohnerhöhungen besteht kein Anspruch. Sie sind
+§ 64. 1 Individuelle Lohnerhöhungen und Rückstufungen erfolgen e. Individuelle
+Lohnerhöhundurch die Anstellungsinstanz.
+gen und Rück2 Auf individuelle Lohnerhöhungen besteht kein Anspruch. Sie sind
+stufungen
 nur im Rahmen der bewilligten Kredite und Quoten zulässig.
 3 Der Kirchenrat regelt die Einzelheiten in der Vollzugsverordnung6.
-
-f. Mitglieder des
-Kirchenrates
-
-§ 65. 1 Die Mitglieder des Kirchenrates sind in der Lohnklasse 19,
-die Kirchenratspräsidentin oder der Kirchenratspräsident in der Lohnklasse 21 eingereiht.
+§ 65. 1 Die Mitglieder des Kirchenrates sind in der Lohnklasse 19, f. Mitglieder des
+die Kirchenratspräsidentin oder der Kirchenratspräsident in der Lohn- Kirchenrates
+klasse 21 eingereiht.
 2 Die Kirchensynode regelt die Einstufung der Kirchenratspräsidentin oder des Kirchenratspräsidenten und der Mitglieder des Kirchenrates innerhalb der Lohnklasse.
-
-16
-
-Personalverordnung der Evangelisch-reformierten Landeskirche
-
-181.40
-
 § 66. Wohnen gewählte Pfarrerinnen und Pfarrer, die gemäss g. Pfarrerinnen
 Art. 122 der Kirchenordnung5 der Wohnsitzpflicht unterliegen, in der und Pfarrer
 Kirchgemeinde im Pfarrhaus oder in der Pfarrwohnung, so wird dies
 auf angemessene Weise berücksichtigt. Der Kirchenrat regelt die Einzelheiten.
-§ 67. 1 Pfarrerinnen und Pfarrern, die ein Pfarrhaus oder eine Pfarrhaus, PfarrPfarrwohnung bewohnen, wird vom Lohn ein Mietwertanteil abgezo- wohnung und
+
+1. 4. 14 - 84
+
+17
+
+181.40
+
+Personalverordnung der Evangelisch-reformierten Landeskirche
+
+Pfarrhaus, Pfarrwohnung und
 Dienstwohnung
-gen. Der Kirchenrat setzt den Mietwertanteil fest.
+
+§ 67. 1 Pfarrerinnen und Pfarrern, die ein Pfarrhaus oder eine
+Pfarrwohnung bewohnen, wird vom Lohn ein Mietwertanteil abgezogen. Der Kirchenrat setzt den Mietwertanteil fest.
 2 Die Kirchenpflege entscheidet unter Berücksichtigung der örtlichen und dienstlichen Verhältnisse über den Mietwert von Dienstwohnungen der Angestellten.
 3 Pfarrhaus, Pfarrwohnung und Dienstwohnung sind auf den Zeitpunkt der Beendigung des Arbeitsverhältnisses zu verlassen. Vorbehalten bleiben angemessene Übergangsfristen bei Tod, Invalidität oder
 anderen besonderen Umständen.
-§ 68. Die Abtretung und Verpfändung von Lohnforderungen rich- Abtretung
-von Lohntet sich nach den Bestimmungen des Obligationenrechts8.
 
-ansprüchen
+Abtretung
+von Lohnansprüchen
+
+§ 68. Die Abtretung und Verpfändung von Lohnforderungen richtet sich nach den Bestimmungen des Obligationenrechts8.
 
 B. Dienstaltersgeschenk
-§ 69. 1 Das Dienstaltersgeschenk ist Zeichen der Wertschätzung Dienstaltersgeschenk
+Dienstaltersgeschenk
+
+§ 69. 1 Das Dienstaltersgeschenk ist Zeichen der Wertschätzung
 für geleistete Dienste.
 2 Pfarrerinnen, Pfarrern und Angestellten wird nach Vollendung
 von 10, 15, 20, 25, 30, 35 und 40 Dienstjahren zwei Wochen bezahlter
@@ -772,69 +816,19 @@ Ausrichtung des nächstfälligen Dienstaltersgeschenks ausgeschlossen.
 Ferien massgebenden Bestimmungen. Der Kirchenrat regelt die Einzelheiten in der Vollzugsverordnung6.
 
 C. Zulagen
-§ 70. 1 Der Kirchenrat setzt jeweils gemäss dem Landesindex Teuerungsder Konsumentenpreise vom September die Teuerungszulage auf den zulage
+Teuerungszulage
+
+§ 70. 1 Der Kirchenrat setzt jeweils gemäss dem Landesindex
+der Konsumentenpreise vom September die Teuerungszulage auf den
 1. Januar des folgenden Jahres fest. Er berücksichtigt dabei die finanzielle Situation der Kirchgemeinden und der Landeskirche sowie das
 wirtschaftliche Umfeld.
 2 Die Teuerungszulage wird in den Jahreslohn gemäss § 59 eingebaut.
-1. 1. 12 - 75
-
-17
-
-181.40
-
-Personalverordnung der Evangelisch-reformierten Landeskirche
 
 Familienzulage
 
 § 71. 1 Der Anspruch auf Familienzulage entsteht und erlischt mit
 dem Lohnanspruch. Die Zulage wird monatlich zusammen mit dem
 Lohn ausbezahlt.
-2 Die Familienzulage entspricht 120% des gesetzlichen Mindestansatzes.
-
-Funktionszulagen
-
-§ 72. Für besondere Verantwortungen, die nicht mit dem Lohn
-abgegolten sind, kann die Anstellungsinstanz besondere Vergütungen
-ausrichten.
-
-Einmalzulagen
-und Leistungsprämien
-
-§ 73. Für besondere Leistungen können einmalige Zulagen oder
-andere Leistungsprämien ausgerichtet werden.
-
-Ergänzende
-Bestimmungen
-
-§ 74. Der Kirchenrat regelt die Einzelheiten betreffend Zulagen
-in der Vollzugsverordnung6.
-
-D. Weitere Rechte
-Persönlichkeitsschutz
-
-§ 75. 1 Die Anstellungsinstanzen und die Vorgesetzten achten die
-Persönlichkeit der Pfarrerinnen, Pfarrer und Angestellten und schützen sie. Sie nehmen auf deren Gesundheit gebührend Rücksicht.
-2 Sie treffen die zum Schutz von Leben, Gesundheit und persönlicher Integrität der Pfarrerinnen, Pfarrer und Angestellten erforderlichen Massnahmen, insbesondere zum Schutz der Persönlichkeit vor
-Diskriminierung aufgrund des Geschlechts, der geschlechtlichen Orientierung, der Herkunft, von Behinderung oder vergleichbarer Persönlichkeitsmerkmale, zum Schutz vor jeglicher Art sexueller Belästigung
-sowie zum Schutz vor systematisch ausgrenzendem Verhalten.
-3 Sie sorgen dafür, dass Pfarrerinnen, Pfarrern und Angestellten,
-die durch solche Vorkommnisse behelligt wurden, keine weiteren
-Nachteile erwachsen.
-
-Dienstliche
-Auslagen
-
-§ 76. 1 Der Kirchenrat regelt in der Vollzugsverordnung6 den
-Ersatz von dienstlichen Auslagen der Pfarrerinnen und Pfarrer sowie
-der Angestellten der Gesamtkirchlichen Dienste.
-2 Die Kirchgemeinden regeln den Ersatz von dienstlichen Auslagen ihrer Angestellten. Für Kirchgemeinden, die Leistungen aus dem
-Finanzausgleichfonds beziehen, gelten die vom Kirchenrat gemäss
-Abs. 1 festgelegten Ansätze.
-
-Sachschaden
-
-§ 77. Der Kirchenrat regelt in der Vollzugsverordnung6 den Ersatz
-von Sachschaden, den Pfarrerinnen, Pfarrer und Angestellte im Zusammenhang mit der Ausübung ihres Amtes oder Dienstes erleiden.
 
 18
 
@@ -842,41 +836,37 @@ Personalverordnung der Evangelisch-reformierten Landeskirche
 
 181.40
 
-§ 78. 1 Pfarrerinnen, Pfarrern und Angestellten steht im Kalen- Ferien
-derjahr ein Ferienanspruch von fünf Wochen zu. Er beträgt sechs
-Wochen ab Beginn des Kalenderjahres, in dem sie das 60. Altersjahr
-vollenden.
-2 Gewählten Pfarrerinnen und Pfarrern steht neben dem Anspruch
-gemäss Abs. 1 zusätzlich eine Ferienwoche zu.
-3 Der Kirchenrat regelt in der Vollzugsverordnung6 die Berechnung
-des Ferienanspruchs und den Bezug der Ferien.
-§ 79. Der Kirchenrat regelt für Pfarrerinnen, Pfarrer und Ange- Urlaub
-stellte in der Vollzugsverordnung6:
-a. den Anspruch auf bezahlten und unbezahlten Urlaub bei Elternschaft,
-b. die Gewährung von bezahltem und unbezahltem Urlaub, insbesondere im Zusammenhang mit familiären Ereignissen und persönlichen Angelegenheiten,
-c. die Beurlaubung für die Übernahme gesamtkirchlicher Aufgaben.
-§ 80. 1 Die Anstellungsinstanz kann Pfarrerinnen, Pfarrern und WeiterbildungsAngestellten für die Weiterbildung bezahlten oder unbezahlten Ur- urlaub
-a. Im
-laub gewähren.
-Allgemeinen
-2 Der Kirchenrat regelt in der Vollzugsverordnung6 die Voraussetzungen, die Dauer und die Einzelheiten der Durchführung von Weiterbildungsurlauben.
-§ 81. 1 Der Kirchenrat kann Pfarrerinnen und Pfarrern auf Ge- b. Pfarrerinnen
-such hin und nach Anhörung der Kirchenpflege einmalig einen bezahl- und Pfarrer
-ten Weiterbildungsurlaub von fünf Monaten gewähren, wenn sie
-a. während zwölf Jahren im pfarramtlichen Dienst gestanden haben,
-davon mindestens sechs Jahre in der Landeskirche,
-b. bisher keinen Weiterbildungsurlaub bei einer Mitgliedskirche des
-Schweizerischen Evangelischen Kirchenbundes bezogen haben.
-2 Er regelt die weiteren Voraussetzungen und die Einzelheiten der
-Durchführung des Weiterbildungsurlaubs in der Vollzugsverordnung6.
-§ 82. Das Recht, Personalverbände zu gründen und diesen anzu- Vereinsfreiheit
-gehören, ist gewährleistet.
-§ 83. 1 Die Anstellungsinstanz kann Angestellte zur Wohnsitz- Niederlassungsnahme an einem bestimmten Ort oder in einem bestimmten Gebiet freiheit
-verpflichten.
-2 Vorbehalten bleibt die Wohnsitzpflicht für gewählte Pfarrerinnen
-und Pfarrer gemäss Art. 122 der Kirchenordnung5.
+2 Die Familienzulage entspricht 120% des gesetzlichen Mindestansatzes.
 
-1. 1. 12 - 75
+§ 72. Für besondere Verantwortungen, die nicht mit dem Lohn Funktionsabgegolten sind, kann die Anstellungsinstanz besondere Vergütungen zulagen
+ausrichten.
+§ 73. Für besondere Leistungen können einmalige Zulagen oder Einmalzulagen
+und Leistungsandere Leistungsprämien ausgerichtet werden.
+prämien
+
+§ 74. Der Kirchenrat regelt die Einzelheiten betreffend Zulagen Ergänzende
+Bestimmungen
+in der Vollzugsverordnung6.
+
+D. Weitere Rechte
+§ 75. 1 Die Anstellungsinstanzen und die Vorgesetzten achten die PersönlichkeitsPersönlichkeit der Pfarrerinnen, Pfarrer und Angestellten und schüt- schutz
+zen sie. Sie nehmen auf deren Gesundheit gebührend Rücksicht.
+2 Sie treffen die zum Schutz von Leben, Gesundheit und persönlicher Integrität der Pfarrerinnen, Pfarrer und Angestellten erforderlichen Massnahmen, insbesondere zum Schutz der Persönlichkeit vor
+Diskriminierung aufgrund des Geschlechts, der geschlechtlichen Orientierung, der Herkunft, von Behinderung oder vergleichbarer Persönlichkeitsmerkmale, zum Schutz vor jeglicher Art sexueller Belästigung
+sowie zum Schutz vor systematisch ausgrenzendem Verhalten.
+3 Sie sorgen dafür, dass Pfarrerinnen, Pfarrern und Angestellten,
+die durch solche Vorkommnisse behelligt wurden, keine weiteren
+Nachteile erwachsen.
+§ 76. 1 Der Kirchenrat regelt in der Vollzugsverordnung6 den Dienstliche
+Ersatz von dienstlichen Auslagen der Pfarrerinnen und Pfarrer sowie Auslagen
+der Angestellten der Gesamtkirchlichen Dienste.
+2 Die Kirchgemeinden regeln den Ersatz von dienstlichen Auslagen ihrer Angestellten. Für Kirchgemeinden, die Leistungen aus dem
+Finanzausgleichfonds beziehen, gelten die vom Kirchenrat gemäss
+Abs. 1 festgelegten Ansätze.
+§ 77. Der Kirchenrat regelt in der Vollzugsverordnung6 den Ersatz Sachschaden
+von Sachschaden, den Pfarrerinnen, Pfarrer und Angestellte im Zusammenhang mit der Ausübung ihres Amtes oder Dienstes erleiden.
+
+1. 4. 14 - 84
 
 19
 
@@ -884,19 +874,65 @@ und Pfarrer gemäss Art. 122 der Kirchenordnung5.
 
 Personalverordnung der Evangelisch-reformierten Landeskirche
 
-Standortbestimmung
-a. Angestellte
+Ferien
 
-§ 84. 1 Mit Angestellten findet regelmässig eine Mitarbeiterbeurteilung statt. Inhalte bilden namentlich die Beurteilung von Leistung
-und Verhalten, die Auswertung einer bestehenden und der Abschluss
-einer neuen Zielvereinbarung.
-2 Der Kirchenrat regelt die Einzelheiten in der Vollzugsverordnung6.
+§ 78. 1 Pfarrerinnen, Pfarrern und Angestellten steht im Kalenderjahr ein Ferienanspruch von fünf Wochen zu. Er beträgt sechs
+Wochen ab Beginn des Kalenderjahres, in dem sie das 60. Altersjahr
+vollenden.
+2 Gewählten Pfarrerinnen und Pfarrern steht neben dem Anspruch
+gemäss Abs. 1 zusätzlich eine Ferienwoche zu.
+3 Der Kirchenrat regelt in der Vollzugsverordnung6 die Berechnung
+des Ferienanspruchs und den Bezug der Ferien.
+
+Urlaub
+
+§ 79. Der Kirchenrat regelt für Pfarrerinnen, Pfarrer und Angestellte in der Vollzugsverordnung6:
+a. den Anspruch auf bezahlten und unbezahlten Urlaub bei Elternschaft,
+b. die Gewährung von bezahltem und unbezahltem Urlaub, insbesondere im Zusammenhang mit familiären Ereignissen und persönlichen Angelegenheiten,
+c. die Beurlaubung für die Übernahme gesamtkirchlicher Aufgaben.
+
+Weiterbildungsurlaub
+a. Im
+Allgemeinen
+
+§ 80. 1 Die Anstellungsinstanz kann Pfarrerinnen, Pfarrern und
+Angestellten für die Weiterbildung bezahlten oder unbezahlten Urlaub gewähren.
+2 Der Kirchenrat regelt in der Vollzugsverordnung6 die Voraussetzungen, die Dauer und die Einzelheiten der Durchführung von Weiterbildungsurlauben.
 
 b. Pfarrerinnen
 und Pfarrer
 
-§ 85. 1 Die Dekanin oder der Dekan führt mit Pfarrerinnen und
-Pfarrern, die im Pfarramt einer Kirchgemeinde tätig sind, regelmässig
+§ 81. 1 Der Kirchenrat kann Pfarrerinnen und Pfarrern auf Gesuch hin und nach Anhörung der Kirchenpflege einmalig einen bezahlten Weiterbildungsurlaub von fünf Monaten gewähren, wenn sie
+a. während zwölf Jahren im pfarramtlichen Dienst gestanden haben,
+davon mindestens sechs Jahre in der Landeskirche,
+b. bisher keinen Weiterbildungsurlaub bei einer Mitgliedskirche des
+Schweizerischen Evangelischen Kirchenbundes bezogen haben.
+2 Er regelt die weiteren Voraussetzungen und die Einzelheiten der
+Durchführung des Weiterbildungsurlaubs in der Vollzugsverordnung6.
+
+Vereinsfreiheit
+
+§ 82. Das Recht, Personalverbände zu gründen und diesen anzugehören, ist gewährleistet.
+
+Niederlassungsfreiheit
+
+§ 83. 1 Die Anstellungsinstanz kann Angestellte zur Wohnsitznahme an einem bestimmten Ort oder in einem bestimmten Gebiet
+verpflichten.
+2 Vorbehalten bleibt die Wohnsitzpflicht für gewählte Pfarrerinnen
+und Pfarrer gemäss Art. 122 der Kirchenordnung5.
+
+20
+
+Personalverordnung der Evangelisch-reformierten Landeskirche
+
+181.40
+
+§ 84. 1 Mit Angestellten findet regelmässig eine Mitarbeiterbeur- Standortteilung statt. Inhalte bilden namentlich die Beurteilung von Leistung bestimmung
+und Verhalten, die Auswertung einer bestehenden und der Abschluss a. Angestellte
+einer neuen Zielvereinbarung.
+2 Der Kirchenrat regelt die Einzelheiten in der Vollzugsverordnung6.
+§ 85. 1 Die Dekanin oder der Dekan führt mit Pfarrerinnen und b. Pfarrerinnen
+Pfarrern, die im Pfarramt einer Kirchgemeinde tätig sind, regelmässig und Pfarrer
 ein Fach- und Evaluationsgespräch.
 2 Die Präsidentin oder der Präsident der Kirchenpflege nimmt mit
 den Pfarrerinnen und Pfarrern der Kirchgemeinde unter Mitwirkung
@@ -905,12 +941,8 @@ vor.
 3 Für Pfarrerinnen und Pfarrer in Institutionen regelt die Verordnung über die Seelsorge in Institutionen die Zuständigkeit für das
 Fach- und Evaluationsgespräch sowie für die Standortbestimmung.
 4 Der Kirchenrat regelt die Einzelheiten in der Vollzugsverordnung6.
-
-Arbeitszeugnis,
-Arbeitsbestätigung
-
-§ 86. 1 Pfarrerinnen und Pfarrer in Institutionen sowie Angestellte können jederzeit ein Zeugnis verlangen, das über die Art und
-die Dauer des Anstellungsverhältnisses sowie über ihre Leistungen
+§ 86. 1 Pfarrerinnen und Pfarrer in Institutionen sowie Ange- Arbeitszeugnis,
+stellte können jederzeit ein Zeugnis verlangen, das über die Art und Arbeitsdie Dauer des Anstellungsverhältnisses sowie über ihre Leistungen bestätigung
 und ihr Verhalten Auskunft gibt. Die Anstellungsinstanz stellt das
 Arbeitszeugnis auf den Zeitpunkt des Austritts aus dem Dienst unaufgefordert aus.
 2 Auf Verlangen beschränkt die Anstellungsinstanz das Zeugnis auf
@@ -919,50 +951,13 @@ Angaben über die Art und Dauer des Anstellungsverhältnisses.
 Art und die Dauer des Arbeitsverhältnisses aus.
 
 E. Pflichten
-Grundsatz
-
-§ 87. 1 Pfarrerinnen, Pfarrer und Angestellte verhalten sich rechtmässig, achten die Würde und die Rechte der Mitglieder der Landeskirche und anderer Personen, führen die ihnen übertragenen Aufgaben persönlich, sorgfältig, gewissenhaft und wirtschaftlich aus und
+§ 87. 1 Pfarrerinnen, Pfarrer und Angestellte verhalten sich recht- Grundsatz
+mässig, achten die Würde und die Rechte der Mitglieder der Landeskirche und anderer Personen, führen die ihnen übertragenen Aufgaben persönlich, sorgfältig, gewissenhaft und wirtschaftlich aus und
 wahren die Interessen der Landeskirche in guten Treuen.
-
-20
-
-Personalverordnung der Evangelisch-reformierten Landeskirche
-
-181.40
-
 2 Ordinierte Theologinnen und Theologen sind an das Ordinationsgelübde gemäss Art. 108 Abs. 3 der Kirchenordnung5 gebunden.
 3 Angestellte unterlassen alles, was ihre Vertrauenswürdigkeit hinsichtlich der dienstlichen Pflichten beeinträchtigt.
 
-§ 88. 1 Pfarrerinnen und Pfarrer nehmen die Amtspflichten gemäss Pfarramt
-Kirchenordnung5 auch ausserhalb ihrer Kirchgemeinde oder ihrer Institution wahr, insbesondere in den Bereichen Armeeseelsorge und Notfallseelsorge.
-2 Der Kirchenrat regelt den Umfang dieser und weiterer gesamtkirchlicher Aufgaben.
-§ 89. 1 Die Angestellten unterstützen einander bei der dienstlichen Unterstützung
-Tätigkeit und vertreten innerhalb ihres Dienstes andere Angestellte, und Vertretung
-wenn es der Dienst erfordert. Sie können auch für Tätigkeiten zugezogen werden, die nicht zu ihrem Aufgabenkreis gehören.
-2 Pfarrerinnen und Pfarrer in einem Pfarramt mit mehreren Pfarrstellen unterstützen und vertreten sich gegenseitig. Für Pfarrerinnen
-und Pfarrer im Einzelpfarramt regelt der Kirchenrat das Erforderliche
-in der Vollzugsverordnung6.
-§ 90. 1 Pfarrerinnen, Pfarrern und Angestellten ist es untersagt, Annahme von
-im Zusammenhang mit ihrer amtlichen oder dienstlichen Stellung Geschenken
-Geschenke oder andere Vorteile für sich oder für andere anzunehmen
-oder sich versprechen zu lassen.
-2 Ausgenommen sind Aufmerksamkeiten von geringem Wert.
-3 Bestehen Zweifel, ob eine solche Aufmerksamkeit die Unabhängigkeit der beschenkten Person beeinträchtigen könnte, entscheidet
-die Anstellungsinstanz über die Zulässigkeit der Annahme.
-§ 91. 1 Die Tätigkeit im Pfarramt kennzeichnet sich als umfassen- Arbeitszeit
-den Dienst im Rahmen der Landeskirche.
-a. Pfarrerinnen
-2 Der Kirchenrat regelt die zeitliche Beanspruchung der Pfarrerin- und Pfarrer
-nen und Pfarrer in der Vollzugsverordnung6.
-§ 92. 1 Der Kirchenrat regelt für die Angestellten in der Vollzugs- b. Angestellte
-verordnung6 die Arbeitszeit, deren Einteilung und die Ruhetage sowie
-den Anspruch auf Ausgleich oder Vergütung von Überzeit, Nacht-,
-Sonntags-, Feiertags- und Pikettdienst.
-2 Angestellte können auch ausserhalb der ordentlichen Dienstzeit
-und über die vereinbarte Arbeitszeit hinaus in Anspruch genommen
-werden, wenn es der Dienst erfordert und es zumutbar ist.
-
-1. 1. 12 - 75
+1. 4. 14 - 84
 
 21
 
@@ -970,33 +965,75 @@ werden, wenn es der Dienst erfordert und es zumutbar ist.
 
 Personalverordnung der Evangelisch-reformierten Landeskirche
 
+Pfarramt
+
+§ 88. 1 Pfarrerinnen und Pfarrer nehmen die Amtspflichten gemäss
+Kirchenordnung5 auch ausserhalb ihrer Kirchgemeinde oder ihrer Institution wahr, insbesondere in den Bereichen Armeeseelsorge und Notfallseelsorge.
+2 Der Kirchenrat regelt den Umfang dieser und weiterer gesamtkirchlicher Aufgaben.
+
+Unterstützung
+und Vertretung
+
+§ 89. 1 Die Angestellten unterstützen einander bei der dienstlichen
+Tätigkeit und vertreten innerhalb ihres Dienstes andere Angestellte,
+wenn es der Dienst erfordert. Sie können auch für Tätigkeiten zugezogen werden, die nicht zu ihrem Aufgabenkreis gehören.
+2 Pfarrerinnen und Pfarrer in einem Pfarramt mit mehreren Pfarrstellen unterstützen und vertreten sich gegenseitig. Für Pfarrerinnen
+und Pfarrer im Einzelpfarramt regelt der Kirchenrat das Erforderliche
+in der Vollzugsverordnung6.
+
+Annahme von
+Geschenken
+
+§ 90. 1 Pfarrerinnen, Pfarrern und Angestellten ist es untersagt,
+im Zusammenhang mit ihrer amtlichen oder dienstlichen Stellung
+Geschenke oder andere Vorteile für sich oder für andere anzunehmen
+oder sich versprechen zu lassen.
+2 Ausgenommen sind Aufmerksamkeiten von geringem Wert.
+3 Bestehen Zweifel, ob eine solche Aufmerksamkeit die Unabhängigkeit der beschenkten Person beeinträchtigen könnte, entscheidet
+die Anstellungsinstanz über die Zulässigkeit der Annahme.
+
+Arbeitszeit
+a. Pfarrerinnen
+und Pfarrer
+
+§ 91. 1 Die Tätigkeit im Pfarramt kennzeichnet sich als umfassenden Dienst im Rahmen der Landeskirche.
+2 Der Kirchenrat regelt die zeitliche Beanspruchung der Pfarrerinnen und Pfarrer in der Vollzugsverordnung6.
+
+b. Angestellte
+
+§ 92. 1 Der Kirchenrat regelt für die Angestellten in der Vollzugsverordnung6 die Arbeitszeit, deren Einteilung und die Ruhetage sowie
+den Anspruch auf Ausgleich oder Vergütung von Überzeit, Nacht-,
+Sonntags-, Feiertags- und Pikettdienst.
+2 Angestellte können auch ausserhalb der ordentlichen Dienstzeit
+und über die vereinbarte Arbeitszeit hinaus in Anspruch genommen
+werden, wenn es der Dienst erfordert und es zumutbar ist.
+
 Nebenbeschäftigung
 a. Grundsatz
 
 § 93. 1 Die Ausübung einer Nebenbeschäftigung ist nur zulässig,
 wenn sie die Aufgabenerfüllung nicht beeinträchtigt und mit der amtlichen oder dienstlichen Stellung vereinbar ist. Das gesamte Arbeitspensum darf die Höchstarbeitszeit gemäss Arbeitsgesetz nicht überschreiten.
+
+22
+
+Personalverordnung der Evangelisch-reformierten Landeskirche
+
+181.40
+
 2 Ist eine Bewilligung erforderlich, so kann diese mit Auflagen zur
 Kompensation beanspruchter Arbeitszeit und zur Abgabe von Nebeneinkünften verbunden werden. Der Kirchenrat regelt die Einzelheiten
 in der Vollzugsverordnung6.
 
-b. Angestellte
-
-§ 94. 1 Angestellte informieren die Anstellungsinstanz vor der
+§ 94. 1 Angestellte informieren die Anstellungsinstanz vor der b. Angestellte
 Übernahme einer Nebenbeschäftigung.
 2 Die Anstellungsinstanz entscheidet, ob eine Bewilligung eingeholt werden muss. Sie kann auch nachträglich und von sich aus das Einholen einer Bewilligung verlangen.
-
-c. Pfarrerinnen
+§ 95. 1 Pfarrerinnen und Pfarrer benötigen für die Ausübung einer c. Pfarrerinnen
 und Pfarrer
-
-§ 95. 1 Pfarrerinnen und Pfarrer benötigen für die Ausübung einer
 Nebenbeschäftigung eine Bewilligung des Kirchenrates.
 2 Bei Pfarrerinnen und Pfarrern, die im Pfarramt einer Kirchgemeinde tätig sind, entscheidet der Kirchenrat nach Anhörung der
 Kirchenpflege.
-
-Öffentliche
-Ämter
-
-§ 96. 1 Pfarrerinnen und Pfarrer sowie Angestellte von Kirchgemeinden, die sich um ein öffentliches Amt bewerben wollen, melden
+§ 96. 1 Pfarrerinnen und Pfarrer sowie Angestellte von Kirch- Öffentliche
+gemeinden, die sich um ein öffentliches Amt bewerben wollen, melden Ämter
 dies der Anstellungsinstanz. Eine Bewilligung ist erforderlich, sofern
 vereinbarte Arbeitszeit beansprucht wird. Vorbehalten bleiben Ämter
 mit Amtszwang.
@@ -1005,25 +1042,26 @@ tätig sind, informieren zugleich die Kirchenpflege. Ist eine Bewilligung
 erforderlich, so entscheidet der Kirchenrat nach Anhörung der Kirchenpflege.
 3 Angestellte der Gesamtkirchlichen Dienste benötigen in jedem
 Fall eine Bewilligung des Kirchenrates.
-4 Die Bewilligung kann mit Auflagen zur Kompensation beanspruchter Arbeitszeit und zur Abgabe von Nebeneinkünften verbunden werden. Der Kirchenrat regelt die Einzelheiten in der Vollzugsverordnung6.
-
-Vertrauensärztliche
-Untersuchung
-
-§ 97. Pfarrerinnen, Pfarrer und Angestellte sind verpflichtet, sich
-einer von der Anstellungsinstanz in begründeten Fällen angeordneten
-vertrauensärztlichen Untersuchung zu unterziehen. Der Kirchenrat
+4 Die Bewilligung kann mit Auflagen zur Kompensation beanspruchter Arbeitszeit und zur Ablieferung von Einkünften aus einem öffentlichen Amt verbunden werden. Der Kirchenrat regelt die Einzelheiten
+in der Vollzugsverordnung.12
+§ 97. Pfarrerinnen, Pfarrer und Angestellte sind verpflichtet, sich Vertrauenseiner von der Anstellungsinstanz in begründeten Fällen angeordneten ärztliche
+vertrauensärztlichen Untersuchung zu unterziehen. Der Kirchenrat Untersuchung
 regelt die Einzelheiten in der Vollzugsverordnung6.
 
-22
+1. 4. 14 - 84
 
-Personalverordnung der Evangelisch-reformierten Landeskirche
+23
 
 181.40
 
+Personalverordnung der Evangelisch-reformierten Landeskirche
+
 5. Abschnitt: Versicherungen
-§ 98. 1 Die Anstellungsinstanzen versichern Pfarrerinnen, Pfarrer Berufliche
-und Angestellte gemäss dem Bundesgesetz über die berufliche Alters-, Vorsorge
+Berufliche
+Vorsorge
+
+§ 98. 1 Die Anstellungsinstanzen versichern Pfarrerinnen, Pfarrer
+und Angestellte gemäss dem Bundesgesetz über die berufliche Alters-,
 Hinterlassenen- und Invalidenvorsorge9 bei einer Einrichtung der beruflichen Vorsorge.
 2 Sie sind verpflichtet, Pfarrerinnen, Pfarrer und Angestellte, die
 bei mehreren Anstellungsinstanzen tätig sind und deren gesamter Jahreslohn den unteren Grenzbetrag gemäss dem Bundesgesetz über die
@@ -1033,67 +1071,25 @@ auf Gesuch hin bei einer Einrichtung der beruflichen Vorsorge zu versichern.
 beruflichen Vorsorge frei.
 4 Beiträge und Leistungen richten sich nach den Bestimmungen der
 Einrichtungen der beruflichen Vorsorge. Die Beiträge von Pfarrerinnen, Pfarrern und Angestellten werden mit dem Lohn verrechnet.
-§ 99. 1 Die Anstellungsinstanzen versichern Pfarrerinnen, Pfarrer Unfallund Angestellte gemäss dem Bundesgesetz über die Unfallversiche- versicherung
-rung10 gegen Unfall.
+
+Unfallversicherung
+
+§ 99. 1 Die Anstellungsinstanzen versichern Pfarrerinnen, Pfarrer
+und Angestellte gemäss dem Bundesgesetz über die Unfallversicherung10 gegen Unfall.
 2 Sie sind in der Wahl des Versicherers frei, soweit nicht im Rahmen
 des Bundesgesetzes über die Unfallversicherung10 die SUVA zuständig
 ist.
 3 Die Beiträge für die Berufsunfallversicherung trägt die Anstellungsinstanz.
 4 Die Beiträge für die Nichtberufsunfallversicherung tragen Pfarrerinnen, Pfarrer und Angestellte mindestens zur Hälfte. Sie werden mit
 dem Lohn verrechnet.
-§ 100. 1 Die Anstellungsinstanzen schliessen für Pfarrerinnen, Krankentaggeldversicherung
+
+Krankentaggeldversicherung
+
+§ 100. 1 Die Anstellungsinstanzen schliessen für Pfarrerinnen,
 Pfarrer und Angestellte eine Krankentaggeldversicherung ab.
 2 Die Beiträge für die Krankentaggeldversicherung trägt die Anstellungsinstanz mindestens zur Hälfte. Die Beiträge von Pfarrerinnen,
 Pfarrern und Angestellten werden mit dem Lohn verrechnet.
 3 Der Kirchenrat regelt die Einzelheiten in der Vollzugsverordnung6.
-
-1. 1. 12 - 75
-
-23
-
-181.40
-
-Personalverordnung der Evangelisch-reformierten Landeskirche
-
-6. Abschnitt: Mitsprache
-Personalverbände
-
-§ 101. Personalverbände werden vor Änderungen dieser Verordnung und der zugehörigen Vollzugsverordnungen zur Vernehmlassung
-eingeladen, sofern sie
-a. eigene Rechtspersönlichkeit und Statuten haben,
-b. wesentliche Teile des Personals oder einer Personalgruppe vertreten, die von der Änderung betroffen sind.
-
-Personalvertretungen
-
-§ 102. Der Kirchenrat regelt für die Gesamtkirchlichen Dienste
-in der Vollzugsverordnung6 das Recht zur Bildung von Personalvertretungen und deren Stellung, insbesondere deren Mitwirkungsrechte.
-
-Verbot der
-Benachteiligung
-
-§ 103. 1 Mitglieder von Personalverbänden und Personalvertretungen dürfen wegen der ordnungsgemässen Ausübung des Rechts auf
-Mitwirkung nicht benachteiligt werden. Dies gilt auch nach der Beendigung der Mitgliedschaft.
-2 Mitglieder von Personalvertretungen dürfen in der Ausübung solcher Aufgaben nicht behindert werden.
-
-7. Abschnitt: Übergangs- und Schlussbestimmungen
-Vollzug
-
-§ 104. 1 Der Kirchenrat erlässt die Vollzugsbestimmungen gemäss
-der Kirchenordnung5 und dieser Verordnung.
-2 Er sorgt für den rechtsgleichen und einheitlichen Vollzug des landeskirchlichen Personalrechts. Er unterstützt darin die Kirchenpflegen
-und die Vorstände von Kirchgemeindeverbänden.
-
-Aufhebung bisherigen Rechts
-
-§ 105. Dieser Verordnung widersprechende Verordnungen, Richtlinien, Weisungen und Beschlüsse von Kirchgemeinden und Landeskirche werden mit dem Inkrafttreten dieser Verordnung aufgehoben.
-
-Bestehende
-Arbeitsverhältnisse
-
-§ 106. 1 Für alle beim Inkrafttreten dieser Verordnung bestehenden Arbeitsverhältnisse gelten ab diesem Zeitpunkt diese Verordnung
-und die zugehörigen Vollzugsbestimmungen.
-2 Soweit bisherige Arbeitsverhältnisse mit dem neuen Recht nicht
-übereinstimmen, gehen dessen Bestimmungen vor. Vorbehalten bleiben §§ 107–111.
 
 24
 
@@ -1101,17 +1097,57 @@ Personalverordnung der Evangelisch-reformierten Landeskirche
 
 181.40
 
-§ 107. 1 Die beim Inkrafttreten dieser Verordnung auf Amts- Angestellte im
-dauer gewählten Angestellten der Kirchgemeinden gelten ab diesem Wahlverhältnis
+6. Abschnitt: Mitsprache
+§ 101. Personalverbände werden vor Änderungen dieser Verord- Personalnung und der zugehörigen Vollzugsverordnungen zur Vernehmlassung verbände
+eingeladen, sofern sie
+a. eigene Rechtspersönlichkeit und Statuten haben,
+b. wesentliche Teile des Personals oder einer Personalgruppe vertreten, die von der Änderung betroffen sind.
+§ 102. Der Kirchenrat regelt für die Gesamtkirchlichen Dienste Personalin der Vollzugsverordnung6 das Recht zur Bildung von Personalvertre- vertretungen
+tungen und deren Stellung, insbesondere deren Mitwirkungsrechte.
+§ 103. 1 Mitglieder von Personalverbänden und Personalvertre- Verbot der
+tungen dürfen wegen der ordnungsgemässen Ausübung des Rechts auf Benachteiligung
+Mitwirkung nicht benachteiligt werden. Dies gilt auch nach der Beendigung der Mitgliedschaft.
+2 Mitglieder von Personalvertretungen dürfen in der Ausübung solcher Aufgaben nicht behindert werden.
+
+7. Abschnitt: Übergangs- und Schlussbestimmungen
+§ 104. 1 Der Kirchenrat erlässt die Vollzugsbestimmungen gemäss Vollzug
+der Kirchenordnung5 und dieser Verordnung.
+2 Er sorgt für den rechtsgleichen und einheitlichen Vollzug des landeskirchlichen Personalrechts. Er unterstützt darin die Kirchenpflegen
+und die Vorstände von Kirchgemeindeverbänden.
+§ 105. Dieser Verordnung widersprechende Verordnungen, Richt- Aufhebung bislinien, Weisungen und Beschlüsse von Kirchgemeinden und Landes- herigen Rechts
+kirche werden mit dem Inkrafttreten dieser Verordnung aufgehoben.
+§ 106. 1 Für alle beim Inkrafttreten dieser Verordnung bestehen- Bestehende
+den Arbeitsverhältnisse gelten ab diesem Zeitpunkt diese Verordnung Arbeitsverhältnisse
+und die zugehörigen Vollzugsbestimmungen.
+2 Soweit bisherige Arbeitsverhältnisse mit dem neuen Recht nicht
+übereinstimmen, gehen dessen Bestimmungen vor. Vorbehalten bleiben §§ 107–111.
+
+1. 4. 14 - 84
+
+25
+
+181.40
+
+Personalverordnung der Evangelisch-reformierten Landeskirche
+
+Angestellte im
+Wahlverhältnis
+
+§ 107. 1 Die beim Inkrafttreten dieser Verordnung auf Amtsdauer gewählten Angestellten der Kirchgemeinden gelten ab diesem
 Zeitpunkt als unbefristet angestellt, sofern ihre Wahl oder Wiederwahl
 mit einem Vorbehalt in Bezug auf die Aufhebung der Amtsdauer
 erfolgt ist.
 2 Für ohne Vorbehalt gewählte Angestellte der Kirchgemeinden gilt
 bis zum Ablauf der Amtsdauer für die Beendigung des Arbeitsverhältnisses das bisherige Recht.
-§ 108. Für Arbeitsverhältnisse, die beim Inkrafttreten dieser Ver- Gekündigte
-ordnung bereits gekündigt, aber noch nicht aufgelöst sind, gilt das bis- Arbeitsverhältnisse
-herige Recht.
-§ 109. 1 Ist der Lohn von Pfarrerinnen, Pfarrern und Angestellten Lohnanpassung
+
+Gekündigte
+Arbeitsverhältnisse
+
+§ 108. Für Arbeitsverhältnisse, die beim Inkrafttreten dieser Verordnung bereits gekündigt, aber noch nicht aufgelöst sind, gilt das bisherige Recht.
+
+Lohnanpassung
+
+§ 109. 1 Ist der Lohn von Pfarrerinnen, Pfarrern und Angestellten
 nach bisherigem Recht höher oder tiefer als der Lohn nach neuem
 Recht, so wird er auf den Zeitpunkt des Inkrafttretens dieser Verordnung angepasst. Eine solche Lohnanpassung gilt nicht als individuelle
 Lohnerhöhung im Sinn von § 64. § 55 Abs. 3 findet keine Anwendung.
@@ -1119,27 +1155,29 @@ Lohnerhöhung im Sinn von § 64. § 55 Abs. 3 findet keine Anwendung.
 Stellenwechsel innerhalb einer Kirchgemeinde oder der Landeskirche
 sowie Rückstufungen gemäss § 64.
 3 Der Kirchenrat regelt die Einzelheiten.
-§ 110. Die Anrechnung von Dienstjahren aus Arbeitsverhältnis- Anrechenbare
-sen bei einer Kirchgemeinde oder der Landeskirche, die beim Inkraft- Dienstjahre
-treten dieser Verordnung Bestand haben, richtet sich bis zu diesem
+
+Anrechenbare
+Dienstjahre
+
+§ 110. Die Anrechnung von Dienstjahren aus Arbeitsverhältnissen bei einer Kirchgemeinde oder der Landeskirche, die beim Inkrafttreten dieser Verordnung Bestand haben, richtet sich bis zu diesem
 Zeitpunkt nach bisherigem Recht.
-§ 111. 1 Der Anspruch auf ein Dienstaltersgeschenk richtet sich Dienstaltersgeschenk
+
+Dienstaltersgeschenk
+
+§ 111. 1 Der Anspruch auf ein Dienstaltersgeschenk richtet sich
 ab dem Inkrafttreten dieser Verordnung nach § 69.
 2 Der Umfang und der Bezug von Dienstaltersgeschenken, die im
 Zeitpunkt des Inkrafttretens dieser Verordnung bereits fällig waren,
 richten sich nach bisherigem Recht.
 3 Anwartschaften auf anteilmässige Auszahlung eines Dienstaltersgeschenkes gemäss bisherigem Recht, die im Zeitpunkt des Inkrafttretens dieser Verordnung bereits bestanden, verwirken.
 
-1. 1. 12 - 75
-
-25
-
-181.40
-Inkrafttreten
+26
 
 Personalverordnung der Evangelisch-reformierten Landeskirche
 
-§ 112. Der Kirchenrat bestimmt den Zeitpunkt des Inkrafttretens2
+181.40
+
+§ 112. Der Kirchenrat bestimmt den Zeitpunkt des Inkrafttretens2 Inkrafttreten
 dieser Verordnung.
 
 1
@@ -1154,13 +1192,19 @@ Inkrafttreten: 1. Januar 2012.
 8 SR 220.
 9 SR 831.40.
 10 SR 832.20.
+11 Eingefügt durch B vom 26. November 2013 (OS 69, 98; ABl 2013-12-06). In
+Kraft seit 1. April 2014.
+12 Fassung gemäss B vom 26. November 2013 (OS 69, 98; ABl 2013-12-06). In
+Kraft seit 1. April 2014.
 2
 
-26
+1. 4. 14 - 84
 
-Personalverordnung der Evangelisch-reformierten Landeskirche
+27
 
 181.40
+
+Personalverordnung der Evangelisch-reformierten Landeskirche
 
 Anhang: Beträge des Minimums sowie der Maxima
 der Lohnklassen
@@ -1292,6 +1336,4 @@ Bereich
 202 518
 217 178
 
-1. 1. 12 - 75
-
-27
+28
