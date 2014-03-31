@@ -3,16 +3,17 @@ jurisdiction: "TG"
 number: "921.11"
 title: "Verordnung des Regierungsrates zum Waldgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/85792/de"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/237417/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17443"
 format: "pdf"
 ---
 
 921.11
 
-Verordnung des Regierungsrates zum Waldgesetz
-vom 26. März 1996 (Stand 1. Januar 2008)
+Verordnung des Regierungsrates zum Waldgesetz (TG
+WaldV)
+vom 26. März 1996 (Stand 1. April 2014)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -24,9 +25,8 @@ Bund und Kanton aus.
 1.
 den Entscheid über Bewilligungsgesuche für Veranstaltungen im Wald;
 2.
-Entnahmen aus dem Waldfonds bis zu einer Höhe von Fr. 50 000.–;
-3.
-Abgrenzungen von Wald und Bauzonen;
+Entnahmen aus dem Waldfonds bis zu einer Höhe von Fr. 50'000;
+3. * Abgrenzungen von Wald und Nutzungszonen;
 4.
 den Erlass forstlicher Planungs- und Bewirtschaftungsvorschriften.
 § 2
@@ -36,7 +36,7 @@ die Waldgesetzgebung von Bund und Kanton, soweit keine anderweitigen Zuständigk
 2 Die Forstkreise bewilligen Holznutzungen, wo dies nach § 25 des Gesetzes notwendig ist. Sie sorgen für die Anzeichnung.
 § 3
 Ufergehölze
-1 Ufergehölze im Sinne von § 2 Absatz 2 des Gesetzes sind Bestockungen, die
+1 Ufergehölze im Sinne von § 2 Abs. 2 des Gesetzes sind Bestockungen, die
 1.
 aus Waldbäumen oder Waldsträuchern zusammengesetzt sind,
 2.
@@ -57,13 +57,13 @@ Auflage, Bekanntmachung
 
 921.11
 
-RRV Waldgesetz (TG WaldV)
+TG WaldV
 
 Für Rodungsgesuche und Waldfeststellungen sind die betroffenen Waldeigentümer
 mit Wohnsitz ausserhalb des Kantons und schweizerischem Zustelldomizil auf die
 Auflage hinzuweisen.
 3 Die Auflagefrist für Waldfeststellungen, die nicht der Abgrenzung von Wald und
-Bauzonen dienen, beträgt 20 Tage.
+Nutzungszonen dienen, beträgt 20 Tage. *
 4 Regionale Waldpläne werden während 30 Tagen öffentlich bekanntgemacht.
 2
 
@@ -95,7 +95,7 @@ eine Stimme, jede weiteren fünf vollen Hektaren eine zusätzliche Stimme.
 
 2
 
-RRV Waldgesetz (TG WaldV)
+TG WaldV
 
 921.11
 
@@ -110,7 +110,7 @@ einen Kartenausschnitt 1:25 000 mit Eintrag der Rodungs- und Ersatzflächen;
 2.
 einen Grundbuchplan, der die Rodungsfläche und die Ersatzleistungen bezeichnet;
 3.
-den Nachweis, dass die Rodungsvoraussetzungen gemäss Artikel 5 des Bundesgesetzes1) erfüllt sind;
+den Nachweis, dass die Rodungsvoraussetzungen gemäss Art. 5 des Bundesgesetzes1) erfüllt sind;
 4.
 den Nachweis, dass Rodung und Ersatzleistung flächenmässig und qualitativ
 gleichwertig sind;
@@ -125,17 +125,16 @@ Waldfeststellungsverfahren
 1 Wer ein schutzwürdiges Interesse hat, kann vom Kantonsforstamt auf eigene
 Kosten feststellen lassen, ob eine Fläche Wald ist.
 § 11
-Abgrenzung von Wald und Bauzonen
-1 Waldfeststellungen nach § 11 des Gesetzes sind vorzunehmen bei Zonenplanänderungen, die den unmittelbaren Anstoss von Bauzonen an das Waldareal betreffen.
-Bestehen in diesen Bereichen rechtskräftige Waldfeststellungspläne, sind sie im
+Abgrenzung von Wald und Nutzungszonen *
+1 Waldfeststellungen nach § 11 des Gesetzes sind vorzunehmen bei Zonenplanänderungen, die den unmittelbaren Anstoss von Nutzungszonen an das Waldareal betreffen. Bestehen in diesen Bereichen rechtskräftige Waldfeststellungspläne, sind sie im
 Rahmen der Zonenplanänderung zu überprüfen. *
 2 Die Behörde der betroffenen Gemeinde veranlasst nach den Weisungen des
 Kantonsforstamtes die koordinatenmässige Aufnahme der Waldfläche und soweit
 erforderlich den Eintrag in besondere Waldfeststellungspläne.
-3 Die Waldfeststellungspläne zur Abgrenzung von Wald und Bauzonen werden mit
-Ablauf der Auflagefrist rechtskräftig, sofern keine Einsprache erfolgt.
-4 Die Gemeinden tragen die Kosten für Waldfeststellungen zur Abgrenzung von
-Wald und Bauzonen.
+3 Das Departement bestimmt, nach Ablauf der Auflagefrist oder nach rechtskräftiger
+Erledigung allfälliger Rechtsmittel, den Zeitpunkt des Inkrafttretens der Waldfeststellungspläne zur Abgrenzung von Wald und Nutzungszonen und meldet diesen der
+für die Führung des Katasters der öffentlich-rechtlichen Eigentumsbeschränkungen
+zuständigen kantonalen Stelle. *
 
 1)
 
@@ -145,7 +144,12 @@ SR 921.0
 
 921.11
 
-RRV Waldgesetz (TG WaldV)
+TG WaldV
+
+Die Gemeinden tragen die Kosten für Waldfeststellungen zur Abgrenzung von
+Wald und Bauzonen.
+5 Der Kanton trägt die Kosten für die von ihm veranlasste erstinstanzliche Festlegung statischer Waldgrenzen ausserhalb der Bauzonen. *
+4
 
 § 12
 Nachführung von Waldgrenzen
@@ -154,21 +158,20 @@ durch Waldfeststellungen oder Rodungsbewilligungen rechtskräftig festgelegten
 Waldgrenzen.
 § 13
 Zugänglichkeit
-1 Ausnahmen im Sinne von § 12 Absatz 2 des Gesetzes können örtlich und zeitlich
-begrenzt bewilligt werden, wenn es insbesondere die Sicherheit der Waldbenützer,
-der Schutz von Biotopen oder Überbeanspruchungen des Waldes erfordern.
+1 Ausnahmen im Sinne von § 12 Abs. 2 des Gesetzes können örtlich und zeitlich begrenzt bewilligt werden, wenn es insbesondere die Sicherheit der Waldbenützer, der
+Schutz von Biotopen oder Überbeanspruchungen des Waldes erfordern.
 § 14
 Meldepflicht für Veranstaltungen im Wald
 1 Veranstaltungen, die Wald beanspruchen, sind dem Kantonsforstamt zu melden,
 sofern mehr als 100 Beteiligte erwartet werden oder technische Hilfsmittel wie
-Licht- oder Verstärkeranlagen zum Einsatz gelangen. Vorbehalten bleiben die §§ 16
-und 17. *
+Licht- oder Verstärkeranlagen zum Einsatz gelangen. Vorbehalten bleiben § 16 und
+§ 17. *
 2 Die Meldung hat in der Regel drei Monate vor der Durchführung zu erfolgen sowie
 Angaben über die Art der Veranstaltung, die voraussichtliche Anzahl der Beteiligten
 und eine Karte mit den beanspruchten Flächen zu enthalten.
 § 15 *
 Bewilligungspflicht für Veranstaltungen im Wald
-1 Unter Vorbehalt der §§ 16 und 17 unterstehen der Bewilligungspflicht:
+1 Unter Vorbehalt von § 16 und § 17 unterstehen der Bewilligungspflicht:
 1.
 alle meldepflichtigen Veranstaltungen, die in den regionalen Waldplänen ausgewiesene Schutzgebiete oder Flächen in Reservaten beanspruchen;
 2.
@@ -180,25 +183,23 @@ als 500 Beteiligten.
 insbesondere dann verweigert werden, wenn Zeitpunkt, Ort oder Routenführung ungeeignet oder übermässige Immissionen zu erwarten sind.
 3 Die betroffenen Gemeinden, Forstrevierkörperschaften und Jagdgesellschaften sind
 vor dem Entscheid anzuhören.
+
+4
+
+TG WaldV
+
+921.11
+
 § 16
 Sportveranstaltungen im Wald
 1 Die Melde- und Bewilligungspflicht für Sportveranstaltungen im Wald richtet sich
 nach den gemeinsamen Richtlinien des Departementes für Bau und Umwelt sowie
 des Departementes für Erziehung und Kultur.
-
-4
-
-RRV Waldgesetz (TG WaldV)
-
-921.11
-
-Radsportliche Veranstaltungen bedürfen einer Bewilligung des Departementes für
+2 Radsportliche Veranstaltungen bedürfen einer Bewilligung des Departementes für
 Justiz und Sicherheit nach § 4 der Verordnung des Regierungsrates zum Strassenverkehrsgesetz und den Nebenerlassen1). *
-2
-
 § 17 *
 Ausnahmen von der Bewilligungs- und Meldepflicht
-1 Von der Melde- und Bewilligungspflicht nach den §§ 14 und 15 sind ausgenommen:
+1 Von der Melde- und Bewilligungspflicht nach § 14 und § 15 sind ausgenommen:
 1.
 Veranstaltungen, die nur Waldstrassen oder Waldwege beanspruchen;
 2.
@@ -226,27 +227,26 @@ betreffende Waldstrasse führt;
 4.
 mit dem Bau oder Unterhalt von Werken im Wald beauftragt ist;
 5. * über eine Ausnahmebewilligung nach § 3 der Verordnung des Regierungsrates zum Strassenverkehrsgesetz und den Nebenerlassen verfügt.
+
+1)
+
+RB 741.2
+
+5
+
+921.11
+
+TG WaldV
+
 § 20
 Nachteilige Nutzungen
-1 Unzulässige nachteilige Nutzungen im Sinne von Artikel 16 Absatz 1 des Bundesgesetzes2) sind insbesondere:
+1 Unzulässige nachteilige Nutzungen im Sinne von Art. 16 Abs. 1 des Bundesgesetzes1) sind insbesondere:
 1.
 das Niederhalten von Bäumen;
 2.
 die Waldweide;
 3.
 dauernde Christbaumkulturen;
-1)
-2)
-
-741.2
-SR 921.0
-
-5
-
-921.11
-
-RRV Waldgesetz (TG WaldV)
-
 4.
 das Abstellen nichtforstlicher Maschinen und Geräte.
 2 Ausnahmen können bewilligt werden, wenn wichtige Gründe nachgewiesen werden und die nachhaltige Bewirtschaftung nicht beeinträchtigt wird.
@@ -255,13 +255,13 @@ Bauten und Anlagen
 1 Die Zustimmung für forstliche Bauten oder Anlagen wird erteilt, wenn ihre Erstellung für eine sachgerechte Waldbewirtschaftung erforderlich ist. Für geschlossene
 Waldhütten ist hierfür insbesondere ein arrondiertes Waldeigentum von mindestens
 15 ha erforderlich.
-2 Für Erholungseinrichtungen ist es neben den Voraussetzungen von § 15 Absatz 2
-des Gesetzes erforderlich, dass
+2 Für Erholungseinrichtungen ist es neben den Voraussetzungen von § 15 Abs. 2 des
+Gesetzes erforderlich, dass
 1.
 eine öffentlich-rechtliche Körperschaft als Gesuchstellerin auftritt
 2.
 das Vorhaben keine zusätzliche Erschliessung nach sich zieht.
-3 Als Kleinbauten im Sinne von Artikel 14 der Bundesverordnung 1) gelten eingeschossige Bauten von höchstens 40 m² Grundfläche.
+3 Als Kleinbauten im Sinne von Art. 14 der Bundesverordnung2) gelten eingeschossige Bauten von höchstens 40 m² Grundfläche.
 § 22
 Abstände
 1 Bei der Verjüngung von Wald haben hoch wachsende Bäume folgende Mindestabstände einzuhalten:
@@ -269,7 +269,7 @@ Abstände
 gegen anstossende Waldparzellen und Waldstrassengrenzen 1 m;
 2.
 gegen die offene Flur, Flurstrassen und Eisenbahnanlagen 5 m.
-2 Bei der Neuanlage von Wald ist die Waldgrenze so anzulegen, dass folgende Ab stände eingehalten werden:
+2 Bei der Neuanlage von Wald ist die Waldgrenze so anzulegen, dass folgende Abstände eingehalten werden:
 1.
 gegen Nachbargrundstücke in der offenen Flur auf der Ost-, Süd- und Westseite 5 m, auf der Nordseite 10 m;
 2. * gegen Strassen und Wege 4 m;
@@ -277,6 +277,18 @@ gegen Nachbargrundstücke in der offenen Flur auf der Ost-, Süd- und Westseite 
 gegen bestehende Bauten und übrige Anlagen 25 m;
 4.
 gegen Gärten, Obstkulturen und Rebberge 10 m.
+
+1)
+2)
+
+6
+
+SR 921.0
+SR 921.01
+
+921.11
+
+TG WaldV
 
 4. Bewirtschaftung des Waldes
 § 23
@@ -286,16 +298,6 @@ und berücksichtigt bei der Bewirtschaftung die natürlichen Wachstumsabläufe. 
 der Regel ist Naturverjüngung anzustreben.
 2 Der Waldsaum ist als in der Regel 5 bis 15 m breiter Streifen aus Sträuchern und
 niedrig wachsenden Bäumen anzulegen und zu pflegen.
-1)
-
-6
-
-SR 921.01
-
-RRV Waldgesetz (TG WaldV)
-
-921.11
-
 § 24
 Forstliche Planung
 1 Die forstliche Planung hält insbesondere fest:
@@ -321,7 +323,7 @@ Massnahmen zur Erhaltung und Förderung von schützenswerten Waldgesellschaften 
 das Verfahren zur Erfolgskontrolle.
 2 Regionale Waldpläne (Waldentwicklungspläne) werden flächendeckend und
 eigentumsübergreifend erstellt.
-3 Betriebspläne im Sinne von § 21 Absätze 2 und 3 des Gesetzes werden in einem
+3 Betriebspläne im Sinne von § 21 Abs. 2 und Abs. 3 des Gesetzes werden in einem
 Ausführungsplan für das ganze Forstrevier zusammengefasst. Daten und Planung für
 Waldeigentümer mit einer Fläche von mehr als 40 ha werden dabei gesondert ausgewiesen. *
 § 25 *
@@ -330,31 +332,28 @@ Waldeigentümer mit einer Fläche von mehr als 40 ha werden dabei gesondert ausg
 
 § 26
 Bewilligungen für Holznutzungen
-1 Bewilligungen gemäss § 25 Absatz 1 des Gesetzes werden erteilt, wenn die Holznutzung den Zielen der forstlichen Planung entspricht und keine Gefährdung für
-Nachbarbestände entsteht.
-2 Ausnahmen vom Kahlschlagverbot nach Artikel 22 des Bundesgesetzes 1) werden
-nur bewilligt, soweit dies für Sicherheitsschläge zum Schutze von Menschen oder
-von erheblichen Sachwerten oder für die Verjüngung von Lichtbaumarten notwen dig ist.
-§ 27
-Betrieblicher Ausgleichsfonds
-1 Forstbetriebe im Sinne von § 26 Absatz 1 des Gesetzes haben ab einer Waldfläche
-von 40 ha einen betrieblichen Ausgleichsfonds zu führen.
-2 Einlagepflichtig sind:
-1.
-Verminderung des Waldvermögens wie Waldverkäufe und Einräumung von
-Dienstbarkeiten;
-1)
-
-SR 921.0
+1 Bewilligungen gemäss § 25 Abs. 1 des Gesetzes werden erteilt, wenn die Holznutzung den Zielen der forstlichen Planung entspricht und keine Gefährdung für Nachbarbestände entsteht.
 
 7
 
 921.11
 
-RRV Waldgesetz (TG WaldV)
+TG WaldV
 
+Ausnahmen vom Kahlschlagverbot nach Art. 22 des Bundesgesetzes1) werden nur
+bewilligt, soweit dies für Sicherheitsschläge zum Schutze von Menschen oder von
+erheblichen Sachwerten oder für die Verjüngung von Lichtbaumarten notwendig ist.
+2
+
+§ 27
+Betrieblicher Ausgleichsfonds
+1 Forstbetriebe im Sinne von § 26 Abs. 1 des Gesetzes haben ab einer Waldfläche
+von 40 ha einen betrieblichen Ausgleichsfonds zu führen.
+2 Einlagepflichtig sind:
+1.
+Verminderung des Waldvermögens wie Waldverkäufe und Einräumung von
+Dienstbarkeiten;
 2.
-
 Reinerträge aus Holzverkäufen, welche die in der forstlichen Planung festgelegte Nutzung um mehr als einen Drittel übersteigen.
 3 Zu Entnahmen berechtigen:
 1.
@@ -377,28 +376,30 @@ der Zugang für die Pflege und Nutzung des Waldes sichergestellt bleibt und
 aufgrund der Ziele der forstlichen Planung der Waldteilung nichts entgegensteht.
 2 In zusammengelegten Waldgebieten darf zudem der Zweck der Waldzusammenlegung durch eine Teilung nicht beeinträchtigt werden.
 3 Bedarf die Veräusserung oder Teilung von Wald zugleich einer Bewilligung nach
-dem Bundesgesetz über das bäuerliche Bodenrecht 1), entscheidet das Landwirtschaftsamt im Einvernehmen mit dem Kantonsforstamt auch über die Veräusserung
+dem Bundesgesetz über das bäuerliche Bodenrecht 2), entscheidet das Landwirtschaftsamt im Einvernehmen mit dem Kantonsforstamt auch über die Veräusserung
 oder Teilung des Waldes.
-§ 29
-Wildschäden
-1 Die periodische Überprüfung der Wildschadensituation umfasst insbesondere Erhebungen zur Verbissbelastung sowie die Beurteilung der Notwendigkeit von Einzäunungen.
-2 Das Kantonsforstamt beantragt dem Departement für Justiz und Sicherheit die notwendigen Massnahmen zur Regulierung des Wildbestandes im Sinne von Artikel 27 Absatz 2 des Bundesgesetzes2).
 
-4a. Waldreservate *
-§ 29a * Dauer
-1 Waldreservate sind für mindestens 50 Jahre auszuscheiden.
 1)
 2)
 
 8
 
-SR 211.412.11
 SR 921.0
+SR 211.412.11
 
-RRV Waldgesetz (TG WaldV)
+TG WaldV
 
 921.11
 
+§ 29
+Wildschäden
+1 Die periodische Überprüfung der Wildschadensituation umfasst insbesondere Erhebungen zur Verbissbelastung sowie die Beurteilung der Notwendigkeit von Einzäunungen.
+2 Das Kantonsforstamt beantragt dem Departement für Justiz und Sicherheit die notwendigen Massnahmen zur Regulierung des Wildbestandes im Sinne von
+Art. 27 Abs. 2 des Bundesgesetzes1).
+
+4a. Waldreservate *
+§ 29a * Dauer
+1 Waldreservate sind für mindestens 50 Jahre auszuscheiden.
 § 29b * Abgeltung
 1 Bei Nutzungsbeschränkungen wird der entgangene erntekostenfreie Erlös abgegolten.
 2 Abzugeltende Nachteile, die dem Eigentümer aus der Pflicht zur Ergreifung besonderer Massnahmen entstehen, sind die Unterhaltskosten unter Abzug eines allfälligen Erlöses. Anrechenbar sind insbesondere Kosten für Pflege-, Holzerei-, Revitalisierungs- und Wildschadenverhütungsmassnahmen.
@@ -410,11 +411,25 @@ Vor der Planauflage sind die betroffenen Grundeigentümer anzuhören.
 Regierungsrates die öffentliche Auflage. Bei kommunalen Waldreservaten ist die öffentliche Auflage Sache der zuständigen Gemeindebehörde.
 § 29d * Einspracheverfahren
 1 Wer ein schutzwürdiges Interesse hat, kann während der Auflagefrist Einsprache
-erheben. Das Verfahren richtet sich unter Vorbehalt von Absatz 2 nach den §§ 29
-bis 31 des Planungs- und Baugesetzes 1) sowie den §§ 23 und 24 des Gesetzes zum
-Schutz und zur Pflege der Natur und der Heimat 2).
+erheben. Das Verfahren richtet sich unter Vorbehalt von Abs. 2 nach § 29 bis § 31
+des Planungs- und Baugesetzes2) sowie § 23 und § 24 des Gesetzes zum Schutz und
+zur Pflege der Natur und der Heimat3).
 2 Bei kantonalen Waldreservaten führt das Departement das Einspracheverfahren
 durch, bei kommunalen Waldreservaten die zuständige Gemeindebehörde.
+1)
+2)
+3)
+
+SR 921.0
+RB 700
+RB 450.1
+
+9
+
+921.11
+
+TG WaldV
+
 § 29e *
 Erlass
 1 Der Regierungsrat legt nach Erledigung allfälliger Rechtsmittel kantonale Waldreservate fest und erlässt die zugehörigen Vorschriften.
@@ -423,18 +438,6 @@ Erlass
 Bekanntmachung
 1 Rechtskräftige Anordnungen, die sich an die Allgemeinheit richten wie Betretungsund Pflanzenpflückverbote sind in geeigneter Weise am Objekt bekannt zu machen.
 
-1)
-2)
-
-700
-450.1
-
-9
-
-921.11
-
-RRV Waldgesetz (TG WaldV)
-
 5. Ausbildung, administrative Massnahmen
 § 30
 Aus-, Fort- und Weiterbildung
@@ -442,7 +445,7 @@ Aus-, Fort- und Weiterbildung
 Fachschule.
 2 Das Departement erlässt ein Reglement für die Aus-, Fort- und Weiterbildung der
 Waldarbeiter und Waldarbeiterinnen.
-3 Forstbetriebe im Sinne von § 28 Absatz 1 des Gesetzes sind Betriebe von Bund,
+3 Forstbetriebe im Sinne von § 28 Abs. 1 des Gesetzes sind Betriebe von Bund,
 Kanton, Gemeinden, Korporationen oder Forstrevierkörperschaften.
 § 30a * Forstwarte
 1 Dem Kantonsforstamt obliegen im Rahmen der Berufsbildung der Forstwarte insbesondere:
@@ -460,30 +463,28 @@ Kontrolle der Abgabe der obligatorischen Arbeits- und Schutzmittel an die
 Lehrlinge und Lehrtöchter;
 6.
 Abrechnungswesen.
+
+10
+
+TG WaldV
+
+921.11
+
 § 31 *
 Kosten der Aus-, Fort- und Weiterbildung
-1 In Ergänzung der Bestimmungen der Verordnung des Regierungsrates über die Berufsbildung1) und nach Abzug allfälliger Beiträge Dritter trägt der Kanton:
+1 In Ergänzung der Bestimmungen der Verordnung des Regierungsrates über die
+Berufsbildung1) und nach Abzug allfälliger Beiträge Dritter trägt der Kanton:
 1.
 50 % der Kosten der vom Kanton anerkannten Kurse im Rahmen der Aus-,
 Fort- und Weiterbildung des Forstpersonals sowie der Waldarbeiter und
-Waldarbeiterinnen einschliesslich der Prüfungskosten gemäss § 28 Absatz 2
-des Gesetzes;
+Waldarbeiterinnen einschliesslich der Prüfungskosten gemäss § 28 Abs. 2 des
+Gesetzes;
 2.
 die Kosten der obligatorischen Fortbildungskurse für Revierförster und Revierförsterinnen.
 § 32
 Verwendung von Holz
 1 Bei der Planung von kantonalen und vom Kanton subventionierten Bauvorhaben
 sind Möglichkeiten für die Verwendung von Holz zu prüfen.
-
-1)
-
-10
-
-412.211
-
-RRV Waldgesetz (TG WaldV)
-
-921.11
 
 6. Beiträge
 § 33 *
@@ -497,24 +498,28 @@ der Waldeigentümer und der Gemeinden.
 2 Die Abgeltungen des Kantons werden nach Massgabe der bewilligten Kredite ausgerichtet und nach Waldfläche, Privatwaldanteil, Nutzungsmenge, Funktionen des
 Waldes und Sonderaufgaben des Revieres abgestuft.
 3 Die Gemeindeanteile werden aufgrund der Einwohnerzahlen des Vorjahres ermittelt, vom Kantonsforstamt eingezogen und den Forstrevierkörperschaften zusammen
-mit den Abgeltungen des Kantons nach dem Verteilschlüssel gemäss Absatz 2 ver gütet.
+mit den Abgeltungen des Kantons nach dem Verteilschlüssel gemäss Abs. 2 vergütet.
 § 35
 Beitragskürzung
 1 Abgeltungen nach § 32 des Gesetzes werden gekürzt, wenn die Revierstrukturen
 oder die Anstellungsbedingungen für den Revierförster oder die Revierförsterin den
 kantonalen Grundsätzen nicht entsprechen.
+1)
+
+RB 412.211
+
+11
+
+921.11
+
+TG WaldV
+
 § 36 *
 Finanzhilfen für Waldbau und forstliche Infrastruktur
 1 Finanzhilfen des Kantons nach § 33 des Gesetzes betragen 40 % bis 70 % der anrechenbaren Kosten und richten sich nach der Art der Massnahme sowie der Schwierigkeit der Massnahme oder der Bedeutung der Objekte.
 § 36a * Biodiversität, Artenschutzprogramme
 1 Im Rahmen der Leistungsvereinbarungen nach § 33 des Gesetzes können Massnahmen zur Förderung der Biodiversität in ausgewählten Waldgebieten sowie von Artenschutzprogrammen vereinbart werden.
 2 Für die Abgeltung dadurch entstehender Nachteile für die Eigentümer ist § 29b anwendbar.
-
-11
-
-921.11
-
-RRV Waldgesetz (TG WaldV)
 
 6a. Leistungsvereinbarungen *
 § 36b * Zuständigkeit, Inhalt
@@ -536,14 +541,16 @@ Streitigkeiten
 der Empfänger seine Verpflichtungen nicht erfüllt, oder
 2.
 verfügte oder vereinbarte Auflagen nicht eingehalten werden.
-2 Das Rückforderungsrecht verjährt zehn Jahre nach der Auszahlung. Zurückzuerstattende Beträge sind ab Entstehung des Rückforderungsanspruchs zu verzinsen.
-Der Zinssatz entspricht jenem der Kantonalbank für Darlehen an öffentlich-rechtliche Körperschaften.
 
 12
 
-RRV Waldgesetz (TG WaldV)
-
 921.11
+
+TG WaldV
+
+Das Rückforderungsrecht verjährt zehn Jahre nach der Auszahlung. Zurückzuerstattende Beträge sind ab Entstehung des Rückforderungsanspruchs zu verzinsen.
+Der Zinssatz entspricht jenem der Kantonalbank für Darlehen an öffentlich-rechtliche Körperschaften.
+2
 
 7. Übergangs- und Schlussbestimmungen
 § 37
@@ -556,13 +563,9 @@ RRV Waldgesetz (TG WaldV)
 
 § 39 *
 Signalisation der Fahrverbote auf Waldstrassen
-1 Anordnung, Kosten und periodische Überprüfung der Signalisation von Fahrverboten auf Waldstrassen sind Sache des Departementes. Vorbehalten ist Absatz 2.
+1 Anordnung, Kosten und periodische Überprüfung der Signalisation von Fahrverboten auf Waldstrassen sind Sache des Departementes. Vorbehalten ist Abs. 2.
 2 Die Kosten der erstmaligen Signalisation tragen die Gemeinden.
-§ 40 *
-
-…
-
-§ 40a *
+§ 40–40a *
 
 …
 
@@ -581,14 +584,21 @@ Inkrafttreten
 
 921.11
 
-RRV Waldgesetz (TG WaldV)
+TG WaldV
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 § 1 Abs. 2
+§ 1 Abs. 2, 3.
+§ 4 Abs. 3
 § 6 Abs. 1
 § 6 Abs. 2
+§ 11
 § 11 Abs. 1
+§ 11 Abs. 1
+§ 11 Abs. 3
+§ 11 Abs. 5
 § 14 Abs. 1
 § 15
 § 16 Abs. 2
@@ -622,10 +632,17 @@ Titel 6a.
 14
 
 Beschluss
+26.03.1996
 03.08.2004
+25.02.2014
+25.02.2014
 18.12.2007
 03.08.2004
+25.02.2014
 18.12.2007
+25.02.2014
+25.02.2014
+25.02.2014
 03.08.2004
 03.08.2004
 03.08.2004
@@ -657,10 +674,17 @@ Beschluss
 03.08.2004
 
 Inkrafttreten
+01.04.1996
 30.10.2004
+01.04.2014
+01.04.2014
 01.01.2008
 30.10.2004
+01.04.2014
 01.01.2008
+01.04.2014
+01.04.2014
+01.04.2014
 30.10.2004
 30.10.2004
 30.10.2004
@@ -692,10 +716,17 @@ Inkrafttreten
 30.10.2004
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
 geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -727,10 +758,17 @@ aufgehoben
 aufgehoben
 
 Amtsblatt
+13/1996
 43/2004
+10/2014
+10/2014
 51/2007
 43/2004
+10/2014
 51/2007
+10/2014
+10/2014
+10/2014
 43/2004
 43/2004
 43/2004
