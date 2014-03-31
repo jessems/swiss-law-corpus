@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über den Erlass der Pharmakopöe und die Anerkennung von Arzneibüchern"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20140101-de-pdf-a.pdf"
+version: "2014-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20140401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20140401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 des Schweizerischen Heilmittelinstituts
 über den Erlass der Pharmakopöe und die Anerkennung
 von Arzneibüchern1
-vom 9. November 2001 (Stand am 1. Januar 2014)
+vom 9. November 2001 (Stand am 1. April 2014)
 
 Der Institutsrat des Schweizerischen Heilmittelinstituts (Institutsrat),
 gestützt auf Artikel 52 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 20002
@@ -31,7 +31,8 @@ Pharmakopöe
 Als Pharmakopöe gelten:
 a.
 
-Pharmacopoea Europaea, 8. Ausgabe7 (Ph. Eur. 8), vom November 2012;
+Pharmacopoea Europaea, 8. Ausgabe7 (Ph. Eur. 8), vom November 2012
+und Nachtrag 8.1 zur Pharmacopoea Europaea vom März 2013;
 
 b.
 
@@ -52,8 +53,8 @@ SR 812.216
 Fassung gemäss Anhang 7 Ziff. I der Komplementär- und Phytoarzneimittelverordnung
 vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3641).
 6
-Fassung gemäss Ziff. I der V des Institutsrats vom 20. Sept. 2013, in Kraft seit
-1. Jan. 2014 (AS 2013 3461).
+Fassung gemäss Ziff. I der V des Institutsrats vom 6. Dez. 2013, in Kraft seit
+1. April 2014 (AS 2013 4713).
 7
 Die Pharmacopoea Europaea wird im Original vom Europarat herausgegeben.
 Die französische Originalausgabe kann beim BBL, Verkauf Bundespublikationen,
@@ -61,7 +62,7 @@ Die französische Originalausgabe kann beim BBL, Verkauf Bundespublikationen,
 Publikationen vom 23. Nov. 2005 (SR 172.041.11) vorgesehenen Bedingungen bezogen
 werden. Bis zur Herausgabe der deutschen Fassung können einzelne Texte in deutscher
 Sprache als Druckfahne bei der Abteilung Pharmakopöe des Schweizerischen
-Heilmittelinstituts (Swissmedic: www.swissmedic.ch) bezogen werden.
+Heilmittelinstituts (Swissmedic) bezogen werden.
 8
 Die Pharmacopoea Helvetica wird von der Swissmedic herausgegeben und kann beim
 BBL, Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.ch, zu den in
@@ -92,9 +93,11 @@ Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 Eingefügt durch Anhang 7 Ziff. I der Komplementär- und Phytoarzneimittelverordnung
 vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3641).
 
-Erlass der Pharmakopöe und Anerkennung von Arzneibüchern
+Erlass der Pharmakopöe und Anerkennung von Arzneibüchern.
+V des Schweizerischen Heilmittelinstituts
 
 812.214.11
+
 Anhang10
 (Art. 1a)
 
