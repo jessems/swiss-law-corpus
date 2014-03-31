@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "704.11"
 title: "Kantonale Geoinformationsverordnung"
 lang: "de"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/133871/de"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/133873/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23901"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ B. Geodätische Bezugssysteme und Bezugsrahmen
 § 4. 1 Der Lage- und Höhenbezug der Geobasisdaten richtet sich
 nach den für die amtliche Vermessung geltenden geodätischen Bezugssystemen.
 
-1. 10. 12 - 78
+1. 4. 14 - 84
 
 1
 
@@ -115,7 +115,7 @@ b. beschränkt öffentlich zugängliche Geobasisdaten: Stufe B,
 c. nicht öffentlich zugängliche Geobasisdaten:
 Stufe C.
 
-1. 10. 12 - 78
+1. 4. 14 - 84
 
 3
 
@@ -207,7 +207,7 @@ werden.
 3 Die Strategie gemäss Abs. 2 lit. b bedarf der Genehmigung durch
 den Regierungsrat.
 
-1. 10. 12 - 78
+1. 4. 14 - 84
 
 5
 
@@ -246,6 +246,8 @@ Inkrafttreten: 1. November 2012.
 3 LS 704.1.
 4 SR 211.432.2.
 5 SR 510.620.
+6 Eingefügt durch RRB vom 29. Januar 2014 (OS 69, 118; ABl 2014-02-14). In
+Kraft seit 1. April 2014.
 2
 
 6
@@ -404,7 +406,7 @@ Geoinformation
 Fachstelle]
 OG
 
-1. 10. 12 - 78
+1. 4. 14 - 84
 
 Rechtsgrundlage Kanton
 
@@ -813,7 +815,7 @@ AWEL
 
 132
 
-1. 10. 12 - 78
+1. 4. 14 - 84
 
 9
 
@@ -1067,7 +1069,7 @@ Planung und Berichterstattung der
 Sanierung Wasserkraft
 Stauanlagen unter kantonaler Aufsicht
 
-1. 10. 12 - 78
+1. 4. 14 - 84
 
 704.11
 
@@ -1594,7 +1596,7 @@ LS 242
 §2
 Notarialische Fertigungsgrenze ZH-TG
 
-1. 10. 12 - 78
+1. 4. 14 - 84
 
 X
 
@@ -2073,7 +2075,7 @@ Zivilschutzkataster
 
 Kommunaler Richtplan
 
-1. 10. 12 - 78
+1. 4. 14 - 84
 
 15
 
@@ -2409,7 +2411,7 @@ Natur- und Landschaftsschutzobjekten
 überkommunaler
 Bedeutung
 
-1. 10. 12 - 78
+1. 4. 14 - 84
 
 Identifikator
 
@@ -2612,8 +2614,14 @@ lokaler Bedeutung
 Flächen mit NHGBeiträgen (Naturschutzverträge)
 Vernetzungsprojekte
 nach ÖQV (ÖkoQualitätsverordnung)
+Kantonales Gebäudeund Wohnungsregister6
 Industrie- und
 Gewerbekataster
+Kataster der Abwassereinleitungen in Oberflächengewässern
+Kataster der bewilligten
+Versickerungsanlagen
+Kantonaler Tankkataster
+(ohne Stadt Zürich)
 
 LS 702.11
 §§ 13–18a
@@ -2681,8 +2689,22 @@ X
 
 79-ZH
 
+LS 704.16
+§§ 1–6
 LS 711.11
 § 3 Abs. 1 lit. w
+LS 711.11
+§ 3 Abs. 1 lit. w
+
+ARE
+
+B
+
+X
+
+1
+
+79a-ZH
 
 AWEL
 
@@ -2693,15 +2715,6 @@ X
 3
 
 80-ZH
-
-Kataster der Abwassereinleitungen in Oberflächengewässern
-Kataster der bewilligten
-Versickerungsanlagen
-Kantonaler Tankkataster
-(ohne Stadt Zürich)
-
-LS 711.11
-§ 3 Abs. 1 lit. w
 
 AWEL
 
@@ -2743,6 +2756,7 @@ LS 711.11
 §§ 20, 28
 LS 711.11
 § 36
+LS 713.11
 
 Gemeinden
 [AWEL]
@@ -2761,19 +2775,6 @@ X
 1
 
 85-ZH
-
-Kantonaler Anlagekataster der Feuerungsanlagen (ZH ohne Städte
-Zürich und Winterthur)
-Kommunaler Anlagekataster der Feuerungsanlagen (nur Städte
-Zürich und Winterthur)
-Inventar der Betriebsliegenschaften
-des Kantons
-Strassennetz
-Staatsstrassen (ohne
-Städte Zürich und
-Winterthur)
-
-LS 713.11
 
 AWEL
 
@@ -2823,6 +2824,17 @@ X
 2
 
 89-ZH
+
+Kantonaler Anlagekataster der Feuerungsanlagen (ZH ohne Städte
+Zürich und Winterthur)
+Kommunaler Anlagekataster der Feuerungsanlagen (nur Städte
+Zürich und Winterthur)
+Inventar der Betriebsliegenschaften
+des Kantons
+Strassennetz
+Staatsstrassen (ohne
+Städte Zürich und
+Winterthur)
 
 18
 
@@ -3077,7 +3089,7 @@ LS 704.14
 LS 724.112
 §§ 1, 2
 
-1. 10. 12 - 78
+1. 4. 14 - 84
 
 19
 
@@ -3569,7 +3581,7 @@ Belegung der Schifffahrts-Liegeplätze
 (Stationierungswesen)
 Pläne betreffend Abtretung von Privatrechten
 
-1. 10. 12 - 78
+1. 4. 14 - 84
 
 LS 747.11
 § 14
@@ -3969,7 +3981,7 @@ X
 
 148-ZH
 
-1. 10. 12 - 78
+1. 4. 14 - 84
 
 23
 
@@ -4297,7 +4309,7 @@ X
 56-GIS-ZH
 57-GIS-ZH
 
-1. 10. 12 - 78
+1. 4. 14 - 84
 
 Identifikator
 
