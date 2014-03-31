@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2014-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/1389/show_as_json"
+version: "2014-04-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/1390/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Organisation des Regierungsrates und der Verwaltung
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.01.2014)
+Vom 21.03.2006 (Stand 01.04.2014)
 
 Der Regierungsrat,
 
@@ -536,7 +536,7 @@ verordnet:
 - b. Hauptabteilung Tiefbau
   -  Tiefbauten
   -  Wasserbau
-  -  Vermessung
+  -  …
   -  Öffentlicher Verkehr
   -  Wanderwege
   -  Abteilung Strassenunterhaltsdienst
@@ -547,6 +547,7 @@ verordnet:
   -  Abteilung Raumentwicklung und Geoinformation
   -  Raumentwicklung
   -  Geoinformation
+  -  Vermessung
 - d. Hauptabteilung Umwelt, Wald und Energie
   -  Abteilung Umweltschutz und Energie
   -  Umweltschutz
@@ -671,6 +672,8 @@ SBE IX/6 318
 | 05.11.2013 | 01.01.2014 | Art. A2-6 Abs. 1, f., 0.4. | geändert | SBE 2013 42 |
 | 23.12.2013 | 01.01.2014 | Art. A2-2 Abs. 1, c., 5.2. | eingefügt | SBE 2014 01 |
 | 23.12.2013 | 01.01.2014 | Art. A2-2 Abs. 1, d., 0.4. | aufgehoben | SBE 2014 01 |
+| 11.03.2014 | 01.04.2014 | Art. A2-4 Abs. 1, b., 0.3. | aufgehoben | SBE 2014 08 |
+| 11.03.2014 | 01.04.2014 | Art. A2-4 Abs. 1, c., 2.3. | eingefügt | SBE 2014 08 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -695,6 +698,8 @@ SBE IX/6 318
 | Art. A2-4 | 24.03.2009 | 24.03.2009 | totalrevidiert | SBE XI/2 132 |
 | Art. A2-4 | 08.03.2011 | 01.06.2011 | totalrevidiert | SBE XII/1 74 |
 | Art. A2-4 | 10.01.2013 | 01.01.2013 | totalrevidiert | SBE 2013 01 |
+| Art. A2-4 Abs. 1, b., 0.3. | 11.03.2014 | 01.04.2014 | aufgehoben | SBE 2014 08 |
+| Art. A2-4 Abs. 1, c., 2.3. | 11.03.2014 | 01.04.2014 | eingefügt | SBE 2014 08 |
 | Art. A2-5 | 25.01.2011 | 01.02.2011 | totalrevidiert | SBE XII/1 8 |
 | Art. A2-5 | 10.01.2013 | 01.01.2013 | totalrevidiert | SBE 2013 01 |
 | Art. A2-6 | 25.01.2011 | 01.02.2011 | totalrevidiert | SBE XII/1 8 |
