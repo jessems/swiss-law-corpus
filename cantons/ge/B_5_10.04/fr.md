@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.04"
 title: "Règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles"
 lang: "fr"
-version: "2014-03-05"
-source: "https://www.lexfind.ch/tolv/173803/fr"
+version: "2014-04-02"
+source: "https://www.lexfind.ch/tolv/173804/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31276"
 format: "pdf"
 ---
@@ -131,10 +131,12 @@ entraînés pour l’école par ces travaux.
 Art. 11 Personnel enseignant à temps partiel
 Les membres du corps enseignant occupés à temps partiel ne peuvent exercer une activité incompatible avec leur fonction ou qui peut porter préjudice à l’accomplissement des devoirs
 de service.
-Art. 12 Exercice d’un mandat électif
-1 L’exercice d’un mandat électif est garanti. Ses conditions font l’objet d’un accord entre la maîtresse ou le maître, sa direction et la conseillère ou le conseiller d’Etat chargé du
-département.
-2 Cet accord fixe, notamment, le temps de congé nécessaire et une éventuelle réduction de traitement.
+Art. 12(34) Exercice d’un mandat électif
+1 Les membres du corps enseignant ne peuvent exercer un mandat électif incompatible avec leur fonction ou qui porte préjudice à l'accomplissement des devoirs de service.
+2 Une autorisation de l'autorité compétente est nécessaire si le mandat est exercé pendant les heures de travail. L'absence doit être compensée. L'autorisation fixe les modalités de la
+compensation qui peut être de nature pédagogique ou administrative.
+3 Si la compensation s'avère impossible, l'autorité compétente fixe soit un congé sans traitement soit le taux et la durée de la diminution d'activité avec réduction proportionnelle du
+traitement.
 Art. 13 Responsabilité civile
 1 Les membres du corps enseignant sont civilement responsables, envers l’Etat comme envers les tiers, des dommages causés par eux d’une manière illicite, soit intentionnellement,
 soit par négligence ou imprudence grave, dans l’exercice de leur activité au service de l’Etat.
@@ -179,9 +181,9 @@ département.(11)
 Art. 17 Dossier administratif
 1 Tout membre du corps enseignant peut prendre connaissance de l’ensemble des rapports administratifs le concernant, notamment lorsqu’il demande à être nommé fonctionnaire ou
 fait acte de candidature à un autre poste de l’administration.
+
 2 Aucun document ne peut être utilisé contre un membre du personnel enseignant sans que celui-ci n’en ait eu connaissance intégralement et qu’un délai suffisant n’ait été fixé pour
 faire part de son point de vue.
-
 3 Toutefois, la consultation d’une pièce peut être refusée si l’intérêt public ou des intérêts privés prépondérants l’exigent. Dans ce cas, elle ne peut être utilisée au désavantage du
 membre du personnel enseignant que si le contenu essentiel se rapportant à l’affaire lui a été communiqué par écrit et qu’un délai suffisant lui a été fixé pour faire part de son point de
 vue.
@@ -261,9 +263,9 @@ e) le 1 er août ou le 2 août, si le 1 er août tombe un dimanche;
 f) le Jeûne genevois; (a)
 g) le 25 décembre ou le 26 décembre, si le 25 décembre tombe un dimanche;
 h) le 31 décembre.
+
 2 Les membres du corps enseignant ont congé le 1 er mai.
 Art. 29 Congés spéciaux
-
 1 Les membres du corps enseignant ont droit aux congés spéciaux suivants :
 a) mariage ou partenariat enregistré
 
@@ -358,12 +360,14 @@ premier jour d'absence.
 5 L’adoption est traitée par analogie avec la maternité pour autant qu’il s’agisse de l’adoption d’enfants qui ne soient pas âgés de plus de 10 ans.
 Art. 30A(15) Congé paternité supplémentaire
 Les membres du corps enseignant ont droit à un congé paternité de 2 semaines, supplémentaire et consécutif à celui prévu à l’article 29, alinéa 1, lettre c, mais sans traitement.
-Art. 31 Congé parental
-1 Un congé parental sans traitement de 3 ans au maximum pour l’ensemble de la carrière peut être accordé à la mère ou au père à partir de la fin du congé maternité. D'entente avec
-la hiérarchie, une activité à temps partiel peut être conservée. Toutefois, les exigences de l'article 45, lettre c, du présent règlement doivent être remplies, sauf dans des situations
-particulières justifiées.
-2 A l'expiration du congé, la réintégration dans la fonction occupée précédemment est garantie; l'augmentation ordinaire du traitement par le jeu des annuités est garantie de la même
-manière que pour les personnes en activité. (14)
+Art. 31(35) Congé parental
+1 Un congé parental sans traitement, de 2 ans au maximum, par enfant, non fractionnable, peut être accordé à la mère après le congé maternité ou au père après le congé paternité. Il
+se termine au plus tard la veille de l'entrée en scolarité de l'enfant.
+2 Le bénéficiaire d'un congé peut poursuivre une activité à temps partiel d'entente avec la hiérarchie. Toutefois, les exigences de l'article 45, lettre c, doivent être remplies, sauf dans
+des situations particulières justifiées.
+3 La demande de congé doit être présentée 3 mois à l'avance, par la voie hiérarchique, sauf circonstance particulière justifiée.
+4 A l'expiration du congé, la réintégration dans la fonction occupée précédemment est garantie; l'augmentation ordinaire du traitement par le jeu des annuités est garantie de la même
+manière que pour les personnes en activité.
 Art. 32 Congés syndicaux
 1 Un congé sans retenue de traitement, de 5 jours ouvrables au maximum par année, peut être accordé aux membres du corps enseignant mandatés par les associations
 professionnelles pour représenter ces dernières à une réunion d’ordre syndical ou pour participer à des travaux de commissions constituées par les associations professionnelles.
@@ -378,11 +382,11 @@ cours d'une carrière. (11)
 4 Pendant la durée du congé, l’augmentation ordinaire du traitement par le jeu des annuités et la progression du droit aux vacances sont interrompues. Elles reprennent dès le retour
 en fonction. (14)
 5 Les bénéficiaires de ce congé sans traitement ne peuvent exercer d'activité rémunérée de nature concurrente sans l'accord de la conseillère ou du conseiller d'Etat chargé du
+
 département.(11)
 6 A l’expiration du congé, le droit au travail est garanti.
 7 Les membres du personnel enseignant qui obtiennent ce congé sont réputés démissionnaires à la fin de celui-ci s’ils ne reprennent pas leur fonction à la fin des 3 ans.
 8 En dérogation aux alinéas 1, 2 et 6, les membres du corps enseignant qui atteignent l'âge leur donnant droit à une rente temporaire au sens de la loi instaurant des mesures
-
 d'encouragement à la retraite anticipée, du 15 décembre 1994, entre le 1er septembre et le 31 décembre de l'année concernée et qui remplissent les autres conditions légales
 permettant l'octroi de ladite rente peuvent bénéficier d'un congé extraordinaire sans traitement sur décision de la conseillère ou du conseiller d'Etat chargé du département.(24)
 9 Ce congé sans traitement prend effet à la rentrée scolaire et se termine à la fin du mois durant lequel l'enseignant atteint l'âge requis. Il n'excéde pas la durée comprise entre la
@@ -457,11 +461,11 @@ département.
 Art. 43(11) Autorité de nomination, le cas échéant de stabilisation
 La nomination, le cas échéant, la stabilisation, sont du ressort de la conseillère ou du conseiller d'Etat chargé du département qui agit d'entente avec l'office du personnel de l'Etat.
 Art. 44 Nature de l’engagement
+
 La nomination, le cas échéant la stabilisation, sont des actes administratifs soumis à l’accord de l’intéressé ou demandés par lui.
 Art. 45 Conditions
 Peut être nommée fonctionnaire toute personne qui remplit les conditions suivantes :
 a) avoir satisfait aux dispositions légales et réglementaires relatives à la formation pédagogique des maîtresses et maîtres;
-
 b) être majeure, capable d’exercer ses droits civils, et jouir d’une bonne réputation;
 c) être occupée à 50% au moins de l’horaire normal de travail, sauf dans des situations particulières justifiées.
 Art. 46 Procédure
@@ -538,11 +542,11 @@ institution de prévoyance.
 Chapitre V Responsabilité disciplinaire et sanctions
 Art. 55 Responsabilité disciplinaire pour faute (7)
 1 Le fonctionnaire qui enfreint ses devoirs de service ou de fonction , soit intentionnellement, soit par négligence, peut faire l'objet d'une sanction disciplinaire. (7)
+
 2 L’action disciplinaire est sans effet sur l’action civile pour dommages causés par le fonctionnaire et sur les poursuites pénales dont il peut être l’objet.
 Art. 55A(7) Prescription en matière disciplinaire
 La responsabilité disciplinaire se prescrit par un an après la découverte de la violation des devoirs de service ou de fonction et en tout cas par 5 ans après la dernière violation. La
 prescription est suspendue, le cas échéant, pendant la durée de l'enquête administrative.
-
 Art. 56(7) Sanctions disciplinaires
 1 Les membres du personnel enseignant qui enfreignent leurs devoirs de service ou de fonction, soit intentionnellement, soit par négligence, peuvent faire l'objet des sanctions
 suivantes dans l'ordre croissant de gravité :
@@ -627,11 +631,11 @@ c) la disparition durable d'un motif d'engagement.
 4 Lorsque l'intérêt des élèves l'exige, la conseillère ou le conseiller d'Etat chargé du département agissant d'entente avec l'office du personnel de l'Etat peut prendre des mesures
 provisoires et en particulier éloigner le membre du corps enseignant de son lieu de travail. Ces mesures ne peuvent entraîner une diminution de traitement de l'intéressé.
 5 Les statuts de la caisse de prévoyance sont réservés.
+
 Art. 64A(7) Reclassement
 1 Lorsque les éléments constitutifs d'un motif fondé de résiliation sont dûment établis lors d'entretiens de service, un reclassement selon l'article 129A, alinéa 2, de la loi sur l'instruction
 publique, est proposé pour autant qu’un poste soit disponible au sein de l’administration et que l’intéressé au bénéfice d'une nomination dispose des capacités nécessaires pour
 l’occuper.
-
 2 Des mesures de développement et de réinsertion professionnels propres à favoriser le reclassement sont proposées.
 3 L’intéressé est tenu de collaborer. Il peut faire des suggestions.
 4 L’intéressé bénéficie d’un délai de 10 jours ouvrables pour accepter ou refuser la proposition de reclassement.
@@ -710,11 +714,11 @@ disciplinaire.
 2 L'action disciplinaire est sans effet sur l'action civile pour les dommages causés par la chargée ou le chargé d'enseignement et sur les poursuites pénales dont elle ou il peut être
 l'objet.
 3 La responsabilité disciplinaire se prescrit par un an après la découverte de la violation des devoirs de service ou de fonction et en tout cas par 5 ans après la dernière violation.
+
 Art. 75(7) Sanctions disciplinaires
 Les chargées et chargés d'enseignement qui enfreignent leurs devoirs de service ou de fonction, soit intentionnellement, soit par négligence, peuvent faire l'objet des sanctions
 suivantes dans l'ordre croissant de gravité :
 a) prononcé par le supérieur ou la supérieure hiérarchique, en accord avec sa hiérarchie :
-
 1° le blâme;
 b) prononcées par la conseillère ou le conseiller d'Etat chargé du département :
 2° la suspension d'augmentation de traitement pendant une durée déterminée,
@@ -797,7 +801,6 @@ professionnelles, les directions générales et celles de ces écoles et les ass
 
 Titre V(20) Dispositions relatives aux maîtresses et maîtres en formation dans l'enseignement professionnel
 Chapitre I Définition, engagement
-
 Art. 84(20) Maîtresse ou maître en formation dans l'enseignement professionnel
 Est une maîtresse ou un maître en formation dans l'enseignement professionnel la maîtresse ou le maître de l'enseignement secondaire et tertiaire ne relevant pas des hautes écoles
 chargé d'un enseignement professionnel ou la maîtresse ou le maître de formation professionnelle, de métier ou de cultures pratiques, qui est au bénéfice du titre professionnel reconnu
@@ -876,11 +879,11 @@ a) si l'activité exercée par la maîtresse ou le maître en formation dans l'e
 b) si la maîtresse ou le maître en formation dans l'enseignement professionnel cesse de remplir les conditions d'engagement.
 2 En cas de non-renouvellementde l'engagement par l'une ou l'autre des parties, l'avis doit en être donné par lettre remise en main propre ou par lettre recommandée, au plus tard le 31
 mai pour le début de l'année scolaire suivante.
+
 3 Dans la mesure où leur engagement a duré, d'une part, plus d'une année scolaire et, d'autre part, a porté sur un poste d'enseignement, les maîtresses et maîtres en formation dans
 l'enseignement professionnel dont les rapports de service ne sont pas renouvelés à fin juin touchent, au mois de septembre suivant, une indemnité correspondant à leur salaire
 mensuel.
 Art. 95(7) Résiliation avant la fin de l'année scolaire
-
 1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service :
 a) avec effet immédiat, en particulier :
 1° en cas de violation grave des devoirs de service ou de fonction;
@@ -956,11 +959,11 @@ Art. 104 (20) Suivi et évaluation du stage
 l'institut universitaire, et dans le cadre fixé par la convention de prestations.
 2 A cet effet, les directions d'établissements scolaires adressent un rapport contenant notamment leurs observations factuelles pertinentes sur les prestations de la maîtresse ou du
 maître stagiaire en responsabilité, selon la forme définie par l'Université de Genève.
+
 3 Elles entretiennent avec l'institut universitaire les relations nécessaires. Ce dernier est tenu de leur faire part de façon régulière de ses appréciations relatives aux activités
 d'enseignement des maîtresses et maîtres stagiaires en responsabilité.
 4 L'institut universitaire informe immédiatement la direction générale et la direction de l'établissement scolaire de stage de tout arrêt, suspension, ainsi qu'élimination et échec définitif de
 la formation universitaire.
-
 Art. 105 (20) Rémunération
 Les maîtresses et maîtres stagiaires en responsabilité ont droit à une rémunération dès le jour où ils occupent leur fonction et jusqu'au jour où, pour toute raison, ils cessent de l'occuper.
 
@@ -1033,12 +1036,12 @@ Art. 116 (20) Condition de réputation, état de santé
 1 La suppléante ou le suppléant doit apporter la preuve de sa bonne réputation.
 2 Les questions relatives à l’état de santé sont régies par l’article 5 du présent règlement.
 Art. 117 (20) Contrat
+
 1 Le contrat d’engagement fait l’objet d’une lettre adressée à l'intéressé par l’autorité d’engagement.
 2 La lettre d’engagement mentionne notamment :
 a) la délégation de pouvoir du département à l’autorité d’engagement;
 b) l’engagement en qualité de suppléante ou de suppléant;
 c) la durée de l’engagement qui, en principe, correspond à une année scolaire ou à une période inférieure dûment précisée;
-
 d) l’indication du traitement;
 e) les conditions de renouvellement ou de non-renouvellement de l’engagement;
 f) le taux d'activité; (20)
@@ -1116,6 +1119,7 @@ Art. 127 (20) Recours
 justice(23).(20)
 2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
+
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
 décision sur recours ouvre la voie de recours auprès de la chambre administrative de la Cour de justice(23).
 5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat dans un délai de 30 jours dès leur communication.
@@ -1195,12 +1199,12 @@ Art. 139 (20) Echéance et rupture de l’engagement
 1 Les rapports de service cessent dès le moment où le contrat arrive à échéance.
 2 En cas de rupture de l’engagement en cours d’année scolaire, les suppléantes et les suppléants reçoivent une indemnité de vacances de 16% calculée sur le montant du traitement
 annuel en proportion de la durée de l’activité exercée.
+
 3 Toutefois, le département peut compenser cette indemnité par la créance qu’il possède, pour rupture injustifiée, contre la suppléante ou le suppléant qui abandonne son poste en
 cours d’année sans raison valable. Dans ce cas, l’indemnité de vacances est ramenée à 6%, selon le même mode de calcul que ci-dessus.
 Art. 140 (20) Invalidité
 1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service lorsque la suppléante ou le suppléant n'est plus en mesure, pour des raisons de
 santé ou d'invalidité, de remplir ses devoirs de fonction.
-
 2 Il ne peut être mis fin aux rapports de service que s’il s’est avéré impossible de reclasser la suppléante ou le suppléant dans une autre fonction.
 3 L’incapacité de remplir les devoirs de service, à moins qu’elle ne soit reconnue d’un commun accord par le département, la caisse de prévoyance et la suppléante ou le suppléant,
 doit être constatée par le médecin-conseil de l’Etat, à la suite d’un examen médical approfondi pratiqué en collaboration avec le médecin de la caisse de prévoyance et le ou les
@@ -1269,11 +1273,11 @@ a) de la direction générale dans l’enseignement primaire;
 b) de la direction de l’établissement scolaire dans l’enseignement secondaire;
 c) de la direction générale de l'office médico-pédagogique dans l'enseignement spécialisé.
 2 L'autorité d'engagement respecte les directives du département qui précisent en particulier les conditions d’engagement (titres et taux d’activité).
+
 Art. 153 (20) Nature de l’engagement
 1 L’engagement d’une remplaçante ou d’un remplaçant fait l’objet d’un contrat de droit privé conclu oralement entre l’autorité d’engagement et la remplaçante ou le remplaçant.
 2 Lorsque le remplacement porte sur une période supérieure à 3 mois, le contrat fait l'objet d'une lettre d'engagement adressée par l’autorité d’engagement.
 3 Les dispositions du titre dixième du code des obligations sont applicables, dans la mesure où le présent règlement n’y déroge pas.
-
 Art. 154 (20) Remise des pièces
 Chaque remplaçante ou remplaçant reçoit, au moment où son inscription a été enregistrée, tout document pouvant lui être utile pour l’accomplissement de sa tâche, ainsi que les
 indications relatives à sa rémunération.
@@ -1348,6 +1352,7 @@ c) le règlement fixant le statut des membres du corps enseignant du centre de f
 d) le règlement concernant la formation professionnelle initiale en emploi des maîtresses et maîtres de l’enseignement secondaire, du 30 août 2000. (20)
 Art. 166 (20) Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er septembre 2002.
+
 Art. 167 (20) Dispositions transitoires
 1 Pour les membres du corps enseignant en 3 e année probatoire au 1 er septembre 2007, l'article 46, alinéa 2, s'applique dans son ancienne teneur du 12 juin 2002.
 Modifications du 10 novembre 2010
@@ -1355,7 +1360,6 @@ Modifications du 10 novembre 2010
 2 Les personnes en formation auprès de l'institut universitaire de formation des enseignants pour l'obtention de la maîtrise universitaire d'études avancées en enseignement secondaire
 qui étaient sous le statut de maîtresses ou maîtres en formation durant l'année scolaire 2009-2010 voient, pour l'année scolaire 2010-2011, leur statut de stagiaire adapté de la manière
 suivante, et ce en dérogation aux articles 100, alinéa 2, et 101 :
-
 a) la durée de leur contrat d'engagement s'étend du 1 er septembre 2010 au 31 août 2011;
 b) le paiement du salaire annuel (13e salaire inclus) est effectué sur 12 mois;
 c) une fiche d'engagement annuel leur est remise.
@@ -1466,3 +1470,7 @@ n.t. : 67, titre VII, 113, 114, 152, 159 (note), 159/3
 26.02.2014 05.03.2014
 33. a. : 61/1 (d. : 61/2 >> 61/1)
 26.02.2014 05.03.2014
+34. n.t. : 12
+26.03.2014 02.04.2014
+35. n.t. : 31
+26.03.2014 02.04.2014
