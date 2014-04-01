@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.01"
 title: "Règlement d’application de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 lang: "fr"
-version: "2013-10-09"
-source: "https://www.lexfind.ch/tolv/169610/fr"
+version: "2014-04-02"
+source: "https://www.lexfind.ch/tolv/169611/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30870"
 format: "pdf"
 ---
@@ -84,14 +84,17 @@ Personnel à temps partiel
 
 Les membres du personnel occupés à temps partiel ne peuvent exercer une activité incompatible avec leur fonction ou qui peut porter préjudice à l’accomplissement des devoirs de
 service.
-Art. 11 Exercice d’un mandat électif
-1 Les conditions de l'exercice d'un mandat électif font l'objet d'un accord entre le membre du personnel et le chef du département. (15)
-2 Cet accord fixe, notamment, le temps de congé nécessaire et une éventuelle réduction de traitement.
+Art. 11(26) Exercice d’un mandat électif
+1 Les membres du personnel ne peuvent exercer un mandat électif incompatible avec leur fonction ou qui porte préjudice à l'accomplissement des devoirs de service.
+2 Une autorisation de l'autorité compétente est nécessaire si le mandat est exercé pendant les heures de travail. L'absence doit être compensée. L'autorisation fixe les modalités de la
+compensation.
+3 Si la compensation s'avère impossible, l'autorité compétente fixe soit un congé sans traitement soit le taux et la durée de la diminution d'activité avec réduction proportionnelle du
+traitement.
 Art. 12 Perfectionnement professionnel
+
 1 Le perfectionnement professionnel des membres du personnel de l’administration est garanti; à cet effet, ils peuvent demander ou être appelés à suivre des cours ou à effectuer des
 stages :
 a) dans des écoles spécialisées;
-
 b) dans un autre service ou un autre département;
 c) dans une autre administration;
 d) dans une entreprise privée.
@@ -175,10 +178,10 @@ Art. 22 Exécution du travail
 3 Ils se doivent d’assumer personnellement leur travail et de s’abstenir de toute occupation étrangère au service pendant les heures de travail.
 4 Ils se doivent de s’entraider et de se suppléer notamment lors de maladies ou de congés.
 5 Ils doivent se tenir au courant des modifications et des perfectionnements nécessaires à l’exécution de leur travail; ils peuvent, à cet effet, demander ou être appelés à suivre les cours
+
 de perfectionnement prévus à l’article 12.
 Art. 23 Devoirs d’autorité
 Les membres du personnel chargés de fonctions d’autorité sont tenus, en outre :
-
 a) d’organiser le travail de leur service;
 b) de diriger leurs subordonnés, d’en coordonner et contrôler l’activité;
 c) de veiller à la réalisation des tâches incombant à leur service;
@@ -257,11 +260,11 @@ b) le Vendredi Saint;
 c) les lundis de Pâques et de Pentecôte;
 d) l’Ascension;
 e) le 1 er août ou le 2 août, si le 1 er août tombe un dimanche;
+
 f) le Jeûne genevois; (a)
 g) le 25 décembre ou le 26 décembre, si le 25 décembre tombe un dimanche;
 h) le 31 décembre.
 2 Les membres du personnel qui assurent, ces jours-là, un service permanent ou de nécessité sont mis au bénéfice d’un congé de remplacement sans majoration.
-
 Autres congés
 
 3 Les membres du personnel ont droit, en règle générale entre Noël et nouvel an, à un jour de congé dont le Conseil d’Etat arrête la date.
@@ -340,11 +343,13 @@ b) au-delà du 6 e mois, à 20 semaines. (4)
 4 Si pour des raisons médicales attestées par le médecin-conseil de l’Etat, l’absence doit durer plus de 20 semaines, les dispositions relatives à la maladie sont applicables dès le 1 er
 jour d’absence.
 5 L’adoption est traitée par analogie avec la maternité pour autant qu’il s’agisse de l’adoption d’enfants qui ne soient pas âgés de plus de 10 ans.
-Art. 34A(4) Congé parental
-1 Un congé parental sans traitement de 2 ans peut être accordé à la mère ou au père à partir de la fin du congé maternité. D’entente avec la hiérarchie, une activité à temps partiel peut
-être conservée.
-2 A l'expiration du congé, la réintégration dans la fonction occupée précédemment est garantie; l'augmentation ordinaire du traitement par le jeu des annuités est garantie de la même
-manière que pour les personnes en activité. (16)
+Art. 34A(27) Congé parental
+1 Un congé parental sans traitement, de 2 ans au maximum, par enfant, non fractionnable, peut être accordé à la mère après le congé maternité ou au père après le congé paternité. Il
+se termine au plus tard la veille de l'entrée en scolarité de l'enfant.
+2 Le bénéficiaire d'un congé peut poursuivre une activité à temps partiel d'entente avec la hiérarchie.
+3 La demande de congé doit être présentée 3 mois à l'avance, par la voie hiérarchique, sauf circonstance particulière justifiée.
+4 A l'expiration du congé, la réintégration dans la fonction occupée précédemment est garantie; l'augmentation ordinaire du traitement par le jeu des annuités est garantie de la même
+manière que pour les personnes en activité.
 Art. 34B(17) Congé paternité supplémentaire
 Les membres du personnel ont droit à un congé paternité de 10 jours, supplémentaire à celui prévu à l’article 33, alinéa 1, lettre c, mais sans traitement.
 Art. 35 Congés syndicaux
@@ -379,7 +384,6 @@ Art. 40 Compensation
 L’Etat ne peut compenser le traitement avec une créance contre le membre du personnel que dans la mesure où le traitement est saisissable; toutefois, les créances dérivant d’un
 dommage causé intentionnellement peuvent être compensées sans restriction.
 Art. 41 Service obligatoire
-
 1 En cas d’absence pour cause de service militaire, de service civil ou de protection civile obligatoires, le membre du personnel de nationalité suisse a droit à la totalité de son
 traitement. Les allocations pour perte de salaire et de gain dues par la caisse de compensation sont acquises à l’Etat, jusqu’à concurrence du traitement versé.
 2 Pendant la première année d’activité, le traitement n’est pas versé durant l’école de recrues.
@@ -453,11 +457,11 @@ b) le taux d'activité;
 c) la classe et le traitement correspondant.
 2 Toute modification portant sur les points mentionnés à l'alinéa 1 fait l'objet d'une nouvelle lettre du chef du département pour les lettres a et c, du secrétaire général, respectivement
 du directeur général, avec accord du secrétaire général, lorsque cet accord est exigé par le chef du département, pour la lettre b.
+
 Art. 49(15)
 
 Chapitre III Mise au concours des fonctions permanentes
 Art. 50 Ouverture d’inscription
-
 1 Lorsqu’une fonction permanente est à pourvoir, une inscription est ouverte au sein de l’administration.
 2 Une inscription publique peut aussi être ouverte. (15)
 3 Lors de toute inscription, le chef du département peut pressentir la candidature d'une personne qu'il estime avoir la qualification requise pour occuper le poste. (15)
@@ -539,7 +543,6 @@ Titre VIII Dispositions particulières aux auxiliaires
 Chapitre I Conditions
 Art. 60 Conditions
 1 Peut être engagée comme auxiliaire, toute personne définie à l’article 7 de la loi et, pour les personnes majeures, capable, en règle générale, d’exercer ses droits civils.
-
 2 L’engagement d’un mineur est soumis à l’accord écrit de ses parents ou de son représentant légal.
 3 L’engagement d’une personne sous patronage est possible avec l’accord écrit de l’autorité de patronage.
 Art. 61(15)
@@ -609,13 +612,13 @@ Art. 76(15) Engagement
 L'engagement fait l'objet d'une lettre de l'office du personnel qui mentionne notamment :
 a) le genre de formation à acquérir;
 b) la durée du stage;
+
 c) la désignation du directeur de stage;
 d) le cas échéant, le montant de l'indemnité;
 e) la durée des vacances;
 f) les délais de congé.
 
 Chapitre II Organisation
-
 Art. 77 Organisation
 1 Le genre de formation et le programme du stage sont déterminés par l’office du personnel, d’entente avec le directeur du stage.
 2 Dans la mesure du possible, le stage est organisé de façon à permettre au stagiaire de se présenter aux examens de fin d'apprentissage prévus par la loi fédérale sur la formation
@@ -691,12 +694,12 @@ i) participer aux efforts de réhabilitation et de réintégration des auxiliair
 j) veiller à l’exercice normal des droits syndicaux au sein de l’administration.
 Art. 90 Composition
 1 La commission paritaire est composée d’un président et de 18 membres, soit 9 représentants du Conseil d’Etat et 9 représentants du personnel de l’administration.
+
 2 Elle est présidée par un fonctionnaire rattaché au département responsable de l’office du personnel. Le président et son suppléant sont désignés par le Conseil d’Etat. (3)
 3 Les membres de la commission paritaire sont choisis au sein de l’administration.
 4 Le secrétariat de la commission est assuré par l’office du personnel.
 Art. 91(3) Congé
 En plus du temps nécessaire pour participer aux séances de travail, les membres de la commission paritaire représentant le personnel sont mis au bénéfice d’un congé de 5 jours
-
 ouvrables par année, sans retenue de traitement, pour l’exercice de leur mandat.
 Art. 92 Durée – Désignation
 1 La commission paritaire est constituée pour une durée de 4 ans après chaque renouvellement du Conseil d’Etat. Elle entre en fonctions le 1 er avril suivant.
@@ -789,6 +792,8 @@ vigueur
 14.12.2011
 21.12.2011
 02.10.2013
+26.03.2014
+26.03.2014
 
 31.08.2010
 15.03.2011
@@ -797,6 +802,8 @@ vigueur
 17.12.2011
 29.12.2011
 09.10.2013
+02.04.2014
+02.04.2014
 
 a. ad 32/1f : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
@@ -835,3 +842,5 @@ n.t. : 23A (note), 23A/1, 23A/5, 23A/6
 23. n. : 14A
 24. n. : 52A
 25. n.t. : 54/3
+26. n.t. : 11
+27. n.t. : 34A
