@@ -4,8 +4,8 @@ sr: "0.232.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2284_2284_2284"
 title: "Trattato del 27 ottobre 1994 sul diritto dei marchi (con RE)"
 lang: "it"
-version: "2012-03-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2284_2284_2284/20120305/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2284_2284_2284-20120305-it-pdf-a.pdf"
+version: "2014-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2284_2284_2284/20140402/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2284_2284_2284-20140402-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approvato dall’Assemblea federale il 1° ottobre 19961
 Ratificato dalla Svizzera con strumento depositato il 1° febbraio 1997
 Entrato in vigore per la Svizzera il 1° maggio 1997
 
-(Stato 5 marzo 2012)
+(Stato 2 aprile 2014)
 
 Elenco degli articoli
 Articolo 1:
@@ -1228,6 +1228,7 @@ Diritto dei marchi. Tratt.
 0.232.112.1
 
 Regolamento d’esecuzione
+
 Indice delle regole
 Regola 1: Espressioni abbreviate
 Regola 2: Indicazione del nome e dell’indirizzo
@@ -1275,7 +1276,13 @@ Nel presente regolamento d’esecuzione la parola «articolo» rinvia all’arti
 
 2) [Espressioni abbreviate definite nel trattato] Le espressioni definite all’articolo 1
 ai fini del trattato hanno lo stesso significato ai fini del regolamento d’esecuzione.
+
+23
+
+0.232.112.1
 Regola 2
+
+Proprietà industriale
 
 Indicazione del nome e dell’indirizzo
 
@@ -1284,21 +1291,12 @@ a)
 
 Se dev’essere indicato il nome di una persona, ogni Parte contraente può
 richiedere,
-
-23
-
-0.232.112.1
-i)
-
-ii)
-b)
-
-Proprietà industriale
-
-nel caso di una persona fisica, che il nome da indicare sia il cognome o
+i) nel caso di una persona fisica, che il nome da indicare sia il cognome o
 il nome principale e il nome o i nomi personali o i nomi secondari di
 tale persona, o che il nome da indicare sia, se questa persona lo preferisce, il nome o i nomi da essa usati abitualmente;
-nel caso di una persona giuridica, che il nome da indicare sia la denominazione ufficiale completa di questa persona.
+ii) nel caso di una persona giuridica, che il nome da indicare sia la denominazione ufficiale completa di questa persona.
+
+b)
 
 Se dev’essere indicato il nome di un rappresentante e se questo rappresentante è uno studio di avvocati o di consulenti in proprietà industriale, ogni Parte
 contraente accetta che sia indicato il nome che questo studio usa abitualmente.
@@ -1346,12 +1344,10 @@ a)
 
 Se la domanda non contiene alcuna dichiarazione che indica che il depositante desidera rivendicare il colore quale elemento distintivo del marchio, la
 Parte contraente non può richiedere più
-i) di cinque riproduzioni del marchio in bianco e nero, se secondo la legislazione della Parte contraente, la domanda non può contenere o non
-contiene una dichiarazione che esprime il desiderio del depositante di
-registrare e pubblicare il marchio nei caratteri standard usati dall’ufficio
-di tale Parte contraente;
 
 Diritto dei marchi. Tratt.
+
+i)
 
 ii)
 
@@ -1359,6 +1355,10 @@ b)
 
 0.232.112.1
 
+di cinque riproduzioni del marchio in bianco e nero, se secondo la legislazione della Parte contraente, la domanda non può contenere o non
+contiene una dichiarazione che esprime il desiderio del depositante di
+registrare e pubblicare il marchio nei caratteri standard usati dall’ufficio
+di tale Parte contraente;
 di una riproduzione del marchio in bianco e nero, se la domanda contiene una dichiarazione che esprime il desiderio del depositante di registrare e pubblicare il marchio nei caratteri standard usati dall’ufficio di
 tale Parte contraente.
 
@@ -1407,15 +1407,15 @@ Il termine di cui all’articolo 3.6) non può essere inferiore a sei mesi a dec
 data di accettazione della domanda da parte dell’ufficio della Parte contraente presso
 il quale essa è stata depositata. Il depositante o il titolare ha diritto a una proroga di
 questo termine, su riserva delle condizioni previste dalla legislazione di tale Parte
-contraente per periodi di almeno sei mesi ciascuno, fermo restando che la durata
-totale della proroga deve essere di almeno due anni e mezzo.
-
 25
 
 0.232.112.1
-Regola 4
 
 Proprietà industriale
+
+contraente per periodi di almeno sei mesi ciascuno, fermo restando che la durata
+totale della proroga deve essere di almeno due anni e mezzo.
+Regola 4
 
 Precisazioni relative alla nomina di un rappresentante
 
@@ -1458,17 +1458,16 @@ iv) un servizio di recapito della posta indicato dalla Parte contraente diverso 
 servizio postale ufficiale;
 4) [Uso del telefax] Se una Parte contraente permette il deposito di una domanda
 per telefax e la domanda è depositata per telefax, la data di ricevimento della comunicazione effettuata per telefax da parte dell’ufficio di tale Parte contraente costituisce la data di ricevimento della domanda, fermo restando che tale Parte contraente
-può richiedere che l’originale di questa domanda pervenga all’ufficio entro un
-termine che non può essere inferiore a un mese, a decorrere dal giorno in cui tale
-ufficio ha ricevuto la comunicazione per telefax.
-
 26
 
 Diritto dei marchi. Tratt.
 
-Regola 6
-
 0.232.112.1
+
+può richiedere che l’originale di questa domanda pervenga all’ufficio entro un
+termine che non può essere inferiore a un mese, a decorrere dal giorno in cui tale
+ufficio ha ricevuto la comunicazione per telefax.
+Regola 6
 
 Precisazioni relative alla firma
 
@@ -1507,7 +1506,13 @@ domanda, e con un numero d’identificazione attribuito alla domanda dal
 depositante o dal suo rappresentante.
 2) [Divieto di altre condizioni] Nessuna Parte contraente può richiedere l’adempimento di condizioni differenti da quelle menzionate al paragrafo 1) per l’identificazione di una domanda, nel caso che questa non abbia ancora un numero o che il suo
 numero non sia ancora conosciuto dal depositante o dal suo rappresentante.
+
+27
+
+0.232.112.1
 Regola 8
+
+Proprietà industriale
 
 Precisazioni relative alla durata e al rinnovo
 
@@ -1518,11 +1523,11 @@ data. Se la richiesta di rinnovo viene presentata, o se le tasse di rinnovo veng
 pagate dopo la data in cui il rinnovo dev’essere effettuato, ogni Parte contraente può
 far dipendere il rinnovo dal pagamento di una tassa supplementare.
 
-27
+28
 
 0.232.112.1
 
-Proprietà industriale
+Diritto dei marchi. Tratt.
 
 Modello del formulario internazionale n. 1
 
@@ -1540,11 +1545,9 @@ Si richiede con la presente la registrazione del marchio riprodotto qui di
 seguito.
 
 2.
-
-Depositante(i)
-
 2.1
 
+Depositante(i)
 Se il depositante è una persona fisica,
 a) il cognome o il nome principale:6
 b) il nome(i) o il nome(i) secondario(i):7
@@ -1575,8 +1578,6 @@ Stabilimento (Stato):8
 7
 8
 
-28
-
 Il numero di riferimento attribuito alla domanda dal depositante o dal rappresentante può
 essere indicato qui.
 Il numero di riferimento attribuito alla domanda dal depositante o dal rappresentante può
@@ -1587,9 +1588,11 @@ I nomi da indicare alle lettere a) e b), sono sia i nomi completi del depositant
 usati abitualmente da quest’ultimo.
 Per «Stabilimento» s’intende uno stabilimento industriale o commerciale effettivo e serio.
 
+29
+
 0.232.112.1
 
-Diritto dei marchi. Tratt.
+Proprietà industriale
 
 (Formulario n. 1, pag. 2)
 2.5
@@ -1660,6 +1663,8 @@ Domicilio eletto11
 10
 11
 
+30
+
 Se sul foglio supplementare è indicato più di un depositante con indirizzi differenti ma
 nessun rappresentante, l’indirizzo da utilizzare per la corrispondenza dev’essere
 sottolineato su tale foglio.
@@ -1671,11 +1676,9 @@ commerciale effettivo e serio sul territorio della Parte contraente il cui uffic
 menzionato alla prima pagina della presente domanda, salvo quando è indicato un
 rappresentante alla rubrica 3.
 
-29
+Diritto dei marchi. Tratt.
 
 0.232.112.1
-
-Proprietà industriale
 
 (Formulario n. 1, pag. 3)
 5.
@@ -1740,8 +1743,6 @@ sono allegati.
 13
 14
 
-30
-
 Se la domanda della quale viene rivendicata la priorità è stata depositata presso un ufficio
 che non è un ufficio nazionale (per esempio, l’OAPI, l’Ufficio Benelux dei marchi e
 l’Ufficio d’armonizzazione del mercato interno (marchi, disegni e modelli)), dev’essere
@@ -1752,9 +1753,11 @@ rivendicata la priorità, certificata conforme dall’ufficio che ha ricevuto ta
 Da compilare se il depositante desidera presentare una prova in virtù dell’articolo
 6quinquies A.1) della Convenzione di Parigi al momento del deposito della domanda.
 
-Diritto dei marchi. Tratt.
+31
 
 0.232.112.1
+
+Proprietà industriale
 
 (Formulario n. 1, pag. 4)
 7.
@@ -1788,17 +1791,17 @@ Parti principali del marchio che hanno tali colori:
 
 15
 
+32
+
 Il depositante non può formulare questa richiesta nei confronti di marchi che si
 compongono in tutto o in parte di elementi figurativi. Qualora secondo il parere
 dell’ufficio, i marchi in questione contengono effettivamente tali elementi, l’ufficio non
 terrà conto del desiderio del depositante e registrerà e pubblicherà il marchio così come
 figura nel riquadro.
 
-31
+Diritto dei marchi. Tratt.
 
 0.232.112.1
-
-Proprietà industriale
 
 (Formulario n. 1, pag. 5)
 8.3
@@ -1851,8 +1854,6 @@ marchio; prova dell’uso effettivo
 18
 19
 
-32
-
 Se più immagini diverse del marchio non figurano nel riquadro di cui alla rubrica 8 ma
 sono allegate al presente formulario, barrare questa casella e indicare il numero di tali
 immagini.
@@ -1866,9 +1867,11 @@ servizi dev’essere presentato secondo l’ordine delle classi della classifica
 Se tutti i prodotti o servizi appartengono ad una sola classe della classificazione di Nizza,
 dev’essere indicato il numero di tale classe.
 
-Diritto dei marchi. Tratt.
+33
 
 0.232.112.1
+
+Proprietà industriale
 
 (Formulario n. 1, pag. 6)
 13.
@@ -1928,13 +1931,13 @@ indicare il numero totale dei fogli e degli allegati:
 
 20
 
-Non utilizzare questa casella se l’ufficio ammette solamente una lingua.
+34
 
-33
+Non utilizzare questa casella se l’ufficio ammette solamente una lingua.
 
 0.232.112.1
 
-Proprietà industriale
+Diritto dei marchi. Tratt.
 
 Modello del formulario internazionale n. 2
 
@@ -1971,8 +1974,6 @@ Numero(i) di telefono
 21
 22
 
-34
-
 Numero(i) di telefax:
 (prefisso compreso)
 
@@ -1985,9 +1986,11 @@ da indicare è quello del titolare, come figura nel registro dei marchi. Se tale
 persona interessata ma non è né un depositante né un titolare, si deve indicare il nome
 completo di tale persona o il nome che questa persona usa d’abitudine.
 
-Diritto dei marchi. Tratt.
+35
 
 0.232.112.1
+
+Proprietà industriale
 
 (Formulario n. 2, pag. 2)
 4.
@@ -2051,22 +2054,22 @@ rappresentante:
 23
 24
 
+36
+
 Compilare se la procura è depositata presso l’ufficio unitamente alle domande.
 Se la domanda non ha ancora un numero o se il depositante o il suo rappresentante non ne
 sono a conoscenza, è possibile designare la domanda nel modo seguente:
-con l’indicazione del numero provvisorio attribuito, all’occorrenza dall’ufficio, o
 i)
+con l’indicazione del numero provvisorio attribuito, all’occorrenza dall’ufficio, o
 ii) fornendo una copia della domanda, o
 iii) fornendo una riproduzione del marchio accompagnata dall’indicazione della data in
 cui, a conoscenza del depositante o del suo rappresentante, l’ufficio ha ricevuto la
 domanda e da un numero di identificazione attribuito alla domanda dal depositante o
 dal suo rappresentante.
 
-35
+Diritto dei marchi. Tratt.
 
 0.232.112.1
-
-Proprietà industriale
 
 (Formulario n. 2, pag. 3)
 6.
@@ -2091,6 +2094,12 @@ Fogli supplementari e allegati
  Barrare questa casella se vengono acclusi fogli supplementari o allegati
 e indicare il numero totale dei fogli e degli allegati:
 
+37
+
+0.232.112.1
+
+Proprietà industriale
+
 Modello del formulario internazionale n. 3
 
 Richiesta d’iscrizione di cambiamento di nomi o d’indirizzi
@@ -2113,26 +2122,38 @@ Registrazione(i) o domanda(e) considerate
 La presente richiesta si riferisce alle seguenti registrazioni o domande:
 
 2.1
-25
-26
-
-36
 
 Numero delle registrazioni:
-Indicare eventualmente il numero di riferimento attribuito dal titolare o dal depositante o
-il numero di riferimento attribuito dal mandatario alla presente richiesta.
-Indicare eventualmente il numero di riferimento attribuito dal titolare o dal depositante o
-il numero di riferimento attribuito dal mandatario alla presente richiesta.
-
-0.232.112.1
-
-Diritto dei marchi. Tratt.
 
 2.3
 
 Numero delle domande:27
  Se lo spazio previsto al punto 2.1 o 2.2 non è sufficiente, barrare questa
 casella e fornire le indicazioni su un foglio supplementare.
+
+25
+26
+27
+
+38
+
+Indicare eventualmente il numero di riferimento attribuito dal titolare o dal depositante o
+il numero di riferimento attribuito dal mandatario alla presente richiesta.
+Indicare eventualmente il numero di riferimento attribuito dal titolare o dal depositante o
+il numero di riferimento attribuito dal mandatario alla presente richiesta.
+Se la domanda non ha ancora un numero o se il depositante o il suo rappresentante non ne
+sono a conoscenza, è possibile designare la domanda nel modo seguente:
+i)
+con l’indicazione del numero provvisorio attribuito, all’occorrenza dall’ufficio, o
+ii) fornendo una copia della domanda, o
+iii) fornendo una riproduzione del marchio accompagnata dall’indicazione della data in
+cui, a conoscenza del depositante o del suo rappresentante, l’ufficio ha ricevuto la
+domanda e da un numero di identificazione attribuito alla domanda dal depositante o
+dal suo rappresentante.
+
+0.232.112.1
+
+Diritto dei marchi. Tratt.
 
 (Formulario numero 3, pag. 2)
 3.
@@ -2180,31 +2201,8 @@ Numero(i) di telefono
 (prefisso compreso)
 
 4.3
-27
-
-28
-
-Numero(i) di telefax:
-(prefisso compreso)
 
 Numero d’ordine della procura:29
-
-Se la domanda non ha ancora un numero o se il depositante o il suo rappresentante non ne
-sono a conoscenza, è possibile designare la domanda nel modo seguente:
-con l’indicazione del numero provvisorio attribuito, all’occorrenza dall’ufficio, o
-i)
-ii) fornendo una copia della domanda, o
-iii) fornendo una riproduzione del marchio accompagnata dall’indicazione della data in
-cui, a conoscenza del depositante o del suo rappresentante, l’ufficio ha ricevuto la
-domanda e da un numero di identificazione attribuito alla domanda dal depositante o
-dal suo rappresentante.
-I nomi da indicare alle lettere a) e b) sono quelli che erano indicati nelle domande alle
-quali si riferisce la presente richiesta o che sono iscritti per quanto riguanda le
-registrazioni alle quali si riferisce la presente richiesta.
-
-37
-
-0.232.112.1
 
 5.
 
@@ -2218,6 +2216,25 @@ Indicazione del o dei cambiamenti
 
 Elementi da modificare:
 Elementi modificati:30
+
+28
+
+29
+30
+
+Numero(i) di telefax:
+(prefisso compreso)
+
+I nomi da indicare alle lettere a) e b) sono quelli che erano indicati nelle domande alle
+quali si riferisce la presente richiesta o che sono iscritti per quanto riguanda le
+registrazioni alle quali si riferisce la presente richiesta.
+Non indicare nulla se alla procura non è ancora stato attribuito un numero d’ordine o se il
+titolare o il depositante o il suo rappresentante non ne sono a conoscenza.
+Indicare i nomi o gl’indirizzi modificati.
+
+39
+
+0.232.112.1
 
 Proprietà industriale
 
@@ -2276,18 +2293,11 @@ Fogli supplementari e allegati
  Barrare questa casella se sono acclusi fogli supplementari o allegati;
 indicare il numero totale dei fogli e degli allegati:
 
-29
-30
-
-38
-
-Non indicare nulla se alla procura non è ancora stato attribuito un numero d’ordine o se il
-titolare o il depositante o il suo rappresentante non ne sono a conoscenza.
-Indicare i nomi o gl’indirizzi modificati.
-
-Diritto dei marchi. Tratt.
+40
 
 0.232.112.1
+
+Diritto dei marchi. Tratt.
 
 Modello del formulario internazionale n. 4
 
@@ -2341,8 +2351,8 @@ Indicare eventualmente il numero di riferimento attribuito dal titolare o dal de
 il numero di riferimento attribuito dal mandatario alla presente richiesta.
 Se la domanda non ha ancora un numero o se il depositante o il suo rappresentante non ne
 sono a conoscenza, è possibile designare la domanda nel modo seguente:
-con l’indicazione del numero provvisorio attribuito, all’occorrenza dall’ufficio, o
 i)
+con l’indicazione del numero provvisorio attribuito, all’occorrenza dall’ufficio, o
 ii) fornendo una copia della domanda, o
 iii) fornendo una riproduzione del marchio accompagnata dall’indicazione della data in
 cui, a conoscenza del depositante o del suo rappresentante, l’ufficio ha ricevuto la
@@ -2352,7 +2362,7 @@ dal suo rappresentante.
 32
 33
 
-39
+41
 
 0.232.112.1
 
@@ -2428,7 +2438,7 @@ fusione.
  Si allega una copia, certificata conforme all’originale di un documento
 che apporta la prova del cambiamento.
 
-40
+42
 
 0.232.112.1
 
@@ -2510,7 +2520,7 @@ quali si riferisce la presente richiesta.
 Non indicare nulla se alla procura non è ancora stato attribuito un numero d’ordine o se il
 titolare o il depositante o il suo rappresentante non ne sono a conoscenza.
 
-41
+43
 
 0.232.112.1
 
@@ -2584,7 +2594,7 @@ Identità del rappresentante
 39
 40
 
-42
+44
 
 I nomi da indicare alle lettere a) e b) sono sia i nomi completi del nuovo proprietario che i
 nomi usati abitualmente da quest’ultimo.
@@ -2692,7 +2702,7 @@ e serio sul territorio della Parte contraente il cui l’ufficio è l’ufficio 
 pagina della presente richiesta, a meno che un rappresentante non sia indicato alla
 rubrica 9.
 
-43
+45
 
 0.232.112.1
 
@@ -2705,11 +2715,11 @@ Fogli supplementari e allegati
  Barrare questa casella se sono acclusi fogli supplementari o allegati e
 indicare il numero totale dei fogli e degli allegati:
 
-44
-
-Diritto dei marchi. Tratt.
+46
 
 0.232.112.1
+
+Diritto dei marchi. Tratt.
 
 Modello del formulario internazionale n. 5
 
@@ -2765,15 +2775,15 @@ cessione e indicare i prodotti o i servizi interessati dalla cessione:
 
 Se la domanda non ha ancora un numero o se il cedente o il suo rappresentante non ne
 sono a conoscenza, è possibile designare la domanda nel modo seguente:
-con l’indicazione del numero provvisorio attribuito, all’occorrenza dall’ufficio, o
 i)
+con l’indicazione del numero provvisorio attribuito, all’occorrenza dall’ufficio, o
 ii) fornendo una copia della domanda, o
 iii) fornendo una riproduzione del marchio accompagnata dall’indicazione della data in
 cui, a conoscenza del depositante o del suo rappresentante, l’ufficio ha ricevuto la
 domanda e da un numero di identificazione attribuito alla domanda dal depositante o
 dal suo rappresentante.
 
-45
+47
 
 0.232.112.1
 
@@ -2854,7 +2864,7 @@ nomi usati d’abitudine da quest’ultimo.
 46
 47
 
-46
+48
 
 0.232.112.1
 
@@ -2923,7 +2933,7 @@ Fogli supplementari e allegati
 l’elenco Barrare questa casella se si accludono fogli supplementari o
 allegati e indicare il numero totale dei fogli e degli allegati:
 
-47
+49
 
 0.232.112.1
 
@@ -2979,12 +2989,12 @@ indicare i prodotti o i servizi che sono interessati dalla cessione:
 
 48
 
-48
+50
 
 Se la domanda non ha ancora un numero o se il cedente o il suo rappresentante non ne
 sono a conoscenza, è possibile designare la domanda nel modo seguente:
-con l’indicazione del numero provvisorio attribuito, all’occorrenza dall’ufficio, o
 i)
+con l’indicazione del numero provvisorio attribuito, all’occorrenza dall’ufficio, o
 ii) fornendo una copia della domanda, o
 iii) fornendo una riproduzione del marchio accompagnata dall’indicazione della data in
 cui, a conoscenza del depositante o del suo rappresentante, l’ufficio ha ricevuto la
@@ -3069,7 +3079,7 @@ d’abitudine da quest’ultimo.
 51
 52
 
-49
+51
 
 0.232.112.1
 
@@ -3145,7 +3155,7 @@ indicare il numero totale dei fogli e degli allegati:
  Barrare questa casella se si acclude un allegato e indicare il numero
 delle pagine dell’allegato e il numero degli eventuali fogli supplementari che accompagnano l’allegato:
 
-50
+52
 
 0.232.112.1
 
@@ -3195,7 +3205,7 @@ C. Cessione del diritto ad iniziare un’azione giudiziaria
  Il cessionario ha il diritto ad iniziare un’azione giudiziaria per ogni violazione
 commessa precedentemente.
 
-51
+53
 
 0.232.112.1
 
@@ -3226,11 +3236,11 @@ b)
 
  La cessione è valida a decorrere dalla data seguente:__________________
 
-52
-
-Diritto dei marchi. Tratt.
+54
 
 0.232.112.1
+
+Diritto dei marchi. Tratt.
 
 Modello del formulario internazionale n. 7
 
@@ -3273,15 +3283,15 @@ Indicare eventualmente il numero di riferimento attribuito dal titolare o dal de
 il numero di riferimento attribuito dal mandatario alla presente richiesta.
 Se una domanda non ha ancora un numero o se il depositante o il suo rappresentante non
 ne sono a conoscenza, è possibile designare la domanda nel modo seguente:
-con l’indicazione del numero provvisorio attribuito, all’occorrenza dall’ufficio, o
 i)
+con l’indicazione del numero provvisorio attribuito, all’occorrenza dall’ufficio, o
 ii) fornendo una copia della domanda, o
 iii) fornendo una riproduzione del marchio accompagnata dall’indicazione della data in
 cui, a conoscenza del depositante o del suo rappresentante, l’ufficio ha ricevuto la
 domanda e da un numero di identificazione attribuito alla domanda dal depositante o
 dal suo rappresentante.
 
-53
+55
 
 0.232.112.1
 
@@ -3369,7 +3379,7 @@ tale numero non è ancora noto al titolare o al depositante o al suo rappresenta
 57
 58
 
-54
+56
 
 Diritto dei marchi. Tratt.
 
@@ -3424,7 +3434,7 @@ Fogli supplementari e allegati
  Barrare questa casella se sono acclusi fogli supplementari o allegati e
 indicare il numero totale di tali fogli e allegati:
 
-55
+57
 
 0.232.112.1
 
@@ -3475,7 +3485,7 @@ b) il nome(i) o nome(i) secondario(i):62
 61
 62
 
-56
+58
 
 Se il titolare è una persona giuridica,
 la denominazione ufficiale completa:
@@ -3577,7 +3587,7 @@ appartengono a più classi della classificazione di Nizza, secondo le classi di 
 classificazione, iniziando con l’indicazione del numero della classe corrispondente e
 devono essere presentati secondo l’ordine delle classi di detta classificazione.
 
-57
+59
 
 0.232.112.1
 
@@ -3649,7 +3659,7 @@ Data della firma o dell’apposizione del sigillo:
 
 Firma o sigillo:
 
-58
+60
 
 Diritto dei marchi. Tratt.
 
@@ -3673,20 +3683,23 @@ Modo di pagamento:
 Fogli supplementari
  Barrare questa casella se sono acclusi dei fogli supplementari e indicare il numero totale di tali fogli:
 
-59
+61
 
 0.232.112.1
 
 Proprietà industriale
 
-Campo d'applicazione il 5 marzo 201267
+Campo d’applicazione il 2 aprile 201467
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
 Australia
 Bahrein
+Belgio
 Bosnia e Erzegovina
 Ceca, Repubblica
 Cile
@@ -3712,21 +3725,20 @@ Kirghizistan
 Lettonia
 Liechtenstein
 Lituania
+Lussemburgo
 Marocco
 Moldova
 Monaco
 Montenegro
 Nicaragua
 Oman
+Paesi Bassi
+Panama
 Perù
-Regno Unito
-Isola di Man
-Romania
-Russia
-Serbia
 
 21 ottobre
 18 dicembre
+28 giugno
 22 settembre
 3 aprile
 5 maggio
@@ -3752,27 +3764,26 @@ Serbia
 28 settembre
 17 dicembre
 27 gennaio
+11 maggio
 6 aprile
 19 dicembre
 27 giugno
-15 giugno
+4 dicembre
 22 giugno
 16 luglio
+19 settembre
+7 giugno
 6 agosto
-1° maggio
-1° maggio
-28 aprile
-11 febbraio
-15 giugno
 
 67
 
-60
+62
 
 Entrata in vigore
 
 1997 A
 2006 A
+2004
 2006
 1996
 2011 A
@@ -3798,21 +3809,20 @@ Entrata in vigore
 1999
 1997
 1998
+2012
 2009
 1995
 1996
-1998 A
+2006 S
 2009 A
 2007 A
+1996
+2012 A
 2009 A
-1996
-1996
-1998 A
-1998
-1998 A
 
 21 gennaio
 18 marzo
+11 agosto
 22 dicembre
 1° agosto
 5 agosto
@@ -3838,25 +3848,20 @@ Entrata in vigore
 28 dicembre
 17 marzo
 27 aprile
+11 agosto
 6 luglio
 1° agosto
 27 settembre
 3 giugno
 22 settembre
 16 ottobre
+11 agosto
+7 settembre
 6 novembre
-1° agosto
-1° agosto
-28 luglio
-11 maggio
-15 settembre
-
-RU 1997 2349, 2004 1131, 2006 4431, 2007 4671, 2009 5125 e 2012 1493.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
 
 1998
 2007
+2012
 2006
 1996
 2011
@@ -3882,18 +3887,20 @@ DFAE (www.dfae.admin.ch/trattati).
 1999
 1998
 1998
+2012
 2009
 1996
 1996
 2006
 2009
 2007
+2012
+2012
 2009
-1996
-1996
-1998
-1998
-1998
+
+RU 1997 2284, 2004 1131, 2006 4431, 2007 4671, 2009 5125, 2012 1493 e 2014 889.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 0.232.112.1
 
@@ -3903,7 +3910,14 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
+Regno Unito
+Isola di Man
+Romania
+Russia
+Serbia
 Slovacchia
 Slovenia
 Spagna*
@@ -3916,6 +3930,11 @@ Ucraina
 Ungheria
 Uzbekistan
 
+1° maggio
+1° maggio
+28 aprile
+11 febbraio
+15 giugno
 9 aprile
 26 febbraio
 17 dicembre
@@ -3932,6 +3951,11 @@ Uzbekistan
 
 Entrata in vigore
 
+1996
+1996
+1998 A
+1998
+1998 A
 1997
 2002
 1998
@@ -3944,6 +3968,11 @@ Entrata in vigore
 1998
 1998 A
 
+1° agosto
+1° agosto
+28 luglio
+11 maggio
+15 settembre
 9 luglio
 26 maggio
 17 marzo
@@ -3956,6 +3985,11 @@ Entrata in vigore
 26 novembre
 4 settembre
 
+1996
+1996
+1998
+1998
+1998
 1997
 2002
 1999
@@ -3974,10 +4008,10 @@ possono consultare sul sito Internet della Organizzazione mondiale della proprie
 intellettuale: www.wipo.int/treaties/fr/ od ottenere alla Direzione del diritto internazionale
 pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 
-61
+63
 
 0.232.112.1
 
-62
+64
 
 Proprietà industriale
