@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/358"
 title: "Trattato OMPI del 20 dicembre 1996 sul diritto d'autore (WCT) (con dich.)"
 short: "WCT"
 lang: "it"
-version: "2010-03-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20100310/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-358-20100310-it-pdf-a.pdf"
+version: "2014-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20140402/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-358-20140402-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 5 ottobre 20072
 Ratificato dalla Svizzera con strumento depositato il 31 marzo 2008
 Entrato in vigore per la Svizzera il 1° luglio 2008
 
-(Stato 10 marzo 2010)
+(Stato 2 aprile 2014)
 
 Le Parti contraenti,
 desiderose di proteggere nel modo più efficace e uniforme possibile i diritti degli
@@ -119,9 +119,9 @@ ii.
 
 opere cinematografiche;
 
-0.231.151
+Tratt. OMPI sul diritto d’autore
 
-Trattato OMPI
+0.231.151
 
 iii. opere incluse in fonogrammi, secondo le disposizioni legislative delle Parti
 contraenti,
@@ -230,12 +230,12 @@ impedire violazioni e mezzi che costituiscano un deterrente contro ulteriori vio
 
 4
 
-0.231.151
-
-Trattato OMPI
+Tratt. OMPI sul diritto d’autore
 
 Art. 15
 1. a.
+
+0.231.151
 
 Assemblea
 Le Parti contraenti hanno un’Assemblea.
@@ -358,11 +358,11 @@ notifica indirizzata al direttore generale dell’OMPI. La denuncia avrà effett
 mesi dopo la data di ricevimento della notifica stessa.
 6
 
-0.231.151
-
-Trattato OMPI
+Tratt. OMPI sul diritto d’autore
 
 Art. 24
+
+0.231.151
 
 Lingue
 
@@ -379,6 +379,12 @@ Organo depositario
 
 Depositario del presente trattato è il direttore generale dell’OMPI.
 (Seguono le firme)
+
+7
+
+0.231.151
+
+Diritto d’autore
 
 Dichiarazioni concordate
 In merito all’art. 1 par. 4
@@ -401,13 +407,6 @@ Infine, resta inteso che l’espressione «autori appartenenti a uno dei Paesi
 dell’Unione» di cui agli articoli da 3 a 6 della Convenzione di Berna in quanto
 applicabili al presente trattato va riferita, nel caso di un’organizzazione intergovernativa che è Parte contraente del trattato stesso, agli autori di uno degli Stati membri
 di tale organizzazione.
-
-7
-
-0.231.151
-
-Diritto d’autore
-
 In merito all’art. 4
 L’oggetto della protezione per quanto riguarda i programmi per elaboratore di cui
 all’articolo 4, in combinato disposto con l’articolo 2 del presente trattato, corrisponde all’articolo 2 della Convenzione di Berna e alle pertinenti disposizioni dell’accordo TRIPS4.
@@ -419,6 +418,17 @@ dell’accordo TRIPS.
 In merito agli art. 6 e 7
 Per «copie» e «opere originali o copia delle stesse», in quanto oggetto del diritto di
 distribuzione e del diritto di noleggio ai sensi degli articoli in questione, si intendono
+
+4
+
+8
+
+RS 0.632.20, All. 1C
+
+Tratt. OMPI sul diritto d’autore
+
+0.231.151
+
 esclusivamente copie fissate su un supporto materiale, che possono essere immesse
 in commercio come oggetti tangibili.
 In merito all’art. 7
@@ -437,16 +447,6 @@ nei modi appropriati nell’ambiente digitale le limitazioni e eccezioni di diri
 va inteso nel senso che consente alle Parti contraenti di contemplare nuove limitazioni e eccezioni adeguate al settore delle reti digitali.
 Resta altresì inteso che l’articolo 10 paragrafo 2 non riduce né amplia l’ambito di
 applicazione delle limitazioni e eccezioni contemplate dalla Convenzione di Berna.
-4
-
-8
-
-RS 0.632.20, All. 1C
-
-Trattato OMPI
-
-0.231.151
-
 In merito all’art. 12
 Resta inteso che l’espressione «qualsiasi violazione dei diritti contemplati dal presente trattato o dalla Convenzione di Berna» si intende riferita tanto ai diritti esclusivi quanto al diritto a un’equa remunerazione.
 Resta altresì inteso che le Parti contraenti non potranno avvalersi di questo articolo
@@ -461,11 +461,13 @@ trattato.
 
 Diritto d’autore
 
-Campo d'applicazione il 10 marzo 20105
+Campo d’applicazione il 2 aprile 20145
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
 Albania
 Argentina
@@ -505,8 +507,6 @@ Germania
 Ghana
 Giamaica
 Giappone
-Giordania
-Grecia
 
 6 maggio
 19 novembre
@@ -546,8 +546,6 @@ Grecia
 18 agosto
 12 marzo
 6 giugno
-27 gennaio
-14 dicembre
 
 5
 
@@ -593,8 +591,6 @@ Entrata in vigore
 2006
 2002 A
 2000 A
-2004 A
-2009
 
 6 agosto
 6 marzo
@@ -634,11 +630,10 @@ Entrata in vigore
 18 novembre
 12 giugno
 6 marzo
-27 aprile
-14 marzo
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (http://www.dfae.admin.ch/trattati).
+Modifica e completa quelli in RU 2008 2503, 2009 2499, 2010 1455 e 2014 885.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 2005
 2002
@@ -678,18 +673,20 @@ del DFAE (http://www.dfae.admin.ch/trattati).
 2006
 2002
 2002
-2004
-2010
 
 0.231.151
 
-Trattato OMPI
+Tratt. OMPI sul diritto d’autore
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
+Giordania
+Grecia
 Guatemala
 Guinea
 Honduras
@@ -705,6 +702,7 @@ Lussemburgo
 Macedonia
 Mali
 Malta
+Marocco
 Messico
 Moldova
 Mongolia
@@ -730,12 +728,9 @@ Slovenia
 Spagna
 Stati Uniti
 Svezia
-Svizzera
-Tagikistan
-Togo
-Trinidad e Tobago
-Turchia
 
+27 gennaio
+14 dicembre
 4 novembre
 25 febbraio
 20 febbraio
@@ -751,10 +746,11 @@ Turchia
 4 novembre
 24 gennaio
 14 dicembre
+20 aprile
 18 maggio
 13 marzo
 25 luglio
-13 marzo
+4 dicembre
 6 dicembre
 20 giugno
 14 dicembre
@@ -776,14 +772,11 @@ Turchia
 14 dicembre
 14 settembre
 14 dicembre
-31 marzo
-5 gennaio
-21 febbraio
-28 agosto
-28 agosto
 
 Entrata in vigore
 
+2004 A
+2009
 2002 A
 2002 A
 2002 A
@@ -799,10 +792,11 @@ Entrata in vigore
 2003 A
 2002 A
 2009 A
+2011 A
 2000
 1998
 2002
-2003 A
+2006 S
 2002 A
 2005 A
 2009
@@ -824,12 +818,9 @@ Entrata in vigore
 2009
 1999
 2009
-2008
-2009 A
-2003
-2008 A
-2008 A
 
+27 aprile
+14 marzo
 4 febbraio
 25 maggio
 20 maggio
@@ -845,6 +836,7 @@ Entrata in vigore
 4 febbraio
 24 aprile
 14 marzo
+20 luglio
 6 marzo
 6 marzo
 25 ottobre
@@ -870,12 +862,9 @@ Entrata in vigore
 14 marzo
 6 marzo
 14 marzo
-1° luglio
-5 aprile
-21 maggio
-28 novembre
-28 novembre
 
+2004
+2010
 2003
 2002
 2002
@@ -891,6 +880,7 @@ Entrata in vigore
 2004
 2002
 2010
+2011
 2002
 2002
 2002
@@ -916,11 +906,7 @@ Entrata in vigore
 2010
 2002
 2010
-2008
-2009
-2003
-2008
-2008
+
 11
 
 0.231.151
@@ -931,12 +917,24 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
+Svizzera
+Tagikistan
+Togo
+Trinidad e Tobago
+Turchia
 Ucraina
 Ungheria
 Unione europea
 Uruguay
 
+31 marzo
+5 gennaio
+21 febbraio
+28 agosto
+28 agosto
 29 novembre
 27 novembre
 14 dicembre
@@ -950,16 +948,31 @@ Il trattato non s'applica a Macao.
 
 Entrata in vigore
 
+2008
+2009 A
+2003
+2008 A
+2008 A
 2001 A
 1998
 2009
 2009
 
+1° luglio
+5 aprile
+21 maggio
+28 novembre
+28 novembre
 6 marzo
 6 marzo
 14 marzo
 5 giugno
 
+2008
+2009
+2003
+2008
+2008
 2002
 2002
 2010

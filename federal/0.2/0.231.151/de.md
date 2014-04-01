@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/358"
 title: "WIPO-Urheberrechtsvertrag vom 20. Dezember 1996 (WCT) (mit Erkl.)"
 short: "WCT"
 lang: "de"
-version: "2010-03-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20100310/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-358-20100310-de-pdf-a.pdf"
+version: "2014-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20140402/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-358-20140402-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 5. Oktober 20072
 Schweizerische Ratifikationsurkunde hinterlegt am 31. März 2008
 In Kraft getreten für die Schweiz am 1. Juli 2008
 
-(Stand am 10. März 2010)
+(Stand am 2. April 2014)
 
 Die Vertragsparteien,
 in dem Wunsch, den Schutz der Rechte der Urheber an ihren Werken der Literatur
@@ -458,11 +458,12 @@ Vertrag gewährleistet.
 
 Urheberrecht
 
-Geltungsbereich am 10. März 20105
+Geltungsbereich am 2. April 20145
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -502,10 +503,6 @@ Honduras
 Indonesien
 Irland
 Italien
-Jamaika
-Japan
-Jordanien
-Kasachstan
 
 6. Mai
 2005 B
@@ -564,14 +561,6 @@ Kasachstan
 1997
 14. Dezember 2009
 14. Dezember 2009
-12. März
-2002 B
-6. Juni
-2000 B
-27. Januar
-2004 B
-12. August
-2004
 
 6. August
 2005
@@ -642,20 +631,14 @@ Kasachstan
 2010
 14. März
 2010
-12. Juni
-2002
-6. März
-2002
-27. April
-2004
-12. November 2004
 
 5
 
 10
 
+AS 2008 2503, 2009 2499, 2010 1455 und 2014 885.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 0.231.151
 
@@ -665,9 +648,14 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Jamaika
+Japan
+Jordanien
+Kasachstan
 Katar
 Kirgisistan
 Kolumbien
@@ -679,6 +667,7 @@ Litauen
 Luxemburg
 Mali
 Malta
+Marokko
 Mazedonien
 Mexiko
 Moldau
@@ -705,15 +694,15 @@ Slowakei
 Slowenien
 Spanien
 St. Lucia
-Tadschikistan
-Togo
-Trinidad und Tobago
-Tschechische Republik
-Türkei
-Ukraine
-Ungarn
-Uruguay
 
+12. März
+2002 B
+6. Juni
+2000 B
+27. Januar
+2004 B
+12. August
+2004
 28. Juli
 2005 B
 10. September 1998
@@ -732,6 +721,8 @@ Uruguay
 24. Januar
 2002 B
 14. Dezember 2009 B
+20. April
+2011 B
 4. November 2003 B
 18. Mai
 2000
@@ -739,8 +730,7 @@ Uruguay
 1998
 25. Juli
 2002
-13. März
-2003 B
+4. Dezember 2006 N
 6. Dezember 2002 B
 14. Dezember 2009
 20. Juni
@@ -772,21 +762,14 @@ Uruguay
 19. November 1999
 14. Dezember 2009
 24. November 1999 B
-5. Januar
-2009 B
-21. Februar
-2003
-28. August
-2008 B
-10. Oktober
-2001 B
-28. August
-2008 B
-29. November 2001 B
-27. November 1998
-5. März
-2009
 
+12. Juni
+2002
+6. März
+2002
+27. April
+2004
+12. November 2004
 28. Oktober
 2005
 6. März
@@ -809,6 +792,8 @@ Uruguay
 2002
 14. März
 2010
+20. Juli
+2011
 4. Februar
 2004
 6. März
@@ -860,6 +845,55 @@ Uruguay
 2010
 6. März
 2002
+
+11
+
+0.231.151
+
+Urheberrecht
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Tadschikistan
+Togo
+Trinidad und Tobago
+Tschechische Republik
+Türkei
+Ukraine
+Ungarn
+Uruguay
+Vereinigte Arabische Emirate
+Vereinigte Staaten
+Vereinigtes Königreich
+Zypern
+
+5. Januar
+2009 B
+21. Februar
+2003
+28. August
+2008 B
+10. Oktober
+2001 B
+28. August
+2008 B
+29. November 2001 B
+27. November 1998
+5. März
+2009
+14. April
+2004 B
+14. September 1999
+14. Dezember 2009
+4. August
+2003 B
+
 5. April
 2009
 21. Mai
@@ -874,31 +908,6 @@ Uruguay
 2002
 5. Juni
 2009
-11
-
-0.231.151
-
-Urheberrecht
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-Inkrafttreten
-
-Vereinigte Arabische Emirate
-Vereinigte Staaten
-Vereinigtes Königreich
-Zypern
-
-14. April
-2004 B
-14. September 1999
-14. Dezember 2009
-4. August
-2003 B
-
 14. Juli
 2004
 6. März

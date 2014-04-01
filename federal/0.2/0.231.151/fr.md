@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/358"
 title: "Traité de l'OMPI du 20 décembre 1996 sur le droit d'auteur (WCT) (avec décl.)"
 short: "WCT"
 lang: "fr"
-version: "2010-03-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20100310/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-358-20100310-fr-pdf-a.pdf"
+version: "2014-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20140402/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-358-20140402-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,21 +21,21 @@ Approuvé par l’Assemblée fédérale le 5 octobre 20071
 Instrument de ratification déposé par la Suisse le 31 mars 2008
 Entré en vigueur pour la Suisse le 1er juillet 2008
 
-(Etat le 10 mars 2010)
+(Etat le 2 avril 2014)
 
 Les Parties contractantes,
-Désireuses de développer et d’assurer la protection des droits des auteurs sur leurs
+désireuses de développer et d’assurer la protection des droits des auteurs sur leurs
 œuvres littéraires et artistiques d’une manière aussi efficace et uniforme que possible;
-Reconnaissant la nécessité d’instituer de nouvelles règles internationales et de préciser l’interprétation de certaines règles existantes pour apporter des réponses appropriées aux questions soulevées par l’évolution constatée dans les domaines économique, social, culturel et technique;
-Reconnaissant que l’évolution et la convergence des techniques de l’information et
+reconnaissant la nécessité d’instituer de nouvelles règles internationales et de préciser l’interprétation de certaines règles existantes pour apporter des réponses appropriées aux questions soulevées par l’évolution constatée dans les domaines économique, social, culturel et technique;
+reconnaissant que l’évolution et la convergence des techniques de l’information et
 de la communication ont une incidence considérable sur la création et l’utilisation
 des œuvres littéraires et artistiques;
-Soulignant l’importance exceptionnelle que revêt la protection au titre du droit
+soulignant l’importance exceptionnelle que revêt la protection au titre du droit
 d’auteur pour l’encouragement de la création littéraire et artistique;
-Reconnaissant la nécessité de maintenir un équilibre entre les droits des auteurs et
+reconnaissant la nécessité de maintenir un équilibre entre les droits des auteurs et
 l’intérêt public général, notamment en matière d’enseignement, de recherche et
 d’accès à l’information, telle qu’elle ressort de la Convention de Berne,
-Sont convenues de ce qui suit:
+sont convenues de ce qui suit:
 Art. 1
 
 Rapports avec la Convention de Berne
@@ -120,9 +120,9 @@ ii.
 
 d’œuvres cinématographiques, et
 
-Droit d’auteur. Tr de l’OMPI
-
 0.231.151
+
+Tr. de l’OMPI
 
 iii. d’œuvres incorporées dans des phonogrammes telles que définies dans la
 législation nationale des Parties contractantes,
@@ -232,12 +232,12 @@ propres à éviter toute atteinte ultérieure.
 
 4
 
-Droit d’auteur. Tr de l’OMPI
+0.231.151
+
+Tr. de l’OMPI
 
 Art. 15
 1. a.
-
-0.231.151
 
 Assemblée
 Les Parties contractantes ont une Assemblée.
@@ -366,11 +366,11 @@ Toute Partie contractante peut dénoncer le présent traité par une notificatio
 laquelle le directeur général a reçu la notification.
 6
 
-Droit d’auteur. Tr de l’OMPI
+0.231.151
+
+Tr. de l’OMPI
 
 Art. 24
-
-0.231.151
 
 Langues du traité
 
@@ -391,6 +391,12 @@ Dépositaire
 Le directeur général de l’OMPI est le dépositaire du présent traité.
 (Suivent les signatures)
 
+7
+
+0.231.151
+
+Droit d’auteur
+
 Déclarations communes
 Concernant l’art. 1, al. 4
 Le droit de reproduction énoncé à l’art. 9 de la Convention de Berne et les exceptions dont il peut être assorti s’appliquent pleinement dans l’environnement numérique, en particulier à l’utilisation des œuvres sous forme numérique. Il est entendu
@@ -406,13 +412,6 @@ aux art. 2, al. 8, art. 2bis, al. 2, et art. 3, 4 et 5 de la Convention de Berne
 Convention de Berne et le présent traité. Enfin, il est entendu que dans les art. 3 à 6
 de la convention les mots «ressortissant à l’un des pays de l’Union» désignent,
 lorsque ces articles sont appliqués au présent traité, en ce qui concerne une organisation intergouvernementale qui est Partie contractante du présent traité, un ressortissant d’un des pays qui est membre de cette organisation.
-
-7
-
-0.231.151
-
-Droit d’auteur
-
 Concernant l’art. 4
 L’étendue de la protection prévue pour les programmes d’ordinateur au titre de
 l’art. 4 du présent traité, compte tenu de l’art. 2, est compatible avec l’art. 2 de la
@@ -425,6 +424,16 @@ l’Accord sur les ADPIC.
 Concernant les art. 6 et 7
 Aux fins de ces articles, les expressions «exemplaires» et «original et exemplaires»,
 dans le contexte du droit de distribution et du droit de location prévus par ces articles, désignent exclusivement les exemplaires fixés qui peuvent être mis en circulation en tant qu’objets tangibles.
+3
+
+8
+
+RS 0.632.20, Annexe 1C
+
+Tr. de l’OMPI
+
+0.231.151
+
 Concernant l’art. 7
 Il est entendu que l’obligation prévue à l’art. 7, al. 1 ne consiste pas à exiger d’une
 Partie contractante qu’elle prévoie un droit exclusif de location commerciale pour
@@ -444,16 +453,6 @@ concevoir de nouvelles exceptions et limitations qui soient appropriées dans
 l’environnement des réseaux numériques.
 Il est aussi entendu que l’art. 10, al. 2 ne réduit ni n’étend le champ d’application des
 limitations et exceptions permises par la Convention de Berne.
-3
-
-8
-
-RS 0.632.20, Annexe 1C
-
-Droit d’auteur. Tr de l’OMPI
-
-0.231.151
-
 Concernant l’art. 12
 Il est entendu que l’expression «atteinte à un droit prévu par le présent traité ou la
 Convention de Berne» vise aussi bien les droits exclusifs que les droits à rémunération.
@@ -469,11 +468,13 @@ jouissance des droits reconnus par le présent traité.
 
 Droit d’auteur
 
-Champ d’application le 10 mars 20104
+Champ d’application le 2 avril 20144
 Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 
 Albanie
 Allemagne
@@ -513,8 +514,6 @@ Ghana
 Grèce
 Guatemala
 Guinée
-Honduras
-Hongrie
 
 6 mai
 14 décembre
@@ -554,8 +553,6 @@ Hongrie
 14 décembre
 4 novembre
 25 février
-20 février
-27 novembre
 
 4
 
@@ -601,8 +598,6 @@ Entrée en vigueur
 2009
 2002 A
 2002 A
-2002 A
-1998
 
 6 août
 14 mars
@@ -642,8 +637,6 @@ Entrée en vigueur
 14 mars
 4 février
 25 mai
-20 mai
-6 mars
 
 2005
 2010
@@ -683,21 +676,24 @@ Entrée en vigueur
 2010
 2003
 2002
-2002
-2002
 
+RO 2008 2503, 2009 2499, 2010 1455, 2014 885.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 0.231.151
 
-Droit d’auteur. Tr de l’OMPI
+Tr. de l’OMPI
 
 Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 
+Honduras
+Hongrie
 Indonésie
 Irlande
 Italie
@@ -713,6 +709,7 @@ Luxembourg
 Macédoine
 Mali
 Malte
+Maroc
 Mexique
 Moldova
 Mongolie
@@ -738,12 +735,9 @@ Serbie
 Singapour
 Slovaquie
 Slovénie
-Suède
-Suisse
-Tadjikistan
-Togo
-Trinité-et-Tobago
 
+20 février
+27 novembre
 5 juin
 14 décembre
 14 décembre
@@ -759,10 +753,11 @@ Trinité-et-Tobago
 4 novembre
 24 janvier
 14 décembre
+20 avril
 18 mai
 13 mars
 25 juillet
-13 mars
+4 décembre
 6 décembre
 20 juin
 17 mars
@@ -784,14 +779,11 @@ Trinité-et-Tobago
 17 janvier
 14 janvier
 19 novembre
-14 décembre
-31 mars
-5 janvier
-21 février
-28 août
 
 Entrée en vigueur
 
+2002 A
+1998
 1997
 2009
 2009
@@ -807,10 +799,11 @@ Entrée en vigueur
 2003 A
 2002 A
 2009 A
+2011 A
 2000
 1998
 2002
-2003 A
+2006 S
 2002 A
 2005 A
 1999
@@ -832,12 +825,9 @@ Entrée en vigueur
 2005 A
 2000
 1999
-2009
-2008
-2009 A
-2003
-2008 A
 
+20 mai
+6 mars
 6 mars
 14 mars
 14 mars
@@ -853,6 +843,7 @@ Entrée en vigueur
 4 février
 24 avril
 14 mars
+20 juillet
 6 mars
 6 mars
 25 octobre
@@ -878,12 +869,9 @@ Entrée en vigueur
 17 avril
 6 mars
 6 mars
-14 mars
-1er juillet
-5 avril
-21 mai
-28 novembre
 
+2002
+2002
 2002
 2010
 2010
@@ -899,6 +887,7 @@ Entrée en vigueur
 2004
 2002
 2010
+2011
 2002
 2002
 2002
@@ -924,11 +913,7 @@ Entrée en vigueur
 2005
 2002
 2002
-2010
-2008
-2009
-2003
-2008
+
 11
 
 0.231.151
@@ -939,12 +924,24 @@ Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 
+Suède
+Suisse
+Tadjikistan
+Togo
+Trinité-et-Tobago
 Turquie
 Ukraine
 Union européenne
 Uruguay
 
+14 décembre
+31 mars
+5 janvier
+21 février
+28 août
 28 août
 29 novembre
 14 décembre
@@ -958,16 +955,31 @@ Le traité ne s’applique pas à Macao.
 
 Entrée en vigueur
 
+2009
+2008
+2009 A
+2003
+2008 A
 2008 A
 2001 A
 2009
 2009
 
+14 mars
+1er juillet
+5 avril
+21 mai
+28 novembre
 28 novembre
 6 mars
 14 mars
 5 juin
 
+2010
+2008
+2009
+2003
+2008
 2008
 2002
 2010
