@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 3 15.05"
 title: "Règlement relatif à la répartition des bénéfices de la Loterie romande"
 lang: "fr"
-version: "2011-10-13"
-source: "https://www.lexfind.ch/tolv/179557/fr"
+version: "2014-04-02"
+source: "https://www.lexfind.ch/tolv/179558/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31833"
 format: "pdf"
 ---
@@ -35,8 +35,8 @@ Art. 1 Constitution
 convention intercantonale.
 2 Le fonds est doté de la personnalité juridique et tient une comptabilité distincte de celle de l'Etat.
 3 Il est exonéré des impôts cantonaux et communaux.
-Art. 2 Surveillance
-Le fonds est soumis à la surveillance du Conseil d'Etat qui en confie l'exercice au département de la solidarité et de l'emploi (ci-après : département).
+Art. 2 (4) Surveillance
+Le fonds est soumis à la surveillance du Conseil d'Etat qui en confie l'exercice au département présidentiel (ci-après : département).
 Art. 3 Gestion
 Le fonds est géré par un organe de répartition des bénéfices de la Loterie romande (ci-après : l'organe de répartition), dont la composition et les attributions sont régies par les articles
 10 à 15 du présent règlement.
@@ -104,12 +104,14 @@ ainsi que dans la protection de la nature et de l'environnement.
 Art. 14A(3) Révocation
 1 Une attribution peut être révoquée, en tout ou partie, lorsque, notamment :
 a) les indications nécessaires au versement du don n'ont pas été communiquées dans un délai de 3 mois suivant la notification d'attribution;
-b) l'institution bénéficiaire n'a pas utilisé le don conformément aux conditions ayant conduit à son attribution;
+b) l'institution bénéficiaire n'a pas utilisé le don conformément aux conditions ayant conduit à son attribution ou n'est pas en mesure de remplir ces conditions; (4)
 c) l'institution bénéficiaire a réalisé un bénéfice dans le cadre de l'exécution de son projet;
 d) le projet faisant l'objet du don a été sensiblement modifié, dans sa nature ou dans son ampleur, sans l'aval explicite de l'organe de répartition;
 e) l'institution bénéficiaire a occulté des éléments importants sur elle‑même ou sur son projet de manière à induire en erreur l'organe de répartition;
 f) l'institution bénéficiaire ne fournit pas dans les délais convenus les documents permettant d'attester l'utilisation conforme du don;
-g) le projet faisant l'objet du don n'a pas été réalisé dans un délai d'au maximum 36 mois suivant la notification d'attribution.
+g) le projet faisant l'objet du don n'a pas été réalisé dans un délai d'au maximum 36 mois suivant la notification d'attribution;
+h) l'institution bénéficiaire ou ses responsables ont commis un acte illicite inconnu du Conseil d'Etat au moment de l'attribution du don, mettant en péril la réalisation du projet ou
+son caractère d'utilité publique.(4)
 2 Le montant ayant fait l'objet de la révocation doit être restitué au fonds.
 Art. 14B(3) Renonciation
 Lorsqu'une institution bénéficiaire renonce en tout ou partie à l'attribution accordée, elle restitue au fonds le montant en cause.
@@ -155,8 +157,13 @@ Entrée en vigueur
 31.08.2010
 13.10.2011
 
+26.03.2014
+
+02.04.2014
+
 Modifications :
 1. n.t. : 11; a. : 12
 2. n.t. : rectification selon 7C/1, B 2 05 (13/f)
 3. n. : (d. : 4/2 >> 4/4) 4/2-3, ( d. : 13/d-h >> 13/f-j) 13/d-e, 14A, 14B, ( d. : 15/2-3 >> 15/3-4) 15/2;
 n.t. : 15/1
+4. n. : 14A/1h; n.t. : 2, 14A/1b
