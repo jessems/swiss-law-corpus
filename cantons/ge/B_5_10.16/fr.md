@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.16"
 title: "Règlement fixant le statut du corps enseignant HES"
 lang: "fr"
-version: "2012-01-25"
-source: "https://www.lexfind.ch/tolv/172511/fr"
+version: "2014-04-02"
+source: "https://www.lexfind.ch/tolv/172513/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31149"
 format: "pdf"
 ---
@@ -359,7 +359,7 @@ l) un congé sans retenue de traitement est accordé pour assister aux séances 
 2 La date du congé coïncide avec l’événement qui le justifie.
 3 L’autorité scolaire est compétente pour fixer, d’entente avec l’intéressé, les modalités du congé.
 Art. 31 Congé maternité et congé parental
-1 En cas de maternité, l’intéressée a droit à un congé pour son accouchement, pour autant qu’elle soit engagée pour une durée supérieure à trois mois.
+1 En cas de maternité, l’intéressée a droit à un congé pour son accouchement, pour autant qu’elle soit engagée pour une durée supérieure à 3 mois.
 2 La durée de ce congé est fixée :
 a) pendant les 6 premiers mois, à 3 semaines. Demeurent réservées les dispositions de la loi fédérale sur les allocations pour perte de gain en cas de service et de maternité, du
 25 septembre 1952, et de la loi instituant une assurance en cas de maternité et d'adoption, du 21 avril 2005;(3)
@@ -370,8 +370,9 @@ jour d’absence.
 5 L’adoption est traitée par analogie avec la maternité pour autant qu’il s’agisse de l’adoption d’enfants qui ne sont pas âgés de plus de 10 ans.
 Congé parental
 
-6 Un congé parental sans traitement de 3 ans au maximum pour l’ensemble de la carrière peut être accordé à la mère ou au père à partir de la fin du congé maternité. D’entente avec
-la hiérarchie, une activité à temps partiel peut être conservée.
+6 Un congé parental sans traitement, de 2 ans au maximum, par enfant, non fractionnable, peut être accordé à la mère après le congé maternité ou au père après le congé paternité. Il
+se termine au plus tard la veille de l'entrée en scolarité de l'enfant. D’entente avec la hiérarchie, une activité à temps partiel peut être conservée. La demande de congé doit être
+présentée 3 mois à l'avance, par la voie hiérarchique, sauf circonstance particulière justifiée.(31)
 7 A l’expiration du congé, la réintégration dans la fonction occupée précédemment est garantie; l’augmentation ordinaire du traitement par le jeu des annuités est garantie de la même
 manière que pour les personnes en activité. (14)
 Art. 31A(15) Congé paternité supplémentaire
@@ -387,8 +388,8 @@ n’excédant pas 2 semaines.
 2 Elle ou il peut, si la bonne marche du service le permet et sur préavis du département, accorder un congé d'une année sans traitement à tout membre du corps professoral nommé
 depuis 1 an au moins, renouvelable deux fois au cours d'une carrière. (12)
 3 Les demandes de congé annuel et les demandes de renouvellement doivent parvenir par la voie de service à la direction générale de la Haute école de Genève avant le 15 mai. (5)
-4 Pendant la durée du congé, l’augmentation ordinaire du traitement par le jeu des annuités de même que la progression du droit aux vacances sont interrompues. Elles reprennent dès
 
+4 Pendant la durée du congé, l’augmentation ordinaire du traitement par le jeu des annuités de même que la progression du droit aux vacances sont interrompues. Elles reprennent dès
 le retour en fonction.(14)
 5 Les bénéficiaires de ce congé sans traitement ne peuvent exercer d'activité rémunérée de nature concurrente sans l'accord de la conseillère ou du conseiller d'Etat chargé du
 département.(12)
@@ -400,8 +401,8 @@ permettant l'octroi de ladite rente peuvent bénéficier d'un congé extraordina
 9 Ce congé sans traitement prend effet à la rentrée scolaire et se termine à la fin du mois durant lequel l'enseignant atteint l'âge requis. Il n'excéde pas la durée comprise entre la
 rentrée scolaire et le 31 décembre de l'année concernée.(24)
 Art. 34 Vacances
-1 Sept semaines de vacances, dont trois semaines consécutives au minimum , sont garanties aux membres du corps enseignant. Elles doivent être prises pendant les périodes de
-suspension des cours.(1)
+1 7 semaines de vacances, dont 3 semaines consécutives au minimum, sont garanties aux membres du corps enseignant. Elles doivent être prises pendant les périodes de suspension
+des cours.(1)
 2 En cas de maladie, d’accident, de maternité ou de service obligatoire ne permettant pas de bénéficier de 7 semaines de vacances, dont 3 semaines de vacances consécutives, les
 jours perdus sont compensés en principe pendant les périodes de suspension des cours.
 3 Lorsque l’activité professionnelle s’étend sur moins d’une année académique, le droit aux vacances est proportionnel à la durée du travail effectué, calculé sur une base annuelle de 7
@@ -510,9 +511,9 @@ d) professeure ou professeur invité HES : classe 25.(1)
 Art. 42 Traitements applicables au corps intermédiaire
 Les traitements applicables au corps intermédiaire sont basés sur l’échelle des traitements selon les classifications suivantes :
 a) adjointe ou adjoint scientifique : classe 19;
+
 b) accompagnatrice ou accompagnateur HEM : classe 17; (13)
 c) assistante ou assistant HES :
-
 Durée des études
 
 classe
@@ -634,8 +635,8 @@ visées à l'article 48, alinéa 1, lettre c. L'intéressé est informé de l'en
 que d'éventuels témoins, sont entendus. Les parties doivent communiquer d'emblée à l'enquêteur tous les moyens de preuve dont elles requièrent l'administration.
 5 Une fois l'enquête achevée, l'intéressé peut s'exprimer par écrit dans les 30 jours qui suivent la communication du rapport. (30)
 6 Le Conseil d'Etat statue à bref délai par lettre motivée.
-7 Les statuts de la caisse de prévoyance sont réservés.
 
+7 Les statuts de la caisse de prévoyance sont réservés.
 Art. 50 Suspension provisoire(9)
 1 Dans l’attente du résultat d’une enquête administrative ou d’une information pénale, le Conseil d’Etat peut, de son propre chef ou à la demande de l’intéressée ou de l’intéressé,
 suspendre provisoirement le membre du corps enseignant auquel une faute, de nature à compromettre la confiance ou l’autorité qu’implique l’exercice de sa fonction, est reprochée.
@@ -714,9 +715,9 @@ Art. 60 Exercice d’un mandat électif
 département.
 2 Cet accord fixe notamment le temps de congé nécessaire et une éventuelle réduction de traitement.
 Art. 61 Dossier administratif
+
 1 Tout membre du corps enseignant peut prendre connaissance de l’ensemble des rapports administratifs le concernant, notamment lorsqu’il demande à être nommé ou fait acte de
 candidature à un autre poste de l’administration.
-
 2 Aucun document ne peut être utilisé contre un membre du corps enseignant sans que celui-ci n’en ait eu connaissance intégralement et qu’un délai suffisant n’ait été fixé pour qu’il
 puisse faire part de son point de vue.
 3 Toutefois, la consultation d’une pièce peut être refusée si l’intérêt public ou des intérêts privés prépondérants l’exigent. Dans ce cas, elle ne peut être utilisée au désavantage du
@@ -749,8 +750,8 @@ Art. 64 Résiliation en temps inopportun
 1 Les articles 336c et 336d du code des obligations sont applicables par analogie, sous réserve de l’alinéa 2.
 2 Après l’accouchement, le délai de protection de la mère est de 20 semaines. Le fait d’être enceinte au moment de l’échéance d’un contrat n’empêche pas le renouvellement de ce
 dernier s’il a été expressément prévu.
-3 Les cas de révocation, selon l'article 130, alinéa 1, lettre c, chiffre 5, de la loi sur l'instruction publique, et de résiliation pour motif fondé, selon l'article 52, alinéa 2, du présent
-règlement, avec effet immédiat, demeurent réservés.(9)
+3 Les cas de révocation, selon l'article 130, alinéa 1, lettre c, chiffre 5, de la loi sur l'instruction publique, du 6 novembre 1940, et de résiliation pour motif fondé, selon l'article 52, alinéa
+2, du présent règlement, avec effet immédiat, demeurent réservés.(9)
 Art. 65 Non-licenciement pour fait syndical
 Nul ne peut être licencié pour fait syndical.
 Art. 66 Certificat
@@ -794,9 +795,9 @@ après son engagement, être soumis à un examen semblable.
 d'aptitude, d'aptitude sous condition ou d'inaptitude à occuper la fonction. Il précise les contre-indications qui justifient son attestation.(2)
 Art. 71(2) Engagement
 Le membre du corps enseignant professoral HES est engagé par la directrice ou le directeur d'école, d'entente avec la direction générale de la Haute Ecole de Genève, conformément
+
 aux conditions-cadres intercantonales.
 Art. 72 Affectation
-
 1 Le membre du corps professoral HES peut être appelé à exercer son activité dans d’autres écoles ou établissements de formation HES en Suisse romande. (2)
 2 Le droit du département de confier à l’intéressé une fonction ou un enseignement, le cas échéant dans un autre type ou niveau d’enseignement que celui pour lequel il a été engagé,
 demeure réservé.
@@ -880,9 +881,9 @@ supprimé, le Conseil d'Etat peut résilier les rapports de service.
 par année passée au service de l'Etat ou de l'établissement, une année entamée comptant comme une année entière. Le nombre de mois d'indemnités versées ne peut excéder le
 nombre de mois restant à courir jusqu'à l'âge légal de retraite du fonctionnaire.
 6 Le délai de résiliation est de 4 mois pour la fin d'un mois.
+
 7 Aucune indemnité n'est due en cas de transfert du fonctionnaire dans une corporation publique genevoise, un établissement public genevois, une fondation de droit public genevoise
 ou toute autre entité qui se réfère, pour son personnel, à la présente loi ou à la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des
-
 établissements publics médicaux (23), du 4 décembre 1997.
 8 Les statuts de la caisse de prévoyance sont réservés.
 
@@ -914,7 +915,7 @@ b) responsable de la coordination de la recherche;
 c) responsable de la coordination de l'enseignement et/ou des formations postgrades.
 2 Le mandat est confié par la conseillère ou le conseiller d’Etat chargé du département, sur proposition de la directrice ou du directeur de l'école qui tient compte du préavis des
 membres du corps professoral concerné.
-3 La durée du mandat est de quatre ans, renouvelable en principe une seule fois.
+3 La durée du mandat est de 4 ans, renouvelable en principe une seule fois.
 4 La rémunération du mandat fait l'objet d'une majoration du traitement dans les limites fixées par le département compte tenu des directives et pratiques de l'Etat de Genève en
 matière de rémunération de prestations complémentaires à la fonction de base. Cette majoration forfaitaire tient compte de la classe de traitement de professeur HES et de l'ampleur de
 la tâche dévolue.
@@ -964,9 +965,9 @@ Art. 89B(1) Autres caractéristiques liées à la fonction
 2 La ou le chargé d'enseignement HES n’est en principe pas remplacé, sauf exception en cas d’absence de longue durée.
 Art. 89C(1) Inscription publique avant engagement
 1 Lorsqu'une fonction permanente de chargée ou de chargé d'enseignement HES est à pourvoir, la direction générale de la Haute école de Genève ouvre une inscription publique qui
+
 doit permettre aux candidates et candidats de prendre connaissance du cahier des charges, du classement dans l'échelle des traitements et de toutes conditions d'accès à la
 fonction. (13)
-
 2 Lors de toute inscription, l’autorité d’engagement peut cependant pressentir la candidature d’une personne qu’elle estime avoir la qualification requise pour occuper le poste. A
 qualification égale, le sexe sous-représenté a la préférence.
 
@@ -1047,7 +1048,6 @@ Art. 99 Autres caractéristiques liées à la fonction
 4 Un congé maternité ou le congé parental d’une année au maximum peut, le cas échéant, être déduit de la durée maximale du mandat.
 
 Chapitre IV(13) Accompagnatrice ou accompagnateur HEM
-
 Art. 99A(13) Responsabilités
 1 L'accompagnatrice ou l'accompagnateur HEM est un diplômé HEM, engagé pour contribuer aux missions HES et aux activités administratives qui en découlent, sous la direction d'un
 ou plusieurs membres du corps professoral.
@@ -1121,9 +1121,9 @@ de recours, ainsi que de toute mesure que l’expérience ou les circonstances r
 a) veiller à la diffusion de toute information concernant les écoles HES, d’une part, et les associations professionnelles, d’autre part;
 b) favoriser l'échange de l’information entre les directions d’enseignement, d'école, ainsi qu’entre celles-ci et les administrations fédérales, régionales et cantonales; (1)
 c) examiner les problèmes généraux relatifs à la formation et au perfectionnement professionnels;
+
 d) faire toute remarque, critique ou suggestion propres à atteindre les buts assignés à l’organisation des écoles ou des sites HES; (1)
 e) s’assurer que les conditions et les procédures d’engagement, de nomination, d’affectation et de mise au concours présentent toute garantie d’objectivité;
-
 f) veiller au respect des autres dispositions relatives au statut des membres du corps enseignant HES;
 g) se prononcer sur les problèmes du cahier des charges général des membres du corps enseignant HES;
 h) se préoccuper de la salubrité, de l’hygiène des locaux et de la prévention des accidents en relation avec la commission de coordination pour la prévention des risques
@@ -1248,6 +1248,7 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 28. n. : 27A
 29. n. : 57
 30. n.t. : 49/2, 49/5
+31. n.t. : 31/6
 
 22.10.2003 30.10.2003
 
@@ -1282,6 +1283,7 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 14.12.2011
 21.12.2011
 18.01.2012
+26.03.2014
 
 01.01.2009
 09.04.2009
@@ -1300,3 +1302,4 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 17.12.2011
 29.12.2011
 25.01.2012
+02.04.2014
