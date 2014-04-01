@@ -4,8 +4,8 @@ sr: "0.232.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2284_2284_2284"
 title: "Markenrechtsvertrag vom 27. Oktober 1994 (mit Ausführungsordnung)"
 lang: "de"
-version: "2012-03-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2284_2284_2284/20120305/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2284_2284_2284-20120305-de-pdf-a.pdf"
+version: "2014-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2284_2284_2284/20140402/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2284_2284_2284-20140402-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Von der Bundesversammlung genehmigt am 1. Oktober 19962
 Schweizerische Ratifikationsurkunde hinterlegt am 1. Februar 1997
 In Kraft getreten für die Schweiz am 1. Mai 1997
 
-(Stand am 5. März 2012)
+(Stand am 2. April 2014)
 
 Verzeichnis der Artikel
 Artikel
@@ -1243,6 +1243,7 @@ Der Generaldirektor ist Verwahrer dieses Vertrags.
 Gewerblicher Rechtsschutz
 
 Ausführungsordnung zum Markenrechtsvertrag
+
 Verzeichnis der Regeln
 Regel 1: Abkürzungen
 Regel 2: Angabe von Namen und Anschriften
@@ -1591,21 +1592,15 @@ Anschrift (einschliesslich Postleitzahl und Land):
 Telefonnummer(n):
 (mit Vorwahl)
 
-Telefaxnummer(n):
-(mit Vorwahl)
-
-(Formblatt Nr. 1, Seite 2)
-2.4
-
-Staatsangehörigkeit (Staat):
-Wohnsitz (Staat):
-
 5
 6
 7
 8
 
 30
+
+Telefaxnummer(n):
+(mit Vorwahl)
 
 Hier kann das der vorliegenden Anmeldung vom Anmelder zugewiesene Aktenzeichen
 und/oder das vom Vertreter zugewiesene Aktenzeichen angegeben werden.
@@ -1620,7 +1615,13 @@ oder die vom Anmelder üblicherweise benutzten Namen.
 
 Markenrechtsvertrag
 
+(Formblatt Nr. 1, Seite 2)
+2.4
+
+Staatsangehörigkeit (Staat):
+Wohnsitz (Staat):
 Niederlassung (Staat):9
+
 2.5
 
 Handelt es sich bei dem Anmelder um eine juristische Person, so sind
@@ -1682,8 +1683,6 @@ Laufende Nummer: _________ 11
 
  Eine Vollmacht ist nicht erforderlich.
 
-(Formblatt Nr. 1, Seite 3)
-
 9
 10
 
@@ -1702,6 +1701,9 @@ Vertreter noch nicht bekannt ist.
 
 0.232.112.1
 
+Gewerblicher Rechtsschutz
+
+(Formblatt Nr. 1, Seite 3)
 4.
 
 Zustellungsanschrift12
@@ -1709,10 +1711,8 @@ Zustellungsanschrift12
 5.
 
 Beanspruchung einer Priorität
-
-Gewerblicher Rechtsschutz
-
  Der Anmelder beansprucht hiermit folgende Priorität:
+
 5.1
 
 Land (Amt) der Erstanmeldung:13
@@ -1757,8 +1757,6 @@ auf einem Zusatzblatt anzugeben, und für jede von ihnen sind die unter
 den Nummern 5.1, 5.2, 5.3, 5.4 und 5.5 genannten Angaben und die
 jeweiligen Waren und/oder Dienstleistungen anzugeben.
 
-(Formblatt Nr. 1, Seite 4)
-
 12
 
 13
@@ -1784,9 +1782,10 @@ Original bestätigt.
 
 Markenrechtsvertrag
 
-6.
-
 0.232.112.1
+
+(Formblatt Nr. 1, Seite 4)
+6.
 
 Eintragung(en) im Ursprungsland (bei der Ursprungsbehörde)15
  Die Bestätigung(en) über die Eintragung im Ursprungsland (bei der
@@ -1804,29 +1803,10 @@ Einzelheiten auf einem Zusatzblatt anzugeben.
 
 Wiedergabe der Marke
 (8 cm  8 cm)
-
-8.1
-
-15
-
-16
-
  Der Anmelder wünscht, dass das Amt die Marke in den von dem Amt
 benutzten üblichen Schriftzeichen einträgt und veröffentlicht.16
 
-Diese Nummer ist auszufüllen, wenn der Anmelder bei Einreichung der Anmeldung
-Nachweise nach Artikel 6quinquies A(1) der Pariser Verbandsübereinkunft vorlegen
-möchte.
-Dieser Wunsch ist unzulässig bei Marken, die bildliche Elemente enthalten oder aus
-solchen bestehen. Enthalten die Marken nach Auffassung des Amtes solche Elemente, so
-lässt das Amt den Wunsch des Anmelders unberücksichtigt und trägt die Marke so ein
-und veröffentlicht sie, wie sie in dem Quadrat dargestellt ist.
-
-33
-
-0.232.112.1
-
-Gewerblicher Rechtsschutz
+8.1
 
 (Formblatt Nr. 1, Seite 5)
 8.2
@@ -1861,7 +1841,35 @@ _____ 19 Wiedergabe(n) der Marke in Farbe ist (sind) beigefügt.
 Transliteration der Marke
 Die Marke oder ein Teil der Marke ist wie folgt transliteriert:
 
+15
+
+16
+
+17
+
+18
+19
+
+Diese Nummer ist auszufüllen, wenn der Anmelder bei Einreichung der Anmeldung
+Nachweise nach Artikel 6quinquies A(1) der Pariser Verbandsübereinkunft vorlegen
+möchte.
+Dieser Wunsch ist unzulässig bei Marken, die bildliche Elemente enthalten oder aus
+solchen bestehen. Enthalten die Marken nach Auffassung des Amtes solche Elemente, so
+lässt das Amt den Wunsch des Anmelders unberücksichtigt und trägt die Marke so ein
+und veröffentlicht sie, wie sie in dem Quadrat dargestellt ist.
+Sind die verschiedenen Ansichten der Marke nicht in dem unter Nummer 8 vorgesehenen
+Quadrat enthalten, sondern beigefügt, so ist dieses Kästchen anzukreuzen und die Anzahl
+der verschiedenen Ansichten anzugeben.
+Anzahl der Wiedergaben in Schwarzweiss und/oder in Farbe.
+Anzahl der Wiedergaben in Schwarzweiss und/oder in Farbe.
+
+33
+
+0.232.112.1
+
 10.
+
+Gewerblicher Rechtsschutz
 
 Übersetzung der Marke
 Die Marke oder ein Teil der Marke ist wie folgt übersetzt:
@@ -1874,19 +1882,10 @@ Namen der Waren und/oder Dienstleistungen:20
 in diesem Fall sind die Namen der Waren und/oder Dienstleistungen
 auf einem Zusatzblatt anzugeben.
 
-17
-
-18
-19
 20
 
 34
 
-Sind die verschiedenen Ansichten der Marke nicht in dem unter Nummer 8 vorgesehenen
-Quadrat enthalten, sondern beigefügt, so ist dieses Kästchen anzukreuzen und die Anzahl
-der verschiedenen Ansichten anzugeben.
-Anzahl der Wiedergaben in Schwarzweiss und/oder in Farbe.
-Anzahl der Wiedergaben in Schwarzweiss und/oder in Farbe.
 Gehören die Waren und/oder Dienstleistungen zu mehr als einer Klasse der Nizzaer
 Klassifikation, so müssen sie nach den Klassen dieser Klassifikation in Gruppen
 zusammengefasst werden. Die Nummer jeder Klasse muss angegeben werden, und die
@@ -2088,7 +2087,8 @@ Ist eine Anmeldenummer für eine Anmeldung noch nicht erteilt worden oder ist si
 Anmelder oder seinem Vertreter nicht bekannt, so kann die Anmeldung durch folgendes
 bezeichnet werden:
 i)
-durch Angabe der gegebenenfalls vom Amt vergebenen vorläufigen Anmeldenummer,
+durch Angabe der gegebenenfalls vom Amt vergebenen vorläufigen
+Anmeldenummer,
 ii) durch Vorlage einer Kopie der Anmeldung oder
 iii) durch Vorlage einer Wiedergabe der Marke unter Angabe des Datums des Tages,
 an dem nach bestem Wissen des Anmelders oder seines Vertreters die Anmeldung
@@ -2141,9 +2141,9 @@ Zusatzblätter und Beiblätter
 
 38
 
-Markenrechtsvertrag
-
 0.232.112.1
+
+Markenrechtsvertrag
 
 Muster des Internationalen Formblatts Nr. 3
 
@@ -2242,7 +2242,8 @@ Ist eine Anmeldenummer für eine Anmeldung noch nicht erteilt worden oder ist si
 Anmelder oder seinem Vertreter nicht bekannt, so kann die Anmeldung durch folgendes
 bezeichnet werden:
 i)
-durch Angabe der gegebenenfalls vom Amt vergebenen vorläufigen Anmeldenummer,
+durch Angabe der gegebenenfalls vom Amt vergebenen vorläufigen
+Anmeldenummer,
 ii) durch Vorlage einer Kopie der Anmeldung oder
 iii) durch Vorlage einer Wiedergabe der Marke unter Angabe des Datums des Tages,
 an dem nach bestem Wissen des Anmelders oder seines Vertreters die Anmeldung
@@ -2367,9 +2368,9 @@ Zusatzblätter und Beiblätter
 
 42
 
-Markenrechtsvertrag
-
 0.232.112.1
+
+Markenrechtsvertrag
 
 Muster des Internationalen Formblatts Nr. 4
 
@@ -2466,7 +2467,8 @@ Ist eine Anmeldenummer für eine Anmeldung noch nicht erteilt worden oder ist si
 Anmelder oder seinem Vertreter nicht bekannt, so kann die Anmeldung durch folgendes
 bezeichnet werden:
 i)
-durch Angabe der gegebenenfalls vom Amt vergebenen vorläufigen Anmeldenummer,
+durch Angabe der gegebenenfalls vom Amt vergebenen vorläufigen
+Anmeldenummer,
 ii) durch Vorlage einer Kopie der Anmeldung oder
 iii) durch Vorlage einer Wiedergabe der Marke unter Angabe des Datums des Tages,
 an dem nach bestem Wissen des Anmelders oder seines Vertreters die Anmeldung
@@ -2864,7 +2866,8 @@ Ist eine Anmeldenummer für eine Anmeldung noch nicht erteilt worden oder ist si
 Übertragenden oder seinem Vertreter nicht bekannt, so kann die Anmeldung durch
 folgendes bezeichnet werden:
 i)
-durch Angabe der gegebenenfalls vom Amt vergebenen vorläufigen Anmeldenummer,
+durch Angabe der gegebenenfalls vom Amt vergebenen vorläufigen
+Anmeldenummer,
 ii) durch Vorlage einer Kopie der Anmeldung oder
 iii) durch Vorlage einer Wiedergabe der Marke unter Angabe des Datums des Tages,
 an dem nach bestem Wissen des Anmelders oder seines Vertreters die Anmeldung
@@ -3094,7 +3097,8 @@ Ist eine Anmeldenummer für eine Anmeldung noch nicht erteilt worden oder ist si
 Übertragenden oder seinem Vertreter nicht bekannt, so kann die Anmeldung durch
 folgendes bezeichnet werden:
 i)
-durch Angabe der gegebenenfalls vom Amt vergebenen vorläufigen Anmeldenummer,
+durch Angabe der gegebenenfalls vom Amt vergebenen vorläufigen
+Anmeldenummer,
 ii) durch Vorlage einer Kopie der Anmeldung oder
 iii) durch Vorlage einer Wiedergabe der Marke unter Angabe des Datums des Tages,
 an dem nach bestem Wissen des Anmelders oder seines Vertreters die Anmeldung
@@ -3295,7 +3299,6 @@ Anlage des Formblatts Nr. 6
 Zusätzliche Angaben zu einem Schriftstück über den
 Rechtsübergang (Nummer 6)
 A. Rechtsübergang des Firmenwerts (Goodwill) oder des Geschäfts
-
 a)
 
  Dieses Kästchen ist anzukreuzen, wenn der Rechtsübergang des
@@ -3467,7 +3470,8 @@ Ist eine Anmeldenummer für eine Anmeldung noch nicht erteilt worden oder ist si
 Anmelder oder seinem Vertreter nicht bekannt, so kann die Anmeldung durch folgendes
 bezeichnet werden:
 i)
-durch Angabe der gegebenenfalls vom Amt vergebenen vorläufigen Anmeldenummer,
+durch Angabe der gegebenenfalls vom Amt vergebenen vorläufigen
+Anmeldenummer,
 ii) durch Vorlage einer Kopie der Anmeldung oder
 iii) durch Vorlage einer Wiedergabe der Marke unter Angabe des Datums des Tages,
 an dem nach bestem Wissen des Anmelders oder seines Vertreters die Anmeldung
@@ -3853,17 +3857,19 @@ die Gesamtzahl dieser Blätter ist anzugeben:
 
 Gewerblicher Rechtsschutz
 
-Geltungsbereich am 5. März 201268
+Geltungsbereich am 2. April 201468
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
 Ägypten
 Australien
 Bahrain
+Belgien
 Bosnien und Herzegowina
 Chile
 Costa Rica
@@ -3886,25 +3892,26 @@ Kroatien
 Lettland
 Liechtenstein
 Litauen
+Luxemburg
 Marokko
 Moldau
 Monaco
 Montenegro
 Nicaragua
+Niederlande
 Oman
+Panama
 Peru
 Rumänien
 Russland
-Schweiz
-Serbien
-Slowakei
-Slowenien
 
 7. Juli
 1999 B
 21. Oktober
 1997 B
 18. Dezember 2006 B
+28. Juni
+2004
 22. September 2006
 5. Mai
 2011 B
@@ -3943,31 +3950,27 @@ Slowenien
 17. Dezember 1997
 27. Januar
 1998
+11. Mai
+2012
 6. April
 2009
 19. Dezember 1995
 27. Juni
 1996
-15. Juni
-1998 B
+4. Dezember 2006 N
 22. Juni
 2009 B
+19. September 1996
 16. Juli
 2007 B
+7. Juni
+2012 B
 6. August
 2009 B
 28. April
 1998 B
 11. Februar
 1998
-1. Februar
-1997
-15. Juni
-1998 B
-9. April
-1997
-26. Februar
-2002
 
 7. Oktober
 1999
@@ -3975,6 +3978,8 @@ Slowenien
 1998
 18. März
 2007
+11. August
+2012
 22. Dezember 2006
 5. August
 2011
@@ -4012,6 +4017,8 @@ Slowenien
 1998
 27. April
 1998
+11. August
+2012
 6. Juli
 2009
 1. August
@@ -4020,26 +4027,22 @@ Slowenien
 3. Juni
 2006
 22. September 2009
+11. August
+2012
 16. Oktober
 2007
+7. September 2012
 6. November 2009
 28. Juli
 1998
 11. Mai
 1998
-1. Mai
-1997
-15. September 1998
-9. Juli
-1997
-26. Mai
-2002
 
 68
 
 68
 
-AS 1997 2349, 2004 1131, 2006 4431, 2007 4671, 2009 5125 und 2012 1493.
+AS 1997 2284, 2004 1131, 2006 4431, 2007 4671, 2009 5125, 2012 1493 und 2014 889.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -4051,9 +4054,14 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Schweiz
+Serbien
+Slowakei
+Slowenien
 Spanien*
 Sri Lanka*
 Trinidad und Tobago
@@ -4067,6 +4075,14 @@ Vereinigtes Königreich
 Insel Man
 Zypern
 
+1. Februar
+1997
+15. Juni
+1998 B
+9. April
+1997
+26. Februar
+2002
 17. Dezember 1998
 6. März
 1996 B
@@ -4091,6 +4107,13 @@ Zypern
 17. Januar
 1997
 
+1. Mai
+1997
+15. September 1998
+9. Juli
+1997
+26. Mai
+2002
 17. März
 1999
 1. August
