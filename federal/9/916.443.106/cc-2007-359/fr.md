@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2014-03-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140326/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140326-fr-pdf-a.pdf"
+version: "2014-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140404/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140404-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 26 mars 2014)
+du 16 mai 2007 (Etat le 4 avril 2014)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -155,7 +155,7 @@ sécurité alimentaire et des affaires vétérinaires), en vigueur depuis le 1er
 Nouvelle teneur selon le ch. I de l’O du DFI du 13 fév. 2012, en vigueur depuis le
 1er mars 2012 (RO 2012 807).
 
-O sur les contrôles OITE
+Contrôles OITE. O
 
 916.443.106
 
@@ -180,7 +180,6 @@ Art. 6
 
 Modification du droit en vigueur
 
-Les ordonnances ci-dessous sont modifiées comme suit:
 …18
 Art. 719
 Art. 8
@@ -267,28 +266,28 @@ décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49;
 
 Nouvelle teneur selon le ch. I al. 1 de l’O de l’OSAV du 9 nov. 2010 (RO 2010 5097).
 Mise à jour selon le ch. I des O de l’OSAV du 29 déc. 2011 (RO 2012 375), du
-16 janv. 2012 (RO 2012 461), le ch. II de l’O du DFI du 13 fév. 2012 (RO 2012 807), le
-ch. I des O de l’OSAV du 29 mars 2012 (RO 2012 1607), du 16 mai 2012
+16 janv. 2012 (RO 2012 461), le ch. II de l’O du DFI du 13 fév. 2012 (RO 2012 807),
+le ch. I des O de l’OSAV du 29 mars 2012 (RO 2012 1607), du 16 mai 2012
 (RO 2012 2857), du 11 juin 2012 (RO 2012 3469), des 16 et 29 nov. 2012
 (RO 2012 6439 6883), du 28 fév. 2013 (RO 2013 801), du 26 mars 2013 (RO 2013 1061),
-du 5 juin 2013 (RO 2013 1755), du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013
-(RO 2013 2343), du 6 août 2013 (RO 2013 2487), du 14 août 2013 (RO 2013 2697), du
-21 août 2013 (RO 2013 2783), du 30 sept. 2013 (RO 2013 3265), du 6 nov. 2013
-(RO 2013 4005), du 11 nov. 2013 (RO 2013 4089), du 13 nov. 2013 (RO 2013 4093), du
-11 déc. 2013 (RO 2013 5345), du 7 janv. 2014 (RO 2014 203), du 24 janv. 2014
-(RO 2014 391), du 18 fév. 2014 (RO 2014 509), du 4 mars 2014 (RO 2014 567) et du
-13 mars 2014, en vigueur depuis le 26 mars 2014 (RO 2014 705).
+du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013 (RO 2013 2343), du 6 août 2013
+(RO 2013 2487), du 14 août 2013 (RO 2013 2697), du 30 sept. 2013 (RO 2013 3265),
+du 6 nov. 2013 (RO 2013 4005), du 11 nov. 2013 (RO 2013 4089), du 13 nov. 2013
+(RO 2013 4093), du 11 déc. 2013 (RO 2013 5345), du 7 janv. 2014 (RO 2014 203),
+du 24 janv. 2014 (RO 2014 391), du 18 fév. 2014 (RO 2014 509), du 4 mars 2014
+(RO 2014 567), du 13 mars 2014 (RO 2014 705) et du 2 avril 2014, en vigueur depuis le
+4 avril 2014 (RO 2014 873).
 
 916.443.106
 
-O sur les contrôles OITE
+Contrôles OITE. O
 
 Catégorie
 
 Texte législatif de l’UE
 
 modifiée en dernier lieu par la décision d’exécution
-2013/436/UE, JO L 220 du 17.8.2013, p. 46.
+2014/175/UE, JO L 95 du 29.3.2014, p. 31.
 Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des États membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
@@ -311,7 +310,7 @@ les importations d’équidés vivants et de sperme, d’ovules
 et d’embryons de l’espèce équine, et modifiant les décisions
 93/195/CEE et 94/63/CE, JO L 73 du 11.3.2004, p. 1;
 modifiée en dernier lieu par la décision d’exécution
-2014/86/UE, JO L 45 du 15.2.2014, p. 24.
+2014/127/UE, JO L 70 du 11.3.2014, p. 28.
 
 4. volailles; poussins d’un
 jour; œufs à couver; œufs
@@ -446,7 +445,7 @@ JO L 305 du 22.11.2003, p. 17;
 
 916.443.106
 
-O sur les contrôles OITE
+Contrôles OITE. O
 
 Catégorie
 
@@ -567,7 +566,7 @@ version du JO L 343 du 23.12.2011, p. 65.
 
 916.443.106
 
-O sur les contrôles OITE
+Contrôles OITE. O
 
 2. Entreprises de pays tiers autorisées
 Catégorie
@@ -695,7 +694,7 @@ p. 94.
 
 916.443.106
 
-O sur les contrôles OITE
+Contrôles OITE. O
 
 3. Liste de la législation de l’UE concernant les certificats vétérinaires
 officiels
@@ -855,7 +854,7 @@ porcine en provenance du Canada et modifiant la décision
 
 916.443.106
 
-O sur les contrôles OITE
+Contrôles OITE. O
 
 Catégorie
 
@@ -959,10 +958,10 @@ Décision 2007/777/CE de la Commission du
 29 novembre 2007 établissant les conditions sanitaires et
 de police sanitaire ainsi que les modèles de certificats pour
 l’importation de certains produits à base de viande et
-d’estomacs, vessies et boyaux traités destinés à la consommation humaine en provenance de pays tiers et abrogeant la
-décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49;
+d’estomacs, vessies et boyaux traités destinés à la consommation humaine en provenance de pays tiers et abrogeant
+la décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49;
 modifiée en dernier lieu par la décision d’exécution
-2013/436/UE, JO L 220 du 17.8.2013, p. 46.
+2014/175/UE, JO L 95 du 29.3.2014, p. 31.
 
 17. préparations de viandes
 
@@ -1019,7 +1018,7 @@ spongiformes transmissibles, JO L 147 du 31.5.2001, p. 1;
 
 916.443.106
 
-O sur les contrôles OITE
+Contrôles OITE. O
 
 Catégorie
 
@@ -1170,7 +1169,7 @@ règlement (CE) no 1162/2009, JO L 12 du 14.1.2012, p. 1;
 
 916.443.106
 
-O sur les contrôles OITE
+Contrôles OITE. O
 
 Catégorie
 
@@ -1211,15 +1210,12 @@ Décision 2002/994/CE de la Commission du
 JO L 348 du 21.12.2002, p. 154;
 modifiée en dernier lieu par la décision d’exécution
 2012/482/UE, JO L 226 du 22.8.2012, p. 5.
-Règlement d’exécution (UE) no 996/2012 de la Commission
-du 26 octobre 2012 imposant des conditions particulières à
+Règlement d’exécution (UE) no 322/2014 de la Commission du
+28 mars 2014 imposant des conditions particulières à
 l’importation de denrées alimentaires et d’aliments pour
-animaux originaires ou en provenance du Japon à la suite de
-l’accident survenu à la centrale nucléaire de Fukushima, et
-abrogeant le règlement d’exécution (UE) no 284/2012,
-JO L 299 du 27.10.2012, p. 31;
-modifié en dernier lieu par le règlement d’exécution
-(UE) no 495/2013, JO L 143 du 30.5.2013, p. 3.
+animaux originaires ou en provenance du Japon à la suite
+de l’accident survenu à la centrale nucléaire de Fukushima,
+JO L 95 du 29.3.2014, p. 1.
 
 2. viandes fraîches de
 volaille, de ratites et de
@@ -1302,7 +1298,7 @@ du 18.11.2008, p. 9;
 
 916.443.106
 
-O sur les contrôles OITE
+Contrôles OITE. O
 
 Catégorie
 
@@ -1400,7 +1396,7 @@ Abrogée par le ch. II de l’O du DFI du 31 oct. 2008, avec effet au 1er janv. 
 
 916.443.106
 
-O sur les contrôles OITE
+Contrôles OITE. O
 
 Annexe 322
 (art. 5a)
@@ -1506,7 +1502,7 @@ jusqu’au
 
 916.443.106
 
-O sur les contrôles OITE
+Contrôles OITE. O
 
 Annexe 424
 (art. 5b)
@@ -1752,7 +1748,7 @@ capsules en gélatine vides;
 
 916.443.106
 
-O sur les contrôles OITE
+Contrôles OITE. O
 
 g.
 

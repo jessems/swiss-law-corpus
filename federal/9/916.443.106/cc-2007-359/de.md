@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2014-03-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140326/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140326-de-pdf-a.pdf"
+version: "2014-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140404/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140404-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 26. März 2014)
+vom 16. Mai 2007 (Stand am 4. April 2014)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -217,7 +217,8 @@ Bienen und Hummeln
 
 Verordnung (EU) Nr. 206/2010 der Kommission vom
 12. März 2010 zur Erstellung von Listen der Drittländer,
-Gebiete und Teile davon, aus denen das Verbringen bestimmter Tiere und bestimmten frischen Fleisches in die Europäische
+Gebiete und Teile davon, aus denen das Verbringen bestimmter
+Tiere und bestimmten frischen Fleisches in die Europäische
 Union zulässig ist, und zur Festlegung der diesbezüglichen
 Veterinärbescheinigungen, ABl. L 73 vom 20.3.2010, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
@@ -256,14 +257,14 @@ Bereinigt gemäss Ziff. I der V des BLV vom 29. Dez. 2011 (AS 2012 375), vom 16.
 V des BLV vom 29. März 2012 (AS 2012 1607), vom 16. Mai 2012 (AS 2012 2857),
 vom 11. Juni 2012 (AS 2012 3469), vom 16. Nov. 2012 (AS 2012 6439), vom 29. Nov.
 2012 (AS 2012 6883), vom 28. Febr. 2013 (AS 2013 801), vom 26. März 2013 (AS 2013
-1061), vom 5. Juni 2013 (AS 2013 1755), vom 26. Juni 2013 (AS 2013 2129), vom 15.
-Juli 2013 (AS 2013 2343), vom 6. Aug. 2013 (AS 2013 2487), vom 14. Aug. 2013 (AS
-2013 2697), vom 21. Aug. 2013 (AS 2013 2783), vom 19. Sept. 2013 (AS 2013 3249),
-vom 30. Sept. 2013 (AS 2013 3265), vom 6. Nov. 2013 (AS 2013 4005), vom 11. Nov.
-2013 (AS 2013 4089), vom 13. Nov. 2013 (AS 2013 4093), vom 11. Dez. 2013 (AS 2013
-5345), vom 7. Jan. 2014 (AS 2014 203), vom 24. Jan. 2014 (AS 2014 391), vom 18. Febr.
-2014 (AS 2014 509), vom 4. März 2014 (AS 2014 567) und vom 13. März 2014, in Kraft
-seit 26. März 2014 (AS 2014 705).
+1061), vom 26. Juni 2013 (AS 2013 2129), vom 15. Juli 2013 (AS 2013 2343), vom 6.
+Aug. 2013 (AS 2013 2487), vom 14. Aug. 2013 (AS 2013 2697), vom 19. Sept. 2013 (AS
+2013 3249), vom 30. Sept. 2013 (AS 2013 3265), vom 6. Nov. 2013 (AS 2013 4005),
+vom 11. Nov. 2013 (AS 2013 4089), vom 13. Nov. 2013 (AS 2013 4093), vom 11. Dez.
+2013 (AS 2013 5345), vom 7. Jan. 2014 (AS 2014 203), vom 24. Jan. 2014 (AS 2014
+391), vom 18. Febr. 2014 (AS 2014 509), vom 4. März 2014 (AS 2014 567), vom 13.
+März 2014 (AS 2014 705) und vom 2. April 2014, in Kraft seit 4. April 2014 (AS 2014
+873).
 
 916.443.106
 
@@ -273,8 +274,8 @@ Kategorie
 
 EU-Erlass
 
-zuletzt geändert durch Durchführungsbeschluss 2013/436/EU,
-ABl. L 220 vom 17.8.2013, S. 46.
+zuletzt geändert durch Durchführungsbeschluss 2014/175/EU,
+ABl. L 95 vom 29.3.2014, S. 31.
 Entscheidung 2007/453/EG der Kommission vom
 29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem BSERisiko, ABl. L 172 vom 30.6.2007, S. 84;
 zuletzt geändert durch Durchführungsbeschluss 2013/429/EU,
@@ -295,8 +296,8 @@ Einfuhr von lebenden Equiden sowie von Equidensperma,
 -eizellen und -embryonen zulassen, und zur Änderung der
 Entscheidungen 93/195/EWG und 94/63/EG, ABl. L 73 vom
 11.3.2004, S. 1;
-zuletzt geändert durch Durchführungsbeschluss 2014/86/EU,
-ABl. L 45 vom 15.2.2014, S. 24.
+zuletzt geändert durch Durchführungsbeschluss 2014/127/EU,
+ABl. L 70 vom 11.3.2014, S. 28.
 
 4. Geflügel; Eintagsküken;
 Bruteier; spezifiziert
@@ -933,8 +934,8 @@ EU-Erlass
 
 Drittländern sowie zur Aufhebung der Entscheidung
 2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49;
-zuletzt geändert durch Durchführungsbeschluss 2013/436/EU,
-ABl. L 220 vom 17.8.2013, S. 46.
+zuletzt geändert durch Durchführungsbeschluss 2014/175/EU,
+ABl. L 95 vom 29.3.2014, S. 31.
 17. Fleischzubereitungen
 
 Entscheidung 2000/572/EG der Kommission vom
@@ -1168,13 +1169,10 @@ China eingeführte Erzeugnisse tierischen Ursprungs,
 ABl. L 348 vom 21.12.2002, S. 154;
 zuletzt geändert durch Durchführungsbeschluss 2012/482/EU,
 ABl. L 226 vom 22.8.2012, S. 5.
-Durchführungsverordnung (EU) Nr. 996/2012 der Kommission
-vom 26. Oktober 2012 mit besonderen Bedingungen für die
+Durchführungsverordnung (EU) Nr. 322/2014 der Kommission
+vom 28. März 2014 zum Erlass von Sondervorschriften für die
 Einfuhr von Lebens- und Futtermitteln, deren Ursprung oder
-Herkunft Japan ist, nach dem Unfall im Kernkraftwerk Fukushima und zur Aufhebung der Durchführungsverordnung (EU)
-Nr. 284/2012, ABl. L 299 vom 27.10.2012, S. 31;
-zuletzt geändert durch Durchführungsverordnung
-(EU) Nr. 495/2013, ABl. L 143 vom 30.5.2013, S. 3.
+Herkunft Japan ist, nach dem Unfall im Kernkraftwerk Fukushima , ABl. L 95 vom 29.3.2014, S. 1.
 
 2. Frisches Fleisch von
 Geflügel, Laufvögeln,
