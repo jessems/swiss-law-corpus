@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2014-03-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140326/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140326-it-pdf-a.pdf"
+version: "2014-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140404/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140404-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 26 marzo 2014)
+del 16 maggio 2007 (Stato 4 aprile 2014)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -151,7 +151,7 @@ Nuovo testo giusta il n. I dell’O del DFI del 13 feb. 2012, in vigore dal 1° 
 GU L 116 del 4.5.2007, pag. 9; modificata in ultimo dalla decisione di esecuzione
 2012/31/UE, GU L 21 del 24.1.2012, pag. 1.
 
-O sui controlli OITE
+Controlli OITE. O
 
 Art. 5a16
 
@@ -262,24 +262,24 @@ Aggiornato dai n. I delle O dell’USAV del 29 dic. 2011 (RU 2012 375), del 16 g
 (RU 2012 461), dal n. II dell’O del DFI del 13 feb. 2012 (RU 2012 807), dai n. I delle O
 dell’USAV del 29 mar. 2012 (RU 2012 1607), del 16 mag. 2012 (RU 2012 2857), dell’11
 giu. 2012 (RU 2012 3469), del 16 nov. 2012 (RU 2012 6439), del 28 feb. 2013 (RU 2013
-801), del 26 mar. 2013 (RU 2013 1061), del 5 giu. 2013 (RU 2013 1755), del 26 giu.
-2013 (RU 2013 2129), del 6 ago. 2013 (RU 2013 2487), del 14 ago. 2013 (RU 2013
-2697), del 21 ago. 2013 (RU 2013 2783), del 30 set. 2013 (RU 2013 3265), del 6 nov.
-2013 (RU 2013 4005), dell’11 nov. 2013 (RU 2013 4089), del 13 nov. 2013 (RU 2013
-4093), dell’11 dic. 2013 (RU 2013 5345), del 7 gen. 2014 (RU 2014 203), del 24 gen.
-2014 (RU 2014 391), del 18 feb. 2014 (RU 2014 509), del 4 mar. 2014 (RU 2014 567) e
-del 13 mar. 2014, in vigore dal 26 mar. 2014 (RU 2014 705).
+801), del 26 mar. 2013 (RU 2013 1061), del 26 giu. 2013 (RU 2013 2129), del 6 ago.
+2013 (RU 2013 2487), del 14 ago. 2013 (RU 2013 2697), del 30 set. 2013 (RU 2013
+3265), del 6 nov. 2013 (RU 2013 4005), dell’11 nov. 2013 (RU 2013 4089), del 13 nov.
+2013 (RU 2013 4093), dell’11 dic. 2013 (RU 2013 5345), del 7 gen. 2014 (RU 2014 203),
+del 24 gen. 2014 (RU 2014 391), del 18 feb. 2014 (RU 2014 509), del 4 mar. 2014
+(RU 2014 567), del 13 mar. 2014 (RU 2014 705) e del 2 apr. 2014, in vigore dal
+4 apr. 2014 (RU 2014 873).
 
 916.443.106
 
-O sui controlli OITE
+Controlli OITE. O
 
 Categoria
 
 Testo normativo dell’UE
 
 modificata in ultimo dalla decisione di esecuzione
-2013/436/UE, GU L 220 del 17.8.2013, pag. 46.
+2014/175/UE, GU L 95 del 29.3.2014, pag. 31.
 Decisione 2007/453/CE della Commissione, del
 29 giugno 2007, che fissa la qualifica sanitaria con riguardo
 alla BSE di uno Stato membro, di un paese terzo o di una delle
@@ -301,8 +301,8 @@ Decisione 2004/211/CE della Commissione, del
 parti di territorio dei paesi terzi da cui gli Stati membri autorizzano le importazioni di equidi vivi nonché di sperma, ovuli ed
 embrioni della specie equina e che modifica le decisioni
 93/195/CEE e 94/63/CE, GU L 73 dell’11.3.2004, pag. 1;
-modificata in ultimo dalla decisione di esecuzione 2014/86/UE,
-GU L 45 del 15.2.2014, pag. 24.
+modificata in ultimo dalla decisione di esecuzione
+2014/127/UE, GU L 70 del 11.3.2014, pag. 28.
 
 4. pollame; pulcini di un
 giorno; uova da cova; uova
@@ -422,7 +422,7 @@ modificata in ultimo dalla decisione di esecuzione
 
 916.443.106
 
-O sui controlli OITE
+Controlli OITE. O
 
 Categoria
 
@@ -560,7 +560,7 @@ animali domestici della specie bovina, GU L 302 del
 
 916.443.106
 
-O sui controlli OITE
+Controlli OITE. O
 
 Categoria
 
@@ -707,7 +707,7 @@ determinati animali e carni fresche e che definisce le
 
 916.443.106
 
-O sui controlli OITE
+Controlli OITE. O
 
 Categoria
 
@@ -852,7 +852,7 @@ pag. 52.
 
 916.443.106
 
-O sui controlli OITE
+Controlli OITE. O
 
 Categoria
 
@@ -922,10 +922,12 @@ stomaci, vesciche e intestini
 trattati destinati al consumo
 umano
 
-Decisione 2007/777/CE della Commissione, del 29 novembre 2007, che definisce le condizioni sanitarie e di polizia
-sanitaria nonché i modelli dei certificati per le importazioni da
-paesi terzi di prodotti a base di carne e stomaci, vesciche e
-intestini trattati destinati al consumo umano e abroga la decisione 2005/432/CE, GU L 312 del 30.11.2007, pag. 49;
+Decisione 2007/777/CE della Commissione, del
+29 novembre 2007, che definisce le condizioni sanitarie e di
+polizia sanitaria nonché i modelli dei certificati per le importazioni da paesi terzi di prodotti a base di carne e stomaci,
+vesciche e intestini trattati destinati al consumo umano e
+abroga la decisione 2005/432/CE, GU L 312 del 30.11.2007,
+pag. 49;
 
 13
 
@@ -938,7 +940,7 @@ Produzione agricola
 Testo normativo dell’UE
 
 modificata in ultimo dalla decisione di esecuzione
-2013/436/UE, GU L 220 del 17.8.2013, pag. 46.
+2014/175/UE, GU L 95 del 29.3.2014, pag. 31.
 17. preparazioni di carni
 
 Decisione 2000/572/CE della Commissione, dell’8 settembre
@@ -1003,7 +1005,7 @@ modificata in ultimo dalla decisione di esecuzione
 
 916.443.106
 
-O sui controlli OITE
+Controlli OITE. O
 
 Categoria
 
@@ -1156,7 +1158,7 @@ Zelanda, GU L 22 del 25.1.2003, pag. 38;
 
 916.443.106
 
-O sui controlli OITE
+Controlli OITE. O
 
 Categoria
 
@@ -1182,15 +1184,12 @@ di prodotti di origine animale importati dalla Cina, GU L 348
 del 21.12.2002, pag. 154;
 modificata in ultimo dalla decisione di esecuzione
 2012/482/UE, GU L 226 del 22.8.2012, pag. 5.
-Regolamento di esecuzione (UE) n. 996/2012 della
-Commissione, del 26 ottobre 2012, che impone condizioni
-speciali per l’importazione di alimenti e mangimi originari del
-Giappone o da esso provenienti, a seguito dell’incidente alla
-centrale nucleare di Fukushima e che abroga il regolamento di
-esecuzione (UE) n. 284/2012, GU L 299 del 27.10.2012,
-pag. 31;
-modificato in ultimo dal regolamento di esecuzione
-(UE) n. 495/2013, GU L 143 del 30.5.2013, pag. 3
+Regolamento di esecuzione (UE) n. 322/2014 della
+Commissione, del 28 marzo 2014, che impone condizioni
+speciali per l’importazione di alimenti per animali e prodotti
+alimentari originari del Giappone o da esso provenienti, a
+seguito dell’incidente alla centrale nucleare di Fukushima,
+GU L 95 del 29.3.2014, pag. 1.
 .
 
 2. carni fresche di pollame,
@@ -1220,6 +1219,10 @@ bivalvi destinati al consumo umano, GU L 307 del 18.11.2008,
 pag. 9;
 modificata in ultimo dalla decisione di esecuzione
 2013/636/UE, GU L 293 del 5.11.2013, pag. 42.
+Regolamento di esecuzione (UE) n. 743/2013 della Commissione, del 31 luglio 2013, recante misure di protezione
+sulle importazioni di molluschi bivalvi originari della Turchia
+destinati al consumo umano, versione della GU L 205
+dell’1.8.2013, pag. 1.
 
 modificata in ultimo dalla decisione di esecuzione
 2012/248/UE, GU L 123 del 9.5.2012, pag. 42.
@@ -1228,20 +1231,14 @@ modificata in ultimo dalla decisione di esecuzione
 
 916.443.106
 
-Categoria
-
 Produzione agricola
+
+Categoria
 
 Testo normativo dell’UE
 
-Regolamento di esecuzione (UE) n. 743/2013 della Commissione, del 31 luglio 2013, recante misure di protezione
-sulle importazioni di molluschi bivalvi originari della Turchia
-destinati al consumo umano, versione della GU L 205
-dell’1.8.2013, pag. 1.
 4. prodotti della pesca e
 dell’acquacoltura
-
-18
 
 Decisione 2002/249/CE della Commissione, del
 27 marzo 2002, recante misure di protezione nei confronti
@@ -1286,14 +1283,6 @@ importazioni di molluschi bivalvi originari della Turchia
 destinati al consumo umano, versione della GU L 205
 dell’1.8.2013, pag. 1.
 
-916.443.106
-
-O sui controlli OITE
-
-Categoria
-
-Testo normativo dell’UE
-
 5. pesci vivi e prodotti
 dell’acquacoltura
 
@@ -1302,6 +1291,16 @@ Regolamento (CE) n. 1252/2008 della Commissione del
 n. 1251/2008 e sospende le importazioni dalla Malaysia nella
 Comunità delle partite di alcuni animali d’acquacoltura,
 versione della GU L 337 del 16.12.2008, pag. 76.
+
+18
+
+916.443.106
+
+Controlli OITE. O
+
+Categoria
+
+Testo normativo dell’UE
 
 6. derrate alimentari o
 mangimi contenenti latte o
@@ -1378,7 +1377,7 @@ Abrogato dal n. II dell’O del DFI del 31 ott. 2008, con effetto dal 1° gen. 2
 
 916.443.106
 
-O sui controlli OITE
+Controlli OITE. O
 
 Allegato 322
 (art. 5a)
@@ -1474,7 +1473,7 @@ valido fino al
 
 916.443.106
 
-O sui controlli OITE
+Controlli OITE. O
 
 Allegato 424
 (art. 5b)
@@ -1728,7 +1727,7 @@ dall’Islanda;
 
 916.443.106
 
-O sui controlli OITE
+Controlli OITE. O
 
 m. prodotti composti che non contengono carne e sono composti per meno della
 metà da prodotti trasformati di origine animale, se:
