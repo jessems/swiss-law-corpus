@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/900_900_900"
 title: "Trattato di cooperazione del 19 giugno 1970 in materia di brevetti (PCT)"
 short: "PCT"
 lang: "it"
-version: "2011-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/900_900_900/20110623/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-900_900_900-20110623-it-pdf-a.pdf"
+version: "2014-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/900_900_900/20140407/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-900_900_900-20140407-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,14 @@ Testo ufficiale italiano1
 0.232.141.1
 
 Trattato di cooperazione
-in materia di brevetti (PCT)
+in materia di brevetti
+(PCT)
 Conchiuso a Washington il 19 giugno 1970
 Approvato dall’Assemblea federale il 29 novembre 19762
 Istrumento di ratificazione depositato dalla Svizzera il 14 settembre 1977
 Entrato in vigore per la Svizzera il 24 gennaio 1978
 
-(Stato 23 giugno 2011)
+(Stato 7 aprile 2014)
 
 Gli Stati contraenti,
 Desiderosi di contribuire allo sviluppo della scienza e della tecnica,
@@ -115,7 +116,7 @@ deposito di domande regionali o il rilascio di brevetti regionali;
 RS 0.232.01/.04
 RS 0.232.141.11
 
-Cooperazione in materia di brevetti. Trattato
+Cooperazione in materia di brevetti. Tratt.
 
 0.232.141.1
 
@@ -210,7 +211,7 @@ iv) il titolo dell’invenzione;
 
 RS 0.232.141.11
 
-Cooperazione in materia di brevetti. Trattato
+Cooperazione in materia di brevetti. Tratt.
 
 v)
 
@@ -326,7 +327,7 @@ RS 0.232.01/.04
 RS 0.232.141.11
 RS 0.232.141.11
 
-Cooperazione in materia di brevetti. Trattato
+Cooperazione in materia di brevetti. Tratt.
 
 0.232.141.1
 
@@ -453,7 +454,7 @@ sono state versate nel termine prescritto o che la tassa prescritta dall’artic
 
 RS 0.232.141.11
 
-Cooperazione in materia di brevetti. Trattato
+Cooperazione in materia di brevetti. Tratt.
 
 b)
 
@@ -572,7 +573,7 @@ l’Ufficio internazionale conclude, conformemente al presente trattato e al reg
 RS 0.232.141.11
 RS 0.232.141.11
 
-Cooperazione in materia di brevetti. Trattato
+Cooperazione in materia di brevetti. Tratt.
 
 2) a)
 
@@ -689,7 +690,7 @@ data di priorità di tale domanda.
 RS 0.232.141.11
 RS 0.232.141.11
 
-Cooperazione in materia di brevetti. Trattato
+Cooperazione in materia di brevetti. Tratt.
 
 b)
 
@@ -738,7 +739,7 @@ paragrafi.
 RS 0.232.141.11
 Nuovo testo giusta il n. I della mod. del 3 ott. 2001, in vigore dal 1° apr. 2002
 (RU 2005 1507).
-Modificato il 1° gen. 1985 (RU 1984 1538).
+Nuovo testo giusta la mod. entrata in vigore il 1° gen. 1985 (RU 1984 1538).
 
 13
 
@@ -812,7 +813,7 @@ giustificati ai sensi del presente trattato e dei regolamento d’esecuzione24; 
 
 RS 0.232.141.11
 
-Cooperazione in materia di brevetti. Trattato
+Cooperazione in materia di brevetti. Tratt.
 
 0.232.141.1
 
@@ -910,7 +911,7 @@ modificazioni devono essere fatte nella lingua della traduzione.
 
 RS 0.232.141.11
 
-Cooperazione in materia di brevetti. Trattato
+Cooperazione in materia di brevetti. Tratt.
 
 Art. 29
 
@@ -1027,7 +1028,7 @@ vincolato dal capitolo Il o hanno la nazionalità di tale Stato.
 
 RS 0.232.141.11
 
-Cooperazione in materia di brevetti. Trattato
+Cooperazione in materia di brevetti. Tratt.
 
 0.232.141.1
 
@@ -1148,7 +1149,7 @@ Il depositante può rispondere al parere scritto.
 RS 0.232.01/.04
 RS 0.232.141.11
 
-Cooperazione in materia di brevetti. Trattato
+Cooperazione in materia di brevetti. Tratt.
 
 0.232.141.1
 
@@ -1270,7 +1271,7 @@ rapporto di ricerca internazionale.
 
 RS 0.232.141.11
 
-Cooperazione in materia di brevetti. Trattato
+Cooperazione in materia di brevetti. Tratt.
 
 Art. 37
 
@@ -1328,7 +1329,7 @@ all’articolo 20 sia già avvenuta) e una traduzione (come prescritta) di quest
 
 33
 
-Modificata il 1° gen. 1985 (RU 1984 1538).
+Nuovo testo giusta la mod. entrata in vigore il 1° gen. 1985 (RU 1984 1538).
 
 23
 
@@ -1379,7 +1380,7 @@ d’esecuzione34.
 
 RS 0.232.141.11
 
-Cooperazione in materia di brevetti. Trattato
+Cooperazione in materia di brevetti. Tratt.
 
 Art. 42
 
@@ -1505,7 +1506,7 @@ hanno il diritto di esercitare, per quanto concerne questa domanda, presso l’U
 RS 0.232.141.11
 RS 0.232.141.11
 
-Cooperazione in materia di brevetti. Trattato
+Cooperazione in materia di brevetti. Tratt.
 
 0.232.141.1
 
@@ -1623,7 +1624,7 @@ iii) impartisce all’Ufficio internazionale le direttive concernenti la prepara
 
 28
 
-Cooperazione in materia di brevetti. Trattato
+Cooperazione in materia di brevetti. Tratt.
 
 0.232.141.1
 
@@ -1739,7 +1740,8 @@ i) prepara il progetto d’ordine del giorno dell’Assemblea;
 ii) sottopone all’Assemblea le proposte relative ai progetti del programma
 e del bilancio preventivo biennale42 dell’Unione preparati dal Direttore
 generale;
-iii) ...43
+iii) 43
+...
 
 40
 41
@@ -1748,12 +1750,12 @@ iii) ...43
 
 30
 
-Modificata il 3 mag. 1984 (RU 1984 566).
+Nuovo testo giusta la mod. entrata in vigore il 3 mag. 1984 (RU 1984 566).
 Originaria lett. c).
-Modificato il 3 mag. 1984 (RU 1984 566).
-Abrogata il 3 mag. 1984 (RU 1984 566).
+Nuovo testo giusta la mod. entrata in vigore il 3 mag. 1984 (RU 1984 566).
+Abrogata dalla mod. entrata in vigore il 3 mag. 1984 (RU 1984 566).
 
-Cooperazione in materia di brevetti. Trattato
+Cooperazione in materia di brevetti. Tratt.
 
 0.232.141.1
 
@@ -1894,7 +1896,7 @@ ricerca internazionale e più amministrazioni incaricate dell’esame preliminar
 quanto più possibile uniformi e che i loro rapporti abbiano uniformemente il
 più alto livello qualitativo possibile;
 
-Cooperazione in materia di brevetti. Trattato
+Cooperazione in materia di brevetti. Tratt.
 
 0.232.141.1
 
@@ -2021,7 +2023,7 @@ l’Organizzazione deve prevedere che, ove il fondo di cassa si riveli insuffi-
 
 34
 
-Cooperazione in materia di brevetti. Trattato
+Cooperazione in materia di brevetti. Tratt.
 
 0.232.141.1
 
@@ -2147,7 +2149,7 @@ sei mesi prima che vengano sottoposte all’esame dell’Assemblea.
 RS 0.232.141.11
 RS 0.193.501
 
-Cooperazione in materia di brevetti. Trattato
+Cooperazione in materia di brevetti. Tratt.
 
 2) a)
 b)
@@ -2275,7 +2277,7 @@ consegna di una copia della domanda internazionale e di una traduzione
 RS 0.232.141.11
 RS 0.232.141.11
 
-Cooperazione in materia di brevetti. Trattato
+Cooperazione in materia di brevetti. Tratt.
 
 ii)
 
@@ -2394,7 +2396,7 @@ periodo.
 
 RS 0.232.141.11
 
-Cooperazione in materia di brevetti. Trattato
+Cooperazione in materia di brevetti. Tratt.
 
 Art. 67
 
@@ -2472,9 +2474,9 @@ Fatto a Washington il diciannove giugno millenovecentosettanta.
 
 0.232.141.1
 
-Cooperazione in materia di brevetti. Trattato
+Cooperazione in materia di brevetti. Tratt.
 
-Campo d'applicazione il 23 giugno 201156
+Campo d’applicazione il 7 aprile 201456
 Stati partecipanti
 
 Ratifica
@@ -2486,6 +2488,7 @@ Albania
 Algeria*
 Angola
 Antigua e Barbuda
+Arabia Saudita
 Armenia*
 Australia
 Austria
@@ -2499,6 +2502,7 @@ Benin
 Bosnia e Erzegovina
 Botswana
 Brasile
+Brunei
 Bulgaria
 Burkina Faso
 Camerun
@@ -2516,13 +2520,12 @@ Corea (Nord)
 Corea (Sud)
 Costa Rica
 Côte d'Ivoire
-Croazia
-Cuba*
 
 4 luglio
 8 dicembre
 27 settembre
 17 dicembre
+3 maggio
 17 maggio
 31 dicembre
 23 gennaio
@@ -2536,6 +2539,7 @@ Cuba*
 7 giugno
 30 luglio
 9 gennaio
+24 aprile
 21 febbraio
 21 dicembre
 15 marzo
@@ -2548,6 +2552,7 @@ Cuba*
 1999
 2007 A
 1999 A
+2013 A
 1994 S
 1979 A
 1979
@@ -2561,6 +2566,7 @@ Cuba*
 1996 A
 2003 A
 1978
+2012 A
 1984 A
 1988 A
 1973 A
@@ -2573,6 +2579,7 @@ Cuba*
 8 marzo
 27 dicembre
 17 marzo
+3 agosto
 25 dicembre
 31 marzo
 23 aprile
@@ -2586,6 +2593,7 @@ Cuba*
 7 settembre
 30 ottobre
 9 aprile
+24 luglio
 21 maggio
 21 marzo
 24 gennaio
@@ -2598,6 +2606,7 @@ Cuba*
 2000
 2007
 2000
+2013
 1991
 1980
 1979
@@ -2611,6 +2620,7 @@ Cuba*
 1996
 2003
 1978
+2012
 1984
 1989
 1978
@@ -2628,8 +2638,6 @@ Cuba*
 10 maggio
 3 maggio
 31 gennaio
-1° aprile
-16 aprile
 
 1997
 1998 A
@@ -2640,8 +2648,6 @@ Cuba*
 1984 A
 1999 A
 1991
-1998 A
-1996 A
 
 1° luglio
 1° aprile
@@ -2652,8 +2658,6 @@ Cuba*
 10 agosto
 3 agosto
 30 aprile
-1° luglio
-16 luglio
 
 1997
 1998
@@ -2664,18 +2668,16 @@ Cuba*
 1984
 1999
 1991
-1998
-1996
 
 56
 
 Entrata in vigore
 
-RU 1978 1026, 1979 159 1124, 1981 79 1755, 1982 1291, 1984 566, 1985 1469, 1987
-706, 1988 1832, 1989 633, 1990 851, 1991 966, 1995 4044, 2004 2587, 2005 1507, 2006
-2113, 2007 1335, 2009 2537 e 2011 3545.
+RU 1978 900, 1979 159 1124, 1981 79 1755, 1982 1291, 1984 566, 1985 1469,
+1987 706, 1988 1832, 1989 633, 1990 851, 1991 966, 1995 4044, 2004 2587,
+2005 1507, 2006 2113, 2007 1335, 2009 2537, 2011 3545 e 2014 967
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 43
 
@@ -2690,6 +2692,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Croazia
+Cuba*
 Danimarca
 Dominica
 Dominicana, Repubblica
@@ -2701,7 +2705,7 @@ Estonia
 Filippine
 Finlandia*
 Francia*
-Dipartimenti e territori d'oltre
+Dipartimenti e territori d’oltre
 mare*
 Gabon
 Gambia
@@ -2718,6 +2722,7 @@ Guinea-Bissau
 Honduras
 India*
 Indonesia*
+Iran*
 Irlanda
 Islanda
 Israele
@@ -2731,10 +2736,9 @@ Lettonia
 Liberia
 Libia
 Liechtenstein
-Lituania
-Lussemburgo
-Macedonia
 
+1° aprile
+16 aprile
 1° settembre
 7 maggio
 28 febbraio
@@ -2747,6 +2751,8 @@ Macedonia
 1° luglio
 25 novembre
 
+1998 A
+1996 A
 1978
 1999 A
 2007 A
@@ -2759,6 +2765,8 @@ Macedonia
 1980
 1977
 
+1° luglio
+16 luglio
 1° dicembre
 7 agosto
 28 maggio
@@ -2771,6 +2779,8 @@ Macedonia
 1° ottobre
 25 febbraio
 
+1998
+1996
 1978
 1999
 2007
@@ -2799,6 +2809,7 @@ Macedonia
 20 marzo
 7 settembre
 5 giugno
+4 luglio
 1° maggio
 23 dicembre
 1° marzo
@@ -2812,9 +2823,6 @@ Macedonia
 27 maggio
 15 giugno
 19 dicembre
-5 aprile
-31 gennaio
-10 maggio
 
 1977
 1975 A
@@ -2832,6 +2840,7 @@ Macedonia
 2006 A
 1998 A
 1997 A
+2013
 1992
 1994 A
 1996
@@ -2845,9 +2854,6 @@ Macedonia
 1994 A
 2005 A
 1979 A
-1994 A
-1978
-1995 A
 
 25 febbraio
 24 gennaio
@@ -2865,6 +2871,7 @@ Macedonia
 20 giugno
 7 dicembre
 5 settembre
+4 ottobre
 1° agosto
 23 marzo
 1° giugno
@@ -2878,9 +2885,6 @@ Macedonia
 27 agosto
 15 settembre
 19 marzo
-5 luglio
-30 aprile
-10 agosto
 
 1978
 1978
@@ -2898,6 +2902,7 @@ Macedonia
 2006
 1998
 1997
+2013
 1992
 1995
 1996
@@ -2911,9 +2916,6 @@ Macedonia
 1994
 2005
 1980
-1994
-1978
-1995
 
 44
 
@@ -2921,7 +2923,7 @@ Entrata in vigore
 
 0.232.141.1
 
-Cooperazione in materia di brevetti. Trattato
+Cooperazione in materia di brevetti. Tratt.
 
 Stati partecipanti
 
@@ -2930,6 +2932,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
+Lituania
+Lussemburgo
+Macedonia
 Madagascar
 Malawi
 Malaysia*
@@ -2953,7 +2960,10 @@ Oman
 Paesi Bassi
 Aruba
 Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Sint Maarten
+Panama
 Papua Nuova Guinea
 Perù
 Polonia*
@@ -2968,13 +2978,10 @@ Russia*
 Saint Kitts e Nevis
 Saint Lucia*
 Saint Vincent e Grenadine
-San Marino
-São Tomé e Príncipe
-Seicelle
-Senegal
-Serbia
-Sierra Leone
 
+5 aprile
+31 gennaio
+10 maggio
 27 marzo
 16 maggio
 16 maggio
@@ -2996,17 +3003,12 @@ Sierra Leone
 1° settembre
 26 luglio
 10 aprile
-23 dicembre
 10 aprile
 10 aprile
-14 marzo
-6 marzo
-25 settembre
-24 agosto
-3 maggio
 
-Entrata in vigore
-
+1994 A
+1978
+1995 A
 1972
 1972 A
 2006 A
@@ -3028,15 +3030,12 @@ Entrata in vigore
 1992 A
 2001 A
 1979
-1985
 1979
 1979
-2003 A
-2009 A
-1990 A
-1992 A
-2011 A
 
+5 luglio
+30 aprile
+10 agosto
 24 gennaio
 24 gennaio
 16 agosto
@@ -3058,15 +3057,12 @@ Entrata in vigore
 1° dicembre
 26 ottobre
 10 luglio
-1° gennaio
 10 luglio
 10 luglio
-14 giugno
-6 giugno
-25 dicembre
-24 novembre
-3 agosto
 
+1994
+1978
+1995
 1978
 1978
 2006
@@ -3088,9 +3084,39 @@ Entrata in vigore
 1992
 2001
 1979
-1986
 1979
 1979
+
+10 aprile
+10 aprile
+7 giugno
+14 marzo
+6 marzo
+25 settembre
+24 agosto
+3 maggio
+
+1979
+1979
+2012 A
+2003 A
+2009 A
+1990 A
+1992 A
+2011 A
+
+10 luglio
+10 luglio
+7 settembre
+14 giugno
+6 giugno
+25 dicembre
+24 novembre
+3 agosto
+
+1979
+1979
+2012
 2003
 2009
 1990
@@ -3098,19 +3124,92 @@ Entrata in vigore
 2011
 
 27 luglio
-1983
-15 settembre 1971 A
+15 settembre
 23 aprile
-1979
 31 maggio
-2011 A
-29 dicembre 1977
+29 dicembre
 27 luglio
-2005 A
 30 maggio
-1996 A
 6 maggio
+
+1983
+1971 A
+1979
+2011 A
+1977
+2005 A
+1996 A
 2002 A
+
+29 ottobre
+24 gennaio
+23 luglio
+31 agosto
+29 marzo
+27 ottobre
+30 agosto
+6 agosto
+
+1983
+1978
+1979
+2011
+1978
+2005
+1996
+2002
+45
+
+0.232.141.1
+
+Proprietà industriale
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Entrata in vigore
+
+San Marino
+São Tomé e Príncipe
+Seicelle
+Senegal
+Serbia
+Sierra Leone
+Singapore
+Siria
+Slovacchia
+Slovenia
+Spagna
+Sri Lanka
+Stati Uniti*
+Tutti i territori di cui gli Stati
+Uniti garantiscono le relazioni
+internazionali
+Sudafrica*
+Sudan
+Svezia*
+Svizzera
+Swaziland
+Tagikistan*
+Tanzania
+Thailandia*
+Togo
+Trinidad e Tobago
+Tunisia*
+Turchia
+Turkmenistan*
+Ucraina*
+Uganda
+Ungheria*
+Uzbekistan*
+Vietnam
+Zambia
+Zimbabwe
+
 14 settembre 2004 A
 3 aprile
 2008 A
@@ -3121,123 +3220,22 @@ Entrata in vigore
 1° novembre 1996
 17 marzo
 1997 A
+23 novembre 1994 A
+26 marzo
+2003
+30 dicembre 1992 S
+1° dicembre 1993 A
+16 agosto
+1989 A
+26 novembre 1981 A
+26 novembre 1975
 
-29 ottobre
-24 gennaio
-23 luglio
-31 agosto
-29 marzo
-27 ottobre
-30 agosto
-6 agosto
 14 dicembre
 3 luglio
 7 novembre
 24 gennaio
 1° febbraio
 17 giugno
-
-1983
-1978
-1979
-2011
-1978
-2005
-1996
-2002
-2004
-2008
-2002
-1978
-1997
-1997
-45
-
-0.232.141.1
-
-Stati partecipanti
-
-Proprietà industriale
-
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-
-Singapore
-23 novembre
-Siria
-26 marzo
-Slovacchia
-30 dicembre
-Slovenia
-1° dicembre
-Spagna
-16 agosto
-Sri Lanka
-26 novembre
-Stati Uniti*
-26 novembre
-Tutti i territori di cui gli Stati
-Uniti garantiscono le relazioni
-internazionali
-26 novembre
-Sudafrica*
-16 dicembre
-Sudan
-16 gennaio
-Svezia*
-17 febbraio
-Svizzera
-14 settembre
-Swaziland
-20 giugno
-Tagikistan*
-14 febbraio
-Tanzania
-14 giugno
-Thailandia*
-24 settembre
-Togo
-28 gennaio
-Trinidad e Tobago
-10 dicembre
-Tunisia*
-10 settembre
-Turchia
-1° ottobre
-Turkmenistan*
-1° marzo
-Ucraina*
-21 settembre
-Uganda
-9 novembre
-Ungheria*
-27 marzo
-Uzbekistan*
-18 agosto
-Vietnam
-10 dicembre
-Zambia
-15 agosto
-Zimbabwe
-11 marzo
-*
-
-a
-
-46
-
-Entrata in vigore
-
-1994 A
-2003
-1992 S
-1993 A
-1989 A
-1981 A
-1975
-
 23 febbraio
 26 giugno
 1° gennaio
@@ -3246,6 +3244,12 @@ Entrata in vigore
 26 febbraio
 24 gennaio
 
+2004
+2008
+2002
+1978
+1997
+1997
 1995
 2003
 1993
@@ -3254,27 +3258,27 @@ Entrata in vigore
 1982
 1978
 
-1975
-1998 A
-1984 A
-1978
-1977
-1994 A
-1994 S
-1999 A
-2009 A
-1975
-1993 A
-2001 A
-1995 A
-1995 S
-1992 S
-1994 A
-1980
-1993 S
-1992 A
-2001 A
-1997 A
+26 novembre
+16 dicembre
+16 gennaio
+17 febbraio
+14 settembre
+20 giugno
+14 febbraio
+14 giugno
+24 settembre
+28 gennaio
+10 dicembre
+10 settembre
+1° ottobre
+1° marzo
+21 settembre
+9 novembre
+27 marzo
+18 agosto
+10 dicembre
+15 agosto
+11 marzo
 
 24 gennaio
 16 marzo
@@ -3320,9 +3324,37 @@ Entrata in vigore
 2001
 1997
 
+*
+
+a
+
+46
+
+1975
+1998 A
+1984 A
+1978
+1977
+1994 A
+1994 S
+1999 A
+2009 A
+1975
+1993 A
+2001 A
+1995 A
+1995 S
+1992 S
+1994 A
+1980
+1993 S
+1992 A
+2001 A
+1997 A
+
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
 può essere consultato sul sito Internet dell’Organizzazione mondiale della proprietà
-intellettuale: http://www.wipo.int/treaties/fr/ oppure ottenuto presso la Direzione del
-diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-Il trattato non s'applica al Macao.
+intellettuale: www.wipo.int/treaties/fr/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Il trattato non s’applica al Macao.
