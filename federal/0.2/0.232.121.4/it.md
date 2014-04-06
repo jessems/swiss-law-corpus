@@ -4,8 +4,8 @@ sr: "0.232.121.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/98"
 title: "Atto di Ginevra del 2 luglio 1999 relativo all'Accordo dell'Aja concernente la registrazione internazionale dei disegni e modelli industriali"
 lang: "it"
-version: "2011-05-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20110523/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20110523-it-pdf-a.pdf"
+version: "2014-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20140407/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20140407-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale l’11 giugno 20012
 Strumento di ratifica depositato dalla Svizzera l’11 settembre 2002
 Entrato in vigore per la Svizzera il 23 dicembre 2003
 
-(Stato 23 maggio 2011)
+(Stato 7 aprile 2014)
 
 Disposizioni preliminari
 Art. 1
@@ -1387,97 +1387,73 @@ Il Direttore generale è il depositario del presente Atto.
 
 Proprietà industriale
 
-Campo d’applicazione il 23 maggio 201111
+Campo d’applicazione il 7 aprile 201411
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Albania
-19 febbraio
 Armenia
-13 aprile
 Azerbaigian
-8 settembre
 Bosnia ed Erzegovina
-24 settembre
 Botswana
-5 settembre
+Brunei
 Bulgaria
-7 luglio
 Comunità europea
-24 settembre
 Croazia
-12 gennaio
 Danimarca
-9 settembre
 Groenlandia
-11 ottobre
 Egitto
-27 maggio
 Estonia
-21 marzo
 Finlandia
-1° febbraio
 Francia
-Dipartimenti e territori
-d’oltre mare
-18 dicembre
+Dipartimenti e territori d’oltre
+mare
 Georgia
-6 maggio
 Germania
-13 novembre
 Ghana
-16 giugno
 Islanda
-6 luglio
 Kirghizistan
-17 febbraio
 Lettonia
-26 aprile
 Liechtenstein*
-11 agosto
 Lituania
-26 giugno
 Macedonia
-22 dicembre
 Moldova*
-19 dicembre
 Monaco
-9 marzo
 Mongolia
-19 ottobre
+Montenegro
 Namibia
-31 marzo
 Norvegia
-17 marzo
 Oman
-4 dicembre
-Organisation africaine de
-la propriété intellectuelle (OAPI) 16 giugno
+Organisation africaine de la
+propriété intellectuelle (OAPI)
 Polonia
-2 aprile
 Romania
-11 maggio
+Ruanda
 São Tomé e Príncipe
+
+19 febbraio
+13 aprile
 8 settembre
-Serbia
+24 settembre
+5 settembre
+24 settembre
+7 luglio
+24 settembre
+12 gennaio
 9 settembre
-Singapore
-17 gennaio
-Siria
-7 febbraio
-11
-
-24
-
-Entrata in vigore
+11 ottobre
+27 maggio
+21 marzo
+1° febbraio
 
 2007 A
 2007 A
 2010 A
 2008 A
 2006 A
+2013 A
 2008
 2007 A
 2004
@@ -1492,6 +1468,7 @@ Entrata in vigore
 8 dicembre
 24 dicembre
 5 dicembre
+24 dicembre
 7 ottobre
 1° gennaio
 12 aprile
@@ -1506,6 +1483,7 @@ Entrata in vigore
 2010
 2008
 2006
+2013
 2008
 2008
 2004
@@ -1514,6 +1492,24 @@ Entrata in vigore
 2004
 2003
 2011
+
+18 dicembre
+6 maggio
+13 novembre
+16 giugno
+6 luglio
+17 febbraio
+26 aprile
+11 agosto
+26 giugno
+22 dicembre
+19 dicembre
+9 marzo
+19 ottobre
+5 dicembre
+31 marzo
+17 marzo
+4 dicembre
 
 2006
 2003
@@ -1528,6 +1524,7 @@ Entrata in vigore
 2001
 2011
 2007 A
+2011 A
 2004 A
 2010 A
 2008 A
@@ -1545,6 +1542,7 @@ Entrata in vigore
 23 dicembre
 9 giugno
 19 gennaio
+5 marzo
 30 giugno
 17 giugno
 4 marzo
@@ -1562,37 +1560,44 @@ Entrata in vigore
 2003
 2011
 2008
+2012
 2004
 2010
 2009
 
+16 giugno
+2 aprile
+11 maggio
+31 maggio
+8 settembre
+
 2008 A
 2009 A
 2001
-2008 A
-2009 A
-2005 A
+2011 A
 2008 A
 
 16 settembre
 2 luglio
 23 dicembre
+31 agosto
 8 dicembre
-9 dicembre
-17 aprile
-7 maggio
 
 2008
 2009
 2003
-2008
-2009
-2005
+2011
 2008
 
-RU 2004 864, 2005 3565, 2007 3841, 2008 4051, 2009 3153 e 2011 2969.
+11
+
+24
+
+Entrata in vigore
+
+RU 2004 841, 2005 3565, 2007 3841, 2008 4051, 2009 3153, 2011 2969 e 2014 965.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 Registrazione internazionale dei disegni e modelli industriali.
 Atto di Ginevra
@@ -1602,16 +1607,26 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Serbia
+Singapore
+Siria
 Slovenia
 Spagna*
 Svizzera
+Tagikistan
+Tunisia
 Turchia
 Ucraina
 Ungheria
 
+9 settembre
+17 gennaio
+7 febbraio
 8 maggio
 23 settembre
 11 settembre
+21 dicembre
+13 marzo
 1° ottobre
 28 maggio
 1° febbraio
@@ -1622,23 +1637,38 @@ Ungheria
 
 Entrata in vigore
 
+2009 A
+2005 A
+2008 A
 2002
 2003
 2002
+2011 A
+2012 A
 2004
 2002 A
 2004
 
+9 dicembre
+17 aprile
+7 maggio
 23 dicembre
 23 dicembre
 23 dicembre
+21 marzo
+13 giugno
 1° gennaio
 23 dicembre
 1° maggio
 
+2009
+2005
+2008
 2003
 2003
 2003
+2012
+2012
 2005
 2003
 2004
@@ -1646,7 +1676,7 @@ Entrata in vigore
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi in francese e inglese
 possono essere consultati nel sito Internet dell’Organizzazione mondiale della proprietà
-intellettuale: http://www.wipo.int/treaties o ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+intellettuale: www.wipo.int/treaties o ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 
 25
 
