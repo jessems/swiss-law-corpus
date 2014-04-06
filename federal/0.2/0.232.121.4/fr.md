@@ -4,8 +4,8 @@ sr: "0.232.121.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/98"
 title: "Acte de Genève du 2 juillet 1999 de l'Arrangement de La Haye concernant l'enregistrement international des dessins et modèles industriels"
 lang: "fr"
-version: "2011-05-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20110523/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20110523-fr-pdf-a.pdf"
+version: "2014-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20140407/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20140407-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 11 juin 20011
 Instrument de ratification déposé par la Suisse le 11 septembre 2002
 Entré en vigueur pour la Suisse le 23 décembre 2003
 
-(Etat le 23 mai 2011)
+(Etat le 7 avril 2014)
 
 Dispositions liminaires
 Art. 1
@@ -1384,7 +1384,7 @@ Acte de Genève
 
 0.232.121.4
 
-Champ d’application le 23 mai 201110
+Champ d’application le 7 avril 201410
 Etats parties
 
 Ratification
@@ -1396,6 +1396,7 @@ Arménie
 Azerbaïdjan
 Bosnie et Herzégovine
 Botswana
+Brunéi
 Bulgarie
 Croatie
 Danemark
@@ -1419,6 +1420,7 @@ Macédoine
 Moldova*
 Monaco
 Mongolie
+Monténégro
 Namibie
 Norvège
 Oman
@@ -1426,7 +1428,6 @@ Organisation africaine de la
 propriété intellectuelle
 (OAPI)
 Pologne
-Roumanie
 
 19 février
 13 novembre
@@ -1434,6 +1435,7 @@ Roumanie
 8 septembre
 24 septembre
 5 septembre
+24 septembre
 7 juillet
 12 janvier
 9 septembre
@@ -1450,6 +1452,7 @@ Roumanie
 2010 A
 2008 A
 2006 A
+2013 A
 2008
 2004
 2008
@@ -1466,6 +1469,7 @@ Roumanie
 8 décembre
 24 décembre
 5 décembre
+24 décembre
 7 octobre
 12 avril
 9 décembre
@@ -1482,6 +1486,7 @@ Roumanie
 2010
 2008
 2006
+2013
 2008
 2004
 2008
@@ -1505,6 +1510,7 @@ Roumanie
 19 décembre
 9 mars
 19 octobre
+5 décembre
 31 mars
 17 mars
 4 décembre
@@ -1522,6 +1528,7 @@ Roumanie
 2001
 2011
 2007 A
+2011 A
 2004 A
 2010 A
 2008 A
@@ -1539,6 +1546,7 @@ Roumanie
 23 décembre
 9 juin
 19 janvier
+5 mars
 30 juin
 17 juin
 4 mars
@@ -1556,30 +1564,28 @@ Roumanie
 2003
 2011
 2008
+2012
 2004
 2010
 2009
 
 16 juin
 2 avril
-11 mai
 
 2008 A
 2009 A
-2001
 
 16 septembre 2008
 2 juillet
 2009
-23 décembre 2003
 
 10
 
 Entrée en vigueur
 
-RO 2004 865, 2005 3565, 2007 3841, 2008 4051, 2009 3153 et 2011 2969.
+RO 2004 865, 2005 3565, 2007 3841, 2008 4051, 2009 3153, 2011 2969, 2014 965.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 25
 
@@ -1592,22 +1598,30 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Roumanie
+Rwanda
 Sao Tomé-et-Principe
 Serbie
 Singapour
 Slovénie
 Suisse
 Syrie
+Tadjikistan
+Tunisie
 Turquie
 Ukraine
 Union européenne
 
+11 mai
+31 mai
 8 septembre
 9 septembre
 17 janvier
 8 mai
 11 septembre
 7 février
+21 décembre
+13 mars
 1er octobre
 28 mai
 24 septembre
@@ -1618,38 +1632,50 @@ Union européenne
 
 Entrée en vigueur
 
+2001
+2011 A
 2008 A
 2009 A
 2005 A
 2002
 2002
 2008 A
+2011 A
+2012 A
 2004
 2002 A
 2007 A
 
+23 décembre
+31 août
 8 décembre
 9 décembre
 17 avril
 23 décembre
 23 décembre
 7 mai
+21 mars
+13 juin
 1er janvier
 23 décembre
 1er janvier
 
+2003
+2011
 2008
 2009
 2005
 2003
 2003
 2008
+2012
+2012
 2005
 2003
 2008
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet de l’Organisation mondiale de
-la propriété intellectuelle: http://www.wipo.int/treaties/fr/ ou obtenus à la Direction du
-droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la
+propriété intellectuelle: www.wipo.int/treaties/fr/ ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
