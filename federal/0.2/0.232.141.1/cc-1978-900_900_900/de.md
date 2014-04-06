@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/900_900_900"
 title: "Vertrag vom 19. Juni 1970 über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens (PCT)"
 short: "PCT"
 lang: "de"
-version: "2011-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/900_900_900/20110623/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-900_900_900-20110623-de-pdf-a.pdf"
+version: "2014-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/900_900_900/20140407/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-900_900_900-20140407-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,14 @@ Amtlicher deutscher Text 1
 
 Vertrag
 über die internationale Zusammenarbeit
-auf dem Gebiet des Patentwesens (PCT)
+auf dem Gebiet des Patentwesens
+(PCT)
 Abgeschlossen in Washington am 19. Juni 1970
 Von der Bundesversammlung genehmigt am 29. November 19762
 Schweizerische Ratifikationsurkunde hinterlegt am 14. September 1977
 In Kraft getreten für die Schweiz am 24. Januar 1978
 
-(Stand am 23. Juni 2011)
+(Stand am 7. April 2014)
 
 Die Vertragsstaaten,
 In dem Wunsch, einen Beitrag für den Fortschritt von Wissenschaft und Technik zu
@@ -107,7 +108,7 @@ Anmeldung;
 SR 0.232.01/.04
 SR 0.232.141.11
 
-Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
+Internationale Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
 
 0.232.141.1
 
@@ -208,7 +209,7 @@ betreffenden Vertrag seine Anmeldung nicht auf einzelne der Vertragsstaaten des 
 
 SR 0.232.141.11
 
-Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
+Internationale Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
 
 0.232.141.1
 
@@ -299,6 +300,7 @@ Der Anmelder
 von nicht zu den Vertragsstaaten gehörigen Mitgliedstaaten der Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums9 sowie Personen mit Sitz
 oder Wohnsitz in solchen Staaten ebenfalls internationale Anmeldungen einreichen
 können.
+(3) Die Begriffe «Sitz», «Wohnsitz» und «Staatsangehörigkeit» sowie die Anwendung der Begriffe in Fällen, in denen mehrere Anmelder vorhanden sind oder die
 
 6
 7
@@ -312,11 +314,10 @@ SR 0.232.01/.04
 SR 0.232.01
 SR 0.232.01/.04
 
-Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
+Internationale Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
 
 0.232.141.1
 
-(3) Die Begriffe «Sitz», «Wohnsitz» und «Staatsangehörigkeit» sowie die Anwendung der Begriffe in Fällen, in denen mehrere Anmelder vorhanden sind oder die
 Anmelder für alle Bestimmungsstaaten nicht die gleichen sind, sind in der Ausführungsordnung10 festgelegt.
 Art. 10
 
@@ -356,7 +357,9 @@ Kommt der Anmelder der Aufforderung entsprechend der Ausführungsordnung nach, s
 (3) Jede internationale Anmeldung, die die Erfordernisse der Ziffern i bis iii des
 Absatzes 1 erfüllt und der ein internationales Anmeldedatum zuerkannt worden ist,
 hat vorbehaltlich des Artikels 64 Absatz 4 in jedem Bestimmungsstaat die Wirkung
-einer vorschriftsmässigen nationalen Anmeldung mit dem internationalen Anmelde10
+einer vorschriftsmässigen nationalen Anmeldung mit dem internationalen Anmeldedatum; das internationale Anmeldedatum gilt als das tatsächliche Anmeldedatum in
+jedem Bestimmungsstaat.
+10
 11
 
 SR 0.232.141.11
@@ -368,8 +371,6 @@ SR 0.232.141.11
 
 Gewerblicher Rechtsschutz
 
-datum; das internationale Anmeldedatum gilt als das tatsächliche Anmeldedatum in
-jedem Bestimmungsstaat.
 (4) Jede internationale Anmeldung, die die Erfordernisse der Ziffern i bis iii des
 Absatzes 1 erfüllt, steht einer vorschriftsmässigen nationalen Anmeldung im Sinne
 der Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums12 gleich.
@@ -412,31 +413,26 @@ Art. 14
 Bestimmte Mängel der internationalen Anmeldung
 
 (1) a) Das Anmeldeamt prüft, ob die internationale Anmeldung einen der nachstehend aufgeführten Mängel aufweist, nämlich ob sie
-
+i) nicht entsprechend der Ausführungsordnung14 unterzeichnet ist;
+ii) nicht die vorgeschriebenen Angaben über den Anmelder enthält;
+iii) keine Bezeichnung der Erfindung enthält;
 12
 13
+14
 
 8
 
 SR 0.232.01/.04
 SR 0.232.141.11
+SR 0.232.141.11
 
-Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
-
-i)
-ii)
-iii)
-iv)
-v)
-b)
+Internationale Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
 
 0.232.141.1
 
-nicht entsprechend der Ausführungsordnung14 unterzeichnet ist;
-nicht die vorgeschriebenen Angaben über den Anmelder enthält;
-keine Bezeichnung der Erfindung enthält;
-keine Zusammenfassung enthält;
-den Formerfordernissen in dem von der Ausführungsordnung vorgesehenen Umfang nicht entspricht.
+iv) keine Zusammenfassung enthält;
+v) den Formerfordernissen in dem von der Ausführungsordnung vorgesehenen Umfang nicht entspricht.
+b)
 
 Stellt das Anmeldeamt einen dieser Mängel fest, so fordert es den Anmelder
 auf, die internationale Anmeldung innerhalb der vorgesehenen Frist zu berichtigen; kommt der Anmelder dieser Aufforderung nicht nach, so gilt diese
@@ -469,10 +465,10 @@ Die internationale Recherche
 (1) Für jede internationale Anmeldung wird eine internationale Recherche durchgeführt.
 (2) Die internationale Recherche dient der Ermittlung des einschlägigen Standes der
 Technik.
-
-14
-
-SR 0.232.141.11
+(3) Die internationale Recherche wird auf der Grundlage der Ansprüche unter
+angemessener Berücksichtigung der Beschreibung und der Zeichnungen (falls vorhanden) durchgeführt.
+(4) Die in Artikel 16 genannte Internationale Recherchenbehörde bemüht sich, den
+Stand der Technik so weit zu ermitteln, wie es ihre Möglichkeiten erlauben, und
 
 9
 
@@ -480,10 +476,6 @@ SR 0.232.141.11
 
 Gewerblicher Rechtsschutz
 
-(3) Die internationale Recherche wird auf der Grundlage der Ansprüche unter
-angemessener Berücksichtigung der Beschreibung und der Zeichnungen (falls vorhanden) durchgeführt.
-(4) Die in Artikel 16 genannte Internationale Recherchenbehörde bemüht sich, den
-Stand der Technik so weit zu ermitteln, wie es ihre Möglichkeiten erlauben, und
 berücksichtigt auf jeden Fall den in der Ausführungsordnung15 festgelegten Prüfstoff.
 (5) a) Der Anmelder, der eine nationale Anmeldung bei dem nationalen Amt eines
 Vertragsstaats oder bei einem für einen Vertragsstaat handelnden Amt einreicht, kann, wenn das nationale Recht dieses Staates es gestattet und unter
@@ -522,18 +514,18 @@ mehrere Internationale Recherchenbehörden bestehen, bestimmt jedes Anmeldeamt
 Vereinbarung – für die bei ihm eingereichten internationalen Anmeldungen die
 zuständige Internationale Recherchenbehörde oder die zuständigen Internationalen
 Recherchenbehörden.
+(3) a) Internationale Recherchenbehörden werden durch die Versammlung eingesetzt. Jedes nationale Amt und jede zwischenstaatliche Organisation, die die
+in Buchstabe c genannten Voraussetzungen erfüllen, können als Internationale Recherchenbehörde eingesetzt werden.
 15
 
 10
 
 SR 0.232.141.11
 
-Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
+Internationale Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
 
 0.232.141.1
 
-(3) a) Internationale Recherchenbehörden werden durch die Versammlung eingesetzt. Jedes nationale Amt und jede zwischenstaatliche Organisation, die die
-in Buchstabe c genannten Voraussetzungen erfüllen, können als Internationale Recherchenbehörde eingesetzt werden.
 b)
 
 Die Einsetzung als Internationale Recherchenbehörde bedarf der Zustimmung der einzusetzenden nationalen Behörde oder zwischenstaatlichen Organisation und setzt den Abschluss einer von der Versammlung gebilligten
@@ -573,9 +565,16 @@ i) die internationale Anmeldung einen Gegenstand betrifft, in Bezug auf
 den die Internationale Recherchenbehörde nach der Ausführungsordnung nicht verpflichtet ist, eine Recherche durchzuführen, und im vorliegenden Fall beschliesst, keine Recherche durchzuführen,
 ii) die Beschreibung, die Ansprüche oder die Zeichnungen den vorgeschriebenen Anforderungen so wenig entsprechen, dass eine sinnvolle
 Recherche nicht durchgeführt werden kann,
+so stellt die Internationale Recherchenbehörde diesen Tatbestand in einer
+Erklärung fest und teilt dem Anmelder und dem Internationalen Büro mit,
+dass kein internationaler Recherchenbericht erstellt wird.
+b)
 
 16
 17
+
+Wird einer der in Buchstabe a aufgeführten Fälle nur in Bezug auf bestimmte Ansprüche festgestellt, so ist in den internationalen Recherchenbericht im
+Hinblick auf diese Ansprüche lediglich ein entsprechender Hinweis aufzu-
 
 SR 0.232.141.11
 SR 0.232.141.11
@@ -586,15 +585,8 @@ SR 0.232.141.11
 
 Gewerblicher Rechtsschutz
 
-so stellt die Internationale Recherchenbehörde diesen Tatbestand in einer
-Erklärung fest und teilt dem Anmelder und dem Internationalen Büro mit,
-dass kein internationaler Recherchenbericht erstellt wird.
-b)
-
-Wird einer der in Buchstabe a aufgeführten Fälle nur in Bezug auf bestimmte Ansprüche festgestellt, so ist in den internationalen Recherchenbericht im
-Hinblick auf diese Ansprüche lediglich ein entsprechender Hinweis aufzunehmen, während für die anderen Ansprüche ein Recherchenbericht nach
+nehmen, während für die anderen Ansprüche ein Recherchenbericht nach
 Artikel 18 erstellt wird.
-
 (3) a) Entspricht nach Auffassung der Internationalen Recherchenbehörde die
 internationale Anmeldung nicht den in der Ausführungsordnung festgelegten
 Anforderungen an die Einheitlichkeit der Erfindung, so fordert die Recherchenbehörde den Anmelder auf, zusätzliche Gebühren zu zahlen. Die Internationale Recherchenbehörde erstellt den internationalen Recherchenbericht
@@ -624,20 +616,23 @@ Art. 19
 vor dem Internationalen Büro
 
 (1) Nach Eingang des internationalen Recherchenberichts ist der Anmelder befugt,
-einmal die Ansprüche der internationalen Anmeldung durch Einreichung von Ände18
+einmal die Ansprüche der internationalen Anmeldung durch Einreichung von Änderungen beim Internationalen Büro innerhalb der vorgeschriebenen Frist zu ändern.
+Er kann gleichzeitig eine kurze, in der Ausführungsordnung19 näher bestimmte
+Erklärung einreichen, mit der er die Änderungen erklären und ihre Auswirkungen
+auf die Beschreibung und die Zeichnungen darlegen kann.
+
+18
+19
 
 12
 
 SR 0.232.141.11
+SR 0.232.141.11
 
-Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
+Internationale Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
 
 0.232.141.1
 
-rungen beim Internationalen Büro innerhalb der vorgeschriebenen Frist zu ändern.
-Er kann gleichzeitig eine kurze, in der Ausführungsordnung19 näher bestimmte
-Erklärung einreichen, mit der er die Änderungen erklären und ihre Auswirkungen
-auf die Beschreibung und die Zeichnungen darlegen kann.
 (2) Die Änderungen dürfen nicht über den Offenbarungsgehalt der internationalen
 Anmeldung im Anmeldezeitpunkt hinausgehen.
 (3) In einem Bestimmungsstaat, nach dessen nationalem Recht Änderungen über
@@ -670,15 +665,17 @@ Artikel 64 Absatz 3 bestimmten Ausnahmen unverzüglich nach Ablauf von
 18 Monaten seit dem Prioritätsdatum der Anmeldung veröffentlicht.
 b)
 
-19
-20
-21
-
 Der Anmelder kann beim Internationalen Büro beantragen, seine internationale Anmeldung jederzeit vor Ablauf der nach Buchstabe a massgeblichen
 Frist zu veröffentlichen. Das Internationale Büro entspricht diesem Antrag
 gemäss der Ausführungsordnung21.
 
-SR 0.232.141.11
+(3) Der internationale Recherchenbericht oder die in Artikel 17 Absatz 2 Buchstabe a genannte Erklärung werden, wie in der Ausführungsordnung vorgesehen,
+veröffentlicht.
+(4) Die Sprache und Form der internationalen Veröffentlichung sowie andere Einzelheiten sind in der Ausführungsordnung festgelegt.
+
+20
+21
+
 SR 0.232.141.11
 SR 0.232.141.11
 
@@ -688,9 +685,6 @@ SR 0.232.141.11
 
 Gewerblicher Rechtsschutz
 
-(3) Der internationale Recherchenbericht oder die in Artikel 17 Absatz 2 Buchstabe a genannte Erklärung werden, wie in der Ausführungsordnung vorgesehen,
-veröffentlicht.
-(4) Die Sprache und Form der internationalen Veröffentlichung sowie andere Einzelheiten sind in der Ausführungsordnung festgelegt.
 (5) Eine internationale Veröffentlichung findet nicht statt, wenn die internationale
 Anmeldung vor dem Abschluss der technischen Vorbereitungen für die Veröffentlichung zurückgenommen worden ist oder als zurückgenommen gilt.
 (6) Enthält die internationale Anmeldung Ausdrücke oder Zeichnungen, die nach
@@ -717,21 +711,7 @@ den Staat handelnden Amt spätestens bis zum Ablauf von 30 Monaten ab Priorität
 Vornahme der in Absatz 1 genannten Handlungen dieselbe Frist wie in Absatz 1.23
 (3) Das nationale Recht kann für die Vornahme der in den Absätzen 1 oder 2 genannten Handlungen Fristen setzen, die später als die in diesen Absätzen bestimmten
 Fristen ablaufen.
-
-22
-23
-
-14
-
-Fassung gemäss Ziff. I der Änderung vom 3. Okt. 2001, in Kraft seit 1. April 2002
-(AS 2005 1507).
-Bestimmung geändert am 1. Jan. 1985 (AS 1984 1538).
-
-Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
-
 Art. 23
-
-0.232.141.1
 
 Aussetzung des nationalen Verfahrens
 
@@ -740,7 +720,21 @@ nach Artikel 22 massgeblichen Frist nicht prüfen oder bearbeiten.
 (2) Unbeschadet des Absatzes 1 kann jedes Bestimmungsamt auf ausdrücklichen
 Antrag des Anmelders die Bearbeitung oder Prüfung der internationalen Anmeldung
 jederzeit aufnehmen.
+
+22
+23
+
+14
+
+Fassung gemäss Ziff. I der Änderung vom 3. Okt. 2001, in Kraft seit 1. April 2002
+(AS 2005 1507).
+Fassung gemäss der am 1. Jan. 1985 in Kraft getretenen Änd. (AS 1984 1538).
+
+Internationale Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
+
 Art. 24
+
+0.232.141.1
 
 Möglicher Verlust der Wirkung in den Bestimmungsstaaten
 
@@ -782,15 +776,20 @@ zu stellen.
 dass innerhalb der vorgeschriebenen Frist die nationale Gebühr (falls sie erhoben wird) bezahlt und eine geeignete Übersetzung (wie vorgeschrieben)
 übermittelt worden ist, eine Entscheidung darüber, ob die Ablehnung, die
 Erklärung oder die Feststellung, auf die sich Absatz 1 bezieht, nach diesem
+Vertrag und der Ausführungsordnung24 zu Recht getroffen worden sind;
+stellt es fest, dass die Ablehnung oder die Erklärung auf eine versehentliche
+Massnahme oder Unterlassung des Anmeldeamts, beziehungsweise die Feststellung auf eine versehentliche Massnahme oder Unterlassung des Internationalen Büros zurückzuführen sind, so behandelt es die internationale
+
+24
+
+SR 0.232.141.11
+
 15
 
 0.232.141.1
 
 Gewerblicher Rechtsschutz
 
-Vertrag und der Ausführungsordnung24 zu Recht getroffen worden sind;
-stellt es fest, dass die Ablehnung oder die Erklärung auf eine versehentliche
-Massnahme oder Unterlassung des Anmeldeamts, beziehungsweise die Feststellung auf eine versehentliche Massnahme oder Unterlassung des Internationalen Büros zurückzuführen sind, so behandelt es die internationale
 Anmeldung, was die Wirkungen in dem Staat dieses Bestimmungsamts betrifft, so, als wäre das Versehen nicht vorgekommen.
 b)
 
@@ -830,7 +829,9 @@ nationale Anmeldung einzureichen, so kann die internationale Anmeldung vom
 Bestimmungsamt zurückgewiesen werden.
 (4) Enthält das nationale Recht eines Bestimmungsstaats in Bezug auf Form und
 Inhalt nationaler Anmeldungen Vorschriften, die aus der Sicht des Anmelders milder
-24
+sind, als die in diesem Vertrag und in der Ausführungsordnung enthaltenen Vorschriften in Bezug auf internationale Anmeldungen, so können das nationale Amt,
+die Gerichte und andere zuständige Stellen dieses Staates sowie die für diesen Staat
+handelnden Stellen auf internationale Anmeldungen die zuerst genannten Vorschriften statt der zuletzt genannten anwenden, sofern der Anmelder nicht darauf besteht,
 25
 26
 
@@ -838,15 +839,11 @@ Inhalt nationaler Anmeldungen Vorschriften, die aus der Sicht des Anmelders mild
 
 SR 0.232.141.11
 SR 0.232.141.11
-SR 0.232.141.11
 
-Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
+Internationale Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
 
 0.232.141.1
 
-sind, als die in diesem Vertrag und in der Ausführungsordnung enthaltenen Vorschriften in Bezug auf internationale Anmeldungen, so können das nationale Amt,
-die Gerichte und andere zuständige Stellen dieses Staates sowie die für diesen Staat
-handelnden Stellen auf internationale Anmeldungen die zuerst genannten Vorschriften statt der zuletzt genannten anwenden, sofern der Anmelder nicht darauf besteht,
 dass die Vorschriften dieses Vertrags und der Ausführungsordnung auf seine internationale Anmeldung angewendet werden.
 (5) Der Vertrag und die Ausführungsordnung können nicht dahin verstanden werden, dass sie die Freiheit eines Vertragsstaats zur freien Bestimmung der materiellen
 Voraussetzungen der Patentfähigkeit einschränken. Insbesondere dient jede den
@@ -879,6 +876,12 @@ Beschreibung und die Zeichnungen im Verfahren vor dem Bestimmungsamt innerhalb d
 (2) Die Änderungen dürfen nicht über den Offenbarungsgehalt der internationalen
 Anmeldung im Anmeldezeitpunkt hinausgehen, sofern es das nationale Recht des
 Bestimmungsstaats nicht zulässt, dass sie darüber hinausgehen.
+(3) Soweit der Vertrag und die Ausführungsordnung27 keine ausdrückliche Regelung treffen, müssen die Änderungen in jeder Hinsicht dem nationalen Recht des
+Bestimmungsstaats entsprechen.
+
+27
+
+SR 0.232.141.11
 
 17
 
@@ -886,8 +889,6 @@ Bestimmungsstaats nicht zulässt, dass sie darüber hinausgehen.
 
 Gewerblicher Rechtsschutz
 
-(3) Soweit der Vertrag und die Ausführungsordnung27 keine ausdrückliche Regelung treffen, müssen die Änderungen in jeder Hinsicht dem nationalen Recht des
-Bestimmungsstaats entsprechen.
 (4) Verlangt das Bestimmungsamt eine Übersetzung der internationalen Anmeldung, so müssen die Änderungen in der Sprache der Übersetzung eingereicht werden.
 Art. 29
 
@@ -921,24 +922,20 @@ eintreten.
 Wirkungen nach Absatz 1 erst von dem Zeitpunkt an eintreten, zu dem das nationale
 Amt oder das für diesen Staat handelnde Amt ein Exemplar der nach Artikel 21
 veröffentlichten internationalen Anmeldung erhalten hat. Das genannte Amt veröffentlicht das Empfangsdatum in seinem Blatt so früh wie möglich.
-
-27
-
-18
-
-SR 0.232.141.11
-
-Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
-
 Art. 30
-
-0.232.141.1
 
 Vertraulicher Charakter der internationalen Anmeldung
 
 (1) a) Ausser auf Antrag des Anmelders oder mit seiner Einwilligung dürfen,
 vorbehaltlich des Buchstaben b, das Internationale Büro und die Internationalen Recherchenbehörden keiner Person oder Behörde Einsicht in eine internationale Anmeldung gewähren, bevor die internationale Veröffentlichung der Anmeldung erfolgt ist.
+
+18
+
+Internationale Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
+
 b)
+
+0.232.141.1
 
 Buchstabe a ist auf Übermittlungen an die zuständige Internationale Recherchenbehörde sowie auf Übermittlungen nach Artikel 13 und nach Artikel 20
 nicht anzuwenden.
@@ -969,12 +966,6 @@ Anmeldung oder eine Übersetzung dieser Anmeldung allgemein veröffentlichen,
 bevor die internationale Veröffentlichung erfolgt ist oder, wenn die internationale
 Veröffentlichung bei Ablauf von 20 Monaten ab Prioritätsdatum noch nicht stattgefunden hat, vor Ablauf von 20 Monaten nach diesem Prioritätsdatum.
 
-19
-
-0.232.141.1
-
-Gewerblicher Rechtsschutz
-
 Kapitel II
 Die internationale vorläufige Prüfung
 Art. 31
@@ -984,8 +975,17 @@ Antrag auf internationale vorläufige Prüfung
 (1) Auf Antrag des Anmelders erfolgt eine internationale vorläufige Prüfung der
 Anmeldung nach Massgabe der folgenden Vorschriften und der Ausführungsordnung28.
 (2) a) Jeder Anmelder, der im Sinne der Ausführungsordnung seinen Sitz oder
-Wohnsitz in einem Vertragsstaat hat oder Staatsangehöriger eines Vertragsstaats ist, für den Kapitel II verbindlich ist, und dessen internationale Anmeldung bei dem Anmeldeamt dieses Staates oder dem für diesen Staat handelnden Anmeldeamt eingereicht worden ist, kann einen Antrag auf
-internationale vorläufige Prüfung stellen.
+Wohnsitz in einem Vertragsstaat hat oder Staatsangehöriger eines Vertragsstaats ist, für den Kapitel II verbindlich ist, und dessen internationale An28
+
+SR 0.232.141.11
+
+19
+
+0.232.141.1
+
+Gewerblicher Rechtsschutz
+
+meldung bei dem Anmeldeamt dieses Staates oder dem für diesen Staat handelnden Anmeldeamt eingereicht worden ist, kann einen Antrag auf internationale vorläufige Prüfung stellen.
 b)
 
 Die Versammlung kann durch Beschluss zur Einreichung internationaler
@@ -1011,18 +1011,7 @@ Jede nachträgliche Auswahlerklärung ist beim Internationalen Büro einzureiche
 
 (7) Jedes ausgewählte Amt ist über seine Benennung als ausgewähltes Amt zu
 benachrichtigen.
-
-28
-
-20
-
-SR 0.232.141.11
-
-Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
-
 Art. 32
-
-0.232.141.1
 
 Die mit der internationalen vorläufigen Prüfung beauftragte Behörde
 
@@ -1034,7 +1023,13 @@ internationalen vorläufigen Prüfung beauftragten Behörde oder den interessier
 mit der internationalen vorläufigen Prüfung beauftragten Behörden und dem Internationalen Büro.
 (3) Artikel 16 Absatz 3 ist sinngemäss auf die mit der internationalen vorläufigen
 Prüfung beauftragten Behörden anzuwenden.
+20
+
+Internationale Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
+
 Art. 33
+
+0.232.141.1
 
 Die internationale vorläufige Prüfung
 
@@ -1058,18 +1053,7 @@ Merkmale aufstellen.
 (6) Bei der internationalen vorläufigen Prüfung sind alle Unterlagen zu berücksichtigen, die im internationalen Recherchenbericht aufgeführt sind. Es kann auch jede
 weitere Unterlage in Betracht gezogen werden, die in dem betreffenden Fall als
 einschlägig anzusehen ist.
-29
-30
-
-SR 0.232.141.11
-SR 0.232.01/.04
-
-21
-
-0.232.141.1
 Art. 34
-
-Gewerblicher Rechtsschutz
 
 Das Verfahren vor der mit der internationalen vorläufigen Prüfung
 beauftragten Behörde
@@ -1080,10 +1064,25 @@ Vertrags und der Ausführungsordnung mit dieser Behörde schliesst.
 (2) a) Der Anmelder hat das Recht, mündlich und schriftlich mit der mit der internationalen vorläufigen Prüfung beauftragten Behörde zu verkehren.
 b)
 
-Der Anmelder hat das Recht, die Ansprüche, die Beschreibung und die
-Zeichnungen in der vorgeschriebenen Weise und innerhalb der vorgeschriebenen Frist vor der Erstellung des internationalen vorläufigen Prüfungsberichts zu ändern. Die Änderung darf nicht über den Offenbarungsgehalt
-der internationalen Anmeldung im Anmeldezeitpunkt hinausgehen.
+29
+30
+31
 
+Der Anmelder hat das Recht, die Ansprüche, die Beschreibung und die
+Zeichnungen in der vorgeschriebenen Weise und innerhalb der vorgeschriebenen Frist vor der Erstellung des internationalen vorläufigen Prüfungs-
+
+SR 0.232.141.11
+SR 0.232.01/.04
+SR 0.232.141.11
+
+21
+
+0.232.141.1
+
+Gewerblicher Rechtsschutz
+
+berichts zu ändern. Die Änderung darf nicht über den Offenbarungsgehalt
+der internationalen Anmeldung im Anmeldezeitpunkt hinausgehen.
 c)
 
 Der Anmelder erhält von der mit der internationalen vorläufigen Prüfung beauftragten Behörde wenigstens einen schriftlichen Bescheid, es sei denn,
@@ -1103,11 +1102,6 @@ nicht, so kann diese Behörde den Anmelder auffordern, nach seiner Wahl
 entweder die Ansprüche einzuschränken, um sie auf diese Weise mit den
 Anforderungen in Übereinstimmung zu bringen, oder zusätzliche Gebühren
 zu bezahlen.
-
-31
-
-22
-
 b)
 
 Das nationale Recht jedes ausgewählten Staates kann bestimmen, dass dann,
@@ -1119,30 +1113,32 @@ Amt dieses Staates zahlt.
 
 c)
 
-Kommt der Anmelder der in Buchstabe a genannten Aufforderung nicht innerhalb der vorgeschriebenen Frist nach, so erstellt die mit der internationalen vorläufigen Prüfung beauftragte Behörde einen internationalen vorläufi-
-
-SR 0.232.141.11
-
-Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
-
-0.232.141.1
-
-gen Prüfungsbericht über jene Teile der internationalen Anmeldung, die sich
+Kommt der Anmelder der in Buchstabe a genannten Aufforderung nicht innerhalb der vorgeschriebenen Frist nach, so erstellt die mit der internationalen vorläufigen Prüfung beauftragte Behörde einen internationalen vorläufigen Prüfungsbericht über jene Teile der internationalen Anmeldung, die sich
 auf das beziehen, was als Haupterfindung anzusehen ist, und nimmt einen
 entsprechenden Hinweis in den Bericht auf. Das nationale Recht jedes ausgewählten Staates kann vorsehen, dass dann, wenn sein nationales Amt die
 Aufforderung der mit der internationalen vorläufigen Prüfung beauftragten
 Behörde für gerechtfertigt hält, solche Teile der internationalen Anmeldung,
 die sich nicht auf die Haupterfindung beziehen, hinsichtlich der Rechtswirkungen in diesem Staat als zurückgenommen gelten, falls der Anmelder keine besondere Gebühr an dieses Amt zahlt.
+
 (4) a) Falls nach Auffassung der mit der internationalen vorläufigen Prüfung
 beauftragten Behörde
 i) die internationale Anmeldung einen Gegenstand betrifft, in Bezug auf
-den die mit der internationalen vorläufigen Prüfung beauftragte Behörde nach der Ausführungsordnung nicht verpflichtet ist, eine internationale vorläufige Prüfung durchzuführen und im vorliegenden Fall auch
+den die mit der internationalen vorläufigen Prüfung beauftragte Behör22
+
+Internationale Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
+
+ii)
+
+0.232.141.1
+
+de nach der Ausführungsordnung nicht verpflichtet ist, eine internationale vorläufige Prüfung durchzuführen und im vorliegenden Fall auch
 beschliesst, keine solche Prüfung durchzuführen, oder
-ii) die Beschreibung, die Ansprüche oder die Zeichnungen so unklar sind
+die Beschreibung, die Ansprüche oder die Zeichnungen so unklar sind
 oder die Ansprüche so unzureichend durch die Beschreibung gestützt
 sind, dass kein sinnvolles Gutachten über die Neuheit, über das Beruhen auf einer erfinderischen Tätigkeit (Nichtoffensichtlichkeit) oder
 über die gewerbliche Anwendbarkeit der beanspruchten Erfindung
 möglich ist,
+
 so prüft die Behörde nicht, ob die in Artikel 33 Absatz 1 aufgeführten
 Merkmale vorliegen, und teilt dem Anmelder ihre Auffassung und die Gründe dafür mit.
 b)
@@ -1163,26 +1159,26 @@ Absätze 1 bis 4 festgelegt sind. Diese Feststellung wird durch die Anführung d
 Unterlagen, auf welche sich die Beurteilung stützt, sowie durch Erklärungen ergänzt,
 die nach den Umständen erforderlich sind. Die Feststellung ist ferner durch andere
 in der Ausführungsordnung32 vorgesehene Bemerkungen zu ergänzen.
-32
-
-SR 0.232.141.11
-
-23
-
-0.232.141.1
-
-Gewerblicher Rechtsschutz
-
 (3) a) Lassen sich zur Zeit der Erstellung des internationalen vorläufigen Prüfungsberichts nach Auffassung der mit der internationalen vorläufigen Prüfung beauftragten Behörde irgendwelche der unter Artikel 34 Absatz 4
 Buchstabe a aufgeführten Umstände feststellen, so wird auf diese Auffassung indem Bericht unter Angabe von Gründen hingewiesen. Der Bericht
 darf in diesem Falle keine Feststellungen der in Absatz 2 angeführten Art
 enthalten.
 b)
 
-Art. 36
+32
 
 Lässt sich ein in Artikel 34 Absatz 4 Buchstabe b aufgeführter Umstand feststellen, so wird in den internationalen vorläufigen Prüfungsbericht im Hinblick auf die in Betracht kommenden Ansprüche der in Buchstabe a vorgesehene Hinweis aufgenommen, während im Hinblick auf die anderen
 Ansprüche eine Feststellung nach Absatz 2 getroffen wird.
+
+SR 0.232.141.11
+
+23
+
+0.232.141.1
+Art. 36
+
+Gewerblicher Rechtsschutz
+
 Übermittlung, Übersetzung und Übersendung des internationalen
 vorläufigen Prüfungsberichts
 
@@ -1216,15 +1212,9 @@ gilt der Antrag als zurückgenommen.
 (3) a) Die Zurücknahme ist dem Internationalen Büro mitzuteilen.
 b)
 
-24
-
 Das Internationale Büro unterrichtet jedes betroffene ausgewählte Amt und
 die mit der internationalen vorläufigen Prüfung beauftragte Behörde von der
 Zurücknahme.
-
-Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
-
-0.232.141.1
 
 (4) a) Vorbehaltlich des Buchstaben b gilt die Zurücknahme eines Antrags oder der
 Auswahlerklärung, falls das nationale Recht dieses Staates nichts anderes
@@ -1232,13 +1222,19 @@ bestimmt, mit Wirkung für diesen Staat als Zurücknahme der internationalen
 Anmeldung.
 b)
 
+24
+
 Erfolgt die Zurücknahme des Antrags oder die Zurücknahme der Auswahlerklärung vor Ablauf der jeweils anwendbaren Frist nach Artikel 22, so gilt
 sie nicht als Zurücknahme der internationalen Anmeldung; jedoch kann das
 Recht jedes Vertragsstaats vorsehen, dass diese Vergünstigung nur dann gilt,
 wenn sein nationales Amt innerhalb der vorgenannten Frist ein Exemplar der
 internationalen Anmeldung mit einer Übersetzung (wie vorgeschrieben) erhalten hat und die nationalen Gebühren gezahlt worden sind.
 
+Internationale Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
+
 Art. 38
+
+0.232.141.1
 
 Vertraulicher Charakter der internationalen vorläufigen Prüfung
 
@@ -1270,17 +1266,7 @@ Fristen ablaufen.
 
 (2) Die in Artikel 11 Absatz 3 genannte Wirkung endet in dem ausgewählten Staat
 mit den gleichen Folgen wie die Zurücknahme einer nationalen Anmeldung in
-diesem Staat, falls der Anmelder die in Absatz 1 Buchstabe a vorgesehenen Hand33
-
-Bestimmung geändert am 1. Jan. 1985 (AS 1984 1538).
-
-25
-
-0.232.141.1
-
-Gewerblicher Rechtsschutz
-
-lungen nicht innerhalb der gemäss Absatz 1 Buchstaben a oder b massgeblichen
+diesem Staat, falls der Anmelder die in Absatz 1 Buchstabe a vorgesehenen Handlungen nicht innerhalb der gemäss Absatz 1 Buchstaben a oder b massgeblichen
 Frist vornimmt.
 (3) Jedes ausgewählte Amt kann die in Artikel 11 Absatz 3 genannte Wirkung auch
 für den Fall aufrechterhalten, dass der Anmelder die Erfordernisse des Absatzes 1
@@ -1294,6 +1280,16 @@ ausgewählter Staat benannt worden, so ist Artikel 23 auf einen solchen Staat ni
 anwendbar; das nationale Amt dieses Staates oder das für diesen Staat handelnde
 Amt darf die internationale Anmeldung vorbehaltlich des Absatzes 2 nicht vor dem
 Ablauf der nach Artikel 39 massgeblichen Frist prüfen oder bearbeiten.
+33
+
+Fassung gemäss der am 1. Jan. 1985 in Kraft getretenen Änd. (AS 1984 1538).
+
+25
+
+0.232.141.1
+
+Gewerblicher Rechtsschutz
+
 (2) Unbeschadet des Absatzes 1 kann auf ausdrücklichen Antrag des Anmelders
 jedes ausgewählte Amt die Prüfung und Bearbeitung der internationalen Anmeldung
 jederzeit aufnehmen.
@@ -1322,16 +1318,6 @@ Ein ausgewähltes Amt, das den internationalen vorläufigen Prüfungsbericht erh
 kann nicht verlangen, dass der Anmelder Kopien oder Auskünfte über den Inhalt
 von Unterlagen zur Verfügung stellt, die sich auf die Prüfung der gleichen internationalen Anmeldung durch ein anderes ausgewähltes Amt beziehen.
 
-34
-
-26
-
-SR 0.232.141.11
-
-Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
-
-0.232.141.1
-
 Kapitel III
 Gemeinsame Bestimmungen
 Art. 43
@@ -1344,7 +1330,19 @@ kann der Anmelder, wie in der Ausführungsordnung35 vorgesehen, angeben, dass
 mit seiner internationalen Anmeldung in diesem Staat an Stelle der Erteilung eines
 Patents die Erteilung eines Erfinderscheins, eines Gebrauchszertifikats oder eines
 Gebrauchsmusters beantragt wird oder dass die Anmeldung auf die Erteilung eines
-Zusatzpatents, Zusatzzertifikats, Zusatzerfinderscheins oder Zusatzgebrauchszertifikats gerichtet ist; die Wirkung richtet sich nach der Wahl des Anmelders. Für
+Zusatzpatents, Zusatzzertifikats, Zusatzerfinderscheins oder Zusatzgebrauchs34
+35
+
+26
+
+SR 0.232.141.11
+SR 0.232.141.11
+
+Internationale Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
+
+0.232.141.1
+
+zertifikats gerichtet ist; die Wirkung richtet sich nach der Wahl des Anmelders. Für
 die Zwecke dieses Artikels und jede dazugehörige Regel ist Artikel 2 Ziffer ii nicht
 anzuwenden.
 Art. 44
@@ -1368,19 +1366,7 @@ können.
 Staates kann vorgesehen werden, dass jede Bestimmung oder Auswahl eines solchen
 Staates in der internationalen Anmeldung als Hinweis auf den Wunsch anzusehen
 ist, ein regionales Patent nach dem regionalen Patentvertrag zu erhalten.
-
-35
-36
-
-SR 0.232.141.11
-SR 0.232.141.11
-
-27
-
-0.232.141.1
 Art. 46
-
-Gewerblicher Rechtsschutz
 
 Unrichtige Übersetzung der internationalen Anmeldung
 
@@ -1394,6 +1380,19 @@ Fristen
 
 (1) Die Einzelheiten für die Berechnung der in diesem Vertrag festgesetzten Fristen
 ergeben sich aus der Ausführungsordnung37.
+
+36
+37
+
+SR 0.232.141.11
+SR 0.232.141.11
+
+27
+
+0.232.141.1
+
+Gewerblicher Rechtsschutz
+
 (2) a) Alle in den Kapiteln I und II dieses Vertrags festgesetzten Fristen können
 unabhängig von einer Revision nach Artikel 60 durch einen Beschluss der
 Vertragsstaaten geändert werden.
@@ -1431,17 +1430,6 @@ Rechtsanwälte, Patentanwälte oder andere Personen, welche befugt sind, vor dem
 nationalen Amt aufzutreten, bei dem die internationale Anmeldung eingereicht
 worden ist, haben auch das Recht, vor dem Internationalen Büro, der zuständigen
 internationalen Recherchenbehörde und der zuständigen mit der internationalen vorläufigen Prüfung beauftragten Behörde in Bezug auf diese Anmeldung aufzutreten.
-37
-38
-
-28
-
-SR 0.232.141.11
-SR 0.232.141.11
-
-Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
-
-0.232.141.1
 
 Kapitel IV
 Technische Dienste
@@ -1452,7 +1440,17 @@ Patentinformationsdienste
 (1) Das Internationale Büro kann Dienste einrichten, durch die technische und
 andere geeignete Informationen, die ihm auf der Grundlage veröffentlichter Unterlagen, insbesondere von Patenten und veröffentlichten Patentanmeldungen zugänglich sind, zur Verfügung gestellt werden (in diesem Artikel als «lnformationsdienste» bezeichnet).
 (2) Das Internationale Büro stellt diese Informationsdienste entweder unmittelbar
-oder durch eine oder mehrere Internationale Recherchenbehörden oder durch besondere nationale oder internationale Einrichtungen, mit denen es eine Vereinbarung
+oder durch eine oder mehrere Internationale Recherchenbehörden oder durch beson38
+
+28
+
+SR 0.232.141.11
+
+Internationale Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
+
+0.232.141.1
+
+dere nationale oder internationale Einrichtungen, mit denen es eine Vereinbarung
 treffen kann, zur Verfügung.
 (3) Die Informationsdienste werden in einer Weise betrieben, dass sie es besonders
 den Vertragsstaaten, die Entwicklungsländer sind, ermöglichen, technische Kenntnisse und technologisches Wissen unter Einschluss von zugänglichem veröffentlichtem Know-how zu erlangen.
@@ -1480,12 +1478,6 @@ Art. 51
 Technische Hilfe
 
 (1) Die Versammlung bildet einen Ausschuss für technische Hilfe (in diesem Artikel als «der Ausschuss» bezeichnet).
-29
-
-0.232.141.1
-
-Gewerblicher Rechtsschutz
-
 (2) a) Die Mitglieder des Ausschusses sind aus dem Kreis der Vertragsstaaten
 auszuwählen; eine angemessene Vertretung der Entwicklungsländer ist sicherzustellen.
 b)
@@ -1494,7 +1486,12 @@ Der Generaldirektor lädt auf eigene Initiative oder auf Antrag des Ausschusses 
 
 (3) a) Der Ausschuss hat die Aufgabe, die technische Hilfe für die Entwicklungsländer unter den Vertragsstaaten bei der Entwicklung ihrer Patentsysteme
 auf nationaler oder regionaler Ebene in die Wege zu leiten und zu überwachen.
+29
+
+0.232.141.1
 b)
+
+Gewerblicher Rechtsschutz
 
 Die technische Hilfe umfasst unter anderem die Ausbildung von Fachleuten,
 die Entsendung von Sachverständigen und die Lieferung von Lehr- und Arbeitsmitteln.
@@ -1526,15 +1523,9 @@ Die Versammlung
 Vertragsstaaten zusammen.
 b)
 
-30
-
 Die Regierung jedes Vertragsstaats wird durch einen Delegierten vertreten,
 der von Stellvertretern, Beratern und Sachverständigen unterstützt werden
 kann.
-
-Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
-
-0.232.141.1
 
 (2) a) Die Versammlung
 i)
@@ -1551,8 +1542,14 @@ iii) erteilt dem Internationalen Büro Weisungen für die Vorbereitung von Revis
 iv) prüft und billigt die Berichte und die Tätigkeit des Generaldirektors betreffend den Verband und erteilt ihm alle zweckdienlichen Weisungen in Fragen, die in die Zuständigkeit des Verbands fallen;
 v)
 
+30
+
 prüft und billigt die Berichte und Tätigkeiten des nach Absatz 9 eingesetzten
 Exekutivausschusses und erteilt dem Ausschuss Weisungen;
+
+Internationale Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
+
+0.232.141.1
 
 vi) legt das Programm fest, beschliesst den Dreijahres-Haushaltsplan des Verbands und billigt seine Rechnungsabschlüsse;
 vii) beschliesst die Finanzvorschriften des Verbands,
@@ -1576,21 +1573,11 @@ stimmen.
 (5) a) Die Hälfte der Vertragsstaaten bildet das Quorum (die für die Beschlussfähigkeit erforderliche Mindestzahl).
 b)
 
-39
-
 Kommt das Quorum nicht zustande, so kann die Versammlung Beschlüsse
 fassen, die jedoch – abgesehen von Beschlüssen, die das eigene Verfahren
 betreffen – nur wirksam werden, wenn das Quorum und die erforderliche
 Mehrheit im schriftlichen Verfahren, wie es in der Ausführungsordnung39
 vorgesehen ist, herbeigeführt wird.
-
-SR 0.232.141.11
-
-31
-
-0.232.141.1
-
-Gewerblicher Rechtsschutz
 
 (6) a) Vorbehaltlich Artikel 47 Absatz 2 Buchstabe b, Artikel 58 Absatz 2 Buchstabe b, Artikel 58 Absatz 3 und Artikel 61 Absatz 2 Buchstabe b fasst die
 Versammlung ihre Beschlüsse mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen.
@@ -1605,6 +1592,17 @@ oder als mit der internationalen vorläufigen Prüfung beauftragte Behörde eing
 ist, wird als Beobachter zur Versammlung zugelassen.
 (9) Übersteigt die Zahl der Vertragsstaaten vierzig, so bildet die Versammlung
 einen Exekutivausschuss. Jede Bezugnahme in diesem Vertrag und der Ausführungsordnung auf den Exekutivausschuss ist als Bezugnahme auf den Exekutivausschuss nach seiner Bildung zu verstehen.
+
+39
+
+SR 0.232.141.11
+
+31
+
+0.232.141.1
+
+Gewerblicher Rechtsschutz
+
 (10) Bis zur Bildung des Exekutivausschusses stellt die Versammlung im Rahmen
 des Programms und des Dreijahres-Haushaltsplans die vom Generaldirektor vorbereiteten Jahresprogramme und Jahreshaushaltspläne auf.
 (11) a)40 Die Versammlung tritt nach Einberufung durch den Generaldirektor alle
@@ -1628,21 +1626,7 @@ b)
 Die Regierung jedes Mitgliedstaats des Exekutivausschusses wird durch einen Delegierten vertreten, der von Stellvertretern, Beratern und Sachverständigen unterstützt werden kann.
 
 (3) Die Zahl der Mitgliedstaaten des Exekutivausschusses entspricht einem Viertel
-der Zahl der Mitgliedstaaten der Versammlung. Bei der Berechnung der zu ver-
-
-40
-41
-
-32
-
-Bestimmung geändert am 3. Mai 1984 (AS 1984 566).
-Ursprünglich Bst. c.
-
-Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
-
-0.232.141.1
-
-gebenden Sitze wird der nach Teilung durch vier verbleibende Rest nicht berücksichtigt.
+der Zahl der Mitgliedstaaten der Versammlung. Bei der Berechnung der zu vergebenden Sitze wird der nach Teilung durch vier verbleibende Rest nicht berücksichtigt.
 (4) Bei der Wahl der Mitglieder des Exekutivausschusses trägt die Versammlung
 einer angemessenen geographischen Verteilung Rechnung.
 (5) a) Die Mitglieder des Exekutivausschusses üben ihr Amt vom Schluss der
@@ -1660,6 +1644,18 @@ Die Versammlung regelt die Einzelheiten der Wahl und der etwaigen Wiederwahl der
 i) bereitet den Entwurf der Tagesordnung der Versammlung vor;
 ii) unterbreitet der Versammlung Vorschläge zu den vom Generaldirektor
 vorbereiteten Entwürfen des Programms und des Zweijahres-Haushaltsplans42 des Verbands;
+40
+41
+
+32
+
+Fassung gemäss der am 3. Mai 1984 in Kraft getretenen Änd. (AS 1984 566).
+Ursprünglich Bst. c.
+
+Internationale Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
+
+0.232.141.1
+
 iii) . . . 43
 iv) unterbreitet der Versammlung mit entsprechenden Bemerkungen die
 periodischen Berichte des Generaldirektors und die jährlichen Berichte
@@ -1684,19 +1680,6 @@ einer ausserordentlichen Tagung zusammen, entweder auf Initiative des Generaldir
 Exekutivausschusses es verlangt.
 
 (8) a) Jeder Mitgliedstaat des Exekutivausschusses verfügt über eine Stimme.
-
-42
-43
-
-Bestimmung geändert am 3. Mai 1984 (AS 1984 566).
-Bestimmung aufgehoben am 3. Mai 1984 (AS 1984 566).
-
-33
-
-0.232.141.1
-
-Gewerblicher Rechtsschutz
-
 b)
 
 Die Hälfte der Mitglieder des Exekutivausschusses bildet das Quorum.
@@ -1725,6 +1708,19 @@ Das Internationale Büro
 
 (1) Die Verwaltungsaufgaben des Verbands werden vom Internationalen Büro
 wahrgenommen.
+
+42
+43
+
+Fassung gemäss der am 3. Mai 1984 in Kraft getretenen Änd. (AS 1984 566).
+Fassung gemäss der am 3. Mai 1984 in Kraft getretenen Änd. (AS 1984 566).
+
+33
+
+0.232.141.1
+
+Gewerblicher Rechtsschutz
+
 (2) Das Internationale Büro besorgt das Sekretariat der verschiedenen Organe des
 Verbands.
 (3) Der Generaldirektor ist der höchste Beamte des Verbands und vertritt den Verband.
@@ -1740,11 +1736,6 @@ des Personals ist von Amts wegen Sekretär dieser Organe.
 (7) a) Das Internationale Büro bereitet in Übereinstimmung mit den Anweisungen
 der Versammlung und in Zusammenarbeit mit dem Exekutivausschuss die
 Revisionskonferenzen vor.
-
-44
-
-34
-
 b)
 
 Das Internationale Büro kann bei der Vorbereitung der Revisionskonferenzen zwischenstaatliche sowie internationale nichtstaatliche Organisationen
@@ -1754,12 +1745,6 @@ c)
 
 Der Generaldirektor und die von ihm bestimmten Personen nehmen ohne
 Stimmrecht an den Beratungen der Revisionskonferenzen teil.
-
-SR 0.232.141.11
-
-Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
-
-0.232.141.1
 
 (8) Das Internationale Büro nimmt alle anderen Aufgaben wahr, die ihm übertragen
 werden.
@@ -1774,9 +1759,19 @@ ernennt seine Mitglieder; hierbei ist einer angemessenen Vertretung der
 Entwicklungsländer Rechnung zu tragen.
 b)
 
+44
+
+34
+
 Die Internationalen Recherchenbehörden und die mit der internationalen
 vorläufigen Prüfung beauftragten Behörden sind von Amtes wegen Mitglieder des Ausschusses. Ist eine solche Behörde das nationale Amt eines Vertragsstaats, so darf dieser Staat in dem Ausschüsse nicht zusätzlich vertreten
 sein.
+
+SR 0.232.141.11
+
+Internationale Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
+
+0.232.141.1
 
 c)
 
@@ -1813,13 +1808,7 @@ beauftragte Behörden und an alle oder einzelne Anmeldeämter richten.
 (6) a) Der Generaldirektor übermittelt dem Exekutivausschuss in allen Fällen den
 Wortlaut aller Ratschläge oder Empfehlungen des Ausschusses. Er kann
 hierzu Stellung nehmen.
-
-35
-
-0.232.141.1
 b)
-
-Gewerblicher Rechtsschutz
 
 Der Exekutivausschuss kann sich zu dem Rat, der Empfehlung oder zu jeder
 anderen Massnahme des Ausschusses äussern und kann den Ausschuss bitten, in dessen Aufgabenbereich fallende Fragen zu prüfen und über sie zu
@@ -1837,8 +1826,12 @@ Finanzen
 b)
 
 Der Haushaltsplan des Verbands umfasst die eigenen Einnahmen und Ausgaben des Verbands und dessen Beitrag zum Haushaltsplan der gemeinsamen Ausgaben der Verbände, die von der Organisation verwaltet werden.
+35
 
+0.232.141.1
 c)
+
+Gewerblicher Rechtsschutz
 
 Als gemeinsame Ausgaben der Verbände gelten die Ausgaben, die nicht
 ausschliesslich dem Verband, sondern auch einem oder mehreren anderen
@@ -1870,10 +1863,6 @@ Defizits zu leisten.
 
 36
 
-Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
-
-0.232.141.1
-
 b)
 
 Die Höhe dieser Zuschüsse jedes Vertragsstaats wird von der Versammlung
@@ -1899,6 +1888,10 @@ Buchstabe b vorgenommen hat, kann sein Stimmrecht in keinem Organ des
 Verbands ausüben. Jedoch kann jedes Organ des Verbands einem solchen
 Staat die Ausübung des Stimmrechts in diesem Organ weiterhin gestatten,
 falls und solange es überzeugt ist, dass der Zahlungsverzug auf unvermeidbare aussergewöhnliche Umstände zurückzuführen ist.
+
+Internationale Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
+
+0.232.141.1
 
 (6) Wird der Haushaltsplan nicht vor Beginn eines neuen Rechnungsjahrs beschlossen, so wird der Haushaltsplan des Vorjahrs nach Massgabe der Finanzvorschriften
 übernommen.
@@ -1928,13 +1921,7 @@ dieser Staat Vorschüsse gewährt, wenn der Betriebsmittelfonds nicht ausreicht.
 gewährt werden, sind in jedem Fall Gegenstand besonderer Vereinbarungen
 zwischen diesem Staat und der Organisation. Solange dieser Staat verpflichtet ist, Vorschüsse zu gewähren, hat er von Amts wegen einen Sitz in der
 Versammlung und im Exekutivausschuss.
-
-37
-
-0.232.141.1
 b)
-
-Gewerblicher Rechtsschutz
 
 Der in Buchstabe a bezeichnete Staat und die Organisation sind berechtigt,
 die Verpflichtung zur Gewährung von Vorschüssen durch schriftliche Notifikation zu kündigen. Die Kündigung wird drei Jahre nach Ablauf des Jahres
@@ -1957,6 +1944,16 @@ ii)
 verwaltungstechnische Erfordernisse, Angelegenheiten oder Verfahren,
 
 iii) Einzelheiten, die für die Durchführung des Vertrags zweckmässig sind.
+45
+
+SR 0.232.141.11
+
+37
+
+0.232.141.1
+
+Gewerblicher Rechtsschutz
+
 (2) a) Die Versammlung kann die Ausführungsordnung ändern.
 b)
 
@@ -1984,16 +1981,6 @@ Generaldirektor unter Aufsicht der Versammlung vor.
 (5) Im Falle mangelnder Übereinstimmung zwischen den Bestimmungen des Vertrags und den Bestimmungen der Ausführungsordnung haben die Bestimmungen des
 Vertrags den Vorrang.
 
-45
-
-38
-
-SR 0.232.141.11
-
-Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
-
-0.232.141.1
-
 Kapitel VI
 Streitigkeiten
 Art. 59
@@ -2008,6 +1995,18 @@ werden, sofern die beteiligten Staaten nicht eine andere Regelung vereinbaren. D
 Vertragsstaat, der die Streitigkeit vor den Internationalen Gerichtshof bringt, hat dies
 dem Internationalen Büro mitzuteilen; dieses setzt die anderen Vertragsstaaten
 davon in Kenntnis.
+
+46
+47
+
+38
+
+SR 0.232.141.11
+SR 0.193.501
+
+Internationale Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
+
+0.232.141.1
 
 Kapitel VII
 Revision und Änderungen
@@ -2031,20 +2030,8 @@ Artikel 55 Absätze 4 bis 8, Artikel 56 und Artikel 57 können von jedem
 Mitgliedstaat der Versammlung, vom Exekutivausschuss oder vom Generaldirektor unterbreitet werden.
 b)
 
-46
-47
-
 Diese Vorschläge werden vom Generaldirektor mindestens sechs Monate,
 bevor sie in der Versammlung beraten werden, den Vertragsstaaten mitgeteilt.
-
-SR 0.232.141.11
-SR 0.193.501
-
-39
-
-0.232.141.1
-
-Gewerblicher Rechtsschutz
 
 (2) a) Änderungen der in Absatz 1 genannten Artikel werden durch die Versammlung beschlossen.
 b)
@@ -2067,6 +2054,12 @@ c)
 Jede in Übereinstimmung mit Buchstabe a angenommene Änderung bindet
 alle Staaten, die nach dem Zeitpunkt, in dem die Änderung in Übereinstimmung mit Buchstabe a in Kraft getreten ist, Mitglieder der Versammlung
 werden.
+
+39
+
+0.232.141.1
+
+Gewerblicher Rechtsschutz
 
 Kapitel VIII
 Schlussbestimmungen
@@ -2091,20 +2084,7 @@ Schutz des gewerblichen Eigentums49 ist auf diesen Vertrag anzuwenden.
 stillschweigende Hinnahme der tatsächlichen Lage eines Gebiets, auf das dieser
 Vertrag durch einen Vertragsstaat auf Grund des genannten Absatzes anwendbar
 gemacht wird, durch einen anderen Vertragsstaat in sich schliesst.
-
-48
-49
-
-40
-
-SR 0.232.01/.04
-SR 0.232.04
-
-Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
-
 Art. 63
-
-0.232.141.1
 
 Inkrafttreten des Vertrags
 
@@ -2129,6 +2109,18 @@ nicht Gebrauchsmusteranmeldungen.
 
 (2) Vorbehaltlich des Absatzes 3 tritt der Vertrag für jeden Staat, der nicht bei
 Inkrafttreten des Vertrags nach Absatz 1 Mitglied wird, drei Monate nach Hinterlegung seiner Ratifikations- oder Beitrittsurkunde in Kraft.
+48
+49
+
+40
+
+SR 0.232.01/.04
+SR 0.232.04
+
+Internationale Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
+
+0.232.141.1
+
 (3) Kapitel II und die sich darauf beziehenden Bestimmungen der diesem Vertrag
 beigefügten Ausführungsordnung50 werden erst mit dem Tage anwendbar, zu dem
 drei Staaten, die jeder für sich wenigstens eine der in Absatz 1 genannten Bedingungen erfüllen, Mitglieder des Vertrags werden, ohne nach Artikel 64 Absatz 1 erklärt
@@ -2148,21 +2140,9 @@ Staaten, die eine Erklärung nach Buchstabe a abgeben, sind durch die Bestimmung
 kann erklären,
 i)
 
-50
-51
-
 dass die Bestimmungen des Artikels 39 Absatz 1 hinsichtlich der Zuleitung
 eines Exemplars der internationalen Anmeldung und einer Übersetzung
 hiervon (wie vorgeschrieben) für ihn nicht verbindlich sind,
-
-SR 0.232.141.11
-SR 0.232.141.11
-
-41
-
-0.232.141.1
-
-Gewerblicher Rechtsschutz
 
 ii)
 
@@ -2176,6 +2156,10 @@ Staaten, die eine solche Erklärung abgegeben haben, sind entsprechend gebunden.
 
 (3) a) Jeder Staat kann erklären, dass, soweit er betroffen ist, eine internationale
 Veröffentlichung einer internationalen Anmeldung nicht erforderlich ist.
+
+50
+51
+
 b)
 
 Enthält die internationale Anmeldung beim Ablauf von 18 Monaten seit dem
@@ -2188,8 +2172,18 @@ Im Fall des Buchstaben b wird die internationale Anmeldung gleichwohl
 vom Internationalen Büro veröffentlicht:
 i) auf Antrag des Anmelders gemäss den Bestimmungen der Ausführungsordnung,
 ii) wenn eine nationale Anmeldung oder ein Patent, die auf der internationalen Anmeldung beruhen, durch das nationale Amt eines Bestimmungsstaats, der eine Erklärung nach Buchstabe a abgegeben hat, oder
-auf Veranlassung eines solchen Amtes veröffentlicht wird, unverzüglich nach einer derartigen Veröffentlichung, jedoch nicht vor dem Ablauf von 18 Monaten seit dem Prioritätsdatum.
+auf Veranlassung eines solchen Amtes veröffentlicht wird, unverzüg-
 
+SR 0.232.141.11
+SR 0.232.141.11
+
+41
+
+0.232.141.1
+
+Gewerblicher Rechtsschutz
+
+lich nach einer derartigen Veröffentlichung, jedoch nicht vor dem Ablauf von 18 Monaten seit dem Prioritätsdatum.
 (4) a) Jeder Staat, dessen nationales Recht Patenten zu einem früheren Zeitpunkt
 als dem Zeitpunkt ihrer Veröffentlichung Bedeutung für den Stand der
 Technik beimisst, jedoch für Zwecke der Bestimmung des Standes der
@@ -2198,11 +2192,6 @@ Schutz des gewerblichen Eigentums52 nicht dem tatsächlichen Anmeldedatum in die
 internationalen Anmeldung ausserhalb dieses Staates, in der der Staat als
 Bestimmungsstaat benannt wird, für Zwecke der Bestimmung des Standes
 der Technik nicht einer tatsächlichen Anmeldung in diesem Staat gleichgestellt wird.
-
-52
-
-42
-
 b)
 
 Jeder Staat, der eine Erklärung nach Buchstabe a abgibt, ist insoweit nicht
@@ -2213,12 +2202,6 @@ c)
 Jeder Staat, der eine Erklärung nach Buchstabe a abgibt, hat gleichzeitig
 schriftlich mitzuteilen, von welchem Zeitpunkt an und unter welchen Bedingungen internationale Anmeldungen, in denen dieser Staat als Bestimmungsstaat benannt ist, in diesem Staat als zum Stand der Technik gehörend
 gelten. Diese Erklärung kann jederzeit durch Notifikation an den Generaldirektor geändert werden.
-
-SR 0.232.1.04
-
-Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
-
-0.232.141.1
 
 (5) Jeder Staat kann erklären, dass er sich durch Artikel 59 nicht als gebunden
 betrachtet. Auf Streitigkeiten zwischen einem Vertragsstaat, der eine solche Erklärung abgegeben hat, und jedem anderen Vertragsstaat ist Artikel 59 nicht anzuwenden.
@@ -2238,7 +2221,18 @@ Drei-Monats-Frist eingereicht worden sind, keine Wirkung.
 
 (7) Andere Vorbehalte zu diesem Vertrag als die in den Absätzen 1 bis 5 genannten
 Vorbehalte sind nicht zulässig.
+
+52
+
+42
+
+SR 0.232.1.04
+
+Internationale Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
+
 Art. 65
+
+0.232.141.1
 
 Schrittweise Anwendung
 
@@ -2259,17 +2253,6 @@ Kündigung
 
 (1) Jeder Mitgliedstaat kann diesen Vertrag durch eine an den Generaldirektor
 gerichtete Notifikation kündigen.
-
-53
-
-SR 0.232.141.11
-
-43
-
-0.232.141.1
-
-Gewerblicher Rechtsschutz
-
 (2) Die Kündigung wird sechs Monate nach dem Zeitpunkt wirksam, zu dem die
 Notifikation beim Generaldirektor eingegangen ist. Sie lässt die Wirkungen der
 internationalen Anmeldung in dem kündigenden Staat unberührt, falls die internationale Anmeldung vor dem Ablauf der erwähnten Sechs-Monats-Frist eingereicht und,
@@ -2292,6 +2275,17 @@ Hinterlegung
 
 (1) Die Urschrift dieses Vertrags wird, nachdem sie nicht mehr zur Unterzeichnung
 aufliegt, beim Generaldirektor hinterlegt.
+
+53
+
+SR 0.232.141.11
+
+43
+
+0.232.141.1
+
+Gewerblicher Rechtsschutz
+
 (2) Der Generaldirektor übermittelt je zwei von ihm beglaubigte Abschriften dieses
 Vertrags und der diesem Vertrag beigefügten Ausführungsordnung54 den Regierungen aller Mitgliedstaaten der Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums55 und der Regierung jedes anderen Staates, die es verlangt.
 (3) Der Generaldirektor lässt diesen Vertrag beim Sekretariat der Vereinten Nationen registrieren.
@@ -2314,20 +2308,6 @@ die Hinterlegungen von Ratifikations- oder Beitrittsurkunden nach Artikel 62,
 
 iii) den Tag des Inkrafttretens des Vertrags und den Tag, von dem an Kapitel II
 nach Artikel 63 Absatz 3 anwendbar wird,
-54
-55
-56
-
-44
-
-SR 0.232.141.11
-SR 0.232.01/.04
-SR 0.232.01/.04
-
-Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
-
-0.232.141.1
-
 iv) Erklärungen nach Artikel 64 Absätze 1 bis 5,
 v)
 
@@ -2339,13 +2319,21 @@ Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten diesen Vertr
 Geschehen in Washington am neunzehnten Juni tausendneunhundertsiebzig.
 (Es folgen die Unterschriften)
 
-45
+54
+55
+56
+
+44
+
+SR 0.232.141.11
+SR 0.232.01/.04
+SR 0.232.01/.04
+
+Internationale Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
 
 0.232.141.1
 
-Gewerblicher Rechtsschutz
-
-Geltungsbereich am 23. Juni 201157
+Geltungsbereich am 7. April 201457
 Vertragsstaaten
 
 Ratifikation
@@ -2372,6 +2360,7 @@ Benin
 Bosnien und Herzegowina
 Botsuana
 Brasilien
+Brunei
 Bulgarien
 Burkina Faso
 Chile*
@@ -2387,9 +2376,6 @@ Ecuador
 El Salvador
 Estland
 Finnland*
-Frankreich*
-Überseeische Departemente und
-Gebiete*
 
 6. Juni
 2003
@@ -2418,6 +2404,8 @@ Gebiete*
 2003 B
 9. Januar
 1978
+24. April
+2012 B
 21. Februar
 1984 B
 21. Dezember 1988 B
@@ -2446,7 +2434,6 @@ Gebiete*
 1994 B
 1. Juli
 1980
-25. November 1977
 
 6. September 2003
 4. Oktober
@@ -2477,6 +2464,8 @@ Gebiete*
 2003
 9. April
 1978
+24. Juli
+2012
 21. Mai
 1984
 21. März
@@ -2506,28 +2495,20 @@ Gebiete*
 1994
 1. Oktober
 1980
-25. Februar
-1978
-
-25. November 1977
-
-25. Februar
 
 57
 
-46
-
-1978
-
 AS 1978 1027, 1979 160 1124, 1981 79 1755, 1982 1291, 1984 566, 1985 1469,
 1987 706, 1988 1832, 1989 633, 1990 851, 1991 966, 1995 4044, 2004 2587, 2005 1507,
-2006 2113, 2007 1335, 2009 2537 und 2011 3545.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+2006 2113, 2007 1335, 2009 2537, 2011 3545 und 2014 967. Eine aktualisierte Fassung
+des Geltungsbereichs findet sich auf der Internetseite des EDA
+(www.eda.admin.ch/vertraege).
+
+45
 
 0.232.141.1
 
-Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
+Gewerblicher Rechtsschutz
 
 Vertragsstaaten
 
@@ -2537,6 +2518,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Frankreich*
+Überseeische Departemente und
+Gebiete*
 Gabun
 Gambia
 Georgien*
@@ -2549,6 +2533,7 @@ Guinea-Bissau
 Honduras
 Indien*
 Indonesien*
+Iran*
 Irland
 Island
 Israel
@@ -2577,11 +2562,12 @@ Litauen
 Luxemburg
 Madagaskar
 Malawi
-Malaysia*
-Mali
-Malta*
-Marokko
 
+25. November 1977
+
+25. Februar
+
+25. November 1977
 6. März
 1975 B
 9. September 1997 B
@@ -2602,6 +2588,8 @@ Marokko
 7. September 1998 B
 5. Juni
 1997 B
+4. Juli
+2013
 1. Mai
 1992
 23. Dezember 1994 B
@@ -2654,14 +2642,9 @@ Marokko
 1972
 16. Mai
 1972 B
-16. Mai
-2006 B
-19. Juli
-1984 B
-1. Dezember 2006 B
-8. Juli
-1999 B
 
+25. Februar
+1978
 24. Januar
 1978
 9. Dezember 1997
@@ -2680,6 +2663,8 @@ Marokko
 2006
 7. Dezember 1998
 5. September 1997
+4. Oktober
+2013
 1. August
 1992
 23. März
@@ -2732,19 +2717,14 @@ Marokko
 1978
 24. Januar
 1978
-16. August
-2006
-19. Oktober
-1984
-1. März
-2007
-8. Oktober
-1999
-47
+
+46
+
+1978
+
+Internationale Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
 
 0.232.141.1
-
-Gewerblicher Rechtsschutz
 
 Vertragsstaaten
 
@@ -2754,6 +2734,10 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Malaysia*
+Mali
+Malta*
+Marokko
 Mauretanien
 Mazedonien
 Mexiko
@@ -2768,12 +2752,15 @@ Nicaragua
 Niederlande
 Aruba
 Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
 Sint Maarten
 Niger
 Nigeria
 Norwegen*
 Oman
 Österreich
+Panama
 Papua-Neuguinea
 Peru
 Philippinen
@@ -2785,20 +2772,20 @@ Russland*
 Sambia
 San Marino
 São Tomé und Príncipe
+Saudi-Arabien
 Schweden*
 Schweiz
 Senegal
 Serbien
 Seychellen
-Sierra Leone
-Simbabwe
-Singapur
-Slowakei
-Slowenien
-Spanien
-Sri Lanka
-St. Kitts und Nevis
 
+16. Mai
+2006 B
+19. Juli
+1984 B
+1. Dezember 2006 B
+8. Juli
+1999 B
 13. Januar
 1983 B
 10. Mai
@@ -2820,60 +2807,21 @@ St. Kitts und Nevis
 6. Dezember 2002 B
 10. April
 1979
-23. Dezember 1985
 10. April
 1979
 10. April
 1979
-21. Dezember 1992 B
-8. Februar
-2005 B
-1. Oktober
+10. April
 1979
-26. Juli
-2001 B
-23. Januar
-1979
-14. März
-2003 B
-6. März
-2009 B
-17. Mai
-2001
-25. September 1990 B
-24. August
-1992 B
-31. Mai
-2011 B
-23. April
-1979
-29. Dezember 1977
-15. August
-2001 B
-14. September 2004 B
-3. April
-2008 B
-17. Februar
-1978
-14. September 1977
-8. März
-1972
-1. November 1996
-7. August
-2002 B
-17. März
-1997 B
-11. März
-1997 B
-23. November 1994 B
-30. Dezember 1992 N
-1. Dezember 1993 B
-16. August
-1989 B
-26. November 1981 B
-27. Juli
-2005 B
 
+16. August
+2006
+19. Oktober
+1984
+1. März
+2007
+8. Oktober
+1999
 13. April
 1983
 10. August
@@ -2896,10 +2844,56 @@ St. Kitts und Nevis
 2003
 10. Juli
 1979
-1. Januar
-1986
 10. Juli
 1979
+10. Juli
+1979
+10. Juli
+1979
+
+10. April
+1979
+21. Dezember 1992 B
+8. Februar
+2005 B
+1. Oktober
+1979
+26. Juli
+2001 B
+23. Januar
+1979
+7. Juni
+2012 B
+14. März
+2003 B
+6. März
+2009 B
+17. Mai
+2001
+25. September 1990 B
+24. August
+1992 B
+31. Mai
+2011 B
+23. April
+1979
+29. Dezember 1977
+15. August
+2001 B
+14. September 2004 B
+3. April
+2008 B
+3. Mai
+2013 B
+17. Februar
+1978
+14. September 1977
+8. März
+1972
+1. November 1996
+7. August
+2002 B
+
 10. Juli
 1979
 21. März
@@ -2912,6 +2906,7 @@ St. Kitts und Nevis
 2001
 23. April
 1979
+7. September 2012
 14. Juni
 2003
 6. Juni
@@ -2930,6 +2925,8 @@ St. Kitts und Nevis
 14. Dezember 2004
 3. Juli
 2008
+3. August
+2013
 17. Mai
 1978
 24. Januar
@@ -2939,27 +2936,11 @@ St. Kitts und Nevis
 1. Februar
 1997
 7. November 2002
-17. Juni
-1997
-11. Juni
-1997
-23. Februar
-1995
-1. Januar
-1993
-1. März
-1994
-16. November 1989
-26. Februar
-1982
-27. Oktober
-2005
-
-48
+47
 
 0.232.141.1
 
-Zusammenarbeit auf dem Gebiet des Patentwesens. Vertrag
+Gewerblicher Rechtsschutz
 
 Vertragsstaaten
 
@@ -2969,6 +2950,14 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Sierra Leone
+Simbabwe
+Singapur
+Slowakei
+Slowenien
+Spanien
+Sri Lanka
+St. Kitts und Nevis
 St. Lucia*
 St. Vincent und die Grenadinen
 Südafrika*
@@ -2997,6 +2986,18 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+17. März
+1997 B
+11. März
+1997 B
+23. November 1994 B
+30. Dezember 1992 N
+1. Dezember 1993 B
+16. August
+1989 B
+26. November 1981 B
+27. Juli
+2005 B
 30. Mai
 1996 B
 6. Mai
@@ -3041,6 +3042,21 @@ Zypern
 1. Januar
 1998 B
 
+17. Juni
+1997
+11. Juni
+1997
+23. Februar
+1995
+1. Januar
+1993
+1. März
+1994
+16. November 1989
+26. Februar
+1982
+27. Oktober
+2005
 30. August
 1996
 6. August
@@ -3092,17 +3108,11 @@ Zypern
 
 a
 
+48
+
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Weltorganisation für geistiges
-Eigentum: http://www.wipo.int/treaties/fr eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+und englischen Texte können auf der Internetseite der Weltorganisation für geistiges
+Eigentum: www.wipo.int/treaties/fr eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern bezogen werden.
 Dieser Vertrag gilt nicht für Macau.
-
-49
-
-0.232.141.1
-
-50
-
-Gewerblicher Rechtsschutz
