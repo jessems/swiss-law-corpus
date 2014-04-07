@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/13"
 title: "Ordinanza del 7 dicembre 1998 sulla terminologia agricola e sul riconoscimento delle forme di azienda (Ordinanza sulla terminologia agricola, OTerm)"
 short: "OTerm"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20140101-it-pdf-a.pdf"
+version: "2014-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20140408/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20140408-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle forme di azienda
 910.91
 
 (Ordinanza sulla terminologia agricola, OTerm)
-del 7 dicembre 1998 (Stato 1° gennaio 2014)
+del 7 dicembre 1998 (Stato 8 aprile 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 177 capoverso 1 della legge del 29 aprile 19981 sull’agricoltura
@@ -1344,37 +1344,29 @@ Ovini
 
 3.1
 3.2
-3.3
+3.372
 
 Pecore munte
 Altri ovini di oltre 1 anno
+Agnelli fino a 1 anno (compresi nei coefficienti degli animali
+di sesso femminile)
 Capretti fino a 1 anno (compresi nei coefficienti degli animali
 di sesso femminile)
 Agnelli magri (ingrasso) fino a 1/2 anno che non devono essere
 computati sulle madri (ingrasso di agnelli magri su tutto l’arco
 dell’anno)
 
+3.3
 3.4
 
-4.
-
-Caprini
-
-4.1
-4.2
-4.3
-
-Capre munte
-Altri caprini di oltre 1 anno
-Capretti fino a 1 anno (compresi nel coefficiente dell’animale
-di sesso femminile)
-
 71
+72
+
+18
 
 Nuovo testo giusta il n. II dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3901).
-
-18
+Correzione dell’8 apr. 2014 (RU 2014 863).
 
 1,00
 1,00
@@ -1391,19 +1383,31 @@ Nuovo testo giusta il n. II dell’O del 23 ott. 2013, in vigore dal 1° gen. 20
 0,25
 0,17
 0,00
-0,03
-
-0,20
-0,17
 0,00
+0,03
 
 Terminologia agricola. O
 
-4.4
+910.91
+Coefficiente per
+animale
 
+4.
+
+Caprini
+
+4.1
+4.2
+4.3
+
+Capre munte
+Altri caprini di oltre 1 anno
+Capretti fino a 1 anno (compresi nel coefficiente dell’animale
+di sesso femminile)
 Capre nane: tenuta di animali da reddito (grandi effettivi, a scopo
 di lucro)
 
+4.4
 5.
 
 Altri animali da reddito che consumano foraggio grezzo
@@ -1446,6 +1450,8 @@ Suini
 
 7.1
 
+7.6
+
 Scrofe riproduttrici in lattazione (durata di lattazione 4–8
 settimane, 5,7–10,4 cicli per posta)
 Lattonzoli (compresi nel coefficiente della madre)
@@ -1456,11 +1462,6 @@ Suinetti svezzati (trasferiti per l’ingrasso con ca. 25 kg, 8–12 cicli
 o trasferiti per l’ingrasso con ca. 35 kg, 6–8 cicli per posta)
 Rimonte e suini da ingrasso (ca. 3 cicli per posta)
 
-7.2
-7.3
-7.4
-7.5
-7.6
 8.
 
 Pollame da reddito
@@ -1475,20 +1476,18 @@ Polli da ingrasso di ogni età (durata d’ingrasso ca. 40 giorni;
 6,5–7,5 cicli per posta)
 Tacchini di ogni età (ca. 3 cicli per posta)
 Ingrasso preparatorio di tacchini (ca. 6 cicli l’anno)
-Ingrasso di tacchini
-Struzzi fino a 13 mesi
-Struzzi di oltre 13 mesi
+
+7.2
+7.3
+7.4
+7.5
 
 8.4
 8.5
-8.6
-8.7
-8.8
 
-910.91
-Coefficiente per
-animale
-
+0,20
+0,17
+0,00
 0,085
 
 0,80
@@ -1514,14 +1513,25 @@ animale
 0,004
 0,015
 0,005
-0,028
-0,140
-0,260
-
 19
 
 910.91
 
+8.6
+8.7
+8.8
+
 20
 
 Promovimento dell’agricoltura in generale
+
+Ingrasso di tacchini
+Struzzi fino a 13 mesi
+Struzzi di oltre 13 mesi
+
+Coefficiente per
+animale
+
+0,028
+0,140
+0,260
