@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/13"
 title: "Verordnung vom 7. Dezember 1998 über landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen (Landwirtschaftliche Begriffsverordnung, LBV)"
 short: "LBV"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20140101-de-pdf-a.pdf"
+version: "2014-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20140408/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20140408-de-pdf-a.pdf"
 format: "pdf"
 ---
 

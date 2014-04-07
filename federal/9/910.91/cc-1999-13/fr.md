@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/13"
 title: "Ordonnance du 7 décembre 1998 sur la terminologie agricole et la reconnaissance des formes d'exploitation (Ordonnance sur la terminologie agricole, OTerm)"
 short: "OTerm"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20140101-fr-pdf-a.pdf"
+version: "2014-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20140408/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20140408-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -75,7 +75,7 @@ Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1e
 
 910.91
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
 3 Lorsque des époux non séparés, des concubins non séparés ou des personnes liées
 
@@ -237,7 +237,7 @@ Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le
 910.91
 a.
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
 si le bailleur ou le loueur ne détient plus d’animaux de la catégorie pour
 laquelle le local de stabulation est utilisé;
@@ -390,18 +390,18 @@ leurs risques et périls, et en assument ainsi le risque commercial;
 
 Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 3813).
-Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
+Nouvelle teneur selon le ch. I de l’O du 24 avr. 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 1378).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2003, en vigueur depuis le 1er janv. 2014
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3901).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2003, en vigueur depuis le 1er janv. 2014
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3901).
 
 5
 
 910.91
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
 g.
 
@@ -475,9 +475,9 @@ territoire de plusieurs cantons, une unité d’élevage est située dans chacun
 RS 221.213.2
 Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le
 1er juil. 2011 (RO 2011 2381).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2003, en vigueur depuis le 1er janv. 2014
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3901).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2003, en vigueur depuis le 1er janv. 2014
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3901).
 
 O sur la terminologie agricole
@@ -553,7 +553,7 @@ d’une communauté d’exploitation.
 
 Introduit par le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
 (RO 2011 2381).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2003, en vigueur depuis le 1er janv. 2014
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3901).
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4873).
@@ -563,7 +563,7 @@ RS 221.213.2
 
 910.91
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
 Section 2a32
 Prestations pour la production agricole et activités proches
@@ -626,9 +626,9 @@ e.
 les surfaces non agricoles telles que les gravières et les carrières ainsi que les
 cours et les plans d’eau.
 
-Introduite par le ch. I de l’O du 23 oct. 2003, en vigueur depuis le 1er janv. 2014
+Introduite par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3901).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2003, en vigueur depuis le 1er janv. 2014
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3901).
 
 O sur la terminologie agricole
@@ -717,17 +717,17 @@ les surfaces situées dans une zone à bâtir, légalisée après le 31 décembr
 2013;
 RS 921.0
 Introduite par le ch. I de l’O du 9 juin 2006 (RO 2006 2493). Abrogée par le ch. I de
-l’O du 23 oct. 2003, avec effet au 1er janv. 2014 (RO 2013 3901).
+l’O du 23 oct. 2013, avec effet au 1er janv. 2014 (RO 2013 3901).
 Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4873).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2003, en vigueur depuis le 1er janv. 2014
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3901).
 
 9
 
 910.91
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
 d.
 
@@ -756,9 +756,9 @@ c.
 
 la fonction d’entretien est prédominante.
 
-3 Les surfaces au sens de l’al. 1, let. d et e, sont considérées comme surfaces agrico-
+3 Les surfaces au sens de l’al. 1, let. d et e, sont considérées comme surfaces agri-
 
-les utiles si l’exploitant prouve:39
+coles utiles si l’exploitant prouve:39
 a.
 
 que les surfaces sont situées en dehors du périmètre à usage non agricole et
@@ -807,14 +807,14 @@ c.
 
 si le centre de l’exploitation est situé dans la zone frontière suisse.
 
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2003, en vigueur depuis le 1er janv. 2014
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3901).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2003, en vigueur depuis le 1er janv. 2014
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3901).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2003, en vigueur depuis le 1er janv. 2014
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3901).
 RS 221.213.2
-Nouvelle teneur selon le ch. I de l'O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
+Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5869).
 Nouvelle teneur selon le ch. 50 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RO 2007 1469).
@@ -890,7 +890,7 @@ RS 921.01
 910.91
 b.
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
 le fourrage grossier récolté est utilisé dans l’exploitation pour l’affouragement d’hiver.
 
@@ -969,9 +969,9 @@ les cultures pluriannuelles, telles que les sapins de Noël et le roseau de Chin
 (Miscanthus).
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4873).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2003, en vigueur depuis le 1er janv. 2014
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3901).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2003, en vigueur depuis le 1er janv. 2014
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3901).
 
 O sur la terminologie agricole
@@ -1062,7 +1062,7 @@ RS 912.1
 
 910.91
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
 Art. 2652
 
@@ -1114,9 +1114,9 @@ Art. 2954
 
 14
 
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2003, en vigueur depuis le 1er janv. 2014
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3901).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2003, en vigueur depuis le 1er janv. 2014
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3901).
 Abrogé par l’art. 14 de l’O du 8 nov. 2006 sur les désignations «montagne» et «alpage»,
 avec effet au 1er janv. 2007 (RO 2006 4833).
@@ -1181,7 +1181,7 @@ Anciennement avant l’art. 30. Nouvelle teneur selon le ch. I de l’O du 26 no
 en vigueur depuis le 1er janv. 2004 (RO 2003 4873).
 Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4873).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2003, en vigueur depuis le 1er janv. 2014
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3901).
 RS 211.412.11
 Introduit par le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er janv. 2007
@@ -1194,7 +1194,7 @@ RS 211.412.11
 
 910.91
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
 Art. 30
 
@@ -1264,7 +1264,7 @@ Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er
 Abrogé par le ch. I de l’O du 9 juin 2006, avec effet au 1er janv. 2007 (RO 2006 2493).
 Introduit par le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 2493).
-Introduit par le ch. I de l’O du 23 oct. 2003, en vigueur depuis le 1er janv. 2014
+Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3901).
 
 O sur la terminologie agricole
@@ -1323,7 +1323,7 @@ La présente ordonnance entre en vigueur le 1er janvier 1999.
 69
 70
 
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2003, en vigueur depuis le 1er janv. 2014
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3901).
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4873).
@@ -1335,7 +1335,7 @@ Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 
 
 910.91
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
 Annexe71
 (art. 27, al. 1)
@@ -1452,7 +1452,7 @@ importants, à des fins lucratives)
 0,00
 0,085
 
-Nouvelle teneur selon le ch. II de l’O du 23 oct. 2003, en vigueur depuis le 1er janv. 2014
+Nouvelle teneur selon le ch. II de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3901).
 
 O sur la terminologie agricole
@@ -1577,4 +1577,4 @@ Autruches de plus de treize mois
 
 20
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
