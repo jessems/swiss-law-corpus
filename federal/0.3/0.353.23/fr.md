@@ -4,8 +4,8 @@ sr: "0.353.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/90"
 title: "Convention internationale du 13 avril 2005 pour la répression des actes de terrorisme nucléaire"
 lang: "fr"
-version: "2013-05-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20130514/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20130514-fr-pdf-a.pdf"
+version: "2014-04-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20140409/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20140409-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 13 juin 20082
 Instrument de ratification déposé par la Suisse le 15 octobre 2008
 Entrée en vigueur pour la Suisse le 14 novembre 2008
 
-(Etat le 14 mai 2013)
+(Etat le 9 avril 2014)
 
 Les Etats parties à la présente Convention,
 ayant présents à l’esprit les buts et principes de la Charte des Nations Unies3 concernant le maintien de la paix et de la sécurité internationales et le développement des
@@ -701,7 +701,7 @@ Répression des actes de terrorisme nucléaire. Conv. internationale
 
 0.353.23
 
-Champ d’application le 14 mai 20134
+Champ d’application le 9 avril 20144
 Etats parties
 
 Ratification
@@ -723,6 +723,7 @@ Bélarus
 Belgique*
 Brésil
 Burundi
+Canada*
 Chili
 Chine*
 Macao
@@ -738,14 +739,13 @@ El Salvador*
 Emirats arabes unis*
 Espagne
 Fidji
-Finlande
+Finlande**
+France
 Gabon
 Géorgie*
 Guinée-Bissau
 Hongrie
 Iles Salomon
-Inde*
-Iraq
 
 25 mars
 9 mai
@@ -763,6 +763,7 @@ Iraq
 2 octobre
 25 septembre
 24 septembre
+21 novembre
 27 septembre
 8 novembre
 8 novembre
@@ -779,13 +780,12 @@ Iraq
 22 février
 15 mai
 13 janvier
+11 septembre
 1er octobre
 23 avril
 6 août
 12 avril
 24 septembre
-1er décembre
-13 mai
 
 4
 
@@ -807,6 +807,7 @@ Entrée en vigueur
 2009
 2009
 2008
+2013
 2010
 2010
 2010
@@ -823,13 +824,12 @@ Entrée en vigueur
 2007
 2008 A
 2009
+2013
 2007
 2010 A
 2008 A
 2007
 2009 A
-2006
-2013 A
 
 24 avril
 7 juillet
@@ -847,6 +847,7 @@ Entrée en vigueur
 1er novembre
 25 octobre
 24 octobre
+21 décembre
 27 octobre
 8 décembre
 8 décembre
@@ -863,13 +864,12 @@ Entrée en vigueur
 7 juillet
 14 juin
 12 février
+11 octobre
 31 octobre
 23 mai
 5 septembre
 7 juillet
 24 octobre
-7 juillet
-12 juin
 
 2013
 2007
@@ -887,6 +887,7 @@ Entrée en vigueur
 2009
 2009
 2008
+2013
 2010
 2010
 2010
@@ -903,15 +904,14 @@ Entrée en vigueur
 2007
 2008
 2009
+2013
 2007
 2010
 2008
 2007
 2009
-2007
-2013
 
-RO 2009 507, 2009 5667, 2010 3525, 2011 4613, 2013 1483.
+RO 2009 493, 2009 5667, 2010 3525, 2011 4613, 2013 1483, 2014 989.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -926,11 +926,15 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Inde*
+Iraq
 Japon
+Jamaïque
 Kazakhstan
 Kenya
 Kirghizistan
 Kiribati
+Koweït*
 Lesotho
 Lettonie
 Liban
@@ -951,32 +955,32 @@ Nauru
 Nicaragua
 Niger
 Nigéria
+Norvège
 Ouzbékistan*
 Panama
 Paraguay
-Pays-Basb
+Pays-Bas** b
 Pérou
 Pologne
+Qatar*
 République centrafricaine
 République dominicaine
-République tchèque
+République tchèque**
 Roumanie
 Royaume-Uni
 Russie*
 Saint-Vincent-et-les Grenadines*
 Sainte-Lucie*
-Serbie
-Slovaquie
-Slovénie
-Sri Lanka
-Suisse
-Tunisie
 
+1er décembre
+13 mai
 3 août
+27 décembre
 31 juillet
 13 avril
 2 octobre
 26 septembre
+5 septembre
 22 septembre
 25 juillet
 13 novembre
@@ -997,12 +1001,14 @@ Tunisie
 25 février
 2 juillet
 25 septembre
+20 février
 29 avril
 21 juin
 29 janvier
 30 juin
 29 mai
 8 avril
+15 janvier
 19 février
 11 juin
 25 juillet
@@ -1011,22 +1017,20 @@ Tunisie
 29 janvier
 8 juillet
 12 novembre
-26 septembre
-23 mars
-17 décembre
-27 septembre
-15 octobre
-28 septembre
 
 16
 
 Entrée en vigueur
 
+2006
+2013 A
 2007
+2013
 2008
 2006
 2007
 2008
+2013
 2010
 2006
 2006
@@ -1047,12 +1051,14 @@ Entrée en vigueur
 2009
 2008 A
 2012 A
+2014
 2008 A
 2007
 2009
 2010
 2009
 2010
+2014
 2008 A
 2008 A
 2006
@@ -1061,18 +1067,16 @@ Entrée en vigueur
 2007
 2010 A
 2012 A
-2006
-2006
-2009
-2007
-2008
-2010 A
 
+7 juillet
+12 juin
 2 septembre
+26 janvier
 30 août
 7 juillet
 1er novembre
 26 octobre
+5 octobre
 22 octobre
 7 juillet
 7 juillet
@@ -1093,12 +1097,14 @@ Entrée en vigueur
 27 mars
 1er août
 25 octobre
+22 mars
 29 mai
 21 juillet
 28 février
 30 juillet
 28 juin
 8 mai
+14 février
 20 mars
 11 juillet
 7 juillet
@@ -1107,18 +1113,16 @@ Entrée en vigueur
 7 juillet
 7 août
 12 décembre
-7 juillet
-7 juillet
-16 janvier
-27 octobre
-14 novembre
-28 octobre
 
 2007
+2013
+2007
+2014
 2008
 2007
 2007
 2008
+2013
 2010
 2007
 2007
@@ -1139,12 +1143,14 @@ Entrée en vigueur
 2009
 2008
 2012
+2014
 2008
 2007
 2009
 2010
 2009
 2010
+2014
 2008
 2008
 2007
@@ -1153,14 +1159,6 @@ Entrée en vigueur
 2007
 2010
 2012
-2007
-2007
-2010
-2007
-2008
-2010
-
-0.353.23
 
 Répression des actes de terrorisme nucléaire. Conv. internationale
 
@@ -1169,20 +1167,25 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Entrée en vigueur
-
+Serbie
+Slovaquie
+Slovénie
+Sri Lanka
+Suisse
+Tunisie
 Turkménistan
 Turquie*
 Ukraine
 
+26 septembre
+23 mars
+17 décembre
+27 septembre
+15 octobre
+28 septembre
 28 mars
-2008 A
-24 septembre 2012
-25 septembre 2007
-
-27 avril
-24 octobre
-25 octobre
+24 septembre
+25 septembre
 
 *
 **
@@ -1190,6 +1193,36 @@ Ukraine
 a
 b
 
+0.353.23
+
+Entrée en vigueur
+
+2006
+2006
+2009
+2007
+2008
+2010 A
+2008 A
+2012
+2007
+
+7 juillet
+7 juillet
+16 janvier
+27 octobre
+14 novembre
+28 octobre
+27 avril
+24 octobre
+25 octobre
+
+2007
+2007
+2010
+2007
+2008
+2010
 2008
 2012
 2007
@@ -1202,10 +1235,9 @@ compétents chargés de communiquer et de recevoir les informations visées dans
 Les * du champ d’application ci-dessus ne comprennent pas non plus les déclarations de
 tous les Etats parties (voir art. 9, par. 3) concernant la compétence que chaque Etat partie
 a établie en vertu de sa législation nationale conformément à l’art. 9, par. 2.
-Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
-des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international
-public (DDIP), Section des traités internationaux, 3003 Berne.
+Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
+publiées au RO. Les textes originaux peuvent être consultés sous: www.untreaty.un.org
+ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 La Convention ne s’applique pas aux îles Féroé et au Groenland.
 Pour le Royaume en Europe.
 
