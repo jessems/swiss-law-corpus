@@ -4,8 +4,8 @@ sr: "0.353.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/90"
 title: "Internationales Übereinkommen vom 13. April 2005 zur Bekämpfung nuklearterroristischer Handlungen"
 lang: "de"
-version: "2013-05-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20130514/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20130514-de-pdf-a.pdf"
+version: "2014-04-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20140409/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20140409-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Juni 20083
 Schweizerische Ratifikationsurkunde hinterlegt am 15. Oktober 2008
 In Kraft getreten für die Schweiz am 14. November 2008
 
-(Stand am 14. Mai 2013)
+(Stand am 9. April 2014)
 
 Die Vertragsstaaten dieses Übereinkommens,
 eingedenk der Ziele und Grundsätze der Charta4 der Vereinten Nationen5 betreffend
@@ -740,7 +740,7 @@ A, D: hier und im ganzen Artikel «Verwahrer».
 
 Auslieferung
 
-Geltungsbereich am 14. Mai 201321
+Geltungsbereich am 9. April 201421
 Vertragsstaaten
 
 Ratifikation
@@ -770,23 +770,23 @@ Deutschland
 Dominikanische Republik
 El Salvador*
 Fidschi
-Finnland
+Finnland**
+Frankreich
 Gabun
 Georgien*
 Guinea-Bissau
 Indien*
 Irak
+Jamaika
 Japan
+Kanada*
 Kasachstan
+Katar*
 Kenia
 Kirgisistan
 Kiribati
 Komoren
 Kongo (Kinshasa)
-Kroatien
-Kuba*
-Lesotho
-Lettland
 
 25. März
 2013
@@ -825,6 +825,7 @@ Lettland
 2008 B
 13. Januar
 2009
+11. September 2013
 1. Oktober 2007
 23. April
 2010 B
@@ -833,10 +834,14 @@ Lettland
 1. Dezember 2006
 13. Mai
 2013 B
+27. Dezember 2013
 3. August
 2007
+21. November 2013
 31. Juli
 2008
+15. Januar
+2014
 13. April
 2006
 2. Oktober 2007
@@ -844,13 +849,6 @@ Lettland
 12. März
 2007 B
 23. September 2010 B
-30. Mai
-2007
-17. Juni
-2009 B
-22. September 2010
-25. Juli
-2006
 
 24. April
 2013
@@ -890,6 +888,8 @@ Lettland
 2008
 12. Februar
 2009
+11. Oktober
+2013
 31. Oktober 2007
 23. Mai
 2010
@@ -898,9 +898,14 @@ Lettland
 2007
 12. Juni
 2013
+26. Januar
+2014
 2. September 2007
+21. Dezember 2013
 30. August
 2008
+14. Februar
+2014
 7. Juli
 2007
 1. November 2007
@@ -908,21 +913,14 @@ Lettland
 7. Juli
 2007
 23. Oktober 2010
-7. Juli
-2007
-17. Juli
-2009
-22. Oktober 2010
-7. Juli
-2007
 
 21
 
 16
 
-AS 2009 508, 2009 5667, 2010 3525, 2011 4613 und 2013 1483.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2009 493 5667, 2010 3525, 2011 4613, 2013 1483 und 2014 989. Eine aktualisierte
+Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
+(www.eda.admin.ch/vertraege).
 
 Bekämpfung nuklearterroristischer Handlungen. Internationales Übereink.
 
@@ -935,6 +933,11 @@ Beitritt (B)
 
 Inkrafttreten
 
+Kroatien
+Kuba*
+Kuwait*
+Lesotho
+Lettland
 Libanon
 Libyen
 Liechtenstein
@@ -951,9 +954,10 @@ Moldau*
 Mongolei
 Nauru
 Nicaragua
-Niederlandeb
+Niederlande** b
 Niger
 Nigeria
+Norwegen
 Österreich
 Panama
 Paraguay
@@ -972,14 +976,17 @@ Sri Lanka
 St. Lucia*
 St. Vincent und die Grenadinen*
 Südafrika
-Tschechische Republik
+Tschechische Republik**
 Tunesien
-Turkmenistan
-Türkei*
-Ukraine
-Ungarn
-Usbekistan*
 
+30. Mai
+2007
+17. Juni
+2009 B
+5. September 2013
+22. September 2010
+25. Juli
+2006
 13. November 2006
 22. Dezember 2008
 25. September 2009
@@ -1009,6 +1016,8 @@ Usbekistan*
 2. Juli
 2008 B
 25. September 2012 B
+20. Februar
+2014
 14. September 2006
 21. Juni
 2007
@@ -1040,15 +1049,16 @@ Usbekistan*
 25. Juli
 2006
 28. September 2010 B
-28. März
-2008 B
-24. September 2012
-25. September 2007
-12. April
-2007
-29. April
-2008 B
 
+7. Juli
+2007
+17. Juli
+2009
+5. Oktober
+2013
+22. Oktober 2010
+7. Juli
+2007
 7. Juli
 2007
 21. Januar
@@ -1082,6 +1092,8 @@ Usbekistan*
 2008
 25. Oktober
 2012
+22. März
+2014
 7. Juli
 2007
 21. Juli
@@ -1117,16 +1129,6 @@ Usbekistan*
 7. Juli
 2007
 28. Oktober 2010
-27. April
-2008
-24. Oktober
-2012
-25. Oktober 2007
-7. Juli
-2007
-29. Mai
-2008
-
 17
 
 0.353.23
@@ -1140,11 +1142,24 @@ Beitritt (B)
 
 Inkrafttreten
 
+Turkmenistan
+Türkei*
+Ukraine
+Ungarn
+Usbekistan*
 Vereinigte Arabische Emirate*
 Vereinigtes Königreich
 Zentralafrikanische Republik
 Zypern
 
+28. März
+2008 B
+24. September 2012
+25. September 2007
+12. April
+2007
+29. April
+2008 B
 10. Januar
 2008 B
 24. September 2009
@@ -1153,6 +1168,11 @@ Zypern
 28. Januar
 2008
 
+27. April
+24. Oktober
+25. Oktober
+7. Juli
+29. Mai
 9. Februar
 24. Oktober
 20. März
@@ -1164,6 +1184,11 @@ Zypern
 a
 b
 
+2008
+2012
+2007
+2007
+2008
 2008
 2009
 2008
@@ -1179,7 +1204,7 @@ Begründung der Gerichtsbarkeit eines Staates nach innerstaatlichem Recht abgege
 wurden.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
 mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf
-der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei
+der Internetseite der Vereinten Nationen: https://treaties.un.org/ eingesehen oder bei
 der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Das Übereinkommen ist nicht auf die Färöer Inseln und auf Grönland anwendbar.
 Für das Königreich in Europa.
