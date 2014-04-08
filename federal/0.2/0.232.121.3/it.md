@@ -4,8 +4,8 @@ sr: "0.232.121.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/378_378_378"
 title: "Accordo di Locarno dell'8 ottobre 1968 istitutivo di una classificazione internazionale per i disegni e modelli industriali"
 lang: "it"
-version: "2009-05-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/378_378_378/20090512/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-378_378_378-20090512-it-pdf-a.pdf"
+version: "2014-04-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/378_378_378/20140409/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-378_378_378-20140409-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 15 dicembre 19702
 Istrumento di ratificazione depositato il 27 gennaio 1971
 Entrato in vigore per la Svizzera il 27 aprile 1971
 
-(Stato 7 luglio 2009)
+(Stato 9 aprile 2014)
 
 Art. 1
 
@@ -574,16 +574,16 @@ carico dei paesi che essi rappresentano.
 
 10
 
-Le modificazioni non sono più pubblicate nella RU, l’allegato, di conseguenza, non
-compare più nella presente Raccolta. Per informazioni rivolgersi all’Ufficio federale della
-proprietà intellettuale, 3003 Berna.
+Le mod. non sono più pubblicate nella RU, l’allegato, di conseguenza, non compare più
+nella presente Raccolta. Per informazioni rivolgersi all’Ufficio federale della proprietà
+intellettuale, 3003 Berna.
 
 Classificazione internazionale per i disegni o modelli industriali.
 Acc. di Locarno
 
 0.232.121.3
 
-Campo d'applicazione il 7 luglio 200910
+Campo d’applicazione il 9 aprile 201410
 Stati partecipanti
 
 Ratifica
@@ -602,6 +602,7 @@ Bulgaria
 Ceca, Repubblica
 Cina
 Corea (Nord)
+Corea del Sud
 Croazia
 Cuba
 Danimarca*
@@ -626,9 +627,6 @@ Islanda
 Italia
 Kazakstan
 Kirghizistan
-Lettonia
-Macedonia
-Malawi
 
 9 febbraio
 13 aprile
@@ -641,6 +639,7 @@ Malawi
 18 dicembre
 17 giugno
 6 marzo
+17 gennaio
 28 luglio
 9 luglio
 27 gennaio
@@ -667,6 +666,7 @@ Malawi
 1992 S
 1996 A
 1997 A
+2011 A
 1992 S
 1998 A
 1971
@@ -693,6 +693,7 @@ Malawi
 1° gennaio
 19 settembre
 6 giugno
+17 aprile
 8 ottobre
 9 ottobre
 27 aprile
@@ -719,6 +720,7 @@ Malawi
 1993
 1996
 1997
+2011
 1991
 1998
 1971
@@ -743,9 +745,6 @@ Malawi
 2 maggio
 7 agosto
 10 settembre
-14 gennaio
-23 luglio
-24 luglio
 
 1975
 1990
@@ -756,9 +755,6 @@ Malawi
 1975
 2002 A
 1998 A
-2005 A
-1993 S
-1995 A
 
 13 settembre
 25 ottobre
@@ -769,9 +765,6 @@ Malawi
 12 agosto
 7 novembre
 10 dicembre
-14 aprile
-8 settembre
-24 ottobre
 
 1975
 1990
@@ -782,16 +775,15 @@ Malawi
 1975
 2002
 1998
-2005
-1991
-1995
 
 10
 
 Entrata in vigore
 
+RU 1973 1720, 1977 227, 1982 1939, 1990 1621, 2003 3425, 2006 4435, 2009 3191 e
+2014 963.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 11
 
@@ -806,6 +798,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Lettonia
+Macedonia
+Malawi
 Messico
 Moldova
 Mongolia
@@ -813,6 +808,7 @@ Montenegro
 Norvegia
 Paesi Bassi
 Aruba
+Polonia
 Regno Unito
 Romania
 Russia*
@@ -831,6 +827,9 @@ Ungheria
 Uruguay
 Uzbekistan
 
+14 gennaio
+23 luglio
+24 luglio
 26 ottobre
 1° settembre
 16 marzo
@@ -838,6 +837,7 @@ Uzbekistan
 27 gennaio
 23 dicembre
 8 novembre
+22 ottobre
 21 luglio
 31 marzo
 8 settembre
@@ -862,6 +862,9 @@ Uzbekistan
 
 Entrata in vigore
 
+2005 A
+1993 S
+1995 A
 2000 A
 1997 A
 2001 A
@@ -869,6 +872,7 @@ Entrata in vigore
 1971
 1976
 1986
+2013 A
 2003 A
 1998 A
 1972
@@ -887,6 +891,9 @@ Entrata in vigore
 1999 A
 2006 A
 
+14 aprile
+8 settembre
+24 ottobre
 26 gennaio
 1° dicembre
 16 giugno
@@ -894,6 +901,7 @@ Entrata in vigore
 27 aprile
 30 marzo
 8 novembre
+22 gennaio
 21 ottobre
 30 giugno
 15 dicembre
@@ -912,6 +920,9 @@ Entrata in vigore
 19 gennaio
 19 luglio
 
+2005
+1991
+1995
 2001
 1997
 2001
@@ -919,6 +930,7 @@ Entrata in vigore
 1971
 1977
 1986
+2014
 2003
 1998
 1972
@@ -940,5 +952,5 @@ Entrata in vigore
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi
 sipossono consultare sul sito internet della Organizzazione mondiale della proprietà
-intellettuale: www.ompi.org/treaties/index-fr.html od ottenere alla Direzione del diritto
-internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+intellettuale: www.ompi.org/treaties od ottenere alla Direzione del diritto internazionale
+pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
