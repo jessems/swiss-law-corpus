@@ -4,8 +4,8 @@ sr: "0.232.121.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/378_378_378"
 title: "Abkommen von Locarno vom 8. Oktober 1968 zur Errichtung einer Internationalen Klassifikation für gewerbliche Muster und Modelle"
 lang: "de"
-version: "2009-05-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/378_378_378/20090512/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-378_378_378-20090512-de-pdf-a.pdf"
+version: "2014-04-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/378_378_378/20140409/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-378_378_378-20140409-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 15. Dezember 19702
 Schweizerische Ratifikationsurkunde hinterlegt am 27. Januar 1971
 In Kraft getreten für die Schweiz am 27. April 1971
 
-(Stand am 7. Juli 2009)
+(Stand am 9. April 2014)
 
 Art. 1
 
@@ -116,8 +116,8 @@ wird von dieser dem Internationalen Büro mitgeteilt. Die Vorschläge der Behör
 
 SR 0.230
 
-Internationale Klassifikation für gewerbliche Muster und Modelle.
-Abkommen von Locarno
+Errichtung der internationalen Klassifikation
+für gewerbliche Muster und Modelle. Abk. von Locarno
 
 0.232.121.3
 
@@ -231,8 +231,8 @@ oder Stimmenthaltung bekanntgegeben haben, mindestens der Zahl der
 Fassung dieser Worte gemäss Änderung vom 2. Okt. 1979, in Kraft für die Schweiz seit
 23. Nov. 1981 (AS 1983 1092).
 
-Internationale Klassifikation für gewerbliche Muster und Modelle.
-Abkommen von Locarno
+Errichtung der internationalen Klassifikation
+für gewerbliche Muster und Modelle. Abk. von Locarno
 
 0.232.121.3
 
@@ -372,8 +372,8 @@ aller Länder.
 
 6
 
-Internationale Klassifikation für gewerbliche Muster und Modelle.
-Abkommen von Locarno
+Errichtung der internationalen Klassifikation
+für gewerbliche Muster und Modelle. Abk. von Locarno
 
 0.232.121.3
 
@@ -493,8 +493,8 @@ Dieses Abkommen hat dieselbe Geltung und Dauer wie die Pariser Verbandsübereink
 SR. 0.232.01/04
 SR. 0.232.01/04
 
-Internationale Klassifikation für gewerbliche Muster und Modelle.
-Abkommen von Locarno
+Errichtung der internationalen Klassifikation
+für gewerbliche Muster und Modelle. Abk. von Locarno
 
 Art. 11
 
@@ -566,12 +566,13 @@ Geschehen in Locarno am 8. Oktober 1968.
 
 10
 
-Internationale Klassifikation für gewerbliche Muster und Modelle.
-Abkommen von Locarno
+Errichtung der internationalen Klassifikation
+für gewerbliche Muster und Modelle. Abk. von Locarno
 
 0.232.121.3
 
 Anhang9
+
 Einteilung der Klassen und Unterklassen der Internationalen
 Klassifikation
 
@@ -607,10 +608,10 @@ gehen zu Lasten der von ihnen vertretenen Länder.
 
 0.232.121.3
 
-Internationale Klassifikation für gewerbliche Muster und Modelle.
-Abkommen von Locarno
+Errichtung der internationalen Klassifikation
+für gewerbliche Muster und Modelle. Abk. von Locarno
 
-Geltungsbereich am 7. Juli 200910
+Geltungsbereich am 9. April 201410
 Vertragsstaaten
 
 Ratifikation
@@ -650,12 +651,10 @@ Italien
 Kasachstan
 Kirgisistan
 Korea (Nord-)
+Korea (Süd-)
 Kroatien
 Kuba
 Lettland
-Malawi
-Mazedonien
-Mexiko
 
 9. Februar
 2009 B
@@ -742,18 +741,14 @@ Mexiko
 10. September 1998 B
 6. März
 1997 B
+17. Januar
+2011 B
 28. Juli
 1992 N
 9. Juli
 1998 B
 14. Januar
 2005 B
-24. Juli
-1995 B
-23. Juli
-1993 N
-26. Oktober
-2000 B
 
 13. September 1975
 13. September 1975
@@ -774,22 +769,20 @@ Mexiko
 10. Dezember 1998
 6. Juni
 1997
+17. April
+2011
 8. Oktober
 1991
 9. Oktober
 1998
 14. April
 2005
-24. Oktober
-1995
-8. September 1991
-26. Januar
-2001
 
 10
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 1973 1720, 1977 227, 1982 1939, 1990 1621, 2003 3425, 2006 4435, 2009 3191 und
+2014 963. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (www.eda.admin.ch/vertraege).
 
 13
 
@@ -805,6 +798,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Malawi
+Mazedonien
+Mexiko
 Moldau
 Mongolei
 Montenegro
@@ -812,6 +808,7 @@ Niederlande
 Aruba
 Norwegen
 Österreich
+Polen
 Rumänien
 Russland*
 Schweden
@@ -831,6 +828,12 @@ Uruguay
 Usbekistan
 Vereinigtes Königreich
 
+24. Juli
+1995 B
+23. Juli
+1993 N
+26. Oktober
+2000 B
 1. September 1997 B
 16. März
 2001 B
@@ -841,6 +844,8 @@ Vereinigtes Königreich
 1971
 22. Juni
 1990
+22. Oktober
+2013 B
 31. März
 1998 B
 8. September 1972
@@ -873,6 +878,11 @@ Vereinigtes Königreich
 21. Juli
 2003 B
 
+24. Oktober
+1995
+8. September 1991
+26. Januar
+2001
 1. Dezember 1997
 16. Juni
 2001
@@ -884,6 +894,8 @@ Vereinigtes Königreich
 27. April
 1971
 26. September 1990
+22. Januar
+2014
 30. Juni
 1998
 15. Dezember 1972
@@ -924,5 +936,5 @@ Vereinigtes Königreich
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Weltorganisation für geistiges
-Eigentum: www.ompi.org/treaties/index-fr.html eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Eigentum: www.ompi.org/treaties eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern bezogen werden.

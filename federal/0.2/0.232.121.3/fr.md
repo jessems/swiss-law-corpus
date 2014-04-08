@@ -4,8 +4,8 @@ sr: "0.232.121.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/378_378_378"
 title: "Arrangement de Locarno du 8 octobre 1968 instituant une classification internationale pour les dessins et modèles industriels"
 lang: "fr"
-version: "2009-05-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/378_378_378/20090512/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-378_378_378-20090512-fr-pdf-a.pdf"
+version: "2014-04-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/378_378_378/20140409/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-378_378_378-20140409-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 15 décembre 19701
 Instrument de ratification déposé par la Suisse le 27 janvier 1971
 Entré en vigueur pour la Suisse le 27 avril 1971
 
-(Etat le 7 juillet 2009)
+(Etat le 9 avril 2014)
 
 Art. 1
 
@@ -111,8 +111,8 @@ ou le transfert de produits d’une classe à une autre, l’unanimité est requ
 
 RS 0.230
 
-Classification internationale pour les dessins et modèles industriels –
-Arrangement de Locarno
+Classification internationale pour les dessins et modèles industriels.
+Ar. de Locarno
 
 0.232.121.3
 
@@ -228,8 +228,8 @@ de celui-ci.
 Nouvelle teneur selon les amendements du 2 oct. 1979, en vigueur pour la Suisse depuis
 le 23 nov. 1981 (RO 1983 1092).
 
-Classification internationale pour les dessins et modèles industriels –
-Arrangement de Locarno
+Classification internationale pour les dessins et modèles industriels.
+Ar. de Locarno
 
 0.232.121.3
 
@@ -260,8 +260,9 @@ par le Bureau international.
 
 b)
 
-En particulier, le Bureau international prépare les réunions et assure le secrétariat de l’Assemblée, du Comité d’experts, et de tous autres comités d’experts et de tous groupes de travail que l’Assemblée ou le Comité d’experts
-peut créer.
+En particulier, le Bureau international prépare les réunions et assure le
+secrétariat de l’Assemblée, du Comité d’experts, et de tous autres comités
+d’experts et de tous groupes de travail que l’Assemblée ou le Comité d’experts peut créer.
 
 c)
 
@@ -368,8 +369,8 @@ exceptionnelles et inévitables.
 
 6
 
-Classification internationale pour les dessins et modèles industriels –
-Arrangement de Locarno
+Classification internationale pour les dessins et modèles industriels.
+Ar. de Locarno
 
 e)
 
@@ -407,8 +408,7 @@ entre le pays en cause et l’Organisation.
 
 b)
 
-Le pays visé au sous-alinéa a) et l’Organisation ont chacun le droit de
-dénoncer l’engagement d’accorder des avances, moyennant, notification par
+Le pays visé au sous-alinéa a) et l’Organisation ont chacun le droit de dénoncer l’engagement d’accorder des avances, moyennant, notification par
 écrit. La dénonciation prend effet trois ans après la fin de l’année au cours de
 laquelle elle a été notifiée.
 
@@ -493,8 +493,8 @@ notification.
 RS 0.232.01/.04
 RS 0.232.01/.04
 
-Classification internationale pour les dessins et modèles industriels –
-Arrangement de Locarno
+Classification internationale pour les dessins et modèles industriels.
+Ar. de Locarno
 
 0.232.121.3
 
@@ -556,12 +556,13 @@ Fait à Locarno, le 8 octobre 1968.
 
 10
 
-Classification internationale pour les dessins et modèles industriels –
-Arrangement de Locarno
+Classification internationale pour les dessins et modèles industriels.
+Ar. de Locarno
 
 0.232.121.3
 
 Annexe8
+
 Liste des classes et des sous-classes de la classification internationale
 
 8
@@ -596,12 +597,12 @@ charge des pays qu’ils représentent.
 
 12
 
-Classification internationale pour les dessins et modèles industriels –
-Arrangement de Locarno
+Classification internationale pour les dessins et modèles industriels.
+Ar. de Locarno
 
 0.232.121.3
 
-Champ d’application le 7 juillet 20099
+Champ d’application le 9 avril 20149
 Etats parties
 
 Ratification
@@ -620,6 +621,7 @@ Bosnie et Herzégovine
 Bulgarie
 Chine
 Corée (Nord)
+Corée (Sud)
 Croatie
 Cuba
 Danemark*
@@ -645,8 +647,6 @@ Islande
 Italie
 Kazakhstan
 Kirghizistan
-Lettonie
-Macédoine
 
 25 juillet
 9 février
@@ -659,6 +659,7 @@ Macédoine
 27 novembre
 17 juin
 6 mars
+17 janvier
 28 juillet
 9 juillet
 27 janvier
@@ -686,6 +687,7 @@ Macédoine
 2000 A
 1996 A
 1997 A
+2011 A
 1992 S
 1998 A
 1971
@@ -713,6 +715,7 @@ Macédoine
 27 février
 19 septembre
 6 juin
+17 avril
 8 octobre
 9 octobre
 27 avril
@@ -740,6 +743,7 @@ Macédoine
 2001
 1996
 1997
+2011
 1991
 1998
 1971
@@ -765,8 +769,6 @@ Macédoine
 2 mai
 7 août
 10 septembre
-14 janvier
-23 juillet
 
 1975
 1999 A
@@ -777,8 +779,6 @@ Macédoine
 1975
 2002 A
 1998 A
-2005 A
-1993 S
 
 13 septembre
 4 septembre
@@ -789,8 +789,6 @@ Macédoine
 12 août
 7 novembre
 10 décembre
-14 avril
-8 septembre
 
 1975
 1999
@@ -801,15 +799,14 @@ Macédoine
 1975
 2002
 1998
-2005
-1991
 
 9
 
 Entrée en vigueur
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+RO 1973 1720, 1977 227, 1982 1939, 1990 1621, 2003 3425, 2006 4435, 2009 3191,
+2014 963. Une version du champ d’application mise à jour est publiée sur le site web du
+DFAE (www.dfae.admin.ch/traites).
 
 13
 
@@ -824,6 +821,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Lettonie
+Macédoine
 Malawi
 Mexique
 Moldova
@@ -833,6 +832,7 @@ Norvège
 Ouzbékistan
 Pays-Bas
 Aruba
+Pologne
 République tchèque
 Roumanie
 Royaume-Uni
@@ -849,6 +849,8 @@ Turquie
 Ukraine
 Uruguay
 
+14 janvier
+23 juillet
 24 juillet
 26 octobre
 1er septembre
@@ -858,6 +860,7 @@ Uruguay
 19 avril
 23 décembre
 8 novembre
+22 octobre
 18 décembre
 31 mars
 21 juillet
@@ -880,6 +883,8 @@ Uruguay
 
 Entrée en vigueur
 
+2005 A
+1993 S
 1995 A
 2000 A
 1997 A
@@ -889,6 +894,7 @@ Entrée en vigueur
 2006 A
 1976
 1986
+2013 A
 1992 S
 1998 A
 2003 A
@@ -905,6 +911,8 @@ Entrée en vigueur
 2009 A
 1999 A
 
+14 avril
+8 septembre
 24 octobre
 26 janvier
 1er décembre
@@ -914,6 +922,7 @@ Entrée en vigueur
 19 juillet
 30 mars
 8 novembre
+22 janvier
 1er janvier
 30 juin
 21 octobre
@@ -930,6 +939,8 @@ Entrée en vigueur
 7 juillet
 19 janvier
 
+2005
+1991
 1995
 2001
 1997
@@ -939,6 +950,7 @@ Entrée en vigueur
 2006
 1977
 1986
+2014
 1993
 1998
 2003
@@ -957,6 +969,6 @@ Entrée en vigueur
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet de l’Organisation mondiale de
-la propriété intellectuelle: www.ompi.org/treaties/index-fr.html ou obtenus à la Direction
+anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la
+propriété intellectuelle: www.ompi.org/treaties/fr ou obtenus à la Direction
 du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
