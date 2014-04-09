@@ -4,8 +4,8 @@ sr: "0.211.230.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694"
 title: "Übereinkommen vom 25. Oktober 1980 über die zivilrechtlichen Aspekte internationaler Kindesentführung (mit Beilage und Verzeichnis)"
 lang: "de"
-version: "2011-11-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20111103/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20111103-de-pdf-a.pdf"
+version: "2014-04-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20140410/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20140410-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 21. Juni 19832
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Oktober 1983
 In Kraft getreten für die Schweiz am 1. Januar 1984
 
-(Stand am 3. November 2011)
+(Stand am 10. April 2014)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in der festen Überzeugung, dass das Wohl des Kindes in allen Angelegenheiten des
@@ -111,7 +111,7 @@ gerichtet werden können.
 
 2
 
-Zivilrechtliche Aspekte internationaler Kindesentführung
+Zivilrechtliche Aspekte internationaler Kindesentführung. Übereink.
 
 0.211.230.02
 
@@ -231,7 +231,7 @@ des ersuchenden Staates oder gegebenenfalls dem Antragsteller.
 
 4
 
-Zivilrechtliche Aspekte internationaler Kindesentführung
+Zivilrechtliche Aspekte internationaler Kindesentführung. Übereink.
 
 0.211.230.02
 
@@ -312,7 +312,7 @@ und Grundfreiheiten unzulässig ist.
 
 6
 
-Zivilrechtliche Aspekte internationaler Kindesentführung
+Zivilrechtliche Aspekte internationaler Kindesentführung. Übereink.
 
 0.211.230.02
 
@@ -393,7 +393,7 @@ oder einen Vertreter zu bestellen, der für ihn tätig wird.
 
 8
 
-Zivilrechtliche Aspekte internationaler Kindesentführung
+Zivilrechtliche Aspekte internationaler Kindesentführung. Übereink.
 
 0.211.230.02
 
@@ -474,7 +474,7 @@ Das Übereinkommen tritt für den beitretenden Staat am ersten Tag des dritten K
 
 10
 
-Zivilrechtliche Aspekte internationaler Kindesentführung
+Zivilrechtliche Aspekte internationaler Kindesentführung. Übereink.
 
 0.211.230.02
 
@@ -555,7 +555,7 @@ beigetreten sind,
 
 12
 
-Zivilrechtliche Aspekte internationaler Kindesentführung
+Zivilrechtliche Aspekte internationaler Kindesentführung. Übereink.
 
 1.
 
@@ -658,7 +658,7 @@ Datum und Ort der Eheschliessung
 
 14
 
-Zivilrechtliche Aspekte internationaler Kindesentführung
+Zivilrechtliche Aspekte internationaler Kindesentführung. Übereink.
 
 II.
 3
@@ -753,7 +753,7 @@ Vereinbarung über das Sorgerecht oder das Besuchsrecht; Bescheinigung oder eide
 Lage des Kindes; Vollmacht für die zentrale Behörde, für den Antragsteller tätig zu
 werden.
 
-Zivilrechtliche Aspekte internationaler Kindesentführung
+Zivilrechtliche Aspekte internationaler Kindesentführung. Übereink.
 
 0.211.230.02
 
@@ -777,8 +777,7 @@ kindesentfuehrung.html
 
 AS 2009 5375. Das französische und englische Verzeichnis der Zentralen Behörden der
 andern Vertragsstaaten können auf der Internet-Seite der Haager Konferenz:
-http://www.hcch.net/index_fr.php?act=conventions.authorities&cid=24 eingesehen
-werden.
+www.hcch.net/index_fr.php?act=conventions.authorities&cid=24 eingesehen werden.
 
 17
 
@@ -786,7 +785,7 @@ werden.
 
 Personen-, Familien-, Erb- und Sachenrecht
 
-Geltungsbereich am 3. November 20116
+Geltungsbereich am 10. April 20146
 Vertragsstaaten
 
 Ratifikation
@@ -795,7 +794,7 @@ Nachfolgeerklärung (N)
 
 Albanien* a
 Andorra* a
-Argentinien
+Argentinien*
 Armenien* a
 Australien*
 Bahamasa
@@ -828,6 +827,7 @@ Irland
 Island* a
 Israel*
 Italien
+Japan*
 
 4. Mai
 6. April
@@ -927,6 +927,8 @@ Inkrafttreten7
 4. September 1991
 22. Februar
 1995
+24. Januar
+2014
 
 1. September 1997
 20. Dezember 1999
@@ -957,13 +959,15 @@ Inkrafttreten7
 1. Dezember 1991
 1. Mai
 1995
+1. April
+2014
 
-AS 2004 3881, 2006 3259, 2008 1643, 2009 5375 und 2012 97.
+AS 2004 3881, 2006 3259, 2008 1643, 2009 5376, 2012 97 und 2014 961.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 Datum des Inkrafttretens zwischen der Schweiz und diesem Staat.
 
-Zivilrechtliche Aspekte internationaler Kindesentführung
+Zivilrechtliche Aspekte internationaler Kindesentführung. Übereink.
 
 0.211.230.02
 
@@ -1006,7 +1010,7 @@ San Marino*
 Schweden*
 Schweiz
 Serbien
-Seychellen* a
+Seychellena
 Simbabwe* a
 Singapur* a
 Slowakei*
@@ -1266,8 +1270,7 @@ a
 20
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite der Haager Konferenz:
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Haager Konferenz:
 http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der Direktion für Völkerrecht,
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
 In Anwendung von Art. 38 wirkt der Beitritt nur im Verhältnis zwischen dem beitretenden Staat und den Vertragsstaaten, die ihre Zustimmung zum Beitritt erklärt haben. Eine

@@ -4,8 +4,8 @@ sr: "0.211.230.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694"
 title: "Convenzione del 25 ottobre 1980 sugli aspetti civili del rapimento internazionale dei minori (con all. e lista)"
 lang: "it"
-version: "2011-11-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20111103/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20111103-it-pdf-a.pdf"
+version: "2014-04-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20140410/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20140410-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 21 giugno 19832
 Strumento di ratificazione depositato dalla Svizzera l’11 ottobre 1983
 Entrata in vigore per la Svizzera il 1° gennaio 1984
 
-(Stato 3 novembre 2011)
+(Stato 10 aprile 2014)
 
 Gli Stati firmatari della presente Convenzione,
 Profondamente convinti che l’interesse del minore è d’importanza primaria per ogni
@@ -110,7 +110,7 @@ competente in seno a tale Stato.
 
 2
 
-Aspetti civili del rapimento internazionale di minori
+Aspetti civili del rapimento internazionale di minori. Conv.
 
 0.211.230.02
 
@@ -239,7 +239,7 @@ minore si è integrato nel suo nuovo ambiente.
 
 4
 
-Aspetti civili del rapimento internazionale di minori
+Aspetti civili del rapimento internazionale di minori. Conv.
 
 0.211.230.02
 
@@ -327,7 +327,7 @@ le condizioni cui l’esercizio di tale diritto fosse soggetto.
 
 6
 
-Aspetti civili del rapimento internazionale di minori
+Aspetti civili del rapimento internazionale di minori. Conv.
 
 0.211.230.02
 
@@ -411,7 +411,7 @@ b)
 qualsiasi riferimento alla legge dello Stato della dimora abituale concerne la
 legge dell’unità territoriale in cui il minore ha la dimora abituale.
 
-Aspetti civili del rapimento internazionale di minori
+Aspetti civili del rapimento internazionale di minori. Conv.
 
 0.211.230.02
 
@@ -495,7 +495,7 @@ Qualora uno Stato contraente abbia un sistema di governo per cui i poteri esecut
 giudiziario e legislativo sono divisi fra Autorità centrali e altre esecutivo, giudiziario e
 10
 
-Aspetti civili del rapimento internazionale di minori
+Aspetti civili del rapimento internazionale di minori. Conv.
 
 0.211.230.02
 
@@ -588,7 +588,7 @@ sessione.
 
 12
 
-Aspetti civili del rapimento internazionale di minori
+Aspetti civili del rapimento internazionale di minori. Conv.
 
 0.211.230.02
 Appendice
@@ -700,7 +700,7 @@ Motivi di fatto o di diritto che giustificano la richiesta
 
 14
 
-Aspetti civili del rapimento internazionale di minori
+Aspetti civili del rapimento internazionale di minori. Conv.
 
 VI.
 
@@ -744,9 +744,8 @@ informazione sulla situazione sociale del minore; procura conferita all’Autori
 
 Diritto delle persone, di famiglia e successorio. Diritti reali
 
-Elenco delle autorità centrali incaricate di soddisfare
-agli obblighi imposti dalla Convenzione conformemente
-all’articolo 65
+Elenco delle autorità centrali incaricate di soddisfare agli obblighi
+imposti dalla Convenzione conformemente all’articolo 65
 Svizzera
 L’Ufficio federale di giustizia
 Settore Diritto internazionale privato
@@ -765,14 +764,14 @@ kindesentfuehrung.html)
 16
 
 RU 2009 5375. Gli elenchi integrali, in francese e in inglese, delle autorità centrali degli
-Stati parti alla Convenzione possono essere consultati nel sito internet della conferenza
-dell’Aja: http://www.hcch.net/index_fr.php?act=conventions.authorities&cid=24
+Stati parti alla Convenzione possono essere consultati nel sito Internet della conferenza
+dell’Aja: www.hcch.net/index_fr.php?act=conventions.authorities&cid=24
 
 0.211.230.02
 
-Aspetti civili del rapimento internazionale di minori
+Aspetti civili del rapimento internazionale di minori. Conv.
 
-Campo d’applicazione il 3 novembre 20116
+Campo d’applicazione il 10 aprile 20146
 Stati partecipanti
 
 Ratifica
@@ -782,7 +781,7 @@ successione (S)
 
 Albania* a
 Andorra* a
-Argentina
+Argentina*
 Armenia* a
 Australia*
 Austria
@@ -814,10 +813,10 @@ Finlandia*
 Francia*
 Georgiaa
 Germania*
+Giappone*
 Grecia*
 Guatemala* a
 Honduras* a
-Irlanda
 
 4 maggio
 6 aprile
@@ -898,10 +897,10 @@ Irlanda
 16 settembre
 24 luglio
 27 settembre
+24 gennaio
 19 marzo
 6 febbraio
 20 dicembre
-16 luglio
 
 1997
 1999
@@ -919,10 +918,10 @@ Irlanda
 1982
 1997 A
 1990
+2014
 1993
 2002 A
 1993 A
-1991
 
 1° settembre 1997
 20 dicembre 1999
@@ -945,13 +944,13 @@ Irlanda
 1° dicembre 1983
 1° novembre 2003
 1° dicembre 1990
+1° aprile
+2014
 1° giugno
 1993
 1° novembre 2003
 1° ottobre
 1994
-1° ottobre
-1991
 
 6
 
@@ -959,9 +958,9 @@ Irlanda
 
 Entrata in vigore7
 
-RU 2004 3881, 2006 3259, 2008 1643, 2009 5375 e 2012 97.
+RU 2004 3881, 2006 3259, 2008 1643, 2009 5376, 2012 97 e 2014 961.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(www.dfae.admin.ch/trattati).
+www.dfae.admin.ch/trattati).
 Data dell’entrata in vigore tra la Svizzera e questo Paese.
 
 17
@@ -977,6 +976,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Irlanda
 Islanda* a
 Israele*
 Italia
@@ -1007,7 +1007,7 @@ Saba)
 Romaniaa
 Saint Kitts e Nevis* a
 San Marino* a
-Seicelle* a
+Seicellea
 Serbia
 Singapore* a
 Slovacchia*
@@ -1020,8 +1020,8 @@ Svezia*
 Svizzera
 Thailandia* a
 Trinidad e Tobagoa
-Turchia*
 
+16 luglio
 14 agosto
 4 settembre
 22 febbraio
@@ -1047,6 +1047,7 @@ Turchia*
 29 settembre
 20 maggio
 
+1991
 1996 A
 1991
 1995
@@ -1072,6 +1073,8 @@ Turchia*
 1983
 1986
 
+1° ottobre
+1991
 1° maggio
 1997
 1° dicembre 1991
@@ -1127,7 +1130,6 @@ Turchia*
 11 ottobre
 14 agosto
 7 giugno
-31 maggio
 
 2010
 1992 A
@@ -1146,7 +1148,6 @@ Turchia*
 1983
 2002 A
 2000 A
-2000
 
 1° gennaio 2011
 1° ottobre
@@ -1172,8 +1173,6 @@ Turchia*
 1° gennaio 1984
 1° novembre 2003
 1° gennaio 2012
-1° agosto
-2000
 
 18
 
@@ -1181,7 +1180,7 @@ Entrata in vigore7
 
 0.211.230.02
 
-Aspetti civili del rapimento internazionale di minori
+Aspetti civili del rapimento internazionale di minori. Conv.
 
 Stati partecipanti
 
@@ -1190,6 +1189,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Turchia*
 Turkmenistana
 Ucrainaa
 Ungheriaa
@@ -1198,6 +1198,7 @@ Uzbekistan* a
 Venezuela*
 Zimbabwe* a
 
+31 maggio
 29 dicembre
 2 giugno
 7 aprile
@@ -1212,6 +1213,7 @@ a
 
 Entrata in vigore7
 
+2000
 1997 A
 2006 A
 1986 A
@@ -1220,6 +1222,7 @@ Entrata in vigore7
 1996
 1995 A
 
+1° agosto
 1° febbraio
 1° gennaio
 1° settembre
@@ -1228,6 +1231,7 @@ Entrata in vigore7
 1° gennaio
 1° maggio
 
+2000
 2001
 2012
 1992
@@ -1237,14 +1241,14 @@ Entrata in vigore7
 1997
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazione non sono pubblicate nella RU.Il testo, in francese e inglese,
-può essere consultato sul sito Internet della Conferenza dell’Aja:
-http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-In virtù dell’art. 38, l’adesione ha effetto soltanto nei rapporti fra lo Stato aderente e
-gli Stati contraenti che hanno dichiarato di accettarla. Una tavola riassuntiva delle date
-di entrata in vigore della Convenzione nelle relazioni tra i singoli Stati partecipanti può
-essere consultata sul sito Internet della Conferenza dell’Aja
+Le riserve e le dichiarazioni non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet della Conferenza
+dell’Aja: http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione del
+diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+In virtù dell’art. 38, l’adesione ha effetto soltanto nei rapporti fra lo Stato aderente e gli
+Stati contraenti che hanno dichiarato di accettarla.Una tavola riassuntiva delle date di
+entrata in vigore della Convenzione nelle relazioni tra i singoli Stati partecipanti può essere
+consultata nel sito internet della Conferenza dell’Aja
 http://hcch.e-vision.nl/index_fr.php?act=conventions.publications&dtid=36&cid=24
 
 19
