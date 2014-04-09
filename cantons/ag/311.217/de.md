@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "311.217"
 title: "Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) über die Gebühren für die interkantonale Prüfung der Osteopathinnen und Osteopathen"
 lang: "de"
-version: "2013-01-24"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/311.217/versions/1867/show_as_json"
+version: "2014-04-10"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/311.217/versions/3640/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1687"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) über die Gebühren für die interkantonale Prüfung der Osteopathinnen und Osteopathen
 
-Vom 14.02.2008 (Stand 24.01.2013)
+Vom 14.02.2008 (Stand 10.04.2014)
 
 Der Vorstand der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK),
 
@@ -33,7 +33,7 @@ beschliesst:[^3]
 - 2. Gebühr für den ersten Teil der Prüfung (Art. 13 Reglement)
 - 3. Gebühr für die Anmeldung zum zweiten Teil der Prüfung
 - 4. Gebühr für die Prüfung zweiter Teil: Theorie
-- 5. Gebühr für die Prüfung zweiter Teil: Praxis (Art. 15 bzw. 25 Reglement)
+- 5. \* Gebühr für die Prüfung zweiter Teil: Praxis (Art. 15 bzw. 25 Reglement)
 
 <sup>2</sup> Die Gebühren gem. Ziffer 1 und 3 sind zusammen mit der Anmeldung, die Gebühren gem. Ziffer 2, 4 und 5 sind gemäss Art. 9 Abs. 2 Prüfungsreglement zu entrichten.
 
@@ -62,12 +62,14 @@ Michael Jordi
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 14.02.2008 | 14.02.2008 | Erlass | Erstfassung | 2013/6-03 |
+| 10.04.2014 | 10.04.2014 | Art. 2 Abs. 1, lit. 5. | geändert | 2014/3-17 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.02.2008 | 14.02.2008 | Erstfassung | 2013/6-03 |
+| Art. 2 Abs. 1, lit. 5. | 10.04.2014 | 10.04.2014 | geändert | 2014/3-17 |
 
 [^1]: SAR 400.700
 [^2]: SAR 311.215
