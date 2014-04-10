@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.411"
 title: "Reglement über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2013-03-19"
-source: "https://gdb.ow.ch/api/de/texts_of_law/410.411/versions/627/show_as_json"
+version: "2014-04-11"
+source: "https://gdb.ow.ch/api/de/texts_of_law/410.411/versions/863/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13356"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Anerkennung von Ausbildungsabschlüssen \*
 
-vom 11.12.2007 (Stand 19.03.2013)
+vom 11.12.2007 (Stand 11.04.2014)
 
 Das Bildungs- und Kulturdepartement des Kantons Obwalden,
 
@@ -35,7 +35,8 @@ beschliesst:
 - b. Bildungsverordnung Fachangestellte Gesundheit / Fachangestellter Gesundheit vom 6. Juni 2002;
 - c. \* Reglement der GDK für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz vom 23. November 2006, mit Änderungen vom 25. Oktober 2007, 6. November 2008 und 22. November 2012;
 - d. \* Verordnung der GDK über die Anerkennung und Nachprüfung von ausländischen Berufsqualifikationen in Osteopathie vom 22. November 2012;
-- e. \* Gebührenverordnung der GDK vom 6. Juli 2006, mit Änderung vom 7. März 2013.
+- e. \* Gebührenverordnung der GDK vom 6. Juli 2006, mit Änderung vom 7. März 2013;
+- f. \* Reglements der GDK über die Gebühren für die interkantonale Prüfung der Osteopathinnen und Osteopathen vom 14. Februar 2008, mit Änderung vom 10. April 2014.
 
 ###### Art. 3 Verordnungen und Reglemente SRK
 
@@ -69,7 +70,8 @@ geändert durch
 - Nachtrag vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (OGS 2012, 52),
 - Nachtrag vom 5. Dezember 2012, in Kraft seit 5. Dezember 2012 (OGS 2012, 68),
 - Nachtrag vom 31. Januar 2013, in Kraft rückwirkend seit 24. Januar 2013 (OGS 2013, 5),
-- Nachtrag vom 19. März 2013, in Kraft seit 19. März 2013 (OGS 2013, 10)
+- Nachtrag vom 19. März 2013, in Kraft seit 19. März 2013 (OGS 2013, 10),
+- Nachtrag vom 11. April 2014, in Kraft seit 11. April 2014 (OGS 2014, 15)
 
 OGS 2007, 92
 
@@ -92,6 +94,7 @@ OGS 2007, 92
 | 19.03.2013 | 19.03.2013 | Art. 2 Abs. 1, c. | geändert | OGS 2013, 10 |
 | 19.03.2013 | 19.03.2013 | Art. 2 Abs. 1, d. | geändert | OGS 2013, 10 |
 | 19.03.2013 | 19.03.2013 | Art. 2 Abs. 1, e. | eingefügt | OGS 2013, 10 |
+| 11.04.2014 | 11.04.2014 | Art. 2 Abs. 1, f. | eingefügt | OGS 2014, 15 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -112,6 +115,7 @@ OGS 2007, 92
 | Art. 2 Abs. 1, c. | 19.03.2013 | 19.03.2013 | geändert | OGS 2013, 10 |
 | Art. 2 Abs. 1, d. | 19.03.2013 | 19.03.2013 | geändert | OGS 2013, 10 |
 | Art. 2 Abs. 1, e. | 19.03.2013 | 19.03.2013 | eingefügt | OGS 2013, 10 |
+| Art. 2 Abs. 1, f. | 11.04.2014 | 11.04.2014 | eingefügt | OGS 2014, 15 |
 
 [^1]: GDB 410.4
 [^2]: GDB 131.1
