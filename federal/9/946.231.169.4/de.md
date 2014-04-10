@@ -4,8 +4,8 @@ sr: "946.231.169.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/295"
 title: "Verordnung vom 13. Mai 2009 über Massnahmen gegenüber Somalia"
 lang: "de"
-version: "2013-05-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20130523/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-295-20130523-de-pdf-a.pdf"
+version: "2014-04-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20140411/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-295-20140411-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.169.4
 
-vom 13. Mai 2009 (Stand am 23. Mai 2013)
+vom 13. Mai 2009 (Stand am 11. April 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -313,9 +313,10 @@ Finanzsanktionen richten
 
 6
 
-Ursprünglich: Anhang. In der AS nicht veröffentlicht (siehe AS 2013 255 1545). Der
-Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern,
-bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
+Ursprünglich: Anhang. In der AS nicht veröffentlicht (siehe AS 2013 255 1545, 2014
+937). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36,
+3003 Bern, bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft
+> Sanktionen/Embargos eingesehen werden.
 
 Massnahmen gegenüber Somalia
 
