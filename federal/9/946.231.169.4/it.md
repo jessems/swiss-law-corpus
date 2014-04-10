@@ -4,8 +4,8 @@ sr: "946.231.169.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/295"
 title: "Ordinanza del 13 maggio 2009 che istituisce provvedimenti nei confronti della Somalia"
 lang: "it"
-version: "2013-05-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20130523/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-295-20130523-it-pdf-a.pdf"
+version: "2014-04-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20140411/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-295-20140411-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ della Somalia
 
 946.231.169.4
 
-del 13 maggio 2009 (Stato 23 maggio 2013)
+del 13 maggio 2009 (Stato 11 aprile 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -140,7 +140,7 @@ RS 946.202
 RS 514.51
 Introdotto dal n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013 (RU 2013 1545).
 
-Provvedimenti nei confronti della Somalia
+Provvedimenti nei confronti della Somalia. O
 
 946.231.169.4
 
@@ -271,7 +271,7 @@ Nuovo testo giusta il n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013
 Nuovo testo giusta il n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013
 (RU 2013 1545).
 
-Provvedimenti nei confronti della Somalia
+Provvedimenti nei confronti della Somalia. O
 
 946.231.169.4
 
@@ -322,12 +322,12 @@ organizzazioni interessate dalle sanzioni finanziarie
 
 6
 
-Originario all. Non pubblicato nella RU (vedi RU 2013 255 1545). È possibile ordinare il
-contenuto dell’allegato presso il settore Sanzioni della SECO, 3003 Berna oppure
-consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica
-economica esterna > Sanzioni / Embarghi.
+Originario all. Non pubblicato nella RU (vedi RU 2013 255 1545 e 2014 937). È possibile
+ordinare il contenuto dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg
+36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch >
+Temi > Politica economica esterna > Sanzioni / Embarghi.
 
-Provvedimenti nei confronti della Somalia
+Provvedimenti nei confronti della Somalia. O
 
 946.231.169.4
 Allegato 219
