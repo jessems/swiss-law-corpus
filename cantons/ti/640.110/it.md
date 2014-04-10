@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "640.110"
 title: "Regolamento della legge tributaria"
 lang: "it"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/119191/it"
+version: "2014-04-11"
+source: "https://www.lexfind.ch/tolv/119195/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21598"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ decreta:
 Capitolo I
 Imposizione delle persone fisiche
 Commisurazione del dispendio per
-l’imposizione globale (art. 13 LT)
+l’imposizione globale
+(art. 13 LT)
 1L’imposta sul dispendio è calcolata sulla base delle spese annuali riferite al periodo fiscale
 Art. 1
 e necessarie al mantenimento del tenore di vita del contribuente e delle persone che vivono in
@@ -33,7 +34,8 @@ b) un importo corrispondente al doppio del prezzo di pensione per il vitto e l�
 contribuenti.
 2…3
 Spese deducibili degli immobili appartenenti
-alla sostanza privata (art. 31 LT)
+alla sostanza privata
+(art. 31 LT)
 1Invece della somma effettiva delle spese e dei premi concernenti i beni immobili
 Art. 2
 appartenenti alla sostanza privata, il contribuente può far valere le seguenti deduzioni complessive:
@@ -58,7 +60,6 @@ Art. 3-4
 
 Capitolo II
 Imposizione delle persone giuridiche
-Esenzioni (art. 65 LT)
 1
 
 Frase modificata dal R 17.12.2002; in vigore dal 1.1.2003 - BU 2002, 467.
@@ -74,19 +75,22 @@ Cpv. modificato dal R 16.6.2009; in vigore dal 1.1.2010 - BU 2009, 259.
 Art. abrogati dal R 9.12.2009; in vigore dal 1.1.2010 a partire dal periodo fiscale 2010 - BU 2009, 537.
 2
 
+Esenzioni
+(art. 65 LT)
 1Per ottenere il riconoscimento di esenzione dall’imposta, le persone giuridiche di cui alle
 Art. 5
 lettere f) e g) dell’art. 65 LT devono presentare richiesta scritta all’Ufficio giuridico della Divisione delle
 contribuzioni.
 2…7
-
 Capitolo III
 Imposizione alla fonte delle persone fisiche e giuridiche
-Redditi a tempo parziale o accessori (art. 108 LT)
+Redditi a tempo parziale o accessori
+(art. 108 LT)
 Art. 6
 La Divisione delle contribuzioni stabilisce le condizioni e le modalità di applicazione
 dell’aliquota per i redditi a tempo parziale o accessori tenendo conto della direttiva federale in materia.
-Artisti, sportivi e conferenzieri (art. 115 LT)
+Artisti, sportivi e conferenzieri
+(art. 115 LT)
 1Gli introiti giornalieri sono calcolati dividendo le entrate lorde, diminuite dei costi di
 Art. 7
 conseguimento, per il numero dei giorni di prova e di rappresentazione.
@@ -102,7 +106,8 @@ Capitolo IV
 Imposizione degli utili immobiliari
 Rinuncia alla riscossione dell’imposta sugli
 8
-utili immobiliari (art. 243a LT)
+utili immobiliari
+(art. 243a LT)
 Art. 8
 Si rinuncia alla riscossione dell’imposta sugli utili immobiliari quando la stessa risulta
 inferiore a fr. 30.--.
@@ -114,19 +119,13 @@ Art. 9
 Per ottenere il riconoscimento di esenzione dall’imposta di successione e donazione, le
 persone giuridiche di cui all’art. 154 cpv. 1 lettera d) e cpv. 3 LT devono presentare richiesta scritta
 all’Ufficio giuridico della Divisione delle contribuzioni.
-Retribuzione dei delegati comunali (art. 169 segg. LT)
+Retribuzione dei delegati comunali
+(art. 169 segg. LT)
 1Le prestazioni dei delegati comunali sono retribuite come segue:
 Art. 10
 fr. 50.-- per ogni intervento per l’apposizione o la levata dei sigilli;
 fr. 100.-- per l’allestimento di ogni inventario.
-2L’Ufficio delle imposte di successione e donazione procede annualmente al conteggio e al
-versamento della retribuzione.
-Apposizione dei sigilli (art. 170 LT)
-1Se qualcuno si oppone all’apposizione dei sigilli prevista dall’art. 170 LT, il delegato
-Art. 11
-comunale può chiedere l’intervento della polizia per l’esecuzione del suo mandato.
-2Egli informa immediatamente dell’accaduto l’Ufficio delle imposte di successione e donazione per
-l’eventuale azione penale di cui agli art. 257 e seguenti LT.
+
 7
 
 Cpv. abrogato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554; precedente modifica: BU 2002,
@@ -134,7 +133,19 @@ Cpv. abrogato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554; precedent
 8
 Nota marginale modificata dal R 19.12.2000; in vigore dal 1.1.2001 - BU 2000, 406.
 
-Contenuto dell’inventario (art. 176 LT)
+2L’Ufficio
+
+delle imposte di successione e donazione procede annualmente al conteggio e al
+versamento della retribuzione.
+Apposizione dei sigilli
+(art. 170 LT)
+1Se qualcuno si oppone all’apposizione dei sigilli prevista dall’art. 170 LT, il delegato
+Art. 11
+comunale può chiedere l’intervento della polizia per l’esecuzione del suo mandato.
+2Egli informa immediatamente dell’accaduto l’Ufficio delle imposte di successione e donazione per
+l’eventuale azione penale di cui agli art. 257 e seguenti LT.
+Contenuto dell’inventario
+(art. 176 LT)
 Art. 12
 L’inventario deve contenere:
 a) tutte le informazioni di carattere generale e particolare concernenti le persone e gli oggetti
@@ -145,17 +156,20 @@ c) le indicazioni necessarie allo scioglimento del regime matrimoniale ed alla d
 singole quote imponibili;
 d) la documentazione richiesta dall’ufficio delle imposte di successione e donazione.
 Rinuncia alla riscossione dell’imposta di
-successione e donazione (art. 243a LT)
+successione e donazione
+(art. 243a LT)
 9
 Art. 12a Si rinuncia alla riscossione dell’imposta di successione e donazione per ogni quota
 ereditaria, legato o donazione quando la stessa risulta inferiore a fr. 30.--.
 Capitolo VI
 Procedura
-Autorità di vigilanza (art. 179 LT)
+Autorità di vigilanza
+(art. 179 LT)
 Art. 13
 Al Dipartimento delle Finanze e dell’Economia è affidata la vigilanza sull’applicazione della
 Legge tributaria e della Legge sull’imposta di bollo e sugli spettacoli cinematografici.
-Autorità di applicazione (art. 80 LT)
+Autorità di applicazione
+(art. 80 LT)
 1Quale autorità di tassazione sono designati i seguenti uffici:
 Art. 14
 a) gli Uffici circondariali di tassazione per le imposte sul reddito, sulla sostanza e sugli utili
@@ -171,9 +185,14 @@ di tassazione e degli altri uffici competenti per materia; i ricuperi d’impost
 procedure penali amministrative (art. 266 cpv. 2 LT) sono di competenza dell’Ufficio delle procedure
 speciali.
 Criteri di attribuzione dei contribuenti
-ai singoli uffici (art. 180 LT)
+ai singoli uffici
+(art. 180 LT)
 10
 a) Imposizione delle persone fisiche
+9
+
+Art. introdotto dal R 19.12.2000; in vigore dal 1.1.2001 - BU 2000, 406.
+
 Art. 15
 I comprensori degli uffici circondariali di tassazione sono fissati come segue:
 a) l’Ufficio circondariale di Mendrisio comprende i Comuni del Distretto di Mendrisio e quelli del
@@ -187,21 +206,7 @@ d) l’Ufficio circondariale di Locarno comprende i comuni dei Distretti di Loca
 eccezione di quelli del Circolo del Gambarogno;
 e) l’Ufficio circondariale di Bellinzona comprende i Comuni del Distretto di Bellinzona e quelli del
 Circolo del Gambarogno;
-9
-
-Art. introdotto dal R 19.12.2000; in vigore dal 1.1.2001 - BU 2000, 406.
-Nota marginale modificata dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 454.
-11
-Lett. modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554; precedenti modifiche: BU 2004,
-454; BU 2009, 537; BU 2012, 615.
-12
-Lett. modificata dal R 9.12.2009; in vigore dal 1.1.2010 a partire dal periodo fiscale 2010 - BU 2009, 537.
-10
-
-f)
-
-l’Ufficio circondariale di Biasca comprende i Comuni dei Distretti di Blenio, Leventina e Riviera.
-
+f) l’Ufficio circondariale di Biasca comprende i Comuni dei Distretti di Blenio, Leventina e Riviera.
 Criteri di attribuzione dei contribuenti ai singoli uffici
 (art. 180 LT)
 a) imposizione delle persone fisiche
@@ -238,28 +243,19 @@ utili immobiliari è assegnata all’ufficio competente per la tassazione ordina
 17
 trasferimento o al quale il trasferimento imponibile si riferisce.
 3Per le comproprietà e le indivise, fa stato il luogo di situazione dell’immobile.18
-Informazioni di altre autorità (art. 185 LT)
-Art. 18
-La Divisione delle contribuzioni disciplina il genere e le modalità di trasmissione delle
-informazioni che le autorità amministrative e giudiziarie devono comunicare in modo sistematico e
-senza preventiva richiesta all’autorità fiscale per l’applicazione della legge tributaria.
-Diffida per mancato inoltro della
-dichiarazione d’imposta (art. 198 LT)
-19
-Art. 19
-Per ogni diffida inviata al contribuente che non osserva i termini di consegna della
-dichiarazione d’imposta o dei conteggi delle imposte trattenute alla fonte viene percepita una tassa di
-fr. 50.--.
-Autorità di riscossione (art. 239 LT)
-1L’autorità competente in materia di riscossione dell’imposta è l’Ufficio esazione e condoni.
-Art. 20
-2L’Ufficio esazione e condoni procede annualmente al conteggio e al versamento delle partecipazioni
-comunali all’imposta immobiliare delle aziende idroelettriche (art. 99 LT), all’imposta sugli utili
-20
-immobiliari (art. 140 LT) e all’imposta di successione (art. 168 LT).
-13
+Informazioni di altre autorità
+(art. 185 LT)
 
+10
+
+Nota marginale modificata dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 454.
+Lett. modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554; precedenti modifiche: BU 2004,
+454; BU 2009, 537; BU 2012, 615.
+12
+Lett. modificata dal R 9.12.2009; in vigore dal 1.1.2010 a partire dal periodo fiscale 2010 - BU 2009, 537.
+13
 Cifra modificata dal R 17.12.2002; in vigore dal 1.1.2003 - BU 2002, 467.
+14
 Cifra introdotta dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 702.
 15
 Lett. modificata dal R 17.12.2002; in vigore dal 1.1.2003 - BU 2002, 467.
@@ -269,34 +265,94 @@ Cpv. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
 Cpv. modificato dal R 17.12.2002; in vigore dal 1.1.2003 - BU 2002, 467.
 18
 Cpv. introdotto dal R 9.12.2009; in vigore dal 1.1.2010 a partire dal periodo fiscale 2010 - BU 2009, 537.
-19
-Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
-14
+11
 
-Diffida per inosservanza dei termini di pagamento
-(art. 242 LT)
+Art. 18
+La Divisione delle contribuzioni disciplina il genere e le modalità di trasmissione delle
+informazioni che le autorità amministrative e giudiziarie devono comunicare in modo sistematico e
+senza preventiva richiesta all’autorità fiscale per l’applicazione della legge tributaria.
+Diffida per mancato inoltro della
+dichiarazione d’imposta
+(art. 198 LT)
+19
+Art. 19
+Per ogni diffida inviata al contribuente che non osserva i termini di consegna della
+dichiarazione d’imposta o dei conteggi delle imposte trattenute alla fonte viene percepita una tassa di
+fr. 50.--.
+Tassa di esenzione
+(art. 226a LT)
+20
+Art. 19a 1Per ogni decisione positiva di esenzione dal pagamento dell’imposta sull’utile e sul capitale
+viene percepita una tassa di fr. 50.--.
+2Per ogni decisione positiva di esenzione dal pagamento dell’imposta di successione e donazione
+viene percepita una tassa di fr. 50.--.
+3Per ogni preavviso o decisione negativa viene percepita una tassa di fr. 100.--.
+4Per casi particolarmente complessi la tassa per le decisioni e per i preavvisi viene commisurata al
+tempo di evasione impiegato fino ad un massimo di fr. 500.--.
+Autorità di riscossione
+(art. 239 LT)
+1L’autorità competente in materia di riscossione dell’imposta è l’Ufficio esazione e condoni.
+Art. 20
+2L’Ufficio esazione e condoni procede annualmente al conteggio e al versamento delle partecipazioni
+comunali all’imposta immobiliare delle aziende idroelettriche (art. 99 LT), all’imposta sugli utili
 21
+immobiliari (art. 140 LT) e all’imposta di successione (art. 168 LT).
+Diffida per inosservanza dei termini di pagamento
+22
+(art. 242 LT, art. 253a LT)
+23
+1Per ogni diffida inviata al contribuente che non osserva i termini di pagamento di imposte,
 Art. 21
-Per ogni diffida inviata al contribuente che non osserva i termini di pagamento di imposte, di
-interessi, di multe o di spese viene percepita una tassa di fr. 50.--.
-Autorità competente in materia di condoni (art. 246 LT)
+di interessi, di multe o di spese viene percepita una tassa di fr. 50.--.
+2Per ogni diffida inviata al contribuente che non osserva i termini di versamento del deposito o di
+24
+prestazione della garanzia ex art. 253a LT viene percepita una tassa di fr. 50.--.
+Autorità competente in materia di condoni
+(art. 246 LT)
 1L’ufficio esazione e condoni è l’autorità competente per le decisioni di condono.
 Art. 22
 2Per le decisioni di condono si applicano per analogia i criteri stabiliti dall’ordinanza federale
 concernente l’esame delle domande di condono dell’imposta federale diretta.
 Autorità competente per le certificazioni sulla
 crescita in giudicato delle decisioni
-22
+25
 Art. 22a 1Ogni singolo Ufficio è competente a certificare la crescita in giudicato delle proprie
 decisioni. Per le decisioni oggetto di una procedura esecutiva la certificazione è rilasciata dall’Ufficio
 esazione e condoni, rispettivamente dal competente Ufficio di tassazione quando oggetto della
-23
+26
 procedura esecutiva è un’imposta comunale.
+19
+
+Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
+Art. introdotto dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
+21
+Cpv. modificato dal R 9.12.2009; in vigore dal 1.1.2010 a partire dal periodo fiscale 2010 - BU 2009, 537;
+precedente modifica: BU 2002, 467.
+22
+Nota marginale modificata dal R 9.4.2014; in vigore dall’11.4.2014 - BU 2014, 184.
+23
+Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
+24
+Cpv. introdotto dal R 9.4.2014; in vigore dall’11.4.2014 - BU 2014, 184.
+25
+Art. introdotto dal R 5.7.2005; in vigore dall'8.7.2005 - BU 2005, 216.
+26
+Cpv. modificato dal R 6.9.2005; in vigore dal 9.9.2005 - BU 2005, 277.
+20
+
 2Le certificazioni che attestano la crescita in giudicato delle decisioni dell’Ufficio imposte alla fonte
+
 sono sempre di competenza di quest’ultimo ufficio.
-Tassa per il rilascio di attestazioni fiscali a terzi
+Tassa per il rilascio di attestazioni fiscali
+27
+(191a LT)
+28
+1Per ogni attestazione fiscale rilasciata è prelevata una tassa da un minimo di fr. 30.-- a un
 Art. 23
-Per ogni attestazione fiscale rilasciata a terzi è prelevata una tassa da un minimo di fr. 30.-a un massimo di fr. 300.-- a dipendenza dell’aggravio amministrativo.
+massimo di fr. 300.-- a dipendenza dell’aggravio amministrativo.
+2Per le attestazioni vincolanti ai sensi dell’art. 252 cpv. 4 LT e i nulla osta ai sensi dell’art. 172 della
+Legge federale sull’imposta federale diretta, rilasciate dall’Ufficio esazione e condoni, è prelevata una
+tassa di fr. 150.--.
 Capitolo VII
 Imposte comunali
 Riversamento ai Comuni delle imposte alla fonte
@@ -307,8 +363,18 @@ dell’imposta alla fonte comunale. Esso può versare ai Comuni una o più rate 
 2Ai fini della determinazione dell’appartenenza fiscale comunale delle persone assoggettate alle
 trattenute dell’imposta alla fonte valgono per analogia i criteri degli articoli 122 capoverso 4 e 277
 capoverso 3 LT. Quando non è possibile fare una ripartizione secondo questi criteri, l’imposta è
-24
+29
 attribuita al Comune ove ha sede o domicilio il debitore della prestazione imponibile.
+Provvigione di rappresentanza
+(art. 296 LT)
+30
+Art. 24a 1Nel caso in cui l’autorità cantonale rappresenta il Comune nelle procedure di riscossione
+particolarmente complesse può essere trattenuta una provvigione del 10% sulla parte d’imposta
+incassata di pertinenza comunale.
+2Costituiscono procedure di riscossione particolarmente complesse le procedure speciali che causano
+un aggravio amministrativo importante, in particolare i riscatti di attestati carenza beni, le procedure
+esecutive, l’allestimento delle domande di garanzia o di sequestro e le relative procedure
+amministrative.
 Capitolo VIII
 Disposizioni finali
 Abrogazioni
@@ -322,33 +388,26 @@ determinazione dell’ufficio giurisdizionale competente per la tassazione ed il
 dicembre 1988;
 d) il decreto esecutivo concernente facilitazioni di pagamento dell’imposta di successione a carico di
 assuntori d’aziende agricole del 21 dicembre 1976;
+e) il decreto esecutivo concernente l’appartenenza fiscale in sede comunale delle persone
+assoggettate alle trattenute d’imposta alla fonte del 18 novembre 1986;
+f) il regolamento di applicazione della legge tributaria in materia di previdenza professionale dell’11
+dicembre 1986;
+g) il regolamento di applicazione della legge tributaria in materia di imposte di successione e
+donazione del 17 novembre 1987;
+27
 
-20
-
-Cpv. modificato dal R 9.12.2009; in vigore dal 1.1.2010 a partire dal periodo fiscale 2010 - BU 2009, 537;
-precedente modifica: BU 2002, 467.
-21
+Nota marginale modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
 Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
-22
-Art. introdotto dal R 5.7.2005; in vigore dal 8.7.2005 - BU 2005, 216.
-23
-Cpv. modificato dal R 6.9.2005; in vigore dal 9.9.2005 - BU 2005, 277.
-24
+29
 Cpv. modificato dal R 17.12.2002; in vigore dal 1.1.2003 - BU 2002, 467.
+30
+Art. introdotto dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
+28
 
-e)
-f)
-g)
 h)
 i)
 l)
 
-il decreto esecutivo concernente l’appartenenza fiscale in sede comunale delle persone
-assoggettate alle trattenute d’imposta alla fonte del 18 novembre 1986;
-il regolamento di applicazione della legge tributaria in materia di previdenza professionale dell’11
-dicembre 1986;
-il regolamento di applicazione della legge tributaria in materia di imposte di successione e
-donazione del 17 novembre 1987;
 il regolamento di applicazione della legge 17 dicembre 1964 concernente l’imposta sul maggior
 valore immobiliare del 28 giugno 1966;
 il regolamento concernente il prelievo di una tassa per diffide in materia fiscale del 29 settembre
