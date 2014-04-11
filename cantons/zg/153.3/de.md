@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.3"
 title: "Delegationsverordnung"
 lang: "de"
-version: "2013-06-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.3/versions/1158/show_as_json"
+version: "2014-04-12"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.3/versions/1308/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19835"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Delegationsverordnung
 
-Vom 23. November 1999 (Stand 1. Juni 2013)
+Vom 23. November 1999 (Stand 12. April 2014)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -29,7 +29,7 @@ beschliesst:
 
 <sup>1</sup> Die Direktionen und die Staatskanzlei entscheiden über individuelle Personalgeschäfte der ihnen unterstellten Mitarbeiterinnen und Mitarbeiter inklusive kantonale Schulen gestützt auf das Personalgesetz[^2] und die Personalverordnung[^3]. Vorbehalten bleiben Absätze 2 und 3.
 
-<sup>2</sup> Der Regierungsrat entscheidet bei den Mitarbeiterinnen und Mitarbeitern gemäss Abs.1 über ausserordentliche Gehaltserhöhungen und über ausserordentliche Zuwendungen, jedoch ohne Beförderungen im Rahmen der Richtlinien des Regierungsrates.
+<sup>2</sup> Der Regierungsrat entscheidet bei den Mitarbeiterinnen und Mitarbeitern gemäss Abs. 1 über ausserordentliche Gehaltserhöhungen und über ausserordentliche Zuwendungen, jedoch ohne Beförderungen im Rahmen der Richtlinien des Regierungsrates. Bei den Amtsleiterinnen und Amtsleitern sowie bei den Mitgliedern der Kindes- und Erwachsenenschutzbehörde entscheidet er auch über Anstellung und Entlassung. \*
 
 <sup>3</sup> Der Regierungsrat entscheidet über individuelle Personalgeschäfte der folgenden Personenkategorien: \*
 
@@ -37,10 +37,10 @@ beschliesst:
 - b) \* der stellvertretenden Landschreiberin oder des stellvertretenden Landschreibers (vorbehältlich Mitwirkungsrecht des Büros des Kantonsrates bei der Anstellung gemäss § 4<sup>bis</sup> Abs. 1 des OG; BGS 153.1);
 - c) \* der oder des Datenschutzbeauftragten (vorbehältlich der gesetzlichen Unabhängigkeit gemäss Datenschutzgesetz; BGS 157.1);
 - d) \* der oder des Kommunikationsbeauftragten des Regierungsrates;
-- e) \* Amtsleiterinnen und Amtsleiter;
+- e) \* …
 - f) \* der Direktorin bzw. des Direktors der Kantonsschule sowie der Rektorinnen und der Rektoren der weiteren Schulen, die der Direktion für Bildung und Kultur unterstellt sind.
 
-Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierungsrates sowie Entscheide betreffend die Fort-, Zusatzbildung sowie den Studienurlaub der Amtsleiterinnen und Amtsleiter fallen in die Zuständigkeit der Direktionen und der Staatskanzlei.
+Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierungsrates fallen in die Zuständigkeit der Direktionen und der Staatskanzlei.
 
 <sup>4</sup> Die Finanzdirektion ist für die Ausgestaltung des verwaltungsinternen Weiterbildungsprogrammes sowie für den Abschluss der Versicherungsverträge bezüglich Unfallversicherung zuständig.
 
@@ -48,8 +48,8 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
 
 <sup>1</sup> Die Direktionen und die Staatskanzlei entscheiden erstinstanzlich über folgende Geschäfte:
 
-- a) \* Einholung von Sachverständigengutachten bis zum Betrage von Fr. 50'000.– (§ 34 GO RR, BGS 151.1);
-- b) \* Genehmigung von Gemeindeordnungen, Satzungen, allgemeinverbindlichen Gemeindereglementen, Beschlüssen, Verbandsordnungen und Reglementen von Zweckverbänden sowie Verträgen usw., (§ 36 Abs. 1 des Gemeindegesetzes vom 4. September 1980, GG, BGS 171.1). Zuständig ist diejenige Direktion, in deren Fachbereich das Geschäft schwergewichtsmässig fällt. Sofern die Direktion erwägt, ganz oder teilweise nicht zu genehmigen oder die Genehmigung mit Auflagen zu verbinden, ist das Geschäft dem Regierungsrat zum Entscheid vorzulegen.
+- a) \* Einholung von Sachverständigengutachten bis zum Betrage von Fr. 50'000.– (§ 20 GO RR, BGS 151.1);
+- b) \* Genehmigung von Beschlüssen, Verbandsordnungen und Reglementen von Zweckverbänden sowie Verträgen (§ 36 Abs. 1 und §§ 45 Abs. 2 und 49 Abs. 1 des Gemeindegesetzes vom 4. September 1980, GG, BGS 171.1). Zuständig ist diejenige Direktion, in deren Fachbereich das Geschäft schwergewichtsmässig fällt. Sofern die Direktion erwägt, ganz oder teilweise nicht zu genehmigen oder die Genehmigung mit Auflagen zu verbinden, ist das Geschäft dem Regierungsrat zum Entscheid vorzulegen.
 - c) Vorsorgliche Massnahmen im Rahmen von § 39 Abs. 1 GG, sofern sofort gehandelt werden muss und der Entscheid des Regierungsrates nicht abgewartet werden kann. Das Geschäft ist unverzüglich dem Regierungsrat zum Entscheid zu unterbreiten;
 - d) \* Beiträge zu Lasten des Fonds für wohltätige, gemeinnützige und kulturelle Zwecke, sofern sie im Einzelfall den Betrag von Fr. 10'000.– nicht übersteigen (§ 9 Abs. 2 FHG; BGS 611.1 und § 27<sup>bis</sup> Lotteriegesetz; BGS 942.41);
 - e) \* Untergeordnete Änderungen oder Ergänzungen von Leistungsvereinbarungen mit einer Vergütung über Fr. 100'000.–, sofern damit keine zusätzlichen Kosten für den Kanton entstehen; werden mit mehreren solchen Änderungen oder Ergänzungen wesentliche Vereinbarungsbestandteile geändert, ist die Zustimmung des Regierungsrats einzuholen;
@@ -97,6 +97,7 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
 - s) \* Beiträge an die ausgewiesenen Aufwändungen von Institutionen, die sich der Förderung geschützter Tierarten im Sinne von Art. 7 des Bundesgesetzes über den Vogelschutz widmen, sofern die Beiträge im Einzelfall Fr. 10'000.– und insgesamt pro Jahr Fr. 200'000.– nicht übersteigen (§ 18 Jagdgesetz vom 25. Okt. 1990; BGS 932.1);
 - t) \* Genehmigung von gemeindlichen Einbürgerungsreglementen (§ 15 Abs. 2 Bürgerrechtsgesetz vom 3. Sept. 1992; BGS 121.3), sofern diese vorbehaltlos erfolgen können.
 - u) \* Entscheid über den Antrag zur Sperrung der Veröffentlichung von Personenangaben im Internet gemäss § 149a Abs. 2 EG ZGB[^5] und Vollzug der Sperrung.
+- v) \* Beschluss über die Ausrichtung von Bundesbeiträgen, die dem Kanton im Rahmen einer Programmvereinbarung mit dem Bund zur Verfügung gestellt werden, an die Restaurierung von Denkmälern sowie an archäologischen Grabungen und Bauuntersuchungen. Diese Zuständigkeit betrifft Denkmäler sowie alle archäologischen Grabungen und Bauuntersuchungen, bei denen der mutmassliche Bundesbeitrag an die Restaurierung den Betrag von Fr. 200’000.– nicht übersteigen wird (§ 2 Abs. 1 und Abs. 3 des Organisationsgesetzes vom 29. Oktober 1998, BGS 153.1; § 10 Abs. 1 Bst. d und Abs. 2 sowie § 11 Abs. 3 des Denkmalschutzgesetzes vom 26. April 1990, BGS 423.11).
 
 ###### § 5 Direktion für Bildung und Kultur
 
@@ -105,7 +106,7 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
 - a) Bewilligung von Schulversuchen (§ 15 Abs. 1 des Schulgesetzes vom 27. September 1990, SchulG, BGS 412.11);
 - b) \* …
 - c) \* …
-- d) \* Genehmigung der Schlussabrechnungen von gemeindlichen Schulanlagen und Auszahlung des Restbetrages, sofern die Schlussabrechnung einen Kantonsbeitrag bis zu einem Betrag von Fr. 200'000.– vorsieht oder den vom Regierungsrat zugesicherten Beitrag nicht um mehr als 10 % übersteigt (§ 89<sup>bis</sup> SchulG; BGS 412.11);
+- d) \* …
 - e) \* Reduktion oder Verzicht auf Schulgeldbeiträge für ausserkantonale Schülerinnen und Schüler in besonderen Fällen (§ 9 Abs. 2 des Gesetzes über die kantonalen Schulen vom 27. September 1990, BGS 414.11);
 - f) \* Beiträge zur Förderung des kulturellen Lebens zu Lasten des Fonds für wohltätige, gemeinnützige und kulturelle Zwecke, sofern sie im Einzelfall den Betrag von Fr. 20'000.– nicht übersteigen (§ 4 Abs. 1 G über die Förderung des kulturellen Lebens; BGS 421.1, § 9 Abs. 2 FHG, BGS 611.1 und § 27<sup>bis</sup> Lotteriegesetz, BGS 942.41);
 - g) \* Gewährung von Schulgeldern für weiterführende Schulen in besonderen Fällen (§ 72 Abs. 3 SchulG; BGS 412.11).
@@ -124,7 +125,7 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
 - g) \* Genehmigung der Rechnung der Zuger Techniker- und Informatikschule (§ 2 Abs. 1 Bst. f EG zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen vom 30. August 2001, BGS 413.11);
 - h) \* …
 - i) \* …
-- k) Genehmigung der Jahresrechnung der Stiftung Ferienhaus Valle (§ 27 GO RR);
+- k) \* Genehmigung der Jahresrechnung der Stiftung Ferienhaus Valle (§ 2 Abs. 3 Organisationsgesetz, BGS 151.1);
 - l) Erlass von Belegungsvorschriften (§ 6 Abs. 3 des Kantonsratsbeschlusses betreffend Wohnbauförderung vom 26. März 1992, BGS 851.211);
 - m) \* …
 - n) \* …
@@ -203,7 +204,7 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
 
 <sup>1</sup> Die Gesundheitsdirektion entscheidet erstinstanzlich über folgende Geschäfte:
 
-- a) \* Teiländerungen von bestehenden Verträgen mit ausserkantonalen Leistungserbringern im Gesundheitswesen, sofern die Änderung nicht den Kerngehalt berührt (§ 27 Abs. 1 GO RR);
+- a) \* Teiländerungen von bestehenden Verträgen mit ausserkantonalen Leistungserbringern im Gesundheitswesen, sofern die Änderung nicht den Kerngehalt berührt (§ 2 Abs. 3 Organisationsgesetz, BGS 151.1);
 - b) \* …
 - c) \* Wahl der Stellvertretung der Kantonsärztin bzw. des Kantonsarztes;
 - d) \* Wahl der Stellvertretung der Kantonstierärztin bzw. des Kantonstierarztes;
@@ -214,8 +215,8 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
 
 <sup>1</sup> Die Finanzdirektion entscheidet erstinstanzlich über folgende Geschäfte:
 
-- a) Abschluss von Versicherungsverträgen (§ 27 Abs. 1 GO RR);
-- b) \* Erlass von Vorschriften zum Finanz- und Rechnungswesen (§ 59 GO RR; § 38 Bst. a und b FHG; BGS 611.1);
+- a) \* Abschluss von Versicherungsverträgen (§ 2 Abs. 3 Organisationsgesetz, BGS 151.1);
+- b) \* …
 - c) \* Gewährung von Darlehen bis 1 Mio. Franken an gemeinnützige Organisationen mit Leistungsvereinbarung, mit einer Laufzeit von maximal zwölf Monaten, Verlängerungsmöglichkeit um maximal sechs Monate und einem Zinssatz von 1 % über dem Festgeldsatz der Zuger Kantonalbank für die entsprechende Laufzeit (§ 35 Abs. 2 Bst. d FHG; BGS 611.1);
 - d) \* Bewilligung eines tieferen Abschreibungssatzes der Gemeinden für eine bestimmte Zeitdauer (§ 14 Abs. 5 des Finanzhaushaltgesetzes vom 31. August 2006, BGS 611.1).
 
@@ -234,8 +235,8 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
   -  Prüfungskommission für Jäger
   -  Fischereikommission
 - 2. Direktion für Bildung und Kultur:
-  -  Kommission für Jugend und Sport
-  -  Sport-Toto-Kommission
+  -  …
+  -  Sportkommission
   -  Erwachsenenbildungskommission
 - 3. \* Volkswirtschaftsdirektion
   -  Schulkommission Berufsbildung
@@ -518,6 +519,19 @@ GS 26, 471
 | 14.05.2013 | 01.06.2013 | § 8 Abs. 1, l) | eingefügt | GS 2013/020 |
 | 14.05.2013 | 01.06.2013 | § 8 Abs. 1, m) | eingefügt | GS 2013/020 |
 | 14.05.2013 | 01.06.2013 | § 8 Abs. 1, n) | eingefügt | GS 2013/020 |
+| 01.04.2014 | 12.04.2014 | § 2 Abs. 2 | geändert | GS 2014/008 |
+| 01.04.2014 | 12.04.2014 | § 2 Abs. 3 | geändert | GS 2014/008 |
+| 01.04.2014 | 12.04.2014 | § 2 Abs. 3, e) | aufgehoben | GS 2014/008 |
+| 01.04.2014 | 12.04.2014 | § 3 Abs. 1, a) | geändert | GS 2014/008 |
+| 01.04.2014 | 12.04.2014 | § 3 Abs. 1, b) | geändert | GS 2014/008 |
+| 01.04.2014 | 12.04.2014 | § 4 Abs. 1, v) | eingefügt | GS 2014/008 |
+| 01.04.2014 | 12.04.2014 | § 5 Abs. 1, d) | aufgehoben | GS 2014/008 |
+| 01.04.2014 | 12.04.2014 | § 6 Abs. 1, k) | geändert | GS 2014/008 |
+| 01.04.2014 | 12.04.2014 | § 9 Abs. 1, a) | geändert | GS 2014/008 |
+| 01.04.2014 | 12.04.2014 | § 10 Abs. 1, a) | geändert | GS 2014/008 |
+| 01.04.2014 | 12.04.2014 | § 10 Abs. 1, b) | aufgehoben | GS 2014/008 |
+| 01.04.2014 | 12.04.2014 | § 12 Abs. 1, 2., a) | aufgehoben | GS 2014/008 |
+| 01.04.2014 | 12.04.2014 | § 12 Abs. 1, 2., b) | geändert | GS 2014/008 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -525,16 +539,21 @@ GS 26, 471
 |---|---|---|---|---|
 | Erlass | 23.11.1999 | 01.01.2000 | Erstfassung | GS 26, 471 |
 | § 2 | 06.01.2004 | 01.01.2004 | totalrevidiert | GS 28, 7 |
+| § 2 Abs. 2 | 01.04.2014 | 12.04.2014 | geändert | GS 2014/008 |
 | § 2 Abs. 3 | 27.05.2008 | 01.06.2008 | geändert | GS 29, 749 |
+| § 2 Abs. 3 | 01.04.2014 | 12.04.2014 | geändert | GS 2014/008 |
 | § 2 Abs. 3, a) | 22.02.2011 | 01.03.2011 | geändert | GS 31, 57 |
 | § 2 Abs. 3, b) | 22.02.2011 | 01.03.2011 | geändert | GS 31, 57 |
 | § 2 Abs. 3, c) | 22.02.2011 | 01.03.2011 | geändert | GS 31, 57 |
 | § 2 Abs. 3, d) | 22.02.2011 | 01.03.2011 | geändert | GS 31, 57 |
 | § 2 Abs. 3, e) | 22.02.2011 | 01.03.2011 | eingefügt | GS 31, 57 |
+| § 2 Abs. 3, e) | 01.04.2014 | 12.04.2014 | aufgehoben | GS 2014/008 |
 | § 2 Abs. 3, f) | 22.02.2011 | 01.03.2011 | eingefügt | GS 31, 57 |
 | § 3 Abs. 1, a) | 27.05.2008 | 01.06.2008 | geändert | GS 29, 749 |
 | § 3 Abs. 1, a) | 24.01.2012 | 01.03.2012 | geändert | GS 31, 395 |
+| § 3 Abs. 1, a) | 01.04.2014 | 12.04.2014 | geändert | GS 2014/008 |
 | § 3 Abs. 1, b) | 18.12.2001 | 01.01.2002 | geändert | GS 27, 293 |
+| § 3 Abs. 1, b) | 01.04.2014 | 12.04.2014 | geändert | GS 2014/008 |
 | § 3 Abs. 1, d) | 03.10.2000 | 14.10.2000 | geändert | GS 26, 731 |
 | § 3 Abs. 1, d) | 06.01.2004 | 01.01.2004 | geändert | GS 28, 7 |
 | § 3 Abs. 1, d) | 27.05.2008 | 01.06.2008 | geändert | GS 29, 749 |
@@ -599,9 +618,11 @@ GS 26, 471
 | § 4 Abs. 1, t) | 07.07.2009 | 01.07.2009 | eingefügt | GS 30, 225 |
 | § 4 Abs. 1, t) | 14.05.2013 | 01.06.2013 | geändert | GS 2013/020 |
 | § 4 Abs. 1, u) | 18.12.2012 | 01.01.2013 | eingefügt | GS 31, 719 |
+| § 4 Abs. 1, v) | 01.04.2014 | 12.04.2014 | eingefügt | GS 2014/008 |
 | § 5 Abs. 1, b) | 22.02.2011 | 01.03.2011 | aufgehoben | GS 31, 57 |
 | § 5 Abs. 1, c) | 27.05.2008 | 01.06.2008 | aufgehoben | GS 29, 749 |
 | § 5 Abs. 1, d) | 27.05.2008 | 01.06.2008 | geändert | GS 29, 749 |
+| § 5 Abs. 1, d) | 01.04.2014 | 12.04.2014 | aufgehoben | GS 2014/008 |
 | § 5 Abs. 1, e) | 06.01.2004 | 01.01.2004 | geändert | GS 28, 7 |
 | § 5 Abs. 1, f) | 27.05.2008 | 01.06.2008 | geändert | GS 29, 749 |
 | § 5 Abs. 1, f) | 22.02.2011 | 01.03.2011 | geändert | GS 31, 57 |
@@ -618,6 +639,7 @@ GS 26, 471
 | § 6 Abs. 1, g) | 06.01.2004 | 01.01.2004 | geändert | GS 28, 7 |
 | § 6 Abs. 1, h) | 22.02.2011 | 01.03.2011 | aufgehoben | GS 31, 57 |
 | § 6 Abs. 1, i) | 22.02.2011 | 01.03.2011 | aufgehoben | GS 31, 57 |
+| § 6 Abs. 1, k) | 01.04.2014 | 12.04.2014 | geändert | GS 2014/008 |
 | § 6 Abs. 1, m) | 07.07.2009 | 01.07.2009 | aufgehoben | GS 30, 225 |
 | § 6 Abs. 1, n) | 03.10.2000 | 14.10.2000 | eingefügt | GS 26, 731 |
 | § 6 Abs. 1, n) | 27.05.2008 | 01.06.2008 | aufgehoben | GS 29, 749 |
@@ -720,6 +742,7 @@ GS 26, 471
 | § 8 Abs. 1, n) | 14.05.2013 | 01.06.2013 | eingefügt | GS 2013/020 |
 | § 9 Abs. 1, a) | 06.01.2004 | 01.01.2004 | aufgehoben | GS 28, 7 |
 | § 9 Abs. 1, a) | 27.05.2008 | 01.06.2008 | wieder in Kraft | GS 29, 749 |
+| § 9 Abs. 1, a) | 01.04.2014 | 12.04.2014 | geändert | GS 2014/008 |
 | § 9 Abs. 1, b) | 06.01.2004 | 01.01.2004 | aufgehoben | GS 28, 7 |
 | § 9 Abs. 1, b) | 27.05.2008 | 01.06.2008 | wieder in Kraft | GS 29, 749 |
 | § 9 Abs. 1, c) | 06.01.2004 | 01.01.2004 | geändert | GS 28, 7 |
@@ -728,10 +751,14 @@ GS 26, 471
 | § 9 Abs. 1, d) | 27.05.2008 | 01.06.2008 | geändert | GS 29, 749 |
 | § 9 Abs. 1, e) | 27.05.2008 | 01.06.2008 | eingefügt | GS 29, 749 |
 | § 9 Abs. 1, f) | 27.05.2008 | 01.06.2008 | eingefügt | GS 29, 749 |
+| § 10 Abs. 1, a) | 01.04.2014 | 12.04.2014 | geändert | GS 2014/008 |
 | § 10 Abs. 1, b) | 27.05.2008 | 01.06.2008 | geändert | GS 29, 749 |
+| § 10 Abs. 1, b) | 01.04.2014 | 12.04.2014 | aufgehoben | GS 2014/008 |
 | § 10 Abs. 1, c) | 27.05.2008 | 01.06.2008 | geändert | GS 29, 749 |
 | § 10 Abs. 1, d) | 27.05.2008 | 01.06.2008 | eingefügt | GS 29, 749 |
 | § 12 Abs. 1, 1., b) | 22.02.2011 | 01.03.2011 | aufgehoben | GS 31, 57 |
+| § 12 Abs. 1, 2., a) | 01.04.2014 | 12.04.2014 | aufgehoben | GS 2014/008 |
+| § 12 Abs. 1, 2., b) | 01.04.2014 | 12.04.2014 | geändert | GS 2014/008 |
 | § 12 Abs. 1, 2., c) | 18.12.2001 | 01.01.2002 | eingefügt | GS 27, 293 |
 | § 12 Abs. 1, 3. | 06.01.2004 | 01.01.2004 | geändert | GS 28, 7 |
 | § 12 Abs. 1, 3., a) | 22.02.2011 | 01.03.2011 | geändert | GS 31, 57 |
