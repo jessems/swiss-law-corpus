@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/388_388_388"
 title: "Ordonnance du DDPS du 12 décembre 1995 sur l'administration de l'armée (OAA-DDPS)"
 short: "OAA-DDPS"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20120101-fr-pdf-a.pdf"
+version: "2014-04-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20140414/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20140414-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’administration de l’armée
 510.301.1
 
 (OAA–DDPS)
-du 12 décembre 1995 (Etat le 1er janvier 2012)
+du 12 décembre 1995 (Etat le 14 avril 2014)
 
 Le Département fédéral de la défense, de la protection de la population et
 des sports,
@@ -32,9 +32,11 @@ Chapitre 1
 Art. 1 et 23
 
 Chapitre 2
-Art. 3
 
 Cas particuliers
+
+Art. 3
+
 Frais d’inhumation
 (art. 58 OAA)
 
@@ -59,23 +61,25 @@ l’escorte militaire.4
 RO 1996 388
 1
 Nouvelle dénomination selon l’ACF du 19 nov. 1997 (non publié). Il a été tenu compte de
-cette mod. dans tout le présent texte.
+cette mod. dans tout le texte.
 2
 RS 510.301
 3
 Abrogés par le ch. I de l’O du DDPS du 28 oct. 2003, avec effet au 1er janv. 2004
 (RO 2003 4059).
 4
-Nouvelle teneur selon le ch. I de l’O du DDPS du 6 déc. 1999 (RO 2000 67).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 6 déc. 1999, en vigueur depuis le
+1er janv. 2000 (RO 2000 67).
 
 1
 
 510.301.1
 Art. 4
 
-Organisation et administration
+Organisation et administration militaires
 
 Collaborateurs ecclésiastiques
+
 (art. 59 et 103 OAA)
 
 Lors de cultes militaires particuliers, les collaborateurs ecclésiastiques qui ne sont
@@ -134,7 +138,8 @@ Introduit par le ch. I de l’O du DDPS du 25 juin 2004, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du DDPS du 7 nov. 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 5015).
 RS 512.21
-Nouvelle teneur selon le ch. I de l’O du DDPS du 6 déc. 1999 (RO 2000 67).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 6 déc. 1999, en vigueur depuis le
+1er janv. 2000 (RO 2000 67).
 
 Administration de l’armée. O du DDPS
 
@@ -158,20 +163,21 @@ Préparation de la subsistance
 1 L’indemnité payée au restaurateur ou au particulier pour la préparation des vivres,
 
 utilisation de la cuisine et combustible compris, est de:
-a.
 
 Fr.
+
+a.
 
 par personne et jour du subsistance
 (mais au maximum 20 personnes):
 (déjeuner Fr. 1.20, dîner ou souper chacun Fr. 2.40)
 
+6.–
+
 b.
 
 dès 21 personnes par jour au maximum:
 (déjeuner Fr. 24.–, dîner ou souper chacun Fr. 48.–)
-
-6.–
 
 120.–.11
 
@@ -181,10 +187,12 @@ peut augmenter le taux de ces indemnités dans de justes proportions.
 
 Chapitre 4
 Section 1
-Art. 8
 
 Logement
 Cantonnements
+
+Art. 8
+
 Droit à la paille
 (art. 42, al. 2, de l’AF du 30 mars 1949 concernant l’administration de l’armée, AFAA)12
 
@@ -211,18 +219,19 @@ la troupe reste au même endroit pendant un mois, ce droit est de 12 kg au maxim
 11
 12
 
-Nouvelle teneur selon le ch. I de l’O du DDPS du 20 déc. 2004 (RO 2004 5295).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 20 déc. 2004, en vigueur depuis le
+1er janv. 2005 (RO 2004 5295).
 RS 510.10
 Nouvelle teneur selon le I de l’O du DDPS du 22 nov. 2000, en vigueur depuis le
 1er janv. 2001 (RO 2000 2978).
-RS 510.30. Actuellement «O de l’Ass. féd. (OAdma)».
+RS 510.30. Actuellement: O de l’Ass. féd. (OAdma).
 
 3
 
 510.301.1
 Art. 9
 
-Organisation et administration
+Organisation et administration militaires
 
 Mise en compte
 (art. 42, al. 2, AFAA)
@@ -271,23 +280,21 @@ non desservis, la troupe organise elle-même le transport.
 Art. 12
 
 Installations de tir
-(art. 106 OAA)
 
+(art. 106 OAA)
 1 Les indemnités payées aux communes et aux sociétés de tir pour l’usage des instal-
 
 lations de tir sont les suivantes:
 a.
 
-indemnité forfaitaire
-pour la préparation, la prise en charge et la remise de
-l’installation, si aucune indemnité horaire selon la let. b n’est
-demandée:
-
-4
-
 Fr.
 
+indemnité forfaitaire
+pour la préparation, la prise en charge et la remise de l’installation, si
+aucune indemnité horaire selon la let. b n’est demandée:
 50.—
+
+4
 
 Administration de l’armée. O du DDPS
 
@@ -296,14 +303,14 @@ Fr.
 
 b.13 indemnité horaire
 pour la surveillance, pendant le tir, d’installations électriques de
-cibles-navette ou de cibles-duel ou encore de cibles à
-marquage électronique, par heure:
+cibles-navette ou de cibles-duel ou encore de cibles à marquage
+électronique, par heure:
 
 25.—
 
 c.14 indemnité par coup
-pour l’utilisation de l’installation de tir, des cibles et du matériel
-de marquage, collage de nouvelles cibles, colle, ronds de papier,
+pour l’utilisation de l’installation de tir, des cibles et du matériel de
+marquage, collage de nouvelles cibles, colle, ronds de papier,
 courant électrique, etc. compris:
 – installations ordinaires (mouvement vertical de la cible),
 par coup:
@@ -317,7 +324,6 @@ par coup:
 
 2 Le marquage et la sécurité sont du ressort de la troupe.
 
-…
 Art. 1315
 
 Chapitre 5
@@ -327,9 +333,11 @@ Chapitre 5
 Art. 1416
 
 Chapitre 6
-Art. 15
 
 Service sanitaire
+
+Art. 15
+
 Indemnité pour inconvénients
 (art. 127 OAA)
 
@@ -343,23 +351,22 @@ l’armée;
 14
 15
 16
-17
 
 Nouvelle teneur selon le ch. I de l’O du DDPS du 21 oct. 1997, en vigueur depuis le
 1er janv. 1998 (RO 1997 2623).
 Nouvelle teneur selon le ch. I de l'O du DDPS du 14 oct. 2010, en vigueur depuis le
 1er janv. 2011 (RO 2010 4923).
-Abrogée par le ch. I de l’O du DDPS du 8 déc. 1998 (RO 1999 882).
-Abrogé par le ch. I de l’O du DDPS du 21 nov. 2002 (RO 2002 4203).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 28 oct. 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4059).
+Abrogée par le ch. I de l’O du DDPS du 8 déc. 1998, avec effet au 1er janv. 1999
+(RO 1999 882).
+Abrogé par le ch. I de l’O du DDPS du 21 nov. 2002, avec effet au 1er janv. 2003
+(RO 2002 4203).
 
 5
 
 510.301.1
 b.
 
-Organisation et administration
+Organisation et administration militaires
 
 3 francs s’il s’agit de l’instruction technique de spécialistes des troupes sanitaires ou du service pratique dans un hôpital, accompli isolément pendant les
 écoles de recrues sanitaires.
@@ -405,55 +412,74 @@ Paille de litière au bivouac
 Au bivouac, la paille de litière pour les chevaux et mulets peut, au besoin, être délivrée sur ordre du commandant de troupe. Après usage, la troupe la vend au meilleur
 prix possible. La recette est comptabilisée dans la caisse de service.
 
+17
 18
 19
 
 6
 
-Nouvelle teneur selon le ch. I de l’O du DDPS du 29 oct. 2001, en vigueur depuis
-le 1er janv. 2002 (RO 2001 2708).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 28 oct. 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4059).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 29 oct. 2001, en vigueur depuis le
+1er janv. 2002 (RO 2001 2708).
 Nouvelle teneur selon le ch. I de l’O du DDPS du 7 nov. 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 5015).
 
-510.301.1
-
 Administration de l’armée. O du DDPS
 
-Section 2
+Section 220
+
+Indemnités
+
 Art. 20
 
-Chiens militaires
-Indemnité de louage
-(art. 135 OAA)
+Indemnité de louage et indemnité journalière
 
-L’indemnité de louage pour les chiens militaires est de 8 francs par chien et par jour.
+510.301.1
+
+1 L’indemnité de louage pour les chevaux de l’armée est de 40 francs par cheval et
+
+par jour de service.
+2 L’indemnité journalière en cas d’incapacité de travail du cheval de l’armée visée à
+
+l’art. 26 de l’ordonnance du DDPS du 27 mars 2014 concernant les animaux de
+l’armée21 est de 40 francs.
+3 L’indemnité de louage pour les chiens de l’armée est de 8 francs par chien et par
+
+jour de service.
+4 L’indemnité journalière en cas d’incapacité de travail du chien de l’armée visée à
+
+l’art. 26 de l’ordonnance du DDPS du 27 mars 2014 concernant les animaux de
+l’armée est de 8 francs.
 Art. 21
-
-Subsistance
-(art. 136 OAA)
-
-La subsistance en nature ou en espèces pour les chiens militaires est de 5 francs par
-chien et par jour.
+Abrogé
 Art. 22
 
-Activités hors du service avec des chiens militaires
-(art. 138 OAA)
+Activités hors du service
 
-L’indemnité annuelle allouée au conducteur de chien par le Groupe de la logistique
-de l’Etat-major général, pour les activités hors du service avec un chien militaire, est
-de 200 francs.
+1 L’indemnité annuelle allouée au conducteur de chien par les Forces terrestres, pour
+
+les activités hors du service avec un chien de l’armée, est de 600 francs au maximum.
+2 Le calcul de l’indemnité se fonde sur le nombre d’épreuves réussies et d’activités
+
+hors du service accomplies.
 
 Chapitre 8
 
 Véhicules
 
-Art. 2320
+Art. 2322
 
 Indemnité kilométrique
 (art. 146 OAA)
 
 L’indemnité kilométrique pour l’usage de véhicules privés pour les besoins du
 service est de:
+
+20
+21
+22
+
 a.
 
 70 centimes pour les voitures;
@@ -462,7 +488,18 @@ b.
 
 30 centimes pour les motocycles et les scooters.
 
+Nouvelle teneur selon l’art. 47 de l’O du DDPS du 27 mars 2014 concernant les animaux
+de l’armée, en vigueur depuis le 14 avril 2014 (RO 2014 775).
+RS 514.421
+Nouvelle teneur selon le ch. I de l’O du DDPS du 30 oct. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 5557).
+
+7
+
+510.301.1
 Art. 24
+
+Organisation et administration militaires
 
 Installations de garage
 
@@ -471,29 +508,20 @@ Installations de garage
 privées:
 Motocycle
 ou remorque
-de voiture
-tout terrain
-
-a.
-
-20
-
-utilisation occasionnelle de la
-place de lavage, tuyau et eau
-compris
+de voiture tout
+terrain
 
 Véhicule à
-moteur d’un
-poids total de
+Véhicule
+moteur d’un poids à moteur d’un
+total ne dépassant poids total de
+pas 3,5 t
 plus de 3,5 t
 
 Fr.
 
-Véhicule à
-moteur d’un
-poids total
-ne dépassant
-pas 3,5 t
+Fr.
+
 Fr.
 
 2.––
@@ -502,40 +530,30 @@ Fr.
 
 5.––
 
-Fr.
+2.50
+2.50
 
-Nouvelle teneur selon le ch. I de l’O du DDPS du 30 oct. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 5557).
+3.––
+3.––
 
-7
+a.
 
-510.301.1
+utilisation occasionnelle de la
+place de lavage, tuyau et eau
+compris
 
 b.
 
-Organisation et administration
-
 supplément pour:
+–
 – utilisation de l’élévateur
-– utilisation de la pompe à eau
-à haute pression
-
-–
-
-2.50
-
-3.––
-
-–
-
-2.50
-
-3.––
+– utilisation de la pompe à eau à –
+haute pression
 
 2 La troupe n’indemnise pas l’utilisation des installations de graissage à haute pres-
 
 sion ni des installations de jets de vapeur.
-Art. 2521
+Art. 2523
 
 Chapitre 9
 
@@ -545,34 +563,48 @@ Art. 26
 
 Abrogation du droit en vigueur
 
-L’ordonnance du DDPS22 du 15 août 198623 sur l’administration de l’armée est
+L’ordonnance du DDPS24 du 15 août 198625 sur l’administration de l’armée est
 abrogée.
-Art. 26a24
-Art. 26b25
+Art. 26a26
+Art. 26b27
 
 Disposition transitoire de la modification du 7 novembre 2011
 
 Les militaires qui ont entamé un service d’instruction de base pour cadres avant
 l’entrée en vigueur de la modification du 7 novembre 2011 de la présente ordonnance et qui accomplissent ce service d’une seule traite reçoivent, jusqu’au
 31 décembre 2012, les suppléments de solde selon l’ancien droit.
-Art. 27
 
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 1996.
-
-21
-22
 23
 24
 25
+26
+27
 
 8
 
-Abrogé par le ch. I de l’O du DDPS du 22 nov. 2000 (RO 2000 2798).
+Abrogé par le ch. I de l’O du DDPS du 22 nov. 2000, avec effet au 1er janv. 2001
+(RO 2000 2978).
 Nouvelle abréviation selon l’ACF du 19 déc. 1997 (non publié).
 [RO 1986 1774, 1989 2501, 1990 1745, 1991 2578, 1992 2207, 1993 2827, 1994 2438]
 Introduit par le ch. I de l’O du DDPS du 4 juin 2007 (RO 2007 2825). Abrogé par le ch. I
 de l’O du DDPS du 7 nov. 2011, avec effet au 1er janv. 2012 (RO 2011 5015).
 Introduit par le ch. I de l’O du DDPS du 7 nov. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 5015).
+
+Administration de l’armée. O du DDPS
+
+Art. 27
+
+510.301.1
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 1996.
+
+9
+
+510.301.1
+
+10
+
+Organisation et administration militaires

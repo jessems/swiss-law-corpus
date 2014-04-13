@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/388_388_388"
 title: "Ordinanza del DDPS del 12 dicembre 1995 concernente l'amministrazione dell'esercito (OAE-DDPS)"
 short: "OAE-DDPS"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20120101-it-pdf-a.pdf"
+version: "2014-04-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20140414/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20140414-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’amministrazione dell’esercito
 510.301.1
 
 (OAE-DDPS)
-del 12 dicembre 1995 (Stato 1° gennaio 2012)
+del 12 dicembre 1995 (Stato 14 aprile 2014)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e
 dello sport,
@@ -63,14 +63,15 @@ RS 510.301
 Abrogati dal n. I dell’O del DDPS del 28 ott. 2003, con effetto dal 1° gen. 2004
 (RU 2003 4059).
 4
-Nuovo testo giusta il n. I dell’O del DDPS del 6 dic. 1999 (RU 2000 67).
+Nuovo testo giusta il n. I dell’O del DDPS del 6 dic. 1999, in vigore dal 1° gen. 2000
+(RU 2000 67).
 
 1
 
 510.301.1
 Art. 4
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 Collaboratori ecclesiastici
 (art. 59 e 103 OAE)
@@ -126,7 +127,8 @@ Introdotto dal n. I dell’O del DDPS del 25 giu. 2004, in vigore dal 1° gen. 2
 Nuovo testo giusta il n. I dell’O del DDPS del 7 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5015).
 RS 512.21
-Nuovo testo giusta il n. I dell’O del DDPS del 6 dic. 1999 (RU 2000 67).
+Nuovo testo giusta il n. I dell’O del DDPS del 6 dic. 1999, in vigore dal 1° gen. 2000
+(RU 2000 67).
 
 Amministrazione dell’esercito. O del DDPS
 
@@ -201,7 +203,8 @@ soggiorna allo stesso luogo sino a un mese, il diritto citato è aumentato al ma
 11
 12
 
-Nuovo testo giusta il n. I dell’O del DDPS del 20 dic. 2004 (RU 2004 5295).
+Nuovo testo giusta il n. I dell’O del DDPS del 20 dic. 2004, in vigore dal 1° gen. 2005
+(RU 2004 5295).
 RS 510.10
 Nuovo testo giusta il n. I dell’O del DDPS del 22 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2978).
@@ -212,7 +215,7 @@ RS 510.30. Ora: O dell’AF (OAE-AF).
 510.301.1
 Art. 9
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 Conteggio della paglia
 (art. 42 cpv. 2 DAE)
@@ -295,7 +298,6 @@ per colpo
 
 2 La marcatura e il servizio di sicurezza sono assicurati dalla truppa stessa.
 
-…
 Art. 1315
 
 Capitolo 5: …
@@ -312,6 +314,7 @@ Indennità per le inconvenienze
 a.17 franchi 2 se l’impiego tecnico in occasione di un servizio nell’ambito di un
 corpo di truppa è ordinato o autorizzato dallo stato maggiore di condotta
 dell’esercito;
+b.
 
 13
 14
@@ -319,24 +322,25 @@ dell’esercito;
 16
 17
 
+franchi 3 se si tratta d’istruzione tecnica di specialisti delle truppe sanitarie o
+di pratica ospedaliera compiuta durante la scuola reclute sanitaria (prestazioni di servizio singole).
+
 Nuovo testo giusta il n. I dell’O del DDPS del 21 ott. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2623).
 Nuovo testo giusta il n. I dell’O del DDPS del 14 ott. 2010, in vigore dal 1° gen. 2011
 (RU 2010 4923).
-Abrogato dal n. I dell’O del DDPS dell’8 dic. 1998 (RU 1999 882).
-Abrogato dal n. I dell’O del DDPS del 21 nov. 2002 (RU 2002 4203).
+Abrogato dal n. I dell’O del DDPS dell’8 dic. 1998, con effetto dal 1° gen. 1999
+(RU 1999 882).
+Abrogato dal n. I dell’O del DDPS del 21 nov. 2002, con effetto dal 1° gen. 2003
+(RU 2002 4203).
 Nuovo testo giusta il n. I dell’O del DDPS del 28 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4059).
 
 5
 
 510.301.1
-b.
 
-Organizzazione e amministrazione
-
-franchi 3 se si tratta d’istruzione tecnica di specialisti delle truppe sanitarie o
-di pratica ospedaliera compiuta durante la scuola reclute sanitaria (prestazioni di servizio singole).
+Organizzazione e amministrazione militare
 
 2 Nell’indennità globale sono comprese le spese per la messa a disposizione degli
 
@@ -378,8 +382,17 @@ su ordine del comandante di truppa. La paglia da lettiera è totalmente addebita
 Confederazione. Dopo l’uso, la paglia da lettiera è venduta dalla truppa alle migliori
 condizioni possibili. Il ricavo della vendita è versato alla cassa di servizio.
 
+Sezione 2:20 Indennità
+Art. 20
+
+Indennità di noleggio e indennità giornaliera
+
+1 L’indennità di noleggio per i cavalli dell’esercito ammonta a 40 franchi per cavallo
+
+e per giorno di servizio.
 18
 19
+20
 
 6
 
@@ -387,34 +400,40 @@ Nuovo testo giusta il n. I dell’O del DDPS del 29 ott. 2001, in vigore dal 1°
 (RU 2001 2708).
 Nuovo testo giusta il n. I dell’O del DDPS del 7 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5015).
+Nuovo testo giusta l’art. 47 dell’O del DDPS del 27 mar. 2014 concernenti gli animali
+dell’esercito, in vigore dal 14 apr. 2014 (RU 2014 775).
 
 510.301.1
 
 Amministrazione dell’esercito. O del DDPS
 
-Sezione 2: Cani militari
-Art. 20
+2 L’indennità giornaliera in caso di incapacità lavorativa dei cavalli dell’esercito
+secondo l’articolo 26 dell’ordinanza del DDPS del 27 marzo 201421 concernente gli
+animali dell’esercito ammonta a 40 franchi.
+3 L’indennità di noleggio per i cani dell’esercito ammonta a 8 franchi per cane e per
 
-Noleggio
-(art. 135 OAE)
+giorno di servizio.
+4 L’indennità
 
-L’indennità giornaliera per i cani noleggiati è di 8 franchi per animale.
+giornaliera in caso di incapacità lavorativa dei cani dell’esercito
+secondo l’articolo 26 dell’ordinanza del DDPS del 27 marzo 2014 concernente gli
+animali dell’esercito ammonta a 8 franchi.
 Art. 21
-
-Nutrimento
-(art. 136 OAE)
-
-La sussistenza in denaro o in natura dei cani militari ammonta a 5 franchi per animale e giorno.
+Abrogato
 Art. 22
 
-Attività fuori del servizio con cani militari
-(art. 138 OAE)
+Attività fuori del servizio
 
-Per l’attività fuori del servizio con i cani militari, il Gruppo della logistica dello stato
-maggiore generale paga al conducente del cane un’indennità annua di 200 franchi.
+1 Per l’attività fuori del servizio comandata con i cani dell’esercito, le Forze terrestri
+
+versano ai conducenti di cani dell’esercito un’indennità annua massima di 600
+franchi.
+2 L’indennità si fonda sul numero di esami superati e di attività fuori del servizio
+
+assolte.
 
 Capitolo 8: Veicoli
-Art. 2320
+Art. 2322
 
 Indennità chilometrica
 (art. 146 OAE)
@@ -437,14 +456,12 @@ Impianti delle autorimesse
 a.
 b.
 
-20
+21
+22
 
 Utilizzazione, una sola volta, del piazzale,
 tubo e acqua compresi
 Supplemento per:
-– uso dell’elevatore (ascensore)
-– utilizzazione della pompa dell’acqua ad
-alta pressione
 
 Moto e
 rimorchi delle
@@ -470,15 +487,7 @@ Fr.
 
 5.–
 
-–
-–
-
-2.50
-2.50
-
-3.–
-3.–
-
+RS 514.421
 Nuovo testo giusta il n. I dell’O del DDPS del 30 ott. 2009, in vigore dal 1° gen. 2009
 (RU 2009 5557).
 
@@ -486,22 +495,53 @@ Nuovo testo giusta il n. I dell’O del DDPS del 30 ott. 2009, in vigore dal 1°
 
 510.301.1
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
+
+– uso dell’elevatore (ascensore)
+– utilizzazione della pompa dell’acqua ad
+alta pressione
+
+Moto e
+rimorchi delle
+autovetture
+fuoristrada
+Fr.
+
+Veicoli a
+motore
+fino a 3,5 t
+di peso totale
+Fr.
+
+Veicoli a
+motore
+di più di 3,5 t
+di peso totale
+Fr.
+
+–
+–
+
+2.50
+2.50
+
+3.–
+3.–
 
 2 La truppa non indennizza l’uso di installazioni per lubrificare ad alta pressione e di
 
 apparecchi d’evaporizzazione.
-Art. 2521
+Art. 2523
 
 Capitolo 9: Disposizioni finali
 Art. 26
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DDPS del 15 agosto 198622 concernente l’amministrazione
+L’ordinanza del DDPS del 15 agosto 198624 concernente l’amministrazione
 dell’esercito è abrogata.
-Art. 26a23
-Art. 26b24
+Art. 26a25
+Art. 26b26
 
 Disposizione transitoria relativa alla modifica del 7 novembre 2011
 
@@ -515,14 +555,14 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1996.
 
-21
-22
 23
 24
+25
+26
 
 8
 
-Abrogato dal n. I dell’O del 22 nov. 2000 (RU 2000 2978).
+Abrogato dal n. I dell’O del 22 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2978).
 [RU 1986 1774, 1989 2501, 1990 1745, 1991 2578, 1992 2207, 1993 2827, 1994 2438]
 Introdotto dal n. I dell’O del DDPS del 4 giu. 2007 (RU 2007 2825). Abrogato dal n. I
 dell’O del DDPS del 7 nov. 2011, con effetto dal dal 1° gen. 2012 (RU 2011 5015).

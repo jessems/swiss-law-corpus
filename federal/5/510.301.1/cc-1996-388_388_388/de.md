@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/388_388_388"
 title: "Verordnung des VBS vom 12. Dezember 1995 über die Verwaltung der Armee (VVA-VBS)"
 short: "VVA-VBS"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20120101-de-pdf-a.pdf"
+version: "2014-04-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20140414/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20140414-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des VBS1
 510.301.1
 
 (VVA-VBS)
-vom 12. Dezember 1995 (Stand am 1. Januar 2012)
+vom 12. Dezember 1995 (Stand am 14. April 2014)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport,
 gestützt auf Artikel 171 der Verordnung vom 29. November 19952
@@ -61,14 +61,15 @@ SR 510.301
 Aufgehoben durch Ziff. I der V des VBS vom 28. Okt. 2003, mit Wirkung seit
 1. Jan. 2004 (AS 2003 4059).
 4
-Fassung gemäss Ziff. I der V des VBS vom 6. Dez. 1999 (AS 2000 67).
+Fassung gemäss Ziff. I der V des VBS vom 6. Dez. 1999, in Kraft seit 1. Jan. 2000
+(AS 2000 67).
 
 1
 
 510.301.1
 Art. 4
 
-Organisation und Verwaltung
+Militärische Organisation und Verwaltung
 
 Kirchliche Mitarbeiter
 (Art. 59 und 103 VVA)
@@ -121,9 +122,10 @@ Eingefügt durch Ziff. I der V des VBS vom 25. Juni 2004, in Kraft seit 1. Jan. 
 Fassung gemäss Ziff. I der V des VBS vom 7. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5015).
 SR 512.21
-Fassung gemäss Ziff. I der V des VBS vom 6. Dez. 1999 (AS 2000 67).
+Fassung gemäss Ziff. I der V des VBS vom 6. Dez. 1999, in Kraft seit 1. Jan. 2000
+(AS 2000 67).
 
-Verwaltung der Armee - V des VBS
+Verwaltung der Armee. V des VBS
 
 Art. 69
 
@@ -190,13 +192,13 @@ wieder 8 kg.
 
 säcken. Hält sich die Truppe bis zu einem Monat am gleichen Ort auf, so erhöht sich
 dieser Anspruch auf höchstens 12 kg.
-
 9
 10
 11
 12
 
-Fassung gemäss Ziff. I der V des VBS vom 20. Dez. 2004 (AS 2004 5295).
+Fassung gemäss Ziff. I der V des VBS vom 20. Dez. 2004, in Kraft seit 1. Jan. 1999
+(AS 2004 5295).
 SR 510.10
 Fassung gemäss Ziff. I der V des VBS vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2978).
@@ -207,7 +209,7 @@ SR 510.30. Heute: V der BVers (VBVA).
 510.301.1
 Art. 9
 
-Organisation und Verwaltung
+Militärische Organisation und Verwaltung
 
 Strohverrechnung
 (Art. 42 Abs. 2 BVA)
@@ -266,7 +268,7 @@ Fr.
 
 50.—
 
-Verwaltung der Armee - V des VBS
+Verwaltung der Armee. V des VBS
 
 510.301.1
 Fr.
@@ -293,7 +295,6 @@ pro Schuss
 
 2 Der Zeiger- und Sicherungsdienst hat durch die Truppe selbst zu erfolgen.
 
-…
 Art. 1315
 
 5. Kapitel: …
@@ -310,30 +311,33 @@ Inkonvenienzentschädigung
 Zivilspitälern wird folgende Pauschalentschädigung pro Person und Tag bezahlt:
 a.17 2 Franken, wenn der fachtechnische Einsatz bei Dienstleistungen im Truppenverband durch den Führungsstab der Armee angeordnet bzw. bewilligt
 wird;
+b.
+
 13
 14
 15
 16
 17
 
+3 Franken bei Fachausbildung zu Spezialisten der Sanitätstruppen und bei
+Spitalpraktika während den Sanitätsrekrutenschulen (Einzeldienstleistungen).
+
 Fassung gemäss Ziff. I der V des VBS vom 21. Okt. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2623).
 Fassung gemäss Ziff. I der V des VBS vom 14. Okt. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 4923).
-Aufgehoben durch Ziff. I der V des VBS vom 8. Dez. 1998 (AS 1999 882).
-Aufgehoben durch Ziff. I der V des VBS vom 21. Nov. 2002 (AS 2002 4203).
+Aufgehoben durch Ziff. I der V des VBS vom 8. Dez. 1998, mit Wirkung seit 1. Jan. 1999
+(AS 1999 882).
+Aufgehoben durch Ziff. I der V des VBS vom 21. Nov. 2002 , mit Wirkung seit
+1. Jan. 2003 (AS 2002 4203).
 Fassung gemäss Ziff. I der V des VBS vom 28. Okt. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4059).
 
 5
 
 510.301.1
-b.
 
-Organisation und Verwaltung
-
-3 Franken bei Fachausbildung zu Spezialisten der Sanitätstruppen und bei
-Spitalpraktika während den Sanitätsrekrutenschulen (Einzeldienstleistungen).
+Militärische Organisation und Verwaltung
 
 2 In der Pauschalentschädigung sind die Kosten für Bereitstellung der Büros, Reini-
 
@@ -372,8 +376,16 @@ Strohration bei Biwaks
 Im Biwak kann Stroh für Pferde und Maultiere nötigenfalls auf Befehl des Truppenkommandanten abgegeben werden. Dieses geht zu 100 Prozent zu Lasten des Bundes. Die Truppe hat dieses nach Gebrauch bestmöglich zu verwerten. Der Erlös ist in
 der Dienstkasse zu verbuchen.
 
+2. Abschnitt:20 Entschädigungen
+Art. 20
+
+Miet- und Taggeld
+
+1 Das Mietgeld für Armeepferde beträgt pro Pferd und Diensttag 40 Franken.
+
 18
 19
+20
 
 6
 
@@ -381,35 +393,36 @@ Fassung gemäss Ziff. I der V des VBS vom 29. Okt. 2001, in Kraft seit 1. Jan. 2
 (AS 2001 2708).
 Fassung gemäss Ziff. I der V des VBS vom 7. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5015).
+Fassung gemäss Art. 47 der V des VBS vom 27. März 2014 über die Armeetiere, in Kraft
+seit 14. April 2014 (AS 2014 775).
+
+Verwaltung der Armee. V des VBS
 
 510.301.1
 
-Verwaltung der Armee - V des VBS
+2 Die Taggeldentschädigung für arbeitsunfähige Armeepferde nach Artikel 26 der
 
-2. Abschnitt: Militärhunde
-Art. 20
+Verordnung des VBS vom 27. März 201421 über die Armeetiere beträgt 40 Franken.
+3 Das Mietgeld für Armeehunde beträgt pro Hund und Diensttag 8 Franken.
+4 Die Taggeldentschädigung für arbeitsunfähige Armeehunde nach Artikel 26 der
 
-Mietgeld
-(Art. 135 VVA)
-
-Das Mietgeld für Militärhunde beträgt je Tier und Tag 8 Franken.
+Verordnung des VBS vom 27. März 2014 über die Armeetiere beträgt 8 Franken.
 Art. 21
-
-Futter
-(Art. 136 VVA)
-
-Die Natural- und Geldverpflegung für Militärhunde beträgt je Tier und Tag
-5 Franken.
+Aufgehoben
 Art. 22
 
-Ausserdienstliche Tätigkeit mit Militärhunden
-(Art. 138 VVA)
+Ausserdienstliche Tätigkeit
 
-Für die ausserdienstliche Tätigkeit mit den Militärhunden wird den Militärhundeführern durch die Untergruppe Logistik im Generalstab eine jährliche Entschädigung
-von 200 Franken ausgerichtet.
+1 Für die angeordnete ausserdienstliche Tätigkeit mit Armeehunden richtet das Heer
+
+den Armeehundeführerinnen und -führern eine jährliche Entschädigung von maximal 600 Franken aus.
+2 Die
+
+Entschädigung richtet sich nach der Anzahl bestandener Prüfungen sowie
+absolvierter ausserdienstlicher Tätigkeiten.
 
 8. Kapitel: Fahrzeuge
-Art. 2320
+Art. 2322
 
 Kilometerentschädigung
 (Art. 146 VVA)
@@ -429,6 +442,30 @@ Art. 24
 Garageeinrichtungen
 
 1 Für die Benützung von privaten Garageeinrichtungen werden bezahlt:
+
+21
+22
+
+SR 514.421
+Fassung gemäss Ziff. I der V des VBS vom 30. Okt. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5557).
+
+7
+
+510.301.1
+
+a.
+
+Militärische Organisation und Verwaltung
+
+einmalige Benützung von Waschplatz inkl. Schlauchmaterial und
+Wasser
+Zuschlag für:
+– Benützung des Liftes
+– Verwendung einer Hochdruckwasserpumpe
+
+b.
+
 Motorrad
 Motorfahrzeug
 Anhänger
@@ -437,21 +474,9 @@ nenwagen
 Fr.
 Fr.
 
-a.
-b.
-
-20
-
-einmalige Benützung von Waschplatz inkl. Schlauchmaterial und
-Wasser
-Zuschlag für:
-– Benützung des Liftes
-– Verwendung einer Hochdruckwasserpumpe
-
 Motorfahrzeug
 über 3,5 t
 Gesamtgewicht
-Fr.
 
 2.—
 
@@ -471,29 +496,22 @@ Fr.
 
 3.—
 
-Fassung gemäss Ziff. I der V des VBS vom 30. Okt. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5557).
-
-7
-
-510.301.1
-
-Organisation und Verwaltung
+Fr.
 
 2 Die Benützung von Hochdruckschmieranlagen sowie von Abdampfgeräten darf
 
 von der Truppe nicht entschädigt werden.
-Art. 2521
+Art. 2523
 
 9. Kapitel: Schlussbestimmungen
 Art. 26
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des EMD vom 15. August 198622 über die Verwaltung der Armee
+Die Verordnung des EMD vom 15. August 198624 über die Verwaltung der Armee
 wird aufgehoben.
-Art. 26a23
-Art. 26b24
+Art. 26a25
+Art. 26b26
 
 Übergangsbestimmung zur Änderung vom 7. November 2011
 
@@ -507,15 +525,16 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
 
-21
-22
 23
-
 24
+25
+
+26
 
 8
 
-Aufgehoben durch Ziff. I der V des VBS vom 22. Nov. 2000 (AS 2000 2978).
+Aufgehoben durch Ziff. I der V des VBS vom 22. Nov. 2000, mit Wirkung seit
+1. Jan. 2001 (AS 2000 2978).
 [AS 1986 1774, 1989 2501, 1990 1745, 1991 2578, 1992 2207, 1993 2827, 1994 2438]
 Eingefügt durch Ziff. I der V des VBS vom 4. Juni 2007 (AS 2007 2825). Aufgehoben
 durch Ziff. I der V des VBS vom 7. Nov. 2011, mit Wirkung seit 1. Jan. 2012
