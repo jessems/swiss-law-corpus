@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/340_340_340"
 title: "Ordinanza del 29 novembre 1995 concernente l'amministrazione dell'esercito (OAE)"
 short: "OAE"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/340_340_340/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-340_340_340-20120101-it-pdf-a.pdf"
+version: "2014-04-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/340_340_340/20140414/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-340_340_340-20140414-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’amministrazione dell’esercito
 510.301
 
 (OAE)
-del 29 novembre 1995 (Stato 1° gennaio 2012)
+del 29 novembre 1995 (Stato 14 aprile 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 167 capoverso 3 del decreto federale del 30 marzo 19491
@@ -75,7 +75,7 @@ Nuovo testo giusta il n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 200
 510.301
 c.
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 con furiere: il furiere;
 
@@ -214,7 +214,7 @@ Nuovo testo giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 200
 
 510.301
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 libri di cassa e degli estratti conto postali.13 I comandanti delle Grandi Unità
 possono incaricare della firma il loro capo di stato maggiore;
@@ -273,7 +273,8 @@ Nuovo testo giusta il n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 200
 (RU 1999 3532).
 Introdotto dal n. I dell’O del 22 nov. 2000 (RU 2000 2976). Nuovo testo giusta
 il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 4007).
-Nuovo testo giusta il n. I dell’O del 7 dic. 1998 (RU 1999 878).
+Nuovo testo giusta il n. I dell’O del 7 dic. 1998, in vigore dal 1° gen. 1999
+(RU 1999 878).
 
 Amministrazione dell’esercito. O
 
@@ -330,7 +331,7 @@ Nuovo testo giusta il n. I dell’O del 20 nov. 2002, in vigore dal 1° gen. 200
 510.301
 Art. 18
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 Cassa di deposito
 
@@ -383,9 +384,9 @@ Nuovo testo giusta il n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 200
 (RU 1999 3532).
 Nuovo testo giusta il n. I dell’O del 29 set. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4269).
-Abrogati dal n. I dell’O del 20 nov. 2002 (RU 2002 4201).
+Abrogati dal n. I dell’O del 20 nov. 2002, con effetto dal 1° gen. 2004 (RU 2002 4201).
 Abrogato dal n. I dell’O del 22 ott. 2003, con effetto dal 1° gen. 2004 (RU 2003 4007).
-Abrogati dal n. I dell’O del 20 nov. 2002 (RU 2002 4201).
+Abrogati dal n. I dell’O del 20 nov. 2002, con effetto dal 1° gen. 2004 (RU 2002 4201).
 
 Amministrazione dell’esercito. O
 
@@ -445,7 +446,7 @@ Nuovo testo giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 200
 
 510.301
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 Titolo 2: Soldo
 Capitolo 1: Diritto al soldo
@@ -488,9 +489,7 @@ Art. 3832
 1
 
 28
-
 29
-
 30
 31
 32
@@ -501,12 +500,10 @@ Soldo del grado
 
 Il soldo del grado ammonta per giorno a:
 
-Nuovo testo giusta il n. 2 dell’appendice all’O del 19 ago. 2009, in vigore dal 1° gen.
-2010
-(RU 2009 4291 5887).
-Nuovo testo giusta il n. 2 dell’appendice all’O del 19 ago. 2009, in vigore dal 1° gen.
-2010
-(RU 2009 4291 5887).
+Nuovo testo giusta il n. 2 dell’appendice all’O del 19 ago. 2009, in vigore dal
+1° gen. 2010 (RU 2009 4291 5887).
+Nuovo testo giusta il n. 2 dell’appendice all’O del 19 ago. 2009, in vigore dal
+1° gen. 2010 (RU 2009 4291 5887).
 Nuovo testo giusta il n. I dell’O del 24 ott. 2001, in vigore dal 1° gen. 2002
 (RU 2001 2706).
 Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001
@@ -601,7 +598,7 @@ Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° gen. 200
 
 510.301
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 a.
 
@@ -655,18 +652,17 @@ Visite alla truppa e ispezioni
 1 I comandanti di truppa e gli ufficiali che li accompagnano ricevono, per visite alla
 
 truppa o ispezioni, le competenze del grado. Gli ufficiali degli stati maggiori delle
+
 35
 36
-
 37
 38
 
 10
 
 Abrogato dal n. I dell’O del 22 ott. 2003, con effetto dal 1° gen. 2004 (RU 2003 4007).
-Nuovo testo giusta il n. 2 dell’appendice all’O del 19 ago. 2009, in vigore dal 1° gen.
-2010
-(RU 2009 4291 5887).
+Nuovo testo giusta il n. 2 dell’appendice all’O del 19 ago. 2009, in vigore dal
+1° gen. 2010 (RU 2009 4291 5887).
 RS 510.10
 Abrogato dal n. I dell’O del 22 ott. 2003, con effetto dal 1° gen. 2004 (RU 2003 4007).
 
@@ -720,13 +716,6 @@ Assenza ingiustificata
 
 I militari assenti dalla truppa senza giustificazione non hanno diritto al soldo per la
 durata dell’assenza.
-Art. 51
-
-Congedo
-
-1 I militari hanno diritto al soldo per la durata dei congedi generali e dei congedi
-
-generali lunghi nonché per i giorni di viaggio dei congedi personali.44
 
 39
 40
@@ -740,15 +729,21 @@ Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 200
 (RU 2000 2976).
 Nuovo testo giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4007).
-Abrogato dal n. I dell’O del 20 nov. 2002 (RU 2002 4201).
+Abrogato dal n. I dell’O del 20 nov. 2002, con effetto dal 1° gen. 2003 (RU 2002 4201).
 Abrogato dal n. I dell’O del 22 ott. 2003, con effetto dal 1° gen. 2004 (RU 2003 4007).
 
 11
 
 510.301
+Art. 51
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
+Congedo
+
+1 I militari hanno diritto al soldo per la durata dei congedi generali e dei congedi
+
+generali lunghi nonché per i giorni di viaggio dei congedi personali.44
 2 ...45
 3 I militari licenziati durante un congedo hanno diritto al soldo sino al giorno della
 
@@ -794,10 +789,6 @@ Carcere preventivo
 il soldo sino al giorno del suo arresto, compreso. Il soldo e tutti gli altri averi che gli
 sono dovuti sino a quel giorno sono consegnati al giudice istruttore che li rimette alla
 cassa del tribunale.
-2 In caso d’abbandono del procedimento o di assoluzione, gli importi ritenuti all’im-
-
-putato gli sono restituiti interamente. La cassa del tribunale gli paga inoltre il soldo
-
 44
 
 45
@@ -817,6 +808,9 @@ Amministrazione dell’esercito. O
 
 510.301
 
+2 In caso d’abbandono del procedimento o di assoluzione, gli importi ritenuti all’im-
+
+putato gli sono restituiti interamente. La cassa del tribunale gli paga inoltre il soldo
 per la durata dell’incarcerazione, ma al massimo fino al giorno del licenziamento
 della sua truppa.
 Art. 57
@@ -878,7 +872,7 @@ Nuovo testo giusta il n. I dell’O del 29 set. 2006, in vigore dal 1° gen. 200
 
 510.301
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 Titolo 3: Sussistenza
 Capitolo 1: Sussistenza in natura
@@ -1009,11 +1003,12 @@ dagli agenti della Confederazione:
 
 il prezzo stabilito dal DDPS;
 
-c.
+c.56
 
-... 56
+...
 
-Nuovo testo giusta il n. I dell’O del 7 dic. 1998 (RU 1999 878).
+Nuovo testo giusta il n. I dell’O del 7 dic. 1998, in vigore dal 1° gen. 1999
+(RU 1999 878).
 Nuovo testo giusta il n. I dell’O del 29 set. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4269).
 Abrogata dal n. I dell’O del 29 set. 2006, con effetto dal 1° gen. 2007 (RU 2006 4269).
@@ -1024,7 +1019,7 @@ Abrogata dal n. I dell’O del 29 set. 2006, con effetto dal 1° gen. 2007 (RU 2
 
 d.
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 in tutti gli altri casi autorizzati dalla
 Base logistica dell’esercito:
@@ -1051,7 +1046,7 @@ Quando stati maggiori e piccoli distaccamenti non possono partecipare a un ordin
 la preparazione delle vivande dietro pagamento di un’indennità stabilita dal DDPS.
 
 Capitolo 2: Sussistenza in pensione
-Sezione 1: …57
+Sezione 1:57 …
 Art. 74
 1 Quando la sussistenza in natura non è possibile, nei casi stabiliti dalla Base logi-
 
@@ -1136,7 +1131,7 @@ Abrogata dal n. I dell’O del 29 set. 2006, con effetto dal 1° gen. 2007 (RU 2
 
 510.301
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 a.64 fare raccolta di viveri, eccettuati i casi in cui ciò avvenga a opera del contabile;
 abis.65 il commercio di viveri;
@@ -1253,7 +1248,7 @@ Nuovo testo giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 200
 
 510.301
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 Capitolo 2: Accantonamenti
 Art. 92
@@ -1372,7 +1367,7 @@ Nuovo testo giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 200
 510.301
 d.
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 nei casi speciali autorizzati dalla Base logistica dell’esercito.
 
@@ -1483,8 +1478,6 @@ Personale supplementare
 
 personale dell’esercizio per assicurare le prestazioni indicate nell’articolo 108, o se
 queste prestazioni sono richieste durante la dislocazione delle scuole reclute e dei
-corsi d’istruzione secondo la tabella delle scuole (eccettuati i corsi che contano come
-corso di ripetizione).
 
 76
 77
@@ -1492,15 +1485,19 @@ corso di ripetizione).
 
 Nuovo testo giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4007).
-Nuovo testo giusta il n. I dell’O del 7 dic. 1998 (RU 1999 878).
-Nuovo testo giusta il n. I dell’O del 7 dic. 1998 (RU 1999 878).
+Nuovo testo giusta il n. I dell’O del 7 dic. 1998, in vigore dal 1° gen. 1999
+(RU 1999 878).
+Nuovo testo giusta il n. I dell’O del 7 dic. 1998, in vigore dal 1° gen. 1999
+(RU 1999 878).
 
 23
 
 510.301
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
+corsi d’istruzione secondo la tabella delle scuole (eccettuati i corsi che contano come
+corso di ripetizione).
 2 L’impiego di personale supplementare durante il periodo di dislocazione avviene
 
 su proposta del comandante.
@@ -1535,31 +1532,28 @@ Tratta, diritto
 Quando viaggiano a spese della Confederazione, gli ufficiali e i sottufficiali superiori hanno diritto al trasporto in prima classe; tutti gli altri militari hanno diritto al
 trasporto in seconda classe.
 Art. 11381
-Art. 114
-
-Rimborso del prezzo del biglietto
-
-Per i viaggi a carico dell’amministrazione militare, il prezzo del biglietto può essere
-rimborsato dal contabile:82
 
 79
 80
 81
-82
 
 24
 
 Abrogato dal n. I dell’O del 22 ott. 2003, con effetto dal 1° gen. 2004 (RU 2003 4007).
 Nuovo testo giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4007).
-Abrogato dal n. I dell’O del 20 nov. 2002 (RU 2002 4201).
-Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2976).
+Abrogato dal n. I dell’O del 20 nov. 2002, con effetto dal 1° gen. 2003 (RU 2002 4201).
 
 Amministrazione dell’esercito. O
 
+Art. 114
+
 510.301
 
+Rimborso del prezzo del biglietto
+
+Per i viaggi a carico dell’amministrazione militare, il prezzo del biglietto può essere
+rimborsato dal contabile:82
 a.
 
 quando, in mancanza di una legittimazione valida, i militari devono pagare
@@ -1605,6 +1599,24 @@ viaggio per il tratto corrispondente.
 mare un militare in congedo all’estero, per un servizio d’istruzione, e il militare è
 d’accordo di prestare volontariamente questo servizio, la Base logistica dell’esercito
 può autorizzare il rimborso del prezzo del biglietto per il tratto sul territorio estero,
+
+82
+83
+84
+
+Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2976).
+Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2976).
+Nuovo testo giusta il n. I dell’O del 29 set. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4269).
+
+25
+
+510.301
+
+Organizzazione e amministrazione militare
+
 per l’entrata in servizio e il licenziamento, su domanda motivata presentata prima
 del servizio.85
 Art. 118
@@ -1613,24 +1625,6 @@ Entrata in servizio attivo
 
 Agli Svizzeri all’estero chiamati per il servizio attivo devono essere rimborsate, con
 addebito alla cassa di servizio, le spese di viaggio (2a classe) dal loro domicilio fino
-
-83
-84
-85
-
-Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2976).
-Nuovo testo giusta il n. I dell’O del 29 set. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4269).
-Nuovo testo giusta il n. I dell’O del 20 nov. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4201).
-
-25
-
-510.301
-
-Organizzazione e amministrazione
-
 al confine svizzero (o a un aeroporto svizzero). Quanto al licenziamento, hanno lo
 stesso diritto per il viaggio di ritorno.
 
@@ -1665,6 +1659,26 @@ Mancanza di medici e di dentisti di truppa
 
 Ove medici o dentisti di truppa non siano a disposizione in servizio, non siano in
 numero sufficiente o non possano essere raggiunti in tempo, la cura è affidata:
+
+85
+86
+87
+88
+
+26
+
+Nuovo testo giusta il n. I dell’O del 20 nov. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4201).
+Nuovo testo giusta il n. I dell’O del 20 nov. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4201).
+Nuovo testo giusta il n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000
+(RU 1999 3532).
+Abrogato dal n. I dell’O del 24 nov. 1999, con effetto dal 1° gen. 2000 (RU 1999 3532).
+
+Amministrazione dell’esercito. O
+
+510.301
+
 a.
 
 sulle piazze d’armi permanenti, di regola, ai medici e ai dentisti di piazza
@@ -1682,23 +1696,6 @@ Epidemie
 
 proposta dei comandanti, l’assunzione temporanea di personale infermieristico civile
 qualificato.
-
-86
-87
-88
-
-26
-
-Nuovo testo giusta il n. I dell’O del 20 nov. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4201).
-Nuovo testo giusta il n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000
-(RU 1999 3532).
-Abrogato dal n. I dell’O del 24 nov. 1999 (RU 1999 3532).
-
-Amministrazione dell’esercito. O
-
-510.301
-
 2 Il personale infermieristico civile assunto con l’autorizzazione del medico in capo
 è retribuito secondo le disposizioni dello Stato maggiore di condotta dell’esercito89.
 
@@ -1736,12 +1733,6 @@ può essere noleggiato soltanto con l’autorizzazione della Farmacia dell’ese
 
 truppa nell’ambito di una prestazione militare, può essere pagata un’indennità unicamente con l’autorizzazione della Farmacia dell’esercito.
 
-Capitolo 3: Impiego di formazioni sanitarie in ospedali civili
-Art. 127
-Quando militari delle truppe sanitarie vengono impiegati in ospedali civili, alla direzione dell’ospedale è pagata un’indennità d’inconvenienza per persona e giorno di
-servizio, stabilita dal Dipartimento federale della difesa, della protezione della
-popolazione e dello sport.
-
 89
 90
 
@@ -1754,7 +1745,13 @@ Nuovo testo giusta il n. I dell’O del 20 nov. 2002, in vigore dal 1° gen. 200
 
 510.301
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
+
+Capitolo 3: Impiego di formazioni sanitarie in ospedali civili
+Art. 127
+Quando militari delle truppe sanitarie vengono impiegati in ospedali civili, alla direzione dell’ospedale è pagata un’indennità d’inconvenienza per persona e giorno di
+servizio, stabilita dal Dipartimento federale della difesa, della protezione della
+popolazione e dello sport.
 
 Capitolo 4:91 Campi dell’esercito per persone portatrici di handicap
 Art. 128
@@ -1782,17 +1779,6 @@ tuire la razione giornaliera normale con altri foraggi (p. es. avena, paglia).
 4 Se in servizio attivo non sono disponibili cubetti di foraggio, vengono consegnati
 
 4 kg di avena invece di 4 kg di cubetti di foraggio.
-Art. 130
-
-Supplementi
-
-Se i cavalli e i muli sono sottoposti a sforzi straordinari, la Base logistica dell’esercito può, su domanda motivata dei comandanti di truppa, concedere supplementi alla
-razione giornaliera. L’autorizzazione dev’essere allegata alla contabilità.
-Art. 131
-
-Razione di soccorso
-
-La razione di soccorso dei cavalli e dei muli è stabilita dalla Base logistica dell’esercito, d’intesa con la Base logistica dell’esercito.
 
 91
 92
@@ -1806,9 +1792,20 @@ Nuova espr. giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 200
 
 Amministrazione dell’esercito. O
 
-Art. 132
+Art. 130
 
 510.301
+
+Supplementi
+
+Se i cavalli e i muli sono sottoposti a sforzi straordinari, la Base logistica dell’esercito può, su domanda motivata dei comandanti di truppa, concedere supplementi alla
+razione giornaliera. L’autorizzazione dev’essere allegata alla contabilità.
+Art. 131
+
+Razione di soccorso
+
+La razione di soccorso dei cavalli e dei muli è stabilita dalla Base logistica dell’esercito, d’intesa con la Base logistica dell’esercito.
+Art. 132
 
 Consumo
 
@@ -1832,24 +1829,6 @@ riceve un’indennità di foraggio di 5 franchi per ogni giorno di servizio (com
 paglia da lettiera) per il suo cavallo da sella, sempre che esso non possa essere
 foraggiato dalla truppa.
 
-Capitolo 2: Cani militari
-Art. 135
-
-Noleggio
-
-1 I cani necessari alla truppa possono essere noleggiati in servizio d’istruzione e in
-
-servizio d’appoggio dalla Base logistica dell’esercito.
-2 Per i cani militari noleggiati è pagata un’indennità per ogni giorno di servizio sta-
-
-bilita dal DDPS.
-Art. 136
-
-Nutrimento e alloggio
-
-La Confederazione si assume le spese di nutrimento e di alloggio dei cani militari in
-servizio. Il DDPS stabilisce il valore della sussistenza in natura e in denaro.
-
 93
 
 Nuovo testo giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 2004
@@ -1858,28 +1837,14 @@ Nuovo testo giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 200
 29
 
 510.301
-Art. 137
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
-Trattamento veterinario
+Capitolo 2: ...
+Art. 135 a 13894
+Art. 138a95
 
-La Confederazione si assume le spese di trattamento veterinario dei cani militari in
-servizio.
-Art. 138
-
-Attività fuori del servizio
-
-Per la loro attività fuori del servizio, i conducenti di cani militari ricevono dalla Base
-logistica dell’esercito un’indennità annua fissata dal Dipartimento federale della
-difesa, della protezione della popolazione e dello sport.
-Art. 138a94
-
-Medicamenti
-
-Di regola, i medicamenti per gli animali dell’esercito devono essere ordinati al Servizio veterinario dell’esercito; piccole quantità possono essere acquistate nel commercio.
-
-Titolo 8:95 Disposizione e impiego di veicoli civili
+Titolo 8:96 Disposizione e impiego di veicoli civili
 Capitolo 1: In generale
 Art. 139
 
@@ -1911,28 +1876,33 @@ un compito non possa essere compiuto ricorrendo a mezzi pubblici di trasporto.
 
 disposizione per l’impiego di veicoli civili incombe alla Base logistica dell’esercito,
 d’intesa con tutte le parti interessate.
-
-94
-95
-
-30
-
-Introdotto dal n. I dell’O del 30 set. 1996 (RU 1996 2752). Nuovo testo giusta
-il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 4007).
-Nuovo testo giusta il n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000
-(RU 1999 3532).
-
-Amministrazione dell’esercito. O
-
 Art. 140
-
-510.301
 
 Definizioni
 
 Sono considerati veicoli tutti i veicoli a motore, i veicoli speciali nonché i veicoli
 senza motore. Sono considerati veicoli speciali segnatamente le autogrù, le macchine
 e gli attrezzi del genio civile.
+
+94
+95
+
+96
+
+30
+
+Abrogati dall’art. 11 dell’O del 26 mar. 2014 concernente gli animali dell’esercito, con
+effetto dal 14 apr. 2014 (RU 2014 771).
+Introdotto dal n. I dell’O del 30 set. 1996 (RU 1996 2752). Nuovo testo giusta
+il n. I dell’O del 22 ott. 2003 (RU 2003 4007). Abrogato dall’art. 11 dell’O del
+26 mar. 2014 concernente gli animali dell’esercito, con effetto dal 14 apr. 2014
+(RU 2014 771).
+Nuovo testo giusta il n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000
+(RU 1999 3532).
+
+Amministrazione dell’esercito. O
+
+510.301
 
 Capitolo 2: Noleggio di veicoli civili
 Art. 141
@@ -1955,7 +1925,7 @@ Utilizzatori dei veicoli speciali
 sione civile conducono tali veicoli e possiedono la pertinente licenza militare di condurre.
 2 La Base logistica dell’esercito, in collaborazione con lo Stato maggiore di condotta
 
-dell’esercito e i Cantoni, è competente per l’impiego.96
+dell’esercito e i Cantoni, è competente per l’impiego.97
 
 Capitolo 3: Assegnazione di trasporti o di commesse a imprese civili
 Art. 143
@@ -1972,8 +1942,15 @@ Principio
 1 In casi speciali, può essere autorizzata l’utilizzazione temporanea, in servizio mili-
 
 tare, di automobili civili.
+2 Le automobili civili utilizzate in servizio sono condotte dal detentore che presta
 
-96
+servizio militare o dal suo incaricato; circolano munite di targhe di controllo cantonali e con l’assicurazione di responsabilità civile del detentore.
+3 La messa a disposizione di tali veicoli è facoltativa e non può essere ordinata.
+4 Le condizioni di cui agli articoli 145 a 148 devono essere comunicate al detentore
+
+prima dell’utilizzazione.
+
+97
 
 Nuovo testo giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4007).
@@ -1981,16 +1958,9 @@ Nuovo testo giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 200
 31
 
 510.301
-
-Organizzazione e amministrazione
-
-2 Le automobili civili utilizzate in servizio sono condotte dal detentore che presta
-servizio militare o dal suo incaricato; circolano munite di targhe di controllo cantonali e con l’assicurazione di responsabilità civile del detentore.
-3 La messa a disposizione di tali veicoli è facoltativa e non può essere ordinata.
-4 Le condizioni di cui agli articoli 145 a 148 devono essere comunicate al detentore
-
-prima dell’utilizzazione.
 Art. 145
+
+Organizzazione e amministrazione militare
 
 Autorizzazione
 
@@ -2012,7 +1982,7 @@ b.
 in servizio attivo:
 1. il quartiere generale dell’esercito,
 2. i capi dei trasporti delle Grandi Unità, per le truppe che sono loro
-subordinate tecnicamente.97
+subordinate tecnicamente.98
 
 Art. 146
 
@@ -2020,7 +1990,7 @@ Indennità
 
 Il DDPS fissa l’indennità chilometrica per l’utilizzazione militare delle automobili
 civili. L’indennità copre le spese di esercizio e manutenzione derivanti dall’utilizzazione militare dell’automobile, comprese le tasse e l’assicurazione.
-Art. 14798
+Art. 14799
 
 Responsabilità
 
@@ -2033,9 +2003,14 @@ danno è assunto dall’assicurazione casco del detentore.
 3 La Confederazione non risponde dei danni provocati intenzionalmente o per negli-
 
 genza grave dal detentore dell’automobile civile o dal suo mandatario.
+Art. 148
 
-97
+Utilizzazione senza autorizzazione
+
+L’utilizzazione di veicoli civili senza autorizzazione non dà diritto ad alcuna indennità. La Confederazione non risponde per eventuali danni.
+
 98
+99
 
 32
 
@@ -2046,16 +2021,9 @@ Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 200
 
 Amministrazione dell’esercito. O
 
-Art. 148
-
 510.301
 
-Utilizzazione senza autorizzazione
-
-L’utilizzazione di veicoli civili senza autorizzazione non dà diritto ad alcuna indennità. La Confederazione non risponde per eventuali danni.
-
-Capitolo 5: ...
-Art. 14999
+Art. 149100
 Art. 150 e 151
 Abrogati
 
@@ -2073,7 +2041,7 @@ Approvvigionamento
 
 L’approvvigionamento della truppa con carburanti e lubrificanti avviene mediante
 rifornimento o acquisto libero.
-Art. 154100
+Art. 154101
 
 Rifornimento
 
@@ -2090,29 +2058,31 @@ dell’esercito.
 2 In servizio attivo, il comando dell’esercito, d’intesa con gli organi per l’approvvi-
 
 gionamento economico del Paese, può ordinare l’acquisto libero per determinate
-truppe.101
+truppe.102
 
-99
 100
+101
 
 Abrogato dal n. I dell’O del 29 set. 2006, con effetto dal 1° gen. 2007 (RU 2006 4269).
 Nuovo testo giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4007).
+102 Nuovo testo giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4007).
 
 33
 
 510.301
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 Titolo 10: Servizio postale, telefonico e telegrafico
 Capitolo 1: Servizio postale presso la truppa
 Art. 156
 1 Il quartiermastro è responsabile dell’organizzazione del servizio postale nel batta-
 
-glione o nel gruppo.102 Egli disciplina, secondo le istruzioni per il servizio postale,
+glione o nel gruppo.103 Egli disciplina, secondo le istruzioni per il servizio postale,
 nonché d’intesa con il sottufficiale della posta da campo della truppa e tutti gli
-organi interessati, il sostegno postale nel suo ambito.103
+organi interessati, il sostegno postale nel suo ambito.104
 2 Il contabile è responsabile dell’organizzazione del servizio postale nell’ambito
 
 dell’unità.
@@ -2125,12 +2095,12 @@ Collegamenti civili
 1 In
 
 servizio d’istruzione e in servizio d’appoggio, le conversazioni telefoniche
-militari di servizio scambiate sulla rete telefonica di offerenti di servizi delle telecomunicazioni sono soggette a tassa.104
+militari di servizio scambiate sulla rete telefonica di offerenti di servizi delle telecomunicazioni sono soggette a tassa.105
 
 2 In servizio attivo, gli organi di comando militari fruiscono della franchigia di tassa
 
 per le conversazioni telefoniche di servizio.
-Art. 158105
+Art. 158106
 Art. 159
 
 Militarizzazione di collegamenti civili
@@ -2142,32 +2112,30 @@ del collegamento civile non è sufficiente.
 2 Prima della militarizzazione, il servizio competente degli offerenti di servizi delle
 
 telecomunicazioni legge il contatore e comunica all’abbonato e alla truppa la data
-della lettura e lo stato del contatore.106
+della lettura e lo stato del contatore.107
 
-101
-102
 103
 104
 105
 106
+107
 
 34
 
-Nuovo testo giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4007).
 Nuovo testo giusta il n. I dell’O del 29 set. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4269).
 Nuovo testo giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4007).
 Nuovo testo giusta il n. II 26 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2779).
-Abrogato dal n. II 26 dell’O del 1° dic. 1997 (RU 1997 2779).
+Abrogato dal n. II 26 dell’O del 1° dic. 1997, con effetto dal 1° gen. 1998
+(RU 1997 2779).
 Nuovo testo giusta il n. II 26 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2779).
 
 Amministrazione dell’esercito. O
 
-Art. 160107
+Art. 160108
 
 510.301
 
@@ -2192,7 +2160,7 @@ delle unità, la Base logistica dell’esercito può chiedere una motivazione sp
 addebitare alla truppa le conversazioni inutili.
 
 Capitolo 3: Telex e linee per le trasmissioni dei dati
-Art. 162108
+Art. 162109
 
 Telex e linee per le trasmissioni dei dati di offerenti di servizi delle
 telecomunicazioni
@@ -2203,20 +2171,20 @@ trasmissioni dei dati degli offerenti di servizi delle telecomunicazioni.
 2 Eccettuati gli offerenti di servizi delle telecomunicazioni e la brigata di aiuto alla
 
 condotta 41, solo la truppa appositamente istruita può realizzare linee di collegamento e collegare terminali appropriati. Il segreto aziendale dei rispettivi offerenti
-dev’essere tutelato.109
+dev’essere tutelato.110
 Art. 163
 
 Collegamenti telex civili
 
 In servizio d’istruzione e in servizio d’appoggio, i collegamenti telex civili non possono essere militarizzati.
 
-107
+108
 
 Nuovo testo giusta il n. II 26 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2779).
-108 Nuovo testo giusta il n. II 26 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998
+109 Nuovo testo giusta il n. II 26 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2779).
-109 Nuovo testo giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 2004
+110 Nuovo testo giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4007).
 
 35
@@ -2224,7 +2192,7 @@ Nuovo testo giusta il n. II 26 dell’O del 1° dic. 1997, in vigore dal 1° gen
 510.301
 Art. 164
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 Impianti per la trasmissione di dati
 
@@ -2233,12 +2201,12 @@ commutate con impianti per la trasmissione di dati con Modem/telefono, nonché
 eventuali spese d’installazione sono a carico dell’amministrazione militare.
 
 Titolo 11: Materiale d’ufficio
-Art. 165110
+Art. 165111
 
 Ritiro
 
 Per principio, le truppe menzionate nella tabella dei corsi (regolamento 51.76/II) ritirano il loro materiale d’ufficio ordinario presso l’arsenale competente.
-Art. 166111
+Art. 166112
 
 Acquisto
 
@@ -2246,9 +2214,9 @@ Per fabbisogni straordinari o supplementari, gli stati maggiori e le unità acqu
 loro materiale d’ufficio nel commercio, a carico del credito del comandante.
 
 Titolo 12: …
-Art. 167112
+Art. 167113
 
-Titolo 13: Danni e risarcimenti113
+Titolo 13: Danni e risarcimenti114
 Art. 168
 
 Competenza
@@ -2257,7 +2225,7 @@ Competenza
 
 a.
 
-110
+111
 
 la Segreteria generale del DDPS (Centro danni) nei casi che concernono:
 1. le domande di risarcimento di terzi giusta gli articoli 134 a 136 LM,
@@ -2270,10 +2238,10 @@ militari giusta l’articolo 137 LM,
 
 Nuovo testo giusta il n. I dell’O del 30 set. 1996, in vigore dal 1° gen. 1997
 (RU 1996 2752).
-111 Nuovo testo giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 2004
+112 Nuovo testo giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4007).
-112 Abrogato dal n. I dell’O del 22 ott. 2003, con effetto dal 1° gen. 2004 (RU 2003 4007).
-113 Nuovo testo giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 2004
+113 Abrogato dal n. I dell’O del 22 ott. 2003, con effetto dal 1° gen. 2004 (RU 2003 4007).
+114 Nuovo testo giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4007).
 
 36
@@ -2281,9 +2249,6 @@ Nuovo testo giusta il n. I dell’O del 30 set. 1996, in vigore dal 1° gen. 199
 Amministrazione dell’esercito. O
 
 4.
-
-114
-115
 
 510.301
 
@@ -2297,21 +2262,14 @@ le Forze terrestri nei casi che concernono:
 truppa fuori del servizio e le indennità delle associazioni mantello,
 2. le pretese dei Cantoni o di enti privati concernenti l’istruzione tecnica
 premilitare nonché i sussidi della Confederazione a organizzazioni private e le domande di rimborso avanzate dalla Confederazione,
-3. …114
-4. le pretese riguardanti il noleggio di cavalli e cani militari,
-5. le pretese riguardanti la consegna di cavalli federali del treno ai militari,
-6. le pretese riguardanti la vendita di cavalli da sella di proprietà della
-Confederazione a ufficiali montati e incorporati nonché a militari di
-professione,
-7. la consegna di cavalli da sella ai corsi volontari per ufficiali,
-8. la consegna di cavalli da sella di proprietà della Confederazione per lo
-sport, le attività fuori del servizio e le manifestazioni speciali;
+3.115 …
+4. a 8.116 ....
 
 c.
 
 le Forze aeree nei casi che concernono:
 1. le domande di risarcimento per danni cagionati da militari agli aeromobili,
-2.115 pretese della Confederazione o contro di essa in relazione con la selezione dei candidati all’attività di pilota militare, pilota di professione,
+2.117 pretese della Confederazione o contro di essa in relazione con la selezione dei candidati all’attività di pilota militare, pilota di professione,
 istruttore di volo o esploratore paracadutista,
 3. i premi, le indennità e i supplementi ai militari nel servizio di volo militare;
 
@@ -2329,32 +2287,40 @@ vigilanza insufficiente sulla stessa,
 5. le spese per i funerali di militari deceduti,
 6. le domande di risarcimento attinenti alla perdita e allo sperpero di
 munizione, esplosivi e del loro materiale d’imballaggio,
+7. le domande di risarcimento riguardanti il danneggiamento, la manutenzione insufficiente e la perdita dell’equipaggiamento personale nonché
+del rimanente equipaggiamento dell’esercito, sempre che non sia competente un altro ufficio,
+8. la restituzione o l’acquisto di oggetti dell’equipaggiamento personale,
+
+115
+116
 
 Abrogato dal n. I dell’O del 29 set. 2006, con effetto dal 1° gen. 2007 (RU 2006 4269).
-Nuovo testo giusta il n. I 4.3 dell’O del 9 nov. 2011 (verifica delle commissioni
+Abrogate dall’art. 11 dell’O del 26 mar. 2014 concernente gli animali dell’esercito, con
+effetto dal 14 apr. 2014 (RU 2014 771).
+117 Nuovo testo giusta il n. I 4.3 dell’O del 9 nov. 2011 (verifica delle commissioni
 extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
 
 37
 
 510.301
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
-7.
+9.
 
-le domande di risarcimento riguardanti il danneggiamento, la manutenzione insufficiente e la perdita dell’equipaggiamento personale nonché
-del rimanente equipaggiamento dell’esercito, sempre che non sia competente un altro ufficio,
-8. la restituzione o l’acquisto di oggetti dell’equipaggiamento personale,
-9. le domande di risarcimento riguardanti il danneggiamento e la manutenzione insufficiente di edifici e installazioni, nonché le perdite di materiale sulle piazze d’armi e di tiro cantonali e federali,
+le domande di risarcimento riguardanti il danneggiamento e la manutenzione insufficiente di edifici e installazioni, nonché le perdite di materiale sulle piazze d’armi e di tiro cantonali e federali,
 10. le pretese riguardanti la consegna di veicoli,
 11. le pretese riguardanti il noleggio di mezzi telematici,
 12. le pretese concernenti la cura sanitaria di militari ammalati o infortunati,
 13. le pretese concernenti il noleggio, la perdita o il danneggiamento di
 materiale sanitario o installazioni sanitarie,
-14.116 le pretese riguardanti la cura di cavalli e cani militari ammalati o feriti,
-15.117 le domande di risarcimento per la perdita, il danneggiamento e la
+14.118 le pretese di militari riguardanti la vendita e l’utilizzo di animali
+dell’esercito nonché la cura di animali dell’esercito ammalati o feriti,
+15.119 le domande di risarcimento per la perdita, il danneggiamento e la
 manutenzione insufficiente di materiale speciale nonché d’impianti
-d’infrastrutture permanenti delle Forze aeree.
+d’infrastrutture permanenti delle Forze aeree,
+16.120 la consegna di cavalli dell’esercito di proprietà della Confederazione
+per lo sport, le attività fuori del servizio e manifestazioni speciali;
 e.
 
 l’Aggruppamento armasuisse, settore Costruzioni, nei casi che concernono le
@@ -2364,7 +2330,7 @@ insufficiente e la perdita di materiale delle opere e di immobili militari, semp
 f.
 
 l’Ufficio federale di topografia nei casi che concernono la fatturazione delle
-carte date in prestito alla truppa e non restituite;118
+carte date in prestito alla truppa e non restituite;121
 
 2 Quando contro un militare sono in corso più azioni di risarcimento che fanno però
 
@@ -2377,26 +2343,33 @@ istanza.
 4 La Segreteria generale del DDPS (Centro danni) può trasferire, mediante istruzioni
 
 particolari, il disbrigo di casi di danno di scarsa entità alle unità amministrative del
-DDPS o alla truppa.119
+DDPS o alla truppa.122
 
-116
-117
 118
 
-Introdotto dal n. I dell’O del 29 set. 2006, in vigore dal 1° gen. 2007 (RU 2006 4269).
-Introdotto dal n. I dell’O del 29 set. 2006, in vigore dal 1° gen. 2007 (RU 2006 4269).
-Nuovo testo giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4007).
-119 Introdotto dal n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 4007).
+119
+120
+121
+122
 
 38
+
+Introdotto dal n. I dell’O del 29 set. 2006 (RU 2006 4269). Nuovo testo giusta l’art. 11
+dell’O del 26 mar. 2014 concernente gli animali dell’esercito, in vigore dal 14 apr. 2014
+(RU 2014 771).
+Introdotto dal n. I dell’O del 29 set. 2006, in vigore dal 1° gen. 2007 (RU 2006 4269).
+Introdotto dall’art. 11 dell’O del 26 mar. 2014 concernente gli animali dell’esercito, in
+vigore dal 14 apr. 2014 (RU 2014 771).
+Nuovo testo giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4007).
+Introdotto dal n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 4007).
 
 Amministrazione dell’esercito. O
 
 510.301
 
-Art. 168a a 168d 120
-Art. 169121
+Art. 168a a 168d 123
+Art. 169124
 
 Procedura
 
@@ -2437,43 +2410,43 @@ Art. 172
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 12 agosto 1986122 concernente l’amministrazione dell’esercito
+L’ordinanza del 12 agosto 1986125 concernente l’amministrazione dell’esercito
 (OAE) è abrogata.
 
-120
+123
 
 Introdotti dal n. I dell’O del 5 dic. 2003 (RU 2003 5097). Abrogati dal n. 2 dell’all. 36
 dell’O del 16 dic. 2009 sui sistemi d’informazione militari, con effetto dal 1° gen. 2010
 (RU 2009 6667).
-121 Nuovo testo giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 2004
+124 Nuovo testo giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4007).
-122 [RU 1986 1724, 1989 2387, 1990 3 art. 5 1737, 1991 2396, 1992 2200, 1993 815,
+125 [RU 1986 1724, 1989 2387, 1990 3 art. 5 1737, 1991 2396, 1992 2200, 1993 815,
 1994 2434]
 
 39
 
 510.301
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
-Art. 173123
+Art. 173126
 Art. 174
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1996.
 
-123
+126
 
 40
 
-Abrogato dal n. I dell’O del 7 dic. 1998 (RU 1999 878).
+Abrogato dal n. I dell’O del 7 dic. 1998, con effetto dal 1° gen. 1999 (RU 1999 878).
 
 510.301
 
 Amministrazione dell’esercito. O
 
-Appendice 1124
+Appendice 1127
 (art. 96)
 
 Indennità per l’uso degli accantonamenti
@@ -2496,7 +2469,7 @@ Accantonamenti
 
 1.2.4.
 
-124
+127
 
 Accantonamenti
 Indennità globali
@@ -2576,7 +2549,7 @@ del 20 nov. 2002 (RU 2002 4201) e del 15 ott. 2008, in vigore dal 1° gen. 2009
 
 510.301
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 Per persona
 e giorno
@@ -2726,7 +2699,7 @@ Pagamento diretto ai militari che pagano essi stessi il loro alloggiatore.
 
 510.301
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 Per
 
@@ -2895,9 +2868,6 @@ Fr.
 
 5.2.
 
-6.
-6.1.
-
 Stalle
 Indennità globale
 La presente indennità
@@ -2906,10 +2876,24 @@ secondo il numero 6.2. Qualora
 non siano fornite interamente le
 prestazioni, l’indennità va
 proporzionalmente ridotta
-
 6.2.
 Prestazioni singole
 6.2.1. Stalle
+
+giorno
+5.—
+ogni 10 m2
+o
+frazione in
+più/giorno 1.—
+
+5.—
+
+1.—
+
+6.
+6.1.
+
 6.2.2. Illuminazione
 6.2.3. Installazioni della stalla
 
@@ -2926,22 +2910,10 @@ utilizzate dagli artigiani militari
 Uso di macchine e attrezzi
 Consumo di energia elettrica
 
-giorno
-5.—
-ogni 10 m2
-o
-frazione in
-più/giorno 1.—
-
-5.—
-
-1.—
-
 cavallo o
 mulo
 e giorno
 3.—
-
 cavallo o
 mulo
 e giorno
@@ -2967,7 +2939,7 @@ Secondo le tariffe locali
 
 510.301
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 Per
 veicolo/
@@ -3015,9 +2987,9 @@ Fr.
 Amministrazione dell’esercito. O
 
 510.301
-Appendice 2 e 3125
+Appendice 2 e 3128
 
-125
+128
 
 Introdotte dal n. II cpv. 1 dell’O del 5 dic. 2003 (RU 2003 5097). Abrogate dal n. 2
 dell’all. 36 all’O del 16 dic. 2009 sui sistemi d’informazione militari, con effetto
@@ -3029,4 +3001,4 @@ dal 1° gen. 2010 (RU 2009 6667).
 
 48
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
