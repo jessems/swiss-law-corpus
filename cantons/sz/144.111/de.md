@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "144.111"
 title: "Vollzugsverordnung zum Gesetz über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/81811/de"
+version: "2014-04-15"
+source: "https://www.lexfind.ch/tolv/81814/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16598"
 format: "pdf"
 ---
@@ -64,7 +64,7 @@ e) Anteilen und Beiträgen ohne Zweckbindung;
 f) Rückerstattungen von Gemeinwesen;
 g) Beiträgen für eigene Rechnung;
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 1
 
@@ -185,7 +185,7 @@ b) Spezialfinanzierungen / Spezialfonds:
 c) dem Eigenkapital.
 1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 3
 
@@ -263,7 +263,7 @@ Vorlagen
 Die Vorlagen für Verpflichtungskredite sind dem Kantonsrat zusammen mit
 erläuternden Berichten zu unterbreiten, die über die verschiedenen Aufwendungen im Rahmen des Verpflichtungskredites, die Beiträge und Leistungen Dritter
 sowie die Folgekosten Aufschluss erteilen.
-§ 17
+§ 17 3
 
 Teuerungsbedingte Mehrkosten
 
@@ -271,9 +271,11 @@ Die teuerungsbedingten Mehrkosten während der Ausführung eines Objektes
 werden genau ermittelt.
 2
 Die Teuerungsberechnung erfolgt für die Zeitspanne zwischen dem Zeitpunkt
-der Kostenberechnung (Preisbasis des Verpflichtungskredites) und der Arbeitsvergebung aufgrund des Baukosten- und Grosshandelspreisindexes. Für die Zeit
-zwischen der Arbeitsvergebung und der Abrechnung werden mit den Unternehmern und Lieferanten im Rahmen der Auftragserteilung vertragliche Abmachungen für die Übernahme allfälliger Lohn-, Transport- und Materialteuerungen
-getroffen und in die Berechnung übernommen.
+der Kostenberechnung (Preisbasis des Verpflichtungskredites) und der Arbeitsvergabe aufgrund des Baukosten- und Grosshandelspreisindexes. Für die Zeit
+zwischen der Arbeitsvergabe und der Abrechnung werden mit den Unternehmern
+und Lieferanten im Rahmen der Auftragserteilung vertragliche Abmachungen für
+die Übernahme allfälliger Lohn-, Transport- und Materialteuerungen getroffen
+und in die Berechnung übernommen.
 1
 
 § 18
@@ -297,7 +299,7 @@ Verpflichtungskredits Kontrolle. Es erstellt dazu regelmässig Endkostenschätzu
 
 1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 5
 
@@ -336,7 +338,7 @@ Prüfung
 Das Finanzdepartement prüft die Eingaben der Departemente für den Finanzplan
 und den Voranschlag und bereinigt die Entwürfe zusammen mit den zuständigen
 Departementen zu Handen des Regierungsrates.
-§ 23
+§ 23 4
 
 Nachkreditbegehren
 
@@ -344,51 +346,59 @@ Die Departemente reichen dem Finanzdepartement die mit einer Begründung
 versehenen Nachkreditbegehren ein, sobald sie feststellen, dass für eine notwendige Ausgabe kein Voranschlagskredit verfügbar ist oder ein Voranschlagskredit nicht ausreicht.
 2
 Das Finanzdepartement prüft die Nachkreditbegehren und unterbreitet dem
-Regierungsrat im April und im August Sammelvorlagen, mit denen beim Kantonsrat Nachkredite eingeholt werden.
+Regierungsrat im Frühling und im Herbst Sammelvorlagen, mit denen beim
+Kantonsrat Nachkredite eingeholt werden.
 3
 Das Finanzdepartement bringt der Staatswirtschaftskommission Ausgaben zur
 Kenntnis, welche die Voranschlagskredite übersteigen, für die aber beim Kantonsrat keine Nachkredite eingeholt werden müssen.
 1
 
-§ 24 3
+§ 24 5
 
 Ausgabenkompetenzen
 
-1
 Über die Verwendung der rechtskräftig bewilligten Voranschlags- und Nachkredite entscheiden:
+
+1
 
 6
 
 144.111
 a) der Regierungsrat:
 Beschlüsse des Regierungsrates bleiben vorbehalten für:
-- Verträge, die den Erwerb von Grundstücken, die Miete und Pacht zum Gegenstand haben;
-- die Vergebung von Arbeiten und Lieferungen über Fr. 50 000.–
-- die Vergebung von Projektaufträgen, Gutachten und Studien über
-Fr. 50 000.–;
-- die Zusicherung von Investitionsbeiträgen;
-- Ehrenkosten über Fr. 5 000.–;
-- Verpflichtungen, Zusicherungen und Ausgaben, die in der Gesetzgebung
+– Verträge, die den Erwerb von Grundstücken, die Miete und Pacht zum Gegenstand haben;
+– die Vergabe von Arbeiten und Lieferungen über Fr. 50 000.--;
+– die Vergabe von Projektaufträgen, Beratungsdienstleistungen, Gutachten
+oder Studien über Fr. 10 000.--;
+– die Zusicherung von Investitionsbeiträgen;
+– Ehrenkosten über Fr. 5000.--;
+– Verpflichtungen, Zusicherungen und Ausgaben, die in der Gesetzgebung
 ausdrücklich dem Regierungsrat vorbehalten sind.
 b) die Departemente:
-Die Departemente verfügen über die Verwendung der rechtskräftig bewilligten Voranschlags- und Nachkredite, soweit sie nicht dem Regierungsrat vorbehalten sind. Für die Vergebung von Arbeiten und Lieferungen sowie von
-Projektaufträgen, Gutachten und Studien über Fr. 10 000.– müssen von den
-Departementsvorstehern entsprechende Aufträge erteilt werden. Die Departementsvorsteher können sich die Auftragserteilung auch für Vergebungen
-mit niedrigerem Auftragswert vorbehalten.
+Die Departemente verfügen über die Verwendung der rechtskräftig bewilligten Voranschlags- und Nachkredite, soweit sie nicht dem Regierungsrat vorbehalten sind. Für die Vergabe von Arbeiten und Lieferungen sowie bei der
+Anwendung von Absatz 2 müssen von den Departementsvorstehern entsprechende Aufträge erteilt werden, sofern der Auftragswert über Fr. 10 000.-liegt. Die Departementsvorsteher können sich die Auftragserteilung auch für
+Vergaben mit niedrigerem Auftragswert vorbehalten.
 c) die Gerichte:
 Die Gerichte verfügen selbständig über die bewilligten Voranschlags- und
 Nachkredite.
 2
+Projektaufträge, Beratungsdienstleistungen, Gutachten oder Studien können die
+Departemente bis Fr. 50 000.-- vergeben, wenn:
+a) sich der Auftrag auf ein Projekt bezieht, welches mit einem Verpflichtungskredit bewilligt wurde oder
+b) der Auftrag zur Gefahrenabwehr sofort notwendig ist.
+3
+Vorbehalten bleiben gesetzlich zwingende Ausgabekompetenzen der rechtsanwendenden Behörden wie namentlich die Strafverfolgungs- und Strafvollzugsbehörden sowie die Kindes- und Erwachsenenschutzbehörden.
+4
 Der Regierungsrat kann über die Ausgabenkompetenzen der Departemente
 zusätzliche Weisungen erlassen und insbesondere die Mitwirkung des Finanzdepartements regeln.
 
 V. Anweisungsverfahren
-§ 25
+§ 25 6
 
 Anweisung
 
 Jede Zahlung bedarf eines Belegs. Die Zahlungsanweisung ist auf dem Beleg
-zu vermerken.
+zu vermerken. Der elektronische Beleg ist der Papierform gleichgestellt.
 2
 Die Departementsvorsteher bezeichnen die Anweisungsberechtigten unter
 Kenntnisgabe an das Finanzdepartement und an die Finanzkontrolle.
@@ -399,30 +409,28 @@ befunden worden sind.
 4
 Der Anweisungsberechtigte darf keine Buchungen oder Zahlungen vornehmen.
 Zahlungsanweisungen für sich selbst sind unzulässig. Wo personelle Verhältnisse
-diese Trennung nicht gestatten, kann das Finanzdepartement Ausnahmen bewilligen.
 1
 
+SRSZ 1.1.2015
+
+7
+
+144.111
+diese Trennung nicht gestatten, kann das Finanzdepartement Ausnahmen bewilligen.
 § 26
 
 Prüfung
 
 Vor der Bestätigung der materiellen Richtigkeit eines Belegs wird geprüft, ob
-die auf dem Beleg verrechnete Leistung dem Auftrag entsprechend richtig er-
-
-1
-
-SRSZ 1.2.2014
-
-7
-
-144.111
-folgt ist. Geprüft wird auch der verrechnete Preis sowie die Berechtigung von
+die auf dem Beleg verrechnete Leistung dem Auftrag entsprechend richtig erfolgt ist. Geprüft wird auch der verrechnete Preis sowie die Berechtigung von
 Zuschlägen und Abzügen. Bei Zahlungen ohne Gegenleistung erfolgt die materielle Prüfung aufgrund der Rechtsgrundlagen.
 2
 Vor der Bestätigung der formellen Richtigkeit wird geprüft, ob die Belege ordnungsgemäss erstellt sind.
 3
 Vor der Bestätigung der rechnerischen Richtigkeit wird geprüft, ob die Rechenvorgänge stimmen und allfällige Rabatte und Skonti abgezogen worden sind.
-§ 27 4
+1
+
+§ 27 7
 
 Kontrolle
 
@@ -452,7 +460,6 @@ Zuständigkeit
 
 Die Finanzverwaltung besorgt den Zahlungsverkehr.
 Der Vorsteher des Finanzdepartements kann bestimmte Dienststellen zur Errichtung eigener Kassenstellen ermächtigen. Die zuständigen Departementsvorsteher bezeichnen die verantwortlichen Kassenführer.
-
 1
 2
 
@@ -460,22 +467,23 @@ Der Vorsteher des Finanzdepartements kann bestimmte Dienststellen zur Errichtung
 
 Bargeld, Postcheck- und Bankkonten
 
-1
 Der Zahlungsverkehr ist soweit als möglich bargeldlos durch Postcheck-, Bankoder Verrechnungsanweisungen zu vollziehen.
 2
 Die Eröffnung neuer Postcheck- und Bankrechnungen bedarf der Zustimmung
 des Vorstehers des Finanzdepartements.
-3
+1
+
+8
+
+144.111
 Über Postcheck- und Bankguthaben darf nur mit Doppelunterschrift verfügt
 werden. Die Zeichnungsberechtigten werden durch Beschluss des Regierungsrates bestimmt.
 4
 Bargeldbestände und Guthaben auf Postcheck- und Bankkonten sind möglichst
 klein zu halten. Entbehrliche Mittel sind ohne Verzug der Finanzverwaltung zu
 überweisen.
+3
 
-8
-
-144.111
 § 30
 
 Aufbewahrung
@@ -493,31 +501,40 @@ VII. Schlussbestimmungen
 Aufhebung bisherigen Rechts
 
 Der Regierungsratsbeschluss betreffend den Vollzug der Verordnung über den
-Finanzhaushalt des Kantons Schwyz vom 19. November 1973 5 wird aufgehoben.
+Finanzhaushalt des Kantons Schwyz vom 19. November 1973 8 wird aufgehoben.
 § 32
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 2
-Sie tritt am 1. Januar 1987 in Kraft. 6
+Sie tritt am 1. Januar 1987 in Kraft. 9
 1
 
 1
-
-GS 17-633 mit Änderungen vom 12. Juni 2007 (GS 21-130), vom 9. Februar 2010 (GS 22-93)
-und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+GS 17-633 mit Änderungen vom 12. Juni 2007 (GS 21-130), vom 9. Februar 2010 (GS 22-93),
+vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 1.
+April 2014 (GS 24-2).
 2
 SRSZ 144.110.
 3
-Abs. 1 Bst. a und b in der Fassung vom 12. Juni 2007.
 4
-Abs. 3 in der Fassung vom und Abs. 4 und 5 neu eingefügt am 9. Februar 2010.
 5
-GS 16-364, 16-857.
 6
-Änderungen vom 12. Juni 2007 am 1. Juli 2007 (Abl 2007 1090), vom 9. Februar 2010 am 1.
-März 2010 (Abl 2010 386) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in
-Kraft getreten.
+7
+8
 
-SRSZ 1.2.2014
+Abs. 2 in der Fassung vom 1. April 2014.
+Abs. 2 in der Fassung vom 1. April 2014.
+Abs. 1 und 2 in der Fassung vom, Abs. 3 und 4 neu eingefügt am 1. April 2014.
+Abs. 1 in der Fassung vom 1. April 2014.
+Abs. 3 in der Fassung vom und Abs. 4 und 5 neu eingefügt am 9. Februar 2010.
+GS 16-364, 16-857.
+
+9
+
+Änderungen vom 12. Juni 2007 am 1. Juli 2007 (Abl 2007 1090), vom 9. Februar 2010 am 1.
+März 2010 (Abl 2010 386), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und
+vom 1. April 2014 am 15. April 2014 (Abl 2014 802) in Kraft getreten.
+
+SRSZ 1.1.2015
 
 9
