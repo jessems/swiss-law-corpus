@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "144.111"
 title: "Vollzugsverordnung zum Gesetz über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/81811/de"
+version: "2014-04-15"
+source: "https://www.lexfind.ch/tolv/81814/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16598"
 format: "pdf-layout"
 ---
@@ -191,11 +191,11 @@ Im Verpflichtungskredit sind alle Aufwendungen einzustellen, die von der unmitte
 
 Die Vorlagen für Verpflichtungskredite sind dem Kantonsrat zusammen mit erläuternden Berichten zu unterbreiten, die über die verschiedenen Aufwendungen im Rahmen des Verpflichtungskredites, die Beiträge und Leistungen Dritter sowie die Folgekosten Aufschluss erteilen.
 
-###### § 17 Teuerungsbedingte Mehrkosten
+###### § 17[^3] Teuerungsbedingte Mehrkosten
 
 <sup>1</sup> Die teuerungsbedingten Mehrkosten während der Ausführung eines Objektes werden genau ermittelt.
 
-<sup>2</sup> Die Teuerungsberechnung erfolgt für die Zeitspanne zwischen dem Zeitpunkt der Kostenberechnung (Preisbasis des Verpflichtungskredites) und der Arbeitsvergebung aufgrund des Baukosten- und Grosshandelspreisindexes. Für die Zeit zwischen der Arbeitsvergebung und der Abrechnung werden mit den Unternehmern und Lieferanten im Rahmen der Auftragserteilung vertragliche Abmachungen für die Übernahme allfälliger Lohn-, Transport- und Materialteuerungen getroffen und in die Berechnung übernommen.
+<sup>2</sup> Die Teuerungsberechnung erfolgt für die Zeitspanne zwischen dem Zeitpunkt der Kostenberechnung (Preisbasis des Verpflichtungskredites) und der Arbeitsvergabe aufgrund des Baukosten- und Grosshandelspreisindexes. Für die Zeit zwischen der Arbeitsvergabe und der Abrechnung werden mit den Unternehmern und Lieferanten im Rahmen der Auftragserteilung vertragliche Abmachungen für die Übernahme allfälliger Lohn-, Transport- und Materialteuerungen getroffen und in die Berechnung übernommen.
 
 ###### § 18 Zusatzkredit
 
@@ -227,35 +227,42 @@ Die Vorlagen für Verpflichtungskredite sind dem Kantonsrat zusammen mit erläut
 
 Das Finanzdepartement prüft die Eingaben der Departemente für den Finanzplan und den Voranschlag und bereinigt die Entwürfe zusammen mit den zuständigen Departementen zu Handen des Regierungsrates.
 
-###### § 23 Nachkreditbegehren
+###### § 23[^4] Nachkreditbegehren
 
 <sup>1</sup> Die Departemente reichen dem Finanzdepartement die mit einer Begründung versehenen Nachkreditbegehren ein, sobald sie feststellen, dass für eine notwendige Ausgabe kein Voranschlagskredit verfügbar ist oder ein Voranschlagskredit nicht ausreicht.
 
-<sup>2</sup> Das Finanzdepartement prüft die Nachkreditbegehren und unterbreitet dem Regierungsrat im April und im August Sammelvorlagen, mit denen beim Kantonsrat Nachkredite eingeholt werden.
+<sup>2</sup> Das Finanzdepartement prüft die Nachkreditbegehren und unterbreitet dem Regierungsrat im Frühling und im Herbst Sammelvorlagen, mit denen beim Kantonsrat Nachkredite eingeholt werden.
 
 <sup>3</sup> Das Finanzdepartement bringt der Staatswirtschaftskommission Ausgaben zur Kenntnis, welche die Voranschlagskredite übersteigen, für die aber beim Kantonsrat keine Nachkredite eingeholt werden müssen.
 
-###### § 24[^3] Ausgabenkompetenzen
+###### § 24[^5] Ausgabenkompetenzen
 
 <sup>1</sup> Über die Verwendung der rechtskräftig bewilligten Voranschlags- und Nachkredite entscheiden:
 
 - a) der Regierungsrat: Beschlüsse des Regierungsrates bleiben vorbehalten für:
-  - - Verträge, die den Erwerb von Grundstücken, die Miete und Pacht zum Gegenstand haben;
-  - - die Vergebung von Arbeiten und Lieferungen über Fr. 50 000.–
-  - - die Vergebung von Projektaufträgen, Gutachten und Studien über Fr. 50 000.–;
-  - - die Zusicherung von Investitionsbeiträgen;
-  - - Ehrenkosten über Fr. 5 000.–;
-  - - Verpflichtungen, Zusicherungen und Ausgaben, die in der Gesetzgebung ausdrücklich dem Regierungsrat vorbehalten sind.
-- b) die Departemente: Die Departemente verfügen über die Verwendung der rechtskräftig bewilligten Voranschlags- und Nachkredite, soweit sie nicht dem Regierungsrat vorbehalten sind. Für die Vergebung von Arbeiten und Lieferungen sowie von Projektaufträgen, Gutachten und Studien über Fr. 10 000.– müssen von den Departementsvorstehern entsprechende Aufträge erteilt werden. Die Departementsvorsteher können sich die Auftragserteilung auch für Vergebungen mit niedrigerem Auftragswert vorbehalten.
+  - – Verträge, die den Erwerb von Grundstücken, die Miete und Pacht zum Gegenstand haben;
+  - – die Vergabe von Arbeiten und Lieferungen über Fr. 50 000.--;
+  - – die Vergabe von Projektaufträgen, Beratungsdienstleistungen, Gutachten oder Studien über Fr. 10 000.--;
+  - – die Zusicherung von Investitionsbeiträgen;
+  - – Ehrenkosten über Fr. 5000.--;
+  - – Verpflichtungen, Zusicherungen und Ausgaben, die in der Gesetzgebung ausdrücklich dem Regierungsrat vorbehalten sind.
+- b) die Departemente: Die Departemente verfügen über die Verwendung der rechtskräftig bewilligten Voranschlags- und Nachkredite, soweit sie nicht dem Regierungsrat vorbehalten sind. Für die Vergabe von Arbeiten und Lieferungen sowie bei der Anwendung von Absatz 2 müssen von den Departementsvorstehern entsprechende Aufträge erteilt werden, sofern der Auftragswert über Fr. 10 000.-- liegt. Die Departementsvorsteher können sich die Auftragserteilung auch für Vergaben mit niedrigerem Auftragswert vorbehalten.
 - c) die Gerichte: Die Gerichte verfügen selbständig über die bewilligten Voranschlags- und Nachkredite.
 
-<sup>2</sup> Der Regierungsrat kann über die Ausgabenkompetenzen der Departemente zusätzliche Weisungen erlassen und insbesondere die Mitwirkung des Finanzdepartements regeln.
+<sup>2</sup> Projektaufträge, Beratungsdienstleistungen, Gutachten oder Studien können die Departemente bis Fr. 50 000.-- vergeben, wenn:
+
+- a) sich der Auftrag auf ein Projekt bezieht, welches mit einem Verpflichtungskredit bewilligt wurde oder
+- b) der Auftrag zur Gefahrenabwehr sofort notwendig ist.
+
+<sup>3</sup> Vorbehalten bleiben gesetzlich zwingende Ausgabekompetenzen der rechtsanwendenden Behörden wie namentlich die Strafverfolgungs- und Strafvollzugsbehörden sowie die Kindes- und Erwachsenenschutzbehörden.
+
+<sup>4</sup> Der Regierungsrat kann über die Ausgabenkompetenzen der Departemente zusätzliche Weisungen erlassen und insbesondere die Mitwirkung des Finanzdepartements regeln.
 
 # V. Anweisungsverfahren
 
-###### § 25 Anweisung
+###### § 25[^6] Anweisung
 
-<sup>1</sup> Jede Zahlung bedarf eines Belegs. Die Zahlungsanweisung ist auf dem Beleg zu vermerken.
+<sup>1</sup> Jede Zahlung bedarf eines Belegs. Die Zahlungsanweisung ist auf dem Beleg zu vermerken. Der elektronische Beleg ist der Papierform gleichgestellt.
 
 <sup>2</sup> Die Departementsvorsteher bezeichnen die Anweisungsberechtigten unter Kenntnisgabe an das Finanzdepartement und an die Finanzkontrolle.
 
@@ -271,7 +278,7 @@ Das Finanzdepartement prüft die Eingaben der Departemente für den Finanzplan u
 
 <sup>3</sup> Vor der Bestätigung der rechnerischen Richtigkeit wird geprüft, ob die Rechenvorgänge stimmen und allfällige Rabatte und Skonti abgezogen worden sind.
 
-###### § 27[^4] Kontrolle
+###### § 27[^7] Kontrolle
 
 <sup>1</sup> Die materielle, formelle und rechnerische Richtigkeit eines Belegs wird vom Anweisungsberechtigten auf dem Beleg mit einem Visum bestätigt.
 
@@ -316,17 +323,20 @@ Das Finanzdepartement prüft die Eingaben der Departemente für den Finanzplan u
 
 ###### § 31 Aufhebung bisherigen Rechts
 
-Der Regierungsratsbeschluss betreffend den Vollzug der Verordnung über den Finanzhaushalt des Kantons Schwyz vom 19. November 1973[^5] wird aufgehoben.
+Der Regierungsratsbeschluss betreffend den Vollzug der Verordnung über den Finanzhaushalt des Kantons Schwyz vom 19. November 1973[^8] wird aufgehoben.
 
 ###### § 32
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt am 1. Januar 1987 in Kraft.[^6]
+<sup>2</sup> Sie tritt am 1. Januar 1987 in Kraft.[^9]
 
-[^1]: GS 17-633 mit Änderungen vom 12. Juni 2007 (GS 21-130), vom 9. Februar 2010 (GS 22-93) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: GS 17-633 mit Änderungen vom 12. Juni 2007 (GS 21-130), vom 9. Februar 2010 (GS 22-93), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 1. April 2014 (GS 24-2).
 [^2]: SRSZ 144.110.
-[^3]: Abs. 1 Bst. a und b in der Fassung vom 12. Juni 2007.
-[^4]: Abs. 3 in der Fassung vom und Abs. 4 und 5 neu eingefügt am 9. Februar 2010.
-[^5]: GS 16-364, 16-857.
-[^6]: Änderungen vom 12. Juni 2007 am 1. Juli 2007 (Abl 2007 1090), vom 9. Februar 2010 am 1. März 2010 (Abl 2010 386) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^3]: Abs. 2 in der Fassung vom 1. April 2014.
+[^4]: Abs. 2 in der Fassung vom 1. April 2014.
+[^5]: Abs. 1 und 2 in der Fassung vom, Abs. 3 und 4 neu eingefügt am 1. April 2014.
+[^6]: Abs. 1 in der Fassung vom 1. April 2014.
+[^7]: Abs. 3 in der Fassung vom und Abs. 4 und 5 neu eingefügt am 9. Februar 2010.
+[^8]: GS 16-364, 16-857.
+[^9]: Änderungen vom 12. Juni 2007 am 1. Juli 2007 (Abl 2007 1090), vom 9. Februar 2010 am 1. März 2010 (Abl 2010 386), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 1. April 2014 am 15. April 2014 (Abl 2014 802) in Kraft getreten.
