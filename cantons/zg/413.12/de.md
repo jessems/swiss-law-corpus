@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.12"
 title: "Reglement über die Organisation und den Betrieb der Bildungszentren"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/413.12/versions/939/show_as_json"
+version: "2014-04-18"
+source: "https://bgs.zg.ch/api/de/texts_of_law/413.12/versions/1305/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20380"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über die Organisation und den Betrieb der Bildungszentren
 
 (Reglement Bildungszentren)
 
-Vom 19. Dezember 2007 (Stand 1. Januar 2012)
+Vom 19. Dezember 2007 (Stand 18. April 2014)
 
 Die Volkswirtschaftsdirektion des Kantons Zug,
 
@@ -39,11 +39,11 @@ erlässt folgendes Reglement
 
 <sup>1</sup> … \*
 
-<sup>2</sup> Das GIBZ umfasst eine Berufsfachschule, eine Berufsmaturitätsschule, eine Höhere Fachschule, einen Nachholbildungsbereich, einen Weiterbildungsbereich sowie das Kombinierte Brückenangebot.
+<sup>2</sup> Das GIBZ umfasst eine Berufsfachschule, eine Berufsmaturitätsschule, eine Höhere Fachschule, einen Bereich Ergänzende Bildung sowie einen Weiterbildungsbereich. \*
 
 <sup>3</sup> Das KBZ umfasst eine Berufsfachschule, eine Berufsmaturitätsschule, eine Höhere Fachschule sowie einen Weiterbildungsbereich.
 
-<sup>4</sup> Das LBBZ umfasst eine Berufsfachschule, einen Weiterbildungs- und einen Beratungsbereich.
+<sup>4</sup> Das LBBZ umfasst eine Berufsfachschule, eine Höhere Fachschule, einen Weiterbildungs- und einen Beratungsbereich. \*
 
 <sup>5</sup> Das Amt für Brückenangebote umfasst das Schulische Brücken-Angebot, das Kombinierte Brücken-Angebot und das Integrations-Brücken-Angebot. \*
 
@@ -107,12 +107,7 @@ erlässt folgendes Reglement
 
 # 3. Lehrpersonen
 
-###### § 7 Anstellung
-
-<sup>1</sup> Zur Erteilung des Unterrichts werden Lehrkräfte wie folgt angestellt:
-
-- a) Lehrpersonen mit einer unbefristeten Anstellung von der Volkswirtschaftsdirektion;
-- b) Lehrpersonen mit einer befristeten Anstellung von der Rektorin oder vom Rektor.
+###### § 7 \* …
 
 ###### § 8 Auftrag
 
@@ -123,7 +118,7 @@ erlässt folgendes Reglement
 - c) dokumentieren die Unterrichtsqualitätsnachweise;
 - d) arbeiten in Teams bei Projekten, bei der Schulentwicklung und bei Lehrabschlussprüfungen mit;
 - e) nehmen an angeordneten Mitarbeitergesprächen, Konferenzen, Sitzungen und Veranstaltungen teil;
-- f) bilden sich regelmässig und zielorientiert persönlich, fachlich sowie pädagogisch- didaktisch weiter. Sie nehmen insbesondere an schulinternen und schulexternen Weiterbildungsveranstaltungen teil. Die Weiterbildung hat sich auch an der Arbeits- und Berufswelt zu orientieren. Die Schulleitung kann Lehrpersonen anweisen, bestimmte Kurse zu besuchen.
+- f) \* bilden sich regelmässig und zielorientiert persönlich, fachlich sowie pädagogisch-didaktisch weiter. Sie nehmen insbesondere an schulinternen und schulexternen Weiterbildungsveranstaltungen teil. Die Weiterbildung hat sich auch an der Arbeits- und Berufswelt zu orientieren. Die Schulleitung kann Lehrpersonen anweisen, bestimmte Kurse zu besuchen.
 
 <sup>2</sup> Lehrpersonen können von der Schulleitung zu Besprechungen, zur Mitarbeit in Projektteams und für andere Aufgaben, welche der Betrieb und die Entwicklung des Zentrums mit sich bringen, auch ausserhalb der Unterrichtszeit beigezogen werden.
 
@@ -155,11 +150,11 @@ erlässt folgendes Reglement
 
 <sup>6</sup> Für die Lehrgänge der Höheren Fachschulen werden Schulgelder erhoben, die von der Volkswirtschaftsdirektion festgelegt werden.
 
-<sup>7</sup> Für die Kursangebote des Weiterbildungsbereichs werden Kursgelder erhoben, die zusammen mit einem Anteil der Bundesbeiträge an die Berufsbildung die laufenden Kosten decken. Der Anteil der Bundesbeiträge wird von den Schulen kalkulatorisch eingesetzt und beträgt maximal 15 % der laufenden Kosten des Weiterbildungsbereichs.
+<sup>7</sup> Für die Kursangebote des Weiterbildungsbereichs werden Kursgelder erhoben, die zusammen mit einem Anteil der Bundesbeiträge an die Berufsbildung die laufenden Kosten decken. Der Anteil der Bundesbeiträge wird von den Schulen kalkulatorisch eingesetzt und beträgt maximal 15 % der laufenden Kosten des Weiterbildungsbereichs. Die Abgeltungen an andere Kantone gemäss interkantonalem Recht werden kalkulatorisch als Erträge angerechnet. \*
 
 ###### § 11 Zeugnis
 
-<sup>1</sup> Berufliche Grundbildung: Zeugnisse über den obligatorischen schulischen Unterricht werden in der Regel pro Semester abgegeben. Einzelheiten sind in den jeweiligen Bildungsverordnungen geregelt. Das Zeugnis ist vom verantwortlichen Berufsbildner bzw. von der verantwortlichen Berufsbildnerin und – bei Unmündigen – von einer oder einem Erziehungsberechtigten zu unterzeichnen.
+<sup>1</sup> Berufliche Grundbildung: Zeugnisse über den obligatorischen schulischen Unterricht werden in der Regel pro Semester ausgestellt. Einzelheiten sind in den jeweiligen Bildungsverordnungen geregelt. Das Zeugnis ist vom verantwortlichen Berufsbildner bzw. von der verantwortlichen Berufsbildnerin und – bei Unmündigen – von einer oder einem Erziehungsberechtigten zu unterzeichnen. \*
 
 <sup>2</sup> Berufliche Weiterbildung: Der Zeitpunkt und die Häufigkeit der Abgabe von Zeugnissen und ähnlichen Dokumenten richtet sich nach den Ausbildungskonzepten der betreffenden Angebote.
 
@@ -201,6 +196,12 @@ GS 29, 615
 | 22.12.2011 | 01.01.2012 | § 1 Abs. 1, a) | aufgehoben | GS 31, 375 |
 | 22.12.2011 | 01.01.2012 | § 2 Abs. 1 | aufgehoben | GS 31, 375 |
 | 22.12.2011 | 01.01.2012 | § 3b | aufgehoben | GS 31, 375 |
+| 14.04.2014 | 18.04.2014 | § 2 Abs. 2 | geändert | GS 2014/011 |
+| 14.04.2014 | 18.04.2014 | § 2 Abs. 4 | geändert | GS 2014/011 |
+| 14.04.2014 | 18.04.2014 | § 7 | aufgehoben | GS 2014/011 |
+| 14.04.2014 | 18.04.2014 | § 8 Abs. 1, f) | geändert | GS 2014/011 |
+| 14.04.2014 | 18.04.2014 | § 10 Abs. 7 | geändert | GS 2014/011 |
+| 14.04.2014 | 18.04.2014 | § 11 Abs. 1 | geändert | GS 2014/011 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -210,12 +211,18 @@ GS 29, 615
 | § 1 Abs. 1, a) | 22.12.2011 | 01.01.2012 | aufgehoben | GS 31, 375 |
 | § 1 Abs. 1, e) | 06.07.2009 | 01.08.2009 | eingefügt | GS 30, 209 |
 | § 2 Abs. 1 | 22.12.2011 | 01.01.2012 | aufgehoben | GS 31, 375 |
+| § 2 Abs. 2 | 14.04.2014 | 18.04.2014 | geändert | GS 2014/011 |
+| § 2 Abs. 4 | 14.04.2014 | 18.04.2014 | geändert | GS 2014/011 |
 | § 2 Abs. 5 | 06.07.2009 | 01.08.2009 | eingefügt | GS 30, 209 |
 | § 3 | 06.07.2009 | 01.08.2009 | totalrevidiert | GS 30, 209 |
 | § 3a | 06.07.2009 | 01.08.2009 | eingefügt | GS 30, 209 |
 | § 3b | 06.07.2009 | 01.08.2009 | eingefügt | GS 30, 209 |
 | § 3b | 22.12.2011 | 01.01.2012 | aufgehoben | GS 31, 375 |
 | § 4 | 06.07.2009 | 01.08.2009 | totalrevidiert | GS 30, 209 |
+| § 7 | 14.04.2014 | 18.04.2014 | aufgehoben | GS 2014/011 |
+| § 8 Abs. 1, f) | 14.04.2014 | 18.04.2014 | geändert | GS 2014/011 |
+| § 10 Abs. 7 | 14.04.2014 | 18.04.2014 | geändert | GS 2014/011 |
+| § 11 Abs. 1 | 14.04.2014 | 18.04.2014 | geändert | GS 2014/011 |
 
 [^1]: BGS 413.11
 [^2]: BGS 153.3
