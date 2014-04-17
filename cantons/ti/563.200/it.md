@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "563.200"
 title: "Regolamento della legge sulla collaborazione fra la Polizia cantonale e le Polizie comunali"
 lang: "it"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/130777/it"
+version: "2014-04-18"
+source: "https://www.lexfind.ch/tolv/130780/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23243"
 format: "pdf"
 ---
@@ -67,8 +67,6 @@ Art. 3
 convenzione (contratto di prestazione) con il comune polo, o con una polizia strutturata della
 propria regione, ritenuto il criterio di uniformità per tipologia, quantità e qualità dei servizi erogati
 (parità di trattamento; art. 2 cpv. 5).
-
-1
 
 2I comuni sprovvisti di un corpo di polizia finanziano l’esecuzione dei compiti di sicurezza che
 
@@ -133,8 +131,6 @@ sottoscrivere un’apposita convenzione con un comune dotato di un corpo di poli
 strutturato della medesima regione (art. 7 LCPol) o direttamente con il comune polo entro tre anni
 dall’entrata in vigore del presente regolamento.
 
-2
-
 2In caso di mancato adempimento a questo obbligo il Consiglio di Stato impone l’affiliazione del
 
 comune interessato ad un corpo di polizia comunale strutturato (art. 4 cpv. 4 LCPol), definendo
@@ -145,31 +141,33 @@ Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e deg
 esecutivi ed entra in vigore il 1° settembre 2012.
 
 Pubblicato nel BU 2012, 253.
+1
 
 Allegato 1
 (art. 7 LCPol)
 Le otto regioni di polizia comunale con il relativo comune polo, sono così composte:
 REGIONE I (Mendrisiotto sud, comune polo Chiasso)
-Chiasso, Balerna, Breggia, Coldrerio, Morbio Inferiore, Novazzano, Vacallo.
+Chiasso, Balerna, Breggia, Morbio Inferiore, Novazzano, Vacallo.
 REGIONE II (Mendrisiotto nord, comune polo Mendrisio)
-Mendrisio, Arogno, Besazio, Bissone, Brusino Arsizio, Castel San Pietro, Ligornetto, Maroggia,
-Melano, Meride, Riva San Vitale, Rovio, Stabio.
+Mendrisio, Arogno, Bissone, Brusino Arsizio, Castel San Pietro, Coldrerio, Maroggia, Melano, Riva
+San Vitale, Rovio, Stabio.
+
 REGIONE III (Luganese, comune polo Lugano)
-Lugano, Agno, Alto Malcantone, Aranno, Astano, Bedano, Bedigliora, Bioggio, Bogno, Cademario,
-Cadempino, Cadro, Canobbio, Capriasca, Carona, Caslano, Certara, Cimadera, Collina d’Oro,
-Comano, Croglio, Cureglia, Curio, Grancia, Gravesano, Isone, Lamone, Magliaso, Manno, Massagno,
-Melide, Mezzovico Vira, Miglieglia, Monteceneri, Monteggio, Morcote, Muzzano, Neggio, Novaggio,
-Origlio, Paradiso, Ponte Capriasca, Ponte Tresa, Porza, Pura, Savosa, Sessa, Sonvico, Sorengo,
-Torricella Taverne, Valcolla, Vernate, Vezia, Vico Morcote.
+Lugano, Agno, Alto Malcantone, Aranno, Astano, Bedano, Bedigliora, Bioggio, Cademario,
+Cadempino, Canobbio, Capriasca, Caslano, Collina d’Oro, Comano, Croglio, Cureglia, Curio,
+Grancia, Gravesano, Isone, Lamone, Magliaso, Manno, Massagno, Melide, Mezzovico-Vira,
+Miglieglia, Monteceneri, Monteggio, Morcote, Muzzano, Neggio, Novaggio, Origlio, Paradiso,
+Ponte Capriasca, Ponte Tresa, Porza, Pura, Savosa, Sessa, Sorengo, Torricella-Taverne,
+Vernate, Vezia, Vico Morcote.
 REGIONE IV (Bellinzonese sud, comune polo Giubiasco)
 Giubiasco, Cadenazzo, Camorino, Gudo, Pianezzo, Sant’Antonino, Sant’Antonio, Sementina.
 REGIONE V (Bellinzonese nord, comune polo Bellinzona)
 Bellinzona, Arbedo Castione, Claro, Gnosca, Gorduno, Lumino, Moleno, Monte Carasso, Preonzo.
 REGIONE VI (Locarnese est e Valle Maggia, comune polo Locarno)
 Locarno, Avegno Gordevio, Bosco Gurin, Brione sopra Minusio, Brione Verzasca, Campo
-Vallemaggia, Cavigliano, Cerentino, Cevio, Corippo, Cugnasco-Gerra, Frasco, Gambarogno,
-Gordola, Gresso, Isorno, Lavertezzo, Lavizzara, Linescio, Maggia, Mergoscia, Minusio, Mosogno,
-Muralto, Onsernone, Orselina, Sonogno, Tegna, Tenero-Contra, Vergeletto, Verscio.
+Vallemaggia, Cerentino, Cevio, Corippo, Cugnasco-Gerra, Frasco, Gambarogno, Gordola,
+Gresso, Isorno, Lavertezzo, Lavizzara, Linescio, Maggia, Mergoscia, Minusio, Mosogno, Muralto,
+Onsernone, Orselina, Sonogno, Tenero-Contra, Terre di Pedemonte, Vergeletto, Vogorno.
 REGIONE VII (Locarnese ovest, comune polo Ascona)
 Ascona, Brissago, Centovalli, Losone, Ronco sopra Ascona.
 REGIONE VIII (Riviera, Blenio e Leventina, comune polo Biasca)
@@ -181,14 +179,13 @@ Elenco dei compiti conferibili alle polizie comunali (inclusi gli agenti dei pos
 A) Compiti di base (conferiti automaticamente con l’entrata in vigore della LCPol e del
 RLCPol)
 1.
+1
 
 Circolazione stradale
-(LCStr e relative
-Ordinanze)
 
 Condizioni
 
-3
+Allegato modificato dal R 15.4.2014; in vigore dal 18.4.2014 - BU 2014, 199.
 
 1.1
 
@@ -220,8 +217,8 @@ Condizioni
 
 3.7
 
-4.
-
+(LCStr e relative
+Ordinanze)
 Tutte le competenze
 previste dagli art. 8 cpv. 1
 lett. b) e 14 LACS e i
@@ -307,14 +304,9 @@ Incendi, esplosioni e
 Solo come primo intervento per
 inquinamenti
 assicurare i luoghi, le tracce e la
+
 sicurezza pubblica.
-Contravvenzione alla
 Secondo le vigenti disposizioni
-
-4
-
-LStup
-
 della normativa cantonale e gli
 accordi particolari con la
 competente autorità di
@@ -371,6 +363,11 @@ ambulante (art. 3)
 sequestri in materia di
 legge concernente la
 raccolta di funghi (art. 5)
+4.
+
+Contravvenzione alla
+LStup
+
 B) Compiti ulteriormente conferibili (solo con apposita e specifica delega singola del
 Consiglio di Stato, d’intesa con la competente autorità di perseguimento penale)
 6.
@@ -380,7 +377,6 @@ Consiglio di Stato, d’intesa con la competente autorità di perseguimento pena
 6.4
 6.5
 6.6
-6.7
 
 Reati del CP perseguiti a Condizioni
 querela di parte
@@ -401,11 +397,10 @@ delega.
 Calunnia (art. 174 CP)
 Quelle fissate nella decisione di
 delega.
-Ingiuria (art. 177 CP)
-Quelle fissate nella decisione di
-delega.
 
-5
+6.7
+
+Ingiuria (art. 177 CP)
 
 6.8
 
@@ -430,6 +425,8 @@ applicazione della legge
 federale sul commercio
 ambulante
 
+Quelle fissate nella decisione di
+delega.
 Quelle fissate nella decisione di
 delega.
 Quelle fissate nella decisione di
@@ -476,5 +473,3 @@ LASP:
 legge sull’assistenza sociopsichiatrica del 2 febbraio 1999
 Lorp:
 legge sull’ordine pubblico del 29 maggio 1941
-
-6
