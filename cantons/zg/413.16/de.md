@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.16"
 title: "Reglement über die Höhere Fachschule für Technik und Gestaltung (HFTG)"
 lang: "de"
-version: "2007-09-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/413.16/versions/943/show_as_json"
+version: "2014-04-18"
+source: "https://bgs.zg.ch/api/de/texts_of_law/413.16/versions/1307/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19939"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Höhere Fachschule für Technik und Gestaltung (HFTG)
 
-Vom 30. August 2007 (Stand 1. September 2007)
+Vom 30. August 2007 (Stand 18. April 2014)
 
 Die Volkswirtschaftsdirektion des Kantons Zug,
 
@@ -189,7 +189,7 @@ verfügt:
 
 ###### § 17 Schulgeld
 
-<sup>1</sup> Das durch die Volkswirtschaftsdirektion festgelegte Schulgeld wird von der HFTG jeweils für ein Semester in Rechnung gestellt.
+<sup>1</sup> Das durch die Rektorin oder den Rektor des GIBZ festgelegte Schulgeld wird von der HFTG jeweils für ein Semester in Rechnung gestellt. \*
 
 <sup>2</sup> Eine teilweise Rückerstattung des Schulgelds kann bei vorzeitigem Austritt nur in speziellen und unverschuldeten Fällen erfolgen.
 
@@ -216,12 +216,14 @@ GS 29, 323
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 30.08.2007 | 01.09.2007 | Erlass | Erstfassung | GS 29, 323 |
+| 14.04.2014 | 18.04.2014 | § 17 Abs. 1 | geändert | GS 2014/013 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.08.2007 | 01.09.2007 | Erstfassung | GS 29, 323 |
+| § 17 Abs. 1 | 14.04.2014 | 18.04.2014 | geändert | GS 2014/013 |
 
 [^1]: BGS 413.11
 [^2]: BGS 153.3
