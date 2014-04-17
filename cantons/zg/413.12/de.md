@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.12"
 title: "Reglement über die Organisation und den Betrieb der Bildungszentren"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/107844/de"
+version: "2014-04-18"
+source: "https://www.lexfind.ch/tolv/107853/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20380"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Reglement
 über die Organisation und den Betrieb der Bildungszentren
 (Reglement Bildungszentren)
-Vom 19. Dezember 2007 (Stand 1. Januar 2012)
+Vom 19. Dezember 2007 (Stand 18. April 2014)
 
 Die Volkswirtschaftsdirektion des Kantons Zug,
 gestützt auf § 2 Abs. 1 Bst. f des Einführungsgesetzes Berufsbildung vom
@@ -40,7 +40,8 @@ Gliederung
 …*
 2
 Das GIBZ umfasst eine Berufsfachschule, eine Berufsmaturitätsschule,
-eine Höhere Fachschule, einen Nachholbildungsbereich, einen Weiterbildungsbereich sowie das Kombinierte Brückenangebot.
+eine Höhere Fachschule, einen Bereich Ergänzende Bildung sowie einen
+Weiterbildungsbereich. *
 1)
 2)
 3)
@@ -59,17 +60,15 @@ GS 29, 615
 Das KBZ umfasst eine Berufsfachschule, eine Berufsmaturitätsschule,
 eine Höhere Fachschule sowie einen Weiterbildungsbereich.
 4
-Das LBBZ umfasst eine Berufsfachschule, einen Weiterbildungs- und
-einen Beratungsbereich.
+Das LBBZ umfasst eine Berufsfachschule, eine Höhere Fachschule, einen
+Weiterbildungs- und einen Beratungsbereich. *
 5
 Das Amt für Brückenangebote umfasst das Schulische Brücken-Angebot,
 das Kombinierte Brücken-Angebot und das Integrations-Brücken-Angebot. *
 
 2. Organisation
 § 3*
-
-Schulkommission Berufsbildung – Wahl und
-Zusammensetzung
+Schulkommission Berufsbildung – Wahl und Zusammensetzung
 1
 Die Schulkommission Berufsbildung setzt sich in der Regel aus je einer
 Vertretung aus folgenden Bereichen bzw. Branchen zusammen:
@@ -109,8 +108,7 @@ c)
 d)
 
 berät die Direktionen des Kantons in allgemeinen Fragen der Berufsbildung, insbesondere aus der Sicht der Berufsfachschulen, in Fragen
-der Entwicklung und Koordination und deren Abstimmung mit der
-allgemeinen Bildungspolitik des Kantons und im Speziellen der Berufsbildungspolitik der Volkswirtschaftsdirektion;
+der Entwicklung und Koordination und deren Abstimmung mit der allgemeinen Bildungspolitik des Kantons und im Speziellen der Berufsbildungspolitik der Volkswirtschaftsdirektion;
 beurteilt Grundsatzfragen und Entwicklungsprojekte der Berufsfachschulen, kann von sich aus Anträge stellen und gibt zuhanden der
 Volkswirtschaftsdirektion Empfehlungen ab;
 kann die Bearbeitung von Schwerpunktthemen beschliessen und dazu
@@ -161,13 +159,10 @@ Mitglieder obligatorisch und wird in der Regel ausserhalb der Schulzeit
 durchgeführt.
 
 3. Lehrpersonen
-§ 7
-Anstellung
-1
-Zur Erteilung des Unterrichts werden Lehrkräfte wie folgt angestellt:
-a) Lehrpersonen mit einer unbefristeten Anstellung von der Volkswirtschaftsdirektion;
-b) Lehrpersonen mit einer befristeten Anstellung von der Rektorin oder
-vom Rektor.
+§ 7*
+
+…
+
 § 8
 Auftrag
 1
@@ -180,22 +175,19 @@ c) dokumentieren die Unterrichtsqualitätsnachweise;
 d) arbeiten in Teams bei Projekten, bei der Schulentwicklung und bei
 Lehrabschlussprüfungen mit;
 e) nehmen an angeordneten Mitarbeitergesprächen, Konferenzen, Sitzungen und Veranstaltungen teil;
-f)
-bilden sich regelmässig und zielorientiert persönlich, fachlich sowie
-pädagogisch- didaktisch weiter. Sie nehmen insbesondere an schulinternen und schulexternen Weiterbildungsveranstaltungen teil. Die
-Weiterbildung hat sich auch an der Arbeits- und Berufswelt zu orientieren. Die Schulleitung kann Lehrpersonen anweisen, bestimmte
-Kurse zu besuchen.
-
-4
-
-413.12
+f) * bilden sich regelmässig und zielorientiert persönlich, fachlich sowie
+pädagogisch-didaktisch weiter. Sie nehmen insbesondere an schulinternen und schulexternen Weiterbildungsveranstaltungen teil. Die Weiterbildung hat sich auch an der Arbeits- und Berufswelt zu orientieren.
+Die Schulleitung kann Lehrpersonen anweisen, bestimmte Kurse zu
+besuchen.
 2
-
 Lehrpersonen können von der Schulleitung zu Besprechungen, zur Mitarbeit in Projektteams und für andere Aufgaben, welche der Betrieb und die
 Entwicklung des Zentrums mit sich bringen, auch ausserhalb der Unterrichtszeit beigezogen werden.
 3
 Lehrpersonen in Teilzeitanstellung nehmen ihren Auftrag zeitlich entsprechend wahr.
 
+4
+
+413.12
 4. Kundinnen und Kunden
 § 9
 Aufnahme
@@ -228,22 +220,24 @@ Die Schulleitung kann Weisungen betreffend Schulmaterial an die Lernenden erlass
 6
 Für die Lehrgänge der Höheren Fachschulen werden Schulgelder erhoben,
 die von der Volkswirtschaftsdirektion festgelegt werden.
+7
+Für die Kursangebote des Weiterbildungsbereichs werden Kursgelder erhoben, die zusammen mit einem Anteil der Bundesbeiträge an die Berufsbildung die laufenden Kosten decken. Der Anteil der Bundesbeiträge wird
+von den Schulen kalkulatorisch eingesetzt und beträgt maximal 15 % der
+laufenden Kosten des Weiterbildungsbereichs. Die Abgeltungen an andere
+Kantone gemäss interkantonalem Recht werden kalkulatorisch als Erträge
+angerechnet. *
+
 5
 
 413.12
-7
-
-Für die Kursangebote des Weiterbildungsbereichs werden Kursgelder erhoben, die zusammen mit einem Anteil der Bundesbeiträge an die Berufsbildung die laufenden Kosten decken. Der Anteil der Bundesbeiträge wird
-von den Schulen kalkulatorisch eingesetzt und beträgt maximal 15 % der
-laufenden Kosten des Weiterbildungsbereichs.
 § 11
 Zeugnis
 1
 Berufliche Grundbildung: Zeugnisse über den obligatorischen schulischen
-Unterricht werden in der Regel pro Semester abgegeben. Einzelheiten sind
+Unterricht werden in der Regel pro Semester ausgestellt. Einzelheiten sind
 in den jeweiligen Bildungsverordnungen geregelt. Das Zeugnis ist vom verantwortlichen Berufsbildner bzw. von der verantwortlichen Berufsbildnerin
 und – bei Unmündigen – von einer oder einem Erziehungsberechtigten zu
-unterzeichnen.
+unterzeichnen. *
 2
 Berufliche Weiterbildung: Der Zeitpunkt und die Häufigkeit der Abgabe
 von Zeugnissen und ähnlichen Dokumenten richtet sich nach den Ausbildungskonzepten der betreffenden Angebote.
@@ -268,20 +262,15 @@ kantonale Schulgesetzgebung sinngemäss Anwendung.
 Inkrafttreten
 1
 Dieses Reglement tritt am 1. Januar 2008 in Kraft.
-
-6
-
-413.12
 2
-
 Das Reglement über die Organisation und den Betrieb der Bildungszentren
 (Reglement Bildungszentren) vom 3. November 20061) wird aufgehoben.
 
 1)
 
-GS 28, 843
+6
 
-7
+GS 28, 843
 
 413.12
 
@@ -297,8 +286,12 @@ Beschluss
 22.12.2011
 22.12.2011
 22.12.2011
-
-8
+14.04.2014
+14.04.2014
+14.04.2014
+14.04.2014
+14.04.2014
+14.04.2014
 
 Inkrafttreten
 01.01.2008
@@ -311,6 +304,12 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+18.04.2014
+18.04.2014
+18.04.2014
+18.04.2014
+18.04.2014
+18.04.2014
 
 Element
 Erlass
@@ -323,6 +322,12 @@ Erlass
 § 1 Abs. 1, a)
 § 2 Abs. 1
 § 3b
+§ 2 Abs. 2
+§ 2 Abs. 4
+§7
+§ 8 Abs. 1, f)
+§ 10 Abs. 7
+§ 11 Abs. 1
 
 Änderung
 Erstfassung
@@ -335,6 +340,12 @@ totalrevidiert
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 29, 615
@@ -347,6 +358,14 @@ GS 30, 209
 GS 31, 375
 GS 31, 375
 GS 31, 375
+GS 2014/011
+GS 2014/011
+GS 2014/011
+GS 2014/011
+GS 2014/011
+GS 2014/011
+
+7
 
 413.12
 
@@ -356,59 +375,89 @@ Erlass
 § 1 Abs. 1, a)
 § 1 Abs. 1, e)
 § 2 Abs. 1
+§ 2 Abs. 2
+§ 2 Abs. 4
 § 2 Abs. 5
 §3
 § 3a
 § 3b
 § 3b
 §4
+§7
+§ 8 Abs. 1, f)
+§ 10 Abs. 7
+§ 11 Abs. 1
+
+8
 
 Beschluss
 19.12.2007
 22.12.2011
 06.07.2009
 22.12.2011
+14.04.2014
+14.04.2014
 06.07.2009
 06.07.2009
 06.07.2009
 06.07.2009
 22.12.2011
 06.07.2009
+14.04.2014
+14.04.2014
+14.04.2014
+14.04.2014
 
 Inkrafttreten
 01.01.2008
 01.01.2012
 01.08.2009
 01.01.2012
+18.04.2014
+18.04.2014
 01.08.2009
 01.08.2009
 01.08.2009
 01.08.2009
 01.01.2012
 01.08.2009
+18.04.2014
+18.04.2014
+18.04.2014
+18.04.2014
 
 Änderung
 Erstfassung
 aufgehoben
 eingefügt
 aufgehoben
+geändert
+geändert
 eingefügt
 totalrevidiert
 eingefügt
 eingefügt
 aufgehoben
 totalrevidiert
+aufgehoben
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 29, 615
 GS 31, 375
 GS 30, 209
 GS 31, 375
+GS 2014/011
+GS 2014/011
 GS 30, 209
 GS 30, 209
 GS 30, 209
 GS 30, 209
 GS 31, 375
 GS 30, 209
-
-9
+GS 2014/011
+GS 2014/011
+GS 2014/011
+GS 2014/011
