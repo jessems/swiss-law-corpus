@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.14"
 title: "Reglement über die Höhere Fachschule für Wirtschaft"
 lang: "de"
-version: "2011-10-15"
-source: "https://bgs.zg.ch/api/de/texts_of_law/413.14/versions/658/show_as_json"
+version: "2014-04-18"
+source: "https://bgs.zg.ch/api/de/texts_of_law/413.14/versions/1306/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20076"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über die Höhere Fachschule für Wirtschaft
 
 (Reglement HFW)
 
-Vom 7. Oktober 2011 (Stand 15. Oktober 2011)
+Vom 7. Oktober 2011 (Stand 18. April 2014)
 
 Die Volkswirtschaftsdirektion des Kantons Zug,
 
@@ -288,7 +288,7 @@ erlässt folgendes Reglement:
 
 ###### § 30 Semestergebühren
 
-<sup>1</sup> Die Semestergebühren werden durch die Volkswirtschaftsdirektion festgesetzt und jeweils für ein Semester – im Voraus zahlbar – in Rechnung gestellt.
+<sup>1</sup> Die Semestergebühren werden durch die Rektorin bzw. den Rektor des KBZ festgesetzt und jeweils für ein Semester – im Voraus zahlbar – in Rechnung gestellt. \*
 
 ###### § 31 Prüfungsgebühren
 
@@ -331,12 +331,14 @@ GS 31, 259
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 07.10.2011 | 15.10.2011 | Erlass | Erstfassung | GS 31, 259 |
+| 14.04.2014 | 18.04.2014 | § 30 Abs. 1 | geändert | GS 2014/012 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.10.2011 | 15.10.2011 | Erstfassung | GS 31, 259 |
+| § 30 Abs. 1 | 14.04.2014 | 18.04.2014 | geändert | GS 2014/012 |
 
 [^1]: BGS 413.11
 [^2]: BGS 153.3
