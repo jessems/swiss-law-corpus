@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.16"
 title: "Reglement über die Höhere Fachschule für Technik und Gestaltung (HFTG)"
 lang: "de"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/103425/de"
+version: "2014-04-18"
+source: "https://www.lexfind.ch/tolv/103432/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19939"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Reglement
 über die Höhere Fachschule für Technik und Gestaltung
 (HFTG)
-Vom 30. August 2007 (Stand 1. September 2007)
+Vom 30. August 2007 (Stand 18. April 2014)
 
 Die Volkswirtschaftsdirektion des Kantons Zug,
 gestützt auf § 2 Abs. 1 Bst. f des Einführungsgesetzes Berufsbildung vom
@@ -27,9 +27,9 @@ verfügt:
 § 1
 Struktur / Übersicht
 1
-Die Höhere Fachschule für Technik und Gestaltung (HFTG) ist eine Abteilung des Gewerblich-industriellen Bildungszentrums Zug (GIBZ). Sie
-wird von der zuständigen Prorektorin oder vom zuständigen Prorektor des
-GIBZ geleitet.
+Die Höhere Fachschule für Technik und Gestaltung (HFTG) ist eine Abteilung des Gewerblich-industriellen Bildungszentrums Zug (GIBZ). Sie wird
+von der zuständigen Prorektorin oder vom zuständigen Prorektor des GIBZ
+geleitet.
 2
 Die HFTG gliedert sich in eine Vollzeitausbildung mit den Lehrgängen
 Technik und Gestaltung sowie in berufsbegleitende Ausbildungen wie
@@ -121,7 +121,8 @@ Die Zahl der Studienplätze ist beschränkt. Übersteigt die Zahl der Bewerbende
 Aufnahmeverfahren
 1
 In der Regel wird alle zwei Jahre ein Aufnahmeverfahren durchgeführt. Es
-besteht aus einem Gespräch und der Präsentation einer persönlichen Arbeitsmappe.
+besteht aus einem Gespräch und der Präsentation einer persönlichen
+Arbeitsmappe.
 2
 Die Bewerberin oder der Bewerber hat eine Arbeitsmappe mit der Dokumentation über ihre geleisteten Arbeiten aus der praktischen Tätigkeit sowie
 sämtliche Schul- und Arbeitszeugnisse an das Aufnahmegespräch mitzubringen.
@@ -262,8 +263,8 @@ erfolgen. Dabei werden keine Erfahrungsnoten berücksichtigt.
 413.16
 3
 
-Eine nicht bestandene Diplomarbeit kann frühestens bei der nächstfolgenden offiziellen Diplomprüfungszeit wiederholt werden. Dabei muss die
-neue Diplomarbeit präsentiert werden, selbst wenn die vorhergehende Präsentation genügend war. Die neue Note zählt.
+Eine nicht bestandene Diplomarbeit kann frühestens bei der nächstfolgenden offiziellen Diplomprüfungszeit wiederholt werden. Dabei muss die neue
+Diplomarbeit präsentiert werden, selbst wenn die vorhergehende Präsentation genügend war. Die neue Note zählt.
 § 16
 Urheberrecht für Diplomarbeiten
 1
@@ -278,8 +279,8 @@ dem Diplomanden finanzieren. In diesem Fall gehen die Arbeit und das Urheberrech
 § 17
 Schulgeld
 1
-Das durch die Volkswirtschaftsdirektion festgelegte Schulgeld wird von
-der HFTG jeweils für ein Semester in Rechnung gestellt.
+Das durch die Rektorin oder den Rektor des GIBZ festgelegte Schulgeld
+wird von der HFTG jeweils für ein Semester in Rechnung gestellt. *
 2
 Eine teilweise Rückerstattung des Schulgelds kann bei vorzeitigem Austritt nur in speziellen und unverschuldeten Fällen erfolgen.
 § 18
@@ -315,18 +316,23 @@ GS 27, 313
 Änderungstabelle - Nach Beschluss
 Beschluss
 30.08.2007
+14.04.2014
 
 Inkrafttreten
 01.09.2007
+18.04.2014
 
 Element
 Erlass
+§ 17 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 
 GS Fundstelle
 GS 29, 323
+GS 2014/013
 
 9
 
@@ -335,17 +341,22 @@ GS 29, 323
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 17 Abs. 1
 
 10
 
 Beschluss
 30.08.2007
+14.04.2014
 
 Inkrafttreten
 01.09.2007
+18.04.2014
 
 Änderung
 Erstfassung
+geändert
 
 GS Fundstelle
 GS 29, 323
+GS 2014/013
