@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "482.310"
 title: "Regolamento sui cani"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/128355/it"
+version: "2014-04-18"
+source: "https://www.lexfind.ch/tolv/128359/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22885"
 format: "pdf"
 ---
 
-8.3.1.2.1
+482.310
+
 Regolamento
 sui cani
 (dell’11 febbraio 2009)
@@ -32,31 +33,46 @@ segnatamente:
 a) la vigilanza sulla popolazione canina e il rispetto delle misure ordinate dall’Ufficio del
 veterinario cantonale;
 b) la vigilanza sull’obbligo di frequentazione dei corsi;
-c) la vigilanza sulla presenza di cani pericolosi.
+c) la vigilanza sulla presenza di cani pericolosi;
+d) la procedura d’incasso della tassa sui cani e il relativo riversamento al Cantone.1
 2L’Ufficio del veterinario cantonale:
 a) decide circa il riconoscimento dei corsi e dei test attitudinali per l’ottenimento dell’attestato di
 capacità (art. 12 Legge);
 b) designa i periti e gli esperti dei corsi e delle terapie comportamentali (art. 17 e 18 cpv. 1 lett. d
-Legge).
-1
-c) rilascia l’attestato di capacità (art. 12 Legge).
+Legge);
+c) rilascia l’attestato di capacità (art. 12 Legge).2
 Capitolo Secondo
 Identificazione
 Art. 3
 
-2
-
-...
-
+...3
 Capitolo Terzo
 Tasse e responsabilità civile
+
 Tasse
-Art. 4
-Il Consiglio di Stato stabilisce in un tariffario le tasse previste dalla Legge sui cani e dal
+1Il Municipio del Comune di residenza del proprietario del cane stabilisce in
+Art. 44
+un’ordinanza l’importo della tassa annuale sui cani di cui all’art. 4 della Legge.
+2Sono esonerati dal pagamento della tassa annuale sui cani:
+a) i detentori il cui cane è deceduto prima del 1° aprile dell’anno di computo;
+b) i detentori entrati in possesso del cane dopo il 30 settembre dell’anno di computo.
+3Il Consiglio di Stato stabilisce in un tariffario l’importo delle altre tasse previste dalla Legge e dal
 presente regolamento.
 Procedura di incasso
-Art. 5
-L’emissione e l’incasso delle tasse sono curati dall’Ufficio del veterinario cantonale.
+
+Lett. introdotta dal R 15.4.2014; in vigore dal 18.4.2014 - BU 2014, 197.
+Lett. introdotta dal R 22.2.2011; in vigore dal 1.1.2011 - BU 2011, 342.
+3 Art. abrogato dal R 22.2.2011; in vigore dal 1.1.2011 - BU 2011, 342.
+4 Art. modificato dal R 15.4.2014; in vigore dal 18.4.2014 - BU 2014, 197.
+1
+2
+
+1
+
+482.310
+Art. 55
+L’emissione e l’incasso delle tasse, ad eccezione della tassa annuale di competenza
+comunale, sono curati dall’Ufficio del veterinario cantonale.
 Assicurazione di responsabilità civile
 Art. 6
 Ogni proprietario deve stipulare una polizza assicurativa per coprire eventuali danni
@@ -64,14 +80,6 @@ causati dal suo cane per un importo minimo di 3 milioni di franchi.
 Capitolo Quarto
 Gestione dei cani
 Obbligo del guinzaglio
-1
-2
-
-Lett. introdotta dal R 22.2.2011; in vigore dal 1.1.2011 - BU 2011, 342.
-Art. abrogato dal R 22.2.2011; in vigore dal 1.1.2011 - BU 2011, 342.
-
-1
-
 Art. 7
 Fanno eccezione all’obbligo di tenuta al guinzaglio le seguenti categorie di cani durante
 l’impiego nel loro specifico ramo di utilità:
@@ -80,12 +88,12 @@ b) i cani da soccorso;
 c) i cani degli organi della polizia, delle guardie di confine e dell’esercito;
 d) i cani per disabili;
 e) i cani da caccia.
-Conduzione dei cani delle razze soggette a restrizioni
-Art. 8
-Nelle aree accessibili al pubblico i cani adulti delle razze elencate all’art. 11 lett. a) - d)
-possono essere condotti soltanto individualmente. Sono eccettuati i cani da pastore, da protezione
-delle greggi, da soccorso, degli organi della polizia, delle guardie di confine e dell’esercito, durante
-l’impiego nel loro specifico ramo di utilità.
+Conduzione singola dei cani6
+Art. 87
+Nelle aree accessibili al pubblico i cani appartenenti ad una razza o ad un incrocio di
+cui all’art. 11, di qualsiasi età, possono essere condotti soltanto individualmente. Sono eccettuati i
+cani da pastore, da protezione delle greggi, da soccorso, degli organi della polizia, delle guardie di
+confine e dell’esercito, durante l’impiego nel loro specifico ramo di utilità.
 Capitolo Quinto
 Corsi
 Obbligo dei corsi
@@ -110,12 +118,27 @@ Art. 11
 È soggetta alle restrizioni che seguono la detenzione di cani nati dopo il 1 aprile 2009
 delle seguenti razze e i loro incroci (art. 14 Legge):
 a) Terrier di tipo bull
-- Bull Terrier
+- Bull Terrier e Bull Terrier Miniature
 - Staffordshire Bull Terrier
 - American Staffordshire Terrier
-- American pit bull
+- American pit bull8
 b) Molossoidi
 - Rottweiler
+Art. modificato dal R 15.4.2014; in vigore dal 18.4.2014 - BU 2014, 197.
+Nota marginale modificata dal R 15.4.2014; in vigore dal 18.4.2014 - BU 2014, 197.
+7 Art. modificato dal R 15.4.2014; in vigore dal 18.4.2014 - BU 2014, 197.
+8 Lett. modificata dal R 15.4.2014; in vigore dal 18.4.2014 - BU 2014, 197.
+5
+6
+
+2
+
+482.310
+
+c)
+
+d)
+
 - Fila brasileiro
 - Dogo argentino
 - Alano (Deutsche Dogge)
@@ -131,12 +154,7 @@ b) Molossoidi
 - Cane pastore dell’Asia centrale
 - Cane da pastore dell’Anatolia
 - Mastino del Tibet
-c) Cani da pastore
-
-2
-
-d)
-
+Cani da pastore
 - Pastore tedesco
 - Pastori belga (Groenendael, Laekenois, Malinois, Tervueren)
 - Pastore olandese
@@ -150,9 +168,8 @@ Altre razze
 - Dobermann
 
 Detentori
-Art. 12
-Le restrizioni si applicano a tutti i detentori dei cani indicati all’art. 11 e residenti nel
-Cantone o che hanno una residenza secondaria e vi soggiornano con il loro cane almeno trenta
+Art. 129 Le restrizioni si applicano a tutti i detentori dei cani appartenenti ad una razza o ad un
+incrocio di cui all’art. 11 residenti nel Cantone o che vi soggiornano con il loro cane almeno trenta
 giorni all’anno.
 Autorizzazione di detenzione
 Obbligo di autorizzazione
@@ -172,22 +189,27 @@ e nei casi previsti dall’art. 68 cpv. 1 OPAn.
 l’istanza e la invia con tutta la documentazione all’Ufficio del veterinario cantonale.
 3L’Ufficio del veterinario cantonale decide circa il rilascio dell’autorizzazione.
 Oneri
-
-3
-
-Art. 15
-Dopo l’ottenimento dell’autorizzazione tutti i detentori dovranno rispettare i seguenti
+Art. 1510 Dopo l’ottenimento dell’autorizzazione tutti i detentori dovranno rispettare i seguenti
 oneri, pena la possibilità di revoca della stessa, dandone comunicazione all’Ufficio del veterinario
 cantonale:
 a) frequentazione del corso obbligatorio secondo l’art. 9 lett. b e del test attitudinale tra il nono e
 il tredicesimo mese di età;
 b) ripetizione del test attitudinale fra il secondo ed il terzo anno di età per l’ottenimento
 dell’attestato di capacità.
+9
+10
+
+Art. modificato dal R 15.4.2014; in vigore dal 18.4.2014 - BU 2014, 197.
+Art. modificato dal R 22.2.2011; in vigore dal 1.1.2011 - BU 2011, 342.
+3
+
+482.310
+
 Mancato ottenimento dell’attestato di capacità
 1Chi non ottiene l’attestato di capacità secondo l’art. 9 lett. b è tenuto a frequentare un
 Art. 16
 secondo corso e sottoporsi a nuovo test entro sei mesi dal mancato conseguimento.
-2...4
+2...11
 3L’Ufficio del veterinario cantonale può imporre a chi non ottiene l’attestato di capacità per motivi
 di sicurezza le restrizioni previste per i cani pericolosi.
 Casi particolari e deroghe
@@ -196,18 +218,10 @@ Casi particolari
 Art. 17
 comunque frequentare un corso per l’ottenimento dell’attestato di capacità secondo l’art. 12 della
 legge e sottoporsi al test entro 6 mesi.
-2I cani dell’elenco provenienti da altri cantoni o da altri paesi, in seguito al trasferimento del
-proprietario, devono essere notificati al Comune di residenza e sottostanno all’obbligo di
-3
-4
-
-Art. modificato dal R 22.2.2011; in vigore dal 1.1.2011 - BU 2011, 342.
-Cpv. abrogato dal R 22.2.2011; in vigore dal 1.1.2011 - BU 2011, 342.
-
-3
-
-frequentare un corso per l’ottenimento dell’attestato di capacità secondo l’art 12 della legge e
-sottoporsi al test entro 6 mesi dall’arrivo.
+2I detentori di cani delle razze e incroci elencati all’art. 11 provenienti da altri cantoni o da altri
+paesi in seguito al trasferimento del proprietario, devono sottoporre la richiesta di autorizzazione al
+Comune di residenza. Essi sottostanno all’obbligo di frequentare il corso e di sottoporsi al test
+entro 6 mesi dall’arrivo per l’ottenimento dell’attestato di capacità secondo l’art. 12 della legge.12
 Deroghe
 1Non sottostà agli obblighi del presente capitolo la detenzione:
 Art. 18
@@ -217,8 +231,7 @@ c) di cani detenuti temporaneamente dalle società per la protezione animali e d
 riconosciuti dall’Ufficio del veterinario cantonale;
 d) occasionale di cani da parte di terzi sotto la responsabilità del proprietario.
 2I veterinari comportamentalisti e i giudici designati dall’UVC sono esonerati dal corso obbligatorio
-5
-secondo l’art. 9 lett. b.
+secondo l’art. 9 lett. b.13
 Vigilanza
 Vigilanza
 Art. 19
@@ -248,6 +261,16 @@ Competenza
 Art. 22
 Le infrazioni di cui all’art. 21 cpv. 3 della Legge sono perseguite dall’Ufficio del
 veterinario cantonale.
+Cpv. abrogato dal R 22.2.2011; in vigore dal 1.1.2011 - BU 2011, 342.
+Cpv. modificato dal R 15.4.2014; in vigore dal 18.4.2014 - BU 2014, 197.
+13 Cpv. introdotto dal R 22.2.2011; in vigore dal 1.1.2011 - BU 2011, 342.
+11
+12
+
+4
+
+482.310
+
 Capitolo Decimo
 Disposizioni transitorie
 Norme transitorie
@@ -263,12 +286,6 @@ Entrata in vigore
 Art. 24
 2Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed
 entra in vigore il 1° aprile 2009.
-5
-
-Cpv. introdotto dal R 22.2.2011; in vigore dal 1.1.2011 - BU 2011, 342.
-
-4
-
 Pubblicato nel BU 2009, 116.
 
 5
