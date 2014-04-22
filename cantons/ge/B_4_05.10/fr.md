@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2014-03-26"
-source: "https://www.lexfind.ch/tolv/169789/fr"
+version: "2014-04-23"
+source: "https://www.lexfind.ch/tolv/169790/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -298,7 +298,9 @@ c) la direction générale du génie civil, qui comprend :
 1° la direction des grands projets et des services généraux,
 2° la direction des ponts et chaussées,
 3° la direction de l'entretien des routes;
-d) la direction générale des véhicules;
+d) la direction générale des véhicules, qui comprend :
+1° le service cantonal des véhicules,
+2° le service cantonal de la fourrière des véhicules; (2)
 e) la direction générale de l’environnement, qui comprend :
 1° le service d’étude de l’impact sur l’environnement,
 2° le service de géologie, sols et déchets,
@@ -319,9 +321,9 @@ h) la direction générale de l’agriculture, qui comprend :
 2° le service de la production et du développement agricoles,
 3° le service des contributions et des structures.
 2 Les organismes suivants sont placés sous la surveillance du département :
+
 a) les Transports publics genevois (TPG);
 b) la Fondation des parkings (FP);
-
 c) l’Office de promotion des produits agricoles de Genève (OPAGE);
 d) la Fondation pour les zones agricoles spéciales (FZAS).
 Art. 8 Emploi, affaires sociales et santé (DEAS)
@@ -407,6 +409,11 @@ Entrée en vigueur
 
 26.03.2014
 
+16.04.2014
+
+23.04.2014
+
 Modifications :
 1. n. : (d. : 5/1c 6°-10° >> 5/1c 7°-11°)
 5/1c 6°
+2. n.t. : 7/1d
