@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/712"
 title: "Ordinanza del 23 ottobre 2013 sul coordinamento dei controlli delle aziende agricole (OCoC)"
 short: "OCoC"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/712/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-712-20140101-it-pdf-a.pdf"
+version: "2014-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/712/20140423/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-712-20140423-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul coordinamento dei controlli delle aziende agricole
 910.15
 
 (OCoC)
-del 23 ottobre 2013 (Stato 1° gennaio 2014)
+del 23 ottobre 2013 (Stato 23 aprile 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 32 capoverso 3 della legge del 16 dicembre 20051 sulla protezione
@@ -408,13 +408,25 @@ sulle epizoozie
 
 8
 
-1.6 Traffico di animali ed effettivi
+1.625 Traffico di animali ed effettivi Ordinanza BDTA del 26 ottobre
 di bovini*
-
-Ordinanza BDTA del 26 ottobre
-201125
-Ordinanza del 23 ottobre 201326
+201126
+Ordinanza del 23 ottobre 201327
 sui pagamenti diretti (OPD)
+
+4
+
+8
+
+Ordinanza del 23 aprile 200828
+sulla protezione degli animali
+OPD
+Ordinanza del 31 ottobre 201229
+sull’allevamento di animali
+
+4
+
+8
 
 1.7 Protezione degli animali
 (anche come parte della prova che
@@ -424,16 +436,6 @@ relativa ai contributi per la
 conservazione della razza Franches
 Montagnes)
 
-Ordinanza del 23 aprile 200827
-sulla protezione degli animali
-OPD
-Ordinanza del 31 ottobre 201228
-sull’allevamento di animali
-
-4
-
-8
-
 21
 22
 23
@@ -442,20 +444,22 @@ sull’allevamento di animali
 26
 27
 28
+29
 
 6
+
+Ordinanza del 23 novembre
+200521 concernente la produzione primaria
 
 RS 916.020
 RS 916.351.0
 RS 812.212.27
 RS 916.401
+Correzione del 23 apr. 2014 (RU 2014 951).
 RS 916.404.1
 RS 910.13
 RS 455.1
 RS 916.310
-
-Ordinanza del 23 novembre
-200521 concernente la produzione primaria
 
 910.15
 
@@ -472,7 +476,7 @@ aziende
 annuali d’estivazione
 
 2.1 Protezione delle acque
-Ordinanza del 28 ottobre 199829
+Ordinanza del 28 ottobre 199830
 (senza controllo della tenuta stagna sulla protezione delle acque
 degli impianti di deposito per il
 concime aziendale e il digestato
@@ -591,7 +595,7 @@ cereali, girasoli, leguminose e colza*
 
 –
 
-29
+30
 
 RS 814.201
 
@@ -661,7 +665,7 @@ OPD
 
 3.17 Contributi per singole colture*
 
-Ordinanza del 23 ottobre 201330
+Ordinanza del 23 ottobre 201331
 sui contributi per singole colture
 
 4
@@ -670,7 +674,7 @@ sui contributi per singole colture
 
 * Cfr. istruzioni per i controlli di base nell’allegato 2.
 
-30
+31
 
 8
 
@@ -710,14 +714,14 @@ delle superfici notificate per tali contributi.
 3.1 SPB con contributo per la qualità del livello I: il rispetto delle condizioni e
 degli oneri di gestione va verificato in loco. La verifica avviene su una serie di
 superfici selezionate per ogni tipo di SPB ai sensi dell’articolo 52 dell’ordinanza del
-23 ottobre 201331 sui pagamenti diretti.
+23 ottobre 201332 sui pagamenti diretti.
 3.2 SPB con contributo per la qualità del livello II: la qualità di tutte le superfici
 notificate per questo contributo va valutata in loco;
 3.3 SPB con contributo per la qualità del livello III: la qualità di tutte le superfici
 notificate per questo contributo va valutata in loco;
 3.4 SPB con contributo per l’interconnessione: il rispetto delle condizioni e degli
 oneri di gestione va verificato in loco. La verifica avviene su tutte le superfici notificate per questo contributo.
-31
+32
 
 RS 910.13
 
@@ -732,9 +736,9 @@ Allegato 3
 
 Modifica di altri atti normativi
 Le ordinanze seguenti sono modificate come segue:
-…32
+…33
 
-32
+33
 
 10
 
