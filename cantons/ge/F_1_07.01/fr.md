@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 07.01"
 title: "Règlement sur les agents de la police municipale"
 lang: "fr"
-version: "2013-09-01"
-source: "https://www.lexfind.ch/tolv/179604/fr"
+version: "2014-04-23"
+source: "https://www.lexfind.ch/tolv/179605/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31839"
 format: "pdf"
 ---
@@ -82,7 +82,7 @@ d) loi sur les procédés de réclame, du 9 juin 2000, et son règlement d'appli
 e) règlement sur les bains publics, du 12 avril 1929; (4)
 f) loi d'application de la législation fédérale sur la circulation routière, du 18 décembre 1987, et son règlement d'exécution; (4)
 g) règlement relatif à la restriction temporaire de la circulation motorisée en cas de pollution de l'air, du 9 février 1989; (4)
-h) règlement sur la fourrière des véhicules, du 29 septembre 1986; (4)
+h) règlement sur le service cantonal de la fourrière des véhicules, du 29 septembre 1986; (6)
 i) loi sur la restauration, le débit de boissons et l'hébergement, du 17 décembre 1987, et son règlement d'application; (4)
 j) loi sur la vente à l'emporter des boissons alcooliques, du 22 janvier 2004; (4)
 k) loi sur les spectacles et les divertissements, du 4 décembre 1992, et son règlement d'application; (4)
@@ -183,12 +183,14 @@ Entrée en vigueur
 12.10.2011
 30.05.2012
 21.08.2013
+16.04.2014
 
 01.06.2010
 30.08.2011
 20.10.2011
 01.01.2012
 01.09.2013
+23.04.2014
 
 Modifications :
 1. n.t. : 14/1; a. : 14/3
@@ -196,3 +198,4 @@ Modifications :
 3. n.t. : 8/b
 4. a. : 8/a (d. : 8/b-s >> 8/a-r)
 5. n. : 3A, 11/3; n.t. : 9, chap. V, 12, 13, 15/1
+6. n.t. : 8/h
