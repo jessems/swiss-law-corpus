@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 25.01"
 title: "Règlement d’application de la loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/175080/fr"
+version: "2014-04-23"
+source: "https://www.lexfind.ch/tolv/175081/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31383"
 format: "pdf"
 ---
@@ -28,9 +28,9 @@ Chapitre I Communication des renseignements
 Art. 1 Service des passeports et de la nationalité
 En cas de perte ou de vol de passeport, le service des passeports et de la nationalité est autorisé à recevoir des renseignements du service des dossiers afin de pouvoir se conformer
 aux articles 8 et 9 de l’ordonnance du Conseil fédéral relative aux passeports, du 17 juillet 1959.
-Art. 2 Office cantonal des véhicules (8)
-La direction de l’office cantonal des véhicules (8) est autorisée à recevoir des renseignements du service des dossiers afin de pouvoir faire application des dispositions de la loi fédérale
-sur la circulation routière, du 19 décembre 1958, plus particulièrement de ses articles 14 et 16.
+Art. 2 (9) Direction générale des véhicules
+Le directeur général de la direction générale des véhicules est autorisé à recevoir des renseignements du service des dossiers afin de pouvoir faire application des dispositions de la loi
+fédérale sur la circulation routière, du 19 décembre 1958, plus particulièrement de ses articles 14 et 16.
 Art. 3 Office cantonal de la protection de la population et des affaires militaires (8)
 L’office cantonal de la protection de la population et des affaires militaires (8), autorisé à recevoir des renseignements du service des dossiers selon l’article 4, alinéa 1, lettre g, de la loi,
 les communique aux autorités et commandements militaires qui, en vertu des prescriptions légales fédérales, sont tenus de prendre des renseignements conformément notamment aux
@@ -96,9 +96,11 @@ de bonne vie et mœurs
 
 18.05.2010
 04.03.2013
+16.04.2014
 
 18.05.2010
 04.03.2013
+23.04.2014
 
 Modifications :
 1. n.t. : 6/1
@@ -110,3 +112,4 @@ Modifications :
 (2 (note), 2)
 7. n.t. : rectification selon 7C/1, B 2 05 (4)
 8. n.t. : rectification selon 7C/1, B 2 05 (2 (note), 2, 3 (note), 3)
+9. n.t. : 2
