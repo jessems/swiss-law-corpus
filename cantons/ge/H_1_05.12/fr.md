@@ -1,16 +1,17 @@
 ---
 jurisdiction: "GE"
 number: "H 1 05.12"
-title: "Règlement sur la fourrière des véhicules"
+title: "Règlement sur le service cantonal de la fourrière des véhicules"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/169710/fr"
+version: "2014-04-23"
+source: "https://www.lexfind.ch/tolv/169711/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30878"
 format: "pdf"
 ---
 
-Règlement sur la fourrière des véhicules
-(RFV)
+Règlement sur le service cantonal de la fourrière
+des véhicules(4)
+(RSCFV)
 
 H 1 05.12
 
@@ -29,32 +30,32 @@ c) les véhicules parqués en lieu interdit ou gênant la circulation, dont les 
 heures suivant celui-ci;
 d) suite à une plainte pénale, les véhicules parqués sans droit sur terrains privés, dont les détenteurs n'ont pas repris possession auprès du garage qui a procédé à l'enlèvement
 dans les 48 heures suivant celui-ci.(2)
-2 Les véhicules saisis par décision de la police, des autorités pénales ou de l’office cantonal des véhicules (3) sont conservés par l’office cantonal des véhicules (3).
-Art. 2 Procédure
-Enregistrement des véhicules
-
-Tout véhicule mis en fourrière ou saisi est inventorié, dès sa remise à l’office cantonal des véhicules (3).
-Art. 3 Conservation des véhicules
-Chaque véhicule est entreposé dans des locaux ou à l’extérieur, selon les disponibilités et les besoins de l’office cantonal des véhicules (3).
+2 Les véhicules saisis par décision de la police, des autorités pénales ou de la direction générale des véhicules sont conservés par cette dernière, au sein du service cantonal de la
+fourrière des véhicules.(4)
+Art. 2 (4) Enregistrement des véhicules
+Tout véhicule mis en fourrière ou saisi est inventorié, dès sa remise au service cantonal de la fourrière des véhicules.
+Art. 3 (4) Conservation des véhicules
+Chaque véhicule est entreposé dans des locaux ou à l'extérieur, selon les disponibilités et les besoins du service cantonal de la fourrière des véhicules.
 Art. 4 Détenteur connu
-1 L’office cantonal des véhicules (3) somme le détenteur du véhicule par lettre recommandée, de retirer son véhicule dans un délai de 30 jours, à compter de la notification.
+1 Le service cantonal de la fourrière des véhicules somme le détenteur du véhicule, par lettre recommandée, de retirer son véhicule dans un délai de 30 jours à compter de la
+notification.(4)
 2 Si cette sommation reste sans effet ou si le détenteur ne peut être atteint, une nouvelle sommation a lieu par voie édictale.
 3 Dix jours au moins après la sommation par voie édictale, le véhicule peut être vendu de gré à gré, aux enchères ou détruit.
 4 Si un détenteur ayant payé les frais et émoluments dus, déclare, par écrit, abandonner son véhicule en main de l’autorité, celui-ci peut être vendu pour le compte de l’Etat ou détruit.
 Art. 5 Détenteur inconnu
-1 Si le détenteur d’un véhicule est inconnu, l’office cantonal des véhicules (3) entreprend les recherches pour son identification.
+1 Si le détenteur d'un véhicule est inconnu, le service cantonal de la fourrière des véhicules entreprend les recherches pour son identification. (4)
 2 Au besoin, il est procédé à l’ouverture du véhicule.
 3 Une sommation est faite par voie édictale au détenteur inconnu d’un véhicule de retirer son véhicule dans un délai de 30 jours à compter de la publication.
 4 Il doit pouvoir justifier de sa qualité de détenteur.
-Art. 6 Véhicule saisi
-1 Dès qu’un véhicule saisi est en main de l’office cantonal des véhicules (3), ce dernier est informé sans délai, par l’autorité compétente, de toute levée de mesure de saisie.
-2 Dès communication de cette décision, l’office cantonal des véhicules (3) engage la procédure prévue aux articles 4 ou 5.
-Art. 7 Cyclomoteurs et motocycles saisis à l’office cantonal des véhicules (3)
-1 L’office cantonal des véhicules (3) invite le détenteur d’un cyclomoteur ou d’un motocycle, par lettre recommandée, à procéder sur place au démontage de toutes les pièces non
+Art. 6 (4) Véhicule saisi
+1 Dès qu'un véhicule saisi est en main du service cantonal de la fourrière des véhicules, ce dernier est informé sans délai, par l'autorité compétente, de toute levée de mesure de saisie.
+2 Dès communication de cette décision, le service cantonal de la fourrière des véhicules engage la procédure prévue aux articles 4 et 5 du présent règlement.
+Art. 7 (4) Cyclomoteurs et motocycles saisis à la direction générale des véhicules
+1 Le service cantonal des véhicules invite le détenteur d'un cyclomoteur ou d'un motocycle, par lettre recommandée, à procéder sur place au démontage de toutes les pièces non
 conformes et à reprendre son véhicule dans un délai maximum de 30 jours à compter de la notification.
-2 L’office cantonal des véhicules (3) peut exiger la remise en parfait état de marche d’un cyclomoteur ou d’un motocycle et impartit un délai maximum de 30 jours pour la présentation du
+2 Le service cantonal des véhicules peut exiger la remise en parfait état de marche d'un cyclomoteur ou d'un motocycle et impartit un délai maximum de 30 jours pour la présentation du
 véhicule à un nouveau contrôle technique.
-3 Si le détenteur ne peut être atteint ou si cette sommation reste sans effet, l’office cantonal des véhicules (3) engage la procédure de sommation par voie édictale, par analogie aux
+3 Si le détenteur ne peut être atteint ou si cette sommation reste sans effet, le service cantonal des véhicules engage la procédure de sommation par voie édictale, par analogie aux
 articles 4 et 5.
 Art. 8 Retrait de la fourrière
 La restitution d’un véhicule à son détenteur ne peut avoir lieu qu’après le paiement des émoluments de mise en fourrière, des frais de garde et de transfert.
@@ -80,26 +81,28 @@ Intitulé
 
 H 1 05.12
 
-R sur la fourrière des véhicules
-
-29.09.1986
+R sur le service cantonal de la fourrière des véhicules
 
 Date d'adoption
 
-09.10.1986
-
 Entrée en vigueur
 
-1. n.t. : rectification selon 7C/1, B 2 05 (1/2, 2, 3, 4/1, 5/1, 6/1, 6/2, 7 (note), 7/1, 7/2, 7/3)
-2. n.t. : 1/1d, 9/2
-3. n.t. : rectification selon 7C/1, B 2 05 (1/2, 2, 3, 4/1, 5/1, 6/1, 6/2, 7 (note), 7/1, 7/2, 7/3)
+29.09.1986
+
+09.10.1986
 
 11.11.2008
 13.05.2009
 04.03.2013
+16.04.2014
 
 11.11.2008
 21.05.2009
 04.03.2013
+23.04.2014
 
 Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (1/2, 2, 3, 4/1, 5/1, 6/1, 6/2, 7 (note), 7/1, 7/2, 7/3)
+2. n.t. : 1/1d, 9/2
+3. n.t. : rectification selon 7C/1, B 2 05 (1/2, 2, 3, 4/1, 5/1, 6/1, 6/2, 7 (note), 7/1, 7/2, 7/3)
+4. n.t. : intitulé du règlement, 1/2, 2, 3, 4/1, 5/1, 6, 7
