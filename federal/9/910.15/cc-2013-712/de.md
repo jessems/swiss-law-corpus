@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/712"
 title: "Verordnung vom 23. Oktober 2013 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben (VKKL)"
 short: "VKKL"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/712/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-712-20140101-de-pdf-a.pdf"
+version: "2014-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/712/20140423/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-712-20140423-de-pdf-a.pdf"
 format: "pdf"
 ---
 

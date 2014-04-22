@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/712"
 title: "Ordonnance du 23 octobre 2013 sur la coordination des contrôles dans les exploitations agricoles (OCCEA)"
 short: "OCCEA"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/712/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-712-20140101-fr-pdf-a.pdf"
+version: "2014-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/712/20140423/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-712-20140423-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
