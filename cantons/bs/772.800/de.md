@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.800"
 title: "Ausführungsbestimmungen der IWB Industrielle Werke Basel betreffend die Abgabe von Trinkwasser"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/18227/de"
+version: "2014-04-25"
+source: "https://www.lexfind.ch/tolv/18235/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4257"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Abgabe von Trinkwasser: Ausführungsbestimmungen
 
 Ausführungsbestimmungen der IWB Industrielle Werke Basel
 betreffend die Abgabe von Trinkwasser 1)
-Vom 28. November 2011 (Stand 1. Januar 2012)
+Vom 28. November 2011 (Stand 25. April 2014)
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
 gestützt auf § 10 Abs. 2 lit. h und § 23 Abs. 1 lit. a des Gesetzes
 über die Industriellen Werke Basel (IWB-Gesetz) vom 11. Februar
@@ -23,34 +23,36 @@ gestützt auf § 10 Abs. 2 lit. h und § 23 Abs. 1 lit. a des Gesetzes
 beschliesst:
 
 I. Gegenstand
-§ 1.
+§ 1
 Diese Ausführungsbestimmungen gelten für die Versorgung mit
 Trinkwasser durch die Industriellen Werke Basel (IWB).
 1
 
 II. Allgemeine Bestimmungen
 II. 1. Benützerin und Benützer 3)
-§ 2.
-Benützerin oder Benützer im Sinne dieser Ausführungsbestimmungen ist jede oder jeder, die oder der von den IWB Trinkwasser bezieht.
+§ 2
+Benützerin oder Benützer im Sinne dieser Ausführungsbestimmungen ist jede natürliche oder juristische Person, die oder der von den
+IWB Trinkwasser bezieht. 4)
 2
 Gemeinden, welche das von den IWB gelieferte Trinkwasser selbst
 verteilen, gelten den IWB gegenüber als Benützer. Vorbehalten bleiben allfällige spezielle vertragliche Abmachungen.
 1
 
 II. 2. Löschwasser
-§ 3.
+§ 3
 In Brandfällen steht die Trinkwasserversorgung der Feuerwehr zum
 Löschen zur Verfügung.
 1
 
+Gebührentarif (Anhang) vom Regierungsrat genehmigt am 31. 1. 2012.
+SG 772.300.
+Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern und buchstaben.
+4)
+§ 2 Abs. 1 in der Fassung des VR-Beschlusses vom 11. 4. 2014 (wirksam seit
+25. 4. 2014).
 1)
 2)
 3)
-
-Gebührentarif (Anhang) vom Regierungsrat genehmigt am 31. 1. 2012.
-SG 772.300.
-Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern und
--buchstaben.
 
 1
 
@@ -59,18 +61,19 @@ Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern und
 Energie- und Wasserversorgung
 
 II. 3. Schutz der Anlagen
-§ 4.
-Die Grund- bzw. Hauseigentümerschaft hat die nötigen Massnahmen zu treffen, damit die auf seinem Grundstück liegenden Teile der
-Anschlussleitung sowie die Messeinrichtungen vor Beschädigung geschützt werden. Insbesondere dürfen keine Bauten über den erdverlegten Leitungen erstellt werden.
+§ 4 5)
+Die Grund- bzw. Hauseigentümerschaft hat die nötigen Massnahmen zu treffen, damit die auf ihrem Grundstück liegenden Teile der
+Anschlussleitung sowie die Messeinrichtungen vor Beschädigung geschützt werden. Insbesondere dürfen über den erdverlegten Leitungen keine Bauten erstellt und keine Bäume gepflanzt werden.
 1
 
 II. 4. Verhalten bei Störungen
-§ 5.
-Störungen und ausserordentliche Vorkommnisse an Anlagen und Installationen sind den IWB von den Betroffenen unverzüglich zu melden.
+§ 5 6)
+Störungen und ausserordentliche Vorkommnisse an Anlagen und Installationen sind den IWB von den Betroffenen unverzüglich der
+Netzleitstelle zu melden.
 1
 
 II. 5. Ersatzvornahme
-§ 6.
+§ 6
 Die IWB ordnen die Beseitigung rechtswidriger Zustände an. Leistet
 der Pflichtige dieser Anordnung nicht Folge, so lassen die IWB die
 Arbeiten ausführen. Bei Gefahr handeln sie ohne Verzug. Die Kosten
@@ -82,7 +85,7 @@ Versorgungsnetz abgetrennt oder plombiert werden.
 1
 
 II. 6. Inanspruchnahme von Privatareal
-§ 7.
+§ 7
 Muss für Anlagen der Trinkwasserversorgung (Leitungen, Hydranten, Schieber und dergleichen) Privatareal in Anspruch genommen
 werden, so können die dazu erforderlichen Rechte durch Enteignung
 erworben werden, falls ein freihändiger Erwerb nicht möglich ist. Soweit die Anlagen dem belasteten Grundstück dienen, sind sie entschädigungslos zu dulden.
@@ -91,6 +94,13 @@ Allfällige Durchleitungsrechte für Anschlussleitungen sind vom
 Grundeigentümer zu beschaffen.
 1
 
+§ 4 in der Fassung des VR-Beschlusses vom 11. 4. 2014 (wirksam seit 25. 4.
+2014).
+6)
+§ 5 in der Fassung des VR-Beschlusses vom 11. 4. 2014 (wirksam seit 25. 4.
+2014).
+5)
+
 2
 
 Abgabe von Trinkwasser: Ausführungsbestimmungen
@@ -98,24 +108,26 @@ Abgabe von Trinkwasser: Ausführungsbestimmungen
 772.800
 
 II. 7. Allgemeines Zutrittsrecht
-§ 8.
-Den zuständigen Organen der IWB ist der Zutritt zu den Anschlussleitungen, den Hausinstallationen und den Messeinrichtungen zu angemessener Zeit, in Sonderfällen wie z.B. Störungen jederzeit, zu ermöglichen.
+§ 8
+Den zuständigen Organen der IWB ist der Zutritt zu den Anschlussleitungen, den Hausinstallationen und den Messeinrichtungen zu
+angemessener Zeit, in Sonderfällen wie z.B. Störungen jederzeit, zu
+ermöglichen.
 1
 
 II. 8. Auskünfte
-§ 9.
+§ 9
 Die von den IWB bezeichneten Stellen erteilen auf Wunsch unentgeltlich Auskunft über Fragen im Zusammenhang mit der Trinkwasserversorgung und den Wassertarifen.
 1
 
 II. 9. Reklamationen
-§ 10.
+§ 10
 Reklamationen sind schriftlich an die Geschäftsleitung der IWB zu
 richten.
 1
 
 III. Versorgungsnetz
 III. 1. Umschreibung
-§ 11.
+§ 11
 Das Versorgungsnetz umfasst die Versorgungsleitungen, einschliesslich Schiebern und Hydranten.
 2
 Als Versorgungsleitungen gelten in der Regel die Wasserleitungen,
@@ -127,7 +139,7 @@ Im Zweifel sowie in besonderen Einzelfällen wird die Grenze zwischen Versorgung
 1
 
 III. 2. Arbeiten am Versorgungsnetz
-§ 12.
+§ 12
 Arbeiten am Versorgungsnetz werden ausschliesslich durch die IWB
 oder ihre Beauftragten ausgeführt.
 1
@@ -139,37 +151,39 @@ oder ihre Beauftragten ausgeführt.
 Energie- und Wasserversorgung
 
 III. 3. Änderung des Versorgungsnetzes
-§ 13.
+§ 13
 Die IWB erweitern oder ändern ihre Anlagen nur unter der Voraussetzung, dass
 a)
 keine überwiegenden öffentlichen Interessen entgegenstehen,
 b)
 genügend Trinkwasser vorhanden ist und
 c)
-es sich wirtschaftlich rechtfertigen lässt oder wenn ein Interessent für die Kosten aufkommt, die voraussichtlich durch Gebühren nicht gedeckt werden können.
+es sich wirtschaftlich rechtfertigen lässt oder wenn ein Interessent für die Kosten aufkommt, die voraussichtlich durch
+Gebühren nicht gedeckt werden können.
 1
 
 III. 4. Beachtung von Sperrfristen
-§ 14.
+§ 14
 Neuanschlüsse oder Arbeiten an Anschlussleitungen, die Änderungen des Versorgungsnetzes in Strassen und Trottoirs mit neuen Belägen bedingen, sind von den IWB terminlich so weit hinauszuschieben,
 bis allfällige Sperrfristen im Sinne der Verordnung betreffend die Benützung der Allmend durch die öffentlichen Verwaltungen und
 Betriebe vom 5. November 1974 abgelaufen sind.
 1
 
 III. 5. Kosten
-§ 15.
+§ 15
 Die Kosten für die Erstellung, Erweiterung, Erneuerung oder Änderung des Versorgungsnetzes gehen zu Lasten der Jahresrechnung der
 IWB.
 2
 Erfolgt der Ausbau des Versorgungsnetzes im Interesse einer einzelnen Benützerin oder eines einzelnen Benützers, so hat dieselbe bzw.
-derselbe für die Kosten aufzukommen, soweit diese nicht durch Gebühren gedeckt sind, ohne dass diese Anlageteile in ihre bzw. sein Eigentum übergehen.
+derselbe für die Kosten aufzukommen, soweit diese nicht durch Gebühren gedeckt sind, ohne dass diese Anlageteile in ihre bzw. sein
+Eigentum übergehen.
 3
 Die Kosten werden nach Abschluss der Arbeiten nach Aufwand in
 Rechnung gestellt.
 1
 
 III. 6. Unterhalt
-§ 16.
+§ 16
 Das Versorgungsnetz wird, vorbehältlich abweichender vertraglicher
 Regelungen, durch die IWB auf eigene Kosten unterhalten.
 1
@@ -182,14 +196,14 @@ Abgabe von Trinkwasser: Ausführungsbestimmungen
 
 IV. Anschlussleitungen
 IV. 1. Umschreibung
-§ 17.
+§ 17
 Als Anschlussleitung wird das für die Versorgung von einzelnen Liegenschaften bestimmte Leitungsstück von der Versorgungsleitung bis
 und mit der Übergabestelle bezeichnet. Diese besteht aus dem
 Hauptabsperrorgan, das unmittelbar nach der Hauseinführung montiert wird.
 1
 
 IV. 2. Arbeiten an Anschlussleitungen
-§ 18.
+§ 18
 Arbeiten an den Anschlussleitungen dürfen nur von den IWB oder
 deren Beauftragte vorgenommen werden. Dies gilt auch für die Erstellung von Anschlussleitungen.
 2
@@ -204,7 +218,7 @@ den nächsten zwölf Monaten schriftlich zugesichert wird.
 1
 
 IV. 3. Neuanschlüsse
-§ 19.
+§ 19
 Die IWB sind berechtigt, voraussichtlich unwirtschaftliche Neuanschlüsse ausserhalb des Baugebietes abzulehnen, sofern der Interessent nicht bereit ist, die sich daraus ergebenden Kosten selbst zu übernehmen.
 2
 Die IWB bestimmen im Einvernehmen mit der Grund- bzw. Hauseigentümerschaft oder deren Bevollmächtigten den Rohrdurchmesser
@@ -225,7 +239,7 @@ Fremdparzellen anzuschliessen.
 Energie- und Wasserversorgung
 
 IV. 4. Abbruch von Gebäuden
-§ 20.
+§ 20
 Der Abbruch eines Gebäudes ist den IWB von der bisherigen Eigentümerschaft so zeitig schriftlich zu melden, dass eigene und gegebenenfalls benachbarte Anschlussleitungen vor dem Abbruch umgelegt
 oder vom Netz abgetrennt werden können.
 2
@@ -233,7 +247,7 @@ Mit den Abbrucharbeiten darf nicht vor dem Abschluss der Arbeiten der IWB begonn
 1
 
 IV. 5. Beanspruchung von Grund und Boden, Zutrittsrecht
-§ 21.
+§ 21
 Anschlussbegehrende Interessenten haben allenfalls erforderliche
 Durchleitungsrechte bei Beanspruchung von Grundstücken Dritter
 auf eigene Kosten zu erwerben.
@@ -246,7 +260,7 @@ Die Grund- bzw. Hauseigentümerschaft hat gemeinsame Anschlussleitungen sowie di
 1
 
 IV. 6. Kosten (vgl. Anhang)
-§ 22.
+§ 22
 
 a) Anschlussgebühr
 
@@ -259,7 +273,7 @@ und Erneuerung abgegolten.
 Für die Berechnung des Kostenanteils gelten die Ansätze des Anhanges.
 1
 
-§ 23.
+§ 23
 
 b) Gemeinsame Anschlussleitungen
 
@@ -281,14 +295,14 @@ Für Gesamtüberbauungen mit zeitlich festgelegtem Bau der Anschlüsse können d
 Grund- bzw. Hauseigentümerschaften aufgeteilt werden.
 3
 
-§ 24.
+§ 24
 
 c) Fälligkeit und Rechnungsstellung
 
 Die Kosten werden mit Abschluss der Arbeiten fällig; die IWB stel len der Grund- bzw. Hauseigentümerschaft Rechnung.
 1
 
-§ 25.
+§ 25
 
 d) Verstärkungen und Verlegungen
 
@@ -302,7 +316,7 @@ bisherigen Leitung.
 Für die Berechnung der Kostenanteile gelten die Ansätze des Anhanges.
 1
 
-§ 26.
+§ 26
 
 e) Besondere Verhältnisse
 
@@ -312,14 +326,14 @@ auszuführen.
 1
 
 IV. 7. Reparaturen
-§ 27.
+§ 27
 Reparaturen gehen unter Vorbehalt des Schuldprinzips zu Lasten
 der Jahresrechnung der IWB.
 1
 
 V. Hausinstallationen
 V. 1. Umschreibung
-§ 28.
+§ 28
 Als Hausinstallationen gelten alle dem Wasserbezug dienenden Anlageteile nach dem Hauptabsperrorgan, mit Ausnahme der Messeinrichtungen.
 1
 
@@ -330,13 +344,11 @@ Als Hausinstallationen gelten alle dem Wasserbezug dienenden Anlageteile nach de
 Energie- und Wasserversorgung
 
 V. 2. Arbeiten an Hausinstallationen
-§ 29.
-Arbeiten an Hausinstallationen zwischen dem Hauptabsperrorgan
-und der Messeinrichtung dürfen nur durch die IWB oder ihre Beauftragten vorgenommen werden.
+§ 29
+Erstellung und Änderung von und an Hausinstallationen dürfen nur
+durch Personen oder Firmen ausgeführt werden, die eine Installationsbewilligung der IWB besitzen. 7)
 2
-Arbeiten an Hausinstallationen nach der Messeinrichtung dürfen
-nur durch Unternehmen, die eine Installationsbewilligung der IWB
-besitzen, vorgenommen werden.
+… 8)
 3
 Ohne vorgängige schriftliche Bewilligung der IWB dürfen keine
 Hausinstallationen erstellt, erweitert oder geändert werden.
@@ -361,7 +373,7 @@ technisch einwandfreiem Zustand zu halten und für eine unverzügliche Beseitigu
 1
 
 V. 3. Kosten
-§ 30.
+§ 30
 Die Kosten für Arbeiten an Hausinstallationen gehen zu Lasten der
 Eigentümerschaft der versorgten Liegenschaft bzw. der Benützerin
 oder des Benützers.
@@ -371,10 +383,17 @@ Anhanges.
 1
 
 V. 4. Kontrolle
-§ 31.
+§ 31
 Alle Hausinstallationen unterstehen nach ihrer Erstellung, Erweiterung oder Änderung im Hinblick auf ihre Übereinstimmung mit den
 einschlägigen Vorschriften der Kontrolle durch die IWB.
 1
+
+§ 29 Abs. 1 in der Fassung des VR-Beschlusses vom 11. 4. 2014 (wirksam seit
+25. 4. 2014).
+8)
+§ 29 Abs. 2 aufgehoben durch VR-Beschluss vom 11. 4. 2014 (wirksam seit
+25. 4. 2014).
+7)
 
 8
 
@@ -390,7 +409,7 @@ Der Zugang zum Hauptabsperrorgan ist stets freizuhalten.
 2
 
 V. 5. Verweigerung oder Sperrung des Anschlusses
-§ 32.
+§ 32
 Die IWB verweigern die Inbetriebnahme der Hausinstallationen
 oder einzelner Anlageteile, wenn sie den anwendbaren Vorschriften
 nicht entsprechen.
@@ -398,25 +417,25 @@ nicht entsprechen.
 
 VI. Messeinrichtungen
 VI. 1. Umschreibung
-§ 33.
+§ 33
 Die Messeinrichtungen dienen der Feststellung des Wasserbezuges
 in Volumeneinheiten.
 1
 
 VI. 2. Art der Messeinrichtung
-§ 34.
+§ 34
 Die IWB bestimmen die Art der Messeinrichtung und allfälliger Zusatzeinrichtungen.
 1
 
 VI. 3. Arbeiten an Messeinrichtungen
-§ 35.
+§ 35
 Arbeiten an den für die Messung des Trinkwassers notwendigen
 Messeinrichtungen werden von den IWB oder deren Beauftragten
 vorgenommen.
 1
 
 VI. 4. Standort und Raumbeanspruchung
-§ 36.
+§ 36
 Der Standort der Messeinrichtungen wird von den IWB im Einvernehmen mit der Grund- bzw. Hauseigentümerschaft bestimmt.
 1
 
@@ -431,7 +450,7 @@ die Grund- bzw. Hauseigentümerschaft den IWB kostenlos zur Verfügung zu stelle
 2
 
 VI. 5. Kosten
-§ 37.
+§ 37
 Die Montagekosten der Messeinrichtungen gehen zu Lasten der
 IWB. Sämtliche Aufwendungen im Zusammenhang mit der periodischen Kontrolle der Zähler gehen ebenfalls zu Lasten der IWB.
 2
@@ -440,7 +459,7 @@ Anlagen hat die Benützerin oder der Benützer zu bezahlen.
 1
 
 VI. 6. Private Messeinrichtungen
-§ 38.
+§ 38
 Messeinrichtungen für die Weiterverrechnung des Trinkwassers an
 Dritte oder für eigene Bedürfnisse müssen von der Grund- bzw.
 Hauseigentümerschaft auf eigene Kosten angeschafft und unterhalten
@@ -453,7 +472,7 @@ im Sinne von § 18 Abs. 3 des IWB-Gesetzes.
 1
 
 VI. 7. Unterhalt
-§ 39.
+§ 39
 Der Unterhalt der Messeinrichtungen, mit Ausnahme der privaten,
 erfolgt ausschliesslich durch die IWB oder deren Beauftragte zu Lasten der Jahresrechnung der IWB.
 2
@@ -462,7 +481,7 @@ die IWB oder deren Beauftragte nach den Vorschriften der IWB periodisch geprüft
 1
 
 VI. 8. Zugänglichkeit
-§ 40.
+§ 40
 1
 
 Der Zugang zu den Messeinrichtungen ist stets freizuhalten.
@@ -474,7 +493,7 @@ Abgabe von Trinkwasser: Ausführungsbestimmungen
 772.800
 
 VI. 9. Schutz der Messeinrichtungen
-§ 41.
+§ 41
 Die Grund- bzw. Hauseigentümerschaft der mit Trinkwasser versorgten Liegenschaft hat dafür zu sorgen, dass die Messeinrichtungen
 nicht beschädigt werden.
 2
@@ -487,24 +506,24 @@ und trägt die Kosten der notwendigen Revisionen und Nacheichungen.
 
 VII. Zähler
 VII. 1. Allgemeines
-§ 42.
+§ 42
 1
 
 Der Trinkwasserbezug wird durch Zähler ermittelt.
 
 VII. 2. Messgenauigkeit
-§ 43.
+§ 43
 Die Anzeige der Zähler gilt als richtig, wenn der Messfehler die gesetzlichen Toleranzen nicht überschreitet.
 1
 
 VII. 3. Nachprüfung auf Verlangen der Benützerin oder des
 Benützers
-§ 44.
+§ 44
 Wird die Richtigkeit der Anzeige der Zähler durch die Benützerin
 oder den Benützer bezweifelt, so kann er jederzeit eine Prüfung der
-Zähler durch die IWB oder ein anderes, amtlich ermächtigtes
-Prüfamt verlangen. In Streitfällen ist der Befund des Bundesamtes für
-Metrologie massgebend. Die Kosten der Prüfung einschliesslich Auswechslung der Zähler trägt diejenige Partei, welche durch das Prüfergebnis ins Unrecht versetzt wird.
+Zähler durch die IWB oder ein anderes, amtlich ermächtigtes Prüfamt
+verlangen. In Streitfällen ist der Befund des Bundesamtes für Metrologie massgebend. Die Kosten der Prüfung einschliesslich Auswechslung der Zähler trägt diejenige Partei, welche durch das Prüfergebnis
+ins Unrecht versetzt wird.
 1
 
 11
@@ -514,26 +533,26 @@ Metrologie massgebend. Die Kosten der Prüfung einschliesslich Auswechslung der 
 Energie- und Wasserversorgung
 
 VII. 4. Ablesung
-§ 45.
+§ 45
 Die IWB bestimmen wie, durch wen und zu welchem Zeitpunkt die
 Zähler abgelesen werden.
 1
 
 VII. 5. Zutritt
-§ 46.
+§ 46
 Die Benützerin oder der Benützer hat dem mit der Ablesung betrauten Mitarbeiter der IWB während der ordentlichen Arbeitszeit den
 Zutritt zu den Messeinrichtungen zu ermöglichen.
 1
 
 VII. 6. Fehlmessungen
-§ 47.
+§ 47
 Bei festgestelltem Stillstand oder bei Fehlanzeige eines Zählers über
 die gesetzlich zulässige Toleranz hinaus wird der Wasserbezug soweit
 möglich aufgrund einer technischen Prüfung ermittelt.
 2
-Kann die Fehlanzeige eines Zählers nach Grösse und Dauer einwandfrei ermittelt werden, so sind die Abrechnungen für diese Zeit,
-jedoch höchstens für die Dauer der gesetzlichen Verjährungsfrist, zu
-berichtigen.
+Kann die Fehlanzeige eines Zählers nach Grösse und Dauer
+einwandfrei ermittelt werden, so sind die Abrechnungen für diese
+Zeit, jedoch höchstens für die Dauer der gesetzlichen Verjährungsfrist, zu berichtigen.
 3
 Lässt sich das Mass der Korrektur durch eine technische Prüfung
 nicht bestimmen, wird der Bezug auf der Basis der vor der letzten
@@ -544,7 +563,7 @@ Treten in einer Hausinstallation Wasserverluste auf, so hat die Benützerin oder
 
 VIII. Lieferbedingungen und Benützungsverhältnisse
 VIII. 1. Allgemeines
-§ 48.
+§ 48
 Die IWB liefern Trinkwasser nach Massgabe der gesetzlichen Bestimmungen.
 1
 
@@ -568,7 +587,7 @@ Die IWB übernehmen für die Einhaltung einer bestimmten Wasserzusammensetzung (
 2
 
 VIII. 2. Beginn und Ende des Benützungsverhältnisses, Haftung
-§ 49.
+§ 49
 Das Benützungsverhältnis beginnt mit der Erteilung der Anschlussbewilligung oder spätestens dem Bezug von Trinkwasser bzw. mit
 dem Datum der Montage der Messeinrichtung oder zu einem vertraglich abgemachten Zeitpunkt. Es endet an dem in der schriftlichen Abmeldung angegebenen Datum.
 2
@@ -604,14 +623,14 @@ Verbrauchs pro Anschluss nicht übersteigen.
 Energie- und Wasserversorgung
 
 VIII. 3. Wasserabgabe an Dritte
-§ 50.
+§ 50
 Das bezogene Trinkwasser darf ohne schriftliche Zustimmung der
 IWB nicht an Dritte weitergegeben oder auf ein anderes Grundstück
 abgeleitet werden.
 1
 
 VIII. 4. Einschränkung der Lieferung von Trinkwasser
-§ 51.
+§ 51
 Die IWB können die Wasserlieferung in folgenden Fällen einschränken oder vorübergehend einstellen:
 a)
 Ausführung von Unterhalts- und Erweiterungsarbeiten;
@@ -628,7 +647,7 @@ Im Brandfall hat die Feuerwehr zur Deckung ihres Löschwasserbedarfs Vorrang.
 1
 
 VIII. 5. Verweigerung der Lieferung von Trinkwasser
-§ 52.
+§ 52
 Die IWB können die Lieferung von Trinkwasser in folgenden Fällen
 verweigern:
 a)
@@ -642,11 +661,11 @@ wenn den IWB oder ihren Beauftragten trotz Ermahnung der
 durch diese Ausführungsbestimmungen geregelte Zutritt, insbesondere zu den Messeinrichtungen und Hausinstallationen,
 verweigert oder verunmöglicht wird;
 d)
-wenn nach der zweiten Mahnung eine rechtskräftig festgesetzte Gebühr nicht bezahlt wird, sofern die Einstellung der Lieferung für Dritte, die in keinem Benützungsverhältnis zu den
-IWB stehen, keine unzumutbare Härte bedeutet;
+wenn nach der zweiten Mahnung eine rechtskräftig festgesetzte Gebühr nicht bezahlt wird, sofern die Einstellung der
+Lieferung für Dritte, die in keinem Benützungsverhältnis zu
+den IWB stehen, keine unzumutbare Härte bedeutet;
 e)
-wenn die Sicherheitsleistung gemäss § 49 Abs. 8 nicht geleistet
-wird.
+wenn die Sicherheitsleistung gemäss § 49 Abs. 8 nicht geleistet wird.
 2
 Die Einstellung der Trinkwasserlieferung befreit die Benützerin
 oder den Benützer nicht von der Erfüllung aller Verbindlichkeiten gegenüber den IWB.
@@ -659,21 +678,21 @@ Abgabe von Trinkwasser: Ausführungsbestimmungen
 772.800
 
 VIII. 6. Haftungsausschluss
-§ 53.
+§ 53
 Die Benützerinnen oder Benützer haben unter Vorbehalt abweichender Bestimmungen keinen Anspruch auf Entschädigung für mittelbaren oder unmittelbaren Schaden, der ihnen aus Einschränkung
 oder Verweigerung der Lieferung von Trinkwasser erwächst.
 1
 
 IX. Rechnungsstellung
 IX. 1. Tarife
-§ 54.
+§ 54
 Die Rechnungsstellung für das gelieferte Trinkwasser erfolgt nach
 den in der jeweils gültigen Ausführungsbestimmungen festgelegten
 Ansätzen.
 1
 
 IX. 2. Ausstellen der Rechnung
-§ 55.
+§ 55
 Die Rechnungsstellung an die Benützerin oder den Benützer erfolgt
 in regelmässigen, von den IWB festzulegenden Zeitabständen. Ablesungen ausserhalb derselben erfolgen in der Regel nur bei Benützerinnen- oder Benützerwechsel.
 2
@@ -682,13 +701,13 @@ von den IWB abgelesen und in Rechnung gestellt.
 1
 
 IX. 3. Rechnungsstellung an Dritte
-§ 56.
+§ 56
 Benützerinnen oder Benützer, die von den IWB bezogenes Trinkwasser an Dritte abgeben, dürfen nicht mehr dafür verlangen, als sie
 selber bezahlen mussten.
 1
 
 IX. 4. Einsprache und Rekurs
-§ 57.
+§ 57
 Gegen die Rechnung kann die Benützerin oder der Benützer innert
 30 Tagen nach ihrer Eröffnung mit schriftlicher Begründung Einsprache erheben.
 1
@@ -708,20 +727,20 @@ Gegen Verfügungen der IWB kann beim Regierungsrat Rekurs erhoben werden.
 2
 
 IX. 5. Zahlungsverzug
-§ 58.
+§ 58
 Die IWB sind berechtigt, für Mahnungen und die durch einen Zahlungsverzug verursachten Kosten und Umtriebe eine Gebühr zu erheben.
 2
 Die zweite Mahnung hat einen Hinweis auf die Möglichkeit der Verweigerung der Lieferung von Trinkwasser gemäss § 52 lit. d zu enthalten.
 1
 
 IX. 6. Rechnungsstellung für Anschlussgebühren
-§ 59.
+§ 59
 Die §§ 57 und 58 sind auch in Bezug auf die Anschlussgebühren anwendbar.
 1
 
 X. Öffentliche Brunnen
 X. 1. In der Stadt Basel
-§ 60.
+§ 60
 Die IWB sind für die öffentlichen Brunnen in der Stadt Basel, mit
 Einschluss von Betrieb und Unterhalt, zuständig.
 2
@@ -742,7 +761,7 @@ Abgabe von Trinkwasser: Ausführungsbestimmungen
 772.800
 
 X. 2. In den Gemeinden Bettingen und Riehen
-§ 61.
+§ 61
 Die beiden Gemeinden Bettingen und Riehen sind für ihre öffentlichen Brunnen selbst verantwortlich.
 2
 Die Gemeinden Bettingen und Riehen erhalten entsprechend dem
@@ -752,7 +771,7 @@ Abs. 4 erhobenen Gebührenzuschlag zurück. Die Einzelheiten werden zwischen den
 
 XI. Installationsbewilligungen
 XI. 1. Erteilung einer Installationsbewilligung
-§ 62.
+§ 62
 Die Bewilligung zur Ausführung von Arbeiten an Hausinstallationen
 und Wasserapparaten (Installationsbewilligung) wird von den IWB
 Unternehmen erteilt, die in der Lage sind, Hausinstallationsarbeiten
@@ -768,14 +787,14 @@ oder eine gleichwertige Ausbildung nach den Richtlinien des Bundesamtes für Ind
 1
 
 XI. 2. Erlöschen der Installationsbewilligung
-§ 63.
+§ 63
 Eine Installationsbewilligung wird von den IWB für erloschen erklärt:
 a)
 wenn die Firma erlischt;
 b)
-wenn eine der Voraussetzungen, die für die Erteilung massgebend waren, dahingefallen ist, insbesondere wenn die Person,
-die sich über den Besitz der erforderlichen Fachkenntnisse
-ausgewiesen hatte, aus der Firma ausscheidet.
+wenn eine der Voraussetzungen, die für die Erteilung
+massgebend waren, dahingefallen ist, insbesondere wenn die
+Person, die sich über den Besitz der erforderlichen Fachkenntnisse ausgewiesen hatte, aus der Firma ausscheidet.
 1
 
 17
@@ -785,7 +804,7 @@ ausgewiesen hatte, aus der Firma ausscheidet.
 Energie- und Wasserversorgung
 
 XI. 3. Entzug der Installationsbewilligung
-§ 64.
+§ 64
 Der Entzug der Installationsbewilligung kann von den IWB jederzeit
 aus wichtigen Gründen verfügt werden, insbesondere wenn die Firma
 oder ihr Personal gegen allgemeine Vorschriften oder gegen spezielle
@@ -795,7 +814,7 @@ trotz vorangegangener Warnung Arbeiten nichtberechtigten Dritten
 1
 
 XI. 4. Spezialbewilligung
-§ 65.
+§ 65
 In Bezug auf spezielle Hausinstallationen oder spezielle Wasserapparate können die IWB an Unternehmen innerhalb und ausserhalb
 ihres Wasserversorgungsgebietes auf bestimmte oder unbestimmte
 Zeit Spezialbewilligungen erteilen, die nur zur Ausführung der darin
@@ -808,13 +827,13 @@ eine Prüfung anordnen.
 
 XII. Besondere Vereinbarungen und ergänzende Vorschriften
 XII. 1. Besondere Bedingungen und Vereinbarungen
-§ 66.
+§ 66
 In Ausnahmefällen, z.B. für Benützerinnen oder Benützer mit speziellen Bezugsbedürfnissen, können die IWB besondere Anschluss- und
 Wasserlieferungsbedingungen festsetzen und spezielle Verträge abschliessen.
 1
 
 XII. 2. Ergänzende Vorschriften
-§ 67.
+§ 67
 Die IWB können für bestimmte Wasseranwendungen zusätzliche
 Vorschriften erlassen.
 1
@@ -828,9 +847,9 @@ Abgabe von Trinkwasser: Ausführungsbestimmungen
 XIII. Schlussbestimmungen
 
 Diese Ausführungsbestimmungen sind zu publizieren; sie werden am
-1. Januar 2012 wirksam. 4) Die Gebührentarife im Anhang sind gemäss § 28 Abs. 5 IWB-Gesetz vom Regierungsrat zu genehmigen.
+1. Januar 2012 wirksam. 9) Die Gebührentarife im Anhang sind gemäss § 28 Abs. 5 IWB-Gesetz vom Regierungsrat zu genehmigen.
 
-4)
+9)
 
 Publiziert am 4. 2. 2012.
 
