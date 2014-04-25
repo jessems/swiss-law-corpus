@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 lang: "fr"
-version: "2014-02-15"
-source: "https://www.lexfind.ch/tolv/171587/fr"
+version: "2014-04-26"
+source: "https://www.lexfind.ch/tolv/171589/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31050"
 format: "pdf"
 ---
@@ -365,7 +365,7 @@ f) organise le contrôle de gestion et l’audit interne;
 g) établit le rapport annuel de gestion du pouvoir judiciaire et le transmet au Conseil d’Etat et au Grand Conseil;
 h) valide l’élection du président et du vice-président des tribunaux ainsi que celle des premiers procureurs, puis en communique le résultat au Conseil d’Etat et au Grand Conseil;
 i) approuve les règlements des juridictions;
-j) édite les règlements nécessaires à l’exercice des compétences du pouvoir judiciaire, notamment en matière de personnel;
+j) édicte les règlements nécessaires à l’exercice des compétences du pouvoir judiciaire, notamment en matière de personnel;
 k) convient, sur demande des juridictions, d’une activité et d’une rémunération garanties pour tout ou partie des juges suppléants et des juges assesseurs. (14)
 2 En outre, la commission de gestion :
 a) exerce les autres attributions que la loi lui confère;
@@ -453,7 +453,7 @@ Art. 55 Inscription au budget de l’Etat
 financière de l’Etat de Genève, du 7 octobre 1993.
 Art. 56 Procédure
 1 La proposition de la commission de gestion du pouvoir judiciaire relativement à son budget est soumise à l’approbation du Conseil d’Etat.
-2 Elle est intégrée au projet de budget général de l’Etat, sous un chapitre séparé du projet de budget du département de la sécurité et de l’économie (18).
+2 Elle est intégrée au projet de budget général de l’Etat, sous un chapitre séparé du projet de budget du département de la sécurité et de l’économie (19).
 3 Si le Conseil d’Etat modifie la proposition de la commission de gestion, la proposition initiale doit figurer en marge du projet de budget.
 
 Titre VI Levée du secret de fonction
@@ -522,7 +522,7 @@ f) ne font l’objet d’aucune condamnation pour un crime ou un délit relatif 
 
 Art. 68 Commission de préavis
 1 Le Conseil d’Etat instaure une commission de préavis (ci-après : la commission) composée :
-a) d’un représentant du département de la sécurité et de l’économie (18), désigné par le Conseil d’Etat;
+a) d’un représentant du département de la sécurité et de l’économie (19), désigné par le Conseil d’Etat;
 b) de 2 magistrats ou anciens magistrats du pouvoir judiciaire, désignés par la commission de gestion du pouvoir judiciaire;
 c) de 4 médiateurs, désignés par le Conseil d’Etat.
 2 La commission est compétente pour donner un préavis au Conseil d’Etat sur : (4)
@@ -674,7 +674,7 @@ Art. 90 Conciliation
 Titre III Tribunal pénal
 Chapitre I Dispositions générales
 Art. 91 Dotation
-1 Le Tribunal pénal est doté de 17 postes de juge titulaire.
+1 Le Tribunal pénal est doté de 20 postes de juge titulaire. (18)
 2 Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal pénal.
 3 10 juges assesseurs sont rattachés au Tribunal criminel.
 Art. 92 Allocation des postes
@@ -798,7 +798,7 @@ mars 1981.
 Titre VIII Cour de justice
 Chapitre I Dispositions générales
 Art. 117 Dotation
-1 La Cour de justice est dotée de 32 postes de juge titulaire. (8)
+1 La Cour de justice est dotée de 33 postes de juge titulaire. (18)
 2 Un nombre équivalent de juges suppléants sont en outre affectés à la Cour de justice.
 3 10 juges assesseurs, soit 5 représentants des groupements de locataires et 5 représentants des milieux immobiliers, sont rattachés à la chambre des baux et loyers.
 4 5 juges prud’hommes employeurs et 5 juges prud’hommes salariés pour chacun des groupes professionnels visés à l’article 3 de la loi sur le Tribunal des prud’hommes, du 11 février
@@ -1125,7 +1125,8 @@ n.t. : 1/d, 43/1d, 58 (note), 58 phr. 1, 58/a, titre IV de la 2 e partie, chap. 
 17. n. : 16/3, 18A;
 n.t. : 15, 22;
 a. : 19/1, 19/2 (d. : 19/3-8 >> 19/1-6)
-18. n.t. : rectification selon 7C/1, B 2 05 (56/2, 68/1a)
+18. n.t. : 91/1, 117/1
+19. n.t. : rectification selon 7C/1, B 2 05 (56/2, 68/1a)
 
 29.06.2012 01.01.2013
 03.09.2012 03.09.2012
@@ -1134,4 +1135,5 @@ a. : 19/1, 19/2 (d. : 19/3-8 >> 19/1-6)
 22.09.2013 02.11.2013
 04.10.2013 30.11.2013
 
+14.02.2014 26.04.2014
 15.02.2014 15.02.2014
