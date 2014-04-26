@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "172.600"
 title: "Verwaltungsverfahrensgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/5170/de"
+version: "2014-04-27"
+source: "https://www.lexfind.ch/tolv/5175/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1394"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – April 2014
 1
 
 172.600
@@ -57,14 +57,14 @@ Einspracheentscheide, Rekursentscheide, Entscheide im Rahmen einer Revision
 und die Erläuterung.
 
 1 Mit Revisionen vom 29. April 2001, 27. April 2003, 30. April 2006, 29. April 2007, 27. April 2008,
-26. April 2009 und 29. April 2012.
+26. April 2009, 29. April 2012 und 27. April 2014.
 2 Abgeändert (Abs. 2) durch GöB vom 29. April 2001 (Inkrafttreten: 1. Januar 2002). Abgeändert
 (Abs. 2) durch EG StPO vom 26. April 2009 (Inkrafttreten: 1. Januar 2011).
 
 Verfügungen
 a. Begriff
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – April 2014
 
 172.600
 
@@ -127,7 +127,7 @@ Rechtsmittel gegen die Verfügung zusteht.
 
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – April 2014
 3
 
 172.600
@@ -188,7 +188,7 @@ b) bei Bezirksräten aus dem gemäss der Aufzählung von Art. 15 Abs. 1 KV nachf
 
 Ausstand
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – April 2014
 
 172.600
 
@@ -260,7 +260,7 @@ ein einzelnes Mitglied oder einen Angestellten vornehmen lassen.
 1 Angefügt (Abs. 2) durch Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 29. April
 2012 (Inkrafttreten: 1. Januar 2013).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – April 2014
 5
 
 172.600
@@ -321,7 +321,7 @@ sich auf neue Tatsachen, Beweismittel und Vorschriften berufen.
 
 Neue Vorbringen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – April 2014
 
 172.600
 
@@ -391,7 +391,7 @@ Erleidet jemand, der im Vertrauen auf die widerrufene Verfügung gutgläubig Auf
 1 Abgeändert (Abs. 3) durch Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 29. April
 2012 (Inkrafttreten: 1. Januar 2013).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – April 2014
 7
 
 172.600
@@ -460,7 +460,7 @@ Vertreter unverschuldet abgehalten worden ist, innert der Frist zu handeln, binn
 
 c. Wiederherstellung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – April 2014
 
 172.600
 
@@ -527,16 +527,17 @@ Art. 35
 d. Entzug
 
 Die Bewilligung zur unentgeltlichen Rechtspflege wird entzogen, soweit die Voraussetzungen nicht erfüllt waren oder im Laufe des Verfahrens dahinfallen.
-Art. 36
 
-e. Rückzahlung
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – April 2014
 9
 
 172.600
 
+Art. 36
 Wenn es ihre wirtschaftlichen Verhältnisse gestatten, kann die Partei von der Standeskommission nachträglich zur Rückzahlung der gesamten vom Staat übernommenen Kosten verpflichtet werden.
+
+e. Rückzahlung
+
 III. Rechtsschutz
 
 A. Allgemeine Bestimmungen
@@ -575,19 +576,18 @@ Verfügung schriftlich einzureichen, sofern dieses Gesetz keine abweichenden Fri
 Fehlt die Rechtsmittelbelehrung, wird zu Unrecht die Weiterziehbarkeit ausgeschlossen oder ist die Belehrung über das Rechtsmittel fehlerhaft, so beträgt die
 Beschwerdefrist 30 Tage. Wird von der Behörde eine längere als die gesetzlich
 vorgeschriebene Beschwerdefrist angegeben, so ist die Beschwerde zulässig bis
-zum Ablauf der angegebenen längeren Frist. Wird eine kürzere Beschwerdefrist
-angegeben, so gilt dennoch die ordentliche gesetzliche Frist.
-
 1 Eingefügt (Abs. 3) durch LdsgB vom 29. April 2007. Abgeändert durch LdsgB vom 27. April 2008.
 
 Form und Frist
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – April 2014
 
 172.600
 
 10
 
+zum Ablauf der angegebenen längeren Frist. Wird eine kürzere Beschwerdefrist
+angegeben, so gilt dennoch die ordentliche gesetzliche Frist.
 Art. 40
 Beilagen
 
@@ -640,20 +640,20 @@ Verständigungsversuch
 Die Rechtsmittelinstanz kann versuchen, im Rahmen der gesetzlichen Vorschriften
 eine gütliche Verständigung zu erreichen.
 
-Rechtsmittelentscheid
-
-1
-
-Art. 45
-Die Rechtsmittelinstanz entscheidet, ohne an die Anträge der Parteien gebunden
-zu sein.
-
 1 Abgeändert (Abs. 3 und 4) durch LdsgB vom 29. April 2012 (Inkrafttreten: 1. August 2012).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – April 2014
 11
 
 172.600
+
+Art. 45
+1
+
+Die Rechtsmittelinstanz entscheidet, ohne an die Anträge der Parteien gebunden
+zu sein.
+
+Rechtsmittelentscheid
 
 2
 
@@ -708,85 +708,70 @@ Soweit dieser Abschnitt nichts anderes bestimmt, richtet sich das Rechtsmittelve
 Ergänzende
 Vorschriften
 
+Gesetzessammlung Appenzell I. Rh. – April 2014
+
+172.600
+
+12
+
 B. Rechtsmittel
 Art. 501
+Einsprache
+
 1
 
 Mit Einsprache können innert der Auflagefrist bei der auflegenden Behörde Einwendungen gemacht werden, insbesondere:
 a) Auf dem Gebiete der amtlichen Vermessung:
-1 Abgeändert (Abs. 1 lit. d) durch Wasserbaugesetz vom 29. April 2001 (Inkrafttreten: 1. Januar
-2002). Abgeändert (Abs. 1 lit. b) durch Baugesetz vom 29. April 2012 (Inkrafttreten: 1. Januar 2013).
-
-Einsprache
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-172.600
-
-b)
-
-c)
-d)
-
-e)
-
-f)
-g)
-h)
-
-i)
-
-12
-
 bei der Standeskommission gegen eine Ersterhebung oder eine Erneuerung im
 Sinne der Verordnung über die amtliche Vermessung (VAV) vom 18. November
 1992.
-Auf dem Gebiete des Baurechts:
+b) Auf dem Gebiete des Baurechts:
 1. bei der Baubewilligungsbehörde gegen aufgelegte Zonen- und Quartierpläne sowie Baugesuche;
 2. bei der Standeskommission gegen aufgelegte kantonale Nutzungspläne
 und Planungszonen;
 3. beim Erschliessungsträger gegen aufgelegte Erschliessungs- und Perimeterpläne.
-Auf dem Gebiet des Umweltschutzrechts:
+c) Auf dem Gebiet des Umweltschutzrechts:
 beim Bezirksrat gegen die Zuordnung von Empfindlichkeitsstufen.
-Auf dem Gebiete der Wasserbaugesetzgebung:
+d) Auf dem Gebiete der Wasserbaugesetzgebung:
 beim zuständigen Departement gegen Pläne betreffend die Verbauung öffentlicher Gewässer und die entsprechenden Perimeterpläne.
-Auf dem Gebiete des Gewässerschutzrechts:
+e) Auf dem Gebiete des Gewässerschutzrechts:
 beim Bau- und Umweltdepartement gegen Schutzzonenpläne und -reglemente
 sowie Perimeterpläne.
-Auf dem Gebiete des Strassenrechts:
+f) Auf dem Gebiete des Strassenrechts:
 bei der auflegenden Behörde gegen Strassenprojekte sowie Perimeterpläne.
-Auf dem Gebiete des Fuss- und Wanderwegrechts:
+g) Auf dem Gebiete des Fuss- und Wanderwegrechts:
 beim Bezirksrat gegen Netzpläne und die Festlegung der Beitragspflicht.
-Auf dem Gebiete des Rechts der nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte:
+h) Auf dem Gebiete des Rechts der nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte:
 bei der Standeskommission gegen Baugesuche.
-Auf dem Gebiete der Waldgesetzgebung:
+i) Auf dem Gebiete der Waldgesetzgebung:
 beim Land- und Forstwirtschaftsdepartement gegen Rodungsbegehren und
 gegen Erlass und Revision von Nutzungsplänen.
-
 2
 
 Mit Einsprache kann eine Überprüfung einer Verfügung bei der verfügenden Behörde verlangt werden, sofern dies in einem kantonalen Gesetz vorgesehen ist.
-Art. 511
-Rekurs
 
+1 Abgeändert (Abs. 1 lit. d) durch Wasserbaugesetz vom 29. April 2001 (Inkrafttreten: 1. Januar
+2002). Abgeändert (Abs. 1 lit. b) durch Baugesetz vom 29. April 2012 (Inkrafttreten: 1. Januar 2013).
+
+Gesetzessammlung Appenzell I. Rh. – April 2014
+13
+
+172.600
+
+Art. 511
 1
 
 Verfügungen und Entscheide der öffentlich-rechtlichen Körperschaften, kantonaler
 Ämter (mit Ausnahme von Sozialversicherungs- und Steuersachen), der Departemente und der Kommissionen können mit Rekurs bei der Standeskommission angefochten werden, sofern dieses Gesetz keine Ausnahme vorsieht.
+
+Rekurs
+
 2
 
 Verfügungen auf dem Gebiete des öffentlichen Beschaffungswesens können verwaltungsintern nicht angefochten werden.
 3
 
 Verfügungen von Lehrkräften der Volksschule können innert zehn Tagen mit Rekurs beim Schulrat, solche von Lehrkräften des Gymnasiums innert der gleichen
-1 Eingefügt (Abs. 1bis) durch GöB vom 29. April 2001 (Inkrafttreten: 1. Januar 2002). Neue Fassung
-durch LdsgB vom 27. April 2008.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-13
-
-172.600
-
 Frist bei der Landesschulkommission angefochten werden. Verfügungen des Schulrates, der Aufnahme- sowie der Maturitätskommission betreffend Schulzeugnisse,
 Schulprüfungen, Übertrittsverfahren und Disziplinarmassnahmen können innert
 zehn Tagen mit Rekurs bei der Landesschulkommission angefochten werden, welche in diesem Bereich als letzte Verwaltungsbehörde entscheidet.
@@ -814,9 +799,6 @@ Art. 53
 
 Ist der Rechtsspruch einer Verfügung unklar, unvollständig oder widersprüchlich,
 erläutert ihn die Verwaltungsbehörde auf Antrag oder von Amtes wegen.
-
-Erläuterung
-
 2
 
 Das Erläuterungsgesuch ist schriftlich bei der verfügenden Behörde einzureichen.
@@ -829,6 +811,18 @@ die im früheren Verfahren nicht vorlagen, sind ausgeschlossen.
 
 Der Verfahrensgegner erhält Gelegenheit zur Vernehmlassung, wenn das Gesuch
 nicht offensichtlich unbegründet ist.
+
+1 Eingefügt (Abs. 1bis) durch GöB vom 29. April 2001 (Inkrafttreten: 1. Januar 2002). Neue Fassung
+durch LdsgB vom 27. April 2008.
+
+Erläuterung
+
+Gesetzessammlung Appenzell I. Rh. – April 2014
+
+172.600
+
+14
+
 5
 
 Die Ablehnung der Erläuterung kann mit dem gleichen Rechtsmittel weitergezogen
@@ -838,6 +832,8 @@ werden wie der Entscheid, dessen Erläuterung beantragt wird.
 Entspricht die Verwaltungsbehörde dem Gesuch, eröffnet sie den Entscheid neu.
 Art. 54
 
+Wiedererwägung
+
 1
 
 Die Verwaltungsbehörde zieht ihre Verfügung von Amtes wegen oder auf Begehren einer Partei in Wiedererwägung:
@@ -846,15 +842,6 @@ b) wenn die erkennende Behörde aktenkundige erhebliche Tatsachen oder entscheid
 ausser acht gelassen oder in anderer Weise wesentliche Verfahrensgrundsätze
 verletzt hat;
 c) wenn eine Partei neue erhebliche Tatsachen oder Beweismittel vorbringt.
-
-Wiedererwägung
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-172.600
-
-14
-
 2
 
 Auf ein Wiedererwägungsbegehren wird nur eingetreten, wenn die Gründe mit einem ordentlichen Rechtsmittel nicht geltend gemacht werden können und das auch
@@ -885,36 +872,39 @@ Betroffene vom Beschwerdegrund Kenntnis erhalten hat.
 
 Die Beschwerde, mit der die ungerechtfertigte Verzögerung einer Amtshandlung
 geltend gemacht wird, ist an keine Frist gebunden.
-Art. 56
-Aufsichtsbeschwerde
 
+1 Abgeändert durch LdsgB vom 27. April 2003.
+
+Gesetzessammlung Appenzell I. Rh. – April 2014
+15
+
+172.600
+
+Art. 56
 1
 
 Jedermann kann jederzeit Tatsachen, die im öffentlichen Interesse ein Einschreiten gegen eine Behörde von Amtes wegen erfordern, mittels Aufsichtsbeschwerde
 der Aufsichtsbehörde anzeigen.
+
+Aufsichtsbeschwerde
+
 2
 
 Der Beschwerdeführer hat nicht die Rechte einer Partei.
 IV. Vollstreckung
 
 Art. 57
-Vollstreckbarkeit
-
 1
 
 Verfügungen sind vollstreckbar, wenn sie mit ordentlichen Rechtsmitteln nicht oder
 nicht mehr angefochten werden können, es sei denn, die Verwaltungsbehörde habe
 die Vollstreckbarkeit auf einen späteren Zeitpunkt festgesetzt.
+
+Vollstreckbarkeit
+
 2
 
 Wenn Gefahr im Verzug ist, kann die erlassende Verwaltungsbehörde die Vollstreckbarkeit schon vor Eintritt der Rechtskraft anordnen.
-1 Abgeändert durch LdsgB vom 27. April 2003.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-15
-
-172.600
-
 Art. 58
 Die verfügende Verwaltungsbehörde sorgt für die Vollstreckung, soweit nicht durch
 Gesetz oder Verordnung eine andere Behörde für zuständig erklärt wird.
@@ -947,21 +937,37 @@ Art. 61
 1
 
 Die Verwaltungsbehörde kann die für den Fall des Ungehorsams gesetzlich vorgesehene Strafe androhen.
-2
-
-Enthält der angewendete Erlass keine Strafbestimmung, so kann die in Art. 292
-des Schweizerischen Strafgesetzbuches vorgesehene Strafe angedroht werden.
 
 Androhung der
 Ungehorsamsstrafe
 
-V. Schlussbestimmung1
+Gesetzessammlung Appenzell I. Rh. – April 2014
 
-Art. 62 - 642
+172.600
+
+16
+
+2
+
+Enthält der angewendete Erlass keine Strafbestimmung, so kann die in Art. 292
+des Schweizerischen Strafgesetzbuches vorgesehene Strafe angedroht werden.
+V. Entschädigungsansprüche1
+
+Art. 622
+Ansprüche aus
+Haftung und Anstellungen
+
+Über öffentlich-rechtliche Entschädigungsansprüche gegenüber dem Kanton und
+seinen Anstalten sowie über vermögensrechtliche Ansprüche aus öffentlichrechtlichen Anstellungsverhältnissen des Kantons entscheidet die Standeskommission.
+Vl. Schlussbestimmungen3
+
+Art. 63-644
 Art. 65
+Inkrafttreten
+
 Dieses Gesetz tritt nach Annahme durch die Landsgemeinde in Kraft.
 
-1 Abgeändert durch LdsgB vom 27. April 2003.
-2 Aufgehoben durch LdsgB vom 27. April 2003.
-
-Inkrafttreten
+1 Abschnittstitel eingefügt durch LdsgB vom 27. April 2014.
+2 Eingefügt durch LdsgB vom 27. April 2014.
+3Abschnittsnummerierung geändert durch LdsgB vom 27. April 2014.
+4 Aufgehoben durch LdsgB vom 27. April 2003.
