@@ -3,928 +3,553 @@ jurisdiction: "AI"
 number: "173.400"
 title: "Verwaltungsgerichtsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/2817/de"
+version: "2014-04-27"
+source: "https://ai.clex.ch/api/de/texts_of_law/173.400/versions/1644/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/907"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-1
-
 173.400
 
-Verwaltungsgerichtsgesetz (VerwGG)
-vom 25. April 2010
+Verwaltungsgerichtsgesetz
+
+(VerwGG)
+
+vom 25.04.2010 (Stand 27.04.2014)
 
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
-gestützt auf Art. 130 des Bundesgesetzes über das Bundesgericht vom 17. Juni
-2005 und Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,
+
+gestützt auf Art. 130 des Bundesgesetzes über das Bundesgericht vom 17. Juni 2005 und Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-Art. 1
-Dieses Gesetz regelt den Rechtsschutz in Verwaltungsstreitsachen vor dem Verwaltungsgericht.
+# I. Allgemeine Bestimmungen
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-Art. 2
-Dieses Gesetz findet keine Anwendung, soweit eidgenössische Erlasse sowie Konkordate und kantonale Gesetze abweichende Vorschriften enthalten.
+<sup>1</sup> Dieses Gesetz regelt den Rechtsschutz in Verwaltungsstreitsachen vor dem Verwaltungsgericht.
 
-Ausnahmen vom
-Geltungsbereich
+###### Art. 2 Ausnahmen vom Geltungsbereich
 
-Art. 3
-1
+<sup>1</sup> Dieses Gesetz findet keine Anwendung, soweit eidgenössische Erlasse sowie Konkordate und kantonale Gesetze abweichende Vorschriften enthalten.
 
-Die Verwaltungsbehörden und die Gerichte als Organe der Verwaltungsrechtspflege sind unter sich zur Rechtshilfe verpflichtet.
+###### Art. 3 Rechtshilfe
 
-Rechtshilfe
+<sup>1</sup> Die Verwaltungsbehörden und die Gerichte als Organe der Verwaltungsrechtspflege sind unter sich zur Rechtshilfe verpflichtet.
 
-2
+<sup>2</sup> Eingaben an einen unzuständigen Richter werden innerkantonal der zuständigen Behörde überwiesen. Der Absender ist zu benachrichtigen. \*
 
-Eingaben an einen unzuständigen Richter werden innerkantonal der zuständigen
-Verwaltungsbehörde überwiesen. Der Absender ist zu benachrichtigen.
+###### Art. 4 Ausstand a. Gründe
 
-Art. 4
-Richter* und Gerichtsschreiber treten in Ausstand, wenn sie:
-a) selbst, Personen, die mit ihnen verheiratet sind, in eingetragener Partnerschaft
-leben oder eine faktische Lebensgemeinschaft führen, ihre Verwandten und
-Verschwägerten in gerader Linie oder bis zum zweiten Grad in der Seitenlinie,
-Personen, sofern deren Ehegatten oder eingetragene Partner Geschwister sind,
-ihre Pflege- oder Stiefeltern oder ihre Pflege- und Stiefkinder an der Angelegenheit persönlich beteiligt sind;
-b) Vertreter, Beauftragte, Angestellte oder Organe einer an der Angelegenheit
-beteiligten Person sind oder in der Sache Auftrag erteilt haben;
-c) als öffentlich-rechtlicher Angestellter, Richter oder Gerichtsschreiber in einer
-anderen Instanz in der gleichen Sache bereits mitgewirkt haben;
-1
+<sup>1</sup> Richter[^1] und Gerichtsschreiber treten in Ausstand, wenn sie:
 
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+- a) selbst, Personen, die mit ihnen verheiratet sind, in eingetragener Partnerschaft leben oder eine faktische Lebensgemeinschaft führen, ihre Verwandten und Verschwägerten in gerader Linie oder bis zum zweiten Grad in der Seitenlinie, Personen, sofern deren Ehegatten oder eingetragene Partner Geschwister sind, ihre Pflege- oder Stiefeltern oder ihre Pflege- und Stiefkinder an der Angelegenheit persönlich beteiligt sind;
+- b) Vertreter, Beauftragte, Angestellte oder Organe einer an der Angelegenheit beteiligten Person sind oder in der Sache Auftrag erteilt haben;
+- c) als öffentlich-rechtlicher Angestellter, Richter oder Gerichtsschreiber in einer anderen Instanz in der gleichen Sache bereits mitgewirkt haben;
+- d) aus anderen Gründen befangen erscheinen.
 
-Ausstand
-a. Gründe
+<sup>2</sup> Nicht als Ausstandsgrund gilt die Mitwirkung von Richtern und Gerichtsschreibern im summarischen Verfahren für ein nachfolgendes ordentliches Verfahren.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+###### Art. 5 b. Entscheid
 
-173.400
+<sup>1</sup> Es entscheidet über strittige Ausstandsfragen:
 
-d)
+- a) von Richtern und von Gerichtsschreibern der Kantonsgerichtspräsident;
+- b) des Kantongerichtspräsidenten dessen Stellvertreter.
 
-2
+<sup>2</sup> Diese Entscheide können mit Beschwerde bei der Kommission für allgemeine Beschwerden angefochten werden.
 
-aus anderen Gründen befangen erscheinen.
+# II. Geschäftsordnung
 
-2
+###### Art. 6 Gerichtspolizei a. Vorkehren
 
-Nicht als Ausstandsgrund gilt die Mitwirkung von Richtern und Gerichtsschreibern
-im summarischen Verfahren für ein nachfolgendes ordentliches Verfahren.
-Art. 5
-b. Entscheid
+<sup>1</sup> Der Präsident sorgt für den ungestörten Gang der Verhandlungen. Er kann Dritte und im Fall grober oder wiederholter Ordnungsstörungen auch Beteiligte oder ihre Vertreter aus der Verhandlung wegweisen.
 
-1
+###### Art. 7 b. Ordnungsbussen
 
-Es entscheidet über strittige Ausstandsfragen:
-a) von Richtern und von Gerichtsschreibern der Kantonsgerichtspräsident;
-b) des Kantongerichtspräsidenten dessen Stellvertreter.
-2
+<sup>1</sup> Wer als Beteiligter, Vertreter eines Beteiligten oder Dritter in einem Verfahren gesetzliche Vorschriften, Anordnungen des Richters oder den durch die gute Sitte gebotenen Anstand schuldhaft verletzt oder mutwillig den Geschäftsgang stört, kann vom Richter mit Verweis oder mit Ordnungsbusse bis zu Fr. 1'000.-- bestraft werden.
 
-Diese Entscheide können mit Beschwerde bei der Kommission für allgemeine Beschwerden angefochten werden.
-II. Geschäftsordnung
-Art. 6
-Gerichtspolizei
-a. Vorkehren
+<sup>2</sup> Der Richter widerruft oder mildert die Ordnungsbusse, soweit sie sich nachträglich als ungerechtfertigt erweist.
 
-Der Präsident sorgt für den ungestörten Gang der Verhandlungen. Er kann Dritte
-und im Fall grober oder wiederholter Ordnungsstörungen auch Beteiligte oder ihre
-Vertreter aus der Verhandlung wegweisen.
-Art. 7
+# III. Eingaben
 
-b. Ordnungsbussen
+###### Art. 8 Zahl der Exemplare
 
-1
+<sup>1</sup> Eingaben sollen in der erforderlichen Zahl eingereicht werden, damit Gerichte und Beteiligte je ein Exemplar erhalten.
 
-Wer als Beteiligter, Vertreter eines Beteiligten oder Dritter in einem Verfahren gesetzliche Vorschriften, Anordnungen des Richters oder den durch die gute Sitte gebotenen Anstand schuldhaft verletzt oder mutwillig den Geschäftsgang stört, kann
-vom Richter mit Verweis oder mit Ordnungsbusse bis zu Fr. 1’000.— bestraft werden.
-2
+<sup>2</sup> Fehlende Exemplare können von der Gerichtskanzlei zulasten des Einlegers erstellt werden.
 
-Der Richter widerruft oder mildert die Ordnungsbusse, soweit sie sich nachträglich
-als ungerechtfertigt erweist.
-III. Eingaben
-Art. 8
-Zahl der Exemplare
+###### Art. 9 Beschränkung auf das Wesentliche
 
-1
+<sup>1</sup> Begehren und Begründung sind auf das Wesentliche zu beschränken.
 
-Eingaben sollen in der erforderlichen Zahl eingereicht werden, damit Gerichte und
-Beteiligte je ein Exemplar erhalten.
-2
+<sup>2</sup> Der Gerichtspräsident kann weitschweifige oder Sitte und Anstand verletzende Eingaben zurückweisen und Nichtbehandlung androhen für den Fall, dass die Mängel nicht innert gesetzter Frist behoben werden.
 
-Fehlende Exemplare können von der Gerichtskanzlei zulasten des Einlegers erstellt werden.
-Art. 9
-Beschränkung
-auf das Wesentliche
+<sup>3</sup> Vorbehalten bleibt die Auflage von Kosten oder einer Ordnungsbusse.
 
-1
+# IV. Beschwerde
 
-Begehren und Begründung sind auf das Wesentliche zu beschränken.
+###### Art. 10 Grundsatz
 
-2
+<sup>1</sup> Verfügungen, die von aussergerichtlichen Behörden oder Amtsstellen des Kantons in Anwendung von öffentlichem Recht des Kantons oder des Bundes ergangen sind und gegen die keine weiteren kantonalen Rechtsmittel mehr gegeben sind, können mit Beschwerde beim Verwaltungsgericht angefochten werden.
 
-Der Gerichtspräsident kann weitschweifige oder Sitte und Anstand verletzende
-Eingaben zurückweisen und Nichtbehandlung androhen für den Fall, dass die Mängel nicht innert gesetzter Frist behoben werden.
+<sup>2</sup> Auf sonstige Körperschaften und Anstalten des kantonalen öffentlichen Rechtes, auf Beauftragte von Behörden sowie auf Private und privatrechtliche Organisationen, die öffentliche Aufgaben erfüllen und Entscheidungsbefugnisse haben, findet das Gesetz sinngemäss Anwendung.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-3
+###### Art. 11 Ausnahmen
 
-173.400
+<sup>1</sup> Die Beschwerde ist unzulässig gegen Entscheide mit vorwiegend politischem Charakter.
 
-3
+<sup>2</sup> Sie ist ausserdem unzulässig gegen:
 
-Vorbehalten bleibt die Auflage von Kosten oder einer Ordnungsbusse.
-IV. Beschwerde
-Art. 10
+- a) Zwischenverfügungen und Entscheide über Rechtsverweigerungs- oder Rechtsverzögerungsbeschwerden, wenn gegen die Endverfügungen die Beschwerde unzulässig ist.
+- b) Verfügungen über Verfahrenskosten, wenn in der Hauptsache die Beschwerde unzulässig ist.
+- c) Verfügungen über die Vollstreckung von Verfügungen und Entscheiden.
 
-1
+###### Art. 12 Personalfragen der Gerichte
 
-Verfügungen, die von aussergerichtlichen Behörden oder Amtsstellen des Kantons
-in Anwendung von öffentlichem Recht des Kantons oder des Bundes ergangen sind
-und gegen die keine weiteren kantonalen Rechtsmittel mehr gegeben sind, können
-mit Beschwerde beim Verwaltungsgericht angefochten werden.
+<sup>1</sup> Verfügungen der Gerichtspräsidenten und -vizepräsidenten in Personalfragen der Gerichte können innert zehn Tagen mit Beschwerde bei der Kommission für Beschwerden in gerichtlichen Personalfragen angefochten werden.
 
-Grundsatz
+###### Art. 13 Beschwerdeberechtigung
 
-2
+<sup>1</sup> Zur Beschwerde ist berechtigt:
 
-Auf sonstige Körperschaften und Anstalten des kantonalen öffentlichen Rechtes,
-auf Beauftragte von Behörden sowie auf Private und privatrechtliche Organisationen, die öffentliche Aufgaben erfüllen und Entscheidungsbefugnisse haben, findet
-das Gesetz sinngemäss Anwendung.
-Art. 11
-1
+- a) wer durch die angefochtene Verfügung berührt ist und ein schutzwürdiges Interesse an deren Aufhebung oder Änderung hat;
+- b) die Behörde, deren Verfügung von einer nichtgerichtlichen Beschwerdeinstanz aufgehoben oder abgeändert wurde.
 
-Die Beschwerde ist unzulässig gegen Entscheide mit vorwiegend politischem Charakter.
+###### Art. 14 Vertretung in Steuersachen
 
-Ausnahmen
+<sup>1</sup> In Steuerstreitigkeiten vor Verwaltungsgericht sind eidgenössisch diplomierte Steuerexperten als berufsmässige Parteivertreter zugelassen.
 
-2
+###### Art. 15 Beschwerdegründe
 
-Sie ist ausserdem unzulässig gegen:
-a) Zwischenverfügungen und Entscheide über Rechtsverweigerungs- oder
-Rechtsverzögerungsbeschwerden, wenn gegen die Endverfügungen die Beschwerde unzulässig ist.
-b) Verfügungen über Verfahrenskosten, wenn in der Hauptsache die Beschwerde
-unzulässig ist.
-c) Verfügungen über die Vollstreckung von Verfügungen und Entscheiden.
-Art. 12
-Verfügungen der Gerichtspräsidenten und -vizepräsidenten in Personalfragen der
-Gerichte können innert zehn Tagen mit Beschwerde bei der Kommission für Beschwerden in gerichtlichen Personalfragen angefochten werden.
+<sup>1</sup> Der Beschwerdeführer kann mit der Beschwerde rügen:
 
-Personalfragen
-der Gerichte
+- a) Verletzung von Bundesrecht und kantonalem Recht, einschliesslich Über-, Unterschreitung oder Missbrauch des Ermessens;
+- b) unrichtige oder unvollständige Feststellung des rechtserheblichen Sachverhaltes.
 
-Art. 13
-Zur Beschwerde ist berechtigt:
-a) wer durch die angefochtene Verfügung berührt ist und ein schutzwürdiges Interesse an deren Aufhebung oder Änderung hat;
-b) die Behörde, deren Verfügung von einer nichtgerichtlichen Beschwerdeinstanz
-aufgehoben oder abgeändert wurde.
+<sup>2</sup> Neue Tatsachen und Beweismittel dürfen nur soweit vorgebracht werden, als erst der Entscheid der Vorinstanz dazu Anlass gibt.
 
-Beschwerdeberechtigung
+###### Art. 16 Beschwerdefrist
 
-Art. 14
-In Steuerstreitigkeiten vor Verwaltungsgericht sind eidgenössisch diplomierte Steuerexperten als berufsmässige Parteivertreter zugelassen.
+<sup>1</sup> Die Beschwerde ist innert 30 Tagen seit Eröffnung der angefochtenen Verfügung bei der Gerichtskanzlei einzureichen.
 
-Vertretung in
-Steuersachen
+<sup>2</sup> Abweichende Fristbestimmungen des Bundesrechts bleiben vorbehalten.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+<sup>3</sup> Beschwerden gegen vorsorgliche Massnahmen, Zwischenverfügungen und gegen Vollstreckungsmassnahmen sind innert sieben Tagen anzubringen.
 
-173.400
+<sup>4</sup> Fehlt die Rechtsmittelbelehrung, wird zu Unrecht die Weiterziehbarkeit ausgeschlossen oder ist die Belehrung über das Rechtsmittel fehlerhaft, so beträgt die Beschwerdefrist 30 Tage. Wird von der Behörde eine längere als die gesetzlich vorgesehene Beschwerdefrist angegeben, so ist die Beschwerde zulässig bis zum Ablauf der angegebenen längeren Frist. Wird eine kürzere Beschwerdefrist angegeben, so gilt dennoch die ordentliche gesetzliche Frist.
 
-4
+###### Art. 17 Form und Inhalt a. Allgemeines
 
-Art. 15
-Beschwerdegründe
+<sup>1</sup> Die Beschwerde ist schriftlich und im Doppel beim Gericht einzureichen.
 
-1
+<sup>2</sup> Die Beschwerde muss eine gedrängte Darstellung des Sachverhaltes, ein Rechtsbegehren und eine kurze Begründung sowie die Unterschrift des Beschwerdeführers oder seines Vertreters enthalten.
 
-Der Beschwerdeführer kann mit der Beschwerde rügen:
-a) Verletzung von Bundesrecht und kantonalem Recht, einschliesslich Über-, Unterschreitung oder Missbrauch des Ermessens;
-b) unrichtige oder unvollständige Feststellung des rechtserheblichen Sachverhaltes.
-2
+<sup>3</sup> Die Ausfertigung der angefochtenen Verfügung und allfällige Beweismittel sind beizulegen, soweit der Beschwerdeführer sie in Händen hat. Ist dies nicht möglich, sind sie zu bezeichnen.
 
-Neue Tatsachen und Beweismittel dürfen nur soweit vorgebracht werden, als erst
-der Entscheid der Vorinstanz dazu Anlass gibt.
-Art. 16
-Beschwerdefrist
+<sup>4</sup> Genügt die Beschwerde diesen Anforderungen nicht, setzt das Gericht dem Beschwerdeführer eine angemessene Frist zur Verbesserung und verbindet damit die Androhung, dass sonst auf die Beschwerde nicht eingetreten werde.
 
-1
+###### Art. 18 b. Sozialversicherungssachen
 
-Die Beschwerde ist innert 30 Tagen seit Eröffnung der angefochtenen Verfügung
-bei der Gerichtskanzlei einzureichen.
-2
+<sup>1</sup> In Sozialversicherungssachen können die Betroffenen anstelle schriftlicher Eingaben bei der Beschwerdeinstanz oder einem von ihr beauftragten Organ Erklärungen zu Protokoll geben.
 
-Abweichende Fristbestimmungen des Bundesrechts bleiben vorbehalten.
+<sup>2</sup> Die Protokollaufzeichnungen werden den Betroffenen schriftlich mitgeteilt.
 
-3
+###### Art. 19 Aufschiebende Wirkung
 
-Beschwerden gegen vorsorgliche Massnahmen, Zwischenverfügungen und gegen
-Vollstreckungsmassnahmen sind innert sieben Tagen anzubringen.
-4
+<sup>1</sup> Die Beschwerde hat aufschiebende Wirkung, wenn die Vorinstanz nicht wegen Gefahr die Vollstreckung anordnet.
 
-Fehlt die Rechtsmittelbelehrung, wird zu Unrecht die Weiterziehbarkeit ausgeschlossen oder ist die Belehrung über das Rechtsmittel fehlerhaft, so beträgt die
-Beschwerdefrist 30 Tage. Wird von der Behörde eine längere als die gesetzlich vorgesehene Beschwerdefrist angegeben, so ist die Beschwerde zulässig bis zum Ablauf der angegebenen längeren Frist. Wird eine kürzere Beschwerdefrist angegeben, so gilt dennoch die ordentliche gesetzliche Frist.
-Art. 17
-Form und Inhalt
-a. Allgemeines
+<sup>2</sup> Der Präsident kann eine gegenteilige Verfügung treffen. Zudem kann er selbst vorsorgliche Massnahmen zur Erhaltung des Zustandes oder zur Sicherung bedrohter rechtlicher Interessen anordnen. Diese Verfügungen sind endgültig.
 
-1
+<sup>3</sup> Abweichende Bestimmungen der Spezialgesetzgebung des Bundes und des Kantons bleiben vorbehalten.
 
-Die Beschwerde ist schriftlich und im Doppel beim Gericht einzureichen.
+###### Art. 20 Aktenüberweisung
 
-2
+<sup>1</sup> Die Vorinstanz ist zur Überweisung der Akten verpflichtet, versehen mit einem chronologischen Aktenverzeichnis.
 
-Die Beschwerde muss eine gedrängte Darstellung des Sachverhaltes, ein Rechtsbegehren und eine kurze Begründung sowie die Unterschrift des Beschwerdeführers oder seines Vertreters enthalten.
-3
+###### Art. 21 Rechtliches Gehör
 
-Die Ausfertigung der angefochtenen Verfügung und allfällige Beweismittel sind beizulegen, soweit der Beschwerdeführer sie in Händen hat. Ist dies nicht möglich, sind
-sie zu bezeichnen.
-4
+<sup>1</sup> Die Vorinstanz und die Betroffenen erhalten Gelegenheit zur Stellungnahme, wenn die Beschwerde nicht offensichtlich unzulässig oder unbegründet ist.
 
-Genügt die Beschwerde diesen Anforderungen nicht, setzt das Gericht dem Beschwerdeführer eine angemessene Frist zur Verbesserung und verbindet damit die
-Androhung, dass sonst auf die Beschwerde nicht eingetreten werde.
-Art. 18
-b. Sozialversicherungssachen
+<sup>2</sup> Das Gericht setzt den Beteiligten für die Mitwirkung angemessene Fristen an. Wenn die Fristen nicht eingehalten werden, kann das Gericht ohne Rücksicht auf die Säumigen entscheiden, wenn es dies angedroht hat.
 
-1
+<sup>3</sup> Ist Gefahr im Verzug, kann das rechtliche Gehör auch nach Anordnung vorsorglicher Massnahmen gewährt werden.
 
-In Sozialversicherungssachen können die Betroffenen anstelle schriftlicher Eingaben bei der Beschwerdeinstanz oder einem von ihr beauftragten Organ Erklärungen
-zu Protokoll geben.
-2
+###### Art. 22 Akteneinsicht
 
-Die Protokollaufzeichnungen werden den Betroffenen schriftlich mitgeteilt.
+<sup>1</sup> Die Parteien haben Anspruch auf Einsicht in die Akten, soweit nicht wichtige öffentliche oder schutzwürdige private Interessen entgegenstehen.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-5
+<sup>2</sup> Die Verweigerung der Einsichtnahme ist mit kurzer Begründung in den Akten zu vermerken. Der wesentliche Inhalt eines Aktenstückes, in das die Einsicht verweigert wird, muss soweit mitgeteilt werden, als dies ohne Verletzung des zu schützenden Interesses möglich ist.
 
-173.400
+###### Art. 23 Verständigungsversuch
 
-Art. 19
-1
+<sup>1</sup> Die Beschwerdeinstanz kann versuchen, eine gütliche Verständigung zu erreichen.
 
-Die Beschwerde hat aufschiebende Wirkung, wenn die Vorinstanz nicht wegen Gefahr die Vollstreckung anordnet.
+###### Art. 24 Beweisverfahren
 
-Aufschiebende
-Wirkung
+<sup>1</sup> Das Gericht stellt von Amtes wegen die für den Entscheid erheblichen Tatsachen fest. Es erhebt die notwendigen Beweise durch Befragung von Beteiligten, Auskunftspersonen und Zeugen, durch Beizug von Urkunden, Amtsberichten und Sachverständigen, durch Augenschein sowie auf andere geeignete Weise.
 
-2
+<sup>2</sup> Die Beteiligten bzw. die Parteien sind verpflichtet, an der Feststellung des Sachverhaltes mitzuwirken, soweit sie das Verfahren durch ihr Begehren eingeleitet haben oder in einem von der Behörde eingeleiteten Verfahren selbständige Begehren stellen.
 
-Der Präsident kann eine gegenteilige Verfügung treffen. Zudem kann er selbst vorsorgliche Massnahmen zur Erhaltung des Zustandes oder zur Sicherung bedrohter
-rechtlicher Interessen anordnen. Diese Verfügungen sind endgültig.
-3
+<sup>3</sup> Der Präsident des Verwaltungsgerichtes bzw. der instruierende Richter erhebt die notwendigen Beweise und ordnet die erforderlichen Expertisen an. Er ist dabei nicht an die Anträge der Parteien gebunden.
 
-Abweichende Bestimmungen der Spezialgesetzgebung des Bundes und des Kantons bleiben vorbehalten.
-Art. 20
-Die Vorinstanz ist zur Überweisung der Akten verpflichtet, versehen mit einem chronologischen Aktenverzeichnis.
+<sup>4</sup> Ergänzend gelten sachgemäss die Vorschriften der Zivilprozessgesetzgebung. \*
 
-Aktenüberweisung
+###### Art. 25 Verhandlung
 
-Art. 21
-1
+<sup>1</sup> Das Gericht kann eine mündliche Verhandlung anordnen, wenn besondere Gründe vorliegen.
 
-Die Vorinstanz und die Betroffenen erhalten Gelegenheit zur Stellungnahme, wenn
-die Beschwerde nicht offensichtlich unzulässig oder unbegründet ist.
+###### Art. 26 Inhalt und Form des Entscheides
 
-Rechtliches
-Gehör
+<sup>1</sup> Hebt das Gericht die angefochtene Verfügung auf, so entscheidet es in der Sache selbst.
 
-2
+<sup>2</sup> Ausnahmsweise kann es die Sache zur neuen Beurteilung an eine der Vorinstanzen zurückweisen.
 
-Das Gericht setzt den Beteiligten für die Mitwirkung angemessene Fristen an.
-Wenn die Fristen nicht eingehalten werden, kann das Gericht ohne Rücksicht auf
-die Säumigen entscheiden, wenn es dies angedroht hat.
-3
+<sup>3</sup> Der Entscheid ist den Parteien und den Vorinstanzen schriftlich und vom Gericht unterzeichnet zu eröffnen, in der Regel ohne Begründung. Er kann aber auch vollständig eröffnet werden. \*
 
-Ist Gefahr im Verzug, kann das rechtliche Gehör auch nach Anordnung vorsorglicher Massnahmen gewährt werden.
-Art. 22
-1
+<sup>4</sup> Der Entscheid enthält \*
 
-Die Parteien haben Anspruch auf Einsicht in die Akten, soweit nicht wichtige öffentliche oder schutzwürdige private Interessen entgegenstehen.
+- a) in vollständiger Form das Beschwerdebegehren, eine kurze Darstellung des Sachverhalts, die Entscheidungsgründe, den Rechtsspruch und die Rechtsmittelbelehrung;
+- b) in der ohne Begründung eröffneten Form das Beschwerdebegehren, den Rechtsspruch, einen Verweis auf die Möglichkeit, einen vollständigen Entscheid zu verlangen, und Angaben zu den diesbezüglichen Rechtsfolgen.
 
-Akteneinsicht
+<sup>5</sup> Die Parteien und Vorinstanzen können innert 30 Tagen nach Eröffnung eines ohne Begründung eröffneten Entscheids einen vollständigen Entscheid verlangen. Wird keine Begründung verlangt, erwächst der Entscheid mit Ablauf der Frist in Rechtskraft. \*
 
-2
+###### Art. 27 Änderung des angefochtenen Entscheides
 
-Die Verweigerung der Einsichtnahme ist mit kurzer Begründung in den Akten zu
-vermerken. Der wesentliche Inhalt eines Aktenstückes, in das die Einsicht verweigert wird, muss soweit mitgeteilt werden, als dies ohne Verletzung des zu schützenden Interesses möglich ist.
-Art. 23
-Die Beschwerdeinstanz kann versuchen, eine gütliche Verständigung zu erreichen.
+<sup>1</sup> Das Gericht darf weder zugunsten noch zuungunsten der Parteien über deren Begehren hinausgehen, ausser in den gesetzlich vorgesehenen Fällen.
 
-Verständigungsversuch
+<sup>2</sup> Beabsichtigt das Gericht, mehr zuzusprechen, als verlangt wurde, oder weniger, als anerkannt ist, ist den Parteien vor dem Entscheid nochmals Gelegenheit zur Stellungnahme zu geben.
 
-Art. 24
-1
+<sup>3</sup> Das Gericht ist an die Begründung der Begehren nicht gebunden.
 
-Das Gericht stellt von Amtes wegen die für den Entscheid erheblichen Tatsachen
-fest. Es erhebt die notwendigen Beweise durch Befragung von Beteiligten, Auskunftspersonen und Zeugen, durch Beizug von Urkunden, Amtsberichten und Sachverständigen, durch Augenschein sowie auf andere geeignete Weise.
+###### Art. 28 Abschreibung
 
-Beweisverfahren
+<sup>1</sup> Wird die Beschwerde zurückgezogen oder sonst gegenstandslos, wird sie kostenfällig abgeschrieben.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+###### Art. 29 Ergänzende Vorschriften
 
-173.400
+<sup>1</sup> Soweit dieser Abschnitt nichts anderes bestimmt, sind die Verfahrensvorschriften des Gerichtsorganisationsgesetzes anwendbar.
 
-6
+# V. Klagen
 
-2
+###### Art. 30 Allgemeines Verwaltungsrecht
 
-Die Beteiligten bzw. die Parteien sind verpflichtet, an der Feststellung des Sachverhaltes mitzuwirken, soweit sie das Verfahren durch ihr Begehren eingeleitet haben oder in einem von der Behörde eingeleiteten Verfahren selbständige Begehren
-stellen.
-3
+<sup>1</sup> Das Verwaltungsgericht beurteilt:
 
-Der Präsident des Verwaltungsgerichtes bzw. der instruierende Richter erhebt die
-notwendigen Beweise und ordnet die erforderlichen Expertisen an. Er ist dabei nicht
-an die Anträge der Parteien gebunden.
-Art. 25
-Verhandlung
+- a) \* öffentlich-rechtliche Entschädigungsansprüche gegenüber öffentlich-rechtlichen Körperschaften, vorbehältlich der Zuständigkeit der Standeskommission;
+- b) vermögensrechtliche Ansprüche aus öffentlich-rechtlichen Vertrags- oder vertragsähnlichen Verhältnissen;
+- c) \* vermögensrechtliche Ansprüche aus öffentlich-rechtlichen Anstellungsverhältnissen, vorbehältlich der Zuständigkeit der Standeskommission;
+- d) Streitigkeiten im Sinne von Art. 71 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte.
 
-Das Gericht kann eine mündliche Verhandlung anordnen, wenn besondere Gründe
-vorliegen.
-Art. 26
+<sup>2</sup> Die Vorschriften der Zivilprozessgesetzgebung sind sinngemäss anwendbar. Der Richter kann von Amtes wegen Beweise erheben. Ein Vermittlungsverfahren findet nicht statt.
 
-Inhalt und Form
-des Entscheides
+###### Art. 31 Sozialversicherungsrecht
 
-1
+<sup>1</sup> Klagen auf dem Gebiete des Sozialversicherungsrechtes sind, soweit sie das Bundesrecht vorsieht, dem Verwaltungsgericht einzureichen.
 
-Hebt das Gericht die angefochtene Verfügung auf, so entscheidet es in der Sache
-selbst.
-2
+<sup>2</sup> Die Vorschriften über die Beschwerde finden sinngemäss Anwendung.
 
-Ausnahmsweise kann es die Sache zur neuen Beurteilung an eine der Vorinstanzen zurückweisen.
-3
+###### Art. 32 Streitigkeiten nach KVG und UVG
 
-Der Entscheid hat eine kurze Darstellung des Sachverhaltes und das Beschwerdebegehren, die Entscheidungsgründe, den Rechtsspruch und eine Rechtsmittelbelehrung zu enthalten.
-4
+<sup>1</sup> Klagen gemäss Art. 89 KVG und Art. 57 UVG sind dem entsprechenden Schiedsgericht einzureichen.
 
-Er ist den Parteien und den Vorinstanzen zu eröffnen.
-Art. 27
+<sup>2</sup> Die Vorschriften der Zivilprozessgesetzgebung sind sinngemäss anwendbar. Das Gericht stellt unter Mitwirkung der Parteien die für den Entscheid erheblichen Tatsachen fest; es erhebt die notwendigen Beweise und ist in der Beweiswürdigung frei. Ein Vermittlungsverfahren findet nicht statt.
 
-Änderung des
-angefochtenen
-Entscheides
+# VI. Revision
 
-1
+###### Art. 33 Revision
 
-Das Gericht darf weder zugunsten noch zuungunsten der Parteien über deren Begehren hinausgehen, ausser in den gesetzlich vorgesehenen Fällen.
-2
+<sup>1</sup> Das Gericht zieht seinen Entscheid von Amtes wegen oder auf Begehren einer Partei in Revision:
 
-Beabsichtigt das Gericht, mehr zuzusprechen, als verlangt wurde, oder weniger, als
-anerkannt ist, ist den Parteien vor dem Entscheid nochmals Gelegenheit zur Stellungnahme zu geben.
-3
+- a) wenn ihn ein Verbrechen oder ein Vergehen beeinflusst hat;
+- b) wenn eine Partei neue erhebliche Tatsachen oder Beweismittel vorbringt oder nachweist, dass die Beschwerdeinstanz aktenkundige erhebliche Tatsachen oder bestimmte Begehren übersehen hat.
 
-Das Gericht ist an die Begründung der Begehren nicht gebunden.
-Art. 28
+<sup>2</sup> Auf ein Revisionsbegehren wird nur eingetreten, wenn die Gründe mit einem ordentlichen Rechtsmittel nicht geltend gemacht werden können und das auch bei zumutbarer Sorgfalt unmöglich war.
 
-Abschreibung
+<sup>3</sup> Das Revisionsbegehren ist dem Verwaltungsgericht innert 90 Tagen seit Entdeckung des Revisionsgrundes schriftlich einzureichen. Ein Revisionsbegehren gemäss Abs. 1 lit. b ist aber spätestens innert zehn Jahren seit Eröffnung des Beschwerdeentscheides zu erheben.
 
-Wird die Beschwerde zurückgezogen oder sonst gegenstandslos, wird sie kostenfällig abgeschrieben.
-Art. 29
+###### Art. 34 Aufschiebende Wirkung
 
-Ergänzende Vorschriften
+<sup>1</sup> Den Revisionsbegehren und der Anfechtung von Entscheiden darüber kommt nur aufschiebende Wirkung zu, wenn diese vom Gericht angeordnet wird.
 
-Soweit dieser Abschnitt nichts anderes bestimmt, sind die Verfahrensvorschriften
-des Gerichtsorganisationsgesetzes anwendbar.
+###### Art. 35 Entscheid
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-7
+<sup>1</sup> Hat ein Betroffener ein schutzwürdiges Interesse an der Aufrechterhaltung des Entscheides, so darf das Gericht den Entscheid nur ändern oder aufheben, wenn schutzwürdigere Interessen es erfordern. Es hat unter Berücksichtigung aller Umstände einen Ausgleich der Interessen anzustreben.
 
-173.400
+###### Art. 36 Ergänzende Vorschriften
 
-V. Klagen
-Art. 30
-1
+<sup>1</sup> Soweit dieser Abschnitt nichts anderes bestimmt, finden auf die Revisionsbegehren die Vorschriften über die Beschwerde sachgemässe Anwendung.
 
-Das Verwaltungsgericht beurteilt:
-a) Öffentlich-rechtliche Entschädigungsansprüche gegenüber dem Staat oder öffentlich-rechtlichen Körperschaften und Anstalten;
-b) vermögensrechtliche Ansprüche aus öffentlich-rechtlichen Vertrags- oder vertragsähnlichen Verhältnissen;
-c) vermögensrechtliche Ansprüche aus dem öffentlich-rechtlichen Anstellungsverhältnis;
-d) Streitigkeiten im Sinne von Art. 71 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte.
+# VII. Zustellung \*
 
-Allgemeines
-Verwaltungsrecht
+###### Art. 37 Zustellung / Veröffentlichung
 
-2
+<sup>1</sup> Vorladungen, Entscheide und andere Mitteilungen des Richters werden in der Regel durch die Post, wenn notwendig durch die Polizei, zugestellt.
 
-Die Vorschriften der Zivilprozessgesetzgebung sind sinngemäss anwendbar. Der
-Richter kann von Amtes wegen Beweise erheben. Ein Vermittlungsverfahren findet
-nicht statt.
-Art. 31
-1
+<sup>2</sup> Ist der Aufenthaltsort des Empfängers unbekannt, wird die Mitteilung, von Entscheiden der Rechtsspruch, im amtlichen Publikationsorgan veröffentlicht. Der Richter kann zusätzlich eine andere Art der Veröffentlichung anordnen. Die Veröffentlichung ist auch zulässig, wenn die Zahl der Empfänger sehr gross oder schwer bestimmbar ist.
 
-Klagen auf dem Gebiete des Sozialversicherungsrechtes sind, soweit sie das Bundesrecht vorsieht, dem Verwaltungsgericht einzureichen.
-2
+###### Art. 38 Zustelladresse
 
-Sozialversicherungsrecht
+<sup>1</sup> Eine Zustelladresse in der Schweiz haben zu bezeichnen:
 
-Die Vorschriften über die Beschwerde finden sinngemäss Anwendung.
-Art. 32
+- a) Beteiligte, die längere Zeit von ihrem schweizerischen Wohnsitz abwesend sind;
+- b) Beteiligte, die im Ausland wohnen.
 
-1
+<sup>2</sup> Wer der richterlichen Aufforderung nicht nachkommt, kann als Person mit unbekanntem Aufenthaltsort oder als unentschuldigt abwesend behandelt werden, wenn ihm diese Folge angedroht worden ist.
 
-Klagen gemäss Art. 89 KVG und Art. 57 UVG sind dem entsprechenden Schiedsgericht einzureichen.
-2
+###### Art. 39 \* …
 
-Die Vorschriften der Zivilprozessgesetzgebung sind sinngemäss anwendbar. Das
-Gericht stellt unter Mitwirkung der Parteien die für den Entscheid erheblichen Tatsachen fest; es erhebt die notwendigen Beweise und ist in der Beweiswürdigung frei.
-Ein Vermittlungsverfahren findet nicht statt.
+# VIII. Erläuterung und Berichtigung von Entscheiden
 
-Streitigkeiten
-nach KVG und
-UVG
+###### Art. 40 Erläuterung a. Voraussetzung
 
-VI. Revision
-Art. 33
-1
+<sup>1</sup> Ist der Rechtsspruch unklar, unvollständig oder widersprüchlich, erläutert ihn der Richter auf Antrag oder von Amtes wegen.
 
-Das Gericht zieht seinen Entscheid von Amtes wegen oder auf Begehren einer Partei in Revision:
-a) wenn ihn ein Verbrechen oder ein Vergehen beeinflusst hat;
-b) wenn eine Partei neue erhebliche Tatsachen oder Beweismittel vorbringt oder
-nachweist, dass die Beschwerdeinstanz aktenkundige erhebliche Tatsachen
-oder bestimmte Begehren übersehen hat.
-2
+###### Art. 41 b. Verfahren
 
-Auf ein Revisionsbegehren wird nur eingetreten, wenn die Gründe mit einem ordentlichen Rechtsmittel nicht geltend gemacht werden können und das auch bei
-zumutbarer Sorgfalt unmöglich war.
+<sup>1</sup> Das Erläuterungsgesuch ist schriftlich innert sieben Tagen seit Zustellung des Urteils einzureichen.
 
-Revision
+<sup>2</sup> Es bezeichnet die beanstandeten Punkte des Rechtsspruches. Neue Beweismittel, die im früheren Prozess nicht vorlagen, sind ausgeschlossen.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+<sup>3</sup> Der Verfahrensgegner erhält Gelegenheit zur Vernehmlassung, wenn das Gesuch nicht offensichtlich unbegründet ist.
 
-173.400
+<sup>4</sup> Der Richter entscheidet ohne Verhandlung.
 
-8
+###### Art. 42 c. Weiterzug
 
-3
+<sup>1</sup> Die Ablehnung der Erläuterung kann mit dem gleichen Rechtsmittel weitergezogen werden wie der Entscheid, dessen Erläuterung beantragt wird.
 
-Das Revisionsbegehren ist dem Verwaltungsgericht innert 90 Tagen seit Entdeckung des Revisionsgrundes schriftlich einzureichen. Ein Revisionsbegehren gemäss Abs. 1 lit. b ist aber spätestens innert zehn Jahren seit Eröffnung des Beschwerdeentscheides zu erheben.
-Art. 34
-Aufschiebende
-Wirkung
+<sup>2</sup> Entspricht der Richter dem Gesuch, eröffnet er den Entscheid neu.
 
-Den Revisionsbegehren und der Anfechtung von Entscheiden darüber kommt nur
-aufschiebende Wirkung zu, wenn diese vom Gericht angeordnet wird.
-Art. 35
+###### Art. 43 Berichtigung
 
-Entscheid
+<sup>1</sup> Offenkundige Versehen eines Entscheides, wie Schreibfehler, Rechnungsirrtümer oder irrige Bezeichnung der Beteiligten, lässt der Gerichtspräsident ohne weiteres berichtigen.
 
-Hat ein Betroffener ein schutzwürdiges Interesse an der Aufrechterhaltung des Entscheides, so darf das Gericht den Entscheid nur ändern oder aufheben, wenn
-schutzwürdigere Interessen es erfordern. Es hat unter Berücksichtigung aller Umstände einen Ausgleich der Interessen anzustreben.
-Art. 36
+# IX. Kosten
 
-Ergänzende Vorschriften
+###### Art. 44 Amtliche Kosten a. Allgemeines
 
-Soweit dieser Abschnitt nichts anderes bestimmt, finden auf die Revisionsbegehren
-die Vorschriften über die Beschwerde sachgemässe Anwendung.
-VII. Eröffnung von Mitteilungen und Entscheiden
-Art. 37
+<sup>1</sup> Die Partei, welche mit ihren Begehren ganz oder teilweise unterliegt, hat die Kosten des Gerichtsverfahrens zu tragen.
 
-Zustellung / Veröffentlichung
+<sup>2</sup> Die Kosten für Augenscheine, Zeugenbefragungen, Expertisen usw. werden entsprechend dem tatsächlichen Aufwand zu den Gerichtsgebühren hinzugerechnet.
 
-1
+<sup>3</sup> Kosten, die ein Beteiligter durch Trölerei oder anderes ungehöriges Verhalten oder durch Verletzung wesentlicher Verfahrensvorschriften veranlasst, gehen zu seinen Lasten. Ferner hat jeder Beteiligte die Kosten zu übernehmen, die durch nachträgliches Vorbringen von Begehren, Tatsachen oder Beweismitteln entstehen, deren rechtzeitige Geltendmachung ihm möglich und zumutbar gewesen wäre.
 
-Vorladungen, Entscheide und andere Mitteilungen des Richters werden in der Regel durch die Post, wenn notwendig durch die Polizei, zugestellt.
-2
+<sup>4</sup> Mehrere für die gleiche Amtshandlung Gebührenpflichtige haften solidarisch, soweit das Gericht nichts anderes verfügt.
 
-Ist der Aufenthaltsort des Empfängers unbekannt, wird die Mitteilung, von Entscheiden der Rechtsspruch, im amtlichen Publikationsorgan veröffentlicht. Der Richter kann zusätzlich eine andere Art der Veröffentlichung anordnen. Die Veröffentlichung ist auch zulässig, wenn die Zahl der Empfänger sehr gross oder schwer
-bestimmbar ist.
-Art. 38
-Zustelladresse
+<sup>5</sup> Wer die Begründung eines Entscheids verlangt, hat unabhängig eines Obsiegens oder Unterliegens die Begründungskosten zu tragen. \*
 
-1
+<sup>6</sup> Von Gemeinwesen werden in der Regel keine amtlichen Kosten erhoben. \*
 
-Eine Zustelladresse in der Schweiz haben zu bezeichnen:
-a) Beteiligte, die längere Zeit von ihrem schweizerischen Wohnsitz abwesend
-sind;
-b) Beteiligte, die im Ausland wohnen.
-2
+###### Art. 45 b. Vorschüsse
 
-Wer der richterlichen Aufforderung nicht nachkommt, kann als Person mit unbekanntem Aufenthaltsort oder als unentschuldigt abwesend behandelt werden, wenn
-ihm diese Folge angedroht worden ist.
+<sup>1</sup> Das Gericht kann einen Kostenvorschuss verlangen.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-9
+<sup>2</sup> Entspricht der Betroffene trotz Hinweis auf die Säumnisfolgen der Aufforderung nicht, so kann das Verfahren abgeschrieben werden oder die anbegehrte Amtshandlung unterbleiben, wenn nicht öffentliche Interessen entgegenstehen.
 
-173.400
+###### Art. 46 c. Erlass
 
-Art. 39
-1
+<sup>1</sup> Wenn die Umstände es rechtfertigen, kann das Gericht auf Kostenvorschüsse und auf die Erhebung amtlicher Kosten verzichten.
 
-Entscheide sind den Parteien schriftlich, in der Regel ohne Begründung, zu eröffnen. Sie müssen durch das Gericht unterzeichnet werden.
+###### Art. 47 Ausseramtliche Kosten
 
-Art der Eröffnung
+<sup>1</sup> Im Verfahren vor Gericht werden ausseramtliche Kosten entschädigt, soweit sie aufgrund der Sach- oder Rechtslage als notwendig oder angemessen erscheinen.
 
-2
+<sup>2</sup> Die ausseramtliche Entschädigung wird den am Verfahren Beteiligten nach Obsiegen und Unterliegen auferlegt.
 
-Werden Entscheide ohne Begründung eröffnet, können die Parteien innert 30 Tagen eine vollständige Ausfertigung verlangen.
-VIII. Erläuterung und Berichtigung von Entscheiden
-Art. 40
-Ist der Rechtsspruch unklar, unvollständig oder widersprüchlich, erläutert ihn der
-Richter auf Antrag oder von Amtes wegen.
+###### Art. 48 Unentgeltliche Rechtspflege a. Voraussetzungen
 
-Erläuterung
-a. Voraussetzung
+<sup>1</sup> Eine Partei hat Anspruch auf Bewilligung der unentgeltlichen Rechtspflege, wenn ihr die Mittel fehlen, um neben dem Lebensunterhalt für sich und ihre Familie die Prozesskosten aufzubringen.
 
-Art. 41
-1
+<sup>2</sup> Die unentgeltliche Rechtspflege wird nicht bewilligt:
 
-Das Erläuterungsgesuch ist schriftlich innert sieben Tagen seit Zustellung des Urteils einzureichen.
+- a) wenn das Verfahren aussichtslos erscheint;
+- b) für juristische Personen und Handelsgesellschaften, Sondervermögen sowie Konkurs- und Nachlassmassen;
+- c) für Behörden und öffentlich-rechtliche Körperschaften;
+- d. in weiteren durch das Gesetz vorgesehenen Fällen.
 
-b. Verfahren
+###### Art. 49 b. Gegenstand
 
-2
+<sup>1</sup> Die unentgeltliche Rechtspflege umfasst nach Bedarf:
 
-Es bezeichnet die beanstandeten Punkte des Rechtsspruches. Neue Beweismittel,
-die im früheren Prozess nicht vorlagen, sind ausgeschlossen.
-3
+- a) die Befreiung von Vorschüssen;
+- b) die Befreiung von den amtlichen Kosten;
+- c) die Bestellung eines Rechtsvertreters; dieser wird durch den Staat entschädigt, sofern kein Rückgriff auf die kostenpflichtige Gegenpartei möglich ist.
 
-Der Verfahrensgegner erhält Gelegenheit zur Vernehmlassung, wenn das Gesuch
-nicht offensichtlich unbegründet ist.
-4
+###### Art. 50 c. Verfahren
 
-Der Richter entscheidet ohne Verhandlung.
-Art. 42
+<sup>1</sup> Gesuche um unentgeltliche Rechtspflege können mit einer kurzen Begründung, unter Einreichung der Akten und Angabe der Parteibegehren, jederzeit beim Verwaltungsgericht gestellt werden.
 
-1
+<sup>2</sup> Der Präsident entscheidet über das Gesuch. Diese Entscheide können mit Beschwerde bei der Kommission für allgemeine Beschwerden angefochten werden.
 
-Die Ablehnung der Erläuterung kann mit dem gleichen Rechtsmittel weitergezogen
-werden wie der Entscheid, dessen Erläuterung beantragt wird.
+<sup>3</sup> Das Gesuch um unentgeltliche Rechtspflege kann grundsätzlich nicht rückwirkend bewilligt werden.
 
-c. Weiterzug
+###### Art. 51 d. Entzug
 
-2
+<sup>1</sup> Die Bewilligung zur unentgeltlichen Rechtspflege wird entzogen, soweit die Voraussetzungen nicht erfüllt waren oder im Laufe des Verfahrens dahinfallen.
 
-Entspricht der Richter dem Gesuch, eröffnet er den Entscheid neu.
-Art. 43
+###### Art. 52 e. Nachforderung
 
-Offenkundige Versehen eines Entscheides, wie Schreibfehler, Rechnungsirrtümer
-oder irrige Bezeichnung der Beteiligten, lässt der Gerichtspräsident ohne weiteres
-berichtigen.
+<sup>1</sup> Wenn die wirtschaftlichen Verhältnisse einer Partei, insbesondere bei günstigem Prozessausgang, es gestatten, kann sie zur Nachzahlung der gesamten vom Staat übernommenen Kosten verpflichtet werden.
 
-Berichtigung
+<sup>2</sup> Die Forderungen verjähren zehn Jahre nach Abschluss des Verfahrens.
 
-IX. Kosten
-Art. 44
-1
+# X. Fristen
 
-Die Partei, welche mit ihren Begehren ganz oder teilweise unterliegt, hat die Kosten
-des Gerichtsverfahrens zu tragen.
-2
+###### Art. 53 Grundsätze a. Gesetzliche Fristen
 
-Die Kosten für Augenscheine, Zeugenbefragungen, Expertisen usw. werden entsprechend dem tatsächlichen Aufwand zu den Gerichtsgebühren hinzugerechnet.
+<sup>1</sup> Fristen, die das Gesetz festlegt, können nicht erstreckt werden.
 
-Amtliche Kosten
-a. Allgemeines
+<sup>2</sup> Sie haben bei Nichtbeachtung Verwirkungsfolge, wenn das Gesetz nichts anderes bestimmt.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+###### Art. 54 b. Richterliche Fristen und Vorladungen
 
-173.400
+<sup>1</sup> Der Richter kann von ihm gesetzte Fristen erstrecken und Vorladungstermine verschieben, wenn vor dem Fristablauf oder vor dem Verhandlungstermin darum ersucht wird.
 
-10
+<sup>2</sup> Er hält die Verwirkungsfolge in der Fristansetzung oder in der Vorladung fest.
 
-3
+###### Art. 55 c. Ermessen des Richters
 
-Kosten, die ein Beteiligter durch Trölerei oder anderes ungehöriges Verhalten oder
-durch Verletzung wesentlicher Verfahrensvorschriften veranlasst, gehen zu seinen
-Lasten. Ferner hat jeder Beteiligte die Kosten zu übernehmen, die durch nachträgliches Vorbringen von Begehren, Tatsachen oder Beweismitteln entstehen, deren
-rechtzeitige Geltendmachung ihm möglich und zumutbar gewesen wäre.
-4
+<sup>1</sup> Der Richter berücksichtigt bei der Festsetzung von Fristen und Vorladungsterminen sowie bei deren Erstreckung oder Verschiebung den Zweck des Verfahrens, die Vorschriften über dessen Dauer sowie die Interessen der Beteiligten und Dritter.
 
-Mehrere für die gleiche Amtshandlung Gebührenpflichtige haften solidarisch, soweit
-das Gericht nichts anderes verfügt.
-5
+###### Art. 56 Vorladungen a. Form
 
-Von Gemeinwesen werden in der Regel keine amtlichen Kosten erhoben.
-Art. 45
+<sup>1</sup> Die Vorladung bezeichnet ihren Zweck. Sie zeigt an, ob persönliches Erscheinen gefordert wird.
 
-b. Vorschüsse
+###### Art. 57 b. Ausbleiben
 
-1
+<sup>1</sup> Wer auf Vorladungen hin innert einer halben Stunde nach der festgesetzten Zeit unentschuldigt nicht erscheint oder die Beteiligung an der Verhandlung ablehnt, kann als ausgeblieben betrachtet werden.
 
-Das Gericht kann einen Kostenvorschuss verlangen.
+###### Art. 58 Fristenlauf
 
-2
+<sup>1</sup> Für die Berechnung der Fristen gilt grundsätzlich das kantonale Gesetz über den Fristenlauf.
 
-Entspricht der Betroffene trotz Hinweis auf die Säumnisfolgen der Aufforderung
-nicht, so kann das Verfahren abgeschrieben werden oder die anbegehrte Amtshandlung unterbleiben, wenn nicht öffentliche Interessen entgegenstehen.
-Art. 46
-c. Erlass
+<sup>2</sup> Wird eine Frist nach Monaten bemessen, endet sie am Tag, der durch seine Zahl dem Tag der Fristeröffnung entspricht, oder, wenn der Tag fehlt, am letzten Tag des Monats.
 
-Wenn die Umstände es rechtfertigen, kann das Gericht auf Kostenvorschüsse und
-auf die Erhebung amtlicher Kosten verzichten.
-Art. 47
+<sup>3</sup> Wird eine Eingabe rechtzeitig einer unzuständigen Stelle eingereicht, gilt die Frist als eingehalten.
 
-Ausseramtliche
-Kosten
+###### Art. 59 Wiederherstellung a. Voraussetzung
 
-1
+<sup>1</sup> Ein Vorladungstermin oder eine Frist wird wiederhergestellt, wenn der Säumige ein unverschuldetes Hindernis als Ursache der Säumnis glaubhaft macht.
 
-Im Verfahren vor Gericht werden ausseramtliche Kosten entschädigt, soweit sie
-aufgrund der Sach- oder Rechtslage als notwendig oder angemessen erscheinen.
-2
+<sup>2</sup> Der Richter kann die Wiederherstellung anordnen, wenn den Säumigen ein leichtes Verschulden trifft oder wenn der Verfahrensgegner zustimmt.
 
-Die ausseramtliche Entschädigung wird den am Verfahren Beteiligten nach Obsiegen und Unterliegen auferlegt.
-Art. 48
-Unentgeltliche
-Rechtspflege
-a. Voraussetzungen
+<sup>3</sup> Die Wiederherstellung kann auch erfolgen, nachdem ein Endentscheid ergangen ist.
 
-1
+###### Art. 60 b. Zuständigkeit
 
-Eine Partei hat Anspruch auf Bewilligung der unentgeltlichen Rechtspflege, wenn
-ihr die Mittel fehlen, um neben dem Lebensunterhalt für sich und ihre Familie die
-Prozesskosten aufzubringen.
-2
+<sup>1</sup> Über die Wiederherstellung entscheidet der Richter, bei dem der Vorladungstermin oder die Frist versäumt wurde.
 
-Die unentgeltliche Rechtspflege wird nicht bewilligt:
-a) wenn das Verfahren aussichtslos erscheint;
-b) für juristische Personen und Handelsgesellschaften, Sondervermögen sowie
-Konkurs- und Nachlassmassen;
-c) für Behörden und öffentlich-rechtliche Körperschaften;
-d. in weiteren durch das Gesetz vorgesehenen Fällen.
-Art. 49
+###### Art. 61 c. Gesuch
 
-b. Gegenstand
+<sup>1</sup> Das Gesuch ist innert sieben Tagen, nachdem das Hindernis weggefallen oder der Versäumnisentscheid eröffnet worden ist, schriftlich einzureichen.
 
-Die unentgeltliche Rechtspflege umfasst nach Bedarf:
-a) die Befreiung von Vorschüssen;
-b) die Befreiung von den amtlichen Kosten;
+<sup>2</sup> Wurde die Vorladung, die Frist oder der Versäumnisentscheid veröffentlicht, kann die Wiederherstellung nicht mehr verlangt werden, wenn seit der Veröffentlichung zwei Monate verstrichen sind.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-11
+<sup>3</sup> Im Gesuch sind die Wiederherstellungsgründe darzulegen und Beweismittel zu nennen.
 
-c)
+###### Art. 62 d. Entscheid
 
-173.400
+<sup>1</sup> Der Richter entscheidet, nachdem er dem Verfahrensgegner Gelegenheit zur Vernehmlassung gegeben hat.
 
-die Bestellung eines Rechtsvertreters; dieser wird durch den Staat entschädigt,
-sofern kein Rückgriff auf die kostenpflichtige Gegenpartei möglich ist.
-Art. 50
+<sup>2</sup> Er kann beantragte Beweise erheben und von Amtes wegen abklären, ob die geltend gemachten Wiederherstellungsgründe zutreffen.
 
-1
+###### Art. 63 e. Weiterzug
 
-Gesuche um unentgeltliche Rechtspflege können mit einer kurzen Begründung,
-unter Einreichung der Akten und Angabe der Parteibegehren, jederzeit beim Verwaltungsgericht gestellt werden.
+<sup>1</sup> Es können weitergezogen werden:
 
-c. Verfahren
+- a) der Wiederherstellungsentscheid betreffend einen End- oder Teilentscheid nach den Vorschriften, die für diesen gelten;
+- b) der Entscheid über die Wiederherstellung einer Rechtsmittelfrist nach den Vorschriften, die für den Entscheid über das Rechtsmittel gelten.
 
-2
+<sup>2</sup> Für andere Entscheide bleiben die Vorschriften über die Rechtsverweigerungsbeschwerde vorbehalten.
 
-Der Präsident entscheidet über das Gesuch. Diese Entscheide können mit Beschwerde bei der Kommission für allgemeine Beschwerden angefochten werden.
-3
+###### Art. 64 Gerichtsferien a. Dauer
 
-Das Gesuch um unentgeltliche Rechtspflege kann grundsätzlich nicht rückwirkend
-bewilligt werden.
-Art. 51
-Die Bewilligung zur unentgeltlichen Rechtspflege wird entzogen, soweit die Voraussetzungen nicht erfüllt waren oder im Laufe des Verfahrens dahinfallen.
+<sup>1</sup> Die Gerichtsferien dauern:
 
-d. Entzug
+- a) vom siebten Tage vor Ostern bis und mit dem siebten Tage nach Ostern;
+- b) vom 15. Juli bis und mit 15. August;
+- c) vom 18. Dezember bis und mit 2. Januar.
 
-Art. 52
-1
+###### Art. 65 b. Wirkung
 
-Wenn die wirtschaftlichen Verhältnisse einer Partei, insbesondere bei günstigem
-Prozessausgang, es gestatten, kann sie zur Nachzahlung der gesamten vom Staat
-übernommenen Kosten verpflichtet werden.
+<sup>1</sup> Während der Gerichtsferien stehen gesetzliche und richterliche Fristen still.
 
-e. Nachforderung
+<sup>2</sup> Die Beteiligten dürfen nicht zu Verhandlungen aufgeboten werden.
 
-2
+# XI. Vollstreckung
 
-Die Forderungen verjähren zehn Jahre nach Abschluss des Verfahrens.
-X. Fristen
-Art. 53
+###### Art. 66 Vollstreckbarkeit
 
-1
+<sup>1</sup> Entscheide sind vollstreckbar, wenn sie begründet sind oder innert Frist keine vollständige Ausfertigung verlangt wurde.
 
-Fristen, die das Gesetz festlegt, können nicht erstreckt werden.
+###### Art. 67 Zuständigkeit
 
-2
+<sup>1</sup> Das Gericht sorgt für die Vollstreckung, soweit nicht durch Gesetz oder Verordnung eine andere Behörde für zuständig erklärt wird.
 
-Sie haben bei Nichtbeachtung Verwirkungsfolge, wenn das Gesetz nichts anderes
-bestimmt.
+###### Art. 68 Zwangsvollstreckung a. Geld- und Sicherheitsleistungen
 
-Grundsätze
-a. Gesetzliche
-Fristen
+<sup>1</sup> Ist die Verfügung oder der Entscheid auf eine Geld- oder Sicherheitsleistung gerichtet, so erfolgt die Zwangsvollstreckung nach den Vorschriften über die Schuldbetreibung.
 
-Art. 54
-1
+###### Art. 69 b. Handlungen, Duldungen, Unterlassungen
 
-Der Richter kann von ihm gesetzte Fristen erstrecken und Vorladungstermine verschieben, wenn vor dem Fristablauf oder vor dem Verhandlungstermin darum ersucht wird.
+<sup>1</sup> Ist die Verfügung oder der Entscheid auf Vornahme einer Handlung, auf Duldung oder auf Unterlassung gerichtet, so erfolgt die Zwangsvollstreckung, wenn nötig mit polizeilicher Hilfe, auf dem Wege der Ersatzvornahmen durch die Behörde oder einen von ihr beauftragten Dritten oder durch unmittelbaren Zwang auf Kosten des Pflichtigen.
 
-b. Richterliche
-Fristen und Vorladungen
+<sup>2</sup> Sofern nicht Gefahr im Verzug liegt, muss das Zwangsmittel unter Ansetzung einer angemessenen Frist angedroht werden.
 
-2
+<sup>3</sup> Die Zwangsvollstreckung durch Ersatzvornahme oder durch unmittelbaren Zwang findet keine Anwendung in Abgabesachen.
 
-Er hält die Verwirkungsfolge in der Fristansetzung oder in der Vorladung fest.
-Art. 55
+###### Art. 70 Androhung der Ungehorsamstrafe
 
-Der Richter berücksichtigt bei der Festsetzung von Fristen und Vorladungsterminen
-sowie bei deren Erstreckung oder Verschiebung den Zweck des Verfahrens, die
-Vorschriften über dessen Dauer sowie die Interessen der Beteiligten und Dritter.
+<sup>1</sup> Das Gericht kann die für den Fall des Ungehorsams gesetzlich vorgesehene Strafe androhen.
 
-c. Ermessen des
-Richters
+<sup>2</sup> Enthält der angewendete Erlass keine Strafbestimmung, so kann die in Art. 292 des Schweizerischen Strafgesetzbuches vorgesehene Strafe angedroht werden.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+# XII. Schlussbestimmungen
 
-173.400
+###### Art. 71 Aufhebung bisherigen Rechts
 
-12
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse aufgehoben, insbesondere das Verwaltungsgerichtsgesetz vom 25. April 1999 (VerwGG).
 
-Art. 56
-Vorladungen
-a. Form
+###### Art. 72 Inkrafttreten
 
-Die Vorladung bezeichnet ihren Zweck. Sie zeigt an, ob persönliches Erscheinen
-gefordert wird.
-Art. 57
+<sup>1</sup> Der Grosse Rat bestimmt das Inkrafttreten dieses Gesetzes.[^2]
 
-b. Ausbleiben
+cGS -
 
-Wer auf Vorladungen hin innert einer halben Stunde nach der festgesetzten Zeit
-unentschuldigt nicht erscheint oder die Beteiligung an der Verhandlung ablehnt,
-kann als ausgeblieben betrachtet werden.
+# Änderungstabelle – Nach Beschluss
 
-Fristenlauf
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 25.04.2010 | 01.01.2011 | Erlass | Erstfassung | - |
+| 27.04.2014 | 27.04.2014 | Art. 3 Abs. 2 | geändert | - |
+| 27.04.2014 | 27.04.2014 | Art. 24 Abs. 4 | eingefügt | - |
+| 27.04.2014 | 27.04.2014 | Art. 26 Abs. 3 | geändert | - |
+| 27.04.2014 | 27.04.2014 | Art. 26 Abs. 4 | geändert | - |
+| 27.04.2014 | 27.04.2014 | Art. 26 Abs. 5 | eingefügt | - |
+| 27.04.2014 | 27.04.2014 | Art. 30 Abs. 1, a) | geändert | - |
+| 27.04.2014 | 27.04.2014 | Art. 30 Abs. 1, c) | geändert | - |
+| 27.04.2014 | 27.04.2014 | Titel VII. | geändert | - |
+| 27.04.2014 | 27.04.2014 | Art. 39 | aufgehoben | - |
+| 27.04.2014 | 27.04.2014 | Art. 44 Abs. 5 | geändert | - |
+| 27.04.2014 | 27.04.2014 | Art. 44 Abs. 6 | eingefügt | - |
 
-1
+# Änderungstabelle – Nach Artikel
 
-Art. 58
-Für die Berechnung der Fristen gilt grundsätzlich das kantonale Gesetz über den
-Fristenlauf.
-2
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 25.04.2010 | 01.01.2011 | Erstfassung | - |
+| Art. 3 Abs. 2 | 27.04.2014 | 27.04.2014 | geändert | - |
+| Art. 24 Abs. 4 | 27.04.2014 | 27.04.2014 | eingefügt | - |
+| Art. 26 Abs. 3 | 27.04.2014 | 27.04.2014 | geändert | - |
+| Art. 26 Abs. 4 | 27.04.2014 | 27.04.2014 | geändert | - |
+| Art. 26 Abs. 5 | 27.04.2014 | 27.04.2014 | eingefügt | - |
+| Art. 30 Abs. 1, a) | 27.04.2014 | 27.04.2014 | geändert | - |
+| Art. 30 Abs. 1, c) | 27.04.2014 | 27.04.2014 | geändert | - |
+| Titel VII. | 27.04.2014 | 27.04.2014 | geändert | - |
+| Art. 39 | 27.04.2014 | 27.04.2014 | aufgehoben | - |
+| Art. 44 Abs. 5 | 27.04.2014 | 27.04.2014 | geändert | - |
+| Art. 44 Abs. 6 | 27.04.2014 | 27.04.2014 | eingefügt | - |
 
-Wird eine Frist nach Monaten bemessen, endet sie am Tag, der durch seine Zahl
-dem Tag der Fristeröffnung entspricht, oder, wenn der Tag fehlt, am letzten Tag des
-Monats.
-3
-
-Wird eine Eingabe rechtzeitig einer unzuständigen Stelle eingereicht, gilt die Frist
-als eingehalten.
-Art. 59
-Wiederherstellung
-a. Voraussetzung
-
-1
-
-Ein Vorladungstermin oder eine Frist wird wiederhergestellt, wenn der Säumige ein
-unverschuldetes Hindernis als Ursache der Säumnis glaubhaft macht.
-2
-
-Der Richter kann die Wiederherstellung anordnen, wenn den Säumigen ein leichtes
-Verschulden trifft oder wenn der Verfahrensgegner zustimmt.
-3
-
-Die Wiederherstellung kann auch erfolgen, nachdem ein Endentscheid ergangen
-ist.
-Art. 60
-b. Zuständigkeit
-
-Über die Wiederherstellung entscheidet der Richter, bei dem der Vorladungstermin
-oder die Frist versäumt wurde.
-Art. 61
-
-c. Gesuch
-
-1
-
-Das Gesuch ist innert sieben Tagen, nachdem das Hindernis weggefallen oder der
-Versäumnisentscheid eröffnet worden ist, schriftlich einzureichen.
-2
-
-Wurde die Vorladung, die Frist oder der Versäumnisentscheid veröffentlicht, kann
-die Wiederherstellung nicht mehr verlangt werden, wenn seit der Veröffentlichung
-zwei Monate verstrichen sind.
-3
-
-Im Gesuch sind die Wiederherstellungsgründe darzulegen und Beweismittel zu
-nennen.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-13
-
-173.400
-
-Art. 62
-1
-
-Der Richter entscheidet, nachdem er dem Verfahrensgegner Gelegenheit zur Vernehmlassung gegeben hat.
-
-d. Entscheid
-
-2
-
-Er kann beantragte Beweise erheben und von Amtes wegen abklären, ob die geltend gemachten Wiederherstellungsgründe zutreffen.
-Art. 63
-1
-
-Es können weitergezogen werden:
-a) der Wiederherstellungsentscheid betreffend einen End- oder Teilentscheid nach
-den Vorschriften, die für diesen gelten;
-b) der Entscheid über die Wiederherstellung einer Rechtsmittelfrist nach den Vorschriften, die für den Entscheid über das Rechtsmittel gelten.
-
-e. Weiterzug
-
-2
-
-Für andere Entscheide bleiben die Vorschriften über die Rechtsverweigerungsbeschwerde vorbehalten.
-Art. 64
-Die Gerichtsferien dauern:
-a) vom siebten Tage vor Ostern bis und mit dem siebten Tage nach Ostern;
-b) vom 15. Juli bis und mit 15. August;
-c) vom 18. Dezember bis und mit 2. Januar.
-
-Gerichtsferien
-a. Dauer
-
-Art. 65
-1
-
-Während der Gerichtsferien stehen gesetzliche und richterliche Fristen still.
-
-b. Wirkung
-
-2
-
-Die Beteiligten dürfen nicht zu Verhandlungen aufgeboten werden.
-XI. Vollstreckung
-Art. 66
-
-Entscheide sind vollstreckbar, wenn sie begründet sind oder innert Frist keine vollständige Ausfertigung verlangt wurde.
-
-Vollstreckbarkeit
-
-Art. 67
-Das Gericht sorgt für die Vollstreckung, soweit nicht durch Gesetz oder Verordnung
-eine andere Behörde für zuständig erklärt wird.
-
-Zuständigkeit
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-
-173.400
-
-14
-
-Art. 68
-Zwangsvollstreckung
-a. Geld- und Sicherheitsleistungen
-
-Ist die Verfügung oder der Entscheid auf eine Geld- oder Sicherheitsleistung gerichtet, so erfolgt die Zwangsvollstreckung nach den Vorschriften über die Schuldbetreibung.
-
-b. Handlungen,
-Duldungen, Unterlassungen
-
-1
-
-Art. 69
-Ist die Verfügung oder der Entscheid auf Vornahme einer Handlung, auf Duldung
-oder auf Unterlassung gerichtet, so erfolgt die Zwangsvollstreckung, wenn nötig mit
-polizeilicher Hilfe, auf dem Wege der Ersatzvornahmen durch die Behörde oder einen von ihr beauftragten Dritten oder durch unmittelbaren Zwang auf Kosten des
-Pflichtigen.
-2
-
-Sofern nicht Gefahr im Verzug liegt, muss das Zwangsmittel unter Ansetzung einer
-angemessenen Frist angedroht werden.
-3
-
-Die Zwangsvollstreckung durch Ersatzvornahme oder durch unmittelbaren Zwang
-findet keine Anwendung in Abgabesachen.
-Art. 70
-Androhung der
-Ungehorsamstrafe
-
-1
-
-Das Gericht kann die für den Fall des Ungehorsams gesetzlich vorgesehene Strafe
-androhen.
-2
-
-Enthält der angewendete Erlass keine Strafbestimmung, so kann die in Art. 292
-des Schweizerischen Strafgesetzbuches vorgesehene Strafe angedroht werden.
-XII. Schlussbestimmungen
-
-Art. 71
-Aufhebung bisherigen Rechts
-
-1
-
-Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse
-aufgehoben, insbesondere das Verwaltungsgerichtsgesetz vom 25. April 1999
-(VerwGG).
-Art. 72
-
-Inkrafttreten
-
-Der Grosse Rat bestimmt das Inkrafttreten dieses Gesetzes.
-Gemäss GrRB vom 6. Dezember 2010 am 1. Januar 2011 in Kraft getreten.
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+[^2]: Gemäss GrRB vom 6. Dezember 2010 am 1. Januar 2011 in Kraft getreten.
