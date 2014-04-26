@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "101.000"
 title: "Verfassung für den Eidgenössischen Stand Appenzell I. Rh."
 lang: "de"
-version: "2013-04-28"
-source: "https://www.lexfind.ch/tolv/4213/de"
+version: "2014-04-27"
+source: "https://www.lexfind.ch/tolv/4214/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1209"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – April 2013
+Gesetzessammlung Appenzell I. Rh. – April 2014
 1
 
 101.000
@@ -62,7 +62,7 @@ III 854, 1153);
 30. April 2000 (Art. 2 Abs. 3), Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374);
 29. April 2001 (Art. 37 Ziff. 2), Gewährleistungsbeschluss vom 23. September 2002 (BBl 2002 6596);
 
-Gesetzessammlung Appenzell I. Rh. – April 2013
+Gesetzessammlung Appenzell I. Rh. – April 2014
 
 101.000
 
@@ -96,7 +96,6 @@ des Hausrechtes ausgesprochen.
 2
 
 Die Freiheit des Handels, des Verkehrs und der Gewerbe ist nach Inhalt der einschlagenden Bestimmungen gesichert.
-
 28. April 2002 (Art. 7ter Abs. 1), Gewährleistungsbeschluss vom 12. März 2003 (BBl 2003 2887);
 27. April 2003 (Art. 11 Abs. 2 und formelle Bereinigung), Gewährleistungsbeschlüsse vom 10. März
 2004 (Art. 11) (BBI 2004 1393) und 14. März 2005 (Bereinigung) (BBl 2005 2355);
@@ -111,10 +110,11 @@ Die Freiheit des Handels, des Verkehrs und der Gewerbe ist nach Inhalt der einsc
 01. Mai 2011 (Art. 22 und Üb.), Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617);
 29. April 2012 (Art. 33 und Üb.), Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619);
 28. April 2013 (Art. 1, 27 und 29).
+27. April 2014 (Art. 7ter).
 1 Abgeändert durch LdsgB vom 24. April 1966 (Abs. 3) und LdsgB vom 28. April 2013 (Abs. 3).
 2 Eingefügt (Abs. 3) durch LdsgB vom 30. April 2000.
 
-Gesetzessammlung Appenzell I. Rh. – April 2013
+Gesetzessammlung Appenzell I. Rh. – April 2014
 3
 
 101.000
@@ -169,7 +169,7 @@ Abs. 6) und LdsgB vom 29. April 1979 (Art. 7ter Abs. 1). Revision durch LdsgB vo
 Abs. 1 bzw. neu Art. 7 keine Änderung; Abs. 2 aufgehoben, neue Fassung Art. 7bis Abs. 3–8; neue
 Art. Nr. Art. 7ter Abs. 1–6 keine Änderung.
 
-Gesetzessammlung Appenzell I. Rh. – April 2013
+Gesetzessammlung Appenzell I. Rh. – April 2014
 
 101.000
 
@@ -220,7 +220,7 @@ Grossen Rates geregelt werden.
 
 1 siehe Fussnote zu Art. 7.
 
-Gesetzessammlung Appenzell I. Rh. – April 2013
+Gesetzessammlung Appenzell I. Rh. – April 2014
 5
 
 101.000
@@ -229,13 +229,13 @@ Art. 7ter1
 1
 
 Freie Beschlüsse des Grossen Rates über einmalige Ausgaben von wenigstens
-Fr. 1'000’000.— oder während mindestens 5 Jahren wiederkehrende Leistungen
-von wenigstens Fr. 200’000.— unterstehen dem obligatorischen Referendum.
+Fr. 1'000’000.— oder während mindestens 4 Jahren wiederkehrende Leistungen
+von wenigstens Fr. 250’000.— unterstehen dem obligatorischen Referendum.
 2
 
 200 stimmberechtigte Kantonseinwohner können über einen freien Grossratsbeschluss den Entscheid der Landsgemeinde verlangen, wenn der Beschluss zulasten
-des Staates für den gleichen Gegenstand eine einmalige neue Ausgabe von wenigstens Fr. 250’000.— oder eine während mindestens 5 Jahren wiederkehrende
-Leistung von wenigstens Fr. 50’000.— bewirkt. Ausgaben für die Besoldung des
+des Staates für den gleichen Gegenstand eine einmalige neue Ausgabe von wenigstens Fr. 500’000.— oder eine während mindestens 4 Jahren wiederkehrende
+Leistung von wenigstens Fr. 125’000.— bewirkt. Ausgaben für die Besoldung des
 Staatspersonals sind diesem fakultativen Referendum entzogen.
 3
 
@@ -265,21 +265,23 @@ Der Staat hält eingehende Aufsicht über die Behörden in ihrer Tätigkeit und 
 
 Demselben steht daher in Fällen, wo das Wohl der einzelnen Landesteile oder des
 Landes es erfordert, das Recht zu, in die Gemeindeangelegenheiten einzugreifen.
-4
 
-Namentlich steht ihm auch das Recht zu, die Verteilung der Güter der Nutzungsgenossenschaften unter die einzelnen Nutzungsteilhaber zu verhindern.
 1 Abgeändert (Abs. 2) durch LdsgB vom 26. April 1992. Aufgehoben (Abs. 6) durch LdsgB vom
 30. April 1995 (Inkrafttreten: 1. Januar 1997). Abgeändert (Abs. 1) durch LdsgB vom 28. April 2002.
+Abgeändert (Abs. 1 und 2) durch LdsgB vom 27. April 2014.
 2 Abgeändert durch LdsgB vom 27. April 2003.
 3 Aufgehoben (Abs. 1) und abgeändert (Abs. 2) durch LdsgB vom 30. April 1995 (Inkrafttreten:
 1. Januar 1997).
 
-Gesetzessammlung Appenzell I. Rh. – April 2013
+Gesetzessammlung Appenzell I. Rh. – April 2014
 
 101.000
 
 6
 
+4
+
+Namentlich steht ihm auch das Recht zu, die Verteilung der Güter der Nutzungsgenossenschaften unter die einzelnen Nutzungsteilhaber zu verhindern.
 Art. 111
 1
 
@@ -317,7 +319,7 @@ Appenzell ist der Hauptort des Kantons und als solcher Sitz der Kantonsbehörden
 2 Abgeändert durch LdsgB vom 27. April 2003 und 25. April 2004 (Abs. 1).
 3 Abgeändert durch LdsgB vom 25. April 1993.
 
-Gesetzessammlung Appenzell I. Rh. – April 2013
+Gesetzessammlung Appenzell I. Rh. – April 2014
 7
 
 101.000
@@ -360,7 +362,7 @@ Rechte im Kanton gestützt auf Art. 16 KV in Verbindung mit den Art. 8 Abs. 3 un
 2 Ergänzt durch LdsgB vom 28. April 1946. Abgeändert (Abs. 2) durch LdsgB vom 24. April 1994 und
 LdsgB vom 27. April 2003 (Abs. 1 und 3).
 
-Gesetzessammlung Appenzell I. Rh. – April 2013
+Gesetzessammlung Appenzell I. Rh. – April 2014
 
 101.000
 
@@ -410,7 +412,7 @@ LdsgB vom 30. April 1995 (Inkrafttreten gemäss Art. 2 Abs. 3 Üb.).
 3 Neue Fassung durch LdsgB vom 27. April 2003.
 4 Abgeändert durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – April 2013
+Gesetzessammlung Appenzell I. Rh. – April 2014
 9
 
 101.000
@@ -461,7 +463,7 @@ LdsgB vom 1. Mai 2011.
 (Inkrafttreten: 30. April 1995).
 3 Neue Fassung durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995).
 
-Gesetzessammlung Appenzell I. Rh. – April 2013
+Gesetzessammlung Appenzell I. Rh. – April 2014
 
 101.000
 
@@ -518,7 +520,7 @@ vorgesehenen Fällen.
 LdsgB vom 29. April 2007. Abgeändert (Abs. 3) durch LdsgB vom 28. April 2013.
 4 Abgeändert durch LdsgB vom 24. April 1949. Ergänzt durch LdsgB vom 24. April 1892. Neue Fassung durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995).
 
-Gesetzessammlung Appenzell I. Rh. – April 2013
+Gesetzessammlung Appenzell I. Rh. – April 2014
 11
 
 101.000
@@ -584,7 +586,7 @@ und 7 - 10) durch LdsgB vom 27. April 2003. Neue Fassung (Abs. 9) durch LdsgB vo
 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert durch LdsgB vom 29. April 2007. Abgeändert
 (Abs. 3) durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
 
-Gesetzessammlung Appenzell I. Rh. – April 2013
+Gesetzessammlung Appenzell I. Rh. – April 2014
 
 101.000
 
@@ -637,7 +639,7 @@ Zur gültigen Beschlussfassung ist die Anwesenheit von vier Mitgliedern erforder
 
 1 Abgeändert (Abs. 1) durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995).
 
-Gesetzessammlung Appenzell I. Rh. – April 2013
+Gesetzessammlung Appenzell I. Rh. – April 2014
 13
 
 101.000
@@ -696,7 +698,7 @@ mit Abs. 7 durch LdsgB vom 30. April 1995. Abgeändert (Abs. 1) durch LdsgB vom 
 Abgeändert (Abs. 3) durch LdsgB vom 24. April 2005. Eingefügt (Abs. 8) durch LdsgB vom 29. April
 2007. Abgeändert (Abs. 2, 3 und 7) durch LdsgB vom 29. April 2012.
 
-Gesetzessammlung Appenzell I. Rh. – April 2013
+Gesetzessammlung Appenzell I. Rh. – April 2014
 
 101.000
 
@@ -735,7 +737,7 @@ sind die Mitglieder der Standeskommission, der Gerichte, sowie berufsmässige Pa
 2001 (Ziff. 2). Abgeändert durch LdsgB vom 27. April 2003.
 3 Ergänzt durch LdsgB vom 24. April 1949.
 
-Gesetzessammlung Appenzell I. Rh. – April 2013
+Gesetzessammlung Appenzell I. Rh. – April 2014
 15
 
 101.000
@@ -791,7 +793,7 @@ können den Gerichten nicht angehören.
 5 Ergänzt durch LdsgB vom 29. April 1949. Neue Fassung (Abs. 2) durch LdsgB vom 24. April 1994
 (Inkrafttreten: 30. April 1995).
 
-Gesetzessammlung Appenzell I. Rh. – April 2013
+Gesetzessammlung Appenzell I. Rh. – April 2014
 
 101.000
 
@@ -843,7 +845,7 @@ als vollberechtigte und in allen Rechten und Pflichten stehende Kirchgenossen an
 Aufgehoben (Abs. 4, zweiter Teilsatz) durch LdsgB vom 27. April 2003. Abgeändert (Abs. 3) durch
 LdsgB vom 29. April 2007. Abgeändert (Abs. 6) durch LdsgB vom 27. April 2008.
 
-Gesetzessammlung Appenzell I. Rh. – April 2013
+Gesetzessammlung Appenzell I. Rh. – April 2014
 17
 
 101.000
@@ -893,7 +895,7 @@ gelten als aufgehoben, sofern sie am 1. Juli 1992 nicht darin enthalten waren.
 3 Abgeändert (Abs. 3) durch LdsgB vom 25. April 1993. Aufgehoben (Abs. 2 und 4) durch LdsgB vom
 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – April 2013
+Gesetzessammlung Appenzell I. Rh. – April 2014
 
 101.000
 
