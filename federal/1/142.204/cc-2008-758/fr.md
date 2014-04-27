@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Ordonnance du 22 octobre 2008 sur l'entrée et l'octroi de visas (OEV)"
 short: "OEV"
 lang: "fr"
-version: "2014-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20140301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20140301-fr-pdf-a.pdf"
+version: "2014-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20140428/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20140428-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’entrée et l’octroi de visas
 142.204
 
 (OEV)
-du 22 octobre 2008 (Etat le 1er mars 2014)
+du 22 octobre 2008 (Etat le 28 avril 2014)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)1,
@@ -159,9 +159,10 @@ Obligation de visa pour un séjour n’excédant pas 90 jours
 
 1 Les
 
-ressortissants des Etats énumérés à l’annexe I du Règlement (CE)
-no 539/200113 sont soumis à l’obligation de visa pour l’entrée en vue d’un séjour
-d’une durée n’excédant pas 90 jours.14
+ressortissants des Etats énumérés à l’annexe I du règlement (CE) no
+539/200113 sont soumis à l’obligation de visa pour l’entrée en vue d’un séjour d’une
+durée n’excédant pas 90 jours.14
+
 2 Sont libérées de l’obligation de visa, en dérogation à l’al. 1, les personnes ci-après:
 
 12
@@ -211,17 +212,16 @@ de l’UE ou de l’AELE conformément à l’accord du 15 octobre 1946 concerna
 (RO 2012 4891).
 R (CE) no 539/2001 du Conseil du 15 mars 2001 fixant la liste des pays tiers dont les
 ressortissants sont soumis à l’obligation de visa pour franchir les frontières extérieures
-des Etats membres et la liste de ceux dont les ressortissants sont exemptés de cette
-obligation, JO L 81 du 21.3.2001, p. 1; modifié en dernier lieu par le R (UE) no
-1289/2013, JO L 347 du 20.12.2013, p. 74.
-Nouvelle teneur selon le ch. I de l’O du 19 fév. 2014, en vigueur depuis le 1er mars 2014
-(RO 2014 491).
+des Etats membres et la liste de ceux dont les ressortissants sont exemptés de cette obligation, JO L 81 du 21.3.2001, p. 1; modifié en dernier lieu par le R (UE) no 259/2014,
+JO L 105 du 8.4.2014, p. 9.
+Nouvelle teneur selon le ch. I de l’O du 16 avril 2014, en vigueur depuis le 28 avril 2014
+(RO 2014 953).
 Accords énumérés à l’annexe 1.
 Cf. note de bas de page de l’art. 2, al. 1.
 D 94/795/JAI du Conseil du 30 nov. 1994 relative à une action commune adoptée par le
-Conseil sur la base de l’art. K.3 par. 2 point b) du traité sur l’Union européenne en ce qui
-concerne les facilités de déplacement des écoliers ressortissants de pays tiers résidant
-dans un Etat membre, JO L 327 du 19.12.1994, p. 1.
+Conseil sur la base de l’art. K.3 par. 2 point b) du traité sur l’UE en ce qui concerne les
+facilités de déplacement des écoliers ressortissants de pays tiers résidant dans un Etat
+membre, JO L 327 du 19.12.1994, p. 1.
 
 3
 
@@ -243,11 +243,8 @@ durée n’excédant pas 90 jours.
 4 En dérogation à l’al. 3, les séjours en vue de l’exercice d’une activité lucrative sont
 
 soumis aux règles suivantes:
-a.
-
-les ressortissants des Etats suivants sont soumis à l’obligation de visa dès le
-premier jour où ils exercent une activité lucrative: Albanie, Bosnie-Herzégovine, Macédoine, Monténégro, Serbie et Taïwan;
-
+a.21 les ressortissants des Etats suivants sont soumis à l’obligation de visa dès le
+premier jour où ils exercent une activité lucrative: Albanie, Bosnie-Herzégovine, Macédoine, Moldova, Monténégro, Serbie et Taïwan;
 b.
 
 les ressortissants des Etats et collectivités territoriales suivants sont soumis à
@@ -262,7 +259,7 @@ construction, le génie civil, le second œuvre, l’hôtellerie, la restauratio
 nettoyage industriel ou domestique, la surveillance, la sécurité ou l’industrie
 du sexe.
 
-Art. 521
+Art. 522
 
 Obligation de visa pour un séjour excédant 90 jours
 
@@ -279,12 +276,15 @@ Monaco, Nouvelle-Zélande, Saint-Marin et Singapour.
 19
 20
 21
+22
 
 4
 
 RS 0.142.37
 RS 0.142.30
 RS 0.142.40
+Nouvelle teneur selon le ch. I de l’O du 16 avril 2014, en vigueur depuis le 28 avril 2014
+(RO 2014 953).
 Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
 (RO 2012 4891).
 
@@ -294,16 +294,16 @@ Art. 6
 
 142.204
 
-Dispositions relatives au transit aéroportuaire22
+Dispositions relatives au transit aéroportuaire23
 
 1 Les passagers d’aéronefs qui sont titulaires d’un document de voyage valable sont
 
-libérés de l’obligation de visa:23
+libérés de l’obligation de visa:24
 a.
 
 s’ils ne quittent pas la zone de transit;
 
-b.24
+b.25
 
 …
 
@@ -324,23 +324,22 @@ Suisse.
 
 2 En dérogation à l’al. 1, sont soumis à l’obligation de visa conformément à l’art. 3,
 
-par. 1, et à l’annexe IV du code des visas CE25, les ressortissants des Etats suivants:
+par. 1, et à l’annexe IV du code des visas CE26, les ressortissants des Etats suivants:
 Afghanistan, Bangladesh, République démocratique du Congo, Erythrée, Ethiopie,
-Ghana, Irak, Iran, Nigéria, Pakistan, Somalie et Sri Lanka.26
+Ghana, Irak, Iran, Nigéria, Pakistan, Somalie et Sri Lanka.27
 2bis Si un grand nombre de ressortissants de certains pays entrent clandestinement en
 Suisse comme passagers d’aéronefs en transit, le Département fédéral de justice et
 police (DFJP) peut introduire une obligation de visa au sens de l’art. 3, al. 2, du code
-des visas CE.27
+des visas CE.28
 3 Conformément à l’art. 3, al. 5, et aux annexes IV et V du code des visas CE, les
 
-personnes suivantes sont exemptées de l’obligation de visa prévue aux al. 2 et 2bis:28
-a.29 les titulaires d’un titre de séjour valide, délivré par un Etat membre de l’UE
+personnes suivantes sont exemptées de l’obligation de visa prévue aux al. 2 et 2bis:29
+a.30 les titulaires d’un titre de séjour valide, délivré par un Etat membre de l’UE
 ou de l’AELE;
-b.30 les ressortissants d’un Etat qui n’est membre ni de l’UE ni de l’AELE,
+b.31 les ressortissants d’un Etat qui n’est membre ni de l’UE ni de l’AELE,
 titulaires d’un titre de séjour valide délivré par Andorre, le Canada, les EtatsUnis d’Amérique, le Japon ou Saint-Marin, conformément à la liste figurant
 à l’annexe V du code des visas CE;
 
-22
 23
 24
 25
@@ -349,6 +348,7 @@ titulaires d’un titre de séjour valide délivré par Andorre, le Canada, les 
 28
 29
 30
+31
 
 Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
 (RO 2012 4891).
@@ -373,15 +373,15 @@ Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 23
 
 Migration
 
-c.31 les ressortissants d’un Etat qui n’est membre ni de l’UE, ni de l’AELE,
+c.32 les ressortissants d’un Etat qui n’est membre ni de l’UE, ni de l’AELE,
 titulaires d’un visa valide pour un Etat de l’UE ou de l’AELE, ou pour le
 Canada, les Etats-Unis d’Amérique ou le Japon; si ces ressortissants effectuent leur voyage de retour après expiration dudit visa, la dérogation à
 l’obligation du visa n’est applicable que s’ils reviennent du pays qui a
 délivré le visa;
-d.32 les membres de la famille de ressortissants d’un pays membre de l’UE visés
+d.33 les membres de la famille de ressortissants d’un pays membre de l’UE visés
 à l’annexe I, art. 3, de l’Accord du 21 juin 1999 entre la Confédération
 suisse, d’une part, et la Communauté européenne et ses Etats membres,
-d’autre part, sur la libre circulation des personnes (Accord sur la libre circulation des personnes)33;
+d’autre part, sur la libre circulation des personnes (Accord sur la libre circulation des personnes)34;
 e.
 
 les titulaires d’un passeport diplomatique valide délivré par l’un des Etats
@@ -390,11 +390,11 @@ mentionnés à l’al. 2;
 f.
 
 les membres d’équipage des avions qui sont ressortissants d’un Etat partie à
-la Convention du 7 décembre 1944 relative à l’aviation civile internationale34.35
+la Convention du 7 décembre 1944 relative à l’aviation civile internationale35.36
 
 Section 3
 Déclaration de prise en charge, assurance médicale de voyage et
-autres garanties36
+autres garanties37
 Art. 7
 
 Déclaration de prise en charge
@@ -405,12 +405,11 @@ qu’il présente, comme preuve de l’existence de moyens financiers suffisants
 al. 2), une déclaration de prise en charge signée par une personne physique ou
 morale solvable qui a son domicile ou son siège en Suisse. Le consentement écrit du
 conjoint des personnes physiques mariées est requis. Les partenariats enregistrés
-sont également soumis à cette réglementation.37
+sont également soumis à cette réglementation.38
 2 Lorsqu’un étranger ne peut se prévaloir de l’Accord du 21 juin 1999 sur la libre
 
-circulation des personnes38, les organes de contrôle à la frontière peuvent exiger une
-déclaration de prise en charge.39
-31
+circulation des personnes39, les organes de contrôle à la frontière peuvent exiger une
+déclaration de prise en charge.40
 32
 33
 34
@@ -419,6 +418,7 @@ déclaration de prise en charge.39
 37
 38
 39
+40
 
 6
 
@@ -459,7 +459,7 @@ les personnes morales inscrites au registre du commerce.
 
 4 L’ODM tient à disposition les formulaires exigés en vertu de l’art. 14, al. 4, du
 
-code des visas CE40.41
+code des visas CE41.42
 Art. 8
 
 Etendue de la prise en charge
@@ -468,7 +468,7 @@ Etendue de la prise en charge
 
 collectivité ou de fournisseurs privés de prestations médicales pendant le séjour en
 Suisse de l’étranger, soit les frais de subsistance, frais de maladie et d’accident
-compris, ainsi que les frais de retour.42
+compris, ainsi que les frais de retour.43
 2 La déclaration de prise en charge est irrévocable.
 3 L’engagement commence à courir:
 
@@ -479,10 +479,10 @@ pour l’étranger soumis à l’obligation de visa: à la date de délivrance d
 b.
 
 pour l’étranger non soumis à l’obligation de visa: à la date d’entrée en
-Suisse.43
+Suisse.44
 
 3bis L’engagement prend fin lorsque l’étranger quitte la Suisse, mais au plus tard
-douze mois après qu’il y est entré.44
+douze mois après qu’il y est entré.45
 4 Le remboursement des frais non couverts nés pendant la durée de l’engagement
 
 peut être exigé pendant cinq ans.
@@ -501,11 +501,11 @@ charge.
 nant la déclaration de prise en charge aux autorités concernées notamment aux
 autorités compétentes en matière d’aide sociale.
 
-40
 41
 42
 43
 44
+45
 
 Cf. note de bas de page relative à l’art. 5, al. 1, let. a.
 Nouvelle teneur selon le ch. I de l’O du 12 mars 2010, en vigueur depuis le 5 avril 2010
@@ -520,7 +520,7 @@ Introduit par le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 
 7
 
 142.204
-Art. 1045
+Art. 1046
 
 Migration
 
@@ -528,7 +528,7 @@ Assurance médicale de voyage
 
 1 Le demandeur de visa doit prouver qu’il a souscrit une assurance médicale de
 
-voyage adéquate et valide au sens de l’art. 15 du code des visas CE46.
+voyage adéquate et valide au sens de l’art. 15 du code des visas CE47.
 2 Sont libérés de l’obligation de souscrire une assurance médicale de voyage:
 
 a.
@@ -541,7 +541,7 @@ b.
 les personnes déjà couvertes par une assurance médicale de voyage souscrite
 dans le cadre professionnel;
 
-c.47 les titulaires d’un passeport diplomatique.
+c.48 les titulaires d’un passeport diplomatique.
 3 L’étranger qui dépose sa demande de visa à une frontière extérieure Schengen peut
 
 être libéré de l’obligation de souscrire une assurance médicale de voyage:
@@ -552,7 +552,7 @@ frontalier; ou
 
 b.
 
-pour des raisons humanitaires.48
+pour des raisons humanitaires.49
 
 Art. 11
 
@@ -563,20 +563,20 @@ au moyen d’une garantie bancaire établie par une banque suisse ou d’autres 
 
 Section 4
 
-Octroi et révocation de visas49
+Octroi et révocation de visas50
 
-Art. 11a50
+Art. 11a51
 
 Catégories de visa
 
 On distingue les catégories de visa suivantes:
 
-45
 46
 47
 48
 49
 50
+51
 
 8
 
@@ -615,7 +615,7 @@ e.
 
 visa national pour un séjour excédant 90 jours (catégorie D).
 
-Art. 11b51
+Art. 11b52
 
 142.204
 
@@ -623,7 +623,7 @@ Recevabilité de la demande de visa
 
 1 La recevabilité de la demande de visa est régie par les art. 19 et 20 du code des
 
-visas CE52. Une demande de visa est recevable si:
+visas CE53. Une demande de visa est recevable si:
 a.
 
 les délais fixés pour déposer la demande ont été respectés;
@@ -646,14 +646,14 @@ sauvegarder des intérêts nationaux.
 
 Art. 12
 
-Conditions d’octroi ou de refus du visa53
+Conditions d’octroi ou de refus du visa54
 
 1 Un visa peut être délivré à tout étranger qui satisfait aux conditions d’entrée pré-
 
 vues à l’art. 2.
 2 Le visa est refusé lorsque:
 
-a.54 …
+a.55 …
 b.
 
 l’étranger fournit des données inexactes ou présente des justificatifs faux ou
@@ -664,20 +664,20 @@ c.
 il existe des doutes fondés quant à l’identité du requérant ou le but de son
 séjour;
 
-d.55 la durée de validité du document de voyage est inférieure à celle du séjour
+d.56 la durée de validité du document de voyage est inférieure à celle du séjour
 prévu, y compris le temps nécessaire au voyage de retour; demeure réservé
 le visa exceptionnel délivré au titre de l’art. 2, al. 4;
-e.56 dans le cadre de la procédure de consultation prévue à l’art. 22 du code des
-visas CE57, un Etat Schengen s’oppose à l’octroi du visa;
-f.58 un document de voyage est présenté qui n’est pas reconnu pour l’entrée dans
+e.57 dans le cadre de la procédure de consultation prévue à l’art. 22 du code des
+visas CE58, un Etat Schengen s’oppose à l’octroi du visa;
+f.59 un document de voyage est présenté qui n’est pas reconnu pour l’entrée dans
 tous les Etats de l’espace Schengen;
-51
 52
 53
 54
 55
 56
 57
+58
 
 Introduit par le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
 (RO 2012 4891).
@@ -697,19 +697,19 @@ Cf. note de bas de page de l’art. 3, al. 2.
 
 Migration
 
-g.59 le motif du séjour n’est pas fourni;
-h.60 le demandeur a déjà séjourné pendant 90 jours avec un visa Schengen ou un
+g.60 le motif du séjour n’est pas fourni;
+h.61 le demandeur a déjà séjourné pendant 90 jours avec un visa Schengen ou un
 visa à validité territoriale limitée, sur une période de 180 jours, dans un Etat
 Schengen;
-i.61 la preuve qu’une assurance médicale de voyage valide a été souscrite n’est
+i.62 la preuve qu’une assurance médicale de voyage valide a été souscrite n’est
 pas fournie.
-3 En cas de refus du visa, l’autorité compétente rend une décision.62
+3 En cas de refus du visa, l’autorité compétente rend une décision.63
 4 Dans les cas d’espèce visés à l’al. 2, let. e, f et h, le DFAE et l’ODM peuvent, dans
 
 les limites de leurs compétences respectives, délivrer un visa à validité territoriale
 limitée (art. 11a, let. c) pour un séjour en Suisse d’une durée de 90 jours au plus,
 pour des raisons humanitaires, pour sauvegarder des intérêts nationaux ou en vertu
-d’engagements internationaux.63
+d’engagements internationaux.64
 5 Le visa de transit aéroportuaire (art. 11a, let. a) peut être octroyé à l’étranger qui:
 
 a.
@@ -720,22 +720,21 @@ pays de destination finale;
 b.
 
 rend vraisemblable qu’il n’a pas l’intention d’entrer sur le territoire d’un Etat
-Schengen.64
+Schengen.65
 
 Art. 13
 
-Forme du visa65
+Forme du visa66
 
-1 …66
-2 L’art. 27 et l’annexe VII du code des visas CE67 fixent la manière de remplir la
+1 …67
+2 L’art. 27 et l’annexe VII du code des visas CE68 fixent la manière de remplir la
 
-vignette-visa.68
+vignette-visa.69
 3 L’ODM
 
 met à disposition les feuillets requis selon le Règlement (CE)
-n° 333/200269.
+n° 333/200270.
 
-58
 59
 60
 61
@@ -747,6 +746,7 @@ n° 333/200269.
 67
 68
 69
+70
 
 10
 
@@ -774,7 +774,7 @@ R (CE) no 333/2002 du Conseil du 18 fév. 2002 (JO L 53 du 23.2.2002, p. 4)
 
 Entrée et octroi de visas. O
 
-Art. 13a70
+Art. 13a71
 
 142.204
 
@@ -783,7 +783,7 @@ Durée de validité du visa
 1 La durée de validité du visa est fixée en fonction des besoins du requérant et de la
 
 validité de son document de voyage. Elle est régie par les art. 24 et 26, par. 2 et 3, du
-code des visas CE71, et s’élève à 180 jours72 au plus lorsque le visa est délivré pour
+code des visas CE72, et s’élève à 180 jours73 au plus lorsque le visa est délivré pour
 la première fois, sauf dans les cas particuliers dûment motivés.
 2 La durée de validité maximale du visa est de cinq ans.
 3 Un visa peut être octroyé pour une entrée, pour deux entrées ou pour entrées
@@ -792,7 +792,7 @@ multiples.
 4 La durée de validité du visa de transit aéroportuaire est égale au temps nécessaire
 
 pour effectuer le transit, mais à 180 jours au maximum.
-Art. 13b73
+Art. 13b74
 
 Prolongation du visa
 
@@ -806,12 +806,11 @@ Procédure d’octroi des visas
 
 La procédure d’octroi des visas et la détermination de la compétence pour établir le
 visa sont régies par:
-a.74 les art. 18 et 25 de la convention d’application de l’accord de Schengen entre
+a.75 les art. 18 et 25 de la convention d’application de l’accord de Schengen entre
 les gouvernements des Etats de l’Union économique Benelux, de la République fédérale d’Allemagne et de la République française relatif à la suppression graduelle des contrôles aux frontières communes, signée le
-19 juin 199075;
-b.76 les art. 4 à 36 du code des visas CE77;
-c.78 l’art. 5, al. 4, let. b, du code frontière Schengen79;
-70
+19 juin 199076;
+b.77 les art. 4 à 36 du code des visas CE78;
+c.79 l’art. 5, al. 4, let. b, du code frontière Schengen80;
 71
 72
 73
@@ -821,6 +820,7 @@ c.78 l’art. 5, al. 4, let. b, du code frontière Schengen79;
 77
 78
 79
+80
 
 Introduit par le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
 (RO 2012 4891).
@@ -846,16 +846,16 @@ Cf. note de bas de page relative à l’art. 2, al. 1.
 
 Migration
 
-d.80 …
-e.81 les art. 12 à 18 et 27 à 35 de la présente ordonnance.
-Art. 1582
+d.81 …
+e.82 les art. 12 à 18 et 27 à 35 de la présente ordonnance.
+Art. 1583
 
 Annulation et abrogation du visa
 
 1 Les
 
 autorités chargées de contrôler les conditions d’entrée annulent un visa
-conformément à l’art. 34, par. 1, du code des visas CE83 s’il apparaît ultérieurement
+conformément à l’art. 34, par. 1, du code des visas CE84 s’il apparaît ultérieurement
 que les conditions d’octroi (art. 12) n’étaient pas remplies lorsqu’il a été délivré.
 2 Elles abrogent le visa conformément à l’art. 34, par. 2, du code des visas CE lors-
 
@@ -867,7 +867,7 @@ code des visas CE).
 
 Schengen qui l’a délivré de l’annulation ou de l’abrogation (art. 34, par. 1 et 2, du
 code des visas CE).
-Art. 15a84
+Art. 15a85
 
 Délégation de tâches dans le cadre de la procédure de visa
 (art. 98b LEtr)
@@ -875,22 +875,22 @@ Délégation de tâches dans le cadre de la procédure de visa
 1 Le DFAE et l’ODM s’assurent que les tâches qui sont déléguées le sont unique-
 
 ment à des prestataires de services externes qui garantissent un niveau adéquat de
-protection des données.85
+protection des données.86
 2 Le
 
 DFAE conclut une convention avec les prestataires de services chargés
 d’effectuer certaines tâches dans le cadre de la procédure de visa, conformément à
-l’art. 43, par. 2, et à l’annexe X du code des visas CE86.
+l’art. 43, par. 2, et à l’annexe X du code des visas CE87.
 
 3 Il appartient au DFAE:
 
-80
 81
 82
 83
 84
 85
 86
+87
 
 12
 
@@ -956,14 +956,14 @@ Caractère contraignant du but du séjour
 
 L’étranger est tenu d’observer les indications relatives au but du séjour qui figurent
 dans son visa.
-Art. 1787
+Art. 1788
 
 Durée du séjour
 
 Le titulaire d’un visa Schengen peut séjourner jusqu’à 90 jours par période de
 180 jours dans un Etat Schengen, conformément à l’art. 5, par. 1 et 1a, du code
-frontières Schengen.88
-Art. 1889
+frontières Schengen.89
+Art. 1890
 
 Visa de retour
 
@@ -971,9 +971,9 @@ L’ODM et, sur ses directives, les autorités cantonales compétentes en matiè
 d’étrangers peuvent octroyer un visa de retour à l’étranger dont les conditions de
 résidence en Suisse ne sont pas réglées par une autorisation de séjour ou d’établissement:
 
-87
 88
 89
+90
 
 a.
 
@@ -987,7 +987,7 @@ si son séjour a été autorisé dans le cadre de la procédure d’autorisation
 c.
 
 si les conditions visées à l’art. 4 de l’ordonnance du 20 janvier 2010 sur
-l’établissement de documents de voyage pour étrangers90 sont remplies.
+l’établissement de documents de voyage pour étrangers91 sont remplies.
 Nouvelle teneur selon le ch. I de l’O du 14 août 2013, en vigueur depuis le 18 oct. 2013
 (RO 2013 2733).
 Cf. note de bas de page relative à l’art. 2, al. 1.
@@ -1000,7 +1000,7 @@ Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1
 
 Migration
 
-Art. 1991
+Art. 1992
 
 Section 5
 
@@ -1010,7 +1010,7 @@ Art. 20
 
 Franchissement de la frontière
 
-L’entrée en Suisse et la sortie de Suisse sont régies par le code frontières Schengen92.93 Sont réservées les dispositions de la loi du 18 mars 2005 sur les douanes94
+L’entrée en Suisse et la sortie de Suisse sont régies par le code frontières Schengen93.94 Sont réservées les dispositions de la loi du 18 mars 2005 sur les douanes95
 et les dispositions d’exécution y relatives.
 Art. 21
 
@@ -1023,7 +1023,7 @@ Suisse.
 2 Les contrôles d’identité aux frontières extérieures Schengen lors de l’entrée et la
 
 sortie de Suisse par les voies terrestre et aérienne sont régis par l’annexe VI, ch. 1 et
-2, du code frontières Schengen95.96
+2, du code frontières Schengen96.97
 3 L’entrée
 
 par un aérodrome, qui n’est pas désigné comme frontière extérieure
@@ -1033,44 +1033,43 @@ Art. 22
 
 Réintroduction des contrôles aux frontières intérieures
 
-1 Lorsque les conditions prévues à l’art. 23, al. 1, du code frontières Schengen97 sont
+1 Lorsque les conditions prévues à l’art. 23, al. 1, du code frontières Schengen98 sont
 
 remplies, le Conseil fédéral décide de la réintroduction des contrôles aux frontières
-intérieures.98
+intérieures.99
 2 En cas d’urgence, le DFJP ordonne les mesures immédiates nécessaires en vue de
 
-réintroduire les contrôles aux frontières. Il en informe aussitôt le Conseil fédéral.99
+réintroduire les contrôles aux frontières. Il en informe aussitôt le Conseil fédéral.100
 3 Les contrôles aux frontières intérieures sont exécutés par le Corps des gardes-
 
 frontière en accord avec les cantons frontaliers.
 
-90
 91
 92
 93
 94
-95
-96
-97
-98
-99
-
-14
 
 RS 143.5
 Abrogé par le ch. I de l’O du 14 sept. 2012, avec effet au 1er oct. 2012 (RO 2012 4891).
 Cf. note de bas de page relative à l’art. 2 al. 1.
 Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5763).
+95
 RS 631.0
+96
 Cf. note de bas de page relative à l’art. 2 al. 1.
+97
 Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5763).
+98
 Cf. note de bas de page relative à l’art. 2 al. 1.
+99
 Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5763).
-Nouvelle teneur selon le ch. I de l’O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+100 Nouvelle teneur selon le ch. I de l’O du 12 mars 2010, en vigueur depuis le 5 avril 2010
 (RO 2010 1205).
+
+14
 
 Entrée et octroi de visas. O
 
@@ -1087,14 +1086,14 @@ intérieures.
 
 dans le cadre de ses tâches ordinaires, soit en application des accords conclus entre
 le Département fédéral des finances et les cantons (art. 9, al. 2, LEtr et art. 97 de la
-loi du 18 mars 2005 sur les douanes100).
+loi du 18 mars 2005 sur les douanes101).
 3 L’ODM peut habiliter les organes de contrôle à la frontière à établir et à notifier la
 
 décision de refus d’entrée visée à l’art. 65, al. 2, LEtr.
 4 Les cantons peuvent habiliter le Corps des gardes-frontière à établir et à notifier la
 
-décision de renvoi visée à l’art. 64, al. 1, let. a et b, LEtr.101
-Art. 24102
+décision de renvoi visée à l’art. 64, al. 1, let. a et b, LEtr.102
+Art. 24103
 
 Section 6
 Devoir de diligence et de prise en charge incombant aux entreprises
@@ -1138,13 +1137,13 @@ la collaboration de l’ODM à la formation et au perfectionnement professionnel
 prévenir l’entrée de personnes dépourvues des documents de voyage et du
 visa nécessaires;
 
-100
 101
+102
 
 RS 631.0
 Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
 (RO 2012 4891).
-102 Abrogé par le ch. I de l’O du 14 sept. 2012, avec effet au 1er oct. 2012 (RO 2012 4891).
+103 Abrogé par le ch. I de l’O du 14 sept. 2012, avec effet au 1er oct. 2012 (RO 2012 4891).
 
 15
 
@@ -1227,13 +1226,13 @@ Représentations suisses à l’étranger
 1 Les représentations à l’étranger peuvent, sous réserve des dispositions de l’al. 2 et
 
 de l’art. 30, délivrer un visa pour un séjour non soumis à autorisation, de 90 jours au
-plus.103
+plus.104
 2 Afin de coordonner la pratique dans la procédure d’octroi des visas et, en particu-
 
 lier, de préserver la sécurité et l’ordre publics et de sauvegarder la sûreté intérieure
 et extérieure de la Suisse, l’ODM peut édicter des directives fixant quelles demandes
-de visa les représentations suisses à l’étranger doivent soumettre aux autorités compétentes pour décision.104
-Art. 29105
+de visa les représentations suisses à l’étranger doivent soumettre aux autorités compétentes pour décision.105
+Art. 29106
 
 Autorités chargées de contrôler les conditions d’entrée
 
@@ -1242,7 +1241,7 @@ Autorités chargées de contrôler les conditions d’entrée
 peuvent délivrer, à la frontière extérieure Schengen, un visa à un étranger:
 a.
 
-s’il remplit les conditions d’entrée visées à l’art. 5, par. 1, let. a, c à e, du code frontières Schengen106;
+s’il remplit les conditions d’entrée visées à l’art. 5, par. 1, let. a, c à e, du code frontières Schengen107;
 
 b.
 
@@ -1263,7 +1262,7 @@ frontières extérieures Schengen, un visa aux fins de transit aux marins en tra
 en ont besoin et qui remplissent les conditions visées à l’al. 1. Avant de leur délivrer
 le visa, ces autorités s’assurent que les informations nécessaires concernant les
 marins ont été échangées au moyen du formulaire type figurant dans la seconde
-partie de l’annexe IX du code des visas CE107.
+partie de l’annexe IX du code des visas CE108.
 4 Les autorités chargées de contrôler les conditions d’entrée peuvent exiger des
 
 documents propres à justifier de l’existence de motifs d’entrée imprévisibles et
@@ -1271,11 +1270,11 @@ impérieux.
 5 En cas de refus du visa, l’autorité chargée de contrôler les conditions d’entrée rend
 une décision.
 
-103
 104
 105
 106
 107
+108
 
 Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
 (RO 2012 4891).
@@ -1310,9 +1309,9 @@ c.
 
 les personnes qui jouissent de privilèges, d’immunités et de facilités en vertu
 du droit international ou conformément à l’art. 2, al. 2, de la loi du 22 juin
-2007 sur l’Etat hôte108.
+2007 sur l’Etat hôte109.
 
-Art. 31109
+Art. 31110
 
 Surveillance
 
@@ -1347,20 +1346,20 @@ d.
 
 les autorités cantonales compétentes en matière d’étrangers;
 
-e.110 le Service de renseignement de la Confédération.
+e.111 le Service de renseignement de la Confédération.
 2 Lorsqu’un Etat lié par l’un des accords d’association à Schengen demande une
 
-consultation (art. 22 du code des visas CE111), la représentation à l’étranger compétente envoie la demande de visa à l’ODM. Celui-ci la transmet à l’autorité étrangère
-compétente. La procédure est régie par l’art. 22 du code des visas CE.112
+consultation (art. 22 du code des visas CE112), la représentation à l’étranger compétente envoie la demande de visa à l’ODM. Celui-ci la transmet à l’autorité étrangère
+compétente. La procédure est régie par l’art. 22 du code des visas CE.113
 3 Dans les cas prévus aux art. 31 et 34 du code des visas CE, l’ODM informe les
 
-autres Etats Schengen.113
-108
+autres Etats Schengen.114
 109
 110
 111
 112
 113
+114
 
 18
 
@@ -1385,20 +1384,20 @@ Représentation dans le cadre de la procédure d’octroi du visa
 1 La représentation dans le cadre de la procédure d’octroi des visas entre les repré-
 
 sentations à l’étranger des parties contractantes de l’accord d’association à Schengen
-est régie par les art. 5, al. 4, et 8 du code des visas CE114. Sont réservés les accords
-bilatéraux particuliers.115
+est régie par les art. 5, al. 4, et 8 du code des visas CE115. Sont réservés les accords
+bilatéraux particuliers.116
 2 Le DFAE peut, en accord avec le DFJP, conclure avec les Etats-Schengen des
 
 accords portant sur la représentation réciproque dans le cadre de la procédure
 d’octroi de visas. Il tient compte des obligations découlant du droit international
-ainsi que de l’ensemble des relations que la Suisse entretient avec les Etats concernés.116
-Art. 34117
+ainsi que de l’ensemble des relations que la Suisse entretient avec les Etats concernés.117
+Art. 34118
 
 Coopération consulaire sur place
 
 Dans le cadre de la procédure d’octroi des visas, la coopération consulaire entre les
 représentations à l’étranger des Etats Schengen est régie par l’art. 48 du code des
-visas CE118.
+visas CE119.
 Art. 35
 
 Coopération entre les autorités suisses compétentes
@@ -1424,17 +1423,17 @@ les données biométriques des participants enregistrées dans le passeport
 biométrique ou sur une carte de participant sont comparées aux caractéristiques biométriques du voyageur lors de l’entrée en Suisse et de la sortie de
 Suisse;
 
-114
 115
+116
 
 Cf. note de bas de page relative à l’art. 5, al. 1, let. a.
 Nouvelle teneur selon le ch. I de l’O du 12 mars 2010, en vigueur depuis le 5 avril 2010
 (RO 2010 1205).
-116 Nouvelle teneur selon le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1er déc. 2009
+117 Nouvelle teneur selon le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1er déc. 2009
 (RO 2009 5097).
-117 Nouvelle teneur selon le ch. I de l’O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+118 Nouvelle teneur selon le ch. I de l’O du 12 mars 2010, en vigueur depuis le 5 avril 2010
 (RO 2010 1205).
-118 Cf. note de bas de page relative à l’art. 5, al. 1, let. a.
+119 Cf. note de bas de page relative à l’art. 5, al. 1, let. a.
 
 19
 
@@ -1445,9 +1444,9 @@ Migration
 
 les données personnelles des participants sont contrôlées au moyen du système de recherches informatisées de police (RIPOL) visé à l’art. 1, de
 l’ordonnance du 15 octobre 2008 sur le système de recherches informatisées
-de police119 et du Système d’Information Schengen (SIS) conformément à
+de police120 et du Système d’Information Schengen (SIS) conformément à
 l’ordonnance du 7 mai 2008 sur la partie nationale du Système d’information
-Schengen (N-SIS) et sur le bureau SIRENE120.
+Schengen (N-SIS) et sur le bureau SIRENE121.
 
 3 Si la personne concernée fait l’objet d’un signalement dans le RIPOL ou le SIS,
 
@@ -1459,8 +1458,8 @@ Participation au contrôle automatisé à la frontière
 
 1 Peuvent seules prendre part au contrôle automatisé à la frontière les personnes qui:
 
-a.121 ont la nationalité suisse ou peuvent se prévaloir des dispositions de l’Accord
-du 21 juin 1999 sur la libre circulation des personnes122;
+a.122 ont la nationalité suisse ou peuvent se prévaloir des dispositions de l’Accord
+du 21 juin 1999 sur la libre circulation des personnes123;
 b.
 
 sont majeures;
@@ -1495,9 +1494,9 @@ une carte de participant au contrôle automatisé à la frontière.
 
 autorités compétentes en matière de contrôle peuvent relever les données biométriques suivantes:
 
-119
 120
 121
+122
 
 a.
 
@@ -1511,7 +1510,7 @@ RS 361.0
 RS 362.0
 Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
 (RO 2012 4891).
-122 RS 0.142.112.681
+123 RS 0.142.112.681
 
 20
 
@@ -1639,7 +1638,7 @@ protection des données applicable à l’aéroport.
 2 Si les dispositions cantonales de protection des données n’assurent pas un niveau
 
 de protection adéquat, la loi fédérale du 19 juin 1992 sur la protection des données
-(LPD)123 est applicable.
+(LPD)124 est applicable.
 3 Si une personne concernée veut faire valoir des droits, elle doit justifier de son
 
 identité et présenter une demande écrite à l’autorité responsable du contrôle à la
@@ -1655,16 +1654,16 @@ l’aéroport.
 2 Si les dispositions cantonales de protection des données n’assurent pas un niveau
 
 de protection adéquat, la sécurité des données est régie par l’ordonnance du 14 juin
-1993 relative à la loi fédérale sur la protection des données124, la section consacrée à
+1993 relative à la loi fédérale sur la protection des données125, la section consacrée à
 la sécurité informatique de l’ordonnance du 26 septembre 2003 sur l’informatique et
-la télécommunication dans l’administration fédérale125, ainsi que par les recommandations de l’Unité de stratégie informatique de la Confédération.
+la télécommunication dans l’administration fédérale126, ainsi que par les recommandations de l’Unité de stratégie informatique de la Confédération.
 3 Les autorités compétentes prennent, dans leurs domaines respectifs, les mesures
 
 organisationnelles et techniques propres à assurer la sécurité des données personnelles.
 
-123
 124
 125
+126
 
 22
 
@@ -1687,7 +1686,7 @@ données contenues dans le système d’information est régi par la loi cantona
 protection des données applicable à l’aéroport.
 2 Si les dispositions cantonales de protection des données n’assurent pas un niveau
 
-de protection adéquat, la LPD126 est applicable.
+de protection adéquat, la LPD127 est applicable.
 3 Les données doivent être traitées de manière à exclure toute identification de la
 
 personne concernée.
@@ -1750,7 +1749,7 @@ graphie faciale et enregistre les données biométriques recueillies.
 
 vol. Lorsqu’elles ne peuvent être tirées de ces documents, on se référera aux déclarations de la personne concernée.
 
-126
+127
 
 RS 235.1
 
@@ -1851,7 +1850,7 @@ analyse
 Les art. 41, al. 3 et 42 à 44 s’appliquent par analogie aux droits des personnes
 concernées, à la sécurité des données, aux statistiques et à l’analyse des données.
 
-Section 10a127
+Section 10a128
 Art. 53a
 
 Conseillers en matière de documents
@@ -1869,11 +1868,11 @@ conseillers en matière de documents sont autorisés à mener sur le territoire 
 Etat, la manière dont ils doivent s’annoncer et le statut qu’ils occupent.
 Art. 53b
 
-Collaboration128
+Collaboration129
 
 L’ODM, les autorités responsables du contrôle à la frontière qui détachent des
 conseillers en matière de documents et la Direction consulaire du DFAE (DC) se
-mettent d’accord sur les modalités de la collaboration, notamment:129
+mettent d’accord sur les modalités de la collaboration, notamment:130
 a.
 
 les modalités du détachement de conseillers suisses en matière de documents;
@@ -1888,19 +1887,19 @@ c.
 les modalités du recours aux services de conseillers étrangers en matière de
 documents en Suisse.
 
-127
+128
 
 Introduite par le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5763).
-128 Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
-(RO 2012 4891).
 129 Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
+(RO 2012 4891).
+130 Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
 (RO 2012 4891).
 
 25
 
 142.204
-Art. 53c130
+Art. 53c131
 
 Migration
 
@@ -1934,7 +1933,7 @@ la réglementation relative à la formation mutuelle sur un lieu d’engagement.
 
 de documents ressortit aux autorités responsables du contrôle à la frontière qui
 détachent ces conseillers.
-Art. 53d131
+Art. 53d132
 
 Recours à des conseillers étrangers en matière de documents
 en Suisse
@@ -1966,11 +1965,11 @@ la réglementation relative à la formation mutuelle sur un lieu d’engagement.
 en matière de documents détachés en Suisse ressortit aux autorités responsables du
 contrôle à la frontière au lieu d’engagement.
 
-130
+131
 
 Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
 (RO 2012 4891).
-131 Introduit par le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
+132 Introduit par le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
 (RO 2012 4891).
 
 26
@@ -1987,14 +1986,14 @@ Art. 54
 1 Les décisions visées aux art. 12, al. 3, 15, al. 1 et 2, ainsi que 29, al. 5, sont rendues
 
 au nom de l’ODM (art. 27) ou du DFAE (art. 30) au moyen du formulaire type
-figurant à l’annexe VI du code des visas CE132.133
+figurant à l’annexe VI du code des visas CE133.134
 2 Lorsque l’entrée en Suisse est refusée à l’aéroport dans le cadre de l’examen des
 
 conditions d’entrée, l’ODM rend une décision susceptible de recours conformément
 à l’art. 65, al. 2, LEtr.
 3 Les voies de droit cantonales sont ouvertes en cas de décision prononcée en vertu
 
-de l’art. 13b par une autorité cantonale compétente en matière d’étrangers.134
+de l’art. 13b par une autorité cantonale compétente en matière d’étrangers.135
 
 Section 12
 
@@ -2004,12 +2003,12 @@ Art. 55
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 24 octobre 2007 sur la procédure d’entrée et de visa135 est abrogée.
+L’ordonnance du 24 octobre 2007 sur la procédure d’entrée et de visa136 est abrogée.
 Art. 56
 
 Modification du droit en vigueur
 
-…136
+…137
 Art. 57
 
 Disposition transitoire
@@ -2022,16 +2021,16 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 12 décembre 2008.
 
-132
 133
+134
 
 Cf. note de bas de page de l’art. 3, al. 2.
 Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
 (RO 2012 4891).
-134 Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
+135 Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
 (RO 2012 4891).
-135 [RO 2007 5537 6657 annexe ch. 3]
-136 La mod. peut être consultée au RO 2008 5441.
+136 [RO 2007 5537 6657 annexe ch. 3]
+137 La mod. peut être consultée au RO 2008 5441.
 
 27
 
@@ -2045,11 +2044,11 @@ Annexe 1
 Accords d’association à Schengen
 Les accords d’association à Schengen comprennent les accords suivants:
 
-137
 138
 139
 140
 141
+142
 
 28
 
@@ -2057,13 +2056,13 @@ a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération
 suisse à la mise en œuvre, à l’application et au développement de l’acquis de
-Schengen (AAS)137;
+Schengen (AAS)138;
 
 b.
 
 Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil
 de l’Union européenne et la Confédération suisse concernant les Comités qui
-assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs138;
+assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs139;
 
 c.
 
@@ -2071,19 +2070,19 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège139;
+d’asile introduite en Suisse, en Islande ou en Norvège140;
 
 d.
 
 Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties
-de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne140;
+de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne141;
 
 e.
 
 Protocole du 28 février 2008 entre l’Union européenne, la Communauté européenne, la Confédération suisse et la Principauté de Liechtenstein sur
 l’adhésion de la Principauté de Liechtenstein à l’accord entre l’Union européenne, la Communauté européenne et la Confédération suisse sur
 l’association de la Confédération suisse à la mise en œuvre, à l’application et
-au développement de l’acquis de Schengen141.
+au développement de l’acquis de Schengen142.
 
 RS 0.362.31
 RS 0.362.1
