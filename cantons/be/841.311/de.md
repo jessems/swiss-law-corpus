@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "841.311"
 title: "Einführungsverordnung zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/103580/de"
+version: "2014-04-28"
+source: "https://www.lexfind.ch/tolv/103584/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19943"
 format: "pdf"
 ---
@@ -336,7 +336,7 @@ werden, wenn ein neuer Bedarf besteht oder der Bedarf sich ändert, spätestens 
 Ausstellung eines früheren Bedarfsnachweises.
 4 Lebt die versicherte Person in einer an ein Heim angegliederten Wohnung und erbringt das Heim die
 
-Leistungen, wird keine Wegpauschale nach Absatz 1 vergütet.
+Leistungen, wird keine Wegpauschale nach Absatz 2 [Fassung vom 26. 3. 2014] vergütet.
 5 Erbringt eine Organisation in einem Einsatz hauswirtschaftliche und sozialbetreuerische Leistungen,
 
 wird nur eine Wegpauschale vergütet.
@@ -920,3 +920,6 @@ noch nicht vor.]
 12.3.2014 EV
 BAG 14–35, in Kraft am 1. 4. 2014 [Die Genehmigung durch das zuständige eidgenössische Departement liegt
 noch nicht vor.]
+
+26.3.2014 EV
+BAG 14–36, in Kraft am 28. 4. 2014
