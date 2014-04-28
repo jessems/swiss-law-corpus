@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "453.11"
 title: "Verordnung über die kantonale Einwohnerdatenplattform"
 lang: "de"
-version: "2013-11-01"
-source: "https://www.lexfind.ch/tolv/81331/de"
+version: "2014-04-29"
+source: "https://www.lexfind.ch/tolv/81339/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16481"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über die kantonale Einwohnerdatenplattform
-vom 8. Oktober 2013 (Stand 1. November 2013)
+vom 8. Oktober 2013 (Stand 29. April 2014)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -26,15 +26,13 @@ Art. 1
 
 Betrieb
 
+Der Dienst für Informatikplanung führt die kantonale Einwohnerdatenplattform3.
 1
 
-Der Dienst für Informatikplanung führt die kantonale Einwohnerdatenplattform3.
 Art. 2
 
 Ermächtigte öffentliche Organe
 a) Bezeichnung
-
-1
 
 Ermächtigte öffentliche Organe nach Art. 16 Abs. 1 Bst. b des Gesetzes über Niederlassung und Aufenthalt vom 29. Januar 20134 sind:
 1. Regionale Arbeitsvermittlungszentren (RAV);
@@ -43,13 +41,13 @@ Ermächtigte öffentliche Organe nach Art. 16 Abs. 1 Bst. b des Gesetzes über N
 4. Fachstelle für Statistik;
 5. Amt für Bürgerrecht und Zivilstand;
 6. Amt für Soziales;
+6bis.*Konkursamt;
 7. Hauptabteilung Handelsregister im Amt für Handelsregister und Notariate;
 8. Amtsnotariate;
 9. Sozialversicherungsanstalt;
 10. Abteilung für Stipendien und Studiendarlehen im Generalsekretariat des Bildungsdepartementes;
-11. Amt für Mittelschulen;
-12. Amt für Sport;
-13. Amt für Berufsbildung;
+1
+
 1
 2
 3
@@ -63,6 +61,9 @@ sGS 453.1.
 nGS 2013-016
 
 453.11
+11. Amt für Mittelschulen;
+12. Amt für Sport;
+13. Amt für Berufsbildung;
 14. Amt für Hochschulen;
 15. Schulpsychologischer Dienst;
 16. Dienst für Informatikplanung;
@@ -81,26 +82,27 @@ nGS 2013-016
 29. regionale Zivilstandsämter;
 30. Schlichtungsstellen für Miet- und Pachtverhältnisse;
 31. regionale Kindes- und Erwachsenenschutzbehörden;
-32. Einwohnerämter.
+32. Einwohnerämter;
+33.* Dienst für politische Rechte.
 Art. 3
 
 b) Festlegung des Umfangs der Zugriffsberechtigung
 
-1
-
 Der Dienst für Informatikplanung legt nach Anhörung der kantonalen Fachstelle
 für Datenschutz fest, auf welche Daten die einzelnen öffentlichen Organe Zugriff
 haben.
-2
+1
 
 Bei Uneinigkeit zwischen dem Dienst für Informatikplanung und dem öffentlichen Organ entscheidet das Sicherheits- und Justizdepartement nach Anhörung
 der kantonalen Fachstelle für Datenschutz.
+2
+
 Art. 4
-1
 
 c) Liste über den Umfang der Zugriffsberechtigung
 
 Der Dienst für Informatikplanung führt die Liste nach Art. 16 Abs. 2 des Gesetzes über Niederlassung und Aufenthalt vom 29. Januar 20135.
+1
 
 5
 
@@ -144,27 +146,53 @@ Dieser Erlass wird ab 1. November 2013 angewendet.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 2, Abs. 1, 6bis.
+Art. 2, Abs. 1, 33.
 
 Änderungstyp
 Grunderlass
+eingefügt
+eingefügt
 
 nGS-Fundstelle
 2013-016
+2014-045
+2014-045
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 08.10.2013
+29.04.2014
+29.04.2014
+
+Vollzugsbeginn
 08.10.2013
+29.04.2014
+29.04.2014
+
+Änderungstyp
+Grunderlass
+eingefügt
+eingefügt
+
+nGS-Fundstelle
+2013-016
+2014-045
+2014-045
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
 08.10.2013
-08.10.2013
-Erlass
+29.04.2014
+29.04.2014
 
 4
 
-Änderungstyp
-Grunderlass
+Vollzugsbeginn
+08.10.2013
+29.04.2014
+29.04.2014
 
-nGS-Fundstelle
-2013-016
+Bestimmung
+Erlass
+Art. 2, Abs. 1, 6bis.
+Art. 2, Abs. 1, 33.
