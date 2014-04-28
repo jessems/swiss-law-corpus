@@ -4,8 +4,8 @@ sr: "0.353.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/303"
 title: "Convenzione internazionale del 9 dicembre 1999 per la repressione del finanziamento del terrorismo (con all.)"
 lang: "it"
-version: "2013-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20130426/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20130426-it-pdf-a.pdf"
+version: "2014-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20140429/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20140429-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 12 marzo 20032
 Strumento di ratifica depositato dalla Svizzera il 23 settembre 2003
 Entrata in vigore per la Svizzera il 23 ottobre 2003
 
-(Stato 26 aprile 2013)
+(Stato 29 aprile 2014)
 
 Preambolo
 Gli Stati Parte della presente Convenzione,
@@ -94,7 +94,7 @@ mezzo di trasporto di tipo permanente o temporaneo, utilizzato o occupato dai
 rappresentanti di uno Stato, da membri del governo, del parlamento o della magistratura o dagli agenti o dal personale di uno Stato o di qualsiasi altra autorità o ente
 2
 
-Repressione del finanziamento del terrorismo
+Repressione del finanziamento del terrorismo. Conv. internazionale
 
 0.353.22
 
@@ -207,7 +207,7 @@ analoghi.
 
 4
 
-Repressione del finanziamento del terrorismo
+Repressione del finanziamento del terrorismo. Conv. internazionale
 
 0.353.22
 
@@ -327,7 +327,7 @@ al paragrafo 3 del presente articolo.
 di ogni Stato Parte che ha stabilito la sua competenza in conformità al comma c) del
 6
 
-Repressione del finanziamento del terrorismo
+Repressione del finanziamento del terrorismo. Conv. internazionale
 
 0.353.22
 
@@ -409,7 +409,7 @@ un reato ispirato da moventi politici.
 
 8
 
-Repressione del finanziamento del terrorismo
+Repressione del finanziamento del terrorismo. Conv. internazionale
 
 0.353.22
 
@@ -509,7 +509,7 @@ penale o civile per violazione delle regole di riservatezza, se esse riferiscono
 iv) di esigere dalle istituzioni finanziarie che esse conservino, per almeno
 cinque anni, tutti gli elementi necessari che si riferiscano alle operazioni interne ed internazionali.
 
-Repressione del finanziamento del terrorismo
+Repressione del finanziamento del terrorismo. Conv. internazionale
 
 0.353.22
 
@@ -608,7 +608,7 @@ tali disposizioni nei confronti dello Stato Parte che abbia formulato tale riser
 notifica a tal fine al Segretario generale dell’Organizzazione delle Nazioni Unite.
 12
 
-Repressione del finanziamento del terrorismo
+Repressione del finanziamento del terrorismo. Conv. internazionale
 
 0.353.22
 
@@ -723,9 +723,9 @@ RS 0.353.21
 
 0.353.22
 
-Repressione del finanziamento del terrorismo
+Repressione del finanziamento del terrorismo. Conv. internazionale
 
-Campo d’applicazione il 26 aprile 201313
+Campo d’applicazione il 29 aprile 201413
 Stati partecipanti
 
 Ratifica
@@ -925,8 +925,8 @@ Entrata in vigore
 2006
 2006
 
-RU 2004 2535, 2005 2333, 2006 783 3263, 2007 1391, 2008 2169, 2009 5665, 2011 4611
-e 2013 1323.
+RU 2004 2535, 2005 2333, 2006 783 3263, 2007 1391, 2008 2169, 2009 5665, 2011
+4611, 2013 1323 e 2014 1017.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -946,6 +946,7 @@ Colombia*
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
+Corea (Nord)*
 Corea (Sud)
 Costa Rica
 Côte d’Ivoire
@@ -972,7 +973,7 @@ Giamaica
 Giappone* **
 Gibuti
 Giordania*
-Grecia
+Grecia**
 Grenada
 Guatemala*
 Guinea
@@ -990,6 +991,7 @@ Iraq
 25 settembre
 20 aprile
 28 ottobre
+25 luglio
 17 febbraio
 24 gennaio
 13 marzo
@@ -1038,6 +1040,7 @@ Entrata in vigore
 2003
 2007
 2005
+2013
 2004
 2003
 2002 A
@@ -1082,6 +1085,7 @@ Entrata in vigore
 25 ottobre
 20 maggio
 27 novembre
+24 agosto
 18 marzo
 23 febbraio
 12 aprile
@@ -1126,6 +1130,7 @@ Entrata in vigore
 2003
 2007
 2005
+2013
 2004
 2003
 2002
@@ -1167,7 +1172,7 @@ Entrata in vigore
 
 0.353.22
 
-Repressione del finanziamento del terrorismo
+Repressione del finanziamento del terrorismo. Conv. internazionale
 
 Stati partecipanti
 
@@ -1184,6 +1189,7 @@ Kazakstan*
 Kenya
 Kirghizistan
 Kiribati
+Kuwait*
 Laos
 Lesotho
 Lettonia* **
@@ -1228,6 +1234,7 @@ Niue
 27 giugno
 2 ottobre
 15 settembre
+11 luglio
 29 settembre
 12 novembre
 14 novembre
@@ -1274,6 +1281,7 @@ Entrata in vigore
 2003
 2003 A
 2005
+2013 A
 2008 A
 2001
 2002
@@ -1318,6 +1326,7 @@ Entrata in vigore
 27 luglio
 1° novembre
 15 ottobre
+10 agosto
 29 ottobre
 10 aprile
 14 dicembre
@@ -1362,6 +1371,7 @@ Entrata in vigore
 2003
 2003
 2005
+2013
 2008
 2002
 2002
@@ -1448,8 +1458,9 @@ Serbia
 Sierra Leone
 Singapore*
 Siria*
-Slovacchia* **a
+Slovacchia* **
 Slovenia
+Spagna* **
 
 15 luglio
 4 novembre
@@ -1515,6 +1526,7 @@ Slovenia
 24 aprile
 13 settembre
 23 settembre
+9 aprile
 
 2010
 2010
@@ -1552,6 +1564,7 @@ Slovenia
 2005 A
 2002
 2004
+2002
 
 22 marzo
 22 marzo
@@ -1589,6 +1602,7 @@ Slovenia
 24 maggio
 13 ottobre
 23 ottobre
+9 maggio
 
 2010
 2010
@@ -1626,6 +1640,7 @@ Slovenia
 2005
 2002
 2004
+2002
 
 18
 
@@ -1633,20 +1648,20 @@ Entrata in vigore
 
 0.353.22
 
-Repressione del finanziamento del terrorismo
+Repressione del finanziamento del terrorismo. Conv. internazionale
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
-Spagna* **
 Sri Lanka
 Stati Uniti* **
 Sudafrica
 Sudan
+Suriname*
 Svezia**
-Svizzera
+Svizzera**
 Swaziland
 Tagikistan
 Tanzania
@@ -1668,11 +1683,11 @@ Vietnam*
 Yemen*
 Zimbabwe*
 
-9 aprile
 8 settembre
 26 giugno
 1° maggio
 5 maggio
+19 luglio
 6 giugno
 23 settembre
 4 aprile
@@ -1698,11 +1713,11 @@ Zimbabwe*
 
 Entrata in vigore
 
-2002
 2000
 2002
 2003
 2003
+2013 A
 2002
 2003
 2003 A
@@ -1726,11 +1741,11 @@ Entrata in vigore
 2010 A
 2013 A
 
-9 maggio
 10 aprile
 26 luglio
 31 maggio
 4 giugno
+18 agosto
 6 luglio
 23 ottobre
 4 maggio
@@ -1756,9 +1771,9 @@ Entrata in vigore
 
 2002
 2002
-2002
 2003
 2003
+2013
 2002
 2003
 2003
@@ -1784,10 +1799,10 @@ Entrata in vigore
 
 * Riserve e dichiarazioni.
 ** Obiezioni
-Le riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU.
-Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
-delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU, eccetto quelle
+della Svizzera. Il testo, in francese e inglese, può essere consultato all’indirizzo:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a
 La Conv. non s’applica né alle Isole Faeröer né alla Groenlandia.
 b
@@ -1795,10 +1810,34 @@ La Conv. non vale per Tokelau.
 c
 Per il Regno in Europa.
 
+Obiezione
+Obiezione della Svizzera riguardo alla riserva della Namibia
+L’11 ottobre 2013 la Svizzera ha depositato la seguente obiezione presso il Segretario generale delle Nazioni Unite:
+
 19
 
 0.353.22
 
-20
-
 Estradizione
+
+il Consiglio federale svizzero ha esaminato la riserva formulata dalla Repubblica di
+Namibia in occasione dell’adesione alla Convenzione internazionale del 9 dicembre
+1999 per la repressione del finanziamento del terrorismo secondo cui, in base ai
+principi del diritto internazionale, la lotta per la liberazione dei popoli o per il loro
+diritto all’autodeterminazione, compresa la lotta armata contro il colonialismo,
+l’occupazione, l’aggressione e il dominio da parte di truppe straniere, non debbano
+essere considerate come atti terroristici.
+Il Consiglio federale ritiene che la riserva restringe il campo di applicazione della
+Convenzione poiché limita la definizione di atti terroristici della Convenzione. Il
+Consiglio federale è del parere che tali atti non possono essere giustificati in nessun
+caso attraverso il diritto all’autodeterminazione dei popoli. La riserva non è quindi
+compatibile con l’obiettivo e lo scopo della Convenzione.
+È nell’interesse comune degli Stati che gli strumenti a cui hanno aderito siano rispettati nel loro obiettivo e nel loro scopo da tutte le parti contraenti e che gli Stati siano
+disposti ad adeguare la legislazione nazionale per adempiere ai propri obblighi ai
+sensi dei trattati sottoscritti. Il Consiglio federale ritiene che una riserva incompatibile con l’obiettivo e lo scopo della Convenzione non sia valida e non produca alcun
+effetto giuridico.
+Il Consiglio federale svizzero formula un’obiezione alla riserva della Repubblica di
+Namibia. Tale obiezione non impedisce l’entrata in vigore della Convenzione, nella
+sua globalità, tra la Svizzera e la Repubblica di Namibia.
+
+20

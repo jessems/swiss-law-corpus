@@ -4,8 +4,8 @@ sr: "0.353.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/303"
 title: "Convention internationale du 9 décembre 1999 pour la répression du financement du terrorisme (avec annexe)"
 lang: "fr"
-version: "2013-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20130426/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20130426-fr-pdf-a.pdf"
+version: "2014-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20140429/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20140429-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,9 @@ Approuvée par l’Assemblée fédérale le 12 mars 20031
 Instrument de ratification déposé par la Suisse le 23 septembre 2003
 Entrée en vigueur pour la Suisse le 23 octobre 2003
 
-(Etat le 26
+(Etat le 29
 
-avril 2013)
+avril 2014)
 
 Préambule
 Les Etats parties à la présente Convention,
@@ -91,7 +91,7 @@ cette énumération soit limitative.
 tout moyen de transport, de caractère permanent ou temporaire, qui est utilisé ou occupé par des représentants d’un Etat, des membres du gouvernement, du parlement
 ou de la magistrature, ou des agents ou personnels d’un Etat ou de toute autre auto2
 
-Répression du financement du terrorisme
+Répression du financement du terrorisme. Conv. internationale.
 
 0.353.22
 
@@ -197,7 +197,7 @@ motifs analogues.
 
 4
 
-Répression du financement du terrorisme
+Répression du financement du terrorisme. Conv. internationale.
 
 0.353.22
 
@@ -312,7 +312,7 @@ pleine réalisation des fins pour lesquelles les droits énoncés au par. 3 du p
 
 6
 
-Répression du financement du terrorisme
+Répression du financement du terrorisme. Conv. internationale.
 
 0.353.22
 
@@ -390,7 +390,7 @@ raison qu’elle concerne une infraction politique, une infraction connexe à un
 
 8
 
-Répression du financement du terrorisme
+Répression du financement du terrorisme. Conv. internationale.
 
 0.353.22
 
@@ -490,7 +490,7 @@ de bonne foi leurs soupçons;
 iv) d’exiger des institutions financières qu’elles conservent, pendant au
 moins cinq ans, toutes les pièces nécessaires se rapportant aux opérations tant internes qu’internationales.
 
-Répression du financement du terrorisme
+Répression du financement du terrorisme. Conv. internationale.
 
 0.353.22
 
@@ -583,7 +583,7 @@ requête conformément au Statut de la Cour.
 
 12
 
-Répression du financement du terrorisme
+Répression du financement du terrorisme. Conv. internationale.
 
 0.353.22
 
@@ -631,7 +631,7 @@ de l’Organisation des Nations Unies à New York, le 10 janvier 2000.
 
 14
 
-Répression du financement du terrorisme
+Répression du financement du terrorisme. Conv. internationale.
 
 0.353.22
 Annexe
@@ -705,13 +705,11 @@ RS 0.353.21
 
 Extradition
 
-Champ d’application le 26 avril 201312
+Champ d’application le 29 avril 201412
 Etats parties
 
 Ratification
 Adhésion (A)
-
-Entrée en vigueur
 
 Afghanistan
 Afrique du Sud
@@ -752,151 +750,174 @@ Chine*
 Hong Kong*
 Macao*
 
-24 septembre 2003 A
+24 septembre
 1er mai
-2003
 10 avril
-2002
-8 novembre 2001
+8 novembre
 17 juin
-2004
 22 octobre
-2008
 9 juin
-2011 A
 11 mars
-2002 A
 23 août
-2007
 22 août
-2005
 16 mars
-2004
-26 septembre 2002
+26 septembre
 15 avril
-2002
 26 octobre
-2001
-1er novembre 2005
-21 septembre 2004
+1er novembre
+21 septembre
 26 août
-2005 A
-18 septembre 2002
+18 septembre
 6 octobre
-2004
 17 mai
-2004
-1er décembre 2003
+1er décembre
 30 août
-2004
 22 mars
-2004
 7 janvier
-2002
 10 juin
-2003
-8 septembre 2000
-16 septembre 2005
-4 décembre 2002 A
+8 septembre
+16 septembre
+4 décembre
 15 avril
-2002
-1er octobre 2003 A
-12 décembre 2005
+1er octobre
+12 décembre
 6 février
-2006 A
 19 février
-2002
 10 mai
-2002
-10 novembre 2001
+10 novembre
 19 avril
-2006
 19 avril
-2006
 19 avril
-2006
-
-24 octobre
-2003
-31 mai
-2003
-10 mai
-2002
-10 avril
-2002
-17 juillet
-2004
-21 novembre 2008
-9 juillet
-2011
-10 avril
-2002
-22 septembre 2007
-21 septembre 2005
-15 avril
-2004
-26 octobre
-2002
-15 mai
-2002
-10 avril
-2002
-1er décembre 2005
-21 octobre
-2004
-25 septembre 2005
-18 octobre
-2002
-5 novembre 2004
-16 juin
-2004
-31 décembre 2003
-29 septembre 2004
-21 avril
-2004
-10 avril
-2002
-10 juillet
-2003
-10 avril
-2002
-16 octobre
-2005
-3 janvier
-2003
-15 mai
-2002
-31 octobre
-2003
-11 janvier
-2006
-8 mars
-2006
-10 avril
-2002
-9 juin
-2002
-10 avril
-2002
-19 mai
-2006
-19 mai
-2006
-19 mai
-2006
 
 12
 
 16
 
+Entrée en vigueur
+
+2003 A
+2003
+2002
+2001
+2004
+2008
+2011 A
+2002 A
+2007
+2005
+2004
+2002
+2002
+2001
+2005
+2004
+2005 A
+2002
+2004
+2004
+2003
+2004
+2004
+2002
+2003
+2000
+2005
+2002 A
+2002
+2003 A
+2005
+2006 A
+2002
+2002
+2001
+2006
+2006
+2006
+
+24 octobre
+31 mai
+10 mai
+10 avril
+17 juillet
+21 novembre
+9 juillet
+10 avril
+22 septembre
+21 septembre
+15 avril
+26 octobre
+15 mai
+10 avril
+1er décembre
+21 octobre
+25 septembre
+18 octobre
+5 novembre
+16 juin
+31 décembre
+29 septembre
+21 avril
+10 avril
+10 juillet
+10 avril
+16 octobre
+3 janvier
+15 mai
+31 octobre
+11 janvier
+8 mars
+10 avril
+9 juin
+10 avril
+19 mai
+19 mai
+19 mai
+
+2003
+2003
+2002
+2002
+2004
+2008
+2011
+2002
+2007
+2005
+2004
+2002
+2002
+2002
+2005
+2004
+2005
+2002
+2004
+2004
+2003
+2004
+2004
+2002
+2003
+2002
+2005
+2003
+2002
+2003
+2006
+2006
+2002
+2002
+2002
+2006
+2006
+2006
+
 RO 2004 2549, 2005 2333, 2006 783 3263, 2007 1391, 2008 2169, 2009 5665,
-2011 4611, 2013 1323.
+2011 4611, 2013 1323, 2014 1017.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-0.353.22
-
-Répression du financement du terrorisme
+Répression du financement du terrorisme. Conv. internationale.
 
 Etats parties
 
@@ -908,6 +929,7 @@ Colombie*
 Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
+Corée (Nord)*
 Corée (Sud)
 Costa Rica
 Côte d’Ivoire
@@ -930,7 +952,7 @@ France* **
 Gabon
 Géorgie*
 Ghana
-Grèce
+Grèce**
 Grenade
 Guatemala*
 Guinée
@@ -947,13 +969,13 @@ Indonésie*
 Iraq
 Irlande**
 Islande*
-Israël*
 
 30 novembre
 14 septembre
 25 septembre
 20 avril
 28 octobre
+25 juillet
 17 février
 24 janvier
 13 mars
@@ -993,7 +1015,8 @@ Israël*
 16 novembre
 30 juin
 15 avril
-10 février
+
+0.353.22
 
 Entrée en vigueur
 
@@ -1002,6 +1025,7 @@ Entrée en vigueur
 2003
 2007
 2005
+2013
 2004
 2003
 2002 A
@@ -1041,13 +1065,13 @@ Entrée en vigueur
 2012 A
 2005
 2002
-2003
 
 10 avril
 14 octobre
 25 octobre
 20 mai
 27 novembre
+24 août
 18 mars
 23 février
 12 avril
@@ -1087,13 +1111,13 @@ Entrée en vigueur
 16 décembre
 30 juillet
 15 mai
-12 mars
 
 2002
 2004
 2003
 2007
 2005
+2013
 2004
 2003
 2002
@@ -1133,7 +1157,6 @@ Entrée en vigueur
 2012
 2005
 2002
-2003
 17
 
 0.353.22
@@ -1145,6 +1168,7 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Israël*
 Italie**
 Jamaïque
 Japon* **
@@ -1153,6 +1177,7 @@ Kazakhstan*
 Kenya
 Kirghizistan
 Kiribati
+Koweït*
 Laos
 Lesotho
 Lettonie* **
@@ -1188,9 +1213,8 @@ Nigéria
 Nioué
 Norvège* **
 Nouvelle-Zélande* b
-Oman*
-Ouganda
 
+10 février
 27 mars
 16 septembre
 11 juin
@@ -1199,6 +1223,7 @@ Ouganda
 27 juin
 2 octobre
 15 septembre
+11 juillet
 29 septembre
 12 novembre
 14 novembre
@@ -1234,13 +1259,12 @@ Ouganda
 22 juin
 15 juillet
 4 novembre
-10 novembre
-5 novembre
 
 18
 
 Entrée en vigueur
 
+2003
 2003
 2005
 2002
@@ -1249,6 +1273,7 @@ Entrée en vigueur
 2003
 2003 A
 2005
+2013 A
 2008 A
 2001
 2002
@@ -1284,9 +1309,9 @@ Entrée en vigueur
 2009 A
 2002
 2002
-2011 A
-2003
 
+12 mars
+2003
 26 avril
 2003
 16 octobre
@@ -1301,6 +1326,8 @@ Entrée en vigueur
 1er novembre 2003
 15 octobre
 2005
+10 août
+2013
 29 octobre
 2008
 10 avril
@@ -1362,12 +1389,10 @@ Entrée en vigueur
 14 août
 2002
 4 décembre 2002
-10 décembre 2011
-5 décembre 2003
+
+Répression du financement du terrorisme. Conv. internationale.
 
 0.353.22
-
-Répression du financement du terrorisme
 
 Etats parties
 
@@ -1376,6 +1401,8 @@ Adhésion (A)
 
 Entrée en vigueur
 
+Oman*
+Ouganda
 Ouzbékistan
 Pakistan*
 Palaos
@@ -1419,9 +1446,9 @@ Sierra Leone
 Singapour*
 Slovaquie* **
 Slovénie
-Soudan
-Sri Lanka
 
+10 novembre
+5 novembre
 9 juillet
 17 juin
 14 novembre
@@ -1432,6 +1459,8 @@ Sri Lanka
 23 mars
 22 mars
 
+2011 A
+2003
 2001
 2009 A
 2001 A
@@ -1442,6 +1471,8 @@ Sri Lanka
 2005
 2010
 
+10 décembre
+5 décembre
 10 avril
 17 juillet
 10 avril
@@ -1452,6 +1483,8 @@ Sri Lanka
 23 mars
 22 mars
 
+2011
+2003
 2002
 2009
 2002
@@ -1495,8 +1528,6 @@ Sri Lanka
 30 décembre
 13 septembre
 23 septembre
-5 mai
-8 septembre
 
 2010
 2010
@@ -1531,8 +1562,6 @@ Sri Lanka
 2002
 2002
 2004
-2003
-2000
 
 22 mars
 22 mars
@@ -1567,8 +1596,6 @@ Sri Lanka
 29 janvier
 13 octobre
 23 octobre
-4 juin
-10 avril
 
 2010
 2010
@@ -1603,8 +1630,6 @@ Sri Lanka
 2003
 2002
 2004
-2003
-2002
 19
 
 0.353.22
@@ -1616,8 +1641,11 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Soudan
+Sri Lanka
 Suède**
-Suisse
+Suisse**
+Suriname*
 Swaziland
 Syrie*
 Tadjikistan
@@ -1637,8 +1665,11 @@ Vietnam*
 Yémen*
 Zimbabwe*
 
+5 mai
+8 septembre
 6 juin
 23 septembre
+19 juillet
 4 avril
 24 avril
 16 juillet
@@ -1658,19 +1689,13 @@ Zimbabwe*
 3 mars
 30 janvier
 
-*
-**
-
-a
-b
-c
-
-20
-
 Entrée en vigueur
 
+2003
+2000
 2002
 2003
+2013 A
 2003 A
 2005 A
 2004
@@ -1690,8 +1715,11 @@ Entrée en vigueur
 2010 A
 2013 A
 
+4 juin
+10 avril
 6 juillet
 23 octobre
+18 août
 4 mai
 24 mai
 15 août
@@ -1711,8 +1739,11 @@ Entrée en vigueur
 2 avril
 1er mars
 
+2003
+2002
 2002
 2003
+2013
 2003
 2005
 2004
@@ -1732,12 +1763,50 @@ Entrée en vigueur
 2010
 2013
 
-Réserves et déclarations.
-Objections.
-Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
-et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
-http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+* Réserves et déclarations.
+** Objections.
+Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
+publiées au RO. Les textes en français et en anglais peuvent être consultés sous:
+http://treaties.un.org/ ou obtenus à la DDIP/DFAE, Section des traités internationaux,
+3003 Berne.
+a
 La convention ne s’applique pas aux îles Féroé et au Groenland.
+b
 La convention ne s’applique pas aux Tokélau.
+c
 Pour le royaume en Europe.
+
+20
+
+Répression du financement du terrorisme. Conv. internationale.
+
+0.353.22
+
+Objection
+Objection de la Suisse à la réserve formulée par la Namibie
+Le 11 octobre 2013, la Suisse a déposée l’objection suivante auprès du Secrétaire
+général de l’Organisation des Nations Unies:
+Le Conseil fédéral suisse a examiné la réserve formulée par la République de Namibie lors de son adhésion à la Convention internationale pour la répression du financement du terrorisme du 9 décembre 1999 selon laquelle une lutte menée conformément aux principes du droit international pour la libération des peuples ou leur
+droit à l’autodétermination, y compris la lutte armée contre le colonialisme,
+l’occupation, l’agression et la domination par des forces étrangères, ne devrait pas
+être considérée comme acte terroriste.
+Le Conseil fédéral estime que la réserve émise restreint le champ d’application de la
+Convention dans la mesure où la définition des actes de terrorisme de la Convention
+est limitée. Le Conseil fédéral est d’avis qu’on ne peut en aucun cas, pour justifier
+pareils actes, invoquer l’exercice du droit des peuples à disposer d’eux-mêmes. En
+conséquence la réserve est incompatible avec l’objet et le but de la Convention.
+Il est dans l’intérêt commun des Etats que les instruments auxquels ils ont choisi de
+devenir parties soient respectés dans leur objet et dans leur but par toutes les parties
+et que les Etats soient prêts à modifier leur législation pour s’aquitter de leurs obligations conventionnelles. Le Conseil fédéral suisse estime qu’une réserve incompatible avec l’objet et le but de la Convention est invalide et ne porte pas d’effet
+juridique.
+Le Conseil fédéral suisse fait objection à la réserve de la République de Namibie.
+Cette objection ne fait pas obstacle à l’entrée en vigueur de la Convention, dans son
+intégralité, entre la Suisse et la République de Namibie.
+
+21
+
+0.353.22
+
+22
+
+Extradition

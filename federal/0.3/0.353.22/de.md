@@ -4,8 +4,8 @@ sr: "0.353.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/303"
 title: "Internationales Übereinkommen vom 9. Dezember 1999 zur Bekämpfung der Finanzierung des Terrorismus (mit Anlage)"
 lang: "de"
-version: "2013-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20130426/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20130426-de-pdf-a.pdf"
+version: "2014-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20140429/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20140429-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 12. März 20032
 Schweizerische Ratifikationsurkunde hinterlegt am 23. September 2003
 Für die Schweiz in Kraft getreten am 23. Oktober 2003
 
-(Stand am 26. April 2013)
+(Stand am 29. April 2014)
 
 Präambel
 Die Vertragsstaaten dieses Übereinkommens,
@@ -92,7 +92,7 @@ daran belegen, darunter, ohne darauf beschränkt zu sein, Bankkredite, Reisesche
 
 2
 
-Bekämpfung der Finanzierung des Terrorismus
+Bekämpfung der Finanzierung des Terrorismus. Internationales Übereink.
 
 0.353.22
 
@@ -187,7 +187,7 @@ juristischen Person zuständige Person in dieser Eigenschaft eine in Artikel 2 g
 
 4
 
-Bekämpfung der Finanzierung des Terrorismus
+Bekämpfung der Finanzierung des Terrorismus. Internationales Übereink.
 
 0.353.22
 
@@ -284,7 +284,7 @@ seinem innerstaatlichen Recht erforderlichen Massnahmen, um den Sachverhalt,
 
 6
 
-Bekämpfung der Finanzierung des Terrorismus
+Bekämpfung der Finanzierung des Terrorismus. Internationales Übereink.
 
 0.353.22
 
@@ -377,7 +377,7 @@ Zustimmung für Ermittlungen, Strafverfolgungen oder Verfahren, die nicht im Ers
 
 8
 
-Bekämpfung der Finanzierung des Terrorismus
+Bekämpfung der Finanzierung des Terrorismus. Internationales Übereink.
 
 0.353.22
 
@@ -473,7 +473,7 @@ Personen und Organisationen zu verbieten, die wissentlich zur Begehung der
 in Artikel 2 genannten Straftaten ermutigen, anstiften, diese organisieren
 oder solche Straftaten selbst begehen;
 
-Bekämpfung der Finanzierung des Terrorismus
+Bekämpfung der Finanzierung des Terrorismus. Internationales Übereink.
 
 b)
 
@@ -559,7 +559,7 @@ die nach dem innerstaatlichen Recht dieses anderen Vertragsstaats ausschliesslic
 dessen Behörden vorbehalten sind.
 12
 
-Bekämpfung der Finanzierung des Terrorismus
+Bekämpfung der Finanzierung des Terrorismus. Internationales Übereink.
 
 0.353.22
 
@@ -645,7 +645,7 @@ Nationen in New York zur Unterzeichnung aufgelegt wurde, unterschrieben.
 
 14
 
-Bekämpfung der Finanzierung des Terrorismus
+Bekämpfung der Finanzierung des Terrorismus. Internationales Übereink.
 
 0.353.22
 Anlage
@@ -720,7 +720,7 @@ SR 0.353.21
 
 Auslieferung
 
-Geltungsbereich am 26. April 201313
+Geltungsbereich am 29. April 201413
 Vertragsstaaten
 
 Ratifikation
@@ -910,12 +910,13 @@ Dominica
 
 16
 
-AS 2004 2550, 2005 2333, 2006 783 3263, 2007 1391, 2008 2169, 2009 5665, 2011 4611
-und 2013 1323. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2004 2535, 2005 2333, 2006 783 3263, 2007 1391, 2008 2169, 2009 5665, 2011
+4611, 2013 1323 und 2014 1017. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+
+Bekämpfung der Finanzierung des Terrorismus. Internationales Übereink.
 
 0.353.22
-
-Bekämpfung der Finanzierung des Terrorismus
 
 Vertragsstaaten
 
@@ -936,7 +937,7 @@ Gabun
 Georgien*
 Ghana
 Grenada
-Griechenland
+Griechenland**
 Guatemala*
 Guinea
 Guinea-Bissau
@@ -968,7 +969,7 @@ Kolumbien*
 Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
-Korea (Süd-)
+Korea (Nord-)*
 
 4. September 2008
 13. März
@@ -1025,7 +1026,7 @@ Korea (Süd-)
 2003
 12. Dezember 2005
 6. Februar
-2006
+2006 B
 19. Februar
 2002
 10. Mai
@@ -1045,8 +1046,8 @@ Korea (Süd-)
 2007
 28. Oktober
 2005
-17. Februar
-2004
+25. Juli
+2013
 
 4. Oktober
 2008
@@ -1132,8 +1133,8 @@ Korea (Süd-)
 20. Mai
 2007
 27. November 2005
-18. März
-2004
+24. August
+2013
 17
 
 0.353.22
@@ -1147,8 +1148,10 @@ Beitritt (B)
 
 Inkrafttreten
 
+Korea (Süd-)
 Kroatien*
 Kuba*
+Kuwait*
 Laos
 Lesotho
 Lettland* **
@@ -1190,11 +1193,13 @@ Sint Maarten*
 Niger
 Nigeria
 Niue
-Norwegen* **
-Oman*
 
+17. Februar
+2004
 1. Dezember 2003
 15. November 2001
+11. Juli
+2013 B
 29. September 2008 B
 12. November 2001
 14. November 2002
@@ -1253,9 +1258,13 @@ Oman*
 22. März
 2010
 
+18. März
+2004
 31. Dezember 2003
 10. April
 2002
+10. August
+2013
 29. Oktober
 2008
 10. April
@@ -1327,29 +1336,24 @@ Oman*
 2003
 22. Juni
 2009 B
-15. Juli
-2002
-10. November 2011 B
 
 22. März
-2010
 22. März
-2010
 30. Oktober
-2004
 16. Juli
-2003
 22. Juli
-2009
-14. August
-2002
-10. Dezember 2011
 
 18
 
-0.353.22
+2010
+2010
+2004
+2003
+2009
 
-Bekämpfung der Finanzierung des Terrorismus
+Bekämpfung der Finanzierung des Terrorismus. Internationales Übereink.
+
+0.353.22
 
 Vertragsstaaten
 
@@ -1358,6 +1362,8 @@ Beitritt (B)
 
 Inkrafttreten
 
+Norwegen* **
+Oman*
 Österreich**
 Pakistan*
 Palau
@@ -1377,7 +1383,7 @@ Samoa
 San Marino
 Saudi-Arabien*
 Schweden**
-Schweiz
+Schweiz**
 Senegal
 Serbien
 Seychellen
@@ -1393,6 +1399,7 @@ St. Lucia*
 St. Vincent und die Grenadinen*
 Südafrika
 Sudan
+Suriname*
 Swasiland
 Syrien*
 Tadschikistan
@@ -1400,10 +1407,10 @@ Tansania
 Thailand*
 Togo
 Tonga
-Trinidad und Tobago*
-Tschechische Republik**
-Tunesien*
 
+15. Juli
+2002
+10. November 2011 B
 15. April
 2002
 17. Juni
@@ -1457,6 +1464,8 @@ Tunesien*
 2003
 5. Mai
 2003
+19. Juli
+2013 B
 4. April
 2003 B
 24. April
@@ -1469,11 +1478,10 @@ Tunesien*
 10. März
 2003
 9. Dezember 2002 B
-23. September 2009 B
-27. Dezember 2005
-10. Juni
-2003
 
+14. August
+2002
+10. Dezember 2011
 15. Mai
 2002
 17. Juli
@@ -1538,6 +1546,8 @@ Tunesien*
 2003
 4. Juni
 2003
+18. August
+2013
 4. Mai
 2003
 24. Mai
@@ -1552,12 +1562,6 @@ Tunesien*
 2003
 8. Januar
 2003
-23. Oktober
-2009
-26. Januar
-2006
-10. Juli
-2003
 19
 
 0.353.22
@@ -1571,6 +1575,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Trinidad und Tobago*
+Tschechische Republik**
+Tunesien*
 Türkei*
 Turkmenistan
 Uganda
@@ -1591,6 +1598,10 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern*
 
+23. September 2009 B
+27. Dezember 2005
+10. Juni
+2003
 28. Juni
 2002
 7. Januar
@@ -1621,6 +1632,12 @@ Zypern*
 2008
 30. November 2001
 
+23. Oktober
+2009
+26. Januar
+2006
+10. Juli
+2003
 28. Juli
 2002
 6. Februar
@@ -1665,9 +1682,42 @@ c
 
 Vorbehalte und Erklärungen.
 Einwendungen.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internetseite der Vereinten
-Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
+mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
+Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Das Übereink. gilt nicht für die Färöer und für Grönland.
 Das Übereink. gilt nicht für Tokelau.
 Für das Königreich in Europa.
+
+Bekämpfung der Finanzierung des Terrorismus. Internationales Übereink.
+
+0.353.22
+
+Einwendung der Schweiz in Bezug auf einen Vorbehalt Namibias
+Am 11. Oktober 2013 hat die Schweiz die folgende Einwendung beim Generalsekretär der Vereinten Nationen hinterlegt:
+Der schweizerische Bundesrat hat den durch die Republik Namibia anlässlich ihres
+Beitritts zum Internationalen Übereinkommen vom 9. Dezember 1999 zur Bekämpfung der Finanzierung des Terrorismus formulierten Vorbehalt geprüft, der besagt,
+dass der gemäss den Prinzipien des Völkerrechts geführte Kampf zur Befreiung der
+Völker oder für ihr Recht auf Selbstbestimmung, darin eingeschlossen der bewaffnete Kampf gegen den Kolonialismus, die Besetzung, der Angriff und Herrschaft
+durch ausländische Truppen, nicht als terroristische Handlungen anzusehen seien.
+Der Bundesrat ist der Ansicht, dass der Vorbehalt den Geltungsbereich des Übereinkommens einengt, indem er die Definition der terroristischen Handlungen im
+Übereinkommen beschränkt. Der Bundesrat ist der Ansicht, dass solche Handlungen
+unter keinen Umständen durch das Selbstbestimmungsrecht der Völker gerechtfertigt werden können. Folglich ist der Vorbehalt nicht mit dem Ziel und Zweck des
+Übereinkommens vereinbar.
+Es liegt im gemeinsamen Interesse der Staaten, dass die Instrumente, denen sie
+beigetreten sind in Ziel und Zweck durch alle Vertragsparteien eingehalten werden
+und dass die Staaten bereit sind, ihre innerstaatliche Gesetzgebung zur Erfüllung
+ihrer vertraglichen Verpflichtungen anzupassen. Der Bundesrat ist der Ansicht, dass
+ein mit Ziel und Zweck des Übereinkommens nicht im Einklang stehender Vorbehalt ungültig ist und keine rechtliche Wirkung zeitigt.
+Der Schweizerische Bundesrat erhebt Einspruch gegen den Vorbehalt der Republik
+Namibia. Dieser Einspruch stellt kein Hindernis dar im Hinblick auf das In-KraftTreten des Übereinkommens in seiner Gesamtheit zwischen der Schweiz und der
+Republik Namibia.
+
+21
+
+0.353.22
+
+22
+
+Auslieferung
