@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "453.11"
 title: "Verordnung über die kantonale Einwohnerdatenplattform"
 lang: "de"
-version: "2013-11-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/453.11/versions/1215/show_as_json"
+version: "2014-04-29"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/453.11/versions/1585/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16481"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die kantonale Einwohnerdatenplattform
 
 (EPV)
 
-vom 08.10.2013 (Stand 01.11.2013)
+vom 08.10.2013 (Stand 29.04.2014)
 
 Die Regierung des Kantons St.Gallen
 
@@ -39,6 +39,7 @@ als Verordnung:[^2]
 - 4. Fachstelle für Statistik;
 - 5. Amt für Bürgerrecht und Zivilstand;
 - 6. Amt für Soziales;
+- 6<sup>bis</sup>.\* Konkursamt;
 - 7. Hauptabteilung Handelsregister im Amt für Handelsregister und Notariate;
 - 8. Amtsnotariate;
 - 9. Sozialversicherungsanstalt;
@@ -64,7 +65,8 @@ als Verordnung:[^2]
 - 29. regionale Zivilstandsämter;
 - 30. Schlichtungsstellen für Miet- und Pachtverhältnisse;
 - 31. regionale Kindes- und Erwachsenenschutzbehörden;
-- 32. Einwohnerämter.
+- 32. Einwohnerämter;
+- 33.\* Dienst für politische Rechte.
 
 ###### Art. 3 b) Festlegung des Umfangs der Zugriffsberechtigung
 
@@ -93,12 +95,16 @@ nGS 2013-016
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2013-016 | 08.10.2013 | 08.10.2013 |
+| Art. 2, Abs. 1, 6<sup>bis</sup>. | eingefügt | 2014-045 | 29.04.2014 | 29.04.2014 |
+| Art. 2, Abs. 1, 33. | eingefügt | 2014-045 | 29.04.2014 | 29.04.2014 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 08.10.2013 | 08.10.2013 | Erlass | Grunderlass | 2013-016 |
+| 29.04.2014 | 29.04.2014 | Art. 2, Abs. 1, 6<sup>bis</sup>. | eingefügt | 2014-045 |
+| 29.04.2014 | 29.04.2014 | Art. 2, Abs. 1, 33. | eingefügt | 2014-045 |
 
 [^1]: sGS 453.1; abgekürzt NAG.
 [^2]: Abgekürzt EPV. In Vollzug ab 1. November 2013.
