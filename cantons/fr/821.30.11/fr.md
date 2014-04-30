@@ -1,0 +1,450 @@
+---
+jurisdiction: "FR"
+number: "821.30.11"
+title: "Reglement über die Lebensmittelsicherheit"
+lang: "fr"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/31904/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/6555"
+format: "pdf"
+---
+
+821.30.11
+Règlement
+du 8 avril 2014
+
+sur la sécurité alimentaire (RSAl)
+Le Conseil d’Etat du canton de Fribourg
+Vu la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les
+objets usuels (LDAl) et ses ordonnances d’exécution ;
+Vu la loi fédérale du 29 avril 1998 sur l’agriculture et ses ordonnances
+d’exécution ;
+Vu la loi du 13 juin 2007 sur la sécurité alimentaire (LSAl) ;
+Sur la proposition de la Direction des institutions, de l’agriculture et des
+forêts,
+
+Arrête :
+Art. 1
+
+Objet (art. 3 al. 2 let. e LSAl)
+
+1 Le présent règlement définit les modalités d’application de la loi sur la
+
+sécurité alimentaire, notamment les procédures y relatives, et fixe les règles
+d’organisation du contrôle des denrées alimentaires et des objets usuels.
+2 Par ailleurs, il précise les fonctions et les compétences prévues par la loi
+sur la sécurité alimentaire, en particulier celles des personnes exerçant la
+fonction de chimiste ou de vétérinaire cantonal-e.
+Art. 2
+
+Champ d’application
+a) Règlement-cadre (art. 7 LSAl)
+Les principes définis dans le présent règlement fixent le cadre de
+l’ensemble des activités du Service de la sécurité alimentaire et des affaires
+vétérinaires (ci-après : le Service) et s’appliquent à titre supplétif aux
+règlements et ordonnances qui découlent de la législation objet de la
+compétence des personnes exerçant la fonction de chimiste ou de
+vétérinaire cantonal-e.
+
+1
+
+Sécurité alimentaire – R
+
+821.30.11
+
+Art. 3
+
+b) Exécution de la législation sur les denrées alimentaires et les
+objets usuels et de la législation sur l’agriculture y relative (art.
+1 et 2 LSAl)
+1 Sont soumises au présent règlement toutes les activités qui tombent dans
+le champ d’application de la législation fédérale sur les denrées
+alimentaires et les objets usuels ainsi que des dispositions de la législation
+fédérale sur l’agriculture dans la mesure où la production agricole
+(production primaire d’origine animale) est destinée à la fabrication de
+denrées alimentaires.
+2 Sont concernés en particulier :
+
+a) le contrôle, par des inspections, des prélèvements et des analyses, de la
+fabrication, du traitement, de l’entreposage, du transport, de
+l’importation, de l’exportation et de la distribution des denrées
+alimentaires et des objets usuels ;
+b) le contrôle vétérinaire officiel des exploitations ainsi que le contrôle du
+lait, de la production primaire d’origine animale, du bétail de boucherie
+et des viandes ;
+c) le contrôle des denrées alimentaires effectué en faveur de tiers (art. 3 al.
+2 let. d LSAl) selon convention ;
+d) les autorisations, les suspensions et les retraits ;
+e) les préavis émis par le Service.
+3 Les domaines de l’eau potable ainsi que des piscines et des plages de
+baignade publiques sont réservés et relèvent d’une législation spécifique.
+Art. 4
+
+Direction (art. 4 LSAl)
+
+1 La Direction des institutions, de l’agriculture et des forêts (ci-après : la
+
+Direction) peut encourager la collaboration dans les activités d’exécution
+du droit alimentaire et du droit vétérinaire.
+2 Elle est habilitée à conclure, sur le préavis du Service, les conventions de
+collaboration y relatives, lorsqu’elles ont trait à l’exécution de conventions
+existantes. Pour les conventions portant sur le contrôle de qualités spéciales
+des denrées alimentaires, l’article 3 al. 2 let. d LSAl demeure réservé.
+3 Elle édicte les instructions d’ordre administratif, organisationnel et
+technique, en particulier :
+a) elle établit un organigramme du Service (art. 6 LSAl) en tenant compte
+des missions spécifiques attribuées ;
+b) elle valide le tarif de détail des frais administratifs établis par le
+Service.
+2
+
+Sécurité alimentaire – R
+
+821.30.11
+
+Art. 5
+
+Commission de la sécurité alimentaire (art. 3 al. 2 let. c et 5
+LSAl)
+1 La Commission de la sécurité alimentaire (ci-après : la Commission) est
+présidée par un membre de la Direction.
+2 Elle siège au moins une fois par an, en début d’année.
+
+L’organisation et le fonctionnement de la Commission ainsi que
+l’indemnisation de ses membres sont régis par la réglementation relative
+aux commissions de l’Etat.
+
+3
+
+Art. 6
+
+Service (art. 6 LSAl)
+
+1 Le Service est l’unité administrative chargée de l’ensemble des activités
+
+étatiques définies aux articles 2 et 3 du présent règlement.
+2 Il intègre les fonctions de chef-fe du Service, de vétérinaire cantonal-e et
+de chimiste cantonal-e, définies aux articles suivants.
+3 Les activités officielles d’inspection qui le nécessitent sont accréditées
+conformément à la norme ISO/CEI 17020.
+Art. 7
+Chef-fe du Service
+1 Le ou la chef-fe du Service remplit, sous réserve des dispositions ci-après,
+les tâches générales de conduite définies par les articles 56 et 57 de la loi
+du 16 octobre 2001 sur l’organisation du Conseil d’Etat et de
+l’administration, en particulier les tâches de conduite ainsi que de gestion
+des ressources en personnel et financières de l’unité administrative.
+2 La fonction du ou de la chef-fe du Service peut être exercée par le ou la
+vétérinaire cantonal-e ou par le ou la chimiste cantonal-e, sous réserve de
+l’article 10 du présent règlement.
+Art. 8
+
+Chimiste cantonal-e (art. 7 LSAl)
+
+1 Le ou la chimiste cantonal-e est responsable de l’exécution, sur le plan
+
+cantonal, des tâches qui lui sont directement attribuées par les législations
+fédérale et cantonale dans le domaine des denrées alimentaires et des objets
+usuels et dans d’autres domaines.
+2 Dans le domaine des denrées alimentaires et des objets usuels, il lui
+incombe en particulier :
+a) de diriger et de coordonner les activités d’inspection des établissements
+de tout le secteur alimentaire soumis au droit alimentaire, à l’exception
+des établissements d’abattage et de découpe mentionnés à l’article 9 al.
+2 let. c du présent règlement, notamment de contrôler la fabrication des
+denrées alimentaires et des objets usuels, leur traitement, leur
+entreposage, leur transport, leur mise sur le marché, y compris la vente
+3
+
+Sécurité alimentaire – R
+
+821.30.11
+
+directe dans les fermes et les locaux de filetage des poissons, leurs
+conditions d’hygiène, les locaux, les installations et les véhicules ;
+b) de diriger et de coordonner les activités de prélèvement et d’analyse
+officiels des denrées alimentaires et des objets usuels et/ou celles qui
+sont effectuées dans le cadre de mandats particuliers ;
+c) de diriger la structure de laboratoires rattachée au Service et d’en
+coordonner les activités ;
+d) de diriger et de coordonner les activités du contrôle de la conformité
+des denrées alimentaires et des objets usuels mis sur le marché,
+notamment en en contrôlant la composition, l’étiquetage et la publicité
+y relative ;
+e) de préaviser les plans de construction du secteur alimentaire ;
+f) de délivrer les autorisations d’exploiter et de prononcer la suspension
+ou le retrait d’autorisations ;
+g) d’établir les certificats exigés par le droit fédéral dans les domaines
+précités et d’effectuer des tâches dans le cadre des exportations liées à
+son domaine ;
+h) de superviser la formation exigible et continue du personnel
+responsable qui lui est subordonné ;
+i) de prononcer les mesures prescrites par le droit alimentaire ;
+j) de diriger et de coordonner les enquêtes en cas de foyers de toxiinfections en relation avec des denrées alimentaires ;
+k) en collaboration avec la Direction de la santé et des affaires sociales,
+d’informer le public et de lui recommander le comportement à adopter
+lorsqu’un danger pour la santé menace les consommateurs.
+Art. 9
+
+Vétérinaire cantonal-e (art. 7 LSAl)
+
+1 Le ou la vétérinaire cantonal-e est responsable de l’exécution, sur le plan
+
+cantonal, des tâches qui lui sont directement attribuées par les législations
+fédérale et cantonale dans le domaine des denrées alimentaires et des objets
+usuels et dans d’autres domaines.
+2 Dans le domaine des denrées alimentaires et des objets usuels, il lui
+incombe en particulier :
+a) de contrôler la production primaire d’origine animale en vue de
+l’obtention de denrées alimentaires ;
+b) de diriger et de coordonner les activités d’inspection, notamment le
+contrôle vétérinaire officiel des exploitations ainsi que le contrôle du
+
+4
+
+Sécurité alimentaire – R
+
+c)
+d)
+e)
+f)
+g)
+h)
+
+821.30.11
+
+lait, de la production primaire d’origine animale et du bétail de
+boucherie et des viandes ;
+de procéder aux inspections des établissements d’abattage et des locaux
+de découpe et de production, dans la mesure où ces derniers sont
+attenants à l’abattoir ;
+de diriger et de coordonner les activités de prélèvement et d’analyse
+officiels ;
+d’autoriser les entreprises d’abattage, de découpe et de production de
+son domaine de compétences et de prononcer la suspension ou le retrait
+d’autorisations ;
+de préaviser les plans de construction des abattoirs et établissements de
+découpe ;
+d’établir les certificats exigés par le droit fédéral dans les domaines
+précités et d’effectuer les tâches dans le cadre des exportations liées à
+son domaine ;
+de diriger le contrôle des animaux avant l’abattage et le contrôle des
+viandes.
+
+Art. 10
+Conduite et gestion du personnel (art. 7 LSAl)
+1 En vue de l’exécution des tâches qui leur sont assignées conformément
+aux articles 8 et 9 du présent règlement, le ou la chimiste cantonal-e et le ou
+la vétérinaire cantonal-e disposent du personnel spécialisé nécessaire en
+fonction des compétences requises par la législation fédérale. En
+particulier, un suppléant ou une suppléante leur est attribué-e.
+2 Le ou la vétérinaire cantonal-e et le ou la chimiste cantonal-e en qualité de
+supérieur-e-s hiérarchiques sont responsables de la conduite du personnel
+attribué ; la subordination directe est par ailleurs réglée dans
+l’organigramme du Service et les cahiers des charges.
+Art. 11
+Compétences décisionnelles (art. 7 LSAl)
+1 Dans le cadre de l’exécution des tâches énoncées aux articles 8 et 9 du
+présent règlement, seuls le ou la vétérinaire cantonal-e et le ou la chimiste
+cantonal-e sont habilités à prendre et à signer les décisions dans le domaine
+de leurs compétences respectives.
+2 Le ou la vétérinaire cantonal-e et le ou la chimiste cantonal-e peuvent
+déléguer des compétences décisionnelles à leurs suppléants et suppléantes
+ainsi que, si nécessaire, à d’autres membres de leur personnel.
+3 Le ou la vétérinaire cantonal-e et le ou la chimiste cantonal-e ou leurs
+suppléants et suppléantes dans le cadre de leurs tâches :
+5
+
+Sécurité alimentaire – R
+
+821.30.11
+
+a) peuvent exiger des entreprises des actions correctives et préventives ;
+b) peuvent prononcer un avertissement administratif, un séquestre des
+marchandises et des carcasses, une confiscation et une destruction
+immédiate des marchandises et des carcasses, une suspension ou un
+retrait d’autorisation, de même qu’une interruption immédiate ou une
+cessation définitive d’activité ;
+c) dénoncent les infractions à l’autorité de poursuite pénale.
+Art. 12
+Formation (art. 7 LSAl)
+1 Le ou la chimiste cantonal-e et le ou la vétérinaire cantonal-e veillent à ce
+que le personnel dispose de la formation prescrite par les ordonnances
+fédérales et établissent à cet égard une planification de la formation
+qualifiante et de la formation continue.
+2 L’Etat prend en charge, si nécessaire, les coûts de la formation qualifiante.
+3 La Direction conclut à cet effet, au moment de l’engagement du
+collaborateur ou de la collaboratrice, une convention qui contient
+notamment les modalités de l’exécution de la formation qualifiante requise
+et le remboursement en application de l’ordonnance relative à la formation
+continue du personnel de l’Etat.
+
+Art. 13
+
+Laboratoires (art. 8 LSAl)
+a) Structure, accréditation et subordination
+1 La structure de laboratoires (ci-après : le Laboratoire) comprend un
+laboratoire de chimie et un laboratoire de biologie. Ce dernier est divisé en
+un laboratoire de biologie vétérinaire et un laboratoire de biologie
+alimentaire.
+2 Le Laboratoire est accrédité auprès du Service d’accréditation suisse selon
+la norme ISO/CEI 17025.
+3 Il est subordonné au Service.
+
+Art. 14
+
+b) Analyses par des tiers
+
+1 Des analyses peuvent être confiées au cas par cas ou pour des périodes
+
+indéterminées à des laboratoires tiers, en particulier lorsque leur exécution
+exigerait des investissements disproportionnés ou lorsque le Service ne
+dispose pas des moyens logistiques suffisants pour les accomplir.
+2 La Direction est compétente pour conclure avec les laboratoires tiers les
+conventions y relatives. Pour les analyses au cas par cas, le Service est
+compétent.
+
+6
+
+Sécurité alimentaire – R
+
+821.30.11
+
+Art. 15
+Programme de contrôle (art. 4 et 6 LSAl)
+1 Le Service élabore pour chaque début d’année un programme de contrôle
+dans le cadre de campagnes cantonales, intercantonales et nationales.
+2 Lors de l’élaboration des campagnes, le Service, dans la mesure de ses
+possibilités logistiques et financières, prend également en compte les plans
+nationaux de contrôle établis par la Confédération.
+3 Lorsque ces contrôles sont effectués dans des exploitations agricoles
+actives dans la production primaire, ils doivent être coordonnés avec les
+autres contrôles effectués sur les exploitations agricoles, en application de
+l’article 42 du règlement du 27 mars 2007 sur l’agriculture.
+Art. 16
+Champignons (art. 9 LSAl)
+Les communes ne peuvent engager des contrôleurs ou contrôleuses
+officiels des champignons sauvages qu’à condition :
+a) que les contrôleurs ou contrôleuses dont l’engagement est envisagé
+soient au bénéfice d’un diplôme officiel de l’Association suisse des
+organes officiels de contrôle des champignons (ci-après : VAPKO) ;
+b) que ces contrôleurs ou contrôleuses soient titulaires d’un cahier des
+charges établi par la commune et agréé par le Service ;
+c) qu’elles soient au bénéfice d’une assurance en responsabilité civile qui
+couvre l’activité professionnelle de leurs contrôleurs ou contrôleuses ;
+1
+
+d) que l’engagement envisagé ait été préalablement agréé par le Service.
+2 Le Service peut organiser lui-même la formation et la formation continue
+des contrôleurs et contrôleuses de champignons communaux ou en déléguer
+l’organisation à un organisme externe.
+3 Les contrôleurs et contrôleuses officiels doivent se soumettre au minimum
+tous les cinq ans à un test d’évaluation des connaissances organisé par le
+groupement régional VAPKO respectif.
+4 La participation maximale du canton aux frais des communes afférents à
+la formation et à la formation continue de leurs contrôleurs et contrôleuses
+officiels est la suivante :
+– 700 francs de manière forfaitaire et en cas de réussite de l’examen
+d’expert ou experte en champignons VAPKO (formation), à condition
+que la personne fonctionne ensuite comme contrôleur ou contrôleuse
+officiel-le des champignons ;
+– 100 francs par contrôleur ou contrôleuse, tous les cinq ans, pour la
+participation au test d’évaluation des connaissances organisé par la
+VAPKO (formation continue).
+7
+
+Sécurité alimentaire – R
+
+821.30.11
+
+Art. 17
+
+Gibier
+a) Principes
+1 La viande et les produits issus de la chasse (ci-après : le gibier) qui ne
+sont pas destinés à l’usage personnel sont soumis au contrôle des denrées
+alimentaires.
+2 Les personnes qui remettent du gibier à des tiers doivent le faire contrôler
+par un ou une garde-faune ou par un ou une vétérinaire officiel-le ou non
+officiel-le au sens de l’ordonnance sur les épizooties (ci-après : OEpiz).
+3 Si la personne qui éviscère l’animal constate des pathologies, elle doit
+immédiatement en avertir soit le ou la garde-faune, soit le ou la vétérinaire
+officiel-le du Service, soit le ou la vétérinaire non officiel-le du petit
+abattoir (établissement d’abattage de faible capacité) de la région, qui
+décide si la carcasse peut être consommée ou non.
+4 La viande issue d’animaux non consommables ou trouvés morts est
+éliminée conformément à l’ordonnance fédérale concernant l’élimination
+des sous-produits animaux.
+Art. 18
+
+b) Formation au contrôle
+
+1 Le Service forme les gardes-faune au contrôle du gibier abattu.
+2 Les vétérinaires officiels et non officiels au sens de l’OEpiz suivent
+également la formation dispensée par le Service.
+3 Le contenu des formations en matière de contrôle du gibier doit être
+préalablement validé par le ou la vétérinaire cantonal-e, qui délivre des
+attestations de formation.
+
+Art. 19
+Mesures de police et de contrainte (art. 10 LSAl)
+1 En leur qualité d’agent ou d’agente de la police judiciaire, les organes de
+contrôle du Service peuvent prendre, dans l’exercice de leurs fonctions, les
+mesures de police et de contrainte prévues par la législation sur la Police
+cantonale et sur la procédure pénale.
+2 Ces mesures doivent être en relation avec leur mission de contrôle,
+notamment en ce qui concerne l’accès aux locaux et la consultation de
+documents.
+3 Les organes de contrôle peuvent à cet effet requérir l’appui d’autres
+entités administratives, notamment la Police cantonale, le Service de la
+police du commerce, l’Office fédéral de la sécurité alimentaire et des
+affaires vétérinaires et l’Administration fédérale des douanes.
+
+8
+
+Sécurité alimentaire – R
+
+821.30.11
+
+Art. 20
+Frais de procédure (art. 3 al. 2 let. b LSAl)
+1 Les frais de procédure du Service font l’objet d’une ordonnance
+spécifique.
+2 Ils comprennent notamment les émoluments auxquels est soumise la
+production primaire animale en application du présent règlement.
+3 Le détail des frais de procédure fait l’objet d’un tarif approuvé par la
+Direction (art. 4 al. 3 let. b).
+Art. 21
+
+Modifications
+a) Maladies transmissibles et mesures de police sanitaire
+L’arrêté du 5 décembre 2000 sur la lutte contre les maladies transmissibles
+et autres mesures de police sanitaire (RSF 821.41.11) est modifié comme il
+suit :
+…
+Art. 22
+
+b) Hygiène des piscines et des plages de baignade publiques
+
+L’ordonnance du 29 juin 2004 concernant l’hygiène des piscines et des
+plages de baignade publiques (RSF 821.41.24) est modifiée comme il suit :
+…
+Art. 23
+
+Adaptation terminologique
+
+Les organes chargés des publications officielles procèdent, conformément à
+l’article 24 de la loi du 16 octobre 2001 sur la publication des actes
+législatifs (LPAL), à l’adaptation terminologique suivante :
+–
+
+Loi du 6 octobre 2011 sur l’eau potable (RSF 821.32.1)
+…
+
+Art. 24
+
+Entrée en vigueur
+
+Le présent règlement entre en vigueur le 1er mai 2014.
+
+9
