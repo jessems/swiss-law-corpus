@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "916.141.111.3"
 title: "Reglement über die kontrollierten Ursprungsbezeichnungen"
 lang: "de"
-version: "2012-05-01"
-source: "https://www.lexfind.ch/tolv/132539/de"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/132543/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23611"
 format: "pdf"
 ---
@@ -20,10 +20,10 @@ Der Erlass kann bei folgenden Stellen bezogen werden:
 Rebgesellschaft Bielersee
 Rebhaus
 2513 Twann
-Rebgesellschaft Thunersee
-per Adr. Rebbau-Genossenschaft Spiez
-Schlossstrasse 8
-3700 Spiez
+Rebgesellschaft Thunersee–Bern
+per Adr. Rebbau Steffisburg
+Ortbühlweg 53
+3612 Steffisburg
 Kantonales Amt für Landwirtschaft und Natur
 Inforama Oeschberg
 Fachstelle für Rebbau
@@ -34,3 +34,5 @@ BAG 10–29, in Kraft am 24. 5. 2010
 Änderungen
 28.3.2012 R
 BAG 12–28, in Kraft am 1. 5. 2012
+18.10.2013 R
+BAG 14–25, in Kraft am 1. 5. 2014
