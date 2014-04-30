@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.32.11"
 title: "Reglement über das Trinkwasser"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/27807/fr"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/27809/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5957"
 format: "pdf"
 ---
@@ -317,19 +317,16 @@ de l’eau, des processus et de l’organisation ainsi que les propositions
 d’amélioration qui en résultent et leur mise en œuvre.
 2 Toutes les mesures prises dans le cadre de l’autocontrôle doivent être
 consignées par écrit ou sous toute autre forme équivalente.
+CHAPITRE 3a
+Frais de procédure
+Art. 23a
+Les frais de procédure du Service font l’objet d’une ordonnance spécifique.
 CHAPITRE 4
 Dispositions finales
 Art. 24
-
 Abrogation
-
 Le règlement du 13 octobre 1981 d’exécution de la loi du 30 novembre
 1979 sur l’eau potable (RSF 821.32.11) est abrogé.
-Art. 25
-Modification
-Le règlement du 28 décembre 1981 d’exécution de la loi sur les communes
-(RSF 140.11) est modifié comme il suit :
-...
 
 7
 
@@ -337,6 +334,11 @@ Eau potable – R
 
 821.32.11
 
+Art. 25
+Modification
+Le règlement du 28 décembre 1981 d’exécution de la loi sur les communes
+(RSF 140.11) est modifié comme il suit :
+...
 Art. 26
 Adaptation terminologique
 Les organes chargés des publications officielles procèdent, conformément à
