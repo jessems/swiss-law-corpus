@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "181.1"
 title: "Loi d'organisation judiciaire"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/46499/fr"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/46501/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8719"
 format: "pdf"
 ---
@@ -908,38 +908,39 @@ Modification du
 droit en vigueur
 
 Art. 74a10) Sont modifiés comme il suit :
-1. Loi d'incompatibilité2) du 29 avril 1982
+Loi d'incompatibilité2) du 29 avril 1982
 Article 6, chiffre 1, lettre b
 …12)
 Article 7
 …12)
-2. Loi du 26 octobre 1978 sur le statut des magistrats, fonctionnaires
-et employés de la République et Canton du Jura4)
+Loi du 26 octobre 1978 sur le statut des magistrats, fonctionnaires et
+employés de la République et Canton du Jura4)
 Article premier, alinéa 2, lettre b
-…12)
+12)
+
+…
 
 15
 
 181.1
-3. Loi du 30 juin 1983 instituant le Conseil de prud'hommes13)
+Loi du 30 juin 1983 instituant le Conseil de prud'hommes13)
 Article 16a, alinéa 1
 …12)
 Article 19b
 …12)
 Article 20
 …12)
-4. Loi du 30 juin 1983 instituant le Tribunal des baux à loyer et à
-ferme14)
+Loi du 30 juin 1983 instituant le Tribunal des baux à loyer et à ferme14)
 Article 10, alinéa 1
 …12)
 Article 13d
 …12)
 Article 13e
 …12)
-5. Code de procédure administrative3) du 30 novembre 1978
+Code de procédure administrative3) du 30 novembre 1978
 Article 41, alinéa 2, lettre d
 …15)
-6. Loi du 9 novembre 1978 sur les communes16)
+Loi du 9 novembre 1978 sur les communes16)
 Article 31, alinéa 3
 …12)
 Article 75, alinéa 2
@@ -992,9 +993,9 @@ Le vice-chancelier : Jean-Claude Montavon
 
 Annexe
 Modification d’actes législatifs
-7. Loi sur les droits politiques (RSJU 161.1)
-8. Loi d’incompatibilité (RSJU 170.31)
-9. Loi sur le statut des magistrats, fonctionnaires et employés de la
+Loi sur les droits politiques (RSJU 161.1)
+Loi d’incompatibilité (RSJU 170.31)
+Loi sur le statut des magistrats, fonctionnaires et employés de la
 République et Canton du Jura (RSJU 173.11)
 Les modifications ont été insérées dans les actes législatifs concernés.
 
@@ -1026,8 +1027,8 @@ Abrogé(e) par le ch. I de la loi du 16 juin 2010, en vigueur depuis le 1er janv
 10)
 Introduit par le ch. I de la loi du 16 juin 2010, en vigueur depuis le 1er janvier 2011
 11)
-L'article 32, lettre d, adopté par le Parlement le 16 juin 2010 et instituant le Tribunal des
-affaires familiales entrera en vigueur ultérieurement
+Introduite par le ch. I de la loi du 16 juin 2010. Abrogée par le ch. I de la loi du 29 janvier
+2014, en vigueur depuis le 1er mai 2014
 12)
 Texte inséré dans ladite loi
 13)
