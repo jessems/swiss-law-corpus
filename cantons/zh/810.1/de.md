@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "810.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2012-05-01"
-source: "https://zh.odat.ch/cc/810.1-080.html"
+version: "2014-05-01"
+source: "https://zh.odat.ch/cc/810.1-085.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22315"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -131,9 +131,10 @@ Direktion im Sinne dieses Gesetzes ist die für das Gesundheitswesen zuständige
 
 - a. Apothekerinnen und Apotheker,
 - b. Drogistinnen und Drogisten,
-- c. Tierärztinnen und Tierärzte,
-- d. Angehörige weiterer Berufe im Gesundheitswesen gemäss § 34,
-- e. Leiterinnen und Leiter einer Institution des Gesundheitswesens gemäss §§ 35 und 36.
+- c. [^4] psychologische Psychotherapeutinnen und Psychotherapeuten,
+- d. Tierärztinnen und Tierärzte,
+- e. Angehörige weiterer Berufe im Gesundheitswesen gemäss § 34,
+- f. Leiterinnen und Leiter einer Institution des Gesundheitswesens gemäss §§ 35 und 36.
 
 ###### § 11 Unselbstständige Berufsausübung
 
@@ -213,9 +214,9 @@ Die Direktion beaufsichtigt Personen, die Tätigkeiten nach § 3 ausüben.
 
 <sup>2</sup> Für die Begutachtung werden kostendeckende Gebühren erhoben und den Parteien in dem Umfang auferlegt, als das Ergebnis der Begutachtung zu ihren Ungunsten ausfällt. Bei vorzeitigem Abbruch des Verfahrens durch eine Partei werden die Kosten in der Regel derjenigen Partei auferlegt, welche den Abbruch veranlasst hat.
 
-###### § 20a[^4] Schulen für nichtärztliches Gesundheitspersonal
+###### § 20a[^5] Schulen für nichtärztliches Gesundheitspersonal
 
-<sup>1</sup> An Schulen, die nichtärztliches Gesundheitspersonal ausbilden, können Staatsbeiträge nach Massgabe des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung vom 14. Januar 2008[^5] ausgerichtet werden. Sie können von der für das Bildungswesen zuständigen Direktion des Regierungsrates mit zusätzlichen Subventionen unterstützt werden, sofern sie eine ausreichende Ausbildung gewährleisten und einem Bedürfnis des Kantons dienen.
+<sup>1</sup> An Schulen, die nichtärztliches Gesundheitspersonal ausbilden, können Staatsbeiträge nach Massgabe des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung vom 14. Januar 2008[^6] ausgerichtet werden. Sie können von der für das Bildungswesen zuständigen Direktion des Regierungsrates mit zusätzlichen Subventionen unterstützt werden, sofern sie eine ausreichende Ausbildung gewährleisten und einem Bedürfnis des Kantons dienen.
 
 <sup>2</sup> Zusätzliche Subventionen können unter den gleichen Voraussetzungen auch an Schulen ausgerichtet werden, die eine Vorschulung für einen Fachberuf dieser Art anbieten.
 
@@ -241,17 +242,17 @@ Die Direktion sorgt für die regelmässige Information der Bevölkerung über de
 
 ## 2. Abschnitt: Die bewilligungspflichtigen Berufe im Einzelnen
 
-###### § 25 Medizinalberufe nach Bundesrecht
+###### § 25[^7] Medizinalberufe nach Bundesrecht
 
-<sup>1</sup> Die Bewilligung der selbstständigen Ausübung von universitären Medizinalberufen gemäss Art. 2 des Bundesgesetzes über die universitären Medizinalberufe vom 23. Juni 2006[^6] richtet sich nach Bundesrecht.
+<sup>1</sup> Die Bewilligung der selbstständigen Ausübung von universitären Medizinalberufen gemäss Art. 2 des Bundesgesetzes vom 23. Juni 2006 über die universitären Medizinalberufe[^8] und des Psychotherapieberufes gemäss Bundesgesetz vom 18. März 2011 über die Psychologieberufe[^9] richtet sich nach Bundesrecht.
 
 <sup>2</sup> Ohne Bewilligung zur selbstständigen Berufsausübung berechtigt sind die Professorinnen und Professoren der Universität Zürich mit einem Lehrauftrag für klinische Fächer im Rahmen ihrer Anstellung.
 
-<sup>3</sup> Die allgemeinen Bestimmungen des 2. Teils (§§ 3–24) dieses Gesetzes gelten auch für die Medizinalberufe nach Bundesrecht, sofern das Bundesrecht nichts Abweichendes regelt.
+<sup>3</sup> Die allgemeinen Bestimmungen des 2. Teils (§§ 3–24) dieses Gesetzes gelten auch für die Medizinalberufe und den Psychotherapieberuf, sofern das Bundesrecht nichts Abweichendes regelt.
 
 <sup>4</sup> Für die Tierärztinnen und Tierärzte gelten § 15 Abs. 1, 2, 3 lit. a und 4 sowie die §§ 20–22 nicht. Wo die allgemeinen Bestimmungen gelten, werden sie sinngemäss angewendet.
 
-###### § 25a[^4][^7] Privatapotheken
+###### § 25a[^5][^10] Privatapotheken
 
 Zur Führung einer ärztlichen Privatapotheke ist eine Bewilligung der Direktion erforderlich. Die Bewilligung wird praxisberechtigten Ärztinnen und Ärzten sowie ambulanten gemeinnützigen Instituten erteilt. Die Inhaberinnen und Inhaber von ärztlichen Privatapotheken dürfen Arzneimittel nur an Patientinnen und Patienten abgeben, die bei ihnen in Behandlung stehen. Die Abgabe hat unter ärztlicher Aufsicht und Verantwortung zu erfolgen.
 
@@ -259,32 +260,7 @@ Zur Führung einer ärztlichen Privatapotheke ist eine Bewilligung der Direktion
 
 Die Bewilligung zur selbstständigen Tätigkeit als Drogistin oder Drogist setzt in fachlicher Hinsicht voraus, dass die Gesuchstellerin oder der Gesuchsteller über ein eidgenössisches oder eidgenössisch anerkanntes ausländisches Drogistendiplom verfügt.
 
-###### § 27 Psychotherapeutinnen und Psychotherapeuten – a. Fachliche Anforderungen
-
-<sup>1</sup> Die Bewilligung zur selbstständigen nichtärztlichen psychotherapeutischen Tätigkeit setzt in fachlicher Hinsicht voraus, dass sich die Gesuchstellerin oder der Gesuchsteller ausweist über:
-
-- a. ein abgeschlossenes Psychologiestudium einschliesslich Psychopathologie an einer eidgenössisch anerkannten Hochschule oder einer von der Direktion als gleichwertig eingestuften ausländischen Hochschule,
-- b. eine integrale Spezialausbildung in mindestens einer anerkannten, bei der Behandlung von psychischen und psychosomatischen Krankheiten und Störungen bewährten Psychotherapiemethode, umfassend Theorie, Selbsterfahrung und Supervision, und
-- c. eine mindestens zweijährige klinische psychotherapeutische Tätigkeit in unselbstständiger Stellung an einer anerkannten Institution unter psychiatrischer oder psychotherapeutischer Leitung oder in einer anerkannten psychotherapeutischen Fachpraxis.
-
-<sup>2</sup> Der Regierungsrat wählt eine Fachkommission. Diese überprüft insbesondere:
-
-- a. die nach Abs. 1 lit. b absolvierten integralen Spezialausbildungen,
-- b. die Qualitätsanforderungen der Institutionen und Praxen nach Abs. 1 lit. c.
-
-###### § 28 b. Ausbildende
-
-Selbsterfahrung, Supervision und klinische Tätigkeit müssen bei Fachpersonen absolviert werden, die einer der folgenden Berufskategorien angehören:
-
-- a. Psychotherapeutinnen und Psychotherapeuten, welche die fachlichen Anforderungen gemäss § 27 erfüllen und eine mindestens fünfjährige hauptberufliche psychotherapeutische Tätigkeit nachweisen,
-- b. Ärztinnen und Ärzte, die eine Spezialausbildung in Psychotherapie gemäss § 27 Abs. 1 lit. b absolviert haben und eine mindestens fünfjährige hauptberufliche psychotherapeutische Tätigkeit nachweisen,
-- c. Ärztinnen und Ärzte mit eidgenössischem oder eidgenössisch anerkanntem ausländischem Weiterbildungstitel in Psychiatrie und Psychotherapie.
-
-###### § 29 c. Tätigkeitsbereich
-
-<sup>1</sup> Die Bewilligung berechtigt zur selbstständigen Feststellung von psychischen und psychosomatischen Krankheiten und Störungen und zur Behandlung mit psychotherapeutischen Methoden.
-
-<sup>2</sup> Die Verordnung und die Abgabe von Medikamenten sind nicht gestattet.
+§§ 27–29.[^11]
 
 ###### § 30 Hebammen
 
@@ -328,14 +304,14 @@ Die Voraussetzungen für die Bewilligung zur Ausübung der weiteren nach § 3 be
 <sup>2</sup> Bewilligungen werden nur für folgende Institutionen erteilt:
 
 - a. Spitäler,
-- b. Altersheime, Alters- und Pflegeheime sowie Pflegeheime, einschliesslich Pflegezentren, Pflegewohnungen, Sterbehospize und andere stationäre Pflegeeinrichtungen im Sinne des KVG[^8],
+- b. Altersheime, Alters- und Pflegeheime sowie Pflegeheime, einschliesslich Pflegezentren, Pflegewohnungen, Sterbehospize und andere stationäre Pflegeeinrichtungen im Sinne des KVG[^12],
 - c. Institutionen der spitalexternen Kranken- und Gesundheitspflege (Spitex),
 - d. Polikliniken,
 - e. ambulante ärztliche Institutionen,
 - f. Krankentransport- und Rettungsunternehmen,
 - g. Detail- und Versandhandelsbetriebe für Arzneimittel,
 - h. tierärztliche Gesundheitsdienste,
-- i. Institutionen, die nach dem Bundesgesetz über die Krankenversicherung[^8] oder nach dem Bundesgesetz über Arzneimittel und Medizinprodukte[^9] bewilligungspflichtig sind.
+- i. Institutionen, die nach dem Bundesgesetz über die Krankenversicherung[^12] oder nach dem Bundesgesetz über Arzneimittel und Medizinprodukte[^13] bewilligungspflichtig sind.
 
 <sup>3</sup> Der Regierungsrat kann Bestimmungen über die Höchstzahl von Mitarbeiterinnen und Mitarbeitern erlassen, die von ambulanten ärztlichen Institutionen beschäftigt werden dürfen.
 
@@ -362,21 +338,21 @@ Die Voraussetzungen für die Bewilligung zur Ausübung der weiteren nach § 3 be
 
 <sup>1</sup> Die Institutionen des Gesundheitswesens leisten in dringenden Fällen Beistand. Bei Katastrophen oder anderen aussergewöhnlichen Ereignissen können sie zur Einsatzleistung nach § 23 verpflichtet werden.
 
-<sup>2</sup> Spitäler oder Geburtshäuser mit kantonalem Leistungsauftrag nehmen Personen auf, die einer stationären Behandlung bedürfen. Die Direktion kann ihnen nach Voranzeige Patientinnen und Patienten zuweisen, die andernorts nicht untergebracht werden können oder deren Zustand eine Verlegung als geboten erscheinen lässt.[^10]
+<sup>2</sup> Spitäler oder Geburtshäuser mit kantonalem Leistungsauftrag nehmen Personen auf, die einer stationären Behandlung bedürfen. Die Direktion kann ihnen nach Voranzeige Patientinnen und Patienten zuweisen, die andernorts nicht untergebracht werden können oder deren Zustand eine Verlegung als geboten erscheinen lässt.[^14]
 
 <sup>3</sup> Über die Pflichtleistungen nach Massgabe der Sozialversicherungsgesetzgebung des Bundes hinaus besteht kein Recht auf Inanspruchnahme von medizinischen Leistungen. Bei Nichtpflichtleistungen gilt die Beistandspflicht der Institutionen solange und im Umfang, als es nach den Umständen zumutbar ist. Der Regierungsrat kann in einer Verordnung den kantonalen Spitälern die Vornahme von solchen Nichtpflichtleistungen untersagen, deren Kosten die durchschnittlichen Untersuchungs-, Diagnose-, Therapie- und Pflegekosten in einem für das Gemeinwesen untragbaren Ausmass übersteigen. Die Spitäler der hochspezialisierten Versorgung und die Universität werden angehört.
 
 ###### § 39 Patientendokumentation
 
-In den Institutionen des Gesundheitswesens werden Patientendokumentationen gemäss § 13 geführt. Für Institutionen im Geltungsbereich des Patientinnen- und Patientengesetzes[^11] gelten die entsprechenden Vorschriften jenes Gesetzes.
+In den Institutionen des Gesundheitswesens werden Patientendokumentationen gemäss § 13 geführt. Für Institutionen im Geltungsbereich des Patientinnen- und Patientengesetzes[^15] gelten die entsprechenden Vorschriften jenes Gesetzes.
 
 ###### § 40 Weitere Verpflichtungen
 
 Von den allgemeinen Bestimmungen über die Berufe im Gesundheitswesen werden die §§ 12, 15 und 16 sinngemäss angewendet.
 
-## 2. Abschnitt: Spitalplanung[^12]
+## 2. Abschnitt: Spitalplanung[^16]
 
-§§ 41–43.[^13]
+§§ 41–43.[^17]
 
 ## 3. Abschnitt: Krankentransport- und Rettungswesen
 
@@ -431,7 +407,7 @@ Der Regierungsrat erlässt die Vorschriften zum Vollzug der Bundesgesetzgebung �
 
 <sup>6</sup> Die Abgabe von Alkohol an Personen unter 16 Jahren oder von gebrannten Wassern an Personen unter 18 Jahren ist auch dann verboten, wenn sie kostenlos erfolgt. Vom Verbot ausgenommen ist die Abgabe durch Inhaber der elterlichen Sorge.
 
-<sup>7</sup> Kanton und Gemeinden können die Einhaltung der Abs. 5 und 6 kontrollieren, indem sie Personen, die das erforderliche Mindestalter noch nicht erreicht haben, mit dem Abschluss von Scheingeschäften betrauen.[^14]
+<sup>7</sup> Kanton und Gemeinden können die Einhaltung der Abs. 5 und 6 kontrollieren, indem sie Personen, die das erforderliche Mindestalter noch nicht erreicht haben, mit dem Abschluss von Scheingeschäften betrauen.[^18]
 
 <sup>8</sup> Der Kanton sorgt zusammen mit den Gemeinden für ein Netz von Suchtpräventionsstellen. Er unterstützt Therapieangebote sowie Massnahmen Dritter zur Prävention, Therapie und Schadensminderung.
 
@@ -503,12 +479,9 @@ Die Gemeinden stellen auf den Friedhöfen genügend Grabplätze für Erd- und Ur
 
 ## 1. Abschnitt: Vollzug
 
-###### § 58 Ausführungsbestimmungen
+###### § 58[^7] Ausführungsbestimmungen
 
-Dem Kantonsrat zur Genehmigung vorzulegen sind:
-
-- a. Verordnungen über die selbstständige und unselbstständige Berufsausübung der nichtärztlichen Psychotherapie,
-- b. Verordnung des Regierungsrates betreffend Nichtpflichtleistungen gemäss § 38 Abs. 3.
+Die Verordnung des Regierungsrates betreffend Nichtpflichtleistungen gemäss § 38 Abs. 3 ist dem Kantonsrat zur Genehmigung vorzulegen.
 
 ###### § 59 Zuständigkeiten
 
@@ -575,7 +548,7 @@ Tabakautomaten, die der Regelung von § 48 Abs. 5 widersprechen, sind spätesten
 
 ## 4. Abschnitt: Aufhebung bisherigen Rechts und Übergangsrecht
 
-###### § 64[^10] Aufhebung
+###### § 64[^14] Aufhebung
 
 Das Gesetz über das Gesundheitswesen vom 4. November 1962 wird aufgehoben.
 
@@ -585,7 +558,7 @@ Bis zur Schaffung eidgenössisch anerkannter Diplome der Komplementärmedizin ka
 
 ###### § 66 Medizinalberufe nach Bundesrecht – a. Im Allgemeinen
 
-Bis zum Inkrafttreten des Bundesgesetzes über die universitären Medizinalberufe (MedBG)[^6] gelten an Stelle von § 25 dieses Gesetzes die nachstehenden Zulassungsregeln.
+Bis zum Inkrafttreten des Bundesgesetzes über die universitären Medizinalberufe (MedBG)[^8] gelten an Stelle von § 25 dieses Gesetzes die nachstehenden Zulassungsregeln.
 
 ###### § 67 b. Ärztinnen und Ärzte
 
@@ -628,20 +601,24 @@ Die Bewilligung zur selbstständigen Tätigkeit als Apothekerin oder Apotheker s
 Die Bewilligung zur selbstständigen chiropraktorischen Tätigkeit setzt in fachlicher Hinsicht voraus, dass die Gesuchstellerin oder der Gesuchsteller:
 
 - 1. über ein von der Schweizerischen Gesundheitsdirektorenkonferenz ausgestelltes oder ein von ihr anerkanntes ausländisches Diplom verfügt und
-- 2. die Weiterbildung nachweist, die gemäss Bundesgesetz über die Krankenversicherung[^8] erforderlich ist, um Leistungen zulasten der obligatorischen Krankenpflegeversicherung erbringen zu können.
+- 2. die Weiterbildung nachweist, die gemäss Bundesgesetz über die Krankenversicherung[^12] erforderlich ist, um Leistungen zulasten der obligatorischen Krankenpflegeversicherung erbringen zu können.
 
 [^1]: OS 63, 204. Inkrafttreten: 1. Juli 2008 (OS 63, 224).
 [^2]: ABl 2005, 121.
 [^3]: SR 0.142.112.681.
-[^4]: Eingefügt durch Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
-[^5]: LS 413.31.
-[^6]: SR 811.11.
-[^7]: Fassung gemäss Änderung vom 30. November 2008 (OS 66, 652; ABl 2007, 2060). In Kraft seit 1. Mai 2012 (gemäss Urteil des Verwaltungsgerichts VB.2011.00722 vom 17. Januar 2012).
-[^8]: SR 832.10.
-[^9]: SR 812.21.
-[^10]: Fassung gemäss Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
-[^11]: LS 813.13.
-[^12]: Fassung gemäss Pflegegesetz vom 27. September 2010 (OS 65, 613; ABl 2010, 918). In Kraft seit 1. Januar 2011.
-[^13]: Aufgehoben durch Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
-[^14]: Eingefügt durch G vom 27. Juni 2011 (OS 66, 850; ABl 2010, 2385). In Kraft seit 1. Januar 2012.
-[^15]: Fassung gemäss G vom 1. Oktober 2007 (OS 62, 570; ABl 2007, 915).
+[^4]: Eingefügt durch G vom 14. Januar 2013 (OS 69, 177; ABl 2012, 1102). In Kraft seit 1. Mai 2014.
+[^5]: Eingefügt durch Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
+[^6]: LS 413.31.
+[^7]: Fassung gemäss G vom 14. Januar 2013 (OS 69, 177; ABl 2012, 1102). In Kraft seit 1. Mai 2014.
+[^8]: SR 811.11.
+[^9]: SR 935.81.
+[^10]: Fassung gemäss Änderung vom 30. November 2008 (OS 66, 652; ABl 2007, 2060). In Kraft seit 1. Mai 2012 (gemäss Urteil des Verwaltungsgerichts VB.2011.00722 vom 17. Januar 2012).
+[^11]: Aufgehoben durch G vom 14. Januar 2013 (OS 69, 177; ABl 2012, 1102). In Kraft seit 1. Mai 2014.
+[^12]: SR 832.10.
+[^13]: SR 812.21.
+[^14]: Fassung gemäss Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
+[^15]: LS 813.13.
+[^16]: Fassung gemäss Pflegegesetz vom 27. September 2010 (OS 65, 613; ABl 2010, 918). In Kraft seit 1. Januar 2011.
+[^17]: Aufgehoben durch Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
+[^18]: Eingefügt durch G vom 27. Juni 2011 (OS 66, 850; ABl 2010, 2385). In Kraft seit 1. Januar 2012.
+[^19]: Fassung gemäss G vom 1. Oktober 2007 (OS 62, 570; ABl 2007, 915).
