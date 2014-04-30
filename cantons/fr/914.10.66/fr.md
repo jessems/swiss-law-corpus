@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.10.66"
 title: "Verordnung über die Prämien und Gebühren für die Entsorgung tierischer Abfälle"
 lang: "fr"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/29602/fr"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/29603/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6207"
 format: "pdf"
 ---
@@ -32,22 +32,19 @@ Les primes d’élimination dues par les détenteurs d’animaux assurés
 obligatoirement auprès de Sanima sont fixées comme il suit :
 Fr./animal
 
-a) Espèce bovine
+a) Espèce bovine :
+–
 –
 
-animaux jusqu’à 4 mois
-
-2.30
-
-–
-
-animaux de 4 mois à 2 ans
+animaux jusqu’à 160 jours
+animaux de plus de 160 jours
+jusqu’à 730 jours
 
 3.45
 
 –
 
-animaux de 2 ans et plus
+animaux de plus de 730 jours
 
 5.25
 
@@ -57,6 +54,8 @@ petits chevaux et ânes
 –
 
 chevaux, mulets et bardots de plus de 30 mois
+
+2.30
 
 3.30
 6.60
