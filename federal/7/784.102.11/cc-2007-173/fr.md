@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/173"
 title: "Ordonnance de l'OFCOM du 9 mars 2007 sur la gestion des fréquences et les concessions de radiocommunication (OOGC)"
 short: "OOGC"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20140101-fr-pdf-a.pdf"
+version: "2014-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20140501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20140501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de radiocommunication
 
 784.102.11
 
-du 9 mars 2007 (Etat le 1er janvier 2014)
+du 9 mars 2007 (Etat le 1er mai 2014)
 
 L’Office fédéral de la communication,
 vu les art. 8, al. 2, 10, al. 4, 12, 16 al. 1, 32, et 56, al. 2, de l’ordonnance du
@@ -462,7 +462,8 @@ oblique.
 3 Le concessionnaire qui exploite son installation de radiocommunication dans la
 
 Principauté de Liechtenstein avec une concession de radioamateur CEPT ou une
-
+concession de radioamateur 1 ou 2 doit faire précéder son indicatif d’appel de
+l’adjonction «HBØ/» (HB zéro barre oblique).
 4
 
 4
@@ -474,8 +475,6 @@ Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
 
 784.102.11
 
-concession de radioamateur 1 ou 2 doit faire précéder son indicatif d’appel de
-l’adjonction «HBØ/» (HB zéro barre oblique).
 4 Le concessionnaire qui exploite son installation de radiocommunication dans la
 
 Principauté de Liechtenstein avec une concession de radioamateur 3 doit faire précéder son indicatif d’appel de l’adjonction «HBØY/» (HB zéro Yankee barre oblique).
@@ -524,6 +523,7 @@ Moyens auxiliaires
 
 Les moyens auxiliaires autorisés sont définis dans les prescriptions d’examen. Les
 candidats qui utilisent d’autres moyens auxiliaires sont exclus de l’examen.
+
 5
 6
 7
@@ -793,8 +793,8 @@ Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 17 sept. 2007 (RO 2007 4
 18 mars 2009 (RO 2009 1089), le ch. I des O de l’OFCOM du 17 août 2009 (RO 2009 4231), du 4 déc. 2009 (RO 2009 6545), du 15 mars 2010 (RO 2010 961),
 du 16 août 2010 (RO 2010 3551), du 1er nov. 2010 (RO 2010 5069), du 7 avril 2011 (RO 2011 1395), du 5 sept. 2011 (RO 2011 4341), le ch. II de l’O de
 l’OFCOM du 14 nov. 2011 (RO 2011 5267), le ch. I de l’O de l’OFCOM du 12 avril 2012 (RO 2012 1923), du 13 août 2012 (RO 2012 4339), le ch. II de l’O
-de l’OFCOM du 26 nov. 2012 (RO 2012 6573), le ch. I de l’O de l’OFCOM du 12 août 2013 (RO 2013 2651) et le ch. II de l’O de l’OFCOM du 25 nov. 2013,
-en vigueur depuis le 1er janv. 2014 (RO 2013 4131).
+de l’OFCOM du 26 nov. 2012 (RO 2012 6573), le ch. I de l’O de l’OFCOM du 12 août 2013 (RO 2013 2651), le ch. II de l’O de l’OFCOM du 25 nov. 2013
+(RO 2013 4131) et le ch. I de l’O de l’OFCOM du 8 avril 2014, en vigueur depuis le 1er mai 2014 (RO 2014 923).
 Voir RS 784.101.21 annexe 2
 
 784.102.11
@@ -965,7 +965,7 @@ kHz
 
 dBµA/m (10m)
 
-Détection de victimes d’avalanche
+Equipements de recherche en cas d’urgence
 
 1003-01
 
@@ -1180,24 +1180,10 @@ Applications à courte portée non spécifiques
 kHz
 
 4
-
-W ERP
-
-Radiocommunications à usage général (CB)
-
-1102-01
-
-26960,000
-
-– 27410,000*
-
-kHz
-
-4
 12
 
-W ERP (AM)
-PEP ERP (SSB)
+W** (AM, FM)
+W** PEP (SSB)
 
 Radiocommunications à usage général (CB)
 
@@ -1295,43 +1281,6 @@ Equipements radio pour les services de sauvetage
 
 0507-34
 
-*
-*
-
-10
-
-Dans cette gamme de fréquences, seuls sont exemptés les canaux indiqués dans la RIR correspondante.
-Dans cette gamme de fréquences, seuls sont exemptés les canaux indiqués dans la RIR correspondante.
-
-784.102.11
-
-Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
-
-Gamme de fréquences
-(fréquences collectives)
-
-Puissance maximale ou densité maximale
-ou valeur de champ maximale
-
-Utilisation
-
-RIR
-
-W ERP (FM)
-W ERP (AM)
-W ERP PEP (SSB)
-
-Equipements radio pour les services de police
-(PMR – Private Mobile Radio)
-
-0507-32
-
-mW ERP
-
-Applications audio sans fil (surveillance de bébés)
-
-1013-02
-
 27800,000
 
 – 27890,000*
@@ -1342,6 +1291,15 @@ kHz
 1
 4
 
+W ERP (FM)
+W ERP (AM)
+W ERP PEP (SSB)
+
+Equipements radio pour les services de police
+(PMR – Private Mobile Radio)
+
+0507-32
+
 27810,000
 
 – 27880,000*
@@ -1350,7 +1308,24 @@ kHz
 
 100
 
-27840,000
+mW ERP
+
+Applications audio sans fil (surveillance de bébés)
+
+1013-02
+
+10
+
+784.102.11
+
+Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
+
+Gamme de fréquences
+(fréquences collectives)
+
+Utilisation
+
+RIR
 
 – 27930,000*
 
@@ -1411,9 +1386,14 @@ Télécommandes de modèles réduits (aéronef)
 
 1007-02
 
+27840,000
+
 30,000
 
 11
+
+Puissance maximale ou densité maximale
+ou valeur de champ maximale
 
 40,660
 
@@ -1517,31 +1497,13 @@ Equipements radio pour services d’urgences
 0601-16
 0601-20
 
-784.102.11
-
-Télécommunications
-
-Gamme de fréquences
-(fréquences collectives)
-
 121,4875 –
-
-*
-
-12
-
-Puissance maximale ou densité maximale
-ou valeur de champ maximale
 
 121,5125
 
 MHz 250
 
 W
-
-Utilisation
-
-RIR
 
 Fréquence d’urgence aéronautique
 
@@ -1564,8 +1526,6 @@ Recherche et suivi d’animaux
 
 161,3125
 
-MHz
-
 2,5
 
 W ERP
@@ -1574,7 +1534,25 @@ Equipements radio pour services d’urgences
 
 0504-01
 
-169,4000 –
+MHz
+
+784.102.11
+
+Télécommunications
+
+Gamme de fréquences
+(fréquences collectives)
+
+12
+
+Puissance maximale ou densité maximale
+ou valeur de champ maximale
+
+Utilisation
+
+RIR
+
+169,4000
 
 169,4750
 
@@ -1734,6 +1712,10 @@ Aide personnelle à l’audition
 
 1009-12
 
+50
+
+1009-02
+
 174,000
 
 –
@@ -1742,31 +1724,9 @@ Aide personnelle à l’audition
 
 MHz
 
-50
-
 mW ERP
 
 Microphones sans fil
-
-1009-02
-
-Dans cette gamme de fréquences, seuls sont exemptés les canaux indiqués dans la RIR correspondante.
-
-784.102.11
-
-Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
-
-Gamme de fréquences
-(fréquences collectives)
-
-13
-
-Puissance maximale ou densité maximale
-ou valeur de champ maximale
-
-Utilisation
-
-RIR
 
 174,000
 
@@ -1808,13 +1768,29 @@ Equipements radio pour services d’urgences
 
 MHz
 
-0,25
-
 µW ERP
 
 Implants médicaux (Duty Cycle max 0,1 %)
 
 1006-07
+
+0,25
+
+784.102.11
+
+Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
+
+Gamme de fréquences
+(fréquences collectives)
+
+13
+
+Puissance maximale ou densité maximale
+ou valeur de champ maximale
+
+Utilisation
+
+RIR
 
 401,000
 
@@ -1935,25 +1911,6 @@ conditions)
 
 1008-18
 
-784.102.11
-
-Télécommunications
-
-Gamme de fréquences
-(fréquences collectives)
-
-*
-*
-
-14
-
-Puissance maximale ou densité maximale
-ou valeur de champ maximale
-
-Utilisation
-
-RIR
-
 433,2375 –
 
 434,5125* MHz 500
@@ -2009,6 +1966,22 @@ mW ERP
 PMR 446
 
 0507-07
+
+784.102.11
+
+Télécommunications
+
+Gamme de fréquences
+(fréquences collectives)
+
+14
+
+Puissance maximale ou densité maximale
+ou valeur de champ maximale
+
+Utilisation
+
+RIR
 
 446,100
 
@@ -2144,27 +2117,6 @@ Microphones sans fil
 
 1009-13
 
-2,5
-
-Dans cette gamme de fréquences, seuls sont exemptés les canaux indiqués dans la RIR correspondante.
-Dans cette gamme de fréquences, seuls sont exemptés les canaux indiqués dans la RIR correspondante.
-
-784.102.11
-
-Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
-
-Gamme de fréquences
-(fréquences collectives)
-
-15
-
-Puissance maximale ou densité maximale
-ou valeur de champ maximale
-
-Utilisation
-
-RIR
-
 863,000
 
 –
@@ -2280,6 +2232,24 @@ Applications à courte portée non spécifiques
 
 1008-28
 
+2,5
+
+784.102.11
+
+Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
+
+Gamme de fréquences
+(fréquences collectives)
+
+15
+
+Puissance maximale ou densité maximale
+ou valeur de champ maximale
+
+Utilisation
+
+RIR
+
 865,000
 
 –
@@ -2379,20 +2349,6 @@ Interrogator
 
 1011-07
 
-2
-
-784.102.11
-
-Télécommunications
-
-Gamme de fréquences
-(fréquences collectives)
-
-Puissance maximale ou densité maximale
-ou valeur de champ maximale
-
-RIR
-
 865,900
 
 –
@@ -2432,26 +2388,19 @@ Interrogator
 867,300
 
 MHz -20
+-25
 
 dBm ERP
+dBm/100 kHz ERP
 
 Identification par fréquence radio (RFID)
 Tag
 
 1011-07
-1011-07
 
-2
-
--25
 866,800
 
 –
-
-866,885
-867,100
-
-dBm/100 kHz ERP
 
 867,000
 
@@ -2464,6 +2413,10 @@ W ERP
 Identification par fréquence radio (RFID)
 Interrogator
 
+1011-07
+
+866,885
+
 –
 
 866,915
@@ -2474,17 +2427,41 @@ MHz
 
 W ERP
 
-Détection de victimes d’avalanche
+Equipements de recherche en cas d’urgence
 
 1003-06
+
+2
+
+2
+
+784.102.11
+
+Télécommunications
+
+Gamme de fréquences
+(fréquences collectives)
+
+16
+
+Puissance maximale ou densité maximale
+ou valeur de champ maximale
+
+Utilisation
+
+RIR
+
+867,100
 
 –
 
 867,900
 
 MHz –20
+–25
 
 dBm ERP
+dBm/100 kHz ERP
 
 Identification par fréquence radio (RFID)
 Tag
@@ -2524,20 +2501,6 @@ Applications à courte portée non spécifiques
 (vidéo analogique exclue)
 
 1008-06
-
-868,000
-
-–
-
-868,600
-
-MHz
-
-2,5
-
-mW ERP
-
-Applications à courte portée non spécifiques (aéronefs) 1008-17
 
 868,600
 
@@ -2603,28 +2566,6 @@ mW ERP
 Systèmes d’alarme
 
 1001-03
-
-–25
-
-16
-
-Utilisation
-
-dBm/100 kHz ERP
-
-784.102.11
-
-Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
-
-Gamme de fréquences
-(fréquences collectives)
-
-Puissance maximale ou densité maximale
-ou valeur de champ maximale
-
-Utilisation
-
-RIR
 
 869,300
 
@@ -2723,6 +2664,20 @@ d’aéronefs servant au transport de personnes
 
 0501-10
 
+784.102.11
+
+Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
+
+Gamme de fréquences
+(fréquences collectives)
+
+Puissance maximale ou densité maximale
+ou valeur de champ maximale
+
+Utilisation
+
+RIR
+
 925,000
 
 –
@@ -2811,22 +2766,6 @@ Applications audio sans fil
 
 1013-18
 
-17
-
-784.102.11
-
-Télécommunications
-
-Gamme de fréquences
-(fréquences collectives)
-
-Puissance maximale ou densité maximale
-ou valeur de champ maximale
-
-Utilisation
-
-RIR
-
 1805,000
 
 – 1880,000
@@ -2899,13 +2838,31 @@ Applications d’analyse des matériaux de construction 1023-05
 
 MHz
 
-10
-
 mW EIRP
 
 Applications à courte portée non spécifiques
 
+17
+
+1
+
+10
+
 1008-11
+
+784.102.11
+
+Télécommunications
+
+Gamme de fréquences
+(fréquences collectives)
+
+Puissance maximale ou densité maximale
+ou valeur de champ maximale
+
+Utilisation
+
+RIR
 
 2400,000
 
@@ -2972,8 +2929,6 @@ Identification par fréquence radio (RFID)
 
 1011-01
 
-1
-
 4
 
 2446,000
@@ -3001,24 +2956,6 @@ et AFA (Adaptative Frequency Agility)
 (Duty Cycle max 10 %)
 
 1006-09
-
-18
-
-10
-
-784.102.11
-
-Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
-
-Gamme de fréquences
-(fréquences collectives)
-
-Puissance maximale ou densité maximale
-ou valeur de champ maximale
-
-Utilisation
-
-RIR
 
 2500,000
 
@@ -3085,7 +3022,31 @@ dBm/50 MHz (crête)
 Applications à bande ultra-large (UWB) pour une
 utilisation à l’intérieur des bâtiments
 
+18
+
+10
+
+1,9
+
+0510-10
+
 1023-02
+
+784.102.11
+
+Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
+
+Gamme de fréquences
+(fréquences collectives)
+
+Puissance maximale ou densité maximale
+ou valeur de champ maximale
+
+Utilisation
+
+RIR
+
+1023-03
 
 2700,000
 
@@ -3100,8 +3061,6 @@ dBm/50 MHz (crête)
 Applications à bande ultra-large (UWB) pour une
 utilisation à l’intérieur des véhicules routiers et
 ferroviaires
-
-1023-03
 
 2700,000
 
@@ -3141,27 +3100,7 @@ dBm/MHz EIRP (moyenne)
 Applications à bande ultra-large (UWB) avec DAA
 (Detect And Avoid)
 
-19
-
-1,9
-
-0510-10
-
 1023-01
-
-784.102.11
-
-Télécommunications
-
-Gamme de fréquences
-(fréquences collectives)
-
-Puissance maximale ou densité maximale
-ou valeur de champ maximale
-
-Utilisation
-
-RIR
 
 3400,000
 
@@ -3235,7 +3174,23 @@ dBm/50 MHz (crête)
 Applications à bande ultra-large (UWB) pour une
 utilisation à l’intérieur des bâtiments
 
+19
+
 1023-02
+
+784.102.11
+
+Télécommunications
+
+Gamme de fréquences
+(fréquences collectives)
+
+Puissance maximale ou densité maximale
+ou valeur de champ maximale
+
+Utilisation
+
+RIR
 
 3800,000
 
@@ -3312,22 +3267,6 @@ Cuve avec détection de niveau par onde radio
 
 1004-09
 
-20
-
-784.102.11
-
-Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
-
-Gamme de fréquences
-(fréquences collectives)
-
-Puissance maximale ou densité maximale
-ou valeur de champ maximale
-
-Utilisation
-
-RIR
-
 4800,000
 
 – 5000,000
@@ -3396,7 +3335,23 @@ mW EIRP/MHz
 Systèmes de transmission de données à large bande
 (à l’intérieur des bâtiments)
 
+20
+
 1010-05
+
+784.102.11
+
+Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
+
+Gamme de fréquences
+(fréquences collectives)
+
+Puissance maximale ou densité maximale
+ou valeur de champ maximale
+
+Utilisation
+
+RIR
 
 5470,000
 
@@ -3437,7 +3392,7 @@ MHz
 
 W EIRP
 
-Télématique des transports et du trafic routiers
+Télématique des transports et du trafic
 
 1012-01
 
@@ -3490,21 +3445,11 @@ Before Talk) et TPC (Transmit Power Control)
 
 0510-01
 
-21
+5905,000
 
-784.102.11
+– 5925,000
 
-Télécommunications
-
-Gamme de fréquences
-(fréquences collectives)
-
-Puissance maximale ou densité maximale
-ou valeur de champ maximale
-
-Utilisation
-
-RIR
+MHz
 
 33
 23
@@ -3516,12 +3461,6 @@ Systèmes de transport intelligents avec LBT (Listen
 Before Talk) et TPC (Transmit Power Control)
 
 0510-03
-
-5905,000
-
-– 5925,000
-
-MHz
 
 6000,000
 
@@ -3584,6 +3523,22 @@ utilisation à l’intérieur des véhicules routiers et
 ferroviaires avec TPC (Transmit Power Control)
 
 1023-03
+
+21
+
+784.102.11
+
+Télécommunications
+
+Gamme de fréquences
+(fréquences collectives)
+
+Puissance maximale ou densité maximale
+ou valeur de champ maximale
+
+Utilisation
+
+RIR
 
 6000,000
 
@@ -3655,22 +3610,6 @@ ferroviaires
 
 1023-03
 
-22
-
-784.102.11
-
-Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
-
-Gamme de fréquences
-(fréquences collectives)
-
-Puissance maximale ou densité maximale
-ou valeur de champ maximale
-
-Utilisation
-
-RIR
-
 8500,000
 
 – 10600,000
@@ -3689,13 +3628,13 @@ Cuves avec détection de niveau par onde radio
 
 MHz
 
+25
+
 mW EIRP
 
 Détection de mouvements
 
 1004-02
-
-25
 
 9300,000
 
@@ -3728,6 +3667,8 @@ Radars pour la navigation fluviale intérieure
 0604-02
 
 9500,000
+
+22
 
 – 9975,000
 
@@ -3773,8 +3714,6 @@ Détection de mouvements
 
 1004-05
 
-23
-
 13,400
 
 –
@@ -3790,6 +3729,22 @@ mW EIRP
 Détection de mouvements
 
 1004-06
+
+784.102.11
+
+Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
+
+Gamme de fréquences
+(fréquences collectives)
+
+23
+
+Puissance maximale ou densité maximale
+ou valeur de champ maximale
+
+Utilisation
+
+RIR
 
 14,000
 
@@ -3853,7 +3808,7 @@ GHz
 
 mW peak EIRP
 
-Télématique des transports et du trafic routiers
+Télématique des transports et du trafic
 
 1012-05
 
@@ -3923,17 +3878,6 @@ dBm EIRP/MHz
 Cuves avec détection de niveau par onde radio
 
 1004-11
-
-784.102.11
-
-Télécommunications
-
-Gamme de fréquences
-(fréquences collectives)
-
-Utilisation
-
-RIR
 
 24,250
 
@@ -4048,6 +3992,19 @@ Cuves avec détection de niveau par onde radio
 
 1004-12
 
+784.102.11
+
+Télécommunications
+
+Gamme de fréquences
+(fréquences collectives)
+
+24
+
+Utilisation
+
+RIR
+
 57,000
 
 –
@@ -4139,20 +4096,19 @@ Applications à courte portée non spécifiques
 GHz
 
 55
+30
 
 dBW EIRP
+dBW EIRP/MHz
 
 Faisceaux hertziens point à point
 
 0302-45
 
-30
-
-dBW EIRP/MHz
-
 64,010
 
-24
+*
+**
 
 Puissance maximale ou densité maximale
 ou valeur de champ maximale
@@ -4192,22 +4148,6 @@ Radars de détection de niveau à bande ultra-large
 
 1004-18
 
-784.102.11
-
-Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
-
-Gamme de fréquences
-(fréquences collectives)
-
-25
-
-Puissance maximale ou densité maximale
-ou valeur de champ maximale
-
-Utilisation
-
-RIR
-
 76,000
 
 –
@@ -4236,7 +4176,7 @@ GHz
 
 W peak EIRP
 
-Télématique des transports et du trafic routiers
+Télématique des transports et du trafic
 
 1012-03
 
@@ -4252,7 +4192,7 @@ GHz
 
 W peak EIRP
 
-Télématique des transports et du trafic routiers
+Télématique des transports et du trafic
 
 1012-04
 
@@ -4304,10 +4244,12 @@ Applications à courte portée non spécifiques
 
 1008-16
 
+Dans cette gamme de fréquences, seuls sont exemptés les canaux indiqués dans la RIR correspondante.
+Pour équipements radio avec antenne interne: ERP
+
+Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
+
 784.102.11
-
-Télécommunications
-
 Annexe 214
 (art.13)
 
@@ -4338,7 +4280,7 @@ radioamateur novice
 
 15
 
-26
+25
 
 2
 1
@@ -4350,3 +4292,9 @@ en vigueur depuis le 1er sept. 2009 (RO 2009 4231).
 Le texte des prescriptions d’examen peut être obtenu auprès de l’Office fédéral de la
 communication, rue de l’Avenir 44, case postale, 2501 Bienne ou à l’adresse Internet
 suivante: www.bakom.ch > Fréquences et antennes > Examens de radiocommunication.
+
+784.102.11
+
+26
+
+Télécommunications
