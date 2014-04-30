@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "720.21"
 title: "Verordnung des Regierungsrates zum Gesetz über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2008-01-12"
-source: "https://www.lexfind.ch/tolv/89823/de"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/214217/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18115"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zum Gesetz über das
 öffentliche Beschaffungswesen
-vom 23. März 2004 (Stand 12. Januar 2008)
+vom 23. März 2004 (Stand 1. Mai 2014)
 
 1. Allgemeines
 § 1
@@ -21,9 +21,9 @@ Geltungsbereich
 1 Diese Verordnung regelt die Vergabe von öffentlichen Liefer-, Dienstleistungsund Bauaufträgen unter Berücksichtigung des internationalen Rechtes, des Bundesrechtes und des interkantonalen Rechtes.
 § 2
 Begriffe, Schwellenwerte
-1 Vergaben im Staatsvertragsbereich sind Vergaben gemäss Anhang 1 Buchstaben a
-und b der interkantonalen Vereinbarung über das öffentliche Beschaffungswesen
-(IVöB)1), deren Auftragswerte die entsprechenden Schwellenwerte übersteigen.
+1 Vergaben im Staatsvertragsbereich sind Vergaben gemäss Anhang 1 lit. a und lit. b
+der interkantonalen Vereinbarung über das öffentliche Beschaffungswesen (IVöB) 1),
+deren Auftragswerte die entsprechenden Schwellenwerte übersteigen.
 2 Vergaben im von Staatsverträgen nicht erfassten Bereich sind alle übrigen von der
 IVöB und dem Gesetz erfassten Vergaben.
 3 Die massgebenden Schwellenwerte sowie die unterstellten Auftraggeberinnen und
@@ -35,11 +35,12 @@ Nicht unterstellte Unternehmen
 1 Die Kantonalbank ist der IVöB und dem Gesetz nicht unterstellt.
 § 4
 Andere Vereinbarungen
-1 Soweit erforderlich schliesst der Regierungsrat andere Vereinbarungen gemäss Artikel 2 IVöB ab.
+1 Soweit erforderlich schliesst der Regierungsrat andere Vereinbarungen gemäss
+Art. 2 IVöB ab.
 
 1)
 
-720.1
+RB 720.1
 
 * Änderungstabelle am Schluss des Erlasses
 
@@ -87,13 +88,17 @@ unterschieden.
 
 RRV öffentliches Beschaffungswesen (VöB)
 
+§ 9
+
 720.21
 
-§ 9
 Bagatellklausel
-1 Bauaufträge im Staatsvertragsbereich, die je einzeln den Wert von zwei Millionen
+
+Bauaufträge im Staatsvertragsbereich, die je einzeln den Wert von zwei Millionen
 Franken nicht erreichen und zusammengerechnet 20 Prozent des Wertes des gesamten Bauwerkes nicht überschreiten, müssen mindestens nach den Bestimmungen
 des von Staatsverträgen nicht erfassten Bereiches vergeben werden.
+1
+
 § 10
 Umgehungsverbot
 1 Ein Auftrag darf nicht in der Absicht aufgeteilt werden, die Anwendung der Vergabebestimmungen zu umgehen.
@@ -104,22 +109,22 @@ Anwendung der einzelnen Vergabeverfahren
 1 Das offene oder das selektive Verfahren ist zulässig für alle Vergaben. Es findet
 zwingend Anwendung bei Vergaben
 1.
-für Liefer- und Dienstleistungsaufträge sowie für Aufträge im Baunebengewerbe ab Fr. 250 000.–,
+für Liefer- und Dienstleistungsaufträge sowie für Aufträge im Baunebengewerbe ab Fr. 250'000,
 2.
-für Aufträge im Bauhauptgewerbe ab Fr. 500 000.–.
+für Aufträge im Bauhauptgewerbe ab Fr. 500'000.
 2 Das Einladungsverfahren ist zulässig bei Vergaben
 1.
-für Liefer- und Dienstleistungsaufträge sowie für Aufträge im Baunebengewerbe unter Fr. 250 000.–,
+für Liefer- und Dienstleistungsaufträge sowie für Aufträge im Baunebengewerbe unter Fr. 250'000,
 2.
-für Aufträge im Bauhauptgewerbe unter Fr. 500 000.–.
+für Aufträge im Bauhauptgewerbe unter Fr. 500'000.
 3 Das freihändige Verfahren ist zulässig bei Vergaben
 1.
-für Lieferaufträge unter Fr. 100 000.–,
+für Lieferaufträge unter Fr. 100'000,
 2.
 für Dienstleistungsaufträge sowie für Aufträge im Baunebengewerbe unter
-Fr. 150 000.–,
+Fr. 150'000,
 3.
-für Aufträge im Bauhauptgewerbe unter Fr. 300 000.–.
+für Aufträge im Bauhauptgewerbe unter Fr. 300'000.
 4 In den besonderen Fällen gemäss § 15 ist das freihändige Verfahren bei allen Vergaben zulässig.
 § 12
 Offenes Verfahren
@@ -135,8 +140,7 @@ Teilnahme einreichen, wobei auch eine Übermittlung durch Telefax genügt.
 
 RRV öffentliches Beschaffungswesen (VöB)
 
-Nach Erhalt des Teilnahmeantrages bestimmt die Auftraggeberin oder der Auftraggeber aufgrund der Eignung nach den §§ 31 oder 32 die Anbieter, die ein Angebot
-unterbreiten können.
+Nach Erhalt des Teilnahmeantrages bestimmt die Auftraggeberin oder der Auftraggeber aufgrund der Eignung nach § 31 oder § 32 die Anbieter, die ein Angebot unterbreiten können.
 3 Die Anzahl der zur Angebotseinreichung einzuladenden Anbieter kann beschränkt
 werden, wenn die rationelle Durchführung des Vergabeverfahrens es erfordert. Sie
 darf, wenn es genügend geeignete Anbieter gibt, nicht kleiner als drei sein.
@@ -202,21 +206,22 @@ den Wert und die Art der beschafften Leistung;
 3.
 das Ursprungsland der Leistung;
 4.
-die Bestimmung von Absatz 1, nach welcher der Auftrag freihändig vergeben
+die Bestimmung von Abs. 1, nach welcher der Auftrag freihändig vergeben
 wurde.
 § 16
 Planungs- und Gesamtleistungswettbewerbe
 1 Wer einen Planungs- oder Gesamtleistungswettbewerb veranstaltet, regelt unter
 sinngemässer Anwendung der Grundsätze der IVöB 2) das Verfahren im Einzelfall in
-den Wettbewerbsbedingungen. Die Auftraggeberin oder der Auftraggeber kann dabei ganz oder teilweise auf einschlägige Bestimmungen von Fachverbänden verwei sen.
-2 Für die Ermittlung des Schwellenwertes und die Wahl des Verfahrens ist die Summe der Preise und Ankäufe sowie des im Wettbewerbsprogramm definierten Wertes
-eines Folgeauftrages massgebend.
-
+den Wettbewerbsbedingungen. Die Auftraggeberin oder der Auftraggeber kann dabei ganz oder teilweise auf einschlägige Bestimmungen von Fachverbänden verweisen.
+2 Für die Ermittlung des Schwellenwertes und die Wahl des Verfahrens ist die Summe der Preise, Entschädigungen und Ankäufe sowie des im Wettbewerbsprogramm
+definierten Wertes eines Folgeauftrages massgebend. *
+3 Planungs- und Gesamtleistungswettbewerbe können ein- oder mehrstufig, anonym
+oder nicht anonym durchgeführt werden. *
 1)
 2)
 
-720.2
-720.1
+RB 720.2
+RB 720.1
 
 5
 
@@ -224,12 +229,16 @@ eines Folgeauftrages massgebend.
 
 RRV öffentliches Beschaffungswesen (VöB)
 
+Bei mehrstufigen Planungs- und Gesamtleistungswettbewerben erfolgt die Zulassung zur nächsten Stufe durch Verfügung. *
+4
+
 § 17
 Arbeits- oder Bietergemeinschaften
 1 Wird die Bildung von Arbeits- oder Bietergemeinschaften in der Ausschreibung
 oder in den Ausschreibungsunterlagen nicht ausdrücklich ausgeschlossen oder eingeschränkt, können mehrere Anbieterinnen oder Anbieter ein gemeinsames Angebot
 einreichen.
 2 Die Zusammensetzung der Arbeits- oder Bietergemeinschaften darf bis zum Abschluss des Vergabeverfahrens nicht verändert werden.
+3 Bei mehrstufigen Planungs- und Gesamtleistungswettbewerben können im Wettbewerbsprogramm Ausnahmen von Abs. 2 festgelegt werden. *
 § 18
 Untervergaben
 1 Die Auftraggeberin oder der Auftraggeber kann von den Anbietern folgende Angaben verlangen:
@@ -253,14 +262,16 @@ Form
 mindestens im kantonalen Amtsblatt.
 2 Im Einladungsverfahren und bei der freihändigen Vergabe erfolgt die Einladung
 durch direkte Mitteilung.
-3 Aufträge, die für einen bestimmten Zeitraum geplant sind, können gesamthaft in einer einzigen Publikation veröffentlicht werden.
-4 Die Publikation von Aufträgen kann auch zusammen mit der Bekanntmachung eines Prüfungsverfahrens gemäss § 32 Absatz 4 erfolgen.
 
 6
 
 RRV öffentliches Beschaffungswesen (VöB)
 
 720.21
+
+Aufträge, die für einen bestimmten Zeitraum geplant sind, können gesamthaft in einer einzigen Publikation veröffentlicht werden.
+4 Die Publikation von Aufträgen kann auch zusammen mit der Bekanntmachung eines Prüfungsverfahrens gemäss § 32 Abs. 4 erfolgen.
+3
 
 § 21
 Angaben
@@ -306,20 +317,15 @@ Name und Anschrift der Auftraggeberin oder des Auftraggebers;
 Gegenstand und Umfang des Auftrages;
 3.
 die Bezeichnung der Stelle, wo zusätzliche Auskünfte verlangt werden können;
-4.
-Sprache der Angebote und Unterlagen;
-5.
-Ort und Zeitpunkt für die Einreichung eines Angebotes;
-6.
-Dauer der Verbindlichkeit des Angebotes;
-7.
-Eignungskriterien und zu erbringende Nachweise;
-8.
-die erforderlichen technischen Spezifikationen;
 
 7
 
 720.21
+4.
+5.
+6.
+7.
+8.
 9.
 10.
 11.
@@ -328,6 +334,11 @@ die erforderlichen technischen Spezifikationen;
 
 RRV öffentliches Beschaffungswesen (VöB)
 
+Sprache der Angebote und Unterlagen;
+Ort und Zeitpunkt für die Einreichung eines Angebotes;
+Dauer der Verbindlichkeit des Angebotes;
+Eignungskriterien und zu erbringende Nachweise;
+die erforderlichen technischen Spezifikationen;
 besondere Bedingungen betreffend Varianten, Teilangebote und Bildung von
 Losen;
 die Zuschlagskriterien in der Reihenfolge ihrer Gewichtung;
@@ -335,7 +346,7 @@ Zahlungsbedingungen;
 den Hinweis auf die ausschliessliche Anwendbarkeit des schweizerischen
 Rechtes auf die Vertragsverhältnisse und auf den Gerichtsstand am Sitz des
 Auftraggebers oder der Auftraggeberin;
-die Hinweise auf das Einsichtsrecht sowie allfällige Konventionalstrafen gemäss den §§ 40 und 50.
+die Hinweise auf das Einsichtsrecht sowie allfällige Konventionalstrafen gemäss § 40 und § 50.
 
 § 24
 Technische Spezifikationen
@@ -348,7 +359,7 @@ auf der Grundlage von internationalen Normen und, wenn solche fehlen oder
 im von Staatsverträgen nicht erfassten Bereich, von den in der Schweiz verwendeten technischen Normen definiert.
 2 Anforderungen oder Hinweise in Bezug auf besondere Handelsmarken oder Handelsnamen, Patente, Muster oder Typen sowie auf einen bestimmten Ursprung oder
 Produzenten sind nur zulässig, wenn es keine hinreichend genaue oder verständliche
-Art und Weise der Beschreibung des Beschaffungsbedarfs gibt, und in die Vergabe unterlagen die Worte «oder gleichwertig» einbezogen werden.
+Art und Weise der Beschreibung des Beschaffungsbedarfs gibt, und in die Vergabeunterlagen die Worte «oder gleichwertig» einbezogen werden.
 3 Weicht ein Anbieter von diesen Normen ab, so hat er die Gleichwertigkeit dieser
 technischen Spezifikationen zu beweisen.
 4 Die Auftraggeberinnen oder Auftraggeber dürfen nicht auf eine den Wettbewerb
@@ -359,19 +370,21 @@ können.
 Auskünfte
 1 Die Auftraggeberinnen oder Auftraggeber beantworten innert kurzer Frist Anfragen zu den Ausschreibungsunterlagen, soweit die Zusatzinformationen den Anbietern nicht unzulässige Vorteile im weiteren Verfahren gewähren.
 2 Wichtige Auskünfte an einen Anbieter müssen gleichzeitig auch allen anderen mitgeteilt werden.
-§ 26
-Vertraulichkeit und Urheberrechte
-1 Eingereichte Unterlagen müssen, soweit Geschäfts- und Fabrikationsgeheimnisse
-betroffen sind, vertraulich behandelt werden.
 
 8
 
 RRV öffentliches Beschaffungswesen (VöB)
 
+§ 26
+
 720.21
 
-Diese Unterlagen dürfen ohne das Einverständnis des Anbieters oder ohne gesetzliche Grundlage weder genutzt noch an Dritte weitergeleitet oder diesen bekannt ge macht werden.
-2
+Vertraulichkeit und Urheberrechte
+
+Eingereichte Unterlagen müssen, soweit Geschäfts- und Fabrikationsgeheimnisse
+betroffen sind, vertraulich behandelt werden.
+2 Diese Unterlagen dürfen ohne das Einverständnis des Anbieters oder ohne gesetzliche Grundlage weder genutzt noch an Dritte weitergeleitet oder diesen bekannt ge macht werden.
+1
 
 4.3. Fristen
 § 27
@@ -383,10 +396,10 @@ des Antrags oder des Angebots haben. Sie oder er trägt dabei insbesondere der K
 rechtzeitig bekannt zu geben.
 § 28
 Mindestfristen im von Staatsverträgen nicht erfassten Bereich
-1 Unter Vorbehalt von Absatz 2 dürfen die Fristen im von Staatsverträgen nicht erfassten Bereich nicht kürzer sein als 20 Tage.
+1 Unter Vorbehalt von Abs. 2 dürfen die Fristen im von Staatsverträgen nicht erfassten Bereich nicht kürzer sein als 20 Tage.
 2 Die Fristen können bis auf 10 Tage verkürzt werden:
 1.
-in dringenden Fällen, welche eine Einhaltung der Frist nach Absatz 1 unpraktikabel machen;
+in dringenden Fällen, welche eine Einhaltung der Frist nach Abs. 1 unpraktikabel machen;
 2.
 bei selektiven Verfahren mit Verwendung von Listen von qualifizierten Anbietern, sofern nichts anderes vereinbart wird.
 § 29
@@ -403,12 +416,13 @@ Tage sein, gerechnet vom Zeitpunkt, zu dem die Einladung zur Angebotsabgabe erge
 9
 
 720.21
+§ 30
 
 RRV öffentliches Beschaffungswesen (VöB)
 
-§ 30
 Ausnahmen
-1 Die Fristen gemäss § 29 können in folgenden Fällen verkürzt werden:
+
+Die Fristen gemäss § 29 können in folgenden Fällen verkürzt werden:
 1.
 bis auf 24 Tage, in Ausnahmefällen auf 10 Tage, wenn eine besondere Anzeige innerhalb von 40 Tagen bis längstens 12 Monate im Voraus erfolgt ist, welche die Angaben gemäss § 21 und den Hinweis enthält, dass sich interessierte
 Anbieter bei der bezeichneten Stelle zu melden haben und zusätzliche Auskünfte verlangt werden können;
@@ -417,6 +431,7 @@ bis auf 24 Tage, wenn es sich um eine zweite oder eine weitere Ausschreibung
 von Aufträgen wiederkehrender Art handelt;
 3.
 bis auf 10 Tage in dringlichen Fällen, welche eine Einhaltung der Fristen gemäss § 29 unpraktikabel machen.
+1
 
 5. Eignung der Anbieterinnen und Anbieter
 § 31
@@ -446,7 +461,7 @@ Prüfungsergebnis zum Zeitpunkt der Prüfung wiedergibt.
 
 10
 
-720.1
+RB 720.1
 
 RRV öffentliches Beschaffungswesen (VöB)
 
@@ -459,7 +474,7 @@ Ausschluss aus der Liste richtet sich nach § 36 und muss schriftlich begründet
 § 33
 Wirkung der Listen und des Zertifikats
 1 Wird für bestimmte Arbeitsgattungen eine ständige Liste geführt, sind die Auftraggeberinnen oder Auftraggeber verpflichtet, bei der Vergabe entsprechender Aufträge
-im Einladungsverfahren sowie im selektiven oder offenen Verfahren von den Anbietern die Einreichung des gültigen Zertifikats gemäss § 32 Absatz 5 zu verlangen.
+im Einladungsverfahren sowie im selektiven oder offenen Verfahren von den Anbietern die Einreichung des gültigen Zertifikats gemäss § 32 Abs. 5 zu verlangen.
 2 Anbieter, die kein Zertifikat vorlegen, haben die für die Erlangung des Zertifikats
 erforderlichen Bescheinigungen und Angaben im Einzelfall mit dem Angebot einzureichen.
 
@@ -469,7 +484,7 @@ Einreichung
 1 Das Angebot muss innerhalb der Frist schriftlich, durch direkte Übergabe oder per
 Post vollständig bei der in der Ausschreibung genannten Stelle eintreffen.
 2 Das Angebot muss mit der rechtsgültigen oder beglaubigten Unterschrift versehen
-sein, soweit nicht die elektronische Einreichung gemäss Absatz 6 zulässig ist.
+sein, soweit nicht die elektronische Einreichung gemäss Abs. 6 zulässig ist.
 3 Das Angebot darf nach Ablauf der Frist nicht mehr geändert werden.
 4 Das Angebot muss in der Sprache des Vergabeverfahrens abgefasst werden.
 5 Die Ausarbeitung des Antrages auf Teilnahme im selektiven Verfahren oder des
@@ -513,7 +528,7 @@ der Auftraggeberin oder dem Auftraggeber falsche Auskünfte erteilt hat;
 3.
 Steuern, Sozialabgaben oder andere öffentliche Gebühren nicht bezahlt hat;
 4.
-den Grundsätzen von Artikel 11 Buchstaben a, e, f und g IVöB1) nicht nachkommt;
+den Grundsätzen von Art. 11 lit. a, lit. e bis lit. g IVöB1) nicht nachkommt;
 5.
 Abreden getroffen hat, die den wirksamen Wettbewerb beseitigen oder erheblich beeinträchtigen;
 6.
@@ -530,18 +545,18 @@ oder der verlangten Unterlagen oder Änderung der Ausschreibungsunterlagen;
 10. die Zusammensetzung der Arbeits- oder Bietergemeinschaft vor dem Abschluss des Vergabeverfahrens verändert hat;
 11. im Sinne von § 19 vorbefasst ist.
 2 Bei der Vergabe von Aufträgen sind in den Schranken des Bundesgesetzes über
-den Binnenmarkt2) nur Angebote von Anbietern zu berücksichtigen, welche die Arbeitsschutzbestimmungen sowie die Arbeitsbedingungen der Gesamtarbeitsverträge,
-der Normalarbeitsverträge oder bei deren Fehlen die branchenüblichen Vorschriften
-einhalten, die an den Orten gelten, wo die Arbeiten ausgeführt werden.
+den Binnenmarkt2) nur Angebote von Anbietern zu berücksichtigen, welche die
+Arbeitsschutzbestimmungen sowie die Arbeitsbedingungen der Gesamtarbeitsverträge, der Normalarbeitsverträge oder bei deren Fehlen die branchenüblichen Vorschriften einhalten, die an den Orten gelten, wo die Arbeiten ausgeführt werden.
 § 37
 Prüfung
 1 Die Angebote werden nach einheitlichen Kriterien fachlich und rechnerisch geprüft. Es können Dritte als Sachverständige eingesetzt werden.
+
 1)
 2)
 
 12
 
-720.1
+RB 720.1
 SR 943.02
 
 RRV öffentliches Beschaffungswesen (VöB)
@@ -558,12 +573,12 @@ Erläuterungen
 schriftlich festgehalten.
 § 39
 Verbot von Abgebotsrunden
-1 Verhandlungen zwischen der Auftraggeberin oder dem Auftraggeber und den Anbietern über Preise und Preisnachlässe sind unter Vorbehalt von Absatz 2 unzulässig.
+1 Verhandlungen zwischen der Auftraggeberin oder dem Auftraggeber und den Anbietern über Preise und Preisnachlässe sind unter Vorbehalt von Abs. 2 unzulässig.
 2 Im freihändigen Verfahren sind Verhandlungen zulässig.
 § 40
 Ungewöhnlich niedrige Angebote
 1 Werden ungewöhnlich niedrige Angebote eingereicht, kann die Auftraggeberin
-oder der Auftraggeber bei den Anbietern Erkundigungen einziehen, um sich zu ver gewissern, dass diese die Teilnahmebedingungen einhalten und die Auftragsbedingungen erfüllen können.
+oder der Auftraggeber bei den Anbietern Erkundigungen einziehen, um sich zu vergewissern, dass diese die Teilnahmebedingungen einhalten und die Auftragsbedingungen erfüllen können.
 § 41
 Gültigkeit der Offerten
 1 Während der Dauer von Rechtsmittelverfahren ruhen die Fristen für die Gültigkeit
@@ -580,13 +595,16 @@ dem Kriterium des niedrigsten Preises erfolgen.
 13
 
 720.21
+§ 43
 
 RRV öffentliches Beschaffungswesen (VöB)
 
-§ 43
 Aufteilung des Auftrages
-1 Die Auftraggeberin oder der Auftraggeber kann den Auftrag nur dann und insoweit
+
+Die Auftraggeberin oder der Auftraggeber kann den Auftrag nur dann und insoweit
 aufteilen und an verschiedene Anbieter vergeben, wenn sie oder er dies in den Ausschreibungsunterlagen bekannt gemacht hat oder vor der Vergabe das Einverständnis der voraussichtlich zu Beauftragenden eingeholt hat.
+1
+
 § 44
 Bekanntmachung des Zuschlags
 1 Die Auftraggeberin oder der Auftraggeber veröffentlicht mindestens im Amtsblatt
@@ -671,17 +689,18 @@ angemessene Konventionalstrafe festlegen, sofern dies in den Ausschreibungsunter
 
 1)
 
-720.1
+RB 720.1
 
 15
 
 720.21
+§ 51
 
 RRV öffentliches Beschaffungswesen (VöB)
 
-§ 51
 Archivierung
-1 Soweit nicht weitergehende Bestimmungen bestehen, werden die Vergabeakten
+
+Soweit nicht weitergehende Bestimmungen bestehen, werden die Vergabeakten
 während dreier Jahre nach dem rechtsgültigen Abschluss des Verfahrens aufbewahrt.
 2 Zu den Vergabeakten gehören:
 1.
@@ -698,11 +717,13 @@ Verfügungen im Rahmen des Vergabeverfahrens;
 das berücksichtigte Angebot;
 7.
 Berichte über im Staatsvertragsbereich freihändig vergebene Aufträge gemäss
-§ 15 Absatz 2.
+§ 15 Abs. 2.
+1
+
 § 52 *
 Anfechtbare Entscheide
-1 In freihändigen Vergabeverfahren nach § 11 Absatz 3 und § 15 werden keine selbständig anfechtbaren Verfügungen gemäss Artikel 15 Absatz 1bis Buchstaben a, d
-und e IVöB1) erlassen.
+1 In freihändigen Vergabeverfahren nach § 11 Abs. 3 und § 15 werden keine selbständig anfechtbaren Verfügungen gemäss Art. 15 Abs. 1bis lit. a, lit. d und lit. e
+IVöB1) erlassen.
 § 53
 Zustellung von Entscheiden des Verwaltungsgerichtes
 1 Das Verwaltungsgericht stellt eine Ausfertigung ihrer im Anwendungsbereich der
@@ -725,16 +746,19 @@ Aufhebung bisherigen Rechtes
 
 16
 
-720.1
+RB 720.1
 
 RRV öffentliches Beschaffungswesen (VöB)
 
+§ 56
+
 720.21
 
-§ 56
 Inkrafttreten
-1 Das Gesetz betreffend die Änderung des Gesetzes über das öffentliche Beschaffungswesen vom 3. Dezember 2003 sowie diese Verordnung treten auf den
+
+Das Gesetz betreffend die Änderung des Gesetzes über das öffentliche Beschaffungswesen vom 3. Dezember 2003 sowie diese Verordnung treten auf den
 1. April 2004 in Kraft.
+1
 
 17
 
@@ -744,24 +768,49 @@ RRV öffentliches Beschaffungswesen (VöB)
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
+§ 16 Abs. 2
+§ 16 Abs. 3
+§ 16 Abs. 4
+§ 17 Abs. 3
 § 36 Abs. 1, 8.
 § 52
 
 18
 
 Beschluss
+23.03.2004
+15.04.2014
+15.04.2014
+15.04.2014
+15.04.2014
 08.01.2008
 08.01.2008
 
 Inkrafttreten
+01.04.2004
+01.05.2014
+01.05.2014
+01.05.2014
+01.05.2014
 12.01.2008
 12.01.2008
 
 Änderung
+Erstfassung
+geändert
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 
 Amtsblatt
+ABl. 12/2004
+16/2014
+16/2014
+16/2014
+16/2014
 2/2008
 2/2008
 
