@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "814.31"
 title: "LOI sur la protection des eaux contre la pollution"
 lang: "fr"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/119956/fr"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/119968/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21716"
 format: "pdf"
 ---
 
-Adopté le 17.09.1974, entrée en vigueur le 02.12.1974 - Etat au 01.11.2012 (en vigueur)
+Adopté le 17.09.1974, entrée en vigueur le 02.12.1974 - Etat au 01.05.2014 (en vigueur)
 
 LOI
 sur la protection des eaux contre la pollution
@@ -137,7 +137,7 @@ POLICE DE LA PROTECTION DES EAUX
 Art. 8
 Organisation 4
 1
-Les centres de renfort désignés par le département sont chargés, au sens de l'article 5, alinéa 3, de la loi fédérale Ade
+Les centres de renfort désignés par le département sont chargés, au sens de l'article 5, alinéa 3, de la loi fédérale de
 prendre toutes les mesures nécessaires pour prévenir ou combattre les cas accidentels de pollution. Leur organisation est
 définie par voie réglementaire. Le département avec le concours du Laboratoire cantonal édicte les prescriptions relatives à
 l'équipement, au matériel et aux véhicules de ces centres de renfort, ainsi qu'à la formation de leur personnel.
@@ -169,7 +169,7 @@ la cause, ainsi que les frais liés à la prévention d'un danger de pollution.
 3
 
 Les avances de frais faites par l'Etat lui sont remboursées. Il en va de même des dépenses occasionnées par l'intervention
-des services publics qui sont facturées sur la base d'un tarif établi par le Conseil d'Etat A.
+des services publics qui sont facturées sur la base d'un tarif établi par le Conseil d'Etat.
 4
 
 …
@@ -177,7 +177,7 @@ des services publics qui sont facturées sur la base d'un tarif établi par le C
 5
 
 Une fois devenue définitive, cette décision vaut titre exécutoire au sens de l'article 80 de la loi sur la poursuite pour dettes
-et la faillite B.
+et la faillite.
 Art. 10
 Droit de pénétrer sur les fonds privés
 1
@@ -928,11 +928,11 @@ articles 70 et 72 de la loi fédérale, conformément aux dispositions du Code d
 Elle est sans préjudice du droit de l'Etat ou de la commune d'exiger la réparation du dommage causé par l'auteur de
 l'infraction.
 Art. 74
-Hypothèque légale 12
+Hypothèque légale 12, 14
 1
-Les créances de l'Etat résultant de la présente loi, ainsi que le remboursement des frais assurés par l'Etat pour l'exécution
-des décisions par substitution, sont garantis par une hypothèque légale privilégiée conformément au code de droit privé
-judiciaire vaudois A.
+Les créances de l'Etat et des communes résultant de la présente loi, ainsi que le remboursement des frais assurés par l'Etat
+ou les communes pour l'exécution des décisions par substitution, sont garantis par une hypothèque légale privilégiée
+conformément au code de droit privé judiciaire vaudoisA.
 2
 
 Dans le cas des articles 34 et 72 ci-dessus, la durée de l'hypothèque légale est de dix ans.
@@ -993,7 +993,7 @@ Approbation du Conseil fédéral : 02.12.1974 ; 28.02.1977 pour la modification 
 modification du 18.12.1989.
 
 en vigueur
-Etat au 01.11.2012
+Etat au 01.05.2014
 
 Tableau des modifications ( LPEP )
 
@@ -2140,6 +2140,67 @@ Modification
 
 historique
 
+814.31-14
+
+modif. en
+
+(RA/FAO 18.02.2014)
+
+ev le 01.05.2014
+
+(RA/FAO 02/06.05.2014)
+
+bloc le 04.02.2014
+Actes liés
+Art.
+74
+
+Alinéa(s)
+1
+
+814.31-15
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 20.05.2014)
+
+historique
+
+ev le 01.09.2014
+
+(RA/FAO 26.08.2014)
+
+bloc le 06.05.2014
+Actes liés
+Art.
+8
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Abrogation
+
+historique
+
+9
+
+Abrogation
+
+historique
+
+10
+
+Abrogation
+
+historique
+
 Tableau des commentaires (LPEP)
 
 814.31
@@ -2166,7 +2227,7 @@ Art. 3
 
 lien vers article
 
-Comm. A : Actuellement Département de la sécurité et de l'envrionnement
+Comm. A : Actuellement Département du territoire et de l'envrionnement
 Comm. B : Le service de la consommation et des affaires vétérinaires
 
 Art. 4
@@ -2181,22 +2242,8 @@ Art. 5
 
 lien vers article
 
-Comm. A : Actuellement Département de l'intérieur
+Comm. A : Actuellement Département des institutions et de la sécurité
 Comm. B : Service des communes et des relations institutionnelles
-
-Art. 8
-
-lien vers article
-
-Comm. A : Loi fédérale du 24.01.1991 sur la protection des eaux (RS 814.20)
-
-Art. 9
-
-lien vers article
-
-Comm. A : Règlement du 12.02.1997 sur l'organisation des centres de renfort DCH, chimiques et radioactif
-et sur la fixation des frais d'intervention et autres mesures y relatives (RSV 814.31.4)
-Comm. B : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
 
 Art. 14
 
@@ -2301,6 +2348,7 @@ Art. 62a
 lien vers article
 
 Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
+
 Comm. B : Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire
 et les constructions (RSV 700.11.1)
 Comm. B : Règlement du 19.09.1986 d'application de la loi du 4 décembre 1985 sur l'aménagement du
