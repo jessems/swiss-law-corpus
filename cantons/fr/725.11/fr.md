@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "725.11"
 title: "Tierschutzreglement"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/31720/fr"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/31721/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6520"
 format: "pdf"
 ---
@@ -308,7 +308,6 @@ internationaux
 Le Service est compétent pour délivrer aux entreprises de transport
 international d’animaux dont le siège est situé dans le canton de Fribourg
 l’autorisation cantonale prévue par la législation fédérale.
-
 Art. 21
 
 b) Contrôle des transports d’animaux
@@ -326,17 +325,16 @@ Contrôle des formations
 Le Service est compétent pour contrôler, par sondage, l’accomplissement
 des formations exigées par le droit fédéral pour abattre, assommer et
 saigner les animaux de boucherie.
-F. Publicité et manifestations publiques avec des animaux vivants
+F. Commerce d’animaux et publicité au moyen d’animaux
 Art. 23
-1 Les manifestations publiques de portée régionale ou suprarégionale qui
-
-impliquent l’utilisation d’animaux vivants sont sujettes à autorisation, en
-application de la législation fédérale sur les épizooties.
+Le commerce d’animaux ou la publicité qui impliquent l’utilisation
+d’animaux vivants sont sujets à autorisation du Service.
 2 Le Service peut subordonner ces autorisations à des conditions et les lier à
-des charges relevant, notamment, de la législation sur la protection des
-animaux.
-3 Au surplus, la législation d’application de la législation fédérale sur les
-épizooties est réservée.
+des charges.
+1
+
+3 Les dispositions de la législation sur les épizooties sont réservées.
+
 CHAPITRE 3
 Droit d’accès et frais de procédure
 Art. 24
@@ -346,18 +344,18 @@ Droit d’accès
 Le droit d’accès, au sens de l’article 39 LPA, s’étend aux organismes dont
 les services ont été requis, à la condition qu’ils se présentent en même
 temps que l’autorité.
+Art. 25
+
+Frais de procédure
+
+Les frais de procédure du Service font l’objet d’une ordonnance spécifique.
 
 7
 
 Protection des animaux – R
 
-Art. 25
-
 725.11
 
-Frais de procédure
-
-Le Conseil d’Etat fixe les frais de procédure dans une ordonnance séparée.
 CHAPITRE 4
 Dispositions finales
 Art. 26
@@ -381,9 +379,7 @@ L’ordonnance du 29 juin 2004 concernant l’hygiène des piscines et des
 plages de baignade publiques (RSF 821.41.24) est modifiée comme il suit :
 ...
 Art. 28
-
 b) Epizooties
-
 L’arrêté du 9 février 1971 d’application de la législation fédérale sur les
 épizooties (RSF 914.10.11) est modifié comme il suit :
 ...
@@ -399,14 +395,15 @@ Directions du Conseil d’Etat et de la Chancellerie d’Etat (RSF
 2. règlement du 11 mars 2008 sur la détention des chiens (RSF 725.31) ;
 3. ordonnance du 1er décembre 2003 concernant les marchandises
 dangereuses transportées par route (RSF 781.82) ;
+4. arrêté du 10 avril 1990 d’exécution de l’ordonnance fédérale sur les
+substances dangereuses pour l’environnement (RSF 810.13) ;
+
 8
 
 Protection des animaux – R
 
 725.11
 
-4. arrêté du 10 avril 1990 d’exécution de l’ordonnance fédérale sur les
-substances dangereuses pour l’environnement (RSF 810.13) ;
 5. arrêté du 23 juin 1992 d’exécution de dispositions fédérales sur la
 protection contre les accidents majeurs (RSF 810.14) ;
 6. arrêté du 4 juin 1973 d’exécution de la loi fédérale du 21 mars 1969 sur
@@ -442,6 +439,7 @@ flore, de la chasse et de la pêche (RSF 922.21) ;
 établissements publics et la danse (RSF 952.11) ;
 20. directives du 28 novembre 1997 pour la construction et l’aménagement
 des établissements publics (RSF 952.171).
+
 9
 
 Protection des animaux – R
