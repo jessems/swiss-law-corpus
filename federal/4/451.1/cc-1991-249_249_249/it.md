@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/249_249_249"
 title: "Ordinanza del 16 gennaio 1991 sulla protezione della natura e del paesaggio (OPN)"
 short: "OPN"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/249_249_249/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-249_249_249-20140101-it-pdf-a.pdf"
+version: "2014-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/249_249_249/20140501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-249_249_249-20140501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione della natura e del paesaggio
 451.1
 
 (OPN)
-del 16 gennaio 1991 (Stato 1° gennaio 2014)
+del 16 gennaio 1991 (Stato 1° maggio 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 26 della legge federale del 1° luglio 19661 sulla protezione
@@ -1120,20 +1120,14 @@ decisioni riguardanti il ripristino (art. 24e LPN);
 e.71
 
 decisioni riguardanti le costruzioni, gli impianti e le modifiche della configurazione del terreno nei biotopi d’importanza nazionale (art. 18a LPN) o nelle
-zone palustri (art. 23b LPN).
+zone palustri (art. 23b LPN);
 
+f.72 approvazioni dei piani d’utilizzazione (art. 26 della L del 22 giu. 197973 sulla
+pianificazione del territorio), se sono pregiudicati paesaggi, monumenti naturali, biotopi o zone palustri d’importanza nazionale.
 3 Se la CFNP, la CFMS, l’UFAM, l’UFC e l’USTRA hanno collaborato ad un pro-
 
 getto giusta l’articolo 2, l’autorità competente comunica loro, su domanda, le relative
 decisioni.
-Art. 27a72
-
-Sorveglianza e controllo dei risultati
-
-1 L’UFAM provvede alla sorveglianza della diversità biologica e si adopera per
-
-coordinarla con altre misure relative al monitoraggio ambientale. I Cantoni possono
-completare tale sorveglianza. Essi la coordinano con l’UFAM mettendogli a disposizione i propri atti.
 
 68
 69
@@ -1141,6 +1135,7 @@ completare tale sorveglianza. Essi la coordinano con l’UFAM mettendogli a disp
 71
 
 72
+73
 
 Nuovo testo del per. giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996
 (RU 1996 225).
@@ -1151,7 +1146,8 @@ Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 199
 Introdotto dal n. II 1 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la
 semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000
 (RU 2000 703).
-Introdotto dal n. I dell’O del 19 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1869).
+Introdotta dal n. II dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
+RS 700
 
 15
 
@@ -1159,18 +1155,26 @@ Introdotto dal n. I dell’O del 19 giu. 2000, in vigore dal 1° ago. 2000 (RU 2
 
 Protezione della natura e del paesaggio
 
+Art. 27a74
+
+Sorveglianza e controllo dei risultati
+
+1 L’UFAM provvede alla sorveglianza della diversità biologica e si adopera per
+
+coordinarla con altre misure relative al monitoraggio ambientale. I Cantoni possono
+completare tale sorveglianza. Essi la coordinano con l’UFAM mettendogli a disposizione i propri atti.
 2 L’UFAM, l’UFC e l’USTRA effettuano i controlli dei risultati, finalizzati alla
 
 verifica delle misure legali e della loro idoneità. Essi collaborano strettamente con gli
 Uffici federali e i Cantoni interessati.
-Art. 27b73
+Art. 27b75
 
 Geoinformazione
 
 L’UFAM stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i
 geodati di base ai sensi della presente ordinanza per i quali è designato quale servizio
 specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio
-200874 sulla geoinformazione.
+200876 sulla geoinformazione.
 
 Sezione 5: Disposizioni finali
 Art. 28
@@ -1180,12 +1184,12 @@ Abrogazione del diritto previgente
 Sono abrogate:
 a.
 
-l’ordinanza d’esecuzione del 27 dicembre 196675 della legge federale sulla
+l’ordinanza d’esecuzione del 27 dicembre 196677 della legge federale sulla
 protezione della natura e del paesaggio;
 
 b.
 
-la decisione del Consiglio federale del 6 giugno 198876 concernente l’applicazione dell’articolo 18d LPN.
+la decisione del Consiglio federale del 6 giugno 198878 concernente l’applicazione dell’articolo 18d LPN.
 
 Art. 29
 
@@ -1200,21 +1204,19 @@ a.
 i Cantoni provvedono con adeguati provvedimenti d’urgenza affinché lo stato dei biotopi considerati d’importanza nazionale in base alle informazioni e
 alla documentazione disponibili non si deteriori;
 
-b.77 in caso di domande di sussidi l’UFAM stabilisce l’importanza di un biotopo
+b.79 in caso di domande di sussidi l’UFAM stabilisce l’importanza di un biotopo
 o di una zona palustre, caso per caso, sulla base delle informazioni e della
 documentazione disponibili;
-c.78 i Cantoni provvedono con adeguati provvedimenti d’urgenza affinché lo stato delle zone palustri considerate di particolare bellezza e d’importanza
-nazionale in base alle informazioni e alla documentazione disponibili non si
-deteriori.
-73
 74
 75
 76
 77
 78
+79
 
 16
 
+Introdotto dal n. I dell’O del 19 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1869).
 Introdotto dal n. 2 dell’all. 2 all’O del 21 mag. 2008 sulla geoinformazione, in vigore dal
 1° lug. 2008 (RU 2008 2809).
 RS 510.620
@@ -1222,29 +1224,33 @@ RS 510.620
 Non pubblicata nella RU.
 Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996
 (RU 1996 225).
-Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996
-(RU 1996 225).
 
 Protezione della natura e del paesaggio. O
 
 451.1
 
+c.80 i Cantoni provvedono con adeguati provvedimenti d’urgenza affinché lo stato delle zone palustri considerate di particolare bellezza e d’importanza
+nazionale in base alle informazioni e alla documentazione disponibili non si
+deteriori.
 2 Il finanziamento secondo il capoverso 1 lettere a e b è disciplinato dall’articolo 17,
 
-quello secondo il capoverso 1 lettera c dall’articolo 22.79
+quello secondo il capoverso 1 lettera c dall’articolo 22.81
 3 Le autorità e i servizi ufficiali della Confederazione come pure i suoi istituti e
 
 aziende adottano i provvedimenti d’urgenza di cui al capoverso 1 lettere a e c negli
-ambiti che competono loro in virtù della speciale legislazione federale in materia.80
+ambiti che competono loro in virtù della speciale legislazione federale in materia.82
 Art. 30
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° febbraio 1991.
 
-79
 80
+81
+82
 
+Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996
+(RU 1996 225).
 Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996
 (RU 1996 225).
 Introdotto dal n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
@@ -1255,7 +1261,7 @@ Introdotto dal n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1
 
 Protezione della natura e del paesaggio
 
-Allegato 181
+Allegato 183
 (art. 14 cpv. 3)
 
 Elenco degli ambienti naturali degni di protezione
@@ -1316,7 +1322,7 @@ Calthion
 Molinion
 Filipendulion
 
-81
+83
 
 18
 
@@ -1525,7 +1531,7 @@ Luoghi a vegetazione ruderale pluriennale termofila (onopordo tomentoso)
 
 Protezione della natura e del paesaggio
 
-Allegato 282
+Allegato 284
 (art. 20 cpv. 1)
 
 Elenco delle specie vegetali protette
@@ -1608,7 +1614,7 @@ le sottospecie Giglio rosso e cróceo)
 Giglio martagone
 
 Lilium martagon L.
-82
+84
 
 22
 
@@ -1785,7 +1791,7 @@ Agarico gigante
 
 Protezione della natura e del paesaggio. O
 
-Allegato 383
+Allegato 385
 (art. 20 cpv. 2)
 
 Elenco delle specie animali protette
@@ -1861,7 +1867,7 @@ Leste di Brauer
 Simpetro a corpo depresso
 Simpetro dorato
 
-83
+85
 
 Nuovo testo giusta il n. II dell’O del 19 giu. 2000, in vigore dal 1° ago 2000
 (RU 2000 1869).
@@ -2148,7 +2154,7 @@ Chirotteri (pipistrelli) (tutte le specie)
 
 Protezione della natura e del paesaggio
 
-Allegato 484
+Allegato 486
 (art. 20 cpv. 4)
 
 Elenco delle specie da proteggere a livello cantonale
@@ -2201,7 +2207,7 @@ Scapania scapanioides (Mass.) Grolle
 Seligeria austriaca Schauer
 Seligeria carniolica (Breidl. & Beck) Nyh.
 Tetrodontium ovatum (Funck) Schwaegr.
-84
+86
 
 30
 
