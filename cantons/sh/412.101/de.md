@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "412.101"
 title: "Verordnung zum Einführungsgesetz zum Berufsbildungsgesetz"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/71505/de"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/71507/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14148"
 format: "pdf"
 ---
@@ -572,12 +572,17 @@ f) Bestätigung der Prüfungsexpertinnen und Prüfungsexperten.
 1 Lernende, welche die Abschlussprüfung erfolgreich absolviert ha- Berufsmaturitätsben, erhalten das Berufsmaturitätszeugnis, sofern sie auch das zeugnis
 Qualifikationsverfahren für das eidgenössische Fähigkeitszeugnis
 bestanden haben.
-2 Absolvierende der Handelsmittelschule erhalten das Berufsmaturitätszeugnis nach bestandenem Handelsdiplom sowie mindestens einjährigem kaufmännischem Praktikum.
+4)
+2
+…
 3 Das Berufsmaturitätszeugnis an Schaffhauser Berufsmaturitätsschulen wird vom Vorsteher bzw. der Vorsteherin des Erziehungsdepartementes und vom Präsidenten bzw. der Präsidentin der Berufsmaturitätskommission unterschrieben.
+
+§ 31
+1 Die Reglemente für die Handelsmittelschulen betreffend Zulas- Handelsmittelsungsbedingungen, Aufnahmeverfahren, Stundentafeln, Promoti- schulen
 
 Schaffhauser Rechtsbuch 1997
 
-1/2008
+1/2015
 
 11
 
@@ -585,67 +590,60 @@ Schaffhauser Rechtsbuch 1997
 
 Verordnung zum Einführungsgesetz zum Berufsbildungsgesetz
 
-Handelsmittelschulen
-
-Die Reglemente für die Handelsmittelschulen betreffend Zulassungsbedingungen, Aufnahmeverfahren, Stundentafeln, Promotionsbestimmungen und Abschlussprüfungen werden vom Erziehungsdepartement genehmigt. Sie sind der Berufsmaturitätskommission zur Überprüfung bezüglich Gleichwertigkeit der Berufsmaturitätsfächer vorzulegen.
-2 Das Aufnahmeverfahren und die Abschlussprüfungen richten sich
+onsbestimmungen und Abschlussprüfungen werden vom Erziehungsdepartement genehmigt. Sie sind der Berufsmaturitätskommission zur Überprüfung bezüglich Gleichwertigkeit der Berufsmaturitätsfächer vorzulegen.
+2
+Das Aufnahmeverfahren und die Abschlussprüfungen richten sich
 bezüglich der Berufsmaturitätsfächer nach denjenigen der Berufsmaturitätsschule.
 3 Im Übrigen finden die Bestimmungen über die Berufsmaturitätsschule sinngemäss Anwendung.
-
-§ 31
-1
-
 § 32
 Freifächer
 
-Von der Berufsfachschule werden als Ergänzung zum Pflichtunterricht Freifächer angeboten.
+1 Von der Berufsfachschule werden als Ergänzung zum Pflichtunterricht Freifächer angeboten.
 2 Als Freifächer gelten auch in Absprache mit den Organisationen
 der Arbeitswelt angebotene branchenbezogene Zusatzunterrichtsstunden.
-3
-Der Besuch von Freifächern setzt genügende Leistungen in der
+3 Der Besuch von Freifächern setzt genügende Leistungen in der
 Berufsfachschule und im Lehrbetrieb voraus. Im Einvernehmen mit
 dem Lehrbetrieb können diese von Lernenden ohne Lohnabzug
 besucht werden.
 4 Bei der stundenplanmässigen Festlegung der Freifächer ist bestmöglichst auf die Interessen der Lehrbetriebe Rücksicht zu nehmen.
-5 Bei Uneinigkeit zwischen den Bildungspartnern entscheidet die
+5
+Bei Uneinigkeit zwischen den Bildungspartnern entscheidet die
 2)
 Abteilung Berufsbildung .
 6 Die zuständige Aufsichtskommission regelt das Nähere in einem
 Reglement.
-1
 
 § 33
 Stützkurse
-
-12
 
 1 Die Berufsfachschule kann im Einvernehmen mit den Lehrbetrieben und mit den betreffenden Lernenden den Besuch von Stützkursen als unentgeltlicher befristeter Zusatzunterricht zur Vertiefung des Pflichtstoffes und zum Aufholen von schulischem Rückstand anordnen.
 2
 Bei Uneinigkeit zwischen den Bildungspartnern entscheidet die
 2)
 Abteilung Berufsbildung .
-3
-Die zuständige Aufsichtskommission regelt das Nähere in einem
+3 Die zuständige Aufsichtskommission regelt das Nähere in einem
 Reglement.
 
+§ 34
+Lernbegleitung
+
+12
+
+2)
+
+Die Abteilung Berufsbildung entscheidet über die Modalitäten einer fachkundigen, individuellen Lernbegleitung für Absolvierende
 Schaffhauser Rechtsbuch 1997
 
 412.101
 
 Verordnung zum Einführungsgesetz zum Berufsbildungsgesetz
 
-§ 34
-2)
-
-Die Abteilung Berufsbildung entscheidet über die Modalitäten ei- Lernbegleitung
-ner fachkundigen, individuellen Lernbegleitung für Absolvierende
 einer zweijährigen Attestausbildung, deren Bildungserfolg gefährdet ist.
 § 35
-Schullehr- und Stundenpläne sind den Bildungspartnern zugänglich zu machen.
+1 Schullehr- und Stundenpläne sind den Bildungspartnern zugänglich zu machen.
 2 Die Lehrenden haben aus den Schullehr- und den Stundenplänen
 Semesterpläne zu erstellen. Diese sind der Aufsichtskommission
 auf Verlangen zur Kenntnisnahme vorzulegen.
-1
 
 Schullehr-,
 Semester- und
@@ -657,8 +655,7 @@ fassen, können von der zuständigen Aufsichtskommission bewilligt Schuljahres,
 Ferien
 werden. Die unterrichtsfreie Zeit ist auf den Ferienkalender der
 Schulen der Primarstufe und der Sekundarstufe I abzustimmen.
-2
-Lernende haben ihre Ferien in der unterrichtsfreien Zeit zu beziehen. Ausnahmen bewilligt die Schulleitung auf Antrag beider Lehrvertragsparteien.
+2 Lernende haben ihre Ferien in der unterrichtsfreien Zeit zu beziehen. Ausnahmen bewilligt die Schulleitung auf Antrag beider Lehrvertragsparteien.
 
 § 37
 2)
@@ -670,8 +667,7 @@ der zuständigen Aufsichtskommissionen.
 Der schulärztliche Dienst jeder Berufsfachschule wird durch die Schulärztlicher
 Schulleitung im Einvernehmen mit dem zuständigen Schularzt bzw. Dienst
 der zuständigen Schulärztin organisiert.
-2
-Lernende haben Anspruch auf eine einmalige kostenlose schul2)
+2 Lernende haben Anspruch auf eine einmalige kostenlose schul2)
 ärztliche Untersuchung. Die Abteilung Berufsbildung regelt die
 Einzelheiten.
 3 Alles Weitere ist durch separate Verordnung über die schulärztliche Tätigkeit geregelt.
@@ -679,7 +675,7 @@ Einzelheiten.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2008
+1/2015
 
 13
 
@@ -1135,7 +1131,7 @@ zuständigen Schulleitung Einsprache erhoben werden.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2013
+1/2015
 
 21
 
@@ -1177,6 +1173,8 @@ Fussnoten:
 am 1. Januar 2008 (Amtsblatt 2007, S. 1025).
 3) Fassung gemäss RRB vom 22. Mai 2012, in Kraft getreten
 am 1. August 2012 (Amtsblatt 2012, S. 775).
+4) Aufgehoben durch RRB vom 29. April 2014, in Kraft getreten
+am 1. Mai 2014 (Amtsblatt 2014, S. 655).
 
 22
 
