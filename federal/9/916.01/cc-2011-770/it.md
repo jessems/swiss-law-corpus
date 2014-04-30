@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2014-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20140301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20140301-it-pdf-a.pdf"
+version: "2014-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20140501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20140501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 26 ottobre 2011 (Stato 1° marzo 2014)
+del 26 ottobre 2011 (Stato 1° maggio 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 4, 24 capoverso 1, 177 e 185
@@ -127,7 +127,7 @@ RS 531
 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3931).
 
-O sulle importazioni agricole
+Importazioni agricole. O
 
 Art. 6
 
@@ -257,7 +257,7 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 (RU 2013 3931).
 RS 916.341
 
-O sulle importazioni agricole
+Importazioni agricole. O
 
 Art. 12
 
@@ -406,7 +406,7 @@ b.
 
 essere di nuovo annunciata nel Foglio ufficiale svizzero di commercio.
 
-O sulle importazioni agricole
+Importazioni agricole. O
 
 Art. 19
 
@@ -518,7 +518,7 @@ importazione all’ADC.
 
 8
 
-O sulle importazioni agricole
+Importazioni agricole. O
 
 916.01
 
@@ -659,7 +659,7 @@ funzione dell’ordine di accettazione della dichiarazione doganale.
 
 10
 
-O sulle importazioni agricole
+Importazioni agricole. O
 
 916.01
 
@@ -790,7 +790,7 @@ prodotti semilavorati per la fabbricazione di prodotti delle voci di tariffa
 
 RS 0.631.256.934.953
 
-O sulle importazioni agricole
+Importazioni agricole. O
 
 b.
 
@@ -930,7 +930,7 @@ parzialmente, la competenza di concedere permessi secondo il capoverso 2.
 
 14
 
-O sulle importazioni agricole
+Importazioni agricole. O
 
 Art. 47
 
@@ -1057,7 +1057,7 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 
 916.01
 
-O sulle importazioni agricole
+Importazioni agricole. O
 
 Allegato 127
 (art. 1, 4, 5, 7, 10, 27, 32, 34 e 37)
@@ -1230,7 +1230,7 @@ contingenti doganali parziali e la suddivisione delle categorie di carne e di pr
 
 916.01
 
-O sulle importazioni agricole
+Importazioni agricole. O
 
 carnei sono contenute nell’ordinanza del 26 novembre 2003 sul bestiame da macello
 (OBM; RS 916.341).
@@ -1553,7 +1553,7 @@ complementari
 
 916.01
 
-O sulle importazioni agricole
+Importazioni agricole. O
 
 Voce di tariffa
 
@@ -1915,7 +1915,7 @@ complementari
 
 916.01
 
-O sulle importazioni agricole
+Importazioni agricole. O
 
 Voce di tariffa
 
@@ -2310,7 +2310,7 @@ PGI non necessario
 
 916.01
 
-O sulle importazioni agricole
+Importazioni agricole. O
 
 Voce di tariffa
 
@@ -2666,7 +2666,7 @@ complementari
 
 916.01
 
-O sulle importazioni agricole
+Importazioni agricole. O
 
 Voce di tariffa
 
@@ -2909,7 +2909,7 @@ liberato a scaglioni (art. 18a OIEVFF) e in funzione dell’ordine di accettazio
 
 916.01
 
-O sulle importazioni agricole
+Importazioni agricole. O
 
 Voce di tariffa
 
@@ -3214,7 +3214,7 @@ e 14.2 secondo l’articolo 37.
 
 916.01
 
-O sulle importazioni agricole
+Importazioni agricole. O
 
 [1]
 
@@ -3520,7 +3520,7 @@ completo
 
 916.01
 
-O sulle importazioni agricole
+Importazioni agricole. O
 
 Voce di tariffa
 
@@ -3932,7 +3932,7 @@ completo
 
 916.01
 
-O sulle importazioni agricole
+Importazioni agricole. O
 
 Voce di tariffa
 
@@ -4344,7 +4344,7 @@ dal 4 luglio al 9 settembre
 
 916.01
 
-O sulle importazioni agricole
+Importazioni agricole. O
 
 Voce di tariffa
 
@@ -4633,7 +4633,7 @@ PGI.
 
 916.01
 
-O sulle importazioni agricole
+Importazioni agricole. O
 
 Voce di tariffa
 
@@ -5057,7 +5057,7 @@ complementari
 
 916.01
 
-O sulle importazioni agricole
+Importazioni agricole. O
 
 Voce di tariffa
 
@@ -5328,7 +5328,7 @@ PGI non necessario
 
 916.01
 
-O sulle importazioni agricole
+Importazioni agricole. O
 
 Voce di tariffa
 
@@ -5769,7 +5769,7 @@ PGI non necessario
 
 916.01
 
-O sulle importazioni agricole
+Importazioni agricole. O
 
 Voce di tariffa
 
@@ -6202,7 +6202,7 @@ Informazioni complementari
 
 916.01
 
-O sulle importazioni agricole
+Importazioni agricole. O
 
 Voce di tariffa
 
@@ -6652,7 +6652,7 @@ PGI non necessario
 
 916.01
 
-O sulle importazioni agricole
+Importazioni agricole. O
 
 Voce di tariffa
 
@@ -7049,7 +7049,7 @@ Aliquota di dazio per 100 kg lordi
 
 916.01
 
-O sulle importazioni agricole
+Importazioni agricole. O
 
 Voce di tariffa
 
@@ -7353,7 +7353,7 @@ complementari
 
 916.01
 
-O sulle importazioni agricole
+Importazioni agricole. O
 
 Voce di tariffa
 
@@ -7677,7 +7677,7 @@ Informazioni complementari
 
 916.01
 
-O sulle importazioni agricole
+Importazioni agricole. O
 
 Voce di tariffa
 
@@ -7923,7 +7923,7 @@ PGI non necessario
 
 916.01
 
-O sulle importazioni agricole
+Importazioni agricole. O
 
 18. Disciplinamento del mercato: zucchero
 Per l’importazione di alcuni dei prodotti di seguito elencati è necessario un PGI
@@ -8152,7 +8152,7 @@ necessario un PGI
 
 916.01
 
-O sulle importazioni agricole
+Importazioni agricole. O
 
 Allegato 228
 (art. 4 e 28)
@@ -8242,10 +8242,10 @@ lordi
 0.70
 3.70
 0.00
-0.60 *
-0.60 *
-0.60 *
-0.90 *
+0.70 *
+0.70 *
+0.60
+1.40 *
 42.00
 0.00
 6.00
@@ -8254,14 +8254,14 @@ lordi
 0.20
 7.00
 3.00
-0.20 *
+0.20
 57.00
 7.00
-8.00 *
-11.00 *
-11.00 *
+9.00 *
+11.00
 12.00 *
-13.00 *
+12.00
+14.00 *
 14.70
 
 4.70
@@ -8295,12 +8295,12 @@ lordi
 0.10
 7.00
 7.00
-6.00 *
+7.00 *
 22.15
-9.00 *
-11.00 *
+9.00
+12.00 *
 11.70
-11.00 *
+12.00 *
 20.00
 
 0.00
@@ -8322,8 +8322,8 @@ lordi
 7.00
 7.00
 7.00
-2.00 *
-4.00 *
+3.00 *
+6.00 *
 7.00
 1.50
 7.00
@@ -8332,15 +8332,15 @@ lordi
 3.00
 0.00
 7.00
-6.00 *
 7.00 *
-0.20 *
+7.00
+0.20
 8.00
 1.70
 11.00
 20.00
+12.00
 12.00 *
-11.00 *
 
 0508.0091
 0708.9010
@@ -8482,11 +8482,11 @@ lordi
 0.00
 0.00
 3.70
-6.00 *
-6.00 *
-6.00 *
-0.10 *
-0.60 *
+7.00 *
+7.00 *
+6.00
+0.20 *
+0.90 *
 0.00
 7.00
 0.00
@@ -8494,19 +8494,19 @@ lordi
 7.00
 0.10
 7.00
-6.00 *
-0.20 *
-0.70 *
-11.00 *
-10.00 *
-11.00 *
+7.00 *
+0.20
+0.70
+12.00 *
+10.00
+12.00 *
 23.00
 0.00
-13.00 *
-12.00 *
+14.00 *
+14.00 *
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 18 feb. 2014, in vigore dal 1° mar. 2014
-(RU 2014 505).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 22 apr. 2014, in vigore dal 1° mag. 2014
+(RU 2014 957).
 
 59
 
@@ -8594,9 +8594,9 @@ lordi
 (CHF)
 [1]
 
-21.30 *
+22.00 *
 0.00
-21.30 *
+22.00 *
 2.70
 0.00
 2.70
@@ -8648,9 +8648,9 @@ lordi
 0.00
 0.00
 
-17.00 *
+18.00 *
 24.15
-12.00 *
+14.00 *
 0.00
 0.00
 3.70
@@ -8703,8 +8703,8 @@ lordi
 0.00
 
 20.00
-10.00 *
-16.00 *
+11.00 *
+17.00 *
 8.70
 9.70
 4.70
@@ -8981,7 +8981,7 @@ lordi
 
 916.01
 
-O sulle importazioni agricole
+Importazioni agricole. O
 
 Voce di
 tariffa
@@ -9084,7 +9084,7 @@ lordi
 0.00
 0.00
 0.00
-160.80 *
+160.85 *
 11.70
 0.00
 
@@ -9134,7 +9134,7 @@ lordi
 0.00
 2.70
 0.00
-2.55 *
+3.20 *
 17.70
 
 1513.1911
@@ -9182,8 +9182,8 @@ lordi
 0.00
 0.00
 0.00
-2.55 *
-2.55 *
+3.20 *
+3.20 *
 0.00
 
 [1] Le aliquote di dazio possono divergere dalla tariffa generale. Le nuove aliquote di dazio
@@ -9277,7 +9277,7 @@ del 27 gen. 2014 (RU 2014 389) e del 13 feb. 2014, in vigore dal 1° mar. 2014 (
 503).
 con effetto dal 1° lug. 2012
 
-O sulle importazioni agricole
+Importazioni agricole. O
 
 916.01
 
@@ -9495,7 +9495,7 @@ Altri latticini
 
 916.01
 
-O sulle importazioni agricole
+Importazioni agricole. O
 
 Contingente
 doganale n.
@@ -9685,7 +9685,7 @@ Volume del contingente doganale
 
 916.01
 
-O sulle importazioni agricole
+Importazioni agricole. O
 
 10. Disciplinamento del mercato: frutta fresca
 Contingente
@@ -9843,7 +9843,7 @@ computate sul contingente da ripartire.
 
 916.01
 
-O sulle importazioni agricole
+Importazioni agricole. O
 
 Allegato 431
 (art. 31)
@@ -9969,7 +9969,7 @@ In totale
 
 916.01
 
-O sulle importazioni agricole
+Importazioni agricole. O
 
 Allegato 6
 (art. 50)
