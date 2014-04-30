@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "832.30"
 title: "Loi sur le financement des établissements médico-sociaux"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/57321/fr"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/57322/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10845"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ septembre
 Loi
 sur le financement des établissements médico-sociaux
 (LFinEMS)
+
+Etat au
+er
+1 mai 2014
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 21 mai 2010,
@@ -36,7 +40,7 @@ Champ
 d'application
 
 Art. 2 La présente loi s'applique aux EMS au sens de l'article 94 de la loi de
-santé (LS), du 6 février 1995.
+santé (LS), du 6 février 19951).
 
 Planification
 
@@ -56,7 +60,7 @@ Il est notamment chargé de:
 a) l'établissement de la planification des EMS;
 b) l'établissement de la liste des EMS admis à fournir des soins à charge de
 l'assurance obligatoire des soins, au sens de l'article 39 de la loi fédérale
-sur l'assurance-maladie (LAMal), du 18 mars 1994;
+sur l'assurance-maladie (LAMal), du 18 mars 19942);
 c) la fixation de la taxe pour l'hébergement au sens de l'article 7, alinéa 2;
 d) l’établissement des listes de prestations pouvant être offertes par les EMS
 au bénéfice d'un contrat de prestations ainsi que la fixation des tarifs pour la
@@ -66,7 +70,13 @@ rémunération de ces prestations.
 Il est autorisé à conclure des conventions avec d'autres cantons en vue de
 régler réciproquement les séjours de leurs habitants dans les EMS.
 
-FO 2010 No 41
+o
+
+FO 2010 N 41
+1)
+RSN 800.1
+2)
+RS 832.10
 
 1
 
@@ -102,15 +112,15 @@ Autorisation d'exploiter et reconnaissance LAMal
 Autorisation
 d'exploiter
 
-Art. 7 1Les conditions d'octroi de l'autorisation d'exploiter sont régies par la loi
-de santé.
+Art. 73) 1Les conditions d'octroi de l'autorisation d'exploiter sont régies par la
+loi de santé.
 2
 
 L'autorisation d'exploiter permet de tenir compte, dans le cadre des dépenses
-reconnues pour les résidants au bénéfice des prestations complémentaires au
+reconnues pour les résidents au bénéfice des prestations complémentaires au
 sens de la loi fédérale sur les prestations complémentaires à l'AVS et à l'AI (loi
-sur les prestations complémentaires, LPC), du 6 octobre 2006, de la taxe pour
-l'hébergement fixée par le Conseil d'Etat.
+sur les prestations complémentaires, LPC), du 6 octobre 20064), de la taxe
+pour l'hébergement fixée par le Conseil d'Etat.
 3
 
 Elle n'ouvre pas le droit pour un EMS de conclure un contrat de prestations.
@@ -147,21 +157,29 @@ Art. 9 Pour la personne domiciliée et résidant en EMS dans le canton, le
 Conseil d'Etat fixe les montants des prestations journalières LAMal ainsi que
 les modalités de versement de la part cantonale.
 
+3)
+4)
+
+2
+
+er
+
+Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet rétroactif au 1 janvier 2013
+RS 831.30
+
+832.30
 c) Hébergement
 hors canton
 
 Art. 10 Pour la personne domiciliée dans le canton mais résidant en EMS
 hors canton, la part cantonale se calcule conformément à la législation du
 canton d'hébergement, mais à concurrence maximale de la part cantonale
-
-2
-
-832.30
 fixée conformément à l'article 9. Le Conseil d'Etat en fixe les modalités de
 versement.
 CHAPITRE 4
 Contrats de prestations
 Section 1 : Généralités
+
 Contrat de
 prestations
 1. Définition
@@ -185,9 +203,9 @@ L'Etat planifie les besoins et conclut des contrats de prestations en
 conséquence.
 3. Contenu
 
-Art. 13 1La conclusion d'un contrat de prestations implique notamment pour
+Art. 135) 1La conclusion d'un contrat de prestations implique notamment pour
 l'EMS l'acceptation des obligations générales suivantes:
-a) l'application à l’ensemble des résidants des tarifs fixés par le Conseil d’Etat;
+a) l'application à l'ensemble des résidents des tarifs fixés par le Conseil d'Etat;
 b) le respect des tarifs fixés par le Conseil d'Etat et la renonciation à toute
 autre rémunération pour les prestations fournies en application de la
 présente loi (protection tarifaire);
@@ -200,20 +218,26 @@ notamment pour des souhaits particuliers de regroupement de famille ou de
 couples;
 e) le respect des critères d’attribution des chambres individuelles définis par
 les associations professionnelles d'EMS;
-f) la renonciation à exiger une garantie des résidants, hormis la facturation
-d’un acompte en début de mois;
+f) la renonciation à exiger une garantie des résidents, hormis la facturation
+d'un acompte en début de mois;
 g) l'engagement de maintenir l'infrastructure mobilière et immobilière dans un
 état d'entretien approprié;
 h) l'engagement de soumettre au département pour approbation la
 planification quinquennale des travaux de transformation et d'entretien de
-son infrastructure immobilière entraînant une plus-value au sens de l’article
-27;
-i) la remise des données financières et statistiques définies par le Conseil
-d'Etat.
+
+5)
+
+er
+
+Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet rétroactif au 1 janvier 2013
 
 3
 
 832.30
+son infrastructure immobilière entraînant une plus-value au sens de l’article
+27;
+i) la remise des données financières et statistiques définies par le Conseil
+d'Etat.
 2
 
 Pour le reste, le contrat de prestations énonce les obligations particulières
@@ -262,7 +286,7 @@ bénéficie
 Elles se composent des prestations socio-hôtelières, des prestations
 journalières LAMal et des prestations spécifiques.
 1. Prestations
-Art. 18 1Les prestations socio-hôtelières comprennent toutes les prestations
+Art. 186) 1Les prestations socio-hôtelières comprennent toutes les prestations
 socio-hôtelières découlant de l'hébergement dans l'EMS, selon la liste dressée par le Conseil
 a) En général
 
@@ -271,7 +295,7 @@ d'Etat.
 
 Elles sont rémunérées sur la base d'un tarif cantonal unique établi sur la base
 de la dotation requise en personnel socio-hôtelier, mais au minimum entre 0,33
-et 0,36 EPT par résidant, sous réserve de la prestation journalière loyer.
+et 0,36 EPT par résident, sous réserve de la prestation journalière loyer.
 3
 
 Le résident est débiteur du montant des prestations socio-hôtelières.
@@ -294,6 +318,15 @@ au sens de l'article 25a LAMal.
 
 Leur rémunération est effectuée conformément à l'article 8, alinéas 3 et 4.
 
+6)
+
+4
+
+er
+
+Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet rétroactif au 1 janvier 2013
+
+832.30
 3
 
 La part cantonale est versée à l'EMS sous forme d'indemnités établies sur la
@@ -309,9 +342,6 @@ LAMal au sens des articles 18 à 20.
 
 Elles sont rémunérées à l'acte.
 
-4
-
-832.30
 3
 
 Le résident est débiteur du montant des prestations spécifiques.
@@ -319,21 +349,20 @@ Le résident est débiteur du montant des prestations spécifiques.
 Prestations
 d'intérêt public
 
-Art. 22 1Les prestations d'intérêt public sont les autres prestations assumées
-par l'EMS dans le cadre du contrat de prestations et qui sont en relation avec
-l'exploitation de l'EMS sans être destinées spécifiquement aux résidants.
+Art. 227) 1Les prestations d'intérêt public sont les autres prestations
+assumées par l'EMS dans le cadre du contrat de prestations et qui sont en
+relation avec l'exploitation de l'EMS sans être destinées spécifiquement aux
+résidents.
 2
 
 Leur rémunération est versée par l'Etat à l'EMS sous la forme d'indemnités.
 
-Aides individuelles Art. 23
+Aides individuelles
 
-1
-
-Pour le résidant qui n'a pas les ressources financières nécessaires
+Art. 238) 1Pour le résident qui n'a pas les ressources financières nécessaires
 pour assumer les frais des prestations qui lui incombent selon les articles 18 à
 20, l'EMS facture au moins la taxe pour l'hébergement (art. 7) et au plus un
-montant journalier équivalent à la taxe pour l’hébergement majorée du revenu
+montant journalier équivalent à la taxe pour l'hébergement majorée du revenu
 excédentaire du résident déterminé par le calcul de prestations
 complémentaires selon la loi sur les prestations complémentaires.
 2
@@ -379,6 +408,18 @@ Le Conseil d'Etat fixe la valeur forfaitaire d'équipement mobilier par
 Dans le cadre du contrat de prestations, le département peut s'écarter de
 cette valeur pour tenir compte des infrastructures particulières en lien avec la
 mission de l'EMS.
+7)
+8)
+
+er
+
+Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet rétroactif au 1 janvier 2013
+er
+Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet rétroactif au 1 janvier 2013
+
+5
+
+832.30
 Infrastructure
 immobilière
 
@@ -398,17 +439,15 @@ rémunération
 
 Art. 28 Le Conseil d'Etat fixe les critères permettant de rémunérer les valeurs
 des infrastructures mobilière et immobilière.
-5
-
-832.30
 CHAPITRE 6
 Procédure
+
 Application de la
 LPJA
 
 Art. 29 Sous réserve des dispositions particulières de la présente loi, la
 procédure est régie par la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 19791).
+(LPJA), du 27 juin 19799).
 CHAPITRE 7
 Dispositions pénales et disciplinaires
 
@@ -419,21 +458,22 @@ applicables aux EMS et à leurs responsables.
 CHAPITRE 8
 Dispositions finales et transitoires
 
-Abrogation du droit Art. 31 La loi sur les établissements spécialisés
+Abrogation du droit Art. 31
 en vigueur
-(LESPA), du 21 mars 19722), est abrogée.
 
-pour personnes âgées
+La loi sur les établissements spécialisés pour personnes âgées
+(LESPA), du 21 mars 197210), est abrogée.
 
 Modification du
 droit en vigueur
 
 Art. 32 La modification du droit en vigueur est réglée dans l'annexe.
 
-Disposition
-transitoire
+Dispositions
+transitoires
+a) EMS
 
-Art. 33 1Pendant une période de trois ans dès l'entrée en vigueur de la
+Art. 3311) 1Pendant une période de trois ans dès l'entrée en vigueur de la
 présente loi, le Conseil d'Etat peut tenir compte de la situation financière
 particulière d'un EMS dans la fixation des tarifs pour la rémunération des
 prestations.
@@ -441,6 +481,43 @@ prestations.
 
 Lorsque des circonstances exceptionnelles le justifient, il peut prolonger cette
 période de deux années supplémentaires.
+b) Résidents
+
+Art. 33a12) 1Le Conseil d'Etat est chargé de prévoir un régime transitoire afin
+de prévenir les conséquences de l'entrée en vigueur de la présente loi, pour
+les résidents présents avant le 31 mars 2013 dans les EMS non signataires
+d'un contrat de prestations, et nécessitant une aide individuelle. Au titre du
+9)
+
+RSN 152.130
+FO 2010 N°41
+11)
+er
+Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet rétroactif au 1 janvier 2013
+12)
+er
+Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet rétroactif au 1 janvier 2013,
+er
+excepté l'alinéa 3 qui entre en vigueur avec effet rétroactif au 1 janvier 2014, selon L du 18
+février 2014 (FO 2014 N° 11)
+10)
+
+6
+
+832.30
+regroupement familial au sein d'un même EMS, les conjoints des résidents
+concernés bénéficient d'une aide individuelle.
+2
+
+Il fixe annuellement les tarifs applicables aux EMS non reconnus d'utilité
+publique applicables aux prix de pension des résidents concernés par le
+régime transitoire.
+3
+
+Pour les résidents visés à l'article 33a, alinéa 1, les EMS respectent les tarifs
+fixés par le Conseil d'Etat et renoncent à toute autre rémunération pour les
+prestations résultant de la présente loi, par analogie avec l'article 13, alinéa 1,
+lettre b (protection tarifaire).
 Référendum
 facultatif
 
@@ -456,66 +533,60 @@ l'exécution de la présente loi.
 Il fixe la date de son entrée en vigueur.
 
 Loi promulguée par le Conseil d'Etat le 13 octobre 2010.
-L'entrée en vigueur est fixée au 1 er janvier 2013.
+L'entrée en vigueur est fixée au 1er janvier 2013.
 
-1)
-2)
-
-6
-
-RSN 152.130
-FO 2010 N°41
+7
 
 832.30
 ANNEXE 1
 (Art. 32)
 Le droit en vigueur est modifié comme suit:
-1. Loi sur le contrôle des habitants (LCdH), du 3 février 19983)
+1. Loi sur le contrôle des habitants (LCdH), du 3 février 199813)
 Art. 14, al. 4, lettre b
-2. Loi de santé (LS), du 6 février 19954)
-Art. 73a (nouveau)5)
-Art. 78, lettre c6)
-Art. 83, al. 1bis (nouveau)7)
-Art. 84, al. 1, 2e phrase (nouvelle)8)
-Art. 919)
-Art. 94, note marginale, texte actuel, al. 2 (nouveau) 10)
-Art. 9511)
+2. Loi de santé (LS), du 6 février 199514)
+Art. 73a (nouveau)15)
+Art. 78, lettre c16)
+Art. 83, al. 1bis (nouveau)17)
+Art. 84, al. 1, 2e phrase (nouvelle)18)
+Art. 9119)
+Art. 94, note marginale, texte actuel, al. 2 (nouveau)20)
+Art. 9521)
 Abrogé
-Art. 105, al. 112)
-Art. 105a (nouveau)13)
-Art. 111, al. 314)
+Art. 105, al. 122)
+Art. 105a (nouveau)23)
+Art. 111, al. 324)
 3. Loi d'introduction de la loi fédérale sur les prestations
-complémentaires à l'AVS et à l'AI (LCPC), du 6 novembre 200715)
-Art. 4, al. 216)
+complémentaires à l'AVS et à l'AI (LCPC), du 6 novembre 200725)
+Art. 4, al. 226)
 Abrogé
-3)
+13)
 
 RSN 132.0
 RSN 800.1
-5)
-Texte inséré dans ladite L
-6)
-Texte inséré dans ladite L
-7)
-Texte inséré dans ladite L
-8)
-Texte inséré dans ladite L
-9)
-Texte inséré dans ladite L
-10)
-Texte inséré dans ladite L
-11)
-Texte inséré dans ladite L
-12)
-Texte inséré dans ladite L
-13)
-Texte inséré dans ladite L
-14)
-Texte inséré dans ladite L
 15)
-RSN 820.30
+Texte inséré dans ladite L
 16)
 Texte inséré dans ladite L
-4)
+17)
+Texte inséré dans ladite L
+18)
+Texte inséré dans ladite L
+19)
+Texte inséré dans ladite L
+20)
+Texte inséré dans ladite L
+21)
+Texte inséré dans ladite L
+22)
+Texte inséré dans ladite L
+23)
+Texte inséré dans ladite L
+24)
+Texte inséré dans ladite L
+25)
+RSN 820.30
+26)
+Texte inséré dans ladite L
+14)
 
-7
+8
