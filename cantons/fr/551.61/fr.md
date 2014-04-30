@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.61"
 title: "Verordnung über die Gebühren der Kantonspolizei"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/21087/fr"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/21088/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4813"
 format: "pdf"
 ---
@@ -28,12 +28,18 @@ Objet
 
 a) pour certains frais liés à des opérations de police judiciaire (art. 5 à 9) ;
 b) pour certaines autres prestations de la Police cantonale, fournies
-principalement dans l’intérêt des particuliers (art. 11 à 13).
-2 La perception d’émoluments pour les services d’ordre et de protection
-engagés sur le domaine public en marge de manifestations sportives ou
-culturelles exposées à la violence est régie par une ordonnance spéciale.
-3 Sont en outre réservés les émoluments perçus en vertu d’autres
+principalement dans l’intérêt des particuliers (art. 11 à 13) ;
+c) pour les prestations de maintien de l’ordre et de protection fournies
+dans le cadre des matchs soumis à autorisation au sens de l’article 3a du
+concordat instituant des mesures contre la violence lors de
+manifestations sportives (ci-après : le concordat) (art. 15a).
+2…
+
+Sont en outre réservés les émoluments perçus en vertu d’autres
 dispositions cantonales ou en vertu du droit fédéral.
+
+3
+
 Art. 2
 
 Déplacements et frais de tiers
@@ -50,16 +56,17 @@ correspond aux frais de transport.
 
 3 Pour l’usage d’embarcations, il est perçu l’émolument suivant :
 
-Fr.
-
-a) embarcation légère, par heure
-
-70.–
 1
 
 551.61
 
 Police cantonale, émoluments – O
+
+Fr.
+
+a) embarcation légère, par heure
+
+70.–
 
 b) bateau de police, par heure
 210.–
@@ -70,8 +77,10 @@ Art. 3
 Calcul de la durée de l’engagement
 
 1 La durée de l’engagement comprend le temps de déplacement.
-2 Elle est calculée par demi-heure, chaque demi-heure entamée étant
+
+Elle est calculée par demi-heure, chaque demi-heure entamée étant
 facturée en plein.
+2
 
 Art. 4
 Frais de repas
@@ -118,11 +127,8 @@ b) photocopie en couleurs
 6.–
 
 c) plan de grand format
+
 80.–
-2 Les émoluments prévus à l’alinéa 1 sont également applicables aux
-photocopies de rapports et d’autres documents destinés à des assurances.
-Un émolument forfaitaire de 25 francs est toutefois perçu en sus.
-3 Les copies destinées à des organes officiels sont franches d’émolument.
 
 2
 
@@ -130,15 +136,29 @@ Police cantonale, émoluments – O
 
 551.61
 
+Les émoluments prévus à l’alinéa 1 sont également applicables aux
+photocopies de rapports et d’autres documents destinés à des assurances.
+Un émolument forfaitaire de 25 francs est toutefois perçu en sus.
+2
+
+3 Les copies destinées à des organes officiels sont franches d’émolument.
+
 Art. 7
+
 Attestations et autres renseignements
-1 Pour les attestations et autres renseignements délivrés par la Police
+
+Pour les attestations et autres renseignements délivrés par la Police
 cantonale, il est perçu un émolument forfaitaire de 35 francs.
+1
+
 2…
 
 Art. 8
+
 Matériel
+
 1 Le matériel utilisé par la police judiciaire est facturé au prix coûtant, sous
+
 réserve des forfaits prévus aux alinéas 2 à 5 ci-après.
 2 Pour le matériel utilisé par les services spécialisés, notamment le service
 d’identification judiciaire (SIJ) et le groupe technique accident (GTA), il
@@ -192,16 +212,18 @@ c) pour un test de drogue
 
 50.–
 
+3
+
+Police cantonale, émoluments – O
+
 Art. 9
+
+551.61
 
 Prestations particulières
 
 Pour les prestations suivantes, il est perçu :
 Fr.
-
-3
-
-Police cantonale, émoluments – O
 
 a) notification exceptionnelle d’un acte judiciaire ou d’une
 décision administrative
@@ -209,7 +231,6 @@ b) notifications et mandats d’amener des offices de
 poursuite :
 1. avec déplacement
 
-551.61
 60.–
 
 60.–
@@ -297,6 +318,13 @@ dès le 31e jour
 15.–
 
 6. remorque, selon le volume
+
+4
+
+Police cantonale, émoluments – O
+
+551.61
+
 –
 
 du 1er au 30e jour d’entreposage
@@ -310,14 +338,7 @@ dès le 31e jour
 3.– à 12.–
 
 7. autre véhicule et bateau, selon le volume
-
-4
-
-Police cantonale, émoluments – O
-
 –
-
-551.61
 
 du 1er au 30e jour d’entreposage
 
@@ -381,15 +402,17 @@ requérante.
 2 Les dispositions relatives aux frais en matière pénale, civile et
 administrative s’appliquent à la fixation judiciaire et à l’encaissement, par
 l’autorité, de ces débours.
-3 Toutefois, les émoluments prévus aux articles 6 al. 2 et 7 al. 1 sont
-facturés et perçus directement par la Police cantonale auprès des débiteurs.
-Les articles 14 et 15 sont applicables.
-
 5
 
 Police cantonale, émoluments – O
 
 551.61
+
+Toutefois, les émoluments prévus aux articles 6 al. 2 et 7 al. 1 sont
+facturés et perçus directement par la Police cantonale auprès des débiteurs.
+Les articles 14 et 15 sont applicables.
+
+3
 
 C. Services fournis principalement dans l’intérêt des particuliers
 Art. 11
@@ -437,14 +460,10 @@ a) service de circulation avec ou sans service d’ordre
 minimal lors de manifestations (cortèges, courses,
 manifestations commerciales, sportives ou culturelles,
 fêtes, assemblées, etc.), par heure et par agent
-L’article 1 al. 2 s’applique lorsque des services d’ordre
-importants sont mis sur pied.
 Les manifestations patriotiques, religieuses ou militaires
 organisées par une commune ou par une autre
 collectivité publique ainsi que les activités militaires
 hors service reconnues par le Département fédéral de la
-défense, de la protection de la population et des sports
-sont franches d’émolument.
 
 100.–
 
@@ -452,6 +471,8 @@ sont franches d’émolument.
 
 Police cantonale, émoluments – O
 
+défense, de la protection de la population et des sports
+sont franches d’émolument.
 b) accompagnement de transports spéciaux au sens de la
 législation sur la circulation routière, par heure et par
 agent
@@ -503,9 +524,8 @@ k) autres prestations spéciales fournies principalement
 dans l’intérêt de particuliers, par heure et par agent,
 spécialiste ou collaborateur
 100.– à 120.–
-En cas de risque spécial ou de travail particulièrement difficile, les
+2 En cas de risque spécial ou de travail particulièrement difficile, les
 montants prévus à l’alinéa 1 peuvent être augmentés jusqu’à leur double.
-2
 
 Art. 13
 
@@ -518,16 +538,14 @@ Fr.
 a) droit unique de raccordement
 
 700.–
-
-b) abonnement mensuel
-
-75.–
 7
 
 Police cantonale, émoluments – O
 
 551.61
 
+b) abonnement mensuel
+75.–
 c) établissement du dossier d’intervention,
 selon l’importance du travail
 500.– à 2500.–
@@ -559,6 +577,33 @@ Réduction et remise
 Les émoluments peuvent, d’office ou sur requête, être réduits ou remis par
 la Direction de la sécurité et de la justice dans les mêmes cas que ceux qui
 sont prévus par le code de procédure et de juridiction administrative.
+Cbis. Frais pour le service d’ordre lié aux manifestations sportives
+Art. 15a
+
+Matchs soumis à autorisation
+
+1 Pour les services de maintien de l’ordre et de protection liés aux matchs
+
+soumis ou pouvant être soumis à autorisation, il est perçu un émolument de
+1 fr. 50 par billet d’entrée vendu.
+2 Pour les matchs soumis à autorisation au sens de l’article 3a al. 1, 1re phr.,
+du concordat, l’émolument est perçu sur la base du décompte du total des
+entrées de la saison écoulée.
+3 Pour les matchs qui peuvent être soumis à autorisation au sens de l’article
+3a al. 1, 2e phr., du concordat, l’émolument est perçu sur la base du
+décompte du total des entrées après chaque match soumis à autorisation.
+
+8
+
+Police cantonale, émoluments – O
+
+551.61
+
+4 Les
+
+articles 2 à 4 de la présente ordonnance ne s’appliquent pas aux
+matchs soumis à autorisation.
+
 D. Dispositions finales
 Art. 16
 
@@ -572,4 +617,4 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2010.
 
-8
+9
