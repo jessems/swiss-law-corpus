@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/27"
 title: "Energiegesetz vom 26. Juni 1998 (EnG)"
 short: "EnG"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/27/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-27-20140101-de-pdf-a.pdf"
+version: "2014-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/27/20140501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-27-20140501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Energiegesetz
 730.0
 
 (EnG)
-vom 26. Juni 1998 (Stand am 1. Januar 2014)
+vom 26. Juni 1998 (Stand am 1. Mai 2014)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 24septies und 24octies der Bundesverfassung1,
@@ -76,7 +76,7 @@ in Kraft seit 1. Jan. 2009 (AS 2007 3425 6827, 2008 45 775; BBl 2005 1611).
 
 730.0
 
-Energie
+Energie im Allgemeinen
 
 Art. 2
 
@@ -210,7 +210,7 @@ Stromversorgungsgesetzes vom 23. März 2007, in Kraft seit 1. Jan. 2009
 
 730.0
 
-Energie
+Energie im Allgemeinen
 
 Art. 6a9
 
@@ -289,11 +289,11 @@ Energiegesetz
 masse gewonnen wird, in einer für das Netz geeigneten Form abzunehmen und zu
 vergüten, sofern diese Neuanlagen sich am betreffenden Standort eignen.132 Als
 Neuanlagen gelten Anlagen, die nach dem 1. Januar 2006 in Betrieb genommen,
-erheblich erweitert oder erneuert werden. Die Vergütung richtet sich nach den im
-Erstellungsjahr geltenden Gestehungskosten von Referenzanlagen, die der jeweils
-effizientesten Technologie entsprechen. Die langfristige Wirtschaftlichkeit der
-Technologie ist Voraussetzung. Der Bundesrat regelt die Einzelheiten, insbesondere
-die:
+erheblich erweitert oder erneuert werden.
+2 Die Vergütung richtet sich nach den im Erstellungsjahr geltenden Gestehungskos-
+
+ten von Referenzanlagen, die der jeweils effizientesten Technologie entsprechen.
+Die langfristige Wirtschaftlichkeit der Technologie ist Voraussetzung. Der Bundesrat regelt die Einzelheiten, insbesondere die:
 a.
 
 Gestehungskosten je Erzeugungstechnologie, Kategorie und Leistungsklasse;
@@ -362,7 +362,7 @@ Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014
 
 730.0
 
-Energie
+Energie im Allgemeinen
 
 Art. 7abis 15
 
@@ -512,7 +512,7 @@ Fassung gemäss Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 1. Juli 2012
 
 730.0
 
-Energie
+Energie im Allgemeinen
 
 3 Der Bundesrat orientiert sich an der Wirtschaftlichkeit und an den besten verfügbaren Technologien und berücksichtigt internationale Normen und Empfehlungen
 anerkannter Fachorganisationen. Die Anforderungen an das Inverkehrbringen und
@@ -552,30 +552,38 @@ Zielvereinbarungen mit Grossverbrauchern;
 
 d.
 
-die verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung bei Neubauten und bei wesentlichen Erneuerungen bestehender Gebäude.20
+die verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung bei Neubauten und bei wesentlichen Erneuerungen bestehender Gebäude;
 
+e.20 die Erzeugung erneuerbarer Energien und Energieeffizienz: Bei beheizten
+Gebäuden, welche mindestens den Minergie-, MuKEn-Standard21 oder einen
+vergleichbaren Baustandard erreichen, wird die Überschreitung von maximal
+20 cm für die Wärmedämmung oder Anlage zur besseren Nutzung einheimischer erneuerbarer Energien bei der Berechnung insbesondere der
+Gebäudehöhe, der Gebäude-, Grenz-, Gewässer-, Strassen- oder Parkplatzabstände und bei den Baulinien nicht mitgezählt.22
 4 Sie erlassen einheitliche Vorschriften über die Angabe des Energieverbrauchs von
 
 Gebäuden (Gebäudeenergieausweis). Sie können für ihr Kantonsgebiet festlegen,
-dass der Energieausweis obligatorisch ist; sehen sie ein Obligatorium vor, so legen
-sie fest, in welchen Fällen der Ausweis obligatorisch ist.21
 
 19
 20
 21
+22
 
 8
 
 Fassung gemäss Anhang Ziff. 2 des Stromversorgungsgesetzes vom 23. März 2007,
 in Kraft seit 1. Jan. 2009 (AS 2007 3425 6827, 2008 45 775; BBl 2005 1611).
+Eingefügt durch Ziff. II des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014
+(AS 2014 899; BBl 2010 1049).
+Mustervorschriften der Kantone im Energiebereich.
 Fassung gemäss Anhang Ziff. 2 des Stromversorgungsgesetzes vom 23. März 2007,
 in Kraft seit 1. Jan. 2009 (AS 2007 3425 6827, 2008 45 775; BBl 2005 1611).
-Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5065; BBl 2009 5317).
 
 730.0
 
 Energiegesetz
+
+dass der Energieausweis obligatorisch ist; sehen sie ein Obligatorium vor, so legen
+sie fest, in welchen Fällen der Ausweis obligatorisch ist.23
 
 4. Kapitel: Förderung
 1. Abschnitt: Massnahmen
@@ -629,8 +637,17 @@ Energie- und Abwärmenutzung
 
 Der Bund kann Massnahmen unterstützen:
 a.
+23
 
 zur sparsamen und rationellen Energienutzung;
+Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5065; BBl 2009 5317).
+
+9
+
+730.0
+
+Energie im Allgemeinen
 
 b.
 
@@ -641,12 +658,6 @@ c.
 zur Nutzung der Abwärme, die insbesondere beim Betrieb von Kraftwerken
 sowie von Abfallverbrennungs-, Abwasserreinigungs-, Dienstleistungs- und
 Industrieanlagen anfällt.
-
-9
-
-730.0
-
-Energie
 
 2. Abschnitt: Finanzielle Beiträge
 Art. 14
@@ -662,16 +673,16 @@ nicht rückzahlbaren Geldleistungen gewährt. Betriebsbeiträge werden nur ausna
 Wird ein Gewinn erwirtschaftet, müssen die Finanzhilfen nach Massgabe der erzielten Erträge zurückerstattet werden.
 3 Bei den Finanzhilfen nach den Artikeln 12 Absatz 2 und 13 gelten als anrechen-
 
-bare Kosten die nicht amortisierbaren Mehrkosten und für energetische Gebäudesanierungen die Mehrinvestitionen gegenüber den Kosten für konventionelle Techniken.22 Bei den übrigen Finanzhilfen sind Aufwendungen anrechenbar, die tatsächlich entstanden und für die zweckmässige Erfüllung der Aufgabe unbedingt
+bare Kosten die nicht amortisierbaren Mehrkosten und für energetische Gebäudesanierungen die Mehrinvestitionen gegenüber den Kosten für konventionelle Techniken.24 Bei den übrigen Finanzhilfen sind Aufwendungen anrechenbar, die tatsächlich entstanden und für die zweckmässige Erfüllung der Aufgabe unbedingt
 erforderlich sind.
 4 Ausnahmsweise können die Finanzhilfen nach Absatz 2 auf 60 Prozent der anre-
 
 chenbaren Kosten erhöht werden. Massgeblich für die Ausnahme sind die Qualität
 des Projektes, das besondere Interesse des Bundes und die finanzielle Situation des
 Finanzhilfeempfängers.
-5 …23
+5 …25
 
-Art. 14a24
+Art. 14a26
 
 Globalbeiträge an Programme nach den Artikeln 10 und 11
 
@@ -681,6 +692,12 @@ Programme im Bereich der sparsamen und rationellen Energienutzung, jährlich
 Globalbeiträge an die Kantone ausrichten.
 2 Der Bundesrat legt insbesondere fest:
 
+24
+25
+26
+
+10
+
 a.
 
 welche Massnahmen unterstützt werden können;
@@ -689,33 +706,24 @@ b.
 
 die Voraussetzungen und Kriterien für die Ausrichtung von Globalbeiträgen.
 
-Art. 15
-
-Globalbeiträge an Programme nach Artikel 1325
-
-1 Der Bund kann zur Förderung der Energie- und Abwärmenutzung (Art. 13) jähr-
-
-liche Globalbeiträge an die Kantone ausrichten. Er unterstützt Einzelprojekte in diesem Bereich nur in Ausnahmefällen.
-22
-23
-24
-25
-
-10
-
 Fassung gemäss Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5065; BBl 2009 5317).
 Aufgehoben durch Ziff. I des BG vom 18. Juni 2010, mit Wirkung seit 1. Jan. 2011
 (AS 2010 5065; BBl 2009 5317).
 Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5065; BBl 2009 5317).
-Fassung gemäss Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5065; BBl 2009 5317).
 
 730.0
 
 Energiegesetz
 
+Art. 15
+
+Globalbeiträge an Programme nach Artikel 1327
+
+1 Der Bund kann zur Förderung der Energie- und Abwärmenutzung (Art. 13) jähr-
+
+liche Globalbeiträge an die Kantone ausrichten. Er unterstützt Einzelprojekte in diesem Bereich nur in Ausnahmefällen.
 2 Globalbeiträge
 
 erhalten Kantone mit eigenen Programmen zur Förderung von
@@ -734,7 +742,7 @@ Wirksamkeit und die Auswirkungen des durchgeführten Programms und die Verwendun
 
 ten. Anstelle einer Rückerstattung kann das Bundesamt den Übertrag zugunsten des
 im Folgejahr durchzuführenden Programms bewilligen.
-Art. 15a26
+Art. 15a28
 
 Risikoabsicherungen
 
@@ -745,46 +753,45 @@ leisten, deren Höhe höchstens 50 Prozent der Investitionskosten beträgt.
 2 Der Bundesrat regelt die Einzelheiten. Er kann insbesondere Mindestanforderun-
 
 gen an die Anlagen zur Nutzung von Geothermie nach Absatz 1 vorsehen.
-Art. 15abis27
+Art. 15abis29
 
 Entschädigung des Konzessionärs
 
 1 Die nationale Netzgesellschaft erstattet dem Konzessionär nach dessen Anhörung
 
 sowie im Einvernehmen mit dem Bundesamt für Umwelt und dem betroffenen
-Kanton die vollständigen Kosten für die Massnahmen nach Artikel 83a des Gewässerschutzgesetzes vom 24. Januar 199128 oder nach Artikel 10 des Bundesgesetzes
-vom 21. Juni 199129 über die Fischerei.
+Kanton die vollständigen Kosten für die Massnahmen nach Artikel 83a des Gewässerschutzgesetzes vom 24. Januar 199130 oder nach Artikel 10 des Bundesgesetzes
+vom 21. Juni 199131 über die Fischerei.
 2 Der Bundesrat regelt die Einzelheiten.
 
-Art. 15b30
-
-Zuschläge auf die Übertragungskosten der Hochspannungsnetze
-
-1 Die Netzgesellschaft erhebt einen Zuschlag auf die Übertragungskosten der Hoch-
-
-spannungsnetze zur Finanzierung:
-
-26
 27
 28
 29
 30
+31
 
+Fassung gemäss Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5065; BBl 2009 5317).
 Eingefügt durch Anhang Ziff. 2 des Stromversorgungsgesetzes vom 23. März 2007,
 in Kraft seit 1. Jan. 2009 (AS 2007 3425 6827, 2008 45 775; BBl 2005 1611).
 Eingefügt durch Ziff. II 2 des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit
 1. Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
 SR 814.20
 SR 923.0
-Eingefügt durch Anhang Ziff. 2 des Stromversorgungsgesetzes vom 23. März 2007,
-in Kraft seit 1. Jan. 2009 (AS 2007 3425 6827, 2008 45 775; BBl 2005 1611).
 
 11
 
 730.0
 
-Energie
+Energie im Allgemeinen
 
+Art. 15b32
+
+Zuschläge auf die Übertragungskosten der Hochspannungsnetze
+
+1 Die Netzgesellschaft erhebt einen Zuschlag auf die Übertragungskosten der Hoch-
+
+spannungsnetze zur Finanzierung:
 a.
 
 der nicht durch Marktpreise gedeckten Kosten der Netzbetreiber für die
@@ -794,53 +801,45 @@ b.
 
 der Kosten für wettbewerbliche Ausschreibungen nach Artikel 7a Absatz 3;
 
-bbis.31 der Kosten für die Einmalvergütung nach Artikel 7abis;
+bbis.33 der Kosten für die Einmalvergütung nach Artikel 7abis;
 c.
 
 der Verluste aus Bürgschaften nach Artikel 15a Absatz 1;
 
-d.32
-
-der Entschädigung des Konzessionärs nach Artikel 15abis.
-
+d.34 der Entschädigung des Konzessionärs nach Artikel 15abis.
 2 Die Netzgesellschaft kann den Zuschlag auf die Betreiber der unterliegenden Netze
 überwälzen. Diese können den Zuschlag auf die Endverbraucher überwälzen.
-3 …33
+3 …35
 4 Die Summe der Zuschläge darf 1,5 Rappen/kWh auf dem Endverbrauch pro Jahr
 
 nicht übersteigen, davon sind höchstens 0,1 Rappen für die Entschädigung des
-Konzessionärs nach Artikel 15abis reserviert.34 Die Summe der laufenden Bürgschaften und der auf die Übertragungskosten der Hochspannungsnetze überwälzten Bürgschaftsverluste darf 150 Millionen Franken nicht übersteigen. Der Bundesrat legt
+Konzessionärs nach Artikel 15abis reserviert.36 Die Summe der laufenden Bürgschaften und der auf die Übertragungskosten der Hochspannungsnetze überwälzten Bürgschaftsverluste darf 150 Millionen Franken nicht übersteigen. Der Bundesrat legt
 den Zuschlag stufenweise fest und berücksichtigt dabei die Wirtschaftlichkeit und
-das Potenzial der Technologien.35
+das Potenzial der Technologien.37
 5 Die
 
 Netzgesellschaft kann einen Fonds einrichten, der bedarfsgerecht aus den
 Zuschlägen nach Absatz 1 geäufnet wird.
-Art. 15bbis 36 Rückerstattung der Zuschläge auf die Übertragungskosten
+Art. 15bbis 38 Rückerstattung der Zuschläge auf die Übertragungskosten
 der Hochspannungsnetze
 
 1 Endverbraucher, deren Elektrizitätskosten mindestens 10 Prozent der Bruttowert-
 
 schöpfung ausmachen, erhalten die bezahlten Zuschläge vollumfänglich zurückerstattet. Endverbraucher, deren Elektrizitätskosten mindestens 5, aber weniger als
 10 Prozent der Bruttowertschöpfung ausmachen, erhalten die bezahlten Zuschläge
-teilweise zurückerstattet; der Betrag richtet sich nach dem Verhältnis zwischen
-Elektrizitätskosten und Bruttowertschöpfung.
-2 Die Zuschläge werden nur zurückerstattet, wenn:
 
-a.
-
-31
 32
 33
 34
 35
 36
+37
+38
 
 12
 
-sich der betreffende Endverbraucher in einer Zielvereinbarung verpflichtet hat:
-1. die Energieeffizienz zu steigern,
-
+Eingefügt durch Anhang Ziff. 2 des Stromversorgungsgesetzes vom 23. März 2007,
+in Kraft seit 1. Jan. 2009 (AS 2007 3425 6827, 2008 45 775; BBl 2005 1611).
 Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 4505; BBl 2013 1669 1925).
 Eingefügt durch Ziff. II 2 des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit
@@ -858,11 +857,16 @@ Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014
 
 Energiegesetz
 
-2.
-3.
+teilweise zurückerstattet; der Betrag richtet sich nach dem Verhältnis zwischen
+Elektrizitätskosten und Bruttowertschöpfung.
+2 Die Zuschläge werden nur zurückerstattet, wenn:
 
-mindestens 20 Prozent des Rückerstattungsbetrags für Energieeffizienzmassnahmen einzusetzen,
-dem Bund regelmässig Bericht zu erstatten;
+a.
+
+sich der betreffende Endverbraucher in einer Zielvereinbarung verpflichtet hat:
+1. die Energieeffizienz zu steigern,
+2. mindestens 20 Prozent des Rückerstattungsbetrags für Energieeffizienzmassnahmen einzusetzen,
+3. dem Bund regelmässig Bericht zu erstatten;
 
 b.
 
@@ -894,14 +898,14 @@ Modalitäten, die Periodizität für die Rückerstattung sowie deren Abwicklung.
 kann privaten Organisationen Aufgaben im Zusammenhang mit dem Vollzug dieser
 Bestimmung übertragen. Er regelt die von diesen Organisationen zu erhebenden
 Gebühren.
-Art. 15bter 37
+Art. 15bter 39
 
 Härtefall
 
 Der Bundesrat kann in Härtefällen auch für andere Endverbraucher, die durch den
 Zuschlag in ihrer Wettbewerbsfähigkeit erheblich beeinträchtigt würden, eine teilweise Rückerstattung des bezahlten Zuschlags vorsehen.
 
-37
+39
 
 Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 4505; BBl 2013 1669 1925).
@@ -910,12 +914,12 @@ Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014
 
 730.0
 
-Energie
+Energie im Allgemeinen
 
-4a. Kapitel:38 Internationale Vereinbarungen
+4a. Kapitel:40 Internationale Vereinbarungen
 Art. 15c
 Der Bundesrat kann unter Vorbehalt von Artikel 7a Absatz 2 Regierungs- und
-Verwaltungsorganisationsgesetz vom 21. März 199739 internationale Vereinbarungen, die in den Anwendungsbereich dieses Gesetzes fallen, abschliessen.
+Verwaltungsorganisationsgesetz vom 21. März 199741 internationale Vereinbarungen, die in den Anwendungsbereich dieses Gesetzes fallen, abschliessen.
 
 5. Kapitel: Vollzug und Ausführungsvorschriften
 Art. 16
@@ -946,19 +950,19 @@ b.
 
 Vereinbarung von energietechnischen Prüfverfahren (Art. 8 Abs. 1 Bst. b);
 
-c.40
+c.42
 
 Vereinbarung von Verbrauchs-Zielwerten zur Reduktion des spezifischen
 Energieverbrauchs von serienmässig hergestellten Anlagen, Fahrzeugen und
 Geräten (Art. 8 Abs. 2 Bst. a);
 
-d.41 Umsetzung von marktwirtschaftlichen Instrumenten (Art. 8 Abs. 2 Bst. b);
+d.43 Umsetzung von marktwirtschaftlichen Instrumenten (Art. 8 Abs. 2 Bst. b);
 e.
 
-38
-39
 40
 41
+42
+43
 
 14
 
@@ -1022,7 +1026,7 @@ Vollzug durch die Kantone
 
 1 Die Kantone vollziehen die Artikel 6 und 9; sie werden dabei vom Bund unter-
 
-stützt.42 Soweit ein Bundesgesetz in einem bestimmten Sachgebiet den Vollzug
+stützt.44 Soweit ein Bundesgesetz in einem bestimmten Sachgebiet den Vollzug
 einer Bundesbehörde überträgt, vollzieht diese auch die entsprechenden Vorschriften
 dieses Gesetzes.
 2 Die Kantone informieren das Departement regelmässig über ihre Vollzugsmass-
@@ -1040,7 +1044,7 @@ zur Erreichung der in Artikel 1 genannten Ziele beigetragen haben.
 
 zes und erstattet der Bundesversammlung Bericht über die Ergebnisse sowie den
 Stand zur Erreichung der in Artikel 1 genannten Ziele. Zeichnet sich ab, dass die
-42
+44
 
 Fassung gemäss Anhang Ziff. 2 des Stromversorgungsgesetzes vom 23. März 2007,
 in Kraft seit 1. Jan. 2009 (AS 2007 3425 6827, 2008 45 775; BBl 2005 1611).
@@ -1049,9 +1053,9 @@ in Kraft seit 1. Jan. 2009 (AS 2007 3425 6827, 2008 45 775; BBl 2005 1611).
 
 730.0
 
-Energie
+Energie im Allgemeinen
 
-Ziele nicht erreicht werden können, beantragt er gleichzeitig die zusätzlich notwendigen Massnahmen.43
+Ziele nicht erreicht werden können, beantragt er gleichzeitig die zusätzlich notwendigen Massnahmen.45
 Art. 21
 
 Auskunftspflicht
@@ -1088,14 +1092,14 @@ Gebühren
 1 Für Verfügungen, Kontrollen und besondere Dienstleistungen des Bundes, ein-
 
 schliesslich derjenigen, die im Zusammenhang mit der Zuschlagsrückerstattung nach
-den Artikeln 15bbis und 15bter stehen, werden Gebühren erhoben.44 Der Bundesrat
+den Artikeln 15bbis und 15bter stehen, werden Gebühren erhoben.46 Der Bundesrat
 bestimmt deren Höhe.
 2 Informations- und Beratungstätigkeiten des Bundesamtes nach Artikel 10 Absatz 1
 
 sind gebührenfrei.
 
-43
-44
+45
+46
 
 16
 
@@ -1115,9 +1119,9 @@ Rechtspflege
 
 1 Das Verfahren und der Rechtsschutz richten sich nach den allgemeinen Bestim-
 
-mungen über die Bundesrechtspflege.45
+mungen über die Bundesrechtspflege.47
 1bis Streitigkeiten im Zusammenhang mit den Anschlussbedingungen für Energieerzeugungsanlagen und den Zuschlägen auf die Übertragungskosten (Art. 7, 7a, 15b
-und 28a) beurteilt die Elektrizitätskommission.46
+und 28a) beurteilt die Elektrizitätskommission.48
 2 Streitigkeiten im Zusammenhang mit der Abrechnung der Heiz- und Warmwasser-
 
 kosten (Art. 9 Abs. 3) beurteilt das Zivilgericht. Bei Mietverhältnissen gilt das
@@ -1137,7 +1141,7 @@ Enteignung
 
 stoffen oder zur Nutzung von Abwärme, welche im öffentlichen Interesse stehen,
 können die Kantone enteignen oder dieses Recht Dritten übertragen.
-2 Die Kantone können in ihren Vorschriften das Bundesgesetz vom 20. Juni 193047
+2 Die Kantone können in ihren Vorschriften das Bundesgesetz vom 20. Juni 193049
 über die Enteignung für anwendbar erklären. Sie sehen vor, dass:
 
 a.
@@ -1154,9 +1158,9 @@ genau bestimmen lassen.
 
 das eidgenössische Enteignungsrecht.
 
-45
-46
 47
+48
+49
 
 Fassung gemäss Anhang Ziff. 69 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
@@ -1168,9 +1172,9 @@ SR 711
 
 730.0
 
-Energie
+Energie im Allgemeinen
 
-7. Kapitel: Strafbestimmung48
+7. Kapitel: Strafbestimmung50
 Art. 28
 1 Mit Haft oder Busse bis zu 40 000 Franken wird bestraft, wer vorsätzlich:
 
@@ -1179,7 +1183,7 @@ a.
 Vorschriften über serienmässig hergestellte Anlagen, Fahrzeuge und Geräte
 verletzt (Art. 8);
 
-abis.49 Vorschriften über die Kennzeichnung von Elektrizität verletzt (Art. 5bis);
+abis.51 Vorschriften über die Kennzeichnung von Elektrizität verletzt (Art. 5bis);
 b.
 
 von der zuständigen Behörde verlangte Auskünfte verweigert oder unrichtige Angaben macht (Art. 21);
@@ -1193,18 +1197,18 @@ an ihn gerichtete Verfügung verstösst.
 2 Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 10 000 Franken.
 3 Die Verfolgung und Beurteilung von Widerhandlungen gegen dieses Gesetz richtet
 
-sich nach dem Bundesgesetz vom 22. März 197450 über das Verwaltungsstrafrecht.
+sich nach dem Bundesgesetz vom 22. März 197452 über das Verwaltungsstrafrecht.
 Zuständige Behörde ist das Bundesamt.
 
 8. Kapitel: Schlussbestimmungen
-Art. 28a51
+Art. 28a53
 
 Übergangsbestimmungen zur Änderung vom 23. März 2007
 
 1 Für bestehende Verträge zwischen Netzbetreibern und unabhängigen Produzenten
 
 für die Abnahme von Elektrizität aus Anlagen, die erneuerbare Energien nutzen,
-gelten die Anschlussbedingungen nach Artikel 7 in der Fassung vom 26. Juni 199852
+gelten die Anschlussbedingungen nach Artikel 7 in der Fassung vom 26. Juni 199854
 für Wasserkraftwerke bis zum 31. Dezember 2035 und für alle übrigen Anlagen bis
 zum 31. Dezember 2025.
 2 Die Elektrizitätskommission kann bei Verträgen nach Absatz 1, welche die Ab-
@@ -1213,12 +1217,12 @@ nahme von Elektrizität aus Wasserkraftwerken regeln, in Einzelfällen die Verg�
 angemessen reduzieren, wenn zwischen Übernahmepreis und Produktionskosten ein
 offensichtliches Missverhältnis besteht.
 
-48
-
-49
 50
+
 51
 52
+53
+54
 
 18
 
@@ -1236,26 +1240,26 @@ AS 1999 197
 
 Energiegesetz
 
-Art. 28b53
+Art. 28b55
 
 Übergangsbestimmungen zur Änderung vom 18. Juni 2010
 
 1 Die Summe der Zuschläge nach Artikel 15b Absatz 4 beträgt bis Ende 2012 höchs-
 
-tens 0,7 Rappen pro kWh.54
+tens 0,7 Rappen pro kWh.56
 2 Der Bundesrat unterbreitet der Bundesversammlung bis 30. Juni 2012 einen Be-
 
 richt, der einen Überblick über das erschlossene und zukünftige Potenzial der einzelnen Teilbereiche der Elektrizitätsproduktion aus erneuerbaren Energien vermittelt.
-Art. 28c55
+Art. 28c57
 
 Koordination mit der Änderung vom 11. Dezember 2009
 des Gewässerschutzgesetzes vom 24. Januar 1991 (Ziff. II 2)
 
-Unabhängig davon, ob die Änderung vom 11. Dezember 200956 des Gewässerschutzgesetzes vom 24. Januar 199157 (Ziff. II 2) oder die vorliegende Änderung
+Unabhängig davon, ob die Änderung vom 11. Dezember 200958 des Gewässerschutzgesetzes vom 24. Januar 199159 (Ziff. II 2) oder die vorliegende Änderung
 zuerst in Kraft tritt, lauten mit Inkrafttreten des später in Kraft tretenden Gesetzes
 sowie bei gleichzeitigem Inkrafttreten die nachstehenden Artikel wie folgt:
-…58
-Art. 28d59
+…60
+Art. 28d61
 
 Übergangsbestimmungen zur Änderung vom 21. Juni 2013
 
@@ -1279,13 +1283,13 @@ an diesem System teilnehmen, dafür aber eine Einmalvergütung nach Artikel 7abi
 beantragen. Betreiber, die bis zum 31. Dezember 2012 ein Gesuch eingereicht haben, können wählen, ob sie die Anmeldung nach Artikel 7a aufrecht erhalten oder
 eine Einmalvergütung beantragen.
 
-53
-54
 55
 56
 57
 58
 59
+60
+61
 
 Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5061; BBl 2009 1229 1255, 2010 351).
@@ -1303,11 +1307,11 @@ Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014
 730.0
 Art. 29
 
-Energie
+Energie im Allgemeinen
 
 Aufhebung bisherigen Rechts
 
-Der Energienutzungsbeschluss vom 14. Dezember 199060 wird aufgehoben.
+Der Energienutzungsbeschluss vom 14. Dezember 199062 wird aufgehoben.
 Art. 30
 
 Referendum und Inkrafttreten
@@ -1315,11 +1319,11 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:61 1. Januar 1999
+Datum des Inkrafttretens:63 1. Januar 1999
 Artikel 15: 1. Januar 2000
 
-60
-61
+62
+63
 
 20
 
