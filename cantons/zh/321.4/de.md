@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "321.4"
 title: "Verordnung über psychiatrische und psychologische Gutachten in Straf- und Zivilverfahren"
 lang: "de"
-version: "2011-03-01"
-source: "https://zh.odat.ch/cc/321.4-072.html"
+version: "2014-05-01"
+source: "https://zh.odat.ch/cc/321.4-085.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22516"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -126,7 +126,7 @@ Die Mitglieder der Kommission unterstehen dem Amtsgeheimnis im Sinne von § 51 d
 <sup>1</sup> Die Eintragung in das Sachverständigenverzeichnis setzt voraus, dass die einzutragende Person
 
 - a. über einen eidgenössischen oder eidgenössisch anerkannten ausländischen Facharzttitel für Psychiatrie und Psychotherapie verfügt und eine Berufsausübungsbewilligung innehat oder einer Institution gemäss § 15 angehört, oder
-- b. über eine Bewilligung des Kantons Zürich zur selbstständigen nicht ärztlichen psychotherapeutischen Tätigkeit gemäss § 27 des Gesundheitsgesetzes vom 2. April 2007[^8] verfügt.
+- b. [^8] gemäss § 25 Abs. 1 und 2 des Gesundheitsgesetzes vom 2. April 2007[^9] über eine Bewilligung des Kantons Zürich zur Ausübung der Psychotherapie in eigener fachlicher Verantwortung verfügt bzw. ohne Bewilligung dazu berechtigt ist.
 
 <sup>2</sup> Die einzutragende Person muss ausserdem über einen guten Leumund und die persönliche Eignung zur Sachverständigentätigkeit verfügen und ausreichende Erfahrung in der gutachterlichen Tätigkeit nachweisen.
 
@@ -265,7 +265,7 @@ Einsicht in das Sachverständigenverzeichnis haben
 
 ###### § 25 Rechtsschutz
 
-Gegen Entscheide der Fachkommission oder deren Ausschüsse ist der Rekurs nach §§ 19 ff. VRG[^9] an die Verwaltungskommission des Obergerichts zulässig.
+Gegen Entscheide der Fachkommission oder deren Ausschüsse ist der Rekurs nach §§ 19 ff. VRG[^10] an die Verwaltungskommission des Obergerichts zulässig.
 
 # D. Auftragserteilung und -erfüllung
 
@@ -291,7 +291,7 @@ Gegen Entscheide der Fachkommission oder deren Ausschüsse ist der Rekurs nach �
 
 ###### § 28 Entschädigung
 
-Für die Entschädigung der sachverständigen Person findet die Entschädigungsverordnung der obersten Gerichte vom 11. Juni 2002[^10]
+Für die Entschädigung der sachverständigen Person findet die Entschädigungsverordnung der obersten Gerichte vom 11. Juni 2002[^11]
 
 Anwendung.
 
@@ -320,6 +320,7 @@ Anwendung.
 [^5]: SR 311.0.
 [^6]: LS 177.111.
 [^7]: LS 177.10.
-[^8]: LS 810.1.
-[^9]: LS 175.2.
-[^10]: LS 211.12.
+[^8]: Fassung gemäss RRB vom 5. Februar 2014 und Beschluss des Obergerichts vom 5. März 2014 (OS 69, 185; ABl 2014-02-14). In Kraft seit 1. Mai 2014.
+[^9]: LS 810.1.
+[^10]: LS 175.2.
+[^11]: LS 211.12.
