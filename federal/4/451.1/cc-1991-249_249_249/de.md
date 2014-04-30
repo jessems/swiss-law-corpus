@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/249_249_249"
 title: "Verordnung vom 16. Januar 1991 über den Natur- und Heimatschutz (NHV)"
 short: "NHV"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/249_249_249/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-249_249_249-20140101-de-pdf-a.pdf"
+version: "2014-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/249_249_249/20140501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-249_249_249-20140501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 451.1
 
 (NHV)
-vom 16. Januar 1991 (Stand am 1. Januar 2014)
+vom 16. Januar 1991 (Stand am 1. Mai 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 26 des Bundesgesetzes vom 1. Juli 19661 über den Natur- und
@@ -1080,19 +1080,13 @@ Wiederherstellungsverfügungen (Art. 24e NHG);
 
 e.69 Verfügungen, die Bauten, Anlagen und Bodenveränderungen in Biotopen
 von nationaler Bedeutung (Art. 18a NHG) oder in Moorlandschaften
-(Art. 23b NHG) betreffen.
+(Art. 23b NHG) betreffen;
+f.70 Genehmigungen von Nutzungsplanungen (Art. 26 des Raumplanungsgesetzes vom 22. Juni 197971), wenn Landschaften, Naturdenkmäler, Biotope und
+Moorlandschaften von nationaler Bedeutung beeinträchtigt werden.
 3 Haben die ENHK, die EKD, das BAFU, das BAK oder das ASTRA bei einem
 
 Vorhaben im Sinne von Artikel 2 mitgewirkt, so teilt die zuständige Behörde ihnen
 auf Begehren die entsprechende Verfügung mit.
-Art. 27a70
-
-Überwachung und Erfolgskontrolle
-
-1 Das BAFU sorgt für die Überwachung der biologischen Vielfalt und stimmt sie mit
-
-anderen Massnahmen zur Umweltbeobachtung ab. Die Kantone können diese Überwachung ergänzen. Sie stimmen sie mit dem BAFU ab und stellen diesem ihre
-Unterlagen zur Verfügung.
 
 66
 67
@@ -1100,6 +1094,7 @@ Unterlagen zur Verfügung.
 69
 
 70
+71
 
 Fassung des Satzes gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
 (AS 1996 225).
@@ -1108,8 +1103,9 @@ Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
 (AS 1996 225).
 Eingefügt durch Ziff. I I 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000
 (AS 2000 703).
-Eingefügt durch Ziff. I der V vom 19. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1869).
+Eingefügt durch Ziff. II der V vom 2. April 2014, in Kraft seit 1. Mai 2014
+(AS 2014 909).
+SR 700
 
 15
 
@@ -1117,14 +1113,22 @@ Eingefügt durch Ziff. I der V vom 19. Juni 2000, in Kraft seit 1. Aug. 2000
 
 Natur- und Heimatschutz
 
+Art. 27a72
+
+Überwachung und Erfolgskontrolle
+
+1 Das BAFU sorgt für die Überwachung der biologischen Vielfalt und stimmt sie mit
+
+anderen Massnahmen zur Umweltbeobachtung ab. Die Kantone können diese Überwachung ergänzen. Sie stimmen sie mit dem BAFU ab und stellen diesem ihre
+Unterlagen zur Verfügung.
 2 Das BAFU, das BAK und das ASTRA führen Erfolgskontrollen durch, um den
 
 Vollzug der gesetzlichen Massnahmen und deren Eignung zu überprüfen. Sie arbeiten eng mit den betroffenen Bundesämtern und Kantonen zusammen.
-Art. 27b71
+Art. 27b73
 
 Geoinformation
 
-Das BAFU gibt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200872 als Fachstelle des Bundes bezeichnet ist.
+Das BAFU gibt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200874 als Fachstelle des Bundes bezeichnet ist.
 
 5. Abschnitt: Schlussbestimmungen
 Art. 28
@@ -1134,12 +1138,12 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Vollziehungsverordnung vom 27. Dezember 196673 zum Bundesgesetz
+die Vollziehungsverordnung vom 27. Dezember 196675 zum Bundesgesetz
 über den Natur- und Heimatschutz;
 
 b.
 
-der Bundesratsbeschluss vom 6. Juni 198874 über die Anwendung von Artikel 18d NHG.
+der Bundesratsbeschluss vom 6. Juni 198876 über die Anwendung von Artikel 18d NHG.
 
 Art. 29
 
@@ -1155,21 +1159,20 @@ sorgen die Kantone mit geeigneten Sofortmassnahmen dafür, dass sich der
 Zustand von Biotopen, denen aufgrund der vorhandenen Erkenntnisse und
 Unterlagen nationale Bedeutung zukommt, nicht verschlechtert;
 
-b.75 bestimmt das BAFU im Einzelfall aufgrund der vorhandenen Erkenntnisse
+b.77 bestimmt das BAFU im Einzelfall aufgrund der vorhandenen Erkenntnisse
 und Unterlagen bei Beitragsgesuchen die Bedeutung eines Biotops oder einer
 Moorlandschaft;
-c.76 sorgen die Kantone mit geeigneten Sofortmassnahmen dafür, dass sich der
-Zustand von Moorlandschaften, denen aufgrund der vorhandenen Erkenntnisse und Unterlagen besondere Schönheit und nationale Bedeutung zukommt, nicht verschlechtert.
-
-71
 72
 73
 74
 75
 76
+77
 
 16
 
+Eingefügt durch Ziff. I der V vom 19. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1869).
 Eingefügt durch Anhang 2 Ziff. 2 der V vom 21. Mai 2008 über Geoinformation, in Kraft
 seit 1. Juli 2008 (AS 2008 2809).
 SR 510.620
@@ -1177,28 +1180,31 @@ SR 510.620
 In der AS nicht veröffentlicht.
 Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
 (AS 1996 225).
-Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
-(AS 1996 225).
 
 Natur- und Heimatschutz. V
 
 451.1
 
+c.78 sorgen die Kantone mit geeigneten Sofortmassnahmen dafür, dass sich der
+Zustand von Moorlandschaften, denen aufgrund der vorhandenen Erkenntnisse und Unterlagen besondere Schönheit und nationale Bedeutung zukommt, nicht verschlechtert.
 2 Die Finanzierung gemäss Absatz 1 Buchstaben a und b richtet sich nach Artikel 17,
 
-jene gemäss Absatz 1 Buchstabe c nach Artikel 22.77
+jene gemäss Absatz 1 Buchstabe c nach Artikel 22.79
 3 Die Behörden und Amtsstellen des Bundes sowie seiner Anstalten und Betriebe
 
-treffen dort, wo sie nach der anwendbaren Spezialgesetzgebung des Bundes zuständig sind, die Sofortmassnahmen nach Absatz 1 Buchstaben a und c.78
+treffen dort, wo sie nach der anwendbaren Spezialgesetzgebung des Bundes zuständig sind, die Sofortmassnahmen nach Absatz 1 Buchstaben a und c.80
 Art. 30
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Februar 1991 in Kraft.
 
-77
 78
+79
+80
 
+Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
+(AS 1996 225).
 Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
 (AS 1996 225).
 Eingefügt durch Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
@@ -1210,7 +1216,7 @@ Eingefügt durch Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
 
 Natur- und Heimatschutz
 
-Anhang 179
+Anhang 181
 (Art. 14 Abs. 3)
 
 Liste der schützenswerten Lebensraumtypen
@@ -1282,7 +1288,7 @@ Spierstaudenflur
 Trockenrasen, magere Wiesen und Weiden
 Alysso-Sedion
 Caricion ferrugineae
-79
+81
 
 18
 
@@ -1440,7 +1446,7 @@ Wärmeliebende Ruderalgesellschaften
 
 Natur- und Heimatschutz. V
 
-Anhang 280
+Anhang 282
 (Art. 20 Abs. 1)
 
 Liste der geschützten Pflanzen
@@ -1520,7 +1526,7 @@ Feuerlilie, beide Unterarten
 Lilium martagon L.
 Türkenbund
 Lindernia procumbens (Krock.) Philcox Büchsenkraut
-80
+82
 
 Fassung gemäss Ziff. II der V vom 19. Juni 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1869, 2001 1662).
@@ -1706,7 +1712,7 @@ Fingerhut-Verpel
 
 Natur- und Heimatschutz
 
-Anhang 381
+Anhang 383
 (Art. 20 Abs. 2)
 
 Liste der geschützten Tiere
@@ -1790,7 +1796,7 @@ Sibirische Winterlibelle
 Sumpf-Heidelibelle
 Gefleckte Heidelibelle
 
-81
+83
 
 24
 
@@ -2153,7 +2159,7 @@ alle Fledermäuse
 
 Natur- und Heimatschutz. V
 
-Anhang 482
+Anhang 484
 (Art. 20 Abs. 4)
 
 Liste der kantonal zu schützenden Arten
@@ -2218,7 +2224,7 @@ Scapania scapanioides (Mass.) Grolle
 ein Spaten-Lebermoos
 Seligeria austriaca Schauer
 ein Zwergmoos
-82
+84
 
 Fassung gemäss Ziff. II der V vom 19. Juni 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1869, 2001 1662).

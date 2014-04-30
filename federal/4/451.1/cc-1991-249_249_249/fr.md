@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/249_249_249"
 title: "Ordonnance du 16 janvier 1991 sur la protection de la nature et du paysage (OPN)"
 short: "OPN"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/249_249_249/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-249_249_249-20140101-fr-pdf-a.pdf"
+version: "2014-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/249_249_249/20140501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-249_249_249-20140501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection de la nature et du paysage
 451.1
 
 (OPN)
-du 16 janvier 1991 (Etat le 1er janvier 2014)
+du 16 janvier 1991 (Etat le 1er mai 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 26 de la loi fédérale du 1er juillet 1966 sur la protection de la nature
@@ -1151,12 +1151,15 @@ décisions concernant la remise en état (art. 24e LPN);
 
 e.69 décisions concernant les constructions, les installations et les modifications
 de la configuration du terrain dans les biotopes d’importance nationale
-(art. 18a LPN) ou les sites marécageux (art. 23b LPN).
+(art. 18a LPN) ou les sites marécageux (art. 23b LPN);
+f.70 approbation de plans d’affectation (art. 26 de la loi du 22 juin 1979 sur
+l’aménagement du territoire71) s’ils portent atteinte à des paysages, des sites
+naturels, des biotopes ou des sites marécageux d’importance nationale.
 3 Lorsque la CFNP, la CFMH, l’OFEV, l’OFC ou l’OFROU ont coopéré à un projet
 
 au sens de l’art. 2, l’autorité compétente leur communique sur demande les décisions
 y relatives.
-Art. 27a70
+Art. 27a72
 
 Surveillance et suivi
 
@@ -1169,25 +1172,30 @@ dossiers à disposition.
 
 des mesures légales et leur efficacité. Ils y associent étroitement les offices fédéraux
 concernés et les cantons.
-Art. 27b71
+Art. 27b73
 
 Géoinformation
 
 L’OFEV prescrit les modèles de géodonnées et les modèles de représentation minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il est
 désigné comme service spécialisé de la Confédération dans l’annexe 1 de
-l’ordonnance du 21 mai 2008 sur la géoinformation72.
+l’ordonnance du 21 mai 2008 sur la géoinformation74.
 
 69
 
 70
 71
 72
+73
+74
 
 16
 
 Introduite par le ch. II 1 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er mars 2000
 (RO 2000 703).
+Introduite par le ch. II de l’O du 2 avril 2014, en vigueur depuis le 1er mai 2014
+(RO 2014 909).
+RS 700
 Introduit par le ch. I de l’O du 19 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1869).
 Introduit par le ch. 2 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation, en vigueur
@@ -1209,12 +1217,12 @@ Abrogation du droit en vigueur
 Sont abrogées:
 a.
 
-l’ordonnance d’exécution du 27 décembre 196673 de la loi fédérale sur la
+l’ordonnance d’exécution du 27 décembre 196675 de la loi fédérale sur la
 protection de la nature et du paysage;
 
 b.
 
-la décision du Conseil fédéral du 6 juin 198874 concernant l’application de
+la décision du Conseil fédéral du 6 juin 198876 concernant l’application de
 l’art. 18d LPN.
 
 Art. 29
@@ -1231,28 +1239,28 @@ les cantons veillent, par des mesures immédiates appropriées, à ce que l’é
 des biotopes considérés comme étant d’importance nationale sur la base des
 renseignements et des documents disponibles ne se détériore pas;
 
-b.75 lors de demandes de subventions, l’OFEV détermine l’importance d’un biotope ou d’un site marécageux en procédant cas par cas, sur la base des renseignements et des documents disponibles;
-c.76 les cantons veillent, par des mesures immédiates appropriées, à ce que l’état
+b.77 lors de demandes de subventions, l’OFEV détermine l’importance d’un biotope ou d’un site marécageux en procédant cas par cas, sur la base des renseignements et des documents disponibles;
+c.78 les cantons veillent, par des mesures immédiates appropriées, à ce que l’état
 des sites marécageux considérés comme étant d’importance nationale sur la
 base des renseignements et des documents disponibles ne se détériore pas.
 2 Le financement de mesures en vertu de l’al. 1, let. a et b, est régi par l’art. 17, en
 
-vertu de l’al. 1, let. c, par l’art. 22a.77
+vertu de l’al. 1, let. c, par l’art. 22a.79
 3 Les autorités, services, instituts et établissements fédéraux prennent les mesures
 
-immédiates prévues à l’al. 1, let. a et c, dans les domaines relevant de leur compétence en vertu de la législation fédérale spéciale y relative.78
+immédiates prévues à l’al. 1, let. a et c, dans les domaines relevant de leur compétence en vertu de la législation fédérale spéciale y relative.80
 Art. 30
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er février 1991.
 
-73
-74
 75
 76
 77
 78
+79
+80
 
 [RO 1966 1703, 1967 288, 1970 888, 1977 2273 ch. I 41, 1985 670 ch. I 5, 1986 988]
 Non publiée au RO.
@@ -1271,7 +1279,7 @@ Introduit par le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév.
 
 Protection de la nature et du paysage
 
-Annexe 179
+Annexe 181
 (art. 14, al. 3)
 
 Liste des milieux naturels dignes de protection
@@ -1330,7 +1338,7 @@ Calthion
 Molinion
 Filipendulion
 
-79
+81
 
 18
 
@@ -1506,7 +1514,7 @@ Rudérales pluriannuelles thermophiles
 
 Protection de la nature et du paysage. O
 
-Annexe 280
+Annexe 282
 (art. 20, al. 1)
 
 Liste de la flore protégée
@@ -1590,7 +1598,7 @@ Lis à bulbilles et safrané
 Lis martagon
 Lindernie couchée
 
-80
+82
 
 Nouvelle teneur selon le ch. II de l’O du 19 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1869, 2001 1662).
@@ -1771,7 +1779,7 @@ Verpe conique
 
 Protection de la nature et du paysage
 
-Annexe 381
+Annexe 383
 (art. 20, al. 2)
 
 Liste de la faune protégée
@@ -1851,7 +1859,7 @@ Leste enfant
 Sympétrum à corps déprimé
 Sympétrum jaune d’or
 
-81
+83
 
 24
 
@@ -2196,7 +2204,7 @@ toutes les chauves-souris
 
 Protection de la nature et du paysage. O
 
-Annexe 482
+Annexe 484
 (art. 20, al. 4)
 
 Liste des espèces à protéger au niveau cantonal
@@ -2249,7 +2257,7 @@ Scapania scapanioides (Mass.) Grolle
 Seligeria austriaca Schauer
 Seligeria carniolica (Breidl. & Beck) Nyh.
 Tetrodontium ovatum (Funck) Schwaegr.
-82
+84
 
 Nouvelle teneur selon le ch. II de l’O du 19 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1869, 2001 1662).
