@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "VII B/1/4"
 title: "Vollzugsverordnung zur Bauverordnung"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/33525/de"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/33526/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6830"
 format: "pdf"
 ---
 
 VII B/1/4
 Vollzugsverordnung zur Bauverordnung
-Vom 7. Juni 2011 (Stand 1. Juli 2011)
+Vom 7. Juni 2011 (Stand 1. Mai 2014)
 
 Der Regierungsrat,
 gestützt auf die Artikel 60 Absatz 3, 62 Absatz 2, 67 Absatz 2, 68 Absatz 4,
@@ -161,6 +161,9 @@ Archivierung
 Baubewilligungen und Baugesuchsakten sind bei der Gemeinde während
 mindestens zehn Jahren aufzubewahren und anschliessend im Landesarchiv zu archivieren.
 
+3
+
+VII B/1/4
 3. Kontrollpflichtige Baustadien
 Art. 12
 1
@@ -170,13 +173,6 @@ a.
 schriftliche Meldung an die zuständige Gemeindebaubehörde:
 1.
 tatsächlicher Baubeginn,
-3
-
-VII B/1/4
-
-b.
-c.
-
 2.
 Erstellung des Schnurgerüstes,
 3.
@@ -185,12 +181,16 @@ Fertigstellung des Rohbaus nach erfolgter Raumunterteilung,
 Fertigstellung der Rohplanie,
 5.
 Fertigstellung der Bauarbeiten vor Bezug oder Inbetriebnahme;
+b.
 mündliche Meldung an die zuständige Gemeindebaubehörde:
 1.
 alle Kanalisationsleitungen vor dem Eindecken;
+c.
 mündliche Meldung an die Brandschutzbehörde:
 1.
 Erstellung der Kamine und Feuerstätten.
+2
+Die Erstellung bewilligungsfreier Solaranlagen ist 30 Tage vor dem tatsächlichen Baubeginn der zuständigen Gemeindebaubehörde schriftlich und unter Einreichung des Projektbeschriebs, des Dachaufsichts- und -ansichtsplans und des Schnittplans zu melden. *
 
 4. Verbindliche Normen von Fachorganisationen
 Art. 13
@@ -202,13 +202,12 @@ Angemessene Erschliessung durch den öffentlichen Verkehr
 
 In den Hauptsiedlungsgebieten ist eine öV-Erschliessung der Güteklasse D
 gemäss Schweizer Norm (SN 640 290) zu gewährleisten. In den übrigen Gebieten ist mindestens ein öV-Angebot (Bahn, Postauto, Bus usw.) bereitzustellen, welches in den Spitzenstunden am Morgen, Mittag und Abend mit
-einem mindestens stündlichen Kursintervall fährt und die Haltestellen-Erreichbarkeit max. 800 m beträgt. Vergleichbare Angebote wie Ruftaxi o. ä.
-bleiben vorbehalten.
+einem mindestens stündlichen Kursintervall fährt und die Haltestellen-Erreichbarkeit max. 800 m beträgt. Vergleichbare Angebote wie Ruftaxi
+o. ä. bleiben vorbehalten.
 Art. 14
+1
 
 Aufzugsanlagen
-
-1
 
 Bei Aufzugsanlagen sind die Norm EN 81- 80 und die SIA Norm 370.080 zu
 berücksichtigen.
@@ -224,22 +223,23 @@ d.
 ungeeignetes Glas in Schachttüren,
 e.
 kritisches Verhältnis von Nutzfläche zur Nennlast,
+4
+
+VII B/1/4
 f.
-fehlende oder unzulängliche Notbeleuchtung in der Kabine,
 g.
+
+fehlende oder unzulängliche Notbeleuchtung in der Kabine,
 fehlende oder unzulängliche Puffer
 
 5. Schlussbestimmungen
 Art. 15
-1
 
 Aufhebung des bisherigen Rechts
 
+1
+
 Diese Verordnung hebt die widersprechenden Bestimmungen früherer Erlasse auf.
-
-4
-
-VII B/1/4
 Art. 16
 1
 
@@ -248,3 +248,53 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Juli 2011 in Kraft.
 
 5
+
+VII B/1/4
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+29.04.2014
+
+01.05.2014
+
+Art. 12 Abs. 2
+
+eingefügt
+
+SBE 2014 14
+
+6
+
+VII B/1/4
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 12 Abs. 2
+
+29.04.2014
+
+01.05.2014
+
+eingefügt
+
+SBE 2014 14
+
+7
