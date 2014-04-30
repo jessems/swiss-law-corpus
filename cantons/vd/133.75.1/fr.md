@@ -3,443 +3,304 @@ jurisdiction: "VD"
 number: "133.75.1"
 title: "RÈGLEMENT d'application de la loi du 31 octobre 2006 sur la police des chiens"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/134941/fr"
+version: "2014-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/133.75.1?id=ed901760-5827-4488-bb26-75d09fddf076"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24169"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 14.11.2007, entrée en vigueur le 01.01.2008 - Etat au 01.01.2008 (en vigueur)
-
 RÈGLEMENT
+
 d'application de la loi du 31 octobre 2006 sur la police des chiens
-(RLPolC )
 
-133.75.1
+(RLPolC)
 
-du 14 novembre 2007
+du 9 avril 2014
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu la loi du 31 octobre 2006 sur la police des chiens (LPolC)
+vu la loi du 31 octobre 2006 sur la police des chiens (LPolC)[^1]
+
 vu le préavis du Département du territoire et de l'environnement
+
 arrête
 
-Art. 1
-1
-
-Le présent règlement décrit les modalités d'application de la loi sur la police des chiens (ci-après : la loi A).
-
-Art. 2
-(art. 3 LPolC)
-1
-Sont considérés comme potentiellement dangereux, au sens de l’article 3, alinéa 1 de la loi, les chiens appartenant aux
-races suivantes :
-–
-–
-–
-
-American Staffordshire Terrier (Amstaff),
-American Pit Bull Terrier (ou Pit Bull Terrier),
-Rottweiler.
-
-2
-
-Les chiens dont l'un des géniteurs fait partie d'une des races ci-dessus sont également considérés comme chiens
-potentiellement dangereux.
-3
-
-Il appartient au détenteur de fournir au service chargé des affaires vétérinaires (ci-après : le service) Btoute information
-permettant d’établir l’origine du chien, soit sa race et celle de ses géniteurs.
-Art. 3
-(art. 8 LPolC)
-1
-Chaque chien doit porter un collier ou une médaille indiquant le nom du chien ainsi que le nom et l'adresse du détenteur
-de l'animal. Les exigences communales d'indication d'un numéro d'identification ou de port d'un badge coloré restent
-réservées.
-2
-
-En outre, chaque chien doit être identifié au moyen d'une puce électronique mise en place par un vétérinaire au plus tard
-trois mois après sa naissance et dans tous les cas avant d'être cédé par le détenteur chez lequel il est né.
-3
-
-Les vétérinaires transmettent dans les 10 jours les données des chiens qu'ils identifient à la banque de données désignée
-par le Conseil d'Etat.
-4
-
-Tout chien trouvé sans identification selon les dispositions prévues aux alinéas 1 et 2 est saisi et mis en fourrière
-officielle, conformément au règlement sur le séquestre et la mise en fourrière d'animaux A.
-Art. 4
-(art. 8 LPolC)
-1
-La banque de données désignée par le Conseil d'Etat contient les indications suivantes :
-a.
-
-b.
-c.
-
-le numéro de la puce électronique, la race ou le type de race, le nom, la date de naissance, le sexe, la
-couleur de la robe, le type de pelage et les signes particuliers du chien, ainsi que la mention, le cas
-échéant, que le chien a subi une évaluation de comportement ;
-le nom, le prénom, l'adresse et le numéro de téléphone privé des différents détenteurs successifs du chien ;
-le nom, le prénom et l'adresse du vétérinaire qui a identifié le chien, ainsi que la date d'identification.
-
-Art. 5
-(art. 8 LPolC)
-1
-La banque de données répond aux exigences ci-après :
-a.
-b.
-c.
-d.
-e.
-
-elle a un caractère national ;
-elle est reliée aux banques de données européennes ;
-elle est en mesure d'enregistrer les données définies à l'article 4, en principe dans les 7 jours dès réception ;
-elle a la capacité de gérer l'ensemble des données concernant la population canine du canton ;
-elle met en tout temps à disposition des ayants droits un service de consultation directe ;
-
-133.75.1
-
-R. d'applic LPolC
-
-f.
-
-elle assure un traitement strictement confidentiel de toutes les données qui lui sont confiées.
-
-Art. 6
-(art. 8 LPolC)
-1
-Les ayants droits au sens de l'article 5, lettre e) sont le service, la police cantonale et les autorités communales.
-2
-
-Les données au sens de l'article 4 ne peuvent être utilisées que dans un but relevant soit de la loi A, soit du règlement
-concernant l'impôt sur les chiens B, soit de l'ordonnance fédérale du 27 juin 1995 sur les épizooties C.
-Art. 7
-(art. 8 LPolC)
-1
-Les données mises à disposition des ayants droits par la banque de données sont traitées de manière confidentielle.
-Art. 8
-(art. 11 LPolC)
-1
-Les chiens issus d’une reproduction interdite ainsi que les chiens importés au sens de l’article 11 de la loi Asont séquestrés
-et euthanasiés. Après enquête, les géniteurs des chiens sont stérilisés.
-2
-
-Les frais d’euthanasie et de stérilisation sont mis à la charge du détenteur.
-
-Art. 9
-(art. 12 LPolC)
-1
-L'octroi d'une autorisation pour détenir un chien potentiellement dangereux au sens de l'article 12 de la loi Aest soumis aux
-conditions suivantes :
-a.
-b.
-c.
-d.
-e.
-f.
-g.
-h.
-i.
-j.
-
-le détenteur est majeur et n'a fait l'objet d'aucune sanction ou mesure administrative ou pénale relative aux
-animaux sur le territoire suisse ;
-le détenteur n'est pas sous tutelle ou curatelle ;
-le détenteur est titulaire nominativement d'une assurance RC ;
-le détenteur n'a pas été condamné pénalement pour crime ou délit grave et produit à cet effet un extrait de
-son casier judiciaire ;
-le détenteur ne laisse pas suspecter une utilisation dangereuse du chien ;
-le détenteur ne présente pas d'addiction à l'alcool, aux produits stupéfiants ou à tout autre produit altérant
-la conscience ;
-le détenteur justifie d'une expérience cynologique suffisante ;
-le détenteur a réussi avec son chien le test de conductibilité, d'obéissance et de maîtrise au sens de
-l'article 11 du présent règlement ;
-le chien ne provient pas d'un élevage réputé dangereux ;
-les conditions de détention fixées par la législation fédérale sur la protection des animaux Bsont remplies.
-
-2
-
-Le service peut vérifier les conditions de détention actuelles ou futures du chien.
-
-3
-
-Dans des cas dûment justifiés, le service peut alléger ces exigences.
-
-Art. 10
-(art. 12 LPolC)
-1
-Le détenteur justifie d'une expérience cynologique suffisante au sens de l'article 9 du présent règlement s'il a fréquenté
-régulièrement et pour une durée minimale de 2 ans, en tant que détenteur habituel, avec le chien qui fait l'objet de la
-demande d'autorisation, des cours d'éducation canine agréés par le service. Les cours suivis avant l'entrée en vigueur de la
-loi peuvent être reconnus par le service.
-2
-
-Si aucun cours n'a été suivi ou que la durée minimale de fréquentation des cours n'a pas été atteinte, la date de début ou de
-reprise des cours doit se situer au plus tard dans les 30 jours qui suivent l'échéance du délai transitoire de 6 mois fixé pour
-l'annonce, au sens de l'article 36 de la loi A. Lorsqu'un chien est acquis après l'échéance, le même délai de 30 jours est
-applicable, dès la date d'acquisition.
-3
-
-Une attestation de suivi doit être fournie au service au début et à la fin du cours. Après avoir reçu la première attestation et
-si les autres conditions de l'article 9 sont remplies, le service délivre une autorisation de détention provisoire pour la durée
-du cours d'éducation canine.
-Art. 11
-(art. 12 LPolC)
-1
-Tout chien potentiellement dangereux au sens de l'article 3 de la loi Afait l'objet d'un test de conduite, d'obéissance et de
-maîtrise, effectué en présence de son détenteur habituel, par les spécialistes désignés par le service, lequel en fixe les
-modalités. En fonction des circonstances, le service peut décider de faire évaluer le chien sans la présence du détenteur.
-2
-
-Le service peut déléguer cette tâche, ainsi que les procédures d'enregistrement et de préavis à l'autorité cantonale, aux
-communes disposant des infrastructures et du personnel compétent nécessaires, auquel cas il leur rétrocède les trois-quarts
-de l'émolument perçu lors de la délivrance de l'autorisation.
-
-133.75.1
-
-Ordre public
-
-Art. 12
-(art. 12 LPolC)
-1
-Lorsqu'un chien potentiellement dangereux au sens de l'article 3 de la loi est détenu dans un même ménage avec un ou
-plusieurs autres chiens, l'autorisation au sens de l'article 12 de la loi Aindique notamment qu'il est interdit d'augmenter la
-meute ou de remplacer les chiens morts ou cédés à des tiers.
-Art. 13
-(art. 12 LPolC)
-1
-Les détenteurs qui n'ont pas obtenu l'autorisation mais dont le chien n'est a priori pas dangereux doivent le céder, en
-principe dans les 30 jours, à un tiers satisfaisant aux exigences de l'article 9 du présent règlement. A défaut, le chien est
-placé à la fourrière cantonale aux fins de replacement. Dans tous les cas, l'identité du nouveau détenteur est communiquée
-dans un délai de 5 jours au service.
-Art. 14
-(art. 12 LPolC)
-1
-L'autorisation peut être retirée en tout temps si les conditions liées à son octroi ne sont plus remplies. De surcroît, toute
-infraction à la loi A, au présent réglement ou à la législation sur la protection des animaux Bpeut également constituer un
-motif de retrait.
-Art. 15
-(art. 13 LPolC)
-1
-Les communes transmettent au service jusqu'à fin février de chaque année les données concernant l'identité des chiens
-résidant sur leur territoire, ainsi que l'identité de leurs détenteurs.
-Art. 16
-(art. 10 et 14 LPolC)
-1
-Le service peut contrôler les élevages de chiens dans le but de vérifier si les conditions fixées à l’article 14 de la loi sont
-respectées.
-Art. 17
-(art. 26 LPolC)
-1
-Le service définit par voie de directives les modalités de l’expertise au sens de l’article 26 de la loi A. Elle comprend
-notamment le test de conduite, d'obéissance et de maîtrise prévu à l’article 11 du présent règlement et, au besoin, peut être
-complétée par une expertise comportementale.
-Art. 18
-(art. 28 LPolC)
-1
-L’interdiction de détention au sens de l’article 28, lettre b) de la loi A, signifie que la détention d'un chien particulier,
-répondant à des critères définis par le service, notamment sa race, sa morphologie, son poids, son tempérament ou son
-caractère, peut être interdite.
-Art. 19
-(art. 30 LPolC)
-1
-La formation et l'entraînement des chiens de chasse sont réglementés par la législation cantonale sur la faune A.
-Art. 20
-(art. 30 LPolC)
-1
-L'autorisation de dispenser des cours ou d'offrir d'autres prestations au sens de l'article 30 de la loi Aest subordonnée :
-a.
-b.
-
-pour les cours de défense, à la possession d'un brevet reconnu par le service ;
-pour les cours d'éducation canine, de prévention d'accidents par morsure et pour toutes autres prestations
-offertes ayant trait à l'éducation ou au comportement du chien, à la possession d'un brevet reconnu par le
-service. A défaut, des qualifications éprouvées peuvent être prises en considération par le service.
-
-2
-
-L’autorisation est renouvelée tous les 5 ans et peut être retirée en tout temps si les conditions liées à son octroi ne sont
-plus remplies. De surcroît, toute infraction à la loi ou à celle sur la protection des animaux Bpeut également constituer un
-motif de retrait.
-Art. 21
-(art. 32 LPolC)
-1
-Les membres de la commission pour la police des chiens sont désignés sur la base d'un cahier des charges établi par le
-département en charge des affaires vétérinaires (ci-après : le département) A.
-2
-
-Cette commission est composée de 9 membres :
-–
-–
-–
-–
-–
-–
-–
-
-deux membres, soit le président et le vice-président, proposés par le service ;
-deux représentants des associations cynologiques ;
-un représentant des sociétés de protection des animaux ;
-un représentant des conducteurs de chiens oeuvrant dans le domaine de la sécurité ;
-un représentant de la Société vaudoise des vétérinaires ;
-un représentant des communes ;
-un représentant des préfets ou des préfectures.
-
-133.75.1
-
-R. d'applic LPolC
-
-3
-
-Le vétérinaire cantonal ou son remplaçant peuvent assister aux séances avec voix consultative.
-
-4
-
-Les membres sont nommés pour 4 ans. Cette nomination est renouvelable deux fois au maximum.
-
-Art. 22
-(art. 32 LPolC)
-1
-La commission ne peut être sollicitée que par l'intermédiaire exclusif du service. Elle se réunit en principe une fois par
-mois, dans les locaux du service et bénéficie d'un soutien administratif du service.
-2
-
-Elle peut procéder à des auditions, effectuer des inspections locales et procéder à des contrôles inopinés. Ses préavis
-positifs sont inscrits au procès-verbal. Ses préavis négatifs ou conditionnels font l'objet d'une fiche particulière signée par le
-président.
-3
-
-Le président peut créer une sous-commission ad hoc pour l'étude de certains cas.
-
-4
-
-Pour les séances de la commission, les membres sont rétribués au tarif des commissions extra parlementaires. Au surplus,
-les membres reçoivent des indemnités fixées par le département.
-Art. 23
-(art. 32 LPolC)
-1
-Le service peut faire appel à la commission pour obtenir des préavis sur l’application d’autres dispositions que celles
-prévues à l’article 32 de la loi A.
-Art. 24
-1
-
-Le département perçoit les émoluments suivants :
-
-Autorisation de détention d'un chien potentiellement dangereux (art 12, Fr. 800.al. 1 LPolC A)
-Autorisation de détention d’un 2ème chien, conjointement à celle d'un Fr. 100.chien potentiellement dangereux (même ménage) (art 12, al. 2 LPolC)
-Autorisation pour éducateur canin dans le cadre des clubs
-Fr. 200.cynologiques, valable 5 ans (art 30 LPolC)
-Renouvellement
-
-Fr. 150.-
-
-Autorisations pour éducateurs canins indépendants, valable 5 ans
-(art 30 LPolC)
-
-Fr. 400.-
-
-Renouvellement
-Agrément de cours d’éducation canine (art 31 LPolC)
-
-Fr. 300.Fr. 500.-
-
-Art. 25
-1
-
-Le département est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2008.
-
-133.75.1
-
-Tableau des modifications ( RLPolC )
-
-en vigueur
-Etat au 01.01.2008
-
-Règlement d'application de la loi du 31 octobre 2006 sur la police
-des chiens (RLPolC )
-du 14.11.2007
-
-(RA/FAO 27.11.2007)
-
-ev le 01.01.2008
-
-(RA/FAO 27.11.2007)
-
-133.75.1
-
-Tableau des commentaires (RLPolC )
-
-en vigueur
-
-lien vers acte en vigueur
-
-Règlement d'application de la loi du 31 octobre 2006 sur la police des
-chiens (RLPolC )
-du 14.11.2007
-
-Art. 1 lien vers article
-Comm. A : Loi du 31.10.2006 sur la police des chiens ( RSV 133.75)
-
-Art. 2 lien vers article
-Comm. B : Le service de la consommation et des affaires vétérinaires
-
-Art. 3 lien vers article
-Comm. A : Règlement du 14.05.1997 sur le séquestre et la mise en fourrière d'animaux ( RSV 922.05.1.1)
-
-Art. 6 lien vers article
-Comm. A : Loi du 31.10.2006 sur la police des chiens ( RSV 133.75)
-Comm. B : Règlement du 06.07.2005 concernant la perception de l'impôt cantonal sur les chiens ( RSV
-652.31.1)
-Comm. C : Ordonnance du 27.06.1995 sur les épizooties (RS 916.401)
-
-Art. 8 lien vers article
-Comm. A : Loi du 31.10.2006 sur la police des chiens ( RSV 133.75)
-
-Art. 9 lien vers article
-Comm. A : Loi du 31.10.2006 sur la police des chiens ( RSV 133.75)
-Comm. B : Loi fédérale du 16.12.2005 sur la protection des animaux (RS 455), ordonnance du 23.04.2008 sur
-la protection des animaux (RS 455.1) et règlement du 02.06.1982 sur la protection des animaux (
-RSV 922.05.1)
-
-Art. 10 lien vers article
-Comm. A : Loi du 31.10.2006 sur la police des chiens ( RSV 133.75)
-
-Art. 11 lien vers article
-Comm. A : Loi du 31.10.2006 sur la police des chiens ( RSV 133.75)
-
-Art. 12 lien vers article
-Comm. A : Loi du 31.10.2006 sur la police des chiens ( RSV 133.75)
-
-Art. 14 lien vers article
-Comm. A : Loi du 31.10.2006 sur la police des chiens ( RSV 133.75)
-Comm. B : Loi fédérale du 16.12.2005 sur la protection des animaux (RS 455), ordonnance du 23.04.2008 sur
-la protection des animaux (RS 455.1) et règlement du 02.06.1982 sur la protection des animaux (
-RSV 922.05.1)
-
-Art. 17 lien vers article
-Comm. A : Loi du 31.10.2006 sur la police des chiens ( RSV 133.75)
-
-Art. 18 lien vers article
-Comm. A : Loi du 31.10.2006 sur la police des chiens ( RSV 133.75)
-
-Art. 19 lien vers article
-Comm. A : Loi du 28.02.1989 sur la faune ( RSV 922.03) et règlement d'exécution du 07.07.2004 de la loi du
-28.02.1989 sur la faune (RSV 922.03.1)
-
-Art. 20 lien vers article
-Comm. A : Loi du 31.10.2006 sur la police des chiens ( RSV 133.75)
-Comm. B : Loi fédérale du 16.12.2005 sur la protection des animaux (RS 455), ordonnance du 23.04.2008 sur
-la protection des animaux (RS 455.1) et règlement du 02.06.1982 sur la protection des animaux (
-RSV 922.05.1)
-
-Art. 21 lien vers article
-Comm. A : Actuellement Département de la sécurité et de l'envrionnement
-
-Art. 23 lien vers article
-Comm. A : Loi du 31.10.2006 sur la police des chiens ( RSV 133.75)
-
-Art. 24 lien vers article
-Comm. A : Loi du 31.10.2006 sur la police des chiens ( RSV 133.75)
+###### Art. 1
+
+<sup>1</sup> Le présent règlement décrit les modalités d'application de la loi sur la police des chiens (ci-après : la loi)[^1] .
+
+<sup>2</sup> La loi est appliquée par le service en charge des affaires vétérinaires (ci-après : le service) sous la direction du vétérinaire cantonal. En cas d'empêchement, son suppléant le remplace.
+
+<sup>3</sup> Le service est pourvu d'un secteur Police des chiens avec un responsable (ci-après : responsable de la Police des chiens). Les opérations d'enquête sont menées par les collaborateurs de ce secteur sous la responsabilité du vétérinaire cantonal. Au besoin, d'autres collaborateurs du service peuvent apporter leur concours au secteur.
+
+<sup>4</sup> Le vétérinaire cantonal désigne les collaborateurs du secteur Police des chiens qui doivent être assermentés en vertu de l'article 27 de la loi. Le chef du département en charge des affaires vétérinaires procède à l'assermentation des fonctionnaires désignés.
+
+###### Art. 2 (art. 3 LPolC)
+
+<sup>1</sup> Sont considérés comme potentiellement dangereux, au sens de l'article 3, alinéa 1 de la loi[^1], les chiens appartenant aux races suivantes :
+
+- American Staffordshire Terrier (Amstaff) ;
+- American Pit Bull Terrier (Pit Bull Terrier) ;
+- Rottweiler.
+
+<sup>2</sup> Les chiens dont l'un des géniteurs fait partie d'une des races ci-dessus sont également considérés comme chiens potentiellement dangereux.
+
+<sup>3</sup> Il appartient au détenteur d'un chien potentiellement dangereux de l'annoncer sans délai au service et de fournir les informations permettant d'identifier la race du chien et celle de ses géniteurs.
+
+###### Art. 3 (art. 8 LPolC)
+
+<sup>1</sup> Chaque chien doit porter un collier ou une médaille indiquant le nom et les coordonnées du détenteur. Les exigences communales d'identification restent réservées.
+
+<sup>2</sup> En ce qui concerne le marquage par puce électronique, les dispositions de la législation fédérale sur les épizooties[^2] s'appliquent.
+
+###### Art. 4 (art. 8 LPolC)
+
+<sup>1</sup> La banque de données contient les données d'identification exigées par la législation fédérale sur les épizooties[^2] .
+
+<sup>2</sup> Le vétérinaire cantonal peut faire inscrire dans la banque de données le fait que le chien a été soumis à une évaluation comportementale.
+
+###### Art. 5 (art. 8 LPolC)
+
+<sup>1</sup> La banque de données est désignée par le Conseil d'Etat.
+
+<sup>2</sup> La banque de données répond aux exigences suivantes :
+
+- a. elle a un caractère national ;
+- b. elle est en mesure d'enregistrer les données d'identification exigées par la législation fédérale sur les épizooties[^2] ainsi que les données supplémentaires que le vétérinaire cantonal peut faire inscrire en vertu de la législation fédérale et de l'article 4, alinéa 2 ;
+- c. elle a la capacité de gérer l'ensemble des données concernant la population canine du canton ;
+- d. elle met en tout temps à disposition des ayants droit un service de consultation directe de l'ensemble de ses données ;
+- e. elle assure un traitement strictement confidentiel de toutes les données qui lui sont confiées ;
+- f. elle respecte les conditions relatives à la communication transfrontière des données fixées par la législation sur la protection des données[^3] si elle est reliée aux banques de données européennes.
+
+###### Art. 6 (art. 8 LPolC)
+
+<sup>1</sup> Les ayants droit à la banque de données sont le service, les organes de police, les communes et les vétérinaires.
+
+<sup>2</sup> Les données ne peuvent être utilisées par les ayants droit que dans un but relevant de la loi[^1] , du règlement concernant l'impôt sur les chiens[^4] , de la législation fédérale sur la protection des animaux[^5] ou celle sur les épizooties[^2] .
+
+###### Art. 7 (art. 8 LPolC)
+
+<sup>1</sup> Les données mises à disposition des ayants droit par la banque de données sont traitées de manière confidentielle.
+
+<sup>2</sup> Les données doivent être détruites ou rendues anonymes dès qu'elles ne sont plus nécessaires à la réalisation de la tâche pour laquelle elles ont été collectées.
+
+###### Art. 8 (art. 11 LPolC)
+
+<sup>1</sup> Les chiens issus d'une reproduction interdite ainsi que les chiens importés au sens de l'article 11 de la loi[^1] sont immédiatement confisqués.
+
+<sup>2</sup> Après enquête au sujet de ces chiens et de leurs géniteurs, au besoin après évaluation comportementale de ceux-ci, il est si possible pourvu à leur replacement auprès d'un nouveau détenteur bénéficiant de l'autorisation requise. Dans ce cas, les chiens sont stérilisés.
+
+<sup>3</sup> Si les chiens ne peuvent être replacés en raison de leur dangerosité ou de l'impossibilité de leur trouver un nouveau détenteur dans un délai raisonnable, ils sont euthanasiés.
+
+<sup>4</sup> Les frais liés à la confiscation, au replacement, à la stérilisation et, cas échéant, à l'euthanasie des chiens sont mis à la charge de leur détenteur initial.
+
+###### Art. 9 (art. 12 LPolC)
+
+<sup>1</sup> L'octroi d'une autorisation pour détenir un chien potentiellement dangereux au sens de l'article 12 de la loi[^1] est soumis aux conditions cumulatives suivantes :
+
+- a. le détenteur est majeur et n'a fait l'objet d'aucune sanction ou mesure administrative ou pénale relative aux animaux sur le territoire suisse ;
+- b. le détenteur n'est pas sous curatelle ;
+- c. le détenteur est titulaire nominativement d'une assurance RC ;
+- d. le détenteur n'a pas été condamné pénalement pour un crime ou un délit grave et produit à cet effet un extrait de son casier judiciaire ;
+- e. le détenteur ne laisse pas suspecter une utilisation dangereuse du chien ;
+- f. le détenteur ne présente pas d'addiction à l'alcool, aux produits stupéfiants ou à tout autre produit altérant la conscience ;
+- g. le chien ne provient pas d'un élevage réputé dangereux ;
+- h. les conditions de détention fixées par la législation fédérale sur la protection des animaux[^5] sont remplies ;
+- i. le détenteur a réussi avec son chien le test de conductibilité, d'obéissance et de maîtrise (ci-après : TCOM) ;
+- j. le détenteur justifie d'une expérience cynologique suffisante.
+
+<sup>2</sup> Le service peut vérifier les conditions de détention actuelles ou futures du chien.
+
+<sup>3</sup> Dans des cas dûment justifiés, le service peut alléger ces conditions.
+
+<sup>4</sup> Le détenteur doit en tout temps pouvoir présenter son autorisation de détention.
+
+<sup>5</sup> L'autorisation pour détenir un même chien potentiellement dangereux ne peut être accordée qu'à trois personnes, dont le détenteur principal.
+
+###### Art. 10 (art. 12 LPolC)
+
+<sup>1</sup> Les chiens potentiellement dangereux font l'objet du TCOM après avoir atteint l'âge de douze mois.
+
+<sup>2</sup> Le TCOM est effectué en présence du détenteur par un spécialiste, en principe un vétérinaire du service disposant des connaissances nécessaires dans le domaine canin. En fonction des circonstances, le service peut décider de faire évaluer le chien sans la présence du détenteur.
+
+<sup>3</sup> Le service peut déléguer cette tâche ainsi que les procédures d'enregistrement aux communes disposant des infrastructures et du personnel compétent nécessaires, auquel cas il leur rétrocède les trois-quarts de l'émolument perçu lors de la délivrance de l'autorisation.
+
+<sup>4</sup> Entre l'annonce au service d'un chien potentiellement dangereux de moins de douze mois et la réussite du TCOM, le détenteur est mis au bénéfice d'une autorisation de détention temporaire si les conditions de l'article 9, alinéa 1, lettres a à h sont toutes remplies.
+
+###### Art. 11 (art. 12 LPolC)
+
+<sup>1</sup> Le détenteur justifie d'une expérience cynologique suffisante au sens de l'article 9, alinéa 1, lettre j si, suite au TCOM, il effectue avec son chien septante-deux heures de cours d'éducation canine sur une période maximale de deux ans. Le cours d'éducation canine doit débuter dans les quarante-cinq jours suivant le TCOM.
+
+<sup>2</sup> Si les conclusions du TCOM y sont favorables, le service exempte le détenteur du suivi du cours d'éducation canine ou en raccourcit la durée.
+
+<sup>3</sup> Une attestation de suivi du cours d'éducation canine doit être fournie au service au début et à la fin du cours. Après avoir reçu la première attestation et si les autres conditions de l'article 9, alinéa 1 sont remplies, le service délivre une autorisation de détention provisoire pour la durée du cours d'éducation canine, soit deux ans au maximum.
+
+###### Art. 12 (art. 12 LPolC)
+
+<sup>1</sup> Une autorisation de détenir dans son ménage un autre chien conjointement à un chien potentiellement dangereux est également nécessaire pour remplacer un chien mort ou cédé à des tiers.
+
+<sup>2</sup> Cette autorisation ou l'autorisation de détention règle les possibilités et modalités de promenade commune des chiens en fonction des compétences cynologiques des membres de la communauté ainsi que du poids et de la taille au garrot des chiens.
+
+<sup>3</sup> Le vétérinaire cantonal établit à ce propos une directive qui définit les règles générales en la matière. Cette directive est publiée dans la Feuille des avis officiels et sur le site Internet du canton, sur la page du service.
+
+###### Art. 13 (art. 12 LPolC)
+
+<sup>1</sup> Les détenteurs qui n'ont pas obtenu ou ne pourront pas obtenir l'autorisation de détention mais dont le chien n'est a priori pas dangereux doivent le céder, en principe dans les trente jours, à un tiers satisfaisant aux exigences de l'article 9, alinéa 1. A défaut, le chien est confisqué et placé à la fourrière cantonale aux fins de replacement.
+
+###### Art. 14 (art. 12 LPolC)
+
+<sup>1</sup> L'autorisation de détention peut être retirée en tout temps si les conditions liées à son octroi ne sont plus remplies. De surcroît, toute infraction à la loi[^1], au présent règlement ou à la législation sur la protection des animaux[^5] peut également constituer un motif de retrait.
+
+<sup>2</sup> L'autorisation de détention peut être retirée pour une durée déterminée.
+
+<sup>3</sup> En cas de retrait de l'autorisation de détention, le sort du chien est réglé conformément à ce que prévoit l'article 13.
+
+###### Art. 15 (art. 12a LPolC)
+
+<sup>1</sup> Le régime de l'autorisation pour les promeneurs de chiens professionnels est réglé par les dispositions concernant la prise en charge professionnelle des animaux fixées dans l'ordonnance fédérale sur la protection des animaux[^6] .
+
+###### Art. 16 (art. 13 LPolC)
+
+<sup>1</sup> Les communes transmettent au service jusqu'à fin février de chaque année les données concernant l'identité des chiens résidant sur leur territoire ainsi que l'identité de leurs détenteurs.
+
+###### Art. 17 (art. 10 et 14 LPolC)
+
+<sup>1</sup> Le service peut contrôler les élevages de chiens dans le but de vérifier si les conditions fixées aux articles 10 et 14 de la loi[^1] sont respectées.
+
+<sup>2</sup> Le service veille en particulier aux élevages qui ne sont pas contrôlés par une association cynologique ou dont les chiens sont issus d'une lignée à laquelle appartiennent des chiens dangereux au sens de l'article 3, alinéa 2 de la loi.
+
+###### Art. 18 (art. 26 LPolC)
+
+<sup>1</sup> La personne en charge de l'évaluation comportementale en définit les modalités selon les circonstances d'espèce du cas.
+
+<sup>2</sup> Sauf circonstances extraordinaires, l'évaluation comportementale a lieu en présence du détenteur du chien.
+
+###### Art. 19 (art. 23 et 28 LPolC)
+
+<sup>1</sup> Tous les cas de morsures occasionnées par des chiens d'intervention des organes de police, des gardes-frontière et de l'armée doivent être annoncés au service.
+
+<sup>2</sup> Lorsque la morsure a été occasionnée dans un cadre privé, la procédure est menée par le service selon ce qui est prévu aux articles 24 à 28 de la loi[^1] . Si une évaluation comportementale est ordonnée, celle-ci est effectuée par un spécialiste, en principe un vétérinaire du service disposant des connaissances nécessaires dans le domaine canin. Deux représentants de l'organe concerné assistent à l'évaluation comportementale en qualité d'observateurs.
+
+<sup>3</sup> Au terme de l'enquête du service, un groupe d'experts, composé de l'ensemble des personnes mentionnées à l'alinéa 2 et du responsable de la Police des chiens, établit un préavis à l'attention du vétérinaire cantonal. La décision finale est de la compétence du vétérinaire cantonal.
+
+<sup>4</sup> Lorsque la morsure est occasionnée dans un cadre professionnel, la suite à y donner est de la compétence exclusive du commandant de l'organe concerné. Les réquisitions de l'autorité pénale demeurent réservées.
+
+###### Art. 20 (art. 30 LPolC)
+
+<sup>1</sup> La formation et l'entraînement des chiens de chasse sont réglementés par la législation fédérale sur la protection des animaux[^5] et la législation cantonale sur la faune[^7] .
+
+###### Art. 21 (art. 30 LPolC)
+
+<sup>1</sup> Les différents types d'autorisation sont les suivants :
+
+- a. profil Mordant :
+
+  moniteur de mordant et/ou homme d'assistance pour chien d'intervention ou de travail de défense ;
+
+- b. profil 1 :
+
+  éducateur canin dispensant des cours d'éducation canine à tous les chiens, à l'exception des chiens qualifiés de potentiellement dangereux et à l'exception des chiens faisant l'objet d'une mesure de proximité ou d'intervention ;
+
+- c. profil 1+ :
+
+  éducateur canin dispensant des cours d'éducation canine à tous les chiens, à l'exception des chiens qui doivent suivre une thérapie comportementale ;
+
+- d. profil 2 :
+
+  éducateur canin dispensant des cours d'éducation canine à tous les chiens et prenant en charge les chiens qui doivent suivre une thérapie comportementale.
+
+<sup>2</sup> Le profil 2 inclut les profils 1 et 1+. Le profil 1+ inclut le profil 1.
+
+<sup>3</sup> Le droit de dispenser la formation avec attestation de compétence au sens de l'article 68 de l'ordonnance fédérale[^6] est régi par la législation fédérale sur la protection des animaux[^5] .
+
+###### Art. 22 (art. 30 LPolC)
+
+<sup>1</sup> Pour le profil Mordant, l'autorisation est subordonnée au suivi certifié d'une formation agréée par l'Office fédéral en charge des affaires vétérinaires.
+
+<sup>2</sup> Pour les profils 1, 1+ et 2, l'autorisation de dispenser des cours d'éducation canine est subordonnée au suivi certifié d'une formation reconnue par le service.
+
+<sup>3</sup> La liste des formations reconnues par le service ainsi que le type d'autorisation auquel elles donnent droit est publiée dans la Feuille des avis officiels et sur le site Internet du canton, sur la page du service. Exceptionnellement, l'activité prévue pour le type d'autorisation et le profil considérés peut être restreinte.
+
+<sup>4</sup> Dans des cas particuliers et uniquement pour les profils 1, 1+ et 2, le service peut reconnaître une formation autre que celle exigée, à condition que la personne concernée puisse établir qu'elle dispose de connaissances et d'aptitudes comparables. Le service peut au besoin obliger la personne concernée à suivre une formation complémentaire.
+
+<sup>5</sup> Le service peut faire appel à des experts dans le cadre de sa mission de reconnaissance des formations.
+
+###### Art. 23 (art. 30 LPolC)
+
+<sup>1</sup> L'octroi de l'autorisation est en outre soumis aux conditions cumulatives suivantes :
+
+- a. la personne concernée est majeure et n'a fait l'objet d'aucune sanction administrative ou pénale relative aux animaux sur le territoire suisse ;
+- b. la personne concernée n'est pas sous curatelle ;
+- c. la personne concernée est titulaire d'une assurance responsabilité civile couvrant les risques inhérents à son activité ;
+- d. la personne concernée n'a pas été condamnée pénalement pour un crime ou un délit grave et produit à cet effet un extrait de son casier judiciaire ;
+- e. la personne concernée ne laisse pas suspecter une utilisation dangereuse des chiens ;
+- f. la personne concernée ne présente pas d'addiction à l'alcool, aux produits stupéfiants ou à tout autre produit altérant la conscience.
+
+###### Art. 24 (art. 30 LPolC)
+
+<sup>1</sup> Pour les cours de prévention des accidents par morsure, toutes les conditions d'autorisation sont fixées par le vétérinaire cantonal en concertation avec les principaux organismes qui en dispensent dans le canton.
+
+<sup>2</sup> La directive établie à ce propos est publiée dans la Feuille des avis officiels et sur le site Internet du canton, sur la page du service.
+
+<sup>3</sup> Aucun émolument n'est perçu pour l'octroi de l'autorisation de dispenser des cours de prévention des accidents par morsure.
+
+###### Art. 25 (art. 30 LPolC)
+
+<sup>1</sup> L'autorisation est délivrée pour une durée de cinq ans et doit être renouvelée à ce terme.
+
+<sup>2</sup> L'autorisation peut être retirée en tout temps si les conditions de son octroi ne sont plus remplies. De surcroît, toute infraction à la loi[^1] ou à la législation sur la protection des animaux[^5] peut également constituer un motif de retrait.
+
+<sup>3</sup> Si la personne concernée ne satisfait pas ou plus aux exigences techniques ou didactiques pour assurer un cours de qualité, l'autorisation peut également lui être retirée ou être assortie de charges.
+
+<sup>4</sup> Le service peut procéder à des auditions, des inspections ou des contrôles, même inopinés, dans le cadre de sa mission de surveillance des éducateurs canins. Pour cela, le service peut faire appel à des experts.
+
+###### Art. 26 (art. 30 LPolC)
+
+<sup>1</sup> Lors du renouvellement de l'autorisation au terme de la durée de cinq ans, le service peut procéder à une inspection afin de vérifier que l'éducateur canin satisfait encore aux exigences techniques et didactiques. Pour cela, le service peut faire appel à des experts.
+
+###### Art. 27
+
+<sup>1</sup> Le service perçoit les émoluments suivants :
+
+- a. Autorisation de détention d'un chien potentiellement dangereux (art. 12 al. 1 LPolC[^1]) : Fr. 800.-
+- b. Autorisation supplémentaire de détention d'un chien potentiellement dangereux (art. 12 al. 1 LPolC et 9 al. 5 RLPolC) : Fr. 100.-
+- c. Autorisation de détention d'un chien supplémentaire conjointement à un chien dangereux ou potentiellement dangereux (art. 12 al. 3 LPolC) : Fr. 100.-
+- d. Autorisation pour éducateur canin, moniteur de mordant et/ou homme d'assistance exerçant uniquement dans le cadre des clubs cynologiques (art. 30 LPolC) : Fr. 200.-
+- e. Autorisation pour éducateur canin, moniteur de mordant et/ou homme d'assistance exerçant en qualité d'indépendant (art. 30 LPolC) : Fr. 400.-
+- f. Renouvellement de l'autorisation précitée sous lettre d : Fr. 150.-
+- g. Renouvellement de l'autorisation précitée sous lettre e : Fr. 300.-
+- h. Reconnaissance d'une formation en matière de cynologie (art. 31 LPolC et 22 al. 2 RLPolC) : Fr. 200.-
+- i. Reconnaissance d'une formation en matière de cynologie dans des cas particuliers (art. 31 LPolC et 22 al. 4 RLPolC), en plus de l'émolument sous lettres d ou e : Fr. 500.-
+
+<sup>2</sup> Les autres émoluments du service sont perçus selon le règlement fixant les émoluments en matière administrative[^8] .
+
+###### Art. 28
+
+<sup>1</sup> Les détenteurs d'un chien potentiellement dangereux dont la procédure d'obtention de l'autorisation de détention est en cours au moment de l'entrée en vigueur du présent règlement sont mis au bénéfice des dispositions du présent règlement qui leur sont favorables.
+
+<sup>2</sup> Ces détenteurs peuvent notamment demander à passer un nouveau TCOM afin que le service détermine si un raccourcissement de la durée des cours d'éducation canine ou une exemption de ces cours est possible selon ce que prévoit l'article 11, alinéa 2. Dans ce cas, le service prend une nouvelle décision. Aucun émolument n'est perçu si celle-ci est favorable au requérant.
+
+###### Art. 29
+
+<sup>1</sup> Les autorisations d'éducateur canin profil 1 délivrées avant l'entrée en vigueur du présent règlement sont automatiquement converties en profil 1+. Les éducateurs canins concernés peuvent demander gratuitement une reconnaissance au service.
+
+<sup>2</sup> Les autorisations profil 3 délivrées avant l'entrée en vigueur du présent règlement sont automatiquement converties en profil Mordant. Les éducateurs canins concernés peuvent demander gratuitement une reconnaissance au service.
+
+<sup>3</sup> Le renouvellement des autorisations de dispenser des cours d'éducation canine délivrées sur la base des qualifications éprouvées avant l'entrée en vigueur du présent règlement sera examiné sur cette même base.
+
+###### Art. 30
+
+<sup>1</sup> Le règlement du 14 novembre 2007 d'application de la loi du 31 octobre 2006 sur la police des chiens est abrogé.
+
+###### Art. 31
+
+<sup>1</sup> Le Département du territoire et de l'environnement est chargé de l'exécution du présent règlement qui entre en vigueur le 1er mai 2014.
+
+[^1]: Loi du 31.10.2006 sur la police des chiens ( BLV 133.75)
+[^2]: Loi fédérale du 01.07.1966 sur les épizooties (RS 916.40)
+[^3]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
+[^4]: Règlement du 06.07.2005 concernant la perception de l'impôt cantonal sur les chiens (BLV 652.31.1)
+[^5]: Loi fédérale du 16.12.2005 sur la protection des animaux (RS 455)
+[^6]: Ordonnance du 23.04.2008 sur la protection des animaux (RS 455.1)
+[^7]: Loi du 28.02.1989 sur la faune (BLV 922.03)
+[^8]: Règlement du du 08.01.2001 fixant les émoluments en matière administrative (BLV 172.55.1)
