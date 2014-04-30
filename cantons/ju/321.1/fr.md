@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "321.1"
 title: "Loi d'introduction du Code de procédure pénale suisse"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/48583/fr"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/48585/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9166"
 format: "pdf"
 ---
@@ -460,70 +460,8 @@ Art. 31 à 3517)
 SECTION 2 : …17)
 Art. 36 à 4117)
 
-SECTION 3 : Mesures disciplinaires en cas de détention
-Infractions
-
-Art. 42 1 Les personnes subissant une détention avant jugement ou une
-peine privative de liberté sur le territoire du Canton sont passibles de
-sanctions disciplinaires en cas d'acte contraire aux règlements de la
-détention, au plan d’exécution ou à la discipline.
-2
-
-Constituent notamment une infraction disciplinaire :
-
-a) l'évasion;
-b) l’inobservation d'une des conditions d'un congé;
-c) l'acquisition, la détention et le trafic d'armes et de matières ou d’objets
-dangereux;
-d) l'introduction dans l'établissement, la détention ou la consommation
-d'alcool, de stupéfiants ou de substances ayant des effets analogues;
-e) le refus des examens d'urine ou sanguins ou de l'alcootest;
-f) l'aliénation, la détérioration volontaire ou consécutive à une négligence
-grave d'outils, d'appareils, d'installations ou de tous biens appartenant à
-l'établissement, au personnel, à d'autres personnes détenues ou à des
-tiers;
-g) la communication interdite avec d'autres personnes détenues ou avec des
-personnes étrangères à l'établissement;
-h) l'introduction dans l'établissement, la détention ou l'utilisation de
-téléphones portables ou d'appareils interdits;
-i) les actes de violence contre un codétenu ou le personnel;
-j) tout acte tombant sous le coup de la loi pénale;
-k) toute tentative, instigation ou complicité relative aux actes décrits sous
-lettres a à i.
-Sanctions
-
-Art. 43 1 Les sanctions suivantes peuvent être appliquées :
-a) l'avertissement;
-b) la privation de la possibilité de faire des achats;
-8
-
-321.1
-c) le retrait d'allégements accordés;
-d) la privation de la radio, de la télévision, de l'ordinateur;
-e) la privation de l'usage du téléphone;
-f) la privation de visite sous réserve des contacts avec le défenseur, les
-autorités, le médecin de l'établissement et l’assistance religieuse;
-g) l'amende;
-h) les arrêts disciplinaires jusqu'à 15 jours.
-2
-
-Les sanctions de privation ne peuvent être cumulées qu’en cas d'infractions
-graves ou répétées.
-3
-
-La sanction est prononcée en fonction de la gravité de la faute, du caractère
-unique ou répété de l'acte, des avertissements qui ont précédé et de la
-situation personnelle du détenu.
-Procédure
-
-Art. 44 1 Les sanctions sont du ressort du Service juridique. Demeure
-réservée la compétence du responsable de l’établissement de détention de
-prendre immédiatement les mesures appropriées nécessaires au
-rétablissement de l'ordre.
-2
-
-Les décisions du Service juridique peuvent faire l'objet d'un recours dans les
-cinq jours à la Cour administrative. La procédure d'opposition est exclue.
+SECTION 3 : …18)
+Art. 42 à 4418)
 SECTION 4 : …17)
 Art. 45 à 4817)
 CHAPITRE VI : …17)
@@ -537,13 +475,13 @@ Art. 58 1 La loi d'introduction du Code civil suisse du 9 novembre 19786) est
 modifiée comme il suit :
 Article 10a, phrase introductive
 …10)
+Article 20a, alinéa 1
+…10)
 
-9
+8
 
 321.1
 
-Article 20a, alinéa 1
-…10)
 2
 
 La loi sur l'introduction du Code pénal suisse du 9 novembre 197811) est
@@ -552,7 +490,6 @@ Articles 6, 23, 23a, 23b, 23c, 26, 26a, 26b, 27, 27a, 28, 29 et 29a
 Abrogés.
 Article 30
 …10)
-
 3
 
 Le décret du 6 décembre 1978 concernant le pouvoir répressif des
@@ -563,7 +500,6 @@ Article 6, alinéa 3
 Abrogé.
 Article 13, alinéa 2
 …12)
-
 4
 
 Le décret du 7 mai 1981 concernant les indemnités journalières et de
@@ -573,18 +509,12 @@ Titre de la Section 2
 …12)
 Article 5, alinéa 2
 …12)
-
 5
 
 La loi du 4 décembre 2002 sur la police cantonale4) est modifiée comme il
 suit :
 Article 13, alinéa 4
 …10)
-
-10
-
-321.1
-
 6
 
 La loi du 26 octobre 1978 portant introduction de la loi fédérale du 20
@@ -592,6 +522,11 @@ décembre 1946 sur l’assurance-vieillesse et survivants14) est modifiée comme
 il suit :
 Article 16
 …10)
+
+9
+
+321.1
+
 Abrogation
 
 Art. 59 1 Le Code de procédure pénale de la République et Canton du Jura
@@ -638,15 +573,9 @@ RSJU 175.1
 Texte inséré dans ladite loi
 11)
 RSJU 311
-2)
-
-11
-
-321.1
-
 12)
-
 Texte inséré dans ledit décret
+13)
 RSJU 186.1
 14)
 RSJU 831.10
@@ -659,6 +588,9 @@ l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
 17)
 Abrogé(e)(s) par l'article 46 de la loi du 2 octobre 2013 sur l'exécution des peines et
 mesures, en vigueur depuis le 1er janvier 2014 (RSJU 341.1)
-13)
+18)
+Abrogé(s) par l'article 87 de la loi du 2 octobre 2013 sur les établissements de détention,
+en vigueur depuis le 1er mai 2014 (RSJU 342.1)
+2)
 
-12
+10
