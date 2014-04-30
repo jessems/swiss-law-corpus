@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "725.31"
 title: "Reglement über die Hundehaltung"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/30137/fr"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/30139/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6278"
 format: "pdf"
 ---
@@ -724,14 +724,22 @@ l’infraction commise.
 2 L’amende prononcée est acquise à l’Etat. Elle s’élève à 140 francs au
 moins et ne peut excéder 400 francs.
 CHAPITRE V
-Voies de droit
+Frais de procédure et voies de droit
+Art. 62a
+
+Frais de procédure
+
+Les frais de procédure du Service font l’objet d’une ordonnance spécifique.
 Art. 63
+
+Voies de droit
+
 1 Les décisions rendues par le Service, sur délégation de la Direction, en
 
 matière de patente de commerce de chiens sont directement sujettes à
 recours au Tribunal cantonal, section administrative.
-2 Les décisions prises par le jury d’examen sont sujettes à recours auprès de
-la Direction.
+
+2…
 3 Le code de procédure et de juridiction administrative est applicable pour
 le surplus.
 
