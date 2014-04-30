@@ -3,131 +3,121 @@ jurisdiction: "FR"
 number: "559.72"
 title: "Verordnung zur Organisation der Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/30815/de"
+version: "2014-05-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/559.72/versions/8631/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6386"
-format: "pdf"
+format: "lexwork"
 ---
 
 559.72
-Verordnung
-vom 30. März 2010
 
-zur Organisation der Massnahmen gegen Gewalt anlässlich
-von Sportveranstaltungen
+Verordnung zur Organisation der Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
+
+vom 30.03.2010 (Fassung in Kraft getreten am 01.05.2014)
+
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Bundesgesetz vom 21. März 1997 über Massnahmen zur
-Wahrung der inneren Sicherheit (BWIS);
-gestützt auf die Bundesverordnung vom 27. Juni 2001 über Massnahmen
-zur Wahrung der inneren Sicherheit (VWIS);
-gestützt auf das Konkordat vom 15. November 2007 über Massnahmen
-gegen Gewalt anlässlich von Sportveranstaltungen;
-gestützt auf das Gesetzes vom 11. September 2009 über den Beitritt des
-Kantons Freiburg zu diesem Konkordat;
-gestützt auf die Verordnung vom 22. Mai 2002 über die Massnahmen zur
-Wahrung der inneren Sicherheit;
+
+gestützt auf das Bundesgesetz vom 21. März 1997 über Massnahmen zur Wahrung der inneren Sicherheit (BWIS);
+
+gestützt auf die Bundesverordnung vom 27. Juni 2001 über Massnahmen zur Wahrung der inneren Sicherheit (VWIS);
+
+gestützt auf das Konkordat vom 15. November 2007 über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen;
+
+gestützt auf das Gesetzes vom 11. September 2009 über den Beitritt des Kantons Freiburg zu diesem Konkordat;
+
+gestützt auf die Verordnung vom 22. Mai 2002 über die Massnahmen zur Wahrung der inneren Sicherheit;
+
 auf Antrag der Sicherheits- und Justizdirektion,
 
 beschliesst:
-Art. 1
-Allgemeines
-1 Diese Verordnung regelt das Verfahren und die zuständigen Behörden für
-die Anordnung und den Vollzug der Massnahmen, die in folgenden
-Erlassen vorgesehen sind:
-a) Konkordat über Massnahmen gegen Gewalt anlässlich von
-Sportveranstaltungen (das Konkordat);
-b) Gesetz vom 11. September 2009 über den Beitritt des Kantons Freiburg
-zu diesem Konkordat (Beitrittsgesetz).
-2 Die besonderen Verpflichtungen der Eigentümer und der Benutzer der
-Orte, an denen Sportveranstaltungen stattfinden (Sportklubs, Sportverbände
-oder -vereine; Stadien, Eis- oder Sporthallen) (Art. 2 Abs. 2 des
-Beitrittsgesetzes) werden in einer Spezialverordnung geregelt.
-3 Die Bestimmungen der Raumplanungs- und Baugesetzgebung und der
-Gesetzgebung über die öffentlichen Gaststätten bleiben vorbehalten.
-1
 
-Sportveranstaltungen, Massnahmen gegen Gewalt – V
+###### Art. 1 Allgemeines
 
-559.72
+<sup>1</sup> Diese Verordnung regelt das Verfahren und die zuständigen Behörden für die Anordnung und den Vollzug der Massnahmen, die in folgenden Erlassen vorgesehen sind:
 
-Art. 2
-Zuständigkeit der Oberamtmänner
-1 Der Oberamtmann sorgt allgemein für den ordentlichen Ablauf der
-Sportveranstaltungen. Er gewährleistet wenn nötig die Koordination der
-getroffenen Massnahmen, vor allem wenn mehrere insbesondere sportliche
-Veranstaltungen gleichzeitig stattfinden.
-2 Er plant in Zusammenarbeit mit der Kantonspolizei die materiellen
-Massnahmen, die diese für die Sicherstellung des ordentlichen Ablaufs der
-Sportveranstaltungen treffen muss.
-3 Unter Vorbehalt der Fälle nach Artikel 98 Abs. 2 des Gesetzes vom 23.
-Mai 1991 über die Verwaltungsrechtspflege ist er in Anwendung von
-Artikel 2 des Beitrittsgesetzes zuständig für:
-a) die Verfügung eines vorbeugenden Verbotes einer risikoreichen
-Sportveranstaltung;
-b) die Überprüfung der Rechtmässigkeit des von der Polizei angeordneten
-Polizeigewahrsams.
-Art. 3
-Zuständigkeit der Kantonspolizei
-1 Die Kantonspolizei übt im Bereich der Sportveranstaltungen ihre
-Aufgaben zur Vorbeugung und bei Einsätzen gemäss der Gesetzgebung
-über die Kantonspolizei aus. Sie vollzieht die vom Oberamtmann
-angeordneten Massnahmen.
-2 Die Kantonspolizei ist über einen Polizeioffizier zuständig für:
+- a) Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen (das Konkordat[^1]);
+- b) Gesetz vom 11. September 2009 über den Beitritt des Kantons Freiburg zu diesem Konkordat[^2] (Beitrittsgesetz).
 
-a) die
-Anordnung
-der
-definitiven
-Einziehung
-und
-des
-Unbrauchbarmachens gefährlicher Gegenstände (Art. 2 Abs. 3 des
-Beitrittsgesetzes);
-b) die Anordnung des Rayonverbotes (Art. 4 und 5 des Konkordats);
-c) die Anordnung einer Meldeauflage (Art. 6 und 7 des Konkordats);
-d) die Anordnung des Polizeigewahrsams (Art. 8 und 9 des Konkordats
-und Art. 2 Abs. 4 des Beitrittsgesetzes);
-e) die Weitergabe aller Informationen nach Artikel 13 Abs. 3 des
-Konkordats an das Bundesamt für Polizei;
-f) die Information der Behörden eines anderen Kantons in den im
-Konkordat vorgesehenen Fällen;
-g) die Weitergabe von Personendaten an die Organisatoren von
-Sportveranstaltungen in der Schweiz und die Ermächtigung dieser
-Organisatoren zur Weitergabe der Daten.
+<sup>2</sup> …
 
-2
+<sup>3</sup> Die Bestimmungen der Raumplanungs- und Baugesetzgebung und der Gesetzgebung über die öffentlichen Gaststätten bleiben vorbehalten.
 
-Sportveranstaltungen, Massnahmen gegen Gewalt – V
+###### Art. 2 Zuständigkeit der Oberamtmänner
 
-559.72
+<sup>1</sup> Der Oberamtmann sorgt allgemein für den ordentlichen Ablauf der Sportveranstaltungen. Er gewährleistet wenn nötig die Koordination der getroffenen Massnahmen, vor allem wenn mehrere insbesondere sportliche Veranstaltungen gleichzeitig stattfinden.
 
-Art. 4
-Verfahren und Rechtsmittel
-1 Die von der Kantonspolizei getroffenen Verfügungen sind unverzüglich
-dem zuständigen Oberamtmann zu melden.
-2
-Die Entscheide können gemäss dem Gesetz über die
-Verwaltungsrechtspflege mit Beschwerde angefochten werden. Die
-Zuständigkeit des Oberamtmannes zur Überprüfung der Rechtmässigkeit
-des Polizeigewahrsams (Art. 2 Abs. 4 des Beitrittsgesetzes) bleibt
-vorbehalten.
-Art. 5
+<sup>2</sup> Er plant in Zusammenarbeit mit der Kantonspolizei die materiellen Massnahmen, die diese für die Sicherstellung des ordentlichen Ablaufs der Sportveranstaltungen treffen muss.
 
-Aufhebung
+<sup>3</sup> Unter Vorbehalt der Fälle nach Artikel 98 Abs. 2 des Gesetzes vom 23. Mai 1991 über die Verwaltungsrechtspflege[^3] ist er in Anwendung von Artikel 2 des Beitrittsgesetzes zuständig für:
 
-Die Verordnung vom 19. Dezember 2006 über Massnahmen gegen Gewalt
-bei Sportveranstaltungen (SGF 550.13) wird aufgehoben.
-Art. 6
+- a) die Verfügung eines vorbeugenden Verbotes einer risikoreichen Sportveranstaltung;
+- a<sup>bis</sup>) die Erteilung der Bewilligungen für risikoreiche Sportveranstaltungen und den Entscheid über allfällige Auflagen in Zusammenhang mit den Bewilligungen (Art. 3a des Konkordats[^4]);
+- b) die Überprüfung der Rechtmässigkeit des von der Polizei angeordneten Polizeigewahrsams (Art. 8 Abs. 5 des Konkordats[^5]).
 
-Änderung
+###### Art. 3 Zuständigkeit der Kantonspolizei
 
-Die Verordnung vom 22. Mai 2002 über die Massnahmen zur Wahrung der
-inneren Sicherheit (SGF 550.12) wird wie folgt geändert:
-…
-Art. 7
+<sup>1</sup> Die Kantonspolizei übt im Bereich der Sportveranstaltungen ihre Aufgaben zur Vorbeugung und bei Einsätzen gemäss der Gesetzgebung über die Kantonspolizei aus. Sie vollzieht die vom Oberamtmann angeordneten Massnahmen.
 
-Inkrafttreten
+<sup>2</sup> Die Kantonspolizei ist über einen Polizeioffizier zuständig für:
 
-Diese Verordnung tritt am 1. Mai 2010 in Kraft.
+- a) die Anordnung der definitiven Einziehung und des Unbrauchbarmachens gefährlicher Gegenstände (Art. 2 Abs. 3 des Beitrittsgesetzes);
+- a<sup>bis</sup>) die Identitätskontrolle der Besucherinnen und Besucher (Art. 3a Abs. 3 des Konkordats[^6]);
+- b) die Anordnung des Rayonverbots und die Mitteilung desselben an die anderen zuständigen Behörden (Art. 4 und 5 des Konkordats[^7]);
+- c) die Anordnung einer Meldeauflage (Art. 6 und 7 des Konkordats[^8]);
+- d) die Anordnung des Polizeigewahrsams (Art. 8 und 9 des Konkordats und Art. 2 Abs. 4 des Beitrittsgesetzes);
+- e) die Weitergabe aller Informationen nach Artikel 13 Abs. 3 des Konkordats[^9] an das Bundesamt für Polizei;
+- f) die Information der Behörden eines anderen Kantons in den im Konkordat[^10] vorgesehenen Fällen;
+- g) die Weitergabe von Personendaten an die Organisatoren von Sportveranstaltungen in der Schweiz und die Ermächtigung dieser Organisatoren zur Weitergabe der Daten.
 
-3
+###### Art. 4 Verfahren und Rechtsmittel
+
+<sup>1</sup> Die von der Kantonspolizei getroffenen Verfügungen sind unverzüglich dem zuständigen Oberamtmann zu melden.
+
+<sup>2</sup> Die Entscheide können gemäss dem Gesetz über die Verwaltungsrechtspflege mit Beschwerde angefochten werden. Die Zuständigkeit des Oberamtmannes zur Überprüfung der Rechtmässigkeit des Polizeigewahrsams (Art. 2 Abs. 4 des Beitrittsgesetzes) bleibt vorbehalten.
+
+###### Art. 5 Aufhebung
+
+<sup>1</sup> Die Verordnung vom 19. Dezember 2006 über Massnahmen gegen Gewalt bei Sportveranstaltungen (SGF 550.13) wird aufgehoben.
+
+###### Art. 6 Änderung
+
+<sup>1</sup> Die Verordnung vom 22. Mai 2002 über die Massnahmen zur Wahrung der inneren Sicherheit (SGF 550.12) wird wie folgt geändert:
+
+...
+
+###### Art. 7 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Mai 2010 in Kraft.
+
+2010_046
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 30.03.2010 | Erlass | Grunderlass | 01.05.2010 | 2010_046 |
+| 11.12.2012 | Art. 1 | geändert | 01.01.2013 | 2012_124 |
+| 24.03.2014 | Art. 1 | geändert | 01.05.2014 | 2014_031 |
+| 24.03.2014 | Art. 2 | geändert | 01.05.2014 | 2014_031 |
+| 24.03.2014 | Art. 3 | geändert | 01.05.2014 | 2014_031 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 30.03.2010 | 01.05.2010 | 2010_046 |
+| Art. 1 | geändert | 11.12.2012 | 01.01.2013 | 2012_124 |
+| Art. 1 | geändert | 24.03.2014 | 01.05.2014 | 2014_031 |
+| Art. 2 | geändert | 24.03.2014 | 01.05.2014 | 2014_031 |
+| Art. 3 | geändert | 24.03.2014 | 01.05.2014 | 2014_031 |
+
+[^1]: SGF 559.71
+[^2]: SGF 559.71
+[^3]: SGF 150.1
+[^4]: SGF 559.71
+[^5]: SGF 559.71
+[^6]: SGF 559.71
+[^7]: SGF 559.71
+[^8]: SGF 559.71
+[^9]: SGF 559.71
+[^10]: SGF 559.71
