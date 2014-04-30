@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "132.15"
 title: "LOI sur le découpage territorial"
 lang: "fr"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/133462/fr"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/133479/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23776"
 format: "pdf"
 ---
 
-Adopté le 30.05.2006, entrée en vigueur le 01.09.2006 - Etat au 01.07.2013 (en vigueur)
+Adopté le 30.05.2006, entrée en vigueur le 01.09.2006 - Etat au 01.05.2014 (en vigueur)
 
 LOI
 sur le découpage territorial
@@ -81,15 +81,14 @@ Fontaines-sur-Grandson, Giez, Grandevent, Grandson, Juriens, Le Lieu, Lignerolle
 Montagny-près-Yverdon, Montcherand, Mutrux, Novalles, Onnens, Orbe, Orges, Orzens, Pomy, La Praz, Premier,
 Provence, Rances, Romainmôtier-Envy, Rovray, Sainte-Croix, Sergey, Suchy, Suscévaz, Tévenon, Treycovagnes,
 Ursins, Valeyres-sous-Montagny, Valeyres-sous-Rances, Valeyres-sous-Ursins, Vallorbe, Vaulion, Villars-Epeney,
-
-132.15
-
-L. découpage territorial
-
 Vugelles-La Mothe, Vuiteboeuf, Yverdon-les-Bains et Yvonand.
 2
 
 Le chef-lieu du district est Yverdon-les-Bains.
+
+132.15
+
+L. découpage territorial
 
 Art. 6
 District de Lausanne
@@ -126,39 +125,24 @@ Yens.
 Le chef-lieu du district est Morges.
 
 Art. 9
-District de Nyon
+District de Nyon6
 1
 Le district de Nyon comprend les communes de :
-Arnex-sur-Nyon, Arzier, Bassins, Begnins, Bogis-Bossey, Borex, Bursinel, Bursins, Burtigny, Chavannes-de-Bogis,
-Chavannes-des-Bois, Chéserex, Coinsins, Commugny, Coppet, Crans-près-Céligny, Crassier, Duillier, Dully,
-Essertines-sur-Rolle, Eysins, Founex, Genolier, Gilly, Gingins, Givrins, Gland, Grens, Longirod, Luins, Marchissy,
-Mies, Mont-sur-Rolle, Nyon, Perroy, Prangins, La Rippe, Rolle, Saint-Cergue, Saint-George, Signy-Avenex, Tannay,
-Tartegnin, Trélex, Le Vaud, Vich et Vinzel.
+Arnex-sur-Nyon, Arzier-Le Muids, Bassins, Begnins, Bogis-Bossey, Borex, Bursinel, Bursins, Burtigny,
+Chavannes-de-Bogis, Chavannes-des-Bois, Chéserex, Coinsins, Commugny, Coppet, Crans-près-Céligny, Crassier,
+Duillier, Dully, Essertines-sur-Rolle, Eysins, Founex, Genolier, Gilly, Gingins, Givrins, Gland, Grens, Longirod, Luins,
+Marchissy, Mies, Mont-sur-Rolle, Nyon, Perroy, Prangins, La Rippe, Rolle, Saint-Cergue, Saint-George,
+Signy-Avenex, Tannay, Tartegnin, Trélex, Le Vaud, Vich et Vinzel.
 2
 
 Le chef-lieu du district est Nyon.
 
 Art. 10
-District de l'Ouest lausannois
+District de l'Ouest lausannois6
 1
 Le district de l'Ouest lausannois comprend les communes de :
-Bussigny-près-Lausanne,
-Villars-Sainte-Croix.
+Bussigny, Chavannes-près-Renens, Crissier, Ecublens, Prilly, Renens, Saint-Sulpice et Villars-Sainte-Croix.
 2
-
-Chavannes-près-Renens,
-
-Crissier,
-
-Ecublens,
-
-Prilly,
-
-Renens,
-
-Saint-Sulpice
-
-et
 
 Le chef-lieu du district est Renens.
 
@@ -175,7 +159,6 @@ Le chef-lieu du district est Vevey.
 TITRE II
 
 PROCÉDURE DE RATTACHEMENT
-
 Art. 12
 Conditions
 1
@@ -186,13 +169,7 @@ Procédure au niveau communal
 1
 La demande de rattachement à un autre district fait l'objet d'un préavis de la municipalité soumis au conseil communal ou
 général ou d'une initiative populaire.
-
-132.15
-
-Division du territoire
-
 2
-
 La décision positive du conseil communal ou général ou l'initiative populaire qui a abouti est soumise au vote du corps
 électoral communal.
 Art. 14
@@ -201,9 +178,13 @@ Procédure au niveau cantonal
 Si le corps électoral communal accepte la demande de rattachement à un autre district, la municipalité la transmet sans
 délai au Conseil d'Etat.
 2
-
 Le Conseil d'Etat transmet la demande au Grand Conseil avec son préavis sous la forme d'un projet de modification de la
 présente loi.
+
+132.15
+
+Division du territoire
+
 3
 
 Si plusieurs communes souhaitent être rattachées à un même district, le Conseil d'Etat peut joindre les demandes dans une
@@ -245,135 +226,45 @@ lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la dat
 Entrée en vigueur : 01.09.2006
 
 Tableau des fusions de communes
-Au 1er janvier 2013 le canton compte 318 communes
-Nouvelles communes
-
-Localités des nouvelles communes
-
-Donneloye
-
-*Donneloye, Gossens et Mézery-près-Donneloye
-
-01.01.2008
-
-Assens
-
-*Assens et Malapalud
-
-01.01.2009
-
-Aubonne
-
-*Aubonne et Pizy
-
-01.07.2011
-
-Avenches
-
-*Avenches et Oleyres
-
-01.07.2011
-
-Bourg-en-Lavaux
-
-*Cully, Epesses, Grandvaux, Riex et Villette
-
-01.07.2011
-
-Echichens
-
-Colombier, *Echichens, Monnaz et Saint-Saphorin-sur-Morges
-
-01.07.2011
-
-Goumoëns
-
-Eclagnens, *Goumoens-la-Ville et Goumoëns-le-Jux
-
-01.07.2011
-
-Jorat-Menthue
-
-Montaubion-Chardonney, Peney-le-Jorat, *Sottens, Villars-Mendraz et
-Villars-Tiercelin
-
-01.07.2011
-
-Lucens
-
-*Lucens et Oulens-sur-Lucens
-
-01.07.2011
-
-Montilliez
-
-Dommartin, Naz, *Poliez-le-Grand et Sugnens
-
-01.07.2011
-
-Tévenon
-
-Fontanezier, Romairon, Vaugondry et *Villars-Burquin
-
-01.07.2011
-
-Valbroye
-
-Cerniaz, Combremont-le-Grand, Combremont-le-Petit, *Granges-prèsMarnand, Marnand, Sassel, Seigneux et Villars-Bramard
-
-01.07.2011
-
-Vully-les-Lacs
-
-*Bellerive (siège administratif à Salavaux), Chabrey, Constantine,
-Montmagny, Mur, Vallamand et Villars-le-Grand
-
-01.07.2011
-
-Yverdon-les-Bains
-
-Gressy et *Yverdon-les-Bains
-
-01.07.2011
-
-Champvent
-
-*Champvent, Essert-sous-Champvent et Villars-sous-Champvent
-
-01.01.2012
-
-Donneloye
-
-*Donneloye et Prahins
-
-01.01.2012
-
-Oron
-
-Bussigny-sur-Oron, Châtillens, Chesalles-sur-Oron, Ecoteaux, Oron-laVille, Oron-le-Châtel, *Palézieux, Les Tavernes, Les Thioleyres et
-Vuibroye
-
-01.01.2012
-
-Servion
-
-Les Cullayes et *Servion
-
-01.01.2012
-
-Montanaire
-
-Chanéaz, Chapelle-sur-Moudon, Correvon, Denezy, Martherenges,
-Neyruz-sur-Moudon, Peyres-Possens, Saint-Cierges et *Thierrens
-
-01.01.2013
-
-*Siège administratif
-
-Dès le
+Au 1er janvier 2017 le canton compte 309 communes
+Donneloye, issue de la fusion des communes de Donneloye, Gossens et Mézery-prèsDonneloye le 1er janvier 2008;
+Assens, issue de la fusion des communes d’Assens et Malapalud le 1er janvier 2009;
+Bourg-en-Lavaux, issue de la fusion des communes de Cully, Epesses, Grandvaux, Riex et
+Villette le 1er juillet 2011;
+Echichens, issue de la fusion des communes de Colombier, Echichens, Monnaz et SaintSaphorin-sur-Morges le 1er juillet 2011;
+Tévenon, issue de la fusion des communes de Fontanezier, Romairon, Vaugondry et VillarsBurquin le 1er juillet 2011;
+Aubonne, issue de la fusion des communes d’Aubonne et Pizy le 1er juillet 2011;
+Goumoëns, issue de la fusion des communes d’Eclagnens, Goumoens-la-Ville et Goumoëns-leJux le 1er juillet 2011;
+Jorat-Menthue, issue de la fusion des communes de Montaubion-Chardonney, Peney-le-Jorat,
+Sottens, Villars-Mendraz et Villars-Tiercelin le 1er juillet 2011;
+Montilliez, issue de la fusion des communes de Dommartin, Naz, Poliez-le-Grand et Sugnens le
+1er juillet 2011;
+Vully-les-Lacs, issue de la fusion des communes de Bellerive, Chabrey, Constantine,
+Montmagny, Mur, Vallamand et Villars-le-Grand le 1er juillet 2011;
+Yverdon-les-Bains, issue de la fusion des communes de Gressy et Yverdon-les-Bains le
+1er juillet 2011;
+Avenches, issue de la fusion des communes d’Avenches et Oleyres le 1er juillet 2011;
+Lucens, issue de la fusion des communes de Lucens et Oulens-sur-Lucens le 1er juillet 2011;
+Valbroye, issue de la fusion des communes de Cerniaz, Combremont-le-Grand, Combremontle-Petit, Granges-près-Marnand, Marnand, Sassel, Seigneux et Villars-Bramard le 1er juillet
+2011;
+Champvent, issue de la fusion des communes de Champvent, Essert-sous-Champvent et
+Villars-sous-Champvent le 1er janvier 2012;
+Donneloye, issue de la fusion des communes de Donneloye et Prahins le 1er janvier 2012;
+Oron, issue de la fusion des communes de Bussigny-sur-Oron, Châtillens, Chesalles-sur-Oron,
+Ecoteaux, Oron-la-Ville, Oron-le-Châtel, Palézieux, Les Tavernes, Les Thioleyres et Vuibroye
+le 1er janvier 2012;
+Servion, issue de la fusion des communes de Les Cullayes et Servion le 1er janvier 2012;
+Montanaire, issue de la fusion des communes de Chanéaz, Chapelle-sur-Moudon, Correvon,
+Denezy, Martherenges, Neyruz-sur-Moudon, Peyres-Possens, Saint-Cierges et Thierrens le
+1er janvier 2013;
+Jorat-Mézières, issue de la fusion des communes de Carrouge, Ferlens et Mézières le 1er juillet
+2016;
+Lucens, issue de la fusion des communes de Brenles, Chesalles-sur-Moudon, Cremin, Forelsur-Lucens, Lucens et Sarzens le 1er janvier 2017;
+Chavornay, issue de la fusion des communes de Chavornay, Corcelles-sur-Chavornay et
+Essert-Pittet le 1er janvier 2017.
 
 en vigueur
-Etat au 01.07.2013
+Etat au 01.05.2014
 
 Tableau des modifications ( LDecTer )
 
@@ -395,6 +286,7 @@ pm 432, 23.05.2006 pm 497
 132.15-01
 
 modif. en
+bloc le 02.02.2010
 
 (RA/FAO 19.02.2010)
 
@@ -405,9 +297,8 @@ ev le 01.09.2006
 ev le 29.06.2011
 
 (RA/FAO 16.04.2010)
-
-bloc le 02.02.2010
 Actes liés
+
 Art.
 7
 
@@ -423,6 +314,7 @@ Etat
 Modification
 
 modif. en
+bloc le 02.02.2010
 
 (RA/FAO 19.02.2010)
 
@@ -431,9 +323,8 @@ historique
 ev le 30.06.2011
 
 (RA/FAO 16.04.2010)
-
-bloc le 02.02.2010
 Actes liés
+
 Art.
 8
 
@@ -449,6 +340,7 @@ Etat
 Modification
 
 modif. en
+bloc le 07.06.2011
 
 (RA/FAO 21.06.2011)
 
@@ -457,9 +349,8 @@ historique
 ev le 01.07.2011
 
 (RA/FAO 23.08.2011)
-
-bloc le 07.06.2011
 Actes liés
+
 Les modiﬁcations 1,2 et 3 entrent en vigueur au 1er juillet 2011. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur diﬀérentes
 sont mentionnées.
 Art.
@@ -502,15 +393,15 @@ historique
 En vigueur le
 
 modif. en
+bloc le 12.06.2012
 
 (RA/FAO 29.06.2012)
 
 ev le 01.01.2013
 
 (RA/FAO 21.08.2012)
-
-bloc le 12.06.2012
 Actes liés
+
 Art.
 4
 
@@ -521,11 +412,7 @@ Alinéa(s)
 
 1
 
-132.15-05
-
 En vigueur le
-
-modif. en
 
 Etat
 Modification
@@ -536,37 +423,42 @@ Modification
 
 historique
 
+132.15-05
+
+modif. en
+bloc le 20.11.2012
+
 (RA/FAO 04.12.2012)
 
-ev le 01.07.2013
+EMPL :
+Législature 2012-2017,
+TOME 2 Conseil d'Etat. 304
 
-(RA/FAO 05.03.2013)
+1er débat :
+TOME 2 Grand Conseil. 34,
+45, 132, 179, 207
 
-bloc le 20.11.2012
+2ème débat :
+3ème débat :
 Actes liés
+TOME 2 Grand Conseil. 288 TOME 2 Grand Conseil. 379
+
 Art.
 5
 
 Alinéa(s)
 1
 
-7
-
-1
-
 En vigueur le
-
-18
-
-132.15-06
-
-modif. en
-bloc le 14.01.2014
 
 Etat
 Modification
 
 historique
+
+7
+
+1
 
 Modification
 
@@ -576,21 +468,37 @@ Abrogation
 
 historique
 
+18
+
+132.15-06
+
+modif. en
+bloc le 14.01.2014
+
 (RA/FAO 28.01.2014)
+
+ev le 01.07.2013
 
 ev le 01.05.2014
 
+(RA/FAO 05.03.2013)
+
 (RA/FAO 15.04.2014)
 
-Actes liés
+EMPL :
+Législature 2012-2017,
+TOME 8 Conseil d'Etat 298
+
+1er débat :
+TOME 8 Grand Conseil 163
+
+2ème débat :
+TOME 8 Grand Conseil 166
+
 Art.
 9
 
 Alinéa(s)
-1
-
-10
-
 1
 
 En vigueur le
@@ -600,6 +508,70 @@ Modification
 
 historique
 
+10
+
+1
+
+Modification
+
+historique
+
+132.15-07
+
+modif. en
+bloc le 09.06.2015
+
+(RA/FAO 23.06.2015)
+
+Actes liés
+
+ev le 01.07.2016
+
+(RA/FAO 15.09.2015)
+Actes liés
+
+Art.
+3
+
+Alinéa(s)
+1
+
+7
+
+1
+
+132.15-08
+
+En vigueur le
+
+modif. en
+bloc le 09.06.2015
+
+Etat
+Modification
+
+historique
+
+Modification
+
+historique
+
+(RA/FAO 23.06.2015)
+
+ev le 01.01.2017
+
+(RA/FAO 15.09.2015)
+Actes liés
+
+Art.
+3
+
+Alinéa(s)
+1
+
+En vigueur le
+
+Etat
 Modification
 
 historique
@@ -628,129 +600,39 @@ Loi du 16.05.1989 sur l'exercice des droits politiques (RSV 160.01)
 en vigueur
 
 Tableau des fusions de communes
-Au 1er janvier 2013 le canton compte 318 communes
-Nouvelles communes
-
-Localités des nouvelles communes
-
-Donneloye
-
-*Donneloye, Gossens et Mézery-près-Donneloye
-
-01.01.2008
-
-Assens
-
-*Assens et Malapalud
-
-01.01.2009
-
-Aubonne
-
-*Aubonne et Pizy
-
-01.07.2011
-
-Avenches
-
-*Avenches et Oleyres
-
-01.07.2011
-
-Bourg-en-Lavaux
-
-*Cully, Epesses, Grandvaux, Riex et Villette
-
-01.07.2011
-
-Echichens
-
-Colombier, *Echichens, Monnaz et Saint-Saphorin-sur-Morges
-
-01.07.2011
-
-Goumoëns
-
-Eclagnens, *Goumoens-la-Ville et Goumoëns-le-Jux
-
-01.07.2011
-
-Jorat-Menthue
-
-Montaubion-Chardonney, Peney-le-Jorat, *Sottens, Villars-Mendraz et
-Villars-Tiercelin
-
-01.07.2011
-
-Lucens
-
-*Lucens et Oulens-sur-Lucens
-
-01.07.2011
-
-Montilliez
-
-Dommartin, Naz, *Poliez-le-Grand et Sugnens
-
-01.07.2011
-
-Tévenon
-
-Fontanezier, Romairon, Vaugondry et *Villars-Burquin
-
-01.07.2011
-
-Valbroye
-
-Cerniaz, Combremont-le-Grand, Combremont-le-Petit, *Granges-prèsMarnand, Marnand, Sassel, Seigneux et Villars-Bramard
-
-01.07.2011
-
-Vully-les-Lacs
-
-*Bellerive (siège administratif à Salavaux), Chabrey, Constantine,
-Montmagny, Mur, Vallamand et Villars-le-Grand
-
-01.07.2011
-
-Yverdon-les-Bains
-
-Gressy et *Yverdon-les-Bains
-
-01.07.2011
-
-Champvent
-
-*Champvent, Essert-sous-Champvent et Villars-sous-Champvent
-
-01.01.2012
-
-Donneloye
-
-*Donneloye et Prahins
-
-01.01.2012
-
-Oron
-
-Bussigny-sur-Oron, Châtillens, Chesalles-sur-Oron, Ecoteaux, Oron-laVille, Oron-le-Châtel, *Palézieux, Les Tavernes, Les Thioleyres et
-Vuibroye
-
-01.01.2012
-
-Servion
-
-Les Cullayes et *Servion
-
-01.01.2012
-
-Montanaire
-
-Chanéaz, Chapelle-sur-Moudon, Correvon, Denezy, Martherenges,
-Neyruz-sur-Moudon, Peyres-Possens, Saint-Cierges et *Thierrens
-
-01.01.2013
-
-*Siège administratif
-
-Dès le
+Au 1er janvier 2017 le canton compte 309 communes
+Donneloye, issue de la fusion des communes de Donneloye, Gossens et Mézery-prèsDonneloye le 1er janvier 2008;
+Assens, issue de la fusion des communes d’Assens et Malapalud le 1er janvier 2009;
+Bourg-en-Lavaux, issue de la fusion des communes de Cully, Epesses, Grandvaux, Riex et
+Villette le 1er juillet 2011;
+Echichens, issue de la fusion des communes de Colombier, Echichens, Monnaz et SaintSaphorin-sur-Morges le 1er juillet 2011;
+Tévenon, issue de la fusion des communes de Fontanezier, Romairon, Vaugondry et VillarsBurquin le 1er juillet 2011;
+Aubonne, issue de la fusion des communes d’Aubonne et Pizy le 1er juillet 2011;
+Goumoëns, issue de la fusion des communes d’Eclagnens, Goumoens-la-Ville et Goumoëns-leJux le 1er juillet 2011;
+Jorat-Menthue, issue de la fusion des communes de Montaubion-Chardonney, Peney-le-Jorat,
+Sottens, Villars-Mendraz et Villars-Tiercelin le 1er juillet 2011;
+Montilliez, issue de la fusion des communes de Dommartin, Naz, Poliez-le-Grand et Sugnens le
+1er juillet 2011;
+Vully-les-Lacs, issue de la fusion des communes de Bellerive, Chabrey, Constantine,
+Montmagny, Mur, Vallamand et Villars-le-Grand le 1er juillet 2011;
+Yverdon-les-Bains, issue de la fusion des communes de Gressy et Yverdon-les-Bains le
+1er juillet 2011;
+Avenches, issue de la fusion des communes d’Avenches et Oleyres le 1er juillet 2011;
+Lucens, issue de la fusion des communes de Lucens et Oulens-sur-Lucens le 1er juillet 2011;
+Valbroye, issue de la fusion des communes de Cerniaz, Combremont-le-Grand, Combremontle-Petit, Granges-près-Marnand, Marnand, Sassel, Seigneux et Villars-Bramard le 1er juillet
+2011;
+Champvent, issue de la fusion des communes de Champvent, Essert-sous-Champvent et
+Villars-sous-Champvent le 1er janvier 2012;
+Donneloye, issue de la fusion des communes de Donneloye et Prahins le 1er janvier 2012;
+Oron, issue de la fusion des communes de Bussigny-sur-Oron, Châtillens, Chesalles-sur-Oron,
+Ecoteaux, Oron-la-Ville, Oron-le-Châtel, Palézieux, Les Tavernes, Les Thioleyres et Vuibroye
+le 1er janvier 2012;
+Servion, issue de la fusion des communes de Les Cullayes et Servion le 1er janvier 2012;
+Montanaire, issue de la fusion des communes de Chanéaz, Chapelle-sur-Moudon, Correvon,
+Denezy, Martherenges, Neyruz-sur-Moudon, Peyres-Possens, Saint-Cierges et Thierrens le
+1er janvier 2013;
+Jorat-Mézières, issue de la fusion des communes de Carrouge, Ferlens et Mézières le 1er juillet
+2016;
+Lucens, issue de la fusion des communes de Brenles, Chesalles-sur-Moudon, Cremin, Forelsur-Lucens, Lucens et Sarzens le 1er janvier 2017;
+Chavornay, issue de la fusion des communes de Chavornay, Corcelles-sur-Chavornay et
+Essert-Pittet le 1er janvier 2017.
