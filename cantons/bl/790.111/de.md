@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.111"
 title: "Verordnung über die kantonalen Naturschutzgebiete"
 lang: "de"
-version: "2014-02-01"
-source: "https://www.lexfind.ch/tolv/14911/de"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/14913/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3541"
 format: "pdf"
 ---
@@ -109,7 +109,7 @@ Verordnung über das Naturschutzgebiet "Rutenrain", Diegten
 2
 
 Fassung vom 12. Juni 2012 (GS 37.962), in Kraft seit 1. Juli 2012.
-Fassung vom 12. Juni 2012 (GS 37.962), in Kraft seit 1. Juli 2012.
+Fassung vom 8. April 2014 (GS 2014.035), in Kraft seit 1. Mai 2014.
 
 93 - 1.9.2014
 
@@ -195,8 +195,6 @@ GS 34.892 vom 25. März 2003
 Verordnung über das Naturschutzgebiet "Sonnenberg", Maisprach
 GS 35.495 vom 15. März 2005
 Verordnung über das Naturschutzgebiet "Schleipfet", Gemeinde Oltingen
-GS 35.588 vom 5. Juli 2005
-Verordnung über das Naturschutzgebiet "Looch", Ramlinsburg
 GS 35.1016 vom 31. Oktober 2006
 Verordnung über das Naturschutzgebiet “Ermitage-Chilchholz”, Arlesheim
 GS 35.1031 vom 28. November 2006
@@ -209,13 +207,13 @@ Verordnung über das Naturschutzgebiet “Rumpel-Chlapfen”, Oltingen
 GS 36.436 vom 11. Dezember 2007
 Verordnung über das Naturschutzgebiet "Chrindel ", Rünenberg, Rümlingen und
 Häfelfingen
+GS 36.440 vom 11. Dezember 2007
+Verordnung über das Naturschutzgebiet "Scheidegg", Rünenberg
 
 7
 
 790.111
 
-GS 36.440 vom 11. Dezember 2007
-Verordnung über das Naturschutzgebiet "Scheidegg", Rünenberg
 GS 36.444 vom 11. Dezember 2007
 Verordnung über das Naturschutzgebiet "Blauenweide", Blauen
 GS 36.891 vom 13. Januar 2009
@@ -242,14 +240,14 @@ Verordnung über das Naturschutzgebiet "Eital-Summerholden", Tecknau und
 W enslingen
 GS 36.1277 vom 8. Dezember 2009
 Verordnung über das Naturschutzgebiet "Martiswald", Roggenburg
+GS 36.1284 vom 15. Dezember 2009
+Verordnung über das Naturschutzgebiet “Studenweid”, Liedertswil
 93 - 1.9.2014
 
 8
 
 790.111
 
-GS 36.1284 vom 15. Dezember 2009
-Verordnung über das Naturschutzgebiet “Studenweid”, Liedertswil
 GS 37.123 vom 15. Juni 2010
 Verordnung über das Naturschutzgebiet "Landschachen-Huppergruben", Bubendorf und Lausen
 GS 37.128 vom 15. Juni 2010
@@ -274,13 +272,13 @@ GS 37.581 vom 28. Juni 2011
 Verordnung über das Naturschutzgebiet "Gebstelli", Roggenburg
 GS 37.585 vom 28. Juni 2011
 Verordnung über das Naturschutzgebiet "Berg", Roggenburg
+GS 37.589 vom 28. Juni 2011
+Verordnung über das Naturschutzgebiet "Chlini Asp", Roggenburg
 
 9
 
 790.111
 
-GS 37.589 vom 28. Juni 2011
-Verordnung über das Naturschutzgebiet "Chlini Asp", Roggenburg
 GS 37.593 vom 28. Juni 2011
 Verordnung über das Naturschutzgebiet "Ziegelei Oberwil", Oberwil
 GS 37.728 vom 13. Dezember 2011
@@ -305,6 +303,8 @@ GS 37.946 vom 12. Juni 2012
 Verordnung über das Naturschutzgebiet "Gugger", Niederdorf
 GS 37.950 vom 12. Juni 2012
 Verordnung über das Naturschutzgebiet "Leisenberg", Oberdorf
+GS 37.954 vom 12. Juni 2012
+Verordnung über das Naturschutzgebiet "Thommeten", Oberdorf
 
 93 - 1.9.2014
 
@@ -312,8 +312,6 @@ Verordnung über das Naturschutzgebiet "Leisenberg", Oberdorf
 
 790.111
 
-GS 37.954 vom 12. Juni 2012
-Verordnung über das Naturschutzgebiet "Thommeten", Oberdorf
 GS 37.958 vom 12. Juni 2012
 Verordnung über das Naturschutzgebiet "Dielenberg-Hangelimatt", Oberdorf und
 Niederdorf
@@ -340,8 +338,23 @@ GS 38.0333 vom 3. Dezember 2013
 Verordnung über das Naturschutzgebiet "Zigflue", Oltingen.
 GS 2014.009 vom 21. Januar 2014
 Verordnung über das Naturschutzgebiet "Allschwiler W ald", Allschwil
+GS 2014.031 vom 8. April 2014
+Verordnung über das Naturschutzgebiet "Roter Herd", Bennwil
 
 11
+
+790.111
+
+GS 2014.032 vom 8. April 2014
+Verordnung über das Naturschutzgebiet "Harzflue", Bennwil
+GS 2014.033 vom 8. April 2014
+Verordnung über das Naturschutzgebiet "Amerika", Hölstein
+GS 2014.034 vom 8. April 2014
+Verordnung über das Naturschutzgebiet "Eggwald-Looch", Ramlinsburg
+
+93 - 1.9.2014
+
+12
 
 790.111
 
@@ -358,6 +371,7 @@ SGS-Nr.
 GS-Nr.
 
 –
+Di
 
 Erlass-Datum
 
@@ -370,8 +384,6 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-1. Februar 2014
+1. Mai 2014
 
 > Übersicht Systematische Gesetzessammlung BL: http://www.bl.ch/lex
-
-93 - 1.9.2014
