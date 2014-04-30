@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.20.11"
 title: "Ausführungsverordnung zum Gesetz über die Nutztierversicherung"
 lang: "de"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/19719/de"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/19721/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4557"
 format: "pdf"
 ---
@@ -120,10 +120,8 @@ Medikamenten
 und
 Desinfektionsmitteln und auf die übrigen Kosten, die mit der Bekämpfung
 der Tierseuchen verbunden sind.
-2 Die Beteiligung des Staates an den Verwaltungskosten der Sanima
-erstreckt sich auf die Gehälter und Sozialabgaben, die Entschädigungen für
-Kommissionsmitglieder, die Bürokosten, die Mietkosten und die übrigen
-administrativen Kosten.
+2…
+
 Art. 6
 
 Zählung (Art. 24 NTVG)
@@ -136,10 +134,9 @@ b) Zuständigkeit
 1 Die Zählung erfolgt jährlich im Rahmen der landwirtschaftlichen
 Erhebungen. Die Direktion der Institutionen und der Land- und
 Forstwirtschaft (die Direktion) legt die Einzelheiten der Zählung fest.
-2 Widersetzen sich Tierhalterinnen und Tierhalter der Zählung, so wird sie
-von den örtlichen Landwirtschaftsverantwortlichen oder ihren
-Stellvertreterinnen oder Stellvertretern durchgeführt.
+2…
 3 Die Resultate der jährlichen Zählung werden vom Amt für Informatik und
+
 Telekommunikation verarbeitet und an die Sanima weitergeleitet.
 Art. 8
 
@@ -147,24 +144,25 @@ c) Tierkategorien
 
 Die gezählten Tiere werden in die folgenden Kategorien eingeteilt:
 a) Tiere der Rindergattung:
-1. Tiere bis 4 Monate;
-2. Tiere von 4 Monaten bis 2 Jahren;
-3. Tiere von 2 Jahren und mehr.
+1. bis 160 Tage alte Tiere;
+2. 160 bis 730 Tage alte Tiere;
+3. über 730 Tage alte Tiere.
 b) Tiere der Pferdegattung:
 1. Equiden bis 30 Monate sowie Ponys, Kleinpferde und Esel;
 2. Pferde, Maultiere und Maulesel über 30 Monate.
 c) Tiere der Schweinegattung:
 1. Mutterschweine (einschliesslich Saugferkel);
 2. abgesetzte Ferkel (9–25 kg);
+3. die übrigen Tiere der Schweinegattung.
+d) Tiere der Schafgattung:
+1. Jungschafe bis 1-jährig;
+
 3
 
 Nutztierversicherung – V
 
 914.20.11
 
-3. die übrigen Tiere der Schweinegattung.
-d) Tiere der Schafgattung:
-1. Jungschafe bis 1-jährig;
 2. Schafe und Widder über 1-jährig.
 e) Tiere der Ziegengattung:
 1. Jungziegen bis 1-jährig sowie Zwergziegen;
@@ -185,29 +183,28 @@ Art. 10
 Prämien (Art. 26 NTVG)
 1 Die Sanima berechnet die Jahresprämie und stellt sie den Tierhalterinnen
 und Tierhaltern, die der Versicherung unterstellt sind, in Rechnung.
-Dasselbe gilt für die Viehhändlerinnen und Viehhändler in Bezug auf die
-Prämie, die sich nach ihrem üblichen Viehbestand berechnet.
-2 Die von den Viehhändlerinnen und Viehhändlern gemäss ihrem
-durchschnittlichen jährlichen Viehhandel geschuldete Prämie wird durch
-die Direktion berechnet und erhoben und nach Abzug der in Rechnung
-gestellten Bearbeitungskosten der Sanima überwiesen.
+2 Die Sanima berechnet die von den Viehhändlerinnen und Viehhändlern
+geschuldete Jahresprämie aufgrund ihres üblichen durchschnittlichen
+Viehbestands und stellt sie in Rechnung. Die Zuständigkeiten der Sanima
+in Zusammenhang mit den Viehhandelspatenten und der entsprechenden
+Gebühr nach Artikel 28 Abs. 2 der Tierseuchenverordnung vom 8. April
+2014 bleiben vorbehalten.
 3 Die
 Sanima kann allen Tierhalterinnen und Tierhaltern eine
 Minimalprämie in Rechnung stellen.
 4 Die Sanima kann von den Tierhalterinnen und Tierhaltern, die die
 Prämien nicht innert der festgesetzten Frist bezahlen, Mahnkosten und
 Verzugszinsen von 5 % einfordern.
-
+2. Freiburgisches Agro-Lebensmittellabor, Veterinärmedizinische
+Einheit
+Art. 11–15
+…
 4
 
 Nutztierversicherung – V
 
 914.20.11
 
-2. Freiburgisches Agro-Lebensmittellabor, Veterinärmedizinische
-Einheit
-Art. 11–15
-…
 2. KAPITEL
 Lokale Rinderversicherungskassen
 Art. 16
@@ -249,29 +246,25 @@ Rückversicherungsantrag
 1 Die lokale Kasse, die sich rückversichern lassen will, muss der Sanima bis
 spätestens 30 Tage vor Beginn der neuen Versicherungsperiode einen
 schriftlichen Antrag zukommen lassen.
+2 Die lokale Kasse, die eine Rückversicherungsvertrag abgeschlossen hat,
+muss der Sanima bis spätestens 30 Tage nach dem Stichtag der Zählung
+eine vollständige Liste der bei ihr versicherten Tierhalterinnen und
+Tierhalter mit Angabe des versicherten Tierbestandes pro Tierhalterin und
+Tierhalter vorlegen.
+
 5
 
 Nutztierversicherung – V
 
 914.20.11
 
-2 Die lokale Kasse, die eine Rückversicherungsvertrag abgeschlossen hat,
-
-muss der Sanima bis spätestens 30 Tage nach dem Stichtag der Zählung
-eine vollständige Liste der bei ihr versicherten Tierhalterinnen und
-Tierhalter mit Angabe des versicherten Tierbestandes pro Tierhalterin und
-Tierhalter vorlegen.
-
 Art. 20
 Versicherungsperiode
 Die Versicherungsperiode entspricht derjenigen nach Artikel 9 dieser
 Verordnung.
 Art. 21
-
 Prämie
-
 1 Die Sanima berechnet die Jahresprämie und stellt sie der rückversicherten
-
 lokalen Kasse in Rechnung.
 2 Die Sanima kann von der lokalen Kasse, die die Jahresprämie nicht innert
 der festgesetzten Frist bezahlt, Mahnkosten und Verzugszinsen von 5 %
@@ -301,6 +294,11 @@ der Frist nach Artikel 22 Abs. 2 geltend macht.
 gegenüber der Sanima macht oder gegen Bestimmungen des Vertrags
 verstösst, kann die Sanima die Entschädigung kürzen oder die Auszahlung
 einer Entschädigung verweigern.
+Art. 24
+Kündigung des Rückversicherungsvertrages
+1 Die lokale Kasse kann den Rückversicherungsvertrag unter Einhaltung
+einer Kündigungsfrist von 30 Tagen auf Ende der Versicherungsperiode
+schriftlich kündigen.
 
 6
 
@@ -308,12 +306,8 @@ Nutztierversicherung – V
 
 914.20.11
 
-Art. 24
-Kündigung des Rückversicherungsvertrages
-1 Die lokale Kasse kann den Rückversicherungsvertrag unter Einhaltung
-einer Kündigungsfrist von 30 Tagen auf Ende der Versicherungsperiode
-schriftlich kündigen.
 2 Bei schwer wiegendem Verschulden im Sinne von Artikel 23 Abs. 3 kann
+
 die Sanima den Rückversicherungsvertrag unter Einhaltung einer Frist von
 30 Tagen auf das Ende der Versicherungsperiode schriftlich kündigen.
 3 Wird der Vertrag nicht schriftlich gekündigt, so gilt er als stillschweigend
@@ -345,6 +339,10 @@ Schutzzonen gegen die Varroatose der Bienen auf das ganze
 Kantonsgebiet (SFG 914.14.322);
 i) die Verordnung vom 1. August 1995 über die Bekämpfung der
 Varroatose (SFG 914.14.323);
+j) der Beschluss vom 21. Dezember 1976 betreffend gewisse Massnahmen
+zur Bekämpfung der Tollwut (SFG 914.15.12);
+k) die Verordnung vom 17 Juli 1991 zur Bekämpfung der Tollwut (SFG
+914.15.121);
 
 7
 
@@ -352,15 +350,13 @@ Nutztierversicherung – V
 
 914.20.11
 
-j) der Beschluss vom 21. Dezember 1976 betreffend gewisse Massnahmen
-zur Bekämpfung der Tollwut (SFG 914.15.12);
-k) die Verordnung vom 17 Juli 1991 zur Bekämpfung der Tollwut (SFG
-914.15.121);
 l) der Beschluss vom 15. Oktober 1991 betreffend die Übernahme der
 Kosten für die Vorbeugung und die Bekämpfung von weiteren
 ansteckenden Krankheiten (SFG 914.20.21).
 Art. 26
+
 Änderung bisherigen Rechts
+
 Der Beschluss vom 28. November 1983 betreffend die Entschädigungen
 der Mitglieder der Kommissionen der Staatsverwaltung (SFG 122.8.41)
 wird wie folgt geändert:

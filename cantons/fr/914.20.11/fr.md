@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.20.11"
 title: "Ausführungsverordnung zum Gesetz über die Nutztierversicherung"
 lang: "fr"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/19719/fr"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/19721/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4557"
 format: "pdf"
 ---
@@ -105,10 +105,8 @@ Assurance des animaux de rente – O
 expertes de taxation ainsi que sur les frais d’analyses, les achats de vaccins,
 de médicaments et de produits de désinfection et sur toutes les autres
 charges liées à la lutte contre les épizooties.
-2 La participation financière de l’Etat aux frais administratifs de Sanima se
-calcule sur les traitements et les charges sociales, les indemnités aux
-membres de commissions, les frais de bureau, de location et les autres
-charges administratives.
+2…
+
 Art. 6
 
 Recensement (art. 24 LAAR)
@@ -121,19 +119,20 @@ b) Compétences
 1 Le recensement a lieu annuellement dans le cadre des relevés agricoles.
 La Direction des institutions, de l’agriculture et des forêts (ci-après : la
 Direction) fixe les modalités du recensement.
-2 Si le détenteur ou la détentrice s’oppose au recensement, il y est procédé
-par le ou la préposé-e local-e ou par son adjoint ou adjointe.
+2…
 3 Le Service de l’informatique et des télécommunications traite les résultats
+
 du recensement annuel et les transmet à Sanima.
+
 Art. 8
 
 c) Catégories d’animaux
 
 Les animaux recensés sont divisés selon les catégories suivantes :
 a) Pour l’espèce bovine :
-1. les animaux jusqu’à 4 mois ;
-2. les animaux de 4 mois à 2 ans ;
-3. les animaux de 2 ans et plus.
+1. les animaux jusqu’à 160 jours ;
+2. les animaux de plus de 160 jours jusqu’à 730 jours ;
+3. les animaux de plus de 730 jours.
 b) Pour l’espèce chevaline :
 1. les équidés jusqu’à 30 mois ainsi que les poneys, les petits chevaux
 et les ânes ;
@@ -142,15 +141,15 @@ c) Pour l’espèce porcine :
 1. les truies (y compris les porcelets non sevrés) ;
 2. les porcelets sevrés (9 à 25 kg) ;
 3. les autres animaux de l’espèce porcine.
+d) Pour l’espèce ovine :
+1. les agneaux de moins de 1 an ;
+2. les brebis et béliers de plus de 1 an.
 3
 
 Assurance des animaux de rente – O
 
 914.20.11
 
-d) Pour l’espèce ovine :
-1. les agneaux de moins de 1 an ;
-2. les brebis et béliers de plus de 1 an.
 e) Pour l’espèce caprine :
 1. les chevreaux de moins de 1 an et les chèvres naines ;
 2. les chèvres et boucs de plus de 1 an.
@@ -170,18 +169,20 @@ du recensement.
 Art. 10
 Primes (art. 26 LAAR)
 1 Sanima calcule et facture la prime annuelle des détenteurs et détentrices
-d’animaux soumis à l’assurance obligatoire. Sanima calcule et facture aussi
-la prime annuelle due par les marchands et marchandes de bétail sur
-l’effectif moyen qu’ils possèdent habituellement.
-2 La Direction calcule et facture les primes annuelles des marchands et
-marchandes de bétail en fondant son calcul sur les transactions qu’ils
-effectuent en moyenne annuellement. Elle verse le produit de ces factures à
-Sanima, après déduction des frais de traitement facturés.
+d’animaux soumis à l’assurance obligatoire.
+2 Sanima calcule et facture la prime annuelle due par les marchands et
+marchandes de bétail sur l’effectif moyen qu’ils possèdent habituellement.
+Demeurent réservées les compétences de Sanima, prévues à l’article 28 al.
+2 de l’ordonnance du 8 avril 2014 sur les épizooties, en lien avec les
+patentes de commerce du bétail et la taxe y relative.
 3 Sanima peut facturer à chaque détenteur et détentrice une prime minimale.
 4 Sanima peut demander des frais de rappel et un intérêt moratoire de 5 %
 
 aux détenteurs et détentrices d’animaux qui ne versent pas leurs primes
 dans le délai fixé.
+2. Laboratoire agro-alimentaire fribourgeois, unité vétérinaire
+Art. 11 à 15
+…
 
 4
 
@@ -189,9 +190,6 @@ Assurance des animaux de rente – O
 
 914.20.11
 
-2. Laboratoire agro-alimentaire fribourgeois, unité vétérinaire
-Art. 11 à 15
-…
 CHAPITRE 2
 Caisses locales d’assurance du bétail bovin
 Art. 16
@@ -210,12 +208,12 @@ Comptes (art. 43 LAAR)
 
 1 L’exercice annuel se termine le 31 décembre de chaque année.
 2 Le caissier ou la caissière doit présenter les comptes au comité jusqu’au
-
 1er février suivant la clôture de l’exercice, sur la formule établie à cet effet.
 3 Dès le jour de la convocation des affilié-e-s à l’assemblée générale, les
 comptes doivent pouvoir être consultés à l’endroit désigné par le comité.
 4 Sitôt après leur approbation par l’assemblée générale, mais au plus tard le
 1er avril, les comptes doivent être transmis à Sanima.
+
 CHAPITRE 3
 Réassurance auprès de Sanima
 Art. 18
@@ -237,16 +235,17 @@ d’assurance.
 à Sanima, au plus tard dans les trente jours suivant le jour de référence du
 recensement, une liste complète des détenteurs et détentrices qu’elle assure,
 avec indication du nombre d’animaux assurés par détenteur ou détentrice.
+Art. 20
+Période d’assurance
+La période d’assurance correspond à celle qui est prévue à l’article 9 de la
+présente ordonnance.
+
 5
 
 Assurance des animaux de rente – O
 
 914.20.11
 
-Art. 20
-Période d’assurance
-La période d’assurance correspond à celle qui est prévue à l’article 9 de la
-présente ordonnance.
 Art. 21
 Primes
 1 Sanima calcule et facture les primes annuelles des caisses locales
@@ -281,26 +280,21 @@ fausses informations à Sanima ou qui n’aura pas respecté les clauses du
 contrat de réassurance pourra voir ses indemnités forfaitaires réduites ou
 supprimées par Sanima.
 Art. 24
-
 Dénonciation du contrat de réassurance
-
 1 La caisse locale peut dénoncer son contrat de réassurance à Sanima par
-
 écrit, en observant un délai de trente jours avant la fin de la période
 d’assurance.
-
+2 En cas de faute grave au sens de l’article 23 al. 3, Sanima peut dénoncer
+le contrat de réassurance par écrit, en observant un délai de trente jours
+avant la fin de la période d’assurance.
+3 Le contrat qui n’est pas dénoncé par écrit dans le délai prescrit est
+prolongé tacitement pour la durée d’une année.
 6
 
 Assurance des animaux de rente – O
 
 914.20.11
 
-2 En cas de faute grave au sens de l’article 23 al. 3, Sanima peut dénoncer
-
-le contrat de réassurance par écrit, en observant un délai de trente jours
-avant la fin de la période d’assurance.
-3 Le contrat qui n’est pas dénoncé par écrit dans le délai prescrit est
-prolongé tacitement pour la durée d’une année.
 CHAPITRE 4
 Dispositions finales
 Art. 25
@@ -333,13 +327,6 @@ j) l’arrêté du 21 décembre 1976 ordonnant certaines mesures à prendre
 dans la lutte contre la rage (914.15.12) ;
 k) l’ordonnance du 17 juillet 1991 concernant la lutte contre la rage (RSF
 914.15.121) ;
-
-7
-
-Assurance des animaux de rente – O
-
-914.20.11
-
 l) l’arrêté du 15 octobre 1991 concernant la prise en charge des frais de
 prévention et de lutte contre les autres maladies (RSF 914.20.21).
 Art. 26
@@ -347,7 +334,13 @@ Modification
 L’arrêté du 28 novembre 1983 sur les indemnités dues aux membres des
 commissions de l’Etat (RSF 122.8.41) est modifié comme il suit :
 …
+7
+
+Assurance des animaux de rente – O
+
 Art. 27
+
+914.20.11
 
 Entrée en vigueur
 
