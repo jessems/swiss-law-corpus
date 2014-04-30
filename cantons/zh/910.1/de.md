@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "910.1"
 title: "Landwirtschaftsgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/125274/de"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/125278/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22453"
 format: "pdf"
 ---
@@ -15,22 +15,20 @@ Landwirtschaftsgesetz (LG)
 
 Landwirtschaftsgesetz (LG)36
 (vom 2. September 1979)1
-§ 1. Der Staat fördert und unterstützt die Landwirtschaft im Rah- Zweck
-men dieses Gesetzes und der Vorschriften des Bundes. Die kantonalen
-Massnahmen bezwecken eine von den natürlichen Produktionsgrundlagen ausgehende rationelle landwirtschaftliche Produktion sowie die
-Erhaltung und Festigung des bäuerlichen Familienbetriebs, der nach
+§ 1. Der Kanton45 fördert und unterstützt die Landwirtschaft im Zweck
+Rahmen dieses Gesetzes und der Vorschriften des Bundes. Die kantonalen Massnahmen bezwecken eine von den natürlichen Produktionsgrundlagen ausgehende rationelle landwirtschaftliche Produktion sowie
+die Erhaltung und Festigung des bäuerlichen Familienbetriebs, der nach
 Möglichkeit in den gewachsenen Siedlungsstrukturen zu erhalten ist.
 
 Erster Abschnitt: Landwirtschaftliche Berufsbildung
 A. Allgemeine Bestimmungen
-§ 2. 1 Der Staat fördert die landwirtschaftliche Berufsbildung.
-Grundsatz
+§ 2. 1 Der Kanton45 fördert die landwirtschaftliche Berufsbildung. Grundsatz
 2 Die zuständige Direktion des Regierungsrates (Direktion) kann
 anerkannten Organisationen mit landwirtschaftlicher Zielsetzung Aufgaben aus dem Bildungswesen ganz oder teilweise übertragen.38
 3 . . .24
-§ 3. 1 Der Staat unterhält eine den Bedürfnissen entsprechende LandwirtschaftZahl von landwirtschaftlichen Berufs- und Fachschulen sowie von liche Schulen
+§ 3. 1 Der Kanton45 unterhält eine den Bedürfnissen entsprechende LandwirtschaftZahl von landwirtschaftlichen Berufs- und Fachschulen sowie von land- liche Schulen
 a. Grundsatz
-landwirtschaftlichen Haushaltungsschulen.
+wirtschaftlichen Haushaltungsschulen.
 2 Eine der Fachschulen führt eine Jahresschule.
 3 Den Schulen können Aufgaben aus dem gesamten landwirtschaftlichen Bildungs-, Beratungs- und Kontrollwesen übertragen werden.
 4 Die zuständige Direktion stellt die Lehrpläne auf.
@@ -44,7 +42,7 @@ dienen hat; er soll in diesem Rahmen rationell bewirtschaftet werden.
 Schuldirektoren und die Hauptlehrer nach den Bestimmungen des Lehrerschaft
 Personalgesetzes7 an.
 
-1. 1. 12 - 75
+1. 7. 14 - 85
 
 1
 
@@ -67,7 +65,7 @@ e. Schulordnung
 Stipendien
 
 § 8. 1 Die Bestimmungen über die Stipendien im beruflichen
-Bildungswesen11 gelten sinngemäss im landwirtschaftlichen Bildungswesen.
+Bildungswesen10 gelten sinngemäss im landwirtschaftlichen Bildungswesen.
 2 Schul- und Kostgeld können Schülern erlassen werden, sofern sie
 und ihre nächsten Angehörigen zur Bezahlung nicht in der Lage sind.
 
@@ -138,7 +136,7 @@ einen Abschluss wie bei den Bäuerinnenschulen ermöglichen.
 rung besonderer Fachprüfungen für Bäuerinnen und über die Abgabe
 eines kantonalen Fachausweises erlassen.
 
-1. 1. 12 - 75
+1. 7. 14 - 85
 
 3
 
@@ -153,10 +151,10 @@ Vorschriften
 § 19. Die Berufsbildung in den landwirtschaftlichen Spezialberufen richtet sich nach den Vorschriften des Bundes, diesem Gesetz und
 den Bestimmungen des Regierungsrates.
 
-Staatliche
+Kantonale45
 Leistungen
 
-§ 20. 1 Der Staat unterstützt die Berufsbildung in den Spezialberufen nach den gleichen Grundsätzen wie die übrige landwirtschaftliche Berufsbildung.
+§ 20. 1 Der Kanton45 unterstützt die Berufsbildung in den Spezialberufen nach den gleichen Grundsätzen wie die übrige landwirtschaftliche Berufsbildung.
 2 Die Einzelheiten werden in Vereinbarungen mit den Trägern der
 Berufsbildung oder durch Verordnung geregelt.
 
@@ -164,8 +162,7 @@ E. Beratungsdienste, Kontrolldienste, Erhebungen, Fortbildung,
 Weiterbildung, Versuche, Technikerausbildung
 Beratungsdienste
 
-§ 21. 1 Der Staat unterhält einen bäuerlich-hauswirtschaftlichen
-und landwirtschaftliche Beratungsdienste.
+§ 21. 1 Der Kanton45 unterhält einen bäuerlich-hauswirtschaftlichen und landwirtschaftliche Beratungsdienste.
 2 Die Beratung trägt volkswirtschaftlichen Gesichtspunkten und
 den Erfordernissen des Umweltschutzes Rechnung.
 3 Sie kann auf die Erhebung der notwendigen Unterlagen ausgedehnt werden.
@@ -174,8 +171,7 @@ den Erfordernissen des Umweltschutzes Rechnung.
 Erhebungen,
 Kontrollen
 
-§ 22. 1 Der Staat kann Erhebungen durchführen sowie Gemeinden und Fachleute mit bestimmten Erhebungen und mit Kontrollen
-beauftragen.
+§ 22. 1 Der Kanton45 kann Erhebungen durchführen sowie Gemeinden und Fachleute mit bestimmten Erhebungen und mit Kontrollen beauftragen.
 2 Alle für den Markt oder den Ausschank in Gaststätten bestimmten Rebbauerzeugnisse sind der Weinlesekontrolle unterstellt.
 
 Zentralstellen
@@ -198,38 +194,37 @@ Landwirtschaftsgesetz (LG)
 
 910.1
 
-§ 25.26 Der Staat kann an die von mehreren Kantonen oder von Subventionen
-landwirtschaftlichen Organisationen geschaffenen Beratungs- und Kontrolldienste oder Zentralstellen, an Qualitätskontrollen sowie an besondere Anstrengungen oder Leistungen auf dem Gebiet des Beratungswesens Subventionen bis zur vollen Höhe der beitragsberechtigten
-Ausgaben ausrichten.
-§ 26. 1 Der Staat kann Veranstaltungen der Fort-, Weiter- oder Fort- und
-Kaderbildung, insbesondere solche landwirtschaftlicher Organisatio- Weiterbildung,
-nen, sowie besondere Leistungen in der landwirtschaftlichen Produk- Versuchswesen
-tion und im Versuchswesen durch Subventionen bis zur vollen Höhe
-der beitragsberechtigten Ausgaben unterstützen.26
-2 Der Staat kann selber derartige Veranstaltungen sowie Versuche
-durchführen und bei Kursen von längerer Dauer einen kantonalen
-Berufsausweis verleihen.
-§ 27.26 Der Staat kann besondere landwirtschaftliche Schulen, Besondere
-vorab solche auf der Stufe Ingenieurschule, durch Subventionen bis landwirtschaftliche Schulen
-zur vollen Höhe der beitragsberechtigten Ausgaben unterstützen.
+§ 25.26 Der Kanton45 kann an die von mehreren Kantonen oder Subventionen
+von landwirtschaftlichen Organisationen geschaffenen Beratungs- und
+Kontrolldienste oder Zentralstellen, an Qualitätskontrollen sowie an
+besondere Anstrengungen oder Leistungen auf dem Gebiet des Beratungswesens Subventionen bis zur vollen Höhe der beitragsberechtigten Ausgaben ausrichten.
+§ 26. 1 Der Kanton45 kann Veranstaltungen der Fort-, Weiter- Fort- und
+oder Kaderbildung, insbesondere solche landwirtschaftlicher Organi- Weiterbildung,
+sationen, sowie besondere Leistungen in der landwirtschaftlichen Pro- Versuchswesen
+duktion und im Versuchswesen durch Subventionen bis zur vollen
+Höhe der beitragsberechtigten Ausgaben unterstützen.26
+2 Der Kanton45 kann selber derartige Veranstaltungen sowie Versuche durchführen und bei Kursen von längerer Dauer einen kantonalen Berufsausweis verleihen.
+§ 27.26 Der Kanton45 kann besondere landwirtschaftliche Schu- Besondere
+len, vorab solche auf der Stufe Ingenieurschule, durch Subventionen landwirtschaftbis zur vollen Höhe der beitragsberechtigten Ausgaben unterstützen. liche Schulen
 
 Zweiter Abschnitt: Förderung der Tierzucht
 A. Allgemeine Bestimmungen
-§ 28. Der Staat unterstützt die Bestrebungen zur Förderung der Grundsatz
-Tierzucht.
-§ 29. Die Gemeinden unterstützen den Staat bei der Aufsicht über Mitwirkung
-Beschaffung, Haltung und Verwendung der zur Zucht bestimmten der Gemeinden
-Stiere, Eber, Ziegenböcke und Widder.
-§ 30. Im Kanton werden staatliche zentrale und regionale Vieh- Viehschauwesen
+§ 28. Der Kanton45 unterstützt die Bestrebungen zur Förderung Grundsatz
+der Tierzucht.
+§ 29. Die Gemeinden unterstützen den Kanton45 bei der Aufsicht Mitwirkung
+über Beschaffung, Haltung und Verwendung der zur Zucht bestimm- der Gemeinden
+ten Stiere, Eber, Ziegenböcke und Widder.
+§ 30. Im Kanton werden kantonale45 zentrale und regionale Vieh- Viehschauwesen
 schauen, solche von Zuchtgenossenschaften und örtliche Viehschauen
 sowie nach Bedarf kantonale Viehausstellungen durchgeführt.
 § 31. 1 Der Regierungsrat wählt auf eine Amtsdauer von vier Schaukommission
 Jahren eine Schaukommission.
 2 Die Beurteilung von Tieren für die Anerkennung zur Zucht, für
-die Aufnahme ins Herdebuch und für die Prämierung an staatlichen
-oder staatlich unterstützten Schauen erfolgt ausschliesslich durch Kommissionsmitglieder.
+die Aufnahme ins Herdebuch und für die Prämierung an kantonalen45
+oder kantonal45 unterstützten Schauen erfolgt ausschliesslich durch
+Kommissionsmitglieder.
 
-1. 1. 12 - 75
+1. 7. 14 - 85
 
 5
 
@@ -246,7 +241,7 @@ B. Rindviehzucht
 Viehzuchtgenossenschaften
 
 § 33. 1 Die Viehzuchtgenossenschaften sind Genossenschaften im
-Sinne des Obligationenrechts15. Ihre Anerkennung erfolgt auf Gesuch
+Sinne des Obligationenrechts14. Ihre Anerkennung erfolgt auf Gesuch
 hin durch die zuständige Direktion.
 2 Der Kanton38 kann den anerkannten Zuchtgenossenschaften aus
 dem Voranschlagskredit Subventionen gewähren. Diese werden nach
@@ -264,9 +259,9 @@ und regionale
 Schauen
 
 § 35. 1 Für die Aufnahme ins Herdebuch und die Anerkennung
-zur Zucht sowie die Prämierung finden jährlich besondere staatliche
+zur Zucht sowie die Prämierung finden jährlich besondere kantonale45
 zentrale Zuchtstierschauen statt.
-2 Für die Beurteilung weiblicher Tiere werden jährlich staatliche
+2 Für die Beurteilung weiblicher Tiere werden jährlich kantonale45
 regionale Viehschauen mit Prämierungen veranstaltet.
 3 Die zuständige Direktion bestimmt die Schauorte sowie die Bedingungen für die Auffuhr und die Prämierung. Geldprämien richten sich
 nach dem Zuchtwert der Tiere und dem Beurteilungsergebnis.
@@ -293,21 +288,20 @@ prämiert und Zuchttiere zur Zucht anerkannt werden. An die Ausrichtung von Geld
 kann der Kanton38 aus dem Voranschlagskredit Subventionen gewähren.26
 2 Die zuständige Direktion erlässt Weisungen über die Durchführung dieser örtlichen Viehschauen und die Voraussetzungen für die
 Prämierung.
-§ 38. Die Gemeinden, in denen Viehschauen von Zuchtgenossen- e. Bereitschaften oder staatlich unterstützte örtliche Viehschauen stattfinden, stellung
+§ 38. Die Gemeinden, in denen Viehschauen von Zuchtgenossen- e. Bereitschaften oder kantonal45 unterstützte örtliche Viehschauen stattfinden, stellung
 sind zur Mithilfe bei der Bereitstellung von geeigneten Plätzen und der Schauplätze
 Anbindevorrichtungen verpflichtet.
-§ 39. 1 Der Staat trägt die Kosten der Tierbeurteilung bei den von f. Kosten der
-Tierbeurteilung
-ihm angeordneten oder mit Beiträgen unterstützten Viehschauen.
+§ 39. 1 Der Kanton45 trägt die Kosten der Tierbeurteilung bei den f. Kosten der
+von ihm angeordneten oder mit Beiträgen unterstützten Viehschauen. Tierbeurteilung
 2 Auf Gesuch des Besitzers können gegen Entrichtung einer angemessenen Gebühr ausserhalb der ordentlichen Viehschauen weibliche
 Tiere für die Aufnahme ins Herdebuch und männliche Tiere für die
 Anerkennung zur Zucht beurteilt werden.
 § 40.38 1 An den Viehschauen von Zuchtgenossenschaften, an den g. Entscheid
 örtlichen Viehschauen, an Nachschauen und bei Einzelbeurteilungen über die Tierausserhalb der Schauen beurteilen die als Experten tätigen Mitglieder beurteilung
 der Schaukommission die Tiere.
-2 An den staatlichen zentralen und regionalen Schauen können die
-Entscheide der Experten, sofern sie unverzüglich nach Abschluss der
-Beurteilung angefochten werden, an den Präsidenten der Schaukommission bzw. an seinen Stellvertreter weitergezogen werden.
+2 An den kantonalen45 zentralen und regionalen Schauen können
+die Entscheide der Experten, sofern sie unverzüglich nach Abschluss
+der Beurteilung angefochten werden, an den Präsidenten der Schaukommission bzw. an seinen Stellvertreter weitergezogen werden.
 § 41.26 Der Kanton38 kann aus dem Voranschlagskredit Subven- Subventionen
 an weitere
 tionen gewähren
@@ -321,7 +315,7 @@ und Ausstellungsmärkte,
 c. an weitere Massnahmen und Einrichtungen zur Förderung der
 Rindviehzucht und des Viehabsatzes.
 
-1. 1. 12 - 75
+1. 7. 14 - 85
 
 7
 
@@ -356,7 +350,8 @@ zur Verbesserung der Betriebsverhältnisse
 A. Allgemeine Bestimmungen
 Verbesserungsmassnahmen
 
-§ 45. 1 Der Staat fördert Bodenverbesserungs- und weitere Massnahmen zur Verbesserung der Betriebsverhältnisse.
+§ 45. 1 Der Kanton45 fördert Bodenverbesserungs- und weitere
+Massnahmen zur Verbesserung der Betriebsverhältnisse.
 2 Bei der Durchführung sind öffentliche Interessen, wie die Ziele
 der Raumplanung, des Natur- und Heimatschutzes und des Gewässerschutzes, bestmöglich wahrzunehmen.
 
@@ -403,7 +398,7 @@ lungen und für ihre erstinstanzlichen Entscheide werden Genossen- des Verfahren
 schaften und Grundeigentümer nicht mit Kosten und Gebühren belastet.
 2 Für Amtshandlungen, die mit der Durchführung von Verbesserungsmassnahmen zusammenhängen, werden keine Notariats- und
 Grundbuchgebühren erhoben.
-1. 1. 12 - 75
+1. 7. 14 - 85
 
 9
 
@@ -457,20 +452,19 @@ Grundeigentümer hätten vorgängig unterschriftlich zugestimmt.
 4 Bei Zusammenlegungsgenossenschaften gilt die Zustimmung zur
 Durchführung zugleich als Annahme der von der zuständigen Direktion vorher festgelegten Grundstatuten. Diese bestehen aus den für die
 Verwirklichung der Zusammenlegung unbedingt erforderlichen Bestimmungen; sie können durch die Versammlung im Rahmen der Zielbestimmung der Genossenschaft ergänzt oder geändert werden.
-5 Die Statuten und ihre Änderung bedürfen in allen Fällen der
-staatlichen Genehmigung.
+5 Die Statuten und ihre Änderung bedürfen in allen Fällen der kantonalen45 Genehmigung.
 
-§ 52. 1 Die Durchführung ist beschlossen, wenn die Mehrheit der b. Durchfühbeteiligten Grundeigentümer zustimmt oder den Zustimmenden mehr rungsbeschluss
-als die Hälfte der beigezogenen Fläche gehört. Die an der Beschlussfassung nicht mitwirkenden Grundeigentümer gelten als zustimmend;
-die spätere Erledigung von Einsprachen zum Beizugsgebiet wird nicht
-berücksichtigt.
+§ 52. 1 Die Durchführung ist beschlossen, wenn die Mehrheit der b. Durchfühbeteiligten Grundeigentümer, denen zugleich mehr als die Hälfte des rungsbeschluss
+beteiligten Bodens gehört, zustimmt. Die an der Beschlussfassung
+nicht mitwirkenden Grundeigentümer gelten als zustimmend (Art. 703
+ZGB13). Rechtsmittelentscheide betreffend das Beizugsgebiet, die nach
+der Beschlussfassung ergehen, werden nicht berücksichtigt.45
 2 Eine Verschiebung der Beschlussfassung über die Durchführung
 und eine Änderung dieser Grundsatzfrage sind unzulässig.
 3 Die an der Beschlussfassung Mitwirkenden haben sich, soweit
 sich ihre Stimmberechtigung nicht auf eigenes Grundeigentum bezieht,
-durch Urkunden über ihre Stimmberechtigung auszuweisen. Stellvertreter im Sinne von Art. 34 OR15 bedürfen einer Vollmacht mit amtlich
-beglaubigter Unterschrift. Vertreter von Gemeinden und des Staates
-bedürfen keines besondern Ausweises.
+durch Urkunden über ihre Stimmberechtigung auszuweisen. Stellvertreter im Sinne von Art. 34 OR14 bedürfen einer Vollmacht mit amtlich
+beglaubigter Unterschrift. Vertreter von Gemeinden und des Kantons45 bedürfen keines besondern Ausweises.
 § 53. 1 Die Genossenschaft wird durch Beschluss der Genossen- Auflösung
 schaftsversammlung aufgelöst.
 2 Die Auflösung kann erst stattfinden, wenn die Genossenschaft
@@ -478,7 +472,7 @@ ihre gesetzlichen und statutarischen Aufgaben erfüllt hat und der Unterhalt ers
 3 Sie bedarf der Zustimmung der Behörde, welche die Statuten
 genehmigt hat.
 
-1. 1. 12 - 75
+1. 7. 14 - 85
 
 11
 
@@ -563,7 +557,7 @@ chenden Vorschriften für die Gemeindebehörden.
 für die Versammlungen der beteiligten Grundeigentümer, welche vor
 oder zur Gründung einer Genossenschaft durchzuführen sind.
 
-1. 1. 12 - 75
+1. 7. 14 - 85
 
 13
 
@@ -649,7 +643,7 @@ einem Mehrheitsbeschluss nicht zugestimmt haben, als Kläger gegenüber den Zust
 und des Vorstands kann beim Bezirksrat Rekurs erhoben werden,
 sofern kein anderes Verfahren vorgesehen ist.
 
-1. 1. 12 - 75
+1. 7. 14 - 85
 
 15
 
@@ -717,9 +711,10 @@ verhältnisse durchgeführt.
 2 Sie umfasst insbesondere die Neuordnung des Grundeigentums
 durch Landumlegung zur Schaffung grösserer Bewirtschaftungseinheiten, die Erstellung eines zweckmässigen Wegnetzes sowie die Erstellung und Verbesserung von Entwässerungsanlagen einschliesslich des
 Graben- und Rohrleitungsnetzes.
-§ 78. Ausnahmsweise wird im Feld eine vereinfachte Zusammen- Vereinfachte
-legung durchgeführt. Diese umfasst im wesentlichen eine Landumle- Zusammengung. Bauliche Massnahmen werden nur soweit durchgeführt, als sie legung
-zur Erschliessung und landwirtschaftlichen Nutzung unbedingt notwendig sind.
+§ 78.45 Ausnahmsweise wird in Feld oder Wald eine vereinfachte Vereinfachte
+Zusammenlegung durchgeführt. Diese umfasst im Wesentlichen eine ZusammenLandumlegung. Bauliche Massnahmen werden nur so weit durch- legung
+geführt, als sie zur Erschliessung und land- oder forstwirtschaftlichen
+Nutzung unbedingt notwendig sind.
 
 2. Einleitung des Verfahrens
 § 79. 1 Die Zusammenlegung wird durch eine öffentlich-rechtliche DurchführungsGenossenschaft in der Regel aufgrund eines Beschlusses der Grund- arten
@@ -728,7 +723,7 @@ eigentümer durchgeführt.
 anordnen, auch wenn ein ablehnender Beschluss der Grundeigentümer vorausgegangen ist. Dabei ist im Feld nach Möglichkeit eine
 vereinfachte Zusammenlegung durchzuführen.
 
-1. 1. 12 - 75
+1. 7. 14 - 85
 
 17
 
@@ -827,7 +822,7 @@ gemeinsame
 hinaus beschafft sich die Genossenschaft das erforderliche Land durch für
 Anlagen
 einen allgemeinen Abzug vom Wert des alten Bestands der Grundeigentümer.
-1. 1. 12 - 75
+1. 7. 14 - 85
 
 19
 
@@ -905,7 +900,7 @@ ein Nachweis zu erstellen.
 Gebiet nicht rechtskräftig ist, wird der neue Besitzstand nur soweit in ins Grundbuch
 das Grundbuch oder die kantonale Übergangseinrichtung aufgenommen, als dies zur Begründung, Änderung und Aufhebung von Rechtsverhältnissen an Grundstücken erforderlich ist.
 2 Im Übrigen erfolgen die Aufnahme der Grundstücke und die Eintragung der beschränkten dinglichen Rechte, Vormerkungen und Anmerkungen spätestens im Grundbucheinführungsverfahren. § 271 EG
-zum ZGB9 ist anwendbar.
+zum ZGB8 ist anwendbar.
 § 96. 1 Handänderungen, die Errichtung von Dienstbarkeiten und EigentumsGrundlasten sowie die Begründung von Kaufs-, Rückkaufs- und Vor- beschränkungen
 kaufsrechten sind von der Statutengenehmigung an bis zum Übergang
 des Eigentums an den neu zugeteilten Grundstücken nur mit Bewilligung des Vorstands zulässig.
@@ -915,11 +910,13 @@ kann beim Vorstand Einsprache erhoben werden.
 4 Die Eigentumsbeschränkungen sind im Grundbuch anzumerken.
 
 4. Kosten
-§ 97.26 1 Der Kantonsrat bewilligt für Güterzusammenlegungen Staatliche
-sowie für Wege, Entwässerungen und Bewässerungen einen Rahmen- Leistungen
-kredit.
+§ 97.45 1 Der Kanton kann für Güterzusammenlegungen folgende Kantonale
+Leistungen
+Subventionen ausrichten:
+a. an die Kosten der Landumlegung 50% der beitragsberechtigten
+Ausgaben,
 
-1. 1. 12 - 75
+1. 7. 14 - 85
 
 21
 
@@ -927,16 +924,11 @@ kredit.
 
 Landwirtschaftsgesetz (LG)
 
-2 Der Kanton38 gewährt aus dem Rahmenkredit gemäss Abs. 1 für
-Güterzusammenlegungen folgende Subventionen:
-a. an die Kosten der Landumlegung die Hälfte der beitragsberechtigten Ausgaben;
-b.31 an die baulichen Massnahmen einschliesslich Vermarkung 25%
-bis 45% der beitragsberechtigten Ausgaben. Führt eine Waldzusammenlegung zu gemeinsamer Bewirtschaftung und Benutzung, kann der Beitragssatz um 5% erhöht werden.
-3 Der Staat übernimmt die Kosten der technischen Vorarbeiten und
-der Projektierung bis zur staatlichen Projektgenehmigung, vermittelt den
-Bundesbeitrag und überwacht Ausführung und Unterhalt des Werks
-durch Sachverständige in Zusammenarbeit mit der Genossenschaft.
-
+b. an die Kosten der baulichen Massnahmen einschliesslich Vermarkung 25% bis 45% der beitragsberechtigten Ausgaben. Führt eine
+Waldzusammenlegung zu gemeinsamer Bewirtschaftung und Benutzung, kann der Beitragssatz um 5% erhöht werden.
+2 Der Kanton übernimmt die Kosten der technischen Vorarbeiten
+und der Projektierung bis zur kantonalen Projektgenehmigung, vermittelt den Bundesbeitrag und überwacht Ausführung und Unterhalt
+des Werks durch Sachverständige in Zusammenarbeit mit der Genossenschaft.
 Kostenbeteiligung
 der Gemeinde
 
@@ -967,13 +959,14 @@ erstellten Bodenverbesserungsanlagen; im restlichen Gemeindegebiet
 sind solche Anlagen zu übernehmen, sofern dies zweckmässig ist.
 3 Besteht in einer Gemeinde bereits eine grössere Unterhaltsorganisation, sind dieser, sofern es zweckmässig erscheint, die Anlagen der
 neuen Genossenschaft unter Erweiterung des Beizugsgebiets zu Eigentum und zum dauernden Unterhalt zu übertragen.
+4 Die Anlagen sind in gutem Zustand zu übergeben und im Grundbuch als Privateigentum der Unterhaltsorganisation einzutragen.
+
 22
 
 Landwirtschaftsgesetz (LG)
 
 910.1
 
-4 Die Anlagen sind in gutem Zustand zu übergeben und im Grundbuch als Privateigentum der Unterhaltsorganisation einzutragen.
 5 Ausnahmsweise kann die zuständige Direktion andere geeignete
 Massnahmen zur Sicherstellung des Unterhalts auf Kosten der Grundeigentümer anordnen.
 
@@ -1005,17 +998,15 @@ das ganze Gemeindegebiet.
 die Unterhaltskosten.
 -ordnung
 2 Die Unterhaltsorganisation regelt den Unterhalt und die Benützung der bestehenden sowie den Bau neuer Anlagen in einer Unterhaltsordnung, welche vom Regierungsrat zu genehmigen ist.
+3 . . .46
 
-1. 1. 12 - 75
+1. 7. 14 - 85
 
 23
 
 910.1
 
 Landwirtschaftsgesetz (LG)
-
-3 Zur Ordnung der Benützung notwendige Verbote sind im Sinne
-von § 225 der Zivilprozessordnung10 beim Richter zu beantragen.
 
 Nachträglich
 zu erstellende
@@ -1052,23 +1043,22 @@ D. Wege, Entwässerungen und Bewässerungen
 1. Allgemeine Bestimmungen über nicht öffentliche Wege
 Einteilung
 
-§ 108. 1 Als Wege zur Erschliessung land- oder forstwirtschaftlicher Grundstücke, deren Anlage oder Verbesserung durch den Staat
-unterstützt werden kann, gelten insbesondere:
+§ 108. 1 Als Wege zur Erschliessung land- oder forstwirtschaftlicher Grundstücke, deren Anlage oder Verbesserung durch den Kanton45 unterstützt werden kann, gelten insbesondere:
 a. Genossenschaftswege: Sie stehen im Privateigentum einer öffentlichrechtlichen Genossenschaft und sind als ausgeschiedene Grundstücke ins Grundbuch aufzunehmen; sie werden durch die Genossenschaft erstellt oder sind von ihr zu Eigentum übernommen worden;
-
+b. Flurwege: Sie stehen im Gesamteigentum der Anstösser und sind
+als ausgeschiedene Grundstücke ins Grundbuch aufzunehmen; das
+Verhältnis unter den Beteiligten richtet sich vorbehältlich besonderer Bestimmungen nach Privatrecht.
 24
 
 Landwirtschaftsgesetz (LG)
 
 910.1
 
-b. Flurwege: Sie stehen im Gesamteigentum der Anstösser und sind
-als ausgeschiedene Grundstücke ins Grundbuch aufzunehmen; das
-Verhältnis unter den Beteiligten richtet sich vorbehältlich besonderer Bestimmungen nach Privatrecht.
-2 Besondere Holzabfuhrwege gemäss der Waldgesetzgebung13 werden als in der Regel nicht ausgeschiedene private Wege erstellt, deren
+2 Besondere Holzabfuhrwege gemäss der Waldgesetzgebung12 werden als in der Regel nicht ausgeschiedene private Wege erstellt, deren
 Bestand durch öffentlich-rechtliche Eigentumsbeschränkung sichergestellt und im Grundbuch angemerkt wird. Sie können auch als Fluroder Genossenschaftswege erstellt werden.31
 3 Andere private Wege im Eigentum einer oder mehrerer Personen
 des Privatrechts können ausnahmsweise gemäss § 132 unterstützt werden.
+
 § 109. Übernimmt eine Gemeinde Genossenschafts- oder Flur- Übernahme
 wege in ihr Privateigentum, werden diese nicht zu öffentlichen Sachen durch die
 im Gemeingebrauch; sie unterstehen in jeder Hinsicht dem Recht über Gemeinde
@@ -1089,22 +1079,18 @@ ein land- und forstwirtschaftliches Wegrecht eingeräumt wird; es ist im
 Grundbuch anzumerken.
 3 Kommt eine Einigung unter den beteiligten Grundeigentümern
 nicht zustande, entscheidet der Gemeinderat.
-
-1. 1. 12 - 75
+§ 112. 1 Die Wege sind durch die Eigentümer dauernd ihrem Zweck Unterhaltspflicht
+entsprechend zu unterhalten.
+2 Die Aufsichtsbehörde wacht über den Unterhalt; sie lässt die erforderlichen Arbeiten nötigenfalls auf Kosten der Säumigen ausführen.
+3 Für Beschlüsse über den Unterhalt von Flurwegen genügt die
+Mehrheit der Beteiligten.
+1. 7. 14 - 85
 
 25
 
 910.1
 
 Landwirtschaftsgesetz (LG)
-
-Unterhaltspflicht
-
-§ 112. 1 Die Wege sind durch die Eigentümer dauernd ihrem Zweck
-entsprechend zu unterhalten.
-2 Die Aufsichtsbehörde wacht über den Unterhalt; sie lässt die erforderlichen Arbeiten nötigenfalls auf Kosten der Säumigen ausführen.
-3 Für Beschlüsse über den Unterhalt von Flurwegen genügt die
-Mehrheit der Beteiligten.
 
 Aufsicht
 
@@ -1113,13 +1099,9 @@ Aufsicht
 
 Verbote
 
-§ 114. 1 Die Eigentümer der Wege und die Aufsichtsbehörden
-können Unberechtigten die Benützung durch ein richterliches Verbot
-gemäss § 225 der Zivilprozessordnung10 untersagen.
-2 Die mit der Überwachung der Verbote betrauten Organe der
-Genossenschaften sind befugt, Personen zur Feststellung der Identität
-anzuhalten und Unberechtigte zu verzeigen.
-3 Wer sich weigert, seine Personalien bekanntzugeben, wird mit
+§ 114.45 1 Die mit der Überwachung von gerichtlichen Verboten
+gemäss Art. 258 der Zivilprozessordnung vom 19. Dezember 200815 betrauten Organe der Genossenschaften sind befugt, Personen zur Feststellung der Identität anzuhalten und Unberechtigte zu verzeigen.
+2 Wer sich weigert, seine Personalien bekanntzugeben, wird mit
 Busse bis zu Fr. 200 bestraft.
 
 Aufhebung
@@ -1135,11 +1117,19 @@ Direktion.
 5 Die Aufhebung des Flurwegs und die Streichung im Flurwegverzeichnis bleiben ohne Einfluss auf den tatsächlichen Bestand des
 Wegs. Die Aufhebung ist nötigenfalls mit der Begründung von Wegrechten zugunsten betroffener Berechtigter zu verbinden. Das Verhältnis unter den Anstössern und das Eigentum am Weggebiet richten
 sich fortan ausschliesslich nach Bundesprivatrecht. Den Anstössern
-bleibt vorbehalten, Miteigentum gemäss Art. 646 ZGB14 zu begründen
-oder die Teilung gemäss Art. 651 ZGB14 durchzuführen.
+bleibt vorbehalten, Miteigentum gemäss Art. 646 ZGB13 zu begründen
+oder die Teilung gemäss Art. 651 ZGB13 durchzuführen.
 6 Die Umwandlung von Flur- in Genossenschaftswege kann durch
 Gründung einer Genossenschaft gemäss § 129 oder durch Erweiterung
 des Beizugsgebiets einer bestehenden Genossenschaft erfolgen.
+
+b. Genossenschaftswege
+
+§ 116. 1 Genossenschaftswege können mit Genehmigung der zuständigen Direktion aufgehoben werden, wenn sie nicht mehr der landoder forstwirtschaftlichen Nutzung dienen oder gleichwertiger Ersatz
+geschaffen wird.
+2 Eine Verlegung kann von einem einzelnen Grundeigentümer auf
+seine Kosten verlangt werden, falls die übrigen Beteiligten dadurch
+nicht wesentlich beeinträchtigt werden.
 
 26
 
@@ -1147,12 +1137,6 @@ Landwirtschaftsgesetz (LG)
 
 910.1
 
-§ 116. 1 Genossenschaftswege können mit Genehmigung der zu- b. Genossenständigen Direktion aufgehoben werden, wenn sie nicht mehr der land- schaftswege
-oder forstwirtschaftlichen Nutzung dienen oder gleichwertiger Ersatz
-geschaffen wird.
-2 Eine Verlegung kann von einem einzelnen Grundeigentümer auf
-seine Kosten verlangt werden, falls die übrigen Beteiligten dadurch
-nicht wesentlich beeinträchtigt werden.
 3 Wegstücke, welche tatsächlich aufgehoben worden sind oder nur
 an Grundstücke eines einzigen Grundeigentümers anstossen und nur
 noch diesen dienen, können von den Anstössern gegen Bezahlung des
@@ -1179,8 +1163,10 @@ zum Projekt.
 Genossenschaftseigentum.
 7 Der Regierungsrat regelt im Übrigen das Verfahren in Anlehnung
 an die §§ 45–107.
+§ 119. 1 Die Grundeigentümer im Beizugsgebiet sind gegen Ent- Landschädigung des Verkehrswerts zur Abtretung des für Wege und Grä- beschaffung
+ben erforderlichen Landes verpflichtet.
 
-1. 1. 12 - 75
+1. 7. 14 - 85
 
 27
 
@@ -1188,9 +1174,6 @@ an die §§ 45–107.
 
 Landwirtschaftsgesetz (LG)
 
-Landbeschaffung
-
-§ 119. 1 Die Grundeigentümer im Beizugsgebiet sind gegen Entschädigung des Verkehrswerts zur Abtretung des für Wege und Gräben erforderlichen Landes verpflichtet.
 2 Wird das Grundstück des Abtretungspflichtigen durchschnitten
 oder wird die Bewirtschaftung in anderer Weise erschwert, ist der
 Minderwert angemessen zu ersetzen. Vorteile, die dem Grundstück
@@ -1212,18 +1195,18 @@ den Eingriff zu dulden, sofern sich für ihn daraus keine unverhältnismässigen
 seinen Entscheid kann Einsprache nach § 70 erhoben werden.39
 
 3. Kosten
-Staatliche
+Kantonale
 Leistungen
 
-§ 121.26 1 Der Kanton38 gewährt an die Erstellung und Verbesserung von Wegen, Entwässerungen und Bewässerungen im Felde aus
-dem Rahmenkredit des Kantonsrates gemäss § 97 Abs. 1 Subventionen
-bis zu 30% der beitragsberechtigten Ausgaben; im Berggebiet beträgt
-der Beitragssatz höchstens 40%.
-2 Der Staat übernimmt die Kosten der technischen Vorarbeiten
+§ 121.45 1 Der Kanton kann an die Kosten für die Erstellung und
+Verbesserung von Wegen, Entwässerungen und Bewässerungen im
+Feld Subventionen bis zu 40% der beitragsberechtigten Ausgaben ausrichten.
+2 Als Verbesserung gelten auch die Wiederherstellung nach Elementarschäden und die periodische Wiederinstandstellung.
+3 Der Kanton übernimmt die Kosten der technischen Vorarbeiten
 und der Projektierung, vermittelt den Bundesbeitrag und überwacht
 Ausführung und Unterhalt des Werks durch Sachverständige.
-3 Die Beitragsleistung an Wege im Wald richtet sich nach dem
-Waldgesetz13.31
+4 Die Beitragsleistung an Wege im Wald richtet sich nach dem
+Waldgesetz12.31
 
 28
 
@@ -1238,35 +1221,34 @@ Kosten nach Massgabe der beteiligten Grundstückflächen aufgrund
 einer Verfügung der zuständigen Direktion.
 
 E. Landwirtschaftliche Hochbauten
-§ 123. 1 Der Staat kann zur Verbesserung der Betriebsverhält- Unterstützungsnisse landwirtschaftliche Hochbauten durch Subventionen26 fördern, massnahmen
-insbesondere:
-a. die Erstellung von Siedlungen,
-b. die Erstellung von Feldscheunen und ähnlichen Bauten zur besseren Erschliessung von abgelegenem Land,
-c.23 die bauliche Verbesserung landwirtschaftlicher Heimwesen im
-Berggebiet und in der voralpinen Hügelzone sowie abgelegener
-Heimwesen im Flachland als Hofsanierung,
-d.36 die Erstellung von Wohnungen für verheiratete oder in eingetragener Partnerschaft lebende landwirtschaftliche Angestellte des
-Betriebs,
-e. Stallsanierungen,
-f.23 die Erstellung und Verbesserung von Alpgebäuden und Verwertungseinrichtungen bei erschwerter Bewirtschaftung sowie im
-Berggebiet und in der voralpinen Hügelzone,
-g. die Erstellung von Anlagen zur Gewinnung und Nutzung von
-Energie, die auf dem Betrieb anfällt,
-h.23 weitere bauliche Massnahmen, die im Interesse einer besseren
-Bewirtschaftung oder Betriebsweise geboten sind, namentlich
-Gebäuderationalisierungen; dabei werden ausserhalb des Berggebiets und der voralpinen Hügelzone unter Vorbehalt von Abs. 2
-Wohnbauten nur unterstützt, wenn die bauliche Massnahme durch
-die Verbesserung des Ökonomiegebäudes bedingt ist,
-i.25 den Einbau von Altenteilen und die Verbesserung der sanitären
-Einrichtungen, sofern der Fortbestand des Betriebes gewährleistet
-ist.
-2 Er kann den Kauf landwirtschaftlicher Gebäude unterstützen,
-sofern sich damit Massnahmen im Sinne von Abs. 1 ganz oder teilweise
-erübrigen und insgesamt eine Einsparung erzielt wird.26
-§ 124.26 1 Der Kantonsrat bewilligt für landwirtschaftliche Hoch- Staatliche
-Leistungen
-bauten einen Rahmenkredit.
-1. 1. 12 - 75
+§ 123.45 1 Der Kanton kann an die Kosten für die Erstellung oder UnterstützungsVerbesserung folgender Bauten und Anlagen Subventionen von 10% massnahmen
+bis 40% der beitragsberechtigten Ausgaben ausrichten:
+a. Ställe,
+b. Hofdüngerlager,
+c. Anlagen zur Gewinnung, Speicherung und Nutzung von Energie,
+die auf dem Betrieb anfällt,
+d. Raufutterlager,
+e. betriebsnotwendinger Wohnraum im Berggebiet,
+f. Alpgebäude und Verwertungseinrichtungen im Berggebiet und in
+der Hügelzone.
+2 Im Berggebiet und in der Hügelzone sowie bei gemeinschaftlicher
+Erstellung der Bauten und Anlagen kann der Beitragssatz um 5%
+erhöht werden.
+3 Der Kanton kann bei Vorhaben nach Abs. 1 an die Kosten für
+freiwillige Massnahmen im öffentlichen Interesse wie der Luftreinhaltung, des Gewässer-, des Boden- oder des Landschaftsschutzes Subventionen bis zu 50% der beitragsberechtigten Ausgaben ausrichten.
+4 Er kann an die Kosten für den Kauf landwirtschaftlicher Gebäude
+Subventionen ausrichten, sofern sich damit Massnahmen im Sinne von
+Abs. 1 ganz oder teilweise erübrigen und insgesamt eine Einsparung
+erzielt wird.
+§ 124.46
+§ 125. 1 Beiträge werden in erster Linie Grundeigentümern aus- Kreis
+gerichtet, welche den Betrieb, dessen Fortbestand gesichert erscheint, der Beitragsberechtigten
+unmittelbar selbst bewirtschaften.
+2 Pächter erhalten Beiträge, wenn ein selbstständiges und dauerndes Baurecht von mindestens 30 Jahren begründet wird und für den
+übrigen Betrieb ein landwirtschaftlicher Pachtvertrag von gleicher
+Dauer abgeschlossen wird.45
+
+1. 7. 14 - 85
 
 29
 
@@ -1274,91 +1256,35 @@ bauten einen Rahmenkredit.
 
 Landwirtschaftsgesetz (LG)
 
-2 Der Kanton38 gewährt aus dem Rahmenkredit gemäss Abs. 1 an
-die Erstellung, den Kauf und die Verbesserung landwirtschaftlicher
-Hochbauten Subventionen von 10%–40% der beitragsberechtigten
-Ausgaben. Im Berggebiet und in der voralpinen Hügelzone sowie bei
-gemeinschaftlicher Erstellung von Wirtschaftsgebäuden kann der Beitragssatz bis 45% erhöht werden.
-3 Die Verlegung von Dorfbetrieben wird durch Subventionen aus
-dem Rahmenkredit gemäss Abs. 1 unterstützt, sofern sie sich aus betrieblichen Gründen oder zur Entflechtung aufdrängt. Sind sowohl die
-Verlegung als auch der Verbleib am bisherigen Standort zweckmässig,
-ergeben sich aber aus dem Verbleib für den Eigentümer unbillige
-vermögensmässige Nachteile, so kann die ordentliche Subvention im
-einzelnen Fall bis auf 70% der beitragsberechtigten Ausgaben erhöht
-werden.
-4 An den Bau oder die Sanierung von Hofdüngerlagern gewährt
-der Kanton38 aus dem Rahmenkredit gemäss Abs. 1 Subventionen bis
-zu 40% der beitragsberechtigten Ausgaben. Zu den beitragsberechtigten Ausgaben zählen auch die planerischen und baulichen Aufwendungen zur Nutzung und Speicherung des Biogases aus den Hofdüngerlagern.
-5 Die Subvention gemäss Abs. 4 richtet sich nach der Höhe des
-Reinvermögens der gesuchstellenden Person und ihres Ehegatten oder
-ihrer eingetragenen Partnerin oder ihres eingetragenen Partners.36
-Hält der Betrieb mehr als 2,5 Grossvieheinheiten pro Hektare vorhandener Ausbringfläche oder reicht diese für die gefahrlose Verwertung
-des anfallenden Hofdüngers aus andern Gründen nicht aus, wird keine
-Subvention gewährt. Die Subventionen werden gewährt, wenn das Hofdüngerlager bis zum 31. Dezember 1996 erstellt oder saniert wird.
-6 Der Staat vermittelt den Bundesbeitrag und überwacht Projektierung, Ausführung und Unterhalt des Werkes durch Sachverständige.
+3 Bei Massnahmen im Sinne von § 123 Abs. 1 lit. f sind diese Bestimmungen nicht anwendbar.
 
-Kreis
-der Beitragsberechtigten
+Siedlungskommission
 
-§ 125. 1 Beiträge werden in erster Linie Grundeigentümern ausgerichtet, welche den Betrieb, dessen Fortbestand gesichert erscheint,
-unmittelbar selbst bewirtschaften.
-2 Verpächter erhalten für Siedlungen und für Wohn- und Ökonomiegebäude umfassende Gebäuderationalisierungen keine Beiträge. Für
-andere Hochbauten können ihnen Beiträge ausgerichtet werden, sofern
-die Bauten Teil eines langfristig an eine Familie verpachteten Vollerwerbsbetriebs sind und der Verpächter eine natürliche Person, ein
-Gemeinwesen oder eine gemeinnützige Institution ist.
-
-30
-
-Landwirtschaftsgesetz (LG)
-
-910.1
-
-3 Juristische Personen, deren Landwirtschaftsbetrieb nicht verpachtet ist, erhalten nur Beiträge, wenn die Führung des Betriebs einem in
-gemeinnütziger Absicht verfolgten Zweck dienlich ist oder wenn der
-Inhaber selber dauernd im Betrieb mitarbeitet.
-4 Bei Massnahmen im Sinne von § 123 Abs. 1 lit. f sind diese Bestimmungen nicht anwendbar.
-
-§ 126. 1 Zur Beratung auf dem Gebiet des landwirtschaftlichen SiedlungsHochbaus und zur Begutachtung grösserer Projekte wird eine Kom- kommission
-mission von Fachleuten bestellt.
-2 Der Regierungsrat wählt die Kommission auf eine Amtsdauer von
-vier Jahren.
+§ 126.45 Zur Beratung auf dem Gebiet des landwirtschaftlichen
+Hochbaus und zur Begutachtung grösserer Projekte wählt der Regierungsrat eine Kommission von Fachleuten.
 
 F. Weitere Massnahmen
-§ 127. 1 Die freiwillige Güterzusammenlegung gemäss eidgenös- Freiwillige
-sischem Landwirtschaftsgesetz17 wird durch vertraglich zusammen- Güterzusammengeschlossene Grundeigentümer durchgeführt.
-legung
-2 Für das Verfahren und die Durchführung gelten die §§ 67, 68 und
-120 sowie die Bestimmungen über die Güterzusammenlegung sinngemäss.
-3 Der Eigentumsübergang gemäss Neuzuteilungsplan erfolgt durch
-Eintrag im Grundbuch aufgrund eines Mutationsplans und eines öffentlich beurkundeten Vertrags.
-4 Bewirkt die Zusammenlegung innerhalb eines als Ganzes nicht
-zusammenlegungsbedürftigen Gebiets eine zweckmässige Arrondierung
-oder ist sie aus andern Gründen besonders erwünscht, so übernimmt
-der Staat die Kosten der technischen Vorarbeiten samt Projektierung.
-Der Kanton38 gewährt aus dem Rahmenkredit gemäss § 97 Abs. 1 eine
-Subvention von höchstens 45% der übrigen beitragsberechtigten Ausgaben. Dabei gelten die gleichen Eigentumsbeschränkungen wie bei
-einer ordentlichen Güterzusammenlegung.26
-§ 128. Schafft der Bund Vorschriften über die Pachtarrondierung Pachtland- oder forstwirtschaftlichen Bodens, kann der Regierungsrat dazu arrondierung
+§ 127.46
+Pachtarrondierung
+
+§ 128. Schafft der Bund Vorschriften über die Pachtarrondierung
+land- oder forstwirtschaftlichen Bodens, kann der Regierungsrat dazu
 in Anlehnung an die Bestimmungen über die Güterzusammenlegung
 die erforderlichen Vorschriften erlassen.
-§ 129. 1 In Gemeinden, in denen keine umfassende Organisation Unterhaltsfür den Unterhalt der vorhandenen Verbesserungsanlagen besteht, genossenim
-kann, soweit zweckmässig, eine Genossenschaft als Unterhaltsträgerin schaften
-nicht zusammengebildet werden.
-legungsbedürftigen Gebiet
-1. 1. 12 - 75
 
-31
+Unterhaltsgenossenschaften im
+nicht zusammenlegungsbedürftigen Gebiet
 
-910.1
-
-Landwirtschaftsgesetz (LG)
-
+§ 129. 1 In Gemeinden, in denen keine umfassende Organisation
+für den Unterhalt der vorhandenen Verbesserungsanlagen besteht,
+kann, soweit zweckmässig, eine Genossenschaft als Unterhaltsträgerin
+gebildet werden.
 2 Gründung und Organisation richten sich nach den §§ 49–75, 80–
 83 und 104–107.
 3 Die Anlagen werden Eigentum der Genossenschaft; die Eigentumsübertragung erfolgt aufgrund des Gründungsbeschlusses.
 4 Im umfassenden Beizugsgebiet bestehende Genossenschaften
 lösen sich auf.
-5 Der Staat fördert die Bildung solcher Unterhaltsgenossenschaften durch Übernahme aller technischen Arbeiten bis zur Genossenschaftsgründung. Die Gemeinden sind zur Mithilfe verpflichtet.
+5 Der Kanton45 fördert die Bildung solcher Unterhaltsgenossenschaften durch Übernahme aller technischen Arbeiten bis zur Genossenschaftsgründung. Die Gemeinden sind zur Mithilfe verpflichtet.
 6 Bei späterer Übernahme des Unterhalts durch die Gemeinde gelten die §§ 100–105 sinngemäss.
 
 Erneuerung und
@@ -1375,29 +1301,27 @@ Reblagen
 
 § 131. 1 Wird der Rebbau auf einzelnen Grundstücken einer
 geschlossenen Reblage aufgegeben, können ein oder mehrere Eigentümer der Rebgrundstücke zur Wiederherstellung der Geschlossenheit eine neue Zusammenlegung verlangen.
+
+30
+
+Landwirtschaftsgesetz (LG)
+
+910.1
+
 2 Die Zusammenlegung wird durchgeführt, wenn auf einem erheblichen Teil des bisherigen Rebgebiets weiterhin Reben angebaut werden und die Eigentümer dieser Grundstücke gemäss § 52 die Durchführung beschliessen.
 3 Die nicht mehr mit Reben bepflanzten Grundstücke sind in die
 Zusammenlegung einzubeziehen, soweit es die Wiederherstellung der
 Geschlossenheit oder die Erstellung baulicher Anlagen erfordert.
 4 Für das Verfahren gelten im Übrigen die §§ 45–107 sinngemäss.
 
-Andere
-Massnahmen
-
-§ 132. 1 Ausser den in den §§ 76–126 genannten Verbesserungsmassnahmen kann der Staat weitere Massnahmen unterstützen, die den
-Zweck verfolgen, die landwirtschaftliche Ertragsfähigkeit des Bodens
-zu erhalten, zu steigern oder wiederherzustellen, seine Bewirtschaftung zu erleichtern und ihn vor Verwüstung durch Naturereignisse zu
-schützen.
-2 Der Kanton38 gewährt aus dem Rahmenkredit gemäss § 97 Abs. 1
-Subventionen bis höchstens 40% der beitragsberechtigten Ausgaben.26
+§ 132.45 1 Neben der Erstellung und Verbesserung von Wegen, Andere
+Entwässerungen und Bewässerungen kann der Kanton weitere Mass- Massnahmen
+nahmen unterstützen, die den Zweck verfolgen, die landwirtschaftliche
+Ertragsfähigkeit des Bodens zu erhalten, zu steigern, wiederherzustellen oder ihn vor Verwüstung durch Naturereignisse zu schützen. Ausgenommen sind Massnahmen im Bereich der landwirtschaftlichen
+Hochbauten.
+2 Der Kanton kann an die Kosten der Massnahmen Subventionen
+bis höchstens 40% der beitragsberechtigten Ausgaben ausrichten.
 3 Für die Vorarbeiten und die Durchführung der Massnahmen gelten die §§ 45–122 sinngemäss.
-
-32
-
-Landwirtschaftsgesetz (LG)
-
-910.1
-
 § 132 a.22 1 Für die Erhaltung von Magerwiesen (Mähwiesen) und Beiträge aus
 Hecken, welche nicht von überkommunalen Inventaren nach § 209 des dem Natur- und
 Planungs- und Baugesetzes erfasst sind, werden dem Bewirtschafter auf Heimatschutzfonds
@@ -1410,26 +1334,106 @@ die Voraussetzungen, Bedingungen und Auflagen sowie das Verfahren
 werden durch Verordnung festgelegt.
 3 Widerspricht die Bewirtschaftung den eingegangenen Verpflichtungen, sind die Beiträge nebst einem Zins von 5% seit der Auszahlung zurückzuzahlen.
 
-G. Zusätzliche Massnahmen im Berggebiet und in der voralpinen
-Hügelzone23
-§ 133. 1 Der Umfang des Berggebiets und der voralpinen Hügel- Berggebiet
-zone wird durch den eidgenössischen Viehwirtschaftskataster bestimmt.23 und voralpine
-Hügelzone;
-2 Der Regierungsrat wählt auf eine Amtsdauer von vier Jahren eine
-BergKommission für die Zürcher Berglandwirtschaft, in der die Gemein- kommission23
-den des Berggebiets angemessen vertreten sind.
-3 Die Bergkommission berät den Regierungsrat bei den Massnahmen im Berggebiet. Sie stellt bei baulichen Massnahmen kleineren
-Umfangs gemäss § 137 Antrag über die Durchführung und den Staatsbeitrag.23
-§ 134.26 Der Kanton38 kann zusätzlich zu den ordentlichen Staats- Zusätzliche
-oder Bundesbeiträgen an Massnahmen zur Verbesserung landwirt- Subventionen
-schaftlicher Betriebe im Berggebiet und der voralpinen Hügelzone aus a. Grundsatz
-den Rahmenkrediten des Kantonsrates Subventionen gewähren. Die
-Zusatzsubventionen an die Erstellung und Verbesserung von Hochbauten, einschliesslich der Sanierung von Wohngebäuden, werden aus
-dem Rahmenkredit gemäss § 124 Abs. 1, jene an Entwässerungen und
-Flur-, Genossenschafts- und Holzabfuhrwegen aus dem Rahmenkredit
-gemäss § 97 Abs. 1 gewährt. Die Beiträge von Bund und Kanton dürfen die volle Höhe der beitragsberechtigten Ausgaben nicht übersteigen.
+G. Zusätzliche Massnahmen im Berggebiet und in der Hügelzone45
+§ 133.45 1 Der Umfang des Berggebiets und der Hügelzone wird Berggebiet
+und Hügelzone;
+durch den eidgenössischen Produktionskataster bestimmt.
 
-1. 1. 12 - 75
+Bergkommission
+
+1. 7. 14 - 85
+
+31
+
+910.1
+
+Landwirtschaftsgesetz (LG)
+
+2 Zur Beratung betreffend Massnahmen im Berggebiet wählt der
+Regierungsrat eine Kommission. Die Gemeinden des Berggebiets sind
+in der Kommission angemessen vertreten.
+
+Zusätzliche
+Subventionen
+a. Grundsatz
+
+§ 134.45 Der Kanton kann die ordentlichen Subventionen an Massnahmen zur Verbesserung landwirtschaftlicher Betriebe im Berggebiet
+und der Hügelzone erhöhen.
+
+b. Voraussetzungen
+
+§ 135.45 Eine zusätzliche Subvention wird ausgerichtet, wenn:
+a. die Verbesserung im Interesse der Erhaltung der Landwirtschaft
+im Berggebiet und in der Hügelzone geboten ist,
+b. der Fortbestand des bäuerlichen Betriebs gesichert erscheint und
+c. für die Kostendeckung trotz Ausschöpfung aller bestehenden Finanzierungsmöglichkeiten eine Finanzierungslücke verbleibt.
+
+c. Bemessung
+
+§ 136.45 1 Die zusätzliche Subvention bemisst sich nach der Finanzierungslücke, die trotz zumutbaren Eigenleistungen nach der betriebswirtschaftlich gerechtfertigten Aufnahme fremder Gelder und
+der Gewährung der ordentlichen Beiträge verbleibt.
+2 In der Hügelzone dürfen die Beiträge von Bund und Kanton
+zusammen 75% der beitragsberechtigten Ausgaben nicht übersteigen.
+§ 137.46
+
+Räumlich
+beschränkte
+Landumlegung
+a. Voraussetzung
+
+§ 138.45 Ist für die wirtschaftliche Bewerbung eines oder mehrerer
+Betriebe im Berggebiet oder in der Hügelzone ein höherer Arrondierungsgrad erforderlich, kann eine räumlich beschränkte Landumlegung
+durchgeführt werden. Der Kanton übernimmt die Kosten.
+
+b. Einleitung des
+Verfahrens
+
+§ 139. 1 Die Einleitung des Verfahrens kann erfolgen45
+a. aufgrund eines Durchführungsbeschlusses der beteiligten Grundeigentümer gemäss § 52,
+b. auf Anordnung des Regierungsrates.
+2 Die Anordnung setzt voraus, dass die Umlegung durch mindestens einen Grundeigentümer und den Gemeinderat befürwortet wird
+oder dass sie sich im Zusammenhang mit der Unterstützung eines
+Betriebs durch Zusatzbeiträge aufdrängt.
+3 In zusammenlegungsbedürftigen Gebieten setzt die Anordnung
+überdies voraus, dass sich die Umlegung nicht nachteilig auf die künftige Zusammenlegung des angrenzenden Gebiets auswirkt.
+
+c. Durchführung
+
+§ 140. 1 Für die Durchführung der Umlegung gelten die Bestimmungen über die Güterzusammenlegung sinngemäss.
+
+32
+
+Landwirtschaftsgesetz (LG)
+
+910.1
+
+2 Wird die Umlegung angeordnet, führt sie die zuständige Direktion wie der Vorstand einer Zusammenlegungsgenossenschaft durch.
+3 In den übrigen Fällen können die Beteiligten die zuständige Direktion mit der Leitung beauftragen.
+
+H. Erhaltung der Werke
+§ 141. Grundstücke sowie Hochbauten und andere bauliche An- Zwecklagen samt zugehörigem Betriebsareal, die mit öffentlichen Mitteln entfremdungsverbessert oder erstellt worden sind, dürfen bis zum Ablauf von 30 Jah- verbot
+ren seit der Schlusszahlung dem Zweck, für den die Beiträge geleistet
+worden sind, nicht entfremdet werden.
+§ 142. 1 Grundstücke, die für den Rebbau mit öffentlichen Mit- Rebteln zusammengelegt worden sind, müssen bis zum Ablauf von 30 Jah- verpflichtung
+ren seit der Schlusszahlung mit Reben bewirtschaftet werden. Während weitern zehn Jahren sind auf ihnen Bauten und andere Anlagen
+samt nicht dem Rebbau dienende Bepflanzungen unzulässig, wenn sie
+die Wiederherstellung einer mit der Zusammenlegung geschaffenen
+geschlossenen Reblage erschweren können.
+2 Der Eigentümer, welcher der Rebverpflichtung nicht selber nachkommen kann, ist zur rebbaulichen Verpachtung des Grundstücks verpflichtet.
+3 Ist die Erneuerung oder die Neupflanzung von Reben mit Beiträgen unterstützt worden, unterliegen diese Rebgrundstücke der Rebverpflichtung gemäss vorstehenden Bestimmungen bis zum Ablauf
+von insgesamt 20 Jahren seit der Schlusszahlung.
+§ 143. Der mit öffentlichen Mitteln verbesserte Boden ist dauernd Bewirtschaftungspflicht
+richtig zu bewirtschaften.
+§ 144. 1 Grundstücke, die mit öffentlichen Mitteln zusammen oder Teilungsumgelegt worden sind oder die zum Betriebsareal einer mit öffent- beschränkung
+lichen Mitteln erstellten oder verbesserten Hochbaute gehören, dürfen
+grundsätzlich nicht geteilt werden.
+2 Betrifft die Beschränkung das Areal einer mit öffentlichen Mitteln erstellten oder verbesserten Hochbaute, gilt sie bis zum Ablauf
+von 30 Jahren seit der Schlusszahlung.
+§ 145. 1 Die mit Hilfe öffentlicher Mittel erstellten oder verbes- Unterhaltsserten Anlagen sind dauernd sachgemäss zu unterhalten und im Falle pflicht für
+Bodenverbesseder Zerstörung wieder herzustellen.
+rungsanlagen
+
+1. 7. 14 - 85
 
 33
 
@@ -1437,120 +1441,6 @@ gemäss § 97 Abs. 1 gewährt. Die Beiträge von Bund und Kanton dürfen die vol
 
 Landwirtschaftsgesetz (LG)
 
-b. Voraussetzungen
-
-§ 135. 1 Ein Zusatzbeitrag wird ausgerichtet, wenn
-a.23 die Verbesserung im Interesse der Erhaltung der Landwirtschaft
-im Berggebiet und in der voralpinen Hügelzone geboten ist,
-b. der Fortbestand des bäuerlichen Betriebs gesichert erscheint,
-c. für die Kostendeckung trotz Ausschöpfung aller bestehenden
-Finanzierungsmöglichkeiten eine Finanzierungslücke verbleibt
-und
-d.36 die Bewirtschaftung unmittelbar durch den Eigentümer selbst
-oder pachtweise unmittelbar durch einen Nachkommen, dessen
-Ehegatten, dessen eingetragene Partnerin oder dessen eingetragenen Partner erfolgt.
-2 Bei anderweitiger Verpachtung kann ein Zusatzbeitrag nur ausgerichtet werden, wenn der Eigentümer den Betrieb früher selbst
-bewirtschaftet und hernach aus zwingenden Gründen verpachtet hat
-und wenn auf einen zu bestimmenden Zeitpunkt die Selbstbewirtschaftung erneut in Aussicht steht.
-3 Der Kanton38 kann die Leistung eines Zusatzbeitrags mit Bedingungen und Auflagen verknüpfen. Diese sollen insbesondere eine rationelle, den Gegebenheiten des Betriebs entsprechende Bewirtschaftung und Verwertung der Erzeugnisse gewährleisten oder anderswie
-den wohlverstandenen Interessen des Beitragsempfängers und seiner
-engern Bergregion dienen.
-4 Für die Sanierung von landwirtschaftlichen Hochbauten ist der
-land- und hauswirtschaftliche Beratungsdienst beizuziehen.
-
-c. Bemessung
-
-§ 136. 1 Der Zusatzbeitrag bemisst sich nach der Finanzierungslücke, welche trotz zumutbarem Einsatz eigener Mittel nach der
-betriebswirtschaftlich gerechtfertigten Aufnahme fremder Gelder und
-der Gewährung der ordentlichen Beiträge verbleibt.
-2 Zu den eigenen Mitteln zählen neben Anwartschaften alle Eigenleistungen in Form von Baustoffen und Arbeit, die der Gesuchsteller
-selber erbringen kann.
-3 In der voralpinen Hügelzone dürfen die Beiträge von Bund und
-Kanton zusammen 75% der beitragsberechtigten Aufwendungen nicht
-übersteigen; in begründeten Fällen können höhere Beiträge geleistet
-werden.21
-
-Verbesserungsmassnahmen
-kleineren
-Umfangs
-
-§ 137. 1 Bauliche Massnahmen kleineren Umfangs, die den sachlichen Voraussetzungen für die Gewährung eines ordentlichen Beitrags nicht entsprechen und dennoch eine zweckmässige Verbesserung
-eines Betriebs im Berggebiet oder in der voralpinen Hügelzone bewirken, können durch einen ausserordentlichen Beitrag unterstützt werden, der wie ein Zusatzbeitrag bemessen wird.23
-34
-
-Landwirtschaftsgesetz (LG)
-
-910.1
-
-2 Für die Beitragsvoraussetzungen gelten § 135 Abs. 1 lit. a, b und d
-sowie Abs. 2 sinngemäss.
-3 Nach Leistung des Beitrags werden dem gleichen Empfänger
-während mindestens zehn Jahren keine weitern Staatsbeiträge an landwirtschaftliche Hochbauten mehr ausgerichtet.
-
-§ 138.23 Ist für die wirtschaftliche Bewerbung eines oder mehre- Räumlich
-rer Betriebe im Berggebiet oder in der voralpinen Hügelzone ein höhe- beschränkte
-rer Arrondierungsgrad erforderlich, kann eine räumlich beschränkte Landumlegung
-VorausLandumlegung durchgeführt werden. Der Staat übernimmt die Kos- a.
-setzung
-ten.
-§ 139. 1 Die Einleitung des Verfahrens kann erfolgen
-b. Einleitung des
-Verfahrens
-a. wie bei einer freiwilligen Güterzusammenlegung,
-b. aufgrund eines Durchführungsbeschlusses der beteiligten Grundeigentümer gemäss § 52,
-c. auf Anordnung des Regierungsrates.
-2 Die Anordnung setzt voraus, dass die Umlegung durch mindestens einen Grundeigentümer und den Gemeinderat befürwortet wird
-oder dass sie sich im Zusammenhang mit der Unterstützung eines
-Betriebs durch Zusatzbeiträge aufdrängt.
-3 In zusammenlegungsbedürftigen Gebieten setzt die Anordnung
-überdies voraus, dass sich die Umlegung nicht nachteilig auf die künftige Zusammenlegung des angrenzenden Gebiets auswirkt.
-§ 140. 1 Für die Durchführung der Umlegung gelten die Bestim- c. Durchführung
-mungen über die Güterzusammenlegung sinngemäss.
-2 Wird die Umlegung angeordnet, führt sie die zuständige Direktion wie der Vorstand einer Zusammenlegungsgenossenschaft durch.
-3 In den übrigen Fällen können die Beteiligten die zuständige Direktion mit der Leitung beauftragen.
-
-H. Erhaltung der Werke
-1. Allgemeine öffentlich-rechtliche Eigentumsbeschränkungen
-§ 141. Grundstücke sowie Hochbauten und andere bauliche An- Zwecklagen samt zugehörigem Betriebsareal, die mit öffentlichen Mitteln entfremdungsverbessert oder erstellt worden sind, dürfen bis zum Ablauf von 30 Jah- verbot
-ren seit der Schlusszahlung dem Zweck, für den die Beiträge geleistet
-worden sind, nicht entfremdet werden.
-
-1. 1. 12 - 75
-
-35
-
-910.1
-
-Landwirtschaftsgesetz (LG)
-
-Rebverpflichtung
-
-§ 142. 1 Grundstücke, die für den Rebbau mit öffentlichen Mitteln zusammengelegt worden sind, müssen bis zum Ablauf von 30 Jahren seit der Schlusszahlung mit Reben bewirtschaftet werden. Während weitern zehn Jahren sind auf ihnen Bauten und andere Anlagen
-samt nicht dem Rebbau dienende Bepflanzungen unzulässig, wenn sie
-die Wiederherstellung einer mit der Zusammenlegung geschaffenen
-geschlossenen Reblage erschweren können.
-2 Der Eigentümer, welcher der Rebverpflichtung nicht selber nachkommen kann, ist zur rebbaulichen Verpachtung des Grundstücks verpflichtet.
-3 Ist die Erneuerung oder die Neupflanzung von Reben mit Beiträgen unterstützt worden, unterliegen diese Rebgrundstücke der Rebverpflichtung gemäss vorstehenden Bestimmungen bis zum Ablauf
-von insgesamt 20 Jahren seit der Schlusszahlung.
-
-Bewirtschaftungspflicht
-
-§ 143. Der mit öffentlichen Mitteln verbesserte Boden ist dauernd
-richtig zu bewirtschaften.
-
-Teilungsbeschränkung
-
-§ 144. 1 Grundstücke, die mit öffentlichen Mitteln zusammen oder
-umgelegt worden sind oder die zum Betriebsareal einer mit öffentlichen Mitteln erstellten oder verbesserten Hochbaute gehören, dürfen
-grundsätzlich nicht geteilt werden.
-2 Betrifft die Beschränkung das Areal einer mit öffentlichen Mitteln erstellten oder verbesserten Hochbaute, gilt sie bis zum Ablauf
-von 30 Jahren seit der Schlusszahlung.
-
-Unterhaltspflicht für
-Bodenverbesserungsanlagen
-
-§ 145. 1 Die mit Hilfe öffentlicher Mittel erstellten oder verbesserten Anlagen sind dauernd sachgemäss zu unterhalten und im Falle
-der Zerstörung wieder herzustellen.
 2 Notwendige Unterhaltsarbeiten können auf Kosten des Pflichtigen vorgenommen werden.
 
 Unterhalts- und
@@ -1571,80 +1461,27 @@ Mitteln erstellten oder verbesserten Hochbaute gehören, dürfen bis
 zum Ablauf von 30 Jahren seit der Schlusszahlung grundsätzlich nicht
 veräussert werden.
 
-36
+Erhaltung
+der Selbstbewirtschaftung
 
-Landwirtschaftsgesetz (LG)
-
-910.1
-
-§ 148. 1 Sind mit öffentlichen Mitteln Wohn- und Ökonomie- Erhaltung
-gebäude erstellt oder verbessert worden, muss der gesamte Betrieb bis der Selbstzum Ablauf von 30 Jahren seit der Schlusszahlung von einem Landwirt bewirtschaftung
+§ 148. 1 Sind mit öffentlichen Mitteln Wohn- und Ökonomiegebäude erstellt oder verbessert worden, muss der gesamte Betrieb bis
+zum Ablauf von 30 Jahren seit der Schlusszahlung von einem Landwirt
 unmittelbar selbst bewirtschaftet werden. Die Veräusserung an einen
 Selbstbewirtschafter bedarf einer Bewilligung, die unter den vorstehenden Voraussetzungen ohne weiteres zu erteilen ist.
 2 Die Veräusserung an einen Nichtselbstbewirtschafter sowie die
 gesamthafte oder teilweise Verpachtung sind nur mit Ausnahmebewilligung zulässig.
-§ 149. 1 Wird eine mit öffentlichen Mitteln erstellte oder verbes- Rückserte Hochbaute oder werden Teile des zugehörigen Betriebsareals erstattungsbei
-innert 30 Jahren seit der Schlusszahlung gewinnbringend veräussert pflicht
-gewinnoder anderweitig verwertet, ist der Staatsbeitrag ganz oder teilweise bringender
+
+Rückerstattungspflicht bei
+gewinnbringender
 Verwertung
+
+§ 149. 1 Wird eine mit öffentlichen Mitteln erstellte oder verbesserte Hochbaute oder werden Teile des zugehörigen Betriebsareals
+innert 30 Jahren seit der Schlusszahlung gewinnbringend veräussert
+oder anderweitig verwertet, ist der Staatsbeitrag ganz oder teilweise
 zurückzuerstatten.
 2 Diese Rückerstattungspflicht besteht unabhängig von den übrigen Beschränkungen.
+§§ 150–153.46
 
-2. Zusätzliche Eigentumsbeschränkungen bei der Leistung von
-Zusatzbeiträgen im Berggebiet und in der voralpinen Hügelzone23
-§ 150.23 Wird im Berggebiet oder in der voralpinen Hügelzone Anwendungsein Werk mit einem Zusatzbeitrag unterstützt, finden neben den all- bereich
-gemeinen Eigentumsbeschränkungen die §§ 151–153 Anwendung.
-§ 151. 1 Der verbesserte Betrieb muss bis zum Ablauf von 30 Jah- Selbstbewirtren seit der Schlusszahlung von einem dauernd auf dem Betrieb wohn- schaftungspflicht
-haften Landwirt unmittelbar selbst bewirtschaftet werden.
-2 Die Veräusserung darf nur an einen Landwirt erfolgen, der diese
-Voraussetzungen erfüllt; sie bedarf einer Bewilligung. Eine anderweitige Veräusserung ist ausgeschlossen.
-3 Der den Selbstkostenpreis übersteigende Teil des Verkaufserlöses
-ist zur Rückerstattung aller Beiträge sowie eines angemessenen Teils
-allfälliger Landumlegungskosten zu verwenden.
-4 Die Verpachtung bedarf einer Ausnahmebewilligung.
-§ 152. 1 Der Staat hat an den verbesserten Betrieben oder an Kaufsrecht
-Teilen davon bis zum Ablauf von 30 Jahren seit der Schlusszahlung ein des Staates
-Kaufsrecht zum Selbstkostenpreis. Das Kaufsrecht kann ausgeübt werden, wenn der jeweilige Eigentümer trotz schriftlicher Mahnung und
-entsprechender Androhung die an die Beitragsleistung geknüpften
-Beschränkungen, Bedingungen oder Auflagen innert Frist nicht erfüllt.
-
-1. 1. 12 - 75
-
-37
-
-910.1
-
-Landwirtschaftsgesetz (LG)
-
-2 Der Eigentümer ist während der gleichen Frist berechtigt, den
-Betrieb dem Staat zum Selbstkostenpreis heimzuschlagen, sofern er
-keinen geeigneten selbstbewirtschaftenden Landwirt als Käufer findet.
-3 Der Staat ist gehalten, den übernommenen Betrieb zu kostendeckendem Preis wieder an einen selbstbewirtschaftenden Landwirt
-zu veräussern.
-4 Die Direktion beschliesst über die Ausübung des Kaufsrechts und
-über die Höhe des Selbstkostenpreises.40
-5 Der Staat kann die Gemeinde im Kaufs- oder Heimschlagsfall in
-seine Rechte eintreten lassen.
-6 Tritt ein Kaufsfall ein und verzichten Staat und Gemeinde auf die
-Ausübung ihres Rechts, entscheidet die Direktion über die Rückerstattung der Staatsbeiträge, Zusatzbeiträge und allfälliger Landumlegungskosten.38
-
-Bemessung
-des Selbstkostenpreises
-
-§ 153. 1 Der bei der freihändigen Veräusserung sowie bei der Ausübung des Kaufs- oder Heimschlagsrechts massgebliche Selbstkostenpreis bemisst sich nach dem im Grundbuch anzumerkenden Schätzungswert des Betriebs vor der Sanierung,
-zuzüglich der Kosten der Sanierung und aller spätern betriebsverbessernden Massnahmen, welche vom Staat unter Festlegung des
-entsprechenden Betrags als anrechenbar erklärt worden sind,
-abzüglich der Zusatzbeiträge sowie der ordentlichen Staats- und
-Bundesbeiträge.
-2 Schmälert eine an die Beitragsleistung geknüpfte besondere Bedingung das für die Sanierung verfügbare Vermögen, ist die Einbusse zum
-Selbstkostenpreis hinzuzurechnen.
-3 Eine seit der Sanierung eingetretene allgemeine Erhöhung der
-Schätzungswerte und Ausnahmeverhältnisse sind angemessen zu berücksichtigen.
-4 Die nicht abgelösten Schulden gegenüber dem Staat oder, soweit
-grundpfandgesichert, gegenüber Dritten sowie allfällige Wohnrechte
-und dergleichen sind auf den Preis anzurechnen.
-
-3. Gemeinsame Bestimmungen
 Befreiung
 
 § 154.26 1 Die im Einzelfall geltenden öffentlich-rechtlichen Eigentumsbeschränkungen, der Zeitpunkt ihrer Wirksamkeit und die davon
@@ -1652,7 +1489,7 @@ betroffenen Grundstücke werden bei der Zusicherung der Subvention
 festgesetzt. Dabei ist auf Beschränkungen zu verzichten, die angesichts
 der Beitragshöhe unverhältnismässig erscheinen.
 
-38
+34
 
 Landwirtschaftsgesetz (LG)
 
@@ -1668,35 +1505,14 @@ Anmerkung;
 2 Auf die Anmerkung kann verzichtet werden, wenn eine Unter- Übertragung
 haltsorganisation mit Zustimmung der zuständigen Direktion die Haftung für die Einhaltung der Beschränkungen übernimmt.
 3 Wird für ein belastetes Grundstück ersatzweise ein anderes erworben, kann die Übertragung der Beschränkung bewilligt werden.
-§ 156. 1 . . .24
-Rück2 Neben dem Rückerstattungsbetrag sind bei Zweckentfremdung erstattungspflicht26
-auch der verursachte Schaden, bei Verletzung der Rebverpflichtung
-auch die Kosten für die Wiederherstellung der Geschlossenheit der
-Reblage vom Verursacher zu tragen.
-3 Bei landwirtschaftlichen Hochbauten können die unentgeltlich
-erfolgten staatlichen Leistungen zum Rückerstattungsbetrag hinzugerechnet werden; zurückzuerstattende Staatsbeiträge sind längstens
-ab der Schlusszahlung der Beiträge zu verzinsen.
-4 . . .24
-§ 157. 1 Die Rückforderung muss spätestens ein Jahr nach Ablauf Fristen; Rückder Beschränkung geltend gemacht werden; sie verjährt fünf Jahre, erstattung von
-nachdem die Tatsachen, welche die Rückerstattungspflicht begründen, Gemeindeund Bundesder zuständigen Direktion bekannt geworden sind.
+§ 156.46
+§ 157.45 1 Hat eine Gemeinde unter den gleichen Bedingungen Rückerstattung
+wie der Kanton45 einen Beitrag geleistet, wird mit dem Kantons-45 auch von Gemeindeund Bundesder Gemeindebeitrag zurückgefordert.
 beiträgen
-2 Die Schadenersatzpflicht aus Zweckentfremdung verjährt nach
-zehn Jahren; sie wird durch die Direktion38 festgestellt und bemessen.
-3 Hat eine Gemeinde unter den gleichen Bedingungen wie der
-Staat einen Beitrag geleistet, wird mit dem Staats- auch der Gemeindebeitrag zurückgefordert.
-4 Die Rückerstattung von Bundesbeiträgen richtet sich nach Bundesrecht; die Rückforderung obliegt vorbehältlich besonderer Anordnungen des Bundes der zuständigen Direktion.
+2 Die Rückerstattung von Bundesbeiträgen richtet sich nach Bundesrecht; die Rückforderung obliegt vorbehältlich besonderer Anordnungen des Bundes der zuständigen Direktion.
 § 158. 1 Die zuständige Direktion handhabt die Eigentumsbe- Vollzug
 schränkungen und überwacht deren Einhaltung.
 2 Die Gemeinden sind zur Mithilfe verpflichtet.
-
-1. 1. 12 - 75
-
-39
-
-910.1
-
-Landwirtschaftsgesetz (LG)
-
 3 Das Grundbuchamt kann zur Auskunftserteilung über einzelne
 Grundbuchgeschäfte verpflichtet werden, soweit dies für die Geltendmachung allfälliger Rückerstattungsansprüche notwendig ist.
 4 Es gibt der zuständigen Direktion Kenntnis von jeder Veräusserung und, soweit möglich, von jeder anderweitigen Verwertung eines
@@ -1704,10 +1520,16 @@ Grundstücks, welches mit der Rückerstattungspflicht gemäss § 149
 belastet ist.
 
 Vierter Abschnitt: Pflanzenschutz, Elementarschäden
-Grundsatz
+§ 159. Der Kanton45 fördert Massnahmen gegen Schäden, welche Grundsatz
+die landwirtschaftliche Produktion bedrohen.
 
-§ 159. Der Staat fördert Massnahmen gegen Schäden, welche die
-landwirtschaftliche Produktion bedrohen.
+1. 7. 14 - 85
+
+35
+
+910.1
+
+Landwirtschaftsgesetz (LG)
 
 Schutz
 des Bodens
@@ -1718,7 +1540,7 @@ gefährdet ist.
 Zentralstelle für
 Pflanzenschutz
 
-§ 161. 1 Der Staat unterhält eine Zentralstelle für Pflanzenschutz.
+§ 161. 1 Der Kanton45 unterhält eine Zentralstelle für Pflanzenschutz.
 2 Diese erfüllt insbesondere die Aufgaben eines kantonalen Pflanzenschutzdienstes im Sinne der Vorschriften des Bundes.
 3 Die Zentralstelle fördert die Entwicklung, Verbreitung und Anwendung von Erkenntnissen des integrierten und umweltfreundlichen
 Pflanzenschutzes.
@@ -1740,24 +1562,26 @@ eingetreten oder zu erwarten ist,
 b. der drohende Schaden volkswirtschaftlich von Bedeutung ist und
 c. mit freiwilligen Massnahmen keine wirksame oder wirtschaftliche
 Bekämpfung möglich ist.
-
-40
-
-Landwirtschaftsgesetz (LG)
-
-910.1
-
 2 Der Regierungsrat kann unabhängig von diesen Voraussetzungen
 Bekämpfungsmassnahmen obligatorisch erklären, wenn damit die
 spätere grossflächige chemische Bekämpfung vermieden oder eingeschränkt werden kann.
 
-§ 163. 1 Der Regierungsrat ordnet den Vollzug. Er kann die b. Durchführung
+b. Durchführung
+
+§ 163. 1 Der Regierungsrat ordnet den Vollzug. Er kann die
 Durchführung einzelner Bekämpfungsmassnahmen und Kontrollen
 den Gemeinden übertragen oder sie verpflichten, die von den Grundeigentümern oder Pächtern innert Frist nicht vorgenommenen Bekämpfungshandlungen ohne weiteres auf Kosten der Pflichtigen vorzunehmen oder vornehmen zu lassen.
 2 Bei der Abgrenzung der Bekämpfungsgebiete, bei der Bestimmung
 der Bekämpfungsmassnahmen und bei ihrer Durchführung ist auf allfällige Nebenwirkungen, die Wahrung des biologischen Gleichgewichts
 und die Interessen der Grundeigentümer angemessen Rücksicht zu
 nehmen.
+
+36
+
+Landwirtschaftsgesetz (LG)
+
+910.1
+
 3 Einzelne Flächen und Objekte können aus besondern Gründen,
 wie im Interesse der Bienenzucht, der Fischerei, des Natur- und Vogelschutzes oder zu Forschungszwecken, von der vorgesehenen Bekämpfung ausgenommen werden.
 4 Es können auch anbautechnische Massnahmen sowie biologische
@@ -1765,6 +1589,7 @@ und biotechnische Methoden vorgeschrieben werden.
 5 Weist ein Betroffener nach, dass er mit freiwilligen Massnahmen
 eine wirksame Bekämpfung erreicht, ist er aus dem Obligatorium zu
 entlassen.
+
 § 164. 1 Soweit zweckmässig kann die Bekämpfung gemeingefähr- Bekämpfungslicher Krankheiten, Schädlinge und Unkräuter durch bestehende oder massnahmen
 Genoszu gründende öffentlich-rechtliche Genossenschaften übernommen durch
 senschaften
@@ -1781,38 +1606,37 @@ Rekurs erhoben werden.
 3 Einsprachen, über welche keine Verständigung zustande kommt,
 werden vom Vorstand dem Bezirksrat überwiesen und von diesem wie
 ein Rekurs behandelt.
+4 Bezirksrat und Regierungsrat können Genossenschafts- und Vorstandsbeschlüsse wegen offensichtlicher Unzweckmässigkeit von Amtes wegen aufheben.
+5 Die Statuten können vorsehen, dass an die Stelle der Eigentümer
+verpachteter Grundstücke in der Genossenschaft die Pächter treten.
+§ 166. 1 Der Kanton45 kann an die Kosten obligatorisch erklärter KantonsBekämpfungsmassnahmen Subventionen bis zur vollen Höhe der bei- beiträge45
+a. Obligatoritragsberechtigten Ausgaben gewähren für26
+sche Massnaha. die Beschaffung von Pflanzenschutzgeräten und -einrichtungen,
+men; umweltb. die Verwendung von Bekämpfungsmitteln, die von den Forschungs- freundliche
+Verfahren
+anstalten empfohlen werden,
+c. die Aufwendungen der Gemeinden bei der Durchführung und
+Überwachung der Massnahmen; die Gemeinden können die Grundeigentümer oder Pächter mit den Restkosten belasten.
 
-1. 1. 12 - 75
+1. 7. 14 - 85
 
-41
+37
 
 910.1
 
 Landwirtschaftsgesetz (LG)
 
-4 Bezirksrat und Regierungsrat können Genossenschafts- und Vorstandsbeschlüsse wegen offensichtlicher Unzweckmässigkeit von Amtes wegen aufheben.
-5 Die Statuten können vorsehen, dass an die Stelle der Eigentümer
-verpachteter Grundstücke in der Genossenschaft die Pächter treten.
-
-Staatsbeiträge26
-a. Obligatorische Massnahmen; umweltfreundliche
-Verfahren
-
-§ 166. 1 Der Staat kann an die Kosten obligatorisch erklärter Bekämpfungsmassnahmen Subventionen bis zur vollen Höhe der beitragsberechtigten Ausgaben gewähren für26
-a. die Beschaffung von Pflanzenschutzgeräten und -einrichtungen,
-b. die Verwendung von Bekämpfungsmitteln, die von den Forschungsanstalten empfohlen werden,
-c. die Aufwendungen der Gemeinden bei der Durchführung und
-Überwachung der Massnahmen; die Gemeinden können die Grundeigentümer oder Pächter mit den Restkosten belasten.
-2 Der Staat kann zur Entwicklung und Einführung umweltfreundlicher Pflanzenschutzverfahren Subventionen bis zu 75% der beitragsberechtigten Ausgaben gewähren.26
+2 Der Kanton45 kann zur Entwicklung und Einführung umweltfreundlicher Pflanzenschutzverfahren Subventionen bis zu 75% der
+beitragsberechtigten Ausgaben gewähren.26
 
 b. Elementarschäden
 
-§ 167.26 1 Der Staat unterstützt die Versicherung gegen Hagel-,
+§ 167.26 1 Der Kanton45 unterstützt die Versicherung gegen Hagel-,
 Frost- und andere Elementarschäden an landwirtschaftlichen Kulturen
 und Böden und kann Subventionen an die Versicherungsprämien und
 andere geeignete Massnahmen bis zur Hälfte der beitragsberechtigten
 Ausgaben gewähren.
-2 Der Staat kann an nicht versicherbare Elementarschäden und
+2 Der Kanton45 kann an nicht versicherbare Elementarschäden und
 Massnahmen zur Verhütung von Elementarschäden Subventionen bis
 zur Hälfte der beitragsberechtigten Ausgaben gewähren.
 
@@ -1820,166 +1644,101 @@ c. Abfindung
 für Schäden
 
 § 168. Bei Schäden, die aufgrund von Versuchen, Erhebungen,
-behördlich angeordneten Abwehrmassnahmen oder ähnlichen Vorkehren entstehen, richtet der Staat dem Geschädigten eine Abfindung
-nach Billigkeit aus, sofern nicht das Haftungsgesetz5 Anwendung findet.
+behördlich angeordneten Abwehrmassnahmen oder ähnlichen Vorkehren entstehen, richtet der Kanton45 dem Geschädigten eine Abfindung nach Billigkeit aus, sofern nicht das Haftungsgesetz5 Anwendung
+findet.
 
 Fünfter Abschnitt: Förderung der naturnahen Landwirtschaft29
 Umweltschonende
 Produktion
 
-§ 168 a.29 Der Staat fördert umweltschonende Produktionsformen
-durch Beratung und Weiterbildung. Praxisversuche und besonders
-umweltschonende Produktionsformen können mit Subventionen unterstützt werden.
+§ 168 a.29 Der Kanton45 fördert umweltschonende Produktionsformen durch Beratung und Weiterbildung. Praxisversuche und besonders umweltschonende Produktionsformen können mit Subventionen
+unterstützt werden.
 
-42
+Umstellungsbeiträge
+
+§ 168 b.27 1 Der Kanton45 leistet Kostenanteile an die Umstellung
+von Landwirtschaftsbetrieben auf biologische Bewirtschaftungsweise.
+Die Kostenanteile werden während zwei Jahren bis zur vollen Höhe
+der durch die Umstellung verursachten Einkommenseinbussen geleistet.
+2 Der Regierungsrat kann durch Verordnung Umstellungspauschalen nach Massgabe der Produktionsflächen und der Betriebszweige
+festlegen.
+
+Biologischer
+Landbau
+
+§ 168 c.28 1 Biologischer Landbau im Sinne des Gesetzes ist die
+Bewirtschaftungsweise nach den Richtlinien der vom Kanton45 anerkannten schweizerischen Vereinigungen für biologischen Landbau.
+2 Die Festlegung der Bedingungen für die Betriebsanerkennung und
+deren Kontrolle kann der Regierungsrat diesen Organisationen übertragen.
+
+38
 
 Landwirtschaftsgesetz (LG)
 
 910.1
 
-§ 168 b.27 1 Der Staat leistet Kostenanteile an die Umstellung von UmstellungsLandwirtschaftsbetrieben auf biologische Bewirtschaftungsweise. Die beiträge
-Kostenanteile werden während zwei Jahren bis zur vollen Höhe der
-durch die Umstellung verursachten Einkommenseinbussen geleistet.
-2 Der Regierungsrat kann durch Verordnung Umstellungspauschalen nach Massgabe der Produktionsflächen und der Betriebszweige
-festlegen.
-§ 168 c.28 1 Biologischer Landbau im Sinne des Gesetzes ist die Biologischer
-Bewirtschaftungsweise nach den Richtlinien der vom Staat anerkann- Landbau
-ten schweizerischen Vereinigungen für biologischen Landbau.
-2 Die Festlegung der Bedingungen für die Betriebsanerkennung und
-deren Kontrolle kann der Regierungsrat diesen Organisationen übertragen.
-
 Sechster Abschnitt: Verschiedene Bestimmungen, Straf- und
 Schlussbestimmungen
-§ 169. 1 Der Staat beteiligt sich an einer landwirtschaftlichen Kre- Landwirtschaftditkasse, welche vorab Investitionskredite und Betriebshilfedarlehen liche Kreditkasse
-gewährt.
+§ 169. 1 Der Kanton45 beteiligt sich an einer landwirtschaftlichen LandwirtschaftKreditkasse, welche vorab Investitionskredite und Betriebshilfedarle- liche Kreditkasse
+hen gewährt.
 2 Er stellt die für ihren Betrieb erforderlichen Mittel zur Verfügung.
 3 Gegen Anordnungen der Kreditkasse im Zusammenhang mit
 Darlehens- und Beitragsgesuchen kann bei der zuständigen Direktion
 des Regierungsrates Rekurs erhoben werden.38
-§ 170.26 Der Staat leistet an die Kosten der Betriebshelferdienste, Betriebshelferdie von anerkannten landwirtschaftlichen oder anderen anerkannten dienst
-gemeinnützigen Institutionen geführt werden, sowie der Ausbildung
-von Helfern und Helferinnen Kostenanteile bis zu 75% der beitragsberechtigten Ausgaben.
-§ 171. 1 Der Staat kann wirtschaftliche Massnahmen des Bundes
-zugunsten der Landwirtschaft soweit unterstützen, als sie eine kantonale Beteiligung voraussetzen. Der Staatsbeitrag darf den Bundesbeitrag nicht übersteigen.26
-2 Der Staat richtet Sömmerungsbeiträge und an die Bewirtschafter
-von Hanglagen Flächenbeiträge aus. Für deren Höhe und die weiteren
-Bestimmungen wird das Bundesrecht über die Ausrichtung von Bewirtschaftungsbeiträgen an die Landwirtschaft mit erschwerten Produktionsbedingungen sinngemäss als kantonales Recht angewendet.21
-
-1. 1. 12 - 75
-
-43
-
-910.1
-
-Landwirtschaftsgesetz (LG)
-
-Kinder- und
-Ausbildungszulagen
-
-§ 171 a. 1 Der Staat zahlt den Bezügern von Kinder- und Ausbildungszulagen gemäss Bundesgesetz über die Familienzulagen in der
-Landwirtschaft eine Differenzzulage, soweit die einzelne Zulage den
-Mindestbetrag der Familienzulagen gemäss Einführungsgesetz zum
-Bundesgesetz über die Familienzulagen (EG FamZG) vom 19. Januar
-200912 nicht erreicht.37
+§ 170.26 Der Kanton45 leistet an die Kosten der Betriebshelfer- Betriebshelferdienste, die von anerkannten landwirtschaftlichen oder anderen aner- dienst
+kannten gemeinnützigen Institutionen geführt werden, sowie der Ausbildung von Helfern und Helferinnen Kostenanteile bis zu 75% der
+beitragsberechtigten Ausgaben.
+§ 170 a.44 Der Kanton kann wirtschaftliche Massnahmen des Bun- Beteiligung bei
+des zugunsten der Landwirtschaft so weit unterstützen, als sie eine bedingten Bunkantonale Beteiligung voraussetzen. Der Staatsbeitrag darf den Bun- desbeiträgen
+desbeitrag nicht übersteigen.
+§ 171.45 Der Kanton richtet für Flächen im Berggebiet und in der Hang- und
+Hügelzone Kostenanteile aus. Der Kostenanteil beträgt 75% der Hang- Sömmerungsund Sömmerungsbeiträge gemäss eidgenössischem Landwirtschafts- beiträge
+gesetz.
+§ 171 a. 1 Der Kanton45 zahlt den Bezügern von Kinder- und Aus- Kinder- und
+bildungszulagen gemäss Bundesgesetz über die Familienzulagen in Ausbildungsder Landwirtschaft eine Differenzzulage, soweit die einzelne Zulage zulagen
+den Mindestbetrag der Familienzulagen gemäss Einführungsgesetz
+zum Bundesgesetz über die Familienzulagen (EG FamZG) vom 19. Januar 200911 nicht erreicht.37
 2 Die Durchführung wird der kantonalen AHV-Ausgleichskasse
 übertragen, die für diese Aufgabe entschädigt wird.
 3 Das Verfahren richtet sich nach den Bestimmungen über die Ausrichtung von Kinder- und Familienzulagen gemäss Bundesgesetz über
 die Familienzulagen in der Landwirtschaft vom 20. Juni 195216.38
-
-Landwirtschaftskommission
-
-§ 172. 1 Der Regierungsrat wählt eine Landwirtschaftskommission von neun Mitgliedern auf eine Amtsdauer von vier Jahren. Der
-Vorsteher der zuständigen Direktion führt den Vorsitz.
-2 Die Landwirtschaftskommission berät die für das Gebiet der
-Landwirtschaft zuständigen Behörden.
-
-Andere
-Kommissionen
-
-§ 173. Der Regierungsrat kann für einzelne Zweige der Landwirtschaft besondere beratende Kommissionen bilden und ihnen bestimmte
-Vollzugsaufgaben übertragen.
-
-Unrichtige
-Angaben und
-Abweichung
-von Projektplänen
-
-§ 174. 1 Gesuchsteller und bei der Planung oder Ausführung von
-Massnahmen gemäss dem dritten Abschnitt mitwirkende Personen,
-welche Behörden durch unrichtige Angaben oder Verheimlichung von
-Tatsachen irreführen oder eine solche Irreführung versuchen, werden
-durch das Statthalteramt mit Busse bestraft.
-2 Mit der Planung oder Ausführung beauftragte Personen, welche
-von genehmigten Projektplänen ohne Bewilligung der zuständigen
-Direktion abweichen oder dabei mitwirken, können bei weitern Verbesserungsmassnahmen gesperrt werden.
-3 Die Kürzung des Staatsbeitrags bleibt vorbehalten.
-
-Beschädigung
-oder Beseitigung von
+§§ 172–174.46
+§ 175. Wer Signale, Pfähle oder andere Zeichen, die im Zusam- Beschädigung
+menhang mit einer Bodenverbesserungsmassnahme zur Vermessung oder Beseitivon
+oder Aussteckung angebracht worden sind, vorsätzlich beschädigt oder gung
 Absteckungen
-
-§ 175. Wer Signale, Pfähle oder andere Zeichen, die im Zusammenhang mit einer Bodenverbesserungsmassnahme zur Vermessung
-oder Aussteckung angebracht worden sind, vorsätzlich beschädigt oder
 beseitigt, wird durch das Statthalteramt mit Busse bis zu Fr. 500 bestraft.
+1. 7. 14 - 85
 
+39
+
+910.1
 Widersetzlichkeit gegen
 obligatorische
 Bekämpfungsmassnahmen
+
+Landwirtschaftsgesetz (LG)
 
 § 176.35 Wer obligatorisch erklärte Massnahmen zur Bekämpfung
 von gemeingefährlichen Krankheiten, Schädlingen oder Unkräutern
 nicht durchführt oder wer in diesem Zusammenhang ergangenen schriftlichen Anordnungen der Vollzugsorgane nicht nachkommt, wird durch
 das Statthalteramt mit Busse bestraft.
+§§ 177–179.46
 
-44
+Aufhebung bisherigen Rechts
 
-Landwirtschaftsgesetz (LG)
-
-910.1
-
-§ 177. Die Gemeinden bereinigen ihre Flurweg- und Eigentümer- Bereinigung
-der Flurwegverzeichnisse innert fünf Jahren nach Inkrafttreten dieses Gesetzes.
-
-verzeichnisse
-
-§ 178. 1 Die Korporationen für Zuchtstierhaltung gemäss Gesetz Auflösung der
-über die Förderung der Landwirtschaft vom 22. September 1963 haben Korporationen
-Zuchtstiersich innert zweier Jahre nach Inkrafttreten dieses Gesetzes aufzulösen. für
-haltung
-2 Das Korporationsvermögen ist auf den Zeitpunkt der Auflösung
-an die Gemeinde zu übertragen, der die Korporation angehört. Es ist
-von ihr gemäss einer Widmungserklärung der Korporation nach Möglichkeit für Zwecke der Rindviehzucht und der Rindviehhaltung, für
-andere in diesem Gesetz vorgesehene Massnahmen oder darüber
-hinaus zur Förderung der wirtschaftlichen, der gesellschaftlichen und
-der kulturellen Tätigkeit der bäuerlichen Bevölkerung zu verwenden
-oder von einer dazu geeigneten Organisation verwenden zu lassen.
-3 Verzichtet die Korporation auf eine Widmungserklärung, verwendet die Gemeinde das Vermögen im Rahmen der vorstehenden Zweckbestimmung.
-4 Das nach den bisherigen Rechnungsausweisen vorhandene Korporationsvermögen darf im Hinblick auf die Übergabe an die Gemeinde
-nicht durch zweckfremde Ausgaben vermindert werden.
-5 Die Schlussabrechnung und der Korporationsbeschluss über die
-Vermögenswidmung sind dem Bezirksrat zur Genehmigung vorzulegen.
-§ 179. Die Übernahme des Berufsschulunterrichts durch die land- Übernahme
-wirtschaftlichen Berufs- und Fachschulen erfolgt unter Absprache mit des Berufsden bisherigen Schulträgern spätestens drei Jahre nach Inkraftteten schulunterrichts
-dieses Gesetzes.
 § 180. Die nachstehenden Gesetze werden aufgehoben:
-Aufhebung bisa. das Gesetz über die Förderung der Landwirtschaft vom 22. Sep- herigen Rechts
-tember 1963,
+a. das Gesetz über die Förderung der Landwirtschaft vom 22. September 1963,
 b. das Gesetz betreffend Massnahmen gegen die Reblaus vom 26. August 1917.
-§ 181. Die nachstehenden Gesetze werden wie folgt geändert: . . .19 Änderung bisherigen Rechts
-1
 
-§ 182.
-Die vor dem Inkrafttreten dieses Gesetzes aufgestellten ÜbergangsBestimmungen, Bedingungen und Auflagen zur Erhaltung der ge- bestimmungen
-schaffenen Werke bleiben für diese unter Vorbehalt von Abs. 2 weiterhin in Kraft.
+Änderung bisherigen Rechts
 
-1. 1. 12 - 75
+§ 181. Die nachstehenden Gesetze werden wie folgt geändert: . . .19
 
-45
+Übergangsbestimmungen
 
-910.1
-
-Landwirtschaftsgesetz (LG)
-
+§ 182. 1 Die vor dem Inkrafttreten dieses Gesetzes aufgestellten
+Bestimmungen, Bedingungen und Auflagen zur Erhaltung der geschaffenen Werke bleiben für diese unter Vorbehalt von Abs. 2 weiterhin in Kraft.
 2 Die nachstehenden Bestimmungen finden auch auf die vor dem
 Inkrafttreten dieses Gesetzes erstellten Werke Anwendung:
 a. die §§ 100–107 über die Unterhaltsorganisation und § 131 über die
@@ -2000,9 +1759,13 @@ Vollzug
 Ausrichtung der in diesem Gesetz vorgesehenen Beiträge.
 2 Soweit nichts anderes bestimmt ist, obliegt der Vollzug der zuständigen Direktion.
 
-Inkrafttreten
+40
 
-§ 184. Dieses Gesetz tritt nach der amtlichen Veröffentlichung
+Landwirtschaftsgesetz (LG)
+
+910.1
+
+§ 184. Dieses Gesetz tritt nach der amtlichen Veröffentlichung Inkrafttreten
 des Kantonsratsbeschlusses über die Erwahrung und der Genehmigung durch den Bundesrat auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft20.
 
 1
@@ -2014,25 +1777,15 @@ LS 131.1.
 5 LS 170.1.
 6 LS 175.2.
 7 LS 177.10.
-8 LS 211.1.
-9 LS 230.
-10 LS 271.
-11 LS 416.1, LS 416.11.
-12 LS 836.1.
-13 LS 921.1.
-14 SR 210.
-2
-
-46
-
-Landwirtschaftsgesetz (LG)
-
-910.1
-
-15
-
-SR 220.
-SR 836.1.
+8 LS 230.
+9 LS 271.
+10 LS 416.1, LS 416.11.
+11 LS 836.1.
+12 LS 921.1.
+13 SR 210.
+14 SR 220.
+15 SR 272.
+16 SR 836.1.
 17 SR 910.1.
 18 SR 921.0.
 19 Text siehe OS 47, 306.
@@ -2051,7 +1804,18 @@ seit 1. Januar 1991 (OS 51, 350).
 seit 1. Januar 1991 (OS 51, 350).
 27 Eingefügt durch G vom 8. Dezember 1991 (OS 52, 51). In Kraft seit 1. Januar
 1990.
-28 Eingefügt durch G vom 8. Dezember 1991 (OS 52, 51). In Kraft seit 1. Januar
+2
+
+1. 7. 14 - 85
+
+41
+
+910.1
+28
+
+Landwirtschaftsgesetz (LG)
+
+Eingefügt durch G vom 8. Dezember 1991 (OS 52, 51). In Kraft seit 1. Januar
 1990 (OS 52, 558).
 29 Eingefügt durch G vom 8. Dezember 1991 (OS 52, 51). In Kraft seit 1. Januar
 1994 (OS 52, 558).
@@ -2074,23 +1838,18 @@ Kraft seit 1. Januar 2008.
 1046). In Kraft seit 1. Juli 2009.
 38 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
-16
-
-1. 1. 12 - 75
-
-47
-
-910.1
-39
-
-Landwirtschaftsgesetz (LG)
-
-Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Januar 2012.
+39 Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Januar 2012.
 40 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Januar 2012.
 41 Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Januar 2012.
 42 Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und
 der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953, 390; ABl 2010, 266). In Kraft seit 1. Januar 2012.
 43 Aufgehoben durch G über die Unterstellung der Steuerrekurskommissionen
 und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953, 390; ABl 2010, 266). In Kraft seit 1. Januar 2012.
+44 Eingefügt durch G vom 28. Oktober 2013 (OS 69, 197; ABl 2012, 632). In
+Kraft seit 1. Mai 2014.
+45 Fassung gemäss G vom 28. Oktober 2013 (OS 69, 197; ABl 2012, 632). In Kraft
+seit 1. Mai 2014.
+46 Aufgehoben durch G vom 28. Oktober 2013 (OS 69, 197; ABl 2012, 632). In
+Kraft seit 1. Mai 2014.
 
-48
+42
