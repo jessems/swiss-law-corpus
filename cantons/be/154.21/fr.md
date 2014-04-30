@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/124934/fr"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/124943/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -5572,7 +5572,7 @@ conduite de véhicules ou de
 bateaux ne figurant pas dans le
 présent tarif
 
-1.5 [Teneur du 11. 1. 2012]
+1.5 [Teneur du 19. 2. 2014]
 
 Examens théoriques de conduite
 de véhicules et de bateaux
@@ -5584,10 +5584,17 @@ b
 
 Examen individuel
 
+c
+
+Prolongation de la validité
+d'un examen théorique de
+conduite de bateaux
+
 80.– à 400.–
 
-30.– à 150.–
-40.– à 200.–
+20.– à 100.–
+60.– à 300.–
+20.– à 100.–
 
 1.6
 
@@ -5602,13 +5609,11 @@ collaborateurs et collaboratrices
 des centres d'expertises et
 d'examens
 
-150.– à 750.–
+1.6.2 [Teneur du 19. 2. 2014]
 
-1.6.2
-
-Examen d'aptitude physique
-
-gratuit
+Examen d'aptitude physique à la gratuit
+conduite pour personnes
+handicapées
 
 1.7 [Abrogé le 12. 8. 2009]
 
@@ -5646,6 +5651,8 @@ véhicules agricoles
 b
 
 véhicules industriels
+
+150.– à 750.–
 
 60.– à 300.–
 120.– à 600.–
@@ -5734,6 +5741,7 @@ avec préavis, (expertise
 complète)
 
 30.– à 150.–
+
 tarif selon l'émolument applicable
 à l'expertise concernée
 
@@ -5777,6 +5785,20 @@ importante
 
 120.– à 600.–
 
+1.8.18 [Introduit le 19. 2. 2014]
+
+Contrôle des documents
+30.– à 150.–
+d'admission (p. ex. approbations
+partielles, rapports d'expertises)
+
+1.8.19 [Introduit le 19. 2. 2014]
+
+Traitement de rapports
+d'expertises (OEA)
+
+30.– à 150.–
+
 1.9
 
 Traitement des rapports
@@ -5792,8 +5814,6 @@ branche automobile
 Expertises des modifications de
 véhicules destinés aux
 handicapés physiques
-
-gratuit
 
 1.11
 
@@ -5829,6 +5849,8 @@ d
 
 mesure des émissions de
 bruit
+
+gratuit
 
 50.– à 300.–
 
@@ -5873,6 +5895,17 @@ véhicule après le délai
 expressément notifié sur la
 convocation
 
+tarif selon l'émolument applicable
+au contrôle concerné
+
+1.13.4 [Introduit le 19. 2. 2014]
+
+Non-respect du délai pour un
+contrôle subséquent, sans
+excuse
+
+20.– à 100.–
+
 1.14 [Introduit le 11. 1. 2012]
 
 Non-exécution ou interruption
@@ -5882,6 +5915,28 @@ expertise de véhicule ou d'une
 inspection de bateau en
 conséquence de faits imputables
 à la personne concernée
+
+20.– à 100.–
+
+tarif selon l'émolument applicable
+à l'examen concerné
+
+1.15 [Introduit le 19. 2. 2014]
+
+Report de date ou traitement de
+demandes en rapport avec des
+mandats de contrôle de
+véhicules et de bateaux et
+d'examens de conduite de
+véhicules et de bateaux
+
+1.16 [Introduit le 19. 2. 2014]
+
+Report de dates d'expertises de gratuit
+véhicules avant l'échéance du
+délai de désistement, par le biais
+du portail informatique de
+l'OCRN
 
 2.
 
@@ -5905,14 +5960,6 @@ Autorisation (entreprise)
 
 120.– à 300.–
 
-20.– à 100.–
-
-tarif selon l'émolument applicable
-à l'examen concerné
-
-tarif selon l'émolument applicable
-au contrôle concerné
-
 2.1.3
 
 Autorisation (personne)
@@ -5925,13 +5972,89 @@ Contrôle périodique
 
 120.– à 300.–
 
-2.2 [Teneur du 11. 1. 2012]
+2.2 [Teneur du 19. 2. 2014]
 
-Contrôle des écoles de conduite, 120.– à 600.–
-des cours d'instruction en
-matière de circulation routière ou
-de la formation de base pratique
-des élèves motocyclistes
+Ecoles de conduite, élèves
+conducteurs et conductrices
+
+2.2.1 [Introduit le 19. 2. 2014]
+
+Contrôle du respect par les
+écoles de conduite des
+prescriptions relatives à
+l'exercice de la profession
+
+120.– à 600.–
+
+2.2.2 [Introduit le 19. 2. 2014]
+
+Inspection de cours de
+sensibilisation
+
+120.– à 600.–
+
+2.2.3 [Introduit le 19. 2. 2014]
+
+Inspection de cours de formation 120.– à 600.–
+pratique de base des élèves
+motocyclistes
+
+2.2.4 [Introduit le 19. 2. 2014]
+
+Inspection de leçons de conduite 300.– à 1500.– par inspecteur ou
+inspectrice
+
+2.2.5 [Introduit le 19. 2. 2014]
+
+Non-respect de l'obligation
+d'annonce et d'enregistrement
+dans le système informatique
+des cours de sensibilisation et de
+formation pratique de base
+(saisie, radiation et modification
+de cours, de dates, de
+participants et participantes, de
+responsables de cours, etc.)
+a
+
+Retard dans la saisie ou la
+radiation d'un cours de
+formation ou d'instruction
+(avant qu'il ne débute)
+
+b
+
+Retard dans la saisie ou la
+radiation de personnes
+participant à un cours de
+formation ou d'instruction
+(avant qu'il ne débute)
+
+20.– à 100.–
+
+30.– à 150.–
+
+30.– à 150.–
+
+c
+
+Saisie après coup d'un
+cours de formation ou
+d'instruction
+
+d
+
+Saisie après coup de
+participants ou
+participantes à un cours de
+formation ou d'instruction
+
+2.2.6 [Introduit le 19. 2. 2014]
+
+Suppression ou interruption
+d'une inspection en raison de
+circonstances imputables à la
+personne concernée
 
 3.
 
@@ -5967,6 +6090,13 @@ Berne par des candidats et
 candidates issus d'un
 autre canton
 
+60.– à 300.–
+
+60.– à 300.–
+
+selon l'émolument d'inspection
+de la catégorie concernée
+
 20.– à 100.–
 
 20.– à 60.–
@@ -6001,6 +6131,7 @@ l'échange d'un ancien permis de
 conduire contre un permis de
 conduire au format carte de
 crédit) [Teneur du 17. 5. 2006]
+
 3.1.4
 
 Autorisation pour les instructeurs 20.– à 100.–
@@ -6155,6 +6286,7 @@ Contrôle périodique des
 conditions requises pour la
 détention d'un permis de
 circulation collectif
+
 a
 
 pour véhicules à moteur et
@@ -6586,6 +6718,13 @@ dépassant 500.–
 5 à 15% du montant, mais au
 moins 50.–
 
+3.4.9 [Introduit le 19. 2. 2014]
+
+Autorisation de conserver un
+signe distinctif pour bateau
+
+60.– à 200.–
+
 3.5 [Abrogé le 20. 8. 2008]
 
 ...
@@ -6911,15 +7050,15 @@ frais de transport
 
 5.6
 
-Frais de voyage (examen de
-conduite, expertises de
+Frais de déplacement (examens
+de conduite, expertises de
 véhicules, inspections et
 instructions n'ayant pas lieu dans
 les centres d'expertises et
 d'examens, examens de conduite
 pour bateaux et inspections de
 bateaux suivant le lieu,
-inspections des lieux, etc.)
+inspections des lieux, etc.
 
 en fonction des frais effectifs
 
@@ -6936,6 +7075,15 @@ clientes
 25.– à 125.– par client ou cliente
 et en fonction de la distance
 parcourue
+
+c voyage aller-retour pour se
+rendre chez plusieurs clients ou
+clientes à des lieux et endroits
+d'examen donnés [Introduite le
+
+10.– à 50.– par client ou cliente
+
+19. 2. 2014]
 
 5.7
 
@@ -6998,11 +7146,11 @@ prestation peut être abaissé de
 
 Annexe V C [Teneur du 17. 10. 2007]
 Emoluments de la Police cantonale (POCA)
+
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs est obtenu en multipliant le
 nombre de points par la valeur du point indiquée à l'article 4, alinéa 2 de la partie générale. Les
 émoluments fixés en fonction du temps requis sont régis par l'article 8 de la partie générale.
 Points
-
 1.
 
 Travail du personnel
@@ -7147,11 +7295,11 @@ mois)
 
 Coûts de destruction du matériel frais effectifs
 
+selon le temps requis
+
 2.3
 
 Appareils
-
-selon le temps requis
 
 2.3.1
 
@@ -10674,3 +10822,5 @@ droit public à la propriété foncière (OiOCRDP); en vigueur dès le 1. 1. 201
 ROB 13–83 (II.); O cantonale sur les forêts (OCFo); en vigueur dès le 1. 1. 2014
 11.12.2013 O
 ROB 14–15; en vigueur dès le 1. 3. 2014
+19.2.2014 O
+ROB 14–29; en vigueur dès le 1. 5 .2014
