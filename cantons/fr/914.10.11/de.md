@@ -1,191 +1,742 @@
 ---
 jurisdiction: "FR"
 number: "914.10.11"
-title: "Ausführungsbeschluss zur Bundesgesetzgebung über die Tierseuchen"
+title: "Tierseuchenverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/27134/de"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/27135/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5873"
 format: "pdf"
 ---
 
 914.10.11
-Ausführungsbeschluss
-vom 9. Februar 1971
+Tierseuchenverordnung (TiersV)
+vom 8. April 2014
 
-zur Bundesgesetzgebung über die Tierseuchen (ABTSG)
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Bundesgesetz vom 1. Juli 1966 über die Bekämpfung von
-Tierseuchen (Tierseuchengesetz);
-gestützt auf die Verordnung vom 15. Dezember 1967 zum Bundesgesetz
-über die Bekämpfung von Tierseuchen vom 1. Juli 1966
-(Tierseuchenverordnung);
-gestützt auf das kantonale Gesetz vom 14. Mai 1964 über die Rindviehund Schweineversicherung,
-in Erwägung:
-Nach Artikel 62.3 der Tierseuchenverordnung sind die Kantone
-verpflichtet, die erforderlichen Vorschriften zur Vollziehung des
-Tierseuchengesetzes und der Tierseuchenverordnung zu treffen;
-auf Antrag der Direktion des Militärwesens, der Landwirtschaft, des
-Forstwesens und der Staatsreben sowie der Direktion des Polizei- und
-Sanitätswesens,
+gestützt auf das eidgenössische Tierseuchengesetz vom 1. Juli 1966 (TSG)
+und dessen Ausführungsverordnungen;
+gestützt auf das Gesetz vom 13. Juni 2007 über die Lebensmittelsicherheit;
+auf Antrag der Direktion der Institutionen und der Land- und
+Forstwirtschaft,
 
 beschliesst:
-Organisation der Tierseuchenpolizei
-I. Kantonale Behörden
+1. KAPITEL
+Allgemeine Bestimmungen
 Art. 1
-Der Staatsrat übt über die Direktion der Institutionen und der Land- und
-Forstwirtschaft (die Direktion) die Oberaufsicht aus über die Bekämpfung
-der Tierseuchen und den Verkehr mit Tieren, tierischen Stoffen und
-anderen Gegenständen im Sinne der Tierseuchengesetzgebung des Bundes.
+Gegenstand
+Diese Verordnung legt die Modalitäten für den Vollzug der
+Bundesgesetzgebung über die Tierseuchen und die Organisation der
+entsprechenden Tätigkeiten fest, sofern sie in den Geltungsbereich nach
+Artikel 2 fallen.
+Art. 2
 
+Geltungsbereich
+
+In den Geltungsbereich dieser Verordnung fallen sämtliche im
+Bundesrecht vorgesehenen Bereiche und Aktivitäten in Zusammenhang mit
+der Tiergesundheit und den Tierseuchen.
+2 Die Bestimmungen der Spezialgesetzgebung in folgenden Bereichen
+bleiben vorbehalten:
 1
 
-Tierseuchen – B
+a) Lebensmittelsicherheit;
+b) Tierschutz;
+c) Hundehaltung;
+d) Nutztierversicherung;
+e) Gesundheit;
+f) Entsorgung von tierischen Nebenprodukten;
+g) Bevölkerungsschutz, namentlich in ausserordentlichen Situationen.
+1
+
+Tierseuchen – V
 
 914.10.11
 
-Art. 2
-Die Vollzugsorgane sind:
-a) das Amt für Lebensmittelsicherheit und Veterinärwesen /
-Kantonstierarzt, was die Bekämpfung der Tierseuchen betrifft, und,
-soweit eine bestimmte Aufgabe nicht einer anderen Behörde übertragen
-ist, was den Verkehr mit Tieren, tierischen Stoffen und anderen
-Gegenständen betrifft;
-b) die Nutztierversicherungsanstalt, was die von der Bundesgesetzgebung
-vorgeschriebenen Entschädigungen betrifft;
-c) das Amt für Landwirtschaft, für die Registrierungen nach den Artikeln
-7 und 18a der eidgenössischen Tierseuchenverordnung vom 27. Juni
-1995.
-II. Amt für Lebensmittelsicherheit und Veterinärwesen und
-Kantonstierarzt
+2. KAPITEL
+Organisation
 Art. 3
-Das Amt für Lebensmittelsicherheit und Veterinärwesen / Kantonstierarzt
-(das Amt) fällt Entscheide oder trifft Massnahmen, für die die
-Bundesgesetzgebung die Kantone als zuständig erklärt, es sei denn, eine
-besondere Aufgabe werde durch eine Spezialbestimmung an eine andere
-Behörde übertragen.
+
+Behörden
+a) Staatsrat und Direktion
+1
+Der Staatsrat ist die kantonale Aufsichtsbehörde für die
+Tierseuchenpolizei und die Tierseuchenbekämpfung.
+2 Er übt seine Aufgaben über die Direktion der Institutionen und der Landund Forstwirtschaft (die Direktion) aus.
+3 In diesem Sinne kann die Direktion namentlich administrative und
+technische Weisungen nach Artikel 5 Abs. 2 des Gesetzes vom 16. Oktober
+2001 über die Organisation des Staatsrates und der Verwaltung erlassen,
+und sie sorgt dafür, dass die nötigen Mittel für die Umsetzung der vom
+kantonalen und vom Bundesrecht übertragenen Aufträge bereitgestellt
+werden.
 Art. 4
-Die Befugnisse des Kantonstierarztes sind in der Bundesgesetzgebung
-sowie in seinem Pflichtenheft festgelegt.
+b) Amt
+Das Amt für Lebensmittelsicherheit und Veterinärwesen /
+Kantonstierärztin oder Kantonstierarzt (das Amt) ist die für die Umsetzung
+der Tierseuchenpolizei und der Tierseuchenbekämpfung zuständige
+Verwaltungseinheit.
+2 Es erfüllt alle Aufgaben und ergreift sämtliche Massnahmen in
+Zusammenhang mit der Tierseuchenpolizei.
+3 Die Zuständigkeiten in Zusammenhang mit den Entschädigungen für
+Tierverluste und mit den Kosten der Tierseuchenbekämpfung, die von der
+Spezialgesetzgebung der Nutztierversicherungsanstalt (Sanima) übertragen
+werden, bleiben vorbehalten.
+1
+
 Art. 5
-...
-III. Amtstierärzte
-Art. 6
-Die Amtstierärzte und ihre Stellvertreter werden vom Staatsrat ernannt und
-stehen unter der Aufsicht des Kantonstierarztes.
-Art. 7
-1 Jedem Amtstierarzt wird ein Tätigkeitsgebiet anvertraut. Die Anzahl und
-Grösse der Tätigkeitsgebiete werden in einer besonderen Verordnung
-festgelegt.
+
+Seuchenpolizeiliche Organe
+a) Allgemeines
+
+1 Die seuchenpolizeilichen Organe sind:
+
+a) die Kantonstierärztin oder der Kantonstierarzt;
+b) die amtlichen Tierärztinnen und Tierärzte;
+c) die nichtamtlichen Tierärztinnen und Tierärzte;
+d) die amtlichen Fachexpertinnen und Fachexperten;
+e) die amtlichen Fachassistentinnen und Fachassistenten;
+f) die Bieneninspektorinnen und Bieneninspektoren;
+g) die Mitglieder der Einsatzgruppe nach Artikel 31 ff.;
 2
 
-Tierseuchen – B
+Tierseuchen – V
 
 914.10.11
 
-2 Die Aufgaben der Amtstierärzte gehen aus der Tierseuchengesetzgebung
+h) die Mitarbeiterinnen und Mitarbeiter der mit seuchenpolizeilichen
+Aufgaben beauftragten Verwaltungseinheiten, und
+i) das Hilfspersonal, das für spezielle vom Amt übertragene Aufgaben
+zuständig ist.
+2 Die in Absatz 1 bezeichneten Organe haben bei der Ausübung ihrer
+Funktionen die Eigenschaft von Beamtinnen und Beamten der gerichtlichen
+Polizei. Sie haben zur Ausübung ihrer Funktionen Zutritt zu den Anstalten,
+Räumen, Einrichtungen, Fahrzeugen, Gegenständen und Tieren.
+Art. 6
 
-des Bundes hervor.
-3 Die Amtstierärzte führen ausserdem die Aufträge aus, die ihnen vom Amt
-in folgenden Bereichen anvertraut werden:
+b) Kantonstierärztin oder Kantonstierarzt
 
-a) Tierschutz;
-b) Überwachung des Verzeichnisses verabreichter Antibiotika gemäss
-Artikel 160 Abs. 8 des Bundesgesetzes vom 29. April 1998 über die
-Landwirtschaft.
-IV. Viehinspektoren
-Art. 8–10
-...
+Die Kantonstierärztin oder der Kantonstierarzt leitet die
+Tierseuchenpolizei und erfüllt alle ihr oder ihm von der eidgenössischen
+Gesetzgebung zugewiesenen Aufgaben.
+1
 
-V. Bieneninspektoren
-Art. 11
-1 Das Kantonsgebiet ist in mehrere Bienen-Inspektionskreise eingeteilt,
-deren Zahl und Abgrenzung von der Direktion bestimmt werden.
-2 Die Bieneninspektoren und ihre Stellvertreter werden durch die Direktion
-auf Antrag des Amts ernannt. Ihr Dienstverhältnis, ihre Aufgaben und ihre
-Entschädigung werden von der Direktion festgelegt.
-VI. Tierkörperbeseitigung
-Art. 12 und 13
-...
-VII. Para-tierärztliche Berufe
-Art. 14
-...
+2 Es obliegt ihr oder ihm insbesondere:
 
+a) die seuchenpolizeilichen Organe zu leiten und für ihre Ausbildung zu
+sorgen;
+b) die Sperre und die Quarantäne von Tieren und in diesem Rahmen die
+Beschränkung oder das Verbot des Personenverkehrs anzuordnen;
+c) die amtstierärztliche Überwachung, einschliesslich derjenigen von
+Bienen und eingeführten Waren, anzuordnen sowie die Modalitäten
+dieser Überwachung per Verwaltungsverfügung festzulegen;
+d) die aufschiebende Wirkung zu entziehen, um die Verbreitung einer
+Tierseuche oder die Abschwächung einer Massnahme, die im Rahmen
+eines Verfahrens angeordnet wurde, zu verhindern;
+e) das Töten oder Schlachten von infizierten oder infolge einer Tierseuche
+der Ansteckung ausgesetzten Tieren anzuordnen und deren Entsorgung
+zu organisieren;
+f) dafür zu sorgen, dass den Ausmerzungen im Sinne von Bst. e eine
+Schätzung der Tiere durch die Sanima vorhergeht;
+g) die Entsorgung tierischer Nebenprodukte zu genehmigen und zu
+überwachen;
+h) Verwarnungen auszusprechen;
+i) die Beschlagnahme oder die Vernichtung von Waren, den
+vorübergehenden oder definitiven Entzug von Bewilligungen sowie die
+Unterbrechung oder endgültige Aufgabe der Tätigkeit auszusprechen;
+j) Widerhandlungen bei der Strafbehörde anzuzeigen.
+3 Im Notfall ist sie oder er berechtigt, allgemeinverbindliche, konkrete
+tierseuchenpolizeiliche Massnahmen anzuordnen. Diese Entscheide
 3
 
-Tierseuchen – B
+Tierseuchen – V
 
 914.10.11
 
-Verkehr mit Tieren, tierischen Stoffen und anderen Gegenständen
-VIII. Kennzeichnung
-Art. 15
-...
-IX. Verkehrsscheine
-Tiere der Pferde-, Rinder-, Schaf-, Ziegen- oder Schweinegattung
-Art. 16–19
-...
-X. Tiertransporte
-Art. 20
-Die Kantonspolizei überwacht Tiertransporte im
-Tierseuchenverordnung des Bundes im Rahmen der
-Verkehrskontrollen.
+ergehen in Form einer Verordnung und sind Gegenstand einer
+ausserordentlichen Veröffentlichung im Sinne von Artikel 15 des Gesetzes
+vom 16. Oktober 2001 über die Veröffentlichung der Erlasse.
+Art. 7
 
-Sinne der
-ordentlichen
+c) Amtliche Tierärztinnen und Tierärzte
 
-XI. Jahrmärkte, Märkte, Viehausstellungen und andere
-Veranstaltungen
-Art. 21
-1 Das Amt ist zuständig für die Erteilung von Bewilligungen für regionale
+Die amtlichen Tierärztinnen und Tierärzte erfüllen die Aufgaben, die
+ihnen von der Bundesgesetzgebung und dem von der Kantonstierärztin oder
+vom Kantonstierarzt erstellten Pflichtenheft zugewiesen werden.
+2 Sie werden von der Direktion auf Antrag der Kantonstierärztin oder des
+Kantonstierarztes angestellt, die oder der dafür sorgt, dass ihre
+Tätigkeitsgebiete rationell auf dem Kantonsgebiet aufgeteilt sind.
+3 Die amtlichen Tierärztinnen und Tierärzte unterstehen der Gesetzgebung
+über das Staatspersonal. Ihr Beschäftigungsgrad muss mindestens 30 %
+eines Vollzeitäquivalents entsprechen.
+1
 
-oder supraregionale Veranstaltungen, an denen lebende Tiere verwendet
+Art. 8
+
+d) Amtliche Fachexpertinnen und –experten und amtliche
+Fachassistentinnen und -assistenten
+1 Die amtlichen Fachexpertinnen und -experten und die amtlichen
+Fachassistentinnen und -assistenten erfüllen die spezifischen Aufgaben, die
+ihnen von der Kantonstierärztin oder vom Kantonstierarzt übertragen
 werden.
-2 Die Bewilligungen können an Bedingungen und Auflagen geknüpft
-werden, die sich namentlich aus der Tierschutzgesetzgebung ergeben.
-XII. Wanderschafherden
-Art. 22
-...
+2 Sie werden von der Direktion auf Antrag der Kantonstierärztin oder des
+Kantonstierarztes angestellt.
+Art. 9
+
+e) Bieneninspektorinnen und -inspektoren
+
+1 Die Bieneninspektorinnen und -inspektoren sowie ihre Stellvertreterinnen
+
+und Stellvertreter werden auf Antrag des Amtes von der Direktion ernannt.
+Die Direktion legt ihren Auftrag, ihre Stellung und ihre Entlöhnung in einer
+Verordnung fest.
+2 Das Amt legt für jede Inspektorin und jeden Inspektor ein
+Tätigkeitsgebiet fest.
+Art. 10
+
+f) Nichtamtliche Tierärztinnen und Tierärzte
+
+Die Kantonstierärztin oder der Kantonstierarzt kann praktizierende
+Tierärztinnen und Tierärzte (nichtamtliche Tierärztinnen und Tierärzte)
+beiziehen und vergibt ihnen gegebenenfalls einen Auftrag im Sinne von
+Artikel 394 ff. OR.
+2 Die nichtamtlichen Tierärztinnen und Tierärzte müssen im Rahmen ihrer
+Möglichkeiten Mithilfe leisten, insbesondere bei Kontrollen in
+Tierbeständen,
+amtstierärztlichen
+Überwachungen,
+Probenahmen,
+epidemiologischen Untersuchungen, Behandlungen oder Impfungen.
+1
 
 4
 
-Tierseuchen – B
+Tierseuchen – V
 
 914.10.11
 
-XIII. Verwendung von Produkten tierischer Herkunft und Speiseresten
-als Tierfutter
-Art. 23
-...
-XIV. Entschädigungen für Tierverluste
-Art. 24
-…
-XV. Strafbestimmungen und Rechtsmittel
-Art. 25
-Zuwiderhandlungen gegen die Gesetzgebung über die Bekämpfung von
-Tierseuchen werden nach dem Justizgesetz verfolgt und beurteilt.
-Art. 26
-Die in Anwendung dieses Beschlusses getroffenen Entscheide sind mit
-Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege
-anfechtbar.
-XVI. Schlussbestimmungen
-Art. 27
-Alle kantonalen Beschlüsse, die im Gegensatz zum eidgenössischen
-Tierseuchengesetz vom 1. Juli 1966 sowie der eidgenössischen
-Tierseuchenverordnung vom 15. Dezember 1967 stehen, sind aufgehoben.
-Art. 28
-Der vorliegende Beschluss tritt nach Genehmigung durch den Bundesrat
-rückwirkend auf den 1. Januar 1971 in Kraft.
-Art. 29
-...
+3 Die Kantonstierärztin oder der Kantonstierarzt legt die Bedingungen für
+
+die Zusammenarbeit fest. Sie oder er kann entsprechend den sprachlichen,
+geografischen und topografischen Erfordernissen den nichtamtlichen
+Tierärztinnen und Tierärzten von Fall zu Fall Betriebe zuweisen.
+4 Die Entlöhnung der nichtamtlichen Tierärztinnen und Tierärzte wird in
+der Verordnung über die Entschädigungen der Tierärzte für die
+Bekämpfung von Tierseuchen und die amtlichen Verrichtungen für die
+SANIMA geregelt.
+Art. 11
+Biologielaboratorium
+1 Das anerkannte Laboratorium für Tierseuchenuntersuchungen im Sinne
+der Bundesverordnung ist das Biologielaboratorium nach Artikel 13 Abs. 1
+des Reglements vom 8. April 2014 über die Lebensmittelsicherheit.
+2 Das Amt kann gemäss Artikel 312 der Tierseuchenverordnung des Bundes
+vom 27. Juni 1995 (TSV) weitere anerkannte Laboratorien beauftragen.
+Art. 12
+
+Amt für Bevölkerungsschutz und Militär
+
+Das Amt für Bevölkerungsschutz und Militär nimmt folgende Aufgaben
+wahr:
+a) Es wirkt bei den vorbeugenden Massnahmen, den Vorbereitungs- und
+den Bekämpfungsmassnahmen des Amts mit.
+b) Es plant die Massnahmen für Notlagen in Zusammenarbeit mit dem
+Amt.
+c) Es ordnet die in Notlagen erforderlichen Massnahmen über das
+kantonale Führungsorgan (KFO) an.
+3. KAPITEL
+Zusammenarbeit und Koordination
+Art. 13
+
+Sorgfalts- und Meldepflicht
+
+1 Die Sorgfalts- und Meldepflicht wird im Tierseuchengesetz des Bundes,
+
+insbesondere in Artikel 11, geregelt.
+2 Alle Personen, die mit den Kontrollen von Landwirtschaftsbetrieben
+gemäss der Bundesverordnung über die Koordination der Kontrollen auf
+Landwirtschaftsbetrieben beauftragt sind, müssen dem Amt die
+offensichtlichen und gravierenden Verstösse melden, die sie im Bereich der
+Tierseuchen feststellen.
 
 5
 
-Tierseuchen – B
+Tierseuchen – V
 
 914.10.11
 
-Genehmigung
-Dieser Beschluss ist vom Bundesrat am 17.5.1971 genehmigt worden.
-
+Art. 14
+Zusammenarbeit
+1 Die Organe der Tierseuchenpolizei können bei der Ausübung ihres
+Auftrags Unterstützung von den kantonalen Verwaltungseinheiten,
+insbesondere der Kantonspolizei, des Amts für Bevölkerungsschutz und
+Militär, des Amts für Gesundheit, des Kantonsarztamts, des Amts für
+Umwelt, des Amts für Wald, Wild und Fischerei und der Sanima erhalten,
+um eine Tierseuche zu bekämpfen oder eine Ausbreitung der Seuche zu
+verhindern.
+Sie
+können
+zudem
+die
+örtlichen
+Landwirtschaftsverantwortlichen beiziehen und die Unterstützung der
+Oberämter und der Gemeinden anfordern.
+2 In ausserordentlichen Situationen im Sinne der Gesetzgebung über den
+Bevölkerungsschutz können sie zudem Unterstützung der kommunalen
+Führungsorgane (GFO) im Rahmen der Ausübung ihres Auftrags auf
+Gemeindeebene erhalten.
+3
+Ausser bei Notfalleinsätzen informieren die Organe der
+Tierseuchenpolizei vorgängig das Amt.
+4 Tierhalterinnen und Tierhalter sowie Personen, deren Mitarbeit
+angefordert wird, sind zur Unterstützung verpflichtet. Sie müssen
+namentlich den Zutritt zu den Tieren, einschliesslich der Waben,
+gewährleisten.
+5 Tiere, von denen Proben entnommen werden oder die behandelt, geimpft
+oder sonst wie untersucht werden müssen, müssen von der Halterin oder
+vom Halter immobilisiert und unter Kontrolle gehalten werden, sodass die
+Sicherheit der seuchenpolizeilichen Organe garantiert ist.
+Art. 15
+Koordination
+Das Amt koordiniert die Tätigkeiten aller Akteure in der
+Tierseuchenbekämpfung, insbesondere mit den amtlichen Tierärztinnen und
+Tierärzten, den nichtamtlichen Tierärztinnen und Tierärzten, dem
+Bieneninspektorat, den Mitgliedern der Einsatzgruppe und den übrigen
+Verwaltungseinheiten des Staates.
+4. KAPITEL
+Ausbildung
+Art. 16
+Ausbildung
+1 Personen, die zum Zeitpunkt ihrer Anstellung nicht über die Ausbildung
+verfügen, die im Bundesrecht für die Übernahme der Funktionen nach den
+Artikeln 7–9 verlangt wird, müssen diese von Beginn des
+Arbeitsverhältnisses an gemäss der Planung des Amts absolvieren.
 6
+
+Tierseuchen – V
+
+914.10.11
+
+2 Der Staat übernimmt die Kosten der Ausbildung.
+3 Zu diesem Zweck schliesst die Direktion in Anwendung der Verordnung
+über die Weiterbildung des Staatspersonals bei der Anstellung der
+Mitarbeiterin oder des Mitarbeiters eine Vereinbarung ab, in der die
+Ausführungsmodalitäten der erforderlichen Ausbildung und der allfälligen
+Rückzahlung der Ausbildungskosten festgelegt werden.
+
+Art. 17
+Weiterbildung
+1 Das Amt sorgt für die regelmässige Aktualisierung der Kenntnisse der
+seuchenpolizeilichen Organe und der von der Tierseuchenbekämpfung
+betroffenen Personen.
+2 Diese Personen sind gehalten, die Weiterbildungskurse zu besuchen, die
+vom Amt organisiert oder anerkannt werden.
+3 Die Modalitäten dieser Weiterbildung werden in der Verordnung über die
+Weiterbildung des Staatspersonals geregelt.
+5. KAPITEL
+Tiergesundheit
+Art. 18
+
+Tiergesundheitsdienste
+
+Im Rahmen der eidgenössischen Gesetzesbestimmungen kann die
+Direktion die Bildung von Tiergesundheitsdiensten und die
+Zusammenarbeit mit ihnen fördern.
+2 Die Direktion kann Gesundheitsdiensten, die eine Finanzhilfe des Bundes
+erhalten und die vom Bundesrecht geregelt werden, eine kantonale
+Finanzhilfe gewähren. Der Betrag der kantonalen Beteiligung kann den
+Betrag der entsprechenden Beteiligung des Bundes nicht überschreiten.
+1
+
+Art. 19
+
+Weitere Bekämpfungsmassnahmen
+
+1 Im Rahmen der Ausdehnung der Versicherungsdeckung im Sinne von
+
+Artikel 1 der Ausführungsverordnung vom 3. November 2003 zum Gesetz
+über die Nutztierversicherung kann das Amt zusätzliche Massnahmen zu
+denen, die in der Bundesgesetzgebung vorgesehen sind, ergreifen, um die
+Tiergesundheit zu stärken und das Auftreten und die Ausdehnung einer
+Tierseuche zu verhindern.
+2 Die Finanzierung dieser zusätzlichen Massnahmen ist gemäss Artikel 8
+Abs. 2 des Gesetzes vom 13. Februar 2003 über die Nutztierversicherung
+gedeckt.
+3
+Das
+Amt
+führt
+die
+kantonalen
+und
+nationalen
+Seuchenüberwachungskampagnen durch.
+7
+
+Tierseuchen – V
+
+914.10.11
+
+6. KAPITEL
+Verkehr mit Tieren, tierischen Stoffen und anderen Gegenständen
+Art. 20
+
+Registrierung
+
+1 Das Amt für Landwirtschaft ist verantwortlich für die Registrierung und
+
+Aktualisierung aller Tierhaltungseinheiten, in denen Klauentiere, Pferde,
+Geflügel und Bienen gehalten werden, und der Fischzuchtanlagen des
+Kantons sowie für die Übermittlung der Daten an das Bundesamt für
+Landwirtschaft gemäss Artikel 7 TSV.
+2 Das Amt beteiligt sich an der Ausführung dieser Aufgabe, hauptsächlich
+indem es die korrekte Führung der Register, der Begleitdokumente sowie
+der Kennzeichnung der Tiere kontrolliert.
+3 Verweigern die Tierhalterinnen oder Tierhalter die Meldung, so kann das
+Amt die Registrierung von Amtes wegen auf ihre Kosten vornehmen; die in
+der Gesetzgebung vorgesehenen Strafen bleiben vorbehalten.
+Art. 21
+Kennzeichnung
+Halterinnen und Halter von Tieren, die gemäss Bundesgesetzgebung
+gekennzeichnet werden müssen, dürfen die Kennzeichen erst mit der
+Genehmigung des Amts entfernen.
+Art. 22
+
+Bestellung von Dokumenten und Kennzeichen
+a) im Allgemeinen
+1 Die Begleitdokumente, die Tierverzeichnisse und die übrigen vom
+eidgenössischen Tierseuchengesetz vorgeschriebenen Dokumente müssen
+von der Halterin oder vom Halter direkt beim Betreiber der TierverkehrDatenbank oder bei anderen vom Amt bezeichneten Organen bestellt
+werden.
+2 Die Kennzeichen müssen von der Tierhalterin oder vom Tierhalter direkt
+beim Betreiber der Tierverkehr-Datenbank bestellt werden.
+Art. 23
+b) bei einer Tierseuche
+Die Kantonstierärztin oder der Kantonstierarzt bezeichnet bei erhöhter
+Seuchengefahr die Organe der Tierseuchenpolizei, welche die rosaroten
+Begleitdokumente vor dem Verstellen der Tiere unterzeichnen müssen.
+Art. 24
+Tierverkehr-Datenbank
+1 Alle in der Bundesgesetzgebung vorgesehenen Meldungen an die
+Tierverkehr-Datenbank müssen von der Tierhalterin oder vom Tierhalter
+direkt beim Betreiber dieser Datenbank vorgenommen werden.
+8
+
+Tierseuchen – V
+
+914.10.11
+
+2 Werden Fehler festgestellt, die der Betreiber der Datenbank nicht beheben
+
+kann, so ergreift das Amt die notwendigen
+Wiederherstellung des ordnungsgemässen Zustands.
+
+Massnahmen
+
+zur
+
+Art. 25
+
+Viehmärkte, Viehausstellungen, Schauen und ähnliche
+Veranstaltungen
+1 Viehmärkte, Viehausstellungen, Viehauktionen, Schauen und ähnliche
+Veranstaltungen von überregionaler, regionaler und lokaler Bedeutung oder
+die länger als einen Tag dauern, bedürfen einer Bewilligung des Amts.
+2
+Sofern es die seuchenpolizeiliche Lage gestattet, kann die
+Kantonstierärztin oder der Kantonstierarzt die Veranstaltungen mit lokaler
+oder regionaler Bedeutung nur einer Meldepflicht unterstellen.
+3 Die Bewilligungsgesuche und Meldungen müssen mindestens 30 Tage vor
+Beginn der Veranstaltung beim Amt eingereicht werden.
+4 Das Amt kann veterinärhygienische Massnahmen anordnen und die
+Organe der Tierseuchenpolizei bezeichnen, die für die Überwachung und
+Kontrolle der Veranstaltung zuständig sind.
+5 Die Bestimmungen der Tierschutzgesetzgebung bleiben vorbehalten.
+
+Art. 26
+Sömmerung
+Die Sömmerungsbedingungen werden in einer Verordnung der Direktion
+geregelt.
+Art. 27
+Wanderherden
+1 Wer Wanderschafherden über das Gebiet mehrerer Gemeinden treiben
+will, muss vorgängig beim Amt ein Gesuch einreichen.
+2 Die Kantonstierärztin oder der Kantonstierarzt erteilt eine Bewilligung,
+wenn die Voraussetzungen der Tierseuchenverordnung des Bundes erfüllt
+sind, und legt in ihrem oder seinem Entscheid die seuchenpolizeilichen
+Massnahmen fest.
+Art. 28
+
+Viehhandel
+
+1 Das Amt nimmt die folgenden Aufgaben in Zusammenhang mit Haupt-
+
+oder Nebenpatenten für den Viehhandel wahr:
+a) Es erteilt die erwähnten Patente, wenn die Bedingungen der
+einschlägigen Gesetzgebung erfüllt sind.
+b) Es kontrolliert regelmässig, ob die Patentinhaberinnen und
+Patentinhaber die gesetzlichen Anforderungen einhalten, und kann
+gegebenenfalls Patente entziehen.
+
+9
+
+Tierseuchen – V
+
+914.10.11
+
+c) Es stellt sicher, dass die Patentinhaberinnen und Patentinhaber die
+erforderlichen Ausbildungen in diesem Bereich besuchen.
+d) Es legt die jährliche Gebühr für das Patent für den Handel mit
+Grossvieh und Pferden auf 200 Franken und für den Handel mit
+Kleinvieh auf 100 Franken fest.
+2 Die Sanima nimmt die folgenden Aufgaben in Zusammenhang mit Hauptoder Nebenpatenten für den Viehhandel wahr:
+a) Sie stellt die Gebühr in Zusammenhang mit ihrer Ausstellung durch das
+Amt in Rechnung und kassiert sie.
+b) Sie führt die entsprechenden Verwaltungsaufgaben aus.
+3 Der kantonale Anteil des Erlöses aus der Schlachtabgabe nach Art. 56a
+TSG wird der Sanima zugewiesen.
+Art. 29
+Besamung
+1 Wer als Besamungstechnikerin oder Besamungstechniker oder als
+Tierhalterin oder Tierhalter im eigenen Betrieb oder im Betrieb der
+Arbeitgeberin oder des Arbeitgebers besamen will, muss vorgängig die
+vorgeschriebene Ausbildung absolvieren und beim Amt ein Gesuch
+einreichen.
+2 Das Amt ist zuständig für die Erteilung der Bewilligungen zur Ausübung
+der künstlichen Besamung.
+Art. 30
+
+Abort
+
+1 Die Tierhalterin oder der Tierhalter meldet jeden Abort von Klauentieren
+
+und Pferden unverzüglich einer Tierärztin oder einem Tierarzt.
+Bei den verwerfenden Tieren, den abortierten Föten und den
+Nachgeburten werden gemäss der Tierseuchenverordnung des Bundes
+amtliche Probenahmen durchgeführt. Bei zusätzlichen Untersuchungen
+muss das Amt – Tiergesundheit – vor dem Versand des Materials an das
+Laboratorium informiert werden.
+3 Die Untersuchungen werden vom Biologielaboratorium durchgeführt und
+vom Amt koordiniert.
+4
+Die Sanima übernimmt die Kosten der Probenahmen und
+Laboruntersuchungen für versicherte Tierhalterinnen und Tierhalter.
+2
+
+10
+
+Tierseuchen – V
+
+914.10.11
+
+7. KAPITEL
+Einsatzgruppe
+Art. 31
+
+Bildung
+
+Die Direktion bildet auf Antrag des Amts eine Einsatzgruppe aus
+mindestens 16 Personen.
+
+1
+
+2 Der Einsatzgruppe gehören mindestens an:
+
+a) die Gruppenleiterin oder der Gruppenleiter und deren oder dessen
+Stellvertreterin oder Stellvertreter;
+b) die Materialchefin oder der Materialchef und deren oder dessen
+Stellvertreterin oder Stellvertreter;
+c) zwei amtliche Tierärztinnen oder Tierärzte;
+d) drei im Schlachten von Tieren ausgebildete Personen;
+e) drei mit dem Viehtrieb vertraute Personen;
+f) zwei auf die Desinfektion von Räumen und Fahrzeugen spezialisierte
+Personen;
+g) zwei Hilfspersonen.
+Die
+Wildhüterinnen-Fischereiaufseherinnen
+und
+WildhüterFischereiaufseher können bei Einsätzen der Einsatzgruppe beigezogen
+werden. Gegebenenfalls unterstehen sie der Verpflichtung nach Artikel 34.
+4 Die Kantonstierärztin oder der Kantonstierarzt legt den Rahmen des
+Auftrags und der Aufgaben der Einsatzgruppe fest und überwacht deren
+Ausführung.
+3
+
+Art. 32
+Ausbildung
+1 Das Amt organisiert Einsatzkurse und praktische Übungen, wenn möglich
+in Zusammenarbeit mit anderen Kantonen.
+2 Die Teilnahme an den Kursen und praktischen Übungen ist obligatorisch.
+3 Die Sanima und das Amt übernehmen die Ausbildungskosten.
+
+Art. 33
+
+Ausrüstung
+
+1 Die Sanima schafft das nötige Material für die Einsatzgruppe an.
+
+Dazu berücksichtigt sie die Anweisungen des Bundesamts für
+Lebensmittelsicherheit und Veterinärwesen und die Möglichkeiten
+interkantonaler Zusammenarbeit.
+
+2
+
+11
+
+Tierseuchen – V
+
+914.10.11
+
+Art. 34
+Mobilisierung und Einsatz
+Im Falle einer Tierseuche müssen die Mitglieder der Einsatzgruppe auf
+Anforderung der Kantonstierärztin oder des Kantonstierarztes sofort
+mobilisierbar sein und ihr oder ihm zur Verfügung stehen.
+Art. 35
+
+Vergütung
+
+Die Mitglieder der Einsatzgruppe, die nicht Mitarbeiterinnen oder
+Mitarbeiter des öffentlichen Diensts sind, werden gemäss den
+Bestimmungen über die öffentlichen Nebenämter entschädigt.
+2 Die Kosten werden der Sanima auferlegt, sofern sie nach dem Gesetz über
+die Nutztierversicherung gedeckt werden können.
+3 Die Entlöhnung und die Entschädigung der Einsatzgruppe werden in der
+Verordnung über die Verfahrenskosten des Amts (Art. 38) geregelt.
+1
+
+Art. 36
+
+Zusammenarbeit mit der Einsatzgruppe
+a) Grundsatz
+Muss die Einsatzgruppe aufgeboten werden, so kann die Kantonstierärztin
+oder der Kantonstierarzt die übrigen Verwaltungseinheiten des Staates, die
+Oberämter, die Gemeinden und die nichtamtlichen Tierärztinnen und
+Tierärzte beiziehen, um am Standort des Seuchenherds oder an der Grenze
+der Schutzzone einzugreifen.
+
+Art. 37
+b) Führung in Notlagen
+1 Liegt ein Seuchenereignis vor, welches das Amt mit seinen eigenen
+Mitteln und der Verstärkung durch die übrigen Verwaltungseinheiten des
+Staates nicht mehr kontrollieren kann, so informiert die Kantonstierärztin
+oder der Kantonstierarzt die Chefin oder den Chef des KFO.
+2 Die Chefin oder der Chef des KFO übernimmt die Führung des
+Ereignisses; die Kantonstierärztin oder der Kantonstierarzt gewährleistet
+die fachliche Führung.
+3 Die Bestimmungen im Bereich des Bevölkerungsschutzes bleiben
+vorbehalten.
+8. KAPITEL
+Verfahrenskosten
+Art. 38
+Die Verfahrenskosten des Amts werden in einer besonderen Verordnung
+geregelt.
+
+12
+
+Tierseuchen – V
+
+914.10.11
+
+9. KAPITEL
+Schlussbestimmungen
+Art. 39
+
+Aufhebung bisherigen Rechts
+
+Es werden aufgehoben:
+a) der
+Ausführungsbeschluss
+vom
+9.
+Februar
+1971
+zur
+Bundesgesetzgebung über die Tierseuchen (SGF 914.10.11);
+b) der Beschluss vom 1. Dezember 1998 über die Kreistierärzte (SGF
+914.10.31);
+c) die Verordnung vom 27. Dezember 1993 über das Sammeln und
+Verwerten von Abfällen als Tierfutter (SGF 914.10.511);
+d) der Beschluss vom 9. Februar 1954 betreffend Abgrenzung der
+Viehinspektoratskreise von Plaffeien, Plasselb, Jaun, Charmey, Cerniat
+und La Roche (SGF 914.11.13);
+e) die Verordnung vom 17. Oktober 2007 über die Einbindung des
+Kantons
+Freiburg
+in
+die
+Überwachungszone
+für
+die
+Blauzungenkrankheit und die vorbeugenden Massnahmen (SGF
+914.11.141);
+f) die Verordnung vom 4. Februar 2003 über die Entschädigungen im
+Rahmen der Bekämpfung der Lungenkrankheiten der Schweine (SGF
+914.20.36);
+g) der Ausführungsbeschluss vom 24. Oktober 1938 zum Gesetz vom 2.
+Dezember 1899 über den Viehhandel, teilweise abgeändert durch die
+Gesetze vom 11. März 1921 und 17. November 1923 (SGF 914.3.21).
+Art. 40
+
+Änderungen
+a) Subventionen
+Das Subventionsreglement vom 22. August 2000 (SGF 616.11) wird wie
+folgt geändert:
+…
+Art. 41
+
+b) Tierschutz
+
+Das Tierschutzreglement vom 3. Dezember 2012 (SGF 725.11) wird wie
+folgt geändert:
+…
+Art. 42
+
+c) Hundehaltung
+
+Das Reglement vom 11. März 2008 über die Hundehaltung (SGF 725.31)
+wird wie folgt geändert:
+13
+
+Tierseuchen – V
+
+914.10.11
+
+…
+Art. 43
+d) Tierärztliche Apotheken
+Die Verordnung vom 9. März 2010 über die Heilmittel (SGF 821.20.21)
+wird wie folgt geändert:
+…
+Art. 44
+e) Trinkwasser
+Das Reglement vom 18. Dezember 2012 über das Trinkwasser (SGF
+821.32.11) wird wie folgt geändert:
+…
+Art. 45
+
+f) Entschädigung der nichtamtlichen Tierärztinnen
+und Tierärzte
+Die Verordnung vom 11. Februar 2008 über die Entschädigungen der
+Tierärzte für die Bekämpfung von Tierseuchen und die amtlichen
+Verrichtungen für die SANIMA (SGF 914.10.17) wird wie folgt geändert:
+…
+Art. 46
+
+g) Prämien und Gebühren für die Entsorgung tierischer Abfälle
+
+Die Verordnung vom 16. April 2013 über die Prämien und Gebühren für
+die Entsorgung tierischer Abfälle (SGF 914.10.66) wird wie folgt geändert:
+…
+Art. 47
+
+h) Nutztierversicherung
+
+Die Ausführungsverordnung vom 3. November 2003 zum Gesetz über die
+Nutztierversicherung (SGF 914.20.11) wird wie folgt geändert:
+…
+Art. 48
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Mai 2014 in Kraft.
+
+14
