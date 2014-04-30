@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "616.11"
 title: "Subventionsreglement"
 lang: "de"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/23018/de"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/23019/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5232"
 format: "pdf"
 ---
@@ -394,8 +394,7 @@ FH
 
 Grossratsgesetz vom 6. September 2006
 Art. 26 Abs. 4 und 169 sowie Buchstabe C des
-Anhangs: Beitrag an die Deckung der Sekretariats- und
-Betriebskosten der Fraktionen
+Anhangs: Beitrag an die Deckung der Sekretariatsund Betriebskosten der Fraktionen
 Ausführungsgesetz vom 8. Oktober 1992 zur
 Bundesgesetzgebung über die Hilfe an Opfer von
 Straftaten
@@ -432,11 +431,12 @@ Schweizerischen Zivilgesetzbuch (EGZGB)
 Art. 6 Abs. 5: Beitrag an die Finanzierung von
 Organisationen, die Urheberinnen und Urheber und
 Opfer von Gewalt, Drohungen oder Nachstellungen
-betreuen, sowie der von ihnen angebotenen Therapien
+betreuen, sowie der von ihnen angebotenen
+Therapien
 Art. 10: Subventionen an die Ehe- und
 Familienberatungsstellen
-Art. 12 Abs. 2: Subventionen für die Aufsicht über die
-Aufnahmeplätze von Pflegekindern
+Art. 12 Abs. 2: Subventionen für die Aufsicht über
+die Aufnahmeplätze von Pflegekindern
 Gesetz vom 23. Mai 1985 über den Kindergarten, die
 Primarschule
 und
@@ -444,38 +444,26 @@ die
 Orientierungsschule
 (Schulgesetz)
 Art. 108 Abs. 2: Subventionen an die Gemeinden für
-die
-Kosten
-des
-schulpsychologischen,
-des
+die Kosten des schulpsychologischen, des
 logopädischen und psychomotorischen Dienstes
-Gesetz
-vom
-11.
-April
-1991
-über
-den
+Gesetz vom 11. April 1991 über den
 Mittelschulunterricht
 Art. 71 Abs. 1: Subventionen an Privatschulen
 Gesetz vom 11. Oktober 2005 über Beiträge an
 Schulbauten für den Kindergarten, die Primarschule
 und die Orientierungsschule
-Art. 1 Abs. 1: Beiträge des Kantons an die Gemeinden
-und Gemeindeverbände für Schulbauten
+Art. 1 Abs. 1: Beiträge des Kantons an die
+Gemeinden und Gemeindeverbände für Schulbauten
 …
-Gesetz vom 13. Dezember 2007 über die Berufsbildung
-(BBiG)
-Art. 23 Abs. 3: Finanzhilfen zugunsten von Anbietern
-der Bildung in beruflicher Praxis (Lernende mit
-grösseren Schwierigkeiten)
+Gesetz vom 13. Dezember 2007 über die
+Berufsbildung (BBiG)
+Art. 23 Abs. 3: Finanzhilfen zugunsten von
+Anbietern der Bildung in beruflicher Praxis
+(Lernende mit grösseren Schwierigkeiten)
 Art. 66 Abs. 1: Beiträge des Staates für die
 Verwaltung, den Unterhalt und den Betrieb der
 Infrastrukturen für die betrieblich organisierte
 Weiterbildung
-Art. 67 Abs. 1: Beitrag des Staates für den Erwerb und
-den Bau neuer Infrastrukturen
 
 616.11
 
@@ -492,7 +480,7 @@ A
 FH
 
 A
-A
+
 8
 
 Subventionsreglement
@@ -510,12 +498,14 @@ Subventionsreglement
 
 482.1
 
+Art. 67 Abs. 1: Beitrag des Staates für den Erwerb
+und den Bau neuer Infrastrukturen
 Art. 71 Abs. 1: Beiträge für die überbetrieblichen
 Kurse, die berufliche Weiter- und Fortbildung
-Gesetz vom 14. Februar 2008 über die Stipendien und
-Studiendarlehen (StiG)
-Art. 1: Stipendien und Studiendarlehen für Personen in
-Ausbildung, deren Mittel beschränkt sind
+Gesetz vom 14. Februar 2008 über die Stipendien
+und Studiendarlehen (StiG)
+Art. 1: Stipendien und Studiendarlehen für Personen
+in Ausbildung, deren Mittel beschränkt sind
 Gesetz vom 21. November 1997 über die
 Erwachsenenbildung (ErBG)
 Art. 6 Abs. 1 und Art. 7 Abs. 1: Subventionen für die
@@ -530,10 +520,13 @@ Nationalmannschaft angehören
 Art. 8: Unterstützung des Baus von Sportanlagen von
 kantonaler und nationaler Bedeutung durch den Staat
 Art. 9: Unterstützung von Sportveranstaltungen von
-kantonsübergreifender, nationaler oder internationaler
-Bedeutung durch den Staat
+kantonsübergreifender,
+nationaler
+oder
+internationaler Bedeutung durch den Staat
 
 616.11
+A
 FH
 
 IB
@@ -557,14 +550,10 @@ Finanzierung der durch Drittpersonen gegründeten
 kulturellen Institutionen
 Gesetz vom 7. November 1991 über den Schutz der
 Kulturgüter
-Art. 13 Abs. 1 und 2: Beteiligung des Staates an den
-Kosten der Erhaltung geschützter Kulturgüter
 
 FH
 
 FH
-
-A
 
 9
 
@@ -574,6 +563,8 @@ Subventionsreglement
 
 514.2
 
+Art. 13 Abs. 1 und 2: Beteiligung des Staates an den
+Kosten der Erhaltung geschützter Kulturgüter
 Art. 13 Abs. 1 und 2: Beteiligung des Staates an den
 Kosten der Restauration geschützter Kulturgüter
 Art. 33 Bst. d: Beteiligung des Staates an der
@@ -597,7 +588,9 @@ Art. 1: Subventionen für die Schiessübungen
 52.1
 616.12
 
-616.11
+741.1
+
+A
 FH
 
 A
@@ -614,11 +607,9 @@ Art. 1: Geringfügige Finanzhilfen
 
 FH
 
-741.1
-
 Strassengesetz vom 15. Dezember 1967
-Art. 136 Abs. 1: Beiträge des Staates an die Kosten für
-die Sanierung von gefährlichen Bahnübergängen
+Art. 136 Abs. 1: Beiträge des Staates an die Kosten
+für die Sanierung von gefährlichen Bahnübergängen
 
 FH
 
@@ -632,28 +623,25 @@ Energiegesetz vom 9. Juni 2000
 Art. 23 Abs. 2: Subventionen für Massnahmen zur
 sparsamen und rationellen Energienutzung und zur
 Nutzung erneuerbarer Energien
-Art. 24 Abs. 1 und 2: Subventionen für Forschung und
-Entwicklung im Energiebereich
+Art. 24 Abs. 1 und 2: Subventionen für Forschung
+und Entwicklung im Energiebereich
 
 780.1
 
+616.11
+
 Verkehrsgesetz vom 20. September 1994
-Art. 35 Bst. a: Beiträge für die Untersuchungen, die für
-die Erstellung der Rahmenentwürfe und die
-Verwirklichung der Investitionen im Verkehrsbereich
-notwendig sind
-Art.
-36:
-Beiträge
-für
-Investitionen
+Art. 35 Bst. a: Beiträge für die Untersuchungen, die
+für die Erstellung der Rahmenentwürfe und die
+Verwirklichung
 der
-Transportunternehmen des Regionalverkehrs
+Investitionen
+im
+Verkehrsbereich notwendig sind
 
 FH
 FH
 
-FH
 FH
 10
 
@@ -663,6 +651,15 @@ Subventionsreglement
 
 812.1
 
+812.18
+
+Art.
+36:
+Beiträge
+für
+Investitionen
+der
+Transportunternehmen des Regionalverkehrs
 Art. 37: Beiträge für die von regionalen
 Verkehrsverbunden vorgesehenen Investitionen
 Art. 39 und 40 Abs. 1: Betriebsbeiträge an
@@ -681,10 +678,11 @@ Art. 43 Abs. 1: Beiträge zur Anschaffung von
 Spezialfahrzeugen für den Behindertentransport
 Gesetz vom 7. September 2011 über belastete
 Standorte
-Art. 28: Beiträge für die Untersuchung, Überwachung
-und Sanierung von ehemaligen Deponien
-Art. 29: Beiträge für die Untersuchung, Überwachung
-und Sanierung von Schiessanlagen
+Art. 28: Beiträge für die Untersuchung,
+Überwachung und Sanierung von ehemaligen
+Deponien
+Art. 29: Beiträge für die Untersuchung,
+Überwachung und Sanierung von Schiessanlagen
 Art. 31: Vorschüsse für die Kosten der
 Voruntersuchung
 Gewässergesetz vom 18. Dezember 2009 (GewG)
@@ -704,23 +702,18 @@ Fliessgewässern und Seen
 Art. 48: Zusätzliche Subventionen für Wild- und
 Gebirgsbäche sowie für Bodenverbesserungsarbeiten
 Art. 49: Zusätzliche Subventionen für die
-Revitalisierung und den Unterhalt von Fliessgewässern
+Revitalisierung
+und
+den
+Unterhalt
+von
+Fliessgewässern
 Art. 54: Beiträge an Bauwerke für die konzessionierte
 Schifffahrt
 
-812.18
-
-…
-
-821.0.1
-
-Gesundheitsgesetz vom 16. November 1999
-Art. 28 Abs. 2: Subventionen an Projekte zur
-Gesundheitsförderung und Prävention und an die auf
-diesem Gebiet tätigen Institutionen
-
 616.11
 FH
+FH
 A
 FH
 FH
@@ -736,17 +729,14 @@ FH
 FH
 FH
 
-FH
+…
 
 11
 
 Subventionsreglement
 
-Art. 98 Abs. 1: Subventionen für die Schulen und die
-Ausund
-Weiterbildungsprogramme
-im
-Gesundheitssektor
+821.0.1
+
 822.0.1
 823.1
 
@@ -756,29 +746,40 @@ Gesundheitssektor
 
 834.2.1
 
-834.2.2
-835.1
-
+Gesundheitsgesetz vom 16. November 1999
+Art. 28 Abs. 2: Subventionen an Projekte zur
+Gesundheitsförderung und Prävention und an die auf
+diesem Gebiet tätigen Institutionen
+Art. 98 Abs. 1: Subventionen für die Schulen und die
+Ausund
+Weiterbildungsprogramme
+im
+Gesundheitssektor
 …
 Gesetz vom 8. September 2005 über die Hilfe und
 Pflege zu Hause (HPflG)
 Art. 16 Abs. 2: Beiträge für die Hilfe und Pflege zu
 Hause
-Art. 17: Subventionen für weitere Massnahmen für den
-Verbleib zu Hause
+Art. 17: Subventionen für weitere Massnahmen für
+den Verbleib zu Hause
 Sozialhilfegesetz vom 14. November 1991
 Art. 32: Sozialhilfebeiträge an die Gemeinden für
 Personen mit Wohnsitz im Kanton
-Art. 32a Bst. a und b: Subventionen an die Gemeinden
-für die Kosten der Eingliederungsmassnahmen
+Art. 32a Bst. a und b: Subventionen an die
+Gemeinden
+für
+die
+Kosten
+der
+Eingliederungsmassnahmen
 Art. 32a Bst. d: Subventionen für die Kosten der
 spezialisierten Sozialdienste, denen die Gewährung
 von Sozialhilfe an gewisse Personengruppen
 übertragen wurde
 Art. 33: Sozialhilfe an Personen ohne Wohnsitz im
 Kanton
-Gesetz vom 20. Mai 1986 für Hilfe an Sonderheime für
-Behinderte oder Schwererziehbare
+Gesetz vom 20. Mai 1986 für Hilfe an Sonderheime
+für Behinderte oder Schwererziehbare
 Art. 7 Abs. 1: Betriebsbeiträge an Sonderheime für
 Behinderte oder Schwererziehbare und professionelle
 Pflegefamilien
@@ -786,10 +787,12 @@ Gesetz vom 23. März 2000 über Pflegeheime für
 Betagte
 Art. 22 Abs. 1: Beiträge an die Betreuungskosten in
 Pflegeheimen
+Art. 27 Abs. 3: Finanzhilfen für die Tagesstätten
 
 616.11
 
 FH
+FH
 
 A
 FH
@@ -803,32 +806,15 @@ IB
 FH
 
 IB
-
-Art. 27 Abs. 3: Finanzhilfen für die Tagesstätten
-
-FH
-
-...
-Gesetz vom 9. Juni 2011 über die familienergänzenden
-Tagesbetreuungseinrichtungen (FBG)
-Art. 9 Abs. 1: Finanzieller Beitrag für vorschulische
-Betreuungseinrichtungen
-
 FH
 
 12
 
 Subventionsreglement
 
-Art. 13 Abs. 1 und 2: Finanzieller Beitrag für
-besondere Betreuung
-Art. 14 Abs. 1 und 15 Abs.1: Beiträge für die
-Grundausbildung
-und
-Weiterbildung
-des
-pädagogischen Fachpersonals der familienergänzenden
-Tagesbetreuungseinrichtungen
+834.2.2
+835.1
+
 835.5
 
 836.1
@@ -839,9 +825,29 @@ Tagesbetreuungseinrichtungen
 
 842.1.1
 
-842.2.4
-866.1.1
-
+...
+Gesetz
+vom
+9.
+Juni
+2011
+über
+die
+familienergänzenden Tagesbetreuungseinrichtungen
+(FBG)
+Art. 9 Abs. 1: Finanzieller Beitrag für vorschulische
+Betreuungseinrichtungen
+Art. 13 Abs. 1 und 2: Finanzieller Beitrag für
+besondere Betreuung
+Art. 14 Abs. 1 und 15 Abs.1: Beiträge für die
+Grundausbildung
+und
+Weiterbildung
+des
+pädagogischen
+Fachpersonals
+der
+familienergänzenden Tagesbetreuungseinrichtungen
 Jugendgesetz vom 12. Mai 2006 (JuG)
 Art.
 11
@@ -857,33 +863,28 @@ Familienumfeld
 Gesetz vom 26. September 1990 über die
 Familienzulagen
 Art. 24 Abs. 1: Familienzulagen zugunsten der
-nichterwerbstätigen
-Personen
-in
-bescheidenen
+nichterwerbstätigen Personen in bescheidenen
 Verhältnissen
 Gesetz vom 9. September 2010 über die
 Mutterschaftsbeiträge (MBG)
 Art. 2: Ergänzender Mutterschaftsbeitrag
-Art. 6: Mutterschaftsbeitrag im Bedarfsfall für Frauen
-in wirtschaftlich bescheidenen Verhältnissen
+Art. 6: Mutterschaftsbeitrag im Bedarfsfall für
+Frauen in wirtschaftlich bescheidenen Verhältnissen
 Gesetz
 vom
 16.
 November
 1965
 über
-Ergänzungsleistungen zur Alters-, Hinterlassenen- und
-Invalidenversicherung
+Ergänzungsleistungen zur Alters-, Hinterlassenenund Invalidenversicherung
 Art. 15 Abs. 1: Beitrag des Staates an die
-Ergänzungsleistungen zur Alters-, Hinterlassenen- und
-Invalidenversicherung
+Ergänzungsleistungen zur Alters-, Hinterlassenenund Invalidenversicherung
 Ausführungsgesetz vom 24. November 1995 zum
 Bundesgesetz über die Krankenversicherung (KVGG)
-Art. 10 Abs.1: Subventionen zur Prämienverbilligung
-in der Krankenversicherung
 
 616.11
+
+FH
 FH
 
 FH
@@ -897,67 +898,61 @@ IB
 IB
 
 IB
+
+13
+
+Subventionsreglement
+
+842.2.4
+866.1.1
+
+866.1.4
+87.2
+
+900.1
+
+Art. 10 Abs.1: Subventionen zur Prämienverbilligung
+in der Krankenversicherung
 
 IB
 
 …
 Gesetz vom 6. Oktober 2010 über die Beschäftigung
 und den Arbeitsmarkt (BAMG)
-
-13
-
-616.11
-
-Subventionsreglement
-
 Art. 79 Abs. 1: Subventionen für die kantonalen
 Massnahmen zur beruflichen Eingliederung von
 Stellensuchenden und Arbeitslosen
-866.1.4
-87.2
 
-900.1
+FH
+
+…
+Gesetz vom 26. September 1985 über die
+Sozialwohnbauförderung
+Art.
+5
+Abs.
+1:
+Zusatzhilfe
+zur
+Sozialwohnbauförderung
+Gesetz vom 3. Oktober 1996 über die
+Wirtschaftsförderung (WFG)
+Art. 7 Abs. 1 und 11: Finanzielle Beiträge für die
+Gründung, die Ansiedlung und die Erweiterung von
+Unternehmen und für die Innovationsförderung
+Art. 9 Abs. 1: Verbürgung von Investitionskrediten
+Art. 14 Abs. 1: Investitionshilfe zur Verbesserung
+der regionalen Attraktivität
+Art. 15 Abs. 2: Beiträge für den Erwerb und die
+Erschliessung von Grundstücken, für den Erwerb,
+den Bau und die Bereitstellung von Gebäuden
 
 900.3
 
 901.1
 910.1
 
-…
-Gesetz vom 26. September
-Sozialwohnbauförderung
-
-1985
-
-über
-
-FH
-
-die
-
-Art. 5 Abs. 1: Zusatzhilfe zur Sozialwohnbauförderung
-Gesetz
-vom
-3.
-Oktober
-1996
-über
-die
-Wirtschaftsförderung (WFG)
-Art. 7 Abs. 1 und 11: Finanzielle Beiträge für die
-Gründung, die Ansiedlung und die Erweiterung von
-Unternehmen und für die Innovationsförderung
-
-FH
-
-Art. 9 Abs. 1: Verbürgung von Investitionskrediten
-Art. 14 Abs. 1: Investitionshilfe zur Verbesserung der
-regionalen Attraktivität
-Art. 15 Abs. 2: Beiträge für den Erwerb und die
-Erschliessung von Grundstücken, für den Erwerb, den
-Bau und die Bereitstellung von Gebäuden
-
-FH
+616.11
 
 …
 Art. 19b Abs. 2: Finanzielle Beiträge für Initiativen,
@@ -971,6 +966,8 @@ FH
 
 FH
 FH
+FH
+FH
 
 FH
 
@@ -980,22 +977,6 @@ FH
 Gesetz vom 3. Oktober 2006 über die Landwirtschaft
 (LandwG)
 Art. 16 ff.: Landwirtschaftsfonds
-Art. 23 ff.: Förderung und wirtschaftliche
-Entwicklung
-
-FH
-
-Art. 30 ff.: Sömmerungsbeiträge
-
-FH
-
-Art. 35 ff.: Anbaumethoden und -techniken
-
-FH
-
-Art. 39: Betriebshilfen für Betriebe in Schwierigkeiten
-
-FH
 
 FH
 
@@ -1004,6 +985,8 @@ FH
 Subventionsreglement
 
 910.11
+
+914.10.11
 
 914.10.6
 
@@ -1015,19 +998,50 @@ Subventionsreglement
 
 616.11
 
+Art. 23 ff.: Förderung und wirtschaftliche
+Entwicklung
+
+FH
+
+Art. 30 ff.: Sömmerungsbeiträge
+
+FH
+
+Art. 35 ff.: Anbaumethoden und -techniken
+Art.
+39:
+Betriebshilfen
+für
+Betriebe
+in
+Schwierigkeiten
 Landwirtschaftsreglement (LandwR) vom 27. März
 2007
+
+FH
+
 Art. 5: Marktentlastung
+
+FH
+
+Tierseuchenverordnung vom 8. April 2014 (TiersV)
+Art.
+18:
+finanzielle
+Unterstützung
+für
+Tiergesundheitsdienste
 Ausführungsgesetz vom 22. Mai 1997 zur
 Bundesgesetzgebung über die Entsorgung tierischer
 Abfälle
-Art. 14 Abs. 1: Beiträge an die Infrastruktur-, Betriebsund Entsorgungskosten tierischer Abfälle
+Art. 14 Abs. 1: Beiträge an die Infrastruktur-,
+Betriebs- und Entsorgungskosten tierischer Abfälle
 Gesetz vom 13. Februar 2003 über die
 Nutztierversicherung (NTVG)
 Art. 21 Abs. 2: Beteiligung des Staats an den Kosten
 der Tierseuchenbekämpfung und der ausgerichteten
-Entschädigungen sowie an den Verwaltungskosten der
-Sanima
+Entschädigungen sowie an den Verwaltungskosten
+der Sanima
 Gesetz
 vom
 30.
@@ -1040,37 +1054,15 @@ Art. 179 Abs. 1: Ordentliche Subventionen für
 freiwillige Bodenverbesserungen
 Art. 179 Abs. 1: Ordentliche Subventionen für
 angeordnete Bodenverbesserungen
-
-FH
-
 Art. 179 Abs. 1: Subventionen für Hofdüngeranlagen
 Art. 188: Subventionen aus dem Fonds für
 Bodenverbesserungen
 Gesetz vom 2. März 1999 über den Wald und den
 Schutz vor Naturereignissen (WSG)
-Art. 64: kantonale Subventionen für die Verjüngung und
-die Jungwaldpflege, Massnahmen im Zusammenhang
-mit der Erholungsfunktion in den Wäldern,
-Massnahmen zur Gewährleistung der Qualität von
-Grundwasser und Trinkwasserquellen im Wald, die
-Erstellung und regelmässige Instandstellung forstlicher
-Infrastrukturanlagen, Massnahmen zur Verbesserung
-der Bewirtschaftungsbedingungen, die Verhütung und
-Behebung von Schäden im Nichtschutzwald, die
-Förderung
-der
-vermehrten
-Verwendung
-von
-einheimischem
-Holz,
-die
-Beratung
-der
-Waldeigentümerinnen und Waldeigentümer und die
-Signalisation von Waldstrassen
 
-A
+FH
+
+FH
 
 A
 
@@ -1078,17 +1070,31 @@ A
 
 FH
 A
-
+A
 FH
 
-FH
 15
-
-616.11
 
 Subventionsreglement
 
-Art. 64b: Subventionen
+Art. 64: kantonale Subventionen für die Verjüngung
+und
+die
+Jungwaldpflege,
+Massnahmen
+im
+Zusammenhang mit der Erholungsfunktion in den
+Wäldern, Massnahmen zur Gewährleistung der
+Qualität von Grundwasser und Trinkwasserquellen im
+Wald, die Erstellung und regelmässige Instandstellung
+forstlicher Infrastrukturanlagen, Massnahmen zur
+Verbesserung der Bewirtschaftungsbedingungen, die
+Verhütung und Behebung von Schäden im
+Nichtschutzwald, die Förderung der vermehrten
+Verwendung von einheimischem Holz, die Beratung
+der Waldeigentümerinnen und Waldeigentümer und
+die Signalisation von Waldstrassen
+Art. 64b: Subventionen für den Schutz vor
 Naturereignissen
 
 923.1
@@ -1099,19 +1105,14 @@ Naturereignissen
 
 97.1
 
-für
+616.11
 
-den
-
-Schutz
-
-vor
-
+FH
 A
 
 Art. 64c: Subventionen für Schutzwälder
-Art. 64d: Subventionen für die biologische Vielfalt des
-Waldes
+Art. 64d: Subventionen für die biologische Vielfalt
+des Waldes
 
 FH
 
@@ -1120,8 +1121,8 @@ Art. 64e: Subventionen für die Waldwirtschaft
 FH
 
 Gesetz vom 15. Mai 1979 über die Fischerei
-Art. 41 Bst. d: Finanzielle Massnahmen zur Förderung
-des Absatzes inländischer Fische
+Art. 41 Bst. d: Finanzielle Massnahmen zur
+Förderung des Absatzes inländischer Fische
 Gesetz vom 17. März 2010 über die Ausübung der
 Prostitution
 Art. 15 und Art. 16: Subventionen für Institutionen,
@@ -1137,9 +1138,6 @@ Art. 48 Abs. 1: Jährlicher Beitrag des Kantons an den
 Tourismusförderungsfonds
 Gesetz vom 5. Oktober 2011 über die internationale
 Entwicklungszusammenarbeit und humanitäre Hilfe
-Art. 10: Finanzhilfen zur Unterstützung von Projekten
-privater und öffentlicher Institutionen, die den Zielen
-des Gesetzes entsprechen
 
 A
 
@@ -1149,14 +1147,18 @@ FH
 
 A
 FH
-FH
-
 FH
 
 16
 
 Subventionsreglement
 
+Art. 10: Finanzhilfen zur Unterstützung von
+Projekten privater und öffentlicher Institutionen, die
+den Zielen des Gesetzes entsprechen
+
 616.11
+
+FH
 
 17
