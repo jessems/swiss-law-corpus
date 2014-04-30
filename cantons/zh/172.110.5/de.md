@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.5"
 title: "Organisationsverordnung der Gesundheitsdirektion"
 lang: "de"
-version: "2011-11-01"
-source: "https://www.lexfind.ch/tolv/133667/de"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/133668/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23844"
 format: "pdf"
 ---
@@ -30,23 +30,23 @@ f. die Kommunikation.
 
 2. Teil: Gliederung der Direktion
 § 2. 1 Die Direktion gliedert sich in folgende Verwaltungseinhei- Verwaltungseinheiten
-ten (Organigramm siehe Anhang 1):
+ten (Organigramm siehe Anhang 1):7
 Geschäftsfelder:
-1. Generalsekretariat,
-2. Gesundheitsversorgung,
-3. Medizin,
-4. Dienstleistung.
+1. Generalsekretariat (GS),
+2. Gesundheitsversorgung (GV),
+3. Medizin (MED),
+4. Dienstleistung (DL).
 Betriebe:
-1. Psychiatrische Universitätsklinik Zürich,
-2. Integrierte Psychiatrie Winterthur – Zürcher Unterland,
-3. Kinder- und Jugendpsychiatrischer Dienst.
+1. Psychiatrische Universitätsklinik Zürich (PUK),
+2. Integrierte Psychiatrie Winterthur – Zürcher Unterland (ipw),
+3. Kinder- und Jugendpsychiatrischer Dienst (KJPD).
 Ämter:
-1. Kantonsapotheke,
-2. Kantonale Heilmittelkontrolle,
-3. Kantonales Labor,
-4. Veterinäramt.
+1. Kantonsapotheke (KAZ),
+2. Kantonale Heilmittelkontrolle (KHZ),
+3. Kantonales Labor (KLZ),
+4. Veterinäramt (VETA).
 
-1. 1. 12 - 75
+1. 7. 14 - 85
 
 1
 
@@ -138,7 +138,7 @@ nicht beeinträchtigt wird,
 b. die Abgeltung die vollen Kosten deckt.
 2 Vorbehalten bleiben §§ 13 Abs. 1 lit. c und 14 Abs. 1 lit. e.
 
-1. 1. 12 - 75
+1. 7. 14 - 85
 
 3
 
@@ -226,7 +226,7 @@ und Ämtern erfolgt die Unterzeichnung in deren Namen. In den übrigen Fällen e
 im Geschäftsfeld, im Betrieb oder im Amt schriftlich.
 3 Verträge bedürfen der Doppelunterschrift.
 
-1. 1. 12 - 75
+1. 7. 14 - 85
 
 5
 
@@ -264,14 +264,13 @@ Zuständigkeit
 
 § 18. 1 Zu Sachverhalten von grosser politischer Tragweite, insbesondere zu Gesetzesvorhaben, Grossprojekten und zu besonderen Vorkommnissen äussern sich gegenüber den Medien die Direktionsvorsteherin oder der Direktionsvorsteher, die Generalsekretärin oder der
 Generalsekretär sowie die Mitarbeiterinnen und Mitarbeiter der Kommunikationsabteilung der Direktion. Vorbehalten bleibt die ausdrückliche Delegation durch die Vorgenannten an weitere Personen im Einzelfall.
-
-6
+2 Ohne ausdrückliche Delegation im Einzelfall äussern sich die Leiterinnen und Leiter der Verwaltungseinheiten sowie die Präsidentinnen und Präsidenten der administrativ angegliederten Einheiten gegen6
 
 Organisationsverordnung der Gesundheitsdirektion
 
 172.110.5
 
-2 Ohne ausdrückliche Delegation im Einzelfall äussern sich die Leiterinnen und Leiter der Verwaltungseinheiten sowie die Präsidentinnen und Präsidenten der administrativ angegliederten Einheiten gegenüber Medien zu reinen Fachfragen im jeweiligen Zuständigkeitsbereich.
+über Medien zu reinen Fachfragen im jeweiligen Zuständigkeitsbereich.
 Die Delegation an Mitarbeitende der Verwaltungseinheit ist zulässig.
 Gleiches gilt für die Kantonszahnärztin oder den Kantonszahnarzt, das
 Institut für Sozial- und Präventivmedizin und die Beratungsstelle für
@@ -281,7 +280,6 @@ Parteien erfolgt grundsätzlich über die Direktionsvorsteherin oder den
 Direktionsvorsteher bzw. in ihrem oder seinem Auftrag. Soweit es sich
 nicht um reine Fachfragen handelt, sind entsprechende Kontakte an
 die Direktionsvorsteherin oder den Direktionsvorsteher weiterzuleiten.
-
 § 19. Die Betriebe, Ämter und administrativ angegliederten Ein- Medienmitteiheiten stellen Medienmitteilungen und Einladungen zu Medienkonfe- lungen und
 renzen zu Sachverhalten nach § 18 Abs. 1 vorgängig der Kommunika- -konferenzen
 tionsabteilung der Direktion zur Prüfung zu. Diese leitet sie an die
@@ -306,16 +304,18 @@ Inkrafttreten: 1. November 2011.
 3 LS 170.4.
 4 LS 172.11.
 5 LS 611.2.
+6 LS 916.21.
+7 Fassung gemäss Vfg. vom 25. Februar 2014 (OS 69, 215; ABl 2014-03-14). In
+Kraft seit 1. Mai 2014.
 2
 
-1. 1. 12 - 75
+1. 7. 14 - 85
 
 7
 
-Anhang 1: Organigramm
+Anhang 1: Organigramm (§ 2)7
 
-* Mitglied der Geschäftsleitung
-Stand: 1. 11. 2011
+Gesundheitsdirektion
 
 172.110.5
 
@@ -329,57 +329,43 @@ Organisationsverordnung der Gesundheitsdirektion
 
 Anhang 2: Übersicht über die administrativ angegliederten
 Einheiten (Kommissionen des Regierungsrates
-und Konsultativorgane der Gesundheitsdirektion)
+und Konsultativorgane der Gesundheitsdirektion) (§ 3)7
 Kommissionen des Regierungsrates
-
-Betreut durch
 
 Geschäftsfeld/Amt
 
 Tierschutzkommission
 Tierversuchskommission
+Schadenskommission nach § 8 Abs. 4 des Kantonalen
+Tierseuchengesetzes vom 24. September 20126
 Kommission für Aidsfragen
 Kantonale Ethikkommission
-Fachkommission nichtärztliche
-Psychotherapie
+Fachkommission nichtärztliche Psychotherapie
 
-R. Vogel
-R. Vogel
-U. Gabathuler
-M. Brunnschweiler
-
+Veterinäramt
 Veterinäramt
 Veterinäramt
 Medizin
 Generalsekretariat
-
-U. Gabathuler
-
 Medizin
 
-Konsultativorgane
-der Gesundheitsdirektion
-
-Betreut durch
+Konsultativorgane der Gesundheitsdirektion
 
 Geschäftsfeld/Amt
 
-Prüfungskommission für Zahnprothetikerinnen und Zahnprothetiker
+Prüfungskommission für Zahnprothetikerinnen
+und Zahnprothetiker
 BK MTTB
 Pflegedienstkommission
 KoSal-Kommission
 
-W. Dietrich
-U. Gabathuler
-U. Gabathuler
-U. Gabathuler
-
 Dienstleistung
-Medizin
-Medizin
-Medizin
 
-1. 1. 12 - 75
+1. 7. 14 - 85
+
+Medizin
+Medizin
+Medizin
 
 9
 
@@ -387,7 +373,8 @@ Medizin
 
 Organisationsverordnung der Gesundheitsdirektion
 
-Anhang 3: Kernauftrag der Geschäftsfelder und ihrer Untereinheiten
+Anhang 3: Kernauftrag der Geschäftsfelder und ihrer
+Untereinheiten (§ 8)7
 Verwaltungseinheit
 
 Kernaufgaben
@@ -550,7 +537,7 @@ Medizin
 
 Dienstleistung
 
-1. 1. 12 - 75
+1. 7. 14 - 85
 
 11
 
@@ -558,7 +545,7 @@ Dienstleistung
 
 Organisationsverordnung der Gesundheitsdirektion
 
-Anhang 4: Kernauftrag der Ämter
+Anhang 4: Kernauftrag der Ämter (§ 8)7
 Amt
 
 Kernaufgaben
@@ -577,16 +564,12 @@ Kantonale Heilmittelkontrolle
 –
 –
 
-Kantonales Labor
+Kantonales Labor7
 
 –
 
 –
 
-–
-Veterinäramt
-
-–
 –
 –
 
@@ -614,30 +597,37 @@ Vollzug der Lebensmittelgesetzgebung:
 Chemische, mikrobiologische und physikalische Untersuchung von Lebensmitteln,
 Verbrauchs- und Gebrauchsgegenständen,
 Betriebskontrollen für Sicherheit, Hygiene
-und Schutz vor Täuschung
+und Schutz vor Täuschung,
 Vollzug der Chemikaliengesetzgebung:
-Sicherheit von Chemikalien durch Betriebsund Marktkontrollen
+Sicherheit von Chemikalien durch Betriebsund Marktkontrollen,
 Kontrolle des Badewassers
-Prävention und Bekämpfung von Tierseuchen
-Tierschutz und Wahrnehmung der Parteirechte in Strafverfahren
-Öffentliche Sicherheit bei der Haltung von
-Hunden
+Umsetzung des Werbeverbots für Suchtmittel
 
 Organisationsverordnung der Gesundheitsdirektion
 
 Amt
 
 Kernaufgaben
+
+Veterinäramt
+
+–
+–
+–
 –
 
 –
 
 –
 
-1. 1. 12 - 75
+1. 7. 14 - 85
 
 172.110.5
 
+Prävention und Bekämpfung von Tierseuchen
+Tierschutz und Wahrnehmung der Parteirechte in Strafverfahren
+Öffentliche Sicherheit bei der Haltung von
+Hunden
 Lebensmittelsicherheit bei der tierischen
 Primärproduktion sowie beim Schlachten
 und Zerlegen
@@ -652,7 +642,7 @@ Findeltiermeldestelle
 
 Organisationsverordnung der Gesundheitsdirektion
 
-Anhang 5: Ausgabenkompetenzen
+Anhang 5: Ausgabenkompetenzen (§ 16)7
 Die Leitungen der Geschäftsfelder, der Abteilungen sowie der Betriebe und Ämter
 und die oder der Personalbeauftragte bzw. bei deren Abwesenheit deren Stellvertreterinnen und Stellvertreter verfügen im Rahmen des Budgets über folgende
 Ausgabenkompetenzen:
