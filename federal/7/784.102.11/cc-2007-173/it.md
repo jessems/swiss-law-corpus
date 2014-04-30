@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/173"
 title: "Ordinanza dell'UFCOM del 9 marzo 2007 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione (OOGC)"
 short: "OOGC"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20140101-it-pdf-a.pdf"
+version: "2014-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20140501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20140501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di radiocomunicazione
 
 784.102.11
 
-del 9 marzo 2007 (Stato 1° gennaio 2014)
+del 9 marzo 2007 (Stato 1° maggio 2014)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 visti gli articoli 8 capoverso 2, 10 capoverso 4, 12, 16 capoverso 1, 32 e
@@ -708,8 +708,8 @@ n. I delle O dell’UFCOM del 28 apr. 2008 (RU 2008 1915), del 5 dic. 2008 (RU 2
 1089), dai n. I delle O dell’UFCOM del 17 ago. 2009 (RU 2009 4231), del 4 dic. 2009 (RU 2009 6545), del 15 mar. 2010 (RU 2010 961), del 16 ago. 2010
 (RU 2010 3551), del 1° nov. 2010 (RU 2010 5069), del 7 apr. 2011 (RU 2011 1395), del 5 set. 2011 (RU 2011 4341), dal n. II dell’O dell’UFCOM del
 14 nov. 2011 (RU 2011 5267), dai n. I delle O dell’UFCOM del 12 apr. 2012 (RU 2012 1923), del 13 ago. 2012 (RU 2012 4339), dal n. II dell’O dell’UFCOM
-del 26 nov. 2012 (RU 2012 6573), dal n. I dell’O dell’UFCOM del 12 ago. 2013 (RU 2013 2651) e dal n. II dell’O dell’UFCOM del 25 nov. 2013, in vigore dal
-1° gen. 2014 (RU 2013 4131).
+del 26 nov. 2012 (RU 2012 6573), dal n. I dell’O dell’UFCOM del 12 ago. 2013 (RU 2013 2651), dal n. II dell’O dell’UFCOM del 25 nov. 2013 (RU 2013
+4131) e dal n. I dell’O dell’UFCOM dell’8 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 923).
 Vedi RS 784.101.21, all. 2.
 
 784.102.11
@@ -980,16 +980,8 @@ Applicazioni non specifiche a corta portata
 
 26960,000 – 27410,000* kHz
 
-4 W ERP
-
-Radiocomunicazioni a uso generale (CB)
-
-1102-01
-
-26960,000 – 27410,000* kHz
-
-4 W ERP (AM)
-12 PEP ERP (SSB)
+4 W** (AM, FM)
+12 W** PEP (SSB)
 
 Radiocomunicazioni a uso generale (CB)
 
@@ -1038,28 +1030,6 @@ Impianti di radiocomunicazione a uso professionale
 
 0507-31
 
-*
-*
-
-10
-
-In questa gamma di frequenze sono esentati soltanto i canali indicati nella RIR corrispondente.
-In questa gamma di frequenze sono esentati soltanto i canali indicati nella RIR corrispondente.
-
-784.102.11
-
-Gestione delle frequenze e concessioni di radiocomunicazione. O dell’UFCOM
-
-Gamma di frequenze
-(frequenze collettive)
-
-Potenza massima o densità massima
-o valore di campo massimo
-
-Utilizzo
-
-RIR
-
 27450,000 – 27460,000* kHz
 
 4 W ERP (FM)
@@ -1071,11 +1041,26 @@ di salvataggio (PMR – Private Mobile Radio)
 
 0507-34
 
+10
+
+784.102.11
+
+Gestione delle frequenze e concessioni di radiocomunicazione. O dell’UFCOM
+
+Gamma di frequenze
+(frequenze collettive)
+
+Potenza massima o densità massima
+o valore di campo massimo
+
 27800,000 – 27890,000* kHz
 
-4 W ERP (FM)
-1 W ERP (AM)
-4 W ERP PEP (SSB)
+27810,000 – 27880,000* kHz
+27840,000 – 27930,000* kHz
+
+Utilizzo
+
+RIR
 
 Impianti di radiocomunicazione per i servizi di polizia
 (PMR – Private Mobile Radio)
@@ -1096,36 +1081,32 @@ corpi pompieri (PMR – Private Mobile Radio)
 
 0507-33
 
-1 mW ERP
-
 Dispositivi medici impiantati
 
 1006-04
 
-27810,000 – 27880,000* kHz
-27840,000 – 27930,000* kHz
+Microfoni senza filo
 
-*
+1009-01
 
-11
-
-MHz
-
+4 W ERP (FM)
+1 W ERP (AM)
+4 W ERP PEP (SSB)
 100 mW ERP
 
 30,000 –
 
 37,500
 
+MHz
+
+1 mW ERP
+
 31,400 –
 
 39,600 MHz
 
 100 mW ERP
-
-Microfoni senza filo
-
-1009-01
 
 34,995 –
 
@@ -1177,22 +1158,6 @@ Impianti audio senza filo
 
 1013-19
 
-In questa gamma di frequenze sono esentati soltanto i canali indicati nella RIR corrispondente.
-
-784.102.11
-
-Telecomunicazioni
-
-Gamma di frequenze
-(frequenze collettive)
-
-Potenza massima o densità massima
-o valore di campo massimo
-
-Utilizzo
-
-RIR
-
 121,450 –
 
 121,550 MHz
@@ -1217,6 +1182,23 @@ Frequenze d’emergenza aeronautica
 
 0101-01
 0101-02
+
+11
+
+784.102.11
+
+Telecomunicazioni
+
+Gamma di frequenze
+(frequenze collettive)
+
+Potenza massima o densità massima
+o valore di campo massimo
+
+Utilizzo
+
+RIR
+
 1003-02
 
 148,0875 – 148,7875* MHz
@@ -1327,34 +1309,18 @@ Telecomando, trasmissione di dati e telemetria
 173,0875 – 173,3625* MHz
 174,000 –
 
-12
+Telecomando, trasmissione di dati e telemetria
+
+1021-04
 
 216,000 MHz
 
 500 mW ERP
 1 mW ERP
 
-Telecomando, trasmissione di dati e telemetria
-
-1021-04
-
 Telemetria medica
 
 1006-06
-
-784.102.11
-
-Gestione delle frequenze e concessioni di radiocomunicazione. O dell’UFCOM
-
-Gamma di frequenze
-(frequenze collettive)
-
-Potenza massima o densità massima
-o valore di campo massimo
-
-Utilizzo
-
-RIR
 
 174,000 –
 
@@ -1385,11 +1351,23 @@ Broadcasting) a bassa potenza all’interno di edifici
 
 0201-35
 
-242,950 –
+12
 
-243,050 MHz
+1009-12
 
-100 mW ERP
+784.102.11
+
+Gestione delle frequenze e concessioni di radiocomunicazione. O dell’UFCOM
+
+Gamma di frequenze
+(frequenze collettive)
+
+Potenza massima o densità massima
+o valore di campo massimo
+
+Utilizzo
+
+RIR
 
 Impianti di radiocomunicazione del servizio di
 emergenza
@@ -1398,6 +1376,12 @@ emergenza
 0504-02
 0601-16
 0601-20
+
+242,950 –
+
+243,050 MHz
+
+100 mW ERP
 
 401,000 –
 
@@ -1463,6 +1447,8 @@ AFA (Adaptative Frequency Agility)
 
 406,100
 
+MHz
+
 5 W ERP
 
 Impianti di radiocomunicazione del servizio
@@ -1471,26 +1457,6 @@ di emergenza
 0104-01
 0504-02
 0601-16
-
-13
-
-MHz
-
-1009-12
-
-784.102.11
-
-Telecomunicazioni
-
-Gamma di frequenze
-(frequenze collettive)
-
-Potenza massima o densità massima
-o valore di campo massimo
-
-Utilizzo
-
-RIR
 
 430,125 –
 
@@ -1519,7 +1485,21 @@ condizioni)
 
 1008-18
 
-433,050 –
+13
+
+784.102.11
+
+Telecomunicazioni
+
+Gamma di frequenze
+(frequenze collettive)
+
+Potenza massima o densità massima
+o valore di campo massimo
+
+Utilizzo
+
+RIR
 
 434,790 MHz
 
@@ -1577,25 +1557,22 @@ PMR 446
 
 500 mW ERP
 
+PMR 446 digitale
+
+0507-25
+
 449,800 –
 
 449,900 MHz
-
-2,5 W ERP
 
 460,000 –
 
 470,000 MHz
 
-*
+433,050 –
 
-14
-
+2,5 W ERP
 –17 dBm EIRP/1250 kHz
-
-PMR 446 digitale
-
-0507-25
 
 Impianti di ricerca di persona
 
@@ -1606,22 +1583,6 @@ un’altitudine di 3000 metri al di sopra del suolo
 a bordo di aeronavi per il trasporto di persone
 
 0501-10
-
-In questa gamma di frequenze sono esentati soltanto i canali indicati nella RIR corrispondente.
-
-784.102.11
-
-Gestione delle frequenze e concessioni di radiocomunicazione. O dell’UFCOM
-
-Gamma di frequenze
-(frequenze collettive)
-
-Potenza massima o densità massima
-o valore di campo massimo
-
-Utilizzo
-
-RIR
 
 470,000 –
 
@@ -1672,6 +1633,22 @@ Microfoni senza filo
 Microfoni senza filo
 
 1009-18
+
+14
+
+784.102.11
+
+Gestione delle frequenze e concessioni di radiocomunicazione. O dell’UFCOM
+
+Gamma di frequenze
+(frequenze collettive)
+
+Potenza massima o densità massima
+o valore di campo massimo
+
+Utilizzo
+
+RIR
 
 826,000 –
 
@@ -1779,26 +1756,6 @@ Applicazioni non specifiche a corta portata
 
 1008-25
 
-*
-
-15
-
-In questa gamma di frequenze sono esentati soltanto i canali indicati nella RIR corrispondente.
-
-784.102.11
-
-Telecomunicazioni
-
-Gamma di frequenze
-(frequenze collettive)
-
-Potenza massima o densità massima
-o valore di campo massimo
-
-Utilizzo
-
-RIR
-
 865,000 –
 
 868,000 MHz
@@ -1833,45 +1790,43 @@ Tag
 
 1011-07
 
-865,600 –
+15
 
-865,800 MHz
+784.102.11
 
-Impianti d’identificazione per frequenze radio (RFID)
-Interrogator
+Telecomunicazioni
 
-1011-07
+Gamma di frequenze
+(frequenze collettive)
 
-865,900 –
+16
 
-866,700 MHz
+Potenza massima o densità massima
+o valore di campo massimo
 
-Impianti d’identificazione per frequenze radio (RFID)
-Tag
+Utilizzo
 
-1011-07
-
-866,200 –
-
-866,400 MHz
+RIR
 
 Impianti d’identificazione per frequenze radio (RFID)
 Interrogator
 
 1011-07
 
-866,500 –
-
-867,300 MHz
-
 Impianti d’identificazione per frequenze radio (RFID)
 Tag
 
 1011-07
 
-866,800 –
+Impianti d’identificazione per frequenze radio (RFID)
+Interrogator
 
-867,000 MHz
+1011-07
+
+Impianti d’identificazione per frequenze radio (RFID)
+Tag
+
+1011-07
 
 2 W ERP
 
@@ -1880,13 +1835,35 @@ Interrogator
 
 1011-07
 
+865,600 –
+
+865,800 MHz
+
+2 W ERP
+
+865,900 –
+
+866,700 MHz
+
+866,200 –
+
+866,400 MHz
+
+866,500 –
+
+867,300 MHz
+
+866,800 –
+
+867,000 MHz
+
 866,885 –
 
 866,915 MHz
 
 32 W ERP
 
-Apparecchi per la ricerca di vittime di valanghe
+Apparecchi per la ricerca di emergenza
 
 1003-06
 
@@ -1906,37 +1883,12 @@ Tag
 
 867,600 MHz
 
+2 W ERP
+
 Impianti d’identificazione per frequenze radio (RFID)
 Interrogator
 
 1011-07
-
-16
-
-2 W ERP
-–20 dBm ERP
-–25 dBm/100 kHz ERP
-2 W ERP
-–20 dBm ERP
-–25 dBm/100 kHz ERP
-
-2 W ERP
-
-784.102.11
-
-Gestione delle frequenze e concessioni di radiocomunicazione. O dell’UFCOM
-
-Gamma di frequenze
-(frequenze collettive)
-
-17
-
-Potenza massima o densità massima
-o valore di campo massimo
-
-Utilizzo
-
-RIR
 
 868,000 –
 
@@ -1948,17 +1900,6 @@ Applicazioni non specifiche a corta portata
 (video analogici esclusi)
 
 1008-06
-
-868,000 –
-
-868,600 MHz
-
-2,5 mW ERP
-
-Applicazioni non specifiche a corta portata
-(aeromobile)
-
-1008-17
 
 868,600 –
 
@@ -1981,6 +1922,12 @@ Applicazioni non specifiche a corta portata
 
 1008-07
 
+–20 dBm ERP
+–25 dBm/100 kHz ERP
+2 W ERP
+–20 dBm ERP
+–25 dBm/100 kHz ERP
+
 869,200 –
 
 869,250 MHz
@@ -2000,6 +1947,20 @@ Allarmi sociali
 Sistemi d’allarme
 
 1001-03
+
+784.102.11
+
+Gestione delle frequenze e concessioni di radiocomunicazione. O dell’UFCOM
+
+Gamma di frequenze
+(frequenze collettive)
+
+Potenza massima o densità massima
+o valore di campo massimo
+
+Utilizzo
+
+RIR
 
 869,300 –
 
@@ -2070,28 +2031,14 @@ a bordo di aeronavi per il trasporto di persone
 
 960,000
 
+MHz
+
 –80 dBm EIRP/200 kHz
 
 Stazioni di base GSM esercitate a bordo di navi
 che navigano nelle acque internazionali
 
 0501-14
-
-MHz
-
-784.102.11
-
-Telecomunicazioni
-
-Gamma di frequenze
-(frequenze collettive)
-
-Potenza massima o densità massima
-o valore di campo massimo
-
-Utilizzo
-
-RIR
 
 1600,000 – 2700,000
 
@@ -2146,6 +2093,22 @@ MHz
 Impianti audio senza filo
 
 1013-18
+
+17
+
+784.102.11
+
+Telecomunicazioni
+
+Gamma di frequenze
+(frequenze collettive)
+
+Potenza massima o densità massima
+o valore di campo massimo
+
+Utilizzo
+
+RIR
 
 1805,000 – 1880,000
 
@@ -2228,24 +2191,6 @@ Rilevamento di movimento
 
 1004-01
 
-18
-
-1 dBm EIRP/3840 kHz
-
-784.102.11
-
-Gestione delle frequenze e concessioni di radiocomunicazione. O dell’UFCOM
-
-Gamma di frequenze
-(frequenze collettive)
-
-Potenza massima o densità massima
-o valore di campo massimo
-
-Utilizzo
-
-RIR
-
 2400,000 – 2483,500
 
 MHz
@@ -2298,6 +2243,24 @@ Talk) e AFA (Adaptative Frequency Agility)
 (Duty Cycle max 10 %)
 
 1006-09
+
+18
+
+1 dBm EIRP/3840 kHz
+
+784.102.11
+
+Gestione delle frequenze e concessioni di radiocomunicazione. O dell’UFCOM
+
+Gamma di frequenze
+(frequenze collettive)
+
+Potenza massima o densità massima
+o valore di campo massimo
+
+Utilizzo
+
+RIR
 
 2500,000 – 2690,000
 
@@ -2352,28 +2315,6 @@ all’interno dei veicoli stradali e per ferrovia
 
 1023-03
 
-19
-
-1,9 dBm/4750 kHz EIRP
-
-Stazioni di base GSM esercitate a partire da un’altitudine0510-10
-di 3000 metri al di sopra del suolo a bordo di aeronavi
-per il trasporto di persone
-
-784.102.11
-
-Telecomunicazioni
-
-Gamma di frequenze
-(frequenze collettive)
-
-Potenza massima o densità massima
-o valore di campo massimo
-
-Utilizzo
-
-RIR
-
 2700,000 – 3400,000
 
 MHz
@@ -2417,6 +2358,28 @@ Applicazioni a banda ultra larga (UWB) per utilizzo
 all’interno degli edifici
 
 1023-02
+
+19
+
+1,9 dBm/4750 kHz EIRP
+
+Stazioni di base GSM esercitate a partire da un’altitudine0510-10
+di 3000 metri al di sopra del suolo a bordo di aeronavi
+per il trasporto di persone
+
+784.102.11
+
+Telecomunicazioni
+
+Gamma di frequenze
+(frequenze collettive)
+
+Potenza massima o densità massima
+o valore di campo massimo
+
+Utilizzo
+
+RIR
 
 3400,000 – 3800,000
 
@@ -2488,22 +2451,6 @@ all’interno degli edifici
 
 1023-02
 
-20
-
-784.102.11
-
-Gestione delle frequenze e concessioni di radiocomunicazione. O dell’UFCOM
-
-Gamma di frequenze
-(frequenze collettive)
-
-Potenza massima o densità massima
-o valore di campo massimo
-
-Utilizzo
-
-RIR
-
 4200,000 – 4800,000
 
 MHz
@@ -2559,7 +2506,25 @@ MHz
 Applicazioni a banda ultra larga (UWB) per utilizzo
 all’interno degli edifici
 
+20
+
 1023-02
+
+784.102.11
+
+Gestione delle frequenze e concessioni di radiocomunicazione. O dell’UFCOM
+
+Gamma di frequenze
+(frequenze collettive)
+
+Potenza massima o densità massima
+o valore di campo massimo
+
+Utilizzo
+
+RIR
+
+1023-03
 
 4800,000 – 6000,000
 
@@ -2570,8 +2535,6 @@ MHz
 
 Applicazioni a banda ultra larga (UWB) per utilizzo
 all’interno dei veicoli stradali e per ferrovia
-
-1023-03
 
 5000,000 – 8000,000
 
@@ -2608,37 +2571,13 @@ Sistemi di accesso fisso senza filo a larga banda
 
 0301-05
 
-5725,000 – 5875,000 MHz
-
-25 mW EIRP
-
-Applicazioni non specifiche a corta portata
-
-1008-12
-
 5795,000 – 5805,000 MHz
 
 2 W EIRP
 
-Telematica dei trasporti e del traffico stradali
+Telematica dei trasporti e del traffico
 
 1012-01
-
-21
-
-784.102.11
-
-Telecomunicazioni
-
-Gamma di frequenze
-(frequenze collettive)
-
-Potenza massima o densità massima
-o valore di campo massimo
-
-Utilizzo
-
-RIR
 
 5815,000 – 5875,000 MHz
 
@@ -2699,6 +2638,22 @@ all’interno degli edifici
 
 1023-02
 
+21
+
+784.102.11
+
+Telecomunicazioni
+
+Gamma di frequenze
+(frequenze collettive)
+
+Potenza massima o densità massima
+o valore di campo massimo
+
+Utilizzo
+
+RIR
+
 6000,000 – 8500,000 MHz
 
 –53,3 dBm/MHz EIRP (media)
@@ -2744,23 +2699,7 @@ Applicazioni a banda ultra larga (UWB) a bordo di aeri 1023-06
 Applicazioni a banda ultra larga (UWB) per utilizzo
 all’interno degli edifici
 
-22
-
 1023-02
-
-784.102.11
-
-Gestione delle frequenze e concessioni di radiocomunicazione. O dell’UFCOM
-
-Gamma di frequenze
-(frequenze collettive)
-
-Potenza massima o densità massima
-o valore di campo massimo
-
-Utilizzo
-
-RIR
 
 8500,000 – 10600,000 MHz
 
@@ -2813,7 +2752,7 @@ Rilevamento di movimento
 
 1004-03
 
-23
+22
 
 10,450 –
 
@@ -2839,13 +2778,29 @@ Rilevamento di movimento
 
 14,000
 
-GHz
-
 25 mW EIRP
 
 Rilevamento di movimento
 
 1004-06
+
+GHz
+
+784.102.11
+
+Gestione delle frequenze e concessioni di radiocomunicazione. O dell’UFCOM
+
+Gamma di frequenze
+(frequenze collettive)
+
+23
+
+Potenza massima o densità massima
+o valore di campo massimo
+
+Utilizzo
+
+RIR
 
 14,000 –
 
@@ -2887,7 +2842,7 @@ Sistemi di trasmissione dati a banda larga
 
 100 mW peak EIRP
 
-Telematica dei trasporti e del traffico stradali
+Telematica dei trasporti e del traffico
 
 1012-05
 
@@ -2911,33 +2866,17 @@ Radiolocalizzazione civile (sicurezza stradale)
 
 1108-01
 
-784.102.11
-
-Telecomunicazioni
-
-Gamma di frequenze
-(frequenze collettive)
-
-24
-
-Potenza massima o densità massima
-o valore di campo massimo
-
-Utilizzo
-
-RIR
-
-Radar di rilevamento di livello a banda ultra larga
-(UWB)
-
-1004-16
-
 24,050 –
 
 26,500 GHz
 
 –14 dBm/MHz EIRP (media)
 26 dBm/50 MHz (picco)
+
+Radar di rilevamento di livello a banda ultra larga
+(UWB)
+
+1004-16
 
 24,050 –
 
@@ -3018,6 +2957,20 @@ Radiolocalizzazione civile (sicurezza stradale)
 
 Cisterna con rilevamento di livello via radio
 
+1004-12
+
+784.102.11
+
+Telecomunicazioni
+
+Gamma di frequenze
+(frequenze collettive)
+
+Potenza massima o densità massima
+o valore di campo massimo
+
+Utilizzo
+
 57,000 –
 
 64,000 GHz
@@ -3082,19 +3035,6 @@ Ponti radio punto a punto
 
 0302-45
 
-1004-12
-
-784.102.11
-
-Gestione delle frequenze e concessioni di radiocomunicazione. O dell’UFCOM
-
-Gamma di frequenze
-(frequenze collettive)
-
-Utilizzo
-
-RIR
-
 75,000 –
 
 85,000 GHz
@@ -3133,7 +3073,7 @@ Applicazioni a banda ultra larga (UWB) per ferrovie
 
 316 W peak EIRP
 
-Telematica dei trasporti e del traffico stradali
+Telematica dei trasporti e del traffico
 
 1012-03
 
@@ -3143,7 +3083,7 @@ Telematica dei trasporti e del traffico stradali
 
 316 W peak EIRP
 
-Telematica dei trasporti e del traffico stradali
+Telematica dei trasporti e del traffico
 
 1012-04
 
@@ -3179,14 +3119,17 @@ Applicazioni non specifiche a corta portata
 
 –
 
-25
+* In questa gamma di frequenze sono esentati soltanto i canali indicati nella RIR corrispondente.
+** Per impianti di radiocomunicazione con antenna interna: ERP
 
-Potenza massima o densità massima
-o valore di campo massimo
+24
+
+RIR
+
+Gestione delle frequenze e concessioni di radiocomunicazione.
+O dell’UFCOM
 
 784.102.11
-
-Telecomunicazioni
 
 Allegato 213
 (art. 13)
@@ -3219,8 +3162,6 @@ radioamatori principianti
 
 14
 
-26
-
 2
 1
 2
@@ -3232,3 +3173,11 @@ Il testo delle prescrizioni d’esame è ottenibile presso l’Ufficio federale 
 comunicazioni, Rue de l’Avenir 44, Casella postale, 2501 Bienne oppure sul sito
 Internet www.ufcom.ch, alla rubrica «Frequenze e antenne», e in seguito «Esami di
 radiocomunicazione».
+
+25
+
+784.102.11
+
+26
+
+Telecomunicazioni
