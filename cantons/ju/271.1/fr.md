@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "271.1"
 title: "Loi d'introduction du Code de procédure civile suisse"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/45729/fr"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/45730/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8536"
 format: "pdf"
 ---
@@ -127,16 +127,13 @@ peut déléguer cette tâche au greffier.
 
 Il est compétent pour exercer les actes mentionnés à l'article 356, alinéa
 2, du Code de procédure civile.
-Tribunaux des
+Tribunal des
 baux à loyer et à
 ferme; Conseil
-de prud'hommes;
-Tribunal des
-affaires familiales
+de prud'hommes
 
-Art. 7 Les compétences du Tribunal des baux à loyer et à ferme, celles du
-Conseil de prud'hommes et celles du Tribunal des affaires familiales sont
-réglées par des lois spéciales.
+Art. 712) Les compétences du Tribunal des baux à loyer et à ferme ainsi
+que celles du Conseil de prud'hommes sont réglées par des lois spéciales.
 
 Récusation
 a) Autorités de
@@ -419,6 +416,9 @@ RSJU 930.1
 1 janvier 2011
 11)
 RSJU 181.1
+12)
+Nouvelle teneur selon le ch. I de la loi du 29 janvier 2014, en vigueur depuis le 1er mai
+2014
 2)
 
 9
