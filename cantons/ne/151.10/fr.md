@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "151.10"
 title: "Loi d'organisation du Grand Conseil"
 lang: "fr"
-version: "2013-05-28"
-source: "https://www.lexfind.ch/tolv/61231/fr"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/61232/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11572"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Loi
 d'organisation du Grand Conseil (OGC)
 
 Etat au
-28 mai 2013
+er
+1 mai 2014
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 52 à 65 et 79 à 82 de la Constitution de la République et Canton
@@ -4232,7 +4233,7 @@ celui des personnes à élire, l'élection est tacite.
 CHAPITRE 2
 Membres de la magistrature de l'ordre judiciaire
 Section 1: Généralités
-Art. 321 Les articles 317 à 320 s'appliquent à la réélection et à l'élection des
+Art. 3218) Les articles 317 à 319 s'appliquent à la réélection et à l'élection des
 membres de la magistrature de l'ordre judiciaire.
 
 Section 2: Réélection
@@ -4276,6 +4277,12 @@ Section 3: Election
 Art. 325 Les élections des membres de la magistrature de l'ordre judiciaire
 sont soumises aux dispositions de la loi sur la haute surveillance, LHS et de
 l'article 321.
+
+8)
+
+er
+
+Teneur selon L du 29 avril 2014 (FO 2014 N° 20) avec effet au 1 mai 2014
 
 51
 
@@ -4534,8 +4541,8 @@ indemnités
 
 Art. 345 Les indemnités prévues au présent chapitre entrent dans la
 catégorie des indemnités, telles que définies à l'article 3, alinéa 1, lettre a, de
-la loi sur les subventions (LSub), du 1er février 19998).
-8)
+la loi sur les subventions (LSub), du 1er février 19999).
+9)
 
 54
 
@@ -4939,10 +4946,10 @@ Droit supplétif
 Art. 370 Sont applicables à titre de droit supplétif:
 1. les articles 64 à79;
 2. les articles 15 à 19 de la loi sur la procédure et la juridiction administrative
-(LPJA), du 27 juin 19799), relatifs au témoignage et à la production de
+(LPJA), du 27 juin 197910), relatifs au témoignage et à la production de
 documents;
 3. les dispositions des articles 292 et 309 du code pénal suisse, du 21
-décembre 193710).
+décembre 193711).
 
 TITRE 17
 Dispositions transitoires
@@ -4967,8 +4974,8 @@ Missions du bureau Art. 373
 Le bureau a comme missions de prendre toutes les décisions
 nécessaires à la mise en place des nouvelles structures prévues pour le Grand
 
-9)
 10)
+11)
 
 RSN 152.130
 RS 311.0
@@ -5023,7 +5030,7 @@ Les autres motions et postulats en suspens sont soumis au nouveau droit.
 
 TITRE 18
 Dispositions finales
-Abrogation du droit Art. 376 La loi d'organisation du Grand Conseil (OGC), du 22 mars 199311),
+Abrogation du droit Art. 376 La loi d'organisation du Grand Conseil (OGC), du 22 mars 199312),
 en vigueur
 est abrogée.
 Projets de loi
@@ -5046,7 +5053,7 @@ entrée en vigueur
 
 Art. 380 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation de la
 présente loi.
-11)
+12)
 
 60
 
@@ -5063,12 +5070,12 @@ La loi entre en vigueur dans sa totalité le 28 mai 2013.
 
 Loi promulguée par le Conseil d'Etat le 3 décembre 2012.
 
-Modification temporaire selon la loi du 4 décembre 201212)
+Modification temporaire selon la loi du 4 décembre 201213)
 Pour l'année de législature 2013-2014, l'indemnité annuelle prévue à l'article
 342, alinéas 2 et 3, est de 2.000 francs par siège au Grand Conseil ou par
 membre du Grand Conseil qui n'est pas membre d'un groupe parlementaire.
 
-12)
+13)
 
 Teneur selon L du 4 décembre 2012 (FO 2012 N° 50) avec effet au 28 mai 2013
 
@@ -6407,17 +6414,17 @@ I. Les actes législatifs suivants sont modifiés comme suit:
 1.
 
 Loi sur les droits politiques (LDP), du 17 octobre 1984 (RSN 141)
-Art. 33a13)
-Art. 117a, al. 214)
-Art. 117d, al. 1 et 3; al. 4 (nouveau)15 )
-Art. 117e16)
-Art. 117f17)
+Art. 33a14)
+Art. 117a, al. 215)
+Art. 117d, al. 1 et 3; al. 4 (nouveau)16 )
+Art. 117e17)
+Art. 117f18)
 
 2.
 
 Loi sur la protection des données (LCPD), du 30 septembre 2008
 (RSN 150.30)
-Art. 45, al 318)
+Art. 45, al 319)
 
 3.
 
@@ -6425,20 +6432,18 @@ Loi sur la haute surveillance de la gestion des autorités judiciaires
 et l'exercice des autres compétences du Grand Conseil en matière
 judiciaire (loi sur la haute surveillance, LHS), du 27 janvier 2004
 (RSN 151.110)
-Art. 14, al. 1 à 319)
+Art. 14, al. 1 à 320)
 
 4.
 
 Loi sur le droit de pétition (LDPé), du 15 mars 2005 (RSN 151.115)
-Art. 820)
-Art. 1021)
-Art. 1622)
+Art. 821)
+Art. 1022)
+Art. 1623)
 
-13)
+14)
 
 Texte inséré dans ladite L
-Texte inséré dans ladite L
-15)
 Texte inséré dans ladite L
 16)
 Texte inséré dans ladite L
@@ -6454,7 +6459,9 @@ Texte inséré dans ladite L
 Texte inséré dans ladite L
 22)
 Texte inséré dans ladite L
-14)
+23)
+Texte inséré dans ladite L
+15)
 
 75
 
@@ -6463,42 +6470,40 @@ Texte inséré dans ladite L
 
 Loi sur l'organisation du Conseil d'Etat et de l'administration
 cantonale (LCE), du 22 mars 1983 (RSN 152.100)
-Art. 9, al. 323)
-Art. 37, al. 524)
-Art. 5325)
+Art. 9, al. 324)
+Art. 37, al. 525)
+Art. 5326)
 
 6.
 
 Loi sur le statut de la fonction publique (LSt), du 28 juin 1995 (RSN
 152.510)
-Art. 20, al. 426)
+Art. 20, al. 427)
 
 7.
 
 Loi d'organisation judiciaire neuchâteloise (OJN), du 27 janvier 2010
 (RSN 161.1)
-Art. 63, al. 4; al. 5 (nouveau)27 )
-Art. 75, al. 428)
-Art. 76, note marginale, al. 129)
+Art. 63, al. 4; al. 5 (nouveau)28 )
+Art. 75, al. 429)
+Art. 76, note marginale, al. 130)
 
 8.
 
 Loi sur la magistrature de l'ordre judiciaire et la surveillance des
 autorités judiciaires (LMSA), du 27 janvier 2010 (RSN 162.7)
-Art. 430)
-Art. 8, al. 231)
+Art. 431)
+Art. 8, al. 232)
 
 9.
 
 Loi sur la péréquation financière intercommunale (LPFI), du 2
 février 2000 (RSN 171.16)
-Art. 28, al. 332)
+Art. 28, al. 333)
 
-23)
+24)
 
 Texte inséré dans ladite L
-Texte inséré dans ladite L
-25)
 Texte inséré dans ladite L
 26)
 Texte inséré dans ladite L
@@ -6514,7 +6519,9 @@ Texte inséré dans ladite L
 Texte inséré dans ladite L
 32)
 Texte inséré dans ladite L
-24)
+33)
+Texte inséré dans ladite L
+25)
 
 76
 
@@ -6524,26 +6531,26 @@ Texte inséré dans ladite L
 Décret sur l'intégration d'activités issues de l'Observatoire cantonal
 au Centre suisse d'électronique et de microtechnique S.A., du 25
 avril 2007 (RSN 441.0)
-Art. 6, al. 233)
+Art. 6, al. 234)
 
 11.
 
 Loi sur les finances, du 21 octobre 1980 (RSN 601)
-Art. 26, al. 134)
-Art. 41, al. 135)
-Art. 5636)
+Art. 26, al. 135)
+Art. 41, al. 136)
+Art. 5637)
 
 12.
 
 Décret sur le redressement durable des finances cantonales ainsi
 que l'adaptation en profondeur des structures et du fonctionnement
 de l'Etat, du 23 février 2010 (RSN 601.21)
-Art. 2, al. 237)
-Art. 6, al. 238)
-Art. 11, al. 239)
-Art. 12, lettre b; lettre b' (nouvelle)40 )
-Art. 1441)
-Art. 15, al. 142)
+Art. 2, al. 238)
+Art. 6, al. 239)
+Art. 11, al. 240)
+Art. 12, lettre b; lettre b' (nouvelle)41 )
+Art. 1442)
+Art. 15, al. 143)
 
 13.
 
@@ -6554,13 +6561,11 @@ structures de l'Etat, du 3 octobre 2006 (RSN 601.23)
 
 Loi sur le contrôle des finances (LCCF), du 3 octobre 2006 (RSN
 601.3)
-Art. 7, al. 343)
+Art. 7, al. 344)
 
-33)
+34)
 
 Texte inséré dans ladite L
-Texte inséré dans ladite L
-35)
 Texte inséré dans ladite L
 36)
 Texte inséré dans ladite L
@@ -6578,21 +6583,23 @@ Texte inséré dans ladite L
 Texte inséré dans ladite L
 43)
 Texte inséré dans ladite L
-34)
+44)
+Texte inséré dans ladite L
+35)
 
 77
 
 151.10
-Art. 15, al. 144)
-Art. 18 al. 1 et 2; al. 3 (nouveau)45 )
-Art. 2046)
-Art. 22, al. 1)47
-Art. 23, al. 248)
+Art. 15, al. 145)
+Art. 18 al. 1 et 2; al. 3 (nouveau)46 )
+Art. 2047)
+Art. 22, al. 1)48
+Art. 23, al. 249)
 15.
 
 Loi sur les contributions directes (LCdir), du 21 mars 2000 (RSN
 631.0)
-Art. 82, al. 449)
+Art. 82, al. 450)
 
 II. Coordination avec un autre acte
 Quel que soit l'ordre dans lequel le projet de loi portant modification de la loi
@@ -6619,11 +6626,9 @@ Pour le volet cantonal, l'aide projetée dépassant 20% de l'enveloppe
 quadriennale fait l'objet d'une information préalable à la commission des
 finances.
 
-44)
+45)
 
 Texte inséré dans ladite L
-Texte inséré dans ladite L
-46)
 Texte inséré dans ladite L
 47)
 Texte inséré dans ladite L
@@ -6631,6 +6636,8 @@ Texte inséré dans ladite L
 Texte inséré dans ladite L
 49)
 Texte inséré dans ladite L
-45)
+50)
+Texte inséré dans ladite L
+46)
 
 78
