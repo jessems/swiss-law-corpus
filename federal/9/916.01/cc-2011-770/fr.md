@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2014-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20140301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20140301-fr-pdf-a.pdf"
+version: "2014-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20140501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20140501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er mars 2014)
+du 26 octobre 2011 (Etat le 1er mai 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -134,7 +134,7 @@ RS 531
 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3931).
 
-O sur les importations agricoles
+Importations agricoles. O de l’OFAG
 
 Art. 6
 
@@ -269,7 +269,7 @@ Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3931).
 
-O sur les importations agricoles
+Importations agricoles. O de l’OFAG
 
 Art. 12
 
@@ -423,7 +423,7 @@ b.
 
 d’un nouvel appel d’offres dans la Feuille officielle suisse du commerce.
 
-O sur les importations agricoles
+Importations agricoles. O de l’OFAG
 
 Art. 19
 
@@ -535,7 +535,7 @@ des parts de ce contingent peuvent effectuer leurs importations au TC.
 
 8
 
-O sur les importations agricoles
+Importations agricoles. O de l’OFAG
 
 916.01
 
@@ -675,7 +675,7 @@ qu’à des personnes qui se sont engagées envers l’Administration fédérale
 
 10
 
-O sur les importations agricoles
+Importations agricoles. O de l’OFAG
 
 Art. 31
 
@@ -813,7 +813,7 @@ pommes de terre destinées à la transformation.
 
 RS 0.631.256.934.953
 
-O sur les importations agricoles
+Importations agricoles. O de l’OFAG
 
 916.01
 
@@ -950,7 +950,7 @@ circonstances particulières, notamment en vue d’une exposition ou de manifest
 
 14
 
-O sur les importations agricoles
+Importations agricoles. O de l’OFAG
 
 916.01
 
@@ -1078,7 +1078,7 @@ ch. 5, 2006 867 annexe ch. 5 889 2507 2995 annexe 4 ch. II 11 4845, 2007 1469 an
 ch. 49 2327 3417 ch. III 2 4477 ch. IV 62 4631 4971 6225, 2008 3559 3817, 2009 1265
 2585 5871, 2010 727 2323 3565 5539, 2011 2395 4389 4463 4773 5313 5317].
 
-O sur les importations agricoles
+Importations agricoles. O de l’OFAG
 
 Art. 54
 
@@ -1172,7 +1172,7 @@ le 1er janv. 2014 (RO 2013 3931).
 
 916.01
 
-O sur les importations agricoles
+Importations agricoles. O de l’OFAG
 
 Les dispositions spécifiques au marché, telles que l’attribution des contingents
 tarifaires, sont réglées dans l’ordonnance précitée.
@@ -1406,7 +1406,7 @@ tarifaire (partiel) complémentaires
 
 916.01
 
-O sur les importations agricoles
+Importations agricoles. O de l’OFAG
 
 Numéro tarifaire Droit de douane
 [1] (CHF)
@@ -1755,7 +1755,7 @@ tarifaire (partiel) complémentaires
 
 916.01
 
-O sur les importations agricoles
+Importations agricoles. O de l’OFAG
 
 Numéro tarifaire Droit de douane
 [1] (CHF)
@@ -2117,7 +2117,7 @@ tarifaire (partiel) complémentaires
 
 916.01
 
-O sur les importations agricoles
+Importations agricoles. O de l’OFAG
 
 Numéro tarifaire Droit de douane
 [1] (CHF)
@@ -2418,7 +2418,7 @@ concernant les éléments mobiles applicables à l’importation de produits agr
 
 916.01
 
-O sur les importations agricoles
+Importations agricoles. O de l’OFAG
 
 [4-3] Les produits importés sous le contingent tarifaire partiel no 7.3 ne doivent être
 utilisés que pour l’alimentation humaine.
@@ -2758,7 +2758,7 @@ Informations complémentaires
 
 916.01
 
-O sur les importations agricoles
+Importations agricoles. O de l’OFAG
 
 Numéro tarifaire
 
@@ -3006,7 +3006,7 @@ complémentaires
 
 916.01
 
-O sur les importations agricoles
+Importations agricoles. O de l’OFAG
 
 Numéro
 tarifaire
@@ -3294,7 +3294,7 @@ concernés par les dispositions de l’OIELFP [10-4].
 
 916.01
 
-O sur les importations agricoles
+Importations agricoles. O de l’OFAG
 
 [1]
 
@@ -3648,7 +3648,7 @@ en période d’auto-approvisionnement
 
 916.01
 
-O sur les importations agricoles
+Importations agricoles. O de l’OFAG
 
 Numéro
 tarifaire
@@ -4031,7 +4031,7 @@ en période d’auto-approvisionnement
 
 916.01
 
-O sur les importations agricoles
+Importations agricoles. O de l’OFAG
 
 Numéro
 tarifaire
@@ -4362,7 +4362,7 @@ Informations complémentaires
 
 916.01
 
-O sur les importations agricoles
+Importations agricoles. O de l’OFAG
 
 12. Marché des fruits frais
 L’importation des produits mentionnés ci-après requiert un PGI. L’importation à
@@ -4674,7 +4674,7 @@ douane applicables.
 
 916.01
 
-O sur les importations agricoles
+Importations agricoles. O de l’OFAG
 
 Numéro tarifaire
 
@@ -4912,9 +4912,9 @@ Groupe 9
 
 42
 
-916.01
+Importations agricoles. O de l’OFAG
 
-O sur les importations agricoles
+916.01
 
 Numéro tarifaire
 
@@ -5362,9 +5362,7 @@ non soumis au régime du PGI
 38.00
 38.00
 
-916.01
-
-O sur les importations agricoles
+Importations agricoles. O de l’OFAG
 
 Numéro tarifaire
 
@@ -5539,6 +5537,8 @@ Valeur indicative d’importation
 40.00
 41.00
 50.00
+
+916.01
 
 Informations complémentaires
 
@@ -5810,7 +5810,7 @@ non soumis au régime du PGI
 
 916.01
 
-O sur les importations agricoles
+Importations agricoles. O de l’OFAG
 
 Numéro tarifaire
 
@@ -6253,7 +6253,7 @@ non soumis au régime du PGI
 
 916.01
 
-O sur les importations agricoles
+Importations agricoles. O de l’OFAG
 
 Numéro tarifaire
 
@@ -6681,7 +6681,7 @@ Droit de douane par 100 kg brut
 
 916.01
 
-O sur les importations agricoles
+Importations agricoles. O de l’OFAG
 
 Numéro tarifaire
 
@@ -6973,7 +6973,7 @@ complémentaires
 
 916.01
 
-O sur les importations agricoles
+Importations agricoles. O de l’OFAG
 
 Numéro tarifaire
 
@@ -7322,7 +7322,7 @@ Informations complémentaires
 
 916.01
 
-O sur les importations agricoles
+Importations agricoles. O de l’OFAG
 
 Numéro tarifaire
 
@@ -7563,7 +7563,7 @@ complémentaires
 
 916.01
 
-O sur les importations agricoles
+Importations agricoles. O de l’OFAG
 
 Numéro tarifaire
 
@@ -7815,7 +7815,7 @@ non soumis au régime du PGI
 
 916.01
 
-O sur les importations agricoles
+Importations agricoles. O de l’OFAG
 
 20. Autres produits agricoles soumis au régime du PGI
 L’importation des produits mentionnés ci-après requiert un PGI. Les dérogations
@@ -7921,10 +7921,10 @@ douane par tarifaire
 0.70
 3.70
 0.00
-0.60 *
-0.60 *
-0.60 *
-0.90 *
+0.70 *
+0.70 *
+0.60
+1.40 *
 42.00
 0.00
 6.00
@@ -7933,14 +7933,14 @@ douane par tarifaire
 0.20
 7.00
 3.00
-0.20 *
+0.20
 57.00
 7.00
-8.00 *
-11.00 *
-11.00 *
+9.00 *
+11.00
 12.00 *
-13.00 *
+12.00
+14.00 *
 14.70
 
 0508.0091
@@ -8019,12 +8019,12 @@ douane par tarifaire
 0.10
 7.00
 7.00
-6.00 *
+7.00 *
 22.15
-9.00 *
-11.00 *
+9.00
+12.00 *
 11.70
-11.00 *
+12.00 *
 20.00
 
 0511.9110
@@ -8091,8 +8091,8 @@ douane par tarifaire
 7.00
 7.00
 7.00
-2.00 *
-4.00 *
+3.00 *
+6.00 *
 7.00
 1.50
 7.00
@@ -8101,15 +8101,15 @@ douane par tarifaire
 3.00
 0.00
 7.00
-6.00 *
 7.00 *
-0.20 *
+7.00
+0.20
 8.00
 1.70
 11.00
 20.00
+12.00
 12.00 *
-11.00 *
 
 0511.9911
 0712.9070
@@ -8172,11 +8172,11 @@ douane par
 0.00
 0.00
 3.70
-6.00 *
-6.00 *
-6.00 *
-0.10 *
-0.60 *
+7.00 *
+7.00 *
+6.00
+0.20 *
+0.90 *
 0.00
 7.00
 0.00
@@ -8184,23 +8184,23 @@ douane par
 7.00
 0.10
 7.00
-6.00 *
-0.20 *
-0.70 *
-11.00 *
-10.00 *
-11.00 *
+7.00 *
+0.20
+0.70
+12.00 *
+10.00
+12.00 *
 23.00
 0.00
-13.00 *
-12.00 *
+14.00 *
+14.00 *
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 18 fév. 2014, en vigueur depuis le
-1er mars 2014 (RO 2014 505).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 22 avril 2014, en vigueur depuis le
+1er mai 2014 (RO 2014 957).
 
 916.01
 
-O sur les importations agricoles
+Importations agricoles. O de l’OFAG
 
 Numéro
 tarifaire
@@ -8266,9 +8266,9 @@ douane par tarifaire
 (CHF)
 [1]
 
-21.30 *
+22.00 *
 0.00
-21.30 *
+22.00 *
 2.70
 0.00
 2.70
@@ -8382,9 +8382,9 @@ douane par tarifaire
 (CHF)
 [1]
 
-17.00 *
+18.00 *
 24.15
-12.00 *
+14.00 *
 0.00
 0.00
 3.70
@@ -8499,8 +8499,8 @@ douane par tarifaire
 [1]
 
 20.00
-10.00 *
-16.00 *
+11.00 *
+17.00 *
 8.70
 9.70
 4.70
@@ -8673,16 +8673,8 @@ douane par
 
 916.01
 
-Production agricole
-
 Numéro
 tarifaire
-
-Droit de Numéro
-douane par tarifaire
-100 kg brut
-(CHF)
-[1]
 
 1513.1991
 1514.1110
@@ -8704,9 +8696,14 @@ douane par tarifaire
 2309.9041
 3505.1010
 3823.1210
-[1]
 
-62
+Production agricole
+
+Droit de Numéro
+douane par tarifaire
+100 kg brut
+(CHF)
+[1]
 
 0.00
 0.00
@@ -8773,7 +8770,7 @@ douane par tarifaire
 0.00
 0.00
 0.00
-160.80 *
+160.85 *
 11.70
 0.00
 
@@ -8820,14 +8817,8 @@ douane par tarifaire
 0.00
 2.70
 0.00
-2.55 *
+3.20 *
 17.70
-
-Droit de
-douane par
-100 kg brut
-(CHF)
-[1]
 
 1513.2991
 1514.9910
@@ -8849,8 +8840,11 @@ douane par
 2309.9089
 3823.1110
 
-Les droits de douane peuvent s’écarter du tarif général. Les droits de douane
-modifiés sont signalés par un astérisque («*»).
+Droit de
+douane par
+100 kg brut
+(CHF)
+[1]
 
 0.00
 0.00
@@ -8868,13 +8862,18 @@ modifiés sont signalés par un astérisque («*»).
 0.00
 0.00
 0.00
-2.55 *
-2.55 *
+3.20 *
+3.20 *
 0.00
+
+[1] Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés
+sont signalés par un astérisque («*»).
+
+62
 
 916.01
 
-O sur les importations agricoles
+Importations agricoles. O de l’OFAG
 
 Annexe 329
 (art. 10)
@@ -9072,7 +9071,7 @@ Contingent tarifaire
 
 916.01
 
-O sur les importations agricoles
+Importations agricoles. O de l’OFAG
 
 Numéro du
 Désignation de la marchandise
@@ -9263,7 +9262,7 @@ Contingent tarifaire
 4590
 [1]
 
-O sur les importations agricoles
+Importations agricoles. O de l’OFAG
 
 916.01
 
@@ -9450,7 +9449,7 @@ Contingent tarifaire
 (en tonnes)
 [1]
 
-O sur les importations agricoles
+Importations agricoles. O de l’OFAG
 
 Numéro du contingent tarifaire
 
@@ -9533,7 +9532,7 @@ Nouvelle teneur selon le ch. I de l’O de l’OFAG du 3 déc. 2013, en vigueur 
 
 916.01
 
-O sur les importations agricoles
+Importations agricoles. O de l’OFAG
 
 Annexe 5
 (art. 47)
@@ -9682,7 +9681,7 @@ dédouané (CHF)
 5.–
 3.–
 
-O sur les importations agricoles
+Importations agricoles. O de l’OFAG
 
 916.01
 Annexe 7
