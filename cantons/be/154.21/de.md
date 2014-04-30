@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/124934/de"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/124943/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -5355,25 +5355,32 @@ Prüfungen für
 Fahrzeugführerinnen und -führer
 und Schiffsführerinnen und führer
 
-1.5 [Fassung vom 11. 1. 2012]
+1.5 [Fassung vom 19. 2. 2014]
 
 Theoretische Prüfung für
 Führerinnen und Führer von
 Fahrzeugen oder Schiffen
 
-40.– bis 200.–
+20.– bis 100.–
 
 a
 
 Prüfung in Gruppen
 
-30.– bis 150.–
+60.– bis 300.–
 
 b
 
 Einzelprüfung
 
-40.– bis 200.–
+60.– bis 300.–
+
+c
+
+Verlängerung der Gültigkeit
+einer Schiffstheorieprüfung
+
+20.– bis 100.–
 
 1.6
 
@@ -5387,9 +5394,11 @@ verkehrspsychologischen
 Eignung durch Mitarbeitende des
 Verkehrsprüfzentrums
 
-1.6.2
+1.6.2 [Fassung vom 19. 2. 2014] Abklärung der körperlichen
+Fahreignung von behinderten
+Personen
 
-Prüfung der körperlichen Eignung gebührenfrei
+gebührenfrei
 
 1.7
 
@@ -5448,8 +5457,6 @@ landwirtschaftliche) bis 3'500 kg
 Gesamtgewicht (ganze Prüfung,
 Teilprüfung)
 
-60.– bis 300.–
-
 1.8.7
 
 Arbeitskarren (gewerbliche und
@@ -5505,6 +5512,8 @@ b
 mit Voranmeldung (ganze
 Prüfung)
 
+60.– bis 300.–
+
 120.– bis 600.–
 
 30.– bis 150.–
@@ -5547,7 +5556,15 @@ mit grösserem Aufwand
 
 120.– bis 600.–
 
-1.9
+1.8.18 [Eingefügt am 19. 2. 2014] Datenkontrolle bei
+30.– bis 150.–
+Zulassungsdokumenten (z.B.
+Teilgenehmigungen, Prüfberichte)
+1.8.19 [Eingefügt am 19. 2. 2014] Bearbeiten von Prüfberichten
+(APS)
+1.9 [Fassung vom 19. 2. 2014]
+
+30.– bis 150.–
 
 Bearbeitung von asa20.– bis 80.–
 Prüfberichten für Räder sowie von
@@ -5563,8 +5580,6 @@ körperlich Behinderte
 1.11
 
 Schiffsprüfungen
-
-gebührenfrei
 
 1.11.1
 
@@ -5593,6 +5608,8 @@ Schiffe besonderer Bauart
 d
 
 Geräuschmessung
+
+gebührenfrei
 
 50.– bis 300.–
 
@@ -5640,6 +5657,11 @@ Ansatz gemäss Prüfungsgebühr
 Ausserverkehrsetzung später als der entsprechenden Prüfung
 auf der Prüfungseinladung
 ausdrücklich vermerkt
+1.13.4 [Eingefügt am 19. 2. 2014] Nichteinhalten der Fristen für die
+Nachkontrolle ohne Abmeldung
+
+20.– bis 100.–
+
 1.14 [Eingefügt am 11. 1. 2012]
 
 Nichtdurchführung oder Abbruch
@@ -5648,6 +5670,27 @@ Schiffsprüfung infolge von
 Umständen, welche die
 betroffene Person zu vertreten
 hat
+
+Ansatz gemäss Prüfungsgebühr
+der entsprechenden Prüfung
+
+1.15 [Eingefügt am 19. 2. 2014]
+
+Terminverschiebungen oder
+Behandlung von Gesuchen im
+Zusammenhang mit
+Prüfaufträgen für Führer-,
+Fahrzeug-, Schiffs- und
+Schiffsführerprüfungen
+
+20.– bis 100.–
+
+1.16 [Eingefügt am 19. 2. 2014]
+
+Terminverschiebungen unter
+Einhaltung der Abmeldefristen
+über das OnlineDispositionsportal des SVSA für
+Motorfahrzeugprüfungen
 
 2.
 
@@ -5660,8 +5703,7 @@ Selbstabnahme von
 Neufahrzeugen und neuen
 Schiffen [Fassung vom 25. 10.
 
-Ansatz gemäss Prüfungsgebühr
-der entsprechenden Prüfung
+gebührenfrei
 
 2006]
 
@@ -5690,13 +5732,93 @@ Periodische Überprüfung
 
 120.– bis 300.–
 
-2.2 [Fassung vom 11. 1. 2012]
+2.2 [Fassung vom 19. 2. 2014]
 
-Inspektion von Fahrschulen,
+Fahrschulen, Fahrlehrerinnen und
+Fahrlehrer
+
+2.2.1 [Eingefügt am 19. 2. 2014]
+
+Inspektion von Fahrschulen im
+Zusammenhang mit der
+Einhaltung von Vorschriften zur
+Berufsausübung
+
 120.– bis 600.–
-Verkehrskundeunterricht oder der
-praktischen Grundschulung für
-Motorradfahrschüler
+
+2.2.2 [Eingefügt am 19. 2. 2014]
+
+Inspektion von
+Verkehrskundeunterricht (VKU)
+
+120.– bis 600.–
+
+2.2.3 [Eingefügt am 19. 2. 2014]
+
+Inspektion der praktischen
+Grundschulung für
+Motorradfahrschüler (PGS)
+
+120.– bis 600.–
+
+2.2.4 [Eingefügt am 19. 2. 2014]
+
+Inspektion von Fahrunterricht
+
+300.– bis 1500.– je Inspektorin
+oder Inspektor
+
+2.2.5 [Eingefügt am 19. 2. 2014]
+
+Nichteinhalten der Melde- und
+Registrierungspflichten im
+Meldesystem VKU und PGS
+(Erfassen, Löschen, Ändern von
+Kursen, Terminen,
+Teilnehmerinnen und
+Teilnehmern, Kursleiterinnen und
+Kursleitern usw.)
+a
+
+verspätetes Ein- oder
+Austragen von Kursen oder
+Schulungen (vor Kurs- oder
+Schulungsdurchführung)
+
+b
+
+verspätetes Ein- oder
+Austragen von Kurs- oder
+Schulungsteilnehmenden
+(vor Kurs- oder
+Schulungsdurchführung)
+
+c
+
+Meldung von Kursen oder
+Schulungen nach deren
+Durchführung
+
+30.– bis 150.–
+
+30.– bis 150.–
+
+60.– bis 300.–
+
+d
+
+Meldung von Kurs- oder
+Schulungsteilnehmenden
+(nach Kurs- oder
+Schulungsdurchführung)
+
+2.2.6 [Eingefügt am 19. 2. 2014]
+
+Nichtdurchführung oder Abbruch
+einer Inspektion infolge von
+Umständen, welche die
+betroffene Person zu vertreten
+hat
 
 3.
 
@@ -5729,6 +5851,11 @@ durch ausserkantonale
 Bewerberinnen oder
 Bewerber
 
+60.– bis 300.–
+
+Ansatz gemäss Gebühr der
+entsprechenden Inspektion
+
 20.– bis 100.–
 
 20.– bis 60.–
@@ -5742,6 +5869,8 @@ Ausstellen, Austauschen oder
 Verlängern der Gültigkeitsdauer
 eines Lernfahr- oder
 Führerausweises
+
+20.– bis 100.–
 
 3.1.3
 
@@ -5777,16 +5906,13 @@ Freizeitschiffen
 
 3.1.6
 
-30.– bis 150.– [Fassung vom 17.
-
 Freiwilliger oder gesetzlich
 zwingender Umtausch des
 bisherigen Führerausweises in
 einen Führerausweis im
 Kreditkartenformat
 
-20.– bis 100.–
-
+30.– bis 150.– [Fassung vom 17.
 5. 2006]
 
 3.1.7
@@ -5895,19 +6021,21 @@ Tageskontrollschildern
 Behandlung eines Gesuches um
 Erteilung eines
 Kollektivfahrzeugausweises
+
+3.2.11
+
+3.2.12
+
 a
 
 für Motorfahrzeuge und
 Anhänger
 
-200.– bis 1000.–
-
 b
-3.2.11
-
-3.2.12
 
 für Schiffe
+
+200.– bis 1000.–
 
 100.– bis 500.–
 
@@ -6001,15 +6129,13 @@ radsportliche sowie
 marschsportliche und
 ähnliche Veranstaltungen
 
+70.– bis 350.–
+
 b
 
 überregionale radsportliche
 Veranstaltungen sowie
 Mehrkämpfe
-
-70.– bis 350.–
-
-100.– bis 500.–
 
 c
 
@@ -6039,10 +6165,11 @@ Besprechungen [Eingefügt
 
 100.– bis 500.–
 
+100.– bis 500.–
+
 200.– bis 1000.–
 
 150.– bis 750.–
-
 150.– bis 750.–
 100.– bis 500.–
 
@@ -6095,6 +6222,7 @@ wird:
 
 aa Ausnahme Gewicht pro
 weitere Tonne [Fassung
+vom 11. 1. 2012]
 
 50.– bis 250.–
 
@@ -6104,15 +6232,11 @@ weitere Tonne [Fassung
 
 2.– bis 10.–
 
-vom 11. 1. 2012]
-
 bb Ausnahme Breite und Höhe
 pro weiter 25 cm
-
-10.– bis 40.–
-
 cc Ausnahme Länge pro
 weitere 5 m
+
 dd Überhang vorne und/oder
 hinten
 ee pro zusätzliche Strecke
@@ -6142,6 +6266,8 @@ f
 
 Sonderverarbeitung zu spät
 eingereichter Gesuche
+
+10.– bis 40.–
 
 10.– bis 40.–
 
@@ -6201,12 +6327,11 @@ a
 
 mit geringem Aufwand
 
+50.– bis 250.–
+
 b
 
 mit mittlerem Aufwand
-
-50.– bis 250.–
-200.– bis 1000.–
 
 c
 
@@ -6239,6 +6364,7 @@ b
 
 Schilderpaar
 
+200.– bis 1000.–
 500.– bis 2000.–
 
 200.– bis 1000.–
@@ -6315,6 +6441,13 @@ ab CHF 500.–
 5 bis 15 Prozent des
 Erwerbsbetrages,
 mindestens 50.–
+
+3.4.9 [Eingefügt am 19. 2. 2014]
+
+Bewilligung zur
+60.– bis 200.–
+Weiterverwendung des bisherigen
+Schiffskontrollschildes
 
 3.5
 
@@ -6591,13 +6724,14 @@ je Auskunft
 elektronischen Abrufverfahren
 5.2.4 [Eingefügt am 12. 8. 2009]
 
-5.3
-
-nach vertraglicher Vereinbarung
-
 Halterauskünfte aufgrund von
 Nachschlagungen durch die
 Behörde
+
+nach vertraglicher Vereinbarung
+
+5.3
+
 a
 
 geringe Anzahl
@@ -6609,13 +6743,13 @@ b
 grosse Anzahl einfacher
 und komplexer Abfragen
 
-Besonderer Bezugsaufwand bei
-Verkehrssteuern und Gebühren
-[Fassung vom 12. 8. 2009]
-
 20.– bis 100.–
 
 nach Aufwand
+
+Besonderer Bezugsaufwand bei
+Verkehrssteuern und Gebühren
+[Fassung vom 12. 8. 2009]
 
 a
 
@@ -6669,9 +6803,6 @@ Verkehrsprüfzentren, Schiffs- und
 Schiffsführerprüfungen je nach
 Prüfungsort, Augenscheine,
 Ortsbesichtigungen usw.)
-
-5.7
-
 a
 
 Fahrt zu einem Kunden
@@ -6683,12 +6814,25 @@ b
 Fahrt zu mehreren
 Kundinnen oder Kunden
 
+c
+
+Fahrt zu mehreren
+Kundinnen und Kunden zu
+vorgegebenen Orten und
+Prüfplätzen [Eingefügt am
+
 2.– bis 5.–
 pro km
 
 25.– bis 125.–
 je Kundin oder Kunde
 entsprechend Fahrdistanz
+10.– bis 50.–
+je Kundin oder Kunde
+
+19. 2. 2014]
+
+5.7
 
 Andere, in diesem Tarif nicht
 20.– bis 100.–
@@ -6719,12 +6863,12 @@ Installationen an
 Schiffsliegeplätzen
 6.
 
+10.– bis 50.–
+nach Aufwand
+
 Gebührenreduktion und
 Gebührenerlass [Titel Fassung
 vom 12. 8. 2009]
-
-10.– bis 50.–
-nach Aufwand
 
 6.1
 
@@ -6958,6 +7102,8 @@ Grundgebühren
 Grundgebühren Motorräder und
 Personenwagen
 
+60
+
 3.1.2
 
 Grundgebühren Spezialfahrzeuge 100
@@ -6990,10 +7136,6 @@ Personenwagen pro Kilometer
 Spezialfahrzeuge pro Kilometer
 
 2.5
-
-60
-
-1000
 
 3.2.4
 
@@ -7113,6 +7255,8 @@ Freigabe)
 Alarmanlagen und
 Interventionen
 
+1000
+
 4.1
 
 Jährliche Anschlussgebühr für
@@ -7218,11 +7362,6 @@ Ausweisverlustmeldung
 5.1.3 [Eingefügt am 27. 10. 2010] Auskunftserteilung und
 Herausgabe von Akten an
 Versicherungsgesellschaften
-
-600
-
-10 bis 80
-
 5.2
 
 ARV-Angelegenheiten
@@ -7230,6 +7369,12 @@ ARV-Angelegenheiten
 5.2.1
 
 Befreiungsverfügung pro Person
+
+600
+
+10 bis 80
+
+40
 
 5.2.2
 
@@ -7256,10 +7401,6 @@ können reduziert werden, wenn
 die vollumfängliche
 Gebührenerhebung offensichtlich
 zu unbilliger Härte führen würde
-
-40
-
-20
 
 6.1.2
 
@@ -7289,6 +7430,8 @@ Polizeikommando abschliessend.
 Diesen Betrag übersteigende
 Gesuche beurteilt die Polizei- und
 Militärdirektion (POM).
+
+20
 
 Anhang VI
 Gebührentarif der Finanzdirektion
@@ -7332,6 +7475,13 @@ Steuersachen
 2.3
 
 Erlassentscheide in Steuersachen
+
+gebührenfrei
+
+10 bis 40
+
+gebührenfrei
+
 a
 
 bis zu einem Betrag von
@@ -7352,19 +7502,14 @@ Franken
 Bearbeitung von
 Fristerstreckungsgesuchen in
 Steuersachen [Fassung vom 27.
-11. 2002]
-
-gebührenfrei
-
-10 bis 40
-
-gebührenfrei
 
 gebührenfrei
 
 50 bis 1000
 
 5 bis 300
+
+11. 2002]
 
 2.6
 
@@ -7445,8 +7590,6 @@ Ausbildungshilfsmittel wie
 Broschüren, Anleitungen,
 Programme, Disketten usw.
 
-30 bis 1000
-
 4.2 [Fassung vom 9. 11. 2011]
 
 Dienstleistungen im Bereich des
@@ -7458,6 +7601,8 @@ Bekanntgabe von Registerdaten
 in Form einer einfachen Liste,
 ausgewählt nach Attributen und
 evtl. als zufällige Stichprobe
+
+30 bis 1000
 
 1500
 
@@ -7629,10 +7774,6 @@ Verweis
 Berufsmaturitätsschulen für
 gelernte Berufsleute
 
-250
-
-50 bis 100
-
 3.4.1
 
 Einschreibung
@@ -7719,6 +7860,11 @@ Mahnungen
 4.
 
 Amt für Hochschulen
+
+250
+
+50 bis 100
+
 In den Gebühren unter Ziff. 4.1
 und 4.2 sind die Kosten für die
 Ausfertigung des Diploms oder
@@ -7726,7 +7872,6 @@ des Patents sowie der
 Äquivalenz- oder
 Anerkennungserklärung
 inbegriffen
-
 4.1
 
 Patent Sekundarlehrerinnen und lehrer
@@ -7901,6 +8046,8 @@ Reprographierechten für nicht
 wissenschaftliche Zwecke pro
 Aufnahme
 
+Nach Mietvertrag
+
 150
 
 5.2
@@ -7919,12 +8066,9 @@ Mal
 
 40
 
-Nach Mietvertrag
-
 Anhang VIII
 Gebührentarif der Bau-, Verkehrs- und Energiedirektion
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch
-
 Multiplikation des in Artikel 4 vom allgemeinen Teil angegebenen Wertes. Für Gebühren nach Zeitaufwand
 ist Artikel 8 des allgemeinen Teils anzuwenden.
 Die detaillierten Abstufungen innerhalb der angegebenen Gebührenrahmen werden nach sachlichen
@@ -7994,14 +8138,6 @@ Toleranzstufe 3
 
 Toleranzstufen 4 und 5
 
-c
-
-Informationsebene
-Bodenbedeckung,
-Einzelobjekte, Rohrleitungen,
-Hoheitsgrenzen, dauernde
-Bodenverschiebungen
-
 8
 2
 0.5
@@ -8010,6 +8146,13 @@ Bodenverschiebungen
 3
 0.75
 
+c
+
+Informationsebene
+Bodenbedeckung,
+Einzelobjekte, Rohrleitungen,
+Hoheitsgrenzen, dauernde
+Bodenverschiebungen
 [Fassung vom 22. 9. 2010]
 
 -
@@ -8020,9 +8163,6 @@ Toleranzstufen 1 und 2
 
 Toleranzstufe 3
 
-16
-4
-
 -
 
 Toleranzstufen 4 und 5
@@ -8031,6 +8171,8 @@ d
 
 Informationsebene Höhen
 
+16
+4
 1
 
 gemäss Tarif des Bundesamtes für
@@ -8103,6 +8245,10 @@ Informationsebene
 Liegenschaften und
 Nomenklatur
 
+1.2
+0.4
+0.1
+
 -
 
 Toleranzstufen 1 und 2
@@ -8115,14 +8261,6 @@ Toleranzstufe 3
 
 Toleranzstufen 4 und 5
 
-1.2
-0.4
-0.1
-
-1.8
-0.6
-0.15
-
 c
 
 Informationsebene
@@ -8130,6 +8268,11 @@ Bodenbedeckung,
 Einzelobjekte, Rohrleitungen,
 Hoheitsgrenzen, dauernde
 Bodenverschiebungen,
+
+1.8
+0.6
+0.15
+
 [Fassung vom 22. 9. 2010]
 
 -
@@ -8149,7 +8292,6 @@ d
 Informationsebene Höhen
 
 2.4
-
 0.8
 0.2
 
@@ -8200,6 +8342,8 @@ Personen, die nur die
 Gebäudeadressen beziehen.
 [Eingefügt am 22. 9. 2010]
 
+gebührenfrei
+
 2.1.5
 
 Gebühren nach Ziffer 2.1.1 können
@@ -8208,8 +8352,6 @@ der Nutzen vergleichsweise gering ist
 oder wenn sich der Bezüger namhaft
 an der Erstellung der Amtlichen
 Vermessung beteiligt hat.
-
-gebührenfrei
 
 2.1.6
 
@@ -8259,15 +8401,13 @@ usw.)
 
 Zugriff mit Informatikmitteln auf
 geografische Daten je Kalenderjahr
-
-200 bis 1 000
-
 Die Jahresgebühr wird zu Beginn des
 Kalenderjahrs fällig. Wird das
 Zugriffsrecht nicht auf Beginn des
 Kalenderjahres erteilt, ist die
 Jahresgebühr im ersten Jahr pro rata
 temporis geschuldet.
+
 2.6
 
 Zugriff mit Informatikmitteln auf
@@ -8280,6 +8420,8 @@ a
 
 Banken, Pensionskassen und
 Versicherungen
+
+200 bis 1 000
 
 Bemessungsgrundlage der Gebühr ist 0.01 Promille des
 das Hypothekarvolumen im Kanton
@@ -8299,12 +8441,11 @@ b
 
 Gebäudeversicherung
 
-5 000
-
 c
 
 Gemeinden
 
+5 000
 v
 
 Bemessungsgrundlage bildet die
@@ -8420,17 +8561,16 @@ Versicherungen
 Elektronischer Auszug von
 Grundbuchdaten und Nutzung des
 elektronischen Geschäftsverkehrs
-
-0.01 Promille des
-Hypothekarvolumens,
-mindestens jedoch 5 000
-
 Bei Nutzung von eGRIS (Terravis)
 und GRUDIS ist nur eine Gebühr zu
 entrichten.
 b
 
 Urkundspersonen
+
+0.01 Promille des
+Hypothekarvolumens,
+mindestens jedoch 5 000
 
 Elektronischer Auszug von
 Grundbuchdaten und Nutzung des
@@ -8461,9 +8601,9 @@ Gebühr pro heruntergeladenen
 Auszug
 d
 
-Behörden des Bundes
-
 8
+
+Behörden des Bundes
 
 Elektronischer Auszug von
 Grundbuchdaten ohne Nutzung des
@@ -8496,8 +8636,6 @@ Bearbeitungskosten pro Stunde
 
 2.11
 
-2.12 [Eingefügt am 18. 9.
-
 90
 
 Beschaffungswesen
@@ -8516,7 +8654,6 @@ Bezug der
 Ausschreibungsunterlagen
 
 500 bis 2 500
-
 bis 2 Prozent des
 Vergabepreises
 100 bis 500
@@ -8546,6 +8683,11 @@ b
 
 Express und Fax
 
+5 bis 25
+5 bis 25
+
+2.12 [Eingefügt am 18. 9.
+
 c
 
 Vermietung von technischen
@@ -8555,8 +8697,6 @@ d
 
 Kleinbezüge
 
-5 bis 25
-5 bis 25
 50 bis 250 pro Tag
 
 10 bis 50
@@ -8583,13 +8723,14 @@ Abfall [Fassung vom 29. 10. 2008]
 3.1
 
 Subventionsrückforderungen
-[Fassung vom 9. 11. 2011]
 
 50
 
 10
 
 120 bis 580
+
+[Fassung vom 9. 11. 2011]
 
 3.2
 
@@ -8688,6 +8829,8 @@ Wasserbaubewilligungen,
 Wasserbaupolizeibewilligungen:
 [Fassung vom 9. 11. 2011]
 
+3.3.8
+
 a
 
 Pauschal-/Grundgebühr
@@ -8696,13 +8839,10 @@ b
 
 Bearbeitungsgebühr
 
-138
-120 bis 2300
-
-3.3.8
-
 Spezialfälle im öffentlichen Interesse
 
+138
+120 bis 2300
 gebührenfrei
 
 [Fassung vom 4. 5. 2011]
@@ -8734,6 +8874,7 @@ Abstützrohren.
 
 290
 360
+
 390
 
 Langzeiteinsätze können pauschal
@@ -8773,16 +8914,17 @@ Benützung Maschinen und Geräte
 sowie von Fahrzeugen der
 Juragewässerkorrektion, pro
 Betriebsstunde [Fassung vom 9. 11.
+2011]
 
 20 bis 120
-
-2011]
 
 3.5
 
 Umstellungen der Wehrtore aufgrund
 spezieller Begehren [Fassung vom 9.
 11. 2011]
+
+3.6
 
 a
 
@@ -8813,8 +8955,6 @@ Uhr)
 170
 
 230
-
-3.6
 
 Bohrbewilligungen (ohne
 gebührenfrei
@@ -8855,12 +8995,6 @@ ohne vorherige Mahnung
 durchgeführt werden. In den übrigen
 Fällen kommen folgende Gebühren
 zur Anwendung:
-
-3.9
-
-3.10 [Fassung vom 9. 11.
-2011]
-
 a
 
 Kleinkläranlagen
@@ -8876,6 +9010,16 @@ Zusatzkontrollen
 d
 
 Störungsdiagnose und behebung
+
+230 bis 580
+230 bis 920
+350 bis 920
+120 bis 920
+
+3.9
+
+3.10 [Fassung vom 9. 11.
+2011]
 
 a
 
@@ -8904,11 +9048,6 @@ Bewilligungen für
 Gemeindesammelstellen
 
 Materialentnahmen (pro 100 m3)
-
-230 bis 580
-230 bis 920
-350 bis 920
-120 bis 920
 
 230 bis 3440
 
@@ -8958,6 +9097,13 @@ d
 Tankverfügungen
 (Ausserbetriebnahme)
 
+130 bis 3100
+
+290
+
+350
+120
+
 e
 
 Verfügungen bei Schadenfällen
@@ -8999,15 +9145,6 @@ Untersuchungsmethoden
 geändert, sind die Ansätze
 sinngemäss anzupassen.
 
-130 bis 3100
-
-290
-
-350
-120
-
-0,2 bis 0,6
-
 c
 
 Gebühren für neue
@@ -9017,6 +9154,8 @@ Erläuterungen zu den
 zahlenmässigen Ergebnissen
 werden dem Aufwand
 entsprechend festgesetzt.
+
+0,2 bis 0,6
 
 d
 
@@ -9203,6 +9342,7 @@ bleiben vorbehalten. Sie
 bedürfen der Zustimmung der
 Finanzdirektion. Ausstellung
 der Verfügung
+
 120
 –
 
@@ -9431,9 +9571,10 @@ von über Fr. 500 000.– bis Fr. 1
 von über Fr. 1 000 000.– bis Fr. 2 150
 000 000.–
 von über Fr. 2 000 000.–
-4.10
 
 250
+
+4.10
 
 Anordnung des öffentlichen
 Inventars, Entgegennahme und
@@ -9649,6 +9790,7 @@ gebührenfrei
 
 von über Fr. 50 000.– bis Fr. 100 80
 000.–
+
 von über Fr. 100 000.– bis Fr.
 200 000.–
 
@@ -9980,11 +10122,11 @@ teilweise erlassen werden.
 Anhang
 22.2.1995 V
 BAG 95–24, in Kraft am 1. 5. 1995
-Änderungen
-9.8.1995 V
 
 50 bis 500
 
+Änderungen
+9.8.1995 V
 über die Ausbildung von Lehrkräften und Sachverständigen der Erziehungs- und Bildungswissenschaften,
 BAG 95–48 (Art. 15), in Kraft am 1. 10. 1995
 20.9.1995 V
@@ -10034,9 +10176,9 @@ BAG 97–103, in Kraft am 1. 1. 1998
 BAG 98–2, in Kraft am 1. 2. 1998
 21.1.1998 V
 BAG 98–7, in Kraft am 1. 4. 1998
+
 1.4.1998 V
 BAG 98–20, in Kraft am 1. 7. 1998
-
 17.6.1998 V
 über Forschungsuntersuchungen am Menschen, BAG 98–44 (Art. 25), in Kraft am 1. 9. 1998
 24.6.1998 V
@@ -10087,9 +10229,9 @@ BAG 01–9, in Kraft am 1. 1. 2001
 24.1.2001 V
 BAG 01–16, in Kraft am 1. 2. 2001
 24.10.2001 V
+
 BAG 01–75, in Kraft am 1. 1. 2001 bzw. am 1. 8. 2001 und am 1. 1. 2002
 II.
-
 Übergangsbestimmungen
 1. Betreffend die modulare Weiterbildung Landwirtschaft und Hauswirtschaft gilt für Teilnehmende
 des Wintersemesters 2001/2002 die bis zum 31. Dezember 2001 gültige Regelung.
@@ -10140,8 +10282,8 @@ Gemeindeverordnung, BAG 03–70, in Kraft am 1. 9. 2003
 BAG 03–88, in Kraft am 1. 1. 2004
 22.11.2003 V
 BAG 03–96, in Kraft am 1. 1. 2004
-3.12.2003 V
 
+3.12.2003 V
 über die Steuerung von Finanzen und Leistungen, BAG 04–33 (Art. 197), in Kraft am 1. 1. 2005
 17.3.2004 V
 BAG 04–24, in Kraft am 1. 7. 2004
@@ -10193,8 +10335,8 @@ Strassenverkehrsverordnung, BAG 06–66 (II.), in Kraft am 1. 1. 2007
 25.10.2006 V
 BAG 06–114, in Kraft am 1. 11. 2006
 25.10.2006 V
-über Produktion und Vermarktung in der Landwirtschaft, BAG 06–117 (II.), in Kraft am 1. 1. 2007
 
+über Produktion und Vermarktung in der Landwirtschaft, BAG 06–117 (II.), in Kraft am 1. 1. 2007
 25.10.2006 V
 über die Sportschiessanlagen, BAG 06–115 (Art. 13), in Kraft am 1. 1. 2007
 22.11.2006 V
@@ -10246,8 +10388,8 @@ BAG 09–91, in Kraft am 1. 11. 2009
 über die Fischerei, BAG 09–93 (II.), in Kraft am 1. 11. 2009
 12.8.2009 V
 über das Einbürgerungsverfahren, BAG 09–92 (II.), in Kraft am 1. 1. 2010
-14.10.2009 V
 
+14.10.2009 V
 über das Grundstückdateninformationssystem, BAG 09–118 (II.), in Kraft am 1. 1. 2010
 14.10.2009 V
 BAG 09–119, in Kraft am 1. 1. 2010
@@ -10297,8 +10439,8 @@ BAG 12–15, in Kraft am 1. 4. 2012
 über das Grundstückdateninformationssystem, BAG 12–22 (II.), in Kraft am 1. 4. 2012
 23.5.2012 EV
 zum eidgenössischen Ausweisgesetz, BAG 12–45 (II.), in Kraft am 1. 8. 2012
-4.7.2012 V
 
+4.7.2012 V
 Fleischkontrollverordnung, BAG 12–60 (II.), in Kraft am 1. 1. 2013
 19.9.2012 V
 über den Tierschutz und die Hunde, BAG 12–92 (II.), in Kraft am 1. 1. 2013
@@ -10320,3 +10462,5 @@ BAG 13–80 (Art. 9), in Kraft am 1. 1. 2014
 Kantonale Waldverordnung, BAG 13–83 (II.), in Kraft am 1. 1. 2014
 11.12.2013 V
 BAG 14–15, in Kraft am 1. 3. 2014
+19.2.2014 V
+BAG 14–29, in Kraft am 1. 5. 2014
