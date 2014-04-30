@@ -4,8 +4,8 @@ sr: "0.916.026.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/323"
 title: "Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli (con allegati e atto finale)"
 lang: "it"
-version: "2013-12-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20131217/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20131217-it-pdf-a.pdf"
+version: "2014-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20140501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20140501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale l’8 ottobre 19991
 Ratificato con strumenti depositati il 16 ottobre 2000
 Entrato in vigore il 1° giugno 2002
 
-(Stato 1° gennaio 2014)
+(Stato 1° maggio 2014)
 
 La Confederazione Svizzera,
 di seguito denominata «la Svizzera», da un lato, e
@@ -496,29 +496,8 @@ Allegato 117
 
 Concessioni della Svizzera
 La Svizzera accorda, per i prodotti originari della Comunità sotto indicati, le seguenti concessioni tariffarie, eventualmente entro i limiti di un quantitativo annuo stabilito:
-Voce della tariffa
+Voce della tariffa Designazione della merce
 svizzera
-
-0101 90 95
-0204 50 10
-0207 14 81
-0207 14 91
-0207 27 81
-0207 27 91
-0207 33 11
-0207 34 00
-0207 36 91
-0208 10 00
-0208 90 10
-ex 0210 11 91
-ex 0210 19 91
-0210 20 10
-ex 0407 00 10
-ex 0409 00 00
-
-17
-
-Designazione della merce
 
 Dazio doganale
 applicabile
@@ -530,38 +509,7 @@ annuo in
 peso netto
 (tonnellate)
 
-Cavalli vivi (esclusi i riproduttori di razza
-pura e gli animali destinati alla macellazione)
-(in numero di capi)
-Carni caprine, fresche, refrigerate o congelate
-Petti di galli e di galline, congelati
-Pezzi e frattaglie commestibili di galli e di
-galline, compresi i fegati (esclusi i petti),
-congelati
-Petti di tacchini e di tacchine, congelati
-Pezzi e frattaglie commestibili di tacchini e
-di tacchine, compresi i fegati (esclusi i petti),
-congelati
-Anatre, intere, congelate
-Fegati grassi di anatre, di oche o di faraone,
-freschi o refrigerati
-Pezzi e frattaglie commestibili di anatre, di
-oche o di faraone, congelati (esclusi i fegati
-grassi)
-Carni e frattaglie commestibili di conigli o di
-lepri, fresche, refrigerate o congelate
-Carni e frattaglie commestibili di selvaggina,
-fresche, refrigerate o congelate (escluse quelle
-di lepri e di cinghiali)
-Prosciutti e loro pezzi, non disossati, della
-specie suina (non di cinghiale), salati o in
-salamoia, secchi o affumicati
-Pezzo di cotoletta disossato, in salamoia e
-affumicato
-Carni secche della specie bovina
-Uova di volatili, in guscio, fresche, conservate
-o cotte
-Miele naturale di acacia
+0101 90 95
 
 0.00
 
@@ -603,6 +551,57 @@ esente
 
 1 0001
 
+0204 50 10
+0207 14 81
+0207 14 91
+0207 27 81
+0207 27 91
+0207 33 11
+0207 34 00
+0207 36 91
+0208 10 00
+0208 90 10
+ex 0210 11 91
+ex 0210 19 91
+0210 20 10
+ex 0407 00 10
+ex 0409 00 00
+
+17
+
+Cavalli vivi (esclusi i riproduttori di razza
+pura e gli animali destinati alla macellazione)
+(in numero di capi)
+Carni caprine, fresche, refrigerate o congelate
+Petti di galli e di galline, congelati
+Pezzi e frattaglie commestibili di galli e di
+galline, compresi i fegati (esclusi i petti),
+congelati
+Petti di tacchini e di tacchine, congelati
+Pezzi e frattaglie commestibili di tacchini e
+di tacchine, compresi i fegati (esclusi i petti),
+congelati
+Anatre, intere, congelate
+Fegati grassi di anatre, di oche o di faraone,
+freschi o refrigerati
+Pezzi e frattaglie commestibili di anatre, di
+oche o di faraone, congelati (esclusi i fegati
+grassi)
+Carni e frattaglie commestibili di conigli o di
+lepri, fresche, refrigerate o congelate
+Carni e frattaglie commestibili di selvaggina,
+fresche, refrigerate o congelate (escluse quelle
+di lepri e di cinghiali)
+Prosciutti e loro pezzi, non disossati, della
+specie suina (non di cinghiale), salati o in
+salamoia, secchi o affumicati
+Pezzo di cotoletta disossato, in salamoia e
+affumicato
+Carni secche della specie bovina
+Uova di volatili, in guscio, fresche, conservate
+o cotte
+Miele naturale di acacia
+
 esente
 esente
 47.—
@@ -624,23 +623,43 @@ del 24 giu. 2008, approvata dall’AF il 29 mag. 2008 e in vigore per la Svizzer
 
 Produzione agricola
 
-Voce della tariffa
+Voce della tariffa Designazione della merce
 svizzera
-
-Designazione della merce
-
-Dazio doganale
-applicabile
-(fr./100 kg
-peso lordo)
-
-Quantitativo
-annuo in
-peso netto
-(tonnellate)
 
 ex 0409 00 00
 0602 10 00
+
+0602 20 11
+0602 20 19
+0602 20 21
+0602 20 29
+
+0602 20 31
+0602 20 39
+0602 20 41
+0602 20 49
+
+0602 20 51
+0602 20 59
+0602 20 71
+0602 20 72
+0602 20 79
+0602 20 81
+0602 20 82
+0602 20 89
+0602 30 00
+0602 40 10
+0602 40 91
+0602 40 99
+
+0602 90 11
+0602 90 12
+0602 90 19
+0602 90 91
+0602 90 99
+0603 11 10
+
+10
 
 Miele naturale diverso da quello di acacia
 Talee senza radici e marze
@@ -691,6 +710,16 @@ Altre piante vive (comprese le loro radici):
 Rose, recise, per mazzi o per ornamento,
 fresche, dal 1° maggio al 25 ottobre
 
+Dazio doganale
+applicabile
+(fr./100 kg
+peso lordo)
+
+Quantitativo
+annuo in
+peso netto
+(tonnellate)
+
 26.—
 esente
 esente
@@ -736,45 +765,13 @@ esente
 
 1 000
 
-0602 20 11
-0602 20 19
-0602 20 21
-0602 20 29
-
-0602 20 31
-0602 20 39
-0602 20 41
-0602 20 49
-
-0602 20 51
-0602 20 59
-0602 20 71
-0602 20 72
-0602 20 79
-0602 20 81
-0602 20 82
-0602 20 89
-0602 30 00
-0602 40 10
-0602 40 91
-0602 40 99
-
-0602 90 11
-0602 90 12
-0602 90 19
-0602 90 91
-0602 90 99
-0603 11 10
-
-10
-
 3
 
 0.916.026.81
 
 Commercio di prodotti agricoli. Acc. con la CE
 
-Voce della tariffa
+Voce della tariffa Designazione della merce
 svizzera
 
 0603 12 10
@@ -800,8 +797,6 @@ svizzera
 0707 00 10
 0707 00 30
 0707 00 31
-
-Designazione della merce
 
 Dazio doganale
 applicabile
@@ -881,7 +876,9 @@ illimitato
 
 0.916.026.81
 
-Voce della tariffa
+Produzione agricola
+
+Voce della tariffa Designazione della merce
 svizzera
 
 0707 00 50
@@ -909,10 +906,6 @@ ex 0802 90 90
 0807 11 00
 
 12
-
-Produzione agricola
-
-Designazione della merce
 
 Dazio doganale
 applicabile
@@ -1013,7 +1006,7 @@ illimitato
 
 Commercio di prodotti agricoli. Acc. con la CE
 
-Voce della tariffa
+Voce della tariffa Designazione della merce
 svizzera
 
 0807 19 00
@@ -1036,8 +1029,6 @@ ex 0811 20 90
 1001 90 60
 
 1005 90 30
-
-Designazione della merce
 
 Dazio doganale
 applicabile
@@ -1131,7 +1122,9 @@ illimitato
 
 0.916.026.81
 
-Voce della tariffa
+Produzione agricola
+
+Voce della tariffa Designazione della merce
 svizzera
 
 1509 10 91
@@ -1159,10 +1152,6 @@ ex 2004 90 18
 ex 2004 90 49
 
 14
-
-Produzione agricola
-
-Designazione della merce
 
 Olio d’oliva, vergine, non per l’alimentazione
 animale:
@@ -1266,7 +1255,7 @@ illimitato
 
 Commercio di prodotti agricoli. Acc. con la CE
 
-Voce della tariffa
+Voce della tariffa Designazione della merce
 svizzera
 
 2005 60 10
@@ -1293,18 +1282,6 @@ ex 2009 39 20
 2204 29 50
 ex 2204 21 50
 ex 2204 21 21
-
-Designazione della merce
-
-Dazio doganale
-applicabile
-(fr./100 kg
-peso lordo)
-
-Quantitativo
-annuo in
-peso netto
-(tonnellate)
 
 Asparagi preparati o conservati, ma non
 nell’aceto o nell’acido acetico, non congelati,
@@ -1348,6 +1325,16 @@ Vino di Porto, in recipienti di capacità non
 eccedente 2 l, secondo la descrizione6
 Retsina (vino bianco greco), in recipienti di
 capacità non eccedente 2 l, secondo la descrizione7
+
+Dazio doganale
+applicabile
+(fr./100 kg
+peso lordo)
+
+Quantitativo
+annuo in
+peso netto
+(tonnellate)
 
 esente
 
@@ -1405,7 +1392,9 @@ esente
 
 0.916.026.81
 
-Voce della tariffa
+Produzione agricola
+
+Voce della tariffa Designazione della merce
 svizzera
 
 ex 2204 29 21
@@ -1419,10 +1408,6 @@ ex 2204 29 22
 7
 
 16
-
-Produzione agricola
-
-Designazione della merce
 
 Dazio doganale
 applicabile
@@ -1460,6 +1445,36 @@ Concessioni della Comunità
 La Comunità accorda, per i prodotti originari della Svizzera sotto indicati, le seguenti concessioni tariffarie, eventualmente entro i limiti di un quantitativo annuo stabilito:
 Codice NC
 
+0102 90 41
+0102 90 49
+0102 90 51
+0102 90 59
+0102 90 61
+0102 90 69
+0102 90 71
+0102 90 79
+ex 0210 20 90
+ex 0401 30
+0403 10
+0402 29 11
+ex 0404 90 83
+
+0602
+0603 11 00
+0603 12 00
+0603 13 00
+0603 14 00
+0603 19
+0701 10 00
+0702 00 00
+0703 10 19
+0703 90 00
+0704 10 00
+0704 90
+0705
+0706 10 00
+18
+
 Designazione della merce
 
 Dazio doganale
@@ -1471,17 +1486,6 @@ Quantitativo
 annuo in peso
 netto
 (tonnellate)
-
-0102 90 41
-0102 90 49
-0102 90 51
-0102 90 59
-0102 90 61
-0102 90 69
-0102 90 71
-0102 90 79
-ex 0210 20 90
-ex 0401 30
 
 Animali vivi della specie bovina di peso
 superiore a 160 kg
@@ -1552,26 +1556,6 @@ esente
 
 5 000
 
-0403 10
-0402 29 11
-ex 0404 90 83
-
-0602
-0603 11 00
-0603 12 00
-0603 13 00
-0603 14 00
-0603 19
-0701 10 00
-0702 00 00
-0703 10 19
-0703 90 00
-0704 10 00
-0704 90
-0705
-0706 10 00
-18
-
 Nuovo testo giusta l’art. 1 della Dec. n. 2/2008 del Comitato misto per l’agricoltura
 del 24 giu. 2008, approvata dall’AF il 29 mag. 2008 e in vigore per la Svizzera dal
 1° gen. 2010 (RU 2010 251 249; FF 2008 885).
@@ -1581,41 +1565,6 @@ del 24 giu. 2008, approvata dall’AF il 29 mag. 2008 e in vigore per la Svizzer
 0.916.026.81
 
 Codice NC
-
-0706 90 10
-0706 90 90
-0707 00 05
-0708 20 00
-0709 30 00
-0709 40 00
-0709 51 00
-0709 59
-0709 70 00
-0709 90 10
-0709 90 20
-0709 90 50
-0709 90 70
-0709 90 90
-0710 80 61
-0710 80 69
-0712 90
-
-ex 0808 10 80
-0808 20
-0809 10 00
-0809 20 95
-0809 40
-0810 10 00
-0810 20 10
-0810 20 90
-1106 30 10
-1106 30 90
-ex 0210 19 50
-ex 0210 19 81
-
-18
-
-Produzione agricola
 
 Designazione della merce
 
@@ -1628,6 +1577,9 @@ Quantitativo
 annuo in peso
 netto
 (tonnellate)
+
+0706 90 10
+0706 90 90
 
 Barbabietola da insalata, salsefrica o barba di
 becco, sedani-rapa, ravanelli e simili radici
@@ -1715,6 +1667,39 @@ esente
 
 1 900
 
+0707 00 05
+0708 20 00
+0709 30 00
+0709 40 00
+0709 51 00
+0709 59
+0709 70 00
+0709 90 10
+0709 90 20
+0709 90 50
+0709 90 70
+0709 90 90
+0710 80 61
+0710 80 69
+0712 90
+
+ex 0808 10 80
+0808 20
+0809 10 00
+0809 20 95
+0809 40
+0810 10 00
+0810 20 10
+0810 20 90
+1106 30 10
+1106 30 90
+ex 0210 19 50
+ex 0210 19 81
+
+18
+
+Produzione agricola
+
 Spinaci, tetragonie (spinaci della Nuova
 Zelanda) e atreplici (bietoloni rossi o dei
 giardini), freschi o refrigerati
@@ -1754,9 +1739,30 @@ Commercio di prodotti agricoli. Acc. con la CE
 
 Codice NC
 
-Designazione della merce
-
 ex 1601 00
+
+ex 0210 19 81
+ex 1602 49 19
+ex 2002 90 91
+ex 2002 90 99
+2003 90 00
+0710 10 00
+2004 10 10
+2004 10 99
+2005 20 80
+
+ex 2005 91 00
+ex 2005 99
+ex 2008 30
+ex 2008 40
+ex 2008 50
+2008 60
+
+ex 0811 90 19
+ex 0811 90 39
+0811 90 80
+
+Designazione della merce
 
 Salsicce, salami e prodotti simili, di carne,
 di frattaglie o di sangue; preparazioni alimentari a base di tali prodotti di animali delle
@@ -1802,27 +1808,6 @@ dolcificanti
 Ciliegie dolci, anche cotte in acqua o al
 vapore, congelate, senza aggiunta di zuccheri
 o altri dolcificanti
-
-ex 0210 19 81
-ex 1602 49 19
-ex 2002 90 91
-ex 2002 90 99
-2003 90 00
-0710 10 00
-2004 10 10
-2004 10 99
-2005 20 80
-
-ex 2005 91 00
-ex 2005 99
-ex 2008 30
-ex 2008 40
-ex 2008 50
-2008 60
-
-ex 0811 90 19
-ex 0811 90 39
-0811 90 80
 
 Dazio doganale
 applicabile
@@ -1870,9 +1855,31 @@ esente
 
 0.916.026.81
 
-Produzione agricola
-
 Codice NC
+
+ex 2008 70
+ex 2008 80
+ex 2008 99
+ex 2009 19
+ex 2009 21 00
+ex 2009 29
+ex 2009 31
+ex 2009 39
+ex 2009 41
+ex 2009 49
+ex 2009 71
+ex 2009 79
+ex 2009 80
+
+1
+
+2
+3
+4
+
+20
+
+Produzione agricola
 
 Designazione della merce
 
@@ -1885,8 +1892,6 @@ Quantitativo
 annuo in peso
 netto
 (tonnellate)
-
-ex 2008 70
 
 Fiocchi e polveri di pesche, con o senza
 aggiunta di zuccheri, di altri dolcificanti o
@@ -1947,27 +1952,6 @@ esente
 
 illimitato
 
-ex 2008 80
-ex 2008 99
-ex 2009 19
-ex 2009 21 00
-ex 2009 29
-ex 2009 31
-ex 2009 39
-ex 2009 41
-ex 2009 49
-ex 2009 71
-ex 2009 79
-ex 2009 80
-
-1
-
-2
-3
-4
-
-20
-
 Ai fini dell’applicazione di questa sottovoce, per latte speciale detto «per l’alimentazione
 dei bambini lattanti» si intendono i prodotti esenti da germi patogeni e tossicogeni e che
 contengono meno di 10 000 batteri aerobi aventi la possibilità di riprendere la loro attività
@@ -1980,8 +1964,8 @@ ortaggi e delle polveri di frutta.
 Commercio di prodotti agricoli. Acc. con la CE
 
 0.916.026.81
-Allegato 319
 
+Allegato 319
 1. Gli scambi bilaterali di tutti i prodotti di cui al codice 0406 del sistema armonizzato sono pienamente liberalizzati a decorrere dal 1° giugno 2007, con la soppressione dei dazi doganali e dei contingenti.
 2. L’Unione europea non applica restituzioni all’esportazione per i formaggi
 esportati in Svizzera. La Svizzera non applica sovvenzioni all’esportazione20 per i
@@ -13855,8 +13839,8 @@ bezeichneten Waren zum Zeitpunkt der Kontrolle den geltenden Vermarktungsnormen 
 L‘organisme de contrôle susmentionné certifie sur la base d’un examen par sondage que la marchandise indiquée ci-dessus correspondait, au moment du contrôle,
 aux normes de commercialisation de l'Union Européenne en vigueur.
 
-Stempel der Kontrollstelle
 ..............................................................................................................
+Stempel der Kontrollstelle
 Vorgesehenes Zollamt: Eingang/ Ausgang (2) / Bureau de douane prévu: entrée / sortie Cachet du service de contrôle
 (2)
 
@@ -13882,11 +13866,10 @@ Signature de l‘opérateur
 ....................................................................................................................................................................................................................................................................................
 von
 bis
+Kontrollzeit / Heures de contrôle
 de ..........................................................h
 à .................................................................... h
 km .............................................
-
-Kontrollzeit / Heures de contrôle
 Exemplar für:
 Exemplaire pour:
 (1)
@@ -16861,10 +16844,12 @@ Indirizzo
 Codice postale
 
 I.4. Autorità locale competente
-I.6.Numero di certificati originali annessi N° Documenti di accompagnamento
 
 I.5. Destinatario
 Nome
+
+I.6.Numero di certificati originali annessi N° Documenti di accompagnamento
+
 Indirizzo
 Codice postale
 I.8. Paese di origine
@@ -16886,9 +16871,6 @@ Azienda
 
 Nome
 Indirizzo
-
-Numero di riconoscimento
-
 Codice postale
 I.14. Luogo di carico
 Codice postale
@@ -16896,6 +16878,8 @@ I.16. Mezzo di trasporto
 Aereo
 Autocarro
 Identificazione
+
+Numero di riconoscimento
 
 Nome
 Indirizzo
@@ -16941,12 +16925,20 @@ Punto di uscita
 Punto di entrata
 I.28.
 
+I.30. Ruolino di marcia
+Sì
+
 Codice ISO
 Codice
 Numero del PIF
 
-I.30. Ruolino di marcia
-Sì
+No
+
+I.31. Identificazione degli animali/dei prodotti
+
+Numero di identificazione
+
+286
 
 I.27. Transito negli Stati membri
 Stato membro
@@ -16958,21 +16950,15 @@ Codice ISO
 Codice ISO
 Codice ISO
 
-No
-
-I.31. Identificazione degli animali/dei prodotti
-
-Numero di identificazione
+Commercio di prodotti agricoli. Acc. con la CE
 
 Comunità europea
 
-Par-
+Parte II: Certificazione
 
 II. Informazione sanitaria
 
-286
-
-II.1.
+0.916.026.81
 
 2005/22 Estivazione
 II.a. N. di riferimento del certificato
@@ -16981,17 +16967,6 @@ II.b. Numero di riferimento locale
 
 Certificato sanitario relativo al pascolo frontaliero3 o al pascolo giornaliero3 4
 degli animali della specie bovina
-
-Commercio di prodotti agricoli. Acc. con la CE
-
-II. Informazione sanitaria
-
-II.a. N. di riferimento del certificato
-
-0.916.026.81
-
-II.b. Numero di riferimento locale
-
 Il sottoscritto, veterinario ufficiale, certifica che ciascun animale della partita
 sopra descritta:
 II.1.1. proviene da un’azienda d’origine e da un’area che, conformemente alla
@@ -17039,9 +17014,7 @@ o elenco degli animali che figurano sul certificato originale corrispondente3 7 
 sono stati oggetto di un’ispezione in data (data delle operazioni di carico degli
 animali o 48 prima della partenza) e non hanno manifestato alcun segno di
 malattia infettiva o contagiosa;
-
-II.2.2. che l’area di pascolo nella quale gli animali hanno soggiornato non è soggetta
-ad alcun divieto o restrizione connessi con malattie dei bovini conformemente
+II.1.
 
 287
 
@@ -17055,6 +17028,8 @@ II.a. N. di riferimento del certificato
 
 II.b. Numero di riferimento locale
 
+II.2.2. che l’area di pascolo nella quale gli animali hanno soggiornato non è soggetta
+ad alcun divieto o restrizione connessi con malattie dei bovini conformemente
 alla normativa comunitaria o alla legislazione nazionale, e in particolare non è
 stato constatato alcun caso di tubercolosi, brucellosi e leucosi nel corso del
 periodo di pascolo.
@@ -17463,7 +17438,7 @@ Commissione per assicurare la corretta applicazione delle legislazioni veterinar
 
 0.916.026.81
 
-Commercio di prodotti agricoli. Dec. n. 1/2013
+Commercio di prodotti agricoli. Acc. con la CE
 
 Appendice 6151
 
@@ -17564,7 +17539,7 @@ Sì
 
 0.916.026.81
 
-Commercio di prodotti agricoli. Dec. n. 1/2013
+Commercio di prodotti agricoli. Acc. con la CE
 
 Esportazioni dall’Unione europea verso la Svizzera ed esportazioni dalla Svizzera verso l’Unione europea
 Condizioni commerciali
@@ -17690,7 +17665,7 @@ Sì
 
 0.916.026.81
 
-Commercio di prodotti agricoli. Dec. n. 1/2013
+Commercio di prodotti agricoli. Acc. con la CE
 
 Esportazioni dall’Unione europea verso la Svizzera ed esportazioni dalla Svizzera verso l’Unione europea
 Condizioni commerciali
@@ -17818,7 +17793,7 @@ speciali
 
 0.916.026.81
 
-Commercio di prodotti agricoli. Dec. n. 1/2013
+Commercio di prodotti agricoli. Acc. con la CE
 
 Esportazioni dall’Unione europea verso la Svizzera ed esportazioni dalla Svizzera verso l’Unione europea
 Condizioni commerciali
@@ -17900,7 +17875,7 @@ Sì con
 ondizioni
 speciali
 
-Commercio di prodotti agricoli. Dec. n. 1/2013
+Commercio di prodotti agricoli. Acc. con la CE
 
 0.916.026.81
 
@@ -18001,7 +17976,7 @@ titolo individuale o generale, di tali deroghe. Ciascuna notifica:
 
 304
 
-Commercio di prodotti agricoli. Dec. n. 1/2013
+Commercio di prodotti agricoli. Acc. con la CE
 
 –
 –
@@ -18126,7 +18101,7 @@ Regolamento (CE) n. 882/2004 del Parlamento europeo e del Consiglio, del
 29 aprile 2004, relativo ai controlli ufficiali intesi a verificare la conformità alla normativa in materia di mangimi e di alimenti e alle norme sulla salute e sul benessere degli
 animali (GU L 165 del 30.4.2004, pag. 1).
 
-Commercio di prodotti agricoli. Dec. n. 1/2013
+Commercio di prodotti agricoli. Acc. con la CE
 
 0.916.026.81
 
@@ -18191,7 +18166,7 @@ regolamento (CE) n. 726/2004 del Parlamento europeo e del Consiglio
 
 0.916.026.81
 
-Commercio di prodotti agricoli. Dec. n. 1/2013
+Commercio di prodotti agricoli. Acc. con la CE
 
 Sottoprodotti di origine animale non destinati al consumo umano
 Esportazioni dall’Unione europea verso la Svizzera ed esportazioni dalla Svizzera verso l’Unione europea
@@ -18730,6 +18705,11 @@ Commissione, del 5 marzo 2009, relativo all’introduzione nella Comunità di sc
 origine animale e che modifica il
 regolamento (CE) n. 136/2004 (GU
 L 77 del 24.3.2009, pag. 1)
+
+3. Ordinanza del 27 agosto 2008 concernente l’importazione e il transito
+per via aerea di prodotti animali provenienti da paesi terzi (OITPA;
+RS 916.443.13)
+
 3. Regolamento (CE) n. 854/2004 del
 Parlamento europeo e del Consiglio,
 del 29 aprile 2004, che stabilisce
@@ -18751,9 +18731,7 @@ collaborazione tra queste e la Com165
 2. Ordinanza del 18 aprile 2007 concernente l’importazione, il transito e
 l’esportazione di animali e prodotti
 animali (OITE; RS 916.443.10)
-3. Ordinanza del 27 agosto 2008 concernente l’importazione e il transito
-per via aerea di prodotti animali provenienti da paesi terzi (OITPA;
-RS 916.443.13)
+
 4. Ordinanza del DFI del 16 maggio
 2007 sul controllo dell’importazione
 e del transito di animali e prodotti
@@ -19293,25 +19271,27 @@ giuridica avente un legittimo interesse a far valere i propri diritti notificand
 la sua opposizione, in particolare se essa è titolare di un marchio famoso,
 conosciuto o rinomato che sia esistente da lunga data.
 
-Art. 3
-
-Procedimenti preventivi di protezione ai sensi dell’Accordo
-
-Ogni Parte sottopone a un esame e a una consultazione pubblica le IG dell’altra
-Parte.
 172
 
 330
 
 Introdotto dall’art. 1 n. 3 dell’Acc. del 17 mag. 2011 tra la Confederazione Svizzera
 e l’UE relativo alla protezione delle denominazioni di origine e delle indicazioni
-geografiche dei prodotti agricoli e alimentari, in vigore dal 1° dic. 2011 (RU 2011 5149).
+geografiche dei prodotti agricoli e alimentari (RU 2011 5149). Aggiornato dall’art. 1 della
+Dec. n. 1/2014 del Comitato misto per l’'agricoltura del 9 apr. 2014, in vigore dal 1° mag.
+2014 (RU 2014 1057).
 
 Commercio di prodotti agricoli. Acc. con la CE
 
-Art. 4
+Art. 3
 
 0.916.026.81
+
+Procedimenti preventivi di protezione ai sensi dell’Accordo
+
+Ogni Parte sottopone a un esame e a una consultazione pubblica le IG dell’altra
+Parte.
+Art. 4
 
 Oggetto della protezione
 
@@ -19366,17 +19346,18 @@ la denominazione utilizzata è accompagnata da espressioni quali «genere»,
 «tipo», «stile», «imitazione», «metodo» o altre espressioni analoghe.
 
 4. Le IG sono anche protette contro:
-–
-
-qualsiasi indicazione falsa o ingannevole relativa alla vera origine del prodotto, alla sua provenienza, al suo metodo di produzione, alla sua natura o
-alle sue qualità essenziali usata sulla confezione, compreso l’imballaggio,
-nella pubblicità o sui documenti relativi al prodotto considerato;
 
 331
 
 0.916.026.81
 
 Produzione agricola
+
+–
+
+qualsiasi indicazione falsa o ingannevole relativa alla vera origine del prodotto, alla sua provenienza, al suo metodo di produzione, alla sua natura o
+alle sue qualità essenziali usata sulla confezione, compreso l’imballaggio,
+nella pubblicità o sui documenti relativi al prodotto considerato;
 
 –
 
@@ -19450,15 +19431,15 @@ f)
 
 Reblochon;
 
-g)
-
-Grana Padano (compreso il termine «Grana» usato da solo).
-
 332
 
 Commercio di prodotti agricoli. Acc. con la CE
 
+g)
+
 0.916.026.81
+
+Grana Padano (compreso il termine «Grana» usato da solo).
 
 5. Le seguenti IG omonime della Svizzera e dell’Unione di cui all’appendice 1 sono
 protette e possono coesistere:
@@ -19504,7 +19485,6 @@ alla data di entrata in vigore del presente allegato, fatto salvo l’articolo 1
 3, può continuare a essere utilizzato e rinnovato, nonostante la protezione di una IG
 da parte del presente allegato, purché non sussistano motivi di nullità o di decadenza
 del marchio ai sensi delle legislazione delle Parti.
-
 333
 
 0.916.026.81
@@ -19623,7 +19603,7 @@ Tipo di prodotto
 
 Denominazione
 
-Protezione1
+Protezione(1)
 
 Spezie:
 
@@ -19632,6 +19612,8 @@ Munder Safran
 DOP
 
 Formaggi:
+
+Frutta:
 
 Berner Alpkäse/Berner Hobelkäse
 
@@ -19669,7 +19651,10 @@ Vacherin Mont-d’Or
 
 DOP
 
-Frutta:
+Werdenberger Sauerkäse/Liechtensteiner
+Sauerkäse/Bloderkäse
+
+DOP
 
 Poire à Botzi
 
@@ -19681,8 +19666,14 @@ Cardon épineux genevois
 
 DOP
 
-Prodotti carnei e di
-salumeria:
+Prodotti carnei
+e di salumeria:
+
+Glarner Kalberwurst
+
+IGP
+
+336
 
 Longeole
 
@@ -19692,8 +19683,11 @@ Saucisse d’Ajoie
 
 IGP
 
-Saucisson neuchâtelois/Saucisse neuchâte- IGP
-loise
+Saucisson neuchâtelois/Saucisse
+neuchâteloise
+
+IGP
+
 Saucisson vaudois
 
 IGP
@@ -19702,7 +19696,8 @@ Saucisse aux choux vaudoise
 
 IGP
 
-St. Galler Bratwurst/St. Galler Kalbsbratwurst
+St. Galler Bratwurst/St. Galler
+Kalbsbratwurst
 
 IGP
 
@@ -19714,9 +19709,20 @@ Viande séchée du Valais
 
 IGP
 
-Prodotti di panetteria:
+0.916.026.81
 
-Pain de seigle valaisan/Walliser Roggenbrot
+Commercio di prodotti agricoli. Acc. con la CE
+
+Tipo di prodotto
+
+Denominazione
+
+Protezione(1)
+
+Prodotti di salumeria:
+
+Pain de seigle valaisan/Walliser
+Roggenbrot
 
 DOP
 
@@ -19726,25 +19732,18 @@ Rheintaler Ribel/Türggen Ribel
 
 DOP
 
-1
+(1)
 
-336
-
-Conformemente alla legislazione svizzera vigente, come contenuto all’appendice 2
-
-0.916.026.81
-
-Commercio di prodotti agricoli. Acc. con la CE
+Conformemente alla legislazione svizzera vigente, come contenuto nell’appendice 2.
 
 2. Elenco delle IG dell’Unione
-Le classi di prodotti figurano all’allegato II del regolamento CE n. 1898/2006
-(GU L 369 del 23.12.2006, pag. 1).
+Le classi di prodotti figurano all’allegato II del regolamento CE n. 1898/2006 (GU L
+369 del 23.12.2006, pag. 1)
 Denominazione
 
-Traslitterazione
-in caratteri latini
+Traslitterazione in caratteri latini
 
-Protezione2
+Protezione(1)
 
 Tipo di
 prodotto
@@ -19766,6 +19765,12 @@ Marchfeldspargel
 IGP
 
 16
+
+Mostviertler Birnmost
+
+IGP
+
+18
 
 Steirischer Kren
 
@@ -19845,6 +19850,12 @@ DOP
 
 13
 
+Gentse azalea
+
+IGP
+
+35
+
 Geraardsbergse Mattentaart
 
 IGP
@@ -19863,22 +19874,43 @@ IGP
 
 18
 
-Vlaams – Brabantse Tafeldruif
+Vlaams - Brabantse Tafeldruif
 
 DOP
 
 16
 
+337
+
+0.916.026.81
+
+Produzione agricola
+
+Denominazione
+
+Traslitterazione in caratteri latini
+
+Горнооряховски суджук
+
+Gornooryahovski sudzhuk IGP
+
+12
+
 Λουκούμι Γεροσκήπου
+
+Loukoumi Geroskipou
 
 IGP
 
 24
 
-Brněnské pivo/Starobrněnské
-pivo
+Březnický ležák
 
-Loukoumi Geroskipou
+IGP
+
+21
+
+Brněnské pivo/Starobrněnské pivo
 
 IGP
 
@@ -19891,6 +19923,12 @@ IGP
 21
 
 Budějovický měšťanský var
+
+IGP
+
+21
+
+Černá Hora
 
 IGP
 
@@ -19920,22 +19958,6 @@ DOP
 
 18
 
-337
-
-0.916.026.81
-
-Denominazione
-
-Produzione agricola
-
-Traslitterazione
-in caratteri latini
-
-Protezione
-
-Tipo di
-prodotto
-
 Chodské pivo
 
 IGP
@@ -19943,6 +19965,30 @@ IGP
 21
 
 Hořické trubičky
+
+IGP
+
+24
+
+Jihočeská Niva
+
+IGP
+
+13
+
+Jihočeská Zlatá Niva
+
+IGP
+
+13
+
+Karlovarské oplatky
+
+IGP
+
+24
+
+Karlovarské trojhránky
 
 IGP
 
@@ -19971,6 +20017,12 @@ Nošovické kysané zelí
 DOP
 
 16
+
+Olomoucké tvarůžky
+
+IGP
+
+13
 
 Pardubický perník
 
@@ -20032,13 +20084,35 @@ DOP
 
 13
 
-Ammerländer Dielenrauchschinken; Ammerländer Katenschinken
+338
+
+Protezione(1)
+
+Tipo di
+prodotto
+
+0.916.026.81
+
+Commercio di prodotti agricoli. Acc. con la CE
+
+Denominazione
+
+Traslitterazione in caratteri latini
+
+Protezione(1)
+
+Tipo di
+prodotto
+
+Ammerländer Dielenrauchschinken; Ammerländer
+Katenschinken
 
 IGP
 
 12
 
-Ammerländer Schinken; Ammerländer Knochenschinken
+Ammerländer Schinken;
+Ammerländer Knochenschinken
 
 IGP
 
@@ -20057,11 +20131,23 @@ IGP
 
 21
 
+Bayerisches Rindfleisch / Rindfleisch aus Bayern
+
+IGP
+
+11
+
 Bremer Bier
 
 IGP
 
 21
+
+Bremer Klaben
+
+IGP
+
+24
 
 Diepholzer Moorschnucke
 
@@ -20075,19 +20161,33 @@ IGP
 
 21
 
+Dresdner Christstollen/
+Dresdner Stollen/
+Dresdner Weihnachtsstollen
+
+IGP
+
+24
+
 Feldsalat von der Insel Reichenau
 
 IGP
 
 16
 
-Gögginger Bier
+Göttinger Feldkieker
 
 IGP
 
-21
+12
 
-Greussener Salami
+Göttinger Stracke
+
+IGP
+
+12
+
+Greußener Salami
 
 IGP
 
@@ -20099,11 +20199,36 @@ IGP
 
 16
 
+Halberstädter Würstchen
+
+IGP
+
+12
+
+Hessischer Apfelwein
+
+IGP
+
+18
+
+Hessischer Handkäse/
+Hessischer Handkäs
+
+IGP
+
+13
+
 Hofer Bier
 
 IGP
 
 21
+
+Hofer Rindfleischwurst
+
+IGP
+
+12
 
 Holsteiner Karpfen
 
@@ -20111,21 +20236,11 @@ IGP
 
 17
 
-338
+Hopfen aus der Hallertau
 
-0.916.026.81
+IGP
 
-Commercio di prodotti agricoli. Acc. con la CE
-
-Denominazione
-
-Traslitterazione
-in caratteri latini
-
-Protezione
-
-Tipo di
-prodotto
+18
 
 Kölsch
 
@@ -20151,6 +20266,24 @@ IGP
 
 24
 
+Lüneburger Heidekartoffeln
+
+IGP
+
+16
+339
+
+0.916.026.81
+
+Denominazione
+
+Produzione agricola
+
+Protezione(1)
+
+Tipo di
+prodotto
+
 Lüneburger Heidschnucke
 
 DOP
@@ -20163,7 +20296,7 @@ IGP
 
 21
 
-Meissner Fummel
+Meißner Fummel
 
 IGP
 
@@ -20174,6 +20307,12 @@ Münchener Bier
 IGP
 
 21
+
+Nieheimer Käse
+
+IGP
+
+13
 
 Nürnberger Bratwürste;
 Nürnberger Rostbratwürste
@@ -20206,11 +20345,11 @@ IGP
 
 21
 
-Rieser Weizenbier
+Rheinisches Apfelkraut
 
 IGP
 
-21
+16
 
 Salate von der Insel Reichenau
 
@@ -20218,7 +20357,29 @@ IGP
 
 16
 
-Schwäbisch-Hällisches Qualitätsschweinefleisch
+Salzwedeler Baumkuchen
+
+IGP
+
+24
+
+Schrobenhausener Spargel/
+Spargel aus dem Schrobenhausener
+Land/Spargel aus dem Anbaugebiet
+Schrobenhausen
+
+IGP
+
+16
+
+Schwäbische Maultaschen; Schwäbische Suppenmaultaschen
+
+IGP
+
+27
+
+Schwäbisch-Hällisches
+Qualitätsschweinefleisch
 
 IGP
 
@@ -20248,6 +20409,12 @@ IGP
 
 16
 
+Tettnanger Hopfen
+
+IGP
+
+18
+
 Thüringer Leberwurst
 
 IGP
@@ -20272,12 +20439,6 @@ IGP
 
 16
 
-Wernesgrüner Bier
-
-IGP
-
-21
-
 Danablu
 
 IGP
@@ -20295,6 +20456,23 @@ Lammefjordsgulerod
 IGP
 
 16
+
+340
+
+Traslitterazione in caratteri latini
+
+0.916.026.81
+
+Commercio di prodotti agricoli. Acc. con la CE
+
+Denominazione
+
+Traslitterazione in caratteri latini
+
+Protezione(1)
+
+Tipo di
+prodotto
 
 Άγιος Ματθαίος Κέρκυρας
 
@@ -20317,21 +20495,6 @@ Aktinidio Sperchiou
 DOP
 
 16
-339
-
-0.916.026.81
-
-Denominazione
-
-Produzione agricola
-
-Traslitterazione
-in caratteri latini
-
-Protezione
-
-Tipo di
-prodotto
 
 Ανεβατό
 
@@ -20349,6 +20512,14 @@ Kritis
 DOP
 
 15
+
+Αρνάκι Ελασσόνας
+
+Arnaki Elassonas
+
+DOP
+
+11
 
 Αρχάνες Ηρακλείου Κρήτης
 
@@ -20425,7 +20596,7 @@ DOP
 16
 
 Εξαιρετικό παρθένο ελαιόλαδο
-«Τροιζηνία»
+"Τροιζηνία"
 
 Exeretiko partheno
 eleolado «Trizinia»
@@ -20439,6 +20610,16 @@ DOP
 
 Exeretiko partheno
 eleolado Thrapsano
+
+DOP
+
+15
+
+Εξαιρετικό Παρθένο Ελαιόλαδο
+Σέλινο Κρήτης
+
+Exeretiko Partheno
+Eleolado Selino Kritis
 
 DOP
 
@@ -20518,12 +20699,32 @@ DOP
 
 13
 
-Κελυφωτό φυστίκι Φθιώτιδας
+341
 
-Kelifoto fystiki
-Fthiotidas
+0.916.026.81
+
+Produzione agricola
+
+Denominazione
+
+Traslitterazione in caratteri latini
+
+Protezione(1)
+
+Tipo di
+prodotto
+
+Κατσικάκι Ελασσόνας
+
+Katsikaki Elassonas
 
 DOP
+
+11
+
+Κελυφωτό φυστίκι Φθιώτιδας
+
+Kelifoto fystiki Fthiotidas DOP
 
 16
 
@@ -20552,22 +20753,6 @@ IGP
 
 15
 
-340
-
-0.916.026.81
-
-Commercio di prodotti agricoli. Acc. con la CE
-
-Denominazione
-
-Traslitterazione
-in caratteri latini
-
-Protezione
-
-Tipo di
-prodotto
-
 Κολυμβάρι Χανίων Κρήτης
 
 Kolymvari Chanion Kritis DOP
@@ -20582,7 +20767,7 @@ DOP
 
 16
 
-Κονσερβολιά Άρτας
+Κονσερβολιά Αρτας
 
 Konservolia Artas
 
@@ -20693,7 +20878,7 @@ IGP
 
 15
 
-Λέσβος; Mυτιλήνη
+Λέσβος; Μυτιλήνη
 
 Lesvos; Mytilini
 
@@ -20758,6 +20943,21 @@ DOP
 
 16
 
+342
+
+0.916.026.81
+
+Commercio di prodotti agricoli. Acc. con la CE
+
+Denominazione
+
+Traslitterazione in caratteri latini
+
+Protezione(1)
+
+Tipo di
+prodotto
+
 Μήλα Ντελίσιους Πιλαφά
 Τριπόλεως
 
@@ -20792,6 +20992,15 @@ DOP
 
 16
 
+Ξύγαλο Σητείας/Ξίγαλο Σητείας
+
+Xygalo Siteias/Xigalo
+Siteias
+
+DOP
+
+13
+
 Ξυνομυζήθρα Κρήτης
 
 Xynomyzithra Kritis
@@ -20807,18 +21016,6 @@ Olympia
 IGP
 
 15
-341
-
-0.916.026.81
-
-Produzione agricola
-
-Denominazione
-
-Traslitterazione
-in caratteri latini
-
-Protezione
 
 Πατάτα Κάτω Νευροκοπίου
 
@@ -20826,16 +21023,21 @@ Patata Kato Nevrokopiou IGP
 
 16
 
+Πατάτα Νάξου
+
+Patata Naxou
+
+IGP
+
+16
+
 Πεζά Ηρακλείου Κρήτης
 
 Peza Irakliou Kritis
 
-15
-
 DOP
 
-Tipo di
-prodotto
+15
 
 Πέτρινα Λακωνίας
 
@@ -20919,6 +21121,14 @@ DOP
 
 16
 
+Σταφίδα Ηλείας
+
+Stafida Ilias
+
+IGP
+
+16
+
 Σύκα Βραβρώνας Μαρκοπούλου
 Μεσογείων
 
@@ -20955,6 +21165,14 @@ DOP
 
 25
 
+Φάβα Σαντορίνης
+
+Fava Santorinis
+
+DOP
+
+16
+
 Φασόλια (Γίγαντες Ελέφαντες)
 Πρεσπών Φλώρινας
 
@@ -20962,6 +21180,21 @@ Fassolia Gigantes Elefan- IGP
 tes Prespon Florinas
 
 16
+
+343
+
+0.916.026.81
+
+Produzione agricola
+
+Denominazione
+
+Traslitterazione in caratteri latini
+
+Protezione(1)
+
+Tipo di
+prodotto
 
 Φασόλια (πλακέ μεγαλόσπερμα)
 Πρεσπών Φλώρινας
@@ -20971,10 +21204,11 @@ sperma) Prespon Florinas
 
 16
 
-Φασόλια γίγαντες — ελέφαντες
+Φασόλια γίγαντες – ελέφαντες
 Καστοριάς
 
-Fassolia GigantesElefantes Kastorias
+Fassolia Gigantes
+Elefantes Kastorias
 
 IGP
 
@@ -20989,7 +21223,7 @@ tes Kato Nevrokopiou
 16
 
 Φασόλια κοινά μεσόσπερμα
-Κάτω Νευροκοπίοu
+Κάτω Νευροκοπίου
 
 Fassolia kina
 Messosperma Kato
@@ -21006,6 +21240,14 @@ Feta
 DOP
 
 13
+
+Φιρίκι Πηλίου
+
+Firiki Piliou
+
+DOP
+
+16
 
 Φοινίκι Λακωνίας
 
@@ -21024,17 +21266,6 @@ Parnassou
 DOP
 
 13
-
-342
-
-0.916.026.81
-
-Commercio di prodotti agricoli. Acc. con la CE
-
-Denominazione
-
-Traslitterazione
-in caratteri latini
 
 Φυστίκι Αίγινας
 
@@ -21060,16 +21291,23 @@ IGP
 
 15
 
+Aceite Campo de Calatrava
+
+DOP
+
+15
+
+Aceite Campo de Montiel
+
 DOP
 
 15
 
 Aceite de La Alcarria
 
-Protezione
+DOP
 
-Tipo di
-prodotto
+15
 
 Aceite de la Rioja
 
@@ -21077,16 +21315,16 @@ DOP
 
 15
 
-Aceite de Mallorca; Aceite
-mallorquín; Oli de Mallorca; Oli
-mallorquí
+Aceite de Mallorca;
+Aceite mallorquín;
+Oli de Mallorca; Oli mallorquí
 
 DOP
 
 15
 
-Aceite de Terra Alta; Oli de Terra
-Alta
+Aceite de Terra Alta;
+Oli de Terra Alta
 
 DOP
 
@@ -21136,11 +21374,32 @@ IGP
 
 16
 
+344
+
+0.916.026.81
+
+Commercio di prodotti agricoli. Acc. con la CE
+
+Denominazione
+
+Traslitterazione in caratteri latini
+
+Protezione(1)
+
+Tipo di
+prodotto
+
 Alfajor de Medina Sidonia
 
 IGP
 
 24
+
+Alubia de La Bãneza-León
+
+IGP
+
+16
 
 Antequera
 
@@ -21148,19 +21407,25 @@ DOP
 
 15
 
-Arroz de Valencia; Arròs de
-València
+Arroz de Valencia;
+Arròs de València
 
 DOP
 
 16
 
-Arroz del Delta del Ebro; Arròs
-del Delta de l’Ebre
+Arroz del Delta del Ebro;
+Arròs del Delta de l’Ebre
 
 DOP
 
 16
+
+Arzùa-Ulloa
+
+DOP
+
+13
 
 Avellana de Reus
 
@@ -21192,7 +21457,7 @@ IGP
 
 12
 
-Caballa de Andalucia
+Caballa de Andalucía
 
 IGP
 
@@ -21215,21 +21480,6 @@ Calçot de Valls
 IGP
 
 16
-343
-
-0.916.026.81
-
-Denominazione
-
-Produzione agricola
-
-Traslitterazione
-in caratteri latini
-
-Protezione
-
-Tipo di
-prodotto
 
 Carne de Ávila
 
@@ -21262,6 +21512,12 @@ IGP
 
 11
 
+Castaña de Galicia
+
+IGP
+
+16
+
 Cebreiro
 
 DOP
@@ -21280,12 +21536,49 @@ DOP
 
 16
 
-Cerezas de la Montaña de
-Alicante
+Cerezas de la Montaña de Alicante
 
 IGP
 
 16
+
+Chirimoya de la Costa tropical
+de Granada-Málaga
+
+DOP
+
+16
+
+Chorizo de Cantimpalos
+
+IGP
+
+12
+
+Chorizo Riojano
+
+IGP
+
+12
+
+Chosco de Tineo
+
+IGP
+
+12
+
+345
+
+0.916.026.81
+
+Denominazione
+
+Produzione agricola
+
+Protezione(1)
+
+Tipo di
+prodotto
 
 Chufa de Valencia
 
@@ -21293,16 +21586,16 @@ DOP
 
 18
 
-Cítricos Valencianos; Cítrics
-Valencians
+Cítricos Valencianos;
+Cítrics Valencians
 
 IGP
 
 16
 
-Clementinas de las Tierras del
-Ebro; Clementines de les Terres
-de l’Ebre
+Clementinas de las Tierras
+del Ebro; Clementines
+de les Terres de l’Ebre
 
 IGP
 
@@ -21314,8 +21607,14 @@ IGP
 
 16
 
-Cordero de Navarra; Nafarroako
-Arkumea
+Cordero de Extremadura
+
+IGP
+
+11
+
+Cordero de Navarra;
+Nafarroako Arkumea
 
 IGP
 
@@ -21352,7 +21651,19 @@ IGP
 
 16
 
+Estepa
+
+DOP
+
+15
+
 Faba Asturiana
+
+IGP
+
+16
+
+Faba de Lourenzá
 
 IGP
 
@@ -21375,6 +21686,12 @@ Gata-Hurdes
 DOP
 
 15
+
+Grelos de Galicia
+
+IGP
+
+16
 
 Guijuelo
 
@@ -21399,22 +21716,6 @@ Jamón de Teruel
 DOP
 
 12
-
-344
-
-0.916.026.81
-
-Commercio di prodotti agricoli. Acc. con la CE
-
-Denominazione
-
-Traslitterazione
-in caratteri latini
-
-Protezione
-
-Tipo di
-prodotto
 
 Jamón de Trevélez
 
@@ -21458,8 +21759,25 @@ IGP
 
 16
 
-Lenteja Pardina de Tierra de
-Campos
+346
+
+Traslitterazione in caratteri latini
+
+0.916.026.81
+
+Commercio di prodotti agricoli. Acc. con la CE
+
+Denominazione
+
+Traslitterazione in caratteri latini
+
+Protezione(1)
+
+Tipo di
+prodotto
+
+Lenteja Pardina de Tierra
+de Campos
 
 IGP
 
@@ -21470,6 +21788,12 @@ Les Garrigues
 DOP
 
 15
+
+Los Pedroches
+
+DOP
+
+12
 
 Mahón-Menorca
 
@@ -21483,9 +21807,15 @@ IGP
 
 24
 
-Mantequilla de l’Alt Urgell y la
-Cerdanya; Mantega de l’Alt
-Urgell i la Cerdanya
+Mantecados de Estepa
+
+IGP
+
+24
+
+Mantequilla de l’Alt Urgell
+y la Cerdanya; Mantega
+de l’Alt Urgell i la Cerdanya
 
 DOP
 
@@ -21497,8 +21827,8 @@ DOP
 
 15
 
-Manzana de Girona; Poma de
-Girona
+Manzana de Girona;
+Poma de Girona
 
 IGP
 
@@ -21516,8 +21846,8 @@ IGP
 
 24
 
-Mejillón de Galicia; Mexillón de
-Galicia
+Mejillón de Galicia;
+Mexillón de Galicia
 
 DOP
 
@@ -21526,6 +21856,12 @@ DOP
 Melocotón de Calanda
 
 DOP
+
+16
+
+Melón de la Mancha
+
+IGP
 
 16
 
@@ -21553,6 +21889,12 @@ DOP
 
 14
 
+Mongeta del Ganxet
+
+DOP
+
+16
+
 Montes de Granada
 
 DOP
@@ -21560,6 +21902,12 @@ DOP
 15
 
 Montes de Toledo
+
+DOP
+
+15
+
+Montoro-Adamuz
 
 DOP
 
@@ -21583,14 +21931,30 @@ IGP
 
 24
 
-Pataca de Galicia; Patata de
-Galicia
+Pataca de Galicia; Patata de Galicia
 
 IGP
 
 16
 
-345
+Patatas de Prades; Patates de Prades
+
+IGP
+
+16
+
+Pemento da Arnoia
+
+IGP
+
+16
+
+Pemento de Herbón
+
+DOP
+
+16
+347
 
 0.916.026.81
 
@@ -21598,22 +21962,30 @@ Denominazione
 
 Produzione agricola
 
-Traslitterazione
-in caratteri latini
-
-Protezione
+Protezione(1)
 
 Tipo di
 prodotto
 
-Patatas de Prades; Patates de
-Prades
+Pemento de Oímbra
+
+IGP
+
+16
+
+Pemento do Couto
 
 IGP
 
 16
 
 Pera de Jumilla
+
+DOP
+
+16
+
+Pera de Lleida
 
 DOP
 
@@ -21649,6 +22021,13 @@ IGP
 
 16
 
+Pimiento de Gernika or Gernikako
+Piperra
+
+IGP
+
+16
+
 Pimiento Riojano
 
 IGP
@@ -21679,14 +22058,27 @@ DOP
 
 15
 
+Queso Casin
+
+DOP
+
+13
+
+Queso de Flor de Guía/Queso de
+Media Flor de Guía/Queso de Guía
+
+DOP
+
+13
+
 Queso de La Serena
 
 DOP
 
 13
 
-Queso de l’Alt Urgell y la
-Cerdanya
+Queso de l’Alt Urgell
+y la Cerdanya
 
 DOP
 
@@ -21734,8 +22126,7 @@ DOP
 
 13
 
-Queso Palmero; Queso de la
-Palma
+Queso Palmero; Queso de la Palma
 
 DOP
 
@@ -21759,14 +22150,31 @@ DOP
 
 13
 
+348
+
+Traslitterazione in caratteri latini
+
+0.916.026.81
+
+Commercio di prodotti agricoli. Acc. con la CE
+
+Denominazione
+
+Traslitterazione in caratteri latini
+
+Protezione(1)
+
+Tipo di
+prodotto
+
 Roncal
 
 DOP
 
 13
 
-Salchichón de Vic; Llonganissa
-de Vic
+Salchichón de Vic;
+Llonganissa de Vic
 
 IGP
 
@@ -21783,22 +22191,6 @@ Sidra de Asturias; Sidra d’Asturies
 DOP
 
 18
-
-346
-
-0.916.026.81
-
-Commercio di prodotti agricoli. Acc. con la CE
-
-Denominazione
-
-Traslitterazione
-in caratteri latini
-
-Protezione
-
-Tipo di
-prodotto
 
 Sierra de Cadiz
 
@@ -21830,11 +22222,23 @@ DOP
 
 15
 
+Sobao Pasiego
+
+IGP
+
+24
+
 Sobrasada de Mallorca
 
 IGP
 
 12
+
+Tarta de Santiago
+
+IGP
+
+24
 
 Ternasco de Aragón
 
@@ -21854,8 +22258,8 @@ IGP
 
 11
 
-Ternera de Navarra; Nafarroako
-Aratxea
+Ternera de Navarra;
+Nafarroako Aratxea
 
 IGP
 
@@ -21873,8 +22277,8 @@ DOP
 
 13
 
-Turrón de Agramunt; Torró
-d’Agramunt
+Turrón de Agramunt;
+Torró d’Agramunt
 
 IGP
 
@@ -21893,11 +22297,35 @@ DOP
 
 16
 
+Vinagre de Jerez
+
+DOP
+
+18
+
+Vinagre del Condado de Huelva
+
+DOP
+
+18
+
 Kainuun rönttönen
 
 IGP
 
 24
+
+Lapin Poron kuivaliha
+
+DOP
+
+12
+
+Lapin Poron kylmäsavuliha
+
+DOP
+
+12
 
 Lapin Poron liha
 
@@ -21917,6 +22345,19 @@ DOP
 
 13
 
+349
+
+0.916.026.81
+
+Denominazione
+
+Produzione agricola
+
+Protezione(1)
+
+Tipo di
+prodotto
+
 Agneau de l’Aveyron
 
 IGP
@@ -21930,6 +22371,12 @@ IGP
 11
 
 Agneau de Pauillac
+
+IGP
+
+11
+
+Agneau du Périgord
 
 IGP
 
@@ -21982,21 +22429,6 @@ Ail rose de Lautrec
 IGP
 
 16
-347
-
-0.916.026.81
-
-Denominazione
-
-Produzione agricola
-
-Traslitterazione
-in caratteri latini
-
-Protezione
-
-Tipo di
-prodotto
 
 Anchois de Collioure
 
@@ -22024,6 +22456,8 @@ DOP
 
 Beaufort
 
+Traslitterazione in caratteri latini
+
 DOP
 
 13
@@ -22035,8 +22469,8 @@ IGP
 24
 
 Beurre Charentes-Poitou;
-Beurre des Charentes; Beurre
-des Deux-Sèvres
+Beurre des Charentes;
+Beurre des Deux-Sèvres
 
 DOP
 
@@ -22054,8 +22488,8 @@ DOP
 
 13
 
-Bleu de Gex Haut-Jura; Bleu de
-Septmoncel
+Bleu de Gex Haut-Jura;
+Bleu de Septmoncel
 
 DOP
 
@@ -22079,13 +22513,19 @@ IGP
 
 11
 
-Boeuf de Bazas
+Bœuf de Bazas
 
 IGP
 
 11
 
 Bœuf de Chalosse
+
+IGP
+
+11
+
+Bœuf de Vendée
 
 IGP
 
@@ -22102,6 +22542,23 @@ Boudin blanc de Rethel
 IGP
 
 12
+
+350
+
+–
+
+0.916.026.81
+
+Commercio di prodotti agricoli. Acc. con la CE
+
+Denominazione
+
+Traslitterazione in caratteri latini
+
+Protezione(1)
+
+Tipo di
+prodotto
 
 Brie de Meaux
 
@@ -22141,8 +22598,7 @@ IGP
 
 12
 
-Cantal; Fourme de Cantal;
-Cantalet
+Cantal; Fourme de Cantal; Cantalet
 
 DOP
 
@@ -22172,30 +22628,14 @@ DOP
 
 13
 
-348
-
-0.916.026.81
-
-Commercio di prodotti agricoli. Acc. con la CE
-
-Denominazione
-
-Traslitterazione
-in caratteri latini
-
-Protezione
-
-Tipo di
-prodotto
-
 Cidre de Bretagne; Cidre Breton
 
 IGP
 
 18
 
-Cidre de Normandie; Cidre
-Normand
+Cidre de Normandie;
+Cidre Normand
 
 IGP
 
@@ -22268,14 +22708,55 @@ DOP
 
 13
 
+Farine de blé noir de Bretagne/
+Farine de blé noir de Bretagne –
+Gwinizh du Breizh
+
+IGP
+
+16
+
+Farine de châtaigne corse/
+Farina castagnina corsa
+
+DOP
+
+16
+
+Farine de Petit Epeautre
+de Haute Provence
+
+IGP
+
+16
+
+351
+
+0.916.026.81
+
+Denominazione
+
+Produzione agricola
+
+Protezione(1)
+
+Tipo di
+prodotto
+
+Figue de Solliès
+
+DOP
+
+16
+
 Foin de Crau
 
 DOP
 
 31
 
-Fourme d’Ambert; Fourme de
-Montbrison
+Fourme d’Ambert;
+Fourme de Montbrison
 
 DOP
 
@@ -22286,6 +22767,12 @@ Fraise du Périgord
 IGP
 
 16
+
+Génisse Fleur d’Aubrac
+
+IGP
+
+11
 
 Haricot tarbais
 
@@ -22312,8 +22799,8 @@ DOP
 
 15
 
-Huile d’olive de la Vallée des
-Baux-de-Provence
+Huile d’olive de la Vallée
+des Baux-de-Provence
 
 DOP
 
@@ -22337,8 +22824,8 @@ DOP
 
 15
 
-Huile essentielle de lavande de
-Haute-Provence
+Huile essentielle de lavande
+de Haute-Provence
 
 DOP
 
@@ -22356,21 +22843,11 @@ IGP
 
 12
 
-349
+Jambon de l’Ardèche
 
-0.916.026.81
+IGP
 
-Denominazione
-
-Produzione agricola
-
-Traslitterazione
-in caratteri latini
-
-Protezione
-
-Tipo di
-prodotto
+12
 
 Jambon sec et noix de jambon sec
 des Ardennes
@@ -22427,11 +22904,40 @@ IGP
 
 16
 
+Mâconnais
+
+DOP
+
+13
+
+Maine - Anjou
+
+DOP
+
+11
+
 Maroilles; Marolles
 
 DOP
 
 13
+
+352
+
+Traslitterazione in caratteri latini
+
+0.916.026.81
+
+Commercio di prodotti agricoli. Acc. con la CE
+
+Denominazione
+
+Traslitterazione in caratteri latini
+
+Protezione(1)
+
+Tipo di
+prodotto
 
 Melon du Haut-Poitou
 
@@ -22475,7 +22981,14 @@ IGP
 
 16
 
-Mont d’or; Vacherin du HautDoubs
+Mogette de Vendée
+
+IGP
+
+16
+
+Mont d’or; Vacherin
+du Haut-Doubs
 
 DOP
 
@@ -22486,6 +22999,19 @@ Morbier
 DOP
 
 13
+
+Moules de Bouchot de la Baie
+du Mont-Saint-Michel
+
+DOP
+
+17
+
+Moutarde de Bourgogne
+
+IGP
+
+26
 
 Munster; Munster-Géromé
 
@@ -22523,6 +23049,12 @@ IGP
 
 14
 
+Oie d’Anjou
+
+IGP
+
+11
+
 Oignon doux des Cévennes
 
 DOP
@@ -22535,35 +23067,25 @@ DOP
 
 16
 
-Olives cassées de la Vallée des
-Baux-de-Provence
+Olive de Nîmes
 
 DOP
 
 16
 
-Olives noires de la Vallée des
-Baux de Provence
+Olives cassées de la Vallée
+des Baux-de-Provence
 
 DOP
 
 16
 
-350
+Olives noires de la Vallée
+des Baux de Provence
 
-0.916.026.81
+DOP
 
-Commercio di prodotti agricoli. Acc. con la CE
-
-Denominazione
-
-Traslitterazione
-in caratteri latini
-
-Protezione
-
-Tipo di
-prodotto
+16
 
 Olives noires de Nyons
 
@@ -22594,15 +23116,26 @@ Pélardon
 DOP
 
 13
+353
 
-Petit Épeautre de Haute Provence
+0.916.026.81
+
+Denominazione
+
+Produzione agricola
+
+Protezione(1)
+
+Tipo di
+prodotto
+
+Petit Épeautre de Haute-Provence
 
 IGP
 
 16
 
-Picodon de l’Ardèche; Picodon
-de la Drôme
+Picodon
 
 DOP
 
@@ -22614,6 +23147,12 @@ d’Espelette – Ezpeletako Biperra
 DOP
 
 18
+
+Pintadeau de la Drôme
+
+IGP
+
+11
 
 Poireaux de Créances
 
@@ -22630,6 +23169,13 @@ DOP
 Pomme du Limousin
 
 DOP
+
+16
+
+Pommes des Alpes
+de Haute Durance
+
+IGP
 
 16
 
@@ -22650,6 +23196,18 @@ Pont-l’Évêque
 DOP
 
 13
+
+Porc d’Auvergne
+
+IGP
+
+11
+
+Porc de Franche-Comté
+
+IGP
+
+11
 
 Porc de la Sarthe
 
@@ -22687,6 +23245,12 @@ d’Agen mi-cuits
 IGP
 
 16
+
+Raviole du Dauphiné
+
+IGP
+
+27
 
 Reblochon; Reblochon de Savoie
 
@@ -22730,6 +23294,36 @@ DOP
 
 13
 
+Saucisse de Morteau/
+Jésus de Morteau
+
+IGP
+
+12
+
+Saucisson de l’Ardèche
+
+IGP
+
+12
+
+354
+
+Traslitterazione in caratteri latini
+
+0.916.026.81
+
+Commercio di prodotti agricoli. Acc. con la CE
+
+Denominazione
+
+Traslitterazione in caratteri latini
+
+Protezione(1)
+
+Tipo di
+prodotto
+
 Selles-sur-Cher
 
 DOP
@@ -22741,21 +23335,6 @@ Taureau de Camargue
 DOP
 
 11
-351
-
-0.916.026.81
-
-Denominazione
-
-Produzione agricola
-
-Traslitterazione
-in caratteri latini
-
-Protezione
-
-Tipo di
-prodotto
 
 Tome des Bauges
 
@@ -22937,6 +23516,19 @@ IGP
 
 11
 
+355
+
+0.916.026.81
+
+Denominazione
+
+Produzione agricola
+
+Protezione(1)
+
+Tipo di
+prodotto
+
 Volailles du Gatinais
 
 IGP
@@ -22948,22 +23540,6 @@ Volailles du Gers
 IGP
 
 11
-
-352
-
-0.916.026.81
-
-Commercio di prodotti agricoli. Acc. con la CE
-
-Denominazione
-
-Traslitterazione
-in caratteri latini
-
-Protezione
-
-Tipo di
-prodotto
 
 Volailles du Languedoc
 
@@ -23008,8 +23584,53 @@ IGP
 
 12
 
-Szegedi szalámi; Szegedi
-téliszalámi
+Csabai kolbász/Csabai
+vastagkolbász
+
+IGP
+
+12
+
+Gönci kajszibarack
+
+IGP
+
+16
+
+Gyulai kolbász/Gyulai
+pároskolbász
+
+IGP
+
+12
+
+Hajdúsági torma
+
+DOP
+
+16
+
+Magyar szürkemarha hús
+
+IGP
+
+11
+
+Makói vöröshagyma;
+Makói hagyma
+
+DOP
+
+16
+
+Szegedi fűszerpaprikaőrlemény/Szegedi paprika
+
+DOP
+
+18
+
+Szegedi szalámi;
+Szegedi téliszalámi
 
 DOP
 
@@ -23021,8 +23642,8 @@ IGP
 
 17
 
-Connemara Hill lamb; Uain
-Sléibhe Chonamara
+Connemara Hill lamb;
+Uain Sléibhe Chonamara
 
 IGP
 
@@ -23046,8 +23667,7 @@ IGP
 
 11
 
-Acciughe Sotto Sale del Mar
-Ligure
+Acciughe Sotto Sale del Mar Ligure
 
 IGP
 
@@ -23073,6 +23693,35 @@ DOP
 
 18
 
+356
+
+Traslitterazione in caratteri latini
+
+0.916.026.81
+
+Commercio di prodotti agricoli. Acc. con la CE
+
+Denominazione
+
+Traslitterazione in caratteri latini
+
+Protezione(1)
+
+Tipo di
+prodotto
+
+Aglio Bianco Polesano
+
+DOP
+
+16
+
+Aglio di Voghiera
+
+DOP
+
+16
+
 Agnello di Sardegna
 
 IGP
@@ -23085,6 +23734,12 @@ DOP
 
 15
 
+Amarene Brusche di Modena
+
+IGP
+
+16
+
 Aprutino Pescarese
 
 DOP
@@ -23094,6 +23749,12 @@ DOP
 Arancia del Gargano
 
 IGP
+
+16
+
+Arancia di Ribera
+
+DOP
 
 16
 
@@ -23121,6 +23782,12 @@ IGP
 
 16
 
+Asparago di Badoere
+
+IGP
+
+16
+
 Asparago verde di Altedo
 
 IGP
@@ -23133,24 +23800,8 @@ DOP
 
 16
 
-353
-
-0.916.026.81
-
-Denominazione
-
 Bergamotto di Reggio Calabria –
 Olio essenziale
-
-Produzione agricola
-
-Traslitterazione
-in caratteri latini
-
-Protezione
-
-Tipo di
-prodotto
 
 DOP
 
@@ -23180,6 +23831,12 @@ DOP
 
 15
 
+Brovada
+
+DOP
+
+16
+
 Bruzio
 
 DOP
@@ -23189,6 +23846,12 @@ DOP
 Caciocavallo Silano
 
 DOP
+
+13
+
+Canestrato di Moliterno
+
+IGP
 
 13
 
@@ -23216,6 +23879,12 @@ IGP
 
 16
 
+Carciofo Brindisino
+
+IGP
+
+16
+
 Carciofo di Paestum
 
 IGP
@@ -23228,7 +23897,35 @@ IGP
 
 16
 
+Carciofo Spinoso di Sardegna
+
+DOP
+
+16
+357
+
+0.916.026.81
+
+Produzione agricola
+
+Denominazione
+
+Traslitterazione in caratteri latini
+
+Protezione(1)
+
+Tipo di
+prodotto
+
 Carota dell’Altopiano del Fucino
+
+–
+
+IGP
+
+16
+
+Carota Novella di Ispica
 
 IGP
 
@@ -23246,13 +23943,9 @@ DOP
 
 13
 
-Casciotta d’Urbino
-
 DOP
 
 13
-
-Castagna Cuneo
 
 IGP
 
@@ -23300,6 +23993,12 @@ DOP
 
 15
 
+Ciliegia dell’Etna
+
+DOP
+
+16
+
 Ciliegia di Marostica
 
 IGP
@@ -23336,29 +24035,24 @@ DOP
 
 15
 
-354
-
-0.916.026.81
-
-Commercio di prodotti agricoli. Acc. con la CE
-
-Denominazione
-
-Traslitterazione
-in caratteri latini
-
-Protezione
-
-Tipo di
-prodotto
-
 Colline di Romagna
 
 DOP
 
 15
 
+Colline Pontine
+
+DOP
+
+15
+
+Casciotta d’Urbino
+Castagna Cuneo
+
 Colline Salernitane
+
+–
 
 DOP
 
@@ -23369,6 +24063,12 @@ Colline Teatine
 DOP
 
 15
+
+Coppa di Parma
+
+IGP
+
+12
 
 Coppa Piacentina
 
@@ -23388,6 +24088,12 @@ IGP
 
 12
 
+Crudo di Cuneo
+
+DOP
+
+12
+
 Culatello di Zibello
 
 DOP
@@ -23399,6 +24105,41 @@ Dauno
 DOP
 
 15
+
+Fagioli Bianchi di Rotonda
+
+DOP
+
+16
+
+358
+
+–
+
+0.916.026.81
+
+Commercio di prodotti agricoli. Acc. con la CE
+
+Denominazione
+
+Traslitterazione in caratteri latini
+
+Protezione(1)
+
+Tipo di
+prodotto
+
+Fagiolo Cannellino di Atina
+
+DOP
+
+16
+
+Fagiolo Cuneo
+
+IGP
+
+16
 
 Fagiolo di Lamon della Vallata
 Bellunese
@@ -23419,8 +24160,19 @@ IGP
 
 16
 
-Farina di Neccio della
-Garfagnana
+Farina di castagne della Lunigiana
+
+DOP
+
+16
+
+Farina di Neccio della Garfagnana
+
+DOP
+
+16
+
+Farro di Monteleone di Spoleto
 
 DOP
 
@@ -23429,6 +24181,12 @@ DOP
 Farro della Garfagnana
 
 IGP
+
+16
+
+Fichi di Cosenza
+
+DOP
 
 16
 
@@ -23451,6 +24209,18 @@ DOP
 13
 
 Fontina
+
+DOP
+
+13
+
+Formaggella del Luinese
+
+DOP
+
+13
+
+Formaggio di Fossa di Sogliano
 
 DOP
 
@@ -23487,6 +24257,12 @@ DOP
 
 13
 
+Irpinia – Colline dell’Ufita
+
+DOP
+
+15
+
 Kiwi Latina
 
 IGP
@@ -23495,11 +24271,15 @@ IGP
 
 La Bella della Daunia
 
+–
+
 DOP
 
 16
 
 Laghi Lombardi
+
+–
 
 DOP
 
@@ -23517,8 +24297,7 @@ IGP
 
 12
 
-Lenticchia di Castelluccio di
-Norcia
+Lenticchia di Castelluccio di Norcia
 
 IGP
 
@@ -23529,7 +24308,19 @@ Limone Costa d’Amalfi
 IGP
 
 16
-355
+
+Limone di Siracusa
+
+IGP
+
+16
+
+Limone di Sorrento
+
+IGP
+
+16
+359
 
 0.916.026.81
 
@@ -23537,19 +24328,10 @@ Denominazione
 
 Produzione agricola
 
-Traslitterazione
-in caratteri latini
-
-Protezione
+Protezione(1)
 
 Tipo di
 prodotto
-
-Limone di Sorrento
-
-IGP
-
-16
 
 Limone Femminello del Gargano
 
@@ -23557,11 +24339,29 @@ IGP
 
 16
 
+Limone Interdonato Messina
+
+IGP
+
+16
+
+Liquirizia di Calabria
+
+DOP
+
+18
+
 Lucca
 
 DOP
 
 15
+
+Marrone della Valle di Susa
+
+IGP
+
+16
 
 Marrone del Mugello
 
@@ -23569,7 +24369,19 @@ IGP
 
 16
 
+Marrone di Caprese Michelangelo
+
+DOP
+
+16
+
 Marrone di Castel del Rio
+
+IGP
+
+16
+
+Marrone di Combai
 
 IGP
 
@@ -23587,8 +24399,19 @@ DOP
 
 16
 
-Mela Alto Adige; Südtiroler
-Apfel
+Marroni del Monfenera
+
+IGP
+
+16
+
+Mela Alto Adige; Südtiroler Apfel
+
+IGP
+
+16
+
+Mela di Valtellina
 
 IGP
 
@@ -23606,7 +24429,19 @@ IGP
 
 16
 
+Melanzana Rossa di Rotonda
+
+DOP
+
+16
+
 Miele della Lunigiana
+
+DOP
+
+14
+
+Miele delle Dolomiti Bellunesi
 
 DOP
 
@@ -23660,8 +24495,8 @@ DOP
 
 13
 
-Nocciola del Piemonte; Nocciola
-Piemonte
+Nocciola del Piemonte;
+Nocciola Piemonte
 
 IGP
 
@@ -23691,6 +24526,23 @@ DOP
 
 16
 
+360
+
+Traslitterazione in caratteri latini
+
+0.916.026.81
+
+Commercio di prodotti agricoli. Acc. con la CE
+
+Denominazione
+
+Traslitterazione in caratteri latini
+
+Protezione(1)
+
+Tipo di
+prodotto
+
 Pagnotta del Dittaino
 
 DOP
@@ -23711,43 +24563,44 @@ DOP
 
 Pane casareccio di Genzano
 
+–
+
 IGP
 
 24
 
 Pane di Altamura
 
+–
+
 DOP
 
 24
-
-Pane di Matera
 
 IGP
 
 24
 
+Pane di Matera
 Parmigiano Reggiano
 
 DOP
 
 13
 
-356
+Patata della Sila
 
-0.916.026.81
+–
 
-Commercio di prodotti agricoli. Acc. con la CE
+IGP
 
-Denominazione
+16
 
-Traslitterazione
-in caratteri latini
+Patata di Bologna
 
-Protezione
+DOP
 
-Tipo di
-prodotto
+16
 
 Pecorino di Filiano
 
@@ -23785,6 +24638,12 @@ DOP
 
 15
 
+Peperone di Pontecorvo
+
+DOP
+
+16
+
 Peperone di Senise
 
 IGP
@@ -23803,9 +24662,46 @@ IGP
 
 16
 
+Pesca di Leonforte
+
+IGP
+
+16
+
+Pesca di Verona
+
+IGP
+
+16
+
 Pesca e nettarina di Romagna
 
 IGP
+
+16
+
+Piacentinu Ennese
+
+DOP
+
+13
+
+Piave
+
+DOP
+
+13
+
+Pistacchio verde di Bronte
+
+DOP
+
+16
+
+Pomodorino del Piennolo
+del Vesuvio
+
+DOP
 
 16
 
@@ -23822,12 +24718,35 @@ DOP
 
 16
 
-Pretuziano delle Colline
-Teramane
+Porchetta di Ariccia
+
+IGP
+
+12
+
+Pretuziano delle Colline Teramane
 
 DOP
 
 15
+
+Prosciutto Amatriciano
+
+IGP
+
+12
+361
+
+0.916.026.81
+
+Denominazione
+
+Produzione agricola
+
+Protezione(1)
+
+Tipo di
+prodotto
 
 Prosciutto di Carpegna
 
@@ -23853,6 +24772,12 @@ DOP
 
 12
 
+Prosciutto di Sauris
+
+IGP
+
+12
+
 Prosciutto di S. Daniele
 
 DOP
@@ -23865,11 +24790,17 @@ DOP
 
 12
 
-Prosciutto Veneto BericoEuganeo
+Prosciutto Veneto Berico-Euganeo
 
 DOP
 
 12
+
+Provolone del Monaco
+
+DOP
+
+13
 
 Provolone Valpadana
 
@@ -23901,7 +24832,8 @@ IGP
 
 16
 
-Radicchio Variegato di Castelfranco
+Radicchio Variegato
+di Castelfranco
 
 IGP
 
@@ -23919,29 +24851,32 @@ DOP
 
 13
 
+Ricciarelli di Siena
+
+IGP
+
+24
+
+Ricotta di Bufala Campana
+
+DOP
+
+14
+
 Ricotta Romana
 
 DOP
 
 13
-357
 
-0.916.026.81
+Riso del Delta del Po
 
-Denominazione
+IGP
 
-Produzione agricola
+16
 
-Traslitterazione
-in caratteri latini
-
-Protezione
-
-Tipo di
-prodotto
-
-Riso di Baraggia Biellese e
-Vercellese
+Riso di Baraggia Biellese
+e Vercellese
 
 DOP
 
@@ -24001,6 +24936,23 @@ DOP
 
 12
 
+362
+
+Traslitterazione in caratteri latini
+
+0.916.026.81
+
+Commercio di prodotti agricoli. Acc. con la CE
+
+Denominazione
+
+Traslitterazione in caratteri latini
+
+Protezione(1)
+
+Tipo di
+prodotto
+
 Salame S. Angelo
 
 IGP
@@ -24019,6 +24971,12 @@ DOP
 
 12
 
+Salva Cremasco
+
+DOP
+
+13
+
 Sardegna
 
 DOP
@@ -24030,6 +24988,18 @@ Scalogno di Romagna
 IGP
 
 16
+
+Sedano Bianco di Sperlonga
+
+IGP
+
+16
+
+Seggiano
+
+DOP
+
+15
 
 Soppressata di Calabria
 
@@ -24086,6 +25056,12 @@ DOP
 
 15
 
+Terre Aurunche
+
+DOP
+
+15
+
 Terre di Siena
 
 DOP
@@ -24122,22 +25098,6 @@ Tuscia
 DOP
 
 15
-
-358
-
-0.916.026.81
-
-Commercio di prodotti agricoli. Acc. con la CE
-
-Denominazione
-
-Traslitterazione
-in caratteri latini
-
-Protezione
-
-Tipo di
-prodotto
 
 Umbria
 
@@ -24180,6 +25140,18 @@ Valle d’Aosta Jambon de Bosses
 DOP
 
 12
+363
+
+0.916.026.81
+
+Denominazione
+
+Produzione agricola
+
+Protezione(1)
+
+Tipo di
+prodotto
 
 Valle d’Aosta Lard d’Arnad
 
@@ -24205,9 +25177,13 @@ DOP
 
 13
 
-Veneto Valpolicella, Veneto
-Euganei e Berici, Veneto del
-Grappa
+Vastedda della valle del Belìce
+
+DOP
+
+13
+
+Veneto Valpolicella, Veneto Euganei e Berici, Veneto del Grappa
 
 DOP
 
@@ -24232,7 +25208,7 @@ DOP
 
 18
 
-Zafferano di sardegna
+Zafferano di Sardegna
 
 DOP
 
@@ -24244,23 +25220,22 @@ IGP
 
 12
 
-Beurre rose – Marque Nationale
+Beurre rose – Marque nationale
 du Grand-Duché de Luxembourg
 
 DOP
 
 15
 
-Miel – Marque nationale du
-Grand-Duché de Luxembourg
+Miel – Marque nationale
+du Grand-Duché de Luxembourg
 
 DOP
 
 14
 
-Salaisons fumées, marque
-nationale du Grand-Duché de
-Luxembourg
+Salaisons fumées, marque nationale
+du Grand-Duché de Luxembourg
 
 IGP
 
@@ -24276,6 +25251,18 @@ IGP
 Boeren-Leidse met sleutels
 
 DOP
+
+13
+
+Edam Holland
+
+IGP
+
+13
+
+Gouda Holland
+
+IGP
 
 13
 
@@ -24303,21 +25290,6 @@ Opperdoezer Ronde
 DOP
 
 16
-359
-
-0.916.026.81
-
-Denominazione
-
-Produzione agricola
-
-Traslitterazione
-in caratteri latini
-
-Protezione
-
-Tipo di
-prodotto
 
 Westlandse druif
 
@@ -24337,6 +25309,84 @@ DOP
 
 13
 
+Chleb prądnicki
+
+IGP
+
+24
+
+Fasola korczyńska
+
+IGP
+
+16
+
+364
+
+Traslitterazione in caratteri latini
+
+0.916.026.81
+
+Commercio di prodotti agricoli. Acc. con la CE
+
+Denominazione
+
+Traslitterazione in caratteri latini
+
+Protezione(1)
+
+Tipo di
+prodotto
+
+Fasola Piękny Jaś z Doliny
+Dunajca/Fasola z Doliny Dunajca
+
+DOP
+
+16
+
+Jabłka grójeckie
+
+IGP
+
+16
+
+Jabłka łąckie
+
+IGP
+
+16
+
+Karp zatorski
+
+DOP
+
+17
+
+Kiełbasa lisiecka
+
+IGP
+
+12
+
+Kołocz śląski/kołacz śląski
+
+IGP
+
+24
+
+Miód drahimski
+
+IGP
+
+14
+
+Miód kurpiowski
+
+IGP
+
+14
+
 Miód wrzosowy z Borów
 Dolnośląskich
 
@@ -24344,7 +25394,25 @@ IGP
 
 14
 
+Obwarzanek krakowski
+
+IGP
+
+24
+
 Oscypek
+
+DOP
+
+13
+
+Podkarpacki miód spadziowy
+
+DOP
+
+14
+
+Redykołka
 
 DOP
 
@@ -24356,11 +25424,36 @@ IGP
 
 24
 
+Śliwka szydłowska
+
+IGP
+
+16
+
+Suska sechlońska
+
+IGP
+
+16
+
+Truskawka kaszubska lub
+Kaszëbskô malëna
+
+IGP
+
+16
+
 Wielkopolski ser smażony
 
 IGP
 
 13
+
+Wiśnia nadwiślanka
+
+DOP
+
+16
 
 Alheira de Barroso-Montalegre
 
@@ -24398,8 +25491,7 @@ DOP
 
 16
 
-Arroz Carolino Lezírias
-Ribatejanas
+Arroz Carolino Lezírias Ribatejanas
 
 IGP
 
@@ -24423,9 +25515,21 @@ DOP
 
 14
 
-Azeites da Beira Interior (Azeite
-da Beira Alta, Azeite da Beira
-Baixa)
+365
+
+0.916.026.81
+
+Denominazione
+
+Produzione agricola
+
+Protezione(1)
+
+Tipo di
+prodotto
+
+Azeites da Beira Interior (Azeite da
+Beira Alta, Azeite da Beira Baixa)
 
 DOP
 
@@ -24493,22 +25597,6 @@ IGP
 
 11
 
-360
-
-0.916.026.81
-
-Commercio di prodotti agricoli. Acc. con la CE
-
-Denominazione
-
-Traslitterazione
-in caratteri latini
-
-Protezione
-
-Tipo di
-prodotto
-
 Borrego Serra da Estrela
 
 DOP
@@ -24539,8 +25627,7 @@ IGP
 
 11
 
-Cabrito das Terras Altas do
-Minho
+Cabrito das Terras Altas do Minho
 
 IGP
 
@@ -24614,6 +25701,23 @@ DOP
 
 11
 
+366
+
+Traslitterazione in caratteri latini
+
+0.916.026.81
+
+Commercio di prodotti agricoli. Acc. con la CE
+
+Denominazione
+
+Traslitterazione in caratteri latini
+
+Protezione(1)
+
+Tipo di
+prodotto
+
 Carne dos Açores
 
 IGP
@@ -24680,26 +25784,11 @@ DOP
 
 16
 
-Chouriça de carne de Barroso-
+Chouriça de carne de BarrosoMontalegre
 
 IGP
 
 12
-361
-
-0.916.026.81
-
-Denominazione
-
-Produzione agricola
-
-Traslitterazione
-in caratteri latini
-
-Protezione
-
-Tipo di
-prodotto
 
 Chouriça de Carne de Vinhais;
 Linguiça de Vinhais
@@ -24722,14 +25811,15 @@ IGP
 
 12
 
-Chouriço de Abóbora de BarrosoMontalegre
+Chouriço de Abóbora
+de Barroso-Montalegre
 
 IGP
 
 12
 
-Chouriço de Carne de Estremoz e
-Borba
+Chouriço de Carne de Estremoz
+e Borba
 
 IGP
 
@@ -24741,14 +25831,12 @@ IGP
 
 12
 
-Chouriço grosso de Estremoz e
-Borba
+Chouriço grosso de Estremoz
+e Borba
 
 IGP
 
 12
-
-Montalegre
 
 Chouriço Mouro de Portalegre
 
@@ -24768,9 +25856,9 @@ DOP
 
 11
 
-Cordeiro de Barroso; Anho
-de Barroso; Cordeiro de leite de
-Barroso
+Cordeiro de Barroso;
+Anho de Barroso;
+Cordeiro de leite de Barroso
 
 IGP
 
@@ -24793,10 +25881,20 @@ Linguiça de Portalegre
 IGP
 
 12
+367
 
-Linguíça do Baixo Alentejo;
-Chouriço de carne do Baixo
-Alentejo
+0.916.026.81
+
+Denominazione
+
+Produzione agricola
+
+Protezione(1)
+
+Tipo di
+prodotto
+
+Linguiça do Baixo Alentejo; Chouriço de carne do Baixo Alentejo
 
 IGP
 
@@ -24855,22 +25953,6 @@ Mel da Serra da Lousã
 DOP
 
 14
-
-362
-
-0.916.026.81
-
-Commercio di prodotti agricoli. Acc. con la CE
-
-Denominazione
-
-Traslitterazione
-in caratteri latini
-
-Protezione
-
-Tipo di
-prodotto
 
 Mel da Serra de Monchique
 
@@ -24952,15 +26034,15 @@ IGP
 
 12
 
-Paia de Lombo de Estremoz e
-Borba
+Paia de Lombo de Estremoz
+e Borba
 
 IGP
 
 12
 
-Paia de Toucinho de Estremoz e
-Borba
+Paia de Toucinho de Estremoz
+e Borba
 
 IGP
 
@@ -24990,6 +26072,23 @@ IGP
 
 16
 
+368
+
+Traslitterazione in caratteri latini
+
+0.916.026.81
+
+Commercio di prodotti agricoli. Acc. con la CE
+
+Denominazione
+
+Traslitterazione in caratteri latini
+
+Protezione(1)
+
+Tipo di
+prodotto
+
 Presunto de Barrancos
 
 DOP
@@ -25002,7 +26101,7 @@ IGP
 
 12
 
-Presunto de Campo Maior e Elvas;
+Presunto de Camp Maior e Elvas;
 Paleta de Campo Maior e Elvas
 
 IGP
@@ -25023,8 +26122,8 @@ IGP
 
 12
 
-Presunto do Alentejo; Paleta do
-Alentejo
+Presunto do Alentejo;
+Paleta do Alentejo
 
 DOP
 
@@ -25035,22 +26134,6 @@ Queijo de Azeitão
 DOP
 
 13
-
-363
-
-0.916.026.81
-
-Denominazione
-
-Produzione agricola
-
-Traslitterazione
-in caratteri latini
-
-Protezione
-
-Tipo di
-prodotto
 
 Queijo de cabra Transmontano
 
@@ -25112,10 +26195,10 @@ DOP
 
 13
 
-Queijos da Beira Baixa
-(Queijo de Castelo Branco,
-Queijo Amarelo da Beira Baixa,
-Queijo Picante da Beira Baixa)
+Queijos da Beira Baixa (Queijo
+de Castelo Branco, Queijo Amarelo
+da Beira Baixa, Queijo Picante
+da Beira Baixa)
 
 DOP
 
@@ -25151,11 +26234,44 @@ IGP
 
 11
 
+Magiun de prune Topoloveni
+
+IGP
+
+16
+
+Bruna bönor från Öland
+
+IGP
+
+16
+
+Kalix Löjrom
+
+DOP
+
+17
+
 Skånsk spettkaka
 
 IGP
 
 24
+
+369
+
+0.916.026.81
+
+Denominazione
+
+Produzione agricola
+
+Traslitterazione in caratteri latini
+
+Protezione(1)
+
+Tipo di
+prodotto
 
 Svecia
 
@@ -25170,7 +26286,49 @@ DOP
 
 15
 
-Skalický trdelník
+Kočevski gozdni med
+
+DOP
+
+14
+
+Nanoški sir
+
+DOP
+
+13
+
+Prleška tünka
+
+IGP
+
+12
+
+Ptujski lük
+
+IGP
+
+16
+
+Šebreljski želodec
+
+IGP
+
+12
+
+Zgornjesavinjski želodec
+
+IGP
+
+12
+
+Oravský korbáčik
+
+IGP
+
+13
+
+Skalický trdelnik
 
 IGP
 
@@ -25189,6 +26347,18 @@ IGP
 13
 
 Slovenský oštiepok
+
+IGP
+
+13
+
+Tekovský salámový syr
+
+IGP
+
+13
+
+Zázrivský korbáčik
 
 IGP
 
@@ -25225,21 +26395,17 @@ DOP
 
 14
 
-364
+Cornish Pasty
 
-0.916.026.81
+IGP
 
-Commercio di prodotti agricoli. Acc. con la CE
+24
 
-Denominazione
+Cornish Sardines
 
-Traslitterazione
-in caratteri latini
+IGP
 
-Protezione
-
-Tipo di
-prodotto
+17
 
 Dorset Blue Cheese
 
@@ -25271,8 +26437,7 @@ IGP
 
 18
 
-Isle of Man Manx Loaghtan
-Lamb
+Isle of Man Manx Loaghtan Lamb –
 
 DOP
 
@@ -25280,16 +26445,38 @@ DOP
 
 Jersey Royal potatoes
 
+–
+
 DOP
 
 16
 
-Kentish ale and Kentish strong
-ale
+Kentish ale and Kentish strong ale –
 
 IGP
 
 21
+
+Lough Neagh Eel
+
+IGP
+
+17
+
+370
+
+0.916.026.81
+
+Commercio di prodotti agricoli. Acc. con la CE
+
+Denominazione
+
+Traslitterazione in caratteri latini
+
+Protezione(1)
+
+Tipo di
+prodotto
 
 Melton Mowbray Pork Pie
 
@@ -25297,7 +26484,15 @@ IGP
 
 12
 
+Native Shetland Wool
+
+DOP
+
+36
+
 Orkney beef
+
+–
 
 DOP
 
@@ -25305,11 +26500,15 @@ DOP
 
 Orkney lamb
 
+–
+
 DOP
 
 11
 
 Rutland Bitter
+
+–
 
 IGP
 
@@ -25317,11 +26516,15 @@ IGP
 
 Scotch Beef
 
+–
+
 IGP
 
 11
 
 Scotch Lamb
+
+–
 
 IGP
 
@@ -25329,11 +26532,15 @@ IGP
 
 Scottish Farmed Salmon
 
+–
+
 IGP
 
 17
 
 Shetland Lamb
+
+–
 
 DOP
 
@@ -25341,18 +26548,24 @@ DOP
 
 Single Gloucester
 
+–
+
 DOP
 
 13
 
 Staffordshire Cheese
 
+–
+
 DOP
 
 13
 
-Swaledale cheese; Swaledale
-ewes´ cheese
+Swaledale cheese;
+Swaledale ewes’ cheese
+
+–
 
 DOP
 
@@ -25363,6 +26576,18 @@ Teviotdale Cheese
 IGP
 
 13
+
+Traditional Cumberland Sausage
+
+IGP
+
+12
+
+Traditional Grimsby Smoked Fish
+
+IGP
+
+17
 
 Welsh Beef
 
@@ -25383,8 +26608,8 @@ DOP
 
 13
 
-White Stilton cheese; Blue Stilton
-cheese
+White Stilton cheese;
+Blue Stilton cheese
 
 DOP
 
@@ -25402,11 +26627,17 @@ IGP
 
 18
 
-2
+Yorkshire Forced Rhubarb
 
-Conformemente alla legislazione vigente dell’Unione, come contenuto nell’appendice 2
+DOP
 
-365
+16
+
+(1)
+
+Conformemente alla legislazione svizzera vigente, come contenuto nell’appendice 2.
+
+371
 
 0.916.026.81
 
@@ -25415,21 +26646,22 @@ Produzione agricola
 Appendice 2
 
 Legislazione delle Parti
-Legislazione dell’Unione europea:
-Regolamento (CE) n. 510/2006 del Consiglio, del 20 marzo 2006, relativo alla
-protezione delle indicazioni geografiche e delle denominazioni di origine dei prodotti agricoli e alimentari, modificato da ultimo dal regolamento (CE) n. 417/2008
-della Commissione, dell’8 maggio 2008 (GU L 125 del 9.5.2008, pag. 27).
+Legislazione dell’Unione europea
+Regolamento (UE) n. 1151/2012 del Parlamento europeo e del Consiglio, del
+21 novembre 2012, sui regimi di qualità dei prodotti agricoli e alimentari (GU L 343
+del 14.12.2012, pag. 1).
 Regolamento (CE) n. 1898/2006 della Commissione, del 14 dicembre 2006, recante
 modalità di applicazione del regolamento (CE) n. 510/2006 del Consiglio, relativo
-alla protezione delle indicazioni geografiche e delle denominazioni di origine dei
+alla protezione delle indicazioni geografiche e delle denominazioni d’origine dei
 prodotti agricoli e alimentari, modificato da ultimo dal regolamento (CE)
 n. 628/2008 del 2 luglio 2008 (GU L 173 del 3.7.2008, pag. 3).
-Legislazione della Confederazione svizzera:
+
+Legislazione della Confederazione Svizzera
 Ordinanza del 28 maggio 1997 sulla protezione delle denominazioni di origine e
 delle indicazioni geografiche dei prodotti agricoli e dei prodotti agricoli trasformati,
-modificata da ultimo il 1° gennaio 2008 (RS 910.12; RU 2007 6109).
+modificata da ultimo il 1° gennaio 2013 (RS 910.12; RU 2012 3631).
 
-366
+372
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -25466,7 +26698,7 @@ finale:
 Dichiarazione della Comunità concernente le preparazioni denominate «fondute»
 Dichiarazione della Svizzera concernente la grappa
 
-367
+373
 
 0.916.026.81
 
@@ -25489,6 +26721,12 @@ Joseph Deiss
 Joschka Fischer
 Hans van den Broek
 
+374
+
+Commercio di prodotti agricoli. Acc. con la CE
+
+0.916.026.81
+
 Dichiarazione comune sugli accordi bilaterali tra gli Stati membri
 dell’Unione europea e la Svizzera
 La Comunità europea e la Svizzera riconoscono che le disposizioni degli accordi
@@ -25508,12 +26746,6 @@ delle Parti convengono di esaminare l’aggiornamento della classificazione tari
 delle polveri di ortaggi e delle polveri di frutta alla luce dell’esperienza acquisita
 nell’applicazione delle concessioni tariffarie.
 
-368
-
-Commercio di prodotti agricoli. Acc. con la CE
-
-0.916.026.81
-
 Dichiarazione comune concernente il settore delle carni
 A decorrere dal 1° luglio 1999, in considerazione della crisi della dell’encefalopatia
 spongiforme bovina e delle misure adottate da taluni Stati membri nei confronti
@@ -25528,6 +26760,12 @@ quelle applicabili finora, le sue concessioni relative a 480 tonnellate/peso net
 prosciutto di Parma e San Daniele, 50 tonnellate/peso netto di prosciutto Serrano e
 170 tonnellate/peso netto di bresaola.
 Sono applicabili le regole di origine del regime non preferenziale.
+
+375
+
+0.916.026.81
+
+Produzione agricola
 
 Dichiarazione comune relativa alle modalità di gestione
 da parte della Svizzera dei propri contingenti tariffari
@@ -25552,12 +26790,6 @@ dell’allegato stesso, al fine di istituire nel più breve tempo possibile gli 
 consentano d’includere i vegetali, prodotti vegetali e altri oggetti nell’appendice 1
 dell’allegato 4, le disposizioni legislative delle Parti, aventi effetti equivalenti in
 materia di protezione contro l’introduzione e la propagazione di organismi nocivi ai
-369
-
-0.916.026.81
-
-Produzione agricola
-
 vegetali o ai prodotti vegetali, nell’appendice 2 dell’allegato 4, gli organismi ufficiali competenti a rilasciare il passaporto fitosanitario nell’appendice 3 dell’allegato 4
 e, se del caso, le zone e le relative esigenze particolari nell’appendice 4 dell’allegato 4.
 Il gruppo di lavoro «fitosanitario» di cui all’articolo 10 dell’allegato 4 esamina nel
@@ -25570,7 +26802,7 @@ Per favorire l’adozione di normative aventi effetti equivalenti dal punto di v
 protezione contro l’introduzione e la propagazione di organismi nocivi ai vegetali o
 ai prodotti vegetali, le Parti si impegnano a svolgere consultazioni tecniche.
 
-370
+376
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -25624,7 +26856,7 @@ Vitis L.
 
 Fatte salve le disposizioni speciali progettate per la lotta contro il virus della Sharka.
 
-371
+377
 
 0.916.026.81
 
@@ -25686,7 +26918,7 @@ Araceae
 Marantaceae
 Musaceae
 
-372
+378
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -25747,7 +26979,7 @@ Murraya Koenig ex L.
 Palmae
 Poncirus Raf.
 
-373
+379
 
 0.916.026.81
 
@@ -25814,7 +27046,7 @@ Annona L.
 Cydonia Mill.
 Diospyros L.
 Malus Mill.
-374
+380
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -25877,7 +27109,7 @@ Legno grezzo, anche scortecciato, privato dell’alburno o squadrato:
 conservazione
 – di Quercus L.
 
-375
+381
 
 0.916.026.81
 
@@ -25950,7 +27182,7 @@ in parte delle materie di cui alla lettera a), oppure costituito in tutto o in p
 di torba o di qualsiasi altro materiale inorganico solido destinato a mantenere
 in vita i vegetali.
 
-376
+382
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -26016,7 +27248,7 @@ Decisione 93/359/CEE della Commissione, del 28 maggio 1993, che autorizza gli St
 del Consiglio per quanto riguarda il legname di Thuja L. originario degli
 Stati Uniti d’America
 
-377
+383
 
 0.916.026.81
 
@@ -26077,7 +27309,7 @@ modificata da ultimo dalla decisione 96/724/CE della Commissione del
 Direttiva 93/85/CEE del Consiglio, del 4 ottobre 1993, concernente la lotta
 contro il marciume anulare della patata
 
-378
+384
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -26123,7 +27355,7 @@ destinate alla piantagione, tranne le sementi, originarie dell’Argentina
 Direttiva 98/22/CE della Commissione, del 15 aprile 1998, che fissa le condizioni minime per l’esecuzione di controlli fitosanitari nella Comunità,
 presso posti d’ispezione diversi da quelli del luogo di destinazione, per vegetali, prodotti vegetali ed altre voci in provenienza da paesi terzi
 
-379
+385
 
 0.916.026.81
 
@@ -26173,7 +27405,7 @@ FIN - 00501 Helsinki
 Tél.: +358-0-134-211
 Fax: +358-0-13421499
 
-380
+386
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -26221,7 +27453,7 @@ L - 1019 Luxembourg
 Tél.: +352-457172-218
 Fax: +352-457172-340
 
-381
+387
 
 0.916.026.81
 Department of Agriculture, Food and Forestry
@@ -26238,7 +27470,7 @@ UK - York YO1 2PX
 Tél.: +44-1904-455161
 Fax: +44-1904-455163
 
-382
+388
 
 Produzione agricola
 
@@ -26304,7 +27536,7 @@ alcuni allegati della direttiva 77/93/CEE del Consiglio concernenti le misure
 di protezione contro l’introduzione nella Comunità di organismi nocivi ai
 vegetali o ai prodotti vegetali e contro la loro diffusione nella Comunità
 
-383
+389
 
 0.916.026.81
 
@@ -26362,7 +27594,7 @@ relative alla definizione, designazione e presentazione delle bevande spiritose 
 bevande aromatizzate a base di vino.
 Non appena la Svizzera avrà adottato disposizioni legislative giudicate da entrambe
 le Parti equivalenti alla normativa comunitaria, la Comunità europea e la Svizzera
-384
+390
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -26404,7 +27636,7 @@ La Comunità europea e la Confederazione Svizzera dichiarano che intendono avvia
 l’aggiornamento del protocollo n. 2 dell’accordo di libero scambio del 1972 e la
 partecipazione svizzera a determinati programmi comunitari per la formazione, la
 
-385
+391
 
 0.916.026.81
 
@@ -26443,7 +27675,7 @@ svizzero.
 Dichiarazione relativa alla partecipazione della Svizzera ai comitati
 Il Consiglio accetta che i rappresentanti della Svizzera partecipino in veste di osservatori, per i punti che li riguardano, alle riunioni dei seguenti comitati e gruppi di
 esperti:
-386
+392
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -26477,7 +27709,7 @@ conformità dell’articolo 100 dell’Accordo SEE175.
 
 FF 1992 IV 481
 
-387
+393
 
 0.916.026.81
 
@@ -26514,7 +27746,7 @@ Paul Van Geldorp
 
 176
 
-388
+394
 
 Introdotto dall’Acc. del 23 dic. 2008 tra la Confederazione Svizzera e la CE, applicato
 provvisoriamente dal 1° gen. 2009 e in vigore dal 1° dic. 2009 (RU 2009 4919, 2010 65).
@@ -26533,7 +27765,7 @@ all’importazione di carni provenienti da paesi che non vietano l’utilizzo di
 quali stimolatori delle prestazioni degli animali, allineandosi se del caso alle norme
 comunitarie in materia.
 
-389
+395
 
 0.916.026.81
 
@@ -26575,7 +27807,7 @@ Milena Vicenová
 
 177
 
-390
+396
 
 Introdotto dall’Acc. del 14 mag. 2009 tra la Confederazione Svizzera e la CE, in vigore
 dal 1° giu. 2009 (RU 2009 4925).
@@ -26600,7 +27832,7 @@ relativo all’organizzazione comune del mercato vitivinicolo (GU L 148, del 6.6
 pag. 1) e del regolamento (CE) n. 110/2008 del 15 gennaio 2008 relativo alla definizione, alla designazione, alla presentazione, all’’etichettatura e alla protezione delle
 indicazioni geografiche delle bevande spiritose (GU L 39 del 13.2.2008, pag. 16)
 
-391
+397
 
 0.916.026.81
 
@@ -26627,7 +27859,7 @@ e della relativa attuazione, la Comunità chiede che nel frattempo i metodi di g
 dei contingenti tariffari della Svizzera possano essere adattati in modo da limitare gli
 ostacoli agli scambi.
 
-392
+398
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -26666,7 +27898,7 @@ Introdotto dall’art. 1 n. 3 dell’Acc. del 17 mag. 2011 tra la Confederazione
 e l’UE relativo alla protezione delle denominazioni di origine e delle indicazioni
 geografiche dei prodotti agricoli e alimentari, in vigore dal 1° dic. 2011 (RU 2011 5149).
 
-393
+399
 
 0.916.026.81
 
@@ -26684,4 +27916,4 @@ tal fine le Parti si informano preventivamente.
 Se necessario, e secondo le procedure di cui all’articolo 16 dell’allegato 12, il Comitato potrà considerare una modifica dell’articolo 8 per precisare le disposizioni
 specifiche relative alle denominazioni omonime.
 
-394
+400
