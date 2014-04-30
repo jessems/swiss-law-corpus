@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "616.11"
 title: "Subventionsreglement"
 lang: "fr"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/23018/fr"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/23019/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5232"
 format: "pdf"
 ---
@@ -647,8 +647,8 @@ Loi du 16 novembre 1999 sur la santé
 Art. 28 al. 2 : subventions pour les projets et les
 institutions de promotion de la santé et de prévention
 Art. 98 al. 1 : subventions pour les écoles et les
-programmes de formation ou de perfectionnement dans
-le domaine de la santé
+programmes de formation ou de perfectionnement
+dans le domaine de la santé
 
 831.0.1
 
@@ -694,49 +694,51 @@ Subventions – R
 
 834.2.1
 
-Art. 32 : subventions aux communes pour l’aide
-sociale des personnes domiciliées dans le canton
-Art. 32a let. a et b : subventions aux communes pour
-les mesures d’insertion sociale
-Art. 32a let. d : subventions pour les frais des services
-sociaux spécialisés ayant reçu le mandat d’octroyer
-l’aide sociale à certains groupes de personnes
-Art. 33 : aide sociale des personnes sans domicile dans
-le canton
-Loi du 20 mai 1986 d’aide aux institutions spécialisées
-pour personnes handicapées ou inadaptées
-Art. 7 al. 1 : contributions aux frais d’exploitation des
-institutions spécialisées pour personnes handicapées ou
-inadaptées et des familles d’accueil professionnelles
-Loi du 23 mars 2000 sur les établissements médicosociaux pour personnes âgées (LEMS)
-Art. 22 al. 1 : contributions pour les frais
-d’accompagnement dans les établissements médicosociaux
-Art. 27 al. 3 : aides financières pour les foyers de jour
-
 834.2.2
 835.1
 
 835.5
 
+Art. 32 : subventions aux communes pour l’aide
+sociale des personnes domiciliées dans le canton
+Art. 32a let. a et b : subventions aux communes pour
+les mesures d’insertion sociale
+Art. 32a let. d : subventions pour les frais des
+services sociaux spécialisés ayant reçu le mandat
+d’octroyer l’aide sociale à certains groupes de
+personnes
+Art. 33 : aide sociale des personnes sans domicile
+dans le canton
+Loi du 20 mai 1986 d’aide aux institutions
+spécialisées pour personnes handicapées ou
+inadaptées
+Art. 7 al. 1 : contributions aux frais d’exploitation
+des institutions spécialisées pour personnes
+handicapées ou inadaptées et des familles d’accueil
+professionnelles
+Loi du 23 mars 2000 sur les établissements médicosociaux pour personnes âgées (LEMS)
+Art. 22 al. 1 : contributions pour les frais
+d’accompagnement dans les établissements médicosociaux
+Art. 27 al. 3 : aides financières pour les foyers de
+jour
 ...
 Loi du 9 juin 2011 sur les structures d’accueil
 extrafamilial de jour (LStE)
-Art. 9 al. 1 : soutien financier en faveur des structures
-d’accueil préscolaire
+Art. 9 al. 1 : soutien financier en faveur des
+structures d’accueil préscolaire
 Art. 13 al. 1 et 2 : soutien financier à l’encadrement
 particulier
-Art. 14 al. 1 et 15 al. 1 : subventions pour la formation
-de base et pour le perfectionnement du personnel
-éducatif des structures d’accueil extrafamilial de jour
-Loi du 12 mai 2006 sur l’enfance et la jeunesse (LEJ)
-Art. 11 let. e : subventions aux organisations de
-jeunesse
-Art. 27 al. 1 : soutien financier pour des mesures
-d’action socio-éducative dans le milieu familial
+Art. 14 al. 1 et 15 al. 1 : subventions pour la
+formation de base et pour le perfectionnement du
+personnel éducatif des structures d’accueil
+extrafamilial de jour
+Loi du 12 mai 2006 sur l’enfance et la jeunesse
+(LEJ)
 
 616.11
 I
 I
+
 I
 CI
 
@@ -747,9 +749,7 @@ AF
 
 AF
 AF
-AF
 
-AF
 AF
 
 12
@@ -770,66 +770,80 @@ Subventions – R
 866.1.4
 87.2
 
-900.1
-
+Art. 11 let. e : subventions aux organisations de
+jeunesse
+Art. 27 al. 1 : soutien financier pour des mesures
+d’action socio-éducative dans le milieu familial
 Loi du 26 septembre 1990 sur les allocations
 familiales
 Art. 24 al. 1 : allocations familiales en faveur des
-personnes sans activité lucrative de condition modeste
+personnes sans activité lucrative de condition
+modeste
 Loi du 9 septembre 2010 sur les allocations de
 maternité (LAMat)
 Art. 2 : allocations de maternité complémentaires
-Art. 6 : allocations de maternité en faveur des femmes
-dans une situation économique modeste
+Art. 6 : allocations de maternité en faveur des
+femmes dans une situation économique modeste
 Loi du 16 novembre 1965 sur les prestations
-complémentaires à l’assurance-vieillesse, survivants et
-invalidité
+complémentaires à l’assurance-vieillesse, survivants
+et invalidité
 Art. 15 al. 1 : contribution de l’Etat aux prestations
-complémentaires à l’assurance-vieillesse, survivants et
-invalidité
+complémentaires à l’assurance-vieillesse, survivants
+et invalidité
 Loi du 24 novembre 1995 d’application de la loi
 fédérale sur l’assurance-maladie (LALAMal)
-Art. 10 al.1 : subventions pour la réduction des primes
-de l’assurance-maladie
+Art. 10 al.1 : subventions pour la réduction des
+primes de l’assurance-maladie
+
+616.11
+AF
+AF
+
+CI
+
+CI
+CI
+
+CI
+
+CI
+
 …
 Loi du 6 octobre 2010 sur l’emploi et le marché du
 travail (LEMT)
-Art. 79 al. 1 : subventions pour les mesures cantonales
-d’insertion professionnelle des demandeurs et
-demandeuses d’emploi et des chômeurs et chômeuses
+Art. 79 al. 1 : subventions pour les mesures
+cantonales
+d’insertion
+professionnelle
+des
+demandeurs et demandeuses d’emploi et des
+chômeurs et chômeuses
+
+AF
+
 …
 Loi du 26 septembre 1985 encourageant la
 construction de logements à caractère social
 Art. 5 al. 1 : aide complémentaire pour
 l’encouragement à la construction de logements à
 caractère social
-Loi du 3 octobre 1996 sur la promotion économique
-(LPEc)
-Art. 7 al. 1 et art. 11 : contributions financières pour la
-création, l’implantation et l’extension d’entreprises et
-pour l’innovation
-
-616.11
-
-CI
-
-CI
-CI
-
-CI
-
-CI
 
 AF
-
-AF
-
-AF
-
 13
 
 Subventions – R
 
+900.1
+
+Loi du 3 octobre 1996 sur la promotion économique
+(LPEc)
+Art. 7 al. 1 et art. 11 : contributions financières pour
+la
+création,
+l’implantation
+et
+l’extension
+d’entreprises et pour l’innovation
 Art. 9 al. 1 : cautionnements pour des crédits
 d’investissement
 Art. 14 al. 1 : aide aux investissements propres à
@@ -844,11 +858,12 @@ construction et la mise à disposition de bâtiments
 Art. 19b al. 2 : contributions financières en faveur
 d’initiatives, de programmes et de projets pour
 l’innovation régionale
-Décret du 20 novembre 1997 relatif à l’encouragement
-de la réalisation de centres régionaux de création
+Décret du 20 novembre 1997 relatif à
+l’encouragement de la réalisation de centres
+régionaux de création d’entreprises
+Art. 1 al. 1 : contributions de l’Etat pour la
+réalisation de centres régionaux de création
 d’entreprises
-Art. 1 al. 1 : contributions de l’Etat pour la réalisation
-de centres régionaux de création d’entreprises
 
 901.1
 
@@ -859,11 +874,11 @@ de centres régionaux de création d’entreprises
 Loi du 3 octobre 2006 sur l’agriculture (LAgri)
 
 910.11
-914.10.6
-
-914.20.1
+914.10.11
 
 616.11
+
+AF
 AF
 AF
 AF
@@ -885,48 +900,44 @@ Art. 30ss : contributions d’estivage
 AF
 
 Art. 35ss : méthodes et techniques culturales
+Art. 39 : aide aux exploitations paysannes en
+difficulté
 
 AF
-
-Art. 39 : aide aux exploitations paysannes en difficulté
-
 AF
 
 Règlement du 27 mars 2007 sur l’agriculture (RAgri)
 Art. 5 : Allégement du marché
-Loi du 22 mai 1997 d’application de la législation
-fédérale sur l’élimination des déchets animaux
-Art. 14 al. 1 : participation de l’Etat aux frais
-d’infrastructure, d’exploitation et d’élimination des
-déchets animaux
-Loi du 13 février 2003 sur l’assurance des animaux de
-rente (LAAR)
-Art. 21 al. 2 : contribution de l’Etat aux frais de lutte
-contre les épizooties et aux indemnités versées ainsi
-qu’aux frais administratifs de Sanima
+Ordonnance du 8 avril 2014 sur les épizooties
+(OEpiz)
+Art. 18 : soutien financier aux services de santé pour
+animaux
 
 AF
 
-I
-
-I
-
+AF
 14
 
-616.11
-
 Subventions – R
+
+914.10.6
+
+914.20.1
 
 917.1
 
 921.1
 
-923.1
-
-940.2
-
-951.1
-
+Loi du 22 mai 1997 d’application de la législation
+fédérale sur l’élimination des déchets animaux
+Art. 14 al. 1 : participation de l’Etat aux frais
+d’infrastructure, d’exploitation et d’élimination des
+déchets animaux
+Loi du 13 février 2003 sur l’assurance des animaux
+de rente (LAAR)
+Art. 21 al. 2 : contribution de l’Etat aux frais de lutte
+contre les épizooties et aux indemnités versées ainsi
+qu’aux frais administratifs de Sanima
 Loi du 30 mai 1990 sur les améliorations foncières
 Art. 179 al. 1 : subventions ordinaires pour les
 améliorations foncières librement décidées
@@ -936,17 +947,14 @@ Art. 179 al. 1 : subventions pour les ouvrages servant
 au stockage des engrais de ferme
 Art. 188 : subventions par le Fonds des améliorations
 foncières
-Loi du 2 mars 1999 sur les forêts et la protection contre
-les catastrophes naturelles (LFCN)
-Art. 64 : subventions cantonales pour la régénération et
-les soins aux jeunes forêts, la fonction d’accueil du
+Loi du 2 mars 1999 sur les forêts et la protection
+contre les catastrophes naturelles (LFCN)
+Art. 64 : subventions cantonales pour la régénération
+et les soins aux jeunes forêts, la fonction d’accueil du
 public dans les forêts, la protection des nappes
 phréatiques et des sources d’eau potable en forêt, la
 réalisation et la remise en état périodique
-d’infrastructures
-forestières,
-l’amélioration
-des
+d’infrastructures forestières, l’amélioration des
 conditions de gestion de la propriété forestière, la
 prévention et la réparation des dégâts aux forêts, la
 promotion de l’utilisation du bois de provenance
@@ -954,63 +962,70 @@ indigène, la vulgarisation et la signalisation des routes
 forestières
 Art. 64b : subventions pour la protection contre les
 catastrophes naturelles
-
-AF
-I
-I
-AF
-
-AF
-I
-
 Art. 64c : subventions pour les forêts protectrices
-Art. 64d : subventions pour la diversité biologique de la
-forêt
+Art. 64d : subventions pour la diversité biologique de
+la forêt
+
+616.11
+
+I
+
+I
 
 AF
+I
+I
+AF
+
+AF
+I
+I
+AF
+
+15
+
+Subventions – R
+
+923.1
+
+940.2
+
+951.1
+
+97.1
+
+616.11
 
 Art. 64e : subventions pour la gestion des forêts
 
 AF
 
 Loi du 15 mai 1979 sur la pêche
-Art. 41 let. d : mesures financières en
+Art. 41 let. d : mesures financières en vue
 d’encourager l’écoulement du poisson indigène
 
-vue
+AF
 
 Loi du 17 mars 2010 sur l’exercice de la prostitution
 Art. 15 et art. 16 : subventions pour les institutions et
 projets de soutien des personnes exerçant la
 prostitution
 
-I
-
-AF
-
 AF
 
 Loi du 13 octobre 2005 sur le tourisme (LT)
-
-15
-
-Subventions – R
-
-97.1
-
-Art. 9 let. a : contribution annuelle de l’Etat à l’Union
-fribourgeoise du tourisme (UFT)
-Art. 24 let. a : contribution annuelle de l’Etat au Fonds
-de marketing
-Art. 48 al. 1 : contribution annuelle de l’Etat au Fonds
-d’équipement touristique
+Art. 9 let. a : contribution annuelle de l’Etat à
+l’Union fribourgeoise du tourisme (UFT)
+Art. 24 let. a : contribution annuelle de l’Etat au
+Fonds de marketing
+Art. 48 al. 1 : contribution annuelle de l’Etat au
+Fonds d’équipement touristique
 Loi du 5 octobre 2011 sur la coopération au
 développement et l’aide humanitaire internationales
 Art. 10 : aides financières pour soutenir des projets
 d’institutions privées et publiques qui répondent aux
 buts formulés dans la loi
 
-616.11
 I
 AF
 AF
