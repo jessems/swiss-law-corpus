@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "321.4"
 title: "Verordnung über psychiatrische und psychologische Gutachten in Straf- und Zivilverfahren"
 lang: "de"
-version: "2011-03-01"
-source: "https://www.lexfind.ch/tolv/125735/de"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/125738/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22516"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Zivilverfahren,
 d. zur gerichtlichen Beurteilung der fürsorgerischen Freiheitsentziehung in Fällen einer möglichen schwerwiegenden Fremdgefährdung
 durch Begehung von Straftaten gemäss Art. 10 Abs. 2 StGB10.
 
-1. 4. 11 - 72
+1. 7. 14 - 85
 
 1
 
@@ -125,7 +125,7 @@ a. Gutachten zur Beurteilung komplexer Problemstellungen oder Risiken, namentlic
 stationären Massnahme im Sinne der Art. 64 und 59 Abs. 3 StGB10,
 3. wenn aufgrund der Aktenlage Anzeichen für eine besondere
 oder erhöhte Gemeingefährlichkeit der zu begutachtenden Person bestehen,
-1. 4. 11 - 72
+1. 7. 14 - 85
 
 3
 
@@ -142,10 +142,11 @@ a. Grundsatz
 
 § 11. 1 Die Eintragung in das Sachverständigenverzeichnis setzt
 voraus, dass die einzutragende Person
-a. über einen eidgenössischen oder eidgenössisch anerkannten ausländischen Facharzttitel für Psychiatrie und Psychotherapie verfügt
-und eine Berufsausübungsbewilligung innehat oder einer Institution gemäss § 15 angehört, oder
-b. über eine Bewilligung des Kantons Zürich zur selbstständigen nicht
-ärztlichen psychotherapeutischen Tätigkeit gemäss § 27 des Gesundheitsgesetzes vom 2. April 20079 verfügt.
+a. über einen eidgenössischen oder eidgenössisch anerkannten ausländischen Facharzttitel für Psychiatrie und Psychotherapie verfügt und eine Berufsausübungsbewilligung innehat oder einer Institution gemäss § 15 angehört, oder
+b.11 gemäss § 25 Abs. 1 und 2 des Gesundheitsgesetzes vom 2. April
+20079 über eine Bewilligung des Kantons Zürich zur Ausübung
+der Psychotherapie in eigener fachlicher Verantwortung verfügt
+bzw. ohne Bewilligung dazu berechtigt ist.
 2 Die einzutragende Person muss ausserdem über einen guten Leumund und die persönliche Eignung zur Sachverständigentätigkeit verfügen und ausreichende Erfahrung in der gutachterlichen Tätigkeit
 nachweisen.
 3 Über ausreichende Erfahrung verfügt, wer zehn Gutachten erstellt
@@ -168,19 +169,19 @@ Risk Assessment» oder «Forensic Expert Assessment» der Universität Zürich o
 Qualifikationen,
 c. mindestens fünf Gutachten im Sinne von § 10 Abs. 2 lit. a verfasst
 hat und
-d. über vertiefte Kenntnisse des Straf- und Massnahmenvollzugs verfügt.
+
 4
 
 PPGV
 
 321.4
 
+d. über vertiefte Kenntnisse des Straf- und Massnahmenvollzugs verfügt.
 2 Werden neue Zertifikate, Weiterbildungsangebote oder Fachtitel
 im Sinne von Abs. 1 eingeführt, kann die Fachkommission die eingetragenen Sachverständigen verpflichten, innert fünf Jahren entsprechend ergänzende Nachweise zu erbringen. Sie trifft hierfür im Einzelfall die erforderlichen Anordnungen.
 3 Für die Erstellung von Gutachten gemäss § 10 Abs. 2 lit. b wird
 im Sachverständigenverzeichnis eingetragen, wer zusätzlich zu den
 Voraussetzungen gemäss § 11 eine anerkannte Ausbildung als Aussagepsychologin bzw. Aussagepsychologe abgeschlossen hat.
-
 § 13. 1 Die Fachkommission lässt eine Person, die sich eintragen c. Kandidatur
 lassen will und die erforderliche Anzahl Gutachten im Sinne der §§ 11
 und 12 nicht vorweisen kann, für längstens fünf Jahre als Kandidatin
@@ -201,8 +202,7 @@ Sachverständigentätigkeit für bestimmte Fachgebiete oder Aufgabenstellungen b
 a. mit Abklärungen zu ihrem Leumund und ihrer Eignung einverstanden ist,
 b. sich auf den Gebieten der forensischen Psychiatrie, der Psychologie und des Strafrechts weiterbildet,
 c. Gutachten in Übereinstimmung mit den anerkannten Anforderungen der forensischen Lehre und Forschung erstellt.
-
-1. 4. 11 - 72
+1. 7. 14 - 85
 
 5
 
@@ -288,7 +288,7 @@ Pflichtverletzungen informiert sie überdies die Gesundheitsdirektion.
 4 Die Verfahrenshoheit der zuständigen öffentlichen Organe in
 hängigen Verfahren bleibt gewahrt.
 
-1. 4. 11 - 72
+1. 7. 14 - 85
 
 7
 
@@ -383,7 +383,7 @@ Berufserfahrung und entsprechende Erfahrung in der Gutachtertätigkeit aufweisen
 3 Im Übrigen gelten die Bestimmungen über die Auftragserteilung
 und -erfüllung sinngemäss.
 
-1. 4. 11 - 72
+1. 7. 14 - 85
 
 9
 
@@ -412,6 +412,8 @@ Inkrafttreten: 1. März 2011.
 8 LS 331.
 9 LS 810.1.
 10 SR 311.0.
+11 Fassung gemäss RRB vom 5. Februar 2014 und Beschluss des Obergerichts
+vom 5. März 2014 (OS 69, 185; ABl 2014-02-14). In Kraft seit 1. Mai 2014.
 2
 
 10
