@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "901.020"
 title: "Règlement d'application de la loi d'exécution de la loi fédérale sur la politique régionale"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/63948/fr"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/63949/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12222"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ politique régionale (RALELPR)
 
 Etat au
 er
-1 août 2013
+1 mai 2014
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi d'exécution de la loi fédérale sur la politique régionale (LELPR), du 23
@@ -97,7 +97,6 @@ er
 
 Si nécessaire, les communes ou autres entités concernées peuvent être
 consultées.
-
 3. transmission
 
 Art. 6 L'organisme de développement régional remet les demandes d'aides
@@ -112,11 +111,17 @@ Taux d'intérêt
 
 Art. 8 L'autorité compétente peut soumettre les prêts à un intérêt.
 
-Information
+Information et
+concertation
 
-Art. 9 Le Conseil d'Etat informe régulièrement les communes et les entités
-qui les représentent de la mise en œuvre de la politique régionale fédérale.
+Art. 93) 1Le Conseil d'Etat informe régulièrement les communes et les entités
+qui les représentent de la mise en œuvre de la politique régionale fédérale
+dans le canton et prévoit un point de situation annuel permettant un échange
+de vues.
+2
 
+Dans un objectif de concertation, il les consulte également au moment de
+l'élaboration des conventions-programmes quadriennales.
 Voies de droit
 
 Art. 10 Les décisions du département ou du service peuvent faire l'objet d'un
@@ -125,7 +130,7 @@ recours par voie hiérarchique.
 Abrogation
 
 Art. 11 Le règlement d'application de la loi d'exécution de la loi fédérale sur la
-politique régionale (RALELPR), du 22 septembre 20093), est abrogé.
+politique régionale (RALELPR), du 22 septembre 20094), est abrogé.
 
 Entrée en vigueur
 
@@ -141,7 +146,11 @@ Il sera publié dans la Feuille officielle et inséré au Recueil de la législa
 neuchâteloise.
 
 3)
+4)
 
 2
 
+er
+
+Teneur selon A du 2 avril 2014 (FO 2014 N° 14) avec effet au 1 mai 2014
 FO 2009 N° 38
