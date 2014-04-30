@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "700.11.1"
 title: "RÈGLEMENT d'application de la loi du 4 décembre 1985 sur l'aménagement du territoire et les constructions"
 lang: "fr"
-version: "2012-05-01"
-source: "https://www.lexfind.ch/tolv/97176/fr"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/97181/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19108"
 format: "pdf"
 ---
 
-Adopté le 19.09.1986, entrée en vigueur le 01.01.1987 - Etat au 01.05.2012 (en vigueur)
+Adopté le 19.09.1986, entrée en vigueur le 01.01.1987 - Etat au 01.05.2014 (en vigueur)
 
 RÈGLEMENT
 700.11.1
@@ -707,7 +707,7 @@ l'article 81 de la loi A.
 2
 
 Dans les zones à bâtir, un tel dépôt est soumis à une autorisation spéciale du département en charge de la gestion des
-déchets lorsqu'il implique un apport de matériaux supérieur à 5000 m³ ou qu'il couvre une superficie de plus de 5000 m².
+déchetsBlorsqu'il implique un apport de matériaux supérieur à 5000 m³ ou qu'il couvre une superficie de plus de 5000 m².
 
 SECTION VII
 
@@ -948,7 +948,7 @@ doit se prolonger au-delà de quatre jours ;
 les dépôts de tous genres destinés notamment aux machines de chantier, au matériel de construction, au
 matériel de camping (y compris les caravanes), à la vente ou à la démolition de véhicules à moteur et à tous
 autres objets encombrants.
-Non assujettissement à autorisation{6}{10} 11
+Non assujettissement à autorisation6, 10, 11, 12
 a) Objets non soumis à autorisation
 
 1
@@ -989,29 +989,41 @@ bâtiment ou unité de maisons jumelles ou groupées ;
 – abris pour vélos, non fermés, d'une surface maximale de 6 m² ;
 – fontaines, sculptures, cheminées de jardin autonomes ;
 – sentiers piétonniers privés ;
-– panneaux solaires d'une surface maximale de 8 m² ;
-– panneaux solaires d'une surface maximale de 32 m² intégrés dans le plan du toit et ne dépassant pas de
-plus de 10 cm la couverture de celui-ci ;
+– panneaux solaires aménagés au sol ou en façade d'une surface maximale de 8 m2 ;
+– ...
 les aménagements extérieurs, les excavations et les travaux de terrassement de minime importance tels que
 – clôtures ne dépassant pas 1,20 m de hauteur ;
 – excavations et travaux de terrassement ne dépassant pas la hauteur de 0,50 m et le volume de 10 m³ ;
 les constructions et les installations mises en place pour une durée limitée telles que
 – chenilles ou tunnels maraîchers saisonniers liés à une exploitation agricole ou horticole ne dépassant pas
+une hauteur de 3 m ;
 
 700.11.1
 
 R. d'applic. LATC
 
-une hauteur de 3 m ;
+–
+–
+
+d.
+
 filets anti-grêle liés à une exploitation agricole déployés temporairement ;
 constructions mobilières comme halles de fête, chapiteaux de cirque, tribunes et leurs installations annexes
 pour 3 mois au maximum ;
 – stationnement de bateaux, de caravanes et de mobilhomes non utilisés, pendant la saison morte ;
 les démolitions de bâtiments de minime importance au sens de l'article 72d, alinéa 1, du règlement.
-–
-–
 
-d.
+2bis
+
+Les installations solaires suffisamment adaptées aux toits au sens de l'article 32a, alinéa 1, OATA et qui ne portent pas
+d'atteinte majeure aux biens culturels d'importance nationale ou cantonale mentionnés à l'article 32b OAT ne nécessitent
+pas d'autorisation. L'article 103, alinéas 4 et 5 de la loiB, est applicable pour le surplus.
+2ter
+
+Des installations solaires peuvent être aménagées sans autorisation sur des toitures plates dans les zones d'activités, les
+zones d'utilité publique et les zones mixtes pour autant que les dispositions du règlement d'affectation soient respectées et
+que ces installations ne portent pas d'atteinte majeure aux biens culturels d'importance nationale ou cantonale mentionnés à
+l'article 32b OAT. L'article 103, alinéas 4 et 5 de la loi, est applicable pour le surplus.
 3
 
 Le requérant doit fournir à l'appui de sa demande :
@@ -1070,18 +1082,11 @@ indications nécessaires
 2.
 les plans à l'échelle du 1 :100 ou du 1 :50 des sous-sols, rez-de-chaussée,
 étages et combles avec destination de tous les locaux et l'indication des
-mesures de prévention contre les incendies ; pour les constructions de
-grandes dimensions ou présentant des éléments répétitifs, l'échelle
-du 1 :200 peut être autorisée par la municipalité qui indique, cas échéant,
-les parties du projet devant être établies à l'échelle du 1 :100;
-3.
-les coupes nécessaires à la compréhension du projet comprenant les
-profils du terrain naturel et aménagé ;
-4.
-les dessins de toutes les façades ;
 
 Aménagement du territoire et droit de la construction en général
 
+3.
+4.
 5.
 
 6.
@@ -1096,12 +1101,19 @@ Aménagement du territoire et droit de la construction en général
 
 700.11.1
 
+mesures de prévention contre les incendies ; pour les constructions de
+grandes dimensions ou présentant des éléments répétitifs, l'échelle
+du 1 :200 peut être autorisée par la municipalité qui indique, cas échéant,
+les parties du projet devant être établies à l'échelle du 1 :100;
+les coupes nécessaires à la compréhension du projet comprenant les
+profils du terrain naturel et aménagé ;
+les dessins de toutes les façades ;
 Les plans des canalisations d'eau et d'égouts sur lesquels figureront les
 différents réseaux, dessinés en utilisant les symboles de la
 recommandation SIA n° 410, ainsi que les indications des pentes et des
 diamètres jusqu'au raccordement avec les canalisations principales ou,
 dans les cas exceptionnels, avec les installations privées, autorisées par le
-département en charge de la gestion des eaux A;
+département en charge de la gestion des eauxA ;
 le questionnaire général, complètement rempli, ainsi que les
 questionnaires particuliers, auxquels renvoie au besoin le questionnaire
 général ;
@@ -1124,19 +1136,19 @@ D), des pièces renseignant sur :
 a. le bruit extérieur, dans la mesure où les valeurs limites d'immissions
 sont dépassées ;
 b. l'affectation des locaux ;
-c. les éléments extérieurs et les éléments de séparation des locaux à usage
-sensible au bruit ;
+c. les éléments extérieurs et les éléments de séparation des locaux à
+usage sensible au bruit ;
 
 12.
 
 La proposition du constructeur relative au degré de sensibilité et le
-préavis du Service de l'environnement et de l'énergie, lorsqu'il y a lieu à
+préavis du Service de l'environnement et de l'énergieE, lorsqu'il y a lieu à
 détermination cas par cas des degrés de sensibilité au bruit en vertu de
 l'article 44, alinéa 3, de l'ordonnance fédérale sur la protection contre le
 bruit (OPB) ;
 13. la demande de défrichement, si le projet nécessite une autorisation de
 défrichement, cantonale ou fédérale, au sens de l'article 5, alinéa 2, de la
-loi fédérale sur les forêts E(LFo).
+loi fédérale sur les forêts (LFo)F.
 2
 Dans tous les autres cas, la demande est accompagnée de toutes les indications nécessaires pour se rendre compte de
 l'importance et de la nature des travaux projetés.
@@ -1152,6 +1164,11 @@ Destination de l'ouvrage 2
 1
 La demande mentionnera la destination de l'ouvrage de manière claire et complète en indiquant la nature de l'utilisation
 des locaux.
+
+700.11.1
+
+R. d'applic. LATC
+
 Art. 71
 Dérogations 6
 1
@@ -1162,16 +1179,10 @@ Enquête, publication officielle, délai d'intervention 2, 3, 6, 10
 1
 Les avis d'enquête publiés dans la Feuille des avis officiels, le journal local et affichés au pilier public devront indiquer :
 a.
-
-le district, la commune, le lieu dit et (ou) la rue et son numéro, les coordonnées géographiques,
-
-700.11.1
-
-R. d'applic. LATC
-
 b.
 c.
 
+le district, la commune, le lieu dit et (ou) la rue et son numéro, les coordonnées géographiques,
 le(s) numéro(s) de parcelle(s) sur le(s)quel(s) se réalisera le projet,
 le(s) numéro(s) d'assurance incendie et la(les) note(s) au recensement architectural (NRA) pour les bâtiments
 concernés par le projet,
@@ -1249,6 +1260,11 @@ mis en évidence dans les documents produits.
 
 Lors de la publication de l'enquête complémentaire, celle-ci devra toujours mentionner le numéro de référence de
 l'enquête précédente sur laquelle porte le complément.
+
+Aménagement du territoire et droit de la construction en général
+
+700.11.1
+
 Art. 72c
 Avis rectificatif 2, 6
 1
@@ -1261,10 +1277,6 @@ relative à une demande impliquant une ou plusieurs autorisations spéciales.
 3
 
 Les avis rectificatifs mentionneront toujours le numéro de référence de l'enquête sur laquelle porte la rectification.
-
-Aménagement du territoire et droit de la construction en général
-
-700.11.1
 
 4
 
@@ -1344,17 +1356,18 @@ Communications des décisions cantonales à la municipalité 2, 6
 1
 Les décisions relatives aux autorisations spéciales et aux approbations cantonales font l'objet d'une communication unique
 de la CAMAC à la municipalité.
+
+700.11.1
+
+R. d'applic. LATC
+
 Art. 74
 Autorisations spéciales
 1
 Le délai de trente jours prévu à l'article 122, alinéa 2, de la loi Aest prolongé d'office lorsque les investigations
 indispensables pour l'autorisation spéciale le requièrent (expertise, profilement par exemple) ou lorsque des délais plus
 longs sont nécessités par l'application du droit fédéral ou cantonal pour certains objets particuliers.
-
-700.11.1
 Art. 74a
-
-R. d'applic. LATC
 
 Délégation des autorisations spéciales 10
 a) Objets et conditions
@@ -1452,6 +1465,11 @@ Direction des travaux
 Le maître de l'ouvrage indiquera en même temps que l'avis du début des travaux, le nom et les qualités professionnelles de
 la personne chargée de leur direction. Lorsque le permis de construire a fait l'objet d'une autorisation spéciale, le service qui
 l'a délivrée en sera informé.
+
+Aménagement du territoire et droit de la construction en général
+
+700.11.1
+
 Art. 77
 Exécution des travaux 6
 1
@@ -1462,11 +1480,6 @@ municipalité de l'état d'avancement des travaux en vue des vérifications d'im
 
 Cet avis est donné après l'établissement des gabarits délimitant l'implantation, puis lorsque l'ouvrage atteint le niveau de la
 première dalle.
-
-Aménagement du territoire et droit de la construction en général
-
-700.11.1
-
 3
 
 Les communes qui n'ont pas de service technique font exécuter ces vérifications par un ingénieur géomètre breveté
@@ -1538,6 +1551,11 @@ Constructions ou installations existantes non conformes à l'affectation de la z
 1
 Les constructions ou installations existantes non conformes à l'affectation de la zone sont soumises aux dispositions de la
 législation fédérale et cantonale sur l'aménagement du territoire.
+
+700.11.1
+
+R. d'applic. LATC
+
 Art. 85
 Interdiction de reconstruction 10
 1
@@ -1548,11 +1566,6 @@ un autre bâtiment d'habitation sur le même domaine agricole dont faisait parti
 
 Le département peut toutefois accorder une dérogation, si le propriétaire apporte la preuve, avant la cession ou la remise
 de son immeuble, que les impératifs de l'exploitation agricole le justifient.
-
-700.11.1
-
-R. d'applic. LATC
-
 Art. 86
 Charge foncière
 1
@@ -1575,8 +1588,18 @@ Art. 88 6
 
 …
 
-Art. 88a 2, 10 …
-Art. 88b 2, 10 …
+Art. 88a
+
+2, 10
+
+…
+
+Art. 88b
+
+2, 10
+
+…
+
 Art. 88c 2, 10 …
 
 Chapitre V
@@ -2166,7 +2189,7 @@ qu’aux dispositions des articles 42 à 47 RLATC.
 Chiffres 9 et 10 : inchangés.
 
 en vigueur
-Etat au 01.05.2012
+Etat au 01.05.2014
 
 Tableau des modifications ( RLATC )
 
@@ -3723,10 +3746,43 @@ Art.
 Alinéa(s)
 2a
 
+700.11.1-12
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 27.06.2014)
+
+historique
+
+ev le 01.05.2014
+
+(RA/FAO 27.06.2014)
+
+bloc le 18.06.2014
+Actes liés
+Art.
+68a
+
+Alinéa(s)
+2
+
+68a
+
+2bis,2ter
+
 En vigueur le
 
 Etat
 Modification
+
+historique
+
+Introduction
 
 historique
 
@@ -3924,7 +3980,7 @@ Art. 40c
 lien vers article
 
 Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
-Comm. B :
+Comm. B : Actuellement Département du territoire et de l'environnement
 
 Art. 40d
 
@@ -3937,18 +3993,20 @@ Art. 68a
 
 lien vers article
 
+Comm. A : Ordonnance du 28.06.2000 sur l'aménagement du territoire (RS 700.1)
 Comm. A : Service du développement territorial
+Comm. B : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
 
 Art. 69
 
 lien vers article
 
-Comm. A :
+Comm. A : Actuellement Département du territoire et de l'environnement
 Comm. B : Loi du 16.05.2006 sur l'énergie (RSV 730.01)
-
 Comm. C : Règlement du 04.10.2006 d'application de la loi du 16.05.2006 sur l'énergie (RSV 730.01.1)
 Comm. D : Ordonnance du 15.12.1986 sur la protection contre le bruit (RS 814.41)
 Comm. E : Loi fédérale du 04.10.1991 sur les forêts (RS 921.0)
+Comm. F : Loi fédérale du 04.10.1991 sur les forêts (RS 921.0)
 
 Art. 72
 
