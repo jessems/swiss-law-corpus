@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "393.411"
 title: "Verordnung zum Hundegesetz"
 lang: "de"
-version: "2012-05-01"
-source: "https://www.lexfind.ch/tolv/5968/de"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/5971/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1567"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 zum Hundegesetz (Hundeverordnung, HuV)
-Vom 7. März 2012 (Stand 1. Mai 2012)
+Vom 7. März 2012 (Stand 1. Mai 2014)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 5 Abs. 2, 7 Abs. 3, 10 Abs. 4, 11 Abs. 2, 12 Abs. 3, 15 Abs. 3, 16
@@ -37,10 +37,9 @@ Der Gemeinderat ist zuständig für den Erlass von Bestimmungen gemäss § 5
 Abs. 3 HuG. Er publiziert diese im amtlichen Publikationsorgan.
 § 2
 Meldung des Veterinärdienstes
+1
 Der kantonale Veterinärdienst meldet der Wohnsitzgemeinde der Hundehaltenden
 verfügte Massnahmen gemäss den §§ 9 Abs. 2 und 12 Abs. 2 HuG.
-
-1
 
 1)
 2)
@@ -58,7 +57,6 @@ AGS 2012/2-6
 393.411
 § 3
 Meldung der Gemeinden
-1
 Die Gemeinde meldet dem kantonalen Veterinärdienst
 a)
 den Wegzug von Personen, gegen die Massnahmen gemäss § 9 Abs. 2 HuG
@@ -74,15 +72,17 @@ ohne kantonale Berechtigung fest, erstattet sie dem kantonalen Veterinärdienst 
 4
 Die Meldepflicht gemäss Art. 78 Abs. 1 TSchV gilt auch für die Gemeinden und
 deren Polizeiorgane.
+1
+
 § 4
 Registrierung
+1
 Melde- und Registrierungsstelle im Sinne der TSV für im Kanton Aargau gehaltene Hunde ist die Animal Identity Service AG (ANIS) mit Sitz in Bern.
 2
 Polizeiorgane und amtliche Tierärztinnen und Tierärzte haben mittels automatisiertem Abrufverfahren Zugang zu den Daten der in Absatz 1 genannten Melde- und
 Registrierungsstelle.
 3
-Die Abgabe der Hundeausweise an die Hundehaltenden erfolgt durch die Tierärztinnen oder die Tierärzte.
-1
+…*
 
 2. Pflichten der Hundehaltenden
 § 5
@@ -95,35 +95,34 @@ Das Halten eines Hundes aus eigener Zucht muss ab dem sechsten Lebensmonat
 gemeldet werden.
 § 6
 Aufsicht und Verantwortung
+1
 Es ist verboten, Hunde unbeaufsichtigt frei laufen zu lassen.
 2
 Die mit der Aufsicht über einen Hund betraute Person hat mit allen möglichen
 Mitteln einzugreifen, wenn dieser einen Menschen oder ein Tier angreift.
-1
-
 § 7
 Beseitigung des Hundekots
+1
 In Siedlungs- und Landwirtschaftsgebieten sowie auf Strassen und Wegen muss
 der Hundekot aufgenommen und in Abfallbehältern entsorgt werden.
-1
 
 2
 
 393.411
 § 8
 Lärm- und Geruchsbelästigung
-1
 Hunde sind so zu halten, dass Dritte nicht durch übermässigen Lärm oder Gerüche
 belästigt werden.
-§ 9
-Umgang mit bissigen Hunden
-Bissige Hunde müssen im öffentlich zugänglichen Raum einen Maulkorb tragen
-und sind an der Leine zu führen.
-
 1
 
+§ 9
+Umgang mit bissigen Hunden
+1
+Bissige Hunde müssen im öffentlich zugänglichen Raum einen Maulkorb tragen
+und sind an der Leine zu führen.
 § 10
 Verbot der Förderung aggressiven Verhaltens
+1
 Es ist verboten, Hunde
 a)
 auf Menschen oder Tiere zu hetzen,
@@ -131,7 +130,6 @@ b)
 absichtlich zu reizen.
 2
 Ausgenommen sind Polizeihunde und in Schutzdienstausbildung oder im Schutzdienst stehende Hunde.
-1
 
 3. Hunde mit erhöhtem Gefährdungspotenzial;
 Halteberechtigung
@@ -145,12 +143,12 @@ b)
 Bull Terrier und American Bull Terrier,
 c)
 Staffordshire Bull Terrier,
-d)
-Pit Bull Terrier und American Pit Bull Terrier,
+d) * Pit Bull Terrier, American Pit Bull Terrier und American Bully,
 e)
 Rottweiler.
 § 12
 Halteberechtigung; Unterlagen und Angaben
+1
 Mit dem Gesuch um Erteilung einer Halteberechtigung sind dem kantonalen Veterinärdienst folgende Unterlagen rechtzeitig einzureichen:
 a)
 Kopie eines amtlichen Personalausweises,
@@ -164,8 +162,6 @@ e)
 Bestätigung der ausbildenden Person gemäss § 17 über die Eignung als Halterin oder Halter eines Hundes mit erhöhtem Gefährdungspotenzial,
 f)
 aktuelle Belege über die Finanzierung des Lebensunterhalts.
-
-1
 
 3
 
@@ -192,6 +188,7 @@ Halten von Hunden mit erhöhtem Gefährdungspotenzial oder Nachweise absolvierte
 Der kantonale Veterinärdienst kann weitere Unterlagen einfordern oder eine Wesensbeurteilung des Hundes vornehmen.
 § 14
 Erteilung der Halteberechtigung
+1
 Die Halteberechtigung wird auf die hundehaltende Person ausgestellt und gilt nur
 für einen bestimmten Hund.
 2
@@ -201,33 +198,34 @@ eine Bestandskontrolle.
 3
 Mit der Halteberechtigung erhalten die Hundehaltenden einen Ausweis. Wer den
 Hund im öffentlich zugänglichen Raum frei laufen lässt, hat den Ausweis auf Verlangen der Polizei vorzuweisen.
-1
-
 § 15
 Verweigerung der Erteilung oder Entzug der Halteberechtigung
-Als Delikte gemäss § 11 Abs. 1 lit. b HuG gelten die Art. 111–113, 122, 133–135,
-140, 180–185, 195 des Schweizerischen Strafgesetzbuchs vom 21. Dezember
-1937 1) und Art. 19 Abs. 2 des Bundesgesetzes über die Betäubungsmittel und die
-psychotropen Stoffe (Betäubungsmittelgesetz, BetmG) vom 3. Oktober 1951 2).
 1
+Als Delikte gemäss § 11 Abs. 1 lit. b HuG gelten die Art. 111–113, 122, 129, 133–
+135, 140, 180–185, 195 des Schweizerischen Strafgesetzbuchs vom 21. Dezember
+1937 (StGB) 1), Art. 19 Abs. 2 des Bundesgesetzes über die Betäubungsmittel und
+die psychotropen Stoffe (Betäubungsmittelgesetz, BetmG) vom 3. Oktober 1951 2)
+und die Art. 26 und 28 des Tierschutzgesetzes (TSchG) vom 16. Dezember
+2005 3). *
 
+1)
+2)
+3)
+
+4
+
+SR 311.0
+SR 812.121
+SR 455
+
+393.411
 4. Erziehungskurs und Prüfung für Hunde mit erhöhtem
 Gefährdungspotenzial
 § 16
 Hundeerziehungskurs; Prüfung
 1
 Inhalt und Umfang des Erziehungskurses und der Prüfung werden im Ausbildungsund Prüfungsreglement im Anhang dieser Verordnung geregelt.
-1)
-2)
-
-4
-
-SR 311.0
-SR 812.121
-
-393.411
 2
-
 Die Hundehaltenden eines Junghundes haben mit diesem
 a)
 ab spätestens sechs Monate nach Anschaffung den Erziehungskurs zu besuchen,
@@ -245,7 +243,6 @@ Ist das Bestehen der wiederholten Prüfung umstritten, entscheidet der kantonale
 Veterinärdienst. Die Prüfenden haben das Nichtbestehen zu begründen.
 § 17
 Ausbildende; Bewilligung; Voraussetzungen
-1
 Wer Erziehungskurse für Hunde mit erhöhtem Gefährdungspotenzial durchführt,
 benötigt eine Bewilligung des kantonalen Veterinärdienstes.
 2
@@ -266,13 +263,16 @@ Instruktorin oder Instruktor des Brevets für Hundeführer des Kantonalverbands 
 Gruppenleiterin oder Gruppenleiter der Schweizerischen Kynologischen
 Gesellschaft (SKG),
 4.
-Wesensrichterin oder Wesensrichter eines der SKG angehörenden
-Gebrauchshunderasseclubs, wenn die Rasse von der Féderation Cynologique International (FCI) anerkannt ist,
+Wesensrichterin oder Wesensrichter eines der SKG angehörenden Gebrauchshunderasseclubs, wenn die Rasse von der Féderation Cynologique International (FCI) anerkannt ist,
 5.
 Spezialistin oder Spezialist zur Abklärung von Verhaltensauffälligkeiten bei Hunden gemäss Art. 68 Abs. 2 lit. b TSchV.
+1
+
+5
+
+393.411
 § 18
 Unterlagen und Angaben
-1
 Das Gesuch um Erteilung der Bewilligung zur Durchführung von Erziehungskursen für Hunde mit erhöhtem Gefährdungspotenzial ist schriftlich einzureichen und
 muss folgende Unterlagen enthalten:
 a)
@@ -283,23 +283,18 @@ c)
 aktueller Strafregisterauszug,
 d)
 Nachweis der erforderlichen Qualifikation.
-
-5
-
-393.411
 2
-
 Die gesuchstellende Person hat über laufende Strafverfahren Auskunft zu geben.
+3
 Der kantonale Veterinärdienst kann weitere Unterlagen oder Angaben einfordern.
 4
 Bei Gesuchen, die dieser Anforderung nicht genügen, ist eine angemessene Nachfrist zur Verbesserung anzusetzen, unter Androhung des Nichteintretens.
-3
+1
 
 § 19
 Weiterbildung
-Ausbildende haben sich mindestens vier Tage innerhalb von vier Jahren weiterzubilden.
 1
-
+Ausbildende haben sich mindestens vier Tage innerhalb von vier Jahren weiterzubilden.
 § 20
 Befreiung von der Ausbildungspflicht
 1
@@ -314,7 +309,7 @@ Für das Halten eines mehr als drei Monate alten Hundes ist eine Hundetaxe zu
 entrichten. Für Hunde aus eigener Zucht ist diese ab dem sechsten Lebensmonat zu
 leisten.
 2
-Die Hundetaxe beträgt pro Jahr Fr. 110.–. Sie wird im Monat Mai erhoben.
+Die Hundetaxe beträgt pro Jahr Fr. 115.–. Sie wird im Monat Mai erhoben. *
 3
 Für die nach dem 31. Oktober bis zum 30. April taxpflichtig werdenden Hunde ist
 die halbe Taxe zu entrichten.
@@ -325,11 +320,16 @@ wird auf Antrag die Hälfte der Hundetaxe zurückerstattet.
 5
 Wer nach Bezahlung der Hundetaxe einen Hund ersetzt oder innerkantonal seine
 Wohnsitzgemeinde ändert, hat für das laufende Jahr keine weitere Abgabe zu entrichten.
+
+6
+
+393.411
 § 22
 Befreiung
 Von der Hundetaxe befreit sind Hundehaltende von im Einsatz stehenden
-a)
-Sanitäts-, Lawinen-, Katastrophen- und Flächensuchhunden gemäss Schweizerischem Verein für Such- und Rettungshunde (REDOG),
+a) * Katastrophen- und Flächensuchhunden gemäss Schweizerischem Verein für
+Such- und Rettungshunde (REDOG),
+abis) * Lawinenhunden der Alpinen Rettung Schweiz (ARS),
 b)
 Blindenführhunden,
 c)
@@ -339,36 +339,29 @@ Schweisshunden,
 e)
 Diensthunden, die in der Armee, beim Grenzwachtkorps oder bei der Polizei
 eingesetzt werden.
-1
-
-6
-
-393.411
 2
-
 Die Hundehaltenden gemäss Absatz 1 reichen der Gemeinde die für die Befreiung
 von der Hundetaxe erforderlichen Unterlagen ein. Im Einzelnen sind dies für
-a)
-Sanitäts-, Lawinen-, Katastrophen- und Flächensuchhunde (REDOG): Leistungsheft der SKG und Nachweis der Einsatzverpflichtung,
-b)
-Blindenführhunde: Nachweis der anerkannten Blindenführhundeschule,
-c)
-Behindertenhunde: Nachweis der Ausbildung durch den Schweizerischen
+a) * Katastrophen- und Flächensuchhunde (REDOG) und Lawinenhunde (ARS):
+Nachweis der Einsatzverpflichtung,
+b) * Blindenführhunde: Nachweis einer von der Invalidenversicherung (IV) anerkannten Blindenführhundeschule,
+c) * Behindertenhunde: Nachweis der Ausbildung durch den Schweizerischen
 Verein für die Ausbildung von Hilfshunden für motorisch Behinderte oder
-Epileptiker und Bescheinigung der Invalidenversicherung (IV) über die Erfordernis,
+Epileptiker und Bescheinigung der IV über die Erfordernis,
 d)
 Schweisshunde: Nachweis der bestandenen Prüfung und Bescheinigung des
 Obmanns der Jagdgesellschaft über den Einsatz als akkreditierter Schweisshund,
 e)
 Diensthunde: Bescheinigung der vorgesetzten Amtsstelle.
+1
 
 § 23
 Abgabe an den Kanton
+1
 Die von den Gemeinden an den Kanton zu leistende Abgabe beträgt Fr. 10.– pro
 Hund.
 2
 Die Gemeinden teilen dem kantonalen Veterinärdienst per 30. September die Anzahl taxpflichtiger Hunde mit. Gestützt darauf wird im November die Abgabe erhoben.
-1
 
 6. Übergangs- und Schlussbestimmungen
 § 24
@@ -382,17 +375,16 @@ Tierhaltung verfügt wurden.
 Wird ein Hund mit erhöhtem Gefährdungspotenzial im Zeitpunkt des Inkrafttretens
 gehalten, kann der kantonale Veterinärdienst die Fristen gemäss § 16 Abs. 2 und 3
 verlängern, wenn der Einzelfall dies gebietet.
+7
+
+393.411
 3
+
 In den ersten zwei Jahren nach Inkrafttreten dieser Verordnung beträgt
 a)
 die Hundetaxe Fr. 115.–,
 b)
 die von den Gemeinden an den Kanton zu leistende Abgabe Fr. 15.–.
-
-7
-
-393.411
-
 § 25
 Inkrafttreten
 1
@@ -407,6 +399,126 @@ Staatsschreiber
 DR. GRÜNENFELDER
 
 8
+
+393.411
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+19.02.2014
+19.02.2014
+19.02.2014
+19.02.2014
+19.02.2014
+19.02.2014
+19.02.2014
+19.02.2014
+19.02.2014
+
+Inkrafttreten
+01.05.2014
+01.05.2014
+01.05.2014
+01.05.2014
+01.05.2014
+01.05.2014
+01.05.2014
+01.05.2014
+01.05.2014
+
+Element
+§ 4 Abs. 3
+§ 11 Abs. 1, lit. d)
+§ 15 Abs. 1
+§ 21 Abs. 2
+§ 22 Abs. 1, lit. a)
+§ 22 Abs. 1, lit. abis)
+§ 22 Abs. 2, lit. a)
+§ 22 Abs. 2, lit. b)
+§ 22 Abs. 2, lit. c)
+
+Änderung
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2014/2-3
+AGS 2014/2-3
+AGS 2014/2-3
+AGS 2014/2-3
+AGS 2014/2-3
+AGS 2014/2-3
+AGS 2014/2-3
+AGS 2014/2-3
+AGS 2014/2-3
+
+9
+
+393.411
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 4 Abs. 3
+§ 11 Abs. 1, lit. d)
+§ 15 Abs. 1
+§ 21 Abs. 2
+§ 22 Abs. 1, lit. a)
+§ 22 Abs. 1, lit. abis)
+§ 22 Abs. 2, lit. a)
+§ 22 Abs. 2, lit. b)
+§ 22 Abs. 2, lit. c)
+
+10
+
+Beschluss
+19.02.2014
+19.02.2014
+19.02.2014
+19.02.2014
+19.02.2014
+19.02.2014
+19.02.2014
+19.02.2014
+19.02.2014
+
+Inkrafttreten
+01.05.2014
+01.05.2014
+01.05.2014
+01.05.2014
+01.05.2014
+01.05.2014
+01.05.2014
+01.05.2014
+01.05.2014
+
+Änderung
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2014/2-3
+AGS 2014/2-3
+AGS 2014/2-3
+AGS 2014/2-3
+AGS 2014/2-3
+AGS 2014/2-3
+AGS 2014/2-3
+AGS 2014/2-3
+AGS 2014/2-3
 
 SAR 393.411
 Anhang 1
