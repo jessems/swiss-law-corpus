@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.32.11"
 title: "Reglement über das Trinkwasser"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/27807/de"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/27809/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5957"
 format: "pdf"
 ---
@@ -55,7 +55,6 @@ a) Koordination der vorhandenen Trinkwasserinfrastrukturen
 Das Amt kann Weisungen erlassen, um eine vernünftige und rationelle
 Nutzung der vorhandenen Ressourcen und die Koordination zwischen den
 Gemeinden oder den Verteilern sicherzustellen.
-
 Art. 4
 b) Massnahmen in Notlagen
 Die Massnahmen zur Gewährleistung der Wasserversorgung in Notlagen
@@ -235,6 +234,7 @@ Behandlung, der Risikoanalyse und -beurteilung und weiteren besonderen
 Elementen. Das Amt erlässt Weisungen zu diesem Thema.
 2 Wenn es die Umstände erfordern oder dies zum Schutz der Gesundheit
 notwendig ist, kann das Amt mehr Probenahmen und Analysen anordnen.
+
 Art. 20
 
 Massnahmen bei Trinkwasserverschmutzung (Art. 24 TWG)
@@ -327,6 +327,18 @@ sich daraus ergebenden Verbesserungsvorschläge und deren
 Umsetzung.
 2 Alle im Rahmen der Selbstkontrolle getroffenen Massnahmen müssen
 schriftlich oder in einer gleichwertigen Form festgehalten werden.
+3a. KAPITEL
+Verfahrenskosten
+Art. 23a
+Die Verfahrenskosten des Amts werden in einer besonderen Verordnung
+geregelt.
+
+7
+
+Trinkwasser – R
+
+821.32.11
+
 4. KAPITEL
 Schlussbestimmungen
 Art. 24
@@ -335,20 +347,17 @@ Aufhebung bisherigen Rechts
 
 Das Ausführungsreglement vom 13. Oktober 1981 zum Gesetz vom 30.
 November 1979 über das Trinkwasser (SGF 821.32.11) wird aufgehoben.
-
-7
-
-Trinkwasser – R
-
-821.32.11
-
 Art. 25
+
 Änderung bisherigen Rechts
+
 Das Ausführungsreglement vom 28. Dezember 1981 zum Gesetz über die
 Gemeinden (SGF 140.11) wird wie folgt geändert:
 ...
 Art. 26
+
 Terminologische Anpassung
+
 Die Vollzugsorgane für die amtlichen Publikationen nehmen in
 Übereinstimmung mit Artikel 24 des Gesetzes vom 16. Oktober 2001 über
 die Veröffentlichung der Erlasse (VEG) die folgende terminologische
