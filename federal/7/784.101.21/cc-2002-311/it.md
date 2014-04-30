@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordinanza dell'Ufficio federale delle comunicazioni del 14 giugno 2002 sugli impianti di telecomunicazione"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20140101-it-pdf-a.pdf"
+version: "2014-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20140501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20140501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli impianti di telecomunicazione
 
 784.101.21
 
-del 14 giugno 2002 (Stato 1° gennaio 2014)
+del 14 giugno 2002 (Stato 1° maggio 2014)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 visto l’articolo 31 capoversi 2 e 5 della legge del 30 aprile 19971
@@ -434,8 +434,8 @@ La presente ordinanza entra in vigore il 1° luglio 2002.
 
 25
 
-Introdotto dal n. I dell’O dell’UFCOM del 28 apr. 2008 (RU 2008 1907). Abrogato dal n.
-I dell’O dell’UFCOM del 26 nov. 2012, con effetto dal 1° gen. 20132 (RU 2012 6565).
+Introdotto dal n. I dell’O dell’UFCOM del 28 apr. 2008 (RU 2008 1907). Abrogato dal
+n. I dell’O dell’UFCOM del 26 nov. 2012, con effetto dal 1° gen. 20132 (RU 2012 6565).
 
 7
 
@@ -467,10 +467,8 @@ radiotelefono nelle vie di navigazione interna.
 Prescrizioni tecniche e amministrative relative agli
 impianti di radiocomunicazione marittimi installati
 su navi marittime non sottoposte alla convenzione
-SOLAS per partecipare al sistema mondiale di
-soccorso e sicurezza in mare (SMSSM) e che non
-sottostanno alla direttiva 96/98/EG27 del Consiglio
-sull’equipaggiamento marittimo.
+SOLAS27 per partecipare al sistema mondiale di
+soccorso e sicurezza in mare (SMSSM)
 Prescrizioni tecniche e amministrative relative agli
 impianti di ricerca in valanga (ARVA) che operano
 sulla frequenza di 457 kHz.
@@ -486,12 +484,12 @@ servizi d’emergenza.
 Impianti di radiocomunicazione per le vie di
 navigazione interna/
 art. 7 cpv. 4 lett. e OIT
-Impianti di radiocomunicazione marittimi per
-navi marittime/art. 7 cpv. 4
-lett. e OIT
+Impianti di radiocomunicazione per navi
+marittime/art. 7 cpv. 4 lett. e
+OIT
 
 PTA 02
-Ed. 3
+Ed. 4
 
 PTA 03
 Ed. 2
@@ -518,10 +516,9 @@ Location Beacon (PLB)/
 art. 7 cpv. 4 lett. e OIT
 
 Nuovo testo giusta il n. I cpv. 1 dell’O dell’UFCOM del 19 mag. 2005 (RU 2005 2219).
-Aggiornato dal n. I dell’O dell’UFCOM del 21 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5139).
-GU n. L 46 del 17.2.1997. Il testo di questa direttiva è ottenibile presso l’UFCOM,
-rue de l’Avenir 44, casella postale, 2501 Bienne.
+Aggiornato dai n. I delle O dell’UFCOM del 21 nov. 2005 (RU 2005 5139) e
+dell’8 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 919).
+RS 0.747.363.33
 
 Impianti di telecomunicazione. O dell’UFCOM
 
@@ -559,7 +556,6 @@ RIR0806
 RIR0808
 RIR0809
 RIR1001
-RIR1002
 
 Prescrizioni tecniche d’interfacce: documento di base
 5
@@ -574,11 +570,11 @@ Sistemi d’emergenza aeronautica
 Emittenti di radiodiffusione terrestre
 10
 Impianti ausiliari di radiodiffusione (SAP/SAB e ENG/OB)
-13
+14
 7
 Ponti radio punto a multipunto
 Ponti radio punto a punto
-19
+20
 Telefonia digitale cellulare
 11
 Telefoni senza filo
@@ -610,8 +606,6 @@ Sistemi di navigazione satellitare (RNSS)
 1
 Sistemi d’allarme
 9
-Applicazioni ferroviarie
-8
 
 28
 
@@ -620,14 +614,15 @@ Applicazioni ferroviarie
 Edizione
 
 Nuovo testo giusta il n. II dell’O dell’UFCOM del 5 dic. 2008 (RU 2008 6471).
-Aggiornato dal n. II dell’O dell’UFCOM del 17 ago. 2009 (RU 2009 4229), dai n. I delle
-O dell’UFCOM del 30 nov. 2009 (RU 2009 6543), del 15 mar. 2010 (RU 2010 959), del
-16 ago. 2010 (RU 2010 3549), del 1° nov. 2010 (RU 2010 5067), dal n. II dell’O dell’
-UFCOM del 7 apr. 2011 (RU 2011 1391), del 5 set. 2011 (RU 2011 4339), dai n. I delle
-O dell’UFCOM del 14 nov. 2011 (RU 2011 5265), del 12 apr. 2012 (RU 2012 1921), del
-13 ago. 2012 (RU 2012 4337), dal n. II dell’O dell’UFCOM del 26 nov. 2012
-(RU 2012 6565), dai n. I delle O dell’UFCOM del 12 ago. 2013 (RU 2013 2649) e del 25
-nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4129).
+Aggiornato dal n. II dell’O dell’UFCOM del 17 ago. 2009 (RU 2009 4229), dai n. I
+delle O dell’UFCOM del 30 nov. 2009 (RU 2009 6543), del 15 mar. 2010 (RU 2010
+959), del 16 ago. 2010 (RU 2010 3549), del 1° nov. 2010 (RU 2010 5067), dal n. II
+dell’O dell’UFCOM del 7 apr. 2011 (RU 2011 1391), del 5 set. 2011 (RU 2011 4339),
+dai n. I delle O dell’UFCOM del 14 nov. 2011 (RU 2011 5265), del 12 apr. 2012 (RU
+2012 1921), del 13 ago. 2012 (RU 2012 4337), dal n. II dell’O dell’UFCOM del 26 nov.
+2012 (RU 2012 6565), dai n. I delle O dell’UFCOM del 12 ago. 2013 (RU 2013 2649),
+del 25 nov. 2013 (RU 2013 4129) e dell’8 apr. 2014, in vigore dal 1° mag. 2014 (RU
+2014 919).
 Le prescrizioni relative alle interfacce sono ottenibili presso l’Ufficio federale delle
 comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne oppure sul sito Internet
 www.ufcom.ch > L’UFCOM > Basi legali > Prassi d’esecuzione > Apparecchi e
@@ -645,6 +640,7 @@ Titolo del documento
 
 Edizione
 
+RIR1002
 RIR1003
 RIR1004
 RIR1005
@@ -662,6 +658,7 @@ RIR1101
 RIR1102
 RIR1108
 
+Applicazioni ferroviarie
 Ricerca, seguito ed acquisizione di dati
 Radiodeterminazione
 Applicazioni induttive
@@ -671,7 +668,7 @@ Applicazioni non specifiche a corta portata
 Microfoni senzo filo
 Sistemi di trasmissione dati a banda larga
 Identificazione per frequenze radio (RFID)
-Telematica dei trasporti e del traffico stradali (RTTT)
+Telematica dei trasporti e del traffico
 Applicazioni audio senza filo
 Telecomando, trasmissione di dati e telemetria a potenza elevata
 Applicazioni a banda ultra larga (UWB)
@@ -680,21 +677,22 @@ Impianti di radiocomunicazione CB
 Radiolocalizzazione (civile)
 
 8
+9
 11
 9
 10
 6
-12
+13
 17
 11
 7
-6
+7
 11
 9
 7
 8
-5
-3
+6
+4
 
 10
 
