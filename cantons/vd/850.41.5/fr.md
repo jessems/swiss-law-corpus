@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.41.5"
 title: "RÈGLEMENT sur le Fonds pour la protection de la jeunesse et en faveur de l'enfance malheureuse et abandonnée"
 lang: "fr"
-version: "2012-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/95d97a92-bd03-4d52-b62a-bbed210169a5/html"
+version: "2014-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/562fffa3-6cb6-464a-9c2b-3c139e111091/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22225"
 format: "portal-html"
 ---
@@ -70,7 +70,7 @@ arrête
 
 <sup>2</sup> Il décide si ce montant sera versé en une fois ou réparti en plusieurs versements successifs.
 
-<sup>3</sup> Le montant de l'allocation s'élève au minimum à CHF 10'000.- et au maximum à CHF 37'500.-.
+<sup>3</sup> Le montant de l'allocation est fixé à CHF 12'000.-.
 
 ###### Art. 7 Chancellerie d'Etat
 
@@ -78,15 +78,7 @@ arrête
 
 <sup>2</sup> La Chancellerie d'Etat transmet le dossier complet à la Commission de préavis.
 
-###### Art. 8 Commission de préavis[^7]
-
-<sup>1</sup> Une commission, formée de trois personnes nommées par le Conseil d'Etat et agissant de manière indépendante, est chargée de rendre son préavis sur les demandes déposées.
-
-<sup>2</sup> La Commission désigne son président ou sa présidente et règle son organisation interne.
-
-<sup>3</sup> Pour préparer son préavis, la Commission examine le dossier remis et procède, si elle l'estime nécessaire, à l'audition du requérant.
-
-<sup>4</sup> Les membres de la Commission sont indemnisés selon les règles de l'arrêté du 19 octobre 1977 sur les commissions. Les coûts y relatifs sont imputés au montant mentionné à l'article 5.
+###### Art. 8 …[^7]
 
 ###### Art. 9 Exécution des décisions
 
