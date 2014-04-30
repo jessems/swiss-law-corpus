@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/27"
 title: "Legge sull'energia del 26 giugno 1998 (LEne)"
 short: "LEne"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/27/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-27-20140101-it-pdf-a.pdf"
+version: "2014-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/27/20140501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-27-20140501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge sull’energia
 730.0
 
 (LEne)
-del 26 giugno 1998 (Stato 1° gennaio 2014)
+del 26 giugno 1998 (Stato 1° maggio 2014)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 24septies e 24octies della Costituzione federale1;
@@ -77,7 +77,7 @@ in vigore dal 1° gen. 2009 (RU 2007 3425 7827, 2008 45 775; FF 2005 1447).
 
 730.0
 
-Energia
+Energia in generale
 
 Art. 2
 
@@ -157,7 +157,7 @@ RS 946.51
 
 730.0
 
-Legge
+Energia. L
 
 energetici ed energia sino al consumatore finale, compresi l’importazione, l’esportazione e il transito.
 2 L’approvvigionamento energetico è compito dell’economia energetica. La Confe-
@@ -225,7 +225,7 @@ in vigore dal 1° gen. 2009 (RU 2007 3425 7827, 2008 45 775; FF 2005 1447).
 
 730.0
 
-Energia
+Energia in generale
 
 possano approntare capacità di produzione possibilmente in Svizzera. Essi assicurano
 che:
@@ -290,9 +290,9 @@ Introdotto dal n. 2 dell’all. alla L del 23 mar. 2007 sull’approvvigionament
 in vigore dal 1° gen. 2009 ad eccezione dei cpv. 2 e 3 in vigore dal 1° mag. 2008
 (RU 2007 3425 7827, 2008 45 775; FF 2005 1447).
 
-730.0
+Energia. L
 
-Legge
+730.0
 
 abbiano un’ubicazione appropriata.13 Sono considerati nuovi gli impianti messi in
 esercizio, ampliati considerevolmente o rinnovati dopo il 1° gennaio 2006.
@@ -373,7 +373,7 @@ FF 2013 1467 1655).
 
 730.0
 
-Energia
+Energia in generale
 
 Art. 7abis 15
 
@@ -451,7 +451,7 @@ in vigore dal 1° gen. 2009 (RU 2007 3425 7827, 2008 45 775; FF 2005 1447).
 
 730.0
 
-Legge
+Energia. L
 
 aggiuntive di elettricità generata a partire da energie rinnovabili ai propri clienti e
 sulla negoziazione del plusvalore ecologico di tale elettricità.
@@ -526,7 +526,7 @@ Nuovo testo giusta il n. I della LF del 23 dic. 2011, in vigore dal 1° lug. 201
 730.0
 b.
 
-Energia
+Energia in generale
 
 introdurre strumenti economici.
 
@@ -568,17 +568,23 @@ le convenzioni sugli obiettivi concluse con i grandi consumatori;
 d.
 
 il conteggio individuale delle spese di riscaldamento e di acqua calda nelle
-nuove costruzioni e in caso di rinnovamenti essenziali negli edifici esistenti.20
+nuove costruzioni e in caso di rinnovamenti essenziali negli edifici esistenti;20
 
+e.21 la produzione di energie rinnovabili e l’efficienza energetica: negli edifici
+riscaldati che soddisfano almeno lo standard Minergie o MoPEC 22 o uno
+standard edilizio equivalente, un superamento di 20 cm al massimo per
+l’isolamento termico o un impianto per un migliore impiego delle energie
+rinnovabili indigene non è considerato nel calcolo in particolare dell’altezza
+dell’edificio, della distanza tra edifici, della distanza dai confini, della
+distanza dalle acque, della distanza dalle strade o della distanza dal parcheggio e nell’ambito degli allineamenti.
 4 I Cantoni emanano prescrizioni uniformi sull’indicazione del consumo energetico
 
 degli edifici (certificato energetico degli edifici). Possono dichiarare obbligatorio tale
-certificato per il loro territorio cantonale; se prevedono tale obbligo, ne definiscono il
-campo d’applicazione.21
 
 19
 20
 21
+22
 
 8
 
@@ -586,12 +592,16 @@ Nuovo testo giusta il n. 2 dell’all. alla L del 23 mar. 2007 sull’approvvigi
 elettrico, in vigore dal 1° gen. 2009 (RU 2007 3425 7827, 2008 45 775; FF 2005 1447).
 Nuovo testo giusta il n. 2 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento
 elettrico, in vigore dal 1° gen. 2009 (RU 2007 3425 7827, 2008 45 775; FF 2005 1447).
-Introdotto dal n. I della L del 18 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 5065;
-FF 2009 4623).
+Introdotta dal n. II della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899;
+FF 2010 931).
+Modello di prescrizioni energetiche dei Cantoni.
 
 730.0
 
-Legge
+Energia. L
+
+certificato per il loro territorio cantonale; se prevedono tale obbligo, ne definiscono il
+campo d’applicazione.23
 
 Capitolo 4: Promozione
 Sezione 1: Provvedimenti
@@ -644,8 +654,17 @@ Impiego dell’energia e recupero del calore residuo
 
 La Confederazione può sostenere provvedimenti per:
 a.
+23
 
 l’impiego parsimonioso e razionale dell’energia;
+Introdotto dal n. I della L del 18 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 5065;
+FF 2009 4623).
+
+9
+
+730.0
+
+Energia in generale
 
 b.
 
@@ -656,12 +675,6 @@ c.
 il recupero del calore residuo, in particolare di quello delle centrali, degli
 impianti di incenerimento dei rifiuti, di depurazione delle acque, del settore
 dei servizi e dell’industria.
-
-9
-
-730.0
-
-Energia
 
 Sezione 2: Aiuti finanziari
 Art. 14
@@ -682,16 +695,16 @@ secondo i profitti conseguiti.
 3 Per gli aiuti finanziari di cui agli articoli 12 capoverso 2 e 13 sono considerati costi
 
 computabili i maggiori costi non ammortizzabili rispetto ai costi delle tecniche
-convenzionali e, per i risanamenti energetici degli edifici, gli investimenti supplementari rispetto ai costi delle tecniche convenzionali.22 Per gli altri aiuti finanziari
+convenzionali e, per i risanamenti energetici degli edifici, gli investimenti supplementari rispetto ai costi delle tecniche convenzionali.24 Per gli altri aiuti finanziari
 sono computabili le spese effettive assolutamente necessarie all’adempimento del
 compito.
 4 Eccezionalmente, gli aiuti finanziari di cui al capoverso 2 possono essere aumentati
 al 60 per cento dei costi computabili. L’eccezione è determinata dalla qualità del
 progetto, dall’interesse particolare della Confederazione e dalla situazione finanziaria
 del beneficiario dell’aiuto.
-5 ...23
+5 ...25
 
-Art. 14a24
+Art. 14a26
 
 Contributi globali per i programmi di cui agli articoli 10 e 11
 
@@ -701,6 +714,12 @@ grammi di cui agli articoli 10 e 11, in particolare per i programmi nel settore
 dell’impiego parsimonioso e razionale dell’energia.
 2 Il Consiglio federale stabilisce in particolare:
 
+24
+25
+26
+
+10
+
 a.
 
 quali provvedimenti possono essere sostenuti;
@@ -709,34 +728,25 @@ b.
 
 le condizioni e i criteri per il versamento dei contributi globali.
 
-Art. 15
-
-Contributi globali per i programmi di cui all’articolo 1325
-
-1 Per influire sull’impiego dell’energia e promuovere il recupero del calore residuo
-
-(art. 13), la Confederazione può versare contributi globali annui ai Cantoni. Sostiene
-singoli progetti in questo settore solo in casi eccezionali.
-22
-23
-24
-25
-
-10
-
 Nuovo testo giusta il n. I della L del 18 giu. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5065; FF 2009 4623).
 Abrogato dal n. I della L del 18 giu. 2010, con effetto dal 1° gen. 2011 (RU 2010 5065;
 FF 2009 4623).
 Introdotto dal n. I della L del 18 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 5065;
 FF 2009 4623).
-Nuovo testo giusta il n. I della L del 18 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5065; FF 2009 4623).
 
 730.0
 
-Legge
+Energia. L
 
+Art. 15
+
+Contributi globali per i programmi di cui all’articolo 1327
+
+1 Per influire sull’impiego dell’energia e promuovere il recupero del calore residuo
+
+(art. 13), la Confederazione può versare contributi globali annui ai Cantoni. Sostiene
+singoli progetti in questo settore solo in casi eccezionali.
 2 I contributi globali sono versati ai Cantoni che attuano propri programmi promo-
 
 zionali a sostegno di provvedimenti per l’impiego parsimonioso e razionale
@@ -755,7 +765,7 @@ finanziari messi loro a disposizione.
 Confederazione. Invece del rimborso, l’Ufficio federale può autorizzarne il riporto sul
 programma da realizzare nell’anno successivo.
 
-Art. 15a26
+Art. 15a28
 
 Garanzie contro i rischi
 
@@ -767,45 +777,42 @@ lo sfruttamento della geotermia.
 2 Il Consiglio disciplina i dettagli. Può segnatamente imporre esigenze minime agli
 
 impianti per lo sfruttamento della geotermia secondo il capoverso 1.
-Art. 15abis 27 Indennizzo del concessionario
+Art. 15abis 29 Indennizzo del concessionario
 1 D’intesa con l’Ufficio federale dell’ambiente e il Cantone interessato e sentito il
 
-concessionario, la società nazionale di rete rimborsa a quest’ultimo i costi dei provvedimenti di cui all’articolo 83a della legge federale del 24 gennaio 199128 sulla
-protezione delle acque o all’articolo 10 della legge federale del 21 giugno 199129 sulla
+concessionario, la società nazionale di rete rimborsa a quest’ultimo i costi dei provvedimenti di cui all’articolo 83a della legge federale del 24 gennaio 199130 sulla
+protezione delle acque o all’articolo 10 della legge federale del 21 giugno 199131 sulla
 pesca.
 2 Il Consiglio federale disciplina i dettagli.
 
-Art. 15b30
-
-Supplementi sui costi di trasporto delle reti ad alta tensione
-
-1 La società nazionale di rete riscuote un supplemento sui costi di trasporto delle reti
-
-ad alta tensione per finanziare:31
-26
 27
 28
 29
 30
 31
 
+Nuovo testo giusta il n. I della L del 18 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5065; FF 2009 4623).
 Introdotto dal n. 2 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento elettrico,
 in vigore dal 1° gen. 2009 (RU 2007 3425 7827, 2008 45 775; FF 2005 1447).
 Introdotto dal n. II 2 della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal 1° gen. 2011
 (RU 2010 4285; FF 2008 7033 7069).
 RS 814.20
 RS 923.0
-Introdotto dal n. 2 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento elettrico,
-in vigore dal 1° gen. 2009 (RU 2007 3425 7827, 2008 45 775; FF 2005 1447).
-Nuovo testo giusta il n. II 2 della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal
-1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069).
 
 11
 
 730.0
 
-Energia
+Energia in generale
 
+Art. 15b32
+
+Supplementi sui costi di trasporto delle reti ad alta tensione
+
+1 La società nazionale di rete riscuote un supplemento sui costi di trasporto delle reti
+
+ad alta tensione per finanziare:33
 a.
 
 i costi, non coperti dai prezzi di mercato, dei gestori di rete per il ritiro di
@@ -815,27 +822,30 @@ b.
 
 i costi dei bandi di gara di cui all’articolo 7a capoverso 3;
 
-bbis.32 i costi della rimunerazione unica di cui all’articolo 7abis;
+bbis.34 i costi della rimunerazione unica di cui all’articolo 7abis;
 c.
 
 le perdite da fideiussione secondo l’articolo 15a capoverso 1;
 
-d.33 l’indennizzo del concessionario secondo l’articolo 15abis.
+d.35
+
+l’indennizzo del concessionario secondo l’articolo 15abis.
+
 2 La società di rete può traslare il supplemento sui gestori delle reti subalterne. Questi
 
 possono a loro volta traslarlo sui consumatori finali.
-3 ...34
+3 ...36
 4 La somma dei supplementi non può superare 1,5 centesimi per kWh sul consumo
 
 finale per anno; al massimo 0,1 centesimi di tale somma sono riservati all’indennizzo
-del concessionario secondo l’articolo 15abis.35 La somma delle fideiussioni in corso e
+del concessionario secondo l’articolo 15abis.37 La somma delle fideiussioni in corso e
 delle perdite da fideiussione traslate sui costi di trasporto delle reti ad alta tensione
 non può superare i 150 milioni di franchi. Il Consiglio federale fissa il supplemento in
-modo graduale tenendo conto dell’economicità e del potenziale delle tecnologie.36
+modo graduale tenendo conto dell’economicità e del potenziale delle tecnologie.38
 5 Con i supplementi la società di rete può istituire un fondo alimentato in funzione dei
 
 bisogni.
-Art. 15bbis 37
+Art. 15bbis 39
 
 Rimborso dei supplementi sui costi di trasporto delle reti ad alta
 tensione
@@ -847,23 +857,21 @@ finali i cui costi dell’elettricità ammontano almeno al 5 per cento ma non su
 10 per cento del plusvalore lordo ottengono il rimborso parziale dei supplementi
 pagati; l’importo è fissato proporzionalmente al rapporto fra i costi per l’elettricità e il
 plusvalore lordo.
-2 I supplementi sono rimborsati soltanto se:
-
-a.
-
 32
 33
 34
 35
 36
 37
+38
+39
 
 12
 
-in una convenzione sugli obiettivi, il consumatore finale interessato si è
-impegnato a:
-1. aumentare l’efficienza energetica,
-
+Introdotto dal n. 2 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento elettrico,
+in vigore dal 1° gen. 2009 (RU 2007 3425 7827, 2008 45 775; FF 2005 1447).
+Nuovo testo giusta il n. II 2 della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal
+1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069).
 Introdotta dal n. I della L del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 4505;
 FF 2013 1467 1655).
 Introdotta dal n. II 2 della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal 1° gen. 2011
@@ -879,14 +887,18 @@ FF 2013 1467 1655).
 
 730.0
 
-Legge
+Energia. L
 
-2.
-3.
+2 I supplementi sono rimborsati soltanto se:
 
-investire almeno il 20 per cento dell’importo rimborsato in misure di
+a.
+
+in una convenzione sugli obiettivi, il consumatore finale interessato si è
+impegnato a:
+1. aumentare l’efficienza energetica,
+2. investire almeno il 20 per cento dell’importo rimborsato in misure di
 efficienza energetica,
-presentare regolarmente un rapporto alla Confederazione;
+3. presentare regolarmente un rapporto alla Confederazione;
 
 b.
 
@@ -922,7 +934,7 @@ all’elaborazione della convenzione, la periodicità del rimborso e la sua esec
 delegare a organizzazioni private compiti in relazione all’esecuzione della presente
 disposizione. Disciplina gli emolumenti che queste organizzazioni riscuotono.
 
-Art. 15bter 38
+Art. 15bter 40
 
 Casi di rigore
 
@@ -930,26 +942,21 @@ Nei casi di rigore, il Consiglio federale può prevedere il rimborso parziale de
 supplemento pagato anche per altri consumatori finali che, a causa del supplemento,
 risultassero considerevolmente pregiudicati nella loro competitività.
 
-Capitolo 4a:39 Convenzioni internazionali
-Art. 15c
-Fatto salvo l’articolo 7a capoverso 2 della legge federale del 21 marzo 1997 40
-sull’organizzazione del Governo e dell’Amministrazione, il Consiglio federale può
-38
-39
 40
 
 Introdotto dal n. I della L del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 4505;
 FF 2013 1467 1655).
-Introdotto dal n. 2 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento elettrico,
-in vigore dal 1° gen. 2009 (RU 2007 3425 7827, 2008 45 775; FF 2005 1447).
-RS 172.010
 
 13
 
 730.0
 
-Energia
+Energia in generale
 
+Capitolo 4a:41 Convenzioni internazionali
+Art. 15c
+Fatto salvo l’articolo 7a capoverso 2 della legge federale del 21 marzo 1997 42
+sull’organizzazione del Governo e dell’Amministrazione, il Consiglio federale può
 concludere convenzioni internazionali che rientrano nel campo d’applicazione della
 presente legge.
 
@@ -980,11 +987,16 @@ b.
 
 convenire procedure di omologazione energetica (art. 8 cpv. 1 lett. b);
 
-c.41
+c.43 convenire valori mirati di consumo per ridurre il consumo energetico specifico di impianti, veicoli e apparecchi prodotti in serie (art. 8 cpv. 2 lett. a);
+d.44 attuare strumenti economici (art. 8 cpv. 2 lett. b);
 
-convenire valori mirati di consumo per ridurre il consumo energetico specifico di impianti, veicoli e apparecchi prodotti in serie (art. 8 cpv. 2 lett. a);
+41
+42
+43
+44
 
-d.42 attuare strumenti economici (art. 8 cpv. 2 lett. b);
+14
+
 e.
 
 convenire e realizzare programmi per promuovere l’impiego parsimonioso e
@@ -996,6 +1008,18 @@ fungere da intermediario, segnatamente mediante l’informazione, la consulenza 
 impianti destinati alla produzione poco inquinante e all’impiego parsimonioso
 e razionale dell’energia;
 
+Introdotto dal n. 2 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento elettrico,
+in vigore dal 1° gen. 2009 (RU 2007 3425 7827, 2008 45 775; FF 2005 1447).
+RS 172.010
+Nuovo testo giusta il n. I della LF del 23 dic. 2011, in vigore dal 1° lug. 2012
+(RU 2012 3231; FF 2011 2215).
+Nuovo testo giusta il n. I della LF del 23 dic. 2011, in vigore dal 1° lug. 2012
+(RU 2012 3231; FF 2011 2215).
+
+730.0
+
+Energia. L
+
 g.
 
 convenire obiettivi di sviluppo del consumo energetico dei grandi consumatori.
@@ -1006,21 +1030,6 @@ la conclusione di convenzioni indicando obiettivi e termini.
 3 Le organizzazioni collaborano nell’adempimento dei loro compiti con le autorità
 
 federali e cantonali competenti come pure con le altre organizzazioni interessate.
-
-41
-42
-
-14
-
-Nuovo testo giusta il n. I della LF del 23 dic. 2011, in vigore dal 1° lug. 2012
-(RU 2012 3231; FF 2011 2215).
-Nuovo testo giusta il n. I della LF del 23 dic. 2011, in vigore dal 1° lug. 2012
-(RU 2012 3231; FF 2011 2215).
-
-730.0
-
-Legge
-
 Art. 18
 
 Mandati di prestazione e vigilanza degli enti pubblici
@@ -1052,7 +1061,7 @@ Esecuzione da parte dei Cantoni
 
 1 I Cantoni eseguono i provvedimenti di cui agli articoli 6 e 9; a tal fine sono sostenuti
 
-dalla Confederazione. 43 Se una legge federale attribuisce a un’autorità federale
+dalla Confederazione. 45 Se una legge federale attribuisce a un’autorità federale
 l’esecuzione in un ambito specifico, questa autorità esegue anche le corrispondenti
 disposizioni della presente legge.
 2 I Cantoni informano regolarmente il Dipartimento sui loro provvedimenti d’ese-
@@ -1071,8 +1080,22 @@ sente legge hanno contribuito a raggiungere gli obiettivi menzionati nell’arti
 sente legge e riferisce all’Assemblea federale sui risultati e sul raggiungimento degli
 obiettivi menzionati nell’articolo 1. Se si prospetta che gli obiettivi non possono
 essere conseguiti, esso propone contemporaneamente i provvedimenti supplementari
-necessari.44
+necessari.46
+
+45
+46
+
+Nuovo testo giusta il n. 2 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento
+elettrico, in vigore dal 1° gen. 2009 (RU 2007 3425 7827, 2008 45 775; FF 2005 1447).
+Nuovo testo giusta il n. 2 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento
+elettrico, in vigore dal 1° gen. 2009 (RU 2007 3425 7827, 2008 45 775; FF 2005 1447).
+
+15
+
+730.0
 Art. 21
+
+Energia in generale
 
 Obbligo di informare
 
@@ -1084,20 +1107,7 @@ la verifica della loro efficacia.
 2 Gli interessati forniscono i documenti necessari alle autorità e garantiscono loro
 l’accesso agli impianti durante il normale orario di lavoro.
 
-43
-44
-
-Nuovo testo giusta il n. 2 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento
-elettrico, in vigore dal 1° gen. 2009 (RU 2007 3425 7827, 2008 45 775; FF 2005 1447).
-Nuovo testo giusta il n. 2 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento
-elettrico, in vigore dal 1° gen. 2009 (RU 2007 3425 7827, 2008 45 775; FF 2005 1447).
-
-15
-
-730.0
 Art. 22
-
-Energia
 
 Trattamento di dati personali
 
@@ -1125,7 +1135,7 @@ Tasse
 1 Le decisioni, i controlli e i servizi speciali della Confederazione, compresi quelli in
 
 relazione al rimborso dei supplementi secondo gli articoli 15bbis e 15bter, soggiacciono
-a una tassa.45 Il Consiglio federale ne determina l’ammontare.
+a una tassa.47 Il Consiglio federale ne determina l’ammontare.
 2 Le attività d’informazione e di consulenza dell’Ufficio federale giusta l’articolo 10
 
 capoverso 1 sono esenti da tasse.
@@ -1137,23 +1147,13 @@ Protezione giuridica
 
 1 La procedura di ricorso e la protezione giuridica sono rette dalle disposizioni gene-
 
-rali sull’amministrazione della giustizia federale.46
+rali sull’amministrazione della giustizia federale.48
 1bis Le controversie concernenti le condizioni di raccordo per gli impianti di generazione dell’energia e i supplementi sui costi di trasmissione (art. 7, 7a, 15b e 28a) sono
-giudicate dalla Commissione dell’energia elettrica.47
-2 Le controversie in materia di conteggio delle spese di riscaldamento e di acqua calda
+giudicate dalla Commissione dell’energia elettrica.49
 
-(art. 9 cpv. 3) sottostanno alla giurisdizione civile. In caso di rapporti di locazione, si
-applica la relativa procedura di impugnazione.
-Art. 26
-
-Ricorso delle autorità
-
-L’Ufficio federale è legittimato ad avvalersi dei rimedi giuridici previsti dal diritto
-federale contro le decisioni delle autorità cantonali prese in virtù della presente legge e
-delle sue disposizioni d’applicazione.
-45
-46
 47
+48
+49
 
 16
 
@@ -1166,8 +1166,19 @@ in vigore dal 1° gen. 2009 (RU 2007 3425 7827, 2008 45 775; FF 2005 1447).
 
 730.0
 
-Legge
+Energia. L
 
+2 Le controversie in materia di conteggio delle spese di riscaldamento e di acqua calda
+
+(art. 9 cpv. 3) sottostanno alla giurisdizione civile. In caso di rapporti di locazione, si
+applica la relativa procedura di impugnazione.
+Art. 26
+
+Ricorso delle autorità
+
+L’Ufficio federale è legittimato ad avvalersi dei rimedi giuridici previsti dal diritto
+federale contro le decisioni delle autorità cantonali prese in virtù della presente legge e
+delle sue disposizioni d’applicazione.
 Art. 27
 
 Espropriazione
@@ -1178,7 +1189,7 @@ della geotermia o degli idrocarburi o al recupero del calore residuo, i Cantoni 
 procedere a espropriazioni o delegare questo diritto a terzi.
 2 Nelle loro disposizioni, i Cantoni possono dichiarare applicabile la legge federale
 
-del 20 giugno 193048 sull’espropriazione. Essi prevedono che:
+del 20 giugno 193050 sull’espropriazione. Essi prevedono che:
 a.
 
 il Governo cantonale decide in merito a opposizioni rimaste controverse;
@@ -1192,7 +1203,7 @@ dall’espropriazione.
 
 Cantoni è applicabile la legislazione federale in materia di espropriazione.
 
-Capitolo 7:49 Disposizione penale
+Capitolo 7:51 Disposizione penale
 Art. 28
 1 Chiunque, intenzionalmente:
 
@@ -1200,8 +1211,16 @@ a.
 
 viola le prescrizioni su impianti, veicoli e apparecchi prodotti in serie (art. 8);
 
-abis. 50 viola le prescrizioni concernenti la caratterizzazione dell’elettricità
+abis. 52
+
+viola le prescrizioni concernenti la caratterizzazione dell’elettricità
 (art. 5bis);
+
+50
+51
+
+52
+
 b.
 
 rifiuta di fornire le informazioni richieste dall’autorità competente o fornisce a
@@ -1212,42 +1231,35 @@ c.
 contravviene a una disposizione d’applicazione la cui violazione è stata
 dichiarata punibile oppure contravviene a una decisione che gli è stata notificata con la comminatoria del presente articolo,
 
-è punito con la detenzione o con la multa sino a 40 000 franchi.
-2 L’infrazione colposa è punita con una multa sino a 10 000 franchi.
-3 Le infrazioni contro la presente legge sono perseguite e giudicate conformemente
-
-alla legge federale del 22 marzo 197451 sul diritto penale amministrativo. L’autorità
-competente è l’Ufficio federale.
-
-48
-49
-
-50
-51
-
 RS 711
 A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la
 chiave di conversione dell’art. 333 cpv. 2–6 del Codice penale (RS 311.0), nel testo della
 LF del 13. dic. 2002 (RU 2006 3459; FF 1999 1669).
 Introdotta dal n. II 6 dell’all. alla L del 21 mar. 2003 sull’energia nucleare, in vigore dal
 1° gen. 2005 (RU 2004 4719; FF 2001 2349).
-RS 313.0
 
 17
 
 730.0
 
-Energia
+Energia in generale
+
+è punito con la detenzione o con la multa sino a 40 000 franchi.
+2 L’infrazione colposa è punita con una multa sino a 10 000 franchi.
+3 Le infrazioni contro la presente legge sono perseguite e giudicate conformemente
+
+alla legge federale del 22 marzo 197453 sul diritto penale amministrativo. L’autorità
+competente è l’Ufficio federale.
 
 Capitolo 8: Disposizioni finali
-Art. 28a52
+Art. 28a54
 
 Disposizioni transitorie della modifica del 23 marzo 2007
 
 1 Per quanto concerne i contratti vigenti tra gestori di rete e produttori indipendenti per
 
 il ritiro di elettricità proveniente da impianti che sfruttano energie rinnovabili, le
-condizioni di raccordo di cui all’articolo 7 nella versione del 26 giugno 199853 si
+condizioni di raccordo di cui all’articolo 7 nella versione del 26 giugno 199855 si
 applicano alle centrali idroelettriche sino al 31 dicembre 2035 e a tutti gli altri
 impianti sino al 31 dicembre 2025.
 2 Per quanto concerne i contratti secondo il capoverso 1 che regolano il ritiro di elet-
@@ -1255,31 +1267,26 @@ impianti sino al 31 dicembre 2025.
 tricità proveniente da centrali idroelettriche, la Commissione dell’energia elettrica
 può, nel singolo caso, ridurre adeguatamente la rimunerazione se tra il prezzo di
 ripresa e i costi di produzione vi è una sproporzione evidente.
-Art. 28b54
+Art. 28b56
 
 Disposizioni transitorie della modifica del 18 giugno 2010
 
 1 Fino alla fine del 2012, la somma dei supplementi secondo l’articolo 15b capoverso
 
-4 ammonta al massimo a 0,7 centesimi per kWh.55
+4 ammonta al massimo a 0,7 centesimi per kWh.57
 2 Il Consiglio federale sottopone all’Assemblea federale entro il 30 giugno 2012 un
 
 rapporto sul potenziale raggiunto e futuro dei singoli settori della produzione di
 elettricità da energie rinnovabili.
-Art. 28c56
+Art. 28c58
 
 Coordinamento con la modifica dell’11 dicembre 2009
 della legge federale del 24 gennaio 1991 sulla protezione delle acque
 (cifra II n. 2)
 
 Indipendentemente dal fatto che entri prima in vigore la modifica dell’11 dicembre
-200957 della legge federale del 24 gennaio 199158 sulla protezione delle acque (cifra
+200959 della legge federale del 24 gennaio 199160 sulla protezione delle acque (cifra
 II n. 2) o la presente modifica, alla seconda di queste entrate in vigore o in caso di
-entrata in vigore simultanea delle due leggi gli articoli qui appresso avranno il
-seguente tenore:
-...59
-
-52
 53
 54
 55
@@ -1287,9 +1294,11 @@ seguente tenore:
 57
 58
 59
+60
 
 18
 
+RS 313.0
 Introdotto dal n. 2 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento elettrico,
 in vigore dal 1° gen. 2009 (RU 2007 3425 7827, 2008 45 775; FF 2005 1447).
 RU 1999 197
@@ -1300,13 +1309,15 @@ Introdotto dal n. I 2 della LF del 18 giu. 2010, in vigore dal 1° gen. 2011 (RU
 FF 2009 969 995, 2010 305).
 RU 2010 4285
 RS 814.20
-La mod. può essere consultata alla RU 2010 5061 n. I 2.
 
 730.0
 
-Legge
+Energia. L
 
-Art. 28d60
+entrata in vigore simultanea delle due leggi gli articoli qui appresso avranno il
+seguente tenore:
+...61
+Art. 28d62
 
 Disposizioni transitorie della modifica del 21 giugno 2013
 
@@ -1331,7 +1342,7 @@ Art. 29
 
 Diritto previgente: abrogazione
 
-Il decreto federale del 14 dicembre 199061 sull’impiego parsimonioso e razionale
+Il decreto federale del 14 dicembre 199063 sull’impiego parsimonioso e razionale
 dell’energia è abrogato.
 Art. 30
 
@@ -1340,13 +1351,15 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:62 1° gennaio 1999
+Data dell’entrata in vigore:64 1° gennaio 1999
 L’art. 15 entra in vigore il 1° gennaio 2000.
 
-60
 61
 62
+63
+64
 
+La mod. può essere consultata alla RU 2010 5061 n. I 2.
 Introdotto dal n. I della L del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 4505;
 FF 2013 1467 1655).
 [RU 1991 1018]
@@ -1358,4 +1371,4 @@ DCF del 7 dic. 1998
 
 20
 
-Energia
+Energia in generale
