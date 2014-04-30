@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordonnance de l'Office fédéral de la communication du 14 juin 2002 sur les installations de télécommunication"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20140101-fr-pdf-a.pdf"
+version: "2014-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20140501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20140501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les installations de télécommunication
 
 784.101.21
 
-du 14 juin 2002 (Etat le 1er janvier 2014)
+du 14 juin 2002 (Etat le 1er mai 2014)
 
 L’Office fédéral de la communication (OFCOM),
 vu l’art. 31, al. 2 et 5, de la loi du 30 avril 1997 sur les télécommunications (LTC)1,
@@ -464,12 +464,10 @@ Ed. 2
 
 Prescriptions techniques et administratives concernant les équipements de radiocommunication soumis
 à l’arrangement régional relatif au service radiotéléphonique sur les voies de navigation intérieure.
-Prescriptions techniques et administratives concernant les équipements de radiocommunication marins
-mis à bord des navires non soumis à la SOLAS en
-vue de participer au système mondial de détresse et
-de sécurité en mer (SMDSM) et non visés par la
-directive 96/98/CE27 du Conseil relative aux
-équipements marins.
+Prescriptions techniques et administratives concernant les équipements hertziens marins utilisés à bord
+des navires non soumis à la convention SOLAS27,
+en vue de participer au système mondial de détresse
+et de sécurité en mer (SMDSM)
 Prescriptions techniques et administratives concernant les balises d’avalanche avec une fréquence de
 travail de 457 kHz.
 Prescriptions techniques et administratives concernant les équipements hertziens destinés à équiper des
@@ -487,7 +485,7 @@ navigation en haute-mer/
 art. 7, al. 4, let. e, OIT
 
 PTA 02
-Ed. 3
+Ed. 4
 
 PTA 03
 Ed. 2
@@ -512,10 +510,9 @@ Location Beacon (PLB)/
 art. 7, al. 4, let. e, OIT
 
 Nouvelle teneur selon le ch. I al. 1 de l’O de l’OFCOM du 19 mai 2005 (RO 2005 2219).
-Mise à jour selon le ch. I de l’O de l’OFCOM du 21 nov. 2005, en vigueur depuis le
-1er janv. 2006 (RO 2005 5139).
-JO no L46 du 17.2.1997. Le texte de cette directive peut être obtenu auprès de l’Office
-fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne.
+Mise à jour selon le ch. I des O de l’OFCOM du 21 nov. 2005 (RO 2005 5139) et du
+8 avril 2014, en vigueur depuis le 1er mai 2014 (RO 2014 919).
+RS 0.747.363.33
 
 Installations de télécommunication. O de l’OFCOM
 
@@ -555,7 +552,6 @@ RIR0806
 RIR0808
 RIR0809
 RIR1001
-RIR1002
 
 Prescription technique d’interface: document de base
 Communication aéronautique
@@ -582,7 +578,6 @@ Stations terriennes fixes de communication par satellite (FSS)
 Stations terriennes mobiles de communication par satellite (MSS)
 Systèmes de radionavigation par satellite (RNSS)
 Systèmes d’alarme
-Applications ferroviaires
 
 5
 5
@@ -590,9 +585,9 @@ Applications ferroviaires
 4
 1
 10
-13
+14
 7
-19
+20
 11
 5
 6
@@ -609,7 +604,6 @@ Applications ferroviaires
 11
 1
 9
-8
 
 28
 
@@ -622,8 +616,9 @@ O de l’OFCOM du 30 nov. 2009 (RO 2009 6543), du 15 mars 2010 (RO 2010 959), du
 l’OFCOM du 7 avril 2011 (RO 2011 1391) et du 5 sept. 2011 (RO 2011 4339), le ch. I
 des O de l’OFCOM du 14 nov. 2011 (RO 2011 5265), du 12 avril 2012 (RO 2012 1921),
 du 13 août 2012 (RO 2012 4337), le ch. II de l’O de l’OFCOM du 26 nov. 2012
-(RO 2012 6565), le ch. I des O de l’OFCOM du 12 août 2013 (RO 2013 2649) et du
-25 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4129).
+(RO 2012 6565), le ch. I des O de l’OFCOM du 12 août 2013 (RO 2013 2649), du
+25 nov. 2013 (RO 2013 4129) et du 8 avril 2014, en vigueur depuis le 1er mai 2014
+(RO 2014 919).
 Les interfaces prescrites peuvent être obtenues auprès de l’Office fédéral de la
 communication, rue de l’Avenir 44, case postale, 2501 Bienne ou à l’adresse Internet suivante: www.ofcom.ch > L’OFCOM > Bases légales > Pratique en matière d’exécution >
 Appareils et installations > Prescriptions techniques d’interface (RIR).
@@ -638,6 +633,7 @@ Nº
 
 Titre du document
 
+RIR1002
 RIR1003
 RIR1004
 RIR1005
@@ -655,37 +651,39 @@ RIR1101
 RIR1102
 RIR1108
 
-Recherche, suivi et acquisition de données
+Applications ferroviaires
 8
+Recherche, suivi et acquisition de données
+9
 Radiorepérage
 11
-Applications inductives
 9
-10
+Applications inductives
 Applications sans fil dans le domaine de la santé
+10
 Télécommandes de modèles réduits
 6
 Applications à courte portée non spécifiques
-12
-17
+13
 Microphones sans fil
+17
 Systèmes de transmission de données à large bande
 11
-Identification par fréquence radio (RFID)
 7
-6
-Télématique des transports et du trafic routiers
+Identification par fréquence radio (RFID)
+Télématique des transports et du trafic
+7
 Applications audio sans fil
 11
 Télécommande, transmission de données et télémétrie à puissance élevée 9
-7
 Applications à bande ultra large (UWB)
+7
 Equipements radioamateurs
 8
+6
 Equipements radio CB
-5
-3
 Radiolocalisation (civil)
+4
 
 10
 
