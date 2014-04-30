@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "725.31"
 title: "Reglement über die Hundehaltung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/30137/de"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/30139/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6278"
 format: "pdf"
 ---
@@ -769,15 +769,13 @@ Verstoss entscheidet.
 2 Die ausgesprochene Busse fällt dem Staat zu. Sie beträgt mindestens 140
 Franken und darf den Höchstbetrag von 400 Franken nicht überschreiten.
 5. KAPITEL
-Rechtsmittel
-Art. 63
-1 Beschwerden gegen Entscheide, die im Auftrag der Direktion vom Amt
+Verfahrenskosten und Rechtsmittel
+Art. 62a
 
-betreffend Hundehandelspatente getroffenen werden, sind direkt an die
-Verwaltungsrechtliche Abteilung des Kantonsgerichts zu richten.
-2 Entscheide der Prüfungskommission sind mit Beschwerde an die
-Direktion anfechtbar.
-3 Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege.
+Verfahrenskosten
+
+Die Verfahrenskosten des Amts werden in einer besonderen Verordnung
+geregelt.
 
 15
 
@@ -785,17 +783,27 @@ Hundehaltung – R
 
 725.31
 
+Art. 63
+Rechtsmittel
+1 Beschwerden gegen Entscheide, die im Auftrag der Direktion vom Amt
+betreffend Hundehandelspatente getroffenen werden, sind direkt an die
+Verwaltungsrechtliche Abteilung des Kantonsgerichts zu richten.
+2…
+3 Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege.
+
 6. KAPITEL
 Schutz der für die Bearbeitung von Bewilligungs- oder
 Anerkennungsgesuchen gesammelten Personendaten
 Art. 64
 Verwendung und Zugriffsrecht
-1 Die vom Amt in Anwendung der Artikel 9, 12, 27 und 28 Abs. 2
+Die vom Amt in Anwendung der Artikel 9, 12, 27 und 28 Abs. 2
 gesammelten Personendaten dürfen nur für die Bearbeitung von
 Bewilligungs- oder Anerkennungsgesuchen verwendet werden.
 2 Nur das Personal des Amts hat Zugriff auf diese Personendaten. Die
 Verfahren der Zivil-, Straf- und Verwaltungsrechtspflege bleiben
 vorbehalten.
+1
+
 Art. 65
 Sicherheit
 Die mit der Bearbeitung der Personendaten betrauten Personen sind für die
@@ -819,6 +827,12 @@ gerichtet werden.
 
 2 Für verspätete Gesuche gilt sinngemäss Artikel 26.
 
+16
+
+Hundehaltung – R
+
+725.31
+
 Art. 68
 Änderung bisherigen Rechts
 Das Reglement vom 20. Juni 2000 über die Jagd sowie den Schutz wild
@@ -830,21 +844,12 @@ Art. 69
 Aufhebung bisherigen Rechts
 
 Aufgehoben werden:
-
-16
-
-Hundehaltung – R
-
-725.31
-
 a) der Beschluss vom 21. Dezember 1982 betreffend die Hundesteuer
 (SGF 635.5.11);
 b) die Verordnung vom 26. Juni 2007 über die Hundehaltung (HHV) (SGF
 725.31).
 Art. 70
-
 Inkrafttreten
-
 Dieses Reglement wird rückwirkend auf den 1. Januar 2008 in Kraft
 gesetzt.
 
