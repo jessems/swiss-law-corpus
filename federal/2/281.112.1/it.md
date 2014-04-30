@@ -4,8 +4,8 @@ sr: "281.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/101"
 title: "Ordinanza del DFGP del 9 febbraio 2011 sulla comunicazione per via elettronica nel settore esecuzione"
 lang: "it"
-version: "2013-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/101/20130801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-101-20130801-it-pdf-a.pdf"
+version: "2014-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/101/20140501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-101-20140501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ nel settore esecuzione e fallimento
 
 281.112.1
 
-del 9 febbraio 2011 (Stato 1° agosto 2013)
+del 9 febbraio 2011 (Stato 1° maggio 2014)
 
 Il Dipartimento federale di giustizia e polizia (DFGP),
 visto l’articolo 14 cpv. 1 e 2 dell’ordinanza del 18 giugno 20101 sulla
@@ -42,7 +42,7 @@ e nelle tabelle del gruppo e-LEF.
 2 Il servizio incaricato dell’alta vigilanza in materia di LEF (alta vigilanza LEF)
 
 secondo l’articolo 1 dell’ordinanza del 22 novembre 20062 concernente l’alta vigilanza sulla esecuzione e sul fallimento pubblica le tabelle del gruppo e-LEF sul sito
-www.eschkg.ch.
+www.e-lef.ch.
 
 Sezione 2: Disposizioni tecniche
 Art. 3
@@ -75,7 +75,8 @@ gruppo e-LEF.
 membri della rete interna provvedono affinché i dati personali siano protetti in modo
 appropriato dagli altri utenti di Intranet e che ogni scambio di dati venga documentato e verbalizzato.
 4 Per la trasmissione di singoli atti, l’alta vigilanza LEF allestisce sul sito
-www.betreibungsschalter.ch una cassetta di posta elettronica per ogni ufficio di esecuzione e fallimento.
+www.sportellodelleesecuzioni.ch una cassetta di posta elettronica per ogni ufficio di
+esecuzione e fallimento.
 
 Art. 4
 
@@ -109,45 +110,46 @@ trasmissione dei dati: requisiti tecnici per collegarsi al gruppo e-LEF.
 
 2 Lo standard e-LEF obbligatorio è composto:
 
+3
+4
+5
+
+2
+
 a.
 
-dello schema XML per e-LEF, versione 2.0 del maggio 20133;
+dello schema XML per e-LEF, versione 2.0.014 del marzo 20143;
 
 b.
 
-del Blue Book, versione 2.0 del maggio 2013, incluse le appendici 1 (versione 2.0 del maggio 2013) e 2 (versione 2.0 del maggio 2013)4.5
+del Blue Book (schema versione 2.0.014) del marzo 2014, incluse:
+1. le appendici 1 (schema versione 2.0.014 del marzo 2014),
+2. le appendici 2 (schema versione 2.0.014 del marzo 2014)4.5
+
+Lo schema XML è pubblicato su www.e-lef.ch
+Il Blue Book e le sue appendici sono pubblicati su www.e-lef.ch
+Nuovo testo giusta il n. I dell’O del DFGP del 14 apr. 2014, in vigore dal 1° mag. 2014
+(RU 2014 897).
+
+Comunicazione per via elettronica nel settore esecuzione e fallimento.
+O del DFGP
+
+281.112.1
 
 3 Le spiegazioni e le raccomandazioni relative allo standard figurano nei seguenti
 
 manuali6:
 a.
 
-3
-4
-5
-6
-
-2
-
-White Book del maggio 2013;
-
-Lo schema XMLè pubblicato su www.eschkg.ch.
-Il Blue Book e le sue appendici sono pubblicati su www.eschkg.ch.
-Nuovo testo giusta il n. I dell’O del DFGP del 2 lug. 2013, in vigore dal 1° ago 2013
-(RU 2013 2391).
-I manuali sono pubblicati su www.eschkg.ch.
-
-Comunicazione per via elettronica
+White Book del marzo 2014;
 
 b.
 
-Orange Book del maggio 2013;
+Orange Book del marzo 2014;
 
 c.
 
-Red Book del maggio 2013.7
-
-281.112.1
+Red Book del marzo 2014.7
 
 Sezione 3:8
 Comunicazione del numero di domande trasmesse nel gruppo e-LEF
@@ -177,7 +179,7 @@ Adesione
 1 Tutti gli uffici di esecuzione e fallimento devono aderire al gruppo e-LEF.
 2 I creditori possono richiedere di aderire al gruppo e-LEF. Per la richiesta va utiliz-
 
-zato il modulo sul sito www.eschkg.ch.
+zato il modulo sul sito www.e-lef.ch.
 Art. 8
 
 Esclusione
@@ -186,11 +188,13 @@ L’UFG può escludere dal gruppo e-LEF i creditori che non rispettano gli obbli
 sanciti dalla presente ordinanza o che non pagano gli emolumenti dovuti per la
 partecipazione al gruppo e-LEF.
 
+6
 7
 8
 
-Introdotto dal n. I dell’O del DFGP del 2 lug. 2013, in vigore dal 1° ago 2013
-(RU 2013 2391).
+I manuali sono pubblicati su www.e-lef.ch
+Introdotto dal n. I dell’O del DFGP del 2 lug. 2013 (RU 2013 2391). Nuovo testo giusta il
+n. I dell’O del DFGP del 14 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 897).
 Nuovo testo giusta il n. I dell’O del DFGP del 2 lug. 2013, in vigore dal 1° ago 2013
 (RU 2013 2391).
 
@@ -210,15 +214,15 @@ al 31 dicembre 2012 e con il consenso delle autorità cantonali di vigilanza è 
 dell’invio conformi agli standard di comunicazione e-LEF.
 Art. 9a10
 
-Disposizione transitoria concernente la modifica del 2 luglio 2013
+Disposizione transitoria della modifica del 14 aprile 201411
 
 1 Gli uffici di esecuzione adeguano i loro programmi allo standard e-LEF obbliga-
 
-torio secondo l’articolo 5 capoverso 2 entro il 31 dicembre 2013.
+torio secondo l’articolo 5 capoverso 2 entro il 30 giugno 2014.12
 2 Se un ufficio di esecuzione non è in grado di adeguare per tempo i propri pro-
 
 grammi può chiedere all’alta vigilanza in materia di esecuzione e fallimento
-dell’Ufficio federale di giustizia una proroga fino al 30 giugno 2014.
+dell’Ufficio federale di giustizia una proroga fino al 31 dicembre 2014.13
 3 Alla
 
 domanda motivata deve essere allegato un calendario vincolante per
@@ -226,37 +230,35 @@ l’introduzione, approvato dall’autorità cantonale di vigilanza.
 
 4 Finché non ha adeguato i propri programmi, un ufficio d’esecuzione comunica il
 
-numero di domande di esecuzione conformemente all’articolo 6 capoverso 1 lettera a mediante il modulo pubblicato su www.eschkg.ch.
+numero di domande di esecuzione conformemente all’articolo 6 capoverso 1 lettera a mediante il modulo pubblicato su www.e-lef.ch.
 5 Gli uffici di esecuzione continuano a essere tenuti a trattare e a rispondere alle
 
 richieste conformemente allo standard e-LEF 1.1a. Quest’ultimo è composto:
 a.
 
-del modello di dati e-LEF, versione 1.1a del giugno 201111;
+del modello di dati e-LEF, versione 1.1a del giugno 201114;
 
 b.
 
-del Blue Book, versione 1.1a del giugno 2011, incluse le appendici 1 (versione 1.1a del giugno 2011) e 2 (versione 1.1a del giugno 2011)12;
+del Blue Book, versione 1.1a del giugno 2011, incluse le appendici 1 (versione 1.1a del giugno 2011) e 2 (versione 1.1a del giugno 2011)15;
 
 c.
 
-del documento «Einschränkungen bei der Entwicklung von Gläubigersoftware für eSchKG» del 12 giugno 201213.
+del documento «Einschränkungen bei der Entwicklung von Gläubigersoftware für eSchKG» del 12 giugno 201216.
 
 6 Lo
 
 standard e-LEF 1.1a può essere utilizzato soltanto da creditori inclusi nel
 gruppo e-LEF prima del 30 giugno 2013.
-Art. 10
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° marzo 2011.
 
 9
 10
 11
 12
 13
+14
+15
+16
 
 4
 
@@ -264,6 +266,31 @@ Nuovo testo giusta il n. I dell’O del DFGP del 2 lug. 2013, in vigore dal 1° 
 (RU 2013 2391).
 Introdotto dal n. I dell’O del DFGP del 2 lug. 2013, in vigore dal 1° ago 2013
 (RU 2013 2391).
-Il modello di dati è pubblicato su www.eschkg.ch.
-I manuali sono pubblicati su www.eschkg.ch.
-Il documento è pubblicato su www.eschkg.ch.
+Nuovo testo giusta il n. I dell’O del DFGP del 14 apr. 2014, in vigore dal 1° mag. 2014
+(RU 2014 897).
+Nuovo testo giusta il n. I dell’O del DFGP del 14 apr. 2014, in vigore dal 1° mag. 2014
+(RU 2014 897).
+Nuovo testo giusta il n. I dell’O del DFGP del 14 apr. 2014, in vigore dal 1° mag. 2014
+(RU 2014 897).
+Il modello di dati è pubblicato su www.e-lef.ch
+I manuali sono pubblicati su www.e-lef.ch
+Il documento è pubblicato su www.e-lef.ch
+
+Comunicazione per via elettronica nel settore esecuzione e fallimento.
+O del DFGP
+
+Art. 10
+
+281.112.1
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° marzo 2011.
+
+5
+
+281.112.1
+
+6
+
+Esecuzione e fallimento
