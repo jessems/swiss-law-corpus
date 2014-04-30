@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "786.111"
 title: "Ausführungsbestimmungen über ökologische Ausgleichszahlungen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/69129/de"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/69131/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13509"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 786.111
 Ausführungsbestimmungen
 über ökologische Ausgleichszahlungen
-vom 3. September 2002 (Stand 1. Januar 2008)
+vom 3. September 2002 (Stand 1. Mai 2014)
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 75 Ziffer 2 der Kantonsverfassung vom 19. Mai 19681),
-Artikel 3 Absatz 1 Buchstabe e des Landwirtschaftsgesetzes vom 26. Januar 20012) sowie Artikel 21 Absatz 4 und Artikel 24 Absatz 2 der Naturschutzverordnung vom 30. März 19903),
+gestützt auf Artikel 75 Ziffer 2 der Kantonsverfassung vom 19. Mai 19681)
+sowie Artikel 21 Absatz 4 und Artikel 24 Absatz 2 der Naturschutzverordnung vom 30. März 19902), *
 beschliesst:
 1. Zweck und Anwendungsbereich
 Art. 1
@@ -30,24 +30,7 @@ für Abgeltungsbeiträge bei Schutzmassnahmen gemäss der Naturschutzverordnung,
 Grundstückes entsprechende Nutzung einschränken;
 b.
 für Pflegebeiträge für die angepasste Nutzung oder Pflege von naturnahen Lebensräumen;
-c.
-für Öko-Qualitätsbeiträge gemäss der Verordnung über die regionale Förderung der Qualität und der Vernetzung von ökologischen
-Ausgleichsflächen in der Landwirtschaft (Öko-Qualitätsverordnung,
-ÖQV)4).
-
-1)
-2)
-3)
-4)
-
-GDB 101.0
-GDB 921.1
-GDB 786.11
-SR 910.14
-
-OGS 2002, 43
-
-786.111
+c. * …
 Art. 2
 
 Naturnahe Lebensräume
@@ -60,26 +43,41 @@ a.
 extensiv genutzte Wiesen und Weiden (Magerwiesen und Magerweiden);
 b.
 Feuchtgebiete (Ried- und Streuewiesen, Verlandungs- und Ufergesellschaften);
+1)
+2)
+
+GDB 101.0
+GDB 786.11
+
+OGS 2002, 43
+
+786.111
 c.
-hochstämmige Obstbäume;
-d.
-Hecken, Feld- und Ufergehölze sowie Wald- und Krautsäume;
+d. *
 e.
-Trockenmauern;
 f.
-Lebensräume geschützter Tier- und Pflanzenarten gemäss den Ausführungsbestimmungen über geschützte Tier- und Pflanzenarten 5).
+
+hochstämmige Obstbäume;
+Hecken, Feld- und Ufergehölze;
+Trockenmauern;
+Lebensräume geschützter Tier- und Pflanzenarten gemäss den Ausführungsbestimmungen über geschützte Tier- und Pflanzenarten 3).
+
 Art. 3
 
 Extensiv genutzte Wiesen und Weiden
 
 1
 
-Extensiv genutzte Wiesen und Weiden müssen folgende pflanzensoziologischen Einheiten aufweisen: Trespen-Halbtrockenrasen (Mesobromion), Trespen-Trockenrasen (Xerobromion), Blaugrasrasen (Seslerion),
-Rostseggenrasen (Caricetum ferrugineae), artenreiche Borstgrasrasen
-(Nardion), artenreiche Rotschwingel-Straussgraswiesen (Agrostio-Festucetum).
+Extensiv genutzte Wiesen und Weiden müssen folgende pflanzensoziologischen
+Einheiten
+aufweisen:
+Trespen-Halbtrockenrasen
+(Mesobromion), Trespen-Trockenrasen (Xerobromion), Blaugrasrasen
+(Seslerion), Rostseggenrasen (Caricetum ferrugineae), artenreiche Borstgrasrasen (Nardion), artenreiche Rotschwingel-Straussgraswiesen
+(Agrostio-Festucetum).
 2
 
-Magerweiden müssen ausserhalb des Sömmerungsgebietes liegen.
+…*
 
 3
 
@@ -96,15 +94,8 @@ Flohseggenried (Caricetum pulicaris), Braunseggenried (Caricetum fuscae), Spiers
 Knöterich-Hahnenfusswiese (Polygono-Ranunculetum), Pfeifengraswiesen (Molinion).
 2
 
-5)
-
-2
-
 Pflegebeiträge setzen eine Parzelle von mindestens fünf Aren voraus.
 
-GDB 786.112
-
-786.111
 Art. 5
 
 Hochstämmige Obstbäume
@@ -119,22 +110,29 @@ Pflegebeiträge erhalten nur Jungpflanzungen bis zum 15. Standjahr.
 3
 
 Pro Betrieb müssen mindestens fünf Neupflanzungen unterstützungsberechtigt sein, damit eine Auszahlung erfolgt.
+
+3)
+
+2
+
+GDB 786.112
+
+786.111
 Art. 6
 
-Hecken, Feld- und Ufergehölze sowie Wald- und Krautsäume
+Hecken, Feld- und Ufergehölze *
 
 1
 
-Pflegebeiträge für Hecken, Feld- und Ufergehölze sowie Wald- und
-Krautsäume setzen eine Fläche von mindestens einer Are voraus.
+Pflegebeiträge für Hecken, Feld- und Ufergehölze setzen eine Fläche
+von mindestens einer Are voraus. *
 Art. 7
 
 Trockenmauern
 
 1
 
-Der Unterhalt von Trockenmauern kann gestützt auf eine Vereinbarung
-gemäss Art. 19 dieser Ausführungsbestimmungen mit Beiträgen unterstützt werden.
+Der jährliche Unterhalt von Trockenmauern kann gestützt auf eine Vereinbarung gemäss Art. 19 dieser Ausführungsbestimmungen mit Beiträgen unterstützt werden. *
 Art. 8
 
 Lebensräume geschützter Tier- und Pflanzenarten
@@ -151,22 +149,14 @@ Grundsatz
 1
 
 Für die Bewirtschaftung und Pflege gelten grundsätzlich die Bestimmungen der Verordnung über die Direktzahlungen an die Landwirtschaft
-(DZV)6) als Minimalanforderung.
+(DZV)4) als Minimalanforderung.
 2
 
 Abweichungen sind im Rahmen von Vereinbarungen nach Art. 19 dieser
 Ausführungsbestimmungen zulässig, sofern die faunistische oder floristische Vielfalt dadurch erhalten oder gefördert werden kann.
-
-6)
-
-SR 910.13
 3
 
-786.111
-3
-
-Das Amt für Wald und Landschaft 7) sowie die gemäss Art. 17 dieser
-Ausführungsbestimmungen zuständigen Ämter können im Einzelfall weitergehende Bewirtschaftungsauflagen verfügen. *
+Das Amt für Wald und Landschaft5) kann im Einzelfall weitergehende Bewirtschaftungsauflagen verfügen. *
 3. Abgeltungsbeiträge
 Art. 10
 
@@ -175,12 +165,23 @@ Grundsatz
 1
 
 Abgeltungsbeiträge werden jährlich den Bewirtschafterinnen und Bewirtschaftern ausbezahlt.
+
+4)
+5)
+
+SR 910.13
+Die Amtsbezeichnung wurde gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes
+(GDB 131.1) im gesamten Erlass formlos angepasst
+3
+
+786.111
 2
 
 Die Höhe der Abgeltung wird nach dem Mass der Mindererträge abgestuft.
 3
 
-Ökobeiträge nach DZV und ÖQV sowie gestützt auf weitere Rechtsgrundlagen werden an die kantonalen Abgeltungsbeiträge angerechnet.
+…*
+
 4
 
 Abgeltungsbeiträge werden höchstens während zehn Jahren ausbezahlt. Nach Ablauf sind sie den veränderten Verhältnissen anzupassen,
@@ -200,7 +201,8 @@ Für die Berechnung der Ertragspotenziale der Naturwiesen gelten die
 Richtwerte langjähriger Versuche der eidgenössischen Forschungsanstalten.
 2
 
-Die Entschädigung entspricht der Differenz der Deckungsbeiträge gemäss den aktuellen Werten des Schweizerischen Bauernverbandes.
+Die Entschädigung entspricht der Differenz der Deckungsbeiträge gemäss den aktuellen Werten des Schweizerischen Bauernverbandes unter
+Berücksichtigung allfälliger Veränderungen der Direktzahlungen. *
 4. Pflegebeiträge
 Art. 12
 
@@ -209,15 +211,6 @@ Grundsatz
 1
 
 Pflegebeiträge werden Bewirtschafterinnen und Bewirtschaftern ausgerichtet, wenn die Pflegearbeiten fachgerecht ausgeführt sind und entsprechend gemeldet werden.
-
-7)
-
-4
-
-Die Amtsbezeichnung wurde gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes
-(GDB 131.1) im gesamten Erlass formlos angepasst
-
-786.111
 2
 
 Die Beurteilung der unterstützungsberechtigten Flächen und ökologischen Ausgleichselemente erfolgt jeweils auf Grund des aktuellen Pflanzenbestandes oder auf Grund der aktuellen Situation.
@@ -226,10 +219,9 @@ Die Beurteilung der unterstützungsberechtigten Flächen und ökologischen Ausgl
 Die Höhe des Pflegebeitrages wird in einer Vereinbarung nach Art und
 Umfang des Aufwandes abgestuft.
 Art. 13
-
-Pflegebeiträge für Magerwiesen, Magerweiden und Feuchtgebiete
-
 1
+
+Pflegebeiträge für Magerwiesen und Feuchtgebiete *
 
 Pflegebeiträge setzen sich zusammen aus einem Grundbeitrag und
 Zuschlägen für:
@@ -237,18 +229,21 @@ a.
 Mähhindernisse bei Wiesen und Mähweiden;
 b.
 erschwerten Erntegutabtransport bei Wiesen;
-c.
-die Verminderung der übermässigen Verbuschung bei Weiden, sofern die entsprechende Bewilligung des Amtes für Wald und Landschaft vorliegt; dieser Zuschlag ist einmalig.
+
+4
+
+786.111
+c. * die Verminderung der übermässigen Verbuschung bei Weiden. Dieser Zuschlag wird in Absprache mit dem Amt für Wald und Landschaft gewährt und erfolgt einmalig.
 2
 
-Der Grundbeitrag beträgt:
-a.
+Der Grundbeitrag beträgt: *
 Fr. 1 000.– pro ha bei ausschliesslicher Mähnutzung bzw. Fr. 500.–
 bei zusätzlicher Beweidung;
-b.
-Fr. 300.– pro ha bei Magerweiden; ausgenommen sind Schafweiden.
-Der Grundbeitrag wird nicht ausgerichtet, wenn für die beantragte Fläche
-Beiträge nach ÖQV und/oder flächenbezogene ökologische Direktzahlungen nach DZV ausbezahlt werden.
+b. * …
+a.
+
+Der Grundbeitrag wird nicht ausgerichtet, wenn die beantragte Fläche
+eine beitragsberechtigte Landwirtschaftliche Nutzfläche nach DZV darstellt.
 3
 
 Der Zuschlag für Mähhindernisse beträgt:
@@ -270,9 +265,6 @@ Der Zuschlag für die Verminderung einer übermässigen Verbuschung
 beträgt einmalig Fr. 200.– pro ha. Als übermässige Verbuschung gilt ein
 Bestand von kleinen Bäumen, Sträuchern und Adlerfarn, der zwischen 3
 und 20 Prozent der Fläche bedeckt.
-5
-
-786.111
 Art. 14
 
 Pflegebeiträge für hochstämmige Obstbäume
@@ -289,12 +281,15 @@ hälftig getragen. *
 Neupflanzungen sind dem Amt für Wald und Landschaft innert Jahresfrist zu melden. *
 Art. 15
 
-Pflegebeiträge für Hecken, Feld- und Ufergehölze, Waldund Krautsäume
+Pflegebeiträge für Hecken, Feld- und Ufergehölze *
 
 1
 
 Der Pflegebeitrag beträgt Fr. 50.– pro Are je sachgerecht ausgeführtem
 Pflegeeingriff.
+5
+
+786.111
 Art. 16
 
 Weitere Pflegebeiträge
@@ -305,40 +300,19 @@ Weitere Pflegebeiträge können nach Aufwand ausgerichtet werden,
 wenn der Bund sich an der Finanzierung beteiligt und/oder die Schutzmassnahmen vom Amt für Wald und Landschaft angeordnet werden. Darunter fallen insbesondere Beiträge für den Schutz von Hochmooren, die
 Instandhaltung von Trockensteinmauern und spezielle Massnahmen zum
 Erhalt von Lebensräumen seltener Pflanzen- und Tierarten. *
-5. Öko-Qualitätsbeiträge
-Art. 17
+5. … *
+Art. 17 *
 
-Grundsatz
+…
 
-1
-
-Die Gewährung der Öko-Qualitätsbeiträge richtet sich nach den Bestimmungen der ÖQV.
-2
-
-Für den Vollzug der ÖQV im Bereich der biologischen Qualität gemäss
-Art. 3 ÖQV ist das Amt für Landwirtschaft und Umwelt unter Mitwirkung
-des Amtes für Wald und Landschaft zuständig. Die Vernetzung gemäss
-Art. 4 ÖQV vollzieht das Amt für Wald und Landschaft unter Mitwirkung
-des Amtes für Landwirtschaft und Umwelt. *
-
-6
-
-786.111
-3
-
-Die Mindestanforderungen des Bundes können unter Berücksichtigung
-der Bundesvorgaben den kantonalen Gegebenheiten angepasst werden.
-Für die Definition der biologischen Qualität nach Art. 3, Art. 20 sowie Anhang 1 der ÖQV ist das Volkswirtschaftsdepartement unter Mitwirkung
-des Bau- und Raumentwicklungsdepartementes zuständig. Für die Umschreibung der Anforderungen an die Vernetzung nach Art. 4 und Anhang 2 der ÖQV ist das Bau- und Raumentwicklungsdepartement unter
-Mitwirkung des Volkswirtschaftsdepartementes zuständig. *
 Art. 18 *
 
 Beitragshöhe
 
 1
 
-Die Öko-Qualitätsbeiträge entsprechen den anrechenbaren Beiträgen
-gemäss Art. 7 Abs. 2 ÖQV.
+…*
+
 6. Verfahren
 Art. 19
 
@@ -353,8 +327,7 @@ Die Geltungsdauer der Vereinbarungen beträgt höchstens:
 a.
 für Abgeltungsbeiträge zehn Jahre;
 b.
-für Pflegebeiträge mit Ausnahme derjenigen für hochstämmige
-Obstbäume fünf Jahre;
+für Pflegebeiträge mit Ausnahme derjenigen für hochstämmige Obstbäume fünf Jahre;
 c.
 für Pflegebeiträge für hochstämmige Obstbäume 15 Jahre.
 3
@@ -372,8 +345,7 @@ Pflegearbeiten bis spätestens Mitte Oktober.
 2
 
 Vertragsflächen, die erst nach diesem Datum geschnitten werden, werden mit der Abrechnung des folgenden Jahres abgegolten.
-
-7
+6
 
 786.111
 Art. 21
@@ -390,9 +362,8 @@ Kontrolle
 
 1
 
-Die Kontrolle obliegt jener Behörde, welche die Vereinbarungen
-abschliesst bzw. den gemäss Art. 17 dieser Ausführungsbestimmungen
-zuständigen Ämtern.
+Die Kontrolle obliegt jener Amtsstelle, welche die Vereinbarungen
+abschliesst. *
 2
 
 Sie kann Dritte beiziehen, die für eine sachgemässe und unabhängige
@@ -405,7 +376,7 @@ Aufhebung bisherigen Rechts
 1
 
 Die Ausführungsbestimmungen über ökologische Ausgleichszahlungen
-für Trockenstandorte, Feuchtgebiete und Obstbäume vom 18. Oktober 19908) werden aufgehoben.
+für Trockenstandorte, Feuchtgebiete und Obstbäume vom 18. Oktober 19906) werden aufgehoben.
 Art. 24
 
 Inkrafttreten
@@ -414,11 +385,10 @@ Inkrafttreten
 
 Diese Ausführungsbestimmungen treten rückwirkend auf den 1. September 2002 in Kraft.
 
-8)
-
-8
+6)
 
 OGS 1991, 44, OGS 1993, 39
+7
 
 786.111
 Informationen zum Erlass
@@ -427,9 +397,10 @@ geändert durch
 - die Ausführungsbestimmungen über die Bereinigung des Verordnungsrechts des Regierungsrats vom 1. Mai 2007, in Kraft seit 1. August 2007
 (OGS 2007, 26 und 35),
 - Nachtrag vom 9. Dezember 2008, in Kraft rückwirkend seit 1. Januar
-2008 (OGS 2008, 117)
+2008 (OGS 2008, 117),
+- Nachtrag vom 8. April 2014, in Kraft seit 1. Mai 2014 (OGS 2014, 16)
 
-9
+8
 
 786.111
 
@@ -505,12 +476,93 @@ Art. 21 Abs. 1
 geändert
 
 09.12.2008
+08.04.2014
+08.04.2014
+08.04.2014
+08.04.2014
+08.04.2014
+08.04.2014
+08.04.2014
+08.04.2014
+08.04.2014
+08.04.2014
+08.04.2014
+08.04.2014
 
 01.01.2008
-
-Art. 18
+01.05.2014
+01.05.2014
+01.05.2014
+01.05.2014
+01.05.2014
+01.05.2014
+01.05.2014
+01.05.2014
+01.05.2014
+01.05.2014
+01.05.2014
+01.05.2014
 
 totalrevidiert
+geändert
+aufgehoben
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+
+08.04.2014
+08.04.2014
+
+01.05.2014
+01.05.2014
+
+geändert
+aufgehoben
+
+OGS 2014, 16
+OGS 2014, 16
+
+08.04.2014
+08.04.2014
+08.04.2014
+08.04.2014
+08.04.2014
+
+01.05.2014
+01.05.2014
+01.05.2014
+01.05.2014
+01.05.2014
+
+Art. 18
+Ingress
+Art. 1 Abs. 1, c.
+Art. 2 Abs. 1, d.
+Art. 3 Abs. 2
+Art. 6
+Art. 6 Abs. 1
+Art. 7 Abs. 1
+Art. 9 Abs. 3
+Art. 10 Abs. 3
+Art. 11 Abs. 2
+Art. 13
+Art. 13 Abs. 1,
+c.
+Art. 13 Abs. 2
+Art. 13 Abs. 2,
+b.
+Art. 15
+Titel 5.
+Art. 17
+Art. 18 Abs. 1
+Art. 22 Abs. 1
 
 OGS 2002, 43
 OGS 2007, 26
@@ -528,8 +580,32 @@ und 35
 OGS 2007, 26
 und 35
 OGS 2008, 117
+OGS 2014, 16
+OGS 2014, 16
+OGS 2014, 16
+OGS 2014, 16
+OGS 2014, 16
+OGS 2014, 16
+OGS 2014, 16
+OGS 2014, 16
+OGS 2014, 16
+OGS 2014, 16
+OGS 2014, 16
+OGS 2014, 16
 
-10
+Titel geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+
+OGS 2014, 16
+OGS 2014, 16
+OGS 2014, 16
+OGS 2014, 16
+OGS 2014, 16
+
+9
 
 786.111
 
@@ -545,18 +621,101 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Ingress
+Art. 1 Abs. 1, c.
+Art. 2 Abs. 1, d.
+Art. 3 Abs. 2
+Art. 6
+Art. 6 Abs. 1
+Art. 7 Abs. 1
 Art. 9 Abs. 3
 
 03.09.2002
+08.04.2014
+08.04.2014
+08.04.2014
+08.04.2014
+08.04.2014
+08.04.2014
+08.04.2014
 01.05.2007
 
 01.09.2002
+01.05.2014
+01.05.2014
+01.05.2014
+01.05.2014
+01.05.2014
+01.05.2014
+01.05.2014
 01.08.2007
 
 Erstfassung
 geändert
+aufgehoben
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
 
+Art. 9 Abs. 3
+Art. 10 Abs. 3
+Art. 11 Abs. 2
+Art. 13
+Art. 13 Abs. 1,
+c.
+Art. 13 Abs. 2
+Art. 13 Abs. 2,
+b.
 Art. 14 Abs. 2
+
+08.04.2014
+08.04.2014
+08.04.2014
+08.04.2014
+08.04.2014
+
+01.05.2014
+01.05.2014
+01.05.2014
+01.05.2014
+01.05.2014
+
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+
+OGS 2002, 43
+OGS 2014, 16
+OGS 2014, 16
+OGS 2014, 16
+OGS 2014, 16
+OGS 2014, 16
+OGS 2014, 16
+OGS 2014, 16
+OGS 2007, 26
+und 35
+OGS 2014, 16
+OGS 2014, 16
+OGS 2014, 16
+OGS 2014, 16
+OGS 2014, 16
+
+08.04.2014
+08.04.2014
+
+01.05.2014
+01.05.2014
+
+geändert
+aufgehoben
+
+OGS 2014, 16
+OGS 2014, 16
 
 01.05.2007
 
@@ -572,20 +731,32 @@ Art. 14 Abs. 3
 
 geändert
 
+Art. 15
 Art. 16 Abs. 1
 
+08.04.2014
 01.05.2007
 
+01.05.2014
 01.08.2007
 
+Titel geändert
 geändert
 
+Titel 5.
+Art. 17
 Art. 17 Abs. 2
 
+08.04.2014
+08.04.2014
 01.05.2007
 
+01.05.2014
+01.05.2014
 01.08.2007
 
+aufgehoben
+aufgehoben
 geändert
 
 Art. 17 Abs. 3
@@ -597,32 +768,46 @@ Art. 17 Abs. 3
 geändert
 
 Art. 18
+Art. 18 Abs. 1
 Art. 21 Abs. 1
 
 09.12.2008
+08.04.2014
 01.05.2007
 
 01.01.2008
+01.05.2014
 01.08.2007
 
 totalrevidiert
+aufgehoben
 geändert
 
-OGS 2002, 43
+Art. 22 Abs. 1
+
+08.04.2014
+
+01.05.2014
+
+geändert
+
 OGS 2007, 26
 und 35
 OGS 2007, 26
 und 35
+OGS 2014, 16
 OGS 2007, 26
 und 35
-OGS 2007, 26
-und 35
+OGS 2014, 16
+OGS 2014, 16
 OGS 2007, 26
 und 35
 OGS 2007, 26
 und 35
 OGS 2008, 117
+OGS 2014, 16
 OGS 2007, 26
 und 35
+OGS 2014, 16
 
-11
+10
