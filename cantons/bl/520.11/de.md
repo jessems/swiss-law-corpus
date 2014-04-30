@@ -3,838 +3,596 @@ jurisdiction: "BL"
 number: "520.11"
 title: "Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/8216/de"
+version: "2014-05-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/520.11/versions/1683/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2261"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 520.11
 
-Verordnung
-über die Jagd und den Schutz wildlebender Säugetiere
-und Vögel (Jagdverordnung)
-Vom 30. Oktober 2007
-GS 36.0358
+Verordnung<br>über die Jagd und den Schutz wildlebender Säugetiere und Vögel
+
+(Jagdverordnung)
+
+Vom 30.10.2007 (Stand 01.05.2014)
 
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
-A.
-
-Allgemeine Bestimmungen
-
-§1
-Zuständigkeit
-1
-Die zuständige Direktion ist die Volkswirtschafts- und Gesundheitsdirektion
-(kurz: Direktion).1
-2
-Die zuständige Fachstelle ist das Veterinär-, Jagd- und Fischereiwesen (kurz:
-Fachstelle).
-§2
-Jagdplanung
-Die Fachstelle erarbeitet in enger Zusammenarbeit mit den Jagdberechtigten
-Jagdkonzepte zur nachhaltigen Nutzung der W ildtierbestände, insbesondere für:
-a. das Schwarzwild;
-b. das Gamswild;
-c. das Rehwild;
-d. das Rotwild.
-§3
-Jagd- und Revierschätzungskommission
-In der Kommission sind vertreten mit:
-a. vier Personen die Einwohnergemeinden;
-b. einer Person die Bürgergemeinden;
-c. zwei Personen die Jagdberechtigten;
-d. einer Person die W aldwirtschaft;
-e. einer Person die Fachorganisationen des Naturschutzes;
-f. einer Person die Landwirtschaft;
-g. einer Person das Forstamt;
-h. einer Person die Fachstelle.
-1
-
-Fassung vom 25. Januar 2011 (GS 37.379), in Kraft seit 1. März 2011.
-
-91 - 1.9.2013
-
-2
-
-520.11
-
-§4
-Anerkennung ausländischer Jagdprüfungen
-1
-Anerkannt werden ausländische Jagdprüfungen, wenn die Prüfungsanforderungen mit jenen des Kantons Basel-Landschaft vergleichbar sind.
-2
-Die Fachstelle führt eine Liste der Länder mit anerkannten Jagdprüfungen.
-3
-W er eine anerkannte ausländische Jagdprüfung absolviert hat, ist im Kanton
-Basel-Landschaft pachtberechtigt oder berechtigt, einen Jahresjagdpass zu
-lösen.
-4
-Wer eine nicht anerkannte ausländische Jagdprüfung absolviert hat, ist berechtigt, im Kanton Basel-Landschaft Tagesjagdpässe zu lösen.
-§ 51
-Anerkennung ausserkantonaler Jagdpässe
-Als Tagesjagdpass für Gastjägerinnen und Gastjäger sind auf Drückjagden und
-der lauten Jagd persönliche, gültige Jagdpässe aller Kantone anerkannt.
-
-B.
-
-Jagdbetrieb
-
-§6
-Jagdwaffen
-Als Jagdwaffen dürfen verwendet werden:
-a. ein- oder mehrläufige Kugelgewehre;
-b. Repetierkugelgewehre;
-c. kombinierte W affen mit ein oder zwei Kugel- und Schrotläufen;
-d. ein- oder mehrläufige Schrotflinten;
-e. zweischüssige, repetierbare und selbstladende Schrotflinten und zweischüssige, selbstladende Kugelgewehre;
-f. Faustfeuerwaffen, Einsteckläufe und Fangschussgeber für den Fangschuss
-auf kurze Distanzen.
-
-1
-
-2
-
-Alle Jagdwaffen müssen mit einer Sicherungsmöglichkeit oder Handspannsystem ausgerüstet sein.
-3
-Die Verwendung von Schrotläufen mit grösserem Kaliber als 12 ist verboten.
-§7
-Munition
-1
-Beim Auftreffen auf das W ild müssen Jagdkugelpatronen folgende Minimalenergien aufweisen:
-a. 1700 Joule bei Rot- und Schwarzwild;
-b. 1500 Joule bei Gamswild;
-c. 1000 Joule bei Rehwild;
-d. 430 Joule bei Dachs, Fuchs, Feldhase, W ildkaninchen, W aschbär, Marderhund und verwilderte Hauskatze;
-e. 100 Joule bei den übrigen jagdbaren Tieren.
-1
-
-Fassung vom 26. Februar 2013 (GS 38.64), in Kraft seit 1. April 2013.
-
-91 - 1.9.2013
-
-3
-
-520.11
-
-2
-
-Bei Schrotpatronen haben die Schrote folgende Durchmesser aufzuweisen:
-a. 2.0 bis 3.0 mm für Jagd auf Flugwild;
-b. 3.0 bis 4.0 mm für die Jagd auf Hase, Fuchs und Reh;
-c.1 4.0 mm für die Jagd auf den Dachs und das Schwarzwild.
-§8
-Einschränkungen in der Verwendung der Munition
-Für die Jagd auf Rotwild und Gamswild sind Patronen mit Schrot und Posten
-verboten.2
-2
-Die Verwendung von Flintenlaufgeschossen ist nur für die Jagd auf Schwarzwild erlaubt.
-3
-Beim Rehwild dürfen Patronen mit Schrot nur auf der lauten Jagd eingesetzt
-werden.
-4
-Beim Erlegen von Fallwild und für die Anbringung des Fangschusses dürfen
-Schrot- und Kugelpatronen eingesetzt werden, wenn sichergestellt ist, dass
-damit das W ild zuverlässig erlegt werden kann.
-5 3
-Für die Jagd auf Schwarzwild sind erlaubt:
-a. Kugel- und Flintenlaufgeschosse für alle Altersklassen;
-b. Schrot für Schwarzwild bis 30 kg Körpergewicht aufgebrochen auf der lauten
-Jagd und bei Drückjagden.
-1
-
-§ 94
-Schussdistanzen
-Die maximalen Schussdistanzen betragen:
-a. 25 m für den Schrotschuss auf das Schwarzwild;
-b. 35 m für den Schrotschuss auf anderes W ild als Schwarzwild und für Flintenlaufgeschosse;
-c. 200 m für den Kugelschuss.
-§ 105
-Verwendung von Motorfahrzeugen
-Die Jagd aus dem stehenden oder fahrenden Motorfahrzeug ist verboten.
-§ 11
-Ausnahmen vom Verbot der Sonntags- und Nachtjagd
-1
-Die Einzeljagd ist am 1. Mai, am 1. August, am Oster- und Pfingstmontag sowie
-am Stephanstag erlaubt.
-2
-Das Verfolgen und Erlegen kranker oder verletzter Tiere ist auch an öffentlichen Ruhetagen gemäss Gesetz vom 10. Juni 2010 6 über die öffentlichen Ruhetage und den Sonntagsverkauf gestattet.7
-1
-2
-3
-4
-5
-6
-7
-
-Fassung vom 21. Oktober 2008 (GS 36.793), in Kraft seit 15. November 2008.
-Fassung vom 21. Oktober 2008 (GS 36.793), in Kraft seit 15. November 2008.
-Fassung vom 21. Oktober 2008 (GS 36.793), in Kraft seit 15. November 2008.
-Fassung vom 21. Oktober 2008 (GS 36.793), in Kraft seit 15. November 2008.
-Fassung vom 26. Februar 2013 (GS 38.64), in Kraft seit 1. April 2013.
-GS 37.198, SGS 547
-Fassung vom 14. Dezember 2010 (GS 37.316), in Kraft seit 1. Januar 2011.
-
-91 - 1.9.2013
-
-4
-
-520.11
-
-3
-
-Schwarzwild, Fuchs und Dachs dürfen auch nachts bejagt werden. Schwarzwild darüber hinaus in der Nacht von Samstag auf Sonntag bis zum Anbruch der
-Dämmerung.
-
-§ 121
-Laute Jagd
-1
-Die laute Jagd ist eine Gesellschaftsjagd, bei der das W ild durch Treiber und
-Hunde zur Flucht veranlasst wird und so vor die Schützen kommt.
-2
-Die laute Jagd darf in der Zeit vom 1. Oktober bis 15. Dezember ausgeübt
-werden.
-
-§ 12a 2
-Drückjagd
-1
-Die Drückjagd ist eine Gesellschaftsjagd mit drei oder mehr Jagdberechtigten,
-bei der das W ild durch möglichst wenig Beunruhigung durch die Treiber vor die
-Schützen gebracht wird.3
-2
-Drückjagden dürfen im vorgesehenen Revierteil nicht durchgeführt werden,
-wenn in diesem die geschlossene Schneedecke eine Höhe von mehr als 20 cm
-aufweist.
-3
-Drückjagden dürfen durchgeführt werden:
-a. ausschliesslich auf Schwarzwild aller Altersklassen, wenn Schwarzwild
-vorher im entsprechenden Revierteil bestätigt worden ist;
-b. bei Bedarf in landwirtschaftlichen Kulturen, vom 1. Juli bis 30. September;
-c. höchstens einmal pro Kalenderwoche auf dem Feld und im W ald, vom 16.
-Dezember bis 31. Januar.
-4
-
-In begründeten Fällen kann die Fachstelle mehr als eine Drückjagd pro Kalenderwoche bewilligen.
-5
-Der Einsatz von Hunden ist bewilligungspflichtig.
-
-§ 13
-Schonzeiten
-1
-Für das Rehwild gelten die Schonzeiten wie folgt:
-a. Rehbock
-1. Januar bis 30. April;
-b.4 Rehgeiss
-1. Januar bis 15. September;
-c.5 Rehkitz
-1. Januar bis 31. August;
-d. Schmalreh
-1. Januar bis 30. April und 16. Juni bis 14. August;
-e. Galtgeissen 1. Januar bis 14. August.
-2
-
-1
-2
-3
-4
-5
-
-Für Rotwild und Fasanen gilt eine ganzjährige Schonzeit.
-Fassung vom 25. Januar 2011 (GS 37.379), in Kraft seit 1. März 2011.
-Ergänzung vom 25. Januar 2011 (GS 37.379), in Kraft seit 1. März 2011.
-Fassung vom 26. Februar 2013 (GS 38.64), in Kraft seit 1. April 2013.
-Fassung vom 25. Januar 2011 (GS 37.379), in Kraft seit 1. März 2011.
-Fassung vom 25. Januar 2011 (GS 37.379), in Kraft seit 1. März 2011.
-
-91 - 1.9.2013
-
-5
-
-520.11
-
-3
-
-Für das Gamswild gilt unter Berücksichtigung der Schonzeit nach Bundesgesetzgebung der besondere Abschussplan der Fachstelle.1
-4
-Mit Ausnahme der zusätzlich geschützten Tiere gemäss § 22 gelten für die
-übrigen jagdbaren Tiere die Schonzeiten gemäss der Bundesgesetzgebung.
-
-§ 14
-Aufjagen, Anlocken und Verfolgen von Wild, Hochsitze
-1
-Aufjagen und Anlocken von W ild ausserhalb des Reviers ist untersagt.
-2
-Die zwingende Nachsuche über die Reviergrenze ist gestattet.
-3
-Die Jagdgesellschaften haben die Aneignung von Wild über die Reviergrenzen
-hinaus schriftlich zu vereinbaren.
-4
-Die Jagdgesellschaften vereinbaren schriftlich den Standort von festen Reviereinrichtungen, wenn diese näher als 100 m an die gemeinsame Reviergrenze zu
-stehen kommen.
-§ 15
-Einsatz verbotener Hilfsmittel
-Die Fachstelle kann den Einsatz verbotener Hilfsmittel erlauben.
-§ 16
-Verbot bestimmter Hunde
-1
-Auf der Jagd dürfen keine Hunde verwendet werden, die das W ild anhaltend
-verfolgen oder hetzen.
-2
-Auf der lauten Jagd dürfen ausser Stöberhunden, Laufhunden, Erdhunden und
-Bracken nur Jagdhunde mit einer W iderristhöhe bis 42 cm verwendet werden.
-3
-Für die Apportier- und Vorsteharbeit, die Baujagd und Drückjagden auf
-Schwarzwild dürfen alle für den vorgesehenen Einsatzzweck geprüften Jagdhunderassen verwendet werden.2
-4
-Erfüllen die aufgeführten Hunde die geforderte Bedingung des Kurzjagens
-nicht, so kann die Jagdaufsicht deren Verwendung auf der Jagd verbieten.
-5
-Der Einsatz von schwarzwildtauglichen Hunden für Drück- und kurze Bewegungsjagden nach Ablauf der lauten Jagd muss von der Fachstelle bewilligt
-werden.
-§ 17
-Kirrungen
-1
-In der Regel darf nicht mehr als eine Kirrung pro 100 ha Waldfläche angelegt
-werden.
-2
-An den Kirrungen dürfen ausschliesslich einheimische Futtermittel, wie beispielsweise Mais, als Lockfutter ausgebracht werden.
-3
-Die ausgebrachte Futtermenge darf, bezogen auf deren Trockengehalt und die
-Grösse der Kirrung, höchstens ein Kilo pro Tag betragen.
-4
-Die Fachstelle kann die Anzahl, Lage und den Betrieb von Kirrungen beschränken.
-1
-2
-
-Fassung vom 26. Februar 2013 (GS 38.64), in Kraft seit 1. April 2013.
-Fassung vom 26. Februar 2013 (GS 38.64), in Kraft seit 1. April 2013.
-
-91 - 1.9.2013
-
-6
-
-520.11
-
-5
-
-Kirrungen dürfen nur betrieben werden, wenn an diesen im Verlauf des Jagdjahres aktiv auf Schwarzwild gejagt wird.1
-
-C.
-
-Jagdaufsicht
-
-§ 18
-Aufgaben der Jagdaufsicht
-Die Jagdaufseherinnen und Jagdaufseher überwachen ihr Jagdrevier. Ihnen
-obliegen insbesondere:
-a. die Überwachung der Jagdvorschriften;
-b. die Kontrolle der Jagdberechtigung (Jagdpasskontrolle);
-c. die Aufsicht über den Jagdbetrieb und die waidgerechte Jagdausübung;
-d. die Überwachung der Einhaltung der Schonzeiten der jagdbaren Arten,
-Kontrolle der verwendeten Waffen und der zur Jagd zugelassenen Hunde;
-e. die Überwachung des Reviers vor Störungen, wildernden Hunden und Katzen;
-f. das Erlösen von Fallwild mittels Fangschuss;
-g. das Behändigen von Fallwild.
-
-1
-
-2
-
-Die Jagdaufsicht ist verpflichtet, von allen ihnen zur Kenntnis gelangenden
-Jagdvergehen der Fachstelle Anzeige zu machen und diejenigen Massnahmen
-zu ergreifen, die zur Feststellung des Täters oder der Täterin und des Tatbestandes sowie zur Abwehr weiteren Schadens dienlich sind.
-3
-Die Fachstelle kann die Jagdaufsicht bei Bedarf mit besonderen Aufgaben
-beauftragen.
-4
-Die Direktion entscheidet, welche besonderen Aufgaben der Jagdaufsicht
-vergütet werden.
-§ 19
-Schutz und Strafbarkeit der Jagdaufsicht
-Jagdaufseherinnen und Jagdaufseher, die ihren gesetzlichen Pflichten nachkommen und zum Nachteil der Jagdgesellschaften oder der Jagdberechtigten
-strafrechtliche Handlungen verzeigen, dürfen von der Jagdgesellschaft nicht
-ausgeschlossen werden.
-§ 20
-Befugnisse der Jagdaufsicht
-1
-Die Jagdaufsicht darf:
-a. das ganze Jahr das Revier mit der W affe begehen und wenn nötig kranke
-oder verletzte Tiere erlegen;
-b. zivile Transportfahrzeuge, Rucksäcke, W aidtaschen oder andere Behältnisse
-bei Verdacht auf eine strafbare Handlung untersuchen sowie verwendete
-Jagdgeräte sicherstellen;
-1
-
-Ergänzung vom 26. Februar 2013 (GS 38.64), in Kraft seit 1. April 2013.
-
-91 - 1.9.2013
-
-7
-
-520.11
-
-c. getroffene W ildschadenverhütungsmassnahmen überprüfen.
-2
-Im Interesse der Hege, der Tierseuchenbekämpfung oder der W ildschadenverhütung ist die Jagdaufsicht berechtigt, Haarraubwild, Rabenkrähen, Elstern,
-Eichelhäher und verwilderte Haustauben und verwilderte Katzen im von ihr
-überwachten Revier zu erlegen. Vorbehalten bleiben besondere W eisungen der
-Fachstelle.
-
-§ 21
-Aus- und Weiterbildung der Jagdaufsicht
-Jagdaufseherinnen und Jagdaufseher werden von der Fachstelle in ihre Aufgaben eingeführt.
-2
-Die Fachstelle führt regelmässig W eiterbildungsveranstaltungen für die Jagdaufsicht durch.
-
-1
-
-D.
-
-Schutz des Wildes vor Störung
-
-§ 22
-Geschützte Tiere
-Zusätzlich zu den bundesrechtlich geschützten Tieren sind im Kanton folgende
-Tiere geschützt:
-a. Edelmarder;
-b. Birkhuhn;
-c. Rebhuhn;
-d. Kolkrabe;
-e. W aldschnepfe;
-f. Haubentaucher;
-g. Blässhuhn;
-h. ...1
-i. alle W ildenten, ausser der Stockente.
-§ 23
-Wildruhegebiete
-1
-Als übermässige Aktivitäten in W ildruhegebieten gelten bewilligungspflichtige
-Veranstaltungen im W ald. In der Regel darf nicht mehr als einmal pro Jahr eine
-solche Veranstaltung durch ein W ildruhegebiet führen.
-2
-In W ildruhegebieten dürfen die W ege nicht verlassen werden. Davon ausgenommen sind forstliche, landwirtschaftliche, hegerische und jagdliche Tätigkeiten.
-2 bis
-...2
-3
-In W ildruhegebieten dürfen keine jagdlichen Einrichtungen erstellt werden.
-Davon ausgenommen sind Salzlecken.3
-1
-2
-3
-
-Aufgehoben am 26. Februar 2013 (GS 38.64), mit Wirkung ab 1. April 2013.
-Aufgehoben am 26. Februar 2013 (GS 38.64), mit Wirkung ab 1. April 2013.
-Fassung vom 26. Februar 2013 (GS 38.64), in Kraft seit 1. April 2013.
-
-91 - 1.9.2013
-
-8
-
-520.11
-
-4
-
-...1
-In W ildruhegebieten darf in der Regel pro Jahr höchstens eine Treibjagd stattfinden. Dabei dürfen die Jagdhunde unangeleint geführt werden.2
-6
-Die Fachstelle kann zum Beispiel aus seuchenpolizeilichen Gründen oder bei
-zu grossen Tierbeständen eine intensivere Bejagung in W ildruhegebieten anordnen oder jagdliche Einrichtungen bewilligen.3
-7
-Die Fachstelle gibt den Gemeinden die Schilder für die Kennzeichnung der
-W ildruhegebiete zum Selbstkostenpreis ab.
-
-5
-
-§ 24
-Schutz des Wildes vor Hunden
-1
-Unter W ildern versteht man das Jagen, Hetzen und Reissen von Wild durch
-Hunde. Davon ausgenommen ist der Einsatz von Jagdhunden gemäss § 29
-Jagdgesetz.
-2
-Die Jagdaufsicht hat die Hundehalterin bzw. den Hundehalter eines wildernden
-bzw. streunenden Hundes schriftlich zu verwarnen sowie die Fachstelle und die
-Jagdgesellschaft über den Sachverhalt und die erfolgte Verwarnung schriftlich zu
-orientieren.
-3
-Hunde können bis zur Klärung der Besitzverhältnisse oder Klärung des Tatbestandes vorübergehend auf Kosten der Hundehalterin bzw. des Hundehalters
-verwahrt werden.
-4
-Hunde, die nicht eingefangen werden können und deren Besitzerin oder Besitzer trotz Bemühungen nicht ausfindig gemacht werden kann, dürfen von der
-Jagdaufsicht abgeschossen werden.
-§ 24a 4
-Ausnahmen vom Fütterungsverbot für Wildtiere
-1
-Nicht unter das Fütterungsverbot fällt das massvolle Füttern von W asserwild
-wie Enten und Schwäne mit zum Beispiel Brotresten.
-2
-Die Fachstelle kann in begründeten Fällen das Füttern von wildlebenden
-Säugetieren und Vögeln bewilligen oder anordnen.
-
-E.
-
-Wildschadenverhütungsmassnahmen im Wald und
-landwirtschaftlichen Kulturen
-
-§ 25
-Beiträge für Massnahmen im Wald
-Massgebend für die Beitragsleistungen sind die Zaunlänge bei Einzäunungen
-und die Stückzahl beim Einzelschutz.
-2
-Der Beitrag pro Laufmeter Zaun oder pro Einzelschutz beträgt 12 Franken.
-
-1
-
-1
-2
-3
-4
-
-Aufgehoben am 26. Februar 2013 (GS 38.64), mit Wirkung ab 1. April 2013.
-Fassung vom 26. Februar 2013 (GS 38.64), in Kraft seit 1. April 2013.
-Fassung vom 25. Januar 2011 (GS 37.379), in Kraft seit 1. März 2011.
-Ergänzung vom 26. Februar 2013 (GS 38.64), in Kraft seit 1. April 2013.
-
-91 - 1.9.2013
-
-9
-
-520.11
-
-3
-
-Die Beitragshöhe darf den Betrag von 30 Fr. je Pachtjahr und Hektare besitzende Waldfläche nicht überschreiten.
-4
-Der diesen Betrag übersteigende Aufwand geht zu Lasten der W aldeigentümerin oder des W aldeigentümers. Er darf nicht auf das folgende Pachtjahr übertragen werden.
-5
-Für Zäune, die innerhalb von 10 Jahren auf gleicher Fläche ein zweites Mal
-erstellt werden, reduzieren sich die Ansätze um die Hälfte.
-§ 26
-Pflichten der Waldeigentümerin oder des Waldeigentümers
-Die W aldeigentümerin bzw. der W aldeigentümer orientiert vor der Ausführung
-von W ildschadenverhütungsmassnahmen das Forstamt beider Basel und die
-Jagdgesellschaft über Grösse, Ort und Dringlichkeit der vorgesehenen Massnahmen.
-2
-Mit dem Bezug von Beiträgen verpflichtet sich die W aldeigentümerin oder der
-W aldeigentümer, die getätigten W ildschadenverhütungsmassnahmen sachgemäss zu unterhalten und zu pflegen.
-3
-Einzäunungen, die nicht mehr notwendig sind, müssen entfernt werden.
-
-1
-
-§ 27
-Verfahren
-1
-Beitragsgesuche sind der Fachstelle einzureichen.
-2
-Gestützt auf die Verfügung der Fachstelle leisten die Gemeinden und die
-Jagdgesellschaften ihre anteilsmässigen Beiträge den W aldeigentümern, die die
-W ildschadenverhütungsmassnahmen getroffen haben.
-§ 28
-Beiträge für Massnahmen in landwirtschaftlichen Kulturen
-1
-Der Kanton leistet einmalige Beiträge an Wildschadenverhütungsmassnahmen
-in neu erstellten Halb- und Niederstammanlagen, Rebanlagen und Spezialkulturen wie zum Beispiel Strauchbeeren wenn:
-a.1 beim Flächenschutz Obstanlagen mindestens 40 Aren, Rebanlagen und
-Spezialkulturen mindestens 20 Aren Fläche aufweisen;
-b. beim Einzelschutz die Anpflanzungen bei Halb- und Niederstammanlagen
-mindestens 100 Bäume und bei Hochstammanlagen mindestens 50 Bäume
-umfassen;
-c. die Zaunanlage der Baugesetzgebung entspricht;
-d. die Anlage vom Landwirtschaftlichen Zentrum Ebenrain in empfehlendem
-Sinne begutachtet worden ist.
-2
-
-Der Beitrag beträgt pro Laufmeter 3 Fr. für den Flächenschutz und 2 Fr. pro
-Baum für den Einzelschutz.
-
-1
-
-Fassung vom 25. Januar 2011 (GS 37.379), in Kraft seit 1. März 2011.
-
-91 - 1.9.2013
-
-10
-
-520.11
-
-§ 29
-
-Pflichten der Beitragsempfängerin bzw. des
-Beitragsempfängers
-1
-Die Beitragsempfängerin bzw. der Beitragsempfänger verpflichtet sich:
-a. den Zaun mit Diagonaldrahtgeflecht aus verzinktem Draht mit maximal 50
-mm Maschenweite, 2 mm Drahtstärke und 120 cm Breite oder aus stabilem
-Knotengitter, das nach unten engmaschiger wird, zu erstellen;
-b. bei einem Hasenschutz ein eng am Boden anliegendes Drahtgeflecht zu
-verwenden und darüber zwei Fangdrähte bis zur Gesamthöhe von 150 cm
-(kein Stacheldraht) zu installieren;
-c. stabiles und dauerhaftes Pfahlmaterial im Abstand von ca. 4 m zu verwenden;
-d. keine Änderungen an der Anlage ohne Zustimmung der Fachstelle vorzunehmen, ansonsten die Beiträge ganz oder teilweise zurückzuerstatten sind;
-e. die Anlage sachgemäss zu unterhalten und zu pflegen.
-2
-
-Die Einzäunung bzw. die Anlage darf in den ersten 15 Jahren nur auf Antrag
-des Landwirtschaftlichen Zentrums Ebenrain und im Einverständnis mit der
-Fachstelle entfernt werden.
-§ 30
-
-Angemessene Wildschadenverhütungsmassnahmen in
-landwirtschaftlichen Kulturen
-1
-Angemessene Verhütungsmassnahmen müssen getroffen werden bei:
-a.1 Spezialkulturen
-b. bei Maiskulturen nach einem festgestellten Schaden;
-c. auf Anordnung der Fachstelle.
-2 2
-
-Angemessene Verhütungsmassnahmen sind:
-a. Bei Maiskulturen Einzäunungen mit einem ersten Draht zwischen 15 - 25 cm
-und einem zweiten Draht zwischen 45 - 50 cm über Boden oder straff gespannte Flexinetze und mindestens 4000 Volt Spannung bei beiden Einzäunungssystemen.
-b. Bei Spezialkulturen Einzäunungen die das Eindringen von W ild wirksam
-verhindern.
-3
-
-Die Einzäunungen müssen fachgerecht unterhalten werden.
-
-F.
-
-Selbsthilfemassnahmen
-
-§ 31
-Angehbare Tiere und Vögel
-Tiere und Vögel, die im Rahmen der Selbsthilfe erlegt oder sonst wie abgewehrt
-werden können, sind:
-1
-2
-
-Fassung vom 25. Januar 2011 (GS 37.379), in Kraft seit 1. März 2011.
-Fassung vom 26. Februar 2013 (GS 38.64), in Kraft seit 1. April 2013.
-
-91 - 1.9.2013
-
-11
-
-520.11
-
-a. mit Bewilligung Rabenkrähen, Elstern, Eichelhäher und verwilderte Haustauben;
-b.1 ohne Bewilligung Haarraubwild (Fuchs, Dachs und Marder).
-§ 32
-Hilfsmittel
-Hilfsmittel für die Selbsthilfe sind Kastenfallen, Jagdwaffen und Kleinkalibergewehre.
-2
-Selbsthilfemassnahmen gegen Haarraubwild sind nur innerhalb von Gebäuden
-und deren unmittelbaren Umgebung zulässig und dürfen die Sicherheit von
-Personen und Eigentum nicht gefährden.
-
-1
-
-§ 33
-Berechtigte Personen
-Die Eigentümerin oder der Eigentümer, bei landwirtschaftlichen Betrieben die
-Pächterin oder der Pächter, sind berechtigt, Selbsthilfemassnahmen zu treffen,
-wenn dies zum Schutz seiner Tiere, Liegenschaft oder landwirtschaftlichen
-Kulturen erforderlich ist.
-
-1
-
-G.
-
-Vergütung von Wildschäden
-
-§ 34
-Schadenvergütung
-Die Abschätzung von Schäden, welche durch jagdbare Tiere an W ald, landwirtschaftlichen Kulturen und Nutztieren angerichtet werden, erfolgt nach anerkannten Richtlinien der Verbände der Land- und Forstwirtschaft. In besonderen Fällen
-kann die Fachstelle Sachverständige beiziehen.
-2
-Für die Instandstellung von Kulturen setzt sich die Vergütung aus 35 Franken
-pro Person und Stunde und den Maschinenkosten gemäss FAT-Tarif zusammen.2
-3
-Sind die Verhütungsmassnahmen nicht, unvollständig oder nur unzweckmässig
-getroffen worden, die periodische Wartung unterlassen oder der W ildschaden
-nicht sofort nach dessen Feststellung gemeldet worden, so wird der angerichtete
-Schaden zur Hälfte vergütet.3
-4
-Die Vergütung entfällt:
-a. bei Schäden in Kulturen, die nicht oder nur teilweise geerntet oder eingebracht wurden;
-b. bei Feldern und W iesen, für die eine Schadenvergütung geltend gemacht
-wird, die aber vor der Abschätzung innert der gesetzlichen Frist von drei
-Arbeitstagen wieder hergerichtet oder geerntet wurden;
-1
-
-1
-2
-3
-
-Fassung vom 26. Februar 2013 (GS 38.64), in Kraft seit 1. April 2013.
-Fassung vom 25. Januar 2011 (GS 37.379), in Kraft seit 1. März 2011.
-Fassung vom 26. Februar 2013 (GS 38.64), in Kraft seit 1. April 2013.
-
-91 - 1.9.2013
-
-12
-
-520.11
-
-c. bei Nachfolgekulturen auf einem nicht sauber abgeräumten Maisfeld, wenn
-die Nachfolgekultur nicht angemessen eingezäunt wurde;
-d. ab dem dritten Schaden bei derselben Kultur, wenn die angeordneten Verhütungsmassnahmen nicht getroffen worden sind.
-5
-
-Als Bagatellfälle ohne Entschädigung gelten Schäden, die 125 Franken nicht
-übersteigen. Bei diesen Bagatellfällen wird kein Schätzungsverfahren eingeleitet.1
-6
-Die Kulturschäden werden nach der Wegleitung für die Schätzung von Kulturen
-zum mittleren Ertragswert vergütet. Bei ertragsschwachen Kulturen bleibt ein
-entsprechender Abzug vorbehalten.
-
-H.
-
-Fehlabschüsse
-
-§ 35
-Begriff
-1
-Ein Fehlabschuss liegt vor, wenn von jagdbaren Tieren:
-a. führende Muttertiere versehentlich erlegt worden sind, deren Jungtiere noch
-nicht selbständig sind und auf den Schutz des Muttertieres angewiesen sind
-(Laktation, Schutz);
-b. solche in deren Schonzeit versehentlich erlegt worden sind.
-2
-
-Der Abschuss von geschützten Tieren gilt nicht als Fehlabschuss und muss zur
-Anzeige gebracht werden.
-
-§ 36
-Gebühren
-Die Fachstelle verfügt bei einem Fehlabschuss eine Gebühr von:
-a. 100% des Verwertungserlöses, wenn innerhalb der letzten 12 Monate keine
-weiteren Fehlabschüsse des Jagdberechtigten verzeichnet sind;
-b. 50% des Verwertungserlöses, wenn innerhalb der letzten 18 Monate keine
-weiteren Fehlabschüsse des Jagdberechtigten verzeichnet sind;
-c. 20% des Verwertungserlöses, wenn innerhalb der letzten 24 Monate keine
-weiteren Fehlabschüsse des Jagdberechtigten verzeichnet sind.
-
-1
-
-2
-
-Zwei und mehr Fehlabschüsse innerhalb von 12 Monaten werden zur Anzeige
-gebracht.
-3
-Keine Gebühr wird erhoben, wenn glaubhaft dargelegt werden kann, dass die
-allgemein üblichen jagdlichen Vorsichtsmassnahmen getroffen worden sind.2
-
-1
-2
-
-Fassung vom 26. Februar 2013 (GS 38.64), in Kraft seit 1. April 2013.
-Ergänzung vom 21. Oktober 2008 (GS 36.793), in Kraft seit 15. November 2008.
-
-91 - 1.9.2013
-
-13
-I.
-
-520.11
-Gebühren
-
-§ 37
-Jagdpassgebühren
-1
-Die Gebühren betragen für den:
-a. Jahresjagdpass
-60 Fr.
-b. Tagesjagdpass
-25 Fr.
-2
-
-Der Beitrag an die Vergütung und Verhütung von W ildschäden beträgt beim
-a. Jahresjagdpass
-125 Fr.
-b. Tagesjagdpass
-20 Fr.
-3
-
-Doppelpächterinnen und Doppelpächter haben, wenn die Reviere jagdlich nicht
-zusammengelegt sind, den Beitrag an die Vergütung und Verhütung von Wildschäden für beide Reviere zu entrichten.
-4
-Für nicht oder nur teilweise benützte Jagdpässe kann keine Rückerstattung
-geltend gemacht werden.
-5
-Bei Tagesjagdpässen wird im Verhinderungsfall und Abmeldung vor dem
-betreffenden Jagdtag ein Ersatzdatum gewährt.
-§ 38
-Bestätigungen und Bewilligungen
-Für von den Jagdberechtigten angeforderte Jagdfähigkeitsausweise, Duplikate
-von Jagdfähigkeitsausweisen, Diplomen und Jagdpässen und Bestätigungen wie
-z.B. der Jagdberechtigung oder einer abgeschlossenen Versicherung beträgt die
-Gebühr 25 Franken.
-2
-Die Gebühr beträgt für die:
-a. Abschussbewilligungen für angehbare Vögel
-25 Fr.
-b. die Haltebewilligung für geschützte Tiere
-25 bis 50 Fr.
-
-1
-
-J.
-
-Schlussbestimmungen
-
-§ 39
-Aufhebung bisherigen Rechts
-Aufgehoben werden:
-a. die Jagdverordnung vom 30. März 1993 1 ;
-b. die Verordnung vom 26. Februar 2002 2 über die Jagdpassgebühren, W ildschadenzuschläge sowie Gebühren von Jagdfähigkeitsausweisen,
-Abschuss- und Haltebewilligungen (Jagdgebührenverordnung).
-§ 40
-Inkrafttreten
-Diese Verordnung tritt am 1. Januar 2008 in Kraft.
-1
-2
-
-GS 31.211, SGS 520.11
-GS 34.435, SGS 521.21
-
-91 - 1.9.2013
-
-14
-
-520.11
-
-Vademekum
-Erlasstitel
-
-Verordnung
-über die Jagd und den Schutz wildlebender Säugetiere
-und Vögel (Jagdverordnung)
-
-SGS-Nr.
-
-520.11
-
-GS-Nr.
-
-36.0358
-
-Erlass-Datum
-
-30. Oktober 2007
-
-In Kraft seit
-
-1. Januar 2008
-
-Inkrafttreten der
-letzten Änderung
-
-1. April 2013
-
-> Übersicht Systematische Gesetzessammlung BL: http://www.bl.ch/lex
-
-91 - 1.9.2013
+
+# 1 Allgemeine Bestimmungen
+
+###### § 1 Zuständigkeit
+
+<sup>1</sup> Die zuständige Direktion ist die Volkswirtschafts- und Gesundheitsdirektion (kurz: Direktion). \*
+
+<sup>2</sup> Die zuständige Fachstelle ist das Veterinär-, Jagd- und Fischereiwesen (kurz: Fachstelle).
+
+###### § 2 Jagdplanung
+
+<sup>1</sup> Die Fachstelle erarbeitet in enger Zusammenarbeit mit den Jagdberechtigten Jagdkonzepte zur nachhaltigen Nutzung der Wildtierbestände, insbesondere für:
+
+- a. das Schwarzwild;
+- b. das Gamswild;
+- c. das Rehwild;
+- d. das Rotwild.
+
+###### § 3 Jagd- und Revierschätzungskommission
+
+<sup>1</sup> In der Kommission sind vertreten mit:
+
+- a. 4 Personen die Einwohnergemeinden;
+- b. 1 Person die Bürgergemeinden;
+- c. 2 Personen die Jagdberechtigten;
+- d. 1 Person die Waldwirtschaft;
+- e. 1 Person die Fachorganisationen des Naturschutzes;
+- f. 1 Person die Landwirtschaft;
+- g. 1 Person das Forstamt;
+- h. 1 Person die Fachstelle.
+
+###### § 3a \* Nachweis der Schiessfertigkeit
+
+<sup>1</sup> Die Schiessfertigkeit muss jährlich nachgewiesen werden.
+
+<sup>2</sup> Die Schiessfertigkeit wird nachgewiesen:
+
+- a. für die Jagd auf stehende Ziele mit der Kugel;
+- b. für die Jagd auf bewegliche Ziele mit Schrot.
+
+<sup>3</sup> Die Schiessfertigkeit gilt als nachgewiesen, wenn:
+
+- a. mit der Kugel bei frei wählbarer Stellung auf 100 m Schussdistanz 4 aufeinanderfolgende Treffer erzielt werden; als Treffer gelten bei der St. Gallerscheibe Treffer im Trefferfeld, bei der Bockscheibe mit Ringeinteilung Treffer von 8 und mehr Punkten;
+- b. mit Schrot bei stehender Stellung im Jagdanschlag auf 30 bis 35 m Schussdistanz 4 aufeinanderfolgende Treffer wechselseitig (links/rechts) erzielt werden; als Treffer gelten beim laufende Reh oder laufenden Fuchs (Kippscheibe mit 3 Klappen), wenn die vordere und/oder mittlere Klappe fällt.
+
+<sup>5</sup> Nicht abgegebene Schüsse durch Betätigen des falschen Abzuges oder Schiessen mit gesicherter Waffe gelten als 0.
+
+<sup>6</sup> Das Schiessprogramm auf stehende oder bewegliche Ziele kann beliebig oft wiederholt werden.
+
+<sup>7</sup> Gleichwertige ausserkantonale oder ausländische Schiessnachweise werden anerkannt.
+
+###### § 3b \* Jagdberechtigung und Schiessnachweis
+
+<sup>1</sup> Wer den Schiessnachweis nicht erbringt, wird von der Jagdberechtigung ausgeschlossen.
+
+<sup>2</sup> Der Schiessnachweis mit Schrot auf bewegliche Ziele berechtigt zur Teilnahme an der lauten Jagd und an Drückjagden.
+
+<sup>3</sup> Der Schiessnachweis mit der Kugel auf stehende Ziele berechtigt zur Ausübung der Ansitzjagd und Pirsch.
+
+###### § 3c \* Kontrolle des Schiessnachweises
+
+<sup>1</sup> Der Schiessnachweis für das kommende Jagdjahr muss der Fachstelle spätestens 2 Monate vor Ablauf des laufenden Jagdjahres belegt werden.
+
+<sup>2</sup> Der Nachweis erfolgt durch:
+
+- a. die Jagdberechtigten selbst durch Zustellen des Schiessprotokolls auf dem Postweg oder elektronischem Weg;
+- b. JagdBaselland auf dem elektronischen Weg in Form einer Tabelle, wenn der Schiessnachweis bei JagdBaselland absolviert worden ist.
+
+<sup>3</sup> JagdBaselland erhält für die Durchführung und Kontrolle des Schiessnachweises für im Kanton Basel-Landschaft Jagdberechtigte eine Vergütung von CHF 30.
+
+###### § 4 Anerkennung ausländischer Jagdprüfungen
+
+<sup>1</sup> Anerkannt werden ausländische Jagdprüfungen, wenn die Prüfungsanforderungen mit jenen des Kantons Basel-Landschaft vergleichbar sind.
+
+<sup>2</sup> Die Fachstelle führt eine Liste der Länder mit anerkannten Jagdprüfungen.
+
+<sup>3</sup> Wer eine anerkannte ausländische Jagdprüfung absolviert hat, ist im Kanton Basel-Landschaft pachtberechtigt oder berechtigt, einen Jahresjagdpass zu lösen.
+
+<sup>4</sup> Wer eine nicht anerkannte ausländische Jagdprüfung absolviert hat, ist berechtigt, im Kanton Basel-Landschaft Tagesjagdpässe zu lösen.
+
+###### § 5 \* Anerkennung ausserkantonaler Jagdpässe
+
+<sup>1</sup> Als Tagesjagdpass für Gastjägerinnen und Gastjäger sind auf Drückjagden und der lauten Jagd persönliche, gültige Jagdpässe aller Kantone anerkannt.
+
+# 2 Jagdbetrieb
+
+###### § 6 Jagdwaffen
+
+<sup>1</sup> Als Jagdwaffen dürfen verwendet werden:
+
+- a. 1- oder mehrläufige Kugelgewehre;
+- b. Repetierkugelgewehre;
+- c. kombinierte Waffen mit 1 oder 2 Kugel- und Schrotläufen;
+- d. 1- oder mehrläufige Schrotflinten;
+- e. 2-schüssige, repetierbare und selbstladende Schrotflinten und 2-schüssige, selbstladende Kugelgewehre;
+- f. Faustfeuerwaffen, Einsteckläufe und Fangschussgeber für den Fangschuss auf kurze Distanzen.
+
+<sup>2</sup> Alle Jagdwaffen müssen mit einer Sicherungsmöglichkeit oder Handspannsystem ausgerüstet sein.
+
+<sup>3</sup> Die Verwendung von Schrotläufen mit grösserem Kaliber als 12 ist verboten.
+
+###### § 7 Munition
+
+<sup>1</sup> Beim Auftreffen auf das Wild müssen Jagdkugelpatronen folgende Minimalenergien aufweisen:
+
+- a. 1700 Joule bei Rot- und Schwarzwild;
+- b. 1500 Joule bei Gamswild;
+- c. 1000 Joule bei Rehwild;
+- d. 430 Joule bei Dachs, Fuchs, Feldhase, Wildkaninchen, Waschbär, Marderhund und verwilderte Hauskatze;
+- e. 100 Joule bei den übrigen jagdbaren Tieren.
+
+<sup>2</sup> Bei Schrotpatronen haben die Schrote folgende Durchmesser aufzuweisen:
+
+- a. 2,0 bis 3,0 mm für Jagd auf Flugwild;
+- b. 3,0 bis 4,0 mm für die Jagd auf Hase, Fuchs und Reh;
+- c. \* 4,0 mm für die Jagd auf den Dachs und das Schwarzwild.
+
+###### § 8 Einschränkungen in der Verwendung der Munition
+
+<sup>1</sup> Für die Jagd auf Rotwild und Gamswild sind Patronen mit Schrot und Posten verboten. \*
+
+<sup>2</sup> Die Verwendung von Flintenlaufgeschossen ist nur für die Jagd auf Schwarzwild erlaubt.
+
+<sup>3</sup> Beim Rehwild dürfen Patronen mit Schrot nur auf der lauten Jagd eingesetzt werden.
+
+<sup>4</sup> Beim Erlegen von Fallwild und für die Anbringung des Fangschusses dürfen Schrot- und Kugelpatronen eingesetzt werden, wenn sichergestellt ist, dass damit das Wild zuverlässig erlegt werden kann.
+
+<sup>5</sup> Für die Jagd auf Schwarzwild sind erlaubt: \*
+
+- a. Kugel- und Flintenlaufgeschosse für alle Altersklassen;
+- b. Schrot für Schwarzwild bis 30 kg Körpergewicht aufgebrochen auf der lauten Jagd und bei Drückjagden.
+
+###### § 9 \* Schussdistanzen
+
+<sup>1</sup> Die maximalen Schussdistanzen betragen:
+
+- a. 25 m für den Schrotschuss auf das Schwarzwild;
+- b. 35 m für den Schrotschuss auf anderes Wild als Schwarzwild und für Flintenlaufgeschosse;
+- c. 200 m für den Kugelschuss.
+
+###### § 10 \* Verwendung von Motorfahrzeugen
+
+<sup>1</sup> Die Jagd aus dem stehenden oder fahrenden Motorfahrzeug ist verboten.
+
+###### § 11 Ausnahmen vom Verbot der Sonntags- und Nachtjagd
+
+<sup>1</sup> Die Einzeljagd ist am 1. Mai, am 1. August, am Oster- und Pfingstmontag sowie am Stephanstag erlaubt.
+
+<sup>2</sup> Das Verfolgen und Erlegen kranker oder verletzter Tiere ist auch an öffentlichen Ruhetagen gemäss Gesetz vom 10. Juni 2010[^1] über die öffentlichen Ruhetage und den Sonntagsverkauf gestattet. \*
+
+<sup>3</sup> Schwarzwild, Fuchs und Dachs dürfen auch nachts bejagt werden. Schwarzwild darüber hinaus in der Nacht von Samstag auf Sonntag bis zum Anbruch der Dämmerung.
+
+###### § 12 \* Laute Jagd
+
+<sup>1</sup> Die laute Jagd ist eine Gesellschaftsjagd, bei der das Wild durch Treiber und Hunde zur Flucht veranlasst wird und so vor die Schützen kommt.
+
+<sup>2</sup> Die laute Jagd darf in der Zeit vom 1. Oktober bis 15. Dezember ausgeübt werden.
+
+###### § 12a \* Drückjagd
+
+<sup>1</sup> Die Drückjagd ist eine Gesellschaftsjagd mit 3 oder mehr Jagdberechtigten, bei der das Wild durch möglichst wenig Beunruhigung durch die Treiber vor die Schützen gebracht wird. \*
+
+<sup>2</sup> Drückjagden dürfen im vorgesehenen Revierteil nicht durchgeführt werden, wenn in diesem die geschlossene Schneedecke eine Höhe von mehr als 20 cm aufweist.
+
+<sup>3</sup> Drückjagden dürfen durchgeführt werden:
+
+- a. ausschliesslich auf Schwarzwild aller Altersklassen, wenn Schwarzwild vorher im entsprechenden Revierteil bestätigt worden ist;
+- b. bei Bedarf in landwirtschaftlichen Kulturen, vom 1. Juli bis 30. September;
+- c. höchstens 1-mal pro Kalenderwoche auf dem Feld und im Wald, vom 16. Dezember bis 31. Januar.
+
+<sup>4</sup> In begründeten Fällen kann die Fachstelle mehr als 1 Drückjagd pro Kalenderwoche bewilligen.
+
+<sup>5</sup> Der Einsatz von Hunden ist bewilligungspflichtig.
+
+###### § 13 Schonzeiten
+
+<sup>1</sup> Für das Rehwild gelten die Schonzeiten wie folgt:
+
+- a. Rehbock: 1. Januar bis 30. April;
+- b. \* Rehgeiss: 1. Januar bis 15. September;
+- c. \* Rehkitz: 1. Januar bis 31. August;
+- d. Schmalreh: 1. Januar bis 30. April und 16. Juni bis 14. August;
+- e. Galtgeissen: 1. Januar bis 14. August.
+
+<sup>2</sup> Für Rotwild und Fasanen gilt eine ganzjährige Schonzeit.
+
+<sup>3</sup> Für das Gamswild gilt unter Berücksichtigung der Schonzeit nach Bundesgesetzgebung der besondere Abschussplan der Fachstelle. \*
+
+<sup>4</sup> Mit Ausnahme der zusätzlich geschützten Tiere gemäss § 22 gelten für die übrigen jagdbaren Tiere die Schonzeiten gemäss der Bundesgesetzgebung.
+
+###### § 14 Aufjagen, Anlocken und Verfolgen von Wild, Hochsitze
+
+<sup>1</sup> Aufjagen und Anlocken von Wild ausserhalb des Reviers ist untersagt.
+
+<sup>2</sup> Die zwingende Nachsuche über die Reviergrenze ist gestattet.
+
+<sup>3</sup> Die Jagdgesellschaften haben die Aneignung von Wild über die Reviergrenzen hinaus schriftlich zu vereinbaren.
+
+<sup>4</sup> Die Jagdgesellschaften vereinbaren schriftlich den Standort von festen Reviereinrichtungen, wenn diese näher als 100 m an die gemeinsame Reviergrenze zu stehen kommen.
+
+###### § 15 Einsatz verbotener Hilfsmittel
+
+<sup>1</sup> Die Fachstelle kann den Einsatz verbotener Hilfsmittel erlauben.
+
+###### § 16 Verbot bestimmter Hunde
+
+<sup>1</sup> Auf der Jagd dürfen keine Hunde verwendet werden, die das Wild anhaltend verfolgen oder hetzen.
+
+<sup>2</sup> Auf der lauten Jagd dürfen ausser Stöberhunden, Laufhunden, Erdhunden und Bracken nur Jagdhunde mit einer Widerristhöhe bis 42 cm verwendet werden.
+
+<sup>3</sup> Für die Apportier- und Vorsteharbeit, die Baujagd und Drückjagden auf Schwarzwild dürfen alle für den vorgesehenen Einsatzzweck geprüften Jagdhunderassen verwendet werden. \*
+
+<sup>4</sup> Erfüllen die aufgeführten Hunde die geforderte Bedingung des Kurzjagens nicht, so kann die Jagdaufsicht deren Verwendung auf der Jagd verbieten.
+
+<sup>5</sup> Der Einsatz von schwarzwildtauglichen Hunden für Drück- und kurze Bewegungsjagden nach Ablauf der lauten Jagd muss von der Fachstelle bewilligt werden.
+
+###### § 17 Kirrungen
+
+<sup>1</sup> In der Regel darf nicht mehr als 1 Kirrung pro 100 ha Waldfläche angelegt werden.
+
+<sup>2</sup> An den Kirrungen dürfen ausschliesslich einheimische Futtermittel, wie beispielsweise Mais, als Lockfutter ausgebracht werden.
+
+<sup>3</sup> Die ausgebrachte Futtermenge darf, bezogen auf deren Trockengehalt und die Grösse der Kirrung, höchstens 1 kg pro Tag betragen.
+
+<sup>4</sup> Die Fachstelle kann die Anzahl, Lage und den Betrieb von Kirrungen beschränken.
+
+<sup>5</sup> Kirrungen dürfen nur betrieben werden, wenn an diesen im Verlauf des Jagdjahres aktiv auf Schwarzwild gejagt wird. \*
+
+# 3 Jagdaufsicht
+
+###### § 18 Aufgaben der Jagdaufsicht
+
+<sup>1</sup> Die Jagdaufseherinnen und Jagdaufseher überwachen ihr Jagdrevier. Ihnen obliegen insbesondere:
+
+- a. die Überwachung der Jagdvorschriften;
+- b. die Kontrolle der Jagdberechtigung (Jagdpasskontrolle);
+- c. die Aufsicht über den Jagdbetrieb und die waidgerechte Jagdausübung;
+- d. die Überwachung der Einhaltung der Schonzeiten der jagdbaren Arten, Kontrolle der verwendeten Waffen und der zur Jagd zugelassenen Hunde;
+- e. die Überwachung des Reviers vor Störungen, wildernden Hunden und Katzen;
+- f. das Erlösen von Fallwild mittels Fangschuss;
+- g. das Behändigen von Fallwild.
+
+<sup>2</sup> Die Jagdaufsicht ist verpflichtet, von allen ihnen zur Kenntnis gelangenden Jagdvergehen der Fachstelle Anzeige zu machen und diejenigen Massnahmen zu ergreifen, die zur Feststellung des Täters oder der Täterin und des Tatbestandes sowie zur Abwehr weiteren Schadens dienlich sind.
+
+<sup>3</sup> Die Fachstelle kann die Jagdaufsicht bei Bedarf mit besonderen Aufgaben beauftragen.
+
+<sup>4</sup> Die Direktion entscheidet, welche besonderen Aufgaben der Jagdaufsicht vergütet werden.
+
+###### § 19 Schutz und Strafbarkeit der Jagdaufsicht
+
+<sup>1</sup> Jagdaufseherinnen und Jagdaufseher, die ihren gesetzlichen Pflichten nachkommen und zum Nachteil der Jagdgesellschaften oder der Jagdberechtigten strafrechtliche Handlungen verzeigen, dürfen von der Jagdgesellschaft nicht ausgeschlossen werden.
+
+###### § 20 Befugnisse der Jagdaufsicht
+
+<sup>1</sup> Die Jagdaufsicht darf:
+
+- a. das ganze Jahr das Revier mit der Waffe begehen und, wenn nötig, kranke oder verletzte Tiere erlegen;
+- b. zivile Transportfahrzeuge, Rucksäcke, Waidtaschen oder andere Behältnisse bei Verdacht auf eine strafbare Handlung untersuchen sowie verwendete Jagdgeräte sicherstellen;
+- c. getroffene Wildschadenverhütungsmassnahmen überprüfen.
+
+<sup>2</sup> Im Interesse der Hege, der Tierseuchenbekämpfung oder der Wildschadenverhütung ist die Jagdaufsicht berechtigt, Haarraubwild, Rabenkrähen, Elstern, Eichelhäher und verwilderte Haustauben und verwilderte Katzen im von ihr überwachten Revier zu erlegen. Vorbehalten bleiben besondere Weisungen der Fachstelle.
+
+###### § 21 Aus- und Weiterbildung der Jagdaufsicht
+
+<sup>1</sup> Jagdaufseherinnen und Jagdaufseher werden von der Fachstelle in ihre Aufgaben eingeführt.
+
+<sup>2</sup> Die Fachstelle führt regelmässig Weiterbildungsveranstaltungen für die Jagdaufsicht durch.
+
+# 4 Schutz des Wildes vor Störung
+
+###### § 22 Geschützte Tiere
+
+<sup>1</sup> Zusätzlich zu den bundesrechtlich geschützten Tieren sind im Kanton folgende Tiere geschützt:
+
+- a. Edelmarder;
+- b. Birkhuhn;
+- c. Rebhuhn;
+- d. Kolkrabe;
+- e. Waldschnepfe;
+- f. Haubentaucher;
+- g. Blässhuhn;
+- h. \* ...
+- i. alle Wildenten, ausser der Stockente.
+
+###### § 23 Wildruhegebiete
+
+<sup>1</sup> Als übermässige Aktivitäten in Wildruhegebieten gelten bewilligungspflichtige Veranstaltungen im Wald. In der Regel darf nicht mehr als 1-mal pro Jahr eine solche Veranstaltung durch ein Wildruhegebiet führen.
+
+<sup>2</sup> In Wildruhegebieten dürfen die Wege nicht verlassen werden. Davon ausgenommen sind forstliche, landwirtschaftliche, hegerische und jagdliche Tätigkeiten.
+
+<sup>2<sup>bis</sup></sup> ... \*
+
+<sup>3</sup> In Wildruhegebieten dürfen keine jagdlichen Einrichtungen erstellt werden. Davon ausgenommen sind Salzlecken. \*
+
+<sup>4</sup> ... \*
+
+<sup>5</sup> In Wildruhegebieten darf in der Regel pro Jahr höchstens 1 Treibjagd stattfinden. Dabei dürfen die Jagdhunde unangeleint geführt werden. \*
+
+<sup>6</sup> Die Fachstelle kann zum Beispiel aus seuchenpolizeilichen Gründen oder bei zu grossen Tierbeständen eine intensivere Bejagung in Wildruhegebieten anordnen oder jagdliche Einrichtungen bewilligen. \*
+
+<sup>7</sup> Die Fachstelle gibt den Gemeinden die Schilder für die Kennzeichnung der Wildruhegebiete zum Selbstkostenpreis ab.
+
+###### § 24 Schutz des Wildes vor Hunden
+
+<sup>1</sup> Unter Wildern versteht man das Jagen, Hetzen und Reissen von Wild durch Hunde. Davon ausgenommen ist der Einsatz von Jagdhunden gemäss § 29 Jagdgesetz.
+
+<sup>2</sup> Die Jagdaufsicht hat die Hundehalterin bzw. den Hundehalter eines wildernden bzw. streunenden Hundes schriftlich zu verwarnen sowie die Fachstelle und die Jagdgesellschaft über den Sachverhalt und die erfolgte Verwarnung schriftlich zu orientieren.
+
+<sup>3</sup> Hunde können bis zur Klärung der Besitzverhältnisse oder Klärung des Tatbestandes vorübergehend auf Kosten der Hundehalterin bzw. des Hundehalters verwahrt werden.
+
+<sup>4</sup> Hunde, die nicht eingefangen werden können und deren Besitzerin oder Besitzer trotz Bemühungen nicht ausfindig gemacht werden kann, dürfen von der Jagdaufsicht abgeschossen werden.
+
+###### § 24a \* Ausnahmen vom Fütterungsverbot für Wildtiere
+
+<sup>1</sup> Nicht unter das Fütterungsverbot fällt das massvolle Füttern von Wasserwild wie Enten und Schwäne mit zum Beispiel Brotresten.
+
+<sup>2</sup> Die Fachstelle kann in begründeten Fällen das Füttern von wildlebenden Säugetieren und Vögeln bewilligen oder anordnen.
+
+# 5 Wildschadenverhütungsmassnahmen im Wald und landwirtschaftlichen Kulturen
+
+###### § 25 Beiträge für Massnahmen im Wald
+
+<sup>1</sup> Massgebend für die Beitragsleistungen sind die Zaunlänge bei Einzäunungen und die Stückzahl beim Einzelschutz.
+
+<sup>2</sup> Der Beitrag pro Laufmeter Zaun oder pro Einzelschutz beträgt CHF 12.
+
+<sup>3</sup> Die Beitragshöhe darf den Betrag von CHF 30 je Pachtjahr und Hektare besitzende Waldfläche nicht überschreiten.
+
+<sup>4</sup> Der diesen Betrag übersteigende Aufwand geht zulasten der Waldeigentümerin oder des Waldeigentümers. Er darf nicht auf das folgende Pachtjahr übertragen werden.
+
+<sup>5</sup> Für Zäune, die innerhalb von 10 Jahren auf gleicher Fläche ein 2. Mal erstellt werden, reduzieren sich die Ansätze um die Hälfte.
+
+###### § 26 Pflichten der Waldeigentümerin oder des Waldeigentümers
+
+<sup>1</sup> Die Waldeigentümerin bzw. der Waldeigentümer orientiert vor der Ausführung von Wildschadenverhütungsmassnahmen das Forstamt beider Basel und die Jagdgesellschaft über Grösse, Ort und Dringlichkeit der vorgesehenen Massnahmen.
+
+<sup>2</sup> Mit dem Bezug von Beiträgen verpflichtet sich die Waldeigentümerin oder der Waldeigentümer, die getätigten Wildschadenverhütungsmassnahmen sachgemäss zu unterhalten und zu pflegen.
+
+<sup>3</sup> Einzäunungen, die nicht mehr notwendig sind, müssen entfernt werden.
+
+###### § 27 Verfahren
+
+<sup>1</sup> Beitragsgesuche sind der Fachstelle einzureichen.
+
+<sup>2</sup> Gestützt auf die Verfügung der Fachstelle leisten die Gemeinden und die Jagdgesellschaften ihre anteilsmässigen Beiträge den Waldeigentümern, die die Wildschadenverhütungsmassnahmen getroffen haben.
+
+###### § 28 Beiträge für Massnahmen in landwirtschaftlichen Kulturen
+
+<sup>1</sup> Der Kanton leistet 1-malige Beiträge an Wildschadenverhütungsmassnahmen in neu erstellten Halb- und Niederstammanlagen, Rebanlagen und Spezialkulturen wie zum Beispiel Strauchbeeren wenn:
+
+- a. \* beim Flächenschutz Obstanlagen mindestens 40 Aren, Rebanlagen und Spezialkulturen mindestens 20 Aren Fläche aufweisen;
+- b. beim Einzelschutz die Anpflanzungen bei Halb- und Niederstammanlagen mindestens 100 Bäume und bei Hochstammanlagen mindestens 50 Bäume umfassen;
+- c. die Zaunanlage der Baugesetzgebung entspricht;
+- d. die Anlage vom Landwirtschaftlichen Zentrum Ebenrain in empfehlendem Sinne begutachtet worden ist.
+
+<sup>2</sup> Der Beitrag beträgt pro Laufmeter CHF 3 für den Flächenschutz und CHF 2 pro Baum für den Einzelschutz.
+
+###### § 29 Pflichten der Beitragsempfängerin bzw. des Beitragsempfängers
+
+<sup>1</sup> Die Beitragsempfängerin bzw. der Beitragsempfänger verpflichtet sich:
+
+- a. den Zaun mit Diagonaldrahtgeflecht aus verzinktem Draht mit maximal 50 mm Maschenweite, 2 mm Drahtstärke und 120 cm Breite oder aus stabilem Knotengitter, das nach unten engmaschiger wird, zu erstellen;
+- b. bei einem Hasenschutz ein eng am Boden anliegendes Drahtgeflecht zu verwenden und darüber zwei Fangdrähte bis zur Gesamthöhe von 150 cm (kein Stacheldraht) zu installieren;
+- c. stabiles und dauerhaftes Pfahlmaterial im Abstand von ca. 4 m zu verwenden;
+- d. keine Änderungen an der Anlage ohne Zustimmung der Fachstelle vorzunehmen, ansonsten die Beiträge ganz oder teilweise zurückzuerstatten sind;
+- e. die Anlage sachgemäss zu unterhalten und zu pflegen.
+
+<sup>2</sup> Die Einzäunung bzw. die Anlage darf in den ersten 15 Jahren nur auf Antrag des Landwirtschaftlichen Zentrums Ebenrain und im Einverständnis mit der Fachstelle entfernt werden.
+
+###### § 30 Angemessene Wildschadenverhütungsmassnahmen in landwirtschaftlichen Kulturen
+
+<sup>1</sup> Angemessene Verhütungsmassnahmen müssen getroffen werden bei:
+
+- a. \* Spezialkulturen;
+- b. bei Maiskulturen nach einem festgestellten Schaden;
+- c. auf Anordnung der Fachstelle.
+
+<sup>2</sup> Angemessene Verhütungsmassnahmen sind: \*
+
+- a. bei Maiskulturen Einzäunungen mit einem ersten Draht zwischen 15 - 25 cm und einem zweiten Draht zwischen 45 - 50 cm über Boden oder straff gespannte Flexinetze und mindestens 4000 Volt Spannung bei beiden Einzäunungssystemen;
+- b. bei Spezialkulturen Einzäunungen, die das Eindringen von Wild wirksam verhindern.
+
+<sup>3</sup> Die Einzäunungen müssen fachgerecht unterhalten werden.
+
+# 6 Selbsthilfemassnahmen
+
+###### § 31 Angehbare Tiere und Vögel
+
+<sup>1</sup> Tiere und Vögel, die im Rahmen der Selbsthilfe erlegt oder sonstwie abgewehrt werden können, sind:
+
+- a. mit Bewilligung Rabenkrähen, Elstern, Eichelhäher und verwilderte Haustauben;
+- b. \* ohne Bewilligung Haarraubwild (Fuchs, Dachs und Marder).
+
+###### § 32 Hilfsmittel
+
+<sup>1</sup> Hilfsmittel für die Selbsthilfe sind Kastenfallen, Jagdwaffen und Kleinkalibergewehre.
+
+<sup>2</sup> Selbsthilfemassnahmen gegen Haarraubwild sind nur innerhalb von Gebäuden und deren unmittelbaren Umgebung zulässig und dürfen die Sicherheit von Personen und Eigentum nicht gefährden.
+
+###### § 33 Berechtigte Personen
+
+<sup>1</sup> Die Eigentümerin oder der Eigentümer, bei landwirtschaftlichen Betrieben die Pächterin oder der Pächter, sind berechtigt, Selbsthilfemassnahmen zu treffen, wenn dies zum Schutz seiner Tiere, Liegenschaft oder landwirtschaftlichen Kulturen erforderlich ist.
+
+# 7 Vergütung von Wildschäden
+
+###### § 34 Schadenvergütung
+
+<sup>1</sup> Die Abschätzung von Schäden, welche durch jagdbare Tiere an Wald, landwirtschaftlichen Kulturen und Nutztieren angerichtet werden, erfolgt nach anerkannten Richtlinien der Verbände der Land- und Forstwirtschaft. In besonderen Fällen kann die Fachstelle Sachverständige beiziehen.
+
+<sup>2</sup> Für die Instandstellung von Kulturen setzt sich die Vergütung aus CHF 35 pro Person und Stunde und den Maschinenkosten gemäss FAT-Tarif zusammen. \*
+
+<sup>3</sup> Sind die Verhütungsmassnahmen nicht, unvollständig oder nur unzweckmässig getroffen worden, die periodische Wartung unterlassen oder der Wildschaden nicht sofort nach dessen Feststellung gemeldet worden, so wird der angerichtete Schaden zur Hälfte vergütet. \*
+
+<sup>4</sup> Die Vergütung entfällt:
+
+- a. bei Schäden in Kulturen, die nicht oder nur teilweise geerntet oder eingebracht wurden;
+- b. bei Feldern und Wiesen, für die eine Schadenvergütung geltend gemacht wird, die aber vor der Abschätzung innert der gesetzlichen Frist von 3 Arbeitstagen wieder hergerichtet oder geerntet wurden;
+- c. bei Nachfolgekulturen auf einem nicht sauber abgeräumten Maisfeld, wenn die Nachfolgekultur nicht angemessen eingezäunt wurde;
+- d. ab dem 3. Schaden bei derselben Kultur, wenn die angeordneten Verhütungsmassnahmen nicht getroffen worden sind.
+
+<sup>5</sup> Als Bagatellfälle ohne Entschädigung gelten Schäden, die CHF 125 nicht übersteigen. Bei diesen Bagatellfällen wird kein Schätzungsverfahren eingeleitet. \*
+
+<sup>6</sup> Die Kulturschäden werden nach der Wegleitung für die Schätzung von Kulturen zum mittleren Ertragswert vergütet. Bei ertragsschwachen Kulturen bleibt ein entsprechender Abzug vorbehalten.
+
+# 8 Fehlabschüsse
+
+###### § 35 Begriff
+
+<sup>1</sup> Ein Fehlabschuss liegt vor, wenn von jagdbaren Tieren:
+
+- a. führende Muttertiere versehentlich erlegt worden sind, deren Jungtiere noch nicht selbständig sind und auf den Schutz des Muttertieres angewiesen sind (Laktation, Schutz);
+- b. solche in deren Schonzeit versehentlich erlegt worden sind.
+
+<sup>2</sup> Der Abschuss von geschützten Tieren gilt nicht als Fehlabschuss und muss zur Anzeige gebracht werden.
+
+###### § 36 Gebühren
+
+<sup>1</sup> Die Fachstelle verfügt bei einem Fehlabschuss eine Gebühr von:
+
+- a. 100% des Verwertungserlöses, wenn innerhalb der letzten 12 Monate keine weiteren Fehlabschüsse des Jagdberechtigten verzeichnet sind;
+- b. 50% des Verwertungserlöses, wenn innerhalb der letzten 18 Monate keine weiteren Fehlabschüsse des Jagdberechtigten verzeichnet sind;
+- c. 20% des Verwertungserlöses, wenn innerhalb der letzten 24 Monate keine weiteren Fehlabschüsse des Jagdberechtigten verzeichnet sind.
+
+<sup>2</sup> 2 und mehr Fehlabschüsse innerhalb von 12 Monaten werden zur Anzeige gebracht.
+
+<sup>3</sup> Keine Gebühr wird erhoben, wenn glaubhaft dargelegt werden kann, dass die allgemein üblichen jagdlichen Vorsichtsmassnahmen getroffen worden sind. \*
+
+# 9 Gebühren
+
+###### § 37 Jagdpassgebühren
+
+<sup>1</sup> Die Gebühren betragen für den: \*
+
+- a. Jahresjagdpass
+- b. Tagesjagdpass
+
+<sup>2</sup> Der Beitrag an die Vergütung und Verhütung von Wildschäden und von Dritten getroffenen Wildschutzmassnahmen beträgt beim: \*
+
+- a. Jahresjagdpass
+- b. Tagesjagdpass
+
+<sup>3</sup> Doppelpächterinnen und Doppelpächter haben, wenn die Reviere jagdlich nicht zusammengelegt sind, den Beitrag an die Vergütung und Verhütung von Wildschäden für beide Reviere zu entrichten.
+
+<sup>4</sup> Für nicht oder nur teilweise benützte Jagdpässe kann keine Rückerstattung geltend gemacht werden.
+
+<sup>5</sup> Bei Tagesjagdpässen wird im Verhinderungsfall und Abmeldung vor dem betreffenden Jagdtag ein Ersatzdatum gewährt.
+
+###### § 38 Bestätigungen und Bewilligungen
+
+<sup>1</sup> Für von den Jagdberechtigten angeforderte Jagdfähigkeitsausweise, Duplikate von Jagdfähigkeitsausweisen, Diplomen und Jagdpässen und Bestätigungen wie z.B. der Jagdberechtigung oder einer abgeschlossenen Versicherung beträgt die Gebühr CHF 25.
+
+<sup>2</sup> Die Gebühr beträgt für die:
+
+- a. Abschussbewilligungen für angehbare Vögel
+- b. die Haltebewilligung für geschützte Tiere
+
+# 10 Schlussbestimmungen
+
+###### § 39 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Aufgehoben werden:
+
+- a. die Jagdverordnung vom 30. März 1993[^2];
+- b. die Verordnung vom 26. Februar 2002[^3] über die Jagdpassgebühren, Wildschadenzuschläge sowie Gebühren von Jagdfähigkeitsausweisen, Abschuss- und Haltebewilligungen (Jagdgebührenverordnung).
+
+###### § 40 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2008 in Kraft.
+
+GS 36.0358
+
+# Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 30.10.2007 | 01.01.2008 | Erlass | Erstfassung | GS 36.0358 |
+| 21.10.2008 | 15.11.2008 | § 7 Abs. 2, Bst. c. | geändert | GS 36.793 |
+| 21.10.2008 | 15.11.2008 | § 8 Abs. 1 | geändert | GS 36.793 |
+| 21.10.2008 | 15.11.2008 | § 8 Abs. 5 | geändert | GS 36.793 |
+| 21.10.2008 | 15.11.2008 | § 9 | totalrevidiert | GS 36.793 |
+| 21.10.2008 | 15.11.2008 | § 36 Abs. 3 | eingefügt | GS 36.793 |
+| 14.12.2010 | 01.01.2011 | § 11 Abs. 2 | geändert | GS 37.316 |
+| 25.01.2011 | 01.03.2011 | § 1 Abs. 1 | geändert | GS 37.379 |
+| 25.01.2011 | 01.03.2011 | § 12 | totalrevidiert | GS 37.379 |
+| 25.01.2011 | 01.03.2011 | § 12a | eingefügt | GS 37.379 |
+| 25.01.2011 | 01.03.2011 | § 13 Abs. 1, Bst. b. | geändert | GS 37.379 |
+| 25.01.2011 | 01.03.2011 | § 13 Abs. 1, Bst. c. | geändert | GS 37.379 |
+| 25.01.2011 | 01.03.2011 | § 23 Abs. 6 | geändert | GS 37.379 |
+| 25.01.2011 | 01.03.2011 | § 28 Abs. 1, Bst. a. | geändert | GS 37.379 |
+| 25.01.2011 | 01.03.2011 | § 30 Abs. 1, Bst. a. | geändert | GS 37.379 |
+| 25.01.2011 | 01.03.2011 | § 34 Abs. 2 | geändert | GS 37.379 |
+| 26.02.2013 | 01.04.2013 | § 5 | totalrevidiert | GS 38.64 |
+| 26.02.2013 | 01.04.2013 | § 10 | totalrevidiert | GS 38.64 |
+| 26.02.2013 | 01.04.2013 | § 12a Abs. 1 | geändert | GS 38.64 |
+| 26.02.2013 | 01.04.2013 | § 13 Abs. 3 | geändert | GS 38.64 |
+| 26.02.2013 | 01.04.2013 | § 16 Abs. 3 | geändert | GS 38.64 |
+| 26.02.2013 | 01.04.2013 | § 17 Abs. 5 | eingefügt | GS 38.64 |
+| 26.02.2013 | 01.04.2013 | § 22 Abs. 1, Bst. h. | aufgehoben | GS 38.64 |
+| 26.02.2013 | 01.04.2013 | § 23 Abs. 2<sup>bis</sup> | aufgehoben | GS 38.64 |
+| 26.02.2013 | 01.04.2013 | § 23 Abs. 3 | geändert | GS 38.64 |
+| 26.02.2013 | 01.04.2013 | § 23 Abs. 4 | aufgehoben | GS 38.64 |
+| 26.02.2013 | 01.04.2013 | § 23 Abs. 5 | geändert | GS 38.64 |
+| 26.02.2013 | 01.04.2013 | § 24a | eingefügt | GS 38.64 |
+| 26.02.2013 | 01.04.2013 | § 30 Abs. 2 | geändert | GS 38.64 |
+| 26.02.2013 | 01.04.2013 | § 31 Abs. 1, Bst. b. | geändert | GS 38.64 |
+| 26.02.2013 | 01.04.2013 | § 34 Abs. 3 | geändert | GS 38.64 |
+| 26.02.2013 | 01.04.2013 | § 34 Abs. 5 | geändert | GS 38.64 |
+| 25.03.2014 | 01.05.2014 | § 3a | eingefügt | GS 2014.028 |
+| 25.03.2014 | 01.05.2014 | § 3b | eingefügt | GS 2014.028 |
+| 25.03.2014 | 01.05.2014 | § 3c | eingefügt | GS 2014.028 |
+| 25.03.2014 | 01.05.2014 | § 37 Abs. 1 | geändert | GS 2014.028 |
+| 25.03.2014 | 01.05.2014 | § 37 Abs. 2 | geändert | GS 2014.028 |
+
+# Änderungstabelle - Nach Paragraf
+
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 30.10.2007 | 01.01.2008 | Erstfassung | GS 36.0358 |
+| § 1 Abs. 1 | 25.01.2011 | 01.03.2011 | geändert | GS 37.379 |
+| § 3a | 25.03.2014 | 01.05.2014 | eingefügt | GS 2014.028 |
+| § 3b | 25.03.2014 | 01.05.2014 | eingefügt | GS 2014.028 |
+| § 3c | 25.03.2014 | 01.05.2014 | eingefügt | GS 2014.028 |
+| § 5 | 26.02.2013 | 01.04.2013 | totalrevidiert | GS 38.64 |
+| § 7 Abs. 2, Bst. c. | 21.10.2008 | 15.11.2008 | geändert | GS 36.793 |
+| § 8 Abs. 1 | 21.10.2008 | 15.11.2008 | geändert | GS 36.793 |
+| § 8 Abs. 5 | 21.10.2008 | 15.11.2008 | geändert | GS 36.793 |
+| § 9 | 21.10.2008 | 15.11.2008 | totalrevidiert | GS 36.793 |
+| § 10 | 26.02.2013 | 01.04.2013 | totalrevidiert | GS 38.64 |
+| § 11 Abs. 2 | 14.12.2010 | 01.01.2011 | geändert | GS 37.316 |
+| § 12 | 25.01.2011 | 01.03.2011 | totalrevidiert | GS 37.379 |
+| § 12a | 25.01.2011 | 01.03.2011 | eingefügt | GS 37.379 |
+| § 12a Abs. 1 | 26.02.2013 | 01.04.2013 | geändert | GS 38.64 |
+| § 13 Abs. 1, Bst. b. | 25.01.2011 | 01.03.2011 | geändert | GS 37.379 |
+| § 13 Abs. 1, Bst. c. | 25.01.2011 | 01.03.2011 | geändert | GS 37.379 |
+| § 13 Abs. 3 | 26.02.2013 | 01.04.2013 | geändert | GS 38.64 |
+| § 16 Abs. 3 | 26.02.2013 | 01.04.2013 | geändert | GS 38.64 |
+| § 17 Abs. 5 | 26.02.2013 | 01.04.2013 | eingefügt | GS 38.64 |
+| § 22 Abs. 1, Bst. h. | 26.02.2013 | 01.04.2013 | aufgehoben | GS 38.64 |
+| § 23 Abs. 2<sup>bis</sup> | 26.02.2013 | 01.04.2013 | aufgehoben | GS 38.64 |
+| § 23 Abs. 3 | 26.02.2013 | 01.04.2013 | geändert | GS 38.64 |
+| § 23 Abs. 4 | 26.02.2013 | 01.04.2013 | aufgehoben | GS 38.64 |
+| § 23 Abs. 5 | 26.02.2013 | 01.04.2013 | geändert | GS 38.64 |
+| § 23 Abs. 6 | 25.01.2011 | 01.03.2011 | geändert | GS 37.379 |
+| § 24a | 26.02.2013 | 01.04.2013 | eingefügt | GS 38.64 |
+| § 28 Abs. 1, Bst. a. | 25.01.2011 | 01.03.2011 | geändert | GS 37.379 |
+| § 30 Abs. 1, Bst. a. | 25.01.2011 | 01.03.2011 | geändert | GS 37.379 |
+| § 30 Abs. 2 | 26.02.2013 | 01.04.2013 | geändert | GS 38.64 |
+| § 31 Abs. 1, Bst. b. | 26.02.2013 | 01.04.2013 | geändert | GS 38.64 |
+| § 34 Abs. 2 | 25.01.2011 | 01.03.2011 | geändert | GS 37.379 |
+| § 34 Abs. 3 | 26.02.2013 | 01.04.2013 | geändert | GS 38.64 |
+| § 34 Abs. 5 | 26.02.2013 | 01.04.2013 | geändert | GS 38.64 |
+| § 36 Abs. 3 | 21.10.2008 | 15.11.2008 | eingefügt | GS 36.793 |
+| § 37 Abs. 1 | 25.03.2014 | 01.05.2014 | geändert | GS 2014.028 |
+| § 37 Abs. 2 | 25.03.2014 | 01.05.2014 | geändert | GS 2014.028 |
+
+[^1]: GS 37.198, SGS 547
+[^2]: GS 31.211, SGS 520.11
+[^3]: GS 34.435, SGS 521.21
