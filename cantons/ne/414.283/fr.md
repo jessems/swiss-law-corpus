@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.283"
 title: "Règlement de la filière ES de technicien et de technicienne en analyses biomédicales"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/55945/fr"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/55947/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10534"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ analyses biomédicales
 
 Etat au
 er
-1 août 2013
+1 mai 2014
 
 Le Département de l'éducation, de la culture et des sports de la République et
 Canton de Neuchâtel,
@@ -544,10 +544,71 @@ anciens règlements.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
+TITRE X8)
+Dispositions liées à la suppression de la filière
+Suppression de la
+filière
+
+Art. 429)
+
+1
+
+Dès la rentrée scolaire 2016-2017, la filière sera fermée.
+
+2
+
+Dès la rentrée scolaire 2014-2015, il n'y a plus d'admission possible dans
+cette filière.
+Promotion 20122015
+
+Art. 4310) En dérogation à l'article 23, en cas d'échec, un module ne pourra
+pas être répété. Un examen complémentaire de validation est organisé. Un
+échec à cet examen entraîne l'échec définitif.
+
+Promotion 20132016
+
+Art. 4411) 1Un échec au terme de la première phase de formation équivaut à
+un échec définitif. La répétition de la première phase n'est pas possible.
+2
+
+En cas d'échec d'un module, l'article 43 est applicable.
+
+3
+
+En cas d'échec à l'examen final, une unique session complémentaire est
+organisée avant la fin de l'année civile 2016.
+4
+
+En cas de travail de diplôme insuffisant, ce dernier devra être complété ou
+refait dans un délai de 5 mois.
+5
+
+En cas d'échec à un stage, ce dernier devra être répété avant la fin 2016.
+
+Abrogation
+définitive
+
+Art. 4512) Le présent règlement sera abrogé le 31 décembre 2016.
+
 6)
-7)
 
 RSN 152.130
 FO 2001 N° 39
+8)
+er
+Introduit par A du 25 avril 2014 (FO 2014 N° 18) avec effet au 1 mai 2014
+9)
+er
+Introduit par A du 25 avril 2014 (FO 2014 N° 18) avec effet au 1 mai 2014
+10)
+er
+Introduit par A du 25 avril 2014 (FO 2014 N° 18) avec effet au 1 mai 2014
+11)
+er
+Introduit par A du 25 avril 2014 (FO 2014 N° 18) avec effet au 1 mai 2014
+12)
+er
+Introduit par A du 25 avril 2014 (FO 2014 N° 18) avec effet au 1 mai 2014
+7)
 
 7
