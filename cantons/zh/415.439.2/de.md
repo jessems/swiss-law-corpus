@@ -1,587 +1,180 @@
 ---
 jurisdiction: "ZH"
 number: "415.439.2"
-title: "Gebührenordnung der Institute für Medizinische Mikrobiologie und für Medizinische Virologie der Universität Zürich"
+title: "Gebührenverordnung der Institute für Medizinische Mikrobiologie und für Medizinische Virologie der Universität Zürich"
 lang: "de"
-version: "1994-10-01"
-source: "https://www.lexfind.ch/tolv/123831/de"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/123832/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22274"
 format: "pdf"
 ---
 
-Geb.-Ordn. d. Inst. f. Med. Mikrobiologie u. Med. Virologie
+GebV – Institute für Med. Mikrobiologie und Med. Virologie
 
 415.439.2
 
-Gebührenordnung
-der Institute für Medizinische Mikrobiologie und für
-Medizinische Virologie der Universität Zürich
-(vom 14. September 1994)1
-Der Regierungsrat beschliesst:
-§ 1. Das Institut für Medizinische Mikrobiologie und das Institut
-für Medizinische Virologie der Universität Zürich führen bakteriologische, mykologische, serologische und virologische Laboruntersuchungen gemäss den Bestimmungen der eidgenössischen Analysenliste
-durch. Für die Untersuchungen werden Gebühren erhoben, deren
-Höhe sich nach dem Tarif der Analysenliste bestimmt.
-An beiden Instituten werden zusätzlich die nachgenannten Untersuchungen durchgeführt, die nicht in der eidgenössischen Analysenliste geregelt sind.
-Für die Untersuchungen werden Gebühren erhoben, welche sich
-durch Multiplikation mit dem jeweils gültigen, vom Bundesamt für
-Sozialversicherung festgelegten Taxpunktwert (1 Taxpunkt Fr. 1.–,
-Stand 1. Januar 1994) errechnen.
-Pos. Nr.
+Gebührenverordnung
+der Institute für Medizinische Mikrobiologie
+und für Medizinische Virologie der Universität Zürich
+(vom 27. Januar 2014)1, 2
+Der Universitätsrat beschliesst:
+§ 1. 1 Das Institut für Medizinische Mikrobiologie und das Institut Geltungsbereich
+für Medizinische Virologie der Universität Zürich führen bakteriologische, mykologische, serologische und virologische Laboruntersuchungen gemäss den Bestimmungen der eidgenössischen Analysenliste durch.
+Für die Untersuchungen werden Gebühren erhoben, deren Höhe sich
+nach dem Tarif der Analysenliste bestimmt.
+2 An den Instituten werden zusätzlich die in § 2 genannten Untersuchungen durchgeführt, die nicht in der eidgenössischen Analysenliste geregelt sind.
+3 Für diese Untersuchungen werden Gebühren erhoben, welche
+sich in der Regel durch Multiplikation aus den Taxpunkten mit einem
+Taxpunktwert von Fr. 1 pro Taxpunkt errechnen.
+§ 2. 1 Die zusätzlichen Untersuchungen des Instituts für Medi- Untersuchungen
+zinische Mikrobiologie und deren Taxpunkte sind:
+Pos.Nr.
 
-Taxpunkte
+Taxpunkte Bezeichnung der Analyse
 
-Bezeichnung der Analyse
+9027.00
+9045.00
+9046.00
+9090.00
+9090.10
+9028.00
+9004.00
+9003.00
+9086.00
+9099.00
+9036.00
+9037.00
+9093.00
+9009.00
+9002.00
 
-Bewertung
+98 TP
+78 TP
+170 TP
+42 TP
+50 TP
+180 TP
+78 TP
+170 TP
+180 TP
+180 TP
+180 TP
+180 TP
+180 TP
+180 TP
+180 TP
 
-a) Allgemeine Bakteriologie
-N112.00
-N116.00
-N118.00
+1. 7. 14 - 85
 
-15
-50
-100
-
-Mikroskopische Untersuchung
-Zellkultur
-PCR für Diphtherietoxin-Gen
-
-REFE.00
-REFK.00
-
-20
-30
-
-einfach
-aufwendig
-
-0
-0
-
-Mikroskopie
-keine Mikroskopie
-
-n/p
-n/p
-n/p
-
-Referenzkultur
-
-n/p
-n/p
-
-b) Tuberkulose
-N001.71
-N001.72
-
-1.4.00 - 28
+Identifizierung einer externen Kultur (ohne Sequenzierung)
+Nachweis von ESBL, negativ
+Nachweis von ESBL, positiv
+Nachweis von MRSA, negativ
+Nachweis von MRSA, positiv
+Identifizierung einer externen Kultur (mit Sequenzierung)
+Nachweis eines multiresistenten Keimes, negativ
+Nachweis eines multiresistenten Keimes, positiv
+Francisella tularensis PCR (Bioterror)
+Brucella PCR (Bioterror)
+Breitspektrum Pilz PCR
+Eubakterielle PCR
+B. Cepacia Komplex Genotyp PCR
+vanA PCR
+PCR-Nachweis eines humanpathogenen Keims
 
 1
 
 415.439.2
-Pos. Nr.
 
-Geb.-Ordn. d. Inst. f. Med. Mikrobiologie u. Med. Virologie
-
-Taxpunkte
-
-Bezeichnung der Analyse
-Schnelldiagnostik
-
-N001.73
-
-60
-
-N001.74
-
-150
-
-Nachweis von Tuberkulostearinsäure mittels Gaschromatographie/Massenspektrometrie
-Direktnachweis von M.tuberculosis-Komplex mittels
-Amplifikationsverfahren
-Empfindlichkeitsprüfung
-
-N001.75
-
-30
-
-N001.87
-
-240
-
-N001.88
-
-260
-
-N001.89
-
-280
-
-N001.90
-
-288
-
-N001.91
-
-296
-
-N001.92
-
-304
-
-2
-
-Schnellwachsende Mykobakterien, Antibiogramm
-pro Antibiotikum, maximum 8
-Mycobacterium tuberculosis
-und M. bovis
-6 Antibiotika (in Ergänzung
-zu Tarif-Position 9324.00)
-Mycobacterium tuberculosis
-und M. bovis
-7 Antibiotika (in Ergänzung
-zu Tarif-Position 9324.00)
-Mycobacterium tuberculosis
-und M. bovis
-8 Antibiotika (in Ergänzung
-zu Tarif-Position 9324.00)
-Mycobacterium tuberculosis
-und M. bovis
-9 Antibiotika (in Ergänzung
-zu Tarif-Position 9324.00)
-Mycobacterium tuberculosis
-und M. bovis
-10 Antibiotika (in Ergänzung
-zu Tarif-Position 9324.00)
-Mycobacterium tuberculosis
-und M. bovis
-11 Antibiotika (in Ergänzung
-zu Tarif-Position 9324.00)
-
-Bewertung
-
-Geb.-Ordn. d. Inst. f. Med. Mikrobiologie u. Med. Virologie
-
-415.439.2
-
-Pos. Nr.
-
-Bewertung
-
-Taxpunkte
-
-N001.93
-
-308
-
-N001.94
-
-312
-
-N001.95
-
-316
-
-N001.96
-
-320
-
-N001.101
-
-240
-
-N001.102
-
-260
-
-N001.103
-
-280
-
-N001.104
-
-288
-
-N001.105
-
-296
-
-1.4.00 - 28
-
-Bezeichnung der Analyse
-
-Mycobacterium tuberculosis
-und M. bovis
-12 Antibiotika (in Ergänzung
-zu Tarif-Position 9324.00)
-Mycobacterium tuberculosis
-und M. bovis
-13 Antibiotika (in Ergänzung
-zu Tarif-Position 9324.00)
-Mycobacterium tuberculosis
-und M. bovis
-14 Antibiotika (in Ergänzung
-zu Tarif-Position 9324.00)
-Mycobacterium tuberculosis
-und M. bovis
-15 Antibiotika (in Ergänzung
-zu Tarif-Position 9324.00)
-Atypische Mykobakterien
-«MOTT»
-6 Antibiotika (in Ergänzung
-zu Tarif-Position 9325.00)
-Atypische Mykobakterien
-«MOTT»
-7 Antibiotika (in Ergänzung
-zu Tarif-Position 9325.00)
-Atypische Mykobakterien
-«MOTT»
-8 Antibiotika (in Ergänzung
-zu Tarif-Position 9325.00)
-Atypische Mykobakterien
-«MOTT»
-9 Antibiotika (in Ergänzung
-zu Tarif-Position 9325.00)
-Atypische Mykobakterien
-«MOTT»
-10 Antibiotika (in Ergänzung
-zu Tarif-Position 9325.00)
-
-3
-
-415.439.2
-Pos. Nr.
-
-Geb.-Ordn. d. Inst. f. Med. Mikrobiologie u. Med. Virologie
-
-Taxpunkte
-
-N001.106
-
-304
-
-N001.107
-
-308
-
-N001.108
-
-312
-
-N001.109
-
-316
-
-N001.110
-
-320
-
-Bezeichnung der Analyse
-
-Atypische Mykobakterien
-«MOTT»
-11 Antibiotika (in Ergänzung
-zu Tarif-Position 9325.00)
-Atypische Mykobakterien
-«MOTT»
-12 Antibiotika (in Ergänzung
-zu Tarif-Position 9325.00)
-Atypische Mykobakterien
-«MOTT»
-13 Antibiotika (in Ergänzung
-zu Tarif-Position 9325.00)
-Atypische Mykobakterien
-«MOTT»
-14 Antibiotika (in Ergänzung
-zu Tarif-Position 9325.00)
-Atypische Mykobakterien
-«MOTT»
-15 Antibiotika (in Ergänzung
-zu Tarif-Position 9325.00)
-
-c) Antibakterielle Chemotherapie
-N031.00
-
-270
-
-N032.00
-
-350
-
-N036.00
-
-100
-
-N042.00
-
-125
-
-Kombinationstest,
-2 Antibiotika, Bakteriostase
-Kombinationstest,
-2 Antibiotika, Bakteriostase
-+ Bakterizidie
-Pneumokokken-Typisierung,
-1 Stamm
-Serumbakterizidie-Test,
-pro Serum
-
-d) Mykologie
-N001.26
-N001.27
-
-4
-
-5
-12
-
-Mikroskopie, Nativpräparat
-Mikroskopie, PAS-Präparat
-
-Bewertung
-
-Geb.-Ordn. d. Inst. f. Med. Mikrobiologie u. Med. Virologie
-Pos. Nr.
-
-Taxpunkte
-
-415.439.2
-
-Bezeichnung der Analyse
-
-Bewertung
-
-Antikörpernachweis
-(IgG + IgM)
-Antikörpernachweis
-(IgG, IgM + IgA)
-Antikörpernachweis
-frische Infektion (Ig)
-Antigennachweis
-
-e) Serologie
-N001.21
-
-70
-
-Chlamydia sp.
-
-N001.22
-
-105
-
-Chlamydia sp.
-
-N001.23
-
-70
-
-N001.24
-
-115
-
-N001.25
-
-90
-
-Legionella pn.
-+ Legionella sp.
-Aspergillus
-+ Cryptococcus
-neoformans
-Aspergillus + Candida
-
-N001.29
-
-35
-
-Treponema pallidum
-
-N001.00
-
-35
-
-Enteroviren
-
-N002.00
-
-35
-
-Coxiella burnetti
-
-N003.00
-
-35
-
-Cytomegalie
-
-N004.00
-
-35
-
-Epstein-Barr (VCA)
-
-N005.00
-
-35
-
-Röteln
-
-N006.00
-
-35
-
-Toxoplasmose
-
-N007.00
-
-35
-
-Toxoplasmose
-
-N013.00
-
-35
-
-Toxoplasmose
-
-Frische
-Infektion (Ig)
-Frische oder durchgemachte Infektion
-(nur TPHA)
-
-f) Virologie
-Serologische Untersuchungen
-
-1.4.00 - 28
-
-Frische Infektion
-(Ig)
-Frische Infektion
-(Ig)
-Frische Infektion
-(IgM)
-Frische Infektion
-(IgM)
-Frische Infektion
-(IgM)
-Frische Infektion
-(IgM)
-Immunität
-(IgG)
-zusätzlicher Test
-(IgA)
-
-5
-
-415.439.2
-Pos. Nr.
-
-Geb.-Ordn. d. Inst. f. Med. Mikrobiologie u. Med. Virologie
-
-Taxpunkte
-
-Bezeichnung der Analyse
-
-Bewertung
-
-Infektion
-des ZNS
-Infektion
-des ZNS
-Infektion
-des ZNS
-Infektion
-des ZNS
-Infektion
-des ZNS
-
-N008.00
-
-35
-
-Cytomegalie (Liquor)
-
-N009.00
-
-35
-
-N010.00
-
-35
-
-Frühsommer-Meningoenzephalitis (FSME [Liquor])
-Toxoplasmose (Liquor)
-
-N011.00
-
-35
-
-Epstein-Barr (Liquor)
-
-N012.00
-
-35
-
-Enteroviren (Liquor)
-Virologische Untersuchungen
-
-N019.00
-
-80
-
-Verschiedene Viren
-
-N020.00
-
-140
-
-Respiratorische Viren
-
-N016.00
-
-80
-
-Herpes-Viren (HSV, VZV)
-
-Isolation
-auf Zellkulturen:
-negativ
-Antigennachweis
-mittels
-ELISA
-Elektronenmikroskopie
-
-§ 2. Für besonders zeit- oder materialaufwendige Arbeiten wird
-ein Zuschlag von 30 Taxpunkten erhoben.
-§ 3. Pro Patient und Rechnung wird eine Bearbeitungsgebühr
-von 12 Taxpunkten erhoben.
-§ 4. Die Rechnungen werden dem auftraggebenden Arzt gestellt.
-Für die Rechnungstellung an den Patienten wird dem Arzt 1/3 der Bearbeitungsgebühr überlassen. Eine direkte Rechnungstellung an Versicherung, Krankenkasse oder Patient erfolgt nicht.
-§ 5. Untersuchungen gemäss § 5 Abs. 2 der Vollzugsverordnung
-zur eidgenössischen Epidemiegesetzgebung vom 19. März 19752 sowie
-die Untersuchungen von Institutsangehörigen und Mitarbeitern des
-Universitätsspitals sind unentgeltlich.
-Die Bedingungen für Untersuchungen im Rahmen von wissenschaftlichen Studien und Forschungsprojekten werden von den ausführenden Instituten besonders geregelt.
-
-6
-
-Geb.-Ordn. d. Inst. f. Med. Mikrobiologie u. Med. Virologie
-
-415.439.2
-
-§ 6. Die Gebührenordnung tritt am 1. Oktober 1994 in Kraft.
-Auf den gleichen Zeitpunkt wird die Gebührenordnung des Institutes für Medizinische Mikrobiologie sowie des Institutes für Immunologie und Virologie der Universität Zürich vom 10. Dezember 1986
-aufgehoben.
+GebV – Institute für Med. Mikrobiologie und Med. Virologie
+
+2 Die zusätzlichen Untersuchungen des Instituts für Medizinische
+Virologie und deren Taxpunkte sind:
+
+Pos.Nr.
+
+Taxpunkte Bezeichnung der Analyse
+
+9601.00
+9602.00
+9603.00
+9604.00
+9605.00
+9611.00
+9631.00
+9651.00
+9652.00
+9653.00
+9655.00
+
+24 TP
+24 TP
+24 TP
+24 TP
+24 TP
+14,8 TP
+70 TP
+180 TP
+180 TP
+180 TP
+180 TP
+
+9661.00
+9671.00
+9672.00
+9673.00
+9691.00
+9692.00
+
+360 TP
+540 TP
+540 TP
+540 TP
+610 TP
+1920 TP
+
+Enteroviren, Isolierung mittels Kurzkulturen
+Masernvirus, Isolierung mittels Kurzkulturen
+Mumpsvirus, Isolierung mittels Kurzkulturen
+Rubellavirus, Isolierung mittels Kurzkulturen
+Respiratorische Viren, Isolierung mittels Kurzkultur
+Respiratorische Viren, Antigen-Nachweis
+Rubellavirus, IgG, Avidität
+Norovirus RNA-Nachweis mittels PCR, qualitativ
+Rhinovirus RNA-Nachweis mittels PCR, qualitativ
+Typisierung HTLV mittels PCR
+Retrovirus-Nachweis/Quantifizierung mittels Reverser
+Transcriptase-Aktivität (PERT Assay)
+Virus-Nachweis mittels high-input PCR (Mega-PCR)
+Virale Blockanalyse mittels PCR qualitativ, Gastrointestinaler Block
+Virale Blockanalyse mittels PCR qualitativ, Respiratorischer Block
+Virale Blockanalyse mittels PCR qualitativ, Neurologischer Block
+Molekulare Viruspopulationsanalyse (minority variants)
+Molekulare Virologie Metagenom-Analyse
+
+Zuschläge,
+Reduktionen
+und Unentgeltlichkeit
+
+§ 3. 1 Für besonders zeit- oder materialaufwendige Arbeiten kann
+ein Zuschlag von bis zu 50 Taxpunkten erhoben werden.
+2 Untersuchungen werden unentgeltlich erbracht, wenn dies aufgrund der eidgenössischen oder kantonalen Gesetzgebung vorgeschrieben ist.
+3 Die Bedingungen für Untersuchungen im Rahmen von wissenschaftlichen Studien und Forschungsprojekten können von den ausführenden Instituten abweichend geregelt werden.
+
+Auftragstaxe
+
+§ 4. Pro Patient und Rechnung wird eine Auftragstaxe von 24 Taxpunkten erhoben.
+
+Rechnungstellung
+
+§ 5. Die Verrechnung der Analysen stationärer Patientinnen und
+Patienten erfolgt an den Auftraggeber, bei ambulanten Patientinnen
+und Patienten an diese oder die jeweilige Krankenversicherung.
 
 1
 2
 
-OS 52, 820.
-818.11.
+2
 
-1.4.00 - 28
-
-7
+OS 69, 174; Begründung siehe ABl 2014-02-21.
+Inkrafttreten: 1. Mai 2014.
