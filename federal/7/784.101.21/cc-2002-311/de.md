@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Verordnung des Bundesamtes für Kommunikation vom 14. Juni 2002 über Fernmeldeanlagen"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20140101-de-pdf-a.pdf"
+version: "2014-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20140501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20140501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des Bundesamtes für Kommunikation
 
 784.101.21
 
-vom 14. Juni 2002 (Stand am 1. Januar 2014)
+vom 14. Juni 2002 (Stand am 1. Mai 2014)
 
 Das Bundesamt für Kommunikation (BAKOM),
 gestützt auf Artikel 31 Absätze 2 und 5 des Fernmeldegesetzes vom 30. April 19971
@@ -481,11 +481,10 @@ betreffend die Funkanlagen, die der regionalen
 Vereinbarung über den Binnenschifffahrtsfunk
 unterliegen.
 Technische und administrative Anforderungen
-betreffend die Seefunkanlagen, die für die Ausrüstung von nicht dem SOLAS-Übereinkommen26
-unterliegenden Seeschiffen zwecks Teilnahme am
-weltweiten Seenot- und Sicherheitsfunksystem
-(GMDSS) bestimmt sind und nicht unter die Richtlinie 96/98/EG27 des Rates über Schiffsausrüstung
-fallen.
+betreffend die Seefunkanlagen, die auf nicht dem
+SOLAS-Übereinkommen26 unterliegenden Schiffen
+eingesetzt werden und am weltweiten Seenot- und
+Sicherheitsfunksystem (GMDSS) teilnehmen sollen.
 Technische und administrative Anforderungen
 betreffend Lawinenverschüttetensuchgeräte mit
 einer Betriebsfrequenz von 457 kHz.
@@ -501,7 +500,7 @@ Funkanlagen für die Binnenschifffahrt/Art. 7 Abs. 4
 Bst. e FAV
 
 PTA 02
-Ed. 3
+Ed. 4
 
 PTA 03
 Ed. 2
@@ -513,13 +512,11 @@ PTA 05
 25
 
 26
-27
 
 8
 
 Funkanlagen für die Hochseeschifffahrt/Art. 7 Abs. 4
 Bst. e FAV
-
 Lawinenverschüttetensuchgeräte/Art. 7 Abs. 4 Bst. e
 FAV
 Funkanlagen des automatischen Schiffsidentifizierungssystems (AIS)/Art. 7 Abs. 4
@@ -530,20 +527,17 @@ Personal Location Beacon
 FAV
 
 Fassung gemäss Ziff. I Abs. 1 der V des BAKOM vom 19. Mai 2005 (AS 2005 2219).
-Bereinigt gemäss Ziff. I der V des BAKOM vom 21. Nov. 2005 (AS 2005 5139) und
-Ziff. II der V des BAKOM vom 17. Aug. 2009, in Kraft seit 1. Sept. 2009
-(AS 2009 4229).
+Bereinigt gemäss Ziff. I der V des BAKOM vom 21. Nov. 2005 (AS 2005 5139),
+und vom 8. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 919).
 SR 0.747.363.33
-ABl. Nr. L 46 vom 17. 2.1997. Der Text der Richtlinie kann beim Bundesamt für
-Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel bezogen werden.
 
 Fernmeldeanlagen. V des BAKOM
 
 784.101.21
-Anhang 228
+Anhang 227
 (Art. 1 Abs. 2)
 
-Vorgeschriebene Schnittstellen gemäss Artikel 3 Absatz 1 FAV29
+Vorgeschriebene Schnittstellen gemäss Artikel 3 Absatz 1 FAV28
 Nr.
 
 Titel der technischen Anforderung
@@ -606,9 +600,9 @@ Satellitennavigationssysteme (RNSS)
 4
 1
 10
-13
+14
 7
-19
+20
 11
 5
 6
@@ -625,9 +619,9 @@ Satellitennavigationssysteme (RNSS)
 11
 1
 
-28
+27
 
-29
+28
 
 Fassung gemäss Ziff. I der V des BAKOM vom 5. Dez 2008 (AS 2008 6471). Bereinigt
 gemäss Ziff. II der V des BAKOM vom 17. Aug. 2009 (AS 2009 4229), Ziff. I der V des
@@ -637,7 +631,8 @@ BAKOM vom 7. April 2011 (AS 2011 1391), vom 5. Sept. 2011 (AS 2011 4339),
 Ziff. I der V des BAKOM vom 14. Nov. 2011 (AS 2011 5265), vom 12. April 2012
 (AS 2012 1921), vom 13. Aug. 2012 (AS 2012 4337), Ziff. II der V des BAKOM vom
 26. Nov. 2012 (AS 2012 6565), Ziff. I der V des BAKOM vom 12. Aug. 2013
-(AS 2013 2649) und vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4129).
+(AS 2013 2649), vom 25. Nov. 2013 (AS 2013 4129) und vom 8. April 2014, in Kraft seit
+1. Mai 2014 (AS 2014 919).
 Die vorgeschriebenen Schnittstellen können beim Bundesamt für Kommunikation,
 Zukunftstrasse 44, Postfach, 2501 Biel, oder unter www.bakom.ch > Das BAKOM >
 Rechtliche Grundlagen > Vollzugspraxis > Geräte & Anlagen > Technische Schnittstellenanforderungen (RIR) bezogen werden.
@@ -684,32 +679,32 @@ Allgemeiner Kurzstreckenfunk
 Drahtlose Mikrofonanlagen
 Breitband-Datenübertragungssysteme
 Hochfrequenz-Identifikationsanlagen (RFID)
-Strassentransport- und Verkehrstelematik
+Transport- und Verkehrstelematik
 Drahtlose Audioanlagen
 Fernsteuern, Fernmessen und Datenübertragung mit höheren Leistungen
 Ultra-Breitband-Anwendungen (UWB)
 Amateurfunkanlagen
-CB-Funkanlagen
+CBFunkanlagen
 Funkortung (zivil)
 
 9
 8
-8
+9
 11
 9
 10
 6
-12
+13
 17
 11
 7
-6
+7
 11
 9
 7
 8
-5
-3
+6
+4
 
 10
 
@@ -717,7 +712,7 @@ Funkortung (zivil)
 
 Fernmeldeanlagen. V des BAKOM
 
-Anhang 330
+Anhang 329
 (Art. 6a)
 
 Inbetriebnahme und Betreiben von gebrauchten
@@ -732,7 +727,7 @@ Unter Vorbehalt einer entsprechenden
 Konzession ist das Betreiben spätestens
 am 31. Dezember 2007 einzustellen.
 
-30
+29
 
 Eingefügt durch Ziff. II der V des BAKOM vom 9. März 2007, in Kraft seit 1. April 2007
 (AS 2007 1001).
@@ -743,7 +738,7 @@ Eingefügt durch Ziff. II der V des BAKOM vom 9. März 2007, in Kraft seit 1. Ap
 
 Fernmeldeverkehr
 
-Anhang 431
+Anhang 430
 (Art. 3a)
 
 Konformitätskennzeichen nach Artikel 21 Absatz 1 Buchstabe e
@@ -763,12 +758,12 @@ Grösse die abgebildeten Proportionen beibehalten.
 Ausländische Konformitätskennzeichen
 
 Das folgende Konformitätskennzeichen wird in Anhang VII der Richtlinie 99/5/EG
-des Europäischen Parlaments und des Rates vom 9. März 199932 über Funkanlagen
+des Europäischen Parlaments und des Rates vom 9. März 199931 über Funkanlagen
 und Telekommunikationsendeinrichtungen und die gegenseitige Anerkennung ihrer
 Konformität festgelegt. Die Abbildung dient nur der Information.
 
+30
 31
-32
 
 12
 
@@ -780,13 +775,13 @@ Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel bezogen werden.
 Fernmeldeanlagen. V des BAKOM
 
 784.101.21
-Anhang 533
+Anhang 532
 (Art. 1a)
 
 Verschiedene technische und administrative Vorschriften
 Nr.
 
-Dokumenttitel34
+Dokumenttitel33
 
 TAV 5.1
 (Art. 1a)
@@ -795,8 +790,8 @@ Technische und administrative Vorschriften zu den leitungsgebundenen Fernmeldeei
 Rahmen von Fernmeldediensten und Privatnetzen, die sich über mehrere nicht
 aneinander angrenzende Gebäude erstrecken
 
+32
 33
-34
 
 Eingefügt durch Ziff. II der V des BAKOM vom 6. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 5839).
