@@ -1,381 +1,224 @@
 ---
 jurisdiction: "BL"
 number: "425.11"
-title: "Verordnung über die Gebühren für Baubewilligungen"
+title: "Verordnung über die Gebühren der Baubewilligungsbehörden"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/8873/de"
+version: "2014-05-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/425.11/versions/4261/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2453"
-format: "pdf"
+format: "lexwork"
 ---
 
-Erlasstitel
-
-Verordnung
-über die Gebühren für Baubewilligungen
-
-1
-
-SGS-Nr.
-
 425.11
 
-GS-Nr.
+Verordnung<br>über die Gebühren der Baubewilligungsbehörden
 
-34.0487
+Vom 18.03.2014 (Stand 01.05.2014)
 
-Verordnung
-über die Gebühren für Baubewilligungen
+Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
-Erlass-Datum
+###### § 1 Wohnungsbauten
 
-23. April 2002
+<sup>1</sup> Bei Baugesuchen für Neu-, An- und Umbauten beträgt die Grundgebühr:
 
-In Kraft seit
+- a. pro Einfamilienhaus: CHF 255.–;
+- b. pro Mehrfamilienhaus: CHF 720.–.
 
-1. Mai 2002
-
-Inkrafttreten der
-letzten Änderung
-
-1. Juli 2011
-
-425.11
-
-Vom 23. April 2002
-
-GS 34.0487
-> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 135 Absatz 1
-des Raumplanungs- und Baugesetzes (RBG) vom 8. Januar 1998 1 , beschliesst:
-A.
-
-Gebührensätze
-
-§1
-Wohnungsbauten
-Bei Baugesuchen für Neu-, An- und Umbauten beträgt die Grundgebühr:
-a. pro Einfamilienhaus
-210 Fr.
-b. pro Mehrfamilienhaus
-600 Fr.
-
-1
-
-2
-
-Diese Gebühr erhöht sich:
-a. pro 1 m2 Bruttogeschossfläche um je
-b. pro Cheminee oder Kunst um je
-
-4.80 Fr.
-150 Fr.
-
-§2
-Landwirtschaftliche Bauten
-Bei Baugesuchen wie für Oekonomiegebäude, Gewächshäuser, W agen-,
-Geräte- und Maschinenschöpfe beträgt die Grundgebühr 210 Fr. Diese Gebühr
-erhöht sich pro 100 m 3 Gebäudevolumen um je 45 Fr.
-2
-Die Maximalgebühr beträgt 5'000 Fr.
-
-1
-
-§ 2a2
-Solaranlagen
-Für baubewilligungspflichtige Solaranlagen (Photovoltaikanlagen und thermische Anlagen) beträgt die Grundgebühr 210 Fr.
-2
-Zusätzlich zur Grundgebühr wird eine Flächengebühr pro angefangene 100m 2
-Solaranlagenfläche von 60 Fr. erhoben.
-3
-Die Maximalgebühr beträgt 1'200 Fr. pro Gebäude.
-4
-Für ausserordentliche Aufwendungen im Zusammenhang mit der Bewilligung
-der Solaranlagen wie Augenscheine, Gutachten etc. können zusätzlich zur
-Grundgebühr weitere Gebühren gemäss § 8 erhoben werden.
-1
-
-1
-2
-
-GS 33.289, SGS 400
-Ergänzung vom 28. Juni 2011 (GS 37.596), in Kraft seit 1. Juli 2011.
-
-87 - 1.9.2011
-
-2
-
-425.11
-
-§3
-
-Bauten für Industrie, Gewerbe, Handel, Sport und Erholung
-sowie für öffentliche Einrichtungen
-1
-Bei Baugesuchen für Neu-, An- und Umbauten mit einem Volumen bis 500 m3
-beträgt die Grundgebühr 210 Fr. Diese Gebühr erhöht sich pro 100 m 3 Gebäudevolumen um je 120 Fr.
-2
-Bei Baugesuchen für Neu-, An- und Umbauten ab einem Volumen von 500 m3
-beträgt die Grundgebühr 600 Fr. Diese Gebühr erhöht sich pro 500 m 3 Gebäudevolumen um je 300 Fr.
-3
-Bei reinen Lagerhallen beträgt die Maximalgebühr 30'000 Fr.
-§4
-Einzelne Bauelemente
-1
-Für einzelne Bauelemente werden bei separaten Baugesuchen erhoben:
-a. eine Grundgebühr von
-210 Fr.
-b. für jedes Bauelement
-60 Fr.
-2
-
-Als Elemente gelten u.a. einzelne Räume, Bäder, W C, Erker, Fenster, W ände,
-Türen, Türöffnungen, Gauben, Dachaufbauten, Dacheinschnitte, Dachflächenfenster, Balkone, Terrassen, gedeckte Sitzplätze, Vordächer, Cheminées mit
-Kamin, Kunst oder separate Kamine sowie (pro Geschoss) Treppen, Rampen,
-Lifte, Hebebühnen.
-3
-Die Kosten sämtlicher Bauelemente dürfen die Gebühr für Bauprojekte gemäss
-§ 1 bis 3 dieser Verordnung nicht übersteigen.
-§5
-Diverse bauliche Anlagen
-Die Gebühr für diverse bauliche Anlagen beträgt für:
-a. Stützmauern, Lärm- und Sichtschutzwände, Einpro 10 lm
-60 Fr.
-friedigungen, Brücken, Rohrleitungsbrücken,
-Kranbahnen, Kranbahnschienen, Privatstrassen
-2
-b. Überdachungen, W intergärten, Schwimmbassins
-pro 10 m 2
-60 Fr.
-etc.
-c. W asserreservoir
-pro 50 m 2
-180 Fr.
-2
-d. gewerbliche Hartplätze, Lagerplätze und Zwipro 100 m
-48 Fr.
-schendeponien usw.
-e. Tierausläufe wie Reitplätze und Allwetterplätze
-pro 100 m 2
-60 Fr.
-2
-f. Campingplätze, Sportplätze, Golfplätze, Swingpro 500 m
-120 Fr.
-anlage, Driving-Ranch
-maximal 15'000 Fr.
-g. Kleinbauten, wie Transformatorenstationen, Propro Baute
-60 Fr.
-pangastanks, Silos, Bienenhäuschen, Mistplätze, Hühnerhäuser
-
-1 1
-
-1
-2
-
-Fassung vom 30. Januar 2007 (GS 36.14), in Kraft seit 1. März 2007.
-Fassung vom 28. Juni 2011 (GS 37.596), in Kraft seit 1. Juli 2011.
-
-3
-
-425.11
-
-h. Antennenanlagen (Neuanlagen, neue Masten
-inkl. Verteilerstation)
-i. Änderungen, Ergänzungen bestehender Antennenanlagen und Gebäulichkeiten
-
-1'200 Fr.
-pro Änderung
-
-450 Fr.
-
-2
-
-W ird eine solche bauliche Anlage mit separatem Baugesuch eingereicht, so
-wird zusätzlich eine Grundgebühr von 210 Fr. erhoben.
-§6
-Parkierungsanlagen
-1
-Bei eingebauten, angebauten oder freistehenden Garagen oder Einstellhallen
-beträgt die Gebühr von Platz:
-–
-1–10
-pro Platz
-240 Fr.
-–
-11–30
-pro Platz
-120 Fr.
-–
-ab 31
-pro Platz
-60 Fr.
-2
-
-Bei gedeckten Abstellplätzen beträgt die Gebühr von Platz:
-–
-1–10
-pro Platz
-–
-11–30
-pro Platz
-–
-ab 31
-pro Platz
-
-120 Fr.
-60 Fr.
-42 Fr.
-
-§ 71
-Auffüllungen und Abgrabungen
-Die Gebühr für Auffüllungen und Abgrabungen beträgt bei einem Volumen:
-- bis 500 m 3
-120 Fr.
-- von 500 bis 5'500 m 3
-1'000 Fr.
-- von 5'500 bis 100'000 m 3
-2'000 Fr.
-3
-- pro weitere 100'000 m
-2'000 Fr.
-§8
-Gebühren für ausserordentliche Aufwendungen
-Die Gebühr für ausserordentliche Aufwendungen beträgt bei:
-a. Verfügungen (exklusive Einspracheverfügungen und Bauge360 Fr.
-suchsablehnungen, vorbehältlich § 127 Abs. 2 RBG)
-b. Ausnahmen von den Bau- und Zonenvorschriften pro Aus240 Fr.
-nahme
-c.2 Prüfung nachträglich eingereichter, geänderter Pläne bzw.
-120-1'000 Fr.
-bereinigter Baugesuchsunterlagen pro Prüfung
-d. Zusätzliche Profilabnahmen, Rohbaukontrollen, Schlussab90–360 Fr.
-nahmen pro Einzelfall
-e. Besondere Aufwendungen, wie separate Besprechungen
-120–1'000 Fr.
-und Augenscheine pro Einzelfall
-
-1
-2
-
-Fassung vom 30. Januar 2007 (GS 36.14), in Kraft seit 1. März 2007.
-Fassung vom 30. Januar 2007 (GS 36.14), in Kraft seit 1. März 2007.
-
-87 - 1.9.2011
-
-4
-
-425.11
-
-5
-
-Für die Beurteilung von Baugesuchen, respektive die Bear1'000 Fr.
-beitung von bereits ohne Baubewilligung erstellte Bauten
-und Anlagen kann ein Gebührenzuschlag erhoben werden
-von
-g. Im Falle aussergewöhnlich hoher zusätzlicher Aufwendungen wird der entsprechende Gebührenzuschlag nach Prüfungsaufwand der beteiligten Amtsstellen ermittelt.
-h. Entschädigungen Dritter wie für Gutachten und Expertisen werden voll in
-Rechnung gestellt.
-
-2
-
-f.
-
-§9
-Einfache Anfrage ohne Publikation
-1
-Für umfangreiche Abklärungen und den schriftlichen Bericht zu einfachen
-Anfragen (§90 RBV) kann die Bewilligungsbehörde folgende Gebührensätze
-erheben:
-a. eine Grundgebühr von
-210 Fr.
-b. pro Sachfrage
-60 Fr.
-
-425.11
-
-Die Kosten dürfen die Gebühr für eine entsprechende Neubaute nicht überschreiten.
-§ 13
-Umweltverträglichkeitsprüfung (UVP)
-Für Bauten und Anlagen, die der UVP-Pflicht unterstehen wird für die separate
-Prüfung des Umweltverträglichkeitsberichtes zusätzlich eine Gebühr nach Aufwand erhoben.
-§ 14
-Ausnahmebewilligungen gemäss Art. 24 RPG
-Bei Entscheiden der BUD wird ein Zuschlag von 25% der Baugesuchsgebühr
-erhoben.
-§ 15
-Publikation
-Publikationen im Amtsblatt werden voll in Rechnung gestellt.
-
-2
-
-§ 16
-Mahngebühr
-Bei Mahnungen wird eine Mahngebühr von 40 Fr. erhoben.
-
-§ 10
-Vorentscheid mit Publikation
-1
-Für Vorentscheide mit Publikation (§91 RBV) werden erhoben:
-a. eine Grundgebühr von
-b. pro Sachfrage
-
-§ 16a 1
-Kommunale Gebühren
-Die Gemeinden können für alle jene Bauten und Anlagen, für welche gemäss
-§ 92 der Verordnung zum Raumplanungs- und Baugesetz vom 27. Oktober 1998 2
-der Gemeinderat die Baubewilligung erteilt, von der vorliegenden Verordnung
-abweichende Gebührensätze festlegen.
-
-Bei der Prüfung einfacher Anfragen (§90 RBV) wird maximal die Hälfte der
-Bewilligungsgebühr verlangt.
-
-210 Fr.
-120 Fr.
-
-2
-
-Die für den Vorentscheid entrichteten Gebühren können bei der Bemessung der
-Bewilligungsgebühren in Abzug gebracht werden, wenn das Baugesuch mit dem
-Projekt, das Gegenstand des Vorentscheides bildete, inhaltlich übereinstimmt.
-§ 11
-Nicht bewilligte Gesuche
-Bei Gesuchen, die gemäss § 124 Abs. 4 RBG ohne Publikation und Auflage
-mittels Entscheid abgewiesen werden, beträgt die Gebühr für die Vorprüfung der
-Gesuchsunterlagen und die Verfügung 300 Fr.
-2
-Bei Gesuchen, die mittels Entscheid des Bauinspektorates abgelehnt oder
-durch die Bauherrschaft vor Bewilligungserteilung zurückgezogen wurden,
-beträgt die Gebühr 50% der Bewilligungsgebühr. Vorbehalten bleiben die ausserordentlichen Aufwendungen gemäss § 8 dieser Verordnung.
-
-1
-
-§ 12
-Zweckänderungen
-Für Zweckänderungen wird je nach Umfang des Gesuches eine Gebühr von
-20% bis 50% der ordentlichen Bewilligungsgebühr verlangt. Gleichzeitig mit einer
-Zweckänderung vorgenommene bauliche Änderungen werden gemäss dieser
-Verordnung zusätzlich berechnet.
-
-B.
-
-Schlussbestimmungen
-
-§ 17
-Aufhebung bisherigen Rechtes
-Die Regierungsratsverordnung vom 22. Dezember 1992 3 über die Gebühren für
-Bau- und Kanalisationsbewilligungen wird aufgehoben.
-§ 18
-Inkrafttreten
-Diese Verordnung tritt am 1. Mai 2002 in Kraft.
-
-1
-
-1
-2
-3
-
-Ergänzung vom 31. August 2004 (GS 35.232), in Kraft seit 1. Oktober 2004.
-GS 33.340, SGS 400.11
-GS 31.163, SGS 425
-
-87 - 1.9.2011
+<sup>2</sup> Diese Gebühr erhöht sich pro 1 m² Bruttogeschossfläche:
+
+- a. bis zu 2000 m² um je CHF 6.–;
+- b. ab 2001 m² um je CHF 4.80.
+
+###### § 2 Landwirtschaftliche Bauten und Anlagen
+
+<sup>1</sup> Bei Baugesuchen für landwirtschaftlich bedingte Bauten und Anlagen wie Ökonomiegebäude, Gewächshäuser, Wagen-, Geräte- und Maschinenschöpfe, Jauchesilos, Futtersilos und dergleichen beträgt die Grundgebühr CHF 255.–.
+
+<sup>2</sup> Diese Gebühr erhöht sich:
+
+- a. pro m² Bruttonutzfläche (inkl. Dachvorsprünge mit mehr als 1 m Ausladung) um je CHF 2.40;
+- b pro 10 m² Hartplatz, Tierauslauf, Reitplatz, Allwetterplatz usw. um je CHF 7.20;
+- c. pro 10 m³ bei Fahrsilos, Futtersilos, Jauchegruben usw. um je CHF 7.20.
+
+<sup>3</sup> Die Maximalgebühr beträgt CHF 6'000.–.
+
+###### § 3 Solaranlagen
+
+<sup>1</sup> Für baubewilligungspflichtige Solaranlagen (Fotovoltaikanlagen und thermische Anlagen) beträgt die Grundgebühr CHF 255.–.
+
+<sup>2</sup> Zusätzlich zur Grundgebühr wird eine Flächengebühr erhoben; pro angefangene 100 m² Solaranlagenfläche von CHF 60.–.
+
+<sup>3</sup> Die Maximalgebühr beträgt pro Gebäude CHF 1'200.–.
+
+<sup>4</sup> Für ausserordentliche Aufwendungen im Zusammenhang mit der Bewilligung der Solaranlagen wie Augenscheine, Gutachten usw. können zusätzlich zur Grundgebühr weitere Gebühren gemäss § 9 erhoben werden.
+
+###### § 4 Bauten für Industrie, Gewerbe, Handel, Sport und Erholung sowie für öffentliche Einrichtungen
+
+<sup>1</sup> Bei Baugesuchen für Neu-, An- und Umbauten mit einem Volumen bis 500 m³ beträgt die Grundgebühr CHF 255.–. Diese Gebühr erhöht sich pro 100 m³ Gebäudevolumen um je CHF 165.–.
+
+<sup>2</sup> Bei Baugesuchen für Neu-, An- und Umbauten ab einem Volumen von 500 m³ beträgt die Grundgebühr CHF 720.–. Diese Gebühr erhöht sich pro 500 m³ Gebäudevolumen um je CHF 360.–.
+
+<sup>3</sup> Bei reinen Lagerhallen beträgt die Maximalgebühr CHF 36'000.–.
+
+###### § 5 Einzelne Bauelemente
+
+<sup>1</sup> Für einzelne Bauelemente werden bei separaten Baugesuchen erhoben:
+
+- a. eine Grundgebühr von CHF 255.–;
+- b. für jedes Bauelement CHF 72.–.
+
+<sup>2</sup> Als Elemente gelten u. a. einzelne Räume, Bäder, WC, Erker, Fenster, Wände, Türen, Türöffnungen, Gauben, Dachaufbauten, Dacheinschnitte, Dachflächenfenster, Balkone, Terrassen, gedeckte Sitzplätze, Vordächer, Rauch-, Gas- und Lüftungsabzüge oder separate Kamine sowie (pro Geschoss) Treppen, Rampen, Lifte, Hebebühnen.
+
+<sup>3</sup> Die Kosten sämtlicher Bauelemente dürfen die Gebühr für Bauprojekte gemäss § 1 und § 2 sowie § 4 dieser Verordnung nicht übersteigen.
+
+###### § 6 Diverse bauliche Anlagen
+
+<sup>1</sup> Die Gebühr für diverse bauliche Anlagen beträgt bei:
+
+- a. Stützmauern, Lärm- und Sichtschutzwänden, Einfriedigungen, Brücken, Rohrleitungsbrücken, Kranbahnen, Kranbahnschienen, Privatstrassen usw. je 10 lm CHF 72.–;
+- b. Überdachungen, Wintergärten, Schwimmbassins usw. je 10 m² CHF 72.–;
+- c. gewerblichen Hartplätzen, offenen Autoabstellplätzen, Lagerplätzen und Zwischendeponien je 10 m² CHF 6.–;
+- d. Tierausläufen wie Reitplätzen, Allwetterplätzen usw. je 10 m² CHF 7.20;
+- e. Campingplätzen, Sportplätzen, Golfplätzen, Swinganlagen, Driving-Ranges usw. je 500 m² CHF 144.–, maximal CHF 18'000.–;
+- f. Kleinbauten wie Transformatorenstationen, Propangastanks, Silos, Bienenhäusern, Hühnerhäusern usw. pro Baute CHF 72.–;
+- g. Antennenanlagen (Neuanlagen, Änderungen, Ergänzungen bestehender Anlagen und Gebäulichkeiten, neue Masten inkl. Verteilerstation, Erweiterungen und technischer Ausbau bestehender Anlagen) mind. CHF 1'500.–, max. CHF 3'000.–;
+- h. übrigen, diversen baulichen Anlagen wie Wasserkraftwerken, Windenergieanlagen usw. mind. CHF 255.– bis maximal die ordentliche Bewilligungsgebühr gemäss § 135 RBG[^1].
+
+<sup>2</sup> Wird eine solche bauliche Anlage mit separatem Baugesuch eingereicht, so wird zusätzlich eine Grundgebühr von CHF 255.– erhoben.
+
+###### § 7 Parkierungsanlagen
+
+<sup>1</sup> Bei Garagen, Einstellhallen, gedeckten Abstellplätzen usw. beträgt die Gebühr:
+
+- a. bei 1–10 Plätzen: CHF 290.–/Platz;
+- b. bei 11–30 Plätzen: CHF 145.–/Platz;
+- c. ab 31 Plätzen: CHF 72.–/Platz.
+
+<sup>2</sup> Werden Parkierungsanlagen mit separatem Baugesuch eingereicht, so wird zusätzlich eine Grundgebühr von CHF 255.– erhoben.
+
+###### § 8 Auffüllungen, Abgrabungen und Biotope, Teiche und Bewässerungsanlagen
+
+<sup>1</sup> Die Gebühr für Auffüllungen und Abgrabungen sowie Biotope, Teiche und Bewässerungsanlagen beträgt bei einem Volumen:
+
+- a. bis 500 m³: CHF 144.–;
+- b. von 500–5'500 m³: CHF 1'200.–;
+- c. von 5'500–100'000 m³: CHF 2'400.–;
+- d. pro weitere 100'000 m³: CHF 2'400.–.
+
+<sup>2</sup> Werden diese Bauten und Anlagen mit separatem Baugesuch eingereicht, so wird zusätzlich eine Grundgebühr von CHF 255.– erhoben.
+
+<sup>3</sup> Bei landwirtschaftlich bedingten Auffüllungen und Abgrabungen und Bewässerungsanlagen ausserhalb Baugebiet gilt die Gebührenobergrenze von § 2 Abs. 3.
+
+###### § 9 Gebühren für ausserordentliche Aufwendungen
+
+<sup>1</sup> Die Gebühr für ausserordentliche Aufwendungen beträgt bei:
+
+- a. Verfügungen wie Baugesuchseinforderungen, Einstellungsverfügungen, Feststellungsverfügungen, Änderungs- und Räumungsverfügungen usw. CHF 450–750.–; ausgenommen hiervon sind Einsprache- und Baubewilligungsentscheide;
+- b. Ausnahmen von den Bau- und Zonenvorschriften: pro Ausnahme CHF 300.–;
+- c. Prüfung nachträglich eingereichter, geänderter Pläne bzw. bereinigter Baugesuchsunterlagen: pro Prüfung mindestens CHF 150.– bis maximal die ordentliche Baubewilligungsgebühr;
+- d. zusätzlichen Profilabnahmen, Rohbaukontrollen und Schlussabnahmen: pro Einzelfall CHF 150–450.–;
+- e. besonderen Aufwendungen wie separaten Besprechungen und Augenscheinen: pro Einzelfall, nach Zeitaufwand gemäss § 21 Abs. 1;
+- f. für die Bearbeitung von Baugesuchen für bereits ohne Bewilligung erstellte Bauten und Anlagen kann ein Gebührenzuschlag von bis zu 25 % der Bewilligungsgebühr erhoben werden;
+- g. im Falle aussergewöhnlich hoher zusätzlicher Aufwendungen wird der entsprechende Gebührenzuschlag nach Prüfungsaufwand der beteiligten Amtsstellen gemäss § 21 Abs. 1 ermittelt;
+- h. Entschädigungen Dritter wie für Gutachten und Expertisen werden voll in Rechnung gestellt;
+- i. Erteilung von Abbruch-, Aushub- und Teilbaubewilligungen CHF 120–360.–;
+- j. ausserordentlichen Aufwendungen bei Terminabsagen oder -verschiebungen CHF 120.–;
+- k. bei offensichtlich unzulässigen oder offensichtlich unbegründeten Einsprachen kann die Baubewilligungsbehörde Verfahrenskosten erheben (§ 127 Abs. 2 RBG[^2]) bis CHF 3'000.–.
+
+###### § 10 Einfache Anfrage ohne Publikation
+
+<sup>1</sup> Für umfangreiche Abklärungen und den schriftlichen Bericht zu einfachen Anfragen (§ 90 RBV[^3]) kann die Bewilligungsbehörde folgende Gebührensätze erheben:
+
+- a. eine Grundgebühr von CHF 255.–;
+- b. pro Sachfrage CHF 72.–.
+
+<sup>2</sup> Bei der Prüfung einfacher Anfragen (§ 90 RBV) wird maximal die Hälfte der Bewilligungsgebühr verlangt.
+
+###### § 11 Vorentscheid mit Publikation
+
+<sup>1</sup> Für Vorentscheide mit Publikation (§ 91 RBV) werden erhoben:
+
+- a. eine Grundgebühr von CHF 255.–;
+- b. pro Sachfrage CHF 150.–.
+
+<sup>2</sup> Die für den Vorentscheid entrichteten Gebühren können bei der Bemessung der Bewilligungsgebühren in Abzug gebracht werden, wenn das Baugesuch mit dem Projekt, das Gegenstand des Vorentscheids bildete, inhaltlich übereinstimmt.
+
+###### § 12 Teilabrechnung von Baugesuchen
+
+<sup>1</sup> Die Baubewilligungsbehörde kann frühestens 6 Monate nach Ausstellung des 1. Zwischenberichts (§ 128 Abs. 2 RBG[^4]) bis zur Hälfte der voraussichtlichen Baubewilligungsgebühr einfordern.
+
+###### § 13 Nicht bewilligte Gesuche
+
+<sup>1</sup> Bei Gesuchen, die gemäss § 124 Abs. 4 RBG ohne Publikation und Auflage mittels Entscheid abgewiesen werden, beträgt die Gebühr für die Vorprüfung der Gesuchsunterlagen und die Verfügung CHF 360.–.
+
+<sup>2</sup> Bei Gesuchen, die mittels Entscheid des Bauinspektorats abgelehnt oder durch die Bauherrschaft vor Bewilligungserteilung zurückgezogen wurden, beträgt die Gebühr 50 % der Bewilligungsgebühr. Vorbehalten bleiben die ausserordentlichen Aufwendungen gemäss § 9 dieser Verordnung.
+
+<sup>3</sup> Bei nicht bewilligungsfähigen Gesuchen, welche durch Entscheid abgelehnt werden müssen, beträgt zusätzlich zur Gebühr nach Abs. 2 die Gebühr für die Verfügung CHF 360.–.
+
+###### § 14 Zweckänderungen
+
+<sup>1</sup> Für Zweckänderungen wird je nach Umfang des Gesuchs eine Gebühr von 20–50 % der ordentlichen Bewilligungsgebühr verlangt. Gleichzeitig mit einer Zweckänderung vorgenommene bauliche Änderungen werden gemäss dieser Verordnung zusätzlich berechnet.
+
+<sup>2</sup> Die Kosten dürfen die Gebühr für eine entsprechende Neubaute nicht überschreiten.
+
+###### § 15 Mitberichte zu Mutationen, Stockwerkeigentumsbegründungen und Dienstbarkeiten
+
+<sup>1</sup> Mitberichte/Prüfungsberichte des Bauinspektorats zu Mutationen, Stockwerkeigentumsbegründungen und bei der Errichtung von öffentlich-rechtlichen Dienstbarkeiten: pro Prüfung CHF 150.–.
+
+<sup>2</sup> Werden Art, Umfang und Wortlaut von öffentlich-rechtlich notwendigen Dienstbarkeiten auf Wunsch des Baugesuchstellers durch die Baubewilligungsbehörde bestimmt und vorformuliert, berechnen sich die Gebühren nach Zeitaufwand gemäss § 21 Abs. 1 dieser Verordnung, mindestens jedoch CHF 150.–.
+
+###### § 16 Umweltverträglichkeitsprüfung (UVP)
+
+<sup>1</sup> Für Bauten und Anlagen, die der UVP-Pflicht unterstehen wird für die separate Prüfung des Umweltverträglichkeitsberichts zusätzlich eine Gebühr nach Aufwand erhoben.
+
+###### § 17 Entscheide nach den Bestimmungen des eidgenössischen Raumplanungsgesetzes (RPG)
+
+<sup>1</sup> Für im Rahmen des Baugesuchsverfahrens notwendige Entscheide der Bau- und Umweltschutzdirektion werden folgende Gebühren erhoben:
+
+- a. für Entscheide (Ausnahmebewilligungen) der Bau- und Umweltschutzdirektion nach Art. 24 ff. des eidgenössischen Raumplanungsgesetzes (RPG) ein Zuschlag von 25 % der ordentlichen Baugesuchsgebühr;
+- b. für Entscheide der Bau- und Umweltschutzdirektion nach den übrigen Artikeln des eidgenössischen Raumplanungsgesetzes ein Zuschlag von 10 % der ordentlichen Baugesuchsgebühr.
+
+###### § 18 Publikation
+
+<sup>1</sup> Publikationen im Amtsblatt werden voll in Rechnung gestellt.
+
+###### § 19 Mahngebühr
+
+<sup>1</sup> Gebühr für 1. Mahnung CHF 40.–, Gebühr für 2. Mahnung CHF 100.–.
+
+###### § 20 Kommunale Gebühren
+
+<sup>1</sup> Die Gemeinden können für alle jene Bauten und Anlagen, für die gemäss § 92 der Verordnung zum Raumplanungs- und Baugesetz vom 27. Oktober 1998[^5] der Gemeinderat die Baubewilligung erteilt, von der vorliegenden Verordnung abweichende Gebührensätze festlegen.
+
+###### § 21 Gebührenbemessung
+
+<sup>1</sup> Wird die Gebühr nach Zeitaufwand berechnet, sind für deren Bemessung die jeweiligen Weiterverrechnungsansätze der Bau- und Umweltschutzdirektion massgebend.
+
+<sup>2</sup> Wird die Gebühr nach Gebührenrahmen berechnet, ist für die Bemessung der Umfang und die Schwierigkeit der Prüfung des Baugesuchs massgebend.
+
+###### § 22 Ausnahmen
+
+<sup>1</sup> Beim Vorliegen besonderer Gründe kann die Baubewilligungsbehörde die Gebühr angemessen reduzieren oder erlassen.
+
+###### § 23 Übergangsregelung
+
+<sup>1</sup> Baugesuche, welche nach Inkrafttreten dieser Verordnung eingereicht werden, sind nach dem neuen Recht zu beurteilen. Die im Zeitpunkt des Inkrafttretens hängigen Baugesuche sowie hängige Beschwerden gegen Gebühren werden nach dem alten Recht beurteilt.
+
+GS 2014.026
+
+# Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 18.03.2014 | 01.05.2014 | Erlass | Erstfassung | GS 2014.026 |
+
+# Änderungstabelle - Nach Paragraf
+
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 18.03.2014 | 01.05.2014 | Erstfassung | GS 2014.026 |
+
+[^1]: SGS 400
+[^2]: SGS 400
+[^3]: SGS 400.11
+[^4]: SGS 400
+[^5]: SGS 400.11
