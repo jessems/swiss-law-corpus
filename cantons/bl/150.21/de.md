@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150.21"
 title: "Verordnung über den Umgang mit Personaldaten"
 lang: "de"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/16848/de"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/16855/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3887"
 format: "pdf"
 ---
@@ -15,188 +15,167 @@ format: "pdf"
 
 Verordnung
 über den Umgang mit Personaldaten
-Vom 16. April 2013
+Vom 16. April 2013 (Stand 1. Mai 2014)
 
-GS 38.0102
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841),
+beschliesst:
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
-Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 1 beschliesst:
-A.
-
-Allgemeine Bestimmungen
-
-§1
+1 Allgemeine Bestimmungen
+§ 1
 Gegenstand
-Als Personalakten, Personaldossier oder Personaldaten gelten alle Dokumente
-zu einem bestimmten Arbeitsverhältnis, die vom Arbeitgeber aufbewahrt werden,
-unerheblich ob in elektronischer Form oder in Papierform.
-§2
+1
+Als Personalakten, Personaldossier oder Personaldaten gelten alle Dokumente zu einem bestimmten Arbeitsverhältnis, die vom Arbeitgeber aufbewahrt
+werden, unerheblich ob in elektronischer Form oder in Papierform.
+§ 2
 Datensicherheit
 1
 Die Daten sind durch bauliche, organisatorische und technische Massnahmen
 zu sichern.
 2
-Für die Bearbeitung von Daten der Mitarbeiterinnen und Mitarbeitern durch ITSysteme gilt die Verordnung vom 11. März 20082 über die Informationssicherheit.
-§3
+Für die Bearbeitung von Daten der Mitarbeiterinnen und Mitarbeitern durch
+IT-Systeme gilt die Verordnung vom 11. März 20082) über die Informationssicherheit.
+§ 3
 Protokollierung
+1
 Zugriffe auf und Änderungen von elektronischen Personaldossiers werden
 protokolliert.
 2
-Die Protokolle werden während zwei Jahren von den Zentralen Informatikdiensten aufbewahrt.
-1
+Die Protokolle werden während 2 Jahren von den Zentralen Informatikdiensten aufbewahrt.
 
-B.
+1) SGS 100, GS 29.276
+2) SGS 162.51, GS 36.543
 
-Personaldossier
+* Änderungstabellen am Schluss des Erlasses
 
-§4
-Allgemeines
-1
-Für jede Mitarbeiterin und jeden Mitarbeiter wird ein Personaldossier geführt.
-2
-Bestehen mit einer Mitarbeiterin oder einem Mitarbeiter mehrere Arbeitsver1
-2
-
-GS 29.276, SGS 100
-GS 36.543, SGS 162.51
-
-91 - 1.9.2013
+GS 38.0102
 
 2
 
 150.21
 
-träge mit unterschiedlichen Anstellungsbehörden, werden die vertragsspezifischen Dokumente pro Anstellung geführt.
-§5
+2 Personaldossier
+§ 4
+Allgemeines
+1
+Für jede Mitarbeiterin und jeden Mitarbeiter wird ein Personaldossier geführt.
+2
+Bestehen mit einer Mitarbeiterin oder einem Mitarbeiter mehrere Arbeitsverträge mit unterschiedlichen Anstellungsbehörden, werden die vertragsspezifischen Dokumente pro Anstellung geführt.
+§ 5
 Inhalt
-Die im Personaldossier enthaltenen Daten sind im Anhang1 zur Verordnung über
-den Umgang mit Personaldaten aufgeführt.
-§6
+1
+Die im Personaldossier enthaltenen Daten sind im Anhang zur Verordnung
+über den Umgang mit Personaldaten aufgeführt.
+§ 6
 Verantwortlichkeit
+1
 Die für die jeweiligen Anstellungsbehörden zuständigen Personaldienste der
 Direktionen und der Landeskanzlei sind für die Führung der Personaldossiers
 und für die Umsetzung der gesetzlichen Grundlagen zuständig und tragen die
 Verantwortung für die von ihnen bearbeiteten Daten.
 2
-Bei öffentlichen Schulen haben die Schulleitungen die Funktion der für die
-Anstellungsbehörde zuständigen Personaldienste inne und werden vom zuständigen Personaldienst unterstützt.
+Bei öffentlichen Schulen haben die Schulleitungen die Funktion der für die Anstellungsbehörde zuständigen Personaldienste inne und werden vom zuständigen Personaldienst unterstützt.
 3
 Bei den Gerichten hat die Justizverwaltung die Funktion des für die Anstellungsbehörde zuständigen Personaldienstes inne.
 4
-Das Dienstleistungszentrum des Personalamtes trägt die Verantwortung für die
-von ihm bearbeiteten Daten.
-1
-
-§7
+Das Dienstleistungszentrum des Personalamtes trägt die Verantwortung für
+die von ihm bearbeiteten Daten.
+§ 7
 Bearbeitungsrechte im Einzelnen
-Die Personaldienste, die Mitarbeiterinnen und Mitarbeiter des Dienstleistungszentrums des Personalamtes, welche für das Scannen von Dokumenten für das
-elektronische Personaldossier zuständig sind, sowie der technische Support des
-Personalamtes erhalten ein permanentes und uneingeschränktes Bearbeitungsrecht in den Personaldossiers der zu betreuenden Mitarbeiterinnen und Mitarbeiter.
+1
+Die Personaldienste, die Mitarbeiterinnen und Mitarbeiter des Dienstleistungszentrums des Personalamtes, welche für das Scannen von Dokumenten für
+das elektronische Personaldossier zuständig sind, sowie der technische Support des Personalamtes erhalten ein permanentes und uneingeschränktes Bearbeitungsrecht in den Personaldossiers der zu betreuenden Mitarbeiterinnen
+und Mitarbeiter.
 2
 Die übrigen Mitarbeiterinnen und Mitarbeiter des Dienstleistungszentrums des
-Personalamtes sowie die Berufsbildner erhalten ein permanentes, aber eingeschränktes Bearbeitungsrecht in den Personaldossiers der zu betreuenden
-Mitarbeiterinnen und Mitarbeiter.
+Personalamtes sowie die Berufsbildner erhalten ein permanentes, aber eingeschränktes Bearbeitungsrecht in den Personaldossiers der zu betreuenden Mitarbeiterinnen und Mitarbeiter.
 3
 Die ausführlichen Bearbeitungsrechte finden sich im Anhang dieser Verordnung.
 
-1
+* Änderungstabellen am Schluss des Erlasses
 
-§8
-Einsichtsrechte der Mitarbeitenden in die Personaldossiers
-1
-Mitarbeiterinnen und Mitarbeiter erhalten auf Anfrage zeitlich begrenzte, vollständige Einsicht in ihr Personaldossier, bei Bedarf ist die Auskunft auf Verlangen hin schriftlich zu erteilen.
-2
-Das Einsichtsrecht wird eingeschränkt, wenn überwiegende öffentliche oder
-private Interessen dem Akteneinsichtsrecht entgegenstehen.
-
-1
-
-Wird nur in der online-Version publiziert.
+GS 38.0102
 
 3
 
 150.21
 
-§9
+§ 8
+Einsichtsrechte der Mitarbeitenden in die Personaldossiers
+1
+Mitarbeiterinnen und Mitarbeiter erhalten auf Anfrage zeitlich begrenzte,
+vollständige Einsicht in ihr Personaldossier, bei Bedarf ist die Auskunft auf Verlangen hin schriftlich zu erteilen.
+2
+Das Einsichtsrecht wird eingeschränkt, wenn überwiegende öffentliche oder
+private Interessen dem Akteneinsichtsrecht entgegenstehen.
+§ 9
 Einsichtsrechte weiterer Personen in die Personaldossiers
 1
-Vorgesetzte erhalten auf Anfrage zeitlich begrenzte, eingeschränkte Einsicht in
-die Personaldossiers ihrer Mitarbeiterinnen und Mitarbeiter.
+Vorgesetzte erhalten permanente, eingeschränkte Einsicht in die Personaldossiers ihrer Mitarbeiterinnen und Mitarbeiter. *
 2
 Die Dienststellenleitung des Personalamtes, deren Stellvertretung und der
-Fachbereich Personalrecht des Personalamtes erhalten auf anfrage zeitlich
-begrenzte, vollständige Einsicht in ein Personaldossier, sofern dies für die
-Erfüllung ihrer Aufgaben notwendig ist.
+Fachbereich Personalrecht des Personalamtes erhalten auf anfrage zeitlich begrenzte, vollständige Einsicht in ein Personaldossier, sofern dies für die Erfüllung ihrer Aufgaben notwendig ist.
 3
 Die ausführlichen Einsichtsrechte finden sich im Anhang dieser Verordnung.
 § 10
 Dossierfreigabe
+1
 Die Freigabe von Dossiers zur Einsichtnahme erfolgt durch die Personaldienste.
 § 11
 Datenberichtigung
+1
 Die für die Datensammlung zuständigen Personaldienste berichtigen oder
-vernichten umgehend unrichtige oder unvollständige Daten oder solche, die dem
-Zweck der Bearbeitung nicht entsprechen.
+vernichten umgehend unrichtige oder unvollständige Daten oder solche, die
+dem Zweck der Bearbeitung nicht entsprechen.
 § 12
 Verfahren
-Die Mitarbeiterinnen oder Mitarbeiter richten ihr Gesuch um Auskunftserteilung,
-Berichtigung oder Vernichtung von Daten an den zuständigen Personaldienst.
+1
+Die Mitarbeiterinnen oder Mitarbeiter richten ihr Gesuch um Auskunftserteilung, Berichtigung oder Vernichtung von Daten an den zuständigen Personaldienst.
 2
 Bestreitet die Behörde die Unrichtigkeit von Personaldaten, so hat sie die
 Richtigkeit zu beweisen.
 3
-Kann weder die Richtigkeit noch die Unrichtigkeit von Personaldaten bewiesen
-werden, kann die betroffene Person eine Gegendarstellung verlangen.
+Kann weder die Richtigkeit noch die Unrichtigkeit von Personaldaten bewiesen werden, kann die betroffene Person eine Gegendarstellung verlangen.
 
-1
+* Änderungstabellen am Schluss des Erlasses
 
-C.
-
-Bekanntgabe von Daten
-
-§ 13
-Veröffentlichung
-Daten von Mitarbeiterinnen und Mitarbeitern, die über die Funktionsbezeichnung
-und die amtlichen Kontaktinformationen hinausgehen, dürfen im Intranet, in
-einem internen Publikationsorgan oder am Anschlagsbrett nur veröffentlicht
-werden, wenn eine schriftliche Zustimmung der bzw. des Betroffenen vorliegt.
-§ 14
-Weitergabe bei internem Stellenwechsel
-Bei einem internen Stellenwechsel wird das Personaldossier nur mit schriftlicher
-Zustimmung der Mitarbeiterin bzw. des Mitarbeiters an den Personaldienst der
-neuen Anstellungsbehörde übergeben.
-§ 15
-Weitergabe an Dritte
-An Dritte, insbesondere neue Arbeitgeber, Bank- oder Kreditinstitute oder an
-
-1
-
-91 - 1.9.2013
+GS 38.0102
 
 4
 
 150.21
 
-Vermieterinnen und Vermieter dürfen Daten nur mit schriftlicher Zustimmung der
-betreffenden Mitarbeiterinnen und Mitarbeiter weitergegeben werden.
+3 Bekanntgabe von Daten
+§ 13
+Veröffentlichung
+1
+Daten von Mitarbeiterinnen und Mitarbeitern, die über die Funktionsbezeichnung und die amtlichen Kontaktinformationen hinausgehen, dürfen im Intranet,
+in einem internen Publikationsorgan oder am Anschlagsbrett nur veröffentlicht
+werden, wenn eine schriftliche Zustimmung der bzw. des Betroffenen vorliegt.
+§ 14
+Weitergabe bei internem Stellenwechsel
+1
+Bei einem internen Stellenwechsel wird das Personaldossier nur mit schriftlicher Zustimmung der Mitarbeiterin bzw. des Mitarbeiters an den Personaldienst der neuen Anstellungsbehörde übergeben.
+§ 15
+Weitergabe an Dritte
+1
+An Dritte, insbesondere neue Arbeitgeber, Bank- oder Kreditinstitute oder an
+Vermieterinnen und Vermieter dürfen Daten nur mit schriftlicher Zustimmung
+der betreffenden Mitarbeiterinnen und Mitarbeiter weitergegeben werden.
 2
-Die Zustimmung der Mitarbeiterin oder des Mitarbeiters gilt als gegeben, wenn
-diese eine Anstellungsbehörde der Kantonalen Verwaltung oder Mitarbeiterinnen
-und Mitarbeiter als Referenz zur Auskunftserteilung bezeichnet haben.
+Die Zustimmung der Mitarbeiterin oder des Mitarbeiters gilt als gegeben,
+wenn diese eine Anstellungsbehörde der Kantonalen Verwaltung oder Mitarbeiterinnen und Mitarbeiter als Referenz zur Auskunftserteilung bezeichnet haben.
 3
-Die telefonische Referenzerteilung setzt voraus, dass die Identität des Anrufers
-zweifelsfrei festgestellt wird.
+Die telefonische Referenzerteilung setzt voraus, dass die Identität des Anrufers zweifelsfrei festgestellt wird.
 4
 Die Datenweitergabe beschränkt sich auf die für den Zweck der Anfrage notwendigen Informationen.
 § 16
 Austrittsmonitoring
 1
-Zur Evaluation von geeigneten Steuerungsmassnahmen im Bereich der
-Personal- und Verwaltungsführung wird bei Austritt von Mitarbeiterinnen und
-Mitarbeitern durch einen externen Anbieter ein Austrittsmonitoring durchgeführt.
+Zur Evaluation von geeigneten Steuerungsmassnahmen im Bereich der Personal- und Verwaltungsführung wird bei Austritt von Mitarbeiterinnen und Mitarbeitern durch einen externen Anbieter ein Austrittsmonitoring durchgeführt.
 2
-Die Auswahl der Befragungsmethodik sowie die Organisation der Durchführung
-liegen in der Verantwortung des Personalamtes.
+Die Auswahl der Befragungsmethodik sowie die Organisation der Durchführung liegen in der Verantwortung des Personalamtes.
 3
 Bei Bedarf können externe Anbieter zur Durchführung der Austrittsbefragung
 beigezogen werden.
@@ -207,65 +186,165 @@ werden.
 5
 Aufträge zum Bearbeiten von Personendaten durch Organisationseinheiten
 oder Private die nicht dem Informations- und Datenschutzgesetz (IDG) unterstehen müssen schriftlich erteilt werden.
-§ 17
-Datenübergabe
-Den nachstehenden Stellen werden aus den Personalinformationssystemen der
-Kantonalen Verwaltung folgende Personaldaten in elektronischer Form weitergegeben:
-a. Ausgleichskasse: Daten zur Aktualisierung der individuellen Konten der
-Mitarbeiterinnen und Mitarbeiter;
-b. Pensionskasse: Daten zur Aktualisierung der individuellen Konten der Mitarbeiterinnen und Mitarbeiter;
-c. Bank/Post: Daten zur Überweisung der Löhne der Mitarbeiterinnen und
-Mitarbeiter;
-d. Steuerverwaltung: die Lohnausweise der Mitarbeiterinnen und Mitarbeiter, die
-W ohnsitz in einem Kanton haben, der die Einreichung der Lohnausweise
-durch den Arbeitgeber verlangt und die Daten zur Entrichtung der Quellensteuer der quellensteuerpflichtigen Mitarbeiterinnen und Mitarbeiter;
-e. Sozialversicherungsanstalt Basel-Landschaft: Daten zur Aktualisierung der
-Zulagenberechtigung für die Familienzulagen der Mitarbeiterinnen und Mitarbeiter.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0102
 
 5
-D.
 
 150.21
-Aufbewahrung von Personaldaten
 
+§ 17
+Datenübergabe
+1
+Den nachstehenden Stellen werden aus den Personalinformationssystemen
+der Kantonalen Verwaltung folgende Personaldaten in elektronischer Form
+weitergegeben:
+a.
+Ausgleichskasse: Daten zur Aktualisierung der individuellen Konten der
+Mitarbeiterinnen und Mitarbeiter;
+b.
+Pensionskasse: Daten zur Aktualisierung der individuellen Konten der
+Mitarbeiterinnen und Mitarbeiter;
+c.
+Bank/Post: Daten zur Überweisung der Löhne der Mitarbeiterinnen und
+Mitarbeiter;
+d.
+Steuerverwaltung: die Lohnausweise der Mitarbeiterinnen und Mitarbeiter,
+die Wohnsitz in einem Kanton haben, der die Einreichung der Lohnausweise durch den Arbeitgeber verlangt und die Daten zur Entrichtung der
+Quellensteuer der quellensteuerpflichtigen Mitarbeiterinnen und Mitarbeiter;
+e.
+Sozialversicherungsanstalt Basel-Landschaft: Daten zur Aktualisierung
+der Zulagenberechtigung für die Familienzulagen der Mitarbeiterinnen
+und Mitarbeiter.
+
+4 Aufbewahrung von Personaldaten
 § 18
 Aufbewahrung von Bewerbungsdaten
 1
 Mit Ausnahme des Bewerbungsschreibens werden alle Unterlagen von nicht
-berücksichtigten Stellenbewerberinnen und -bewerbern innerhalb von drei
-Monaten nach Abschluss des Bewerbungsverfahrens zurückgesandt oder
-vernichtet. Vorbehalten bleiben anders lautende Vereinbarungen mit Bewerberinnen und Bewerbern.
+berücksichtigten Stellenbewerberinnen und -bewerbern innerhalb von 3 Monaten nach Abschluss des Bewerbungsverfahrens zurückgesandt oder vernichtet.
+Vorbehalten bleiben anders lautende Vereinbarungen mit Bewerberinnen und
+Bewerbern.
 2
 Die Aufbewahrungsfrist eines Dossiers kann verlängert werden, wenn dieses
-für die Behandlung von Beschwerden nach Artikel 13 Absatz 2 des Bundesgesetzes vom 24. März 19951 über die Gleichstellung von Frau und Mann (Gleichstellungsgesetz, GIG) benötigt wird.
+für die Behandlung von Beschwerden nach Artikel 13 Absatz 2 des Bundesgesetzes vom 24. März 19951) über die Gleichstellung von Frau und Mann
+(Gleichstellungsgesetz, GIG) benötigt wird.
 § 19
 Aufbewahrung während des bestehenden Arbeitsverhältnisses
 1
 Alle Personendaten sind bis zum Ende des Arbeitsverhältnisses aufzubewahren.
 2
-Originale von eingescannten Dokumenten sind nach erfolgter Qualitätskontrolle
-zu vernichten.
+Originale von eingescannten Dokumenten sind nach erfolgter Qualitätskontrolle zu vernichten.
+
+1) AS 1996 1498, SR 151.1
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0102
+
+6
+
+150.21
+
 § 20
 Aufbewahrung
-Nach Beendigung des Arbeitsverhältnisses werden die Personaldossiers für 10
-Jahre aufbewahrt und spätestens nach Ablauf dieser Frist dem Staatsarchiv zur
-Übernahme angeboten.
+1
+Nach Beendigung des Arbeitsverhältnisses werden die Personaldossiers für
+10 Jahre aufbewahrt und spätestens nach Ablauf dieser Frist dem Staatsarchiv
+zur Übernahme angeboten.
 2
 Vom Staatsarchiv nicht übernommene Daten werden gelöscht.
 3
 Im Falle einer hängigen Rechtsstreitigkeit oder wenn eine solche wahrscheinlich ist, können die Personaldaten über die 10-jährige Frist hinaus aufbewahrt
 werden.
-1
-
 § 21
 Inkrafttreten
+1
 Diese Verordnung tritt am 1. Mai 2013 in Kraft.
 
-1
+* Änderungstabellen am Schluss des Erlasses
 
-AS 1996 1498, SR 151.1
+GS 38.0102
 
-91 - 1.9.2013
+150.21
+
+7
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+16.04.2013
+
+01.05.2013
+
+Erlass
+
+Erstfassung
+
+GS 38.0102
+
+29.04.2014
+
+01.05.2014
+
+§ 9 Abs. 1
+
+geändert
+
+GS 2014.039
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0102
+
+150.21
+
+8
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+16.04.2013
+
+01.05.2013
+
+Erstfassung
+
+GS 38.0102
+
+§ 9 Abs. 1
+
+29.04.2014
+
+01.05.2014
+
+geändert
+
+GS 2014.039
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0102
 
 Anhang zur Verordnung über den Umgang mit Personendaten
 
@@ -672,36 +751,3 @@ x
 x
 x
 x
-
-6
-
-150.21
-
-Vademekum
-Erlasstitel
-
-Verordnung
-über den Umgang mit Personaldaten
-
-SGS-Nr.
-
-150.21
-
-GS-Nr.
-
-38.0102
-
-Erlass-Datum
-
-16. April 2013
-
-In Kraft seit
-
-1. Mai 2013
-
-Inkrafttreten der
-letzten Änderung
-
---
-
-> Übersicht Systematische Gesetzessammlung BL: http://www.bl.ch/lex
