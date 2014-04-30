@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.41.24"
 title: "Verordnung über die Hygiene in öffentlichen Schwimm- und Strandbädern"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/23218/fr"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/23219/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5287"
 format: "pdf"
 ---
@@ -150,9 +150,8 @@ Art. 12
 
 Emoluments
 
-Les émoluments en matière de construction et d’analyse d’échantillons et
-ceux qui sont fixés lors des décisions prises en application de l’article 11 al.
-2 sont perçus auprès de la personne qui requiert ou provoque la décision.
+…
+
 3
 
 Hygiène des piscines et des plages de baignade publiques – O
@@ -202,7 +201,7 @@ Art. 18
 
 Emoluments
 
-L’article 12 de la présente ordonnance est applicable par analogie.
+…
 
 4
 
@@ -218,6 +217,9 @@ Procédure
 Les décisions rendues en application de la présente ordonnance sont
 sujettes à recours, conformément au code de procédure et de juridiction
 administrative.
+Art. 19a Frais de procédure
+Les frais de procédure du Service de la sécurité alimentaire et des affaires
+vétérinaires font l’objet d’une ordonnance spécifique.
 Art. 20
 
 Abrogations
