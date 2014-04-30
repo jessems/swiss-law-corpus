@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "914.20.15"
 title: "Verordnung über die Prämien der Sanima und die Höchstbeträge des Schätzungswerts der versicherten Tiergattungen für die jährliche Versicherungsperiode"
 lang: "fr"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/26953/fr"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/26954/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5847"
 format: "pdf"
 ---
 
 914.20.15
 Ordonnance
-du 23 avril 2013
+du 8 avril 2014
 
 fixant, pour la période annuelle d’assurance, les primes dues
 à Sanima et les montants maximaux de la valeur estimative
@@ -21,10 +21,8 @@ Vu les articles 26 al. 6, 27 et 31 al. 2 de la loi du 13 février 2003 sur
 l’assurance des animaux de rente (LAAR) ;
 Vu l’ordonnance du 3 novembre 2003 d’exécution de la loi sur l’assurance
 des animaux de rente (OAAR) ;
-Vu la convention intercantonale du 13 septembre 1943 sur le commerce du
-bétail (concordat sur le commerce du bétail) ;
-Vu le préavis du 27 février 2013 de la commission administrative de
-l’Etablissement d’assurance des animaux de rente (ci après : Sanima) ;
+Vu le préavis du 26 février 2014 de la commission administrative de
+l’Etablissement d’assurance des animaux de rente (ci-après : Sanima) ;
 Sur la proposition de la Direction des institutions, de l’agriculture et des
 forêts,
 
@@ -40,27 +38,33 @@ Fr./animal
 a) Espèce bovine
 –
 
-animaux jusqu’à 4 mois
+animaux jusqu’à 160 jours
 
-5.25
-
-–
-
-animaux de 4 mois à 2 ans
-
-6.30
+6. –
 
 –
 
-animaux de 2 ans et plus
+animaux de plus de 160 jours jusqu’à 730 jours
 
-8.70
+7.50
+
+–
+
+animaux de plus de 730 jours
+
+10.35
 
 b) Espèce chevaline
 – équidés jusqu’à 30 mois ainsi que poneys,
 petits chevaux et ânes
+–
 
-1.40
+chevaux, mulets et bardots de plus de 30 mois
+
+1.65
+2.75
+
+c) Espèce porcine
 1
 
 Primes dues à Sanima – O
@@ -69,54 +73,47 @@ Primes dues à Sanima – O
 
 914.20.15
 
-chevaux, mulets et bardots de plus de 30 mois
-
-2.30
-
-c) Espèce porcine
-–
-
 truies (y compris les porcelets non sevrés)
 
-2.–
+2.40
 
 –
 
 porcelets sevrés (9 à 25 kg)
 
-0.60
+0.70
 
 –
 
 autres porcs
 
-0.80
+0.95
 
 d) Espèce ovine
 –
 
 agneaux de moins de 1 an
 
-1.–
+1.20
 
 –
 
 brebis et béliers de plus de 1 an
 
-2.75
+3.25
 
 e) Espèce caprine
 –
 
 chevreaux de moins de 1 an et chèvres naines
 
-1.–
+1.20
 
 –
 
 chèvres et boucs de plus de 1 an
 
-2.75
+3.25
 
 f) Volaille
 –
@@ -130,23 +127,24 @@ poulettes, jeunes coqs et poussins
 poules pondeuses, poules et coqs d’élevage
 (souches de ponte et de chair)
 
-0.14
-0.038
-0.10
+0.17
+0.045
 
 poulets de chair de tout âge
 
-0.038
+0.045
+
+0.12
 Fr./100 kg
 
 g) Poissons élevés en pisciculture
 
-5.–
+6. –
 Fr./colonie
 
 h) Abeilles
 
-2.20
+2.60
 
 La prime d’assurance minimale acquittée par chaque détenteur est la
 suivante :
@@ -165,65 +163,20 @@ b) Tous les autres détenteurs
 
 Art. 2
 
-Primes dues par les marchands de bétail (art. 27 LAAR)
-
-Les primes dues par les marchands de bétail pour leur activité
-commerciale sont fixées comme il suit :
-
-1
-
-Fr.
-
-a) Taxe fixe
+Primes et taxes dues par les marchands de bétail (art. 27 LAAR
+et 28 OEpiz)
+1 Les primes fondées sur l’effectif du bétail que les marchands et
+marchandes de bétail possèdent habituellement sont encaissées par Sanima.
+Elles sont fixées selon les critères de l’article 1.
+2 La taxe pour les patentes principales ou accessoires de marchand ou
+marchande de bétail est encaissée par Sanima et fixée conformément à
+l’article 28 de l’ordonnance du 8 avril 2014 sur les épizooties.
 2
 
 Primes dues à Sanima – O
 
-–
-–
-
-pour le commerce des chevaux, des mulets,
-des ânes ou du gros bétail (bétail bovin âgé
-de plus de 3 mois)
-pour le commerce de petit bétail (veaux jusqu’à
-l’âge de 3 mois, moutons, chèvres et porcs)
-
 914.20.15
 
-100.–
-50.–
-
-b) Taxe proportionnelle sur le trafic annuel moyen
-–
-
-par cheval, mulet ou âne
-
-4.25
-
-–
-–
-
-par tête de bétail bovin âgé de plus de 3 mois
-par tête de petit bétail (veaux jusqu’à l’âge
-de 3 mois, moutons, chèvres, porcs d’élevage
-et d’engrais)
-
-1.70
-
-par porcelet ou jeune porc
-
-0.20
-
-–
-
-0.40
-
-2 Le montant de ces primes dues est arrêté et encaissé par la Direction des
-
-institutions, de l’agriculture et des forêts lors de la délivrance des patentes.
-3 Les primes fondées sur l’effectif du bétail que les marchands de bétail
-possèdent habituellement, fixées selon les critères de l’article 1, sont
-encaissées par Sanima.
 Art. 3
 
 Prime due par les caisses locales réassurées auprès de Sanima
@@ -265,29 +218,25 @@ Dindes
 50.–
 Fr./kg
 
-3
-
-Primes dues à Sanima – O
-
 h) Poissons élevés en pisciculture
 
-914.20.15
 5.–
 Fr./colonie
 
 i) Abeilles
+Art. 5
 
 170.–
 
-Art. 5
 Abrogation
-L’ordonnance du 19 mars 2012 fixant, pour la période annuelle
-d’assurance, les primes dues à Sanima et les montants maximaux de la
-valeur estimative des espèces assurées (RSF 914.20.15) est abrogée.
+
+L’ordonnance du 23 avril 2013 fixant, pour la période annuelle d’assurance,
+les primes dues à Sanima et les montants maximaux de la valeur estimative
+des espèces assurées (RSF 914.20.15) est abrogée.
 Art. 6
 
 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 1er mai 2013.
+La présente ordonnance entre en vigueur le 1er mai 2014.
 
-4
+3
