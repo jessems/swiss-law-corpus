@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "725.11"
 title: "Tierschutzreglement"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/31720/de"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/31721/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6520"
 format: "pdf"
 ---
@@ -336,12 +336,15 @@ Transporte
 Das Amt ist dafür zuständig, Unternehmen, die gewerbsmässig Tiere ins
 Ausland transportieren und die ihren Sitz im Kanton Freiburg haben, die
 kantonale Bewilligung nach der eidgenössischen Gesetzgebung zu erteilen.
+
 Art. 21
 b) Kontrolle der Tiertransporte
-1 Das Amt ist dafür zuständig, die Tiertransporte stichprobenweise zu
+Das Amt ist dafür zuständig, die Tiertransporte stichprobenweise zu
 kontrollieren.
 2 Beim Vollzug dieser Aufgabe arbeitet es mit der Kantonspolizei
 zusammen.
+1
+
 Art. 22
 
 Kontrolle der Ausbildungen
@@ -349,22 +352,14 @@ Kontrolle der Ausbildungen
 Das Amt ist dafür zuständig, stichprobenweise die Absolvierung der im
 Bundesrecht geforderten Ausbildungen zum Schlachten, Betäuben und
 Entbluten von Schlachttieren zu kontrollieren.
-F. Werbung und öffentliche Veranstaltungen mit lebenden Tieren
+F. Tierhandel und Werbung mit Tieren
 Art. 23
-Regionale oder supraregionale öffentliche Veranstaltungen, an denen
-lebende Tiere verwendet werden, unterstehen in Anwendung der
-Bundesgesetzgebung über die Tierseuchen der Bewilligung.
+1 Der Tierhandel und das Verwenden lebender Tiere zur Werbung bedürfen
+
+einer Bewilligung des Amts.
 2 Das Amt kann diese Bewilligungen an Bedingungen und Auflagen
-knüpfen, die sich namentlich aus der Tierschutzgesetzgebung ergeben.
-3 Im Übrigen bleibt die Gesetzgebung über die Anwendung der
-Tierseuchengesetzgebung des Bundes vorbehalten.
-1
-
-7
-
-Tierschutzreglement
-
-725.11
+knüpfen.
+3 Die Bestimmungen der Tierseuchengesetzgebung bleiben vorbehalten.
 
 3. KAPITEL
 Zutrittsrecht und Verfahrenskosten
@@ -375,11 +370,16 @@ Zutrittsrecht
 Das Zutrittsrecht nach Artikel 39 TSchG erstreckt sich auch auf die
 beigezogenen Trägerschaften, sofern sie gemeinsam mit der Behörde
 auftreten.
+7
+
+Tierschutzreglement
+
+725.11
+
 Art. 25
-
 Verfahrenskosten
-
-Der Staatsrat legt die Verfahrenskosten in einer separaten Verordnung fest.
+Die Verfahrenskosten des Amts werden in einer besonderen Verordnung
+geregelt.
 4. KAPITEL
 Schlussbestimmungen
 Art. 26
@@ -407,13 +407,6 @@ b) Tierseuchen
 Der Ausführungsbeschluss vom 9. Februar 1971 zur Bundesgesetzgebung
 über die Tierseuchen (SGF 914.10.11) wird wie folgt geändert:
 ...
-
-8
-
-Tierschutzreglement
-
-725.11
-
 Art. 29
 
 Terminologische Anpassungen
@@ -432,6 +425,13 @@ der
 Verwaltungseinheiten der Direktionen des Staatsrats und der
 Staatskanzlei (SGF 122.0.13);
 2. Reglement vom 11. März 2008 über die Hundehaltung (SGF 725.31);
+
+8
+
+Tierschutzreglement
+
+725.11
+
 3. Verordnung vom 1. Dezember 2003 über die auf Strassen beförderten
 gefährlichen Güter (SGF 781.82);
 4. Ausführungsbeschluss vom 10. April 1990 zur Stoffverordnung des
@@ -459,12 +459,6 @@ Schwimm- und Strandbädern (SGF 821.41.24);
 Schweiz verbotener Produktion (SGF 910.61);
 15. Ausführungsbeschluss vom 9. Februar 1971 zur Bundesgesetzgebung
 über die Tierseuchen (SGF 914.10.11);
-9
-
-Tierschutzreglement
-
-725.11
-
 16. Verordnung vom 11. Februar 2008 über die Entschädigungen der
 Tierärzte für die Bekämpfung von Tierseuchen und die amtlichen
 Verrichtungen für die Sanima (SGF 914.10.17);
@@ -473,6 +467,12 @@ von Abfällen als Tierfutter (SGF 914.10.511);
 18. Verordnung vom 16. Dezember 2003 über die Aufsicht über die Tierund Pflanzenwelt und über die Jagd und die Fischerei (SGF 922.21);
 19. Ausführungsreglement vom 16. November 1992 zum Gesetz über die
 öffentlichen Gaststätten und den Tanz (SGF 952.11);
+9
+
+Tierschutzreglement
+
+725.11
+
 20. Richtlinien vom 28. November 1997 für den Bau und die Einrichtung
 von öffentlichen Gaststätten (SGF 952.171).
 Art. 30
