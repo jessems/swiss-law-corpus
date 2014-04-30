@@ -4,8 +4,8 @@ sr: "0.916.026.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/323"
 title: "Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen (mit Anhängen und Schlussakte)"
 lang: "de"
-version: "2013-12-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20131217/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20131217-de-pdf-a.pdf"
+version: "2014-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20140501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20140501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 8. Oktober 19991
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Oktober 2000
 In Kraft getreten am 1. Juni 2002
 
-(Stand am 1. Januar 2014)
+(Stand am 1. Mai 2014)
 
 Die Schweizerische Eidgenossenschaft,
 im Folgenden «Schweiz» genannt, und
@@ -93,13 +93,13 @@ Abbau der technischen Handelshemmnisse
 
 1. In den Anhängen 4–12 dieses Abkommens ist festgelegt, wie im Handel mit
 landwirtschaftlichen Erzeugnissen die technischen Hemmnisse in folgenden Bereichen abzubauen sind:7
-- Anhang 4
-- Anhang 5
-- Anhang 6
-- Anhang 7
-- Anhang 8
-- Anhang 9
-- Anhang 10
+– Anhang 4
+– Anhang 5
+– Anhang 6
+– Anhang 7
+– Anhang 8
+– Anhang 9
+– Anhang 10
 
 5
 6
@@ -125,8 +125,8 @@ Eidgenossenschaft und der EU zum Schutz von Ursprungsbezeichnungen und geografis
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
-- Anhang 11
-- Anhang 128
+– Anhang 11
+– Anhang 128
 
 0.916.026.81
 
@@ -503,7 +503,10 @@ Anlage 11 Kontaktstellen
 Zum Schutz von Ursprungsbezeichnungen und geografischen Angaben für
 Agrarerzeugnisse und Lebensmittel
 Anlage 1
+Listen der jeweiligen g.A., die von der anderen Partei geschützt
+sind
 Anlage 2
+Rechtsvorschriften der Parteien
 Gemeinsame Erklärung zu den Bilateralen Abkommen zwischen den Mitgliedstaaten der Europäischen Union und der
 Schweiz
 Anlage A Pflanzen, Pflanzenerzeugnisse und andere Gegenstände, für die
@@ -526,31 +529,9 @@ Anhang 117
 Zugeständnisse der Schweiz
 Die Schweiz räumt für nachstehende Erzeugnisse aus der Gemeinschaft – gegebenenfalls im Rahmen einer festgesetzten jährlichen Menge – folgende Zollzugeständnisse ein:
 Nummer des
+Bezeichnung
 schweizerischen
 Zolltarifs
-
-0101 90 95
-0204 50 10
-0207 14 81
-0207 14 91
-0207 27 81
-0207 27 91
-0207 33 11
-0207 34 00
-0207 36 91
-0208 10 00
-0208 90 10
-
-ex 0210 11 91
-
-ex 0210 19 91
-0210 20 10
-
-17
-
-10
-
-Bezeichnung
 
 Zollansatz in
 CHF/100 kg
@@ -560,31 +541,7 @@ Jahresmenge
 (in Tonnen
 Nettogewicht)
 
-Pferde, lebend (ausgenommen reinrassige
-Zuchttiere und Tiere zum Schlachten)
-(in Stück)
-Fleisch von Ziegen, frisch, gekühlt oder
-gefroren
-Brüste von Hühnern, gefroren
-Stücke und geniessbare Schlachtnebenprodukte von Hühnern, einschliesslich Lebern
-(ausgenommen Brüste), gefroren
-Brüste von Truthühnern, gefroren
-Stücke und geniessbare Schlachtnebenprodukte von Truthühnern, einschliesslich
-Lebern (ausgenommen Brüste), gefroren
-Enten, nicht in Stücke zerteilt, gefroren
-Fettlebern von Enten, Gänsen oder Perlhühnern, frisch oder gekühlt
-Stücke und geniessbare Schlachtnebenprodukte von Enten, Gänsen oder Perlhühnern, gefroren (ausgenommen Fettlebern)
-Fleisch und geniessbare Schlachtnebenprodukte von Kaninchen oder Hasen, frisch,
-gekühlt oder gefroren
-Fleisch und geniessbare Schlachtnebenprodukte von Wild, frisch, gekühlt oder gefroren
-(ausgenommen von Hasen und Wildschweinen)
-Schinken und Stücke davon, nicht ausgebeint, von Tieren der Schweinegattung
-(ausgenommen Wildschwein), gesalzen oder
-in Salzlake, getrocknet oder geräuchert
-Knochenloses Kotelettstück, in Salzlake
-und geräuchert
-Fleisch von Tieren der Rindviehgattung,
-getrocknet
+0101 90 95
 
 0.00
 
@@ -628,6 +585,52 @@ frei
 
 1 000(1)
 
+0204 50 10
+0207 14 81
+0207 14 91
+0207 27 81
+0207 27 91
+0207 33 11
+0207 34 00
+0207 36 91
+0208 10 00
+0208 90 10
+
+ex 0210 11 91
+
+ex 0210 19 91
+0210 20 10
+
+17
+
+10
+
+Pferde, lebend (ausgenommen reinrassige
+Zuchttiere und Tiere zum Schlachten)
+(in Stück)
+Fleisch von Ziegen, frisch, gekühlt oder
+gefroren
+Brüste von Hühnern, gefroren
+Stücke und geniessbare Schlachtnebenprodukte von Hühnern, einschliesslich Lebern
+(ausgenommen Brüste), gefroren
+Brüste von Truthühnern, gefroren
+Stücke und geniessbare Schlachtnebenprodukte von Truthühnern, einschliesslich
+Lebern (ausgenommen Brüste), gefroren
+Enten, nicht in Stücke zerteilt, gefroren
+Fettlebern von Enten, Gänsen oder Perlhühnern, frisch oder gekühlt
+Stücke und geniessbare Schlachtnebenprodukte von Enten, Gänsen oder Perlhühnern, gefroren (ausgenommen Fettlebern)
+Fleisch und geniessbare Schlachtnebenprodukte von Kaninchen oder Hasen, frisch,
+gekühlt oder gefroren
+Fleisch und geniessbare Schlachtnebenprodukte von Wild, frisch, gekühlt oder gefroren
+(ausgenommen von Hasen und Wildschweinen)
+Schinken und Stücke davon, nicht ausgebeint, von Tieren der Schweinegattung
+(ausgenommen Wildschwein), gesalzen oder
+in Salzlake, getrocknet oder geräuchert
+Knochenloses Kotelettstück, in Salzlake
+und geräuchert
+Fleisch von Tieren der Rindviehgattung,
+getrocknet
+
 frei
 frei
 
@@ -642,16 +645,39 @@ in Kraft seit 1. Jan. 2010 (AS 2010 251 249; BBl 2008 1041).
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 Nummer des
+Bezeichnung
 schweizerischen
 Zolltarifs
 
-Bezeichnung
-
-Zollansatz in
-CHF/100 kg
-brutto
-
 ex 0407 00 10
+ex 0409 00 00
+ex 0409 00 00
+0602 10 00
+0602 20 11
+0602 20 19
+0602 20 21
+0602 20 29
+0602 20 31
+0602 20 39
+0602 20 41
+0602 20 49
+
+0602 20 51
+0602 20 59
+0602 20 71
+0602 20 72
+0602 20 79
+0602 20 81
+0602 20 82
+0602 20 89
+0602 30 00
+0602 40 10
+0602 40 91
+0602 40 99
+
+0602 90 11
+0602 90 12
+0602 90 19
 
 Vogeleier für den Konsum, in der Schale,
 frisch, haltbar gemacht oder gekocht
@@ -700,6 +726,14 @@ oder Pilzmycel
 Andere lebende Pflanzen (einschliesslich
 ihrer Wurzeln):
 
+Zollansatz in
+CHF/100 kg
+brutto
+
+Jahresmenge
+(in Tonnen
+Nettogewicht)
+
 47.—
 
 150
@@ -709,39 +743,6 @@ ihrer Wurzeln):
 
 200
 50
-
-ex 0409 00 00
-ex 0409 00 00
-0602 10 00
-0602 20 11
-0602 20 19
-0602 20 21
-0602 20 29
-0602 20 31
-0602 20 39
-0602 20 41
-0602 20 49
-
-0602 20 51
-0602 20 59
-0602 20 71
-0602 20 72
-0602 20 79
-0602 20 81
-0602 20 82
-0602 20 89
-0602 30 00
-0602 40 10
-0602 40 91
-0602 40 99
-
-0602 90 11
-0602 90 12
-0602 90 19
-
-Jahresmenge
-(in Tonnen
-Nettogewicht)
 
 frei
 frei
@@ -789,7 +790,10 @@ unbegrenzt
 
 0.916.026.81
 
+Landwirtschaftliche Produktion
+
 Nummer des
+Bezeichnung
 schweizerischen
 Zolltarifs
 
@@ -818,10 +822,6 @@ Zolltarifs
 0705 21 10
 
 12
-
-Landwirtschaftliche Produktion
-
-Bezeichnung
 
 – mit nackten Wurzeln
 – andere als mit nackten Wurzeln, mit
@@ -906,11 +906,33 @@ frei
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 Nummer des
+Bezeichnung
 schweizerischen
 Zolltarifs
 
+Zollansatz in
+CHF/100 kg
+brutto
+
 0707 00 10
 0707 00 30
+
+5.—
+5.—
+
+200
+100
+
+5.—
+
+2 100
+
+3.50
+frei
+
+800
+1 000
+
 0707 00 31
 0707 00 50
 0709 30 10
@@ -934,16 +956,6 @@ ex 0710 80 90
 ex 0802 90 90
 0805 10 00
 
-Bezeichnung
-
-Zollansatz in
-CHF/100 kg
-brutto
-
-Jahresmenge
-(in Tonnen
-Nettogewicht)
-
 Salatgurken, vom 21. Oktober bis 14. April
 Einmachgurken mit einer Länge von mehr
 als 6 cm, jedoch nicht mehr als 12 cm, frisch
@@ -955,21 +967,9 @@ Cornichons, frisch oder gekühlt
 Auberginen, frisch oder gekühlt:
 – vom 16. Oktober bis 31. Mai
 
-5.—
-5.—
-
-200
-100
-
-5.—
-
-2 100
-
-3.50
-frei
-
-800
-1 000
+Jahresmenge
+(in Tonnen
+Nettogewicht)
 
 Pilze, frisch oder gekühlt, der Gattung Agari- frei
 cus oder andere, ausgenommen Trüffeln
@@ -1044,10 +1044,31 @@ unbegrenzt
 0.916.026.81
 
 Nummer des
+Bezeichnung
 schweizerischen
 Zolltarifs
 
+Zollansatz in
+CHF/100 kg
+brutto
+
+Jahresmenge
+(in Tonnen
+Nettogewicht)
+
 0805 20 00
+
+frei
+
+unbegrenzt
+
+frei
+frei
+frei
+
+unbegrenzt
+unbegrenzt
+2 100
 
 0807 11 00
 0807 19 00
@@ -1073,16 +1094,6 @@ ex 0811 20 90
 
 Landwirtschaftliche Produktion
 
-Bezeichnung
-
-Zollansatz in
-CHF/100 kg
-brutto
-
-Jahresmenge
-(in Tonnen
-Nettogewicht)
-
 Mandarinen (einschliesslich Tangerinen
 und Satsumas); Wilkings und ähnliche
 Kreuzungen von Zitrusfrüchten, frisch oder
@@ -1091,18 +1102,6 @@ Wassermelonen, frisch
 andere Melonen als Wassermelonen, frisch
 Aprikosen, frisch, in offener Packung:
 – vom 1. September bis 30. Juni
-
-frei
-
-unbegrenzt
-
-frei
-frei
-frei
-
-unbegrenzt
-unbegrenzt
-2 100
 
 in anderer Verpackung:
 – vom 1. September bis 30. Juni
@@ -1174,10 +1173,20 @@ unbegrenzt
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 Nummer des
+Bezeichnung
 schweizerischen
 Zolltarifs
 
+Zollansatz in
+CHF/100 kg
+brutto
+
 1005 90 30
+
+Ermässigung 13 000
+von 0.50
+auf den
+Zollansatz
 
 1509 10 91
 1509 10 99
@@ -1200,18 +1209,7 @@ ex 1602 49 10
 
 2002 90 29
 
-Bezeichnung
-
-Zollansatz in
-CHF/100 kg
-brutto
-
 Mais zu Futterzwecken
-
-Ermässigung 13 000
-von 0.50
-auf den
-Zollansatz
 
 Olivenöl, unbehandelt, nicht zu Futterzwecken:
 – in Behältnissen aus Glas mit einem Fas60.60 (4)
@@ -1284,10 +1282,59 @@ unbegrenzt
 0.916.026.81
 
 Nummer des
+Bezeichnung
 schweizerischen
 Zolltarifs
 
+Zollansatz in
+CHF/100 kg
+brutto
+
+Jahresmenge
+(in Tonnen
+Nettogewicht)
+
 2003 10 00
+
+0.00
+
+1 700
+
+17.50
+24.50
+frei
+
+unbegrenzt
+unbegrenzt
+unbegrenzt
+
+frei
+
+unbegrenzt
+
+17.50
+24.50
+frei
+
+unbegrenzt
+unbegrenzt
+unbegrenzt
+
+10.—
+
+unbegrenzt
+
+15.—
+
+unbegrenzt
+
+frei
+
+unbegrenzt
+
+frei
+
+unbegrenzt
 
 ex 2004 90 18
 ex 2004 90 49
@@ -1313,16 +1360,6 @@ ex 2005 99 41
 16
 
 Landwirtschaftliche Produktion
-
-Bezeichnung
-
-Zollansatz in
-CHF/100 kg
-brutto
-
-Jahresmenge
-(in Tonnen
-Nettogewicht)
 
 Pilze der Gattung Agaricus, in anderer Weise
 als mit Essig oder Essigsäure zubereitet oder
@@ -1376,57 +1413,36 @@ Saft von anderen Zitrusfrüchten als Orangen,
 Pampelmusen oder Grapefruit, nicht gegoren,
 ohne Zusatz von Alkohol:
 
-0.00
-
-1 700
-
-17.50
-24.50
-frei
-
-unbegrenzt
-unbegrenzt
-unbegrenzt
-
-frei
-
-unbegrenzt
-
-17.50
-24.50
-frei
-
-unbegrenzt
-unbegrenzt
-unbegrenzt
-
-10.—
-
-unbegrenzt
-
-15.—
-
-unbegrenzt
-
-frei
-
-unbegrenzt
-
-frei
-
-unbegrenzt
-
 0.916.026.81
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 Nummer des
+Bezeichnung
 schweizerischen
 Zolltarifs
 
-Bezeichnung
-
 ex 2009 39 19
+ex 2009 39 20
+
+2204 21 50
+2204 29 50
+ex 2204 21 50
+ex 2204 21 21
+
+ex 2204 29 21
+ex 2204 29 22
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+
+Zollansatz in
+CHF/100 kg
+brutto
 
 6.—
 – ohne Zusatz von Zucker oder anderem
@@ -1456,27 +1472,6 @@ von mehr als 2 l, gemäss Beschreibung(7),
 mit einem Alkoholgehalt:
 – von mehr als 13 % vol.
 – von nicht mehr als 13 % vol.
-
-ex 2009 39 20
-
-2204 21 50
-2204 29 50
-ex 2204 21 50
-ex 2204 21 21
-
-ex 2204 29 21
-ex 2204 29 22
-(1)
-(2)
-(3)
-(4)
-(5)
-(6)
-(7)
-
-Zollansatz in
-CHF/100 kg
-brutto
 
 Jahresmenge
 (in Tonnen
@@ -1515,16 +1510,6 @@ Zugeständnisse der Gemeinschaft
 Die Gemeinschaft räumt für nachstehende Erzeugnisse aus der Schweiz – gegebenenfalls im Rahmen einer festgesetzten jährlichen Menge – folgende Zugeständnisse ein:
 KN-Code
 
-Bezeichnung
-
-Zollsatz in
-EUR/100 kg
-Nettogewicht
-
-Jährliche Menge
-in Tonnen
-Nettogewicht
-
 0102 90 41
 0102 90 49
 0102 90 51
@@ -1534,6 +1519,37 @@ Nettogewicht
 0102 90 71
 0102 90 79
 ex 0210 20 90
+ex 0401 30
+0403 10
+0402 29 11
+ex 0404 90 83
+
+0602
+0603 11 00
+0603 12 00
+0603 13 00
+0603 14 00
+0603 19
+0701 10 00
+0702 00 00
+0703 10 19
+0703 90 00
+0704 10 00
+0704 90
+
+18
+
+18
+
+Bezeichnung
+
+Zollsatz in
+EUR/100 kg
+Nettogewicht
+
+Jährliche Menge
+in Tonnen
+Nettogewicht
 
 Lebende Rinder mit einem Gewicht von mehr
 als 160 kg
@@ -1578,6 +1594,15 @@ frei
 
 unbegrenzt
 
+Pflanzkartoffeln/Saatkartoffeln, frisch oder
+gekühlt
+Tomaten, frisch oder gekühlt
+Speisezwiebeln, ausgenommen Steckzwiebeln, Porree/Lauch und andere Gemüse der
+Allium-Arten, frisch oder gekühlt
+Kohl, Blumenkohl/Karfiol, Kohlrabi,
+Wirsingkohl und ähnliche geniessbare Kohlarten der Gattung Brassica, ausgenommen
+Rosenkohl/Kohlsprossen, frisch oder gekühlt
+
 frei
 
 4 000
@@ -1592,37 +1617,6 @@ frei
 
 5 500
 
-ex 0401 30
-0403 10
-0402 29 11
-ex 0404 90 83
-
-0602
-0603 11 00
-0603 12 00
-0603 13 00
-0603 14 00
-0603 19
-0701 10 00
-0702 00 00
-0703 10 19
-0703 90 00
-0704 10 00
-0704 90
-
-18
-
-18
-
-Pflanzkartoffeln/Saatkartoffeln, frisch oder
-gekühlt
-Tomaten, frisch oder gekühlt
-Speisezwiebeln, ausgenommen Steckzwiebeln, Porree/Lauch und andere Gemüse der
-Allium-Arten, frisch oder gekühlt
-Kohl, Blumenkohl/Karfiol, Kohlrabi,
-Wirsingkohl und ähnliche geniessbare Kohlarten der Gattung Brassica, ausgenommen
-Rosenkohl/Kohlsprossen, frisch oder gekühlt
-
 Fassung gemäss Art. 1 des Beschlusses Nr. 2/2008 des Gemischten Ausschusses für
 Landwirtschaft vom 24. Juni 2008, von der BVers genehmigt am 29. Mai 2008 und
 in Kraft seit 1. Jan. 2010 (AS 2010 251 249; BBl 2008 1041).
@@ -1633,7 +1627,31 @@ Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 KN-Code
 
+Bezeichnung
+
 0705
+
+Salate (Lactuca sativa) und Chicorée (Cichori- frei
+um-Arten), frisch oder gekühlt
+Karotten und Speisemöhren, Speiserüben,
+frei
+frisch oder gekühlt
+frei
+Rote Rüben, Schwarzwurzeln, Knollensellerie, Rettiche und ähnliche geniessbare Wurzeln, ausgenommen Meerrettich (Cochlearia
+armoracia), frisch oder gekühlt
+Gurken, frisch oder gekühlt
+frei(2)
+frei
+Bohnen (Vigna-Arten, Phaseolus-Arten),
+frisch oder gekühlt
+Auberginen, frisch oder gekühlt
+frei
+frei
+Sellerie, ausgenommen Knollensellerie,
+frisch oder gekühlt
+Pilze und Trüffeln, frisch oder gekühlt
+frei
+
 0706 10 00
 0706 90 10
 0706 90 90
@@ -1664,32 +1682,10 @@ ex 0808 10 80
 1106 30 10
 1106 30 90
 
-Bezeichnung
-
 Zollsatz in
 EUR/100 kg
 Nettogewicht
 
-Salate (Lactuca sativa) und Chicorée (Cichori- frei
-um-Arten), frisch oder gekühlt
-Karotten und Speisemöhren, Speiserüben,
-frei
-frisch oder gekühlt
-frei
-Rote Rüben, Schwarzwurzeln, Knollensellerie, Rettiche und ähnliche geniessbare Wurzeln, ausgenommen Meerrettich (Cochlearia
-armoracia), frisch oder gekühlt
-Gurken, frisch oder gekühlt
-frei(2)
-frei
-Bohnen (Vigna-Arten, Phaseolus-Arten),
-frisch oder gekühlt
-Auberginen, frisch oder gekühlt
-frei
-frei
-Sellerie, ausgenommen Knollensellerie,
-frisch oder gekühlt
-Pilze und Trüffeln, frisch oder gekühlt
-frei
 Gartenspinat, Neuseelandspinat und Garten- frei
 melde, frisch oder gekühlt
 Salate (ausgenommen solche der Art Lactuca frei
@@ -1771,13 +1767,39 @@ unbegrenzt
 
 0.916.026.81
 
-Landwirtschaftliche Produktion
-
 KN-Code
+
+ex 0210 19 50
+ex 0210 19 81
+ex 1601 00
+
+ex 0210 19 81
+ex 1602 49 19
+ex 2002 90 91
+ex 2002 90 99
+2003 90 00
+0710 10 00
+2004 10 10
+2004 10 99
+
+2005 20 80
+
+ex 2005 91 00
+ex 2005 99
+ex 2008 30
+ex 2008 40
+ex 2008 50
+2008 60
+
+20
+
+Landwirtschaftliche Produktion
 
 Bezeichnung
 
-ex 0210 19 50
+Zollsatz in
+EUR/100 kg
+Nettogewicht
 
 Schinken, in Salzlake, ohne Knochen,
 frei
@@ -1833,33 +1855,6 @@ Kirschen, in anderer Weise zubereitet oder
 haltbar gemacht, auch mit Zusatz von Zucker
 oder anderen Süssmitteln oder Alkohol, anderweit weder genannt noch inbegriffen
 
-ex 0210 19 81
-ex 1601 00
-
-ex 0210 19 81
-ex 1602 49 19
-ex 2002 90 91
-ex 2002 90 99
-2003 90 00
-0710 10 00
-2004 10 10
-2004 10 99
-
-2005 20 80
-
-ex 2005 91 00
-ex 2005 99
-ex 2008 30
-ex 2008 40
-ex 2008 50
-2008 60
-
-20
-
-Zollsatz in
-EUR/100 kg
-Nettogewicht
-
 Jährliche Menge
 in Tonnen
 Nettogewicht
@@ -1882,10 +1877,30 @@ Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 KN-Code
 
-Bezeichnung
-
 ex 0811 90 19
 ex 0811 90 39
+0811 90 80
+ex 2008 70
+ex 2008 80
+ex 2008 99
+ex 2009 19
+ex 2009 21 00
+ex 2009 29
+ex 2009 31
+ex 2009 39
+ex 2009 41
+ex 2009 49
+ex 2009 71
+ex 2009 79
+ex 2009 80
+
+(1)
+
+(2)
+(3)
+(4)
+
+Bezeichnung
 
 Kirschen, auch in Wasser oder Dampf
 gekocht, gefroren, mit Zusatz von Zucker
@@ -1916,27 +1931,6 @@ Zucker oder anderen Süssmitteln
 Pulver von Saft aus anderen Früchten oder
 Gemüsen, auch mit Zusatz von Zucker oder
 anderen Süssmitteln
-
-0811 90 80
-ex 2008 70
-ex 2008 80
-ex 2008 99
-ex 2009 19
-ex 2009 21 00
-ex 2009 29
-ex 2009 31
-ex 2009 39
-ex 2009 41
-ex 2009 49
-ex 2009 71
-ex 2009 79
-ex 2009 80
-
-(1)
-
-(2)
-(3)
-(4)
 
 Zollsatz in
 EUR/100 kg
@@ -1997,7 +1991,6 @@ und Pulver von Früchten.
 Landwirtschaftliche Produktion
 
 Anhang 319
-
 1. Der bilaterale Handel mit allen Erzeugnissen der Position 0406 des Harmonisierten Systems wird mit Wirkung vom 1. Juni 2007 vollständig liberalisiert, indem alle
 Zölle und Kontingente abgeschafft werden.
 2. Bei der Ausfuhr von Käse in die Schweiz wendet die Europäische Union keine
@@ -2743,8 +2736,8 @@ Zucc., mit Ursprung in Kanada, China, Japan, der Mongolei, der Republik Korea, R
 9
 
 Getreide mit Ursprung in Afghanistan, Indien, Iran, Irak, Mexiko,
-Nepal, Pakistan, Südafrika und den Vereinigten Staaten von Amerika,
-der Gattungen
+Nepal, Pakistan, Südafrika und den Vereinigten Staaten von
+Amerika, der Gattungen
 Triticum
 Secale
 X Triticosecale
@@ -8012,13 +8005,14 @@ Saint-Véran
 Sainte-Croix du Mont
 Sainte-Foy Bordeaux
 Sancerre
-Santenay, gegebenenfalls gefolgt von «Côte de Beaune» oder «Côte de Beaune138
+
+138
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
 
-Villages»
+Santenay, gegebenenfalls gefolgt von «Côte de Beaune» oder «Côte de BeauneVillages»
 Saumur, gegebenenfalls gefolgt von Val de Loire, gegebenenfalls gefolgt von
 «mousseux» oder «pétillant»
 Saumur-Champigny, gegebenenfalls gefolgt von Val de Loire
@@ -13896,8 +13890,8 @@ bezeichneten Waren zum Zeitpunkt der Kontrolle den geltenden Vermarktungsnormen 
 L‘organisme de contrôle susmentionné certifie sur la base d’un examen par sondage que la marchandise indiquée ci-dessus correspondait, au moment du contrôle,
 aux normes de commercialisation de l'Union Européenne en vigueur.
 
-..............................................................................................................
 Stempel der Kontrollstelle
+..............................................................................................................
 Vorgesehenes Zollamt: Eingang/ Ausgang (2) / Bureau de douane prévu: entrée / sortie Cachet du service de contrôle
 (2)
 
@@ -13923,11 +13917,10 @@ Signature de l‘opérateur
 ....................................................................................................................................................................................................................................................................................
 von
 bis
+Kontrollzeit / Heures de contrôle
 de ..........................................................h
 à .................................................................... h
 km .............................................
-
-Kontrollzeit / Heures de contrôle
 Exemplar für:
 Exemplaire pour:
 (1)
@@ -18192,18 +18185,18 @@ Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
 
-19. Verordnung (EG) Nr. 470/2009 des Europäischen Parlaments und des Rates
-vom 6. Mai 2009 über die Schaffung eines Gemeinschaftsverfahrens für die
-Festsetzung von Höchstmengen für Rückstände pharmakologisch wirksamer
-Stoffe in Lebensmitteln tierischen Ursprungs, zur Aufhebung der Verordnung (EWG) Nr. 2377/90 des Rates und zur Änderung der Richtlinie
-2001/82/EG des Europäischen Parlaments und des Rates und der Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates (ABl.
-L 152 vom 16.6.2009, S. 11).
+19.
+Verordnung (EG) Nr. 470/2009 des Europäischen Parlaments und des
+Rates vom 6. Mai 2009 über die Schaffung eines Gemeinschaftsverfahrens für die
+Festsetzung von Höchstmengen für Rückstände pharmakologisch wirksamer Stoffe
+in Lebensmitteln tierischen Ursprungs, zur Aufhebung der Verordnung (EWG)
+Nr. 2377/90 des Rates und zur Änderung der Richtlinie 2001/82/EG des Europäischen Parlaments und des Rates und der Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates (ABl. L 152 vom 16.6.2009, S. 11).
 
 315
 
 0.916.026.81
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Nicht zum Verzehr bestimmte tierische Nebenprodukte
 Ausfuhren der Europäischen Union in die Schweiz und Schweizer Ausfuhren in die Europäische Union
@@ -19341,8 +19334,9 @@ Inhaber einer angesehenen, notorisch bekannten oder berühmten Marke sind,
 die es seit langem gibt.
 
 Eingefügt durch Art. 1 Ziff. 1 des Abk. vom 17. Mai 2011 zwischen der Schweizerischen
-Eidgenossenschaft und der EU zum Schutz von Ursprungsbezeichnungen und geografischen Angaben für Agrarerzeugnisse und Lebensmittel, in Kraft seit 1. Dez. 2011
-(AS 2011 5149).
+Eidgenossenschaft und der EU zum Schutz von Ursprungsbezeichnungen und geografischen Angaben für Agrarerzeugnisse und Lebensmittel (AS 2011 5149). Bereinigt gemäss
+Art. 1 der Beschlusses Nr. 1/2014 des Gemischten Ausschusses für Landwirtschaft vom
+9. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 1057).
 
 339
 
@@ -19667,13 +19661,14 @@ Landwirtschaftliche Produktion
 
 Anlage 1
 
-Listen der jeweiligen g.A., die von der anderen Partei geschützt sind
+Listen der jeweiligen g.A., die von der anderen Partei
+geschützt sind
 1. Liste der g.A. der Schweiz
 Erzeugnisart
 
 Name
 
-Schutz1
+Schutz(1)
 
 Gewürz:
 
@@ -19690,6 +19685,8 @@ GUB
 Formaggio d’alpe ticinese
 
 GUB
+
+Obst:
 
 L’Etivaz
 
@@ -19719,7 +19716,10 @@ Vacherin Mont-d’Or
 
 GUB
 
-Obst:
+Werdenberger Sauerkäse/Liechtensteiner
+Sauerkäse/Bloderkäse
+
+GUB
 
 Poire à Botzi
 
@@ -19732,6 +19732,10 @@ Cardon épineux genevois
 GUB
 
 Fleisch- und Wurstwaren:
+
+Glarner Kalberwurst
+
+GGA
 
 Longeole
 
@@ -19754,9 +19758,12 @@ Saucisse aux choux vaudoise
 
 GGA
 
-St. Galler Bratwurst/St. Galler Kalbsbratwurst
+St. Galler Bratwurst/St. Galler
+Kalbsbratwurst
 
 GGA
+
+346
 
 Bündnerfleisch
 
@@ -19765,6 +19772,16 @@ GGA
 Viande séchée du Valais
 
 GGA
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Erzeugnisart
+
+Name
+
+Schutz(1)
 
 Backwaren:
 
@@ -19779,15 +19796,9 @@ Rheintaler Ribel/Türggen Ribel
 
 GUB
 
-1
-
-346
+(1)
 
 Gemäss dem geltenden schweizerischen Recht nach Anlage 2.
-
-0.916.026.81
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 2. Liste der g.A. der Union
 Die Klassifizierung der Erzeugnisse ist in Anhang II der Verordnung (EG)
@@ -19797,7 +19808,7 @@ Name
 Transkription in
 lateinischen Buchstaben
 
-Schutz2
+Schutz(1)
 
 Erzeugnisart
 
@@ -19818,6 +19829,12 @@ Marchfeldspargel
 g.g.A.
 
 16
+
+Mostviertler Birnmost
+
+g.g.A.
+
+18
 
 Steirischer Kren
 
@@ -19897,6 +19914,12 @@ g.U.
 
 13
 
+Gentse azalea
+
+g.g.A.
+
+35
+
 Geraardsbergse Mattentaart
 
 g.g.A.
@@ -19921,16 +19944,42 @@ g.U.
 
 16
 
+347
+
+0.916.026.81
+
+Landwirtschaftliche Produktion
+
+Name
+
+Transkription in
+lateinischen Buchstaben
+
+Schutz(1)
+
+Горнооряховски суджук
+
+Gornooryahovski sudzhuk g.g.A.
+
+12
+
 Λουκούμι Γεροσκήπου
 
-g.g.A.
+Loukoumi Geroskipou
 
 24
 
-Brněnské pivo/Starobrněnské
-pivo
+g.g.A.
 
-Loukoumi Geroskipou
+Erzeugnisart
+
+Březnický ležák
+
+g.g.A.
+
+21
+
+Brněnské pivo/Starobrněnské pivo
 
 g.g.A.
 
@@ -19943,6 +19992,12 @@ g.g.A.
 21
 
 Budějovický měšťanský var
+
+g.g.A.
+
+21
+
+Černá Hora
 
 g.g.A.
 
@@ -19972,21 +20027,6 @@ g.U.
 
 18
 
-347
-
-0.916.026.81
-
-Name
-
-Landwirtschaftliche Produktion
-
-Transkription in
-lateinischen Buchstaben
-
-Schutz
-
-Erzeugnisart
-
 Chodské pivo
 
 g.g.A.
@@ -19994,6 +20034,30 @@ g.g.A.
 21
 
 Hořické trubičky
+
+g.g.A.
+
+24
+
+Jihočeská Niva
+
+g.g.A.
+
+13
+
+Jihočeská Zlatá Niva
+
+g.g.A.
+
+13
+
+Karlovarské oplatky
+
+g.g.A.
+
+24
+
+Karlovarské trojhránky
 
 g.g.A.
 
@@ -20022,6 +20086,12 @@ Nošovické kysané zelí
 g.U.
 
 16
+
+Olomoucké tvarůžky
+
+g.g.A.
+
+13
 
 Pardubický perník
 
@@ -20083,13 +20153,30 @@ g.U.
 
 13
 
-Ammerländer Dielenrauchschinken; Ammerländer Katenschinken
+348
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Name
+
+Transkription in
+lateinischen Buchstaben
+
+Schutz(1)
+
+Erzeugnisart
+
+Ammerländer Dielenrauchschinken; Ammerländer
+Katenschinken
 
 g.g.A.
 
 12
 
-Ammerländer Schinken; Ammerländer Knochenschinken
+Ammerländer Schinken;
+Ammerländer Knochenschinken
 
 g.g.A.
 
@@ -20108,11 +20195,24 @@ g.g.A.
 
 21
 
+Bayerisches Rindfleisch/
+Rindfleisch aus Bayern
+
+g.g.A.
+
+11
+
 Bremer Bier
 
 g.g.A.
 
 21
+
+Bremer Klaben
+
+g.g.A.
+
+24
 
 Diepholzer Moorschnucke
 
@@ -20126,17 +20226,31 @@ g.g.A.
 
 21
 
+Dresdner Christstollen/
+Dresdner Stollen/
+Dresdner Weihnachtsstollen
+
+g.g.A.
+
+24
+
 Feldsalat von der Insel Reichenau
 
 g.g.A.
 
 16
 
-Gögginger Bier
+Göttinger Feldkieker
 
 g.g.A.
 
-21
+12
+
+Göttinger Stracke
+
+g.g.A.
+
+12
 
 Greussener Salami
 
@@ -20150,11 +20264,36 @@ g.g.A.
 
 16
 
+Halberstädter Würstchen
+
+g.g.A.
+
+12
+
+Hessischer Apfelwein
+
+g.g.A.
+
+18
+
+Hessischer Handkäse/
+Hessischer Handkäs
+
+g.g.A.
+
+13
+
 Hofer Bier
 
 g.g.A.
 
 21
+
+Hofer Rindfleischwurst
+
+g.g.A.
+
+12
 
 Holsteiner Karpfen
 
@@ -20162,20 +20301,11 @@ g.g.A.
 
 17
 
-348
+Hopfen aus der Hallertau
 
-0.916.026.81
+g.g.A.
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Name
-
-Transkription in
-lateinischen Buchstaben
-
-Schutz
-
-Erzeugnisart
+18
 
 Kölsch
 
@@ -20201,6 +20331,26 @@ g.g.A.
 
 24
 
+Lüneburger Heidekartoffeln
+
+g.g.A.
+
+16
+349
+
+0.916.026.81
+
+Name
+
+Landwirtschaftliche Produktion
+
+Transkription in
+lateinischen Buchstaben
+
+Schutz(1)
+
+Erzeugnisart
+
 Lüneburger Heidschnucke
 
 g.U.
@@ -20224,6 +20374,12 @@ Münchener Bier
 g.g.A.
 
 21
+
+Nieheimer Käse
+
+g.g.A.
+
+13
 
 Nürnberger Bratwürste;
 Nürnberger Rostbratwürste
@@ -20256,11 +20412,11 @@ g.g.A.
 
 21
 
-Rieser Weizenbier
+Rheinisches Apfelkraut
 
 g.g.A.
 
-21
+16
 
 Salate von der Insel Reichenau
 
@@ -20268,7 +20424,30 @@ g.g.A.
 
 16
 
-Schwäbisch-Hällisches Qualitätsschweinefleisch
+Salzwedeler Baumkuchen
+
+g.g.A.
+
+24
+
+Schrobenhausener Spargel/
+Spargel aus dem Schrobenhausener
+Land/Spargel aus dem Anbaugebiet
+Schrobenhausen
+
+g.g.A.
+
+16
+
+Schwäbische Maultaschen;
+Schwäbische Suppenmaultaschen
+
+g.g.A.
+
+27
+
+Schwäbisch-Hällisches
+Qualitätsschweinefleisch
 
 g.g.A.
 
@@ -20298,6 +20477,12 @@ g.g.A.
 
 16
 
+Tettnanger Hopfen
+
+g.g.A.
+
+18
+
 Thüringer Leberwurst
 
 g.g.A.
@@ -20322,12 +20507,6 @@ g.g.A.
 
 16
 
-Wernesgrüner Bier
-
-g.g.A.
-
-21
-
 Danablu
 
 g.g.A.
@@ -20346,6 +20525,19 @@ g.g.A.
 
 16
 
+350
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Name
+
+Transkription in
+lateinischen Buchstaben
+
+Schutz(1)
+
 Άγιος Ματθαίος Κέρκυρας
 
 Agios Mattheos Kerkyras g.g.A.
@@ -20356,8 +20548,6 @@ Agios Mattheos Kerkyras g.g.A.
 
 Aktinidio Pierias
 
-g.g.A.
-
 16
 
 Ακτινίδιο Σπερχειού
@@ -20367,16 +20557,6 @@ Aktinidio Sperchiou
 g.U.
 
 16
-349
-
-0.916.026.81
-
-Landwirtschaftliche Produktion
-
-Name
-
-Transkription in
-lateinischen Buchstaben
 
 Ανεβατό
 
@@ -20395,6 +20575,14 @@ g.U.
 
 15
 
+Αρνάκι Ελασσόνας
+
+Arnaki Elassonas
+
+g.U.
+
+11
+
 Αρχάνες Ηρακλείου Κρήτης
 
 Arxanes Irakliou Kritis
@@ -20405,7 +20593,8 @@ g.U.
 
 Αυγοτάραχο Μεσολογγίου
 
-Avgotaracho Messolongiou
+Avgotaracho
+Messolongiou
 
 g.U.
 
@@ -20489,6 +20678,16 @@ g.U.
 
 15
 
+Εξαιρετικό Παρθένο Ελαιόλαδο
+Σέλινο Κρήτης
+
+Exeretiko Partheno
+Eleolado Selino Kritis
+
+g.U.
+
+15
+
 Ζάκυνθος
 
 Zakynthos
@@ -20563,12 +20762,36 @@ g.U.
 
 13
 
-Κελυφωτό φυστίκι Φθιώτιδας
+g.g.A.
 
-Kelifoto fystiki
-Fthiotidas
+Erzeugnisart
+
+351
+
+0.916.026.81
+
+Landwirtschaftliche Produktion
+
+Name
+
+Transkription in
+lateinischen Buchstaben
+
+Schutz(1)
+
+Erzeugnisart
+
+Κατσικάκι Ελασσόνας
+
+Katsikaki Elassonas
 
 g.U.
+
+11
+
+Κελυφωτό φυστίκι Φθιώτιδας
+
+Kelifoto fystiki Fthiotidas g.U.
 
 16
 
@@ -20597,23 +20820,6 @@ g.g.A.
 
 15
 
-350
-
-Schutz
-
-Erzeugnisart
-
-0.916.026.81
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Name
-
-Transkription in
-lateinischen Buchstaben
-
-Schutz
-
 Κολυμβάρι Χανίων Κρήτης
 
 Kolymvari Chanion Kritis g.U.
@@ -20628,7 +20834,7 @@ g.U.
 
 16
 
-Κονσερβολιά Άρτας
+Κονσερβολιά Αρτας
 
 Konservolia Artas
 
@@ -20653,6 +20859,8 @@ Konservolia Piliou Volou g.U.
 Κονσερβολιά Ροβίων
 
 Konservolia Rovion
+
+g.U.
 
 16
 
@@ -20729,10 +20937,6 @@ g.U.
 
 13
 
-g.U.
-
-Erzeugnisart
-
 Λακωνία
 
 Lakonia
@@ -20741,7 +20945,7 @@ g.g.A.
 
 15
 
-Λέσβος; Mυτιλήνη
+Λέσβος; Μυτιλήνη
 
 Lesvos; Mytilini
 
@@ -20806,6 +21010,21 @@ g.U.
 
 16
 
+352
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Name
+
+Transkription in
+lateinischen Buchstaben
+
+Schutz(1)
+
+Erzeugnisart
+
 Μήλα Ντελίσιους Πιλαφά
 Τριπόλεως
 
@@ -20840,6 +21059,15 @@ g.U.
 
 16
 
+Ξύγαλο Σητείας/Ξίγαλο Σητείας
+
+Xygalo Siteias/Xigalo
+Siteias
+
+g.U.
+
+13
+
 Ξυνομυζήθρα Κρήτης
 
 Xynomyzithra Kritis
@@ -20855,24 +21083,18 @@ Olympia
 g.g.A.
 
 15
-351
-
-0.916.026.81
-
-Landwirtschaftliche Produktion
-
-Name
-
-Transkription in
-lateinischen Buchstaben
-
-Schutz
-
-Erzeugnisart
 
 Πατάτα Κάτω Νευροκοπίου
 
 Patata Kato Nevrokopiou g.g.A.
+
+16
+
+Πατάτα Νάξου
+
+Patata Naxou
+
+g.g.A.
 
 16
 
@@ -20966,6 +21188,14 @@ g.U.
 
 16
 
+Σταφίδα Ηλείας
+
+Stafida Ilias
+
+g.g.A.
+
+16
+
 Σύκα Βραβρώνας Μαρκοπούλου
 Μεσογείων
 
@@ -21002,6 +21232,14 @@ g.U.
 
 25
 
+Φάβα Σαντορίνης
+
+Fava Santorinis
+
+g.U.
+
+16
+
 Φασόλια (Γίγαντες Ελέφαντες)
 Πρεσπών Φλώρινας
 
@@ -21009,6 +21247,21 @@ Fassolia Gigantes Elefan- g.g.A.
 tes Prespon Florinas
 
 16
+
+353
+
+0.916.026.81
+
+Landwirtschaftliche Produktion
+
+Name
+
+Transkription in
+lateinischen Buchstaben
+
+Schutz(1)
+
+Erzeugnisart
 
 Φασόλια (πλακέ μεγαλόσπερμα)
 Πρεσπών Φλώρινας
@@ -21018,10 +21271,11 @@ sperma) Prespon Florinas
 
 16
 
-Φασόλια γίγαντες –
-ελέφαντες Καστοριάς
+Φασόλια γίγαντες – ελέφαντες
+Καστοριάς
 
-Fassolia GigantesElefantes Kastorias
+Fassolia Gigantes
+Elefantes Kastorias
 
 g.g.A.
 
@@ -21036,7 +21290,7 @@ tes Kato Nevrokopiou
 16
 
 Φασόλια κοινά μεσόσπερμα
-Κάτω Νευροκοπίοu
+Κάτω Νευροκοπίου
 
 Fassolia kina
 Messosperma Kato
@@ -21053,6 +21307,14 @@ Feta
 g.U.
 
 13
+
+Φιρίκι Πηλίου
+
+Firiki Piliou
+
+g.U.
+
+16
 
 Φοινίκι Λακωνίας
 
@@ -21071,17 +21333,6 @@ Parnassou
 g.U.
 
 13
-
-352
-
-0.916.026.81
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Name
-
-Transkription in
-lateinischen Buchstaben
 
 Φυστίκι Αίγινας
 
@@ -21103,15 +21354,22 @@ g.U.
 
 Chania Kritis
 
-Aceite de La Alcarria
-
-Schutz
-
-Erzeugnisart
-
 g.g.A.
 
 15
+
+g.U.
+
+15
+
+Aceite Campo de Calatrava
+Aceite Campo de Montiel
+
+g.U.
+
+15
+
+Aceite de La Alcarria
 
 g.U.
 
@@ -21123,16 +21381,16 @@ g.U.
 
 15
 
-Aceite de Mallorca; Aceite
-mallorquín; Oli de Mallorca;
-Oli mallorquí
+Aceite de Mallorca;
+Aceite mallorquín;
+Oli de Mallorca; Oli mallorquí
 
 g.U.
 
 15
 
-Aceite de Terra Alta; Oli de Terra
-Alta
+Aceite de Terra Alta;
+Oli de Terra Alta
 
 g.U.
 
@@ -21182,11 +21440,32 @@ g.g.A.
 
 16
 
+354
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Name
+
+Transkription in
+lateinischen Buchstaben
+
+Schutz(1)
+
+Erzeugnisart
+
 Alfajor de Medina Sidonia
 
 g.g.A.
 
 24
+
+Alubia de La Bãneza-León
+
+g.g.A.
+
+16
 
 Antequera
 
@@ -21194,19 +21473,25 @@ g.U.
 
 15
 
-Arroz de Valencia; Arròs de
-València
+Arroz de Valencia;
+Arròs de València
 
 g.U.
 
 16
 
-Arroz del Delta del Ebro; Arròs
-del Delta de l’Ebre
+Arroz del Delta del Ebro;
+Arròs del Delta de l’Ebre
 
 g.U.
 
 16
+
+Arzùa-Ulloa
+
+g.U.
+
+13
 
 Avellana de Reus
 
@@ -21261,20 +21546,6 @@ Calçot de Valls
 g.g.A.
 
 16
-353
-
-0.916.026.81
-
-Name
-
-Landwirtschaftliche Produktion
-
-Transkription in
-lateinischen Buchstaben
-
-Schutz
-
-Erzeugnisart
 
 Carne de Ávila
 
@@ -21307,6 +21578,12 @@ g.g.A.
 
 11
 
+Castaña de Galicia
+
+g.g.A.
+
+16
+
 Cebreiro
 
 g.U.
@@ -21325,12 +21602,51 @@ g.U.
 
 16
 
-Cerezas de la Montaña de
-Alicante
+Cerezas de la Montaña de Alicante
 
 g.g.A.
 
 16
+
+Chirimoya de la Costa tropical
+de Granada-Malaga
+
+g.U.
+
+16
+
+Chorizo de Cantimpalos
+
+g.g.A.
+
+12
+
+Chorizo Riojano
+
+g.g.A.
+
+12
+
+Chosco de Tineo
+
+g.g.A.
+
+12
+
+355
+
+0.916.026.81
+
+Name
+
+Landwirtschaftliche Produktion
+
+Transkription in
+lateinischen Buchstaben
+
+Schutz(1)
+
+Erzeugnisart
 
 Chufa de Valencia
 
@@ -21338,16 +21654,16 @@ g.U.
 
 18
 
-Cítricos Valencianos; Cítrics
-Valencians
+Cítricos Valencianos;
+Cítrics Valencians
 
 g.g.A.
 
 16
 
-Clementinas de las Tierras del
-Ebro; Clementines de les Terres
-de l’Ebre
+Clementinas de las Tierras
+del Ebro; Clementines
+de les Terres de l’Ebre
 
 g.g.A.
 
@@ -21359,8 +21675,14 @@ g.g.A.
 
 16
 
-Cordero de Navarra; Nafarroako
-Arkumea
+Cordero de Extremadura
+
+g.g.A.
+
+11
+
+Cordero de Navarra;
+Nafarroako Arkumea
 
 g.g.A.
 
@@ -21397,7 +21719,19 @@ g.g.A.
 
 16
 
+Estepa
+
+g.U.
+
+15
+
 Faba Asturiana
+
+g.g.A.
+
+16
+
+Faba de Lourenzá
 
 g.g.A.
 
@@ -21420,6 +21754,12 @@ Gata-Hurdes
 g.U.
 
 15
+
+Grelos de Galicia
+
+g.g.A.
+
+16
 
 Guijuelo
 
@@ -21444,21 +21784,6 @@ Jamón de Teruel
 g.U.
 
 12
-
-354
-
-0.916.026.81
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Name
-
-Transkription in
-lateinischen Buchstaben
-
-Schutz
-
-Erzeugnisart
 
 Jamón de Trevélez
 
@@ -21502,8 +21827,23 @@ g.g.A.
 
 16
 
-Lenteja Pardina de Tierra de
-Campos
+356
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Name
+
+Lenteja Pardina de Tierra
+de Campos
+
+Transkription in
+lateinischen Buchstaben
+
+Schutz(1)
+
+Erzeugnisart
 
 g.g.A.
 
@@ -21514,6 +21854,12 @@ Les Garrigues
 g.U.
 
 15
+
+Los Pedroches
+
+g.U.
+
+12
 
 Mahón-Menorca
 
@@ -21527,9 +21873,15 @@ g.g.A.
 
 24
 
-Mantequilla de l’Alt Urgell y la
-Cerdanya; Mantega de l’Alt
-Urgell i la Cerdanya
+Mantecados de Estepa
+
+g.g.A.
+
+24
+
+Mantequilla de l’Alt Urgell
+y la Cerdanya; Mantega
+de l’Alt Urgell i la Cerdanya
 
 g.U.
 
@@ -21541,8 +21893,8 @@ g.U.
 
 15
 
-Manzana de Girona; Poma de
-Girona
+Manzana de Girona;
+Poma de Girona
 
 g.g.A.
 
@@ -21560,8 +21912,8 @@ g.g.A.
 
 24
 
-Mejillón de Galicia; Mexillón de
-Galicia
+Mejillón de Galicia;
+Mexillón de Galicia
 
 g.U.
 
@@ -21570,6 +21922,12 @@ g.U.
 Melocotón de Calanda
 
 g.U.
+
+16
+
+Melón de la Mancha
+
+g.g.A.
 
 16
 
@@ -21597,6 +21955,12 @@ g.U.
 
 14
 
+Mongeta del Ganxet
+
+g.U.
+
+16
+
 Montes de Granada
 
 g.U.
@@ -21604,6 +21968,12 @@ g.U.
 15
 
 Montes de Toledo
+
+g.U.
+
+15
+
+Montoro-Adamuz
 
 g.U.
 
@@ -21627,14 +21997,30 @@ g.g.A.
 
 24
 
-Pataca de Galicia; Patata de
-Galicia
+Pataca de Galicia; Patata de Galicia
 
 g.g.A.
 
 16
 
-355
+Patatas de Prades; Patates de Prades
+
+g.g.A.
+
+16
+
+Pemento da Arnoia
+
+g.g.A.
+
+16
+
+Pemento de Herbón
+
+g.U.
+
+16
+357
 
 0.916.026.81
 
@@ -21645,18 +22031,29 @@ Landwirtschaftliche Produktion
 Transkription in
 lateinischen Buchstaben
 
-Schutz
+Schutz(1)
 
 Erzeugnisart
 
-Patatas de Prades; Patates de
-Prades
+Pemento de Oímbra
+
+g.g.A.
+
+16
+
+Pemento do Couto
 
 g.g.A.
 
 16
 
 Pera de Jumilla
+
+g.U.
+
+16
+
+Pera de Lleida
 
 g.U.
 
@@ -21692,6 +22089,13 @@ g.g.A.
 
 16
 
+Pimiento de Gernika or
+Gernikako Piperra
+
+g.g.A.
+
+16
+
 Pimiento Riojano
 
 g.g.A.
@@ -21722,14 +22126,27 @@ g.U.
 
 15
 
+Queso Casin
+
+g.U.
+
+13
+
+Queso de Flor de Guía/Queso de
+Media Flor de Guía/Queso de Guía
+
+g.U.
+
+13
+
 Queso de La Serena
 
 g.U.
 
 13
 
-Queso de l’Alt Urgell y la
-Cerdanya
+Queso de l’Alt Urgell
+y la Cerdanya
 
 g.U.
 
@@ -21777,8 +22194,7 @@ g.U.
 
 13
 
-Queso Palmero; Queso de la
-Palma
+Queso Palmero; Queso de la Palma
 
 g.U.
 
@@ -21802,14 +22218,29 @@ g.U.
 
 13
 
+358
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Name
+
+Transkription in
+lateinischen Buchstaben
+
+Schutz(1)
+
+Erzeugnisart
+
 Roncal
 
 g.U.
 
 13
 
-Salchichón de Vic; Llonganissa
-de Vic
+Salchichón de Vic;
+Llonganissa de Vic
 
 g.g.A.
 
@@ -21826,21 +22257,6 @@ Sidra de Asturias; Sidra d’Asturies
 g.U.
 
 18
-
-356
-
-0.916.026.81
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Name
-
-Transkription in
-lateinischen Buchstaben
-
-Schutz
-
-Erzeugnisart
 
 Sierra de Cadiz
 
@@ -21872,11 +22288,23 @@ g.U.
 
 15
 
+Sobao Pasiego
+
+g.g.A.
+
+24
+
 Sobrasada de Mallorca
 
 g.g.A.
 
 12
+
+Tarta de Santiago
+
+g.g.A.
+
+24
 
 Ternasco de Aragón
 
@@ -21896,8 +22324,8 @@ g.g.A.
 
 11
 
-Ternera de Navarra; Nafarroako
-Aratxea
+Ternera de Navarra;
+Nafarroako Aratxea
 
 g.g.A.
 
@@ -21915,8 +22343,8 @@ g.U.
 
 13
 
-Turrón de Agramunt; Torró
-d’Agramunt
+Turrón de Agramunt;
+Torró d’Agramunt
 
 g.g.A.
 
@@ -21935,11 +22363,35 @@ g.U.
 
 16
 
+Vinagre de Jerez
+
+g.U.
+
+18
+
+Vinagre del Condado de Huelva
+
+g.U.
+
+18
+
 Kainuun rönttönen
 
 g.g.A.
 
 24
+
+Lapin Poron kuivaliha
+
+g.U.
+
+12
+
+Lapin Poron kylmäsavuliha
+
+g.U.
+
+12
 
 Lapin Poron liha
 
@@ -21959,6 +22411,21 @@ g.U.
 
 13
 
+359
+
+0.916.026.81
+
+Name
+
+Landwirtschaftliche Produktion
+
+Transkription in
+lateinischen Buchstaben
+
+Schutz(1)
+
+Erzeugnisart
+
 Agneau de l’Aveyron
 
 g.g.A.
@@ -21972,6 +22439,12 @@ g.g.A.
 11
 
 Agneau de Pauillac
+
+g.g.A.
+
+11
+
+Agneau du Périgord
 
 g.g.A.
 
@@ -22024,20 +22497,6 @@ Ail rose de Lautrec
 g.g.A.
 
 16
-357
-
-0.916.026.81
-
-Name
-
-Landwirtschaftliche Produktion
-
-Transkription in
-lateinischen Buchstaben
-
-Schutz
-
-Erzeugnisart
 
 Anchois de Collioure
 
@@ -22063,8 +22522,6 @@ g.U.
 
 11
 
-Beaufort
-
 g.U.
 
 13
@@ -22076,8 +22533,8 @@ g.g.A.
 24
 
 Beurre Charentes-Poitou;
-Beurre des Charentes; Beurre
-des Deux-Sèvres
+Beurre des Charentes;
+Beurre des Deux-Sèvres
 
 g.U.
 
@@ -22095,8 +22552,8 @@ g.U.
 
 13
 
-Bleu de Gex Haut-Jura; Bleu de
-Septmoncel
+Bleu de Gex Haut-Jura;
+Bleu de Septmoncel
 
 g.U.
 
@@ -22120,13 +22577,19 @@ g.g.A.
 
 11
 
-Boeuf de Bazas
+Bœuf de Bazas
 
 g.g.A.
 
 11
 
 Bœuf de Chalosse
+
+g.g.A.
+
+11
+
+Bœuf de Vendée
 
 g.g.A.
 
@@ -22143,6 +22606,25 @@ Boudin blanc de Rethel
 g.g.A.
 
 12
+
+Beaufort
+
+360
+
+–
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Name
+
+Transkription in
+lateinischen Buchstaben
+
+Schutz(1)
+
+Erzeugnisart
 
 Brie de Meaux
 
@@ -22182,8 +22664,7 @@ g.g.A.
 
 12
 
-Cantal; Fourme de Cantal;
-Cantalet
+Cantal; Fourme de Cantal; Cantalet
 
 g.U.
 
@@ -22213,29 +22694,14 @@ g.U.
 
 13
 
-358
-
-0.916.026.81
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Name
-
-Transkription in
-lateinischen Buchstaben
-
-Schutz
-
-Erzeugnisart
-
 Cidre de Bretagne; Cidre Breton
 
 g.g.A.
 
 18
 
-Cidre de Normandie; Cidre
-Normand
+Cidre de Normandie;
+Cidre Normand
 
 g.g.A.
 
@@ -22302,11 +22768,54 @@ g.U.
 
 18
 
-Époisses
+Epoisses
 
 g.U.
 
 13
+
+Farine de blé noir de Bretagne/
+Farine de blé noir de Bretagne –
+Gwinizh du Breizh
+
+g.g.A.
+
+16
+
+Farine de châtaigne corse/
+Farina castagnina corsa
+
+g.U.
+
+16
+
+Farine de Petit Epeautre
+de Haute Provence
+
+g.g.A.
+
+16
+
+361
+
+0.916.026.81
+
+Name
+
+Landwirtschaftliche Produktion
+
+Transkription in
+lateinischen Buchstaben
+
+Schutz(1)
+
+Erzeugnisart
+
+Figue de Solliès
+
+g.U.
+
+16
 
 Foin de Crau
 
@@ -22314,8 +22823,8 @@ g.U.
 
 31
 
-Fourme d’Ambert; Fourme de
-Montbrison
+Fourme d’Ambert;
+Fourme de Montbrison
 
 g.U.
 
@@ -22326,6 +22835,12 @@ Fraise du Périgord
 g.g.A.
 
 16
+
+Génisse Fleur d’Aubrac
+
+g.g.A.
+
+11
 
 Haricot tarbais
 
@@ -22352,8 +22867,8 @@ g.U.
 
 15
 
-Huile d’olive de la Vallée des
-Baux-de-Provence
+Huile d’olive de la Vallée
+des Baux-de-Provence
 
 g.U.
 
@@ -22377,8 +22892,8 @@ g.U.
 
 15
 
-Huile essentielle de lavande de
-Haute-Provence
+Huile essentielle de lavande
+de Haute-Provence
 
 g.U.
 
@@ -22396,23 +22911,14 @@ g.g.A.
 
 12
 
-359
+Jambon de l’Ardèche
 
-0.916.026.81
+g.g.A.
 
-Name
+12
 
-Landwirtschaftliche Produktion
-
-Transkription in
-lateinischen Buchstaben
-
-Schutz
-
-Erzeugnisart
-
-Jambon sec et noix de jambon
-sec des Ardennes
+Jambon sec et noix de jambon sec
+des Ardennes
 
 g.g.A.
 
@@ -22466,11 +22972,38 @@ g.g.A.
 
 16
 
+Mâconnais
+
+g.U.
+
+13
+
+Maine-Anjou
+
+g.U.
+
+11
+
 Maroilles; Marolles
 
 g.U.
 
 13
+
+362
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Name
+
+Transkription in
+lateinischen Buchstaben
+
+Schutz(1)
+
+Erzeugnisart
 
 Melon du Haut-Poitou
 
@@ -22514,7 +23047,14 @@ g.g.A.
 
 16
 
-Mont d’or; Vacherin du HautDoubs
+Mogette de Vendée
+
+g.g.A.
+
+16
+
+Mont d’or; Vacherin
+du Haut-Doubs
 
 g.U.
 
@@ -22525,6 +23065,19 @@ Morbier
 g.U.
 
 13
+
+Moules de Bouchot de la Baie
+du Mont-Saint-Michel
+
+g.U.
+
+17
+
+Moutarde de Bourgogne
+
+g.g.A.
+
+26
 
 Munster; Munster-Géromé
 
@@ -22562,6 +23115,12 @@ g.g.A.
 
 14
 
+Oie d’Anjou
+
+g.g.A.
+
+11
+
 Oignon doux des Cévennes
 
 g.U.
@@ -22574,34 +23133,25 @@ g.U.
 
 16
 
-Olives cassées de la Vallée des
-Baux-de-Provence
+Olive de Nîmes
 
 g.U.
 
 16
 
-Olives noires de la Vallée des
-Baux de Provence
+Olives cassées de la Vallée
+des Baux-de-Provence
 
 g.U.
 
 16
 
-360
+Olives noires de la Vallée
+des Baux de Provence
 
-0.916.026.81
+g.U.
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Name
-
-Transkription in
-lateinischen Buchstaben
-
-Schutz
-
-Erzeugnisart
+16
 
 Olives noires de Nyons
 
@@ -22621,7 +23171,8 @@ g.g.A.
 
 27
 
-Pays d’Auge; Pays d’AugeCambremer
+Pays d’Auge;
+Pays d’Auge-Cambremer
 
 g.U.
 
@@ -22632,15 +23183,28 @@ Pélardon
 g.U.
 
 13
+363
 
-Petit Épeautre de Haute Provence
+0.916.026.81
+
+Name
+
+Landwirtschaftliche Produktion
+
+Transkription in
+lateinischen Buchstaben
+
+Schutz(1)
+
+Erzeugnisart
+
+Petit Épeautre de Haute-Provence
 
 g.g.A.
 
 16
 
-Picodon de l’Ardèche; Picodon
-de la Drôme
+Picodon
 
 g.U.
 
@@ -22652,6 +23216,12 @@ d’Espelette – Ezpeletako Biperra
 g.U.
 
 18
+
+Pintadeau de la Drôme
+
+g.g.A.
+
+11
 
 Poireaux de Créances
 
@@ -22668,6 +23238,13 @@ g.U.
 Pomme du Limousin
 
 g.U.
+
+16
+
+Pommes des Alpes
+de Haute Durance
+
+g.g.A.
 
 16
 
@@ -22688,6 +23265,18 @@ Pont-l’Évêque
 g.U.
 
 13
+
+Porc d’Auvergne
+
+g.g.A.
+
+11
+
+Porc de Franche-Comté
+
+g.g.A.
+
+11
 
 Porc de la Sarthe
 
@@ -22725,6 +23314,12 @@ d’Agen mi-cuits
 g.g.A.
 
 16
+
+Raviole du Dauphiné
+
+g.g.A.
+
+27
 
 Reblochon; Reblochon de Savoie
 
@@ -22768,6 +23363,34 @@ g.U.
 
 13
 
+Saucisse de Morteau/
+Jésus de Morteau
+
+g.g.A.
+
+12
+
+Saucisson de l’Ardèche
+
+g.g.A.
+
+12
+
+364
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Name
+
+Transkription in
+lateinischen Buchstaben
+
+Schutz(1)
+
+Erzeugnisart
+
 Selles-sur-Cher
 
 g.U.
@@ -22779,20 +23402,6 @@ Taureau de Camargue
 g.U.
 
 11
-361
-
-0.916.026.81
-
-Name
-
-Landwirtschaftliche Produktion
-
-Transkription in
-lateinischen Buchstaben
-
-Schutz
-
-Erzeugnisart
 
 Tome des Bauges
 
@@ -22974,6 +23583,21 @@ g.g.A.
 
 11
 
+365
+
+0.916.026.81
+
+Name
+
+Landwirtschaftliche Produktion
+
+Transkription in
+lateinischen Buchstaben
+
+Schutz(1)
+
+Erzeugnisart
+
 Volailles du Gatinais
 
 g.g.A.
@@ -22985,21 +23609,6 @@ Volailles du Gers
 g.g.A.
 
 11
-
-362
-
-0.916.026.81
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Name
-
-Transkription in
-lateinischen Buchstaben
-
-Schutz
-
-Erzeugnisart
 
 Volailles du Languedoc
 
@@ -23044,8 +23653,53 @@ g.g.A.
 
 12
 
-Szegedi szalámi; Szegedi
-téliszalámi
+Csabai kolbász/Csabai
+vastagkolbász
+
+g.g.A.
+
+12
+
+Gönci kajszibarack
+
+g.g.A.
+
+16
+
+Gyulai kolbász/Gyulai
+pároskolbász
+
+g.g.A.
+
+12
+
+Hajdúsági torma
+
+g.U.
+
+16
+
+Magyar szürkemarha hús
+
+g.g.A.
+
+11
+
+Makói vöröshagyma;
+Makói hagyma
+
+g.U.
+
+16
+
+Szegedi fűszerpaprikaőrlemény/Szegedi paprika
+
+g.U.
+
+18
+
+Szegedi szalámi;
+Szegedi téliszalámi
 
 g.U.
 
@@ -23057,8 +23711,8 @@ g.g.A.
 
 17
 
-Connemara Hill lamb; Uain
-Sléibhe Chonamara
+Connemara Hill lamb;
+Uain Sléibhe Chonamara
 
 g.g.A.
 
@@ -23082,8 +23736,7 @@ g.g.A.
 
 11
 
-Acciughe Sotto Sale del Mar
-Ligure
+Acciughe Sotto Sale del Mar Ligure
 
 g.g.A.
 
@@ -23109,6 +23762,33 @@ g.U.
 
 18
 
+366
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Name
+
+Transkription in
+lateinischen Buchstaben
+
+Schutz(1)
+
+Erzeugnisart
+
+Aglio Bianco Polesano
+
+g.U.
+
+16
+
+Aglio di Voghiera
+
+g.U.
+
+16
+
 Agnello di Sardegna
 
 g.g.A.
@@ -23121,6 +23801,12 @@ g.U.
 
 15
 
+Amarene Brusche di Modena
+
+g.g.A.
+
+16
+
 Aprutino Pescarese
 
 g.U.
@@ -23130,6 +23816,12 @@ g.U.
 Arancia del Gargano
 
 g.g.A.
+
+16
+
+Arancia di Ribera
+
+g.U.
 
 16
 
@@ -23157,6 +23849,12 @@ g.g.A.
 
 16
 
+Asparago di Badoere
+
+g.g.A.
+
+16
+
 Asparago verde di Altedo
 
 g.g.A.
@@ -23169,23 +23867,8 @@ g.U.
 
 16
 
-363
-
-0.916.026.81
-
-Name
-
 Bergamotto di Reggio Calabria –
 Olio essenziale
-
-Landwirtschaftliche Produktion
-
-Transkription in
-lateinischen Buchstaben
-
-Schutz
-
-Erzeugnisart
 
 g.U.
 
@@ -23215,6 +23898,12 @@ g.U.
 
 15
 
+Brovada
+
+g.U.
+
+16
+
 Bruzio
 
 g.U.
@@ -23224,6 +23913,12 @@ g.U.
 Caciocavallo Silano
 
 g.U.
+
+13
+
+Canestrato di Moliterno
+
+g.g.A.
 
 13
 
@@ -23251,6 +23946,12 @@ g.g.A.
 
 16
 
+Carciofo Brindisino
+
+g.g.A.
+
+16
+
 Carciofo di Paestum
 
 g.g.A.
@@ -23263,7 +23964,35 @@ g.g.A.
 
 16
 
+Carciofo Spinoso di Sardegna
+
+g.U.
+
+16
+367
+
+0.916.026.81
+
+Landwirtschaftliche Produktion
+
+Name
+
+Transkription in
+lateinischen Buchstaben
+
+Schutz(1)
+
+Erzeugnisart
+
 Carota dell’Altopiano del Fucino
+
+–
+
+g.g.A.
+
+16
+
+Carota Novella di Ispica
 
 g.g.A.
 
@@ -23287,8 +24016,6 @@ g.U.
 
 13
 
-Castagna Cuneo
-
 g.g.A.
 
 16
@@ -23304,6 +24031,10 @@ Castagna di Montella
 g.g.A.
 
 16
+
+Castagna Cuneo
+
+–
 
 Castagna di Vallerano
 
@@ -23334,6 +24065,12 @@ Cilento
 g.U.
 
 15
+
+Ciliegia dell’Etna
+
+g.U.
+
+16
 
 Ciliegia di Marostica
 
@@ -23371,38 +24108,36 @@ g.U.
 
 15
 
-364
-
-0.916.026.81
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Name
-
-Transkription in
-lateinischen Buchstaben
-
-Schutz
-
-Erzeugnisart
-
 Colline di Romagna
 
 g.U.
 
 15
 
-Colline Salernitane
+Colline Pontine
 
 g.U.
 
 15
 
+g.U.
+
+15
+
+g.U.
+
+15
+
+Colline Salernitane
 Colline Teatine
 
-g.U.
+–
 
-15
+Coppa di Parma
+
+g.g.A.
+
+12
 
 Coppa Piacentina
 
@@ -23422,6 +24157,12 @@ g.g.A.
 
 12
 
+Crudo di Cuneo
+
+g.U.
+
+12
+
 Culatello di Zibello
 
 g.U.
@@ -23433,6 +24174,39 @@ Dauno
 g.U.
 
 15
+
+Fagioli Bianchi di Rotonda
+
+g.U.
+
+16
+
+368
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Name
+
+Transkription in
+lateinischen Buchstaben
+
+Schutz(1)
+
+Erzeugnisart
+
+Fagiolo Cannellino di Atina
+
+g.U.
+
+16
+
+Fagiolo Cuneo
+
+g.g.A.
+
+16
 
 Fagiolo di Lamon della Vallata
 Bellunese
@@ -23453,8 +24227,19 @@ g.g.A.
 
 16
 
-Farina di Neccio della
-Garfagnana
+Farina di castagne della Lunigiana
+
+g.U.
+
+16
+
+Farina di Neccio della Garfagnana
+
+g.U.
+
+16
+
+Farro di Monteleone di Spoleto
 
 g.U.
 
@@ -23463,6 +24248,12 @@ g.U.
 Farro della Garfagnana
 
 g.g.A.
+
+16
+
+Fichi di Cosenza
+
+g.U.
 
 16
 
@@ -23485,6 +24276,18 @@ g.U.
 13
 
 Fontina
+
+g.U.
+
+13
+
+Formaggella del Luinese
+
+g.U.
+
+13
+
+Formaggio di Fossa di Sogliano
 
 g.U.
 
@@ -23521,6 +24324,12 @@ g.U.
 
 13
 
+Irpinia – Colline dell’Ufita
+
+g.U.
+
+15
+
 Kiwi Latina
 
 g.g.A.
@@ -23529,11 +24338,15 @@ g.g.A.
 
 La Bella della Daunia
 
+–
+
 g.U.
 
 16
 
 Laghi Lombardi
+
+–
 
 g.U.
 
@@ -23551,8 +24364,7 @@ g.g.A.
 
 12
 
-Lenticchia di Castelluccio di
-Norcia
+Lenticchia di Castelluccio di Norcia
 
 g.g.A.
 
@@ -23563,7 +24375,19 @@ Limone Costa d’Amalfi
 g.g.A.
 
 16
-365
+
+Limone di Siracusa
+
+g.g.A.
+
+16
+
+Limone di Sorrento
+
+g.g.A.
+
+16
+369
 
 0.916.026.81
 
@@ -23574,15 +24398,9 @@ Landwirtschaftliche Produktion
 Transkription in
 lateinischen Buchstaben
 
-Schutz
+Schutz(1)
 
 Erzeugnisart
-
-Limone di Sorrento
-
-g.g.A.
-
-16
 
 Limone Femminello del Gargano
 
@@ -23590,11 +24408,29 @@ g.g.A.
 
 16
 
+Limone Interdonato Messina
+
+g.g.A.
+
+16
+
+Liquirizia di Calabria
+
+g.U.
+
+18
+
 Lucca
 
 g.U.
 
 15
+
+Marrone della Valle di Susa
+
+g.g.A.
+
+16
 
 Marrone del Mugello
 
@@ -23602,7 +24438,19 @@ g.g.A.
 
 16
 
+Marrone di Caprese Michelangelo
+
+g.U.
+
+16
+
 Marrone di Castel del Rio
+
+g.g.A.
+
+16
+
+Marrone di Combai
 
 g.g.A.
 
@@ -23620,8 +24468,19 @@ g.U.
 
 16
 
-Mela Alto Adige; Südtiroler
-Apfel
+Marroni del Monfenera
+
+g.g.A.
+
+16
+
+Mela Alto Adige; Südtiroler Apfel
+
+g.g.A.
+
+16
+
+Mela di Valtellina
 
 g.g.A.
 
@@ -23639,7 +24498,19 @@ g.g.A.
 
 16
 
+Melanzana Rossa di Rotonda
+
+g.U.
+
+16
+
 Miele della Lunigiana
+
+g.U.
+
+14
+
+Miele delle Dolomiti Bellunesi
 
 g.U.
 
@@ -23693,8 +24564,8 @@ g.U.
 
 13
 
-Nocciola del Piemonte; Nocciola
-Piemonte
+Nocciola del Piemonte;
+Nocciola Piemonte
 
 g.g.A.
 
@@ -23724,6 +24595,21 @@ g.U.
 
 16
 
+370
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Name
+
+Transkription in
+lateinischen Buchstaben
+
+Schutz(1)
+
+Erzeugnisart
+
 Pagnotta del Dittaino
 
 g.U.
@@ -23744,42 +24630,41 @@ g.U.
 
 Pane casareccio di Genzano
 
+–
+
 g.g.A.
 
 24
 
 Pane di Altamura
 
+–
+
 g.U.
 
 24
-
-Pane di Matera
 
 g.g.A.
 
 24
 
-Parmigiano Reggiano
+Pane di Matera
 
 g.U.
 
 13
 
-366
+Patata della Sila
 
-0.916.026.81
+g.g.A.
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+16
 
-Name
+Patata di Bologna
 
-Transkription in
-lateinischen Buchstaben
+g.U.
 
-Schutz
-
-Erzeugnisart
+16
 
 Pecorino di Filiano
 
@@ -23817,6 +24702,12 @@ g.U.
 
 15
 
+Peperone di Pontecorvo
+
+g.U.
+
+16
+
 Peperone di Senise
 
 g.g.A.
@@ -23835,9 +24726,50 @@ g.g.A.
 
 16
 
+Pesca di Leonforte
+
+g.g.A.
+
+16
+
+Parmigiano Reggiano
+
+–
+
+Pesca di Verona
+
+g.g.A.
+
+16
+
 Pesca e nettarina di Romagna
 
 g.g.A.
+
+16
+
+Piacentinu Ennese
+
+g.U.
+
+13
+
+Piave
+
+g.U.
+
+13
+
+Pistacchio verde di Bronte
+
+g.U.
+
+16
+
+Pomodorino del Piennolo
+del Vesuvio
+
+g.U.
 
 16
 
@@ -23854,12 +24786,37 @@ g.U.
 
 16
 
-Pretuziano delle Colline
-Teramane
+Porchetta di Ariccia
+
+g.g.A.
+
+12
+
+Pretuziano delle Colline Teramane
 
 g.U.
 
 15
+
+Prosciutto Amatriciano
+
+g.g.A.
+
+12
+371
+
+0.916.026.81
+
+Name
+
+Landwirtschaftliche Produktion
+
+Transkription in
+lateinischen Buchstaben
+
+Schutz(1)
+
+Erzeugnisart
 
 Prosciutto di Carpegna
 
@@ -23885,6 +24842,12 @@ g.U.
 
 12
 
+Prosciutto di Sauris
+
+g.g.A.
+
+12
+
 Prosciutto di S. Daniele
 
 g.U.
@@ -23897,11 +24860,17 @@ g.U.
 
 12
 
-Prosciutto Veneto BericoEuganeo
+Prosciutto Veneto Berico-Euganeo
 
 g.U.
 
 12
+
+Provolone del Monaco
+
+g.U.
+
+13
 
 Provolone Valpadana
 
@@ -23933,8 +24902,8 @@ g.g.A.
 
 16
 
-Radicchio Variegato di
-Castelfranco
+Radicchio Variegato
+di Castelfranco
 
 g.g.A.
 
@@ -23952,28 +24921,32 @@ g.U.
 
 13
 
+Ricciarelli di Siena
+
+g.g.A.
+
+24
+
+Ricotta di Bufala Campana
+
+g.U.
+
+14
+
 Ricotta Romana
 
 g.U.
 
 13
-367
 
-0.916.026.81
+Riso del Delta del Po
 
-Name
+g.g.A.
 
-Landwirtschaftliche Produktion
+16
 
-Transkription in
-lateinischen Buchstaben
-
-Schutz
-
-Erzeugnisart
-
-Riso di Baraggia Biellese e
-Vercellese
+Riso di Baraggia Biellese
+e Vercellese
 
 g.U.
 
@@ -24033,6 +25006,21 @@ g.U.
 
 12
 
+372
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Name
+
+Transkription in
+lateinischen Buchstaben
+
+Schutz(1)
+
+Erzeugnisart
+
 Salame S. Angelo
 
 g.g.A.
@@ -24051,6 +25039,12 @@ g.U.
 
 12
 
+Salva Cremasco
+
+g.U.
+
+13
+
 Sardegna
 
 g.U.
@@ -24062,6 +25056,18 @@ Scalogno di Romagna
 g.g.A.
 
 16
+
+Sedano Bianco di Sperlonga
+
+g.g.A.
+
+16
+
+Seggiano
+
+g.U.
+
+15
 
 Soppressata di Calabria
 
@@ -24118,6 +25124,12 @@ g.U.
 
 15
 
+Terre Aurunche
+
+g.U.
+
+15
+
 Terre di Siena
 
 g.U.
@@ -24154,21 +25166,6 @@ Tuscia
 g.U.
 
 15
-
-368
-
-0.916.026.81
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Name
-
-Transkription in
-lateinischen Buchstaben
-
-Schutz
-
-Erzeugnisart
 
 Umbria
 
@@ -24211,6 +25208,20 @@ Valle d’Aosta Jambon de Bosses
 g.U.
 
 12
+373
+
+0.916.026.81
+
+Name
+
+Landwirtschaftliche Produktion
+
+Transkription in
+lateinischen Buchstaben
+
+Schutz(1)
+
+Erzeugnisart
 
 Valle d’Aosta Lard d’Arnad
 
@@ -24236,9 +25247,13 @@ g.U.
 
 13
 
-Veneto Valpolicella, Veneto
-Euganei e Berici, Veneto del
-Grappa
+Vastedda della valle del Belìce
+
+g.U.
+
+13
+
+Veneto Valpolicella, Veneto Euganei e Berici, Veneto del Grappa
 
 g.U.
 
@@ -24275,23 +25290,22 @@ g.g.A.
 
 12
 
-Beurre rose - Marque Nationale
+Beurre rose – Marque nationale
 du Grand-Duché de Luxembourg
 
 g.U.
 
 15
 
-Miel - Marque nationale du
-Grand-Duché de Luxembourg
+Miel – Marque nationale
+du Grand-Duché de Luxembourg
 
 g.U.
 
 14
 
-Salaisons fumées, marque
-nationale du Grand-Duché de
-Luxembourg
+Salaisons fumées, marque nationale
+du Grand-Duché de Luxembourg
 
 g.g.A.
 
@@ -24307,6 +25321,18 @@ g.g.A.
 Boeren-Leidse met sleutels
 
 g.U.
+
+13
+
+Edam Holland
+
+g.g.A.
+
+13
+
+Gouda Holland
+
+g.g.A.
 
 13
 
@@ -24334,20 +25360,6 @@ Opperdoezer Ronde
 g.U.
 
 16
-369
-
-0.916.026.81
-
-Name
-
-Landwirtschaftliche Produktion
-
-Transkription in
-lateinischen Buchstaben
-
-Schutz
-
-Erzeugnisart
 
 Westlandse druif
 
@@ -24367,6 +25379,82 @@ g.U.
 
 13
 
+Chleb prądnicki
+
+g.g.A.
+
+24
+
+Fasola korczyńska
+
+g.g.A.
+
+16
+
+374
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Name
+
+Fasola Piękny Jaś z Doliny
+Dunajca/Fasola z Doliny Dunajca
+
+Transkription in
+lateinischen Buchstaben
+
+Schutz(1)
+
+Erzeugnisart
+
+g.U.
+
+16
+
+Jabłka grójeckie
+
+g.g.A.
+
+16
+
+Jabłka łąckie
+
+g.g.A.
+
+16
+
+Karp zatorski
+
+g.U.
+
+17
+
+Kiełbasa lisiecka
+
+g.g.A.
+
+12
+
+Kołocz śląski/kołacz śląski
+
+g.g.A.
+
+24
+
+Miód drahimski
+
+g.g.A.
+
+14
+
+Miód kurpiowski
+
+g.g.A.
+
+14
+
 Miód wrzosowy z Borów
 Dolnośląskich
 
@@ -24374,7 +25462,25 @@ g.g.A.
 
 14
 
+Obwarzanek krakowski
+
+g.g.A.
+
+24
+
 Oscypek
+
+g.U.
+
+13
+
+Podkarpacki miód spadziowy
+
+g.U.
+
+14
+
+Redykołka
 
 g.U.
 
@@ -24386,11 +25492,36 @@ g.g.A.
 
 24
 
+Śliwka szydłowska
+
+g.g.A.
+
+16
+
+Suska sechlońska
+
+g.g.A.
+
+16
+
+Truskawka kaszubska lub
+Kaszëbskô malëna
+
+g.g.A.
+
+16
+
 Wielkopolski ser smażony
 
 g.g.A.
 
 13
+
+Wiśnia nadwiślanka
+
+g.U.
+
+16
 
 Alheira de Barroso-Montalegre
 
@@ -24428,8 +25559,7 @@ g.U.
 
 16
 
-Arroz Carolino Lezírias
-Ribatejanas
+Arroz Carolino Lezírias Ribatejanas
 
 g.g.A.
 
@@ -24453,9 +25583,23 @@ g.U.
 
 14
 
-Azeites da Beira Interior (Azeite
-da Beira Alta, Azeite da Beira
-Baixa)
+375
+
+0.916.026.81
+
+Name
+
+Azeites da Beira Interior (Azeite da
+Beira Alta, Azeite da Beira Baixa)
+
+Landwirtschaftliche Produktion
+
+Transkription in
+lateinischen Buchstaben
+
+Schutz(1)
+
+Erzeugnisart
 
 g.U.
 
@@ -24480,8 +25624,8 @@ g.U.
 
 16
 
-Azeitonas de Conserva de Elvas e
-Campo Maior
+Azeitonas de Conserva de Elvas
+e Campo Maior
 
 g.U.
 
@@ -24523,21 +25667,6 @@ g.g.A.
 
 11
 
-370
-
-0.916.026.81
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Name
-
-Transkription in
-lateinischen Buchstaben
-
-Schutz
-
-Erzeugnisart
-
 Borrego Serra da Estrela
 
 g.U.
@@ -24550,9 +25679,7 @@ g.U.
 
 11
 
-Butelo de Vinhais; Bucho de
-Vinhais; Chouriço de Ossos de
-Vinhais
+Butelo de Vinhais; Bucho de Vinhais; Chouriço de Ossos de Vinhais
 
 g.g.A.
 
@@ -24570,8 +25697,7 @@ g.g.A.
 
 11
 
-Cabrito das Terras Altas do
-Minho
+Cabrito das Terras Altas do Minho
 
 g.g.A.
 
@@ -24645,6 +25771,21 @@ g.U.
 
 11
 
+376
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Name
+
+Transkription in
+lateinischen Buchstaben
+
+Schutz(1)
+
+Erzeugnisart
+
 Carne dos Açores
 
 g.g.A.
@@ -24711,22 +25852,8 @@ g.U.
 
 16
 
-371
-
-0.916.026.81
-
-Name
-
-Landwirtschaftliche Produktion
-
-Transkription in
-lateinischen Buchstaben
-
-Schutz
-
-Erzeugnisart
-
-Chouriça de carne de BarrosoMontalegre
+Chouriça de carne
+de Barroso-Montalegre
 
 g.g.A.
 
@@ -24753,14 +25880,15 @@ g.g.A.
 
 12
 
-Chouriço de Abóbora de BarrosoMontalegre
+Chouriço de Abóbora
+de Barroso-Montalegre
 
 g.g.A.
 
 12
 
-Chouriço de Carne de Estremoz e
-Borba
+Chouriço de Carne de Estremoz
+e Borba
 
 g.g.A.
 
@@ -24772,8 +25900,8 @@ g.g.A.
 
 12
 
-Chouriço grosso de Estremoz e
-Borba
+Chouriço grosso de Estremoz
+e Borba
 
 g.g.A.
 
@@ -24797,9 +25925,9 @@ g.U.
 
 11
 
-Cordeiro de Barroso; Anho
-de Barroso; Cordeiro de leite de
-Barroso
+Cordeiro de Barroso;
+Anho de Barroso;
+Cordeiro de leite de Barroso
 
 g.g.A.
 
@@ -24822,10 +25950,22 @@ Linguiça de Portalegre
 g.g.A.
 
 12
+377
 
-Linguíça do Baixo Alentejo;
-Chouriço de carne do Baixo
-Alentejo
+0.916.026.81
+
+Name
+
+Landwirtschaftliche Produktion
+
+Transkription in
+lateinischen Buchstaben
+
+Schutz(1)
+
+Erzeugnisart
+
+Linguiça do Baixo Alentejo; Chouriço de carne do Baixo Alentejo
 
 g.g.A.
 
@@ -24878,21 +26018,6 @@ Maracujá dos Açores/S. Miguel
 g.U.
 
 16
-
-372
-
-0.916.026.81
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Name
-
-Transkription in
-lateinischen Buchstaben
-
-Schutz
-
-Erzeugnisart
 
 Mel da Serra da Lousã
 
@@ -24980,15 +26105,15 @@ g.g.A.
 
 12
 
-Paia de Lombo de Estremoz e
-Borba
+Paia de Lombo de Estremoz
+e Borba
 
 g.g.A.
 
 12
 
-Paia de Toucinho de Estremoz e
-Borba
+Paia de Toucinho de Estremoz
+e Borba
 
 g.g.A.
 
@@ -25018,6 +26143,21 @@ g.g.A.
 
 16
 
+378
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Name
+
+Transkription in
+lateinischen Buchstaben
+
+Schutz(1)
+
+Erzeugnisart
+
 Presunto de Barrancos
 
 g.U.
@@ -25030,7 +26170,7 @@ g.g.A.
 
 12
 
-Presunto de Campo Maior e Elvas;
+Presunto de Camp Maior e Elvas;
 Paleta de Campo Maior e Elvas
 
 g.g.A.
@@ -25051,27 +26191,12 @@ g.g.A.
 
 12
 
-Presunto do Alentejo; Paleta do
-Alentejo
+Presunto do Alentejo;
+Paleta do Alentejo
 
 g.U.
 
 12
-
-373
-
-0.916.026.81
-
-Name
-
-Landwirtschaftliche Produktion
-
-Transkription in
-lateinischen Buchstaben
-
-Schutz
-
-Erzeugnisart
 
 Queijo de Azeitão
 
@@ -25139,10 +26264,10 @@ g.U.
 
 13
 
-Queijos da Beira Baixa
-(Queijo de Castelo Branco,
-Queijo Amarelo da Beira Baixa,
-Queijo Picante da Beira Baixa)
+Queijos da Beira Baixa (Queijo
+de Castelo Branco, Queijo Amarelo
+da Beira Baixa, Queijo Picante
+da Beira Baixa)
 
 g.U.
 
@@ -25178,11 +26303,44 @@ g.g.A.
 
 11
 
+Magiun de prune Topoloveni
+
+g.g.A.
+
+16
+
+Bruna bönor från Öland
+
+g.g.A.
+
+16
+
+Kalix Löjrom
+
+g.U.
+
+17
+
 Skånsk spettkaka
 
 g.g.A.
 
 24
+
+379
+
+0.916.026.81
+
+Name
+
+Landwirtschaftliche Produktion
+
+Transkription in
+lateinischen Buchstaben
+
+Schutz(1)
+
+Erzeugnisart
 
 Svecia
 
@@ -25197,7 +26355,49 @@ g.U.
 
 15
 
-Skalický trdelník
+Kočevski gozdni med
+
+g.U.
+
+14
+
+Nanoški sir
+
+g.U.
+
+13
+
+Prleška tünka
+
+g.g.A.
+
+12
+
+Ptujski lük
+
+g.g.A.
+
+16
+
+Šebreljski želodec
+
+g.g.A.
+
+12
+
+Zgornjesavinjski želodec
+
+g.g.A.
+
+12
+
+Oravský korbáčik
+
+g.g.A.
+
+13
+
+Skalický trdelnik
 
 g.g.A.
 
@@ -25216,6 +26416,18 @@ g.g.A.
 13
 
 Slovenský oštiepok
+
+g.g.A.
+
+13
+
+Tekovský salámový syr
+
+g.g.A.
+
+13
+
+Zázrivský korbáčik
 
 g.g.A.
 
@@ -25246,26 +26458,23 @@ g.U.
 
 13
 
-374
-
-0.916.026.81
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Name
-
-Transkription in
-lateinischen Buchstaben
-
-Schutz
-
-Erzeugnisart
-
 Cornish Clotted Cream
 
 g.U.
 
 14
+
+Cornish Pasty
+
+g.g.A.
+
+24
+
+Cornish Sardines
+
+g.g.A.
+
+17
 
 Dorset Blue Cheese
 
@@ -25297,25 +26506,46 @@ g.g.A.
 
 18
 
-Isle of Man Manx Loaghtan
-Lamb
+Isle of Man Manx Loaghtan Lamb –
 
 g.U.
 
 11
 
-Jersey Royal potatoes
+–
 
 g.U.
 
 16
 
-Kentish ale and Kentish strong
-ale
+Kentish ale and Kentish strong ale –
 
 g.g.A.
 
 21
+
+Lough Neagh Eel
+
+g.g.A.
+
+17
+
+Jersey Royal potatoes
+
+380
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Name
+
+Transkription in
+lateinischen Buchstaben
+
+Schutz(1)
+
+Erzeugnisart
 
 Melton Mowbray Pork Pie
 
@@ -25323,7 +26553,15 @@ g.g.A.
 
 12
 
+Native Shetland Wool
+
+g.U.
+
+36
+
 Orkney beef
+
+–
 
 g.U.
 
@@ -25331,11 +26569,15 @@ g.U.
 
 Orkney lamb
 
+–
+
 g.U.
 
 11
 
 Rutland Bitter
+
+–
 
 g.g.A.
 
@@ -25343,11 +26585,15 @@ g.g.A.
 
 Scotch Beef
 
+–
+
 g.g.A.
 
 11
 
 Scotch Lamb
+
+–
 
 g.g.A.
 
@@ -25355,11 +26601,15 @@ g.g.A.
 
 Scottish Farmed Salmon
 
+–
+
 g.g.A.
 
 17
 
 Shetland Lamb
+
+–
 
 g.U.
 
@@ -25367,18 +26617,24 @@ g.U.
 
 Single Gloucester
 
+–
+
 g.U.
 
 13
 
 Staffordshire Cheese
 
+–
+
 g.U.
 
 13
 
-Swaledale cheese; Swaledale
-ewes´ cheese
+Swaledale cheese;
+Swaledale ewes’ cheese
+
+–
 
 g.U.
 
@@ -25389,6 +26645,18 @@ Teviotdale Cheese
 g.g.A.
 
 13
+
+Traditional Cumberland Sausage
+
+g.g.A.
+
+12
+
+Traditional Grimsby Smoked Fish
+
+g.g.A.
+
+17
 
 Welsh Beef
 
@@ -25402,15 +26670,15 @@ g.g.A.
 
 11
 
-West Country farmhouse Cheddar
-cheese
+West Country farmhouse
+Cheddar cheese
 
 g.U.
 
 13
 
-White Stilton cheese; Blue Stilton
-cheese
+White Stilton cheese;
+Blue Stilton cheese
 
 g.U.
 
@@ -25428,11 +26696,17 @@ g.g.A.
 
 18
 
-2
+Yorkshire Forced Rhubarb
+
+g.U.
+
+16
+
+(1)
 
 Gemäss den geltenden Rechtsvorschriften der Union nach Anlage 2.
 
-375
+381
 
 0.916.026.81
 
@@ -25441,20 +26715,20 @@ Landwirtschaftliche Produktion
 Anlage 2
 
 Rechtsvorschriften der Parteien
-Rechtsvorschriften der Europäischen Union:
-Verordnung (EG) Nr. 510/2006 des Rates vom 20. März 2006 zum Schutz von
-geografischen Angaben und Ursprungsbezeichnungen für Agrarerzeugnisse und
-Lebensmittel, zuletzt geändert durch die Verordnung (EG) Nr. 417/2008 der Kommission vom 8. Mai 2008 (ABl. L 125 vom 9.5.2008, S. 27).
+Rechtsvorschriften der Europäischen Union
+Verordnung (EU) Nr. 1151/2012 des Europäischen Parlaments und des Rates vom
+21. November 2012 über Qualitätsregelungen für Agrarerzeugnisse und Lebensmittel (ABl. L 343 vom 14.12.2012, S. 1).
 Verordnung (EG) Nr. 1898/2006 der Kommission vom 14. Dezember 2006 mit
 Durchführungsbestimmungen zur Verordnung (EG) Nr. 510/2006 des Rates zum
 Schutz von geografischen Angaben und Ursprungsbezeichnungen für Agrarerzeugnisse und Lebensmittel, zuletzt geändert durch die Verordnung (EG) Nr. 628/2008
 vom 2. Juli 2008 (ABl. L 173 vom 3.7.2008, S. 3).
-Rechtsvorschriften der Schweizerischen Eidgenossenschaft:
-Verordnung vom 28. Mai 1997 über den Schutz von Ursprungsbezeichnungen und
-geografischen Angaben für landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse, zuletzt geändert auf 1. Januar 2008 (SR 910.12; AS
-2007 6109).
 
-376
+Rechtsvorschriften der Schweizerischen Eidgenossenschaft
+Verordnung vom 28. Mai 1997 über den Schutz von Ursprungsbezeichnungen und
+geografischen Angaben für landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse, zuletzt geändert am 1.1.2013 (SR 910.12; AS 2012
+3631).
+
+382
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -25493,7 +26767,7 @@ Erklärung der Schweiz zu Grappa,
 Erklärung der Schweiz zur Bezeichnung von Geflügel in Bezug auf die Haltungsform,
 Erklärung zur Teilnahme der Schweiz an den Ausschüssen.
 
-377
+383
 
 0.916.026.81
 
@@ -25513,7 +26787,7 @@ Joseph Deiss
 Joschka Fischer
 Hans van den Broek
 
-378
+384
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -25552,7 +26826,7 @@ Gemeinsame Erklärung zur Verwaltung der Zollkontingente
 für den Fleischsektor durch die Schweiz
 Die Europäische Gemeinschaft und die Schweiz erklären ihre Absicht, insbesondere
 unter Berücksichtigung der WTO-Bestimmungen gemeinsam das Verfahren der
-379
+385
 
 0.916.026.81
 
@@ -25591,7 +26865,7 @@ angewandt wird.
 Um die Ausarbeitung von Rechtsvorschriften voranzubringen, die einen gleichwertigen Schutz gegen die Einschleppung und Verschleppung von Schaderregern der
 Pflanzen und Pflanzenerzeugnisse bewirken, verpflichten sich die Parteien, technische Beratungen zu führen.
 
-380
+386
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -25646,7 +26920,7 @@ Vitis L.
 
 Vorbehaltlich der erwogenen Sonderbestimmungen zum Schutz vor dem Sharkavirus
 
-381
+387
 
 0.916.026.81
 
@@ -25701,7 +26975,7 @@ Pflanzen, zum Anpflanzen bestimmt, ausgenommen Samen
 
 Solanaceae, ausgenommen Pflanzen der Nummer 1.3
 
-382
+388
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -25766,7 +27040,7 @@ Citrus L.
 Clausena Burm. f.
 Fortunella Swingle
 Murraya König ex L.
-383
+389
 
 0.916.026.81
 
@@ -25828,7 +27102,7 @@ Populus L.
 Prunus L. (mit Ursprung in aussereuropäischen Ländern)
 Quercus L.
 
-384
+390
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -25897,7 +27171,7 @@ ex 4401 21
 4401 30
 ex 4430 20
 
-385
+391
 
 0.916.026.81
 
@@ -25977,7 +27251,7 @@ teilweise bestehend aus den in Buchstabe a genannten Stoffen, oder ganz
 oder teilweise bestehend aus Torf oder einem festen anorganischen Stoff zur
 Erhaltung der Lebensfähigkeit der Pflanzen.
 
-386
+392
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -26044,7 +27318,7 @@ Ausstellung sowie der Kriterien und des Verfahrens betreffend Austauschpässe
 Entscheidung 93/359/EWG der Kommission vom 28. Mai 1993 zur Ermächtigung der Mitgliedstaaten, für Holz von Thuja L. mit Ursprung in den Vereinigten Staaten von Amerika Ausnahmen von bestimmten Vorschriften der
 Richtlinie 77/93/EWG des Rates vorzusehen
 
-387
+393
 
 0.916.026.81
 
@@ -26104,7 +27378,7 @@ vom 29. November 1996
 Richtlinie 93/85/EWG des Rates vom 4. Oktober 1993 zur Bekämpfung der
 bakteriellen Ringfäule der Kartoffel
 
-388
+394
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -26150,7 +27424,7 @@ Richtlinie 98/22/EG der Kommission vom 15. April 1998 mit Mindestanforderungen f
 Drittländern eingeführten Pflanzen, Pflanzenerzeugnissen oder anderen Gegenständen in der Gemeinschaft an anderen Kontrollstellen als denen des
 Bestimmungsorts.
 
-389
+395
 
 0.916.026.81
 
@@ -26201,7 +27475,7 @@ FIN-00501 Helsinki
 Tel.: +358-0-134-211
 Fax: +358-0-13421499
 
-390
+396
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -26249,7 +27523,7 @@ L-1019 Luxembourg
 Tel.: +352-457172-218
 Fax: +352-457172-340
 
-391
+397
 
 0.916.026.81
 Department of Agriculture, Food and Forestry
@@ -26266,7 +27540,7 @@ UK-York YO1 2PX
 Tel.: +44-1904-455161
 Fax: +44-1904-455163
 
-392
+398
 
 Landwirtschaftliche Produktion
 
@@ -26324,7 +27598,7 @@ Schutzgebieten mit besonderen pflanzengesundheitlichen Risiken
 
 Richtlinie 95/66/EG der Kommission vom 14. Dezember 1995 zur Änderung bestimmter Anhänge der Richtlinie 77/93/EWG des Rates über Massnahmen zum Schutz der Gemeinschaft gegen die Einschleppung und Ausbreitung von Schadorganismen der Pflanzen und Pflanzenerzeugnisse
 
-393
+399
 
 0.916.026.81
 
@@ -26358,7 +27632,7 @@ der Pflanzen und Pflanzenerzeugnisse
 Richtlinie 98/17/EG der Kommission vom 11. März 1998 zur Änderung der
 Richtlinie 92/76/EWG zur Anerkennung von gemeinschaftlichen Schutzgebieten mit besonderen pflanzengesundheitlichen Risiken (Text von Bedeutung für den EWR).
 
-394
+400
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -26397,7 +27671,7 @@ und Lebensmitteln
 Die Europäische Gemeinschaft und die Schweiz (im folgenden Parteien genannt)
 stimmen darin überein, dass der gegenseitige Schutz der geschützten Ursprungsbezeichnungen (g. U.) und der geschützten geographischen Angaben (g. g. A.) ein
 wichtiges Element der Liberalisierung des Handels mit landwirtschaftlichen Erzeugnissen und Lebensmitteln zwischen den beiden Parteien darstellt. Die Einbeziehung
-der entsprechenden Bestimmungen in das bilaterale Agrarabkommen ist eine notwendige Ergänzung zum Anhang 7 des Abkommens betreffend Handel mit Weinbauerzeugnissen, insbesondere zum Titel II, der den gegenseitigen Schutz der Be395
+der entsprechenden Bestimmungen in das bilaterale Agrarabkommen ist eine notwendige Ergänzung zum Anhang 7 des Abkommens betreffend Handel mit Weinbauerzeugnissen, insbesondere zum Titel II, der den gegenseitigen Schutz der Be401
 
 0.916.026.81
 
@@ -26441,7 +27715,7 @@ Die Europäische Gemeinschaft erklärt sich bereit, im Rahmen der Anpassung des
 Protokolls Nr. 2 des Freihandelsabkommens von 1972 die Liste der Käsesorten zu
 überprüfen, die für die «Käsefondue» genannten Zubereitungen verwendet werden.
 
-396
+402
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -26493,7 +27767,7 @@ Beratende Ausschüsse über Flugstrecken und die Anwendung der Wettbewerbsregeln
 
 Diese Ausschüsse treten ohne die Vertreter der Schweiz zu Abstimmungen zusammen.
 
-397
+403
 
 0.916.026.81
 
@@ -26504,7 +27778,7 @@ Artikels 100 des EWR-Abkommens179 konsultieren.
 
 179
 
-398
+404
 
 BBl 1992 IV 668
 
@@ -26549,7 +27823,7 @@ der Europäischen Gemeinschaft vom 23. Dez. 2008 zur Änderung des Anhangs 11
 dieses Abk., provisorisch angewendet seit 1. Jan. 2009, in Kraft seit 1. Dez. 2009
 (AS 2009 4919, 2010 65).
 
-399
+405
 
 0.916.026.81
 
@@ -26564,7 +27838,7 @@ verbieten, gebührend Rechnung tragen wird und dass sie daher ihre Vorschriften
 über die Einfuhr von Fleisch aus Ländern, in denen die Verwendung von Hormonen
 zur Leistungsförderung bei Tieren nicht verboten ist, erneut prüfen und sich gegebenenfalls den Gemeinschaftsregeln in diesem Bereich anschliessen wird.
 
-400
+406
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -26609,7 +27883,7 @@ Milena Vicenová
 Eingefügt durch das Abk. vom 14. Mai 2009 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft zur Änderung des Abkommens, in Kraft seit
 1. Juni 2009 (AS 2009 4925).
 
-401
+407
 
 0.916.026.81
 
@@ -26633,7 +27907,7 @@ sowie zum Schutz geografischer Angaben für Spirituosen (ABl. L 39 vom
 13.2.2008, S. 16) durch das Europäische Parlament und den Rat der Europäischen
 Union Rechnung getragen werden.
 
-402
+408
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -26660,7 +27934,7 @@ letztendlich zu einer Lösung dieser Frage führen. Angesichts der voraussichtli
 Dauer dieser Verhandlungen und der für die Umsetzung der Ergebnisse erforderlichen Zeit beantragt die Gemeinschaft jedoch, dass die Verfahren zur Verwaltung
 der Zollkontingente der Schweiz einstweilen angepasst werden, um Handelshemmnisse zu begrenzen.
 
-403
+409
 
 0.916.026.81
 
@@ -26694,7 +27968,7 @@ Dacian Ciolos
 
 182
 
-404
+410
 
 Eingefügt durch Art. 1 Ziff. 1 des Abk. vom 17. Mai 2011 zwischen der Schweizerischen
 Eidgenossenschaft und der EU zum Schutz von Ursprungsbezeichnungen und geografischen Angaben für Agrarerzeugnisse und Lebensmittel, in Kraft seit 1. Dez. 2011
@@ -26715,10 +27989,10 @@ Fällen informieren die Parteien einander im Voraus.
 Erforderlichenfalls kann der Ausschuss nach den Verfahren des Anhangs 12 Artikel 16 eine Änderung des Artikels 8 zur Klärung der Sonderbestimmungen über
 gleich lautende Bezeichnungen in Erwägung ziehen.
 
-405
+411
 
 0.916.026.81
 
-406
+412
 
 Landwirtschaftliche Produktion

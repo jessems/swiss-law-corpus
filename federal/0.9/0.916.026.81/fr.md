@@ -4,8 +4,8 @@ sr: "0.916.026.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/323"
 title: "Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits agricoles (avec annexes et acte final)"
 lang: "fr"
-version: "2013-12-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20131217/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20131217-fr-pdf-a.pdf"
+version: "2014-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20140501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20140501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 8 octobre 19991
 Instrument de ratification déposé par la Suisse le 16 octobre 2000
 Entré en vigueur le 1er juin 2002
 
-(Etat le 1er janvier 2014)
+(Etat le 1er mai 2014)
 
 La Confédération suisse,
 ci-après dénommée «la Suisse», et
@@ -1884,75 +1884,7 @@ droit nul
 
 Code CN
 
-1106 30 90
-
-Production agricole
-
 Désignation des marchandises
-
-Farines, semoules et poudres d’autres fruits
-du chapitre 8
-ex 0210 19 50
-Jambon saumuré sans os, introduit dans une
-vessie ou dans un boyau artificiel
-ex 0210 19 81
-Morceau de côtelette sans os, fumé
-ex 1601 00
-Saucisses, saucissons et produits similaires,
-de viande, d’abats ou de sang; préparations
-alimentaires à base de ces produits des
-animaux relevant des positions 0101 à 0104,
-à l’exclusion des sangliers
-ex 0210 19 81
-Cou de porc saumuré et séché à l’air, en
-ex 1602 49 19
-pièce entière, en morceaux ou en fines
-tranches
-ex 2002 90 91
-Poudres de tomates, avec ou sans addition
-ex 2002 90 99
-de sucre, d’autres édulcorants ou d’amidon(4)
-2003 90 00
-Champignons, autres que ceux du genre
-Agaricus, préparés ou conservés autrement
-qu’au vinaigre ou à l’acide acétique
-0710 10 00
-Pommes de terre, non cuites ou cuites à
-l’eau ou à la vapeur, congelées
-2004 10 10
-Pommes de terre préparées ou conservées
-2004 10 99
-autrement qu’au vinaigre ou à l’acide
-acétique, congelées, autres que les produits
-du no 2006, à l’exception des farines, semoules
-ou flocons
-2005 20 80
-Pommes de terre préparées ou conservées
-autrement qu’au vinaigre ou à l’acide
-acétique, non congelées, autres que celles
-relevant du no 2006, à l’exception des préparations sous forme de farines, de semoules,
-de flocons et des préparations en fines
-tranches, frites, même salées ou aromatisées,
-en emballages hermétiquement clos, propres
-à la consommation en l’état
-ex 2005 91 00 Poudres préparées de légumes et de mélanges
-ex
-2005 99 de légumes, avec ou sans addition de sucre,
-d’autres édulcorants ou d’amidon(4)
-ex 2008 30
-Flocons et poudres d’agrumes, avec ou sans
-addition de sucre, d’autres édulcorants ou
-d’amidon(4)
-ex 2008 40
-Flocons et poudres de poires, avec ou sans
-addition de sucre, d’autres édulcorants ou
-d’amidon(4)
-ex 2008 50
-Flocons et poudres d’abricots, avec ou sans
-addition de sucre, d’autres édulcorants ou
-d’amidon(4)
-
-20
 
 Droit de douane
 applicable
@@ -1963,6 +1895,54 @@ Quantité
 annuelle en
 poids net
 (tonnes)
+
+1106 30 90
+
+Farines, semoules et poudres d’autres fruits
+du chapitre 8
+Jambon saumuré sans os, introduit dans une
+vessie ou dans un boyau artificiel
+Morceau de côtelette sans os, fumé
+Saucisses, saucissons et produits similaires,
+de viande, d’abats ou de sang; préparations
+alimentaires à base de ces produits des
+animaux relevant des positions 0101 à 0104,
+à l’exclusion des sangliers
+Cou de porc saumuré et séché à l’air, en
+pièce entière, en morceaux ou en fines
+tranches
+Poudres de tomates, avec ou sans addition
+de sucre, d’autres édulcorants ou d’amidon(4)
+Champignons, autres que ceux du genre
+Agaricus, préparés ou conservés autrement
+qu’au vinaigre ou à l’acide acétique
+Pommes de terre, non cuites ou cuites à
+l’eau ou à la vapeur, congelées
+Pommes de terre préparées ou conservées
+autrement qu’au vinaigre ou à l’acide
+acétique, congelées, autres que les produits
+du no 2006, à l’exception des farines, semoules
+ou flocons
+Pommes de terre préparées ou conservées
+autrement qu’au vinaigre ou à l’acide
+acétique, non congelées, autres que celles
+relevant du no 2006, à l’exception des préparations sous forme de farines, de semoules,
+de flocons et des préparations en fines
+tranches, frites, même salées ou aromatisées,
+en emballages hermétiquement clos, propres
+à la consommation en l’état
+Poudres préparées de légumes et de mélanges
+de légumes, avec ou sans addition de sucre,
+d’autres édulcorants ou d’amidon(4)
+Flocons et poudres d’agrumes, avec ou sans
+addition de sucre, d’autres édulcorants ou
+d’amidon(4)
+Flocons et poudres de poires, avec ou sans
+addition de sucre, d’autres édulcorants ou
+d’amidon(4)
+Flocons et poudres d’abricots, avec ou sans
+addition de sucre, d’autres édulcorants ou
+d’amidon(4)
 
 droit nul
 
@@ -1999,6 +1979,31 @@ illimitée
 droit nul
 
 illimitée
+
+ex 0210 19 50
+ex 0210 19 81
+ex 1601 00
+
+ex 0210 19 81
+ex 1602 49 19
+ex 2002 90 91
+ex 2002 90 99
+2003 90 00
+0710 10 00
+2004 10 10
+2004 10 99
+
+2005 20 80
+
+ex 2005 91 00
+ex 2005 99
+ex 2008 30
+ex 2008 40
+ex 2008 50
+
+20
+
+Production agricole
 
 0.916.026.81
 
@@ -2365,7 +2370,7 @@ Solanum L. et leurs hybrides
 
 23
 
-Introduit par l’art. 1 de la D no 1/2004 du Comité mixte de l’agriculture du 8 mars 2004
+Introduite par l’art. 1 de la D no 1/2004 du Comité mixte de l’agriculture du 8 mars 2004
 (RO 2004 2227). Nouvelle teneur selon l’art. 1 de la D no 1/2010 du Comité mixte
 de l’agriculture du 13 déc. 2010, en vigueur pour la Suisse depuis le 1er janv. 2011
 (RO 2011 251).
@@ -2386,12 +2391,13 @@ Vitis L.
 Bois qui a gardé totalement ou partiellement sa surface ronde naturelle,
 avec ou sans écorce, ou qui se présente sous forme de plaquettes, de
 particules, de sciures, de déchets ou de débris de bois
-(a) lorsqu’il a été obtenu en totalité ou en partie à partir de Platanus L.,
-y compris le bois qui n’a pas gardé sa surface ronde naturelle;
+(a) lorsqu’il a été obtenu en totalité ou en partie à partir de Platanus L., y
+compris le bois qui n’a pas gardé sa surface ronde naturelle;
 ainsi que
 (b) lorsqu’il correspond à l’une des désignations ci-dessous telle qu’elle
 figure à l’annexe I, deuxième partie, du règlement (CEE) no 2658/87 du
-Conseil du 23 juillet 1987 relatif à la nomenclature tarifaire et statistique et au tarif douanier commun24.
+Conseil du 23 juillet 1987 relatif à la nomenclature tarifaire et statistique
+et au tarif douanier commun24.
 Code NC
 
 Description
@@ -3300,11 +3306,12 @@ Allemagne:
 Julius Kühn-Institut
 - Institut für nationale und internationale Angelegenheiten der Pflanzengesundheit Messeweg 11/12
 D-38104 Braunschweig
+
+Estonie:
+
 Plant Production Inspectorate
 Teaduse 2
 EE-75501 Saku Harju Maakond
-
-Estonie:
 
 28
 
@@ -4276,6 +4283,7 @@ Section II (reconnaissance réciproque des certificats)
 A. Dispositions de l’Union
 1. Les actes législatifs
 –
+
 2. Les actes non législatifs
 –
 
@@ -4542,6 +4550,7 @@ Cambridge CB3 0LF
 Tél. +44 1223342379
 Fax +44 1223342386
 Courriel: seed.cert@fera.gsi.gov.uk
+
 B. Suisse
 Federal Office for Agriculture FOAG
 Certification, Plant Health and Variety Rights Service
@@ -13841,9 +13850,8 @@ d’équipements adéquats pour la transmission des informations.
 
 3. Si la Suisse met en œuvre, pour les produits mentionnés à l’article premier, un
 contrôle de conformité à des normes de commercialisation avant l’introduction sur le
-territoire douanier suisse, des dispositions équivalentes à celles prévues par la
-présente annexe et permettant aux produits originaires de l’Union européenne de ne
-pas être soumis à ce type de contrôle, sont arrêtées.
+territoire douanier suisse, des dispositions équivalentes à celles prévues par la présente annexe et permettant aux produits originaires de l’Union européenne de ne pas
+être soumis à ce type de contrôle, sont arrêtées.
 
 84
 
@@ -18095,6 +18103,11 @@ applicables aux denrées alimentaires d’origine animale
 (JO L 139 du 30.4.2004, p. 55);
 Règlement (CE) no 854/2004 du Parlement européen et du
 Conseil du 29 avril 2004 fixant les règles spécifiques d’organisation des contrôles officiels concernant les produits d’origine
+animale destinés à la consommation humaine (JO L 139 du
+30.4.2004, p. 206);
+Règlement (CE) no 882/2004 du Parlement européen et du
+Conseil du 29 avril 2004 relatif aux contrôles officiels effectués
+pour s’assurer de la conformité avec la législation sur les ali303
 
 Ordonnance du 23 avril 2008 sur la protection des animaux
 (OPAn; RS 455.1);
@@ -18105,19 +18118,9 @@ Ordonnance du 23 novembre 2005 sur la production primaire
 (OPPr; RS 916.020);
 Ordonnance du 23 novembre 2005 concernant l’abattage
 d’animaux et le contrôle des viandes (OAbCV; RS 817.190);
-
-animale destinés à la consommation humaine (JO L 139 du
-30.4.2004, p. 206);
-
 Ordonnance du 23 novembre 2005 sur les denrées alimentaires et
 les objets usuels (ODAlOUs; RS 817.02);
-
-Règlement (CE) no 882/2004 du Parlement européen et du
-Conseil du 29 avril 2004 relatif aux contrôles officiels effectués
-
 Ordonnance du 23 novembre 2005 du DFI sur l’exécution de la
-
-303
 
 Oui avec
 conditions
@@ -18136,7 +18139,7 @@ Union européenne
 
 Suisse
 
-pour s’assurer de la conformité avec la législation sur les aliments pour animaux et les denrées alimentaires et avec les
+ments pour animaux et les denrées alimentaires et avec les
 dispositions relatives à la santé animale et au bien-être des
 animaux (JO L 165 du 30.4.2004, p. 1);
 
@@ -18146,6 +18149,10 @@ Règlement (CE) no 2073/2005 de la Commission du
 15 novembre 2005 concernant les critères microbiologiques
 applicables aux denrées alimentaires (JO L 338 du 22.12.2005,
 p. 1);
+
+Ordonnance du 23 novembre 2005 du DFI sur l’hygiène
+(OHyG; RS 817.024.1);
+
 Règlement (CE) no 2074/2005 de la Commission du 5 décembre
 2005 établissant les mesures d’application relatives à certains
 produits régis par le règlement (CE) no 853/2004 du Parlement
@@ -18158,6 +18165,7 @@ du Parlement européen et du Conseil et modifiant les règlements
 Règlement (CE) no 2075/2005 de la Commission du 5 décembre
 2005 fixant les règles spécifiques applicables aux contrôles
 officiels concernant la présence de Trichinella dans les viandes
+(JO L 338 du 22.12.2005, p. 60).
 160
 161
 
@@ -18168,8 +18176,7 @@ Actuellement DFI (voir RO 2012 3631).
 
 Ordonnance du 23 novembre 2005 du DFE160 concernant
 l’hygiène dans la production primaire (OHyPPr; RS 916.020.1);
-Ordonnance du 23 novembre 2005 du DFI sur l’hygiène
-(OHyG; RS 817.024.1);
+
 Ordonnance du 23 novembre 2005 du DFE161 concernant
 l’hygiène lors de l’abattage d’animaux (OHyAb; RS 817.190.1);
 Ordonnance du 23 novembre 2005 du DFI sur les denrées
@@ -18186,7 +18193,6 @@ Union européenne
 Equivalence
 Suisse
 
-(JO L 338 du 22.12.2005, p. 60).
 Protection des animaux*
 *
 
@@ -18545,10 +18551,6 @@ lors de l’abattage d’animaux (OHyAb; RS 817.190.1);
 et l’exportation d’animaux et de produits animaux
 (OITE; RS 916.443.10);
 5. Ordonnance du 25 mai 2011 concernant l’élimination des sousproduits animaux (OESPA; RS 916.441.22).
-
-Echanges de produits agricoles. Ac. avec la CE
-
-0.916.026.81
 
 Conditions spéciales
 Pour ses importations, la Suisse applique les mêmes dispositions que celles relevant
@@ -18961,37 +18963,36 @@ vétérinaire et zootechnique
 (JO L 351 du 2.12.1989, p. 34);
 
 1. Loi du 1er juillet 1966 sur les épizooties (LFE; RS 916.40), et en particulier son art. 57;
+
+2. Directive 89/662/CEE du Conseil
+du 11 décembre 1989 relative aux
+contrôles vétérinaires applicables
+dans les échanges intracommunautaires dans la perspective de la réalisation du marché intérieur
+(JO L 395 du 30.12.1989, p. 13);
+3. Directive 2002/99/CE du Conseil du
+16 décembre 2002 fixant les règles
+de police sanitaire régissant la production, la transformation, la distribution et l’introduction des produits
+d’origine animale destinés à la
+consommation humaine
+(JO L 18 du 23.1.2003, p. 11).
+
 2. Ordonnance du 18 avril 2007
 concernant l’importation, le transit
 et l’exportation d’animaux et
 de produits animaux
 (OITE; RS 916.443.10);
-
 3. Ordonnance du 27 août 2008
-2. Directive 89/662/CEE du Conseil
 concernant l’importation et le transit
-du 11 décembre 1989 relative aux
-de produits animaux par voie aériencontrôles vétérinaires applicables
-ne en provenance de pays tiers
-dans les échanges intracommunautai(OITPA; RS 916.443.13);
-res dans la perspective de la réalisa4. Ordonnance du DFE176 du 16 mai
-tion du marché intérieur
+de produits animaux par voie aérienne en provenance de pays tiers
+(OITPA; RS 916.443.13);
+4. Ordonnance du DFE176 du 16 mai
 2007 sur le contrôle de l’importation
-(JO L 395 du 30.12.1989, p. 13);
 et du transit d’animaux et de produits
-3. Directive 2002/99/CE du Conseil du
-animaux (Ordonnance sur les contrô16 décembre 2002 fixant les règles
-les OITE; RS 916.443.106);
-de police sanitaire régissant la pro5.
-Ordonnance
-du 18 avril 2007
-duction, la transformation, la districoncernant l’importation
-bution et l’introduction des produits
+animaux (Ordonnance sur les contrôles OITE; RS 916.443.106);
+5. Ordonnance du 18 avril 2007
+concernant l’importation
 d’animaux de compagnie
-d’origine animale destinés à la
 (OIAC; RS 916.443.14);
-consommation humaine
-(JO L 18 du 23.1.2003, p. 11).
 6. Ordonnance du 30 octobre 1985
 concernant les émoluments perçus
 par l’Office vétérinaire fédéral177
@@ -19631,8 +19632,9 @@ ou renommée et qui existe depuis longtemps.
 
 Introduite par l’annexe à l’Ac. du 17 mai 2011 entre la Suisse et l’UE relatif à la
 protection des appellations d’origine et des indications géographiques pour les produits
-agricoles et les denrées alimentaires, en vigueur depuis le 1er déc. 2011 (RO 2011 5149
-6075).
+agricoles et les denrées alimentaires (RO 2011 5149 6075). Mise à jour selon l’art. 1 de la
+D no 1/2014 du Comité mixte de l’agriculture du 9 avril 2014, en vigueur depuis le
+9 avril 2014 (RO 2014 1057).
 
 Echanges de produits agricoles. Ac. avec la CE
 
@@ -19954,704 +19956,864 @@ Type de produit
 
 Nom
 
-Protection192
+Protection(1)
 
 Epices:
-Fromages:
 
 Munder Safran
-Berner Alpkäse/Berner Hobelkäse
-Formaggio d’alpe ticinese
-L’Etivaz
-Gruyère
-Raclette du Valais/Walliser Raclette
-Sbrinz
-Tête de Moine/Fromage de Bellelay
-Vacherin fribourgeois
-Vacherin Mont-d’Or
-Poire à Botzi
-Cardon épineux genevois
-Longeole
 
 AOP
+
+Berner Alpkäse/Berner Hobelkäse
+
 AOP
+
+Formaggio d’alpe ticinese
+
 AOP
-AOP
-AOP
-AOP
-AOP
-AOP
-AOP
-AOP
-AOP
-AOP
-IGP
+
+Fromages:
 
 Fruits:
+
+L’Etivaz
+
+AOP
+
+Gruyère
+
+AOP
+
+Raclette du Valais/Walliser Raclette
+
+AOP
+
+Sbrinz
+
+AOP
+
+Tête de Moine/Fromage de Bellelay
+
+AOP
+
+Vacherin fribourgeois
+
+AOP
+
+Vacherin Mont-d’Or
+
+AOP
+
+Werdenberger Sauerkäse/Liechtensteiner
+Sauerkäse/Bloderkäse
+
+AOP
+
+Poire à Botzi
+
+AOP
+
 Légumes:
-Produits carnés
-et charcuterie:
 
-Produits de la boulangerie:
-Produits de meunerie:
+Cardon épineux genevois
 
-192
+AOP
+
+Produits carnés et
+charcuterie:
+
+Glarner Kalberwurst
+
+IGP
 
 340
 
-Saucisse d’Ajoie
-IGP
-Saucisson neuchâtelois/Saucisse
-IGP
-neuchâteloise
-Saucisson vaudois
-IGP
-Saucisse aux choux vaudoise
-IGP
-St. Galler Bratwurst/St. Galler Kalbsbrat- IGP
-wurst
-Bündnerfleisch
-IGP
-Viande séchée du Valais
-IGP
-Pain de seigle valaisan/Walliser Roggenbrot AOP
-Rheintaler Ribel/Türggen Ribel
-AOP
+Longeole
 
-Conformément à la législation suisse en vigueur, comme figurant à l’app. 2.
+IGP
+
+Saucisse d’Ajoie
+
+IGP
+
+Saucisson neuchâtelois/Saucisse
+neuchâteloise
+
+IGP
+
+Saucisson vaudois
+
+IGP
+
+Saucisse aux choux vaudoise
+
+IGP
+
+St. Galler Bratwurst/St. Galler Kalbsbratwurst
+
+IGP
+
+Bündnerfleisch
+
+IGP
+
+Viande séchée du Valais
+
+IGP
 
 0.916.026.81
 
 Echanges de produits agricoles. Ac. avec la CE
 
+Type de produit
+
+Nom
+
+Protection(1)
+
+Produits de la boulangerie:
+
+Pain de seigle valaisan/Walliser
+Roggenbrot
+
+AOP
+
+Produits de meunerie:
+
+Rheintaler Ribel/Türggen Ribel
+
+AOP
+
+(1)
+
+Conformément à la législation de l’Union en vigueur, comme figurant à l’appendice 2.
+
 2. Liste des IGs de l’Union
-Les classes de produits figurent à l’annexe II du règlement CE no 1898/2006 (JO L
-369 du 23.12.2006, p.1).
+Les classes de produits figurent à l’annexe II du règlement CE no 1898/2006
+(JO L 369 du 23.12.2006, p. 1)
 Nom
 
 Transcription en caractères latins
 
-Gailtaler Almkäse
-Gailtaler Speck
-Marchfeldspargel
-Steirischer Kren
-Steirisches Kürbiskernöl
-Tiroler Almkäse; Tiroler Alpkäse
-Tiroler Bergkäse
-Tiroler Graukäse
-Tiroler Speck
-Vorarlberger Alpkäse
-Vorarlberger Bergkäse
-Wachauer Marille
-Waldviertler Graumohn
-Beurre d’Ardenne
-Brussels grondwitloof
-Fromage de Herve
-Geraardsbergse Mattentaart
-Jambon d’Ardenne
-Pâté gaumais
-Vlaams – Brabantse Tafeldruif
-Λουκούμι Γεροσκήπου
-Brněnské pivo/Starobrněnské
-pivo
-Budějovické pivo
-Budějovický měšťanský var
-České pivo
-Českobudějovické pivo
-Český kmín
-Chamomilla bohemica
-Chodské pivo
-Hořické trubičky
-Karlovarský suchar
-Lomnické suchary
-Mariánskolázeňské oplatky
-Nošovické kysané zelí
-Pardubický perník
-Pohořelický kapr
-Štramberské uši
-Třeboňský kapr
-193
+Protection(1)
 
-Loukoumi Geroskipou
-
-Protection193 Type de
+Type de
 Produit
 
+Gailtaler Almkäse
+
 AOP
-IGP
-IGP
-IGP
-IGP
-AOP
-AOP
-AOP
-IGP
-AOP
-AOP
-AOP
-AOP
-AOP
-IGP
-AOP
-IGP
-IGP
-IGP
-AOP
-IGP
-IGP
 
 13
+
+Gailtaler Speck
+
+IGP
+
 12
+
+Marchfeldspargel
+
+IGP
+
 16
+
+Mostviertler Birnmost
+
+IGP
+
+18
+
+Steirischer Kren
+
+IGP
+
 16
+
+Steirisches Kürbiskernöl
+
+IGP
+
 15
+
+Tiroler Almkäse; Tiroler Alpkäse
+
+AOP
+
 13
+
+Tiroler Bergkäse
+
+AOP
+
 13
+
+Tiroler Graukäse
+
+AOP
+
 13
+
+Tiroler Speck
+
+IGP
+
 12
+
+Vorarlberger Alpkäse
+
+AOP
+
 13
+
+Vorarlberger Bergkäse
+
+AOP
+
 13
+
+Wachauer Marille
+
+AOP
+
 16
+
+Waldviertler Graumohn
+
+AOP
+
 16
+
+Beurre d’Ardenne
+
+AOP
+
 15
+
+Brussels grondwitloof
+
+IGP
+
 16
+
+Fromage de Herve
+
+AOP
+
 13
+
+Gentse azalea
+
+IGP
+
+35
+
+Geraardsbergse Mattentaart
+
+IGP
+
 24
+
+Jambon d’Ardenne
+
+IGP
+
 12
+
+Pâté gaumais
+
+IGP
+
 18
+
+Vlaams - Brabantse Tafeldruif
+
+AOP
+
 16
-24
-21
-
-IGP
-IGP
-IGP
-IGP
-AOP
-AOP
-IGP
-IGP
-IGP
-IGP
-IGP
-AOP
-IGP
-AOP
-IGP
-IGP
-
-21
-21
-21
-21
-18
-18
-21
-24
-24
-24
-24
-16
-24
-17
-24
-17
-
-Conformément à la législation de l’Union en vigueur, comme figurant à l’app. 2
 
 341
 
 0.916.026.81
 
-Nom
-
-Všestarská cibule
-Žatecký chmel
-Znojemské pivo
-Aachener Printen
-Allgäuer Bergkäse
-Altenburger Ziegenkäse
-Ammerländer Dielenrauchschinken; Ammerländer Katenschinken
-Ammerländer Schinken; Ammerländer Knochenschinken
-Bayerischer Meerrettich;
-Bayerischer Kren
-Bayerisches Bier
-Bremer Bier
-Diepholzer Moorschnucke
-Dortmunder Bier
-Feldsalat von der Insel Reichenau
-Gögginger Bier
-Greussener Salami
-Gurken von der Insel Reichenau
-Hofer Bier
-Holsteiner Karpfen
-Kölsch
-Kulmbacher Bier
-Lausitzer Leinöl
-Lübecker Marzipan
-Lüneburger Heidschnucke
-Mainfranken Bier
-Meissner Fummel
-Münchener Bier
-Nürnberger Bratwürste;
-Nürnberger Rostbratwürste
-Nürnberger Lebkuchen
-Oberpfälzer Karpfen
-Odenwälder Frühstückskäse
-Reuther Bier
-Rieser Weizenbier
-Salate von der Insel Reichenau
-Schwäbisch-Hällisches Qualitätsschweinefleisch
-Schwarzwälder Schinken
-Schwarzwaldforelle
-Spreewälder Gurken
-Spreewälder Meerrettich
-342
-
 Production agricole
+
+Nom
 
 Transcription en caractères latins
 
-Protection193 Type de
-Produit
+Горнооряховски суджук
+
+Gornooryahovski sudzhuk IGP
+
+12
+
+Λουκούμι Γεροσκήπου
+
+Loukoumi Geroskipou
+
+IGP
+
+24
+
+Březnický ležák
+
+IGP
+
+21
+
+Brněnské pivo/Starobrněnské pivo
+
+IGP
+
+21
+
+Budějovické pivo
+
+IGP
+
+21
+
+Budějovický měšťanský var
+
+IGP
+
+21
+
+Černá Hora
+
+IGP
+
+21
+
+České pivo
+
+IGP
+
+21
+
+Českobudějovické pivo
+
+IGP
+
+21
+
+Český kmín
 
 AOP
-AOP
-IGP
-IGP
-AOP
-AOP
-IGP
 
-16
 18
-21
-24
-13
-13
-12
 
-IGP
+Chamomilla bohemica
 
-12
-
-IGP
-
-16
-
-IGP
-IGP
 AOP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
-AOP
-IGP
-IGP
-IGP
+
+18
+
+Chodské pivo
+
 IGP
 
 21
-21
-11
-21
-16
-21
-12
-16
-21
-17
-21
-21
-15
-24
-11
-21
-24
-21
-12
 
-IGP
-IGP
-AOP
-IGP
-IGP
-IGP
+Hořické trubičky
+
 IGP
 
 24
-17
+
+Jihočeská Niva
+
+IGP
+
 13
-21
-21
+
+Jihočeská Zlatá Niva
+
+IGP
+
+13
+
+Karlovarské oplatky
+
+IGP
+
+24
+
+Karlovarské trojhránky
+
+IGP
+
+24
+
+Karlovarský suchar
+
+IGP
+
+24
+
+Lomnické suchary
+
+IGP
+
+24
+
+Mariánskolázeňské oplatky
+
+IGP
+
+24
+
+Nošovické kysané zelí
+
+AOP
+
 16
-11
+
+Olomoucké tvarůžky
 
 IGP
-IGP
-IGP
+
+13
+
+Pardubický perník
+
 IGP
 
-12
+24
+
+Pohořelický kapr
+
+AOP
+
 17
+
+Štramberské uši
+
+IGP
+
+24
+
+Třeboňský kapr
+
+IGP
+
+17
+
+Všestarská cibule
+
+AOP
+
 16
-16
+
+Žatecký chmel
+
+AOP
+
+18
+
+Znojemské pivo
+
+IGP
+
+21
+
+Aachener Printen
+
+IGP
+
+24
+
+Allgäuer Bergkäse
+
+AOP
+
+13
+
+Altenburger Ziegenkäse
+
+AOP
+
+13
+
+342
+
+Protection(1)
+
+Type de
+Produit
 
 0.916.026.81
 
 Echanges de produits agricoles. Ac. avec la CE
 
-Protection193 Type de
-Produit
-
 Nom
 
 Transcription en caractères latins
 
-Thüringer Leberwurst
-Thüringer Rostbratwurst
-Thüringer Rotwurst
-Tomaten von der Insel Reichenau
-Wernesgrüner Bier
-Danablu
-Esrom
-Lammefjordsgulerod
-Άγιος Ματθαίος Κέρκυρας
-Ακτινίδιο Πιερίας
-Ακτινίδιο Σπερχειού
-Ανεβατό
-Αποκορώνας Χανίων Κρήτης
+Protection(1)
+
+Type de
+Produit
+
+Ammerländer Dielenrauchschinken; Ammerländer
+Katenschinken
 
 IGP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
-Agios Mattheos Kerkyras IGP
-Aktinidio Pierias
-IGP
-Aktinidio Sperchiou
-AOP
-Anevato
-AOP
-Apokoronas Chanion
-AOP
-Kritis
-Arxanes Irakliou Kritis
-AOP
-Avgotaracho Messolon- AOP
-giou
-Viannos Irakliou Kritis
-AOP
-Vorios Mylopotamos
-AOP
-Rethymnis Kritis
-Galotyri
-AOP
-Graviera Agrafon
-AOP
-Graviera Kritis
-AOP
-Graviera Naxou
-AOP
-Elia Kalamatas
-AOP
-Exeretiko partheno
-AOP
-eleolado «Trizinia»
-Exeretiko partheno
-AOP
-eleolado Thrapsano
-Zakynthos
-IGP
-Thassos
-IGP
-Throumpa Ampadias
-AOP
-Rethymnis Kritis
-Throumpa Thassou
-AOP
-Throumpa Chiou
-AOP
-Kalathaki Limnou
-AOP
-Kalamata
-AOP
-Kasseri
-AOP
-Katiki Domokou
-AOP
-Kelifoto fystiki
-AOP
-Fthiotidas
-Kerassia Tragana
-AOP
-Rodochoriou
-Kefalograviera
-AOP
-Kefalonia
-IGP
-
-Αρχάνες Ηρακλείου Κρήτης
-Αυγοτάραχο Μεσολογγίου
-Βιάννος Ηρακλείου Κρήτης
-Βόρειος Μυλοπόταμος Ρεθύμνης
-Κρήτης
-Γαλοτύρι
-Γραβιέρα Αγράφων
-Γραβιέρα Κρήτης
-Γραβιέρα Νάξου
-Ελιά Καλαμάτας
-Εξαιρετικό παρθένο ελαιόλαδο
-«Τροιζηνία»
-Εξαιρετικό παρθένο ελαιόλαδο
-Θραψανό
-Ζάκυνθος
-Θάσος
-Θρούμπα Αμπαδιάς Ρεθύμνης
-Κρήτης
-Θρούμπα Θάσου
-Θρούμπα Χίου
-Καλαθάκι Λήμνου
-Καλαμάτα
-Κασέρι
-Κατίκι Δομοκού
-Κελυφωτό φυστίκι Φθιώτιδας
-Κεράσια τραγανά Ροδοχωρίου
-Κεφαλογραβιέρα
-Κεφαλονιά
 
 12
+
+Ammerländer Schinken;
+Ammerländer Knochenschinken
+
+IGP
+
 12
-12
+
+Bayerischer Meerrettich;
+Bayerischer Kren
+
+IGP
+
 16
+
+Bayerisches Bier
+
+IGP
+
 21
-13
-13
+
+Bayerisches Rindfleisch/
+Rindfleisch aus Bayern
+
+IGP
+
+11
+
+Bremer Bier
+
+IGP
+
+21
+
+Bremer Klaben
+
+IGP
+
+24
+
+Diepholzer Moorschnucke
+
+AOP
+
+11
+
+Dortmunder Bier
+
+IGP
+
+21
+
+Dresdner Christstollen/
+Dresdner Stollen/
+Dresdner Weihnachtsstollen
+
+IGP
+
+24
+
+Feldsalat von der Insel Reichenau
+
+IGP
+
 16
-15
+
+Göttinger Feldkieker
+
+IGP
+
+12
+
+Göttinger Stracke
+
+IGP
+
+12
+
+Greußener Salami
+
+IGP
+
+12
+
+Gurken von der Insel Reichenau
+
+IGP
+
 16
-16
+
+Halberstädter Würstchen
+
+IGP
+
+12
+
+Hessischer Apfelwein
+
+IGP
+
+18
+
+Hessischer Handkäse/
+Hessischer Handkäs
+
+IGP
+
 13
-15
-15
+
+Hofer Bier
+
+IGP
+
+21
+
+Hofer Rindfleischwurst
+
+IGP
+
+12
+
+Holsteiner Karpfen
+
+IGP
+
 17
+
+Hopfen aus der Hallertau
+
+IGP
+
+18
+
+Kölsch
+
+IGP
+
+21
+
+Kulmbacher Bier
+
+IGP
+
+21
+
+Lausitzer Leinöl
+
+IGP
+
 15
-15
-13
-13
-13
-13
+
+Lübecker Marzipan
+
+IGP
+
+24
+
+Lüneburger Heidekartoffeln
+
+IGP
+
 16
-15
-15
-15
-15
-16
-16
-16
-13
-15
-13
-13
-16
-16
-13
-15
 343
 
 0.916.026.81
 
-Production agricole
-
-Protection193 Type de
-Produit
-
 Nom
 
-Transcription en caractères latins
+Production agricole
 
-Κολυμβάρι Χανίων Κρήτης
-Κονσερβολιά Αμφίσσης
-Κονσερβολιά Άρτας
-Κονσερβολιά Αταλάντης
-Κονσερβολιά Πηλίου Βόλου
-Κονσερβολιά Ροβίων
-Κονσερβολιά Στυλίδας
-Κοπανιστή
-Κορινθιακή Σταφίδα Βοστίτσα
+Protection(1)
 
-Kolymvari Chanion Kritis AOP
-Konservolia Amfissis
-AOP
-Konservolia Artas
-IGP
-Konservolia Atalantis
-AOP
-Konservolia Piliou Volou AOP
-Konservolia Rovion
-AOP
-Konservolia Stylidas
-AOP
-Kopanisti
-AOP
-Korinthiaki Stafida
-AOP
-Vostitsa
-Koum kouat Kerkyras
-IGP
-Kranidi Argolidas
-AOP
-Kritiko paximadi
-IGP
-Krokees Lakonias
-AOP
-Krokos Kozanis
-AOP
-Ladotyri Mytilinis
-AOP
-Lakonia
-IGP
-Lesvos; Mytilini
-IGP
-Lygourio Asklipiiou
-AOP
-Manouri
-AOP
-Masticha Chiou
-AOP
-Mastichelaio Chiou
-AOP
-Meli Elatis Menalou
-AOP
-Vanilia
-Metsovone
-AOP
-Mila Zagoras Piliou
-AOP
-Mila Delicious Pilafa
-AOP
-Tripoleos
-Milo Kastorias
-IGP
-Batzos
-AOP
-Xera syka Kymis
-AOP
-Xynomyzithra Kritis
-AOP
-Olympia
-IGP
-Patata Kato Nevrokopiou IGP
-Peza Irakliou Kritis
-AOP
-Petrina Lakonias
-AOP
-Pichtogalo Chanion
-AOP
-Portokalia Maleme Cha- AOP
-nion Kritis
-Preveza
-IGP
-Rodakina Naoussas
-AOP
-Rodos
-IGP
-Samos
-IGP
-San Michali
-AOP
-Sitia Lasithiou Kritis
+Type de
+Produit
+
+Lüneburger Heidschnucke
+
 AOP
 
-Κουμ Κουάτ Κέρκυρας
-Κρανίδι Αργολίδας
-Κρητικό παξιμάδι
-Κροκεές Λακωνίας
-Κρόκος Κοζάνης
-Λαδοτύρι Μυτιλήνης
-Λακωνία
-Λέσβος; Mυτιλήνη
-Λυγουριό Ασκληπιείου
-Μανούρι
-Μαστίχα Χίου
-Μαστιχέλαιο Χίου
-Μέλι Ελάτης Μαινάλου Βανίλια
-Μετσοβόνε
-Μήλα Ζαγοράς Πηλίου
-Μήλα Ντελίσιους Πιλαφά
-Τριπόλεως
-Μήλο Καστοριάς
-Μπάτζος
-Ξερά σύκα Κύμης
-Ξυνομυζήθρα Κρήτης
-Ολυμπία
-Πατάτα Κάτω Νευροκοπίου
-Πεζά Ηρακλείου Κρήτης
-Πέτρινα Λακωνίας
-Πηχτόγαλο Χανίων
-Πορτοκάλια Μάλεμε Χανίων
-Κρήτης
-Πρέβεζα
-Ροδάκινα Νάουσας
-Ρόδος
-Σάμος
-Σαν Μιχάλη
-Σητεία Λασιθίου Κρήτης
+11
+
+Mainfranken Bier
+
+IGP
+
+21
+
+Meißner Fummel
+
+IGP
+
+24
+
+Münchener Bier
+
+IGP
+
+21
+
+Nieheimer Käse
+
+IGP
+
+13
+
+Nürnberger Bratwürste;
+Nürnberger Rostbratwürste
+
+IGP
+
+12
+
+Nürnberger Lebkuchen
+
+IGP
+
+24
+
+Oberpfälzer Karpfen
+
+IGP
+
+17
+
+Odenwälder Frühstückskäse
+
+AOP
+
+13
+
+Reuther Bier
+
+IGP
+
+21
+
+Rheinisches Apfelkraut
+
+IGP
+
+16
+
+Salate von der Insel Reichenau
+
+IGP
+
+16
+
+Salzwedeler Baumkuchen
+
+IGP
+
+24
+
+Schrobenhausener Spargel/
+Spargel aus dem Schrobenhausener
+Land/Spargel aus dem Anbaugebiet
+Schrobenhausen
+
+IGP
+
+16
+
+Schwäbische Maultaschen;
+Schwäbische Suppenmaultaschen
+
+IGP
+
+27
+
+Schwäbisch-Hällisches
+Qualitätsschweinefleisch
+
+IGP
+
+11
+
+Schwarzwälder Schinken
+
+IGP
+
+12
+
+Schwarzwaldforelle
+
+IGP
+
+17
+
+Spreewälder Gurken
+
+IGP
+
+16
+
+Spreewälder Meerrettich
+
+IGP
+
+16
+
+Tettnanger Hopfen
+
+IGP
+
+18
+
+Thüringer Leberwurst
+
+IGP
+
+12
+
+Thüringer Rostbratwurst
+
+IGP
+
+12
+
+Thüringer Rotwurst
+
+IGP
+
+12
+
+Tomaten von der Insel Reichenau
+
+IGP
+
+16
+
+Danablu
+
+IGP
+
+13
+
+Esrom
+
+IGP
+
+13
+
+Lammefjordsgulerod
+
+IGP
+
+16
+
 344
 
-15
-16
-16
-16
-16
-16
-16
-13
-16
-16
-15
-24
-15
-18
-13
-15
-15
-15
-13
-25
-32
-18
-13
-16
-16
-16
-13
-16
-13
-15
-16
-15
-15
-13
-16
-15
-16
-15
-15
-13
-15
+Transcription en caractères latins
 
 0.916.026.81
 
@@ -20661,308 +20823,482 @@ Nom
 
 Transcription en caractères latins
 
-Protection193 Type de
+Protection(1)
+
+Type de
 Produit
 
-Σταφίδα Ζακύνθου
-Σύκα Βραβρώνας Μαρκοπούλου
-Μεσογείων
+Άγιος Ματθαίος Κέρκυρας
 
-Stafida Zakynthou
-Syka Vavronas
-Markopoulou
-Messongion
-Sfela
-Tsakoniki Melitzana
-Leonidiou
-Tsikla Chiou
-Fassolia Gigantes Elefantes Prespon Florinas
-Fassolia (plake megalosperma) Prespon Florinas
-Fassolia GigantesElefantes Kastorias
-Fassolia Gigantes Elefantes Kato Nevrokopiou
-Fassolia kina
-Messosperma Kato
-Nevrokopiou
-Feta
-Finiki Lakonias
-Formaella Arachovas
-Parnassou
-Fystiki Eginas
-Fystiki Megaron
-Chania Kritis
+Agios Mattheos Kerkyras IGP
 
-AOP
+15
+
+Ακτινίδιο Πιερίας
+
+Aktinidio Pierias
+
 IGP
 
 16
-16
+
+Ακτινίδιο Σπερχειού
+
+Aktinidio Sperchiou
 
 AOP
+
+16
+
+Ανεβατό
+
+Anevato
+
 AOP
 
 13
-16
+
+Αποκορώνας Χανίων Κρήτης
+
+Apokoronas Chanion
+Kritis
 
 AOP
-IGP
 
-25
-16
+15
 
-IGP
+Αρνάκι Ελασσόνας
 
-16
-
-IGP
-
-16
-
-IGP
-
-16
-
-IGP
-
-16
+Arnaki Elassonas
 
 AOP
+
+11
+
+Αρχάνες Ηρακλείου Κρήτης
+
+Arxanes Irakliou Kritis
+
 AOP
+
+15
+
+Αυγοτάραχο Μεσολογγίου
+
+Avgotaracho
+Messolongiou
+
+AOP
+
+17
+
+Βιάννος Ηρακλείου Κρήτης
+
+Viannos Irakliou Kritis
+
+AOP
+
+15
+
+Βόρειος Μυλοπόταμος Ρεθύμνης
+Κρήτης
+
+Vorios Mylopotamos
+Rethymnis Kritis
+
+AOP
+
+15
+
+Γαλοτύρι
+
+Galotyri
+
 AOP
 
 13
-15
+
+Γραβιέρα Αγράφων
+
+Graviera Agrafon
+
+AOP
+
 13
 
-AOP
-AOP
-IGP
-AOP
-AOP
-AOP
+Γραβιέρα Κρήτης
 
-16
-16
-15
-15
-15
-15
+Graviera Kritis
 
 AOP
 
-15
-
-AOP
-
-15
-
-AOP
-AOP
-AOP
-IGP
-AOP
-
-15
-15
 13
-16
-16
 
-IGP
-IGP
+Γραβιέρα Νάξου
+
+Graviera Naxou
+
+AOP
+
+13
+
+Ελιά Καλαμάτας
+
+Elia Kalamatas
+
 AOP
 
 16
-24
+
+Εξαιρετικό παρθένο ελαιόλαδο
+"Τροιζηνία"
+
+Exeretiko partheno
+eleolado «Trizinia»
+
+AOP
+
 15
 
-Σφέλα
-Τσακώνικη μελιτζάνα Λεωνιδίου
-Τσίχλα Χίου
-Φασόλια (Γίγαντες Ελέφαντες)
-Πρεσπών Φλώρινας
-Φασόλια (πλακέ μεγαλόσπερμα)
-Πρεσπών Φλώρινας
-Φασόλια γίγαντες — ελέφαντες
-Καστοριάς
-Φασόλια γίγαντες ελέφαντες
-Κάτω Νευροκοπίου
-Φασόλια κοινά μεσόσπερμα
-Κάτω Νευροκοπίοu
-Φέτα
-Φοινίκι Λακωνίας
-Φορμαέλλα Αράχωβας
-Παρνασσού
-Φυστίκι Αίγινας
-Φυστίκι Μεγάρων
-Χανιά Κρήτης
-Aceite de La Alcarria
-Aceite de la Rioja
-Aceite de Mallorca; Aceite
-mallorquín; Oli de Mallorca; Oli
-mallorquí
-Aceite de Terra Alta; Oli de Terra
-Alta
-Aceite del Baix Ebre-Montsià;
-Oli del Baix Ebre-Montsià
-Aceite del Bajo Aragón
-Aceite Monterrubio
-Afuega’l Pitu
-Ajo Morado de las Pedroñeras
-Alcachofa de Benicarló;
-Carxofa de Benicarló
-Alcachofa de Tudela
-Alfajor de Medina Sidonia
-Antequera
+Εξαιρετικό παρθένο ελαιόλαδο
+Θραψανό
+
+Exeretiko partheno
+eleolado Thrapsano
+
+AOP
+
+15
+
+Εξαιρετικό Παρθένο Ελαιόλαδο
+Σέλινο Κρήτης
+
+Exeretiko Partheno
+Eleolado Selino Kritis
+
+AOP
+
+15
+
+Ζάκυνθος
+
+Zakynthos
+
+IGP
+
+15
+
+Θάσος
+
+Thassos
+
+IGP
+
+15
+
+Θρούμπα Αμπαδιάς Ρεθύμνης
+Κρήτης
+
+Throumpa Ampadias
+Rethymnis Kritis
+
+AOP
+
+16
+
+Θρούμπα Θάσου
+
+Throumpa Thassou
+
+AOP
+
+16
+
+Θρούμπα Χίου
+
+Throumpa Chiou
+
+AOP
+
+16
+
+Καλαθάκι Λήμνου
+
+Kalathaki Limnou
+
+AOP
+
+13
+
+Καλαμάτα
+
+Kalamata
+
+AOP
+
+15
+
+Κασέρι
+
+Kasseri
+
+AOP
+
+13
+
+Κατίκι Δομοκού
+
+Katiki Domokou
+
+AOP
+
+13
 
 345
 
 0.916.026.81
 
-Nom
-
-Arroz de Valencia; Arròs de
-València
-Arroz del Delta del Ebro; Arròs
-del Delta de l’Ebre
-Avellana de Reus
-Azafrán de la Mancha
-Baena
-Berenjena de Almagro
-Botillo del Bierzo
-Caballa de Andalucia
-Cabrales
-Calasparra
-Calçot de Valls
-Carne de Ávila
-Carne de Cantabria
-Carne de la Sierra de Guadarrama
-Carne de Morucha de Salamanca
-Carne de Vacuno del País Vasco;
-Euskal Okela
-Cebreiro
-Cecina de León
-Cereza del Jerte
-Cerezas de la Montaña de
-Alicante
-Chufa de Valencia
-Cítricos Valencianos; Cítrics
-Valencians
-Clementinas de las Tierras del
-Ebro; Clementines de les Terres
-de l’Ebre
-Coliflor de Calahorra
-Cordero de Navarra; Nafarroako
-Arkumea
-Cordero Manchego
-Dehesa de Extremadura
-Ensaimada de Mallorca;
-Ensaimada mallorquina
-Espárrago de Huétor-Tájar
-Espárrago de Navarra
-Faba Asturiana
-Gamoneu; Gamonedo
-Garbanzo de Fuentesaúco
-Gata-Hurdes
-Guijuelo
-Idiazábal
-346
-
 Production agricole
+
+Nom
 
 Transcription en caractères latins
 
-Protection193 Type de
+Protection(1)
+
+Type de
 Produit
 
+Κατσικάκι Ελασσόνας
+
+Katsikaki Elassonas
+
+AOP
+
+11
+
+Κελυφωτό φυστίκι Φθιώτιδας
+
+Kelifoto fystiki Fthiotidas AOP
+
+16
+
+Κεράσια τραγανά Ροδοχωρίου
+
+Kerassia Tragana
+Rodochoriou
+
 AOP
 
 16
 
+Κεφαλογραβιέρα
+
+Kefalograviera
+
 AOP
 
-16
+13
 
-AOP
-AOP
-AOP
-IGP
-IGP
-IGP
-AOP
-AOP
-IGP
-IGP
-IGP
-IGP
-IGP
+Κεφαλονιά
+
+Kefalonia
+
 IGP
 
-16
-18
 15
+
+Κολυμβάρι Χανίων Κρήτης
+
+Kolymvari Chanion Kritis AOP
+
+15
+
+Κονσερβολιά Αμφίσσης
+
+Konservolia Amfissis
+
+AOP
+
 16
-12
-17
+
+Κονσερβολιά Αρτας
+
+Konservolia Artas
+
+IGP
+
+16
+
+Κονσερβολιά Αταλάντης
+
+Konservolia Atalantis
+
+AOP
+
+16
+
+Κονσερβολιά Πηλίου Βόλου
+
+Konservolia Piliou Volou AOP
+
+16
+
+Κονσερβολιά Ροβίων
+
+Konservolia Rovion
+
+AOP
+
+16
+
+Κονσερβολιά Στυλίδας
+
+Konservolia Stylidas
+
+AOP
+
+16
+
+Κοπανιστή
+
+Kopanisti
+
+AOP
+
 13
-16
-16
-11
-11
-11
-11
-11
+
+Κορινθιακή Σταφίδα Βοστίτσα
+
+Korinthiaki Stafida
+Vostitsa
 
 AOP
+
+16
+
+Κουμ Κουάτ Κέρκυρας
+
+Koum kouat Kerkyras
+
 IGP
+
+16
+
+Κρανίδι Αργολίδας
+
+Kranidi Argolidas
+
 AOP
-IGP
 
-13
-12
-16
-16
+15
 
-AOP
-IGP
+Κρητικό παξιμάδι
 
-18
-16
+Kritiko paximadi
 
 IGP
 
-16
-
-IGP
-IGP
-
-16
-11
-
-IGP
-AOP
-IGP
-
-11
-12
 24
 
-IGP
-IGP
-IGP
+Κροκεές Λακωνίας
+
+Krokees Lakonias
+
 AOP
+
+15
+
+Κρόκος Κοζάνης
+
+Krokos Kozanis
+
+AOP
+
+18
+
+Λαδοτύρι Μυτιλήνης
+
+Ladotyri Mytilinis
+
+AOP
+
+13
+
+Λακωνία
+
+Lakonia
+
 IGP
+
+15
+
+Λέσβος; Μυτιλήνη
+
+Lesvos; Mytilini
+
+IGP
+
+15
+
+Λυγουριό Ασκληπιείου
+
+Lygourio Asklipiiou
+
 AOP
+
+15
+
+Μανούρι
+
+Manouri
+
 AOP
+
+13
+
+Μαστίχα Χίου
+
+Masticha Chiou
+
+AOP
+
+25
+
+Μαστιχέλαιο Χίου
+
+Mastichelaio Chiou
+
+AOP
+
+32
+
+Μέλι Ελάτης Μαινάλου Βανίλια
+
+Meli Elatis Menalou
+Vanilia
+
+AOP
+
+18
+
+Μετσοβόνε
+
+Metsovone
+
+AOP
+
+13
+
+Μήλα Ζαγοράς Πηλίου
+
+Mila Zagoras Piliou
+
 AOP
 
 16
-16
-16
-13
-16
-15
-12
-13
+
+346
 
 0.916.026.81
 
@@ -20970,297 +21306,426 @@ Echanges de produits agricoles. Ac. avec la CE
 
 Nom
 
-Jamón de Huelva
-Jamón de Teruel
-Jamón de Trevélez
-Jijona
-Judías de El Barco de Ávila
-Kaki Ribera del Xúquer
-Lacón Gallego
-Lechazo de Castilla y León
-Lenteja de La Armuña
-Lenteja Pardina de Tierra de
-Campos
-Les Garrigues
-Mahón-Menorca
-Mantecadas de Astorga
-Mantequilla de l’Alt Urgell y la
-Cerdanya; Mantega de l’Alt
-Urgell i la Cerdanya
-Mantequilla de Soria
-Manzana de Girona; Poma de
-Girona
-Manzana Reineta del Bierzo
-Mazapán de Toledo
-Mejillón de Galicia; Mexillón
-de Galicia
-Melocotón de Calanda
-Melva de Andalucia
-Miel de Galicia; Mel de Galicia
-Miel de Granada
-Miel de La Alcarria
-Montes de Granada
-Montes de Toledo
-Nísperos Callosa d’En Sarriá
-Pan de Cea
-Pan de Cruz de Ciudad Real
-Pataca de Galicia; Patata de
-Galicia
-Patatas de Prades; Patates de
-Prades
-Pera de Jumilla
-Peras de Rincón de Soto
-Picón Bejes-Tresviso
-Pimentón de la Vera
-Pimentón de Murcia
-Pimiento Asado del Bierzo
-Pimiento Riojano
-
 Transcription en caractères latins
 
-Protection193 Type de
+Protection(1)
+
+Type de
 Produit
 
-AOP
-AOP
-IGP
-IGP
-IGP
-AOP
-IGP
-IGP
-IGP
-IGP
+Μήλα Ντελίσιους Πιλαφά
+Τριπόλεως
 
-12
-12
-12
-24
-16
-16
-11
-11
-16
-16
+Mila Delicious Pilafa
+Tripoleos
 
 AOP
-AOP
+
+16
+
+Μήλο Καστοριάς
+
+Milo Kastorias
+
 IGP
+
+16
+
+Μπάτζος
+
+Batzos
+
 AOP
 
-15
 13
-24
-15
 
-AOP
-IGP
+Ξερά σύκα Κύμης
 
-15
-16
+Xera syka Kymis
 
-AOP
-IGP
 AOP
 
 16
-24
-17
+
+Ξύγαλο Σητείας/Ξίγαλο Σητείας
+
+Xygalo Siteias/Xigalo
+Siteias
 
 AOP
-IGP
-IGP
-AOP
-AOP
-AOP
-AOP
-AOP
-IGP
-IGP
-IGP
 
-16
-17
-14
-14
-14
-15
-15
-16
-24
-24
-16
-
-IGP
-
-16
-
-AOP
-AOP
-AOP
-AOP
-AOP
-IGP
-IGP
-
-16
-16
 13
-18
-18
+
+Ξυνομυζήθρα Κρήτης
+
+Xynomyzithra Kritis
+
+AOP
+
+13
+
+Ολυμπία
+
+Olympia
+
+IGP
+
+15
+
+Πατάτα Κάτω Νευροκοπίου
+
+Patata Kato Nevrokopiou IGP
+
 16
+
+Πατάτα Νάξου
+
+Patata Naxou
+
+IGP
+
 16
+
+Πεζά Ηρακλείου Κρήτης
+
+Peza Irakliou Kritis
+
+AOP
+
+15
+
+Πέτρινα Λακωνίας
+
+Petrina Lakonias
+
+AOP
+
+15
+
+Πηχτόγαλο Χανίων
+
+Pichtogalo Chanion
+
+AOP
+
+13
+
+Πορτοκάλια Μάλεμε Χανίων
+Κρήτης
+
+Portokalia Maleme
+Chanion Kritis
+
+AOP
+
+16
+
+Πρέβεζα
+
+Preveza
+
+IGP
+
+15
+
+Ροδάκινα Νάουσας
+
+Rodakina Naoussas
+
+AOP
+
+16
+
+Ρόδος
+
+Rodos
+
+IGP
+
+15
+
+Σάμος
+
+Samos
+
+IGP
+
+15
+
+Σαν Μιχάλη
+
+San Michali
+
+AOP
+
+13
+
+Σητεία Λασιθίου Κρήτης
+
+Sitia Lasithiou Kritis
+
+AOP
+
+15
+
+Σταφίδα Ζακύνθου
+
+Stafida Zakynthou
+
+AOP
+
+16
+
+Σταφίδα Ηλείας
+
+Stafida Ilias
+
+IGP
+
+16
+
+Σύκα Βραβρώνας Μαρκοπούλου
+Μεσογείων
+
+Syka Vavronas
+Markopoulou
+Messongion
+
+IGP
+
+16
+
+Σφέλα
+
+Sfela
+
+AOP
+
+13
+
+Τσακώνικη μελιτζάνα Λεωνιδίου
+
+Tsakoniki Melitzana
+Leonidiou
+
+AOP
+
+16
+
+Τσίχλα Χίου
+
+Tsikla Chiou
+
+AOP
+
+25
+
+Φάβα Σαντορίνης
+
+Fava Santorinis
+
+AOP
+
+16
+
+Φασόλια (Γίγαντες Ελέφαντες)
+Πρεσπών Φλώρινας
+
+Fassolia Gigantes Elefan- IGP
+tes Prespon Florinas
+
+16
+
 347
 
 0.916.026.81
 
-Nom
-
-Pimientos del Piquillo de Lodosa
-Pollo y Capón del Prat
-Poniente de Granada
-Priego de Córdoba
-Queso de La Serena
-Queso de l’Alt Urgell y la
-Cerdanya
-Queso de Murcia
-Queso de Murcia al vino
-Queso de Valdeón
-Queso Ibores
-Queso Majorero
-Queso Manchego
-Queso Nata de Cantabria
-Queso Palmero; Queso de la
-Palma
-Queso Tetilla
-Queso Zamorano
-Quesucos de Liébana
-Roncal
-Salchichón de Vic; Llonganissa
-de Vic
-San Simón da Costa
-Sidra de Asturias; Sidra d’Asturies
-Sierra de Cadiz
-Sierra de Cazorla
-Sierra de Segura
-Sierra Mágina
-Siurana
-Sobrasada de Mallorca
-Ternasco de Aragón
-Ternera Asturiana
-Ternera de Extremadura
-Ternera de Navarra; Nafarroako
-Aratxea
-Ternera Gallega
-Torta del Casar
-Turrón de Agramunt; Torró
-d’Agramunt
-Turrón de Alicante
-Uva de mesa embolsada
-«Vinalopó»
-Kainuun rönttönen
-Lapin Poron liha
-Lapin Puikula
-348
-
 Production agricole
+
+Nom
 
 Transcription en caractères latins
 
-Protection193 Type de
+Protection(1)
+
+Type de
 Produit
 
-AOP
+Φασόλια (πλακέ μεγαλόσπερμα)
+Πρεσπών Φλώρινας
+
+Fassolia (plake megalo- IGP
+sperma) Prespon Florinas
+
+16
+
+Φασόλια γίγαντες – ελέφαντες
+Καστοριάς
+
+Fassolia Gigantes Elefan- IGP
+tes Kastorias
+
+16
+
+Φασόλια γίγαντες ελέφαντες Κάτω Fassolia Gigantes Elefan- IGP
+Νευροκοπίου
+tes Kato Nevrokopiou
+
+16
+
+Φασόλια κοινά μεσόσπερμα
+Κάτω Νευροκοπίου
+
+Fassolia kina
+Messosperma Kato
+Nevrokopiou
+
 IGP
+
+16
+
+Φέτα
+
+Feta
+
 AOP
-AOP
-AOP
+
+13
+
+Φιρίκι Πηλίου
+
+Firiki Piliou
+
 AOP
 
 16
-11
+
+Φοινίκι Λακωνίας
+
+Finiki Lakonias
+
+AOP
+
 15
-15
-13
-13
 
-AOP
-AOP
-IGP
-AOP
-AOP
-AOP
-AOP
+Φορμαέλλα Αράχωβας
+Παρνασσού
+
+Formaella Arachovas
+Parnassou
+
 AOP
 
 13
-13
-13
-13
-13
-13
-13
-13
+
+Φυστίκι Αίγινας
+
+Fystiki Eginas
 
 AOP
-AOP
-AOP
-AOP
-IGP
 
-13
-13
-13
-13
-12
-
-AOP
-AOP
-AOP
-AOP
-AOP
-AOP
-AOP
-IGP
-IGP
-IGP
-IGP
-IGP
-
-13
-18
-15
-15
-15
-15
-15
-12
-11
-11
-11
-11
-
-IGP
-AOP
-IGP
-
-11
-13
-24
-
-IGP
-AOP
-
-24
 16
 
-IGP
-AOP
+Φυστίκι Μεγάρων
+
+Fystiki Megaron
+
 AOP
 
-24
-11
 16
+
+Χανιά Κρήτης
+
+Chania Kritis
+
+IGP
+
+15
+
+Aceite Campo de Calatrava
+
+AOP
+
+15
+
+Aceite Campo de Montiel
+
+AOP
+
+15
+
+Aceite de La Alcarria
+
+AOP
+
+15
+
+Aceite de la Rioja
+
+AOP
+
+15
+
+Aceite de Mallorca;
+Aceite mallorquín;
+Oli de Mallorca; Oli mallorquí
+
+AOP
+
+15
+
+Aceite de Terra Alta;
+Oli de Terra Alta
+
+AOP
+
+15
+
+Aceite del Baix Ebre-Montsià;
+Oli del Baix Ebre-Montsià
+
+AOP
+
+15
+
+Aceite del Bajo Aragón
+
+AOP
+
+15
+
+Aceite Monterrubio
+
+AOP
+
+15
+
+Afuega’l Pitu
+
+AOP
+
+13
+
+Ajo Morado de las Pedroñeras
+
+IGP
+
+16
+
+Alcachofa de Benicarló;
+Carxofa de Benicarló
+
+AOP
+
+16
+
+Alcachofa de Tudela
+
+IGP
+
+16
+
+348
 
 0.916.026.81
 
@@ -21268,295 +21733,386 @@ Echanges de produits agricoles. Ac. avec la CE
 
 Nom
 
-Abondance
-Agneau de l’Aveyron
-Agneau de Lozère
-Agneau de Pauillac
-Agneau de Sisteron
-Agneau du Bourbonnais
-Agneau du Limousin
-Agneau du Poitou-Charentes
-Agneau du Quercy
-Ail blanc de Lomagne
-Ail de la Drôme
-Ail rose de Lautrec
-Anchois de Collioure
-Asperge des sables des Landes
-Banon
-Barèges-Gavarnie
-Beaufort
-Bergamote(s) de Nancy
-Beurre Charentes-Poitou;
-Beurre des Charentes; Beurre
-des Deux-Sèvres
-Beurre d’Isigny
-Bleu d’Auvergne
-Bleu de Gex Haut-Jura; Bleu de
-Septmoncel
-Bleu des Causses
-Bleu du Vercors-Sassenage
-Bœuf charolais du Bourbonnais
-Bœuf de Bazas
-Bœuf de Chalosse
-Bœuf du Maine
-Boudin blanc de Rethel
-Brie de Meaux
-Brie de Melun
-Brioche vendéenne
-Brocciu Corse; Brocciu
-Camembert de Normandie
-Canard à foie gras du Sud-Ouest
-(Chalosse, Gascogne, Gers,
-Landes, Périgord, Quercy)
-Cantal; Fourme de Cantal;
-Cantalet
-Chabichou du Poitou
-Chaource
-Chasselas de Moissac
-
 Transcription en caractères latins
 
-Protection193 Type de
+Protection(1)
+
+Type de
 Produit
 
+Alfajor de Medina Sidonia
+
+IGP
+
+24
+
+Alubia de La Bãneza-León
+
+IGP
+
+16
+
+Antequera
+
 AOP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
+
+15
+
+Arroz de Valencia;
+Arròs de València
+
 AOP
+
+16
+
+Arroz del Delta del Ebro;
+Arròs del Delta de l’Ebre
+
 AOP
-AOP
-IGP
+
+16
+
+Arzùa-Ulloa
+
 AOP
 
 13
-11
-11
-11
-11
-11
-11
-11
-11
+
+Avellana de Reus
+
+AOP
+
 16
+
+Azafrán de la Mancha
+
+AOP
+
+18
+
+Baena
+
+AOP
+
+15
+
+Berenjena de Almagro
+
+IGP
+
 16
-16
+
+Botillo del Bierzo
+
+IGP
+
+12
+
+Caballa de Andalucia
+
+IGP
+
 17
+
+Cabrales
+
+AOP
+
+13
+
+Calasparra
+
+AOP
+
 16
-13
-11
-13
-24
-15
 
-AOP
-AOP
-AOP
+Calçot de Valls
 
-15
-13
-13
-
-AOP
-AOP
-IGP
-IGP
-IGP
-IGP
-IGP
-AOP
-AOP
-IGP
-AOP
-AOP
 IGP
 
-13
-13
-11
-11
-11
-11
-12
-13
-13
-24
-13
-13
-12
-
-AOP
-
-13
-
-AOP
-AOP
-AOP
-
-13
-13
 16
+
+Carne de Ávila
+
+IGP
+
+11
+
+Carne de Cantabria
+
+IGP
+
+11
+
+Carne de la Sierra de Guadarrama
+
+IGP
+
+11
+
+Carne de Morucha de Salamanca
+
+IGP
+
+11
+
+Carne de Vacuno del País Vasco;
+Euskal Okela
+
+IGP
+
+11
+
+Castaña de Galicia
+
+IGP
+
+16
+
+Cebreiro
+
+AOP
+
+13
+
+Cecina de León
+
+IGP
+
+12
+
+Cereza del Jerte
+
+AOP
+
+16
+
+Cerezas de la Montaña de Alicante
+
+IGP
+
+16
+
+Chirimoya de la Costa tropical
+de Granada-Malaga
+
+AOP
+
+16
+
+Chorizo de Cantimpalos
+
+IGP
+
+12
+
+Chorizo Riojano
+
+IGP
+
+12
+
+Chosco de Tineo
+
+IGP
+
+12
+
 349
 
 0.916.026.81
 
 Nom
 
-Chevrotin
-Cidre de Bretagne; Cidre Breton
-Cidre de Normandie; Cidre
-Normand
-Clémentine de Corse
-Coco de Paimpol
-Comté
-Coquille Saint-Jacques des Côtes
-d’Armor
-Cornouaille
-Crème d’Isigny
-Crème fraîche fluide d’Alsace
-Crottin de Chavignol; Chavignol
-Dinde de Bresse
-Domfront
-Époisses
-Foin de Crau
-Fourme d’Ambert; Fourme de
-Montbrison
-Fraise du Périgord
-Haricot tarbais
-Huile d’olive d’Aix-en-Provence
-Huile d’olive de Corse; Huile
-d’olive de Corse-Oliu di Corsica
-Huile d’olive de Haute-Provence
-Huile d’olive de la Vallée des
-Baux-de-Provence
-Huile d’olive de Nice
-Huile d’olive de Nîmes
-Huile d’olive de Nyons
-Huile essentielle de lavande de
-Haute-Provence
-Huîtres Marennes Oléron
-Jambon de Bayonne
-Jambon sec et noix de jambon sec
-des Ardennes
-Kiwi de l’Adour
-Laguiole
-Langres
-Lentille vert du Puy
-Lentilles vertes du Berry
-Lingot du Nord
-Livarot
-Mâche nantaise
-Maroilles; Marolles
-350
-
 Production agricole
 
-Transcription en caractères latins
+Protection(1)
 
-Protection193 Type de
+Type de
 Produit
 
-AOP
-IGP
-IGP
+Chufa de Valencia
 
-13
-18
+AOP
+
 18
 
-IGP
-AOP
-AOP
+Cítricos Valencianos;
+Cítrics Valencians
+
 IGP
 
 16
-16
-13
-17
 
-AOP
-AOP
+Clementinas de las Tierras
+del Ebro; Clementines
+de les Terres de l’Ebre
+
 IGP
-AOP
-AOP
-AOP
-AOP
-AOP
-AOP
 
-18
-14
-14
-13
+16
+
+Coliflor de Calahorra
+
+IGP
+
+16
+
+Cordero de Extremadura
+
+IGP
+
 11
-18
-13
-31
-13
+
+Cordero de Navarra;
+Nafarroako Arkumea
 
 IGP
-IGP
-AOP
-AOP
 
-16
-16
-15
-15
+11
 
-AOP
-AOP
-
-15
-15
-
-AOP
-AOP
-AOP
-AOP
-
-15
-15
-15
-15
+Cordero Manchego
 
 IGP
-IGP
-IGP
 
-18
-12
+11
+
+Dehesa de Extremadura
+
+AOP
+
 12
 
+Ensaimada de Mallorca;
+Ensaimada mallorquina
+
 IGP
-AOP
-AOP
-AOP
+
+24
+
+Espárrago de Huétor-Tájar
+
 IGP
+
+16
+
+Espárrago de Navarra
+
 IGP
+
+16
+
+Estepa
+
 AOP
+
+15
+
+Faba Asturiana
+
 IGP
+
+16
+
+Faba de Lourenzá
+
+IGP
+
+16
+
+Gamoneu; Gamonedo
+
+AOP
+
+13
+
+Garbanzo de Fuentesaúco
+
+IGP
+
+16
+
+Gata-Hurdes
+
+AOP
+
+15
+
+Grelos de Galicia
+
+IGP
+
+16
+
+Guijuelo
+
+AOP
+
+12
+
+Idiazábal
+
+AOP
+
+13
+
+Jamón de Huelva
+
+AOP
+
+12
+
+Jamón de Teruel
+
+AOP
+
+12
+
+Jamón de Trevélez
+
+IGP
+
+12
+
+Jijona
+
+IGP
+
+24
+
+Judías de El Barco de Ávila
+
+IGP
+
+16
+
+Kaki Ribera del Xúquer
+
 AOP
 
 16
-13
-13
+
+Lacón Gallego
+
+IGP
+
+11
+
+Lechazo de Castilla y León
+
+IGP
+
+11
+
+Lenteja de La Armuña
+
+IGP
+
 16
-16
-16
-13
-16
-13
+
+350
+
+Transcription en caractères latins
 
 0.916.026.81
 
@@ -21564,295 +22120,390 @@ Echanges de produits agricoles. Ac. avec la CE
 
 Nom
 
-Melon du Haut-Poitou
-Melon du Quercy
-Miel d’Alsace
-Miel de Corse; Mele di Corsica
-Miel de Provence
-Miel de sapin des Vosges
-Mirabelles de Lorraine
-Mont d’or; Vacherin du HautDoubs
-Morbier
-Munster; Munster-Géromé
-Muscat du Ventoux
-Neufchâtel
-Noix de Grenoble
-Noix du Périgord
-Œufs de Loué
-Oignon doux des Cévennes
-Olive de Nice
-Olives cassées de la Vallée des
-Baux-de-Provence
-Olives noires de la Vallée des
-Baux de Provence
-Olives noires de Nyons
-Ossau-Iraty
-Pâtes d’Alsace
-Pays d’Auge; Pays d’AugeCambremer
-Pélardon
-Petit Épeautre de Haute Provence
-Picodon de l’Ardèche; Picodon
-de la Drôme
-Piment d’Espelette; Piment
-d’Espelette – Ezpeletako Biperra
-Poireaux de Créances
-Pomme de terre de l’Île de Ré
-Pomme du Limousin
-Pommes de terre de Merville
-Pommes et poires de Savoie
-Pont-l’Évêque
-Porc de la Sarthe
-Porc de Normandie
-Porc de Vendée
-Porc du Limousin
-Pouligny-Saint-Pierre
-
 Transcription en caractères latins
 
-Protection193 Type de
+Protection(1)
+
+Type de
 Produit
 
+Lenteja Pardina de Tierra
+de Campos
+
 IGP
-IGP
-IGP
+
+16
+
+Les Garrigues
+
 AOP
-IGP
+
+15
+
+Los Pedroches
+
 AOP
+
+12
+
+Mahón-Menorca
+
+AOP
+
+13
+
+Mantecadas de Astorga
+
 IGP
+
+24
+
+Mantecados de Estepa
+
+IGP
+
+24
+
+Mantequilla de l’Alt Urgell
+y la Cerdanya; Mantega
+de l’Alt Urgell i la Cerdanya
+
+AOP
+
+15
+
+Mantequilla de Soria
+
+AOP
+
+15
+
+Manzana de Girona;
+Poma de Girona
+
+IGP
+
+16
+
+Manzana Reineta del Bierzo
+
 AOP
 
 16
+
+Mazapán de Toledo
+
+IGP
+
+24
+
+Mejillón de Galicia;
+Mexillón de Galicia
+
+AOP
+
+17
+
+Melocotón de Calanda
+
+AOP
+
 16
+
+Melón de la Mancha
+
+IGP
+
+16
+
+Melva de Andalucia
+
+IGP
+
+17
+
+Miel de Galicia; Mel de Galicia
+
+IGP
+
 14
+
+Miel de Granada
+
+AOP
+
 14
+
+Miel de La Alcarria
+
+AOP
+
 14
-14
-16
-13
 
-AOP
-AOP
-AOP
-AOP
-AOP
-AOP
-IGP
-AOP
-AOP
-AOP
-
-13
-13
-16
-13
-16
-16
-14
-16
-16
-16
+Mongeta del Ganxet
 
 AOP
 
 16
 
+Montes de Granada
+
 AOP
+
+15
+
+Montes de Toledo
+
 AOP
-IGP
+
+15
+
+Montoro-Adamuz
+
+AOP
+
+15
+
+Nísperos Callosa d’En Sarriá
+
 AOP
 
 16
-13
-27
-18
 
-AOP
-IGP
-AOP
-
-13
-16
-13
-
-AOP
-
-18
+Pan de Cea
 
 IGP
-AOP
-AOP
+
+24
+
+Pan de Cruz de Ciudad Real
+
 IGP
+
+24
+
+Pataca de Galicia; Patata de Galicia
+
 IGP
-AOP
+
+16
+
+Patatas de Prades; Patates de Prades
+
 IGP
+
+16
+
+Pemento da Arnoia
+
 IGP
-IGP
-IGP
+
+16
+
+Pemento de Herbón
+
 AOP
 
 16
-16
-16
-16
-16
-13
-11
-11
-11
-11
-13
-
 351
 
 0.916.026.81
 
 Nom
 
-Pruneaux d’Agen; Pruneaux
-d’Agen mi-cuits
-Reblochon; Reblochon de Savoie
-Riz de Camargue
-Rocamadour
-Roquefort
-Sainte-Maure de Touraine
-Saint-Nectaire
-Salers
-Selles-sur-Cher
-Taureau de Camargue
-Tome des Bauges
-Tomme de Savoie
-Tomme des Pyrénées
-Valençay
-Veau de l’Aveyron et du Ségala
-Veau du Limousin
-Volailles d’Alsace
-Volailles d’Ancenis
-Volailles d’Auvergne
-Volailles de Bourgogne
-Volailles de Bresse
-Volailles de Bretagne
-Volailles de Challans
-Volailles de Cholet
-Volailles de Gascogne
-Volailles de Houdan
-Volailles de Janzé
-Volailles de la Champagne
-Volailles de la Drôme
-Volailles de l’Ain
-Volailles de Licques
-Volailles de l’Orléanais
-Volailles de Loué
-Volailles de Normandie
-Volailles de Vendée
-Volailles des Landes
-Volailles du Béarn
-Volailles du Berry
-Volailles du Charolais
-Volailles du Forez
-Volailles du Gatinais
-Volailles du Gers
-Volailles du Languedoc
-Volailles du Lauragais
-352
-
 Production agricole
 
-Transcription en caractères latins
+Protection(1)
 
-Protection193 Type de
+Type de
 Produit
 
+Pemento de Oímbra
+
 IGP
 
 16
 
+Pemento do Couto
+
+IGP
+
+16
+
+Pera de Jumilla
+
 AOP
-IGP
+
+16
+
+Pera de Lleida
+
 AOP
+
+16
+
+Peras de Rincón de Soto
+
 AOP
+
+16
+
+Picón Bejes-Tresviso
+
 AOP
+
+13
+
+Pimentón de la Vera
+
 AOP
+
+18
+
+Pimentón de Murcia
+
 AOP
+
+18
+
+Pimiento Asado del Bierzo
+
+IGP
+
+16
+
+Pimiento de Gernika or
+Gernikako Piperra
+
+IGP
+
+16
+
+Pimiento Riojano
+
+IGP
+
+16
+
+Pimientos del Piquillo de Lodosa
+
 AOP
+
+16
+
+Pollo y Capón del Prat
+
+IGP
+
+11
+
+Poniente de Granada
+
 AOP
+
+15
+
+Priego de Córdoba
+
 AOP
-IGP
-IGP
+
+15
+
+Queso Casin
+
 AOP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
+
+13
+
+Queso de Flor de Guía/Queso de
+Media Flor de Guía/Queso de Guía
+
 AOP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
+
+13
+
+Queso de La Serena
+
+AOP
+
+13
+
+Queso de l’Alt Urgell
+y la Cerdanya
+
+AOP
+
+13
+
+Queso de Murcia
+
+AOP
+
+13
+
+Queso de Murcia al vino
+
+AOP
+
+13
+
+Queso de Valdeón
+
 IGP
 
 13
-16
+
+Queso Ibores
+
+AOP
+
 13
+
+Queso Majorero
+
+AOP
+
 13
+
+Queso Manchego
+
+AOP
+
 13
+
+Queso Nata de Cantabria
+
+AOP
+
 13
+
+Queso Palmero; Queso de la Palma
+
+AOP
+
 13
+
+Queso Tetilla
+
+AOP
+
 13
-11
+
+Queso Zamorano
+
+AOP
+
 13
+
+Quesucos de Liébana
+
+AOP
+
 13
-13
-13
-11
-11
-11
-11
-11
-11
-11
-11
-11
-11
-11
-11
-11
-11
-11
-11
-11
-11
-11
-11
-11
-11
-11
-11
-11
-11
-11
-11
-11
-11
+
+352
+
+Transcription en caractères latins
 
 0.916.026.81
 
@@ -21860,299 +22511,392 @@ Echanges de produits agricoles. Ac. avec la CE
 
 Nom
 
-Volailles du Maine
-Volailles du plateau de Langres
-Volailles du Val de Sèvres
-Volailles du Velay
-Budapesti szalámi/Budapesti
-téliszalámi
-Szegedi szalámi; Szegedi
-téliszalámi
-Clare Island Salmon
-Connemara Hill lamb; Uain
-Sléibhe Chonamara
-Imokilly Regato
-Timoleague Brown Pudding
-Abbacchio Romano
-Acciughe Sotto Sale del Mar
-Ligure
-Aceto balsamico di Modena
-Aceto balsamico tradizionale
-di Modena
-Aceto balsamico tradizionale
-di Reggio Emilia
-Agnello di Sardegna
-Alto Crotonese
-Aprutino Pescarese
-Arancia del Gargano
-Arancia Rossa di Sicilia
-Asiago
-Asparago Bianco di Bassano
-Asparago bianco di Cimadolmo
-Asparago verde di Altedo
-Basilico Genovese
-Bergamotto di Reggio Calabria –
-Olio essenziale
-Bitto
-Bra
-Bresaola della Valtellina
-Brisighella
-Bruzio
-Caciocavallo Silano
-Canestrato Pugliese
-Canino
-Capocollo di Calabria
-Cappero di Pantelleria
-Carciofo di Paestum
-Carciofo Romanesco del Lazio
-
 Transcription en caractères latins
 
-Protection193 Type de
+Protection(1)
+
+Type de
 Produit
 
-IGP
-IGP
-IGP
-IGP
-IGP
-
-11
-11
-11
-11
-12
+Roncal
 
 AOP
-
-12
-
-IGP
-IGP
-
-17
-11
-
-AOP
-IGP
-IGP
-IGP
 
 13
-12
-11
-17
+
+Salchichón de Vic;
+Llonganissa de Vic
 
 IGP
+
+12
+
+San Simón da Costa
+
 AOP
 
-18
-18
+13
+
+Sidra de Asturias; Sidra d’Asturies
 
 AOP
 
 18
 
-IGP
+Sierra de Cadiz
+
 AOP
+
+15
+
+Sierra de Cazorla
+
 AOP
-IGP
-IGP
+
+15
+
+Sierra de Segura
+
 AOP
+
+15
+
+Sierra Mágina
+
 AOP
-IGP
-IGP
+
+15
+
+Siurana
+
 AOP
+
+15
+
+Sobao Pasiego
+
+IGP
+
+24
+
+Sobrasada de Mallorca
+
+IGP
+
+12
+
+Tarta de Santiago
+
+IGP
+
+24
+
+Ternasco de Aragón
+
+IGP
+
+11
+
+Ternera Asturiana
+
+IGP
+
+11
+
+Ternera de Extremadura
+
+IGP
+
+11
+
+Ternera de Navarra;
+Nafarroako Aratxea
+
+IGP
+
+11
+
+Ternera Gallega
+
+IGP
+
+11
+
+Torta del Casar
+
+AOP
+
+13
+
+Turrón de Agramunt; Torró
+d’Agramunt
+
+IGP
+
+24
+
+Turrón de Alicante
+
+IGP
+
+24
+
+Uva de mesa embolsada
+«Vinalopó»
+
+AOP
+
+16
+
+Vinagre de Jerez
+
+AOP
+
+18
+
+Vinagre del Condado de Huelva
+
+AOP
+
+18
+
+Kainuun rönttönen
+
+IGP
+
+24
+
+Lapin Poron kuivaliha
+
+AOP
+
+12
+
+Lapin Poron kylmäsavuliha
+
+AOP
+
+12
+
+Lapin Poron liha
+
 AOP
 
 11
-15
-15
-16
-16
-13
-16
-16
-16
-16
-32
+
+Lapin Puikula
 
 AOP
+
+16
+
+Abondance
+
 AOP
-IGP
-AOP
-AOP
-AOP
-AOP
-AOP
-AOP
-IGP
-IGP
-IGP
 
 13
-13
-12
-15
-15
-13
-13
-15
-12
-16
-16
-16
+
 353
 
 0.916.026.81
 
 Nom
 
-Carota dell’Altopiano del Fucino
-Cartoceto
-Casatella Trevigiana
-Casciotta d’Urbino
-Castagna Cuneo
-Castagna del Monte Amiata
-Castagna di Montella
-Castagna di Vallerano
-Castelmagno
-Chianti Classico
-Ciauscolo
-Cilento
-Ciliegia di Marostica
-Cipolla Rossa di Tropea Calabria
-Cipollotto Nocerino
-Clementine del Golfo di Taranto
-Clementine di Calabria
-Collina di Brindisi
-Colline di Romagna
-Colline Salernitane
-Colline Teatine
-Coppa Piacentina
-Coppia Ferrarese
-Cotechino Modena
-Culatello di Zibello
-Dauno
-Fagiolo di Lamon della Vallata
-Bellunese
-Fagiolo di Sarconi
-Fagiolo di Sorana
-Farina di Neccio della
-Garfagnana
-Farro della Garfagnana
-Fico Bianco del Cilento
-Ficodindia dell’Etna
-Fiore Sardo
-Fontina
-Formai de Mut dell’Alta Valle
-Brembana
-Fungo di Borgotaro
-Garda
-Gorgonzola
-Grana Padano
-Kiwi Latina
-La Bella della Daunia
-354
-
 Production agricole
+
+Protection(1)
+
+Type de
+Produit
+
+Agneau de l’Aveyron
+
+IGP
+
+11
+
+Agneau de Lozère
+
+IGP
+
+11
+
+Agneau de Pauillac
+
+IGP
+
+11
+
+Agneau du Périgord
+
+IGP
+
+11
+
+Agneau de Sisteron
+
+IGP
+
+11
+
+Agneau du Bourbonnais
+
+IGP
+
+11
+
+Agneau du Limousin
+
+IGP
+
+11
+
+Agneau du Poitou-Charentes
+
+IGP
+
+11
+
+Agneau du Quercy
+
+IGP
+
+11
+
+Ail blanc de Lomagne
+
+IGP
+
+16
+
+Ail de la Drôme
+
+IGP
+
+16
+
+Ail rose de Lautrec
+
+IGP
+
+16
+
+Anchois de Collioure
+
+IGP
+
+17
+
+Asperge des sables des Landes
+
+IGP
+
+16
+
+Banon
+
+AOP
+
+13
+
+Barèges-Gavarnie
+
+AOP
+
+11
+
+Beaufort
 
 Transcription en caractères latins
 
-Protection193 Type de
-Produit
+AOP
+
+13
+
+Bergamote(s) de Nancy
 
 IGP
-AOP
-AOP
-AOP
-IGP
-IGP
-IGP
-AOP
-AOP
-AOP
-IGP
-AOP
-IGP
-IGP
-AOP
-IGP
-IGP
-AOP
-AOP
-AOP
-AOP
-AOP
-IGP
-IGP
-AOP
-AOP
-IGP
 
-16
-15
-13
-13
-16
-16
-16
-16
-13
-15
-12
-15
-16
-16
-16
-16
-16
-15
-15
-15
-15
-12
 24
-12
-12
+
+Beurre Charentes-Poitou;
+Beurre des Charentes;
+Beurre des Deux-Sèvres
+
+AOP
+
 15
-16
 
-IGP
-IGP
-AOP
+Beurre d’Isigny
 
-16
-16
-16
-
-IGP
-AOP
-AOP
-AOP
-AOP
 AOP
 
-16
-16
-16
-13
-13
-13
-
-IGP
-AOP
-AOP
-AOP
-IGP
-AOP
-
-16
 15
+
+Bleu d’Auvergne
+
+AOP
+
 13
+
+Bleu de Gex Haut-Jura;
+Bleu de Septmoncel
+
+AOP
+
 13
-16
-16
+
+Bleu des Causses
+
+AOP
+
+13
+
+Bleu du Vercors-Sassenage
+
+AOP
+
+13
+
+Bœuf charolais du Bourbonnais
+
+IGP
+
+11
+
+Bœuf de Bazas
+
+IGP
+
+11
+
+Bœuf de Chalosse
+
+IGP
+
+11
+
+Bœuf de Vendée
+
+IGP
+
+11
+
+Bœuf du Maine
+
+IGP
+
+11
+
+Boudin blanc de Rethel
+
+IGP
+
+12
+
+354
+
+–
 
 0.916.026.81
 
@@ -22160,297 +22904,378 @@ Echanges de produits agricoles. Ac. avec la CE
 
 Nom
 
-Laghi Lombardi
-Lametia
-Lardo di Colonnata
-Lenticchia di Castelluccio di
-Norcia
-Limone Costa d’Amalfi
-Limone di Sorrento
-Limone Femminello del Gargano
-Lucca
-Marrone del Mugello
-Marrone di Castel del Rio
-Marrone di Roccadaspide
-Marrone di San Zeno
-Mela Alto Adige; Südtiroler
-Apfel
-Mela Val di Non
-Melannurca Campana
-Miele della Lunigiana
-Molise
-Montasio
-Monte Etna
-Monte Veronese
-Monti Iblei
-Mortadella Bologna
-Mozzarella di Bufala Campana
-Murazzano
-Nocciola del Piemonte; Nocciola
-Piemonte
-Nocciola di Giffoni
-Nocciola Romana
-Nocellara del Belice
-Oliva Ascolana del Piceno
-Pagnotta del Dittaino
-Pancetta di Calabria
-Pancetta Piacentina
-Pane casareccio di Genzano
-Pane di Altamura
-Pane di Matera
-Parmigiano Reggiano
-Pecorino di Filiano
-Pecorino Romano
-Pecorino Sardo
-Pecorino Siciliano
-Pecorino Toscano
-Penisola Sorrentina
-
 Transcription en caractères latins
 
-Protection193 Type de
+Protection(1)
+
+Type de
 Produit
 
+Brie de Meaux
+
 AOP
+
+13
+
+Brie de Melun
+
 AOP
-IGP
+
+13
+
+Brioche vendéenne
+
 IGP
 
-15
-15
+24
+
+Brocciu Corse; Brocciu
+
+AOP
+
+13
+
+Camembert de Normandie
+
+AOP
+
+13
+
+Canard à foie gras du Sud-Ouest
+(Chalosse, Gascogne, Gers,
+Landes, Périgord, Quercy)
+
+IGP
+
 12
-16
 
-IGP
-IGP
-IGP
-AOP
-IGP
-IGP
-IGP
-AOP
-IGP
-
-16
-16
-16
-15
-16
-16
-16
-16
-16
+Cantal; Fourme de Cantal; Cantalet
 
 AOP
+
+13
+
+Chabichou du Poitou
+
+AOP
+
+13
+
+Chaource
+
+AOP
+
+13
+
+Chasselas de Moissac
+
+AOP
+
+16
+
+Chevrotin
+
+AOP
+
+13
+
+Cidre de Bretagne; Cidre Breton
+
 IGP
-AOP
-AOP
-AOP
-AOP
-AOP
-AOP
+
+18
+
+Cidre de Normandie;
+Cidre Normand
+
 IGP
-AOP
-AOP
+
+18
+
+Clémentine de Corse
+
 IGP
 
 16
+
+Coco de Paimpol
+
+AOP
+
 16
+
+Comté
+
+AOP
+
+13
+
+Coquille Saint-Jacques des Côtes
+d’Armor
+
+IGP
+
+17
+
+Cornouaille
+
+AOP
+
+18
+
+Crème d’Isigny
+
+AOP
+
 14
-15
+
+Crème fraîche fluide d’Alsace
+
+IGP
+
+14
+
+Crottin de Chavignol; Chavignol
+
+AOP
+
 13
-15
-13
-15
+
+Dinde de Bresse
+
+AOP
+
 11
-13
-13
-16
 
-IGP
-AOP
-AOP
-AOP
-AOP
-AOP
-AOP
-IGP
-AOP
-IGP
-AOP
-AOP
-AOP
-AOP
-AOP
-AOP
+Domfront
+
 AOP
 
+18
+
+Époisses
+
+AOP
+
+13
+
+Farine de blé noir de Bretagne/
+Farine de blé noir de Bretagne –
+Gwinizh du Breizh
+
+IGP
+
 16
+
+Farine de châtaigne corse/
+Farina castagnina corsa
+
+AOP
+
 16
+
+Farine de Petit Epeautre
+de Haute Provence
+
+IGP
+
 16
-16
-16
-12
-12
-24
-24
-24
-13
-13
-13
-13
-13
-13
-15
+
 355
 
 0.916.026.81
 
 Nom
 
-Peperone di Senise
-Pera dell’Emilia Romagna
-Pera mantovana
-Pesca e nettarina di Romagna
-Pomodoro di Pachino
-Pomodoro S. Marzano dell’Agro
-Sarnese-Nocerino
-Pretuziano delle Colline
-Teramane
-Prosciutto di Carpegna
-Prosciutto di Modena
-Prosciutto di Norcia
-Prosciutto di Parma
-Prosciutto di S. Daniele
-Prosciutto Toscano
-Prosciutto Veneto BericoEuganeo
-Provolone Valpadana
-Quartirolo Lombardo
-Radicchio di Chioggia
-Radicchio di Verona
-Radicchio Rosso di Treviso
-Radicchio Variegato di Castelfranco
-Ragusano
-Raschera
-Ricotta Romana
-Riso di Baraggia Biellese e
-Vercellese
-Riso Nano Vialone Veronese
-Riviera Ligure
-Robiola di Roccaverano
-Sabina
-Salame Brianza
-Salame Cremona
-Salame di Varzi
-Salame d’oca di Mortara
-Salame Piacentino
-Salame S. Angelo
-Salamini italiani alla cacciatora
-Salsiccia di Calabria
-Sardegna
-Scalogno di Romagna
-Soppressata di Calabria
-Soprèssa Vicentina
-356
-
 Production agricole
 
-Transcription en caractères latins
+Protection(1)
 
-Protection193 Type de
+Type de
 Produit
 
-IGP
-IGP
-IGP
-IGP
-IGP
-AOP
-
-16
-16
-16
-16
-16
-16
+Figue de Solliès
 
 AOP
 
-15
+16
+
+Foin de Crau
 
 AOP
+
+31
+
+Fourme d’Ambert;
+Fourme de Montbrison
+
 AOP
+
+13
+
+Fraise du Périgord
+
 IGP
-AOP
-AOP
-AOP
-AOP
 
-12
-12
-12
-12
+16
+
+Génisse Fleur d’Aubrac
+
+IGP
+
 11
-12
-12
 
-AOP
-AOP
-IGP
-IGP
-IGP
-IGP
-
-13
-13
-16
-16
-16
-16
-
-AOP
-AOP
-AOP
-AOP
-
-13
-13
-13
-16
+Haricot tarbais
 
 IGP
-AOP
-AOP
-AOP
-AOP
-IGP
-IGP
-IGP
-AOP
-IGP
-AOP
-AOP
-AOP
-IGP
-AOP
-AOP
 
 16
+
+Huile d’olive d’Aix-en-Provence
+
+AOP
+
 15
-13
+
+Huile d’olive de Corse; Huile
+d’olive de Corse-Oliu di Corsica
+
+AOP
+
 15
-12
-12
-12
-12
-12
-12
-12
-12
+
+Huile d’olive de Haute-Provence
+
+AOP
+
 15
+
+Huile d’olive de la Vallée des
+Baux-de-Provence
+
+AOP
+
+15
+
+Huile d’olive de Nice
+
+AOP
+
+15
+
+Huile d’olive de Nîmes
+
+AOP
+
+15
+
+Huile d’olive de Nyons
+
+AOP
+
+15
+
+Huile essentielle de lavande
+de Haute-Provence
+
+AOP
+
+15
+
+Huîtres Marennes Oléron
+
+IGP
+
+18
+
+Jambon de Bayonne
+
+IGP
+
+12
+
+Jambon de l’Ardèche
+
+IGP
+
+12
+
+Jambon sec et noix de jambon sec
+des Ardennes
+
+IGP
+
+12
+
+Kiwi de l’Adour
+
+IGP
+
 16
-12
-12
+
+Laguiole
+
+AOP
+
+13
+
+Langres
+
+AOP
+
+13
+
+Lentille vert du Puy
+
+AOP
+
+16
+
+Lentilles vertes du Berry
+
+IGP
+
+16
+
+Lingot du Nord
+
+IGP
+
+16
+
+Livarot
+
+AOP
+
+13
+
+Mâche nantaise
+
+IGP
+
+16
+
+Mâconnais
+
+AOP
+
+13
+
+Maine - Anjou
+
+AOP
+
+11
+
+Maroilles; Marolles
+
+AOP
+
+13
+
+356
+
+Transcription en caractères latins
 
 0.916.026.81
 
@@ -22458,140 +23283,186 @@ Echanges de produits agricoles. Ac. avec la CE
 
 Nom
 
-Speck dell’Alto Adige; Südtiroler
-Markenspeck; Südtiroler Speck
-Spressa delle Giudicarie
-Stelvio; Stilfser
-Taleggio
-Tergeste
-Terra di Bari
-Terra d’Otranto
-Terre di Siena
-Terre Tarentine
-Tinca Gobba Dorata del Pianalto
-di Poirino
-Toma Piemontese
-Toscano
-Tuscia
-Umbria
-Uva da tavola di Canicattì
-Uva da tavola di Mazzarrone
-Val di Mazara
-Valdemone
-Valle d’Aosta Fromadzo
-Valle d’Aosta Jambon de Bosses
-Valle d’Aosta Lard d’Arnad
-Valle del Belice
-Valli Trapanesi
-Valtellina Casera
-Veneto Valpolicella, Veneto
-Euganei e Berici, Veneto del
-Grappa
-Vitellone bianco dell’Appennino
-Centrale
-Zafferano dell’Aquila
-Zafferano di San Gimignano
-Zafferano di sardegna
-Zampone Modena
-Beurre rose – Marque Nationale
-du Grand-Duché de Luxembourg
-Miel – Marque nationale du
-Grand-Duché de Luxembourg
-Salaisons fumées, marque
-nationale du Grand-Duché de
-Luxembourg
-Viande de porc, marque nationale
-du Grand-Duché de Luxembourg
-Boeren-Leidse met sleutels
-
 Transcription en caractères latins
 
-Protection193 Type de
+Protection(1)
+
+Type de
 Produit
 
+Melon du Haut-Poitou
+
 IGP
 
-12
-
-AOP
-AOP
-AOP
-AOP
-AOP
-AOP
-AOP
-AOP
-AOP
-
-13
-13
-13
-15
-15
-15
-15
-15
-17
-
-AOP
-IGP
-AOP
-AOP
-IGP
-IGP
-AOP
-AOP
-AOP
-AOP
-AOP
-AOP
-AOP
-AOP
-AOP
-
-13
-15
-15
-15
 16
+
+Melon du Quercy
+
+IGP
+
 16
-15
-15
-13
-12
-12
-15
-15
-13
-15
+
+Miel d’Alsace
 
 IGP
 
-11
+14
 
-AOP
-AOP
-AOP
-IGP
-AOP
-
-18
-18
-17
-12
-15
+Miel de Corse; Mele di Corsica
 
 AOP
 
 14
 
+Miel de Provence
+
 IGP
 
-12
+14
+
+Miel de sapin des Vosges
+
+AOP
+
+14
+
+Mirabelles de Lorraine
+
+IGP
+
+16
+
+Mogette de Vendée
+
+IGP
+
+16
+
+Mont d’or; Vacherin
+du Haut-Doubs
+
+AOP
+
+13
+
+Morbier
+
+AOP
+
+13
+
+Moules de Bouchot de la Baie
+du Mont-Saint-Michel
+
+AOP
+
+17
+
+Moutarde de Bourgogne
+
+IGP
+
+26
+
+Munster; Munster-Géromé
+
+AOP
+
+13
+
+Muscat du Ventoux
+
+AOP
+
+16
+
+Neufchâtel
+
+AOP
+
+13
+
+Noix de Grenoble
+
+AOP
+
+16
+
+Noix du Périgord
+
+AOP
+
+16
+
+Œufs de Loué
+
+IGP
+
+14
+
+Oie d’Anjou
 
 IGP
 
 11
+
+Oignon doux des Cévennes
+
+AOP
+
+16
+
+Olive de Nice
+
+AOP
+
+16
+
+Olive de Nîmes
+
+AOP
+
+16
+
+Olives cassées de la Vallée
+des Baux-de-Provence
+
+AOP
+
+16
+
+Olives noires de la Vallée
+des Baux de Provence
+
+AOP
+
+16
+
+Olives noires de Nyons
+
+AOP
+
+16
+
+Ossau-Iraty
+
+AOP
+
+13
+
+Pâtes d’Alsace
+
+IGP
+
+27
+
+Pays d’Auge; Pays d’AugeCambremer
+
+AOP
+
+18
+
+Pélardon
 
 AOP
 
@@ -22602,147 +23473,194 @@ AOP
 
 Nom
 
-Kanterkaas; Kanternagelkaas;
-Kanterkomijnekaas
-Noord-Hollandse Edammer
-Noord-Hollandse Gouda
-Opperdoezer Ronde
-Westlandse druif
-Andruty Kaliskie
-Bryndza Podhalańska
-Miód wrzosowy z Borów
-Dolnośląskich
-Oscypek
-Rogal świętomarciński
-Wielkopolski ser smażony
-Alheira de Barroso-Montalegre
-Alheira de Vinhais
-Ameixa d’Elvas
-Amêndoa Douro
-Ananás dos Açores/São Miguel
-Anona da Madeira
-Arroz Carolino Lezírias
-Ribatejanas
-Azeite de Moura
-Azeite de Trás-os-Montes
-Azeite do Alentejo Interior
-Azeites da Beira Interior (Azeite
-da Beira Alta, Azeite da Beira
-Baixa)
-Azeites do Norte Alentejano
-Azeites do Ribatejo
-Azeitona de conserva Negrinha
-de Freixo
-Azeitonas de Conserva de Elvas
-e Campo Maior
-Batata de Trás-os-montes
-Batata doce de Aljezur
-Borrego da Beira
-Borrego de Montemor-o-Novo
-Borrego do Baixo Alentejo
-Borrego do Nordeste Alentejano
-Borrego Serra da Estrela
-Borrego Terrincho
-Butelo de Vinhais; Bucho de
-Vinhais; Chouriço de Ossos de
-Vinhais
-Cabrito da Beira
-358
-
 Production agricole
 
-Transcription en caractères latins
+Protection(1)
 
-Protection193 Type de
+Type de
 Produit
 
-AOP
+Petit Épeautre de Haute-Provence
 
-13
-
-AOP
-AOP
-AOP
-IGP
-IGP
-AOP
 IGP
 
-13
-13
 16
+
+Picodon
+
+AOP
+
+13
+
+Piment d’Espelette; Piment
+d’Espelette – Ezpeletako Biperra
+
+AOP
+
+18
+
+Pintadeau de la Drôme
+
+IGP
+
+11
+
+Poireaux de Créances
+
+IGP
+
 16
-24
-13
-14
+
+Pomme de terre de l’Île de Ré
 
 AOP
-IGP
-IGP
-IGP
-IGP
+
+16
+
+Pomme du Limousin
+
 AOP
-AOP
-AOP
-AOP
+
+16
+
+Pommes des Alpes
+de Haute Durance
+
 IGP
 
+16
+
+Pommes de terre de Merville
+
+IGP
+
+16
+
+Pommes et poires de Savoie
+
+IGP
+
+16
+
+Pont-l’Évêque
+
+AOP
+
 13
-24
+
+Porc d’Auvergne
+
+IGP
+
+11
+
+Porc de Franche-Comté
+
+IGP
+
+11
+
+Porc de la Sarthe
+
+IGP
+
+11
+
+Porc de Normandie
+
+IGP
+
+11
+
+Porc de Vendée
+
+IGP
+
+11
+
+Porc du Limousin
+
+IGP
+
+11
+
+Pouligny-Saint-Pierre
+
+AOP
+
 13
+
+Pruneaux d’Agen; Pruneaux
+d’Agen mi-cuits
+
+IGP
+
+16
+
+Raviole du Dauphiné
+
+IGP
+
+27
+
+Reblochon; Reblochon de Savoie
+
+AOP
+
+13
+
+Riz de Camargue
+
+IGP
+
+16
+
+Rocamadour
+
+AOP
+
+13
+
+Roquefort
+
+AOP
+
+13
+
+Sainte-Maure de Touraine
+
+AOP
+
+13
+
+Saint-Nectaire
+
+AOP
+
+13
+
+Salers
+
+AOP
+
+13
+
+Saucisse de Morteau/
+Jésus de Morteau
+
+IGP
+
 12
-12
-16
-16
-16
-16
-16
 
-AOP
-AOP
-AOP
-AOP
-
-15
-15
-14
-15
-
-AOP
-AOP
-AOP
-
-15
-15
-16
-
-AOP
-
-16
+Saucisson de l’Ardèche
 
 IGP
-IGP
-IGP
-IGP
-IGP
-IGP
-AOP
-AOP
-IGP
 
-16
-16
-11
-11
-11
-11
-11
-11
 12
 
-IGP
+358
 
-11
+Transcription en caractères latins
 
 0.916.026.81
 
@@ -22750,287 +23668,385 @@ Echanges de produits agricoles. Ac. avec la CE
 
 Nom
 
-Cabrito da Gralheira
-Cabrito das Terras Altas do
-Minho
-Cabrito de Barroso
-Cabrito Transmontano
-Cacholeira Branca de Portalegre
-Carnalentejana
-Carne Arouquesa
-Carne Barrosã
-Carne Cachena da Peneda
-Carne da Charneca
-Carne de Bísaro Transmonano;
-Carne de Porco Transmontano
-Carne de Bovino Cruzado dos
-Lameiros do Barroso
-Carne de Porco Alentejano
-Carne dos Açores
-Carne Marinhoa
-Carne Maronesa
-Carne Mertolenga
-Carne Mirandesa
-Castanha da Terra Fria
-Castanha de Padrela
-Castanha dos Soutos da Lapa
-Castanha Marvão-Portalegre
-Cereja da Cova da Beira
-Cereja de São Julião-Portalegre
-Chouriça de carne de BarrosoMontalegre
-Chouriça de Carne de Vinhais;
-Linguiça de Vinhais
-Chouriça doce de Vinhais
-Chouriço azedo de Vinhais;
-Azedo de Vinhais; Chouriço
-de Pão de Vinhais
-Chouriço de Abóbora de BarrosoMontalegre
-Chouriço de Carne de Estremoz e
-Borba
-Chouriço de Portalegre
-Chouriço grosso de Estremoz e
-Borba
-Chouriço Mouro de Portalegre
-Citrinos do Algarve
-Cordeiro Bragançano
-
 Transcription en caractères latins
 
-Protection193 Type de
+Protection(1)
+
+Type de
 Produit
 
-IGP
-IGP
+Selles-sur-Cher
 
-11
-11
+AOP
 
-IGP
-AOP
-IGP
-AOP
-AOP
-AOP
-AOP
-AOP
+13
+
+Taureau de Camargue
+
 AOP
 
 11
-11
-12
-11
-11
-11
-11
-11
-11
+
+Tome des Bauges
+
+AOP
+
+13
+
+Tomme de Savoie
 
 IGP
 
+13
+
+Tomme des Pyrénées
+
+IGP
+
+13
+
+Valençay
+
+AOP
+
+13
+
+Veau de l’Aveyron et du Ségala
+
+IGP
+
 11
 
-AOP
-IGP
-AOP
-AOP
-AOP
-AOP
-AOP
-AOP
-AOP
-AOP
-IGP
-AOP
+Veau du Limousin
+
 IGP
 
 11
+
+Volailles d’Alsace
+
+IGP
+
 11
+
+Volailles d’Ancenis
+
+IGP
+
 11
+
+Volailles d’Auvergne
+
+IGP
+
 11
+
+Volailles de Bourgogne
+
+IGP
+
 11
-11
-16
-16
-16
-16
-16
-16
-12
 
-IGP
+Volailles de Bresse
 
-12
-
-IGP
-IGP
-
-12
-12
-
-IGP
-
-12
-
-IGP
-
-12
-
-IGP
-IGP
-
-12
-12
-
-IGP
-IGP
 AOP
 
-12
-16
 11
+
+Volailles de Bretagne
+
+IGP
+
+11
+
+Volailles de Challans
+
+IGP
+
+11
+
+Volailles de Cholet
+
+IGP
+
+11
+
+Volailles de Gascogne
+
+IGP
+
+11
+
+Volailles de Houdan
+
+IGP
+
+11
+
+Volailles de Janzé
+
+IGP
+
+11
+
+Volailles de la Champagne
+
+IGP
+
+11
+
+Volailles de la Drôme
+
+IGP
+
+11
+
+Volailles de l’Ain
+
+IGP
+
+11
+
+Volailles de Licques
+
+IGP
+
+11
+
+Volailles de l’Orléanais
+
+IGP
+
+11
+
+Volailles de Loué
+
+IGP
+
+11
+
+Volailles de Normandie
+
+IGP
+
+11
+
+Volailles de Vendée
+
+IGP
+
+11
+
+Volailles des Landes
+
+IGP
+
+11
+
+Volailles du Béarn
+
+IGP
+
+11
+
+Volailles du Berry
+
+IGP
+
+11
+
+Volailles du Charolais
+
+IGP
+
+11
+
+Volailles du Forez
+
+IGP
+
+11
+
 359
 
 0.916.026.81
 
 Nom
 
-Cordeiro de Barroso; Anho
-de Barroso; Cordeiro de leite de
-Barroso
-Farinheira de Estremoz e Borba
-Farinheira de Portalegre
-Linguiça de Portalegre
-Linguíça do Baixo Alentejo;
-Chouriço de carne do Baixo
-Alentejo
-Lombo Branco de Portalegre
-Lombo Enguitado de Portalegre
-Maçã Bravo de Esmolfe
-Maçã da Beira Alta
-Maçã da Cova da Beira
-Maçã de Alcobaça
-Maçã de Portalegre
-Maracujá dos Açores/S. Miguel
-Mel da Serra da Lousã
-Mel da Serra de Monchique
-Mel da Terra Quente
-Mel das Terras Altas do Minho
-Mel de Barroso
-Mel do Alentejo
-Mel do Parque de Montezinho
-Mel do Ribatejo Norte (Serra
-d’Aire, Albufeira de Castelo de
-Bode, Bairro, Alto Nabão
-Mel dos Açores
-Morcela de Assar de Portalegre
-Morcela de Cozer de Portalegre
-Morcela de Estremoz e Borba
-Ovos moles de Aveiro
-Paio de Estremoz e Borba
-Paia de Lombo de Estremoz e
-Borba
-Paia de Toucinho de Estremoz e
-Borba
-Painho de Portalegre
-Paio de Beja
-Pêra Rocha do Oeste
-Pêssego da Cova da Beira
-Presunto de Barrancos
-Presunto de Barroso
-Presunto de Campo Maior e Elvas;
-Paleta de Campo Maior e Elvas
-360
-
 Production agricole
 
-Transcription en caractères latins
+Protection(1)
 
-Protection193 Type de
+Type de
 Produit
+
+Volailles du Gatinais
 
 IGP
 
 11
 
+Volailles du Gers
+
 IGP
+
+11
+
+Volailles du Languedoc
+
 IGP
+
+11
+
+Volailles du Lauragais
+
 IGP
+
+11
+
+Volailles du Maine
+
+IGP
+
+11
+
+Volailles du plateau de Langres
+
+IGP
+
+11
+
+Volailles du Val de Sèvres
+
+IGP
+
+11
+
+Volailles du Velay
+
+IGP
+
+11
+
+Budapesti szalámi/Budapesti
+téliszalámi
+
 IGP
 
 12
-12
-12
-12
+
+Csabai kolbász/Csabai
+vastagkolbász
 
 IGP
-IGP
-AOP
-IGP
-IGP
-IGP
-IGP
-AOP
-AOP
-AOP
-AOP
-AOP
-AOP
-AOP
-AOP
-AOP
 
 12
-12
+
+Gönci kajszibarack
+
+IGP
+
 16
-16
-16
-16
-16
-16
-14
-14
-14
-14
-14
-14
-14
-14
+
+Gyulai kolbász/Gyulai
+pároskolbász
+
+IGP
+
+12
+
+Hajdúsági torma
 
 AOP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
 
-14
-12
-12
-12
-24
-12
-12
-
-IGP
-
-12
-
-IGP
-IGP
-AOP
-IGP
-AOP
-IGP
-IGP
-
-12
-12
 16
+
+Magyar szürkemarha hús
+
+IGP
+
+11
+
+Makói vöröshagyma;
+Makói hagyma
+
+AOP
+
 16
+
+Szegedi fűszerpaprikaőrlemény/Szegedi paprika
+
+AOP
+
+18
+
+Szegedi szalámi;
+Szegedi téliszalámi
+
+AOP
+
 12
+
+Clare Island Salmon
+
+IGP
+
+17
+
+Connemara Hill lamb;
+Uain Sléibhe Chonamara
+
+IGP
+
+11
+
+Imokilly Regato
+
+AOP
+
+13
+
+Timoleague Brown Pudding
+
+IGP
+
 12
-12
+
+Abbacchio Romano
+
+IGP
+
+11
+
+Acciughe Sotto Sale del Mar Ligure
+
+IGP
+
+17
+
+Aceto balsamico di Modena
+
+IGP
+
+18
+
+Aceto balsamico tradizionale
+di Modena
+
+AOP
+
+18
+
+Aceto balsamico tradizionale
+di Reggio Emilia
+
+AOP
+
+18
+
+360
+
+Transcription en caractères latins
 
 0.916.026.81
 
@@ -23038,264 +24054,2967 @@ Echanges de produits agricoles. Ac. avec la CE
 
 Nom
 
-Presunto de Santana da Serra;
-Paleta de Santana da Serra
-Presunto de Vinhais/Presunto
-Bísaro de Vinhais
-Presunto do Alentejo; Paleta do
-Alentejo
-Queijo de Azeitão
-Queijo de cabra Transmontano
-Queijo de Évora
-Queijo de Nisa
-Queijo do Pico
-Queijo mestiço de Tolosa
-Queijo Rabaçal
-Queijo São Jorge
-Queijo Serpa
-Queijo Serra da Estrela
-Queijo Terrincho
-Queijos da Beira Baixa
-(Queijo de Castelo Branco,
-Queijo Amarelo da Beira Baixa,
-Queijo Picante da Beira Baixa)
-Requeijão Serra da Estrela
-Salpicão de Barroso-Montalegre
-Salpicão de Vinhais
-Sangueira de Barroso-Montalegre
-Vitela de Lafões
-Skånsk spettkaka
-Svecia
-Ekstra deviško oljčno olje
-Slovenske Istre
-Skalický trdelník
-Slovenská bryndza
-Slovenská parenica
-Slovenský oštiepok
-Arbroath Smokies
-Beacon Fell traditional Lancashire
-cheese
-Bonchester cheese
-Buxton blue
-Cornish Clotted Cream
-Dorset Blue Cheese
-Dovedale cheese
-Exmoor Blue Cheese
-Gloucestershire cider/perry
-Herefordshire cider/perry
-
 Transcription en caractères latins
 
-Protection193 Type de
+Protection(1)
+
+Type de
 Produit
 
-IGP
-
-12
-
-IGP
-
-12
+Aglio Bianco Polesano
 
 AOP
 
-12
+16
+
+Aglio di Voghiera
 
 AOP
-AOP
-AOP
-AOP
-AOP
-IGP
-AOP
-AOP
-AOP
-AOP
-AOP
-AOP
 
-13
-13
-15
-13
-13
-13
-13
-13
-13
-13
-13
-13
+16
 
-AOP
-IGP
-IGP
-IGP
-IGP
-IGP
-IGP
-AOP
+Agnello di Sardegna
 
-14
-12
-12
-12
+IGP
+
 11
-24
-13
+
+Alto Crotonese
+
+AOP
+
 15
 
-IGP
-IGP
-IGP
-IGP
-IGP
-AOP
+Amarene Brusche di Modena
 
-24
-13
-13
-13
-17
-13
-
-AOP
-AOP
-AOP
-IGP
-AOP
-IGP
-IGP
 IGP
 
+16
+
+Aprutino Pescarese
+
+AOP
+
+15
+
+Arancia del Gargano
+
+IGP
+
+16
+
+Arancia di Ribera
+
+AOP
+
+16
+
+Arancia Rossa di Sicilia
+
+IGP
+
+16
+
+Asiago
+
+AOP
+
 13
+
+Asparago Bianco di Bassano
+
+AOP
+
+16
+
+Asparago bianco di Cimadolmo
+
+IGP
+
+16
+
+Asparago di Badoere
+
+IGP
+
+16
+
+Asparago verde di Altedo
+
+IGP
+
+16
+
+Basilico Genovese
+
+AOP
+
+16
+
+Bergamotto di Reggio Calabria –
+Olio essenziale
+
+AOP
+
+32
+
+Bitto
+
+AOP
+
 13
-14
+
+Bra
+
+AOP
+
 13
+
+Bresaola della Valtellina
+
+IGP
+
+12
+
+Brisighella
+
+AOP
+
+15
+
+Brovada
+
+AOP
+
+16
+
+Bruzio
+
+AOP
+
+15
+
+Caciocavallo Silano
+
+AOP
+
 13
+
+Canestrato di Moliterno
+
+IGP
+
 13
-18
-18
+
+Canestrato Pugliese
+
+AOP
+
+13
+
+Canino
+
+AOP
+
+15
+
+Capocollo di Calabria
+
+AOP
+
+12
+
+Cappero di Pantelleria
+
+IGP
+
+16
+
+Carciofo Brindisino
+
+IGP
+
+16
+
+Carciofo di Paestum
+
+IGP
+
+16
+
+Carciofo Romanesco del Lazio
+
+IGP
+
+16
+
+Carciofo Spinoso di Sardegna
+
+AOP
+
+16
 361
 
 0.916.026.81
 
+Production agricole
+
 Nom
 
-Isle of Man Manx Loaghtan
-Lamb
-Jersey Royal potatoes
-Kentish ale and Kentish strong
-ale
-Melton Mowbray Pork Pie
-Orkney beef
-Orkney lamb
-Rutland Bitter
-Scotch Beef
-Scotch Lamb
-Scottish Farmed Salmon
-Shetland Lamb
-Single Gloucester
-Staffordshire Cheese
-Swaledale cheese; Swaledale
-ewes´ cheese
-Teviotdale Cheese
-Welsh Beef
-Welsh lamb
-West Country farmhouse Cheddar
-cheese
-White Stilton cheese; Blue Stilton
-cheese
-Whitstable oysters
-Worcestershire cider/perry
+Transcription en caractères latins
+
+Protection(1)
+
+Type de
+Produit
+
+Carota dell’Altopiano del Fucino
+
+–
+
+IGP
+
+16
+
+Carota Novella di Ispica
+
+IGP
+
+16
+
+Cartoceto
+
+AOP
+
+15
+
+Casatella Trevigiana
+
+AOP
+
+13
+
+AOP
+
+13
+
+IGP
+
+16
+
+Castagna del Monte Amiata
+
+IGP
+
+16
+
+Castagna di Montella
+
+IGP
+
+16
+
+Castagna di Vallerano
+
+AOP
+
+16
+
+Castelmagno
+
+AOP
+
+13
+
+Chianti Classico
+
+AOP
+
+15
+
+Ciauscolo
+
+IGP
+
+12
+
+Cilento
+
+AOP
+
+15
+
+Ciliegia dell’Etna
+
+AOP
+
+16
+
+Ciliegia di Marostica
+
+IGP
+
+16
+
+Cipolla Rossa di Tropea Calabria
+
+IGP
+
+16
+
+Cipollotto Nocerino
+
+AOP
+
+16
+
+Clementine del Golfo di Taranto
+
+IGP
+
+16
+
+Clementine di Calabria
+
+IGP
+
+16
+
+Collina di Brindisi
+
+AOP
+
+15
+
+Colline di Romagna
+
+AOP
+
+15
+
+Colline Pontine
+
+AOP
+
+15
+
+Casciotta d’Urbino
+Castagna Cuneo
+
+Colline Salernitane
+
+–
+
+AOP
+
+15
+
+Colline Teatine
+
+AOP
+
+15
+
+Coppa di Parma
+
+IGP
+
+12
+
+Coppa Piacentina
+
+AOP
+
+12
+
+Coppia Ferrarese
+
+IGP
+
+24
+
+Cotechino Modena
+
+IGP
+
+12
+
+Crudo di Cuneo
+
+AOP
+
+12
+
+Culatello di Zibello
+
+AOP
+
+12
+
+Dauno
+
+AOP
+
+15
+
+Fagioli Bianchi di Rotonda
+
+AOP
+
+16
 
 362
+
+–
+
+0.916.026.81
+
+Echanges de produits agricoles. Ac. avec la CE
+
+Nom
+
+Transcription en caractères latins
+
+Protection(1)
+
+Type de
+Produit
+
+Fagiolo Cannellino di Atina
+
+AOP
+
+16
+
+Fagiolo Cuneo
+
+IGP
+
+16
+
+Fagiolo di Lamon della Vallata
+Bellunese
+
+IGP
+
+16
+
+Fagiolo di Sarconi
+
+IGP
+
+16
+
+Fagiolo di Sorana
+
+IGP
+
+16
+
+Farina di castagne della Lunigiana
+
+AOP
+
+16
+
+Farina di Neccio della Garfagnana
+
+AOP
+
+16
+
+Farro di Monteleone di Spoleto
+
+AOP
+
+16
+
+Farro della Garfagnana
+
+IGP
+
+16
+
+Fichi di Cosenza
+
+AOP
+
+16
+
+Fico Bianco del Cilento
+
+AOP
+
+16
+
+Ficodindia dell’Etna
+
+AOP
+
+16
+
+Fiore Sardo
+
+AOP
+
+13
+
+Fontina
+
+AOP
+
+13
+
+Formaggella del Luinese
+
+AOP
+
+13
+
+Formaggio di Fossa di Sogliano
+
+AOP
+
+13
+
+Formai de Mut dell’Alta Valle
+Brembana
+
+AOP
+
+13
+
+Fungo di Borgotaro
+
+IGP
+
+16
+
+Garda
+
+AOP
+
+15
+
+Gorgonzola
+
+AOP
+
+13
+
+Grana Padano
+
+AOP
+
+13
+
+Irpinia – Colline dell’Ufita
+
+AOP
+
+15
+
+Kiwi Latina
+
+IGP
+
+16
+
+La Bella della Daunia
+
+–
+
+AOP
+
+16
+
+Laghi Lombardi
+
+–
+
+AOP
+
+15
+
+Lametia
+
+AOP
+
+15
+
+Lardo di Colonnata
+
+IGP
+
+12
+
+Lenticchia di Castelluccio di Norcia
+
+IGP
+
+16
+
+Limone Costa d’Amalfi
+
+IGP
+
+16
+
+Limone di Siracusa
+
+IGP
+
+16
+
+Limone di Sorrento
+
+IGP
+
+16
+363
+
+0.916.026.81
+
+Nom
+
+Production agricole
+
+Protection(1)
+
+Type de
+Produit
+
+Limone Femminello del Gargano
+
+IGP
+
+16
+
+Limone Interdonato Messina
+
+IGP
+
+16
+
+Liquirizia di Calabria
+
+AOP
+
+18
+
+Lucca
+
+AOP
+
+15
+
+Marrone della Valle di Susa
+
+IGP
+
+16
+
+Marrone del Mugello
+
+IGP
+
+16
+
+Marrone di Caprese Michelangelo
+
+AOP
+
+16
+
+Marrone di Castel del Rio
+
+IGP
+
+16
+
+Marrone di Combai
+
+IGP
+
+16
+
+Marrone di Roccadaspide
+
+IGP
+
+16
+
+Marrone di San Zeno
+
+AOP
+
+16
+
+Marroni del Monfenera
+
+IGP
+
+16
+
+Mela Alto Adige; Südtiroler Apfel
+
+IGP
+
+16
+
+Mela di Valtellina
+
+IGP
+
+16
+
+Mela Val di Non
+
+AOP
+
+16
+
+Melannurca Campana
+
+IGP
+
+16
+
+Melanzana Rossa di Rotonda
+
+AOP
+
+16
+
+Miele della Lunigiana
+
+AOP
+
+14
+
+Miele delle Dolomiti Bellunesi
+
+AOP
+
+14
+
+Molise
+
+AOP
+
+15
+
+Montasio
+
+AOP
+
+13
+
+Monte Etna
+
+AOP
+
+15
+
+Monte Veronese
+
+AOP
+
+13
+
+Monti Iblei
+
+AOP
+
+15
+
+Mortadella Bologna
+
+IGP
+
+11
+
+Mozzarella di Bufala Campana
+
+AOP
+
+13
+
+Murazzano
+
+AOP
+
+13
+
+Nocciola del Piemonte;
+Nocciola Piemonte
+
+IGP
+
+16
+
+Nocciola di Giffoni
+
+IGP
+
+16
+
+Nocciola Romana
+
+AOP
+
+16
+
+Nocellara del Belice
+
+AOP
+
+16
+
+Oliva Ascolana del Piceno
+
+AOP
+
+16
+
+364
+
+Transcription en caractères latins
+
+0.916.026.81
+
+Echanges de produits agricoles. Ac. avec la CE
+
+Nom
+
+Transcription en caractères latins
+
+Protection(1)
+
+Type de
+Produit
+
+Pagnotta del Dittaino
+
+AOP
+
+16
+
+Pancetta di Calabria
+
+AOP
+
+12
+
+Pancetta Piacentina
+
+AOP
+
+12
+
+Pane casareccio di Genzano
+
+–
+
+IGP
+
+24
+
+Pane di Altamura
+
+–
+
+AOP
+
+24
+
+IGP
+
+24
+
+Pane di Matera
+Parmigiano Reggiano
+
+AOP
+
+13
+
+Patata della Sila
+
+–
+
+IGP
+
+16
+
+Patata di Bologna
+
+AOP
+
+16
+
+Pecorino di Filiano
+
+AOP
+
+13
+
+Pecorino Romano
+
+AOP
+
+13
+
+Pecorino Sardo
+
+AOP
+
+13
+
+Pecorino Siciliano
+
+AOP
+
+13
+
+Pecorino Toscano
+
+AOP
+
+13
+
+Penisola Sorrentina
+
+AOP
+
+15
+
+Peperone di Pontecorvo
+
+AOP
+
+16
+
+Peperone di Senise
+
+IGP
+
+16
+
+Pera dell’Emilia Romagna
+
+IGP
+
+16
+
+Pera mantovana
+
+IGP
+
+16
+
+Pesca di Leonforte
+
+IGP
+
+16
+
+Pesca di Verona
+
+IGP
+
+16
+
+Pesca e nettarina di Romagna
+
+IGP
+
+16
+
+Piacentinu Ennese
+
+AOP
+
+13
+
+Piave
+
+AOP
+
+13
+
+Pistacchio verde di Bronte
+
+AOP
+
+16
+
+Pomodorino del Piennolo
+del Vesuvio
+
+AOP
+
+16
+
+Pomodoro di Pachino
+
+IGP
+
+16
+
+Pomodoro S. Marzano dell’Agro
+Sarnese-Nocerino
+
+AOP
+
+16
+
+Porchetta di Ariccia
+
+IGP
+
+12
+
+Pretuziano delle Colline Teramane
+
+AOP
+
+15
+
+Prosciutto Amatriciano
+
+IGP
+
+12
+365
+
+0.916.026.81
+
+Nom
+
+Production agricole
+
+Protection(1)
+
+Type de
+Produit
+
+Prosciutto di Carpegna
+
+AOP
+
+12
+
+Prosciutto di Modena
+
+AOP
+
+12
+
+Prosciutto di Norcia
+
+IGP
+
+12
+
+Prosciutto di Parma
+
+AOP
+
+12
+
+Prosciutto di Sauris
+
+IGP
+
+12
+
+Prosciutto di S. Daniele
+
+AOP
+
+11
+
+Prosciutto Toscano
+
+AOP
+
+12
+
+Prosciutto Veneto Berico-Euganeo
+
+AOP
+
+12
+
+Provolone del Monaco
+
+AOP
+
+13
+
+Provolone Valpadana
+
+AOP
+
+13
+
+Quartirolo Lombardo
+
+AOP
+
+13
+
+Radicchio di Chioggia
+
+IGP
+
+16
+
+Radicchio di Verona
+
+IGP
+
+16
+
+Radicchio Rosso di Treviso
+
+IGP
+
+16
+
+Radicchio Variegato
+di Castelfranco
+
+IGP
+
+16
+
+Ragusano
+
+AOP
+
+13
+
+Raschera
+
+AOP
+
+13
+
+Ricciarelli di Siena
+
+IGP
+
+24
+
+Ricotta di Bufala Campana
+
+AOP
+
+14
+
+Ricotta Romana
+
+AOP
+
+13
+
+Riso del Delta del Po
+
+IGP
+
+16
+
+Riso di Baraggia Biellese
+e Vercellese
+
+AOP
+
+16
+
+Riso Nano Vialone Veronese
+
+IGP
+
+16
+
+Riviera Ligure
+
+AOP
+
+15
+
+Robiola di Roccaverano
+
+AOP
+
+13
+
+Sabina
+
+AOP
+
+15
+
+Salame Brianza
+
+AOP
+
+12
+
+Salame Cremona
+
+IGP
+
+12
+
+Salame di Varzi
+
+IGP
+
+12
+
+Salame d’oca di Mortara
+
+IGP
+
+12
+
+Salame Piacentino
+
+AOP
+
+12
+
+366
+
+Transcription en caractères latins
+
+0.916.026.81
+
+Echanges de produits agricoles. Ac. avec la CE
+
+Nom
+
+Transcription en caractères latins
+
+Protection(1)
+
+Type de
+Produit
+
+Salame S. Angelo
+
+IGP
+
+12
+
+Salamini italiani alla cacciatora
+
+AOP
+
+12
+
+Salsiccia di Calabria
+
+AOP
+
+12
+
+Salva Cremasco
+
+AOP
+
+13
+
+Sardegna
+
+AOP
+
+15
+
+Scalogno di Romagna
+
+IGP
+
+16
+
+Sedano Bianco di Sperlonga
+
+IGP
+
+16
+
+Seggiano
+
+AOP
+
+15
+
+Soppressata di Calabria
+
+AOP
+
+12
+
+Soprèssa Vicentina
+
+AOP
+
+12
+
+Speck dell’Alto Adige; Südtiroler
+Markenspeck; Südtiroler Speck
+
+IGP
+
+12
+
+Spressa delle Giudicarie
+
+AOP
+
+13
+
+Stelvio; Stilfser
+
+AOP
+
+13
+
+Taleggio
+
+AOP
+
+13
+
+Tergeste
+
+AOP
+
+15
+
+Terra di Bari
+
+AOP
+
+15
+
+Terra d’Otranto
+
+AOP
+
+15
+
+Terre Aurunche
+
+AOP
+
+15
+
+Terre di Siena
+
+AOP
+
+15
+
+Terre Tarentine
+
+AOP
+
+15
+
+Tinca Gobba Dorata del Pianalto
+di Poirino
+
+AOP
+
+17
+
+Toma Piemontese
+
+AOP
+
+13
+
+Toscano
+
+IGP
+
+15
+
+Tuscia
+
+AOP
+
+15
+
+Umbria
+
+AOP
+
+15
+
+Uva da tavola di Canicattì
+
+IGP
+
+16
+
+Uva da tavola di Mazzarrone
+
+IGP
+
+16
+
+Val di Mazara
+
+AOP
+
+15
+
+Valdemone
+
+AOP
+
+15
+
+Valle d’Aosta Fromadzo
+
+AOP
+
+13
+
+Valle d’Aosta Jambon de Bosses
+
+AOP
+
+12
+367
+
+0.916.026.81
+
+Nom
+
+Production agricole
+
+Protection(1)
+
+Type de
+Produit
+
+Valle d’Aosta Lard d’Arnad
+
+AOP
+
+12
+
+Valle del Belice
+
+AOP
+
+15
+
+Valli Trapanesi
+
+AOP
+
+15
+
+Valtellina Casera
+
+AOP
+
+13
+
+Vastedda della valle del Belìce
+
+AOP
+
+13
+
+Veneto Valpolicella, Veneto Euganei e Berici, Veneto del Grappa
+
+AOP
+
+15
+
+Vitellone bianco dell’Appennino
+Centrale
+
+IGP
+
+11
+
+Zafferano dell’Aquila
+
+AOP
+
+18
+
+Zafferano di San Gimignano
+
+AOP
+
+18
+
+Zafferano di sardegna
+
+AOP
+
+17
+
+Zampone Modena
+
+IGP
+
+12
+
+Beurre rose – Marque nationale
+du Grand-Duché de Luxembourg
+
+AOP
+
+15
+
+Miel – Marque nationale
+du Grand-Duché de Luxembourg
+
+AOP
+
+14
+
+Salaisons fumées, marque nationale
+du Grand-Duché de Luxembourg
+
+IGP
+
+12
+
+Viande de porc, marque nationale
+du Grand-Duché de Luxembourg
+
+IGP
+
+11
+
+Boeren-Leidse met sleutels
+
+AOP
+
+13
+
+Edam Holland
+
+IGP
+
+13
+
+Gouda Holland
+
+IGP
+
+13
+
+Kanterkaas; Kanternagelkaas;
+Kanterkomijnekaas
+
+AOP
+
+13
+
+Noord-Hollandse Edammer
+
+AOP
+
+13
+
+Noord-Hollandse Gouda
+
+AOP
+
+13
+
+Opperdoezer Ronde
+
+AOP
+
+16
+
+Westlandse druif
+
+IGP
+
+16
+
+Andruty Kaliskie
+
+IGP
+
+24
+
+Bryndza Podhalańska
+
+AOP
+
+13
+
+Chleb prądnicki
+
+IGP
+
+24
+
+Fasola korczyńska
+
+IGP
+
+16
+
+368
+
+Transcription en caractères latins
+
+0.916.026.81
+
+Echanges de produits agricoles. Ac. avec la CE
+
+Nom
+
+Transcription en caractères latins
+
+Protection(1)
+
+Type de
+Produit
+
+Fasola Piękny Jaś z Doliny
+Dunajca/Fasola z Doliny Dunajca
+
+AOP
+
+16
+
+Jabłka grójeckie
+
+IGP
+
+16
+
+Jabłka łąckie
+
+IGP
+
+16
+
+Karp zatorski
+
+AOP
+
+17
+
+Kiełbasa lisiecka
+
+IGP
+
+12
+
+Kołocz śląski/kołacz śląski
+
+IGP
+
+24
+
+Miód drahimski
+
+IGP
+
+14
+
+Miód kurpiowski
+
+IGP
+
+14
+
+Miód wrzosowy z Borów
+Dolnośląskich
+
+IGP
+
+14
+
+Obwarzanek krakowski
+
+IGP
+
+24
+
+Oscypek
+
+AOP
+
+13
+
+Podkarpacki miód spadziowy
+
+AOP
+
+14
+
+Redykołka
+
+AOP
+
+13
+
+Rogal świętomarciński
+
+IGP
+
+24
+
+Śliwka szydłowska
+
+IGP
+
+16
+
+Suska sechlońska
+
+IGP
+
+16
+
+Truskawka kaszubska lub
+Kaszëbskô malëna
+
+IGP
+
+16
+
+Wielkopolski ser smażony
+
+IGP
+
+13
+
+Wiśnia nadwiślanka
+
+AOP
+
+16
+
+Alheira de Barroso-Montalegre
+
+IGP
+
+12
+
+Alheira de Vinhais
+
+IGP
+
+12
+
+Ameixa d’Elvas
+
+AOP
+
+16
+
+Amêndoa Douro
+
+AOP
+
+16
+
+Ananás dos Açores/São Miguel
+
+AOP
+
+16
+
+Anona da Madeira
+
+AOP
+
+16
+
+Arroz Carolino Lezírias Ribatejanas
+
+IGP
+
+16
+
+Azeite de Moura
+
+AOP
+
+15
+
+Azeite de Trás-os-Montes
+
+AOP
+
+15
+
+Azeite do Alentejo Interior
+
+AOP
+
+14
+
+369
+
+0.916.026.81
+
+Nom
+
+Production agricole
+
+Protection(1)
+
+Type de
+Produit
+
+Azeites da Beira Interior (Azeite da
+Beira Alta, Azeite da Beira Baixa)
+
+AOP
+
+15
+
+Azeites do Norte Alentejano
+
+AOP
+
+15
+
+Azeites do Ribatejo
+
+AOP
+
+15
+
+Azeitona de conserva Negrinha
+de Freixo
+
+AOP
+
+16
+
+Azeitonas de Conserva de Elvas
+e Campo Maior
+
+AOP
+
+16
+
+Batata de Trás-os-montes
+
+IGP
+
+16
+
+Batata doce de Aljezur
+
+IGP
+
+16
+
+Borrego da Beira
+
+IGP
+
+11
+
+Borrego de Montemor-o-Novo
+
+IGP
+
+11
+
+Borrego do Baixo Alentejo
+
+IGP
+
+11
+
+Borrego do Nordeste Alentejano
+
+IGP
+
+11
+
+Borrego Serra da Estrela
+
+AOP
+
+11
+
+Borrego Terrincho
+
+AOP
+
+11
+
+Butelo de Vinhais; Bucho de Vinhais; Chouriço de Ossos de Vinhais
+
+IGP
+
+12
+
+Cabrito da Beira
+
+IGP
+
+11
+
+Cabrito da Gralheira
+
+IGP
+
+11
+
+Cabrito das Terras Altas do Minho
+
+IGP
+
+11
+
+Cabrito de Barroso
+
+IGP
+
+11
+
+Cabrito Transmontano
+
+AOP
+
+11
+
+Cacholeira Branca de Portalegre
+
+IGP
+
+12
+
+Carnalentejana
+
+AOP
+
+11
+
+Carne Arouquesa
+
+AOP
+
+11
+
+Carne Barrosã
+
+AOP
+
+11
+
+Carne Cachena da Peneda
+
+AOP
+
+11
+
+Carne da Charneca
+
+AOP
+
+11
+
+Carne de Bísaro Transmonano;
+Carne de Porco Transmontano
+
+AOP
+
+11
+
+Carne de Bovino Cruzado dos
+Lameiros do Barroso
+
+IGP
+
+11
+
+Carne de Porco Alentejano
+
+AOP
+
+11
+
+370
+
+Transcription en caractères latins
+
+0.916.026.81
+
+Echanges de produits agricoles. Ac. avec la CE
+
+Nom
+
+Transcription en caractères latins
+
+Protection(1)
+
+Type de
+Produit
+
+Carne dos Açores
+
+IGP
+
+11
+
+Carne Marinhoa
+
+AOP
+
+11
+
+Carne Maronesa
+
+AOP
+
+11
+
+Carne Mertolenga
+
+AOP
+
+11
+
+Carne Mirandesa
+
+AOP
+
+11
+
+Castanha da Terra Fria
+
+AOP
+
+16
+
+Castanha de Padrela
+
+AOP
+
+16
+
+Castanha dos Soutos da Lapa
+
+AOP
+
+16
+
+Castanha Marvão-Portalegre
+
+AOP
+
+16
+
+Cereja da Cova da Beira
+
+IGP
+
+16
+
+Cereja de São Julião-Portalegre
+
+AOP
+
+16
+
+Chouriça de carne
+de Barroso-Montalegre
+
+IGP
+
+12
+
+Chouriça de Carne de Vinhais;
+Linguiça de Vinhais
+
+IGP
+
+12
+
+Chouriça doce de Vinhais
+
+IGP
+
+12
+
+Chouriço azedo de Vinhais;
+Azedo de Vinhais; Chouriço
+de Pão de Vinhais
+
+IGP
+
+12
+
+Chouriço de Abóbora
+de Barroso-Montalegre
+
+IGP
+
+12
+
+Chouriço de Carne de Estremoz
+e Borba
+
+IGP
+
+12
+
+Chouriço de Portalegre
+
+IGP
+
+12
+
+Chouriço grosso de Estremoz
+e Borba
+
+IGP
+
+12
+
+Chouriço Mouro de Portalegre
+
+IGP
+
+12
+
+Citrinos do Algarve
+
+IGP
+
+16
+
+Cordeiro Bragançano
+
+AOP
+
+11
+
+Cordeiro de Barroso;
+Anho de Barroso;
+Cordeiro de leite de Barroso
+
+IGP
+
+11
+
+Farinheira de Estremoz e Borba
+
+IGP
+
+12
+
+Farinheira de Portalegre
+
+IGP
+
+12
+
+Linguiça de Portalegre
+
+IGP
+
+12
+371
+
+0.916.026.81
+
+Nom
+
+Production agricole
+
+Protection(1)
+
+Type de
+Produit
+
+Linguiça do Baixo Alentejo; Chouriço de carne do Baixo Alentejo
+
+IGP
+
+12
+
+Lombo Branco de Portalegre
+
+IGP
+
+12
+
+Lombo Enguitado de Portalegre
+
+IGP
+
+12
+
+Maçã Bravo de Esmolfe
+
+AOP
+
+16
+
+Maçã da Beira Alta
+
+IGP
+
+16
+
+Maçã da Cova da Beira
+
+IGP
+
+16
+
+Maçã de Alcobaça
+
+IGP
+
+16
+
+Maçã de Portalegre
+
+IGP
+
+16
+
+Maracujá dos Açores/S. Miguel
+
+AOP
+
+16
+
+Mel da Serra da Lousã
+
+AOP
+
+14
+
+Mel da Serra de Monchique
+
+AOP
+
+14
+
+Mel da Terra Quente
+
+AOP
+
+14
+
+Mel das Terras Altas do Minho
+
+AOP
+
+14
+
+Mel de Barroso
+
+AOP
+
+14
+
+Mel do Alentejo
+
+AOP
+
+14
+
+Mel do Parque de Montezinho
+
+AOP
+
+14
+
+Mel do Ribatejo Norte (Serra
+d’Aire, Albufeira de Castelo de
+Bode, Bairro, Alto Nabão
+
+AOP
+
+14
+
+Mel dos Açores
+
+AOP
+
+14
+
+Morcela de Assar de Portalegre
+
+IGP
+
+12
+
+Morcela de Cozer de Portalegre
+
+IGP
+
+12
+
+Morcela de Estremoz e Borba
+
+IGP
+
+12
+
+Ovos moles de Aveiro
+
+IGP
+
+24
+
+Paio de Estremoz e Borba
+
+IGP
+
+12
+
+Paia de Lombo de Estremoz
+e Borba
+
+IGP
+
+12
+
+Paia de Toucinho de Estremoz
+e Borba
+
+IGP
+
+12
+
+Painho de Portalegre
+
+IGP
+
+12
+
+Paio de Beja
+
+IGP
+
+12
+
+Pêra Rocha do Oeste
+
+AOP
+
+16
+
+Pêssego da Cova da Beira
+
+IGP
+
+16
+
+372
+
+Transcription en caractères latins
+
+0.916.026.81
+
+Echanges de produits agricoles. Ac. avec la CE
+
+Nom
+
+Transcription en caractères latins
+
+Protection(1)
+
+Type de
+Produit
+
+Presunto de Barrancos
+
+AOP
+
+12
+
+Presunto de Barroso
+
+IGP
+
+12
+
+Presunto de Camp Maior e Elvas;
+Paleta de Campo Maior e Elvas
+
+IGP
+
+12
+
+Presunto de Santana da Serra;
+Paleta de Santana da Serra
+
+IGP
+
+12
+
+Presunto de Vinhais/Presunto
+Bísaro de Vinhais
+
+IGP
+
+12
+
+Presunto do Alentejo;
+Paleta do Alentejo
+
+AOP
+
+12
+
+Queijo de Azeitão
+
+AOP
+
+13
+
+Queijo de cabra Transmontano
+
+AOP
+
+13
+
+Queijo de Évora
+
+AOP
+
+15
+
+Queijo de Nisa
+
+AOP
+
+13
+
+Queijo do Pico
+
+AOP
+
+13
+
+Queijo mestiço de Tolosa
+
+IGP
+
+13
+
+Queijo Rabaçal
+
+AOP
+
+13
+
+Queijo São Jorge
+
+AOP
+
+13
+
+Queijo Serpa
+
+AOP
+
+13
+
+Queijo Serra da Estrela
+
+AOP
+
+13
+
+Queijo Terrincho
+
+AOP
+
+13
+
+Queijos da Beira Baixa (Queijo
+de Castelo Branco, Queijo Amarelo
+da Beira Baixa, Queijo Picante
+da Beira Baixa)
+
+AOP
+
+13
+
+Requeijão Serra da Estrela
+
+AOP
+
+14
+
+Salpicão de Barroso-Montalegre
+
+IGP
+
+12
+
+Salpicão de Vinhais
+
+IGP
+
+12
+
+Sangueira de Barroso-Montalegre
+
+IGP
+
+12
+
+Vitela de Lafões
+
+IGP
+
+11
+
+Magiun de prune Topoloveni
+
+IGP
+
+16
+
+Bruna bönor från Öland
+
+IGP
+
+16
+
+Kalix Löjrom
+
+AOP
+
+17
+
+Skånsk spettkaka
+
+IGP
+
+24
+
+373
+
+0.916.026.81
+
+Nom
 
 Production agricole
 
 Transcription en caractères latins
 
-Protection193 Type de
+Protection(1)
+
+Type de
 Produit
 
+Svecia
+
+IGP
+
+13
+
+Ekstra deviško oljčno olje
+Slovenske Istre
+
 AOP
 
-11
+15
+
+Kočevski gozdni med
 
 AOP
+
+14
+
+Nanoški sir
+
+AOP
+
+13
+
+Prleška tünka
+
+IGP
+
+12
+
+Ptujski lük
+
 IGP
 
 16
-21
+
+Šebreljski želodec
 
 IGP
-AOP
-AOP
-IGP
-IGP
-IGP
-IGP
-AOP
-AOP
-AOP
-AOP
 
 12
-11
-11
-21
-11
-11
-17
-11
-13
-13
-13
+
+Zgornjesavinjski želodec
 
 IGP
+
+12
+
+Oravský korbáčik
+
 IGP
+
+13
+
+Skalický trdelnik
+
 IGP
+
+24
+
+Slovenská bryndza
+
+IGP
+
+13
+
+Slovenská parenica
+
+IGP
+
+13
+
+Slovenský oštiepok
+
+IGP
+
+13
+
+Tekovský salámový syr
+
+IGP
+
+13
+
+Zázrivský korbáčik
+
+IGP
+
+13
+
+Arbroath Smokies
+
+IGP
+
+17
+
+Beacon Fell traditional Lancashire
+cheese
+
 AOP
 
 13
-11
-11
-13
+
+Bonchester cheese
 
 AOP
 
 13
 
+Buxton blue
+
+AOP
+
+13
+
+Cornish Clotted Cream
+
+AOP
+
+14
+
+Cornish Pasty
+
 IGP
+
+24
+
+Cornish Sardines
+
 IGP
 
 17
+
+Dorset Blue Cheese
+
+IGP
+
+13
+
+Dovedale cheese
+
+AOP
+
+13
+
+Exmoor Blue Cheese
+
+IGP
+
+13
+
+Gloucestershire cider/perry
+
+IGP
+
 18
+
+Herefordshire cider/perry
+
+IGP
+
+18
+
+Isle of Man Manx Loaghtan Lamb –
+
+AOP
+
+11
+
+Jersey Royal potatoes
+
+–
+
+AOP
+
+16
+
+Kentish ale and Kentish strong ale –
+
+IGP
+
+21
+
+Lough Neagh Eel
+
+IGP
+
+17
+
+374
+
+0.916.026.81
 
 Echanges de produits agricoles. Ac. avec la CE
 
-0.916.026.81
-Appendice 2
+Nom
 
-Législations des Parties
-Législation de l’Union européenne:
-Règlement (CE) no 510/2006 du Conseil, du 20 mars 2006, relatif à la protection des
-indications géographiques et des appellations d’origine des produits agricoles et des
-denrées alimentaires, modifié en dernier lieu par le règlement (CE) no 417/2008 de
-la Commission du 8 mai 2008 (JO L125 du 9.5.2008, p.27).
-Règlement (CE) no 1898/2006 de la Commission du 14 décembre 2006, portant
-modalités d’application du règlement (CE) no 510/2006 du Conseil relatif à la protection des indications géographiques et des appellations d’origine des produits
-agricoles et des denrées alimentaires, modifié en dernier lieu par le règlement (CE)
-no 628/2008 du 2 juillet 2008 (JO L 173 du 3.07.2008, p.3).
-Législation de la Confédération suisse:
-Ordonnance du 28 mai 1997 concernant la protection des appellations d’origine et
-des indications géographiques des produits agricoles et des produits agricoles transformés, modifiée en dernier lieu le 1er janvier 2008 (RS 910.12, RO 2007 6109).
+Transcription en caractères latins
 
-363
+Protection(1)
+
+Type de
+Produit
+
+Melton Mowbray Pork Pie
+
+IGP
+
+12
+
+Native Shetland Wool
+
+AOP
+
+36
+
+Orkney beef
+
+–
+
+AOP
+
+11
+
+Orkney lamb
+
+–
+
+AOP
+
+11
+
+Rutland Bitter
+
+–
+
+IGP
+
+21
+
+Scotch Beef
+
+–
+
+IGP
+
+11
+
+Scotch Lamb
+
+–
+
+IGP
+
+11
+
+Scottish Farmed Salmon
+
+–
+
+IGP
+
+17
+
+Shetland Lamb
+
+–
+
+AOP
+
+11
+
+Single Gloucester
+
+–
+
+AOP
+
+13
+
+Staffordshire Cheese
+
+–
+
+AOP
+
+13
+
+Swaledale cheese;
+Swaledale ewes’ cheese
+
+–
+
+AOP
+
+13
+
+Teviotdale Cheese
+
+IGP
+
+13
+
+Traditional Cumberland Sausage
+
+IGP
+
+12
+
+Traditional Grimsby Smoked Fish
+
+IGP
+
+17
+
+Welsh Beef
+
+IGP
+
+11
+
+Welsh lamb
+
+IGP
+
+11
+
+West Country farmhouse Cheddar
+cheese
+
+AOP
+
+13
+
+White Stilton cheese; Blue Stilton
+cheese
+
+AOP
+
+13
+
+Whitstable oysters
+
+IGP
+
+17
+
+Worcestershire cider/perry
+
+IGP
+
+18
+
+Yorkshire Forced Rhubarb
+
+AOP
+
+16
+
+(1)
+
+Conformément à la législation de l’Union en vigueur, comme figurant à l’appendice 2.
+
+375
 
 0.916.026.81
 
 Production agricole
+
+Appendice 2
+
+Législations des Parties
+Législation de l’Union européenne
+Règlement (UE) no 1151/2012 du Parlement européen et du Conseil du 21 novembre
+2012 relatif aux systèmes de qualité applicables aux produits agricoles et aux denrées alimentaires (JO L 343 du 14.12.2012, p. 1).
+Règlement (CE) no 1898/2006 de la Commission du 14 décembre 2006 portant
+modalités d’application du règlement (CE) no 510/2006 du Conseil relatif à la protection des indications géographiques et des appellations d’origine des produits
+agricoles et des denrées alimentaires, modifié en dernier lieu par le règlement (CE)
+no 628/2008 du 2 juillet 2008 (JO L 173 du 3.7.2008, p. 3).
+
+Législation de la Confédération suisse
+Ordonnance du 28 mai 1997 concernant la protection des appellations d’origine et
+des indications géographiques des produits agricoles et des produits agricoles transformés, modifiée en dernier lieu le 1er janvier 2013 (RS 910.12; RO 2012 3631).
+
+376
+
+Echanges de produits agricoles. Ac. avec la CE
+
+0.916.026.81
 
 Acte final
 
@@ -23327,11 +27046,11 @@ Ils ont également pris acte des déclarations suivantes annexées au présent a
 Déclaration de la Communauté européenne concernant les préparations dites «fondues»,
 Déclaration de la Suisse concernant la Grappa,
 
-364
+377
 
 0.916.026.81
 
-Echanges de produits agricoles. Ac. avec la CE
+Production agricole
 
 Déclaration de la Suisse relative à la dénomination des volailles en ce qui concerne
 le mode d’élevage,
@@ -23350,11 +27069,11 @@ Joseph Deiss
 Joschka Fischer
 Hans van den Broek
 
-365
+378
+
+Echanges de produits agricoles. Ac. avec la CE
 
 0.916.026.81
-
-Production agricole
 
 Déclaration commune sur les Accords bilatéraux
 entre les Etats membres de l’Union européenne et la Suisse
@@ -23390,11 +27109,11 @@ et notamment à la lumière des dispositions de l’OMC, la méthode de gestion 
 Suisse de ses contingents tarifaires dans le secteur de la viande en vue d’aboutir à
 une méthode de gestion moins entravante pour le commerce.
 
-366
-
-Echanges de produits agricoles. Ac. avec la CE
+379
 
 0.916.026.81
+
+Production agricole
 
 Déclaration commune relative à la mise en œuvre de l’annexe 4 relative
 au secteur phytosanitaire
@@ -23425,12 +27144,11 @@ l’appendice A de la présente déclaration.
 En vue de favoriser l’établissement de législations conduisant à des résultats équivalents en matière de protection contre l’introduction et la propagation d’organismes
 nuisibles aux végétaux ou produits végétaux, les Parties s’engagent à mener des consultations techniques.
 
-367
+380
+
+Echanges de produits agricoles. Ac. avec la CE
 
 0.916.026.81
-
-Production agricole
-
 Appendice A
 
 Végétaux, produits végétaux et autres objets pour lesquels
@@ -23448,7 +27166,7 @@ Végétaux destinés à la plantation à l’exception des semences
 
 Beta vulgaris L.
 Humulus lupulus L.
-Prunus L.194
+Prunus L.192
 1.2
 
 Parties de végétaux autres que les fruits et les semences,
@@ -23476,15 +27194,15 @@ Végétaux, à l’exception des fruits et des semences
 
 Vitis L.
 
-194
-
-368
+192
 
 Sous réserve des disp. particulières envisagées à l’encontre du virus de la Sharka.
 
-Echanges de produits agricoles. Ac. avec la CE
+381
 
 0.916.026.81
+
+Production agricole
 
 2
 
@@ -23541,11 +27259,11 @@ Végétaux racinés ou avec un milieu de culture adhérent ou associé
 Araceae
 Marantaceae
 Musaceae
-369
+382
+
+Echanges de produits agricoles. Ac. avec la CE
 
 0.916.026.81
-
-Production agricole
 
 Persea Mill.
 Strelitziaceae
@@ -23603,11 +27321,11 @@ Murraya Koenig ex L.
 Palmae
 Poncirus Raf.
 
-370
-
-Echanges de produits agricoles. Ac. avec la CE
+383
 
 0.916.026.81
+
+Production agricole
 
 4
 
@@ -23668,11 +27386,11 @@ Fruits (originaires de pays non européens)
 Annona L.
 Cydonia Mill.
 Diospyros L.
-371
+384
+
+Echanges de produits agricoles. Ac. avec la CE
 
 0.916.026.81
-
-Production agricole
 
 Malus Mill.
 Mangifera L.
@@ -23717,8 +27435,6 @@ ex 4401 21
 4401 30
 ex 4430 20
 
-372
-
 Désignation des marchandises
 
 Bois de chauffage en rondins, bûches, ramilles, fagots, ou sous
@@ -23734,7 +27450,9 @@ Bois bruts, même écorcés, désaubiérés, ou grossièrement équarris:
 agents de conservation
 – de Coniferales originaires de pays non européens
 
-Echanges de produits agricoles. Ac. avec la CE
+385
+
+0.916.026.81
 
 Code NC
 
@@ -23755,7 +27473,7 @@ ex 4415 10
 ex 4415 20
 ex 4416 00
 
-0.916.026.81
+Production agricole
 
 Désignation des marchandises
 
@@ -23808,12 +27526,12 @@ b)
 Terre et milieu de culture adhérent ou associé à des végétaux, constitué en
 tout ou en partie de matières spécifiées au point a) ou constitué en tout ou en
 partie de tourbe ou de tout autre matière inorganique solide destinée à maintenir la vitalité des végétaux.
-373
+
+386
+
+Echanges de produits agricoles. Ac. avec la CE
 
 0.916.026.81
-
-Production agricole
-
 Appendice B
 
 Législations
@@ -23882,11 +27600,11 @@ membres à prévoir des dérogations à certaines dispositions de la directive
 77/93/CEE du Conseil en ce qui concerne le bois de Thuja L., originaire des
 Etats-Unis d’Amérique
 
-374
-
-Echanges de produits agricoles. Ac. avec la CE
+387
 
 0.916.026.81
+
+Production agricole
 
 –
 
@@ -23947,11 +27665,11 @@ L.) avec écorce, originaires du Canada ou des Etats-Unis d’Amérique, modifi�
 Directive 93/85/CEE du Conseil du 4 octobre 1993 concernant la lutte contre
 le flétrissement bactérien de la pomme de terre
 
-375
+388
+
+Echanges de produits agricoles. Ac. avec la CE
 
 0.916.026.81
-
-Production agricole
 
 –
 
@@ -24000,11 +27718,12 @@ Directive 98/22/CE de la Commission du 15 avril 1998 fixant les conditions
 minimales pour la réalisation des contrôles phytosanitaires dans la Communauté, à des postes d’inspection autres que ceux situés au lieu de destination,
 de végétaux, produits végétaux ou autres objets en provenance de pays tiers.
 
-376
-
-Echanges de produits agricoles. Ac. avec la CE
+389
 
 0.916.026.81
+
+Production agricole
+
 Appendice C
 
 Organismes officiels chargés d’établir le
@@ -24043,9 +27762,12 @@ E - 28002 Madrid
 Tél.: +34-1-3478254
 Fax: +34-1-3478263
 
-377
+390
+
+Echanges de produits agricoles. Ac. avec la CE
 
 0.916.026.81
+
 Ministry of Agriculture and Forestry
 Plant Production Inspection Centre
 Plant Protection Service
@@ -24089,14 +27811,9 @@ S - 551 82 Jönkoping
 Tél.: +46-36-155913
 Fax: +46-36-122522
 
-378
-
-Production agricole
-
-Echanges de produits agricoles. Ac. avec la CE
+391
 
 0.916.026.81
-
 Ministère de l’Agriculture
 A.S.T.A.
 16, route d’Esch - BP 1904
@@ -24117,12 +27834,13 @@ UK - York YO1 2PX
 Tél.: +44-1904-455161
 Fax: +44-1904-455163
 
-379
-
-0.916.026.81
+392
 
 Production agricole
 
+Echanges de produits agricoles. Ac. avec la CE
+
+0.916.026.81
 Appendice D
 
 Zones visées à l’art. 4 et exigences particulières y relatives
@@ -24181,11 +27899,11 @@ directive 92/76/CEE reconnaissant des zones protégées, exposées à des danger
 Directive 95/66/CE de la Commission du 14 décembre 1995 modifiant certaines annexes de la directive 77/93/CEE du Conseil concernant les mesures
 de protection contre l’introduction dans la Communauté d’organismes nuisibles aux végétaux et produits végétaux et contre leur propagation à l’intérieur de la Communauté
 
-380
-
-Echanges de produits agricoles. Ac. avec la CE
+393
 
 0.916.026.81
+
+Production agricole
 
 –
 
@@ -24237,11 +27955,11 @@ adapter, au plus tard trois ans après l’entrée en vigueur de l’accord, sa 
 relative à la définition, à la désignation et à la présentation des boissons spiritueuses
 et boissons aromatisées à base de vin.
 
-381
+394
+
+Echanges de produits agricoles. Ac. avec la CE
 
 0.916.026.81
-
-Production agricole
 
 Dès l’établissement par la Suisse d’une législation jugée par les deux parties équivalente à la législation communautaire, la Communauté européenne et la Suisse entameront les procédures relatives à l’inclusion dans l’accord agricole d’une annexe
 visant la reconnaissance mutuelle de leur législation en matière de boissons spiritueuses et boissons aromatisées à base de vin.
@@ -24274,11 +27992,11 @@ par la Suisse, afin de trouver une solution appropriée. Dans ces circonstances,
 Suisse s’engage à ne pas entamer des procédures à l’encontre de la Communauté ou
 de ses Etats membres au sein de l’Organisation mondiale du commerce.
 
-382
-
-Echanges de produits agricoles. Ac. avec la CE
+395
 
 0.916.026.81
+
+Production agricole
 
 Déclaration commune relative à de futures négociations additionnelles
 La Communauté européenne et la Confédération suisse déclarent leur intention d’engager des négociations en vue de conclure des accords dans les domaines d’intérêt
@@ -24314,11 +28032,11 @@ Elle veille en particulier à empêcher l’utilisation d’indications inexacte
 produits, le mode d’élevage et la dénomination des volailles mises sur le marché
 suisse.
 
-383
+396
+
+Echanges de produits agricoles. Ac. avec la CE
 
 0.916.026.81
-
-Production agricole
 
 Déclaration relative à la participation de la Suisse aux Comités
 Le Conseil convient que les représentants de la Suisse participent en qualité d’observateurs et pour les points qui les concernent aux réunions des comités et groupe
@@ -24346,19 +28064,19 @@ Ces comités se réunissent sans la présence des représentants de la Suisse lo
 votes.
 En ce qui concerne les autres comités traitant des domaines couverts par les présents
 accords et pour lesquels la Suisse, soit a repris l’acquis communautaire, soit l’applique par équivalence, la Commission consultera les experts de la Suisse selon la
-formule de l’art. 100 de l’accord EEE195.
+formule de l’art. 100 de l’accord EEE193.
 
-195
-
-384
+193
 
 FF 1992 IV 655
 
+397
+
 0.916.026.81
 
-Echanges de produits agricoles. Ac. avec la CE
+Production agricole
 
-Acte final de la modification du 23 décembre 2008196
+Acte final de la modification du 23 décembre 2008194
 
 Les plénipotentiaires de
 la Communauté européenne,
@@ -24388,17 +28106,17 @@ Hans Wyss
 
 Paul Van Geldorp
 
-196
+194
+
+398
 
 Introduit par l’Ac. du 23 déc. 2008 entre la Suisse et la CE modifiant
 l’annexe 11 de l’Ac. relatif aux échanges de produits agricoles et en vigueur depuis le
 1er déc. 2009 (RO 2009 4919, 2010 65).
 
-385
+Echanges de produits agricoles. Ac. avec la CE
 
 0.916.026.81
-
-Production agricole
 
 Déclaration de la Suisse
 relative à l’importation de viande ayant fait l’objet d’une utilisation
@@ -24410,13 +28128,13 @@ comme stimulateurs de performance d’animaux et qu’elle réexaminera en cons�
 l’utilisation d’hormones comme stimulateurs de performance d’animaux, et les
 alignera le cas échéant sur les règles communautaires en la matière.
 
-386
-
-Echanges de produits agricoles. Ac. avec la CE
+399
 
 0.916.026.81
 
-Acte final de la modification du 14 mai 2009197
+Production agricole
+
+Acte final de la modification du 14 mai 2009195
 
 Les représentants
 de la Confédération suisse,
@@ -24450,16 +28168,16 @@ Jacques de Watteville
 
 Milena Vicenová
 
-197
+195
+
+400
 
 Introduit par l’Ac. du 14 mai 2009 entre la Suisse et la CE modifiant l’Ac. relatif aux
 échanges de produits agricoles, en vigueur depuis le 1er juin 2009 (RO 2009 4925).
 
-387
+Echanges de produits agricoles. Ac. avec la CE
 
 0.916.026.81
-
-Production agricole
 
 Déclaration commune
 sur la mise à jour des annexes 7 et 8 de l’accord entre
@@ -24498,13 +28216,13 @@ libéralisation complète des échanges bilatéraux dans le secteur agroalimenta
 libéralisation des échanges, à terme, va résoudre cette question. Compte tenu toutefois de la durée à escompter de ces négociations et leur mise en œuvre, la Communauté demande qu’entre-temps les méthodes de gestion des contingents tarifaires de
 la Suisse soient aménagées de façon à limiter les entraves aux échanges.
 
-388
+401
 
 0.916.026.81
 
-Echanges de produits agricoles. Ac. avec la CE
+Production agricole
 
-Acte final de la modification du 17 mai 2011198
+Acte final de la modification du 17 mai 2011196
 
 Les plénipotentiaires
 de la Confédération suisse,
@@ -24541,16 +28259,10 @@ Si nécessaire et selon les procédures de l’art. 16 de l’annexe 12, le Comi
 considérer une modification de l’art. 8 pour préciser les dispositions spécifiques
 concernant les dénominations homonymes.
 
-198
+196
+
+402
 
 Introduit par l’Ac. du 17 mai 2011 entre la Suisse et l’UE relatif à la protection des
 appellations d’origine et des indications géographiques pour les produits agricoles et les
 denrées alimentaires, en vigueur depuis le 1er déc. 2011 (RO 2011 5149).
-
-389
-
-0.916.026.81
-
-390
-
-Production agricole
