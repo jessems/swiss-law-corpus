@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.10.66"
 title: "Verordnung über die Prämien und Gebühren für die Entsorgung tierischer Abfälle"
 lang: "de"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/29602/de"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/29603/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6207"
 format: "pdf"
 ---
@@ -35,17 +35,19 @@ Fr./Tier
 a) Rindviehgattung
 –
 
-Tiere bis 4 Monate
+bis 160 Tage alte Tiere
+
+2.30
 
 –
 
-Tiere von 4 Monaten bis 2 Jahren
+160 bis 730 Tage alte Tiere
 
 3.45
 
 –
 
-Tiere von 2 Jahren und mehr
+über 730 Tage alte Tiere
 
 5.25
 
@@ -55,8 +57,6 @@ und Esel
 –
 
 Pferde, Maultiere und Maulesel über 30 Monate
-
-2.30
 
 3.30
 6.60
@@ -160,9 +160,12 @@ Fr./kg
 
 Art. 3
 Schlachtabfälle
-1 Die Entsorgungsgebühr für Schlachtabfälle und Knochen (ebenfalls
+Die Entsorgungsgebühr für Schlachtabfälle und Knochen (ebenfalls
 diejenigen von Notschlachtungen) wird nach dem tatsächlichen Gewicht
 der in die Sammelstellen gelieferten Abfälle berechnet.
+
+1
+
 Fr./kg
 2 Die Entsorgungsgebühr beträgt
 
