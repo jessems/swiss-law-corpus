@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "814.31"
 title: "LOI sur la protection des eaux contre la pollution"
 lang: "fr"
-version: "2012-11-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/4ebb3218-eaa5-4398-b857-3107dd83755c/html"
+version: "2014-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/60acf552-a47a-4fee-8c95-5b548af4a600/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21716"
 format: "portal-html"
 ---
@@ -531,13 +531,13 @@ décrète
 
 ###### Art. 74 Hypothèque légale[^89]
 
-<sup>1</sup> Les créances de l'Etat résultant de la présente loi, ainsi que le remboursement des frais assurés par l'Etat pour l'exécution des décisions par substitution, sont garantis par une hypothèque légale privilégiée conformément au code de droit privé judiciaire vaudois.
+<sup>1</sup> Les créances de l'Etat et des communes résultant de la présente loi, ainsi que le remboursement des frais assurés par l'Etat ou les communes pour l'exécution des décisions par substitution, sont garantis par une hypothèque légale privilégiée conformément au code de droit privé judiciaire vaudois[^90] .
 
 <sup>2</sup> Dans le cas des articles 34 et 72 ci-dessus, la durée de l'hypothèque légale est de dix ans.
 
 <sup>3</sup> L'hypothèque d'un montant supérieur à mille francs est inscrite au registre foncier sur la réquisition du département ou de la municipalité indiquant le nom du débiteur, les immeubles grevés et la durée de la garantie. La réquisition est accompagnée d'une copie de l'avis de perception certifiée conforme à l'original, ainsi que, le cas échéant, des décisions prises par l'autorité de recours.
 
-###### Art. 75 …[^90]
+###### Art. 75 …[^91]
 
 ###### Art. 76 Loi d'introduction du CCS
 
@@ -656,11 +656,11 @@ décrète
 [^87]: Loi du 18.11.1969 sur les contraventions (RSV 312.11)
 [^88]: Code de procédure pénale du 12.09.1967 (BLV 312.01)
 [^89]: Historique: Modif. 12 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011) / Modif. 14 du 04.02.2014 (Modification Al. 1; entrée en vigueur au 01.05.2014)
-[^90]: Historique: Modif. 4 du 18.12.1989 (Abrogation Art. 75; entrée en vigueur au 01.04.1990)
-[^91]: Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11.1)
-[^92]: Voir l'organigramme de l'Etat de Vaud
-[^93]: Code pénal suisse du 21.12.1937, RS 311.0
-[^94]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^90]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^91]: Historique: Modif. 4 du 18.12.1989 (Abrogation Art. 75; entrée en vigueur au 01.04.1990)
+[^92]: Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11.1)
+[^93]: Voir l'organigramme de l'Etat de Vaud
+[^94]: Code pénal suisse du 21.12.1937, RS 311.0
 [^95]: Ordonnance du 28.10.1998 sur la protection des eaux (RS 814.201)
 [^96]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
 [^97]: Loi du 18.11.1969 sur les contraventions (BLV 312.11)
