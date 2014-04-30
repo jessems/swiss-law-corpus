@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.41.24"
 title: "Verordnung über die Hygiene in öffentlichen Schwimm- und Strandbädern"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/23218/de"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/23219/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5287"
 format: "pdf"
 ---
@@ -149,9 +149,7 @@ Art. 12
 
 Gebühren
 
-Die Gebühren im Zusammenhang mit dem Bau, der Probenanalyse und den
-Verfügungen nach Artikel 11 Abs. 2 werden von der Person erhoben, die
-die Verfügung verlangt oder verursacht hat.
+…
 
 3
 
@@ -205,7 +203,7 @@ Art. 18
 
 Gebühren
 
-Der Artikel 12 gilt sinngemäss.
+…
 
 4
 
@@ -221,7 +219,12 @@ Verfahren
 Die in Anwendung dieser Verordnung erlassenen Verfügungen können
 nach dem Gesetz über die Verwaltungsrechtspflege mit Beschwerde
 angefochten werden.
+Art. 19a Verfahrenskosten
+Die Verfahrenskosten des Amts für Lebensmittelsicherheit
+Veterinärwesen werden in einer besonderen Verordnung geregelt.
 Art. 20
+
+und
 
 Aufhebung bisherigen Rechts
 
