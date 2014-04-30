@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.41.5"
 title: "RÈGLEMENT sur le Fonds pour la protection de la jeunesse et en faveur de l'enfance malheureuse et abandonnée"
 lang: "fr"
-version: "2012-05-01"
-source: "https://www.lexfind.ch/tolv/123527/fr"
+version: "2014-05-01"
+source: "https://www.lexfind.ch/tolv/123531/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22225"
 format: "pdf"
 ---
 
-Adopté le 04.04.2012, entrée en vigueur le 01.05.2012 - Etat au 01.05.2012 (en vigueur)
+Adopté le 04.04.2012, entrée en vigueur le 01.05.2012 - Etat au 01.05.2014 (en vigueur)
 
 RÈGLEMENT
 850.41.5
@@ -21,8 +21,8 @@ du 4 avril 2012
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
 vu la loi du 17 novembre 1924 relative à la mise en vigueur dans le canton de la loi fédérale du 8 juin 1923 sur les loteries
-et paris professionnels A
-vu la loi du 4 mai 2004 sur la protection des mineurs (LProMin) B
+et paris professionnelsA
+vu la loi du 4 mai 2004 sur la protection des mineurs (LProMin)B
 vu les préavis du Département de la santé et de l'action sociale et du Département de la formation, de la jeunesse et de la
 culture
 arrête
@@ -85,20 +85,21 @@ liées au placement de certains orphelins par l'Etat jusqu'à la fin des années
 liquidation de la Fondation Dr Ernest-Alfred Correvon est exclusivement destiné au versement d'allocations aux orphelins
 ayant subi un placement.
 Art. 6
-Décision du Conseil d'Etat et demande
+Décision du Conseil d'Etat et demande1
 1
 Le Conseil d'Etat alloue un montant, sur la base du préavis d'une commission instituée à cet effet, au requérant qui :
 a.
-b.
 
 faisait partie des orphelins qui ont fait l'objet de placements par l'Etat avant 1980, et
+
+850.41.5
+b.
+
+R. Fonds protection de la jeunesse
+
 est en principe, au moment de la demande, dépendant du revenu d'insertion au sens de la loi sur l'action sociale
 vaudoise du 2 décembre 2003 A ou de prestations complémentaires AVS/AI au sens de la loi fédérale
 du 6 octobre 2006 sur les prestations complémentaires AVS/AI B.
-
-850.41.5
-
-R. Fonds protection de la jeunesse
 
 2
 
@@ -106,7 +107,7 @@ Il décide si ce montant sera versé en une fois ou réparti en plusieurs versem
 
 3
 
-Le montant de l'allocation s'élève au minimum à CHF 10'000.- et au maximum à CHF 37'500.-.
+Le montant de l'allocation est fixé à CHF 12'000.-.
 
 Art. 7
 Chancellerie d'Etat
@@ -117,23 +118,10 @@ Les demandes d'attribution sont adressées à la Chancellerie d'Etat, accompagn�
 
 La Chancellerie d'Etat transmet le dossier complet à la Commission de préavis.
 
-Art. 8
-Commission de préavis
-1
-Une commission, formée de trois personnes nommées par le Conseil d'Etat et agissant de manière indépendante, est
-chargée de rendre son préavis sur les demandes déposées.
-2
+Art. 8 1
 
-La Commission désigne son président ou sa présidente et règle son organisation interne.
+…
 
-3
-
-Pour préparer son préavis, la Commission examine le dossier remis et procède, si elle l'estime nécessaire, à l'audition du
-requérant.
-4
-
-Les membres de la Commission sont indemnisés selon les règles de l'arrêté du 19 octobre 1977 sur les commissions A. Les
-coûts y relatifs sont imputés au montant mentionné à l'article 5.
 Art. 9
 Exécution des décisions
 1
@@ -180,15 +168,18 @@ Exécution et entrée en vigueur
 Le Département de la formation, de la jeunesse et de la culture et le Département des finances et des relations extérieures
 sont chargés de l'exécution du présent règlement qui entre en vigueur le 1er mai 2012.
 
+en vigueur
+Etat au 01.05.2014
+
 Tableau des modifications ( RF-PJ )
 
 850.41.5
 
-en vigueur
-Etat au 01.05.2012
-
 Règlement sur le Fonds pour la protection de la jeunesse et en
 faveur de l'enfance malheureuse et abandonnée (RF-PJ )
+
+850.41.5-01
+
 du 04.04.2012
 
 (RA/FAO 27.04.2012)
@@ -196,6 +187,34 @@ du 04.04.2012
 ev le 01.05.2012
 
 (RA/FAO 27.04.2012)
+
+modif. en
+
+(RA/FAO 02/06.05.2014)
+
+ev le 01.05.2014
+
+(RA/FAO 02/06.05.2014)
+
+bloc le 09.04.2014
+Actes liés
+Art.
+6
+8
+
+Alinéa(s)
+3
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+Abrogation
+
+historique
 
 850.41.5
 
@@ -208,6 +227,7 @@ lien vers acte en vigueur
 Règlement sur le Fonds pour la protection de la jeunesse et en faveur de
 l'enfance malheureuse et abandonnée (RF-PJ )
 du 04.04.2012
+
 Préambule
 Comm. A : Loi du 17.11.1924 relative à la mise en vigueur, dans le canton, de la loi fédérale du
 08.06.1923 sur les loteries et paris professionnels (RSV 935.53)
@@ -219,9 +239,3 @@ lien vers article
 
 Comm. A : Loi du 02.12.2003 sur l'action sociale vaudoise (RSV 850.051)
 Comm. B : Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI (RS 831.30)
-
-Art. 8
-
-lien vers article
-
-Comm. A : Arrêté du 19.10.1977 sur les commissions (RSV 172.115.5 )
