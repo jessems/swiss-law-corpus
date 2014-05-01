@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/187"
 title: "Ordinanza del 2 aprile 2014 che istituisce provvedimenti per impedire l'aggiramento delle sanzioni internazionali in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2014-04-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/187/20140402/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-187-20140402-it-pdf-a.pdf"
+version: "2014-05-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/187/20140502/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-187-20140502-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti per impedire l’aggiramento
 delle sanzioni internazionali in relazione
 alla situazione in Ucraina
-del 2 aprile 2014 (Stato 2 aprile 2014)
+del 2 aprile 2014 (Stato 2 maggio 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -105,10 +105,8 @@ alle misure finanziarie
 
 2
 
-Non pubblicato nella RU. È possibile ordinare il contenuto dell’all. presso il settore
-Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente
-indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni /
-Embarghi.
+L'all. e le sue mod. non è pubblicato nella RU (vedi RU 2014 1003). È possibile ordinare
+il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi
 
 3
 
