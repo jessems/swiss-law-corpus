@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/187"
 title: "Verordnung vom 2. April 2014 über Massnahmen zur Vermeidung der Umgehung internationaler Sanktionen im Zusammenhang mit der Situation in der Ukraine"
 lang: "de"
-version: "2014-04-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/187/20140402/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-187-20140402-de-pdf-a.pdf"
+version: "2014-05-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/187/20140502/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-187-20140502-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über Massnahmen zur Vermeidung der Umgehung
 internationaler Sanktionen im Zusammenhang
 mit der Situation in der Ukraine
-vom 2. April 2014 (Stand am 2. April 2014)
+vom 2. April 2014 (Stand am 2. Mai 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -101,8 +101,9 @@ gegen die sich die Finanzmassnahmen richten
 
 2
 
-In der AS nicht veröffentlicht. Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt oder unter www.seco.admin.ch > Themen
-> Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
+Der Anhang und seine Änd. werden in der AS nicht veröffentlicht (siehe AS 2014 1003).
+Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003
+Bern bestellt oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
 
 3
 
