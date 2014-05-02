@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.21"
 title: "Gesetz über das Arbeitsverhältnis des Staatspersonals"
 lang: "de"
-version: "2014-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/154.21/versions/1292/show_as_json"
+version: "2014-05-03"
+source: "https://bgs.zg.ch/api/de/texts_of_law/154.21/versions/1311/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19930"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das Arbeitsverhältnis des Staatspersonals
 
 (Personalgesetz)
 
-Vom 1. September 1994 (Stand 1. Januar 2014)
+Vom 1. September 1994 (Stand 3. Mai 2014)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -29,9 +29,9 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz regelt das Arbeitsverhältnis der auf bestimmte oder unbestimmte Zeit im Vollpensum oder im Teilpensum im Dienste des Kantons tätigen Mitarbeiterinnen und Mitarbeiter.
 
-<sup>2</sup> Der Begriff «Kanton» wird in diesem Gesetz als Sammelbegriff für die Staatsverwaltung, die kantonalen Anstalten mit Ausnahme des Kantonsspitals, die Gerichte, die Ombudsstelle sowie die kantonalen Schulen verwendet. \*
+<sup>2</sup> Der Begriff «Kanton» wird in diesem Gesetz als Sammelbegriff für die Staatsverwaltung, die kantonalen Anstalten mit Ausnahme des Kantonsspitals, die Gerichte, die Datenschutzstelle, die Ombudsstelle sowie die kantonalen Schulen verwendet. \*
 
-<sup>3</sup> Der Kanton als Arbeitgeber wird, sofern dieses Gesetz nicht ausdrücklich etwas anderes bestimmt, durch den Regierungsrat vertreten, im Bereich der Justizverwaltung durch das Obergericht bzw. das Verwaltungsgericht, im Bereich der Ombudsstelle durch die Ombudsperson jeweils für die ihrer Aufsicht unterstehenden Mitarbeiterinnen und Mitarbeiter. \*
+<sup>3</sup> Der Kanton als Arbeitgeber wird, sofern dieses Gesetz nicht ausdrücklich etwas anderes bestimmt, durch den Regierungsrat vertreten, im Bereich der Justizverwaltung durch das Obergericht bzw. das Verwaltungsgericht, im Bereich der Datenschutzstelle durch die Datenschutzbeauftragte oder den Datenschutzbeauftragten, im Bereich der Ombudsstelle durch die Ombudsperson jeweils für die ihrer bzw. seiner Aufsicht unterstehenden Mitarbeiterinnen und Mitarbeiter. \*
 
 <sup>4</sup> Der Regierungsrat kann seine gesetzlichen Zuständigkeiten, mit Ausnahme der Anstellung und Entlassung von Amtsleitenden, an die Direktionen delegieren und diese zur Subdelegation an die ihnen direkt Unterstellten ermächtigen, jedoch ohne Ermächtigung zur weiteren Subdelegation. Für das Obergericht und das Verwaltungsgericht gilt diese Regelung sinngemäss. \*
 
@@ -626,7 +626,7 @@ Bei unverschuldeter Beendigung des Dienstverhältnisses vor Ablauf der Verpflich
 
 <sup>4</sup> In besonderen Fällen kann das Gehalt auch ohne Klasseneinreihung in Form eines Monatsgehalts, Tages- oder Stundenlohnes festgesetzt werden.
 
-###### § 45 Gehälter der Richterinnen/Richter, der Ombudsperson und der Landschreiberin/des Landschreibers \*
+###### § 45 Gehälter der Richterinnen und Richter, der Landschreiberin oder des Landschreibers, der oder des Datenschutzbeauftragten sowie der Ombudsperson \*
 
 <sup>1</sup> Das Jahresgehalt der vom Volk gewählten hauptamtlichen Richterinnen und Richter des Kantonsgerichts entspricht bei der Aufnahme der Amtstätigkeit dem Maximum der 23. Gehaltsklasse, nach 6 Amtsjahren demjenigen der 24. Gehaltsklasse, nach 12 Amtsjahren demjenigen der 25. Gehaltsklasse und nach 18 Amtsjahren demjenigen der 26. Gehaltsklasse.
 
@@ -638,7 +638,7 @@ Bei unverschuldeter Beendigung des Dienstverhältnisses vor Ablauf der Verpflich
 
 <sup>5</sup> Das Jahresgehalt der Landschreiberin oder des Landschreibers entspricht im Minimum der ersten Stufe der obersten Gehaltsklasse und im Maximum dem Gehalt der Präsidentin oder des Präsidenten des Obergerichts und des Verwaltungsgerichts. In diesem Rahmen wird das Gehalt vom Regierungsrat festgelegt. \*
 
-<sup>6</sup> Das Jahresgehalt der vom Kantonsrat gewählten Ombudsperson entspricht bei der Aufnahme der Amtstätigkeit dem Maximum der 22. Gehaltsklasse, nach 6 Amtsjahren demjenigen der 23. Gehaltsklasse und nach 12 Amtsjahren demjenigen der 24. Gehaltsklasse. \*
+<sup>6</sup> Das Jahresgehalt der oder des Datenschutzbeauftragten und der Ombudsperson entspricht bei der Aufnahme der Amtstätigkeit dem Maximum der 22. Gehaltsklasse, nach 6 Amtsjahren demjenigen der 23. Gehaltsklasse und nach 12 Amtsjahren demjenigen der 24. Gehaltsklasse. \*
 
 ###### § 46 Gehaltsstufen
 
@@ -1015,6 +1015,10 @@ GS 24, 535
 | 31.10.2013 | 01.01.2014 | § 72 Abs. 7 | aufgehoben | GS 2014/001 |
 | 31.10.2013 | 01.01.2014 | § 73<sup>bis</sup> | eingefügt | GS 2014/001 |
 | 31.10.2013 | 01.01.2014 | § 74 Abs. 1 | geändert | GS 2014/001 |
+| 30.01.2014 | 03.05.2014 | § 1 Abs. 2 | geändert | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 1 Abs. 3 | geändert | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 45 | Titel geändert | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 45 Abs. 6 | geändert | GS 2014/015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1023,7 +1027,9 @@ GS 24, 535
 | Erlass | 01.09.1994 | 01.01.1995 | Erstfassung | GS 24, 535 |
 | Ingress | 31.10.2013 | 01.01.2014 | geändert | GS 2014/001 |
 | § 1 Abs. 2 | 27.05.2010 | 04.08.2010 | geändert | GS 30, 551 |
+| § 1 Abs. 2 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
 | § 1 Abs. 3 | 27.05.2010 | 04.08.2010 | geändert | GS 30, 551 |
+| § 1 Abs. 3 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
 | § 1 Abs. 4 | 28.10.1999 | 01.01.2000 | geändert | GS 26, 527 |
 | § 1 Abs. 4 | 31.10.2013 | 01.01.2014 | geändert | GS 2014/001 |
 | § 1 Abs. 5 | 28.10.1999 | 01.01.2000 | geändert | GS 26, 527 |
@@ -1073,9 +1079,11 @@ GS 24, 535
 | § 44 Abs. 1, v), 2. | 25.01.2007 | 01.01.2008 | geändert | GS 29, 123 |
 | § 44 Abs. 1, w), 1. | 25.01.2007 | 01.01.2008 | geändert | GS 29, 123 |
 | § 45 | 17.05.2010 | 04.08.2010 | Titel geändert | GS 30, 551 |
+| § 45 | 30.01.2014 | 03.05.2014 | Titel geändert | GS 2014/015 |
 | § 45 Abs. 4 | 26.02.2009 | 01.01.2009 | geändert | GS 30, 115 |
 | § 45 Abs. 5 | 26.02.2009 | 01.01.2009 | geändert | GS 30, 115 |
 | § 45 Abs. 6 | 17.05.2010 | 04.08.2010 | eingefügt | GS 30, 551 |
+| § 45 Abs. 6 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
 | § 46 Abs. 2 | 28.10.1999 | 01.07.2000 | aufgehoben | GS 26, 527 |
 | § 46 Abs. 3 | 28.10.1999 | 01.07.2000 | aufgehoben | GS 26, 527 |
 | § 46 Abs. 4 | 28.10.1999 | 01.07.2000 | aufgehoben | GS 26, 527 |
