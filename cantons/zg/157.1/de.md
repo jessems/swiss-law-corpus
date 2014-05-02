@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "157.1"
 title: "Datenschutzgesetz"
 lang: "de"
-version: "2008-11-08"
-source: "https://bgs.zg.ch/api/de/texts_of_law/157.1/versions/543/show_as_json"
+version: "2014-05-03"
+source: "https://bgs.zg.ch/api/de/texts_of_law/157.1/versions/1374/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20055"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Datenschutzgesetz
 
-Vom 28. September 2000 (Stand 8. November 2008)
+Vom 28. September 2000 (Stand 3. Mai 2014)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -209,31 +209,59 @@ beschliesst:
 
 <sup>3</sup> Für schriftlich erteilte Auskünfte an Dritte gemäss § 8 Abs. 2 Bst. c kann eine Gebühr gemäss Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen vom 11. März 1974[^3] erhoben werden.
 
-# 4. Aufsicht
+# 4. Wahl, Rechtsstellung, Aufgaben \*
 
 ###### § 18 \* Kantonale Datenschutzstelle
 
 <sup>1</sup> Der Kanton schafft eine Datenschutzstelle.
 
-<sup>2</sup> Der Regierungsrat stellt eine Datenschutzbeauftragte oder einen Datenschutzbeauftragten an.
+<sup>2</sup> Der Kantonsrat wählt die Datenschutzbeauftragte oder den Datenschutzbeauftragten auf eine Amtsdauer von vier Jahren. Die Wahl erfolgt mindestens sechs Monate vor Beginn der Amtsperiode. \*
 
 <sup>3</sup> Die Datenschutzstelle erfüllt die Aufgaben nach diesem Gesetz unabhängig. Administrativ ist sie der Staatskanzlei zugeordnet.
 
-<sup>4</sup> Die Datenschutzstelle erstellt ein eigenes Budget und leitet es an den Regierungsrat zuhanden des Kantonsrates weiter. Stimmt der Regierungsrat dem Antrag der Datenschutzstelle nicht zu, legt er seinen abweichenden Antrag zusätzlich dem Kantonsrat vor.
+<sup>4</sup> Das Personalrecht ist auf die Datenschutzbeauftragte oder den Datenschutzbeauftragten nur insoweit anwendbar, als es mit den Bestimmungen des Datenschutzgesetzes vereinbar ist. \*
 
-<sup>5</sup> Die Datenschutzstelle verfügt im Rahmen ihres Budgets über eigene Ausgabenbefugnisse, regelt die Stellvertretung und stellt selber das erforderliche Personal an.
+<sup>5</sup> Das Finanzhaushaltgesetz und das Archivgesetz sind auf die Datenschutzstelle nur insoweit anwendbar, als sie mit den Bestimmungen des Datenschutzgesetzes vereinbar sind. \*
 
-###### § 18a \* Unabhängige Datenschutzstellen der Gemeinden und kantonalen Direktionen
+###### § 18a \* Unvereinbarkeit, öffentliches Nebenamt und Nebenerwerb \*
 
-<sup>1</sup> Gemeinden und kantonale Direktionen können für ihre Aufgabenbereiche eigene unabhängige Datenschutzstellen schaffen. Sie arbeiten mit der kantonalen Datenschutzstelle unter deren Aufsicht zusammen.
+<sup>1</sup> Die oder der Datenschutzbeauftragte darf keine Tätigkeit ausüben, die sie oder ihn in der Unabhängigkeit der Amtsführung beeinträchtigen könnte oder die in anderer Weise mit den Aufgaben der Datenschutzstelle unvereinbar ist. Insbesondere darf sie oder er nebst der Anstellung als Datenschutzbeauftragte oder Datenschutzbeauftragter keine leitende Funktion in einer politischen Partei ausüben und bei Trägern öffentlicher Aufgaben im Kanton Zug weder angestellt sein noch ein öffentliches Amt bekleiden. \*
 
-<sup>2</sup> Die Datenschutzstellen von Gemeinden und kantonalen Direktionen erfüllen für ihren Bereich sinngemäss die gleichen Aufgaben wie die kantonale Datenschutzstelle.
+<sup>2</sup> Die Ausübung eines öffentlichen Nebenamts oder einer Nebenerwerbstätigkeit, welche mit der beruflichen Tätigkeit als Datenschutzbeauftragte oder Datenschutzbeauftragter in einem Zusammenhang steht, bedarf der Bewilligung durch die Justizprüfungskommission. \*
 
-<sup>3</sup> Ist keine eigene Datenschutzstelle vorhanden, ist für den Datenschutz die kantonale Datenschutzstelle zuständig.
+<sup>3</sup> … \*
+
+###### § 18b \* Ausstand
+
+<sup>1</sup> Für den Ausstand der oder des Datenschutzbeauftragten gelten sinngemäss die gleichen Regelungen wie für die Mitglieder des Verwaltungsgerichts. Die oder der Datenschutzbeauftragte entscheidet selbst über ihren oder seinen Ausstand.
+
+###### § 18c \* Budget
+
+<sup>1</sup> Die Datenschutzstelle erstellt ein eigenes Budget und leitet es an den Regierungsrat zuhanden des Kantonsrats weiter. Der Regierungsrat kann dem Kantonsrat einen davon abweichenden Antrag vorlegen.
+
+<sup>2</sup> Die oder der Datenschutzbeauftragte vertritt das Budget der Datenschutzstelle im Kantonsrat.
+
+<sup>3</sup> Die Datenschutzstelle verfügt im Rahmen ihres Budgets über eigene Ausgabenbefugnisse.
+
+###### § 18d \* Mitarbeitende, Stellvertretung
+
+<sup>1</sup> Die oder der Datenschutzbeauftragte stellt die erforderlichen Mitarbeitenden gemäss den Bestimmungen des Personalrechts selber an und regelt die Stellvertretung.
+
+<sup>2</sup> Die Mitarbeitenden der Datenschutzstelle arbeiten ausschliesslich nach den Weisungen der oder des Datenschutzbeauftragten.
+
+<sup>3</sup> Gegen personalrechtliche Massnahmen der oder des Datenschutzbeauftragten kann beim Verwaltungsgericht Beschwerde eingereicht werden.
+
+###### § 18e \* Unabhängige Datenschutzstellen der Gemeinden
+
+<sup>1</sup> Gemeinden können für ihre Aufgabenbereiche eigene unabhängige Datenschutzstellen schaffen. Sie arbeiten mit der kantonalen Datenschutzstelle unter deren Aufsicht zusammen.
+
+<sup>2</sup> Die Datenschutzstellen von Gemeinden erfüllen für ihren Bereich sinngemäss die gleichen Aufgaben wie die kantonale Datenschutzstelle.
+
+<sup>3</sup> Ist in einer Gemeinde keine eigene Datenschutzstelle vorhanden, ist für den Datenschutz die kantonale Datenschutzstelle zuständig.
 
 ###### § 19 Aufgaben
 
-<sup>1</sup> Die kantonale Datenschutzstelle
+<sup>1</sup> Die oder der Datenschutzbeauftragte \*
 
 - a) überwacht die Anwendung der Vorschriften über den Datenschutz;
 - b) berät die Organe in Fragen des Datenschutzes;
@@ -241,12 +269,12 @@ beschliesst:
 - d) vermittelt zwischen den Organen und betroffenen Personen bei allen Streitigkeiten über den Datenschutz;
 - e) nimmt zu rechtsetzenden Erlassen aus datenschutzrechtlicher Sicht Stellung;
 - f) orientiert die Organe und die Öffentlichkeit über wesentliche Anliegen des Datenschutzes;
-- g) beaufsichtigt die Datenschutzstellen der Gemeinden und der kantonalen Direktionen und kann Weisungen erteilen;
-- h) \* erstattet dem Kantonsrat und dem Regierungsrat jährlich Bericht über ihre Tätigkeit. Dieser Bericht wird veröffentlicht;
+- g) beaufsichtigt die Datenschutzstellen der Gemeinden und kann Weisungen erteilen;
+- h) \* erstattet dem Kantonsrat jährlich Bericht über ihre oder seine Tätigkeit und vertritt diesen im Kantonsrat persönlich. Dieser Bericht wird veröffentlicht.
 - i) führt für den Kanton das Register;
 - k) \* arbeitet mit dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten, den Datenschutzbehörden anderer Kantone und des Auslandes zusammen.
 
-<sup>2</sup> Die Datenschutzstellen der Gemeinden oder der kantonalen Direktionen üben sinngemäss dieselben Aufgaben aus.
+<sup>2</sup> Die Datenschutzstellen der Gemeinden üben sinngemäss dieselben Aufgaben aus.
 
 ###### § 19a \* Vorabkontrolle
 
@@ -265,9 +293,15 @@ beschliesst:
 
 <sup>4</sup> Die Datenschutzstelle ist berechtigt, gegen die Verfügung nach Abs. 3 und gegen den Entscheid der Beschwerdebehörde Beschwerde zu führen.
 
-###### § 20a \* Verschwiegenheitspflicht der Mitarbeitenden der Datenschutzstelle
+###### § 20a \* Amtsgeheimnis \*
 
-<sup>1</sup> Die Mitarbeitenden der Datenschutzstelle sind hinsichtlich Tatsachen, die sie in Ausübung ihrer Tätigkeit erfahren, zur Verschwiegenheit verpflichtet. Sie dürfen Kenntnisse, die sie bei ihrer Tätigkeit erlangt haben, nur so weit bekannt geben, als es zur Erfüllung ihrer Aufgaben erforderlich ist. Die Geheimhaltungspflicht besteht nach Beendigung des Dienstverhältnisses weiter.
+<sup>1</sup> Die oder der Datenschutzbeauftragte sowie die Mitarbeitenden der Datenschutzstelle sind hinsichtlich Tatsachen und Wahrnehmungen, die sie in Ausübung ihrer Tätigkeit erfahren, zur Verschwiegenheit verpflichtet. Sie dürfen Kenntnisse, die sie bei ihrer Tätigkeit erlangt haben, nur so weit bekanntgeben, als es zur Erfüllung ihrer Aufgaben erforderlich ist. Das Amtsgeheimnis besteht nach Beendigung des Dienstverhältnisses weiter. \*
+
+<sup>2</sup> Zur Mitteilung geheim zu haltender Tatsachen und Wahrnehmungen an Drittpersonen und Amtsstellen sowie zur Erfüllung der Zeugnispflicht in verwaltungsrechtlichen Verfahren bedürfen die oder der Datenschutzbeauftragte und die Mitarbeitenden der Datenschutzstelle der Entbindung vom Amtsgeheimnis durch die betroffene Person oder die Justizprüfungskommission. \*
+
+<sup>3</sup> Die oder der Datenschutzbeauftragte sowie die Mitarbeitenden der Datenschutzstelle sind von der strafprozessualen Anzeigepflicht entbunden. \*
+
+<sup>4</sup> Die Schweigepflicht der oder des Datenschutzbeauftragten entfällt insoweit, als es sich zur Verhinderung von Verbrechen oder Vergehen als nötig erweist. In diesen Fällen ist sie oder er zur strafprozessualen Anzeige berechtigt, aber nicht verpflichtet. \*
 
 ###### § 21 Unterstützung durch die Organe
 
@@ -285,7 +319,7 @@ beschliesst:
 
 ###### § 24 Strafbestimmung
 
-<sup>1</sup> Wer als beauftragte Person für das Bearbeiten von Daten ohne anderslautende ausdrückliche Ermächtigung des auftraggebenden Organs Daten für sich oder andere verwendet oder anderen bekannt gibt, wird mit Busse bestraft. \*
+<sup>1</sup> Wer vorsätzlich gegen Datenschutzbestimmungen dieses Gesetzes oder anderer Erlasse verstösst, wird mit Busse bestraft. \*
 
 ###### § 25 Verfahren bei Haftungsansprüchen
 
@@ -305,6 +339,14 @@ beschliesst:
 
 - a) \* …
 - b) Gesetz über die Veröffentlichung der Gesetze und das Amtsblatt des Kantons Zug vom 29. Januar 1981[^7].
+
+###### § 26a \* Übergangsbestimmung
+
+<sup>1</sup> Die Wahl der oder des Datenschutzbeauftragten durch den Kantonsrat erfolgt erstmalig für die Amtsperiode 2015–2018.
+
+<sup>2</sup> Die Anstellung der oder des Datenschutzbeauftragten untersteht bis am 31. Dezember 2014 bisherigem Recht.
+
+<sup>3</sup> Die oder der bisherige Datenschutzbeauftragte kann vom Kantonsrat unter Wahrung des Besitzstandes für die Amtsperiode 2015–2018 nach neuem Recht gewählt werden.
 
 ###### § 27 Inkrafttreten
 
@@ -335,6 +377,27 @@ GS 26, 867
 | 28.08.2008 | 08.11.2008 | § 19a | totalrevidiert | GS 29, 919 |
 | 28.08.2008 | 08.11.2008 | § 20 | totalrevidiert | GS 29, 919 |
 | 28.08.2008 | 08.11.2008 | § 20a | totalrevidiert | GS 29, 919 |
+| 30.01.2014 | 03.05.2014 | Titel 4. | geändert | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 18 Abs. 2 | geändert | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 18 Abs. 4 | geändert | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 18 Abs. 5 | geändert | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 18a | Titel geändert | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 18a Abs. 1 | geändert | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 18a Abs. 2 | geändert | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 18a Abs. 3 | aufgehoben | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 18b | eingefügt | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 18c | eingefügt | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 18d | eingefügt | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 18e | eingefügt | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 19 Abs. 1 | geändert | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 19 Abs. 1, h) | geändert | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 20a | Titel geändert | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 20a Abs. 1 | geändert | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 20a Abs. 2 | eingefügt | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 20a Abs. 3 | eingefügt | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 20a Abs. 4 | eingefügt | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 24 Abs. 1 | geändert | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 26a | eingefügt | GS 2014/015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -350,15 +413,36 @@ GS 26, 867
 | § 8 Abs. 3 | 30.11.2006 | 01.01.2008 | geändert | GS 29, 33 |
 | § 10a | 28.08.2008 | 08.11.2008 | totalrevidiert | GS 29, 919 |
 | § 15 Abs. 4 | 28.08.2008 | 08.11.2008 | geändert | GS 29, 919 |
+| Titel 4. | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
 | § 18 | 28.08.2008 | 08.11.2008 | totalrevidiert | GS 29, 919 |
+| § 18 Abs. 2 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
+| § 18 Abs. 4 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
+| § 18 Abs. 5 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
 | § 18a | 28.08.2008 | 08.11.2008 | totalrevidiert | GS 29, 919 |
+| § 18a | 30.01.2014 | 03.05.2014 | Titel geändert | GS 2014/015 |
+| § 18a Abs. 1 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
+| § 18a Abs. 2 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
+| § 18a Abs. 3 | 30.01.2014 | 03.05.2014 | aufgehoben | GS 2014/015 |
+| § 18b | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/015 |
+| § 18c | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/015 |
+| § 18d | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/015 |
+| § 18e | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/015 |
+| § 19 Abs. 1 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
 | § 19 Abs. 1, h) | 28.08.2008 | 08.11.2008 | geändert | GS 29, 919 |
+| § 19 Abs. 1, h) | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
 | § 19 Abs. 1, k) | 28.08.2008 | 08.11.2008 | geändert | GS 29, 919 |
 | § 19a | 28.08.2008 | 08.11.2008 | totalrevidiert | GS 29, 919 |
 | § 20 | 28.08.2008 | 08.11.2008 | totalrevidiert | GS 29, 919 |
 | § 20a | 28.08.2008 | 08.11.2008 | totalrevidiert | GS 29, 919 |
+| § 20a | 30.01.2014 | 03.05.2014 | Titel geändert | GS 2014/015 |
+| § 20a Abs. 1 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
+| § 20a Abs. 2 | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/015 |
+| § 20a Abs. 3 | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/015 |
+| § 20a Abs. 4 | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/015 |
 | § 24 Abs. 1 | 22.12.2005 | 01.01.2007 | geändert | GS 28, 635 |
+| § 24 Abs. 1 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
 | § 26 Abs. 2, a) | 30.11.2006 | 01.01.2008 | aufgehoben | GS 29, 11 |
+| § 26a | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/015 |
 
 [^1]: SR 235.1
 [^2]: BGS 111.1
