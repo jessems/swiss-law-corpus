@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "162.1"
 title: "Gesetz über den Rechtsschutz in Verwaltungssachen"
 lang: "de"
-version: "2013-08-03"
-source: "https://bgs.zg.ch/api/de/texts_of_law/162.1/versions/1205/show_as_json"
+version: "2014-05-03"
+source: "https://bgs.zg.ch/api/de/texts_of_law/162.1/versions/1314/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21054"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Rechtsschutz in Verwaltungssachen
 
 (Verwaltungsrechtspflegegesetz)
 
-Vom 1. April 1976 (Stand 3. August 2013)
+Vom 1. April 1976 (Stand 3. Mai 2014)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -483,7 +483,8 @@ können die Kosten herabgesetzt oder ganz erlassen werden.
 <sup>1</sup> Die Beschwerde an das Verwaltungsgericht ist zulässig:
 
 - 1. \* gegen Verwaltungsentscheide unterer kantonaler Verwaltungsbehörden, soweit sich ihre Entscheide auf Bundesrecht stützen und die Gesetzgebung keinen Weiterzug an den Regierungsrat oder das Bundesverwaltungsgericht vorsieht;
-- 2. \* gegen Verwaltungsentscheide des Regierungsrates, soweit die Gesetzgebung den Weiterzug nicht ausnahmsweise ausschliesst.
+- 2. \* gegen Verwaltungsentscheide des Regierungsrats, soweit die Gesetzgebung den Weiterzug nicht ausnahmsweise ausschliesst;
+- 3. \* gegen Verwaltungsentscheide der oder des Datenschutzbeauftragten sowie der Ombudsperson.
 
 <sup>2</sup> Bei Zustimmung des Beschwerdeführers kann der Regierungsrat eine Verwaltungsstreitsache unter Verzicht auf einen Entscheid an das Verwaltungsgericht zur direkten Beurteilung überweisen; der Regierungsrat kann zur Beschwerde Stellung nehmen und Anträge einreichen.
 
@@ -849,6 +850,8 @@ GS 20, 693
 | 26.01.2012 | 01.01.2013 | § 79g | aufgehoben | GS 31, 441 |
 | 26.01.2012 | 01.01.2013 | § 79h | aufgehoben | GS 31, 441 |
 | 23.05.2013 | 03.08.2013 | § 40 Abs. 1 | geändert | GS 2013/042 |
+| 30.01.2014 | 03.05.2014 | § 61 Abs. 1, 2. | geändert | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 61 Abs. 1, 3. | eingefügt | GS 2014/015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -886,6 +889,8 @@ GS 20, 693
 | § 59 Abs. 1 | 28.08.2008 | 01.01.2009 | geändert | GS 29, 933 |
 | § 61 Abs. 1, 1. | 28.08.2008 | 01.01.2009 | geändert | GS 29, 933 |
 | § 61 Abs. 1, 2. | 28.08.2008 | 01.01.2009 | geändert | GS 29, 933 |
+| § 61 Abs. 1, 2. | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
+| § 61 Abs. 1, 3. | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/015 |
 | § 62 | 28.08.2008 | 01.01.2009 | totalrevidiert | GS 29, 933 |
 | § 64 | 28.08.2008 | 01.01.2009 | totalrevidiert | GS 29, 933 |
 | § 76 Abs. 1, 2. | 26.11.1998 | 01.01.2000 | geändert | GS 26, 423 |
