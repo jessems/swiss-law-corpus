@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "512.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2013-10-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/512.1/versions/1232/show_as_json"
+version: "2014-05-03"
+source: "https://bgs.zg.ch/api/de/texts_of_law/512.1/versions/1326/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19802"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Polizeigesetz
 
-Vom 30. November 2006 (Stand 1. Oktober 2013)
+Vom 30. November 2006 (Stand 3. Mai 2014)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -77,7 +77,7 @@ beschliesst:
 
 <sup>1</sup> Polizeiliches Handeln richtet sich gegen Personen, die unmittelbar die öffentliche Sicherheit und Ordnung gefährden oder stören oder die für solches Verhalten verantwortlich sind.
 
-<sup>2</sup> Geht eine Gefährdung oder Störung der öffentlichen Sicherheit und Ordnung unmittelbar von einem Tier oder einer Sache aus, richtet sich das polizeiliche Handeln gegen das Tier oder die Sache sowie gegen diejenige Person, welche die tatsächliche oder rechtliche Herrschaft über das Tier oder die Sache hat.
+<sup>2</sup> Geht eine Gefährdung oder Störung der öffentlichen Sicherheit und Ordnung unmittelbar von einem Tier oder Gegenstand aus, richtet sich das polizeiliche Handeln gegen das Tier oder den Gegenstand sowie gegen diejenige Person, welche die tatsächliche oder rechtliche Herrschaft über das Tier oder den Gegenstand hat. \*
 
 <sup>3</sup> Polizeiliches Handeln kann sich gegen eine andere Person richten, wenn
 
@@ -136,13 +136,33 @@ beschliesst:
 
 <sup>6</sup> Die Polizei kann zur Abwehr von Gefahren für die öffentliche Sicherheit Personen, Fahrzeuge, Wasserfahrzeuge, Luftfahrzeuge und Container zur verdeckten Registrierung im Schengener Informationssystem ausschreiben lassen.
 
+###### § 10b \* Observation
+
+<sup>1</sup> Die Polizei kann zur Informationsbeschaffung, zum Schutz von Personen, Tieren und Gegenständen sowie zur Verhinderung und Erkennung von Verbrechen oder Vergehen öffentliche und allgemein zugängliche Orte offen oder verdeckt überwachen, wenn andere Massnahmen weniger Erfolg versprechen oder erschwert wären.
+
+<sup>2</sup> Sie kann dabei Bild- und Tonaufzeichnungen machen, wenn aufgrund hinreichender Anhaltspunkte anzunehmen ist, dass Verbrechen oder Vergehen voraussichtlich begangen werden sollen oder es zur Abwehr drohender Gefahren geeignet und erforderlich ist.
+
+<sup>3</sup> Hat die Observation insgesamt dreissig Tage gedauert, bedarf deren Fortsetzung der vorgängigen Genehmigung durch die Staatsanwaltschaft.
+
+###### § 10c \* Überwachung ausserhalb von Strafverfahren
+
+<sup>1</sup> Die Polizei kann für eine Notsuche oder für eine Suche nach einer verurteilten Person eine Überwachung des Fernmeldeverkehrs gemäss den Bestimmungen des Bundesgesetzes vom 6. Oktober 2000 betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF)[^3] anordnen.
+
+<sup>2</sup> Überwachungsanordnungen der Polizei sind durch das Zwangsmassnahmengericht zu genehmigen. Im Übrigen gelten die Art. 269 ff. der Schweizerischen Strafprozessordnung[^4] sinngemäss.
+
+<sup>3</sup> Gegen Überwachungsanordnungen sowie Kostenverfügungen kann beim Verwaltungsgericht Beschwerde eingereicht werden.
+
+###### § 10d \* Vertrauliche Quellen
+
+<sup>1</sup> Zur Informationsbeschaffung kann die Polizei von Informantinnen und Informanten oder von Vertrauenspersonen unter Zusicherung der Vertraulichkeit einzelfallweise Hinweise entgegennehmen, die der polizeilichen Aufgabenerfüllung dienen.
+
 ###### § 11 Personenkontrolle
 
 <sup>1</sup> Die Polizei kann eine Person kontrollieren, um
 
 - a) ihre Identität festzustellen;
 - b) sie kurz zu befragen;
-- c) Sachen, die sich in deren Gewahrsam befinden, kurz zu kontrollieren.
+- c) \* Gegenstände, die sich in deren Gewahrsam befinden, kurz zu kontrollieren.
 
 <sup>2</sup> Kann die Personenkontrolle nicht vor Ort vorgenommen werden, kann die Polizei die Person zur Polizeidienststelle bringen und dort die Personenkontrolle durchführen.
 
@@ -207,13 +227,25 @@ Die betroffene Person kann von der Polizei formlos innert fünf Tagen seit der m
 
 ###### § 17 Massnahmen
 
-<sup>1</sup> Nebst oder anstelle der Ingewahrsamnahme kann die Polizei eine Person, die mit einer anderen Person in einem gemeinsamen Haushalt lebt oder gelebt hat, und die sie in der psychischen, physischen oder sexuellen Integrität gefährdet oder ihr ernsthaft droht,
+<sup>1</sup> Die Polizei ist Kriseninterventionsstelle gemäss Art. 28b Abs. 4 ZGB[^5]. \*
 
-- a) wegweisen und/oder
-- b) ihr die Rückkehr in den gemeinsamen Haushalt verbieten und/oder
-- c) ihr den Kontakt zur gefährdeten Person verbieten.
+- a) \* …
+- b) \* …
+- c) \* …
 
-<sup>2</sup> Das Rückkehrverbot und/oder die Kontaktsperre gilt für längstens zehn Tage seit Aushändigung der entsprechenden Verfügung oder seit der Entlassung aus dem polizeilichen Gewahrsam.
+<sup>2</sup> Nebst oder anstelle der Ingewahrsamnahme kann die Polizei eine bzw. einer Person, die mit einer anderen Person in einem gemeinsamen Haushalt lebt oder gelebt hat und die sie in der psychischen, physischen oder sexuellen Integrität gefährdet oder ihr ernsthaft droht, \*
+
+- a) \* wegweisen;
+- b) \* die Rückkehr in den gemeinsamen Haushalt verbieten;
+- c) \* den Kontakt zur gefährdeten Person verbieten.
+
+<sup>3</sup> Rückkehrverbot und Kontaktsperre gelten für längstens zehn Tage seit Aushändigung der entsprechenden Verfügung oder seit der Entlassung aus dem polizeilichen Gewahrsam. \*
+
+###### § 17a \* Massnahmen bei gewaltbereiten Minderjährigen
+
+<sup>1</sup> Wegweisung, Rückkehrverbot und Kontaktsperre dürfen gegenüber gewaltbereiten Minderjährigen nicht verfügt werden.
+
+<sup>2</sup> Nimmt die Polizei gewaltbereite Minderjährige in Gewahrsam, informiert sie möglichst umgehend die Kindes- und Erwachsenenschutzbehörde (KESB).
 
 ###### § 18 Vorgehen
 
@@ -221,16 +253,46 @@ Die betroffene Person kann von der Polizei formlos innert fünf Tagen seit der m
 
 - a) räumlicher Umfang und Art und Weise der Massnahme;
 - b) die Folgen bei Missachtung dieser Verfügung (Art. 292 StGB);
-- c) Beratungs- und Therapieangebote;
+- c) \* …
 - d) Rechtsmittel.
 
-<sup>2</sup> Die Polizei händigt der gefährdeten Person unverzüglich eine Kopie dieser Verfügung aus und informiert sie über geeignete Beratungsstellen sowie über die Möglichkeit zur Anrufung des Zivilgerichts.
+<sup>2</sup> Die Polizei händigt der gefährdeten Person unverzüglich eine Kopie dieser Verfügung aus und informiert sie gemäss den bundesrechtlichen Vorgaben und über die Möglichkeit zur Anrufung des Zivilgerichts. \*
 
 <sup>3</sup> Die gewaltbereite Person erhält Gelegenheit, die nötigen Gegenstände des persönlichen Bedarfs mitzunehmen.
 
 <sup>4</sup> Die Polizei nimmt der gewaltbereiten Person die Schlüssel zur Wohnung ab und händigt sie der gefährdeten Person aus.
 
 <sup>5</sup> Kommen Massnahmen des Kindes- oder Erwachsenenschutzes in Betracht oder sind Kinder betroffen, meldet die Polizei die verfügte Massnahme der Kindes- und Erwachsenenschutzbehörde. \*
+
+###### § 18a \* Beratungsstelle
+
+<sup>1</sup> Die Polizei informiert die gewaltbereite Person schriftlich über eine geeignete Beratungsstelle.
+
+<sup>2</sup> Sie übermittelt der Beratungsstelle Namen und Adresse der gewaltbereiten Person. Die Beratungsstelle nimmt mit der gewaltbereiten Person umgehend Kontakt auf. Wünscht die gewaltbereite Person keine Beratung, vernichtet die Beratungsstelle die ihr von der Polizei übermittelten Angaben innert 30 Tagen.
+
+<sup>3</sup> Die gewaltbereite Person trägt die Kosten für die freiwillige Beratung selber.
+
+<sup>4</sup> Der Kanton kann Beiträge an geeignete Beratungsstellen leisten.
+
+### 2.2.2a. Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen \*
+
+###### § 18b \* Zuständigkeit
+
+<sup>1</sup> Die Polizei vollzieht die Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
+
+- a) \* gemäss den Art. 3a bis 9 des Konkordats vom 15. November 2007[^6] über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen; sie bestimmt den Umfang des Rayons und erstattet dem zuständigen Bundesamt die vorgeschriebenen Meldungen;
+- b) gemäss dem Bundesgesetz über Massnahmen zur Wahrung der inneren Sicherheit[^7]; insbesondere kann sie beim zuständigen Bundesamt Ausreisebeschränkungen beantragen.
+
+<sup>2</sup> Personen, gegen welche solche Massnahmen angeordnet wurden, werden nach Möglichkeit fotografisch erfasst.
+
+###### § 18c \* Verfahren
+
+<sup>1</sup> In der Verfügung betreffend Anordnung des Rayonverbots (Art. 4 Konkordat), der Meldeauflage (Art. 6 Konkordat) und des Polizeigewahrsams (Art. 8 Konkordat) weist die Polizei die betroffene Person darauf hin, dass sie
+
+- a) auf ihren Antrag innert zehn Tagen nach der Mitteilung der Verfügung die Rechtmässigkeit der Massnahme durch das Verwaltungsgericht überprüfen lassen kann;
+- b) im Falle ihres Nichterscheinens zum festgelegten Zeitpunkt bei der bezeichneten Polizeistelle zwangsweise polizeilich zugeführt werden kann (Art. 8 Konkordat).
+
+<sup>2</sup> Das Verwaltungsrechtspflegegesetz gelangt sinngemäss zur Anwendung.
 
 ### 2.2.3. Durchsuchung von Personen
 
@@ -239,7 +301,7 @@ Die betroffene Person kann von der Polizei formlos innert fünf Tagen seit der m
 <sup>1</sup> Die Polizei kann eine Person auch ohne ihre Einwilligung durchsuchen oder durchsuchen lassen, wenn
 
 - a) dies zum Schutz dieser Person selbst, der Polizei oder von Dritten notwendig ist;
-- b) begründeter Verdacht besteht, dass sie Sachen in Gewahrsam hat, die von Gesetzes wegen sicherzustellen sind;
+- b) \* begründeter Verdacht besteht, dass diese Person Gegenstände in Gewahrsam hat, die von Gesetzes wegen sicherzustellen sind;
 - c) dies zur Identitätsfeststellung notwendig ist.
 
 ###### § 20 Durchführung
@@ -253,7 +315,9 @@ Die betroffene Person kann von der Polizei formlos innert fünf Tagen seit der m
 - a) im Einverständnis mit der zu durchsuchenden Person oder
 - b) falls dieses Einverständnis nicht vorliegt und die Durchsuchung keinen Aufschub duldet in Anwesenheit einer medizinischen Fachperson mit gleichem Geschlecht wie die zu durchsuchende Person.
 
-### 2.2.4. Erhebung erkennungsdienstlicher Daten
+<sup>4</sup> Vorbehalten bleiben abweichende Bestimmungen des Konkordats vom 15. November 2007[^8] über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen. \*
+
+### 2.2.4. Erkennungsdienstliche Erfassung \*
 
 ###### § 21 Gründe
 
@@ -261,23 +325,25 @@ Die betroffene Person kann von der Polizei formlos innert fünf Tagen seit der m
 
 - a) wenn deren Identität auf andere Weise nicht oder nur unter erheblichen Schwierigkeiten festgestellt werden kann;
 - b) die wegen eines Verbrechens oder Vergehens zu einer unbedingten Freiheitsstrafe verurteilt ist oder gegen die eine freiheitsentziehende Massnahme gemäss Strafgesetzbuch verhängt wurde, sofern keine aktuellen erkennungsdienstlichen Unterlagen verfügbar sind;
-- c) die sich in Auslieferungshaft oder in ausländerrechtlicher Administrativhaft befindet, sofern keine aktuellen erkennungsdienstlichen Unterlagen verfügbar sind.
+- c) \* die sich in Auslieferungs- oder in ausländerrechtlicher Administrativhaft befindet oder gegen die ein Einreiseverbot besteht, sofern keine aktuellen erkennungsdienstlichen Unterlagen verfügbar sind.
 
 ###### § 22 Mittel
 
-<sup>1</sup> Erkennungsdienstliche Mittel sind
+<sup>1</sup> Erkennungsdienstliche Mittel sind: \*
 
-- a) Abnahme von Finger- und Handflächenabdrücken;
+- a) \* Abnahme von Abdrücken von Körperteilen;
 - b) Erstellen von Fotos und Videoaufnahmen;
 - c) Feststellung äusserer körperlicher Merkmale;
-- d) Handschriftenproben;
-- e) Sprachproben;
-- f) Abstrich der Wangenschleimhaut und Erstellung von DNA-Profilen je im Rahmen der bundesrechtlichen Vorschriften;
-- g) der Regierungsrat kann das Erfassen weiterer biometrischer und genetischer Daten für zulässig erklären.
+- d) \* …
+- e) \* Schrift- und Sprachproben;
+- f) \* Messungen;
+- g) \* Abnahme und Auswertung (Erstellung von DNA-Profilen) von Haar- und Speichelproben sowie Wangenschleimhautabstrichen oder anderen geeigneten biologischen Materialien je im Rahmen der bundesrechtlichen Vorschriften[^9].
+
+<sup>2</sup> Der Regierungsrat kann weitere Mittel der erkennungsdienstlichen Erfassung für zulässig erklären, soweit es sich um eine neue Technik von grossem erkennungsdienstlichem Nutzen handelt. \*
 
 ###### § 23 Bild- und Tonaufnahmen
 
-<sup>1</sup> Die Polizei kann bei oder im Zusammenhang mit öffentlichen Veranstaltungen und Kundgebungen Personen und Personengruppen sowie deren Äusserungen auf Bild- und Tonträger aufnehmen, wenn konkrete Anhaltspunkte die Annahme rechtfertigen, es könne zu strafbaren Handlungen gegen Menschen oder Sachen kommen.
+<sup>1</sup> Die Polizei kann bei oder im Zusammenhang mit öffentlichen Veranstaltungen und Kundgebungen Personen und Personengruppen sowie deren Äusserungen auf Bild- und Tonträger aufnehmen, wenn konkrete Anhaltspunkte die Annahme rechtfertigen, es könne zu strafbaren Handlungen gegen Menschen oder Gegenstände kommen. \*
 
 <sup>2</sup> Sie nimmt, wenn möglich, polizeiliche Sondereinsätze in Bild und Ton auf.
 
@@ -295,36 +361,67 @@ Die betroffene Person kann von der Polizei formlos innert fünf Tagen seit der m
 
 <sup>1</sup> Die Polizei kann zur Erfüllung polizeilicher Aufgaben private Grundstücke ohne Einwilligung der Person betreten, die am Grundstück die Sachherrschaft hat.
 
-###### § 26 Betreten nicht allgemein zugänglicher Räumlichkeiten
+###### § 26 Betreten und Durchsuchen nicht allgemein zugänglicher Räumlichkeiten \*
 
-<sup>1</sup> Die Polizei kann nicht allgemein zugängliche Räumlichkeiten auch ohne Einwilligung der Person betreten, die an den Räumlichkeiten die Sachherrschaft hat, wenn Grund zur Annahme besteht, dass eine Person oder ein Tier zum Schutz von Leib und Leben der Hilfe bedarf.
+<sup>1</sup> Die Polizei kann nicht allgemein zugängliche Räumlichkeiten auch ohne Einwilligung der berechtigten Person betreten und durchsuchen, wenn \*
 
-### 2.2.5. Sicherstellung
+- a) \* dies zur Abwehr einer gegenwärtigen erheblichen Gefahr für Leib und Leben oder für die Freiheit einer Person notwendig ist;
+- b) \* dies zum Schutz von Tieren und wertvollen Gegenständen notwendig ist;
+- c) \* der dringende Verdacht besteht, dass sich dort eine Person befindet, die in Gewahrsam zu nehmen ist;
+- d) \* der dringende Verdacht besteht, dass die berechtigte Person gestorben ist.
+
+<sup>2</sup> Soweit es die Umstände zulassen, betritt und durchsucht die Polizei die nicht allgemein zugänglichen Räumlichkeiten in Anwesenheit der berechtigten Person. Ist diese abwesend, ist nach Möglichkeit ein volljähriges Familienmitglied oder eine andere geeignete Person beizuziehen. \*
+
+<sup>3</sup> Die Polizei informiert die berechtigte Person oder ihre Vertretung über den Grund der Durchsuchung, soweit dadurch der Zweck der Massnahme nicht vereitelt wird. \*
+
+### 2.2.5. Sicherstellung von Tieren und Gegenständen \*
 
 ###### § 27 Gründe, Vorgehen
 
-<sup>1</sup> Die Polizei kann Tiere und Sachen sicherstellen, um eine Gefahr für die öffentliche Sicherheit und Ordnung abzuwehren oder eine eingetretene Störung zu beseitigen.
+<sup>1</sup> Die Polizei kann Tiere und Gegenstände sicherstellen, um \*
 
-<sup>2</sup> Sie verfügt die Sicherstellung, soweit die betroffene Person bekannt ist.
+- a) \* eine Straftat zu verhindern;
+- b) \* eine Gefahr für die öffentliche Sicherheit und Ordnung abzuwehren oder eine eingetretene Störung zu beseitigen;
+- c) \* die Eigentumsverhältnisse zu klären.
 
-###### § 28 Herausgabe und Weitergabe sichergestellter Tiere und Sachen
+<sup>2</sup> Die Polizei teilt der Person, bei der das Tier oder der Gegenstand sichergestellt wird, mit einer Verfügung unverzüglich den Grund der Sicherstellung mit. \*
 
-<sup>1</sup> Sobald die Voraussetzungen für die Sicherstellung weggefallen sind, wird das Tier oder die Sache der Person herausgegeben, bei der das Tier oder die Sache sichergestellt wurde.
+###### § 28 Herausgabe, Weitergabe \*
 
-<sup>2</sup> Wurde das Tier oder die Sache nicht bei einer bestimmten Person sichergestellt, ist die berechtigte Person nicht bekannt oder verweigert sie die Rücknahme, gibt die Polizei das Tier oder die Sache der Gemeinde weiter, auf deren Gebiet das Tier oder die Sache sichergestellt worden ist.
+<sup>1</sup> Das Tier oder der Gegenstand wird der Person herausgegeben, bei der es bzw. er sichergestellt wurde, \*
 
-###### § 29 Tötung sichergestellter Tiere, Vernichtung sichergestellter Sachen
+- a) \* sobald die Gründe für die Sicherstellung weggefallen;
+- b) \* und die Kosten gemäss § 30 Abs. 1 dieses Gesetzes bezahlt sind. Vorbehalten bleibt § 30 Abs. 2 dieses Gesetzes.
+
+<sup>2</sup> Wurde das Tier oder der Gegenstand nicht bei einer bestimmten Person sichergestellt, ist die berechtigte Person nicht bekannt oder verweigert sie die Rücknahme, kann die Polizei das Tier oder den Gegenstand der Gemeinde weitergeben, auf deren Gebiet die Sicherstellung erfolgte. \*
+
+###### § 29 Verwertung \*
+
+<sup>1</sup> Die Polizei kann ein sichergestelltes Tier oder einen sichergestellten Gegenstand verwerten oder verwerten lassen, wenn \*
+
+- a) \* niemand Anspruch auf das Tier oder den Gegenstand erhebt;
+- b) \* die berechtigte Person das Tier oder den Gegenstand trotz Aufforderung nicht innert angemessener Frist abholt;
+- c) \* die Kosten gemäss § 30 Abs. 1 dieses Gesetzes nicht bezahlt sind oder die Regelung nach § 30 Abs. 2 dieses Gesetzes zur Anwendung gelangte;
+- d) \* das Tier oder der Gegenstand rasch an Wert verliert;
+- e) \* der Unterhalt und die Pflege des Tiers oder die Aufbewahrung des Gegenstands mit unverhältnismässig hohen Kosten oder Schwierigkeiten verbunden sind.
+
+<sup>2</sup> Resultiert aus der Verwertung ein Erlös, ist dieser der berechtigen Person nach Abzug der Kosten gemäss § 30 dieses Gesetzes herauszugeben, sofern sie ihn innert fünf Jahren verlangt; andernfalls fällt er in die Staatskasse. \*
+
+- a) \* …
+- b) \* …
+
+###### § 29a \* Tötung des Tiers, Vernichtung des Gegenstands
 
 <sup>1</sup> Die Polizei kann ein sichergestelltes Tier töten bzw. töten lassen, wenn dies zur Abwehr einer Gefahr für die öffentliche Sicherheit und Ordnung erforderlich ist.
 
-<sup>2</sup> Die Polizei kann eine sichergestellte Sache unverzüglich vernichten, wenn
+<sup>2</sup> Die Polizei kann einen sichergestellten Gegenstand unverzüglich vernichten, wenn
 
-- a) die Voraussetzungen für die Weitergabe an die zuständige Gemeinde zwar erfüllt sind, die Sache aber bereits wertlos ist;
+- a) die Voraussetzungen für die Weitergabe an die zuständige Gemeinde zwar erfüllt sind, der Gegenstand aber bereits wertlos ist;
 - b) dies zur Abwehr einer Gefahr für die öffentliche Sicherheit und Ordnung erforderlich ist.
 
 ###### § 30 Kosten
 
-<sup>1</sup> Die Polizei auferlegt die Kosten der Sicherstellung, des Unterhalts des Tiers oder der Aufbewahrung der Sache derjenigen Person, der das Tier oder die Sache herausgegeben wird bzw. herausgegeben werden könnte.
+<sup>1</sup> Die Polizei auferlegt die Kosten der Sicherstellung, des Unterhalts des Tiers oder der Aufbewahrung des Gegenstands, der Verwertung, der Tötung eines Tiers oder der Vernichtung eines Gegenstands derjenigen Person, der das Tier oder der Gegenstand herausgegeben wird bzw. herausgegeben werden könnte. \*
 
 <sup>2</sup> In begründeten Einzelfällen kann die Polizei von der Auferlegung der Kosten absehen.
 
@@ -346,7 +443,7 @@ Die betroffene Person kann von der Polizei formlos innert fünf Tagen seit der m
 
 ###### § 33 Unmittelbarer Zwang
 
-<sup>1</sup> Die Polizei kann zur Erfüllung ihrer Aufgaben im Rahmen der Verhältnismässigkeit unmittelbaren Zwang gegen Personen, Tiere oder Sachen anwenden und geeignete Hilfsmittel und Waffen einsetzen.
+<sup>1</sup> Die Polizei kann zur Erfüllung ihrer Aufgaben im Rahmen der Verhältnismässigkeit unmittelbaren Zwang gegen Personen, Tiere oder Gegenstände anwenden und geeignete Hilfsmittel und Waffen einsetzen. \*
 
 <sup>2</sup> Der Regierungsrat bezeichnet die zulässigen Waffen- und Munitionstypen.
 
@@ -359,7 +456,7 @@ Die betroffene Person kann von der Polizei formlos innert fünf Tagen seit der m
 <sup>1</sup> Die Polizei kann eine Person fesseln, wenn diese
 
 - a) tätlich Widerstand leistet;
-- b) den begründeten Verdacht erweckt, sie werde Menschen angreifen oder Tiere oder Sachen beschädigen;
+- b) \* den begründeten Verdacht erweckt, sie werde Menschen angreifen oder Tieren oder Gegenständen Schaden zufügen;
 - c) begründeten Fluchtverdacht erregt oder wenn zu befürchten ist, sie könnte befreit werden;
 - d) gegen Anwesende Drohungen ausstösst, deren unmittelbare Verwirklichung zu befürchten ist;
 - e) als gefährlich bekannt ist oder als gefährlich erscheint;
@@ -383,7 +480,7 @@ Die betroffene Person kann von der Polizei formlos innert fünf Tagen seit der m
 
 <sup>3</sup> In Fällen, in denen der Schusswaffengebrauch angezeigt ist, kann ein Warnschuss abgegeben werden, wenn ein Warnruf nicht zum Erfolg führte oder besondere Umstände den Warnruf zum vornherein als aussichtslos erscheinen lassen.
 
-<sup>4</sup> Sofern es die Umstände erfordern, kann die Schusswaffe auch gegen Tiere und Sachen eingesetzt werden.
+<sup>4</sup> Sofern es die Umstände erfordern, kann die Schusswaffe auch gegen Tiere und Gegenstände eingesetzt werden. \*
 
 # 3. Datenschutz
 
@@ -397,7 +494,67 @@ Die betroffene Person kann von der Polizei formlos innert fünf Tagen seit der m
 
 <sup>1</sup> Die Polizei beschafft sich die Daten bei der betroffenen Person oder für diese erkennbar, es sei denn, dass dadurch die Erfüllung der polizeilichen Aufgabe ernsthaft gefährdet ist oder die Datenbeschaffung bei der betroffenen Person in keinem Verhältnis zum Aufwand steht.
 
-<sup>2</sup> Ist die Datenbeschaffung für die betroffene Person nicht erkennbar, informiert sie die Polizei nachträglich, sobald der Zweck, wofür die Daten erhoben wurden, dies zulässt. Von der nachträglichen Information kann abgesehen werden, wenn dadurch die Erfüllung der polizeilichen Aufgaben ernsthaft gefährdet ist, zum Schutz überwiegender öffentlicher oder privater Interessen oder wenn die nachträgliche Information der betroffenen Person in keinem Verhältnis zum Aufwand steht.
+<sup>2</sup> … \*
+
+###### § 38a \* Informationspflicht – Grundsätze
+
+<sup>1</sup> Die Polizei ist verpflichtet, die betroffene Person über die Datenbeschaffung zu informieren, insbesondere wenn die Daten bei Dritten oder für die betroffene Person nicht erkennbar erhoben werden.
+
+<sup>2</sup> Die Information hat zu erfolgen, sobald der Zweck, wofür die Daten erhoben wurden, dies zulässt und kein Grund für eine Einschränkung der Informationspflicht vorliegt.
+
+<sup>3</sup> Der betroffenen Person sind mindestens mitzuteilen:
+
+- a) das verantwortliche Organ der entsprechenden Datensammlung;
+- b) der Zweck des Bearbeitens;
+- c) das Daten empfangende Organ, wenn eine Datenbekanntgabe vorgesehen ist.
+
+###### § 38b \* Informationspflicht – Wegfall der Informationspflicht
+
+<sup>1</sup> Die Informationspflicht der Polizei entfällt, wenn einer der folgenden Fälle vorliegt:
+
+- a) die betroffene Person ist bereits informiert;
+- b) ein formelles Gesetz sieht dies ausdrücklich vor;
+- c) das Organ, bei welchem die Daten erhoben wurden, verlangt dies ausdrücklich, gestützt auf die für das Organ massgebende Gesetzgebung;
+- d) die Erfüllung der polizeilichen Aufgaben ist durch die Information ernsthaft gefährdet;
+- e) die Information ist nicht oder nur mit unverhältnismässigem Aufwand möglich;
+- f) es handelt sich um Journaleintragungen.
+
+###### § 38c \* Informationspflicht – Einschränkung der Informationspflicht
+
+<sup>1</sup> Die Polizei verweigert die Information, schränkt sie ein oder schiebt sie auf, wenn
+
+- a) dies wegen überwiegender öffentlicher oder privater Interessen erforderlich ist;
+- b) oder die Information den Zweck einer Strafuntersuchung oder eines anderen Untersuchungsverfahrens in Frage stellt.
+
+<sup>2</sup> Sie hält den Grund für die Einschränkung der Informationspflicht gemäss Abs. 1 fest.
+
+<sup>3</sup> Sobald der Grund der Verweigerung, Einschränkung oder Aufschiebung wegfällt, kommt die Polizei ihrer Informationspflicht nach.
+
+###### § 38d \* Auskunfts- und Einsichtsrecht – Umfang
+
+<sup>1</sup> Jede betroffene Person kann bei der Polizei schriftlich Auskunft verlangen,
+
+- a) ob die Polizei Daten über sie bearbeitet und gegebenenfalls welche Daten;
+- b) ob die Polizei Daten über sie mit in- oder ausländischen Organen austauscht, ausgetauscht oder zum Austausch bereitgestellt hat;
+- c) zu welchem Zweck die Polizei Daten über sie bearbeitet.
+
+<sup>2</sup> Werden Daten im In- oder Ausland ausgetauscht oder zum Austausch bereitgestellt, teilt die Polizei der Gesuch stellenden Person mit, an wen sie die Daten übermittelt oder für wen sie die Daten zum Austausch bereitgestellt hat.
+
+<sup>3</sup> Wer Auskunft verlangt, darf auch Einsicht in ihre bzw. seine Daten nehmen, soweit dies nicht eingeschränkt ist.
+
+###### § 38e \* Auskunfts- und Einsichtsrecht – Einschränkung
+
+<sup>1</sup> Die Polizei verweigert die Auskunft, schränkt sie ein oder schiebt sie auf, soweit
+
+- a) ein formelles Gesetz dies vorsieht;
+- b) dies wegen überwiegender öffentlicher oder privater Interessen erforderlich ist;
+- c) dadurch die Erfüllung der polizeilichen Aufgaben ernsthaft gefährdet ist;
+- d) die Auskunft den Zweck einer Strafuntersuchung oder eines anderen Untersuchungsverfahrens in Frage stellt;
+- e) es sich um Journaleintragungen handelt.
+
+<sup>2</sup> Die Polizei gibt an, aufgrund welcher der in Abs. 1 aufgeführten Bestimmung sie die Auskunft verweigert, einschränkt oder aufschiebt.
+
+<sup>3</sup> Sobald der Grund für die Verweigerung, Einschränkung oder Aufschiebung der Auskunft wegfällt, muss die Polizei die Auskunft erteilen.
 
 ###### § 39 Datenaustausch
 
@@ -417,7 +574,7 @@ Die betroffene Person kann von der Polizei formlos innert fünf Tagen seit der m
 
 <sup>3</sup> Die Sicherheitsdirektion bezeichnet die Stellen der Polizei, denen eine Abruf- und/oder Eingabeberechtigung in die einzelnen Datenbearbeitungssysteme erteilt wird.
 
-<sup>4</sup> Der Regierungsrat bezeichnet die Datenbearbeitungssysteme, die gemäss § 39 Abs. 2 online abrufbar sind, sowie die zum Abruf berechtigten Stellen und den Umfang ihrer Abrufberechtigung.
+<sup>4</sup> … \*
 
 ###### § 41 Datenbearbeitungssysteme des Bundes
 
@@ -433,11 +590,28 @@ Die betroffene Person kann von der Polizei formlos innert fünf Tagen seit der m
 
 <sup>1</sup> Sämtliche nicht mehr benötigten oder von Gesetzes wegen nicht zur Vernichtung bestimmten Daten werden dem Staatsarchiv zur Archivierung angeboten.
 
-<sup>2</sup> Die bei polizeilichen Sondereinsätzen erstellten Bild- und Tonaufnahmen vernichtet die Polizei ein Jahr nach deren Erstellung, sofern die Aufnahmen nicht zu Beweiszwecken in Straf-, Staatshaftungs- oder Aufsichtsbeschwerdeverfahren oder anonymisiert zur polizeiinternen Schulung dienen.
+<sup>2</sup> … \*
 
-<sup>3</sup> Die vom Staatsarchiv als nicht archivwürdig bezeichneten Daten vernichtet die Polizei unverzüglich.
+<sup>3</sup> Die vom Staatsarchiv als nicht archivwürdig bezeichneten Daten vernichtet die Polizei unverzüglich. \*
 
-<sup>4</sup> Aufzeichnungsmaterial aus verdeckten Vorermittlungen vernichtet die Polizei spätestens nach 100 Tagen, sofern sie nicht in einem eingeleiteten Strafverfahren weiterverwendet werden. \*
+<sup>4</sup> … \*
+
+<sup>5</sup> Die Polizei vernichtet Daten, ohne sie dem Staatsarchiv anzubieten, soweit dies durch Rechtsvorschriften verlangt wird, die dem Archivgesetz vorgehen. \*
+
+###### § 43a \* Vernichtung von Aufzeichnungen
+
+<sup>1</sup> Die bei polizeilichen Spezialeinsätzen und bei Sportveranstaltungen erstellten Bild- und Tonaufnahmen vernichtet die Polizei ein Jahr nach deren Erstellung, sofern die Aufnahmen nicht zu Beweiszwecken in Straf-, Staatshaftungs- oder Verwaltungsverfahren oder anonymisiert zur polizeiinternen Schulung dienen.
+
+<sup>2</sup> Aufzeichnungsmaterial aus polizeilichen Observationen, verdeckten Vorermittlungen sowie Überwachungen ausserhalb von Strafverfahren vernichtet die Polizei spätestens nach 180 Tagen, sofern sie nicht in einem eingeleiteten Strafverfahren weiterverwendet werden.
+
+###### § 43b \* Verhinderung der Vernichtung von Daten im Interesse der betroffenen Person
+
+<sup>1</sup> Die Polizei vernichtet Daten nicht,
+
+- a) wenn berechtigter Grund zur Annahme besteht, dass eine Datenvernichtung die schutzwürdigen Interessen der betroffenen Person beeinträchtigt;
+- b) oder wenn die betroffene Person ein schutzwürdiges Interesse nachweist, das der Vernichtung ihrer Daten entgegensteht.
+
+<sup>2</sup> Die Polizei darf diese Daten nur zu demjenigen Zweck bearbeiten, der ihrer Vernichtung entgegenstand.
 
 ###### § 44 Personenbezogener Informationsbericht
 
@@ -455,23 +629,41 @@ Die betroffene Person kann von der Polizei formlos innert fünf Tagen seit der m
 
 # 4. Rechtspflege
 
-###### § 45 Rechtspflege
+###### § 45 Grundsatz \*
 
-<sup>1</sup> Die Rechtspflege richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)[^3].
+<sup>1</sup> Die Rechtspflege richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)[^10].
 
-<sup>2</sup> Beschwerden gegen Verfügungen betreffend Wegweisung und/oder Fernhaltung (§ 16), Wegweisung, Rückkehrverbot und Kontaktsperre (§ 17) sowie Verfügungen betreffend Sicherstellung (§ 27 Abs. 2) haben keine aufschiebende Wirkung, soweit dies nicht durch die Präsidentin oder den Präsidenten der Beschwerdeinstanz von Amtes wegen oder auf Gesuch hin erteilt wird. \*
+<sup>2</sup> … \*
+
+###### § 45a \* Besondere Beschwerden
+
+<sup>1</sup> Beschwerden gegen Verfügungen betreffend Wegweisung, Fernhaltung, Rückkehrverbot und Kontaktsperre (§§ 16 und 17), Verfügungen betreffend Sicherstellung (§ 27 Abs. 2) sowie Verfügungen in Anwendung von Art. 3a des Konkordats vom 15. November 2007[^11] über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen haben keine aufschiebende Wirkung, soweit dies nicht durch die Präsidentin oder den Präsidenten der Beschwerdeinstanz von Amtes wegen oder auf Gesuch hin erteilt wird. \*
+
+###### § 45b \* Verwaltungsgericht als einzige kantonale Instanz
+
+<sup>1</sup> Das Verwaltungsgericht entscheidet als einzige kantonale Instanz über die Rechtmässigkeit des Rayonverbots (Art. 4 des Konkordats vom 15. November 2007 über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen[^12]), der Meldeauflage (Art. 6 Konkordat) und des Polizeigewahrsams (Art. 8 Konkordat).
+
+<sup>2</sup> Diese Beschwerden sind dem Verwaltungsgericht innert zehn Tagen nach der Mitteilung der Verfügung schriftlich einzureichen.
 
 # 5. Schlussbestimmungen
 
+###### § 45c \* Vollzug
+
+<sup>1</sup> Der Regierungsrat regelt insbesondere
+
+- a) die polizeilichen Datenbearbeitungssysteme, die online abrufbar sind, sowie die zum Abruf berechtigten Stellen und den Umfang ihrer Abrufberechtigung;
+- b) die Zeitdauer, nach deren Ablauf die Polizei insbesondere Falldaten, Journaleintragungen und Daten im polizeilichen Berichtverarbeitungssystem vernichten muss, ohne sie dem Staatsarchiv anzubieten;
+- c) die Voraussetzungen, unter denen die Polizei Journaleintragungen bestimmten Behörden und Dienststellen mündlich oder schriftlich im Wortlaut oder zusammengefasst bekanntgeben darf.
+
 ###### § 46 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle widersprechenden Bestimmungen aufgehoben, namentlich § 1 des Gesetzes über die Kantonspolizei vom 31. Oktober 1966[^4] sowie das Gesetz über das Strafregister, die Strafkontrolle und die Erteilung von Leumundsauskünften vom 27. Oktober 1988[^5].
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle widersprechenden Bestimmungen aufgehoben, namentlich § 1 des Gesetzes über die Kantonspolizei vom 31. Oktober 1966[^13] sowie das Gesetz über das Strafregister, die Strafkontrolle und die Erteilung von Leumundsauskünften vom 27. Oktober 1988[^14].
 
-###### § 47 Änderung bisherigen Rechts[^6]
+###### § 47 Änderung bisherigen Rechts[^15]
 
 ###### § 48 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der Kantonsverfassung. Der Regierungsrat bestimmt das Inkrafttreten[^7].
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der Kantonsverfassung. Der Regierungsrat bestimmt das Inkrafttreten[^16].
 
 GS 29, 11
 
@@ -496,7 +688,94 @@ GS 29, 11
 | 29.09.2011 | 10.12.2011 | § 16 Abs. 3 | eingefügt | GS 31, 329 |
 | 29.09.2011 | 10.12.2011 | § 45 Abs. 2 | geändert | GS 31, 329 |
 | 26.01.2012 | 01.01.2013 | § 18 Abs. 5 | geändert | GS 31, 441 |
+| 02.05.2013 | 03.05.2014 | § 18b Abs. 1, a) | geändert | GS 2014/021 |
+| 02.05.2013 | 03.05.2014 | § 20 Abs. 4 | eingefügt | GS 2014/021 |
+| 02.05.2013 | 03.05.2014 | § 45a Abs. 1 | geändert | GS 2014/021 |
 | 23.05.2013 | 01.10.2013 | § 1 Abs. 3, a) | geändert | GS 2013/052 |
+| 30.01.2014 | 03.05.2014 | § 6 Abs. 2 | geändert | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 10b | eingefügt | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 10c | eingefügt | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 10d | eingefügt | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 11 Abs. 1, c) | geändert | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 17 Abs. 1 | geändert | GS 2014/017 |
+| 30.01.2014 | 03.05.2014 | § 17 Abs. 1, a) | aufgehoben | GS 2014/017 |
+| 30.01.2014 | 03.05.2014 | § 17 Abs. 1, b) | aufgehoben | GS 2014/017 |
+| 30.01.2014 | 03.05.2014 | § 17 Abs. 1, c) | aufgehoben | GS 2014/017 |
+| 30.01.2014 | 03.05.2014 | § 17 Abs. 2 | geändert | GS 2014/017 |
+| 30.01.2014 | 03.05.2014 | § 17 Abs. 2, a) | eingefügt | GS 2014/017 |
+| 30.01.2014 | 03.05.2014 | § 17 Abs. 2, b) | eingefügt | GS 2014/017 |
+| 30.01.2014 | 03.05.2014 | § 17 Abs. 2, c) | eingefügt | GS 2014/017 |
+| 30.01.2014 | 03.05.2014 | § 17 Abs. 3 | eingefügt | GS 2014/017 |
+| 30.01.2014 | 03.05.2014 | § 17a | eingefügt | GS 2014/017 |
+| 30.01.2014 | 03.05.2014 | § 18 Abs. 1, c) | aufgehoben | GS 2014/017 |
+| 30.01.2014 | 03.05.2014 | § 18 Abs. 2 | geändert | GS 2014/017 |
+| 30.01.2014 | 03.05.2014 | § 18a | eingefügt | GS 2014/017 |
+| 30.01.2014 | 03.05.2014 | Titel 2.2.2a. | eingefügt | GS 2014/018 |
+| 30.01.2014 | 03.05.2014 | § 18b | eingefügt | GS 2014/018 |
+| 30.01.2014 | 03.05.2014 | § 18c | eingefügt | GS 2014/018 |
+| 30.01.2014 | 03.05.2014 | § 19 Abs. 1, b) | geändert | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | Titel 2.2.4. | geändert | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 21 Abs. 1, c) | geändert | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 22 Abs. 1 | geändert | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 22 Abs. 1, a) | geändert | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 22 Abs. 1, d) | aufgehoben | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 22 Abs. 1, e) | geändert | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 22 Abs. 1, f) | geändert | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 22 Abs. 1, g) | geändert | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 22 Abs. 2 | eingefügt | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 23 Abs. 1 | geändert | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 26 | Titel geändert | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 26 Abs. 1 | geändert | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 26 Abs. 1, a) | eingefügt | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 26 Abs. 1, b) | eingefügt | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 26 Abs. 1, c) | eingefügt | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 26 Abs. 1, d) | eingefügt | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 26 Abs. 2 | eingefügt | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 26 Abs. 3 | eingefügt | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | Titel 2.2.5. | geändert | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 27 Abs. 1 | geändert | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 27 Abs. 1, a) | eingefügt | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 27 Abs. 1, b) | eingefügt | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 27 Abs. 1, c) | eingefügt | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 27 Abs. 2 | geändert | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 28 | Titel geändert | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 28 Abs. 1 | geändert | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 28 Abs. 1, a) | eingefügt | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 28 Abs. 1, b) | eingefügt | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 28 Abs. 2 | geändert | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 29 | Titel geändert | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 29 Abs. 1 | geändert | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 29 Abs. 1, a) | eingefügt | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 29 Abs. 1, b) | eingefügt | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 29 Abs. 1, c) | eingefügt | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 29 Abs. 1, d) | eingefügt | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 29 Abs. 1, e) | eingefügt | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 29 Abs. 2 | geändert | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 29 Abs. 2, a) | aufgehoben | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 29 Abs. 2, b) | aufgehoben | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 29a | eingefügt | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 30 Abs. 1 | geändert | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 33 Abs. 1 | geändert | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 35 Abs. 1, b) | geändert | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 36 Abs. 4 | geändert | GS 2014/016 |
+| 30.01.2014 | 03.05.2014 | § 38 Abs. 2 | aufgehoben | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 38a | eingefügt | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 38b | eingefügt | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 38c | eingefügt | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 38d | eingefügt | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 38e | eingefügt | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 40 Abs. 4 | aufgehoben | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 43 Abs. 2 | aufgehoben | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 43 Abs. 3 | geändert | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 43 Abs. 4 | aufgehoben | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 43 Abs. 5 | eingefügt | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 43a | eingefügt | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 43b | eingefügt | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 45 | Titel geändert | GS 2014/018 |
+| 30.01.2014 | 03.05.2014 | § 45 Abs. 2 | aufgehoben | GS 2014/018 |
+| 30.01.2014 | 03.05.2014 | § 45a | eingefügt | GS 2014/018 |
+| 30.01.2014 | 03.05.2014 | § 45b | eingefügt | GS 2014/018 |
+| 30.01.2014 | 03.05.2014 | § 45c | eingefügt | GS 2014/015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -507,7 +786,12 @@ GS 29, 11
 | § 1 Abs. 3, a) | 24.02.2011 | 01.06.2011 | eingefügt | GS 31, 131 |
 | § 1 Abs. 3, a) | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
 | § 1 Abs. 3, b) | 24.02.2011 | 01.06.2011 | eingefügt | GS 31, 131 |
+| § 6 Abs. 2 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/016 |
 | § 10a | 07.07.2011 | 07.09.2011 | eingefügt | GS 31, 249 |
+| § 10b | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/016 |
+| § 10c | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/016 |
+| § 10d | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/016 |
+| § 11 Abs. 1, c) | 30.01.2014 | 03.05.2014 | geändert | GS 2014/016 |
 | § 16 Abs. 1 | 29.09.2011 | 10.12.2011 | geändert | GS 31, 329 |
 | § 16 Abs. 1, a) | 29.09.2011 | 10.12.2011 | geändert | GS 31, 329 |
 | § 16 Abs. 1, b) | 29.09.2011 | 10.12.2011 | geändert | GS 31, 329 |
@@ -517,14 +801,105 @@ GS 29, 11
 | § 16 Abs. 1, f) | 29.09.2011 | 10.12.2011 | eingefügt | GS 31, 329 |
 | § 16 Abs. 2 | 29.09.2011 | 10.12.2011 | eingefügt | GS 31, 329 |
 | § 16 Abs. 3 | 29.09.2011 | 10.12.2011 | eingefügt | GS 31, 329 |
+| § 17 Abs. 1 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/017 |
+| § 17 Abs. 1, a) | 30.01.2014 | 03.05.2014 | aufgehoben | GS 2014/017 |
+| § 17 Abs. 1, b) | 30.01.2014 | 03.05.2014 | aufgehoben | GS 2014/017 |
+| § 17 Abs. 1, c) | 30.01.2014 | 03.05.2014 | aufgehoben | GS 2014/017 |
+| § 17 Abs. 2 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/017 |
+| § 17 Abs. 2, a) | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/017 |
+| § 17 Abs. 2, b) | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/017 |
+| § 17 Abs. 2, c) | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/017 |
+| § 17 Abs. 3 | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/017 |
+| § 17a | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/017 |
+| § 18 Abs. 1, c) | 30.01.2014 | 03.05.2014 | aufgehoben | GS 2014/017 |
+| § 18 Abs. 2 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/017 |
 | § 18 Abs. 5 | 26.01.2012 | 01.01.2013 | geändert | GS 31, 441 |
+| § 18a | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/017 |
+| Titel 2.2.2a. | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/018 |
+| § 18b | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/018 |
+| § 18b Abs. 1, a) | 02.05.2013 | 03.05.2014 | geändert | GS 2014/021 |
+| § 18c | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/018 |
+| § 19 Abs. 1, b) | 30.01.2014 | 03.05.2014 | geändert | GS 2014/016 |
+| § 20 Abs. 4 | 02.05.2013 | 03.05.2014 | eingefügt | GS 2014/021 |
+| Titel 2.2.4. | 30.01.2014 | 03.05.2014 | geändert | GS 2014/016 |
+| § 21 Abs. 1, c) | 30.01.2014 | 03.05.2014 | geändert | GS 2014/016 |
+| § 22 Abs. 1 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/016 |
+| § 22 Abs. 1, a) | 30.01.2014 | 03.05.2014 | geändert | GS 2014/016 |
+| § 22 Abs. 1, d) | 30.01.2014 | 03.05.2014 | aufgehoben | GS 2014/016 |
+| § 22 Abs. 1, e) | 30.01.2014 | 03.05.2014 | geändert | GS 2014/016 |
+| § 22 Abs. 1, f) | 30.01.2014 | 03.05.2014 | geändert | GS 2014/016 |
+| § 22 Abs. 1, g) | 30.01.2014 | 03.05.2014 | geändert | GS 2014/016 |
+| § 22 Abs. 2 | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/016 |
+| § 23 Abs. 1 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/016 |
+| § 26 | 30.01.2014 | 03.05.2014 | Titel geändert | GS 2014/016 |
+| § 26 Abs. 1 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/016 |
+| § 26 Abs. 1, a) | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/016 |
+| § 26 Abs. 1, b) | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/016 |
+| § 26 Abs. 1, c) | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/016 |
+| § 26 Abs. 1, d) | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/016 |
+| § 26 Abs. 2 | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/016 |
+| § 26 Abs. 3 | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/016 |
+| Titel 2.2.5. | 30.01.2014 | 03.05.2014 | geändert | GS 2014/016 |
+| § 27 Abs. 1 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/016 |
+| § 27 Abs. 1, a) | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/016 |
+| § 27 Abs. 1, b) | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/016 |
+| § 27 Abs. 1, c) | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/016 |
+| § 27 Abs. 2 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/016 |
+| § 28 | 30.01.2014 | 03.05.2014 | Titel geändert | GS 2014/016 |
+| § 28 Abs. 1 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/016 |
+| § 28 Abs. 1, a) | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/016 |
+| § 28 Abs. 1, b) | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/016 |
+| § 28 Abs. 2 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/016 |
+| § 29 | 30.01.2014 | 03.05.2014 | Titel geändert | GS 2014/016 |
+| § 29 Abs. 1 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/016 |
+| § 29 Abs. 1, a) | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/016 |
+| § 29 Abs. 1, b) | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/016 |
+| § 29 Abs. 1, c) | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/016 |
+| § 29 Abs. 1, d) | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/016 |
+| § 29 Abs. 1, e) | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/016 |
+| § 29 Abs. 2 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/016 |
+| § 29 Abs. 2, a) | 30.01.2014 | 03.05.2014 | aufgehoben | GS 2014/016 |
+| § 29 Abs. 2, b) | 30.01.2014 | 03.05.2014 | aufgehoben | GS 2014/016 |
+| § 29a | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/016 |
+| § 30 Abs. 1 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/016 |
+| § 33 Abs. 1 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/016 |
+| § 35 Abs. 1, b) | 30.01.2014 | 03.05.2014 | geändert | GS 2014/016 |
+| § 36 Abs. 4 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/016 |
+| § 38 Abs. 2 | 30.01.2014 | 03.05.2014 | aufgehoben | GS 2014/015 |
+| § 38a | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/015 |
+| § 38b | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/015 |
+| § 38c | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/015 |
+| § 38d | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/015 |
+| § 38e | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/015 |
+| § 40 Abs. 4 | 30.01.2014 | 03.05.2014 | aufgehoben | GS 2014/015 |
+| § 43 Abs. 2 | 30.01.2014 | 03.05.2014 | aufgehoben | GS 2014/015 |
+| § 43 Abs. 3 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
 | § 43 Abs. 4 | 07.07.2011 | 07.09.2011 | eingefügt | GS 31, 249 |
+| § 43 Abs. 4 | 30.01.2014 | 03.05.2014 | aufgehoben | GS 2014/015 |
+| § 43 Abs. 5 | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/015 |
+| § 43a | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/015 |
+| § 43b | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/015 |
+| § 45 | 30.01.2014 | 03.05.2014 | Titel geändert | GS 2014/018 |
 | § 45 Abs. 2 | 29.09.2011 | 10.12.2011 | geändert | GS 31, 329 |
+| § 45 Abs. 2 | 30.01.2014 | 03.05.2014 | aufgehoben | GS 2014/018 |
+| § 45a | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/018 |
+| § 45a Abs. 1 | 02.05.2013 | 03.05.2014 | geändert | GS 2014/021 |
+| § 45b | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/018 |
+| § 45c | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/015 |
 
 [^1]: BGS 111.1
 [^2]: SR 312.0
-[^3]: BGS 162.1
-[^4]: GS 19, 233
-[^5]: GS 23, 239
-[^6]: Die Änderungen werden hier nicht abgedruckt. Sie sind bei den entsprechenden Erlassen publiziert.
-[^7]: Inkrafttreten am 1. Jan. 2008.
+[^3]: SR 780.1
+[^4]: SR 312.0
+[^5]: SR 210
+[^6]: BGS 511.3
+[^7]: SR 120
+[^8]: BGS 511.3
+[^9]: DNA-Profil-Gesetz (SR 363); DNA-Profil-Verordnung (SR 363.1)
+[^10]: BGS 162.1
+[^11]: BGS 511.3
+[^12]: BGS 511.3
+[^13]: GS 19, 233
+[^14]: GS 23, 239
+[^15]: Die Änderungen werden hier nicht abgedruckt. Sie sind bei den entsprechenden Erlassen publiziert.
+[^16]: Inkrafttreten am 1. Jan. 2008.
