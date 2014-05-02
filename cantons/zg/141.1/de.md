@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "141.1"
 title: "Kantonsratsbeschluss über die Geschäftsordnung des Kantonsrats"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/110451/de"
+version: "2014-05-03"
+source: "https://www.lexfind.ch/tolv/110456/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20641"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Kantonsratsbeschluss über die Geschäftsordnung des
 Kantonsrates
-Vom 1. Dezember 1932 (Stand 1. Januar 2012)
+Vom 1. Dezember 1932 (Stand 3. Mai 2014)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf die §§ 38–44 der Kantonsverfassung1), *
@@ -25,10 +25,8 @@ beschliesst:
 § 1
 Einberufung
 1
-Der neugewählte Kantonsrat wird im Monat Dezember nach der Wahl
-vom Regierungsrat zur konstituierenden Sitzung einberufen. Für die erste
-Sitzung ist nebst der Tagesordnung ein Verzeichnis aller beim Kantonsrat
-hängigen Geschäfte beizulegen. *
+Der neugewählte Kantonsrat wird im Monat Dezember nach der Wahl vom
+Regierungsrat zur konstituierenden Sitzung einberufen. Für die erste Sitzung ist nebst der Tagesordnung ein Verzeichnis aller beim Kantonsrat hängigen Geschäfte beizulegen. *
 2
 Der abtretende Kantonsrat bleibt in seiner Stellung, bis der neue sich konstituiert hat.
 § 2
@@ -71,7 +69,8 @@ Gelöbnis zu leisten, erlischt sein Mandat.
 4
 Wer den Eid leistet, spricht stehend und mit erhobenen Schwurfingern die
 Worte: «Ich schwöre es»; wer das Gelöbnis ablegt, spricht stehend die Worte: «Ich gelobe es».
-§ 5bis * Eides- und Gelöbnisformel
+§ 5bis *
+Eides- und Gelöbnisformel
 1
 Die Eidesformel lautet: «Ich schwöre, die Verfassung und die Gesetze des
 Bundes und des Kantons getreu zu befolgen, die Rechte und Freiheiten des
@@ -92,10 +91,10 @@ zu fördern und überhaupt allen amtlichen Pflichten gewissenhaft nachzukommen. 
 § 6*
 Zusammensetzung und Aufgaben des Büros
 1
-Das Büro des Rates besteht aus dem Präsidenten, dem Vizepräsidenten
-und zwei Stimmenzählern, die für zwei Jahre gewählt werden, sowie den
-Vorsitzenden der Fraktionen. Der Landschreiber, allenfalls der stellvertretende Landschreiber, nimmt an den Sitzungen des Büros mit beratender
-Stimme teil. *
+Das Büro des Rates besteht aus dem Präsidenten, dem Vizepräsidenten und
+zwei Stimmenzählern, die für zwei Jahre gewählt werden, sowie den Vorsitzenden der Fraktionen. Der Landschreiber, allenfalls der stellvertretende
+Landschreiber, nimmt an den Sitzungen des Büros mit beratender Stimme
+teil. *
 2
 Das Büro legt nach Fühlungnahme mit dem Regierungsrat die Sitzungsdaten und das Arbeitsprogramm des Rates fest. Es wacht darüber, dass die
 dem Regierungsrat und den Kommissionen überwiesenen Geschäfte ohne
@@ -259,16 +258,18 @@ ihre Aufsichtstätigkeit, bevor sie zur Beratung zusammentreten. *
 § 19 *
 Justizprüfungskommission
 1
-Die Justizprüfungskommission prüft die Rechenschaftsberichte des Obergerichts und des Verwaltungsgerichts sowie den Tätigkeitsbericht der Ombudsperson. *
+Die Justizprüfungskommission prüft die Rechenschaftsberichte des Obergerichts und des Verwaltungsgerichts sowie die Tätigkeitsberichte der oder
+des Datenschutzbeauftragten und der Ombudsperson. *
 2
 Der Justizprüfungskommission obliegen ausserdem:
 a) die Prüfung der Begnadigungsgesuche;
 b) die Begutachtung von Petitionen, sofern diese vom Kantonsrat nicht
 der Regierung zur Berichterstattung und Antragstellung oder zur direkten Erledigung überwiesen werden;
 c) * die Oberaufsicht über den Strafvollzug;
-d) * die Vorbereitung der Wahl der Ombudsperson und deren Stellvertretung durch den Kantonsrat.
-e) * die Vorbereitung der Wahl der Mitglieder, der Präsidentin oder des
-Präsidenten und deren Stellvertretungen für die Schätzungskommission durch den Kantonsrat.
+d) * die Vorbereitung der Wahl der oder des Datenschutzbeauftragten sowie der Ombudsperson und deren Stellvertretung durch den Kantonsrat;
+e) * …
+f) * der Entscheid über die Entbindung vom Amtsgeheimnis der oder des
+Datenschutzbeauftragten, der Ombudsperson sowie deren Stellvertretungen und Mitarbeitenden.
 3
 Für die Behandlung von Geschäften aus dem Bereich der Justizgesetzgebung wird die Justizprüfungskommission um acht auf 15 Mitglieder erweitert. Die Wahl dieser zusätzlichen Mitglieder erfolgt für die ganze Amtsdauer. *
 § 19bis * Konkordatskommission
@@ -289,11 +290,13 @@ Redaktionskommission
 1
 Die Redaktionskommission besorgt die sprachliche Bereinigung der vom
 Kantonsrat durchberatenen Gesetze und Beschlüsse. Sie hat alle Änderungen dem Kantonsrat vorzulegen.
-
 7
 
 141.1
-§ 20bis * …
+§ 20bis *
+
+…
+
 § 21 *
 
 Nichtständige Kommissionen, besondere
@@ -312,7 +315,8 @@ Kommission die gestellten Aufgaben rechtzeitig erfüllt. Als Mitglieder der
 Kommissionen können nur Mitglieder des Kantonsrates gewählt werden.
 2
 Die Fraktionen sollen in den Kommissionen angemessen, d.h. proportional
-zur Anzahl ihrer Parlamentssitze, vertreten sein. Die Zuteilung der Kommissionssitze erfolgt auf Antrag der Fraktionschefkonferenz in sinngemässer Anwendung der §§ 46 und 47 des Gesetzes über die Wahlen und Abstimmungen1). *
+zur Anzahl ihrer Parlamentssitze, vertreten sein. Die Zuteilung der Kommissionssitze erfolgt auf Antrag der Fraktionschefkonferenz in sinngemässer
+Anwendung der §§ 46 und 47 des Gesetzes über die Wahlen und Abstimmungen1). *
 2bis
 In die Kommissionen sind auch Ratsmitglieder wählbar, die keiner Fraktion angehören. Eine Gruppe von mindestens drei Ratsmitgliedern kann eine
 Fraktion bilden, in dem sie sich als solche konstituiert und beim Büro anmeldet. *
@@ -393,7 +397,9 @@ beruft der Präsident den Rat ein, wenn der Regierungsrat oder ein Viertel
 der Ratsmitglieder es unter Angabe der Gründe schriftlich verlangen.
 2
 Sitzungstermine und Beratungsgegenstände werden in der Regel zweimal,
-erstmals mindestens 10 Tage vor der Sitzung, im Amtsblatt bekanntgegeben. Ausserdem stellt die Staatskanzlei den Ratsmitgliedern eine schriftliche Einladung zu. *
+erstmals mindestens 10 Tage vor der Sitzung, im Amtsblatt bekanntgegeben.
+Ausserdem stellt die Staatskanzlei den Ratsmitgliedern eine schriftliche
+Einladung zu. *
 § 28
 Beginn der Sitzungen
 1
@@ -447,17 +453,17 @@ Die Wiedergabe der Verhandlungen in Radio und Fernsehen sowie Fotound Filmaufnah
 4
 Die Bewilligung kann entzogen werden, wenn sie missbraucht wird, oder
 wenn die Verhandlungen durch die Ton- und Bildaufnahmen gestört werden.
-
-11
-
-141.1
 § 32
 Präsenzpflicht
 1
 Die Mitglieder sind gehalten, allen Sitzungen und während ihrer ganzen
 Dauer beizuwohnen. Entschuldigungen sind der Staatskanzlei zuhanden des
 Ratspräsidenten bekanntzugeben. *
+11
+
+141.1
 2
+
 Die Sitzung wird mit einmaligem Namensaufruf eröffnet. Später erscheinende Mitglieder haben sich beim Standesweibel zu melden und sich in der
 Präsenzliste persönlich einzutragen. Ein Mitglied, das sich beim Namensaufruf nicht meldet oder sich nicht in die Präsenzliste eingetragen hat,
 verliert seinen Anspruch auf das Sitzungsgeld.
@@ -492,6 +498,7 @@ durch Berichte und Anträge der kantonsrätlichen Kommissionen;
 durch Motionen, Postulate und Interpellationen;
 6.
 durch Petitionen und Beschwerden.
+
 1)
 
 2)
@@ -541,8 +548,8 @@ vornherein ablehnt oder zwei Drittel der anwesenden Ratsmitglieder die sofortige
 
 Der Regierungsrat oder die Kommission des Kantonsrates haben binnen
 Jahresfrist seit der Überweisung dem Kantonsrat Bericht über die Annahme
-oder Ablehnung zu unterbreiten. In Ausnahmefällen kann der Kantonsrat
-die Frist auf Grund eines Zwischenberichtes des Regierungsrates oder der
+oder Ablehnung zu unterbreiten. In Ausnahmefällen kann der Kantonsrat die
+Frist auf Grund eines Zwischenberichtes des Regierungsrates oder der
 Kommission maximal um ein Jahr erstrecken. Liegen äussere Umstände
 vor, welche die fristgemässe Berichterstattung verunmöglichen, so kann der
 Kantonsrat die Frist aufgrund eines Zwischenberichtes des Regierungsrates
@@ -870,8 +877,7 @@ Es werden als ungültig betrachtet:
 1.
 jeder unleserliche oder zweideutige Stimmzettel;
 2.
-jeder Stimmzettel, der einen der Kandidatenbezeichnung fremden
-Vermerk enthält;
+jeder Stimmzettel, der einen der Kandidatenbezeichnung fremden Vermerk enthält;
 3.
 jede, einer nicht wählbaren Person abgegebenen Stimme.
 2
@@ -888,18 +894,16 @@ kommender Kandidat eine Wahl ablehnt.
 141.1
 2
 
-Wenn alle in der Wahl befindlichen Personen die gleiche Stimmenzahl erhalten, so entscheidet das Los, welche von ihnen aus der Wahl fällt. Das
-Los wird durch den Präsidenten gezogen. Hierauf wird mit dem Wahlgange
-fortgefahren, bis nur noch zwei Vorgeschlagene sich gegenüberstehen.
+Wenn alle in der Wahl befindlichen Personen die gleiche Stimmenzahl erhalten, so entscheidet das Los, welche von ihnen aus der Wahl fällt. Das Los
+wird durch den Präsidenten gezogen. Hierauf wird mit dem Wahlgange fortgefahren, bis nur noch zwei Vorgeschlagene sich gegenüberstehen.
 § 71
 Bestätigungswahl
 1
 Das dem Kantonsrate für Wahlen anderer Behörden zustehende Bestätigungsrecht wird in der Form ausgeübt, dass über die Bestätigung mit
 Stimmzettel durch einfaches Ja oder Nein abgestimmt wird.
 2
-Sofern das absolute Mehr im ersten Wahlgang nicht erreicht wird, kann
-auf Verlangen von 1/4 der anwesenden Mitglieder ein zweiter Wahlgang
-durchgeführt werden. *
+Sofern das absolute Mehr im ersten Wahlgang nicht erreicht wird, kann auf
+Verlangen von 1/4 der anwesenden Mitglieder ein zweiter Wahlgang durchgeführt werden. *
 3
 Wird das absolute Mehr auch im zweiten Wahlgang nicht erreicht, so hat
 die Wahlbehörde einen andern Vorschlag einzureichen. *
@@ -1365,6 +1369,10 @@ Beschluss
 27.05.2010
 30.06.2011
 30.06.2011
+30.01.2014
+30.01.2014
+30.01.2014
+30.01.2014
 
 26
 
@@ -1400,6 +1408,10 @@ Inkrafttreten
 04.08.2010
 01.01.2012
 01.01.2012
+03.05.2014
+03.05.2014
+03.05.2014
+03.05.2014
 
 Element
 § 20bis
@@ -1433,6 +1445,10 @@ Element
 § 19 Abs. 2, d)
 § 19 Abs. 2, e)
 § 49 Abs. 1
+§ 19 Abs. 1
+§ 19 Abs. 2, d)
+§ 19 Abs. 2, e)
+§ 19 Abs. 2, f)
 
 Änderung
 aufgehoben
@@ -1466,6 +1482,10 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
+aufgehoben
+eingefügt
 
 GS Fundstelle
 GS 28, 165
@@ -1499,6 +1519,10 @@ GS 30, 551
 GS 30, 551
 GS 31, 221
 GS 31, 221
+GS 2014/015
+GS 2014/015
+GS 2014/015
+GS 2014/015
 
 141.1
 
@@ -1713,9 +1737,13 @@ Element
 § 18 Abs. 6
 § 19
 § 19 Abs. 1
+§ 19 Abs. 1
 § 19 Abs. 2, c)
 § 19 Abs. 2, d)
+§ 19 Abs. 2, d)
 § 19 Abs. 2, e)
+§ 19 Abs. 2, e)
+§ 19 Abs. 2, f)
 § 19 Abs. 3
 § 19bis
 § 20
@@ -1732,10 +1760,6 @@ Element
 § 26
 § 27
 § 27 Abs. 2
-§ 29
-§ 29bis
-§ 31
-§ 31bis
 
 28
 
@@ -1756,9 +1780,13 @@ Beschluss
 06.05.2010
 31.10.1991
 27.05.2010
+30.01.2014
 25.01.2007
 27.05.2010
+30.01.2014
 30.06.2011
+30.01.2014
+30.01.2014
 24.02.2005
 28.01.2004
 31.10.1991
@@ -1775,10 +1803,6 @@ Beschluss
 29.05.1980
 29.05.1980
 31.10.1991
-31.10.1991
-28.06.1990
-31.10.1991
-29.05.1980
 
 Inkrafttreten
 01.01.2007
@@ -1797,9 +1821,13 @@ Inkrafttreten
 01.09.2011
 01.01.1992
 04.08.2010
+03.05.2014
 01.01.2008
 04.08.2010
+03.05.2014
 01.01.2012
+03.05.2014
+03.05.2014
 05.03.2005
 01.05.2004
 01.01.1992
@@ -1816,10 +1844,6 @@ Inkrafttreten
 01.07.1980
 01.07.1980
 01.01.1992
-01.01.1992
-01.01.1991
-01.01.1992
-01.07.1980
 
 Änderung
 geändert
@@ -1838,8 +1862,12 @@ eingefügt
 eingefügt
 totalrevidiert
 geändert
+geändert
 eingefügt
 eingefügt
+geändert
+eingefügt
+aufgehoben
 eingefügt
 geändert
 eingefügt
@@ -1857,10 +1885,6 @@ aufgehoben
 totalrevidiert
 totalrevidiert
 geändert
-totalrevidiert
-eingefügt
-totalrevidiert
-totalrevidiert
 
 GS Fundstelle
 GS 28, 819
@@ -1879,9 +1903,13 @@ GS 30, 735
 GS 30, 735
 GS 23, 841
 GS 30, 551
+GS 2014/015
 GS 29, 166
 GS 30, 551
+GS 2014/015
 GS 31, 221
+GS 2014/015
+GS 2014/015
 GS 28, 311
 GS 28, 15
 GS 23, 841
@@ -1898,13 +1926,13 @@ GS 23, 841
 GS 21, 423
 GS 21, 423
 GS 23, 841
-GS 23, 841
-GS 23, 627
-GS 23, 841
-GS 21, 423
 
 141.1
 Element
+§ 29
+§ 29bis
+§ 31
+§ 31bis
 § 32 Abs. 1
 § 35
 § 35 Abs. 1, 1.
@@ -1938,6 +1966,10 @@ Element
 § 73 Abs. 2
 
 Beschluss
+31.10.1991
+28.06.1990
+31.10.1991
+29.05.1980
 29.05.1980
 28.06.1990
 31.10.1991
@@ -1971,6 +2003,10 @@ Beschluss
 31.10.1991
 
 Inkrafttreten
+01.01.1992
+01.01.1991
+01.01.1992
+01.07.1980
 01.07.1980
 01.01.1991
 01.01.1992
@@ -2004,6 +2040,10 @@ Inkrafttreten
 01.01.1992
 
 Änderung
+totalrevidiert
+eingefügt
+totalrevidiert
+totalrevidiert
 geändert
 totalrevidiert
 geändert
@@ -2037,6 +2077,10 @@ geändert
 aufgehoben
 
 GS Fundstelle
+GS 23, 841
+GS 23, 627
+GS 23, 841
+GS 21, 423
 GS 21, 423
 GS 23, 627
 GS 23, 841
