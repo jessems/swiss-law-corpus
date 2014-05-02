@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "512.2"
 title: "Gesetz über die Organisation der Polizei"
 lang: "de"
-version: "2013-10-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/512.2/versions/1233/show_as_json"
+version: "2014-05-03"
+source: "https://bgs.zg.ch/api/de/texts_of_law/512.2/versions/1324/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21138"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation der Polizei
 
 (Polizei-Organisationsgesetz)
 
-Vom 30. November 2006 (Stand 1. Oktober 2013)
+Vom 30. November 2006 (Stand 3. Mai 2014)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -149,7 +149,7 @@ beschliesst:
 
 <sup>6</sup> Der Kanton Zug ersetzt den Kantonen, die auf sein Ersuchen hin Polizeikräfte zur Hilfeleistung zur Verfügung stellen, die Kosten, sofern nichts anderes bestimmt ist.
 
-# 5. Verhältnis der Einwohnergemeinden zur Polizei
+# 5. Verhältnis der Einwohnergemeinden zur Polizei und Leistungseinkäufe \*
 
 ###### § 16 Ruhe und Ordnung
 
@@ -169,6 +169,14 @@ beschliesst:
 <sup>3</sup> Der Einsatz des Verkehrskontrolldienstes und der Sicherheitsassistentinnen und Sicherheitsassistenten in den Gemeinden erfolgt gemäss den in den Verwaltungsvereinbarungen vom Gemeinderat festgelegten Leistungen.
 
 <sup>4</sup> Der Einsatz des Verkehrskontrolldienstes und/oder der Sicherheitsassistentinnen und Sicherheitsassistenten erfolgt kostendeckend, darf aber nicht gewinnorientiert ausgestaltet sein.
+
+###### § 17a \* Behörden und Dienststellen des Kantons, mit öffentlichen Aufgaben betraute Personen und Organisationen
+
+<sup>1</sup> Behörden und Dienststellen des Kantons sowie mit öffentlichen Aufgaben betraute Verkehrsbetriebe können mit der Polizei Vereinbarungen über den Beizug von Sicherheitsassistentinnen und -assistenten im Rahmen der polizeilichen Aufgaben abschliessen.
+
+<sup>2</sup> Die Sicherheitsassistentinnen und -assistenten erfüllen die in den Vereinbarungen definierten Leistungen.
+
+<sup>3</sup> Der Einsatz der Sicherheitsassistentinnen und -assistenten erfolgt kostendeckend.
 
 ###### § 18 Bussenerträge
 
@@ -212,13 +220,19 @@ beschliesst:
 
 <sup>3</sup> Kommt keine Vereinbarung zustande, wird der Anlass bewilligungspflichtig. Die Polizei kann die Bewilligung mit Bedingungen und Auflagen verbinden oder die Bewilligung verweigern. Der Entscheid ist nicht gebührenpflichtig.
 
+<sup>4</sup> Vorbehalten bleiben abweichende Bestimmungen des Konkordats vom 15. November 2007[^7] über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen. \*
+
+###### § 20a \* Wiederkehrende Anlässe
+
+<sup>1</sup> Die Polizei verlangt von Veranstaltenden wiederkehrender Anlässe die zur sicheren Durchführung nötigen Ordnungs-, Sicherheits- und Verkehrs- sowie besondere bauliche und betriebliche Massnahmen. Die Kosten solcher Massnahmen tragen die Veranstaltenden.
+
 # 7. Haftung
 
 ## 7.1. Grundsatz
 
 ###### § 21
 
-<sup>1</sup> Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des Gesetzes über die Verantwortlichkeit der Gemeinwesen, Behördemitglieder und Beamten[^7].
+<sup>1</sup> Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des Gesetzes über die Verantwortlichkeit der Gemeinwesen, Behördemitglieder und Beamten[^8].
 
 ## 7.2. Abweichende Regelungen
 
@@ -262,7 +276,7 @@ beschliesst:
 - e) \* für welche die Polizei Personentransporte (Gefangenentransporte) tätigt; davon ausgenommen sind Personentransporte im Auftrag von Verwaltung oder Rechtspflegeinstanzen des Kantons, welche nicht an Dritte weiterverrechnet werden können;
 - f) \* die aufgrund einer angeordneten fürsorgerischen Freiheitsentziehung in eine geeignete Anstalt transportiert werden.
 
-<sup>4</sup> Der Kostenersatz für die polizeilichen Leistungen gemäss den Absätzen 2 und 3 Bst. a–e entspricht einer Stundenpauschale pro eingesetzte Person; der Regierungsrat setzt die Pauschale fest. Der Kostenersatz für die polizeilichen Leistungen gemäss Absatz 3 Bst. f richtet sich nach dem für die Benützung des Rettungsdienstes jeweils geltenden Gebührentarif.[^8] \*
+<sup>4</sup> Der Kostenersatz für die polizeilichen Leistungen gemäss den Absätzen 2 und 3 Bst. a–e entspricht einer Stundenpauschale pro eingesetzte Person; der Regierungsrat setzt die Pauschale fest. Der Kostenersatz für die polizeilichen Leistungen gemäss Absatz 3 Bst. f richtet sich nach dem für die Benützung des Rettungsdienstes jeweils geltenden Gebührentarif.[^9] \*
 
 <sup>5</sup> Die Polizei stellt die Kosten in Rechnung und zieht diese ein. \*
 
@@ -284,13 +298,13 @@ beschliesst:
 
 ###### § 27 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Mit Inkrafttreten dieses Gesetzes werden alle widersprechenden Bestimmungen aufgehoben, namentlich die §§ 2 bis und mit 16 des Gesetzes über die Kantonspolizei vom 31. Oktober 1966[^9].
+<sup>1</sup> Mit Inkrafttreten dieses Gesetzes werden alle widersprechenden Bestimmungen aufgehoben, namentlich die §§ 2 bis und mit 16 des Gesetzes über die Kantonspolizei vom 31. Oktober 1966[^10].
 
-###### § 28 Änderung bisherigen Rechts[^10]
+###### § 28 Änderung bisherigen Rechts[^11]
 
 ###### § 29 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der Kantonsverfassung. Der Regierungsrat bestimmt das Inkrafttreten[^11].
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der Kantonsverfassung. Der Regierungsrat bestimmt das Inkrafttreten[^12].
 
 GS 29, 33
 
@@ -318,15 +332,23 @@ GS 29, 33
 | 29.09.2011 | 10.12.2011 | § 25 Abs. 5 | eingefügt | GS 31, 335 |
 | 29.09.2011 | 10.12.2011 | § 25 Abs. 6 | eingefügt | GS 31, 335 |
 | 29.09.2011 | 10.12.2011 | § 26a | eingefügt | GS 31, 335 |
+| 02.05.2013 | 03.05.2014 | § 20 Abs. 4 | eingefügt | GS 2014/021 |
 | 23.05.2013 | 01.10.2013 | § 17 Abs. 2, a) | geändert | GS 2013/052 |
+| 30.01.2014 | 03.05.2014 | Titel 5. | geändert | GS 2014/019 |
+| 30.01.2014 | 03.05.2014 | § 17a | eingefügt | GS 2014/019 |
+| 30.01.2014 | 03.05.2014 | § 20a | eingefügt | GS 2014/019 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.11.2006 | 01.01.2008 | Erstfassung | GS 29, 33 |
+| Titel 5. | 30.01.2014 | 03.05.2014 | geändert | GS 2014/019 |
 | § 17 Abs. 2, a) | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
+| § 17a | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/019 |
 | § 18a | 29.09.2011 | 10.12.2011 | eingefügt | GS 31, 335 |
+| § 20 Abs. 4 | 02.05.2013 | 03.05.2014 | eingefügt | GS 2014/021 |
+| § 20a | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/019 |
 | § 25 Abs. 2 | 29.09.2011 | 10.12.2011 | geändert | GS 31, 335 |
 | § 25 Abs. 2, a) | 29.09.2011 | 10.12.2011 | geändert | GS 31, 335 |
 | § 25 Abs. 2, b) | 29.09.2011 | 10.12.2011 | geändert | GS 31, 335 |
@@ -352,8 +374,9 @@ GS 29, 33
 [^4]: SR 741.03
 [^5]: SR 741.031
 [^6]: BGS 312.1
-[^7]: BGS 154.11
-[^8]: BGS 826.192
-[^9]: GS 19, 233
-[^10]: Die Änderungen werden hier nicht abgedruckt. Sie sind bei den entsprechenden Erlassen publiziert.
-[^11]: Inkrafttreten am 1. Jan. 2008.
+[^7]: BGS 511.3
+[^8]: BGS 154.11
+[^9]: BGS 826.192
+[^10]: GS 19, 233
+[^11]: Die Änderungen werden hier nicht abgedruckt. Sie sind bei den entsprechenden Erlassen publiziert.
+[^12]: Inkrafttreten am 1. Jan. 2008.
