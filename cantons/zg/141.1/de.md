@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "141.1"
 title: "Kantonsratsbeschluss über die Geschäftsordnung des Kantonsrats"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/141.1/versions/951/show_as_json"
+version: "2014-05-03"
+source: "https://bgs.zg.ch/api/de/texts_of_law/141.1/versions/1310/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20641"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonsratsbeschluss über die Geschäftsordnung des Kantonsrates
 
-Vom 1. Dezember 1932 (Stand 1. Januar 2012)
+Vom 1. Dezember 1932 (Stand 3. Mai 2014)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -173,15 +173,16 @@ beschliesst:
 
 ###### § 19 \* Justizprüfungskommission
 
-<sup>1</sup> Die Justizprüfungskommission prüft die Rechenschaftsberichte des Obergerichts und des Verwaltungsgerichts sowie den Tätigkeitsbericht der Ombudsperson. \*
+<sup>1</sup> Die Justizprüfungskommission prüft die Rechenschaftsberichte des Obergerichts und des Verwaltungsgerichts sowie die Tätigkeitsberichte der oder des Datenschutzbeauftragten und der Ombudsperson. \*
 
 <sup>2</sup> Der Justizprüfungskommission obliegen ausserdem:
 
 - a) die Prüfung der Begnadigungsgesuche;
 - b) die Begutachtung von Petitionen, sofern diese vom Kantonsrat nicht der Regierung zur Berichterstattung und Antragstellung oder zur direkten Erledigung überwiesen werden;
 - c) \* die Oberaufsicht über den Strafvollzug;
-- d) \* die Vorbereitung der Wahl der Ombudsperson und deren Stellvertretung durch den Kantonsrat.
-- e) \* die Vorbereitung der Wahl der Mitglieder, der Präsidentin oder des Präsidenten und deren Stellvertretungen für die Schätzungskommission durch den Kantonsrat.
+- d) \* die Vorbereitung der Wahl der oder des Datenschutzbeauftragten sowie der Ombudsperson und deren Stellvertretung durch den Kantonsrat;
+- e) \* …
+- f) \* der Entscheid über die Entbindung vom Amtsgeheimnis der oder des Datenschutzbeauftragten, der Ombudsperson sowie deren Stellvertretungen und Mitarbeitenden.
 
 <sup>3</sup> Für die Behandlung von Geschäften aus dem Bereich der Justizgesetzgebung wird die Justizprüfungskommission um acht auf 15 Mitglieder erweitert. Die Wahl dieser zusätzlichen Mitglieder erfolgt für die ganze Amtsdauer. \*
 
@@ -703,6 +704,10 @@ GS 13, 49
 | 27.05.2010 | 04.08.2010 | § 19 Abs. 2, d) | eingefügt | GS 30, 551 |
 | 30.06.2011 | 01.01.2012 | § 19 Abs. 2, e) | eingefügt | GS 31, 221 |
 | 30.06.2011 | 01.01.2012 | § 49 Abs. 1 | geändert | GS 31, 221 |
+| 30.01.2014 | 03.05.2014 | § 19 Abs. 1 | geändert | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 19 Abs. 2, d) | geändert | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 19 Abs. 2, e) | aufgehoben | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 19 Abs. 2, f) | eingefügt | GS 2014/015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -760,9 +765,13 @@ GS 13, 49
 | § 18 Abs. 6 | 06.05.2010 | 01.09.2011 | eingefügt | GS 30, 735 |
 | § 19 | 31.10.1991 | 01.01.1992 | totalrevidiert | GS 23, 841 |
 | § 19 Abs. 1 | 27.05.2010 | 04.08.2010 | geändert | GS 30, 551 |
+| § 19 Abs. 1 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
 | § 19 Abs. 2, c) | 25.01.2007 | 01.01.2008 | eingefügt | GS 29, 166 |
 | § 19 Abs. 2, d) | 27.05.2010 | 04.08.2010 | eingefügt | GS 30, 551 |
+| § 19 Abs. 2, d) | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
 | § 19 Abs. 2, e) | 30.06.2011 | 01.01.2012 | eingefügt | GS 31, 221 |
+| § 19 Abs. 2, e) | 30.01.2014 | 03.05.2014 | aufgehoben | GS 2014/015 |
+| § 19 Abs. 2, f) | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/015 |
 | § 19 Abs. 3 | 24.02.2005 | 05.03.2005 | geändert | GS 28, 311 |
 | § 19<sup>bis</sup> | 28.01.2004 | 01.05.2004 | eingefügt | GS 28, 15 |
 | § 20 | 31.10.1991 | 01.01.1992 | totalrevidiert | GS 23, 841 |
