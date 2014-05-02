@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.21"
 title: "Gesetz über das Arbeitsverhältnis des Staatspersonals"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/103326/de"
+version: "2014-05-03"
+source: "https://www.lexfind.ch/tolv/103330/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19930"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Gesetz
 über das Arbeitsverhältnis des Staatspersonals
 (Personalgesetz)
-Vom 1. September 1994 (Stand 1. Januar 2014)
+Vom 1. September 1994 (Stand 3. Mai 2014)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. b der Kantonsverfassung1), *
@@ -30,18 +30,17 @@ Dieses Gesetz regelt das Arbeitsverhältnis der auf bestimmte oder unbestimmte Z
 tätigen Mitarbeiterinnen und Mitarbeiter.
 2
 Der Begriff «Kanton» wird in diesem Gesetz als Sammelbegriff für die
-Staatsverwaltung, die kantonalen Anstalten mit Ausnahme des Kantonsspitals, die Gerichte, die Ombudsstelle sowie die kantonalen Schulen verwendet. *
+Staatsverwaltung, die kantonalen Anstalten mit Ausnahme des Kantonsspitals, die Gerichte, die Datenschutzstelle, die Ombudsstelle sowie die kantonalen Schulen verwendet. *
 3
 Der Kanton als Arbeitgeber wird, sofern dieses Gesetz nicht ausdrücklich
 etwas anderes bestimmt, durch den Regierungsrat vertreten, im Bereich der
 Justizverwaltung durch das Obergericht bzw. das Verwaltungsgericht, im
-Bereich der Ombudsstelle durch die Ombudsperson jeweils für die ihrer
-Aufsicht unterstehenden Mitarbeiterinnen und Mitarbeiter. *
+Bereich der Datenschutzstelle durch die Datenschutzbeauftragte oder den
+Datenschutzbeauftragten, im Bereich der Ombudsstelle durch die Ombudsperson jeweils für die ihrer bzw. seiner Aufsicht unterstehenden Mitarbeiterinnen und Mitarbeiter. *
 4
-Der Regierungsrat kann seine gesetzlichen Zuständigkeiten, mit Ausnahme der Anstellung und Entlassung von Amtsleitenden, an die Direktionen
-delegieren und diese zur Subdelegation an die ihnen direkt Unterstellten ermächtigen, jedoch ohne Ermächtigung zur weiteren Subdelegation. Für das
+Der Regierungsrat kann seine gesetzlichen Zuständigkeiten, mit Ausnahme
+der Anstellung und Entlassung von Amtsleitenden, an die Direktionen delegieren und diese zur Subdelegation an die ihnen direkt Unterstellten ermächtigen, jedoch ohne Ermächtigung zur weiteren Subdelegation. Für das
 Obergericht und das Verwaltungsgericht gilt diese Regelung sinngemäss. *
-
 1)
 
 BGS 111.1
@@ -218,7 +217,9 @@ Rechtswirkung.
 Ist die Kündigung vor Beginn einer Sperrfrist erfolgt, aber die Kündigungsfrist bis zum Beginn der Sperrfrist noch nicht abgelaufen, so wird die
 Kündigungsfrist bis zum Ablauf der Sperrfrist unterbrochen.
 3
-Fällt der Endtermin für die Auflösung des Arbeitsverhältnisses (Ende eines Monats oder eines Schulhalbjahres) nicht mit dem Ende der fortgesetzten Kündigungsfrist zusammen, so kann daraus kein Anspruch auf Verlängerung der Kündigungsfrist bis zum nächstfolgenden Endtermin abgeleitet
+Fällt der Endtermin für die Auflösung des Arbeitsverhältnisses (Ende eines
+Monats oder eines Schulhalbjahres) nicht mit dem Ende der fortgesetzten
+Kündigungsfrist zusammen, so kann daraus kein Anspruch auf Verlängerung der Kündigungsfrist bis zum nächstfolgenden Endtermin abgeleitet
 werden.
 § 13
 Missbräuchliche Kündigung
@@ -236,7 +237,8 @@ Folgen der missbräuchlichen Kündigung
 Eine missbräuchliche Kündigung begründet Anspruch auf Entschädigung.
 2
 Die Entschädigung beträgt vom 1. bis 3. Dienstjahr drei Monatsgehälter,
-für jedes weitere Dienstjahr ein zusätzliches Monatsgehalt, höchstens jedoch neun Monatsgehälter. Ein angefangenes zählt dabei als volles Dienstjahr. Bemessungsgrundlage ist das im Zeitpunkt der Kündigung massgebende Jahresgehalt einschliesslich Teuerungszulage, Sozialzulagen sowie Treue- und Erfahrungszulage.
+für jedes weitere Dienstjahr ein zusätzliches Monatsgehalt, höchstens jedoch neun Monatsgehälter. Ein angefangenes zählt dabei als volles Dienstjahr. Bemessungsgrundlage ist das im Zeitpunkt der Kündigung massgebende Jahresgehalt einschliesslich Teuerungszulage, Sozialzulagen sowie
+Treue- und Erfahrungszulage.
 3
 Ein Anspruch auf Fortführung des Arbeitsverhältnisses kann aus einer
 missbräuchlichen Kündigung nicht abgeleitet werden. Beschwerden wegen
@@ -268,8 +270,7 @@ Folgen der ungerechtfertigten fristlosen Entlassung
 1
 Bei fristloser Entlassung ohne wichtigen Grund besteht Anspruch auf
 Ersatz dessen, was die Mitarbeiterin/der Mitarbeiter verdient hätte, wenn
-das Arbeitsverhältnis unter Einhaltung der Kündigungsfrist und des Kündigungstermins oder durch Ablauf der Vertragsdauer eines befristeten
-Arbeitsverhältnisses beendigt worden wäre.
+das Arbeitsverhältnis unter Einhaltung der Kündigungsfrist und des Kündigungstermins oder durch Ablauf der Vertragsdauer eines befristeten Arbeitsverhältnisses beendigt worden wäre.
 2
 An diesen Schadenersatz wird angerechnet, was die Mitarbeiterin/der Mitarbeiter infolge der Beendigung des Arbeitsverhältnisses erspart sowie
 durch anderweitige Arbeit verdient oder zu verdienen absichtlich unterlassen hat.
@@ -325,8 +326,8 @@ lassen. *
 154.21
 2
 
-Mitarbeitende, die sich vorzeitig pensionieren lassen, haben bis zum Erreichen der ordentlichen AHV-Altersgrenze oder bis zum Bezug einer IV-Rente gegenüber dem Kanton Anspruch auf eine Überbrückungsrente, sofern
-sie mindestens 10 Jahre ununterbrochen beim Kanton Zug tätig waren. Die
+Mitarbeitende, die sich vorzeitig pensionieren lassen, haben bis zum Erreichen der ordentlichen AHV-Altersgrenze oder bis zum Bezug einer IV-Rente gegenüber dem Kanton Anspruch auf eine Überbrückungsrente, sofern sie
+mindestens 10 Jahre ununterbrochen beim Kanton Zug tätig waren. Die
 Überbrückungsrente beträgt 90 Prozent der maximalen AHV-Altersrente.
 Der ausgerichtete Gesamtbetrag darf die Summe von drei Jahresüberbrückungsrenten nicht übersteigen; erfolgt die vorzeitige Pensionierung
 mehr als drei Jahre vor der AHV-Altersgrenze, wird dieser Maximalbetrag
@@ -353,7 +354,8 @@ missbräuchliche Kündigung.
 § 23
 Zeitpunkt der Beendigung
 1
-Das Arbeitsverhältnis endet mit dem Anspruch auf die volle Invalidenrente gemäss Pensionskassengesetz.
+Das Arbeitsverhältnis endet mit dem Anspruch auf die volle Invalidenrente
+gemäss Pensionskassengesetz.
 
 9
 
@@ -364,11 +366,10 @@ Abgangsentschädigung
 1
 Wird das Arbeitsverhältnis seitens des Kantons gekündigt, ohne dass die
 Mitarbeiterin/derMitarbeiter durch schuldhaftes Verhalten zur Auflösung
-des Arbeitsverhältnisses begründeten Anlass gibt, ferner bei vorzeitiger
-Versetzung in den Ruhestand sowie bei Tod während des Arbeitsverhältnisses besteht Anspruch auf eine Abgangsentschädigung. Voraussetzung ist,
-ausser im Todesfall, dass die Mitarbeiterin/der Mitarbeiter im Zeitpunkt der
-Beendigung des Arbeitsverhältnisses das 45. Altersjahr überschritten und
-das Arbeitsverhältnis mindestens 10 Jahre ununterbrochen bestanden hat.
+des Arbeitsverhältnisses begründeten Anlass gibt, ferner bei vorzeitiger Versetzung in den Ruhestand sowie bei Tod während des Arbeitsverhältnisses
+besteht Anspruch auf eine Abgangsentschädigung. Voraussetzung ist, ausser
+im Todesfall, dass die Mitarbeiterin/der Mitarbeiter im Zeitpunkt der Beendigung des Arbeitsverhältnisses das 45. Altersjahr überschritten und das
+Arbeitsverhältnis mindestens 10 Jahre ununterbrochen bestanden hat.
 2
 Der Anspruch besteht unabhängig von anderen Leistungen aus dem
 Arbeitsverhältnis.
@@ -387,12 +388,9 @@ Entlassungsrente
 1
 Wird das Arbeitsverhältnis seitens des Kantons gekündigt, ohne dass die
 Mitarbeiterin/der Mitarbeiter durch schuldhaftes Verhalten zur Auflösung
-des Arbeitsverhältnisses begründeten Anlass gibt, sowie bei vorzeitiger
-Versetzung in den Ruhestand besteht gegenüber dem Kanton wahlweise
-Anspruch auf eine Entlassungsrente anstelle der Abgangsentschädigung,
-wenn die Mitarbeiterin/der Mitarbeiter im Zeitpunkt der Beendigung des
-Arbeitsverhältnisses das 60. Altersjahr überschritten hat und mindestens 25
-Jahre im Dienste des Kantons tätig war.
+des Arbeitsverhältnisses begründeten Anlass gibt, sowie bei vorzeitiger Versetzung in den Ruhestand besteht gegenüber dem Kanton wahlweise Anspruch auf eine Entlassungsrente anstelle der Abgangsentschädigung, wenn
+die Mitarbeiterin/der Mitarbeiter im Zeitpunkt der Beendigung des Arbeitsverhältnisses das 60. Altersjahr überschritten hat und mindestens 25 Jahre
+im Dienste des Kantons tätig war.
 
 10
 
@@ -458,8 +456,7 @@ der Polizei oder Staatsanwaltschaft mit allen sachdienlichen Angaben anzeigen. V
 2
 Auf eine Anzeige kann mit Zustimmung der vorgesetzten Stelle verzichtet
 werden, wenn es sich um eine Übertretung handelt und im Falle einer Verurteilung von Strafe abzusehen wäre.
-§ 28quater *
-Verbot der Annahme von Geschenken
+§ 28quater * Verbot der Annahme von Geschenken
 1
 Mitarbeiterinnen und Mitarbeitern ist es verboten, Geschenke oder andere
 Vorteile, die im Zusammenhang mit dem Arbeitsverhältnis stehen, für sich
@@ -475,15 +472,14 @@ geringem Wert sowie von wissenschaftlichen und kulturellen Auszeichnungen.
 Amtsgeheimnis
 1
 Den Mitarbeiterinnen und Mitarbeitern ist unter Vorbehalt von § 28bis und
-§ 28ter untersagt, Drittpersonen und anderen Amtsstellen Tatsachen mitzuteilen, die sie bei der Ausübung ihres Amtes erfahren und an denen ein öffentliches Geheimhaltungsinteresse oder ein Persönlichkeitsschutzinteresse
-besteht oder die gemäss besonderer Vorschrift geheim zu halten sind. *
+§ 28ter untersagt, Drittpersonen und anderen Amtsstellen Tatsachen mitzuteilen, die sie bei der Ausübung ihres Amtes erfahren und an denen ein öffentliches Geheimhaltungsinteresse oder ein Persönlichkeitsschutzinteresse besteht oder die gemäss besonderer Vorschrift geheim zu halten sind. *
 2
 Die Pflicht zur Wahrung des Amtsgeheimnisses bleibt nach Auflösung des
 Arbeitsverhältnisses bestehen.
 3
-Zur Mitteilung geheim zu haltender Tatsachen an Drittpersonen und andere Amtsstellen sowie zur Erfüllung der Zeugnispflicht in gerichtlichen Verfahren bedürfen Mitarbeiterinnen und Mitarbeiter unter Vorbehalt von § 28bis
-und § 28ter der Entbindung vom Amtsgeheimnis durch die Direktionsvorsteherin oder den Direktionsvorsteher bzw. durch die Präsidentin oder den
-Präsidenten des Obergerichts bzw. des Verwaltungsgerichts. *
+Zur Mitteilung geheim zu haltender Tatsachen an Drittpersonen und andere Amtsstellen sowie zur Erfüllung der Zeugnispflicht in gerichtlichen Verfahren bedürfen Mitarbeiterinnen und Mitarbeiter unter Vorbehalt von
+§ 28bis und § 28ter der Entbindung vom Amtsgeheimnis durch die Direktionsvorsteherin oder den Direktionsvorsteher bzw. durch die Präsidentin oder
+den Präsidenten des Obergerichts bzw. des Verwaltungsgerichts. *
 § 30
 Arbeitszeit
 1
@@ -647,7 +643,9 @@ Dauert das Arbeitsverhältnis von Anfang bis Ende eines Schulhalbjahres,
 so besteht Anspruch auf Besoldung vom 1. August bis 31. Januar bzw. 1.
 Februar bis 31. Juli.
 3
-In allen anderen Fällen beginnt der Besoldungsanspruch mit der Aufnahme der Unterrichtstätigkeit und endet mit dem letzten Schultag vor der Beendigung, wobei Anspruch auf finanzielle Abgeltung entsprechend dem Anteil Ferientage besteht.
+In allen anderen Fällen beginnt der Besoldungsanspruch mit der Aufnahme
+der Unterrichtstätigkeit und endet mit dem letzten Schultag vor der Beendigung, wobei Anspruch auf finanzielle Abgeltung entsprechend dem Anteil
+Ferientage besteht.
 4
 Für Schulen, deren Schuljahr bezüglich Beginn oder Dauer mit dem ordentlichen Schuljahr nicht übereinstimmt, bleiben abweichende Regelungen
 vorbehalten.
@@ -847,6 +845,7 @@ Dipl. Sozialarbeiterin/Dipl. Sozialarbeiter
 11. Adjunktin/Adjunkt
 12. Abteilungsleiterin/Abteilungsleiter
 13. Lehrerin/Lehrer der Berufswahlschule
+
 19
 
 154.21
@@ -918,6 +917,12 @@ Abteilungsleiterin/Abteilungsleiter
 Berufsberaterin/Berufsberater
 6.
 Berufsberaterin/Berufsberater in besonderer Stellung
+7.
+Lehrerin/Lehrer der Berufswahlschule
+8.
+Berufsschullehrerin/Berufsschullehrer
+9.
+Hauptlehrerin/Hauptlehrer der Weiterbildungsschule
 
 154.21
 
@@ -927,12 +932,6 @@ q)
 
 r)
 
-7.
-Lehrerin/Lehrer der Berufswahlschule
-8.
-Berufsschullehrerin/Berufsschullehrer
-9.
-Hauptlehrerin/Hauptlehrer der Weiterbildungsschule
 10. Hauptlehrerin/Hauptlehrer der Kantonsschule
 11. Wissenschaftliche Mitarbeiterin/Wissenschaftlicher Mitarbeiter
 12. Gerichtsschreiberin/Gerichtsschreiber
@@ -984,12 +983,7 @@ Dipl. Ingenieurin oder Architektin/Dipl. Ingenieur oder Architekt
 Bücherexpertin/Bücherexperte in besonderer Stellung
 3.
 Berufsschullehrerin/Berufsschullehrer mit Hochschulabschluss
-
-21
-
-154.21
 4.
-
 Hauptlehrerin/Hauptlehrer der Kantonsschule mit Hochschulabschluss
 5.
 Wissenschaftliche Mitarbeiterin/Wissenschaftlicher Mitarbeiter
@@ -1000,7 +994,11 @@ Vorsteherin/Vorsteher Gerichtskanzlei
 8. * Staatsanwältin/Staatsanwalt
 9.
 Chefbeamtin/Chefbeamter
+21
+
+154.21
 s)
+
 22. Klasse: Franken 139 460 bis 169 220
 1.
 Wissenschaftliche Mitarbeiterin/Wissenschaftlicher Mitarbeiter
@@ -1048,18 +1046,18 @@ drei Klassen höher eingereiht als die Lehrerinnen und Lehrer der betreffenden A
 Funktionen, für welche dieses Gesetz keine besondere Regelung vorsieht,
 werden entsprechend dem Aufgaben- und Verantwortungsbereich in eine
 der Gehaltsklassen eingereiht.
+4
+In besonderen Fällen kann das Gehalt auch ohne Klasseneinreihung in
+Form eines Monatsgehalts, Tages- oder Stundenlohnes festgesetzt werden.
 
 22
 
 154.21
-4
-
-In besonderen Fällen kann das Gehalt auch ohne Klasseneinreihung in
-Form eines Monatsgehalts, Tages- oder Stundenlohnes festgesetzt werden.
 § 45
 
-Gehälter der Richterinnen/Richter, der Ombudsperson und der
-Landschreiberin/des Landschreibers *
+Gehälter der Richterinnen und Richter, der Landschreiberin
+oder des Landschreibers, der oder des Datenschutzbeauftragten
+sowie der Ombudsperson *
 1
 Das Jahresgehalt der vom Volk gewählten hauptamtlichen Richterinnen
 und Richter des Kantonsgerichts entspricht bei der Aufnahme der Amtstätigkeit dem Maximum der 23. Gehaltsklasse, nach 6 Amtsjahren demjenigen der 24. Gehaltsklasse, nach 12 Amtsjahren demjenigen der 25. Gehaltsklasse und nach 18 Amtsjahren demjenigen der 26. Gehaltsklasse.
@@ -1080,9 +1078,9 @@ im Minimum der ersten Stufe der obersten Gehaltsklasse und im Maximum
 dem Gehalt der Präsidentin oder des Präsidenten des Obergerichts und des
 Verwaltungsgerichts. In diesem Rahmen wird das Gehalt vom Regierungsrat festgelegt. *
 6
-Das Jahresgehalt der vom Kantonsrat gewählten Ombudsperson entspricht
-bei der Aufnahme der Amtstätigkeit dem Maximum der 22. Gehaltsklasse,
-nach 6 Amtsjahren demjenigen der 23. Gehaltsklasse und nach 12 Amtsjahren demjenigen der 24. Gehaltsklasse. *
+Das Jahresgehalt der oder des Datenschutzbeauftragten und der Ombudsperson entspricht bei der Aufnahme der Amtstätigkeit dem Maximum der
+22. Gehaltsklasse, nach 6 Amtsjahren demjenigen der 23. Gehaltsklasse und
+nach 12 Amtsjahren demjenigen der 24. Gehaltsklasse. *
 § 46
 Gehaltsstufen
 1
@@ -1094,14 +1092,12 @@ Gehaltsklasse.
 …*
 3
 …*
+4
+…*
 
 23
 
 154.21
-4
-
-…*
-
 § 47
 Anfangsgehalt
 1
@@ -1155,8 +1151,9 @@ Das Gehalt basiert auf einem Landesindex der Konsumentenpreise von
 100,4 Indexpunkten per Ende Oktober 2008 (Basis Dezember
 2010 = 100). *
 2
-Der Regierungsrat kann die Gehälter jeweils auf Jahresanfang unter Vorbehalt der Budgetgenehmigung durch den Kantonsrat ganz oder teilweise
-der Teuerung anpassen. Dabei können Teuerungseffekte, die auf fiskaloder umweltpolitische Massnahmen des Bundes zurückzuführen sind, ausgeklammert werden. *
+Der Regierungsrat kann die Gehälter jeweils auf Jahresanfang unter Vorbehalt der Budgetgenehmigung durch den Kantonsrat ganz oder teilweise der
+Teuerung anpassen. Dabei können Teuerungseffekte, die auf fiskal- oder
+umweltpolitische Massnahmen des Bundes zurückzuführen sind, ausgeklammert werden. *
 
 5.3. Zulagen, Dienstaltersgeschenk und besondere Vergütungen
 § 52 *
@@ -1241,8 +1238,9 @@ wie Lehrer im Vollpensum;
 b) bei einem Teilpensum von weniger als 3/4, mindestens aber der Hälfte
 des Vollpensums ab dem Schuljahr, in welchem das 55. Altersjahr erfüllt wird, eine Lektion und ab dem Schuljahr, in welchem das 60. Altersjahr erfüllt wird, eine weitere Lektion.
 4
-Zum Zwecke des Ausgleichs der im Verhältnis zu den Teilpensen zu hohen Altersentlastung durch Reduktion des Teilpensums um 45 Min., 1 Std.
-30 Min. oder 2 Std. 15 Min. wird der Lohn entsprechend gekürzt. *
+Zum Zwecke des Ausgleichs der im Verhältnis zu den Teilpensen zu hohen
+Altersentlastung durch Reduktion des Teilpensums um 45 Min., 1 Std. 30
+Min. oder 2 Std. 15 Min. wird der Lohn entsprechend gekürzt. *
 
 27
 
@@ -1267,12 +1265,10 @@ finanziell abgegolten.
 § 56bis * Rechtsschutz und Kostenersatz *
 1
 Die zuständige Direktion gewährt den Mitarbeiterinnen und Mitarbeitern unentgeltlich Rechtsschutz, wenn diese in Erfüllung ihrer Amtspflicht
-von Dritten für Folgen aus gesetzmässigen Handlungen verantwortlich gemacht werden oder in Ausübung des Dienstes zu Schaden kommen und
-Forderungen dafür gegenüber Dritten einzuklagen haben. *
+von Dritten für Folgen aus gesetzmässigen Handlungen verantwortlich gemacht werden oder in Ausübung des Dienstes zu Schaden kommen und Forderungen dafür gegenüber Dritten einzuklagen haben. *
 2
-Ergibt das Verfahren, dass die Mitarbeiterin bzw. der Mitarbeiter die
-Amtspflichten vorsätzlich oder grobfahrlässig verletzt hat, kann sie bzw. er
-zur Rückerstattung der Kosten verpflichtet werden. *
+Ergibt das Verfahren, dass die Mitarbeiterin bzw. der Mitarbeiter die Amtspflichten vorsätzlich oder grobfahrlässig verletzt hat, kann sie bzw. er zur
+Rückerstattung der Kosten verpflichtet werden. *
 § 57
 Weitere Massnahmen und Leistungen *
 1
@@ -1305,7 +1301,8 @@ Beim Vorliegen besonderer Umstände, vor allem in Härtefällen oder bei
 sehr langer Dienstzeit, kann eine längerdauernde Lohnfortzahlung bewilligt
 werden.
 4
-Bei nachweisbarer Arbeitsunfähigkeit wegen Berufsunfalls oder Berufskrankheit ohne grobes Selbstverschulden besteht Anspruch auf volle Besoldung bis zur Wiederaufnahme der Arbeit, längstens aber bis zur Beendigung des Arbeitsverhältnisses.
+Bei nachweisbarer Arbeitsunfähigkeit wegen Berufsunfalls oder Berufskrankheit ohne grobes Selbstverschulden besteht Anspruch auf volle Besoldung bis zur Wiederaufnahme der Arbeit, längstens aber bis zur Beendigung
+des Arbeitsverhältnisses.
 § 58bis * Pflichten bei Krankheit und Unfall
 1
 Absenzen wegen Krankheit oder Unfall sind den Leiterinnen bzw. den
@@ -1386,8 +1383,7 @@ teilweise an die Ferien angerechnet werden.
 § 64
 Förderung der Fort- und Weiterbildung
 1
-Die berufliche Fort- und Weiterbildung wird auf allen Stufen gefördert,
-soweit dies im Interesse des Kantons liegt. Der Kanton sorgt für ein angemessenes und zielgerichtetes Fort- und Weiterbildungsprogramm.
+Die berufliche Fort- und Weiterbildung wird auf allen Stufen gefördert, soweit dies im Interesse des Kantons liegt. Der Kanton sorgt für ein angemessenes und zielgerichtetes Fort- und Weiterbildungsprogramm.
 § 65
 Mitarbeiterbeurteilung
 1
@@ -1467,8 +1463,8 @@ den Bestimmungen des Obligationenrechts und der Zivilprozessordnung.
 § 71
 Behördenreferendum und Inkrafttreten
 1
-Dieses Gesetz wird gemäss § 34 Abs. 4 der Kantonsverfassung der Volksabstimmung unterstellt. Es tritt unter Vorbehalt der Annahme durch das
-Volk am 1. Januar 1995 in Kraft.
+Dieses Gesetz wird gemäss § 34 Abs. 4 der Kantonsverfassung der Volksabstimmung unterstellt. Es tritt unter Vorbehalt der Annahme durch das Volk
+am 1. Januar 1995 in Kraft.
 § 72
 Übergangsrecht
 1
@@ -1524,8 +1520,8 @@ Soweit seine Aufgaben dies erfordern, holt das Personalamt von den Direktionen u
 § 74
 Aufhebung und Änderung bisherigen Rechts
 1
-Mit dem Inkrafttreten dieser Gesetzesänderung werden alle widersprechenden Vorschriften aufgehoben, insbesondere das Gesetz über das
-Dienstverhältnis und die Besoldung der hauptamtlichen Beamten und Angestellten vom 27. Oktober 19601). *
+Mit dem Inkrafttreten dieser Gesetzesänderung werden alle widersprechenden Vorschriften aufgehoben, insbesondere das Gesetz über das Dienstverhältnis und die Besoldung der hauptamtlichen Beamten und Angestellten
+vom 27. Oktober 19601). *
 2
 Auf den gleichen Zeitpunkt werden folgende Erlasse geändert:2)
 1)
@@ -1958,6 +1954,10 @@ Beschluss
 31.10.2013
 31.10.2013
 31.10.2013
+30.01.2014
+30.01.2014
+30.01.2014
+30.01.2014
 
 Inkrafttreten
 01.01.2014
@@ -1976,6 +1976,10 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+03.05.2014
+03.05.2014
+03.05.2014
+03.05.2014
 
 Element
 § 56bis Abs. 1
@@ -1994,6 +1998,10 @@ Element
 § 72 Abs. 7
 § 73bis
 § 74 Abs. 1
+§ 1 Abs. 2
+§ 1 Abs. 3
+§ 45
+§ 45 Abs. 6
 
 Änderung
 geändert
@@ -2011,6 +2019,10 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
+geändert
+geändert
+geändert
+Titel geändert
 geändert
 
 GS Fundstelle
@@ -2030,6 +2042,10 @@ GS 2014/001
 GS 2014/001
 GS 2014/001
 GS 2014/001
+GS 2014/015
+GS 2014/015
+GS 2014/015
+GS 2014/015
 
 37
 
@@ -2040,6 +2056,8 @@ Element
 Erlass
 Ingress
 § 1 Abs. 2
+§ 1 Abs. 2
+§ 1 Abs. 3
 § 1 Abs. 3
 § 1 Abs. 4
 § 1 Abs. 4
@@ -2071,8 +2089,6 @@ Ingress
 § 29 Abs. 1
 § 29 Abs. 3
 § 34 Abs. 2
-§ 37bis
-§ 37ter
 
 38
 
@@ -2080,7 +2096,9 @@ Beschluss
 01.09.1994
 31.10.2013
 27.05.2010
+30.01.2014
 27.05.2010
+30.01.2014
 28.10.1999
 31.10.2013
 28.10.1999
@@ -2111,14 +2129,14 @@ Beschluss
 31.10.2013
 31.10.2013
 31.10.2013
-26.11.2006
-26.11.2006
 
 Inkrafttreten
 01.01.1995
 01.01.2014
 04.08.2010
+03.05.2014
 04.08.2010
+03.05.2014
 01.01.2000
 01.01.2014
 01.01.2000
@@ -2149,8 +2167,6 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2008
-01.01.2008
 
 Änderung
 Erstfassung
@@ -2162,6 +2178,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 geändert
 eingefügt
@@ -2187,14 +2205,14 @@ eingefügt
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
 
 GS Fundstelle
 GS 24, 535
 GS 2014/001
 GS 30, 551
+GS 2014/015
 GS 30, 551
+GS 2014/015
 GS 26, 527
 GS 2014/001
 GS 26, 527
@@ -2225,11 +2243,11 @@ GS 2014/001
 GS 2014/001
 GS 2014/001
 GS 2014/001
-GS 29, 33
-GS 29, 33
 
 154.21
 Element
+§ 37bis
+§ 37ter
 § 37ter Abs. 3
 § 37ter Abs. 3, a)
 § 37ter Abs. 3, b)
@@ -2247,8 +2265,10 @@ Element
 § 44 Abs. 1, v), 2.
 § 44 Abs. 1, w), 1.
 § 45
+§ 45
 § 45 Abs. 4
 § 45 Abs. 5
+§ 45 Abs. 6
 § 45 Abs. 6
 § 46 Abs. 2
 § 46 Abs. 3
@@ -2265,12 +2285,10 @@ Element
 § 56bis
 § 56bis
 § 56bis Abs. 1
-§ 56bis Abs. 2
-§ 57
-§ 57 Abs. 1
-§ 57 Abs. 2
 
 Beschluss
+26.11.2006
+26.11.2006
 31.10.2013
 31.10.2013
 31.10.2013
@@ -2288,9 +2306,11 @@ Beschluss
 25.01.2007
 25.01.2007
 17.05.2010
+30.01.2014
 26.02.2009
 26.02.2009
 17.05.2010
+30.01.2014
 28.10.1999
 28.10.1999
 28.10.1999
@@ -2306,12 +2326,10 @@ Beschluss
 26.11.2006
 31.10.2013
 31.10.2013
-31.10.2013
-31.10.2013
-31.10.2013
-31.10.2013
 
 Inkrafttreten
+01.01.2008
+01.01.2008
 01.01.2014
 01.01.2014
 01.01.2014
@@ -2329,9 +2347,11 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 04.08.2010
+03.05.2014
 01.01.2009
 01.01.2009
 04.08.2010
+03.05.2014
 01.07.2000
 01.07.2000
 01.07.2000
@@ -2347,12 +2367,10 @@ Inkrafttreten
 01.01.2008
 01.01.2014
 01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
 
 Änderung
+eingefügt
+eingefügt
 geändert
 aufgehoben
 aufgehoben
@@ -2370,9 +2388,11 @@ geändert
 geändert
 geändert
 Titel geändert
+Titel geändert
 geändert
 geändert
 eingefügt
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -2388,12 +2408,10 @@ geändert
 eingefügt
 Titel geändert
 geändert
-eingefügt
-Titel geändert
-geändert
-eingefügt
 
 GS Fundstelle
+GS 29, 33
+GS 29, 33
 GS 2014/001
 GS 2014/001
 GS 2014/001
@@ -2411,9 +2429,11 @@ GS 29, 123
 GS 29, 123
 GS 29, 123
 GS 30, 551
+GS 2014/015
 GS 30, 115
 GS 30, 115
 GS 30, 551
+GS 2014/015
 GS 26, 527
 GS 26, 527
 GS 26, 527
@@ -2429,15 +2449,15 @@ GS 25, 139
 GS 29, 33
 GS 2014/001
 GS 2014/001
-GS 2014/001
-GS 2014/001
-GS 2014/001
-GS 2014/001
 
 39
 
 154.21
 Element
+§ 56bis Abs. 2
+§ 57
+§ 57 Abs. 1
+§ 57 Abs. 2
 § 58bis
 § 58bis Abs. 2
 § 60 Abs. 1, a)
@@ -2458,6 +2478,10 @@ Element
 40
 
 Beschluss
+31.10.2013
+31.10.2013
+31.10.2013
+31.10.2013
 28.08.2008
 31.10.2013
 28.10.1999
@@ -2476,6 +2500,10 @@ Beschluss
 31.10.2013
 
 Inkrafttreten
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 01.01.2009
 01.01.2014
 01.01.2000
@@ -2495,6 +2523,10 @@ Inkrafttreten
 
 Änderung
 eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
 geändert
 geändert
 aufgehoben
@@ -2512,6 +2544,10 @@ eingefügt
 geändert
 
 GS Fundstelle
+GS 2014/001
+GS 2014/001
+GS 2014/001
+GS 2014/001
 GS 29, 933
 GS 2014/001
 GS 26, 527
