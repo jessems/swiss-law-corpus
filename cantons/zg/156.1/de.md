@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "156.1"
 title: "Gesetz über die Ombudsstelle"
 lang: "de"
-version: "2010-08-04"
-source: "https://www.lexfind.ch/tolv/116657/de"
+version: "2014-05-03"
+source: "https://www.lexfind.ch/tolv/243632/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21271"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Gesetz
 über die Ombudsstelle
 (Ombudsgesetz)
-Vom 27. Mai 2010 (Stand 4. August 2010)
+Vom 27. Mai 2010 (Stand 3. Mai 2014)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. b der Kantonsverfassung1),
@@ -79,10 +79,10 @@ Finanzielles
 1
 Der Kanton trägt die Kosten der Ombudsstelle und der von ihr beigezogenen Sachverständigen und Dritten.
 2
-Die Ombudsstelle erstellt ein eigenes Budget und leitet es an den Regierungsrat zuhanden des Kantonsrates weiter. Stimmt der Regierungsrat dem
-Antrag der Ombudsstelle nicht zu, legt er seinen abweichenden Antrag zusätzlich dem Kantonsrat vor.
+Die Ombudsstelle erstellt ein eigenes Budget und leitet es an den Regierungsrat zuhanden des Kantonsrats weiter. Der Regierungsrat kann dem
+Kantonsrat einen davon abweichenden Antrag vorlegen. *
 3
-Die Ombudsperson nimmt an der Behandlung des Budgets der Ombudsstelle mit beratender Stimme teil.
+Die Ombudsperson vertritt das Budget der Ombudsstelle im Kantonsrat. *
 4
 Die Ombudsstelle verfügt im Rahmen ihres Budgets über eigene Ausgabenbefugnisse.
 
@@ -174,8 +174,11 @@ Bei der Wahl der Ombudsperson und der Stellvertretung ist die Geschlechterparit�
 156.1
 3
 
-Die Ombudsperson und die Stellvertretung unterstehen dem Personalrecht
-des Kantons.
+Die Ombudsperson und die Stellvertretung unterstehen dem Personalrecht,
+soweit es mit den Bestimmungen des Ombudsgesetzes vereinbar ist. *
+4
+Das Finanzhaushaltgesetz und das Archivgesetz sind auf die Ombudsstelle
+nur insoweit anwendbar, als sie mit den Bestimmungen des Ombudsgesetzes vereinbar sind. *
 § 13
 Stellvertretung, Ausstand
 1
@@ -206,13 +209,17 @@ und die Verwaltung sowie die Öffentlichkeit über ihre Tätigkeit.
 § 16
 Mitarbeitende
 1
-Die Ombudsperson stellt selber das erforderliche Personal an.
+Die Ombudsperson stellt die erforderlichen Mitarbeitenden gemäss den
+Bestimmungen des Personalrechts selber an. *
 2
 Die Mitarbeitenden arbeiten ausschliesslich nach den Weisungen der Ombudsperson.
-
 5
 
 156.1
+3
+
+Gegen personalrechtliche Massnahmen der Ombudsperson kann beim
+Verwaltungsgericht Beschwerde eingereicht werden. *
 § 17
 Amtsgeheimnis, Schweigepflicht, Melderecht
 1
@@ -238,23 +245,25 @@ Fällen ist sie zur strafprozessualen Anzeige berechtigt aber nicht verpflichtet
 § 18
 Übergangsbestimmung
 1
-Die Bestimmung von § 12 Abs. 1 Satz 2 dieses Gesetzes ist für die erste
-Amtsperiode 2011 bis 2014 nicht anwendbar.
+Die Wahl der Ombudsperson und der Stellvertretung untersteht bis am 31.
+Dezember 2014 bisherigem Recht. *
 2
-Wird der derzeitige Vermittler in Konfliktsituationen vom Kantonsrat zur
-Ombudsperson gewählt, so hat er längstens bis zur Vollendung des 65. Altersjahres Anspruch auf Wahrung des Besitzstands.
+Die bisherige Ombudsperson und die bisherige Stellvertretung können
+vom Kantonsrat unter Wahrung des Besitzstands für die Amtsperiode 2015–
+2018 nach neuem Recht gewählt werden. *
 3
-Wird der derzeitige Vermittler in Konfliktsituationen gegen seinen Willen
-vom Kantonsrat nicht zur Ombudsperson gewählt, kündigt der Regierungsrat das Arbeitsverhältnis unter Einhaltung einer Kündigungsfrist von sechs
-Monaten. In diesem Fall gilt das Arbeitsverhältnis als unverschuldet aufgelöst.
+…*
+§ 19
+
+2)
 
 6
 
+Änderung bisherigen Rechts2)
+
+Die Änderungen sind bei den entsprechenden Erlassen publiziert.
+
 156.1
-§ 19
-
-Änderung bisherigen Rechts1)
-
 § 20
 Referendum, Inkrafttreten
 1
@@ -262,12 +271,10 @@ Dieses Gesetz unterliegt dem fakultativen Referendum gemäss § 34 der
 Kantonsverfassung.
 2
 Es tritt nach unbenütztem Ablauf der Referendumsfrist oder nach Annahme durch das Volk auf den vom Regierungsrat zu bestimmenden Zeitpunkt
-in Kraft2).
+in Kraft3).
 
-1)
-2)
+3)
 
-Die Änderungen sind bei den entsprechenden Erlassen publiziert.
 In-Kraft-Treten am 4. August 2010
 
 7
@@ -277,37 +284,127 @@ In-Kraft-Treten am 4. August 2010
 Änderungstabelle - Nach Beschluss
 Beschluss
 27.05.2010
+30.01.2014
+30.01.2014
+30.01.2014
+30.01.2014
+30.01.2014
+30.01.2014
+30.01.2014
+30.01.2014
+30.01.2014
 
 8
 
 Inkrafttreten
 04.08.2010
+03.05.2014
+03.05.2014
+03.05.2014
+03.05.2014
+03.05.2014
+03.05.2014
+03.05.2014
+03.05.2014
+03.05.2014
 
 Element
 Erlass
+§ 4 Abs. 2
+§ 4 Abs. 3
+§ 12 Abs. 3
+§ 12 Abs. 4
+§ 16 Abs. 1
+§ 16 Abs. 3
+§ 18 Abs. 1
+§ 18 Abs. 2
+§ 18 Abs. 3
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
 
 GS Fundstelle
 GS 30, 551
+GS 2014/015
+GS 2014/015
+GS 2014/015
+GS 2014/015
+GS 2014/015
+GS 2014/015
+GS 2014/015
+GS 2014/015
+GS 2014/015
 
 156.1
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 4 Abs. 2
+§ 4 Abs. 3
+§ 12 Abs. 3
+§ 12 Abs. 4
+§ 16 Abs. 1
+§ 16 Abs. 3
+§ 18 Abs. 1
+§ 18 Abs. 2
+§ 18 Abs. 3
 
 Beschluss
 27.05.2010
+30.01.2014
+30.01.2014
+30.01.2014
+30.01.2014
+30.01.2014
+30.01.2014
+30.01.2014
+30.01.2014
+30.01.2014
 
 Inkrafttreten
 04.08.2010
+03.05.2014
+03.05.2014
+03.05.2014
+03.05.2014
+03.05.2014
+03.05.2014
+03.05.2014
+03.05.2014
+03.05.2014
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
 
 GS Fundstelle
 GS 30, 551
+GS 2014/015
+GS 2014/015
+GS 2014/015
+GS 2014/015
+GS 2014/015
+GS 2014/015
+GS 2014/015
+GS 2014/015
+GS 2014/015
 
 9
