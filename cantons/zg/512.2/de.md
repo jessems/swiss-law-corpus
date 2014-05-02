@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "512.2"
 title: "Gesetz über die Organisation der Polizei"
 lang: "de"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/115357/de"
+version: "2014-05-03"
+source: "https://www.lexfind.ch/tolv/115365/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21138"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Gesetz
 über die Organisation der Polizei
 (Polizei-Organisationsgesetz)
-Vom 30. November 2006 (Stand 1. Oktober 2013)
+Vom 30. November 2006 (Stand 3. Mai 2014)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. b der Kantonsverfassung1),
@@ -126,7 +126,8 @@ und wann der Dienst bewaffnet erfolgt.
 § 10
 Arbeitsort
 1
-Die Kommandantin oder der Kommandant kann einen Arbeitsort innerhalb und ausserhalb des Kantons zuweisen.
+Die Kommandantin oder der Kommandant kann einen Arbeitsort innerhalb
+und ausserhalb des Kantons zuweisen.
 2
 Vor der Zuweisung eines ausserkantonalen Arbeitsorts ist den Mitarbeitenden das rechtliche Gehör zu gewähren; der Entscheid ist zu begründen.
 3
@@ -210,12 +211,14 @@ der Kosten angeordnet.
 6
 Der Kanton Zug ersetzt den Kantonen, die auf sein Ersuchen hin Polizeikräfte zur Hilfeleistung zur Verfügung stellen, die Kosten, sofern nichts anderes bestimmt ist.
 
-5. Verhältnis der Einwohnergemeinden zur Polizei
+5. Verhältnis der Einwohnergemeinden zur Polizei und
+Leistungseinkäufe *
 § 16
 Ruhe und Ordnung
 1
 Die Zuständigkeiten der Gemeinden und der Polizei im Bereich Ruhe und
-Ordnung richten sich nach dem Anhang «Aufgabenteilung Kanton – Gemeinden».
+Ordnung richten sich nach dem Anhang «Aufgabenteilung Kanton –
+Gemeinden».
 2
 Der Anhang kann von der Gemeindepräsidenten-Konferenz und vom Regierungsrat im gegenseitigen Einvernehmen abgeändert werden.
 
@@ -225,9 +228,7 @@ Der Anhang kann von der Gemeindepräsidenten-Konferenz und vom Regierungsrat im 
 § 17
 Leistungseinkauf
 1
-Der Gemeinderat kann zur Aufrechterhaltung von Ruhe und Ordnung gemäss Anhang zum Polizei-Organisationsgesetz mit der Polizei über den
-Beizug des Verkehrskontrolldienstes und von Sicherheitsassistentinnen und
-Sicherheitsassistenten Verwaltungsvereinbarungen abschliessen.
+Der Gemeinderat kann zur Aufrechterhaltung von Ruhe und Ordnung gemäss Anhang zum Polizei-Organisationsgesetz mit der Polizei über den Beizug des Verkehrskontrolldienstes und von Sicherheitsassistentinnen und Sicherheitsassistenten Verwaltungsvereinbarungen abschliessen.
 2
 Der Gemeinderat schliesst mit der Polizei Verwaltungsvereinbarungen ab
 über den Beizug von
@@ -235,24 +236,23 @@ a) * Sicherheitsassistentinnen und -assistenten für den Vollzug des Ordnungsbus
 Vollzug des Übertretungsstrafgesetzes3), soweit Widerhandlungen gegen Strafbestimmungen in allgemeinverbindlichen Gemeindereglementen mit Ordnungsbusse geahndet werden, sowie für die Durchführung polizeilicher Massnahmen.
 b) Mitarbeitenden des Verkehrskontrolldienstes für den Vollzug des Ordnungsbussengesetzes des Bundes und der dazugehörenden Ordnungsbussenverordnung im Bereich des ruhenden Verkehrs.
 3
-Der Einsatz des Verkehrskontrolldienstes und der Sicherheitsassistentinnen und Sicherheitsassistenten in den Gemeinden erfolgt gemäss den in den
-Verwaltungsvereinbarungen vom Gemeinderat festgelegten Leistungen.
+Der Einsatz des Verkehrskontrolldienstes und der Sicherheitsassistentinnen
+und Sicherheitsassistenten in den Gemeinden erfolgt gemäss den in den Verwaltungsvereinbarungen vom Gemeinderat festgelegten Leistungen.
 4
 Der Einsatz des Verkehrskontrolldienstes und/oder der Sicherheitsassistentinnen und Sicherheitsassistenten erfolgt kostendeckend, darf aber nicht gewinnorientiert ausgestaltet sein.
-§ 18
-Bussenerträge
+§ 17a *
+
+Behörden und Dienststellen des Kantons, mit öffentlichen
+Aufgaben betraute Personen und Organisationen
 1
-Die nach § 17 von den Sicherheitsassistentinnen und Sicherheitsassistenten und von den Mitarbeitenden des Verkehrskontrolldienstes in den Gemeinden erhobenen Ordnungsbussen fallen in die jeweilige Gemeindekasse.
-§ 18a *
-Polizeidienststellen
-1
-Die Polizei ist in den Einwohnergemeinden mit Polizeidienststellen vertreten.
+Behörden und Dienststellen des Kantons sowie mit öffentlichen Aufgaben
+betraute Verkehrsbetriebe können mit der Polizei Vereinbarungen über den
+Beizug von Sicherheitsassistentinnen und -assistenten im Rahmen der polizeilichen Aufgaben abschliessen.
 2
-Diese können von der Sicherheitsdirektion und dem jeweils zuständigen
-Gemeinderat im gegenseitigen Einvernehmen aufgehoben oder neu eröffnet
-werden.
+Die Sicherheitsassistentinnen und -assistenten erfüllen die in den Vereinbarungen definierten Leistungen.
 3
-Der Betrieb der Polizeidienststellen ist Sache der Polizei.
+Der Einsatz der Sicherheitsassistentinnen und -assistenten erfolgt kostendeckend.
+
 1)
 2)
 3)
@@ -264,6 +264,22 @@ SR 741.031
 BGS 312.1
 
 512.2
+§ 18
+Bussenerträge
+1
+Die nach § 17 von den Sicherheitsassistentinnen und Sicherheitsassistenten und von den Mitarbeitenden des Verkehrskontrolldienstes in den
+Gemeinden erhobenen Ordnungsbussen fallen in die jeweilige Gemeindekasse.
+§ 18a *
+Polizeidienststellen
+1
+Die Polizei ist in den Einwohnergemeinden mit Polizeidienststellen vertreten.
+2
+Diese können von der Sicherheitsdirektion und dem jeweils zuständigen
+Gemeinderat im gegenseitigen Einvernehmen aufgehoben oder neu eröffnet
+werden.
+3
+Der Betrieb der Polizeidienststellen ist Sache der Polizei.
+
 6. Private Sicherheitseinrichtungen, Anlässe
 § 19
 Private Sicherheitseinrichtungen
@@ -283,6 +299,10 @@ b) die Risiken, bei welchen eine technisch ausgelöste direkte Alarmierung der P
 c) die Massnahmen bei einer Häufung von Alarmen.
 5
 Sie oder er setzt für die direkte Aufschaltung privater Sicherheitseinrichtungen die einmalige Bewilligungsgebühr und ab diesem Zeitpunkt die jährlichen Abonnementsgebühren fest und bezieht sie.
+
+7
+
+512.2
 § 20
 Anlässe
 1
@@ -297,18 +317,33 @@ Die Polizei kann mit den Veranstaltenden eine Vereinbarung zur sicheren
 Durchführung des Anlasses treffen. Diese Vereinbarung ist verbindlich.
 3
 Kommt keine Vereinbarung zustande, wird der Anlass bewilligungspflichtig. Die Polizei kann die Bewilligung mit Bedingungen und Auflagen verbinden oder die Bewilligung verweigern. Der Entscheid ist nicht gebührenpflichtig.
+4
+Vorbehalten bleiben abweichende Bestimmungen des Konkordats vom 15.
+November 20071) über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen. *
+§ 20a *
+Wiederkehrende Anlässe
+1
+Die Polizei verlangt von Veranstaltenden wiederkehrender Anlässe die zur
+sicheren Durchführung nötigen Ordnungs-, Sicherheits- und Verkehrs- sowie besondere bauliche und betriebliche Massnahmen. Die Kosten solcher
+Massnahmen tragen die Veranstaltenden.
 
-7
-
-512.2
 7. Haftung
 7.1. Grundsatz
 § 21
 1
 Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des
 Gesetzes über die Verantwortlichkeit der Gemeinwesen, Behördemitglieder
-und Beamten1).
+und Beamten2).
 
+1)
+2)
+
+8
+
+BGS 511.3
+BGS 154.11
+
+512.2
 7.2. Abweichende Regelungen
 § 22
 Haftung gegenüber hilfeleistenden Personen
@@ -334,22 +369,13 @@ die hilfeleistende Person, sofern sie den Schaden absichtlich oder grobfahrläss
 Finanzierung
 1
 Der Kanton trägt die Kosten der Polizei.
-
-1)
-
-8
-
-BGS 154.11
-
-512.2
 § 25
 Kostenersatz für polizeiliche Leistungen
 1
 Kosten für polizeiliche Leistungen werden in Rechnung gestellt, wenn es
 die Gesetzgebung vorsieht.
 2
-Veranstalterinnen oder Veranstalter bezahlen 60 Prozent der Kosten für
-polizeiliche Leistungen, wenn *
+Veranstalterinnen oder Veranstalter bezahlen 60 Prozent der Kosten für polizeiliche Leistungen, wenn *
 a) * der Anlass über Werbeeinnahmen oder Sponsorenbeiträge finanziert
 wird oder
 b) * für den Anlass ein Eintritt, ein Teilnahme- oder Einsatzgeld verlangt
@@ -358,7 +384,12 @@ c) * …
 d) * …
 e) * …
 f) * …
+
+9
+
+512.2
 3
+
 Ersatz der gesamten Kosten für polizeiliche Leistungen wird verlangt von
 Personen, *
 a) * die mutwillig eine Alarmierung auslösen;
@@ -382,13 +413,7 @@ Die Polizei stellt die Kosten in Rechnung und zieht diese ein. *
 Soweit die Polizei im Rahmen eines Einsatzes oder einer Hilfeleistung
 Dritte mit der Besorgung eines Geschäfts beauftragt, woraus Kosten erwachsen, verrechnet sie diese jener Person, die diesen Auftrag verursacht
 hat. *
-1)
 
-BGS 826.192
-
-9
-
-512.2
 9. Übergangs- und Schlussbestimmungen
 § 26
 Übergangsbestimmung
@@ -402,9 +427,21 @@ Die Änderung von § 25 Abs. 2 des Polizei-Organisationsgesetzes gilt für
 Anlässe,
 a) die nach dem In-Kraft-Treten dieser Gesetzesänderung durchgeführt
 werden, oder
-b) welche die Polizei nach dem In-Kraft-Treten dieser Gesetzesänderung
+1)
+
+10
+
+BGS 826.192
+
+512.2
+b)
+
+welche die Polizei nach dem In-Kraft-Treten dieser Gesetzesänderung
 bewilligt, oder
-c) für welche die Polizei mit den Veranstaltenden nach dem InKraft-Treten dieser Gesetzesänderung eine Vereinbarung abschliesst.
+für welche die Polizei mit den Veranstaltenden nach dem In-Kraft-Treten dieser Gesetzesänderung eine Vereinbarung abschliesst.
+
+c)
+
 § 27
 Aufhebung bisherigen Rechts
 1
@@ -425,12 +462,12 @@ Kantonsverfassung. Der Regierungsrat bestimmt das Inkrafttreten3).
 
 3)
 
-10
-
 GS 19, 233
 Die Änderungen werden hier nicht abgedruckt. Sie sind bei den entsprechenden Erlassen
 publiziert.
 Inkrafttreten am 1. Jan. 2008.
+
+11
 
 512.2
 
@@ -456,7 +493,13 @@ Beschluss
 29.09.2011
 29.09.2011
 29.09.2011
+02.05.2013
 23.05.2013
+30.01.2014
+30.01.2014
+30.01.2014
+
+12
 
 Inkrafttreten
 01.01.2008
@@ -479,7 +522,11 @@ Inkrafttreten
 10.12.2011
 10.12.2011
 10.12.2011
+03.05.2014
 01.10.2013
+03.05.2014
+03.05.2014
+03.05.2014
 
 Element
 Erlass
@@ -502,7 +549,11 @@ Erlass
 § 25 Abs. 5
 § 25 Abs. 6
 § 26a
+§ 20 Abs. 4
 § 17 Abs. 2, a)
+Titel 5.
+§ 17a
+§ 20a
 
 Änderung
 Erstfassung
@@ -525,7 +576,11 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 geändert
+geändert
+eingefügt
+eingefügt
 
 GS Fundstelle
 GS 29, 33
@@ -548,17 +603,23 @@ GS 31, 335
 GS 31, 335
 GS 31, 335
 GS 31, 335
+GS 2014/021
 GS 2013/052
-
-11
+GS 2014/019
+GS 2014/019
+GS 2014/019
 
 512.2
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Titel 5.
 § 17 Abs. 2, a)
+§ 17a
 § 18a
+§ 20 Abs. 4
+§ 20a
 § 25 Abs. 2
 § 25 Abs. 2, a)
 § 25 Abs. 2, b)
@@ -578,12 +639,14 @@ Erlass
 § 25 Abs. 6
 § 26a
 
-12
-
 Beschluss
 30.11.2006
+30.01.2014
 23.05.2013
+30.01.2014
 29.09.2011
+02.05.2013
+30.01.2014
 29.09.2011
 29.09.2011
 29.09.2011
@@ -605,8 +668,12 @@ Beschluss
 
 Inkrafttreten
 01.01.2008
+03.05.2014
 01.10.2013
+03.05.2014
 10.12.2011
+03.05.2014
+03.05.2014
 10.12.2011
 10.12.2011
 10.12.2011
@@ -629,6 +696,10 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 geändert
 geändert
@@ -651,7 +722,12 @@ eingefügt
 
 GS Fundstelle
 GS 29, 33
+GS 2014/019
 GS 2013/052
+GS 2014/019
+GS 31, 335
+GS 2014/021
+GS 2014/019
 GS 31, 335
 GS 31, 335
 GS 31, 335
@@ -670,4 +746,5 @@ GS 31, 335
 GS 31, 335
 GS 31, 335
 GS 31, 335
-GS 31, 335
+
+13
