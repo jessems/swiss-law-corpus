@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "156.1"
 title: "Gesetz über die Ombudsstelle"
 lang: "de"
-version: "2010-08-04"
-source: "https://bgs.zg.ch/api/de/texts_of_law/156.1/versions/867/show_as_json"
+version: "2014-05-03"
+source: "https://bgs.zg.ch/api/de/texts_of_law/156.1/versions/1312/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21271"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Ombudsstelle
 
 (Ombudsgesetz)
 
-Vom 27. Mai 2010 (Stand 4. August 2010)
+Vom 27. Mai 2010 (Stand 3. Mai 2014)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -57,9 +57,9 @@ beschliesst:
 
 <sup>1</sup> Der Kanton trägt die Kosten der Ombudsstelle und der von ihr beigezogenen Sachverständigen und Dritten.
 
-<sup>2</sup> Die Ombudsstelle erstellt ein eigenes Budget und leitet es an den Regierungsrat zuhanden des Kantonsrates weiter. Stimmt der Regierungsrat dem Antrag der Ombudsstelle nicht zu, legt er seinen abweichenden Antrag zusätzlich dem Kantonsrat vor.
+<sup>2</sup> Die Ombudsstelle erstellt ein eigenes Budget und leitet es an den Regierungsrat zuhanden des Kantonsrats weiter. Der Regierungsrat kann dem Kantonsrat einen davon abweichenden Antrag vorlegen. \*
 
-<sup>3</sup> Die Ombudsperson nimmt an der Behandlung des Budgets der Ombudsstelle mit beratender Stimme teil.
+<sup>3</sup> Die Ombudsperson vertritt das Budget der Ombudsstelle im Kantonsrat. \*
 
 <sup>4</sup> Die Ombudsstelle verfügt im Rahmen ihres Budgets über eigene Ausgabenbefugnisse.
 
@@ -125,7 +125,9 @@ beschliesst:
 
 <sup>2</sup> Bei der Wahl der Ombudsperson und der Stellvertretung ist die Geschlechterparität zu berücksichtigen.
 
-<sup>3</sup> Die Ombudsperson und die Stellvertretung unterstehen dem Personalrecht des Kantons.
+<sup>3</sup> Die Ombudsperson und die Stellvertretung unterstehen dem Personalrecht, soweit es mit den Bestimmungen des Ombudsgesetzes vereinbar ist. \*
+
+<sup>4</sup> Das Finanzhaushaltgesetz und das Archivgesetz sind auf die Ombudsstelle nur insoweit anwendbar, als sie mit den Bestimmungen des Ombudsgesetzes vereinbar sind. \*
 
 ###### § 13 Stellvertretung, Ausstand
 
@@ -149,9 +151,11 @@ beschliesst:
 
 ###### § 16 Mitarbeitende
 
-<sup>1</sup> Die Ombudsperson stellt selber das erforderliche Personal an.
+<sup>1</sup> Die Ombudsperson stellt die erforderlichen Mitarbeitenden gemäss den Bestimmungen des Personalrechts selber an. \*
 
 <sup>2</sup> Die Mitarbeitenden arbeiten ausschliesslich nach den Weisungen der Ombudsperson.
+
+<sup>3</sup> Gegen personalrechtliche Massnahmen der Ombudsperson kann beim Verwaltungsgericht Beschwerde eingereicht werden. \*
 
 ###### § 17 Amtsgeheimnis, Schweigepflicht, Melderecht
 
@@ -169,11 +173,11 @@ beschliesst:
 
 ###### § 18 Übergangsbestimmung
 
-<sup>1</sup> Die Bestimmung von § 12 Abs. 1 Satz 2 dieses Gesetzes ist für die erste Amtsperiode 2011 bis 2014 nicht anwendbar.
+<sup>1</sup> Die Wahl der Ombudsperson und der Stellvertretung untersteht bis am 31. Dezember 2014 bisherigem Recht. \*
 
-<sup>2</sup> Wird der derzeitige Vermittler in Konfliktsituationen vom Kantonsrat zur Ombudsperson gewählt, so hat er längstens bis zur Vollendung des 65. Altersjahres Anspruch auf Wahrung des Besitzstands.
+<sup>2</sup> Die bisherige Ombudsperson und die bisherige Stellvertretung können vom Kantonsrat unter Wahrung des Besitzstands für die Amtsperiode 2015–2018 nach neuem Recht gewählt werden. \*
 
-<sup>3</sup> Wird der derzeitige Vermittler in Konfliktsituationen gegen seinen Willen vom Kantonsrat nicht zur Ombudsperson gewählt, kündigt der Regierungsrat das Arbeitsverhältnis unter Einhaltung einer Kündigungsfrist von sechs Monaten. In diesem Fall gilt das Arbeitsverhältnis als unverschuldet aufgelöst.
+<sup>3</sup> … \*
 
 ###### § 19 Änderung bisherigen Rechts[^2]
 
@@ -190,12 +194,30 @@ GS 30, 551
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 27.05.2010 | 04.08.2010 | Erlass | Erstfassung | GS 30, 551 |
+| 30.01.2014 | 03.05.2014 | § 4 Abs. 2 | geändert | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 4 Abs. 3 | geändert | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 12 Abs. 3 | geändert | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 12 Abs. 4 | eingefügt | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 16 Abs. 1 | geändert | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 16 Abs. 3 | eingefügt | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 18 Abs. 1 | geändert | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 18 Abs. 2 | geändert | GS 2014/015 |
+| 30.01.2014 | 03.05.2014 | § 18 Abs. 3 | aufgehoben | GS 2014/015 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.05.2010 | 04.08.2010 | Erstfassung | GS 30, 551 |
+| § 4 Abs. 2 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
+| § 4 Abs. 3 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
+| § 12 Abs. 3 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
+| § 12 Abs. 4 | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/015 |
+| § 16 Abs. 1 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
+| § 16 Abs. 3 | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/015 |
+| § 18 Abs. 1 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
+| § 18 Abs. 2 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
+| § 18 Abs. 3 | 30.01.2014 | 03.05.2014 | aufgehoben | GS 2014/015 |
 
 [^1]: BGS 111.1
 [^2]: Die Änderungen sind bei den entsprechenden Erlassen publiziert.
