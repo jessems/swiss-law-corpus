@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV G/3/2"
 title: "Einführungsgesetz zum Tierschutzgesetz und zum Tierseuchengesetz"
 lang: "de"
-version: "2012-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20G/3/2/versions/658/show_as_json"
+version: "2014-05-04"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20G/3/2/versions/1414/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7419"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Tierschutzgesetz und zum Tierseuchengesetz
 
 (Kantonales Tierschutz- und Tierseuchengesetz, EG zum TSchG und TSG)
 
-Vom 06.05.2012 (Stand 01.07.2012)
+Vom 06.05.2012 (Stand 04.05.2014)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2012)
 
@@ -62,6 +62,10 @@ Vom 06.05.2012 (Stand 01.07.2012)
 ###### Art. 7 Kantonstierarzt oder Kantonstierärztin
 
 <sup>1</sup> Der Kantonstierarzt oder die Kantonstierärztin vollzieht die Tierschutz- und Tierseuchengesetzgebung sowie die weiteren Vorschriften dieses Gesetzes, soweit das Bundesrecht oder dieses Gesetz und seine Vollzugsbestimmungen keine andere Zuständigkeit vorsehen.
+
+###### Art. 7a \* Übertragung von Vollzugsaufgaben
+
+<sup>1</sup> Der Regierungsrat kann Vollzugsaufgaben des Kantons nach diesem Gesetz und seinen Ausführungsbestimmungen an Personen oder Organisationen des öffentlichen oder privaten Rechts übertragen oder Vereinbarungen mit anderen Kantonen über den gemeinsamen Vollzug abschliessen.
 
 ###### Art. 8 Datenaustausch
 
@@ -120,9 +124,7 @@ Vom 06.05.2012 (Stand 01.07.2012)
 
 <sup>2</sup> Der Regierungsrat kann den Gemeinden in den Vollzugsbestimmungen Obliegenheiten zuweisen, wenn sich bei neuen Aufgaben die kommunale Vollzugsebene aufdrängt.
 
-###### Art. 18 Viehhandel
-
-<sup>1</sup> Der Regierungsrat kann zum Vollzug der in der eidgenössischen Tierseuchengesetzgebung vorgesehenen Patentpflicht für den Viehhandel Vereinbarungen mit anderen Kantonen oder Organisationen abschliessen.
+###### Art. 18 \* …
 
 ###### Art. 19 Hausierhandel mit Tieren
 
@@ -203,7 +205,7 @@ Vom 06.05.2012 (Stand 01.07.2012)
 
 <sup>1</sup> Der Regierungsrat erlässt die Vollzugsbestimmungen zu der in der eidgenössischen Tierschutzgesetzgebung vorgesehenen Kennzeichnung und Registrierung von Hunden. Er regelt namentlich den Zugang zu den Daten und die allfällige Erfassung weiterer, vom Bundesrecht nicht vorgeschriebener Informationen.
 
-<sup>2</sup> Er kann mit der Registrierung Organisationen oder Personen des öffentlichen oder privaten Rechts beauftragen.
+<sup>2</sup> … \*
 
 ###### Art. 29 Versicherungspflicht
 
@@ -346,9 +348,15 @@ SBE XII/4 289
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 06.05.2012 | 01.07.2012 | Erlass | Erstfassung | SBE XII/4 289 |
+| 04.05.2014 | 04.05.2014 | Art. 7a | eingefügt | SBE 2014 16 |
+| 04.05.2014 | 04.05.2014 | Art. 18 | aufgehoben | SBE 2014 16 |
+| 04.05.2014 | 04.05.2014 | Art. 28 Abs. 2 | aufgehoben | SBE 2014 16 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.05.2012 | 01.07.2012 | Erstfassung | SBE XII/4 289 |
+| Art. 7a | 04.05.2014 | 04.05.2014 | eingefügt | SBE 2014 16 |
+| Art. 18 | 04.05.2014 | 04.05.2014 | aufgehoben | SBE 2014 16 |
+| Art. 28 Abs. 2 | 04.05.2014 | 04.05.2014 | aufgehoben | SBE 2014 16 |
