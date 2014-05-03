@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.150"
 title: "Spezielle Bauvorschriften / Bebauungspläne"
 lang: "de"
-version: "2014-03-02"
-source: "https://www.lexfind.ch/tolv/16847/de"
+version: "2014-05-04"
+source: "https://www.lexfind.ch/tolv/16849/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3877"
 format: "pdf"
 ---
@@ -27,8 +27,8 @@ I
 VI
 XX
 XX
-XXXVIII
-XLI
+XXXIX
+XLII
 1ff.
 
 Vorbemerkung
@@ -1303,11 +1303,21 @@ Spezielle Bauvorschriften / Bebauungspläne: Inhaltsverzeichnis
 Nr.
 
 207.7
+210
 
 730.150
 Seite
 
 Spezielle Nutzungsvorschriften Sportanlagen Schorenmatte ....................................................................................... 284
+GRB betreffend Areal Aeschengraben, Zonenänderung,
+Festsetzung eines Bebauungsplans sowie Abweisungen
+von
+Einsprachen
+im
+Bereich
+Aeschengraben,
+Nauenstrasse, Parkweg (Areal Aeschengraben). Vom
+19. März 2014 .........................................................................
 
 XIX
 
@@ -1317,6 +1327,10 @@ Hochbauten
 
 Alphabetisches Register
 Basel
+
+Nr.
+
+Aeschengraben Areal / Nauenstrasse / Parkweg .........................
 Aeschengraben / St. Jakobs-Strasse / Nauenstrasse / Gartenstrasse / Parkweg .........................................................................
 Aeschenplatz / Pax-Areal / St. Alban-Anlage / Malzgasse .........
 Aeschenvorstadt / Henric Petri-Strasse / Elisabethenstrasse /
@@ -1346,11 +1360,11 @@ Zeglingerweg / Ormalingerstrasse / Hirzbrunnen-Promenade
 Bahnhof SBB (Areal) / Postbetriebsgebäude Basel 2 / Nauenstrasse / Gartenstrasse / Peter Merian-Strasse / Centralbahnstrasse ...................................................................................
 Bahnhof SBB (Areal) / Viaduktstrasse / Innere Margarethenstrasse / Elisabethenanlage / Küchengasse / Binningerstrasse /
 Steinentorberg / Nauenstrasse / Heumattstrasse / Gartenstrasse / Centralbahnstrasse .......................................................
-Bahnhof SBB Masterplan / Gundeli-Passerelle / Lindenhofstrasse / Peter Merian-Strasse / Nauenstrasse / Münchensteinerstrasse / Gleisareal ...........................................................
+
+210
 
 XX
 
-Nr.
 119
 136
 177
@@ -1377,8 +1391,6 @@ Nr.
 
 130
 
-138
-
 Spezielle Bauvorschriften / Bebauungspläne: Inhaltsverzeichnis
 
 730.150
@@ -1387,11 +1399,13 @@ Basel
 
 Nr.
 
+Bahnhof SBB Masterplan / Gundeli-Passerelle / Lindenhofstrasse / Peter Merian-Strasse / Nauenstrasse / Münchensteinerstrasse / Gleisareal ...........................................................
+138
 Bahnhof SBB Masterplan, Konzept 86 / Viaduktstrasse /
-Centralbahnstrasse / Margarethenstrasse / SNCF Eilgut ........
 128
-Bahnhof SBB Masterplan / Peter Merian-Strasse / Nauenstrasse / Münchensteinerstrasse / Gleisareal ........................
-135
+Centralbahnstrasse / Margarethenstrasse / SNCF Eilgut ........
+Bahnhof SBB Masterplan / Peter Merian-Strasse / Nau135
+enstrasse / Münchensteinerstrasse / Gleisareal ........................
 Bahnhof SBB / Centralbahnstrasse / RailCity .............................
 191
 Bahnhof SBB Süd (Areal, Gundeldingen) / Margarethenstrasse / Güterstrasse / Solothurnerstrasse / Meret Oppenheim-Strasse .................................................................................
@@ -1400,12 +1414,12 @@ Bahnhof St. Johann / Voltastrasse ..............................................
 165
 Baldeggerstrasse / Bechburgerstrasse (Areal Wildensteiner185
 strasse) / Wildensteinerstrasse ...................................................
-Bank für Internationalen Zahlungsausgleich (BIZ) / Nauenstrasse / Gartenstrasse / Heumattstrasse ...............................
-108
+Bank für Internationalen Zahlungsausgleich (BIZ) / Nau108
+enstrasse / Gartenstrasse / Heumattstrasse ...............................
 Bäumlihofstrasse .............................................................................
 24
-Bechburgerstrasse (Areal Wildensteinerstrasse) / Wildenstein185
-erstrasse / Baldeggerstrasse ........................................................
+Bechburgerstrasse (Areal Wildensteinerstrasse) / Wildensteinerstrasse / Baldeggerstrasse ........................................................
+185
 Beim Buremichelskopf / Faidostrasse / Friedrich Oser-Strasse /
 Marignanostrasse / Oberer Batterieweg / Oscar Frey-Strasse /
 Arbedostrasse ..............................................................................
@@ -1419,33 +1433,28 @@ Bethesda (Areal des Diakonats) / Gellertstrasse / Hardrain .....
 Binningerstrasse / Kuppel / Gaswerk ............................................
 195
 Binningerstrasse / Steinentorberg / Nauenstrasse / Heumattstrasse / Gartenstrasse / Centralbahnstrasse / Bahnhof SBB
-(Areal) / Viaduktstrasse / Innere Margarethenstrasse / Elisa130
-bethenanlage / Küchengasse ......................................................
+(Areal) / Viaduktstrasse / Innere Margarethenstrasse / Elisabethenanlage / Küchengasse ......................................................
+130
 Birsig-Parkplatz / Theaterstrasse / Stänzlergasse ........................
 139
 Birsstrasse / St. Jakobs-Strasse / Gellertstrasse / Stadion St.
 Jakob (Areal) ...............................................................................
 148
 Birsstrasse / St. Jakobs-Strasse / Stadion / St. Jakob-Turm und
-169
 Stadion-Garage ............................................................................
+169
 Bleichestrasse / Isteinerstrasse / Erlenstrasse / Messeplatz /
 Feldbergstrasse / Sperrstrasse / Messezentrum Basel (Areal) /
 Riehenring / Riehenstrasse / Mattenstrasse ..............................
 182
 Bollwerk-Promenade / Steinentorstrasse / Wallstrasse ..............
 44
-Breisacherstrasse / Klybeckstrasse / Dreirosen-Anlage / Drei143
-rosen-Schulhaus (Anlage) ..........................................................
+Breisacherstrasse / Klybeckstrasse / Dreirosen-Anlage / Dreirosen-Schulhaus (Anlage) ..........................................................
+143
 Breite-Zentrum (Areal) / Zürcherstrasse / Farnsburgerstrasse /
 St. Alban-Rheinweg / Nationalstrasse N2 (Breitebrücken) /
 Schwarzwaldbrücke .....................................................................
 132
-Brunngässlein / Dufourstrasse (Ecke, Liegenschaft Dufour167
-strasse 36) .....................................................................................
-Brunngässlein / Dufourstrasse (Ecke, Liegenschaft Picassoplatz
-171
-8) ...................................................................................................
 
 XXI
 
@@ -1456,6 +1465,11 @@ Hochbauten
 
 Nr.
 
+Brunngässlein / Dufourstrasse (Ecke, Liegenschaft Dufourstrasse 36) .....................................................................................
+167
+Brunngässlein / Dufourstrasse (Ecke, Liegenschaft Picassoplatz
+8) ...................................................................................................
+171
 Bundesplatz (Südseite) / Neubadstrasse / Bundesstrasse / Paulusgasse (Westseite) / Arnold Böcklin-Strasse / Steinenring ..
 118
 Bundesstrasse / Paulusgasse (Westseite) / Arnold BöcklinStrasse / Steinenring / Bundesplatz (Südseite) / Neubadstrasse .....................................................................................
@@ -1476,20 +1490,20 @@ Centralbahnstrasse / Bahnhof SBB (Areal) / Postbetriebsgebäude Basel 2 / Nauens
 109
 Centralbahnstrasse / Bahnhof SBB (Areal) / Viaduktstrasse /
 Innere Margarethenstrasse / Elisabethenanlage / Küchengasse / Binningerstrasse / Steinentorberg / Nauenstrasse /
-Heumattstrasse / Gartenstrasse .................................................
 130
+Heumattstrasse / Gartenstrasse .................................................
 Centralbahnstrasse / Margarethenstrasse / SNCF Eilgut /
 128
 Bahnhof SBB Masterplan, Konzept 86 / Viaduktstrasse ........
-Centralbahnstrasse / RailCity / Bahnhof SBB .............................
 191
+Centralbahnstrasse / RailCity / Bahnhof SBB .............................
 Chrischonaweglein / Rheinfelderstrasse / Wettsteinallee ...........
 183
 Claragraben / Hammerstrasse / Klingentalstrasse / Sperrstrasse
-90
 / Müllheimerstrasse / Claramatte ...............................................
-Claragraben / Klingentalstrasse / Untere Rebgasse / Rappolts26
-hof / Claraplatz ............................................................................
+90
+Claragraben / Klingentalstrasse / Untere Rebgasse / Rappoltshof / Claraplatz ............................................................................
+26
 Claramatte / Claragraben / Hammerstrasse / Klingentalstrasse /
 Sperrstrasse / Müllheimerstrasse ...............................................
 90
@@ -1502,29 +1516,27 @@ Coop Schweiz (Areal) / Güterstrasse / Thiersteinerallee /
 144
 Hochstrasse / Uhlandstrasse / Tellstrasse .................................
 DB-Güterbahnhofareal / Gebiet Erlenmatt / Schwarzwaldallee
-172
 / Erlenstrasse / Riehenring / Wiese ............................................
+172
 Dorenbachviadukt / Oberwilerstrasse / Rümelinbach / SNCF:
-13
 Bahneinschnitt .............................................................................
+13
 Dornacherstrasse / Gilgenbergerstrasse / Arlesheimerstrasse /
 Feldschlösschen-Areal (neu: Falkensteinerpark) / Falkensteinerstrasse ................................................................................
 164
-Drahtzugstrasse / Clarastrasse / Riehenring ................................
-205
-Dreirosen-Anlage / Dreirosen-Schulhaus (Areal) / Breisacherstrasse / Klybeckstrasse ...............................................................
-143
 
 XXII
 
-Spezielle Bauvorschriften / Bebauungspläne: Inhaltsverzeichnis
-
 730.150
+
+Spezielle Bauvorschriften / Bebauungspläne: Inhaltsverzeichnis
 
 Basel
 
 Nr.
 
+Drahtzugstrasse / Clarastrasse / Riehenring ................................
+Dreirosen-Anlage / Dreirosen-Schulhaus (Areal) / Breisacherstrasse / Klybeckstrasse ...............................................................
 Dreirosen-Schulhaus (Areal) / Breisacherstrasse / Klybeckstrasse / Dreirosen-Anlage .................................................
 Dufourstrasse (Ecke, Liegenschaft Dufourstrasse 36) / Brunngässlein .........................................................................................
 Dufourstrasse / Brunngässlein (Ecke, Liegenschaft Picassoplatz 8) ..........................................................................................
@@ -1558,10 +1570,9 @@ Engelgasse / St. Jakobs-Strasse / Schweizerischer Bankverein:
 Verwaltungsgebäude an der Gartenstrasse / Gartenstrasse
 (Südostseite) ................................................................................
 Erlenmatt (ehemaliges DB-Güterbahnhofareal) / Schwarzwald-allee / Erlenstrasse / Riehenring / Wiese .........................
-Erlenstrasse / Messeplatz / Feldbergstrasse / Sperrstrasse /
-Messezentrum Basel (Areal) / Riehenring / Riehenstrasse /
-Mattenstrasse / Bleichestrasse / Isteinerstrasse ........................
 
+205
+143
 143
 167
 171
@@ -1591,8 +1602,6 @@ Mattenstrasse / Bleichestrasse / Isteinerstrasse ........................
 104
 172
 
-182
-
 XXIII
 
 730.150
@@ -1602,8 +1611,12 @@ Hochbauten
 
 Nr.
 
-Erlenstrasse / Riehenring / Wiese / Erlenmatt (ehemaliges DBGüterbahnhofareal) / Schwarzwaldallee ...................................
-172
+Erlenstrasse / Messeplatz / Feldbergstrasse / Sperrstrasse /
+Messezentrum Basel (Areal) / Riehenring / Riehenstrasse /
+Mattenstrasse / Bleichestrasse / Isteinerstrasse ........................
+182
+Erlenstrasse / Riehenring / Wiese / Erlenmatt (ehemaliges DB172
+Güterbahnhofareal) / Schwarzwaldallee ...................................
 Faidostrasse / Friedrich Oser-Strasse / Marignanostrasse / Oberer Batterieweg / Oscar Frey-Strasse / Arbedostrasse / Beim
 Buremichelskopf .........................................................................
 129
@@ -1616,8 +1629,8 @@ Farnsburgerstrasse / St. Alban-Rheinweg / Nationalstrasse N2
 (Breitebrücken) / Schwarzwaldbrücke / Breite-Zentrum
 (Areal) / Zürcherstrasse .............................................................
 132
-Fasanenstrasse / Schorenweg / Egliseeweglein / In den Scho190
-renmatten (Areal Schoren) ........................................................
+Fasanenstrasse / Schorenweg / Egliseeweglein / In den Schorenmatten (Areal Schoren) ........................................................
+190
 Feldbergstrasse / Sperrstrasse / Messezentrum Basel (Areal) /
 Riehenring / Riehenstrasse / Mattenstrasse / Bleichestrasse /
 Isteinerstrasse / Erlenstrasse / Messeplatz ................................
@@ -1626,8 +1639,8 @@ Feldschlösschen-Areal ( neu: Falkensteinerpark) / Falkensteinerstrasse / Dornac
 164
 Fischerweg / Grenzacherstrasse / Burgweg / Alemannengasse ..
 142
-Flughafenstrasse / Friedmattweglein / Milchsuppenfeld, vorde53
-res Luzernerring / Lachenstrasse ...............................................
+Flughafenstrasse / Friedmattweglein / Milchsuppenfeld, vorderes Luzernerring / Lachenstrasse ...............................................
+53
 Flughafenstrasse / Friedrich Miescher-Strasse / Im Burgfelderhof / Psychiatrische Universitätsklinik (Areal) / Milchsuppe
 (Areal) ..........................................................................................
 145
@@ -1635,10 +1648,10 @@ Flughafenstrasse / Neudorfstrasse / ImWasenboden (Areal) ....
 174
 Freizeitgartenareale (Spezielle Nutzungsvorschriften) .............. 207.5
 Friedmattweglein / Milchsuppenfeld, vorderes / Luzernerring /
-53
 Lachenstrasse / Flughafenstrasse ...............................................
-170
+53
 Friedrichstrasse / KargerAG(Areal) / Allschwilerstrasse ..........
+170
 Friedrich Miescher-Strasse / Im Burgfelderhof / Psychiatrische
 Universitätsklinik (Areal) / Milchsuppe (Areal) / Flughafenstrasse ...........................................................................................
 145
@@ -1648,12 +1661,8 @@ Ganthaus (altes) / Steinentorstrasse / Klosterberg ......................
 156
 Gartenstrasse / Centralbahnstrasse / Bahnhof SBB (Areal) /
 Viaduktstrasse / Innere Margarethenstrasse / Elisabethenanlage / Küchengasse / Binningerstrasse / Steinentorberg /
-Nauenstrasse / Heumattstrasse ..................................................
 130
-Gartenstrasse (Südostseite) / Engelgasse / St. Jakobs-Strasse /
-Schweizerischer Bankverein: Verwaltungsgebäude an der
-Gartenstrasse ...............................................................................
-104
+Nauenstrasse / Heumattstrasse ..................................................
 
 XXIV
 
@@ -1665,6 +1674,9 @@ Basel
 
 Nr.
 
+Gartenstrasse (Südostseite) / Engelgasse / St. Jakobs-Strasse /
+Schweizerischer Bankverein: Verwaltungsgebäude an der
+Gartenstrasse ...............................................................................
 Gartenstrasse / Heumattstrasse / Bank für Internationalen
 Zahlungsausgleich (BIZ) / Nauenstrasse ..................................
 Gartenstrasse / Lange Gasse .........................................................
@@ -1700,9 +1712,8 @@ Grenzacherstrasse / Burgweg / Alemannengasse / Fischerweg ..
 Grenzacherstrasse / Eisenbahnweg / Rankhof-Areal .................
 Grenzacherstrasse / Landauerstrasse / Allmendstrasse ..............
 Grenzacherstrasse (Südareal) / Hoffmann-La Roche (Areal) ...
-Grossbasel Korrektionsplan: Ermächtigung des Regierungsrates / Korrektionsplan Grossbasel: Ermächtigung des Regierungsrates .....................................................................................
-Grosspeter (Areal) / Grosspeterstrasse / Münchensteinerstrasse / St. Alban-Ring ...............................................................
 
+104
 108
 62
 119
@@ -1731,9 +1742,6 @@ Grosspeter (Areal) / Grosspeterstrasse / Münchensteinerstrasse / St. Alban-Ring
 54
 193
 
-41
-168
-
 XXV
 
 730.150
@@ -1744,9 +1752,13 @@ Basel
 
 Nr.
 
+Grossbasel Korrektionsplan: Ermächtigung des Regierungsrates / Korrektionsplan Grossbasel: Ermächtigung des Regierungsrates .....................................................................................
+41
+Grosspeter (Areal) / Grosspeterstrasse / Münchensteiner168
+strasse / St. Alban-Ring ..............................................................
 Grosspeterstrasse / Münchensteinerstrasse / St. Alban-Ring /
-Grosspeter (Areal) ......................................................................
 168
+Grosspeter (Areal) ......................................................................
 Gottfried Keller-Strasse / Im langen Loh (Siedlung ) / Morgartenring / Wanderstrasse / Rigistrasse ......................................... 207.4
 Gundeldingerrain ...........................................................................
 17
@@ -1758,21 +1770,21 @@ Güterstrasse / Solothurnerstrasse / Meret Oppenheim-Strasse /
 Bahnhof SBB Süd (Areal, Gundeldingen) / Margarethenstrasse ...........................................................................................
 160
 Güterstrasse / Thiersteinerallee / Hochstrasse / Uhlandstrasse /
-Tellstrasse / CoopSchweiz (Areal) ............................................
 144
-Hammerstrasse / Klingentalstrasse / Sperrstrasse / Müllheimerstrasse / Claramatte / Claragraben .............................................
-90
+Tellstrasse / CoopSchweiz (Areal) ............................................
+Hammerstrasse / Klingentalstrasse / Sperrstrasse / Müllheimer90
+strasse / Claramatte / Claragraben .............................................
 Hardrain / Bethesda (Areal des Diakonats) / Gellertstrasse .....
 162
 Hardstrasse / Grellingerstrasse / Engelgasse / Angenstei85
 nerstrasse ......................................................................................
 Hardstrasse / St. Alban-Ring / Gellert / Zürcherstrasse / Lehen18
 mattstrasse / St. Alban-Teich / Sevogelstrasse .........................
-Hauensteinstrasse / Im Sesselacker / Spiegelbergstrasse / Schönenbergstrasse / Löwenbergstrasse ...........................................
-96
+Hauensteinstrasse / Im Sesselacker / Spiegelbergstrasse / Schö96
+nenbergstrasse / Löwenbergstrasse ...........................................
 Hebelstrasse / Universitätsspital 5) / Petersgraben / Spitalstrasse
-/ Schanzenstrasse .........................................................................
 107
+/ Schanzenstrasse .........................................................................
 Hegenheimerstrasse / Theodor Herzl-Strasse / Michelbacherstrasse / Oltingerstrasse / Siedlung Belforterstrasse ............... 207.3
 Hegenheimerstrasse / Missionsstrasse: Südwestliche Seite / Socinstrasse ......................................................................................
 52
@@ -1784,17 +1796,8 @@ Henric Petri-Strasse / Kirschgartenstrasse ...................................
 Hersbergerweg / Zeglingerweg / Ormalingerstrasse / Hirzbrunnen-Promenade / Wittlingerstrasse / Rankstrasse / Allmendstrasse / Bahndamm (DB) / Hirzbrunnenstrasse ......................
 97a
 Heumattstrasse / Bank für Internationalen Zahlungsausgleich
-108
 (BIZ) / Nauenstrasse / Gartenstrasse ........................................
-Heumattstrasse / Gartenstrasse / Centralbahnstrasse / Bahnhof
-SBB (Areal) / Viaduktstrasse / Innere Margarethenstrasse /
-Elisabethenanlage / Küchengasse / Binningerstrasse / Stei130
-nentorberg / Nauenstrasse ..........................................................
-Heuwaage ........................................................................................
-196
-Hinterer Jakobsberg (Areal der Christoph Merian Stiftung) /
-94
-Giornicostrasse / Seltisbergerstrasse / Im Spitzacker ..............
+108
 
 5)
 
@@ -1811,6 +1814,15 @@ Basel
 
 Nr.
 
+Heumattstrasse / Gartenstrasse / Centralbahnstrasse / Bahnhof
+SBB (Areal) / Viaduktstrasse / Innere Margarethenstrasse /
+Elisabethenanlage / Küchengasse / Binningerstrasse / Steinentorberg / Nauenstrasse ..........................................................
+130
+Heuwaage ........................................................................................
+196
+Hinterer Jakobsberg (Areal der Christoph Merian Stiftung) /
+94
+Giornicostrasse / Seltisbergerstrasse / Im Spitzacker ...............
 Hirzbrunnen-Promenade / Wittlingerstrasse / Rankstrasse /
 Allmendstrasse / Bahndamm (DB) / Hirzbrunnenstrasse /
 Hersbergerweg / Zeglingerweg / Ormalingerstrasse ................
@@ -1823,8 +1835,8 @@ Hochbergerstrasse / Badenstrasse / Neuhausstrasse / Stückfärberei (Industriear
 Hochschulareal St. Johann / Campus Schällemätteli / Schanzenstrasse / Spitalstrasse / Pestalozzistrasse / Klingelbergstrasse ....................................................................................
 203
 Hochstrasse / Uhlandstrasse / Tellstrasse / Coop Schweiz
-(Areal) / Güterstrasse / Thiersteinerallee .................................
 144
+(Areal) / Güterstrasse / Thiersteinerallee .................................
 Hoffmann-La Roche (Areal) / Grenzacherstrasse (Südareal) ...
 193
 Hoffmann-La Roche (Areal) / Wettsteinallee .............................
@@ -1853,33 +1865,30 @@ In den Schorenmatten (Areal Schoren) / Fasanenstrasse / Scho190
 renweg / Egliseeweglein ..............................................................
 Innere Margarethenstrasse / Elisabethenanlage / Küchengasse /
 Binningerstrasse / Steinentorberg / Nauenstrasse / Heumattstrasse / Gartenstrasse / Centralbahnstrasse / Bahnhof SBB
-(Areal) / Viaduktstrasse .............................................................
 130
+(Areal) / Viaduktstrasse .............................................................
 Innere Margarethenstrasse / Markthalle (Areal) / Steinentorberg / Viaduktstrasse ...................................................................
 173
 Isteinerstrasse / Erlenstrasse / Messeplatz / Feldbergstrasse /
 Sperrstrasse / Messezentrum Basel (Areal) / Riehenring /
 Riehenstrasse / Mattenstrasse / Bleichestrasse .........................
 182
-Johanniterbrücke / St. Johanns-Vorstadt / Rheinschanze / St.
-65
-Johanns-Rheinweg ......................................................................
-Kantonsspital (jetzt Universitätsspital) 6) / Petersgraben / Spitalstrasse / Schanzenstrasse / Hebelstrasse ...............................
-107
-6)
-
-Umbenennung «Kantonsspital» in «Universitätsspital» durch RRB vom 1.
-6. 2004 (wirksam seit 24. 6. 2004).
 
 XXVII
 
 730.150
-Basel
 
 Hochbauten
 
+Basel
+
 Nr.
 
+Johanniterbrücke / St. Johanns-Vorstadt / Rheinschanze / St.
+Johanns-Rheinweg ......................................................................
+65
+Kantonsspital (jetzt Universitätsspital) 6) / Petersgraben / Spitalstrasse / Schanzenstrasse / Hebelstrasse ...............................
+107
 Karger AG (Areal) / Allschwilerstrasse / Friedrichstrasse ........
 170
 Karl Jaspers-Allee / Eisenbahnlinie (Liestalerstrasse) / Gellert57
@@ -1887,8 +1896,8 @@ strasse / St. Alban-Ring / Gellertfeld ........................................
 Kasernenareal / Kasernenstrasse / Klybeckstrasse / Klingen125
 talgraben / Unterer Rheinweg ...................................................
 Kasernenstrasse / Klybeckstrasse / Klingentalgraben / Unterer
-125
 Rheinweg / Kasernenareal .........................................................
+125
 Kirschgartenstrasse / Henric Petri-Strasse ...................................
 63
 Klingelbergstrasse / Hochschulareal St. Johann / Campus
@@ -1906,8 +1915,8 @@ Klosterberg / altes Ganthaus / Steinentorstrasse .........................
 Klosterberg / Elisabethenstrasse ...................................................
 31
 Klybeckstrasse / Dreirosen-Anlage / Dreirosen-Schulhaus
-(Areal) / Breisacherstrasse .........................................................
 143
+(Areal) / Breisacherstrasse .........................................................
 Klybeckstrasse / Klingentalgraben / Unterer Rheinweg / Ka125
 sernenareal / Kasernenstrasse ....................................................
 Kohlenberggasse / Steinenbachgässlein / Steinenmühlesteg
@@ -1932,16 +1941,10 @@ Lange Gasse / Engelgasse .......................................................
 Lange Gasse / Gartenstrasse .........................................................
 62
 Langen Erlen Tierpark (Spezielle Nutzungsvorschriften) ......... 207.6
-Laupenring / Hofstetterstrasse / Holeestrasse .............................
-61
-Lautengartenstrasse / Malzgasse / Beim Goldenen Löwen
-186
-(Areal Lautengarten) ..................................................................
-Lautengartenstrasse / St. Alban-Vorstadt / Malzgasse ...............
-78
-Lehenmattstrasse / St. Alban-Teich / Sevogelstrasse /
-Hardstrasse / St. Alban-Ring / Gellert / Zürcherstrasse ..........
-18
+6)
+
+Umbenennung «Kantonsspital» in «Universitätsspital» durch RRB vom 1.
+6. 2004 (wirksam seit 24. 6. 2004).
 
 XXVIII
 
@@ -1953,6 +1956,12 @@ Basel
 
 Nr.
 
+Laupenring / Hofstetterstrasse / Holeestrasse .............................
+Lautengartenstrasse / Malzgasse / Beim Goldenen Löwen
+(Areal Lautengarten) ..................................................................
+Lautengartenstrasse / St. Alban-Vorstadt / Malzgasse ...............
+Lehenmattstrasse / St. Alban-Teich / Sevogelstrasse /
+Hardstrasse / St. Alban-Ring / Gellert / Zürcherstrasse ..........
 Lehenmattstrasse / Stadionstrasse / Gellertstrasse / Redingstrasse ....................................................................................
 Lerchenstrasse / Unterer Batterieweg (Areal Lerchenstrasse) .
 Lichtstrasse / Elsässerstrasse / Hüningerstrasse ..........................
@@ -1985,12 +1994,11 @@ Mattenstrasse / Messe Basel (Areal Messeturm) / Messeplatz /
 Riehenring / Riehenstrasse / Rosentalstrasse ...........................
 Maulbeerstrasse / Schwarzwaldallee (westliche Seite) / Rosentalstrasse .......................................................................................
 Meret Oppenheim-Strasse / Bahnhof SBB Süd (Areal Gundeldingen) / Margarethenstrasse / Güterstrasse / Solothurnerstrasse ...........................................................................................
-Messe Basel (Areal Messeturm) / Messeplatz / Riehenring /
-Riehenstrasse / Rosentalstrasse / Mattenstrasse ......................
-Messeplatz / Feldbergstrasse / Sperrstrasse / Messezentrum
-Basel (Areal) / Riehenring / Riehenstrasse / Mattenstrasse /
-Bleichestrasse / Isteinerstrasse / Erlenstrasse ...........................
 
+61
+186
+78
+18
 73
 176
 187
@@ -2017,9 +2025,6 @@ Bleichestrasse / Isteinerstrasse / Erlenstrasse ...........................
 64
 
 160
-157
-
-182
 
 XXIX
 
@@ -2030,9 +2035,16 @@ Hochbauten
 
 Nr.
 
-Messeplatz / Riehenring / Riehenstrasse / Rosentalstrasse /
-Mattenstrasse / Messe Basel (Areal Messeturm) .....................
+Messe Basel (Areal Messeturm) / Messeplatz / Riehenring /
+Riehenstrasse / Rosentalstrasse / Mattenstrasse ......................
 157
+Messeplatz / Feldbergstrasse / Sperrstrasse / Messezentrum
+Basel (Areal) / Riehenring / Riehenstrasse / Mattenstrasse /
+Bleichestrasse / Isteinerstrasse / Erlenstrasse ...........................
+182
+Messeplatz / Riehenring / Riehenstrasse / Rosentalstrasse /
+157
+Mattenstrasse / Messe Basel (Areal Messeturm) .....................
 Messezentrum Basel (Areal) / Riehenring / Riehenstrasse /
 Mattenstrasse / Bleichestrasse / Isteinerstrasse / Erlenstrasse /
 Messeplatz / Feldbergstrasse / Sperrstrasse ..............................
@@ -2042,19 +2054,19 @@ Milchsuppe (Areal) / Psychiatrische Universitätsklinik (Areal)
 / Flughafenstrasse / Friedrich Miescher-Strasse / Im Burgfelderhof ............................................................................................
 145
 Milchsuppenfeld, vorderes / Luzernerring / Lachenstrasse /
-53
 Flughafenstrasse / Friedmattweglein .........................................
+53
 Missionsstrasse / Schönbeinstrasse / Mittlere Strasse .................
 14
-Missionsstrasse: Südwestliche Seite / Socinstrasse / Hegenheimerstrasse ....................................................................................
-52
+Missionsstrasse: Südwestliche Seite / Socinstrasse / Hegenhei52
+merstrasse ....................................................................................
 Mittlere Strasse / Missionsstrasse / Schönbeinstrasse .................
 14
 Morgartenring / Wanderstrasse / Rigistrasse / Gottfried KellerStrasse / Im langen Loh (Siedlung) ........................................... 207.4
 Mühlegraben / Weidengasse / St. Alban-Tal / St. Alban49
 Rheinweg .....................................................................................
-Mülhauserstrasse / Mülhauserweglein / Wasserstrasse / Elsässerstrasse ......................................................................................
-81
+Mülhauserstrasse / Mülhauserweglein / Wasserstrasse / Elsäs81
+serstrasse ......................................................................................
 Mülhauserstrasse / St. Johanns-Ring / St. Johanns-Parkweg /
 Schlachthof (Altes Areal) / Stadtgärtnerei (Altes Areal) / Elsässerstrasse / Rheinufer / Elsässerrheinweg ............................
 114
@@ -2064,27 +2076,19 @@ Müllheimerstrasse / Claramatte / Claragraben / Hammerstrasse
 90
 / Klingentalstrasse / Sperrstrasse ...............................................
 Münchensteinerstrasse / Gleisareal / Bahnhof SBB Masterplan
-/ Peter Merian-Strasse / Nauenstrasse .......................................
 135
+/ Peter Merian-Strasse / Nauenstrasse .......................................
 Münchensteinerstrasse / Gleisareal / Bahnhof SBB Masterplan
 / Gundeli-Passerelle / Lindenhofstrasse / Peter MerianStrasse / Nauenstrasse .................................................................
 138
 Münchensteinerstrasse / Nauenstrasse / Lindenhofstrasse /
-137
 Lindenhofareal ............................................................................
+137
 Münchensteinerstrasse / St. Alban-Ring / Grosspeter (Areal) /
 168
 Grosspeterstrasse ........................................................................
 Münchensteinerstrasse / Stadtrandentwicklung Am Walkeweg
 / Walkeweg ................................................................................... 207.2
-Nationalstrasse N2 (Breitebrücken) / Schwarzwaldbrücke /
-Breite-Zentrum (Areal) / Zürcherstrasse / Farnsburgerstrasse / St. Alban-Rheinweg .....................................................
-132
-Nauenstrasse / Gartenstrasse / Heumattstrasse / Bank für In108
-ternationalen Zahlungsausgleich (BIZ) ....................................
-Nauenstrasse / Gartenstrasse / Parkweg / Aeschengraben / St.
-119
-Jakobs-Strasse .............................................................................
 
 XXX
 
@@ -2096,12 +2100,20 @@ Basel
 
 Nr.
 
+Nationalstrasse N2 (Breitebrücken) / Schwarzwaldbrücke /
+Breite-Zentrum (Areal) / Zürcherstrasse / Farnsburgerstrasse / St. Alban-Rheinweg ......................................................
+132
+Nauenstrasse / Gartenstrasse / Heumattstrasse / Bank für In108
+ternationalen Zahlungsausgleich (BIZ) ....................................
+Nauenstrasse / Gartenstrasse / Parkweg / Aeschengraben / St.
+119
+Jakobs-Strasse ..............................................................................
 Nauenstrasse / Gartenstrasse / Peter Merian-Strasse / Centralbahnstrasse / Bahnhof SBB (Areal) / Postbetriebsgebäude
 Basel 2 ..........................................................................................
 109
 Nauenstrasse / Heumattstrasse / Gartenstrasse / Centralbahnstrasse / Bahnhof SBB (Areal) / Viaduktstrasse / Innere
-Margarethenstrasse / Elisabethenanlage / Küchengasse / Bin130
-ningerstrasse / Steinentorberg ....................................................
+Margarethenstrasse / Elisabethenanlage / Küchengasse / Binningerstrasse / Steinentorberg ....................................................
+130
 Nauenstrasse / Lindenhofstrasse / Lindenhofareal / München137
 steinerstrasse ................................................................................
 Nauenstrasse / Münchensteinerstrasse / Gleisareal / Bahnhof
@@ -2109,22 +2121,24 @@ SBB Masterplan / Gundeli-Passerelle / Lindenhofstrasse /
 Peter Merian-Strasse ...................................................................
 138
 Nauenstrasse / Münchensteinerstrasse / Gleisareal / Bahnhof
-135
 SBB Masterplan / Peter Merian-Strasse ...................................
+135
+Nauenstrasse / Parkweg / Aeschengraben (Areal) ......................
+210
 Neubadstrasse / Bundesstrasse / Paulusgasse (Westseite) /
 Arnold Böcklin-Strasse / Steinenring / Bundesplatz (Südseite) .............................................................................................
 118
 Neudorfstrasse / Im Wasenboden / Flughafenstrasse (Areal) ...
 174
-Neuhausstrasse / Stückfärberei (Industrieareal) / Hochberger175
-strasse / Badenstrasse ..................................................................
+Neuhausstrasse / Stückfärberei (Industrieareal) / Hochbergerstrasse / Badenstrasse ..................................................................
+175
 Novartis Campus .............................................................................
 200
 Oberer Batterieweg / Oscar Frey-Strasse / Arbedostrasse /
 Beim Buremichelskopf / Faidostrasse / Friedrich OserStrasse / Marignanostrasse .........................................................
 129
-Oberwilerstrasse / Rümelinbach / SNCF: Bahneinschnitt / Dorenbachviadukt ............................................................................
-13
+Oberwilerstrasse / Rümelinbach / SNCF: Bahneinschnitt / Do13
+renbachviadukt ............................................................................
 Oltingerstrasse / Belforterstrasse (Siedlung) / Hegenheimerstrasse / Theodor Herzl-Strasse / Michelbacherstrasse ..... 207.3
 Ormalingerstrasse / Hirzbrunnen-Promenade / Wittlingerstrasse / Rankstrasse / Allmendstrasse / Bahndamm (DB) /
 Hirzbrunnenstrasse / Hersbergerweg / Zeglingerweg ..............
@@ -2133,23 +2147,14 @@ Oscar Frey-Strasse / Arbedostrasse / Beim Buremichelskopf /
 Faidostrasse / Friedrich Oser-Strasse / Marignanostrasse /
 Oberer Batterieweg .....................................................................
 129
+Parkweg / Aeschengraben (Areal) / Nauenstrasse ......................
+210
 Parkweg / Aeschengraben / St. Jakobs-Strasse / Nauenstrasse /
 119
 Gartenstrasse ...............................................................................
 Paulusgasse (Westseite) / Arnold Böcklin-Strasse / Steinenring
 118
 / Bundesplatz (Südseite) / Neubadstrasse / Bundesstrasse ......
-Pax-Areal / St. Alban-Anlage / Malzgasse / Aeschenplatz .........
-136
-Pestalozzistrasse / Klingelbergstrasse / Hochschulareal St.
-Johann / Campus Schällemätteli / Schanzenstrasse / Spitalstrasse .......................................................................................
-203
-Peter Merian-Strasse / Centralbahnstrasse / Bahnhof SBB
-(Areal) / Postbetriebsgebäude Basel 2 / Nauenstrasse / Gartenstrasse ......................................................................................
-109
-Peter Merian-Strasse / Nauenstrasse / Münchensteinerstrasse /
-135
-Gleisareal / Bahnhof SBB Masterplan ......................................
 
 XXXI
 
@@ -2158,6 +2163,16 @@ XXXI
 Hochbauten
 
 Basel
+
+Nr.
+
+Pax-Areal / St. Alban-Anlage / Malzgasse / Aeschenplatz .........
+Pestalozzistrasse / Klingelbergstrasse / Hochschulareal St.
+Johann / Campus Schällemätteli / Schanzenstrasse / Spitalstrasse .......................................................................................
+Peter Merian-Strasse / Centralbahnstrasse / Bahnhof SBB
+(Areal) / Postbetriebsgebäude Basel 2 / Nauenstrasse / Gartenstrasse ......................................................................................
+Peter Merian-Strasse / Nauenstrasse / Münchensteinerstrasse /
+Gleisareal / Bahnhof SBB Masterplan ......................................
 Peter Merian-Strasse / Nauenstrasse / Münchensteinerstrasse /
 Gleisareal / Bahnhof SBB Masterplan / Gundeli-Passerelle /
 Lindenhofstrasse .........................................................................
@@ -2184,19 +2199,15 @@ Rheinufer / Eisenbahnbrücke / Grenzacherpromenade (Naturschutzgebiet) / Eisenba
 Rheinufer / Elsässerrheinweg / Mülhauserstrasse / St. JohannsRing / St. Johanns-Parkweg / Schlachthof (Altes Areal) /
 Stadtgärtnerei (Altes Areal) / Elsässerstrasse ..........................
 Riehenring / Clarastrasse / Drahtzugstrasse ................................
-Riehenring / Riehenstrasse / Mattenstrasse / Bleichestrasse /
-Isteinerstrasse / Erlenstrasse / Messeplatz / Feldbergstrasse /
-Sperrstrasse / Messezentrum Basel (Areal) ..............................
-Riehenring / Riehenstrasse / Rosentalstrasse / Mattenstrasse /
-Messe Basel (Areal Messeturm) / Messeplatz ..........................
-Riehenstrasse / Mattenstrasse / Bleichestrasse / Isteinerstrasse /
-Erlenstrasse / Messeplatz / Feldbergstrasse / Sperrstrasse /
-Messezentrum Basel (Areal) / Riehenring ...............................
-Riehenstrasse / Rosentalstrasse / Mattenstrasse / Messe Basel
-(Areal Messeturm) / Messeplatz / Riehenring .........................
+
+136
+
 7)
 
-Nr.
+203
+
+109
+135
 
 138
 107
@@ -2220,12 +2231,6 @@ Nr.
 114
 205
 
-182
-157
-
-182
-157
-
 Umbenennung «Kantonsspital» in «Universitätsspital» durch RRB vom 1. 6.
 2004 (wirksam seit 24. 6. 2004).
 
@@ -2239,26 +2244,40 @@ Basel
 
 Nr.
 
+Riehenring / Riehenstrasse / Mattenstrasse / Bleichestrasse /
+Isteinerstrasse / Erlenstrasse / Messeplatz / Feldbergstrasse /
+Sperrstrasse / Messezentrum Basel (Areal) ..............................
+182
+Riehenring / Riehenstrasse / Rosentalstrasse / Mattenstrasse /
+157
+Messe Basel (Areal Messeturm) / Messeplatz ..........................
+Riehenstrasse / Mattenstrasse / Bleichestrasse / Isteinerstrasse /
+Erlenstrasse / Messeplatz / Feldbergstrasse / Sperrstrasse /
+Messezentrum Basel (Areal) / Riehenring ...............................
+182
+Riehenstrasse / Rosentalstrasse / Mattenstrasse / Messe Basel
+(Areal Messeturm) / Messeplatz / Riehenring .........................
+157
 Rigistrasse / Gottfried Keller-Strasse / Im langen Loh (Siedlung) / Morgartenrind / Wanderstrasse ..................................... 207.4
 Römergasse / Altes Kinderspital-Areal / Alemannengasse /
-Burgweg / Schaffhauserrheinweg ...............................................
 198
-Rosentalstrasse / Maulbeerstrasse / Schwarzwaldallee (westliche Seite) ....................................................................................
-64
-Rosentalstrasse / Mattenstrasse / Messe Basel (Areal Messeturm) / Messeplatz / Riehenring / Riehenstrasse ......................
-157
+Burgweg / Schaffhauserrheinweg ...............................................
+Rosentalstrasse / Maulbeerstrasse / Schwarzwaldallee (west64
+liche Seite) ....................................................................................
+Rosentalstrasse / Mattenstrasse / Messe Basel (Areal Messe157
+turm) / Messeplatz / Riehenring / Riehenstrasse ......................
 Rührbergerstrasse / Wettsteinallee ...............................................
 150
 Rümelinbach / SNCF: Bahneinschnitt / Dorenbachviadukt /
-13
 Oberwilerstrasse ..........................................................................
-98
+13
 Rümelinbachweg / Holbeinstrasse / Schertlingasse .....................
+98
 Schaffhauserrheinweg / Römergasse / Altes Kinderspital-Areal
-198
 / Alemannengasse / Burgweg .....................................................
-Schanzenstrasse / Hebelstrasse / Universitätsspital 8) / Petersgra107
-ben / Spitalstrasse ........................................................................
+198
+Schanzenstrasse / Hebelstrasse / Universitätsspital 8) / Petersgraben / Spitalstrasse ........................................................................
+107
 Schanzenstrasse / Spitalstrasse / Pestalozzistrasse / Klingelbergstrasse / Hochschulareal St. Johann / Campus Schällemätteli ...........................................................................................
 203
 Schertlingasse / Rümelinbachweg / Holbeinstrasse .....................
@@ -2268,33 +2287,18 @@ Schlachthof (Altes Areal) / Stadtgärtnerei (Altes Areal) / Elsässerstrasse / R
 Schönbeinstrasse / Mittlere Strasse / Missionsstrasse .................
 14
 Schönenbergstrasse / Löwenbergstrasse / Hauensteinstrasse /
-Im Sesselacker / Spiegelbergstrasse ...........................................
 96
+Im Sesselacker / Spiegelbergstrasse ...........................................
 Schorenmatte Sportanlagen (Spezielle Nutzungsvorschriften) . 207.7
 Schorenweg / Egliseeweglein / In den Schorenmatten (Areal
-190
 Schoren) / Fasanenstrasse ...........................................................
+190
 Schwarzpark (Areal) / Gellertstrasse / Autobahn-Osttangente /
-151
 St. Alban-Teich-Promenade / Redingstrasse ............................
+151
 Schwarzwaldallee (westliche Seite) / Rosentalstrasse / Maulbeerstrasse ....................................................................................
 64
-Schwarzwaldbrücke / Breite-Zentrum (Areal) / Zürcherstrasse
-/ Farnsburgerstrasse / St. Alban-Rheinweg / Nationalstrasse
-N2 (Breitebrücken) .....................................................................
-132
-Schweizerischer Bankverein: Verwaltungsgebäude an der Gartenstrasse / Gartenstrasse (Südostseite) / Engelgasse / St.
-Jakobs-Strasse ..............................................................................
-104
-Seltisbergerstrasse / Im Spitzacker / Hinterer Jakobsberg
-(Areal der Christoph Merian Stiftung) / Giornicostrasse .......
-94
-Sevogelpark (Areal) / Sevogelstrasse 104 ....................................
-180
-Sevogelstrasse (Gellert-Garage) / St. Alban-Anlage ..................
-192
-Sevogelstrasse 104 / Sevogelpark (Areal) ....................................
-180
+
 8)
 
 Umbenennung «Kantonsspital» in «Universitätsspital» durch RRB vom 1. 6.
@@ -2307,6 +2311,16 @@ XXXIII
 Hochbauten
 
 Basel
+Schwarzwaldbrücke / Breite-Zentrum (Areal) / Zürcherstrasse
+/ Farnsburgerstrasse / St. Alban-Rheinweg / Nationalstrasse
+N2 (Breitebrücken) .....................................................................
+Schweizerischer Bankverein: Verwaltungsgebäude an der Gartenstrasse / Gartenstrasse (Südostseite) / Engelgasse / St.
+Jakobs-Strasse .............................................................................
+Seltisbergerstrasse / Im Spitzacker / Hinterer Jakobsberg
+(Areal der Christoph Merian Stiftung) / Giornicostrasse .......
+Sevogelpark (Areal) / Sevogelstrasse 104 ....................................
+Sevogelstrasse (Gellert-Garage) / St. Alban-Anlage ..................
+Sevogelstrasse 104 / Sevogelpark (Areal) ....................................
 Sevogelstrasse / Hardstrasse / St. Alban-Ring / Gellert / Zürcherstrasse / Lehenmattstrasse / St. Alban-Teich ....................
 Singerstrasse / Zeughausstrasse / Areal City Gate / St. JakobsStrasse
 SNCF Eilgut / Bahnhof SBB Masterplan, Konzept 86 / Viaduktstrasse / Centralbahnstrasse / Margarethenstrasse ...........
@@ -2330,17 +2344,17 @@ St. Alban-Anlage / Sevogelstrasse (Gellert-Garage) ..................
 St. Alban-Graben / Dufourstrasse / St. Alban-Vorstadt ............
 St. Alben-Graben / Picassoplatz / Dufourstrasse ........................
 St. Alban-Rheinweg / Mühlegraben / Weidengasse / St. AlbanTal .................................................................................................
-St. Alban-Rheinweg / Nationalstrasse N2 (Breitebrücken) /
-Schwarzwaldbrücke / Breite-Zentrum (Areal) / Zürcherstrasse / Farnsburgerstrasse ........................................................
-St. Alban-Ring / Gellert / Zürcherstrasse / Lehenmattstrasse /
-St. Alban-Teich / Sevogelstrasse / Hardstrasse ........................
-St. Alban-Ring / Gellertfeld / Karl Jaspers-Allee / Eisenbahnlinie (Liestalerstrasse) / Gellertstrasse ......................................
-St. Alban-Ring / Grosspeter (Areal) / Grosspeterstrasse /
-Münchensteinerstrasse ...............................................................
-St. Alban-Tal / St. Alban-Rheinweg / Mühlegraben / Weidengasse ..............................................................................................
 9)
 
 Nr.
+
+132
+
+104
+94
+180
+192
+180
 18
 197
 128
@@ -2362,12 +2376,6 @@ Nr.
 204
 49
 
-132
-18
-57
-168
-49
-
 Umbenennung «Kantonsspital» in «Universitätsspital» durch RRB vom 1. 6.
 2004 (wirksam seit 24. 6. 2004).
 
@@ -2381,69 +2389,69 @@ Basel
 
 Nr.
 
+St. Alban-Rheinweg / Nationalstrasse N2 (Breitebrücken) /
+Schwarzwaldbrücke / Breite-Zentrum (Areal) / Zürcherstrasse / Farnsburgerstrasse ........................................................
+St. Alban-Ring / Gellert / Zürcherstrasse / Lehenmattstrasse /
+St. Alban-Teich / Sevogelstrasse / Hardstrasse ........................
+St. Alban-Ring / Gellertfeld / Karl Jaspers-Allee / Eisenbahnlinie (Liestalerstrasse) / Gellertstrasse ......................................
+St. Alban-Ring / Grosspeter (Areal) / Grosspeterstrasse /
+Münchensteinerstrasse ................................................................
+St. Alban-Tal / St. Alban-Rheinweg / Mühlegraben / Weidengasse ..............................................................................................
 St. Alban-Teich / Sevogelstrasse / Hardstrasse / St. Alban-Ring
 / Gellert / Zürcherstrasse / Lehenmattstrasse ...........................
-18
 St. Alban-Teich / Zürcherstrasse (Sägeberg) / Weidengasse .....
-68
 St. Alban-Teich-Promenade / Redingstrasse / Schwarzpark
-151
 (Areal) / Gellertstrasse / Autobahn-Osttangente ....................
 St. Alban-Vorstadt / Dufourstrasse / Burghof-Areal ..................
-194
 St. Alban-Vorstadt / Malzgasse / Lautengartenstrasse ...............
-78
 St. Alban-Vorstadt / St. Alban-Graben / Dufourstrasse .............
-33
 St. Jakobs-Strasse / Gellertstrasse / Stadion St. Jakob (Areal) /
 Birsstrasse ....................................................................................
-148
 St. Jakobs-Strasse / Nauenstrasse / Gartenstrasse / Parkweg /
 Aeschengraben ............................................................................
-119
 St. Jakobs-Strasse / Schweizerischer Bankverein: Verwaltungsgebäude an der Gartenstrasse / Gartenstrasse (Südostseite) /
 Engelgasse ....................................................................................
-104
 St. Jakobs-Strasse / Singerstrasse / Zeughausstrasse / Areal
 City Gate ......................................................................................
-197
 St. Jakobs-Strasse / Stadion / St. Jakob-Turm und StadionGarage / Birsstrasse .....................................................................
-169
 St. Jakob-Turm und Stadion-Garage / Birsstrasse / St. JakobsStrasse / Stadion ...........................................................................
-169
 St. Johanns-Parkweg / Schlachthof (Altes Areal) / Stadtgärtnerei (Altes Areal) / Elsässerstrasse / Rheinufer / Elsässerrheinweg / Mülhauserstrasse / St. Johanns-Ring .................
-114
 St. Johanns-Rheinweg / Johanniterbrücke / St. Johanns-Vorstadt / Rheinschanze ....................................................................
-65
 St. Johanns-Ring / St. Johanns-Parkweg / Schlachthof (Altes
 Areal) / Stadtgärtnerei (Altes Areal) / Elsässerstrasse /
 Rheinufer / Elsässerrheinweg / Mülhauserstrasse ....................
-114
 St. Johanns-Vorstadt / Rheinschanze / St. Johanns-Rheinweg /
-65
 Johanniterbrücke .........................................................................
 Stadion St. Jakob (Areal) / Birsstrasse / St. Jakobs-Strasse /
 Gellertstrasse ...............................................................................
-148
 Stadionstrasse / Gellertstrasse / Redingstrasse / Lehenmattstrasse ...........................................................................................
-73
-Stadtgärtnerei (Altes Areal) / Elsässerstrasse / Rheinufer /
-Elsässerrheinweg / Mülhauserstrasse / St. Johanns-Ring / St.
-Johanns-Parkweg / Schlachthof (Altes Areal) .........................
+
+132
+18
+57
+168
+49
+18
+68
+151
+194
+78
+33
+148
+119
+
+104
+197
+169
+169
+
 114
-Stadtrandentwicklung Am Walkeweg / Münchensteinerstrasse
-/ Walkeweg ................................................................................... 207.2
-Stadtrandentwicklung Nordwest / Burgfelderstrasse (östlich) ... 207.1
-Stadtgebiet .......................................................................................
-207
-Stadttheater Basel / Theaterstrasse ..............................................
-98a
-Stänzlergasse / Birsig-Parkplatz / Theaterstrasse ........................
-139
-Steinenbachgässlein / Steinenmühlesteg (östlich) / Kohlenberggasse ..............................................................................................
-84
-Steinenbachgässlein / Steinenvorstadt ..........................................
-47
+65
+
+114
+65
+148
+73
 
 XXXV
 
@@ -2455,14 +2463,31 @@ Basel
 
 Nr.
 
-Steinenmühlesteg (östlich) / Kohlenberggasse / Steinenbachgässlein .........................................................................................
+Stadtgärtnerei (Altes Areal) / Elsässerstrasse / Rheinufer /
+Elsässerrheinweg / Mülhauserstrasse / St. Johanns-Ring / St.
+Johanns-Parkweg / Schlachthof (Altes Areal) .........................
+114
+Stadtrandentwicklung Am Walkeweg / Münchensteinerstrasse
+/ Walkeweg ................................................................................... 207.2
+Stadtrandentwicklung Nordwest / Burgfelderstrasse (östlich) .. 207.1
+Stadtgebiet ......................................................................................
+207
+Stadttheater Basel / Theaterstrasse ..............................................
+98a
+Stänzlergasse / Birsig-Parkplatz / Theaterstrasse ........................
+139
+Steinenbachgässlein / Steinenmühlesteg (östlich) / Kohlenberggasse ..............................................................................................
 84
-Steinenring / Bundesplatz (Südseite) / Neubadstrasse / Bundesstrasse / Paulusgasse (Westseite) / Arnold Böcklin-Strasse ....
-118
+Steinenbachgässlein / Steinenvorstadt ..........................................
+47
+Steinenmühlesteg (östlich) / Kohlenberggasse / Steinenbach84
+gässlein .........................................................................................
+Steinenring / Bundesplatz (Südseite) / Neubadstrasse / Bundes118
+strasse / Paulusgasse (Westseite) / Arnold Böcklin-Strasse ....
 Steinentorberg / Nauenstrasse / Heumattstrasse / Gartenstrasse
 / Centralbahnstrasse / Bahnhof SBB (Areal) / Viaduktstrasse
-/ Innere Margarethenstrasse / Elisabethenanlage / Küchengasse / Binningerstrasse ..............................................................
-130
+/ Innere Margarethenstrasse / Elisabethenanlage / Küchen130
+gasse / Binningerstrasse ..............................................................
 Steinentorberg / Viaduktstrasse / Innere Margarethenstrasse /
 Markthalle (Areal) ......................................................................
 173
@@ -2472,10 +2497,10 @@ Steinentorstrasse / Wallstrasse / Bollwerk-Promenade ..............
 44
 Steinenvorstadt / Steinenbachgässlein ..........................................
 47
-Sternengasse / Aeschenvorstadt / Henric Petri-Strasse / Elisabethenstrasse ...............................................................................
-177
-Stückfärberei (Industrieareal) / Hochbergerstrasse / Badenstrasse / Neuhausstrasse .......................................................
-175
+Sternengasse / Aeschenvorstadt / Henric Petri-Strasse / Elisa177
+bethenstrasse ...............................................................................
+Stückfärberei (Industrieareal) / Hochbergerstrasse / Ba175
+denstrasse / Neuhausstrasse .......................................................
 Tellstrasse / Coop Schweiz (Areal) / Güterstrasse / Thiersteinerallee / Hochstrasse / Uhlandstrasse ......................................
 144
 Theaterstrasse / Stadttheater Basel ..............................................
@@ -2487,29 +2512,15 @@ Theodor Herzl-Strasse / Burgfelderstrasse / Waldighoferstrasse
 Theodor Herzl-Strasse / Michelbacherstrasse / Oltingerstrasse /
 Belforterstrasse (Siedlung) / Hegenheimerstrasse ................... 207.3
 Thiersteinerallee / Hochstrasse / Uhlandstrasse / Tellstrasse /
+144
 Coop Schweiz (Areal) / Güterstrasse .......................................
-144
-Uhlandstrasse / Tellstrasse / Coop Schweiz (Areal) / Güterstrasse / Thiersteinerallee / Hochstrasse ...................................
-144
+Uhlandstrasse / Tellstrasse / Coop Schweiz (Areal) / Güter144
+strasse / Thiersteinerallee / Hochstrasse ...................................
 Universitätsspital 10) / Petersgaben / Spitalstrasse / Schanzenstrasse / Hebelstrasse ............................................................
 107
 Untere Rebgasse / Rappoltshof / Claraplatz / Claragraben /
-26
 Klingentalstrasse .........................................................................
-Unterer Batterieweg (Areal Lerchenstrasse) / Lerchenstrasse .
-176
-Unterer Rheinweg / Kasernenareal / Kasernenstrasse / Klybeckstrasse / Klingentalgraben ..................................................
-125
-Viaduktstrasse / Centralbahnstrasse / Margarethenstrasse /
-SNCF Eilgut / Bahnhof SBB Masterplan, Konzept 86 ............
-128
-Viaduktstrasse / Innere Margarethenstrasse / Elisabethenanlage / Küchengasse / Binningerstrasse / Steinentorberg / Nauenstrasse / Heumattstrasse / Gartenstrasse / Centralbahnstrasse / Bahnhof SBB (Areal) ..........................................
-130
-Viaduktstrasse / Innere Margarethenstrasse / Markthalle
-173
-(Areal) / Steinentorberg .............................................................
-Voltastrasse / Bahnhof St. Johann ................................................
-165
+26
 10)
 
 Umbenennung «Kantonsspital» in «Universitätsspital» durch RRB vom 1. 6.
@@ -2525,22 +2536,36 @@ Basel
 
 Nr.
 
+Unterer Batterieweg (Areal Lerchenstrasse) / Lerchenstrasse .
+176
+Unterer Rheinweg / Kasernenareal / Kasernenstrasse / Kly125
+beckstrasse / Klingentalgraben ..................................................
+Viaduktstrasse / Centralbahnstrasse / Margarethenstrasse /
+128
+SNCF Eilgut / Bahnhof SBB Masterplan, Konzept 86 ............
+Viaduktstrasse / Innere Margarethenstrasse / Elisabethenanlage / Küchengasse / Binningerstrasse / Steinentorberg / Nauenstrasse / Heumattstrasse / Gartenstrasse / Central130
+bahnstrasse / Bahnhof SBB (Areal) ..........................................
+Viaduktstrasse / Innere Margarethenstrasse / Markthalle
+173
+(Areal) / Steinentorberg .............................................................
+Voltastrasse / Bahnhof St. Johann ................................................
+165
 Vorderer Jakobsberg ......................................................................
 202
 Waldighoferstrasse / Theodor Herzl-Strasse / Burgfelderstrasse
-140
 ........................................................................................................
+140
 Walkeweg / Stadtrandentwicklung Am Walkeweg / Münchensteinerstrasse ................................................................................ 207.2
 Wallstrasse / Bollwerk-Promenade / Steinentorstrasse ..............
 44
 Wanderstrasse / Rigistrasse / Gottfried Keller-Strasse / Im langen Loh (Siedlung) / Morgartenring .......................................... 207.4
 Warteck (ehemalige Brauerei) / Grenzacherstrasse / Burgweg /
-Alemannengasse / Fischerweg ...................................................
 142
+Alemannengasse / Fischerweg ...................................................
 Wasserstrasse / Elsässerstrasse / Mülhauserstrasse / Mülhauserweglein ..........................................................................................
 81
-Weidengasse / St. Alban-Tal / St. Alban-Rheinweg / Mühlegra49
-ben ................................................................................................
+Weidengasse / St. Alban-Tal / St. Alban-Rheinweg / Mühlegraben ................................................................................................
+49
 Weidengasse / St. Alban-Teich / Zürcherstrasse (Sägeberg) .....
 68
 Wettsteinallee / Hoffmann-La Roche (Areal) .............................
@@ -2550,8 +2575,8 @@ Wettsteinallee / Rheinfelderstrasse / Chrischonaweglein ...........
 Wettsteinallee / Rührbergerstrasse ...............................................
 150
 Wildensteinerstrasse / Baldeggerstrasse / Bechburgerstrasse
-185
 (Areal Wildensteinerstrasse) .....................................................
+185
 Wittlingerstrasse / Rankstrasse / Allmendstrasse / Bahndamm
 (DB) / Hirzbrunnenstrasse / Hersbergerweg / Zeglingerweg /
 Ormalingerstrasse / Hirzbrunnen-Promenade .........................
@@ -2561,18 +2586,16 @@ Wolfareal ......................................................................
 Zeglingerweg / Ormalingerstrasse / Hirzbrunnen-Promenade /
 Wittlingerstrasse / Rankstrasse / Allmendstrasse / Bahndamm (DB) / Hirzbrunnenstrasse / Hersbergerweg ................
 97a
-Zeughausstrasse / Areal City Gate / St. Jakobs-Strasse / Singer197
-strasse ...........................................................................................
+Zeughausstrasse / Areal City Gate / St. Jakobs-Strasse / Singerstrasse ...........................................................................................
+197
 Zürcherstrasse / Farnsburgerstrasse / St. Alban-Rheinweg /
 Nationalstrasse N2 (Breitebrücken) / Schwarzwaldbrücke /
 Breite-Zentrum (Areal) ..............................................................
 132
-Zürcherstrasse / Lehenmattstrasse / St. Alban-Teich / Sevo18
-gelstrasse / Hardstrasse / St. Alban-Ring / Gellert ...................
+Zürcherstrasse / Lehenmattstrasse / St. Alban-Teich / Sevogelstrasse / Hardstrasse / St. Alban-Ring / Gellert ...................
+18
 Zürcherstrasse (Sägeberg) / Weidengasse / St. Alban-Teich .....
 68
-Zwingerstrasse 25 ...........................................................................
-178
 
 XXXVII
 
@@ -2580,7 +2603,22 @@ XXXVII
 
 Hochbauten
 
+Basel
+
+Nr.
+
+Zwingerstrasse 25 ...........................................................................
+
+178
+
+XXXVIII
+
+Spezielle Bauvorschriften / Bebauungspläne: Alphabet. Reg. Bettingen 730.150
+
 Bettingen
+
+Nr.
+
 Baiergasse / Mennweg / Rainweg / Lenzenweg / Wyhlenweg /
 Fünfeichenweg / In der Leimgrube / Chrischonarain /
 Hauptstrasse / Talmattweg / Talweg / Bückenweg /
@@ -2609,16 +2647,12 @@ Hauptstrasse / Talmattweg / Talweg / Bückenweg ..................
 Habermarkweg / Im Wenkenberg / Brohegasse / Linsbergweg
 / Bündtenweg / Baiergasse / Mennweg / Rainweg / Lenzenweg / Wyhlenweg / Fünfeichenweg / In der Leimgrube /
 Chrischonarain / Hauptstrasse / Talmattweg / Talweg /
-Bückenweg / Girenhaldenweg / Im Speckler ...........................
+Bückenweg / Girenhaldenweg / Im Speckler ............................
 Hauptstrasse / Talmattstrasse / Talweg / Brückenweg / Girenhaldenweg / Im Speckler / Habermarkweg / Im Wenkenberg
 / Brohegasse / Linsbergweg / Bündtenweg / Baiergasse /
 Mennweg / Rainweg / Lenzenweg / Wyhlenweg / Fünfeichenweg / In der Leimgrube / Chrischonarain .........................
 Hohe Strasse / Chrischonarain ......................................................
 
-XXXVIII
-
-Nr.
-
 188
 
 188
@@ -2639,12 +2673,13 @@ Nr.
 188
 189
 
-Spezielle Bauvorschriften / Bebauungspläne: Alphabet. Reg. Bettingen 730.150
+XXXIX
+
+730.150
+
+Hochbauten
 
 Bettingen
-
-Nr.
-
 Im Speckler / Habermarkweg / Im Wenkenberg / Brohegasse /
 Linsbergweg / Bündtenweg / Baiergasse / Mennweg / Rainweg / Lenzenweg / Wyhlenweg / Fünfeichenweg / In der
 Leimgrube / Chrischonarain / Hauptstrasse / Talmattweg /
@@ -2665,7 +2700,7 @@ Linsbergweg / Bündtenweg / Baiergasse / Mennweg / Rainweg
 Mennweg / Rainweg / Lenzenweg / Wyhlenweg / Fünfeichenweg / In der Leimgrube / Chrischonarain / Hauptstrasse /
 Talmattweg / Talweg / Bückenweg / Girenhaldenweg / Im
 Speckler / Habermarkweg / Im Wenkenberg / Brohegasse /
-Linsbergweg / Bündtenweg / Baiergasse ...................................
+Linsbergweg / Bündtenweg / Baiergasse ..................................
 Rainweg / Lenzenweg / Wyhlenweg / Fünfeichenweg / In der
 Leimgrube / Chrischonarain / Hauptstrasse / Talmattweg /
 Talweg / Bückenweg / Girenhaldenweg / Im Speckler / Habermarkweg / Im Wenkenberg / Brohegasse / Linsbergweg /
@@ -2677,7 +2712,11 @@ Leimgrube / Chrischonarain / Hauptstrasse .............................
 Talweg / Bückenweg / Girenhaldenweg / Im Speckler / Habermarkweg / Im Wenkenberg / Brohegasse / Linsbergweg /
 Bündtenweg / Baiergasse / Mennweg / Rainweg / Lenzenweg
 / Wyhlenweg / Fünfeichenweg / In der Leimgrube /
-Chrischonarain / Hauptstrasse / Talmattweg ............................
+Chrischonarain / Hauptstrasse / Talmattweg ...........................
+
+XL
+
+Nr.
 
 188
 
@@ -2697,11 +2736,7 @@ Chrischonarain / Hauptstrasse / Talmattweg ............................
 
 188
 
-XXXIX
-
-730.150
-
-Hochbauten
+Spezielle Bauvorschriften / Bebauungspläne: Alphabet. Reg. Bettingen 730.150
 
 Bettingen
 
@@ -2711,9 +2746,11 @@ Wyhlenweg / Fünfeichenweg / In der Leimgrube / Chrischonarain / Hauptstrasse / 
 
 188
 
-XL
+XLI
 
-Spezielle Bauvorschriften / Bebauungspläne
+730.150
+
+Hochbauten
 
 Riehen
 Am Ausserberg / Lamperstalweg / Lärchenweg / Finsterbodenweg .........................................................................................
@@ -2727,26 +2764,27 @@ Auf dem Mühlestieg / Äusserer Hackberg / Mohrhaldenstrasse
 Wenkenhofstrasse / Sonneggstrasse / Hackbergstrasse /
 Dörnliweg / Rudolf Wackernagel-Strasse / Hellring / Rütiring / Höhenstrasse / Am Hang / Im Baumgarten / Waltersgrabenweg / Im finsteren Boden / Bettingertäli .................
 Auf dem Rücken / Leimgrubenweg / Chrischonaweg ................
-Auf der Bischoffhöhe (nördlich) ...................................................
+Auf der Bischoffhöhe (nördlich) ..................................................
 Auf der Bischoffhöhe / Hungerbachhalde / Hungerbachweg /
-Im Bischoff / Bischoffweg ...........................................................
+Im Bischoff / Bischoffweg ..........................................................
 Auf der Bischoffhöhe / Steingrubenweg ......................................
 Auf der Bischoffhöhe / Steingrubenweg / Lerchengsangweg /
 Hungerbachhalde ........................................................................
 Äussere Baselstrasse / Bäumlihofstrasse / In den Neumatten /
 Rauracherstrasse / Keltenweg / Im Hirshalm / Niederholzstrasse ...........................................................................................
-Äussere Baselstrasse / Bäumlihofstrasse / Kleinriehen-Promenade / Bäumlihofareal .................................................................
+Äussere Baselstrasse / Bäumlihofstrasse / Kleinriehen-Promenade / Bäumlihofareal ................................................................
 Äussere Baselstrasse / Bettingerstrasse / Burgstrasse / Rebenstrasse ...........................................................................................
 Äusserer Hackberg / Mohrhaldenstrasse / Wenkenhaldenweg /
 Schnitterweg / Sandreuterweg / Wenkenstrasse / Bettingerstrasse / Mühlestiegstrasse / Hirzenstrasse / Mühlestiegrain / Martinsrain / Unterm Schellenberg / Grenzacherweg /
 Untere Wenkenhofstrasse / Obere Wenkenhofstrasse /
 Sonneggstrasse / Hackbergstrasse / Dörnliweg / Rudolf
 Wackernagel-Strasse / Hellring / Rütiring / Höhenstrasse /
-Am Hang / Im Baumgarten / Waltersgrabenweg / Im finsteren Boden / Bettingertäli / Auf dem Mühlestieg ......................
+Am Hang / Im Baumgarten / Waltersgrabenweg / Im finsteren Boden / Bettingertäli / Auf dem Mühlestieg .....................
 Bannwegli / Bettingerstrasse / Haldenweg / Talmattstrasse /
 Habermarkweg ............................................................................
 
-730.150
+XLII
+
 Nr.
 76
 
@@ -2766,11 +2804,7 @@ Nr.
 117
 110
 
-XLI
-
-730.150
-
-Hochbauten
+Spezielle Bauvorschriften / Bebauungspläne
 
 Riehen
 Baselstrasse / Inzlingerstrasse / Im Singeisenhof / Gartengasse
@@ -2802,10 +2836,9 @@ Bosenhaldenweg / Steingrubenweg ..............................................
 Buchhalde / Gemeindegrenze Riehen-Bettingen / Bettingerstrasse: Nördliche Seite .........................................................
 Burgstrasse / Rebenstrasse / Äussere Baselstrasse / Bettingerstrasse ......................................................................................
 Chrischonaweg / Auf dem Rücken / Leimgrubenweg ................
-Chrischonaweg / Schlossgasse / Im Moos / Mooswegli / Moosweg / Rheintalweg / Dinkelbergstrasse / Mohrhaldenstrasse .
+Chrischonaweg / Schlossgasse / Im Moos / Mooswegli / Moosweg / Rheintalweg / Dinkelbergstrasse / Mohrhaldenstrasse ..
 
-XLII
-
+730.150
 Nr.
 158
 91
@@ -2829,7 +2862,11 @@ Nr.
 92
 86
 
-Spezielle Bauvorschriften / Bebauungspläne
+XLIII
+
+730.150
+
+Hochbauten
 
 Riehen
 Dinkelbergstrasse / Mohrhaldenstrasse / Chrischonaweg /
@@ -2843,7 +2880,7 @@ Eglingerweg / Lampiweg / Schlipfweg / Ritterweg / Nägeliweg /
 Heissensteinweg / Petrisweg / Im Schlipf / Weilstrasse ...........
 Finsterbodenweg / Am Ausserberg / Lamperstalweg / Lärchenweg ........................................................................................
 Friedhof am Hörnli: Vorplatz / Hörnli: Vorplatz beim Friedhof
-........................................................................................................
+.......................................................................................................
 Fuchsweg / Bosenhalde ..................................................................
 Gänshaldenweg / Schlossgasse ......................................................
 Gartengasse / Rössligasse / Baselstrasse / Inzlingerstrasse / Im
@@ -2861,7 +2898,8 @@ Unterm Schellenberg ............................................................
 Habermarkweg / Bannwegli / Bettingerstrasse / Haldenweg /
 Talmattstrasse ..............................................................................
 
-730.150
+XLIV
+
 Nr.
 
 86
@@ -2881,11 +2919,7 @@ Nr.
 117
 110
 
-XLIII
-
-730.150
-
-Hochbauten
+Spezielle Bauvorschriften / Bebauungspläne
 
 Riehen
 Hackbergstrasse / Dörnliweg / Rudolf Wackernagel-Strasse /
@@ -2903,7 +2937,7 @@ Hellring / Rütiring / Höhenstrasse / Am Hang / Im Baumgarten / Waltersgrabenwe
 Auf dem Mühlestieg / Äusserer Hackberg / Mohrhaldenstrasse / Wenkenhaldenweg / Schnitterweg / Sandreuterweg /
 Wenkenstrasse / Bettingerstrasse / Mühlestiegstrasse / Hirzenstrasse / Mühlestiegrain / Martinsrain / Unterm Schellenberg / Grenzacherweg / Untere Wenkenhofstrasse / Obere
 Wenkenhofstrasse / Sonneggstrasse / Hackbergstrasse /
-Dörnliweg / Rudolf Wackernagel-Strasse ................................
+Dörnliweg / Rudolf Wackernagel-Strasse .................................
 Hirzenstrasse / Mühlestiegrain / Martinsrain / Unterm Schellenberg / Grenzacherweg / Untere Wenkenhofstrasse /
 Obere Wenkenhofstrasse / Sonneggstrasse / Hackbergstrasse
 / Dörnliweg / Rudolf Wackernagel-Strasse / Hellring / Rütiring / Höhenstrasse / Am Hang / Im Baumgarten / Waltersgrabenweg / Im finsteren Boden / Bettingertäli / Auf
@@ -2914,12 +2948,11 @@ Bettingerstrasse / Mühlestiegstrasse / Hirzenstrasse / Mühlestiegrain / Martin
 Sonneggstrasse / Hackbergstrasse / Dörnliweg / Rudolf
 Wackernagel-Strasse / Hellring / Rütiring ................................
 Hörnli: Vorplatz beim Friedhof / Friedhof am Hörnli: Vorplatz
-.......................................................................................................
+........................................................................................................
 Hungerbachhalde / Auf der Bischoffhöhe / Steingrubenweg /
 Lerchengsangweg ........................................................................
 
-XLIV
-
+730.150
 Nr.
 
 117
@@ -2936,10 +2969,14 @@ Nr.
 7
 111
 
-Spezielle Bauvorschriften / Bebauungspläne
+XLV
+
+730.150
+
+Hochbauten
 
 Riehen
-Hungerbachhalde / Hungerbachweg / Im Bischoff / Bischoffweg / Auf der Bischoffhöhe ........................................................
+Hungerbachhalde / Hungerbachweg / Im Bischoff / Bischoffweg / Auf der Bischoffhöhe .......................................................
 Hungerbachweg / Im Bischoff / Bischoffweg / Auf der
 Bischoffhöhe / Hungerbachhalde / ...........................................
 Hupfer-Areal / Rüchligweg ...........................................................
@@ -2967,13 +3004,14 @@ Im Schlipf / Weilstrasse / Eglingerweg / Lampiweg / Schlipfweg
 / Ritterweg / Nägeliweg / Heissensteinweg / Petrisweg ...........
 Im Singeisenhof / Gartengasse / Rössligasse / Baselstrasse /
 Inzlingerstrasse ............................................................................
-Im Wenkenberg / Mohrhaldenstrasse ...........................................
+Im Wenkenberg / Mohrhaldenstrasse ..........................................
 In den Mühlematten / Mühlemattweg / Weilmattweg / Wiesendammpromenade / In den Weilmatten .....................................
-In den Neumatten / Rauracherstrasse / Keltenweg / Im Hirshalm / Niederholzstrasse / Äussere Baselstrasse / Bäumlihofstrasse ......................................................................................
+In den Neumatten / Rauracherstrasse / Keltenweg / Im Hirshalm / Niederholzstrasse / Äussere Baselstrasse / Bäumlihofstrasse .....................................................................................
 In den Weilmatten / In den Mühlematten / Mühlemattweg /
 Weilmattweg / Wiesendammpromenade ..................................
 
-730.150
+XLVI
+
 Nr.
 70
 70
@@ -2997,13 +3035,14 @@ Nr.
 28
 69
 
-XLV
-
 730.150
 
-Hochbauten
+Spezielle Bauvorschriften / Bebauungspläne
 
 Riehen
+
+Nr.
+
 In der Au (Grünzone) / Bäumligasse (östlich) / Inzlingerstrasse ......................................................................................
 Inzlingerstrasse / Im Singeisenhof / Gartengasse / Rössligasse /
 Baselstrasse ..................................................................................
@@ -3030,13 +3069,10 @@ Mohrhaldenstrasse / Wenkenhaldenweg / Schnitterweg /
 Sandreuterweg / Wenkenstrasse / Bettingerstrasse / Mühlestiegstrasse / Hirzenstrasse / Mühlestiegrain ............................
 Mohrhaldenstrasse / Chrischonaweg / Schlossgasse / Im Moos /
 Mooswegli / Moosweg / Rheintalweg / Dinkelbergstrasse ......
-Mohrhaldenstrasse / Im Wenkenberg ..........................................
+Mohrhaldenstrasse / Im Wenkenberg ...........................................
 Mohrhaldenstrasse / Sandreuterweg / Untere Weid / Obere
 Weid / Gehrhalde ........................................................................
 
-XLVI
-
-Nr.
 91
 158
 91
@@ -3061,14 +3097,13 @@ Nr.
 71
 152
 
+XLVII
+
 730.150
 
-Spezielle Bauvorschriften / Bebauungspläne
+Hochbauten
 
 Riehen
-
-Nr.
-
 Mohrhaldenstrasse / Wenkenhaldenweg / Schnitterweg /
 Sandreuterweg / Wenkenstrasse / Bettingerstrasse / Mühlestiegstrasse / Hirzenstrasse / Mühlestiegrain / Martinsrain /
 Unterm Schellenberg / Grenzacherweg / Untere Wenkenhofstrasse / Obere Wenkenhofstrasse / Sonneggstrasse /
@@ -3099,6 +3134,10 @@ Niederholz / S-Bahn-Haltestelle ................................................
 Obere Weid / Gehrhalde / Mohrhaldenstrasse / Sandreuterweg
 / Untere Weid ..............................................................................
 
+XLVIII
+
+Nr.
+
 117
 
 86
@@ -3116,11 +3155,7 @@ Obere Weid / Gehrhalde / Mohrhaldenstrasse / Sandreuterweg
 199
 152
 
-XLVII
-
-730.150
-
-Hochbauten
+Spezielle Bauvorschriften / Bebauungspläne
 
 Riehen
 Obere Wenkenhofstrasse / Sonneggstrasse / Hackbergstrasse /
@@ -3139,7 +3174,7 @@ Rheintalweg / Dinkelbergstrasse / Mohrhaldenstrasse / Chrischonaweg / Schlossgas
 Riehenring / Wiese / Erlenmatt (ehemaliges DB-Güterbahnhofareal) / Schwarzwaldallee / Erlenstrasse .............................
 Ritterweg / Nägeliweg / Heissensteinweg / Petrisweg / Im
 Schlipf / Weilstrasse / Eglingerweg / Lampiweg / Schlipfweg .
-Roggenstrasse / Morystrasse / Wasserstelzenweg / Vierjuchartenweg / Kornfeldstrasse / Tiefweg ...........................................
+Roggenstrasse / Morystrasse / Wasserstelzenweg / Vierjuchartenweg / Kornfeldstrasse / Tiefweg ............................................
 Römerfeldstrasse / Schäferstrasse / Kohlistieg / Bluttrainweg ...
 Rössligasse / Baselstrasse / Inzlingerstrasse / Im Singeisenhof /
 Gartengasse .................................................................................
@@ -3154,8 +3189,7 @@ Sonneggstrasse / Hackbergstrasse / Dörnliweg ........................
 Rudolf Wackernagel-Strasse: Nordwestliche Seite / Oberer
 Kreuzenweg / Hackbergstrasse ..................................................
 
-XLVIII
-
+730.150
 Nr.
 
 117
@@ -3179,7 +3213,11 @@ Nr.
 117
 59
 
-Spezielle Bauvorschriften / Bebauungspläne
+XLIX
+
+730.150
+
+Hochbauten
 
 Riehen
 Rütiring / Höhenstrasse / Am Hang / Im Baumgarten / Waltersgrabenweg / Im finsteren Boden / Bettingertäli / Auf
@@ -3209,7 +3247,8 @@ Am Hang / Im Baumgarten / Waltersgrabenweg / Im finsteren Boden / Bettingertäli
 Hackberg / Mohrhaldenstrasse / Wenkenhaldenweg ..............
 Schwarzwaldallee / Erlenstrasse / Riehenring / Wiese / Erlenmatt (ehemaliges DB-Güterbahnhofareal) ..............................
 
-730.150
+L
+
 Nr.
 
 117
@@ -3226,11 +3265,7 @@ Nr.
 117
 172
 
-XLIX
-
-730.150
-
-Hochbauten
+Spezielle Bauvorschriften / Bebauungspläne
 
 Riehen
 Sonneggstrasse / Hackbergstrasse / Dörnliweg / Rudolf Wackernagel-Strasse / Hellring / Rütiring / Höhenstrasse / Am
@@ -3262,8 +3297,7 @@ Wenkenstrasse / Bettingerstrasse / Mühlestiegstrasse / Hirzenstrasse / Mühlest
 Vierjuchartenweg / Kornfeldstrasse / Tiefweg / Roggenstrasse /
 Morystrasse / Wasserstelzenweg ................................................
 
-L
-
+730.150
 Nr.
 
 117
@@ -3279,18 +3313,22 @@ Nr.
 117
 127
 
-Spezielle Bauvorschriften / Bebauungspläne
+LI
+
+730.150
+
+Hochbauten
 
 Riehen
 Waltersgrabenweg / Im finsteren Boden / Bettingertäli / Auf
 dem Mühlestieg / Äusserer Hackberg / Mohrhaldenstrasse /
 Wenkenhaldenweg / Schnitterweg / Sandreuterweg / Wenkenstrasse / Bettingerstrasse / Mühlestiegstrasse / Hirzenstrasse / Mühlestiegrain / Martinsrain / Unterm Schellenberg / Grenzacherweg / Untere Wenkenhofstrasse / Obere
 Wenkenhofstrasse / Sonneggstrasse / Hackbergstrasse /
-Dörnliweg / Rudolf Wackernagel-Strasse / Hellring / Rütiring / Höhenstrasse / Am Hang / Im Baumgarten ....................
+Dörnliweg / Rudolf Wackernagel-Strasse / Hellring / Rütiring / Höhenstrasse / Am Hang / Im Baumgarten ...................
 Wasserstelzenweg / Vierjuchartenweg / Kornfeldstrasse /
 Tiefweg / Roggenstrasse / Morystrasse .....................................
 Weilmattweg / Wiesendammpromenade / In den Weilmatten /
-In den Mühlematten / Mühlemattweg .......................................
+In den Mühlematten / Mühlemattweg ......................................
 Weilstrasse / Eglingerweg / Lampiweg / Schlipfweg / Ritterweg
 / Nägeliweg / Heissensteinweg / Petrisweg / Im Schlipf ...........
 Wenkenhaldenweg / Schnitterweg / Sandreuterweg / Wenkenstrasse / Bettingerstrasse / Mühlestiegstrasse / Hirzenstrasse / Mühlestiegrain / Martinsrain / Unterm Schellenberg / Grenzacherweg / Untere Wenkenhofstrasse / Obere
@@ -3302,7 +3340,7 @@ Wenkenstrasse / Bettingerstrasse / Mühlestiegstrasse / Hirzenstrasse / Mühlest
 Wenkenhofstrasse / Sonneggstrasse / Hackbergstrasse /
 Dörnliweg / Rudolf Wackernagel-Strasse / Hellring / Rütiring / Höhenstrasse / Am Hang / Im Baumgarten / Waltersgrabenweg / Im finsteren Boden / Bettingertäli / Auf
 dem Mühlestieg / Äusserer Hackberg / Mohrhaldenstrasse /
-Wenkenhaldenweg / Schnitterweg / Sandreuterweg ................
+Wenkenhaldenweg / Schnitterweg / Sandreuterweg ...............
 Wenkenstrasse / Sandreuterweg / Gehrhalde / Zur Hoffnung
 (Areal) ..........................................................................................
 Wiese / Erlenmatt (ehemaliges DB-Güterbahnhofareal) /
@@ -3312,7 +3350,8 @@ Wiesentalbahn / Landesgrenze BRD / Lörracherstrasse ............
 Zur Hoffnung (Areal) / Wenkenstrasse / Sandreuterweg /
 Gehrhalde ....................................................................................
 
-730.150
+LII
+
 Nr.
 
 117
@@ -3329,8 +3368,6 @@ Nr.
 69
 32
 153
-
-LI
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -6069,7 +6106,6 @@ GRB vom 10. Juni 1971
 Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates, beschliesst:
 1.
 1
-
 Der Überbauungsplan Nr. 9650 des Amtes für Kantons- und Stadtplanung vom 11. November 1970 wird, gestützt auf § 8 des Hochbautengesetzes, als verbindlich erklärt mit der Massgabe, dass die im
 Überbauungsplan festgelegte südliche Gebäudebegrenzungslinie für
 die bleibenden Bauteile einzuhalten ist; soweit Bauteile darüber hinausragen, haben sie lediglich provisorischen Charakter und sind nötigenfalls bei Baubeginn der Südtangente zu entfernen.
@@ -6461,14 +6497,14 @@ Dieser Beschluss ist zu publizieren; er tritt sofort in Wirksamkeit.
 
 Spezielle Bauvorschriften / Bebauungspläne
 
-119
+119 1)
 Basel
 Aeschengraben / St. Jakobs-Strasse / Nauenstrasse / Gartenstrasse /
 Parkweg
 GRB vom 22. Dezember 1977
 Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission und gestützt auf §§ 1, 2 und 7 des Strassengesetzes vom 14.
-Januar 1937 1), auf §§ 5 und 8 des Hochbautengesetzes vom 11. Mai
-1939 2) und § 6 des Allmendgesetzes vom 24. März 1927 3), beschliesst:
+Januar 1937 2), auf §§ 5 und 8 des Hochbautengesetzes vom 11. Mai
+1939 3) und § 6 des Allmendgesetzes vom 24. März 1927 4), beschliesst:
 1.
 2.
 Der Regierungsrat wird ermächtigt, im Gebiet Aeschengraben, St.
@@ -6481,13 +6517,17 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
 1)
 
+Der Bebauungsplan Nr. 119 wurde für das Areal Aeschengraben durch
+Ziff. II, 2.4. lit. m des GRB Nr. 210 vom 19. 3. 2014 aufgehoben.
+2)
 Dieses G ist aufgehoben. Massgebend ist jetzt das Bau- und Planungsgesetz
 vom 17. 11. 1999 (SG 730.100).
-Dieses G ist aufgehoben. Massgeben ist jetzt das Bau- und Planungsgesetz
-vom 17. 11. 1999 (SG 730.100).
 3)
-SG 724.100.
-2)
+Dieses G ist aufgehoben. Massgebend ist jetzt das Bau- und Planungsgesetz
+vom 17. 11. 1999 (SG 730.100).
+4)
+Dieses G ist aufgehoben. Massgebend ist jetzt das Gesetz über die Nutzung
+des öffentlichen Raumes (NöRG) vom 16. 10. 2013 (SG 724.100).
 
 87
 
@@ -6959,7 +6999,8 @@ Auf der mit B bezeichneten Fläche ist nur eine durchgehende Randbebauung längs
 Die Bruttogeschossfläche einer zonengemässen Randbebauung darf nicht überschritten werden.
 
 SG 730.100.
-SG 724.100.
+Dieses G ist aufgehoben. Massgebend ist jetzt das Gesetz über die Nutzung
+des öffentlichen Raumes (NöRG) vom 16. 10. 2013 (SG 724.100).
 
 102
 
@@ -10193,7 +10234,7 @@ sind nicht gestattet.
 
 1)
 
-SG 730.100
+SG 730.100.
 
 191
 
@@ -10592,9 +10633,11 @@ Die Baubereiche A und C werden für die Anlieferung
 unterirdisch miteinander verbunden.
 
 1
+
 2
 
-SG 724.100.
+Dieses G ist aufgehoben. Massgebend ist jetzt das Gesetz über die Nutzung
+des öffentlichen Raumes (NöRG) vom 16. 10. 2013 (SG 724.100).
 SG 730.100.
 
 202
@@ -11842,8 +11885,8 @@ a)
 
 b)
 
-Technische, witterungsgeschützte Aufbauten über dem
-obersten Vollgeschoss werden vollumfänglich an die zulässige oberirdische Bruttogeschossfläche angerechnet.
+Technische, witterungsgeschützte Aufbauten über dem obersten Vollgeschoss werden vollumfänglich an die zulässige
+oberirdische Bruttogeschossfläche angerechnet.
 Als massgebendes Terrain gilt der Niveaupunkt 257,86 m
 ü.M.
 
@@ -12148,10 +12191,10 @@ a)
 In den Baufeldern A, B, C und D dürfen Gebäude in
 Abweichung von der zulässigen Geschosszahl innerhalb der
 folgenden maximal zulässigen Gebäudehöhen und Bruttogeschossflächen (BGF) erstellt werden:
-Baufeld A: Gebäudehöhe: 33m (307,5mü.M.) BGF: 9'500 m2
-Baufeld B: Gebäudehöhe: 40m (314,5mü.M.) BGF: 11'500 m2
-Baufeld C: Gebäudehöhe: 25 m (299,5 m ü. M.) BGF:
-9'000 m2
+Baufeld A: Gebäudehöhe: 33m (307,5 mü.M.) BGF: 9'500 m2
+Baufeld B: Gebäudehöhe: 40m (314,5 mü.M.) BGF:
+11'500 m2
+
 1)
 2)
 
@@ -12181,7 +12224,9 @@ i)
 
 Hochbauten
 
-Baufeld D: Gebäudehöhe: 35m (309,5mü.M.) BGF:
+Baufeld C: Gebäudehöhe: 25 m (299,5 m ü. M.) BGF:
+9'000 m2
+Baufeld D: Gebäudehöhe: 35m (309,5 mü.M.) BGF:
 12'000 m2
 Gesamtareal: BGF: 42'000 m2
 2
@@ -12283,19 +12328,16 @@ b)
 2)
 
 Innerhalb der Baufelder A bis D dürfen maximal 14'300 m2
-Bruttogeschossflächen
-errichtet
-werden.
-Als
-Aussengeschossflächen (Balkone, Loggien o.ä.) sind zusätzlich mindestens 20% dieser Bruttogeschossfläche je Baufeld
-vorzusehen, wobei nur die Hälfte dieser Aussengeschossflächen an die Bruttogeschossfläche angerechnet wird, soweit
-sie grösser als 10% dieser Bruttogeschossfläche ist.
+Bruttogeschossflächen errichtet werden. Als Aussengeschossflächen (Balkone, Loggien o.ä.) sind zusätzlich mindestens 20% dieser Bruttogeschossfläche je Baufeld vorzusehen,
+wobei nur die Hälfte dieser Aussengeschossflächen an die
+Bruttogeschossfläche angerechnet wird, soweit sie grösser als
+10% dieser Bruttogeschossfläche ist.
 Über alle Baufelder ist ein Wohnanteil von mindestens 94%
 einzuhalten. Flächen für Gewerbe, Dienstleistung oder kulturelle Nutzung sind nur im Erdgeschoss der Baufelder A, B
 und D zulässig. Mindestens 2% sind für quartierdienliche
 Nutzungen vorzusehen.
 
-SG 730.100
+SG 730.100.
 Dieses
 Gesetz
 ist
@@ -13113,12 +13155,13 @@ zugestimmt.
 13. Januar 2013) bezeichneten Perimeter mit den erforderlichen
 Baurechten zu belasten.
 
-1
-
-) SG 724.100.
-SG 730.100.
+1)
 
 2)
+
+Dieses G ist aufgehoben. Massgebend ist jetzt das Gesetz über die Nutzung
+des öffentlichen Raumes (NöRG) vom 16. 10. 2013 (SG 724.100).
+SG 730.100.
 
 264
 
@@ -13166,34 +13209,24 @@ I.
 
 Zonenänderung
 
-Der Zonenänderungsplan Nr. 13'618 des Planungsamts vom 8.
-November 2011 (in der Fassung vom 27. März 2012) wird verbindlich
+Der Zonenänderungsplan Nr. 13'618 des Planungsamts vom 8. November 2011 (in der Fassung vom 27. März 2012) wird verbindlich
 erklärt.
 II. Bebauungsplan
-1. Der Bebauungsplan Nr. 13'616 des Planungsamts vom 8.
-November 2011 (in der Fassung vom 27. März 2012) wird
-verbindlich erklärt.
+1. Der Bebauungsplan Nr. 13'616 des Planungsamts vom 8. November 2011 (in der Fassung vom 27. März 2012) wird verbindlich erklärt.
 2. Zum Bebauungsplan werden folgende Vorschriften erlassen:
-2.1 Im Baubereich A darf ein Gebäude mit maximal 29
-Vollgeschossen und einer maximalen Höhe von 96,00 m (inkl.
-sämtlicher Dachaufbauten) erstellt werden. Von den maximal
-zulässigen 25'000 m2 Bruttogeschossfläche (BGF) für
-Dienstleistungs- und Wohnnutzungen sind mindestens 65% für
-Wohnen vorzusehen. Das Erdgeschoss sowie das oberste
-Vollgeschoss sind weitgehend für Publikumsnutzungen zu
-verwenden.
-2.2 Im Baubereich B darf ein Gebäude mit fünf bzw. sechs
-Vollgeschossen (ohne Attikageschoss) und einer maximalen
-Höhe von 20,50 m erstellt werden. Von der maximal zulässigen
-4'600 m2 Bruttogeschossfläche (BGF) für Dienstleistungs- und
-Wohnnutzungen sind mindestens 30% für Wohnen vorzusehen.
-Das Erdgeschoss (entlang Riehenring) ist weitgehend für
-Publikumsnutzungen zu verwenden.
+2.1 Im Baubereich A darf ein Gebäude mit maximal 29 Vollgeschossen und einer maximalen Höhe von 96,00 m (inkl. sämtlicher
+Dachaufbauten) erstellt werden. Von den maximal zulässigen
+25'000 m2 Bruttogeschossfläche (BGF) für Dienstleistungs- und
+Wohnnutzungen sind mindestens 65% für Wohnen vorzusehen.
+Das Erdgeschoss sowie das oberste Vollgeschoss sind weitgehend für Publikumsnutzungen zu verwenden.
+2.2 Im Baubereich B darf ein Gebäude mit fünf bzw. sechs Vollgeschossen (ohne Attikageschoss) und einer maximalen Höhe von
+20,50 m erstellt werden. Von der maximal zulässigen 4'600 m2
+Bruttogeschossfläche (BGF) für Dienstleistungs- und Wohnnutzungen sind mindestens 30% für Wohnen vorzusehen. Das Erdgeschoss (entlang Riehenring) ist weitgehend für Publikumsnutzungen zu verwenden.
 2.3 Im Baubereich C dürfen keine oberirdischen Gebäude erstellt
 werden und er ist zu begrünen. Namentlich zugelassen sind die
-Erschliessung, die Überdeckung der Zufahrtsrampe zur
-bestehenden Autoeinstellhalle, gedeckte Veloabstellplätze sowie
+Erschliessung, die Überdeckung der Zufahrtsrampe zur bestehenden Autoeinstellhalle, gedeckte Veloabstellplätze sowie
 technisch notwendige Anlagen.
+
 1)
 
 SG 730.100.
@@ -13209,9 +13242,7 @@ und dem Baufeld A ist ein minimaler Gebäudeabstand von 3,0 m
 einzuhalten.
 2.5 Die Versorgung und die Entsorgung für die Dienstleistungs- und
 Wohnnutzungen erfolgen weitgehend über die Drahtzugstrasse.
-3. Das zuständige Departement kann Abweichungen vom
-Bebauungsplan zulassen, sofern die Gesamtkonzeption nicht
-beeinträchtigt wird.
+3. Das zuständige Departement kann Abweichungen vom Bebauungsplan zulassen, sofern die Gesamtkonzeption nicht beeinträchtigt wird.
 III. Publikation
 Dieser Beschluss ist mit Rechtsmittelbelehrung zu publizieren; er
 unterliegt dem Referendum und wird nach Eintritt der Rechtskraft
@@ -13382,17 +13413,16 @@ Siehe Nr. 207.2
 IV.
 V.
 VI.
-VII. Bebauungsplan Siedlung Belforterstrasse (Gebiet Hegenheimerstrasse, Theodor Herzl-Strasse, Michelbacherstrasse,
-Oltingerstrasse)
+VII. Bebauungsplan Siedlung Belforterstrasse (Gebiet Hegenheimerstrasse, Theodor Herzl-Strasse, Michelbacherstrasse, Oltingerstrasse)
 Siehe Nr. 207.3
 
 1)
 2)
 3)
 
-730.100.
-789.100.
-780.100.
+SG 730.100.
+SG 789.100.
+SG 780.100.
 
 271
 
@@ -13473,9 +13503,9 @@ Für die Bebauung ist eine gute Gesamtwirkung zum öffentlichen Strassenraum und
 der Geländeböschung in Verbindung mit einer angemessenen Berücksichtigung der Lärmschutzanforderungen nachzuweisen. Der Nachweis ist in einem durch das zuständige
 Departement zu bestimmenden Verfahren zu erbringen.
 
-730.100.
-789.100.
-780.100.
+SG 730.100.
+SG 789.100.
+SG 780.100.
 
 273
 
@@ -13522,9 +13552,9 @@ Parkierung: Konzeptionell ist der hohen Erschliessungsgüte durch den öffentlic
 2)
 3)
 
-730.100.
-789.100.
-780.100.
+SG 730.100.
+SG 789.100.
+SG 780.100.
 
 274
 
@@ -13636,9 +13666,9 @@ oder wenn sie zur Gewährleistung eines zeitgemässen Wohnstandards oder zur Ein
 2)
 3)
 
-730.100.
-789.100.
-780.100.
+SG 730.100.
+SG 789.100.
+SG 780.100.
 
 277
 
@@ -13700,9 +13730,9 @@ Festsetzungen beschliessen. Diese müssen folgende Randbedingungen erfüllen:
 2)
 3)
 
-730.100.
-789.100.
-780.100.
+SG 730.100.
+SG 789.100.
+SG 780.100.
 
 279
 
@@ -13758,9 +13788,9 @@ Bauten und Anlagen zulässig.
 2)
 3)
 
-730.100.
-789.100.
-780.100.
+SG 730.100.
+SG 789.100.
+SG 780.100.
 
 281
 
@@ -13810,9 +13840,9 @@ b) Der Teilbereich B ist mindestens zur Hälfte der Fläche naturnah auszugestal
 2)
 3)
 
-730.100.
-789.100.
-780.100.
+SG 730.100.
+SG 789.100.
+SG 780.100.
 
 282
 
@@ -13874,9 +13904,9 @@ der Sportnutzung in Zusammenhang stehen.
 2)
 3)
 
-730.100.
-789.100.
-780.100.
+SG 730.100.
+SG 789.100.
+SG 780.100.
 
 284
 
@@ -13884,4 +13914,106 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
+210
+Basel
+Aeschengraben (Areal) / Nauenstrasse / Parkweg
+GRB vom 19. März 2014
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf §§ 101 und
+105 des Bau- und Planungsgesetzes vom 17. November 1999 1) sowie
+auf § 11 des Umweltschutzgesetzes Basel-Stadt vom 13. März 1991 2)
+sowie nach Einsichtnahme in den Ratschlag des Regierungsrats Nr.
+13.1290.01 vom 27. August 2013 sowie in den Bericht der Bau- und
+Planungskommission Nr. 13.1290.02 vom 18. Februar 2014, beschliesst:
+I.
+
+Zonenänderung
+
+Der Zonenänderungsplan Nr. 13'704 des Planungsamtes vom 14.
+Dezember 2012 wird verbindlich erklärt.
+II. Festsetzung eines Bebauungsplans
+1. Der Bebauungsplan Nr. 13'702 des Planungsamtes vom 14. Dezember 2012 wird verbindlich erklärt.
+2. Zum Bebauungsplan werden folgende Vorschriften erlassen:
+2.1. Baubereiche A & B
+a. Im Baubereich A ist ein Gebäude mit einer maximalen Wandhöhe von 87 m (363 m ü. M.) 24 Geschossen und einer maximalen BGF von 24'600 m2 zulässig. Zur architektonischen und funktionalen Auszeichnung des obersten Geschosses ist unter der
+Voraussetzung einer besonders hochwertigen Gestaltung ein
+Spielraum in der Höhe von zusätzlichen 2 m zulässig. Technische
+Anlagen sind innerhalb der zulässigen Wandhöhe anzuordnen.
+b. Im Baubereich B ist gestützt auf das Resultat eines Varianzverfahrens ein Gebäude mit einer maximalen Wandhöhe von 34
+m (311 m ü. M.) 8 Geschossen und einer maximalen BGF von
+12'100 m2 zulässig. Technische Anlagen sind innerhalb der zulässigen Wandhöhe anzuordnen.
+c. Die Fassaden in den Baufeldern A und B müssen durch die an
+den Pflichtbaulinien stehenden Teile der Gebäudewände dominiert werden. Gegen die Pflichtbaulinien dürfen die Erdgeschosse zurückversetzt ausgebildet werden.
+
+1)
+2)
+
+SG 730.100.
+SG 780.100.
+
 285
+
+730.150
+
+Hochbauten
+
+d. Im Baubereich A darf das Gebäude die Pflichtbaulinie entlang
+des Aeschengrabens bis zu einer Höhe von 21 m um maximal 5
+m überschreiten. Das Erdgeschoss darf die Pflichtbaulinie nicht
+überschreiten. Der Inanspruchnahme von Allmend für diese
+Auskragung wird zugestimmt. Der Regierungsrat wird ermächtigt, die zur Erstellung dieser Auskragung notwendige Fläche mit
+den entsprechenden Baurechten zu belasten.
+e. Unmittelbar nach der Fertigstellung und Freigabe des Gebäudes
+im Baufeld A ist mit dem Rückbau der oberirdischen Gebäudeteile im Bereich der Fläche F zu beginnen und der öffentliche
+Platz gemäss lit. g dieser Vorschriften zu realisieren. Danach ist
+mit dem Rückbau der oberirdischen Gebäudeteile im Bereich
+des Baufelds B zu beginnen und das Gebäude gemäss lit. b dieser
+Vorschriften zu realisieren. Ab dem Zeitpunkt der Freigabe des
+Gebäudes im Baufeld A wird der Bestandesschutz für die hier
+beschriebenen abzubrechenden Gebäudeteile im Bereich der
+Fläche F und Baufeld B aufgehoben.
+2.2. Bereich C
+f. Im Baufeld C ist gestützt auf das Resultat eines Varianzverfahrens ein Gebäude mit einer maximalen Höhe von 42 m (318 m ü.
+M.) 10 Geschossen und einer maximalen BGF von 13'200 m2 zulässig. Technische Anlagen sind innerhalb der zulässigen Wandhöhe anzuordnen. Eine von diesen Vorschriften bezüglich Baufeld, Gebäudehöhe, Geschosszahl abweichende Bebauung ist in
+einem Bebauungsplan 2. Stufe durch den Regierungsrat zu beschliessen.
+2.3. Fläche F
+g. Die Fläche F ist gestützt auf das Resultat eines Varianzverfahrens als öffentlicher Platz zu gestalten. Oberirdisch dürfen nur
+der Erschliessung und der Ausstattung des Platzes dienende
+Bauten und Anlagen erstellt werden. Die öffentliche Zugänglichkeit ist mit einer entsprechenden Dienstbarkeit im Grundbuch sicherzustellen. Die Dienstbarkeit darf ohne Zustimmung
+der zuständigen Bewilligungsbehörde weder geändert noch aufgehoben werden. Dies ist im Grundbuch anzumerken.
+2.4. Allgemeines
+h. Zulässige Nutzungen sind Dienstleistung, Wohnen (Hotel) und
+Gastronomie. Verkaufsnutzungen sind zulässig, sofern sie untergeordnet sind. Das Gebäude im Baufeld A muss einen minimalen Anteil Wohnen (inkl. Hotel) von 50% aufweisen.
+i. Dachgeschosse sind ausgeschlossen.
+j. Innerhalb des Planungsperimeters müssen Gebäude zueinander
+keinen Lichteinfallswinkel aber einen minimalen Abstand von 6
+m einhalten. Gegen Gebäude ausserhalb des Planungsperimeters
+ist ein Lichteinfallswinkel von 60° einzuhalten. Das Gebäude im
+Baufeld A muss gegen die Liegenschaft Aeschengraben 21 keinen Lichteinfallswinkel einhalten.
+k. Die Erschliessung der unterirdischen Autoeinstellhalle darf nur
+über den im Plan dargestellten Punkt erfolgen. Alle Parkplätze
+sind unterirdisch anzuordnen.
+286
+
+Spezielle Bauvorschriften / Bebauungspläne
+
+730.150
+
+l.
+
+In dem im Plan dargestellten Bereich sind unterirdische Verbindungen zur Erschliessung der Autoeinstellhalle auf dem Nachbargrundstück zulässig. Der Inanspruchnahme von Allmend für
+diese Verbindung wird zugestimmt. Der Regierungsrat wird ermächtigt, die zur Erstellung dieser Verbindungen notwendige
+Fläche mit den entsprechenden Baurechten zu belasten.
+m. Die vom Grossen Rat am 22. Dezember 1977 erlassenen speziellen Bauvorschriften Nr. 119 werden für den Geltungsbereich des
+vorliegenden Bebauungsplans aufgehoben.
+3. Das zuständige Departement kann Abweichungen vom Bebauungsplan zulassen, sofern dadurch die Gesamtkonzeption nicht
+beeinträchtigt wird.
+III.
+IV. Publikation
+Dieser Beschluss ist zu publizieren. Er unterliegt dem Referendum
+und wird nach Eintritt der Rechtskraft wirksam. 3)
+
+3
+
+Wirksam seit 4. 5. 2014.
+
+287
