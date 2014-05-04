@@ -4,8 +4,8 @@ sr: "0.632.209"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/97"
 title: "Übereinkommen vom 30. November 1999 zur Errichtung des Beratungszentrums für WTO-Recht (mit Anhängen)"
 lang: "de"
-version: "2011-04-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/97/20110418/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-97-20110418-de-pdf-a.pdf"
+version: "2014-05-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/97/20140505/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-97-20140505-de-pdf-a.pdf"
 format: "pdf"
 ---
 

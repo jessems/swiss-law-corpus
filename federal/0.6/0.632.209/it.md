@@ -4,8 +4,8 @@ sr: "0.632.209"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/97"
 title: "Accordo del 30 novembre 1999 che istituisce il Centro di consulenza giuridica sulla legislazione dell'OMC (con all.)"
 lang: "it"
-version: "2011-04-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/97/20110418/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-97-20110418-it-pdf-a.pdf"
+version: "2014-05-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/97/20140505/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-97-20140505-it-pdf-a.pdf"
 format: "pdf"
 ---
 
