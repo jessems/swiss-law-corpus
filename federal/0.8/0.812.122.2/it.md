@@ -4,8 +4,8 @@ sr: "0.812.122.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/95"
 title: "Convenzione internazionale del 19 ottobre 2005 contro il doping nello sport (con allegato e appendici)"
 lang: "it"
-version: "2013-08-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20130828/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-95-20130828-it-pdf-a.pdf"
+version: "2014-05-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20140505/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-95-20140505-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 13 giugno 20082
 Ratificata dalla Svizzera con strumenti depositati il 23 ottobre 2008
 Entrata in vigore per la Svizzera il 1° dicembre 2008
 
-(Stato 28 agosto 2013)
+(Stato 5 maggio 2014)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’Educazione,
 la Scienza e la Cultura (qui di seguito denominata «UNESCO»), riunita a Parigi dal
@@ -800,14 +800,6 @@ Riserve
 
 Non sono ammesse riserve incompatibili con l’oggetto e lo scopo della presente
 Convenzione.
-Allegato I
-
-Elenco dei divieti – Standard internazionale
-
-Allegato II
-
-Standard per l’autorizzazione d’uso a fini terapeutici
-
 (Seguono le firme)
 
 17
@@ -816,796 +808,40 @@ Standard per l’autorizzazione d’uso a fini terapeutici
 
 Sostanze terapeutiche. Materiale medico e di laboratorio
 
-Allegato I
+Allegato I5
 
 Codice mondiale antidoping
-Elenco dei divieti 2007
-Standard internazionale
-Il testo ufficiale dell’Elenco dei divieti è aggiornato dall’Agenzia mondiale antidoping (AMA) ed è pubblicato in inglese e francese. In caso di divergenza tra le due
-versioni, la versione inglese prevale.
-Il presente elenco entra in vigore il 1° gennaio 2007.
-L’uso di qualsiasi farmaco dovrebbe essere limitato alle indicazioni mediche.
-
-Sostanze e metodi sempre vietati (in e fuori competizione)
-Agenti vietati
-S1. Agenti anabolizzanti
-Gli agenti anabolizzanti sono vietati.
-1. Steroidi anabolizzanti androgeni (SAA)
-(a) Gli SAA esogeni5 includono:
-1-androstenediolo (5α-androst-1-ene3β,17β-diolo)
-1-androstendione (5α-androsten-1-ene3,17-dione)
-bolandiolo (19-norandrostenediolo)
-
-clostebol
-
-danazolo (17α-etinil-17β-idrossiandrost4-eno[2,3-d]isossazolo);
-deidroclorometil-testosterone (4-cloro17β-idrossi-17α-metilandrosta-1,4-dien-3one)
-bolasterone
-desossimetiltestosterone (17α-metil-5αandrost-2-ene-17β-olo)
-boldenone
-drostanolone
-boldione (androsta-1,4-diene-3, 17dione) etilestrenolo (19-nor-17α-pregn-4-ene-17olo)
-calusterone
-fluossimesterone
-formebolone
-nandrolone
 
 5
 
 18
 
-Ai fini del presente documento: è considerata «esogena» una sostanza che non può essere
-prodotta naturalmente dall’organismo umano.
-
-0.812.122.2
+La versione attuale dell’Elenco dei divieti del Codice mondiale antidoping può, in vigore
+dal 1° gen. 2014, essere consultata gratuitamente, in francese e in tedesco, sul sito
+dell’Antidoping svizzero, autorità competente per le misure antidoping conformemente
+all’art. 19 della L del 17 giu. 2011 (RS 415.0) sulla promozione dello sport, all’indirizzo
+www.antidoping.ch (vedi RU 2014 1199).
 
 Doping nello sport. Conv. internazionale
 
-furazabolo (17β-idrossi-17α-metil-5αandrostan[2,3-c]-furazan)
-gestrinone
-4-idrossitestosterone (4,17βdiidrossiandrost-4-ene3-one)
-mestanolone
-mesterolone
-metenolone
-metandienone (17β-idrossi-17αmetilandrosta-1,4-diene-3-one)
-metandriolo
-metasterone (2α,17α-dimetil-5αandrostan-3-one-17β-olo)
-metildienolone (17β-idrossi-17αmetilestra-4,9-diene-3-one)
-metil-1-testosterone (17β idrossi-17αmetil-5α-androst-1-ene-3-one)
-metilnortestosterone (17β-idrossi-17αmetilestr-4-ene-3-one)
-metiltrienolone (17β-idrossi-17αmetilestra-4,9,11-triene-3-one)
-metiltestosterone
-mibolerone
+0.812.122.2
+Allegato II6
 
-19-norandrostenedione (estr-4-ene-3,17dione)
-norboletone
-norclostebolo
-noretandrolone
-ossabolone
-ossandrolone
-ossimesterone
-ossimetolone
-prostanozol ([3,2-c]pirazolo-5αetioallocolano-17β-tetraidropiranolo)
-quinbolone
-stanozololo
-stenbolone
-1-testosterone (17β-idrossi-5α-androst-1ene-3-one)
-tetraidrogestrinone (18α-homo-pregna4,9,11-triene-17β-olo-3-one)
-trenbolone
+Standard dell’autorizzazione d’uso a fini terapeutici
 
-e altre sostanze con una struttura chimica simile o simile(i) effetto(i) biologico(i).
-(b) SAA endogeni6:
-androstenediolo (androst-5ene-3β,17β-diolo)
-androstenedione (androst-4ene-3,17-dione)
-
-diidrotestosterone (17β-idrossi- testosterone
-5α-androstan-3-one)
-prasterone (deidroepiandrosterone, DHEA)
-
-e i seguenti metaboliti o isomeri:
-5α-androstan-3α,17α-diolo
-5α-androstan-3α,17β-diolo
-5α-androstan-3β,17α-diolo
-5α-androstan-3β,17β-diolo
-androst-4-ene-3α,17α-diolo
 6
 
-androst-5-ene-3β,17α-diolo
-4-androstenediolo (androst-4-ene-3β,17βdiolo)
-5-androstenedione (androst-5-ene-3,17dione)
-epi-diidrotestosterone
-3α-idrossi-5α-androstan-17-one
-
-Ai fini del presente documento: è considerata «endogena» una sostanza che può essere
-prodotta naturalmente dall’organismo umano.
+La versione dell’all., in vigore dal 1° gen. 2011, non è pubblicata nella RU. La nuova
+versione che entrerà in vigore il 1° gen. 2015 sarà invece pubblicata nella RU
+(RU 2014 1999).
 
 19
 
 0.812.122.2
 
-androst-4-ene-3α,17β-diolo
-androst-4-ene-3β,17α-diolo
-androst-5-ene-3α,17α-diolo
-androst-5-ene-3α,17β-diolo
-
 Sostanze terapeutiche. Materiale medico e di laboratorio
 
-3β-idrossi-5α-androstan-17-one
-19-norandrosterone
-19-noretiocolanolone.
-
-Se uno steroide androgeno anabolizzante può essere prodotto in modo endogeno, si
-considera che un campione contiene tale sostanza vietata se la concentrazione di tale
-sostanza o dei suoi metaboliti o marcatori diagnostici e/o ogni altro rapporto pertinente rilevato nel campione dello sportivo si scosta dai valori normalmente riscontrati nell’uomo in misura tale da rendere improbabile una normale produzione endogena. In tali casi, non si considera che un campione contiene una sostanza vietata se
-lo sportivo prova che la concentrazione della sostanza vietata o dei suoi metaboliti o
-marcatori diagnostici e/o di ogni altro rapporto pertinente rilevato nel campione
-dello sportivo può essere attribuito a una condizione fisiologica o patologica.
-In ogni caso, e per qualsiasi concentrazione, si considera che il campione contiene
-una sostanza vietata e il laboratorio rende un riscontro analitico di positività se,
-usando un metodo analitico affidabile (per esempio IRMS), può dimostrare che la
-sostanza proibita è di origine esogena. In questo caso, non sono necessarie ulteriori
-indagini.
-Se la concentrazione rilevata si situa a livelli normalmente riscontrati negli esseri
-umani e se un metodo analitico affidabile (per esempio IRMS) non ha accertato che
-la sostanza è di origine esogena, eppure sussistono serie indicazioni (per esempio un
-confronto dei profili steroidei endogeni di riferimento) del possibile uso di una
-sostanza vietata, l’organizzazione antidoping competente dovrà condurre indagini
-più approfondite che comprendono il riesame di tutti i controlli precedenti e/o successivi, allo scopo di accertare se il risultato possa essere attribuito a una condizione
-fisiologica o patologica, oppure sia dovuto a una sostanza vietata di origine esogena.
-Quando un laboratorio ha riscontrato un valore del rapporto T/E superiore a quattro
-(4) a uno (1), e un metodo analitico affidabile (per esempio IRMS) non ha accertato
-la natura esogena della sostanza, si possono condurre ulteriori indagini, compreso il
-riesame di tutti i controlli precedenti e/o successivi, allo scopo di accertare se il
-risultato possa essere attribuito a una condizione fisiologica o patologica, oppure sia
-dovuto a una sostanza vietata di origine esogena.
-Se il riscontro analitico, ottenuto con un metodo analitico affidabile (per esempio
-IRMS), è positivo e dimostra che la sostanza vietata è di origine esogena, non sono
-necessarie altre indagini e si considera che il campione dello sportivo contiene una
-sostanza proibita. Se non è stato utilizzato un altro metodo analitico affidabile (per
-esempio IRMS) e non sono disponibili almeno i risultati dei tre controlli precedenti,
-l’organizzazione antidoping competente stabilisce un profilo longitudinale dello
-sportivo effettuando un minimo di tre controlli imprevisti su un periodo di tre mesi.
-Se il profilo longitudinale dello sportivo sottoposto a questi controlli complementari
-si scosta dai normali limiti fisiologici, il laboratorio rende un riscontro analitico di
-positività.
-In casi estremamente rari, è possibile riscontrare nelle urine boldenone di origine
-endogena nelle concentrazioni costanti e molto esigue di qualche nanogrammmo per
-20
-
-Doping nello sport. Conv. internazionale
-
-0.812.122.2
-
-millilitro (ng/ml). Quando un laboratorio riscontra una tale bassa concentrazione di
-boldenone e un metodo analitico affidabile (per esempio IRMS) non è riuscito ad
-accertare l’origine esogena della sostanza, si possono eseguire ulteriori indagini,
-compreso il riesame di tutti i controlli precedenti e/o successivi. Se non è stato
-utilizzato un metodo analitico affidabile (per esempio IRMS), l’Organizzazione
-Antidoping competente stabilisce il profilo longitudinale dello sportivo eseguendo
-un minimo di tre controlli imprevisti in un periodo di tre mesi. Se il profilo longitudinale dello sportivo, sottoposto a questi controlli complementari, si scosta dai
-normali limiti fisiologici, il laboratorio rende un riscontro analitico di positività.
-Per il 19-norandrosterone, il riscontro analitico di positività reso dal laboratorio è
-considerato una prova scientifica e valida dell’origine esogena della sostanza vietata.
-In questo caso, non sono necessarie ulteriori indagini.
-Se lo sportivo rifiuta di collaborare agli accertamenti complementari, si considera
-che il campione contiene una sostanza proibita.
-2. Altri agenti anabolizzanti (lista non esaustiva):
-Clenbuterolo, zeranolo, zilpaterolo
-S2. Ormoni e sostanze analoghe
-Sono vietate le sostanze seguenti, comprese altre sostanze con una struttura chimica
-simile o simile/i effetto/i biologico/i, nonché i loro fattori di rilascio:
-1.
-
-eritropoietina (EPO);
-
-2.
-
-ormone della crescita (hGH), fattore di crescita insulino-simile (IGF-1), fattori di crescita meccanica (MGF);
-
-3.
-
-gonadotropine (LH, hCG), proibite solamente per le persone di sesso
-maschile;
-
-4.
-
-insulina;
-
-5.
-
-corticotropine
-
-A meno che lo sportivo possa dimostrare che la concentrazione della sostanza è
-dovuta a una condizione fisiologica o patologica, si considera che un campione
-contiene una sostanza vietata (secondo la lista di cui sopra) quando la concentrazione di tale sostanza o dei suoi metaboliti o dei suoi marcatori diagnostici e/o altri
-rapporti rilevanti nel campione dello sportivo è superiore ai valori normalmente
-rilevati nell’uomo in misura tale da rendere improbabile una normale produzione
-endogena.
-Se un laboratorio, avendo utilizzato un metodo analitico affidabile, riscontra che la
-sostanza vietata è di origine esogena, si considera che il campione contiene una
-sostanza vietata ed è reso un riscontro analitico di positività.
-Inoltre, la presenza di sostanze con un struttura chimica simile o simile/i effetto/i
-biologico/i, di (un) marcatore(i) diagnostico(i) o di fattori di rilascio di uno dei
-summenzionati ormoni, oppure ogni altro risultato che confermi l’origine esogena
-della sostanza riscontrata è considerato un’indicazione dell’uso di una sostanza
-vietata ed è reso un riscontro analitico di positività.
-21
-
-0.812.122.2
-
-Sostanze terapeutiche. Materiale medico e di laboratorio
-
-S3. Beta-2 agonisti
-Tutti i beta-2-agonisti, compresi i rispettivi isomeri ottici D e L, sono proibiti.
-Sono fatti salvi il formoterolo, il salbutamolo, il salmeterolo e la terbutalina che, se
-somministrati per inalazione, richiedono un’autorizzazione d’uso a fini terapeutici
-abbreviata.
-Malgrado la concessione di qualsivoglia genere di autorizzazione d’uso a fini terapeutici, se il laboratorio riscontra una concentrazione di salbutamolo superiore a
-1000 ng/ml (forma libera e glucuronata), è reso un riscontro analitico di positività, a
-meno che lo sportivo provi che il risultato anomalo è dovuto a un impiego terapeutico di salbutamolo per inalazione.
-S4. Sostanze con attività anti-estrogenica
-Le seguenti classi di sostanze ad azione anti-estrogenica sono vietate:
-1.
-
-gli inibitori dell’aromatasi compresi, ma non limitati a: anastrozolo, letrozolo, aminoglutetimide, exemestane, formestane, testolattone;
-
-2.
-
-i modulatori selettivi dei recettori degli estrogeni (SERM) compresi, ma non
-limitati a: raloxifene, tamoxifene, toremifene;
-
-3.
-
-le altre sostanze con attività anti-estrogenica comprese, ma non limitate a:
-clomifene, ciclofenil, fulvestrant.
-
-S5. Diuretici e altre sostanze mascheranti
-Gli agenti mascheranti sono proibiti. Essi includono:
-Diuretici7, epitestosterone, probenecid, inibitori dell’alfa reduttasi (per esempio
-dutasteride e finasteride), espansori di plasma (per esempio albumina, destrano,
-amido idrossietile) e altre sostanze con effetto/i biologico/i simile/i.
-I diuretici comprendono:
-acetazolamide, acido etacrinico, amiloride, bumetamide, canrenone, clortalidone,
-furosemide, indapamide, metolazone, spironolattone, tiazidi (per esempio bendroflumetiazide, clorotiazide, idroclorotiazide), triamterene e altre sostanze con una
-struttura chimica simile o effetto/i biologico/i simile/i (è fatto salvo il drosperinone
-che non è vietato).
-
-Pratiche vietate
-M1. Incremento del trasporto di ossigeno
-Sono vietate le seguenti pratiche:
-1.
-
-7
-
-22
-
-Il doping ematico, compreso l’uso di sangue autologo, omologo o eterologo
-oppure di prodotti contenenti globuli rossi di qualsiasi origine.
-
-Un’autorizzazione d’uso a fini terapeutici non vale se nel campione d’urina dello sportivo
-è riscontrato un diuretico associato a sostanze vietate la cui concentrazione raggiunga i
-loro valori soglia o sia inferiore ai loro valori soglia.
-
-Doping nello sport. Conv. internazionale
-
-2.
-
-0.812.122.2
-
-L’incremento artificiale del consumo, del trasporto o della liberazione
-dell’ossigeno, inclusi tra gli altri i perfluorocomposti, l’efaproxiral (RSR13)
-e i prodotti a base di emoglobina modificata (per esempio i surrogati sanguigni emoglobinici e i prodotti di emoglobina microincapsulata).
-
-M2. Manipolazione chimica o fisica
-Sono vietate le seguenti pratiche:
-1.
-
-La falsificazione, o la tentata falsificazione, per alterare l’integrità e la validità dei campioni prelevati nei controlli antidoping. Questa categoria comprende, tra l’altro, la cateterizzazione, sostituzione e/o alterazione dell’urina;
-
-2.
-
-Le infusioni endovenose, salvo nell’ambito di trattamenti medici legittimi.
-
-M3. Doping genetico
-È proibito l’uso non terapeutico di cellule, geni, sequenze di geni e modulazioni di
-espressioni genetiche che possono migliorare le prestazioni sportive.
-
-Sostanze e metodi vietati in competizione
-Oltre alle categorie di cui sopra (S1-S5 e M1-M3), in competizione sono vietate le
-seguenti categorie:
-
-Sostanze vietate
-S6. Stimolanti
-Tutti gli stimolanti, compresi i loro isomeri ottici (D- e L-) se esistono, sono proibiti
-ad eccezione dei derivati dell’imidazolo ad uso topico e degli stimolanti compresi
-nel Programma di Monitoraggio 2007*.
-Gli stimolanti comprendono:
-adrafinile
-adrenalina**
-amfepramone
-amifenazolo
-amfetamina
-amfetaminile
-benzfetamina
-benzylpiperazina
-bromantan
-catina***
-clobenzorex
-cocaina
-
-cropropamide
-crotetamide
-cyclazodone
-dimetilamfetamina
-efedrina****
-eptaminolo
-etamivan
-etilamfetamina
-etilefrina
-famprofazone
-fenbutrazato
-fencamfamina
-
-fencamina
-fendimetrazina
-fenetillina
-fenfluramina
-4-fenilpiracetame (carfedone)
-fenmetrazina
-fenprometamina
-fenproporex
-fentermina
-furfenorex
-isometeptene
-levmetamfetamina
-
-23
-
-0.812.122.2
-
-Sostanze terapeutiche. Materiale medico e di laboratorio
-
-meclofenossato
-mefenorex
-mefentermina
-mesocarbo
-metamfetamina (D-)
-metilenediossiamfetamina
-metilenediossimetamfetamina
-p-metilamfetamina
-metilefedrina****
-
-metilfenidato
-modafinile
-niketamide
-norfenefrina
-norfenfluramina
-octopamina
-ortetamina
-ossilofrina
-paraidrossiamfetamina
-
-pemolina
-pentetrazolo
-prolintano
-propilesedrina
-selegilina
-sibutramina
-stricnina
-tuaminoeptano
-
-e altre sostanze con una struttura chimica simile o simile(i) effetto(i) biologico(i).
-*
-
-Le seguenti sostanze incluse nel Programma di Monitoraggio 2007 (bupropione,
-caffeina, fenilefrina, fenilpropanolamina, pipradrolo, pseudoefedrina, sinefrina) non
-sono considerate sostanze vietate.
-**
-L’adrenalina, associata ad anestetici locali o somministrata localmente (per esempio per
-via nasale o oftalmologica) non è vietata.
-*** La catina è vietata quando la sua concentrazione nell’urina è superiore a 5 microgrammi
-per millilitro.
-**** Sia l’efedrina che la metilefedrina sono vietate quando la loro concentrazione nell’urina
-è superiore a 10 microgrammi per millilitro.
-
-Uno stimolante non espressamente incluso nella presente sezione è considerato
-come una sostanza specifica soltanto se lo sportivo può dimostrare che questa
-sostanza è particolarmente suscettibile di causare violazioni non intenzionali delle
-norme antidoping, a causa della sua larga diffusione nei prodotti medicinali, o se tale
-sostanza è meno suscettibile di essere utilizzata con successo come agente dopante.
-S7. Narcotici
-I seguenti narcotici sono vietati:
-buprenorfina, destromoramide, diamorfina (eroina), fentanil e i suoi derivati, idromorfone, metadone, morfina, ossicodone, ossimorfone, pentazocina, petidina.
-S8. Cannabinoidi
-I cannabinoidi (per esempio l’hashish e la marijuana) sono vietati.
-S9. Glucocorticosteroidi
-Tutti i glucocorticosteroidi sono vietati quando somministrati per via orale, rettale,
-endovenosa o intramuscolare. La loro somministrazione richiede un’autorizzazione
-d’uso ai fini terapeutici.
-Altre vie di somministrazione (iniezioni intrarticolari / periarticolari / peritendinee /
-epidurali / intradermiche e per inalazione), eccetto quelle riportate in seguito, richiedono un’autorizzazione d’uso a fini terapeutici abbreviata.
-Le preparazioni topiche usate per trattare patologie dermatologiche (compresa
-iontoforesi / fonoforesi), auricolari, nasali, oftalmiche, buccali, gengivali e perianali
-non sono vietate e non richiedono alcuna forma di autorizzazione d’uso a fini terapeutici.
-
-24
-
-Doping nello sport. Conv. internazionale
-
-0.812.122.2
-
-Sostanze vietate in determinate discipline sportive
-P1. Alcol
-L’alcol (etanolo) è vietato soltanto in competizione nelle discipline sportive elencate
-in seguito.
-L’accertamento si effettua tramite analisi del fiato e/o analisi del sangue. La soglia
-di violazione per ciascuna federazione è indicata tra parentesi.
-–
-
-Aeronautica (FAI) (0.20 g/L)
-
-–
-
-Automobilismo (FIA) (0.10 g/L)
-
-–
-
-Bocce (CMSB) (0.10 g/L)
-
-–
-
-Karate (WKF) (0.10 g/L)
-
-–
-
-Motociclismo (FIM) (0.10 g/L)
-
-–
-
-Motonautica (UIM) (0,30 g/L)
-
-–
-
-Pentathlon moderno (UIPM) (0.10 g/L) per le discipline che includono il tiro
-
-–
-
-Tiro con l’arco (FITA) (0.10 g/L)
-
-P2. Beta-bloccanti
-Salvo indicazione contraria, i beta-bloccanti sono vietati soltanto in competizione
-nelle seguenti discipline sportive.
-–
-
-Aeronautica (FAI)
-
-–
-
-Automobilismo (FIA)
-
-–
-
-Bigliardo (WCBS)
-
-–
-
-Bobsleigh (FIBT)
-
-–
-
-Bocce (CMSB)
-
-–
-
-Bowling (FIQ)
-
-–
-
-Bridge (FMB)
-
-–
-
-Curling (WCF)
-
-–
-
-Ginnastica (FIG)
-
-–
-
-Lotta (FILA)
-
-–
-
-Motociclismo (FIM)
-
-–
-
-Pentathlon moderno (UIPM) per le discipline che includono il tiro
-
-–
-
-Sci (FIS) per il salto con gli sci, freestyle salto/halfpipe e lo snowboard halfpipe / big air
-
-–
-
-Tiro (ISSF, IPC) (vietato anche fuori competizione)
-
-–
-
-Tiro con l’arco (FITA, IPC) (vietato anche fuori competizione)
-
-–
-
-Vela (ISAF) soltanto per i timonieri di match race
-
-25
-
-0.812.122.2
-
-Sostanze terapeutiche. Materiale medico e di laboratorio
-
-I beta bloccanti includono, tra gli altri:
-acebutololo, alprenololo, atenololo, betaxololo, bisoprololo, bunololo, carteololo,
-carvedilolo, celiprololo, esmololo, labetalolo, levobunololo, metipranololo, metoprololo, nadololo, ossiprenololo, pindololo, propranololo, sotalolo, timololo.
-
-Sostanze specifiche
-Le «sostanze specifiche»8 sono elencate di seguito:
-
-8
-
-26
-
-–
-
-tutti i beta-2 agonisti per inalazione, eccetto il salbutamolo (libero e glucoronato) per una concentrazione superiore a 1000 ng/mL e il clenbuterolo;
-
-–
-
-probenecide;
-
-–
-
-catina, cropropamide, crotetamide , efedrina, eptaminolo, etamivan, famprofazone, fenprometamina, isometeptene, levmetanfetamina, meclofenossato,
-niketamide, norfenefrina, octopamina, ortetamina, oxilofrina, P-metilamfetamina, propilesedrina, selegilina, sibutramina, tuaminoeptano e ogni altro
-stimolante non espressamente elencato sotto la Sezione S6, per il quale lo
-sportivo dimostra che la sostanza soddisfa le condizioni previste nella
-Sezione S6.
-
-–
-
-cannabinoidi;
-
-–
-
-tutti i glucocorticosteroidi;
-
-–
-
-alcol;
-
-–
-
-tutti i beta-bloccanti.
-
-«L’Elenco delle Sostanze Proibite può identificare sostanze specifiche che sono
-particolarmente suscettibili di causare violazioni non intenzionali delle norme antidoping,
-a causa della loro larga diffusione nei prodotti medicinali, o che sono meno suscettibili di
-essere utilizzate con successo come agenti dopanti.» Una violazione delle regole
-antidoping che riguardi tali sostanze può comportare una riduzione della sanzione,
-a condizione che «… lo sportivo possa provare che l’uso di tale sostanza specifica non era
-finalizzato al miglioramento della prestazione sportiva …».
-
-Doping nello sport. Conv. internazionale
-
-0.812.122.2
-Allegato II
-
-Standard dell’autorizzazione d’uso a fini terapeutici
-Estratto dello «Standard internazionale dell’autorizzazione d’uso a fini terapeutici»
-dell’Agenzia mondiale antidoping (AMA); in vigore il 1° gennaio 2005
-4.0 Criteri dell’autorizzazione d’uso a fini terapeutici
-Un’autorizzazione d’uso a fini terapeutici (AUT) può essere concessa a uno sportivo
-per permettergli di utilizzare una sostanza o un metodo vietato che figura nell’Elenco dei divieti. Una domanda di AUT è esaminata da un Comitato per l’autorizzazione d’uso a fini terapeutici (CAUT). Il CAUT è nominato da un’organizzazione antidoping. L’autorizzazione è concessa unicamente se sono rigorosamente
-rispettati i seguenti criteri:
-[Commento: questo standard si applica a tutti gli sportivi definiti tali dal Codice e che vi sono
-assoggettati, compresi gli sportivi disabili. Il presente standard si applica secondo le condizioni
-individuali. Per esempio, un’autorizzazione d’uso giustificata nel caso di uno sportivo disabile
-può non esserlo per altri sportivi.]
-
-4.1 Lo sportivo dovrebbe presentare una domanda di AUT almeno 21 giorni prima
-di partecipare a una manifestazione.
-4.2 La salute dello sportivo subirebbe un grave danno se la sostanza o metodo
-vietato non fosse somministrata nel quadro del trattamento di uno stato patologico
-acuto o cronico.
-4.3 L’uso terapeutico della sostanza o del metodo vietato non deve causare alcun
-miglioramento della prestazione sportiva ad eccezione del miglioramento dovuto a
-un ritrovato stato di salute normale dopo il trattamento di uno stato patologico conclamato. L’uso di qualsiasi sostanza o metodo vietato per aumentare i livelli naturalmente bassi di ormoni endogeni non è considerato un intervento terapeutico
-accettabile.
-4.4 Non devono sussistere alternative terapeutiche autorizzate che possano sostituire
-la sostanza o il metodo normalmente vietato.
-4.5 La necessità di utilizzare la sostanza o il metodo normalmente vietato non deve
-essere una conseguenza parziale o totale di un precedente uso non terapeutico di
-sostanze comprese nell’Elenco dei divieti.
-4.6 L’AUT è revocata dall’organizzazione che l’ha concessa se:
-(a) lo sportivo non ottempera senza indugio a ogni domanda o condizione impostagli dall’organizzazione antidoping che ha concesso l’autorizzazione;
-(b) la durata di validità dell’autorizzazione d’uso a fini terapeutici è scaduta;
-
-27
-
-0.812.122.2
-
-Sostanze terapeutiche. Materiale medico e di laboratorio
-
-(c) lo sportivo è informato che l’AUT è stata annullata dall’organizzazione antidoping.
-[Commento: ogni AUT ha una durata precisa definita dal CAUT. È possibile che, dopo la
-scadenza o l’annullamento dell’AUT, la sostanza proibita sia ancora presente nell’organismo
-dello sportivo. In questi casi, l’organizzazione antidoping che indaga sul risultato anomalo
-tenta di stabilire se il risultato è compatibile con la data di scadenza o di annullamento
-dell’AUT.]
-
-4.7 Una domanda di AUT non può essere approvata retroattivamente a meno che:
-(a) vi sia emergenza medica o necessità di trattare una condizione patologica
-acuta; o
-(b) a causa di circostanze eccezionali, il richiedente non ha avuto tempo o possibilità sufficienti per presentare una domanda, o il CAUT per esaminarla,
-prima del controllo antidoping.
-[Commento: le emergenze mediche o le condizioni patologiche acute che richiedono la somministrazione di una sostanza o l’impiego di un metodo normalmente vietato prima che possa
-essere presentata una domanda di AUT sono rare. Sono pure poco frequenti le circostanze che,
-nell’imminenza di una competizione, richiedono un rapido esame di una domanda di AUT. Le
-organizzazioni antidoping che concedono le AUT dovrebbero disporre di procedure interne che
-permettano di affrontare tali situazioni].
-
-5.0 Riservatezza dell’informazione
-5.1 Il richiedente deve consentire per scritto alla trasmissione di tutte le informazioni relative alla domanda ai membri del CAUT e, se del caso, ad altri esperti medici e
-scientifici indipendenti o al personale coinvolto nella gestione, nella revisione o
-nelle procedure di appello dell’AUT.
-Se è necessario ricorrere a esperti indipendenti, sono loro trasmessi tutti i dettagli
-della domanda senza indicare l’identità dello sportivo interessato. Lo sportivo
-richiedente deve inoltre consentire per scritto alla comunicazione delle conclusioni
-del CAUT alle altre organizzazioni antidoping interessate in virtù del Codice.
-5.2 I membri del CAUT e l’amministrazione dell’organizzazione antidoping interessata conducono ogni loro attività con la massima riservatezza. L’insieme dei
-membri del CAUT e tutto il personale interessato firmano una clausola di riservatezza. In particolare, sono strettamente confidenziali le seguenti informazioni:
-(a) tutte le informazioni o dati medici forniti dallo sportivo e dal suo medico
-curante;
-(b) tutti i dettagli della domanda, compreso il nome del medico che partecipa
-alla procedura.
-Se si oppone alle domande del CAUT o del CAUT dell’AMA per ottenere informazioni riguardanti la sua salute in suo nome, uno sportivo deve avvisarne per scritto il
-suo medico curante. In conseguenza di una tale decisione, lo sportivo non ottiene né
-l’approvazione né il rinnovo di una AUT.
-
-28
-
-Doping nello sport. Conv. internazionale
-
-0.812.122.2
-
-6.0 Comitati per l’autorizzazione d’uso a fini terapeutici (CAUT)
-I CAUT sono costituiti e agiscono in conformità con le direttive seguenti:
-6.1 I CAUT devono essere composti di almeno tre medici con esperienza nella cura
-e nel trattamento degli sportivi, nonché solide conoscenze e pratica della medicina
-clinica e sportiva. Per garantire l’indipendenza delle decisioni, una maggioranza dei
-membri non dovrebbe essere investito di responsabilità ufficiali nell’organizzazione
-antidoping del CAUT. Tutti i membri di un CAUT devono firmare una dichiarazione
-che attesti che non vi è conflitto d’interessi. Per le domande di AUT concernenti
-sportivi disabili, almeno uno dei membri del CAUT deve disporre di una specifica
-esperienza nella cura di sportivi disabili.
-6.2 I membri di un CAUT possono chiedere le perizie mediche o scientifiche che
-ritengono appropriate per l’analisi delle argomentazioni di ogni domanda di AUT.
-6.3 Il CAUT dell’AMA è composto secondo i criteri di cui all’articolo 6.1.
-Il CAUT dell’AMA è istituito per riesaminare, di sua iniziativa, le decisioni delle
-organizzazioni antidoping. Su domanda di ogni sportivo a cui un’organizzazione
-antidoping ha rifiutato un’AUT, il CAUT dell’AMA riesamina tale decisione e può
-annullarla in virtù dell’articolo 4.4 del Codice.
-7.0 Procedura della domanda di autorizzazione d’uso a fini terapeutici (AUT)
-7.1 Un’AUT è esaminata soltanto dopo la ricezione del formulario di domanda
-debitamente compilato che deve essere corredato da tutti i documenti connessi (vedi
-allegato 1 – formulario per l’AUT). La procedura della domanda deve svolgersi nel
-rigoroso rispetto del principio del segreto medico.
-7.2 Il formulario o i formulari di domanda dell’AUT che figurano nell’allegato 1
-possono essere modificati dalle organizzazioni antidoping in modo tale da integrarvi
-esigenze addizionali di informazioni, ma dall’allegato 1 non deve essere stralciato
-alcun articolo o sezione.
-7.3 Il formulario o i formulari di domanda dell’AUT possono essere tradotti in altre
-lingue dalle organizzazioni antidoping ma sul formulario o sui formulari deve rimanere la versione inglese o quella francese.
-7.4 Uno sportivo non può sottoporre una domanda di AUT a più di un’organizzazione antidoping. La domanda deve indicare lo sport praticato dallo sportivo e, se
-del caso, la sua disciplina e la sua posizione, o il suo ruolo particolare.
-7.5 La domanda deve includere ogni domanda in corso e/o precedente di autorizzazione di uso di una sostanza o metodo normalmente vietato, indicare a quale organo
-sia stata presentata tale domanda e quale sia stata la sua decisione.
-7.6 La domanda deve includere un’anamnesi medica chiara e dettagliata che comprenda i risultati di ogni esame, analisi di laboratorio e immaginografia connessi con
-la domanda.
-7.7 Tutti gli esami complementari e pertinenti, ricerche supplementari o immaginografie chiesti dal CAUT dell’organizzazione antidoping sono effettuati a spese del
-richiedente o della sua federazione nazionale.
-
-29
-
-0.812.122.2
-
-Sostanze terapeutiche. Materiale medico e di laboratorio
-
-7.8 La domanda deve comprendere un certificato di un medico curante qualificato
-che confermi la necessità della sostanza o del metodo vietato per il trattamento dello
-sportivo e indichi le ragioni per cui non si può né si potrebbe utilizzare un’alternativa terapeutica autorizzata per il trattamento della sua condizione.
-7.9 Devono essere specificate la posologia, la frequenza, la modalità e la durata
-della somministrazione della sostanza o del metodo normalmente vietato.
-7.10 Le decisioni del CAUT devono essere prese entro 30 giorni dalla ricezione
-della domanda corredata da tutta la documentazione necessaria e devono essere
-trasmesse per scritto allo sportivo dall’organizzazione antidoping interessata. Quando un’AUT è concessa a uno sportivo che fa parte di un gruppo bersaglio di sportivi
-sottoposti ai controlli, lo sportivo e l’AMA ricevono senza indugio un certificato di
-approvazione con le informazioni sulla durata dell’autorizzazione d’uso e tutte le
-condizioni associate con tale AUT.
-7.11 (a) Quando riceve la domanda di riesame di uno sportivo, il CAUT dell’AMA
-può, come previsto dall’articolo 4.4 del Codice, annullare una decisione
-concernente un’AUT resa da un’organizzazione antidoping. Lo sportivo fornisce al CAUT dell’AMA tutte le informazioni sulla domanda di AUT inizialmente presentata all’organizzazione antidoping e versa all’AMA la
-somma forfetaria richiesta. La decisione iniziale ha effetto fintanto che la
-procedura di revisione non è terminata. La procedura non deve protrarsi per
-più di 30 giorni dal momento in cui l’AMA ha ricevuto le informazioni.
-(b) L’AMA può avviare una procedura di riesame in ogni momento. Il CAUT
-dell’AMA deve portare a termine il riesame entro 30 giorni.
-7.12 Se la decisione concernente la concessione di un’AUT è annullata in seguito al
-riesame, l’annullamento non ha effetto retroattivo e non invalida i risultati ottenuti
-dallo sportivo nel periodo per il quale era stata concessa l’AUT; tale decisione
-prende effetto al più tardi 14 giorni dopo essere stata notificata allo sportivo.
-8.0 Procedura abbreviata di domanda di autorizzazione d’uso a fini terapeutici
-(AUTA)
-8.1 È noto che determinate sostanze comprese nell’Elenco delle sostanze vietate
-sono utilizzate per trattare patologie frequentemente diffuse tra gli sportivi. In tali
-casi, non occorre presentare una domanda dettagliata come previsto dalle sezioni 4
-e 7. Di conseguenza, è istituita una procedura abbreviata per la domanda di AUT.
-8.2 Le sostanze e i metodi vietati che possono essere oggetto di una procedura
-abbreviata sono rigorosamente limitate ai beta-2 agonisti (formoterolo, salbutamolo,
-salmeterolo e terbutalina) per inalazione, e ai glucocorticosteroidi somministrati per
-vie non sistemiche.
-8.3 Per ottenere l’autorizzazione di usare una delle summenzionate sostanze, lo
-sportivo deve fornire all’organizzazione antidoping un certificato medico che attesti
-la necessità terapeutica. Questo certificato medico (come descritto nell’allegato 2)
-deve indicare la diagnosi, il nome del farmaco, la posologia, la modalità della somministrazione e la durata del trattamento. Se possibile, vanno menzionati gli esami
-eseguiti per giungere alla diagnosi (senza indicarne i risultati né i dettagli).
-30
-
-Doping nello sport. Conv. internazionale
-
-0.812.122.2
-
-8.4 Secondo la procedura abbreviata:
-(a) l’autorizzazione d’uso di sostanze vietate e sottoposte alla procedura abbreviata prende effetto a partire dalla ricezione da parte dell’organizzazione
-antidoping di una domanda completa. Le domande incomplete sono rinviate
-al richiedente;
-(b) una volta ricevuta una domanda completa, l’organizzazione antidoping
-informa senza indugio lo sportivo. Sono pure adeguatamente informate la
-federazione internazionale dello sportivo, la sua federazione nazionale, nonché la sua organizzazione nazionale antidoping. L’organizzazione antidoping informa l’AMA soltanto quando riceve la domanda di uno sportivo
-di livello internazionale;
-(c) una domanda di AUTA non può essere approvata retroattivamente a meno
-che:
-– vi sia urgenza medica o necessità di trattare una condizione patologica
-acuta; o
-– a causa di circostanze eccezionali, il richiedente non ha avuto tempo o
-possibilità sufficienti per presentare una domanda, o il CAUT per esaminarla, prima del controllo antidoping.
-8.5 (a) Un riesame da parte del CAUT dell’organizzazione o del CAUT dell’AMA
-può essere avviato in ogni momento durante il periodo di validità di
-un’AUTA concessa secondo la procedura abbreviata,.
-(b) Se lo sportivo chiede il riesame del rifiuto di un’AUTA, il CAUT dell’AMA
-può, per quanto necessario, chiedere allo sportivo di fornire a sue spese ulteriori informazioni mediche.
-8.6 Una AUTA può essere annullata in ogni momento dal CAUT o dal CAUT
-dell’AMA. Lo sportivo, la sua federazione internazionale e ogni organizzazione
-antidoping interessata ne sono immediatamente informati.
-8.7 L’annullamento prende effetto non appena lo sportivo è stato informato della
-decisione. Tuttavia, lo sportivo può presentare una domanda di AUT osservando la
-procedura di cui alla sezione 7.
-9.0 Centro d’informazione
-9.1 Le organizzazioni antidoping devono fornire all’AMA tutte le AUT e l’insieme
-della documentazione che le accompagna conformemente alle disposizioni della
-sezione 7.
-9.2 Per quanto concerne le AUTA, le organizzazioni antidoping forniscono
-all’AMA le domande mediche presentate da sportivi di livello internazionale conformemente alle disposizioni della sezione 8.4.
-9.3 Il centro d’informazione garantisce la massima riservatezza di tutte le informazioni mediche.
-
-31
-
-0.812.122.2
-
-Sostanze terapeutiche. Materiale medico e di laboratorio
-
-Campo d’applicazione il 28 agosto 20139
+Campo d’applicazione il 5 maggio 20147
 Stati partecipanti
 
 Ratifica
@@ -1649,6 +885,7 @@ Cile
 Cina
 Cipro
 Colombia
+Congo (Brazzaville)
 
 31 dicembre
 29 dicembre
@@ -1688,10 +925,11 @@ Colombia
 9 ottobre
 8 settembre
 31 agosto
+23 settembre
 
-9
+7
 
-32
+20
 
 Entrata in vigore
 
@@ -1733,6 +971,7 @@ Entrata in vigore
 2006 A
 2009
 2009
+2013
 
 1° febbraio 2007
 1° febbraio 2007
@@ -1788,8 +1027,9 @@ Entrata in vigore
 1° novembre 2009
 1° ottobre
 2009
+1° novembre 2013
 
-Completa quelli in RU 2009 521, 2010 245 3167, 2011 3777, 2012 2377 e 2013 3019.
+RU 2009 521, 2010 245 3167, 2011 3777, 2012 2377, 2013 3019 e 2014 1199.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -2004,7 +1244,7 @@ Entrata in vigore
 1° marzo
 2012
 
-33
+21
 
 0.812.122.2
 
@@ -2198,7 +1438,7 @@ Paraguay
 1° novembre 2010
 1° dicembre 2008
 
-34
+22
 
 Entrata in vigore
 
@@ -2449,7 +1689,7 @@ Entrata in vigore
 2009
 1° gennaio 2011
 
-35
+23
 
 0.812.122.2
 
@@ -2460,6 +1700,7 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Tuvalu
 Ucraina
 Uganda
 Ungheria
@@ -2471,6 +1712,7 @@ Vietnam
 Zambia
 Zimbabwe
 
+6 settembre
 8 novembre
 27 ottobre
 29 agosto
@@ -2487,10 +1729,11 @@ Zimbabwe
 a
 b
 
-36
+24
 
 Entrata in vigore
 
+2013
 2006
 2008 A
 2007
@@ -2502,27 +1745,22 @@ Entrata in vigore
 2008 A
 2011
 
-1° febbraio
-1° dicembre
+1° novembre 2013
+1° febbraio 2007
+1° dicembre 2008
 1° ottobre
+2007
 1° giugno
+2008
 1° giugno
+2011
 1° marzo
+2011
 1° ottobre
-1° dicembre
-1° febbraio
-1° febbraio
-
-2007
-2008
-2007
-2008
-2011
-2011
 2009
-2009
-2009
-2012
+1° dicembre 2009
+1° febbraio 2009
+1° febbraio 2012
 
 Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
