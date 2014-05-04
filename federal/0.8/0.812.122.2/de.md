@@ -4,8 +4,8 @@ sr: "0.812.122.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/95"
 title: "Internationales Übereinkommen vom 19. Oktober 2005 gegen Doping im Sport (mit Anhängen und Anlagen)"
 lang: "de"
-version: "2013-08-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20130828/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-95-20130828-de-pdf-a.pdf"
+version: "2014-05-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20140505/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-95-20140505-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Juni 20082
 Schweizerische Ratifikationsurkunde hinterlegt am 23. Oktober 2008
 In Kraft getreten für die Schweiz am 1. Dezember 2008
 
-(Stand am 28. August 2013)
+(Stand am 5. Mai 2014)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen für Erziehung,
 Wissenschaft und Kultur, im Folgenden als «UNESCO» bezeichnet, die vom
@@ -769,62 +769,22 @@ Vorbehalte
 
 Vorbehalte, die mit Ziel und Zweck dieses Übereinkommens unvereinbar sind, sind
 unzulässig.
-Anlage I
-
-Die Verbotsliste – Internationaler Standard
-
-Anlage II
-
-Standards für die Erteilung von Ausnahmebewilligungen zur therapeutischen Zwecken
-
 (Es folgen die Unterschriften)
 
 18
 
-0.812.122.2
-
 Doping im Sport. Internationales Übereink.
 
-Anlage I
+0.812.122.2
+Anlage I5
 
 Der Welt-Anti-Doping-Code
-Die Verbotsliste 2007
-Internationaler Standard
-Der offizielle Wortlaut der Verbotsliste wird von der Welt-Anti-Doping-Agentur
-(WADA) weitergeführt und in englischer und französischer Sprache veröffentlicht.
-Bei Unstimmigkeiten zwischen der englischen und französischen Fassung ist die
-englische Fassung massgebend.
-Diese Liste tritt am 1. Januar 2007 in Kraft.
-Die Anwendung jedes Arzneimittels soll auf medizinisch begründete Indikationen
-beschränkt werden.
-
-Wirkstoffe und Methoden, die zu allen Zeiten
-(in und ausserhalb von Wettkämpfen) verboten sind
-Verbotene Wirkstoffe
-S1. Anabole Wirkstoffe
-Anabole Wirkstoffe sind verboten.
-1. Anabol-androgene Steroide (AAS)
-a) Exogene5 AAS, einschliesslich
-1-Androstendiol (5-androst-1-en3β,17β-diol)
-1-Androstendion (5-androst-1-en-3,
-17-dion)
-Bolandiol (19-norandrostendiol)
-Bolasteron
-Boldenon
-Boldion (androsta-1,4-dien-3,17-dion)
 
 5
 
-Calusteron
-Clostebol
-Danazol (17-ethynyl-17βhydroxyandrost-4-eno[2,3-d]isoxazol)
-Dehydrochlormethyltestosteron
-(4-chloro-17β-hydroxy-17methylandrosta-1,4-dien-3-on)
-Desoxymethyltestosteron (17-methyl5-androst-2-en-17β-ol)
-Drostanolon
-
-Für die Zwecke dieses Abschnitts bezieht sich der Begriff «exogen» auf einen Wirkstoff,
-der vom Körper nicht auf natürlichem Wege produziert werden kann.
+Die aktuelle Verbotsliste des Welt-Anti-Doping-Codes, in Kraft seit 1. Jan. 2014, kann
+gemäss Artikel 19 des Sportförderungsgesetzes vom 17. Juni 2011 (SR 415.0) für Massnahmen gegen Doping bei der zuständigen Stelle (Antidoping Schweiz) auf französisch
+und deutsch kostenlos unter www.antidoping.ch/ abgerufen werden (s. AS 2014 1199).
 
 19
 
@@ -832,819 +792,24 @@ der vom Körper nicht auf natürlichem Wege produziert werden kann.
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
-Ethylestrenol (19-nor-17-pregn-4-en17-ol)
-Fluoxymesteron
-Formebolon
+Anlage II6
 
-Miboleron
-Nandrolon
-19-Norandrostendion (estr-4-en-3,
-17-dion)
-Norboleton
-
-Furazabol (17β-hydroxy-17-methyl5-androstano[2,3-c]-furazan)
-Gestrinon
-Norclostebol
-4-Hydroxytestosteron (4,17β-dihydroxy- Norethandrolon
-androst-4-en-3-on)
-Mestanolon
-Oxabolon
-Mesterolon
-Oxandrolon
-Metenolon
-Oxymesteron
-Methandienon (17β-hydroxy-17Oxymetholon
-methylandrosta-1,4-dien-3-on)
-Methandriol
-Prostanozol ([3,2-c]pyrazol-5etioallocholan-17β-tetrahydropyranol)
-Methasteron (2,17-dimethyl-5Quinbolon
-androstan-3-on-17β-ol)
-Methyldienolon (17β-hydroxy-17Stanozolol
-methylestra-4,9-dien-3-on)
-Methyl-1-testosteron (17β-hydroxy-17- Stenbolon
-methyl-5-androst-1-en-3-on)
-Methylnortestosteron (17β-hydroxy-17- 1-Testosteron (17β-hydroxy-5-androstmethylestr-4-en-3-on)
-1-en-3-on)
-Methyltrienolon (17β-hydroxy-17Tetrahydrogestrinon (18a-homo-pregnamethylestra-4,9,11-trien-3-on)
-4,9,11-trien-17β-ol-3-on)
-Methyltestosteron
-Trenbolon
-und andere Wirkstoffe mit ähnlicher chemischer Struktur oder ähnlicher(n) biologischer(n) Wirkung(en)
-b) Endogene6 AAS:
-Androstendiol (androst-5en-3,17-diol)
-Androstendion (androst-4en-3,17-dion)
+Standards für die Erteilung von Ausnahmebewilligungen
+zu therapeutischen Zwecken
 
 6
 
 20
 
-Dihydrotestosteron (17βTestosteron
-hydroxy-5-androstan-3-on)
-Prasteron (Dehydroepiandrosteron, DHEA)
-
-Für die Zwecke dieses Abschnitts bezieht sich der Begriff «endogen» auf einen Wirkstoff,
-der vom Körper auf natürlichem Wege produziert werden kann.
+Die Version des Anhangs II, in Kraft getreten am 1. Januar 2011, ist in der AS nicht
+veröffentlicht. Die neue Version, die auf den 1. Januar 2015 in Kraft tritt, wird in der AS
+wieder veröffentlicht (s. AS 2014 1199).
 
 0.812.122.2
 
 Doping im Sport. Internationales Übereink.
 
-und die folgenden Metaboliten und Isomere:
-5-Androstan-3,17-diol
-5-Androstan-3,17-diol
-5-Androstan-3,17-diol
-5-Androstan-3,17-diol
-Androst-4-en-3,17-diol
-Androst-4-en-3,17-diol
-Androst-4-en-3,17-diol
-Androst-5-en-3,17-diol
-Androst-5-en-3,17-diol
-
-Androst-5-en-3,17-diol
-4-Androstendiol (androst-4-en-3,17-diol)
-5-Androstendion (androst-5-en-3,17-dion)
-Epi-dihydrotestosteron
-3-Hydroxy-5-androstan-17-on
-3-Hydroxy-5-androstan-17-on
-19-Norandrosteron
-19-Noretiocholanolon
-
-Wenn ein anabol androgenes Steroid auch endogen produziert werden kann, so
-nimmt man von einer Probe an, dass sie diesen verbotenen Wirkstoff enthält, falls
-die Konzentration dieses Wirkstoffes oder seiner Metaboliten oder Marker und/oder
-jegliches sonstige relevante Verhältnis in der Probe derart vom normalerweise beim
-Menschen anzutreffenden Normbereich abweicht, dass eine normale körpereigene
-Produktion unwahrscheinlich ist. Von einer Probe wird in einem derartigen Fall
-nicht angenommen, dass sie einen verbotenen Wirkstoff enthält, wenn der Sportler
-oder die Sportlerin beweisen kann, dass die Konzentration dieses Wirkstoffs oder
-seiner Metaboliten oder Marker und/oder jegliches sonstige relevante Verhältnis in
-der Probe einem physiologischen oder pathologischen Zustand zuzuschreiben ist.
-In allen Fällen und bei jeder Konzentration wird von einer Probe angenommen, dass
-sie einen verbotenen Wirkstoff enthält, und das Labor hat einen abweichenden
-Befund zu melden, wenn anhand einer verlässlichen analytischen Methode (z.B.
-IRMS) nachgewiesen werden kann, dass der verbotene Wirkstoff exogenen Ursprungs ist. In diesem Fall sind keine weiterführenden Abklärungen notwendig.
-Falls das Resultat im Bereich der menschlichen Normalwerte liegt und eine verlässliche analytische Methode (z.B. IRMS) keinen exogenen Ursprung des Wirkstoffes
-nachweisen konnte, hat die zuständige Anti-Doping-Organisation dennoch weitere
-Abklärungen durchzuführen, wenn stichhaltige Hinweise – wie z.B. der Vergleich
-mit endogenen Referenz-Steroidprofilen – für die Verwendung eines verbotenen
-Wirkstoffes vorliegen. Dies kann durch die Überprüfung vorgängiger Kontrollen
-oder durch weitere Kontrollen geschehen, um festzustellen, ob das Resultat durch
-einen physiologischen oder pathologischen Zustand hervorgerufen wurde oder durch
-die Verwendung eines verbotenen Wirkstoffes exogenen Ursprungs erfolgte.
-Falls das Labor im Urin ein Verhältnis von Testosteron (T) zu Epitestosteron (E)
-von mehr als vier (4) zu eins (1) nachweist, eine verlässliche analytische Methode
-(z.B. IRMS) jedoch keinen exogenen Ursprung des Wirkstoffes zeigen konnte,
-können weitere Abklärungen wie die Überprüfung vorgängiger Kontrollen oder
-weitere Kontrollen erfolgen, um festzustellen, ob das Resultat durch einen physiologischen oder pathologischen Zustand hervorgerufen wurde oder durch die Verwendung eines verbotenen Wirkstoffes exogenen Ursprungs erfolgte. Falls das Labor
-mit einer verlässlichen analytischen Methode (z.B. IRMS) nachweist, dass der
-verbotene Wirkstoff exogenen Ursprungs ist, sind keine weiterführenden Abklärun21
-
-0.812.122.2
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
-
-gen notwendig und man nimmt von einer Probe an, dass sie diesen verbotenen
-Wirkstoff enthält. Wenn keine verlässliche analytische Methode (z.B. IRMS) angewendet wurde, und ein Minimum von drei früheren Kontrollresultaten nicht vorhanden ist, so muss die zuständige Anti-Doping-Organisation ein Längsprofil der Sportlerin oder des Sportlers erstellen, indem mindestens drei unangekündigte Kontrollen
-innerhalb einer Zeitspanne von drei Monaten durchgeführt werden. Falls das erhaltene Längsprofil nicht den physiologischen Normalwerten entspricht, wird dies als
-abweichender Befund gewertet.
-In äusserst seltenen Einzelfällen kann endogenes Boldenon ständig in sehr geringen
-Konzentrationen von wenigen Nanogramm per Milliliter (ng/ml) im Urin nachgewiesen werden. Falls eine derart geringe Menge an Boldenon vom Labor gemeldet
-wurde und eine verlässliche analytische Methode (z.B. IRMS) keinen exogenen
-Ursprung des Wirkstoffes nachweisen konnte, kann die zuständige Anti-DopingOrganisation weitere Abklärungen durchführen. Dies kann durch die Überprüfung
-vorgängiger Kontrollen oder durch weitere Kontrollen geschehen. Wenn keine
-verlässliche analytische Methode (z.B. IRMS) angewendet wurde, muss die zuständige Anti-Doping-Organisation ein Längsprofil der Sportlerin oder des Sportlers
-erstellen, indem mindestens drei unangekündigte Kontrollen innerhalb einer Zeitspanne von drei Monaten durchgeführt werden. Falls das erhaltene Längsprofil nicht
-den physiologischen Normalwerten entspricht, wird das Ergebnis als abweichender
-Befund gewertet.
-Wird durch das Labor 19-Norandrosteron schlüssig nachgewiesen, wird dieser
-abweichende Befund als ein anerkannter wissenschaftlicher Beweis für den exogenen Ursprung dieses verbotenen Wirkstoffes betrachtet. In diesem Fall sind keine
-weiteren Abklärungen notwendig.
-Weigert sich der Sportler oder die Sportlerin, bei diesen Untersuchungen mitzuwirken, so wird die Probe als einen verbotenen Wirkstoff enthaltend betrachtet.
-2. Zu den anderen anabolen Wirkstoffen gehören unter anderem:
-Clenbuterol, Tibolon, Zeranol, Zilpaterol.
-S2. Hormone und verwandte Wirkstoffe
-Die folgenden Wirkstoffe einschliesslich anderer Wirkstoffe mit ähnlicher chemischer Struktur oder ähnlicher(n) biologischer(n) Wirkung(en) und ihre Releasingfaktoren sind verboten:
-
-22
-
-1.
-
-Erythropoietin (EPO);
-
-2.
-
-Wachstumshormon (hGH), insulinähnliche Wachstumsfaktoren
-IGF-1), mechanisch induzierte Wachstumsfaktoren (MGFs);
-
-3.
-
-Gonadotropine (LH, hCG), nur bei Männern verboten;
-
-4.
-
-Insulin;
-
-5.
-
-Kortikotropine.
-
-(z.B.
-
-Doping im Sport. Internationales Übereink.
-
-0.812.122.2
-
-Falls der Sportler oder die Sportlerin nicht belegen kann, dass die Konzentration
-durch einen physiologischen oder pathologischen Zustand hervorgerufen wurde, so
-nimmt man von einer Probe an, dass sie einen (wie oben aufgeführt) verbotenen
-Wirkstoff enthält, falls die Konzentration dieses Wirkstoffes oder seiner Metaboliten
-oder Marker und/oder jegliches sonstige relevante Verhältnis in der Probe derart
-vom normalerweise beim Menschen anzutreffenden Normbereich abweicht, dass
-eine normale körpereigene Produktion unwahrscheinlich ist.
-Falls das Labor mit einer verlässlichen analytischen Methode nachweisen kann, dass
-der verbotene Wirkstoff exogenen Ursprungs ist, so nimmt man von einer Probe an,
-dass sie diesen verbotenen Wirkstoff enthält und sie wird als abweichender Befund
-gewertet.
-Das Vorhandensein von Wirkstoffen mit ähnlicher chemischer Struktur oder ähnlicher(n) biologischer(en) Wirkung(en), Markern oder Releasingfaktoren eines oben
-aufgeführten Hormons oder ein anderer Befund, der darauf hinweist, dass der gefundene Wirkstoff nicht einem natürlichen Hormon entspricht, wird als die Verwendung eines verbotenen Wirkstoffes betrachtet und als abweichender Befund gewertet.
-S3. Beta-2-Agonisten
-Alle Beta-2-Agonisten, einschliesslich ihrer optischen D- und L-Isomere, sind
-verboten.
-Einzig Formoterol, Salbutamol, Salmeterol und Terbutalin sind zur Inhalation erlaubt. Ihre Anwendung verlangt eine Ausnahmebewilligung zu therapeutischen
-Zwecken gemäss vereinfachtem Verfahren.
-Ungeachtet einer gewährten Ausnahmebewilligung zu therapeutischen Zwecken in
-jeglicher Form, wird eine Konzentration von mehr als 1 g/ml Salbutamol (freie und
-glukuronidierte Form) als abweichendes Resultat gewertet, ausser die Sportlerin
-oder der Sportler beweist, dass der abweichende Wert auf eine therapeutische Anwendung von inhaliertem Salbutamol zurückzuführen ist.
-S4. Wirkstoffe mit antiöstrogener Wirkung
-Die folgenden Klassen antiöstrogener Wirkstoffe sind verboten:
-1.
-
-Aromatasehemmer; dazu gehören unter anderem Anastrozol, Letrozol, Aminogluthetimid, Exemestan, Formestan, Testolacton;
-
-2.
-
-Selektive Östrogen-Rezeptor-Modulatoren (SERMs); dazu gehören unter
-anderem Raloxifen, Tamoxifen, Toremifen;
-
-3.
-
-Andere antiöstrogene Wirkstoffe; dazu gehören unter anderem Clomiphen,
-Cyclofenil, Fulvestrant.
-
-23
-
-0.812.122.2
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
-
-S5. Diuretika und andere Maskierungsmittel
-Maskierungsmittel sind verboten. Zu den Maskierungsmitteln gehören unter anderem
-Diuretika7 Epitestosteron, Probenecid, Alpha-Reduktase-Hemmer (zum Beispiel
-Finasterid, Dutasterid), Plasmaexpander (zum Beispiel Albumin, Dextran, Hydroxyethylstärke).
-Zu den Diuretika gehören:
-Acetazolamid, Amilorid, Bumetanid, Canrenon, Chlortalidon, Etacrynsäure, Furosemid, Indapamid, Metolazon, Spironolacton, Thiazide (zum Beispiel Bendroflumethiazid, Chlorothiazid, Hydrochlorothiazid), Triamteren
-und andere Wirkstoffe mit ähnlicher chemischer Struktur oder ähnlicher(n) biologischer(n) Wirkung(en).
-
-Verbotene Methoden
-M1. Erhöhung des Sauerstofftransfers
-Folgende Methoden sind verboten:
-1.
-
-Blutdoping einschliesslich der Verwendung von autologem, homologem
-oder heterologem Blut oder Produkten aus roten Blutkörperchen jeglicher
-Herkunft, soweit nicht für die medizinische Behandlung vorgesehen.
-
-2.
-
-Die künstliche Erhöhung der Aufnahme, des Transports oder der Abgabe
-von Sauerstoff, unter anderem durch Perfluorchemikalien, Efaproxiral
-(RSR 13) und veränderte Hämoglobinprodukte (zum Beispiel Blutersatzstoffe auf Hämoglobinbasis, Mikrokapseln mit Hämoglobinprodukten).
-
-M2. Chemische und physikalische Manipulation
-Folgendes ist verboten:
-
-7
-
-24
-
-1.
-
-Die tatsächliche oder versuchte unzulässige Einflussnahme, um die Integrität
-und Validität der Proben, die bei Dopingkontrollen genommen werden, zu
-verändern. Hierunter fallen unter anderem die Katheterisierung und der Austausch und/oder die Veränderung von Urin.
-
-2.
-
-Intravenöse Infusionen sind verboten, es sei denn, sie dienen der gerechtfertigten medizinischen Behandlung.
-
-Eine Ausnahmebewilligung zur therapeutischen Zwecken ist nicht gültig, wenn der Urin
-eines Athleten ein Diuretikum zusammen mit Mengen verbotener Wirkstoffe enthält, die
-dem Grenzwert entsprechen oder unter ihm liegen.
-
-0.812.122.2
-
-Doping im Sport. Internationales Übereink.
-
-M3. Gendoping
-Die nicht therapeutische Anwendung von Zellen, Genen, Genelementen oder der
-Regulierung der Genexpression, welche die sportliche Leistungsfähigkeit erhöhen
-kann, ist verboten.
-
-Im Wettkampf verbotene Wirkstoffe und Methoden
-Zusätzlich zu den oben beschriebenen Kategorien S1S5 und M1M3 sind im
-Wettkampf folgende Kategorien verboten:
-
-Verbotene Wirkstoffe
-S6. Stimulanzien
-Alle Stimulanzien (einschliesslich allfälliger optischer Isomere (D- und L-)) sind
-verboten, mit Ausnahme von Imidazol-Derivaten zur topischen Anwendung und der
-Stimulanzien, die im Überwachungsprogramm 2007* aufgeführt sind.
-Adrafinil
-Adrenalin**
-Amfepramon
-Amiphenazol
-Amphetamin
-Amphetaminil
-Benzphetamin
-Benzylpiperazin
-Bromantan
-Cathin***
-Clobenzorex
-Cropropamid
-Crotetamid
-Cyclazodon
-
-Fencamfamin
-Fencamin
-Fenetyllin
-Fenfluramin
-Fenproporex
-Furfenorex
-Heptaminol
-Isomethepten
-Kokain
-Levmetamfetamin
-Meclofenoxat
-Mefenorex
-Mephentermin
-Mesocarb
-
-Dimethylamphetamin
-Ephedrin****
-Etamivan
-
-Metamphetamin (D-)
-Methylendioxyamphetamin
-Methylendioxymetamphetamin
-p-Methylamphetamin
-Methylephedrin****
-Methylphenidat
-Modafinil
-
-Etilamphetamin
-Etilefrin
-Famprofazon
-Fenbutrazat
-
-Nicethamid
-Norfenefrin
-Norfenfluramin
-Octopamin
-Ortetamin
-Oxilofrin
-Parahydroxyamphetamin
-Pemolin
-Pentetrazol
-Phendimetrazin
-Phenmetrazin
-Phenpromethamin
-Phentermin
-4-Phenylpiracetam
-(Carphedon)
-Prolintan
-Propylhexedrin
-Selegilin
-Sibutramin
-Strychnin
-Tuaminoheptan
-
-und andere Wirkstoffe mit ähnlicher chemischer Struktur oder ähnlicher(n) biologischer(n) Wirkung(en)
-25
-
-0.812.122.2
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
-
-*
-
-Die folgenden Wirkstoffe, die im Überwachungsprogramm 2007 enthalten sind
-(Bupropion, Koffein, Phenylephrin, Phenylpropanolamin, Pipradrol, Pseudoephedrin,
-Synephrin), sind nicht verboten.
-**
-Adrenalin, angewendet zusammen mit Lokalanästhetika oder in lokalen Präparaten
-(z.B. für Nase oder Auge), ist nicht verboten.
-*** Cathin ist verboten, wenn seine Konzentration im Urin 5 g/ml übersteigt.
-**** Ephedrin und Methylephedrin sind verboten, wenn ihre jeweilige Konzentration im
-Urin 10 g/ml übersteigt.
-
-Ein in dieser Klasse nicht namentlich aufgeführtes Stimulans kann nur als Spezifischer Wirkstoff betrachtet werden, falls die Sportlerin oder der Sportler zeigen
-kann, dass dieser Wirkstoff besonders anfällig ist für einen ungewollten Verstoss
-gegen die Anti-Doping-Bestimmungen, sei es wegen seiner grossen Verbreitung in
-medizinischen Produkten, oder sei es, dass sein Einsatz zu Dopingzwecken wenig
-wahrscheinlich ist.
-S7. Narkotika
-Die folgenden Narkotika sind verboten:
-Buprenorphin, Dextromoramid, Diamorphin (Heroin), Fentanyl und seine Derivate,
-Hydromorphon, Methadon, Morphin, Oxycodon, Oxymorphon, Pentazocin, Pethidin.
-S8. Cannabinoide
-Cannabinoide (zum Beispiel Haschisch, Marihuana) sind verboten.
-S9. Glucokortikoide
-Alle Glucokortikoide sind bei oraler, rektaler, intravenöser oder intramuskulärer
-Anwendung verboten. Ihre Anwendung verlangt eine Ausnahmebewilligung zu
-therapeutischen Zwecken gemäss Standardverfahren.
-Andere Anwendungsformen (Injektion intraartikulär/ periartikulär/ peritendinös/
-peridural/ intradermal sowie per Inhalation) benötigen eine Ausnahmebewilligung
-zu therapeutischen Zwecken gemäss vereinfachtem Verfahren.
-Topische Präparate, die für die Behandlung dermatologischer (einschliesslich Iontophorese / Phonophorese), aurikulärer, nasaler, buccaler, ophtalmologischer, gingivaler und perianaler Beschwerden eingesetzt werden, sind nicht verboten und brauchen keine Ausnahmebewilligung zu therapeutischen Zwecken.
-
-Bei bestimmten Sportarten verbotene Wirkstoffe
-P.1 Alkohol
-Alkohol (Ethanol) ist in den folgenden Sportarten im Wettkampf verboten. Der
-Nachweis erfolgt durch Atemtest und/oder Blutproben. Der Grenzwert (Blutwert in
-g/l) für einen Dopingverstoss ist für jede Sportart angegeben.
-
-26
-
-–
-
-Aerosport (FAI) (0,20 g/L)
-
-–
-
-Automobilsport (FIA) (0,10 g/L)
-
-Doping im Sport. Internationales Übereink.
-
-–
-
-Bogenschiessen (FITA, IPC) (0,10 g/L)
-
-–
-
-Boules (CMSB, IPC boules) (0,10 g/L)
-
-–
-
-Karate (WKF) (0,10 g/L)
-
-–
-
-Moderner Fünfkampf (für Schiessdisziplinen) (UIPM) (0,10 g/L)
-
-–
-
-Motorbootsport (UIM) (0,30 g/L)
-
-–
-
-Motorradsport (FIM) (0,10 g/L)
-
-0.812.122.2
-
-P.2 Beta-Blocker
-Wenn nichts anderes bestimmt ist, sind Betablocker in den folgenden Sportarten nur
-im Wettkampf verboten:
-Falls nichts anderes angegeben, so sind Betablocker im Wettkampf in den folgenden
-Sportarten verboten:
-–
-
-Aerosport (FAI),
-
-–
-
-Automobilsport (FIA),
-
-–
-
-Billard (WCBS),
-
-–
-
-Bob (FIBT),
-
-–
-
-Bogenschiessen (FITA, IPC) [auch ausserhalb des Wettkampfes verboten],
-
-–
-
-Boules (CMSB, IPC Boules),
-
-–
-
-Bridge (FMB),
-
-–
-
-Curling (WCF),
-
-–
-
-Gymnastik (FIG),
-
-–
-
-Kegeln (FIQ),
-
-–
-
-Moderner Fünfkampf (UIPM) [für Schiessdisziplinen],
-
-–
-
-Motorradsport (FIM),
-
-–
-
-Ringen (FILA),
-
-–
-
-Segeln (ISAF) [nur für Steuerleute beim Match Race],
-
-–
-
-Schiessen (ISSF, IPC) [auch ausserhalb des Wettkampfes verboten],
-
-–
-
-Ski/Snowboard (FIS) [Skisprung, Free Style Sprung/Halfpipe und Snowboard Halfpipe/Big Air]
-
-Zu den Betablockern gehören unter anderem:
-Acebutolol, Alprenolol, Atenolol, Betaxolol, Bisoprolol, Bunolol, Carteolol, Carvedilol, Celiprolol, Esmolol, Labetalol, Levobunolol, Metipranolol, Metoprolol, Nadolol, Oxprenolol, Pindolol, Propranolol, Sotalol, Timolol.
-
-27
-
-0.812.122.2
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
-
-Spezifische Wirkstoffe
-«Spezifische Wirkstoffe8» sind unten aufgeführt:
-
-8
-
-28
-
-–
-
-Alle Beta-2-Agonisten, zur Inhalation (ausser Salbutamol, freie und glukuronidierte Form, bei einer Konzentration von mehr als 1 g/ml und Clenbuterol);
-
-–
-
-Probenecid;
-
-–
-
-Cathin, Cropropamid, Crotetamid, Ephedrin, Etamivan, Famprofazon, Heptaminol, Isomethepten, Levmetamfetamine, Meclofenoxat, p-Methylamphetamin, Methylephedrin, Nicethamid, Norfenefrin, Octopamin, Ortetamin,
-Oxilofrin, Phenpromethamin, Propylhexedrin, Selegilin, Sibutramin, Tuaminoheptan, und alle anderen nicht namentlich in Kategorie S6 aufgeführten
-Stimulanzien, für die die Sportlerin oder der Sportler zeigt, dass sie den in
-Kategorie S6 beschriebenen Bedingungen entsprechen;
-
-–
-
-Cannabinoide;
-
-–
-
-Alle Glucokortikoide;
-
-–
-
-Alkohol;
-
-–
-
-Alle Betablocker.
-
-«Die Dopingliste kann spezifische Wirkstoffe bezeichnen, die wegen ihrer grossen
-Verfügbarkeit in medizinischen Produkten speziell anfällig für unachtsames Doping sind,
-oder ihr Einsatz zu Dopingzwecken weniger wahrscheinlich ist». Ein Dopingfall mit
-diesen Wirkstoffen kann deshalb zu einem Herabsetzen der Strafe führen, falls «…die
-Sportlerin oder der Sportler zeigen kann, dass deren Gebrauch nicht zur sportlichen
-Leistungssteigerung bezweckt war …».
-
-Doping im Sport. Internationales Übereink.
-
-0.812.122.2
-Anlage II
-
-Standards für die Erteilung von Ausnahmebewilligungen
-zu therapeutischen Zwecken
-Auszug aus den «Internationalen Standards für die Erteilung von Ausnahmebewilligungen zur therapeutischen Zwecken» der Welt-Anti-Doping-Agentur (WADA);
-Datum des Inkrafttretens: 1. Januar 2005
-4.0 Kriterien für die Erteilung einer Ausnahmebewilligung zu therapeutischen
-Zwecken
-Einem Athleten kann eine Ausnahmebewilligung zu therapeutischen Zwecken
-(ATZ) erteilt werden, die es ihm gestattet, einen in der Verbotsliste enthaltenen
-verbotenen Wirkstoff oder eine in der Verbotsliste enthaltene verbotene Methode
-anzuwenden. Ein Antrag auf Erteilung einer ATZ wird von einem Ausschuss für
-Ausnahmebewilligungen zu therapeutischen Zwecken (ATZA) geprüft. Der ATZA
-wird von einer Anti-Doping-Organisation ernannt. Eine Ausnahmebewilligung wird
-nur erteilt, wenn folgende Kriterien strikt eingehalten werden:
-[Anmerkung: Dieser Standard findet auf alle Athleten im Sinne und nach Massgabe des Codes
-Anwendung, das heisst auf Athleten ohne und mit Behinderungen. Dieser Standard wird unter
-Berücksichtigung der Umstände des Einzelfalls angewandt. Beispielsweise kann eine Ausnahmebewilligung, die für einen Athleten mit Behinderung angemessen ist, für einen anderen
-Athleten unangemessen sein.]
-
-4.1 Der Athlet soll einen Antrag auf ATZ spätestens 21 Tage vor seiner Teilnahme
-an einer Veranstaltung stellen.
-4.2 Der Athlet würde eine wesentliche gesundheitliche Beeinträchtigung erfahren,
-wenn ihm der verbotene Wirkstoff oder die verbotene Methode bei der Behandlung
-einer akuten oder chronischen Krankheit vorenthalten würde.
-4.3 Die therapeutische Anwendung des verbotenen Wirkstoffs oder der verbotenen
-Methode würde keine zusätzliche Leistungssteigerung bewirken ausser derjenigen,
-die durch Wiedererlangen eines Zustands normaler Gesundheit nach Behandlung
-einer bestätigten Krankheit zu erwarten wäre. Die Anwendung eines verbotenen
-Wirkstoffs oder einer verbotenen Methode zur Steigerung «niedrig-normaler» Spiegel jedes endogenen Hormons gilt nicht als akzeptabler therapeutischer Eingriff.
-4.4 Es gibt keine angemessene therapeutische Alternative zur Anwendung der
-ansonsten verbotenen Wirkstoffe oder ansonsten verbotenen Methoden.
-4.5 Die Notwendigkeit der Anwendung ansonsten verbotener Wirkstoffe oder
-ansonsten verbotener Methoden darf weder gänzlich noch teilweise die Folge einer
-vorausgegangenen nicht-therapeutischen Anwendung eines Wirkstoffs aus der
-Verbotsliste sein.
-4.6 Die ATZ wird von der erteilenden Stelle widerrufen, wenn:
-a)
-
-der Athlet nicht umgehend alle Anforderungen oder Bedingungen der die
-Ausnahmebewilligung erteilenden Anti-Doping-Organisation erfüllt;
-
-b)
-
-die Laufzeit der ATZ abgelaufen ist;
-29
-
-0.812.122.2
-c)
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
-
-der Athlet darauf hingewiesen wurde, dass die ATZ von der Anti-DopingOrganisation zurückgenommen wurde.
-
-[Anmerkung: Jede ATZ hat eine bestimmte vom ATZA festgelegte Laufzeit. Es kann vorkommen, dass eine ATZ abgelaufen ist oder zurückgenommen wurde und der verbotene
-Wirkstoff, für welchen die ATZ galt, noch im Organismus des Athleten vorhanden ist. In
-einem solchen Fall muss die Anti-Doping-Organisation, die eine erste Überprüfung des von der
-Norm abweichenden Ergebnisses durchführt, feststellen, ob das Ergebnis mit dem Ablauf oder
-der Rücknahme der ATZ vereinbar ist.]
-
-4.7 Ein Antrag auf Erteilung einer ATZ wird nicht im Hinblick auf eine rückwirkende Genehmigung berücksichtigt, ausser in Fällen, in denen:
-a)
-
-eine Notfallbehandlung oder die Behandlung einer akuten Krankheit erforderlich war; oder
-
-b)
-
-es aufgrund aussergewöhnlicher Umstände für einen Antragsteller beziehungsweise einem ATZA an Zeit oder Gelegenheit fehlte, vor einer Dopingkontrolle einen Antrag zu stellen beziehungsweise zu prüfen.
-
-[Anmerkung: Medizinische Notfälle oder akute Krankheiten, welche die Anwendung ansonsten verbotener Wirkstoffe oder ansonsten verbotener Methoden erforderlich machen, bevor ein
-Antrag auf eine ATZ gestellt werden kann, sind ungewöhnlich. Ebenso sind Umstände, die
-wegen bevorstehenden Wettkampfs eine beschleunigte Prüfung eines Antrags auf eine ATZ
-erforderlich machen, selten. Anti-Doping-Organisationen, die ATZ erteilen, sollen über interne
-Verfahren verfügen, die es erlauben, mit solchen Situationen umzugehen.]
-
-5.0 Vertrauliche Behandlung von Informationen
-5.1 Der Antragsteller muss sein schriftliches Einverständnis für die Weiterleitung
-aller den Antrag betreffenden Informationen an die Mitglieder des ATZA und,
-sofern erforderlich, an andere unabhängige medizinische oder wissenschaftliche
-Sachverständige oder an alle an der Bearbeitung, der Überprüfung oder an Rechtsbehelfen in Bezug auf ATZ beteiligten erforderlichen Mitarbeiter geben.
-Ist Unterstützung durch externe unabhängige Sachverständige erforderlich, so werden alle Einzelheiten des Antrags weitergeleitet, ohne die Identität des mit der
-Betreuung des Athleten befassten Arztes zu nennen. Der Antragsteller muss ausserdem sein schriftliches Einverständnis dafür geben, dass Entscheidungen des ATZA
-in Übereinstimmung mit dem Code an andere zuständige Anti-Doping-Organisationen weitergeleitet werden dürfen.
-5.2 Die Mitglieder der ATZA und die Verwaltung der beteiligten Anti-DopingOrganisation führen alle ihre Tätigkeiten unter Einhaltung strenger Vertraulichkeit
-durch. Alle Mitglieder eines ATZA und alle beteiligten Mitarbeiter unterzeichnen
-Vertraulichkeitsvereinbarungen. Insbesondere die folgenden Informationen werden
-vertraulich behandelt:
-
-30
-
-a)
-
-alle vom Athleten und von den mit seiner Betreuung befassten Ärzten bereitgestellten medizinischen Informationen und Daten;
-
-b)
-
-alle Einzelheiten des Antrags, einschliesslich des Namens des/der an dem
-Verfahren beteiligten Arztes/Ärzte.
-
-Doping im Sport. Internationales Übereink.
-
-0.812.122.2
-
-Will der Athlet dem ATZA oder dem ATZA der WADA die Berechtigung entziehen, in seinem Namen Informationen über seinen Gesundheitszustand einzuholen, so
-muss er dies seinem behandelnden Arzt schriftlich mitteilen. Als Folge einer solchen
-Entscheidung wird dem Athleten keine ATZ erteilt beziehungsweise keine bestehende ATZ verlängert.
-6.0 Ausschuss für Ausnahmebewilligungen zu therapeutischen Zwecken
-(ATZA)
-Die Einsetzung und die Tätigkeit der ATZA richten sich nach den folgenden Leitlinien:
-6.1 Den ATZA sollen mindestens drei Ärzte mit Erfahrung in der Betreuung und
-Behandlung von Athleten und mit fundierten Kenntnissen in den Bereichen klinische Medizin sowie Sport- und Bewegungsmedizin angehören. Um ein bestimmtes
-Mass an Entscheidungsunabhängigkeit zu garantieren, soll die Mehrheit der ATZAMitglieder keine offizielle Verpflichtung in der Anti-Doping-Organisation haben.
-Alle Mitglieder eines ATZA müssen eine Erklärung unterzeichnen, der zufolge kein
-Interessenkonflikt besteht. Bei Anträgen betreffend Athleten mit Behinderungen
-muss mindestens ein ATZA-Mitglied über besondere Erfahrungen in der Betreuung
-und Behandlung von Athleten mit Behinderungen verfügen.
-6.2 Die ATZA können bei der Prüfung der Umstände eines Antrags auf ATZ jeden
-von ihnen für geeignet erachteten medizinischen oder wissenschaftlichen Sachverständigen heranziehen.
-6.3 Der ATZA der WADA setzt sich nach den in Absatz 6.1 genannten Kriterien
-zusammen.
-Der ATZA der WADA wird eingesetzt, um auf eigene Initiative die von AntiDoping-Organisationen getroffenen Entscheidungen über die Erteilung von ATZ zu
-überprüfen. Wie in Artikel 4.4 des Codes ausgeführt, hat der ATZA der WADA auf
-Ersuchen von Athleten, denen ATZ von einer Anti-Doping-Organisation verweigert
-wurden, solche Entscheidungen zu überprüfen und ist dabei befugt, diese aufzuheben.
-7.0 Antragsverfahren für Ausnahmebewilligungen zu therapeutischen
-Zwecken (ATZ)
-7.1 Eine ATZ wird erst nach Eingang eines vollständig ausgefüllten Antragsformulars, dem alle einschlägigen Unterlagen beigefügt sein müssen (siehe Anhang 1 –
-TUE-Formular), geprüft. Das Antragsverfahren muss in Übereinstimmung mit den
-Grundsätzen der strikten Wahrung der ärztlichen Schweigepflicht durchgeführt
-werden.
-7.2 Die in Anhang 1 dargestellten ATZ-Antragsformulare können von Anti-DopingOrganisationen dahingehend geändert werden, dass zusätzliche Informationen
-abgefragt werden; es darf jedoch kein Abschnitt oder Unterpunkt gestrichen werden.
-7.3 Das/die ATZ-Antragsformular/e kann/können von Anti-Doping-Organisationen
-in andere Sprachen übersetzt werden; Englisch oder Französisch muss jedoch auf
-dem Antragsformular/den Antragsformularen verbleiben.
-
-31
-
-0.812.122.2
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
-
-7.4 Ein Athlet darf eine ATZ nur bei einer einzigen Anti-Doping-Organisation
-beantragen. Der Antrag muss Angaben zur Sportart des Athleten sowie gegebenenfalls zur Disziplin und zur spezifischen Position oder Funktion enthalten.
-7.5 Im Antrag müssen frühere und/oder gegenwärtig anhängige Anträge auf Erteilung einer Erlaubnis, ansonsten verbotene Wirkstoffen oder ansonsten verbotene
-Methoden anzuwenden, vermerkt sein; ausserdem müssen darin Angaben über die
-Stelle, bei welcher der Antrag eingereicht wurde, sowie über deren Entscheidung
-gemacht werden.
-7.6 Dem Antrag müssen eine umfassende Krankengeschichte sowie die Ergebnisse
-aller für den Antrag einschlägigen Untersuchungen, Laboranalysen und Bildgebungsstudien beigefügt sein.
-7.7 Zusätzliche vom ATZA der Anti-Doping-Organisation verlangte einschlägige
-Analysen, Untersuchungen oder Bildgebungsstudien werden auf Kosten des Antragstellers oder seines nationalen Sportfachverbands durchgeführt.
-7.8 Dem Antrag muss ein Attest eines einschlägig qualifizierten Arztes beigefügt
-sein, in dem die Notwendigkeit der ansonsten verbotenen Wirkstoffe oder ansonsten verbotenen Methoden bei der Behandlung des Athleten bestätigt wird und die
-Gründe dafür angegeben werden, dass eine alternative, erlaubte Medikation bei der
-Behandlung dieses Krankheitszustands nicht angewandt werden kann oder könnte.
-7.9 Dosis, Einnahmehäufigkeit, Verabreichungsweg und Dauer der Verabreichung
-der betreffenden ansonsten verbotenen Wirkstoffe oder ansonsten verbotenen Methoden müssen angegeben werden.
-7.10 Entscheidungen des ATZA sollen binnen 30 Tagen nach Eingang aller einschlägigen Unterlagen getroffen werden und sind dem Athleten schriftlich durch die
-zuständige Anti-Doping-Organisation zu übermitteln. Ist einem Athleten, welcher
-der registrierten Kontrollgruppe (Registered Testing Pool) der Anti-Doping-Organisation angehört, eine ATZ erteilt worden, so erhalten der Athlet und die WADA
-umgehend eine Genehmigung mit Angaben zur Laufzeit der Ausnahmegenehmigung und allen an die ATZ geknüpften Bedingungen.
-7.11
-
-32
-
-a)
-
-Erhält der ATZA der WADA, wie in Artikel 4.4 des Codes ausgeführt,
-von einem Athleten ein Ersuchen um Überprüfung, so kann er, wie in
-Artikel 4.4 des Codes beschrieben, eine Entscheidung über eine von einer Anti-Doping-Organisation erteilte ATZ aufheben. Der Athlet stellt
-dem ATZA der WADA alle zu einer ATZ gehörenden Informationen,
-die ursprünglich bei der Anti-Doping-Organisation eingereicht worden
-waren, zur Verfügung und entrichtet eine Antragsgebühr. Bis zum Abschluss des Überprüfungsverfahrens bleibt die ursprüngliche Entscheidung wirksam. Das Verfahren soll nicht länger als 30 Tage nach Eingang der Informationen bei der WADA dauern.
-
-b)
-
-Eine Überprüfung durch die WADA kann jederzeit erfolgen. Der
-ATZA der WADA bringt seine Überprüfung innerhalb von 30 Tagen
-zum Abschluss.
-
-Doping im Sport. Internationales Übereink.
-
-0.812.122.2
-
-7.12 Wird die Entscheidung über die Erteilung einer ATZ infolge der Überprüfung
-aufgehoben, so gilt die Aufhebung nicht rückwirkend und führt nicht zur Ungültigkeit der Ergebnisse des Athleten, die er während des Zeitraums, für welche die ATZ
-erteilt wurde, erzielt hat; die Aufhebung wird spätestens 14 Tage nach Benachrichtigung des Athleten von der Entscheidung wirksam.
-8.0 Antrag auf Ausnahmebewilligung zu therapeutischen Zwecken nach
-dem vereinfachten Verfahren
-8.1 Einige in der Liste verbotener Wirkstoffe aufgeführte Wirkstoffe werden anerkanntermassen zur Behandlung von in Athletenkreisen verbreiteten Krankheiten
-angewendet. In diesen Fällen ist ein vollständiger Antrag nach den Abschnitten 4
-und 7 nicht notwendig. Folglich wurde ein vereinfachtes Verfahren für ATZ eingeführt.
-8.2 Ausschliesslich die folgenden verbotenen Wirkstoffe beziehungsweise die
-folgenden verbotenen Methoden dürfen im Wege dieses verkürzten Verfahrens
-genehmigt werden: Beta-2-Agonisten (Formoterol, Salbutamol, Salmeterol und
-Terbutalin) durch Inhalation sowie Glucokortikoide über nicht-systemische Verabreichungswege.
-8.3 Um einen der genannten Wirkstoffe anwenden zu können, muss der Athlet der
-Anti-Doping-Organisation ein ärztliches Attest vorlegen, in dem Gründe für die
-therapeutische Notwendigkeit angegeben sind. In einem solchen ärztlichen Attest,
-wie es in Anhang 2 enthalten ist, sind die Diagnose, der Name des Medikaments, die
-Dosierung, der Verabreichungsweg und die Dauer der Behandlung anzugeben.
-Gegebenenfalls sollen zur Feststellung der Diagnose durchgeführte Tests (nicht aber
-die eigentlichen Ergebnisse oder Einzelheiten) beigefügt werden.
-8.4 Das vereinfachte Antragsverfahren umfasst Folgendes:
-a)
-
-Die Genehmigung zur Anwendung verbotener Wirkstoffe im Rahmen des
-vereinfachten Verfahrens wird bei Eingang einer vollständigen Mitteilung
-bei der Anti-Doping-Organisation wirksam. Unvollständige Mitteilungen
-müssen an den Antragsteller zurückgeschickt werden;
-
-b)
-
-die Anti-Doping-Organisation hat den Athleten unverzüglich nach Eingang
-der vollständigen Mitteilung zu informieren. Gegebenenfalls sind auch der
-internationale Sportfachverband, der nationale Sportfachverband und die nationale Anti-Doping-Organisation des Athleten entsprechend zu informieren.
-Die Anti-Doping-Organisation informiert die WADA nur bei Eingang einer
-Mitteilung eines internationalen Spitzenathleten;
-
-c)
-
-eine Mitteilung in Bezug auf eine vereinfachte ATZ wird nicht im Hinblick
-auf eine rückwirkende Genehmigung berücksichtigt, ausser in Fällen, in denen:
-– eine Notfallbehandlung oder die Behandlung einer akuten Krankheit erforderlich war; oder
-– es aufgrund aussergewöhnlicher Umstände für einen Antragsteller beziehungsweise einen ATZA an Zeit oder Gelegenheit fehlte, vor einer
-Dopingkontrolle einen Antrag zu stellen beziehungsweise zu erhalten.
-33
-
-0.812.122.2
-8.5
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
-
-a)
-
-Eine Überprüfung durch den ATZA oder den ATZA der WADA kann
-jederzeit während der Laufzeit einer vereinfachten ATZ eingeleitet
-werden.
-
-b)
-
-Verlangt ein Athlet die Überprüfung einer später verweigerten vereinfachten ATZ, so kann der ATZA der WADA zusätzliche von ihm für
-notwendig erachtete medizinische Informationen vom Athleten verlangen, deren Kosten zu Lasten des Athleten gehen sollen.
-
-8.6 Eine vereinfachte ATZ kann jederzeit vom ATZA oder vom ATZA der WADA
-widerrufen werden. Der Athlet, sein internationaler Sportfachverband sowie alle
-zuständigen Anti-Doping-Organisationen sind darüber umgehend zu benachrichtigen.
-8.7 Der Widerruf wird umgehend nach Benachrichtigung des Athleten von dieser
-Entscheidung wirksam. Der Athlet kann ungeachtet dessen nach Abschnitt 7 eine
-ATZ beantragen.
-9.0 Clearingstelle
-9.1 Die Anti-Doping-Organisationen sind verpflichtet, der WADA alle nach Abschnitt 7 ausgestellten ATZ mit allen sie unterstützenden Unterlagen zur Verfügung
-zu stellen.
-9.2 In Bezug auf vereinfachte ATZ stellen die Anti-Doping-Organisationen der
-WADA die von internationalen Spitzenathleten eingereichten und nach Abschnitt
-8.4 ausgestellten medizinischen Anträge zur Verfügung.
-9.3 Die Clearingstelle gewährleistet die Einhaltung strenger Vertraulichkeit in
-Bezug auf alle medizinischen Informationen.
-
-34
-
-0.812.122.2
-
-Doping im Sport. Internationales Übereink.
-
-Geltungsbereich am 28. August 20139
+Geltungsbereich am 5. Mai 20147
 Vertragsstaaten
 
 Ratifikation
@@ -1824,13 +989,13 @@ Dominikanische Republik
 2012
 1. November 2012
 
-9
+7
 
-AS 2009 521, 2010 245 3167, 2011 3777, 2012 2377 und 2013 3019.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+Diese Veröffentlichung ergänzt die früheren in AS 2009 521, 2010 245 3167, 2011 3777,
+2012 2377, 2013 3019 und 2014 1199. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
-35
+21
 
 0.812.122.2
 
@@ -1880,14 +1045,13 @@ Katar
 Kenia
 Kirgisistan
 Kolumbien
+Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)
 Korea (Süd-)
 Kroatien
 Kuba
 Kuwait
-Lesotho
-Lettland
 
 22. März
 2007 B
@@ -1952,6 +1116,7 @@ Lettland
 2011 B
 31. August
 2009
+23. September 2013
 28. September 2010
 19. Oktober
 2010 B
@@ -1963,10 +1128,6 @@ Lettland
 2008 B
 13. August
 2007 B
-31. Juli
-2012 B
-10. April
-2006 B
 
 1. Mai
 2007
@@ -2037,6 +1198,7 @@ Lettland
 2011
 1. Oktober
 2009
+1. November 2013
 1. November 2010
 1. Dezember 2010
 1. April
@@ -2044,11 +1206,8 @@ Lettland
 1. Dezember 2007
 1. September 2008
 1. September 2007
-1. September 2012
-1. Februar
-2007
 
-36
+22
 
 0.812.122.2
 
@@ -2061,6 +1220,8 @@ Beitritt (B)
 
 Inkrafttreten
 
+Lesotho
+Lettland
 Liberia
 Libyen
 Litauen
@@ -2103,8 +1264,11 @@ Peru
 Philippinen
 Polen
 Portugal
-Ruanda
 
+31. Juli
+2012 B
+10. April
+2006 B
 6. Oktober
 2011
 30. Mai
@@ -2149,6 +1313,9 @@ Ruanda
 12. Mai
 2009
 
+1. September 2012
+1. Februar
+2007
 1. Dezember 2011
 1. Juli
 2007
@@ -2226,8 +1393,6 @@ Ruanda
 2007 B
 30. April
 2007
-12. April
-2010
 
 12. Mai
 2009
@@ -2256,10 +1421,8 @@ Ruanda
 2007
 1. Juni
 2007
-1. Juni
-2010
 
-37
+23
 
 0.812.122.2
 
@@ -2272,6 +1435,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Ruanda
 Rumänien
 Russland
 Sambia
@@ -2307,6 +1471,7 @@ Tschechische Republik
 Tunesien
 Türkei
 Turkmenistan
+Tuvalu
 Uganda
 Ukraine
 Ungarn
@@ -2315,8 +1480,9 @@ Usbekistan
 Vanuatu
 Venezuela
 Vereinigte Arabische Emirate
-Vereinigte Staaten*
 
+12. April
+2010
 23. Oktober
 2006
 29. Dezember 2006
@@ -2374,6 +1540,7 @@ Vereinigte Staaten*
 9. Juni
 2009
 3. November 2010
+6. September 2013
 27. Oktober
 2008 B
 8. November 2006
@@ -2389,9 +1556,9 @@ Vereinigte Staaten*
 2009
 4. August
 2009 B
-25. August
-2008
 
+1. Juni
+2010
 1. Februar
 2007
 1. Februar
@@ -2456,6 +1623,7 @@ Vereinigte Staaten*
 2009
 1. Januar
 2011
+1. November 2013
 1. Dezember 2008
 1. Februar
 2007
@@ -2471,10 +1639,8 @@ Vereinigte Staaten*
 2009
 1. Oktober
 2009
-1. Oktober
-2008
 
-38
+24
 
 0.812.122.2
 
@@ -2485,6 +1651,7 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Vereinigte Staaten*
 Vereinigtes Königreich
 Bermudas
 Britische Jungferninseln
@@ -2496,6 +1663,7 @@ Kaimaninseln
 Vietnam
 Zypern
 
+25. August
 25. April
 25. April
 31. Mai
@@ -2514,6 +1682,7 @@ b
 
 Inkrafttreten
 
+2008
 2006
 2006
 2011
@@ -2525,6 +1694,8 @@ Inkrafttreten
 2009 B
 2009
 
+1. Oktober
+2008
 1. Februar
 2007
 1. Februar
@@ -2551,10 +1722,10 @@ und englischen Texte können auf der Internetseite der Organisation der Vereinte
 Das Übereinkommen gilt nicht für Grönland und die Färöer Inseln.
 Das Übereinkommen gilt nicht für Tokelau.
 
-39
+25
 
 0.812.122.2
 
-40
+26
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
