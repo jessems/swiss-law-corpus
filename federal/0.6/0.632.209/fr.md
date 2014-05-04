@@ -4,8 +4,8 @@ sr: "0.632.209"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/97"
 title: "Accord du 30 novembre 1999 instituant le Centre consultatif sur la législation de l'OMC (avec annexes)"
 lang: "fr"
-version: "2011-04-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/97/20110418/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-97-20110418-fr-pdf-a.pdf"
+version: "2014-05-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/97/20140505/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-97-20140505-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
