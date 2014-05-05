@@ -4,8 +4,8 @@ sr: "916.121.100"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/82"
 title: "Verordnung des BLW vom 12. Januar 2000 über die Festlegung von Perioden und Fristen sowie die Freigabe von Zollkontingentsteilmengen für die Einfuhr von frischem Gemüse, frischem Obst und von frischen Schnittblumen (VEAGOG-Freigabeverordnung)"
 lang: "de"
-version: "2014-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/82/20140401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-82-20140401-de-pdf-a.pdf"
+version: "2014-05-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/82/20140506/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-82-20140506-de-pdf-a.pdf"
 format: "pdf"
 ---
 
