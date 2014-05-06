@@ -4,8 +4,8 @@ sr: "0.211.232.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/381"
 title: "Convention du 13 janvier 2000 sur la protection internationale des adultes"
 lang: "fr"
-version: "2012-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/381/20120228/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-381-20120228-fr-pdf-a.pdf"
+version: "2014-05-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/381/20140507/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-381-20140507-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 21 décembre 20071
 Instrument de ratification déposé par la Suisse le 27 mars 2009
 Entrée en vigueur pour la Suisse le 1er juillet 2009
 
-(Etat le 28 février 2012)
+(Etat le 7 mai 2014)
 
 Les Etats signataires de la présente Convention,
 considérant qu’il convient d’assurer dans les situations à caractère international la
@@ -459,6 +459,7 @@ Art. 33
 1. Lorsque l’autorité compétente en vertu des art. 5 à 8 envisage le placement de
 l’adulte dans un établissement ou tout autre lieu où sa protection peut être assurée, et
 que ce placement aura lieu dans un autre Etat contractant, elle consulte au préalable
+l’Autorité centrale ou une autre autorité compétente de ce dernier Etat. Elle lui
 
 9
 
@@ -466,7 +467,6 @@ que ce placement aura lieu dans un autre Etat contractant, elle consulte au pré
 
 Droit des personnes, de la famille et des successions. Droits réels
 
-l’Autorité centrale ou une autre autorité compétente de ce dernier Etat. Elle lui
 communique à cet effet un rapport sur l’adulte et les motifs de sa proposition sur le
 placement.
 2. La décision de placement ne peut être prise dans l’Etat requérant si l’Autorité
@@ -496,12 +496,6 @@ des accords en vue de favoriser dans leurs rapports réciproques l’application
 présent chapitre. Les Etats qui ont conclu de tels accords en transmettront une copie
 au dépositaire de la Convention.
 
-10
-
-Protection internationale des adultes. Conv.
-
-0.211.232.1
-
 Chapitre VI
 Dispositions générales
 Art. 38
@@ -509,6 +503,12 @@ Art. 38
 prise ou un pouvoir de représentation confirmé peuvent délivrer à toute personne à
 qui est confiée la protection de la personne ou des biens de l’adulte, à sa demande,
 un certificat indiquant sa qualité et les pouvoirs qui lui sont conférés.
+10
+
+Protection internationale des adultes. Conv.
+
+0.211.232.1
+
 2. La qualité et les pouvoirs indiqués par le certificat sont tenus pour établis, à la
 date du certificat, sauf preuve contraire.
 3. Chaque Etat contractant désigne les autorités habilitées à établir le certificat.
@@ -531,13 +531,6 @@ Convention ou de l’adhésion à celle-ci. Les modifications de ces désignatio
 également communiquées au Bureau Permanent.
 2. La déclaration mentionnée à l’art. 32, par. 2, est faite au dépositaire de la
 Convention.
-
-11
-
-0.211.232.1
-
-Droit des personnes, de la famille et des successions. Droits réels
-
 Art. 44
 Un Etat contractant dans lequel des systèmes de droit ou des ensembles de règles
 différents s’appliquent en matière de protection de la personne ou des biens de
@@ -547,7 +540,11 @@ Au regard d’un Etat dans lequel deux ou plusieurs systèmes de droit ou ensemb
 de règles ayant trait aux questions régies par la présente Convention s’appliquent
 dans des unités territoriales différentes:
 
-12
+11
+
+0.211.232.1
+
+Droit des personnes, de la famille et des successions. Droits réels
 
 a)
 
@@ -603,15 +600,14 @@ j)
 toute référence aux organismes ou autorités de cet Etat, autres que les Autorités centrales, vise les organismes ou autorités habilités à agir dans l’unité
 territoriale concernée.
 
-Protection internationale des adultes. Conv.
-
-0.211.232.1
-
 Art. 46
 Pour identifier la loi applicable en vertu du chap. III, lorsqu’un Etat comprend deux
 ou plusieurs unités territoriales dont chacune a son propre système de droit ou un
 ensemble de règles ayant trait aux questions régies par la présente Convention, les
 règles suivantes s’appliquent:
+
+12
+
 a)
 
 en présence de règles en vigueur dans cet Etat identifiant l’unité territoriale
@@ -621,6 +617,10 @@ b)
 
 en l’absence de telles règles, la loi de l’unité territoriale définie selon les
 dispositions de l’art. 45 s’applique.
+
+Protection internationale des adultes. Conv.
+
+0.211.232.1
 
 Art. 47
 Pour identifier la loi applicable en vertu du chap. III, lorsqu’un Etat comprend deux
@@ -657,13 +657,6 @@ Convention.
 4. Les paragraphes précédents s’appliquent également aux lois uniformes reposant
 sur l’existence entre les Etats concernés de liens spéciaux, notamment de nature
 régionale.
-
-13
-
-0.211.232.1
-
-Droit des personnes, de la famille et des successions. Droits réels
-
 Art. 50
 1. La Convention ne s’applique qu’aux mesures prises dans un Etat après l’entrée en
 vigueur de la Convention pour cet Etat.
@@ -672,6 +665,13 @@ après son entrée en vigueur dans les rapports entre l’Etat où les mesures o
 prises et l’Etat requis.
 3. La Convention s’applique à compter de son entrée en vigueur dans un Etat
 contractant aux pouvoirs de représentation conférés antérieurement dans des conditions correspondant à celles prévues à l’art. 15.
+
+13
+
+0.211.232.1
+
+Droit des personnes, de la famille et des successions. Droits réels
+
 Art. 51
 1. Toute communication à l’Autorité centrale ou à toute autre autorité d’un Etat
 contractant est adressée dans la langue originale et accompagnée d’une traduction
@@ -698,12 +698,6 @@ vertu de l’art. 57, par. 1.
 3. L’adhésion n’aura d’effet que dans les rapports entre l’Etat adhérant et les Etats
 contractants qui n’auront pas élevé d’objection à son encontre dans les six mois
 après la réception de la notification prévue à l’art. 59, let. b). Une telle objection
-14
-
-Protection internationale des adultes. Conv.
-
-0.211.232.1
-
 pourra également être élevée par tout Etat au moment d’une ratification, acceptation
 ou approbation de la Convention, postérieure à l’adhésion. Ces objections seront
 notifiées au dépositaire.
@@ -713,6 +707,12 @@ systèmes de droit différents s’appliquent aux matières régies par la prés
 l’approbation ou de l’adhésion, déclarer que la Convention s’appliquera à toutes ses
 unités territoriales ou seulement à l’une ou à plusieurs d’entre elles, et pourra à tout
 moment modifier cette déclaration en faisant une nouvelle déclaration.
+14
+
+Protection internationale des adultes. Conv.
+
+0.211.232.1
+
 2. Ces déclarations seront notifiées au dépositaire et indiqueront expressément les
 unités territoriales auxquelles la Convention s’applique.
 3. Si un Etat ne fait pas de déclaration en vertu du présent article, la Convention
@@ -747,12 +747,6 @@ c)
 
 pour les unités territoriales auxquelles la Convention a été étendue conformément à l’art. 55, le premier jour du mois suivant l’expiration d’une période de trois mois après la notification visée dans cet article.
 
-15
-
-0.211.232.1
-
-Droit des personnes, de la famille et des successions. Droits réels
-
 Art. 58
 1. Tout Etat Partie à la Convention pourra dénoncer celle-ci par une notification
 adressée par écrit au dépositaire. La dénonciation pourra se limiter à certaines unités
@@ -762,6 +756,13 @@ période de douze mois après la date de réception de la notification par le d�
 Lorsqu’une période plus longue pour la prise d’effet de la dénonciation est spécifiée
 dans la notification, la dénonciation prendra effet à l’expiration de la période en
 question.
+
+15
+
+0.211.232.1
+
+Droit des personnes, de la famille et des successions. Droits réels
+
 Art. 59
 Le dépositaire notifiera aux Etats membres de la Conférence de La Haye de droit
 international privé, ainsi qu’aux Etats qui auront adhéré conformément aux dispositions de l’art. 54:
@@ -806,7 +807,7 @@ Protection internationale des adultes. Conv.
 
 0.211.232.1
 
-Autorités centrales2
+Autorités centrales suisses2
 Autorité centrale fédérale
 Office fédéral de la Justice
 Unité Droit international privé
@@ -829,46 +830,56 @@ RO 2012 1555
 
 Droit des personnes, de la famille et des successions. Droits réels
 
-Champ d’application le 28 février 20123
+Champ d’application le 7 mai 20143
 Etats parties
 
+Ratification
+
+Ratification Entrée en vigueur
+Adhésion (A)
+
 Allemagne*
-Estonie
+Autriche*
+Estonie*
 Finlande
 France*
+République tchèque*
 Royaume-Uni*
 Suisse
 
-Ratification
-
-Ratification
-Adhésion (A) Entrée en vigueur
-
 3 avril
+9 octobre
 13 décembre
 19 novembre
 18 septembre
+18 avril
 5 novembre
 27 mars
 
 2007
+2013
 2010 A
 2010
 2008
+2012
 2003
 2009
 
 1er janvier
+1er février
 1er novembre
 1er mars
 1er janvier
+1er août
 1er janvier
 1er juillet
 
 2009
+2014
 2011
 2011
 2009
+2012
 2009
 2009
 
@@ -876,13 +887,13 @@ Adhésion (A) Entrée en vigueur
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet de la Conférence de la Haye:
-www.hcch.net ou obtenus à la Direction du droit international public (DDIP), Section des
-traités internationaux, 3003 Berne.
+anglais peuvent être consultés à l’adresse du site Internet de la Conférence de La Haye:
+http://hcch.e-vision.nl/index_fr.php ou obtenus à la Direction du droit international public
+(DDIP), Section des traités internationaux, 3003 Berne.
 
 3
 
-RO 2009 3123 et 2012 1555. Une version du champ d’application mise à jour est publiée
-sur le site web du DFAE (www.dfae.admin.ch/traites).
+RO 2009 3123, 2012 1555, 2014 1157. Une version du champ d’application mise à jour
+est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
 
 18
