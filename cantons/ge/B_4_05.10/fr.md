@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2014-04-23"
-source: "https://www.lexfind.ch/tolv/169790/fr"
+version: "2014-05-07"
+source: "https://www.lexfind.ch/tolv/169791/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -182,7 +182,9 @@ a) le secrétariat général, qui comprend :
 5° la direction juridique,
 6° la direction administrative,
 7° la cellule communication,
-8° le délégué aux violences domestiques;
+8° le délégué aux violences domestiques,
+9° le service de la promotion économique, (3)
+10° le service du commerce; (3)
 b) le corps de police, qui comprend :
 1° la gendarmerie,
 2° la police judiciaire,
@@ -213,20 +215,17 @@ d) l'office cantonal de la population et des migrations, qui comprend :
 4° le service asile et départs,
 5° le service de l’état civil;
 e) l'office cantonal de la protection de la population et des affaires militaires, qui comprend :
+
 1° le service de la protection de la population et de l’obligation de servir,
 2° le centre d’instruction feu et protection civile,
-
 3° le service de la sécurité incendie et technique,
 4° le centre de la logistique civile et militaire;
 f) l’office cantonal de l’inspection et des relations du travail, qui comprend :
 1° le service de la main-d’œuvre étrangère,
 2° le service de l’inspection du travail,
-3° le service du travail au noir;
-g) la direction générale des affaires économiques, qui comprend :
-1° le service de la promotion économique,
-2° le service du commerce,
-3° les registres du commerce et des régimes matrimoniaux,
-4° l’office cantonal de l’approvisionnement économique du pays;
+3° le service du travail au noir,
+4° le registre du commerce;(3)
+g) (3)
 h) la direction générale des systèmes d’information, qui comprend :
 1° la direction des services aux clients,
 2° la direction des infrastructures,
@@ -410,10 +409,13 @@ Entrée en vigueur
 26.03.2014
 
 16.04.2014
+30.04.2014
 
 23.04.2014
+07.05.2014
 
 Modifications :
 1. n. : (d. : 5/1c 6°-10° >> 5/1c 7°-11°)
 5/1c 6°
 2. n.t. : 7/1d
+3. n. : 5/1a 9°, 5/1a 10°, 5/1f 4°; a. : 5/1g
