@@ -4,8 +4,8 @@ sr: "0.211.232.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/381"
 title: "Convenzione del 13 gennaio 2000 sulla protezione internazionale degli adulti"
 lang: "it"
-version: "2012-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/381/20120228/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-381-20120228-it-pdf-a.pdf"
+version: "2014-05-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/381/20140507/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-381-20140507-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 21 dicembre 20072
 Ratificata dalla Svizzera con strumento depositato il 27 marzo 2009
 Entrata in vigore per la Svizzera il 1° luglio 2009
 
-(Stato 28 febbraio 2012)
+(Stato 7 maggio 2014)
 
 Gli Stati firmatari della presente Convenzione,
 considerando che, nelle situazioni a carattere internazionale, è opportuno rafforzare
@@ -807,8 +807,7 @@ Protezione internazionale degli adulti. Conv.
 
 0.211.232.1
 
-Autorità centrali3
-Svizzera
+Autorità centrali della Svizzera3
 Autorità centrale federale
 Ufficio federale di giustizia
 Settore Diritto internazionale privato
@@ -817,6 +816,7 @@ Bundesrain 20
 Telefono: 0041 31 323 88 64
 Fax: 0041 31 322 78 64
 Email: kindesschutz@bj.admin.ch
+
 Autorità centrali cantonali
 www.ejpd.admin.ch/content/dam/data/gesellschaft/internationaler_
 erwachsenenschutz/adressliste-zentralbehoerde-f.pdf
@@ -831,19 +831,23 @@ RU 2012 1555
 
 Diritto delle persone, di famiglia e successorio. Diritti reali
 
-Campo d’applicazione il 28 febbraio 20124
+Campo d’applicazione il 7 maggio 20144
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
-Estonia
+Austria*
+Ceca, Repubblica*
+Estonia*
 Finlandia
 Francia*
 Germania*
 Regno Unito*
 Svizzera
 
+9 ottobre
+18 aprile
 13 dicembre
 19 novembre
 18 settembre
@@ -853,6 +857,8 @@ Svizzera
 
 Entrata in vigore
 
+2013
+2012
 2010 A
 2010
 2008
@@ -860,31 +866,27 @@ Entrata in vigore
 2003
 2009
 
-1° novembre
+1° febbraio 2014
+1° agosto
+2012
+1° novembre 2011
 1° marzo
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-
 2011
-2011
-2009
-2009
-2009
-2009
+1° gennaio 2009
+1° gennaio 2009
+1° gennaio 2009
+1° gennaio 2009
 
 *
 
-Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
-può essere consultato sul sito Internet della Conferenza dell’Aja:
-www.hcch.net oppure ottenuto presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet della Conferenza
+dell’Aja: http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione del
+diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 4
 
-RU 2009 3123 e 2012 1555.
+RU 2009 3107, 2012 1555 e 2014 1157
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 

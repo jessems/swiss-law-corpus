@@ -4,8 +4,8 @@ sr: "0.211.232.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/381"
 title: "Übereinkommen vom 13. Januar 2000 über den internationalen Schutz von Erwachsenen"
 lang: "de"
-version: "2012-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/381/20120228/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-381-20120228-de-pdf-a.pdf"
+version: "2014-05-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/381/20140507/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-381-20140507-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 21. Dezember 20072
 Ratifikationsurkunde von der Schweiz hinterlegt am 27. März 2009
 In Kraft getreten für die Schweiz am 1. Juli 2009
 
-(Stand am 28. Februar 2012)
+(Stand am 7. Mai 2014)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in der Erwägung, dass es erforderlich ist, bei internationalen Sachverhalten den
@@ -72,8 +72,7 @@ die Anerkennung und Vollstreckung der Schutzmassnahmen in allen Vertragsstaaten 
 
 e)
 
-die zur Verwirklichung der Ziele dieses Übereinkommens notwendige
-Zusammenarbeit zwischen den Behörden der Vertragsstaaten einzurichten.
+die zur Verwirklichung der Ziele dieses Übereinkommens notwendige Zusammenarbeit zwischen den Behörden der Vertragsstaaten einzurichten.
 
 Art. 2
 (1) Im Sinn dieses Übereinkommens ist ein Erwachsener eine Person, die das
@@ -91,8 +90,7 @@ Schutzordnung;
 
 b)
 
-die Unterstellung des Erwachsenen unter den Schutz eines Gerichts oder
-einer Verwaltungsbehörde;
+die Unterstellung des Erwachsenen unter den Schutz eines Gerichts oder einer Verwaltungsbehörde;
 
 c)
 
@@ -101,13 +99,11 @@ die Vormundschaft, die Beistandschaft3 und entsprechende Einrichtungen;
 d)
 
 die Bestimmung und den Aufgabenbereich jeder Person oder Stelle, die für
-die Person oder das Vermögen des Erwachsenen verantwortlich ist, den
-Erwachsenen vertritt oder ihm beisteht;
+die Person oder das Vermögen des Erwachsenen verantwortlich ist, den Erwachsenen vertritt oder ihm beisteht;
 
 e)
 
-die Unterbringung des Erwachsenen in einer Einrichtung oder an einem
-anderen Ort, an dem Schutz gewährt werden kann;
+die Unterbringung des Erwachsenen in einer Einrichtung oder an einem anderen Ort, an dem Schutz gewährt werden kann;
 
 f)
 
@@ -137,7 +133,7 @@ einer ähnlichen Beziehung sowie die Trennung;
 
 Deutschland (DE), Österreich (AT): Pflegschaft
 
-Internationaler Schutz von Erwachsenen
+Internationaler Schutz von Erwachsenen. Übereink.
 
 0.211.232.1
 
@@ -156,8 +152,7 @@ auf die soziale Sicherheit,
 
 f)
 
-auf öffentliche Massnahmen allgemeiner Art in Angelegenheiten der
-Gesundheit;
+auf öffentliche Massnahmen allgemeiner Art in Angelegenheiten der Gesundheit;
 
 g)
 
@@ -169,8 +164,7 @@ auf Entscheidungen über Asylrecht und Einwanderung;
 
 i)
 
-auf Massnahmen, die allein auf die Wahrung der öffentlichen Sicherheit
-gerichtet sind.
+auf Massnahmen, die allein auf die Wahrung der öffentlichen Sicherheit gerichtet sind.
 
 (2) Absatz 1 berührt in den dort erwähnten Bereichen nicht die Berechtigung einer
 Person, als Vertreter des Erwachsenen zu handeln.
@@ -257,14 +251,13 @@ sie mit den Massnahmen vereinbar sind, die von den nach den Artikeln 5–8 zust�
 
 4
 
-Internationaler Schutz von Erwachsenen
+Internationaler Schutz von Erwachsenen. Übereink.
 
 0.211.232.1
 
 Art. 10
 (1) In allen dringenden Fällen sind die Behörden jedes Vertragsstaats, in dessen
-Hoheitsgebiet sich der Erwachsene oder ihm gehörendes Vermögen befindet,
-zuständig, die erforderlichen Schutzmassnahmen zu treffen.
+Hoheitsgebiet sich der Erwachsene oder ihm gehörendes Vermögen befindet, zuständig, die erforderlichen Schutzmassnahmen zu treffen.
 (2) Massnahmen nach Absatz 1, die in Bezug auf einen Erwachsenen mit gewöhnlichem Aufenthalt in einem Vertragsstaat getroffen wurden, treten ausser Kraft,
 sobald die nach den Artikeln 5–9 zuständigen Behörden die durch die Umstände
 gebotenen Massnahmen getroffen haben.
@@ -345,7 +338,7 @@ oder hätte wissen müssen, dass sich diese Vertretungsmacht nach diesem Recht
 bestimmte.
 6
 
-Internationaler Schutz von Erwachsenen
+Internationaler Schutz von Erwachsenen. Übereink.
 
 0.211.232.1
 
@@ -377,11 +370,8 @@ oder in Übereinstimmung mit Kapitel II zuständig war;
 
 b)
 
-wenn die Massnahme, ausser in dringenden Fällen, im Rahmen eines
-Gerichts- oder Verwaltungsverfahrens getroffen wurde, ohne dass dem
-Erwachsenen die Möglichkeit eingeräumt worden war, gehört zu werden,
-und dadurch gegen wesentliche Verfahrensgrundsätze des ersuchten Staates
-verstossen wurde;
+wenn die Massnahme, ausser in dringenden Fällen, im Rahmen eines Gerichts- oder Verwaltungsverfahrens getroffen wurde, ohne dass dem Erwachsenen die Möglichkeit eingeräumt worden war, gehört zu werden, und
+dadurch gegen wesentliche Verfahrensgrundsätze des ersuchten Staates verstossen wurde;
 
 c)
 
@@ -398,8 +388,7 @@ Personen-, Familien-, Erb- und Sachenrecht
 d)
 
 wenn die Massnahme mit einer später in einem Nichtvertragsstaat, der nach
-den Artikeln 5–9 zuständig gewesen wäre, getroffenen Massnahme unvereinbar ist, sofern die spätere Massnahme die für ihre Anerkennung im
-ersuchten Staat erforderlichen Voraussetzungen erfüllt;
+den Artikeln 5–9 zuständig gewesen wäre, getroffenen Massnahme unvereinbar ist, sofern die spätere Massnahme die für ihre Anerkennung im ersuchten Staat erforderlichen Voraussetzungen erfüllt;
 
 e)
 
@@ -412,8 +401,7 @@ entschieden wird. Das Verfahren bestimmt sich nach dem Recht des ersuchten
 Staates.
 Art. 24
 Die Behörde des ersuchten Staates ist an die Tatsachenfeststellungen gebunden, auf
-welche die Behörde des Staates, in dem die Massnahme getroffen wurde, ihre
-Zuständigkeit gestützt hat.
+welche die Behörde des Staates, in dem die Massnahme getroffen wurde, ihre Zuständigkeit gestützt hat.
 Art. 25
 (1) Erfordern die in einem Vertragsstaat getroffenen und dort vollstreckbaren Massnahmen in einem anderen Vertragsstaat Vollstreckungshandlungen, so werden sie
 auf Antrag jeder betroffenen Partei nach dem im Recht dieses Staates vorgesehenen
@@ -433,7 +421,7 @@ Beachtung der darin vorgesehenen Grenzen.
 
 8
 
-Internationaler Schutz von Erwachsenen
+Internationaler Schutz von Erwachsenen. Übereink.
 
 0.211.232.1
 
@@ -491,17 +479,14 @@ anderen Vertragsstaats ersuchen, ihnen bei der Durchführung der nach diesem
 Übereinkommen getroffenen Schutzmassnahmen Hilfe zu leisten.
 Art. 33
 (1) Erwägt die nach den Artikeln 5–8 zuständige Behörde die Unterbringung des
-Erwachsenen in einer Einrichtung oder an einem anderen Ort, an dem Schutz
-gewährt werden kann, und soll er in einem anderen Vertragsstaat untergebracht
-werden, so zieht sie vorher die Zentrale Behörde oder eine andere zuständige
-Behörde dieses Staates zu Rate. Zu diesem Zweck übermittelt sie ihr einen Bericht
-über den Erwachsenen und die Gründe ihres Vorschlags zur Unterbringung.
+Erwachsenen in einer Einrichtung oder an einem anderen Ort, an dem Schutz gewährt werden kann, und soll er in einem anderen Vertragsstaat untergebracht werden, so zieht sie vorher die Zentrale Behörde oder eine andere zuständige Behörde
+dieses Staates zu Rate. Zu diesem Zweck übermittelt sie ihr einen Bericht über den
+Erwachsenen und die Gründe ihres Vorschlags zur Unterbringung.
 (2) Die Entscheidung über die Unterbringung kann im ersuchenden Staat nicht
 getroffen werden, wenn sich die Zentrale Behörde oder eine andere zuständige
 Behörde des ersuchten Staates innerhalb einer angemessenen Frist dagegen ausspricht.
 Art. 34
-Ist der Erwachsene einer schweren Gefahr ausgesetzt, so benachrichtigen die
-zuständigen Behörden des Vertragsstaats, in dem Massnahmen zum Schutz dieses
+Ist der Erwachsene einer schweren Gefahr ausgesetzt, so benachrichtigen die zuständigen Behörden des Vertragsstaats, in dem Massnahmen zum Schutz dieses
 Erwachsenen getroffen wurden oder in Betracht gezogen werden, sofern sie über
 den Wechsel des Aufenthaltsorts in einen anderen Staat oder die dortige Anwesenheit des Erwachsenen unterrichtet sind, die Behörden dieses Staates von der Gefahr
 und den getroffenen oder in Betracht gezogenen Massnahmen.
@@ -518,7 +503,7 @@ Kapitels entstehen.
 
 10
 
-Internationaler Schutz von Erwachsenen
+Internationaler Schutz von Erwachsenen. Übereink.
 
 0.211.232.1
 
@@ -597,8 +582,8 @@ Gebietseinheit zu verstehen;
 d)
 
 auf den Staat, dem der Erwachsene angehört, als Verweisung auf die von
-dem Recht dieses Staates bestimmte Gebietseinheit oder, wenn solche
-Regeln fehlen, als Verweisung auf die Gebietseinheit zu verstehen, mit welcher der Erwachsene die engste Verbindung hat;
+dem Recht dieses Staates bestimmte Gebietseinheit oder, wenn solche Regeln fehlen, als Verweisung auf die Gebietseinheit zu verstehen, mit welcher
+der Erwachsene die engste Verbindung hat;
 
 e)
 
@@ -609,7 +594,7 @@ Verweisung:
 gewählt hat, ohne eine bestimmte Gebietseinheit innerhalb des Staates
 anzugeben;
 
-Internationaler Schutz von Erwachsenen
+Internationaler Schutz von Erwachsenen. Übereink.
 
 0.211.232.1
 
@@ -645,13 +630,11 @@ Hat ein Staat zwei oder mehr Gebietseinheiten mit eigenen Rechtssystemen oder
 Gesamtheiten von Regeln für die in diesem Übereinkommen geregelten Angelegenheiten, so gilt zur Bestimmung des nach Kapitel III anzuwendenden Rechts Folgendes:
 a)
 
-Sind in diesem Staat Regeln in Kraft, die das Recht einer bestimmten
-Gebietseinheit für anwendbar erklären, so ist das Recht dieser Einheit anzuwenden.
+Sind in diesem Staat Regeln in Kraft, die das Recht einer bestimmten Gebietseinheit für anwendbar erklären, so ist das Recht dieser Einheit anzuwenden.
 
 b)
 
-Fehlen solche Regeln, so ist das Recht der in Artikel 45 bestimmten
-Gebietseinheit anzuwenden.
+Fehlen solche Regeln, so ist das Recht der in Artikel 45 bestimmten Gebietseinheit anzuwenden.
 
 Art. 47
 Hat ein Staat zwei oder mehr Rechtssysteme oder Gesamtheiten von Regeln, die auf
@@ -664,8 +647,7 @@ anzuwenden ist, so ist dieses anzuwenden.
 
 b)
 
-Fehlen solche Regeln, so ist das Rechtssystem oder die Gesamtheit von
-Regeln anzuwenden, mit denen der Erwachsene die engste Verbindung hat.
+Fehlen solche Regeln, so ist das Rechtssystem oder die Gesamtheit von Regeln anzuwenden, mit denen der Erwachsene die engste Verbindung hat.
 
 13
 
@@ -703,7 +685,7 @@ solche Übersetzung nur schwer erhältlich ist, von einer Übersetzung ins Franz
 
 14
 
-Internationaler Schutz von Erwachsenen
+Internationaler Schutz von Erwachsenen. Übereink.
 
 0.211.232.1
 
@@ -735,12 +717,9 @@ Zeitpunkt erhoben werden, in dem er dieses Übereinkommen ratifiziert, annimmt
 oder genehmigt. Die Einsprüche werden dem Depositar notifiziert.
 Art. 55
 (1) Ein Staat, der aus zwei oder mehr Gebietseinheiten besteht, in denen für die in
-diesem Übereinkommen behandelten Angelegenheiten unterschiedliche Rechtssysteme gelten, kann bei der Unterzeichnung, der Ratifikation, der Annahme, der
-Genehmigung oder dem Beitritt erklären, dass das Übereinkommen auf alle seine
+diesem Übereinkommen behandelten Angelegenheiten unterschiedliche Rechtssysteme gelten, kann bei der Unterzeichnung, der Ratifikation, der Annahme, der Genehmigung oder dem Beitritt erklären, dass das Übereinkommen auf alle seine
 Gebietseinheiten oder nur auf eine oder mehrere davon erstreckt wird; er kann diese
 Erklärung durch Abgabe einer neuen Erklärung jederzeit ändern.
-(2) Jede derartige Erklärung wird dem Depositar unter ausdrücklicher Bezeichnung
-der Gebietseinheiten notifiziert, auf die dieses Übereinkommen angewendet wird.
 
 15
 
@@ -748,6 +727,8 @@ der Gebietseinheiten notifiziert, auf die dieses Übereinkommen angewendet wird.
 
 Personen-, Familien-, Erb- und Sachenrecht
 
+(2) Jede derartige Erklärung wird dem Depositar unter ausdrücklicher Bezeichnung
+der Gebietseinheiten notifiziert, auf die dieses Übereinkommen angewendet wird.
 (3) Gibt ein Staat keine Erklärung nach diesem Artikel ab, so ist dieses Übereinkommen auf sein gesamtes Hoheitsgebiet anzuwenden.
 Art. 56
 (1) Jeder Staat kann spätestens bei der Ratifikation, der Annahme, der Genehmigung oder dem Beitritt oder bei der Abgabe einer Erklärung nach Artikel 55 den in
@@ -780,15 +761,14 @@ jenem Artikel vorgesehenen Notifikation folgt.
 
 Art. 58
 (1) Jeder Vertragsstaat kann dieses Übereinkommen durch eine an den Depositar
-gerichtete schriftliche Notifikation kündigen. Die Kündigung kann sich auf
-bestimmte Gebietseinheiten beschränken, auf die das Übereinkommen angewendet
+gerichtete schriftliche Notifikation kündigen. Die Kündigung kann sich auf bestimmte Gebietseinheiten beschränken, auf die das Übereinkommen angewendet
 wird.
 (2) Die Kündigung wird am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von zwölf Monaten nach Eingang der Ratifikation beim Depositar folgt. Ist
 in der Notifikation für das Wirksamwerden der Kündigung ein längerer Zeitabschnitt angegeben, so wird die Kündigung nach Ablauf des entsprechenden Zeitabschnitts wirksam.
 
 16
 
-Internationaler Schutz von Erwachsenen
+Internationaler Schutz von Erwachsenen. Übereink.
 
 0.211.232.1
 
@@ -836,7 +816,7 @@ wird.
 
 Personen-, Familien-, Erb- und Sachenrecht
 
-Zentrale Behörden6
+Zentrale Behörden der Schweiz6
 Zentrale Behörde des Bundes
 Bundesamt für Justiz
 Fachbereich Internationales Privatrecht
@@ -845,6 +825,7 @@ Bundesrain 20
 Telefon: 031 323 88 64
 Telefax: 031 322 78 64
 Email: kindesschutz@bj.admin.ch
+
 Zentrale Behörden der Kantone
 www.ejpd.admin.ch/content/dam/data/gesellschaft/internationaler_
 erwachsenenschutz/adressliste-zentralbehoerde-d.pdf
@@ -857,9 +838,9 @@ AS 2012 1555
 
 0.211.232.1
 
-Internationaler Schutz von Erwachsenen
+Internationaler Schutz von Erwachsenen. Übereink.
 
-Geltungsbereich am 28. Februar 20127
+Geltungsbereich am 7. Mai 20147
 Vertragsstaaten
 
 Ratifikation
@@ -868,10 +849,12 @@ Beitritt (B)
 Inkrafttreten
 
 Deutschland*
-Estland
+Estland*
 Finnland
 Frankreich*
+Österreich*
 Schweiz
+Tschechische Republik*
 Vereinigtes Königreich*
 
 3. April
@@ -879,8 +862,12 @@ Vereinigtes Königreich*
 13. Dezember 2010 B
 19. November 2010
 18. September 2008
+9. Oktober
+2013
 27. März
 2009
+18. April
+2012
 5. November 2003
 
 1. Januar
@@ -890,21 +877,26 @@ Vereinigtes Königreich*
 2011
 1. Januar
 2009
+1. Februar
+2014
 1. Juli
 2009
+1. August
+2012
 1. Januar
 2009
 
 *
 
-Vorbehalte und Erklärungen
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Haager Konferenz:
-http://www.hcch.net eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internet-Seite der Haager Konferenz:
+http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 7
 
-AS 2009 3124 und 2012 1555. Eine aktualisierte Fassung des Geltungsbereichs findet
-sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+AS 2009 3107, 2012 1555 und 2014 1157. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 19
 
