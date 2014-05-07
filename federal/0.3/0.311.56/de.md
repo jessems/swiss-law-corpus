@@ -4,8 +4,8 @@ sr: "0.311.56"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/666"
 title: "Übereinkommen vom 31. Oktober 2003 der Vereinten Nationen gegen Korruption"
 lang: "de"
-version: "2013-04-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/666/20130417/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-666-20130417-de-pdf-a.pdf"
+version: "2014-05-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/666/20140508/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-666-20140508-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 20. März 20092
 Schweizerische Ratifikationsurkunde hinterlegt am 24. September 2009
 In Kraft getreten für die Schweiz am 24. Oktober 2009
 
-(Stand am 17. April 2013)
+(Stand am 8. Mai 2014)
 
 Präambel
 Die Vertragsstaaten dieses Übereinkommens,
@@ -2594,7 +2594,7 @@ Deutschland, Österreich: Verwahrer
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich am 17. April 201335
+Geltungsbereich am 8. Mai 201435
 Vertragsstaaten
 
 Ratifikation
@@ -2764,7 +2764,9 @@ Dschibuti
 
 52
 
-AS 2009 5467, 2010 87, 2012 903 und 2013 1269. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2009 5467, 2010 87, 2012 903, 2013 1269 und 2014 1193. Eine aktualisierte Fassung
+des Geltungsbereiches findet sich auf der Internetseite des EDA
+(www.eda.admin.ch/vertraege).
 
 0.311.56
 
@@ -2790,6 +2792,7 @@ Georgien*
 Ghana
 Griechenland*
 Guatemala
+Guinea
 Guinea-Bissau
 Guyana
 Haiti
@@ -2813,14 +2816,13 @@ Kasachstan*
 Katar*
 Kenia
 Kirgisistan
+Kiribati
 Kolumbien*
 Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)
 Kroatien
-Kuba*
-Kuwait*
 
 15. September 2005
 1. Juli
@@ -2841,6 +2843,8 @@ Kuwait*
 2007
 17. September 2008
 3. November 2006
+29. Mai
+2013
 10. September 2007 B
 16. April
 2008 B
@@ -2879,6 +2883,7 @@ Kuwait*
 2007
 9. Dezember 2003
 16. September 2005
+27. September 2013 B
 27. Oktober
 2006
 11. Oktober
@@ -2890,10 +2895,6 @@ Kuwait*
 2008
 24. April
 2005
-9. Februar
-2007
-16. Februar
-2007
 
 14. Dezember 2005
 14. Dezember 2005
@@ -2913,6 +2914,8 @@ Kuwait*
 17. Oktober
 2008
 3. Dezember 2006
+28. Juni
+2013
 10. Oktober
 2007
 16. Mai
@@ -2951,6 +2954,8 @@ Kuwait*
 2007
 14. Dezember 2005
 14. Dezember 2005
+27. Oktober
+2013
 26. November 2006
 10. November 2012
 12. August
@@ -2960,10 +2965,6 @@ Kuwait*
 26. April
 2008
 14. Dezember 2005
-11. März
-2007
-18. März
-2007
 
 53
 
@@ -2979,6 +2980,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kuba*
+Kuwait*
 Laos*
 Lesotho
 Lettland
@@ -3016,13 +3019,15 @@ Sint Eustatius und Saba)
 Niger
 Nigeria
 Norwegen
+Oman
 Österreich
 Pakistan*
 Palau
-Panama*
-Papua-Neuguinea
-Paraguay*
 
+9. Februar
+2007
+16. Februar
+2007
 25. September 2009
 16. September 2005
 4. Januar
@@ -3077,6 +3082,10 @@ Paraguay*
 31. Oktober
 2006
 
+11. März
+2007
+18. März
+2007
 25. Oktober
 2009
 15. Dezember 2005
@@ -3139,17 +3148,14 @@ Paraguay*
 14. Dezember 2004
 29. Juni
 2006
+9. Januar
+2014 B
 11. Januar
 2006
 31. August
 2007
 24. März
 2009 B
-23. September 2005
-16. Juli
-2007
-1. Juni
-2005
 
 10. Oktober
 2010
@@ -3157,15 +3163,13 @@ Paraguay*
 14. Dezember 2005
 29. Juli
 2006
+8. Februar
+2014
 10. Februar
 2006
 30. September 2007
 23. April
 2009
-14. Dezember 2005
-15. August
-2007
-14. Dezember 2005
 
 54
 
@@ -3181,6 +3185,10 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Palästina
+Panama*
+Papua-Neuguinea
+Paraguay*
 Peru
 Philippinen
 Polen
@@ -3191,6 +3199,7 @@ Russland*
 Salomoninseln
 Sambia
 São Tomé und Príncipe
+Saudi-Arabien*
 Schweden
 Schweiz
 Senegal
@@ -3212,19 +3221,21 @@ Thailand*
 Timor-Leste
 Togo
 Trinidad und Tobago
+Tschechische Republik
 Tunesien*
 Türkei
 Turkmenistan
 Uganda
 Ukraine
 Ungarn
-Uruguay
-Usbekistan*
-Vanuatu
-Venezuela*
-Vereinigte Arabische Emirate*
-Vereinigte Staaten*
 
+2. April
+2014 B
+23. September 2005
+16. Juli
+2007
+1. Juni
+2005
 16. November 2004
 8. November 2006
 15. September 2006
@@ -3239,6 +3250,8 @@ Vereinigte Staaten*
 7. Dezember 2007
 12. April
 2006
+29. April
+2013
 25. September 2007
 24. September 2009
 16. November 2005
@@ -3271,6 +3284,7 @@ Vereinigte Staaten*
 2005
 31. Mai
 2006
+29. November 2013
 23. September 2008
 9. November 2006
 28. März
@@ -3279,19 +3293,13 @@ Vereinigte Staaten*
 2. Dezember 2009
 19. April
 2005
-10. Januar
-2007
-29. Juli
-2008 B
-12. Juli
-2011 B
-2. Februar
-2009
-22. Februar
-2006
-30. Oktober
-2006
 
+2. Mai
+2014
+14. Dezember 2005
+15. August
+2007
+14. Dezember 2005
 14. Dezember 2005
 8. Dezember 2006
 15. Oktober
@@ -3308,6 +3316,8 @@ Vereinigte Staaten*
 2008
 12. Mai
 2006
+29. Mai
+2013
 25. Oktober
 2007
 24. Oktober
@@ -3342,6 +3352,7 @@ Vereinigte Staaten*
 14. Dezember 2005
 30. Juni
 2006
+29. Dezember 2013
 23. Oktober
 2008
 9. Dezember 2006
@@ -3350,17 +3361,6 @@ Vereinigte Staaten*
 1. Januar
 2010
 14. Dezember 2005
-9. Februar
-2007
-28. August
-2008
-11. August
-2011
-4. März
-2009
-24. März
-2006
-30. November 2006
 
 55
 
@@ -3376,6 +3376,12 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Uruguay
+Usbekistan*
+Vanuatu
+Venezuela*
+Vereinigte Arabische Emirate*
+Vereinigte Staaten*
 Vereinigtes Königreich**
 Britische Jungferninseln
 Guernsey
@@ -3385,6 +3391,18 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern
 
+10. Januar
+2007
+29. Juli
+2008 B
+12. Juli
+2011 B
+2. Februar
+2009
+22. Februar
+2006
+30. Oktober
+2006
 9. Februar
 2006
 12. Oktober
@@ -3399,6 +3417,17 @@ Zypern
 23. Februar
 2009
 
+9. Februar
+2007
+28. August
+2008
+11. August
+2011
+4. März
+2009
+24. März
+2006
+30. November 2006
 11. März
 2006
 12. Oktober
@@ -3423,7 +3452,7 @@ Abs. 13 und 14, sind im oben erwähnten Geltungsbereich nicht mit * aufgeführt)
 Einwendungen
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
 mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
-Internetseite der Vereinten Nationen: http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Internetseite der Vereinten Nationen: http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Die Konvention gilt nicht für die Färöer und Grönland.
 Für das Königreich in Europa.
 

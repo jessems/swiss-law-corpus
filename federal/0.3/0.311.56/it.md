@@ -4,8 +4,8 @@ sr: "0.311.56"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/666"
 title: "Convenzione del 31 ottobre 2003 delle Nazioni Unite contro la corruzione"
 lang: "it"
-version: "2013-04-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/666/20130417/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-666-20130417-it-pdf-a.pdf"
+version: "2014-05-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/666/20140508/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-666-20140508-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 20 marzo 20092
 Strumento di ratifica depositato dalla Svizzera il 24 settembre 2009
 Entrata in vigore per la Svizzera il 24 ottobre 2009
 
-(Stato 17 aprile 2013)
+(Stato 8 maggio 2014)
 
 Preambolo
 Gli Stati Parte alla presente Convenzione,
@@ -108,7 +108,7 @@ RS 0.311.55. Consiglio d’Europa, Serie dei Trattati europei, n. 173.
 Consiglio d’Europa, Serie dei Trattati europei, n. 174.
 Risoluzione 55/25 dell’Assemblea generale, allegato I. RS 0.311.54
 
-Conv. delle Nazioni Unite contro la corruzione
+Corruzione. Conv delle Nazioni Unite
 
 0.311.56
 
@@ -232,7 +232,7 @@ fondamentali del proprio sistema giuridico, delle politiche di prevenzione della
 corruzione efficaci e coordinate che favoriscano la partecipazione della società e
 4
 
-Conv. delle Nazioni Unite contro la corruzione
+Corruzione. Conv delle Nazioni Unite
 
 0.311.56
 
@@ -340,7 +340,7 @@ quale potrebbe risultare un conflitto di interessi con le loro funzioni di pubbl
 ufficiale.
 6
 
-Conv. delle Nazioni Unite contro la corruzione
+Corruzione. Conv delle Nazioni Unite
 
 0.311.56
 
@@ -470,7 +470,7 @@ proporzionate e dissuasive in caso di inosservanza di tali misure.
 
 8
 
-Conv. delle Nazioni Unite contro la corruzione
+Corruzione. Conv delle Nazioni Unite
 
 0.311.56
 
@@ -607,7 +607,7 @@ di fondi o di valori nonché, se del caso, degli altri enti particolarmente espo
 scoraggiare e di individuare ogni forma di riciclaggio di denaro. Tale regime
 pone l’accento sui requisiti in materia di identificazione dei clienti e, se del
 
-Conv. delle Nazioni Unite contro la corruzione
+Corruzione. Conv delle Nazioni Unite
 
 0.311.56
 
@@ -719,7 +719,7 @@ altra persona, direttamente o indirettamente, un indebito vantaggio affinché
 detto ufficiale o detta persona abusi della sua influenza reale o supposta, al
 fine di ottenere da un’amministrazione o da un autorità pubblica dello Stato
 
-Conv. delle Nazioni Unite contro la corruzione
+Corruzione. Conv delle Nazioni Unite
 
 0.311.56
 
@@ -839,7 +839,7 @@ interno dello Stato in cui è stato commesso e costituirebbe un illecito penale
 per il diritto interno dello Stato Parte che applica il presente articolo se fosse
 stato commesso sul suo territorio;
 
-Conv. delle Nazioni Unite contro la corruzione
+Corruzione. Conv delle Nazioni Unite
 
 0.311.56
 
@@ -946,7 +946,7 @@ alla presente Convenzione.
 
 16
 
-Conv. delle Nazioni Unite contro la corruzione
+Corruzione. Conv delle Nazioni Unite
 
 0.311.56
 
@@ -1040,7 +1040,7 @@ queste ultime.
 
 18
 
-Conv. delle Nazioni Unite contro la corruzione
+Corruzione. Conv delle Nazioni Unite
 
 Art. 32
 
@@ -1146,7 +1146,7 @@ concessione eventuale del trattamento descritto ai paragrafi 2 e 3 del presente 
 
 20
 
-Conv. delle Nazioni Unite contro la corruzione
+Corruzione. Conv delle Nazioni Unite
 
 Art. 38
 
@@ -1255,7 +1255,7 @@ non esclude l’esercizio di ogni competenza penale stabilita da uno Stato Parte
 
 22
 
-Conv. delle Nazioni Unite contro la corruzione
+Corruzione. Conv delle Nazioni Unite
 
 0.311.56
 
@@ -1350,7 +1350,7 @@ riterranno opportuni, tale estradizione o consegna condizionata è sufficiente a
 
 24
 
-Conv. delle Nazioni Unite contro la corruzione
+Corruzione. Conv delle Nazioni Unite
 
 0.311.56
 
@@ -1467,7 +1467,7 @@ del presente articolo se i relativi Stati Parte non sono vincolati da un trattat
 assistenza giudiziaria reciproca. Nel caso in cui detti Stati Parte siano vincolati da un
 26
 
-Conv. delle Nazioni Unite contro la corruzione
+Corruzione. Conv delle Nazioni Unite
 
 0.311.56
 
@@ -1592,7 +1592,7 @@ d)
 una descrizione del tipo di assistenza richiesta e specificazioni di eventuali
 particolari procedure che lo Stato Parte richiedente desidera siano seguite;
 
-Conv. delle Nazioni Unite contro la corruzione
+Corruzione. Conv delle Nazioni Unite
 
 0.311.56
 
@@ -1697,7 +1697,7 @@ nonché il modo in cui la spesa verrà sostenuta.
 
 30
 
-Conv. delle Nazioni Unite contro la corruzione
+Corruzione. Conv delle Nazioni Unite
 
 0.311.56
 
@@ -1810,7 +1810,7 @@ speciali di investigazione, quali la sorveglianza elettronica o di altro tipo e 
 
 32
 
-Conv. delle Nazioni Unite contro la corruzione
+Corruzione. Conv delle Nazioni Unite
 
 0.311.56
 
@@ -1904,7 +1904,7 @@ mancato adempimento.
 
 34
 
-Conv. delle Nazioni Unite contro la corruzione
+Corruzione. Conv delle Nazioni Unite
 
 Art. 53
 
@@ -2030,7 +2030,7 @@ in caso di richiesta relativa al paragrafo 1 (a) del presente articolo, una
 descrizione del bene da sottoporre a confisca, così come, nella misura del
 possibile, l’ubicazione e, laddove pertinente, l’indicazione del valore estimativo del bene ed un’esposizione dei fatti su cui si basa lo Stato Parte richie-
 
-Conv. delle Nazioni Unite contro la corruzione
+Corruzione. Conv delle Nazioni Unite
 
 0.311.56
 
@@ -2133,7 +2133,7 @@ finalizzati alla disposizione definitiva dei beni soggetti a confisca.
 
 38
 
-Conv. delle Nazioni Unite contro la corruzione
+Corruzione. Conv delle Nazioni Unite
 
 Art. 58
 
@@ -2255,7 +2255,7 @@ cui sono commessi i reati di corruzione.
 
 40
 
-Conv. delle Nazioni Unite contro la corruzione
+Corruzione. Conv delle Nazioni Unite
 
 0.311.56
 
@@ -2370,7 +2370,7 @@ f)
 formulando raccomandazioni per migliorare la presente Convenzione e la
 sua applicazione;
 
-Conv. delle Nazioni Unite contro la corruzione
+Corruzione. Conv delle Nazioni Unite
 
 g)
 
@@ -2473,7 +2473,7 @@ regionale d’integrazione economica di cui almeno uno Stato membro sia parte de
 presente Convenzione. Gli strumenti di adesione saranno depositati presso il Segretario Generale delle Nazioni Unite. Al momento dell’adesione, l’organizzazione
 44
 
-Conv. delle Nazioni Unite contro la corruzione
+Corruzione. Conv delle Nazioni Unite
 
 0.311.56
 
@@ -2554,9 +2554,9 @@ governi, hanno firmato la presente Convenzione.
 
 0.311.56
 
-Conv. delle Nazioni Unite contro la corruzione
+Corruzione. Conv delle Nazioni Unite
 
-Campo d’applicazione il 17 aprile 20139
+Campo d’applicazione l’8 maggio 20149
 Stati Parte
 
 Ratifica
@@ -2571,6 +2571,7 @@ Albania
 Algeria*
 Angola
 Antigua e Barbuda
+Arabia Saudita*
 Argentina
 Armenia
 Australia
@@ -2594,6 +2595,7 @@ Cambogia
 Camerun
 Canada*
 Capo Verde
+Ceca, Repubblica
 Cile
 Cina*
 Hong Kong
@@ -2602,8 +2604,6 @@ Cipro
 Colombia*
 Comore
 Congo (Brazzaville)
-Congo (Kinshasa)
-Cook, Isole
 
 25 agosto
 2008
@@ -2615,6 +2615,8 @@ Cook, Isole
 2006
 21 giugno
 2006 A
+29 aprile
+2013
 28 agosto
 2006
 8 marzo
@@ -2654,6 +2656,7 @@ Cook, Isole
 2007
 23 aprile
 2008
+29 novembre 2013
 13 settembre 2006
 13 gennaio
 2006
@@ -2669,9 +2672,6 @@ Cook, Isole
 2012
 13 luglio
 2006 A
-23 settembre 2010 A
-17 ottobre
-2011
 
 24 settembre 2008
 24 giugno
@@ -2680,6 +2680,8 @@ Cook, Isole
 28 settembre 2006
 21 luglio
 2006
+29 maggio
+2013
 27 settembre 2006
 7 aprile
 2007
@@ -2716,6 +2718,7 @@ Cook, Isole
 1° novembre 2007
 23 maggio
 2008
+29 dicembre 2013
 13 ottobre
 2006
 12 febbraio
@@ -2730,13 +2733,10 @@ Cook, Isole
 10 novembre 2012
 12 agosto
 2006
-23 ottobre
-2010
-16 novembre 2011
 
 9
 
-RU 2009 5467, 2010 87, 2012 903 e 2013 1269.
+RU 2009 5467, 2010 87, 2012 903, 2013 1269 e 2014 1193.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -2753,6 +2753,8 @@ Adesione (A)
 Dichiarazione
 di successione (S)
 
+Congo (Kinshasa)
+Cook, Isole
 Corea (Sud)
 Costa d’Avorio
 Costa Rica
@@ -2778,6 +2780,7 @@ Gibuti
 Giordania
 Grecia*
 Guatemala
+Guinea
 Guinea-Bissau
 Guyana
 Haiti
@@ -2793,10 +2796,9 @@ Italia
 Kazakistan*
 Kenya
 Kirghizistan
-Kuwait*
-Laos
-Lesotho
 
+23 settembre
+17 ottobre
 27 marzo
 25 ottobre
 21 marzo
@@ -2822,6 +2824,7 @@ Lesotho
 24 febbraio
 17 settembre
 3 novembre
+29 maggio
 10 settembre
 16 aprile
 14 settembre
@@ -2837,14 +2840,13 @@ Lesotho
 18 giugno
 9 dicembre
 16 settembre
-16 febbraio
-25 settembre
-16 settembre
 
 48
 
 Entrata in vigore
 
+2010 A
+2011
 2008
 2012
 2007
@@ -2870,6 +2872,7 @@ Entrata in vigore
 2005
 2008
 2006
+2013
 2007 A
 2008 A
 2009
@@ -2885,10 +2888,9 @@ Entrata in vigore
 2008 A
 2003
 2005
-2007
-2009
-2005
 
+23 ottobre
+16 novembre
 26 aprile
 24 novembre
 20 aprile
@@ -2914,6 +2916,7 @@ Entrata in vigore
 14 dicembre
 17 ottobre
 3 dicembre
+28 giugno
 10 ottobre
 16 maggio
 14 ottobre
@@ -2929,10 +2932,9 @@ Entrata in vigore
 17 luglio
 14 dicembre
 14 dicembre
-18 marzo
-25 ottobre
-15 dicembre
 
+2010
+2011
 2008
 2012
 2007
@@ -2958,6 +2960,7 @@ Entrata in vigore
 2005
 2008
 2006
+2013
 2007
 2008
 2009
@@ -2973,13 +2976,10 @@ Entrata in vigore
 2008
 2005
 2005
-2007
-2009
-2005
 
 0.311.56
 
-Conv. delle Nazioni Unite contro la corruzione
+Corruzione. Conv delle Nazioni Unite
 
 Stati Parte
 
@@ -2990,6 +2990,10 @@ di successione (S)
 
 Entrata in vigore
 
+Kiribati
+Kuwait*
+Laos
+Lesotho
 Lettonia
 Libano
 Liberia
@@ -3022,18 +3026,18 @@ Nicaragua
 Niger
 Nigeria
 Norvegia
+Oman
 Paesi Bassi** b
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
 Pakistan*
 Palau
-Panama*
-Papuasia-Nuova Guinea
-Paraguay*
-Perù
-Polonia
-Portogallo
+Palestina
 
+27 settembre
+16 febbraio
+25 settembre
+16 settembre
 4 gennaio
 22 aprile
 16 settembre
@@ -3066,8 +3070,13 @@ Portogallo
 11 agosto
 14 dicembre
 29 giugno
+9 gennaio
 31 ottobre
 
+2013 A
+2007
+2009
+2005
 2006
 2009 A
 2005 A
@@ -3100,8 +3109,13 @@ Portogallo
 2008 A
 2004
 2006
+2014 A
 2006
 
+27 ottobre
+18 marzo
+25 ottobre
+15 dicembre
 3 febbraio
 22 maggio
 16 ottobre
@@ -3134,8 +3148,13 @@ Portogallo
 10 settembre
 14 dicembre
 29 luglio
+8 febbraio
 30 novembre
 
+2013
+2007
+2009
+2005
 2006
 2009
 2005
@@ -3168,47 +3187,28 @@ Portogallo
 2008
 2005
 2006
+2014
 2006
 
 10 ottobre
 31 agosto
 24 marzo
-23 settembre
-16 luglio
-1° giugno
-16 novembre
-15 settembre
-28 settembre
+2 aprile
 
 2010
 2007
 2009 A
-2005
-2007
-2005
-2004
-2006
-2007
+2014 A
 
 10 ottobre
 30 settembre
 23 aprile
-14 dicembre
-15 agosto
-14 dicembre
-14 dicembre
-15 ottobre
-28 ottobre
+2 maggio
 
 2010
 2007
 2009
-2005
-2007
-2005
-2005
-2006
-2007
+2014
 
 49
 
@@ -3223,6 +3223,12 @@ Adesione (A)
 Dichiarazione
 di successione (S)
 
+Panama*
+Papuasia-Nuova Guinea
+Paraguay*
+Perù
+Polonia
+Portogallo
 Qatar*
 Regno Unito**
 Guernesey
@@ -3260,13 +3266,13 @@ Trinidad e Tobago
 Tunisia*
 Turchia
 Turkmenistan
-Ucraina
-Uganda
-Ungheria
-Unione europea*
-Uruguay
-Uzbekistan*
 
+23 settembre
+16 luglio
+1° giugno
+16 novembre
+15 settembre
+28 settembre
 30 gennaio
 9 febbraio
 9 novembre
@@ -3304,17 +3310,17 @@ Uzbekistan*
 23 settembre
 9 novembre
 28 marzo
-2 dicembre
-9 settembre
-19 aprile
-12 novembre
-10 gennaio
-29 luglio
 
 50
 
 Entrata in vigore
 
+2005
+2007
+2005
+2004
+2006
+2007
 2007
 2006
 2009
@@ -3352,13 +3358,13 @@ Entrata in vigore
 2008
 2006
 2005 A
-2009
-2004
-2005
-2008
-2007
-2008 A
 
+14 dicembre
+15 agosto
+14 dicembre
+14 dicembre
+15 ottobre
+28 ottobre
 1° marzo
 11 marzo
 9 novembre
@@ -3396,13 +3402,13 @@ Entrata in vigore
 23 ottobre
 9 dicembre
 14 dicembre
-1° gennaio
-14 dicembre
-14 dicembre
-12 dicembre
-9 febbraio
-28 agosto
 
+2005
+2007
+2005
+2005
+2006
+2007
 2007
 2006
 2009
@@ -3440,16 +3446,10 @@ Entrata in vigore
 2008
 2006
 2005
-2010
-2005
-2005
-2008
-2007
-2008
 
 0.311.56
 
-Conv. delle Nazioni Unite contro la corruzione
+Corruzione. Conv delle Nazioni Unite
 
 Stati Parte
 
@@ -3458,6 +3458,12 @@ Adesione (A)
 Dichiarazione
 di successione (S)
 
+Ucraina
+Uganda
+Ungheria
+Unione europea*
+Uruguay
+Uzbekistan*
 Vanuatu
 Venezuela*
 Vietnam*
@@ -3465,6 +3471,12 @@ Yemen*
 Zambia
 Zimbabwe
 
+2 dicembre
+9 settembre
+19 aprile
+12 novembre
+10 gennaio
+29 luglio
 12 luglio
 2 febbraio
 19 agosto
@@ -3473,6 +3485,7 @@ Zimbabwe
 8 marzo
 
 *
+
 **
 
 a
@@ -3480,6 +3493,12 @@ b
 
 Entrata in vigore
 
+2009
+2004
+2005
+2008
+2007
+2008 A
 2011 A
 2009
 2009
@@ -3487,6 +3506,12 @@ Entrata in vigore
 2007
 2007
 
+1° gennaio
+14 dicembre
+14 dicembre
+12 dicembre
+9 febbraio
+28 agosto
 11 agosto
 4 marzo
 18 settembre
@@ -3494,6 +3519,12 @@ Entrata in vigore
 6 gennaio
 7 aprile
 
+2010
+2005
+2005
+2008
+2007
+2008
 2011
 2009
 2009
@@ -3502,8 +3533,11 @@ Entrata in vigore
 2007
 
 Riserve e dichiarazioni
-(gli * del campo d’applicazione di cui sopra non comprendono le dichiarazioni degli Stati
-Parte concernenti l’art. 6 par. 3, l’art. 44 par. 6 lett. a e l’art. 46 par. 13 e 14).
+(Gli * del campo d’applicazione di cui sopra non comprendono le dichiarazioni degli Stati
+Parte concernenti gli art. 6 par. 3, 44 par. 6 lett. a e 46 par. 13 e 14). Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e
+inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Obiezioni.
 Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto quelle della
 Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet
