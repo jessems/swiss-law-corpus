@@ -4,8 +4,8 @@ sr: "0.232.112.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/685_683_684"
 title: "Arrangement de Nice concernant la classification internationale des produits et des services aux fins de l'enregistrement des marques, révisé à Stockholm le 14 juillet 1967"
 lang: "fr"
-version: "2008-06-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/685_683_684/20080616/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-685_683_684-20080616-fr-pdf-a.pdf"
+version: "2014-05-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/685_683_684/20140508/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-685_683_684-20140508-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 2 décembre 19693
 Instrument de ratification déposé par la Suisse le 26 janvier 1970
 Entré en vigueur pour la Suisse le 4 mai 1970
 
-(Etat le 16 juin 2008)
+(Etat le 8 mai 2014)
 
 Art. 1
 
@@ -98,8 +98,7 @@ adopté à la majorité des pays représentés. Le Bureau international est repr
 Comité.
 2) Les propositions de modification ou de complément doivent être adressées par
 les Administrations des pays contractants au Bureau international qui devra les
-transmettre aux membres du Comité d’experts au plus tard deux mois avant la
-séance de celui-ci au cours de laquelle ces propositions seront examinées.
+transmettre aux membres du Comité d’experts au plus tard deux mois avant la séance de celui-ci au cours de laquelle ces propositions seront examinées.
 3) Les décisions du Comité relatives aux modifications à apporter à la classification
 sont prises à l’unanimité des pays contractants. Par modification, il faut entendre
 tout transfert de produits d’une classe à une autre, ou toute création de nouvelles
@@ -111,8 +110,8 @@ leurs pouvoirs à l’expert d’un autre pays.
 
 2
 
-Classification internationale des produits et des services –
-Arrangement de Nice revisé à Stockholm
+Classification internationale des produits et des services.
+Ar. de Nice revisé à Stockholm
 
 0.232.112.8
 
@@ -228,8 +227,7 @@ sont admis à ses réunions en qualité d’observateurs.
 4) a)
 
 L’Assemblée se réunit une fois tous les trois ans en session ordinaire sur
-convocation du Directeur général et, sauf cas exceptionnels, pendant la
-même période et au même lieu que l’Assemblée générale de l’Organisation.
+convocation du Directeur général et, sauf cas exceptionnels, pendant la même période et au même lieu que l’Assemblée générale de l’Organisation.
 
 b)
 
@@ -244,8 +242,8 @@ L’ordre du jour de chaque session est préparé par le Directeur général.
 5) L’Assemblée adopte son règlement intérieur.
 4
 
-Classification internationale des produits et des services –
-Arrangement de Nice revisé à Stockholm
+Classification internationale des produits et des services.
+Ar. de Nice revisé à Stockholm
 
 Art. 6
 
@@ -389,8 +387,8 @@ de l’Organisation.
 
 6
 
-Classification internationale des produits et des services –
-Arrangement de Nice revisé à Stockholm
+Classification internationale des produits et des services.
+Ar. de Nice revisé à Stockholm
 
 0.232.112.8
 
@@ -511,8 +509,8 @@ RS 0.232.112.7
 RS 0.232.01/.04
 RS 0.232.112.7
 
-Classification internationale des produits et des services –
-Arrangement de Nice revisé à Stockholm
+Classification internationale des produits et des services.
+Ar. de Nice revisé à Stockholm
 
 Art. 13
 
@@ -594,8 +592,8 @@ Fait à Stockholm, le 14 juillet 1967.
 
 RS 0.230
 
-Classification internationale des produits et des services –
-Arrangement de Nice revisé à Stockholm
+Classification internationale des produits et des services.
+Ar. de Nice revisé à Stockholm
 
 0.232.112.8
 
@@ -670,8 +668,8 @@ nacre, écume de mer, succédanés de toutes ces matières ou en matières plast
 
 12
 
-Classification internationale des produits et des services –
-Arrangement de Nice revisé à Stockholm
+Classification internationale des produits et des services.
+Ar. de Nice revisé à Stockholm
 
 0.232.112.8
 
@@ -707,14 +705,13 @@ Classe 34. Tabac; articles pour fumeurs; allumettes.
 
 Services
 Classe 35. Publicité; gestion des affaires commerciales; administration commerciale; travaux de bureau.
-
+Classe 36. Assurances; affaires financières; affaires monétaires; affaires immobilières.
 13
 
 0.232.112.8
 
 Propriété industrielle
 
-Classe 36. Assurances; affaires financières; affaires monétaires; affaires immobilières.
 Classe 37. Construction; réparation; services d’installation.
 Classe 38. Télécommunications.
 Classe 39. Transport; emballage et entreposage de marchandises; organisation de
@@ -734,10 +731,10 @@ individus.
 
 0.232.112.8
 
-Classification internationale des produits et des services –
-Arrangement de Nice revisé à Stockholm
+Classification internationale des produits et des services.
+Ar. de Nice revisé à Stockholm
 
-Champ d'application le 16 juin 200812
+Champ d’application le 8 mai 201412
 Etats parties
 
 Ratification
@@ -746,18 +743,18 @@ Déclaration de
 succession (S)
 
 Algérie
-Allemagnea
-Australiea
-Autrichea
-Belgiquea
-Bosnie et Herzégovinea
-Croatiea
+Allemagne a
+Australie a
+Autriche a
+Belgique a
+Bosnie et Herzégovine a
+Croatie a
 Danemark
 Iles Féroé
-Espagnea
-Etats-Unisa
-Finlandea
-Francea
+Espagne a
+Etats-Unis a
+Finlande a
+France a
 Guadeloupe
 Guyana (française)
 Iles de Wallis-et-Futuna
@@ -768,20 +765,20 @@ Réunion
 Saint-Pierre-et-Miquelon
 Terres australes et antarctiques
 françaises
-Hongriea
-Irlandea
+Hongrie a
+Irlande a
 Israël
-Italiea
-Liechtensteina
-Luxembourga
+Italie a
+Liechtenstein a
+Luxembourg a
 Macédoine
 Maroc
-Monacoa
-Monténégro
-Norvègea
-Pays-Basa
-République tchèquea
-Royaume-Uni
+Monaco a
+Monténégro a
+Norvège a
+Pays-Bas a
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
 
 24 mars
 19 juin
@@ -884,8 +881,6 @@ Royaume-Uni
 4 décembre
 8 mars
 4 décembre
-1er janvier
-26 février
 
 1975
 1969
@@ -900,8 +895,6 @@ Royaume-Uni
 2006 S
 1974
 1974
-1993 S
-1969
 
 12 août
 19 avril
@@ -916,8 +909,6 @@ Royaume-Uni
 3 juin
 13 juin
 6 mars
-29 décembre
-12 novembre
 
 1975
 1970
@@ -932,15 +923,22 @@ Royaume-Uni
 2006
 1974
 1975
-1970
-1969
+
+10 octobre
+
+2010
+
+10 octobre
+
+2010
 
 12
 
 Entrée en vigueur
 
+RO 1973 1719, 1979 293, 1984 981, 2003 3422, 2008 4047, 2014 1215.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 15
 
@@ -955,12 +953,16 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Russiea
-Serbie
-Slovéniea
-Suèdea
+République tchèque a
+Royaume-Uni
+Russie a
+Serbie a
+Slovénie a
+Suède a
 Suisse
 
+1er janvier
+26 février
 8 avril
 14 juin
 12 juin
@@ -973,12 +975,16 @@ a
 
 Entrée en vigueur
 
+1993 S
+1969
 1971 A
 2001 S
 1992 S
 1969
 1970
 
+29 décembre
+12 novembre
 26 juillet
 27 avril
 25 juin
@@ -989,6 +995,8 @@ Cet Etat a, comme la Suisse, ratifié l’arrangement de Nice, revisé en 1977 �
 (RS 0.232.112.9), ou y a adhéré. Dès lors, ledit arrangement remplace le présent
 arrangement dans les rapports entre la Suisse et cet Etat.
 
+1970
+1969
 1971
 1992
 1991
