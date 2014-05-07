@@ -4,8 +4,8 @@ sr: "0.810.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/1015_1002_976"
 title: "Constitution de l'Organisation mondiale de la santé du 22 juillet 1946"
 lang: "fr"
-version: "2009-06-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1015_1002_976/20090625/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1948-1015_1002_976-20090625-fr-pdf-a.pdf"
+version: "2014-05-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1015_1002_976/20140508/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1948-1015_1002_976-20140508-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 19 décembre 19461
 Instrument de ratification déposé par la Suisse le 29 mars 1947
 Entrée en vigueur pour la Suisse le 7 avril 1948
 
-(Etat le 25 juin 2009)
+(Etat le 8 mai 2014)
 
 Les Etats parties à cette Constitution déclarent, en accord avec la Charte des Nations
 Unies2, que les principes suivants sont à la base du bonheur des peuples, de leurs
@@ -56,7 +56,7 @@ RS 0.120
 
 0.810.1
 
-Organisation mondiale de la santé
+Médecine et dignité de l’être humain
 
 Acceptant ces principes, dans le but de coopérer entre elles et avec tous autres pour
 améliorer et protéger la santé de tous les peuples, les Parties contractantes acquiescent à ladite Constitution et établissent par les présentes l’Organisation mondiale de
@@ -120,7 +120,7 @@ l’adoption de mesures propres à prévenir les dommages dus aux accidents;
 
 RS 0.120
 
-Constitution
+Organisation mondiale de la santé. Constitution
 
 0.810.1
 
@@ -201,7 +201,7 @@ La qualité de membre de l’Organisation est accessible à tous les Etats.
 
 0.810.1
 
-Organisation mondiale de la santé
+Médecine et dignité de l’être humain
 
 Art. 4
 Les Etats Membres des Nations Unies peuvent devenir membres de l’Organisation
@@ -235,7 +235,7 @@ La nature et l’étendue des droits et obligations des membres associés seront
 
 4
 
-Constitution
+Organisation mondiale de la santé. Constitution
 
 0.810.1
 
@@ -282,7 +282,7 @@ de chaque session annuelle et de chaque session extraordinaire.
 
 0.810.1
 
-Organisation mondiale de la santé
+Médecine et dignité de l’être humain
 
 Art. 16
 L’Assemblée de la santé élit son Président et les autres membres du bureau au début
@@ -354,7 +354,7 @@ encourager ou diriger tous travaux de recherches dans le domaine de la santé
 en utilisant le personnel de l’Organisation, ou en créant des institutions qui
 lui seront propres ou en coopérant avec des institutions officielles ou
 
-Constitution
+Organisation mondiale de la santé. Constitution
 
 0.810.1
 
@@ -406,7 +406,7 @@ international.
 
 0.810.1
 
-Organisation mondiale de la santé
+Médecine et dignité de l’être humain
 
 Art. 224
 Les règlements adoptés en exécution de l’art. 21 entreront en vigueur pour tous les
@@ -438,15 +438,14 @@ Le Conseil se réunit au moins deux fois par an et détermine le lieu de chaque 
 8
 
 Le délai prévu par cet art. pour formuler tout refus ou réserve est de six mois à compter de
-la date de notification, par le Directeur général, de l’adoption du présent Règlement
-additionnel par l’Assemblée mondiale de la Santé (art. II du Règ. additionnel modifiant le
-Règ. Sanitaire international du 20 mai 1981 – RO 1982 1739).
-Nouvelle teneur selon l’amendement de la 51e Assemblée mondiale de la santé du
-16 mai 1998, en vigueur depuis le 15 sept. 2005 (RO 2006 829 ch. I).
-Nouvelle teneur selon l’amendement de la 51e Assemblée mondiale de la santé du
-16 mai 1998, en vigueur depuis le 15 sept. 2005 (RO 2006 829 ch. I).
+la date de notification, par le Directeur général, de l’adoption du présent R additionnel par
+l’Assemblée mondiale de la Santé (art. II du R additionnel modifiant le R Sanitaire international du 20 mai 1981; RO 1982 1739).
+Nouvelle teneur selon l’Am. de la 51e Assemblée mondiale de la santé du 16 mai 1998, en
+vigueur depuis le 15 sept. 2005 (RO 2006 829 ch. I).
+Nouvelle teneur selon l’Am. de la 51e Assemblée mondiale de la santé du 16 mai 1998, en
+vigueur depuis le 15 sept. 2005 (RO 2006 829 ch. I).
 
-Constitution
+Organisation mondiale de la santé. Constitution
 
 0.810.1
 
@@ -509,7 +508,7 @@ Le Secrétariat comprend le Directeur général et tel personnel technique et ad
 
 0.810.1
 
-Organisation mondiale de la santé
+Médecine et dignité de l’être humain
 
 Art. 31
 Le Directeur général est nommé par l’Assemblée de la santé, sur proposition du
@@ -544,11 +543,11 @@ conformes à celles des autres organisations des Nations Unies.
 
 10
 
-Nouvelle teneur selon l’amendement de la 26e Assemblée mondiale de la santé du
-22 mai 1973, en vigueur depuis le 3 fév. 1977 (RO 1977 621 ch. I)
+Nouvelle teneur selon l’Am. de la 26e Assemblée mondiale de la santé du 22 mai 1973, en
+vigueur depuis le 3 fév. 1977 (RO 1977 621 ch. I)
 Non publié au RO.
 
-Constitution
+Organisation mondiale de la santé. Constitution
 
 0.810.1
 
@@ -587,7 +586,7 @@ estime que celle-ci possède un intérêt.
 
 0.810.1
 
-Organisation mondiale de la santé
+Médecine et dignité de l’être humain
 
 Chapitre X Siège
 Art. 43
@@ -620,7 +619,7 @@ lieu de chaque réunion.
 
 12
 
-Constitution
+Organisation mondiale de la santé. Constitution
 
 0.810.1
 
@@ -681,7 +680,7 @@ fixées dans un arrangement entre le Directeur général et le Directeur région
 
 0.810.1
 
-Organisation mondiale de la santé
+Médecine et dignité de l’être humain
 
 Art. 54
 L’Organisation sanitaire panaméricaine, représentée par le Bureau sanitaire panaméricain et les Conférences sanitaires panaméricaines, et toutes autres organisations
@@ -715,10 +714,10 @@ Chaque Etat Membre aura droit à une voix dans l’Assemblée de la santé.
 
 14
 
-Nouvelle teneur selon l’amendement de la 26e Assemblée mondiale de la santé du
-22 mai 1973, en vigueur depuis le 3 fév. 1977 (RO 1977 621 ch. I).
+Nouvelle teneur selon l’Am. de la 26e Assemblée mondiale de la santé du 22 mai 1973, en
+vigueur depuis le 3 fév. 1977 (RO 1977 621 ch. I).
 
-Constitution
+Organisation mondiale de la santé. Constitution
 
 0.810.1
 
@@ -755,7 +754,7 @@ possible, toutes informations supplémentaires se rapportant à la santé.
 
 0.810.1
 
-Organisation mondiale de la santé
+Médecine et dignité de l’être humain
 
 Chapitre XV Capacité juridique, privilèges et immunités
 Art. 66
@@ -787,7 +786,7 @@ avec des organisations nationales, gouvernementales ou non-gouvernementales.
 
 16
 
-Constitution
+Organisation mondiale de la santé. Constitution
 
 0.810.1
 
@@ -831,7 +830,7 @@ RS 0.193.501
 
 0.810.1
 
-Organisation mondiale de la santé
+Médecine et dignité de l’être humain
 
 Art. 77
 Le Directeur général peut représenter devant la Cour l’Organisation dans toute
@@ -871,7 +870,7 @@ présente Constitution.
 
 18
 
-Constitution
+Organisation mondiale de la santé. Constitution
 
 0.810.1
 
@@ -885,9 +884,9 @@ des gouvernements représentés à la Conférence.
 
 0.810.1
 
-Organisation mondiale de la santé
+Médecine et dignité de l’être humain
 
-Champ d'application le 25 juin 200911
+Champ d’application le 8 mai 201411
 Etats parties
 
 Ratification
@@ -932,7 +931,6 @@ Canada
 Cap-Vert
 Chili
 Chine
-Chypre
 
 19 avril
 7 août
@@ -971,7 +969,6 @@ Chypre
 5 janvier
 15 octobre
 22 juillet
-16 janvier
 
 11
 
@@ -1016,7 +1013,6 @@ Entrée en vigueur
 1976
 1948
 1946 Si
-1961
 
 19 avril
 7 avril
@@ -1055,7 +1051,6 @@ Entrée en vigueur
 5 janvier
 15 octobre
 7 avril
-16 janvier
 
 1948
 1948
@@ -1094,14 +1089,15 @@ Entrée en vigueur
 1976
 1948
 1948
-1961
 
+RO 1970 1079, 1972 2677, 1975 1499, 1977 622, 1981 88, 1983 1340, 1984 613,
+1985 1646, 1996 733, 2006 829, 2009 3719, 2014 1197.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 0.810.1
 
-Constitution
+Organisation mondiale de la santé. Constitution
 
 Etats parties
 
@@ -1110,8 +1106,7 @@ Signature sans
 réserve de ratification
 (Si)
 
-Entrée en vigueur
-
+Chypre
 Colombie
 Comores
 Congo (Brazzaville)
@@ -1155,8 +1150,8 @@ Iles Cook
 Iles Marshall
 Iles Salomon
 Inde
-Indonésie
 
+16 janvier
 14 mai
 9 décembre
 26 octobre
@@ -1200,8 +1195,55 @@ Indonésie
 5 juin
 4 avril
 12 janvier
-23 mai
 
+Entrée en vigueur
+
+1961
+1959
+1975
+1960
+1961
+1973
+1949
+1949
+1960
+1992
+1950
+1948
+1978
+1981
+1947
+1948
+1972
+1949
+1993
+1951
+1993
+1948
+1947
+1972
+1947
+1948
+1960
+1971
+1992
+1957
+1948
+1974
+1949
+1959
+1980
+1974
+1966
+1947
+1949
+1948
+1984
+1991
+1983
+1948
+
+16 janvier
 14 mai
 9 décembre
 26 octobre
@@ -1245,53 +1287,8 @@ Indonésie
 5 juin
 4 avril
 7 avril
-23 mai
 
-1959
-1975
-1960
 1961
-1973
-1949
-1949
-1960
-1992
-1950
-1948
-1978
-1981
-1947
-1948
-1972
-1949
-1993
-1951
-1993
-1948
-1947
-1972
-1947
-1948
-1960
-1971
-1992
-1957
-1948
-1974
-1949
-1959
-1980
-1974
-1966
-1947
-1949
-1948
-1984
-1991
-1983
-1948
-1950
-
 1959
 1975
 1960
@@ -1335,12 +1332,11 @@ Indonésie
 1991
 1983
 1948
-1950
 21
 
 0.810.1
 
-Organisation mondiale de la santé
+Médecine et dignité de l’être humain
 
 Etats parties
 
@@ -1349,6 +1345,7 @@ Signature sans
 réserve de ratification
 (Si)
 
+Indonésie
 Iran
 Iraq
 Irlande
@@ -1392,8 +1389,8 @@ Myanmar
 Namibie
 Nauru
 Népal
-Nicaragua
 
+23 mai
 23 novembre
 23 septembre
 20 octobre
@@ -1437,12 +1434,12 @@ Nicaragua
 23 avril
 9 mai
 2 septembre
-24 avril
 
 22
 
 Entrée en vigueur
 
+1950
 1946
 1947
 1947
@@ -1486,8 +1483,8 @@ Entrée en vigueur
 1990
 1994
 1953
-1950
 
+23 mai
 7 avril
 7 avril
 7 avril
@@ -1531,8 +1528,8 @@ Entrée en vigueur
 23 avril
 9 mai
 2 septembre
-24 avril
 
+1950
 1948
 1948
 1948
@@ -1576,11 +1573,10 @@ Entrée en vigueur
 1990
 1994
 1953
-1950
 
 0.810.1
 
-Constitution
+Organisation mondiale de la santé. Constitution
 
 Etats parties
 
@@ -1591,6 +1587,7 @@ réserve de ratification
 
 Entrée en vigueur
 
+Nicaragua
 Niger
 Nigéria
 Nioué
@@ -1632,173 +1629,193 @@ Slovaquie
 Slovénie
 Somalie
 Soudan
+Soudan du Sud
 Sri Lanka
-Suède
-Suisse
 
+24 avril
 5 octobre
-1960
-25 novembre 1960
+25 novembre
 5 mai
-1994
 18 août
-1947
-10 décembre 1946
+10 décembre
 28 mai
-1971
 7 mars
-1963
 22 mai
-1992
 23 juin
-1948
 9 mars
-1995
 20 février
-1951
 29 avril
-1976
 4 janvier
-1949
 25 avril
-1947
-11 novembre 1949
+11 novembre
 9 juillet
-1948
 6 mai
-1948
 13 février
-1948
 11 mai
-1972
-20 septembre 1960
+20 septembre
 21 juin
-1948
 22 janvier
-1993
 8 juin
-1948
 22 juillet
-1946 Si
 24 mars
-1948
-7 novembre 1962
-11 novembre 1980
-3 décembre 1984
+7 novembre
+11 novembre
+3 décembre
 12 mai
-1980
-1er septembre 1983
+1er septembre
 16 mai
-1962
 23 mars
-1976
 31 octobre
-1960
-28 novembre 2000
-11 septembre 1979
+28 novembre
+11 septembre
 20 octobre
-1961
 25 février
-1966
 4 février
-1993
 7 mai
-1992
 26 janvier
-1961
 14 mai
-1956
+27 septembre
 7 juillet
-1948
-28 août
-1947
-26 mars
-1947
 
+24 avril
 5 octobre
-1960
-25 novembre 1960
+25 novembre
 5 mai
-1994
 7 avril
-1948
 7 avril
-1948
 28 mai
-1971
 7 mars
-1963
 22 mai
-1992
 23 juin
-1948
 9 mars
-1995
 20 février
-1951
 29 avril
-1976
 4 janvier
-1949
 7 avril
-1948
-11 novembre 1949
+11 novembre
 9 juillet
-1948
 6 mai
-1948
 7 avril
-1948
 11 mai
-1972
-20 septembre 1960
+20 septembre
 21 juin
-1948
 22 janvier
-1993
 8 juin
-1948
 7 avril
-1948
 7 avril
-1948
-7 novembre 1962
-11 novembre 1980
-3 décembre 1984
+7 novembre
+11 novembre
+3 décembre
 12 mai
-1980
-1er septembre 1983
+1er septembre
 16 mai
-1962
 23 mars
-1976
 31 octobre
-1960
-28 novembre 2000
-11 septembre 1979
+28 novembre
+11 septembre
 20 octobre
-1961
 25 février
-1966
 4 février
-1993
 7 mai
-1992
 26 janvier
-1961
 14 mai
-1956
+27 septembre
 7 juillet
+
+1950
+1960
+1960
+1994
+1947
+1946
+1971
+1963
+1992
 1948
-7 avril
+1995
+1951
+1976
+1949
+1947
+1949
 1948
-7 avril
+1948
+1948
+1972
+1960
+1948
+1993
+1948
+1946 Si
+1948
+1962
+1980
+1984
+1980
+1983
+1962
+1976
+1960
+2000
+1979
+1961
+1966
+1993
+1992
+1961
+1956
+2011
+1948
+
+1950
+1960
+1960
+1994
+1948
+1948
+1971
+1963
+1992
+1948
+1995
+1951
+1976
+1949
+1948
+1949
+1948
+1948
+1948
+1972
+1960
+1948
+1993
+1948
+1948
+1948
+1962
+1980
+1984
+1980
+1983
+1962
+1976
+1960
+2000
+1979
+1961
+1966
+1993
+1992
+1961
+1956
+2011
 1948
 23
 
 0.810.1
 
-Organisation mondiale de la santé
+Médecine et dignité de l’être humain
 
 Etats parties
 
@@ -1807,6 +1824,8 @@ Signature sans
 réserve de ratification
 (Si)
 
+Suède
+Suisse
 Suriname
 Swaziland
 Syrie
@@ -1831,6 +1850,8 @@ Yémen
 Zambie
 Zimbabwe
 
+28 août
+26 mars
 25 mars
 16 avril
 18 décembre
@@ -1859,6 +1880,8 @@ Zimbabwe
 
 Entrée en vigueur
 
+1947
+1947
 1976
 1973
 1946
@@ -1883,6 +1906,8 @@ Entrée en vigueur
 1965 Si
 1980
 
+7 avril
+7 avril
 25 mars
 16 avril
 7 avril
@@ -1907,6 +1932,8 @@ Entrée en vigueur
 2 février
 16 mai
 
+1948
+1948
 1976
 1973
 1948

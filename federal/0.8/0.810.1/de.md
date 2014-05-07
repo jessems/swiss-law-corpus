@@ -4,8 +4,8 @@ sr: "0.810.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/1015_1002_976"
 title: "Verfassung der Weltgesundheitsorganisation vom 22. Juli 1946"
 lang: "de"
-version: "2009-06-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1015_1002_976/20090625/de/pdf-a/fedlex-data-admin-ch-eli-cc-1948-1015_1002_976-20090625-de-pdf-a.pdf"
+version: "2014-05-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1015_1002_976/20140508/de/pdf-a/fedlex-data-admin-ch-eli-cc-1948-1015_1002_976-20140508-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 29. März 1947
 Von der Bundesversammlung genehmigt am 19. Dezember 19462
 Für die Schweiz in Kraft getreten am 7. April 1948
 
-(Stand am 25. Juni 2009)
+(Stand am 8. Mai 2014)
 
 Die an dieser Verfassung beteiligten Staaten erklären in Übereinstimmung mit der
 Satzung der Vereinten Nationen3, dass die folgenden Grundsätze für das Glück aller
@@ -56,7 +56,7 @@ SR 0.120
 
 0.810.1
 
-Weltgesundheitsorganisation
+Medizin und Menschenwürde
 
 In Anerkennung dieser Grundsätze und in der Absicht, untereinander und mit andern
 für den Schutz und die Verbesserung der Gesundheit aller Völker zusammenzuarbeiten, nehmen die Hohen Vertragschliessenden Parteien die vorliegende Verfassung an
@@ -115,7 +115,7 @@ h.
 
 sie fördert, wenn nötig in Zusammenarbeit mit andern Spezialorganisationen, die Verhütung von Unfallschäden;
 
-Verfassung
+Weltgesundheitsorganisation. Verfassung
 
 0.810.1
 
@@ -188,7 +188,7 @@ gesteckte Ziel zu erreichen.
 
 0.810.1
 
-Weltgesundheitsorganisation
+Medizin und Menschenwürde
 
 Kapitel III
 Mitglieder und zugewandte Mitglieder
@@ -219,7 +219,7 @@ verantwortlich ist, gestellt wird. Die Vertreter der zugewandten Mitglieder an d
 Gesundheitsversammlung sollen durch fachliche Zuständigkeit auf dem Gebiete des
 4
 
-Verfassung
+Weltgesundheitsorganisation. Verfassung
 
 0.810.1
 
@@ -264,7 +264,7 @@ sooft als nötig zu ausserordentlichen Tagungen. Ausserordentliche Tagungen werd
 
 0.810.1
 
-Weltgesundheitsorganisation
+Medizin und Menschenwürde
 
 Art. 14
 Die Gesundheitsversammlung bestimmt an jeder jährlichen Tagung das Land oder
@@ -319,7 +319,7 @@ sie lädt jede internationale oder nationale amtliche oder nichtamtliche Organis
 oder an von ihr einberufenen Konferenzen zu den von der Versammlung
 festgelegten Bedingungen zu entsenden; Einladungen an nationale Organisa-
 
-Verfassung
+Weltgesundheitsorganisation. Verfassung
 
 0.810.1
 
@@ -379,7 +379,7 @@ Normen der diagnostischen Methoden für den internationalen Gebrauch;
 
 0.810.1
 
-Weltgesundheitsorganisation
+Medizin und Menschenwürde
 
 d.
 
@@ -428,7 +428,7 @@ in Kraft seit 15. Sept. 2005 (AS 2006 829 Ziff. I).
 Fassung gemäss Beschluss der 51. Weltgesundheitsversammlung vom 16. Mai 1998,
 in Kraft seit 15. Sept. 2005 (AS 2006 829 Ziff. I).
 
-Verfassung
+Weltgesundheitsorganisation. Verfassung
 
 0.810.1
 
@@ -490,7 +490,7 @@ Der Rat übt im Namen der gesamten Gesundheitsversammlung diejenigen Befugnisse 
 
 0.810.1
 
-Weltgesundheitsorganisation
+Medizin und Menschenwürde
 
 Kapitel VII
 Sekretariat
@@ -526,7 +526,7 @@ Fassung gemäss Beschluss der 26. Weltgesundheitsversammlung vom 22. Mai 1973,
 in Kraft seit 3. Febr. 1977 (AS 1977 621 Ziff. I).
 In der AS nicht veröffentlicht.
 
-Verfassung
+Weltgesundheitsorganisation. Verfassung
 
 0.810.1
 
@@ -560,7 +560,7 @@ sind, sorgen.
 
 0.810.1
 
-Weltgesundheitsorganisation
+Medizin und Menschenwürde
 
 Kapitel IX
 Konferenzen
@@ -595,7 +595,7 @@ Art. 46
 Jede regionale Organisation umfasst einen Regionalausschuss und ein Regionalbüro.
 12
 
-Verfassung
+Weltgesundheitsorganisation. Verfassung
 
 0.810.1
 
@@ -650,7 +650,7 @@ regionale Tätigkeit durchzuführen;
 0.810.1
 g.
 
-Weltgesundheitsorganisation
+Medizin und Menschenwürde
 
 er führt jede weitere Aufgabe durch, die dem Regionalausschuss von der Gesundheitsversammlung, vom Rat oder vom Generaldirektor übertragen werden kann.
 
@@ -683,7 +683,7 @@ Empfehlungen der Gesundheitsversammlung vor.
 Fassung gemäss Beschluss der 26. Weltgesundheitsversammlung vom 22. Mai 1973,
 in Kraft seit 3. Febr. 1977 (AS 1977 621 Ziff. I).
 
-Verfassung
+Weltgesundheitsorganisation. Verfassung
 
 0.810.1
 
@@ -718,7 +718,7 @@ Fragen gleicher Natur gemäss den Buchstaben a und b dieses Artikels durchgefüh
 
 0.810.1
 
-Weltgesundheitsorganisation
+Medizin und Menschenwürde
 
 Kapitel XIV
 Berichterstattung der Staaten
@@ -747,7 +747,7 @@ Erreichung ihres Zieles und die Durchführung ihrer Aufgaben notwendigen Privile
 
 16
 
-Verfassung
+Weltgesundheitsorganisation. Verfassung
 
 0.810.1
 
@@ -787,7 +787,7 @@ annehmbarer und zwischen den zuständigen Organen der betreffenden Organisatione
 
 0.810.1
 
-Weltgesundheitsorganisation
+Medizin und Menschenwürde
 
 Kapitel XVII
 Verfassungsänderungen
@@ -823,7 +823,7 @@ betreffende Frage erforderlich sind.
 
 SR 0.193.501
 
-Verfassung
+Weltgesundheitsorganisation. Verfassung
 
 0.810.1
 
@@ -861,7 +861,7 @@ Der Generalsekretär der Vereinten Nationen wird die an dieser Verfassung beteil
 
 0.810.1
 
-Weltgesundheitsorganisation
+Medizin und Menschenwürde
 
 Zu Urkund dessen unterzeichnen die dazu ordnungsgemäss bevollmächtigten Vertreter die vorliegende Verfassung.
 Gegeben in der Stadt New York am zweiundzwanzigsten Juli 1946 in einer einzigen
@@ -873,9 +873,9 @@ Nationen wird jeder an der Konferenz vertretenen Regierung beglaubigte Abschrift
 
 0.810.1
 
-Verfassung
+Weltgesundheitsorganisation. Verfassung
 
-Geltungsbereich am 25. Juni 200911
+Geltungsbereich am 8. Mai 201411
 Vertragsstaaten
 
 Ratifikation
@@ -918,7 +918,7 @@ Chile
 China
 Cook-Inseln
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
 Deutschland
 Dominica
@@ -1067,14 +1067,14 @@ Dominica
 
 11
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 1970 1083, 1972 2622, 1975 1499, 1977 622, 1981 88, 1983 1340, 1984 613, 1985
+1646, 1996 733, 2006 829, 2009 3719 und 2014 1197. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 21
 
 0.810.1
 
-Weltgesundheitsorganisation
+Medizin und Menschenwürde
 
 Vertragsstaaten
 
@@ -1301,7 +1301,7 @@ Komoren
 
 0.810.1
 
-Verfassung
+Weltgesundheitsorganisation. Verfassung
 
 Vertragsstaaten
 
@@ -1522,7 +1522,7 @@ Norwegen
 
 0.810.1
 
-Weltgesundheitsorganisation
+Medizin und Menschenwürde
 
 Vertragsstaaten
 
@@ -1546,9 +1546,6 @@ Portugal
 Ruanda
 Rumänien
 Russland
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
 Salomoninseln
 Sambia
 Samoa
@@ -1568,14 +1565,17 @@ Slowenien
 Somalia
 Spanien
 Sri Lanka
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
 Südafrika
 Sudan
+Südsudan
 Suriname
 Swasiland
 Syrien
 Tadschikistan
 Tansania
-Thailand
 
 28. Mai
 1971
@@ -1603,9 +1603,6 @@ Thailand
 1948
 24. März
 1948
-3. Dezember 1984
-11. November 1980
-1. September 1983
 4. April
 1983
 2. Februar
@@ -1642,10 +1639,14 @@ Thailand
 1951
 7. Juli
 1948
+3. Dezember 1984
+11. November 1980
+1. September 1983
 7. August
 1947
 14. Mai
 1956
+27. September 2011
 25. März
 1976
 16. April
@@ -1655,7 +1656,6 @@ Thailand
 1992
 26. April
 1964
-26. September 1947
 
 28. Mai
 1971
@@ -1683,9 +1683,6 @@ Thailand
 1948
 7. April
 1948
-3. Dezember 1984
-11. November 1980
-1. September 1983
 4. April
 1983
 2. Februar
@@ -1722,10 +1719,14 @@ Thailand
 1951
 7. Juli
 1948
+3. Dezember 1984
+11. November 1980
+1. September 1983
 7. April
 1948
 14. Mai
 1956
+27. September 2011
 25. März
 1976
 16. April
@@ -1736,14 +1737,12 @@ Thailand
 1992
 26. April
 1964
-7. April
-1948
 
 24
 
 0.810.1
 
-Verfassung
+Weltgesundheitsorganisation. Verfassung
 
 Vertragsstaaten
 
@@ -1753,6 +1752,7 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Thailand
 Timor-Leste
 Togo
 Tonga
@@ -1777,6 +1777,7 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+26. September 1947
 27. September 2002
 13. Mai
 1960
@@ -1822,6 +1823,8 @@ Zypern
 16. Januar
 1961
 
+7. April
+1948
 27. September 2002
 13. Mai
 1960
@@ -1873,4 +1876,4 @@ Zypern
 
 26
 
-Weltgesundheitsorganisation
+Medizin und Menschenwürde
