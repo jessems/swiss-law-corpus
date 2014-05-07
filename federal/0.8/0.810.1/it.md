@@ -4,8 +4,8 @@ sr: "0.810.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/1015_1002_976"
 title: "Costituzione dell'Organizzazione mondiale della sanità del 22 luglio 1946"
 lang: "it"
-version: "2009-06-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1015_1002_976/20090625/it/pdf-a/fedlex-data-admin-ch-eli-cc-1948-1015_1002_976-20090625-it-pdf-a.pdf"
+version: "2014-05-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1015_1002_976/20140508/it/pdf-a/fedlex-data-admin-ch-eli-cc-1948-1015_1002_976-20140508-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 19 dicembre 19462
 Strumenti di ratificazione depositati dalla Svizzera il 29 marzo 1947
 Entrata in vigore il 7 aprile 1948
 
-(Stato 25 giugno 2009)
+(Stato 8 maggio 2014)
 
 Gli Stati partecipanti alla presente costituzione dichiarano, conformemente alla Carta
 delle Nazioni Unite3, che alla base della felicità dei popoli, delle loro relazioni
@@ -61,7 +61,7 @@ RS 0.120
 
 0.810.1
 
-Organizzazione mondiale della sanità
+Medicia e dignità dell’essere umano
 
 presente costituzione ed istituiscono con ciò l’Organizzazione mondiale della sanità,
 come organizzazione speciale delle Nazioni Unite.
@@ -125,7 +125,7 @@ sanitarie, il miglior impiego degli intervalli di risposo, il miglioramento dell
 condizioni economiche e di lavoro, come pure di tutti gli altri fattori
 dell’igiene dell’ambiente;
 
-Costituzione
+Organizzazione mondiale della Sanità. Costituzione
 
 0.810.1
 
@@ -200,7 +200,7 @@ conformemente alle disposizioni del Capo XIX ed alle loro proprie norme costituz
 
 0.810.1
 
-Organizzazione mondiale della sanità
+Medicia e dignità dell’essere umano
 
 Art. 5
 Gli Stati, i governi dei quali sono stati invitati ad inviare osservatori alla Conferenza
@@ -239,7 +239,7 @@ a)
 Dall’Assemblea mondiale della sanità (qui di seguito chiamata Assemblea
 della sanità);
 
-Costituzione
+Organizzazione mondiale della Sanità. Costituzione
 
 b)
 
@@ -282,7 +282,7 @@ successori.
 
 0.810.1
 
-Organizzazione mondiale della sanità
+Medicia e dignità dell’essere umano
 
 Art. 17
 L’Assemblea della sanità emana il proprio regolamento interno.
@@ -352,7 +352,7 @@ dell’Organizzazione.
 
 6
 
-Costituzione
+Organizzazione mondiale della Sanità. Costituzione
 
 0.810.1
 
@@ -410,7 +410,7 @@ mondiale della Sanità (art. II del Reg. addizionale che modifica il Reg. sanita
 
 0.810.1
 
-Organizzazione mondiale della sanità
+Medicia e dignità dell’essere umano
 
 Art. 23
 L’Assemblea della sanità è autorizzata a fare raccomandazioni agli Stati Membri in
@@ -461,7 +461,7 @@ Nuovo testo giusta l’emendamento n. I della 51a Assemblea mondiale della sanit
 Nuovo testo giusta l’emendamento n. I della 51a Assemblea mondiale della sanità del
 16 mag. 1998, in vigore dal 15 set. 2005 (RU 2006 829).
 
-Costituzione
+Organizzazione mondiale della Sanità. Costituzione
 
 0.810.1
 
@@ -514,7 +514,7 @@ delle conferenze da essa convocate. Egli può delegare queste funzioni.
 
 0.810.1
 
-Organizzazione mondiale della sanità
+Medicia e dignità dell’essere umano
 
 Art. 33
 Il Direttore generale, od il suo rappresentante, può stabilire, mediante accordo con
@@ -552,7 +552,7 @@ Nuovo testo giusta l’emendamento n. I della 26a Assemblea mondiale della sanit
 22 mag. 1973, in vigore dal 3 feb. 1977 (RU 1977 621 n. I).
 Non pubblicato nella RU.
 
-Costituzione
+Organizzazione mondiale della Sanità. Costituzione
 
 0.810.1
 
@@ -591,7 +591,7 @@ consultato le Nazioni Unite.
 
 0.810.1
 
-Organizzazione mondiale della sanità
+Medicia e dignità dell’essere umano
 
 Capo XI
 Degli accordi regionali
@@ -623,20 +623,21 @@ Art. 49
 I comitati regionali stabiliscono il loro proprio regolamento.
 Art. 50
 Le funzioni del comitato regionale sono le seguenti:
-a)
 
 12
+
+a)
 
 Formulare le direttive concernenti questioni di carattere esclusivamente
 regionale;
 
-Costituzione
-
-0.810.1
-
 b)
 
 Controllare l’attività dell’ufficio regionale;
+
+Organizzazione mondiale della Sanità. Costituzione
+
+0.810.1
 
 c)
 
@@ -688,7 +689,7 @@ interessate.
 
 0.810.1
 
-Organizzazione mondiale della sanità
+Medicia e dignità dell’essere umano
 
 Capo XII
 Del bilancio di previsione e delle spese
@@ -726,7 +727,7 @@ Queste questioni concernono: l’accettazione di convenzioni o di accordi; l’a
 Nuovo testo giusta l’emendamento n. I della 26a Assemblea mondiale della sanità del
 22 mag. 1973, in vigore dal 3 feb. 1977 (RU 1977 621 n. I).
 
-Costituzione
+Organizzazione mondiale della Sanità. Costituzione
 
 0.810.1
 
@@ -762,7 +763,7 @@ necessaria per il raggiungimento del suo fine e l’esercizio delle sue funzioni
 
 0.810.1
 
-Organizzazione mondiale della sanità
+Medicia e dignità dell’essere umano
 
 Art. 67
 a) L’Organizzazione gode sul territorio d’ogni Stato Membro dei privilegi e delle
@@ -796,7 +797,7 @@ l’Organizzazione può assumere le funzioni, le risorse e gli obblighi di altre
 
 16
 
-Costituzione
+Organizzazione mondiale della Sanità. Costituzione
 
 0.810.1
 
@@ -838,7 +839,7 @@ RS 0.193.501
 
 0.810.1
 
-Organizzazione mondiale della sanità
+Medicia e dignità dell’essere umano
 
 Egli deve prendere le disposizioni necessarie per sottoporre la questione alla Corte;
 in esse sono comprese quelle necessarie all’esposizione degli argomenti a sostegno
@@ -873,7 +874,7 @@ Il Segretario generale delle Nazioni Unite informerà gli Stati partecipanti all
 
 18
 
-Costituzione
+Organizzazione mondiale della Sanità. Costituzione
 
 0.810.1
 
@@ -890,9 +891,9 @@ rappresentato alla Conferenza.
 
 0.810.1
 
-Organizzazione mondiale della sanità
+Medicia e dignità dell’essere umano
 
-Campo d'applicazione il 25 giugno 200911
+Campo d’applicazione l’8 maggio 201411
 Stati partecipanti
 
 Ratifica
@@ -937,7 +938,6 @@ Ciad
 Cile
 Cina
 Cipro
-Colombia
 
 19 aprile
 26 maggio
@@ -977,7 +977,6 @@ Colombia
 15 ottobre
 22 luglio
 16 gennaio
-14 maggio
 
 11
 
@@ -1023,7 +1022,6 @@ Entrata in vigore
 1948
 1946 F
 1961
-1959
 
 19 aprile
 7 aprile
@@ -1063,10 +1061,6 @@ Entrata in vigore
 15 ottobre
 7 aprile
 16 gennaio
-14 maggio
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
 
 1948
 1948
@@ -1106,11 +1100,15 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1948
 1948
 1961
-1959
+
+RU 1970 1079, 1972 2456, 1975 1499, 1977 622, 1981 88, 1983 1340, 1984 613, 1985
+1646, 1996 733, 2006 829, 2009 3719 e 2014 1197.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 0.810.1
 
-Costituzione
+Organizzazione mondiale della Sanità. Costituzione
 
 Stati partecipanti
 
@@ -1118,6 +1116,7 @@ Ratifica
 Firmato senza riserva
 di ratificazione (F)
 
+Colombia
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
@@ -1161,8 +1160,8 @@ Haiti
 Honduras
 India
 Indonesia
-Iran
 
+14 maggio
 9 dicembre
 26 ottobre
 24 febbraio
@@ -1206,10 +1205,10 @@ Iran
 8 aprile
 12 gennaio
 23 maggio
-23 novembre
 
 Entrata in vigore
 
+1959
 1975
 1960
 1961
@@ -1253,8 +1252,8 @@ Entrata in vigore
 1949
 1948
 1950
-1946
 
+14 maggio
 9 dicembre
 26 ottobre
 24 febbraio
@@ -1298,8 +1297,8 @@ Entrata in vigore
 8 aprile
 7 aprile
 23 maggio
-7 aprile
 
+1959
 1975
 1960
 1961
@@ -1343,12 +1342,11 @@ Entrata in vigore
 1949
 1948
 1950
-1948
 21
 
 0.810.1
 
-Organizzazione mondiale della sanità
+Medicia e dignità dell’essere umano
 
 Stati partecipanti
 
@@ -1356,6 +1354,7 @@ Ratifica
 Firmato senza riserva
 di ratificazione (F)
 
+Iran
 Iraq
 Irlanda
 Islanda
@@ -1399,8 +1398,8 @@ Nauru
 Nepal
 Nicaragua
 Niger
-Nigeria
 
+23 novembre
 23 settembre
 20 ottobre
 17 giugno
@@ -1444,12 +1443,12 @@ Nigeria
 2 settembre
 24 aprile
 5 ottobre
-25 novembre
 
 22
 
 Entrata in vigore
 
+1946
 1947
 1947
 1948
@@ -1493,8 +1492,8 @@ Entrata in vigore
 1953
 1950
 1960
-1960
 
+7 aprile
 7 aprile
 7 aprile
 17 giugno
@@ -1538,8 +1537,8 @@ Entrata in vigore
 2 settembre
 24 aprile
 5 ottobre
-25 novembre
 
+1948
 1948
 1948
 1948
@@ -1583,11 +1582,10 @@ Entrata in vigore
 1953
 1950
 1960
-1960
 
 0.810.1
 
-Costituzione
+Organizzazione mondiale della Sanità. Costituzione
 
 Stati partecipanti
 
@@ -1595,6 +1593,7 @@ Ratifica
 Firmato senza riserva
 di ratificazione (F)
 
+Nigeria
 Niue
 Norvegia
 Nuova Zelanda
@@ -1635,11 +1634,11 @@ Sri Lanka
 Stati Uniti
 Sudafrica
 Sudan
+Sudan del Sud
 Suriname
 Svezia
-Svizzera
-Swaziland
 
+25 novembre
 5 maggio
 18 agosto
 10 dicembre
@@ -1680,13 +1679,13 @@ Swaziland
 21 giugno
 7 agosto
 14 maggio
+27 settembre
 25 marzo
 28 agosto
-26 marzo
-16 aprile
 
 Entrata in vigore
 
+1960
 1994
 1947
 1946
@@ -1727,11 +1726,11 @@ Entrata in vigore
 1948
 1947
 1956
+2011
 1976
 1947
-1947
-1973
 
+25 novembre
 5 maggio
 7 aprile
 7 aprile
@@ -1772,11 +1771,11 @@ Entrata in vigore
 21 giugno
 7 aprile
 14 maggio
+27 settembre
 25 marzo
 7 aprile
-7 aprile
-16 aprile
 
+1960
 1994
 1948
 1948
@@ -1817,15 +1816,14 @@ Entrata in vigore
 1948
 1948
 1956
+2011
 1976
 1948
-1948
-1973
 23
 
 0.810.1
 
-Organizzazione mondiale della sanità
+Medicia e dignità dell’essere umano
 
 Stati partecipanti
 
@@ -1833,6 +1831,8 @@ Ratifica
 Firmato senza riserva
 di ratificazione (F)
 
+Svizzera
+Swaziland
 Tagikistan
 Tanzania
 Thailandia
@@ -1856,6 +1856,8 @@ Yemen
 Zambia
 Zimbabwe
 
+26 marzo
+16 aprile
 4 maggio
 26 aprile
 26 settembre
@@ -1883,6 +1885,8 @@ Zimbabwe
 
 Entrata in vigore
 
+1947
+1973
 1992
 1964
 1947
@@ -1906,6 +1910,8 @@ Entrata in vigore
 1965 F
 1980
 
+7 aprile
+16 aprile
 4 maggio
 26 aprile
 7 aprile
@@ -1929,6 +1935,8 @@ Entrata in vigore
 2 febbraio
 16 maggio
 
+1948
+1973
 1992
 1964
 1948
