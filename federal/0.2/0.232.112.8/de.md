@@ -4,8 +4,8 @@ sr: "0.232.112.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/685_683_684"
 title: "Abkommen von Nizza über die Internationale Klassifikation von Waren und Dienstleistungen für die Eintragung von Marken, revidiert in Stockholm am 14. Juli 1967"
 lang: "de"
-version: "2008-06-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/685_683_684/20080616/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-685_683_684-20080616-de-pdf-a.pdf"
+version: "2014-05-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/685_683_684/20140508/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-685_683_684-20140508-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 2. Dezember 19693
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Januar 1970
 In Kraft getreten für die Schweiz am 4. Mai 1970
 
-(Stand am 16. Juni 2008)
+(Stand am 8. Mai 2014)
 
 Art. 1
 
@@ -109,8 +109,8 @@ der Mehrheit der Vertragsländer.
 
 2
 
-Internationale Klassifikation von Waren und Dienstleistungen.
-Abk. von Nizza, revidiert in Stockholm
+Internationale Klassifikation von Waren und Dienstleistungen für
+die Eintragung von Marken. Abk. von Nizza, revidiert in Stockholm
 
 0.232.112.8
 
@@ -178,10 +178,8 @@ zur Verwirklichung der Ziele des besonderen Verbandes für zweckdienlich hält;
 vii) bestimmt, welche Nichtmitgliedländer des besonderen Verbandes, welche zwischenstaatlichen und welche internationalen nichtstaatlichen
 Organisationen zu ihren Sitzungen als Beobachter zugelassen werden;
 viii) beschliesst Änderungen der Artikel 5 bis 8;
-ix) nimmt jede andere Handlung vor, die zur Erreichung der Ziele des
-besonderen Verbandes geeignet ist;
-x) nimmt alle anderen Aufgaben wahr, die sich aus diesem Abkommen
-ergeben.
+ix) nimmt jede andere Handlung vor, die zur Erreichung der Ziele des besonderen Verbandes geeignet ist;
+x) nimmt alle anderen Aufgaben wahr, die sich aus diesem Abkommen ergeben.
 b)
 
 3) a)
@@ -205,16 +203,13 @@ als die Hälfte, aber mindestens ein Drittel der Mitgliedländer der Versammlung
 über das Verfahren der Versammlung nur dann wirksam, wenn die folgenden Bedingungen erfüllt sind: Das Internationale Büro teilt diese Beschlüsse
 den Mitgliedländern der Versammlung mit, die nicht vertreten waren, und
 lädt sie ein, innerhalb einer Frist von drei Monaten vom Zeitpunkt der Mitteilung an schriftlich ihre Stimme oder Stimmenthaltung bekanntzugeben.
-Entspricht nach Ablauf der Frist die Zahl der Länder, die auf diese Weise
-ihre Stimme oder Stimmenthaltung bekanntgegeben haben, mindestens der
+Entspricht nach Ablauf der Frist die Zahl der Länder, die auf diese Weise ihre Stimme oder Stimmenthaltung bekanntgegeben haben, mindestens der
 Zahl der Länder, die für die Erreichung des Quorums während der Tagung
-gefehlt hatte, so werden die Beschlüsse wirksam, sofern gleichzeitig die
-erforderliche Mehrheit noch vorhanden ist.
+gefehlt hatte, so werden die Beschlüsse wirksam, sofern gleichzeitig die erforderliche Mehrheit noch vorhanden ist.
 
 d)
 
-Vorbehaltlich des Artikels 8 Absatz 2) fasst die Versammlung ihre
-Beschlüsse mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen.
+Vorbehaltlich des Artikels 8 Absatz 2) fasst die Versammlung ihre Beschlüsse mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen.
 
 e)
 
@@ -222,16 +217,15 @@ Stimmenthaltung gilt nicht als Stimmabgabe.
 
 f)
 
-Ein Delegierter kann nur ein Land vertreten und nur in dessen Namen
-abstimmen.
+Ein Delegierter kann nur ein Land vertreten und nur in dessen Namen abstimmen.
 
 g)
 
 Die Länder des besonderen Verbandes, die nicht Mitglied der Versammlung
 sind, werden zu den Sitzungen der Versammlung als Beobachter zugelassen.
 
-Internationale Klassifikation von Waren und Dienstleistungen.
-Abk. von Nizza, revidiert in Stockholm
+Internationale Klassifikation von Waren und Dienstleistungen für
+die Eintragung von Marken. Abk. von Nizza, revidiert in Stockholm
 
 0.232.112.8
 
@@ -361,17 +355,15 @@ der rückständige Betrag die Summe der von ihm für die zwei vorhergehenden vol
 jedes dieser Organe einem solchen Land gestatten, das Stimmrecht in diesem
 Organ weiter auszuüben, wenn und solange es überzeugt ist, dass der Zah-
 
-Internationale Klassifikation von Waren und Dienstleistungen.
-Abk. von Nizza, revidiert in Stockholm
+Internationale Klassifikation von Waren und Dienstleistungen für
+die Eintragung von Marken. Abk. von Nizza, revidiert in Stockholm
 
 0.232.112.8
 
 lungsrückstand eine Folge aussergewöhnlicher und unabwendbarer Umstände ist.
 e)
 
-Wird der Haushaltsplan nicht vor Beginn eines neuen Rechnungsjahres
-beschlossen, so wird der Haushaltsplan des Vorjahres nach Massgabe der
-Finanzvorschriften übernommen.
+Wird der Haushaltsplan nicht vor Beginn eines neuen Rechnungsjahres beschlossen, so wird der Haushaltsplan des Vorjahres nach Massgabe der Finanzvorschriften übernommen.
 
 5) Die Höhe der Gebühren und Beträge für Dienstleistungen des Internationalen
 Büros im Rahmen des besonderen Verbandes wird vom Generaldirektor festgesetzt,
@@ -469,8 +461,8 @@ diese Fassung des Abkommens ratifiziert oder ihr beitritt.
 SR 0.232.01/.04
 SR 0.232.112.7
 
-Internationale Klassifikation von Waren und Dienstleistungen.
-Abk. von Nizza, revidiert in Stockholm
+Internationale Klassifikation von Waren und Dienstleistungen für
+die Eintragung von Marken. Abk. von Nizza, revidiert in Stockholm
 
 Art. 10
 
@@ -585,8 +577,8 @@ der genannten Frist als Mitglied der Versammlung.
 SR 0.232.04 und 0.232.01/.03 Art. 16bis
 SR 0.230
 
-Internationale Klassifikation von Waren und Dienstleistungen.
-Abk. von Nizza, revidiert in Stockholm
+Internationale Klassifikation von Waren und Dienstleistungen für
+die Eintragung von Marken. Abk. von Nizza, revidiert in Stockholm
 
 0.232.112.8
 
@@ -635,8 +627,8 @@ Bild; Apparate und Instrumente für die Leitung, die Verteilung, die Umwandlung,
 
 AS 2003 632
 
-Internationale Klassifikation von Waren und Dienstleistungen.
-Abk. von Nizza, revidiert in Stockholm
+Internationale Klassifikation von Waren und Dienstleistungen für
+die Eintragung von Marken. Abk. von Nizza, revidiert in Stockholm
 
 0.232.112.8
 
@@ -690,8 +682,7 @@ Klasse 27. Teppiche, Fussmatten, Matten, Linoleum und andere Bodenbeläge;
 Tapeten (ausgenommen aus textilem Material).
 Klasse 28. Spiele, Spielzeug; Turn- und Sportartikel, soweit sie nicht in anderen
 Klassen enthalten sind; Christbaumschmuck.
-Klasse 29. Fleisch, Fisch, Geflügel und Wild; Fleischextrakte; konserviertes,
-getrocknetes und gekochtes Obst und Gemüse; Gallerten (Gelees), Konfitüren,
+Klasse 29. Fleisch, Fisch, Geflügel und Wild; Fleischextrakte; konserviertes, getrocknetes und gekochtes Obst und Gemüse; Gallerten (Gelees), Konfitüren,
 Fruchtmuse; Eier, Milch und Milchprodukte; Speiseöle und -fette.
 Klasse 30. Kaffee, Tee, Kakao, Zucker, Reis, Tapioka, Sago, Kaffee-Ersatzmittel;
 Mehle und Getreidepräparate, Brot, feine Backwaren und Konditorwaren, Speiseeis;
@@ -715,8 +706,8 @@ von Reisen.
 
 14
 
-Internationale Klassifikation von Waren und Dienstleistungen.
-Abk. von Nizza, revidiert in Stockholm
+Internationale Klassifikation von Waren und Dienstleistungen für
+die Eintragung von Marken. Abk. von Nizza, revidiert in Stockholm
 
 0.232.112.8
 
@@ -726,8 +717,7 @@ Klasse 42. Dienstleistungen im Bereich der Wissenschaft und der Technologie,
 sowie diesbezügliche Forschungs- und Entwicklungsdienstleistungen; industrielle
 Analysen und Forschung; Entwurf und Entwicklung von Computern und Computerprogrammen; Rechtsberatung und -vertretung.
 Klasse 43. Verpflegung; Beherbergung von Gästen.
-Klasse 44. Dienstleistungen eines Arztes; Dienstleistungen eines Tierarztes;
-Gesundheits- und Schönheitspflege für Menschen und Tiere; Dienstleistungen im
+Klasse 44. Dienstleistungen eines Arztes; Dienstleistungen eines Tierarztes; Gesundheits- und Schönheitspflege für Menschen und Tiere; Dienstleistungen im
 Bereich der Land-, Garten- und Forstwirtschaft.
 Klasse 45. Von Dritten erbrachte, persönliche und gesellschaftliche Dienstleistungen zur Befriedigung persönlicher Bedürfnisse; Sicherheitsdienstleistungen für den
 Schutz von Sachwerten und Individuen.
@@ -738,13 +728,12 @@ Schutz von Sachwerten und Individuen.
 
 Gewerblicher Rechtsschutz
 
-Geltungsbereich am 16. Juni 200813
+Geltungsbereich am 8. Mai 201413
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Algerien
 Australiena
@@ -774,15 +763,16 @@ Luxemburga
 Marokko
 Mazedoniena
 Monacoa
-Montenegro
+Montenegroa
 Niederlandea
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
 Norwegena
 Österreicha
 Russlanda
 Schwedena
 Schweiz
-Serbien
-Sloweniena
+Serbiena
 
 24. März
 10. Mai
@@ -869,20 +859,6 @@ Inkrafttreten
 1975
 4. Dezember 2006 N
 4. Dezember 1974
-8. März
-1974
-11. Mai
-1973 B
-8. April
-1971 B
-12. August
-1969
-26. Januar
-1970
-14. Juni
-2001 N
-12. Juni
-1992 N
 
 12. August
 1975
@@ -917,6 +893,17 @@ Inkrafttreten
 2006
 6. März
 1975
+
+10. Oktober
+8. März
+11. Mai
+8. April
+12. August
+26. Januar
+14. Juni
+
+10. Oktober
+2010
 13. Juni
 1974
 18. August
@@ -928,32 +915,41 @@ Inkrafttreten
 1970
 27. April
 1992
-25. Juni
-1991
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+2010
+1974
+1973 B
+1971 B
+1969
+1970
+2001 N
+
+AS 1973 1719, 1979 293, 1984 981, 2003 3422, 2008 4047 und 2014 1215.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 0.232.112.8
 
-Internationale Klassifikation von Waren und Dienstleistungen.
-Abk. von Nizza, revidiert in Stockholm
+Internationale Klassifikation von Waren und Dienstleistungen für
+die Eintragung von Marken. Abk. von Nizza, revidiert in Stockholm
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Sloweniena
 Spaniena
 Tschechische Republika
 Ungarna
 Vereinigtes Königreicha
 Vereinigte Staatena
 
+12. Juni
+1992 N
 2. Februar
 1979
 1. Januar
@@ -964,6 +960,8 @@ Vereinigte Staatena
 23. Februar
 1972 B
 
+25. Juni
+1991
 9. Mai
 1979
 29. Dezember 1970
