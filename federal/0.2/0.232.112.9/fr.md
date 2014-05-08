@@ -4,8 +4,8 @@ sr: "0.232.112.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/532_532_532"
 title: "Arrangement de Nice concernant la classification internationale des produits et des services aux fins de l'enregistrement des marques, révisé à Genève le 13 mai 1977"
 lang: "fr"
-version: "2011-05-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/532_532_532/20110523/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-532_532_532-20110523-fr-pdf-a.pdf"
+version: "2014-05-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/532_532_532/20140509/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-532_532_532-20140509-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,15 +14,15 @@ format: "pdf"
 Texte original
 
 Arrangement de Nice
-concernant la classification internationale
-des produits et des services aux fins de l’enregistrement
-des marques revisé à Genève le 13 mai 1977
+concernant la classification internationale des produits
+et des services aux fins de l’enregistrement des marques
+revisé à Genève le 13 mai 1977
 Conclu à Genève le 13 mai 1977
 Approuvé par l’Assemblée fédérale le 16 septembre 19851
 Instrument de ratification déposé par la Suisse le 22 janvier 1986
 Entré en vigueur pour la Suisse le 22 avril 1986
 
-(Etat le 23 mai 2011)
+(Etat le 9 mai 2014)
 
 Art. 1
 
@@ -125,16 +125,15 @@ classification est celle qui lui est attribuée par chaque pays de l’Union par
 Notamment, la classification ne lie les pays de l’Union particulière ni quant à
 l’appréciation de l’étendue de la protection de la marque, ni quant à la reconnaissance des marques de service.
 2) Chacun des pays de l’Union particulière se réserve la faculté d’appliquer la classification à titre de système principal ou de système auxiliaire.
-
+3) Les administrations compétentes des pays de l’Union particulière feront figurer
+dans les titres et publications officiels des enregistrements des marques les numéros
 2
 
 Classification internationale des produits et des service.
-Arrangement de Nice revisé à Genève
+Ar. de Nice revisé à Genève
 
 0.232.112.9
 
-3) Les administrations compétentes des pays de l’Union particulière feront figurer
-dans les titres et publications officiels des enregistrements des marques les numéros
 des classes de la classification auxquelles appartiennent les produits ou les services
 pour lesquels la marque est enregistrée.
 4) Le fait qu’une dénomination figure dans la liste alphabétique n’affecte en rien les
@@ -180,9 +179,11 @@ contribution substantielle au développement de la classification la possibilit�
 prendre part aux réunions des sous-comités et groupes de travail du Comité
 d’experts.
 5) Les propositions de changements à apporter à la classification peuvent être faites
-par l’administration compétente de tout pays de l’Union particulière, le Bureau in5
+par l’administration compétente de tout pays de l’Union particulière, le Bureau international, les organisations intergouvernementales représentées au Comité
+d’experts en vertu de l’al. 2) b) et tout pays ou organisation spécialement invité par
+5
 
-RS 0.232.01/.04
+RS 0.232.01, 0.232.04
 
 3
 
@@ -190,8 +191,6 @@ RS 0.232.01/.04
 
 Propriété industrielle
 
-ternational, les organisations intergouvernementales représentées au Comité
-d’experts en vertu de l’al. 2) b) et tout pays ou organisation spécialement invité par
 le Comité d’experts à formuler de telles propositions. Les propositions sont communiquées au Bureau international, qui les soumet aux membres du Comité d’experts et
 aux observateurs au plus tard deux mois avant la session du Comité d’experts au
 cours de laquelle elles seront examinées.
@@ -248,20 +247,18 @@ l’a désignée.
 
 Sous réserve des dispositions des art. 3 et 4, l’Assemblée:
 i) traite de toutes les questions concernant le maintien et le développement de l’Union particulière et l’application du présent Arrangement,
+ii) donne au Bureau international des directives concernant la préparation
+des conférences de revision, compte étant dûment tenu des observations
+des pays de l’Union particulière qui n’ont pas ratifié le présent Acte ou
+n’y ont pas adhéré;
 
 4
 
 Classification internationale des produits et des service.
-Arrangement de Nice revisé à Genève
+Ar. de Nice revisé à Genève
 
 0.232.112.9
 
-ii)
-
-donne au Bureau international des directives concernant la préparation
-des conférences de revision, compte étant dûment tenu des observations
-des pays de l’Union particulière qui n’ont pas ratifié le présent Acte ou
-n’y ont pas adhéré;
 iii) examine et approuve les rapports et les activités du Directeur général de
 l’Organisation (ci-après dénommé «le Directeur général») relatifs à
 l’Union particulière et lui donne toutes directives utiles concernant les
@@ -272,8 +269,9 @@ v) adopte le règlement financier de l’Union particulière;
 vi) crée, outre le Comité d’experts mentionné à l’art. 3, les autres comités
 d’experts et les groupes de travail qu’elle juge utiles à la réalisation des
 objectifs de l’Union particulière;
-vii) décide quels sont les pays non membres de l’Union particulière et quelles sont les organisations intergouvernementales et internationales non
-gouvernementales, qui peuvent être admis à ses réunions en qualité
+vii) décide quels sont les pays non membres de l’Union particulière et
+quelles sont les organisations intergouvernementales et internationales
+non gouvernementales, qui peuvent être admis à ses réunions en qualité
 d’observateurs;
 viii) adopte les modifications des art. 5 à 8,
 ix) entreprend toute autre action appropriée en vue d’atteindre les objectifs
@@ -305,14 +303,7 @@ compter de la date de ladite communication, leur vote ou leur abstention. Si,
 ou leur abstention est au moins égal au nombre de pays qui faisait défaut
 pour que le quorum fût atteint lors de la session, lesdites décisions deviennent exécutoires, pourvu qu’en même temps la majorité nécessaire reste acquise.
 
-Modification du 2 oct. 1979.
-
-5
-
-0.232.112.9
 d)
-
-Propriété industrielle
 
 Sous réserve des dispositions de l’art. 8.2), les décisions de l’Assemblée sont
 prises à la majorité des deux tiers des votes exprimés.
@@ -320,6 +311,14 @@ prises à la majorité des deux tiers des votes exprimés.
 e)
 
 L’abstention n’est pas considérée comme un vote.
+
+Modification du 2 oct. 1979.
+
+5
+
+0.232.112.9
+
+Propriété industrielle
 
 f)
 
@@ -334,7 +333,8 @@ sont admis à ses réunions en qualité d’observateurs.
 4) a)
 
 L’Assemblée se réunit une fois tous les deux ans7 en session ordinaire sur
-convocation du Directeur général et, sauf cas exceptionnels, pendant la même période et au même lieu que l’Assemblée générale de l’Organisation.
+convocation du Directeur général et, sauf cas exceptionnels, pendant la
+même période et au même lieu que l’Assemblée générale de l’Organisation.
 
 b)
 
@@ -387,22 +387,21 @@ Le Directeur général et les personnes désignées par lui prennent part, sans
 droit de vote, aux délibérations dans ces conférences.
 
 4) Le Bureau international exécute toutes autres tâches qui lui sont attribuées.
+Art. 7
+1) a)
 7
 
 6
 
+Finances
+L’Union particulière a un budget.
+
 Modification du 2 oct. 1979.
 
 Classification internationale des produits et des service.
-Arrangement de Nice revisé à Genève
-
-Art. 7
-1) a)
+Ar. de Nice revisé à Genève
 
 0.232.112.9
-
-Finances
-L’Union particulière a un budget.
 
 b)
 
@@ -463,14 +462,15 @@ son arriéré est égal ou supérieur à celui des contributions dont il est red
 Cependant, un tel pays peut être autorisé à conserver l’exercice de son droit
 de vote au sein dudit organe aussi longtemps que ce dernier estime que le retard résulte de circonstances exceptionnelles et inévitables.
 
+e)
+
+Dans le cas où le budget n’est pas adopté avant le début d’un nouvel exercice, le budget de l’année précédente est reconduit selon les modalités prévues par le règlement financier.
+
 7
 
 0.232.112.9
-e)
 
 Propriété industrielle
-
-Dans le cas où le budget n’est pas adopté avant le début d’un nouvel exercice, le budget de l’année précédente est reconduit selon les modalités prévues par le règlement financier.
 
 5) Le montant des taxes et sommes dues pour des services rendus par le Bureau
 international au titre de l’Union particulière est fixé par le Directeur général, qui fait
@@ -523,16 +523,17 @@ en conformité avec leurs règles constitutionnelles respectives, de la part des
 quarts des pays qui étaient membres de l’Assemblée au moment où la modification a
 été adoptée. Toute modification desdits articles ainsi acceptée lie tous les pays qui
 sont membres de l’Assemblée au moment où la modification entre en vigueur ou qui
+en deviennent membres à une date ultérieure; toutefois, toute modification qui augmente les obligations financières des pays de l’Union particulière ne lie que ceux
+d’entre eux qui ont notifié leur acceptation de ladite modification.
+
 8
 
 Classification internationale des produits et des service.
-Arrangement de Nice revisé à Genève
+Ar. de Nice revisé à Genève
+
+Art. 9
 
 0.232.112.9
-
-en deviennent membres à une date ultérieure; toutefois, toute modification qui augmente les obligations financières des pays de l’Union particulière ne lie que ceux
-d’entre eux qui ont notifié leur acceptation de ladite modification.
-Art. 9
 
 Ratification et adhésion; entrée en vigueur
 
@@ -571,6 +572,13 @@ Art. 10
 Durée
 
 Le présent Arrangement a la même durée que la Convention de Paris pour la protection de la propriété industrielle9.
+Art. 11
+
+Revision
+
+1) Le présent Arrangement peut être revisé périodiquement par des conférences des
+pays de l’Union particulière.
+2) La convocation des conférences de revision est décidée par l’Assemblée.
 
 8
 9
@@ -581,15 +589,9 @@ RS 0.232.01/.04
 9
 
 0.232.112.9
-Art. 11
 
 Propriété industrielle
 
-Revision
-
-1) Le présent Arrangement peut être revisé périodiquement par des conférences des
-pays de l’Union particulière.
-2) La convocation des conférences de revision est décidée par l’Assemblée.
 3) Les art. 5 à 8 peuvent être modifiés soit par une conférence de revision, soit
 conformément à l’art. 8.
 Art. 12
@@ -630,6 +632,14 @@ et le russe, dans lesquelles, à côté des langues visées au sous-alinéa a), 
 été signés les textes faisant foi de la Convention instituant l’Organisation
 Mondiale de la Propriété Intellectuelle11.
 
+c)
+
+Des textes officiels du présent Acte sont établis par le Directeur général,
+après consultation des gouvernements intéressés, dans les langues allemande, arabe, italienne et portugaise, et dans les autres langues que
+l’Assemblée peut indiquer.
+
+2) Le présent Acte reste ouvert à la signature jusqu’au 31 décembre 1977.
+
 10
 11
 
@@ -639,17 +649,10 @@ RS 0.232.04
 RS 0.230
 
 Classification internationale des produits et des service.
-Arrangement de Nice revisé à Genève
-
-c)
+Ar. de Nice revisé à Genève
 
 0.232.112.9
 
-Des textes officiels du présent Acte sont établis par le Directeur général,
-après consultation des gouvernements intéressés, dans les langues allemande, arabe, italienne et portugaise, et dans les autres langues que
-l’Assemblée peut indiquer.
-
-2) Le présent Acte reste ouvert à la signature jusqu’au 31 décembre 1977.
 3) a)
 
 Le Directeur général certifie et transmet deux copies du texte signé du présent Acte aux gouvernements de tous les pays de l’Union particulière et, sur
@@ -693,15 +696,13 @@ RS 0.232.01/.04
 
 Propriété industrielle
 
-Champ d’application le 23 mai 201113
+Champ d’application le 9 mai 201413
 Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-
-Entrée en vigueur
 
 Albanie
 Allemagne
@@ -718,6 +719,7 @@ Bénin
 Bosnie et Herzégovine
 Bulgarie
 Chine
+Hong Kong
 Macao
 Corée (Nord)
 Corée (Sud)
@@ -739,55 +741,65 @@ Guinée
 Hongrie
 Irlande
 Islande
-Italie
 
 19 juin
-2003 A
-28 septembre 1981
+28 septembre
 24 octobre
-2007 A
-6 décembre 2004 A
+6 décembre
 4 janvier
-1978
 19 mai
-1982
 14 juillet
-2003 A
-15 septembre 2005 A
-12 décembre 1984 A
+15 septembre
+12 décembre
 12 mars
-1998 A
 9 août
-1984
 3 avril
-1978 A
 2 juin
-1993 S
-27 novembre 2000 A
+27 novembre
 5 mai
-1994 A
-1er novembre 1999
+22 novembre
+1er novembre
 6 mars
-1997 A
 8 octobre
-1998 A
 28 juillet
-1992 S
-26 septembre 1995 A
+26 septembre
 3 mars
-1981 A
 8 juin
-2000 A
 18 mars
-2005 A
 2 février
-1979
 24 février
-1996 A
-29 novembre 1983
+29 novembre
 12 juillet
-1978
 18 janvier
+
+2003 A
+1981
+2007 A
+2004 A
+1978
+1982
+2003 A
+2005 A
+1984 A
+1998 A
+1984
+1978 A
+1993 S
+2000 A
+1994 A
+2012
+1999
+1997 A
+1998 A
+1992 S
+1995 A
+1981 A
+2000 A
+2005 A
+1979
+1996 A
+1983
+1978
 1980
 
 19 septembre
@@ -805,6 +817,7 @@ Italie
 6 mars
 27 février
 9 août
+27 février
 20 décembre
 6 juin
 8 janvier
@@ -834,6 +847,7 @@ Italie
 1992
 2001
 1994
+2013
 1999
 1997
 1999
@@ -855,29 +869,6 @@ Italie
 19 mai
 31 octobre
 23 décembre
-18 novembre
-
-22 avril
-28 février
-7 novembre
-5 novembre
-21 août
-6 février
-9 avril
-19 février
-
-1980
-2003
-1998
-1996
-1982
-1979
-1995
-1983
-
-13
-
-12
 
 1980
 2002 A
@@ -886,16 +877,38 @@ Italie
 1982
 1978
 1994 A
+
+22 avril
+28 février
+7 novembre
+5 novembre
+21 août
+6 février
+9 avril
+
+1980
+2003
+1998
+1996
 1982
+1979
+1995
 
-RO 1986 543, 1987 702, 1990 797, 2003 3423, 2005 4947, 2008 4049 et 2011 2967.
+13
+
+12
+
+Entrée en vigueur
+
+RO 1986 532, 1987 702, 1990 797, 2003 3423, 2005 4947, 2008 4049, 2011 2967,
+2014 1217.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
-
-Classification internationale des produits et des service.
-Arrangement de Nice revisé à Genève
+(www.dfae.admin.ch/traites).
 
 0.232.112.9
+
+Classification internationale des produits et des service.
+Ar. de Nice revisé à Genève
 
 Etats parties
 
@@ -904,8 +917,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
+Italie
 Jamaïque
 Japon
 Jordanie
@@ -922,8 +934,10 @@ Mexique
 Moldova
 Monaco
 Mongolie
+Monténégro
 Mozambique
 Norvège
+Nouvelle-Zélande a
 Ouzbékistan
 Pays-Bas
 Aruba
@@ -946,148 +960,184 @@ Syrie
 Tadjikistan
 Tanzanie
 Trinité-et-Tobago
-Turkménistan
-Turquie
 
-7 novembre 2005 A
-17 novembre 1989 A
+18 novembre
+7 novembre
+17 novembre
 14 août
-2008 A
 24 janvier
-2002 A
-10 septembre 1998 A
-29 septembre 1994 A
-14 novembre 1986 A
-22 novembre 1996 A
-16 septembre 1983
+10 septembre
+29 septembre
+14 novembre
+22 novembre
+16 septembre
 23 juillet
-1993
 28 juin
-2007 A
 24 juillet
-1995 A
-21 décembre 2000 A
-1er septembre 1997 A
+21 décembre
+1er septembre
 5 février
-1981
 16 mars
-2001 A
+16 novembre
 18 octobre
-2001 A
 6 avril
-1981
+16 juillet
 12 octobre
-2001 A
 11 mai
-1979
 2 février
-1994
-4 décembre 1996 A
+4 décembre
 30 avril
-1982
-18 décembre 1992 S
+18 décembre
 31 mars
-1998 A
 30 mars
-1979
-23 septembre 1987
+23 septembre
 27 juillet
-2005 A
-18 décembre 2000 A
-17 septembre 2010 A
-18 décembre 1998 A
-30 décembre 1992 S
+18 décembre
+17 septembre
+18 décembre
+30 décembre
 12 juin
-1992 S
-6 novembre 1978
+6 novembre
 22 janvier
-1986
 24 juillet
-1981 A
-28 décembre 2004 A
+28 décembre
 14 février
-1994 S
 14 juin
-1999 A
-20 décembre 1995 A
-7 mars
-2006 A
-1er octobre 1995 A
+20 décembre
 
-7 février
-2006
-20 février
-1990
-14 novembre 2008
-24 avril
-2002
-10 décembre 1998
-1er janvier
-1995
-14 février
-1987
-22 février
-1997
-21 décembre 1983
-8 septembre 1991
-28 septembre 2007
-24 octobre
-1995
-21 mars
-2001
-1er décembre 1997
-9 mai
-1981
-16 juin
-2001
-18 janvier
-2002
-7 juillet
-1981
-12 janvier
-2002
-15 août
-1979
-28 février
-1994
-4 mars
-1997
-30 juillet
+Entrée en vigueur
+
 1982
-1er janvier
+2005 A
+1989 A
+2008 A
+2002 A
+1998 A
+1994 A
+1986 A
+1996 A
+1983
 1993
-30 juin
-1998
-3 juillet
+2007 A
+1995 A
+2000 A
+1997 A
+1981
+2001 A
+2012 A
+2001 A
+1981
+2013 A
+2001 A
 1979
-30 décembre 1987
-27 octobre
-2005
-18 mars
-2001
-17 décembre 2010
-18 mars
-1999
-1er janvier
-1993
-25 juin
-1991
-6 février
+1994
+1996 A
+1982
+1992 S
+1998 A
 1979
-22 avril
+1987
+2005 A
+2000 A
+2010 A
+1998 A
+1992 S
+1992 S
+1978
 1986
-16 décembre 1981
-28 mars
-2005
-25 décembre 1991
-14 septembre 1999
-20 mars
-1996
-7 juin
-2006
-1er janvier
-1996
+1981 A
+2004 A
+1994 S
+1999 A
+1995 A
 
+19 février
+7 février
+20 février
+14 novembre
+24 avril
+10 décembre
+1er janvier
+14 février
+22 février
+21 décembre
+8 septembre
+28 septembre
+24 octobre
+21 mars
+1er décembre
+9 mai
+16 juin
+16 février
+18 janvier
+7 juillet
+16 octobre
+12 janvier
+15 août
+28 février
+4 mars
+30 juillet
+1er janvier
+30 juin
+3 juillet
+30 décembre
+27 octobre
+18 mars
+17 décembre
+18 mars
+1er janvier
+25 juin
+6 février
+22 avril
+16 décembre
+28 mars
+25 décembre
+14 septembre
+20 mars
+
+1983
+2006
+1990
+2008
+2002
+1998
+1995
+1987
+1997
+1983
+1991
+2007
+1995
+2001
+1997
+1981
+2001
+2013
+2002
+1981
+2013
+2002
+1979
+1994
+1997
+1982
+1993
+1998
+1979
+1987
+2005
+2001
+2010
+1999
+1993
+1991
+1979
+1986
+1981
+2005
+1991
+1999
+1996
 13
 
 0.232.112.9
@@ -1101,19 +1151,35 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
+Turkménistan
+Turquie
 Ukraine
 Uruguay
 
-29 septembre 2000 A
+7 mars
+1er octobre
+29 septembre
 19 octobre
-1999 A
 
-29 décembre
-19 janvier
+a
 
 14
 
+L’Arrangement ne s’applique pas à Tokélaou.
+
+Entrée en vigueur
+
+2006 A
+1995 A
+2000 A
+1999 A
+
+7 juin
+1er janvier
+29 décembre
+19 janvier
+
+2006
+1996
 2000
 2000

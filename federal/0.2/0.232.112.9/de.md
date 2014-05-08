@@ -4,8 +4,8 @@ sr: "0.232.112.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/532_532_532"
 title: "Abkommen von Nizza über die internationale Klassifikation von Waren und Dienstleistungen für die Eintragung von Marken, revidiert in Genf am 13. Mai 1977"
 lang: "de"
-version: "2011-05-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/532_532_532/20110523/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-532_532_532-20110523-de-pdf-a.pdf"
+version: "2014-05-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/532_532_532/20140509/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-532_532_532-20140509-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 16. September 19851
 Schweizerische Ratifikationsurkunde hinterlegt am 22. Januar 1986
 In Kraft getreten für die Schweiz am 22. April 1986
 
-(Stand am 23. Mai 2011)
+(Stand am 9. Mai 2014)
 
 Art. 1
 
@@ -120,8 +120,8 @@ die Klassifikation die Wirkung, die ihr jedes Land des besonderen Verbandes beil
 
 2
 
-Internationale Klassifikation von Waren und Dienstleistungen.
-Abk. von Nizza, revidiert in Genf
+Internationale Klassifikation von Waren und Dienstleistungen für
+die Eintragung von Marken. Abk. von Nizza, revidiert in Genf
 
 0.232.112.9
 
@@ -223,8 +223,8 @@ die von der in Artikel 5 genannten Versammlung bestimmt werden.
 
 4
 
-Internationale Klassifikation von Waren und Dienstleistungen.
-Abk. von Nizza, revidiert in Genf
+Internationale Klassifikation von Waren und Dienstleistungen für
+die Eintragung von Marken. Abk. von Nizza, revidiert in Genf
 
 Art. 5
 
@@ -350,8 +350,8 @@ Die Verwaltungsaufgaben des besonderen Verbandes werden vom Internationalen Bür
 
 Gemäss Beschluss der Versammlung vom 2. Okt. 1979.
 
-Internationale Klassifikation von Waren und Dienstleistungen.
-Abk. von Nizza, revidiert in Genf
+Internationale Klassifikation von Waren und Dienstleistungen für
+die Eintragung von Marken. Abk. von Nizza, revidiert in Genf
 
 0.232.112.9
 
@@ -469,8 +469,8 @@ Dieses Verhältnis und die Zahlungsbedingungen werden von der Versammlung auf Vo
 
 8
 
-Internationale Klassifikation von Waren und Dienstleistungen.
-Abk. von Nizza, revidiert in Genf
+Internationale Klassifikation von Waren und Dienstleistungen für
+die Eintragung von Marken. Abk. von Nizza, revidiert in Genf
 
 0.232.112.9
 
@@ -573,8 +573,8 @@ Artikel 8 geändert werden.
 SR 0.232.01/.04
 SR 0.232.01/.04
 
-Internationale Klassifikation von Waren und Dienstleistungen.
-Abk. von Nizza, revidiert in Genf
+Internationale Klassifikation von Waren und Dienstleistungen für
+die Eintragung von Marken. Abk. von Nizza, revidiert in Genf
 
 Art. 12
 
@@ -680,10 +680,10 @@ SR 0.232.01/.04
 
 0.232.112.9
 
-Internationale Klassifikation von Waren und Dienstleistungen.
-Abk. von Nizza, revidiert in Genf
+Internationale Klassifikation von Waren und Dienstleistungen für
+die Eintragung von Marken. Abk. von Nizza, revidiert in Genf
 
-Geltungsbereich am 23. Mai 201113
+Geltungsbereich am 9. Mai 201413
 Vertragsstaaten
 
 Ratifikation
@@ -706,6 +706,7 @@ Benin
 Bosnien und Herzegowina
 Bulgarien
 China
+Hongkong
 Macau
 Dänemark
 Deutschland*
@@ -753,6 +754,7 @@ Korea (Süd-)
 27. November 2000 B
 5. Mai
 1994 B
+22. November 2012
 1. November 1999
 3. März
 1981 B
@@ -791,6 +793,8 @@ Korea (Süd-)
 2001
 9. August
 1994
+27. Februar
+2013
 20. Dezember 1999
 3. Juni
 1981
@@ -854,9 +858,8 @@ Korea (Süd-)
 
 13
 
-AS 1986 544, 1987 702, 1990 797, 2003 3423, 2005 4947, 2008 4049 und 2011 2967.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 1986 532, 1987 702, 1990 797, 2003 3423, 2005 4947, 2008 4049, 2011 2967 und
+2014 1217. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 13
 
@@ -885,7 +888,9 @@ Mexiko
 Moldau
 Monaco
 Mongolei
+Montenegro
 Mosambik
+Neuseelanda
 Niederlande
 Aruba
 Norwegen
@@ -914,7 +919,6 @@ Türkei
 Ukraine
 Ungarn
 Uruguay
-Usbekistan
 
 28. Juli
 1992 N
@@ -935,8 +939,11 @@ Usbekistan
 1981
 16. März
 2001 B
+16. November 2012 B
 18. Oktober
 2001 B
+16. Juli
+2013 B
 11. Mai
 1979
 2. Februar
@@ -982,8 +989,6 @@ Usbekistan
 1982
 19. Oktober
 1999 B
-12. Oktober
-2001 B
 
 8. Oktober
 1991
@@ -1006,8 +1011,12 @@ Usbekistan
 1981
 16. Juni
 2001
+16. Februar
+2013
 18. Januar
 2002
+16. Oktober
+2013
 15. August
 1979
 28. Februar
@@ -1058,15 +1067,13 @@ Usbekistan
 1982
 19. Januar
 2000
-12. Januar
-2002
 
 14
 
 0.232.112.9
 
-Internationale Klassifikation von Waren und Dienstleistungen.
-Abk. von Nizza, revidiert in Genf
+Internationale Klassifikation von Waren und Dienstleistungen für
+die Eintragung von Marken. Abk. von Nizza, revidiert in Genf
 
 Vertragsstaaten
 
@@ -1076,18 +1083,27 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Usbekistan
 Vereinigte Staaten
 Vereinigtes Königreich
 
+12. Oktober
+2001 B
 29. November 1983
 30. März
 1979
 
+12. Januar
 29. Februar
 3. Juli
 
+a
+
+2002
 1984
 1979
+
+Das Abkommen gilt nicht für Tokelau.
 
 15
 
