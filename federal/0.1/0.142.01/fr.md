@@ -4,8 +4,8 @@ sr: "0.142.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/166_171_171"
 title: "Constitution du 19 octobre 1953 de l'Organisation internationale pour les migrations"
 lang: "fr"
-version: "2013-11-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20131121/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20131121-fr-pdf-a.pdf"
+version: "2014-05-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20140509/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20140509-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Acceptée le 19 octobre 19532 et amendée le 20 mai 1987
 Amendements approuvés par l’Assemblée fédérale le 29 septembre 19883
 Acceptés par la Suisse le 2 décembre 1988 et entrés en vigueur le 14 novembre 1989
 
-(Etat le 21 novembre 2013)
+(Etat le 9 mai 2014)
 
 Préambule
 Les Hautes Parties contractantes,
@@ -45,8 +45,8 @@ processus migratoire mais aussi la situation et les besoins spécifiques du migr
 tant qu’être humain,
 RO 1989 2488; FF 1988 I 1425
 1
-Anciennement «Constitution du Comité intergouvernemental pour les migrations
-européennes».
+Anciennement: Constitution du Comité intergouvernemental pour les migrations
+européennes.
 2
 RO 1972 171
 3
@@ -74,6 +74,9 @@ Chapitre I
 Objectifs et fonctions
 Art. 1
 1. Les objectifs et les fonctions de l’Organisation sont:
+
+2
+
 a)
 
 de prendre toutes mesures utiles en vue d’assurer le transfert organisé des
@@ -107,14 +110,12 @@ d’offrir aux Etats, ainsi qu’aux organisations internationales et autres org
 promotion de la coopération et de la coordination des efforts internationaux
 sur les questions de migration internationale, y compris des études sur de telles questions en vue de développer des solutions pratiques.
 
-2. Dans l’accomplissement de ses fonctions, l’Organisation coopère étroitement
-avec les organisations internationales gouvernementales et non gouvernementales
-2
-
-Constitution de l’Organisation internationale pour les migrations
+Organisation internationale pour les migrations. Constitution
 
 0.142.01
 
+2. Dans l’accomplissement de ses fonctions, l’Organisation coopère étroitement
+avec les organisations internationales gouvernementales et non gouvernementales
 concernées par les questions de migration, de réfugiés et de ressources humaines
 afin, entre autres, de faciliter la coordination des activités internationales en ces
 domaines. Cette coopération s’exercera dans le respect mutuel des compétences des
@@ -142,19 +143,11 @@ Tout Etat membre peut notifier son retrait de l’Organisation avec effet à la 
 l’exercice annuel. Cette notification doit être donnée par écrit et parvenir au Directeur général de l’Organisation quatre mois au moins avant la fin de l’exercice. Les
 obligations financières vis-à-vis de l’Organisation d’un Etat membre qui aurait
 notifié son retrait s’appliqueront à la totalité de l’exercice au cours duquel la notification aura été donnée.
-Art. 4
-1.5 Un Etat membre en retard dans le paiement de ses obligations financières à
-l’égard de l’Organisation est privé du droit de vote si le montant de ses arriérés est
-égal ou supérieur à la somme des contributions dues par lui pour les deux années
+
 4
 
-5
-
 Nouvelle teneur selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par
-l’Ass. féd. le 21 juin 2013 et en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
-FF 2012 8447).
-Nouvelle teneur selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par
-l’Ass. féd. le 21 juin 2013 et en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
+l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
 FF 2012 8447).
 
 3
@@ -163,6 +156,10 @@ FF 2012 8447).
 
 Migration
 
+Art. 4
+1.5 Un Etat membre en retard dans le paiement de ses obligations financières à
+l’égard de l’Organisation est privé du droit de vote si le montant de ses arriérés est
+égal ou supérieur à la somme des contributions dues par lui pour les deux années
 écoulées. Toutefois, la perte du droit de vote devient effective une année après que
 le Conseil a été informé du non-respect, par l’Etat membre intéressé, de ses obligations financières dans une mesure justifiant la perte du droit de vote, pour autant
 qu’à ce moment-là l’Etat membre en question soit encore redevable d’arriérés dans
@@ -192,32 +189,33 @@ Les fonctions du Conseil, outre celles indiquées dans d’autres dispositions d
 présente Constitution, consistent à:
 a)7 arrêter, examiner et revoir la politique, les programmes et les activités de
 l’Organisation;
-b)8 étudier les rapports, approuver et diriger la gestion de tout organe subsidiaire;
-c)
+
+5
 
 6
 
 7
 
-8
-
 4
 
-étudier les rapports, approuver et diriger la gestion du Directeur général;
-
+Nouvelle teneur selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par
+l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
+FF 2012 8447).
 Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par
-l’Ass. féd. le 21 juin 2013 et en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
+l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
 FF 2012 8447).
 Nouvelle teneur selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par
-l’Ass. féd. le 21 juin 2013 et en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
-FF 2012 8447).
-Nouvelle teneur selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par
-l’Ass. féd. le 21 juin 2013 et en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
+l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
 FF 2012 8447).
 
-Constitution de l’Organisation internationale pour les migrations
+Organisation internationale pour les migrations. Constitution
 
 0.142.01
+
+b)8 étudier les rapports, approuver et diriger la gestion de tout organe subsidiaire;
+c)
+
+étudier les rapports, approuver et diriger la gestion du Directeur général;
 
 d)
 
@@ -253,18 +251,20 @@ membres du bureau dont le mandat est d’une année.
 Art. 1010
 Le Conseil peut créer tout organe subsidiaire nécessaire à l’accomplissement de ses
 fonctions.
-Art. 11
-Le Conseil adopte son propre règlement.
+8
 
 9
 
 10
 
+Nouvelle teneur selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par
+l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
+FF 2012 8447).
 Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par
-l’Ass. féd. le 21 juin 2013 et en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
+l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
 FF 2012 8447).
 Nouvelle teneur selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par
-l’Ass. féd. le 21 juin 2013 et en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
+l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
 FF 2012 8447).
 
 5
@@ -272,6 +272,9 @@ FF 2012 8447).
 0.142.01
 
 Migration
+
+Art. 11
+Le Conseil adopte son propre règlement.
 
 Chapitre V11
 Administration
@@ -301,21 +304,21 @@ et à ne pas chercher à les influencer dans l’exécution de leur tâche.
 3. Pour le recrutement et l’emploi du personnel, les capacités, la compétence et les
 qualités d’intégrité doivent être considérées comme des conditions primordiales;
 sauf circonstances spéciales, le personnel doit être recruté parmi les ressortissants
-des Etats membres de l’Organisation, en tenant compte du principe d’une répartition
-géographique équitable.
 
 11
 
 6
 
 Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par
-l’Ass. féd. le 21 juin 2013 et en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
+l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
 FF 2012 8447).
 
-Constitution de l’Organisation internationale pour les migrations
+Organisation internationale pour les migrations. Constitution
 
 0.142.01
 
+des Etats membres de l’Organisation, en tenant compte du principe d’une répartition
+géographique équitable.
 Art. 16
 Le Directeur général assiste, ou se fait représenter par le Directeur général adjoint ou
 un autre fonctionnaire désigné, à toutes les sessions du Conseil, des organes subsidiaires. Le Directeur général, ou son représentant désigné, peut prendre part aux
@@ -337,30 +340,32 @@ Finances
 Art. 19
 Le Directeur général soumet au Conseil un budget annuel comprenant les dépenses
 d’administration et d’opérations et les recettes prévues, des prévisions supplémentaires en cas de besoin et les comptes annuels ou spéciaux de l’organisation.
-Art. 20
-1. Les ressources nécessaires aux dépenses de l’Organisation sont constituées:
-a)
 
 12
 
 13
 
-en ce qui concerne la partie administrative du budget, par des contributions
-en espèces des Etats membres, qui seront dues au début de l’exercice financier auquel elles se rapportent et acquittées sans retard;
-
 Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par
-l’Ass. féd. le 21 juin 2013 et en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
+l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
 FF 2012 8447).
 Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par
-l’Ass. féd. le 21 juin 2013 et en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
+l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
 FF 2012 8447).
 
 7
 
 0.142.01
-b)
 
 Migration
+
+Art. 20
+1. Les ressources nécessaires aux dépenses de l’Organisation sont constituées:
+a)
+
+en ce qui concerne la partie administrative du budget, par des contributions
+en espèces des Etats membres, qui seront dues au début de l’exercice financier auquel elles se rapportent et acquittées sans retard;
+
+b)
 
 en ce qui concerne la partie du budget relative aux opérations, par des
 contributions en espèces, en nature ou sous forme de services de Etats membres, d’autres Etats, d’organisations internationales, gouvernementales ou
@@ -390,6 +395,12 @@ efficace et économique.
 Art. 21
 Un règlement financier est établi par le Conseil.
 
+8
+
+Organisation internationale pour les migrations. Constitution
+
+0.142.01
+
 Chapitre VIII14
 Statut juridique
 Art. 22
@@ -400,18 +411,6 @@ immeubles et d’en disposer; c) de recevoir et de dépenser des fonds publics e
 Art. 23
 1. L’Organisation jouira des privilèges et immunités qui sont nécessaires pour
 exercer ses fonctions et atteindre ses objectifs.
-14
-
-8
-
-Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par
-l’Ass. féd. le 21 juin 2013 et en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
-FF 2012 8447).
-
-Constitution de l’Organisation internationale pour les migrations
-
-0.142.01
-
 2. Les représentants des Etats membres, le Directeur général, le Directeur général
 adjoint et le personnel de l’Administration jouiront également des privilèges et
 immunités nécessaires au libre exercice de leurs fonctions en rapport avec l’Organisation.
@@ -428,6 +427,24 @@ subsidiaires sont prises à la majorité simple.
 règlements établis par le Conseil s’entendent des membres présents et votants.
 3. Un note n’est valable que si la majorité des membres du Conseil ou de l’organe
 subsidiaire intéressé est présente.
+
+14
+
+15
+
+Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par
+l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
+FF 2012 8447).
+Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par
+l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
+FF 2012 8447).
+
+9
+
+0.142.01
+
+Migration
+
 Art. 25
 1. Les textes des amendements proposés à la présente Constitution seront communiqués par le Directeur général aux gouvernements des Etats membres trois mois au
 moins avant qu’ils soient examinés par le Conseil.
@@ -443,18 +460,6 @@ Tout différend concernant l’interprétation ou l’application de la présent
 prise à la majorité des deux tiers, sera déféré à la Cour internationale de Justice
 conformément au Statut de ladite Cour, à moins que les Etats membres intéressés ne
 conviennent d’un autre mode de règlement dans un délai raisonnable.
-15
-
-Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par
-l’Ass. féd. le 21 juin 2013 et en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
-FF 2012 8447).
-
-9
-
-0.142.01
-
-Migration
-
 Art. 27
 Sous réserve de l’approbation des deux tiers des membres du Conseil, l’Organisation
 peut reprendre de toute autre organisation ou institution internationale dont les
@@ -471,9 +476,20 @@ conformément à leurs règles constitutionnelles respectives, le jour de la pre
 réunion dudit Comité après que:
 a)
 
+16
+
+10
+
 les deux tiers au moins des membres du Comité et
 
+Les art. 29 et 30 ont été mis en œuvre lors de l’entrée en vigueur de la Constitution le
+30 nov. 1954.
+
+Organisation internationale pour les migrations. Constitution
+
 b)
+
+0.142.01
 
 un nombre de membres versant au moins 75 % des contributions à la partie
 administrative du budget,
@@ -490,24 +506,22 @@ Art. 31
 Les textes français, anglais et espagnol de la présente Constitution sont considérés
 comme également authentiques.
 
-16
 17
 
-10
+Les art. 29 et 30 ont été mis en œuvre lors de l’entrée en vigueur de la Constitution le
+30 nov. 1954.
 
-Les art. 29 et 30 ont été mis en œuvre lors de l’entrée en vigueur de la Constitution le
-30 novembre 1954.
-Les art. 29 et 30 ont été mis en œuvre lors de l’entrée en vigueur de la Constitution le
-30 novembre 1954.
+11
 
 0.142.01
 
-Constitution de l’Organisation internationale pour les migrations
+Migration
 
-Champ d’application de la constitution le 14 mars 201218
+Champ d’application de la constitution le 9 mai 201418
 Etats parties
 
-Acceptation
+Ratification
+Adhésion (A)
 
 Afghanistan
 Afrique du Sud
@@ -548,7 +562,6 @@ Corée (Sud)
 Costa Rica
 Côte d’Ivoire
 Croatie
-Danemark
 
 4 juin
 25 novembre
@@ -589,9 +602,10 @@ Danemark
 29 mars
 7 juin
 23 novembre
-26 février
 
 18
+
+12
 
 Entrée en vigueur
 
@@ -634,7 +648,6 @@ Entrée en vigueur
 1955
 2000
 1993
-1954
 
 4 juin
 25 novembre
@@ -675,7 +688,6 @@ Entrée en vigueur
 29 mars
 7 juin
 23 novembre
-30 novembre
 
 2004
 1997
@@ -716,22 +728,19 @@ Entrée en vigueur
 1955
 2000
 1993
-1954
 
-RO 1991 722 et 2012 1653.
+RO 1991 722, 2012 1653, 2014 1155.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-11
-
-0.142.01
-
-Migration
+Organisation internationale pour les migrations. Constitution
 
 Etats parties
 
-Acceptation
+Ratification
+Adhésion (A)
 
+Danemark
 Djibouti
 République dominicaine
 Egypte
@@ -741,6 +750,7 @@ Espagne
 Estonie
 Etats-Unis
 Ethiopie
+Fidji
 Finlande
 France
 Gabon
@@ -755,9 +765,11 @@ Guyana
 Haïti
 Hongrie
 Honduras
+Iles Marshall
 Inde
 Iran
 Irlande
+Islande
 Israël
 Italie
 Jamaïque
@@ -773,12 +785,8 @@ Libéria
 Lituanie
 Luxembourg
 Madagascar
-Maldives
-Mali
-Malte
-Maroc
-Maurice
 
+26 février
 5 décembre
 25 novembre
 26 novembre
@@ -788,6 +796,7 @@ Maurice
 30 novembre
 21 septembre
 5 décembre
+26 novembre
 26 novembre
 27 mai
 9 juin
@@ -802,9 +811,11 @@ Maurice
 28 novembre
 26 novembre
 13 novembre
+26 novembre
 18 juin
 27 novembre
 5 juin
+26 novembre
 1er mars
 15 janvier
 9 juin
@@ -820,16 +831,12 @@ Maurice
 23 novembre
 18 juillet
 27 novembre
-5 décembre
-28 mai
-18 novembre
-23 novembre
-8 juin
 
-12
+0.142.01
 
 Entrée en vigueur
 
+1954
 2011
 1968
 1991
@@ -839,6 +846,7 @@ Entrée en vigueur
 2004
 1954
 2011
+2013
 1991
 1992
 2005
@@ -853,9 +861,11 @@ Entrée en vigueur
 1995
 1991
 1967
+2013
 2008
 2001
 2002
+2013
 1954
 1954
 2005
@@ -871,12 +881,8 @@ Entrée en vigueur
 1998
 1956
 2001
-2011
-1998
-2003
-1998
-2006
 
+30 novembre
 5 décembre
 25 novembre
 26 novembre
@@ -886,6 +892,7 @@ Entrée en vigueur
 30 novembre
 30 novembre
 5 décembre
+26 novembre
 26 novembre
 27 mai
 9 juin
@@ -900,9 +907,11 @@ Entrée en vigueur
 28 novembre
 26 novembre
 13 novembre
+26 novembre
 18 juin
 27 novembre
 5 juin
+26 novembre
 30 novembre
 30 novembre
 9 juin
@@ -918,12 +927,8 @@ Entrée en vigueur
 23 novembre
 18 juillet
 27 novembre
-5 décembre
-28 mai
-18 novembre
-23 novembre
-8 juin
 
+1954
 2011
 1968
 1991
@@ -933,6 +938,7 @@ Entrée en vigueur
 2004
 1954
 2011
+2013
 1991
 1992
 2005
@@ -947,9 +953,11 @@ Entrée en vigueur
 1995
 1991
 1967
+2013
 2008
 2001
 2002
+2013
 1954
 1954
 2005
@@ -965,18 +973,23 @@ Entrée en vigueur
 1998
 1956
 2001
-2011
-1998
-2003
-1998
-2006
+13
 
-Constitution de l’Organisation internationale pour les migrations
+0.142.01
+
+Migration
 
 Etats parties
 
-Acceptation
+Ratification
+Adhésion (A)
 
+Malawi
+Maldives
+Mali
+Malte
+Maroc
+Maurice
 Mauritanie
 Mexique
 Micronésie
@@ -984,6 +997,7 @@ Moldova
 Mongolie
 Monténégro
 Mozambique
+Myanmar
 Namibie
 Nauru
 Népal
@@ -995,6 +1009,7 @@ Nouvelle-Zélande
 Ouganda
 Pakistan
 Panama
+Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
 Pérou
@@ -1006,6 +1021,7 @@ Royaume-Uni
 Rwanda
 République centrafricaine
 République tchèque
+Saint-Vincent-et-les Grenadines
 Sénégal
 Serbie
 Seychelles
@@ -1013,17 +1029,13 @@ Sierra Leone
 Slovaquie
 Slovénie
 Somalie
-Soudan
-Soudan du Sud
-Sri Lanka
-Suède
-Suisse
-Swaziland
-Tadjikistan
-Tanzanie
-Tchad
-Thaïlande
 
+14 juin
+5 décembre
+28 mai
+18 novembre
+23 novembre
+8 juin
 13 juin
 5 juin
 5 décembre
@@ -1031,6 +1043,7 @@ Thaïlande
 18 juin
 28 novembre
 5 décembre
+27 novembre
 29 juin
 5 décembre
 28 novembre
@@ -1042,6 +1055,7 @@ Thaïlande
 27 mai
 24 novembre
 13 novembre
+30 novembre
 29 avril
 12 avril
 14 novembre
@@ -1053,6 +1067,7 @@ Thaïlande
 2 décembre
 29 novembre
 28 novembre
+27 novembre
 29 novembre
 27 novembre
 5 décembre
@@ -1060,21 +1075,17 @@ Thaïlande
 28 novembre
 28 novembre
 18 juin
-23 novembre
-5 décembre
-27 novembre
-27 novembre
-7 avril
-29 novembre
-29 novembre
-23 novembre
-5 décembre
-28 mai
 
-0.142.01
+14
 
 Entrée en vigueur
 
+2013 A
+2011
+1998
+2003
+1998
+2006
 2003
 2002
 2011
@@ -1082,6 +1093,7 @@ Entrée en vigueur
 2008
 2006
 2011
+2012
 2009
 2011
 2006
@@ -1093,6 +1105,7 @@ Entrée en vigueur
 1992
 1992
 1958
+2012
 1954
 1954
 1966
@@ -1104,6 +1117,7 @@ Entrée en vigueur
 2002
 2010
 1995
+2012
 1994
 2001
 2011
@@ -1111,17 +1125,13 @@ Entrée en vigueur
 1995
 2000
 2008
-1998
-2011
-1990
-1990
-1954
-2010
-1994
-1998
-2011
-1986
 
+14 juin
+5 décembre
+28 mai
+18 novembre
+23 novembre
+8 juin
 3 juin
 5 juin
 5 décembre
@@ -1129,6 +1139,7 @@ Entrée en vigueur
 18 juin
 28 novembre
 5 décembre
+27 novembre
 29 juin
 5 décembre
 28 novembre
@@ -1142,6 +1153,7 @@ Entrée en vigueur
 13 novembre
 30 novembre
 30 novembre
+30 novembre
 14 novembre
 29 novembre
 24 novembre
@@ -1151,6 +1163,7 @@ Entrée en vigueur
 2 décembre
 29 novembre
 28 novembre
+27 novembre
 29 novembre
 27 novembre
 5 décembre
@@ -1158,17 +1171,13 @@ Entrée en vigueur
 28 novembre
 28 novembre
 18 juin
-23 novembre
-5 décembre
-27 novembre
-1er juillet
-30 novembre
-29 novembre
-29 novembre
-23 novembre
-5 décembre
-28 mai
 
+2013
+2011
+1998
+2003
+1998
+2006
 2003
 2002
 2011
@@ -1176,6 +1185,7 @@ Entrée en vigueur
 2008
 2006
 2011
+2012
 2009
 2011
 2006
@@ -1187,6 +1197,7 @@ Entrée en vigueur
 1992
 1992
 1958
+2012
 1954
 1954
 1966
@@ -1198,6 +1209,7 @@ Entrée en vigueur
 2002
 2010
 1995
+2012
 1994
 2001
 2011
@@ -1205,26 +1217,25 @@ Entrée en vigueur
 1995
 2000
 2008
-1998
-2011
-1990
-1991
-1954
-2010
-1994
-1998
-2011
-1986
-13
 
-0.142.01
-
-Migration
+Organisation internationale pour les migrations. Constitution
 
 Etats parties
 
-Acceptation
+Ratification
+Adhésion (A)
 
+Soudan
+Soudan du Sud
+Sri Lanka
+Suède
+Suisse
+Suriname
+Swaziland
+Tadjikistan
+Tanzanie
+Tchad
+Thaïlande
 Timor-Leste
 Togo
 Trinité-et-Tobago
@@ -1239,6 +1250,17 @@ Yémen
 Zambie
 Zimbabwe
 
+23 novembre
+5 décembre
+27 novembre
+27 novembre
+7 avril
+14 juin
+29 novembre
+29 novembre
+23 novembre
+5 décembre
+28 mai
 29 novembre
 29 novembre
 29 juin
@@ -1253,10 +1275,21 @@ Zimbabwe
 27 mai
 2 décembre
 
-14
+0.142.01
 
 Entrée en vigueur
 
+1998
+2011
+1990
+1990
+1954
+2013
+2010
+1994
+1998
+2011
+1986
 2010
 2005
 2009
@@ -1271,6 +1304,17 @@ Entrée en vigueur
 1992
 2002
 
+23 novembre
+5 décembre
+27 novembre
+1er juillet
+30 novembre
+14 juin
+29 novembre
+29 novembre
+23 novembre
+5 décembre
+28 mai
 29 novembre
 29 novembre
 29 juin
@@ -1285,6 +1329,17 @@ Entrée en vigueur
 27 mai
 2 décembre
 
+1998
+2011
+1990
+1991
+1954
+2013
+2010
+1994
+1998
+2011
+1986
 2010
 2005
 2009
@@ -1298,3 +1353,11 @@ Entrée en vigueur
 1999
 1992
 2002
+
+15
+
+0.142.01
+
+16
+
+Migration

@@ -4,8 +4,8 @@ sr: "0.142.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/166_171_171"
 title: "Satzung vom 19. Oktober 1953 der Internationalen Organisation für Migrationen"
 lang: "de"
-version: "2013-11-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20131121/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20131121-de-pdf-a.pdf"
+version: "2014-05-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20140509/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20140509-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Angenommen am 19. Oktober 19533 und geändert am 20. Mai 1987
 angenommen von der Schweiz am 2. Dezember 1988 und
 in Kraft getreten am 14. November 1989
 
-(Stand am 21. November 2013)
+(Stand am 9. Mai 2014)
 
 Präambel
 Die hohen Vertragsparteien,
@@ -509,10 +509,11 @@ durchgeführt.
 
 Migration
 
-Geltungsbereich am 14. März 201219
+Geltungsbereich am 9. Mai 201419
 Vertragsstaaten
 
 Annahme
+Beitritt (B)
 
 Afghanistan
 Ägypten
@@ -548,6 +549,7 @@ Dschibuti
 Ecuador
 El Salvador
 Estland
+Fidschi
 Finnland
 Frankreich
 Gabun
@@ -588,6 +590,7 @@ Georgien
 12. November
 25. November
 30. November
+26. November
 26. November
 27. Mai
 9. Juni
@@ -634,6 +637,7 @@ Inkrafttreten
 1959
 1968
 2004
+2013
 1991
 1992
 2005
@@ -675,6 +679,7 @@ Inkrafttreten
 25. November
 30. November
 26. November
+26. November
 27. Mai
 9. Juni
 7. Juni
@@ -714,14 +719,14 @@ Inkrafttreten
 1959
 1968
 2004
+2013
 1991
 1992
 2005
 2001
 2001
 
-AS 1991 722 und 2012 1653. Eine aktualisierte Fassung des Geltungsbereiches findet
-sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 1991 722, 2012 1653 und 2014 1155. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.142.01
 
@@ -730,6 +735,7 @@ Internationale Organisation für Migrationen. Satzung
 Vertragsstaaten
 
 Annahme
+Beitritt (B)
 
 Ghana
 Griechenland
@@ -742,6 +748,7 @@ Honduras
 Indien
 Iran
 Irland
+Island
 Israel
 Italien
 Jamaika
@@ -768,14 +775,13 @@ Libyen
 Litauen
 Luxemburg
 Madagaskar
+Malawi
 Malediven
 Mali
 Malta
 Marokko
+Marshallinseln
 Mauretanien
-Mauritius
-Mexiko
-Mikronesien
 
 29. November
 8. Juli
@@ -788,6 +794,7 @@ Mikronesien
 18. Juni
 27. November
 5. Juni
+26. November
 1. März
 15. Januar
 9. Juni
@@ -814,14 +821,13 @@ Mikronesien
 23. November
 18. Juli
 27. November
+14. Juni
 5. Dezember
 28. Mai
 18. November
 23. November
+26. November
 13. Juni
-8. Juni
-5. Juni
-5. Dezember
 
 Inkrafttreten
 
@@ -836,6 +842,7 @@ Inkrafttreten
 2008
 2001
 2002
+2013
 1954
 1954
 2005
@@ -862,14 +869,13 @@ Inkrafttreten
 1998
 1956
 2001
+2013 B
 2011
 1998
 2003
 1998
+2013
 2003
-2006
-2002
-2011
 
 29. November
 30. November
@@ -882,6 +888,7 @@ Inkrafttreten
 18. Juni
 27. November
 5. Juni
+26. November
 30. November
 30. November
 9. Juni
@@ -908,14 +915,13 @@ Inkrafttreten
 23. November
 18. Juli
 27. November
+14. Juni
 5. Dezember
 28. Mai
 18. November
 23. November
+26. November
 3. Juni
-8. Juni
-5. Juni
-5. Dezember
 
 2005
 1954
@@ -928,6 +934,7 @@ Inkrafttreten
 2008
 2001
 2002
+2013
 1954
 1954
 2005
@@ -954,14 +961,13 @@ Inkrafttreten
 1998
 1956
 2001
+2013
 2011
 1998
 2003
 1998
+2013
 2003
-2006
-2002
-2011
 13
 
 0.142.01
@@ -971,11 +977,16 @@ Migration
 Vertragsstaaten
 
 Annahme
+Beitritt (B)
 
+Mauritius
+Mexiko
+Mikronesien
 Moldau
 Mongolei
 Montenegro
 Mosambik
+Myanmar
 Namibia
 Nauru
 Nepal
@@ -988,6 +999,7 @@ Norwegen
 Österreich
 Pakistan
 Panama
+Papua-Neuguinea
 Paraguay
 Peru
 Philippinen
@@ -1010,18 +1022,17 @@ Spanien
 Sri Lanka
 Sudan
 Swasiland
+St. Vincent und die Grenadinen
 Südafrika
-Südsudan
-Tadschikistan
-Tansania
-Thailand
-Timor-Leste
-Togo
 
+8. Juni
+5. Juni
+5. Dezember
 13. Juni
 18. Juni
 28. November
 5. Dezember
+27. November
 29. Juni
 5. Dezember
 28. November
@@ -1034,6 +1045,7 @@ Togo
 25. Juni
 24. November
 13. November
+30. November
 29. April
 14. November
 29. November
@@ -1056,22 +1068,21 @@ Togo
 27. November
 23. November
 29. November
+27. November
 25. November
-5. Dezember
-29. November
-23. November
-28. Mai
-29. November
-29. November
 
 14
 
 Inkrafttreten
 
+2006
+2002
+2011
 2003
 2008
 2006
 2011
+2012
 2009
 2011
 2006
@@ -1084,6 +1095,7 @@ Inkrafttreten
 1954
 1992
 1958
+2012
 1954
 1966
 1988
@@ -1106,18 +1118,17 @@ Inkrafttreten
 1990
 1998
 2010
+2012
 1997
-2011
-1994
-1998
-1986
-2010
-2005
 
+8. Juni
+5. Juni
+5. Dezember
 13. Juni
 18. Juni
 28. November
 5. Dezember
+27. November
 29. Juni
 5. Dezember
 28. November
@@ -1130,6 +1141,7 @@ Inkrafttreten
 30. November
 24. November
 13. November
+30. November
 30. November
 14. November
 29. November
@@ -1152,18 +1164,17 @@ Inkrafttreten
 27. November
 23. November
 29. November
+27. November
 25. November
-5. Dezember
-29. November
-23. November
-28. Mai
-29. November
-29. November
 
+2006
+2002
+2011
 2003
 2008
 2006
 2011
+2012
 2009
 2011
 2006
@@ -1176,6 +1187,7 @@ Inkrafttreten
 1954
 1992
 1958
+2012
 1954
 1966
 1988
@@ -1198,13 +1210,8 @@ Inkrafttreten
 1990
 1998
 2010
+2012
 1997
-2011
-1994
-1998
-1986
-2010
-2005
 
 0.142.01
 
@@ -1213,7 +1220,15 @@ Internationale Organisation für Migrationen. Satzung
 Vertragsstaaten
 
 Annahme
+Beitritt (B)
 
+Südsudan
+Suriname
+Tadschikistan
+Tansania
+Thailand
+Timor-Leste
+Togo
 Trinidad und Tobago
 Tschad
 Tschechische Republik
@@ -1231,6 +1246,13 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+5. Dezember
+14. Juni
+29. November
+23. November
+28. Mai
+29. November
+29. November
 29. Juni
 5. Dezember
 28. November
@@ -1250,6 +1272,13 @@ Zypern
 
 Inkrafttreten
 
+2011
+2013
+1994
+1998
+1986
+2010
+2005
 2009
 2011
 1995
@@ -1267,6 +1296,13 @@ Inkrafttreten
 2010
 1974
 
+5. Dezember
+14. Juni
+29. November
+23. November
+28. Mai
+29. November
+29. November
 29. Juni
 5. Dezember
 28. November
@@ -1284,6 +1320,13 @@ Inkrafttreten
 29. November
 28. Mai
 
+2011
+2013
+1994
+1998
+1986
+2010
+2005
 2009
 2011
 1995
