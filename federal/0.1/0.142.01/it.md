@@ -4,8 +4,8 @@ sr: "0.142.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/166_171_171"
 title: "Costituzione del 19 ottobre 1953 dell'Organizzazione internazionale per le migrazioni"
 lang: "it"
-version: "2013-11-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20131121/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20131121-it-pdf-a.pdf"
+version: "2014-05-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20140509/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20140509-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Accettata il 19 ottobre 19533 ed emendata il 20 maggio 1987
 Emendamenti approvati dall’Assemblea federale il 29 settembre 19884,
 accettati dalla Svizzera il 2 dicembre 1988 ed entrati in vigore il 14 novembre 1989
 
-(Stato 21 novembre 2013)
+(Stato 9 maggio 2014)
 
 Preambolo
 Le alte Parti contraenti,
@@ -491,10 +491,11 @@ Cost., il 30 nov. 1954.
 
 Organizzazione internazionale per le migrazioni. Costituzione
 
-Campo d’applicazione il 14 marzo 201219
+Campo d’applicazione il 9 maggio 201419
 Stati partecipanti
 
 Accettazione
+Adesione (A)
 
 Afghanistan
 Albania
@@ -535,7 +536,6 @@ Congo (Kinshasa)
 Corea (Sud)
 Costa d’Avorio
 Costarica
-Croazia
 
 4 giugno
 26 maggio
@@ -576,7 +576,6 @@ Croazia
 29 novembre
 7 giugno
 29 marzo
-23 novembre
 
 19
 
@@ -621,7 +620,6 @@ Entrata in vigore
 1988
 2000
 1955
-1993
 
 4 giugno
 26 maggio
@@ -662,7 +660,6 @@ Entrata in vigore
 29 novembre
 7 giugno
 29 marzo
-23 novembre
 
 2004
 1993
@@ -703,9 +700,8 @@ Entrata in vigore
 1988
 2000
 1955
-1993
 
-Completa quello in RU 1991 722 e 2012 1653.
+RU 1991 722, 2012 1653 e 2014 1155.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -718,7 +714,9 @@ Migrazione
 Stati partecipanti
 
 Accettazione
+Adesione (A)
 
+Croazia
 Danimarca
 Dominicana, Repubblica
 Ecuador
@@ -726,6 +724,7 @@ Egitto
 El Salvador
 Estonia
 Etiopia
+Figi
 Filippine
 Finlandia
 Francia
@@ -748,6 +747,7 @@ Honduras
 India
 Iran
 Irlanda
+Islanda
 Israele
 Italia
 Kazakistan
@@ -760,11 +760,9 @@ Libia
 Lituania
 Lussemburgo
 Madagascar
-Maldive
-Mali
-Malta
-Marocco
+Malawi
 
+23 novembre
 26 febbraio
 25 novembre
 12 novembre
@@ -772,6 +770,7 @@ Marocco
 25 novembre
 30 novembre
 5 dicembre
+26 novembre
 29 novembre
 26 novembre
 27 maggio
@@ -794,6 +793,7 @@ Marocco
 18 giugno
 27 novembre
 5 giugno
+26 novembre
 1° marzo
 15 gennaio
 2 dicembre
@@ -806,15 +806,13 @@ Marocco
 23 novembre
 18 luglio
 27 novembre
-5 dicembre
-28 maggio
-18 novembre
-23 novembre
+14 giugno
 
 12
 
 Entrata in vigore
 
+1993
 1954
 1968
 1959
@@ -822,6 +820,7 @@ Entrata in vigore
 1968
 2004
 2011
+2013
 1988
 1991
 1992
@@ -844,6 +843,7 @@ Entrata in vigore
 2008
 2001
 2002
+2013
 1954
 1954
 2002
@@ -856,11 +856,9 @@ Entrata in vigore
 1998
 1956
 2001
-2011
-1998
-2003
-1998
+2013 A
 
+23 novembre
 30 novembre
 25 novembre
 12 novembre
@@ -868,6 +866,7 @@ Entrata in vigore
 25 novembre
 30 novembre
 5 dicembre
+26 novembre
 29 novembre
 26 novembre
 27 maggio
@@ -890,6 +889,7 @@ Entrata in vigore
 18 giugno
 27 novembre
 5 giugno
+26 novembre
 30 novembre
 30 novembre
 2 dicembre
@@ -902,11 +902,9 @@ Entrata in vigore
 23 novembre
 18 luglio
 27 novembre
-5 dicembre
-28 maggio
-18 novembre
-23 novembre
+14 giugno
 
+1993
 1954
 1968
 1959
@@ -914,6 +912,7 @@ Entrata in vigore
 1968
 2004
 2011
+2013
 1988
 1991
 1992
@@ -936,6 +935,7 @@ Entrata in vigore
 2008
 2001
 2002
+2013
 1954
 1954
 2002
@@ -948,10 +948,7 @@ Entrata in vigore
 1998
 1956
 2001
-2011
-1998
-2003
-1998
+2013
 
 0.142.01
 
@@ -960,7 +957,13 @@ Organizzazione internazionale per le migrazioni. Costituzione
 Stati partecipanti
 
 Accettazione
+Adesione (A)
 
+Maldive
+Mali
+Malta
+Marocco
+Marshall, Isole
 Mauritania
 Maurizio
 Messico
@@ -969,6 +972,7 @@ Moldova
 Mongolia
 Montenegro
 Mozambico
+Myanmar
 Namibia
 Nauru
 Nepal
@@ -980,6 +984,7 @@ Nuova Zelanda
 Olanda
 Pakistan
 Panama
+Papua Nuova Guinea
 Paraguay
 Perù
 Polonia
@@ -987,6 +992,7 @@ Portogallo
 Regno Unito
 Romania
 Ruanda
+Saint Vincent e Grenadine
 Seicelle
 Senegal
 Serbia
@@ -998,15 +1004,12 @@ Spagna
 Sri Lanka
 Stati Uniti d’America
 Sudafrica
-Sudan
-Sudan del Sud
-Svezia
-Svizzera
-Swaziland
-Tagikistan
-Tanzania
-Thailandia
 
+5 dicembre
+28 maggio
+18 novembre
+23 novembre
+26 novembre
 13 giugno
 8 giugno
 5 giugno
@@ -1015,6 +1018,7 @@ Thailandia
 18 giugno
 28 novembre
 5 dicembre
+27 novembre
 29 giugno
 5 dicembre
 28 novembre
@@ -1026,6 +1030,7 @@ Thailandia
 12 aprile
 24 novembre
 13 novembre
+30 novembre
 29 aprile
 14 novembre
 24 novembre
@@ -1033,6 +1038,7 @@ Thailandia
 7 giugno
 23 novembre
 2 dicembre
+27 novembre
 5 dicembre
 29 novembre
 27 novembre
@@ -1044,17 +1050,14 @@ Thailandia
 27 novembre
 21 settembre
 25 novembre
-23 novembre
-5 dicembre
-27 novembre
-7 aprile
-29 novembre
-29 novembre
-23 novembre
-28 maggio
 
 Entrata in vigore
 
+2011
+1998
+2003
+1998
+2013
 2003
 2006
 2002
@@ -1063,6 +1066,7 @@ Entrata in vigore
 2008
 2006
 2011
+2012
 2009
 2011
 2006
@@ -1074,6 +1078,7 @@ Entrata in vigore
 1954
 1992
 1958
+2012
 1954
 1966
 1992
@@ -1081,6 +1086,7 @@ Entrata in vigore
 2001
 1998
 2002
+2012
 2011
 1994
 2001
@@ -1092,15 +1098,12 @@ Entrata in vigore
 1990
 1954
 1997
-1998
-2011
-1990
-1954
-2010
-1994
-1998
-1986
 
+5 dicembre
+28 maggio
+18 novembre
+23 novembre
+26 novembre
 3 giugno
 8 giugno
 5 giugno
@@ -1109,6 +1112,7 @@ Entrata in vigore
 18 giugno
 28 novembre
 5 dicembre
+27 novembre
 29 giugno
 5 dicembre
 28 novembre
@@ -1121,12 +1125,14 @@ Entrata in vigore
 24 novembre
 13 novembre
 30 novembre
+30 novembre
 14 novembre
 24 novembre
 17 novembre
 7 giugno
 23 novembre
 2 dicembre
+27 novembre
 5 dicembre
 29 novembre
 27 novembre
@@ -1138,15 +1144,12 @@ Entrata in vigore
 27 novembre
 30 novembre
 25 novembre
-23 novembre
-5 dicembre
-1° luglio
-30 novembre
-29 novembre
-29 novembre
-23 novembre
-28 maggio
 
+2011
+1998
+2003
+1998
+2013
 2003
 2006
 2002
@@ -1155,6 +1158,7 @@ Entrata in vigore
 2008
 2006
 2011
+2012
 2009
 2011
 2006
@@ -1166,6 +1170,7 @@ Entrata in vigore
 1954
 1992
 1958
+2012
 1954
 1966
 1992
@@ -1173,6 +1178,7 @@ Entrata in vigore
 2001
 1998
 2002
+2012
 2011
 1994
 2001
@@ -1184,14 +1190,6 @@ Entrata in vigore
 1990
 1954
 1997
-1998
-2011
-1991
-1954
-2010
-1994
-1998
-1986
 13
 
 0.142.01
@@ -1201,7 +1199,17 @@ Migrazione
 Stati partecipanti
 
 Accettazione
+Adesione (A)
 
+Sudan
+Sudan del Sud
+Suriname
+Svezia
+Svizzera
+Swaziland
+Tagikistan
+Tanzania
+Thailandia
 Timor-Leste
 Togo
 Trinidad e Tobago
@@ -1218,6 +1226,15 @@ Yemen
 Zambia
 Zimbabwe
 
+23 novembre
+5 dicembre
+14 giugno
+27 novembre
+7 aprile
+29 novembre
+29 novembre
+23 novembre
+28 maggio
 29 novembre
 29 novembre
 29 giugno
@@ -1238,6 +1255,15 @@ Zimbabwe
 
 Entrata in vigore
 
+1998
+2011
+2013
+1990
+1954
+2010
+1994
+1998
+1986
 2010
 2005
 2009
@@ -1254,6 +1280,15 @@ Entrata in vigore
 1992
 2002
 
+23 novembre
+5 dicembre
+14 giugno
+1° luglio
+30 novembre
+29 novembre
+29 novembre
+23 novembre
+28 maggio
 29 novembre
 29 novembre
 29 giugno
@@ -1270,6 +1305,15 @@ Entrata in vigore
 27 maggio
 2 dicembre
 
+1998
+2011
+2013
+1991
+1954
+2010
+1994
+1998
+1986
 2010
 2005
 2009
