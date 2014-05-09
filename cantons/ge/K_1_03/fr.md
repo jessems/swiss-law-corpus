@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 03"
 title: "Loi sur la santé"
 lang: "fr"
-version: "2014-02-01"
-source: "https://www.lexfind.ch/tolv/178814/fr"
+version: "2014-05-10"
+source: "https://www.lexfind.ch/tolv/178815/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31738"
 format: "pdf"
 ---
@@ -167,8 +167,8 @@ L’Etat soutient les actions de promotion de la santé mentale et de préventio
 Art. 24 Promotion de la dignité en fin de vie
 1 L’Etat veille à la promotion des soins palliatifs et à leur développement dans les lieux de pratique des professionnels de la santé.
 2 Il encourage l’élaboration de directives anticipées notamment dans les institutions de santé, en particulier dans les établissements médico-sociaux.
-Art. 25 Information sexuelle et planning familial
-L’Etat soutient les mesures d’information et d’éducation sexuelles ainsi que de planning familial.
+Art. 25(15) Information sexuelle et planning familial
+L’Etat soutient l’information et les actions de promotion de la santé sexuelle, ainsi que les mesures de planning familial.
 Art. 26 Prévention des accidents
 1 L’Etat encourage les actions de prévention des accidents, comportant des mesures passives agissant sur l’environnement et des mesures actives agissant sur les comportements.
 2 Il soutient la diffusion dans les populations concernées d’informations sur les comportements sûrs et sur la gestion et la maîtrise des risques.
@@ -251,13 +251,7 @@ Art. 40 Devoirs des patients
 1 Les patients s’efforcent de contribuer au bon déroulement des soins, notamment en donnant aux professionnels de la santé les renseignements les plus complets sur leur santé et en
 suivant les prescriptions qu’ils ont acceptées.
 2 En institution de santé, les patients ainsi que leurs proches observent le règlement intérieur et manifestent du respect envers les professionnels de la santé et les autres patients.
-Art. 41 Voies de droit
-1 Indépendamment des voies de droit ordinaires, toute personne qui allègue une violation d’un droit que la présente loi reconnaît aux patients peut saisir en tout temps, par le biais d’une
-
-plainte ou d’une dénonciation, la commission de surveillance.
-2 A moins que la saisine de la commission de surveillance ne soit manifestement irrecevable ou mal fondée ou qu’un intérêt public prépondérant ne justifie l’instruction de l’affaire par la
-commission de surveillance, il peut être proposé aux parties de résoudre à l’amiable leur différend devant l’instance de médiation.
-3 La procédure est réglée par la loi sur la commission de surveillance des professions de la santé et des droits des patients, du 7 avril 2006.
+Art. 41(15)
 
 Section 2 Principaux droits du patient
 Art. 42 Droit aux soins
@@ -334,10 +328,10 @@ Art. 55A(14) Information des proches d’un patient décédé
 1 Pour autant qu’ils puissent justifier d’un intérêt digne de protection, les proches d’un patient décédé peuvent être informés sur les causes de son décès et sur le traitement qui l’a
 précédé, à moins que le défunt ne s’y soit expressément opposé. L’intérêt des proches ne doit pas se heurter à l’intérêt du défunt à la sauvegarde du secret médical, ni à l’intérêt
 prépondérant de tiers.
-
 2 A cet effet, les proches désignent un médecin chargé de recueillir les données médicales nécessaires à leur information et de les leur transmettre.
 3 Les médecins concernés doivent saisir la commission chargée de statuer sur les demandes de levée du secret professionnel, au sens de l’article 321, alinéa 2, du code pénal suisse.
 4 Par proches, on entend les personnes visées à l’article 378, alinéa 1, du code civil suisse.
+
 Art. 56 Traitement des données
 1 Le traitement des données du patient, en particulier la communication de données à autrui, est régi par la législation fédérale, la législation cantonale sur la protection des données
 personnelles ainsi que par les dispositions spéciales de la présente loi.
@@ -418,10 +412,10 @@ Le Conseil d’Etat fixe les modalités d’application des dispositions du code
 Art. 67(11) Stérilisation des personnes incapables de discernement
 Avant de procéder à toute intervention sur une personne incapable de discernement provoquant une interruption permanente de la fécondité, le médecin concerné doit le signaler au
 Tribunal de protection de l'adulte et de l'enfant.
-
 Art. 68 Constatation de la mort
 1 La confirmation de l'annonce d'un décès par l'arrondissement de l'état civil ne peut être délivrée que sur la base d'un certificat de décès original établi par un médecin. (12)
 2 En cas de mort suspecte, violente ou sur la voie publique et en cas de mort par maladie transmissible présentant un risque grave de santé publique, le médecin concerné doit refuser
+
 le certificat de décès. Il délivre alors un simple constat de décès et avise les autorités compétentes pour procéder à la levée de corps.
 Art. 69(12) Sort du cadavre et sépulture
 1 Les autorisations d'incinérer, de transporter ou d'exhumer un corps sont délivrées conformément aux dispositions de la loi sur les cimetières, du 20 septembre 1876, et de son
@@ -438,8 +432,8 @@ devant toujours être respectée.
 Chapitre VI Professions de la santé
 Section 1 Dispositions générales
 Art. 71 Champ d’application
-1 Le présent chapitre s’applique aux professionnels de la santé qui fournissent des soins en étant directement en contact avec leurs patients et dont l’activité doit être contrôlée pour
-des raisons de santé publique.
+1 Le présent chapitre s’applique aux professionnels de la santé qui fournissent des soins en étant en contact avec leurs patients ou en traitant leurs données médicales et dont l’activité
+doit être contrôlée pour des raisons de santé publique. (15)
 2 Tout soin qui, compte tenu de la formation et de l’expérience requises pour le prodiguer, relève spécifiquement d’une profession soumise à la présente loi ne peut être fourni que par
 une personne ayant le droit de pratiquer cette profession.
 3 Le Conseil d’Etat établit périodiquement par voie réglementaire la liste des professions soumises au présent chapitre ainsi que les conditions spécifiques de leur droit de pratique.
@@ -466,14 +460,16 @@ Une personne n’a le droit de pratiquer une profession de la santé que si elle
 Art. 75 Autorisation de pratique
 1 L’autorisation de pratique est délivrée au professionnel de la santé qui :
 a) possède le diplôme ou le titre requis en fonction de la profession ou un titre équivalent reconnu par le département;
-b) présente un certificat médical attestant qu’il ne souffre pas d’affections physiques ou psychiques incompatibles avec l’exercice de sa profession;
-c) n’a pas fait l’objet de sanction administrative ou de condamnation pénale pour une faute professionnelle grave ou répétée ou pour un comportement indigne de sa profession.
+b) ne souffre pas d’affections physiques ou psychiques incompatibles avec l’exercice de sa profession; (15)
+c) n’est pas frappé d’interdiction de pratiquer temporaire ou définitive ou ne fait pas l’objet de sanction administrative ou de condamnation pénale pour une faute professionnelle
+grave ou répétée ou pour un comportement indigne de sa profession.(15)
 2 Lorsque le professionnel de la santé est au bénéfice d’une autorisation de pratiquer dans un autre canton, le département peut lui demander de lui fournir une copie conforme et
 actuelle de cette autorisation.(4)
+3 Le Conseil d’Etat établit la liste des documents à joindre à la demande d’autorisation de pratiquer. (15)
 [Art. 76, 77] (4)
 Art. 78(4) Durée du droit de pratique
 Un professionnel de la santé qui entend exercer son activité au-delà de 70 ans doit en faire la demande à la direction générale de la santé en présentant un certificat médical. Le droit
-de pratiquer peut être prolongé pour 3 ans, puis d'année en année.(7)
+de pratiquer peut être prolongé pour 3 ans, puis tous les 2 ans.(15)
 Art. 79 Inscription dans les registres
 1 Le département tient, par profession, un registre dans lequel sont inscrites les autorisations délivrées.
 2 Les registres sont publics.
@@ -496,8 +492,8 @@ et imminent pour la santé du patient.
 2 Lorsque les intérêts du patient l’exigent, le professionnel de la santé a l’obligation de collaborer avec l’ensemble des autres professionnels.
 Art. 82 Objection de conscience
 1 Le professionnel de la santé ne peut être tenu de fournir, directement ou indirectement, des soins incompatibles avec ses convictions éthiques ou religieuses.
-
 2 L’objecteur doit dans tous les cas donner au patient les informations nécessaires afin que ce dernier puisse obtenir, par d’autres professionnels de la santé, les soins qu’il n’est pas
+
 disposé à lui fournir.
 3 En cas de danger grave et imminent pour la santé du patient, le professionnel de la santé doit prendre toutes les mesures nécessaires pour écarter le danger , même si elles sont
 contraires à ses convictions éthiques ou religieuses.
@@ -562,26 +558,28 @@ Art. 97 Principes
 1 Le professionnel de la santé peut recourir à toute pratique complémentaire pouvant répondre aux besoins de ses patients dûment informés et pour laquelle il a la formation et
 l’expérience nécessaires, après inscription dans les registres du département.
 2 Une personne qui ne pratique pas une profession de la santé peut recourir à une pratique complémentaire uniquement :
-a) si elle est inscrite dans les registres du département;
-b) si cette pratique ne présente pas de danger pour la santé du patient ou de la population et si elle n’interfère pas avec un traitement institué par un professionnel de la santé;
-c) s’il n’y a pas risque de confusion avec des soins qui relèvent spécifiquement d’une profession soumise à la présente loi;
-d) si le patient y consent après avoir été dûment informé qu’il s’agit d’une pratique complémentaire, ainsi que de ses risques et de ses bienfaits et de la possibilité de s’adresser à
-un professionnel de la santé.
+a) si elle dispose d’une formation et de l’expérience nécessaires; (15)
+b) si elle est inscrite dans les registres du département; (15)
+c) si cette pratique ne présente pas de danger pour la santé du patient ou de la population et si elle n’interfère pas avec un traitement institué par un professionnel de la
+santé;(15)
+d) s’il n’y a pas risque de confusion avec des soins qui relèvent spécifiquement d’une profession soumise à la présente loi; (15)
+e) si le patient y consent après avoir été dûment informé qu’il s’agit d’une pratique complémentaire, ainsi que de ses risques et de ses bienfaits et de la possibilité de s’adresser à
+un professionnel de la santé. (15)
 Art. 98 Inscription dans les registres
 1 Le Conseil d’Etat définit les informations et les documents qui doivent être fournis en vue de l’inscription.
 2 L’inscription a pour but le recensement des pratiques complémentaires. Elle ne vaut ni comme autorisation ni comme reconnaissance de compétences.
 3 Les personnes inscrites dans les registres sont tenues d’informer le département de tout fait pouvant entraîner une modification de leur inscription.
 4 Les registres sont publics.
 Art. 99 Devoirs
+
 1 Une personne qui ne pratique pas une profession de la santé et qui recourt à une pratique complémentaire doit s’abstenir de tout acte superflu ou inapproprié, même sur requête du
 patient ou d’un professionnel de la santé. En cas de doute sur l’état de santé du patient, elle a en outre l’obligation de l’en informer et de l’inciter à consulter un professionnel de la
-
 santé.
 2 Les personnes exerçant des pratiques complémentaires n’ont pas le droit :
 a) de traiter des personnes atteintes de maladies transmissibles au sens de la législation fédérale;
 b) d’inciter un patient à interrompre le traitement institué par un professionnel de la santé au sens de la présente loi;
 c) de procéder à des actes réservés aux professionnels de la santé ou d’opérer des prélèvements sur le corps humain;
-d) de proposer à la vente, d’administrer ou de remettre des produits thérapeutiques, ou de prescrire ceux dont la vente est soumise à ordonnance médicale;
+d) de proposer à la vente, d’administrer ou de remettre des médicaments, ou de prescrire ceux dont la vente est soumise à ordonnance médicale; (15)
 e) d’utiliser des appareils de radiologie, le droit fédéral sur les dispositifs médicaux étant réservé;
 f) de se prévaloir de formations sanctionnées par la législation fédérale ou cantonale, si elles ne sont pas titulaires des titres requis.
 3 Les personnes exerçant une pratique complémentaire et inscrites dans les registres sont autorisées à faire paraître les annonces nécessaires à leur fonctionnement, dans les limites
@@ -593,18 +591,7 @@ procéder aux contrôles nécessaires afin de s’assurer du respect des exigenc
 Chapitre VIII Institutions de santé
 Art. 100 Définition et champ d’application
 1 Par institution de santé, on entend tout établissement, organisation, institut ou service qui a, parmi ses missions, celle de fournir des soins.
-2 En fonction de leur mission, les catégories d’institutions de santé sont les suivantes :
-a) les établissements médicaux privés et publics;
-b) les établissements médico-sociaux;
-c) les organisations d’aide et de soins à domicile;
-d) les laboratoires d’analyses ou de recherches médicales;
-e) les services d’ambulance;
-f) les institutions de lutte contre les dépendances;
-g) les institutions de promotion de la santé et de prévention;
-h) les autres institutions spécialisées;
-i) les pharmacies publiques;
-j) les drogueries;
-k) les commerces d’opticien.
+2 Le Conseil d’Etat détermine les catégories d’institutions de santé. (15)
 3 Les cabinets individuels ou de groupe ne sont pas soumis au présent chapitre.
 Art. 101 Autorisation d’exploitation
 1 Afin de protéger la santé des patients et de la population et de garantir des soins appropriés de qualité, la création, l’extension, la transformation et l’exploitation de toute institution de
@@ -661,13 +648,13 @@ thérapeutiques ou, dans le cadre des attributions cantonales, par le départeme
 2 Les conditions d’octroi de l’autorisation cantonale sont définies par le Conseil d’Etat.
 Art. 111 Autorisation de mise sur le marché
 1 La mise sur le marché des médicaments est soumise à l’autorisation de l’Institut suisse des produits thérapeutiques, sous réserve des exceptions prévues par le droit fédéral.
-
 2 Est soumise à l’autorisation du département la mise sur le marché des médicaments préparés d’après une formule propre à l’établissement titulaire d’une autorisation de fabrication
 (spécialités de comptoir).
 Art. 112 Interdiction
 Le département peut interdire la fabrication et/ou la mise sur le marché de médicaments préparés d’après une formule magistrale, officinale ou d’après une formule propre à
 l’établissement titulaire d’une autorisation de fabrication s’ils sont inadaptés ou s’ils présentent un danger pour la santé.
 Art. 113 Prescription de médicaments
+
 1 Seuls les médecins, les dentistes, les chiropraticiens et les vétérinaires autorisés à pratiquer peuvent prescrire des médicaments, dans les limites de leurs compétences et compte
 tenu de la législation fédérale en la matière. Le département peut également établir une liste de médicaments pouvant être prescrits par les personnes exerçant la profession de sagefemme et à quelles conditions.(4)
 2 Les ordonnances médicales sont exécutées sous la responsabilité d’un pharmacien dans une officine.
@@ -695,9 +682,9 @@ Art. 118 Stockage du sang et des produits sanguins
 Art. 119 Surveillance et inspection
 Le département s’assure que les conditions d’octroi des autorisations délivrées dans le cadre des attributions cantonales sont respectées, en effectuant ou en faisant effectuer des
 contrôles périodiques.
-Art. 120 Séquestre, destruction et autres mesures administratives
-1 Dans les limites des attributions cantonales, le département peut prendre toutes les mesures administratives nécessaires à l’exécution de la législation fédérale en la matière.
-2 Le département peut notamment ordonner le séquestre et la destruction de tout produit thérapeutique.
+Art. 120 (15) Mesures et sanctions administratives
+Les mesures et sanctions administratives prévues aux articles 126 et suivants s’appliquent aux professionnels de la santé enfreignant la législation fédérale sur les produits
+thérapeutiques.
 
 Chapitre X Police sanitaire
 Art. 121 (4) Lutte contre les maladies transmissibles – Principes
@@ -734,21 +721,28 @@ emplacements de bains publics, ainsi que les cimetières sis sur leur territoire
 3 Les dispositions concernant la salubrité des constructions demeurent réservées.
 4 Le Conseil d’Etat fixe les prescriptions nécessaires pour assurer l’hygiène des plages et des établissements et emplacements de bains publics.
 
-Chapitre XI Mesures administratives, sanctions et voies de droit
+Chapitre XI(15) Mesures administratives et sanctions
+Art. 125A(15) Disposition générale
+Les mesures et sanctions administratives sont applicables en cas de violation de la présente loi et de ses dispositions d’exécution.
+Art. 125B(15) Autorités compétentes pour le traitement des plaintes et des dénonciations
+1 La commission de surveillance, le médecin cantonal et le pharmacien cantonal sont compétents pour traiter des plaintes et des dénonciations résultant d’une infraction à la présente
+loi ou à ses dispositions d’exécution.
+2 La commission de surveillance est compétente pour traiter des violations d’un droit que le chapitre V de la présente loi reconnaît aux patients. La procédure est réglée par la loi sur la
+commission de surveillance des professions de la santé et des droits des patients, du 7 avril 2006.
 Art. 126 Mesures administratives
-1 Le département peut prendre toute mesure utile afin de faire cesser un état de fait contraire au droit. Il peut en particulier :
+1 En cas de violation des dispositions de la présente loi ou de ses dispositions d’exécution, le département peut prendre toute mesure utile afin de faire cesser un état de fait contraire
+au droit.(15) Il peut en particulier :
 a) soumettre à conditions, suspendre ou interdire des activités nocives à la santé;
 b) limiter ou interdire la circulation des personnes, des animaux ou des biens;
+
 c) ordonner la fermeture de locaux;
 d) ordonner le séquestre, la confiscation ou la destruction de biens ayant servi ou pouvant servir à des activités contraires au droit ou de biens résultant de telles activités.
 2 Il prend en outre toutes les mesures prévues par la présente loi qui ne sont pas attribuées à une autre autorité.
-
 3 Les coûts de ces mesures sont à la charge des personnes responsables.
 Art. 127 (4) Sanctions administratives – Dispositions générales
 Professionnels de la santé
 
-1 En cas de violation des dispositions de la présente loi, les autorités compétentes pour prononcer des sanctions administratives à l’encontre des professionnels de la santé sont les
-suivantes :
+1 Les autorités compétentes pour prononcer des sanctions administratives à l’encontre des professionnels de la santé sont les suivantes : (15)
 a) la commission de surveillance, s’agissant des avertissements, des blâmes et des amendes jusqu’à 20 000 F;
 b) le département, s’agissant de l’interdiction de pratiquer une profession de la santé, à titre temporaire, pour 6 ans au plus;
 c) le département, s’agissant de l’interdiction de pratiquer une profession de la santé, à titre définitif, pour tout ou partie du champ d’activité;
@@ -756,15 +750,13 @@ d) le médecin cantonal et le pharmacien cantonal, s’agissant d’amendes n’
 2 En cas de violation de l’obligation de suivre une formation continue telle que prévue à l’article 86, seules peuvent être prononcées les sanctions visées à l’alinéa 1, lettre a ou d.
 Institutions de santé
 
-3 En cas de violation des dispositions de la présente loi, les autorités compétentes pour prononcer des sanctions administratives à l’encontre des exploitants et des responsables des
-institutions de santé sont les suivantes :
+3 Les autorités compétentes pour prononcer des sanctions administratives à l’encontre des exploitants et des responsables des institutions de santé sont les suivantes : (15)
 a) la commission de surveillance, s’agissant des avertissements, des blâmes et des amendes jusqu’à 50 000 F;
 b) le département, s’agissant de la limitation ou du retrait de l’autorisation d’exploitation, de la limitation ou du retrait des autorisations en matière de produits thérapeutiques;
 c) le médecin cantonal et le pharmacien cantonal, s’agissant d’amendes n’excédant pas 10 000 F.
 Pratiques complémentaires
 
-4 En cas de violation des dispositions de la présente loi, les autorités compétentes pour prononcer des sanctions administratives à l’encontre des personnes exerçant des pratiques
-complémentaires sont les suivantes :
+4 Les autorités compétentes pour prononcer des sanctions administratives à l’encontre des personnes exerçant des pratiques complémentaires sont les suivantes : (15)
 a) le département, s’agissant des avertissements, des blâmes, des amendes jusqu’à 20 000 F et de la limitation ou de l’interdiction de recourir à une pratique complémentaire;
 b) le médecin cantonal et le pharmacien cantonal, s’agissant des amendes n’excédant pas 5 000 F.
 Dispositions particulières
@@ -820,7 +812,7 @@ Art. 133A(4) Prescription
 Les dispositions prévues à l’article 46 de la loi fédérale sur les professions médicales universitaires, du 23 juin 2006, en matière de prescription sont applicables aux procédures
 disciplinaires visées par la présente loi.
 Art. 134 Sanctions pénales
-1 Est passible de l’amende jusqu’à 20 000 F la personne qui : (4)
+1 Sous réserve des sanctions pénales visées par les lois fédérales spécifiques, est passible d’amende la personne qui : (15)
 a) n’aura pas transmis des informations utiles aux autorités en violation des dispositions de la présente loi;
 b) aura imposé des mesures de contrainte à un patient en violation grave des exigences de l’article 50;
 c) aura induit en erreur des tiers de bonne foi sur sa formation, ses compétences et sur ses activités dans le domaine des soins;
@@ -839,8 +831,7 @@ m) aura contrevenu aux injonctions et interdictions fixées par le Conseil d’E
 
 4 La poursuite et le jugement des infractions ont lieu conformément au code de procédure pénale suisse, du 5 octobre 2007. (9)
 Art. 135 (6) Voies de droit
-1 Les décisions prises par le médecin cantonal et le pharmacien cantonal en vertu de l’article 127, alinéa 1, lettre c, de la présente loi peuvent faire l’objet d’un recours préalable dans
-les 30 jours auprès de la commission de surveillance.
+1 Toute décision prise en vertu de la présente loi peut faire l’objet d’un recours dans les 30 jours auprès de la chambre administrative de la Cour de justice. (15)
 2 Sont réservées les décisions prises par le médecin cantonal et le pharmacien cantonal, en vertu de l'article 127, concernant les professionnels de la santé et les institutions de santé,
 qui peuvent faire l'objet d'un recours préalable dans les 10 jours auprès de la commission de surveillance.(7)
 
@@ -869,13 +860,13 @@ RSG
 
 Intitulé
 
-K 1 03
-
-L sur la santé
-
 Date d'adoption
 
 Entrée en vigueur
+
+K 1 03
+
+L sur la santé
 
 07.04.2006
 
@@ -914,8 +905,10 @@ Entrée en vigueur
 01.02.2014
 
 29.11.2013
+14.03.2014
 
 01.02.2014
+10.05.2014
 
 Modifications et commentaire :
 a. ad 59, 136/c : (autre date d’entrée en vigueur)
@@ -936,3 +929,6 @@ a. : 75/1d, 76, 77
 13. n. : 57/4, (d. : 58/2-4 >> 58/3-5) 58/2, 138/3;
 n.t. : 58/1, 58/3
 14. n. : 55A
+15. n. : 75/3, (d. : 97/2a-d >> 97/2b-e) 97/2a, 125A, 125B;
+n.t. : 25, 71/1, 75/1b, 75/1c, 78 phr. 2, 99/2d, 100/2, 120, chap. XI, 126/1 phr. 1, 127/1 phr. 1, 127/3 phr. 1, 127/4 phr. 1. 134/1 phr. 1, 135/1;
+a. : 41
