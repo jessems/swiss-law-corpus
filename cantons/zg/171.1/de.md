@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "171.1"
 title: "Gesetz über die Organisation und die Verwaltung der Gemeinden"
 lang: "de"
-version: "2013-10-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/171.1/versions/1226/show_as_json"
+version: "2014-05-10"
+source: "https://bgs.zg.ch/api/de/texts_of_law/171.1/versions/1416/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20976"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation und die Verwaltung der Gemeinden
 
 (Gemeindegesetz)
 
-Vom 4. September 1980 (Stand 1. Oktober 2013)
+Vom 4. September 1980 (Stand 10. Mai 2014)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -137,11 +137,11 @@ beschliesst:
 
 ###### § 12 Akteneinsicht
 
-<sup>1</sup> Die Protokolle der Gemeindeversammlung und des Grossen Gemeinderats stehen zur Einsicht offen. \*
+<sup>1</sup> Der Zugang zu amtlichen Dokumenten richtet sich nach dem Gesetz über das Öffentlichkeitsprinzip der Verwaltung (Öffentlichkeitsgesetz) vom 20. Februar 2014[^6]. \*
 
-<sup>2</sup> Die Protokolle der Gemeindebehörden und der Kommissionen sowie die Akten erledigter Geschäfte stehen den Stimmberechtigten zur Einsicht offen, wenn diese ein berechtigtes Interesse daran glaubhaft machen und die Einsicht keine persönlichen Interessen Dritter verletzt. Ausgenommen sind Protokolle oder Akten, die vertraulich oder geheim sind.
+<sup>2</sup> Die Protokolle der Gemeindeversammlung und des Grossen Gemeinderats stehen ohne Einschränkung zur Einsicht offen. \*
 
-<sup>3</sup> Protokolle und Akten sind auf der Gemeindekanzlei einzusehen.
+<sup>3</sup> … \*
 
 <sup>4</sup> Protokolle der Gemeindebehörden und der Kommissionen sowie Akten erledigter Geschäfte können im Amtsblatt oder auf der Internetseite einer Gemeinde veröffentlicht werden. Daten von Privatpersonen sind dabei zu anonymisieren. \*
 
@@ -169,7 +169,7 @@ beschliesst:
 
 ###### § 16 Verantwortlichkeit
 
-<sup>1</sup> Die disziplinarische und zivilrechtliche Verantwortlichkeit ist im Verantwortlichkeitsgesetz[^6] geregelt.
+<sup>1</sup> Die disziplinarische und zivilrechtliche Verantwortlichkeit ist im Verantwortlichkeitsgesetz[^7] geregelt.
 
 ###### § 17 Rechtsschutz
 
@@ -177,7 +177,7 @@ beschliesst:
 
 <sup>2</sup> Entscheide einzelner Mitglieder des Gemeinderats bzw. von Ratsausschüssen sowie von Kommissionen und Dienststellen können mit Verwaltungsbeschwerde beim Gemeinderat angefochten werden. \*
 
-<sup>3</sup> Für das Verfahren gelten die Vorschriften des Verwaltungsrechtspflegegesetzes[^7].
+<sup>3</sup> Für das Verfahren gelten die Vorschriften des Verwaltungsrechtspflegegesetzes[^8].
 
 ###### § 17<sup>bis</sup> \* Stimmrechtsbeschwerde
 
@@ -414,7 +414,7 @@ beschliesst:
 
 <sup>1</sup> Der Zweckverband erlässt die zur Erfüllung seiner Aufgabe notwendigen Reglemente und trifft die entsprechenden Entscheide. \*
 
-<sup>2</sup> Das Verwaltungsrechtspflegegesetz[^8] ist sinngemäss anwendbar.
+<sup>2</sup> Das Verwaltungsrechtspflegegesetz[^9] ist sinngemäss anwendbar.
 
 ###### § 50 Anschluss weiterer Gemeinden
 
@@ -485,7 +485,7 @@ beschliesst:
 
 ###### § 57 Einwohner
 
-<sup>1</sup> Die Einwohnergemeinde umfasst alle in der Gemeinde wohnhaften Personen (§ 70 Kantonsverfassung)[^9].
+<sup>1</sup> Die Einwohnergemeinde umfasst alle in der Gemeinde wohnhaften Personen (§ 70 Kantonsverfassung)[^10].
 
 <sup>2</sup> … \*
 
@@ -509,7 +509,7 @@ beschliesst:
 
 ###### § 57c \* Auskunftspflicht
 
-<sup>1</sup> Die nachfolgenden Personen erteilen der Einwohnerkontrolle unentgeltlich Auskunft nach Art. 11 und 12 Registerharmonisierungsgesetz[^10] über die meldepflichtigen Personen:
+<sup>1</sup> Die nachfolgenden Personen erteilen der Einwohnerkontrolle unentgeltlich Auskunft nach Art. 11 und 12 Registerharmonisierungsgesetz[^11] über die meldepflichtigen Personen:
 
 - a) Arbeitgeberinnen und Arbeitgeber über die bei ihnen beschäftigten Personen;
 - b) Vermieterinnen und Vermieter und Liegenschaftsverwaltungen über einziehende, ausziehende und wohnhafte Mieterinnen und Mieter;
@@ -520,7 +520,7 @@ beschliesst:
 
 ###### § 57d \* Strafbestimmung
 
-<sup>1</sup> Wer der Melde- und Auskunftspflicht nicht nachkommt oder trotz Aufforderung die Schriften nicht hinterlegt, wird gemäss Übertretungsstrafgesetz[^11] bestraft. \*
+<sup>1</sup> Wer der Melde- und Auskunftspflicht nicht nachkommt oder trotz Aufforderung die Schriften nicht hinterlegt, wird gemäss Übertretungsstrafgesetz[^12] bestraft. \*
 
 ###### § 57e \* Einwohnerkontrolle
 
@@ -599,7 +599,7 @@ beschliesst:
 
 ###### § 63 Stimmrecht
 
-<sup>1</sup> Stimmberechtigt sind die gemäss § 27 der Kantonsverfassung[^12] stimmfähigen und in der Gemeinde wohnhaften Schweizer Bürger und Bürgerinnen.
+<sup>1</sup> Stimmberechtigt sind die gemäss § 27 der Kantonsverfassung[^13] stimmfähigen und in der Gemeinde wohnhaften Schweizer Bürger und Bürgerinnen.
 
 ###### § 64 Organe
 
@@ -620,7 +620,7 @@ beschliesst:
 
 ###### § 65 Wahlen
 
-<sup>1</sup> Die Organe, die von den Stimmberechtigten an der Urne gewählt werden, bestimmt die Kantonsverfassung (§ 78 Abs. 1 Kantonsverfassung[^13]). \*
+<sup>1</sup> Die Organe, die von den Stimmberechtigten an der Urne gewählt werden, bestimmt die Kantonsverfassung (§ 78 Abs. 1 Kantonsverfassung[^14]). \*
 
 ###### § 66 Sachabstimmungen
 
@@ -637,7 +637,7 @@ beschliesst:
 
 <sup>5</sup> Die Urnenabstimmung ist in der Regel innert drei Monaten nach der Gemeindeversammlung durchzuführen, spätestens jedoch zusammen mit dem nächsten nach Ablauf dieser Frist stattfindenden eidgenössischen oder kantonalen Urnengang. \*
 
-<sup>6</sup> Für die Durchführung der Urnenabstimmung ist das Gesetz über die Wahlen und Abstimmungen[^14] massgebend.
+<sup>6</sup> Für die Durchführung der Urnenabstimmung ist das Gesetz über die Wahlen und Abstimmungen[^15] massgebend.
 
 ###### § 67 \* Abstimmung über Varianten
 
@@ -718,7 +718,7 @@ beschliesst:
 
 ###### § 76 Anträge der Stimmberechtigten
 
-<sup>1</sup> Jeder Stimmberechtigte kann Änderungsanträge stellen, soweit das Gesetzes nicht ausschliesst.
+<sup>1</sup> Jeder Stimmberechtigte kann Änderungsanträge stellen, soweit das Gesetz es nicht ausschliesst.
 
 <sup>2</sup> Über Ordnungsanträge, wie Anträge auf Verschiebung der Beratung oder Abstimmung, Schluss der Beratung, Redezeitbeschränkungen, Rückweisung an den Gemeinderat, Rück- oder Überweisung an eine bestehende Kommission, entscheidet die Versammlung unverzüglich. \*
 
@@ -1065,7 +1065,7 @@ beschliesst:
 
 <sup>1</sup> Auf dem Gebiet jeder Einwohnergemeinde besteht unter Vorbehalt von § 126 eine Bürgergemeinde. Sie hat keine Gebietshoheit.
 
-<sup>2</sup> Zur Bürgergemeinde gehören alle in dieser Gemeinde Heimatberechtigten (§ 71 Kantonsverfassung[^15]).
+<sup>2</sup> Zur Bürgergemeinde gehören alle in dieser Gemeinde Heimatberechtigten (§ 71 Kantonsverfassung[^16]).
 
 ###### § 120 Aufgaben
 
@@ -1084,7 +1084,7 @@ beschliesst:
 
 ###### § 122 Stimmrecht
 
-<sup>1</sup> Stimmberechtigt sind die im Kanton Zug wohnhaften und aufgrund des Bürgerrechtes steuerpflichtigen, gemäss § 27 der Kantonsverfassung[^16] stimmfähigen Bürger und Bürgerinnen.
+<sup>1</sup> Stimmberechtigt sind die im Kanton Zug wohnhaften und aufgrund des Bürgerrechtes steuerpflichtigen, gemäss § 27 der Kantonsverfassung[^17] stimmfähigen Bürger und Bürgerinnen.
 
 ###### § 123 Organisation
 
@@ -1134,7 +1134,7 @@ beschliesst:
 
 ###### § 131 Stimmrecht
 
-<sup>1</sup> Stimmberechtigt sind die auf dem Gebiet der betreffenden Kirchgemeinde wohnhaften, gemäss § 27 der Kantonsverfassung[^17] stimmfähigen Personen der gleichen Konfession, unter Vorbehalt des Ausländerstimmrechtes gemäss § 133.
+<sup>1</sup> Stimmberechtigt sind die auf dem Gebiet der betreffenden Kirchgemeinde wohnhaften, gemäss § 27 der Kantonsverfassung[^18] stimmfähigen Personen der gleichen Konfession, unter Vorbehalt des Ausländerstimmrechtes gemäss § 133.
 
 ###### § 132 Organisation
 
@@ -1160,7 +1160,7 @@ beschliesst:
 
 ###### § 136 Gliederung
 
-<sup>1</sup> Die Teilhaber an Korporationsgut bilden eine Korporationsgemeinde (§ 73 Abs. 1 Kantonsverfassung[^18]).
+<sup>1</sup> Die Teilhaber an Korporationsgut bilden eine Korporationsgemeinde (§ 73 Abs. 1 Kantonsverfassung[^19]).
 
 <sup>2</sup> Die Satzungen der Korporationen bestimmen, wer Anteilhaber des Korporationsgutes ist und wer als neuer Korporationsgenosse aufgenommen werden kann.
 
@@ -1174,11 +1174,11 @@ beschliesst:
 
 ###### § 138 Stimmrecht
 
-<sup>1</sup> Stimmberechtigt sind die nach § 27 der Kantonsverfassung[^19] und den Satzungen stimmfähigen Genossen, die in der Schweiz Wohnsitz haben, oder, wo Realnutzungsberechtigungen bestehen, die stimmfähigen Inhaber dieser Realrechte oder deren Bevollmächtigte.
+<sup>1</sup> Stimmberechtigt sind die nach § 27 der Kantonsverfassung[^20] und den Satzungen stimmfähigen Genossen, die in der Schweiz Wohnsitz haben, oder, wo Realnutzungsberechtigungen bestehen, die stimmfähigen Inhaber dieser Realrechte oder deren Bevollmächtigte.
 
 ###### § 139 Erhaltung des Korporationsgutes
 
-<sup>1</sup> Das Korporationsgut ist in seinem Bestand als unteilbares Gut zu erhalten; vorbehalten bleiben gemeinnützige Zuwendungen (§ 73 Abs. 2 Kantonsverfassung[^20]).
+<sup>1</sup> Das Korporationsgut ist in seinem Bestand als unteilbares Gut zu erhalten; vorbehalten bleiben gemeinnützige Zuwendungen (§ 73 Abs. 2 Kantonsverfassung[^21]).
 
 <sup>2</sup> Ein allfälliger Nutzen darf nur ausgerichtet werden, soweit entsprechende Erträge vorhanden sind. Die bestehenden Realnutzungsrechte bleiben gewahrt.
 
@@ -1206,7 +1206,7 @@ beschliesst:
 
 ## 6.1. Änderung bisherigen Rechts
 
-###### § 143 Abzuändernde Erlasse[^21]
+###### § 143 Abzuändernde Erlasse[^22]
 
 ## 6.2. Aufgehobene Erlasse
 
@@ -1214,12 +1214,12 @@ beschliesst:
 
 <sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes sind alle mit ihm in Widerspruch stehenden Bestimmungen aufgehoben, insbesondere:
 
-- 1. Gesetz betreffend die Ausscheidung der Gemeindegüter vom 18. Januar 1875[^22];
-- 2. Gesetz betreffend das Gemeindewesen vom 20. November 1876[^23] samt den seither ergangenen Änderungen und Ergänzungen;
-- 3. Gesetz betreffend die Einführung der ausserordentlichen Gemeindeorganisation vom 5. Mai 1960[^24];
-- 4. Verordnung über den Fähigkeitsausweis für Rechnungsführer der Gemeinden vom 5. Juni 1952[^25];
-- 5. Gesetz über Niederlassung und Aufenthalt der Schweizer Bürger vom 31. August 1950[^26];
-- 6. Verordnung über den Steuerausgleich unter den Bürgergemeinden vom 11. November 1955[^27].
+- 1. Gesetz betreffend die Ausscheidung der Gemeindegüter vom 18. Januar 1875[^23];
+- 2. Gesetz betreffend das Gemeindewesen vom 20. November 1876[^24] samt den seither ergangenen Änderungen und Ergänzungen;
+- 3. Gesetz betreffend die Einführung der ausserordentlichen Gemeindeorganisation vom 5. Mai 1960[^25];
+- 4. Verordnung über den Fähigkeitsausweis für Rechnungsführer der Gemeinden vom 5. Juni 1952[^26];
+- 5. Gesetz über Niederlassung und Aufenthalt der Schweizer Bürger vom 31. August 1950[^27];
+- 6. Verordnung über den Steuerausgleich unter den Bürgergemeinden vom 11. November 1955[^28].
 
 ###### § 145 Gemeindliches Recht
 
@@ -1243,7 +1243,7 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz wird dem Volk zusammen mit der Verfassungsvorlage zur Abstimmung unterbreitet.
 
-<sup>2</sup> Der Regierungsrat beschliesst den Zeitpunkt des Inkrafttretens[^28].
+<sup>2</sup> Der Regierungsrat beschliesst den Zeitpunkt des Inkrafttretens[^29].
 
 Angenommen in der Volksabstimmung vom 30. Nov. 1980 (GS 22, 137).
 
@@ -1412,6 +1412,9 @@ GS 22, 95
 | 23.05.2013 | 03.08.2013 | § 111 Abs. 1, 2. | geändert | GS 2013/042 |
 | 23.05.2013 | 03.08.2013 | § 134 Abs. 1 | geändert | GS 2013/042 |
 | 23.05.2013 | 03.08.2013 | § 135 Abs. 1 | geändert | GS 2013/042 |
+| 20.02.2014 | 10.05.2014 | § 12 Abs. 1 | geändert | GS 2014/023 |
+| 20.02.2014 | 10.05.2014 | § 12 Abs. 2 | geändert | GS 2014/023 |
+| 20.02.2014 | 10.05.2014 | § 12 Abs. 3 | aufgehoben | GS 2014/023 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1435,6 +1438,9 @@ GS 22, 95
 | § 10 Abs. 4 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 | § 11 Abs. 2, 4. | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 | § 12 Abs. 1 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 12 Abs. 1 | 20.02.2014 | 10.05.2014 | geändert | GS 2014/023 |
+| § 12 Abs. 2 | 20.02.2014 | 10.05.2014 | geändert | GS 2014/023 |
+| § 12 Abs. 3 | 20.02.2014 | 10.05.2014 | aufgehoben | GS 2014/023 |
 | § 12 Abs. 4 | 23.05.2013 | 03.08.2013 | eingefügt | GS 2013/042 |
 | § 12 Abs. 5 | 23.05.2013 | 03.08.2013 | eingefügt | GS 2013/042 |
 | § 13 | 23.05.2013 | 03.08.2013 | Titel geändert | GS 2013/042 |
@@ -1582,26 +1588,27 @@ GS 22, 95
 [^3]: BGS 111.1
 [^4]: BGS 131.1
 [^5]: BGS 111.1
-[^6]: BGS 154.11
-[^7]: BGS 162.1
+[^6]: BGS 158.1
+[^7]: BGS 154.11
 [^8]: BGS 162.1
-[^9]: BGS 111.1
-[^10]: SR 431.02
-[^11]: BGS 312.1
-[^12]: BGS 111.1
+[^9]: BGS 162.1
+[^10]: BGS 111.1
+[^11]: SR 431.02
+[^12]: BGS 312.1
 [^13]: BGS 111.1
-[^14]: BGS 131.1
-[^15]: BGS 111.1
+[^14]: BGS 111.1
+[^15]: BGS 131.1
 [^16]: BGS 111.1
 [^17]: BGS 111.1
 [^18]: BGS 111.1
 [^19]: BGS 111.1
 [^20]: BGS 111.1
-[^21]: Die Änderung der entsprechenden Erlasse sind dort publiziert und werden hier nicht mehr aufgeführt.
-[^22]: GS 5, 295
-[^23]: GS 6, 65
-[^24]: GS 18, 55
-[^25]: GS 16, 573
-[^26]: GS 16, 413
-[^27]: GS 17, 285
-[^28]: In Kraft seit 1. Jan. 1982 (GS 22, 137).
+[^21]: BGS 111.1
+[^22]: Die Änderung der entsprechenden Erlasse sind dort publiziert und werden hier nicht mehr aufgeführt.
+[^23]: GS 5, 295
+[^24]: GS 6, 65
+[^25]: GS 18, 55
+[^26]: GS 16, 573
+[^27]: GS 16, 413
+[^28]: GS 17, 285
+[^29]: In Kraft seit 1. Jan. 1982 (GS 22, 137).
