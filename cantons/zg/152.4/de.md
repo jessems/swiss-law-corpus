@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "152.4"
 title: "Archivgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/152.4/versions/737/show_as_json"
+version: "2014-05-10"
+source: "https://bgs.zg.ch/api/de/texts_of_law/152.4/versions/1329/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20095"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Archivgesetz
 
-Vom 29. Januar 2004 (Stand 1. Januar 2007)
+Vom 29. Januar 2004 (Stand 10. Mai 2014)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -126,6 +126,12 @@ beschliesst:
 
 <sup>1</sup> Die ordentliche und die verlängerte Schutzfrist beginnt mit dem Datum des jüngsten Dokuments eines Dossiers bzw. eines Geschäftes zu laufen.
 
+###### § 14a \* Zugang zu archivierten Dokumenten
+
+<sup>1</sup> Der Zugang zu archivierten amtlichen Dokumenten richtet sich nach dem Gesetz über das Öffentlichkeitsprinzip der Verwaltung (Öffentlichkeitsgesetz) vom 20. Februar 2014[^3].
+
+<sup>2</sup> Einsicht in das übrige Archivgut wird nach Massgabe der §§ 15–17 gewährt.
+
 ###### § 15 Einsichtsrecht für betroffene Personen
 
 <sup>1</sup> Das Archiv erteilt betroffenen Personen innerhalb der Schutzfrist Auskunft und gewährt ihnen Einsicht in näher bezeichnetes Archivgut.
@@ -184,7 +190,7 @@ beschliesst:
 - a) Unterlagen der Archivierung vorenthält, beseitigt oder vernichtet, oder
 - b) Archivgut verändert oder vernichtet.
 
-###### § 22 Änderung des bisherigen Rechts[^3]
+###### § 22 Änderung des bisherigen Rechts[^4]
 
 ###### § 23 Übergangsbestimmungen
 
@@ -192,7 +198,7 @@ beschliesst:
 
 ###### § 24 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt nach unbenützter Referendumsfrist (§ 34 der Kantonsverfassung) oder nach der Annahme durch das Volk am Tage nach der Veröffentlichung im Amtsblatt in Kraft[^4].
+<sup>1</sup> Dieses Gesetz tritt nach unbenützter Referendumsfrist (§ 34 der Kantonsverfassung) oder nach der Annahme durch das Volk am Tage nach der Veröffentlichung im Amtsblatt in Kraft[^5].
 
 GS 28, 55
 
@@ -202,15 +208,18 @@ GS 28, 55
 |---|---|---|---|---|
 | 29.01.2004 | 09.04.2004 | Erlass | Erstfassung | GS 28, 55 |
 | 22.12.2005 | 01.01.2007 | § 21 | totalrevidiert | GS 28, 635 |
+| 20.02.2014 | 10.05.2014 | § 14a | eingefügt | GS 2014/023 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.01.2004 | 09.04.2004 | Erstfassung | GS 28, 55 |
+| § 14a | 20.02.2014 | 10.05.2014 | eingefügt | GS 2014/023 |
 | § 21 | 22.12.2005 | 01.01.2007 | totalrevidiert | GS 28, 635 |
 
 [^1]: BGS 111.1
 [^2]: BGS 641.1
-[^3]: Die Änderungen sind in den entsprechenden Erlassen publiziert.
-[^4]: Inkrafttreten am 9. April 2004
+[^3]: BGS 158.1
+[^4]: Die Änderungen sind in den entsprechenden Erlassen publiziert.
+[^5]: Inkrafttreten am 9. April 2004
