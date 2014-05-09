@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "171.1"
 title: "Gesetz über die Organisation und die Verwaltung der Gemeinden"
 lang: "de"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/113746/de"
+version: "2014-05-10"
+source: "https://www.lexfind.ch/tolv/113757/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20976"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Gesetz
 über die Organisation und die Verwaltung der Gemeinden
 (Gemeindegesetz)
-Vom 4. September 1980 (Stand 1. Oktober 2013)
+Vom 4. September 1980 (Stand 10. Mai 2014)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. b und § 76 der Kantonsverfassung1),
@@ -68,9 +68,10 @@ Der Kanton unterstützt die Zusammenarbeit unter den Gemeinden.
 Anwendbares Recht
 1
 Die Wahlen an der Urne werden nach den Bestimmungen des Gesetzes
-über die Wahlen und Abstimmungen durchgeführt, die übrigen Wahlen
-nach diesem Gesetz und den besonderen Geschäftsordnungen der Behörden.
-§ 5bis * Stimmregister
+über die Wahlen und Abstimmungen durchgeführt, die übrigen Wahlen nach
+diesem Gesetz und den besonderen Geschäftsordnungen der Behörden.
+§ 5bis *
+Stimmregister
 1
 Die Bürger-, Kirch- und Korporationsgemeinden führen eigene Stimmregister. Grundlage ist das Stimmregister der Einwohnergemeinde.
 § 5ter *
@@ -79,14 +80,16 @@ Verfahren
 Soweit die Kantonsverfassung nicht die Urnenwahl vorschreibt (§ 78
 Abs. 1 Bst. c) und wenn keine geheime Wahl durchzuführen ist, gilt das offene Handmehr. *
 2
-Die Wahlen sind für jedes Behördemitglied gesondert vorzunehmen.
-Wenn nicht mehr Kandidaten vorgeschlagen werden als Mandate zu vergeben sind, können die Vorgeschlagenen in einer gemeinsamen Abstimmung
+Die Wahlen sind für jedes Behördemitglied gesondert vorzunehmen. Wenn
+nicht mehr Kandidaten vorgeschlagen werden als Mandate zu vergeben
+sind, können die Vorgeschlagenen in einer gemeinsamen Abstimmung
 gewählt werden, sofern kein Stimmberechtigter die Einzelabstimmung verlangt.
 2a
 Bei geheimen Wahlen gemäss § 77 Abs. 3 beurteilt sich die Ungültigkeit
 von Wahlzetteln sinngemäss nach den §§ 19 – 20 des Wahl- und Abstimmungsgesetzes. *
 2b
-Beim zweiten Wahlgang entscheidet das relative Mehr. In der Reihenfolge der erhaltenen Stimmen sind so viele Kandidatinnen oder Kandidaten für
+Beim zweiten Wahlgang entscheidet das relative Mehr. In der Reihenfolge
+der erhaltenen Stimmen sind so viele Kandidatinnen oder Kandidaten für
 gewählt zu erklären, als noch Mandate zu besetzen sind. Bei Stimmengleichheit entscheidet das Los. Dieses wird vom Gemeindeschreiber gezogen. *
 2
 
@@ -94,11 +97,9 @@ gewählt zu erklären, als noch Mandate zu besetzen sind. Bei Stimmengleichheit 
 2c
 
 Für die Wahlen kann durch Gemeindebeschluss festgesetzt werden, dass
-anstelle des freien Vorschlags aus der Mitte der Wählenden vorgängig
-Wahlvorschläge bei der Gemeindekanzlei einzureichen sind. Frist, Form
-und Verfahren richten sich nach dem entsprechenden Gemeindebeschluss.
-In einem allfälligen zweiten Wahlgang können an derselben Versammlung
-neue Wahlvorschläge eingereicht werden. *
+anstelle des freien Vorschlags aus der Mitte der Wählenden vorgängig Wahlvorschläge bei der Gemeindekanzlei einzureichen sind. Frist, Form und Verfahren richten sich nach dem entsprechenden Gemeindebeschluss. In einem
+allfälligen zweiten Wahlgang können an derselben Versammlung neue
+Wahlvorschläge eingereicht werden. *
 3
 Die Bürger-, Kirch- und Korporationsgemeinden können die Urnenwahl
 durch Gemeindebeschluss einführen. Sie können beschliessen, dass in diesem Fall das Stimmmaterial den Stimmberechtigten erst im Abstimmungslokal ausgehändigt wird. Das Stimmbüro ist dafür verantwortlich, dass die
@@ -135,7 +136,8 @@ BGS 111.1
 § 8
 Unvereinbarkeiten – Innerhalb einer Behörde
 1
-Die Mitglieder einer Gemeindebehörde, mit Ausnahme des Grossen Gemeinderates, dürfen in keinem der in § 20 der Kantonsverfassung1) aufgezählten Verwandtschaftsverhältnisse stehen.
+Die Mitglieder einer Gemeindebehörde, mit Ausnahme des Grossen
+Gemeinderates, dürfen in keinem der in § 20 der Kantonsverfassung1) aufgezählten Verwandtschaftsverhältnisse stehen.
 2
 Werden Personen gewählt, die nicht gleichzeitig der betreffenden Behörde
 angehören dürfen, gilt § 41 des Wahlgesetzes2).
@@ -149,8 +151,9 @@ aus, soweit die Gemeinde nichts anderes beschliesst.
 § 10
 Ausstandspflicht
 1
-Die Mitglieder von Gemeindebehörden und Kommissionen sowie die gemeindlichen Mitarbeiterinnen bzw. Mitarbeiter haben vor allen Instanzen in
-den Ausstand zu treten bei der Vorbereitung, Behandlung und Erledigung
+Die Mitglieder von Gemeindebehörden und Kommissionen sowie die
+gemeindlichen Mitarbeiterinnen bzw. Mitarbeiter haben vor allen Instanzen
+in den Ausstand zu treten bei der Vorbereitung, Behandlung und Erledigung
 von Geschäften, die betreffen: *
 1.
 persönliche Rechte oder Interessen;
@@ -165,8 +168,9 @@ Ausstandspflichtig sind auch die gesetzlichen oder rechtsgeschäftlich bestellte
 Die Ausstandspflicht der Mitglieder des Grossen Gemeinderates wird
 durch die Gemeindeordnung geregelt.
 4
-Ein unter Verletzung der Ausstandspflicht gefasster Beschluss einer Gemeindebehörde oder ein unter Verletzung der Ausstandspflicht getroffener
-Entscheid einer gemeindlichen Mitarbeiterin bzw. eines gemeindlichen Mitarbeiters ist vom Regierungsrat auf Beschwerde hin aufzuheben. Vorbehalten bleibt das Einschreiten der Aufsichtsbehörde von Amtes wegen. *
+Ein unter Verletzung der Ausstandspflicht gefasster Beschluss einer
+Gemeindebehörde oder ein unter Verletzung der Ausstandspflicht getroffener Entscheid einer gemeindlichen Mitarbeiterin bzw. eines gemeindlichen
+Mitarbeiters ist vom Regierungsrat auf Beschwerde hin aufzuheben. Vorbehalten bleibt das Einschreiten der Aufsichtsbehörde von Amtes wegen. *
 
 1)
 2)
@@ -184,7 +188,8 @@ Protokollführung
 1
 Über die Verhandlungen der Gemeindeversammlungen, der Gemeindebehörden und der Kommissionen ist Protokoll zu führen.
 2
-Im Protokoll der Gemeindeversammlungen und der Sitzungen der Gemeindebehörden sind festzuhalten:
+Im Protokoll der Gemeindeversammlungen und der Sitzungen der
+Gemeindebehörden sind festzuhalten:
 1.
 Ort und Zeit;
 2.
@@ -205,20 +210,25 @@ gemäss der Gemeindeordnung, nach einem besonderen Gemeindeversammlungsbeschluss
 § 12
 Akteneinsicht
 1
-Die Protokolle der Gemeindeversammlung und des Grossen Gemeinderats
-stehen zur Einsicht offen. *
+Der Zugang zu amtlichen Dokumenten richtet sich nach dem Gesetz über
+das Öffentlichkeitsprinzip der Verwaltung (Öffentlichkeitsgesetz) vom
+20. Februar 20141). *
 2
-Die Protokolle der Gemeindebehörden und der Kommissionen sowie die
-Akten erledigter Geschäfte stehen den Stimmberechtigten zur Einsicht offen, wenn diese ein berechtigtes Interesse daran glaubhaft machen und die
-Einsicht keine persönlichen Interessen Dritter verletzt. Ausgenommen sind
-Protokolle oder Akten, die vertraulich oder geheim sind.
+Die Protokolle der Gemeindeversammlung und des Grossen Gemeinderats
+stehen ohne Einschränkung zur Einsicht offen. *
 3
-Protokolle und Akten sind auf der Gemeindekanzlei einzusehen.
+…*
 4
-Protokolle der Gemeindebehörden und der Kommissionen sowie Akten erledigter Geschäfte können im Amtsblatt oder auf der Internetseite einer Gemeinde veröffentlicht werden. Daten von Privatpersonen sind dabei zu anonymisieren. *
+Protokolle der Gemeindebehörden und der Kommissionen sowie Akten erledigter Geschäfte können im Amtsblatt oder auf der Internetseite einer
+Gemeinde veröffentlicht werden. Daten von Privatpersonen sind dabei zu
+anonymisieren. *
 5
 Sind Protokolle oder Akten im Amtsblatt oder auf der Internetseite einer
 Gemeinde veröffentlicht, so gilt deren Inhalt als bekannt. *
+
+1)
+
+BGS 158.1
 
 5
 
@@ -228,14 +238,17 @@ Amtsgeheimnis *
 1
 Den Mitgliedern von Gemeindebehörden und Kommissionen sowie den
 gemeindlichen Mitarbeiterinnen und Mitarbeitern ist untersagt, Drittpersonen, anderen Gemeindebehörden oder kantonalen Amtsstellen Tatsachen
-mitzuteilen, die sie bei der Ausübung ihres Amtes erfahren und an denen
-ein öffentliches Geheimhaltungsinteresse oder ein Persönlichkeitsschutzinteresse besteht oder die gemäss besonderer Vorschrift geheimzuhalten sind.
-Vorbehalten bleiben Fälle, in denen eine Auskunftspflicht, ein Auskunftsrecht oder eine Entbindung vom Amtsgeheimnis vorliegen. *
+mitzuteilen, die sie bei der Ausübung ihres Amtes erfahren und an denen ein
+öffentliches Geheimhaltungsinteresse oder ein Persönlichkeitsschutzinteresse besteht oder die gemäss besonderer Vorschrift geheimzuhalten sind. Vorbehalten bleiben Fälle, in denen eine Auskunftspflicht, ein Auskunftsrecht
+oder eine Entbindung vom Amtsgeheimnis vorliegen. *
 2
 Die Pflicht zur Wahrung des Amtsgeheimnisses bleibt nach Auflösung des
 amtlichen Verhältnisses bzw. des Arbeitsverhältnisses bestehen. *
 3
-Zur Mitteilung geheimzuhaltender Tatsachen an Drittpersonen, andere Gemeindebehörden oder kantonale Amtsstellen sowie zur Erfüllung der Zeugnispflicht in gerichtlichen Verfahren bedürfen Mitglieder von Gemeindebehörden und Kommissionen sowie gemeindliche Mitarbeiterinnen und Mitarbeiter der Entbindung vom Amtsgeheimnis durch den Gemeinderat. *
+Zur Mitteilung geheimzuhaltender Tatsachen an Drittpersonen, andere
+Gemeindebehörden oder kantonale Amtsstellen sowie zur Erfüllung der
+Zeugnispflicht in gerichtlichen Verfahren bedürfen Mitglieder von Gemeindebehörden und Kommissionen sowie gemeindliche Mitarbeiterinnen und
+Mitarbeiter der Entbindung vom Amtsgeheimnis durch den Gemeinderat. *
 § 14
 Organisation der Kommissionen
 1
@@ -412,10 +425,10 @@ die Erhaltung des Korporationsgutes gefährdet ist.
 § 33
 Zuständigkeit zur Aufsicht
 1
-Die Aufsicht des Kantons über die Gemeinden steht dem Regierungsrat
-zu.
+Die Aufsicht des Kantons über die Gemeinden steht dem Regierungsrat zu.
 2
 Die Direktion des Innern übt die Aufsicht aus, sofern keine andere Direktion zuständig ist.
+
 9
 
 171.1
@@ -429,7 +442,8 @@ Beistandspflicht der Aufsichtsbehörden
 Benötigt der Gemeinderat als Vollzugsbehörde Weisungen oder Beistand,
 hat er sich an die Aufsichtsbehörde zu wenden.
 2
-Auf Verlangen des Gemeinderates kann die Aufsichtsbehörde an Sitzungen einer Gemeindebehörde teilnehmen oder sich vertreten lassen.
+Auf Verlangen des Gemeinderates kann die Aufsichtsbehörde an Sitzungen
+einer Gemeindebehörde teilnehmen oder sich vertreten lassen.
 § 36
 Genehmigungsvorbehalt
 1
@@ -561,7 +575,8 @@ Stelle der betreffenden Gemeinde. Sein Recht geht demjenigen der Gemeinden vor.
 § 45
 Gründung
 1
-Der Zweckverband wird durch Vereinbarung zwischen den beteiligten Gemeinden und durch Genehmigung der Verbandsordnung begründet.
+Der Zweckverband wird durch Vereinbarung zwischen den beteiligten
+Gemeinden und durch Genehmigung der Verbandsordnung begründet.
 2
 Die Vereinbarung und die Verbandsordnung bedürfen der Genehmigung
 des Regierungsrates.
@@ -576,7 +591,8 @@ Sitz des Verbandes;
 3.
 Bezeichnung, Zusammensetzung, Wahl und Einberufung der Verbandsorgane;
 4.
-Zuständigkeiten der einzelnen Verbandsorgane und Mitwirkungsrechte der Vertragsparteien;
+Zuständigkeiten der einzelnen Verbandsorgane und Mitwirkungsrechte
+der Vertragsparteien;
 5.
 Beschlussfassung innerhalb der Verbandsorgane;
 6.
@@ -609,7 +625,8 @@ Haftung
 1
 Für Verbindlichkeiten gegenüber Dritten haftet der Zweckverband.
 2
-Subsidiär haften die Vertragsparteien entsprechend ihrem Anteilsverhältnis bei der Beitragspflicht.
+Subsidiär haften die Vertragsparteien entsprechend ihrem Anteilsverhältnis
+bei der Beitragspflicht.
 3
 Die Verantwortlichkeit der Organe des Zweckverbandes richtet sich nach
 den kantonalen Bestimmungen.
@@ -629,9 +646,8 @@ Der Regierungsrat kann dem Zweckverband weitere Gemeinden anschliessen, wenn der
 schwer erreicht werden kann. Der Beschluss des Regierungsrates bedarf der
 Genehmigung des Kantonsrates.
 3
-Können sich der Zweckverband und die zwangsweise angeschlossene Gemeinde über die Teilung der finanziellen Lasten oder die Zusammensetzung
-und die Wahl der Organe nicht einigen, entscheidet das Verwaltungsgericht
-unter Berücksichtigung der bisherigen Verbandsordnung.
+Können sich der Zweckverband und die zwangsweise angeschlossene
+Gemeinde über die Teilung der finanziellen Lasten oder die Zusammensetzung und die Wahl der Organe nicht einigen, entscheidet das Verwaltungsgericht unter Berücksichtigung der bisherigen Verbandsordnung.
 § 51
 Beschränkung des Austrittes
 1
@@ -677,9 +693,8 @@ Eine Gemeinde, die für eine andere eine Aufgabe übernimmt, handelt in
 eigenem Namen und ist gegenüber den Angehörigen der anderen Gemeinde
 verantwortlich.
 2
-Die Aufsicht über gemeinsame Verwaltungsstellen und Einrichtungen
-wird von den beteiligten Gemeinden gemeinsam geführt. Gegenüber den
-Angehörigen einer Gemeinde ist deren Gemeinderat verantwortlich.
+Die Aufsicht über gemeinsame Verwaltungsstellen und Einrichtungen wird
+von den beteiligten Gemeinden gemeinsam geführt. Gegenüber den Angehörigen einer Gemeinde ist deren Gemeinderat verantwortlich.
 3
 Bei der Benützung von Einrichtungen und der Beanspruchung von Personal einer anderen Gemeinde bleibt die auftraggebende Gemeinde verantwortlich.
 
@@ -728,9 +743,7 @@ Die Einwohnergemeinde umfasst alle in der Gemeinde wohnhaften Personen (§ 70 Ka
 § 57a *
 Meldepflicht
 1
-Wer sich in einer Einwohnergemeinde niederlassen oder sich, bei auswärtigem Wohnsitz, länger als drei Monate aufhalten will, hat sich innert 14
-Tagen nach Ankunft bei der Einwohnerkontrolle anzumelden. Der Umzug
-innerhalb der Gemeinde oder des Gebäudes ist ebenfalls innert 14 Tagen zu
+Wer sich in einer Einwohnergemeinde niederlassen oder sich, bei auswärtigem Wohnsitz, länger als drei Monate aufhalten will, hat sich innert 14 Tagen nach Ankunft bei der Einwohnerkontrolle anzumelden. Der Umzug innerhalb der Gemeinde oder des Gebäudes ist ebenfalls innert 14 Tagen zu
 melden.
 1)
 
@@ -760,7 +773,7 @@ Der Regierungsrat regelt die Einzelheiten in einer Verordnung.
 Auskunftspflicht
 1
 Die nachfolgenden Personen erteilen der Einwohnerkontrolle unentgeltlich
-Auskunft nach Art. 11 und 12 Registerharmonisierungsgesetz 1) über die
+Auskunft nach Art. 11 und 12 Registerharmonisierungsgesetz1) über die
 meldepflichtigen Personen:
 a) Arbeitgeberinnen und Arbeitgeber über die bei ihnen beschäftigten
 Personen;
@@ -882,7 +895,8 @@ Grundsatz
 1
 Die Bestimmungen dieses Abschnittes gelten für alle Einwohnergemeinden, die nicht einen Grossen Gemeinderat eingeführt haben.
 2
-Für Einwohnergemeinden mit Grossem Gemeinderat gelten die Bestimmungen dieses Abschnittes unter dem Vorbehalt der Vorschriften des dritten Abschnittes.
+Für Einwohnergemeinden mit Grossem Gemeinderat gelten die Bestimmungen dieses Abschnittes unter dem Vorbehalt der Vorschriften des dritten
+Abschnittes.
 § 63
 Stimmrecht
 1
@@ -945,8 +959,9 @@ Abgestimmt wird über den Antrag des Gemeinderates an die Gemeindeversammlung. H
 Verzichtet der Gemeinderat auf seinen Antrag, wird nur über den Beschluss
 der Gemeindeversammlung abgestimmt. *
 5
-Die Urnenabstimmung ist in der Regel innert drei Monaten nach der Gemeindeversammlung durchzuführen, spätestens jedoch zusammen mit dem
-nächsten nach Ablauf dieser Frist stattfindenden eidgenössischen oder
+Die Urnenabstimmung ist in der Regel innert drei Monaten nach der
+Gemeindeversammlung durchzuführen, spätestens jedoch zusammen mit
+dem nächsten nach Ablauf dieser Frist stattfindenden eidgenössischen oder
 kantonalen Urnengang. *
 6
 Für die Durchführung der Urnenabstimmung ist das Gesetz über die
@@ -985,7 +1000,8 @@ Die Gemeindeversammlung hat die folgenden Befugnisse:
 2.
 Erlass von allgemeinverbindlichen Gemeindereglementen;
 3.
-Beschlussfassung über den Zusammenschluss mit einer andern Gemeinde und über Änderungen der Gemeindegrenzen, sofern es sich
+Beschlussfassung über den Zusammenschluss mit einer andern
+Gemeinde und über Änderungen der Gemeindegrenzen, sofern es sich
 nicht um kleine Grenzbereinigungen handelt;
 4. * Beschlussfassung über die (Global-) Budgets, den Steuerfuss und die
 übrigen Gemeindesteuern sowie Genehmigung der Leistungsaufträge
@@ -1007,7 +1023,8 @@ Bewilligung von Kauf und Verkauf von Grundstücken, soweit nicht
 der Gemeinderat durch Gemeindebeschluss zuständig erklärt wird;
 10. Aufsicht über die Tätigkeit des Gemeinderates und Oberaufsicht über
 die Gemeindeverwaltung;
-10a. * Übertragung von Aufgaben an Dritte im Sinne von § 61 Abs. 1, sofern diesen hoheitliche Befugnisse zukommen;
+10a. *Übertragung von Aufgaben an Dritte im Sinne von § 61 Abs. 1, sofern
+diesen hoheitliche Befugnisse zukommen;
 11. die in Spezialgesetzen umschriebenen Befugnisse.
 § 70
 Einberufung
@@ -1044,7 +1061,8 @@ Die Gemeindeversammlung ist mindestens zwanzig Tage zuvor im Amtsblatt auszuschr
 2
 Über Gegenstände, die nicht angekündigt worden sind, dürfen keine Beschlüsse gefasst werden.
 3
-Berichte und Anträge sind mindestens zwanzig Tage vor der Gemeindeversammlung auf der Gemeindekanzlei aufzulegen und an die Haushaltungen in der Gemeinde zu verteilen. *
+Berichte und Anträge sind mindestens zwanzig Tage vor der Gemeindeversammlung auf der Gemeindekanzlei aufzulegen und an die Haushaltungen
+in der Gemeinde zu verteilen. *
 § 73
 Leitung der Verhandlungen
 1
@@ -1077,7 +1095,8 @@ spricht.
 § 76
 Anträge der Stimmberechtigten
 1
-Jeder Stimmberechtigte kann Änderungsanträge stellen, soweit das Gesetzes nicht ausschliesst.
+Jeder Stimmberechtigte kann Änderungsanträge stellen, soweit das Gesetz
+es nicht ausschliesst.
 2
 Über Ordnungsanträge, wie Anträge auf Verschiebung der Beratung oder
 Abstimmung, Schluss der Beratung, Redezeitbeschränkungen, Rückweisung an den Gemeinderat, Rück- oder Überweisung an eine bestehende
@@ -1152,9 +1171,9 @@ hiefür ein öffentliches Interesse besteht.
 
 Werden solche Anfragen spätestens 20 Tage vor der Gemeindeversammlung schriftlich dem Gemeinderat eingereicht, sind sie sofort zu beantworten. Bei kurzfristigeren Anfragen steht dem Gemeinderat die sofortige Beantwortung frei. *
 3
-Die Gemeindebehörde stellt der Interpellantin bzw. dem Interpellanten
-und den Parteien die Antwort des Gemeinderats zu den gestellten Fragen
-am Tag vor der Gemeindeversammlung bis spätestens 12.00 Uhr zu. *
+Die Gemeindebehörde stellt der Interpellantin bzw. dem Interpellanten und
+den Parteien die Antwort des Gemeinderats zu den gestellten Fragen am Tag
+vor der Gemeindeversammlung bis spätestens 12.00 Uhr zu. *
 § 82
 Konsultativabstimmungen
 1
@@ -1177,7 +1196,8 @@ Der Gemeinderat besorgt die Gemeindeangelegenheiten, soweit sie nicht
 durch Gesetz oder Gemeindebeschluss einem andern Organ zugewiesen
 sind. Ihm steht die Aufsicht über die gesamte Gemeindeverwaltung zu. *
 2
-Der Gemeinderat regelt im Rahmen des Gesetzes die Organisation der Gemeindeverwaltung. Der Gemeinderat stellt den Gemeindeschreiber an. *
+Der Gemeinderat regelt im Rahmen des Gesetzes die Organisation der
+Gemeindeverwaltung. Der Gemeinderat stellt den Gemeindeschreiber an. *
 3
 Der Gemeinderat vollzieht die Gemeindebeschlüsse.
 4
@@ -1192,8 +1212,7 @@ Der Gemeinderat vertritt die Einwohnergemeinde nach aussen. Ratsbeschlüsse sind
 171.1
 2
 
-Der Gemeinderat ist selbstständig zur Wahrung der Interessen der Gemeinde vor allen Gerichten und anderen Behörden befugt, insbesondere zur
-Erhebung von Klagen und Beschwerden sowie von Rechtsmitteln.
+Der Gemeinderat ist selbstständig zur Wahrung der Interessen der Gemeinde vor allen Gerichten und anderen Behörden befugt, insbesondere zur Erhebung von Klagen und Beschwerden sowie von Rechtsmitteln.
 3
 …*
 § 86
@@ -1306,7 +1325,8 @@ er führt die Sammlung des Gemeinderechtes;
 4. * er amtet in der Regel als öffentliche Urkundsperson nach den entsprechenden gesetzlichen Bestimmungen;
 5. * er führt das Stimmregister sowie alle weiteren Register;
 6.
-er besorgt die weiteren Geschäfte, die ihm durch Gesetz oder vom Gemeinderat übertragen sind.
+er besorgt die weiteren Geschäfte, die ihm durch Gesetz oder vom
+Gemeinderat übertragen sind.
 2
 Der Gemeinderat kann bestimmte Aufgaben des Gemeindeschreibers anderen Dienststellen übertragen. *
 § 93
@@ -1422,7 +1442,9 @@ Tatbestandsaufnahmen, soweit hierzu nicht eine richterliche Anordnung erforderli
 § 102
 Grundsatz
 1
-Die Einwohnergemeinde kann durch den Erlass einer entsprechenden Gemeindeordnung die Gemeindeorganisation mit Grossem Gemeinderat einführen.
+Die Einwohnergemeinde kann durch den Erlass einer entsprechenden
+Gemeindeordnung die Gemeindeorganisation mit Grossem Gemeinderat
+einführen.
 § 103
 Zeitpunkt
 1
@@ -1434,7 +1456,8 @@ Bestand und Wahl
 1
 Die Stimmberechtigten wählen an der Urne den Grossen Gemeinderat.
 2
-Die Zahl der Mitglieder des Grossen Gemeinderates wird durch die Gemeindeordnung festgelegt. Sie beträgt mindestens zwanzig.
+Die Zahl der Mitglieder des Grossen Gemeinderates wird durch die
+Gemeindeordnung festgelegt. Sie beträgt mindestens zwanzig.
 3
 Die Gemeindeordnung kann für die Wahl des ganzen oder eines Teils des
 Grossen Gemeinderates Wahlkreise vorsehen.
@@ -1453,7 +1476,8 @@ Der Grosse Gemeinderat wählt auf die Dauer von zwei Jahren aus seiner
 Mitte den Präsidenten, den Vizepräsidenten und zwei Stimmenzähler. Diese
 bilden zusammen mit dem Gemeindeschreiber das Büro.
 2
-Der Grosse Gemeinderat gibt sich im Rahmen des Gesetzes und der Gemeindeordnung eine Geschäftsordnung.
+Der Grosse Gemeinderat gibt sich im Rahmen des Gesetzes und der
+Gemeindeordnung eine Geschäftsordnung.
 3
 An den Sitzungen des Grossen Gemeinderates nehmen die Mitglieder des
 Gemeinderates mit beratender Stimme und Antragsrecht teil.
@@ -1466,8 +1490,10 @@ Die dem Referendum unterstellten Beschlüsse sind im Amtsblatt zu veröffentlich
 Geschäftsprüfungs- und Untersuchungskommission –
 Befugnisse
 1
-Zur Ausübung der Oberaufsicht über den Gemeinderat und über die Gemeindeverwaltung sowie zur Berichterstattung über die Vorlagen kann der
-Grosse Gemeinderat eine ständige Geschäftsprüfungskommission sowie besondere Untersuchungskommissionen einsetzen.
+Zur Ausübung der Oberaufsicht über den Gemeinderat und über die
+Gemeindeverwaltung sowie zur Berichterstattung über die Vorlagen kann
+der Grosse Gemeinderat eine ständige Geschäftsprüfungskommission sowie
+besondere Untersuchungskommissionen einsetzen.
 2
 Sofern der Grosse Gemeinderat eine ständige Geschäftsprüfungskommission eingesetzt hat, prüft diese die Geschäftsführung des Gemeinderats und
 an Stelle der Rechnungsprüfungskommission die (Global-) Budgets und die
@@ -1537,8 +1563,8 @@ Stimmberechtigten innert 30 Tagen seit der Bekanntmachung des Beschlusses verlan
 Initiative – Gegenstand
 1
 Eine in der Gemeindeordnung festgesetzte Anzahl Stimmberechtigter kann
-über einen in den Aufgabenbereich der Gemeinde fallenden Gegenstand,
-der dem obligatorischen oder dem fakultativen Referendum unterliegt, eine
+über einen in den Aufgabenbereich der Gemeinde fallenden Gegenstand, der
+dem obligatorischen oder dem fakultativen Referendum unterliegt, eine
 Initiative einreichen. *
 2
 Die Initiative kann in Form einer einfachen Anregung oder eines ausgearbeiteten Entwurfs eingereicht werden.
@@ -1556,9 +1582,8 @@ Lehnt der Grosse Gemeinderat eine Initiative ab, kann er einen Gegenvorschlag au
 § 115
 Initiative – Einzelinitiative
 1
-Jeder Stimmberechtigte kann ein Initiativbegehren im Sinne von § 113
-einreichen. Ein solches Begehren ist unter dem Vorbehalt von § 114 Abs.1
-nur dann der Urnenabstimmung zu unterstellen, wenn es vom Grossen Gemeinderat beschlossen wird. In diesem Falle ist § 114 Abs. 2 und 3 anwendbar.
+Jeder Stimmberechtigte kann ein Initiativbegehren im Sinne von § 113 einreichen. Ein solches Begehren ist unter dem Vorbehalt von § 114 Abs.1 nur
+dann der Urnenabstimmung zu unterstellen, wenn es vom Grossen Gemeinderat beschlossen wird. In diesem Falle ist § 114 Abs. 2 und 3 anwendbar.
 2
 Der Grosse Gemeinderat hat innert Jahresfrist über die Durchführung einer
 Urnenabstimmung zu beschliessen.
@@ -1571,6 +1596,7 @@ Anwendbares Recht bei Wahlen und Varianten
 1
 Die Bestimmungen betreffend die Wahlen (§ 65) und betreffend Abstimmung über Varianten (§ 67) gelten auch für die Gemeinden mit Grossem
 Gemeinderat.
+
 35
 
 171.1
@@ -1789,15 +1815,14 @@ Vereinigung
 1
 Durch Beschluss der entsprechenden Gemeindeversammlungen können
 sich mehrere Korporationsgemeinden, Korporations- und Bürgergemeinden,
-oder wo keine Bürgergemeinde mehr besteht, Korporations- und Einwohnergemeinde zusammenschliessen.
+oder wo keine Bürgergemeinde mehr besteht, Korporations- und
+Einwohnergemeinde zusammenschliessen.
 2
 Dieser Beschluss ist der Urnenabstimmung zu unterstellen.
 § 142
 Auflösung
 1
-Wenn die Selbstverwaltung der Korporationsgemeinde nicht mehr
-gewährleistet ist, entscheidet die Aufsichtsbehörde unter Wahrung der privatrechtlichen Ansprüche über die Auflösung der Korporationsgemeinde
-und die Zuteilung des Korporationsgutes.
+Wenn die Selbstverwaltung der Korporationsgemeinde nicht mehr gewährleistet ist, entscheidet die Aufsichtsbehörde unter Wahrung der privatrechtlichen Ansprüche über die Auflösung der Korporationsgemeinde und die Zuteilung des Korporationsgutes.
 
 1)
 
@@ -1826,7 +1851,8 @@ samt den seither ergangenen Änderungen und Ergänzungen;
 3.
 Gesetz betreffend die Einführung der ausserordentlichen Gemeindeorganisation vom 5. Mai 19604);
 4.
-Verordnung über den Fähigkeitsausweis für Rechnungsführer der Gemeinden vom 5. Juni 19525);
+Verordnung über den Fähigkeitsausweis für Rechnungsführer der
+Gemeinden vom 5. Juni 19525);
 5.
 Gesetz über Niederlassung und Aufenthalt der Schweizer Bürger vom
 31. August 19506);
@@ -2722,6 +2748,9 @@ Beschluss
 23.05.2013
 23.05.2013
 23.05.2013
+20.02.2014
+20.02.2014
+20.02.2014
 
 Inkrafttreten
 03.08.2013
@@ -2730,6 +2759,9 @@ Inkrafttreten
 03.08.2013
 03.08.2013
 03.08.2013
+10.05.2014
+10.05.2014
+10.05.2014
 
 Element
 § 101 Abs. 1, 2.
@@ -2738,6 +2770,9 @@ Element
 § 111 Abs. 1, 2.
 § 134 Abs. 1
 § 135 Abs. 1
+§ 12 Abs. 1
+§ 12 Abs. 2
+§ 12 Abs. 3
 
 Änderung
 geändert
@@ -2746,6 +2781,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+aufgehoben
 
 GS Fundstelle
 GS 2013/042
@@ -2754,6 +2792,9 @@ GS 2013/042
 GS 2013/042
 GS 2013/042
 GS 2013/042
+GS 2014/023
+GS 2014/023
+GS 2014/023
 
 47
 
@@ -2779,6 +2820,9 @@ Erlass
 § 10 Abs. 4
 § 11 Abs. 2, 4.
 § 12 Abs. 1
+§ 12 Abs. 1
+§ 12 Abs. 2
+§ 12 Abs. 3
 § 12 Abs. 4
 § 12 Abs. 5
 § 13
@@ -2794,9 +2838,6 @@ Erlass
 § 18 Abs. 2
 Titel 1.3a.
 § 18a
-§ 19
-§ 20
-§ 21
 
 48
 
@@ -2819,6 +2860,9 @@ Beschluss
 23.05.2013
 23.05.2013
 23.05.2013
+20.02.2014
+20.02.2014
+20.02.2014
 23.05.2013
 23.05.2013
 23.05.2013
@@ -2834,9 +2878,6 @@ Beschluss
 23.05.2013
 23.05.2013
 23.05.2013
-31.08.2006
-31.08.2006
-31.08.2006
 
 Inkrafttreten
 01.01.1982
@@ -2857,6 +2898,9 @@ Inkrafttreten
 03.08.2013
 03.08.2013
 03.08.2013
+10.05.2014
+10.05.2014
+10.05.2014
 03.08.2013
 03.08.2013
 03.08.2013
@@ -2872,9 +2916,6 @@ Inkrafttreten
 03.08.2013
 03.08.2013
 03.08.2013
-01.01.2007
-01.01.2007
-01.01.2007
 
 Änderung
 Erstfassung
@@ -2895,6 +2936,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+aufgehoben
 eingefügt
 eingefügt
 Titel geändert
@@ -2910,9 +2954,6 @@ eingefügt
 geändert
 eingefügt
 eingefügt
-totalrevidiert
-totalrevidiert
-totalrevidiert
 
 GS Fundstelle
 GS 22, 95
@@ -2933,6 +2974,9 @@ GS 2013/042
 GS 2013/042
 GS 2013/042
 GS 2013/042
+GS 2014/023
+GS 2014/023
+GS 2014/023
 GS 2013/042
 GS 2013/042
 GS 2013/042
@@ -2948,12 +2992,12 @@ GS 28, 904
 GS 2013/042
 GS 2013/042
 GS 2013/042
-GS 28, 819
-GS 28, 819
-GS 28, 819
 
 171.1
 Element
+§ 19
+§ 20
+§ 21
 § 22
 § 23
 § 24
@@ -2990,11 +3034,11 @@ Element
 § 57b
 § 57c
 § 57d
-§ 57d Abs. 1
-§ 57e
-§ 57ebis
 
 Beschluss
+31.08.2006
+31.08.2006
+31.08.2006
 31.08.2006
 31.08.2006
 31.08.2006
@@ -3031,11 +3075,11 @@ Beschluss
 30.10.2008
 30.10.2008
 30.10.2008
-23.05.2013
-30.10.2008
-23.05.2013
 
 Inkrafttreten
+01.01.2007
+01.01.2007
+01.01.2007
 01.01.2007
 01.01.2007
 01.01.2007
@@ -3072,13 +3116,13 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2009
-01.10.2013
-01.01.2009
-03.08.2013
 
 Änderung
 totalrevidiert
 totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -3113,11 +3157,11 @@ totalrevidiert
 eingefügt
 eingefügt
 eingefügt
-geändert
-eingefügt
-eingefügt
 
 GS Fundstelle
+GS 28, 819
+GS 28, 819
+GS 28, 819
 GS 28, 819
 GS 28, 819
 GS 28, 819
@@ -3154,14 +3198,14 @@ GS 30, 31
 GS 30, 31
 GS 30, 31
 GS 30, 31
-GS 2013/052
-GS 30, 31
-GS 2013/042
 
 49
 
 171.1
 Element
+§ 57d Abs. 1
+§ 57e
+§ 57ebis
 § 57f
 § 57f
 § 57f Abs. 1
@@ -3198,13 +3242,13 @@ Element
 § 77 Abs. 3
 § 80 Abs. 5
 § 81 Abs. 2
-§ 81 Abs. 2
-§ 81 Abs. 3
-§ 84 Abs. 1
 
 50
 
 Beschluss
+23.05.2013
+30.10.2008
+23.05.2013
 30.10.2008
 23.05.2013
 23.05.2013
@@ -3241,11 +3285,11 @@ Beschluss
 23.05.2013
 27.04.1989
 26.11.1992
-23.05.2013
-23.05.2013
-23.05.2013
 
 Inkrafttreten
+01.10.2013
+01.01.2009
+03.08.2013
 01.01.2009
 03.08.2013
 03.08.2013
@@ -3282,11 +3326,11 @@ Inkrafttreten
 03.08.2013
 27.04.1989
 26.11.1992
-03.08.2013
-03.08.2013
-03.08.2013
 
 Änderung
+geändert
+eingefügt
+eingefügt
 eingefügt
 Titel geändert
 aufgehoben
@@ -3323,11 +3367,11 @@ geändert
 geändert
 eingefügt
 geändert
-geändert
-eingefügt
-geändert
 
 GS Fundstelle
+GS 2013/052
+GS 30, 31
+GS 2013/042
 GS 30, 31
 GS 2013/042
 GS 2013/042
@@ -3364,12 +3408,12 @@ GS 2013/042
 GS 2013/042
 GS 23, 309
 GS 24, 211
-GS 2013/042
-GS 2013/042
-GS 2013/042
 
 171.1
 Element
+§ 81 Abs. 2
+§ 81 Abs. 3
+§ 84 Abs. 1
 § 84 Abs. 2
 § 85 Abs. 3
 § 87
@@ -3406,11 +3450,11 @@ Titel 2.2.9.
 § 101
 § 101 Abs. 1, 2.
 § 107 Abs. 2
-§ 107 Abs. 3
-§ 111 Abs. 1, 2.
-§ 113 Abs. 1
 
 Beschluss
+23.05.2013
+23.05.2013
+23.05.2013
 28.09.2006
 23.05.2013
 23.05.2013
@@ -3447,11 +3491,11 @@ Beschluss
 23.05.2013
 23.05.2013
 23.05.2013
-23.05.2013
-23.05.2013
-26.11.1992
 
 Inkrafttreten
+03.08.2013
+03.08.2013
+03.08.2013
 16.12.2006
 03.08.2013
 03.08.2013
@@ -3488,12 +3532,12 @@ Inkrafttreten
 03.08.2013
 03.08.2013
 03.08.2013
-03.08.2013
-03.08.2013
-26.11.1992
 
 Änderung
 geändert
+eingefügt
+geändert
+geändert
 aufgehoben
 Titel geändert
 geändert
@@ -3527,13 +3571,13 @@ geändert
 geändert
 aufgehoben
 Titel geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 
 GS Fundstelle
+GS 2013/042
+GS 2013/042
+GS 2013/042
 GS 28, 904
 GS 2013/042
 GS 2013/042
@@ -3570,14 +3614,14 @@ GS 2013/042
 GS 2013/042
 GS 2013/042
 GS 2013/042
-GS 2013/042
-GS 2013/042
-GS 24, 211
 
 51
 
 171.1
 Element
+§ 107 Abs. 3
+§ 111 Abs. 1, 2.
+§ 113 Abs. 1
 § 114 Abs. 3
 § 120 Abs. 1, 2.
 § 133 Abs. 1
@@ -3588,6 +3632,9 @@ Element
 52
 
 Beschluss
+23.05.2013
+23.05.2013
+26.11.1992
 28.09.2006
 26.01.2012
 28.09.2006
@@ -3596,6 +3643,9 @@ Beschluss
 23.05.2013
 
 Inkrafttreten
+03.08.2013
+03.08.2013
+26.11.1992
 16.12.2006
 01.01.2013
 16.12.2006
@@ -3607,11 +3657,17 @@ Inkrafttreten
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
 
 GS Fundstelle
+GS 2013/042
+GS 2013/042
+GS 24, 211
 GS 28, 904
 GS 31, 441
 GS 28, 905
