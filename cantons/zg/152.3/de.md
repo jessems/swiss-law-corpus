@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "152.3"
 title: "Gesetz über die Veröffentlichung der Gesetze und das Amtsblatt des Kantons Zug"
 lang: "de"
-version: "2000-12-09"
-source: "https://bgs.zg.ch/api/de/texts_of_law/152.3/versions/735/show_as_json"
+version: "2014-05-10"
+source: "https://bgs.zg.ch/api/de/texts_of_law/152.3/versions/1328/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20766"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Veröffentlichung der Gesetze und das Amtsblatt des Kantons 
 
 (Publikationsgesetz)
 
-Vom 29. Januar 1981 (Stand 9. Dezember 2000)
+Vom 29. Januar 1981 (Stand 10. Mai 2014)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -90,9 +90,9 @@ beschliesst:
 
 <sup>1</sup> Die Redaktion des amtlichen Teils obliegt der Staatskanzlei.
 
-<sup>2</sup> Im nichtamtlichen Teil dürfen Anzeigen und Aufrufe politischen Inhalts, Einladungen zu Parteiversammlungen ausgenommen, sowie rechts- und sittenwidrige Anzeigen nicht veröffentlicht werden.
+<sup>2</sup> Im nichtamtlichen Teil dürfen keine rechts- und sittenwidrigen Anzeigen veröffentlicht werden. \*
 
-<sup>3</sup> Im Zweifelsfall ist vor der Aufnahme einer entsprechenden Anzeige die Weisung der Staatskanzlei einzuholen.
+<sup>3</sup> Im Streitfall entscheidet die Staatskanzlei. \*
 
 ###### § 10 Herausgabe des Amtsblattes
 
@@ -135,6 +135,8 @@ GS 22, 19
 | 29.01.1981 | 01.01.1981 | Erlass | Erstfassung | GS 22, 19 |
 | 23.11.1999 | 01.01.2000 | § 12 Abs. 1 | geändert | GS 26, 471 |
 | 28.09.2000 | 09.12.2000 | § 6 Abs. 3 | geändert | GS 26, 867 |
+| 20.02.2014 | 10.05.2014 | § 9 Abs. 2 | geändert | GS 2014/023 |
+| 20.02.2014 | 10.05.2014 | § 9 Abs. 3 | geändert | GS 2014/023 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -142,6 +144,8 @@ GS 22, 19
 |---|---|---|---|---|
 | Erlass | 29.01.1981 | 01.01.1981 | Erstfassung | GS 22, 19 |
 | § 6 Abs. 3 | 28.09.2000 | 09.12.2000 | geändert | GS 26, 867 |
+| § 9 Abs. 2 | 20.02.2014 | 10.05.2014 | geändert | GS 2014/023 |
+| § 9 Abs. 3 | 20.02.2014 | 10.05.2014 | geändert | GS 2014/023 |
 | § 12 Abs. 1 | 23.11.1999 | 01.01.2000 | geändert | GS 26, 471 |
 
 [^1]: BGS 111.1
