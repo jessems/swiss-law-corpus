@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "152.4"
 title: "Archivgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/104976/de"
+version: "2014-05-10"
+source: "https://www.lexfind.ch/tolv/104987/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20095"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Kanton Zug
 152.4
 
 Archivgesetz
-Vom 29. Januar 2004 (Stand 1. Januar 2007)
+Vom 29. Januar 2004 (Stand 10. Mai 2014)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. b der Kantonsverfassung1)
@@ -115,7 +115,8 @@ Archivierung
 1
 Das Archiv übernimmt die Unterlagen im Original oder in einer gleichwertigen Form auf einem substituierenden Datenträger.
 2
-Das Archiv erschliesst sein Archivgut durch Verzeichnisse und Suchhilfen, damit die Öffentlichkeit das Archivgut benutzen kann.
+Das Archiv erschliesst sein Archivgut durch Verzeichnisse und Suchhilfen,
+damit die Öffentlichkeit das Archivgut benutzen kann.
 3
 Das Archiv bewahrt das Archivgut sicher und sachgemäss auf.
 § 9
@@ -167,28 +168,40 @@ Berechnung der Schutzfrist
 1
 Die ordentliche und die verlängerte Schutzfrist beginnt mit dem Datum
 des jüngsten Dokuments eines Dossiers bzw. eines Geschäftes zu laufen.
+§ 14a *
+Zugang zu archivierten Dokumenten
+1
+Der Zugang zu archivierten amtlichen Dokumenten richtet sich nach dem
+Gesetz über das Öffentlichkeitsprinzip der Verwaltung (Öffentlichkeitsgesetz) vom 20. Februar 20141).
+2
+Einsicht in das übrige Archivgut wird nach Massgabe der §§ 15–17
+gewährt.
 § 15
 Einsichtsrecht für betroffene Personen
 1
 Das Archiv erteilt betroffenen Personen innerhalb der Schutzfrist Auskunft
 und gewährt ihnen Einsicht in näher bezeichnetes Archivgut.
+1)
+
+4
+
+BGS 158.1
+
+152.4
 2
+
 Das Archiv kann die Auskunftserteilung und die Einsichtnahme aus überwiegenden Interessen der Öffentlichkeit oder Dritter einschränken, mit Auflagen versehen, aufschieben oder verweigern. Die Auskunftserteilung und
 die Einsichtnahme können auch aufgeschoben oder eingeschränkt werden,
 wenn sie mit einer rationellen Verwaltungsführung nicht vereinbar sind.
 3
 Sofern eine betroffene Person Angaben über sie im Archivgut für unrichtig
 hält, kann sie dies vermerken lassen. Das Archivgut selber darf nicht verändert werden.
-
-4
-
-152.4
 § 16
 Einsichtsrecht für Organe
 1
-Das Archiv erteilt Organen innerhalb der Schutzfrist Auskunft und
-gewährt ihnen Einsicht in das von ihnen abgelieferte Archivgut, sofern dies
-für die Aufgabenerfüllung der Organe notwendig ist.
+Das Archiv erteilt Organen innerhalb der Schutzfrist Auskunft und gewährt
+ihnen Einsicht in das von ihnen abgelieferte Archivgut, sofern dies für die
+Aufgabenerfüllung der Organe notwendig ist.
 § 17
 Einsichtsrecht für Dritte
 1
@@ -202,8 +215,8 @@ Das Archiv kann mit der Bewilligung Auflagen, namentlich über die weitere Verwe
 § 18
 Einsichtsrecht in privates Archivgut
 1
-Das Einsichtsrecht in privates Archivgut, welches das Archiv durch
-Schenkungen oder durch Depotverträge mit Dritten übernommen hat, richtet sich nach den entsprechenden Verträgen.
+Das Einsichtsrecht in privates Archivgut, welches das Archiv durch Schenkungen oder durch Depotverträge mit Dritten übernommen hat, richtet sich
+nach den entsprechenden Verträgen.
 2
 Fehlt eine solche Regelung, gelten die Bestimmungen dieses Gesetzes.
 
@@ -211,11 +224,19 @@ Fehlt eine solche Regelung, gelten die Bestimmungen dieses Gesetzes.
 § 19
 Staatsarchiv
 1
-Das Staatsarchiv ist ein Kompetenzzentrum für das kantonale und gemeindliche Archivwesen. Es
+Das Staatsarchiv ist ein Kompetenzzentrum für das kantonale und
+gemeindliche Archivwesen. Es
 a) fördert das Archivwesen;
-b) stellt sein archivisches Wissen den Archiven zur Verfügung;
-c) berät und unterstützt unentgeltlich die gemeindlichen Archive;
-d) ist befugt, mit den Gemeinden Zusammenarbeitsverträge abzuschliessen;
+5
+
+152.4
+b)
+c)
+d)
+
+stellt sein archivisches Wissen den Archiven zur Verfügung;
+berät und unterstützt unentgeltlich die gemeindlichen Archive;
+ist befugt, mit den Gemeinden Zusammenarbeitsverträge abzuschliessen;
 e) fördert die historische Forschung im Bereich der Landes-, Orts- sowie
 Personengeschichte und regt Publikationen an;
 f)
@@ -223,9 +244,6 @@ setzt sich für die Sicherung von archivwürdigen Unterlagen Dritter
 ein, wenn sie von kantonaler Bedeutung sind. Es ist befugt, entsprechende Schenkungs- oder Depotverträge abzuschliessen.
 2
 Das Staatsarchiv ist das Zentralarchiv für die Organe des Kantons.
-5
-
-152.4
 § 20
 Gemeindliche Archive
 1
@@ -239,7 +257,8 @@ Kantons.
 § 21 *
 Strafbestimmung
 1
-Mit Busse wird bestraft, wer vorsätzlich Informationen aus Archivgut bekannt gibt, das der Schutzfrist unterliegt oder auf andere Weise ausdrücklich der Veröffentlichung entzogen ist.
+Mit Busse wird bestraft, wer vorsätzlich Informationen aus Archivgut bekannt gibt, das der Schutzfrist unterliegt oder auf andere Weise ausdrücklich
+der Veröffentlichung entzogen ist.
 2
 Auf Antrag wird mit Busse bestraft, wer vorsätzlich
 a) Unterlagen der Archivierung vorenthält, beseitigt oder vernichtet, oder
@@ -253,18 +272,24 @@ b) Archivgut verändert oder vernichtet.
 1
 Die Gemeinden sorgen dafür, dass innert vier Jahren seit Inkrafttreten dieses Gesetzes das Archivgut sicher und sachgemäss aufbewahrt wird
 (§ 8 Abs. 3).
+
+1)
+
+6
+
+Die Änderungen sind in den entsprechenden Erlassen publiziert.
+
+152.4
 § 24
 Inkrafttreten
 1
 Dieses Gesetz tritt nach unbenützter Referendumsfrist (§ 34 der Kantonsverfassung) oder nach der Annahme durch das Volk am Tage nach der Veröffentlichung im Amtsblatt in Kraft2).
 
-1)
 2)
 
-6
-
-Die Änderungen sind in den entsprechenden Erlassen publiziert.
 Inkrafttreten am 9. April 2004
+
+7
 
 152.4
 
@@ -272,46 +297,56 @@ Inkrafttreten am 9. April 2004
 Beschluss
 29.01.2004
 22.12.2005
+20.02.2014
+
+8
 
 Inkrafttreten
 09.04.2004
 01.01.2007
+10.05.2014
 
 Element
 Erlass
 § 21
+§ 14a
 
 Änderung
 Erstfassung
 totalrevidiert
+eingefügt
 
 GS Fundstelle
 GS 28, 55
 GS 28, 635
-
-7
+GS 2014/023
 
 152.4
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 14a
 § 21
-
-8
 
 Beschluss
 29.01.2004
+20.02.2014
 22.12.2005
 
 Inkrafttreten
 09.04.2004
+10.05.2014
 01.01.2007
 
 Änderung
 Erstfassung
+eingefügt
 totalrevidiert
 
 GS Fundstelle
 GS 28, 55
+GS 2014/023
 GS 28, 635
+
+9
