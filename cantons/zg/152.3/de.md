@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "152.3"
 title: "Gesetz über die Veröffentlichung der Gesetze und das Amtsblatt des Kantons Zug"
 lang: "de"
-version: "2000-12-09"
-source: "https://www.lexfind.ch/tolv/111744/de"
+version: "2014-05-10"
+source: "https://www.lexfind.ch/tolv/111750/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20766"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Gesetz
 über die Veröffentlichung der Gesetze und das Amtsblatt
 des Kantons Zug
 (Publikationsgesetz)
-Vom 29. Januar 1981 (Stand 9. Dezember 2000)
+Vom 29. Januar 1981 (Stand 10. Mai 2014)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. b und § 47 der Kantonsverfassung1),
@@ -104,8 +104,7 @@ Das Amtsblatt enthält neben dem amtlichen Teil einen nichtamtlichen Anzeigentei
 3
 Es erscheint in der Regel wöchentlich einmal. Die Veröffentlichung im Internet oder durch andere elektronische Kommunikationsmittel sind für beide
 Teile zulässig. Davon ausgenommen sind im Amtlichen Teil besonders
-schützenswerte Daten. Die Veröffentlichung des Amtlichen Teils ist nach
-einer bestimmten Frist, die der Regierungsrat festsetzt, zu löschen. *
+schützenswerte Daten. Die Veröffentlichung des Amtlichen Teils ist nach einer bestimmten Frist, die der Regierungsrat festsetzt, zu löschen. *
 § 7
 Inhalt
 1
@@ -115,7 +114,8 @@ Besteht an einer vollständigen Veröffentlichung kein allgemeines Interesse, ge
 Staatskanzlei eingesehen und bezogen werden kann.
 3
 Weitere Anordnungen und Bekanntmachungen von Behörden werden im
-Amtsblatt veröffentlicht. Die Behörden können in besonderen Fällen ein anderes Publikationsmittel benützen, sofern die Veröffentlichung im Amtsblatt nicht gesetzlich vorgeschrieben ist.
+Amtsblatt veröffentlicht. Die Behörden können in besonderen Fällen ein anderes Publikationsmittel benützen, sofern die Veröffentlichung im Amtsblatt
+nicht gesetzlich vorgeschrieben ist.
 § 8
 Inkrafttreten von Erlassen
 1
@@ -126,20 +126,17 @@ Redaktion
 1
 Die Redaktion des amtlichen Teils obliegt der Staatskanzlei.
 2
-Im nichtamtlichen Teil dürfen Anzeigen und Aufrufe politischen Inhalts,
-Einladungen zu Parteiversammlungen ausgenommen, sowie rechts- und sittenwidrige Anzeigen nicht veröffentlicht werden.
+Im nichtamtlichen Teil dürfen keine rechts- und sittenwidrigen Anzeigen veröffentlicht werden. *
 3
-Im Zweifelsfall ist vor der Aufnahme einer entsprechenden Anzeige die
-Weisung der Staatskanzlei einzuholen.
+Im Streitfall entscheidet die Staatskanzlei. *
+
 3
 
 152.3
 § 10
 Herausgabe des Amtsblattes
 1
-Der Regierungsrat kann die Herausgabe des Amtsblattes aufgrund einer
-öffentlichen Ausschreibung durch Vertrag einem privaten Herausgeber
-übertragen.
+Der Regierungsrat kann die Herausgabe des Amtsblattes aufgrund einer öffentlichen Ausschreibung durch Vertrag einem privaten Herausgeber übertragen.
 
 3. Ausserordentliche Bekanntmachungen
 § 11
@@ -183,19 +180,27 @@ Beschluss
 29.01.1981
 23.11.1999
 28.09.2000
+20.02.2014
+20.02.2014
 
 Inkrafttreten
 01.01.1981
 01.01.2000
 09.12.2000
+10.05.2014
+10.05.2014
 
 Element
 Erlass
 § 12 Abs. 1
 § 6 Abs. 3
+§ 9 Abs. 2
+§ 9 Abs. 3
 
 Änderung
 Erstfassung
+geändert
+geändert
 geändert
 geändert
 
@@ -203,6 +208,8 @@ GS Fundstelle
 GS 22, 19
 GS 26, 471
 GS 26, 867
+GS 2014/023
+GS 2014/023
 
 5
 
@@ -212,6 +219,8 @@ GS 26, 867
 Element
 Erlass
 § 6 Abs. 3
+§ 9 Abs. 2
+§ 9 Abs. 3
 § 12 Abs. 1
 
 6
@@ -219,19 +228,27 @@ Erlass
 Beschluss
 29.01.1981
 28.09.2000
+20.02.2014
+20.02.2014
 23.11.1999
 
 Inkrafttreten
 01.01.1981
 09.12.2000
+10.05.2014
+10.05.2014
 01.01.2000
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 22, 19
 GS 26, 867
+GS 2014/023
+GS 2014/023
 GS 26, 471
