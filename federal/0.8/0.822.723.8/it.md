@@ -4,8 +4,8 @@ sr: "0.822.723.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/204"
 title: "Convenzione n. 138 del 26 giugno 1973 concernente l'età minima di ammissione all'impiego"
 lang: "it"
-version: "2013-01-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20130109/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-204-20130109-it-pdf-a.pdf"
+version: "2014-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20140513/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-204-20140513-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 18 marzo 1999 2
 Ratificata con strumenti depositati dalla Svizzera il 17 agosto 1999 3
 Entrata in vigore per la Svizzera il 17 agosto 2000 4
 
-(Stato 9 gennaio 2013)
+(Stato 13 maggio 2014)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del
@@ -419,7 +419,7 @@ fede.
 
 Tutela dei lavoratori
 
-Campo d’applicazione il 9 gennaio 201313
+Campo d’applicazione il 13 maggio 201413
 Stati partecipanti
 
 Ratifica
@@ -431,6 +431,7 @@ Albaniab
 Algeriab
 Angolaa
 Antigua e Barbudab
+Arabia Sauditac
 Argentinaa
 Armeniab
 Austriac
@@ -462,15 +463,13 @@ Ciproc
 Colombiaa
 Comorec
 Congo (Brazzaville)a
-Congo (Kinshasa)a
-Corea (Sud)c
-Costa Ricac
 
 7 aprile
 16 febbraio
 30 aprile
 13 giugno
 17 marzo
+2 aprile
 11 novembre
 27 gennaio
 18 settembre
@@ -502,9 +501,6 @@ Costa Ricac
 2 febbraio
 17 marzo
 26 novembre
-20 giugno
-28 gennaio
-11 giugno
 
 13
 
@@ -517,6 +513,7 @@ Entrata in vigore
 1984
 2001
 1983
+2014
 1996
 2006
 2000
@@ -548,15 +545,13 @@ Entrata in vigore
 2001
 2004
 1999
-2001
-1999
-1976
 
 7 aprile
 16 febbraio
 30 aprile
 13 giugno
 17 marzo
+2 aprile
 11 novembre
 27 gennaio
 18 settembre
@@ -588,11 +583,8 @@ Entrata in vigore
 2 febbraio
 17 marzo
 26 novembre
-20 giugno
-28 gennaio
-11 giugno
 
-RU 2001 1436, 2005 1751, 2006 4207, 2010 3995 e 2013 407.
+RU 2001 1427, 2005 1751, 2006 4207, 2010 3995, 2013 407 e 2014 1225.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -601,6 +593,7 @@ DFAE (www.dfae.admin.ch/trattati).
 1985
 2002
 1984
+2015
 1997
 2007
 2001
@@ -632,9 +625,6 @@ DFAE (www.dfae.admin.ch/trattati).
 2002
 2005
 2000
-2002
-2000
-1977
 
 0.822.723.8
 
@@ -646,6 +636,9 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Congo (Kinshasa)a
+Corea (Sud)c
+Costa Ricac
 Côte d’Ivoirea
 Croaziac
 Cubac
@@ -685,12 +678,10 @@ Indonesiac
 Iraqc
 Irlandab
 Islandac
-Israelec
-Italiac
-Kazakstanb
-Kenyab
-Kirghizistanb
 
+20 giugno
+28 gennaio
+11 giugno
 7 febbraio
 8 ottobre
 7 marzo
@@ -730,14 +721,12 @@ Kirghizistanb
 13 febbraio
 22 giugno
 6 dicembre
-21 giugno
-28 luglio
-18 maggio
-9 aprile
-31 marzo
 
 Entrata in vigore
 
+2001
+1999
+1976
 2003
 1991 S
 1975
@@ -777,12 +766,10 @@ Entrata in vigore
 1985
 1978
 1999
-1979
-1981
-2001
-1979
-1992
 
+20 giugno
+28 gennaio
+11 giugno
 7 febbraio
 8 ottobre
 7 marzo
@@ -822,12 +809,10 @@ Entrata in vigore
 13 febbraio
 22 giugno
 6 dicembre
-21 giugno
-28 luglio
-18 maggio
-9 aprile
-31 marzo
 
+2002
+2000
+1977
 2004
 1991
 1976
@@ -867,11 +852,7 @@ Entrata in vigore
 1986
 1979
 2000
-1980
-1982
-2002
-1980
-1993
+
 11
 
 0.822.723.8
@@ -884,6 +865,11 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Israelec
+Italiac
+Kazakstanb
+Kenyab
+Kirghizistanb
 Kiribatia
 Kuwaitc
 Laosa
@@ -897,6 +883,7 @@ Macedoniac
 Madagascarc
 Malawia
 Malaysiac
+Maldiveb
 Malic
 Maltab
 Maroccoc
@@ -920,15 +907,12 @@ Panama* a
 Papua Nuova Guineab
 Paraguaya
 Perùa
-Poloniac
-Portogallo* b
-Qatarb
-Regno Unito* b
-Rep. Centrafricanaa
-Romaniab
-Ruandaa
-Russiab
 
+21 giugno
+28 luglio
+18 maggio
+9 aprile
+31 marzo
 17 giugno
 15 novembre
 13 giugno
@@ -942,6 +926,7 @@ Russiab
 31 maggio
 19 novembre
 9 settembre
+4 gennaio
 11 marzo
 9 giugno
 6 gennaio
@@ -965,19 +950,16 @@ Russiab
 2 giugno
 3 marzo
 13 novembre
-22 marzo
-20 maggio
-3 gennaio
-7 giugno
-28 giugno
-19 novembre
-15 aprile
-3 maggio
 
 12
 
 Entrata in vigore
 
+1979
+1981
+2001
+1979
+1992
 2009
 1999
 2005
@@ -991,6 +973,7 @@ Entrata in vigore
 2000
 1999
 1997
+2013
 2002
 1988
 2000
@@ -1014,15 +997,12 @@ Entrata in vigore
 2000
 2004
 2002
-1978
-1998
-2006
-2000
-2000
-1975
-1981
-1979
 
+21 giugno
+28 luglio
+18 maggio
+9 aprile
+31 marzo
 17 giugno
 15 novembre
 13 giugno
@@ -1036,6 +1016,7 @@ Entrata in vigore
 31 maggio
 19 novembre
 9 settembre
+4 gennaio
 11 marzo
 9 giugno
 6 gennaio
@@ -1059,15 +1040,12 @@ Entrata in vigore
 2 giugno
 3 marzo
 13 novembre
-22 marzo
-20 maggio
-3 gennaio
-7 giugno
-28 giugno
-19 novembre
-15 aprile
-3 maggio
 
+1980
+1982
+2002
+1980
+1993
 2010
 2000
 2006
@@ -1081,6 +1059,7 @@ Entrata in vigore
 2001
 2000
 1998
+2014
 2003
 1989
 2001
@@ -1104,14 +1083,6 @@ Entrata in vigore
 2001
 2005
 2003
-1979
-1999
-2007
-2001
-2001
-1976
-1982
-1980
 
 0.822.723.8
 
@@ -1123,8 +1094,17 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Poloniac
+Portogallo* b
+Qatarb
+Regno Unito* b
+Rep. Centrafricanaa
+Romaniab
+Ruandaa
+Russiab
 Saint Kitts e Nevisb
 Saint Vincent e Grenadinea
+Salomone, Isolea
 Samoac
 San Marinob
 São Tomé e Príncipea
@@ -1139,8 +1119,8 @@ Sloveniac
 Spagnac
 Sri Lankaa
 Sudafricac
-Sudana
 Sudan del Suda
+Sudana
 Sveziac
 Svizzera* c
 Swazilandc
@@ -1151,19 +1131,23 @@ Togoa
 Trinidad e Tobagob
 Tunisiab
 Turchiac
+Turkmenistanb
 Ucrainab
 Ugandaa
 Ungheriab
 Uruguayc
-Uzbekistanc
-Venezuelaa
-Vietnamc
-Yemena
-Zambiac
-Zimbabwe
 
+22 marzo
+20 maggio
+3 gennaio
+7 giugno
+28 giugno
+19 novembre
+15 aprile
+3 maggio
 3 giugno
 25 luglio
+22 aprile
 29 ottobre
 1° febbraio
 4 maggio
@@ -1178,8 +1162,8 @@ Zimbabwe
 16 maggio
 11 febbraio
 30 marzo
-7 marzo
 29 aprile
+7 marzo
 23 aprile
 17 agosto
 23 ottobre
@@ -1190,23 +1174,25 @@ Zimbabwe
 3 settembre
 19 ottobre
 30 ottobre
+27 marzo
 3 maggio
 25 marzo
 28 maggio
 2 giugno
-6 marzo
-15 luglio
-24 giugno
-15 giugno
-9 febbraio
-6 giugno
-
-*
 
 Entrata in vigore
 
+1978
+1998
+2006
+2000
+2000
+1975
+1981
+1979
 2005
 2006
+2013
 2008
 1995
 2005
@@ -1221,8 +1207,8 @@ Entrata in vigore
 1977
 2000
 2000
-2003
 2012
+2003
 1990
 1999
 2002
@@ -1233,19 +1219,23 @@ Entrata in vigore
 2004
 1995
 1998
+2012
 1979
 2003
 1998
 1977
-2009
-1987
-2003
-2000
-1976
-2000
 
+22 marzo
+20 maggio
+3 gennaio
+7 giugno
+28 giugno
+19 novembre
+15 aprile
+3 maggio
 3 giugno
 25 luglio
+22 aprile
 29 ottobre
 1° febbraio
 4 maggio
@@ -1260,8 +1250,8 @@ Entrata in vigore
 16 maggio
 11 febbraio
 30 marzo
-7 marzo
 29 aprile
+7 marzo
 23 aprile
 17 agosto
 23 ottobre
@@ -1272,19 +1262,23 @@ Entrata in vigore
 3 settembre
 19 ottobre
 30 ottobre
+27 marzo
 3 maggio
 25 marzo
 28 maggio
 2 giugno
-6 marzo
-15 luglio
-24 giugno
-15 giugno
-9 febbraio
-6 giugno
 
+1979
+1999
+2007
+2001
+2001
+1976
+1982
+1980
 2006
 2007
+2014
 2009
 1996
 2006
@@ -1299,8 +1293,8 @@ Entrata in vigore
 1978
 2001
 2001
-2004
 2013
+2004
 1991
 2000
 2003
@@ -1311,10 +1305,63 @@ Entrata in vigore
 2005
 1996
 1999
+2013
 1980
 2004
 1999
 1978
+
+13
+
+0.822.723.8
+
+Tutela dei lavoratori
+
+Stati partecipanti
+
+Ratifica
+Dichiarazione di
+successione (S)
+
+Uzbekistanc
+Venezuelaa
+Vietnamc
+Yemena
+Zambiac
+Zimbabwe
+
+6 marzo
+15 luglio
+24 giugno
+15 giugno
+9 febbraio
+6 giugno
+
+*
+
+a
+b
+c
+d
+e
+f
+
+Entrata in vigore
+
+2009
+1987
+2003
+2000
+1976
+2000
+
+6 marzo
+15 luglio
+24 giugno
+15 giugno
+9 febbraio
+6 giugno
+
 2009
 1988
 2004
@@ -1325,30 +1372,7 @@ Entrata in vigore
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella
 RU. I testi francesi e inglesi si possono consultare sul Sito Internet dell’Organizzazione
-internazionale del lavoro: http://www.ilo.org/ilolex/french/convdisp1.htm od ottenere
-presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-
-13
-
-0.822.723.8
-
-Stati partecipanti
-
-a
-b
-c
-d
-e
-f
-
-Tutela dei lavoratori
-
-Ratifica
-Dichiarazione di
-successione (S)
-
-Entrata in vigore
-
+internazionale del lavoro: www.ilo.org od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 L’età minima conformemente all’art. 2 par. 1 è fissata a 14 anni.
 L’età minima conformemente all’art. 2 par. 1 è fissata a 16 anni.
 L’età minima conformemente all’art. 2 par. 1 è fissata a 15 anni.

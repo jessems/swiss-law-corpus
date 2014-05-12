@@ -4,8 +4,8 @@ sr: "0.822.723.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/204"
 title: "Übereinkommen Nr. 138 vom 26. Juni 1973 über das Mindestalter für die Zulassung zur Beschäftigung"
 lang: "de"
-version: "2013-01-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20130109/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-204-20130109-de-pdf-a.pdf"
+version: "2014-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20140513/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-204-20140513-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 18. März 19992
 Schweizerische Ratifikationsurkunde hinterlegt am 17. August 19993
 In Kraft getreten für die Schweiz am 17. August 20004
 
-(Stand am 9. Januar 2013)
+(Stand am 13. Mai 2014)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -113,7 +113,7 @@ dass es von einem bestimmten Zeitpunkt an darauf verzichtet, die betreffenden Be
 
 SR 0.820.1
 
-Mindestalter für die Zulassung zur Beschäftigung
+Mindestalter für die Zulassung zur Beschäftigung. Übereink. Nr. 138
 
 0.822.723.8
 
@@ -204,7 +204,7 @@ Wahl eines Berufs oder eines Ausbildungsganges zu erleichtern.
 
 SR 0.820.1
 
-Mindestalter für die Zulassung zur Beschäftigung
+Mindestalter für die Zulassung zur Beschäftigung. Übereink. Nr. 138
 
 0.822.723.8
 
@@ -288,7 +288,7 @@ das Mindestalter (nichtgewerbliche Arbeiten), 1932, durch ein Mitglied, das
 jenes Übereinkommen ratifiziert hat, schliesst ohne weiteres die sofortige
 Kündigung des vorgenannten Übereinkommens in sich,
 
-Mindestalter für die Zulassung zur Beschäftigung
+Mindestalter für die Zulassung zur Beschäftigung. Übereink. Nr. 138
 
 0.822.723.8
 
@@ -386,7 +386,7 @@ vorausgehenden Artikel eingetragenen Ratifikationen und Kündigungen.
 
 SR 0.120
 
-Mindestalter für die Zulassung zur Beschäftigung
+Mindestalter für die Zulassung zur Beschäftigung. Übereink. Nr. 138
 
 0.822.723.8
 
@@ -420,7 +420,7 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 9. Januar 201313
+Geltungsbereich am 13. Mai 201413
 Vertragsstaaten
 
 Ratifikation
@@ -617,13 +617,13 @@ Ecuadora
 2006
 2001
 
-AS 2001 1436, 2005 1751, 2006 4207, 2010 3995 und 2013 407.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2001 1436, 2005 1751, 2006 4207, 2010 3995, 2013 407 und 2014 1225. Eine
+aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
+(www.eda.admin.ch/vertraege).
 
 0.822.723.8
 
-Mindestalter für die Zulassung zur Beschäftigung
+Mindestalter für die Zulassung zur Beschäftigung. Übereink. Nr. 138
 
 Vertragsstaaten
 
@@ -867,6 +867,7 @@ Luxemburgc
 Madagaskarc
 Malawia
 Malaysiac
+Maledivenb
 Malic
 Maltab
 Marokkoc
@@ -918,6 +919,8 @@ Ruandaa
 2000
 19. November 1999
 9. September 1997
+4. Januar
+2013
 11. März
 2002
 9. Juni
@@ -979,6 +982,7 @@ Ruandaa
 31. Mai
 19. November
 9. September
+4. Januar
 11. März
 9. Juni
 6. Januar
@@ -1023,6 +1027,7 @@ Ruandaa
 2001
 2000
 1998
+2014
 2003
 1989
 2001
@@ -1055,7 +1060,7 @@ Ruandaa
 
 0.822.723.8
 
-Mindestalter für die Zulassung zur Beschäftigung
+Mindestalter für die Zulassung zur Beschäftigung. Übereink. Nr. 138
 
 Vertragsstaaten
 
@@ -1066,10 +1071,12 @@ Inkrafttreten
 
 Rumänienb
 Russlandb
+Salomoninselna
 Sambiac
 Samoac
 San Marinob
 São Tomé und Príncipea
+Saudi-Arabienc
 Schwedenc
 Schweiz* c
 Senegal* c
@@ -1097,6 +1104,7 @@ Trinidad und Tobagob
 Tschada
 Tschechische Republikc
 Tunesienb
+Turkmenistanb
 Türkeic
 Ugandaa
 Ukraineb
@@ -1105,11 +1113,12 @@ Uruguayc
 Usbekistanc
 Venezuelaa
 Vereinigte Arabische Emiratec
-Vereinigtes Königreich* b
 
 19. November 1975
 3. Mai
 1979
+22. April
+2013
 9. Februar
 1976
 29. Oktober
@@ -1118,6 +1127,8 @@ Vereinigtes Königreich* b
 1995
 4. Mai
 2005
+2. April
+2014
 23. April
 1990
 17. August
@@ -1164,6 +1175,8 @@ Vereinigtes Königreich* b
 2007
 19. Oktober
 1995
+27. März
+2012
 30. Oktober
 1998
 25. März
@@ -1180,15 +1193,15 @@ Vereinigtes Königreich* b
 1987
 2. Oktober
 1998
-7. Juni
-2000
 
 19. November
 3. Mai
+22. April
 9. Februar
 29. Oktober
 1. Februar
 4. Mai
+2. April
 23. April
 17. August
 15. Dezember
@@ -1216,6 +1229,7 @@ Vereinigtes Königreich* b
 21. März
 26. April
 19. Oktober
+27. März
 30. Oktober
 25. März
 3. Mai
@@ -1224,14 +1238,15 @@ Vereinigtes Königreich* b
 6. März
 15. Juli
 2. Oktober
-7. Juni
 
 1976
 1980
+2014
 1977
 2009
 1996
 2006
+2015
 1991
 2000
 2000
@@ -1259,6 +1274,7 @@ Vereinigtes Königreich* b
 2006
 2008
 1996
+2013
 1999
 2004
 1980
@@ -1267,8 +1283,6 @@ Vereinigtes Königreich* b
 2009
 1988
 1999
-2001
-
 13
 
 0.822.723.8
@@ -1280,10 +1294,12 @@ Vertragsstaaten
 Ratifikation
 Nachfolgeerklärung (N)
 
+Vereinigtes Königreich* b
 Vietnamc
 Zentralafrikanische Republika
 Zypernc
 
+7. Juni
 24. Juni
 28. Juni
 2. Oktober
@@ -1299,23 +1315,25 @@ f
 
 Inkrafttreten
 
+2000
 2003
 2000
 1997
 
+7. Juni
 24. Juni
 28. Juni
 2. Oktober
 
+2001
 2004
 2001
 1998
 
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-der Internationalen Arbeitsorganisation:
-http://www.ilo.org/ilolex/french/convdisp1.htm eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+der Internationalen Arbeitsorganisation: www.ilo.org eingesehen oder bei der Direktion
+für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Das Mindestalter nach Art. 2 Abs. 1 ist auf 14 Jahre festgesetzt.
 Das Mindestalter nach Art. 2 Abs. 1 ist auf 16 Jahre festgesetzt.
 Das Mindestalter nach Art. 2 Abs. 1 ist auf 15 Jahre festgesetzt.
