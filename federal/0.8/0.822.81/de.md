@@ -4,8 +4,8 @@ sr: "0.822.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/530"
 title: "Seearbeitsübereinkommen, 2006 vom 23. Februar 2006 (mit Regeln und Code sowie Anhängen)"
 lang: "de"
-version: "2013-08-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20130822/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20130822-de-pdf-a.pdf"
+version: "2014-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20140513/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20140513-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Von der Bundesversammlung genehmigt am 1. Oktober 20102
 Schweizerische Ratifikationsurkunde hinterlegt am 21. Februar 2011
 Für die Schweiz in Kraft getreten am 20. August 2013
 
-(Stand am 22. August 2013)
+(Stand am 13. Mai 2014)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation (IAO)
 die vom Verwaltungsrat des Internationalen Arbeitsamtes (IAA) nach Genf einberufen wurde und am 7. Februar 2006 zu ihrer vierundneunzigsten Tagung zusammengetreten ist;
@@ -6333,7 +6333,7 @@ Datum der Konsultation.
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 22. August 201332
+Geltungsbereich am 13. Mai 201432
 Vertragsstaaten
 
 Ratifikation
@@ -6349,21 +6349,29 @@ Benin
 Bosnien und Herzegowina
 Bulgarien
 Dänemark
+Färöer
 Deutschland
 Finnland
 Frankreich
+Neukaledonien
 Ghana
 Griechenland
+Italien
 Japan
 Kanada
 Kiribati
+Kongo (Brazzaville)
+Korea (Süd-)
 Kroatien
 Lettland
 Liberia
+Litauen
 Luxemburg
+Malaysia
 Malta
 Marokko
 Marshallinseln
+Nicaragua
 Niederlande
 Nigeria
 Norwegen
@@ -6372,14 +6380,7 @@ Panama
 Philippinen
 Polen
 Russland
-Schweden
-Schweiz
-Serbien
-Singapur
-Spanien
-St. Kitts und Nevis
-St. Vincent und die Grenadinen
-Südafrika
+Samoa
 
 11. August
 2011
@@ -6398,9 +6399,13 @@ Südafrika
 2010
 23. Juni
 2011
+9. Juli
+2013
 16. August
 2013
 9. Januar
+2013
+28. Februar
 2013
 28. Februar
 2013
@@ -6408,23 +6413,33 @@ Südafrika
 2013
 4. Januar
 2013
+19. November 2013
 5. August
 2013
 15. Juni
 2010
 24. Oktober
 2011
+7. April
+2014
+9. Januar
+2014
 12. Februar
 2010
 12. August
 2011
 7. Juni
 2006
+20. August
+2013
 20. September 2011
+20. August
+2013
 22. Januar
 2013
 10. September 2012
 25. September 2007
+20. Dezember 2013
 13. Dezember 2011
 18. Juni
 2013
@@ -6440,21 +6455,7 @@ Südafrika
 2012
 20. August
 2012
-12. Juni
-2012
-21. Februar
-2011
-15. März
-2013
-15. Juni
-2011
-4. Februar
-2010
-21. Februar
-2012
-9. November 2010
-20. Juni
-2013
+21. November 2013
 
 20. August
 2013
@@ -6474,9 +6475,13 @@ Südafrika
 2013
 20. August
 2013
+9. Juli
+2014
 16. August
 2014
 9. Januar
+2014
+28. Februar
 2014
 28. Februar
 2014
@@ -6484,12 +6489,17 @@ Südafrika
 2014
 4. Januar
 2014
+19. November 2014
 5. August
 2014
 20. August
 2013
 20. August
 2013
+7. April
+2015
+9. Januar
+2015
 20. August
 2013
 20. August
@@ -6497,12 +6507,17 @@ Südafrika
 20. August
 2013
 20. August
+2014
+20. August
 2013
+20. August
+2014
 22. Januar
 2014
 10. September 2013
 20. August
 2013
+20. Dezember 2014
 20. August
 2013
 18. Juni
@@ -6519,29 +6534,14 @@ Südafrika
 2013
 20. August
 2013
-20. August
-2013
-20. August
-2013
-15. März
-2014
-20. August
-2013
-20. August
-2013
-20. August
-2013
-20. August
-2013
-20. Juni
-2014
+21. November 2014
 
 32
 
 122
 
-AS 2013 2511 und 2793. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
-der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2013 2511 2793 und 2014 1227. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.822.81
 
@@ -6551,42 +6551,95 @@ Vertragsstaaten
 
 Ratifikation
 
+Inkrafttreten
+
+Schweden
+Schweiz
+Serbien
+Seychellen
+Singapur
+Spanien
+St. Kitts und Nevis
+St. Vincent und die Grenadinen
+Südafrika
 Togo
 Tuvalu
 Ungarn
 Vereinigtes Königreich
 Gibraltar
 Insel Man
+Kaimaninseln
+Vietnam
 Zypern
 
+12. Juni
+2012
+21. Februar
+2011
+15. März
+2013
+7. Januar
+2014
+15. Juni
+2011
+4. Februar
+2010
+21. Februar
+2012
+9. November 2010
+20. Juni
+2013
 14. März
+2012
 16. Februar
+2012
 31. Juli
+2013
 7. August
+2013
 7. August
+2013
 7. August
+2013
+7. August
+2012
+8. Mai
+2013
 20. Juli
-
-Inkrafttreten
-
-2012
-2012
-2013
-2013
-2013
-2013
 2012
 
+20. August
+20. August
+15. März
+7. Januar
+20. August
+20. August
+20. August
+20. August
+20. Juni
 20. August
 20. August
 31. Juli
 7. August
 7. August
 7. August
+7. August
+8. Mai
 20. August
 
 2013
 2013
+2014
+2015
+2013
+2013
+2013
+2013
+2014
+2013
+2013
+2014
+2014
 2014
 2014
 2014
