@@ -4,8 +4,8 @@ sr: "0.822.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/530"
 title: "Convention du travail maritime, 2006 du 23 février 2006 (avec règles, code et annexes)"
 lang: "fr"
-version: "2013-08-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20130822/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20130822-fr-pdf-a.pdf"
+version: "2014-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20140513/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20140513-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approuvée par l’Assemblée fédérale le 1er octobre 20101
 Instrument de ratification déposé par la Suisse le 21 février 2011
 Entrée en vigueur pour la Suisse le 20 août 2013
 
-(Etat le 22 août 2013)
+(Etat le 13 mai 2014)
 
 La Conférence générale de l’Organisation internationale du Travail (OIT),
 convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -46,20 +46,20 @@ la Convention no 100 sur l’égalité de rémunération5, 1951,
 
 –
 
-la Convention no 105 sur l’abolition du travail forcé6, 1957;
+la Convention no 105 sur l’abolition du travail forcé6, 1957,
 
 –
 
 la Convention no 111 concernant la discrimination (emploi et profession)7,
-1958;
+1958,
 
 –
 
-la Convention no 138 sur l’âge minimum8, 1973;
+la Convention no 138 sur l’âge minimum8, 1973,
 
 –
 
-la Convention no 182 sur les pires formes de travail des enfants9, 1999;
+la Convention no 182 sur les pires formes de travail des enfants9, 1999,
 
 consciente que l’OIT a pour mandat fondamental de promouvoir des conditions de
 travail décentes;
@@ -143,7 +143,7 @@ RS 0.747.341.2
 RS 0.747.305.15
 RS 0.820.1
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 0.822.81
 
@@ -256,7 +256,7 @@ communiquée au Directeur général du BIT qui en informera les Membres de l’O
 
 4
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 0.822.81
 
@@ -350,7 +350,7 @@ a)
 
 il favorise la pleine réalisation de l’objectif et du but général de la disposition ou des dispositions concernées de la partie A du code;
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 b)
 
@@ -436,7 +436,7 @@ Convention no 109 sur les salaires, la durée du travail à bord et les effectif
 [RO 1960 501, 1962 1404]
 [RO 1960 504, 1962 1404]
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 0.822.81
 
@@ -513,7 +513,7 @@ l’OIT pour ratification conformément à l’art. 19 de la Constitution.
 
 10
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 0.822.81
 
@@ -616,7 +616,7 @@ avant la date d’entrée en vigueur de l’amendement, tout Membre ayant déjà
 ratifié la Convention peut informer le Directeur général qu’il n’appliquera
 pas cet amendement pendant une période déterminée.
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 0.822.81
 
@@ -723,7 +723,7 @@ aux prescriptions détaillées de la partie A du code en mettant en œuvre des m
 équivalentes dans l’ensemble (telles que définies à l’art. VI, par. 4).
 14
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 0.822.81
 
@@ -814,7 +814,7 @@ moins de 18 ans.
 
 16
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 Règle 1.2
 
@@ -934,7 +934,7 @@ ont suivi avec succès une formation à la sécurité individuelle à bord des n
 
 18
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 0.822.81
 
@@ -1054,7 +1054,7 @@ i) tiennent à disposition, aux fins d’inspection par l’autorité compétent
 un registre à jour de tous les gens de mer recrutés ou placés par leur
 intermédiaire,
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 0.822.81
 
@@ -1168,7 +1168,7 @@ prescrire des normes opérationnelles et adopter des codes de conduite et des
 pratiques éthiques pour les services de recrutement et de placement des gens
 de mer;
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 h)
 
@@ -1304,7 +1304,7 @@ applicables.
 
 24
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 Norme A2.1
 
@@ -1456,7 +1456,7 @@ débarquement peut satisfaire aux prescriptions du par. 1 e) de cette norme.
 
 0.822.81
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 Règle 2.2
 
@@ -1596,7 +1596,7 @@ effectuées en sus des heures couvertes par le salaire forfaitaire, le taux
 horaire devrait être supérieur d’au moins 25 % au taux horaire de base correspondant à la durée normale du travail telle que définie au par. 1 du présent principe directeur; le même principe devrait être appliqué aux heures
 supplémentaires couvertes par le salaire forfaitaire;
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 0.822.81
 
@@ -1741,7 +1741,7 @@ RS 0.822.727.3
 
 0.822.81
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 Principe directeur B2.2.4
 
@@ -1855,7 +1855,7 @@ ce dernier, ainsi que par le marin.
 
 0.822.81
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 13. Rien dans les par. 5 et 6 de la présente norme n’empêche un Membre d’adopter
 une législation nationale ou une procédure permettant à l’autorité compétente
@@ -1977,7 +1977,7 @@ pavillon, qu’ils se situent ou non dans la période de congé payé annuel;
 
 0.822.81
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 b)
 
@@ -2104,7 +2104,7 @@ manquement grave aux obligations de son emploi.
 
 0.822.81
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 5. Si un armateur omet de prendre des dispositions pour le rapatriement d’un marin
 qui y a droit ou d’en assumer les frais:
@@ -2240,7 +2240,7 @@ tout autre lieu convenu entre les parties au moment de l’engagement.
 
 0.822.81
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 7. Le marin devrait avoir le droit de choisir, parmi les destinations prescrites, le lieu
 vers lequel il doit être rapatrié.
@@ -2350,7 +2350,7 @@ de la présente Convention.
 
 0.822.81
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 2. Pour déterminer, approuver ou réviser les effectifs d’un navire, l’autorité compétente tient compte de la nécessité d’éviter ou de restreindre une durée du travail
 excessive afin d’assurer un repos suffisant et de limiter la fatigue, ainsi que des
@@ -2456,7 +2456,7 @@ atténuer les effets préjudiciables aux gens de mer, compte tenu de la situatio
 
 42
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 0.822.81
 
@@ -2595,7 +2595,7 @@ ci-après «navires spéciaux»), l’autorité compétente peut, sous réserve 
 
 RS 0.747.363.33
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 0.822.81
 
@@ -2738,7 +2738,7 @@ ii) 8,5 mètres carrés sur les navires d’une jauge brute égale ou supérieur
 iii) 10 mètres carrés sur les navires d’une jauge brute égale ou supérieure à
 10 000;
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 l)
 
@@ -2853,7 +2853,7 @@ discrimination, des intérêts des gens de mer ayant des pratiques religieuses e
 
 0.822.81
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 quées équitablement, aux dispositions de la présente norme, à condition qu’il n’en
 résulte pas une situation qui, dans l’ensemble, serait moins favorable que celle qui
@@ -2965,7 +2965,7 @@ l’autorité compétente.
 
 0.822.81
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 Principe directeur B3.1.5
 
@@ -3078,7 +3078,7 @@ devraient être conformes à ce qui suit:
 
 0.822.81
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 a)
 
@@ -3233,7 +3233,7 @@ des moyens de réaliser des travaux d’artisanat pour se détendre;
 
 0.822.81
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 h)
 
@@ -3339,7 +3339,7 @@ aux dispositions de la législation du Membre concerné.
 
 0.822.81
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 4. Les prescriptions visées au par. 3 de la présente norme incluent la nécessité de
 suivre avec succès un cours de formation agréé ou reconnu par l’autorité compétente, portant sur l’aptitude pratique à faire la cuisine, l’hygiène personnelle et
@@ -3452,7 +3452,7 @@ assurés gratuitement aux gens de mer.
 
 58
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 0.822.81
 
@@ -3574,7 +3574,7 @@ b)
 tous les autres navires disposent d’au moins un marin ayant reçu la formation agréée en soins médicaux exigée par la STCW, comprenant une formation pratique et une formation à des techniques de soins d’urgence comme la
 thérapie intraveineuse, qui doit permettre aux intéressés de participer efficacement à des programmes coordonnés d’assistance médicale aux navires en
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 0.822.81
 
@@ -3690,7 +3690,7 @@ débarquer les gens de mer à terre en vue d’un traitement d’urgence;
 
 0.822.81
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 e)
 
@@ -3815,7 +3815,7 @@ la totalité du salaire tant que le malade ou le blessé demeure à bord ou jusq
 
 0.822.81
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 b)
 
@@ -3937,7 +3937,7 @@ travail et des lésions et maladies professionnelles qui sont susceptibles de
 s’appliquer au travail des gens de mer, et particulièrement de ceux qui sont
 propres à l’exercice du métier de marin;
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 0.822.81
 
@@ -4094,7 +4094,7 @@ effets de la dépendance envers les drogues et l’alcool;
 
 0.822.81
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 q)
 
@@ -4220,7 +4220,7 @@ RS 0.822.721.9
 
 0.822.81
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 sonnelles des gens de mer concernés. Les rapports ne devraient pas être limités aux
 cas d’accidents et de maladies mortels ni aux accidents impliquant le navire.
@@ -4347,7 +4347,7 @@ les formes suivantes:
 
 0.822.81
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 a)
 
@@ -4501,7 +4501,7 @@ collaboration pour la production et l’utilisation du matériel de formation;
 
 0.822.81
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 f)
 
@@ -4640,7 +4640,7 @@ d’obtenir des conseils personnels.
 
 0.822.81
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 4. Ces installations peuvent être fournies en mettant à la disposition des gens de
 mer, selon leurs besoins, les installations destinées à un usage plus général.
@@ -4762,7 +4762,7 @@ territoire d’un Membre, l’autorité compétente devrait, si le marin le dema
 informer immédiatement l’Etat du pavillon ainsi que l’Etat dont le marin est ressortissant. L’autorité compétente devrait rapidement informer le marin de son droit de
 78
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 0.822.81
 
@@ -4860,7 +4860,7 @@ d’autres moyens appropriés, en tenant compte des dispositions des conventions
 collectives applicables. Lorsque de telles mesures sont adoptées, les gens de mer
 80
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 0.822.81
 
@@ -4957,7 +4957,7 @@ disposition à bord de tous les navires battant son pavillon.
 
 0.822.81
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 Principe directeur B5.1.1
 
@@ -5099,7 +5099,7 @@ g)
 notification de l’habilitation par l’autorité compétente à l’organisme
 reconnu;
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 h)
 
@@ -5214,7 +5214,7 @@ c)
 lorsqu’un armateur prend à son compte l’exploitation d’un navire qui est
 nouveau pour cet armateur.
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 0.822.81
 
@@ -5335,7 +5335,7 @@ compte de la gravité ou de la fréquence des manquements.
 
 0.822.81
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 Principe directeur B5.1.3
 
@@ -5439,7 +5439,7 @@ b)
 à procéder à tous examens, contrôles ou enquêtes qu’ils jugent nécessaires
 pour s’assurer que les normes sont strictement respectées;
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 c)
 
@@ -5551,7 +5551,7 @@ plus efficaces de donner effet aux prescriptions de la présente Convention et
 d’œuvrer à une amélioration continue des conditions faites aux gens de mer
 à bord des navires.
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 0.822.81
 
@@ -5690,7 +5690,7 @@ procédures à bord pour porter plainte sur toute question constituant selon eux
 
 0.822.81
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 infraction aux prescriptions de la présente Convention, y compris les droits des gens
 de mer.
@@ -5818,7 +5818,7 @@ la conformité aux prescriptions de la présente Convention relatives aux condit
 
 96
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 0.822.81
 
@@ -5938,7 +5938,7 @@ n’auront pas été rectifiées, ou encore tant qu’il n’aura pas accepté u
 
 0.822.81
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 les rectifier et ne sera pas convaincu que le plan sera mis en œuvre rapidement. Si le
 navire est interdit d’appareiller, le fonctionnaire autorisé en informe sans délai l’Etat
@@ -6028,7 +6028,7 @@ nature générale qui concerne tous les gens de mer à bord du navire ou une cat
 d’entre eux, ou d’une plainte relative au cas particulier du marin concerné.
 100
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 0.822.81
 
@@ -6098,7 +6098,7 @@ termes des contrats d’engagement maritime conclus avec les gens de mer.
 
 102
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 0.822.81
 Annexe A5-I
@@ -6175,7 +6175,7 @@ nom de certaines de ces tâches ou responsabilités. (Art. II.1 j) de la convent
 
 0.822.81
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 2.
 
@@ -6262,7 +6262,7 @@ Date: ......................................................................
 
 0.822.81
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 Convention du travail maritime, 2006
 Déclaration de conformité du travail maritime – Partie I
@@ -6352,7 +6352,7 @@ Date: ........................................................................
 
 0.822.81
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 Dérogations conformément au titre 3
 (Note: biffer le paragraphe sans objet)
@@ -6415,7 +6415,7 @@ ou agréé ou réglementé (règle 1.4) ........................................
 
 0.822.81
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 Je soussigné certifie que les mesures ci-dessus ont été établies afin d’assurer entre
 les inspections la conformité continue aux prescriptions citées dans la partie I.
@@ -6511,7 +6511,7 @@ charger des tâches et obligations incombant aux armateurs aux termes de la pré
 convention, indépendamment du fait que d’autres entités ou personnes s’acquittent en son
 nom de certaines de ces tâches ou responsabilités. (Art. II.1 j) de la convention)
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 d)
 
@@ -6556,7 +6556,7 @@ Paiement des salaires
 
 0.822.81
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 Annexe B5-I Exemple de déclaration nationale
 Voir principe directeur B5.1.3, par. 5
@@ -6639,7 +6639,7 @@ Les examens médicaux répondent aux prescriptions des directives OIT/OMS mentio
 
 116
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 0.822.81
 
@@ -6679,7 +6679,7 @@ nom, son numéro de téléphone et la date de la consultation.
 
 Protection des travailleurs
 
-Champ d’application le 22 août 201331
+Champ d’application le 13 mai 201431
 Etats parties
 
 Ratification
@@ -6696,34 +6696,34 @@ Bulgarie
 Bénin
 Canada
 Chypre
+Congo (Brazzaville)
+Corée (Sud)
 Croatie
 Danemark
+Iles Féroé
 Espagne
 Finlande
 France
+Nouvelle-Calédonie
 Ghana
 Grèce
 Hongrie
 Iles Marshall
+Italie
 Japon
 Kiribati
 Lettonie
 Libéria
+Lituanie
 Luxembourg
+Malaisie
 Malte
 Maroc
+Nicaragua
 Nigéria
 Norvège
 Palaos
 Panama
-Pays-Bas
-Philippines
-Pologne
-Royaume-Uni
-Gibraltar
-Ile de Man
-Russie
-Saint-Kitts-et-Nevis
 
 20 juin
 16 août
@@ -6737,34 +6737,34 @@ Saint-Kitts-et-Nevis
 13 juin
 15 juin
 20 juillet
+7 avril
+9 janvier
 12 février
 23 juin
+9 juillet
 4 février
 9 janvier
+28 février
 28 février
 16 août
 4 janvier
 31 juillet
 25 septembre
+19 novembre
 5 août
 24 octobre
 12 août
 7 juin
+20 août
 20 septembre
+20 août
 22 janvier
 10 septembre
+20 décembre
 18 juin
 10 février
 29 mai
 6 février
-13 décembre
-20 août
-3 mai
-7 août
-7 août
-7 août
-20 août
-21 février
 
 31
 
@@ -6784,9 +6784,13 @@ Entrée en vigueur
 2011
 2010
 2012
+2014
+2014
 2010
 2011
+2013
 2010
+2013
 2013
 2013
 2013
@@ -6794,24 +6798,20 @@ Entrée en vigueur
 2013
 2007
 2013
+2013
 2011
 2011
 2006
+2013
 2011
 2013
+2013
 2012
+2013
 2013
 2009
 2012
 2009
-2011
-2012
-2012
-2013
-2013
-2013
-2012
-2012
 
 20 juin
 16 août
@@ -6825,34 +6825,34 @@ Entrée en vigueur
 20 août
 20 août
 20 août
+7 avril
+9 janvier
 20 août
 20 août
+9 juillet
 20 août
 9 janvier
+28 février
 28 février
 16 août
 4 janvier
 31 juillet
 20 août
+19 novembre
 5 août
+20 août
+20 août
 20 août
 20 août
 20 août
 20 août
 22 janvier
 10 septembre
+20 décembre
 18 juin
 20 août
 20 août
 20 août
-20 août
-20 août
-20 août
-7 août
-7 août
-7 août
-20 août
-20 août
 
 2014
 2014
@@ -6866,9 +6866,13 @@ Entrée en vigueur
 2013
 2013
 2013
+2015
+2015
 2013
 2013
+2014
 2013
+2014
 2014
 2014
 2014
@@ -6876,78 +6880,134 @@ Entrée en vigueur
 2014
 2013
 2014
-2013
+2014
 2013
 2013
 2013
 2014
 2013
 2014
-2013
-2013
-2013
-2013
-2013
+2014
 2013
 2014
 2014
-2014
+2013
 2013
 2013
 
-RO 2013 2511 2793.
+RO 2013 2511 2793, 2014 1227.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
 0.822.81
 
-Conv. du travail maritime, 2006
+Travail maritime. Conv. 2006
 
 Etats parties
 
 Ratification
 
+Pays-Bas
+Philippines
+Pologne
+Royaume-Uni
+Gibraltar
+Iles Cayman
+Ile de Man
+Russie
+Saint-Kitts-et-Nevis
 Saint-Vincent-et-les Grenadines
+Samoa
 Serbie
+Seychelles
 Singapour
 Suisse
 Suède
 Togo
 Tuvalu
+Vietnam
 
+13 décembre
+20 août
+3 mai
+7 août
+7 août
+7 août
+7 août
+20 août
+21 février
 9 novembre
+21 novembre
 15 mars
+7 janvier
 15 juin
 21 février
 12 juin
 14 mars
 16 février
+8 mai
 
 Entrée en vigueur
 
+2011
+2012
+2012
+2013
+2013
+2012
+2013
+2012
+2012
 2010
 2013
+2013
+2014
 2011
 2011
 2012
 2012
 2012
+2013
 
 20 août
+20 août
+20 août
+7 août
+7 août
+7 août
+7 août
+20 août
+20 août
+20 août
+21 novembre
 15 mars
+7 janvier
 20 août
 20 août
 20 août
 20 août
 20 août
+8 mai
 
 2013
+2013
+2013
+2014
+2014
+2014
 2014
 2013
 2013
 2013
+2014
+2014
+2015
 2013
 2013
+2013
+2013
+2013
+2014
 
 119
 
