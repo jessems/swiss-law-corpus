@@ -4,363 +4,224 @@ sr: "0.732.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/215_215_217"
 title: "Satzung vom 20. Dezember 1957 der Agentur der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung für Nuklearenergie (Beschluss)"
 lang: "de"
-version: "2009-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/215_215_217/20090923/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-215_215_217-20090923-de-pdf-a.pdf"
-format: "pdf"
+version: "2014-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/215_215_217/20140513/de/xml/fedlex-data-admin-ch-eli-cc-1973-215_215_217-20140513-de-xml-2.xml"
+format: "akn"
 ---
 
-Übersetzung1
-
 0.732.012
 
-Satzung
-der Agentur der Organisation für wirtschaftliche
-Zusammenarbeit und Entwicklung für Nuklearenergie2
+AS **1973** 215
+
+Übersetzung*[^1]*
+
+Satzung <br>der Agentur der Organisation für wirtschaftliche <br>Zusammenarbeit und Entwicklung für Nuklearenergie**<sup>[^2]</sup>**
+
 (Beschluss)
-Angenommen durch Beschluss des Rates der OECE3 vom 20. Dezember 1957
-In Kraft getreten für die Schweiz am 1. Februar 1958
-Bestätigt durch Beschluss des Rates der OECD4 vom 30. September 1961
-Geändert am 23. Februar 1965 und 17. Mai 1972
 
-(Stand am 23. September 2009)
+Angenommen durch Beschluss des Rates der OECE[^3] vom 20. Dezember 1957 <br>In Kraft getreten für die Schweiz am 1. Februar 1958 <br>Bestätigt durch Beschluss des Rates der OECD[^4] vom 30. September 1961 <br>Geändert am 23. Februar 1965 und 17. Mai 1972
 
-Teil I
-Art. 1
-a. Hiermit wird im Rahmen der Organisation die «OECD-Agentur für Nuklearenergie» (im folgenden als «Agentur» bezeichnet) gegründet.
-b. Zweck der Agentur ist die Förderung der Entwicklung der Produktion und Verwendung der Kernenergie zu friedlichen Zwecken durch die Mitgliedstaaten mittels
-deren Zusammenarbeit und der gegenseitigen Anpassung der Massnahmen, die auf
-deren innerstaatlichem Bereich aus öffentlicher und privater Initiative ergriffen
-werden.
-Art. 2
-Unter der Aufsicht des Rates werden die der Agentur anvertrauten Aufträge ausgeführt: durch den Direktionsausschuss für Kernenergie (im folgenden als «Direktionsausschuss» bezeichnet); durch die gemäss den folgenden Bestimmungen geschaffenen Organe, die den Direktionsausschuss in seiner Arbeit unterstützen oder
-Aufgaben erfüllen, welche im gemeinsamen Interesse einer Gruppe von Staaten
-liegen; durch das Sekretariat der Agentur.
-Art. 3
-Unter den in den folgenden Bestimmungen und anderen anwendbaren Beschlüssen
-des Rates festgelegten Voraussetzungen ist der Direktionsausschuss zuständig zur
-Behandlung sämtlicher Fragen, die in den Aufgabenbereich der Agentur fallen.
+(Stand am 13. Mai 2014)
 
-AS 1973 215
-1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
-2
-Früher: Europäische Kernenergie-Agentur.
-3
-Organisation für Europäische wirtschaftliche Zusammenarbeit.
-4
-Organisation für wirtschaftliche Zusammenarbeit und Entwicklung (Organisation).
+# Teil I
 
-1
+###### Art. 1
 
-0.732.012
+a. Hiermit wird im Rahmen der Organisation die «OECD‑Agentur für Nuklearenergie» (im folgenden als «Agentur» bezeichnet) gegründet.
 
-Energie
+b. Zweck der Agentur ist die Förderung der Entwicklung der Produktion und Verwendung der Kernenergie zu friedlichen Zwecken durch die Mitgliedstaaten mittels deren Zusammenarbeit und der gegenseitigen Anpassung der Massnahmen, die auf deren innerstaatlichem Bereich aus öffentlicher und privater Initiative ergriffen werden.
 
-Art. 4
-a. Die Agentur hat nach Möglichkeit die Angleichung und die gegenseitige Anpassung der Programme und Pläne der Mitgliedstaaten für die Entwicklung von Forschung und Industrie auf dem Gebiet der Produktion und der Verwendung der Kernenergie zu friedlichen Zwecken zu fördern; hierbei berücksichtigt sie die vom
-Beratenden Ausschuss für Energie angestellten Schätzungen über den zukünftigen
-Energieverbrauch und Energieanfall.
+###### Art. 2
+
+Unter der Aufsicht des Rates werden die der Agentur anvertrauten Aufträge ausgeführt: durch den Direktionsausschuss für Kernenergie (im folgenden als «Direktionsausschuss» bezeichnet); durch die gemäss den folgenden Bestimmungen geschaffenen Organe, die den Direktionsausschuss in seiner Arbeit unterstützen oder Aufgaben erfüllen, welche im gemeinsamen Interesse einer Gruppe von Staaten liegen; durch das Sekretariat der Agentur.
+
+###### Art. 3
+
+Unter den in den folgenden Bestimmungen und anderen anwendbaren Beschlüssen des Rates festgelegten Voraussetzungen ist der Direktionsausschuss zuständig zur Behandlung sämtlicher Fragen, die in den Aufgabenbereich der Agentur fallen.
+
+###### Art. 4
+
+a. Die Agentur hat nach Möglichkeit die Angleichung und die gegenseitige Anpassung der Programme und Pläne der Mitgliedstaaten für die Entwicklung von Forschung und Industrie auf dem Gebiet der Produktion und der Verwendung der Kernenergie zu friedlichen Zwecken zu fördern; hierbei berücksichtigt sie die vom Beratenden Ausschuss für Energie angestellten Schätzungen über den zukünftigen Energieverbrauch und Energieanfall.
+
 b. Zu diesem Zwecke werden die Mitgliedstaaten, sofern dies vom Direktionsausschuss beschlossen wird, unter den von ihm festgelegten Voraussetzungen eingeladen,
-i)
 
-der Agentur in regelmässigen Abständen ihre nationalen oder gemeinsamen
-Programme oder Schätzungen wie auch sämtliche zweckdienlichen Auskünfte über die bei deren Verwirklichung erreichten Fortschritte mitzuteilen,
+- i) der Agentur in regelmässigen Abständen ihre nationalen oder gemeinsamen Programme oder Schätzungen wie auch sämtliche zweckdienlichen Auskünfte über die bei deren Verwirklichung erreichten Fortschritte mitzuteilen,
+- ii) der Agentur ihre Pläne aus staatlicher oder privater Initiative mitzuteilen.
 
-ii)
+c. Die Programme und Pläne werden durch den Direktionsausschuss gemäss einem von ihm festzulegenden Verfahren geprüft. Der Direktionsausschuss darf den betreffenden Staaten gegenüber seine diesbezügliche Meinung äussern, was insbesondere in der Form von Empfehlungen geschehen kann.
 
-der Agentur ihre Pläne aus staatlicher oder privater Initiative mitzuteilen.
+###### Art. 5
 
-c. Die Programme und Pläne werden durch den Direktionsausschuss gemäss einem
-von ihm festzulegenden Verfahren geprüft. Der Direktionsausschuss darf den betreffenden Staaten gegenüber seine diesbezügliche Meinung äussern, was insbesondere
-in der Form von Empfehlungen geschehen kann.
-Art. 5
-a. Die Agentur hat gegebenenfalls auf die Errichtung von Gemeinschaftsunternehmen für die Produktion und Verwendung der Kernenergie zu friedlichen Zwecken
-hinzuwirken; sie hat sich dabei zu bemühen, die Teilnahme einer grösstmöglichen
-Anzahl von Staaten zu sichern.
-b. Hat eine Gruppe von Mitglied- oder assoziierten Staaten die Absicht, ein Gemeinschaftsunternehmen zu bilden, so können diese Staaten vereinbaren, die hierzu
-notwendigen Arbeiten im Rahmen der Organisation, aber auf ihre eigene Rechnung,
-durchzuführen. Auf die Haltung der übrigen Mitgliedstaaten brauchen sie dabei
-keine Rücksicht zu nehmen. Die Arbeits- oder Studiengruppen, die gemäss diesem
-Artikel gebildet werden, haben den Direktionsausschuss über den Gang und die
-Ergebnisse ihrer Arbeiten auf dem laufenden zu halten.
-c. Im Falle der Errichtung von Gemeinschaftsunternehmen auf Anregung oder mit
-Hilfe der Agentur
+a. Die Agentur hat gegebenenfalls auf die Errichtung von Gemeinschaftsunternehmen für die Produktion und Verwendung der Kernenergie zu friedlichen Zwecken hinzuwirken; sie hat sich dabei zu bemühen, die Teilnahme einer grösstmöglichen Anzahl von Staaten zu sichern.
 
-2
+b. Hat eine Gruppe von Mitglied‑ oder assoziierten Staaten die Absicht, ein Gemeinschaftsunternehmen zu bilden, so können diese Staaten vereinbaren, die hierzu notwendigen Arbeiten im Rahmen der Organisation, aber auf ihre eigene Rechnung, durchzuführen. Auf die Haltung der übrigen Mitgliedstaaten brauchen sie dabei keine Rücksicht zu nehmen. Die Arbeits‑ oder Studiengruppen, die gemäss diesem Artikel gebildet werden, haben den Direktionsausschuss über den Gang und die Ergebnisse ihrer Arbeiten auf dem laufenden zu halten.
 
-i)
+c. Im Falle der Errichtung von Gemeinschaftsunternehmen auf Anregung oder mit Hilfe der Agentur
 
-übt der Direktionsausschuss oder, gegebenenfalls, eine nur aus den Vertretern der an dem Unternehmen beteiligten Staaten bestehende Gruppe des Direktionsausschusses diejenigen Kompetenzen aus, die der Agentur gemäss
-den Verträgen allenfalls übertragen werden, durch welche die in Frage stehenden Gemeinschaftsunternehmen gegründet worden sind;
+- i) übt der Direktionsausschuss oder, gegebenenfalls, eine nur aus den Vertretern der an dem Unternehmen beteiligten Staaten bestehende Gruppe des Direktionsausschusses diejenigen Kompetenzen aus, die der Agentur gemäss den Verträgen allenfalls übertragen werden, durch welche die in Frage stehenden Gemeinschaftsunternehmen gegründet worden sind;
+- ii) haben die Gemeinschaftsunternehmen dem Direktionsausschuss jährlich über ihre Lage und Entwicklung Bericht zu erstatten;
+- iii) hat der Direktionsausschuss die das gemeinsame Interesse berührenden Fragen zu prüfen, welche durch das Bestehen von Gemeinschaftsunternehmen aufgeworfen werden könnten, um den Regierungen gegebenenfalls zweckdienliche Massnahmen vorzuschlagen;
+- iv) müssen die im Hinblick auf die Schaffung von Gemeinschaftsunternehmen geschlossenen Verträge Bestimmungen enthalten, die den am Gemeinschaftsunternehmen nicht beteiligten Mitgliedstaaten oder Gruppen von Mitgliedstaaten erlauben, dem Gemeinschaftsunternehmen später beizutreten oder an den Ergebnissen dessen Tätigkeit teilzunehmen.
 
-ii)
+###### Art. 6
 
-haben die Gemeinschaftsunternehmen dem Direktionsausschuss jährlich
-über ihre Lage und Entwicklung Bericht zu erstatten;
+a. Die Agentur hat nach Kräften die Bemühungen um eine regelmässige Versorgung der Gemeinschaftsunternehmen wie der Mitgliedstaaten mit den zur Durchführung ihrer Programme auf dem Gebiete der Kernenergie notwendigen Rohstoffen zu unterstützen.
 
-OECD – Agentur für Nuklearenergie – Satzung
+b. Zu diesem Zwecke hat die Agentur gegebenenfalls auf den Abschluss von Verträgen zur Lieferung dieser Rohstoffe, auch seitens Drittstaaten, hinzuwirken. Diese Verträge werden entweder von der Organisation gemäss Artikel 5*c* des Übereinkommens vom 14. Dezember 1960[^5] [^6] oder durch die Mitgliedstaaten geschlossen. Der Direktionsausschuss übt die Kompetenzen aus, die diese Verträge der Organisation allenfalls übertragen.
 
-0.732.012
+###### Art. 7
 
-iii) hat der Direktionsausschuss die das gemeinsame Interesse berührenden Fragen zu prüfen, welche durch das Bestehen von Gemeinschaftsunternehmen
-aufgeworfen werden könnten, um den Regierungen gegebenenfalls zweckdienliche Massnahmen vorzuschlagen;
-iv) müssen die im Hinblick auf die Schaffung von Gemeinschaftsunternehmen
-geschlossenen Verträge Bestimmungen enthalten, die den am Gemeinschaftsunternehmen nicht beteiligten Mitgliedstaaten oder Gruppen von
-Mitgliedstaaten erlauben, dem Gemeinschaftsunternehmen später beizutreten
-oder an den Ergebnissen dessen Tätigkeit teilzunehmen.
-Art. 6
-a. Die Agentur hat nach Kräften die Bemühungen um eine regelmässige Versorgung
-der Gemeinschaftsunternehmen wie der Mitgliedstaaten mit den zur Durchführung
-ihrer Programme auf dem Gebiete der Kernenergie notwendigen Rohstoffen zu
-unterstützen.
-b. Zu diesem Zwecke hat die Agentur gegebenenfalls auf den Abschluss von Verträgen zur Lieferung dieser Rohstoffe, auch seitens Drittstaaten, hinzuwirken. Diese
-Verträge werden entweder von der Organisation gemäss Artikel 5c des Übereinkommens vom 14. Dezember 19605 6 oder durch die Mitgliedstaaten geschlossen.
-Der Direktionsausschuss übt die Kompetenzen aus, die diese Verträge der Organisation allenfalls übertragen.
-Art. 7
-a. Die Agentur hat gemeinsam mit dem Handelsausschuss7 alle diejenigen Massnahmen zu prüfen, mit denen sich eine möglichst weitgehende Liberalisierung des
-internationalen Handels mit den für die Produktion und Verwendung der Kernenergie zu friedlichen Zwecken notwendigen Erzeugnissen erreichen lässt.
-b. Der Direktionsausschuss hat insbesondere diejenigen Kompetenzen auszuüben,
-die ihm auf diesem Bereiche vom Rat übertragen werden.
-Art. 8
-a. Eine Sicherheitskontrolle ist einzusetzen, die gewährleisten soll, dass die Gemeinschaftsunternehmen sowie Materialien, Ausrüstungen oder Dienstleistungen,
-die durch die Agentur oder unter ihrer Aufsicht geliefert oder zur Verfügung gestellt
-werden, keinen militärischen Zwecken dienen.
-b. Die Sicherheitskontrolle kann auf Wunsch der betreffenden Parteien auf jede
-zweiseitige oder mehrseitige Vereinbarung oder auf Wunsch eines Mitgliedstaates
-auf die gesamte Tätigkeit dieses Landes auf dem Gebiet der Kernenergie ausgedehnt
-werden.
+a. Die Agentur hat gemeinsam mit dem Handelsausschuss[^7] alle diejenigen Massnahmen zu prüfen, mit denen sich eine möglichst weitgehende Liberalisierung des internationalen Handels mit den für die Produktion und Verwendung der Kernenergie zu friedlichen Zwecken notwendigen Erzeugnissen erreichen lässt.
 
-5
-6
-7
+b. Der Direktionsausschuss hat insbesondere diejenigen Kompetenzen auszuüben, die ihm auf diesem Bereiche vom Rat übertragen werden.
 
-SR 0.970.4
-AS 1974 997
-AS 1974 997
+###### Art. 8
 
-3
+a. Eine Sicherheitskontrolle ist einzusetzen, die gewährleisten soll, dass die Gemeinschaftsunternehmen sowie Materialien, Ausrüstungen oder Dienstleistungen, die durch die Agentur oder unter ihrer Aufsicht geliefert oder zur Verfügung gestellt werden, keinen militärischen Zwecken dienen.
 
-0.732.012
+b. Die Sicherheitskontrolle kann auf Wunsch der betreffenden Parteien auf jede zweiseitige oder mehrseitige Vereinbarung oder auf Wunsch eines Mitgliedstaates auf die gesamte Tätigkeit dieses Landes auf dem Gebiet der Kernenergie ausgedehnt werden.
 
-Energie
+c. Die Organisation dieser Sicherheitskontrolle und die Kompetenzen, die der Agentur zu deren Ausübung einzuräumen sind, sind durch ein besonderes Übereinkommen über die Sicherheitskontrolle[^8] zu regeln.
 
-c. Die Organisation dieser Sicherheitskontrolle und die Kompetenzen, die der
-Agentur zu deren Ausübung einzuräumen sind, sind durch ein besonderes Übereinkommen über die Sicherheitskontrolle8 zu regeln.
-Art. 9
-a. Die Agentur hat die Entwicklung der Forschung auf dem Gebiete der Produktion
-und Verwendung der Kernenergie zu friedlichen Zwecken in den Mitgliedstaaten zu
-fördern.
-b. Zu diesem Zwecke hat sie gegebenenfalls auf den Abschluss von Verträgen über
-die gemeinsame Benützung von den durch die Mitgliedstaaten erstellten Forschungsanstalten sowie die Errichtung von gemeinschaftlichen Forschungsanstalten
-unter den Voraussetzungen von Artikel 5 dieser Statuten hinzuwirken.
-c. Die Agentur hat den Austausch von wissenschaftlichen und technischen Informationen über ihr Tätigkeitsgebiet zwischen den Mitglied- und assoziierten Staaten zu
-fördern.
-Art. 10
-a. Die Agentur hat die Entwicklung des Unterrichtswesens auf dem Gebiete der
-Kernenergie in den Mitgliedstaaten zu fördern und auf diese Weise mitzuhelfen,
-dass der Nachfrage nach wissenschaftlichem und technischem Personal auf diesem
-Bereich wirksam begegnet werden kann.
-b. Zu diesem Zwecke ergreift der Direktionsausschuss Massnahmen, die auf der
-Grundlage der Zusammenarbeit zwischen den Mitglied- und assoziierten Staaten
-erlauben,
-i)
+###### Art. 9
 
-die Ausbildungsmöglichkeiten, die im Rahmen der in diesen Staaten vorhandenen öffentlichen und privaten Einrichtungen gegeben sind, voll auszunützen und sie weiter auszubauen;
+a. Die Agentur hat die Entwicklung der Forschung auf dem Gebiete der Produktion und Verwendung der Kernenergie zu friedlichen Zwecken in den Mitgliedstaaten zu fördern.
 
-ii)
+b. Zu diesem Zwecke hat sie gegebenenfalls auf den Abschluss von Verträgen über die gemeinsame Benützung von den durch die Mitgliedstaaten erstellten Forschungsanstalten sowie die Errichtung von gemeinschaftlichen Forschungsanstalten unter den Voraussetzungen von Artikel 5 dieser Statuten hinzuwirken.
 
-auf internationaler Ebene Möglichkeiten für die ergänzende Ausbildung von
-Professoren, Studenten oder Ingenieuren zu schaffen, soweit sich dies als
-notwendig erweist.
+c. Die Agentur hat den Austausch von wissenschaftlichen und technischen Informationen über ihr Tätigkeitsgebiet zwischen den Mitglied‑ und assoziierten Staaten zu fördern.
 
-Art. 11
-a. Die Agentur hat die Gesetzgebung der Mitgliedstaaten auf dem Gebiet der Kernenergie zu fördern und darauf hinzuwirken, dass die rechtlichen Bestimmungen der
-Mitgliedstaaten auf diesem Gebiet einander angeglichen werden. Dies gilt insbesondere hinsichtlich folgender Gegenstände:
-i)
+###### Art. 10
 
-Gesundheitsschutz und Unfallverhütung in der Atomindustrie;
+a. Die Agentur hat die Entwicklung des Unterrichtswesens auf dem Gebiete der Kernenergie in den Mitgliedstaaten zu fördern und auf diese Weise mitzuhelfen, dass der Nachfrage nach wissenschaftlichem und technischem Personal auf diesem Bereich wirksam begegnet werden kann.
 
-ii)
+b. Zu diesem Zwecke ergreift der Direktionsausschuss Massnahmen, die auf der Grundlage der Zusammenarbeit zwischen den Mitglied‑ und assoziierten Staaten erlauben,
 
-zivilrechtliche Haftpflicht und Versicherung gegen die mit den Kernumwandlungsprozessen verbundenen Risiken;
+- i) die Ausbildungsmöglichkeiten, die im Rahmen der in diesen Staaten vorhandenen öffentlichen und privaten Einrichtungen gegeben sind, voll auszunützen und sie weiter auszubauen;
+- ii) auf internationaler Ebene Möglichkeiten für die ergänzende Ausbildung von Professoren, Studenten oder Ingenieuren zu schaffen, soweit sich dies als notwendig erweist.
 
-iii) Massnahmen zur bestmöglichen Ausnützung der patentierten Erfindungen.
-8
+###### Art. 11
 
-4
+a. Die Agentur hat die Gesetzgebung der Mitgliedstaaten auf dem Gebiet der Kernenergie zu fördern und darauf hinzuwirken, dass die rechtlichen Bestimmungen der Mitgliedstaaten auf diesem Gebiet einander angeglichen werden. Dies gilt insbesondere hinsichtlich folgender Gegenstände:
 
-SR 0.732.021
-
-OECD – Agentur für Nuklearenergie – Satzung
-
-0.732.012
+- i) Gesundheitsschutz und Unfallverhütung in der Atomindustrie;
+- ii) zivilrechtliche Haftpflicht und Versicherung gegen die mit den Kernumwandlungsprozessen verbundenen Risiken;
+- iii) Massnahmen zur bestmöglichen Ausnützung der patentierten Erfindungen.
 
 b. Zu diesem Zwecke hat der Direktionsausschuss
-i)
 
-sobald als möglich gemeinsame Grundsätze aufzustellen, die den landesrechtlichen Gesetzen und Verordnungen zugrunde gelegt werden können;
-diese Grundsätze hat er den Mitgliedstaaten zwecks Übernahme in das Landesrecht vorzulegen;
+- i) sobald als möglich gemeinsame Grundsätze aufzustellen, die den landesrechtlichen Gesetzen und Verordnungen zugrunde gelegt werden können; diese Grundsätze hat er den Mitgliedstaaten zwecks Übernahme in das Landesrecht vorzulegen;
+- ii) die Schaffung der erforderlichen gemeinsamen Ämter, insbesondere für den Gesundheitsschutz und die Unfallverhütung in der Atomindustrie, durch die interessierten Mitgliedstaaten zu fördern.
 
-ii)
+# Teil II
 
-die Schaffung der erforderlichen gemeinsamen Ämter, insbesondere für den
-Gesundheitsschutz und die Unfallverhütung in der Atomindustrie, durch die
-interessierten Mitgliedstaaten zu fördern.
+###### Art. 12
 
-Teil II
-Art. 12
-a. Der Direktionsausschuss setzt sich aus den Vertretern der Regierungen aller
-Mitgliedstaaten der Organisation zusammen, welche an diesem Beschluss mitgewirkt haben.
-b.9 Die Regierung der Vereinigten Staaten von Amerika ist eingeladen, an den
-Arbeiten der Agentur teilzunehmen.
-Art. 13
+a. Der Direktionsausschuss setzt sich aus den Vertretern der Regierungen aller Mitgliedstaaten der Organisation zusammen, welche an diesem Beschluss mitgewirkt haben.
+
+b.[^9] Die Regierung der Vereinigten Staaten von Amerika ist eingeladen, an den Arbeiten der Agentur teilzunehmen.
+
+###### Art. 13
+
 a. Aus seinen Mitgliedern ernennt der Direktionsausschuss alljährlich einen Präsidenten und mehrere Vizepräsidenten. Er legt seine Geschäftsordnung selber fest.
-b. Über alle Fragen, die in seinen Zuständigkeitsbereich fallen, kann der Direktionsausschuss den Mitgliedstaaten gegenüber seine Meinung äussern, insbesondere in
-Form von Empfehlungen.
-c. Wenn immer für die Regierungen verbindliche Beschlüsse gefasst werden müssen, welche die dem Direktionsausschuss auf dem in Frage stehenden Gebiet übertragene Zuständigkeit überschreiten, so hat dieser dem Rat entsprechende Anträge
-zu unterbreiten.
+
+b. Über alle Fragen, die in seinen Zuständigkeitsbereich fallen, kann der Direktionsausschuss den Mitgliedstaaten gegenüber seine Meinung äussern, insbesondere in Form von Empfehlungen.
+
+c. Wenn immer für die Regierungen verbindliche Beschlüsse gefasst werden müssen, welche die dem Direktionsausschuss auf dem in Frage stehenden Gebiet übertragene Zuständigkeit überschreiten, so hat dieser dem Rat entsprechende Anträge zu unterbreiten.
+
 d. Der Direktionsausschuss erstattet dem Rat alljährlich über seine Geschäftsführung und über die Lage sowie die Zukunftsaussichten der Atomindustrie den Mitgliedstaaten Bericht.
-Art. 14
-a. Allfällige abweichende Meinungen müssen in die vom Direktionsausschuss
-beschlossenen Berichte und Anträge aufgenommen werden.
+
+###### Art. 14
+
+a. Allfällige abweichende Meinungen müssen in die vom Direktionsausschuss beschlossenen Berichte und Anträge aufgenommen werden.
+
 b. Die Beschlüsse, Meinungsäusserungen oder Empfehlungen des Direktionsausschusses gelten als angenommen, wenn dessen anwesende und abstimmende Mitglieder mit ihnen einverstanden sind.
-9
 
-Fassung gemäss Beschluss des Rates der OECD vom 9. Mai 1975, in Kraft seit
-1. April 1975 (AS 1977 166).
+c. Die Beschlüsse des Direktionsausschusses über die Tagesordnung, anzustellende Studien, die Schaffung von Arbeitsgruppen und die Zustellung von Fragebogen an die Mitgliedstaaten gelten als angenommen, wenn ihnen die Mehrheit der anwesenden Mitglieder des Direktionsausschusses zustimmt.
 
-5
+d. Für die Regierungen verbindliche Beschlüsse, die vom Direktionsausschuss im Rahmen der ihm übertragenen Zuständigkeit gefasst worden sind, verpflichten nur diejenigen Staaten, die ihnen zugestimmt haben.
 
-0.732.012
+###### Art. 15
 
-Energie
+a. Der Direktionsausschuss kann die von ihm als notwendig erachteten Arbeitsausschüsse und ‑gruppen bilden, um sich von ihnen bei der Durchführung seiner Aufgaben unterstützen zu lassen; er kann sie auch mit der Durchführung jeder Aufgabe im Bereich des Zweckes der Agentur beauftragen.
 
-c. Die Beschlüsse des Direktionsausschusses über die Tagesordnung, anzustellende
-Studien, die Schaffung von Arbeitsgruppen und die Zustellung von Fragebogen an
-die Mitgliedstaaten gelten als angenommen, wenn ihnen die Mehrheit der anwesenden Mitglieder des Direktionsausschusses zustimmt.
-d. Für die Regierungen verbindliche Beschlüsse, die vom Direktionsausschuss im
-Rahmen der ihm übertragenen Zuständigkeit gefasst worden sind, verpflichten nur
-diejenigen Staaten, die ihnen zugestimmt haben.
-Art. 15
-a. Der Direktionsausschuss kann die von ihm als notwendig erachteten Arbeitsausschüsse und -gruppen bilden, um sich von ihnen bei der Durchführung seiner Aufgaben unterstützen zu lassen; er kann sie auch mit der Durchführung jeder Aufgabe
-im Bereich des Zweckes der Agentur beauftragen.
-b. Zum Studium von Fragen oder zur Durchführung von Aufgaben, welche eine
-Gruppe von Mitglied- oder assoziierten Staaten betreffen, können unter den Voraussetzungen von Artikel 5 dieser Statuten oder gemäss Beschluss des Rates Organe
-geschaffen werden, deren Zusammensetzung sich auf die betreffenden Staaten
-beschränkt. Besondere Ausgaben, die aus der Tätigkeit dieser Organe erwachsen,
-wie Studienkosten oder Expertenhonorare, haben die daran interessierten Staaten
-allein zu tragen.
-Art. 16
+b. Zum Studium von Fragen oder zur Durchführung von Aufgaben, welche eine Gruppe von Mitglied‑ oder assoziierten Staaten betreffen, können unter den Voraussetzungen von Artikel 5 dieser Statuten oder gemäss Beschluss des Rates Organe geschaffen werden, deren Zusammensetzung sich auf die betreffenden Staaten beschränkt. Besondere Ausgaben, die aus der Tätigkeit dieser Organe erwachsen, wie Studienkosten oder Expertenhonorare, haben die daran interessierten Staaten allein zu tragen.
+
+###### Art. 16
+
 a. Der Direktionsausschuss erfüllt seine Aufgabe in Verbindung mit den zuständigen Organen der Organisation.
-b. Der Direktionsausschuss hat diese Organe in allen Fragen zu begrüssen, die deren
-Zuständigkeit berühren. Diese Organe haben ihrerseits den Direktionsausschuss in
-jeder sie beschäftigenden Frage der Produktion und Verwendung der Kernenergie zu
-friedlichen Zwecken zu begrüssen.
-Art. 17
-a. Der Direktionsausschuss und seine Hilfsorgane werden in ihrer Arbeit durch das
-Sekretariat der Agentur unterstützt, das als Abteilung des Sekretariates der Organisation eingerichtet wird.
-b. Die aus der Tätigkeit der Agentur erwachsenden Ausgaben werden durch das
-Budget der Organisation gedeckt. Zu diesem Zwecke bereitet der Direktionsausschuss alljährlich einen Voranschlag der Ausgaben vor, welcher dem Rat zur Genehmigung zu unterbreiten ist.
-c. Die Ausgaben der Agentur, die einer besonderen finanziellen Regelung unterstehen, sind in einem getrennten Voranschlag anzuführen. Diejenigen Staaten, die zur
-Deckung dieser Ausgaben nicht beitragen, haben sich bei der Genehmigung des
-entsprechenden Titels des Budgets ihrer Stimme zu enthalten.
 
-6
+b. Der Direktionsausschuss hat diese Organe in allen Fragen zu begrüssen, die deren Zuständigkeit berühren. Diese Organe haben ihrerseits den Direktionsausschuss in jeder sie beschäftigenden Frage der Produktion und Verwendung der Kernenergie zu friedlichen Zwecken zu begrüssen.
 
-OECD – Agentur für Nuklearenergie – Satzung
+###### Art. 17
 
-0.732.012
+a. Der Direktionsausschuss und seine Hilfsorgane werden in ihrer Arbeit durch das Sekretariat der Agentur unterstützt, das als Abteilung des Sekretariates der Organisation eingerichtet wird.
 
-Art. 18
-a. Bei der Durchführung seiner Aufgaben hat der Direktionsausschuss die von den
-anderen einschlägigen internationalen Organisationen unternommenen Arbeiten zu
-berücksichtigen und, soweit immer möglich, diese Organisationen zur Mitarbeit
-aufzufordern.
-b. Im Einvernehmen mit dem Rat tritt der Direktionsausschuss mit den an den
-Fragen der Atomenergie interessierten internationalen staatlichen Organisationen in
-Verbindung.
-c. Der Direktionsausschuss kann im Rahmen der durch den Rat genehmigten Beschlüsse oder Vereinbarungen mit den einschlägigen nichtstaatlichen internationalen
-Organisationen in Verbindung treten.
-Art. 19
-a. Die Bestimmungen dieses Beschlusses berühren in keiner Weise die Rechte und
-Pflichten, die auf Grund der Verträge bestehen, welche die an diesem Beschluss
-teilnehmenden Regierungen vor ihm abgeschlossen haben.
-b. Dieser Beschluss berührt die Ausübung der der Europäischen Gemeinschaft für
-Atomenergie (EURATOM) durch den in Rom am 25. März 1957 geschlossenen
-Vertrag übertragenen Kompetenzen in keiner Weise. Die Agentur stellt mit der
-Europäischen Gemeinschaft für Atomenergie eine enge Zusammenarbeit her, deren
-Einzelheiten durch Vereinbarung zu regeln sind.
-Art. 20
-a.10 Teilnehmerstaaten sind diejenigen Staaten, deren Regierung an diesem Beschluss mitwirkt. Die Vereinigten Staaten von Amerika haben die Stellung eines
-assoziierten Staates.
-b. Jede Regierung, die bei diesem Beschluss mitwirkt, kann dessen Geltung für sich
-dadurch aufheben, dass sie unter Einhaltung einer Kündigungsfrist von 12 Monaten
-dem Generalsekretär der Organisation diesen Willen erklärt.
+b. Die aus der Tätigkeit der Agentur erwachsenden Ausgaben werden durch das Budget der Organisation gedeckt. Zu diesem Zwecke bereitet der Direktionsausschuss alljährlich einen Voranschlag der Ausgaben vor, welcher dem Rat zur Genehmigung zu unterbreiten ist.
+
+c. Die Ausgaben der Agentur, die einer besonderen finanziellen Regelung unterstehen, sind in einem getrennten Voranschlag anzuführen. Diejenigen Staaten, die zur Deckung dieser Ausgaben nicht beitragen, haben sich bei der Genehmigung des entsprechenden Titels des Budgets ihrer Stimme zu enthalten.
+
+###### Art. 18
+
+a. Bei der Durchführung seiner Aufgaben hat der Direktionsausschuss die von den anderen einschlägigen internationalen Organisationen unternommenen Arbeiten zu berücksichtigen und, soweit immer möglich, diese Organisationen zur Mitarbeit aufzufordern.
+
+b. Im Einvernehmen mit dem Rat tritt der Direktionsausschuss mit den an den Fragen der Atomenergie interessierten internationalen staatlichen Organisationen in Verbindung.
+
+c. Der Direktionsausschuss kann im Rahmen der durch den Rat genehmigten Beschlüsse oder Vereinbarungen mit den einschlägigen nichtstaatlichen internationalen Organisationen in Verbindung treten.
+
+###### Art. 19
+
+a. Die Bestimmungen dieses Beschlusses berühren in keiner Weise die Rechte und Pflichten, die auf Grund der Verträge bestehen, welche die an diesem Beschluss teilnehmenden Regierungen vor ihm abgeschlossen haben.
+
+b. Dieser Beschluss berührt die Ausübung der der Europäischen Gemeinschaft für Atomenergie (EURATOM) durch den in Rom am 25. März 1957 geschlossenen Vertrag übertragenen Kompetenzen in keiner Weise. Die Agentur stellt mit der Europäischen Gemeinschaft für Atomenergie eine enge Zusammenarbeit her, deren Einzelheiten durch Vereinbarung zu regeln sind.
+
+###### Art. 20
+
+a.[^10] Teilnehmerstaaten sind diejenigen Staaten, deren Regierung an diesem Beschluss mitwirkt. Die Vereinigten Staaten von Amerika haben die Stellung eines assoziierten Staates.
+
+b. Jede Regierung, die bei diesem Beschluss mitwirkt, kann dessen Geltung für sich dadurch aufheben, dass sie unter Einhaltung einer Kündigungsfrist von 12 Monaten dem Generalsekretär der Organisation diesen Willen erklärt.
+
 c. Der vorerwähnte Beschluss des Rates vom 18. Juli 1956 wird hiermit aufgehoben.
-Art. 2111
-Die Bestimmungen des Zusatzprotokolls Nr. 1 zu dem Übereinkommen über die
-Organisation für Wirtschaftliche Zusammenarbeit und Entwicklung12 finden Anwendung auf die Vertretung der Europäischen Atomgemeinschaft (Euratom) in der
-Agentur und ihrem Direktionsausschuss sowie auf die Teilnahme der Kommission
 
-10
-11
-12
+###### Art. 21[^11]
 
-Fassung gemäss Beschluss des Rates der OECD vom 9. Mai 1975, in Kraft seit
-1. April 1975 (AS 1977 166).
-AS 1974 997
-SR 0.970.4
+Die Bestimmungen des Zusatzprotokolls Nr. 1 zu dem Übereinkommen über die Organisation für Wirtschaftliche Zusammenarbeit und Entwicklung[^12] finden Anwendung auf die Vertretung der Europäischen Atomgemeinschaft (Euratom) in der Agentur und ihrem Direktionsausschuss sowie auf die Teilnahme der Kommission der genannten Gemeinschaft an den Arbeiten der Agentur und ihres Direktionsausschusses.
 
-7
+###### Art. 22[^13]
 
-0.732.012
-
-Energie
-
-der genannten Gemeinschaft an den Arbeiten der Agentur und ihres Direktionsausschusses.
-Art. 2213
 Dieser Beschluss tritt am 1. Februar 1958 in Kraft.
 
-Geltungsbereich am 23. September 200914
-Teilnehmerstaaten:
-Australien
-Belgien
-Deutschland
-Dänemark
-Finnland
-Frankreich
-Griechenland
-Irland
-Island
-Italien
-Japan
-Kanada
-Korea (Süd-)
-Luxemburg
+Geltungsbereich am 13. Mai 2014
 
-Mexiko
-Niederlande
-Norwegen
-Österreich
-Portugal
-Schweden
-Schweiz
-Slowakei
-Slowenien
-Spanien
-Türkei
-Ungarn
-Vereinigtes Königreich
+# Teilnehmerstaaten:
 
-Assoziierte Staaten
-Vereinigte Staaten von Amerika
+| Australien | Niederlande |
+|---|---|
+| Belgien | Norwegen |
+| Deutschland | Österreich |
+| Dänemark | Polen |
+| Finnland | Portugal |
+| Frankreich | Russland |
+| Griechenland | Schweden |
+| Irland | Schweiz |
+| Island | Slowakei |
+| Italien | Slowenien |
+| Japan | Spanien |
+| Kanada | Türkei |
+| Korea (Süd-) | Ungarn |
+| Luxemburg | Vereinigtes Königreich |
+| Mexiko | Vereinigte Staaten |
 
-13
-14
-
-8
-
-AS 1974 997
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+[^1]: Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung.
+[^2]: Früher: Europäische Kernenergie‑Agentur.
+[^3]: Organisation für Europäische wirtschaftliche Zusammenarbeit.
+[^4]: Organisation für wirtschaftliche Zusammenarbeit und Entwicklung (Organisation).
+[^5]: SR 0.970.4
+[^6]: AS 1974 997
+[^7]: AS 1974 997
+[^8]: SR 0.732.021
+[^9]: Fassung gemäss Beschluss des Rates der OECD vom 9. Mai 1975, in Kraft seit 1. April 1975 (AS 1977 166).
+[^10]: Fassung gemäss Beschluss des Rates der OECD vom 9. Mai 1975, in Kraft seit 1. April 1975 (AS 1977 166).
+[^11]: AS 1974 997
+[^12]: SR 0.970.4
+[^13]: AS 1974 997
