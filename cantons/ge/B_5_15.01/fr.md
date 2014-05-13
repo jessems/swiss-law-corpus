@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.01"
 title: "Règlement d’application de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers"
 lang: "fr"
-version: "2013-12-18"
-source: "https://www.lexfind.ch/tolv/171031/fr"
+version: "2014-05-14"
+source: "https://www.lexfind.ch/tolv/171032/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31000"
 format: "pdf"
 ---
@@ -132,7 +132,8 @@ Art. 11C(22) Rémunération complémentaire
 En application de l'article 9, alinéa 2, de la loi, le chef du département, agissant d'entente avec l'office du personnel, ou le conseil d'administration de l'établissement, peut allouer à des
 membres du personnel chargés, pour une période déterminée, de tâches supplémentaires ou exceptionnelles clairement identifiées une indemnité spéciale destinée à compenser le
 surcroît de temps et d'efforts consacrés à ces activités. Cette indemnité exclut la prise en considération d'heures supplémentaires ou toute autre forme de compensation.
-Art. 11D(32)Indemnités pour service de nuit, le samedi, le dimanche et les jours fériés
+Art. 11D(32)Indemnités pour service de nuit, le samedi, le dimanche
+et les jours fériés
 1 Le travail accompli le samedi, le dimanche, les jours fériés ou la nuit, c'est‑à-dire entre 19 h et 6 h, en référence à l'article 7, alinéa 4, du règlement d'application de la loi générale
 relative au personnel de l'administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 24 février 1999, donne droit à des indemnités.
 2 Le montant de ces indemnités est fixé à 7,55 F (valeur 2011) par heure.
@@ -219,10 +220,9 @@ N°
 
 1.
 
-Fonction /
-
 UO libellé
 
+Fonction /
 libellé du poste (33)
 
 Classe de fonction
@@ -265,7 +265,7 @@ Secrétariat général
 
 Directeur général des greffes
 
-27(33)
+29(43)
 
 Secrétariat général
 
@@ -303,18 +303,25 @@ Directeur
 
 27(41)
 
-2.10 Direction de la Cour de justice
+2.10
+
+Direction de la Cour de justice
 
 Directeur
 
 27(41)
 
-2.11 Direction du Tribunal civil
+2.11
+
+Direction du Tribunal civil
 
 Directeur
 
 27(41)
 
+3.
+
+Département présidentiel(43)
 Secrétariat général
 
 Vice-chancelier
@@ -353,7 +360,7 @@ Chef de service
 
 27(34)
 
-Service communication et information
+Service des affaires extérieures
 
 Directeur
 
@@ -363,12 +370,6 @@ Directeur
 2.5
 2.6
 
-3.
-
-27(41)
-27
-
-Chancellerie
 3.1
 3.2
 3.3
@@ -376,15 +377,31 @@ Chancellerie
 3.5
 3.6
 3.7
-
 3.8
+
+27(41)
+27
 
 27
 29
 
-27(39)
+28(43)
 
+3.9
+3.10
 4.
+
+Direction générale de l’intérieur
+
+Directeur général
+
+29(43)
+
+Office cantonal de la statistique
+
+Directeur
+
+29(43)
 
 Département des finances
 4.1
@@ -411,6 +428,8 @@ Département des finances
 4.21
 4.22
 4.23
+4.24
+4.25
 5.
 
 32
@@ -419,7 +438,7 @@ Secrétariat général
 
 Secrétaire général
 
-AFC – Perception
+AFC – Direction de la perception
 
 Directeur
 
@@ -431,13 +450,13 @@ OPE – Direction administration et finances
 
 Directeur
 
-AFC – Contrôle
+AFC – Direction du contrôle
 
 Directeur
 
 27(31)
 
-AFC – Taxation des personnes physiques
+AFC – Direction des personnes physiques
 
 Directeur
 
@@ -455,95 +474,107 @@ Directeur
 
 27(31)
 
-Office cantonal de la statistique
+AFC – Direction des personnes morales, titres et immobilier
 
 Directeur
 
-29(31)
-
-AFC – Taxation personnes morales, titres et immobilier
-
-Directeur
-
-27(31)
+27(43)
 
 Administration fiscale cantonale
 
 Directeur général
 
-32(31)
+32(43)
 
-DGFE – Trésorerie générale
+DGFE – Direction de la trésorerie générale
 
 Directeur
 
-27(31)
+27(43)
 
 Inspection cantonale des finances
 
 Directeur
 
-30(31)
+30(43)
 
-Unité des systèmes d'information
+Direction de l’organisation et de la sécurité de l’information
 
 Directeur
 
-28(31)
+28(43)
 
 OPE – Secteur santé du personnel de l'Etat
 
 Médecin adjoint B
 
-27(31)
+27(43)
 
 DGFE – Direction de la comptabilité générale de l'Etat
 
 Directeur
 
-28(31)
+28(43)
 
 Office du personnel de l’Etat
 
 Directeur général
 
-32(31)
+32(43)
 
 Direction générale des finances de l’Etat
 
 Directeur général
 
-32(31)
+32(43)
 
 DGFE – Centrale commune d'achats
 
 Directeur
 
-27(31)
+27(43)
 
 Office des poursuites
 
 Préposé
 
-28(31)
+28(43)
 
 Office des faillites
 
 Préposé
 
-28(31)
+28(43)
 
 Secrétariat général
 
 Directeur supports et organisation
 
-28(31)
+28(43)
 
 AFC – Direction du contrôle interne et des services généraux
 
 Directeur
 
-27(39)
+27(43)
+
+Office des bâtiments
+
+Directeur général
+
+29(43)
+
+OBA – Direction de la gestion et valorisation
+
+Directeur
+
+27(43)
+
+AFC – Direction des affaires fiscales
+
+Directeur
+
+27(43)
 
 27
 27
@@ -565,11 +596,6 @@ Département de l'instruction publique, de la culture et du sport (28)
 5.12
 5.13
 5.14
-5.15
-5.16
-5.17
-5.18
-5.19
 
 Secrétariat général
 
@@ -587,11 +613,11 @@ Direction des finances
 
 Directeur
 
-Direction générale de l'office pour l'orientation, la formation professionnelle et continue Directeur général
-Direction des systèmes d'information administratifs et pédagogiques
+Direction générale de l'office pour l'orientation, la formation professionnelle et continue
 
-Directeur
+Directeur général
 
+Direction de l’organisation et de la sécurité de l’information et du service écoles-médias Directeur
 Service de santé de l’enfance et de la jeunesse (38)
 
 Directeur
@@ -612,37 +638,17 @@ Direction générale de l'enseignement postobligatoire
 
 Directeur général
 
-Direction générale du cycle d'orientation (secondaire I)
+Direction générale de l’enseignement obligatoire
 
 Directeur général
 
-Unité d'enseignement supérieur
+Unité des Hautes écoles
 
 Directeur
 
-Secrétariat général
+Unité de l’harmonisation scolaire
 
-Directeur des projets stratégiques
-
-Direction de la logistique
-
-Directeur logistique
-
-Direction générale de l'enseignement primaire
-
-Directeur général
-
-Direction des affaires juridiques
-
-Directeur de l’unité juridique
-
-Direction du contrôle interne et de la gestion des risques
-
-Directeur du contrôle interne
-
-Secrétariat général
-
-Secrétaire adjoint 3
+Directeur
 
 32
 30
@@ -655,18 +661,34 @@ Secrétaire adjoint 3
 27
 28(31)
 30
-30
+31(43)
 27
 32
-27
-30(26)
-27
-27
-27(29)
 
-6.
+Direction générale de l'enseignement obligatoire
 
-Département de la sécurité (35)
+Directeur général adjoint
+
+30(43)
+
+Direction des affaires juridiques
+
+Directeur
+
+27(43)
+
+Direction du contrôle interne et de la gestion des risques
+
+Directeur
+
+27(43)
+
+Secrétariat général
+
+Secrétaire adjoint 3
+
+27(43)
+
 Secrétariat général
 
 Secrétaire général
@@ -701,9 +723,9 @@ Office cantonal de la détention
 
 Directeur général
 
-28(36)
+31(43)
 
-Systèmes d'information et logistique
+Direction de l’organisation, sécurité de l’information et logistique
 
 Directeur
 
@@ -715,144 +737,171 @@ Chef de la police de sécurité internationale – PSI
 
 29(36)
 
-Office cantonal des véhicules
-
-Directeur général
-
-28(36)
-
 Gendarmerie
 
 Commandant remplaçant
 
-27(36)
+27(43)
 
 Police judiciaire
 
 Chef de la police judiciaire remplaçant
 
-27(36)
+27(43)
 
 Corps de police
 
 Chef d’état-major
 
-28(36)
+28(43)
 
 Corps de police
 
 Chef des services généraux – Police
 
-28(36)
+28(43)
 
-Office cantonal de la population
+Office cantonal de la population et des migrations
 
 Directeur général
 
-29(36)
+29(43)
 
 Corps de police
 
 Chef de la police remplaçant
 
-31(36)
+31(43)
 
 Corps de police
 
 Chef de la police judiciaire
 
-29(36)
+29(43)
 
-Direction départementale des finances
+Direction des finances
 
 Directeur
 
-27(36)
-
-Office cantonal de l'énergie
-
-Directeur général
-
-27(36)
+28(43)
 
 Direction générale des systèmes d'information (DGSI)
 
 Directeur général
 
-31(36)
+31(43)
 
-DGSI – Evénements spéciaux et sécurité
-
-Directeur
-
-27(36)
-
-DGSI – Pôle clients
+DGSI – Sécurité de l’information et événements spéciaux
 
 Directeur
 
-27(36)
+27(43)
 
-DGSI – Centre de solutions
+DGSI – Services aux clients
 
 Directeur
 
-27(36)
+27(43)
 
 DGSI – Infrastructures
 
 Directeur
 
-27(36)
+27(43)
 
-DGSI – Services
-
-Directeur
-
-27(36)
-
-DGSI – Administration en ligne
+DGSI – Services à l’utilisateur
 
 Directeur
 
-27(36)
-
-DGSI – Administration et gestion
-
-Directeur
-
-27(36)
+27(43)
 
 Corps de police
 
 Chef des opérations
 
-30(36)
+30(43)
 
 Corps de police
 
 Chef du centre des opérations et planification
 
-27(36)
+27(43)
 
 Office cantonal de la protection de la population et des affaires militaires
 
 Directeur général
 
-29(39)
+29(43)
 
-6.30 Direction juridique
+6.25
 
-Directeur
-
-27(41)
-
-6.31 DGSI – Direction opérationnelle
+Direction juridique
 
 Directeur
 
-28(41)
+27(43)
 
+6.26
+
+DGSI – Direction opérationnelle
+
+Directeur
+
+28(43)
+
+OCIRT
+
+Directeur général
+
+27(43)
+
+Direction générale des affaires économiques
+
+Directeur général
+
+31(43)
+
+Service du commerce – Direction
+
+Directeur
+
+28(43)
+
+6.30
+
+Service de la promotion économique
+
+Directeur
+
+28(43)
+
+6.31
+
+Office cantonal de la détention
+
+Directeur
+
+28(43)
+
+6.32
+
+Office cantonal de la détention
+
+Directeur
+
+27(43)
+
+7.
+
+Département de l’aménagement, du logement et de l’énergie (43)
+
+5.15
+5.16
+5.17
+5.18
+6.
+
+Département de la sécurité et de l’économie (43)
 6.1
 6.2
 6.3
@@ -862,6 +911,7 @@ Directeur
 6.7
 6.8
 6.9
+
 6.10
 6.11
 6.12
@@ -877,22 +927,14 @@ Directeur
 6.22
 6.23
 6.24
-6.25
-6.26
+
 6.27
 6.28
 6.29
 
-7.
-
-Département de l’urbanisme (35)
 7.1
 7.2
 7.3
-7.4
-7.5
-7.6
-7.7
 
 32
 
@@ -906,9 +948,9 @@ Directeur des autorisations de construire
 
 27(35)
 
-Office du logement
+Office cantonal du logement et de la planification foncière
 
-Directeur
+Directeur général
 
 28(35)
 
@@ -920,66 +962,76 @@ Directeur
 
 Office du patrimoine et des sites
 
-Directeur
+Directeur général
 
 28(35)
 
-Office des bâtiments
+Registre foncier
 
 Directeur général
 
-29(35)
-
-Office des bâtiments
-
-Directeur gestion et valorisation
-
-27(35)
-
-7.8
-7.9
-7.10
-7.11
-7.12
-
-Office du registre foncier
-
-Directeur général
-
-28(40)
+28(43)
 
 Office de l'urbanisme
 
-Directeur des grands projets
+Directeur du développement urbain – rive droite
 
-27(35)
+27(43)
 
 Office de l'urbanisme
 
 Directeur planification directrice cantonale et régionale
 
-27(35)
+27(43)
 
 Office de l'urbanisme
 
 Directeur général
 
-30(35)
+30(43)
 
 Office de l'urbanisme
 
-Directeur des missions opérationnelles
+Directeur du développement urbain – rive droite
 
-27(35)
+27(43)
 
-Directeur des plans d'affectation et requêtes
+7.11
 
-27(41)
+Office de l'urbanisme
 
-7.13 Office de l'urbanisme
+Directeur du développement urbain – rive gauche
+
+27(43)
+
+7.12
+
+Office cantonal de l’énergie
+
+Directeur général
+
+27(43)
+
+7.13
+
+Direction de la mensuration officielle
+
+Directeur
+
+27(43)
+
 8.
 
-Département de l'intérieur, de la mobilité et de l'environnement (35)
+Département de l’environnement, des transports et de l’agriculture (43)
+
+7.4
+7.5
+7.6
+7.7
+7.8
+7.9
+7.10
+
 8.1
 8.2
 8.3
@@ -989,7 +1041,6 @@ Département de l'intérieur, de la mobilité et de l'environnement (35)
 8.7
 8.8
 8.9
-
 8.10
 8.11
 8.12
@@ -1001,9 +1052,6 @@ Département de l'intérieur, de la mobilité et de l'environnement (35)
 8.18
 8.19
 8.20
-8.21
-
-8.22
 9.
 
 32
@@ -1012,132 +1060,121 @@ Secrétariat général
 
 Secrétaire général
 
-Direction générale de la mobilité
+Direction générale des transports
 
 Directeur général
 
 30(28)
 
-Direction générale de la mobilité
+Direction générale des transports
 
 Directeur régional secteur Rhône-Arve
 
 27(35)
 
-Direction générale de la mobilité
+Direction générale des transports
 
 Directeur régional secteur Lac-Rhône
 
 27(35)
 
-Direction générale de l’intérieur
-
-Directeur général
-
-29(28)
-
 SG – Service des finances
 
 Directeur
 
-27(28)
+27(43)
 
 Direction générale de la nature et du paysage
 
 Directeur général
 
-28(28)
+28(43)
 
-SG – Service des systèmes d'information et de géomatique
-
-Directeur
-
-27(35)
-
-DGI – Service de la mensuration officielle
+SG – Service de géomatique et de l’organisation de l’information
 
 Directeur
 
-27(28)
+27(43)
 
 Direction générale de l’eau
 
 Directeur général
 
-28(28)
+28(43)
 
 Direction générale de l’agriculture
 
 Directeur général
 
-28(28)
+28(43)
 
-SG – Service des ressources humaines et gestion
-
-Directeur
-
-27(28)
-
-Direction générale de la mobilité
+Direction générale des transports
 
 Directeur planification
 
-27(35)
+27(43)
 
-Direction générale de la mobilité
+Direction générale des transports
 
 Directeur des transports collectifs
 
-27(35)
+27(43)
 
-Direction générale de la mobilité
+Direction générale des transports
 
 Directeur régional secteur Arve-Lac
 
-27(35)
+27(43)
 
 Direction générale de la nature et du paysage
 
 Directeur des espaces naturels
 
-27(35)
+27(43)
 
 Direction générale de l'environnement
 
 Directeur général
 
-29(35)
+29(43)
 
 Service de géologie, sols et déchets
 
 Directeur
 
-27(35)
+27(43)
 
 Direction générale du génie civil
 
 Directeur général
 
-30(35)
+30(43)
 
 Direction générale du génie civil
 
 Directeur de la voirie cantonale
 
-27(35)
+27(43)
 
 Direction générale du génie civil
 
 Directeur
 
+28(43)
+
 Direction générale du génie civil
 
 Directeur
 
-28(35)
-27(35)
+27(43)
 
-Département de la solidarité et de l’emploi
+Direction générale des véhicules
+
+Directeur général
+
+28(43)
+
+Département de l’emploi, des affaires sociales et de la santé (43)
 9.1
 9.2
 9.3
@@ -1149,8 +1186,6 @@ Département de la solidarité et de l’emploi
 9.9
 
 9.10
-9.11
-9.12
 
 32
 
@@ -1196,21 +1231,9 @@ Direction générale de l'action sociale
 
 Directeur général
 
-OCIRT
-
-Directeur général
-
 Secrétariat général
 
 Directeur des systèmes d'information
-
-27(31)
-
-Office cantonal de l'emploi
-
-Directeur ORP
-
-27(34)
 
 27
 
@@ -1218,111 +1241,64 @@ Directeur ORP
 28
 30
 31
-27
+27(43)
 
-10.
-10.1
-10.2
-10.3
-10.4
-10.5
-10.6
-10.7
-10.8
-10.9
-10.10
-10.11
-10.12
-10.13
-10.14
-10.15
-11.
-11.1
-11.2
-11.3
-11.4
-11.5
+9.11
+9.12
+9.13
+9.14
+9.15
+9.16
+9.17
+9.18
 
-Département des affaires régionales, de l'économie et de la santé (28)
-Secrétaire général
+Office cantonal de l'emploi
+
+Directeur ORP
+
+27(43)
 
 Direction générale de la santé
 
 Directeur général
 
-Service de la consommation et des affaires vétérinaires
-
-Chimiste cantonal
-
-Service du commerce – Direction
-
-Directeur
-
-Direction générale des affaires économiques
-
-Directeur général
-
-31(31)
-
-Direction administration et organisation
-
-Directeur administratif et financier
-
-28(35)
-
-Direction des affaires juridiques
-
-Directeur
-
-27(31)
-
-Direction financière
-
-Directeur finances et comptabilités
-
-28(31)
-
-Service du pharmacien cantonal
-
-Pharmacien cantonal
-
-27(31)
-
-SCAV – Affaires vétérinaires
-
-Vétérinaire cantonal
-
-28(31)
-
-Service de la promotion économique
-
-Directeur
-
-28(31)
-
-Service de la consommation et des affaires vétérinaires
-
-Chimiste cantonal adjoint
-
-27(31)
+31(43)
 
 Direction générale de la santé
 
 Médecin cantonal
 
-28(31)
+28(43)
 
-Service des affaires extérieures
+Service du pharmacien cantonal
 
-Directeur
+Pharmacien cantonal
 
-28(31)
+28(43)
 
 Service de la planification et du réseau de soins
 
 Directeur
 
-27(33)
+27(43)
+
+Service de la consommation et des affaires vétérinaires
+
+Chimiste cantonal
+
+29(43)
+
+Service de la consommation et des affaires vétérinaires
+
+Chimiste cantonal adjoint
+
+27(43)
+
+Service de la consommation et des affaires vétérinaires
+
+Vétérinaire cantonal
+
+28(43)
 
 Université
 
@@ -1356,42 +1332,35 @@ Université
 
 Directeur des affaires juridiques université
 
+27(29)
+
 Université
 
 Directeur de la division des étudiants et de la formation
 
-12.
-12.1
-12.2
-12.3
-12.4
-12.5
-12.6
-12.7
-12.8
-13.
-13.1
-13.2
-13.3
-13.4
-13.5
-13.6
+28(31)
 
-14.1
-15.
-15.1
-16.
-
-29
-28
+10.(43) Université de Genève
+10.1
+10.2
+10.3
+10.4
+10.5
+10.6
+10.7
 
 27
 
-27(29)
+11.(43) Haute école spécialisée HES-SO Genève
+11.1
+11.2
+11.3
+11.4
+11.5
+11.6
+11.7
+11.8
 
-28(31)
-
-Haute école spécialisée HES-SO Genève
 Haute école spécialisée
 
 Directeur général ordre enseignement
@@ -1433,7 +1402,16 @@ Directeur financier HES
 28
 27(29)
 
-Hospice général
+12.(43) Hospice général
+12.1
+12.2
+12.3
+12.4
+12.5
+12.6
+
+12.7
+
 Direction
 
 Directeur général
@@ -1458,20 +1436,7 @@ Ressources humaines
 
 Directeur
 
-13.7 Service SI
-14.
-
-31
-
-Université de Genève
-
-11.6
-
-11.7
-
-32
-
-Secrétariat général
+Service SI
 
 Responsable des systèmes d'information
 
@@ -1483,24 +1448,30 @@ Responsable des systèmes d'information
 27
 27(41)
 
-Etablissements publics pour l’intégration
+13.(43) Etablissements publics pour l’intégration
+13.1
+
 Direction
 
 Directeur général
 
 30
 
-EMS publics
+14.(43) EMS publics
+14.1
+
 Maison de Vessy
-Office cantonal des assurances sociales
 
 Directeur général
 
 27
 
-16.1
-16.2
-16.3
+15.(43) Office cantonal des assurances sociales
+15.1
+15.2
+15.3
+
+15.4
 
 Direction
 
@@ -1520,55 +1491,16 @@ Directeur
 
 27(34)
 
+Direction
+
 Directeur adjoint
 
 27(41)
 
-16.4 Direction
-17.
-17.1
-17.2
-17.3
-17.4
-17.5
-17.6
-17.7
-17.8
-17.9
-17.10
-17.11
-17.12
-17.13
-17.14
-17.15
-17.16
-17.17
-17.18
-17.19
-17.20
-17.21
-17.22
-17.23
-17.24
-17.25
-17.26
-17.27
-17.28
-17.29
-17.30
-17.31
-17.32
-17.33
-17.34
-17.35
-17.36
-17.37
-17.38
-17.39
-17.40
-17.41
+16.(43) Hôpitaux universitaires de Genève
+16.1
+16.2
 
-Hôpitaux universitaires de Genève
 DG – Direction générale
 
 Directeur général adjoint
@@ -1576,6 +1508,56 @@ Directeur général adjoint
 DG – Direction générale
 
 Adjoint du directeur général
+
+32
+28
+
+16.3
+16.4
+16.5
+16.6
+16.7
+16.8
+16.9
+16.10
+16.11
+16.12
+16.13
+16.14
+16.15
+16.16
+16.17
+16.18
+16.19
+16.20
+16.21
+16.22
+16.23
+16.24
+16.25
+16.26
+16.27
+16.28
+16.29
+16.30
+16.31
+16.32
+16.33
+16.34
+16.35
+16.36
+16.37
+16.38
+16.39
+16.40
+16.41
+16.42
+16.43
+16.44
+16.45
+16.46
+16.47
+16.48
 
 DG – Direction générale
 
@@ -1733,94 +1715,6 @@ AP - Psychopharmacologie clinique
 
 Médecin adjoint agrégé
 
-32
-28
-27
-28
-28
-31
-30
-30
-30
-31
-30
-28
-30
-27
-27
-27
-27
-28
-30
-27
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-28
-27
-27
-27
-28
-
-17.42
-17.43
-17.44
-17.45
-17.46
-17.47
-17.48
-17.49
-17.50
-17.51
-17.52
-17.53
-17.54
-17.55
-17.56
-17.57
-17.58
-17.59
-17.60
-17.61
-17.62
-17.63
-17.64
-17.65
-17.66
-17.67
-17.68
-17.69
-17.70
-17.71
-17.72
-17.73
-17.74
-17.75
-17.76
-17.77
-17.78
-17.79
-17.80
-17.81
-17.82
-17.83
-17.84
-17.85
-17.86
-
 AP – Unité d'anesthésie chir. ambulatoire
 
 Médecin adjoint agrégé
@@ -1848,6 +1742,100 @@ Médecin adjoint agrégé
 AP – Secteur chirurgie orthopédique
 
 Médecin adjoint agrégé
+
+27
+28
+28
+31
+30
+30
+30
+31
+30
+28
+30
+27
+27
+27
+27
+28
+30
+27
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+28
+27
+27
+27
+28
+28
+28
+28
+27
+27
+27
+27
+
+16.49
+16.50
+16.51
+16.52
+16.53
+16.54
+16.55
+16.56
+16.57
+16.58
+16.59
+16.60
+16.61
+16.62
+16.63
+16.64
+16.65
+16.66
+16.67
+16.68
+16.69
+16.70
+16.71
+16.72
+16.73
+16.74
+16.75
+16.76
+16.77
+16.78
+16.79
+16.80
+16.81
+16.82
+16.83
+16.84
+16.85
+16.86
+16.87
+16.88
+16.89
+16.90
+16.91
+16.92
+16.93
+16.94
 
 CH – Clinique de chirurgie cardio-vasculaire n-c
 
@@ -2005,102 +1993,6 @@ RG – Médecins – Service de gériatrie
 
 Médecin adjoint agrégé
 
-17.87
-
-28
-28
-28
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-27
-
-17.88
-17.89
-17.90
-17.91
-17.92
-17.93
-17.94
-17.95
-17.96
-17.97
-17.98
-17.99
-17.100
-17.101
-17.102
-17.103
-17.104
-17.105
-17.106
-17.107
-17.108
-17.109
-17.110
-17.111
-17.112
-17.113
-17.114
-17.115
-17.116
-17.117
-17.118
-17.119
-17.120
-17.121
-17.122
-17.123
-17.124
-17.125
-17.126
-17.127
-17.128
-17.129
-17.130
-17.131
-17.132
-17.133
-
 RG – Cabinet dentaire Trois-Chêne
 
 Médecin adjoint agrégé resp. d’unité
@@ -2128,6 +2020,81 @@ Médecin adjoint agrégé resp. d’unité
 PE – Service d'accueil et d'urgences pédiatriques
 
 Médecin chef de service
+
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
+28
+28
+28
+
+16.95
+16.96
+16.97
+16.98
+16.99
+16.100
+16.101
+16.102
+16.103
+16.104
+16.105
+16.106
+16.107
+16.108
+16.109
+16.110
+16.111
+16.112
+16.113
+16.114
+16.115
+16.116
+16.117
+16.118
+16.119
+16.120
+16.121
 
 PE – Service du développement et de la croissance
 
@@ -2237,7 +2204,25 @@ RA – Neuroradiologie
 
 Médecin adjoint agrégé resp. d’unité
 
-RA – Radiologie générale et oncologique
+16.122 RA – Radiologie générale et oncologique
+16.123
+16.124
+16.125
+16.126
+16.127
+16.128
+16.129
+16.130
+16.131
+16.132
+16.133
+16.134
+16.135
+16.136
+16.137
+16.138
+16.139
+16.140
 
 Médecin adjoint agrégé resp. d’unité
 
@@ -2285,100 +2270,6 @@ MC – Direction / enseignement
 
 Médecin adjoint resp. d’unité + univ.
 
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-27
-27
-27
-27
-28
-28
-28
-28
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-27
-28
-28
-28
-28
-27
-27
-27
-27
-
-17.134
-17.135
-17.136
-17.137
-17.138
-17.139
-17.140
-17.141
-17.142
-17.143
-17.144
-17.145
-17.146
-17.147
-17.148
-17.149
-17.150
-17.151
-17.152
-17.153
-17.154
-17.155
-17.156
-17.157
-17.158
-17.159
-17.160
-17.161
-17.162
-17.163
-17.164
-17.165
-17.166
-17.167
-17.168
-17.169
-17.170
-17.171
-17.172
-17.173
-17.174
-17.175
-17.176
-17.177
-17.178
-17.179
-
 MC – Unité de médecine forensique
 
 Médecin adjoint agrégé
@@ -2406,6 +2297,101 @@ Médecin adjoint agrégé resp. d’unité
 ME – Service des maladies infectieuses
 
 Médecin chef de service
+
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
+27
+27
+27
+27
+28
+28
+28
+28
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+27
+28
+28
+28
+28
+27
+27
+27
+27
+27
+27
+28
+28
+28
+28
+28
+
+16.141
+16.142
+16.143
+16.144
+16.145
+16.146
+16.147
+16.148
+16.149
+16.150
+16.151
+16.152
+16.153
+16.154
+16.155
+16.156
+16.157
+
+16.158
+16.159
+16.160
+16.161
+16.162
+16.163
+16.164
+16.165
+16.166
+16.167
+16.168
+16.169
+16.170
+16.171
+16.172
+16.173
+16.174
+16.175
+16.176
+16.177
+16.178
+16.179
+16.180
+16.181
+16.182
+16.183
+16.184
+16.185
+16.186
 
 ME – Cardiologie
 
@@ -2563,65 +2549,7 @@ NS – Ophtalmologie – « INV »
 
 Médecin adjoint agrégé resp. d’unité
 
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-
-17.180
-17.181
-17.182
-17.183
-17.184
-17.185
-17.186
-17.187
-17.188
-17.189
-17.190
-17.191
+NS – Policlinique de neurologie
 
 Médecin adjoint agrégé resp. d’unité
 
@@ -2648,6 +2576,83 @@ Médecin adjoint agrégé
 NS – Neurologie – « INV »
 
 Médecin adjoint agrégé
+
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
+
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+
+16.187
+16.188
+16.189
+16.190
+16.191
+16.192
+16.193
+16.194
+16.195
+16.196
+16.197
+16.198
+16.199
+16.200
+16.201
+16.202
+16.203
+16.204
+16.205
+16.206
+16.207
+16.208
+16.209
+16.210
+16.211
+16.212
+
+27
 
 NS – Neurologie – « INV »
 
@@ -2793,152 +2798,100 @@ Directeur
 
 29(34)
 
-17.192
+27
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
+27
 
-17.193
-17.194
-17.195
-17.196
-17.197
-17.198
-17.199
-17.200
-17.201
-17.202
-17.203
-17.204
-17.205
-17.206
-17.207
-17.208
-17.209
-17.210
-17.211
-17.212
-18.
+17.(43) Clinique de Joli-Mont
+17.1
+17.2
+
+18.(43) Clinique genevoise de Montana
 18.1
 18.2
-19.
+
+19.(43) Institution de maintien, d’aide et de soins à domicile (37)
 19.1
-19.2
-
-28
-
-NS – Policlinique de neurologie
-
-28
-28
-28
-27
-27
-27
-27
-27
-28
-28
-28
-28
-
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-27
-
-Clinique de Joli-Mont
-
-Clinique genevoise de Montana
-
-20.
-
-Institution de maintien, d’aide et de soins à domicile (37)
-
-20.1
 
 IMAD(37)
 
 Directeur général
 
-20.2
+31
+
+19.2
 
 IMAD(37)
 
 Secrétaire général
 
-20.3
-
-IMAD(37)
-
-Directeur des systèmes d'information
-
-20.4
+19.3
 
 IMAD(37)
 
 Directeur financier
 
-20.5
+27(43)
+
+19.4
 
 IMAD(37)
 
 Directeur des pratiques professionnelles
 
-31
-29
-27
-27
-27
+27(43)
 
-20.6
+19.5
 
 IMAD(37)
 
 Directeur des ressources humaines
 
-20.7
+27(43)
+
+19.6
 
 IMAD(37)
 
 Directeur des prestations
 
-30(35)
+30(43)
 
-20.8
+19.7
 
 IMAD(37)
 
 Directeur de l'exploitation
 
-27(35)
+27(43)
 
-20.9
+19.8
 
 IMAD(37)
 
 Directeur-adjoint des prestations
 
-27(35)
+27(43)
 
-21.
+29
 
-Fondation pour les terrains industriels de Genève
-
-21.1
-
-21.2
-22.
-22.1
-
-27
-
-31
+20.(43) Fondation pour les terrains industriels de Genève
+20.1
+20.2
 
 Direction
 
@@ -2948,14 +2901,18 @@ Finances, contrôle interne, ressources humaines et communication
 
 Responsable financier et administratif
 
+21.(43) Fondation genevoise pour l'animation socioculturelle(31)
+
+31
 27(28)
+
+21.1
+
+FASe
 
 Secrétaire général
 
 27(31)
-
-Fondation genevoise pour l'animation socioculturelle(31)
-FASe
 
 RSG
 
@@ -3086,6 +3043,16 @@ n.t. : annexe (4.23, 11.1, 18.1, 19.1)
 n.t. : annexe (2.2)
 42. n.t. : 13E/1
 11.12.2013
+43. n. : annexe (3.8, 3.9, 3.10, 4.23, 4.24, 4.25, 6.27, 6.28, 6.29, 6.30, 6.31, 6.32, 7.12, 7.13, 8.20, 9.12, 9.13, 9.14, 9.15, 9.16, 9.17, 9.18);
+07.05.2014
+n.t. : annexe (2.4, 3, 5.12, 5.15, 6, 6.6, 6.16, 7, 7.7, 7.10, 7.11, 8, 9);
+a. : annexe (3.8, 4.9 ( d. : 4.10-4.23 >>
+4.9-4.22), 5.15 (d. : 5.16-5.19 >>
+5.15-5.18), 6.9, 6.18, 6.22, 6.25, 6.26
+(d. : 6.10-6.31 >> 6.9-6.26), 7.6, 7.7
+(d. : 7.8-7.13 >> 7.6-7.11), 8.5, 8.9, 8.12 ( d. : 8.6-8.22 >> 8.5-8.19), 9.10
+(d. : 9.11-9.12 >> 9.10-9.11), 10
+(d. : 11-22 >> 10-21), 19.3 (d. : 19.4-19.9 >> 19.3-19.8))
 
 01.02.1982
 
@@ -3137,3 +3104,4 @@ Modifications et commentaire :
 05.06.2013
 16.10.2013
 18.12.2013
+14.05.2014
