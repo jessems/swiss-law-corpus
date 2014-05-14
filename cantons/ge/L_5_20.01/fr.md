@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 20.01"
 title: "Règlement d’application de la loi sur les démolitions, transformations et rénovations de maisons d’habitation"
 lang: "fr"
-version: "2013-06-05"
-source: "https://www.lexfind.ch/tolv/172555/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/172556/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31153"
 format: "pdf"
 ---
@@ -42,13 +42,13 @@ prise de bénéfice.
 
 Section 2 Procédure
 Art. 5 (2) Pièces à fournir
-1 Lors du dépôt d'une demande d'autorisation portant sur des travaux de démolition, de transformation ou de rénovation, le requérant communique au département de l’urbanisme (7)
-(ci-après : département), en cas de démolition, un rapport technique sur l'état de l'immeuble et, en cas de transformation, la liste complète des travaux projetés. Dans les deux cas, les
-pièces justificatives relatives, d'une part, à la performance énergétique avant travaux des installations techniques et des éléments de l'enveloppe thermique du bâtiment (composition et
-caractéristiques thermiques des éléments opaques et translucides, photographies du détail des fenêtres types et de chacune des façades, etc.) et, d'autre part, à la baisse prévisible
-des consommations énergétiques sont fournies. Les indications et les documents relatifs aux montants des loyers, aux charges énergétiques avant travaux (avec la clé de répartition
-entre logements), au coût des travaux et à leur incidence sur les loyers, et au calcul de la baisse prévisible des charges sont également remis. Une distinction est faite entre les coûts
-liés à l'amélioration énergétique de l'immeuble et ceux qui ne le sont pas. (6)
+1 Lors du dépôt d'une demande d'autorisation portant sur des travaux de démolition, de transformation ou de rénovation, le requérant communique au département de l’aménagement,
+du logement et de l’énergie(9) (ci-après : département), en cas de démolition, un rapport technique sur l'état de l'immeuble et, en cas de transformation, la liste complète des travaux
+projetés. Dans les deux cas, les pièces justificatives relatives, d'une part, à la performance énergétique avant travaux des installations techniques et des éléments de l'enveloppe
+thermique du bâtiment (composition et caractéristiques thermiques des éléments opaques et translucides, photographies du détail des fenêtres types et de chacune des façades, etc.)
+et, d'autre part, à la baisse prévisible des consommations énergétiques sont fournies. Les indications et les documents relatifs aux montants des loyers, aux charges énergétiques avant
+travaux (avec la clé de répartition entre logements), au coût des travaux et à leur incidence sur les loyers, et au calcul de la baisse prévisible des charges sont également remis. Une
+distinction est faite entre les coûts liés à l'amélioration énergétique de l'immeuble et ceux qui ne le sont pas.(6)
 2 En règle générale, la part des travaux d’amélioration énergétique qui constitue des prestations supplémentaires au sens de l’article 14, alinéa 3, de l’ordonnance sur le bail à loyer et
 le bail à ferme d’habitations et de locaux commerciaux, du 9 mai 1990, s’élève à 50% du coût total des travaux d’amélioration énergétique considéré.(6)
 3 Le solde constitue d’importantes réparations au sens de l’article 14, alinéa 1, de l’ordonnance précitée et doit être considéré, en règle générale, à raison de 50 à 70%, comme des
@@ -170,10 +170,10 @@ Art. 16 Concours des mandataires
 Les agents immobiliers, les notaires ou autres mandataires professionnels, dont le concours est sollicité en vue de la passation d’un acte de vente d’un appartement jusqu’alors offert
 en location, ont l’obligation de s’assurer préalablement de la délivrance par le département de l’autorisation d’aliéner.
 Art. 17(8) Registre foncier
-1 Toute réquisition à l'office du registre foncier de constitution d’une copropriété par étages ou de mutation d’une part de copropriété par étages déjà existante portant sur un
-appartement jusque-là offert en location doit être communiquée sans délai par l'office du registre foncier au département.
-2 Le conservateur de l'office du registre foncier écarte toute réquisition d’inscription d’une aliénation d’une part de copropriété par étages portant sur un appartement qui n’est pas
-assortie d’une autorisation du département au sens de l’article 39 de la loi, ou d’une attestation du notaire établie conformément à l’article 11, alinéa 2, du présent règlement.
+1 Toute réquisition à l'office du registre foncier et de la mensuration officielle (9) de constitution d’une copropriété par étages ou de mutation d’une part de copropriété par étages déjà
+existante portant sur un appartement jusque-là offert en location doit être communiquée sans délai par l'office du registre foncier et de la mensuration officielle(9) au département.
+2 Le conservateur du registre foncier (9) écarte toute réquisition d’inscription d’une aliénation d’une part de copropriété par étages portant sur un appartement qui n’est pas assortie
+d’une autorisation du département au sens de l’article 39 de la loi, ou d’une attestation du notaire établie conformément à l’article 11, alinéa 2, du présent règlement.
 Art. 18(4) Emoluments
 Le département perçoit un émolument de 220 F à 1 100 F pour toute décision rendue en application de l'article 39 de la loi.
 
@@ -217,9 +217,11 @@ Entrée en vigueur
 
 03.09.2012
 29.05.2013
+15.05.2014
 
 03.09.2012
 05.06.2013
+15.05.2014
 
 Modifications :
 1. n. : 10/4 phr. 2; n.t. : 8/4
@@ -233,3 +235,4 @@ a. : 4/4
 n.t. : 5/1, 8/1, 8/2, 8/3
 7. n.t. : rectification selon 7C/1, B 2 05 (5/1)
 8. n.t. : 17
+9. n.t. : rectification selon 7C/1, B 2 05 (5/1, 17/1, 17/2)
