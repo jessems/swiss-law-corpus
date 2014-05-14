@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 37.01"
 title: "Règlement d'exécution de la convention intercantonale relative aux institutions sociales"
 lang: "fr"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/179214/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/179215/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31780"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ arrête :
 
 Chapitre I Office de liaison
 Art. 1 Désignation de l'office de liaison
-La direction générale de l'action sociale du département de la solidarité et de l'emploi est désignée comme office de liaison au sens de l'article 10 de la convention.
+La direction générale de l'action sociale du département de l'emploi, des affaires sociales et de la santé (4) est désignée comme office de liaison au sens de l'article 10 de la convention.
 Art. 2 Organisation interne
 1 En tant qu'office de liaison, la direction générale de l’action sociale exerce les compétences prévues par l'article 11 de la convention.
 2 Certaines tâches relevant des domaines A et D au sens de l'article 2, alinéa 1, de la convention, sont toutefois déléguées au service d'autorisation et de surveillance des lieux de
@@ -53,15 +53,15 @@ institutions genevoises.
 d'autorisation et de surveillance des lieux de placement(3).
 4 Le service d'autorisation et de surveillance des lieux de placement (3) tient son propre registre des garanties financières et procède au règlement de ses propres décomptes finaux.
 Art. 5 Représentation
-1 Les relations de l'Etat de Genève avec la conférence de la convention et avec la conférence suisse des directeurs des affaires sociales sont du ressort du département de la
-solidarité et de l’emploi.
+1 Les relations de l'Etat de Genève avec la conférence de la convention et avec la conférence suisse des directeurs des affaires sociales sont du ressort du département de l'emploi,
+des affaires sociales et de la santé(4).
 2 Le service d'autorisation et de surveillance des lieux de placement (3) et la direction générale de l’action sociale participent conjointement à la conférence régionale des offices de
 liaison.
 
 Chapitre II Soumission des institutions à la convention
 Art. 6 Procédure
 1 Les institutions qui souhaitent être soumises à la convention adressent leur demande à l'autorité cantonale compétente, soit :
-a) au département de la solidarité et de l’emploi pour les domaines B et C;
+a) au département de l'emploi, des affaires sociales et de la santé (4) pour les domaines B et C;
 b) au département de l’instruction publique, de la culture et du sport (1) pour les domaines A et D.
 2 En l'absence d'une demande, les 2 départements peuvent, en leur qualité d'autorité de surveillance des institutions du domaine concerné ou selon la planification de leurs besoins,
 décider de soumettre une institution à la convention.
@@ -70,8 +70,8 @@ Art. 7 Conditions générales
 convention et ses normes d'exécution.
 2 Elles respectent notamment la procédure des demandes de garantie financière, les règles de facturation qui en découlent ainsi que les directives émises en la matière par l'autorité
 cantonale.
-3 Le département de la solidarité et de l’emploi et le département de l’instruction publique, de la culture et du sport (1), chacun dans son domaine de compétence, sont chargés
-d'assurer le respect des exigences posées par les articles 33 et 34 de la convention.
+3 Le département de l'emploi, des affaires sociales et de la santé (4) et le département de l’instruction publique, de la culture et du sport (1), chacun dans son domaine de compétence,
+sont chargés d'assurer le respect des exigences posées par les articles 33 et 34 de la convention.
 Art. 8 Conditions spécifiques au domaine A – institutions résidentielles pour enfants et adolescents
 1 Les institutions pour mineurs placés sur indication des services officiels compétents doivent être au bénéfice d'une autorisation délivrée par l'office de l’enfance et de la jeunesse (3) en
 vertu de la loi sur l'accueil et le placement d'enfants hors du foyer familial, du 27 janvier 1989.
@@ -91,8 +91,8 @@ Art. 11(2) Conditions spécifiques au domaine D – institutions de formation sc
 Les institutions fournissant des prestations de formation scolaire en externat sont autorisées par l'office de l’enfance et de la jeunesse (3) en vertu du règlement sur l'intégration des
 enfants et des jeunes à besoins éducatifs particuliers ou handicapés, du 21 septembre 2011.
 Art. 12 Contrôle et sanction
-1 Le département de la solidarité et de l’emploi et le département de l’instruction publique, de la culture et du sport (1) vérifient régulièrement, chacun dans son domaine de
-compétence, le respect des conditions posées par les articles 7 à 11.
+1 Le département de l'emploi, des affaires sociales et de la santé (4) et le département de l’instruction publique, de la culture et du sport (1) vérifient régulièrement, chacun dans son
+domaine de compétence, le respect des conditions posées par les articles 7 à 11.
 
 2 Si une institution ne respecte que partiellement les exigences relatives à la convention, le département concerné lui impartit un délai pour se mettre en conformité. L'office de liaison
 en informe le secrétariat général de la conférence suisse des directeurs des affaires sociales.
@@ -115,9 +115,9 @@ Chapitre III Dispositions finales et transitoires
 Art. 14 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 Art. 15 Disposition transitoire relative à la liste des prix du domaine B
-Pour le domaine B, et pendant la phase transitoire de trois ans après l'entrée en vigueur de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération
-et les cantons (RPT), soit pendant les années 2008 à 2010, la liste de prix mentionnée à l'article 3 indique aussi la part du prix de journée correspondant à la reprise par les cantons
-des subventions préalablement versées par la Confédération.
+Pour le domaine B, et pendant la phase transitoire de 3 ans après l'entrée en vigueur de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et
+les cantons (RPT), soit pendant les années 2008 à 2010, la liste de prix mentionnée à l'article 3 indique aussi la part du prix de journée correspondant à la reprise par les cantons des
+subventions préalablement versées par la Confédération.
 Art. 16 Disposition transitoire relative à la liste initiale des institutions soumises à la convention
 1 Conformément à l'article 43 de la convention, les institutions du domaine A qui, au moment de l'adhésion par le canton à la convention, figurent sur la liste de l'ancienne convention
 relative aux institutions, du 2 février 1984, sont automatiquement reportées sur les listes A et D de la convention.
@@ -146,3 +146,5 @@ Modifications :
 3. n.t. : Remplacement de « office de la jeunesse », « secrétariat aux institutions de l’office de la jeunesse » et « secrétariat aux institutions » par « office de l’enfance et de la 24.04.2013 01.05.2013
 jeunesse », « service d'autorisation et de surveillance des lieux de placement de l’office de l’enfance et de la jeunesse » et « service d'autorisation et de surveillance des lieux
 de placement » : 2/2, 2/3, 3/3, 4/3, 4/4, 5/2, 8/1, 11, 13/1
+4. n.t. : rectification selon 7C/1, B 2 05 (1, 5/1, 6/1a, 7/3, 12/1)
+15.05.2014 15.05.2014
