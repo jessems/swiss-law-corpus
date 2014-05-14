@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 30.01"
 title: "Règlement d’application de la loi sur l’énergie"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/178035/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/178036/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31667"
 format: "pdf"
 ---
@@ -26,8 +26,8 @@ arrête :
 Chapitre I Dispositions générales
 Art. 1 (10) Autorité compétente
 1 Le département chargé de l'énergie (ci-après : département) est l'autorité compétente chargée de l'application de la loi. (19)
-2 Conformément à l’article 12, alinéa 1, de la loi sur la procédure administrative, du 12 septembre 1985, l’office cantonal de l’énergie (26) (ci‑après : l’office cantonal (26) peut exercer les
-attributions du département pour celui-ci.
+2 Conformément à l’article 12, alinéa 1, de la loi sur la procédure administrative, du 12 septembre 1985, l’office cantonal de l’énergie (26) (ci‑après : l’office cantonal (26)) peut exercer
+les attributions du département pour celui-ci.
 Art. 2 Collaboration
 1 Conformément à sa mission, la commission consultative sur les questions énergétiques (ci-après : la commission), instituée par le règlement du Conseil d’Etat, du 26 avril 1989,
 collabore avec l’autorité compétente chargée de l’application de la loi et du présent règlement.(7)
@@ -620,12 +620,12 @@ Art. 13L(19) Bonus conjoncturel à l'énergie
 1 Une demande de subvention peut être déposée tant dans le cadre d'une démolition que d'une transformation ou d'une rénovation au sens de la loi sur les démolitions, transformations
 et rénovations de maisons d'habitation (mesures de soutien en faveur des locataires et de l'emploi), du 25 janvier 1996 (ci-après : la loi sur les démolitions, transformations et
 rénovations de maisons d’habitation).
-2 La demande de subvention est adressée au département de l’urbanisme (23) simultanément au dépôt de la requête en autorisation de construire.
+2 La demande de subvention est adressée au département de l’aménagement, du logement et de l’énergie (27) simultanément au dépôt de la requête en autorisation de construire.
 3 Le montant de la subvention équivaut en règle générale au montant capitalisé en fonction de la durée d'amortissement des travaux correspondant à la différence entre le montant
 que le requérant pourrait répercuter sur les loyers en raison des travaux d'amélioration énergétique selon l'article 15, alinéa 11, de la loi et celui qu'il peut effectivement répercuter en
 raison de la limitation prévue à l'article 15, alinéas 12 et 13, de la loi et aux articles 6, alinéa 3, et 9, alinéa 6, de la loi sur les démolitions, transformations et rénovations de maisons
 d’habitation.
-4 Le département de l’urbanisme (23) statue sur préavis de la commission d'attribution.
+4 Le département de l’aménagement, du logement et de l’énergie (27) statue sur préavis de la commission d’attribution.
 5 Aucune subvention ne peut être octroyée si le requérant n'a pas auparavant fait toutes les demandes de subvention à sa disposition, tant sur le plan fédéral que cantonal.
 6 Le montant de la subvention est payé après exécution des travaux énergétiques et pour autant qu'ils aient été réalisés conformément à l'autorisation de construire.
 
@@ -1142,6 +1142,7 @@ a. : section 3 du chap. III, 13D/3, 14B/9, section 4 du chap. IV, sous-section 1
 25. n.t. : 14/1, 14/2, 14/3, 14/4, 14/5, 14/7;
 a. : 29B/2° (d. : 29B/3° >> 29B/2°)
 26. n.t. : rectification selon 7C/1, B 2 05 (1/2, 2A/2, 12A/2, 12A/4, 12A/6, 12D/7, 12M/1, 12O/8, 12O/17, 12P/3b, 12P/6b, 13/4, 13K/2, 14/6)
+27. n.t. : rectification selon 7C/1, B 2 05 (13L/2, 13L/4)
 
 06.09.1989 16.09.1989
 09.10.1990 20.10.1990
@@ -1171,3 +1172,4 @@ a. : 29B/2° (d. : 29B/3° >> 29B/2°)
 07.11.2012 14.11.2012
 23.01.2013 30.01.2013
 04.03.2013 04.03.2013
+15.05.2014 15.05.2014
