@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 40.02"
 title: "Règlement d’application de l’ordonnance fédérale sur les concessions pour le transport des voyageurs"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/171333/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/171334/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31025"
 format: "pdf"
 ---
@@ -31,8 +31,8 @@ Chapitre I Dispositions générales
 Art. 1 Autorité compétente
 Autorisations cantonales
 
-1 Les décisions relatives aux autorisations visées aux articles 6, alinéa 2, et 32 à 36 de l’ordonnance fédérale sont de la compétence du département de l’intérieur, de la mobilité et de
-l’environnement(5) (ci-après : département).
+1 Les décisions relatives aux autorisations visées aux articles 6, alinéa 2, et 32 à 36 de l’ordonnance fédérale sont de la compétence du département de l’environnement, des transports
+et de l’agriculture(8) (ci-après : département).
 Surveillance
 
 2 Le département exerce la surveillance des activités autorisées au sens de l’alinéa 1.
@@ -82,9 +82,9 @@ autorisation au sens de l’article 6.
 Art. 8 Entretien des véhicules automobiles et des bateaux
 1 Les véhicules automobiles ou les bateaux doivent être constamment maintenus en bon état conformément aux dispositions de la législation fédérale sur la circulation routière et sur
 la navigation intérieure.
-2 Les véhicules automobiles ou les bateaux utilisés sont expertisés et contrôlés par l’office cantonal des véhicules (6).
-3 Lorsque la sécurité du trafic ou d’autres motifs importants le justifient, l’office cantonal des véhicules (6) peut ordonner que les véhicules automobiles et les bateaux utilisés soient
-transformés ou pourvus d’équipements complémentaires.
+2 Les véhicules automobiles ou les bateaux utilisés sont expertisés et contrôlés par le service cantonal des véhicules. (7)
+3 Lorsque la sécurité du trafic ou d’autres motifs importants le justifient, le service cantonal des véhicules peut ordonner que les véhicules automobiles et les bateaux utilisés soient
+transformés ou pourvus d’équipements complémentaires.(7)
 Art. 9 (2) Emoluments
 Le département perçoit les émoluments suivants pour :
 a) l’octroi d’une autorisation
@@ -145,6 +145,8 @@ Entrée en vigueur
 18.05.2010
 03.09.2012
 04.03.2013
+16.04.2014
+15.05.2014
 
 28.02.2006
 21.12.2006
@@ -152,6 +154,8 @@ Entrée en vigueur
 18.05.2010
 03.09.2012
 04.03.2013
+23.04.2014
+15.05.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1/1)
@@ -160,3 +164,5 @@ Modifications :
 4. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 5. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 6. n.t. : rectification selon 7C/1, B 2 05 (8/2, 8/3)
+7. n.t. : 8/2, 8/3
+8. n.t. : rectification selon 7C/1, B 2 05 (1/1)
