@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 05"
 title: "Loi sur le notariat"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/178110/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/178112/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31674"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ Art. 4 Incompatibilités
 1 Les fonctions de notaire sont incompatibles avec celles de conseiller d’Etat, d’avocat, d’agent d’affaires, d’huissier judiciaire, de magistrat titulaire ou suppléant du pouvoir judiciaire
 (sauf avec celles de juge de paix suppléant) et de fonctionnaire public salarié, à l’exception de l’exercice de l’enseignement juridique. Pendant tout le temps qu'un notaire revêt une de
 ces fonctions, il est privé de l'exercice du notariat jusqu'au moment où il cesse d'exercer la fonction déclarée incompatible, et la garde de ses minutes est provisoirement confiée à un
-autre notaire désigné par le département de la sécurité(14) (ci‑après : département). (10)
+autre notaire désigné par le département de la sécurité et de l’économie(17) (ci-après : département). (10)
 2 Il est interdit aux notaires :
 a) d’exercer soit par eux-mêmes, soit par personnes interposées, aucun commerce ou industrie et aucun emploi salarié (sauf le cas de collaborateurs d’autres notaires), à
 l’exception de l’enseignement juridique;
@@ -215,11 +215,11 @@ fixés par le règlement d’application; ces sûretés sont destinées à couvr
 Art. 46 Promesse
 Le notaire doit, avant d’entrer en fonction, faire devant le Conseil d’Etat la promesse suivante :
 « Je jure ou je promets solennellement :
-» de rédiger fidèlement et conformément à l’intention des parties tous les actes que je serai appelé à passer;
-» de ne recevoir aucun acte qui puisse tourner au déshonneur et au détriment de l’Etat ou qui soit contraire aux lois et aux règlements;
-» d’expédier à chacun les actes qui lui appartiendront, sans retenir ou supprimer aucun d’entre eux pour favoriser une partie au préjudice de l’autre;
-» de conserver soigneusement et en bon ordre tous les actes et titres qui se feront en mes mains et, en général, de me conformer avec honneur et fidélité à tout ce qui est
-prescrit par les lois, relativement à mon office. »
+de rédiger fidèlement et conformément à l’intention des parties tous les actes que je serai appelé à passer;
+de ne recevoir aucun acte qui puisse tourner au déshonneur et au détriment de l’Etat ou qui soit contraire aux lois et aux règlements;
+d’expédier à chacun les actes qui lui appartiendront, sans retenir ou supprimer aucun d’entre eux pour favoriser une partie au préjudice de l’autre;
+de conserver soigneusement et en bon ordre tous les actes et titres qui se feront en mes mains et, en général, de me conformer avec honneur et fidélité à tout ce qui est prescrit
+par les lois, relativement à mon office. »
 Art. 47 Port du titre
 1 Le titre de notaire ne peut être porté que par les notaires en fonction, nommés en cette qualité par le département. (10)
 2 Celui qui aura contrevenu aux prescriptions protégeant le port du titre de notaire sera puni de l'amende. (7)
@@ -343,6 +343,7 @@ Entrée en vigueur
 03.09.2012
 11.10.2012
 04.03.2013
+15.05.2014
 
 31.08.2010
 01.01.2011
@@ -350,6 +351,7 @@ Entrée en vigueur
 03.09.2012
 01.01.2013
 04.03.2013
+15.05.2014
 
 Modifications :
 1. n.t. : dénomination du département (49/1)
@@ -369,3 +371,4 @@ n.t. : 4/1 phr. 2, 29, 39, 42, 44, 47/1, 48, 49/1, 51, 52/1, 57, 58
 14. n.t. : rectification selon 7C/1, B 2 05 (4/1)
 15. n.t. : 40
 16. n.t. : rectification selon 7C/1, B 2 05 (30)
+17. n.t. : rectification selon 7C/1, B 2 05 (4/1)
