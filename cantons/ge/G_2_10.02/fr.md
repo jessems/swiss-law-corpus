@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 2 10.02"
 title: "Règlement d’application des dispositions fédérales sur la protection des biens culturels en cas de conflit armé"
 lang: "fr"
-version: "2013-06-03"
-source: "https://www.lexfind.ch/tolv/176117/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/176118/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31478"
 format: "pdf"
 ---
@@ -28,7 +28,8 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 (4) Autorité compétente
-Le département de la sécurité (11) (ci-après : département) est chargé de l’application des dispositions fédérales sur la protection des biens culturels en cas de conflit armé.
+Le département de la sécurité et de l’économie (14) (ci-après : département) est chargé de l’application des dispositions fédérales sur la protection des biens culturels en cas de conflit
+armé.
 Art. 2 Organes
 Le département dispose :
 a) d’une commission pour la protection des biens culturels en cas de conflit armé (ci-après : la commission);
@@ -147,6 +148,10 @@ Entrée en vigueur
 04.03.2013
 03.06.2013
 
+15.05.2014
+
+15.05.2014
+
 Modifications :
 1. n.t. : 12/1
 2. n.t. : dénomination du département (1)
@@ -167,3 +172,4 @@ a. : chap. III et chap. V (d. : chap. IV >> chap. III), 10 et 12 (d. : 11 >> 10)
 12. n.t. : rectification selon 7C/1, B 2 05 (6)
 13. n.t. : rectification selon 7C/1, B 2 05
 (7 phr. 1)
+14. n.t. : rectification selon 7C/1, B 2 05 (1)
