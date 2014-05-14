@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 10"
 title: "Loi sur la profession d’avocat"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/174824/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/174825/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31362"
 format: "pdf"
 ---
@@ -49,8 +49,7 @@ mentionne pour chacun d’eux le nom de son employeur.
 Art. 7 Incompatibilités
 L’exercice de la profession d’avocat est incompatible avec :
 a) la fonction de magistrat du pouvoir judiciaire, à l’exception de celle de juge prud’homme, de juge à la Cour d’appel du pouvoir judiciaire, de juge assesseur et de juge
-(6)
-suppléant;
+suppléant;(6)
 b) les fonctions de notaire et d’huissier judiciaire;
 c) toute activité professionnelle contraire à la dignité du barreau.
 Art. 8 (6) Nomination d’office
@@ -91,8 +90,8 @@ peut demander que sa requête soit soumise à la commission plénière qui statu
 4 L’autorisation n’est délivrée que si la révélation est indispensable à la protection d’intérêts supérieurs publics ou privés.
 Art. 13 Confidentialité des échanges transactionnels entre avocats
 Conformément aux us et coutumes de la profession d’avocat :
-
 a) nul ne peut se prévaloir d’échanges confidentiels;
+
 b) sont confidentiels les échanges désignés comme tels par la mention « sous les réserves d’usage » ou ceux qui se rapportent à des propositions transactionnelles;
 c) la confidentialité est levée soit d’entente entre les parties, soit lorsqu’un accord complet a été trouvé entre elles.
 
@@ -143,11 +142,11 @@ représentation en justice en Suisse de manière permanente sous leur titre d’
 barreau.
 2 L’article 21, alinéa 2, est applicable par analogie.
 Art. 23 Avocats étrangers non membres de l’UE ou de l’AELE
-1 Le département de la sécurité (9) (ci-après : département) peut autoriser un avocat d'un Etat non membre de l'Union européenne ou de l'Association européenne de libre échange à
-assister une partie devant les tribunaux du canton.(4) L’autorisation est spéciale pour chaque cas particulier. Elle est donnée sur présentation d’une attestation délivrée par l’autorité
-compétente du pays dans lequel cet avocat exerce régulièrement sa profession, certifiant qu’il est autorisé à l’exercer devant les juridictions de même nature que celle devant laquelle il
-désire intervenir et qu’il présente des garanties d’honorabilité. L’intéressé peut, le cas échéant, être appelé à justifier de sa connaissance de la langue française. La preuve de la
-réciprocité peut être requise.
+1 Le département de la sécurité et de l’économie (11) (ci-après : département) peut autoriser un avocat d'un Etat non membre de l'Union européenne ou de l'Association européenne de
+libre échange à assister une partie devant les tribunaux du canton.(4) L’autorisation est spéciale pour chaque cas particulier. Elle est donnée sur présentation d’une attestation délivrée
+par l’autorité compétente du pays dans lequel cet avocat exerce régulièrement sa profession, certifiant qu’il est autorisé à l’exercer devant les juridictions de même nature que celle
+devant laquelle il désire intervenir et qu’il présente des garanties d’honorabilité. L’intéressé peut, le cas échéant, être appelé à justifier de sa connaissance de la langue française. La
+preuve de la réciprocité peut être requise.
 2 L’avocat autorisé ne peut se présenter en justice ou ne peut rendre visite à son client, s’il est détenu, qu’aux côtés d’un avocat inscrit à un registre cantonal. Il peut intervenir en cours
 de procédure et plaider, sans pouvoir représenter la partie qu’il est appelé à assister.
 
@@ -175,8 +174,8 @@ Art. 26(2) Conditions d'admission au stage
 2 Avant de commencer son stage, l'avocat stagiaire doit prêter serment devant le Conseil d'Etat et demander son inscription au registre des avocats stagiaires.
 Art. 27(2) Serment professionnel
 Avant de requérir son inscription au registre des avocats stagiaires, la personne qui remplit les conditions de l'article 26, alinéa 1, prête devant le Conseil d'Etat le serment suivant :
-
 « Je jure ou je promets solennellement :
+
 d'exercer ma profession dans le respect des lois et des usages professionnels avec honneur, dignité, conscience, indépendance et humanité;
 de ne jamais m'écarter du respect dû aux tribunaux et aux autorités;
 de n'employer sciemment, pour soutenir les causes qui me seront confiées, aucun moyen contraire à la vérité, de ne pas chercher à tromper les juges par aucun artifice, ni par
@@ -216,7 +215,7 @@ présentées lors de la session qui suit immédiatement la fin des enseignements
 Art. 30A(2) Ecole d'avocature
 1 La formation approfondie et l'examen y relatif sont organisés par une Ecole d'avocature, rattachée à la faculté de droit de l'Université de Genève.
 2 Le conseil de l'Ecole d'avocature est composé de représentants de la faculté de droit, du département de l'instruction publique, de la culture et du sport (9), du département de la
-sécurité(9), du pouvoir judiciaire, ainsi que d'avocats inscrits au registre cantonal.
+sécurité et de l’économie(11), du pouvoir judiciaire, ainsi que d'avocats inscrits au registre cantonal.
 3 La taxe d'inscription à l'Ecole d'avocature, dont le montant ne peut être supérieur à 3 500 F par semestre et par étudiant, est fixée par le Conseil d'Etat, sur proposition de l'Ecole.
 4 L’Ecole d’avocature peut accorder un prêt ou une exonération de taxe, totale ou partielle, aux étudiants en situation financière particulièrement difficile qui poursuivent normalement
 leurs études. Le règlement d’application de la présente loi fixe les conditions et modalités d’exonération.
@@ -334,6 +333,7 @@ a) celui qui aura contrevenu aux prescriptions protégeant le port du titre d'av
 b) celui qui aura exercé la profession d'avocat en contrevenant à l'obligation d'être inscrit au tableau.
 
 Chapitre IX Dispositions d’exécution, droit transitoire et entrée en vigueur
+
 Art. 52 Règlement d’exécution
 Le Conseil d’Etat édicte les dispositions réglementaires nécessaires à l’exécution de la présente loi.
 Art. 53 Clause abrogatoire
@@ -415,8 +415,8 @@ Liste des infractions devant être considérées comme graves au sens de l’art
 45. Art. 192 (actes d’ordre sexuel avec des personnes hospitalisées, détenues ou prévenues)
 46. Art. 193 (abus de la détresse)
 47. Art. 195 (encouragement à la prostitution)
-
 48. Art. 221 al. 1 (incendie intentionnel)
+
 49. Art. 221 al. 2 (incendie intentionnel avec mise en danger de la vie ou l’intégrité corporelle des personnes)
 50. Art. 223 ch. 1 al. 1 (explosion)
 51. Art. 224 al. 1 (emploi avec dessein délictueux d’explosifs ou de gaz toxiques)
@@ -503,9 +503,11 @@ Entrée en vigueur
 
 03.09.2012
 13.12.2012
+15.05.2014
 
 03.09.2012
 01.01.2013
+15.05.2014
 
 Modifications :
 1. n.t. : 42/3, 51
@@ -522,3 +524,4 @@ n.t. : 8A/1, 8A/2, 33/1, 34, 36, 37, 39, 40;
 a. : 33/2, 38, 41
 9. n.t. : rectification selon 7C/1, B 2 05 (23/1, 30A/2)
 10. n. : ch. 94 (liste des infractions)
+11. n.t. : rectification selon 7C/1, B 2 05 (23/1, 30A/2)
