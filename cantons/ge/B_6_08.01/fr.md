@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 08.01"
 title: "Règlement d'application de la loi sur le renforcement de la péréquation financière intercommunale et le développement de l'intercommunalité"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/179549/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/179550/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31832"
 format: "pdf"
 ---
@@ -72,8 +72,8 @@ Sur la base de la liste dressée par le département de l’instruction publique
 dernier, au plus tard au 30 avril de chaque année :
 a) le nombre de places d’accueil pour la petite enfance, au sens de l’article 18, alinéa 1, de la loi, effectivement exploitées au 31 décembre de l’année précédente;
 b) les financements privés à déduire au sens de l’article 18, alinéa 2, de la loi.
-Art. 10 Informations à fournir par le département de l’intérieur, de la mobilité et de l’environnement (2)
-Le service en charge de la surveillance des communes communique au département des finances, au plus tard au 20 juin de chaque année et pour chaque commune, le montant du
+Art. 10 Informations à fournir par le département présidentiel (3)
+Le service chargé de la surveillance des communes communique au département des finances, au plus tard au 20 juin de chaque année et pour chaque commune, le montant du
 patrimoine administratif, des dettes et des intérêts comptabilisés au 31 décembre de l’année précédente, ainsi que les revenus de la taxe professionnelle communale (sans les
 dégrèvements) durant la même année.
 Art. 11 Notification aux communes des montants des contributions et allocations
@@ -142,10 +142,14 @@ développement de l'intercommunalité
 18.05.2010
 
 03.09.2012
+15.05.2014
 
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05
 (8 (note), 8/1, 8/2, 9, 10 (note))
 2. n.t. : rectification selon 7C/1, B 2 05 (10 (note))
+3. n.t. : rectification selon 7C/1, B 2 05
+(10 (note))
