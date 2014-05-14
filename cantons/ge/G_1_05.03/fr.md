@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 1 05.03"
 title: "Règlement concernant l’application des prescriptions fédérales et cantonales sur la taxe d’exemption de l’obligation de servir"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/175402/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/175403/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31419"
 format: "pdf"
 ---
@@ -20,11 +20,11 @@ Tableau historique
 du 18 décembre 1996
 (Entrée en vigueur : 1 er janvier 1997)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi d’application des dispositions fédérales sur la taxe d’exemption de l’obligation de servir (LTEO), du 14 janvier 1961,
 arrête :
 Art. 1 Autorité de taxation et de perception
-1 Le service de la taxe d’exemption de l’obligation de servir, relevant du département des finances, (1) est chargé de l’application des dispositions de la loi fédérale sur la taxe
+1 Le service de la taxe d’exemption de l’obligation de servir, relevant du département des finances (1), est chargé de l’application des dispositions de la loi fédérale sur la taxe
 d’exemption de l’obligation de servir, du 12 juin 1959 (ci-après : LTEO), conformément au règlement d’exécution du Conseil fédéral, du 30 août 1995 (ci-après : OTEO).
 2 Le service de la taxe d’exemption de l’obligation de servir est désigné comme autorité de taxation et de recouvrement.
 Art. 2 Secret de fonction
@@ -40,7 +40,8 @@ propres à fixer la taxe d’exemption de l’obligation de servir.
 a) les modifications intervenues après coup dans les éléments du revenu et entrant en considération selon l’article 9 de l’OTEO;
 b) les bénéfices en capital et les augmentations de valeur qui sont frappés d’un impôt annuel spécial au sens de l’article 10 de l’OTEO.
 Art. 6 Déductions sociales
-L’office cantonal de la population fournit au service de la taxe d’exemption de l’obligation de servir les renseignements d’état civil et de famille qui lui sont nécessaires (art.12, LTEO).
+L’office cantonal de la population et des migrations (3) fournit au service de la taxe d’exemption de l’obligation de servir les renseignements d’état civil et de famille qui lui sont
+nécessaires (art. 12, LTEO).
 Art. 7 Taxation provisoire
 Le service de la taxe d’exemption de l’obligation de servir établit une taxation sous réserve de rectification ultérieure, lorsque les autorités fiscales cantonales n’ont pas encore arrêté de
 taxation définitive :
@@ -81,10 +82,13 @@ l’obligation de servir
 
 28.02.2006
 01.01.2011
+15.05.2014
 
 28.02.2006
 01.01.2011
+15.05.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1, 2)
 2. n.t. : rectification selon 7C/1, B 2 05 (11/1)
+3. n.t. : rectification selon 7C/1, B 2 05 (6)
