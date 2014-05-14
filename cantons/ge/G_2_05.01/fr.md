@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 2 05.01"
 title: "Règlement d’exécution de la loi d’application des dispositions fédérales en matière de protection civile"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/171282/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/171283/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31021"
 format: "pdf"
 ---
@@ -27,8 +27,8 @@ arrête :
 
 Chapitre I Autorités
 Art. 1 Département compétent
-L'application de la législation sur la protection civile est du ressort du département de la sécurité (3) (ci-après : département) chargé de l’office cantonal de la protection de la population
-et des affaires militaires(4) (ci‑après : l’office cantonal (4)) qui exerce les compétences en la matière.
+L'application de la législation sur la protection civile est du ressort du département de la sécurité et de l’économie (5) (ci-après : département) chargé de l’office cantonal de la protection
+de la population et des affaires militaires(4) (ci-après : l’office cantonal (4)) qui exerce les compétences en la matière.
 Art. 2 Prescriptions en matière de protection civile
 L’office cantonal (4) édicte, après approbation du chef du département, des prescriptions d’ordre technique, organisationnel et administratif en matière de protection civile et en contrôle
 l’application.
@@ -237,9 +237,14 @@ vigueur
 03.09.2012
 04.03.2013
 
+15.05.2014
+
+15.05.2014
+
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
 2. n.t. : rectification selon 7C/1, B 2 05 (1)
 3. n.t. : rectification selon 7C/1, B 2 05 (1)
 4. n.t. : rectification selon 7C/1, B 2 05 (1, 2, 3 (note), 3 phr. 1, 11/1, 11/2, 13/2, 14/1, 19/1, 19/2, 19/3, 21, 22/1, 22/2, 23, 24/1, 24/2, 25, 26/1, 27, 28/3, 29, 30/1,
 30/2, 31/2, 32)
+5. n.t. : rectification selon 7C/1, B 2 05 (1)
