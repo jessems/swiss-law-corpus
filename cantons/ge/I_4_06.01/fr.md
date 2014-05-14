@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 06.01"
 title: "Règlement d'exécution de la loi pour la construction de logements d'utilité publique"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/179564/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/179565/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31834"
 format: "pdf"
 ---
@@ -89,9 +89,9 @@ Art. 13 Utilisation du Fonds propre affecté
 Fonds, elle doit adresser une demande écrite au service compétent.
 2 Les prestations sollicitées doivent être indiquées dans les conclusions de la demande.
 Art. 14 Commission d’attribution
-1 A la demande du département de l’urbanisme (2) (ci-après : département), les fondations immobilières de droit public, la Fondation pour la promotion du logement bon marché et de
-l’habitat coopératif, les associations professionnelles représentatives de l’immobilier et de la construction, les milieux de défense des locataires et l’Association des communes
-genevoises présentent au minimum chacun 2 candidats pour siéger à la commission d’attribution.
+1 A la demande du département de l’aménagement, du logement et de l’énergie (3) (ci-après : département), les fondations immobilières de droit public, la Fondation pour la promotion
+du logement bon marché et de l’habitat coopératif, les associations professionnelles représentatives de l’immobilier et de la construction, les milieux de défense des locataires et
+l’Association des communes genevoises présentent au minimum chacun 2 candidats pour siéger à la commission d’attribution.
 
 2 Le département nomme les membres de la commission d’attribution parmi les propositions faites par les entités représentées, pour une durée de 4 ans. Il peut radier les membres en
 cas de faute grave ou de non présence répétée à la commission d’attribution.
@@ -177,7 +177,7 @@ Art. 25 Contenu de la convention ou du règlement communal approuvé
 1 La convention ou le règlement communal approuvé doit contenir les éléments suivants :
 a) une durée d’engagement d’au minimum 50 ans;
 b) les plans techniques et financiers ainsi que l’état locatif initial agréé des immeubles concernés;
-c) des clauses pénales en cas de dénonciation anticipée de la convention ou d’inobservation grave des conditions légales, règlementaires et/ou contractuelles;
+c) des clauses pénales en cas de dénonciation anticipée de la convention ou d’inobservation grave des conditions légales, réglementaires et/ou contractuelles;
 d) un taux d’occupation lors de l’accès au logement au maximum de 2 pièces de plus que le nombre de personnes;
 e) un taux d’occupation en cours de bail autorisant 1 pièce de plus que celui prévu par la loi générale sur le logement, soit 3 pièces de plus que le nombre de personnes;
 
@@ -208,10 +208,13 @@ Entrée en vigueur
 
 04.04.2012
 03.09.2012
+15.05.2014
 
 14.04.2012
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n. : 16/2
 2. n.t. : rectification selon 7C/1, B 2 05 (14/1)
+3. n.t. : rectification selon 7C/1, B 2 05 (14/1)
