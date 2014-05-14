@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.03"
 title: "Règlement d’application de certaines dispositions de la loi sur l’instruction publique"
 lang: "fr"
-version: "2011-12-29"
-source: "https://www.lexfind.ch/tolv/171212/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/171213/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31018"
 format: "pdf"
 ---
@@ -142,8 +142,8 @@ Art. 17(1) Mission
 1 Le service de la recherche en éducation contribue au pilotage et au suivi du système genevois d'enseignement et de formation.
 2 Dans ce cadre, le service de la recherche en éducation a pour mission :
 a) de produire un ensemble d'indicateurs du système genevois d'enseignement et de formation;
-b) de produire et de publier des statistiques sur le système éducatif genevois. A cet effet, il exploite des bases de données du département de l'instruction publique de la culture et
-du sport et du département des finances;
+b) de produire et de publier des statistiques sur le système éducatif genevois. A cet effet, il exploite des bases de données du département de l'instruction publique, de la culture
+et du sport et du département des finances;
 c) d'élaborer chaque année les prévisions des effectifs scolaires et d'évaluer les besoins en personnel enseignant pour les degrés d'enseignement;
 d) de contribuer à l'élaboration des statistiques des ressources humaines et financières du département;
 e) de mener des projets de recherches et de procéder aux évaluations visant à approfondir la connaissance de problématiques en lien direct avec le système genevois
@@ -152,9 +152,9 @@ Art. 18(1) Communication de données
 1 Le service de la recherche en éducation est autorisé à communiquer les données personnelles qu'il traite aux entités suivantes :
 a) aux directions générales, offices et services du département;
 b) à l'office cantonal de la statistique;
-c) à l'office cantonal de la population;
+c) à l'office cantonal de la population et des migrations (2);
 d) à l'Office fédéral de la statistique sous la forme requise par celui-ci;
-e) à la centrale de compensation du département fédéral des finances.
+e) à la centrale de compensation du Département fédéral des finances.
 2 Une éventuelle communication du service de la recherche en éducation des données en sa possession à une autre corporation de droit public suisse aux fins d’exercice par celle-ci
 de ses missions légales doit survenir sous forme anonymisée. Le responsable LIPAD du département en est informé.
 3 La communication de données relative aux élèves est en outre régie par l’article 39 de la loi sur l’information du public, l’accès aux documents et la protection des données
@@ -209,8 +209,11 @@ R d’application de certaines dispositions de la loi sur l’instruction publiq
 20.01.2011
 
 21.12.2011
+15.05.2014
 
 29.12.2011
+15.05.2014
 
 Modifications :
 1. n. : (d. : chap. III-IV >> chap. IV-V) chap. III, section 1 du chap. III, ( d. : 15-18 >> 20-23) 15, 16, section 2 du chap. III, 17, 18, section 3 du chap. III, 19
+2. n.t. : rectification selon 7C/1, B 2 05 (18/1c)
