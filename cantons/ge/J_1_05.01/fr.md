@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 05.01"
 title: "Règlement d’application de la loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2013-07-31"
-source: "https://www.lexfind.ch/tolv/174500/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/174501/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31332"
 format: "pdf"
 ---
@@ -62,8 +62,8 @@ Art. 6 Médecine du travail
 Dans une perspective de médecine du travail, l'office :
 a) veille à la protection de la santé des travailleurs, prodigue des conseils et procède aux contrôles nécessaires;
 b) encourage les entreprises à avoir recours à des spécialistes, tels que médecins du travail et infirmières de santé au travail;
-c) mène des actions de sensibilisation du corps médical en matière de santé et de sécurité au travail, en concertation avec le département des affaires régionales, de l'économie
-et de la santé(11);
+c) mène des actions de sensibilisation du corps médical en matière de santé et de sécurité au travail, en concertation avec le département de l’emploi, des affaires sociales et de
+la santé(17);
 d) procède aux investigations et consultations appropriées dans ses locaux ou ceux de l'entreprise.
 Art. 7 Déclaration d'accident
 Tout accident ou autre sinistre au sein d'une entreprise, ayant nécessité l'intervention d'un médecin ou l'évacuation d'un blessé, doit être immédiatement annoncé à l'office.
@@ -88,14 +88,14 @@ L'employeur doit informer spontanément tout tiers appelé à concevoir, constru
 plans et sur toutes les particularités, les besoins ou les risques inhérents à ses activités.
 Art. 12 Autorisation de construire
 1 Les plans relatifs à la demande d'autorisation de construire doivent être adressés à l'office en deux exemplaires avec les pièces requises par les articles 38 et 39 OLT4, avant d'être
-présentés au département de l’urbanisme(15). L'office peut renoncer aux exigences de l'article 39 OLT4 et solliciter un seul exemplaire des plans pour les entreprises non industrielles
-ainsi que pour les entreprises soumises uniquement à la loi fédérale sur l'assurance-accidents, du 20 mars 1981 (ci-après : la loi sur l'assurance-accidents).
-2 Conformément à l'article 9, alinéa 4, du règlement d'application de la loi sur les constructions et les installations diverses, du 27 février 1978, le département de l’urbanisme (15) ne
-prend en considération une requête en autorisation de construire que lorsque les plans portent le visa d'approbation de l'office.
+présentés au département de l’aménagement, du logement et de l’énergie(17). L'office peut renoncer aux exigences de l'article 39 OLT4 et solliciter un seul exemplaire des plans pour
+les entreprises non industrielles ainsi que pour les entreprises soumises uniquement à la loi fédérale sur l'assurance-accidents, du 20 mars 1981 (ci‑après : la loi sur l'assuranceaccidents).
+2 Conformément à l'article 9, alinéa 4, du règlement d'application de la loi sur les constructions et les installations diverses, du 27 février 1978, le département de l’aménagement, du
+logement et de l’énergie(17) ne prend en considération une requête en autorisation de construire que lorsque les plans portent le visa d'approbation de l'office.
 3 L'office examine les plans et, s'il s'agit d'entreprises industrielles ou assimilées, au sens de l'article 1, alinéa 2, OLT4, requiert les préavis nécessaires, conformément à l'article 7,
 alinéa 1, de la loi fédérale dans l’industrie, l’artisanat et le commerce (LTr), du 13 mars 1964 (ci-après : la loi sur le travail).
-4 S'il accepte les plans, l'office y appose son visa d'approbation et communique sa décision au requérant.
 
+4 S'il accepte les plans, l'office y appose son visa d'approbation et communique sa décision au requérant.
 5 Lorsqu'une entreprise n'est pas soumise à la loi sur le travail, mais uniquement à la loi sur l'assurance-accidents, ou lorsque la demande porte sur des locaux non attribués, l'office
 peut assortir son visa d'approbation de réserves ou de recommandations.
 Art. 13 Etendue de l'examen des plans
@@ -109,10 +109,12 @@ l'exception de son article 20.
 Art. 14 Prévention incendie
 1 Afin de garantir la protection des travailleurs, les compétences de l'office en matière de prévention incendie se limitent au contrôle du respect :
 a) des dispositions y relatives de l'ordonnance 4 relative à la loi sur le travail ainsi que des articles 36 et 40 OPA, s'agissant des entreprises industrielles ou assimilées, au sens
-de l'article 1, alinéa 2, OLT4. L'office peut requérir l'avis technique du service de la police du feu dépendant du département de l’urbanisme(15);(10)
+de l'article 1, alinéa 2, OLT4. L'office peut requérir l'avis technique du service de la police du feu dépendant du département de l’aménagement, du logement et de
+l’énergie (17);(10)
 b) des articles 36 et 40 OPA uniquement, s'agissant des entreprises non-industrielles ou soumises à la loi sur l’assurance-accidents uniquement (mesures de protection des
 travailleurs contre un danger d'explosion ou d'incendie, accessibilité des dispositifs d'alarme et du matériel de lutte contre le feu, information des travailleurs).
-2 Les compétences du département de l’urbanisme (15) ainsi que celles du département de la sécurité (15) sont réservées pour le surplus.
+2 Les compétences du département de l’aménagement, du logement et de l’énergie (17) ainsi que celles du département de la sécurité et de l’économie (17) sont réservées pour le
+surplus.
 Art. 15 Autorisation d'exploiter
 1 Une fois l'aménagement terminé, la demande d'autorisation d'exploiter une entreprise industrielle ou assimilée doit être adressée à l'office.
 2 Celui-ci requiert le préavis du secrétariat d'Etat à l'économie et, si nécessaire, celui de la CNA.
@@ -182,8 +184,8 @@ d) la Société Suisse de l'Industrie du Gaz et des Eaux (SSIGE);
 e) l'Association suisse pour la technique du soudage (ASS);
 f) l'Association suisse d'inspection technique (ASIT);
 g) l'Organe de contrôle du Concordat intercantonal pour téléphériques et skilifts (IKSS).
-[Art. 23, 24, 25] (8)
 
+[Art. 23, 24, 25] (8)
 Art. 26 Règlements d'entreprise
 1 Sont réputées industrielles, au sens de l'article 15 de la loi, les entreprises soumises à la procédure d'assujettissement selon les articles 5 LTr et 1 OLT4.
 2 Les entreprises non industrielles peuvent établir un règlement d'entreprise, conformément aux articles 37 à 39 LTr, ainsi que 67 et 68 OLT1.
@@ -265,10 +267,10 @@ d) les horaires effectifs détaillés (durée du travail, début et fin du trava
 e) les attestations de salaire détaillées;
 f) les décomptes de cotisations sociales.
 4 L'office refuse de délivrer l'attestation à l'employeur qui ne fournit pas les pièces dans le délai imparti. (8)
+
 5 L'office, agissant dans le cadre des contrôles qui relèvent de sa compétence, ou sur requête motivée de la commission paritaire compétente, peut au surplus consulter ou se faire
 remettre toute autre pièce utile, notamment :
 a) les documents comptables, tels que le grand livre, les livres annexes, le rapport de l'organe de révision, les bilans signés ainsi que toute pièce probante permettant d'en vérifier
-
 l'exactitude;
 b) les contrats d'assurance;
 c) les déclarations de sinistre. (8)
@@ -315,7 +317,7 @@ d) tenir à la disposition des intéressés toutes les décisions des extensions
 canton;
 e) communiquer d'office au greffe de la juridiction des prud'hommes toutes les conventions collectives.
 
-Section 4 Contrats types de travail
+Section 4 Contrats-types de travail
 Art. 50 Procédure
 La procédure d'adoption des contrats-types de travail est régie par le règlement d'application de la loi concernant la chambre des relations collectives de travail, du 7 juillet 1999.
 Art. 51 Commission tripartite
@@ -326,7 +328,7 @@ Section 5 Travailleurs détachés
 Art. 52 Organes compétents
 Les différents organes compétents, au sens de l'article 35 de la loi, sont :
 a) l'office;
-b) l'office cantonal de la population dépendant du département de la sécurité (15);
+b) l'office cantonal de la population et des migrations (17) dépendant du département de la sécurité et de l’économie (17);
 c) (5)
 d) le conseil de surveillance;
 e) les commissions paritaires instituées par les conventions collectives de travail étendues.
@@ -353,7 +355,6 @@ travailleurs détachés ainsi que toute pièce probante permettant d'en vérifie
 
 Chapitre IVA(8) Lutte contre le travail au noir
 Art. 56A(8) Exécution des contrôles
-
 Les employeurs, travailleurs et indépendants faisant l'objet d'un contrôle doivent tenir à disposition des personnes qui effectuent les contrôles ou leur fournir, sur demande, tous
 renseignements et toutes pièces utiles à la vérification du respect de leurs obligations.
 2 Par pièces utiles, il faut entendre notamment :
@@ -434,9 +435,9 @@ Art. 66(8) Dispositions générales
 comptant est toutefois réservée.
 5 L'office peut refuser d'entrer en matière sur une requête lorsque le requérant est débiteur de l'office pour des émoluments impayés.
 6 Aucun émolument n'est perçu pour les requêtes émanant de l'administration cantonale.
+
 Art. 66A(8) Sanctions
 Les émoluments relatifs aux sanctions administratives ou pénales sont, selon le stade de la procédure, les suivants :
-
 a) sanction
 
 0 à 200 F
@@ -619,9 +620,9 @@ dès 32 001
 du périmètre de l'entreprise, la réaffectation de locaux ou le réaménagement de postes de travail.
 Art. 68 Modifications et prolongations de la durée du travail
 1 L'office perçoit, pour tout permis délivré à une entreprise industrielle ou non industrielle concernant le travail temporaire de nuit, le travail temporaire du dimanche, le travail continu
+
 temporaire, un émolument calculé en fonction du nombre d'heures à effectuer. Ce nombre s'obtient en multipliant le nombre de travailleurs par le nombre d'heures quotidiennes et par
 le nombre de jours. Le calcul effectué est joint à la requête.
-
 2 Le barème des émoluments est le suivant :
 Heures à effectuer
 
@@ -722,8 +723,8 @@ c) le règlement d'application de la loi fédérale sur le travail à domicile, 
 d) le règlement d'exécution de la loi d'application de la loi fédérale sur le travail, du 20 décembre 1972;
 e) le règlement d'exécution de la loi fédérale sur la sécurité d'installations et d'appareils techniques, du 10 mars 1980;
 f) le règlement d'exécution de la loi d'application de la loi fédérale sur l'assurance-accidents, du 23 novembre 1988;
-g) le règlement concernant l'installation et l'exploitation des générateurs de vapeur et des récipients de vapeur et autres récipients sous pression, du 24 juillet 1925. (8)
 
+g) le règlement concernant l'installation et l'exploitation des générateurs de vapeur et des récipients de vapeur et autres récipients sous pression, du 24 juillet 1925. (8)
 Art. 79 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
@@ -769,6 +770,7 @@ Entrée en vigueur
 01.01.2011
 03.09.2012
 24.07.2013
+15.05.2014
 
 11.11.2008
 30.07.2009
@@ -778,6 +780,7 @@ Entrée en vigueur
 01.01.2011
 03.09.2012
 31.07.2013
+15.05.2014
 
 Modifications :
 1. n.t. : 38/1a, 39
@@ -798,3 +801,4 @@ a. : 23, 24, 25, 67/4
 14. n.t. : rectification selon 7C/1, B 2 05 (21/4, 21/5)
 15. n.t. : rectification selon 7C/1, B 2 05 (12/1, 12/2, 14/1a, 14/2, 52/b)
 16. a. : 21/5
+17. n.t. : rectification selon 7C/1, B 2 05 (6/c, 12/1, 12/2, 14/1a, 14/2, 52/b)
