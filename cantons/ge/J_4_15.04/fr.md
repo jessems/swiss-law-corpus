@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 15.04"
 title: "Règlement sur les collectes"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/177225/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/177226/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31582"
 format: "pdf"
 ---
@@ -32,8 +32,8 @@ l’association;
 d) les appels de fonds effectués soit au moyen de listes de souscriptions déposées dans des établissements ouverts au public, soit au moyen de souscriptions ouvertes dans les
 journaux ou publications, soit par l’envoi de chèques postaux.
 Art. 3 Autorisation préalable
-1 Nul ne peut organiser ou exploiter une collecte sans l'autorisation préalable du département des affaires régionales, de l'économie et de la santé (10), soit pour lui le service du
-commerce (ci-après : service).(9)
+1 Nul ne peut organiser ou exploiter une collecte sans l'autorisation préalable du département de la sécurité et de l’économie (12), soit pour lui le service du commerce (ci-après :
+service).(9)
 2 Seules peuvent être autorisées les collectes organisées dans un but de bienfaisance ou d’utilité publique.
 3 Les collectes organisées en faveur de particuliers sont interdites.
 Art. 4 Requête
@@ -63,7 +63,7 @@ g) si, eu égard aux circonstances, il n’apparaît pas opportun d’augmenter 
 2 L’autorisation est retirée lorsque des faits, qui en auraient empêché l’octroi, surviennent ou se révèlent postérieurement ou lorsque les conditions fixées ne sont pas observées.
 Art. 6 Octroi
 1 Le service accorde l'autorisation et en fixe les conditions en appréciant librement le but recherché par le bénéficiaire. (9)
-2 En règle générale, la durée d’une collecte restreinte est de quinze jours; elle est d’un mois au plus pour les autres collectes.
+2 En règle générale, la durée d’une collecte restreinte est de 15 jours; elle est d’un mois au plus pour les autres collectes.
 3 Les collectes ne doivent être effectuées que les jours ouvrables de 8 h à 12 h et de 14 h à 19 h.
 Art. 7 Publicité
 Les autorisations sont publiées dans la Feuille d’avis officielle, accompagnées du plan de la collecte ainsi que des conditions fixées.
@@ -149,10 +149,12 @@ Entrée en vigueur
 17.10.2007
 18.05.2010
 01.01.2011
+15.05.2014
 
 01.12.2007
 18.05.2010
 01.01.2011
+15.05.2014
 
 Modifications :
 1. n.t. : 12
@@ -168,3 +170,4 @@ a. : 12
 9. n.t. : 1, 3/1, 4/1, 4/3, 6/1, 8/1, 9/1, 10/1, 11/1, 15
 10. n.t. : rectification selon 7C/1, B 2 05 (3/1, 13/1, 13/2)
 11. n.t. : rectification selon 7C/1, B 2 05 (14)
+12. n.t. : rectification selon 7C/1, B 2 05 (3/1)
