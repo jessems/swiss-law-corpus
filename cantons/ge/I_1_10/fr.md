@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 10"
 title: "Loi sur la concurrence déloyale, l’indication et la surveillance des prix et sur les jeux-concours publicitaires"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/175129/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/175130/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31390"
 format: "pdf"
 ---
@@ -31,7 +31,7 @@ Chapitre I(5)
 
 Chapitre II(2) Indication et surveillance des prix
 Art. 4 Autorité compétente
-Le département des affaires régionales, de l'économie et de la santé (4) est l'autorité cantonale compétente pour :
+Le département de la sécurité et de l'économie (6) est l'autorité cantonale compétente pour :
 a) appliquer le droit fédéral régissant l'indication et la surveillance des prix;
 b) collaborer avec les autorités fédérales prévues par ce droit. (2)
 [Art. 5, 6, 7, 8, 9, 10, 11, 12] (2)
@@ -44,7 +44,7 @@ sont interdites.
 
 Chapitre IV Poursuite pénale
 Art. 14(2) Autorité compétente
-1 Le département des affaires régionales, de l'économie et de la santé (4) prononce l'amende prévue par :
+1 Le département de la sécurité et de l'économie (6) prononce l'amende prévue par :
 a) l'article 24 de la loi fédérale contre la concurrence déloyale;
 b) l'article 13 de la présente loi.
 2 Il peut déléguer ces compétences à l'un de ses services.
@@ -82,10 +82,12 @@ Entrée en vigueur
 27.08.2009
 18.05.2010
 28.11.2010
+15.05.2014
 
 01.01.2011
 18.05.2010
 01.01.2011
+15.05.2014
 
 Modifications :
 1. n.t. : 4 (note); a. : 4/2
@@ -94,3 +96,4 @@ a. : 5, 6, 7, 8, 9, 10, 11, 12
 3. n.t. : 14/3
 4. n.t. : rectification selon 7C/1, B 2 05 (4, 14/1)
 5. a. : chap. I, 1, 2, 3
+6. n.t. : rectification selon 7C/1, B 2 05 (4, 14/1)
