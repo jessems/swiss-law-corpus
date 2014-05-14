@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 24.01"
 title: "Règlement d’exécution de la loi sur la vente à l'emporter des boissons alcooliques"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/177199/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/177200/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31579"
 format: "pdf"
 ---
@@ -23,8 +23,8 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'article 17 de la loi sur la vente à l'emporter des boissons alcooliques, du 22 janvier 2004 (ci-après : la loi),
 arrête :
 Art. 1 (3) Département compétent
-Le département des affaires régionales, de l'économie et de la santé (5), soit pour lui le service du commerce (ci-après : service), est chargé de l'application des dispositions concernant
-la vente à l'emporter de boissons alcooliques.
+Le département de la sécurité et de l'économie (7), soit pour lui le service du commerce (ci-après : service), est chargé de l'application des dispositions concernant la vente à l'emporter
+de boissons alcooliques.
 Art. 2 Requête
 1 Celui qui requiert une autorisation de vente à l'emporter de boissons alcooliques au sens de l'article 5 de la loi doit déposer, au moins deux mois à l'avance, une requête en bonne et
 due forme au moyen de la formule adéquate édictée par le service.(3)
@@ -78,6 +78,7 @@ Entrée en vigueur
 10.12.2007
 18.05.2010
 12.12.2012
+15.05.2014
 
 30.05.2006
 01.12.2006
@@ -85,6 +86,7 @@ Entrée en vigueur
 01.01.2008
 18.05.2010
 01.01.2013
+15.05.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
@@ -93,3 +95,4 @@ Modifications :
 4. n.t. : 3/d
 5. n.t. : rectification selon 7C/1, B 2 05 (1)
 6. n.t. : 2/2a
+7. n.t. : rectification selon 7C/1, B 2 05 (1)
