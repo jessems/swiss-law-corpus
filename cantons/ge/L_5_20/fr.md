@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 20"
 title: "Loi sur les démolitions, transformations et rénovations de maisons d’habitation (mesures de soutien en faveur des locataires et de l’emploi)"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/177022/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/177023/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31561"
 format: "pdf"
 ---
@@ -59,7 +59,7 @@ c) l’aliénation d’appartements loués, en application de l’article 39.
 4 Il n’y a pas de changement d’affectation lorsque des locaux à usage commercial, administratif, artisanal ou industriel ont été temporairement affectés à l’habitation et qu’ils retrouvent
 leur destination commerciale, administrative, artisanale ou industrielle antérieure, pour autant qu’ils n’aient jamais été précédemment affectés au logement.(2)
 Art. 4 Compétence
-Le département de l’urbanisme (17) (ci-après : département) est l’autorité compétente pour l’application de la présente loi.
+Le département de l’aménagement, du logement et de l’énergie (18) (ci-après : département) est l’autorité compétente pour l’application de la présente loi.
 
 Chapitre II Démolitions
 Art. 5 Principe
@@ -259,7 +259,7 @@ Crédit d’investissement
 en œuvre de ce bonus conjoncturel. Ce crédit est réparti en tranches annuelles inscrites au budget d’investissement dès 2004 sous la rubrique 52.01.00.568.01. (8)
 Loi sur la gestion administrative et financière de l’Etat
 
-8 La présente section est soumise aux dispositions de la loi sur la gestion administrative et financière de l’Etat, du 7 octobre 1993. (1)
+8 La présente section est soumise aux dispositions de la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013 (18).(1)
 Art. 18 Utilisation
 Les crédits sont utilisés sous forme de subventions aux propriétaires d’immeubles d’habitation.
 Art. 19 Commission d’attribution
@@ -326,7 +326,8 @@ département considère :
 a) soit que la démolition est susceptible d’être autorisée;
 b) soit que l’état de l’immeuble impose à l’évidence sa transformation hors la présence des occupants.
 Art. 29 Obligation d’annoncer
-Tout appartement laissé vide doit être annoncé par son propriétaire ou son gérant dans les 3 mois à l’office cantonal de la population. Celui-ci avise alors le département.
+Tout appartement laissé vide doit être annoncé par son propriétaire ou son gérant dans les 3 mois à l’office cantonal de la population et des migrations (18). Celui-ci avise alors le
+département.
 Art. 30 Demande de renseignements
 Lorsqu’il constate ou apprend qu’un appartement demeure vide sans motif légitime, le département adresse une demande de renseignements au propriétaire. Il attire son attention sur
 les dispositions du présent chapitre et l’invite à indiquer par écrit dans les 15 jours les motifs pour lesquels et la date depuis laquelle l’appartement est laissé vide.
@@ -391,9 +392,9 @@ Motifs d’autorisation
 4 Le département autorise l’aliénation d’un appartement si celui-ci :
 a) a été dès sa construction soumis au régime de la propriété par étages ou à une forme de propriété analogue;
 b) était, le 30 mars 1985, soumis au régime de la propriété par étages ou à une forme de propriété analogue et qu’il avait déjà été cédé de manière individualisée;
+
 c) n’a jamais été loué;
 d) a fait une fois au moins l’objet d’une autorisation d’aliéner en vertu de la présente loi.
-
 L’autorisation ne porte que sur un appartement à la fois. Une autorisation de vente en bloc peut toutefois être accordée en cas de mise en vente simultanée, pour des motifs
 d’assainissement financier, de plusieurs appartements à usage d’habitation ayant été mis en propriété par étages et jusqu’alors offerts en location, avec pour condition que l’acquéreur
 ne peut les revendre que sous la même forme, sous réserve de l’obtention d’une autorisation individualisée au sens du présent alinéa.(5)
@@ -478,6 +479,7 @@ Art. 50 Entrée en vigueur
 1 La présente loi entre en vigueur dès le lendemain de la publication de l’arrêté de promulgation.
 2 Ses dispositions s’appliquent aux demandes d’autorisation pendantes devant le département au jour de son entrée en vigueur, ainsi qu’à celles qui, à ce même jour, font l’objet de
 procédures pendantes devant la commission de recours ou le Tribunal administratif.
+
 3 Les alinéas 1 et 2 s’appliquent également aux modifications apportées à la présente loi. (2)
 
 RSG
@@ -531,11 +533,13 @@ faveur des locataires et de l’emploi)
 01.01.2011
 15.11.2011
 03.09.2012
+15.05.2014
 
 01.01.2011
 01.01.2011
 15.11.2011
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n. : (d. : 17/5-7 >> 17/6-8) 17/5
@@ -559,3 +563,4 @@ a. : 9/5b, 9/5c
 15. n.t. : rectification selon 7C/1, B 2 05 (45 (note), 45/1, 45/2, 45/5)
 16. n.t. : rectification selon 7C/1, B 2 05 (38)
 17. n.t. : rectification selon 7C/1, B 2 05 (4)
+18. n.t. : rectification selon 7C/1, B 2 05 (4, 17/8, 29)
