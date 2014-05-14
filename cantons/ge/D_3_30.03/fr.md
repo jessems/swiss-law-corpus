@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 30.03"
 title: "Règlement d’application de l'article 8A de la loi sur les droits d'enregistrement"
 lang: "fr"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/170117/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/170118/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30912"
 format: "pdf"
 ---
@@ -67,7 +67,7 @@ Chapitre III Affectation effective de l'immeuble à la résidence principale de 
 Art. 5 Preuve de l'affectation conforme à la loi
 1 La preuve de l'affectation effective de l'immeuble à la résidence principale de l'acquéreur doit parvenir à l'administration au plus tard à l'échéance du délai de 2 ans fixé par la loi.
 2 Le bénéficiaire de la réduction des droits est tenu, dans tous les cas, de compléter et de retourner à l'administration le formulaire de déclaration d'affectation effective établi à cet effet,
-accompagné d'une attestation de résidence de l'office cantonal de la population.
+accompagné d'une attestation de résidence de l'office cantonal de la population et des migrations (11).
 3 La date de l'affectation effective du logement, déclarée selon l'alinéa 2, à partir de laquelle le bénéficiaire de la réduction est tenu d'occuper l'immeuble conformément à la loi, doit
 être justifiée par toute pièce utile.
 
@@ -123,6 +123,7 @@ Entrée en vigueur
 22.02.2012
 20.02.2013
 05.02.2014
+15.05.2014
 
 01.03.2005
 01.03.2006
@@ -134,6 +135,7 @@ Entrée en vigueur
 01.03.2012
 01.03.2013
 01.03.2014
+15.05.2014
 
 Modifications :
 1. n. : 1/5, 1/6
@@ -146,3 +148,4 @@ Modifications :
 8. n.t. : 1/1, 1/2, 1/5, 1/6
 9. n.t. : 1/5, 1/6
 10. n.t. : 1/5, 1/6
+11. n.t. : rectification selon 7C/1, B 2 05 (5/2)
