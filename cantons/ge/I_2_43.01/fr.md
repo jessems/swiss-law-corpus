@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 43.01"
 title: "Règlement d'exécution de la loi sur les prêteurs professionnels, les prêts d'argent et l'octroi de crédits"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/174121/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/174122/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31304"
 format: "pdf"
 ---
@@ -26,9 +26,8 @@ vu l'ordonnance relative à la loi fédérale sur le crédit à la consommation,
 vu la loi sur les prêteurs professionnels, les prêts d'argent et l'octroi de crédits, du 24 octobre 2003, notamment ses articles 1 et 3 (ci-après : la loi cantonale),
 arrête :
 Art. 1 Conditions d'octroi
-1 Conformément à l'article 6, alinéa 1, de la loi cantonale, sur délégation du Conseil d'Etat, le département des affaires régionales, de l'économie et de la santé, soit pour lui le service
-du commerce (ci-après : service), est compétent pour recevoir et instruire les demandes d'autorisation, ainsi que pour délivrer et retirer les autorisations. Le département de la
-sécurité(7) peut être chargé de recueillir des éléments d'information permettant d'apprécier si le requérant remplit les conditions d'octroi de l'autorisation. (5)
+1 Conformément à l'article 6, alinéa 1, de la loi cantonale, sur délégation du Conseil d'Etat, le département de la sécurité et de l'économie (8), soit pour lui le service du commerce (ciaprès : service), est compétent pour recevoir et instruire les demandes d'autorisation, ainsi que pour délivrer et retirer les autorisations. Le département de la sécurité et de
+l’économie (8) peut être chargé de recueillir des éléments d'information permettant d'apprécier si le requérant remplit les conditions d'octroi de l'autorisation. (5)
 2 Celui qui, sur le territoire de la Confédération, consent un crédit à la consommation en qualité de prêteur ou de courtier en crédit, doit en solliciter l'autorisation auprès du service,
 conformément aux conditions relatives à la domiciliation stipulées à l'article 39, alinéa 2, de la loi fédérale. (3)
 3 L'autorisation est accordée, si les conditions prévues aux articles 40 de la loi fédérale et 4, 5, et 6 de l'ordonnance fédérale sont respectées. Le requérant doit présenter un extrait du
@@ -103,12 +102,14 @@ Entrée en vigueur
 03.11.2010
 06.04.2011
 03.09.2012
+15.05.2014
 
 01.12.2007
 18.05.2010
 11.11.2010
 14.04.2011
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n. : 2/3-6
@@ -120,3 +121,4 @@ a. : chap. I-V
 5. n.t. : 1/1
 6. n.t. : 8/2, 9
 7. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+8. n.t. : rectification selon 7C/1, B 2 05 (1/1)
