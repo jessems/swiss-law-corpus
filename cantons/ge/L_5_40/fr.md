@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 40"
 title: "Loi sur l’exercice des professions d’architecte et d’ingénieur"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/170702/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/170703/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30974"
 format: "pdf"
 ---
@@ -38,7 +38,8 @@ c) n’avoir subi aucune condamnation criminelle ou correctionnelle pour des fai
 2 Peut être également inscrite au tableau des mandataires la personne remplissant les conditions prescrites à l’article 3, alinéa 1, qui exerce sa profession dans un bureau ou une
 entreprise comportant un département d’architecture ou de génie civil dont elle dirige l’activité.
 3 L’inscription temporaire peut être accordée à des personnes domiciliées professionnellement hors du canton, mais remplissant les autres conditions prescrites à l’alinéa 1.
-4 L’inscription a lieu selon les modalités fixées par voie réglementaire; elle est prononcée par le département de l’urbanisme (9) (ci-après : département).
+4 L’inscription a lieu selon les modalités fixées par voie réglementaire; elle est prononcée par le département de l’aménagement, du logement et de l’énergie (10) (ci-après :
+département).
 Art. 4 Capacités professionnelles
 1 Justifient de capacités professionnelles suffisantes au sens de la présente loi :
 a) les personnes :
@@ -93,8 +94,8 @@ f) 2 fonctionnaires occupant des postes supérieurs au sein du département.
 3 Les membres désignés sous lettres b à e de l’alinéa 2 sont choisis parmi les mandataires proposés par les organisations professionnelles intéressées.
 4 Il est adjoint à chaque membre titulaire désigné sous lettres b à e un membre suppléant justifiant des mêmes qualifications.
 5 (3)
-Art. 10 Organisation et fonctionnement
 
+Art. 10 Organisation et fonctionnement
 Le Conseil d’Etat fixe, par voie réglementaire, les modalités d’organisation et de fonctionnement de la chambre.
 Art. 11 Mission
 1 La chambre a pour mission de conseiller l’autorité compétente, de veiller au respect des devoirs professionnels et de réprimer les infractions à la présente loi.
@@ -168,12 +169,14 @@ Entrée en vigueur
 28.02.2006
 02.07.2010
 03.09.2012
+15.05.2014
 
 25.06.1994
 01.01.2000
 28.02.2006
 31.08.2010
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n.t. : 15
@@ -189,3 +192,4 @@ a. : 4/1d (d. : 4/1e >> 4/1d),
 7. n.t. : rectification selon 7C/1, B 2 05 (3/4)
 8. a. : 12
 9. n.t. : rectification selon 7C/1, B 2 05 (3/4)
+10. n.t. : rectification selon 7C/1, B 2 05 (3/4)
