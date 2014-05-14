@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 13.03"
 title: "Règlement sur l’état civil"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/172619/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/172620/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31161"
 format: "pdf"
 ---
@@ -24,24 +24,24 @@ vu l’ordonnance fédérale sur les émoluments en matière d’état civil (OE
 vu la loi sur l’état civil, du 19 décembre 1953,
 arrête :
 Art. 1 Données non litigieuses
-La direction cantonale de l’état civil peut admettre que la preuve de données relatives à l’état civil repose sur une déclaration faite à l’officier de l’état civil lorsqu’il ressort des documents
-et informations à disposition que les données en question ne sont pas litigieuses (art. 17, OEC).
+Le service de l’état civil (10) peut admettre que la preuve de données relatives à l’état civil repose sur une déclaration faite à l’officier de l’état civil lorsqu’il ressort des documents et
+informations à disposition que les données en question ne sont pas litigieuses (art. 17, OEC).
 Art. 2 Mariage d'étrangers (3)
-1 La direction cantonale de l’état civil statue sur les demandes d’autorisations de mariage par les fiancés étrangers et dont aucun n’est domicilié en Suisse (art. 69, al. 2, et 73, OEC). (3)
-2 La direction cantonale de l’état civil statue sur les demandes de célébrer le mariage conformément au droit national de l’un des fiancés s’il peut être célébré conformément aux
-conditions prévues par le droit national de l’un des fiancés et s’il est compatible avec l’ordre public suisse (art. 73, al. 3, et 74, OEC).(3)
+1 Le service de l’état civil (10) statue sur les demandes d’autorisations de mariage par les fiancés étrangers et dont aucun n’est domicilié en Suisse (art. 69, al. 2, et 73, OEC). (3)
+2 Le service de l’état civil (10) statue sur les demandes de célébrer le mariage conformément au droit national de l’un des fiancés s’il peut être célébré conformément aux conditions
+prévues par le droit national de l’un des fiancés et s’il est compatible avec l’ordre public suisse (art. 73, al. 3, et 74, OEC).(3)
 Art. 3 (3) Enfant mort-né
 Un certificat médical émanant d'un médecin autorisé à pratiquer dans le canton de Genève doit être établi pour chaque naissance d'un enfant mort-né (art. 35, al. 5, OEC).
-Art. 4 (6) Direction cantonale de l'état civil
-La direction cantonale de l’état civil est placée sous la surveillance directe du département de la sécurité (8) (ci-après : département).
+Art. 4 (6) Service de l'état civil (10)
+La service de l’état civil (10) est placé sous la surveillance directe du département de la sécurité et de l’économie (10) (ci-après : département).
 Art. 5 Office cantonal de l'état civil spécialisé
-L’office cantonal de l’état civil spécialisé est rattaché administrativement à la direction cantonale de l’état civil.
-Art. 6 Attributions de la direction cantonale de l'état civil
-Cette direction a, notamment les attributions suivantes :
+L’office cantonal de l’état civil spécialisé est rattaché administrativement au service de l’état civil (10).
+Art. 6 Attributions du service de l'état civil (10)
+Ce service (10) a, notamment les attributions suivantes :
 a) surveiller que les arrondissements disposent d'un local convenable pour la célébration des mariages et l'enregistrement des partenariats, et des locaux appropriés pour les
 autres activités;(3)
 b) surveiller que les pièces justificatives qui ont servi à l’enregistrement de données de l’état civil ou ont été produites en vue du mariage ou du partenariat enregistré soient
-conservées à l’abri du feu, de l’eau et de l’effraction ; il en est de même pour les anciens registres (art. 31, OEC); (2)
+conservées à l’abri du feu, de l’eau et de l’effraction; il en est de même pour les anciens registres (art. 31, OEC);(2)
 c) surveiller que les arrondissements soient pourvus du matériel nécessaire et qu'ils reçoivent régulièrement les publications officielles concernant l'arrondissement; (3)
 d) autoriser la suppression des pièces justificatives au bout de 10 ans si elles sont microfilmées ou enregistrées sur un support électronique (art. 32, al. 2, OEC);
 e) conserver les dossiers de mariage de tous les arrondissements du canton célébrés avant le 1 er janvier 2006 ou leurs microfilms (art. 31, OEC); (3)
@@ -58,16 +58,16 @@ o) autoriser la divulgation de données personnelles à des fins de recherches s
 en particulier la recherche généalogique (art. 60, OEC);
 p) intervenir d’office dans les cas de gestion irrégulière dans les services qui lui sont subordonnés (art. 86, OEC);
 q) veiller au respect de la protection et la sécurité des données (art. 83, al. 1, OEC);
-r) collaborer étroitement avec l’office cantonal de la population pour les cas étrangers;
+r) collaborer étroitement avec l’office cantonal de la population et des migrations (10) pour les cas étrangers;
 s) collaborer avec le service cantonal des naturalisations en vue de déterminer l’identité exacte des candidats à la naturalisation.
 Art. 7 Attributions de l'office cantonal de l'état civil spécialisé
 Cet office a, notamment, les attributions suivantes :
-a) assurer la gestion des registres informatisés « Infostar » dans les arrondissements de l’état civil du canton et auprès de la direction cantonale de l’état civil;
+a) assurer la gestion des registres informatisés « Infostar » dans les arrondissements de l’état civil du canton et auprès du service de l’état civil (10);
 b) assumer les tâches de support-métier auprès des officiers de l’état civil du canton pour « Infostar »;
-c) assurer la formation et le support-métier du personnel des arrondissements de l’état civil et de la direction cantonale de l’état civil en matière de registre des personnes;
+c) assurer la formation et le support-métier du personnel des arrondissements de l’état civil et du service de l’état civil (10) en matière de registre des personnes;
 d) contrôler les modifications du programme « Infostar », effectuées par le service intercommunal d'informatique de l'Association des communes genevoises dans les
-arrondissements, l'office cantonal de l'état civil spécialisé et la direction cantonale de l'état civil;(3)
-e) enregistrer dans le système « Infostar » les décisions ou les actes étrangers concernant l'état civil en vertu des décisions de la direction cantonale de l'état civil; (3)
+arrondissements, l'office cantonal de l'état civil spécialisé et le service de l'état civil(10);(3)
+e) enregistrer dans le système « Infostar » les décisions ou les actes étrangers concernant l'état civil en vertu des décisions du service de l'état civil (10);(3)
 f) enregistrer dans le système « Infostar » les jugements ou les décisions des tribunaux ou des autorités administratives prononcées dans le canton; (3)
 g) enregistrer dans le système « Infostar » les décisions administratives de la Confédération concernant les ressortissants genevois ou les jugements du Tribunal fédéral si la
 décision a été prise en première instance par un tribunal genevois.(3)
@@ -87,18 +87,20 @@ supérieur à 40% en ce qui concerne les tâches relatives à l'état civil (art
 6 Les conditions de nomination sont soumises aux dispositions de l’article 4, OEC. L’article 4, alinéa 3, lettre c, OEC ne s’applique pas aux magistrats désignés comme officiers de
 l’état civil extraordinaires.
 Art. 9 (6) Officiers de l'état civil nommés pour l'ensemble des arrondissements
-Si, à titre exceptionnel, les officiers de l'état civil d'un arrondissement sont tous empêchés, le directeur ou la directrice de la direction cantonale de l'état civil et, avec son autorisation,
-les officiers d'un autre arrondissement sont habilités à fonctionner en qualité d'officiers d'état civil remplaçants.
+Si, à titre exceptionnel, les officiers de l'état civil d'un arrondissement sont tous empêchés, le directeur ou la directrice du service de l'état civil
+d'un autre arrondissement sont habilités à fonctionner en qualité d'officiers d'état civil remplaçants.
 Art. 10 Limite d'âge
 1 La limite d’âge pour être nommé officier de l’état civil est fixée à 65 ans révolus.
 2 Cette limite ne concerne pas les magistrats désignés officiers de l’état civil extraordinaires.
+
+(10) et, avec son autorisation, les officiers
+
 Art. 11 Organisation des arrondissements
 1 Les locaux des arrondissements doivent être installés dans un bâtiment officiel. (3)
-
 2 Ils doivent être accessibles aux heures officielles fixées.
 Art. 12(2) Heures de service, célébration des mariages et enregistrement des partenariats
-1 Sous réserve de l'approbation de la direction cantonale de l'état civil, le chef de l'arrondissement arrête les heures de service de son arrondissement, de la célébration des mariages
-et de l'enregistrement des partenariats. (3)
+1 Sous réserve de l'approbation du service de l'état civil (10), le chef de l'arrondissement arrête les heures de service de son arrondissement, de la célébration des mariages et de
+l'enregistrement des partenariats.(3)
 2 Aucun mariage ou partenariat ne peut respectivement être célébré ou enregistré le dimanche ou les jours fériés officiels (art. 72, al. 3, OEC).
 3 Les mariages et partenariats peuvent respectivement être célébrés et enregistrés entre 08h00 et 19h00.
 4 Les mariages sont célébrés dans la salle des mariages de l'arrondissement de l'état civil choisi par les fiancés (art. 70, al. 1, OEC). (3)
@@ -107,8 +109,8 @@ Art. 13 Obligations des officiers de l'état civil et du personnel de l'état ci
 1 L’officier de l’état civil est tenu d’exercer ses fonctions d’une manière strictement conforme aux dispositions du code civil suisse, de l’ordonnance fédérale sur l’état civil, de la loi
 genevoise sur l’état civil et du présent règlement, ainsi qu’à toutes dispositions légales et instructions édictées en la matière par les autorités fédérales et cantonales.
 2 Il a en particulier l’obligation :
-a) de participer aux cours organisés par le groupe de formation des cantons latins et par la direction cantonale de l'état civil, afin d'acquérir la formation lui permettant d'assurer
-une exacte exécution de ses tâches (art. 1, al. 1, OEC); les magistrats désignés comme officiers de l'état civil extraordinaires sont astreints à un cours relatif à la célébration des
+a) de participer aux cours organisés par le groupe de formation des cantons latins et par le service de l'état civil (10), afin d'acquérir la formation lui permettant d'assurer une
+exacte exécution de ses tâches (art. 1, al. 1, OEC); les magistrats désignés comme officiers de l'état civil extraordinaires sont astreints à un cours relatif à la célébration des
 mariages (art. 96, al. 1, lettre b, OEC);(6)
 b) de conserver dans un dossier spécial, muni d’un répertoire, les textes législatifs (ordonnance, loi, règlement), et les circulaires fédérales et cantonales relatives à l’état civil;
 c) d’être abonné à la revue de l’état civil, le coût de l’abonnement étant à la charge du budget communal;
@@ -119,12 +121,11 @@ f) d’avoir un sceau spécial portant les armoiries genevoises avec la légende
 les pièces ayant un caractère officiel et ne peut être utilisé pour les pièces étrangères à l’état civil;
 g) d'utiliser un sceau sec pour l'établissement de documents élaborés au moyen d'un support électronique; (3)
 h) de conserver les pièces justificatives pendant 50 ans; si ces pièces sont microfilmées ou enregistrées sur un support électronique, elles peuvent être supprimées au bout de
-10 ans avec l’autorisation de la direction cantonale de l’état civil (art. 32, OEC);
-i) de signaler à la direction cantonale de l’état civil les inexactitudes contenues dans les inscriptions closes (art. 29, al. 3, OEC);
+10 ans avec l’autorisation du service de l’état civil(10) (art. 32, OEC);
+i) de signaler au service de l’état civil (10) les inexactitudes contenues dans les inscriptions closes (art. 29, al. 3, OEC);
 j) d’utiliser, pour les documents d’état civil, la qualité de papier définie dans les directives de l'Office fédéral de l'état civil (art. 6, al. 2, OEC).
 Art. 14 Emoluments
-L’officier de l’état civil et la direction cantonale de l’état civil sont tenus d’appliquer les tarifs fixés dans l’ordonnance fédérale sur les émoluments en matière d’état civil, du 27 octobre
-1999.
+L’officier de l’état civil et le service de l’état civil (10) sont tenus d’appliquer les tarifs fixés dans l’ordonnance fédérale sur les émoluments en matière d’état civil, du 27 octobre 1999.
 Art. 15 Récusation
 1 L’officier de l’état civil n’est pas autorisé à divulguer des données :
 a) s’il a un intérêt personnel;
@@ -140,18 +141,18 @@ a) survenus dans le canton;
 b) de ressortissants genevois décédés hors du canton;
 c) de personnes résidant dans le canton.
 2 Il est interdit aux officiers de l’état civil de fournir à quiconque une liste des naissances, reconnaissances, mariages, et partenariats enregistrés.
-3 La direction cantonale de l’état civil tient à jour un répertoire des personnes qu’elle a autorisées à recevoir des données personnelles à des fins de recherche en application de l’article
-60 de l’ordonnance fédérale sur l’état civil, du 28 avril 2004, et de l’article 6, lettre o, du présent règlement. Ce répertoire est communiqué au préposé cantonal à la protection des
-données et à la transparence.
+3 Le service de l’état civil (10) tient à jour un répertoire des personnes qu’il a autorisées à recevoir des données personnelles à des fins de recherche en application de l’article 60 de
+l’ordonnance fédérale sur l’état civil, du 28 avril 2004, et de l’article 6, lettre o, du présent règlement. Ce répertoire est communiqué au préposé cantonal à la protection des données et
+à la transparence.
 Art. 17 Communications
 1 Outre les communications prescrites par l’ordonnance fédérale sur l’état civil (art. 49 à 56, OEC), les officiers de l’état civil doivent envoyer :
-a) à la direction cantonale de l’état civil :
+a) au service de l’état civil (10) :
 1° une copie de la déclaration concernant le nom en cas de mariage à l'étranger, (3)
 2° une photocopie du certificat de capacité matrimoniale, (3)
 3° une communication pour chaque décès survenu dans le canton;
 b) à la direction de l’enregistrement et à la justice de paix, une communication de décès et cela dès la déclaration (art. 256 de la loi générale sur les contributions publiques, du 9
 novembre 1887).
-2 L'office cantonal d'état civil spécialisé est chargé de la communication, à la direction de l'enregistrement et à la justice de paix, des décès survenus dans un autre canton ou à
+2 L'office cantonal de l'état civil spécialisé est chargé de la communication, à la direction de l'enregistrement et à la justice de paix, des décès survenus dans un autre canton ou à
 l'étranger, en cas de domicile dans le canton et pour autant qu'il en ait connaissance.
 3 Sur demande du Tribunal de protection de l'adulte et de l'enfant, adressée par courriel, l'arrondissement de l'état civil du domicile de la personne concernée lui communique,
 également par courriel et dans les 4 jours ouvrables, l'existence ou l'inexistence d'un mandat pour cause d'inaptitude.(9)
@@ -160,7 +161,7 @@ Les décisions de l'officier de l'état civil peuvent faire l'objet d'un recours
 OEC et art. 5 de la loi sur l'état civil, du 19 décembre 1953).
 Art. 19(6) Formation
 1 La formation du personnel de l'état civil est assurée par le groupe de formation des cantons latins.
-2 Elle peut également être assurée par la direction cantonale de l'état civil, avec la collaboration de l'association des officiers de l'état civil.
+2 Elle peut également être assurée par le service de l'état civil (10), avec la collaboration de l'association des officiers de l'état civil.
 Art. 20(6) Frais
 Les frais relatifs à la participation au groupe de formation des cantons latins sont assurés par le département.
 Art. 21(6) Clause abrogatoire
@@ -172,9 +173,7 @@ RSG
 
 Intitulé
 
-Date d'adoption
-
-Entrée en vigueur
+Date d'adoption Entrée en vigueur
 
 E 1 13.03
 
@@ -184,40 +183,39 @@ R sur l’état civil
 
 07.12.2004
 
+1. n.t. : rectification selon 7C/1, B 2 05 (4, 8, 18, 19, 20, 23, 26, 27)
 28.02.2006
+2. n.t. : 2/1, 2/4, 6/a, 6/b, 6/e, 12, 13/2e, 15/1b, 16
 01.11.2006
+3. n. : 7/g, 12/5;
 07.02.2007
+n.t. : 2 (note), 3, 6/a, 6/c, 6/e, 6/g, 6/h, 6/j, 6/k, 7/d, 7/e, 7/f, 8/2, 8/3, 9, 11/1, 12/1, 12/4, 13/2d, 13/2g, 17/1a 1°, 17/1a 2°, 22/1a, 22/1b, 24/1;
+a. : 2/1, 2/4 ( d. : 2/2-3 >> 2/1-2), 13/2e
+4. n. : 7A
+15.12.2008
+5. n.t. : 8/1
+04.02.2009
+6. n.t. : 4, 7A/a, 8/1, 9, 13/2a, 18, 19, 20;
+17.02.2010
+a. : 20, 21, 22, 23, 24, 25 ( d. : 26 >> 20), 27 ( d. : 28-29 >> 21-22)
+7. n.t. : 16
+21.12.2011
+8. n.t. : rectification selon 7C/1, B 2 05 (4)
+03.09.2012
+9. n. : 17/3
+19.12.2012
+10. n.t. : rectification selon 7C/1, B 2 05 (1, 2/1, 2/2, 4 (note), 4, 5, 6 (note), 6 phr. 1, 6/r, 7/a, 7/c, 7/d, 7/e, 9, 12/1, 13/2a, 13/2h, 13/2i, 14, 16/3, 17/1a phr. 1, 19/2)15.05.2014
 
 28.02.2006
 01.01.2007
 02.04.2007
 
-15.12.2008
-04.02.2009
-17.02.2010
+Modifications :
 
 20.12.2008
 12.02.2009
 25.02.2010
-
-21.12.2011
-03.09.2012
-19.12.2012
-
 29.12.2011
 03.09.2012
 01.01.2013
-
-Modifications :
-1. n.t. : rectification selon 7C/1, B 2 05 (4, 8, 18, 19, 20, 23, 26, 27)
-2. n.t. : 2/1, 2/4, 6/a, 6/b, 6/e, 12, 13/2e, 15/1b, 16
-3. n. : 7/g, 12/5;
-n.t. : 2 (note), 3, 6/a, 6/c, 6/e, 6/g, 6/h, 6/j, 6/k, 7/d, 7/e, 7/f, 8/2, 8/3, 9, 11/1, 12/1, 12/4, 13/2d, 13/2g, 17/1a 1°, 17/1a 2°, 22/1a, 22/1b, 24/1;
-a. : 2/1, 2/4 ( d. : 2/2-3 >> 2/1-2), 13/2e
-4. n. : 7A
-5. n.t. : 8/1
-6. n.t. : 4, 7A/a, 8/1, 9, 13/2a, 18, 19, 20;
-a. : 20, 21, 22, 23, 24, 25 ( d. : 26 >> 20), 27 ( d. : 28-29 >> 21-22)
-7. n.t. : 16
-8. n.t. : rectification selon 7C/1, B 2 05 (4)
-9. n. : 17/3
+15.05.2014
