@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 2 15.01"
 title: "Règlement d’application de la loi sur les archives publiques"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/177313/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/177315/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31590"
 format: "pdf"
 ---
@@ -25,8 +25,9 @@ arrête :
 
 Titre I Disposition générale
 Art. 1 Autorités compétentes
-1 Le département de la sécurité (4) (ci-après : département) est chargé de l’application de la loi sur les archives publiques, du 1 er décembre 2000 (ci‑après : la loi).
-2 Les Archives d’Etat de Genève (5) (ci-après : Archives d’Etat) sont rattachées au département et exercent les compétences qui leur sont attribuées par la loi et le présent règlement.
+1 La chancellerie d'Etat(7) est chargée de l’application de la loi sur les archives publiques, du 1 er décembre 2000 (ci-après : la loi).
+2 Les Archives d’Etat de Genève (5) (ci-après : Archives d’Etat) sont rattachées à la chancellerie d'Etat (7) et exercent les compétences qui leur sont attribuées par la loi et le présent
+règlement.
 
 Titre II(3)
 [Art. 2, 3, 4, 5, 6] (3)
@@ -95,7 +96,6 @@ protégeant l’ordre public et la personnalité.
 Calcul du délai de protection
 
 3 Le dernier apport organique au dossier, au sens de l’article 12, alinéa 3, de la loi, déterminant l’année de clôture du dossier à partir de laquelle court le délai de protection se définit
-
 comme l’ultime ajout d’un document présentant un lien matériel avec le dossier et intégré à celui-ci.(3)
 Art. 17 Modalités
 1 L’utilisateur qui souhaite consulter des documents visés à l’article 12, alinéa 2, de la loi, du vivant de la personne concernée, doit fournir une autorisation écrite de celle-ci.
@@ -114,8 +114,8 @@ ou à en compromettre la conservation.
 
 Titre V Archives communales
 Art. 21 Organisation
-1 Les archives communales sont placées sous la responsabilité d’un magistrat communal, maire, conseiller administratif ou adjoint dont le nom est communiqué au département au
-début de chaque législature.
+1 Les archives communales sont placées sous la responsabilité d’un magistrat communal, maire, conseiller administratif ou adjoint dont le nom est communiqué à la chancellerie
+d'Etat(7) au début de chaque législature.
 2 Les communes peuvent se regrouper pour la désignation de l’archiviste visé à l’article 7 du présent règlement.
 Art. 22 Collaboration des Archives d’Etat
 Recueil de directives
@@ -143,7 +143,7 @@ b) la tenue à jour des inventaires.
 
 Titre VI Dispositions particulières relatives aux Archives d’Etat
 Art. 24 Salles publiques de travail
-Un règlement des salles publiques de travail des Archives d’Etat, approuvé par le chef du département, fixe les modalités de consultation et de reproduction.
+Un règlement des salles publiques de travail des Archives d’Etat, approuvé par le chancelier d'Etat (7), fixe les modalités de consultation et de reproduction.
 Art. 25 Dépôts par des particuliers ou des institutions
 1 Le dépôt d’archives privées, visées à l’article 1, alinéa 3, de la loi, aux Archives d’Etat fait, en principe, l’objet d’une convention fixant les modalités de gestion, de consultation et
 éventuellement de retrait.
@@ -178,8 +178,8 @@ Manuscrits historiques
 Classement général par fonds
 1 re section : Conseils
 2 e section : Politique intérieure
-3 e section : Politique extérieure
 
+3 e section : Politique extérieure
 4 e section : Confédération
 5 e section : Administrations publiques
 6 e section : Archives judiciaires
@@ -223,12 +223,14 @@ Entrée en vigueur
 21.12.2011
 03.09.2012
 04.03.2013
+15.05.2014
 
 28.02.2006
 18.05.2010
 29.12.2011
 03.09.2012
 04.03.2013
+15.05.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
@@ -236,3 +238,4 @@ Modifications :
 3. n. : 16/3; a. : titre II, 2, 3, 4, 5, 6
 4. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 5. n.t. : rectification selon 7C/1, B 2 05 (1/2)
+6. n.t. : rectification selon 7C/1, B 2 05 (1/1)
