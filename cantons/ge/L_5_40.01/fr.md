@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 40.01"
 title: "Règlement d’application de la loi sur l’exercice des professions d’architecte et d’ingénieur"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/169950/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/169951/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30894"
 format: "pdf"
 ---
@@ -23,7 +23,8 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur l’exercice des professions d’architecte et d’ingénieur, du 17 décembre 1982 (ci-après : la loi),
 arrête :
 Art. 1 Tableau des mandataires (1)
-1 Le département de l’urbanisme (8) (ci-après : département) dresse et tient à jour le tableau des mandataires professionnellement qualifiés (ci-après : mandataires).
+1 Le département de l’aménagement, du logement et de l’énergie (9) (ci-après : département) dresse et tient à jour le tableau des mandataires professionnellement qualifiés (ci-après :
+mandataires).
 2 Le tableau distingue les catégories suivantes :
 a) architectes;
 b) ingénieurs civils;
@@ -111,6 +112,7 @@ Entrée en vigueur
 28.02.2006
 21.02.2007
 03.09.2012
+15.05.2014
 
 18.06.1987
 30.06.1988
@@ -119,6 +121,7 @@ Entrée en vigueur
 28.02.2006
 01.03.2007
 03.09.2012
+15.05.2014
 
 Modifications et commentaire :
 a. ad 1/3 : (entrée en vigueur différée)
@@ -131,3 +134,4 @@ n.t. : 1/2, 3/7
 6. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 7. n.t. : 8/1
 8. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+9. n.t. : rectification selon 7C/1, B 2 05 (1/1)
