@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 35.01"
 title: "Règlement d’application de la loi sur l’organisation de la direction générale de la nature et du paysage"
 lang: "fr"
-version: "2013-09-18"
-source: "https://www.lexfind.ch/tolv/174809/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/174810/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31361"
 format: "pdf"
 ---
@@ -36,7 +36,7 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Compétences
-1 La direction générale de la nature et du paysage (ci-après : la direction générale) est rattachée au département de l’intérieur, de la mobilité et de l’environnement (ci-après :
+1 La direction générale de la nature et du paysage (ci-après : la direction générale) est rattachée au département de l’environnement, des transports et de l’agriculture (1) (ci-après :
 département).
 2 Elle constitue l'autorité compétente pour l'exécution, sur le territoire du canton de Genève, de la législation fédérale et des dispositions cantonales d'application relatives :
 a) à la biodiversité;
@@ -152,10 +152,17 @@ M 5 35.01
 
 R d’application de la loi sur l’organisation de la direction générale de la nature et du paysage
 
-Modification : néant
-
 Date d'adoption
-11.09.2013
 
 Entrée en vigueur
+
+11.09.2013
+
 18.09.2013
+
+15.05.2014
+
+15.05.2014
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (1/1)
