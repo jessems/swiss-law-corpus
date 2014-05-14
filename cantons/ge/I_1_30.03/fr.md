@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 30.03"
 title: "Règlement concernant l'indication des prix"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/176566/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/176567/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31522"
 format: "pdf"
 ---
@@ -20,11 +20,11 @@ du 26 novembre 1986
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale contre la concurrence déloyale, du 19 décembre 1986; (4)
-vu l'ordonnance sur l'indication des prix, du 11 décembre 1978, (4)
+vu l'ordonnance fédérale sur l'indication des prix, du 11 décembre 1978, (4)
 arrête :
 Art. 1 (4) Autorité cantonale
-1 Le département des affaires régionales, de l'économie et de la santé (5) est l'autorité compétente pour l'exécution des tâches dévolues au canton par les dispositions fédérales sur
-l'indication des prix mentionnées à l'article 2.
+1 Le département de la sécurité et de l'économie (6) est l'autorité compétente pour l'exécution des tâches dévolues au canton par les dispositions fédérales sur l'indication des prix
+mentionnées à l'article 2.
 2 Il délègue cette compétence au service du commerce (ci-après : service).
 Art. 2 (4) Compétences
 Le service est l'autorité compétente pour l'application de :
@@ -69,8 +69,10 @@ Entrée en vigueur
 01.12.2007
 
 18.05.2010
+15.05.2014
 
 18.05.2010
+15.05.2014
 
 Modifications :
 1. n. : 4°cons., 2/d;
@@ -81,3 +83,4 @@ n.t. : intitulé du règlement, 1/1, 2/c, 6
 n.t. : intitulé du règlement, 1, 2, 4, 5;
 a. : 3
 5. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+6. n.t. : rectification selon 7C/1, B 2 05 (1/1)
