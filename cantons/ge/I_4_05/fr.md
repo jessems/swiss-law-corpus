@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 05"
 title: "Loi générale sur le logement et la protection des locataires"
 lang: "fr"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/173202/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/173203/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31217"
 format: "pdf"
 ---
@@ -53,10 +53,11 @@ financement sera assuré par un autre financement.
 3 Le montant annuel de 35 000 000 F est attribué, chaque année, au Fonds, jusqu'à ce que la part des logements d'utilité publique atteigne 20% du parc locatif du canton.
 4 Les ressources financières du Fonds sont utilisées par l'Etat ou, au moyen de dotations, par des fondations immobilières de droit public et des communes pour acquérir des terrains,
 construire et acquérir des logements d'utilité publique et pour financer toute opération destinée à concourir à la réalisation du parc de logements d'utilité publique.
-5 L'attribution des ressources financières du Fonds est décidée par le département après consultation d'une commission d'attribution composée d'un représentant de l'office du
-logement, qui la préside, d'un représentant d'une fondation immobilière de droit public, d'un représentant de la Fondation pour la promotion du logement bon marché et de l'habitat
-coopératif, d'un représentant des associations professionnelles représentatives de l'immobilier et de la construction, d'un représentant des milieux de défense des locataires et d'un
-représentant désigné par l'association des communes genevoises. La composition de la commission d'attribution fait l'objet d'un arrêté du département.
+5 L'attribution des ressources financières du Fonds est décidée par le département après consultation d'une commission d'attribution composée d'un représentant de l'office cantonal
+du logement et de la planification foncière(42), qui la préside, d'un représentant d'une fondation immobilière de droit public, d'un représentant de la Fondation pour la promotion du
+logement bon marché et de l'habitat coopératif, d'un représentant des associations professionnelles représentatives de l'immobilier et de la construction, d'un représentant des milieux
+de défense des locataires et d'un représentant désigné par l'association des communes genevoises. La composition de la commission d'attribution fait l'objet d'un arrêté du
+département.
 6 Les ressources financières du Fonds sont affectées à concurrence de 70% au moins à l'acquisition de terrains constructibles et la réalisation de logements d'utilité publique neufs.
 7 Le solde des ressources financières du Fonds peut être affecté à l'acquisition d'immeubles de logements existants.
 8 En cas de situation particulière :
@@ -95,8 +96,8 @@ tour, de manière séparée, aux parties liées par l’acte :
 a) soit sa décision de renoncer à l’exercice du droit de préemption;
 b) soit sa décision d’acquérir le bien-fonds aux prix et conditions fixés dans l’acte;
 c) soit son offre d’acquérir le bien-fonds aux prix et conditions fixés par elle; (25)
-d) à défaut d’acceptation de l’offre visée sous lettre c, sa décision de recourir, si elle maintient sa volonté d’acquérir le bien-fonds et si les conditions légales sont réunies, à la
 
+d) à défaut d’acceptation de l’offre visée sous lettre c, sa décision de recourir, si elle maintient sa volonté d’acquérir le bien-fonds et si les conditions légales sont réunies, à la
 procédure d’expropriation conformément à l’article 6.(25)
 3 Dans les communes de moins de 3000 habitants, la procédure ci-dessus est suivie par l’autorité communale en vertu de l’article 3, alinéa 3.
 Remboursement des frais
@@ -182,8 +183,8 @@ c) 5 ans avant l’échéance du droit, les parties doivent s’avertir de leurs
 de superficie pour une nouvelle période de trente ans au maximum. La même procédure et les mêmes délais s’appliquent en cas de renouvellements ultérieurs.
 Art. 13B(26) Coopératives bénéficiaires
 La Fondation ne peut conclure des contrats de droit de superficie, au sens des articles 779 et suivants du code civil, avec des coopératives d’habitation que si celles-ci répondent aux
-conditions suivantes :
 
+conditions suivantes :
 a) elles poursuivent des activités sans but lucratif;
 b) elles réservent la location de leurs appartements à leurs coopérateurs;
 c) elles procèdent au rachat obligatoire à la valeur nominale des parts sociales de leurs membres lorsqu’ils quittent leur appartement;
@@ -219,7 +220,7 @@ Art. 14D(28) Administration
 1 Les fondations immobilières sont administrées pour une durée de 4 ans par un conseil désigné comme suit :
 a) 1 membre par parti représenté au Grand Conseil, choisis pour leurs compétences dans le domaine d’activité de la fondation et élus par le Grand Conseil;
 b) un nombre de membres équivalent à celui prévu sous lettre a, nommés par le Conseil d’Etat pour leurs compétences dans le domaine d’activité de la fondation;
-c) 1 représentant de l’office du logement avec voix consultative.
+c) 1 représentant de l'office cantonal du logement et de la planification foncière (42) avec voix consultative.
 2 Le conseil de fondation, qui se réunit au moins une fois par mois, est l’autorité supérieure de la fondation. Sous réserve des compétences attribuées par l’article 14F au secrétariat
 des fondations immobilières de droit public et à sa commission administrative, il a les attributions suivantes :
 a) diriger, organiser et gérer la fondation;
@@ -237,7 +238,7 @@ Art. 14F(28) Secrétariat des fondations immobilières de droit public et commis
 d'assurer les tâches administratives et de gestion commune d'intérêt général des fondations immobilières et de la Fondation René et Kate Block. Ce secrétariat est placé sous l'autorité
 d'une commission administrative nommée par le Conseil d'Etat et formée de :
 a) un conseiller d'Etat ou son suppléant;
-b) un représentant de l'office du logement avec voix consultative;
+b) un représentant de l'office cantonal du logement et de la planification foncière (42) avec voix consultative;
 c) les présidents des fondations immobilières et de la Fondation René et Kate Block ou un autre représentant de celles-ci désigné à leur place ainsi que les représentants
 supplémentaires des fondations, afin que le nombre des membres de la commission administrative (désignés par les fondations) corresponde au nombre de partis représentés au
 Grand Conseil et que chacun d'entre eux bénéficie ainsi d'un membre au sein de cette commission.(31)
@@ -270,11 +271,11 @@ Art. 14G(28) Dissolution de neuf fondations immobilières de droit public
 3. Fondation Vernier Aviation;
 4. Fondation Beau-Séjour;
 5. Fondation du Bourg de Versoix;
-6. Fondation Chêne-Bourg /Thônex;
+6. Fondation Chêne-Bourg / Thônex;
 7. Fondation Cité-Jardin Nouvel Aïre;
 8. Fondation Genevoise de Construction immobilière;
-9. Fondation des Habitations à Bon Marché.
 
+9. Fondation des Habitations à Bon Marché.
 2 Les actifs et les passifs des neuf fondations immobilières dissoutes sont intégralement transférés aux quatre fondations de droit public HBM créées conformément à l’article 14A
 selon une répartition fixée par le Conseil d’Etat.
 3 Le Conseil d’Etat édictera les mesures et modalités nécessaires à la liquidation des fondations dissoutes et au transfert dans les meilleurs délais, des actifs et des passifs, ainsi que le
@@ -356,8 +357,8 @@ Exceptions
 2 Peuvent bénéficier de cette mesure, tous les immeubles de la catégorie 1 HBM, ainsi que ceux de la catégorie 2 HLM exploités en la forme de foyers par des institutions sans but
 lucratif pour le logement des étudiants, apprentis ou jeunes travailleurs et des personnes âgées ou handicapées.
 3 La suppression ou la réduction de la dégressivité des subventions peut être appliquée pendant une durée maximum de 20 ans; (c) le Conseil d’Etat peut ensuite, avec l’accord du
-propriétaire, prolonger l’aide de l’Etat par périodes renouvelables de 5 ans au maximum, dans la mesure où les circonstances l’exigent.
 
+propriétaire, prolonger l’aide de l’Etat par périodes renouvelables de 5 ans au maximum, dans la mesure où les circonstances l’exigent.
 Art. 23B(25) Catégories d’immeubles
 1 Le Conseil d’Etat autorise, pour les immeubles de la catégorie 4, une subvention personnalisée au logement aux locataires respectant les conditions fixées à l’article 30 , pour une
 durée ne pouvant excéder 25 ans, à compter de la mise en exploitation de l’immeuble.
@@ -457,7 +458,6 @@ un certain pourcentage du barème d’entrée fixé par le règlement et situé 
 Barème de sortie
 
 5 Le barème de sortie correspond au barème d’entrée multiplié par 1,75. (18)
-
 Art. 30A(21) Subvention personnalisée au logement pour les immeubles HM
 1 La subvention personnalisée au logement est accordée aux locataires proportionnellement à leur revenu, afin de ramener leur taux d’effort au niveau de ceux fixés à l’article 30. (25)
 2 L’article 31 n’est pas applicable pour les immeubles de la catégorie 4.
@@ -472,7 +472,7 @@ Dépassement du barème de sortie
 Surtaxe accrue, congé
 
 4 Dès que le revenu du locataire dépasse le barème de sortie, le taux d’effort est porté à 28% et le propriétaire de l’immeuble peut être requis par le département chargé d’appliquer la
-loi, ci-après le département, de résilier le bail.(33)
+loi (ci-après : département) de résilier le bail.(33)
 5 (18)
 Avis au locataire
 
@@ -485,7 +485,7 @@ logements ne sont également pas soumis aux limites de revenus fixées à l’ar
 compétente.(25)
 3 Le Conseil d’Etat est autorisé à édicter des mesures exceptionnelles permettant de déroger en faveur du locataire au barème d’entrée et au barème de sortie, aux conditions d’octroi
 et au montant de l’allocation de logement et de la subvention personnalisée, ainsi que de réduire, voire de supprimer les surtaxes, ou de fixer un délai pour appliquer le taux d’effort
-prévu en cas de sous-occupation, en particulier pour des motifs sociaux. (25)
+prévu en cas de sous-occupation, en particulier pour des motifs sociaux.(25)
 Art. 31B(18) Autres conditions relatives aux locataires
 Congé
 
@@ -507,8 +507,8 @@ Lorsque le loyer perçu est inférieur au loyer autorisé, il est tenu compte de
 c) loyer théorique :le loyer théorique du logement s’obtient en multipliant le revenu par le taux d’effort visé à l’article 30;
 d) taux d’effort : le taux d’effort est le pourcentage minimum du revenu déterminant à consacrer au loyer; (18)
 e) sous-occupation : il y a sous-occupation lorsque le nombre de pièces du logement dépasse de plus de deux unités le nombre de personnes occupant le logement; (25)
-f) personnes occupant le logement : sont considérées comme occupant le logement, les personnes ayant un domicile légal, déclaré à l’office cantonal de la population, identique
-à celui du titulaire du bail; (25)
+f) personnes occupant le logement : sont considérées comme occupant le logement, les personnes ayant un domicile légal, déclaré à l’office cantonal de la population et des
+migrations(42), identique à celui du titulaire du bail; (25)
 g) garde partagée en cas de divorce : la conclusion d’un bail en sous-occupation lors de garde partagée d’enfants mineurs, pour autant que le taux de garde attribué et effectif soit
 d’au moins 40%, est admise. (25)
 Dispositions d’exécution
@@ -602,7 +602,7 @@ Art. 39D(27) Prêts à terme consentis aux coopératives d’habitation
 13B et dont les fonds propres sont insuffisants pour couvrir ses frais dans le cadre d’un projet de construction de logements.
 2 Le Conseil d’Etat fixe les conditions de prêt, notamment :
 – son taux, le taux de référence étant le taux moyen des emprunts de l’Etat;
-– son montant, qui ne doit pas dépasser 10% du prix de revient estimé du projet, tel qu’agréé par l’office du logement;
+– son montant, qui ne doit pas dépasser 10% du prix de revient estimé du projet, tel qu’agréé par l'office cantonal du logement et de la planification foncière (42);
 – les modalités de sa libération;
 – l’affectation des sommes prêtées.
 3 Le prêt ne peut être accordé que sur la base d’un plan localisé de quartier ou d’une autorisation préalable ou définitive de construire entrés en force. Il doit être remboursé 6 mois au
@@ -712,8 +712,8 @@ Aide de l’Etat
 
 5 Toutefois, si l’aide de l’Etat consiste notamment dans l’octroi de subventions ou d’une exonération fiscale, le Conseil d’Etat peut, avec l’accord du propriétaire, soit :
 a) introduire avant les échéances prévues, une dégressivité de cette aide dans le sens des articles 23 et 24 de la présente loi;
-b) prolonger l’aide de l’Etat conformément aux articles 23, alinéa 2, et 24, alinéa 2. (9)
 
+b) prolonger l’aide de l’Etat conformément aux articles 23, alinéa 2, et 24, alinéa 2. (9)
 6 Le présent article est abrogé d’office dès que le département compétent constate qu’il n’est plus applicable à aucun immeuble à caractère social.
 
 RSG
@@ -824,6 +824,7 @@ n.t. : 30/3, 31/4, 31B/2, 31C/1a
 39. n.t. : 31C/1a
 40. n.t. : 35/2, 44/5, 46/1
 41. n.t. : 35/2
+42. n.t. : rectification selon 7C/1, B 2 05 (2A/5, 14D/1c, 14F/1b, 31C/1f, 39D/2)
 
 30.08.2001 27.10.2001
 
@@ -842,3 +843,4 @@ n.t. : 30/3, 31/4, 31B/2, 31C/1a
 27.09.2009 01.01.2010
 28.11.2010 01.01.2011
 11.10.2012 01.01.2013
+15.05.2014 15.05.2014
