@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 53.01"
 title: "Règlement d’application de la loi sur l’aide à la propriété individuelle"
 lang: "fr"
-version: "2013-06-05"
-source: "https://www.lexfind.ch/tolv/176866/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/176867/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31548"
 format: "pdf"
 ---
@@ -63,7 +63,8 @@ Chapitre III Aides cantonales
 Section 1 Généralités
 Art. 10 Principe
 1 Le prix de revient d’un logement déterminant pour l’aide cantonale se compose du coût d’acquisition du logement, du prix d’achat d’un seul garage jusqu’à concurrence d’un montant
-de 35 000 F et des frais accessoires d’acquisition (les droits d’enregistrement, les émoluments de l'office du registre foncier et les honoraires du notaire). (5)
+de 35 000 F et des frais accessoires d’acquisition (les droits d’enregistrement, les émoluments de l'office du registre foncier et de la mensuration officielle(6) et les honoraires du
+notaire). (5)
 2 Pour les maisons individuelles à construire ou en construction, le prix de revient comprend le prix d’achat du terrain, le coût de construction, le coût d’un seul garage jusqu’à
 concurrence d’un montant de 35 000 F, les frais d’acquisition et les frais annexes de construction dûment justifiés.
 
@@ -89,8 +90,8 @@ montant total maximum du cautionnement et les clauses obligatoires des conventio
 
 Section 4 Prêts fournis par l’Etat
 Art. 15 Prêts fournis par l’Etat
-Lorsqu’un resserrement du marché des capitaux rend le financement difficile, l’Etat peut aussi accorder lui-même des prêts aux conditions définies au chapitre V du règlement
 
+Lorsqu’un resserrement du marché des capitaux rend le financement difficile, l’Etat peut aussi accorder lui-même des prêts aux conditions définies au chapitre V du règlement
 d’exécution de la loi générale sur le logement et la protection des locataires, du 24 août 1992.
 
 Chapitre IV Revente et restriction de droit public
@@ -119,7 +120,7 @@ sollicitées doivent être indiquées dans les conclusions de la demande.
 a) tous les documents utiles concernant l’identité du requérant, son domicile légal et le nombre de personnes composant le groupe familial;
 b) tous les documents utiles établissant le revenu et la fortune du groupe familial; il est tenu compte des éléments de revenu et de fortune tels qu’ils interviennent dans le calcul
 de l’impôt de l’année en cours ou à défaut, ceux de l’année en cours;
-c) les plans du logement tels qu’autorisés par le département de l’urbanisme (4), le cas échéant, une copie de l’autorisation de construire;
+c) les plans du logement tels qu’autorisés par le département de l’aménagement, du logement et de l’énergie (6), le cas échéant, une copie de l’autorisation de construire;
 d) pour les logements en propriété par étage, le cahier de répartition des locaux établi par le géomètre;
 e) le projet d’acte d’achat;
 f) pour les maisons individuelles à construire, le projet d’acte d’achat du terrain avec devis et description détaillés des travaux;
@@ -144,7 +145,7 @@ d) pour les logements qui n’étaient pas construits lors de la demande prélim
 e) une copie des accords de consolidation des prêts hypothécaires;
 f) s’il y a lieu, un plan financier définitif complet, daté et signé, sur formulaire établi par l’autorité compétente;
 g) pour les maisons individuelles, l’attestation de conformité au sens de l’article 7 de la loi sur les constructions et les installations diverses, du 14 avril 1988; (2)
-h) une attestation certifiée conforme de l'office du registre foncier concernant l’état de propriété et l’état des gages immobiliers; (5)
+h) une attestation certifiée conforme de l'office du registre foncier et de la mensuration officielle (6) concernant l’état de propriété et l’état des gages immobiliers;(5)
 i) en cas de modification survenue depuis la demande préliminaire, tous les documents utiles concernant l’identité du propriétaire, son domicile légal, le nombre de personnes
 composant le groupe familial, le revenu brut et la fortune nette;
 j) tous les autres documents requis par l’autorité compétente et nécessaires à son examen final
@@ -195,12 +196,14 @@ Entrée en vigueur
 01.01.2011
 03.09.2012
 29.05.2013
+15.05.2014
 
 28.02.2006
 01.09.2010
 01.01.2011
 03.09.2012
 05.06.2013
+15.05.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (21/2c, 25/2g)
@@ -208,3 +211,4 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (29)
 4. n.t. : rectification selon 7C/1, B 2 05 (21/2c)
 5. n.t. : 10/1, 25/2h
+6. n.t. : rectification selon 7C/1, B 2 05 (10/1, 21/2c, 25/2h)
