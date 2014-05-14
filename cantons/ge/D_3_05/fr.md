@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/170876/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/170877/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30988"
 format: "pdf"
 ---
@@ -1215,7 +1215,7 @@ dès la notification qui lui en est faite par lettre ordinaire.
 
 Section 4 Avances et recouvrement des frais de justice et des amendes
 Art. 266 Avance des frais
-Le département de la sécurité (240) fait l’avance des frais de justice en matière criminelle, correctionnelle et de police.
+Le département de la sécurité et de l’économie (243) fait l’avance des frais de justice en matière criminelle, correctionnelle et de police.
 Art. 267 Recouvrement
 Il est chargé du recouvrement de ces mêmes frais, ainsi que de celui des confiscations et des amendes prononcées par les tribunaux du canton.
 Art. 268 Poursuites
@@ -1839,7 +1839,7 @@ L’impôt est dû par le détenteur du cyclomoteur.
 Art. 403 Exclusion des centimes additionnels
 Il n’est perçu aucun centime additionnel sur l’impôt prévu par le présent titre.
 Art. 404 (166) Perception
-L’impôt est perçu par le département de la sécurité (240) à l’occasion de la délivrance du signe distinctif. Il peut déléguer cette compétence.
+L’impôt est perçu par le département de l’environnement, des transports et de l’agriculture (243) à l’occasion de la délivrance du signe distinctif. Il peut déléguer cette compétence.
 Art. 405 (166) Montant
 Le montant de l’impôt est de 10 F.
 Art. 406 (166) Dégrèvement
@@ -2010,7 +2010,7 @@ Art. 423 (209) Paiement de l’impôt
 1 L’impôt est payable en une fois par période annuelle, avant le 1 er janvier.
 2 Si les plaques de contrôle ou le permis de circulation sont délivrés en cours d’année, l’impôt est dû dès le jour de la délivrance et calculé jusqu’au 31 décembre.
 Art. 424 Dégrèvement
-Dès que les plaques de contrôle sont déposées en mains de l’office cantonal des véhicules (242), l’impôt cesse d’être dû et le montant correspondant à la période non courue est
+Dès que les plaques de contrôle sont déposées en mains de la direction générale des véhicules (243), l’impôt cesse d’être dû et le montant correspondant à la période non courue est
 restitué au détenteur.
 Art. 425 Divisibilité
 1 L'impôt est divisible à raison de 1/365 par jour. (228) Toutefois, en cas de dégrèvement par suite de dépôt des plaques de contrôle, l’impôt effectivement perçu ne peut être inférieur
@@ -2031,8 +2031,8 @@ Pour les véhicules au bénéfice d’un permis de circulation à court terme, l
 Art. 429 (209) Non-paiement de l’impôt
 1 Lorsqu’à l’échéance, l’impôt n’est pas acquitté, un rappel est expédié. Un supplément pour les frais de rappel, fixé par le Conseil d’Etat, peut être exigé. De plus, un intérêt annuel de
 5% est dû dès l’échéance du rappel.
-2 Lorsqu’à l’échéance du rappel, l’impôt n’a pas été payé, l’office cantonal des véhicules (242) prononce le retrait des plaques et, au besoin, les fait saisir par la police, sans préjudice
-des sanctions pénales prévues par la loi.
+2 Lorsqu’à l’échéance du rappel, l’impôt n’a pas été payé, la direction générale des véhicules (243) prononce le retrait des plaques et, au besoin, les fait saisir par la police, sans
+préjudice des sanctions pénales prévues par la loi.
 3 Demeure réservée la voie de la poursuite. Le rappel d’impôt est assimilé à un jugement exécutoire au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du
 11 avril 1889.
 Art. 430 (209) Réclamation – Recours
@@ -2118,8 +2118,8 @@ Art. 435 (115) Exemption, réduction de l’impôt
 Art. 436 (209) Non-paiement de l’impôt
 1 Lorsqu’à l’échéance, l’impôt n’est pas acquitté, un rappel est expédié. Un supplément pour les frais de rappel, fixé par le Conseil d’Etat, peut être exigé. De plus, un intérêt annuel de
 5% est dû dès l’échéance du rappel.
-2 Lorsqu’à l’échéance du rappel, l’impôt n’a pas été payé, l’office cantonal des véhicules (242) prononce le retrait du permis de navigation et, au besoin, le fait saisir par la police, sans
-préjudice des sanctions pénales prévues par la loi.
+2 Lorsqu’à l’échéance du rappel, l’impôt n’a pas été payé, la direction générale des véhicules (243) prononce le retrait du permis de navigation et, au besoin, le fait saisir par la police,
+sans préjudice des sanctions pénales prévues par la loi.
 3 Demeure réservée la voie de la poursuite. Le rappel d’impôt est assimilé à un jugement exécutoire au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du
 11 avril 1889.
 Art. 437 (228)
@@ -2860,8 +2860,10 @@ a. : titre IX de la 4 e partie, 443, 444, 445, 448, 450, 452
 240. n.t. : rectification selon 7C/1, B 2 05 (266, 404)
 241. n.t. : 175/b, 197/h, 198/j, 198/k, 198/r, 212/3, 221/1, 227/1
 242. n.t. : rectification selon 7C/1, B 2 05 (424, 429/2, 436/2)
+243. n.t. : rectification selon 7C/1, B 2 05 (266, 404, 424, 429/2, 436/2)
 
 21.02.2012 21.02.2012
 03.09.2012 03.09.2012
 11.10.2012 01.01.2013
 04.03.2013 04.03.2013
+15.05.2014 15.05.2014
