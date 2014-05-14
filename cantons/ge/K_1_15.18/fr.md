@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 15.18"
 title: "Règlement fixant le tarif relatif au remboursement des mammographies de dépistage du cancer du sein"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/179352/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/179353/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31803"
 format: "pdf"
 ---
@@ -41,8 +41,8 @@ arrête :
 Art. 1 But
 1 Le présent règlement a pour but de fixer dès le 1 er janvier 2009 le montant du remboursement des mammographies de dépistage du cancer du sein, dans le cadre du programme
 cantonal genevois, par les assureurs-maladies, en cas de régime sans convention.
-2 Le département des affaires régionales, de l’économie et de la santé (1) fixe la procédure relative à l’organisation des mammographies de dépistage du cancer du sein dans le cadre
-du programme cantonal genevois.
+2 Le département de l'emploi, des affaires sociales et de la santé (2) fixe la procédure relative à l’organisation des mammographies de dépistage du cancer du sein dans le cadre du
+programme cantonal genevois.
 Art. 2 Forfait
 Le montant forfaitaire du remboursement pour la réalisation des mammographies de dépistage du cancer du sein est fixé à 197,15 F.
 Art. 3 Négociations
@@ -71,8 +71,11 @@ Entrée en vigueur
 01.01.2009
 
 18.05.2010
+15.05.2014
 
 18.05.2010
+15.05.2014
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1/2)
+2. n.t. : rectification selon 7C/1, B 2 05 (1/2)
