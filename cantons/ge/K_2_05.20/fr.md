@@ -1,19 +1,18 @@
 ---
 jurisdiction: "GE"
 number: "K 2 05.20"
-title: "Règlement concernant l’élection de divers représentants au sein de conseils et commissions dépendant du département de la solidarité et de l’emploi et du département des affaires régionales, de l’économie et de la santé"
+title: "Règlement concernant l’élection de divers représentants au sein de conseils et commissions dépendant du département de l’emploi, des affaires sociales et de la santé"
 lang: "fr"
-version: "2010-11-11"
-source: "https://www.lexfind.ch/tolv/177679/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/177680/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31626"
 format: "pdf"
 ---
 
 Règlement concernant l’élection de divers
 représentants au sein de conseils et
-commissions dépendant du département de la
-solidarité et de l’emploi et du département des
-affaires régionales, de l’économie et de la santé(4)
+commissions dépendant du département de
+l’emploi, des affaires sociales et de la santé(6)
 (RERCC)
 
 K 2 05.20
@@ -54,21 +53,22 @@ k) des membres désignés par le personnel et les pensionnaires de « La Maison 
 l) des membres désignés par le personnel de la Fondation pour l'hébergement des personnes handicapées psychiques. (1)
 Art. 2 Renvoi aux autres règles
 1 Sauf dispositions contraires, les dispositions de la loi sur l’exercice des droits politiques, du 15 octobre 1982, sont applicables par analogie.
-2 Les arrêtés fixant la date, constatant et validant les résultats de l’élection sont adoptés par le département compétent. (5)
+2 Les arrêtés fixant la date, constatant et validant les résultats de l’élection sont adoptés par le département de l’emploi, des affaires sociales et de la santé (6) (ci-après :
+département).(5)
 Art. 3 Droit d’éligibilité
 Les membres désignés par le personnel doivent être choisis au sein du personnel ayant le droit de vote.
 Art. 4 (1) Droit de vote
 Ont le droit de vote les membres du personnel qui, au 31 décembre de l'année qui précède l'élection, ont accompli sans discontinuer une période minimale de 3 ans et qui doivent au
 moins la moitié de leur temps à leur fonction.
 Art. 5 (1) Liste des candidats et signatures
-Les listes des candidats doivent être déposées au département compétent (2) ou au service des votations et élections (2) au plus tard 15 jours avant le scrutin, accompagnées de la
-signature de 10 membres du personnel.
+Les listes des candidats doivent être déposées au département (6) ou au service des votations et élections (2) au plus tard 15 jours avant le scrutin, accompagnées de la signature de 10
+membres du personnel.
 Art. 6 Vote par correspondance
 Les élections ont lieu exclusivement par correspondance.
 Art. 7 Election tacite
 Les élections sont tacites, si le nombre de candidats est égal au nombre de postes à pourvoir.
 Art. 8 (1) Procédure
-L'organisation de ces élections est placée sous la responsabilité du département compétent (2) en coordination avec le service des votations et élections. (2)
+L'organisation de ces élections est placée sous la responsabilité du département (6) en coordination avec le service des votations et élections. (2)
 Art. 9 Clause abrogatoire
 Sont abrogés :
 a) le règlement concernant l’élection de représentants du personnel au sein de la commission administrative du centre d’intégration professionnelle, du 28 janvier 1987;
@@ -86,8 +86,8 @@ Intitulé
 
 K 2 05.20
 
-R concernant l’élection de divers représentants au sein de conseils et commissions dépendant du département
-de la solidarité et de l'emploi et du département des affaires régionales, de l'économie et de la santé
+R concernant l’élection de divers représentants au sein de conseils et commissions dépendant du
+département de l'emploi, des affaires sociales et de la santé
 
 Date
 d'adoption
@@ -95,7 +95,25 @@ d'adoption
 Entrée en
 vigueur
 
-22.12.1993 30.12.1993
+22.12.1993
+
+30.12.1993
+
+23.11.2005
+
+01.12.2005
+
+30.05.2006
+16.03.2010
+18.05.2010
+03.11.2010
+15.05.2014
+
+30.05.2006
+01.04.2010
+18.05.2010
+11.11.2010
+15.05.2014
 
 Modifications :
 1. n. : 7°-13°cons., 1f-l;
@@ -105,10 +123,4 @@ a. : 1e (d. : 1f >> 1e)
 3. a. : 8°cons.
 4. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement)
 5. n. : 2°cons., 2/2
-
-23.11.2005 01.12.2005
-
-30.05.2006 30.05.2006
-16.03.2010 01.04.2010
-18.05.2010 18.05.2010
-03.11.2010 11.11.2010
+6. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, 2/2, 5, 8)
