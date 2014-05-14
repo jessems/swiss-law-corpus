@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 05.01"
 title: "Règlement d’application de la loi sur le séjour et l’établissement des Confédérés"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/171773/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/171774/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31069"
 format: "pdf"
 ---
@@ -19,16 +19,17 @@ Tableau historique
 du 18 août 2009
 (Entrée en vigueur : 1 er septembre 2009)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur le séjour et l’établissement des Confédérés, du 28 août 2008 (ci‑après : la loi),
 arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Principe général
-L'office cantonal de la population (ci-après : l'office) et les communes sont chargés d'appliquer la loi sur le séjour et l'établissement des Confédérés, du 28 août 2008.
+L'office cantonal de la population et des migrations (4) (ci-après : l'office) et les communes sont chargés d'appliquer la loi sur le séjour et l'établissement des Confédérés, du 28 août
+2008.
 Art. 2 Emoluments
 Le montant des diverses taxes découlant des prestations liées à l'application de la loi est prévu par le règlement relatif à la délivrance de renseignements et de documents, ainsi qu'à la
-perception de diverses taxes, par l'office cantonal de la population et les communes, du 23 janvier 1974 (ci-après : règlement sur les taxes).
+perception de diverses taxes, par l'office cantonal de la population et des migrations(4) et les communes, du 23 janvier 1974 (ci‑après : règlement sur les taxes).
 
 Chapitre II Organisation
 Art. 3 Compétences partagées
@@ -76,7 +77,7 @@ Art. 9 Saisie des données personnelles
 2 En cas d'annonce d'une modification de l'état civil, du nom ou du droit de cité dans le registre des habitants, il est exigé la présentation d'un document de l'état civil mentionné à
 l'article 7, alinéa 1, de la loi.
 Art. 10 Registre des habitants
-1 Le département de la sécurité (3) exerce la haute surveillance, par l'intermédiaire de l'office, sur la gestion du registre des habitants.
+1 Le département de la sécurité et de l’économie (4) exerce la haute surveillance, par l'intermédiaire de l'office, sur la gestion du registre des habitants.
 2 Il décide, par l'intermédiaire de l'office, des données qui doivent figurer dans le registre des habitants.
 3 Tout titulaire d'un certificat de séjour, de domicile ou professionnel est tenu de fournir les renseignements permettant de tenir à jour le registre des habitants.
 
@@ -91,9 +92,9 @@ Art. 12 Arbitrage
 2 Il rend sa décision après avoir entendu les communes en litige.
 
 Chapitre V Dispositions finales et transitoires
+
 Art. 13 Clause abrogatoire
 Le règlement d'application de la loi sur le séjour et l'établissement des Confédérés, du 12 décembre 1983, est abrogé.
-
 Art. 14 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er septembre 2009.
 Art. 15 Dispositions transitoires
@@ -121,12 +122,15 @@ Entrée en vigueur
 18.05.2010
 01.01.2011
 03.09.2012
+15.05.2014
 
 18.05.2010
 01.01.2011
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (10/1)
 2. n.t. : rectification selon 7C/1, B 2 05 (11/3)
 3. n.t. : rectification selon 7C/1, B 2 05 (10/1)
+4. n.t. : rectification selon 7C/1, B 2 05 (1, 2, 10/1)
