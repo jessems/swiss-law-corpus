@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.09"
 title: "Règlement fixant les indemnités pour la direction et le personnel de surveillance des établissements de détention"
 lang: "fr"
-version: "2012-10-01"
-source: "https://www.lexfind.ch/tolv/180083/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/180084/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31909"
 format: "pdf"
 ---
@@ -35,7 +35,7 @@ indemnité est versée chaque mois, 12 fois par an, au prorata du taux d'activit
 de la loi fédérale sur l'assurance-accidents, du 20 mars 1981, ou d'un congé maternité.
 Art. 3 Indemnité pour service de nuit et travaux spéciaux
 1 Les membres du personnel qui effectuent un service de nuit ou qui dirigent des travaux manuels ou d’instruction dans les ateliers reçoivent une indemnité mensuelle dont le montant
-est fixé par l'office du personnel de l'Etat, d'entente avec le département de la sécurité, compte tenu des connaissances des intéressés et de leur responsabilité.
+est fixé par l'office du personnel de l'Etat, d'entente avec le département de la sécurité et de l’économie(2), compte tenu des connaissances des intéressés et de leur responsabilité.
 2 L’indemnité pour service de nuit est versée pour les heures de travail effectuées entre 19 h et 6 h.
 3 Cette indemnité est versée chaque mois, 12 fois par an, au prorata du taux d'activité.
 4 Pour chaque journée d’absence, cette indemnité est diminuée d’un trentième.
@@ -60,8 +60,11 @@ Entrée en vigueur
 01.10.2012
 
 30.01.2013
+15.05.2014
 
 01.01.2012
+15.05.2014
 
-Modification :
+Modifications :
 1. n.t. : 2
+2. n.t. : rectification selon 7C/1, B 2 05 (3/1)
