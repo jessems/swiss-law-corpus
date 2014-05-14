@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 10.04"
 title: "Règlement portant sur l'organisation du réseau routier"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/170206/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/170207/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30921"
 format: "pdf"
 ---
@@ -28,8 +28,8 @@ Art. 1 Objet
 Le présent règlement, dans le respect du droit fédéral, détermine l’établissement du plan directeur du réseau routier, sa hiérarchie et les plans d'organisation spécifique à chaque mode
 de déplacement, à savoir les transports privés motorisés, les transports collectifs, les transports professionnels, les deux-roues légers et les déplacements à pied.
 Art. 2 Autorité compétente
-Le département de l’intérieur, de la mobilité et de l’environnement (3) (ci‑après : département), en tant qu’autorité organisatrice des transports, dirige l’organisation du réseau routier et
-assure la coordination avec les autres départements concernés.
+Le département de l’environnement, des transports et de l’agriculture (4) (ci‑après : département), en tant qu’autorité organisatrice des transports, dirige l’organisation du réseau routier
+et assure la coordination avec les autres départements concernés.
 Art. 3 Concertation – consultation
 Le département associe le Conseil des déplacements à l'élaboration et à la mise en œuvre du plan directeur du réseau routier et de son organisation. Il s'assure que les communes
 concernées ont été consultées.
@@ -144,12 +144,15 @@ Entrée en vigueur
 28.02.2006
 18.05.2010
 03.09.2012
+15.05.2014
 
 28.02.2006
 18.05.2010
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2)
 2. n.t. : rectification selon 7C/1, B 2 05 (2)
 3. n.t. : rectification selon 7C/1, B 2 05 (2)
+4. n.t. : rectification selon 7C/1, B 2 05 (2)
