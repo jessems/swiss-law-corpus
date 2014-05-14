@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 20.02"
 title: "Règlement d’application de la loi fédérale sur les épizooties"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/170249/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/170250/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30924"
 format: "pdf"
 ---
@@ -28,10 +28,10 @@ arrête :
 
 Chapitre I Autorités compétentes
 Art. 1 (23) Haute surveillance
-1 La haute surveillance et la direction de la police des épizooties entrent dans les attributions du département des affaires régionales, de l'économie et de la santé (25) (ci-après :
+1 La haute surveillance et la direction de la police des épizooties entrent dans les attributions du département de l’emploi, des affaires sociales et de la santé (31) (ci-après :
 département) et dans celles du service de la consommation et des affaires vétérinaires (ci-après : service).
 2 Le service est notamment chargé de l'application du présent règlement.
-3 Le département de la sécurité (28) est compétent en matière de police des chiens et des animaux dangereux et du transport d'animaux (art. 26, 27, 29 à 32).
+3 Le département de la sécurité et de l’économie (31) est compétent en matière de police des chiens et des animaux dangereux et du transport d'animaux (art. 26, 27, 29 à 32).
 Art. 2 (23) Compétences
 Le service est autorisé à se mettre directement en relation, pour les affaires de sa compétence, avec les services fédéraux, les autorités cantonales et communales, les associations,
 syndicats ou corporations et les particuliers.
@@ -76,8 +76,8 @@ son activité.
 Art. 18(23) Contrôle
 Chaque année, le tiers des ruchers doit être contrôlé. Pour chaque visite, un rapport d'inspection doit être établi par l'organe de contrôle et transmis au service dans les meilleurs délais.
 Art. 19(23) Indemnités
-Les indemnités allouées annuellement aux inspecteurs des ruchers sont fixées dans le règlement fixant les émoluments perçus par le département des affaires régionales, de
-l'économie et de la santé(25) et ses services, du 22 août 2006.
+Les indemnités allouées annuellement aux inspecteurs des ruchers sont fixées dans le règlement fixant les émoluments perçus par le département de l’emploi, des affaires sociales et
+de la santé(31) et ses services, du 22 août 2006.
 Art. 20(20) Durée du mandat
 1 Les inspecteurs de ruchers et leurs suppléants sont nommés pour une durée indéterminée.
 2 Ils sont considérés comme démissionnaires dès qu'ils atteignent l'âge de 70 ans révolus.
@@ -126,13 +126,13 @@ Art. 31 Mention dans le permis de circulation
 1 L’utilisation de véhicules automobiles et de remorques pour des transports réguliers d’animaux vivants à onglons, au sens de l’article 74, alinéa 2, de l’ordonnance fédérale sur les
 règles de la circulation routière, du 13 novembre 1962, doit faire l’objet d’une mention dans le permis de circulation attestant que ces véhicules sont reconnus propres à de tels
 transports.
-2 La mention est faite par l’office cantonal des véhicules (29) sur préavis du service. Celui-ci examine si le véhicule présenté répond aux exigences fédérales. (23)
+2 La mention est faite par la direction générale des véhicules sur préavis du service. Celui-ci examine si le véhicule présenté répond aux exigences fédérales. (30)
 3 Le service contrôle périodiquement l'étanchéité des véhicules destinés à transporter des animaux à onglons en cas d'épizooties. (23)
 4 La mention dans le permis de circulation n’est pas nécessaire pour le transport occasionnel, par leurs détenteurs, d’animaux élevés ou introduits dans leurs exploitations comme bétail
 de rente ou d’engraissement.
 Art. 32 Retrait du permis de circulation et des plaques de contrôle
-Le département de la sécurité (28) peut, sans préjudice d’éventuelles sanctions pénales, prononcer le retrait du permis de circulation et des plaques de contrôle des véhicules qui ne
-sont pas reconnus propres à de tels transports.
+Le département de l’environnement, des transports et de l’agriculture (31) peut, sans préjudice d’éventuelles sanctions pénales, prononcer le retrait du permis de circulation et des
+plaques de contrôle des véhicules qui ne sont pas reconnus propres à de tels transports.
 
 Section 4 Trafic frontalier
 Art. 33(23) Autorisations
@@ -482,6 +482,8 @@ chap. IX (107C, 107D, 107E), section 13 du chap. IX (107F, 107G, 107H, 107I ,107
 27. a. : 25/4, 25/5, 27, 29, 29A
 28. n.t. : rectification selon 7C/1, B 2 05 (1/3, 32)
 29. n.t. : rectification selon 7C/1, B 2 05 (31/2)
+30. n.t. : 31/2
+31. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/3, 19, 32)
 
 16.10.1970 27.10.1970
 01.06.1971 21.06.1971
@@ -516,3 +518,5 @@ chap. IX (107C, 107D, 107E), section 13 du chap. IX (107F, 107G, 107H, 107I ,107
 27.07.2011 30.08.2011
 03.09.2012 03.09.2012
 04.03.2013 04.03.2013
+16.04.2014 23.04.2014
+15.05.2014 15.05.2014
