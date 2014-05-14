@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 3 25.04"
 title: "Règlement sur les cartes de légitimation attestant un pouvoir d’autorité"
 lang: "fr"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/176914/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/176915/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31552"
 format: "pdf"
 ---
@@ -96,13 +96,14 @@ Cartes de légitimation ordinaires
 fournies par les départements et autorités concernés. Ces derniers désignent à cette fin un interlocuteur chargé d’assurer cette collaboration.
 Cartes de police
 
-6 Les cartes de police régies par le présent règlement sont délivrées par le département de la sécurité.
-7 Le département de la sécurité tient à jour un registre central des cartes de police qu’il délivre. Il veille à l’application du présent règlement concernant lesdites cartes.
+6 Les cartes de police régies par le présent règlement sont délivrées par le département de la sécurité et de l’économie (1).
+7 Le département de la sécurité et de l’économie (1) tient à jour un registre central des cartes de police qu’il délivre. Il veille à l’application du présent règlement concernant lesdites
+cartes.
 Autres documents
 
 8 La délivrance des autres documents visés à l’article 7 est de la compétence du département ou des autorités chargés du domaine concerné.
-Art. 11 Clause abrogatoire
 
+Art. 11 Clause abrogatoire
 Le règlement sur les cartes de légitimation attestant un pouvoir d’autorité, du 25 mars 1998, est abrogé.
 Art. 12 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d’avis officielle.
@@ -120,10 +121,17 @@ B 3 25.04
 
 R sur les cartes de légitimation attestant un pouvoir d’autorité
 
-Modification : néant
-
 Date d'adoption
-25.07.2012
 
 Entrée en vigueur
+
+25.07.2012
+
 01.08.2012
+
+15.05.2014
+
+15.05.2014
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (10/6, 10/7)
