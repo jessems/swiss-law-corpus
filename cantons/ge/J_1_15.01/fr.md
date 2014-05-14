@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 15.01"
 title: "Règlement d’application de la loi concernant la Chambre des relations collectives de travail"
 lang: "fr"
-version: "2011-04-14"
-source: "https://www.lexfind.ch/tolv/173668/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/173669/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31262"
 format: "pdf"
 ---
@@ -33,7 +33,7 @@ profession;
 c) l’employeur qui a un différend d’ordre collectif avec ses salariés ou, inversement, lesdits salariés avec leur employeur.
 2 Sont notamment considérés comme autorités et ayant qualité pour requérir la réunion de la chambre au sens de l’article 8, alinéa 1, de la loi :
 a) le Conseil d’Etat;
-b) le département de la solidarité et de l’emploi (2);
+b) le département de la sécurité et de l’économie (6);
 c) l’office cantonal de l’inspection et des relations du travail.
 Art. 2 Différends d’ordre collectif
 1 Un différend est considéré comme étant d’ordre collectif lorsque 6 salariés au moins sont directement concernés par celui-ci.
@@ -164,12 +164,14 @@ Entrée en vigueur
 31.08.2010
 01.01.2011
 06.04.2011
+15.05.2014
 
 03.03.2005
 28.02.2006
 31.08.2010
 01.01.2011
 14.04.2011
+15.05.2014
 
 Modifications :
 1. n. : 20A; n.t. : 20
@@ -177,3 +179,4 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (19/3)
 4. n.t. : rectification selon 7C/1, B 2 05 (8/1, 12/1, 18/1)
 5. n.t. : 5/2
+6. n.t. : rectification selon 7C/1, B 2 05 (1/2b)
