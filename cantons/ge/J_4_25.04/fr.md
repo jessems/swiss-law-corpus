@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 25.04"
 title: "Règlement relatif aux prestations complémentaires familiales"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/180065/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/180066/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31906"
 format: "pdf"
 ---
@@ -55,13 +55,13 @@ Art. 5 Principe
 traité comme une famille monoparentale au sens de l'alinéa 1.
 Art. 6 Durée de séjour
 1 La durée minimale de séjour prévue à l'article 36A, alinéa 1, lettre a, de la loi est comptée à dater du premier jour du mois où l'intéressé s'est annoncé à l'office cantonal de la
-population, à moins qu'il ne puisse faire la preuve qu'il avait constitué son domicile dans le canton à une date antérieure.
+population et des migrations(2), à moins qu'il ne puisse faire la preuve qu'il avait constitué son domicile dans le canton à une date antérieure.
 2 Pour la computation de la durée de séjour, il n'est pas tenu compte, lors de la demande de prestations, d'interruptions de moins de 3 mois (92 jours) hors du canton. Si le délai est
 interrompu par un séjour de plus de 3 mois (92 jours) hors du canton, le délai recommence à courir à partir de la nouvelle entrée à Genève. Si, pour des cas de force majeure, le séjour
 est prolongé, le délai n'est pas considéré comme interrompu, dans la mesure où l'intéressé conserve le centre de tous ses intérêts à Genève.
 Art. 7 Ménage commun
 Sont considérées comme faisant ménage commun au sens de l'article 36A, alinéa 1, lettre b, de la loi les personnes domiciliées à la même adresse, inscrites à l'office cantonal de la
-population.
+population et des migrations(2).
 Art. 8 Suspension temporaire du ménage commun
 1 En cas de changement provisoire du lieu de résidence de l'ayant droit ou d'un membre du groupe familial, le droit aux prestations est maintenu dans les situations suivantes :
 a) lors d'un séjour passager dans un établissement socio-éducatif, de soins ou dans un hôpital;
@@ -95,7 +95,6 @@ taux d'activité réalisé immédiatement avant la perception des indemnités po
 indemnités pour perte de gain est pris en considération.
 
 Chapitre III Règles pour le calcul des prestations
-
 Art. 13 Garde partagée
 1 Lorsqu'un enfant vit alternativement chez son père et chez sa mère, qui exercent la garde partagée au sens de l'article 36C, alinéa 4, de la loi, conformément à un jugement, l'enfant
 est pris en compte dans le calcul des prestations des deux groupes familiaux, pour autant que le temps passé par l'enfant auprès de chacun d'eux soit globalement équivalent, mais au
@@ -183,8 +182,8 @@ b) les prestations périodiques en cours, telles que les allocations de logement
 les pensions alimentaires et contributions d'entretien;
 c) l'état de la fortune au 1 er janvier de l'année pour laquelle la prestation est versée.
 2 Pour les ayants droit dont la fortune et les revenus à prendre en compte peuvent être déterminés à l'aide d'une taxation fiscale, la période de calcul correspond à celle sur laquelle se
-fonde la dernière taxation fiscale, si aucune modification sensible de la situation économique de l'ayant droit n'est intervenue entretemps.
 
+fonde la dernière taxation fiscale, si aucune modification sensible de la situation économique de l'ayant droit n'est intervenue entretemps.
 Art. 24 Modification des prestations
 1 La prestation complémentaire annuelle doit être augmentée, réduite ou supprimée :
 a) lors de chaque changement survenant au sein du groupe familial;
@@ -252,8 +251,11 @@ Entrée en vigueur
 01.11.2012
 
 14.11.2012
+15.05.2014
 
 01.01.2013
+15.05.2014
 
-Modification :
+Modifications :
 1. n.t. : 20/1
+2. n.t. : rectification selon 7C/1, B 2 05 (6/1, 7)
