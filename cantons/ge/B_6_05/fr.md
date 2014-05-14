@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05"
 title: "Loi sur l’administration des communes"
 lang: "fr"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/176008/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/176009/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31471"
 format: "pdf"
 ---
@@ -385,14 +385,16 @@ toutefois, le conseil municipal peut, par délégation révocable en tout temps,
 1° les cessions au domaine public des terrains et hors-ligne provenant des propriétés voisines,
 2° les échanges et aliénations de parcelles nécessités par des corrections d’alignement,
 3° les constitutions de servitudes et autres droits réels au profit de la commune ainsi que les radiations de charges grevant les immeubles de celle-ci, (21)
-4° les changements d’assiettes de voies publiques communales,
-à condition que les opérations visées sous chiffres 1, 2, 3 et 4 résultent de plans adoptés par les autorités compétentes et n’impliquent comme prestations, à la charge de la
-commune, que des dépenses prélevées sur les crédits budgétaires ou d’engagement;(9)
+4° les constitutions de servitudes et autres droits réels à la charge de la commune et au profit de l’Etat de Genève, d’une autre commune et des régies publiques
+cantonales,(41)
+5° les changements d’assiettes de voies publiques communales,
+à condition que les opérations visées sous chiffres 1, 2, 3, 4 et 5 résultent de plans adoptés par les autorités compétentes et n’impliquent comme prestations, à la charge de
+la commune, que des dépenses prélevées sur les crédits budgétaires ou d’engagement;(41)
 l) les baux relatifs aux biens communaux, sous réserve de l’article 48, lettre l;
 m) les projets de construction, de transformation ou de démolition d’immeubles communaux, d’ouverture ou de suppression de voies publiques communales, de travaux publics,
+
 à l’exception des changements d’assiettes visés à la lettre k, chiffre 4, ci-dessus; (9)
 n) l’expropriation pour cause d’utilité publique communale;
-
 o) la modification des limites du territoire de la commune;
 p) les plans d’utilisation du sol et leurs règlements d’application; (3)
 q) le préavis à donner sur la modification des limites de zones de constructions de la commune;
@@ -475,11 +477,11 @@ Art. 36D(5) Acceptation
 prononce au plus tard 24 mois après la constatation de l’aboutissement de l’initiative.
 2 Le refus du projet de délibération ou l’absence de décision du conseil municipal dans le délai prescrit à l’alinéa 1 a pour effet que l’initiative est soumise à la votation populaire sans
 contreprojet.
+
 Art. 36E (5) Refus
 Sans contreprojet
 
 L’initiative refusée par le conseil municipal sans contreprojet est soumise à la votation populaire.
-
 Art. 36F(5) Avec contreprojet
 1 Le maire ou le conseil administratif présente un contreprojet au plus tard 3 mois après la décision sur la prise en considération. Le conseil municipal se prononce au plus tard 24 mois
 après la constatation de l’aboutissement de l’initiative.
@@ -558,10 +560,10 @@ i) d’accepter les donations ou legs faits avec ou sans destination, s’ils ne
 j) d’opérer des placements financiers;
 k) de notifier, à l’échéance du délai prévu par la loi, que le droit de préemption n’est pas exercé;
 l) de conclure des baux dont la durée n’excède pas 12 ans;
+
 m) de prendre toutes les mesures provisionnelles dont l’urgence est commandée par les intérêts de la commune;
 n) de défendre les intérêts de la commune dans les procès qu’elle a ou qui lui sont intentés et de prendre les mesures nécessaires;
 o) d’exécuter les lois, les règlements et les arrêtés si cette compétence est conférée à la commune;
-
 p) d’accomplir toutes les autres fonctions qui lui sont attribuées par la législation;
 q) d’afficher dans la commune les lois adoptées par le Grand Conseil, en mentionnant simplement leur date, leur intitulé et la date de leur publication dans la Feuille d’avis
 officielle, ainsi que l’expiration du délai référendaire;
@@ -578,7 +580,7 @@ y) de se prononcer sur les demandes de levée du secret de fonction des conseill
 l’administration municipale.(23)
 Art. 49 Compétences de police
 Le conseil administratif, le maire ou les adjoints sont chargés, sous la surveillance du Conseil d’Etat, des services de police municipale et rurale ainsi que de l’exécution des mesures de
-police administratives prises par le Conseil d’Etat ou le département de la sécurité(38).
+police administratives prises par le Conseil d’Etat ou le département de la sécurité et de l’économie (42).
 Art. 50 Représentation
 1 Le conseil administratif ou le maire représente la commune envers les tiers.
 2 Le conseil administratif est engagé par la signature du maire ou par celle d’un conseiller administratif délégué, à l’exception des cas figurant à l’alinéa 3 pour lesquels il est lié par les
@@ -640,9 +642,9 @@ l’institution de prévoyance auprès de laquelle son personnel est affilié.
 Art. 60B(35) Statuts
 1 L’organisation et le fonctionnement de l’Association des communes genevoises sont définis par les statuts du 9 juin 2010, annexés à la présente loi.
 2 Les statuts peuvent être modifiés sur décision de l’assemblée générale de l’Association des communes genevoises, moyennant approbation par le Grand Conseil.
+
 Art. 60C(35) Décisions de l’Association des communes genevoises sujettes à opposition des conseils municipaux
 1 Les conseils municipaux des communes peuvent s’opposer aux décisions de l’Association des communes genevoises portant sur :
-
 a) la modification de ses statuts;
 b) le montant des contributions annuelles des communes en sa faveur;
 c) les domaines de subventionnement du Fonds intercommunal, prises au titre de l’article 27, alinéa 2, de la loi sur le renforcement de la péréquation financière intercommunale
@@ -724,8 +726,8 @@ la commune, qui peut recourir à la chambre administrative de la Cour de justice
 6 Le conseil administratif ou le maire doit en informer le conseil municipal dans un délai de 10 jours ouvrables.
 Art. 71(4) Naturalisations
 Les délibérations relatives aux naturalisations sont approuvées par le Conseil d’Etat.
-Art. 72 Approbation en vertu d’une loi
 
+Art. 72 Approbation en vertu d’une loi
 La création de fondations d’intérêt public communal ne peut être autorisée qu’en vertu d’une loi.
 
 Chapitre III Contrôle budgétaire et comptable
@@ -791,8 +793,10 @@ sont passibles de sanctions disciplinaires.
 2 L’action disciplinaire est sans effet sur l’action civile et sur les poursuites pénales.
 Art. 83 Sanctions disciplinaires
 1 Le Conseil d’Etat est compétent pour prendre les sanctions disciplinaires suivantes :
-a) l’avertissement;
-b) la révocation dans les cas prévus à l’article 84.
+a) le blâme;
+b) l’amende, proportionnée au traitement, jusqu’à 10 000 F;
+c) la suspension des fonctions de 1 à 6 mois assortie de la suppression du traitement;
+d) la révocation dans les cas prévus à l’article 84. (41)
 2 Avant de prendre sa décision, le Conseil d’Etat doit entendre les intéressés.
 Art. 84 Révocation
 1 Le Conseil d’Etat révoque, par décision motivée, les conseillers administratifs, maires et adjoints :
@@ -806,7 +810,6 @@ f) pour infraction grave aux lois et règlements.
 
 Titre VI Recours
 Art. 85(37)
-
 Art. 86(15) Délibérations
 1 Lorsqu’une délibération d’un conseil municipal fait l’objet d’un recours à la chambre administrative de la Cour de justice (36), ce recours est communiqué au Conseil d’Etat, qui a accès
 au dossier de la cause.
@@ -939,6 +942,14 @@ Entrée en vigueur
 26.01.2013
 01.06.2013
 
+14.02.2014
+
+26.04.2014
+
+15.05.2014
+
+15.05.2014
+
 Modifications :
 1. n.t. : 86/2
 2. n.t. : 54/1
@@ -988,3 +999,6 @@ n.t. : titre IV
 40. n. : 36C/5;
 n.t. : 4, 29/2, 32, 33/1, chap. V du titre II, 36/2, 36C/1, 36C/2, 36C/3, 36C/4, 39, 40, 47/1, 47/2;
 a. : 30/1y, 36A, 36B
+41. n. : (d. : 30/1k 4° >> 30/1k 5°) 30/1k 4°;
+n.t. : 30/1k 5°, 83/1
+42. n.t. : rectification selon 7C/1, B 2 05 (49)
