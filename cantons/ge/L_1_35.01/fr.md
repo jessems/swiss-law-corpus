@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 35.01"
 title: "Règlement d’application de la loi générale sur les zones de développement"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/171888/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/171889/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31082"
 format: "pdf"
 ---
@@ -26,8 +26,8 @@ arrête :
 
 Chapitre I Etudes et projets
 Art. 1 (6) Etudes directrices
-Le département de l’urbanisme (12) (ci-après : département) peut dresser, en collaboration avec la commission d'urbanisme, des études directrices contenant les indications générales
-nécessaires à l'établissement ultérieur de projets de plans localisés de quartier.
+Le département de l’aménagement, du logement et de l’énergie (13) (ci-après : département) peut dresser, en collaboration avec la commission d'urbanisme, des études directrices
+contenant les indications générales nécessaires à l'établissement ultérieur de projets de plans localisés de quartier.
 Art. 2 (6) Plans localisés de quartier
 1 Les projets de plans localisés de quartier sont élaborés, au fur et à mesure des besoins, selon les modalités fixées par l’article 5A de la loi.
 2 En règle générale, les éléments d’un projet de plan localisé de quartier sont déterminés à partir de l’analyse des composantes de la demande de renseignement.
@@ -260,6 +260,7 @@ Entrée en vigueur
 28.07.2010
 03.11.2010
 03.09.2012
+15.05.2014
 
 30.06.1988
 01.10.1992
@@ -273,6 +274,7 @@ Entrée en vigueur
 05.08.2010
 11.11.2010
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n.t. : 15-16
@@ -287,3 +289,4 @@ Modifications :
 10. n. : 2/4g
 11. n. : 2°cons.; n.t. : 5
 12. n.t. : rectification selon 7C/1, B 2 05 (1, 2/4 phr. 1)
+13. n.t. : rectification selon 7C/1, B 2 05 (1)
