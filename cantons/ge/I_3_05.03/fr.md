@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 3 05.03"
 title: "Règlement concernant les spectacles et divertissements"
 lang: "fr"
-version: "2013-06-03"
-source: "https://www.lexfind.ch/tolv/172705/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/172706/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31168"
 format: "pdf"
 ---
@@ -26,8 +26,8 @@ arrête :
 
 Chapitre I Compétences(12)
 Art. 1 (10) Autorités compétentes
-1 Le département des affaires régionales, de l'économie et de la santé (17), soit pour lui le service du commerce (ci-après : service), est chargé de l'application du présent règlement,
-sous réserve des compétences expressément accordées par la loi au département de l'instruction publique, de la culture et du sport(17).(12)
+1 Le département de la sécurité et de l'économie (22), soit pour lui le service du commerce (ci-après : service), est chargé de l'application du présent règlement, sous réserve des
+compétences expressément accordées par la loi au département de l'instruction publique, de la culture et du sport(17).(12)
 2 Le département de l'instruction publique, de la culture et du sport (17), soit pour lui le service des loisirs éducatifs (21), est compétent pour :
 a) recevoir le synopsis et la fiche technique avant la première vision (art. 26 de la loi);
 b) recevoir et instruire les requêtes et délivrer les autorisations d'abaissement de l'âge d'admission aux bals (art. 21, al. 2, de la loi);
@@ -101,7 +101,7 @@ l'organisateur doit immédiatement en informer le service ou, en cas d'urgence, 
 graves de l'ordre public, soit de la sécurité, de la santé, de la moralité et de la tranquillité publique ainsi que de la bonne foi en affaires (art. 18, al. 1, de la loi).
 Art. 14 Lieux de déroulement
 Les spectacles et les divertissements qui ne se déroulent pas dans une salle autorisée au sens de la loi ne peuvent être autorisés que si les locaux ou les installations ont été agréés
-par le département de l’urbanisme(19) (art. 19, al. 1 et 2, de la loi).
+par le département de l’aménagement, du logement et de l’énergie(22) (art. 19, al. 1 et 2, de la loi).
 Art. 15 Heures limites pour l’admission des mineurs
 1 Les mineurs de moins de 16 ans non accompagnés d’une personne majeure ayant autorité sur eux ne sont pas admis au-delà de 24 h dans les spectacles et les divertissements.
 2 Les mineurs de moins de 18 ans non accompagnés d’une personne majeure ayant autorité sur eux ne sont pas admis au-delà de 2 h dans les spectacles et les divertissements.
@@ -232,6 +232,7 @@ R concernant les spectacles et divertissements
 03.09.2012
 12.12.2012
 03.06.2013
+15.05.2014
 
 18.12.2007
 11.11.2008
@@ -242,6 +243,7 @@ R concernant les spectacles et divertissements
 03.09.2012
 01.01.2013
 03.06.2013
+15.05.2014
 
 Modifications :
 1. n.t. : 16/2-3
@@ -268,3 +270,4 @@ a. : 3° cons., titre I, 1/2-1/3 ( d. : 1/4 >> 1/2), titre II, chap. I du titre 
 19. n.t. : rectification selon 7C/1, B 2 05 (14)
 20. n.t. : 5/a
 21. n.t. : rectification selon 7C/1, B 2 05 (1/2 phr. 1, 8/1, 8/2, 15/3, 16/4, 19/2)
+22. n.t. : rectification selon 7C/1, B 2 05 (1/1, 14)
