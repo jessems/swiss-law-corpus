@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GE"
 number: "F 2 20.08"
-title: "Règlement relatif à la délivrance de renseignements et de documents, ainsi qu'à la perception de diverses taxes, par l'office cantonal de la population et les communes"
+title: "Règlement relatif à la délivrance de renseignements et de documents, ainsi qu'à la perception de diverses taxes, par l'office cantonal de la population et des migrations et les communes"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/169634/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/169636/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30871"
 format: "pdf"
 ---
@@ -12,8 +12,9 @@ format: "pdf"
 Règlement relatif à la délivrance de
 renseignements et de documents, ainsi qu'à la
 perception de diverses taxes, par l'office cantonal
-de la population et les communes(20)
-(RDROCPC)
+de la population et des migrations(25) et les
+communes(20)
+(RDROCPMC)
 
 F 2 20.08
 
@@ -30,8 +31,8 @@ arrête : (23)
 
 Chapitre I Dispositions générales
 Art. 1 (23) Responsabilité
-Les renseignements sont fournis sur la base des données enregistrées à l'office cantonal de la population (ci-après : l'office).Ils n’impliquent aucune responsabilité de l'Etat, notamment
-dans le cas où ils ne sont pas conformes à la réalité.
+Les renseignements sont fournis sur la base des données enregistrées à l'office cantonal de la population et des migrations (25) (ci-après : l'office). Ils n’impliquent aucune
+responsabilité de l'Etat, notamment dans le cas où ils ne sont pas conformes à la réalité.
 Art. 2 (23) Protection
 Les renseignements obtenus sur la base du présent règlement sont soumis aux dispositions relatives aux informations traitées par la loi sur l'information du public, l'accès aux
 documents et la protection des données personnelles, du 5 octobre 2001.
@@ -94,8 +95,8 @@ Majoration
 
 4 Les taxes prélevées en application du présent règlement pour les prestations d'une étendue extraordinaire ou présentant des difficultés particulières, peuvent être majorées jusqu'à
 concurrence de 50% du montant de base.
-Art. 11(23) Taxes générales
 
+Art. 11(23) Taxes générales
 1 Les frais d’acheminement postal sont à la charge du destinataire, sauf en cas d’envoi par lettre standard au tarif de base du courrier B (gratuit).
 2 Pour une opération effectuée en urgence, un supplément de 50% du montant de la taxe de base est perçu jusqu’à un maximum de 125 F.
 3 Pour une opération nécessitée par la négligence de l'intéressé, les taxes suivantes sont perçues :
@@ -119,7 +120,10 @@ Art. 13(23) Taxe pour délivrance d'une attestation
 2 La délivrance d'une attestation relative à une personne à la charge de l'Hospice général est gratuite.
 Art. 14(23) Taxes pour les Confédérés
 L'autorité communale du lieu de résidence ou l'office sont autorisés à percevoir les taxes suivantes pour :
-a) la délivrance d'un certificat de domicile (la taxe n'est pas perçue lors d'une naissance ou d'un changement d'adresse) 50 F
+a) la délivrance d'un certificat de domicile (la taxe n'est pas perçue lors d'une naissance ou d'un changement d'adresse)
+
+50 F
+
 b) la délivrance d'un certificat de séjour ou professionnel
 (la taxe n'est pas perçue lors d'une naissance ou d'un changement d'adresse)
 
@@ -160,7 +164,10 @@ f) la prolongation de la validité du livret pour étrangers établis
 
 65 F
 
-g) la prolongation du délai pendant lequel l'autorisation d'établissement d'un étranger séjournant hors de Suisse demeure valable 65 F
+g) la prolongation du délai pendant lequel l'autorisation d'établissement d'un étranger séjournant hors de Suisse demeure valable
+
+65 F
+
 h) l'examen de toute modification ou le remplacement (duplicata) d'un titre de séjour
 
 40 F
@@ -187,7 +194,10 @@ a) pour l'établissement, le remplacement et toute autre modification d'un titre
 
 22 F
 
-b) pour l'établissement, le remplacement et toute autre modification d'un titre de séjour non biométrique 10 F
+b) pour l'établissement, le remplacement et toute autre modification d'un titre de séjour non biométrique
+
+10 F
+
 3 Les tarifs des émoluments liés au relevé et à la saisie des données biométriques s'élèvent à 20 F.
 4 Les étrangers qui peuvent se prévaloir de l’accord entre la Confédération suisse, d’une part, et la Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation
 des personnes, du 21 juin 1999, ou de la convention instituant l'Association européenne de libre-échange, du 4 janvier 1960, paient un émolument de 65 F au maximum pour
@@ -274,7 +284,7 @@ le présent règlement.
 Autres réductions
 
 5 Est réservée la communication de listes de données personnelles dont les taxes ou la gratuité sont prévues par une loi, un règlement, une convention spéciale ou des directives du
-département de la sécurité(24).
+département de la sécurité et de l’économie (25).
 Art. 19(23) Tarifs
 Support papier
 
@@ -282,11 +292,12 @@ Les tarifs sont les suivants pour :
 a) tarif de base :
 1° impression de listes d'adresses :
 jusqu'à 500 adresses et par tranche de 500
+2° impression de listes en application de l'article 9,
+dans les 3 mois précédant une opération électorale
 
 250 F
+100 F
 
-2° impression de listes en application de l'article 9,
-dans les 3 mois précédant une opération électorale 100 F
 3° impression de listes de données statistiques :
 par liste
 
@@ -295,14 +306,18 @@ par liste
 b) suppléments :
 1° impression d'étiquettes autocollantes :
 jusqu'à 500 étiquettes et par tranche de 500
+
+200 F
+
 2° travaux de développement informatique,
 par personne et par heure
 
-200 F
 250 F
 
 3° travaux de traitement informatique, par heure
+
 375 F
+
 Support électronique
 
 c) listes d'adresses ou de données statistiques sur support électronique :
@@ -330,7 +345,7 @@ Intitulé
 F 2 20.08
 
 R relatif à la délivrance de renseignements et de documents, ainsi qu’à la perception de diverses taxes, par
-l’office cantonal de la population et les communes
+l’office cantonal de la population et des migrations et les communes
 
 Date
 d'adoption
@@ -397,8 +412,10 @@ vigueur
 29.12.2011
 
 03.09.2012
+15.05.2014
 
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n.t. : 4/c
@@ -434,3 +451,4 @@ Renumérotation des articles et chapitre :
 (d. : 8-9 >> 20-21),
 (d. : chap. III >> chap. V)
 24. n.t. : rectification selon 7C/1, B 2 05 (18/5)
+25. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, 1, 18/5)
