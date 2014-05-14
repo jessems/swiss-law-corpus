@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.22"
 title: "Règlement de l’office du personnel"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/176476/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/176477/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31517"
 format: "pdf"
 ---
@@ -64,8 +64,8 @@ a) au corps enseignant du département de l’instruction publique, de la cultur
 b) aux préparateurs des laboratoires du département de l’instruction publique, de la culture et du sport (7);
 c) aux assistants du département de l’instruction publique, de la culture et du sport (7);
 d) au personnel du corps de police et de la prison;
-e) au personnel ouvrier du département de l’urbanisme (8) et du département de l’intérieur, de la mobilité et de l’environnement (8);
-f) aux aides-concierges engagés temporairement par le département de l’urbanisme (8);
+e) au personnel ouvrier du département de l’aménagement, du logement et de l’énergie (9) et du département de l’environnement, des transports et de l’agriculture (9);
+f) aux aides-concierges engagés temporairement par le département des finances (9);
 g) (5)
 h) aux chômeurs engagés temporairement par l’office cantonal de l’emploi (6).
 2 Pour les fonctionnaires et employés désignés dans le présent article, l’office du personnel n’agit que comme organe consultatif et que sur demande des départements intéressés.
@@ -102,6 +102,7 @@ Création du RSG
 6. n.t. : rectification selon 7C/1, B 2 05 (6)
 7. n.t. : rectification selon 7C/1, B 2 05 (3/a, 3/b, 6/1a, 6/1b, 6/1c, 6/1e)
 8. n.t. : rectification selon 7C/1, B 2 05 (6/1e, 6/1f)
+9. n.t. : rectification selon 7C/1, B 2 05 (6/1e, 6/1f)
 
 30.12.195801.04.1959
 27.02.1974
@@ -112,6 +113,7 @@ Création du RSG
 30.05.2006
 18.05.2010
 03.09.2012
+15.05.2014
 
 07.03.1974
 30.12.1989
@@ -121,3 +123,4 @@ Création du RSG
 30.05.2006
 18.05.2010
 03.09.2012
+15.05.2014
