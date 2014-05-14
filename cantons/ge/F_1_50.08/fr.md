@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.08"
 title: "Règlement relatif aux établissements ouverts ou fermés d’exécution des peines et des sanctions disciplinaires"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/172365/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/172366/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31138"
 format: "pdf"
 ---
@@ -201,7 +201,7 @@ droit fédéral, ceux-ci sont pris en charge par le service placeur.
 Chapitre V Assistance spirituelle et sociale
 Art. 26 Assistance spirituelle
 1 Toute personne détenue peut, sur demande, s'entretenir avec un ministre de sa religion ou de sa pensée philosophique, librement et sans témoin. L'interlocuteur retenu doit être
-agréé par le chef du département de la sécurité (3) (ci-après : département).
+agréé par le chef du département de la sécurité et de l’économie(5) (ci-après : département).
 2 Dans la mesure du possible, elle est autorisée à assister aux offices religieux de sa confession, selon l'horaire fixé par le directeur de l'établissement.
 Art. 27 Assistance sociale
 1 La personne détenue peut solliciter l'aide d'un assistant social.
@@ -380,6 +380,10 @@ Entrée en vigueur
 03.09.2012
 01.01.2013
 
+15.05.2014
+
+15.05.2014
+
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (26/1)
 2. n.t. : 6°cons., 8°cons., 10/1, 49/1, 49/5;
@@ -387,3 +391,4 @@ a. : 9°cons.
 3. n.t. : rectification selon 7C/1, B 2 05 (26/1)
 4. n.t. : 6/3, 9/3, 13/1, 14, 15/1, 17/2, 41/1, 42, 46/3, 46/4, 46/5, 47/2, 48, 49/1, 53;
 a. : 46/6 (d. : 46/7-9 >> 46/6-8)
+5. n.t. : rectification selon 7C/1, B 2 05 (26/1)
