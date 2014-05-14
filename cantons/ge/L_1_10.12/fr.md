@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 10.12"
 title: "Règlement concernant l’utilisation du domaine public"
 lang: "fr"
-version: "2013-07-31"
-source: "https://www.lexfind.ch/tolv/173569/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/173570/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31249"
 format: "pdf"
 ---
@@ -31,7 +31,7 @@ Art. 1 (2) Octroi des permissions
 doit faire l’objet d’une permission octroyée, sous réserve de celles qui sont de la compétence du Conseil d’Etat, par :
 a) le département de l’urbanisme(10) pour les voies publiques au sens de l’article 4 de la loi sur les routes;
 b) l’autorité communale pour les voies publiques communales au sens de l’article 4 de la loi sur les routes;
-c) le département de l’intérieur, de la mobilité et de l’environnement au sens de l’article 2 du présent règlement. (11)
+c) le département de l’environnement, des transports et de l’agriculture (12) au sens de l’article 2 du présent règlement. (11)
 2 Dans les limites de la loi et le respect des conditions liées à l’octroi de la permission, les particuliers disposent d’un droit à l’utilisation du domaine public excédant l’usage commun
 lorsqu’aucun intérêt prépondérant ne s’y oppose.
 3 Lors de l’octroi de la permission, l’autorité compétente tient compte des intérêts légitimes du requérant, de ceux des autres usagers du domaine public et des voisins, de ceux
@@ -43,14 +43,14 @@ des monuments, de la nature et des sites, du 4 juin 1976;
 b) immeubles situés dans les zones protégées et à protéger mentionnées aux articles 28 et 29 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin
 1987;
 c) immeubles situés dans les périmètres délimités par les règlements spéciaux au sens de l’article 10 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
-Art. 2 (11) Département de l’intérieur, de la mobilité et de l’environnement
-1 Le département de l’intérieur, de la mobilité et de l’environnement est compétent pour traiter :
+Art. 2 (11) Département de l’environnement, des transports et de l’agriculture (12)
+1 Le département de l’environnement, des transports et de l’agriculture (12) est compétent pour traiter :
 a) les demandes d’autorisation pour fouilles et travaux divers sur le domaine public cantonal routier;
 b) les requêtes portant sur la pose de dispositifs de panneaux publicitaires sur le domaine public cantonal;
 c) les requêtes portant sur l’installation de panneaux publicitaires sur des mâts d’éclairage propriété du domaine public cantonal routier.
-2 En complément des compétences du département de l’urbanisme, le département de l’intérieur, de la mobilité et de l’environnement est aussi compétent, s’agissant du domaine
-public cantonal, pour prendre toutes mesures administratives et sanctions et ordonner le recouvrement des frais au sens des articles 77 et suivants de la loi sur les routes, du 28 avril
-1967.
+2 En complément des compétences du département de l’aménagement, du logement et de l’énergie (12), le département de l’environnement, des transports et de l’agriculture (12) est
+aussi compétent, s’agissant du domaine public cantonal, pour prendre toutes mesures administratives et sanctions et ordonner le recouvrement des frais au sens des articles 77 et
+suivants de la loi sur les routes, du 28 avril 1967.
 Art. 3 (2) Requêtes
 1 Toute permission doit faire l’objet d’une requête adressée à l’administration compétente.
 2 Les travaux ou poses d’objets ne peuvent en aucun cas être effectués sans l’octroi de cette permission.
@@ -62,13 +62,14 @@ Art. 6 (2) Modification de l’utilisation
 Le bénéficiaire de la permission doit aviser immédiatement les services compétents de toute modification ainsi que de la fin de l’utilisation du domaine public.
 Art. 7 Obligations du bénéficiaire
 1 Indépendamment de l’obtention d’une permission, aucun travail, dépôt de matériaux ou d’objets pouvant gêner la circulation ne sera entrepris sans que les départements de la
-sécurité(10) et de l’urbanisme(10) en aient été informés une semaine à l’avance. (2)
-2 Demeurent toutefois réservés les travaux urgents qui doivent être entrepris sans délai, à charge pour l’intéressé d’en informer immédiatement les départements de l’urbanisme (10) et
-de la sécurité(10).
+sécurité et de l’économie(12) et de l’aménagement, du logement et de l’énergie (12) en aient été informés une semaine à l’avance. (2)
+2 Demeurent toutefois réservés les travaux urgents qui doivent être entrepris sans délai, à charge pour l’intéressé d’en informer immédiatement les départements de l’aménagement,
+du logement et de l’énergie(12) et de la sécurité et de l’économie (12).
 3 Ces départements prescrivent dans chaque cas, en tenant compte de toutes les circonstances, les mesures qui doivent être prises pour assurer dans la mesure du possible la liberté
 de la circulation, sans préjudice de toutes les mesures de sécurité que l’entrepreneur est tenu de prendre ou d’autres dispositions légales applicables.
 4 Un passage suffisant doit toujours rester libre pour la circulation des piétons.
-5 Aucune rue, route ou place ouverte à la circulation publique ne peut être barrée, même partiellement ou temporairement, sans la permission du département de la sécurité (10).
+5 Aucune rue, route ou place ouverte à la circulation publique ne peut être barrée, même partiellement ou temporairement, sans la permission du département de la sécurité et de
+l’économie (12).
 6 Toute utilisation du domaine public excédant l’usage commun doit être effectuée de manière à ne masquer aucune plaque indicatrice d’un nom de rue, d’un numéro de maison, la
 signalisation routière ou les plaques de signalisation des services publics.(2)
 7 Le propriétaire d’une tente, d’une marquise, de parements de décoration, d’attributs de commerce et d’autres objets faisant saillie sur le domaine public doit veiller au bon entretien de
@@ -82,15 +83,15 @@ Art. 9 Installations occasionnelles
 octroyées pour une courte durée.(2)
 2 Elles font l’objet d’une taxe fixe qui doit être payée avant l’utilisation de la permission.
 Art. 9A (9) Désaffectation
-Avec l’accord du département de l’urbanisme (10), le département chargé de la surveillance des communes est compétent pour approuver la désaffectation du domaine public
-communal, lorsqu’il s’agit d’une situation visée par l’article 11, alinéa 2, de la loi sur le domaine public, du 24 juin 1961, et qu’une délibération du Conseil municipal y relative a été
-approuvée.
+Avec l’accord du département de l’aménagement, du logement et de l’énergie (12), le département chargé de la surveillance des communes est compétent pour approuver la
+désaffectation du domaine public communal, lorsqu’il s’agit d’une situation visée par l’article 11, alinéa 2, de la loi sur le domaine public, du 24 juin 1961, et qu’une délibération du
+Conseil municipal y relative a été approuvée.
 
 Chapitre II Utilisation du domaine public(2)
 Section 1 Saillies, enseignes, panneaux et banderoles
 Art. 10 Saillies sur le domaine public (2)
-1 Toutes les saillies sur domaine public sont comptées à partir de la limite de propriété. Le mur de l’immeuble, sis à front de la voie publique, est présumé limite de propriété.
 
+1 Toutes les saillies sur domaine public sont comptées à partir de la limite de propriété. Le mur de l’immeuble, sis à front de la voie publique, est présumé limite de propriété.
 2 La saillie des vitrines ne doit pas excéder 0,30 m à partir de la limite de propriété définie à l’alinéa 1. Cette saillie est fixée dans chaque cas par l’autorité compétente.
 Art. 11(3) Procédés de réclame
 Les procédés de réclame sont régis par la loi sur les procédés de réclame, du 9 juin 2000, et ses dispositions d’exécution.
@@ -137,7 +138,7 @@ les endroits et pendant les heures de la journée où le soleil les rend nécess
 Art. 28 Appareils de mouvement
 Il ne peut être établi aucune boîte à engrenage ou autres appareils destinés à mouvoir les tentes, ayant plus de 0,14 m de saillie.
 Art. 29(3) Inscriptions
-La permission de placer une tente n’implique pas celle d’y apposer des procédés de réclame, lesquels sont régis par la loi sur les procédés de réclame, du 9 juin 2000 et ses
+La permission de placer une tente n’implique pas celle d’y apposer des procédés de réclame, lesquels sont régis par la loi sur les procédés de réclame, du 9 juin 2000, et ses
 dispositions d’exécution.
 
 Section 6 Exposition de marchandises
@@ -155,8 +156,8 @@ pas constituer une gêne pour la visibilité ni entraver la circulation.
 Section 8 Occupations diverses
 Art. 32(2) Stationnement des cycles, cyclomoteurs et motocycles
 1 L’autorité compétente peut permettre aux marchands de cycles, cyclomoteurs ou motocycles d’occuper une partie déterminée du trottoir ou de la chaussée pour le stationnement de
-ces véhicules, pour autant que la largeur du domaine public et les conditions générales de la circulation le permettent. Le préavis du département de l’intérieur, de la mobilité et de
-l’environnement(10) est requis pour toute occupation de la chaussée.
+ces véhicules, pour autant que la largeur du domaine public et les conditions générales de la circulation le permettent. Le préavis du département de l’environnement, des transports et
+de l’agriculture(12) est requis pour toute occupation de la chaussée.
 2 Tout autre dépôt de même que tous travaux de réparation et d’entretien de véhicules sont interdits.
 3 Les véhicules doivent être enlevés dès la fermeture obligatoire du commerce, sauf dérogation.
 [Art. 33, 34] (2)
@@ -166,7 +167,6 @@ Art. 35(2) Distributeurs de carburant
 Art. 36(2)
 
 Chapitre III Travaux sur ou sous le domaine public
-
 Section 1 Généralités
 Art. 37 Prérogatives des services
 1 Le propriétaire qui construit à front de rue autorise implicitement les services publics à poser contre la face de son immeuble les plaques indicatrices et toutes fixations destinées à
@@ -180,7 +180,7 @@ Art. 39 Canalisations souterraines
 2 Il demeure responsable des dégâts causés aux canalisations publiques ou privées.
 Art. 40 Eclairage et moyens de protection
 Les chantiers doivent être signalés, éclairés et clôturés conformément aux dispositions de l’ordonnance fédérale sur la signalisation routière, du 5 septembre 1979, et aux instructions
-du département de l’intérieur, de la mobilité et de l’environnement(10).
+du département de l’environnement, des transports et de l’agriculture(12).
 Art. 41 Remise en état
 L’occupation du domaine public peut faire l’objet d’un constat contradictoire avant les travaux et le bénéficiaire de la permission est tenu de la remise en état à ses frais.
 Art. 42 Bennes
@@ -209,15 +209,15 @@ Art. 48 Enquête
 1 Dès que des travaux comportant construction, correction ou réfection de routes sont envisagés par les services d’une collectivité publique, ceux-ci sont tenus d’en avertir les divers
 services concernés ainsi que, dans la mesure du possible, les propriétaires intéressés pour leur permettre de présenter leurs observations éventuelles et d’étudier la pose ou la
 modification des installations qui les intéressent.
-2 Un délai leur est imparti pour soumettre au département de l’urbanisme (10) les projets des travaux qu’ils envisagent et demander à l’autorité compétente les permissions
-nécessaires.
+2 Un délai leur est imparti pour soumettre au département de l’aménagement, du logement et de l’énergie (12) les projets des travaux qu’ils envisagent et demander à l’autorité
+compétente les permissions nécessaires.
 3 Un avis est publié dans la Feuille d’avis officielle.
 Art. 49 Avis aux autorités
 1 Afin de permettre la surveillance des fouilles le requérant doit prévenir l’autorité compétente avant de commencer les travaux.
 2 Pour permettre l’exécution et la surveillance des raccordements de canalisations sur tous les réseaux publics, communaux et cantonaux, le requérant doit prévenir le département de
-l’urbanisme(10) ainsi que l’autorité communale.
-3 Avant de commencer les travaux le requérant communique au département de l’urbanisme (10) la date de mise en chantier ainsi que la date à laquelle le raccordement doit être
-exécuté. Suivant l’importance du travail, un programme d’avancement des travaux peut être demandé au requérant.
+l’aménagement, du logement et de l’énergie(12) ainsi que l’autorité communale.
+3 Avant de commencer les travaux le requérant communique au département de l’aménagement, du logement et de l’énergie (12) la date de mise en chantier ainsi que la date à laquelle
+le raccordement doit être exécuté. Suivant l’importance du travail, un programme d’avancement des travaux peut être demandé au requérant.
 4 Dans le cas où le remblayage est effectué sans avertissement préalable, l’autorité compétente fait procéder à une réouverture totale ou partielle de la fouille, aux frais du requérant,
 en vue de contrôler si le travail a été fait conformément aux normes et règlements en vigueur.
 Art. 49A(5) Champ d’application et définitions
@@ -232,23 +232,24 @@ c) Les géométadonnées décrivent de manière formelle les caractéristiques d
 leur précision, les droits d’utilisation qui y sont attachés, leurs possibilités d’accès ou leurs méthodes de traitement.
 Art. 49B(5) Gestion du sous-sol
 1 Les géodonnées issues de relevés conformes à l’exécution, ainsi que les géométadonnées correspondantes, de toutes créations, modifications ou suppressions de canalisations
-souterraines ou de parties de canalisations, neuves ou transformées, doivent être transmises au service de la mensuration officielle(7) par le détenteur de la canalisation, selon les
-normes et standards édictés par le comité directeur du système d’information du territoire à Genève, au plus tard 30 jours dès l’achèvement des travaux.
+souterraines ou de parties de canalisations, neuves ou transformées, doivent être transmises à l’office du registre foncier et de la mensuration officielle(12) par le détenteur de la
+canalisation, selon les normes et standards édictés par le comité directeur du système d’information du territoire à Genève, au plus tard 30 jours dès l’achèvement des travaux.
 2 Ces géo(méta)données sont ensuite consolidées et mises à disposition par le système d’information du territoire à Genève, conformément à la loi et à la charte relatives au système
 d’information du territoire à Genève.
 3 Demeurent réservés les articles 59 de la loi sur les eaux, du 5 juillet 1961, 36A du règlement d’application de la loi sur les constructions et les installations diverses, du 27 février
 1978, et 56, alinéa 2, du présent règlement.
 Art. 49C(5) Autorité et mesures administratives
-1 Le service de la mensuration officielle (7) est l’organe de surveillance de la transmission effective des géo(méta)données par le détenteur des canalisations, celui-ci demeurant seul
-responsable de la gestion de ses données.
-2 En cas d’inexécution dans le délai prescrit, le service de la mensuration officielle (7) ou l'autorité communale compétente peut faire procéder d’office, aux frais du détenteur, à la
-réouverture de la fouille et au relevé des canalisations.
+1 L’office du registre foncier et de la mensuration officielle (12) est l’organe de surveillance de la transmission effective des géo(méta)données par le détenteur des canalisations, celui-ci
+demeurant seul responsable de la gestion de ses données.
+2 En cas d’inexécution dans le délai prescrit, l’office du registre foncier et de la mensuration officielle (12) ou l'autorité communale compétente peut faire procéder d’office, aux frais du
+détenteur, à la réouverture de la fouille et au relevé des canalisations.
 Art. 50(4) Coordination
 1 Les collectivités, corporations ou établissements de droit public, planifient, coordonnent et gèrent les travaux nécessités par la pose et/ou la réfection des installations et/ou conduites
+
 souterraines, publiques ou privées.
 2 Ils se réunissent en un collège des partenaires dénommé l’OGETA (Eau, Gaz, Electricité, Télécommunications, Assainissement), dont la présidence est assurée alternativement par
-
-le directeur de l’office de l’urbanisme du département de l’urbanisme et par l’ingénieur cantonal du département de l’intérieur, de la mobilité et de l’environnement.(11)
+le directeur de l’office de l’urbanisme du département de l’aménagement, du logement et de l’énergie(12) et par l’ingénieur cantonal du département de l’environnement, des transports
+et de l’agriculture(12).(11)
 3 L’OGETA peut s’adjoindre la collaboration de toute autre entité de droit public ou privé dont les activités, de par leur nature et leur importance, rejoignent celles des partenaires.
 4 L’OGETA crée et organise une commission exécutive de coordination placée sous son contrôle, la commission de coordination des travaux en sous-sols (CCTSS), qui regroupe les
 principaux utilisateurs, publics ou privés, du sous-sol incorporé au domaine public. Cette commission délivre les attestations de demande de coordination.
@@ -273,14 +274,14 @@ Section 3 Parois moulées et ancrages
 Art. 56 Parois moulées, ancrages et installations analogues
 1 L’autorité compétente peut restreindre ou même refuser les parois moulées, ancrages ou installations analogues si elle juge qu’ils aliènent par trop le domaine public ou peuvent être
 la cause d’inconvénients graves ou représentent un danger pour autrui ainsi que pour tout autre motif d’intérêt général ou public.
-2 Dans les cas où ce genre d’installations est permis, le requérant doit en présenter la cadastration au département de l’urbanisme (10), en 10 exemplaires, au plus tard 30 jours dès
-l’achèvement des travaux.
+2 Dans les cas où ce genre d’installations est permis, le requérant doit en présenter la cadastration au département de l’aménagement, du logement et de l’énergie (12), en
+10 exemplaires, au plus tard 30 jours dès l’achèvement des travaux.
 3 Les ancrages ou installations analogues situés sur le tracé de futurs ouvrages publics doivent être supprimés ou modifiés aux frais du propriétaire actuel de la construction.
 
 Section 4 Opérations de vidange
 Art. 57 Modalités
 L’entrepreneur qui procède à des opérations de vidange sur le domaine public doit se conformer aux instructions qui peuvent lui être données par les agents de la police, du
-département de l’urbanisme (10), et des Services industriels.
+département de l’aménagement, du logement et de l’énergie(12), et des Services industriels.
 Art. 58 Gêne
 Le travail doit être fait avec la plus grande célérité et de façon à gêner le moins possible la circulation publique. Il doit être exécuté de jour, sauf autorisation ou permission spéciale.
 Art. 59 Etat du matériel
@@ -301,13 +302,11 @@ RSG
 
 Intitulé
 
+Date d'adoption Entrée en vigueur
+
 L 1 10.12
 
 R concernant l’utilisation du domaine public
-
-Date d'adoption
-
-Entrée en vigueur
 
 21.12.1988
 
@@ -331,6 +330,7 @@ Entrée en vigueur
 03.11.2010
 03.09.2012
 24.07.2013
+15.05.2014
 
 15.11.2001
 15.09.2005
@@ -340,6 +340,7 @@ Entrée en vigueur
 11.11.2010
 03.09.2012
 31.07.2013
+15.05.2014
 
 Modifications :
 1. n.t. : dénomination du département (1/1a, 7/1-2, 7/5, 11/2, 40, 48/2, 49/2-3, 50/1, 56/2, 57)
@@ -357,3 +358,4 @@ a. : 2, 12-17
 9. n. : 3°cons., 9A
 10. n.t. : rectification selon 7C/1, B 2 05 (1/1a, 7/1, 7/2, 7/5, 9A, 32/1, 40, 48/2, 49/2, 49/3, 56/2, 57)
 11. n. : 1/1c, 2; n.t. : 50/2
+12. n.t. : rectification selon 7C/1, B 2 05 (1/1c, 2 (note), 2/1 phr. 1, 2/2, 7/1, 7/2, 7/5, 9A, 32/1, 40, 48/2, 49/2, 49/3, 49B/1, 49C/1, 49C/2, 49/3, 50/2, 56/2, 57)
