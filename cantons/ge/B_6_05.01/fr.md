@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05.01"
 title: "Règlement d’application de la loi sur l’administration des communes"
 lang: "fr"
-version: "2013-05-15"
-source: "https://www.lexfind.ch/tolv/173976/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/173977/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31291"
 format: "pdf"
 ---
@@ -24,8 +24,8 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité compétente
-1 Le département de l’intérieur, de la mobilité et de l’environnement (16) (ci‑après : département) est chargé de l’application de la loi sur l’administration des communes, du 13 avril 1984
-(ci-après : la loi), et du présent règlement.
+1 Le département présidentiel (18) (ci-après : département) est chargé de l’application de la loi sur l’administration des communes, du 13 avril 1984 (ci-après : la loi), et du présent
+règlement.
 2 Il assure les relations entre le Conseil d’Etat et les autorités municipales par l’intermédiaire du conseil administratif ou du maire.
 3 Sur délégation du Conseil d’Etat, le département est compétent pour approuver :
 a) les règlements adoptés par l’Association des communes genevoises;
@@ -410,6 +410,7 @@ vigueur
 11.01.2012
 03.09.2012
 08.05.2013
+15.05.2014
 
 03.12.2001
 06.03.2003
@@ -420,6 +421,7 @@ vigueur
 18.01.2012
 03.09.2012
 15.05.2013
+15.05.2014
 
 Modifications :
 1. n.t. : 21/2, 24, 30; a. : 22, 25-26, 29
@@ -444,3 +446,4 @@ n.t. : 34/1-3, 34/6, 34/7b
 15. n. : 1/3
 16. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 17. n. : 34/6k; a. : 26, 51
+18. n.t. : rectification selon 7C/1, B 2 05 (1/1)
