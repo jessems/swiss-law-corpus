@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 50.02"
 title: "Règlement d'application de la loi fédérale sur la protection des animaux"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/176060/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/176062/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31474"
 format: "pdf"
 ---
@@ -35,7 +35,7 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorités compétentes
-Le département des affaires régionales, de l'économie et de la santé et le département de l'intérieur, de la mobilité et de l’environnement (1) sont compétents pour l'application de la loi
+Le département de l’emploi, des affaires sociales et de la santé (3) et le département de l’environnement, des transports et de l’agriculture (3) sont compétents pour l'application de la loi
 fédérale, de l'ordonnance fédérale et des autres ordonnances du Département fédéral de l’intérieur (2) et de l'Office vétérinaire fédéral relatives à la protection des animaux, et du
 présent règlement.
 Art. 2 Autorités d'exécution
@@ -137,8 +137,8 @@ dans l'agriculture.
 2 Il s'assure que la législation fédérale sur la protection des animaux est respectée.
 3 La mission de coordination prévue par l'article 4 de l'ordonnance fédérale sur la coordination des inspections dans les exploitations agricoles, du 14 novembre 2007, est assurée par
 la direction générale de l'agriculture, laquelle se charge de la coordination des inspections.
-4 Après concertation, le service de la consommation et des affaires vétérinaires ou la direction générale de l'agriculture peut confier les contrôles des unités d'élevage dans l'agriculture à
-des organisations ou des entreprises accréditées, pour autant que ces dernières respectent les exigences légales fédérales et cantonales en la matière.
+4 Après concertation, le service de la consommation et des affaires vétérinaires ou la direction générale de l'agriculture peut confier les contrôles des unités d'élevage dans l'agriculture
+à des organisations ou des entreprises accréditées, pour autant que ces dernières respectent les exigences légales fédérales et cantonales en la matière.
 Art. 9 Contrôle de la détention des animaux de compagnie et des animaux sauvages ainsi que des commerces d'animaux
 1 Le service de la consommation et des affaires vétérinaires inspecte les conditions de détention des animaux de compagnie et des animaux sauvages, les refuges et les pensions
 d'animaux ainsi que les commerces d'animaux conformément aux exigences de la loi fédérale et de l'ordonnance fédérale en vigueur.
@@ -204,10 +204,13 @@ Entrée en vigueur
 
 03.09.2012
 04.03.2013
+15.05.2014
 
 03.09.2012
 04.03.2013
+15.05.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
 2. n.t. : rectification selon 7C/1, B 2 05 (4°cons., 1)
+3. n.t. : rectification selon 7C/1, B 2 05 (1)
