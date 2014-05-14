@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05.01"
 title: "Règlement d’application de la loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2014-02-15"
-source: "https://www.lexfind.ch/tolv/172973/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/172974/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31194"
 format: "pdf"
 ---
@@ -34,10 +34,7 @@ La chancellerie d'Etat (10) est chargée de l’application de la loi et du pré
 
 Chapitre II Rôles électoraux
 Art. 2 Inscription
-1 Les électeurs et électrices (ci-après : électeurs) sont inscrits auprès de l'office cantonal de la population (ci-après : l’office).
-
-(9)
-
+1 Les électeurs et électrices (ci-après : électeurs) sont inscrits auprès de l'office cantonal de la population et des migrations (18) (ci-après : l’office). (9)
 Confirmation
 
 2 Ils reçoivent avant chaque opération électorale une confirmation de leur inscription sous la forme d’une carte de vote qui constitue le rôle électoral.
@@ -616,7 +613,10 @@ Céligny
 
 Vandœuvres
 
-Chêne-Bougeries Vernier
+Chêne-Bougeries
+
+Vernier
+
 Chêne-Bourg
 
 Versoix
@@ -653,10 +653,10 @@ Nombre d’électeurs Pourcentage
 
 243 140
 
-4%
-
 Nombre de
 signatures
+
+4%
 
 9 726
 
@@ -668,10 +668,11 @@ Nombre d’électeurs Pourcentage
 
 243 140
 
-3%
-
 Nombre de
 signatures
+
+3%
+
 7 295
 
 3. Référendum cantonal
@@ -681,10 +682,11 @@ Nombre d’électeurs Pourcentage
 
 243 140
 
-3%
-
 Nombre de
 signatures
+
+3%
+
 7 295
 
 4. Initiative populaire communale ou référendum communal
@@ -692,13 +694,10 @@ signatures
 Le nombre des électeurs et électrices au 31 décembre 2013 et le nombre de signatures pour l'aboutissement d'une initiative populaire communale ou d'un
 référendum communal sont les suivants :
 Communes
-Aire-la-Ville
 
 Nombre d’électeurs
 
-Pourcentage
-
-Nombre de signatures
+Aire-la-Ville
 
 784
 
@@ -856,23 +855,23 @@ Dardagny
 
 206
 
+Choulex
+
 Genève
-
-117 598
-
-5%, mais au minimum 3 000 et au maximum 4 000
-
-4 000
-
 Genthod
 
+Pourcentage
+
+117 598 5%, mais au minimum 3 000 et au maximum 4 000
 1 664
 
 20%
 
-333
+Nombre de
+signatures
 
-Choulex
+4 000
+333
 
 Grand-Saconnex
 
@@ -1655,6 +1654,12 @@ a. : 10/c, 10/d, 10/e, 10/f
 12.02.2014
 
 15.02.2014
+
+18. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+
+15.05.2014
+
+15.05.2014
 
 Modifications :
 
