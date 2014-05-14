@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 25"
 title: "Loi d'application de la loi fédérale sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/179511/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/179512/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31827"
 format: "pdf"
 ---
@@ -32,8 +32,8 @@ a) simplifier la collecte de données à des fins statistiques par l'harmonisati
 b) mettre en œuvre l’échange, prévu par la loi fédérale, de données personnelles entre les registres.
 Art. 2 Champ d'application
 La présente loi s'applique aux registres cantonaux suivants :
-a) le registre des habitants géré par l’office cantonal de la population (ci‑après : l’office) (3);
-b) le fichier de référence des bâtiments géré par le service de la mensuration officielle;
+a) le registre des habitants géré par l’office cantonal de la population et des migrations (4) (ci-après : l’office) (3);
+b) le fichier de référence des bâtiments géré par l’office du registre foncier et de la mensuration officielle (4);
 c) le fichier de référence des logements géré par l'office cantonal de la statistique.
 Art. 3 Compétence
 1 L’office(3) est chargé de coordonner et d'appliquer les mesures d'harmonisation (art. 9 de la loi fédérale).
@@ -87,7 +87,7 @@ au sens de l’article 5;
 b) celui qui, selon l’article 6, n’annonce pas à l’office (3) les personnes présentes depuis au moins 3 mois dans son établissement;
 c) celui qui, selon l’article 7, refuse de fournir à l’office (3) les renseignements nécessaires à l’établissement et à la tenue du registre des habitants ou qui lui fournit des
 renseignements inexacts ou erronés.
-2 Le département de la sécurité (3) prononce l'amende. Il peut déléguer cette compétence à l'un de ses services.
+2 Le département de la sécurité et de l’économie (4) prononce l'amende. Il peut déléguer cette compétence à l'un de ses services.
 3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (1)
 Art. 12 Dispositions d'application
 Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la présente loi.
@@ -115,12 +115,15 @@ officiels de personnes
 27.08.2009
 18.05.2010
 03.09.2012
+15.05.2014
 
 01.01.2011
 18.05.2010
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n.t. : 11/3
 2. n.t. : rectification selon 7C/1, B 2 05 (11/2)
 3. n.t. : rectification selon 7C/1, B 2 05 (2/a, 3/1, 4/2, 4/3, 5/2, 6, 7/1, 7/2, 7/3, 7/4, 8, 9, 11/1b, 11/1c, 11/2)
+4. n.t. : rectification selon 7C/1, B 2 05 (2/a, 2/b, 11/2)
