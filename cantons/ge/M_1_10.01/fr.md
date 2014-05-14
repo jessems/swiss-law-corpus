@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 1 10.01"
 title: "Règlement d’exécution de la loi d’application de la loi fédérale sur le droit foncier rural"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/169560/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/169561/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30866"
 format: "pdf"
 ---
@@ -23,8 +23,8 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève,
 arrête :
 
 Chapitre I Autorités compétentes
-Art. 1 Département de l’intérieur, de la mobilité et de l’environnement (10)
-Le département de l’intérieur, de la mobilité et de l’environnement (10), soit pour lui la direction générale de l’agriculture (7) (ci-après : la direction générale (7)), est désigné en qualité
+Art. 1 Département de l’environnement, des transports et de l’agriculture (11)
+Le département de l’environnement, des transports et de l’agriculture (11), soit pour lui la direction générale de l’agriculture (7) (ci-après : la direction générale (7)), est désigné en qualité
 d’autorité cantonale de surveillance, pour l’application de la législation sur le droit foncier rural.
 Art. 2 Commission foncière agricole
 Composition
@@ -154,6 +154,7 @@ Entrée en vigueur
 18.05.2010
 10.11.2010
 03.09.2012
+15.05.2014
 
 24.03.1994
 17.10.1995
@@ -165,6 +166,7 @@ Entrée en vigueur
 18.05.2010
 01.12.2010
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n.t. : 2/2
@@ -177,3 +179,4 @@ Modifications :
 8. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1)
 9. n. : 6A
 10. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1, 3/4, 5/4)
+11. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1)
