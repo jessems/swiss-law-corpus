@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 1 10.02"
 title: "Règlement d’application des prescriptions fédérales sur le tir hors du service"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/173370/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/173371/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31233"
 format: "pdf"
 ---
@@ -35,9 +35,9 @@ le déroulement des exercices obligatoires et volontaires, les performances mini
 2 Il définit également – en tenant compte des impératifs de la sécurité et de la protection de l’environnement, de la nature et du paysage – les exigences concernant l’emplacement, la
 construction, l’entretien et l’utilisation des installations de tir à 300, 50 et 25 m servant globalement ou partiellement aux tirs hors du service et où sont tirées des munitions
 d’ordonnance.
-Art. 2 Compétences et tâches du département de la sécurité (13)
-1 Le département de la sécurité (13) (ci-après : département) est l’autorité responsable des tirs hors du service exécutés sur le territoire genevois avec des armes et des munitions
-d’ordonnance.(1)
+Art. 2 Compétences et tâches du département de la sécurité et de l’économie (15)
+1 Le département de la sécurité et de l’économie (15) (ci-après : département) est l’autorité responsable des tirs hors du service exécutés sur le territoire genevois avec des armes et
+des munitions d’ordonnance. (1)
 2 Plus particulièrement, le département :
 a) propose au Conseil d’Etat, après consultation de l’officier fédéral de tir, la nomination du président et des membres de la commission cantonale de tir;
 b) statue, après avoir requis les avis de l’officier fédéral de tir de la commission cantonale de tir, sur la reconnaissance des sociétés de tir; approuve formellement leurs statuts;
@@ -152,7 +152,7 @@ Art. 16 Travaux de modification
 2 En cas d’inobservation de ces dispositions, le département peut ordonner, aux frais du propriétaire, les changements jugés nécessaires aux travaux exécutés sans autorisation.
 3 Pour un projet modifiant notablement les installations, qu’il s’agisse d’un assainissement ou d’une modernisation, qu’une subvention soit sollicitée ou non, un dossier doit être
 constitué par un architecte inscrit au tableau des mandataires professionnellement qualifiés, comprenant :
-a) une copie de l’autorisation définitive de construire délivrée par le département de l’urbanisme (13);
+a) une copie de l’autorisation définitive de construire délivrée par le département de l’aménagement, du logement et de l’énergie (15);
 b) un descriptif précis des travaux, devis détaillés et estimatif global des coûts;
 c) un jeu complet de plans;
 d) la prévision des niveaux sonores d’immission;
@@ -175,7 +175,7 @@ a) en qualité de représentants du canton :
 1° le conseiller d'Etat chargé du département (qui la préside),
 2° le directeur général de l'office cantonal de la protection de la population et des affaires militaires, (14)
 3° le président de la commission cantonale de tir,
-4° un représentant de l’office des bâtiments(7) du département de l’urbanisme (13),
+4° un représentant de l’office des bâtiments(15),
 5° le président de l'Association sportive genevoise de tir; (6)
 b) en qualité de représentants des communes :
 1° le président de l’Association des communes genevoises (ci-après : l’Association),
@@ -196,7 +196,7 @@ b) donner son accord de principe au sujet des subventions sollicitées en vertu 
 permettant de délibérer et rendre ses décisions en connaissance de cause.(1)
 Art. 19(8) Stand cantonal de Bernex
 1 La gestion du stand cantonal de Bernex, la maintenance de ses installations techniques ainsi que sa conformité avec les exigences de la protection de l'environnement sont du ressort
-du département. La maintenance de ses bâtiments est du ressort de l'office des bâtiments du département de l’urbanisme (13).
+du département. La maintenance de ses bâtiments est du ressort de l'office des bâtiments du département des finances(15).
 2 L'utilisation des installations du stand précité donne lieu au paiement de redevances, dont les montants et les modalités sont arrêtés par le département. Le produit de ces
 redevances est viré aux fonds constitués en vertu de l'article 17 du présent règlement.
 3 La totalité des frais annuels d'entretien des installations de tir du stand cantonal de Bernex est imputée aux fonds constitués en vertu de l'article 17 du présent règlement.
@@ -209,7 +209,7 @@ Art. 21 Clause abrogatoire
 Le règlement d’application de l’ordonnance du Conseil fédéral sur le tir hors du service, du 22 octobre 1946, est abrogé.
 Art. 22 Entrée en vigueur
 1 Le présent règlement entre en vigueur le 1 er novembre 1997.
-2 Le département de la sécurité (13) est chargé de son exécution. (1)
+2 Le département de la sécurité et de l’économie (15) est chargé de son exécution. (1)
 
 RSG
 
@@ -253,6 +253,7 @@ Entrée en vigueur
 25.05.2011
 03.09.2012
 19.12.2012
+15.05.2014
 
 18.05.2010
 01.01.2011
@@ -260,6 +261,7 @@ Entrée en vigueur
 15.10.2011
 03.09.2012
 01.01.2013
+15.05.2014
 
 Modifications :
 1. n.t. : 1/1, 2/1, 4, 7/1, 7/2b, 7/2g, 8/2-3, 10, 11/1, 12/3, 14/3, 16/1, 17/2, 18 (note), 18/2a 1°-2°, 18/7, 19/2, 20, 22/2
@@ -279,3 +281,4 @@ a. : 1/3
 12. a. : 16/3e (d. : 16/3f >> 16/3e)
 13. n.t. : rectification selon 7C/1, B 2 05 (2 (note), 2/1, 16/3a, 18/2a 4°, 19/1, 22/2)
 14. n.t. : 18/2a 2°
+15. n.t. : rectification selon 7C/1, B 2 05 (2 (note), 2/1, 16/3a, 18/2a 4°, 19/1, 22/2)
