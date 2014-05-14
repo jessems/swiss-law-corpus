@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 05.01"
 title: "Règlement d’exécution de la loi sur le notariat"
 lang: "fr"
-version: "2013-11-11"
-source: "https://www.lexfind.ch/tolv/170312/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/170313/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30929"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ arrête :
 
 Chapitre I(9) Dispositions générales
 Art. 1 (13) Compétence
-1 Le département de la sécurité (16) (ci-après : département) est l’autorité compétente pour appliquer la loi et le présent règlement.
+1 Le département de la sécurité et de l’économie (20) (ci-après : département) est l’autorité compétente pour appliquer la loi et le présent règlement.
 2 Le département tient à jour les données relatives aux notaires du canton figurant dans le registre suisse des personnes habilitées à dresser des actes authentiques, conformément à
 l'ordonnance fédérale sur l'acte authentique électronique, du 23 septembre 2011.(15)
 
@@ -69,7 +69,7 @@ Chapitre II Stage
 Art. 5 (17) Certificat
 Peut demander un certificat officiel de stage le candidat qui s’est fait inscrire au début de son stage sur un registre tenu par le département et qui justifie de l’accomplissement de ses
 obligations par des attestations qui lui sont délivrées tant par le ou les notaires dans les études desquels le stage s’est accompli que par le directeur général de l'office du registre
-foncier, le préposé au registre du commerce et le président du Tribunal de protection de l’adulte et de l’enfant(19).
+foncier et de la mensuration officielle(20), le préposé au registre du commerce et le président du Tribunal de protection de l’adulte et de l’enfant (19).
 Art. 6 Conditions
 1 Pour être inscrit au registre du stage, il faut :
 a) être citoyen suisse;
@@ -243,11 +243,13 @@ Entrée en vigueur
 29.05.2013
 04.09.2013
 11.11.2013
+15.05.2014
 
 03.09.2012
 05.06.2013
 11.09.2013
 11.11.2013
+15.05.2014
 
 Modifications :
 1. n.t. : dénomination du département (5)
@@ -277,3 +279,4 @@ n.t. : chap. IA, 3, 10/5
 17. n.t. : 5
 18. n.t. : 4
 19. n.t. : rectification selon 7C/1, B 2 05 (5)
+20. n.t. : rectification selon 7C/1, B 2 05 (1/1, 5)
