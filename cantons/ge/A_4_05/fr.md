@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 4 05"
 title: "Loi sur la nationalité genevoise"
 lang: "fr"
-version: "2013-05-18"
-source: "https://www.lexfind.ch/tolv/173536/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/173537/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31246"
 format: "pdf"
 ---
@@ -297,7 +297,7 @@ Art. 44 Emolument
 1 Un émolument n’excédant pas 100 F peut être perçu.
 2 Toutefois, aucun émolument ne peut être exigé du citoyen genevois qui est domicilié sur le territoire de la commune et y a vécu pendant au moins 10 ans.
 Art. 45 Communication
-La décision de l’octroi du droit de cité communal est communiquée par le conseil administratif ou le maire à la direction cantonale de l’état civil.
+La décision de l’octroi du droit de cité communal est communiquée par le conseil administratif ou le maire au service de l’état civil (10).
 Art. 46 Refus
 Le conseil administratif ou le maire qui refuse le droit de cité communique sa décision à l’intéressé.
 Art. 47 Réintégration
@@ -320,7 +320,7 @@ Art. 51 Décision
 son droit de cité communal.(7)
 2 Aucune taxe n’est perçue.
 Art. 52 Communication et effets
-La décision de libération du droit de cité communal est communiquée par le conseil administratif ou le maire à la direction cantonale de l’état civil et prend effet à cette date.
+La décision de libération du droit de cité communal est communiquée par le conseil administratif ou le maire au service de l’état civil (10) et prend effet à cette date.
 
 Titre V Définitions(8)
 Art. 53 Termes
@@ -392,8 +392,10 @@ Entrée en vigueur
 01.01.2009
 
 21.03.2013
+15.05.2014
 
 18.05.2013
+15.05.2014
 
 Modifications :
 1. a. : 23
@@ -411,3 +413,4 @@ a. : 9
 8. n.t. : 15, 18/1, 19, titre V;
 a. : 17, 20, 21, 46/2, chap. I du titre V, 53A
 9. n.t. : 11/3
+10. n.t. : rectification selon 7C/1, B 2 05 (45, 52)
