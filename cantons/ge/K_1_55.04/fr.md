@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 55.04"
 title: "Règlement du Centre universitaire romand de médecine légale, site de Genève"
 lang: "fr"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/172213/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/172214/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31121"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ c) une unité de génétique forensique;
 d) une unité de médecine et psychologie du trafic.
 Art. 4 Direction
 Le directeur du centre doit avoir le statut de médecin chef de service et le titre de professeur ordinaire à la faculté de médecine. Il est nommé sur proposition du département de la
-sécurité (ci-après : département) conjointement par le conseil d'administration des Hôpitaux universitaires de Genève et le recteur de l'Université de Genève.
+sécurité et de l’économie(1) (ci-après : département) conjointement par le conseil d'administration des Hôpitaux universitaires de Genève et le recteur de l'Université de Genève.
 Art. 5 Missions
 1 Le centre, sur mandat d'une autorité judiciaire ou administrative cantonale, procède à tout examen ou expertise d'ordre médico-légal, dans les domaines de compétence de ses
 différentes unités.
@@ -318,14 +318,12 @@ ou transport
 
 b) Toxicologie : analyses de laboratoire
 y compris rapport simple
+1° Screening des volatils HS-GC-FID
 
 120 à 150 F
 selon décision du directeur
 du centre
 Pts LA
-
-1° Screening des volatils HS-GC-FID
-
 101.00 pts
 
 2° Test d'orientation (drogues et médicaments)
@@ -511,6 +509,7 @@ tarif horaire
 
 29° Prestations demandées le soir et la nuit (de 17 h à 8 h), les samedis, dimanches et jours fériés
 (selon entente préalable en fonction de la disponibilité du personnel) : majoration de 50% de la valeur de point en vigueur
+
 d) Médecine et psychologie du trafic
 
 Pts TM / F
@@ -619,6 +618,7 @@ PT 98.32 pts), tarif horaire
 1 300 F
 
 3° Expertise de famille :
+
 – Expertise catégorie E (TARMED 00.2420)
 
 selon accord avec le
@@ -643,10 +643,17 @@ K 1 55.04
 
 R du Centre universitaire romand de médecine légale, site de Genève
 
-Modification : néant
-
 Date d'adoption
-25.09.2013
 
 Entrée en vigueur
+
+25.09.2013
+
 01.10.2013
+
+15.05.2014
+
+15.05.2014
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (4)
