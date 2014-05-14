@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 46.01"
 title: "Règlement d’application de la loi sur les traducteurs-jurés"
 lang: "fr"
-version: "2013-08-31"
-source: "https://www.lexfind.ch/tolv/180186/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/180187/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31936"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ Chapitre I Procédure
 Art. 1 Déroulement
 L’admission comme traducteur-juré comprend les phases suivantes :
 a) dépôt de la requête par le candidat;
-b) instruction de la requête par la chancellerie d’Etat, préavis du département de la sécurité et admissibilité de la candidature;
+b) instruction de la requête par la chancellerie d’Etat, préavis du département de la sécurité et de l’économie (1) et admissibilité de la candidature;
 c) paiement d’un émolument;
 d) examen d’aptitude;
 e) admission ou refus de la candidature par le Conseil d’Etat;
@@ -43,9 +43,9 @@ candidat.
 3 La procédure décrite aux alinéas 1 et 2 du présent article s’applique également aux demandes d’assermentation complémentaire.
 Art. 3 Instruction
 1 Après s'être assurée que le dossier est complet et que les conditions énumérées à l'article 2 de la loi sont remplies, la chancellerie d'Etat soumet la candidature au département de la
-sécurité pour préavis. En cas de non‑réalisation des conditions légales et réglementaires, la chancellerie d’Etat déclare la candidature irrecevable et rend une décision.
-2 Si le préavis du département de la sécurité est positif, la chancellerie d'Etat soumet le dossier de candidature à la commission d'examen des traducteurs-jurés (ci-après : la
-commission).
+sécurité et de l’économie(1) pour préavis. En cas de non-réalisation des conditions légales et réglementaires, la chancellerie d’Etat déclare la candidature irrecevable et rend une
+décision.
+2 Si le préavis du département de la sécurité et de l’économie (1) est positif, la chancellerie d'Etat soumet le dossier de candidature à la commission d'examen des traducteurs-jurés (ciaprès : la commission).
 3 La commission vérifie l’admissibilité du candidat à l’examen d’aptitude, au regard des documents produits et visés à l’article 2 du présent règlement. Si la commission refuse
 d’admettre un candidat à l’examen d’aptitude, la chancellerie d’Etat rend une décision.
 Art. 4 Emolument
@@ -95,21 +95,20 @@ idéographiques, le décompte des lignes est effectué à partir du français.
 Langues indo-européennes
 
 Groupe de
-
-Langues non
-
-indo‑européennes
-
 langues
+
 Langues latines et germaniques
 
 Autres langues indo‑européennes
 
+Langues non
+indo‑européennes
+
+Prix par ligne
+
 3,50 F à 4,50 F
 
 4,50 F à 5,50 F
-
-Prix par ligne
 
 5,00 F à 8,00 F
 
@@ -130,7 +129,7 @@ Art. 12 Commission d'examen des traducteurs-jurés
 1 Les membres de la commission sont nommés par le Conseil d'Etat.
 2 La commission se compose de 3 membres ayant chacun un suppléant, soit :
 a) 1 représentant de la faculté de traduction et d’interprétation de l’Université de Genève;
-b) 1 représentant du département de la sécurité;
+b) 1 représentant du département de la sécurité et de l’économie (1);
 c) 1 représentant de l'Association suisse des traducteurs-jurés.
 3 La chancellerie d’Etat assure le secrétariat de la commission.
 4 La commission a pour tâche d'examiner l'aptitude des candidats à exercer l'activité de traducteur-juré et d'émettre un préavis à l'intention de la chancellerie d'Etat. Elle peut également
@@ -155,10 +154,17 @@ I 2 46.01
 
 R d’application de la loi sur les traducteurs-jurés
 
-Modification : néant
-
 Date d'adoption
-24.07.2013
 
 Entrée en vigueur
+
+24.07.2013
+
 31.08.2013
+
+15.05.2014
+
+15.05.2014
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (1/b, 3/1, 3/2, 12/2b)
