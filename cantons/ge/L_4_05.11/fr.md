@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05.11"
 title: "Règlement sur la protection du paysage, des milieux naturels et de la flore"
 lang: "fr"
-version: "2013-07-31"
-source: "https://www.lexfind.ch/tolv/178986/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/178987/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31756"
 format: "pdf"
 ---
@@ -50,8 +50,8 @@ f) de sensibiliser la population à l'état et à l'importance du paysage, des m
 2 Il a également pour but de promouvoir l'établissement de grands ensembles paysagers mettant en valeur, en particulier, les intérêts de la nature et de l'agriculture, et de s'assurer de
 leur reconnaissance auprès de la Confédération.
 Art. 2 Autorité compétente
-1 Le département de l’intérieur, de la mobilité et de l’environnement (3) (ci‑après : département), soit pour lui la direction générale de la nature et du paysage (1) (ci-après : la direction
-générale(1)), est l'autorité compétente pour l'application du présent règlement.
+1 Le département de l’environnement, des transports et de l’agriculture (5) (ci‑après : département), soit pour lui la direction générale de la nature et du paysage (1) (ci-après : la
+direction générale(1)), est l'autorité compétente pour l'application du présent règlement.
 2 Il agit par l'intermédiaire du conservateur de la nature et du paysage, dont les compétences sont précisées dans le règlement d'application de la loi cantonale et qui est le répondant
 de la Confédération, au sens de l'article 26, alinéa 1, de l'ordonnance fédérale.
 3 Conformément à la loi instituant une commission consultative de la diversité biologique, du 20 mai 1999, ladite commission assiste la direction générale (1) dans sa tâche.
@@ -336,3 +336,5 @@ Modifications :
 03.09.2012 03.09.2012
 4. n.t. : 31/1
 24.07.2013 31.07.2013
+5. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+15.05.2014 15.05.2014
