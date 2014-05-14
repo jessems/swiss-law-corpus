@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 2 20.01"
 title: "Règlement d'exécution de la loi en matière de chômage"
 lang: "fr"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/172144/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/172146/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31112"
 format: "pdf"
 ---
@@ -29,7 +29,8 @@ a) désigner les organes chargés de l'exécution de la loi fédérale sur l'ass
 fédérale), ainsi que de la loi en matière de chômage, du 11 novembre 1983 (ci-après : la loi cantonale), conformément aux articles 3 et 55 de la loi cantonale;
 b) définir les autres dispositions d'exécution de la loi cantonale, notamment en matière de prestations complémentaires cantonales de chômage. (5)
 Art. 2 Département compétent
-Le département de la solidarité et de l'emploi (ci-après : département) est le département compétent chargé de l'application de la loi cantonale et du présent règlement.
+Le département de l'emploi, des affaires sociales et de la santé (8) (ci-après : département) est le département compétent chargé de l'application de la loi cantonale et du présent
+règlement.
 Art. 3 Autorité cantonale compétente et office régional de placement
 1 L'office cantonal de l'emploi (ci-après : l'office) est l'autorité cantonale compétente au sens de la loi fédérale et de la loi cantonale. Il est désigné en qualité d'office régional de
 placement au sens de l'article 85b de la loi fédérale.
@@ -38,8 +39,8 @@ de l'article 85b de la loi fédérale.(6)
 3 Les compétences des caisses de chômage, définies aux articles 77 à 82a de la loi fédérale et en particulier de la caisse cantonale genevoise de chômage instituée par l'article 52 de
 la loi cantonale, sont réservées.(6)
 Art. 4 Coopérative de cautionnement
-La coopérative romande de cautionnement pour les petites et moyennes entreprisesest la coopérative de cautionnement compétente pour le canton de Genève, désignée à l'article 71b,
-alinéa 2, de la loi fédérale.
+La coopérative romande de cautionnement pour les petites et moyennes entreprises est la coopérative de cautionnement compétente pour le canton de Genève, désignée à l'article
+71b, alinéa 2, de la loi fédérale.
 Art. 5 Commission tripartite
 Le conseil de surveillance du marché de l'emploi, institué par la loi sur le service de l'emploi et la location de services, du 18 septembre 1992, est désigné en qualité de commission
 tripartite au sens de l'article 85d de la loi fédérale.
@@ -170,6 +171,7 @@ Art. 30 Réserves
 Le présent chapitre ne consacre pas un droit pour le chômeur d'obtenir une allocation de retour en emploi.
 Art. 31 Refus
 Le chômeur qui, sans motifs sérieux et justifiés, refuse une allocation de retour en emploi proposée en vertu de l'article 30 de la loi cantonale n'a droit à aucune autre proposition, ni à
+
 aucune autre mesure cantonale prévue au titre de ladite loi.
 
 Chapitre III(7) Stage de requalification cantonal
@@ -248,8 +250,8 @@ signée par les deux parties avant le début de la collaboration.
 2 Cette convention règle notamment le but et la durée de la collaboration, les bases légales, le montant de la contribution au paiement du salaire, les droits et les devoirs des parties,
 les modalités de résiliation ou de modification de la collaboration et la procédure à suivre en cas de litige.
 Art. 42A(7) Transfert de domicile
-En cas de transfert par le bénéficiaire d'un emploi de solidarité de son domicile hors du canton de Genève, l'Etat cesse le versement de sa participation au salaire à l'échéance du délai
 
+En cas de transfert par le bénéficiaire d'un emploi de solidarité de son domicile hors du canton de Genève, l'Etat cesse le versement de sa participation au salaire à l'échéance du délai
 de congé convenu dans le contrat de travail, mais au plus tard au terme du troisième mois suivant l'annonce du changement de domicile à l'employeur.
 Art. 43 Salaires
 1 Le salaire mensuel brut de l'emploi de solidarité est de :
@@ -277,7 +279,7 @@ Titre IV Dispositions diverses
 Art. 45 Non-bénéficiaires
 Ne peuvent bénéficier des prestations complémentaires cantonales de chômage prévues à l'article 7 de la loi cantonale :
 a) les chômeurs ayant atteint l'âge donnant droit à une rente de l'AVS;
-b) les titulaires d'une attestation de dépôt de demande d'asile délivrée par l'office cantonal de la population.
+b) les titulaires d'une attestation de dépôt de demande d'asile délivrée par l'office cantonal de la population et des migrations (8).
 Art. 46 Médecins-conseils
 Les médecins-conseils de l'office procèdent aux examens médicaux prévus par les lois fédérale et cantonale.
 Art. 47 Enquêtes
@@ -330,6 +332,10 @@ Entrée en vigueur
 01.02.2012
 01.08.2012
 
+15.05.2014
+
+15.05.2014
+
 Modifications :
 1. n.t. : 48/2, 48/3
 2. n.t. : 11/2
@@ -340,3 +346,4 @@ Modifications :
 7. n. : 24A, 34A, 34B, 39A, 42A, 44A/3;
 n.t. : 8 (note), 23, chap. III du titre III, 32, 34/1, 36, 37, 39, 41/1, 44/1;
 a. : 9, 24/3, 26
+8. n.t. : rectification selon 7C/1, B 2 05 (2, 45/b)
