@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 55"
 title: "Loi sur les commissions d’urbanisme et d’architecture"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/170483/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/170484/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30949"
 format: "pdf"
 ---
@@ -24,10 +24,10 @@ décrète ce qui suit :
 
 Chapitre I Commission d’urbanisme
 Art. 1 Attributions de la commission
-1 La commission d’urbanisme est consultative. Elle donne son avis au département de l’urbanisme (11) et lui présente des suggestions sur tous les problèmes généraux que pose
-l’aménagement du canton et plus particulièrement sur les projets de modification de zones, de plans directeurs, de plans localisés de quartier et sur les projets routiers d’une certaine
-importance.(6)
-2 A cet effet, elle peut entreprendre les études qu’elle juge nécessaires ou proposer au département de l’urbanisme (11) d’y faire procéder.
+1 La commission d’urbanisme est consultative. Elle donne son avis au département de l’aménagement, du logement et de l’énergie (12) et lui présente des suggestions sur tous les
+problèmes généraux que pose l’aménagement du canton et plus particulièrement sur les projets de modification de zones, de plans directeurs, de plans localisés de quartier et sur les
+projets routiers d’une certaine importance.(6)
+2 A cet effet, elle peut entreprendre les études qu’elle juge nécessaires ou proposer au département de l’aménagement, du logement et de l’énergie (12) d’y faire procéder.
 3 Restent réservées les compétences attribuées à la commission d’urbanisme par d’autres dispositions légales.
 Art. 2 (3) Composition de la commission
 1 La commission d'urbanisme est composée de 13 membres titulaires, dont 1 désigné au sein de la commission des monuments, de la nature et des sites et de 3 suppléants, tous
@@ -41,8 +41,8 @@ Art. 3 Nomination de la commission
 Chapitre II Commission d’architecture
 Art. 4 Attributions de la commission
 1 La commission d’architecture est consultative. Sous réserve des projets d’importance mineure et de ceux qui font l’objet d’un préavis de la commission des monuments, de la nature
-et des sites, elle donne son avis en matière architecturale au département de l’urbanisme(11), lorsqu’elle en est requise par ce dernier, sur les projets faisant l’objet d’une requête en
-autorisation de construire.(6)
+et des sites, elle donne son avis en matière architecturale au département de l’aménagement, du logement et de l’énergie(12), lorsqu’elle en est requise par ce dernier, sur les projets
+faisant l’objet d’une requête en autorisation de construire.(6)
 2 L’avis de la commission est, en principe, motivé. (4)
 3 Restent réservées les compétences attribuées à la commission d’architecture par d’autres dispositions légales, ainsi que celles appartenant à la commission des monuments et des
 sites.(4)
@@ -90,6 +90,7 @@ Entrée en vigueur
 18.05.2010
 02.07.2010
 03.09.2012
+15.05.2014
 
 06.11.1965
 01.07.1974
@@ -102,6 +103,7 @@ Entrée en vigueur
 18.05.2010
 31.08.2010
 03.09.2012
+15.05.2014
 
 Modifications :
 1. a. : 3/2, 6/2
@@ -115,3 +117,4 @@ Modifications :
 9. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2)
 10. n.t. : 3/1, 6/1
 11. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2, 4/1)
+12. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2, 4/1)
