@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 07"
 title: "Loi instituant une assurance en cas de maternité et d’adoption"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/173953/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/173954/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31290"
 format: "pdf"
 ---
@@ -145,7 +145,7 @@ c) les créances découlant de la législation sur les allocations familiales.
 Art. 17(2) Sanctions
 1 A moins d'encourir une peine plus sévère en vertu du droit fédéral, tout contrevenant à la présente loi ou ses règlements ou arrêtés d’exécution sera puni d'une amende de 100 à
 60 000 F.
-2 Le département de la solidarité et de l’emploi (ci-après : département) prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
+2 Le département de l'emploi, des affaires sociales et de la santé (6) prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
 3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (4)
 
 Chapitre VII Voies de droit
@@ -243,12 +243,14 @@ Entrée en vigueur
 24.01.2008
 27.08.2009
 26.09.2010
+15.05.2014
 
 28.02.2006
 27.01.2007
 01.07.2008
 01.01.2011
 01.01.2011
+15.05.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (17)
@@ -256,3 +258,4 @@ Modifications :
 3. n.t. : 4/1c 3°
 4. n.t. : 17/3
 5. n.t. : 20, 23/3
+6. n.t. : rectification selon 7C/1, B 2 05 (17/2)
