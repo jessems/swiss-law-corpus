@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 4 05.01"
 title: "Règlement d’application de la loi sur la nationalité genevoise"
 lang: "fr"
-version: "2013-05-18"
-source: "https://www.lexfind.ch/tolv/172805/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/172806/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31177"
 format: "pdf"
 ---
@@ -24,10 +24,10 @@ vu la loi sur la nationalité genevoise, du 13 mars 1992,
 arrête :
 
 Chapitre I Autorités compétentes
-Art. 1 (9) Département de la sécurité (17)
-1 Le département de la sécurité (17) (ci-après : département) est chargé de l'application de la loi sur la nationalité genevoise, du 13 mars 1992 (ci-après : la loi), sous réserve des
-attributions conférées à la chancellerie d'Etat.
-2 Le département délègue cette tâche au service cantonal des naturalisations (ci-après : service) sous réserve des attributions conférées à la direction cantonale de l'état civil.
+Art. 1 (9) Département de la sécurité et de l’économie (19)
+1 Le département de la sécurité et de l’économie (19) (ci-après : département) est chargé de l'application de la loi sur la nationalité genevoise, du 13 mars 1992 (ci-après : la loi), sous
+réserve des attributions conférées à la chancellerie d'Etat.
+2 Le département délègue cette tâche au service cantonal des naturalisations sous réserve des attributions conférées au service de l'état civil (19).
 Art. 2 (9) Autres autorités
 1 Le service des passeports et de la nationalité est l'autorité compétente pour :
 a) déterminer la nationalité genevoise d'une personne;
@@ -35,8 +35,8 @@ b) tenir le registre des citoyens genevois;
 c) enregistrer les cas d'acquisition et de perte de la nationalité genevoise intervenant par seul effet de la loi;
 d) délivrer les certificats de nationalité portant la preuve de l'acquisition de l'origine genevoise.
 2 La chancellerie d'Etat règle la procédure de la prestation de serment des nouveaux citoyens majeurs.
-Art. 3 (9) Direction cantonale de l'état civil
-La direction cantonale de l'état civil est chargée :
+Art. 3 (9) Service de l'état civil (19)
+Le service de l'état civil (19) est chargé :
 a) de traiter la requête en réintégration d'un Genevois dans son droit de cité;
 b) de communiquer aux officiers d'état civil communaux les cas d'acquisition et de perte de la nationalité genevoise et du droit de cité communal.
 Art. 4 Chambre administrative de la Cour de justice (15)
@@ -135,8 +135,8 @@ Art. 22 Procédure et autorités compétentes
 1 Le Confédéré présente sa requête en réintégration dans la nationalité genevoise, dans les cas prévus à l’article 26 de la loi, au Conseil d’Etat, accompagnée d’actes officiels
 établissant son état civil.
 2 Le Conseil d’Etat statue par arrêté.
-3 Le Genevois présente sa requête en réintégration dans son droits de cité, dans les cas prévus à l’article 47 de la loi, auprès de la direction cantonale de l’état civil, accompagnée
-d’actes officiels établissant son état civil.
+3 Le Genevois présente sa requête en réintégration dans son droits de cité, dans les cas prévus à l’article 47 de la loi, auprès du service de l’état civil (19), accompagnée d’actes officiels
+établissant son état civil.
 4 Le candidat réintègre l’ancien droit de cité qu’il possédait en dernier lieu.
 
 Chapitre III Acquisition par décision de l’autorité fédérale
@@ -144,7 +144,7 @@ Section 1 Naturalisation ordinaire
 Art. 23 Décision de naturalisation dans un canton et une commune
 1 Dans la procédure ordinaire de naturalisation d’un étranger, la nationalité suisse s’acquiert par la naturalisation dans un canton et une commune, après la délivrance de l’autorisation
 fédérale.
-2 Cette autorisation est délivrée par l’office fédéral de la police.
+2 Cette autorisation est délivrée par l’Office fédéral de la police.
 
 Section 2 Réintégration, naturalisation facilitée
 Art. 24 Compétence
@@ -160,8 +160,8 @@ l’autorité fédérale, avec le préavis cantonal.
 Chapitre IV Perte par décision de l’autorité
 Section 1 Perte par le seul effet de la loi
 Art. 26 Par changement d’état civil
-1 Le Genevois qui a perdu sa nationalité genevoise, par l’acquisition du droit de cité par naturalisation dans un autre canton, doit être informé par écrit, par la direction cantonale de l’état
-civil, de son droit de conserver la nationalité genevoise.
+1 Le Genevois qui a perdu sa nationalité genevoise, par l’acquisition du droit de cité par naturalisation dans un autre canton, doit être informé par écrit, par le service de l’état civil (19), de
+son droit de conserver la nationalité genevoise.
 2 Aucun émolument ne peut être perçu.
 
 Section 2 Renonciation à la nationalité genevoise
@@ -194,9 +194,9 @@ Chapitre V Dispositions communes
 Art. 33 Communication des cas d’acquisition et de perte de la nationalité genevoise par décision de l’autorité
 Le département communique les cas d’acquisition et de perte de la nationalité genevoise par décision de l’autorité :
 a) à la chancellerie d’Etat;
-b) à la direction cantonale de l’état civil;
-c) au bureau de l’office cantonal de la population; (1)
-d) à l'office fédéral des migrations; (9)
+b) au service de l’état civil (19);
+c) à l’office cantonal de la population et des migrations (19);(1)
+d) à l'Office fédéral des migrations; (9)
 e) au service des passeports et de la nationalité. (9)
 
 Chapitre VI Disposition finale
@@ -266,9 +266,11 @@ Entrée en vigueur
 
 03.09.2012
 15.05.2013
+15.05.2014
 
 03.09.2012
 18.05.2013
+15.05.2014
 
 Modifications :
 1. n.t. : 33/c
@@ -294,3 +296,4 @@ n.t. : 11/1, 13/1, 13/2;
 a. : 11/4
 17. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1)
 18. n. : 11/4; n.t. : 11/2c
+19. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1, 1/2, 3 (note), 3 phr. 1, 22/3, 26/1, 33/b, 33/c)
