@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 3 05.03"
 title: "Règlement relatif aux documents d'identité"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/176369/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/176370/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31506"
 format: "pdf"
 ---
@@ -26,8 +26,8 @@ Art. 1 Définition
 Le passeport et la carte d'identité sont les deux types de document d'identité auxquels a droit tout citoyen suisse.
 Art. 2 (3) Autorités compétentes
 1 La commune de domicile est l'autorité compétente auprès de laquelle tout citoyen suisse domicilié dans le canton peut déposer une demande d'établissement de carte d'identité.
-2 L'office cantonal de la population, soit pour lui le service des passeports et de la nationalité (ci-après : service), est l'autorité compétente auprès de laquelle tout citoyen suisse
-domicilié dans le canton peut déposer une demande d'établissement de passeport.
+2 L'office cantonal de la population et des migrations (7), soit pour lui le service des passeports et de la nationalité (ci-après : service), est l'autorité compétente auprès de laquelle tout
+citoyen suisse domicilié dans le canton peut déposer une demande d'établissement de passeport.
 3 Le service est compétent en cas de demande simultanée de passeport et de carte d'identité.
 4 La police de la sécurité internationale de l'Aéroport international de Genève est l'autorité compétente auprès de laquelle tout citoyen suisse domicilié dans le canton peut déposer une
 demande d'établissement de passeport provisoire.
@@ -36,7 +36,7 @@ Art. 3 (3) Dépôt de la demande
 présenter en personne auprès de l'autorité compétente au sens de l'article 2 du présent règlement.
 2 Pour les demandes de carte d'identité, il doit produire une photographie récente, de face et sans chapeau (format 4 x 6 cm), en noir et blanc ou en couleur. Pour les demandes de
 passeport, les données biométriques (photographie, empreintes digitales et signature) sont saisies par l'autorité compétente.
-3 Le requérant peut être amené à produire un document personnel de l'office de l’état civil.
+3 Le requérant peut être amené à produire un document personnel de l’office de l’état civil.
 Art. 4 Autorité d'établissement
 L'autorité cantonale d'établissement des documents d'identité est le service des passeports et de la nationalité.
 Art. 5 Délivrance du document d'identité
@@ -88,15 +88,9 @@ b) enfants jusqu'à 18 ans
 
 30 F
 
-c) déclaration de vol, perte ou destruction
-
-10 F
-
+c) déclaration de vol, perte ou destruction 10 F
 3. Passeport et carte d’identité (combiné)
-a) adultes, dès 18 ans révolus
-
-148 F
-
+a) adultes, dès 18 ans révolus 148 F
 b) enfants jusqu'à 18 ans
 
 68 F
@@ -104,7 +98,7 @@ b) enfants jusqu'à 18 ans
 2 La moitié de la part des émoluments attribués au canton est acquise à la commune de domicile, lorsque la demande de carte d'identité est déposée auprès d'elle.
 Art. 12 Exonération
 1 Les personnes indigentes sont exonérées du paiement des taxes, moyennant la présentation d’une justification.
-2 Les cas non prévus par le présent règlement sont tranchés par le département de la sécurité (6).
+2 Les cas non prévus par le présent règlement sont tranchés par le département de la sécurité et de l’économie (7).
 Art. 13 Recours
 Toute décision prise en application du présent règlement peut faire l’objet d’un recours à la chambre administrative de la Cour de justice (5) dans les 30 jours dès son prononcé.
 Art. 14 Clause abrogatoire
@@ -135,6 +129,7 @@ Entrée en vigueur
 18.05.2010
 01.01.2011
 03.09.2012
+15.05.2014
 
 28.02.2006
 01.01.2007
@@ -142,6 +137,7 @@ Entrée en vigueur
 18.05.2010
 01.01.2011
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (12)
@@ -150,3 +146,4 @@ Modifications :
 4. n.t. : rectification selon 7C/1, B 2 05 (12/2)
 5. n.t. : rectification selon 7C/1, B 2 05 (13)
 6. n.t. : rectification selon 7C/1, B 2 05 (12/2)
+7. n.t. : rectification selon 7C/1, B 2 05 (2/2, 12/2)
