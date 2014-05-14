@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 40"
 title: "Loi accordant le statut de « JEDI » aux jeunes entreprises développant des innovations"
 lang: "fr"
-version: "2011-02-08"
-source: "https://www.lexfind.ch/tolv/179925/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/179926/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31880"
 format: "pdf"
 ---
@@ -35,7 +35,7 @@ d'activité préexistante ou d'une reprise d'une telle activité;
 e) ne sont pas cotées en bourse, leur cotation dans les bourses spécialisées pour petites et moyennes entreprises étant réservée;
 f) dépensent chaque année, depuis leur constitution, au moins 35% de leurs charges dans des activités de recherche, dont au moins la moitié sur le territoire suisse.
 Art. 3 Autorité compétente
-Le département des affaires régionales, de l'économie et de la santé est compétent pour accorder le statut de « JEDI ».
+Le département de la sécurité et de l'économie (1) est compétent pour accorder le statut de « JEDI ».
 Art. 4 Traitement administratif
 Le statut de « JEDI » n'entraîne aucun droit formateur. Néanmoins, et de manière générale, l'Etat met tout en œuvre pour simplifier ou alléger les demandes des « JEDI ».
 Art. 5 Entrée en vigueur
@@ -49,10 +49,17 @@ I 1 40
 
 L accordant le statut de « JEDI » aux jeunes entreprises développant des innovations
 
-Modification : néant
-
 Date d'adoption
-02.07.2010
 
 Entrée en vigueur
+
+02.07.2010
+
 08.02.2011
+
+15.05.2014
+
+15.05.2014
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (3)
