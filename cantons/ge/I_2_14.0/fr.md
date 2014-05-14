@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 14.0"
 title: "Loi concernant le concordat sur les entreprises de sécurité"
 lang: "fr"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/172937/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/172938/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31190"
 format: "pdf"
 ---
@@ -96,13 +96,14 @@ Entrée en vigueur
 18.05.2010
 03.09.2012
 07.06.2013
-15.05.201415.05.2014
+15.05.2014
 
 01.09.2004
 30.05.2006
 18.05.2010
 03.09.2012
 01.04.2014
+15.05.2014
 
 Modifications :
 1. n.t. : 1°-3°cons., 1, 4/1a-b, 8; a. : 3
