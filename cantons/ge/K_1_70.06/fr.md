@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.06"
 title: "Règlement d’application des dispositions fédérales relatives à la protection contre les accidents majeurs et les organismes dangereux pour l’environnement"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/175026/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/175027/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31378"
 format: "pdf"
 ---
@@ -130,8 +130,8 @@ d) la procédure d’autorisation concernant les laboratoires d’analyses médi
 Section 3 Voies de communication
 Art. 12 Autorités compétentes
 1 Le service est compétent pour l'application de l'OPAM aux voies de communication. (10)
-2 Sont réservées les compétences du département de la sécurité (11), s’agissant des mesures ordonnées dans le cadre de ses attributions, soit notamment les mesures de limitation de
-la circulation, les autorisations spéciales pour certains véhicules et les expertises des véhicules et des bateaux.
+2 Sont réservées les compétences du département de l’environnement, des transports et de l’agriculture (13), s’agissant des mesures ordonnées dans le cadre de ses attributions, soit
+notamment les mesures de limitation de la circulation, les autorisations spéciales pour certains véhicules et les expertises des véhicules et des bateaux.
 Art. 13 Attributions
 Le service est chargé : (10)
 a) de déterminer quelles voies de communication doivent être considérées comme des installations ferroviaires et des routes de grand transit au sens de l’article 1, alinéa 2,
@@ -252,9 +252,11 @@ vigueur
 
 03.09.2012
 04.03.2013
+15.05.2014
 
 03.09.2012
 04.03.2013
+15.05.2014
 
 Modifications :
 1. n.t. : 11/1a
@@ -272,3 +274,4 @@ a. : 4/1g (d. : 4/1h >> 4/1g),
 13/l (d. : 13/m-n >> 13/l-m)
 11. n.t. : rectification selon 7C/1, B 2 05 (4/1f, 8/m, 12/2, 14/1)
 12. n.t. : rectification selon 7C/1, B 2 05 (4/1a)
+13. n.t. : rectification selon 7C/1, B 2 05 (12/2)
