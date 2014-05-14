@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05.01"
 title: "Règlement d’exécution de la loi d’application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2013-06-26"
-source: "https://www.lexfind.ch/tolv/170922/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/170923/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30991"
 format: "pdf"
 ---
@@ -25,28 +25,27 @@ arrête :
 
 Chapitre I Autorités compétentes
 Art. 1(9) Autorités compétentes
-1 Le département de l’intérieur, de la mobilité et de l’environnement(22) (ci-après : département) est l'autorité d'exécution de la loi fédérale sur la circulation routière, du 19 décembre
+1 Le département de l’environnement, des transports et de l’agriculture(24) (ci-après : département) est l'autorité d'exécution de la loi fédérale sur la circulation routière, du 19
 
-1958, et de ses dispositions d'application, pour autant que la législation fédérale ou cantonale ne désigne pas une autre autorité.(12)
+décembre 1958, et de ses dispositions d'application, pour autant que la législation fédérale ou cantonale ne désigne pas une autre autorité.(12)
 2 Le département est également l’autorité compétente pour accorder toutes autorisations ou prendre toutes décisions ne concernant pas les conducteurs et les véhicules au sens de
-
 l’article 9 de la loi d’application de la législation fédérale sur la circulation routière, du 18 décembre 1987 (ci-après : la loi) et que la législation fédérale n’attribue pas à une autre autorité.
 3 La police est compétente pour placer les signaux indiquant des mesures temporaires ne dépassant pas 8 jours ainsi que pour placer ou enlever les signaux ne faisant pas l’objet d’une
 
 réglementation locale du trafic au sens de l’article 3 de la loi.
 4 Toutefois, le département est l'autorité compétente pour les mesures temporaires de chantier, y incluses celles ne dépassant pas 8 jours. Il est également habilité, en sus de la police, à
 dénoncer les chauffeurs de camions qui commettent des infractions liées aux chantiers.
-5 Le département de la sécurité(22) est l'autorité d'exécution des articles 9 à 12 de la loi.(12)
+5 Le département de la sécurité et de l’économie(24) est l'autorité d'exécution des articles 9 à 12 de la loi.(12)
 
 Chapitre II Réglementation locale du trafic
 Art. 2 Enquête publique
 1 Le département désigne ceux de ses services auprès desquels les dossiers des projets de réglementation locale du trafic faisant l’objet d’une enquête publique peuvent être consultés.
 2 Le département peut également prévoir la consultation de ces dossiers auprès de l’autorité administrative de la commune de site.
 
-Art. 3(12) Préavis du département des affaires régionales, de l’économie et de la santé(17)
+Art. 3(12) Préavis du département de la sécurité et de l’économie(24)
 
-Le préavis du département des affaires régionales, de l’économie et de la santé(17), au sens de l’article 5, alinéa 2, de la loi se fonde sur une analyse des conséquences économiques de
-la réglementation envisagée et doit tenir compte, notamment, de l’accessibilité du public dans les zones d’intense activité commerciale prises en considération.
+Le préavis du département de la sécurité et de l’économie(24), au sens de l’article 5, alinéa 2, de la loi, se fonde sur une analyse des conséquences économiques de la réglementation
+envisagée et doit tenir compte, notamment, de l’accessibilité du public dans les zones d’intense activité commerciale prises en considération.
 Art. 4 Coordination
 Lorsqu’un projet de réglementation locale du trafic implique des aménagements de voirie ou d’autres modifications des lieux, le département ainsi que les autres départements intéressés
 coordonnent les publications de leurs enquêtes publiques et de leurs décisions y relatives.
@@ -93,9 +92,7 @@ Art. 7B(9) Ayants droit
 Sont considérées comme voitures automobiles des résidents :
 a) les voitures automobiles dont le titulaire du permis de circulation a son domicile à l'intérieur du secteur et y réside effectivement (habitants);
 b) les voitures automobiles utilisées professionnellement pour l'exercice d'une activité établie dans le secteur, jusqu'à deux véhicules par exploitation. Le département, sur préavis du
-département des affaires régionales, de l'économie et de la santé(17), peut, dans des cas dûment justifiés, admettre un nombre supplémentaire de voitures automobiles par
-exploitation.(12)
-
+département de la sécurité et de l'économie(24), peut, dans des cas dûment justifiés, admettre un nombre supplémentaire de voitures automobiles par exploitation.(12)
 Art. 7C(9) Macarons
 1 Les voitures automobiles des résidents sont identifiées par un macaron placé bien en vue sous le pare-brise qui comporte le numéro d'immatriculation, la désignation du secteur et la
 date de fin de validité de cette autorisation.
@@ -116,8 +113,8 @@ Art. 7E(21) Tarif
 Art. 7F(6) Disposition pénale
 La contrefaçon, la falsification, l’obtention d’un macaron non conforme aux conditions du présent règlement ou sa non-restitution lorsque les conditions de sa délivrance ne sont plus
 remplies sont punissables.
-
 Art. 7G(18) Macarons multizones
+
 1 Des macarons à la demi-journée (jusqu'à 13 h 30 ou dès 11 h 30) et à la journée (de 9 h 00 à 19 h 00) multizones « tout public » sont disponibles pour toute personne en faisant la
 demande.
 2 Des macarons à la demi-journée (jusqu'à 13 h 30 ou dès 11 h 30) et à la journée (de 8 h 00 à 19 h 00) multizones « plus » sont disponibles pour les personnes usant de
@@ -129,7 +126,6 @@ voitures automobiles est contrôlée au moyen de parcomètres ou d'horodateurs.
 
 en zone bleue et aux endroits où la durée de parcage est contrôlée au moyen de parcomètres ou d’horodateurs, pour les véhicules cités à l'alinéa 2.
 4 Les macarons multizones « tout public » et « plus » peuvent être obtenus contre paiement d'une taxe de 10 F à la demi-journée, et de 20 F à la journée.
-
 5 Les articles 7C, alinéa 4, 7D et 7F sont réservés.
 
 Chapitre IIB(23) Gestion de la compensation
@@ -212,13 +208,15 @@ non compris.(11)
 Chapitre IIIA(3) Conducteurs et véhicules
 Art. 9A(3) Tarifs des leçons de conduite obligatoires
 1 Le prix perçu par un moniteur ou une école de conduite pour les leçons de conduite obligatoires ne peut excéder :
-a) pour le cours de sensibilisation aux problèmes du trafic routier (8 h) : chacune des quatre doubles leçons 52 F(5)
-b) pour l’instruction pratique de base pour motocyclistes (8 h) : chacune des quatre doubles leçons
+a)
+pour le cours de sensibilisation aux problèmes du trafic routier (8 h) : chacune des quatre doubles leçons
+b)
+pour l’instruction pratique de base pour motocyclistes (8 h) : chacune des quatre doubles leçons
 
+52 F(5)
 62 F(5)
 
 2 Ce tarif plafond n’inclut pas le prix du manuel d’enseignement nécessaire à l’élève pendant le cours, ni la mise à disposition de motocycles pour l’instruction pratique.
-
 3 Le moniteur ou l’école de conduite doit établir à l’intention de chaque élève une facture mentionnant le prix du cours et celui des éventuelles prestations fournies en relation avec celui-ci.
 
 Chapitre IV Organismes consultatifs
@@ -446,3 +444,9 @@ Modifications :
 19.06.2013
 
 26.06.2013
+
+24. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/5, 3 (note), 3, 7B/b)
+
+15.05.2014
+
+15.05.2014
