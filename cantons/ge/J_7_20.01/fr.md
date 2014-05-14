@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 20.01"
 title: "Règlement d'application de la loi sur la gestion des établissements pour personnes âgées"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/177562/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/177563/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31616"
 format: "pdf"
 ---
@@ -33,8 +33,8 @@ c) la procédure d'octroi des autorisations d'exploitation des établissements e
 d) les modalités de l'octroi de la subvention accordée aux établissements dans le cadre du contrat de prestations;
 e) les règles de fixation du prix de pension.
 Art. 2 Autorité compétente
-1 Le département de la solidarité et de l'emploi (ci-après : département), soit pour lui la direction générale de l'action sociale, est chargé de l'exécution de la loi, sous réserve des
-compétences que la loi ou le présent règlement attribue à une autre instance.
+1 Le département de l'emploi, des affaires sociales et de la santé (2) (ci-après : département), soit pour lui la direction générale de l'action sociale, est chargé de l'exécution de la loi,
+sous réserve des compétences que la loi ou le présent règlement attribue à une autre instance.
 2 La direction générale de l'action sociale requiert, le cas échéant, tout préavis émanant d'autres départements, directions ou services concernés et consulte, selon les besoins, les
 organisations et milieux intéressés.
 
@@ -315,8 +315,11 @@ Entrée en vigueur
 01.04.2010
 
 03.09.2012
+15.05.2014
 
 03.09.2012
+15.05.2014
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (9/2)
+2. n.t. : rectification selon 7C/1, B 2 05 (2/1)
