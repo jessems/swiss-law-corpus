@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 25.04"
 title: "Règlement instaurant une carte pour familles nombreuses"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/177910/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/177911/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31653"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 24 mai 2000
 (Entrée en vigueur : 1 er janvier 2001)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 2B de la constitution de la République et canton de Genève, du 24 mai 1847,
 arrête :
 Art. 1 Principe
@@ -29,26 +29,28 @@ Genève et qui donne accès à des prestations offertes par des établissements 
 prénom usuel et la date de naissance de son titulaire ainsi que la date limite de validité de la carte. Au verso, la carte précise qu’il s’agit d’une attestation officielle délivrée aux enfants
 de parent(s) ayant 3 enfants et plus, qu’elle n’est pas un document d’identité et que, lors de son utilisation, une pièce de légitimation peut être requise. Elle indique où obtenir la liste des
 établissements qui acceptent la carte et comment requérir un duplicata en cas de perte ou la délivrance d’une carte annuelle au-delà de 20 ans. Elle donne en particulier l’adresse
-Internet de la carte et du réseau Gigogne (www.gigogne.ch).
+Internet de la carte et du réseau Gigogne (www.ge.ch/gigogne).
 Art. 2 Délivrance
-1 La carte est gratuite et nominative. Elle est délivrée d’office par l’office cantonal de la population, sur la base des renseignements en sa possession :
+1 La carte est gratuite et nominative. Elle est délivrée d’office par l’office cantonal de la population et des migrations (3), sur la base des renseignements en sa possession :
 a) à chacun des enfants de moins de 20 ans et domiciliés dans le canton lors de la naissance du troisième enfant d’une mère et/ou d’un père et à chaque enfant suivant lors de
 sa naissance;
 b) à chacun des enfants qui en remplissent les conditions d’âge et de domicile lors de l’arrivée d’une famille de 3 enfants ou plus dans le canton.
-2 Les familles recomposées peuvent, sur demande écrite et sur présentation de pièces justificatives, obtenir une carte auprès de l’office cantonal de la population, pour chacun de leurs
-enfants qui en remplissent les conditions d’âge et de domicile, si :
+2 Les familles recomposées peuvent, sur demande écrite et sur présentation de pièces justificatives, obtenir une carte auprès de l’office cantonal de la population et des migrations (3),
+pour chacun de leurs enfants qui en remplissent les conditions d’âge et de domicile, si :
 a) le père ou la mère ont au total 3 enfants ou plus;
 b) l’enfant nouveau-né est un troisième enfant pour le père ou pour la mère.
 3 L’accueil d’un enfant dans une famille en vue de son adoption ouvre le même droit à la délivrance gratuite de la carte que la naissance d’un enfant. Pour en bénéficier dès l’arrivée de
-l’enfant dans la famille, les parents doivent en faire la demande écrite auprès de l’office cantonal de la population. La carte de l’enfant accueilli porte le nom d’origine de l’enfant suivi du
-nom de sa famille d’accueil. Sur demande écrite des parents, une nouvelle carte est établie gratuitement dès l’adoption définitive, qui porte le seul nom de la famille adoptive.
-4 Les cas particuliers sont traités sur demande écrite par l’office cantonal de la population, qui peut requérir des pièces justificatives.
-5 En cas de perte de la carte, un duplicata peut être obtenu sur demande écrite auprès de l’office cantonal de la population contre un émolument de 10 F.
+l’enfant dans la famille, les parents doivent en faire la demande écrite auprès de l’office cantonal de la population et des migrations (3). La carte de l’enfant accueilli porte le nom
+d’origine de l’enfant suivi du nom de sa famille d’accueil. Sur demande écrite des parents, une nouvelle carte est établie gratuitement dès l’adoption définitive, qui porte le seul nom de la
+famille adoptive.
+4 Les cas particuliers sont traités sur demande écrite par l’office cantonal de la population et des migrations (3), qui peut requérir des pièces justificatives.
+5 En cas de perte de la carte, un duplicata peut être obtenu sur demande écrite auprès de l’office cantonal de la population et des migrations (3) contre un émolument de 10 F.
 Art. 3 Validité
 1 La carte est valable jusqu’aux 20 ans révolus du titulaire de la carte. La carte lui reste acquise quelles que soient les circonstances qui affectent la vie familiale (séparation, divorce
 des parents, décès d’un des parents ou d’un des enfants).
-2 Au-delà de 20 ans, l’office cantonal de la population délivre sur demande écrite, contre un émolument de 10 F et contre remise de sa carte périmée, une carte annuelle à l’apprenti,
-l’élève ou l’étudiant, âgé de moins de 25 ans, qui présente un document attestant de son inscription dans un établissement d’enseignement secondaire ou supérieur, public ou privé.
+2 Au-delà de 20 ans, l’office cantonal de la population et des migrations (3) délivre sur demande écrite, contre un émolument de 10 F et contre remise de sa carte périmée, une carte
+annuelle à l’apprenti, l’élève ou l’étudiant, âgé de moins de 25 ans, qui présente un document attestant de son inscription dans un établissement d’enseignement secondaire ou
+supérieur, public ou privé.
 Art. 4 Prestations
 1 La carte permet d’obtenir des réductions de prix et autres conditions favorables auprès des établissements notamment commerciaux, culturels, sportifs, publics ou privés, qui sont
 associés au réseau Gigogne.
@@ -58,13 +60,14 @@ autocollant soulignant leur appartenance au réseau. Un établissement qui en in
 réseau les établissements qui ne consentent pas dans les faits les prestations annoncées. Après consultation des présidents des partis représentés au Grand Conseil, le Conseil d’Etat
 désigne un représentant par parti pour conseiller la fondation dans la phase de lancement de la carte et du réseau Gigogne.
 3 Les prestations consenties sont répertoriées par établissement et par nature sur le site Internet www.ge.ch/gigogne, qui renvoie au site Internet officiel de l’Etat. Cette liste est
-également disponible dans diverses administrations, notamment auprès du centre de documentation et publications(2) de la chancellerie d’Etat et de l’office cantonal de la population.
+également disponible dans diverses administrations, notamment auprès du centre de documentation et publications(2) du département présidentiel (3) et de l’office cantonal de la
+population et des migrations(3).
 Art. 5 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 2001.
 Art. 6 Dispositions transitoires
-1 L’office cantonal de la population délivre la carte famille Gigogne à partir du 1 er janvier 2001.
-2 Aux familles qui ont 3 enfants et plus au 31 décembre 2000, l’office cantonal de la population délivre, au début du mois de janvier 2001, une carte nominative pour chacun de leurs
-enfants aux conditions du présent règlement.
+1 L’office cantonal de la population et des migrations (3) délivre la carte famille Gigogne à partir du 1 er janvier 2001.
+2 Aux familles qui ont 3 enfants et plus au 31 décembre 2000, l’office cantonal de la population et des migrations (3) délivre, au début du mois de janvier 2001, une carte nominative
+pour chacun de leurs enfants aux conditions du présent règlement.
 
 RSG
 
@@ -84,10 +87,14 @@ Entrée en vigueur
 
 11.11.2008
 31.08.2010
+15.05.2014
 
 11.11.2008
 31.08.2010
+15.05.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4/3)
 2. n.t. : rectification selon 7C/1, B 2 05 (4/3)
+3. n.t. : rectification selon 7C/1, B 2 05
+(2/1 phr. 1, 2/2 phr. 1, 2/3, 2/4, 2/5, 3/2, 4/3, 6/1, 6/2)
