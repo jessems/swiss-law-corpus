@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.18"
 title: "Règlement fixant le statut des membres du personnel exerçant des fonctions manuelles"
 lang: "fr"
-version: "2013-07-31"
-source: "https://www.lexfind.ch/tolv/172865/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/172866/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31182"
 format: "pdf"
 ---
@@ -19,21 +19,21 @@ Tableau historique
 du 21 juin 1976
 (Entrée en vigueur : 1 er juillet 1976)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 
 Chapitre I Généralités
 Art. 1 (9) Champ d’application
 1 Les membres du personnel soumis aux dispositions de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics
 médicaux, du 4 décembre 1997, et exerçant des fonctions manuelles (groupe VI du catalogue des définitions de fonctions) :
-a) à la direction de la voirie cantonale de la direction générale du génie civil;
+a) à la direction de l’entretien des routes (12) de la direction générale du génie civil;
 b) au service de l’écologie de l’eau de la direction générale de l’eau;
 c) à la direction générale de la nature et du paysage;
 d) à l’usine des Cheneviers (ci-après : membres du personnel),
 sont soumis, à titre de dispositions spéciales au présent règlement. (11)
 2 Les membres du personnel dont la fonction est située au-dessus de la classe 13 de l’échelle des traitements ne sont pas soumis aux dispositions du chapitre III du présent règlement.
-3 Le département de l’intérieur, de la mobilité et de l’environnement définit les fonctions concernées par l’alinéa 1, lettres a, b et c. (11)
-4 Le département de la sécurité définit les fonctions concernées par l’alinéa 1, lettre d. (11)
+3 Le département de l’environnement, des transports et de l’agriculture (12) définit les fonctions concernées par l’alinéa 1, lettres a, b et c. (11)
+4 Le département de l’aménagement, du logement et de l’énergie (12) définit les fonctions concernées par l’alinéa 1, lettre d. (11)
 
 Chapitre II Assurance-accidents
 Art. 2 (4) Assurance-accidents
@@ -163,8 +163,8 @@ fonctions manuelles dans les départements intéressés. A cet effet, elle propo
 Art. 11(9) Composition
 1 La commission paritaire est composée d’un président et de 12 membres titulaires, soit 6 représentants du Conseil d’Etat et 6 représentants des membres du personnel.
 2 Chaque membre titulaire a un suppléant qui ne peut siéger qu’en l’absence du titulaire.
-3 La commission paritaire est présidée par un fonctionnaire rattaché à un autre département que le département de l’intérieur, de la mobilité et de l’environnement ou que le
-département de la sécurité; le président et son suppléant sont désignés par le Conseil d’Etat.(11)
+3 La commission paritaire est présidée par un fonctionnaire rattaché à un autre département que le département de l’environnement, des transports et de l’agriculture (12) ou que le
+département de l’aménagement, du logement et de l’énergie(12); le président et son suppléant sont désignés par le Conseil d’Etat. (11)
 4 Les membres de la commission paritaire sont choisis au sein de l’administration.
 5 Le secrétariat de la commission est assuré par l’office du personnel.
 Art. 12 Congé
@@ -184,7 +184,7 @@ b) le règlement fixant le statut des fonctionnaires de l’aéroport de Genève
 Art. 15 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er juillet 1976, à l’exception du chapitre III qui entre en vigueur à titre d’essai pendant un an et avec effet rétroactif au 1 er janvier 1976.
 Art. 16 Dispositions transitoires
-Personnel du département de l’intérieur, de la mobilité et de l’environnement (11)
+Personnel du département de l’environnement, des transports et de l’agriculture (12)
 
 1 Pour les membres du personnel en fonction avant le 1 er juillet 1976, la limite d’âge est fixée à 62 ans révolus. Toutefois, par décision prise par le département concerné dans chaque
 cas particulier, cette limite d’âge peut être abaissée à 60 ans révolus pour les membres du personnel pouvant bénéficier d’une pension de retraite. (9)
@@ -235,6 +235,10 @@ Entrée en vigueur
 28.02.2006
 31.07.2013
 
+15.05.2014
+
+15.05.2014
+
 Modifications :
 1. n.t. : 16/2
 2. a. : 16/3
@@ -248,3 +252,4 @@ Modifications :
 10. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, 1, 11, 16)
 11. n. : 1/3, 1/4;
 n.t. : intitulé du règlement, 1/1, 11/3, 16/1 (sous-note)
+12. n.t. : rectification selon 7C/1, B 2 05 (1/1a, 1/3, 1/4, 11/3, 16/1 (sous-note)
