@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 20"
 title: "Loi sur la gestion des établissements pour personnes âgées"
 lang: "fr"
-version: "2013-03-23"
-source: "https://www.lexfind.ch/tolv/170789/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/170790/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30983"
 format: "pdf"
 ---
@@ -41,8 +41,8 @@ Art. 4 Définition
 1 Les établissements médico-sociaux (ci-après : établissements) sont des institutions qui accueillent, conformément à la planification cantonale, des personnes qui sont, en principe, en
 âge de bénéficier des prestations selon la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946, et dont l'état de santé, physique ou mentale, exige des aides et
 des soins sans justifier un traitement hospitalier.
-2 Les établissements peuvent, moyennant une dérogation du département de la solidarité et de l'emploi (ci-après : département), accueillir des personnes plus jeunes, dont l'état de
-santé physique et psychique nécessite un encadrement médico-social.
+2 Les établissements peuvent, moyennant une dérogation du département de l'emploi, des affaires sociales et de la santé (3) (ci-après : département), accueillir des personnes plus
+jeunes, dont l'état de santé physique et psychique nécessite un encadrement médico-social.
 Art. 5 Compétences cantonales
 1 Le Conseil d'Etat :
 a) s'assure de la complémentarité et de la coordination des activités des établissements avec les autres modes, hospitalier et domiciliaire, de prise en charge des personnes
@@ -286,10 +286,13 @@ Entrée en vigueur
 
 01.01.2011
 14.09.2012
+15.05.2014
 
 01.01.2011
 23.03.2013
+15.05.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (38/2)
 2. n. : (d. : 17/3 >> 17/4) 17/3
+3. n.t. : rectification selon 7C/1, B 2 05 (4/2)
