@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.03"
 title: "Règlement sur les chantiers"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/177158/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/177159/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31576"
 format: "pdf"
 ---
@@ -59,11 +59,9 @@ Art. 4 Avis et contrôle préalables
 1 Afin d’en permettre le contrôle, aucun chantier ne peut être ouvert et aucun échafaudage ne peut être dressé avant
 
 d’avoir été annoncé au service d’inspection des chantiers(25) sur une formule ad hoc fournie par l’administration.
-2 Selon la nature et l’importance des travaux, le département de l’urbanisme(27) (ci-après : département) peut exiger de
-toute personne astreinte à annoncer l’ouverture d’un chantier le dépôt d’une caution ou la remise de garanties d’ordre réel,
-dont il détermine la nature et le montant.
+2 Selon la nature et l’importance des travaux, le département de l’aménagement, du logement et de l’énergie(28) (ciaprès : département) peut exiger de toute personne astreinte à annoncer l’ouverture d’un chantier le dépôt d’une caution ou
+la remise de garanties d’ordre réel, dont il détermine la nature et le montant.
 3 Il est interdit d’utiliser un échafaudage ou tout autre système de protection qui n’a pas, au préalable, été déclaré conforme
-
 aux exigences du présent règlement par une personne qualifiée de l’entreprise qui l’a monté et par le service d’inspection des
 chantiers(25).(15)
 
@@ -164,8 +162,8 @@ doit être placé sur tout chantier de plus de 10 ouvriers.
 Art. 17 Signalisation
 1 Toutes les mesures de sécurité dictées par les circonstances doivent être prises pour la signalisation des chantiers.
 
-2 La pose de signaux de circulation doit se faire selon les indications du département de l’intérieur, de la mobilité et de
-l’environnement(27).
+2 La pose de signaux de circulation doit se faire selon les indications du département de l’environnement, des transports et
+de l’agriculture(28).
 
 Art. 18 Occupation du domaine public ou privé(11)
 1 Le département(23) et les communes sont compétents pour délivrer les autorisations d’occuper le domaine public.(17)
@@ -837,7 +835,8 @@ Art. 131 Disposition – Dimensions
 Perches :
 
 Intervalle maximum : 3 m
-Diamètre minimum, mesuré au niveau du dernier pont : 8 cm
+Diamètre minimum,
+mesuré auniveau du dernier pont : 8 cm
 
 Longrines :
 
@@ -855,7 +854,7 @@ Largeur minimum : 25 cm
 Epaisseur minimum : 3,5 cm
 Rapport entre l’intervalle des perches et l’épaisseur minimum des plateaux, en cm :
 
-Garde-corps :
+Gardecorps :
 
 Intervalle :
 
@@ -992,34 +991,14 @@ Prescriptions pour ponts très lourds
 
 pierres que jusqu’à une hauteur atteinte par une seule perche.(19)
 4 Rapport entre l’intervalle des boulinsd’unmême pont et l’épaisseurminimumdes plateaux, en cm :
-Intervalle :
+Intervalle : 130 150 200
+Epaisseur : 4
 
-130
-
-150
-
-200
-
-Epaisseur :
-
-4
-
-4,5
-
-5 (19)
+4,5 5 (19)
 
 5 Rapport entre l’intervalle des boulins d’un même pont et leur diamètre minimum, en cm :
-Intervalle :
-
-130
-
-150
-
-200
-
-Diamètre :
-
-10
+Intervalle : 130 150 200
+Diamètre : 10
 
 10
 
@@ -1086,9 +1065,7 @@ Intervalle maximum : 2 m
 Largeur minimum du platelage entre les montants : 90 cm
 Distance maximum de la façade : 30 cm
 
-Platelage :
-
-Epaisseur minimum : 4 cm
+Platelage : Epaisseur minimum : 4 cm
 Rapport entre l’épaisseur minimum du platelage et l’intervalle de ses appuis, en cm :
 Intervalle :
 
@@ -1198,7 +1175,7 @@ Art. 158 Plancher – Garde-corps
 2 La plateforme doit être munie sur les trois côtés exposés au vide de garde-corps spéciaux.
 Art. 159 Vérification
 
-Les ponts de recette ne peuvent être utilisés qu’après vérification par le service d’inspection(25) des chantiers.
+Les ponts de recette ne peuvent être utilisés qu’après vérification par le service d’inspection des chantiers(25).
 
 § 2 Echafaudages fixes en porte-à-faux
 Art. 160 Autorisation
@@ -1247,10 +1224,9 @@ de lavage pourvue d’un système d’écoulement adéquat peut être exigée.(1
 Mesures de signalisation et nettoiement des chaussées souillées, débouchés sur la voie publique et
 cheminement des véhicules
 
-6 Le département de l’intérieur, de la mobilité et de l’environnement(27) est compétent pour ordonner, de cas en cas, les
-
-mesures nécessaires à la signalisation et au nettoiement des chaussées souillées, aux débouchés des chantiers sur la voie
-publique et au cheminement des véhicules lourds.(15)
+6 Le département de l’environnement, des transports et de l’agriculture(28) est compétent pour ordonner, de cas en cas,
+les mesures nécessaires à la signalisation et au nettoiement des chaussées souillées, aux débouchés des chantiers sur la
+voie publique et au cheminement des véhicules lourds.(15)
 Art. 187 Boisage (voir croquis)
 1 Toute paroi d’excavation d’une profondeur de 1,50 m et plus doit être boisée lorsqu’il n’est pas possible d’éviter que la
 pente du talus dépasse le rapport suivant :
@@ -1273,36 +1249,23 @@ jusqu’à
 
 1,00 m de profondeur
 
-0,65 m
-
-jusqu’à
+0,65 m jusqu’à
 
 1,50 m de profondeur
 
-0,75 m
-
-jusqu’à
+0,75 m jusqu’à
 
 2,00 m de profondeur
 
-0,80 m
-
-jusqu’à
+0,80 m jusqu’à
 
 3,00 m de profondeur
 
-0,90 m
-
-jusqu’à
+0,90 m jusqu’à
 
 4,00 m de profondeur
 
-1,00 m
-
-au-delà de
-
-4,00 m de profondeur
-
+1,00 m au-delà de 4,00 m de profondeur
 Art. 189 Matériel de boisage
 Le matériel de boisage nécessaire doit se trouver sur le chantier à temps, en bon état et en quantité suffisante.
 Art. 190 Plateaux et étrésillons
@@ -1818,17 +1781,16 @@ Art. 265(19)
 
 § 4 Hélicoptères(15)
 Art. 266(15) Avis à l’autorité
-1 La police doit être avisée et le service d’inspection des chantiers(25) et la direction générale de la mobilité(25) doivent
-
+1 La police doit être avisée et le service d’inspection des chantiers(25) et la direction générale des transports(28) doivent
 être préalablement consultés en cas d’utilisation d’un hélicoptère pour le transport de charges dans le cadre de l’activité du
 bâtiment ou du génie civil.
 Engagement
 
 2 L’engagement d’un hélicoptère ne peut faire l’objet d’un préavis favorable du service d’inspection des chantiers(25) et
 
-d’une autorisation du département de la sécurité(27) que s’il n’existe pas d’autres moyens techniques adéquats pour
-effectuer ledit transport ou si le prix de revient de ceux-ci est manifestement disproportionné compte tenu des travaux à
-effectuer.(17)
+d’une autorisation du département de la sécurité et de l’économie(28) que s’il n’existe pas d’autres moyens techniques
+adéquats pour effectuer ledit transport ou si le prix de revient de ceux-ci est manifestement disproportionné compte tenu
+des travaux à effectuer.(17)
 Chute d’installations
 
 3 L’intervenant doit s’assurer que tout risque de chute d’installations ou de matériaux est éliminé, notamment les
@@ -2063,8 +2025,7 @@ l’office de contrôle des Services industriels de Genève.
 
 Chapitre VIII Explosifs et liquides inflammables
 Art. 328 Explosifs
-1 L’utilisation d’explosifs est subordonnée à une autorisation du département de la sécurité(27).
-
+1 L’utilisation d’explosifs est subordonnée à une autorisation du département de la sécurité et de l’économie(28).
 2 Les formules de demande d’autorisation peuvent être obtenues dans les postes de gendarmerie.
 Liquides inflammables
 
@@ -2076,8 +2037,10 @@ du 25 novembre 1987, doivent être observées.
 
 Chapitre IX Contrôles et sanctions
 Art. 330 Inspection
-1 Le personnel assermenté des départements de l’urbanisme(27) et de la sécurité(27) a le droit d’inspecter en tout temps
-les chantiers et de constater et signaler les infractions au présent règlement.(17)
+1 Le personnel assermenté des départements de l’aménagement, du logement et de l’énergie(28) et de la sécurité et de
+
+l’économie(28) a le droit d’inspecter en tout temps les chantiers et de constater et signaler les infractions au présent
+règlement.(17)
 Saisie
 
 2 Il a le droit de saisir tout objet afin d’assurer la mise hors service de machines ou de choses défectueuses ou dangereuses.
@@ -2093,16 +2056,19 @@ Art. 333 Accident de chantier
 immédiatement annoncé par téléphone à la police et au service d’inspection des chantiers(25).
 2 Aucune modification ne doit être apportée à l’état des lieux avant que l’enquête et les constatations techniques aient pu
 être faites, sous réserve des mesures destinées à porter secours aux victimes.
-3 Tout dégât matériel important avec ou sans victime doit être également annoncé au service d’inspection des
 
+3 Tout dégât matériel important avec ou sans victime doit être également annoncé au service d’inspection des
 chantiers(25).(11)
+
 Art. 334 Contraventions
 Tout contrevenant aux dispositions du présent règlement est passible des peines prévues par la loi sur les constructions et
 les installations diverses.
 
 Chapitre X Dispositions finales et transitoires
 Art. 335(17) Application et entrée en vigueur
-Le département de l’urbanisme(27) est chargé de l’application du présent règlement qui entre vigueur le 1er octobre 1958.
+
+Le département de l’aménagement, du logement et de l’énergie(28) est chargé de l’application du présent règlement qui
+entre vigueur le 1er octobre 1958.
 Art. 336 Clause abrogatoire
 Sont abrogées toutes dispositions contraires au présent règlement et notamment :
 a) le règlement concernant les précautions à prendre pour éviter les accidents sur les chantiers de construction et de
@@ -2337,3 +2303,10 @@ a. : 43/4, section 6 du chap. II, 76-91, paragraphes 1-2 de la section 2 du chap
 03.09.2012
 
 03.09.2012
+
+28. n.t. : rectification selon 7C/1, B 2 05 (4/2, 17/2, 186/6, 266/1, 266/2, 328/1, 330/1,
+335)
+
+15.05.2014
+
+15.05.2014
