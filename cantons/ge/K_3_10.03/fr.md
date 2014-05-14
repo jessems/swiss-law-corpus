@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 10.03"
 title: "Règlement sur les activités pouvant mettre en danger la santé"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/179082/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/179083/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31764"
 format: "pdf"
 ---
@@ -22,10 +22,10 @@ du 27 juin 2007
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'article 124 de la loi sur la santé, du 7 avril 2006;
 vu l'ordonnance du Département fédéral de l'intérieur sur les objets destinés à entrer en contact avec les muqueuses, la peau ou le système pileux et capillaire, et sur les bougies, les
-allumettes, les briquets et les articles de farces et attrapes, du 23 novembre 2005 (ci-après : l'ordonnance),
+allumettes, les briquets et les articles de farces et attrapes, du 23 novembre 2005 (ci-après : l'ordonnance fédérale),
 arrête :
 Art. 1 Autorité compétente
-L'autorité compétente pour l'exécution du présent règlement est le département des affaires régionales, de l'économie et de la santé (1), soit pour lui la direction générale de la santé.
+L'autorité compétente pour l'exécution du présent règlement est le département de l'emploi, des affaires sociales et de la santé (3), soit pour lui la direction générale de la santé.
 Art. 2 Assujettissement
 1 Sont soumises au présent règlement les activités suivantes :
 a) le tatouage;
@@ -35,7 +35,7 @@ d) toute pratique associée.
 2 Sont également soumises les activités de type esthétique utilisant des appareils particuliers et pouvant présenter un danger pour la santé, telles que l'épilation électrique et le
 bronzage par rayonnement ultraviolet.
 Art. 3 Exercice de l'activité
-1 Toute personne qui exerce l'une des activités citées à l'article 2, alinéa 1, doit respecter les directives professionnelles visées à l'article 9 de l'ordonnance.
+1 Toute personne qui exerce l'une des activités citées à l'article 2, alinéa 1, doit respecter les directives professionnelles visées à l'article 9 de l'ordonnance fédérale.
 2 Ces personnes doivent avoir accompli la formation complète reconnue par les associations professionnelles, en tenant compte des exigences requises. Elles doivent avoir réussi, le
 cas échéant, les examens nécessaires.
 3 Les cours de formation continue spécifiques à la profession prescrits par les associations doivent être accomplis.
@@ -77,10 +77,13 @@ Entrée en vigueur
 
 18.05.2010
 01.01.2011
+15.05.2014
 
 18.05.2010
 01.01.2011
+15.05.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
 2. n.t. : rectification selon 7C/1, B 2 05 (5/2)
+3. n.t. : rectification selon 7C/1, B 2 05 (1)
