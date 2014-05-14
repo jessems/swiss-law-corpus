@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 13.09"
 title: "Règlement fixant le tarif des émoluments en matière de changement de nom"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/173730/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/173731/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31270"
 format: "pdf"
 ---
@@ -23,8 +23,8 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 10 de la loi sur l’état civil, du 19 décembre 1953,
 arrête :
 Art. 1 Disposition générale
-Le département de la sécurité (5) perçoit des taxes et émoluments conformément aux articles 1 à 6 du règlement sur les émoluments de l’administration cantonale, du 15 septembre
-1975, et au tarif prévu à l’article 2.
+Le département de la sécurité et de l’économie (6) perçoit des taxes et émoluments conformément aux articles 1 à 6 du règlement sur les émoluments de l’administration cantonale, du
+15 septembre 1975, et au tarif prévu à l’article 2.
 Art. 2 (3) Changement de nom
 Changement de nom en application de l'article 30, alinéa 1, du code civil :
 a) changement de prénom
@@ -46,7 +46,7 @@ d) autres cas
 Art. 3 Indigence
 Sur requête, les émoluments prévus à l’article 2 peuvent être remis, partiellement ou totalement, à une personne privée de ressources suffisantes.
 Art. 4 Perception
-1 La direction cantonale de l’état civil est habilitée à percevoir les émoluments dès le dépôt de la requête et à différer l’examen de celle-ci en cas de non-paiement.
+1 Le service de l’état civil (6) est habilité à percevoir les émoluments dès le dépôt de la requête et à différer l’examen de celle-ci en cas de non-paiement.
 2 Les émoluments restent acquis ou dus en cas de rejet ou de retrait de la requête.
 Art. 5 Clause abrogatoire
 Le règlement fixant le tarif des émoluments en matière de changement de nom et des émoluments perçus par la direction cantonale de l’état civil, du 18 décembre 1991, est abrogé.
@@ -74,12 +74,14 @@ Entrée en vigueur
 13.12.2006
 18.05.2010
 03.09.2012
+15.05.2014
 
 27.09.2001
 28.02.2006
 01.01.2007
 18.05.2010
 03.09.2012
+15.05.2014
 
 Modifications :
 1. a. : 2/2
@@ -87,3 +89,4 @@ Modifications :
 3. n.t. : 2
 4. n.t. : rectification selon 7C/1, B 2 05 (1)
 5. n.t. : rectification selon 7C/1, B 2 05 (1)
+6. n.t. : rectification selon 7C/1, B 2 05 (1, 4/1)
