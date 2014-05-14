@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04.01"
 title: "Règlement d'exécution de la loi sur l'insertion et l'aide sociale individuelle"
 lang: "fr"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/178971/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/178972/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31755"
 format: "pdf"
 ---
@@ -321,7 +321,7 @@ mois.
 Art. 17 Personnes étrangères sans autorisation de séjour
 1 Peut être mise au bénéfice d’une aide financière exceptionnelle, dont les modalités sont définies à l’article 19 du présent règlement, la personne étrangère non titulaire d’une
 autorisation de séjour qui remplit les conditions cumulatives suivantes :
-a) s’annoncer à l’office cantonal de la population (ci-après : l’office);
+a) s’annoncer à l’office cantonal de la population et des migrations (17) (ci‑après : l’office);
 b) obtenir de l’office une attestation l’autorisant à séjourner pendant le temps nécessaire à l’examen de sa demande.
 2 Lorsqu'une personne interjette recours contre une décision négative de l'office auprès du Tribunal administratif de première instance (8), une aide financière lui est accordée si elle est
 autorisée à séjourner en Suisse jusqu’à droit jugé sur son recours.
@@ -482,7 +482,7 @@ conjointement avec le service;
 c) le service est compétent pour l'octroi des mesures;
 d) le service est l'interlocuteur des prestataires pour ce qui est du suivi individuel de chaque bénéficiaire dans les mesures.
 3 Le service pilote l'ensemble des flux, des délais, et des trajectoires individuelles. A cet effet, il met en place des instruments de monitoring et de reporting appropriés. Les statistiques
-et indicateurs de résultat sont établis trimestriellement et communiqués au département de la solidarité et de l’emploi.
+et indicateurs de résultat sont établis trimestriellement et communiqués au département de l’emploi, des affaires sociales et de la santé (17).
 
 Section 2(7) Stage d'évaluation à l'emploi et mesures d'insertion professionnelle
 Art. 23D(7) Inscription au stage d'évaluation à l'emploi
@@ -568,8 +568,8 @@ Les personnes au bénéfice de l'aide d'urgence depuis plus de 12 mois peuvent r
 couvrir les frais de nourriture, sous réserve de l'article 27, alinéa 1. Les prestations financières sont adaptées en fonction de la composition du groupe familial, en application de l'article
 25, alinéa 2.
 Art. 27 Prestations en fonction du comportement
-1 Les personnes qui adoptent un comportement délictueux ou qui ne respectent pas le règlement du foyer ne peuvent pas accéder aux prestations prévues par l'article 26.
 
+1 Les personnes qui adoptent un comportement délictueux ou qui ne respectent pas le règlement du foyer ne peuvent pas accéder aux prestations prévues par l'article 26.
 2 Elles touchent les prestations en nature prévues par l'article 24, tant que leur comportement n'est pas conforme aux règles.
 3 La situation est revue tous les six mois.
 Art. 28 Travaux d'utilité communautaire
@@ -604,16 +604,18 @@ par l'Hospice général. En contrepartie, elles reçoivent à titre d'argent de 
 Art. 29E (7) Assurance obligatoire des soins
 1 L'Hospice général est chargé d'adresser aux assureurs les demandes de suspension de l'échéance des primes, en indiquant le moment auquel la suspension prend effet.
 2 En cas de suspension de l'échéance des primes, l'assureur ne rembourse les prestations que sur demande présentée par l'Hospice général.
-Art. 29F(7) Suspension du renvoi par l'autorité fédérale
-Les articles 29A à 29E s'appliquent également aux personnes déboutées de l'asile dont l'exécution du renvoi a été suspendue par l'autorité fédérale pour la durée d'une procédure
-ouverte par une voie de droit extraordinaire.
+Art. 29F(16) Suspension du renvoi par l'autorité fédérale ou demandes multiples
+Les articles 29A à 29E s'appliquent également :
+a) aux personnes déboutées de l'asile dont l'exécution du renvoi a été suspendue par l'autorité fédérale pour la durée d'une procédure ouverte par une voie de droit
+extraordinaire;
+b) aux personnes ayant déposé une demande multiple au sens de l'article 111c de la loi fédérale sur l'asile, du 26 juin 1998.
 
 Section 2 Procédure, information, aide au départ
-Art. 30 Procédure à l'office cantonal de la population
+Art. 30 Procédure à l'office cantonal de la population et des migrations (17)
 1 Le demandeur de prestations d'aide d'urgence se fait identifier préalablement.
-2 Il doit présenter à l'office cantonal de la population (ci-après : l’office) sa décision de non-entrée en matière passée en force, respectivement la décision lui refusant l'asile et
-impartissant un délai de départ, et signer un document attestant qu'il n'a pas d'autres moyens de subsistance. Au besoin, le contenu de ce document est expliqué dans une langue
-comprise par l'intéressé.(1)
+2 Il doit présenter à l'office cantonal de la population et des migrations (17) (ci‑après : l’office) sa décision de non-entrée en matière passée en force, respectivement la décision lui
+refusant l'asile et impartissant un délai de départ, et signer un document attestant qu'il n'a pas d'autres moyens de subsistance. Au besoin, le contenu de ce document est expliqué dans
+une langue comprise par l'intéressé.(1)
 3 L'office établit un document de contrôle. Ce document est valable pour une durée initiale de 5 jours ouvrables s'agissant des personnes visées par la section 1 du présent chapitre, et
 de 15 à 30 jours ouvrables s'agissant des personnes visées par la section 1A du présent chapitre. Lors du renouvellement, la durée de validité de ce document est fixée en fonction de
 la situation de l'intéressé. (1)
@@ -632,8 +634,8 @@ Art. 33(1) Aide au départ cantonale
 2 Il est accordé, à titre exceptionnel, une aide financière aux personnes précitées pour lesquelles le canton de Genève est responsable de l'exécution du renvoi lorsqu'elles collaborent
 activement à leur départ. Cette aide est versée au moment du départ effectif.
 Art. 34 Evaluation
-L'évaluation mise en place par l'Office fédéral des migrations (monitoring) est placée sous la responsabilité conjointe de l'Hospice général et de l'office cantonal de la population. Elle
-porte notamment sur les données statistiques des personnes ayant demandé des prestations d'aide d'urgence au sens des articles 43 et suivants de la loi.
+L'évaluation mise en place par l'Office fédéral des migrations (monitoring) est placée sous la responsabilité conjointe de l'Hospice général et de l'office cantonal de la population et des
+migrations(17). Elle porte notamment sur les données statistiques des personnes ayant demandé des prestations d'aide d'urgence au sens des articles 43 et suivants de la loi.
 
 Chapitre VII(7) Réduction des prestations d’aide financière
 Art. 35 Taux de réduction applicables
@@ -645,10 +647,10 @@ circonstancielles sont supprimées, à l'exception de la participation aux frais
 4 Le degré de réduction est fixé en tenant compte des circonstances du cas d’espèce.
 
 Chapitre VIII(7) Contribution de la famille
+
 Art. 36 Principe
 1 En application de l'article 10 de la loi, l'Hospice général demande une contribution aux parents qui sont tenus de fournir des aliments en vertu de l'article 328 du code civil suisse.
 2 Le service des prestations complémentaires exerce cette même compétence pour les prestations d'aide financière qu'il verse en application de l'article 3, alinéa 2, de la loi. (3)
-
 Art. 37 Jeunes adultes
 1 Pour les jeunes adultes au sens de l'article 11, alinéa 3, lettre b, de la loi une contribution est demandée aux parents, pour autant que leur revenu dépasse les montants suivants :
 – 60 000 F pour une personne seule;
@@ -748,6 +750,8 @@ a. : 21
 14. n.t. : rectification selon 7C/1, B 2 05 (5/3)
 15. n.t. : Remplacement de « service d'évaluation des lieux de placement de l'office de la jeunesse » par « service d'autorisation et de surveillance de l'accueil de jour de
 l'office de l'enfance et de la jeunesse » : 5/6
+16. n.t. : 29F
+17. n.t. : rectification selon 7C/1, B 2 05 (17/1a, 23C/3, 30 (note), 30/2, 34)
 
 10.12.2007 01.01.2008
 11.11.2008 11.11.2008
@@ -765,3 +769,5 @@ l'office de l'enfance et de la jeunesse » : 5/6
 03.09.2012 03.09.2012
 01.01.2013 01.01.2013
 24.04.2013 01.05.2013
+12.03.2014 01.04.2014
+15.05.2014 15.05.2014
