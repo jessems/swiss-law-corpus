@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 30.02"
 title: "Règlement d’application de la loi fédérale sur les substances explosibles (matières explosives et engins pyrotechniques)"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/171414/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/171415/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31033"
 format: "pdf"
 ---
@@ -28,12 +28,12 @@ arrête :
 
 Titre I Compétences
 Art. 1 Champ d’application
-1 Le département de la sécurité (8) (ci-après : département) est chargé de l’application de la loi fédérale sur les substances explosibles, du 25 mars 1977, sous réserve des
-compétences attribuées expressément au département de l’urbanisme(8).
+1 Le département de la sécurité et de l’économie (11) (ci-après : département) est chargé de l’application de la loi fédérale sur les substances explosibles, du 25 mars 1977, sous
+réserve des compétences attribuées expressément au département de l’aménagement, du logement et de l’énergie (11).
 2 En application de l’article 3 de la loi fédérale sur les substances explosibles, du 25 mars 1977, il faut entendre par commerce des matières explosives et des engins pyrotechniques,
 toutes les opérations relatives aux matières explosives et les engins pyrotechniques, en particulier le fait d’en fabriquer, entreposer, détenir, importer, fournir, acquérir, utiliser et détruire.
-3 Sont réservées les compétences du département de la solidarité et de l’emploi (4), soit pour lui l’office cantonal de l’inspection et des relations du travail (4), en matière de protection
-des travailleurs dans les entreprises soumises à la loi fédérale sur le travail, du 13 mars 1964, ainsi que la loi fédérale sur l’assurance-accidents, du 20 mars 1981.
+3 Sont réservées les compétences du département (11), soit pour lui l’office cantonal de l’inspection et des relations du travail (4), en matière de protection des travailleurs dans les
+entreprises soumises à la loi fédérale sur le travail, du 13 mars 1964, ainsi que la loi fédérale sur l’assurance-accidents, du 20 mars 1981.
 
 Titre II Commerce des matières explosives et des engins pyrotechniques
 Chapitre I Dispositions générales
@@ -45,8 +45,8 @@ détention, l’utilisation, la saisie et la destruction des matières explosive
 a) délivrer, retirer ou révoquer les autorisations de vente et les permis d’acquisition, ainsi que pour retirer les permis d’emploi;
 b) prescrire toute mesure en matière de protection des tiers;
 c) séquestrer, le cas échéant, les matières explosives et les engins pyrotechniques, sous réserve des compétences des autorités pénales.
-4 L’emplacement et toute transformation des entrepôts de vente ou des magasins des utilisateurs doivent être approuvés par le département de l’urbanisme (8) avant le début des
-travaux.
+4 L’emplacement et toute transformation des entrepôts de vente ou des magasins des utilisateurs doivent être approuvés par le département de l’aménagement, du logement et de
+l’énergie (11) avant le début des travaux.
 
 Chapitre II Matières explosives
 Art. 3 Poudre de guerre à l’état foisonné
@@ -255,6 +255,10 @@ Entrée en vigueur
 04.03.2013
 01.01.2014
 
+15.05.2014
+
+15.05.2014
+
 a. approuvé par le Conseil fédéral le 18.01.1988
 Modifications :
 1. n.t. : 3°cons.
@@ -273,3 +277,4 @@ a. : 4°cons.
 10. n. : (d. : 16/c-e >> 16/d-f) 16/c;
 n.t. : 8A/2;
 a. : titre III (d. : titre IV >> titre III)
+11. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/3, 2/4)
