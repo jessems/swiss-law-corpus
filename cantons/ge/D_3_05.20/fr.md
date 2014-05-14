@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05.20"
 title: "Règlement concernant le calcul de la capacité financière des communes"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/172187/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/172188/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31119"
 format: "pdf"
 ---
@@ -59,7 +59,7 @@ décembre de cette même année.(7)
 2 Les biens qui font partie du domaine public doivent avoir un accès et une utilisation libres, égaux et gratuits. Ils entrent dans la catégorie correspondant à leur affectation principale et
 pour l'entier de leur surface parcellaire. Aucun bien ne peut être retenu partiellement, à l'exception des servitudes pour lesquelles l'assiette est prise en compte.
 3 Les biens suivants, en particulier, font partie du domaine public au sens de l'alinéa 1 :
-a) les voies publiques communales et les autres biens publics communaux au sens de la loi sur le domaine public;
+a) les voies publiques communales et les autres biens publics communaux au sens de la loi sur le domaine public, du 24 juin 1961;
 b) les cimetières, les parcs, les promenades, les jardins et les parkings publics;
 c) les biens-fonds du patrimoine administratif communal principalement non bâtis.
 4 Les biens suivants ne font pas partie du domaine public au sens des alinéas 1 et 3 :
@@ -84,11 +84,11 @@ Art. 10 Classement
 2 Ce classement ainsi que les renseignements nécessaires sont communiqués aux communes au plus tard le 30 juin.
 3 Les communes disposent d’un délai de 30 jours pour faire valoir leurs observations éventuelles.
 Art. 11(7) Compétences
-1 Le département des finances détermine, en liaison avec le département de l’intérieur, de la mobilité et de l’environnement (12), la capacité financière des communes.
+1 Le département des finances détermine, en liaison avec le département présidentiel (13), la capacité financière des communes.
 2 Les communes doivent collaborer avec les départements et en particulier fournir toutes les informations nécessaires aux calculs prévus dans le présent règlement.
 3 Les services cantonaux disposant de données statistiques, nécessaires aux calculs prévus dans le présent règlement, sont tenus de les fournir.
-4 La liste des biens-fonds inscrits comme appartenant au domaine public communal est établie sur la base des données fournies par le service de la mensuration officielle (9) (art. 6, al.
-3, lettre a).
+4 La liste des biens-fonds inscrits comme appartenant au domaine public communal est établie sur la base des données fournies par l’office du registre foncier et de la mensuration
+officielle(13) (art. 6, al. 3, lettre a).
 5 Les communes doivent fournir la liste des autres biens-fonds qu'elles considèrent entrer dans la définition de l'article 6, alinéa 3, avec, le cas échéant, les éléments de preuve,
 notamment les numéros des parcelles, leur appartenance au patrimoine administratif et pour les servitudes, les plans et les dimensions de l'assiette de ces dernières.
 Art. 12 Entrée en vigueur
@@ -123,6 +123,7 @@ Entrée en vigueur
 18.05.2010
 21.12.2011
 03.09.2012
+15.05.2014
 
 28.10.1976
 03.03.1977
@@ -136,6 +137,7 @@ Entrée en vigueur
 18.05.2010
 29.12.2011
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n.t. : 3/1f
@@ -150,3 +152,4 @@ Modifications :
 10. n.t. : rectification selon 7C/1, B 2 05 (11/1)
 11. n.t. : 5/3
 12. n.t. : rectification selon 7C/1, B 2 05 (11/1)
+13. n.t. : rectification selon 7C/1, B 2 05 (11/1, 11/4)
