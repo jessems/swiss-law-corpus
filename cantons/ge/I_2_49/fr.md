@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 49"
 title: "Loi sur la prostitution"
 lang: "fr"
-version: "2013-03-23"
-source: "https://www.lexfind.ch/tolv/179726/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/179727/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31854"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Art. 4 Obligation d'annonce
 1 Toute personne qui se prostitue est tenue, préalablement au début de son activité, de se présenter personnellement à l’autorité compétente. Elle doit être majeure. (2)
 2 Le Conseil d’Etat fixe les modalités de cette procédure qui est gratuite et au cours de laquelle la personne qui s’annonce est dûment informée que ses coordonnées (civilité, nom,
 prénom, date de naissance, nationalité, adresse complète et coordonnées téléphoniques) :
-a) sont transmises d’office à l’administration fiscale cantonale, ainsi qu’à l’office cantonal de la population;
+a) sont transmises d’office à l’administration fiscale cantonale, ainsi qu’à l’office cantonal de la population et des migrations (3);
 b) peuvent être transmises sur demande écrite et motivée à l’Hospice général, à la caisse cantonale genevoise de chômage, à l’office cantonal de l’inspection et des relations du
 travail, ainsi qu’aux assurances sociales.(2)
 3 La législation en matière de protection de la personnalité et de protection des données est applicable.
@@ -243,20 +243,23 @@ I 2 49
 
 L sur la prostitution
 
+17.12.2009
+
 Date d'adoption
+01.05.2010
 
 Entrée en vigueur
 
-17.12.2009
-
-01.05.2010
+1. a. : 10/d, 17/d (ATF 137 I 167)
+2. n. : 4A; n.t. : 4/1, 4/2, 4/4, 12/a, 19/a
+3. n.t. : rectification selon 7C/1, B 2 05 (4/2a)
 
 12.04.2011
 25.01.2013
+15.05.2014
 
 12.04.2011
 23.03.2013
+15.05.2014
 
 Modifications :
-1. a. : 10/d, 17/d (ATF 137 I 167)
-2. n. : 4A; n.t. : 4/1, 4/2, 4/4, 12/a, 19/a
