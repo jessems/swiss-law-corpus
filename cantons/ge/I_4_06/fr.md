@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 06"
 title: "Loi pour la construction de logements d'utilité publique"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/179009/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/179011/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31758"
 format: "pdf"
 ---
@@ -52,10 +52,11 @@ financement sera assuré par un autre financement.
 3 Le montant annuel de 35 000 000 F est attribué, chaque année, au Fonds, jusqu'à ce que la part des logements d'utilité publique atteigne 20% du parc locatif du canton.
 4 Les ressources financières du Fonds sont utilisées par l'Etat ou, au moyen de dotations, par des fondations immobilières de droit public et des communes pour acquérir des terrains,
 construire et acquérir des logements d'utilité publique et pour financer toute opération destinée à concourir à la réalisation du parc de logements d'utilité publique.
-5 L'attribution des ressources financières du Fonds est décidée par le département de l’urbanisme (2) après consultation d'une commission d'attribution composée d'un représentant de
-l'office du logement, qui la préside, d'un représentant d'une fondation immobilière de droit public, d'un représentant de la Fondation pour la promotion du logement bon marché et de
-l'habitat coopératif, d'un représentant des associations professionnelles représentatives de l'immobilier et de la construction, d'un représentant des milieux de défense des locataires et
-d'un représentant désigné par l'association des communes genevoises. La composition de la commission d'attribution fait l'objet d'un arrêté du département de l’urbanisme(2).
+5 L'attribution des ressources financières du Fonds est décidée par le département de l’aménagement, du logement et de l’énergie (3) après consultation d'une commission d'attribution
+composée d'un représentant de l'office cantonal du logement et de la planification foncière(3), qui la préside, d'un représentant d'une fondation immobilière de droit public, d'un
+représentant de la Fondation pour la promotion du logement bon marché et de l'habitat coopératif, d'un représentant des associations professionnelles représentatives de l'immobilier et
+de la construction, d'un représentant des milieux de défense des locataires et d'un représentant désigné par l'Association des communes genevoises. La composition de la commission
+d'attribution fait l'objet d'un arrêté du département de l’aménagement, du logement et de l’énergie(3).
 6 Les ressources financières du Fonds sont affectées à concurrence de 70% au moins à l'acquisition de terrains constructibles et la réalisation de logements d'utilité publique neufs.
 7 Le solde des ressources financières du Fonds peut être affecté à l'acquisition d'immeubles de logements existants.
 8 En cas de situation particulière :
@@ -63,7 +64,7 @@ d'un représentant désigné par l'association des communes genevoises. La compo
 – le Fonds peut bénéficier d'attributions financières supplémentaires au montant annuel de 35 000 000 F, pour autant qu'il soit compensé sur une durée de 5 ans. Le montant
 annuel inscrit au budget d'investissements ne peut toutefois dépasser deux fois le montant annuel prévu.
 Art. 5 Autorité compétente
-L'autorité compétente pour l'application de la présente loi est le département de l’urbanisme (2).
+L'autorité compétente pour l'application de la présente loi est le département de l’aménagement, du logement et de l’énergie (3).
 Art. 6 (1) Exécution
 Le Conseil d'Etat édicte un règlement d'exécution, qui fixe notamment le taux d'effort et le taux d'occupation appliqués aux logements d'utilité publique.
 Art. 7 Evaluation et information du Grand Conseil
@@ -90,10 +91,13 @@ Entrée en vigueur
 
 14.05.2009
 03.09.2012
+15.05.2014
 
 14.07.2009
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n.t. : 1/1, 1/2, 2/1, 2/3, 2/6, 3/1, 4, 6, 7/1
 2. n.t. : rectification selon 7C/1, B 2 05 (4/5, 5)
+3. n.t. : rectification selon 7C/1, B 2 05 (4/5, 5)
