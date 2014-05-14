@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 15.04"
 title: "Règlement sur l’exercice de la profession d’huissier judiciaire"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/175383/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/175384/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31416"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ Chapitre I Nomination
 Art. 1 (1) Nombre
 Les huissiers judiciaires sont au nombre de 9.
 Art. 1A (13) Compétence
-Le département de la sécurité (14) (ci-après : département) est l’autorité compétente pour appliquer la loi et le présent règlement.
+Le département de la sécurité et de l’économie (15) (ci-après : département) est l’autorité compétente pour appliquer la loi et le présent règlement.
 Art. 2 (8) Vacance
 En cas de vacance, une inscription est ouverte pendant 15 jours au moins, au département; elle est annoncée par la voie de la Feuille d’avis officielle.
 Art. 3 Inscription
@@ -164,8 +164,10 @@ Entrée en vigueur
 14.04.2011
 
 03.09.2012
+15.05.2014
 
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n.t. : 1
@@ -185,3 +187,4 @@ a. : 4
 13. n.t. : cons., 1A, 3/1, 3/2b, 5/1, 10/1, 10/2, 12/1, 16/1, 19/1;
 a. : 9A
 14. n.t. : rectification selon 7C/1, B 2 05 (1A)
+15. n.t. : rectification selon 7C/1, B 2 05 (1A)
