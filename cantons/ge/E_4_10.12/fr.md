@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 10.12"
 title: "Règlement de l’office cantonal du casier judiciaire"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/171544/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/171546/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31047"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ vu l’ordonnance du Conseil fédéral sur le casier judiciaire, du 21 décembre
 vu l’article 8 de la loi pénale genevoise, du 20 septembre 1941, (5)
 arrête :
 Art. 1
-L’office cantonal du casier judiciaire (ci-après : l’office), placé sous la direction du département de la sécurité (12), est rattaché au greffe de la Cour de justice.
+L’office cantonal du casier judiciaire (ci-après : l’office), placé sous la direction du département de la sécurité et de l’économie (13), est rattaché au greffe de la Cour de justice.
 Art. 2
 1 Tous les jugements rendus dans le canton, contradictoirement ou par défaut, non frappés d’opposition et soumis à l’inscription à teneur des articles 62, 360 et 361 du code pénal, 9 à
 12 de l’ordonnance fédérale et 8 de la loi pénale genevoise, du 20 septembre 1941, sont communiqués immédiatement à l’office par l’autorité qui a prononcé.(4)
@@ -38,7 +38,7 @@ fiches séparées. Ces condamnations sont éventuellement communiquées au burea
 condamnés.
 Art. 4
 Ce contrôle spécial est allégé par l’élimination et la destruction des fiches concernant :
-a) les personnes dont le décès a été communiqué par l’office cantonal de la population; (7)
+a) les personnes dont le décès a été communiqué par l’office cantonal de la population et des migrations (13);
 b) les personnes ayant 80 ans révolus.
 Art. 5
 1 Les communications se font au moyen de formules prévues à l’article 19 (4) de l’ordonnance fédérale.
@@ -47,7 +47,7 @@ a) pour les infractions au code pénal ou à d’autres lois fédérales : en 2 
 ressortissants d’un autre canton ou des étrangers;
 b) pour les infractions à la loi pénale genevoise : en 2 exemplaires.
 Art. 6
-L’office cantonal de la population (7) communique chaque mois à l’office la liste des personnes décédées dans le canton.
+L’office cantonal de la population et des migrations (13) communique chaque mois à l’office la liste des personnes décédées dans le canton.
 Art. 7
 1 Toute personne de nationalité genevoise, justifiant de son identité et se présentant elle-même ou par mandataire spécialement autorisé, peut obtenir, sur sa demande, délivrance d’un
 extrait général de son casier judiciaire.
@@ -77,9 +77,9 @@ Art. 9
 Art. 10(4)
 Les extraits délivrés aux autorités le sont gratuitement, sous la réserve prévue à l’article 18, chiffre 2, de l’ordonnance fédérale.
 Art. 11
-1 L’office signale immédiatement au département de la sécurité (12) les cas où il y a doute au sujet de la mention à insérer dans les extraits délivrés ou sur le droit du requérant à
-demander la délivrance d’un extrait.
-2 Le département de la sécurité (12) statue, sous réserve de recours à la chambre administrative de la Cour de justice. (11)
+1 L’office signale immédiatement au département de la sécurité et de l’économie (13) les cas où il y a doute au sujet de la mention à insérer dans les extraits délivrés ou sur le droit du
+requérant à demander la délivrance d’un extrait.
+2 Le département de la sécurité et de l’économie (13) statue, sous réserve de recours à la chambre administrative de la Cour de justice. (11)
 Art. 12
 Est abrogé le règlement d’exécution de la loi du 17 mars 1900 sur l’organisation d’un office du casier judiciaire, du 29 juin 1900.
 Art. 13
@@ -113,6 +113,7 @@ Entrée en vigueur
 18.05.2010
 06.04.2011
 03.09.2012
+15.05.2014
 
 18.08.1966
 21.06.1971
@@ -126,6 +127,7 @@ Entrée en vigueur
 18.05.2010
 14.04.2011
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n.t. : 9/1
@@ -140,3 +142,4 @@ Modifications :
 10. n.t. : rectification selon 7C/1, B 2 05 (1, 11/1, 11/2)
 11. n.t. : 11/2; a. : 4°cons.
 12. n.t. : rectification selon 7C/1, B 2 05 (1, 11/1, 11/2)
+13. n.t. : rectification selon 7C/1, B 2 05 (1, 4/a, 6, 11/1, 11/2)
