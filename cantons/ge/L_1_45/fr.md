@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 45"
 title: "Loi générale sur les zones de développement industriel ou d’activités mixtes"
 lang: "fr"
-version: "2013-08-28"
-source: "https://www.lexfind.ch/tolv/178127/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/178128/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31675"
 format: "pdf"
 ---
@@ -68,8 +68,8 @@ développement d’activités mixtes par le Conseil d’Etat,
 du marché.(12)
 Constructions et installations de peu d’importance
 
-2 Si la demande porte sur une construction ou une installation de peu d’importance ou provisoire, le département de l’urbanisme (13) (ci-après : département) peut délivrer d’emblée
-l’autorisation de construire après en avoir, si nécessaire, fixé les conditions particulières.(6)
+2 Si la demande porte sur une construction ou une installation de peu d’importance ou provisoire, le département de l’aménagement, du logement et de l’énergie (14) (ci-après :
+département) peut délivrer d’emblée l’autorisation de construire après en avoir, si nécessaire, fixé les conditions particulières.(6)
 3 En dérogation à l'alinéa 1, lettre a, le Conseil d'Etat peut, après consultation du Conseil administratif ou du maire de la commune, renoncer à l'établissement d'un plan et règlement
 directeur ou d’un plan localisé de quartier au sens de l’alinéa 1, lettre a :
 a) dans les secteurs de développement déjà fortement bâtis;
@@ -228,8 +228,10 @@ Entrée en vigueur
 28.08.2013
 
 03.09.2012
+15.05.2014
 
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n.t. : 2, 4-5, 8/a
@@ -246,3 +248,4 @@ Modifications :
 12. n. : 2/1l, 2/1m, 2/2, 20;
 n.t. : intitulé de la loi, 1, 2/1 phr. 1, 2/1a, 2/1d, 2/1e, 2/1f, 3 phr. 1, 3/a, 4/1 phr. 1, 4/1b, 6/1b, 7/b, chap. III, 8 phr. 1, 8/b, 10, 11
 13. n.t. : rectification selon 7C/1, B 2 05 (4/2)
+14. n.t. : rectification selon 7C/1, B 2 05 (4/2)
