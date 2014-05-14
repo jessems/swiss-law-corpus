@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 49.01"
 title: "Règlement d'exécution de la loi sur la prostitution"
 lang: "fr"
-version: "2013-04-17"
-source: "https://www.lexfind.ch/tolv/179712/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/179713/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31853"
 format: "pdf"
 ---
@@ -24,8 +24,8 @@ vu l'article 27 de la loi sur la prostitution, du 17 décembre 2009 (ci-après :
 arrête :
 
 Chapitre I Autorités compétentes
-Art. 1 Département de la sécurité(2)
-1 Le département de la sécurité (2) (ci-après : département) est chargé de l'application de la loi et du présent règlement.
+Art. 1 Département de la sécurité et de l’économie (7)
+1 Le département de la sécurité et de l’économie (7) (ci-après : département) est chargé de l'application de la loi et du présent règlement.
 2 Il prend les mesures nécessaires pour atteindre les buts visés par la loi et assurer une application cohérente de cette dernière en coordonnant ses activités avec celles des autres
 autorités et des associations dont le but est de venir en aide aux personnes exerçant la prostitution.
 3 Il prend toutes les décisions et les mesures qui ne sont pas attribuées à une autre autorité et est notamment compétent pour :
@@ -46,8 +46,8 @@ Le département des finances, soit pour lui l'administration fiscale cantonale, 
 a) recevoir de la police cantonale les annonces des personnes qui se prostituent;
 b) recevoir de la police cantonale les annonces des personnes qui cessent toute activité liée à la prostitution;
 c) recevoir de la police cantonale les annonces des personnes responsables de salons et d'agences d'escorte.
-Art. 4 Département des affaires régionales, de l'économie et de la santé
-1 Le département des affaires régionales, et de l'économie et de la santé, soit pour lui la direction générale de la santé ainsi que le médecin cantonal, est compétent pour :
+Art. 4 Département de l’emploi, des affaires sociales et de la santé (7)
+1 Le département de l’emploi, des affaires sociales et de la santé (7), soit pour lui la direction générale de la santé ainsi que le médecin cantonal, est compétent pour :
 a) procéder à des contrôles dans les salons et les agences d'escorte;
 b) prendre les mesures sanitaires relevant de sa compétence.
 2 Il informe la brigade des mœurs de ses contrôles et des mesures prises.
@@ -58,9 +58,9 @@ Art. 5 Procédure d'annonce
 1 Toute personne qui se prostitue est tenue, préalablement au début de son activité, de se présenter personnellement à la brigade des mœurs où elle sera enregistrée après avoir été
 photographiée. (5)
 2 La brigade des mœurs :
-a) l'informe que ses coordonnées seront transmises d'office à l'administration fiscale cantonale et à l'office cantonal de la population et qu'elles peuvent également être transmises,
-sur demande écrite et motivée, à l'Hospice général, à la caisse cantonale genevoise de chômage, à l'office cantonal de l'inspection et des relations du travail, ainsi qu'à l’office
-cantonal des assurances sociales;
+a) l'informe que ses coordonnées seront transmises d'office à l'administration fiscale cantonale et à l'office cantonal de la population et des migrations (7) et qu'elles peuvent
+également être transmises, sur demande écrite et motivée, à l'Hospice général, à la caisse cantonale genevoise de chômage, à l'office cantonal de l'inspection et des relations du
+travail, ainsi qu'à l’office cantonal des assurances sociales;
 b) lui donne systématiquement des informations circonstanciées et lui remet toute documentation utile concernant les structures d'accueil et de soutien. (5)
 3 La procédure est gratuite.
 Art. 6 Procédure en cas de cessation d'activité
@@ -74,8 +74,10 @@ loi sur les renseignements et les dossiers de police et la délivrance des certi
 Chapitre III Prostitution sur le domaine public
 Art. 7 Définition
 La prostitution sur le domaine public comprend non seulement la prostitution de rue, mais aussi la prostitution sur des lieux accessibles au public ou exposés à la vue du public.
-Art. 8 Restrictions
-L'exercice de la prostitution est interdit (art. 7 de la loi) aux abords immédiats des écoles, des lieux de culte, des cimetières, des hôpitaux et des places de jeu.
+Art. 8 (6) Restrictions
+L'exercice de la prostitution peut être interdit par le département dans les quartiers ayant un caractère prépondérant d'habitation, aux abords des écoles, des lieux de culte, des
+cimetières, des hôpitaux, des parcs, des places de jeux, des arrêts de transports publics, des toilettes publiques et des lieux accessibles au public, réservés au stationnement de
+véhicules.
 
 Chapitre IV Prostitution de salon
 Art. 9 Procédure d'annonce
@@ -92,10 +94,10 @@ f) la liste des personnes qui exercent la prostitution, avec leur identité comp
 3 La brigade des mœurs contrôle les pièces produites et procède à une enquête aux fins de s'assurer que la personne responsable du salon répond aux conditions prévues à l'article
 10, lettres c et e, de la loi.
 4 Si la personne qui a effectué l'annonce remplit toutes les conditions personnelles, la brigade des mœurs procède à son inscription au registre des personnes responsables d'un salon.
+
 Art. 10 Communications et informations à l'autorité
 1 La personne responsable d'un salon est tenue de communiquer immédiatement et par écrit à la brigade des mœurs tout changement de personnes exerçant la prostitution et toute
 modification des conditions personnelles intervenues depuis l'annonce initiale.
-
 2 Elle est également tenue d'alerter immédiatement et par écrit la brigade des mœurs si elle constate des infractions dans le cadre des obligations qui lui incombent.
 3 Elle doit également tenir à disposition de l'autorité une copie des quittances délivrées conformément à l'article 12, lettre a, de la loi. (5)
 Art. 11 Contrôles
@@ -136,9 +138,9 @@ Art. 15 Autorités compétentes et associations
 1 Le département veille à ce que les différentes autorités compétentes collaborent entre elles et avec les associations dont le but est de venir en aide aux personnes qui exercent la
 prostitution.
 2 Il organise une ou deux fois par année, selon les besoins, une réunion pluridisciplinaire sur la prostitution, à laquelle il associe les représentants de ses propres services concernés
-(secrétariat général, brigade des mœurs et office cantonal de la population)(3), les représentants du département de la solidarité et de l'emploi (office cantonal de l'inspection et des
-relations du travail et direction générale de l'action sociale), les représentants du département des affaires régionales, de l'économie et de la santé (direction générale de la santé et
-médecin cantonal), ainsi que les représentants des associations visées à l'alinéa 1.
+(secrétariat général, brigade des mœurs, office cantonal de la population et des migrations(7) et office cantonal de l'inspection et des relations du travail) (7), les représentants du
+département de l’emploi, des affaires sociales et de la santé(7) (direction générale de la santé, médecin cantonal et direction générale de l'action sociale) (7), ainsi que les représentants
+des associations visées à l'alinéa 1.
 3 Si nécessaire, il peut faire appel à d'autres services, voire à des personnes extérieures, pour l'étude de questions particulières .
 
 Chapitre VII Dispositions finales et transitoires
@@ -175,6 +177,12 @@ Entrée en vigueur
 13.03.2013
 17.04.2013
 
+12.03.2014
+15.05.2014
+
+19.03.2014
+15.05.2014
+
 Modifications :
 1. a. : 9/2e, 12/2e
 2. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1)
@@ -182,3 +190,5 @@ Modifications :
 4. n.t. : 9/2c, 12/2c
 5. n. : 9/2e, 10/3, 12/2e, 13/3;
 n.t. : 2/2a, 5/1, 5/2
+6. n.t. : 8
+7. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1, 4 (note), 4/1 phr. 1, 5/2a, 15/2)
