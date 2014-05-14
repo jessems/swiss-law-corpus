@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 05.21"
 title: "Règlement relatif aux taxes d’épuration et d’écoulement des eaux"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/174760/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/174761/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31356"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ arrête :
 
 Chapitre I Autorité compétente
 Art. 1 Autorité compétente
-1 Le département de l’intérieur, de la mobilité et de l’environnement (18) (ci‑après : département) est l’autorité compétente chargée de l’application du présent règlement. (2)
+1 Le département de l’environnement, des transports et de l’agriculture (19) (ci‑après : département) est l’autorité compétente chargée de l’application du présent règlement. (2)
 2 Il statue sur toute contestation relative à la taxe annuelle d’épuration ou à la taxe d’écoulement.
 
 Chapitre II Taxe annuelle d’épuration
@@ -94,10 +94,10 @@ Pour ces constructions, la taxe d’écoulement est fixée comme suit :
 a) pour les hangars, dépôts ou autres, 10 F par m 2 de surface construite;
 b) pour les parkings excédant 5 places, 10 F par m 2 de surface construite. La surface prise en considération est définie par l’aire de projection de la construction. Un abattement
 
-du montant de la taxe est accordé pour les parkings réalisés avec des matériaux perméables; le calcul est établi selon les directives du département de l’urbanisme(18), au
-prorata de la surface concernée;
+du montant de la taxe est accordé pour les parkings réalisés avec des matériaux perméables; le calcul est établi selon les directives du département de l’aménagement, du
+logement et de l’énergie(19), au prorata de la surface concernée;
 c) pour les serres, 10 F par m 2 de surface construite. Un abattement du montant de la taxe est accordé pour les serres équipées d’une installation de rétention des eaux
-pluviales; le calcul est établi, selon les directives du département de l’urbanisme(18), au prorata du débit évacué au réseau.
+pluviales; le calcul est établi, selon les directives du département de l’aménagement, du logement et de l’énergie(19), au prorata du débit évacué au réseau.
 Art. 11 Taxe complémentaire
 En cas de changement d’affectation ou d’agrandissement de la surface construite, il est perçu une taxe complémentaire calculée proportionnellement à l’augmentation de la surface
 brute d’habitation, de plancher ou de la surface brute construite et pour les eaux résiduaires en fonction de leur quantité, conformément aux articles 7 à 10.
@@ -144,6 +144,7 @@ Entrée en vigueur
 18.05.2010
 01.09.2010
 03.09.2012
+15.05.2014
 
 01.01.1994
 21.04.1994
@@ -163,6 +164,7 @@ Entrée en vigueur
 18.05.2010
 01.01.2011
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n.t. : dénomination du département (1/1, 10/b)
@@ -183,3 +185,4 @@ Modifications :
 16. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 17. n.t. : 2/1
 18. n.t. : rectification selon 7C/1, B 2 05 (1/1, 10/b, 10/c)
+19. n.t. : rectification selon 7C/1, B 2 05 (1/1, 10/b, 10/c)
