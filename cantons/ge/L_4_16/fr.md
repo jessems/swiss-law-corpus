@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 16"
 title: "Loi sur la protection générale et l’aménagement des rives de l’Arve"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/176128/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/176130/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31479"
 format: "pdf"
 ---
@@ -61,10 +61,10 @@ Les restrictions du droit de propriété résultant de l’application de la pr�
 protection visé à l’article 2 sont accessibles aux piétons à des conditions fixées par le Conseil d’Etat.
 Art. 10 Recours
 1 Les modalités de recours instituées par la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux recours contre les décisions du département de
-l’urbanisme(4) prises en application de la présente loi et de ses dispositions d’exécution.
-2 Quiconque a un intérêt digne de protection peut recourir contre les décisions du département de l’urbanisme (4). Ont également qualité pour recourir les communes et les associations
-d’importance cantonale qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude des questions relatives à l’aménagement du territoire et à la protection de l’environnement, des
-monuments, de la nature et des sites.
+l’aménagement, du logement et de l’énergie(6) prises en application de la présente loi et de ses dispositions d’exécution.
+2 Quiconque a un intérêt digne de protection peut recourir contre les décisions du département de l’aménagement, du logement et de l’énergie (6). Ont également qualité pour recourir
+les communes et les associations d’importance cantonale qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude des questions relatives à l’aménagement du territoire et à la
+protection de l’environnement, des monuments, de la nature et des sites.
 Art. 11
 Les oppositions à la création de la zone à protéger formées par :
 – la Nouvelle Société des Tennis de Champel SA et l’Association du Tennis-Club de Genève-Champel, représentées par M e Nicolas Peyrot, avocat;
@@ -96,12 +96,14 @@ Entrée en vigueur
 11.11.2008
 03.09.2012
 04.03.2013
+15.05.2014
 
 01.01.2000
 30.05.2006
 11.11.2008
 03.09.2012
 04.03.2013
+15.05.2014
 
 Modifications :
 1. n.t. : 5, 7 phr. 2, 8
@@ -109,3 +111,4 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (5, 7)
 4. n.t. : rectification selon 7C/1, B 2 05 (10/1, 10/2)
 5. n.t. : rectification selon 7C/1, B 2 05 (12)
+6. n.t. : rectification selon 7C/1, B 2 05 (10/1, 10/2)
