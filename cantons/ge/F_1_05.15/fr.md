@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.15"
 title: "Règlement sur les émoluments et frais des services de police"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/177526/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/177527/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31613"
 format: "pdf"
 ---
@@ -22,16 +22,17 @@ du 15 décembre 1982
 Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 Art. 1 Dispositions générales
-1 Le département de la sécurité (20) (ci-après : département), soit pour lui le service financier ou les services intéressés, perçoit, à raison des prestations particulières de la police, frais en
-sus, des taxes et émoluments, conformément aux principes énoncés par les articles 1 à 6 du règlement sur les émoluments de l’administration cantonale, du 15 septembre 1975, et au tarif cidessous.
+1 Le département de la sécurité et de l’économie (21) (ci-après : département), soit pour lui le service financier ou les services intéressés, perçoit, à raison des prestations particulières
+de la police, frais en sus, des taxes et émoluments, conformément aux principes énoncés par les articles 1 à 6 du règlement sur les émoluments de l’administration cantonale, du 15
+septembre 1975, et au tarif ci-dessous.
 2 Sur requête de la personne dépourvue de ressources suffisantes, les émoluments peuvent être remis partiellement ou totalement.
 Art. 2
-1 Les frais engagés lors d’accidents, de sinistres ou d’interventions, nécessités par un intérêt général ou privé, sont à la charge de ceux qui ont provoqué l’intervention, des intéressés ou de
-leurs ayants droit.
+1 Les frais engagés lors d’accidents, de sinistres ou d’interventions, nécessités par un intérêt général ou privé, sont à la charge de ceux qui ont provoqué l’intervention, des intéressés
+ou de leurs ayants droit.
 2 Le département est chargé de recouvrer, auprès des personnes désignées ci‑dessus, le remboursement et le paiement des frais et émoluments.
 Art. 3 (16) Interventions de police
-a) services spéciaux, notamment en cas de manifestation commerciale, sportive ou culturelle, noce, réception, accompagnement de véhicules ou de transports spéciaux, surveillance
-et accompagnement :
+a) services spéciaux, notamment en cas de manifestation commerciale, sportive ou culturelle, noce, réception, accompagnement de véhicules ou de transports spéciaux,
+surveillance et accompagnement :
 1° émolument de base
 
 100 F
@@ -137,15 +138,14 @@ h) macaron pour médecin, huissier, etc.
 100 F
 
 – renouvellement
-
-50 F
-
 i) autres autorisations
-
-100 à 500 F
 
 Art. 5A (17)
 Art. 6 (16) Rapports et plans d’accidents
+
+50 F
+100 à 500 F
+
 a) rapport d’accident avec ou sans croquis
 
 100 F
@@ -284,6 +284,7 @@ Entrée en vigueur
 18.05.2010
 22.12.2010
 03.09.2012
+15.05.2014
 
 17.10.1985
 13.02.1986
@@ -305,6 +306,7 @@ Entrée en vigueur
 18.05.2010
 01.01.2011
 03.09.2012
+15.05.2014
 
 Modifications :
 1. a. : 3/e
@@ -327,3 +329,4 @@ Modifications :
 18. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 19. a. : 7
 20. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+21. n.t. : rectification selon 7C/1, B 2 05 (1/1)
