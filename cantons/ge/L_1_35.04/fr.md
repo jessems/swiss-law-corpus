@@ -1,22 +1,20 @@
 ---
 jurisdiction: "GE"
 number: "L 1 35.04"
-title: "Annexe au règlement d’application de la loi générale sur les zones de développement"
+title: "Annexe au règlement d’application de la loi générale sur les zones de développement (RGZD2)Règlement de quartierProjet type"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/176744/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/176745/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31536"
 format: "pdf"
 ---
 
 Annexe au règlement d’application de la loi
 générale sur les zones de développement
-(RGZD2)
+(RGZD2)Règlement de quartierProjet type
 
 L 1 35.04
 
-Règlement de quartier
-Projet type
 Tableau historique
 du 20 décembre 1978
 
@@ -30,7 +28,7 @@ Art. 1 (1) Indice d’utilisation
 1 L’indice d’utilisation du sol est déterminé par le plan localisé de quartier n°....... Sauf dispositions contraires de ce dernier, chaque parcelle ou partie de parcelle comprise à l’intérieur
 du périmètre du plan bénéficie d’un droit à bâtir équivalent à cet indice.
 2 L’implantation, la largeur, le gabarit ainsi que la destination des constructions sont fixés par le plan. Dans le cadre du périmètre d’implantation des bâtiments figurant au plan, le
-département de l’urbanisme (7) détermine la longueur et la largeur des bâtiments projetés, notamment en fonction de la typologie des logements.
+département de l’aménagement, du logement et de l’énergie(8) détermine la longueur et la largeur des bâtiments projetés, notamment en fonction de la typologie des logements.
 3 Si l’implantation des constructions projetées ne permet pas à chaque parcelle prise isolément, de bénéficier de son droit à bâtir ou si la réalisation d’opérations ultérieures l’exige, la
 délivrance des autorisations de construire est subordonnée à la production d’un plan de remaniement parcellaire accepté par les propriétaires concernés.
 4 A défaut d’accord, le Conseil d’Etat peut imposer un tel plan.
@@ -48,7 +46,7 @@ Art. 4 Espaces libres
 Art. 5 Voies privées et publiques
 Le Conseil d’Etat peut, selon les besoins, modifier ou déterminer la destination, la nature, le tracé et les dimensions des voies de communication figurant au plan n°......
 Art. 6 Accès
-La position et l’aménagement des accès charretiers aux voies publiques sont déterminés par le département de l’urbanisme (7).
+La position et l’aménagement des accès charretiers aux voies publiques sont déterminés par le département de l’aménagement, du logement et de l’énergie (8).
 Art. 7 Développement du quartier
 1 Le Conseil d’Etat peut fixer, après consultation de la commune, les étapes, l’importance ou l’époque d’exécution des travaux d’aménagement du quartier.
 2 Il peut refuser ou différer l’application des normes de la zone de développement si la délivrance de l’autorisation de construire peut gêner, compromettre ou rendre plus onéreuse, de
@@ -109,6 +107,7 @@ Entrée en vigueur
 23.07.2008
 18.05.2010
 03.09.2012
+15.05.2014
 
 19.10.1989
 01.01.1994
@@ -117,6 +116,7 @@ Entrée en vigueur
 31.07.2008
 18.05.2010
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n.t. : 1, 7/2, 13; a. : 12, 17
@@ -126,3 +126,4 @@ Modifications :
 5. n. : 3/3; n.t. : 3 (note)
 6. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 7. n.t. : rectification selon 7C/1, B 2 05 (1/2, 6)
+8. n.t. : rectification selon 7C/1, B 2 05 (1/2, 6)
