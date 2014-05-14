@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 4 25.02"
 title: "Règlement d’exécution de la loi fédérale sur les produits chimiques"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/172031/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/172033/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31100"
 format: "pdf"
 ---
@@ -28,16 +28,16 @@ arrête :
 
 Chapitre I Autorités d'exécution et procédure
 Art. 1 Autorités compétentes
-1 Le département des affaires régionales, de l'économie et de la santé (2), soit pour lui le pharmacien cantonal, est l'autorité compétente pour l'exécution de la loi fédérale et des
+1 Le département de l'emploi, des affaires sociales et de la santé (6), soit pour lui le pharmacien cantonal, est l'autorité compétente pour l'exécution de la loi fédérale et des
 ordonnances fédérales dans le canton de Genève. Les alinéas 2, 3 et 4 du présent article sont réservés.
-2 La direction générale de l’agriculture (1) du département de l’intérieur, de la mobilité et de l’environnement (5) est l'autorité compétente pour le contrôle des dispositions relatives à
+2 La direction générale de l’agriculture (1) du département de l'environnement, des transports et de l’agriculture (6) est l'autorité compétente pour le contrôle des dispositions relatives à
 l'application des produits phytosanitaires en agriculture et horticulture productrice. En cas d'infraction à ces dispositions, elle dénonce les faits au pharmacien cantonal afin que ce
 dernier prenne les mesures prévues par la loi fédérale.
-3 Le service de toxicologie de l'environnement bâti du département de l’intérieur, de la mobilité et de l'environnement (5) est l'autorité compétente pour l'application de l'article 87, alinéa
-5, de l'ordonnance fédérale sur les produits chimiques. (3)
-4 L'office cantonal de l'inspection et des relations du travail du département de la solidarité et de l'emploi est l'autorité compétente pour le contrôle des dispositions relatives à la sécurité
-et à la santé des travailleurs découlant de la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13 mars 1964, et de la loi fédérale sur l'assurance-accidents, du 20
-mars 1981, dans les entreprises et les établissements d'enseignement lors de l'utilisation de substances ou préparations, ainsi que prévu à l'article 25, alinéa 2, de la loi fédérale.
+3 Le service de toxicologie de l'environnement bâti du département de l'environnement, des transports et de l’agriculture (6) est l'autorité compétente pour l'application de l'article 87,
+alinéa 5, de l'ordonnance fédérale sur les produits chimiques.(3)
+4 L'office cantonal de l'inspection et des relations du travail du département de la sécurité et de l’économie (6) est l'autorité compétente pour le contrôle des dispositions relatives à la
+sécurité et à la santé des travailleurs découlant de la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13 mars 1964, et de la loi fédérale sur l'assuranceaccidents, du 20 mars 1981, dans les entreprises et les établissements d'enseignement lors de l'utilisation de substances ou préparations, ainsi que prévu à l'article 25, alinéa 2, de la
+loi fédérale.
 Art. 2 Echange d'informations et collaboration
 Les autorités d'exécution échangent toute information nécessaire à l'accomplissement de leurs tâches et collaborent afin de garantir une exécution optimale du règlement.
 Art. 3 Contrôle ultérieur
@@ -82,12 +82,14 @@ Entrée en vigueur
 22.12.2010
 01.01.2011
 03.09.2012
+15.05.2014
 
 11.11.2008
 18.05.2010
 01.01.2011
 01.01.2011
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1/2, 1/3, 4/2)
@@ -95,3 +97,4 @@ Modifications :
 3. n.t. : 1/3
 4. n.t. : rectification selon 7C/1, B 2 05 (5, 6 (note), 6)
 5. n.t. : rectification selon 7C/1, B 2 05 (1/2, 1/3)
+6. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2, 1/3, 1/4)
