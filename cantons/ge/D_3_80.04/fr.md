@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 80.04"
 title: "Règlement d’application de diverses dispositions fiscales fédérales"
 lang: "fr"
-version: "2013-09-09"
-source: "https://www.lexfind.ch/tolv/172784/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/172785/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31175"
 format: "pdf"
 ---
@@ -120,7 +120,8 @@ Section 1(23) Redevance pour le trafic des poids lourds
 (Loi fédérale concernant une redevance sur le trafic des poids lourds liée aux prestations, du 19 décembre 1997 (ci-après : LRPL), et ordonnance fédérale concernant une redevance
 sur le trafic des poids lourds liée aux prestations, du 6 mars 2000 (ci-après : ORPL))
 Art. 17A(23) Autorité compétente
-Le département de la sécurité (31) (ci-après : département) est chargé de l’exécution de la LRPL et de l’ORPL, dans la mesure où celle-ci incombe au canton.
+Le département de l’environnement, des transports et de l’agriculture (33) (ci‑après : département) est chargé de l’exécution de la LRPL et de l’ORPL, dans la mesure où celle-ci
+incombe au canton.
 Art. 17B(23) Paiement et remboursement de la redevance
 1 Le département perçoit la redevance forfaitaire pour les véhicules qui stationnent sur le territoire du canton, conformément aux articles 30 et 31, ORPL.
 2 Dans les cas visés aux articles 32 et 33, ORPL, le département est compétent pour rembourser la redevance.
@@ -246,6 +247,7 @@ Entrée en vigueur
 06.04.2011
 03.09.2012
 09.09.2013
+15.05.2014
 
 28.02.2006
 11.11.2008
@@ -256,6 +258,7 @@ Entrée en vigueur
 14.04.2011
 03.09.2012
 09.09.2013
+15.05.2014
 
 a. approuvé par le Département fédéral des finances et des douanes le 24.09.1959
 Modifications :
@@ -294,3 +297,4 @@ n.t. : chap. IIA, 17A-17D
 30. n.t. : 17D
 31. n.t. : rectification selon 7C/1, B 2 05 (17A)
 32. n.t. : rectification selon 7C/1, B 2 05 (8)
+33. n.t. : rectification selon 7C/1, B 2 05 (17A)
