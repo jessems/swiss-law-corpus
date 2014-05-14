@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 60.02"
 title: "Règlement instituant des mesures d’application de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre"
 lang: "fr"
-version: "2013-07-31"
-source: "https://www.lexfind.ch/tolv/171345/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/171346/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31026"
 format: "pdf"
 ---
@@ -26,11 +26,12 @@ leurs gouvernements, de désigner les services qui s’occupent des chemins pour
 chemins,
 arrête :
 Article unique (5) Départements compétents (5)
-1 La direction générale de la nature et du paysage du département de l’intérieur, de la mobilité et de l’environnement est le service technique compétent pour s’occuper, au sens de
-l’article 13 de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre, du 4 octobre 1985, des chemins pour piétons et des chemins de randonnée pédestre.
-2 L’office de l’urbanisme du département de l’urbanisme est compétent pour conduire la procédure d’adoption des plans directeurs des chemins pour piétons, visés au chapitre I du titre
-II de la loi sur l’application de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre, du 4 décembre 1998, ainsi que pour l'élaboration et la conduite de la
-procédure d’adoption des plans localisés de chemin pédestre prévus au chapitre II du titre II de cette loi.
+1 La direction générale de la nature et du paysage du département de l’environnement, des transports et de l’agriculture (6) est le service technique compétent pour s’occuper, au sens
+de l’article 13 de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre, du 4 octobre 1985, des chemins pour piétons et des chemins de randonnée
+pédestre.
+2 L’office de l’urbanisme du département de l’aménagement, du logement et de l’énergie (6) est compétent pour conduire la procédure d’adoption des plans directeurs des chemins pour
+piétons, visés au chapitre I du titre II de la loi sur l’application de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre, du 4 décembre 1998, ainsi que pour
+l'élaboration et la conduite de la procédure d’adoption des plans localisés de chemin pédestre prévus au chapitre II du titre II de cette loi.
 
 RSG
 
@@ -59,6 +60,10 @@ de randonnée pédestre
 03.09.2012
 31.07.2013
 
+15.05.2014
+
+15.05.2014
+
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (article unique/1)
 2. n.t. : rectification selon 7C/1, B 2 05 (article unique/1)
@@ -66,3 +71,4 @@ Modifications :
 4. n.t. : rectification selon 7C/1, B 2 05 (article unique)
 5. n. : article unique (note);
 n.t. : article unique
+6. n.t. : rectification selon 7C/1, B 2 05 (article unique/1, article unique/2)
