@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 20.01"
 title: "Règlement sur l’exercice de la profession d’agent d’affaires"
 lang: "fr"
-version: "2013-11-11"
-source: "https://www.lexfind.ch/tolv/176605/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/176606/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31526"
 format: "pdf"
 ---
@@ -36,13 +36,13 @@ Art. 3 (3) Commission de taxation (18)
 1 Ils sont également tenus, si le client le demande, de soumettre leur note à la taxation d’une commission composée du président du Tribunal civil (19), qui la préside, du préposé à
 l’office des poursuites(4) et d’un agent d’affaires. Ce dernier ainsi que son suppléant sont nommés par le Conseil d'Etat. (16)
 2 En cas d’empêchement ou de récusation, le président du tribunal est remplacé par un juge de ce tribunal désigné par lui, le préposé à l’office des poursuites par le substitut de l’office
-des poursuites, (4) et l’agent d’affaires par son suppléant.
+des poursuites(4), et l’agent d’affaires par son suppléant.
 3 La commission juge en dernier ressort après avoir entendu les parties.
-4 Les fonctions sont gratuites. Un procès-verbal d’audience est soumis régulièrement au département de la sécurité (20).
+4 Les fonctions sont gratuites. Un procès-verbal d’audience est soumis régulièrement au département de la sécurité et de l’économie (22).
 
 Chapitre II Exercice de la profession d’agent d’affaires – Conditions d’admission
 Art. 4 (18) Autorité compétente
-Le département de la sécurité (20) (ci-après : département) est l’autorité compétente pour appliquer la loi et le présent règlement.
+Le département de la sécurité et de l’économie (22) (ci-après : département) est l’autorité compétente pour appliquer la loi et le présent règlement.
 Art. 5 (13) Requête
 1 Celui qui désire exercer la profession d'agent d'affaires doit adresser sa requête au département, en y joignant :
 a) un bref curriculum vitae, dans lequel il indique notamment, par ordre chronologique, ses diverses activités professionnelles antérieures;
@@ -192,10 +192,12 @@ R sur l’exercice de la profession d’agent d’affaires
 01.01.2011
 03.09.2012
 11.11.2013
+15.05.2014
 
 01.01.2011
 03.09.2012
 11.11.2013
+15.05.2014
 
 Modifications :
 1. n.t. : 11/1 phr. 2
@@ -221,3 +223,4 @@ n.t. : 4
 19. n.t. : rectification selon 7C/1, B 2 05 (3/1, 10B, 18/c, 21)
 20. n.t. : rectification selon 7C/1, B 2 05 (3/4, 4)
 21. n.t. : rectification selon 7C/1, B 2 05 (5/1e)
+22. n.t. : rectification selon 7C/1, B 2 05 (3/4, 4)
