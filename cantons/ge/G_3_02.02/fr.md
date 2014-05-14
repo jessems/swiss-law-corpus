@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 3 02.02"
 title: "Règlement d'application de la loi fédérale sur l'approvisionnement économique du pays"
 lang: "fr"
-version: "2013-08-28"
-source: "https://www.lexfind.ch/tolv/177817/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/177818/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31642"
 format: "pdf"
 ---
@@ -31,13 +31,12 @@ Le présent règlement a pour but d'appliquer dans le canton de Genève les mesu
 
 Chapitre II Office cantonal
 Art. 2 Organisation
-1 Il est institué un office cantonal de l'approvisionnement économique du pays (ci-après : l'office cantonal) qui dépend du département des affaires régionales, de l'économie et de la
-santé(4).
+1 Il est institué un office cantonal de l'approvisionnement économique du pays (ci-après : l'office cantonal) qui dépend du département de la sécurité et de l'économie (8).
 2 L'office cantonal est dirigé par le délégué cantonal à l'approvisionnement économique du pays (ci-après : délégué cantonal), à défaut par son remplaçant, qui dépendent du chef du
-département des affaires régionales, de l'économie et de la santé (4).
+département de la sécurité et de l'économie(8).
 3 Le délégué cantonal dirige l'organisation de l'approvisionnement économique du pays, en collaboration avec les services de l'administration cantonale ainsi que les communes qui
 sont engagés dans les processus de réglementation et de rationnement, en particulier :
-a) l’office cantonal des véhicules (5);
+a) la direction générale des véhicules; (7)
 b) le service du commerce;(2)
 c) l’office cantonal de l’énergie (5);
 d) les offices communaux d'approvisionnement économique du pays.
@@ -92,6 +91,8 @@ Entrée en vigueur
 18.05.2010
 04.03.2013
 21.08.2013
+16.04.2014
+15.05.2014
 
 30.05.2006
 01.12.2007
@@ -99,6 +100,8 @@ Entrée en vigueur
 18.05.2010
 04.03.2013
 28.08.2013
+23.04.2014
+15.05.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2)
@@ -107,3 +110,5 @@ Modifications :
 4. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/2)
 5. n.t. : rectification selon 7C/1, B 2 05 (2/3a, 2/3c)
 6. a. : 3/2
+7. n.t. : 2/3a
+8. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/2)
