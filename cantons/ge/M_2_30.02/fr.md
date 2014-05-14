@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 30.02"
 title: "Règlement d’application des ordonnances fédérales sur les paiements directs et les contributions à la culture des champs"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/175563/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/175564/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31436"
 format: "pdf"
 ---
@@ -29,7 +29,7 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité compétente
-1 Le département de l'intérieur, de la mobilité et de l’environnement (1) (ci‑après : département), soit pour lui la direction générale de l'agriculture (ci‑après : la direction générale), est
+1 Le département de l’environnement, des transports et de l’agriculture (2) (ci‑après : département), soit pour lui la direction générale de l'agriculture (ci‑après : la direction générale), est
 l'autorité compétente au sens des ordonnances fédérales.
 2 La direction générale détermine en particulier le droit aux contributions, fixe le montant de celles-ci et gère la coordination des contrôles.
 3 Pour accomplir ses tâches, la direction générale tient compte des contrôles réalisés par :
@@ -123,8 +123,11 @@ des champs
 07.04.2011
 
 03.09.2012
+15.05.2014
 
 03.09.2012
+15.05.2014
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+2. n.t. : rectification selon 7C/1, B 2 05 (1/1)
