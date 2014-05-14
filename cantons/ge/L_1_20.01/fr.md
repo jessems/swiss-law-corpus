@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 20.01"
 title: "Règlement d’application de la loi sur la gestion des déchets"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/173855/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/173856/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31278"
 format: "pdf"
 ---
@@ -930,10 +930,12 @@ vigueur
 07.11.2012
 12.12.2012
 26.06.2013
+15.05.2014
 
 14.11.2012
 01.01.2013
 01.01.2014
+15.05.2014
 
 Modifications et commentaires :
 a. PCB: biphényles polychlorés (pyralène, arochlor et ascarel)
