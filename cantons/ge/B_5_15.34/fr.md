@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.34"
 title: "Règlement instituant une commission paritaire chargée d’examiner l’amélioration générale des prestations offertes aux usagers des établissements publics médicaux"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/177288/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/177289/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31587"
 format: "pdf"
 ---
@@ -31,11 +31,11 @@ la satisfaction des besoins des usagers tout en veillant à la meilleure répart
 Art. 2 Composition
 1 La commission est composée d’un président et de 12 membres, soit :
 a) 5 représentants désignés par les 5 commissions administratives des établissements publics médicaux;
-b) 1 représentant désigné par le département des affaires régionales, de l’économie et de la santé (3);
+b) 1 représentant désigné par le département de l’emploi, des affaires sociales et de la santé (4);
 c) 6 représentants désignés par les organisations syndicales, dont 5 au moins travaillent dans les établissements publics médicaux. Le sixième peut être choisi à l’extérieur des
 établissements publics médicaux en fonction de ses connaissances spécifiques des problèmes de la santé.
-2 Elle est présidée par le conseiller d’Etat chargé du département des affaires régionales, de l’économie et de la santé (3).
-3 Le secrétariat de la commission est assuré par la direction des hôpitaux du département des affaires régionales, de l’économie et de la santé (3);
+2 Elle est présidée par le conseiller d’Etat chargé du département de l’emploi, des affaires sociales et de la santé (4).
+3 Le secrétariat de la commission est assuré par la direction des hôpitaux du département de l’emploi, des affaires sociales et de la santé (4).
 Art. 3 Désignation
 1 Le Conseil d’Etat nomme par arrêté les 12 membres de la commission.
 2 La nomination des 6 représentants syndicaux est faite sur proposition des organisations syndicales qui veillent à un représentation équitable des divers groupements.
@@ -66,12 +66,15 @@ vigueur
 22.12.1993
 28.02.2006
 18.05.2010
+15.05.2014
 
 01.01.1994
 28.02.2006
 18.05.2010
+15.05.2014
 
 Modifications :
 1. n.t. : dénomination du département (2/1b, 2/2-3)
 2. n.t. : rectification selon 7C/1, B 2 05 (2)
 3. n.t. : rectification selon 7C/1, B 2 05 (2/1b, 2/2, 2/3)
+4. n.t. : rectification selon 7C/1, B 2 05 (2/1b, 2/2, 2/3)
