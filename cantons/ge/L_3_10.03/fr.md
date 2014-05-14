@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 3 10.03"
 title: "Règlement d’application de la loi sur les gravières et exploitations assimilées"
 lang: "fr"
-version: "2012-11-07"
-source: "https://www.lexfind.ch/tolv/171974/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/171975/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31094"
 format: "pdf"
 ---
@@ -157,7 +157,7 @@ Art. 25 Clôture
 Une clôture solide et efficace doit être maintenue pendant toute la période d’exploitation de la gravière, jusqu’à la remise en état. Un portail d’accès muni d’un écriteau mentionnant le
 nom et l’adresse de l’exploitant doit être mis en place et verrouillé en dehors des heures de travail.
 Art. 26 Explosifs
-L’usage d’explosifs est subordonné dans chaque cas à l’obtention d’une autorisation du département de la sécurité (6).
+L’usage d’explosifs est subordonné dans chaque cas à l’obtention d’une autorisation du département de la sécurité et de l’économie (8).
 Art. 27 Eaux usées
 L’eau de lavage et l’eau ayant servi au nettoiement des roues des véhicules de l’exploitation ne doivent pas être refoulées dans la nappe et ne peuvent être rejetées dans les cours
 d’eau sans traitement préalable.
@@ -269,10 +269,9 @@ Art. 44 Responsabilité
 Les contrôles de l’administration ne libèrent pas les intéressés de leurs obligations et leur responsabilité.
 Art. 45 Tarifs
 1 Le département (7) perçoit pour la constitution du dossier et l’élaboration du plan d’extraction, un émolument calculé comme suit :
-a) volume global d’exploitation inférieur ou égal à 300 000 m 3
+a) volume global d’exploitation inférieur ou égal à 300 000 m 3 1 500 F
 volume global d’exploitation supérieur à 300 000 m 3
 
-1 500 F
 2 500 F
 
 b) dossier fourni avec le projet de plan d’extraction :
@@ -323,6 +322,10 @@ R d’application de la loi sur les gravières et exploitations assimilées
 03.09.2012
 07.11.2012
 
+15.05.2014
+
+15.05.2014
+
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1, 26, 36, 37)
 2. n.t. : rectification selon 7C/1, B 2 05 (39/8)
@@ -333,3 +336,4 @@ Modifications :
 7. n. : cons. (d. : 16/5f-j >> 16/5g-k) 16/5f, ( d. : 42/3 >> 42/4) 42/3;
 n.t. : 1, 7/b, 14, 16/5b, 16/5d, 30/1, 30/2, 32/2, 32/4, 35, 39/7, 40/4, 40/5, 41 phr. 1, 42/2, 46;
 Remplacement de « service » par « département » : 5, 6/1, 6/2, 16/1, 16/4, 18, 21/1, 22/1, 23/1, 23/2, 32/3, 33/1, 34/2, 40/1, 42/3, 45/1, 45/2, 45/3
+8. n.t. : rectification selon 7C/1, B 2 05 (26)
