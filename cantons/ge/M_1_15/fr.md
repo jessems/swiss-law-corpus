@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 1 15"
 title: "Loi d’application de la loi fédérale sur le bail à ferme agricole"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/175498/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/175499/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31430"
 format: "pdf"
 ---
@@ -74,9 +74,9 @@ reconnaître son droit.
 
 Chapitre III Compétence et procédure
 Art. 11 Autorités compétentes
-Département de l’intérieur, de la mobilité et de l’environnement (13)
+Département de l’environnement, des transports et de l’agriculture (14)
 
-Le département de l’intérieur, de la mobilité et de l’environnement (13) (ci‑après : département) est l’autorité compétente pour : (3)
+Le département de l’environnement, des transports et de l’agriculture (14) (ci‑après : département) est l’autorité compétente pour : (3)
 a) autoriser la conclusion ou la reconduction de baux à ferme d’une durée inférieure aux durées minimales légales (art. 7 à 9 de la loi fédérale; art. 2 de la présente loi);
 b) autoriser l’affermage par parcelles, après avoir requis le préavis de la commission d’affermage agricole (art. 30 de la loi fédérale);
 c) former opposition contre le fermage d’un immeuble agricole (art. 43 de la loi fédérale); (8)
@@ -157,16 +157,22 @@ Entrée en vigueur
 13.01.2009
 
 18.05.2010
+
+18.05.2010
+
 02.07.2010
 28.11.2010
 01.01.2011
 03.09.2012
 
-18.05.2010
 31.08.2010
 01.01.2011
 01.01.2011
 03.09.2012
+
+15.05.2014
+
+15.05.2014
 
 a. approuvée par le Conseil fédéral
 le 03.11.1988
@@ -183,8 +189,12 @@ Modifications :
 8. n.t. : 1/2, 12/d;
 a. : 11/c (d. : 11/d-f >> 11/c-e), 12/b
 (d. : 12/c-e >> 12/b-d)
-9. n.t. : rectification selon 7C/1, B 2 05 (11)
+9. n.t. : rectification selon 7C/1, B 2 05
+(11 (sous-note), 11 phr. 1)
 10. n.t. : 13/4
 11. n.t. : 16
 12. n.t. : rectification selon 7C/1, B 2 05 (14)
-13. n.t. : rectification selon 7C/1, B 2 05 (11)
+13. n.t. : rectification selon 7C/1, B 2 05
+(11 (sous-note), 11 phr. 1)
+14. n.t. : rectification selon 7C/1, B 2 05
+(11 (sous-note), 11 phr. 1)
