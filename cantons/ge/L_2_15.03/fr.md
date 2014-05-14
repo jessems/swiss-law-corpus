@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 15.03"
 title: "Règlement sur la manœuvre de l’ouvrage de régularisation du niveau du lac Léman à Genève"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/173288/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/173289/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31226"
 format: "pdf"
 ---
@@ -54,10 +54,7 @@ mai
 
 371,70 (minimum)
 
-juin à décembre
-
-372,30 (maximum)
-
+juin à décembre 372,30 (maximum)
 Art. 3 Années bissextiles
 Chaque année bissextile, le niveau du lac est abaissé à la cote 371,50 m s.m. pour une période de 4 semaines, si possible du 15 mars au 15 avril, pour permettre les travaux de
 construction et de réparation sur les rives et bords du lac.
@@ -71,8 +68,8 @@ Art. 5 Crues de l’Arve
 Lorsque par suite de crues de l’Arve entravant le débit du Rhône la chute disponible à l’ouvrage devient inférieure à 1,0 m, le concessionnaire peut manœuvrer de façon à maintenir la
 chute à 1,0 m en respectant toutefois les niveaux du lac prescrits aux articles 1 à 3 du présent règlement.
 Art. 6 Instructions de l’Etat
-Si des circonstances particulières le justifient, le département de l’intérieur, de la mobilité et de l’environnement (3) peut en tout temps donner des instructions concernant les volumes et
-débits à évacuer par l’ouvrage dit du Seujet.
+Si des circonstances particulières le justifient, le département de l’environnement, des transports et de l’agriculture (4) peut en tout temps donner des instructions concernant les
+volumes et débits à évacuer par l’ouvrage dit du Seujet.
 Art. 7 Précautions
 1 Le concessionnaire doit prendre toutes mesures utiles pour que les manœuvres des vannes et des organes d’obturation ne provoque ni ondes dangereuses (intumescences) vers
 l’amont ou l’aval de l’ouvrage, ni variations de vitesse pouvant perturber la navigation, notamment en amont du pont du Mont-Blanc. La vitesse des manœuvres doit être adaptée en
@@ -81,8 +78,8 @@ conséquence.
 Art. 8 Faune piscicole
 1 Une échelle à poissons est aménagée dans l’une des piles du barrage. Ses vannes d’entrée doivent être manœuvrées de manière à ce qu’elle puisse être alimentée en permanence,
 quels que soient les niveaux du plan d’eau en amont et en aval de l’ouvrage.
-2 Les vantelles équipant la passe écluse pour permettre la migration de la faune piscicole doivent être manœuvrées conformément aux instructions du département de l’intérieur, de la
-mobilité et de l’environnement (3).
+2 Les vantelles équipant la passe écluse pour permettre la migration de la faune piscicole doivent être manœuvrées conformément aux instructions du département de l’environnement,
+des transports et de l’agriculture(4).
 Art. 9 Ecluse
 1 Le concessionnaire de la chute exploite l’écluse. Il doit veiller à ce que l’exploitation de l’ouvrage (usine et barrage) permette l’utilisation convenable de l’écluse selon l’horaire de
 navigation entre le quai Turrettini et le barrage de Verbois. Toute modification de cet horaire ou du matériel navigant doit lui être soumis préalablement.
@@ -101,7 +98,7 @@ Un exhaussement prévisible du niveau du lac Léman susceptible de produire un d
 abaissement anticipé du plan d’eau, sous réserve de l’article 11 du présent règlement.
 Art. 13 Enregistrement des données
 Le concessionnaire enregistre chaque jour l’état d’ouverture des vannes mobiles et des organes d’obturation des machines de l’usine, des débits et des niveaux à l’amont et à l’aval de
-l’ouvrage. Il communique ces indications au département de l’intérieur, de la mobilité et de l’environnement(3).
+l’ouvrage. Il communique ces indications au département de l’environnement, des transports et de l’agriculture(4).
 Art. 14 Révision
 Conformément à l’article 5, alinéa 4, de l’acte intercantonal, le présent règlement est soumis à révision tous les 5 ans si la demande en est faite par l’une des parties contractantes.
 Art. 15 Clause abrogatoire
@@ -128,12 +125,15 @@ Entrée en vigueur
 28.02.2006
 18.05.2010
 03.09.2012
+15.05.2014
 
 28.02.2006
 18.05.2010
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (6, 8/2, 13)
 2. n.t. : rectification selon 7C/1, B 2 05 (6, 8/2, 13)
 3. n.t. : rectification selon 7C/1, B 2 05 (6, 8/2, 13)
+4. n.t. : rectification selon 7C/1, B 2 05 (6, 8/2, 13)
