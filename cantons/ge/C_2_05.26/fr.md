@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05.26"
 title: "Règlement concernant la formation commerciale pour porteurs de maturité menant au diplôme cantonal d’assistant en gestion et en administration"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/174070/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/174071/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31298"
 format: "pdf"
 ---
@@ -109,8 +109,8 @@ Art. 15 Fraude
 Art. 16 Délivrance du diplôme
 1 Le candidat qui a satisfait aux conditions posées aux articles 4, 8 et 9 reçoit le diplôme cantonal d’assistant en gestion et en administration. (2)
 2 Le diplôme est signé conjointement par le conseiller d’Etat chargé du département de l’instruction publique, de la culture et du sport (5) et le directeur de l’école en ce qui concerne la
-formation dispensée à l’école; par le conseiller d’Etat chargé du département des affaires régionales, de l’économie et de la santé(5) et le directeur de l’institution en ce qui concerne la
-formation à temps partiel.
+formation dispensée à l’école; par le conseiller d’Etat chargé du département de la sécurité et de l’économie(7) et le directeur de l’institution en ce qui concerne la formation à temps
+partiel.
 
 Chapitre V Autorité d’exécution et administration de la formation
 Art. 17(3) Autorités d’exécution
@@ -121,8 +121,7 @@ Art. 18 Commission de coordination
 2 Dans la limite de cette attribution, elle veille à la bonne marche de la formation, au maintien des exigences et à l’évolution du contenu des programmes de formation.
 Art. 19 Composition de la commission
 La commission est composée :
-a) de 2 représentants de l’Etat, l’un proposé par le département des affaires régionales, de l’économie et de la santé (5), l’autre par le département de l’instruction publique, de la
-culture et du sport(5);
+a) de 2 représentants de l’Etat, l’un proposé par le département de la sécurité et de l’économie (7), l’autre par le département de l’instruction publique, de la culture et du sport (5);
 b) de 2 délégués de l’école;
 c) de 2 délégués de l’institution.
 Art. 20(3) Secrétariat de la commission
@@ -169,11 +168,13 @@ d’assistant en gestion et en administration
 28.02.2006
 18.05.2010
 01.01.2011
+15.05.2014
 
 02.04.2005
 28.02.2006
 18.05.2010
 01.01.2011
+15.05.2014
 
 Modifications :
 1. n.t. : 10/a phr. 2
@@ -183,3 +184,4 @@ Modifications :
 4. n.t. : rectification selon 7C/1, B 2 05 (16, 19)
 5. n.t. : rectification selon 7C/1, B 2 05 (16/2, 19/a)
 6. n.t. : rectification selon 7C/1, B 2 05 (22/2)
+7. n.t. : rectification selon 7C/1, B 2 05 (16/2, 19/a)
