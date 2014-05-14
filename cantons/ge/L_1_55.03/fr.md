@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 55.03"
 title: "Règlement sur les commissions d’urbanisme et d’architecture"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/169925/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/169926/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30892"
 format: "pdf"
 ---
@@ -25,10 +25,10 @@ arrête :
 
 Chapitre I Commission d’urbanisme
 Art. 1 (6) Attributions de la commission
-La commission d'urbanisme donne son avis et présente des suggestions au département de l’urbanisme (10) (ci-après : département) dans le cadre des attributions qui lui sont
-conférées par l'article 1 de la loi sur les commissions d'urbanisme et d'architecture, du 24 février 1961 (ci-après : la loi). Elle peut, en particulier, être appelée par ledépartement à
-donner son avis sur tout projet important de construction en collaboration notamment avec la commission d'architecture, alors même que l'examen de ce projet entre principalement
-dans les attributions de cette dernière.
+La commission d'urbanisme donne son avis et présente des suggestions au département de l’aménagement, du logement et de l’énergie (11) (ci-après : département) dans le cadre
+des attributions qui lui sont conférées par l'article 1 de la loi sur les commissions d'urbanisme et d'architecture, du 24 février 1961 (ci-après : la loi). Elle peut, en particulier, être appelée
+par ledépartement à donner son avis sur tout projet important de construction en collaboration notamment avec la commission d'architecture, alors même que l'examen de ce projet
+entre principalement dans les attributions de cette dernière.
 Art. 2 Activités
 1 Dans le cadre de ses attributions, la commission d’urbanisme étudie, en collaboration avec le département, l’aménagement du canton, établit des hypothèses et dégage les principes
 généraux applicables aux projets de planification directrice ou impérative. Elle délivre également les préavis requis par la loi. (4)
@@ -113,6 +113,7 @@ Entrée en vigueur
 10.03.2010
 18.05.2010
 03.09.2012
+15.05.2014
 
 30.05.2006
 18.10.2007
@@ -120,6 +121,7 @@ Entrée en vigueur
 01.06.2010
 18.05.2010
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n.t. : 4/1
@@ -135,3 +137,4 @@ a. : 2/3 (d. : 2/4 >> 2/3),
 8. n.t. : 8, 9, 10; a. : 7
 9. n.t. : rectification selon 7C/1, B 2 05 (1, 3/4c)
 10. n.t. : rectification selon 7C/1, B 2 05 (1, 3/5, 6/5)
+11. n.t. : rectification selon 7C/1, B 2 05 (1)
