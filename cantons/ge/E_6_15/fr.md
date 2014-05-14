@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 15"
 title: "Loi sur la profession d'huissier judiciaire"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/179861/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/179863/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31871"
 format: "pdf"
 ---
@@ -35,7 +35,8 @@ peut être requise pour la notification des actes judiciaires ou l’exécution 
 Art. 2 Obligation de procéder personnellement
 1 Les huissiers judiciaires sont tenus de procéder personnellement aux divers actes de leur ministère.
 2 Ils peuvent toutefois se faire remplacer aux audiences des tribunaux par un clerc majeur agréé par le président de la juridiction.
-3 Ils peuvent également, sous leur responsabilité, faire dresser les protêts, faire notifier des actes et citer des témoins par un clerc majeur, autorisé par le département de la sécurité (2).
+3 Ils peuvent également, sous leur responsabilité, faire dresser les protêts, faire notifier des actes et citer des témoins par un clerc majeur, autorisé par le département de la sécurité et
+de l’économie (3).
 Art. 3 Nomination
 Le Conseil d’Etat nomme les huissiers judiciaires et en fixe le nombre.
 Art. 4 Conditions
@@ -51,7 +52,8 @@ Art. 5 Incompatibilités
 2 Les huissiers ne peuvent exercer une profession inconciliable avec les devoirs ou la dignité de leur charge.
 Art. 6 Serment
 Avant d’entrer en fonction, les huissiers font devant le Conseil d’Etat la promesse ou le serment suivant :
-« Je jure ou je promets solennellement d’être fidèle à la République et canton de Genève;
+« Je jure ou je promets solennellement :
+d’être fidèle à la République et canton de Genève;
 d’obéir aux tribunaux et d’exécuter scrupuleusement, avec promptitude, sans user de surprise ni de vexation, les ordres qui me seront donnés;
 d’observer une stricte impartialité dans l’exécution des mandats qui me seront confiés;
 de me conformer exactement aux lois et aux règlements dans l’exercice de mes fonctions. »
@@ -72,7 +74,7 @@ e) de 3 membres et de 3 suppléants désignés par le Conseil d’Etat.
 2 La composition de la commission est fixée par arrêté du Conseil d’Etat.
 Art. 9 Organisation
 1 La commission est présidée par le procureur général ou par le magistrat désigné par lui.
-2 Son secrétariat est assuré par le département de la sécurité (2).
+2 Son secrétariat est assuré par le département de la sécurité et de l’économie (3).
 Art. 10 Compétences
 1 La commission statue sur tout manquement aux devoirs professionnels.
 2 Elle organise et évalue l’examen prévu à l’article 4, lettre d.
@@ -90,6 +92,7 @@ Chapitre IV Dispositions finales et transitoires
 Art. 13 Dispositions d'application
 Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la présente loi.
 Art. 14 Entrée en vigueur
+
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 RSG
@@ -110,10 +113,13 @@ Entrée en vigueur
 
 27.05.2011
 03.09.2012
+15.05.2014
 
 27.09.2011
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n.t. : 10/3, 12/2
 2. n.t. : rectification selon 7C/1, B 2 05 (2/3, 9/2)
+3. n.t. : rectification selon 7C/1, B 2 05 (2/3, 9/2)
