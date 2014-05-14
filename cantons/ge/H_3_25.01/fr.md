@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 3 25.01"
 title: "Règlement d’application de la loi sur l’Aéroport international de Genève"
 lang: "fr"
-version: "2012-12-05"
-source: "https://www.lexfind.ch/tolv/176047/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/176049/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31473"
 format: "pdf"
 ---
@@ -24,9 +24,8 @@ vu la loi sur l’Aéroport international de Genève, du 10 juin 1993 (ci-après
 arrête :
 
 Chapitre I Généralités
-Art. 1 Surveillance
-Conformément à l’article 5 de la loi, l’établissement est placé sous la haute surveillance et le contrôle du Conseil d’Etat qui délègue à cet effet le département de la solidarité et de
-l’emploi. (2)
+Art. 1 (6) Surveillance
+Conformément à l’article 8 de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, l’établissement est placé sous la surveillance du Conseil d’Etat.
 Art. 2 Droit de superficie
 1 Tout nouveau droit de superficie accordé par l’Etat de Genève dans le périmètre de la zone aéroportuaire doit être en relation avec la mission de l’établissement, au sens de l’article 2
 de la loi.
@@ -37,13 +36,11 @@ a) un règlement d’exploitation aéronautique;
 b) un règlement général sur l’organisation de l’aéroport;
 c) un règlement interne sur le fonctionnement de l’établissement;
 d) le statut du personnel, après concertation avec la commission consultative du personnel.
-Art. 4 Mode d’élection des représentants du personnel du conseil d’administration
-1 Le scrutin destiné à élire les 2 représentants du personnel au sein du conseil d’administration se déroule conformément aux dispositions prévues à l’article 7, alinéas 3 à 5, de la loi.
-2 L'établissement organise ce scrutin. Le service des votations et élections peut collaborer, contre rémunération, au dépouillement du scrutin. (4)
+Art. 4 (6)
 
 Chapitre II Commission consultative pour la lutte contre les nuisances dues au trafic aérien
-Art. 5 (4) Mandat des membres de la commission
-Le renouvellement de la commission intervient le 1 er juin de l'année qui suit celle du renouvellement du Grand Conseil et du Conseil d'Etat.
+Art. 5 (6) Mandat des membres de la commission
+Le renouvellement de la commission intervient le 1 er décembre de l’année du renouvellement du Grand Conseil et du Conseil d’Etat.
 Art. 6 Démission et vacance des membres
 En cas de démission ou de vacance des membres, il est procédé à leur remplacement conformément à la procédure prévue à l’article 25, alinéa 2, de la loi.
 Art. 7 Séances
@@ -99,14 +96,17 @@ Entrée en vigueur
 30.05.2006
 10.03.2010
 28.11.2012
+15.05.2014
 
 15.12.1994
 30.05.2006
 01.06.2010
 05.12.2012
+15.05.2014
 
 Modifications :
 1. a. : 14
 2. n.t. : rectification selon 7C/1, B 2 05 (1, 4/2)
 3. a. : 10
 4. n.t. : 4/2, 5
+5. n.t. : rectification selon 7C/1, B 2 05 (1)
