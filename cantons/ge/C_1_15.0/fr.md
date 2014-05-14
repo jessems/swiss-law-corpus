@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 15.0"
 title: "Loi autorisant le Conseil d’Etat à adhérer à l’accord intercantonal sur la reconnaissance des diplômes de fin d’études"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/172016/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/172017/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31099"
 format: "pdf"
 ---
@@ -33,7 +33,7 @@ Art. 2 (2) Exécution
 1 Le Conseil d’Etat ainsi que les départements dans l’exercice des compétences que leur confèrent les lois et règlements sont chargés de l’exécution de l’accord dont le texte est
 annexé à la présente loi.
 2 La conseillère ou le conseiller d’Etat chargé du département de l’instruction publique, de la culture et du sport (5), respectivement la conseillère ou le conseiller d’Etat chargé du
-département des affaires régionales, de l’économie et de la santé(5), exerce le droit que lui attribue l’article 4, respectivement 5, de l’accord.
+département de l’emploi, des affaires sociales et de la santé(6), exerce le droit que lui attribue l’article 4, respectivement 5, de l’accord.
 Art. 3 (2) Rapport d’évaluation
 Le Conseil d’Etat dépose, d’ici le 1 er janvier 2010, un rapport d’évaluation de sa participation au présent accord.
 Art. 3A (3) Infractions pénales
@@ -65,6 +65,7 @@ de fin d’études
 17.11.2006
 27.08.2009
 18.05.2010
+15.05.2014
 
 01.01.1995
 30.05.2006
@@ -72,6 +73,7 @@ de fin d’études
 27.01.2007
 01.01.2011
 18.05.2010
+15.05.2014
 
 Modifications et commentaire :
 a. ad 3 : (modification à une autre loi)
@@ -80,3 +82,4 @@ a. ad 3 : (modification à une autre loi)
 3. n. : 3A
 4. n.t. : 3A/2
 5. n.t. : rectification selon 7C/1, B 2 05 (2/2, 3A/1)
+6. n.t. : rectification selon 7C/1, B 2 05 (2/2)
