@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 36"
 title: "Loi en faveur du développement de l’économie et de l’emploi"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/173259/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/173260/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31223"
 format: "pdf"
 ---
@@ -99,8 +99,8 @@ c) 7 experts concernés par la problématique du développement économique dont
 se faire assister d’autres personnes en fonction des objets qu’il aborde.(8)
 Périodicité
 
-4 Le conseil se réunit au moins une fois par trimestre sur convocation et sous la présidence du conseiller d’Etat chargé du département des affaires régionales, de l’économie et de la
-santé(7) ou du suppléant qu’il désigne. 5 membres peuvent en tout temps réclamer la réunion extraordinaire du conseil sur la base d’un ordre du jour qu’ils proposent. (8)
+4 Le conseil se réunit au moins une fois par trimestre sur convocation et sous la présidence du conseiller d’Etat chargé du département de la sécurité et de l’économie (10) ou du
+suppléant qu’il désigne. 5 membres peuvent en tout temps réclamer la réunion extraordinaire du conseil sur la base d’un ordre du jour qu’ils proposent.(8)
 Art. 7 Information
 1 Chaque année, le Conseil d’Etat fournit un rapport au Grand Conseil portant notamment sur les objets suivants :
 a) l’évolution globale de l’économie du canton;
@@ -178,12 +178,16 @@ Entrée en vigueur
 11.11.2008
 18.05.2010
 02.07.2010
-29.06.2012
 
 11.11.2008
 18.05.2010
 31.08.2010
+
+29.06.2012
+15.05.2014
+
 01.01.2013
+15.05.2014
 
 Modifications :
 1. n.t. : 9
@@ -195,5 +199,7 @@ n.t. : 4/2, 5, 7/1c;
 a. : 4/3 (d. : 4/4-5 >> 4/3-4), chap. III, 8
 6. n.t. : rectification selon 7C/1, B 2 05 (6/4)
 7. n.t. : rectification selon 7C/1, B 2 05 (6/5)
-8. n.t. : 6/2 phr.1; a. : 6/3 (d. : 6/4-5 >> 6/3-4)
+8. n.t. : 6/2 phr.1; a. : 6/3 (d. : 6/4-5 >>
+6/3-4)
 9. n.t. : 5/1
+10. n.t. : rectification selon 7C/1, B 2 05 (6/4)
