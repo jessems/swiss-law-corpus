@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 40"
 title: "Loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités"
 lang: "fr"
-version: "2013-11-11"
-source: "https://www.lexfind.ch/tolv/173516/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/173517/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31245"
 format: "pdf"
 ---
@@ -28,11 +28,10 @@ Chapitre I(15) Plans localisés de quartier
 Art. 1 (20) Développement normal
 1 En vue d’assurer le développement normal des voies de communication et l’aménagement des quartiers ou localités dans les zones ordinaires, le Conseil d’Etat peut, au fur et à
 mesure des besoins, adopter, modifier ou abroger des plans localisés de quartier.
-Elaboration du projet de plan localisé de quartier par le département de l’urbanisme (40)
+Elaboration du projet de plan localisé de quartier par le département de l’aménagement, du logement et de l’énergie (43)
 
-2 A cet effet, un projet de plan localisé de quartier est élaboré par le département de l’urbanisme (40) (ci-après : département) de sa propre initiative ou sur demande du Conseil d’Etat
-ou d’une commune; il est mis au point par le département, en collaboration avec la commune et la commission d’urbanisme, sur la base d’un avant-projet étudié par le département, la
-commune ou des particuliers.
+2 A cet effet, un projet de plan localisé de quartier est élaboré par le département de l’aménagement, du logement et de l’énergie (43) (ci-après : département) de sa propre initiative ou
+sur demande du Conseil d’Etat ou d’une commune; il est mis au point par le département, en collaboration avec la commune et la commission d’urbanisme, sur la base d’un avantprojet étudié par le département, la commune ou des particuliers.
 Elaboration du projet de plan localisé de quartier par la commune
 
 3 Les communes peuvent également solliciter en tout temps du Conseil d’Etat l’adoption, la modification ou l’abrogation d’un plan localisé de quartier concernant leur territoire. A cet
@@ -449,10 +448,12 @@ Entrée en vigueur
 03.09.2012
 11.10.2012
 11.11.2013
+15.05.2014
 
 03.09.2012
 01.01.2013
 11.11.2013
+15.05.2014
 
 Modifications :
 1. n. : 1bis, 4/2 phr. 2; n.t. : chap. V, 33
@@ -471,7 +472,7 @@ Création du RSG
 13. n.t. : 3, 5/4
 14. n. : chap. IIA (15A-15F)
 15. n. : 15G;
-n.t. : chap. I, 1-6, 9, chap. IIA, 15A, 15C-15D, 15F, 16, 17/1-2, 18, 19/1, 31, 33/1, 34, 39;
+n.t. : chap. I, 1-6, 9, chap. IIA, 15A, 15C‑15D, 15F, 16, 17/1-2, 18, 19/1, 31, 33/1, 34, 39;
 a. : 7-8, 10
 16. n.t. : 2/1, 20/3, 23
 17. n.t. : 5/7
@@ -500,6 +501,8 @@ n.t. : 3/3, 3/11-12
 38. n. : 2, 4
 39. n.t. : rectification selon 7C/1, B 2 05
 (3/6, 9)
-40. n.t. : rectification selon 7C/1, B 2 05 (1/2)
+40. n.t. : rectification selon 7C/1, B 2 05 (1/2 (sous-note))
 41. n.t. : 21/2
 42. n.t. : rectification selon 7C/1, B 2 05 (35/2)
+43. n.t. : rectification selon 7C/1, B 2 05
+(1/2 (sous-note), 1/2)
