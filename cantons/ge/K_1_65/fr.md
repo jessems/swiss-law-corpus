@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 65"
 title: "Loi sur les cimetières"
 lang: "fr"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/175106/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/175107/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31386"
 format: "pdf"
 ---
@@ -26,7 +26,8 @@ Art. 1 Propriétés et autorités communales (9)
 3 Les cimetières transfrontaliers déjà utilisés sur territoire étranger au jour de l’entrée en vigueur de la présente disposition peuvent bénéficier, pour leur extension sur le territoire du
 canton, d’une autorisation accordée par le Conseil d’Etat.(6)
 Art. 2 Surveillance(9)
-Tous les lieux de sépulture sont soumis à la surveillance du département de la sécurité (8) (ci-après : département), pour tout ce qui concerne la police des inhumations.
+Tous les lieux de sépulture sont soumis à la surveillance du département de la sécurité et de l’économie (10) (ci-après : département), pour tout ce qui concerne la police des
+inhumations.
 Art. 3 Sépultures extraordinaires (9)
 Aucune inhumation ne peut être faite hors des lieux ordinaires de sépulture sans une autorisation spéciale du Conseil d’Etat.
 Art. 3A (9) Autorisations d'inhumer et d'incinérer (9)
@@ -88,8 +89,8 @@ Art. 8 Inhumations (9)
 1 Les inhumations doivent avoir lieu dans des fosses établies à la suite les unes des autres, dans un ordre régulier et déterminé d’avance, sans aucune distinction de culte ou autre.
 2 Ne sont pas compris dans cette règle :
 a) les dispositions adoptées pour séparer les adultes des enfants et respecter les concessions accordées par l’autorité municipale;
-b) les systèmes de sépulture, tels que caveaux, monuments ou tombeaux, (1) qui peuvent être autorisés par le Conseil d’Etat;
 
+b) les systèmes de sépulture, tels que caveaux, monuments ou tombeaux, (1) qui peuvent être autorisés par le Conseil d’Etat;
 c) les systèmes de sépulture nécessitant une orientation ou un aménagement des fosses différent, qui peuvent être autorisés par le Conseil d’Etat, à l’initiative de la commune
 concernée, dans un ou plusieurs quartiers réservés aux concessions.(6)
 3 Les cimetières, y compris les quartiers visés à l’alinéa 2, lettre c, sont aménagés sans aucune délimitation particulière entre les différents quartiers qui doivent rester libres d’accès à
@@ -155,6 +156,10 @@ L sur les cimetières
 03.09.2012
 01.10.2013
 
+15.05.2014
+
+15.05.2014
+
 Modifications :
 1. n.t. : 8/2b
 Création du RSG
@@ -168,3 +173,4 @@ Création du RSG
 9. n. : 1 (note), 2 (note), 3 (note), 3A (note), 3B (note), 3C (note), 4 (note), ( d. : 4/4-5 >> 4/5-6) 4/4, 4/7, 4A (note), 5 (note), 6 (note), 7 (note), 8 (note), 8/4, 8A,
 9 (note), 9A, 9B, 10 (note), 11 (note);
 n.t. : 3A, 3B, 3C, 6
+10. n.t. : rectification selon 7C/1, B 2 05 (2)
