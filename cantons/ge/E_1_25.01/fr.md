@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 25.01"
 title: "Règlement d’application de la loi sur l’avance et le recouvrement des pensions alimentaires"
 lang: "fr"
-version: "2012-02-01"
-source: "https://www.lexfind.ch/tolv/175322/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/175323/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31409"
 format: "pdf"
 ---
@@ -23,8 +23,8 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur l’avance et le recouvrement des pensions alimentaires, du 22 avril 1977 (ci-après : la loi),
 arrête :
 Art. 1 (8) Organisation
-Le département de la solidarité et de l'emploi, soit pour lui le service cantonal d'avance et de recouvrement des pensions alimentaires (ci-après : service) est chargé de l'application de
-la loi.
+Le département de l'emploi, des affaires sociales et de la santé (13), soit pour lui le service cantonal d'avance et de recouvrement des pensions alimentaires (ci‑après : service), est
+chargé de l'application de la loi.
 Art. 2 Conditions de domicile
 1 Pour obtenir l’intervention du service, le créancier doit être domicilié ou résider de façon permanente dans le canton.
 2 Le service peut également intervenir, à l’exclusion de versements d’avances, dans le cas où le débiteur est domicilié ou réside de façon permanente dans le canton.
@@ -74,8 +74,13 @@ c) document ou attestation spécifique, par document
 10 F
 
 d) relevé de compte :
-1° par relevé portant sur une période à compter du 1 er janvier 2003 20 F
-2° par relevé comprenant une période antérieure au 1 er janvier 2003 40 F
+1° par relevé portant sur une période à compter du 1 er janvier 2003
+
+20 F
+
+2° par relevé comprenant une période antérieure au 1 er janvier 2003
+
+40 F
 
 Art. 9 Représentant légal
 Le représentant légal visé par l’article 11A de la loi est celui qui assume une obligation légale d’entretien.
@@ -119,6 +124,7 @@ Entrée en vigueur
 07.09.2009
 21.09.2011
 25.01.2012
+15.05.2014
 
 01.01.1988
 01.01.1989
@@ -132,6 +138,7 @@ Entrée en vigueur
 15.09.2009
 29.09.2011
 01.02.2012
+15.05.2014
 
 Modifications :
 1. n.t. : 4/1, 5/1-2
@@ -146,3 +153,4 @@ Modifications :
 10. n. : 8A
 11. n.t. : 6
 12. n. : 7/2
+13. n.t. : rectification selon 7C/1, B 2 05 (1)
