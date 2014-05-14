@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.01"
 title: "Règlement d'application de la loi sur la police"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/179327/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/179328/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31799"
 format: "pdf"
 ---
@@ -24,8 +24,8 @@ arrête :
 
 Chapitre I Délégation de compétences
 Art. 1 Délégation de compétences
-1 Le chef du département de la sécurité (8) (ci-après : département) est habilité à exercer les compétences énoncées aux articles 26, alinéa 2, 26C, alinéa 2, 35A, alinéa 2, 42, alinéa 3,
-et 43, alinéa 2, de la loi.
+1 Le chef du département de la sécurité et de l’économie (9) (ci-après : département) est habilité à exercer les compétences énoncées aux articles 26, alinéa 2, 26C, alinéa 2, 35A,
+alinéa 2, 42, alinéa 3, et 43, alinéa 2, de la loi.
 2 La délégation de compétences de l’alinéa 1 ne s’étend pas aux fonctions de chef de la police, chef de la police adjoint, chef de la police judiciaire, commandant de la gendarmerie,
 chef de la police de la sécurité internationale, chef des services généraux.
 
@@ -166,6 +166,7 @@ Entrée en vigueur
 31.08.2010
 02.03.2011
 03.09.2012
+15.05.2014
 
 27.11.2008
 01.01.2010
@@ -175,6 +176,7 @@ Entrée en vigueur
 31.08.2010
 15.03.2011
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n.t. : 17/5, 17/6
@@ -185,3 +187,4 @@ Modifications :
 6. n.t. : rectification selon 7C/1, B 2 05 (10/1)
 7. n. : 9/6, 9/7; n.t. : 9/3, 9/5
 8. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+9. n.t. : rectification selon 7C/1, B 2 05 (1/1)
