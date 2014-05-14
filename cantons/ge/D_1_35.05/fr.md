@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 35.05"
 title: "Règlement relatif à la répartition du produit des amendes"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/175350/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/175352/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31412"
 format: "pdf"
 ---
@@ -28,8 +28,8 @@ est opéré par la police revient à l’Etat;(8)
 b) l’Etat et les communes versent au fonds piscicole un tiers du produit des amendes pour infractions aux lois et règlements sur la pêche et sur la chasse; (8)
 c) le produit des amendes relatives aux infractions aux lois et règlements cantonaux et fédéraux concernant la police des forêts est versé au fonds forestier cantonal;
 d) le produit des amendes infligées par le service de la consommation et des affaires vétérinaires pour infractions à l’ordonnance sur le contrôle des viandes, du 11 octobre 1957,
-et au règlement sur le contrôle des viandes, du 6 février 1991, perçu par le département des affaires régionales, de l’économie et de la santé(11) ou le département de la
-sécurité(12), est versé au fonds cantonal créé par la loi sur le fonds cantonal des épizooties, du 18 juin 1938. (7)
+et au règlement sur le contrôle des viandes, du 6 février 1991, perçu par le département de l’emploi, des affaires sociales et de la santé(13) ou le département de la sécurité et
+de l’économie (13), est versé au fonds cantonal créé par la loi sur le fonds cantonal des épizooties, du 18 juin 1938. (7)
 
 RSG
 
@@ -71,15 +71,17 @@ Entrée en vigueur
 28.02.2006
 18.05.2010
 03.09.2012
+15.05.2014
 
 01.01.1994
 28.02.2006
 18.05.2010
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n.t. : intitulé du règlement
-Création du RSG
+Création du rs/GE
 2. n.t. : article unique/1d
 3. a. : article unique/2
 4. n.t. : article unique/d
@@ -92,3 +94,4 @@ article unique/a-b
 10. n.t. : rectification selon 7C/1, B 2 05 (article unique/d)
 11. n.t. : rectification selon 7C/1, B 2 05 (article unique/d)
 12. n.t. : rectification selon 7C/1, B 2 05 (article unique/d)
+13. n.t. : rectification selon 7C/1, B 2 05 (article unique/d)
