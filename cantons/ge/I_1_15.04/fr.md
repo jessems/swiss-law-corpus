@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 15.04"
 title: "Règlement sur le secteur de la métrologie du service du commerce"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/176101/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/176102/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31477"
 format: "pdf"
 ---
@@ -21,18 +21,18 @@ du 17 octobre 2007
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur la métrologie, du 9 juin 1977;
-vu l'ordonnance sur les tâches et les compétences des cantons en matière de métrologie, du 15 février 2006;
-vu l'ordonnance sur les instruments de mesure, du 15 février 2006;
-vu l'ordonnance sur le mesurage et la déclaration de quantité des marchandises mesurables dans les transactions commerciales (ordonnance sur les déclarations), du 8 juin 1998;
-vu l'ordonnance sur les émoluments de vérification et de contrôle en métrologie (ordonnance sur les émoluments de vérification), du 23 novembre 2005,
+vu l'ordonnance fédérale sur les tâches et les compétences des cantons en matière de métrologie, du 15 février 2006;
+vu l'ordonnance fédérale sur les instruments de mesure, du 15 février 2006;
+vu l'ordonnance fédérale sur le mesurage et la déclaration de quantité des marchandises mesurables dans les transactions commerciales (ordonnance fédérale sur les déclarations),
+du 8 juin 1998;
+vu l'ordonnance fédérale sur les émoluments de vérification et de contrôle en métrologie (ordonnance fédérale sur les émoluments de vérification), du 23 novembre 2005,
 arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorités compétentes
 1 Le canton forme un seul arrondissement de vérification des poids et mesures, confié au secteur de la métrologie.
 2 Le secteur de la métrologie est dirigé par une personne titulaire du diplôme fédéral de « vérificateur diplômé ».
-3 Le secteur de la métrologie est rattaché au service du commerce, agissant comme autorité de surveillance et qui dépend du département des affaires régionales, de l'économie et de
-la santé(1).
+3 Le secteur de la métrologie est rattaché au service du commerce, agissant comme autorité de surveillance et qui dépend du département de la sécurité et de l'économie (2).
 Art. 2 Attributions
 Les attributions du secteur de la métrologie sont fixées et définies par les lois, ordonnances et règlements relatifs à la surveillance et au contrôle des poids et mesures en usage dans le
 commerce.
@@ -41,7 +41,7 @@ Les autorités municipales et les organes de la police doivent seconder les vér
 
 Chapitre II Emoluments
 Art. 4 Généralités
-Le secteur de la métrologie perçoit les émoluments prévus dans l'annexe de l'ordonnance sur les émoluments de vérification, du 23 novembre 2005.
+Le secteur de la métrologie perçoit les émoluments prévus dans l'annexe de l'ordonnance fédérale sur les émoluments de vérification, du 23 novembre 2005.
 Art. 5 Autres émoluments
 Le secteur de la métrologie est autorisé en outre à percevoir les émoluments suivants :
 a) déplacement, dans tout le canton, en vue de la vérification :
@@ -205,8 +205,11 @@ Entrée en vigueur
 01.12.2007
 
 18.05.2010
+15.05.2014
 
 18.05.2010
+15.05.2014
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1/3)
+2. n.t. : rectification selon 7C/1, B 2 05 (1/3)
