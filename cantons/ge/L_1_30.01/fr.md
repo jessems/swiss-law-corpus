@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 30.01"
 title: "Règlement d’application de la loi d’application de la loi fédérale sur l’aménagement du territoire"
 lang: "fr"
-version: "2013-06-05"
-source: "https://www.lexfind.ch/tolv/176999/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/177000/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31559"
 format: "pdf"
 ---
@@ -31,28 +31,28 @@ Art. 1 (6) Fonds de compensation
 a) 50% pour les équipements communaux;
 b) 50% pour le fonds de compensation agricole créé par la loi sur la promotion de l’agriculture, du 21 octobre 2004.
 Sont réservées les indemnités à verser en application de l’article 30F de la loi.
-2 Le département de l'urbanisme gère le fonds de compensation de l’article 30D de la loi et établit à l’attention du Conseil d’Etat le rapport que ce dernier doit présenter au Grand
-Conseil, à la fin de chaque législature, conformément à l’article 30D, alinéa 4, de la loi.
+2 Le département de l’aménagement, du logement et de l’énergie (10) (ci‑après : département) gère le fonds de compensation de l’article 30D de la loi et établit à l’attention du Conseil
+d’Etat le rapport que ce dernier doit présenter au Grand Conseil, à la fin de chaque législature, conformément à l’article 30D, alinéa 4, de la loi.
 3 Par équipements communaux au sens de l’article 30D, alinéa 1, lettre a, de la loi et de l’alinéa 1, lettre a, du présent article, il faut entendre toutes les constructions et installations à la
 charge des communes suite à l’adoption d’une mesure d’aménagement, notamment les infrastructures de quartier liées à la petite enfance et aux écoles primaires, à l’activité
 socioculturelle ou à celle des associations locales, ainsi que celles liées à l’aménagement d’espaces et de parcs publics intégrant la nature en ville, y compris les terrains nécessaires à
 cet effet, à l’exclusion des équipements de base du quartier, au sens de l’article 19 de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979.
 Art. 2 (6) Commission d’attribution du fonds de compensation
 1 La commission d’attribution du fonds de compensation (ci-après : la commission) est composée de 3 membres, nommés par le Conseil d’Etat, et comprend :
-a) 1 représentant de l’office de l’urbanisme du département de l'urbanisme, qui la préside;
-b) 1 représentant du service de surveillance des communes du département de l’intérieur, de la mobilité et de l'environnement;
+a) 1 représentant de l’office de l’urbanisme du département (10), qui la préside;
+b) 1 représentant du service de surveillance des communes du département présidentiel (10);
 c) 1 représentant de l’Association des communes genevoises.
 2 La commission se réunit en fonction des besoins.
-3 Elle est chargée, après étude, de rendre un préavis sur l’attribution, par le département de l'urbanisme, des montants du fonds de compensation destinés au financement des frais
+3 Elle est chargée, après étude, de rendre un préavis sur l’attribution, par le département (10), des montants du fonds de compensation destinés au financement des frais
 d’équipements communaux visés à l’article 30D, alinéa 1, lettre a, de la loi en fonction des demandes qui lui sont soumises.
 4 Elle élabore des directives fixant les principes d’octroi de ces financements et consulte à ce propos l'Association des communes genevoises.
 5 Elle tient un procès-verbal de ses séances et son secrétariat est assuré par l’office de l’urbanisme.
 
 Section 2(6) Taxe sur la plus-value
 Art. 3 (9) Taxation
-Le département des finances est compétent pour procéder à la taxation prévue à l’article 30J de la loi, ainsi que pour requérir à l'office du registre foncier les mentions relatives aux
-décisions de taxation entrées en force. Il fonde notamment ses décisions sur la base des indications pertinentes en matière de mesures d’aménagement du territoire que lui fournit
-régulièrement le département de l'urbanisme.
+Le département des finances est compétent pour procéder à la taxation prévue à l’article 30J de la loi, ainsi que pour requérir à l'office du registre foncier et de la mensuration
+officielle(10) les mentions relatives aux décisions de taxation entrées en force. Il fonde notamment ses décisions sur la base des indications pertinentes en matière de mesures
+d’aménagement du territoire que lui fournit régulièrement le département (10).
 Art. 3A (8) Exonération
 L'Etat et les communes sont exonérés de la taxe prévue par l’article 30J de la loi.
 Art. 4 (6) Révision
@@ -62,8 +62,8 @@ provoquer une différence de valeur du terrain égale ou supérieure à 100 000 
 taxation.
 Art. 5 (9) Obligations de l’aliénateur
 Le propriétaire qui aliène un bien-fonds qui fait l’objet d’une décision de taxation est tenu d'en aviser immédiatement le département des finances, au plus tard lors du dépôt de l'acte à
-l'office du registre foncier. Il lui communique simultanément une copie certifiée conforme de cet acte. La notion d’aliénation au sens de l’article 30K de la loi est définie par l’article 80,
-alinéa 4, de la loi générale sur les contributions publiques, du 9 novembre 1887, applicable par analogie.
+l'office du registre foncier et de la mensuration officielle (10). Il lui communique simultanément une copie certifiée conforme de cet acte. La notion d’aliénation au sens de l’article 30K de
+la loi est définie par l’article 80, alinéa 4, de la loi générale sur les contributions publiques, du 9 novembre 1887, applicable par analogie.
 Art. 6 (6) Adaptation du montant de la taxe
 1 L’adaptation prévue à l’article 30I de la loi est calculée en fonction de l’évolution de l’indice suisse des prix à la consommation (base décembre 2010 = 100).
 2 Le calcul tient compte de l’indice du mois au cours duquel le bordereau de taxation initial a été notifié (indice de référence), et de l’indice du troisième mois qui précède celui au cours
@@ -78,8 +78,8 @@ Chapitre II(6) Surfaces d’assolement
 Art. 8 (6) Plan
 Un plan fixant le relevé des surfaces d’assolement du canton est établi en conformité aux articles 26 à 30 de l’ordonnance fédérale sur l’aménagement du territoire, du 20 juin 2000.
 Art. 9 (6) Procédure
-1 Le projet de plan fixant le relevé des surfaces d’assolement est dressé par le département de l’urbanisme (7) (ci-après : département). Il est soumis à une enquête publique de 30
-jours annoncée par voie de publication dans la Feuille d’avis officielle et d’affichage dans les communes concernées.
+1 Le projet de plan fixant le relevé des surfaces d’assolement est dressé par le département (10). Il est soumis à une enquête publique de 30 jours annoncée par voie de publication
+dans la Feuille d’avis officielle et d’affichage dans les communes concernées.
 Enquête publique
 
 2 Pendant la durée de l’enquête publique, toute personne intéressée peut prendre connaissance du projet de plan des surfaces d’assolement à la mairie ou au département et adresser
@@ -123,6 +123,7 @@ Entrée en vigueur
 03.09.2012
 19.12.2012
 29.05.2013
+15.05.2014
 
 25.09.1993
 01.01.1994
@@ -133,6 +134,7 @@ Entrée en vigueur
 03.09.2012
 29.12.2012
 05.06.2013
+15.05.2014
 
 Modifications :
 1. n.t. : 2
@@ -144,3 +146,4 @@ Modifications :
 7. n.t. : rectification selon 7C/1, B 2 05 (9/1)
 8. n. : 3A
 9. n.t. : 3, 5
+10. n.t. : rectification selon 7C/1, B 2 05 (1/2, 2/1a, 2/1b, 2/3, 3, 5, 9/1)
