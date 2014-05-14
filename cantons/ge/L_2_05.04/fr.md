@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 05.04"
 title: "Règlement sur l'utilisation des eaux superficielles et souterraines"
 lang: "fr"
-version: "2013-05-29"
-source: "https://www.lexfind.ch/tolv/176245/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/176246/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31496"
 format: "pdf"
 ---
@@ -26,8 +26,8 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 (2) Autorité compétente
-Le département de l'intérieur, de la mobilité et de l'environnement (ci-après : département) est compétent en matière d'eau superficielle (notamment lac, cours d'eau, étangs et réseaux
-de drainage) et d'eau souterraine (nappes d'eau superficielles et profondes).
+Le département de l’environnement, des transports et de l’agriculture (3) (ci‑après : département) est compétent en matière d'eau superficielle (notamment lac, cours d'eau, étangs et
+réseaux de drainage) et d'eau souterraine (nappes d'eau superficielles et profondes).
 Art. 2 (2) Requête obligatoire
 1 Nul ne peut procéder au pompage, au captage et à la dérivation de l'eau dans les eaux superficielles ou souterraines du domaine public ou privé sans avoir adressé une requête
 auprès du département et obtenu une autorisation ou une concession.
@@ -209,10 +209,13 @@ Entrée en vigueur
 
 14.12.2011
 22.05.2013
+15.05.2014
 
 01.01.2012
 29.05.2013
+15.05.2014
 
 Modifications :
 1. n.t. : 23/1b
 2. n.t. : 1, 2, 3, 5/3, 6/2, 7/2, 8/1, 8/2, 8/4, 9/2, 10, 18/1, 27, 28, 29/1
+3. n.t. : rectification selon 7C/1, B 2 05 (1)
