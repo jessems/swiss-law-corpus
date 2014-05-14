@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 3 05.01"
 title: "Règlement d’application de la loi sur les mines"
 lang: "fr"
-version: "2013-07-03"
-source: "https://www.lexfind.ch/tolv/171003/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/171005/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30999"
 format: "pdf"
 ---
@@ -103,10 +103,10 @@ b) s’il s’agit d’une société, la demande doit être accompagnée des sta
 souscripteurs du capital social et des actionnaires ou sociétaires lorsqu’il s’agit d’une société anonyme ou coopérative;
 c) l’indication détaillée des substances pour lesquelles le permis est demandé;
 d) un plan au 1/10 000 e et un extrait de la carte au 1/25 000 e (Atlas topographique suisse) indiquant la zone pour laquelle le permis est demandé;
-e) un plan cadastral établi par un ingénieur-géomètre officiel ou par le service de la mensuration officielle (9).(7) Ce plan ne doit pas avoir plus d’une année de date; il indique
-l’emplacement du chantier d’une manière aussi détaillée que possible;(3)
+e) un plan cadastral établi par un ingénieur-géomètre officiel ou par l’office du registre foncier et de la mensuration officielle (13). Ce plan ne doit pas avoir plus d’une année de
+date; il indique l’emplacement du chantier d’une manière aussi détaillée que possible;(3)
 f) le programme détaillé des travaux envisagés.
-2 Tout changement au programme des travaux fait l’objet d’une requête complémentaire préalable au département, accompagnée du plan cadastral ci-dessus. Le département peut
+2 Tout changement au programme des travaux fait l’objet d’une requête complémentaire préalable au département, accompagnée du plan cadastral ci‑dessus. Le département peut
 ajourner l’examen de toute requête incomplète jusqu’à ce que la totalité des renseignements demandés lui soit fournie.
 Art. 19 Accès aux parcelles d'autrui(12)
 1 Le permis d’exploration ne confère pas au bénéficiaire le droit de pénétrer ou de travailler sur la propriété d’autrui. Le bénéficiaire doit obtenir préalablement les autorisations
@@ -412,6 +412,7 @@ Modifications :
 (note), 35 (note), 36 (note), 37 (note), 38 (note), 39 (note), 40 (note), 41 (note), 42 (note), 43 (note), 44 (note), 45 (note), 46 (note), 47 (note), 48 (note), 49 (note), 50 (note),
 51 (note), 52 (note), 53 (note), 54 (note), 55 (note), 56 (note), 57 (note), 58 (note), 59 (note), 60 (note), 61 (note), 62 (note), 63 (note), (d. : titre III >> titre IV) titre III, ( d. : 6466 >> 77-79) 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77 (note), 78 (note), 79 (note), 80;
 n.t. : 10/2, 11, 44, 77
+13. n.t. : rectification selon 7C/1, B 2 05 (18/1e)
 
 22.04.1969 29.04.1969
 01.06.1971 21.06.1971
@@ -425,3 +426,5 @@ n.t. : 10/2, 11, 44, 77
 18.05.2010 18.05.2010
 01.01.2011 01.01.2011
 26.06.2013 03.07.2013
+
+15.05.2014 15.05.2014
