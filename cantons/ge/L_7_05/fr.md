@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 7 05"
 title: "Loi sur l’expropriation pour cause d’utilité publique"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/177717/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/177718/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31630"
 format: "pdf"
 ---
@@ -188,7 +188,8 @@ procéder à l’estimation des indemnités d’expropriation, notamment lorsqu�
 
 Art. 25 Examen du projet par le Conseil d’Etat
 1 Le projet est soumis au Conseil d’Etat :
-a) par le département de l’urbanisme (26) (ci-après : département), en ce qui concerne les travaux ou opérations d’aménagement qui sont dans l’intérêt de l’Etat;
+a) par le département de l’aménagement, du logement et de l’énergie (28) (ci‑après : département), en ce qui concerne les travaux ou opérations d’aménagement qui sont dans
+l’intérêt de l’Etat;
 b) par le département, en ce qui concerne les travaux ou opérations d’aménagement qui sont dans l’intérêt d’une commune, à la requête de la commune intéressée, à moins
 qu’une loi n’en dispose autrement;
 c) par le cessionnaire, dans le cas prévu par l’article 5.
@@ -266,6 +267,7 @@ Art. 45A(10) Parties
 1 L’Etat n’est pas partie à la procédure d’estimation des droits expropriés dans l’intérêt d’autrui. Il peut cependant assister aux audiences à titre consultatif.
 2 Le greffe du tribunal (25) communique au département copie des décisions finales rendues.
 Art. 46 Conciliation
+
 Essai préalable
 
 1 Après avoir pris connaissance du dossier, le tribunal (25) convoque les parties en audience de conciliation.
@@ -343,8 +345,8 @@ titre consultatif. Le bénéficiaire du droit d’expropriation a qualité de pa
 Art. 71(7) Conséquence
 1 Dans tous les cas où la chambre administrative de la Cour de justice (24) prononce l’annulation d’un arrêté du Conseil d’Etat décrétant l’expropriation, cette annulation entraîne celle
 de toutes les conséquences de cet arrêté.
-2 Si l’annulation n’est demandée que par un recourant ou si l’arrêté du Conseil d’Etat ne vise qu’un recourant, alors que la même opération comprend plusieurs immeubles appartenant
 
+2 Si l’annulation n’est demandée que par un recourant ou si l’arrêté du Conseil d’Etat ne vise qu’un recourant, alors que la même opération comprend plusieurs immeubles appartenant
 à des propriétaires différents, l’annulation prononcée par la chambre administrative de la Cour de justice(24) s’étend néanmoins à l’ensemble de l’opération.
 [Art. 72, 73] (5)
 Art. 74(7)
@@ -427,8 +429,8 @@ pas que tous les titulaires de droits réels restreints consentent au paiement e
 du montant de l’indemnité, conformément aux articles 96 à 100 de la loi fédérale sur l’expropriation du 20 juin 1930.
 Art. 84 Mise à jour du registre foncier et des titres
 1 Après avoir procédé à la répartition, le conservateur du registre foncier pourvoit aux modifications et radiations nécessaires au registre foncier, à la rectification ou à l’annulation des
-titres de gage.
 
+titres de gage.
 2 Si un titre de gage n’est pas produit, les modifications et radiations sont néanmoins opérées au registre foncier et portées à la connaissance des intéressés par une publication et de
 plus, pour ceux dont les noms et le domicile sont connus, par lettre recommandée. Avis est donné aux intéressés que l’aliénation ou la mise en gage du titre sans indication du
 découvert les expose à des sanctions pénales.
@@ -539,6 +541,8 @@ a. : 35, 36/2, 36/3, 36/4, 37, 38, 39, 40, 41, 42, 48, 49, 56, 61
 03.09.2012
 27. n.t. : 22A/3
 11.10.2012
+28. n.t. : rectification selon 7C/1, B 2 05 (25/1a)
+15.05.2014
 
 15.08.1958
 01.04.1959
@@ -573,3 +577,4 @@ Modifications :
 
 03.09.2012
 01.01.2013
+15.05.2014
