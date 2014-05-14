@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 09"
 title: "Loi sur le commerce d’objets usagés ou de seconde main"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/172542/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/172543/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31152"
 format: "pdf"
 ---
@@ -31,8 +31,8 @@ b) la participation à des foires ou à des activités caritatives temporaires.
 Art. 3 Dispositions réservées
 Les dispositions de la législation sur les armes et les métaux précieux sont réservées.
 Art. 4 Autorisation préalable
-1 Le commerce professionnel, à titre principal ou accessoire, d’objets usagés ou de seconde main est soumis à l’autorisation préalable du département des affaires régionales, de
-l'économie et de la santé(6) (ci-après : département).
+1 Le commerce professionnel, à titre principal ou accessoire, d’objets usagés ou de seconde main est soumis à l’autorisation préalable du département de la sécurité et de
+l'économie(7) (ci-après : département).
 Conditions et délivrance
 
 2 L’autorisation est délivrée à condition que le requérant :
@@ -122,6 +122,7 @@ Entrée en vigueur
 30.05.2006
 17.11.2006
 18.05.2010
+15.05.2014
 
 01.09.1993
 25.06.1994
@@ -129,6 +130,7 @@ Entrée en vigueur
 30.05.2006
 27.01.2007
 18.05.2010
+15.05.2014
 
 Modifications :
 1. n.t. : 13/4
@@ -137,3 +139,4 @@ Modifications :
 4. n.t. : rectification selon 7C/1, B 2 05 (4)
 5. a. : 13/3
 6. n.t. : rectification selon 7C/1, B 2 05 (4/1)
+7. n.t. : rectification selon 7C/1, B 2 05 (4/1)
