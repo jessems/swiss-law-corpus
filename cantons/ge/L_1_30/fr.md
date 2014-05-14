@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/172436/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/172437/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31144"
 format: "pdf"
 ---
@@ -36,7 +36,8 @@ sur l’aménagement du territoire.
 d’autre part, des conceptions et plans de la Confédération et du canton de Vaud. Dans la mesure où les solutions adoptées par la France sont compatibles avec les conceptions
 fédérales et les besoins du canton, il en est également tenu compte.
 3 Leurs actions se fondent sur les principes énoncés à l’article 3 de la loi fédérale.
-4 Dans la mesure où une autre autorité n’est pas expressément désignée, le département de l’urbanisme (62) (ci-après : département) est chargé de l’application de la présente loi.
+4 Dans la mesure où une autre autorité n’est pas expressément désignée, le département de l’aménagement, du logement et de l’énergie (66) (ci-après : département) est chargé de
+l’application de la présente loi.
 
 Titre II(35) Planification directrice
 Chapitre I(35) Plan directeur cantonal
@@ -101,8 +102,8 @@ Art. 6 (48) Modification du plan directeur cantonal
 cet effet au Conseil d’Etat.
 2 En cas de modification du plan, la procédure prévue pour son adoption doit être suivie (art. 3 à 5).
 3 Toutefois, si la modification est mineure, le Conseil d’Etat peut statuer sans suivre la procédure visée à l’alinéa 2. Il publie la décision dans la Feuille d’avis officielle et la communique
-pour approbation à l’office fédéral compétent.
 
+pour approbation à l’office fédéral compétent.
 4 Les autorités concernées peuvent toutefois exiger que la procédure complète soit suivie, si elles estiment la modification importante.
 Art. 7 (48) Réexamen
 1 Tous les 10 ans, le plan directeur cantonal est réexaminé intégralement et, au besoin, remanié.
@@ -199,6 +200,7 @@ Art. 12(1) Plans de zones
 a) les zones ordinaires;
 b) les zones de développement;
 c) les zones protégées.
+
 Zones ordinaires
 
 3 Les zones ordinaires ont pour objet de définir l’affectation générale des terrains qu’elles englobent.
@@ -293,8 +295,8 @@ aboutissant au dépôt d’un projet de loi au Grand Conseil.
 Proposition du Grand Conseil
 
 5 Lorsque le Grand Conseil le demande par voie de motion, le département met au point un avant-projet conformément à l’alinéa 2 et en liaison avec la commission d’aménagement du
-canton. Sans retard, le département s’assure de la conformité du projet, sur le plan formel, par rapport aux exigences légales, notamment au plan directeur cantonal, apporte, le cas
 
+canton. Sans retard, le département s’assure de la conformité du projet, sur le plan formel, par rapport aux exigences légales, notamment au plan directeur cantonal, apporte, le cas
 échéant, les adaptations nécessaires après en avoir informé la commission d’aménagement du canton et met l’avant-projet de loi à l’enquête publique, selon la procédure prévue à
 l’article 16. (30)
 Art. 16 Préconsultation
@@ -395,8 +397,8 @@ Plans localisés agricoles
 portant sur des constructions et installations excédant les limites du développement interne, au sens de l’article 16a, alinéa 3, de la loi fédérale, est subordonnée à l’adoption préalable,
 par le Conseil d’Etat, d’un plan localisé agricole destiné à permettre l'édification de telles constructions et installations.(57)
 5 Saisi d'une demande d'autorisation de construire ayant pour objet la réalisation de constructions et installations excédant les limites d’un développement interne, au sens de l’article
-16a, alinéa 3, de la loi fédérale, le département(43) s’assure que cette requête répond sur le plan formel aux exigences légales et porte sur des périmètres désignés à cet effet par le
 
+16a, alinéa 3, de la loi fédérale, le département(43) s’assure que cette requête répond sur le plan formel aux exigences légales et porte sur des périmètres désignés à cet effet par le
 plan directeur cantonal. Dans cette hypothèse et en cas de préavis favorable de la direction générale de l'agriculture (46), le département est tenu d’élaborer, dans les meilleurs délais
 suivant la réception de ce préavis, un projet de plan localisé agricole, lequel est mis à l’enquête publique sans tarder.(57)
 6 Lorsque la surface des constructions et installations projetées est égale ou supérieure à 5 000 m 2 , le plan visé à l’alinéa 5 règle le gabarit, la destination et l’implantation de ces
@@ -482,8 +484,8 @@ a) si l’emplacement de la construction prévue est imposé par sa destination,
 b) si elle ne lèse aucun intérêt prépondérant, notamment du point de vue de la protection de la nature et des sites et du maintien de la surface agricole utile pour l’entreprise
 agricole.
 Art. 27A(36) Changement d’affectation hors de la zone à bâtir ne nécessitant pas de travaux de transformation
-Les changements d’affectation hors de la zone à bâtir ne nécessitant pas de travaux de transformation sont autorisés en application de l'article 24a de la loi fédérale et aux conditions
 
+Les changements d’affectation hors de la zone à bâtir ne nécessitant pas de travaux de transformation sont autorisés en application de l'article 24a de la loi fédérale et aux conditions
 fixées par cette disposition.
 Art. 27B(36) Activités accessoires non agricoles hors de la zone à bâtir
 Les activités accessoires non agricoles hors de la zone à bâtir sont autorisées en application des articles 24b de la loi fédérale et 40 de l’ordonnance fédérale et aux conditions fixées
@@ -574,8 +576,8 @@ a) soit sa décision de renoncer à l’exercice du droit de préemption;
 b) soit sa décision d’acquérir le bien-fonds aux prix et conditions fixés dans l’acte;
 c) soit son offre d’acquérir le bien-fonds aux prix et conditions fixés par elle ou, à défaut, d’acceptation de cette offre;
 d) sa décision de recourir, si les conditions légales sont réunies, à la procédure d’expropriation, conformément à la loi sur l’expropriation pour cause d’utilité publique, du 10 juin
-1933.
 
+1933.
 Remboursement des frais
 
 6 Les droits d’enregistrement de l’acte, les émoluments du registre foncier, les honoraires de notaire relatifs à l’acte et les intérêts courus qui ont été payés par l’acquéreur évincé, par
@@ -598,7 +600,7 @@ b) le fonds de compensation agricole prévu par la loi sur la promotion de l’a
 c) les indemnités versées en application de l’article 30F.
 2 La répartition du produit des taxes perçues entre les bénéficiaires définis aux lettres a et b de l’alinéa 1 est fixée par voie réglementaire après consultation des milieux concernés.
 3 Le fonds de compensation verse à la trésorerie générale de l'Etat de Genève les montants qui, sans la taxation prévue à l'article 30J, auraient été perçus au titre de l'impôt sur les
-bénéfices et gains immobiliers.(64)
+bénéfices et gains immobiliers.(65)
 4 Le Conseil d'Etat présente au Grand Conseil, à la fin de chaque législature, un rapport sur l'utilisation du fonds.
 Art. 30E (51) Avantage
 1 L'augmentation de valeur d'un bien-fonds consécutive à une mesure d’aménagement est réputée avantage majeur constituant une plus-value lorsque celle-ci représente un montant
@@ -610,6 +612,9 @@ Art. 30F(51) Indemnisation
 Art. 30G(51) Assujettissement
 1 Le débiteur de la taxe sur la plus-value résultant d'une mesure d’aménagement au sens de l'article 30E est le propriétaire du bien-fonds au moment de l'adoption de celle-ci.
 2 Lorsque plusieurs personnes sont propriétaires d’un bien-fonds, elles sont solidairement obligées envers l’Etat.
+Exemption
+
+3 L'Etat et les communes sont exemptés de la taxe sur la plus-value. (64)
 Art. 30H(51) Calcul de la plus-value
 1 La plus-value équivaut à la différence de la valeur du bien-fonds, considérée avant et après l’adoption de la mesure d’aménagement au sens de l’article 30E. Elle est calculée sur la
 base des éléments déterminants existant au moment où la mesure d’aménagement est adoptée.
@@ -620,22 +625,22 @@ de l’article 2, alinéa 1, lettre b, de la loi générale sur les zones de dé
 4 Dans le calcul final de la plus-value, une somme de 30 F par m 2 est forfaitairement portée en déduction.
 5 Il est tenu compte, cas échéant, des mesures de compensation simultanées consenties par le débiteur de la taxe sur la plus-value.
 Art. 30I(51) Taux de la taxe
-1 Le taux de la taxe sur la plus-value est de 15%.
+1 Le taux de la taxe sur la plus-value est de 20%. (64)
 2 Le montant de la taxe est adapté à l'indice suisse des prix à la consommation à dater de la notification du bordereau.
 Art. 30J (51) Taxation
 La taxation s’opère sur la base d’un bordereau notifié par le département simultanément à l’adoption de la mesure d’aménagement considérée. En cas d’annulation de la mesure
 d’aménagement par un tribunal, la décision de taxation est nulle de plein droit. La décision de taxation fait l'objet d'une mention au registre foncier. L'article 30I, alinéa 2, est réservé.
 Art. 30K(51) Perception
 La créance découlant de la taxe est exigible lors de l’aliénation du terrain ou 90 jours après l’entrée en force de l’autorisation définitive de construire.
-Art. 30L(51) Révision
-Au cas où, postérieurement à la décision de taxation, l’un des éléments entrant dans le calcul de celle-ci subit une modification de nature à influencer sensiblement les possibilités de
-mise en valeur du terrain et pour autant que celui-ci n'ait pas changé de propriétaire, le département peut, d’office ou à la demande de ce propriétaire, procéder à une révision de la
-taxe.
+Art. 30L(64) Reconsidération
+Au cas où, postérieurement à la taxation au sens de l'article 30J et jusqu'à l'exigibilité de la créance au sens de l'article 30K, l’un des éléments entrant dans le calcul de celle-ci subit
+une modification de nature à influencer sensiblement les possibilités de mise en valeur du terrain et pour autant que celui-ci n'ait pas changé de propriétaire, le département peut,
+d’office ou à la demande de ce propriétaire, jusqu'à la perception de la créance au plus tard, procéder à une reconsidération de la taxation.
 Art. 30M(51) Hypothèque légale
 1 Le paiement des taxes prévues au présent titre est garanti par une hypothèque légale. L’hypothèque prend naissance, sans inscription, en même temps que la créance qu’elle
 garantit. Elle est en premier rang, en concours avec les autres hypothèques légales de droit public, et prime tout autre gage immobilier.
 2 L’hypothèque est inscrite au registre foncier à titre déclaratif, sur la seule réquisition du département (62), accompagnée du bordereau de taxation.
-3 L'hypothèque est radiée d'office au paiement complet de la taxe.
+3 L'hypothèque est radiée, sur réquisition prise sans tarder du département, au paiement complet de la taxe. (64)
 Art. 30N(51) Recouvrement
 1 Les bordereaux définitifs relatifs au paiement des taxes, établis en application de l’article 30J, sont assimilés à des jugements exécutoires au sens de l’article 80 de la loi fédérale sur
 la poursuite pour dettes et la faillite, du 11 avril 1889. Le recouvrement est poursuivi à la requête du département, conformément aux dispositions de ladite loi.
@@ -653,9 +658,9 @@ département(43) dès l’approbation des plans d’affectation par le Grand Con
 Titre V(3) Dispositions finales et voies de recours
 Art. 32(3) Plans de zones
 1 Les plans de zones de construction au sens de l’article 10 de la loi originale sur les constructions et les installations diverses, du 25 mars 1961, ayant force de loi au moment de
+
 l’entrée en vigueur de la présente loi constituent les plans de zones annexés(a) à celle-ci au sens de l’article 12.
 2 A la 5 e zone résidentielle (5 e zone A) et à la 5 e zone agricole (5 e zone B) telles que définies par la loi originale sur les constructions et les installations diverses, du 25 mars 1961,
-
 correspondent dorénavant les périmètres désignés respectivement sous les vocables de 5e zone (art. 19, al. 3) et la zone agricole (art. 20).
 Art. 33(1) Plans communaux
 Le Conseil d’Etat est chargé, au fur et à mesure des besoins, d’établir et d’adopter des plans de détail montrant, à plus grand échelle, les limites exactes des zones figurant aux plans de
@@ -663,8 +668,8 @@ zones pour l’ensemble du territoire cantonal.
 Art. 34(40) Recours contre les décisions du département
 1 Les modalités de recours prévues aux articles 145 à 150 de la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux décisions du
 département(43) prises en vertu des articles 13B, ainsi que 18 à 29 de la présente loi.
-2 Les décisions prises en application de l’article 30J peuvent faire l’objet d’un recours au Tribunal administratif de première instance (55), dans sa composition prévue par l’article 44 de
-la loi de procédure fiscale, du 4 octobre 2001.(51)
+2 Les décisions prises en application des articles 30J et 30L peuvent faire l’objet d’un recours au Tribunal administratif de première instance, dans sa composition prévue par l’article 44
+de la loi de procédure fiscale, du 4 octobre 2001. (64)
 Art. 35(24) Recours contre les plans d’affectation du sol
 1 Les décisions par lesquelles le Grand Conseil, respectivement le Conseil d’Etat adopte les plans d’affectation du sol visés aux articles 12 et 13, alinéa 1, lettres a à f et i, de la
 présente loi peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice(53).(28)
@@ -689,6 +694,11 @@ Modifications du 1 er juillet 2010
 2 Les articles 30C à 30O, 34, alinéa 2, et 35A ne sont pas applicables aux mesures d’aménagement adoptées avant le 1 er janvier 2005.(51)
 3 Pour les mesures d’aménagement adoptées entre le 1 er janvier 2005 et le 1 er janvier 2011, seuls sont assujettis les propriétaires qui, à cette dernière date, n’ont pas aliéné leur
 terrain ou ne sont pas au bénéfice d’une autorisation définitive de construire entrée en force. (51)
+Modification du 4 octobre 2013
+
+4 Le taux de 20% de la taxe sur la plus-value (art. 30I, al. 1) prévu par le nouveau droit ne s'applique qu'aux biens-fonds faisant l'objet de mesures d'aménagement du territoire
+adoptées dès la date de son entrée en vigueur. Le taux de 15% prévu par l'ancien droit demeure applicable aux biens-fonds ayant fait l'objet de mesures d'aménagement du territoire
+adoptées avant cette date. (64)
 
 RSG
 
@@ -885,7 +895,10 @@ a. : 20/4 (d. : 20/5-8 >> 20/4-7)
 61. n.t. : rectification selon 7C/1, B 2 05 (35A)
 62. n.t. : rectification selon 7C/1, B 2 05 (2/4, 30M/2)
 63. n.t. : rectification selon 7C/1, B 2 05 (11/5, 11/6)
-64. n.t. : 30D/3
+64. n. : 30G/3, 36/4;
+n.t. : 30I/1, 30L, 30M/3, 34/2
+65. n.t. : 30D/3
+66. n.t. : rectification selon 7C/1, B 2 05 (2/4)
 
 03.04.2009
 
@@ -925,6 +938,12 @@ a. : 20/4 (d. : 20/5-8 >> 20/4-7)
 15.05.2012
 03.09.2012
 04.03.2013
+01.05.2014
+
+04.10.2013
+15.05.2014
+
 01.01.2014
+15.05.2014
 
 Modifications et commentaire :
