@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 03.06"
 title: "Règlement instituant une commission cantonale de la famille"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/176926/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/176927/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31553"
 format: "pdf"
 ---
@@ -37,8 +37,8 @@ a) 1 président n’appartenant pas aux cadres de l’administration cantonale g
 b) 4 représentants de l’administration cantonale (2), soit :
 – 1 représentant du département de l’instruction publique, de la culture et du sport (4),
 – 1 représentant du département de la sécurité (5),
-– 1 représentant du département de l’urbanisme (5),
-– 1 représentant du département de la solidarité et de l’emploi (2);
+– 1 représentant du département de l’aménagement, du logement et de l’énergie (6),
+– 1 représentant du département de l'emploi, des affaires sociales et de la santé (6);
 c) 3 représentants de l’Association des communes genevoises, dont 1 désigné par la Ville de Genève;
 d) 6 représentants des associations privées travaillant dans le domaine de la politique familiale;
 e) 3 experts actifs dans les domaines de l’éducation, de la santé, de l’économie ou de la sociologie familiale.
@@ -55,7 +55,7 @@ consultative.
 Art. 5 (3) Rapports
 En cas de besoin, la commission présente des rapports particuliers au Conseil d’Etat, spontanément ou sur mandat.
 Art. 6 Budget
-Le budget de fonctionnement de la commission est inscrit au budget du département de la solidarité et de l’emploi (2).
+Le budget de fonctionnement de la commission est inscrit au budget du département de l'emploi, des affaires sociales et de la santé (6).
 Art. 7 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er septembre 2000.
 Art. 8 Disposition transitoire
@@ -82,12 +82,14 @@ Entrée en vigueur
 10.03.2010
 18.05.2010
 03.09.2012
+15.05.2014
 
 09.03.2006
 30.05.2006
 01.06.2010
 18.05.2010
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n.t. : 3/1b, 6
@@ -95,3 +97,4 @@ Modifications :
 3. n. : 3/5; n.t. : 3/3, 5
 4. n.t. : rectification selon 7C/1, B 2 05 (3/1b)
 5. n.t. : rectification selon 7C/1, B 2 05 (3/1b)
+6. n.t. : rectification selon 7C/1, B 2 05 (3/1b, 6)
