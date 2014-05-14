@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 30"
 title: "Loi concernant l’adaptation au coût de la vie des pensions servies aux retraités et pensionnés de l’Etat, des établissements hospitaliers et des caisses de prévoyance"
 lang: "fr"
-version: "2013-03-23"
-source: "https://www.lexfind.ch/tolv/170842/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/170843/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30987"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ décrète ce qui suit :
 Chapitre I Principe
 Art. 1 (7) Champ d’application
 La présente loi s'applique aux retraités, pensionnés et ayants droit (ci-après : pensionnés) :
-a) de l’Etat (y compris les anciens ouvriers du département de l’urbanisme);
+a) de l’Etat (y compris les anciens ouvriers du département de l’aménagement, du logement et de l’énergie (8));
 b) des établissements dépendant de l’assistance médicale (Hôpitaux universitaires de Genève, institutions universitaires de gériatrie, hôpital de Loëx, cliniques genevoises de
 Joli-Mont et de Montana, institutions universitaires de psychiatrie).
 Art. 2 Adaptation au coût de la vie
@@ -369,6 +369,7 @@ vigueur
 31.08.2010
 03.09.2012
 14.09.2012
+15.05.2014
 
 12.01.1991
 25.06.1994
@@ -377,6 +378,7 @@ vigueur
 31.08.2010
 03.09.2012
 23.03.2013
+15.05.2014
 
 Modifications :
 1. n.t. : 1/e
@@ -386,3 +388,4 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (2)
 6. n.t. : rectification selon 7C/1, B 2 05 (1/a)
 7. n.t. : 1
+8. n.t. : rectification selon 7C/1, B 2 05 (1/a)
