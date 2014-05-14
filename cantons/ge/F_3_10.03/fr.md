@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 3 10.03"
 title: "Règlement concernant la tranquillité publique"
 lang: "fr"
-version: "2013-11-11"
-source: "https://www.lexfind.ch/tolv/174956/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/174957/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31372"
 format: "pdf"
 ---
@@ -43,8 +43,8 @@ c) les essais de moteurs, à moins qu’ils n’aient lieu à l’intérieur d�
 prises pour ne pas troubler la tranquillité des voisins;
 Manifestations diverses
 
-d) les sérénades, aubades, roulements de tambours, « répétitions marchantes » et cortèges qui ont lieu sur la voie publique et pour lesquels le département de la sécurité (22) n’a
-pas accordé préalablement son autorisation.(11)
+d) les sérénades, aubades, roulements de tambours, « répétitions marchantes » et cortèges qui ont lieu sur la voie publique et pour lesquels le département de la sécurité et de
+l’économie (24) n’a pas accordé préalablement son autorisation. (11)
 Art. 3 (5) Heures ou endroits déterminés
 Sont notamment interdits, de 21 h à 7 h, quel qu’en soit le lieu; pendant les services divins et les cérémonies religieuses à proximité des édifices consacrés au culte; de jour comme de
 nuit à proximité des établissements hospitaliers et d’instruction publique :
@@ -59,7 +59,7 @@ Des bals, concerts, soirées musicales ou dansantes ne peuvent avoir lieu chez d
 sur la voie publique ni dans le voisinage.
 Art. 7 Diffusion sur la voie publique
 Toute diffusion parlante ou musicale, transmise au moyen d’un appareil quelconque sur la voie publique ou de manière à être entendu de la voie publique est interdite, sauf autorisation
-du département de la sécurité(22). La loi sur les procédés de réclame, du 9 juin 2000, et ses dispositions d’application sont réservées. (14)
+du département de la sécurité et de l’économie(24). La loi sur les procédés de réclame, du 9 juin 2000, et ses dispositions d’application sont réservées. (14)
 Art. 7A (18) Musiciens
 1 Les musiciens ambulants peuvent exercer leur activité sur la voie publique pour autant qu'elle ne constitue aucune gêne pour la circulation, tant des véhicules que des piétons, et
 qu'elle ne trouble pas la tranquillité publique.
@@ -74,8 +74,9 @@ hôpitaux et cliniques.
 6 L'utilisation d'amplificateurs de son est interdite.
 Art. 8 Sonnerie de cloches
 1 La sonnerie des cloches pour les services religieux est interdite dans les communes de Genève, Carouge, Chêne-Bourg et Chêne-Bougeries de 21 h à 7 h.
-2 Le département de la sécurité (22) peut toutefois accorder, à titre exceptionnel, des autorisations spéciales, notamment à l’occasion de fêtes ou de manifestations publiques.
-3 Les sonneurs doivent se conformer aux ordres qui leur sont donnés par le département de la sécurité (22) en cas de réclamation sur l’abus des sonneries.
+2 Le département de la sécurité et de l’économie (24) peut toutefois accorder, à titre exceptionnel, des autorisations spéciales, notamment à l’occasion de fêtes ou de manifestations
+publiques.
+3 Les sonneurs doivent se conformer aux ordres qui leur sont donnés par le département de la sécurité et de l’économie (24) en cas de réclamation sur l’abus des sonneries.
 Art. 9 Lieux de culte
 1 Tout acte ou manifestation de nature à troubler la tranquillité autour ou dans l’intérieur des édifices consacrés au culte est interdit.
 Convois funèbres
@@ -97,16 +98,17 @@ b) le dimanche et les jours fériés.
 2 L’usage de machines à souffler les feuilles équipées d’un moteur à explosion est autorisé du 1 er octobre au 31 janvier. Durant cette période, il est interdit d’en faire usage :
 a) de 20 h à 8 h du lundi au samedi;
 b) le dimanche et les jours fériés;
-c) sur les chemins forestiers.
 
+c) sur les chemins forestiers.
 3 Il peut être dérogé à titre exceptionnel et sur autorisation à la restriction d'usage prévu par l'alinéa 2. Les demandes d'autorisations doivent être déposées auprès du département de
-l’intérieur, de la mobilité et de l’environnement(23). Celui-ci perçoit un émolument de 100 F à 250 F par autorisation délivrée. (19)
+l’environnement, des transports et de l’agriculture(24). Celui-ci perçoit un émolument de 100 F à 250 F par autorisation délivrée. (19)
 Art. 10C(4) Dispositifs d’alarme
 1 L’installation de dispositifs d’alarme acoustique extérieure en cas d’agression ou de vol, pour la protection d’entreprises, est soumise à l’autorisation préalable du département de la
-sécurité(22).
-2 Le département de la sécurité (22) fixe les conditions d’octroi de l’autorisation, ainsi que les prescriptions de détail régissant l’installation et l’emploi de ces dispositifs.
-3 Sans préjudice des sanctions pénales, toute infraction aux dispositions du présent article de même qu’aux prescriptions édictées par le département de la sécurité (22) en application
-de l’alinéa 2, notamment la mise en action abusive des dispositifs d’alarme, peut entraîner la suppression de l’installation, aux frais de l’entreprise et sans indemnité pour celle-ci.
+sécurité et de l’économie(24).
+2 Le département de la sécurité et de l’économie (24) fixe les conditions d’octroi de l’autorisation, ainsi que les prescriptions de détail régissant l’installation et l’emploi de ces dispositifs.
+3 Sans préjudice des sanctions pénales, toute infraction aux dispositions du présent article de même qu’aux prescriptions édictées par le département de la sécurité et de
+l’économie (24) en application de l’alinéa 2, notamment la mise en action abusive des dispositifs d’alarme, peut entraîner la suppression de l’installation, aux frais de l’entreprise et sans
+indemnité pour celle-ci.
 Art. 10D(17) Appareils à haute fréquence
 L'installation d'appareils à haute fréquence répulsifs à l'égard d'êtres humains est interdite.
 Art. 11 Dérangement malicieux
@@ -124,8 +126,8 @@ Art. 14(11) Industries, chantiers, transports
 1 Le présent règlement n’est pas applicable aux locaux soumis à la loi fédérale sur le travail (2) ou à l’arrêté fédéral sur les mesures propres à sauvegarder l’existence de l’industrie
 horlogère suisse, ni aux entreprises de transport ferroviaire ou aérien et installations y relatives, soumises à une concession ou à une autorisation fédérale.
 2 Sous réserve de l’alinéa 1 du présent article, lorsqu’un bruit, excès de bruit ou autre inconvénient prohibé est causé par l’exploitation d’un atelier, d’un laboratoire, d’une fabrique,
-d’une usine, d’un entrepôt ou d’un chantier, quelle que soit sa nature, le présent règlement n’est pas applicable et le département de l’urbanisme (22) est compétent pour prendre les
-mesures et appliquer les sanctions prévues par la loi.
+d’une usine, d’un entrepôt ou d’un chantier, quelle que soit sa nature, le présent règlement n’est pas applicable et le département de l’aménagement, du logement et de l’énergie(24) est
+compétent pour prendre les mesures et appliquer les sanctions prévues par la loi.
 Art. 15(11) Clause abrogatoire
 Le règlement de police sur les actes et les bruits troublant la tranquillité publique, du 30 juin 1942, modifié les 11 septembre 1953 et 21 janvier 1955, ainsi que l’arrêté prescrivant un
 dispositif d’échappement silencieux pour les machines de travail et les tracteurs agricoles, du 7 novembre 1952, sont abrogés.
@@ -194,11 +196,13 @@ Entrée en vigueur
 27.07.2011
 03.09.2012
 11.11.2013
+15.05.2014
 
 18.05.2010
 30.08.2011
 03.09.2012
 11.11.2013
+15.05.2014
 
 Modifications :
 1. n. : 10bis
@@ -227,3 +231,4 @@ a. : 4°cons., chap. II (d. : chap. III-IV >> chap. II-III), 11A, 11B, 11C, 13
 21. a. : 4
 22. n.t. : rectification selon 7C/1, B 2 05 (2/d, 7, 8/2, 8/3, 10B/3, 10C/1, 10C/2, 10C/3, 14/2)
 23. n.t. : rectification selon 7C/1, B 2 05 (10B/3)
+24. n.t. : rectification selon 7C/1, B 2 05 (2/d, 7, 8/2, 8/3, 10B/3, 10C/1, 10C/2, 10C/3, 14/2)
