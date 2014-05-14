@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 09.01"
 title: "Règlement d’exécution de la loi sur le commerce d’objets usagés ou de seconde main"
 lang: "fr"
-version: "2013-06-03"
-source: "https://www.lexfind.ch/tolv/171853/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/171854/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31078"
 format: "pdf"
 ---
@@ -23,8 +23,8 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 15 de la loi sur le commerce d’objets usagés ou de seconde main, du 16 juin 1988 (ci-après : la loi),
 arrête :
 Art. 1 (7) Département compétent
-Le département des affaires régionales, de l'économie et de la santé (8), soit pour lui le service du commerce (ci-après : service), est chargé de l'application des dispositions sur le
-commerce d'objets usagés ou de seconde main.
+Le département de la sécurité et de l'économie (10), soit pour lui le service du commerce (ci-après : service), est chargé de l'application des dispositions sur le commerce d'objets
+usagés ou de seconde main.
 Art. 2 Foires et activités caritatives temporaires
 Sont considérées comme temporaires les foires et les activités caritatives dont la durée n’excède pas 7 jours.
 Art. 3 Pièce à produire et enquête de police (6)
@@ -81,6 +81,7 @@ Entrée en vigueur
 17.10.2007
 18.05.2010
 03.06.2013
+15.05.2014
 
 15.10.1992
 08.04.1993
@@ -91,6 +92,7 @@ Entrée en vigueur
 01.12.2007
 18.05.2010
 03.06.2013
+15.05.2014
 
 Modifications :
 1. n. : 5/4; n.t. : 8/1
@@ -102,3 +104,4 @@ Modifications :
 7. n.t. : 1, 3/2, 5/1, 5/4, 8/1
 8. n.t. : rectification selon 7C/1, B 2 05 (1)
 9. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement)
+10. n.t. : rectification selon 7C/1, B 2 05 (1)
