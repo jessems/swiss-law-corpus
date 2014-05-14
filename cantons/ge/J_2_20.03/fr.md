@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 2 20.03"
 title: "Règlement relatif à la caisse cantonale genevoise de chômage"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/180006/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/180007/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31892"
 format: "pdf"
 ---
@@ -28,7 +28,8 @@ Chapitre I Généralités
 Art. 1 Constitution et surveillance
 1 Le canton de Genève institue, sous le nom de caisse cantonale genevoise de chômage (ci-après : la caisse), une caisse de chômage publique, conformément à l'article 77 de la loi
 fédérale.
-2 La caisse est placée sous la surveillance du Conseil d'Etat, soit pour lui du département de la solidarité et de l'emploi, ainsi que de l'organe de compensation de l'assurance-chômage.
+2 La caisse est placée sous la surveillance du Conseil d'Etat, soit pour lui du département de l'emploi, des affaires sociales et de la santé (1), ainsi que de l'organe de compensation de
+l'assurance-chômage.
 Art. 2 Statut
 1 La caisse est chargée d'exécuter les tâches qui lui sont dévolues en application de la loi fédérale, ainsi que celles qui lui sont confiées par la loi en matière de chômage, du 11
 novembre 1983.
@@ -38,9 +39,9 @@ instructions de l'organe de compensation de l'assurance-chômage, conformément 
 Art. 3 Personnel de la caisse
 1 Le personnel de la caisse est soumis au statut de la fonction publique défini par la loi générale relative au personnel de l'administration cantonale, du pouvoir judiciaire et des
 établissements publics médicaux, du 4 décembre 1997.
-2 Le département de la solidarité et de l'emploi exerce à l'égard du personnel de la caisse les compétences dévolues au conseil d'administration par la loi générale relative au
-personnel de l'administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997. Le directeur de la caisse exerce celles qui sont dévolues au
-directeur général.
+2 Le département de l'emploi, des affaires sociales et de la santé (1) exerce à l'égard du personnel de la caisse les compétences dévolues au conseil d'administration par la loi générale
+relative au personnel de l'administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997. Le directeur de la caisse exerce celles qui sont
+dévolues au directeur général.
 3 En matière de prévoyance professionnelle, le personnel de la caisse est affilié à la caisse de prévoyance du personnel enseignant de l'instruction publique et des fonctionnaires de
 l'administration du canton de Genève.
 4 La gestion des salaires des membres du personnel de la caisse est déléguée à l'office du personnel de l'Etat sous forme d'un contrat de prestations.
@@ -59,7 +60,7 @@ a) d'assurer la gestion et le fonctionnement de la caisse;
 b) de gérer la caisse conformément aux prescriptions fédérales et cantonales en matière d'assurance-chômage;
 c) de représenter la caisse à l'égard des tiers, ainsi qu'en cas de litige.
 3 Le directeur a également pour tâche de désigner les collaborateurs de la caisse qui ont droit de signature individuelle ou collective à deux, et de déterminer leur sphère de
-compétence, sous réserve de validation par le département de la solidarité et de l'emploi des modalités retenues.
+compétence, sous réserve de validation par le département de l'emploi, des affaires sociales et de la santé(1) des modalités retenues.
 4 En cas d'absence du directeur, les compétences prévues à l'alinéa 3 sont dévolues à son suppléant.
 Art. 7 Représentation
 1 En matière financière, la caisse est engagée valablement par la signature collective de 2 membres de la direction.
@@ -90,10 +91,17 @@ J 2 20.03
 
 R relatif à la caisse cantonale genevoise de chômage
 
-Modification : néant
-
 Date d'adoption
-27.07.2011
 
 Entrée en vigueur
+
+27.07.2011
+
 01.01.2012
+
+15.05.2014
+
+15.05.2014
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (1/2, 3/2, 6/3)
