@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 20.06"
 title: "Règlement fixant le tarif des prestations médicales pour la caisse nationale suisse d’assurance en cas d’accidents"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/175091/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/175092/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31384"
 format: "pdf"
 ---
@@ -32,7 +32,7 @@ Art. 2 Limites des taxes
 point contractuelle alors en vigueur.
 2 Les taxes accordées pour les différentes prestations ne peuvent ni être abaissées au-dessous de la taxe minimale, ni être majorée au-delà de la taxe maximale prévue par le tarif.
 Art. 3 Tarif
-Un exemplaire du tarif, mis à jour, est conservé au département des affaires régionales, de l’économie et de la santé (5) où il peut être consulté.
+Un exemplaire du tarif, mis à jour, est conservé au département de l’emploi, des affaires sociales et de la santé (6) où il peut être consulté.
 Art. 4 (2) Valeur du point
 La valeur contractuelle du point est fixée à 3,75 F dès le 1 er octobre 1982.
 Art. 5 Clause abrogatoire
@@ -62,12 +62,14 @@ Entrée en vigueur
 22.12.1993
 28.02.2006
 18.05.2010
+15.05.2014
 
 29.12.1979
 07.10.1982
 01.01.1994
 28.02.2006
 18.05.2010
+15.05.2014
 
 Modifications :
 1. n.t. : 4
@@ -75,3 +77,4 @@ Modifications :
 3. n.t. : dénomination du département (3)
 4. n.t. : rectification selon 7C/1, B 2 05 (3)
 5. n.t. : rectification selon 7C/1, B 2 05 (3)
+6. n.t. : rectification selon 7C/1, B 2 05 (3)
