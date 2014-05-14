@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 13"
 title: "Loi sur la protection générale des rives du Rhône"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/174274/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/174275/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31315"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ Art. 6 Mesures sectorielles
 Les mesures sectorielles de protection, telles que plans de site ou règlements spéciaux applicables à l’intérieur du périmètre défini à l’article 2 sont réservées.
 Art. 7 Recours
 1 Les modalités de recours instituées par la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux recours dirigés contre les décisions du
-département de l’urbanisme (5) (ci-après : département) prises en application de la présente loi et de ses dispositions d’exécution.
+département de l’aménagement, du logement et de l’énergie(7) (ci-après : département) prises en application de la présente loi et de ses dispositions d’exécution.
 2 Quiconque a un intérêt digne de protection peut recourir contre les décisions du département (4). Ont également qualité pour recourir les communes et les associations d’importance
 cantonale qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude de questions relatives à l’aménagement du territoire et à la protection de l’environnement, des monuments,
 de la nature et des sites.
@@ -75,6 +75,7 @@ Entrée en vigueur
 30.05.2006
 03.09.2012
 04.03.2013
+15.05.2014
 
 25.06.1994
 01.01.2000
@@ -82,6 +83,7 @@ Entrée en vigueur
 30.05.2006
 03.09.2012
 04.03.2013
+15.05.2014
 
 Modifications :
 1. n.t. : dénomination du département (7/1-2)
@@ -90,3 +92,4 @@ Modifications :
 4. n.t. : rectification selon 7C/1, B 2 05 (7/1, 7/2)
 5. n.t. : rectification selon 7C/1, B 2 05 (7/1)
 6. n.t. : rectification selon 7C/1, B 2 05 (2/2)
+7. n.t. : rectification selon 7C/1, B 2 05 (7/1)
