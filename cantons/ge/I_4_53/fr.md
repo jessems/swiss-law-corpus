@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 53"
 title: "Loi sur l’aide à la propriété individuelle"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/170691/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/170692/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30973"
 format: "pdf"
 ---
@@ -35,7 +35,7 @@ Les aides instituées par la présente loi sont cumulables avec les aides prévu
 encourageant la construction et l’accession à la propriété de logements, du 4 octobre 1974, ainsi qu’avec toute aide que l’Etat ou la Confédération octroie dans le but de favoriser
 l’accès à la propriété.
 Art. 4 Autorité compétente
-L’autorité compétente pour l’application de la présente loi est le département de l’urbanisme (2) (ci-après : département).
+L’autorité compétente pour l’application de la présente loi est le département de l’aménagement, du logement et de l’énergie (3) (ci-après : département).
 
 Chapitre II Conditions relatives aux logements
 Art. 5 Conditions
@@ -111,10 +111,13 @@ Entrée en vigueur
 
 28.02.2006
 03.09.2012
+15.05.2014
 
 28.02.2006
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4)
 2. n.t. : rectification selon 7C/1, B 2 05 (4)
+3. n.t. : rectification selon 7C/1, B 2 05 (4)
