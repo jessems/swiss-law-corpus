@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.10"
 title: "Règlement concernant les indemnités des fonctionnaires de police"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/179631/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/179632/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31841"
 format: "pdf"
 ---
@@ -28,7 +28,7 @@ Art. 1 Indemnité pour service de nuit
 Art. 2 Indemnité pour responsabilités spéciales
 1 Les fonctionnaires de police, non cadres supérieurs, chargés de responsabilités d'un niveau supérieur à celles attendues pour l'exercice de la fonction qu'ils occupent reçoivent une
 indemnité.
-2 La liste des bénéficiaires de cette indemnité est approuvée par l'office du personnel de l'Etat sur proposition du département de la sécurité (2).
+2 La liste des bénéficiaires de cette indemnité est approuvée par l'office du personnel de l'Etat sur proposition du département de la sécurité et de l’économie (4).
 3 Le montant de cette indemnité, versée mensuellement, est fixé à 300 F, au prorata du taux d'activité.
 4 Le versement de cette indemnité cesse après 60 jours d'absence consécutifs.
 Art. 3 (3) Indemnité pour risques inhérents à la fonction
@@ -59,12 +59,15 @@ Entrée en vigueur
 09.06.2010
 03.09.2012
 30.01.2013
+15.05.2014
 
 01.06.2010
 03.09.2012
 01.01.2012
+15.05.2014
 
 Modifications :
 1. n. : (d. : 3-4 >> 4-5) 3; n.t. : cons.
 2. n.t. : rectification selon 7C/1, B 2 05 (2/2)
 3. n.t. : 3
+4. n.t. : rectification selon 7C/1, B 2 05 (2/2)
