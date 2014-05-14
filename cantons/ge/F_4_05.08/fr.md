@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 4 05.08"
 title: "Règlement fixant le tarif des émoluments applicables aux interventions effectuées par l’office cantonal de la protection de la population et des affaires militaires et le service de la police du feu"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/170496/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/170497/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30950"
 format: "pdf"
 ---
@@ -66,8 +66,9 @@ Art. 3A (2) Cours d’instruction des équipes d’entreprises
 2 Un émolument supplémentaire est facturé à l’entreprise dont le personnel astreint ne s’est pas présenté au cours d’instruction; il correspond au minimum au montant du prix demandé
 pour le cours.
 Art. 4 (6) Remboursement de frais
-Le département de l’urbanisme (7) et le département de la sécurité (7) peuvent exiger des entreprises, des responsables ou des propriétaires d’établissements ou d’installations, le
-remboursement de tout ou partie des frais engagés pour des cours d’instruction, des travaux d’études, expertises, notamment, non prévus dans le présent règlement.
+Le département de l’aménagement, du logement et de l’énergie (9) et le département de la sécurité et de l’économie (9) peuvent exiger des entreprises, des responsables ou des
+propriétaires d’établissements ou d’installations, le remboursement de tout ou partie des frais engagés pour des cours d’instruction, des travaux d’études, expertises, notamment, non
+prévus dans le présent règlement.
 
 RSG
 
@@ -96,6 +97,7 @@ vigueur
 29.06.2011
 03.09.2012
 04.03.2013
+15.05.2014
 
 14.05.1992
 04.08.1994
@@ -105,6 +107,7 @@ vigueur
 07.07.2011
 03.09.2012
 04.03.2013
+15.05.2014
 
 Modifications :
 1. n.t. : 4
@@ -115,3 +118,4 @@ Modifications :
 6. n.t. : intitulé du règlement, 1 phr. 1, 4
 7. n.t. : rectification selon 7C/1, B 2 05 (4)
 8. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, 1 phr. 1, 2, 3A/1)
+9. n.t. : rectification selon 7C/1, B 2 05 (4)
