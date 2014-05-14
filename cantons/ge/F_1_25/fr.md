@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 25"
 title: "Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 lang: "fr"
-version: "2013-06-03"
-source: "https://www.lexfind.ch/tolv/170810/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/170811/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30984"
 format: "pdf"
 ---
@@ -42,11 +42,11 @@ autorités désignées par les articles 2, 4 et 6 (art. 320 du code pénal).
 Art. 1B (14)
 Art. 2 Consultation des dossiers
 1 Les dossiers de police ne peuvent être remis en communication qu’aux fonctionnaires de police, qui doivent les consulter sur place, c’est-à-dire dans les locaux de la police judiciaire,
-au conseiller d’Etat chargé du département de la sécurité(22), au secrétaire général et aux secrétaires adjoints de ce département. (14)
+au conseiller d’Etat chargé du département de la sécurité et de l’économie(26), au secrétaire général et aux secrétaires adjoints de ce département. (14)
 2 Ils peuvent aussi être communiqués au Ministère public, au juge du Tribunal des mineurs ainsi qu’au président de la chambre pénale de recours de la Cour de justice dans le cas
 prévu à l’article 3C.(18)
-3 Le département de la sécurité (22), sur préavis du chef de la police, statue sur toute demande de consultation du dossier provenant du Département fédéral de justice et police ainsi
-que d’autorités de police ou judiciaires pénales d’autres cantons ou d’un Etat étranger.
+3 Le département de la sécurité et de l’économie (26), sur préavis du chef de la police, statue sur toute demande de consultation du dossier provenant du Département fédéral de
+justice et police ainsi que d’autorités de police ou judiciaires pénales d’autres cantons ou d’un Etat étranger.
 Art. 3 Formalités
 1 Toute demande de consultation ou de communication d’un dossier doit être faite par écrit. Quiconque reçoit un dossier en communication est tenu de signer un récépissé, qui tient lieu
 de fiche de contrôle.
@@ -83,8 +83,8 @@ Art. 4 Communication des renseignements
 a) le secrétariat général du Grand Conseil pour les recours en grâce;
 b) le service des passeports et de la nationalité lors de perte de passeport;
 c) le service chargé des naturalisations;
-d) la direction de l’office cantonal de la population;
-e) la direction de l’office cantonal des véhicules (24);
+d) la direction de l’office cantonal de la population et des migrations (26);
+e) la direction générale des véhicules (26);
 f) l’office cantonal de la détention (24);
 g) l’office cantonal de la protection de la population et des affaires militaires (24) en exécution des prescriptions légales fédérales;
 h) les services désignés par le Conseil d’Etat qui sont chargés d’effectuer les enquêtes sur les candidats à certaines fonctions publiques ou à certains emplois dans des
@@ -105,7 +105,8 @@ agréés préalablement par le chef de la police.
 Art. 6 Communication à d’autres autorités
 1 Est réservé au chef de la police et au chef de la sûreté le droit de renseigner directement le Département fédéral de justice et police ainsi que les autorités de police ou judiciaires
 pénales d’un autre canton ou d’un Etat étranger.
-2 Le conseiller d’Etat chargé du département de la sécurité (22) examine toutes demandes de renseignements provenant d’autres autorités et y donne suite si nécessaire.
+2 Le conseiller d’Etat chargé du département de la sécurité et de l’économie (26) examine toutes demandes de renseignements provenant d’autres autorités et y donne suite si
+nécessaire.
 3 La transmission à l’étranger de données personnelles en vue de prévenir des infractions n’est autorisée que si, au vu des circonstances réelles, la commission d’un crime ou d’un délit
 est très probable.(2)
 4 Des renseignements ne peuvent être transmis à des Etats étrangers que s’ils respectent les prescriptions d’Interpol en matière de protection des données, notamment quant à
@@ -222,6 +223,7 @@ Entrée en vigueur
 11.10.2012
 04.03.2013
 03.06.2013
+15.05.2014
 
 11.11.2008
 18.05.2010
@@ -234,6 +236,7 @@ Entrée en vigueur
 01.01.2013
 04.03.2013
 03.06.2013
+15.05.2014
 
 Modifications :
 1. n.t. : 1, 2/2
@@ -264,3 +267,4 @@ a. : 1/5, 1/6, 1A/2, 1A/3, 1B
 23. n.t. : 4/1j
 24. n.t. : rectification selon 7C/1, B 2 05 (4/1e, 4/1f, 4/1g)
 25. n.t. : rectification selon 7C/1, B 2 05 (4/1j)
+26. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/3, 4/1d, 4/1e, 6/2)
