@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 2 05.04"
 title: "Règlement concernant l’admission des malades dans les établissements publics médicaux"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/177189/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/177190/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31578"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ Art. 1 Admission des malades
 1 Conformément au but assigné à chacun d’eux par la loi, les établissements publics médicaux (ci-après : établissements) accueillent les ressortissants du canton et les personnes qui
 y sont domiciliées en tenant compte de l’affection dont ils sont atteints.
 2 Les établissements collaborent entre eux pour organiser l’admission ou le transfert des malades.
-3 Le chef du département des affaires régionales, de l’économie et de la santé (4) arbitre les différends éventuels entre les établissements.
+3 Le chef du département de l’emploi, des affaires sociales et de la santé (5) arbitre les différends éventuels entre les établissements.
 Art. 2 Urgence
 1 Est considéré comme cas d’urgence, au sens de l’article 15, alinéa 1, de la loi, la situation d’une personne non domiciliée dans le canton, victime lors de son passage dans celui-ci
 d’une maladie grave ou d’un accident rendant nécessaire une hospitalisation immédiate.
@@ -65,14 +65,17 @@ Entrée en vigueur
 28.02.2006
 01.11.2006
 18.05.2010
+15.05.2014
 
 01.01.1994
 28.02.2006
 01.01.2007
 18.05.2010
+15.05.2014
 
 Modifications :
 1. n.t. : dénomination du département (1/3)
 2. n.t. : rectification selon 7C/1, B 2 05 (1)
 3. n.t. : 3/c
 4. n.t. : rectification selon 7C/1, B 2 05 (1/3)
+5. n.t. : rectification selon 7C/1, B 2 05 (1/3)
