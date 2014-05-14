@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 02.01"
 title: "Règlement sur les professions de la santé"
 lang: "fr"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/178731/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/178732/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31734"
 format: "pdf"
 ---
@@ -60,19 +60,26 @@ Art. 2 Autorités compétentes
 1 Les demandes d’autorisation de pratiquer l’une des professions de la santé visées à l’article 1 sont adressées à la direction générale de la santé. Celle-ci les adresse pour préavis :
 a) au pharmacien cantonal pour les professions de pharmacien, d'assistant-pharmacien, de droguiste, d'opticien, d'optométriste et de préparateur en pharmacie; (8)
 b) au médecin cantonal pour les autres professions de la santé.
-2 Sur préavis du médecin cantonal ou du pharmacien cantonal, le département des affaires régionales, de l’économie et de la santé (6) (ci-après : département) délivre l’autorisation de
+2 Sur préavis du médecin cantonal ou du pharmacien cantonal, le département de l’emploi, des affaires sociales et de la santé (12) (ci-après : département) délivre l’autorisation de
 pratiquer, sous la forme d’un arrêté, dans les limites des compétences attestées par les diplômes produits.
-Art. 3 Demande d’autorisation
+Art. 3 (11) Demande d’autorisation
 1 A l'appui de sa demande, l'intéressé doit produire :
-a) l’ensemble des documents selon l’article 75 de la loi, alinéa 1, lettres a et b; (4)
-b) un extrait du casier judiciaire central datant de moins de six mois au moment du dépôt de la demande;
+a) le diplôme ou le titre requis en fonction de la profession ou un titre équivalent reconnu par le département;
+b) un extrait du casier judiciaire datant de moins de 3 mois au moment du dépôt de la demande;
 c) une autorisation dûment signée, au bénéfice de l’autorité compétente, autorisant celle-ci à requérir des renseignements auprès des autorités sanitaires et des institutions de
 santé d'autres cantons ou de l'étranger;
-d) un curriculum vitae.
-2 Le professionnel de la santé au bénéfice d’une autorisation de pratiquer dans un autre canton doit produire les documents selon l’article 75, alinéas 1, lettre c, et 2, de la loi. L’autorité
-se réserve le droit de demander les pièces selon l’alinéa 1. (4)
-3 La législation en matière de séjour et d'établissement des étrangers est réservée. (4)
-4 En cas de doute sur l'état de santé du requérant, l’autorité compétente peut ordonner une expertise médico-légale aux frais de celui-ci. (4)
+d) un curriculum vitae;
+e) un certificat médical original datant de moins de 3 mois au moment du dépôt de la demande attestant qu'il ne souffre pas d'affection physique ou psychique incompatible avec
+l'exercice de sa profession.
+2 Le professionnel de la santé au bénéfice d’une autorisation de pratiquer dans un autre canton doit produire :
+a) un document datant de moins de 3 mois au début de la demande attestant qu'il n'a pas fait l'objet de sanctions administratives ou pénales incompatibles avec l'exercice de sa
+profession, selon l'article 75, alinéa 1, lettre c, de la loi;
+b) son autorisation de pratiquer;
+c) un curriculum vitae.
+3 Le professionnel de la santé au bénéfice d'une autorisation de pratiquer à l'étranger doit produire, s'il y a lieu, en plus des documents visés à l'alinéa 1, une attestation de bonne
+conduite délivrée par l'autorité ou l'ordre national de la profession concernée et datant de moins de 3 mois au moment du dépôt de la demande.
+4 La législation en matière de séjour et d'établissement des étrangers est réservée.
+5 En cas de doute sur l'état de santé du requérant, l’autorité compétente peut ordonner une expertise médico-légale aux frais de celui-ci.
 Art. 3A (4) Obligation d’annonce
 1 Les ressortissants étrangers qui, en vertu de traités internationaux, ont le droit d’exercer à titre indépendant, sans autorisation, une profession médicale universitaire en Suisse
 pendant 90 jours au plus par année civile doivent s’annoncer auprès de l’autorité compétente. Ils doivent préciser la nature des activités qu’ils entendent exercer, ainsi que leur lieu de
@@ -95,12 +102,13 @@ un service de garde :
 – pharmacien;
 – vétérinaire;
 – infirmier;
+
 – sage-femme.(4)
 2 Les modalités d’organisation et d’application des services de garde sont soumises, pour approbation, par les associations professionnelles concernées, à la direction générale de la
 santé.
+3 Seuls peuvent se prévaloir de la tenue de cette garde les professionnels de la santé inclus dans le plan de garde arrêté par les associations professionnelles concernées. (11)
 Art. 6 Formation continue
 1 En application de l’article 86 de la loi, tout professionnel de la santé doit suivre une formation continue en concertation avec son association professionnelle.
-
 2 Au besoin, la direction générale de la santé peut émettre des directives pour en préciser les modalités.
 Art. 7 (4)
 
@@ -174,13 +182,13 @@ registre de sa profession.
 Chapitre III Pharmaciens
 Art. 22(4) Titre
 Toute personne qui veut exercer la profession de pharmacien à titre indépendant, ou à titre dépendant sous sa propre responsabilité, doit être titulaire du diplôme fédéral de pharmacien
+
 ou d'un diplôme reconnu en vertu du droit fédéral.
 Art. 23 Droits
 1 Sous réserve des dispositions de la loi et de ses règlements, seuls les pharmaciens inscrits ont le droit d’honorer des ordonnances pour des médicaments. Ils ont, de plus, le droit :
 a) de préparer et de remettre les médicaments au public;
 b) d’effectuer les analyses médicales ordinaires dans les conditions prévues par le droit fédéral;
 c) de donner, en cas d’urgence, les soins immédiatement nécessaires.
-
 2 Les pharmaciens inscrits n’ont notamment pas le droit de poser un diagnostic ou d’entreprendre un traitement médical.
 Art. 24 Devoirs
 1 Le pharmacien doit user de son autorité pour inciter le patient à prendre toute mesure propre à la sauvegarde de sa santé. Il l’engage notamment à consulter un médecin lorsqu’il a
@@ -261,13 +269,13 @@ d) d’un diplôme étranger en psychologie reconnu en vertu du droit fédéral.
 a) d’un titre postgrade fédéral en psychologie clinique;
 b) d’un titre postgrade étranger en psychologie clinique reconnu en vertu du droit fédéral.
 3 Toute personne qui veut exercer la psychologie clinique à titre dépendant, sous la responsabilité d’un psychologue visé à l’alinéa 1, doit être titulaire, au choix :
+
 a) d’un master en psychologie;
 b) d’une licence en psychologie;
 c) d’un diplôme en psychologie;
 d) d’un diplôme étranger en psychologie reconnu en vertu du droit fédéral.
 Art. 24J (10) Psychologues spécialisés en neuropsychologie
 1 Toute personne qui veut exercer la profession de psychologue spécialisé en neuropsychologie à titre indépendant, ou à titre dépendant sous sa propre responsabilité, doit être
-
 titulaire, au choix :
 a) d’un master en psychologie;
 b) d’une licence en psychologie;
@@ -344,13 +352,13 @@ Art. 33 Droits
 a) de faire un constat podologique simple;
 b) de donner des conseils en matière d’hygiène et de chaussage;
 c) de traiter les affections épidermiques et unguéales ne présentant pas de signe d’infection.
+
 4 Les assistants en podologie n’ont pas le droit :
 a) de fournir des prestations pour des personnes appartenant à des groupes à risques;
 b) d’établir des plans de traitements complexes;
 c) d’interpréter des ordonnances et des diagnostics médicaux complexes.
 
 Chapitre V Assistants en soins et santé communautaire
-
 Art. 34 Titre
 L’exercice de la profession d'assistant en soins et santé communautaire est réservé aux titulaires des certificats de capacité d'assistant en soins et santé communautaire délivrés par
 une école suisse ou d'un titre étranger tel que prévu dans l'ordonnance fédérale sur la formation professionnelle, du 19 novembre 2003, et reconnu par l’autorité fédérale compétente.
@@ -422,13 +430,13 @@ d’ergothérapeute confère à son titulaire le droit de participer à l’ense
 personnelle optimale dans les actes de la vie quotidienne, en stimulant sa capacité à les accomplir et/ou en intégrant des moyens de compensation.
 3 Les ergothérapeutes travaillent en étroite collaboration avec les médecins traitants et fournissent les prestations ergothérapeutiques sur prescription ou ordonnance du médecin.
 Art. 50(4) Lieu de pratique
+
 Le stage visé à l’article 49, alinéa 1, doit se dérouler dans le cabinet d'un ergothérapeute, dans un cabinet médical ou une institution de santé sous la direction d'un ergothérapeute ayant
 une expérience professionnelle d'au moins 2 ans ou un médecin spécialiste dans le domaine concerné.
 
 Chapitre XII Hygiénistes dentaires
 Art. 51 Titre
 L’exercice de la profession d'hygiéniste dentaire est réservé aux titulaires d’un diplôme d'hygiéniste dentaire ES (école supérieure) délivré par une école suisse ou étrangère, reconnu
-
 par l’autorité fédérale compétente.
 Art. 52 Droits
 1 Un hygiéniste dentaire ne peut exercer sous sa propre responsabilité qu’après avoir effectué 2 ans de pratique à plein temps à titre dépendant sous la responsabilité d’un dentiste. (4)
@@ -506,6 +514,7 @@ ophtalmologue.
 Chapitre XVI Ostéopathes
 Art. 63(4) Titre
 1 Toute personne qui veut exercer la profession d’ostéopathe à titre indépendant, ou à titre dépendant sous sa propre responsabilité, doit être titulaire du diplôme intercantonal délivré
+
 par la Conférence suisse des directrices et directeurs cantonaux de la santé.
 2 Toute personne effectuant son stage pratique dans le but de se présenter à la seconde partie de l’examen intercantonal travaille sous la supervision d’un ostéopathe autorisé selon
 l’alinéa 1.
@@ -593,13 +602,13 @@ Art. 79 Titre
 1 L’exercice de la profession de technicien ambulancier est réservé aux titulaires d’un certificat de technicien ambulancier, reconnu par la Conférence des affaires sanitaires et sociales.
 2 Les techniciens ambulanciers doivent également être en possession d’un permis de conduire des véhicules servant au transport professionnel de personnes dont ils joignent une
 copie avec les documents prévus à l’article 3.
+
 Art. 80 Droits
 1 La profession de technicien ambulancier ne peut être exercée qu'à titre dépendant sous la responsabilité d’un médecin ou d’un ambulancier inscrit. (4)
 2 Sous réserve des dispositions de la loi et de ses règlements, et dans les limites des compétences attestées par leur certificat, les techniciens ambulanciers inscrits ont le droit :
 a) d’assurer la conduite du véhicule d’intervention sanitaire;
 b) d’assumer de façon autonome la prise en charge de patients en situation stable;
 c) d’intervenir dans la prise en charge de patients, planifiée et réputée non urgente (priorité 3).
-
 3 En situation complexe et/ou exceptionnelle, ils interviennent en position d’assistance à l’ambulancier diplômé et au médecin pour les soins préhospitaliers.
 4 Les techniciens ambulanciers inscrits sont formés aux mesures de suppléance des fonctions vitales et peuvent appliquer les mesures immédiates pour sauver des vies.
 Art. 81 Devoirs
@@ -696,6 +705,8 @@ n.t. : 1/b, 2/1a, chap. XV du titre III, 61, 62
 10. n. : (d. : 1/b >> 1/c) 1/b, titre IIA, 24G, 24H, 24I, 24J, 88/4, 88/5, 88/6;
 n.t. : 1/c;
 a. : chap. XX du titre III, 71, 72, 73, 74, 75
+11. n. : 5/3; n.t. : 3
+12. n.t. : rectification selon 7C/1, B 2 05 (2/2)
 
 13.09.2006 21.09.2006
 13.06.2007 01.07.2007
@@ -708,3 +719,6 @@ a. : chap. XX du titre III, 71, 72, 73, 74, 75
 25.04.2012 02.05.2012
 12.12.2012 01.01.2013
 27.02.2013 01.04.2013
+
+30.04.2014 10.05.2014
+15.05.2014 15.05.2014
