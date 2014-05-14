@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 15.06"
 title: "Règlement concernant l’estivage"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/178089/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/178090/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31672"
 format: "pdf"
 ---
@@ -155,10 +155,10 @@ du 1er juillet 1966, et son ordonnance d'exécution, du 27 juin 1995. (5)
 2 Restent réservées les dispositions pouvant être prises par les organes de l’Office vétérinaire fédéral en cas de défaut de l’autorisation d’importation, de l’attestation du maire ou lors
 de doute sur l’identification des animaux.
 Art. 36(5) Autres sanctions
-Dans tous les cas, le département des affaires régionales, de l'économie et de la santé (7) et le département de l’intérieur, de la mobilité et de l’environnement (8) peuvent appliquer par
+Dans tous les cas, le département de l’emploi, des affaires sociales et de la santé (9) et le département de l’environnement, des transports et de l’agriculture (9) peuvent appliquer par
 voie administrative d'autres sanctions (notamment réduction ou suppression d'indemnités et de subventions diverses).
 Art. 37(5) Application
-1 Le département des affaires régionales, de l'économie et de la santé (7) est chargé de l'application du présent règlement.
+1 Le département de l’emploi, des affaires sociales et de la santé (9) est chargé de l'application du présent règlement.
 2 Demeurent réservées les dispositions de la loi fédérale du 1 er juillet 1966 sur les épizooties.
 Art. 38 Clause abrogatoire
 Le règlement concernant l’estivage, du 29 janvier 1963, est abrogé.
@@ -194,10 +194,12 @@ Entrée en vigueur
 29.09.2008
 18.05.2010
 03.09.2012
+15.05.2014
 
 07.10.2008
 18.05.2010
 03.09.2012
+15.05.2014
 
 a. approuvé par le département fédéral de l’économie publique le 02.06.1981
 Modifications :
@@ -211,3 +213,4 @@ a. : 17, 18, 20, 28
 6. n.t. : 2°cons., 1/1, 27/4, 31
 7. n.t. : rectification selon 7C/1, B 2 05 (36, 37/1)
 8. n.t. : rectification selon 7C/1, B 2 05 (36)
+9. n.t. : rectification selon 7C/1, B 2 05 (36, 37/1)
