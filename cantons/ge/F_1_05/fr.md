@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05"
 title: "Loi sur la police"
 lang: "fr"
-version: "2013-09-09"
-source: "https://www.lexfind.ch/tolv/171190/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/171191/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31017"
 format: "pdf"
 ---
@@ -23,7 +23,7 @@ décrète ce qui suit :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité supérieure
-Tous les services de police sont placés sous l’autorité du conseiller d’Etat chef du département de la sécurité (62) (ci-après : département).
+Tous les services de police sont placés sous l’autorité du conseiller d’Etat chef du département de la sécurité et de l’économie (66) (ci-après : département).
 Art. 2 Attributions du secrétaire général du département
 Le secrétaire général du département, placé sous les ordres directs du conseiller d’Etat, est chargé :
 a) de toutes les affaires relatives à l’administration, l’organisation, l’économat et la comptabilité du département, ainsi que des services qui relèvent de ce dernier;
@@ -35,7 +35,7 @@ a) de la police judiciaire, conformément aux dispositions du code de procédure
 b) de veiller à l’observation des lois et règlements de police (police administrative);
 c) d’assurer la tranquillité, la sécurité et l’ordre publics, notamment en matière de circulation;
 d) de la police rurale;
-e) de la police des étrangers, pour autant que celle-ci n’incombe pas au directeur de l’office cantonal de la population. (24)
+e) de la police des étrangers, pour autant que celle-ci n’incombe pas au directeur de l’office cantonal de la population et des migrations (66).(24)
 2 Le corps de police assure en outre l’exécution des décisions prises par les autorités judiciaires et administratives.
 3 Le corps de police est également chargé de la coordination des préparatifs et de la conduite en cas de catastrophe et en matière de défense générale. (24)
 Art. 4 (52) Agents de la police municipale, contrôleurs municipaux du stationnement et gardes auxiliaires des communes
@@ -720,6 +720,7 @@ n.t. : 28
 63. n.t. : 36/4, 39/5, 43D/1
 64. n. : 21A, 21B, 22
 65. n.t. : rectification selon 7C/1, B 2 05 (25A/1)
+66. n.t. : rectification selon 7C/1, B 2 05 (1, 3/1e)
 
 18.05.2010
 31.08.2010
@@ -729,6 +730,7 @@ n.t. : 28
 14.09.2012
 21.02.2013
 09.09.2013
+15.05.2014
 
 01.01.2011
 18.05.2010
@@ -739,3 +741,4 @@ n.t. : 28
 23.03.2013
 20.04.2013
 09.09.2013
+15.05.2014
