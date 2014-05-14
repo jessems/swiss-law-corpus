@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05.04"
 title: "Règlement sur la conservation de la végétation arborée"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/170960/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/170961/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30993"
 format: "pdf"
 ---
@@ -33,8 +33,8 @@ présentant un intérêt biologique ou paysager.
 2 Les arbres et les lisières de la forêt sont soumis aux lois fédérale et cantonale en la matière.
 3 La suppression d’arbres n’est pas soumise à autorisation dans les pépinières et les vergers de culture intensive (basses tiges).
 Art. 3 Autorisation
-1 Aucun arbre ne peut être abattu ou élagué, ni aucune haie vive ou aucun boqueteau coupé ou défriché, sans autorisation préalable du département de l’intérieur, de la mobilité et de
-l’environnement(6) (ci-après : département).
+1 Aucun arbre ne peut être abattu ou élagué, ni aucune haie vive ou aucun boqueteau coupé ou défriché, sans autorisation préalable du département de l’environnement, des
+transports et de l’agriculture(7) (ci-après : département).
 2 La taille d'entretien régulière des arbres créant un risque de propagation de maladies phytosanitaires (ci-après : arbres « à risque ») est soumise à autorisation du département. (2)
 
 Chapitre II Procédure
@@ -73,11 +73,11 @@ l'extension des voies de communication et l'aménagement des quartiers ou locali
 zones de développement, du 29 juin 1957.(2)
 2 Les arbres à conserver doivent être relevés avec précision, avant d’être reportés sur les plans localisés de quartier.
 3 Les abattages nécessaires à la réalisation des constructions elles-mêmes sont, pour le surplus, soumis à la procédure des articles 4 à 7 du présent règlement.
-4 Lorsqu’une modification d’un plan localisé de quartier intervient, le département de l’urbanisme (6) en informe la direction générale (3), de manière à ce que cette dernière puisse se
-prononcer.
+4 Lorsqu’une modification d’un plan localisé de quartier intervient, le département de l’aménagement, du logement et de l’énergie (7) en informe la direction générale (3), de manière à ce
+que cette dernière puisse se prononcer.
 Art. 9 Coordination avec les autorisations de construire
 1 Les autorisations d’abattage ou de défrichage liées à un projet de construction sont publiées simultanément aux autorisations définitives de construire, de la compétence du
-département de l’urbanisme (6).
+département de l’aménagement, du logement et de l’énergie(7).
 2 Elles ne sont exécutoires qu’après l’entrée en force des autorisations de construire, soit après l’expiration des délais de recours, soit après l’épuisement des voies de recours, y
 compris devant une juridiction fédérale.
 Art. 10 Cas de peu d’importance
@@ -166,25 +166,14 @@ Art. 20 Commission des arbres
 Chapitre IV Emoluments
 Art. 21 Bases de calcul
 1 Pour toute requête d'abattage, d'élagage d'arbres ou de défrichage de haies vives et de boqueteaux, le département perçoit un émolument calculé comme suit :
-a)
-
-b)
-
-c)
-
-requête d’abattage :
-
-requête d’élagage :
-
-requête de défrichage :
+a) requête d’abattage :
 
 minimum
 
 150 F
 
-maximum
-
-1 000 F
+maximum 1 000 F
+b) requête d’élagage :
 
 minimum
 
@@ -194,21 +183,14 @@ maximum
 
 250 F
 
-minimum
+c) requête de défrichage : minimum
 
 150 F
 
-d)
+maximum 1 000 F
+d) prolongation :
 
-prolongation :
-
-maximum
-
-1 000 F
-
-forfaitaire
-
-50 F(2)
+forfaitaire 50 F(2)
 
 2 L’émolument est fixé en fonction de :
 a) l’ampleur des abattages, élagages, coupes ou défrichages projetés;
@@ -257,11 +239,13 @@ Entrée en vigueur
 18.05.2010
 12.10.2011
 03.09.2012
+15.05.2014
 
 11.11.2008
 18.05.2010
 01.01.2011
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3, 6, 8/4, 9/1)
@@ -272,3 +256,4 @@ a. : 18/3
 4. n.t. : rectification selon 7C/1, B 2 05 (3/1)
 5. n. : 21/5, 21/6, 22A
 6. n.t. : rectification selon 7C/1, B 2 05 (3/1, 8/4, 9/1)
+7. n.t. : rectification selon 7C/1, B 2 05 (3/1, 8/4, 9/1)
