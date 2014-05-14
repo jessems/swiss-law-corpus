@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 15.24"
 title: "Règlement relatif au contrôle sanitaire des piscines et bains publics"
 lang: "fr"
-version: "2013-06-19"
-source: "https://www.lexfind.ch/tolv/172405/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/172406/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31142"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ g) les bassins thérapeutiques. (6)
 5 Par établissements et emplacements de bains publics, on entend tous les lieux aménagés ou non permettant la natation ou la baignade en commun en eaux de surface naturelles
 courantes, ou stagnantes.
 Art. 2 Département compétent
-Le département des affaires régionales, de l’économie et de la santé (5) est chargé de l’exécution du présent règlement.
+Le département de l'emploi, des affaires sociales et de la santé (9) est chargé de l’exécution du présent règlement.
 Art. 3 (6) Tâches de contrôle
 1 Le contrôle sanitaire des piscines publiques est assuré par le service de la consommation et des affaires vétérinaires (ci-après : service) du département chargé de la santé.
 2 Le contrôle sanitaire des établissements et emplacements de bains publics en eaux de surface naturelles est assuré par le département chargé de l'écologie de l'eau.
@@ -141,6 +141,7 @@ n.t. : 1°cons., 2°cons., 1/4f, 1/4g, 3, 4, 5/1, 5/2, 6, 7/1, 8 (note), 8/2 phr
 a. : 17
 7. n.t. : Remplacement de « service de santé de la jeunesse » par « service de santé de l'enfance et de la jeunesse » : 7/2
 8. n.t. : 11
+9. n.t. : rectification selon 7C/1, B 2 05 (2)
 
 22.12.1993
 28.02.2006
@@ -158,8 +159,10 @@ a. : 17
 
 24.04.2013
 12.06.2013
+15.05.2014
 
 01.05.2013
 19.06.2013
+15.05.2014
 
 Modifications :
