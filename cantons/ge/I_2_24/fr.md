@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 24"
 title: "Loi sur la vente à l’emporter des boissons alcooliques"
 lang: "fr"
-version: "2011-08-30"
-source: "https://www.lexfind.ch/tolv/177063/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/177064/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31564"
 format: "pdf"
 ---
@@ -21,9 +21,9 @@ du 22 janvier 2004
 
 Le GRAND CONSEIL de la République et canton de Genève,
 vu la loi fédérale sur l'alcool, du 21 juin 1932;
-vu l'ordonnance sur les denrées alimentaires, du 1 er mars 1995;
+vu l'ordonnance fédérale sur les denrées alimentaires, du 1 er mars 1995;
 vu la loi fédérale sur le commerce itinérant, du 23 mars 2001;
-vu l'ordonnance sur le commerce itinérant, du 4 septembre 2002,
+vu l'ordonnance fédérale sur le commerce itinérant, du 4 septembre 2002,
 décrète ce qui suit :
 Art. 1 But
 1 La présente loi a pour but d'assurer qu'aucun établissement qui lui est soumis ne soit susceptible de troubler l'ordre public, en particulier la tranquillité et la santé publiques, du fait de
@@ -37,8 +37,9 @@ a) les dispositions de l'article 41 de la loi fédérale sur l'alcool, qui inter
 l'exécution de commandes collectives de boissons distillées, ainsi que la vente de boissons distillées au moyen de distributeurs automatiques;
 b) les dispositions de l'article 37a de l'ordonnance fédérale sur les denrées alimentaires, qui obligent les points de vente à être munis d'un écriteau bien visible indiquant les
 limites d'âge à respecter (soit 18 ans pour les boissons distillées et 16 ans pour les boissons fermentées);
-c) les dispositions de l'article 11 de la loi fédérale sur le commerce itinérant et de l'article 3 de l'ordonnance sur le commerce itinérant, qui interdisent la vente itinérante de
-boissons alcooliques, sous réserve de la prise de commandes de boissons fermentées, ainsi que la prise de commandes et la vente de boissons fermentées dans les marchés.
+c) les dispositions de l'article 11 de la loi fédérale sur le commerce itinérant et de l'article 3 de l'ordonnance fédérale sur le commerce itinérant, qui interdisent la vente itinérante
+de boissons alcooliques, sous réserve de la prise de commandes de boissons fermentées, ainsi que la prise de commandes et la vente de boissons fermentées dans les
+marchés.
 Art. 4 Interdiction
 1 La vente de boissons distillées et fermentées est formellement interdite :
 a) dans les stations-service et les magasins accessoires à celles-ci;
@@ -46,8 +47,8 @@ b) dans les commerces de vente et de location de cassettes vidéo.
 2 La vente de boissons distillées à des mineurs est strictement interdite (art. 41, al. 1, lettre i, de la loi fédérale sur l'alcool).
 3 La vente de boissons fermentées à des mineurs de moins de 16 ans est strictement interdite (art. 37a de l'ordonnance fédérale sur les denrées alimentaires).
 Art. 5 Autorisation
-1 La vente à l'emporter de boissons alcooliques est soumise à l'obtention préalable d'une autorisation délivrée par le département des affaires régionales, de l'économie et de la
-santé(4) (ci-après : département).
+1 La vente à l'emporter de boissons alcooliques est soumise à l'obtention préalable d'une autorisation délivrée par le département de la sécurité et de l'économie (6) (ci-après :
+département).
 2 Cette autorisation doit être requise lors de chaque création ou reprise d'un commerce existant.
 Art. 5A (5) Exception
 Les producteurs de boissons fermentées du canton peuvent vendre le produit de leur récolte sans être soumis à l’obtention d’une autorisation au sens de l’article 5.
@@ -92,8 +93,8 @@ Art. 12 Conditions de vente
 débit de boissons et l'hébergement, du 17 décembre 1987.
 Art. 13 Sanction administrative : fermeture pour défaut d'autorisation
 1 Le département intime l'ordre de cesser immédiatement l'exploitation de tout commerce dépourvu de l'autorisation exigée par l'article 5.
-2 A défaut d'exécution spontanée, il procède à la fermeture du commerce, avec apposition de scellés.
 
+2 A défaut d'exécution spontanée, il procède à la fermeture du commerce, avec apposition de scellés.
 Art. 14 Sanction administrative : fermeture pour cause de perturbation de l'ordre public
 1 Si les circonstances le justifient, un officier de police peut procéder à la fermeture immédiate, avec apposition de scellés, pour une durée maximale de 4 jours, de tout commerce
 vendant des boissons distillées et fermentées à l'emporter, dans lequel survient une perturbation grave et flagrante de l'ordre public. Il fait rapport sans délai au département.
@@ -139,12 +140,14 @@ Entrée en vigueur
 13.03.2009
 18.05.2010
 10.06.2011
+15.05.2014
 
 30.05.2006
 27.01.2007
 01.07.2009
 18.05.2010
 30.08.2011
+15.05.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (5)
@@ -152,3 +155,4 @@ Modifications :
 3. n.t. : 11/1
 4. n.t. : rectification selon 7C/1, B 2 05 (5/1)
 5. n. : 5A
+6. n.t. : rectification selon 7C/1, B 2 05 (5/1)
