@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 40.01"
 title: "Règlement d’exécution de la loi sur la statistique publique cantonale"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/178484/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/178485/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31708"
 format: "pdf"
 ---
@@ -72,8 +72,8 @@ a) la production de données chiffrées, à usage propre d’un organisme soumis
 b) l’élaboration de données comptables;
 c) la conduite d’enquêtes destinées à connaître l’opinion, les besoins ou les intentions d’usagers ou de bénéficiaires de prestations ou d’équipements publics.
 Art. 2 Autorité compétente
-1 L’office cantonal de la statistique (ci-après : office) est l’autorité compétente chargée de l’application de la loi et du présent règlement.
-2 L’office est rattaché au département des finances. (2)
+1 L’office cantonal de la statistique (ci-après : l’office) est l’autorité compétente chargée de l’application de la loi et du présent règlement.
+2 L’office est rattaché au département présidentiel (7).(2)
 Art. 3 Activités confiées à des tiers
 Lorsque des activités statistiques sont confiées à des tiers, le mandataire doit respecter les dispositions prévues par le présent règlement.
 Art. 4 Activités réalisées pour la Confédération ou des organisations internationales
@@ -183,7 +183,7 @@ Chapitre IV Conseil de la statistique cantonale
 Art. 15(4) Institution
 1 Il est institué un conseil de la statistique cantonale (ci-après : conseil de la statistique), à caractère consultatif, comprenant au maximum 20 membres. Le conseil de la statistique est
 chargé de traiter des questions de principe et de politique générale concernant la statistique publique cantonale et d’assurer une concertation permanente entre ses divers partenaires.
-2 Le conseil est rattaché au département des finances. Il réunit des représentants des principaux partenaires de la statistique publique cantonale.
+2 Le conseil est rattaché au département présidentiel (7). Il réunit des représentants des principaux partenaires de la statistique publique cantonale.
 Art. 16 Mission
 1 Le conseil de la statistique a notamment pour mission de :
 a) participer à la formulation des besoins généraux à satisfaire en matière d’information statistique cantonale;
@@ -273,6 +273,7 @@ Entrée en vigueur
 10.03.2010
 26.05.2010
 04.03.2013
+15.05.2014
 
 01.03.2002
 28.02.2006
@@ -280,6 +281,7 @@ Entrée en vigueur
 01.06.2010
 02.06.2010
 04.03.2013
+15.05.2014
 
 Modifications :
 1. n.t. : 15/1, 17/1
@@ -288,3 +290,4 @@ Modifications :
 4. n.t. : 15, 17/1; a. : 17/3
 5. n.t. : 17/1a, 17/1f, 17/1g, 17/1k
 6. n.t. : rectification selon 7C/1, B 2 05 (17/1e)
+7. n.t. : rectification selon 7C/1, B 2 05 (2/2, 15/2)
