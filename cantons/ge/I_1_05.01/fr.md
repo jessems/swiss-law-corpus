@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 05.01"
 title: "Règlement d’exécution de la loi sur les heures d’ouverture des magasins"
 lang: "fr"
-version: "2012-11-12"
-source: "https://www.lexfind.ch/tolv/169937/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/169938/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30893"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 21 février 1969
 (Entrée en vigueur : 1 er février 1969)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 
 Chapitre I Exceptions générales
@@ -77,9 +77,9 @@ Dépôts de pain, de pâtisserie et de confiserie
 4 Les dépôts de pain, de pâtisserie et de confiserie doivent observer le même jour de fermeture que leur principal fournisseur.
 Tea-rooms
 
-5 Les tea-rooms, crémeries, restaurants ou autres établissements analogues autorisés comme tels par le département des affaires régionales, de l'économie et de la santé (15) sont
-régis par la loi sur la restauration, le débit de boissons et l'hébergement, du 17 décembre 1987; ces établissements ne peuvent vendre à l'emporter le soir après 19 h 30 que des
-préparations offertes usuellement à leur clientèle.(13)
+5 Les tea-rooms, crémeries, restaurants ou autres établissements analogues autorisés comme tels par le département de la sécurité et de l'économie (18) sont régis par la loi sur la
+restauration, le débit de boissons et l'hébergement, du 17 décembre 1987; ces établissements ne peuvent vendre à l'emporter le soir après 19 h 30 que des préparations offertes
+usuellement à leur clientèle. (13)
 Art. 7 (4) Vacances pour les boulangeries-pâtisseries
 Les boulangeries-pâtisseries, qui ferment au minimum 3 semaines consécutives en juillet et en août pour cause de vacances, peuvent, à titre de compensation, rester ouvertes pendant
 une même période jusqu’au 21 septembre au plus tard sous les réserves suivantes :
@@ -143,7 +143,7 @@ Art. 10(13) Sanctions
 Les contrevenants aux dispositions du présent règlement sont passibles des sanctions administratives et des amendes prévues aux articles 32 et 34 de la loi.
 Art. 11 Clause abrogatoire
 Le règlement sur la fermeture des magasins, du 26 décembre 1958, et l’arrêté du département du commerce, de l’industrie et du travail fixant les limites de l’agglomération urbaine en
-matière de fermeture des magasins, du 16 juillet 1963, sont abrogés.
+matière de fermeture des magasins du, 16 juillet 1963, sont abrogés.
 Art. 12 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er février 1969.
 Art. 13(12) Dispositions transitoires
@@ -202,11 +202,13 @@ Entrée en vigueur
 18.05.2010
 31.08.2010
 12.11.2012
+15.05.2014
 
 24.12.2009
 18.05.2010
 31.08.2010
 12.11.2012
+15.05.2014
 
 Modifications :
 1. n.t. : 8/2
@@ -228,3 +230,4 @@ a. : 2/5
 15. n.t. : rectification selon 7C/1, B 2 05 (6/5)
 16. n.t. : rectification selon 7C/1, B 2 05 (9B/2)
 17. n.t. : rectification selon 7C/1, B 2 05 (9B/2)
+18. n.t. : rectification selon 7C/1, B 2 05 (6/5)
