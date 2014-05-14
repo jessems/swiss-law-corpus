@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 6 10.04"
 title: "Règlement relatif aux fermes et loyers cantonaux"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/172765/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/172766/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31174"
 format: "pdf"
 ---
@@ -21,10 +21,11 @@ du 6 janvier 1934
 Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 Art. 1 (6) Redevances cantonales
-Le département de l’urbanisme (7) et le département de l’intérieur, de la mobilité et de l’environnement (7) sont chargés de s’occuper des redevances cantonales (notamment
-autorisations à bien plaire, empiétement, saillies, fouilles, occupations du domaine public, grèves, ports et débarcadères sur le lac, concessions pour extraction de gravier).
+Le département de l’aménagement, du logement et de l’énergie (8) et le département de l’environnement, des transports et de l’agriculture (8) sont chargés de s’occuper des redevances
+cantonales (notamment autorisations à bien plaire, empiétement, saillies, fouilles, occupations du domaine public, grèves, ports et débarcadères sur le lac, concessions pour extraction
+de gravier).
 Art. 2 (6) Gérances et locations
-Le département de l’urbanisme (7) est chargé du service des fermes et loyers cantonaux, soit de la gérance des bâtiments et terrains appartenant à l’Etat et de toutes les locations
+Le département des finances (8) est chargé du service des fermes et loyers cantonaux, soit de la gérance des bâtiments et terrains appartenant à l’Etat et de toutes les locations
 cantonales.
 [Art. 3, 4, 5, 6] (6)
 Art. 7 (1)
@@ -57,6 +58,7 @@ Entrée en vigueur
 18.05.2010
 29.06.2011
 03.09.2012
+15.05.2014
 
 28.02.1964
 01.01.1994
@@ -64,6 +66,7 @@ Entrée en vigueur
 18.05.2010
 07.07.2011
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n.t. : 2, 7
@@ -74,3 +77,4 @@ Création du RSG
 5. n.t. : rectification selon 7C/1, B 2 05 (6)
 6. n.t. : 1, 2; a. : 3, 4, 5, 6
 7. n.t. : rectification selon 7C/1, B 2 05 (1, 2)
+8. n.t. : rectification selon 7C/1, B 2 05 (1, 2)
