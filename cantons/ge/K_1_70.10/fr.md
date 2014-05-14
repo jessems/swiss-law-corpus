@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.10"
 title: "Règlement sur la protection contre le bruit et les vibrations"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/174194/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/174195/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31308"
 format: "pdf"
 ---
@@ -85,10 +85,10 @@ e) de se prononcer sur la compatibilité des projets d'assainissement qui lui so
 f) de rendre régulièrement compte au Conseil d'Etat du suivi de ses activités.
 3 Elle est composée de représentants des services et collectivités publics suivants, nommés par le Conseil d'Etat :
 a) le service spécialisé (12);
-b) l’office du génie civil (5);
+b) la direction générale du génie civil (16);
 c) l'office de l’urbanisme; (10)
 d) l’office du patrimoine et des sites (5);
-e) la direction générale de la mobilité (5);(10)
+e) la direction générale des transports (16);(10)
 f) les transports publics genevois; (12)
 g) la gendarmerie;(12)
 h) la Ville de Genève. (12)
@@ -150,8 +150,8 @@ Art. 13 Protection contre le bruit des installations sportives ou de loisirs en 
 L’office de l’urbanisme (11) est l'autorité compétente pour l'exécution de l'OPB (12) quand il s'agit de nuisances sonores et de vibrations produites par des installations sportives et de
 loisirs en plein air.
 Art. 14 Protection contre le bruit des routes
-1 L’office du génie civil(5) prend les décisions nécessaires à l'exécution de l'OPB (12) lorsqu'il s'agit de nuisances sonores et de vibrations produites par le trafic routier. La direction
-générale de la mobilité(5) est consultée à chaque fois que cela est nécessaire.
+1 La direction générale du génie civil (16) prend les décisions nécessaires à l'exécution de l'OPB (12) lorsqu'il s'agit de nuisances sonores et de vibrations produites par le trafic routier.
+La direction générale des transports(16) est consultée à chaque fois que cela est nécessaire.
 2 La direction générale du génie civil assure la coordination de l'assainissement des routes cantonales et communales ainsi que la gestion des subventions fédérales. Elle élabore les
 plans pluriannuels d'assainissement et les communique à la Confédération selon le calendrier fixé par l'OPB.(12)
 3 L'élaboration et la réalisation des projets d'assainissement incombent au détenteur de l'installation routière.
@@ -190,12 +190,12 @@ Art. 16 Protection contre le bruit des machines mobiles
 1 L’office de l’urbanisme(11) prend toutes les décisions nécessaires à l'exécution de l'OPB (12) lorsqu'il s'agit de nuisances sonores et de vibrations produites par des chantiers.
 2 Le service spécialisé (12) est l'autorité compétente pour l'exécution de l'OPB (12) lorsqu'il s'agit de nuisances sonores et de vibrations produites par d'autres machines mobiles. Il
 octroie notamment les dérogations exceptionnelles en matière d'utilisation des souffleuses à feuilles selon le règlement concernant la tranquillité publique(11), du 8 août 1956.
-3 L’office cantonal des véhicules (14) ainsi que la gendarmerie prennent les mesures découlant de la limitation du bruit excessif des véhicules à moteur qui a une origine technique ou
-qui relève du comportement inapproprié du conducteur.
+3 Le service cantonal des véhicules ainsi que la gendarmerie prennent les mesures découlant de la limitation du bruit excessif des véhicules à moteur qui a une origine technique ou qui
+relève du comportement inapproprié du conducteur.(15)
 
 Chapitre VI Nuisances sonores liées à des manifestations
 Art. 17 Protection du public contre le bruit lors de manifestations sportives ou de loisirs en plein air (12)
-1 Le département de la sécurité (11) est l'autorité compétente pour l'exécution de l'ordonnance son et laser, lors de manifestations sportives et de loisirs en plein air.
+1 Le département de la sécurité et de l’économie (16) est l'autorité compétente pour l'exécution de l'ordonnance son et laser, lors de manifestations sportives et de loisirs en plein air.
 2 En cas de nécessité, il requiert le préavis du service spécialisé (12).
 3 Les contrôles d'exposition du public aux nuisances sonores, lors de manifestations en plein air, sont effectués par la gendarmerie. Celle-ci peut faire appel au service spécialisé (12)
 afin que celui-ci procède à des contrôles ou des expertises.
@@ -223,8 +223,8 @@ entreprises, du 7 décembre 2010.(8)
 Art. 21(12) Voies de recours
 1 Les articles 25 et 26 de la loi cantonale sont applicables aux recours contre les décisions prises par les services du département chargé de l'environnement.
 2 L'article 132 de la loi sur l'organisation judiciaire, du 26 septembre 2010, et la loi sur la procédure administrative, du 12 septembre 1985, sont applicables aux recours contre les
-décisions prises par les services du département de l'urbanisme et par la direction générale du génie civil du département de l'intérieur, de la mobilité et de l'environnement. Le recours
-préalable auprès du Tribunal administratif de première instance demeure réservé, lorsque celui-ci est prévu par une loi cantonale.
+décisions prises par les services du département de l’aménagement, du logement et de l’énergie (16) et par la direction générale du génie civil du département de l'environnement, des
+transports et de l’agriculture(16). Le recours préalable auprès du Tribunal administratif de première instance demeure réservé, lorsque celui-ci est prévu par une loi cantonale.
 
 Chapitre VIII Dispositions finales et transitoires
 Art. 22 Entrée en vigueur
@@ -281,8 +281,12 @@ vigueur
 14.11.2012
 
 04.03.2013
+16.04.2014
+15.05.2014
 
 04.03.2013
+23.04.2014
+15.05.2014
 
 Modifications :
 1. n. : 7/3g, (d. : 9/2 >> 9/3) 9/2; n.t. : 4/1g
@@ -303,6 +307,10 @@ a. : 6/3f ( d. : 6/3g-i >> 6/3f-h), 7/3c ( d. : 7/3d-g >> 7/3c-f), section 1 du 
 Remplacement de « service de protection contre le bruit et les rayonnements non ionisants » par « service spécialisé » : 6/3a, 7/3a, 9/1, 9/2, 10/3, 15/4, 16/2, 17/2,
 17/3;
 Remplacement de « ordonnance sur la protection contre le bruit » par « OPB » : 12/1, 13, 14/1, 16/1, 16/2
+(approbation par la Confédération
+le 20.02.2013)
 13. n.t. : Remplacement de « service de protection contre le bruit et les rayonnements non ionisants » par « service de l’air, du bruit et des rayonnements non
 ionisants » : 4 (note), 4/1
 14. n.t. : rectification selon 7C/1, B 2 05 (7/3e, 16/3)
+15. n.t. : 16/3
+16. n.t. : rectification selon 7C/1, B 2 05 (6/3b, 6/3e, 14/1, 17/1, 21/2)
