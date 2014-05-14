@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 10"
 title: "Loi sur les allocations familiales"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/170643/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/170644/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30966"
 format: "pdf"
 ---
@@ -186,8 +186,9 @@ d’employeurs et de salariés.
 2 Sont également autorisées à appliquer la présente loi les caisses privées qui sont gérées par une caisse de compensation AVS et qui se sont préalablement annoncées au fonds
 cantonal de compensation des allocations familiales prévu par l'article 31. (13)
 Art. 15(15) Procédure d’autorisation
-1 Les associations qui veulent obtenir une autorisation de pratiquer pour une caisse d'allocations familiales doivent présenter une demande écrite au département de la solidarité et de
-l’emploi (ci-après : département) et joindre les statuts de la caisse, ainsi que les documents nécessaires pour déterminer si les conditions de l'article 14 sont réalisées.
+1 Les associations qui veulent obtenir une autorisation de pratiquer pour une caisse d'allocations familiales doivent présenter une demande écrite au département de l'emploi, des
+affaires sociales et de la santé(20) (ci-après : département) et joindre les statuts de la caisse, ainsi que les documents nécessaires pour déterminer si les conditions de l'article 14 sont
+réalisées.
 2 La décision du département peut faire l’objet d’un recours, dans un délai de 30 jours à partir de sa notification, devant la chambre des assurances sociales de la Cour de justice (17).
 Art. 16(13) Fusion et dissolution d'une caisse; retrait de l'autorisation
 1 Toute décision de fusion ou de dissolution doit être prise par l'organe compétent de la caisse et portée sans délai à la connaissance du département qui fixe la date de la fusion ou de
@@ -220,7 +221,7 @@ Caisse d'allocations familiales pour personnes sans activité (CAFNA)
 d'allocations familiales, qui reçoit une indemnité pour couvrir les frais de gestion, fixée par le Conseil d'Etat.
 Art. 19(6)
 Art. 20 Surveillance, contrôle et révision
-1 Le conseil d'administration de l'Office cantonal des assurances sociales, institué par la loi relative à l'Office cantonal des assurances sociales, du 20 septembre 2002, exerce la
+1 Le conseil d'administration de l'office cantonal des assurances sociales, institué par la loi relative à l'office cantonal des assurances sociales, du 20 septembre 2002, exerce la
 surveillance sur les caisses publiques. Il peut en confier l'exécution à la caisse cantonale genevoise de compensation.(7)
 2 L’article 17 est applicable par analogie.
 
@@ -261,7 +262,6 @@ Dans la mesure où l’article 24 n’en dispose pas autrement, le changement de
 survivants, applicable par analogie.
 
 Titre V Couverture financière
-
 Art. 26(13) Principe
 1 A l'exclusion des prestations versées par la caisse d'allocations familiales pour personnes sans activité, les allocations familiales sont financées par :
 a) les contributions des employeurs;
@@ -301,7 +301,7 @@ b) les frais de gestion. (13)
 a) 1 président désigné par le Conseil d’Etat;
 b) 4 membres désignés par les partenaires sociaux en fonction de leurs compétences en matière d’assurances sociales et de gestion financières, à raison de deux pour l’Union
 des associations patronales genevoises et 2 pour la Communauté genevoise d’action syndicale;
-c) 1 représentant du département de la solidarité et de l’emploi. (10)
+c) 1 représentant du département (20).(10)
 5 Le fonds est exonéré des impôts cantonaux et communaux.
 6 Le contrôle périodique du fonds est assuré par l’Inspection cantonale des finances.
 Art. 32(13) Compétences et fonctionnement du conseil d'administration du fonds cantonal de compensation
@@ -340,9 +340,9 @@ de la procédure.
 être formé recours.
 Art. 38A(16) Recours et action
 1 Les décisions sur opposition, et celles contre lesquelles la voie de l’opposition n’est pas ouverte, peuvent faire l’objet d’un recours auprès de la chambre des assurances sociales de
+
 la Cour de justice, dans un délai de 30 jours à partir de leur notification.
 2 La chambre des assurances sociales de la Cour de justice, saisie par la voie d’action directe, statue sur les différends entre caisses d’allocations familiales relatifs à l’application de la
-
 présente loi.
 Art. 38B(9) Révision et reconsidération
 1 Les décisions et les décisions sur opposition formellement passées en force sont soumises à révision si le bénéficiaire ou les caisses, respectivement le fonds cantonal de
@@ -468,6 +468,7 @@ L sur les allocations familiales
 01.01.2011
 23.06.2011
 16.11.2012
+15.05.2014
 
 01.01.2011
 31.08.2010
@@ -475,6 +476,7 @@ L sur les allocations familiales
 01.01.2011
 01.01.2012
 01.01.2013
+15.05.2014
 
 Modifications et commentaire :
 a. ad 2/1b, 28 : (entrée en vigueur différée)
@@ -501,3 +503,4 @@ a. : 9, 31/7, 42
 17. n.t. : rectification selon 7C/1, B 2 05 (15/2, 16/2)
 18. n.t. : 8, 27/3
 19. n.t. : 2/c, 2/d, 27/2
+20. n.t. : rectification selon 7C/1, B 2 05 (15/1, 31/4c)
