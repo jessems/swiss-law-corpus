@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 45.03"
 title: "Règlement relatif à l'examen pour moniteur canin agréé"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/178630/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/178631/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31725"
 format: "pdf"
 ---
@@ -27,8 +27,8 @@ Art. 1 But de l'examen
 L'examen pour moniteur canin agréé a pour but de déterminer si le candidat dispose des connaissances théoriques et pratiques nécessaires pour enseigner la cynologie aux
 conducteurs de chiens d'intervention de la police et des entreprises de sécurité et pour encadrer les unités cynophiles.
 Art. 2 Commission d'examen
-1 La commission d'examen (ci-après : la commission), nommée par le département de la sécurité (1) (ci-après : département), est composée de 4 membres et 2 suppléants de la
-brigade des chiens, d'un membre et un suppléant du service des armes, explosifs et autorisations (ci-après : service), du vétérinaire cantonal et son suppléant.
+1 La commission d'examen (ci-après : la commission), nommée par le département de la sécurité et de l’économie (2) (ci-après : département), est composée de 4 membres et 2
+suppléants de la brigade des chiens, d'un membre et un suppléant du service des armes, explosifs et autorisations (ci‑après : service), du vétérinaire cantonal et son suppléant.
 2 Elle désigne son président, organise son fonctionnement et se réunit en fonction des besoins.
 3 Elle prépare les directives et les documents d'examens, organise les épreuves et évalue les résultats, qui sont rendus le même jour aux candidats.
 4 Le service assure le secrétariat de la commission.
@@ -89,8 +89,11 @@ Entrée en vigueur
 25.04.2012
 
 03.09.2012
+15.05.2014
 
 03.09.2012
+15.05.2014
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+2. n.t. : rectification selon 7C/1, B 2 05 (2/1)
