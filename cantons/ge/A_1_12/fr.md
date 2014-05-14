@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 1 12"
 title: "Loi relative aux organismes de coopération transfrontalière"
 lang: "fr"
-version: "2011-06-16"
-source: "https://www.lexfind.ch/tolv/179418/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/179419/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31812"
 format: "pdf"
 ---
@@ -96,7 +96,7 @@ Art. 7 Représentation
 Art. 8 Actes de l’organisme de coopération transfrontalière
 1 Les décisions de l'assemblée sont exécutoires de plein droit.
 2 Les voies de droit ordinaires demeurent réservées contre tout acte de l’organisme de coopération transfrontalière produisant un effet juridique.
-3 Les décisions adoptées par l'assemblée sont transmises, pour information, au service des affaires extérieures de l'Etat de Genève.
+3 Les décisions adoptées par l'assemblée sont transmises, pour information, au service des affaires extérieures et fédérales (2) de l'Etat de Genève.
 
 Art. 9 Responsabilité
 1 Les membres de l’organisme de coopération transfrontalière sont tenus d'exécuter de bonne foi les obligations qu'ils ont à l'égard de leurs partenaires et de l’organisme de
@@ -143,8 +143,11 @@ Entrée en vigueur
 13.01.2009
 
 14.04.2011
+15.05.2014
 
 16.06.2011
+15.05.2014
 
 Modifications :
 1. n.t. : 3/3, 3/5, 3/6, 4/1, 11/1
+2. n.t. : rectification selon 7C/1, B 2 05 (8/3)
