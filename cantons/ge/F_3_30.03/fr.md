@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 3 30.03"
 title: "Règlement sur les bains publics"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/170455/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/170456/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30947"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ Art. 6 Horaires d’ouverture (9)
 Il est interdit, dans les bains publics, de se baigner avant l’ouverture ou après la fermeture de l’établissement.
 Art. 7 Instructions du département(9)
 Pour tout ce qui concerne la sécurité des baigneurs, le bon ordre et la décence dans les bains publics, le gardien doit se conformer aux instructions qui peuvent lui être données par le
-département de la sécurité(11).
+département de la sécurité et de l’économie (12).
 Art. 8 Sanctions pénales(9)
 Les contrevenants aux dispositions qui précèdent sont passibles de peines de police.
 Art. 9 (3) Clause abrogatoire (9)
@@ -99,9 +99,11 @@ Entrée en vigueur
 
 18.05.2010
 03.09.2012
+15.05.2014
 
 18.05.2010
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n. : 2bis, 4bis; n.t. : 1
@@ -117,3 +119,4 @@ Création du RSG
 a. : 1/2
 10. n.t. : rectification selon 7C/1, B 2 05 (7)
 11. n.t. : rectification selon 7C/1, B 2 05 (7)
+12. n.t. : rectification selon 7C/1, B 2 05 (7)
