@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 10.01"
 title: "Règlement d’application de la loi sur les forêts"
 lang: "fr"
-version: "2013-09-18"
-source: "https://www.lexfind.ch/tolv/175176/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/175177/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31396"
 format: "pdf"
 ---
@@ -23,7 +23,8 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorités compétentes
-1 Le département de l’intérieur, de la mobilité et de l’environnement (10) (ci‑après : département) est l’autorité compétente pour l’application de la loi sur les forêts, du 20 mai 1999 (ciaprès : la loi).
+1 Le département de l’environnement, des transports et de l’agriculture (14) (ci‑après : département) est l’autorité compétente pour l’application de la loi sur les forêts, du 20 mai 1999
+(ci-après : la loi).
 2 Il agit par l’intermédiaire de l’inspecteur cantonal des forêts (ci-après : l’inspecteur), rattaché à la direction générale de la nature et du paysage (7) (ci‑après : la direction générale (7)).
 3 Le département est assisté dans sa tâche par la commission consultative de la diversité biologique, instituée par la loi instituant une commission consultative de la diversité
 biologique, du 20 mai 1999 (ci-après : la commission).
@@ -102,8 +103,8 @@ recours.
 
 Section 3 Constructions
 Art. 16 Constructions
-Les constructions visées aux articles 11, 13, 14 et 15 de la loi relèvent de la compétence du département de l’urbanisme (10) et sont soumises à la procédure prévue par la loi sur les
-constructions et les installations diverses, du 14 avril 1988.
+Les constructions visées aux articles 11, 13, 14 et 15 de la loi relèvent de la compétence du département de l’aménagement, du logement et de l’énergie (14) et sont soumises à la
+procédure prévue par la loi sur les constructions et les installations diverses, du 14 avril 1988.
 
 Chapitre III Protection des forêts
 Art. 17 Clairières
@@ -312,6 +313,7 @@ R d'application de la loi sur les forêts
 07.11.2012
 04.03.2013
 11.09.2013
+15.05.2014
 
 11.06.2009
 18.05.2010
@@ -319,6 +321,7 @@ R d'application de la loi sur les forêts
 14.11.2012
 04.03.2013
 18.09.2013
+15.05.2014
 
 Modifications :
 1. n.t. : 40/2
@@ -335,3 +338,4 @@ Modifications :
 11. n.t. : Remplacement de « service de protection de l’air » par « service de l’air, du bruit et des rayonnements non ionisants » : 25/4
 12. n.t. : rectification selon 7C/1, B 2 05 (40/2)
 13. n.t. : section 3 du chap. V, 46
+14. n.t. : rectification selon 7C/1, B 2 05 (1/1, 16)
