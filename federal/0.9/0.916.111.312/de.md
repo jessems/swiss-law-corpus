@@ -4,8 +4,8 @@ sr: "0.916.111.312"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/899"
 title: "Ernährungshilfe-Übereinkommen vom 25. April 2012"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/899/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-899-20130101-de-pdf-a.pdf"
+version: "2014-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/899/20140515/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-899-20140515-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Abgeschlossen in London am 25. April 2012
 Schweizerische Ratifikationsurkunde hinterlegt am 10. Oktober 2012
 In Kraft getreten für die Schweiz am 1. Januar 2013
 
-(Stand am 1. Januar 2013)
+(Stand am 15. Mai 2014)
 
 Präambel
 Die Vertragsparteien dieses Übereinkommens,
@@ -54,7 +54,7 @@ Der französische Originaltext findet sich unter der gleichen Nummer in der ents
 
 0.916.111.312
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Landwirtschaftliche Produktion
 
 In der Erkenntnis, dass die Vertragsparteien über eigene Strategien bei der Bereitstellung von Nahrungsmittelhilfe in Notfall- und Nicht-Notfall-Situationen verfügen;
 Eingedenk des 1996 in Rom verabschiedeten Aktionsplans des Welternährungsgipfels sowie der in der Erklärung des Welternährungsgipfels zur Ernährungssicherheit
@@ -131,7 +131,7 @@ Marktentwicklungsziele der Vertragsparteien dient.
 
 0.916.111.312
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Landwirtschaftliche Produktion
 
 (vii) Die Wiederausfuhr von Nahrungsmittelhilfe ist so weit wie möglich zu
 vermeiden, ausser es kann dadurch einer Notsituation vorgebeugt oder
@@ -212,7 +212,7 @@ so bald wie möglich, spätestens jedoch sechs Monate nach dem Inkrafttreten die
 
 0.916.111.312
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Landwirtschaftliche Produktion
 
 5. Jede Vertragspartei setzt das Sekretariat von jeglicher Änderung ihrer jährlichen
 Mindestverpflichtung in den darauffolgenden Jahren spätestens am fünfzehnten
@@ -290,7 +290,7 @@ Bericht vor, der nach Massgabe der Verfahrens- und Durchführungsregeln erarbeit
 
 0.916.111.312
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Landwirtschaftliche Produktion
 
 6. Der Ausschuss soll den Vertragsparteien als Diskussionsplattform für Themen im
 Zusammenhang mit der Ernährungshilfe dienen, wie z.B. die Notwendigkeit, für
@@ -380,7 +380,7 @@ Republik, Rumänien, die Slowakische Republik, die Republik Slowenien, das Kö9
 
 0.916.111.312
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Landwirtschaftliche Produktion
 
 nigreich Spanien, das Königreich Schweden, die Schweizerische Eidgenossenschaft,
 das Vereinigte Königreich Grossbritannien und Nordirland sowie für die Vereinigten
@@ -475,7 +475,7 @@ Unterzeichnerstaaten über die erhaltenen Mitteilungen.
 0.916.111.312
 Art. 19
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Landwirtschaftliche Produktion
 
 Verbindliche Wortlaute
 
@@ -485,7 +485,7 @@ Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Über
 Geschehen zu London am 25. April 2012.
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 26. November 2012
+Geltungsbereich am 15. Mai 20143
 Vertragsstaaten
 
 Ratifikation
@@ -493,17 +493,36 @@ Ratifikation
 Inkrafttreten
 
 Dänemarka
+Europäische Union
+Finnland
 Japan
 Kanada
+Luxemburg
+Österreich
+Russland
+Schweden
 Schweiz
+Slowenien
 Vereinigte Staaten
 
 6. November 2012
+28. November 2012
+21. Dezember 2012
 24. Juli
 2012
 23. November 2012
+29. April
+2014
+29. Januar
+2013
+3. April
+2014 B
+12. Mai
+2014 B
 10. Oktober
 2012
+8. Mai
+2014 B
 26. September 2012
 
 1. Januar
@@ -511,15 +530,34 @@ Vereinigte Staaten
 1. Januar
 1. Januar
 1. Januar
+29. April
+29. Januar
+3. April
+12. Mai
+1. Januar
+8. Mai
+1. Januar
+
+2013
+2013
+2013
+2013
+2013
+2014
+2013
+2014
+2014
+2013
+2014
+2013
 
 a
 
-12
-
 Das Übereinkommen gilt nicht für Grönland und die Färöer.
 
-2013
-2013
-2013
-2013
-2013
+3
+
+AS 2012 7487 und 2014 1229. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+
+12

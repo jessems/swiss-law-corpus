@@ -4,8 +4,8 @@ sr: "0.916.111.312"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/899"
 title: "Convenzione del 25 aprile 2012 sull'assistenza alimentare"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/899/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-899-20130101-it-pdf-a.pdf"
+version: "2014-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/899/20140515/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-899-20140515-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Conclusa a Londra il 25 aprile 2012
 Ratificata dalla Svizzera con strumento depositato il 10 ottobre 2012
 Entrata in vigore per la Svizzera il 1° gennaio 2013
 
-(Stato 1° gennaio 2013)
+(Stato 15 maggio 2014)
 
 Preambolo
 Le Parti della presente Convenzione,
@@ -56,7 +56,7 @@ sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
 
 0.916.111.312
 
-Produzione, importazione, esportazione e smercio
+Produzione agricola
 
 riconoscendo che le Parti seguono le loro politiche in materia di concessione di
 assistenza alimentare nelle situazioni di emergenza e di non emergenza;
@@ -151,7 +151,7 @@ e nutrizionale delle popolazioni più vulnerabili,
 
 0.916.111.312
 
-Produzione, importazione, esportazione e smercio
+Produzione agricola
 
 (ii) coinvolgere i beneficiari, e se del caso le altre parti interessate, nella valutazione del loro fabbisogno e nella concezione, attuazione, controllo e
 valutazione dell’assistenza alimentare,
@@ -256,7 +256,7 @@ normali strutture della produzione e degli scambi internazionali.
 
 0.916.111.312
 
-Produzione, importazione, esportazione e smercio
+Produzione agricola
 
 9. Le Parti devono garantire che la fornitura di assistenza alimentare non sia collegata direttamente o indirettamente, in modo formale o informale, esplicitamente o
 implicitamente, a esportazioni commerciali di prodotti agricoli o di altri beni e
@@ -359,7 +359,7 @@ all’inizio di ciascuna sessione ufficiale o riunione informale;
 
 0.916.111.312
 
-Produzione, importazione, esportazione e smercio
+Produzione agricola
 
 e)
 
@@ -467,7 +467,7 @@ Comitato conformemente all’articolo 13 paragrafo 2, ma che non ha ancora depos
 
 0.916.111.312
 
-Produzione, importazione, esportazione e smercio
+Produzione agricola
 
 si applica provvisoriamente a questo Stato, territorio doganale a sé stante o
 all’Unione europea a partire dalla data di deposito della sua notifica.
@@ -548,47 +548,89 @@ Fatto a Londra, il 25 aprile 2012.
 
 0.916.111.312
 
-Produzione, importazione, esportazione e smercio
+Produzione agricola
 
-Campo d’applicazione il 26 novembre 2012
+Campo d’applicazione il 15 maggio 20143
 Stati partecipanti
 
 Ratifica
+Adesione (A)
 
+Austria
 Canada
 Danimarcaa
+Finlandia
 Giappone
+Lussemburgo
+Russia
+Slovenia
 Stati Uniti
+Svezia
 Svizzera
+Unione europea
 
+29 gennaio
 23 novembre
 6 novembre
+21 dicembre
 24 luglio
+29 aprile
+3 aprile
+8 maggio
 26 settembre
+12 maggio
 10 ottobre
-
-a
-
-12
+28 novembre
 
 Entrata in vigore
 
+2013
 2012
 2012
 2012
+2012
+2014
+2014 A
+2014 A
+2012
+2014 A
 2012
 2012
 
+29 gennaio
 1° gennaio
 1° gennaio
 1° gennaio
+1° gennaio
+29 aprile
+3 aprile
+8 maggio
+1° gennaio
+12 maggio
 1° gennaio
 1° gennaio
 
-La Convenzione non si applica né alla Groenlandia né alle Isole Faeröer.
+a
+
+La Conv. non si applica né alla Groenlandia né alle Isole Faeröer.
+
+3
+
+RU 2012 7487 e 2014 1229.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
+
+12
 
 2013
 2013
 2013
+2013
+2013
+2014
+2014
+2014
+2013
+2014
 2013
 2013
