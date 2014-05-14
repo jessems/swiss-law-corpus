@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 65.01"
 title: "Règlement d’exécution de la loi sur les cimetières"
 lang: "fr"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/170587/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/170588/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30960"
 format: "pdf"
 ---
@@ -113,7 +113,7 @@ la dépouille et les conditions de la nouvelle inhumation ou de l'incinération.
 Art. 19 Moyen de transport
 Aucun transport de cadavre ne peut avoir lieu dans le canton autrement que dans une voiture fermée, fourgon ou corbillard.
 Art. 20 Transport hors du canton
-1 Le laissez-passer est délivré sur demande par le département de la sécurité (ci-après : département). (14)
+1 Le laissez-passer est délivré sur demande par le département de la sécurité et de l’économie (15) (ci-après : département). (14)
 2 Le département (11) délègue à cet effet un fonctionnaire qui assiste, s’il y a lieu, à la mise en bière et délivre un certificat constatant que toutes les formalités prévues par les lois et
 règlements ont été observées.(14)
 Art. 21(14) Ouverture d’un cercueil
@@ -195,6 +195,10 @@ R d’exécution de la loi sur les cimetières
 03.09.2012
 01.10.2013
 
+15.05.2014
+
+15.05.2014
+
 Modifications :
 1. n.t. : 6/2b
 Création du RSG
@@ -214,3 +218,4 @@ a. : chap. III, 16-17, chap. V, 23
 14. n. : 4/6, 6/2c;
 n.t. : 3, 4/2, 11/2, 11/4, 11/6, 11/7, 12, 13/2, 14, 18, 20/1, 21;
 a. : 7/2 (d. : 7/3-4 >> 7/2-3), 9, 10, 11/3 ( d. : 11/4-8 >> 11/3-7), 13/1 ( d. : 13/2-3 >> 13/1-2), 15, 20/1 ( d. : 20/2-3 >> 20/1‑2), 22, 24, 26, 28
+15. n.t. : rectification selon 7C/1, B 2 05 (20/1)
