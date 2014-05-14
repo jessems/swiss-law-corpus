@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 03.04"
 title: "Règlement concernant l’installation, l'exploitation et le contrôle des appareils automatiques"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/170716/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/170717/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30975"
 format: "pdf"
 ---
@@ -27,12 +27,13 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorisation de construire
-1 Lorsque l’installation d’un appareil nécessite la transformation ou la création d’un local ou d’un emplacement, l’autorisation du département de l’urbanisme (14) doit être demandée.
+1 Lorsque l’installation d’un appareil nécessite la transformation ou la création d’un local ou d’un emplacement, l’autorisation du département de l’aménagement, du logement et de
+l’énergie (15) doit être demandée.
 2 Des aménagements propres à éviter que les emballages vides ne soient jetés sur la voie publique sont exigés.
 Art. 2 (12) Autorisation d'exploitation et obligation d'annonce
 1 L'installation et l'exploitation de tout appareil automatique placé dans un établissement public ou dans un lieu accessible au public sont assujettis à l'obtention préalable d'une patente
-établie par le département des affaires régionales, de l'économie et de la santé(13), soit pour lui le service du commerce (ci-après : service), au nom de l'exploitant. La patente
-mentionne le genre d'appareil autorisé, ainsi que le nom de l'établissement ou du lieu où il est placé.
+établie par le département de la sécurité et de l'économie(15), soit pour lui le service du commerce (ci-après : service), au nom de l'exploitant. La patente mentionne le genre d'appareil
+autorisé, ainsi que le nom de l'établissement ou du lieu où il est placé.
 2 Lorsqu'il s'agit d'appareils distributeurs de denrées alimentaires, l'exploitant est tenu également d'annoncer son activité au chimiste cantonal.
 Art. 3 (11) Vente interdite
 La vente de viande ou de poisson frais ou de denrées alimentaires qui en contiennent, la vente de boissons contenant de l'alcool ainsi que la vente de médicaments sont interdites.
@@ -139,9 +140,11 @@ Entrée en vigueur
 
 18.05.2010
 03.09.2012
+15.05.2014
 
 18.05.2010
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n.t. : 2°cons.
@@ -159,3 +162,4 @@ Modifications :
 n.t. : intitulé du règlement, 2, 5A/2, 6/2, 7, 10/1, 14/1, 15
 13. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 14. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+15. n.t. : rectification selon 7C/1, B 2 05 (1/1, 2/1)
