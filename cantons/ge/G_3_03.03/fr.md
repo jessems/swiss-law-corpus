@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 3 03.03"
 title: "Règlement sur l'organisation de l'intervention dans des situations exceptionnelles (dispositif Osiris)"
 lang: "fr"
-version: "2013-08-28"
-source: "https://www.lexfind.ch/tolv/173468/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/173469/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31240"
 format: "pdf"
 ---
@@ -38,9 +38,9 @@ protéger la population, les infrastructures et les bases de la vie.
 Art. 2 Organes permanents
 1 La mise en œuvre du présent règlement relève :
 a) d'une délégation du Conseil d'Etat à la protection de la population (ci‑après : la délégation) composée :
-1° du chef du département de la sécurité (président),
-2° du chef du département des affaires régionales, de l'économie et de la santé,
-3° du chef du département de l'intérieur, de la mobilité et de l'environnement,
+1° du chef du département de la sécurité et de l’économie (1) (président),
+2° du chef du département de l’emploi, des affaires sociales et de la santé (1),
+3° du chef du département de l'environnement, des transports et de l’agriculture, (1)
 4° du chancelier d'Etat, qui peut être représenté par le vice-chancelier;
 b) d'une commission de la protection de la population (ci-après : la commission) composée :
 1° du directeur général de l'office cantonal de la protection de la population et des affaires militaires (président),
@@ -275,8 +275,8 @@ l'établissement public autonome dont sont issus les responsables de cellules.
 3 Toutes les autres dépenses de fonctionnement et d'investissement spécifiquement nécessaires à la mise sur pied du dispositif, tels que mandats, formation et participation à des
 
 exercices de personnes non rattachées à des corps d'intervention, équipements particuliers, font l'objet de natures budgétaires spécifiques, gérées par la police, qui sont inscrites sous
-le département de la sécurité. Le cas échéant, des virements internes en provenance de ces natures équilibrent les dépenses de fonctionnement ou d'investissement relevant du
-présent alinéa qui sont inscrites sous les autres centres de responsabilité de l'administration cantonale.
+le département de la sécurité et de l’économie(1). Le cas échéant, des virements internes en provenance de ces natures équilibrent les dépenses de fonctionnement ou
+d'investissement relevant du présent alinéa qui sont inscrites sous les autres centres de responsabilité de l'administration cantonale.
 Art. 36 Service sanitaire coordonné
 L'état-major des opérations, sous le contrôle de la délégation, est chargé de la mise en œuvre de la loi sur le service sanitaire coordonné, du 14 février 1980.
 
@@ -294,10 +294,18 @@ G 3 03.03
 
 R sur l'organisation de l'intervention dans des situations exceptionnelles (dispositif Osiris)
 
-Modification : néant
-
 Date d'adoption
-21.08.2013
 
 Entrée en vigueur
+
+21.08.2013
+
 28.08.2013
+
+15.05.2014
+
+15.05.2014
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05
+(2/1a 1°, 2/1a 2°, 2/1a 3°, 35/3)
