@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 30"
 title: "Loi sur les violences domestiques"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/178601/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/178602/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31721"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ Art. 5 Information et protection des données
 3 Il veille au respect des règles de protection des données par l’ensemble des acteurs.
 Art. 6 Organisation
 1 Le Conseil d’Etat confie à un délégué aux violences domestiques qui lui est directement subordonné, le soin de remplir des tâches de coordination, d’évaluation et d’information.
-2 Ce délégué est rattaché administrativement au département de la sécurité (6).
+2 Ce délégué est rattaché administrativement au département de la sécurité et de l’économie (8).
 3 Il travaille en collaboration avec une commission consultative sur les violences domestiques, constituée par le Conseil d'Etat et composée de représentants des pouvoirs publics, dont
 des magistrats du pouvoir judiciaire, et de personnes expérimentées provenant de milieux privés.(4)
 4 Le délégué et la commission consultative adressent annuellement un rapport unique d’activité au Conseil d’Etat.
@@ -127,11 +127,13 @@ Entrée en vigueur
 01.01.2011
 03.09.2012
 11.10.2012
+15.05.2014
 
 31.08.2010
 01.01.2011
 03.09.2012
 01.01.2013
+15.05.2014
 
 Modifications :
 1. n.t. : 8/9, 8/11
@@ -142,3 +144,4 @@ n.t. : 8, 9, 10
 5. n.t. : rectification selon 7C/1, B 2 05 (11/1, 11/2, 11/3)
 6. n.t. : rectification selon 7C/1, B 2 05 (6/2)
 7. n.t. : 9/5
+8. n.t. : rectification selon 7C/1, B 2 05 (6/2)
