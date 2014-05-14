@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 10.04"
 title: "Règlement d’exécution du code pénal suisse en matière d'interruption de grossesse non punissable"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/173586/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/173588/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31252"
 format: "pdf"
 ---
@@ -26,8 +26,8 @@ arrête :
 Art. 1 Objet
 Le présent règlement a pour objet l'exécution des dispositions du code pénal suisse, du 21 décembre 1937, relatives à l'interruption de grossesse non punissable.
 Art. 2 Autorité compétente
-1 Le département des affaires régionales, de l'économie et de la santé (3), soit pour lui la direction générale de la santé, est l'autorité compétente visée par les articles 119 et 120 du
-code pénal suisse.
+1 Le département de l’emploi, des affaires sociales et de la santé (4), soit pour lui la direction générale de la santé, est l'autorité compétente visée par les articles 119 et 120 du code
+pénal suisse.
 2 Celle-ci tient un fichier anonymisé des interruptions de grossesses, conformément aux exigences de l'article 119, alinéa 5, du code pénal suisse.
 Art. 3 Cabinets et établissements médicaux privés autorisés à pratiquer des interruptions de grossesses
 1 Les interruptions de grossesses non punissables doivent être réalisées par un médecin inscrit au registre de sa profession et au bénéfice d'un titre FMH en gynécologie et obstétrique
@@ -49,9 +49,9 @@ Le médecin gynécologue qui a procédé à l'interruption de grossesse doit l'a
 Art. 8 Dossier prévu par l'article 120 du code pénal suisse
 La direction générale de la santé établit le dossier prévu par l'article 120, alinéa 1, lettre b, du code pénal suisse. Dans cette perspective, elle peut notamment s'adjoindre la
 collaboration d'un représentant du groupe genevois des gynécologues, des établissements publics médicaux et du planning familial.
-Art. 9 Information et consentement
+Art. 9 (2) Information et consentement
 Les dispositions relatives en particulier à l’information et au consentement, contenues dans la loi sur la santé, du 7 avril 2006, sont applicables en sus des exigences des articles 119 et
-120 du code pénal suisse.(2)
+120 du code pénal suisse.
 Art. 10 Clause abrogatoire
 Le règlement d'exécution de l'article 13, lettre h, de la loi d'application du code pénal et de la loi fédérale sur le droit pénal administratif, du 12 décembre 1953, est abrogé.
 Art. 11 Entrée en vigueur
@@ -76,12 +76,15 @@ Entrée en vigueur
 28.02.2006
 22.08.2006
 18.05.2010
+15.05.2014
 
 28.02.2006
 01.09.2006
 18.05.2010
+15.05.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2)
 2. n.t. : 9
 3. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+4. n.t. : rectification selon 7C/1, B 2 05 (2/1)
