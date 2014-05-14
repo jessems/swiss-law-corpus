@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 20"
 title: "Loi réglementant la profession d’agent d’affaires"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/172956/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/172957/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31193"
 format: "pdf"
 ---
@@ -23,7 +23,7 @@ décrète ce qui suit :
 Art. 1 (7)
 Sont seuls admis en qualité de mandataires des parties auprès des offices des poursuites et des faillites de Genève :
 a) les avocats et les avocats-stagiaires rattachés au barreau de Genève ou à celui d’un autre canton;
-b) les notaires nommés par le département de la sécurité (10) (ci-après : département);
+b) les notaires nommés par le département de la sécurité et de l’économie (11) (ci-après : département);
 c) les huissiers judiciaires nommés par le Conseil d’Etat;
 d) les agents d'affaires autorisés par le département à exercer cette profession à Genève;
 e) les mandataires autorisés par le département en application de l'article 27, alinéa 2, de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
@@ -87,6 +87,7 @@ Entrée en vigueur
 02.07.2010
 01.01.2011
 03.09.2012
+15.05.2014
 
 10.04.1929
 21.06.1971
@@ -98,6 +99,7 @@ Entrée en vigueur
 31.08.2010
 01.01.2011
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n. : 3bis
@@ -110,3 +112,4 @@ Modifications :
 8. n. : 9; n.t. : 8
 9. n.t. : rectification selon 7C/1, B 2 05 (8/2, 8/3)
 10. n.t. : rectification selon 7C/1, B 2 05 (1/b)
+11. n.t. : rectification selon 7C/1, B 2 05 (1/b)
