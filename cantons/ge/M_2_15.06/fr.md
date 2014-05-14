@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 15.06"
 title: "Règlement sur la lutte contre le feu bactérien"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/176256/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/176257/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31497"
 format: "pdf"
 ---
@@ -32,8 +32,8 @@ Le présent règlement a pour but de fournir au canton les bases nécessaires à
 maladie particulièrement dangereuse et contagieuse qui noircit et déforme jusqu'à la mort les arbres fruitiers à pépins et les arbres et arbustes indigènes et ornementaux à pépins de la
 famille des rosacées.
 Art. 2 Autorité compétente
-1 Le département de l'intérieur, de la mobilité et de l’environnement (4), soit pour lui la direction générale de l'agriculture (2) (ci-après : la direction générale (2)), est l'autorité compétente
-pour l'application du présent règlement.
+1 Le département de l’environnement, des transports et de l’agriculture (6), soit pour lui la direction générale de l'agriculture (2) (ci-après : la direction générale (2)), est l'autorité
+compétente pour l'application du présent règlement.
 2 Il travaille selon les directives de l’Office fédéral de l’agriculture et des stations fédérales de recherches agronomiques.
 Art. 3 Champ d'application
 1 Les dispositions du présent règlement s'appliquent aux plantes hôtes du feu bactérien.
@@ -139,12 +139,18 @@ f) Néflier
 
 Mespilus
 
-g) Néflier du Japon Eriobotyra
+g) Néflier du Japon
+
+Eriobotyra
+
 h) Pommier
 
 Malus
 
-i) Pommier, poirier Pyrus
+i) Pommier, poirier
+
+Pyrus
+
 j) Sorbier
 
 Sorbus (à l’exception de S. intermedia)
@@ -162,7 +168,10 @@ Français
 
 Latin
 
-a) Cotonéaster Cotoneaster ssp
+a) Cotonéaster
+
+Cotoneaster ssp
+
 b) Stranvésia
 
 Photinia davidiana et Photinia nussia (Stranvaesia)
@@ -188,17 +197,20 @@ Entrée en vigueur
 3. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 4. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 5. n.t. : rectification selon 7C/1, B 2 05 (3°cons., 3/3, annexe)
+6. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 
 28.02.2006
 11.11.2008
 18.05.2010
 03.09.2012
 04.03.2013
+15.05.2014
 
 28.02.2006
 11.11.2008
 18.05.2010
 03.09.2012
 04.03.2013
+15.05.2014
 
 Modifications :
