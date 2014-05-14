@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 12"
 title: "Loi sur les agents intermédiaires"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/176090/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/176091/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31476"
 format: "pdf"
 ---
@@ -26,8 +26,8 @@ Art. 1 Champ d’application
 1 La présente loi est applicable aux agents intermédiaires exerçant l’une ou l’autre des professions suivantes et répondant aux définitions de la présente loi :
 a) agents en fonds de commerce;
 b) agents de renseignements (agents de renseignements commerciaux et détectives privés).
-2 Le département de la sécurité (14) (ci-après : département) dresse le tableau officiel de chacune de ces professions et veille à ce que celui-ci soit constamment tenu à jour et publié
-chaque année.(10)
+2 Le département de la sécurité et de l’économie (15) (ci-après : département) dresse le tableau officiel de chacune de ces professions et veille à ce que celui-ci soit constamment tenu
+à jour et publié chaque année.(10)
 Art. 2 Principe de l’autorisation
 1 Nul ne peut exercer, dans le canton de Genève, l'une des professions d'agents intermédiaires, mentionnées à l'article 1, sans être au bénéfice d'une autorisation préalable délivrée
 par le département. (10)
@@ -165,6 +165,7 @@ a. : 11/2 (d. : 11/3 >> 11/2)
 12. n.t. : 15; a. : 11/2
 13. n.t. : rectification selon 7C/1, B 2 05 (6A, 10/1b, 17/2)
 14. n.t. : rectification selon 7C/1, B 2 05 (1/2)
+15. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 
 —
 16.05.1958
@@ -193,9 +194,11 @@ a. : 11/2 (d. : 11/3 >> 11/2)
 26.09.2010
 01.01.2011
 03.09.2012
+15.05.2014
 
 01.01.2011
 01.01.2011
 03.09.2012
+15.05.2014
 
 Modifications :
