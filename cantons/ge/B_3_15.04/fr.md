@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 3 15.04"
 title: "Règlement relatif à la légalisation des signatures"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/175448/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/175449/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31425"
 format: "pdf"
 ---
@@ -21,8 +21,8 @@ du 20 novembre 1953
 Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 Art. 1 (9) Autorité compétente
-Le département de la sécurité (11), soit pour lui la direction départementale des finances (ci-après : la direction), est désigné comme autorité compétente pour légaliser les signatures
-des documents qui lui sont présentés.
+Le département de la sécurité et de l’économie (12), soit pour lui la direction départementale des finances (ci-après : la direction), est désigné comme autorité compétente pour légaliser
+les signatures des documents qui lui sont présentés.
 Art. 2 (9) Conditions
 1 Toute personne qui désire faire légaliser sa signature est tenue de se présenter à la direction, munie d'une pièce d'identité officielle.
 2 Ne peut être légalisée que la signature apposée personnellement par l'intéressé à la direction. Cette signature doit être accompagnée de la date à laquelle elle a été donnée.
@@ -73,6 +73,7 @@ Entrée en vigueur
 18.04.2007
 18.05.2010
 03.09.2012
+15.05.2014
 
 01.01.1968
 01.07.1975
@@ -84,6 +85,7 @@ Entrée en vigueur
 09.05.2007
 18.05.2010
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n.t. : 7/b
@@ -98,3 +100,4 @@ Création du RSG
 9. n.t. : 1, 2, 4/1, 6
 10. n.t. : rectification selon 7C/1, B 2 05 (1)
 11. n.t. : rectification selon 7C/1, B 2 05 (1)
+12. n.t. : rectification selon 7C/1, B 2 05 (1)
