@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 3 15.03"
 title: "Règlement d’exécution de la loi fédérale sur les loteries et les paris professionnels, ainsi que sur la perception du droit des pauvres"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/174014/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/174015/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31294"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ prix pour une large part du hasard ou de circonstances inconnues du participant;
 c) l’installation et l’exploitation d’appareils de vente ou de jeu qui ne distribuent ni argent ni objets en tenant lieu, si l’acquisition, la nature ou la valeur du prix promis en échange
 d’un versement ou lors de la conclusion d’un contrat dépendent pour une large part du hasard.
 Art. 2 (13) Requête
-1 L'autorisation doit être demandée par écrit au département des affaires régionales, de l'économie et de la santé (14), soit pour lui le service du commerce (ci-après : service).
+1 L'autorisation doit être demandée par écrit au département de la sécurité et de l'économie (16), soit pour lui le service du commerce (ci-après : service).
 2 Le service peut, en tout temps, demander d'autres justifications et exiger des garanties, telles que le contrôle effectif d'un officier ministériel et la consignation préalable des lots et
 l'expertise de ceux-ci aux frais des organisateurs.
 Art. 3 (13) Exigence de l’autorisation cantonale
@@ -232,9 +232,11 @@ du droit des pauvres
 
 18.05.2010
 01.01.2011
+15.05.2014
 
 18.05.2010
 01.01.2011
+15.05.2014
 
 Modifications :
 1. n.t. : chap. V
@@ -257,3 +259,4 @@ a. : 8
 n.t. : intitulé du règlement, 2, 3, 7, 11/2, 11/3, 12/2, 13/1, 14, 15/1b 5°, 18, 20, 31/1
 14. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 15. n.t. : rectification selon 7C/1, B 2 05 (30)
+16. n.t. : rectification selon 7C/1, B 2 05 (2/1)
