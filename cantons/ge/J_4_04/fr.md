@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04"
 title: "Loi sur l’insertion et l'aide sociale individuelle"
 lang: "fr"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/179023/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/179025/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31759"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ a) accompagnement social;
 b) prestations financières;
 c) insertion professionnelle. (6)
 Art. 3 Organes d'exécution
-1 L'Hospice général est l'organe d'exécution de la présente loi sous la surveillance du département de la solidarité et de l'emploi (ci-après : département).
+1 L'Hospice général est l'organe d'exécution de la présente loi sous la surveillance du département de l'emploi, des affaires sociales et de la santé (8) (ci-après : département).
 2 Le service des prestations complémentaires gère et verse les prestations d'aide sociale pour les personnes :
 a) en âge AVS;
 b) au bénéfice d'une rente de l'assurance-invalidité, au sens de la loi fédérale sur l'assurance-invalidité, du 19 juin 1959;
@@ -191,7 +191,7 @@ financière. Il en fixe les montants et les conditions d'octroi.(4)
 4 Le Conseil d’Etat peut indexer les prestations d’aide financière selon l'évolution des barèmes intercantonaux. (4)
 Art. 22(4) Revenus pris en compte
 1 Sont pris en compte les revenus et les déductions sur le revenu prévu aux articles 4 et 5 de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai
-2005, sousréserve des exceptions figurant aux alinéas 2 et 3 ci-dessous.
+2005, sous réserve des exceptions figurant aux alinéas 2 et 3 ci-dessous.
 2 Ne font pas partie du revenu pris en compte :
 a) les allocations de naissance;
 b) les prestations pour impotence versées par l'assurance-vieillesse et survivants, l'assurance-invalidité, l'assurance-accidents, l'assurance militaire;
@@ -417,8 +417,8 @@ e) l'octroi, en cas de besoin établi, d'autres prestations de première nécess
 Art. 45 Subsidiarité des prestations et procédure
 1 Les prestations d'aide d'urgence sont subsidiaires à toute autre prestation ou source de revenu.
 2 Le demandeur doit collaborer à l'établissement des faits nécessaires au traitement de sa demande.
-3 Le demandeur obtient l'aide d'urgence sur présentation d'un document de contrôle établi par l'office cantonal de la population attestant de son identité et de sa situation juridique.
-L'office cantonal est tenu d'établir ce document séance tenante, le cas échéant à titre provisoire.
+3 Le demandeur obtient l'aide d'urgence sur présentation d'un document de contrôle établi par l'office cantonal de la population et des migrations (8) attestant de son identité et de sa
+situation juridique. L'office cantonal est tenu d'établir ce document séance tenante, le cas échéant à titre provisoire.
 4 Le règlement d'exécution fixe la procédure.
 Art. 46 Information
 Les organes d'application veillent à ce que les personnes concernées disposent de l'information sur l'obtention et la nature de ces prestations d'aide.
@@ -552,6 +552,7 @@ n.t. : 22, 25 (note), 25/1
 n.t. : intitulé de la loi, 12/1, 15/b, 15/c, 22/3, 23/3, 56/2;
 a. : 19
 7. n.t. : 3/2
+8. n.t. : rectification selon 7C/1, B 2 05 (3/1, 45/3)
 
 26.06.2008
 11.11.2008
@@ -567,3 +568,4 @@ a. : 19
 11.02.2011 01.02.2012
 
 11.02.2011 01.11.2012
+15.05.2014 15.05.2014
