@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 36.01"
 title: "Règlement d’application de la loi instituant le dépôt légal"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/169961/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/169962/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30895"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ Art. 3 Editeurs établis
 1 Tout éditeur établi dans le canton doit tenir, au jour le jour, un fichier de tous les livres et brochures qu’il édite à ses frais, à compte d’auteur ou autrement.
 2 Les fiches nécessaires doivent comporter des rubriques destinées à recevoir pour chaque ouvrage :
 a) un numéro d’ordre selon la suite naturelle des nombres;
-b) la date de l’édition, c’est-à-dire le jour où l’ouvrage complet est pour la première fois livré à autrui; pour les oeuvres paraissant par livraisons successives, chacune de ces
+b) la date de l’édition, c’est-à-dire le jour où l’ouvrage complet est pour la première fois livré à autrui; pour les œuvres paraissant par livraisons successives, chacune de ces
 dernières est réputée constituer un ouvrage complet;
 c) le nom de l’auteur;
 d) le titre de l’ouvrage;
@@ -55,7 +55,7 @@ Art. 4 Editeurs non établis
 Art. 5 Auteurs-éditeurs
 1 Les auteurs qui s’éditent eux-mêmes sont soumis à toutes les obligations des éditeurs.
 2 Toutefois, les auteurs qui éditent occasionnellement, c’est-à-dire non régulièrement, leurs propres ouvrages, ne sont pas astreints à la tenue d’un fichier; ils doivent cependant
-déposer leurs oeuvres comme un éditeur.
+déposer leurs œuvres comme un éditeur.
 Art. 6 Imprimeurs
 1 Tout imprimeur établi dans le canton doit tenir, au jour le jour, un fichier de tous les imprimés sortant de ses presses, à l’exception :
 a) de ceux mentionnés à l’article 2; les réimpressions mentionnées à l’article 2, lettre f, de la loi doivent néanmoins être portées au fichier;
@@ -107,7 +107,7 @@ Art. 11 Récépissé
 2 Le déposant doit conserver pendant 5 ans les fiches timbrées, classées par ordre numérique.
 Art. 12 Contrôle
 1 Les préposés de la bibliothèque de Genève sont habilités à consulter en tout temps les fichiers prévus aux articles 3 à 6 et à se faire présenter les fiches timbrées.
-2 En cas de différence entre le fichier et la collection des fiches timbrées, ils établissent un rapport à l’intention du département de la sécurité (7).
+2 En cas de différence entre le fichier et la collection des fiches timbrées, ils établissent un rapport à l’intention du département de la sécurité et de l’économie (8).
 Art. 13 Mise en demeure; achat
 1 Dès que la bibliothèque de Genève a connaissance de la parution d’un imprimé qui n’a pas été déposé, en contravention de la loi, ou d’un imprimé susceptible d’être exempté du
 dépôt, mais pour lequel les fiches prescrites n’ont pas été déposées, elle réclame cet imprimé à l’éditeur, auteur ou imprimeur à qui la loi prescrit le dépôt.
@@ -116,8 +116,8 @@ dépôt, mais pour lequel les fiches prescrites n’ont pas été déposées, el
 2008.(4)
 Art. 14 Dispositions pénales
 1 Les auteurs des infractions à la loi et au règlement, notamment ceux qui ne déposent pas un imprimé dans le délai prévu, sont passibles des peines de police.
-2 Les contraventions sont prononcées par le chef du département de la sécurité (7), sauf recours au Tribunal pénal (6).
-3 Dans les cas graves, le chef du département de la sécurité (7) transmet les rapports au Ministère public (6) aux fins de poursuite.
+2 Les contraventions sont prononcées par le chef du département de la sécurité et de l’économie (8), sauf recours au Tribunal pénal (6).
+3 Dans les cas graves, le chef du département de la sécurité et de l’économie (8) transmet les rapports au Ministère public (6) aux fins de poursuite.
 Art. 15 Entrée en vigueur
 La loi du 19 mai 1967 instituant le dépôt légal et le présent règlement entrent en vigueur le 1 er avril 1969.
 
@@ -144,6 +144,7 @@ Entrée en vigueur
 18.05.2010
 01.01.2011
 03.09.2012
+15.05.2014
 
 30.12.1989
 01.01.1994
@@ -152,6 +153,7 @@ Entrée en vigueur
 18.05.2010
 01.01.2011
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n.t. : dénomination du département (12/2)
@@ -161,3 +163,4 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (12/2, 14/2, 14/3)
 6. n.t. : rectification selon 7C/1, B 2 05 (14/2, 14/3)
 7. n.t. : rectification selon 7C/1, B 2 05 (12/2, 14/2, 14/3)
+8. n.t. : rectification selon 7C/1, B 2 05 (12/2, 14/2, 14/3)
