@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.01"
 title: "Règlement sur l’organisation et le personnel de la prison"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/176212/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/176213/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31492"
 format: "pdf"
 ---
@@ -70,8 +70,8 @@ Art. 6 Ordres de service
 1 Les ordres de service sont transmis au directeur général de l'office cantonal de la détention. (14)
 2 La direction l’informe régulièrement des modifications importantes apportées à la marche du service.
 Art. 7 (14) Rapport d’entrées et de sorties
-Un rapport sur les entrées, sorties et transferts des détenus est adressé chaque jour au département de la sécurité (ci-après : département), au directeur général de l'office cantonal de
-la détention (16), au chef de la police et au Ministère public.
+Un rapport sur les entrées, sorties et transferts des détenus est adressé chaque jour au département de la sécurité et de l’économie (17) (ci-après : département), au directeur général
+de l'office cantonal de la détention (16), au chef de la police et au Ministère public.
 
 Chapitre II Dispositions applicables à l’ensemble du personnel
 Art. 8 Comportement à l’égard des détenus
@@ -96,8 +96,8 @@ décence.
 4 Des contrôles statistiques et non individualisés de l'utilisation des ressources informatiques par le personnel peuvent être effectués.
 5 Lorsque les intérêts prépondérants de l’Etat de Genève, tels que la sécurité informatique ou le bon fonctionnement du service, l’exigent, des contrôles individualisés, et le cas échéant
 un accès à la liste des appels et à leur durée, au poste de travail informatique ou au compte de messagerie, peuvent être ordonnés par le chef du département ou son secrétaire
-général. Ces mesures respectent, dans toute la mesure du possible, la sphère privée des membres du personnel concernés.(10)
 
+général. Ces mesures respectent, dans toute la mesure du possible, la sphère privée des membres du personnel concernés.(10)
 6 Le collège des secrétaires généraux précise par voie de directive l'utilisation de ces ressources par les membres du personnel et les mesures de contrôle y relatives. (10)
 
 Chapitre III Obligations et droits des surveillantes et des gardiens
@@ -175,8 +175,8 @@ est fixé ainsi :
 a) 150 F par mois lorsque le nombre de personnes détenues à la prison de Champ-Dollon se situe entre 380 et 430;
 b) 200 F par mois lorsque le nombre de personnes détenues à la prison de Champ-Dollon se situe entre 431 et 480;
 c) 250 F par mois lorsque le nombre de personnes détenues à la prison de Champ-Dollon se situe au-delà de 480.
-2 L'indemnité est fixée proportionnellement au taux d'activité.
 
+2 L'indemnité est fixée proportionnellement au taux d'activité.
 Art. 28B(15) Indemnité pour risques inhérents à la fonction
 1 Le montant de l'indemnité pour risques inhérents à la fonction de fonctionnaire de la prison représente le 15% de la classe 14, annuité 0, de l'échelle des traitements. Cette indemnité
 est versée chaque mois, 12 fois par an, au prorata du taux d'activité.
@@ -247,6 +247,7 @@ Entrée en vigueur
 19.12.2012
 30.01.2013
 04.03.2013
+15.05.2014
 
 18.05.2010
 03.06.2010
@@ -256,6 +257,7 @@ Entrée en vigueur
 01.01.2013
 01.01.2012
 04.03.2013
+15.05.2014
 
 Modifications :
 1. n.t. : 5/1, 29/d
@@ -276,3 +278,4 @@ a. : 29/c (d. : 29/d >> 29/c)
 14. n.t. : 1, 2/1c, 6/1, 7
 15. n.t. : 28B
 16. n.t. : rectification selon 7C/1, B 2 05 (7)
+17. n.t. : rectification selon 7C/1, B 2 05 (7)
