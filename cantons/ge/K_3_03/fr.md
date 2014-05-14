@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 03"
 title: "Loi sur la commission de surveillance des professions de la santé et des droits des patients"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/178706/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/178707/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31732"
 format: "pdf"
 ---
@@ -29,7 +29,7 @@ Art. 1 But
 a) au respect des prescriptions légales régissant les professions de la santé et les institutions de santé visées par la loi sur la santé, du 7 avril 2006;
 b) au respect du droit des patients. (6)
 Art. 2 Rattachement
-1 La commission de surveillance est rattachée administrativement au département des affaires régionales, de l’économie et de la santé (3) (ci-après : département).
+1 La commission de surveillance est rattachée administrativement au département de l’emploi, des affaires sociales et de la santé (8) (ci-après : département).
 2 Elle exerce en toute indépendance les compétences consultatives et décisionnaires que la présente loi lui confère.
 
 Titre II Organisation et compétences
@@ -96,12 +96,14 @@ Le patient qui saisit la commission de surveillance, la personne habilitée à d
 qualité de partie.
 
 Art. 10 Bureau
-1 La commission de surveillance constitue en son sein un bureau de 3 membres chargés de l'examen préalable des plaintes, dénonciations et dossiers dont elle s’est saisie d’office.
+1 La commission de surveillance constitue en son sein un bureau de 5 membres, dont le médecin cantonal et le pharmacien cantonal, chargé de l’examen préalable des plaintes,
+dénonciations et dossiers dont elle s’est saisie d’office.(7)
 2 Le bureau peut décider :
 a) d'un classement immédiat;
 b) de l'envoi du dossier en médiation;
 c) de l'envoi du dossier pour instruction à une sous-commission conformément au chapitre IV du titre III de la présente loi.
-3 Il informe le médecin cantonal, le pharmacien cantonal ou le vétérinaire cantonal de l’ouverture d’une procédure et leur transmet copie de la plainte ou de la dénonciation.
+3 La commission de surveillance confirme l’ouverture d’une procédure au médecin cantonal ou au pharmacien cantonal ou en informe le vétérinaire cantonal en lui transmettant copie
+de la plainte ou de la dénonciation, eu égard à leurs compétences respectives.(7)
 4 Si un intérêt public le justifie, il peut également informer la direction d’une institution de santé de l’ouverture d’une procédure concernant l’un de ses employés et lui transmettre copie
 de la plainte ou de la dénonciation.
 Art. 11 Procédure abusive
@@ -130,7 +132,7 @@ grâce au concours d'un médiateur figurant sur la liste des médiateurs agréé
 pour négocier un protocole d'accord.
 3 En cas d'accord, les parties signent un protocole qui en atteste, lequel est communiqué pour information au bureau. Dans le cas contraire, le médiateur informe le bureau de l'échec
 de la médiation.
-4 Le médiateur est tenu de garder le secret sur les faits dont il a acquis la connaissance dans l'exercice de la médiation. Quelle que soit l'issue de celle-ci, aucune des parties ne peut
+4 Le médiateur est tenu de garder le secret sur les faits dont il a acquis la connaissance dans l'exercice de la médiation. Quelle que soit l'issue de celle‑ci, aucune des parties ne peut
 se prévaloir de ce qui a été déclaré devant le médiateur. Les autorités judiciaires et administratives ne sont pas autorisées à ordonner l'apport de son dossier.
 5 Si l'intérêt public l'exige, le bureau peut mettre un terme à la médiation et instruire le dossier conformément au chapitre IV du titre III de la présente loi. (6)
 
@@ -175,9 +177,9 @@ Art. 22 Recours
 justice(5), laquelle a accès au dossier médical du patient concerné. Il lui appartient de prendre les mesures nécessaires au maintien de la confidentialité des données auxquelles elle a
 ainsi accès.(2)
 2 Le plaignant, au sens de l’article 8, alinéa 1 de la présente loi, ne peut pas recourir contre les sanctions administratives prononcées par la commission de surveillance.
+
 3 Lorsque la commission de surveillance a statué dans le cadre d’un concours d’application entre les prescriptions légales régissant les professions de la santé et les institutions de
 santé et la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001, la chambre administrative de la Cour de justice (5) doit
-
 inviter le préposé cantonal à la protection des données et à la transparence à participer à la procédure de recours.(2)
 [Art. 23, 24, 25, 26, 27, 28, 29, 30] (6)
 
@@ -227,6 +229,12 @@ Entrée en vigueur
 01.01.2011
 01.01.2013
 
+14.03.2014
+15.05.2014
+
+10.05.2014
+15.05.2014
+
 Modifications :
 1. n.t. : 7/1b, 19
 2. n. : (d. : 7/2-3 >> 7/3-4) 7/2, 22/3;
@@ -237,3 +245,5 @@ n.t. : 22/1
 6. n. : (d. : 13/2-3 >> 13/3-4) 13/2;
 n.t. : 1/2b, 3, 4/1, 4/2, 4/3, 7/1a, 7/1c, 7/2, 7/4, 12, 16/5, 18/1, 18/4, 20/2;
 a. : 1/3, 7/1c, 7/1d, 7/1e, 7/1f ( d. : 7/1g >> 7/1c), 10/2d, 18/2d, chap. V du titre III, 23, 24, 25, 26, 27, 28, 29, 30
+7. n.t. : 10/1, 10/3
+8. n.t. : rectification selon 7C/1, B 2 05 (2/1)
