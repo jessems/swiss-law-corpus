@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 40.01"
 title: "Règlement d’application de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/171621/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/171622/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31052"
 format: "pdf"
 ---
@@ -28,14 +28,14 @@ arrête :
 Section 1(4) Plan d’aménagement
 Art. 1 Délai pour la mise à l’enquête publique
 Lorsque l’établissement d’un plan d’aménagement est nécessaire pour permettre de fixer les alignements de constructions nouvelles, d’établir des chemins ou de morceler une
-propriété, le département de l’urbanisme(21) (ci‑après : département) dispose d’un délai de 6 mois pour mettre à l’enquête publique le secteur intéressé. Le Conseil d’Etat peut
-prolonger ce délai si les études présentent une importance ou des difficultés particulières.
+propriété, le département de l’aménagement, du logement et de l’énergie(22) (ci-après : département) dispose d’un délai de 6 mois pour mettre à l’enquête publique le secteur
+intéressé. Le Conseil d’Etat peut prolonger ce délai si les études présentent une importance ou des difficultés particulières.
 Art. 2 Publication
 L’enquête publique prend date à partir du jour de l’envoi aux propriétaires, par le département, des lettres recommandées. La publication dans la Feuille d’avis officielle se fait par les
 soins du département.(16)
 Art. 3 Avis aux propriétaires
 1 L’avis aux propriétaires domiciliés dans le canton est envoyé valablement :
-a) pour les personnes physiques, à l’adresse indiquée par l’office cantonal de la population;
+a) pour les personnes physiques, à l’adresse indiquée par l’office cantonal de la population et des migrations (22);
 b) pour les sociétés et personnes morales, à l’adresse du siège social;
 c) pour les propriétaires collectifs, à l’adresse de l’un d’entre eux, ou de leur représentant, ou encore du régisseur.
 2 Les propriétaires domiciliés à l’étranger, les propriétaires dont l’adresse est inconnue, ainsi que les destinataires non atteints par l’avis, sont réputés prévenus valablement par une
@@ -107,8 +107,8 @@ plan d’aménagement, ce dernier seul est valable.
 Art. 23 Chemins privés et droits de passage
 1 L’immatriculation au registre foncier d’une parcelle distincte ayant le caractère d’un chemin ou d’une desserte, ainsi que l’inscription de droits de passage, doivent être autorisées par
 le département (16).
-2 Cette requête en autorisation doit être accompagnée d’une note explicative et d’une copie du plan cadastral exécutée soit par le service de la mensuration officielle (19) soit par un
-géomètre officiel. La demande doit être présentée en double exemplaire.
+2 Cette requête en autorisation doit être accompagnée d’une note explicative et d’une copie du plan cadastral exécutée soit par l’office du registre foncier et de la mensuration
+officielle(22) soit par un géomètre officiel. La demande doit être présentée en double exemplaire.
 Art. 24 Préavis de la commune
 Les communes intéressées ont un délai de 15 jours pour donner leur préavis au département.
 Art. 25(7)
@@ -131,7 +131,6 @@ Art. 33(4) Etablissement des requêtes et dossiers
 les indications complémentaires.
 Art. 34 Entrée en vigueur
 Le présent règlement entre en vigueur le 11 juillet 1930.
-
 ANNEXE
 Tarif des émoluments (15)
 1. Etablissement d’un plan délivré avec alignements :
@@ -256,6 +255,7 @@ ou localités
 11.11.2008
 18.05.2010
 03.09.2012
+15.05.2014
 
 23.11.1995
 30.05.2006
@@ -264,6 +264,7 @@ ou localités
 11.11.2008
 18.05.2010
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n.t. : 28
@@ -292,3 +293,4 @@ Création du RSG
 19. n.t. : rectification selon 7C/1, B 2 05 (23/2)
 20. n.t. : rectification selon 7C/1, B 2 05 (1)
 21. n.t. : rectification selon 7C/1, B 2 05 (1)
+22. n.t. : rectification selon 7C/1, B 2 05 (1, 3/1a, 23/2)
