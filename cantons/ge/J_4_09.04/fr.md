@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 09.04"
 title: "Règlement sur le service de protection de l’adulte"
 lang: "fr"
-version: "2013-06-19"
-source: "https://www.lexfind.ch/tolv/179247/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/179248/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31787"
 format: "pdf"
 ---
@@ -23,7 +23,7 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les titres dizième, onzième et douzième du code civil suisse, du 10 décembre 1907,
 arrête :
 Art. 1 (3) Service de protection de l’adulte
-1 Le service de protection de l'adulte (ci-après : service) dépend du département de la solidarité et de l'emploi.
+1 Le service de protection de l'adulte (ci-après : service) dépend du département de l'emploi, des affaires sociales et de la santé (4).
 2 Les collaborateurs du service peuvent être nommés par le Tribunal de protection de l'adulte et de l'enfant en qualité de curateurs officiels, conformément à l'article 85 de la loi
 d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012.
 3 Les collaborateurs du service ont l'obligation d'accepter les mandats qui leur sont confiés par le Tribunal de protection de l'adulte et de l'enfant.
@@ -64,11 +64,14 @@ Entrée en vigueur
 01.05.2013
 
 12.06.2013
+15.05.2014
 
 19.06.2013
+15.05.2014
 
 Modifications :
 1. n. : 2A
 2. n.t. : intitulé du règlement;
 Remplacement de « service des tutelles d'adultes » par « service de protection de l’adulte » : 1 (note), 1/1, 2A (note)
 3. n.t. : 1, 2, 2A, 3
+4. n.t. : rectification selon 7C/1, B 2 05 (1/1)
