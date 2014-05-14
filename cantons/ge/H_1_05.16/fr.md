@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05.16"
 title: "Règlement sur les patrouilleurs et patrouilleuses scolaires adultes"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/174726/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/174727/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31352"
 format: "pdf"
 ---
@@ -35,7 +35,7 @@ exceptionnellement, dans des secteurs plus éloignés des centres scolaires.
 circulation.
 Art. 3 Engagement et supervision
 1 Les patrouilleuses sont engagées par les communes et sont aux frais de celles-ci.
-2 Leur engagement doit être préalablement agréé par le département de la sécurité (4) (ci-après : département).
+2 Leur engagement doit être préalablement agréé par le département de la sécurité et de l’économie (5) (ci-après : département).
 3 L’officier de gendarmerie responsable de la brigade d’éducation routière supervise l’exécution de la mission des patrouilleuses.
 Art. 4 Formation
 Les patrouilleuses reçoivent une formation de base, théorique et pratique, ainsi qu’une formation continue dispensées par la brigade d’éducation routière, sans frais pour les communes.
@@ -90,14 +90,17 @@ Entrée en vigueur
 28.02.2006
 18.05.2010
 03.09.2012
+15.05.2014
 
 01.01.1994
 28.02.2006
 18.05.2010
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n.t. : dénomination du département (3/2)
 2. n.t. : rectification selon 7C/1, B 2 05 (3/2)
 3. n.t. : rectification selon 7C/1, B 2 05 (3/2)
 4. n.t. : rectification selon 7C/1, B 2 05 (3/2)
+5. n.t. : rectification selon 7C/1, B 2 05 (3/2)
