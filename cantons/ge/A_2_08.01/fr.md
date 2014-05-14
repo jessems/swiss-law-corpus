@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 08.01"
 title: "Règlement d'application de la loi sur l'information du public, l'accès aux documents et la protection des données personnelles"
 lang: "fr"
-version: "2013-07-03"
-source: "https://www.lexfind.ch/tolv/179975/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/179978/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31889"
 format: "pdf"
 ---
@@ -28,7 +28,7 @@ vu les articles 1 et suivants, notamment 2, 5, 6, 9, 11, 12, 16 et 21, de la loi
 vu l’article 2A de la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993;
 vu l’article 2B de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997;
 vu l’article 120B de la loi sur l’instruction publique, du 6 novembre 1940;
-vu l’article 21B de la loi cantonale sur les Hautes écoles spécialisées, du 19 mars 1998;
+vu les articles 6 et 19 de la loi sur la Haute école spécialisée de Suisse occidentale – Genève, du 29 août 2013 (6);
 vu les articles 7 et 12 de la loi sur l’université, du 13 juin 2008;
 vu l’article 26C de la loi sur la police, du 26 octobre 1957;
 vu l’article 6B de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984;
@@ -54,9 +54,9 @@ duquel elles sont placées. Cette liste est régulièrement mise à jour et rend
 2 En ce qui concerne l’administration et les commissions dépendant du pouvoir exécutif, tiennent lieu de liste faisant foi :
 a) pour l’administration, le règlement sur l'organisation de l'administration cantonale, du 7 décembre 2009;
 b) pour les commissions dépendant du Conseil d'Etat, de la chancellerie d'Etat ou d'un département, le règlement sur les commissions officielles, du 10 mars 2010.
-3 S’agissant des administrations communales et des commissions qui en dépendent, le service de surveillance des communes du département de l’intérieur, de la mobilité et de
-l’environnement(1) dresse, après consultation de l’Association des communes genevoises, au début de chaque législature municipale un inventaire des subdivisions administratives des
-communes genevoises et des commissions qui en dépendent, au sens de l’article 3, alinéa 1, lettre b, de la loi.
+3 S’agissant des administrations communales et des commissions qui en dépendent, le service de surveillance des communes du département présidentiel (7) dresse, après
+consultation de l’Association des communes genevoises, au début de chaque législature municipale un inventaire des subdivisions administratives des communes genevoises et des
+commissions qui en dépendent, au sens de l’article 3, alinéa 1, lettre b, de la loi.
 4 La chancellerie d’Etat publie en outre sur le site Internet du service de la législation une liste semestriellement mise à jour des institutions autonomes de droit public, au sens de
 l’article 3, alinéa 1, lettre c, de la loi, ainsi qu’une liste des groupements visés à l’article 3, alinéa 1, lettre d, de la loi.
 5 Les personnes physiques et morales de droit privé sur lesquelles une institution publique exerce une maîtrise effective ou qui sont chargées de remplir des tâches de droit public
@@ -164,19 +164,19 @@ Art. 11 Identifiant sectoriel commun
 (art. 35, al. 4, 2 e phrase, de la loi)
 1 Le numéro AVS visé à l’article 35, alinéa 4, de la loi, s’entend du numéro tel qu’attribué par les organes fédéraux en application de l’article 50c de la loi fédérale sur l’assurancevieillesse et survivants, du 20 décembre 1946, aux conditions des articles 50d et 50e de ladite loi.
 2 L’article 35, alinéa 4, 2 e phrase, de la loi constitue en soi la base légale formelle de droit cantonal nécessaire mentionnée à l’article 50e, alinéa 3, de la loi fédérale sur l’assurancevieillesse et survivants, du 20 décembre 1946.
-3 Lorsqu’une institution est autorisée à utiliser directement le numéro AVS par la Centrale de compensation CdC), elle doit informer l’office cantonal de la population de cette
-autorisation.
+3 Lorsqu’une institution est autorisée à utiliser directement le numéro AVS par la Centrale de compensation (CdC), elle doit informer l’office cantonal de la population et des
+migrations(7) de cette autorisation.
 Art. 12 Signalement spontané de données erronées (art. 36, al. 2, de la loi)
-L'administration fiscale cantonale et les offices des poursuites et des faillites signalent spontanément à l'office cantonal de la population les données personnelles inexactes,
-incomplètes ou obsolètes relatives au domicile des personnes, à l'exception de celles se rapportant aux personnes en situation irrégulière au sens de la législation fédérale réglant le
-séjour des étrangers.
+L'administration fiscale cantonale et les offices des poursuites et des faillites signalent spontanément à l'office cantonal de la population et des migrations (7) les données personnelles
+inexactes, incomplètes ou obsolètes relatives au domicile des personnes, à l'exception de celles se rapportant aux personnes en situation irrégulière au sens de la législation fédérale
+réglant le séjour des étrangers.
 Art. 13 Sécurité des données personnelles (art. 37, al. 2, de la loi)
 En général
 
 1 Les mesures techniques et organisationnelles nécessaires à la sécurité des données personnelles sont définies notamment :
 a) par le respect des prescriptions :
 1° du règlement sur l’organisation et la gouvernance des systèmes d’information et de communication, du 26 juin 2013,
-2° du règlement relatif à la désignation du support technique du système d’information du territoire à Genève, du 21 août 2001; (4)
+2° du règlement relatif à la désignation du centre de compétence du système d’information du territoire à Genève, du 21 août 2001; (5)
 b) par le respect des directives techniques et des prescriptions d’utilisation des systèmes d’information définies par le collège spécialisé des systèmes d’information, par le comité
 sécurité et par le centre des technologies de l’information, sur la base des compétences qui sont dévolues à ces organes par les règlements visés à la lettre a dans leur état au
 jour de l’entrée en vigueur du présent règlement;
@@ -203,8 +203,8 @@ b) n’est possible pour les autres données que pour autant que l’intégralit
 concluent un contrat de droit public ou de droit privé tendant au traitement de données placées sous leur responsabilité. Il incombe alors à l’institution de veiller au respect de
 toutes les prescriptions visées aux alinéas 1 à 6.
 Art. 14 Communication de données personnelles (art. 39 de la loi)
-1 Aux fins du présent règlement, et en exécution de l’article 39, alinéa 1, de la loi :
 
+1 Aux fins du présent règlement, et en exécution de l’article 39, alinéa 1, de la loi :
 a) doit être considérée comme une « instance hiérarchique supérieure » au bénéfice du droit d’être renseignée toute personne exerçant un pouvoir hiérarchique sur l’organe
 requis au sein du département dont il fait partie (chef de service, directeur, directeur général, secrétaire général, conseiller d’Etat chargé d’un département);
 b) doit être considérée comme intervenant « au sein » d’une même institution publique la communication entre membres d’une même unité organisationnelle (secrétariat général,
@@ -235,12 +235,12 @@ c) l’existence de procédures civiles, pénales ou administratives pendantes o
 Art. 16 Vidéosurveillance (art. 42 de la loi)
 Planification
 
-1 Dans le cadre de ses missions légales de maintien de l’ordre et de la sécurité publique, le Conseil d’Etat, sur proposition du département de la sécurité (1), planifie la
+1 Dans le cadre de ses missions légales de maintien de l’ordre et de la sécurité publique, le Conseil d’Etat, sur proposition du département de la sécurité et de l’économie (7), planifie la
 vidéosurveillance sur le domaine public du canton.
 Commission consultative de sécurité municipale
 
-2 Le département de la sécurité (1) informe la commission consultative de sécurité municipale instaurée par l’article 12 de la loi sur les agents de la police municipale, les contrôleurs
-municipaux du stationnement et les gardes auxiliaires des communes, du 20 février 2009, des décisions du Conseil d'Etat.
+2 Le département de la sécurité et de l’économie (7) informe la commission consultative de sécurité municipale instaurée par l’article 12 de la loi sur les agents de la police municipale,
+les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes, du 20 février 2009, des décisions du Conseil d'Etat.
 Interconnexion entre systèmes de vidéosurveillance
 
 3 Toute institution publique exploitant un système de vidéosurveillance sur le domaine public peut autoriser une autre institution publique disposant d'ores et déjà d'un système de
@@ -287,7 +287,7 @@ Art. 17 Fichiers
 Notion (art. 4, lettre d, de la loi)
 
 1 Ne constituent pas des fichiers, au sens de l’article 4, lettre d, de la loi, même s’ils contiennent des données personnelles, les documents, tableaux, listes ou outils :
-a) synthétisant, des informations à caractère scientifique ou technique à des fins internes de contrôle interne ou d’analyse;
+a) synthétisant des informations à caractère scientifique ou technique à des fins internes de contrôle interne ou d’analyse;
 b) servant à des fins de planification ou de suivi de l’exécution des tâches légales d’une institution;
 c) récapitulant les procédures et dossiers en cours dans une institution;
 d) présentant un état de situation des débiteurs d’une institution;
@@ -310,8 +310,8 @@ d’actualiser la liste de ceux-ci; une déclaration subséquente ou parallèle 
 5 La compétence de mettre à jour et de dresser le catalogue des fichiers incombant au préposé cantonal en vertu de l’article 43, alinéa 1, de la loi doit être exercée au moyen des
 ressources budgétaires propres allouées en vertu de la loi.
 6 Cette compétence n’implique pas le pouvoir de donner des instructions ou d’impartir des délais aux membres des institutions, y compris les responsables LIPAD chargés de
-l’annonce des fichiers, ou de réquisitionner tout ou partie des moyens de celles-ci.
 
+l’annonce des fichiers, ou de réquisitionner tout ou partie des moyens de celles-ci.
 7 Le catalogue des fichiers ne constitue qu’une source d’information générique pour le public; aucune requête individuelle d’accès à un document ou requête de communication de
 données personnelles ne peut survenir au travers de celui-ci. Le catalogue doit indiquer les coordonnées d’une personne de contact désignée par l’institution pour répondre à des
 requêtes individuelles au regard de chaque fichier dont la déclaration s’impose en vertu de la loi.
@@ -412,8 +412,8 @@ Remise de copies de documents (art. 28, al. 7, de la loi)
 a) par photocopie, télécopie ou impression de page (ou fraction de page), au-delà de 10 pages et jusqu’à 20 pages, il est perçu un montant forfaitaire de 30 F, puis 1 F
 supplémentaire par page à partir de la 21e page;
 b) lorsque la requête implique un traitement informatique, des recherches ou des opérations dont le temps consacré excède la demi-heure, il est perçu en sus 50 F par demiheure supplémentaire;
-c) la remise de copies de documents par voie électronique demeure gratuite, sous réserve de la lettre b du présent alinéa;
 
+c) la remise de copies de documents par voie électronique demeure gratuite, sous réserve de la lettre b du présent alinéa;
 d) la remise d'une copie ou d'un tirage d'un document se prêtant à une commercialisation intervient au prix du marché, moyennant accord préalable portant sur le prix convenu
 entre le requérant et l'institution, à défaut d’un tarif spécifique prévu par règlement du Conseil d’Etat pour l'institution ou la prestation concernée.
 e) sont réservés les tarifs de prestations particulières prévus par des règlements spécifiques.
@@ -471,14 +471,23 @@ données personnelles
 13.03.2013
 27.03.2013
 26.06.2013
+12.03.2014
+01.04.2014
+15.05.2014
 
 03.09.2012
 20.03.2013
 03.04.2013
 03.07.2013
+19.03.2014
+01.04.2014
+15.05.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/3, 16/1, 16/2)
 2. n.t. : 16/5, 16/7, 16/11
 3. n. : 22A, 27/3
 4. n.t. : 13/1a
+5. n.t. : 13/1a 2°
+6. n.t. : rectification selon 7C/1, B 2 05 (7°cons.)
+7. n.t. : rectification selon 7C/1, B 2 05 (3/3, 11/3, 12, 16/1, 16/2)
