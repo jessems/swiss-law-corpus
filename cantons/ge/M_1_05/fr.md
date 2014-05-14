@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 1 05"
 title: "Loi sur les améliorations foncières"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/176235/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/176236/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31495"
 format: "pdf"
 ---
@@ -53,8 +53,8 @@ La responsabilité de l’Etat n’est engagée par l’activité des entreprise
 Art. 9 Début des travaux
 Les travaux d’améliorations foncières bénéficiant d’une subvention officielle ne peuvent être commencés sans l’autorisation de l’autorité de surveillance.
 Art. 10 Nouvelles mensurations
-Lors d’un remaniement parcellaire, le comité du syndicat informe le service de la mensuration officielle (6) de la répartition définitive des nouvelles parcelles, afin que l’adjudication de la
-nouvelle mensuration puisse être réalisée conformément aux dispositions de la législation fédérale sur la mensuration cadastrale.
+Lors d’un remaniement parcellaire, le comité du syndicat informe l’office du registre foncier et de la mensuration officielle (10) de la répartition définitive des nouvelles parcelles, afin que
+l’adjudication de la nouvelle mensuration puisse être réalisée conformément aux dispositions de la législation fédérale sur la mensuration cadastrale.
 
 Chapitre II Subventions
 Art. 11 Principe
@@ -485,6 +485,7 @@ Entrée en vigueur
 28.11.2010
 01.01.2011
 11.10.2012
+15.05.2014
 
 12.02.1994
 15.11.1999
@@ -495,6 +496,7 @@ Entrée en vigueur
 01.01.2011
 01.01.2011
 01.01.2013
+15.05.2014
 
 a. approuvée par le Conseil fédéral
 le 15.12.1987
@@ -508,3 +510,4 @@ Modifications :
 7. n.t. : 73/5, 82
 8. n.t. : rectification selon 7C/1, B 2 05 (7/2, 74/1)
 9. n.t. : 73/5, 82
+10. n.t. : rectification selon 7C/1, B 2 05 (10)
