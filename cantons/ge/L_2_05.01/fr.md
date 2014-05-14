@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 05.01"
 title: "Règlement d’exécution de la loi sur les eaux"
 lang: "fr"
-version: "2013-05-29"
-source: "https://www.lexfind.ch/tolv/175007/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/175008/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31377"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité compétente
-1 Sauf disposition contraire, le département de l'intérieur, de la mobilité et de l'environnement (ci-après : département) est chargé de l'application des législations fédérales et
+1 Sauf disposition contraire, le département de l’environnement, des transports et de l’agriculture (7) (ci-après : département) est chargé de l'application des législations fédérales et
 cantonales sur les eaux. (6)
 2 Lorsque l'exécution des travaux pour des réseaux publics implique une occupation du domaine public au sens de l'article 56 de la loi sur les routes, du 28 avril 1967, la compétence
 des autorités cantonales et communales sur leur domaine public respectif est réservée.(6)
@@ -314,7 +314,8 @@ b) Analyses des eaux
 Le prix des analyses est calculé conformément au « tarif pour le contrôle officiel des denrées alimentaires » de l'Association des chimistes cantonaux suisses.
 
 Chapitre VII Police de protection des eaux
-Art. 41 Organisation et missions de la police de la protection des eaux
+Art. 41 Organisation et missions de la police de la protection
+des eaux
 1 Les membres de la police de la protection des eaux rattachée au département sont assermentés et se légitiment au moyen de leur carte de légitimation, sauf si des circonstances
 exceptionnelles ou l’urgence les en empêchent.(6)
 2 La police de la protection des eaux est exercée sur l'ensemble du territoire du canton. Elle est notamment chargée :
@@ -353,8 +354,8 @@ Art. 47(3) Organisation et fonctionnement
 1 La commission se réunit aussi souvent que nécessaire, mais au minimum une fois par an. Elle est présidée par un représentant de l’administration cantonale.
 2 La direction générale de l’eau assure le secrétariat de la commission.
 Art. 48(3) Rôle des exploitants des barrages
-Les exploitants des barrages sont tenus de fournir à la commission toutes les informations nécessaires à la compréhension des problématiques. Ils tiennent en particulier à jour un
 
+Les exploitants des barrages sont tenus de fournir à la commission toutes les informations nécessaires à la compréhension des problématiques. Ils tiennent en particulier à jour un
 tableau de bord avec des indicateurs couvrant tous les domaines du développement durable.
 Art. 49(3) Rémunération
 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010.
@@ -403,6 +404,8 @@ n.t. : 1/1, 2, 3, 4, 8/2, 8/3, 9/3, 10, 12/2, 12/3, 13/1, 13/2, 14, 15/1, 15/3, 
 6. n.t. : 1/1, 2, 3, 4, 8/2, 8/3, 9/3, 10, 12/2, 12/3, 13/1, 13/2, 14, 15/1, 15/3, 15/5, 17/2, 19/1, 19/2, 20/3, 21/2, 22/2, 23/1, 23/3, 24/1, 24/2, 25/3, 25/4, 26/1, 26/3, 27/1, 27/3, 22.05.2013
 27/4, 28, 30/2, 31/1, 33, 37, 38, 40 phr. 1, 41/1, 41/2f, 44/2;
 a. : 1/2 (d. : 1/3 >> 1/2)
+7. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+15.05.2014
 
 01.10.2007
 06.05.2010
@@ -411,3 +414,5 @@ a. : 1/2 (d. : 1/3 >> 1/2)
 
 15.05.2012
 29.05.2013
+
+15.05.2014
