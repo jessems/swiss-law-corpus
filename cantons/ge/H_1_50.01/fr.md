@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 50.01"
 title: "Règlement d’exécution de la loi sur le réseau des transports publics"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/177540/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/177541/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31614"
 format: "pdf"
 ---
@@ -26,13 +26,14 @@ l'environnement et au développement économique;
 considérant que les extensions des lignes de tram sur le réseau urbain doivent être poursuivies selon le programme établi par le Grand Conseil dans la loi,
 arrête :
 Art. 1 Délégation du Conseil d’Etat
-1 La délégation du Conseil d’Etat aux transports (ci-après : la délégation) est composée des chefs des départements de l’intérieur, de la mobilité et de l’environnement (5), de
-l’urbanisme(5) ainsi que des affaires régionales, de l'économie et de la santé (4). Le département des finances est régulièrement informé du suivi des travaux de la délégation.
-2 Le secrétariat permanent de la délégation est assuré par le secrétaire adjoint chargé du domaine et rattaché au département de l’intérieur, de la mobilité et de l’environnement (5).
+1 La délégation du Conseil d’Etat aux transports (ci-après : la délégation) est composée des chefs des départements de l’environnement, des transports et de l’agriculture (6), de
+l’aménagement, du logement et de l’énergie(6) ainsi que de la sécurité et de l'économie (6). Le département des finances est régulièrement informé du suivi des travaux de la
+délégation.
+2 Le secrétariat permanent de la délégation est assuré par le secrétaire adjoint chargé du domaine et rattaché au département de l’environnement, des transports et de l’agriculture (6).
 Art. 2 Plate-forme interdépartementale
 1 La plate-forme interdépartementale (ci-après : la plate-forme) comprend un représentant pour les volets déplacements / aménagement du territoire / protection de
 l’environnement / développement économique.
-2 Sa présidence est assurée par le directeur de la direction générale de la mobilité (3). Les 3 autres membres sont le directeur de l’aménagement, le directeur du service d’étude de
+2 Sa présidence est assurée par le directeur de la direction générale des transports (6). Les 3 autres membres sont le directeur de l’aménagement, le directeur du service d’étude de
 l’impact sur l’environnement (3) et le directeur des affaires économiques.
 Art. 3 Missions de la plate-forme
 1 La plate-forme a pour mission de piloter les dossiers prospectifs inhérents à la mobilité, en y intégrant de façon systématique les aspects liés à l’aménagement du territoire, à la
@@ -41,13 +42,13 @@ protection de l’environnement et audéveloppement économique. Il appartient �
 3 La plate-forme doit mener ses travaux prospectifs en étroite collaboration avec les instances cantonales, régionales et transfrontalières concernées.
 Art. 4 Modification du réseau d’extension des transports publics
 1 La plate-forme soumet à la délégation toute proposition de modification législative concernant le réseau des transports publics.
-2 Le département de l’intérieur, de la mobilité et de l’environnement (5) ouvre l'enquête publique et sollicite l'avis des communes sur la proposition de modification du plan du réseau
+2 Le département de l’environnement, des transports et de l’agriculture (6) ouvre l'enquête publique et sollicite l'avis des communes sur la proposition de modification du plan du réseau
 des transports publics approuvé par la délégation.
 Art. 5 Collège de direction
 Le président du collège de direction TC 2005 (ci-après : collège) est désigné par le Conseil d’Etat. Les autres membres sont désignés par la délégation.
 Art. 6 Mission du collège
 Le collège a la responsabilité opérationnelle de l’extension des transports collectifs urbains décidés par le Grand Conseil et figurant dans la loi, sur la base des plans généraux établis
-par la direction générale de la mobilité (3), en sa qualité d'autorité organisatrice destransports au niveau cantonal, et des dispositions du plan directeur cantonal.
+par la direction générale des transports(6), en sa qualité d'autorité organisatrice destransports au niveau cantonal, et des dispositions du plan directeur cantonal.
 Art. 7 Concertation et contrôle parlementaire
 1 La plate-forme et le collège proposent à la délégation, dans le cadre de leurs compétences respectives, une politique d’information et de consultation sur la réalisation des
 infrastructures prévues dans la loi.
@@ -58,18 +59,18 @@ de budget annuel des frais d’étude, respectivement de réalisation d’infras
 2 Dans le cadre du budget voté par le Grand Conseil, la plate-forme et le collège, dans le cadre de leurs compétences respectives, sont compétents pour engager toute dépense
 jusqu’à 100 000 F. Ils soumettent à l’approbation préalable de la délégation toutes les dépenses d’un montant supérieur.
 Art. 9 Autorité organisatrice des transports
-1 Le département de l’intérieur, de la mobilité et de l’environnement (5), par la direction générale de la mobilité (3), est l’autorité organisatrice des transports (ci-après : l’autorité
+1 Le département de l’environnement, des transports et de l’agriculture (6), par la direction générale des transports (6), est l’autorité organisatrice des transports (ci-après : l’autorité
 organisatrice) pour le canton.
 2 Celle-ci est chargée de la mise en œuvre des options stratégiques en matière de mobilité. Elle collabore à cet effet étroitement d'une part avec les autorités organisatrices du canton
-de Vaud et de la France voisine et d'autre part avec le département de l’urbanisme(5).
+de Vaud et de la France voisine et d'autre part avec le département de l’aménagement, du logement et de l’énergie(6).
 3 Elle élabore et suit la mise en œuvre des contrats de prestations et conventions avec les opérateurs de transport.
 4 Elle est le répondant du canton auprès de l’Office fédéral des transports.
 Art. 10 Plan régional des déplacements
 L’autorité organisatrice est responsable de la préparation du Plan régional des déplacements. Elle est en charge des études préalables qui y sont liées, en collaboration avec les
-autorités régionales compétentes, les opérateurs de transport et le département de l’urbanisme(5).
+autorités régionales compétentes, les opérateurs de transport et le département de l’aménagement, du logement et de l’énergie(6).
 Art. 11 Plan directeur du réseau des transports publics
-L’autorité organisatrice prépare, en collaboration avec les communes concernées, les opérateurs de transport et le département de l’urbanisme (5), l’actualisation périodique du plan
-directeur du réseau des transports publics à moyen terme.
+L’autorité organisatrice prépare, en collaboration avec les communes concernées, les opérateurs de transport et le département de l’aménagement, du logement et de l’énergie (6),
+l’actualisation périodique du plan directeur du réseau des transports publics à moyen terme.
 Art. 11A(1) Plan d’organisation du réseau des transports publics
 1 Dans le plan d’organisation des transports publics prévus par l’article 3B de la loi sur les routes, du 28 avril 1967, sont appelés central, principal et régional les 3 niveaux
 hiérarchiques du réseau des transports publics.
@@ -111,12 +112,14 @@ Entrée en vigueur
 11.11.2008
 18.05.2010
 03.09.2012
+15.05.2014
 
 23.10.2004
 30.05.2006
 11.11.2008
 18.05.2010
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n. : 11A
@@ -124,3 +127,4 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (2/2, 6, 9/1)
 4. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2, 4/2, 9/1)
 5. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2, 4/2, 9/1, 9/2, 10, 11)
+6. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2, 2/2, 4/2, 6, 9/1, 9/2, 10, 11)
