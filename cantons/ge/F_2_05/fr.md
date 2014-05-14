@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 05"
 title: "Loi sur le séjour et l’établissement des Confédérés"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/170064/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/170065/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30906"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ Principe
 
 1 Tout citoyen suisse a le droit de s'établir en un lieu quelconque du pays.
 2 Tout Confédéré non domicilié dans le canton qui entend s'y établir, y séjourner ou y exercer une activité lucrative doit s'annoncer auprès de l'autorité communale compétente de son
-lieu de résidence (ci-après : la commune) ou de l'office cantonal de la population (ci-après : l'office) dans les 14 jours qui suivent son arrivée.(1)
+lieu de résidence (ci-après : la commune) ou de l'office cantonal de la population et des migrations(5) (ci‑après : l'office) dans les 14 jours qui suivent son arrivée. (1)
 3 De même, celui qui entend s'établir hors du canton, mettre fin à son séjour ou cesser son activité lucrative doit l'annoncer à la commune ou à l'office avant son départ.
 Art. 2 (1) Exceptions
 Sont dispensés de l'obligation de s'annoncer :
@@ -40,8 +40,8 @@ b) d'inscrire dans le registre des habitants les renseignements contenus dans le
 c) d'établir et de délivrer les certificats de séjour, de domicile et professionnels;
 d) de révoquer les certificats de séjour, de domicile et professionnels, si les conditions qui y sont rattachées ne sont pas ou plus remplies;
 e) d'établir et de délivrer les attestations de résidence.
-Art. 4 Office cantonal de la population
-1 Le département de la sécurité (4), par l'office cantonal de la population, est l'autorité supérieure de surveillance.
+Art. 4 Office cantonal de la population et des migrations (5)
+1 Le département de la sécurité et de l’économie (5), par l'office cantonal de la population et des migrations (5), est l'autorité supérieure de surveillance.
 2 L'office agit par voie de directives et d'instructions particulières.
 3 Il est également chargé de l'application de la loi; il peut à cet égard exercer toutes les compétences dévolues aux communes.
 4 En tant qu'autorité de surveillance, il a en particulier pour tâches :
@@ -98,7 +98,7 @@ b) celui qui refuse de fournir aux communes ou à l'office les renseignements ut
 c) celui qui omet de demander le renouvellement de son certificat de séjour, alors qu'il avait l'obligation de le faire;
 d) celui qui ne communique pas aux communes ou à l'office un changement d'adresse;
 e) celui qui n'annonce pas son départ du canton ou la fin de son activité lucrative indépendante.
-2 Le département de la sécurité (4) prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
+2 Le département de la sécurité et de l’économie (5) prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
 3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (2)
 
 Art. 13 Dispositions d'exécution et émoluments
@@ -131,14 +131,17 @@ Entrée en vigueur
 27.08.2009
 18.05.2010
 03.09.2012
+15.05.2014
 
 03.11.2009
 01.01.2011
 18.05.2010
 03.09.2012
+15.05.2014
 
 Modifications :
 1. n.t. : 1/2, 2, 6/3, 11/3
 2. n.t. : 12/3
 3. n.t. : rectification selon 7C/1, B 2 05 (4/1, 12/2)
 4. n.t. : rectification selon 7C/1, B 2 05 (4/1, 12/2)
+5. n.t. : rectification selon 7C/1, B 2 05 (1/2, 4 (note), 4/1, 12/2)
