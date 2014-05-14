@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 10.01"
 title: "Règlement sur l’occupation des eaux publiques"
 lang: "fr"
-version: "2013-09-18"
-source: "https://www.lexfind.ch/tolv/179384/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/179385/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31806"
 format: "pdf"
 ---
@@ -30,8 +30,8 @@ Art. 1 Conditions
 paiement d'une redevance annuelle établie conformément au tarif adopté par le Conseil d'Etat. (6)
 2 Ces installations doivent être conformes aux conditions générales des lois et règlements sur les routes, la voirie et les cours d’eau.
 Art. 2 Requête
-1 Les demandes d'autorisation doivent être adressées, en 2 exemplaires, au département de l’intérieur, de la mobilité et de l’environnement (ci-après : département), soit pour lui le
-service de la capitainerie. (14)
+1 Les demandes d'autorisation doivent être adressées, en 2 exemplaires, au département de l’environnement, des transports et de l’agriculture (15) (ci‑après : département), soit pour lui
+le service de la capitainerie.(14)
 2 Elles doivent être accompagnées des plans nécessaires.
 3 Est réservée la procédure en autorisation de construire prévue par la loi sur les constructions et les installations diverses, du 14 avril 1988. (6)
 Art. 3 Compétence
@@ -187,11 +187,13 @@ Entrée en vigueur
 05.09.2012
 10.04.2013
 11.09.2013
+15.05.2014
 
 03.09.2012
 01.01.2013
 01.01.2013
 18.09.2013
+15.05.2014
 
 Modifications et commentaire :
 1. n. : 5/2
@@ -213,3 +215,4 @@ n.t. : 5/1, 5/2
 12. n.t. : 5/1
 13. n.t. : 5/1d 1°, 5/2, 5/3, 5/4, 5/5
 14. n.t. : 2/1
+15. n.t. : rectification selon 7C/1, B 2 05 (2/1)
