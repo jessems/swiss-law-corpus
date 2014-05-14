@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 12.01"
 title: "Règlement sur l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés"
 lang: "fr"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/180023/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/180024/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31895"
 format: "pdf"
 ---
@@ -494,12 +494,12 @@ Chapitre VIII Commission consultative de l'intégration des enfants ou jeunes à
 particuliers ou handicapés
 Art. 40 Fonctionnement
 1 La commission consultative de l'intégration des enfants ou jeunes à besoins éducatifs particuliers ou handicapés (ci-après : la commission) mène ses travaux en collaboration avec la
-commission de soutien scolaire aux élèves en difficultés instaurée aux articles 10 et suivants du règlement d'application de certaines disposition de la loi sur l'instruction publique, du 12
-janvier 2011, notamment en vue de contribuer à la planification des mesures publiques ou privées favorisant l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou
+commission de soutien scolaire aux élèves en difficultés instaurée aux articles 10 et suivants du règlement d'application de certaines dispositions de la loi sur l'instruction publique, du
+12 janvier 2011, notamment en vue de contribuer à la planification des mesures publiques ou privées favorisant l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou
 handicapés dans les divers degrés d'enseignement et la formation préprofessionnelle et professionnelle.
-2 En vue d'anticiper les besoins de prise en charge des personnes adultes handicapées, la commission transmet au département de la solidarité et de l'emploi, soit pour lui la direction
-générale de l'action sociale, toute information relative à la planification qualitative et quantitative des besoins concernant les enfants et jeunes à besoins éducatifs particuliers ou
-handicapés.(1)
+2 En vue d'anticiper les besoins de prise en charge des personnes adultes handicapées, la commission transmet au département de l'emploi, des affaires sociales et de la santé (3), soit
+pour lui la direction générale de l'action sociale, toute information relative à la planification qualitative et quantitative des besoins concernant les enfants et jeunes à besoins éducatifs
+particuliers ou handicapés. (1)
 3 Le président de la commission convoque celle-ci au moins 4 fois par an et aussi souvent que nécessaire. (1)
 4 5 membres peuvent demander la convocation de la commission. (1)
 5 La commission peut désigner des groupes de travail permanents ou ponctuels. Dans ce cadre, elle peut faire appel à des spécialistes extérieurs. (1)
@@ -1175,8 +1175,11 @@ R sur l'intégration des enfants et des jeunes à besoins éducatifs particulier
 1. n. : (d. : 40/2-5 >> 40/3-6) 40/2; n.t. : 24/5
 2. n.t. : Remplacement de « office de la jeunesse » et « service de santé de la jeunesse » par « office de l’enfance et de la jeunesse » et « service de santé de l'enfance
 et de la jeunesse » : 4, 5/3, 7/3, 28/3, 28/4, 29/2, 30, 31/2, 32, 41
+3. n.t. : rectification selon 7C/1, B 2 05 (40/2)
 
 09.11.2011 17.11.2011
 24.04.2013 01.05.2013
 
 Modifications :
+
+15.05.2014 15.05.2014
