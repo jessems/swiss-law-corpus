@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 2 05.01"
 title: "Règlement d’exécution de la loi sur le service de l’emploi et la location de services"
 lang: "fr"
-version: "2011-04-14"
-source: "https://www.lexfind.ch/tolv/177365/fr"
+version: "2014-05-15"
+source: "https://www.lexfind.ch/tolv/177367/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31594"
 format: "pdf"
 ---
@@ -19,13 +19,13 @@ Tableau historique
 du 14 décembre 1992
 (Entrée en vigueur : 22 décembre 1992)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité cantonale compétente
 1 L’office cantonal de l’emploi (ci-après : l’office) est l’autorité cantonale compétente au sens de la législation fédérale et cantonale.
-2 L’office est rattaché au département de la solidarité et de l’emploi (12) (ci‑après : département). (4)
+2 L’office est rattaché au département de l’emploi, des affaires sociales et de la santé (20) (ci-après : département). (4)
 
 Chapitre II Placement privé et location de services
 Section 1 Procédure d’autorisation
@@ -152,7 +152,14 @@ soumis à l'approbation du conseil.
 Art. 23(17) Main-d’œuvre étrangère
 Les compétences et la composition de la commission tripartite pour l'économie, dépendant du conseil de surveillance du marché de l'emploi, chargée de donner des préavis en matière
 de main-d'œuvre étrangère, sont précisées dans le règlement d'application de la loi fédérale sur les étrangers, du 9 mars 2009.
-Art. 23A(15)
+Art. 23A(21) Commission pour la surveillance des marchés publics
+1 Le conseil constitue une commission pour la surveillance des marchés publics, chargée de coordonner les actions à entreprendre en cas de violation importante des conditions de
+travail ou de salaire par des entreprises actives sur des marchés publics.
+2 La commission comprend 2 représentants de l’Etat, dont l’un qui la préside, et 4 représentants des milieux professionnels (2 employeurs et 2 travailleurs), ainsi que leurs suppléants.
+3 En vue de l’accomplissement de ses tâches, la commission instruit les cas portés à sa connaissance et entend les intéressés.
+4 La commission auditionne les autorités adjudicatrices concernées et les entreprises en cause. Elle peut entendre toute autre personne physique ou morale, si elle l’estime nécessaire.
+5 Après instruction du cas, la commission peut former des recommandations à l’attention des parties ainsi qu’à l’attention des autorités de sanction.
+6 La commission transmet ses rapports au conseil.
 Art. 23B(10) Commission des mesures d'accompagnement
 1 Le conseil constitue en son sein une commission des mesures d’accompagnement, au sens de la loi fédérale sur les conditions minimales de travail et de salaire applicables aux
 travailleurs détachés en Suisse et sur les mesures d’accompagnement, du 8 octobre 1999 (ci-après : la loi sur les travailleurs détachés).
@@ -175,7 +182,6 @@ Composition
 a) 2 représentants de l'office, dont l'un la préside, ou leurs suppléants;
 b) 4 représentants des milieux professionnels (2 employeurs et 2 travailleurs) ou leurs suppléants, nommés sur proposition des associations d'employeurs et de travailleurs
 représentatives au sens de l'article 12, alinéa 3, lettre b, de la loi;
-
 c) 1 expert permanent de l'office pour l'orientation, la formation professionnelle et continue, ou son suppléant.
 Art. 25(5) Secrétariat
 Le secrétariat du conseil, des commissions et sous-commissions, est assuré par le département.
@@ -299,6 +305,7 @@ Entrée en vigueur
 09.03.2009
 10.03.2010
 06.04.2011
+15.05.2014
 
 14.02.2002
 01.06.2002
@@ -313,6 +320,7 @@ Entrée en vigueur
 17.03.2009
 01.06.2010
 14.04.2011
+15.05.2014
 
 Modifications et commentaire :
 a. l’annulation de l’art. 8 de la loi J 2 05,
@@ -339,3 +347,4 @@ n.t. : 2/2, 6, 7/2, 11-20, 31
 17. n.t. : 23, 33, 35/3
 18. n.t. : 22/4; a. : 26
 19. n.t. : 31
+20. n.t. : rectification selon 7C/1, B 2 05 (1/2)
