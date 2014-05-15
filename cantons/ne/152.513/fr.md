@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.513"
 title: "Règlement général d'application de la loi sur le statut de la fonction publique dans l'enseignement"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/54904/fr"
+version: "2014-05-16"
+source: "https://www.lexfind.ch/tolv/54906/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10326"
 format: "pdf"
 ---
@@ -18,11 +18,11 @@ Règlement général
 d'application de la loi sur le statut de la fonction publique
 dans l'enseignement (RSten)
 
-Etat en
-août 2013
+Etat au
+16 mai 2014
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur le statut de la fonction publique, du 28 juin 19951);
+vu la loi sur le statut de la fonction publique (LSt), du 28 juin 19951);
 sur la proposition de la conseillère d'Etat, cheffe du Département de
 l'éducation, de la culture et des sports,
 arrête:
@@ -55,20 +55,15 @@ l'objet de statuts ou de dispositions particulières.
 
 CHAPITRE 2
 Création des rapports de service
-Autorités de
-nomination
+Autorité
+1. de nomination
 
-Art. 3
-
-1
-
-Les autorités de nomination sont:
-
-a) le Conseil d'Etat, pour les membres de la direction et du personnel
-enseignant des établissements cantonaux d'enseignement public;
-b) les commissions d'école enfantine, les commissions scolaires et les comités
-scolaires, pour les membres de la direction et du personnel enseignant des
-établissements d'enseignement public créés par une ou plusieurs
+Art. 33) L'autorité de nomination est:
+a) le département, pour les membres du personnel enseignant et de direction
+des établissements cantonaux d'enseignement public;
+b) le département, sur proposition des conseils communaux, comités scolaires
+ou comités scolaires régionaux pour les membres du personnel enseignant
+et de direction des établissements d’enseignement public créés par une ou
 o
 
 FO 2005 N 100
@@ -79,57 +74,110 @@ La désignation du département a été adaptée en application de l'article 12 
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
 er
 (FO 2013 N° 31), avec effet au 1 août 2013.
+3)
+Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
 
 1
 
 152.513
-communes ou par d'autres personnes morales et reconnus par l'Etat; ces
-actes de nomination sont soumis à la ratification du Conseil d'Etat.
-Engagement
+plusieurs communes ou par d’autres personnes morales et reconnus par
+l’Etat.
+2. d'engagement
+
+Art. 44) L'autorité compétente pour procéder à l'engagement provisoire du
+personnel enseignant (ci-après: l'autorité d'engagement ou l'autorité) est:
+a) dans les établissements cantonaux d'enseignement public, l'autorité de
+nomination, ou par délégation, la direction d'école;
+b) dans les établissements communaux ou intercommunaux d'enseignement
+public, le conseil communal, le comité scolaire ou le comité scolaire régional
+ou par délégation, la direction d'école.
+
+1. de l'engagement
 provisoire
 
-Art. 4 1Dans les établissements cantonaux et communaux d'enseignement
-public, l'autorité de nomination ou, par délégation, la direction d'école (ci-après:
-l'autorité) est compétente pour procéder à l'engagement provisoire du
-personnel enseignant.
+Art. 4a5) Si la situation de l'emploi le justifie, la durée de l'engagement, de
+deux ans, peut être prolongée à cinq ans pour le personnel enseignant dont
+l'activité est partielle (1/3 à 2/3 de poste).
+
+2. des fonctions
+de membre de
+direction
+
+Art. 56) 1Dans les établissements cantonaux d'enseignement public, l'autorité
+de nomination fixe la durée de la nomination des membres de direction. Celleci peut être déterminée ou indéterminée.
+
+Durée
+
 2
 
-Si la situation de l'emploi le justifie, la durée de l'engagement, de deux ans,
-peut être prolongée à cinq ans pour le personnel enseignant dont l'activité est
-partielle (1/3 à 2/3 de poste).
-Durée des
-fonctions
-directoriales
+Dans les établissements d'enseignement public créés par une ou plusieurs
+communes ou par d'autres personnes morales et reconnus par l'Etat, cette
+compétence appartient à l'autorité d'engagement.
+3
 
-Art. 5 1L'autorité fixe la durée d'engagement des membres de la direction
-d'une école. Au terme de la période, l'engagement peut être reconduit.
-2
+Lorsqu'une nomination a une durée déterminée, elle est en règle générale
+reconduite au terme de la période définie.
+4
 
-L'autorité peut aussi nommer pour une période indéterminée.
-
+Lorsqu'une nomination n'est pas reconduite et sous réserve des cas de renvoi
+pour justes motifs et raisons graves, l'autorité met fin aux rapports de service
+moyennant un avertissement écrit donné six mois à l'avance pour la fin d'un
+semestre scolaire.
 Forme de
 l'engagement
+provisoire et de la
+nomination
 
-Art. 6 L'engagement provisoire ou la nomination est communiqué au candidat
-ou à la candidate retenu-e sous la forme d'une décision indiquant notamment
-la fonction, la date d'entrée en service, la classe de traitement et le traitement
-initial, après consultation des services d'enseignement compétents.
+Art. 67) L'engagement provisoire ou la nomination est communiqué au
+candidat ou à la candidate retenu-e sous la forme d'une décision indiquant
+notamment la fonction, la date d'entrée en service, la classe de traitement et le
+traitement initial, après consultation des services d'enseignement compétents.
+
+Mobilité des
+Art. 6a8) 1Dans la mesure du nouveau poste occupé, le membre du personnel
+membres du corps enseignant ou de direction nommé qui exercera ses fonctions pour un autre
+enseignant ou de
+direction nommés centre scolaire régional à l'intérieur du cercle scolaire ou pour un autre cercle
+scolaire conserve le bénéfice de sa nomination.
+dans la scolarité
+obligatoire
+2
+
+Dans un délai d’un mois à partir de l'entrée en fonction dans le nouveau
+poste, l'autorité qui a engagé informe l'autorité de nomination du changement
+de centre.
 
 Contrats de droit
 privé
 
-Art. 73) L'autorité engage le personnel enseignant par contrat de droit privé
+Art. 79) L'autorité engage le personnel enseignant par contrat de droit privé
 dans les cas suivants:
+4)
+5)
+6)
+7)
+8)
+9)
+
+2
+
+Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+Introduit par A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+Introduit par A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
+
+152.513
 a) activités très partielles, soit inférieures à un tiers de poste, sous réserve des
 postes durables;
 b) activités temporaires;
 c) absence des titres d'enseignement requis;
-d) abrogé
-
+d) abrogé.
 Dispositions
 particulières
 
-Art. 84) 1Dans la règle, les parents ou alliés jusqu'au deuxième degré
+Art. 810) 1Dans la règle, les parents ou alliés jusqu'au deuxième degré
 inclusivement, ainsi que les personnes unies par le mariage, les partenaires
 enregistrés ou les personnes vivant en ménage commun, ne sont pas engagés
 à des fonctions établissant entre eux des rapports de subordination immédiate.
@@ -157,15 +205,6 @@ Feuille officielle. Une publication est également effectuée au sein des école
 
 Elle est en outre diffusée sur le ou les sites internet de l'Etat.
 
-3)
-4)
-
-2
-
-Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
-
-152.513
 3
 
 Avec l'autorisation du département, des offres publiques d'emploi peuvent être
@@ -173,7 +212,7 @@ publiées dans les principaux quotidiens du canton, dans d'autres quotidiens ou
 des revues spécialisées.
 2. Contenu
 
-Art. 105)
+Art. 1011)
 
 1
 
@@ -194,6 +233,15 @@ première publication pour postuler.
 Lorsque le poste sera vraisemblablement pourvu par voie d'appel, l'offre
 l'indique et sa publication est limitée à la Feuille officielle.
 
+10)
+11)
+
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+
+3
+
+152.513
 CHAPITRE 3
 Ressources à disposition du personnel
 établissements et autorités scolaires
@@ -223,7 +271,7 @@ professionnels qui y travaillent.
 Groupe de
 confiance
 
-Art. 136) 1Le département met un groupe de confiance à disposition des
+Art. 1312) 1Le département met un groupe de confiance à disposition des
 membres du corps enseignant qui s'estiment victimes de harcèlement
 psychologique ou sexuel sur leur lieu de travail.
 2
@@ -239,30 +287,20 @@ le groupe de confiance peut faire appel à des intervenants externes.
 Le groupe de confiance est composé de quatre membres, dont deux au moins
 disposent d'excellentes connaissances de l'environnement scolaire, d'un-e
 représentant-e d'un service d'enseignement et d'un-e juriste.
-
-5)
-6)
-
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
-Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
-
-3
-
-152.513
 4
 
 Une suppléance est désignée pour chaque membre, afin notamment
 d'assurer que la personne concernée ne sera pas entendue par un collègue ou
-un membre de l'autorité scolaire dont elle dépend.
+un membre de l'autorité dont elle dépend.
 
 CHAPITRE 4
 Charges d'enseignement et dispositions d'organisation
 Direction d'école
 
-Art. 14 1Les membres de la direction assurent l'organisation et le bon
+Art. 1413) 1Les membres de la direction assurent l'organisation et le bon
 fonctionnement de l'école qu'ils dirigent et représentent, en vertu des pouvoirs
 qui leur sont conférés par la législation scolaire, le règlement d'école et le
-cahier des charges élaborés par l'autorité de nomination.
+cahier des charges élaborés par l'autorité.
 2
 
 La direction assume également la responsabilité pédagogique
@@ -279,6 +317,16 @@ l'application des programmes, et du respect des règlements d'examens et
 de promotions en particulier;
 b) le contrôle de la fréquentation de l'enseignement, ainsi que le maintien de
 l'ordre et de la discipline;
+12)
+
+Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011 et A du 14 mai
+2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+13)
+Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+
+4
+
+152.513
 c) l'organisation de l'année scolaire et des horaires, ainsi que des sessions
 d'examens;
 d) l'encouragement au perfectionnement et à la formation continue;
@@ -303,7 +351,7 @@ scolarité
 obligatoire
 1. Principes
 
-Art. 14a7) 1La charge d'enseignement qui peut être confiée aux membres de
+Art. 14a14) 1La charge d'enseignement qui peut être confiée aux membres de
 la direction de la scolarité obligatoire est fixée de cas en cas dans le cahier des
 charges.
 2
@@ -316,14 +364,6 @@ partiellement dans leur activité de direction pour enseigner jusqu'à hauteur d
 Les membres de direction qui enseignent plus de 30% d'un poste
 d'enseignement sont mis au bénéfice d'un statut de membre de direction et
 d'un statut d'enseignant.
-
-7)
-
-4
-
-Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet à la rentrée d'août 2013
-
-152.513
 4
 
 Pour les collaborateurs à temps partiel qui ne sont pas au bénéfice d'un
@@ -332,7 +372,7 @@ de leur fonction de direction, le pourcentage d'enseignement est calculé au
 prorata de leur taux d'activité de direction.
 2. Dépassement
 
-Art. 14b8) 1En accord avec le membre de direction concerné, l'autorité peut
+Art. 14b15) 1En accord avec le membre de direction concerné, l'autorité peut
 dépasser le pourcentage d'enseignement cité à l'article 14a, alinéa 2 durant
 une année.
 2
@@ -355,6 +395,17 @@ b) les travaux de préparation, de planification, de correction, d'évaluation e
 contrôle qui s'y rapportent;
 c) les relations avec les parents, les représentants légaux ou les élèves
 majeurs;
+
+14)
+15)
+
+Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet à la rentrée d'août 2013
+er
+Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
+
+5
+
+152.513
 d) la participation à la gestion de la classe et à la marche de l'établissement;
 e) les activités hors-cadre au sens de l'article 49.
 2
@@ -398,15 +449,6 @@ Néanmoins, lorsque l'organisation de l'année scolaire ou l'intérêt général
 l'exige, l'autorité peut réduire ou augmenter le nombre de périodes
 hebdomadaires de deux unités au maximum. Dans ce cas, des mesures
 compensatoires établies entre la direction d'école et le maître intéressé sont
-8)
-
-er
-
-Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
-
-5
-
-152.513
 appliquées. L'activité globale de la personne concernée au sein des écoles du
 canton est alors prise en considération.
 3
@@ -436,15 +478,27 @@ supplémentaire.
 
 Pendant la période visée, les membres du personnel enseignant conservent
 leur statut antérieur.
+
+6
+
+152.513
 Régularisation
 
-Art. 199) 1A l'issue de la période convenue, les intéressés informent l'autorité
+Art. 1916) 1A l'issue de la période convenue, les intéressés informent l'autorité
 du choix qu'ils opèrent, soit:
 a) reprendre leur statut antérieur;
-b) garder un poste comptant un nombre d'heures d'enseignement inférieur,
-cette option devant faire l'objet d'une décision de réduction de poste,
-soumise à la ratification du Conseil d'Etat.
+b) garder un poste comptant un nombre d'heures d'enseignement inférieur.
 2
+
+L'option définie à l'alinéa 1, lettre b, doit faire l'objet d'une décision de
+réduction de poste de l'autorité de nomination.
+3
+
+Dans les établissements d'enseignement public créés par une ou plusieurs
+communes ou par d'autres personnes morales et reconnus par l'Etat, l'autorité
+d'engagement informe l'autorité de nomination du choix de l'enseignant de
+réduire son taux d'activité.
+4
 
 Dès que leur titularisation à temps partiel est intervenue, les enseignants
 intéressés ne peuvent revenir à une activité à temps complet que si un poste
@@ -452,10 +506,10 @@ devient vacant dans leur cercle scolaire ou, le cas échéant, en présentant le
 candidature dans un autre cercle.
 Duo
 
-Art. 2010) L'enseignement en duo au cours des sept premières années de la
+Art. 2017) L'enseignement en duo au cours des sept premières années de la
 scolarité obligatoire est régi par l'arrêté concernant l'enseignement à temps
 partiel au cours des sept premières années de la scolarité obligatoire, du 11
-décembre 198911).
+décembre 198918).
 
 Décharge pour
 raison d'âge
@@ -473,23 +527,12 @@ hebdomadaires dès l'âge de 60 ans révolus.
 
 Cette mesure est applicable dès le 15 août qui suit l'âge de référence. Elle
 concerne les titulaires d'une charge d'enseignement complète mais peut
-9)
-
-Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
-Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
-11)
-RSN 410.420.12
-10)
-
-6
-
-152.513
 s'appliquer également aux bénéficiaires d'une retraite partielle à partir de 60
 ans, selon des modalités définies par le département.
 Décharge pour
 maîtrise de classe
 
-Art. 2212) 1Dans les écoles des quatre dernières années de la scolarité
+Art. 2219) 1Dans les écoles des quatre dernières années de la scolarité
 obligatoire ou de l'enseignement professionnel, le personnel enseignant auquel
 est confié une maîtrise de classe est déchargé d'une période hebdomadaire.
 2
@@ -507,6 +550,20 @@ enseignants chargés de tâches particulières.
 
 Le département tient une liste exhaustive, par domaine, de ces allègements.
 
+16)
+
+Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011 et A du 14 mai
+2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+17)
+Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
+18)
+RSN 410.420.12
+19)
+Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
+
+7
+
+152.513
 Formation
 continue
 
@@ -523,7 +580,7 @@ direction de la
 scolarité
 obligatoire
 
-Art. 24a13) Les membres de direction de la scolarité obligatoire sont tenus au
+Art. 24a20) Les membres de direction de la scolarité obligatoire sont tenus au
 perfectionnement professionnel propre à assurer l'efficacité de leur travail
 notamment par le biais de la Formation en Direction d'Institutions de Formation
 (FORDIF).
@@ -547,7 +604,7 @@ temps être requis par la Caisse cantonale de remplacement du personnel des
 
 Le médecin cantonal et le médecin-conseil peuvent être récusés
 conformément aux articles 11 et 12 de la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 197914).
+administratives (LPJA), du 27 juin 197921).
 5
 
 Les frais résultant de l'examen médical sont à la charge de la Caisse de
@@ -562,19 +619,6 @@ charge publique
 Art. 26 1L'enseignant-e qui désire exercer une charge publique doit en
 informer l'autorité, et lui indiquer notamment l'organisme concerné, la charge
 visée et le temps approximatif nécessaire à son exercice.
-
-12)
-
-Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
-er
-Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
-14)
-RSN 152.130
-13)
-
-7
-
-152.513
 2
 
 Le service dont relève l'établissement reçoit communication des données
@@ -598,6 +642,18 @@ les dispositions relatives aux allocations familiales.
 L'accomplissement d'une obligation d'assistance au sens de l'article 278,
 alinéa 2, du code civil suisse ne donne cependant pas droit au versement de
 l'allocation complémentaire.
+
+20)
+21)
+
+8
+
+er
+
+Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
+RSN 152.130
+
+152.513
 Formalités
 
 Art. 29 1Pour bénéficier de l'allocation complémentaire, les personnes
@@ -645,10 +701,6 @@ allocations complémentaires et les allocations familiales.
 Lorsque l'ayant droit n'a pas consacré tout son temps à sa fonction, la prime
 de fidélité est fixée proportionnellement au taux d'activité moyen des dix
 dernières années.
-
-8
-
-152.513
 Modalités
 d'application
 
@@ -670,6 +722,9 @@ est saisie d'une procédure de renvoi pour justes motifs ou pour raison grave; �
 l'issue de la procédure, l'autorité qui a nommé fixe le principe, la date et les
 autres conditions du versement de la prime.
 
+9
+
+152.513
 CHAPITRE 7
 Déplacements et indemnités
 Principe
@@ -710,28 +765,18 @@ transport public.
 Utilisation d'un
 véhicule privé
 
-Art. 3615) L'utilisation d'un véhicule privé lors de déplacements professionnels
-doit faire l'objet d'une autorisation délivrée par l'autorité ou la direction d'école
-compétente.
+Art. 3622) L'utilisation d'un véhicule privé lors de déplacements professionnels
+doit faire l'objet d'une autorisation délivrée par l'autorité.
 
 Assurance
 
-Art. 3716) 1Le Conseil d'Etat contracte une assurance couvrant les dommages
+Art. 3723) 1Le Conseil d'Etat contracte une assurance couvrant les dommages
 subis par des véhicules privés utilisés conformément à l'article 36 lors d'un
 accident survenu pendant le service.
 2
 
 Les clauses du contrat relatives à la franchise sont opposables au conducteur
 ou à la conductrice en cause.
-15)
-16)
-
-Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
-Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
-
-9
-
-152.513
 3
 
 Le cas des personnes relevant d'une autorité communale ou intercommunale
@@ -757,6 +802,17 @@ indemnités prévues par le présent chapitre.
 
 Le cas des cours obligatoires organisés sous l'égide des conventions
 intercantonales est réservé.
+
+22)
+
+Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011 et A du 14 mai
+2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+23)
+Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
+
+10
+
+152.513
 2. Facultatifs
 Art. 40 1Les frais de subsistance, de logement et de transport engendrés par
 a) dont les frais ne les cours facultatifs de formation continue ayant lieu dans le canton ne sont
@@ -807,9 +863,6 @@ département
 Art. 43 Le département arrête les dispositions particulières par voie de
 directives.
 
-10
-
-152.513
 CHAPITRE 8
 Indemnités versées au personnel enseignant des institutions pour
 enfants et adolescent-e-s
@@ -817,7 +870,7 @@ Allocation
 mensuelle
 1. Principe
 
-Art. 44 1Les tâches complémentaires liées à la conduite de la classe,
+Art. 4424) 1Les tâches complémentaires liées à la conduite de la classe,
 correspondant à une norme minimale de deux heures hebdomadaires et
 définies par le cahier des charges des membres du personnel enseignant des
 institutions, donnent droit à une allocation mensuelle de 160 francs, allocation
@@ -825,12 +878,19 @@ de renchérissement en sus.
 2
 
 La proposition d'octroi de l'allocation est présentée au département par
-l'autorité de nomination.
+l'institution.
 2. Exception
 
 Art. 45 Les bénéficiaires du paiement d'heures supplémentaires
 d'enseignement ne peuvent prétendre au versement de l'allocation mensuelle.
 
+24)
+
+Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+
+11
+
+152.513
 CHAPITRE 9
 Vacances et congés
 Personnel
@@ -850,7 +910,7 @@ l'article premier, alinéa 2.
 Membres de
 direction
 
-Art. 4717) 1Les vacances annuelles des membres de la direction ont une
+Art. 4725) 1Les vacances annuelles des membres de la direction ont une
 durée de huit semaines.
 2
 
@@ -877,26 +937,13 @@ enseignant.
 Congés de courte
 durée
 
-Art. 5018)
+Art. 5026)
 suivants:
-
-17)
-18)
 
 1
 
 L'autorité accorde un congé payé notamment dans les cas
 
-er
-
-Teneur selon A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) et A du 30 mai 2012 (FO 2012 N°
-er
-22) avec effet au 1 juin 2012
-
-11
-
-152.513
 a) en cas de mariage d'un titulaire de fonction publique, ou de conclusion par
 lui d'un partenariat enregistré fédéral ou cantonal: 3 jours;
 b) en cas de décès du conjoint, d'un partenaire enregistré, d'un parent ou allié
@@ -914,6 +961,19 @@ Autres congés
 Art. 51 L'autorité est compétente pour accorder des congés payés ou non
 payés. Elle en fixe les modalités.
 
+25)
+26)
+
+12
+
+er
+
+Teneur selon A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) et A du 30 mai 2012 (FO 2012 N°
+er
+22) avec effet au 1 juin 2012
+
+152.513
 Congé de
 maternité
 
@@ -942,7 +1002,7 @@ La réglementation relative à la Caisse de remplacement est réservée.
 
 Congé parental
 
-Art. 52a19) 1Le congé parental est fixé d'entente avec l'autorité qui en définit
+Art. 52a27) 1Le congé parental est fixé d'entente avec l'autorité qui en définit
 les modalités en prenant en considération les propositions de la personne
 concernée et en veillant à ce que l'organisation du travail ne soit pas
 compromise.
@@ -960,22 +1020,12 @@ d'hospitalisation
 prolongée du
 nouveau-né
 
-Art. 52b20) 1En cas d'hospitalisation prolongée du nouveau-né, au sens de la
+Art. 52b28) 1En cas d'hospitalisation prolongée du nouveau-né, au sens de la
 loi fédérale sur les allocations pour perte de gain en cas de service et de
 maternité (loi sur les allocations pour perte de gain, LAPG), du 25 septembre
 1952, l'autorité compétente accorde à la mère dès la fin de son congé
 maternité un congé payé d'une durée équivalente à celle de l'hospitalisation,
 mais de 4 mois au maximum.
-
-19)
-20)
-
-12
-
-Introduit par A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
-Introduit par A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
-
-152.513
 2
 
 Lorsqu'il s'agit d'un couple relevant du budget de l'Etat, le congé pourra être
@@ -983,7 +1033,7 @@ partagé avec le père pour autant que la mère y consente et que la part de son
 propre congé soit d'au moins 8 semaines.
 Congé d'adoption
 
-Art. 5321) 1Le congé d'adoption, d'une durée de quatre mois et qui inclut les
+Art. 5329) 1Le congé d'adoption, d'une durée de quatre mois et qui inclut les
 vacances scolaires et les jours fériés qui y sont liés, débute dès la prise en
 charge effective de l'enfant.
 2
@@ -993,14 +1043,32 @@ Il est ininterrompu et ne peut en principe être échelonné.
 Congés
 sabbatiques
 
-Art. 54 1L'autorité de nomination est compétente pour accorder des congés
+Art. 5430) 1L'autorité de nomination est compétente pour accorder des congés
 sabbatiques aux conditions prévues à l'article 75a de la sur le statut de la
 fonction publique, du 28 juin 1995 (ci-après: la loi).
 2
 
+Dans les établissements d'enseignement public créés par une ou plusieurs
+communes ou par d'autres personnes morales et reconnus par l'Etat, l'autorité
+de nomination prend sa décision sur proposition de l'autorité d'engagement.
+27)
+
+Introduit par A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
+Introduit par A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
+29)
+Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
+30)
+Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+28)
+
+13
+
+152.513
+3
+
 L'autorité et la personne concernée en fixent les modalités par convention.
 
-3
+4
 
 Le département élabore la documentation nécessaire à la préparation et à la
 mise en œuvre des congés, en collaboration avec les représentants des
@@ -1041,28 +1109,71 @@ de leur mise à la retraite ordinaire.
 La demande précise la durée prévisible du prolongement d'activité.
 
 CHAPITRE 11
-Suppression de poste
-Modalités
+Suppression de poste, priorité à l'engagement, démission et
+renvoi31)
+Suppression de
+poste
 
-Art. 58 1Lorsqu'un poste est supprimé, l'autorité de nomination met fin aux
+Art. 5832) 1Lorsqu'un poste est supprimé, l'autorité de nomination met fin aux
 rapports de service de la personne qui en a la charge conformément à l'article
 44 de la loi.
 2
 
 L'autorité opère son choix en tenant compte équitablement en particulier de
-l'ancienneté, des circonstances personnelles et de l'avis pédagogique de
-l'inspection scolaire ou de la direction d'école.
-21)
-
-Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
-
-13
-
-152.513
+l'ancienneté, des circonstances personnelles et de l'avis pédagogique de la
+direction d'école.
 3
+
+Dans les établissements d'enseignement public créés par une ou plusieurs
+communes ou par d'autres personnes morales et reconnus par l'Etat, l'autorité
+d'engagement qui a opéré son choix informe l'autorité de nomination de ses
+conclusions et lui transmet le dossier afin qu'elle puisse statuer dans le respect
+des délais légaux.
+4
 
 La même règle est applicable lors d'une réduction de poste.
 
+31)
+32)
+
+14
+
+Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+
+152.513
+Priorité à
+Art. 58a33) 1Dans les établissements d'enseignement public créés par une ou
+l'engagement dans plusieurs communes ou par d'autres personnes morales et reconnus par l'Etat,
+la scolarité
+les membres du personnel enseignant ou de direction nommés et dont le poste
+obligatoire
+
+a été supprimé, bénéficient d'une priorité à l'engagement.
+2
+
+Elle leur permet d'être engagés prioritairement à un poste d'enseignant vacant
+correspondant à leur profil tout en conservant leur statut de titulaire de fonction
+publique nommé.
+3
+
+La priorité à l'engagement ne donne pas droit au maintien du taux d'activité
+correspondant à la nomination; la différence entre le taux d'activité proposé et
+le taux de nomination fait l'objet d'une augmentation du taux de nomination ou
+d'une réduction de poste au sens des articles 44 LSt et 58 du présent
+règlement.
+4
+
+Le droit à la priorité à l'engagement court jusqu'à la fin de l'année scolaire
+suivant celle où le poste a été supprimé. A l'issue de cette échéance, si le
+membre du personnel enseignant ou de la direction n'a pas pu être placé, des
+indemnités au sens de l'article 44 LSt lui sont versées.
+5
+
+Lorsque plusieurs titulaires de fonction publique nommés bénéficient d'une
+priorité à l'engagement pour un même poste d'enseignement vacant, l'autorité
+opère son choix en tenant compte équitablement en particulier de l'expérience,
+du résultat de l'entretien d'embauche et des circonstances personnelles.
 Réinsertion
 
 Art. 59 1Le département s'efforce d'assurer aux personnes dont le poste est
@@ -1072,6 +1183,28 @@ dans le canton.
 
 En cas de nécessité, il peut publier des offres publiques d'emploi auxquelles
 seules ces personnes sont admises à postuler.
+Démission dans la
+scolarité
+obligatoire
+
+Art. 59a34) 1En cas de démission, les membres du personnel enseignant ou
+de direction avertissent par écrit leur autorité d'engagement dans le délai
+prescrit par l'article 43 LSt.
+2
+
+Une fois l'autorité d'engagement informée, celle-ci transmet la démission à
+l'autorité de nomination dans un délai d'un mois.
+Renvoi dans la
+scolarité
+obligatoire
+
+Art. 59b35) 1Les procédures de renvoi pour justes motifs ou raison grave sont
+du ressort de l'autorité d'engagement ou, par délégation, de la direction d'école
+conformément aux articles 46 et 80 LSt.
+2
+
+A l'issue desdites procédures, l'autorité d'engagement transmet sans délai le
+dossier avec ses conclusions à l'autorité de nomination pour décision.
 
 CHAPITRE 12
 Informatique scolaire
@@ -1081,6 +1214,18 @@ Informatique
 Art. 60 1En tant qu'utilisateur, chaque membre du corps enseignant respecte
 les dispositions légales et réglementaires en vigueur, ainsi que les codes de
 déontologie ou chartes régissant l'usage de l'informatique dans le ou les
+
+33)
+
+Introduit par A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+Introduit par A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+35)
+Introduit par A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+34)
+
+15
+
+152.513
 établissements qui l'emploient. Il respecte notamment les règles de protection
 et de sécurité des données, ainsi que le droit de la propriété intellectuelle.
 2
@@ -1118,7 +1263,7 @@ Liste des
 enseignants
 1. Principe
 
-Art. 63 1Le département tient une liste des enseignants destitués du droit
+Art. 6336) 1Le département tient une liste des enseignants destitués du droit
 d'enseigner dans les écoles publiques du canton par décision ayant force
 exécutoire.
 2
@@ -1126,10 +1271,7 @@ exécutoire.
 La liste contient:
 
 a) le nom et la date de naissance de l'enseignant-e;
-14
-
-152.513
-b) la désignation du diplôme et de l'autorité qui l'a délivré;
+b) la désignation du diplôme et de l’institution qui l'a délivré;
 c) la date de l'octroi du diplôme ou de l'autorisation d'exercer;
 e) la date de la décision de destitution du droit d'enseigner;
 f) l'autorité ayant prononcé la destitution et sa durée.
@@ -1148,11 +1290,17 @@ données inexactes.
 3. Radiation
 
 Art. 65 Le département radie d'office les données de la liste:
+36)
+
+16
+
+Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+
+152.513
 a) si le droit d'enseigner a été restitué par l'autorité compétente;
 b) à l'échéance de la période pour laquelle le droit d'enseigner a été retiré;
 c) lorsque la personne concernée est à la retraite;
 d) en cas de décès de cette dernière.
-
 4. Communication
 de données
 
@@ -1174,7 +1322,7 @@ droit antérieur
 
 Art. 67 Le règlement d'exécution de la loi sur la Caisse cantonale de
 remplacement du personnel des établissements d'enseignement public, du 8
-mai 198722), est modifié comme suit:
+mai 198737), est modifié comme suit:
 Art. 6, note marginale, al. 1, première phrase, et 2
 1
 
@@ -1190,32 +1338,39 @@ Le droit aux indemnités prend effet le jour de l'accouchement.
 Abrogation
 
 Art. 68 Sont abrogés:
-a) le règlement des enseignants, du 3 juillet 199623);
+a) le règlement des enseignants, du 3 juillet 199638);
 b) l'arrêté concernant le statut du personnel enseignant nommé exerçant une
-activité partielle dans les écoles publiques, du 19 décembre 198324);
-
-22)
+activité partielle dans les écoles publiques, du 19 décembre 198339);
+c) l'arrêté concernant les obligations des membres de la direction des écoles
+primaires et secondaires du degré inférieur, du 7 décembre 198740);
+d) l'arrêté concernant l'enseignement à temps partiel dans les écoles
+enfantines publiques, du 11 décembre 198941);
+e) l'arrêté relatif aux indemnités de présence et aux rétributions par mandat
+d'auteur servies aux membres du personnel enseignant des écoles
+cantonales et communales, du 17 février 199342);
+f) l'article 4 et les articles 30, alinéa 2, et 32, alinéa 5, du règlement général
+d'application de la loi sur le statut de la fonction publique, du 9 mars 200543);
+g) les articles 9 à 12 et 20-21 du règlement concernant les indemnités versées
+aux titulaires de fonctions publiques, du 20 décembre 200244).
+37)
 
 RSN 410.423.10
 FO 1996 N° 50
-24)
+39)
 RLN X 74
-23)
+40)
+RLN XIII 141
+41)
+RLN XIV 389
+42)
+FO 1993 N° 30
+43)
+RSN 152.511
+38)
 
-15
+17
 
 152.513
-c) l'arrêté concernant les obligations des membres de la direction des écoles
-primaires et secondaires du degré inférieur, du 7 décembre 198725);
-d) l'arrêté concernant l'enseignement à temps partiel dans les écoles
-enfantines publiques, du 11 décembre 198926);
-e) l'arrêté relatif aux indemnités de présence et aux rétributions par mandat
-d'auteur servies aux membres du personnel enseignant des écoles
-cantonales et communales, du 17 février 199327);
-f) l'article 4 et les articles 30, alinéa 2, et 32, alinéa 5, du règlement général
-d'application de la loi sur le statut de la fonction publique, du 9 mars 200528);
-g) les articles 9 à 12 et 20-21 du règlement concernant les indemnités versées
-aux titulaires de fonctions publiques, du 20 décembre 200229).
 Entrée en vigueur
 et publication
 
@@ -1230,19 +1385,11 @@ Le présent règlement entre en vigueur le 1er janvier 2006.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-25)
+44)
 
-RLN XIII 141
-RLN XIV 389
-27)
-FO 1993 N° 30
-28)
-RSN 152.511
-29)
+18
+
 RSN 152.511.2
-26)
-
-16
 
 152.513
 REGLEMENT GENERAL D’APPLICATION DE LA LOI SUR LE
@@ -1260,10 +1407,16 @@ Statuts spéciaux ...............................................
 CHAPITRE 2
 
 Création des rapports de service
-Autorités de nomination ....................................
-Engagement provisoire .....................................
-Durée des fonctions directoriales ......................
-Forme de l'engagement ....................................
+Autorité ..............................................................
+1. de nomination ..............................................
+2. d'engagement ..............................................
+Durée ...............................................................
+1. de l'engagement provisoire ..........................
+2. des fonctions de membre de direction ..........
+Forme de l'engagement provisoire et de la
+nomination .........................................................
+Mobilité des membres du corps enseignant ou de
+direction nommés dans la scolarité obligatoire .
 Contrats de droit privé ......................................
 Dispositions particulières ..................................
 Offre publique d'emploi
@@ -1274,8 +1427,10 @@ CHAPITRE 3
 
 3
 4
+4a
 5
 6
+6a
 7
 8
 9
@@ -1315,10 +1470,6 @@ Décharge pour maîtrise de classe ....................
 Allégements spéciaux .......................................
 Formation continue ...........................................
 Perfectionnement professionnel des membres de
-direction de la scolarité obligatoire ....................
-Absences ..........................................................
-Exercice d'une charge publique ........................
-Aménagement du travail en cas de grossesse ..
 
 14
 
@@ -1335,13 +1486,14 @@ Aménagement du travail en cas de grossesse ..
 23
 24
 24a
-25
-26
-27
-
-17
+19
 
 152.513
+direction de la scolarité obligatoire ....................
+Absences ..........................................................
+Exercice d'une charge publique ........................
+Aménagement du travail en cas de grossesse ..
+
 CHAPITRE 5
 
 Allocation complémentaire
@@ -1351,12 +1503,9 @@ Modalités du versement ....................................
 
 CHAPITRE 6
 
-Prime de fidélité
-Principe ............................................................
-Modalités d'application .....................................
-
-CHAPITRE 7
-
+35
+36
+37
 38
 39
 40
@@ -1366,29 +1515,6 @@ CHAPITRE 7
 
 44
 45
-
-46
-47
-48
-49
-50
-51
-52
-52a
-52b
-53
-54
-55
-
-Retraite anticipée et différée
-Retraite anticipée partielle ................................
-Mise à la retraite différée des femmes ..............
-
-18
-
-35
-36
-37
 
 Vacances et congés
 Personnel enseignant .......................................
@@ -1405,7 +1531,7 @@ Congé d'adoption ..............................................
 Congés sabbatiques .........................................
 Communication .................................................
 
-CHAPITRE 10
+20
 
 33
 34
@@ -1446,25 +1572,57 @@ CHAPITRE 8
 29
 30
 
-56
-57
+Prime de fidélité
+Principe ............................................................
+Modalités d'application .....................................
+
+CHAPITRE 7
+
+25
+26
+27
+
+46
+47
+48
+49
+50
+51
+52
+52a
+52b
+53
+54
+55
 
 152.513
-CHAPITRE 11
+CHAPITRE 10
 
-Suppression de poste
-Modalités ..........................................................
-Réinsertion .......................................................
+Retraite anticipée et différée
+Retraite anticipée partielle ................................
+Mise à la retraite différée des femmes ..............
+
+CHAPITRE 11
 
 CHAPITRE 12
 
-Informatique scolaire
-Informatique
-1. Principes ......................................................
-2. Journal .........................................................
-3. Sanctions .....................................................
+Suppression de poste, priorité à
+l'engagement, démission et renvoi
+Suppression de poste .......................................
+Priorité à l'engagement dans la scolarité
+obligatoire .........................................................
+Réinsertion .......................................................
 
-CHAPITRE 13
+58
+58a
+
+Démission dans la scolarité obligatoire .............
+
+59a
+
+Renvoi dans la scolarité obligatoire ..................
+
+59b
 
 60
 61
@@ -1479,8 +1637,18 @@ Liste des enseignants
 
 CHAPITRE 14
 
-58
 59
+
+Informatique scolaire
+Informatique
+1. Principes ......................................................
+2. Journal .........................................................
+3. Sanctions .....................................................
+
+CHAPITRE 13
+
+56
+57
 
 63
 64
@@ -1496,4 +1664,4 @@ Entrée en vigueur et publication .......................
 68
 69
 
-19
+21
