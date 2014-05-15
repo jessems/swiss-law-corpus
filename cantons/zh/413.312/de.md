@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.312"
 title: "Verordnung über die Finanzierung von Leistungen der Berufsbildung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/129776/de"
+version: "2014-05-16"
+source: "https://www.lexfind.ch/tolv/129779/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23086"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Sie werden in der Regel durch Jahresvereinbarungen konkretisiert.
 4 Gesuche um Verlängerung sind spätestens ein Jahr vor Ablauf der
 Frist dem Amt einzureichen.
 
-1. 1. 13 - 79
+1. 7. 14 - 85
 
 1
 
@@ -129,7 +129,7 @@ Grundkompetenzen in den Bereichen Lesen und Schreiben, Alltagsmathematik und Anw
 3 Die Subvention beträgt Fr. 16 pro Teilnehmerin oder Teilnehmer
 und Lektion.
 
-1. 1. 13 - 79
+1. 7. 14 - 85
 
 3
 
@@ -227,7 +227,7 @@ schuleigenen Angebots im Interesse der Schule ist.
 5 Das Amt legt die Kriterien für Härtefalle gemäss § 43 Abs. 3 EG
 BBG fest.
 
-1. 1. 13 - 79
+1. 7. 14 - 85
 
 5
 
@@ -306,29 +306,32 @@ nen Weiterbildung die Voraussetzungen nach §§ 5 d und 5 e nicht oder und beruf
 Weiterbildung
 31. Dezember 2014 Subventionen im bisherigen Umfang ausgerichtet.
 
-1
-
-OS 65, 914; Begründung siehe ABl 2010, 2650.
-Inkrafttreten: 1. Januar 2011.
-3 LS 413.31.
-2
-
-1. 1. 13 - 79
+1. 7. 14 - 85
 
 7
 
 413.312
 
-4
-
 Finanzierung von Leistungen der Berufsbildung (VFin BBG)
 
-LS 413.311.
-Eingefügt durch RRB vom 19. Dezember 2012 (OS 68, 54; ABl 2012-12-28).
+Übergangsbestimmung zur Änderung vom 3. Juli 2013 (OS 69, 15)
+Für Semester der Bildungsgänge an höheren Fachschulen, die vor
+dem 16. Mai 2014 begonnen haben, gelten die Semesterpauschalen
+gemäss Anhang 2 dieser Verordnung in der Fassung vom 19. Dezember 2012.
+
+1
+
+OS 65, 914; Begründung siehe ABl 2010, 2650.
+Inkrafttreten: 1. Januar 2011.
+3 LS 413.31.
+4 LS 413.311.
+5 Eingefügt durch RRB vom 19. Dezember 2012 (OS 68, 54; ABl 2012-12-28).
 In Kraft seit 1. Januar 2013.
 6 Fassung gemäss RRB vom 19. Dezember 2012 (OS 68, 54; ABl 2012-12-28). In
 Kraft seit 1. Januar 2013.
-5
+7 Fassung gemäss RRB vom 3. Juli 2013 (OS 69, 15; ABl 2013-07-12). In Kraft
+seit 16. Mai 2014.
+2
 
 8
 
@@ -374,7 +377,7 @@ Rechtspflege
 4. Gebühr für Einspracheentscheide
 (§ 46 EG BBG; § 54 VEG BBG)
 
-1. 1. 13 - 79
+1. 7. 14 - 85
 
 nach Aufwand,
 mindestens Fr. 100
@@ -385,7 +388,7 @@ mindestens Fr. 100
 
 Finanzierung von Leistungen der Berufsbildung (VFin BBG)
 
-Anhang 25
+Anhang 25, 7
 Semesterpauschalen (§ 5 c)
 Angebot
 
@@ -412,13 +415,13 @@ Teilzeit
 Vollzeit
 
 1 500
-2 000
+2 500
 2 000
 1 500
 5 000
-3 000
+2 500
 2 000
-2 000
+2 500
 1 500
 1 000
 2 000
@@ -428,7 +431,7 @@ Vollzeit
 
 2. HF Gastronomie, Tourismus und Hauswirtschaft
 a. Hauswirtschaftliche Betriebsleitung
-2 000
+1 500
 b. Hotellerie und Gastronomie
 c. Tourismus
 3. HF Wirtschaft
@@ -446,32 +449,33 @@ h. Wirtschaftsinformatik
 2 500
 2 500
 2 000
-2 500
-3 500
-1 500
+3 000
+3 000
+2 000
 
 3 500
-3 500
-5 500
-3 000
-6 000
-6 500
-4 500
-5 000
-3 000
-5 000
-3 000
 2 500
+5 500
+5 000
+4 500
+6 500
+4 000
+5 000
+3 000
+4 000
+3 000
+3 000
 
 2 000
-6 000
+4 000
 3 000
 
+5 500
 4 500
 4 000
 
-7 500
-2 500
+5 500
+3 500
 
 Finanzierung von Leistungen der Berufsbildung (VFin BBG)
 
@@ -488,7 +492,7 @@ Teilzeit
 Vollzeit
 
 3 000
-3 500
+2 500
 
 5. HF Transport und Verkehr
 a. Verkehrspilot
@@ -509,39 +513,44 @@ i. Rettungssanität
 a. Erwachsenenbildung
 b. Kindererziehung
 c. Sozialpädagogik
+d. sozialpädagogische Werkstattleitung
 
-1. 1. 13 - 79
+1. 7. 14 - 85
 
 413.312
 
 3 000
+4 000
 3 000
-3 500
 
-8 000
+4 500
 
-2 500
-
-1 000
-
-1 000
-6 500
 3 000
 
 10 500
-6 000
+5 500
 
-7 000
-8 000
-4 500
-4 500
-4 500
+1 500
+
 6 000
+5 500
 4 500
+4 000
+4 000
+5 000
+4 000
 6 000
 3 500
 
+1 000
+
+1 500
 3 000
+3 000
+2 500
+
 3 500
+4 000
+4 000
 
 11
