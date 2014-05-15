@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.312"
 title: "Verordnung über die Finanzierung von Leistungen der Berufsbildung"
 lang: "de"
-version: "2013-01-01"
-source: "https://zh.odat.ch/cc/413.312-079.html"
+version: "2014-05-16"
+source: "https://zh.odat.ch/cc/413.312-085.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23086"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -243,6 +243,12 @@ Für Unterrichtsmaterial und von der Bildungseinrichtung abgegebene persönliche
 
 Erfüllt ein Angebot der berufsorientierten oder der allgemeinen Weiterbildung die Voraussetzungen nach §§ 5 d und 5 e nicht oder ergäbe sich eine geringere Subvention als bisher, werden dafür bis 31. Dezember 2014 Subventionen im bisherigen Umfang ausgerichtet.
 
+# Übergangsbestimmung zur Änderung vom 3. Juli 2013
+
+(OS 69, 15)
+
+Für Semester der Bildungsgänge an höheren Fachschulen, die vor dem 16. Mai 2014 begonnen haben, gelten die Semesterpauschalen gemäss Anhang 2 dieser Verordnung in der Fassung vom 19. Dezember 2012.
+
 # Anhang 1[^4]
 
 Gebühren (§ 14)
@@ -268,7 +274,7 @@ Gebühren (§ 14)
 
 - 4. Gebühr für Einspracheentscheide nach Aufwand, (§ 46 EG BBG; § 54 VEG BBG) mindestens Fr. 100
 
-# Anhang 2[^5]
+# Anhang 2[^5][^7]
 
 Semesterpauschalen (§ 5 c)
 
@@ -277,56 +283,57 @@ Semesterpauschalen (§ 5 c)
 |  | Teilzeit | Vollzeit |
 | 1. HF Technik |  |  |
 | a. Bauführung | 1 500 | 3 500 |
-| b. Bauplanung | 2 000 | 3 500 |
+| b. Bauplanung | 2 500 | 2 500 |
 | c. Elektrotechnik | 2 000 | 5 500 |
 | d. Gebäudetechnik | 1 500 |  |
-| e. Holztechnik | 5 000 | 3 000 |
-| f. Informatik | 3 000 | 6 000 |
+| e. Holztechnik | 5 000 | 5 000 |
+| f. Informatik | 2 500 | 4 500 |
 | g. Lebensmitteltechnologie |  | 6 500 |
-| h. Maschinenbau | 2 000 | 4 500 |
-| i. Medien | 2 000 |  |
+| h. Maschinenbau | 2 000 | 4 000 |
+| i. Medien | 2 500 |  |
 | j. Metallbau | 1 500 | 5 000 |
 | k. Mikrotechnik | 1 000 | 3 000 |
-| l. Systemtechnik | 2 000 | 5 000 |
+| l. Systemtechnik | 2 000 | 4 000 |
 | m. Telekommunikation | 1 500 | 3 000 |
-| n. Textil | 3 000 | 2 500 |
+| n. Textil | 3 000 | 3 000 |
 | o. Unternehmensprozesse | 2 000 |  |
 | 2. HF Gastronomie, Tourismus und Hauswirtschaft |  |  |
-| a. Hauswirtschaftliche Betriebsleitung | 2 000 | 2 000 |
-| b. Hotellerie und Gastronomie |  | 6 000 |
+| a. Hauswirtschaftliche Betriebsleitung | 1 500 | 2 000 |
+| b. Hotellerie und Gastronomie |  | 4 000 |
 | c. Tourismus |  | 3 000 |
 | 3. HF Wirtschaft |  |  |
-| a. Agro-Wirtschaft | 1 500 |  |
+| a. Agro-Wirtschaft | 1 500 | 5 500 |
 | b. Bankwirtschaft | 2 500 |  |
 | c. Betriebswirtschaft | 2 500 | 4 500 |
 | d. Drogerieführung |  | 4 000 |
 | e. Marketingmanagement | 2 000 |  |
-| f. Rechtsassistenz | 2 500 |  |
-| g. Textilwirtschaft | 3 500 | 7 500 |
-| h. Wirtschaftsinformatik | 1 500 | 2 500 |
+| f. Rechtsassistenz | 3 000 |  |
+| g. Textilwirtschaft | 3 000 | 5 500 |
+| h. Wirtschaftsinformatik | 2 000 | 3 500 |
 |  | Teilzeit | Vollzeit |
 | 4. HF Künste und Gestaltung |  |  |
 | a. bildende Kunst | 3 000 | 3 000 |
-| b. Kommunikationsdesign | 3 500 | 3 000 |
-| c. Produktdesign |  | 3 500 |
-| 5. HF Transport und Verkehr a. Verkehrspilot |  | 8 000 |
+| b. Kommunikationsdesign | 2 500 | 4 000 |
+| c. Produktdesign |  | 3 000 |
+| 5. HF Transport und Verkehr a. Verkehrspilot |  | 4 500 |
 | 6. HF Land- und Waldwirtschaft |  |  |
-| a. Agro-Technik | 2 500 | 10 500 |
-| b. Waldwirtschaft |  | 6 000 |
+| a. Agro-Technik | 3 000 | 10 500 |
+| b. Waldwirtschaft |  | 5 500 |
 | 7. HF Gesundheit |  |  |
-| a. Aktivierung |  | 7 000 |
-| b. Dentalhygiene |  | 8 000 |
+| a. Aktivierung | 1 500 | 6 000 |
+| b. Dentalhygiene |  | 5 500 |
 | c. medizinisches Labor |  | 4 500 |
-| d. medizinisch-technische Radiologin |  | 4 500 |
-| e. Operationstechnik |  | 4 500 |
-| f. Orthoptik |  | 6 000 |
-| g. Pflege | 1 000 | 4 500 |
+| d. medizinisch-technische Radiologin |  | 4 000 |
+| e. Operationstechnik |  | 4 000 |
+| f. Orthoptik |  | 5 000 |
+| g. Pflege | 1 000 | 4 000 |
 | h. Podologie |  | 6 000 |
 | i. Rettungssanität |  | 3 500 |
 | 8. HF Soziales und Erwachsenenbildung |  |  |
-| a. Erwachsenenbildung | 1 000 |  |
-| b. Kindererziehung | 6 500 | 3 000 |
-| c. Sozialpädagogik | 3 000 | 3 500 |
+| a. Erwachsenenbildung | 1 500 |  |
+| b. Kindererziehung | 3 000 | 3 500 |
+| c. Sozialpädagogik | 3 000 | 4 000 |
+| d. sozialpädagogische Werkstattleitung | 2 500 | 4 000 |
 
 [^1]: OS 65, 914; Begründung siehe ABl 2010, 2650.
 [^2]: Inkrafttreten: 1. Januar 2011.
@@ -334,3 +341,4 @@ Semesterpauschalen (§ 5 c)
 [^4]: Fassung gemäss RRB vom 19. Dezember 2012 (OS 68, 54; ABl 2012-12-28). In Kraft seit 1. Januar 2013.
 [^5]: Eingefügt durch RRB vom 19. Dezember 2012 (OS 68, 54; ABl 2012-12-28). In Kraft seit 1. Januar 2013.
 [^6]: LS 413.311.
+[^7]: Fassung gemäss RRB vom 3. Juli 2013 (OS 69, 15; ABl 2013-07-12). In Kraft seit 16. Mai 2014.
