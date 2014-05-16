@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2014-04-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140404/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140404-it-pdf-a.pdf"
+version: "2014-05-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140517/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140517-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 4 aprile 2014)
+del 16 maggio 2007 (Stato 17 maggio 2014)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -151,7 +151,7 @@ Nuovo testo giusta il n. I dell’O del DFI del 13 feb. 2012, in vigore dal 1° 
 GU L 116 del 4.5.2007, pag. 9; modificata in ultimo dalla decisione di esecuzione
 2012/31/UE, GU L 21 del 24.1.2012, pag. 1.
 
-Controlli OITE. O
+O sui controlli OITE
 
 Art. 5a16
 
@@ -267,12 +267,13 @@ giu. 2012 (RU 2012 3469), del 16 nov. 2012 (RU 2012 6439), del 28 feb. 2013 (RU 
 3265), del 6 nov. 2013 (RU 2013 4005), dell’11 nov. 2013 (RU 2013 4089), del 13 nov.
 2013 (RU 2013 4093), dell’11 dic. 2013 (RU 2013 5345), del 7 gen. 2014 (RU 2014 203),
 del 24 gen. 2014 (RU 2014 391), del 18 feb. 2014 (RU 2014 509), del 4 mar. 2014
-(RU 2014 567), del 13 mar. 2014 (RU 2014 705) e del 2 apr. 2014, in vigore dal
-4 apr. 2014 (RU 2014 873).
+(RU 2014 567), del 13 mar. 2014 (RU 2014 705), del 2 apr. 2014, in vigore dal
+4 apr. 2014 (RU 2014 873) e del 15 mag. 2014, in vigore dal 17 mag. 2014 (RU 2014
+1209).
 
 916.443.106
 
-Controlli OITE. O
+O sui controlli OITE
 
 Categoria
 
@@ -422,7 +423,7 @@ modificata in ultimo dalla decisione di esecuzione
 
 916.443.106
 
-Controlli OITE. O
+O sui controlli OITE
 
 Categoria
 
@@ -543,6 +544,22 @@ furetti e i movimenti a carattere non commerciale di più di
 cinque cani, gatti e furetti verso l’Unione e i modelli di certificati per le importazioni e i movimenti a carattere non commerciale di detti animali verso l’Unione, versione della GU L 343
 del 23.12.2011, pag. 65.
 
+18. fieno e paglia
+
+Regolamento (CE) n. 136/2004 della Commissione del
+22 gennaio 2004 che fissa le modalità dei controlli veterinari
+da effettuare ai posti d’ispezione frontalieri della Comunità sui
+prodotti importati da paesi terzi, GU L 21 del 28.1.2004,
+pag. 11;
+modificato in ultimo dal regolamento di esecuzione (UE)
+n. 359/2014, GU L 107 del 10.4.2014, pag. 10.
+
+8
+
+916.443.106
+
+O sui controlli OITE
+
 2. Aziende di Paesi terzi autorizzate
 Categoria
 
@@ -555,19 +572,9 @@ che stabilisce le condizioni di polizia sanitaria per gli scambi
 intracomunitari e le importazioni da paesi terzi di embrioni di
 animali domestici della specie bovina, GU L 302 del
 19.10.1989, pag. 1;
-
-8
-
-916.443.106
-
-Controlli OITE. O
-
-Categoria
-
-Testo normativo dell’UE
-
 modificata in ultimo dalla direttiva 2008/73/CE, GU L 219 del
 14.8.2008, pag. 40.
+
 2. sperma, ovuli ed embrioni
 della specie equina
 
@@ -625,8 +632,6 @@ Decisione 2010/472/UE della Commissione, del
 26 agosto 2010, relativa all’importazione di sperma, ovuli ed
 embrioni di animali delle specie ovina e caprina nell’Unione,
 GU L 228 del 31.8.2010, pag. 74;
-modificata in ultimo dalla decisione di esecuzione
-2013/470/UE, GU L 252 del 24.9.2013, pag. 32.
 
 9
 
@@ -638,6 +643,8 @@ Produzione agricola
 
 Testo normativo dell’UE
 
+modificata in ultimo dalla decisione di esecuzione
+2013/470/UE, GU L 252 del 24.9.2013, pag. 32.
 Direttiva 92/65/CEE del Consiglio, del 13 luglio 1992, che
 stabilisce norme sanitarie per gli scambi e le importazioni nella
 Comunità di animali, sperma, ovuli e embrioni non soggetti,
@@ -700,19 +707,19 @@ modificata in ultimo dalla decisione di esecuzione
 2012/253/UE, GU L 125 del 12.5.2012, pag. 51.
 Regolamento (UE) n. 206/2010 della Commissione, del
 12 marzo 2010, che istituisce elenchi di paesi terzi, territori
-o loro parti autorizzati a introdurre nell’Unione europea
-determinati animali e carni fresche e che definisce le
 
 10
 
 916.443.106
 
-Controlli OITE. O
+O sui controlli OITE
 
 Categoria
 
 Testo normativo dell’UE
 
+o loro parti autorizzati a introdurre nell’Unione europea
+determinati animali e carni fresche e che definisce le
 condizioni di certificazione veterinaria, GU L 73 del 20.3.2010,
 pag. 1;
 modificato in ultimo dal regolamento di esecuzione (UE)
@@ -767,19 +774,19 @@ GU L 45 del 15.2.2014, pag. 24.
 Decisione 93/196/CEE della Commissione, del
 5 febbraio 1993, relativa alle condizioni di polizia sanitaria e
 alla certificazione veterinaria cui sono subordinate le importazioni di equidi da macello, GU L 86 del 6.4.1993, pag. 7;
-modificata in ultimo dalla decisione di esecuzione
-2013/718/UE, GU L 326 del 6.12.2013, pag. 49.
 
 11
 
 916.443.106
 
-Produzione agricola
-
 Categoria
+
+Produzione agricola
 
 Testo normativo dell’UE
 
+modificata in ultimo dalla decisione di esecuzione
+2013/718/UE, GU L 326 del 6.12.2013, pag. 49.
 6. equidi registrati
 ed equidi da riproduzione
 e produzione
@@ -839,6 +846,16 @@ del 1° marzo 2012, relativa alle importazioni nell’Unione di
 sperma di animali domestici della specie suina, versione della
 GU L 64 del 3.3.2012, pag. 29.
 
+12
+
+916.443.106
+
+O sui controlli OITE
+
+Categoria
+
+Testo normativo dell’UE
+
 11. sperma, ovuli ed embrioni della specie equina
 
 Decisione 2010/471/UE della Commissione, del 26 agosto
@@ -847,16 +864,6 @@ embrioni di animali della specie equina, per quanto attiene agli
 elenchi dei centri di raccolta e di magazzinaggio dello sperma e
 dei gruppi di raccolta e di produzione di embrioni e alle condizioni di certificazione, versione della GU L 228 del 31.8.2010,
 pag. 52.
-
-12
-
-916.443.106
-
-Controlli OITE. O
-
-Categoria
-
-Testo normativo dell’UE
 
 12. scambi e importazioni di
 animali, sperma, ovuli ed
@@ -917,6 +924,16 @@ terrestri selvatici e dei conigli d’allevamento, GU L 39 del
 modificato in ultimo dal regolamento di esecuzione
 (UE) n. 191/2013, GU L 62 del 6.3.2013, pag. 22.
 
+13
+
+916.443.106
+
+Produzione agricola
+
+Categoria
+
+Testo normativo dell’UE
+
 16. prodotti a base di carne;
 stomaci, vesciche e intestini
 trattati destinati al consumo
@@ -928,19 +945,9 @@ polizia sanitaria nonché i modelli dei certificati per le importazioni da paesi
 vesciche e intestini trattati destinati al consumo umano e
 abroga la decisione 2005/432/CE, GU L 312 del 30.11.2007,
 pag. 49;
-
-13
-
-916.443.106
-
-Categoria
-
-Produzione agricola
-
-Testo normativo dell’UE
-
 modificata in ultimo dalla decisione di esecuzione
 2014/175/UE, GU L 95 del 29.3.2014, pag. 31.
+
 17. preparazioni di carni
 
 Decisione 2000/572/CE della Commissione, dell’8 settembre
@@ -995,22 +1002,22 @@ modificata in ultimo dalla decisione 2004/414/CE, GU L 151
 del 30.4.2004, pag. 65.
 Decisione 2007/453/CE della Commissione, del
 29 giugno 2007, che fissa la qualifica sanitaria con riguardo
-alla BSE di uno Stato membro, di un paese terzo o di una
-delle loro regioni sulla base del loro rischio di BSE, GU L 172
-del 30.6.2007, pag. 84;
-modificata in ultimo dalla decisione di esecuzione
-2013/429/UE, GU L 217 del 13.8.2013, pag. 37.
 
 14
 
 916.443.106
 
-Controlli OITE. O
+O sui controlli OITE
 
 Categoria
 
 Testo normativo dell’UE
 
+alla BSE di uno Stato membro, di un paese terzo o di una
+delle loro regioni sulla base del loro rischio di BSE, GU L 172
+del 30.6.2007, pag. 84;
+modificata in ultimo dalla decisione di esecuzione
+2013/429/UE, GU L 217 del 13.8.2013, pag. 37.
 21. sottoprodotti di origine
 animale
 
@@ -1067,6 +1074,17 @@ deroga al regolamento (CE) n. 852/2004 del Parlamento
 europeo e del Consiglio e modifica dei regolamenti (CE)
 n. 853/2004 e (CE) n. 854/2004, GU L 338 del 22.12.2005,
 pag. 27;
+
+15
+
+916.443.106
+
+Categoria
+
+Produzione agricola
+
+Testo normativo dell’UE
+
 modificato in ultimo dal regolamento di esecuzione (UE)
 n. 1012/2012, GU L 306 del 6.11.2012, pag. 1.
 Decisione 2006/199/CE della Commissione, del
@@ -1074,17 +1092,6 @@ Decisione 2006/199/CE della Commissione, del
 d’importazione dei prodotti della pesca originari degli Stati
 Uniti d’America, versione della GU L 71 del 10.3.2006,
 pag. 17.
-
-15
-
-916.443.106
-
-Produzione agricola
-
-Categoria
-
-Testo normativo dell’UE
-
 24. cosce di rana e lumache
 
 Regolamento (CE) n. 2074/2005 della Commissione, del
@@ -1141,6 +1148,12 @@ GU L 12 del 14.1.2012, pag. 1;
 modificato in ultimo dal regolamento di esecuzione (UE)
 n. 468/2012, GU L 144 del 5.6.2012, pag. 1.
 
+16
+
+916.443.106
+
+O sui controlli OITE
+
 4. Paesi terzi che beneficiano di agevolazioni sui certificati veterinari
 ufficiali
 Categoria
@@ -1153,17 +1166,6 @@ Decisione 2003/56/CE della Commissione, del 24 gennaio
 2003, relativa ai certificati sanitari per l’importazione di
 animali vivi e di prodotti di origine animale dalla Nuova
 Zelanda, GU L 22 del 25.1.2003, pag. 38;
-
-16
-
-916.443.106
-
-Controlli OITE. O
-
-Categoria
-
-Testo normativo dell’UE
-
 modificata in ultimo dalla decisione 2006/855/CE della Commissione, del 24 agosto 2006, che modifica la decisione
 2003/56/CE relativa ai certificati sanitari per l’importazione di
 animali vivi e di prodotti di origine animale dalla Nuova
@@ -1219,10 +1221,6 @@ bivalvi destinati al consumo umano, GU L 307 del 18.11.2008,
 pag. 9;
 modificata in ultimo dalla decisione di esecuzione
 2013/636/UE, GU L 293 del 5.11.2013, pag. 42.
-Regolamento di esecuzione (UE) n. 743/2013 della Commissione, del 31 luglio 2013, recante misure di protezione
-sulle importazioni di molluschi bivalvi originari della Turchia
-destinati al consumo umano, versione della GU L 205
-dell’1.8.2013, pag. 1.
 
 modificata in ultimo dalla decisione di esecuzione
 2012/248/UE, GU L 123 del 9.5.2012, pag. 42.
@@ -1231,14 +1229,20 @@ modificata in ultimo dalla decisione di esecuzione
 
 916.443.106
 
-Produzione agricola
-
 Categoria
+
+Produzione agricola
 
 Testo normativo dell’UE
 
+Regolamento di esecuzione (UE) n. 743/2013 della Commissione, del 31 luglio 2013, recante misure di protezione
+sulle importazioni di molluschi bivalvi originari della Turchia
+destinati al consumo umano, versione della GU L 205
+dell’1.8.2013, pag. 1.
 4. prodotti della pesca e
 dell’acquacoltura
+
+18
 
 Decisione 2002/249/CE della Commissione, del
 27 marzo 2002, recante misure di protezione nei confronti
@@ -1283,6 +1287,14 @@ importazioni di molluschi bivalvi originari della Turchia
 destinati al consumo umano, versione della GU L 205
 dell’1.8.2013, pag. 1.
 
+916.443.106
+
+O sui controlli OITE
+
+Categoria
+
+Testo normativo dell’UE
+
 5. pesci vivi e prodotti
 dell’acquacoltura
 
@@ -1291,16 +1303,6 @@ Regolamento (CE) n. 1252/2008 della Commissione del
 n. 1251/2008 e sospende le importazioni dalla Malaysia nella
 Comunità delle partite di alcuni animali d’acquacoltura,
 versione della GU L 337 del 16.12.2008, pag. 76.
-
-18
-
-916.443.106
-
-Controlli OITE. O
-
-Categoria
-
-Testo normativo dell’UE
 
 6. derrate alimentari o
 mangimi contenenti latte o
@@ -1322,6 +1324,12 @@ Decisione 2002/805/CE della Commissione, del
 taluni prodotti di origine animale destinati all’alimentazione
 animale e importati dall’Ucraina, versione della GU L 278 del
 16.10.2002, pag. 24.
+Regolamento di esecuzione (UE) n. 483/2014 della Commissione, dell’8 maggio 2014, concernente le misure di protezione
+relative alla diarrea suina causata da un delta coronavirus per
+quanto riguarda le condizioni di polizia sanitaria per le importazioni nell’Unione di sangue e di plasma sanguigno di origine
+suina essiccati atomizzati destinati alla produzione di mangimi
+per animali da allevamento della specie suina, GU L 138 del
+13.5.2014, pag. 52.
 
 8. cani delle praterie, roditori
 e scoiattoli non addomesticati
@@ -1377,7 +1385,7 @@ Abrogato dal n. II dell’O del DFI del 31 ott. 2008, con effetto dal 1° gen. 2
 
 916.443.106
 
-Controlli OITE. O
+O sui controlli OITE
 
 Allegato 322
 (art. 5a)
@@ -1473,7 +1481,7 @@ valido fino al
 
 916.443.106
 
-Controlli OITE. O
+O sui controlli OITE
 
 Allegato 424
 (art. 5b)
@@ -1727,7 +1735,7 @@ dall’Islanda;
 
 916.443.106
 
-Controlli OITE. O
+O sui controlli OITE
 
 m. prodotti composti che non contengono carne e sono composti per meno della
 metà da prodotti trasformati di origine animale, se:

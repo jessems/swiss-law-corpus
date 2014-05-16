@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2014-04-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140404/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140404-fr-pdf-a.pdf"
+version: "2014-05-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140517/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140517-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 4 avril 2014)
+du 16 mai 2007 (Etat le 17 mai 2014)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -155,7 +155,7 @@ sécurité alimentaire et des affaires vétérinaires), en vigueur depuis le 1er
 Nouvelle teneur selon le ch. I de l’O du DFI du 13 fév. 2012, en vigueur depuis le
 1er mars 2012 (RO 2012 807).
 
-Contrôles OITE. O
+O sur les contrôles OITE
 
 916.443.106
 
@@ -275,12 +275,12 @@ du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013 (RO 2013 2343), du 6 août 2013
 du 6 nov. 2013 (RO 2013 4005), du 11 nov. 2013 (RO 2013 4089), du 13 nov. 2013
 (RO 2013 4093), du 11 déc. 2013 (RO 2013 5345), du 7 janv. 2014 (RO 2014 203),
 du 24 janv. 2014 (RO 2014 391), du 18 fév. 2014 (RO 2014 509), du 4 mars 2014
-(RO 2014 567), du 13 mars 2014 (RO 2014 705) et du 2 avril 2014, en vigueur depuis le
-4 avril 2014 (RO 2014 873).
+(RO 2014 567), du 13 mars 2014 (RO 2014 705), du 2 avril 2014 (RO 2011 873) et du
+15 mai 2014, en vigueur depuis le 17 mai 2014 (RO 2014 1209).
 
 916.443.106
 
-Contrôles OITE. O
+O sur les contrôles OITE
 
 Catégorie
 
@@ -445,7 +445,7 @@ JO L 305 du 22.11.2003, p. 17;
 
 916.443.106
 
-Contrôles OITE. O
+O sur les contrôles OITE
 
 Catégorie
 
@@ -562,11 +562,21 @@ modèles de certificats pour l’importation et les mouvements
 non commerciaux de ces animaux à destination de l’Union,
 version du JO L 343 du 23.12.2011, p. 65.
 
+18. foin et paille
+
+Règlement (CE) no 136/2004 de la Commission du
+22 janvier 2004 fixant les procédures des contrôles vétérinaires
+aux postes d’inspection frontaliers de la Communauté lors de
+l’importation des produits en provenance de pays tiers,
+JO L 21 du 28.1.2004, p. 11;
+modifié en dernier lieu par le règlement d’exécution (UE)
+no 359/2014, JO L 107 du 10.4.2014, p. 10.
+
 8
 
 916.443.106
 
-Contrôles OITE. O
+O sur les contrôles OITE
 
 2. Entreprises de pays tiers autorisées
 Catégorie
@@ -694,7 +704,7 @@ p. 94.
 
 916.443.106
 
-Contrôles OITE. O
+O sur les contrôles OITE
 
 3. Liste de la législation de l’UE concernant les certificats vétérinaires
 officiels
@@ -854,7 +864,7 @@ porcine en provenance du Canada et modifiant la décision
 
 916.443.106
 
-Contrôles OITE. O
+O sur les contrôles OITE
 
 Catégorie
 
@@ -1018,7 +1028,7 @@ spongiformes transmissibles, JO L 147 du 31.5.2001, p. 1;
 
 916.443.106
 
-Contrôles OITE. O
+O sur les contrôles OITE
 
 Catégorie
 
@@ -1169,7 +1179,7 @@ règlement (CE) no 1162/2009, JO L 12 du 14.1.2012, p. 1;
 
 916.443.106
 
-Contrôles OITE. O
+O sur les contrôles OITE
 
 Catégorie
 
@@ -1298,7 +1308,7 @@ du 18.11.2008, p. 9;
 
 916.443.106
 
-Contrôles OITE. O
+O sur les contrôles OITE
 
 Catégorie
 
@@ -1336,14 +1346,23 @@ Règlement (CE) no 1135/2009 de la Commission du
 particulières et abrogeant la décision 2008/798/CE, version du
 JO L 311 du 26.11.2009, p. 3, rectifié au JO L 161 du
 29.6.2010, p. 12
-Décision 2002/805/CE de la Commission du 15 octobre 2002
-relative à certaines mesures de protection à l’égard de certains
-produits d’origine animale destinés à l’alimentation animale et
-importés d’Ukraine, version du JO L 278 du 16.10.2002, p. 24.
 
 7. produits d’origine animale
 destinés à l’alimentation
 animale
+
+Décision 2002/805/CE de la Commission du 15 octobre 2002
+relative à certaines mesures de protection à l’égard de certains
+produits d’origine animale destinés à l’alimentation animale et
+importés d’Ukraine, version du JO L 278 du 16.10.2002, p. 24.
+Règlement d’exécution (UE) no 483/2014 de la Commission du
+8 mai 2014 établissant des mesures de protection relative à la
+diarrhée porcine causée par un coronavirus delta en ce qui
+concerne les conditions zoosanitaires applicables à l’introduction dans l’Union de sang et de plasma sanguin d’origine
+porcine séchés par atomisation et destinés à la production
+d’aliments pour les animaux d’élevage de l’espèce porcine,
+JO L 138 du 13.5.2014, p. 52.
+
 8. chiens de prairie, rongeurs
 non domestiques et écureuils
 
@@ -1362,6 +1381,16 @@ d’Albanie, de l’ancienne République yougoslave de Macédoine
 et de la Serbie-et-Monténégro, version du JO L 321 du
 6.12.2003, p. 61.
 
+19
+
+916.443.106
+
+Production agricole
+
+Catégorie
+
+Texte législatif de l’UE
+
 10. viande et produits à base
 de viande d’équidés
 
@@ -1379,24 +1408,23 @@ relative à certaines mesures de protection concernant certains
 chiens, chats et roussettes provenant de Malaisie (péninsule) et
 d’Australie, version du JO L 55 du 25.2.2006, p. 44.
 
-19
+20
+
+O sur les contrôles OITE
 
 916.443.106
-
-Production agricole
-
 Annexe 221
 
 21
 
-20
-
 Abrogée par le ch. II de l’O du DFI du 31 oct. 2008, avec effet au 1er janv. 2009
 (RO 2008 5273).
 
+21
+
 916.443.106
 
-Contrôles OITE. O
+Production agricole
 
 Annexe 322
 (art. 5a)
@@ -1438,6 +1466,8 @@ règlement (UE) no 142/2011,
 
 23
 
+22
+
 valable à
 partir du
 
@@ -1466,9 +1496,9 @@ certains échantillons et articles exemptés des contrôles vétérinaires effec
 frontières en vertu de cette directive, JO L 54 du 26.2.2011, p. 1; modifié en dernier lieu
 par le R (UE) no 294/2013, JO L 98 du 6.4.2013, p. 1.
 
-21
-
 916.443.106
+
+O sur les contrôles OITE
 
 Source
 
@@ -1486,23 +1516,21 @@ devant servir à la production d’engrais organiques ou
 d’amendements et destinés à être expédiés ou à transiter selon
 l’annexe XV du règlement (UE) no 142/2011.
 
-22
-
-Production agricole
-
 valable à
 partir du
-
-4.3.2011
-
-4.3.2011
 
 valable
 jusqu’au
 
+4.3.2011
+
+4.3.2011
+
+23
+
 916.443.106
 
-Contrôles OITE. O
+Production agricole
 
 Annexe 424
 (art. 5b)
@@ -1599,6 +1627,8 @@ Tous
 
 24
 
+24
+
 Extraits de malt et préparations
 alimentaires de farines, gruaux,
 semoules, amidons, fécules ou extraits
@@ -1621,11 +1651,9 @@ Introduite par le ch. II de l’O du DFI du 8 avril 2009, en vigueur depuis le 1
 (RO 2009 1619). Mise à jour selon le ch. I de l’O de l’OVF du 26 juin 2013, en vigueur
 depuis le 1er juil. 2013 (RO 2013 2129).
 
-23
-
 916.443.106
 
-Production agricole
+O sur les contrôles OITE
 
 Numéro de tarif
 des douanes
@@ -1719,9 +1747,6 @@ la laiterie
 
 II. Peuvent être importés sans restriction les produits animaux en provenance
 d’Andorre, de Norvège et de Saint-Marin ainsi que les denrées alimentaires suivantes, à condition qu’elles ne contiennent pas de viande:
-
-24
-
 a.
 
 biscuits et petits produits similaires de la biscuiterie;
@@ -1746,9 +1771,11 @@ f.
 
 capsules en gélatine vides;
 
+25
+
 916.443.106
 
-Contrôles OITE. O
+Production agricole
 
 g.
 
@@ -1794,8 +1821,6 @@ Produits
 
 Origine
 
-Conditions
-
 a. Lait en poudre pour nourrissons, aliments pour nourrissons et denrées alimentaires spéciales requises pour
 des raisons médicales pour l’homme
 et l’animal, à condition:
@@ -1814,6 +1839,11 @@ Iles Féroé, Groenland, au maximum 10 kg
 par personne ou par
 Islande
 animal emporté avec soi
+
+26
+
+Conditions
+
 autres pays tiers
 
 au maximum 2 kg
@@ -1830,13 +1860,11 @@ entier éviscéré sans
 limitation de poids par
 personne
 
-25
-
 916.443.106
 
-Produits
+O sur les contrôles OITE
 
-Production agricole
+Produits
 
 Origine
 
@@ -1856,4 +1884,10 @@ par personne
 maux destinés à l’alimentation
 des animaux de compagnie
 
-26
+27
+
+916.443.106
+
+28
+
+Production agricole

@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2014-04-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140404/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140404-de-pdf-a.pdf"
+version: "2014-05-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140517/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140517-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 4. April 2014)
+vom 16. Mai 2007 (Stand am 17. Mai 2014)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -263,8 +263,8 @@ Aug. 2013 (AS 2013 2487), vom 14. Aug. 2013 (AS 2013 2697), vom 19. Sept. 2013 (
 vom 11. Nov. 2013 (AS 2013 4089), vom 13. Nov. 2013 (AS 2013 4093), vom 11. Dez.
 2013 (AS 2013 5345), vom 7. Jan. 2014 (AS 2014 203), vom 24. Jan. 2014 (AS 2014
 391), vom 18. Febr. 2014 (AS 2014 509), vom 4. März 2014 (AS 2014 567), vom 13.
-März 2014 (AS 2014 705) und vom 2. April 2014, in Kraft seit 4. April 2014 (AS 2014
-873).
+März 2014 (AS 2014 705), vom 2. April 2014 (AS 2014 873) und vom 15. Mai 2014, in
+Kraft seit 17. Mai 2014 (AS 2014 1209).
 
 916.443.106
 
@@ -540,6 +540,14 @@ Katzen oder Frettchen zu anderen als Handelszwecken in die
 Union zulässig sind, sowie zur Festlegung der Bescheinigungsmuster für die Einfuhr dieser Tiere und für deren
 Verbringung zu anderen als Handelszwecken in die Union,
 Fassung gemäss ABl. L 343 vom 23.12.2011, S. 65.
+
+18. Heu und Stroh
+
+Verordnung (EG) Nr. 136/2004 der Kommission vom
+22. Januar 2004 mit Verfahren für die Veterinärkontrollen von
+aus Drittländern eingeführten Erzeugnissen an den Grenzkontrollstellen der Gemeinschaft, ABl. L 21 vom 28.1.2004, S. 11;
+zuletzt geändert durch Durchführungsverordnung (EU)
+Nr. 359/2014, ABl. L 107 vom 10.4.2014, S. 10.
 
 8
 
@@ -1284,14 +1292,19 @@ ABl. L 161 vom 29.6.2010, S. 12.
 
 7. Erzeugnisse tierischen
 Ursprungs, die für die
-Tierernährung bestimmt
-sind
+Tierernährung bestimmt sind
 
 Entscheidung 2002/805/EG der Kommission vom
 15. Oktober 2002 über Schutzmassnahmen betreffend für die
 Tierernährung bestimmte und aus der Ukraine eingeführte
 Erzeugnisse tierischen Ursprungs, Fassung gemäss ABl. L 278
 vom 16.10.2002, S. 24.
+Durchführungsverordnung (EU) Nr. 483/2014 der Kommission
+vom 8. Mai 2014 zu Schutzmassnahmen gegen die durch ein
+Deltacoronavirus verursachte Schweine-Diarrhö in Bezug auf
+die tierseuchenrechtlichen Anforderungen an die Verbringung
+von sprühgetrocknetem Blut und Blutplasma von Schweinen,
+das zur Herstellung von Futtermitteln für Nutzschweine bestimmt ist, in die Union, ABl. L 138 vom 13.5.2014, S 52.
 
 8. Präriehunde, nicht domestizierte Nagetiere und
 Eichhörnchen
