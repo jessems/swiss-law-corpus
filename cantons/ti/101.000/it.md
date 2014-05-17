@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "101.000"
 title: "Costituzione della Repubblica e Cantone Ticino"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/104456/it"
+version: "2014-05-18"
+source: "https://www.lexfind.ch/tolv/104459/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20038"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ PREAMBOLO
 Il popolo ticinese
 allo scopo di garantire la convivenza pacifica nel rispetto della dignità umana, delle libertà
 fondamentali e della giustizia sociale;
-convinto che questi ideali si realizzano in una comunità democratica di cittadini che ricercano il
-bene comune;
+convinto che questi ideali si realizzano in una comunità democratica di cittadini che ricercano
+il bene comune;
 fedele al compito storico di interpretare la cultura italiana nella Confederazione elvetica;
 cosciente che la responsabilità nei confronti delle generazioni future comporta un’attività
 umana sostenibile nei confronti della natura ed un uso della conoscenza umana rispettoso
@@ -62,12 +62,12 @@ Diritti fondamentali e doveri
 Tutela della dignità umana
 1Il diritto alla vita è inerente alla persona umana e dev’essere protetto.
 Art. 6
+2La dignità umana è inviolabile.
 1
 
 Modifica dell’art. 4 cpv. 3 approvata con votazione popolare del 5.6.2011: voti favorevoli 40'027, voti
 contrari 13'386 - BU 2011, 345.
 
-2La dignità umana è inviolabile.
 3La pena di morte, la tortura e i trattamenti inumani o degradanti sono proibiti.
 
 Uguaglianza
@@ -85,9 +85,9 @@ Art. 8
 a) la libertà personale, l’integrità fisica e morale;
 b) la libertà di coscienza e di religione;
 c) la libertà d’opinione, di informazione e di stampa;
-d) la tutela della sfera privata e dei dati personali e il diritto di ciascuno di consultare ogni raccolta
-di dati ufficiali o privati che lo concernono, domandarne la rettifica se errati e esigere di essere
-protetto contro una loro utilizzazione abusiva;
+d) la tutela della sfera privata e dei dati personali e il diritto di ciascuno di consultare ogni
+raccolta di dati ufficiali o privati che lo concernono, domandarne la rettifica se errati e esigere
+di essere protetto contro una loro utilizzazione abusiva;
 e) la libertà di associazione, di riunione e di manifestazione pubblica;
 f) il diritto di sciopero e di serrata se si riferiscono ai rapporti di lavoro e non contrastano con
 impegni di preservare la pace del lavoro o di condurre trattative di conciliazione;
@@ -100,8 +100,8 @@ il diritto di petizione alle autorità e di ottenere risposta entro un termine r
 m) la libertà dei genitori di scegliere per i figli scuole diverse da quelle istituite dalle autorità pubbliche,
 purché conformi ai requisiti fondamentali previsti dallo Stato in materia di istruzione, e di curarne
 l’educazione religiosa e morale secondo le proprie convinzioni.
-3I diritti individuali, salvaguardata la loro essenza, possono essere limitati per legge, nel rispetto del
-principio della proporzionalità, soltanto se un interesse pubblico preponderante lo esige.
+3I diritti individuali, salvaguardata la loro essenza, possono essere limitati per legge, nel rispetto
+del principio della proporzionalità, soltanto se un interesse pubblico preponderante lo esige.
 4Nell’espressione delle libertà ideali la censura preventiva è vietata.
 Inviolabilità della libertà personale
 1La libertà personale, il domicilio e la segretezza di ogni comunicazione sono inviolabili.
@@ -132,8 +132,8 @@ Ognuno è tenuto ad adempiere ai doveri previsti dalla Costituzione e dalle legg
 rispettare i diritti degli altri e a salvaguardare il diritto all’autodeterminazione delle generazioni
 future.
 TITOLO III
-
 Diritti e obiettivi sociali
+
 Diritti sociali
 1Ogni persona nel bisogno ha diritto ad un alloggio, ai mezzi necessari per condurre
 Art. 13
@@ -144,15 +144,15 @@ Obiettivi sociali
 1Il Cantone provvede affinché:
 Art. 14
 a) ognuno possa sopperire ai suoi bisogni con un lavoro svolto in condizioni adeguate e con una
-retribuzione che gli assicuri un tenore di vita dignitoso, venga protetto dalle conseguenze della
-disoccupazione che non può essergli imputata e possa beneficiare di vacanze pagate;
+retribuzione che gli assicuri un tenore di vita dignitoso, venga protetto dalle conseguenze
+della disoccupazione che non può essergli imputata e possa beneficiare di vacanze pagate;
 b) ognuno possa trovare un’abitazione adeguata a condizioni economicamente sopportabili;
 c) le donne possano beneficiare della necessaria sicurezza economica prima e dopo il parto;
 d) i bambini possano disporre di adeguate condizioni di sviluppo e le famiglie vengano sostenute
 nell’adempimento dei loro compiti;
 e) le aspirazioni e i bisogni dei giovani siano presi in considerazione;
-f) ognuno possa beneficiare di un’istruzione e di una formazione adeguata e possa perfezionarsi
-conformemente ai suoi desideri e alle sue attitudini;
+f) ognuno possa beneficiare di un’istruzione e di una formazione adeguata e possa
+perfezionarsi conformemente ai suoi desideri e alle sue attitudini;
 g) sia promossa l’occupazione ed ognuno possa scegliere liberamente la sua professione;
 h) ogni persona bisognosa di aiuto per ragioni di età, di infermità, di malattia o di handicap possa
 ricevere le cure necessarie e disporre di un sufficiente sostegno;
@@ -179,24 +179,24 @@ Art. 16
 3A livello locale svolge i compiti pubblici generali che la legge non attribuisce né alla
 Confederazione né al Cantone.
 2. organizzazione
-1Il Comune ha quali organi l’Assemblea comunale e il Municipio; può istituire il Consiglio
+1Il Comune ha quali organi l’Assemblea comunale e il Municipio; può istituire il
 Art. 17
-comunale secondo le norme previste dalla legge.
+Consiglio comunale secondo le norme previste dalla legge.
 2L’Assemblea comunale è costituita dagli aventi diritto di voto in materia comunale.
 3Il Municipio è l’organo che amministra e rappresenta il Comune.
 4Il diritto di iniziativa e di referendum è garantito dove esiste il Consiglio comunale.
 3. elezione
-1I membri del Municipio e del Consiglio comunale sono eletti con voto proporzionale per
+1I membri del Municipio e del Consiglio comunale sono eletti con voto proporzionale
 Art. 18
-un periodo quadriennale.
+per un periodo quadriennale.
 2Il Municipio si compone di almeno tre membri compreso il Sindaco che lo presiede.
 Collaborazione intercomunale e consorzio di Comuni
 1Per eseguire determinate attività di pubblico interesse, i Comuni possono riunirsi in
 Art. 19
 associazioni di diritto pubblico dotate di personalità giuridica oppure collaborare sotto ogni altra
 forma organizzativa di natura pubblica, mista o privata.
-
 2Il Consiglio di Stato può costituire consorzi di Comuni nei casi e nei limiti previsti dalla legge.
+
 3Il consorzio di Comuni è un ente di diritto pubblico costituito per l’esercizio di attività di pubblico
 
 interesse con statuto approvato dai Comuni e dal Consiglio di Stato.
@@ -206,8 +206,8 @@ Fusione e divisione di Comuni
 Art. 20
 cittadini e l’approvazione del Gran Consiglio.
 2Il Cantone favorisce la fusione dei Comuni.
-3Il Gran Consiglio può decidere la fusione e la separazione di Comuni, alle condizioni previste dalla
-legge.
+3Il Gran Consiglio può decidere la fusione e la separazione di Comuni, alle condizioni previste
+dalla legge.
 4Le rettifiche di confine e le cessioni di territorio di piccola entità sono convenute direttamente dai
 Comuni fatta salva la ratifica del Consiglio di Stato.
 Distretti
@@ -239,15 +239,15 @@ Il Cantone riconosce la funzione pubblica dei partiti politici e ne favorisce l�
 Sindacati e organizzazioni economiche
 e professionali
 Art. 26
-Il Cantone riconosce la funzione sociale dei sindacati e delle organizzazioni economiche
-e professionali e ne favorisce l’attività.
+Il Cantone riconosce la funzione sociale dei sindacati e delle organizzazioni
+economiche e professionali e ne favorisce l’attività.
 TITOLO V
 Diritti e doveri politici
 Diritti politici
 1. organizzazione ed esercizio
-1Ogni svizzero domiciliato nel Cantone acquista i diritti politici a diciotto anni compiuti, in
+1Ogni svizzero domiciliato nel Cantone acquista i diritti politici a diciotto anni compiuti,
 Art. 27
-conformità della Costituzione e delle relative leggi.
+in conformità della Costituzione e delle relative leggi.
 2È escluso dai diritti politici l’interdetto per infermità o debolezza mentali e incapace di
 discernimento.
 2. diritto di voto
@@ -257,6 +257,7 @@ Art. 28
 2Esso comprende il diritto di sottoscrivere le domande di iniziativa, di referendum, di revoca del
 Consiglio di Stato e di revoca del Municipio.
 3Il diritto di voto si esercita nel Comune di domicilio, salvo eccezioni stabilite dalla legge.
+3. eleggibilità
 2
 
 Modifica dell’art. 20 cpv. 1, 3 e 4 approvata con votazione popolare del 25.9.2005: voti favorevoli
@@ -265,17 +266,17 @@ Modifica dell’art. 20 cpv. 1, 3 e 4 approvata con votazione popolare del 25.9.
 Modifica dell’art. 28 cpv. 2 approvata con votazione popolare del 7 marzo 2010: voti favorevoli 47'602,
 voti contrari 33'772 - BU 2011, 93.
 
-3. eleggibilità
 1È eleggibile a membro di un’autorità cantonale chi ha il diritto di voto a livello federale.
 Art. 29
 2È eleggibile a membro di un’autorità comunale chi è domiciliato nel Comune.
 3I motivi di esclusione sono stabiliti dalla legge.
 4La legge stabilisce entro quali termini l’eletto non domiciliato nel Cantone deve prendervi
 domicilio.
+
 4. ticinesi all’estero
 Art. 30
-Il ticinese all’estero acquista i diritti politici a diciotto anni compiuti. La legge ne disciplina
-l’esercizio.
+Il ticinese all’estero acquista i diritti politici a diciotto anni compiuti. La legge ne
+disciplina l’esercizio.
 Segretezza
 1Il segreto del voto è inviolabile.
 Art. 31
@@ -291,9 +292,50 @@ Informazione e agevolazione del voto
 1Le autorità provvedono ad informare i cittadini sugli oggetti in votazione.
 Art. 34
 2L’esercizio del diritto di voto deve essere agevolato.
-TITOLO VI
 4
+
+TITOLO VBIS
+Regime finanziario
+Principi generali
+5
+1La gestione finanziaria dello Stato è retta dai principi della legalità, della
+Art. 34bis
+parsimonia e dell’economicità; le finanze devono essere equilibrate a medio termine, tenuto conto
+dell’evoluzione economica.
+2Prima di assumere un nuovo compito, il Cantone ne esamina la sopportabilità finanziaria e le
+modalità di finanziamento.
+3Ogni compito deve essere valutato periodicamente al fine di verificare se è ancora necessario e
+utile e se il carico finanziario che comporta è sopportabile.
+Freno ai disavanzi:
+principi e misure di riequilibrio finanziario
+6
+Art. 34ter 1Di principio, il preventivo e il consuntivo di gestione corrente devono essere presentati
+in equilibrio.
+2Tenuto conto della situazione economica e di eventuali bisogni finanziari eccezionali, possono
+essere preventivati dei disavanzi entro i limiti definiti dalla legge.
+3I limiti definiti dalla legge vanno rispettati attraverso misure di contenimento della spesa, di
+aumento dei ricavi o di adeguamento del coefficiente d’imposta cantonale.
+4Eventuali disavanzi del conto di gestione corrente a consuntivo sono compensati con avanzi
+precedentemente realizzati; se ciò non è possibile devono essere recuperati nei termini indicati
+dalla legge.
+5Il Cantone adotta tempestivamente le misure necessarie a garantire il rispetto del principio
+dell’equilibrio finanziario.
+6Per decidere l’aumento del coefficiente d’imposta cantonale è necessaria la maggioranza
+qualificata di almeno 2/3 dei votanti in Gran Consiglio.
+TITOLO VI
+7
 Elezioni, iniziativa popolare, referendum e revoca
+4
+
+Introduzione del titolo approvata con votazione popolare del 18.5.2014: voti favorevoli 59’292, voti
+contrari 48’373 - BU 2014, 309.
+5
+Introduzione degli art. 34bis e 34ter approvati con votazione popolare del 18.5.2014: voti favorevoli:
+59’292, voti contrari 48’373 - BU 2014, 309.
+6
+Introduzione degli art. 34bis e 34ter approvati con votazione popolare del 18.5.2014: voti favorevoli:
+59’292, voti contrari 48’373 - BU 2014, 309.
+
 Elezioni popolari
 1Sono eletti dal popolo in un unico circondario costituito dall’intero Cantone:
 Art. 35
@@ -308,7 +350,7 @@ a) il Consiglio comunale;
 b) il Municipio;
 c) il Sindaco.
 Elezioni di competenza del Gran Consiglio
-5
+8
 1Sono eletti dal Gran Consiglio:
 Art. 36
 a) i giudici del Tribunale d’appello;
@@ -319,18 +361,9 @@ e) i Presidenti e i membri dei Tribunali delle espropriazioni;
 f) il Magistrato dei minorenni;
 g) i membri di sua competenza del Consiglio della magistratura;
 h) i giurati cantonali.
-2Per le funzioni previste al cpv. 1, lett. da a) a f), l’elezione avviene previo concorso e dopo che una
-Commissione di esperti indipendenti, nominata dal Gran Consiglio, ha esaminato e preavvisato le
-nuove candidature.
-
-4
-
-Modifica del sottotitolo approvata con votazione popolare del 7 marzo 2010: voti favorevoli 47'602, voti
-contrari 33'772 - BU 2011, 93.
-5
-Modifica dell’art. 36 cpv. 1 lett. h) approvata con votazione popolare del 25.9.2005: voti favorevoli
-59'745, voti contrari 14'775 - BU 2005, 363.
-
+2Per le funzioni previste al cpv. 1, lett. da a) a f), l’elezione avviene previo concorso e dopo che
+una Commissione di esperti indipendenti, nominata dal Gran Consiglio, ha esaminato e
+preavvisato le nuove candidature.
 Iniziativa popolare legislativa
 1. principio
 1Settemila cittadini aventi diritto di voto possono, in ogni tempo, presentare al Gran
@@ -362,6 +395,14 @@ aventi diritto di voto devono decidere, in un’unica votazione, se preferiscono
 controprogetto rispetto al diritto vigente; hanno pure la facoltà di accettare o respingere entrambe
 le proposte e di esprimere la loro preferenza nel caso in cui iniziativa e controprogetto vengano
 accettati.
+7
+
+Modifica del sottotitolo approvata con votazione popolare del 7 marzo 2010: voti favorevoli 47'602, voti
+contrari 33'772 - BU 2011, 93.
+8
+Modifica dell’art. 36 cpv. 1 lett. h) approvata con votazione popolare del 25.9.2005: voti favorevoli
+59'745, voti contrari 14'775 - BU 2005, 363.
+
 Iniziativa legislativa dei Comuni
 1Un quinto dei Comuni può, in ogni tempo, presentare al Gran Consiglio una domanda
 Art. 41
@@ -395,9 +436,8 @@ domanda di revoca del Consiglio di Stato.
 trascorsi tre anni dall’elezione integrale.
 3La raccolta delle firme deve avvenire entro sessanta giorni dalla data di pubblicazione sul Foglio
 ufficiale della domanda di revoca.
-
 Revoca del Municipio
-6
+9
 Art. 44a 1I cittadini del Comune aventi diritto di voto possono presentare al Consiglio di Stato la
 domanda di revoca del Municipio.
 2La domanda di revoca non può essere depositata né nel primo né nell’ultimo anno della
@@ -405,12 +445,12 @@ legislatura.
 3La domanda di revoca del Municipio deve raccogliere l’adesione di almeno il 30% dei cittadini
 aventi diritto di voto, nel termine di sessanta giorni dalla sua pubblicazione all’albo comunale.
 Norme di applicazione
-7
+10
 Art. 45
 La legge stabilisce le norme di applicazione in materia di votazioni ed elezioni, di
 iniziativa, di referendum, di revoca del Consiglio di Stato e di revoca del Municipio.
 Votazione
-8
+11
 1Le votazioni in materia di iniziativa, di referendum e di revoca del Consiglio di Stato
 Art. 46
 devono aver luogo entro sessanta giorni dalla pubblicazione nel Foglio ufficiale del risultato della
@@ -421,6 +461,17 @@ nel Foglio ufficiale del risultato della domanda di iniziativa.
 pubblicazione all’albo comunale del risultato della domanda.
 TITOLO VII
 Relazioni con la Confederazione, i Cantoni e i Paesi limitrofi
+9
+
+Introduzione dell’art. 44a approvata con votazione popolare del 7 marzo 2010: voti favorevoli 47'602,
+voti contrari 33'772 - BU 2011, 93.
+10
+Modifica dell’art. 45 approvata con votazione popolare del 7 marzo 2010: voti favorevoli 47'602, voti
+contrari 33'772 - BU 2011, 93.
+11
+Introduzione dell’art. 46 cpv. 3 approvata con votazione popolare del 7 marzo 2010: voti favorevoli
+47'602, voti contrari 33'772 - BU 2011, 93.
+
 Relazioni con la Confederazione e i Cantoni
 1Il Cantone partecipa con impegno solidale alla realizzazione degli interessi comuni
 Art. 47
@@ -450,27 +501,13 @@ Art. 52
 L’elezione del Gran Consiglio e del Consiglio di Stato ha luogo contemporaneamente
 ogni quattro anni, nel mese di aprile, nel giorno stabilito dal Consiglio di Stato.
 Organizzazione
-
-6
-
-Introduzione dell’art. 44a approvata con votazione popolare del 7 marzo 2010: voti favorevoli 47'602,
-voti contrari 33'772 - BU 2011, 93.
-7
-Modifica dell’art. 45 approvata con votazione popolare del 7 marzo 2010: voti favorevoli 47'602, voti
-contrari 33'772 - BU 2011, 93.
-8
-Introduzione dell’art. 46 cpv. 3 approvata con votazione popolare del 7 marzo 2010: voti favorevoli
-47'602, voti contrari 33'772 - BU 2011, 93.
-
 Art. 53
-di Stato.
-
 La legge regola l’organizzazione dei tre poteri e i rapporti tra Gran Consiglio e Consiglio
-
+di Stato.
 Incompatibilità
 1Nessuno può essere contemporaneamente Consigliere di Stato, deputato al Gran
 Art. 54
-9
+12
 Consiglio, magistrato dell’ordine giudiziario cantonale o federale.
 2I Consiglieri di Stato e i magistrati dell’ordine giudiziario non possono essere
 contemporaneamente membri del Consiglio degli Stati o del Consiglio nazionale, né membri di un
@@ -494,13 +531,19 @@ Gran Consiglio
 Art. 57
 2Esso esercita l’alta vigilanza sul Consiglio di Stato e sui tribunali ed esercita gli attributi della
 sovranità che la Costituzione non riserva esplicitamente ad altra autorità.
+
+12
+
+Modifica dell’art. 54 cpv. 1 approvata con votazione popolare del 23.9.2012: voti favorevoli 56’830,
+voti contrari 22’474 - BU 2012, 487.
+
 Elezione
 1Il Gran Consiglio è eletto in un unico circondario con il sistema proporzionale con
 Art. 58
 facoltà ai partiti di garantire la rappresentanza regionale.
 2La legge ne disciplina le modalità.
 Competenze
-10
+13
 1Il Gran Consiglio:
 Art. 59
 a) stabilisce la sua organizzazione e le modalità per le discussioni e le decisioni;
@@ -511,8 +554,8 @@ e) decide i programmi attribuitigli per legge, esamina quelli elaborati dal Cons
 verifica l’attuazione;
 f) stabilisce, su proposta del Consiglio di Stato, il bilancio preventivo delle entrate e delle spese
 del Cantone;
-g) esamina ogni anno l’amministrazione e i conti del Cantone su rapporto del Consiglio di Stato e
-li approva;
+g) esamina ogni anno l’amministrazione e i conti del Cantone su rapporto del Consiglio di Stato
+e li approva;
 h) si fa render conto dal Consiglio di Stato dell’esecuzione delle leggi, dei decreti e dei
 regolamenti;
 i)
@@ -527,13 +570,6 @@ o) esercita il diritto di amnistia e di grazia;
 p) esercita i compiti giurisdizionali attribuitigli dalla legge;
 q) approva le convenzioni di diritto pubblico di carattere legislativo e quelle che comportano una
 spesa soggetta a referendum;
-9
-
-Cpv. modificato dalla L 23.9.2012; in vigore dal 1.1.2013 - BU 2012, 487.
-Modifica dell’art. 59 cpv. 1 lett. r) approvata con votazione popolare del 25.9.2005: voti favorevoli
-58'456, voti contrari 15'731 - BU 2005, 363.
-10
-
 r) esercita i diritti di iniziativa e referendum che la Costituzione federale attribuisce al Cantone.
 2A ciascun membro del Gran Consiglio spetta il diritto di iniziativa in materia di revisione parziale
 della Costituzione e in materia legislativa.
@@ -559,12 +595,18 @@ Art. 63
 Le sedute del Gran Consiglio sono pubbliche.
 
 Seconda deliberazione
-1Se il Consiglio di Stato non ha dato l’adesione alla legge o al decreto legislativo, il Gran
+1Se il Consiglio di Stato non ha dato l’adesione alla legge o al decreto legislativo, il
 Art. 64
-Consiglio procede ad una seconda deliberazione.
+Gran Consiglio procede ad una seconda deliberazione.
 2Il Consiglio di Stato ha la facoltà di presentare le sue osservazioni entro un termine massimo di
 tre mesi.
 C. Potere esecutivo
+
+13
+
+Modifica dell’art. 59 cpv. 1 lett. r) approvata con votazione popolare del 25.9.2005: voti favorevoli
+58'456, voti contrari 15'731 - BU 2005, 363.
+
 Consiglio di Stato
 1Il Consiglio di Stato di cinque membri è l’autorità governativa ed esecutiva del
 Art. 65
@@ -577,8 +619,8 @@ Art. 66
 2La ripartizione dei seggi fra i gruppi si effettua in base al quoziente risultante dalla divisione della
 somma dei voti validi ottenuti dai singoli gruppi per il numero dei seggi da assegnare aumentato di
 uno.
-3Ad ogni gruppo sono assegnati tanti seggi quante volte il quoziente è contenuto nel totale dei suoi
-voti.
+3Ad ogni gruppo sono assegnati tanti seggi quante volte il quoziente è contenuto nel totale dei
+suoi voti.
 4I seggi restanti sono ripartiti dividendo il numero dei voti ottenuti da ogni gruppo per quello dei
 seggi già assegnatigli aumentato di uno, ritenuto:
 a) che al gruppo che ottiene il maggior quoziente è assegnato un ulteriore seggio;
@@ -588,8 +630,8 @@ amministrativo, in particolare se un gruppo non propone il subentrante quando la
 è esaurita.
 Ineleggibilità
 Art. 67
-Sono ineleggibili i cittadini condannati alla pena di reclusione o di detenzione per crimini
-o delitti contrari alla dignità della carica.
+Sono ineleggibili i cittadini condannati alla pena di reclusione o di detenzione per
+crimini o delitti contrari alla dignità della carica.
 Sedute
 Art. 68
 
@@ -599,22 +641,20 @@ Organizzazione
 1Il Consiglio di Stato nomina annualmente tra i suoi membri un presidente e un
 Art. 69
 vicepresidente non immediatamente rieleggibili.
-
 2Per ogni decisione del Consiglio di Stato occorre la maggioranza assoluta dei suoi membri; per
-
 ogni revoca, sospensione o modifica di atti individuali e concreti occorre il voto concorde di almeno
 quattro membri.
 3I Consiglieri di Stato non possono astenersi dal voto.
 4Il Consiglio di Stato organizza ed esercita l’attività per mezzo dei Dipartimenti e delle altre istanze
 subordinate.
-5La legge regola il diritto di ricorso contro le decisioni del Consiglio di Stato, dei Dipartimenti e delle
-altre istanze subordinate.
+5La legge regola il diritto di ricorso contro le decisioni del Consiglio di Stato, dei Dipartimenti e
+delle altre istanze subordinate.
 Competenze
 Art. 70
 Il Consiglio di Stato, riservati i diritti del popolo e del Gran Consiglio:
 a) pianifica l’attività del Cantone e provvede a realizzarne i programmi;
-b) cura l’esecuzione delle leggi federali e cantonali e delle decisioni del Gran Consiglio; emana le
-necessarie norme mediante decreti esecutivi, regolamenti, risoluzioni o altre disposizioni;
+b) cura l’esecuzione delle leggi federali e cantonali e delle decisioni del Gran Consiglio; emana
+le necessarie norme mediante decreti esecutivi, regolamenti, risoluzioni o altre disposizioni;
 c) amministra le finanze ed i beni del Cantone e presenta annualmente i conti consuntivi e
 preventivi;
 d) dirige l’amministrazione cantonale e ne fa rapporto ogni anno al Gran Consiglio;
@@ -634,7 +674,9 @@ Art. 71
 progetti di legge e di decreto legislativo.
 2Esso può avvalersi di periti o speciali commissioni e consultare i Comuni, i partiti politici ed altre
 organizzazioni. Chiunque può inoltrare osservazioni.
+
 3È facoltà del Consiglio di Stato di ritirare un suo progetto prima della definitiva accettazione del
+
 Gran Consiglio.
 Presenza in Gran Consiglio
 Art. 72
@@ -651,6 +693,7 @@ Art. 74
 I tribunali hanno giurisdizione in materia civile, penale e amministrativa. A un tribunale
 possono essere affidate più giurisdizioni.
 Tribunali civili
+14
 1La giurisdizione civile è esercitata:
 Art. 75
 a) dai Giudici di pace;
@@ -659,16 +702,15 @@ c) dal Tribunale d’appello.
 2Le controversie di diritto commerciale, del lavoro e di locazione possono dalla legge essere
 attribuite ad altri tribunali.
 Tribunali penali
+15
 1La giurisdizione penale è esercitata:
 Art. 76
 a) dal Tribunale penale di prima istanza;
 b) dal Tribunale penale di seconda istanza;
 c) dal Magistrato dei minorenni.
-
 2La legge disciplina la partecipazione dei giurati.
-3La legge può attribuire a magistrati giudiziari ed altre autorità giudiziarie competenze per decisioni
-
-di prima istanza e ad autorità amministrative competenze in materia di multe.
+3La legge può attribuire a magistrati giudiziari ed altre autorità giudiziarie competenze per
+decisioni di prima istanza e ad autorità amministrative competenze in materia di multe.
 Tribunali amministrativi
 1La giurisdizione amministrativa è esercitata:
 Art. 77
@@ -676,12 +718,13 @@ a) dal Tribunale amministrativo;
 b) dal Tribunale delle assicurazioni;
 c) dal Tribunale fiscale;
 d) dal Tribunale delle espropriazioni;
-11
+16
 e) …
 2Le decisioni di prima istanza possono essere affidate ad autorità amministrative.
 3La legge stabilisce l’autorità che decide i conflitti di competenza in materia di diritto
 amministrativo.
 Inchieste giudiziarie e pubblica accusa
+17
 Art. 78
 La legge affida a magistrati il compito di esperire l’inchiesta giudiziaria e di
 rappresentare la pubblica accusa.
@@ -689,14 +732,30 @@ Consiglio della magistratura
 1La vigilanza sui magistrati è esercitata dal Consiglio della magistratura che ne riferisce
 Art. 79
 al Gran Consiglio.
+
+14
+
+Norma transitoria approvata con votazione popolare del 1.6.2008: voti favorevoli 68’127, voti contrari
+23’108 - BU 2008, 327.
+15
+Norma transitoria approvata con votazione popolare del 1.6.2008: voti favorevoli 68’127, voti contrari
+23’108 - BU 2008, 327.
+16
+Abrogazione dell’art. 77 lett. e) approvata con votazione popolare del 25.9.2005: voti favorevoli
+59’767, voti contrari 14’452; in vigore dal 14.7.2006 - BU 2006, 215.
+17
+Norma transitoria approvata con votazione popolare del 1.6.2008: voti favorevoli 68’127, voti contrari
+23’108 - BU 2008, 327.
+
 2Esso si compone di sette membri: quattro eletti dal Gran Consiglio e tre dall’assemblea dei
+
 magistrati a tempo pieno, secondo le modalità stabilite dalla legge.
 Organizzazione e requisiti
 Art. 80
 La legge stabilisce l’organizzazione giudiziaria, le competenze, le procedure, i requisiti
 di formazione professionale e l’età massima per i magistrati.
 Periodo di nomina ed elezione
-12
+18
 1Il periodo di nomina dei magistrati è di dieci anni.
 Art. 81
 2I giudici di pace sono eletti con il sistema maggioritario nei circondari uninominali e con il sistema
@@ -719,23 +778,13 @@ c) da almeno diecimila cittadini aventi diritto di voto.
 2La raccolta delle firme deve avvenire entro sessanta giorni dalla data di pubblicazione nel Foglio
 ufficiale della domanda di iniziativa.
 2. Procedura
-13
+19
 1Quando la proposta è di iniziativa popolare o del Gran Consiglio i cittadini aventi diritto
 Art. 84
-di voto devono preliminarmente decidere, in un’unica votazione, se vogliono la revisione totale e se
-il progetto deve essere elaborato dal Gran Consiglio oppure dalla Costituente.
-
-11
-
-Abrogazione della lett. e) dell’art. 77 approvata con votazione popolare del 25.9.2005: voti favorevoli
-59'767, voti contrari 14'452; in vigore dal 14.7.2006 - BU 2006, 215.
-12
-Modifica dell’art. 81 cpv. 1 approvata con votazione popolare del 25.9.2005: voti favorevoli 42'139, voti
-contrari 33'912 in vigore dal 1.1.2006 - BU 2005, 365.
-
-2L’iniziativa popolare per la revisione totale può essere ritirata sino allo svolgimento della votazione
-
-preliminare.
+di voto devono preliminarmente decidere, in un’unica votazione, se vogliono la revisione totale e
+se il progetto deve essere elaborato dal Gran Consiglio oppure dalla Costituente.
+2L’iniziativa popolare per la revisione totale può essere ritirata sino allo svolgimento della
+votazione preliminare.
 3La Costituente viene eletta entro sei mesi nei modi stabiliti per la nomina del Gran Consiglio, con
 uguale numero di deputati, e resta in carica al massimo cinque anni.
 4Consiglio di Stato e Gran Consiglio applicano la procedura prevista per la legislazione cantonale.
@@ -758,6 +807,14 @@ Se il numero di firme è raggiunto, il Gran Consiglio esamina preliminarmente la
 ricevibilità della domanda di iniziativa, verificandone la conformità al diritto superiore, l’unità della
 forma e della materia e l’attuabilità entro un anno dalla pubblicazione nel Foglio ufficiale del
 risultato della domanda.
+18
+
+Modifica dell’art. 81 cpv. 1 approvata con votazione popolare del 25.9.2005: voti favorevoli 42'139,
+voti contrari 33'912 in vigore dal 1.1.2006 - BU 2005, 365.
+19
+Modifica dell’art. 84 cpv. 3 approvata con votazione popolare del 25.9.2005: voti favorevoli 59'151,
+voti contrari 14'847 - BU 2005, 363.
+
 4. Forma della iniziativa popolare
 1La domanda di iniziativa popolare può essere presentata in forma elaborata o
 Art. 87
@@ -775,7 +832,7 @@ preferiscono l’iniziativa o il controprogetto rispetto al diritto vigente; han
 accettare o respingere entrambe le proposte e di esprimere la loro preferenza nel caso in cui
 iniziativa e controprogetto vengano accettati.
 Termini
-14
+20
 1Nel caso di revisione totale, l’autorità designata deve allestire il progetto entro cinque
 Art. 89
 anni dalla pubblicazione nel Foglio ufficiale dei risultati della votazione preliminare.
@@ -785,24 +842,18 @@ presentazione del messaggio relativo del Consiglio di Stato.
 Votazione
 1La votazione preliminare sull’iniziativa per la revisione totale della Costituzione deve
 Art. 90
-aver luogo entro sessanta giorni dalla pubblicazione nel Foglio ufficiale del risultato della domanda.
+aver luogo entro sessanta giorni dalla pubblicazione nel Foglio ufficiale del risultato della
+domanda.
 2Le altre votazioni in materia di iniziativa costituzionale devono aver luogo entro sessanta giorni
 dalla conclusione delle deliberazioni del Gran Consiglio o della Costituente.
 3La votazione sull’iniziativa per la revisione parziale deve aver luogo in ogni caso al più tardi entro
 due anni dalla pubblicazione nel Foglio ufficiale del risultato della domanda.
 TITOLO X
-13
-
-Modifica dell’art. 84 cpv. 3 approvata con votazione popolare del 25.9.2005: voti favorevoli 59'151, voti
-contrari 14'847 - BU 2005, 363.
-14
-Modifica dell’art. 89 cpv. 2 approvata con votazione popolare del 25.9.2005: voti favorevoli 59'453, voti
-contrari 14'419 - BU 2005, 363.
-
 Norme transitorie e finali
 Entrata in vigore
 1La Costituzione entra in vigore il primo gennaio dell’anno successivo a quello
 Art. 91
+21
 dell’approvazione del popolo.
 2Da questa data la Costituzione della Repubblica e Cantone del Ticino del 4 luglio 1830, riordinata
 il 29 ottobre 1967, è abrogata.
@@ -818,12 +869,23 @@ Art. 93
 dall’entrata in vigore.
 2Entro un anno dall’entrata in vigore della Costituzione il Consiglio di Stato informa il Gran
 Consiglio con un rapporto sulle necessarie modifiche legislative. Il Gran Consiglio lo discute.
+20
+
+Modifica dell’art. 89 cpv. 2 approvata con votazione popolare del 25.9.2005: voti favorevoli 59'453,
+voti contrari 14'419 - BU 2005, 363.
+21
+La Segreteria del Gran Consiglio, visto il regolamento sulle deleghe del 24 agosto 1994; visto l’esito
+della votazione popolare del 14 dicembre 1997,
+ordina:
+il testo della nuova Costituzione cantonale è pubblicato nel Bollettino ufficiale delle leggi e degli atti
+esecutivi del Cantone Ticino ed entra in vigore il 1° gennaio 1998.
+
 Iniziative popolari e referendum facoltativi
 Art. 94
 Iniziative depositate e referendum promossi contro leggi e decreti legislativi approvati
 prima dell’entrata in vigore della Costituzione sono regolati dal vecchio diritto.
 Autorità e magistrati
-15
+22
 Art. 95
 Il vecchio diritto regola la durata in carica di autorità e magistrati nonché la loro
 sostituzione fino alla scadenza del periodo di elezione o di nomina.
@@ -835,6 +897,7 @@ Entrata in vigore: 1° gennaio 1998.
 
 Pubblicata nel BU 1997, 575.
 
-15
+22
 
-Entrata in vigore: 1° gennaio 1998 - BU 1997, 575
+Norma transitoria approvata con votazione popolare del 1.6.2008: voti favorevoli 68’127, voti contrari
+23’108 - BU 2008, 327.
