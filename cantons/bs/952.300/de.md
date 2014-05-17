@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "952.300"
 title: "Verordnung betreffend die ausnahmsweise Zufahrt in die Innenstad"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/22746/de"
+version: "2014-05-18"
+source: "https://www.lexfind.ch/tolv/22748/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5179"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ Zufahrt in die Innenstadt: Verordnung
 
 Verordnung betreffend die ausnahmsweise Zufahrt in die
 Innenstadt
-Vom 13. August 2013 (Stand 1. Januar 2014)
+Vom 13. August 2013 (Stand 18. Mai 2014)
 Der Regierungsrat des Kantons Basel-Stadt, in Vollziehung des
 Bundesgesetzes über den Strassenverkehr vom 19. Dezember 1958 1)
-und gestützt auf § 2 Abs. 2 und § 14 des Gesetzes über die Inanspruchnahme der Allmend durch die Verwaltung und durch Private
-vom 24. März 1927 2), beschliesst:
+und gestützt auf § 2 Abs. 2 und § 14 des Gesetzes über die Inanspruchnahme der Allmend durch die Verwaltung und durch Private vom 24.
+März 1927 2), beschliesst:
 
 I. Grundsatz
 § 1.
@@ -38,18 +38,16 @@ Durchfahrten sind nicht gestattet.
 
 II. Bewilligungsfreie Zufahrt
 § 2.
+1
 
 Ausnahmen vom Fahrverbot
 
-1
-
 Es gelten die folgenden Ausnahmen vom Fahrverbot:
-a)
-Güterumschlag:
+a) 3) Güterumschlag: Montag bis Samstag: 05.00 bis 11.00 Uhr;
 aa)
-Montag bis Freitag: 06.00 bis 11.00 Uhr;
+…
 ab)
-Samstag: 06.00 bis 09.00 Uhr;
+…
 b)
 Öffentliche Dienste im Rahmen ihres Auftrages;
 c)
@@ -60,12 +58,13 @@ Hotelzufahrt für Hotelgäste;
 e)
 Zufahrt zu den Behindertenparkplätzen.
 
-1)
-
 SR 741.01.
 Dieses Gesetz ist aufgehoben. Massgebend ist des Gesetz über die Nutzung
 des öffentlichen Raumes (NöRG) vom 16. 10. 2013, SG 724.100.
-
+3)
+§ 2 lit. a in der Fassung des RRB vom 13. 5. 2014 (wirksam seit 18. 5. 2014); lit.
+aa und ab aufgehoben durch denselben RRB.
+1)
 2)
 
 1
@@ -145,9 +144,8 @@ Zufahrt in die Innenstadt: Verordnung
 952.300
 
 Die Anwohnerschaft kann die mit ihrem Abstellplatz verbundene
-Dauerberechtigung dauerhaft oder nach Zeitfenstern Dritten zur
-Verfügung stellen. Sie stellt hierfür Berechtigungen nach amtlicher
-Vorlage aus und ist dafür besorgt, dass zeitgleich nur so viele Berechtigte zufahren, wie Abstellplätze verfügbar sind.
+Dauerberechtigung dauerhaft oder nach Zeitfenstern Dritten zur Verfügung stellen. Sie stellt hierfür Berechtigungen nach amtlicher Vorlage aus und ist dafür besorgt, dass zeitgleich nur so viele Berechtigte
+zufahren, wie Abstellplätze verfügbar sind.
 2
 
 § 7.
@@ -157,13 +155,9 @@ Ohne privaten Abstellplatz
 Für natürliche Personen ohne privaten Abstellplatz gelten folgende
 Ausnahmen vom Fahrverbot zum Güterumschlag sowie zum Ein- und
 Aussteigenlassen von Personen:
-a)
-Montag bis Donnerstag: 20.00 bis 11.00 Uhr des folgenden
-Tages;
-b)
-Freitag 20.00 bis Samstag 09.00 Uhr;
-c)
-Samstag 20.00 bis Montag 11.00 Uhr.
+a) 4) Montag bis Freitag: 20.00 bis 11.00 Uhr des folgenden Tages;
+b) 5) Samstag 20.00 bis Montag 11.00 Uhr.
+c) 6) …
 2
 Natürliche Personen, die in der Fussgängerzone wohnhaft sind, erhalten für dringliche und nicht aufschiebbare Zufahrten zum Güterumschlag ausserhalb der Zeiten gemäss Abs. 1 auf Anmeldung eine
 gebührenfreie Kurzberechtigung.
@@ -195,8 +189,25 @@ sichtbar anzubringen.
 
 Besucherinnen und Besucher der Anwohnerschaft
 
-Das Bringen und Abholen von gebrechlichen und behinderten Personen sowie von Kleinkindern zu Besuchszwecken ist in der Tempo-30- und Begegnungszone jederzeit gestattet.
+Das Bringen und Abholen von gebrechlichen und behinderten Personen sowie von Kleinkindern zu Besuchszwecken ist in der Tempo30- und Begegnungszone jederzeit gestattet.
 1
+
+§ 7 Abs. 1 lit. a in der Fassung des RRB vom 13. 5. 2014 (wirksam seit 18. 5.
+2014).
+§ 7 Abs. 1 lit. b in der Fassung des RRB vom 13. 5. 2014 (wirksam seit 18. 5.
+2014).
+6)
+§ 7 Abs. 1 lit. c aufgehoben durch RRB vom 13. 5. 2014 (wirksam seit 18. 5.
+2014).
+4)
+
+5)
+
+3
+
+952.300
+
+Strassenverkehr
 
 V. Sanktionen
 § 10.
@@ -206,12 +217,7 @@ Entzug
 Wurde eine Bewilligung oder eine Berechtigung mit unwahren Angaben erschlichen oder missbräuchlich verwendet, erfolgt der entschädigungslose Entzug.
 1
 
-3
-
-952.300
 § 11.
-
-Strassenverkehr
 
 Strafbestimmungen
 
