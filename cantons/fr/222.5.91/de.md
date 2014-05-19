@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "222.5.91"
 title: "Beschluss über die Festsetzung eines Normalarbeitsvertrages für die Mitarbeiter im Hausdienst"
 lang: "de"
-version: "2009-05-01"
-source: "https://www.lexfind.ch/tolv/22829/de"
+version: "2014-05-20"
+source: "https://www.lexfind.ch/tolv/22831/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5194"
 format: "pdf"
 ---
@@ -70,14 +70,10 @@ d) Arbeitnehmer, welche einem vorteilhafteren Normalarbeitsvertrag,
 Gesamtarbeitsvertrag oder öffentlich-rechtlichen Vertrag des Bundes,
 des Kantons oder der Gemeinde unterstellt sind.
 Art. 2
-
 Wirkungen (Art. 360 OR)
-
 1 Die Bestimmungen des vorliegenden NAV gelten unmittelbar für die ihm
-
 unterstellten Arbeitsverhältnisse, soweit nichts anderes verabredet wurde.
 2 Abweichungen von nachfolgenden Bestimmungen des NAV bedürfen zu
-
 ihrer Gültigkeit der schriftlichen Form:
 a) Artikel 4 Absatz 3;
 b) Artikel 5 Absatz 3;
@@ -151,10 +147,8 @@ Sorgfalts- und Treuepflicht (Art. 321 a OR)
 
 auszuführen und die Anordnungen des Arbeitgebers zu befolgen.
 2 Er beachtet die Hausordnung, zeigt ein gebührendes Verhalten und ist zur
-
 Diskretion verpflichtet.
 3 Während der Dauer des Arbeitsverhältnisses ist es dem Arbeiter untersagt,
-
 für Dritte zu arbeiten, soweit er dadurch die Interessen des Arbeitgebers
 verletzt.
 Art. 6
@@ -164,8 +158,10 @@ Schutz der Persönlichkeit des Mitarbeiters (Art. 328 OR)
 1 Der Arbeitgeber achtet und schützt die Persönlichkeit seines Mitarbeiters.
 
 Er verlangt das gleiche Verhalten von seinen Verwandten.
-2 Der Mitarbeiter ist vorgängig über das Ausmass der übertragenen
+Der Mitarbeiter ist vorgängig über das Ausmass der übertragenen
 Arbeiten sowie die Arbeits- und Freizeit zu informieren.
+2
+
 3
 
 Normalarbeitsvertrag für die Mitarbeiter im Hausdienst – B
@@ -181,14 +177,11 @@ ABSCHNITT III
 Arbeitszeit und Ferien
 A. Arbeits- und Ruhezeit
 Art. 7
-
 Arbeitszeit
-
 1 Die tägliche Arbeitszeit beträgt neun Stunden.
 2 In der Regel versteht sich ein Arbeitstag zwischen 6 Uhr morgens und 20
-
 Uhr abends.
-Der Mitarbeiter hat Anrecht auf eine oder mehrere entschädigte
+3 Der Mitarbeiter hat Anrecht auf eine oder mehrere entschädigte
 halbstündige Pausen. Im Falle häuslicher Gemeinschaft gewährt der
 Arbeitgeber unter anderem eine ausreichende Pause anlässlich der
 Mahlzeiten.
@@ -198,8 +191,6 @@ Arbeitsplatz zu verlassen.
 5 Beim Festsetzen der Arbeitszeit nimmt der Arbeitgeber so weit Rücksicht
 auf die Wünsche des Mitarbeiters, als diese mit den Bedürfnissen des
 Haushaltes vereinbar sind.
-3
-
 Art. 8
 
 Überstunden (Art. 321 c OR)
@@ -215,11 +206,8 @@ mindestens elf aufeinander folgende Stunden. Für Mitarbeiter, die ihr
 die Ruhezeit nicht weniger als zwölf Stunden betragen.
 B. Freizeit und Ferien
 Art. 9
-
 Freizeit (Art. 329 OR)
-
 1 Der Mitarbeiter hat Anrecht auf 1½ Tage Freizeit pro Woche, in der Regel
-
 am Sonntag und an den gesetzlichen Feiertagen.
 
 4
@@ -289,11 +277,8 @@ Arbeitgeber dem Mitarbeiter, unter Erwähnung der Lohnperiode, des
 Bruttolohnes und der verschiedenen gemachten Abzüge, eine Abrechnung
 aus.
 Art. 12
-
 Mindestlöhne
-
 1 Auf dem gesamten Kantonsgebiet betragen die minimalen monatlichen
-
 Bruttolöhne inklusive 990 Franken für nicht gewährte Naturallöhne:
 Fr.
 
@@ -306,7 +291,23 @@ c) qualifizierte Arbeiter
 2 Die Mindestlöhne sind am Anfang jedes Jahres dem Landesindex der
 Konsumentenpreise anzupassen (Basis: November des vorhergehenden
 Jahres; Indexstand 100: Dezember 1982).
+3 Die Absätze 1 und 2 sind nach wie vor anwendbar für Arbeitsverhältnisse,
+die vom «Persönlichen Geltungsbereich» nach Artikel 2 der Verordnung
+des Bundes vom 20. Oktober 2010 über den Normalarbeitsvertrag für
+Arbeitnehmerinnen und Arbeitnehmer in der Hauswirtschaft (die
+Verordnung des Bundes) ausgenommen sind.
+4 Für Arbeitsverhältnisse, die in den «Persönlichen Geltungsbereich» nach
+Artikel 2 der Verordnung des Bundes fallen, gilt:
+a) Die Absätze 1 und 2 werden bis am 31. Dezember 2016 suspendiert.
+b) Die Verordnung des Bundes ist anwendbar.
+
+6
+
+Normalarbeitsvertrag für die Mitarbeiter im Hausdienst – B
+
 Art. 13
+
+222.5.91
 
 Naturallöhne
 
@@ -320,14 +321,14 @@ muss dieser Naturallohn gemäss Artikel 12 Abs. 1 vom Monatslohn
 abgezogen werden. Die Parteien berechnen die Höhe des Abzugs und den
 restlichen Lohn anhand der Beilage I dieser Verordnung. Beilage I
 entspricht den Vorschriften der AHV.
-
-6
-
-Normalarbeitsvertrag für die Mitarbeiter im Hausdienst – B
-
+4 Die Absätze 1 und 3 sind nach wie vor anwendbar für Arbeitsverhältnisse,
+die vom «Persönlichen Geltungsbereich» nach Artikel 2 der Verordnung
+des Bundes ausgenommen sind.
+5 Für Arbeitsverhältnisse, die in den «Persönlichen Geltungsbereich» nach
+Artikel 2 der Verordnung des Bundes fallen, gilt:
+a) Die Absätze 1 und 3 werden bis am 31. Dezember 2016 suspendiert.
+b) Die Verordnung des Bundes ist anwendbar.
 Art. 14
-
-222.5.91
 
 Lohn bei Arbeitsunfähigkeit (Art. 324 a OR)
 
@@ -350,12 +351,18 @@ Haftung für Schäden (Art. 321 e OR)
 1 Der Mitarbeiter ist für den Schaden verantwortlich, den er absichtlich
 
 oder fahrlässig dem Arbeitgeber zufügt.
-Jedoch geben Schäden von geringem Ausmass nur Anspruch auf
-Entschädigung, wenn sie sich wiederholen, absichtlich oder grobfahrlässig
-verursacht worden sind.
+
+7
+
+Normalarbeitsvertrag für die Mitarbeiter im Hausdienst – B
+
+222.5.91
 
 2
 
+Jedoch geben Schäden von geringem Ausmass nur Anspruch auf
+Entschädigung, wenn sie sich wiederholen, absichtlich oder grobfahrlässig
+verursacht worden sind.
 Art. 16
 
 Hausgemeinschaft (Art. 328 a OR)
@@ -381,12 +388,6 @@ Sozialversicherungen
 
 Der Arbeitgeber achtet darauf, dass alle neuen Mitarbeiter bei den
 nachfolgenden Sozialversicherungen angemeldet werden:
-7
-
-Normalarbeitsvertrag für die Mitarbeiter im Hausdienst – B
-
-222.5.91
-
 a) bei der Alters-, Hinterlassenen- und Invalidenversicherung sowie
 Arbeitslosenversicherung und den zuständigen Organen für den
 Vollzug der eidg. Erwerbsersatzordnung für Dienstleistende in Armee
@@ -401,23 +402,24 @@ Behandlungen und Unterbringung in einem Krankenhaus gemäss
 kantonalem Gesetz versichert;
 b) dass die Anträge auf Familienzulagen rechtzeitig an die zuständige
 Kasse gelangen.
+
+8
+
+Normalarbeitsvertrag für die Mitarbeiter im Hausdienst – B
+
+222.5.91
+
 ABSCHNITT VI
 Beendigung des Vertrages
 A. Bedingungen
 Art. 18
-
 Probezeit (Art. 335 b OR)
-
-1
-
-Wenn eine Probezeit vorgesehen ist, so wird deren Dauer auf zwei
+1 Wenn eine Probezeit vorgesehen ist, so wird deren Dauer auf zwei
 Monate festgesetzt.
 2 Während der Probezeit beträgt die gegenseitige Kündigungsfrist sieben
 Tage, jeweils auf das Ende der Arbeitswoche.
 Art. 19
-
 Unbefristetes Arbeitsverhältnis (Art. 335 c OR)
-
 Nach Ablauf der Probezeit kann das unbefristete Arbeitsverhältnis
 gegenseitig auf das Ende eines Monats gekündigt werden, unter Einhaltung
 folgender Fristen:
@@ -426,13 +428,6 @@ b) zwei Monate, wenn der Arbeitsvertrag weniger als 5 Jahre gedauert hat;
 c) drei Monate, wenn der Arbeitsvertrag weniger als 10 Jahre gedauert
 hat;
 d) vier Monate bei einer längeren Dauer des Arbeitsvertrages.
-
-8
-
-Normalarbeitsvertrag für die Mitarbeiter im Hausdienst – B
-
-222.5.91
-
 B. Folgen der Beendigung des Arbeitsverhältnisses
 Art. 20
 Allgemeine Pflichten
@@ -447,6 +442,13 @@ die Art und Dauer des Arbeitsverhältnisses sowie über die Leistungen des
 Mitarbeiters ausspricht. Auf Verlangen des letzteren hat sich das Zeugnis
 auf Angaben über die Art und Dauer des Arbeitsverhältnisses zu
 beschränken.
+
+9
+
+Normalarbeitsvertrag für die Mitarbeiter im Hausdienst – B
+
+222.5.91
+
 Art. 21
 
 Abgangsentschädigung bei langjährigem Arbeitsverhältnis
@@ -457,18 +459,27 @@ ABSCHNITT VII
 Besondere Arbeitsverhältnisse
 A. Teilzeitmitarbeiter
 Art. 22
-
 Begriff
-
-1
-
-Den nachfolgenden abweichenden Bestimmungen sind Mitarbeiter im
+1 Den nachfolgenden abweichenden Bestimmungen sind Mitarbeiter im
 Stundenlohn, welche mindestens zwei Stunden pro Woche bei einem oder
 mehreren Arbeitgebern arbeiten, unterstellt.
 2 Der Mitarbeiter, der jedoch mindestens zehn Stunden pro Woche für den
 gleichen Arbeitgeber arbeitet, ist den allgemeinen Bestimmungen des NAV
 unterstellt, was diesen Teil seiner Tätigkeit anbetrifft. Der Artikel 23 bleibt
 vorbehalten.
+3 Die Absätze 1 und 2 sind nach wie vor anwendbar für Arbeitsverhältnisse,
+die vom «Persönlichen Geltungsbereich» nach Artikel 2 der Verordnung
+des Bundes ausgenommen sind. Ebenfalls anwendbar sind sie für
+Arbeitsverhältnisse, die in den «Persönlichen Geltungsbereich» nach
+Artikel 2 der Verordnung des Bundes fallen, bei denen die
+Arbeitnehmerinnen und Arbeitnehmer aber durchschnittlich weniger als
+fünf Stunden pro Woche für den gleichen Arbeitgeber tätig sind.
+4 Für Arbeitsverhältnisse, die in den «Persönlichen Geltungsbereich» nach
+Artikel 2 der Verordnung des Bundes fallen und bei denen die
+Arbeitnehmerinnen und Arbeitnehmer durchschnittlich mindestens fünf
+Stunden pro Woche für den gleichen Arbeitgeber tätig sind, gilt:
+a) Die Absätze 1 und 2 werden bis am 31. Dezember 2016 suspendiert.
+b) Die Verordnung des Bundes ist anwendbar.
 Art. 23
 
 Arbeitszeit
@@ -477,10 +488,9 @@ Arbeitszeit
 
 Tag zu arbeiten.
 2 Die in einem anderen Beruf geleistete Arbeitszeit ist der obengenannten
-
 maximalen täglichen Dauer zu belasten.
 
-9
+10
 
 Normalarbeitsvertrag für die Mitarbeiter im Hausdienst – B
 
@@ -528,11 +538,10 @@ Ausbildung
 
 Unterricht besuchen.
 2 Beim Festlegen des Arbeitsplanes achtet der Arbeitgeber darauf, ihm die
-
 nötige Freizeit zum Besuch des Lehrgangs und dessen Vorbereitung
 einzuräumen.
 
-10
+11
 
 Normalarbeitsvertrag für die Mitarbeiter im Hausdienst – B
 
@@ -559,18 +568,12 @@ d) Jugendliche dürfen bis zum vollendeten 16. Altersjahr nicht zu
 ABSCHNITT VIII
 Schlussbestimmungen
 Art. 31
-
 Übergangsrecht
-
 1 Ab dem Inkrafttreten ist der vorliegende NAV auf die laufenden Verträge
-
 anwendbar.
-Die Arbeitgeber sind verpflichtet, die alten, weniger vorteilhaften
+2 Die Arbeitgeber sind verpflichtet, die alten, weniger vorteilhaften
 Verträge bezüglich Arbeitszeit- und Mindestlohnvorschriften in den 12
 Monaten nach Inkrafttreten des NAV anzupassen.
-
-2
-
 Art. 32
 
 Überwachung
@@ -587,7 +590,7 @@ Inkrafttreten
 
 1 Dieser Normalarbeitsvertrag tritt am 1. Juli 1989 in Kraft.
 
-11
+12
 
 Normalarbeitsvertrag für die Mitarbeiter im Hausdienst – B
 
@@ -597,10 +600,9 @@ Normalarbeitsvertrag für die Mitarbeiter im Hausdienst – B
 
 Hausangestellten.
 3 Er ist im Amtsblatt zu veröffentlichen, in die amtliche Gesetzessammlung
-
 aufzunehmen und im Sonderdruck herauszugeben.
 
-12
+13
 
 222.5.91
 
@@ -609,9 +611,10 @@ Normalarbeitsvertrag für die Mitarbeiter im Hausdienst – B
 Beilage I
 zum Normalarbeitsvertrag für die Mitarbeiter im Hausdienst – Berechnung
 des Naturallohnes
-(Art. 13 und 28 des Normalarbeitsvertrages; Art. 11 des Reglementes der
-AHV)
-
+(Art. 13 und 28 des Normalarbeitsvertrages; Art. 7 der Verordnung des
+Bundes vom 20. Oktober 2010 über den Normalarbeitsvertrag für
+Arbeitnehmerinnen und Arbeitnehmer in der Hauswirtschaft; Art. 11 des
+Reglements der AHV)
 Ansätze
 
 Betrag
@@ -673,7 +676,7 @@ Essen und Unterkunft
 Leistungen anderer Art sind gemäss den Vorschriften der direkten
 Bundessteuer einzuschätzen.
 
-13
+14
 
 Normalarbeitsvertrag für die Mitarbeiter im Hausdienst – B
 
@@ -733,10 +736,10 @@ Alter
 7.0 7.0 7.0 7.0 8.0 8.0 8.0 8.0 8.0 8.0 8.0 8.0 8.0
 7.0 8.0 8.0 8.0 8.0 8.0 8.0 8.0 8.0 8.0 8.0 8.0
 
-14
+15
 
 Normalarbeitsvertrag für die Mitarbeiter im Hausdienst – B
 
 222.5.91
 
-15
+16
