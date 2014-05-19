@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "222.5.91"
 title: "Beschluss über die Festsetzung eines Normalarbeitsvertrages für die Mitarbeiter im Hausdienst"
 lang: "fr"
-version: "2009-05-01"
-source: "https://www.lexfind.ch/tolv/22829/fr"
+version: "2014-05-20"
+source: "https://www.lexfind.ch/tolv/22831/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5194"
 format: "pdf"
 ---
@@ -64,7 +64,6 @@ Effets (art. 360 CO)
 
 de travail qu’il régit.
 2 Doivent être passées en la forme écrite les dérogations aux dispositions
-
 suivantes du CTT :
 a) article 4 al. 3 ;
 b) article 5 al. 3 ;
@@ -130,22 +129,15 @@ Devoir de diligence et de fidélité (art. 321a CO)
 
 qui lui est confiée et d’observer les instructions de l’employeur.
 2 Il doit respecter l’ordre de la maison, présenter une attitude convenable et
-
 faire preuve de discrétion.
 3 Pendant la durée du contrat, il lui est interdit de travailler pour un tiers
-
 dans la mesure où il lèse les intérêts de l’employeur.
 Art. 6
-
 Protection de la personnalité du collaborateur (art. 328 CO)
-
 1 L’employeur protège et respecte la personnalité de son collaborateur. Il
-
 est tenu d’exiger la même attitude de ses proches.
-Le collaborateur est informé à l’avance sur l’étendue de ses tâches,
+2 Le collaborateur est informé à l’avance sur l’étendue de ses tâches,
 l’horaire de travail et le temps libre.
-
-2
 
 3
 
@@ -160,16 +152,13 @@ technique, en vue de prévenir les accidents et les maladies.
 SECTION III
 Durée du travail et vacances
 A. Durée du travail et du repos
+
 Art. 7
-
 Horaire de travail
-
 1 La durée journalière de travail est fixée à neuf heures.
 2 En règle générale, la journée de travail est comprise entre 6 heures le
-
 matin et 20 heures le soir.
 3 Le collaborateur a droit à une ou plusieurs pauses rémunérées d’une durée
-
 totale d’une demi-heure. En cas de communauté domestique, l’employeur
 accorde, en outre, une pause suffisante lors des repas.
 4 Par ailleurs, la journée de travail doit être interrompue pendant une heure,
@@ -192,13 +181,11 @@ heures.
 B. Congés et vacances
 Art. 9
 Congés (art. 329 CO)
-Le collaborateur a droit à un jour et demi de congé par semaine,
+1 Le collaborateur a droit à un jour et demi de congé par semaine,
 comprenant, en règle générale, le dimanche et les jours fériés légaux.
 2 Avec l’accord du collaborateur, l’employeur peut exceptionnellement
 grouper les jours de congé, ou accorder deux demi-jours au lieu d’un jour
 entier.
-1
-
 4
 
 Contrat-type de travail pour les collaborateurs du service de maison – A
@@ -221,11 +208,8 @@ d) un jour en cas de déménagement.
 5 Les congés au sens de la présente disposition donnent droit au paiement
 du salaire et ne peuvent être imputés sur la durée des vacances.
 Art. 10
-
 Vacances (art. 329a CO)
-
 1 Conformément à l’article 329a CO, le collaborateur a droit, pour chaque
-
 année de service, aux vacances suivantes :
 a) en général, quatre semaines de vacances ;
 b) cinq semaines jusqu’à l’âge de 20 ans révolus.
@@ -240,11 +224,8 @@ sauf dérogation stipulée à l’avance.
 SECTION IV
 Le salaire
 Art. 11
-
 Règles générales (art. 322 CO)
-
 1 Le travailleur a droit à un salaire en espèces et, dans la mesure où le
-
 contrat le prévoit ou que cela découle des circonstances, à des prestations
 en nature.
 2 Le salaire est fixé à l’avance, compte tenu de l’âge, de l’expérience, de la
@@ -258,9 +239,9 @@ Contrat-type de travail pour les collaborateurs du service de maison – A
 
 3 Il est revu chaque année en fonction de l’évolution générale des salaires.
 4 Le salaire est payé mensuellement ; à cet effet, l’employeur remet au
-
 collaborateur un décompte mentionnant la période de paie, le salaire brut et
 les différentes retenues opérées.
+
 Art. 12
 
 Salaires minimaux
@@ -281,6 +262,15 @@ c) travailleur qualifié
 2 Les salaires minimaux sont adaptés chaque début d’année à l’indice suisse
 des prix à la consommation (base : novembre de l’année précédente ; indice
 100 : décembre 1982).
+3 Les alinéas 1 et 2 restent applicables pour les rapports de travail exclus du
+« Champ d’application quant aux personnes » selon l’article 2 de
+l’ordonnance fédérale du 20 octobre 2010 sur le contrat-type de travail pour
+les travailleurs de l’économie domestique (ci-après : l’ordonnance
+fédérale).
+4 Pour les rapports de travail entrant dans le « Champ d’application quant
+aux personnes » selon l’article 2 de l’ordonnance fédérale :
+a) les alinéas 1 et 2 sont suspendus jusqu’au 31 décembre 2016 ;
+b) l’ordonnance fédérale est applicable.
 Art. 13
 
 Prestations en nature
@@ -289,15 +279,29 @@ Prestations en nature
 
 blanchissage.
 2…
-3
-
-Lorsque des prestations en nature sont octroyées par l’employeur au
+3 Lorsque des prestations en nature sont octroyées par l’employeur au
 travailleur, celles-ci doivent être portées en déduction du salaire mensuel
 fixé selon l’article 12 al. 1. Les parties se réfèrent à l’Annexe 1 du présent
 arrêté, fondée sur les normes de l’AVS, pour calculer le montant de la
 déduction et le salaire qui en résulte.
+4 Les alinéas 1 et 3 restent applicables pour les rapports de travail exclus du
+« Champ d’application quant aux personnes » selon l’article 2 de
+l’ordonnance fédérale.
+6
+
+Contrat-type de travail pour les collaborateurs du service de maison – A
+
+222.5.91
+
+5 Pour les rapports de travail entrant dans le « Champ d’application quant
+
+aux personnes » selon l’article 2 de l’ordonnance fédérale :
+a) les alinéas 1 et 3 sont suspendus jusqu’au 31 décembre 2016 ;
+b) l’ordonnance fédérale est applicable.
 Art. 14
+
 Salaire en cas d’incapacité de travail (art. 324a CO)
+
 Si le collaborateur est empêché de travailler au sens de l’article 324 a CO,
 l’employeur est tenu de verser le salaire dans les limites suivantes :
 a) trois semaines au cours de la première année de service ;
@@ -307,13 +311,6 @@ d) trois mois après cinq ans de service ;
 e) un mois supplémentaire après chaque nouvelle période de cinq ans de
 service, à concurrence d’une durée totale de versement du salaire de six
 mois.
-
-6
-
-Contrat-type de travail pour les collaborateurs du service de maison – A
-
-222.5.91
-
 SECTION V
 Obligations diverses
 Art. 15
@@ -339,7 +336,13 @@ dispose des installations sanitaires appropriées.
 cause de maladie, d’accident, de grossesse ou d’accouchement, l’employeur
 lui accorde les secours et soins médicaux nécessaires aussi longtemps qu’il
 est tenu de lui garantir le paiement du salaire.
+7
+
+Contrat-type de travail pour les collaborateurs du service de maison – A
+
 Art. 17
+
+222.5.91
 
 Assurances sociales
 
@@ -356,13 +359,6 @@ a) que le collaborateur s’assure pour les soins médico-pharmaceutiques et
 l’hospitalisation, conformément au droit cantonal ;
 b) que les demandes d’allocations familiales parviennent en temps utile à
 la caisse compétente.
-
-7
-
-Contrat-type de travail pour les collaborateurs du service de maison – A
-
-222.5.91
-
 SECTION VI
 Fin du contrat
 A. Conditions
@@ -381,26 +377,6 @@ a) un mois si le contrat a duré moins d’une année ;
 b) deux mois si le contrat a duré moins de cinq ans ;
 c) trois mois si le contrat a duré moins de dix ans ;
 d) quatre mois en cas de durée supérieure du contrat.
-B. Effets de la résiliation
-Art. 20
-
-Obligations générales
-
-1 Il est rappelé qu’avec la fin du contrat, toutes les créances en découlant
-
-deviennent exigibles conformément à l’article 339 CO.
-2 Une fois le contrat dénoncé, l’employeur doit accorder au collaborateur le
-
-temps nécessaire en vue de la recherche d’un emploi.
-3 L’employeur est tenu de délivrer un certificat portant sur la nature et la
-
-durée des rapports de travail, ainsi que sur la qualité du travail et la
-conduite du collaborateur. A la demande de ce dernier, le certificat ne porte
-que sur la nature et la durée des rapports de travail.
-Art. 21
-Indemnité pour longs rapports de service (art. 339c CO)
-L’indemnité pour longs rapports de service se détermine sur la base du
-barème cité en annexe.
 
 8
 
@@ -408,6 +384,21 @@ Contrat-type de travail pour les collaborateurs du service de maison – A
 
 222.5.91
 
+B. Effets de la résiliation
+Art. 20
+Obligations générales
+1 Il est rappelé qu’avec la fin du contrat, toutes les créances en découlant
+deviennent exigibles conformément à l’article 339 CO.
+2 Une fois le contrat dénoncé, l’employeur doit accorder au collaborateur le
+temps nécessaire en vue de la recherche d’un emploi.
+3 L’employeur est tenu de délivrer un certificat portant sur la nature et la
+durée des rapports de travail, ainsi que sur la qualité du travail et la
+conduite du collaborateur. A la demande de ce dernier, le certificat ne porte
+que sur la nature et la durée des rapports de travail.
+Art. 21
+Indemnité pour longs rapports de service (art. 339c CO)
+L’indemnité pour longs rapports de service se détermine sur la base du
+barème cité en annexe.
 SECTION VII
 Des contrats spéciaux
 A. Collaborateurs à temps partiel
@@ -419,61 +410,72 @@ d’un ou plusieurs employeurs.
 2 Toutefois, le collaborateur qui travaille au moins dix heures par semaine
 pour le même employeur est soumis aux dispositions générales du CTT,
 pour cette part de son activité. L’article 23 demeure réservé.
+3 Les alinéas 1 et 2 restent applicables pour les rapports de travail exclus du
+« Champ d’application quant aux personnes » selon l’article 2 de
+l’ordonnance fédérale ainsi que pour les rapports de travail entrant dans le
+« Champ d’application quant aux personnes » selon l’article 2 de
+l’ordonnance fédérale mais n’atteignant pas cinq heures en moyenne par
+semaine auprès du même employeur.
+4 Pour les rapports de travail entrant dans le « Champ d’application quant
+aux personnes » selon l’article 2 de l’ordonnance fédérale et atteignant au
+moins cinq heures en moyenne par semaine auprès du même employeur :
+a) les alinéas 1 et 2 sont suspendus jusqu’au 31 décembre 2016 ;
+
+9
+
+Contrat-type de travail pour les collaborateurs du service de maison – A
+
+222.5.91
+
+b) l’ordonnance fédérale est applicable.
 Art. 23
-
 Durée du travail
-
 1 Le collaborateur ne peut s’engager à travailler plus de neuf heures par
-
 jour.
 2 Le temps de travail accompli, cas échéant, dans une autre profession est
-
 imputé également sur la durée journalière maximale susmentionnée.
 Art. 24
+
 Salaire minimal
+
 Pour l’ensemble du territoire cantonal, le salaire minimal brut est fixé à
 18 fr. 30 l'heure.
 Art. 25
+
 Salaire afférent aux vacances
+
 Pour chaque heure de travail, l’employeur verse un supplément de 8,33%
 du salaire brut lorsque le collaborateur a droit à quatre semaines de
 vacances, et de 10,64% en cas de droit à cinq semaines de vacances.
 B. Jeunes gens au pair
 Art. 26
-
 Définition
-
 Sont soumis aux dispositions dérogatoires ci-dessous les jeunes gens et les
 jeunes filles, âgés de 18 ans au minimum et de 30 ans au plus, qui
 s’engagent dans un ménage privé, contre nourriture, logement, blanchissage
 et argent de poche, en qualité de jeunes gens ou jeunes filles au pair, de
 stagiaires ou de volontaires, dans l’intention de perfectionner leurs
 connaissances linguistiques ou d’acquérir une formation.
-
-9
-
-Contrat-type de travail pour les collaborateurs du service de maison – A
-
 Art. 27
-
-222.5.91
-
 Durée du travail
-
 La durée du travail ne doit pas excéder 5 heures par jour et 30 heures par
 semaine.
 Art. 28
-
 Salaire
-
 1 L’argent de poche s’élève au moins à :
-
 a) 735 francs par mois jusqu’à l’âge de 20 ans ;
 b) 925 francs par mois après 20 ans.
 2 Si, exceptionnellement, l’employeur n’accorde pas de prestations en
 nature, celles-ci sont remplacées par une indemnité forfaitaire mensuelle
 fixée selon les normes de l’AVS.
+
+10
+
+Contrat-type de travail pour les collaborateurs du service de maison – A
+
 Art. 29
+
+222.5.91
 
 Formation
 
@@ -486,7 +488,6 @@ temps libre nécessaire pour suivre les cours et les préparer.
 C. Jeunes volontaires
 Art. 30
 1 Sont soumis aux dispositions dérogatoires des articles 26 à 28 CTT, les
-
 volontaires âgées de 15 ans à 17 ans révolus et libérées de la scolarité
 obligatoire, qui, dans un but de formation générale, s’engagent dans un
 ménage privé pour apprendre la langue parlée et s’adapter à la manière de
@@ -501,24 +502,28 @@ c) L’autorisation pour les sorties du soir est convenue à l’avance entre
 l’employeur et les parents de la volontaire.
 d) Les jeunes gens de moins de 16 ans révolus ne peuvent être affectés à
 un travail supplémentaire.
-
-10
-
-Contrat-type de travail pour les collaborateurs du service de maison – A
-
-222.5.91
-
 SECTION VIII
 Dispositions finales
 Art. 31
+
 Droit transitoire
-1 Le présent CTT s’applique aux contrats en cours dès son entrée en
+
+1
+
+Le présent CTT s’applique aux contrats en cours dès son entrée en
 vigueur.
 2 Les employeurs sont tenus d’adapter les anciens contrats, moins
 favorables, aux prescriptions relatives à la durée du travail et aux normes
 minimales de salaire, dans les douze mois qui suivent l’entrée en vigueur
 du CTT.
+
+11
+
+Contrat-type de travail pour les collaborateurs du service de maison – A
+
 Art. 32
+
+222.5.91
 
 Surveillance
 
@@ -526,7 +531,6 @@ Surveillance
 
 salaires, et informe les organisations concernées.
 2 Il veille à la publication des normes minimales de salaire, ainsi que des
-
 taux d’indemnisation forfaitaire des prestations en nature.
 Art. 33
 
@@ -540,10 +544,18 @@ promulgué le 7 mai 1973.
 3 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
 imprimé en livrets.
 
+12
+
+Contrat-type de travail pour les collaborateurs du service de maison – A
+
+222.5.91
+
 Annexe I
 du contrat-type de travail pour les collaborateurs du
 service de maison – Estimation des prestations en nature
-(art. 13 et 28 du contrat-type de travail ; art. 11 du règlement sur l'AVS)
+(art. 13 et 28 du contrat-type de travail ; art. 7 de l’ordonnance fédérale du
+20 octobre 2010 sur le contrat-type de travail pour les travailleurs de
+l’économie domestique ; art. 11 du règlement sur l’AVS)
 Taux
 
 Montant
@@ -571,12 +583,6 @@ Repas de midi
 10.–
 
 300.–
-
-11
-
-Contrat-type de travail pour les collaborateurs du service de maison – A
-
-222.5.91
 
 Repas du soir
 
@@ -611,7 +617,7 @@ Nourriture et logement
 Les prestations d'un autre genre sont estimées selon les normes de l'impôt
 fédéral direct.
 
-12
+13
 
 Contrat-type de travail pour les collaborateurs du service de maison – A
 
@@ -690,10 +696,9 @@ Age
 6,0 7,0 7,0 7,0 7,0 7,0 8,0 8,0 8,0 8,0 8,0 8,0 8,0 8,0
 7,0 7,0 7,0 7,0 8,0 8,0 8,0 8,0 8,0 8,0 8,0 8,0 8,0
 
-13
+14
 
 Contrat-type de travail pour les collaborateurs du service de maison – A
-
 Années
 de service
 
@@ -705,4 +710,4 @@ Age
 
 7,0 8,0 8,0 8,0 8,0 8,0 8,0 8,0 8,0 8,0 8,0 8,0
 
-14
+15
