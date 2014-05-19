@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/187"
 title: "Ordonnance du 2 avril 2014 instituant des mesures visant à empêcher le contournement de sanctions internationales en lien avec la situation en Ukraine"
 lang: "fr"
-version: "2014-05-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/187/20140502/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-187-20140502-fr-pdf-a.pdf"
+version: "2014-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/187/20140520/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-187-20140520-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 instituant des mesures visant à empêcher le contournement
 de sanctions internationales en lien avec
 la situation en Ukraine
-du 2 avril 2014 (Etat le 2 mai 2014)
+du 2 avril 2014 (Etat le 20 mai 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -111,10 +111,9 @@ par les mesures financières
 
 3
 
-Cette annexe et ses mod. ne sont publiées ni au RO ni au RS (voir RO 2014 1003).
-Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36,
-3003 Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique économique
-extérieure > Sanctions/Embargos.
+Cette annexe et ses mod. ne sont publiées ni au RO ni au RS (voir RO 2014 1003 1213).
+Commande: SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne. Téléchargement:
+www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
 
 3
 
