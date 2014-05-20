@@ -4,8 +4,8 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Protocollo facoltativo del 25 maggio 2000 alla Convenzione sui diritti del fanciullo relativo alla partecipazione di fanciulli a conflitti armati"
 lang: "it"
-version: "2012-10-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20121031/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20121031-it-pdf-a.pdf"
+version: "2014-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20140521/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20140521-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 12 giugno 20022
 Ratificato con strumenti di ratifica depositati dalla Svizzera il 26 giugno 2002
 Entrato in vigore per la Svizzera il 26 luglio 2002
 
-(Stato 31 ottobre 2012)
+(Stato 21 maggio 2014)
 
 Gli Stati parte al presente Protocollo,
 incoraggiati dal grande sostegno raccolto dalla Convenzione sui diritti del fanciullo3,
@@ -60,7 +60,7 @@ RS 0.312.1
 
 0.107.1
 
-Diritto dell’uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 convinti del fatto che l’adozione di un protocollo facoltativo relativo alla Convenzione che aumenti l’età minima di un eventuale arruolamento nelle forze armate e
 della partecipazione alle ostilità contribuirà in maniera effettiva all’attuazione del
@@ -106,8 +106,7 @@ hanno convenuto quanto segue:
 RS 0.822.728.2
 RS 0.120
 
-Partecipazione di fanciulli a conflitti armati.
-Prot. facoltativo alla Conv. sui diritti del fanciullo
+Partecipazione di fanciulli a conflitti armati. Prot. facoltativo
 
 0.107.1
 
@@ -158,7 +157,7 @@ scuole gestite o poste sotto il controllo delle forze armate degli Stati parte, 
 
 0.107.1
 
-Diritto dell’uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 Art. 4
 1. I gruppi armati distinti dalle forze armate di uno Stato non dovrebbero in nessuna
@@ -197,8 +196,7 @@ fondo volontario istituito conformemente alle regole definite dall’Assemblea g
 
 4
 
-Partecipazione di fanciulli a conflitti armati.
-Prot. facoltativo alla Conv. sui diritti del fanciullo
+Partecipazione di fanciulli a conflitti armati. Prot. facoltativo
 
 0.107.1
 
@@ -237,7 +235,7 @@ conflitto armato, questa diventerà effettiva soltanto alla fine del conflitto.
 
 0.107.1
 
-Diritto dell’uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 2. La denuncia non libera lo Stato parte dai suoi obblighi in virtù del presente Protocollo nei confronti di qualsiasi atto compiuto prima della data in cui la denuncia
 diventa effettiva. La denuncia non compromette inoltre in nessun modo l’ulteriore
@@ -272,10 +270,9 @@ gli Stati che hanno firmato la Convenzione.
 
 0.107.1
 
-Partecipazione di fanciulli a conflitti armati.
-Prot. facoltativo alla Conv. sui diritti del fanciullo
+Partecipazione di fanciulli a conflitti armati. Prot. facoltativo
 
-Campo d’applicazione il 31 ottobre 20127
+Campo d’applicazione il 21 maggio 20147
 Stati partecipanti
 
 Ratifica
@@ -296,7 +293,7 @@ Azerbaigian*
 Bahrein*
 Bangladesh*
 Belarus*
-Belgio* b
+Belgio* a
 Belize*
 Benin*
 Bhutan*
@@ -308,6 +305,7 @@ Bulgaria*
 Burkina Faso*
 Burundi*
 Cambogia*
+Camerun*
 Canada*
 Capo Verde*
 Ceca, Repubblica*
@@ -317,8 +315,6 @@ Cina*
 Hong Kong
 Macao
 Cipro* **
-Colombia*
-Congo (Brazzaville)*
 
 24 settembre
 9 dicembre
@@ -346,6 +342,7 @@ Congo (Brazzaville)*
 6 luglio
 24 giugno
 16 luglio
+4 febbraio
 7 luglio
 10 maggio
 30 novembre
@@ -355,8 +352,6 @@ Congo (Brazzaville)*
 20 febbraio
 20 febbraio
 2 luglio
-25 maggio
-24 settembre
 
 7
 
@@ -388,6 +383,7 @@ Entrata in vigore
 2007
 2008
 2004
+2013
 2000
 2002 A
 2001
@@ -397,8 +393,6 @@ Entrata in vigore
 2008
 2008
 2010
-2005
-2010 A
 
 24 ottobre
 9 gennaio
@@ -426,6 +420,7 @@ Entrata in vigore
 5 agosto
 24 luglio
 16 agosto
+4 marzo
 12 febbraio
 10 giugno
 12 febbraio
@@ -435,8 +430,6 @@ Entrata in vigore
 20 marzo
 20 marzo
 2 agosto
-25 giugno
-24 ottobre
 
 2003
 2009
@@ -464,6 +457,7 @@ Entrata in vigore
 2007
 2008
 2004
+2013
 2002
 2002
 2002
@@ -473,11 +467,9 @@ Entrata in vigore
 2008
 2008
 2010
-2005
-2010
 
 RU 2002 3579, 2003 2494, 2004 3879, 2005 3561, 2006 593, 2007 419 4669, 2008 4045,
-2009 1291, 2010 4523, 2012 405 e 6031.
+2009 1291, 2010 4523, 2012 405 6031 e 2014 1313.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -485,7 +477,7 @@ DFAE (www.dfae.admin.ch/trattati).
 
 0.107.1
 
-Diritto dell’uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 Stati partecipanti
 
@@ -495,6 +487,8 @@ Successione (S)
 
 Entrata in vigore
 
+Colombia*
+Congo (Brazzaville)*
 Congo (Kinshasa)*
 Corea (Sud)*
 Costa d’Avorio*
@@ -509,6 +503,8 @@ Ecuador*
 Egitto*
 El Salvador*
 Eritrea*
+Estonia*
+Etiopia*
 Filippine*
 Finlandia* **
 Francia*
@@ -533,13 +529,10 @@ Israele*
 Italia*
 Kazakistan*
 Kenya*
-Kirghizistan*
-Kuwait*
-Laos*
-Lesotho*
-Lettonia*
-Libia*
 
+25 maggio
+2005
+24 settembre 2010 A
 11 novembre 2001
 24 settembre 2004
 12 marzo
@@ -564,6 +557,10 @@ Libia*
 2002
 16 febbraio
 2005 A
+12 febbraio
+2014
+14 maggio
+2014
 26 agosto
 2003
 10 aprile
@@ -607,16 +604,9 @@ Libia*
 2003
 28 gennaio
 2002
-13 agosto
-2003 A
-26 agosto
-2004 A
-20 settembre 2006 A
-24 settembre 2003
-19 dicembre 2005
-29 ottobre
-2004 A
 
+25 giugno
+24 ottobre
 12 febbraio
 24 ottobre
 12 aprile
@@ -631,6 +621,8 @@ Libia*
 6 marzo
 18 maggio
 16 marzo
+12 marzo
+14 giugno
 26 settembre
 10 maggio
 5 marzo
@@ -655,15 +647,11 @@ Libia*
 9 giugno
 10 maggio
 12 febbraio
-13 settembre
-26 settembre
-20 ottobre
-24 ottobre
-19 gennaio
-28 novembre
 
 8
 
+2005
+2010
 2002
 2004
 2012
@@ -678,6 +666,8 @@ Libia*
 2007
 2002
 2005
+2014
+2014
 2003
 2002
 2003
@@ -702,17 +692,10 @@ Libia*
 2002
 2003
 2002
-2003
-2004
-2006
-2003
-2006
-2004
 
 0.107.1
 
-Partecipazione di fanciulli a conflitti armati.
-Prot. facoltativo alla Conv. sui diritti del fanciullo
+Partecipazione di fanciulli a conflitti armati. Prot. facoltativo
 
 Stati partecipanti
 
@@ -720,6 +703,12 @@ Ratifica
 Adesione (A)
 Successione (S)
 
+Kirghizistan*
+Kuwait*
+Laos*
+Lesotho*
+Lettonia*
+Libia*
 Liechtenstein*
 Lituania*
 Lussemburgo*
@@ -747,6 +736,7 @@ Norvegia* **
 Nuova Zelanda* b
 Oman*
 Paesi Bassi*
+Palestina*
 Panama*
 Paraguay*
 Perù*
@@ -754,16 +744,14 @@ Polonia* **
 Portogallo*
 Qatar*
 Regno Unito* **
-Romania*
-Ruanda*
-Russia*
-Saint Vincent e Grenadine*
-San Marino*
-Santa Sede*
-Seicelle*
-Senegal*
-Serbia*
+Jersey
 
+13 agosto
+26 agosto
+20 settembre
+24 settembre
+19 dicembre
+29 ottobre
 4 febbraio
 20 febbraio
 4 agosto
@@ -791,6 +779,7 @@ Serbia*
 12 novembre
 17 settembre
 24 settembre
+7 aprile
 8 agosto
 27 settembre
 8 maggio
@@ -798,18 +787,16 @@ Serbia*
 19 agosto
 25 luglio
 24 giugno
-10 novembre
-23 aprile
-24 settembre
-29 marzo
-26 settembre
-24 ottobre
-10 agosto
-3 marzo
-31 gennaio
+29 aprile
 
 Entrata in vigore
 
+2003 A
+2004 A
+2006 A
+2003
+2005
+2004 A
 2005
 2003
 2004
@@ -837,6 +824,7 @@ Entrata in vigore
 2001
 2004 A
 2009
+2014 A
 2001
 2002
 2002
@@ -844,16 +832,14 @@ Entrata in vigore
 2003
 2002 A
 2003
-2001
-2002 A
-2008
-2011 A
-2011
-2001
-2010
-2004
-2003
+2014
 
+13 settembre
+26 settembre
+20 ottobre
+24 ottobre
+19 gennaio
+28 novembre
 4 marzo
 20 marzo
 4 settembre
@@ -881,6 +867,7 @@ Entrata in vigore
 12 febbraio
 17 ottobre
 24 ottobre
+7 maggio
 12 febbraio
 27 ottobre
 8 giugno
@@ -888,16 +875,14 @@ Entrata in vigore
 19 settembre
 25 agosto
 24 luglio
-12 febbraio
-23 maggio
-24 ottobre
 29 aprile
-26 ottobre
-12 febbraio
-10 settembre
-3 aprile
-28 febbraio
 
+2003
+2004
+2006
+2003
+2006
+2004
 2005
 2003
 2004
@@ -925,6 +910,7 @@ Entrata in vigore
 2002
 2004
 2009
+2014
 2002
 2002
 2002
@@ -932,20 +918,13 @@ Entrata in vigore
 2003
 2002
 2003
-2002
-2002
-2008
-2011
-2011
-2002
-2010
-2004
-2003
+2014
+
 9
 
 0.107.1
 
-Diritto dell’uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 Stati partecipanti
 
@@ -953,6 +932,16 @@ Ratifica
 Adesione (A)
 Successione (S)
 
+Romania*
+Ruanda*
+Russia*
+Saint Vincent e Grenadine*
+San Marino*
+Santa Lucia*
+Santa Sede*
+Seicelle*
+Senegal*
+Serbia*
 Sierra Leone*
 Singapore*
 Siria*
@@ -982,8 +971,17 @@ Uzbekistan*
 Vanuatu*
 Venezuela*
 Vietnam*
-Yemen*
 
+10 novembre
+23 aprile
+24 settembre
+29 marzo
+26 settembre
+15 gennaio
+24 ottobre
+10 agosto
+3 marzo
+31 gennaio
 15 maggio
 11 dicembre
 17 ottobre
@@ -1013,18 +1011,21 @@ Yemen*
 26 settembre
 23 settembre
 20 dicembre
-2 marzo
-
-*
-**
-
-a
-b
 
 10
 
 Entrata in vigore
 
+2001
+2002 A
+2008
+2011 A
+2011
+2014
+2001
+2010
+2004
+2003
 2002
 2008
 2003 A
@@ -1054,8 +1055,17 @@ Entrata in vigore
 2007
 2003
 2001
-2007 A
 
+12 febbraio
+23 maggio
+24 ottobre
+29 aprile
+26 ottobre
+15 febbraio
+12 febbraio
+10 settembre
+3 aprile
+28 febbraio
 15 giugno
 11 gennaio
 17 novembre
@@ -1085,8 +1095,17 @@ Entrata in vigore
 26 ottobre
 23 ottobre
 12 febbraio
-2 aprile
 
+2002
+2002
+2008
+2011
+2011
+2014
+2002
+2010
+2004
+2003
 2002
 2009
 2003
@@ -1116,25 +1135,52 @@ Entrata in vigore
 2007
 2003
 2002
+
+0.107.1
+
+Partecipazione di fanciulli a conflitti armati. Prot. facoltativo
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Successione (S)
+
+Yemen*
+Zimbabwe*
+
+2 marzo
+22 maggio
+
+*
+**
+
+a
+b
+
+Entrata in vigore
+
+2007 A
+2013 A
+
+2 aprile
+22 giugno
+
 2007
+2013
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU, eccetto quelle della
-Svizzera.
-Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
-delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto quelle della
+Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet
+dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
+Berna.
 La firma é effettuata per il Regno del Belgio. Questa impegna pure la comunità francese,
 fiamminga e germanofona.
 La presente accettazione non s’applicherà a Tokelau che a far data dal momento in cui il
 Governo neozelandese a tal proposito avrà depositato una dichiarazione presso il
 depositario.
-
-Partecipazione di fanciulli a conflitti armati.
-Prot. facoltativo alla Conv. sui diritti del fanciullo
-
-0.107.1
 
 Riserve e dichiarazioni
 Svizzera8
@@ -1152,4 +1198,4 @@ Art. 1 cpv. 3 del DF del 12 giug. 2002 (RU 2002 3578).
 
 12
 
-Diritto dell’uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali

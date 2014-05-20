@@ -4,8 +4,8 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Fakultativprotokoll vom 25. Mai 2000 zum Übereinkommen über die Rechte des Kindes betreffend die Beteiligung von Kindern an bewaffneten Konflikten"
 lang: "de"
-version: "2012-10-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20121031/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20121031-de-pdf-a.pdf"
+version: "2014-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20140521/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20140521-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 12. Juni 20022
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Juni 2002
 In Kraft getreten für die Schweiz am 26. Juli 2002
 
-(Stand am 31. Oktober 2012)
+(Stand am 21. Mai 2014)
 
 Die Vertragsstaaten dieses Protokolls,
 ermutigt durch die überwältigende Unterstützung für das Übereinkommen über die
@@ -103,8 +103,7 @@ eingedenk der Notwendigkeit, die wirtschaftlichen, sozialen und politischen Ursa
 SR 0.822.728.2
 SR 0.120
 
-Beteiligung von Kindern an bewaffneten Konflikten.
-Fakultativprot. zum Übereink. über die Rechte des Kindes
+Beteiligung von Kindern an bewaffneten Konflikten. Fakultativprotokoll
 
 0.107.1
 
@@ -154,14 +153,14 @@ d)
 die Person vor Aufnahme in den staatlichen Militärdienst einen verlässlichen
 Altersnachweis erbringt.
 
+4. Jeder Vertragsstaat kann seine Erklärung jederzeit verschärfen, indem er eine
+entsprechende Notifikation an den Generalsekretär der Vereinten Nationen richtet,
 3
 
 0.107.1
 
 Menschenrechte und Grundfreiheiten
 
-4. Jeder Vertragsstaat kann seine Erklärung jederzeit verschärfen, indem er eine
-entsprechende Notifikation an den Generalsekretär der Vereinten Nationen richtet,
 der alle Vertragsstaaten davon in Kenntnis setzt. Die Notifikation wird mit dem Tag
 ihres Eingangs beim Generalsekretär wirksam.
 5. Die in Absatz 1 vorgesehene Verpflichtung zur Anhebung des Mindestalters gilt
@@ -196,8 +195,7 @@ physischen und psychischen Genesung und ihrer sozialen Wiedereingliederung.
 
 4
 
-Beteiligung von Kindern an bewaffneten Konflikten.
-Fakultativprot. zum Übereink. über die Rechte des Kindes
+Beteiligung von Kindern an bewaffneten Konflikten. Fakultativprotokoll
 
 0.107.1
 
@@ -269,8 +267,7 @@ Bestimmungen dieses Protokolls und alle früher von ihnen angenommenen Änderung
 
 6
 
-Beteiligung von Kindern an bewaffneten Konflikten.
-Fakultativprot. zum Übereink. über die Rechte des Kindes
+Beteiligung von Kindern an bewaffneten Konflikten. Fakultativprotokoll
 
 0.107.1
 
@@ -289,7 +286,7 @@ beglaubigte Abschriften dieses Protokolls.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 31. Oktober 20128
+Geltungsbereich am 21. Mai 20148
 Vertragsstaaten
 
 Ratifikation
@@ -307,11 +304,12 @@ Angola*
 Argentinien*
 Armenien*
 Aserbaidschan*
+Äthiopien*
 Australien*
 Bahrain*
 Bangladesch*
 Belarus*
-Belgien*
+Belgien* a
 Belize*
 Benin*
 Bolivien*
@@ -332,10 +330,6 @@ Dänemark*
 Färöer
 Grönland
 Deutschland* **
-Dominica*
-Dschibuti*
-Ecuador*
-El Salvador*
 
 24. September 2003 B
 6. Februar
@@ -351,6 +345,8 @@ El Salvador*
 30. September 2005
 3. Juli
 2002
+14. Mai
+2014
 26. September 2006
 21. September 2004 B
 6. September 2000
@@ -394,13 +390,6 @@ El Salvador*
 23. Oktober
 2004
 13. Dezember 2004
-20. September 2002 B
-27. April
-2011
-7. Juni
-2004
-18. April
-2002
 
 24. Oktober
 2003
@@ -419,6 +408,8 @@ El Salvador*
 2005
 3. August
 2002
+14. Juni
+2014
 26. Oktober
 2006
 21. Oktober
@@ -464,26 +455,19 @@ El Salvador*
 23. November 2004
 13. Januar
 2005
-20. Oktober
-2002
-27. Mai
-2011
-7. Juli
-2004
-18. Mai
-2002
 
 8
 
 8
 
-AS 2002 3585, 2003 2494, 2004 3879, 2005 3561, 2006 593, 2007 419 4669, 2008 4045,
-2009 1291, 2010 4523, 2012 405 und 2012 6031. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2002 3579, 2003 2494, 2004 3879, 2005 3561, 2006 593, 2007 419 4669, 2008 4045,
+2009 1291, 2010 4523, 2012 405 6031 und 2014 1313.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
+
+Beteiligung von Kindern an bewaffneten Konflikten. Fakultativprotokoll
 
 0.107.1
-
-Beteiligung von Kindern an bewaffneten Konflikten.
-Fakultativprot. zum Übereink. über die Rechte des Kindes
 
 Vertragsstaaten
 
@@ -493,7 +477,12 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Dominica*
+Dschibuti*
+Ecuador*
+El Salvador*
 Eritrea*
+Estland*
 Finnland* **
 Frankreich*
 Gabun*
@@ -516,6 +505,7 @@ Japan*
 Jemen*
 Jordanien*
 Kambodscha*
+Kamerun*
 Kanada*
 Kap Verde*
 Kasachstan*
@@ -529,16 +519,18 @@ Korea (Süd-)*
 Kroatien*
 Kuba*
 Kuwait*
-Laos*
-Lesotho*
-Lettland*
-Libyen*
-Liechtenstein*
-Litauen*
-Luxemburg*
 
+20. September 2002 B
+27. April
+2011
+7. Juni
+2004
+18. April
+2002
 16. Februar
 2005 B
+12. Februar
+2014
 10. April
 2002
 5. Februar
@@ -579,6 +571,8 @@ Luxemburg*
 2007
 16. Juli
 2004
+4. Februar
+2013
 7. Juli
 2000
 10. Mai
@@ -601,20 +595,19 @@ Luxemburg*
 2007
 26. August
 2004 B
-20. September 2006 B
-24. September 2003
-19. Dezember 2005
-29. Oktober
-2004 B
-4. Februar
-2005
-20. Februar
-2003
-4. August
-2004
 
+20. Oktober
+2002
+27. Mai
+2011
+7. Juli
+2004
+18. Mai
+2002
 16. März
 2005
+12. März
+2014
 10. Mai
 2002
 5. März
@@ -652,6 +645,8 @@ Luxemburg*
 2007
 16. August
 2004
+4. März
+2013
 12. Februar
 2002
 10. Juni
@@ -675,18 +670,7 @@ Luxemburg*
 9. März
 2007
 26. September 2004
-20. Oktober
-2006
-24. Oktober
-2003
-19. Januar
-2006
-28. November 2004
-4. März
-2005
-20. März
-2003
-4. September 2004
+
 9
 
 0.107.1
@@ -701,6 +685,13 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Laos*
+Lesotho*
+Lettland*
+Libyen*
+Liechtenstein*
+Litauen*
+Luxemburg*
 Madagaskar*
 Malawi*
 Malaysia*
@@ -726,6 +717,7 @@ Nigeria*
 Norwegen* **
 Oman*
 Österreich*
+Palästina*
 Panama*
 Paraguay*
 Peru*
@@ -735,16 +727,18 @@ Portugal*
 Ruanda*
 Rumänien*
 Russland*
-San Marino*
-Saudi-Arabien*
-Schweden* **
-Schweiz*
-Senegal*
-Serbien*
-Seychellen*
-Sierra Leone*
-Singapur*
 
+20. September 2006 B
+24. September 2003
+19. Dezember 2005
+29. Oktober
+2004 B
+4. Februar
+2005
+20. Februar
+2003
+4. August
+2004
 22. September 2004
 21. September 2010
 12. April
@@ -786,6 +780,8 @@ Singapur*
 17. September 2004 B
 1. Februar
 2002
+7. April
+2014 B
 8. August
 2001
 27. September 2002
@@ -801,23 +797,19 @@ Singapur*
 2002 B
 10. November 2001
 24. September 2008
-26. September 2011
-10. Juni
-2011 B
-20. Februar
-2003
-26. Juni
-2002
-3. März
-2004
-31. Januar
-2003
-10. August
-2010
-15. Mai
-2002
-11. Dezember 2008
 
+20. Oktober
+2006
+24. Oktober
+2003
+19. Januar
+2006
+28. November 2004
+4. März
+2005
+20. März
+2003
+4. September 2004
 22. Oktober
 2004
 21. Oktober
@@ -866,6 +858,8 @@ Singapur*
 2004
 12. Februar
 2002
+7. Mai
+2014
 12. Februar
 2002
 27. Oktober
@@ -882,30 +876,12 @@ Singapur*
 2002
 24. Oktober
 2008
-26. Oktober
-2011
-10. Juli
-2011
-20. März
-2003
-26. Juli
-2002
-3. April
-2004
-28. Februar
-2003
-10. September 2010
-15. Juni
-2002
-11. Januar
-2009
 
 10
 
-0.107.1
+Beteiligung von Kindern an bewaffneten Konflikten. Fakultativprotokoll
 
-Beteiligung von Kindern an bewaffneten Konflikten.
-Fakultativprot. zum Übereink. über die Rechte des Kindes
+0.107.1
 
 Vertragsstaaten
 
@@ -915,10 +891,21 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+San Marino*
+Saudi-Arabien*
+Schweden* **
+Schweiz*
+Senegal*
+Serbien*
+Seychellen*
+Sierra Leone*
+Simbabwe*
+Singapur*
 Slowakei*
 Slowenien*
 Spanien* **
 Sri Lanka*
+St. Lucia*
 St. Vincent und die Grenadinen*
 Sudan*
 Südafrika*
@@ -943,15 +930,34 @@ Vanuatu*
 Venezuela*
 Vereinigte Staaten*
 Vereinigtes Königreich* **
-Vietnam*
-Zypern* **
+Jersey
 
+26. September 2011
+10. Juni
+2011 B
+20. Februar
+2003
+26. Juni
+2002
+3. März
+2004
+31. Januar
+2003
+10. August
+2010
+15. Mai
+2002
+22. Mai
+2013 B
+11. Dezember 2008
 7. Juli
 2006
 23. September 2004
 8. März
 2002
 8. September 2000
+15. Januar
+2014
 29. März
 2011 B
 26. Juli
@@ -990,10 +996,28 @@ Zypern* **
 23. Dezember 2002
 24. Juni
 2003
-20. Dezember 2001
-2. Juli
-2010
+29. April
+2014
 
+26. Oktober
+2011
+10. Juli
+2011
+20. März
+2003
+26. Juli
+2002
+3. April
+2004
+28. Februar
+2003
+10. September 2010
+15. Juni
+2002
+22. Juni
+2013
+11. Januar
+2009
 7. August
 2006
 23. Oktober
@@ -1002,6 +1026,8 @@ Zypern* **
 2002
 12. Februar
 2002
+15. Februar
+2014
 29. April
 2011
 26. August
@@ -1044,10 +1070,32 @@ Zypern* **
 2003
 24. Juli
 2003
-12. Februar
-2002
-2. August
+29. April
+2014
+
+11
+
+0.107.1
+
+Menschenrechte und Grundfreiheiten
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Vietnam*
+Zypern* **
+
+20. Dezember 2001
+2. Juli
 2010
+
+12. Februar
+2. August
 
 *
 **
@@ -1056,23 +1104,20 @@ a
 
 b
 
+2002
+2010
+
 Vorbehalte und Erklärungen.
 Einwendungen
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
+mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
+Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Diese Unterzeichnung wird für das Königreich Belgien vorgenommen; sie bindet
 gleichermassen die französischsprachige, die flämischsprachige und die deutschsprachige
 Gemeinschaft.
 Für Tokelau wird diese Annahme erst dann gelten, wenn die neuseeländische Regierung
 beim Depositar eine diesbezügliche Erklärung hinterlegt hat.
-
-11
-
-0.107.1
-
-Menschenrechte und Grundfreiheiten
 
 Vorbehalte und Erklärungen
 Schweiz9
