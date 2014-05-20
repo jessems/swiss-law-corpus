@@ -4,8 +4,8 @@ sr: "0.916.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1515_1515_1515"
 title: "Convention internationale du 6 décembre 1951 pour la protection des végétaux (avec annexe)"
 lang: "fr"
-version: "2011-05-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1515_1515_1515/20110503/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1515_1515_1515-20110503-fr-pdf-a.pdf"
+version: "2014-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1515_1515_1515/20140521/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1515_1515_1515-20140521-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,7 @@ Approuvée par l’Assemblée fédérale le 20 mars 19961
 Instrument de ratification déposé par la Suisse le 26 septembre 1996
 Entrée en vigueur pour la Suisse le 26 septembre 1996
 
-(Etat le 3
-
-mai 2011)
+(Etat le 21 mai 2014)
 
 Préambule
 Les Parties contractantes, reconnaissant l’utilité d’une coopération internationale en
@@ -51,7 +49,6 @@ sous-alinéa iv), et de l’art. V de la présente Convention; le terme «produi
 semences non visées par la définition du terme «végétaux»), ainsi que les produits
 manufacturés qui, étant donné leur nature ou celle de leur transformation, peuvent
 constituer un risque de diffusion des ennemis des végétaux et produits végétaux.
-
 RO 1997 1515; FF 1995 IV 621
 1
 RO 1997 1514
@@ -60,7 +57,7 @@ RO 1997 1514
 
 0.916.20
 
-Agriculture
+Production agricole
 
 (2) Aux fins de la présente Convention, le terme «ennemis» désigne toute forme de
 vie végétale ou animale, ainsi que tout agent pathogène, nuisible ou potentiellement
@@ -104,19 +101,17 @@ a)
 
 une organisation officielle de la protection des végétaux, principalement
 chargée:
+i) de l’inspection des végétaux sur pied, des terres cultivées (y compris les
+champs, les plantations, les pépinières et les serres) et des végétaux et
 
 RS 0.910.5
 
-Protection des végétaux
+Protection des végétaux. Conv. internationale
 
 0.916.20
 
-i)
-
-de l’inspection des végétaux sur pied, des terres cultivées (y compris les
-champs, les plantations, les pépinières et les serres) et des végétaux et
 produits végétaux emmagasinés ou en cours de transport, en vue particulièrement de signaler l’existence, l’apparition et la propagation des
-ennemis des végétaux et de lutter contre ces ennemis;
+ennemis des végétaux et de lutter contre ces ennemis,
 ii) de l’inspection des envois de végétaux et produits végétaux faisant
 l’objet d’échanges internationaux et, selon les nécessités, de l’inspection d’autres articles ou produits transportés faisant l’objet d’échanges
 internationaux dans des conditions telles qu’ils peuvent être occasionnellement les véhicules d’ennemis des végétaux et produits végétaux,
@@ -125,10 +120,10 @@ des moyens de transport de tout ordre intervenant dans les échanges
 internationaux, qu’il s’agisse de végétaux et produits végétaux ou
 d’autres produits, en vue particulièrement d’empêcher la propagation
 des ennemis des végétaux et produits végétaux au-delà des frontières
-nationales;
+nationales,
 iii) de la désinfestation ou de la désinfection des envois de végétaux et produits végétaux faisant l’objet d’échanges internationaux, ainsi que des
 conteneurs (y compris les matériaux d’emballage ou matériels de toute
-nature accompagnant les végétaux et produits végétaux), des installations d’emmagasinage et moyens de transport de tout ordre qui sont utilisés;
+nature accompagnant les végétaux et produits végétaux), des installations d’emmagasinage et moyens de transport de tout ordre qui sont utilisés,
 iv) de la délivrance de certificats concernant l’état phytosanitaire et la provenance des envois de végétaux et produits végétaux (désignés ci-après
 sous la dénomination de «certificats phytosanitaires»);
 b)
@@ -162,7 +157,7 @@ devra disposer des connaissances et des renseignements nécessaires et exercer s
 
 0.916.20
 
-Agriculture
+Production agricole
 
 b)
 
@@ -236,7 +231,7 @@ Toute Partie contractante qui interdit, conformément à sa réglementation sur
 la protection des végétaux, l’importation de végétaux ou produits végétaux
 doit publier sa décision motivée et en informer immédiatement la FAO, toute
 
-Protection des végétaux
+Protection des végétaux. Conv. internationale
 
 0.916.20
 
@@ -297,7 +292,7 @@ aura reçues (en application des par. 2 b), 2 c) et 2 d) du présent article) su
 0.916.20
 Art. VII
 
-Agriculture
+Production agricole
 
 Collaboration internationale
 
@@ -349,7 +344,7 @@ Le comité soumettra un rapport au Directeur général de la FAO qui le communi-
 
 6
 
-Protection des végétaux
+Protection des végétaux. Conv. internationale
 
 0.916.20
 
@@ -388,8 +383,8 @@ Ratification et adhésion
 (1) La présente Convention est ouverte à la signature de tous les Etats jusqu’au
 1er mai 1952, et sera ratifiée le plus tôt possible. Les instruments de ratification
 seront déposés auprès du Directeur général de la FAO qui avisera chaque Etat signataire de la date de ce dépôt.
-
-3
+(2) Les Etats qui n’ont pas signé la présente Convention seront admis à y adhérer
+dès qu’elle sera entrée en vigueur conformément à l’art. XIV. L’adhésion s’effec3
 4
 
 [RS 14 183. RO 1954 324]
@@ -399,10 +394,9 @@ seront déposés auprès du Directeur général de la FAO qui avisera chaque Eta
 
 0.916.20
 
-Agriculture
+Production agricole
 
-(2) Les Etats qui n’ont pas signé la présente Convention seront admis à y adhérer
-dès qu’elle sera entrée en vigueur conformément à l’art. XIV. L’adhésion s’effectuera par le dépôt d’un instrument d’adhésion auprès du Directeur général de la FAO
+tuera par le dépôt d’un instrument d’adhésion auprès du Directeur général de la FAO
 qui en avisera chacun des Etats signataires et adhérents.
 Art. XIII
 
@@ -444,7 +438,7 @@ notification par le Directeur général de la FAO.
 
 8
 
-Protection des végétaux
+Protection des végétaux. Conv. internationale
 
 0.916.20
 Annexe
@@ -465,7 +459,7 @@ Moyen de transport déclaré: ..................................................
 Point d’entrée déclaré: ..................................................................................................................
 Nom du produit et quantité déclarée: ............................................................................................
 nom botanique des plantes: ...........................................................................................................
-Il est certfié que les végétaux ou produits végétaux d’écrits ci-dessus ont été inspectés suivant
+Il est certifié que les végétaux ou produits végétaux d’écrits ci-dessus ont été inspectés suivant
 des procédures adaptées et estimés indemnes d’ennemis visés par la réglementation phytosanitaire et pratiquement indemnes d’autres ennemis dangereux et qu’ils sont jugés conformes à la
 réglementation phytosanitaire en vigueur dans le pays importateur.
 Traitement de désinfestation et/ou de désinfection
@@ -488,7 +482,7 @@ de l’organisation de la protection des végétaux) ni pour aucun de ses agents
 
 0.916.20
 
-Agriculture
+Production agricole
 
 Modèle de certificat phytosanitaire pour la réexportation
 Organisation de la protection des végétaux
@@ -536,9 +530,9 @@ de l’organisation de la protection des végétaux) ni pour aucun de ses agents
 
 0.916.20
 
-Protection des végétaux
+Protection des végétaux. Conv. internationale
 
-Champ d’application le 3 mai 20115
+Champ d’application le 21 mai 20145
 Etats parties
 
 Ratification
@@ -546,6 +540,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Afghanistan
 Afrique du Sud
 Albanie
 Algérie
@@ -581,6 +576,7 @@ Canada
 Cap-Vert
 Chili
 
+5 juin
 21 septembre
 29 juillet
 1er octobre
@@ -620,6 +616,7 @@ Chili
 
 Entrée en vigueur
 
+2013 A
 1956
 1999 A
 1985 A
@@ -655,6 +652,7 @@ Entrée en vigueur
 1980 A
 1952
 
+5 juin
 21 septembre
 29 juillet
 1er octobre
@@ -690,6 +688,7 @@ Entrée en vigueur
 19 mars
 3 avril
 
+2013
 1956
 1999
 1985
@@ -725,9 +724,9 @@ Entrée en vigueur
 1980
 1952
 
-RO 2007 599, 2008 41 4023 et 2011 2303
+RO 2007 599, 2008 41 4023, 2011 2303, 2014 1321.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 11
 
@@ -735,14 +734,14 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 Etats parties
 
-Agriculture
+Production agricole
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
-Chinea
+Chine a
 20 octobre
 Macao
 20 octobre
@@ -766,7 +765,7 @@ Croatie
 14 mai
 Cuba
 14 avril
-Danemarkb
+Danemark b
 13 février
 Djibouti
 25 mars
@@ -965,7 +964,7 @@ Entrée en vigueur
 
 0.916.20
 
-Protection des végétaux
+Protection des végétaux. Conv. internationale
 
 Etats parties
 
@@ -990,6 +989,7 @@ Kenya
 Kirghizistan
 Koweït
 Laos
+Lesotho
 Lettonie
 Liban
 Libéria
@@ -1017,7 +1017,6 @@ Namibie
 Népal
 Nicaragua
 Niger
-Nigéria
 
 9 juin
 21 juin
@@ -1035,6 +1034,7 @@ Nigéria
 11 décembre
 12 septembre
 28 février
+24 octobre
 18 août
 18 septembre
 2 juillet
@@ -1062,7 +1062,6 @@ Nigéria
 8 mai
 2 août
 4 juin
-17 août
 
 Entrée en vigueur
 
@@ -1082,6 +1081,7 @@ Entrée en vigueur
 2003 A
 2007 A
 1955 A
+2013 A
 2003 A
 1970 A
 1986 A
@@ -1109,7 +1109,6 @@ Entrée en vigueur
 2006 A
 1956 A
 1985 A
-1993 A
 
 9 juin
 21 juin
@@ -1127,6 +1126,7 @@ Entrée en vigueur
 11 décembre
 12 septembre
 28 février
+24 octobre
 18 août
 18 septembre
 2 juillet
@@ -1154,7 +1154,6 @@ Entrée en vigueur
 8 mai
 2 août
 4 juin
-17 août
 
 1952
 1977
@@ -1172,6 +1171,7 @@ Entrée en vigueur
 2003
 2007
 1955
+2013
 2003
 1970
 1986
@@ -1199,12 +1199,11 @@ Entrée en vigueur
 2006
 1956
 1985
-1993
 13
 
 0.916.20
 
-Agriculture
+Production agricole
 
 Etats parties
 
@@ -1213,6 +1212,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Nigéria
 Nioué
 Norvège
 Nouvelle-Zélande
@@ -1245,6 +1245,7 @@ Saint-Vincent-et-les Grenadines
 Salomon, Iles
 Samoa
 Sao Tomé-et-Principe
+Soudan du Sud
 Sénégal
 Serbie
 Seychelles
@@ -1255,9 +1256,8 @@ Slovénie
 Soudan
 Sri Lanka
 Suède
-Suisse
-Suriname
 
+17 août
 27 octobre
 23 avril
 16 septembre
@@ -1290,6 +1290,7 @@ Suriname
 18 octobre
 2 mars
 7 avril
+6 décembre
 3 mars
 11 février
 31 octobre
@@ -1300,13 +1301,12 @@ Suriname
 16 juillet
 3 avril
 30 mai
-26 septembre
-22 avril
 
 14
 
 Entrée en vigueur
 
+1993 A
 2005 A
 1956 A
 1952
@@ -1339,6 +1339,7 @@ Entrée en vigueur
 1978 A
 2005 A
 2006 A
+2013 A
 1975 A
 1955
 1996
@@ -1349,9 +1350,8 @@ Entrée en vigueur
 1971 A
 1952
 1952
-1996
-1977 S
 
+17 août
 27 octobre
 23 avril
 16 septembre
@@ -1384,6 +1384,7 @@ Entrée en vigueur
 18 octobre
 2 mars
 7 avril
+6 décembre
 3 mars
 11 février
 31 octobre
@@ -1394,9 +1395,8 @@ Entrée en vigueur
 16 juillet
 3 avril
 30 mai
-26 septembre
-25 novembre
 
+1993
 2005
 1956
 1952
@@ -1429,6 +1429,7 @@ Entrée en vigueur
 1978
 2005
 2006
+2013
 1975
 1955
 1996
@@ -1439,12 +1440,10 @@ Entrée en vigueur
 1971
 1952
 1952
-1996
-1975
 
 0.916.20
 
-Protection des végétaux
+Protection des végétaux. Conv. internationale
 
 Etats parties
 
@@ -1453,6 +1452,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Suisse
+Suriname
 Swaziland
 Syrie
 Tadjikistan
@@ -1473,7 +1474,10 @@ Venezuela
 Vietnam
 Yémen
 Zambie
+Zimbabwe
 
+26 septembre
+22 avril
 12 juillet
 5 novembre
 4 octobre
@@ -1494,6 +1498,7 @@ Zambie
 22 février
 20 décembre
 24 juin
+30 novembre
 
 *
 
@@ -1502,6 +1507,8 @@ b
 
 Entrée en vigueur
 
+1996
+1977 S
 2005 A
 2003 A
 2010 A
@@ -1522,7 +1529,10 @@ Entrée en vigueur
 2005 A
 1990 A
 1986 A
+2012 A
 
+26 septembre
+25 novembre
 12 juillet
 5 novembre
 4 octobre
@@ -1543,7 +1553,10 @@ Entrée en vigueur
 22 février
 20 décembre
 24 juin
+30 novembre
 
+1996
+1975
 2005
 2003
 2010
@@ -1564,11 +1577,12 @@ Entrée en vigueur
 2005
 1990
 1986
+2012
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet de l’Organisation des Nations
-Unies pour l’alimentation et l’agriculture (FAO): http://www.fao.org/legal
+anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations
+Unies pour l’alimentation et l’agriculture (FAO): www.fao.org/legal
 ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 La convention ne s’applique pas à la Région administrative spéciale de Hong Kong.
 Le texte révisé de la convention (1997) ne s’applique pas au Groënland ni aux Iles Féroé.
@@ -1579,4 +1593,4 @@ Le texte révisé de la convention (1997) ne s’applique pas au Groënland ni a
 
 16
 
-Agriculture
+Production agricole
