@@ -4,8 +4,8 @@ sr: "0.916.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1515_1515_1515"
 title: "Internationales Pflanzenschutzübereinkommen vom 6. Dezember 1951 (mit Anhang)"
 lang: "de"
-version: "2011-05-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1515_1515_1515/20110503/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1515_1515_1515-20110503-de-pdf-a.pdf"
+version: "2014-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1515_1515_1515/20140521/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1515_1515_1515-20140521-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 20. März 19962
 Schweizerische Ratifikationsurkunde hinterlegt am 26. September 1996
 In Kraft getreten für die Schweiz am 26. September 1996
 
-(Stand am 3. Mai 2011)
+(Stand am 21. Mai 2014)
 
 Präambel
 Die Vertragsparteien – in Erkenntnis der Nützlichkeit internationaler Zusammenarbeit beim Kampf gegen Schadorganismen der Pflanzen und Pflanzenerzeugnisse
@@ -58,7 +58,7 @@ AS 1997 1514
 
 0.916.20
 
-Landwirtschaft
+Landwirtschafte Produktion
 
 (2) In diesem Übereinkommen bezeichnet der Ausdruck «Schadorganismus» jede
 Form pflanzlichen oder tierischen Lebens sowie jeden Krankheitserreger, die für
@@ -111,7 +111,7 @@ eingelagert sind oder sich auf dem Transport befinden, insbesondere um
 
 SR 0.910.5
 
-Pflanzenschutzübereinkommen
+Internationales Pflanzenschutzübereinkommen
 
 0.916.20
 
@@ -156,7 +156,7 @@ glaubwürdige Urkunden anerkennen können.
 
 0.916.20
 
-Landwirtschaft
+Landwirtschafte Produktion
 
 b)
 
@@ -221,7 +221,7 @@ diese Einschränkungen und Bedingungen zu veröffentlichen und umgehend
 der FAO, jeder regionalen Pflanzenschutzorganisation, deren Mitglied sie
 ist, sowie allen anderen unmittelbar betroffenen Vertragsparteien mitzuteilen.
 
-Pflanzenschutzübereinkommen
+Internationales Pflanzenschutzübereinkommen
 
 0.916.20
 
@@ -272,7 +272,7 @@ ihrer eigenen Pflanzen erforderlich sind.
 
 0.916.20
 
-Landwirtschaft
+Landwirtschafte Produktion
 
 (4) Die FAO übermittelt in kurzen Abständen allen Vertragsparteien und den regionalen Pflanzenschutzorganisationen die bei ihr eingegangenen Informationen (nach
 Abs. 2 Bst. b), c) und d)) über Einfuhrbeschränkungen, -bedingungen, -verbote und
@@ -319,7 +319,7 @@ ersuchen, einen Ausschuss zur Prüfung der Streitigkeit einzusetzen.
 
 6
 
-Pflanzenschutzübereinkommen
+Internationales Pflanzenschutzübereinkommen
 
 0.916.20
 
@@ -362,7 +362,7 @@ werden beim Generaldirektor der FAO hinterlegt; dieser benachrichtigt alle Unter
 
 0.916.20
 
-Landwirtschaft
+Landwirtschafte Produktion
 
 (2) Die Staaten, welche dieses Übereinkommen nicht unterzeichnet haben, können
 ihm nach seinem Inkrafttreten gemäss Artikel XIV beitreten. Der Beitritt erfolgt
@@ -404,7 +404,7 @@ setzt alle Unterzeichnerstaaten und beitretenden Staaten hiervon sofort in Kennt
 
 8
 
-Pflanzenschutzübereinkommen
+Internationales Pflanzenschutzübereinkommen
 
 0.916.20
 Anhang
@@ -447,7 +447,7 @@ Pflanzenschutzdienstes) oder seiner Organe übernommen.*
 
 0.916.20
 
-Landwirtschaft
+Landwirtschafte Produktion
 
 Muster eines pflanzensanitären Weiterversendungszeugnisses
 Pflanzenschutzdienst
@@ -496,9 +496,9 @@ Pflanzenschutzdienstes) oder seiner Organe übernommen.**
 
 0.916.20
 
-Pflanzenschutzübereinkommen
+Internationales Pflanzenschutzübereinkommen
 
-Geltungsbereich am 3. Mai 20116
+Geltungsbereich am 21. Mai 20146
 Vertragsstaaten
 
 Ratifikation
@@ -507,6 +507,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Afghanistan
 Ägypten
 Albanien
 Algerien
@@ -543,10 +544,9 @@ Costa Rica
 Côte d’Ivoire
 Dänemarkb
 Deutschland
-Dominica
-Dominikanische Republik
-Dschibuti
 
+5. Juni
+2013 B
 22. Juli
 1953
 29. Juli
@@ -611,13 +611,9 @@ Dschibuti
 1953
 3. Mai
 1957
-30. März
-2006 B
-23. Juni
-1952 B
-25. März
-2008 B
 
+5. Juni
+2013
 22. Juli
 1953
 29. Juli
@@ -680,22 +676,18 @@ Dschibuti
 1953
 3. Mai
 1957
-30. März
-2006
-23. Juni
-1952
-25. März
-2008
 
 6
 
-AS 2007 599, 2008 41 4023 und 2011 2303. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+AS 1997 1515, 2007 599, 2008 41 4023, 2011 2303 und 2014 1321.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 11
 
 0.916.20
 
-Landwirtschaft
+Landwirtschafte Produktion
 
 Vertragsstaaten
 
@@ -705,6 +697,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Dominica
+Dominikanische Republik
+Dschibuti
 Ecuador
 El Salvador
 Eritrea
@@ -746,10 +741,13 @@ Kenia
 Kirgisistan
 Kolumbien
 Komoren
-Kongo (Brazzaville)
-Korea (Nord-)
-Korea (Süd-)
 
+30. März
+2006 B
+23. Juni
+1952 B
+25. März
+2008 B
 9. Mai
 1956
 12. Februar
@@ -822,11 +820,13 @@ Korea (Süd-)
 1970
 17. Januar
 2007 B
-14. Dezember 2004 B
-25. August
-2003 B
-8. Dezember 1953 B
 
+30. März
+2006
+23. Juni
+1952
+25. März
+2008
 9. Mai
 1956
 12. Februar
@@ -899,16 +899,12 @@ Korea (Süd-)
 1970
 17. Januar
 2007
-14. Dezember 2004
-25. August
-2003
-8. Dezember 1953
 
 12
 
 0.916.20
 
-Pflanzenschutzübereinkommen
+Internationales Pflanzenschutzübereinkommen
 
 Vertragsstaaten
 
@@ -918,10 +914,14 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kongo (Brazzaville)
+Korea (Nord-)
+Korea (Süd-)
 Kroatien
 Kuba
 Kuwait
 Laos
+Lesotho
 Lettland
 Libanon
 Liberia
@@ -958,11 +958,11 @@ Oman
 Österreich
 Pakistan
 Palau
-Panama
-Papua-Neuguinea
-Paraguay
-Peru
 
+14. Dezember 2004 B
+25. August
+2003 B
+8. Dezember 1953 B
 14. Mai
 1999 B
 14. April
@@ -971,6 +971,8 @@ Peru
 2006 B
 28. Februar
 1955 B
+24. Oktober
+2013 B
 18. August
 2003 B
 18. September 1970 B
@@ -1040,15 +1042,11 @@ Peru
 10. November 1954 B
 23. Juni
 2006 B
-14. Februar
-1968 B
-1. Juni
-1976 B
-5. April
-1968 B
-1. Juli
-1975
 
+14. Dezember 2004
+25. August
+2003
+8. Dezember 1953
 14. Mai
 1999
 14. April
@@ -1057,6 +1055,8 @@ Peru
 2006
 28. Februar
 1955
+24. Oktober
+2013
 18. August
 2003
 18. September 1970
@@ -1126,19 +1126,11 @@ Peru
 10. November 1954
 23. Juni
 2006
-14. Februar
-1968
-1. Juni
-1976
-5. April
-1968
-1. Juli
-1975
 13
 
 0.916.20
 
-Landwirtschaft
+Landwirtschafte Produktion
 
 Vertragsstaaten
 
@@ -1148,6 +1140,10 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Panama
+Papua-Neuguinea
+Paraguay
+Peru
 Philippinen
 Polen
 Portugal
@@ -1165,6 +1161,7 @@ Senegal
 Serbien
 Seychellen
 Sierra Leone
+Simbabwe
 Singapur
 Slowakei
 Slowenien
@@ -1175,6 +1172,7 @@ St. Lucia
 St. Vincent und die Grenadinen
 Südafrika
 Sudan
+Südsudan
 Suriname
 Swasiland
 Syrien
@@ -1186,13 +1184,15 @@ Tonga
 Trinidad und Tobago
 Tschad
 Tschechische Republik
-Tunesien
-Türkei
-Tuvalu
-Uganda
-Ukraine
-Ungarn
 
+14. Februar
+1968 B
+1. Juni
+1976 B
+5. April
+1968 B
+1. Juli
+1975
 3. Dezember 1953
 29. Mai
 1996 B
@@ -1224,6 +1224,7 @@ Ungarn
 1996
 23. Juni
 1981 B
+30. November 2012 B
 18. August
 2010 B
 24. März
@@ -1242,6 +1243,7 @@ Ungarn
 21. September 1956
 16. Juli
 1971 B
+6. Dezember 2013 B
 22. April
 1977 N
 12. Juli
@@ -1262,18 +1264,15 @@ Ungarn
 2004 B
 6. April
 1994 N
-22. Juli
-1971 B
-29. Juli
-1988 B
-15. Dezember 2006 B
-29. August
-2007 B
-31. Mai
-2006 B
-17. Mai
-1960 B
 
+14. Februar
+1968
+1. Juni
+1976
+5. April
+1968
+1. Juli
+1975
 3. Dezember 1953
 29. Mai
 1996
@@ -1305,6 +1304,7 @@ Ungarn
 1996
 23. Juni
 1981
+30. November 2012
 18. August
 2010
 24. März
@@ -1323,6 +1323,7 @@ Ungarn
 21. September 1956
 16. Juli
 1971
+6. Dezember 2013
 25. November 1975
 12. Juli
 2005
@@ -1342,23 +1343,12 @@ Ungarn
 2004
 1. Januar
 1993
-22. Juli
-1971
-29. Juli
-1988
-15. Dezember 2006
-29. August
-2007
-31. Mai
-2006
-17. Mai
-1960
 
 14
 
 0.916.20
 
-Pflanzenschutzübereinkommen
+Internationales Pflanzenschutzübereinkommen
 
 Vertragsstaaten
 
@@ -1366,6 +1356,23 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Tunesien
+22. Juli
+1971 B
+Türkei
+29. Juli
+1988 B
+Tuvalu
+15. Dezember 2006 B
+Uganda
+29. August
+2007 B
+Ukraine
+31. Mai
+2006 B
+Ungarn
+17. Mai
+1960 B
 Uruguay
 15. Juli
 1970
@@ -1383,7 +1390,8 @@ Vereinigte Staaten
 1972
 Alle Gebiete, deren internationale
 Beziehungen von den
-Vereinigten Staaten wahrgenommen werden
+Vereinigten Staaten
+wahrgenommen werden
 18. August
 1972
 Vereinigtes Königreich
@@ -1413,16 +1421,26 @@ b
 
 Inkrafttreten
 
-15. Juli
-2. August
-12. Mai
-2. April
-18. August
-
-1970
+22. Juli
+1971
+29. Juli
+1988
+15. Dezember 2006
+29. August
 2007
+31. Mai
+2006
+17. Mai
+1960
+15. Juli
+1970
+2. August
+2007
+12. Mai
 1966
+2. April
 2001
+18. August
 1972
 
 17. September 1972
@@ -1442,8 +1460,8 @@ Inkrafttreten
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite der Ernährungs- und Landwirtschaftsorganisation der Vereinten Nationen (FAO): http://www.fao.org/legal eingesehen oder bei
-der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+und englischen Texte können auf der Internetseite der Ernährungs- und Landwirtschaftsorganisation der Vereinten Nationen (FAO): www.fao.org/legal eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Übereink. gilt nicht für die Besondere Verwaltungsregion (SAR) Hong Kong.
 Der geänderte Text des Übereink. (1997) gilt nicht für Grönland und die Färöer.
 
@@ -1453,4 +1471,4 @@ Der geänderte Text des Übereink. (1997) gilt nicht für Grönland und die Fär
 
 16
 
-Landwirtschaft
+Landwirtschafte Produktion
