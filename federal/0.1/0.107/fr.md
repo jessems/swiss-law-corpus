@@ -4,8 +4,8 @@ sr: "0.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055"
 title: "Convention du 20 novembre 1989 relative aux droits de l'enfant"
 lang: "fr"
-version: "2010-04-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20100408/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20100408-fr-pdf-a.pdf"
+version: "2014-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20140521/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20140521-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,29 +20,29 @@ Approuvée par l’Assemblée fédérale le 13 décembre 19961
 Instrument de ratification déposé par la Suisse le 24 février 1997
 Entrée en vigueur pour la Suisse le 26 mars 1997
 
-(Etat le 8 avril 2010)
+(Etat le 21 mai 2014)
 
 Préambule
 Les Etats parties à la présente Convention,
-Considérant que, conformément aux principes proclamés dans la Charte des Nations
+considérant que, conformément aux principes proclamés dans la Charte des Nations
 Unies2, la reconnaissance de la dignité inhérente à tous les membres de la famille
 humaine ainsi que l’égalité et le caractère inaliénable de leurs droits sont le fondement de la liberté, de la justice et de la paix dans le monde,
-Ayant présent à l’esprit le fait que les peuples des Nations Unies ont, dans la Charte,
+ayant présent à l’esprit le fait que les peuples des Nations Unies ont, dans la Charte,
 proclamé à nouveau leur foi dans les droits fondamentaux de l’homme et dans la
 dignité et la valeur de la personne humaine, et qu’ils ont résolu de favoriser le progrès social et d’instaurer de meilleures conditions de vie dans une liberté plus grande,
-Reconnaissant que les Nations Unies, dans la Déclaration universelle des droits de
+reconnaissant que les Nations Unies, dans la Déclaration universelle des droits de
 l’homme et dans les Pactes internationaux relatifs aux droits de l’homme, ont proclamé et sont convenues que chacun peut se prévaloir de tous les droits et de toutes
 les libertés qui y sont énoncés, sans distinction aucune, notamment de race, de couleur, de sexe, de langue, de religion, d’opinion politique ou de toute autre opinion,
 d’origine nationale ou sociale, de fortune, de naissance ou de toute autre situation,
-Rappelant que, dans la Déclaration universelle des droits de l’homme, les Nations
+rappelant que, dans la Déclaration universelle des droits de l’homme, les Nations
 Unies ont proclamé que l’enfance a droit à une aide et à une assistance spéciales,
-Convaincus que la famille, unité fondamentale de la société et milieu naturel pour la
+convaincus que la famille, unité fondamentale de la société et milieu naturel pour la
 croissance et le bien-être de tous ses membres, et en particulier des enfants, doit
 recevoir la protection et l’assistance dont elle a besoin pour pouvoir jouer pleinement son rôle dans la communauté,
-Reconnaissant que l’enfant, pour l’épanouissement harmonieux de sa personnalité,
+reconnaissant que l’enfant, pour l’épanouissement harmonieux de sa personnalité,
 doit grandir dans le milieu familial, dans un climat de bonheur, d’amour et de compréhension,
-Considérant qu’il importe de préparer pleinement l’enfant à avoir une vie individuelle dans la société, et de l’élever dans l’esprit des idéaux proclamés dans la
-Charte des Nations Unies, et en particulier dans un esprit de paix, de dignité, de tolérance, de liberté, d’égalité et de solidarité,
+considérant qu’il importe de préparer pleinement l’enfant à avoir une vie individuelle dans la société, et de l’élever dans l’esprit des idéaux proclamés dans la
+
 RO 1998 2055; FF 1994 V 1
 1
 RO 1998 2053
@@ -55,31 +55,33 @@ RS 0.120
 
 Droits de l’homme et libertés fondamentales
 
-Ayant présent à l’esprit que la nécessité d’accorder une protection spéciale à l’enfant
+Charte des Nations Unies, et en particulier dans un esprit de paix, de dignité, de tolérance, de liberté, d’égalité et de solidarité,
+ayant présent à l’esprit que la nécessité d’accorder une protection spéciale à l’enfant
 a été énoncée dans la Déclaration de Genève de 1924 sur les droits de l’enfant et
 dans la Déclaration des droits de l’enfant adoptée par l’Assemblée générale le
 20 novembre 1959, et qu’elle a été reconnue dans la Déclaration universelle des
 droits de l’homme, dans le Pacte international relatif aux droits civils et politiques3
 (en particulier aux art. 23 et 24), dans le Pacte international relatif aux droits économiques, sociaux et culturels4 (en particulier à l’art. 10) et dans les statuts et instruments pertinents des institutions spécialisées et des organisations internationales qui
 se préoccupent du bien-être de l’enfant,
-Ayant présent à l’esprit que, comme indiqué dans la Déclaration des droits de
+ayant présent à l’esprit que, comme indiqué dans la Déclaration des droits de
 l’enfant, «l’enfant, en raison de son manque de maturité physique et intellectuelle, a
 besoin d’une protection spéciale et de soins spéciaux, notamment d’une protection
 juridique appropriée, avant comme après la naissance»,
-Rappelant les dispositions de la Déclaration sur les principes sociaux et juridiques
+rappelant les dispositions de la Déclaration sur les principes sociaux et juridiques
 applicables à la protection et au bien-être des enfants, envisagés surtout sous l’angle
 des pratiques en matière d’adoption et de placement familial sur les plans national et
 international, de l’Ensemble de règles minima des Nations Unies concernant
 l’administration de la justice pour mineurs (Règles de Beijing), et de la Déclaration
 sur la protection des femmes et des enfants en période d’urgence et de conflit armé,
-Reconnaissant qu’il y a dans tous les pays du monde des enfants qui vivent dans des
+reconnaissant qu’il y a dans tous les pays du monde des enfants qui vivent dans des
 conditions particulièrement difficiles, et qu’il est nécessaire d’accorder à ces enfants
 une attention particulière,
-Tenant dûment compte de l’importance des traditions et valeurs culturelles de chaque peuple dans la protection et le développement harmonieux de l’enfant,
-Reconnaissant l’importance de la coopération internationale pour l’amélioration des
+tenant dûment compte de l’importance des traditions et valeurs culturelles de chaque
+peuple dans la protection et le développement harmonieux de l’enfant,
+reconnaissant l’importance de la coopération internationale pour l’amélioration des
 conditions de vie des enfants dans tous les pays, et en particulier dans les pays en
 développement,
-Sont convenus de ce qui suit:
+sont convenus de ce qui suit:
 
 Première Partie
 Art. 1
@@ -94,7 +96,7 @@ moins de dix-huit ans, sauf si la majorité est atteinte plus tôt en vertu de l
 RS 0.103.2
 RS 0.103.1
 
-Droits de l’enfant - conv.
+Droits de l’enfant. Conv.
 
 0.107
 
@@ -174,7 +176,7 @@ l’un d’eux, ou de l’enfant, l’Etat partie donne sur demande aux parents,
 ou, s’il y a lieu, à un autre membre de la famille les renseignements essentiels sur le
 4
 
-Droits de l’enfant - conv.
+Droits de l’enfant. Conv.
 
 0.107
 
@@ -226,12 +228,12 @@ par tout autre moyen du choix de l’enfant.
 prescrites par la loi et qui sont nécessaires:
 a)
 
-Au respect des droits ou de la réputation d’autrui; ou
+au respect des droits ou de la réputation d’autrui; ou
 
 b)
 
-A la sauvegarde de la sécurité nationale, de l’ordre public, de la santé ou de
-la moralité publiques.
+à la sauvegarde de la sécurité nationale, de l’ordre public, de la santé ou de la
+moralité publiques.
 
 Art. 14
 1. Les Etats parties respectent le droit de l’enfant à la liberté de pensée, de conscience et de religion.
@@ -257,7 +259,7 @@ atteintes.
 
 6
 
-Droits de l’enfant - conv.
+Droits de l’enfant. Conv.
 
 0.107
 
@@ -268,25 +270,26 @@ sources nationales et internationales diverses, notamment ceux qui visent à pro
 cette fin, les Etats parties:
 a)
 
-Encouragent les médias à diffuser une information et des matériels qui présentent une utilité sociale et culturelle pour l’enfant et répondent à l’esprit de
+encouragent les médias à diffuser une information et des matériels qui présentent une utilité sociale et culturelle pour l’enfant et répondent à l’esprit de
 l’art. 29;
 
 b)
 
-Encouragent la coopération internationale en vue de produire, d’échanger et
+encouragent la coopération internationale en vue de produire, d’échanger et
 de diffuser une information et des matériels de ce type provenant de différentes sources culturelles, nationales et internationales;
 
 c)
 
-Encouragent la production et la diffusion de livres pour enfants;
+encouragent la production et la diffusion de livres pour enfants;
 
 d)
 
-Encouragent les médias à tenir particulièrement compte des besoins linguistiques des enfants autochtones ou appartenant à un groupe minoritaire;
+encouragent les médias à tenir particulièrement compte des besoins linguistiques des enfants autochtones ou appartenant à un groupe minoritaire;
 
 e)
 
-Favorisent l’élaboration de principes directeurs appropriés destinés à protéger l’enfant contre l’information et les matériels qui nuisent à son bien-être,
+favorisent l’élaboration de principes directeurs appropriés destinés à protéger
+l’enfant contre l’information et les matériels qui nuisent à son bien-être,
 compte tenu des dispositions des art. 13 et 18.
 
 Art. 18
@@ -335,7 +338,8 @@ supérieur de l’enfant est la considération primordiale en la matière, et:
 
 a)
 
-Veillent à ce que l’adoption d’un enfant ne soit autorisée que par les autorités compétentes, qui vérifient, conformément à la loi et aux procédures
+veillent à ce que l’adoption d’un enfant ne soit autorisée que par les autorités
+compétentes, qui vérifient, conformément à la loi et aux procédures
 applicables et sur la base de tous les renseignements fiables relatifs au cas
 considéré, que l’adoption peut avoir lieu eu égard à la situation de l’enfant
 par rapport à ses père et mère, parents et représentants légaux et que, le cas
@@ -344,29 +348,29 @@ en connaissance de cause, après s’être entourées des avis nécessaires;
 
 b)
 
-Reconnaissent que l’adoption à l’étranger peut être envisagée comme un
+reconnaissent que l’adoption à l’étranger peut être envisagée comme un
 autre moyen d’assurer les soins nécessaires à l’enfant, si celui-ci ne peut,
 dans son pays d’origine, être placé dans une famille nourricière ou adoptive
 ou être convenablement élevé;
 
 c)
 
-Veillent, en cas d’adoption à l’étranger, à ce que l’enfant ait le bénéfice de
+veillent, en cas d’adoption à l’étranger, à ce que l’enfant ait le bénéfice de
 garanties et de normes équivalant à celles existant en cas d’adoption nationale;
 
 d)
 
-Prennent toutes les mesures appropriées pour veiller à ce que, en cas
+prennent toutes les mesures appropriées pour veiller à ce que, en cas
 d’adoption à l’étranger, le placement de l’enfant ne se traduise pas par un
 profit matériel indu pour les personnes qui en sont responsables;
 
-Droits de l’enfant - conv.
+Droits de l’enfant. Conv.
 
 e)
 
 0.107
 
-Poursuivent les objectifs du présent article en concluant des arrangements ou
+poursuivent les objectifs du présent article en concluant des arrangements ou
 des accords bilatéraux ou multilatéraux, selon les cas, et s’efforcent dans ce
 cadre de veiller à ce que les placements d’enfants à l’étranger soient effectués par des autorités ou des organes compétents.
 
@@ -424,32 +428,32 @@ de garantir qu’aucun enfant ne soit privé du droit d’avoir accès à ces se
 2. Les Etats parties s’efforcent d’assurer la réalisation intégrale du droit susmentionné et, en particulier, prennent les mesures appropriées pour:
 a)
 
-Réduire la mortalité parmi les nourrissons et les enfants;
+réduire la mortalité parmi les nourrissons et les enfants;
 
 b)
 
-Assurer à tous les enfants l’assistance médicale et les soins de santé nécessaires, l’accent étant mis sur le développement des soins de santé primaires;
+assurer à tous les enfants l’assistance médicale et les soins de santé nécessaires, l’accent étant mis sur le développement des soins de santé primaires;
 
 c)
 
-Lutter contre la maladie et la malnutrition, y compris dans le cadre des soins
+lutter contre la maladie et la malnutrition, y compris dans le cadre des soins
 de santé primaires, grâce notamment à l’utilisation de techniques aisément
 disponibles et à la fourniture d’aliments nutritifs et d’eau potable, compte
 tenu des dangers et des risques de pollution du milieu naturel;
 
 d)
 
-Assurer aux mères des soins prénatals et postnatals appropriés;
+assurer aux mères des soins prénatals et postnatals appropriés;
 
 e)
 
-Faire en sorte que tous les groupes de la société, en particulier les parents et
+faire en sorte que tous les groupes de la société, en particulier les parents et
 les enfants, reçoivent une information sur la santé et la nutrition de l’enfant,
 les avantages de l’allaitement au sein, l’hygiène et la salubrité de l’environnement et la prévention des accidents, et bénéficient d’une aide leur permettant de mettre à profit cette information;
 
 f)
 
-Développer les soins de santé préventifs, les conseils aux parents et
+développer les soins de santé préventifs, les conseils aux parents et
 l’éducation et les services en matière de planification familiale.
 
 3. Les Etats parties prennent toutes les mesures efficaces appropriées en vue
@@ -460,7 +464,7 @@ en développement.
 
 10
 
-Droits de l’enfant - conv.
+Droits de l’enfant. Conv.
 
 0.107
 
@@ -506,27 +510,27 @@ Droits de l’homme et libertés fondamentales
 
 a)
 
-Ils rendent l’enseignement primaire obligatoire et gratuit pour tous;
+ils rendent l’enseignement primaire obligatoire et gratuit pour tous;
 
 b)
 
-Ils encouragent l’organisation de différentes formes d’enseignement
+ils encouragent l’organisation de différentes formes d’enseignement
 secondaire, tant général que professionnel, les rendent ouvertes et accessibles à tout enfant, et prennent des mesures appropriées, telles que
 l’instauration de la gratuité de l’enseignement et l’offre d’une aide financière
 en cas de besoin;
 
 c)
 
-Ils assurent à tous l’accès à l’enseignement supérieur, en fonction des capacités de chacun, par tous les moyens appropriés;
+ils assurent à tous l’accès à l’enseignement supérieur, en fonction des capacités de chacun, par tous les moyens appropriés;
 
 d)
 
-Ils rendent ouvertes et accessibles à tout enfant l’information et l’orientation
+ils rendent ouvertes et accessibles à tout enfant l’information et l’orientation
 scolaires et professionnelles;
 
 e)
 
-Ils prennent des mesures pour encourager la régularité de la fréquentation
+ils prennent des mesures pour encourager la régularité de la fréquentation
 scolaire et la réduction des taux d’abandon scolaire.
 
 2. Les Etats parties prennent toutes les mesures appropriées pour veiller à ce que la
@@ -540,30 +544,30 @@ Art. 29
 1. Les Etats parties conviennent que l’éducation de l’enfant doit viser à:
 a)
 
-Favoriser l’épanouissement de la personnalité de l’enfant et le développement de ses dons et de ses aptitudes mentales et physiques, dans toute la
+favoriser l’épanouissement de la personnalité de l’enfant et le développement de ses dons et de ses aptitudes mentales et physiques, dans toute la
 mesure de leurs potentialités;
 
 b)
 
-Inculquer à l’enfant le respect des droits de l’homme et des libertés fondamentales, et des principes consacrés dans la Charte des Nations Unies;
+inculquer à l’enfant le respect des droits de l’homme et des libertés fondamentales, et des principes consacrés dans la Charte des Nations Unies;
 
 c)
 
-Inculquer à l’enfant le respect de ses parents, de son identité, de sa langue et
+inculquer à l’enfant le respect de ses parents, de son identité, de sa langue et
 de ses valeurs culturelles, ainsi que le respect des valeurs nationales du pays
 dans lequel il vit, du pays duquel il peut être originaire et des civilisations
 différentes de la sienne;
 
 d)
 
-Préparer l’enfant à assumer les responsabilités de la vie dans une société
+préparer l’enfant à assumer les responsabilités de la vie dans une société
 libre, dans un esprit de compréhension, de paix, de tolérance, d’égalité entre
 les sexes et d’amitié entre tous les peuples et groupes ethniques, nationaux et
 religieux, et avec les personnes d’origine autochtone;
 
 e)
 
-Inculquer à l’enfant le respect du milieu naturel.
+inculquer à l’enfant le respect du milieu naturel.
 
 2. Aucune disposition du présent article ou de l’art. 28 ne sera interprétée d’une
 manière qui porte atteinte à la liberté des personnes physiques ou morales de créer et
@@ -572,7 +576,7 @@ au paragraphe 1 du présent article soient respectés et que l’éducation disp
 ces établissements soit conforme aux normes minimales que l’Etat aura prescrites.
 12
 
-Droits de l’enfant - conv.
+Droits de l’enfant. Conv.
 
 0.107
 
@@ -599,15 +603,15 @@ des dispositions pertinentes des autres instruments internationaux, les Etats pa
 en particulier:
 a)
 
-Fixent un âge minimum ou des âges minimums d’admission à l’emploi;
+fixent un âge minimum ou des âges minimums d’admission à l’emploi;
 
 b)
 
-Prévoient une réglementation appropriée des horaires de travail et des conditions d’emploi;
+prévoient une réglementation appropriée des horaires de travail et des conditions d’emploi;
 
 c)
 
-Prévoient des peines ou autres sanctions appropriées pour assurer l’application effective du présent article.
+prévoient des peines ou autres sanctions appropriées pour assurer l’application effective du présent article.
 
 Art. 33
 Les Etats parties prennent toutes les mesures appropriées, y compris des mesures
@@ -628,17 +632,17 @@ d’exploitation sexuelle et de violence sexuelle. A cette fin, les Etats prenne
 particulier toutes les mesures appropriées sur les plans national, bilatéral et multilatéral pour empêcher:
 a)
 
-Que des enfants ne soient incités ou contraints à se livrer à une activité
+que des enfants ne soient incités ou contraints à se livrer à une activité
 sexuelle illégale;
 
 b)
 
-Que des enfants ne soient exploités à des fins de prostitution ou autres pratiques sexuelles illégales;
+que des enfants ne soient exploités à des fins de prostitution ou autres pratiques sexuelles illégales;
 
 c)
 
-Que des enfants ne soient exploités aux fins de la production de spectacles
-ou de matériel de caractère pornographique.
+que des enfants ne soient exploités aux fins de la production de spectacles ou
+de matériel de caractère pornographique.
 
 Art. 35
 Les Etats parties prennent toutes les mesures appropriées sur les plans national,
@@ -653,33 +657,30 @@ Les Etats parties veillent à ce que:
 
 a)
 
-Nul enfant ne soit soumis à la torture ni à des peines ou traitements cruels,
-inhumains ou dégradants. Ni la peine capitale ni l’emprisonnement à vie
-sans possibilité de libération ne doivent être prononcés pour les infractions
-commises par des personnes âgées de moins de dix-huit ans;
+nul enfant ne soit soumis à la torture ni à des peines ou traitements cruels, inhumains ou dégradants. Ni la peine capitale ni l’emprisonnement à vie sans
+possibilité de libération ne doivent être prononcés pour les infractions commises par des personnes âgées de moins de dix-huit ans;
 
 b)
 
-Nul enfant ne soit privé de liberté de façon illégale ou arbitraire.
+nul enfant ne soit privé de liberté de façon illégale ou arbitraire.
 L’arrestation, la détention ou l’emprisonnement d’un enfant doit être en
 conformité avec la loi, n’être qu’une mesure de dernier ressort, et être d’une
 durée aussi brève que possible;
 
 c)
 
-Tout enfant privé de liberté soit traité avec humanité et avec le respect dû à
-la dignité de la personne humaine, et d’une manière tenant compte des
-besoins des personnes de son âge. En particulier, tout enfant privé de liberté
-sera séparé des adultes, à moins que l’on n’estime préférable de ne pas le faire dans l’intérêt supérieur de l’enfant, et il a le droit de rester en contact avec
-sa famille par la correspondance et par des visites, sauf circonstances exceptionnelles;
+tout enfant privé de liberté soit traité avec humanité et avec le respect dû à la
+dignité de la personne humaine, et d’une manière tenant compte des besoins
+des personnes de son âge. En particulier, tout enfant privé de liberté sera séparé des adultes, à moins que l’on n’estime préférable de ne pas le faire dans
+l’intérêt supérieur de l’enfant, et il a le droit de rester en contact avec sa famille par la correspondance et par des visites, sauf circonstances exceptionnelles;
 
-Droits de l’enfant - conv.
+Droits de l’enfant. Conv.
 
 d)
 
 0.107
 
-Les enfants privés de liberté aient le droit d’avoir rapidement accès à
+les enfants privés de liberté aient le droit d’avoir rapidement accès à
 l’assistance juridique ou à toute autre assistance appropriée, ainsi que le droit
 de contester la légalité de leur privation de liberté devant un tribunal ou une
 autre autorité compétente, indépendante et impartiale, et à ce qu’une décision rapide soit prise en la matière.
@@ -715,7 +716,7 @@ assumer un rôle constructif au sein de celle-ci.
 2. A cette fin, et compte tenu des dispositions pertinentes des instruments internationaux, les Etats parties veillent en particulier:
 a)
 
-A ce qu’aucun enfant ne soit suspecté, accusé ou convaincu d’infraction à la
+à ce qu’aucun enfant ne soit suspecté, accusé ou convaincu d’infraction à la
 loi pénale en raison d’actions ou d’omissions qui n’étaient pas interdites par
 le droit national ou international au moment où elles ont été commises;
 
@@ -727,37 +728,36 @@ Droits de l’homme et libertés fondamentales
 
 b)
 
-A ce que tout enfant suspecté ou accusé d’infraction à la loi pénale ait au
+à ce que tout enfant suspecté ou accusé d’infraction à la loi pénale ait au
 moins le droit aux garanties suivantes:
-i) Etre présumé innocent jusqu’à ce que sa culpabilité ait été légalement
-établie;
-ii) Etre informé dans le plus court délai et directement des accusations portées contre lui, ou, le cas échéant, par l’intermédiaire de ses parents ou
+i) être présumé innocent jusqu’à ce que sa culpabilité ait été légalement
+établie,
+ii) être informé dans le plus court délai et directement des accusations portées contre lui, ou, le cas échéant, par l’intermédiaire de ses parents ou
 représentants légaux, et bénéficier d’une assistance juridique ou de toute autre assistance appropriée pour la préparation et la présentation de
-sa défense;
-iii) Que sa cause soit entendue sans retard par une autorité ou une instance
+sa défense,
+iii) que sa cause soit entendue sans retard par une autorité ou une instance
 judiciaire compétentes, indépendantes et impartiales, selon une procédure équitable aux termes de la loi, en présence de son conseil juridique
 ou autre et, à moins que cela ne soit jugé contraire à l’intérêt supérieur
-de l’enfant en raison notamment de son âge ou de sa situation, en présence de ses parents ou représentants légaux;
-iv) Ne pas être contraint de témoigner ou de s’avouer coupable; interroger
+de l’enfant en raison notamment de son âge ou de sa situation, en présence de ses parents ou représentants légaux,
+iv) ne pas être contraint de témoigner ou de s’avouer coupable; interroger
 ou faire interroger les témoins à charge, et obtenir la comparution et
-l’interrogatoire des témoins à décharge dans des conditions d’égalité;
-v) S’il est reconnu avoir enfreint la loi pénale, faire appel de cette décision
+l’interrogatoire des témoins à décharge dans des conditions d’égalité,
+v) s’il est reconnu avoir enfreint la loi pénale, faire appel de cette décision
 et de toute mesure arrêtée en conséquence devant une autorité ou une
-instance judiciaire supérieure compétentes, indépendantes et impartiales, conformément à la loi;
-vi) Se faire assister gratuitement d’un interprète s’il ne comprend ou ne
-parle pas la langue utilisée;
-vii) Que sa vie privée soit pleinement respectée à tous les stades de la procédure.
+instance judiciaire supérieure compétentes, indépendantes et impartiales, conformément à la loi,
+vi) se faire assister gratuitement d’un interprète s’il ne comprend ou ne parle pas la langue utilisée,
+vii) que sa vie privée soit pleinement respectée à tous les stades de la procédure.
 
 3. Les Etats parties s’efforcent de promouvoir l’adoption de lois, de procédures, la
 mise en place d’autorités et d’institutions spécialement conçues pour les enfants suspectés, accusés ou convaincus d’infraction à la loi pénale, et en particulier:
 a)
 
-D’établir un âge minimum au-dessous duquel les enfants seront présumés
+d’établir un âge minimum au-dessous duquel les enfants seront présumés
 n’avoir pas la capacité d’enfreindre la loi pénale;
 
 b)
 
-De prendre des mesures, chaque fois que cela est possible et souhaitable,
+de prendre des mesures, chaque fois que cela est possible et souhaitable,
 pour traiter ces enfants sans recourir à la procédure judiciaire, étant cependant entendu que les droits de l’homme et les garanties légales doivent être
 pleinement respectés.
 
@@ -767,7 +767,7 @@ bien-être et proportionné à leur situation et à l’infraction.
 
 16
 
-Droits de l’enfant - conv.
+Droits de l’enfant. Conv.
 
 0.107
 
@@ -776,11 +776,11 @@ Aucune des dispositions de la présente Convention ne porte atteinte aux disposi
 plus propices à la réalisation des droits de l’enfant qui peuvent figurer:
 a)
 
-Dans la législation d’un Etat partie; ou
+dans la législation d’un Etat partie; ou
 
 b)
 
-Dans le droit international en vigueur pour cet Etat.
+dans le droit international en vigueur pour cet Etat.
 
 Deuxième Partie
 Art. 42
@@ -844,12 +844,12 @@ auront adoptées pour donner effet aux droit reconnus dans la présente Conventi
 sur les progrès réalisés dans la jouissance de ces droits:
 a)
 
-Dans les deux ans à compter de la date de l’entrée en vigueur de la présente
+dans les deux ans à compter de la date de l’entrée en vigueur de la présente
 Convention pour les Etats parties intéressés;
 
 b)
 
-Par la suite, tous les cinq ans.
+par la suite, tous les cinq ans.
 
 2. Les rapports établis en application du présent article doivent, le cas échéant, indiquer les facteurs et les difficultés empêchant les Etats parties de s’acquitter pleinement des obligations prévues dans la présente Convention. Ils doivent également
 contenir des renseignements suffisants pour donner au Comité une idée précise de
@@ -860,7 +860,7 @@ présent article, à répéter les renseignements de base antérieurement commun
 
 18
 
-Droits de l’enfant - conv.
+Droits de l’enfant. Conv.
 
 0.107
 
@@ -874,7 +874,7 @@ Art. 45
 Pour promouvoir l’application effective de la Convention et encourager la coopération internationale dans le domaine visé par la Convention:
 a)
 
-Les institutions spécialisées, le Fonds des Nations Unies pour l’enfance et
+les institutions spécialisées, le Fonds des Nations Unies pour l’enfance et
 d’autres organes des Nations Unies ont le droit de se faire représenter lors de
 l’examen de l’application des dispositions de la présente Convention qui
 relèvent de leur mandat. Le Comité peut inviter les institutions spécialisées,
@@ -887,19 +887,20 @@ domaine d’activité;
 
 b)
 
-Le Comité transmet, s’il le juge nécessaire, aux institutions spécialisées, au
+le Comité transmet, s’il le juge nécessaire, aux institutions spécialisées, au
 Fonds des Nations Unies pour l’enfance et aux autres organismes compétents tout rapport des Etats parties contenant une demande ou indiquant un
 besoin de conseils ou d’assistance techniques, accompagné, le cas échéant,
 des observations et suggestions du Comité touchant ladite demande ou indication;
 
 c)
 
-Le Comité peut recommander à l’Assemblée générale de prier le Secrétaire
+le Comité peut recommander à l’Assemblée générale de prier le Secrétaire
 général de procéder pour le Comité à des études sur des questions spécifiques touchant les droits de l’enfant;
 
 d)
 
-Le Comité peut faire des suggestions et des recommandations d’ordre général fondées sur les renseignements reçus en application des art. 44 et 45 de la
+le Comité peut faire des suggestions et des recommandations d’ordre général
+fondées sur les renseignements reçus en application des art. 44 et 45 de la
 présente Convention. Ces suggestions et recommandations d’ordre général
 sont transmises à tout Etat partie intéressé et portées à l’attention de
 l’Assemblée générale, accompagnées, le cas échéant, des observations des
@@ -949,7 +950,7 @@ Art. 51
 n’est autorisée.
 20
 
-Droits de l’enfant - conv.
+Droits de l’enfant. Conv.
 
 0.107
 
@@ -976,7 +977,7 @@ Fait à New York, le 20 novembre 1989.
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application de la convention le 8 avril 20106
+Champ d’application de la Convention le 21 mai 20146
 Etats parties
 
 Ratification
@@ -1021,8 +1022,7 @@ Canada*
 Cap-Vert
 Chili
 Chine*
-Hong Konga
-Macao
+Hong Kong a
 
 28 mars
 16 juin
@@ -1062,7 +1062,6 @@ Macao
 13 août
 2 mars
 7 septembre
-19 octobre
 
 6
 
@@ -1108,7 +1107,6 @@ Entrée en vigueur
 1990
 1992
 1994
-1999
 
 27 avril
 16 juillet
@@ -1148,7 +1146,6 @@ Entrée en vigueur
 12 septembre
 1er avril
 7 septembre
-20 décembre
 
 1994
 1995
@@ -1188,14 +1185,14 @@ Entrée en vigueur
 1990
 1992
 1994
-1999
 
+RO 1998 2055, 2004 339, 2007 417, 2010 1619, 2014 1311.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 0.107
 
-Droits de l’enfant - conv.
+Droits de l’enfant. Conv.
 
 Etats parties
 
@@ -1204,6 +1201,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Macao
 Chypre
 Colombie*
 Comores
@@ -1247,8 +1245,8 @@ Iles Cook*
 Iles Marshall
 Inde*
 Indonésie
-Iran*
 
+19 octobre
 7 février
 28 janvier
 22 juin
@@ -1292,10 +1290,10 @@ Iran*
 4 octobre
 11 décembre
 5 septembre
-13 juillet
 
 Entrée en vigueur
 
+1999
 1991
 1991
 1993
@@ -1339,8 +1337,8 @@ Entrée en vigueur
 1993
 1992 A
 1990
-1994
 
+20 décembre
 9 mars
 27 février
 22 juillet
@@ -1384,8 +1382,8 @@ Entrée en vigueur
 3 novembre
 10 janvier
 5 octobre
-12 août
 
+1999
 1991
 1991
 1993
@@ -1429,7 +1427,6 @@ Entrée en vigueur
 1993
 1993
 1990
-1994
 23
 
 0.107
@@ -1443,6 +1440,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Iran*
 Iraq*
 Irlande**
 Islande*
@@ -1486,8 +1484,8 @@ Myanmar
 Namibie
 Nauru
 Népal
-Nicaragua
 
+13 juillet
 15 juin
 28 septembre
 28 octobre
@@ -1531,12 +1529,12 @@ Nicaragua
 30 septembre
 27 juillet
 14 septembre
-5 octobre
 
 24
 
 Entrée en vigueur
 
+1994
 1994 A
 1992
 1992
@@ -1580,8 +1578,8 @@ Entrée en vigueur
 1990
 1994 A
 1990
-1990
 
+12 août
 15 juillet
 28 octobre
 27 novembre
@@ -1625,8 +1623,8 @@ Entrée en vigueur
 30 octobre
 26 août
 14 octobre
-4 novembre
 
+1994
 1994
 1992
 1992
@@ -1670,11 +1668,10 @@ Entrée en vigueur
 1990
 1994
 1990
-1990
 
 0.107
 
-Droits de l’enfant - conv.
+Droits de l’enfant. Conv.
 
 Etats parties
 
@@ -1683,85 +1680,94 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
+Nicaragua
+5 octobre
 Niger
+30 septembre
 Nigéria
+19 avril
 Nioué
+20 décembre
 Norvège**
+8 janvier
 Nouvelle-Zélande*
+6 avril
 Oman*
+9 décembre
 Ouganda
+17 août
 Ouzbékistan
+29 juin
 Pakistan
+12 novembre
 Palaos
+4 août
+Palestine
+2 avril
 Panama
+12 décembre
 Papouasie-Nouvelle-Guinée
+2 mars
 Paraguay
+25 septembre
 Pays-Bas* **
-Antilles néerlandaises*
+6 février
 Aruba*
+18 décembre
+Curaçao*
+17 décembre
+Partie caraïbe (Bonaire, Sint
+Eustatius et Saba)*
+17 décembre
+Sint Maarten*
+17 décembre
 Pérou
+4 septembre
 Philippines
+21 août
 Pologne*
+7 juin
 Portugal* **
+21 septembre
 Qatar*
+3 avril
 République centrafricaine
+23 avril
 République dominicaine
+11 juin
 République tchèque*
+22 février
 Roumanie
+28 septembre
 Royaume-Uni*
+16 décembre
 Anguilla*
+7 septembre
 Bermudes*
+7 septembre
 Ile de Man*
+7 septembre
 Iles Cayman*
+7 septembre
 Iles Falkland*
+7 septembre
 Iles Pitcairn (Ducie, Oeno,
 Henderson et Pitcairn)*
+7 septembre
 Iles Turques et Caïques*
+7 septembre
 Iles Vierges britanniques*
+7 septembre
+Jersey
+29 avril
 Montserrat*
+7 septembre
 Sainte-Hélène et dépendances
-(Ascension et Tristan da
-Cunha)*
-Russie
-Rwanda
-Sainte-Lucie
-Saint-Kitts-et-Nevis
-Saint-Marin
+(Ascension et Tristan da Cunha)* 7 septembre
 
-30 septembre
-19 avril
-20 décembre
-8 janvier
-6 avril
-9 décembre
-17 août
-29 juin
-12 novembre
-4 août
-12 décembre
-2 mars
-25 septembre
-6 février
-17 décembre
-18 décembre
-4 septembre
-21 août
-7 juin
-21 septembre
-3 avril
-23 avril
-11 juin
-22 février
-28 septembre
-16 décembre
-7 septembre
-7 septembre
-7 septembre
-7 septembre
-7 septembre
+Entrée en vigueur
 
+1990
 1990
 1991
 1995 A
@@ -1772,12 +1778,54 @@ Saint-Marin
 1994 A
 1990
 1995 A
+2014 A
 1990
 1993
 1990
 1995
-1997
 2000
+1997
+
+4 novembre
+30 octobre
+19 mai
+19 janvier
+7 février
+6 mai
+8 janvier
+16 septembre
+29 juillet
+12 décembre
+3 septembre
+2 mai
+11 janvier
+1er avril
+25 octobre
+8 mars
+18 décembre
+17 décembre
+
+1990
+1990
+1991
+1996
+1991
+1993
+1997
+1990
+1994
+1990
+1995
+2014
+1991
+1993
+1990
+1995
+2000
+1997
+
+1997
+1997
 1990
 1990
 1991
@@ -1794,22 +1842,8 @@ Saint-Marin
 1994
 1994
 
-30 octobre
-19 mai
-19 janvier
-7 février
-6 mai
-8 janvier
-16 septembre
-29 juillet
-12 décembre
-3 septembre
-11 janvier
-1er avril
-25 octobre
-8 mars
 17 décembre
-18 décembre
+17 décembre
 4 octobre
 20 septembre
 7 juillet
@@ -1826,22 +1860,8 @@ Saint-Marin
 7 septembre
 7 septembre
 
-1990
-1991
-1996
-1991
-1993
 1997
-1990
-1994
-1990
-1995
-1991
-1993
-1990
-1995
 1997
-2000
 1990
 1990
 1991
@@ -1858,53 +1878,27 @@ Saint-Marin
 1994
 1994
 
-7 septembre
-7 septembre
-7 septembre
-7 septembre
-
 1994
 1994
 1994
+2014
 1994
 
 7 septembre
 7 septembre
 7 septembre
+29 avril
 7 septembre
 
 1994
 1994
 1994
+2014
 1994
 
-7 septembre
-16 août
-24 janvier
-16 juin
-24 juillet
-25 novembre
-
 1994
-1990
-1991
-1993
-1990
-1991 A
 
-7 septembre
-15 septembre
-23 février
-16 juillet
-2 septembre
-25 décembre
-
-1994
-1990
-1991
-1993
-1990
-1991
+7 septembre 1994
 25
 
 0.107
@@ -1918,6 +1912,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Russie
+Rwanda
+Sainte-Lucie
+Saint-Kitts-et-Nevis
+Saint-Marin
 Saint-Siège*
 Saint-Vincent-et-les Grenadines
 Salomon, Iles
@@ -1954,7 +1953,14 @@ Uruguay*
 Vanuatu
 Venezuela*
 Vietnam
+Yémen
+Zambie
 
+16 août
+24 janvier
+16 juin
+24 juillet
+25 novembre
 20 avril
 26 octobre
 10 avril
@@ -1991,11 +1997,18 @@ Vietnam
 7 juillet
 13 septembre
 28 février
+1er mai
+6 décembre
 
 26
 
 Entrée en vigueur
 
+1990
+1991
+1993
+1990
+1991 A
 1990
 1993
 1995 A
@@ -2032,7 +2045,14 @@ Entrée en vigueur
 1993
 1990
 1990
+1991
+1991
 
+15 septembre
+23 février
+16 juillet
+2 septembre
+25 décembre
 2 septembre
 25 novembre
 10 mai
@@ -2069,7 +2089,14 @@ Entrée en vigueur
 6 août
 13 octobre
 2 septembre
+31 mai
+5 janvier
 
+1990
+1991
+1993
+1990
+1991
 1990
 1993
 1995
@@ -2106,10 +2133,12 @@ Entrée en vigueur
 1993
 1990
 1990
+1991
+1992
 
 0.107
 
-Droits de l’enfant - conv.
+Droits de l’enfant. Conv.
 
 Etats parties
 
@@ -2120,17 +2149,10 @@ succession (S)
 
 Entrée en vigueur
 
-Yémen
-Zambie
 Zimbabwe
 
-1er mai
-1991
-6 décembre 1991
 11 septembre 1990
 
-31 mai
-5 janvier
 11 octobre
 
 *
@@ -2138,17 +2160,15 @@ Zimbabwe
 
 a
 
-1991
-1992
 1990
 
 Réserves et déclarations.
 Objections.
 Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
-publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
-site Internet des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit
+publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du
+site Internet des Nations Unies: http://treaties.un.org ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
-Jusqu’au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une
+Jusqu’au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une
 déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
 populaire de Chine. En vertu de la déclaration sino-britannique du 19 déc. 1984,
@@ -2176,8 +2196,8 @@ Art. 40
 Est réservée la procédure pénale suisse des mineurs qui ne garantit ni le droit
 inconditionnel à une assistance ni la séparation, au niveau personnel et de
 l’organisation, entre l’autorité d’instruction et l’autorité de jugement.
-...10
-...11
+…10
+…11
 
 7
 8
@@ -2195,9 +2215,9 @@ RO 2004 339 813
 
 0.107
 
-Droits de l’enfant - conv.
+Droits de l’enfant. Conv.
 
-Champ d’application de l’amendement le 20 mars 2007
+Champ d’application de l’Amendement le 20 mars 2007
 Etats parties
 
 Ratification
@@ -2246,7 +2266,6 @@ Emirats arabes unis
 Equateur
 Espagne
 Estonie
-Ethiopie
 
 5 août
 21 janvier
@@ -2290,7 +2309,6 @@ Ethiopie
 25 février
 13 janvier
 6 décembre
-15 avril
 
 Entrée en vigueur
 
@@ -2336,7 +2354,6 @@ Entrée en vigueur
 1998
 1998
 2000
-1998
 
 18 novembre
 18 novembre
@@ -2350,7 +2367,6 @@ Entrée en vigueur
 18 novembre
 23 septembre
 29 juin
-18 novembre
 18 novembre
 18 novembre
 18 novembre
@@ -2424,7 +2440,6 @@ Entrée en vigueur
 2002
 2002
 2002
-2002
 29
 
 0.107
@@ -2437,6 +2452,7 @@ Ratification
 Déclaration de
 succession (S)
 
+Ethiopie
 Fidji
 Finlande
 France
@@ -2480,8 +2496,8 @@ Mexique
 Moldova
 Monaco
 Mongolie
-Monténégro
 
+15 avril
 20 août
 3 janvier
 20 juin
@@ -2525,12 +2541,12 @@ Monténégro
 30 janvier
 26 mai
 19 décembre
-23 octobre
 
 30
 
 Entrée en vigueur
 
+1998
 1997
 1997
 1997
@@ -2574,8 +2590,8 @@ Entrée en vigueur
 1998
 1999
 1997
-2006 S
 
+18 novembre
 18 novembre
 18 novembre
 18 novembre
@@ -2619,8 +2635,8 @@ Entrée en vigueur
 18 novembre
 18 novembre
 18 novembre
-3 juin
 
+2002
 2002
 2002
 2002
@@ -2664,11 +2680,10 @@ Entrée en vigueur
 2002
 2002
 2002
-2006
 
 0.107
 
-Droits de l’enfant - conv.
+Droits de l’enfant. Conv.
 
 Etats parties
 
@@ -2676,6 +2691,7 @@ Ratification
 Déclaration de
 succession (S)
 
+Monténégro
 Mozambique
 Myanmar
 Namibie
@@ -2719,8 +2735,8 @@ Suriname
 Swaziland
 Syrie
 Tchad
-Thaïlande
 
+23 octobre
 4 mars
 9 juin
 11 décembre
@@ -2764,10 +2780,10 @@ Thaïlande
 17 janvier
 16 juin
 16 mai
-30 avril
 
 Entrée en vigueur
 
+2006 S
 1999
 2000
 2001
@@ -2811,8 +2827,8 @@ Entrée en vigueur
 2002
 2000
 2002
-1998
 
+3 juin
 18 novembre
 18 novembre
 18 novembre
@@ -2856,8 +2872,8 @@ Entrée en vigueur
 18 novembre
 18 novembre
 18 novembre
-18 novembre
 
+2006
 2002
 2002
 2002
@@ -2889,7 +2905,6 @@ Entrée en vigueur
 2002
 2002
 2003
-2002
 2002
 2002
 2002
@@ -2914,6 +2929,7 @@ Ratification
 Déclaration de
 succession (S)
 
+Thaïlande
 Togo
 Trinité-et-Tobago
 Tunisie
@@ -2926,6 +2942,7 @@ Yémen
 Zambie
 Zimbabwe
 
+30 avril
 19 juin
 1er novembre
 29 mars
@@ -2946,6 +2963,7 @@ L’amendement ne vaut pas pour Tokélaou.
 
 Entrée en vigueur
 
+1998
 1996
 1996
 2001
@@ -2962,7 +2980,9 @@ Entrée en vigueur
 18 novembre
 18 novembre
 18 novembre
+18 novembre
 
+2002
 2002
 2002
 2002
