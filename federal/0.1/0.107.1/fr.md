@@ -4,8 +4,8 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Protocole facultatif du 25 mai 2000 à la Convention relative aux droits de l'enfant, concernant l'implication d'enfants dans les conflits armés"
 lang: "fr"
-version: "2012-10-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20121031/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20121031-fr-pdf-a.pdf"
+version: "2014-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20140521/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20140521-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 12 juin 20021
 Instrument de ratification déposé par la Suisse le 26 juin 2002
 Entré en vigueur pour la Suisse le 26 juillet 2002
 
-(Etat le 31 octobre 2012)
+(Etat le 21 mai 2014)
 
 Les Etats Parties au présent Protocole,
 encouragés par l’appui considérable recueilli par la Convention relative aux droits de
@@ -45,7 +45,8 @@ notant que l’art. 1 de la Convention relative aux droits de l’enfant spécif
 sens de ladite Convention, un enfant s’entend de tout être humain âgé de moins de
 18 ans, sauf si la majorité est atteinte plus tôt en vertu de la législation qui lui est
 applicable,
-
+convaincus que l’adoption d’un protocole facultatif se rapportant à la Convention
+qui relèverait l’âge minimum de l’enrôlement éventuel dans les forces armées et de
 RO 2002 3579; FF 2001 5977
 1
 Art. 1 al. 1 de l’AF du 12 juin 2002 (RO 2002 3578)
@@ -60,8 +61,6 @@ RS 0.312.1
 
 Droits de l’homme et libertés fondamentales
 
-convaincus que l’adoption d’un protocole facultatif se rapportant à la Convention
-qui relèverait l’âge minimum de l’enrôlement éventuel dans les forces armées et de
 la participation aux hostilités contribuera effectivement à la mise en œuvre du principe selon lequel l’intérêt supérieur de l’enfant doit être une considération primordiale dans toutes les décisions le concernant,
 notant que la vingt-sixième Conférence internationale de la Croix-Rouge et du
 Croissant-Rouge tenue en décembre 1995 a recommandé, notamment, que les parties à un conflit prennent toutes les mesures possibles pour éviter que des enfants de
@@ -89,7 +88,10 @@ armés,
 convaincus de la nécessité de renforcer la coopération internationale pour assurer la
 réadaptation physique et psychosociale et la réinsertion sociale des enfants qui sont
 victimes de conflits armés,
-
+encourageant la participation des communautés et, en particulier, des enfants et des
+enfants victimes, à la diffusion de l’information et aux programmes d’éducation
+concernant l’application du présent Protocole,
+sont convenus de ce qui suit:
 4
 5
 
@@ -98,15 +100,10 @@ victimes de conflits armés,
 RS 0.822.728.2
 RS 0.120
 
-Implication d’enfants dans les conflits armés.
-Prot. facultatif à la conv. relative aux droits de l’enfant
+Implication d’enfants dans les conflits armés. Prot. facultatif
 
 0.107.1
 
-encourageant la participation des communautés et, en particulier, des enfants et des
-enfants victimes, à la diffusion de l’information et aux programmes d’éducation
-concernant l’application du présent Protocole,
-sont convenus de ce qui suit:
 Art. 1
 Les Etats Parties prennent toutes les mesures possibles dans la pratique pour veiller à
 ce que les membres de leurs forces armées qui n’ont pas atteint l’âge de 18 ans ne
@@ -149,6 +146,10 @@ audit service.
 4. Tout Etat Partie peut, à tout moment, renforcer sa déclaration par voie de notification à cet effet adressée au Secrétaire général de l’Organisation des Nations Unies,
 qui en informe tous les autres Etats Parties. Cette notification prend effet à la date à
 laquelle elle est reçue par le Secrétaire général.
+5. L’obligation de relever l’âge minimum de l’engagement volontaire visée au
+par. 1 du présent article ne s’applique pas aux établissements scolaires placés sous
+l’administration ou le contrôle des forces armées des Etats Parties, conformément
+aux art. 28 et 29 de la Convention relative aux droits de l’enfant.
 
 3
 
@@ -156,10 +157,6 @@ laquelle elle est reçue par le Secrétaire général.
 
 Droits de l’homme et libertés fondamentales
 
-5. L’obligation de relever l’âge minimum de l’engagement volontaire visée au
-par. 1 du présent article ne s’applique pas aux établissements scolaires placés sous
-l’administration ou le contrôle des forces armées des Etats Parties, conformément
-aux art. 28 et 29 de la Convention relative aux droits de l’enfant.
 Art. 4
 1. Les groupes armés qui sont distincts des forces armées d’un Etat ne devraient en
 aucune circonstance enrôler ni utiliser dans les hostilités des personnes âgées de
@@ -190,17 +187,16 @@ réinsertion sociale des personnes qui sont victimes d’actes contraires au pr�
 Protocole, y compris par une coopération technique et une assistance financière.
 Cette assistance et cette coopération se feront en consultation avec les Etats Parties
 concernés et les organisations internationales compétentes.
-
-4
-
-Implication d’enfants dans les conflits armés.
-Prot. facultatif à la conv. relative aux droits de l’enfant
-
-0.107.1
-
 2. Les Etats Parties qui sont en mesure de le faire fournissent cette assistance par
 l’entremise des programmes multilatéraux, bilatéraux ou autres déjà en place ou, le
 cas échéant, dans le cadre d’un fonds de contributions volontaires constitué conformément aux règles établies par l’Assemblée générale.
+
+4
+
+Implication d’enfants dans les conflits armés. Prot. facultatif
+
+0.107.1
+
 Art. 8
 1. Chaque Etat Partie présente, dans les deux années qui suivent l’entrée en vigueur
 du présent Protocole en ce qui le concerne, un rapport au Comité des droits de
@@ -231,15 +227,16 @@ Art. 11
 notification écrite adressée au Secrétaire général de l’Organisation des Nations
 Unies, qui en informera les autres Etats Parties à la Convention et tous les Etats qui
 ont signé la Convention. La dénonciation prendra effet un an après la date à laquelle
+le Secrétaire général en aura reçu notification. Toutefois, si à l’expiration de ce délai
+d’un an, l’Etat Partie auteur de la dénonciation est engagé dans un conflit armé,
+celle-ci ne prendra pas effet avant la fin dudit conflit.
+
 5
 
 0.107.1
 
 Droits de l’homme et libertés fondamentales
 
-le Secrétaire général en aura reçu notification. Toutefois, si à l’expiration de ce délai
-d’un an, l’Etat Partie auteur de la dénonciation est engagé dans un conflit armé,
-celle-ci ne prendra pas effet avant la fin dudit conflit.
 2. Cette dénonciation ne saurait dégager l’Etat Partie de ses obligations en vertu du
 présent Protocole à raison de tout acte accompli avant la date à laquelle la dénonciation prend effet, pas plus qu’elle ne compromet en quelque manière que ce soit la
 poursuite de l’examen de toute question dont le Comité serait saisi avant la date de
@@ -270,10 +267,9 @@ tous les Etats qui ont signé la Convention.
 
 0.107.1
 
-Implication d’enfants dans les conflits armés.
-Prot. facultatif à la conv. relative aux droits de l’enfant
+Implication d’enfants dans les conflits armés. Prot. facultatif
 
-Champ d'application le 31 octobre 20126
+Champ d’application le 21 mai 20146
 Etats parties
 
 Ratification
@@ -310,6 +306,7 @@ Bulgarie*
 Burkina Faso*
 Burundi*
 Cambodge*
+Cameroun*
 Canada*
 Cap-Vert*
 Chili*
@@ -347,6 +344,7 @@ Chypre* **
 6 juillet
 24 juin
 16 juillet
+4 février
 7 juillet
 10 mai
 31 juillet
@@ -388,6 +386,7 @@ Entrée en vigueur
 2007
 2008
 2004
+2013
 2000
 2002 A
 2003
@@ -425,6 +424,7 @@ Entrée en vigueur
 5 août
 24 juillet
 16 août
+4 mars
 12 février
 10 juin
 31 août
@@ -462,6 +462,7 @@ Entrée en vigueur
 2007
 2008
 2004
+2013
 2002
 2002
 2003
@@ -471,7 +472,7 @@ Entrée en vigueur
 2010
 
 RO 2002 3585, 2003 2494, 2004 3879, 2005 3561, 2006 593, 2007 419 4669, 2008 4045,
-2009 1291, 2010 4523, 2012 405 6031.
+2009 1291, 2010 4523, 2012 405 6031, 2014 1313.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -506,7 +507,9 @@ El Salvador*
 Equateur*
 Erythrée*
 Espagne* **
+Estonie*
 Etats-Unis*
+Ethiopie*
 Finlande* **
 France*
 Gabon*
@@ -529,8 +532,6 @@ Japon*
 Jordanie*
 Kazakhstan*
 Kenya*
-Kirghizistan*
-Koweït*
 
 25 mai
 24 septembre
@@ -550,7 +551,9 @@ Koweït*
 7 juin
 16 février
 8 mars
+12 février
 23 décembre
+14 mai
 10 avril
 5 février
 21 septembre
@@ -573,8 +576,6 @@ Koweït*
 23 mai
 10 avril
 28 janvier
-13 août
-26 août
 
 8
 
@@ -598,7 +599,9 @@ Entrée en vigueur
 2004
 2005 A
 2002
+2014
 2002
+2014
 2002
 2003
 2010
@@ -621,8 +624,6 @@ Entrée en vigueur
 2007
 2003
 2002
-2003 A
-2004 A
 
 25 juin
 24 octobre
@@ -642,7 +643,9 @@ Entrée en vigueur
 7 juillet
 16 mars
 8 avril
+12 mars
 23 janvier
+14 juin
 10 mai
 5 mars
 21 octobre
@@ -665,8 +668,6 @@ Entrée en vigueur
 23 juin
 10 mai
 12 février
-13 septembre
-26 septembre
 
 2005
 2010
@@ -686,7 +687,9 @@ Entrée en vigueur
 2004
 2005
 2002
+2014
 2003
+2014
 2002
 2003
 2010
@@ -709,13 +712,10 @@ Entrée en vigueur
 2007
 2003
 2002
-2003
-2004
 
 0.107.1
 
-Implication d’enfants dans les conflits armés.
-Prot. facultatif à la conv. relative aux droits de l’enfant
+Implication d’enfants dans les conflits armés. Prot. facultatif
 
 Etats parties
 
@@ -724,6 +724,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Kirghizistan*
+Koweït*
 Laos*
 Lesotho*
 Lettonie*
@@ -755,6 +757,7 @@ Nouvelle-Zélande* b
 Oman*
 Ouganda*
 Ouzbékistan*
+Palestine*
 Panama*
 Paraguay*
 Pays-Bas*
@@ -764,10 +767,9 @@ Pologne* **
 Portugal*
 Qatar*
 République tchèque*
-Roumanie*
-Royaume-Uni* **
-Russie*
 
+13 août
+26 août
 20 septembre
 24 septembre
 19 décembre
@@ -799,6 +801,7 @@ Russie*
 17 septembre
 6 mai
 23 décembre
+7 avril
 8 août
 27 septembre
 24 septembre
@@ -808,12 +811,11 @@ Russie*
 19 août
 25 juillet
 30 novembre
-10 novembre
-24 juin
-24 septembre
 
 Entrée en vigueur
 
+2003 A
+2004 A
 2006 A
 2003
 2005
@@ -845,6 +847,7 @@ Entrée en vigueur
 2004 A
 2002 A
 2008 A
+2014 A
 2001
 2002
 2009
@@ -854,10 +857,9 @@ Entrée en vigueur
 2003
 2002 A
 2001
-2001
-2003
-2008
 
+13 septembre
+26 septembre
 20 octobre
 24 octobre
 19 janvier
@@ -889,6 +891,7 @@ Entrée en vigueur
 17 octobre
 6 juin
 23 janvier
+7 mai
 12 février
 27 octobre
 24 octobre
@@ -898,10 +901,9 @@ Entrée en vigueur
 19 septembre
 25 août
 12 février
-12 février
-24 juillet
-24 octobre
 
+2003
+2004
 2006
 2003
 2006
@@ -933,6 +935,7 @@ Entrée en vigueur
 2004
 2002
 2009
+2014
 2002
 2002
 2009
@@ -942,9 +945,7 @@ Entrée en vigueur
 2003
 2002
 2002
-2002
-2003
-2008
+
 9
 
 0.107.1
@@ -958,7 +959,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Roumanie*
+Royaume-Uni* **
+Jersey
+Russie*
 Rwanda*
+Sainte-Lucie*
 Saint-Marin*
 Saint-Siège*
 Saint-Vincent-et-les Grenadines*
@@ -990,8 +996,14 @@ Vanuatu*
 Venezuela*
 Vietnam*
 Yémen*
+Zimbabwe*
 
+10 novembre
+24 juin
+29 avril
+24 septembre
 23 avril
+15 janvier
 26 septembre
 24 octobre
 29 mars
@@ -1023,18 +1035,21 @@ Yémen*
 23 septembre
 20 décembre
 2 mars
+22 mai
 
 *
 **
-
-a
-b
 
 10
 
 Entrée en vigueur
 
+2001
+2003
+2014
+2008
 2002 A
+2014
 2011
 2001
 2011 A
@@ -1066,8 +1081,14 @@ Entrée en vigueur
 2003
 2001
 2007 A
+2013 A
 
+12 février
+24 juillet
+29 avril
+24 octobre
 23 mai
+15 février
 26 octobre
 12 février
 29 avril
@@ -1099,8 +1120,14 @@ Entrée en vigueur
 23 octobre
 12 février
 2 avril
+22 juin
 
 2002
+2003
+2014
+2008
+2002
+2014
 2011
 2002
 2011
@@ -1132,22 +1159,35 @@ Entrée en vigueur
 2003
 2002
 2007
+2013
 
 Réserves et déclarations.
 Objections.
 Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
 publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du
-site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit
+site Internet des Nations Unies: http://treaties.un.org ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
+
+0.107.1
+
+Implication d’enfants dans les conflits armés. Prot. facultatif
+
+Etats parties
+
+a
+b
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
+
 Cette signature est effectuée pour le Royaume de Belgique; elle engage également la
 Communauté française, la Communauté flamande et la Communauté germanophone.
 La présente acceptation ne s’appliquera aux Tokélaou que lorsque le Gouvernement
 néo-zélandais aura déposé une déclaration à ce sujet auprès du dépositaire.
-
-Implication d’enfants dans les conflits armés.
-Prot. facultatif à la conv. relative aux droits de l’enfant
-
-0.107.1
 
 Réserves et déclarations
 Suisse7
