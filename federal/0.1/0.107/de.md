@@ -4,8 +4,8 @@ sr: "0.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055"
 title: "Übereinkommen vom 20. November 1989 über die Rechte des Kindes"
 lang: "de"
-version: "2010-04-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20100408/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20100408-de-pdf-a.pdf"
+version: "2014-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20140521/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20140521-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 19962
 Ratifikationsurkunde durch die Schweiz hinterlegt am 24. Februar 1997
 In Kraft getreten für die Schweiz am 26. März 1997
 
-(Stand am 8. April 2010)
+(Stand am 21. Mai 2014)
 
 Präambel
 Die Vertragsstaaten dieses Übereinkommens –
@@ -86,7 +86,7 @@ haben folgendes vereinbart:
 SR 0.103.2
 SR 0.103.1
 
-Rechte des Kindes
+Rechte des Kindes. Übereink.
 
 0.107
 
@@ -166,7 +166,7 @@ treffen ist.
 
 4
 
-Rechte des Kindes
+Rechte des Kindes. Übereink.
 
 0.107
 
@@ -245,7 +245,7 @@ im Interesse der nationalen oder der öffentlichen Sicherheit, der öffentlichen
 
 6
 
-Rechte des Kindes
+Rechte des Kindes. Übereink.
 
 0.107
 
@@ -337,7 +337,7 @@ Bezug auf Eltern, Verwandte und einen Vormund zulässig ist und dass, soweit die
 und auf der Grundlage einer gegebenenfalls erforderlichen Beratung der
 Adoption zugestimmt haben;
 
-Rechte des Kindes
+Rechte des Kindes. Übereink.
 
 0.107
 
@@ -438,7 +438,7 @@ e)
 sicherzustellen, dass allen Teilen der Gesellschaft, insbesondere Eltern und
 Kindern, Grundkenntnisse über die Gesundheit und Ernährung des Kindes,
 
-Rechte des Kindes
+Rechte des Kindes. Übereink.
 
 0.107
 
@@ -530,7 +530,7 @@ b)
 dem Kind Achtung vor den Menschenrechten und Grundfreiheiten und den
 in der Charta der Vereinten Nationen verankerten Grundsätzen zu vermitteln;
 
-Rechte des Kindes
+Rechte des Kindes. Übereink.
 
 0.107
 
@@ -630,7 +630,7 @@ a)
 dass kein Kind der Folter oder einer anderen grausamen, unmenschlichen
 oder erniedrigenden Behandlung oder Strafe unterworfen wird. Für Straftaten, die von Personen vor Vollendung des achtzehnten Lebensjahrs begangen worden sind, darf weder die Todesstrafe noch lebenslange Freiheitsstrafe ohne die Möglichkeit vorzeitiger Entlassung verhängt werden;
 
-Rechte des Kindes
+Rechte des Kindes. Übereink.
 
 0.107
 
@@ -719,7 +719,7 @@ vi) die unentgeltliche Hinzuziehung eines Dolmetschers zu verlangen,
 wenn das Kind die Verhandlungssprache nicht versteht oder spricht,
 vii) sein Privatleben in allen Verfahrensabschnitten voll geachtet zu sehen.
 
-Rechte des Kindes
+Rechte des Kindes. Übereink.
 
 0.107
 
@@ -812,7 +812,7 @@ erhalten mit Zustimmung der Generalversammlung Bezüge aus Mitteln der Vereinten
 Fassung gemäss der Änd. vom 12. Dez. 1995, in Kraft seit 18. Nov. 2002
 (AS 2007 4095).
 
-Rechte des Kindes
+Rechte des Kindes. Übereink.
 
 0.107
 
@@ -891,7 +891,7 @@ Kraft.
 
 20
 
-Rechte des Kindes
+Rechte des Kindes. Übereink.
 
 0.107
 
@@ -940,9 +940,9 @@ Abgeschlossen in New York am 20. November 1989
 
 0.107
 
-Rechte des Kindes
+Rechte des Kindes. Übereink.
 
-Geltungsbereich des Übereinkommens am 8. April 20107
+Geltungsbereich des Übereinkommens am 21. Mai 20147
 Vertragsstaaten
 
 Ratifikation
@@ -983,13 +983,12 @@ Burkina Faso
 Burundi
 Chile
 China*
-Hongkong
+Hongkonga
 Macau
 Cook-Inseln*
 Costa Rica
 Côte d’Ivoire
 Dänemark* **
-Deutschland* **
 
 28. März
 1994
@@ -1059,8 +1058,6 @@ Deutschland* **
 1991
 19. Juli
 1991
-6. März
-1992
 
 27. April
 1994
@@ -1123,13 +1120,12 @@ Deutschland* **
 1991
 18. August
 1991
-5. April
-1992
 
 7
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 1998 2055, 2004 339, 2007 417, 2010 1619 und 2014 1311. Eine aktualisierte
+Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(www.eda.admin.ch/vertraege).
 
 23
 
@@ -1145,6 +1141,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Deutschland* **
 Dominica
 Dominikanische Republik
 Dschibuti*
@@ -1188,8 +1185,9 @@ Kasachstan
 Katar*
 Kenia
 Kirgisistan
-Kiribati*
 
+6. März
+1992
 13. März
 1991
 11. Juni
@@ -1269,8 +1267,9 @@ Kiribati*
 1990
 7. Oktober
 1994 B
-11. Dezember 1995 B
 
+5. April
+1992
 12. April
 1991
 11. Juli
@@ -1337,14 +1336,12 @@ Kiribati*
 1995
 2. September 1990
 6. November 1994
-10. Januar
-1996
 
 24
 
 0.107
 
-Rechte des Kindes
+Rechte des Kindes. Übereink.
 
 Vertragsstaaten
 
@@ -1354,6 +1351,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kiribati*
 Kolumbien*
 Komoren
 Kongo (Brazzaville)
@@ -1397,6 +1395,7 @@ Nepal
 Neuseeland*
 Nicaragua
 
+11. Dezember 1995 B
 28. Januar
 1991
 22. Juni
@@ -1472,6 +1471,8 @@ Nicaragua
 5. Oktober
 1990
 
+10. Januar
+1996
 27. Februar
 1991
 22. Juli
@@ -1564,7 +1565,10 @@ Inkrafttreten
 
 Niederlande* **
 Aruba*
-Niederländische Antillen*
+Curaçao*
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)*
+Sint Maarten*
 Niger
 Nigeria
 Niue
@@ -1573,6 +1577,7 @@ Oman*
 Österreich* **
 Pakistan
 Palau
+Palästina
 Panama
 Papua-Neuguinea
 Paraguay
@@ -1602,14 +1607,18 @@ Slowenien*
 Spanien*
 Sri Lanka
 St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
-Südafrika
-Sudan
 
 6. Februar
 1995
 18. Dezember 2000
+17. Dezember 1997
+
+8. März
+1995
+18. Dezember 2000
+17. Dezember 1997
+
+17. Dezember 1997
 17. Dezember 1997
 30. September 1990
 19. April
@@ -1623,6 +1632,8 @@ Sudan
 12. November 1990
 4. August
 1995 B
+2. April
+2014 B
 12. Dezember 1990
 2. März
 1993
@@ -1670,18 +1681,8 @@ Sudan
 1991
 24. Juli
 1990
-16. Juni
-1993
-26. Oktober
-1993
-16. Juni
-1995
-3. August
-1990
 
-8. März
-1995
-18. Dezember 2000
+17. Dezember 1997
 17. Dezember 1997
 30. Oktober
 1990
@@ -1696,6 +1697,8 @@ Sudan
 5. September 1992
 12. Dezember 1990
 3. September 1995
+2. Mai
+2014
 11. Januar
 1991
 1. April
@@ -1745,18 +1748,12 @@ Sudan
 11. August
 1991
 2. September 1990
-16. Juli
-1993
-25. November 1993
-16. Juli
-1995
-2. September 1990
 
 26
 
 0.107
 
-Rechte des Kindes
+Rechte des Kindes. Übereink.
 
 Vertragsstaaten
 
@@ -1766,6 +1763,10 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+St. Lucia
+St. Vincent und die Grenadinen
+Südafrika
+Sudan
 Suriname
 Swasiland*
 Syrien*
@@ -1796,17 +1797,25 @@ Bermudas*
 Britische Jungferninseln*
 Falklandinseln*
 Insel Man*
+Jersey
 Kaimaninseln*
 Montserrat*
-Pitcairn-Inseln (Ducie,
-Oeno, Henderson und
-Pitcairn)*
+Pitcairn-Inseln (Ducie, Oeno,
+Henderson und Pitcairn)*
 St. Helena und Nebengebiete
 (Ascension und Tristan da
 Cunha)*
 Turks- und Caicosinseln*
 Vietnam
 
+16. Juni
+1993
+26. Oktober
+1993
+16. Juni
+1995
+3. August
+1990
 1. März
 1993
 7. September 1995
@@ -1854,9 +1863,17 @@ Vietnam
 7. September 1994
 7. September 1994
 7. September 1994
+29. April
+2014
 7. September 1994
 7. September 1994
 
+16. Juli
+1993
+25. November 1993
+16. Juli
+1995
+2. September 1990
 31. März
 1993
 7. Oktober
@@ -1904,6 +1921,8 @@ Vietnam
 7. September 1994
 7. September 1994
 7. September 1994
+29. April
+2014
 7. September 1994
 7. September 1994
 
@@ -1919,7 +1938,6 @@ Vietnam
 7. September 1994
 7. September 1994
 2. September 1990
-
 27
 
 0.107
@@ -1952,12 +1970,16 @@ Inkrafttreten
 1992
 1991
 
-Vorbehalte und Erklärungen siehe hiernach.
+Vorbehalte und Erklärungen.
 Einwendungen siehe hiernach.
 Die Vorbehalte, Erklärungen und Einwendungen werden, mit Ausnahme der Schweiz,
 in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der
 Internetseite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der
 Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Bis zum 30. Juni 1997 war das Übereink. aufgrund einer Ausdehungserklärung Grossbritanniens in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine besondere
+Verwaltungsregion (SAR) der Volksrepubik China. Aufgrund der chinesisch-britischen
+Erklärung vom 19. Dez. 1984 bleiben diejenigen Abk., welche vor der Rückgabe an die
+Volksrepublik China in Hongkong anwendbar waren, auch in der SAR anwendbar.
 
 Vorbehalte und Erklärungen
 Schweiz8
@@ -1973,28 +1995,37 @@ und Ausländern keinen Familiennachzug gewährt, bleibt vorbehalten.
 Artikel 37 Buchstabe c
 Die Trennung zwischen Jugendlichen und Erwachsenen im Freiheitsentzug wird
 nicht ausnahmslos gewährleistet.
-Artikel 40
-Das schweizerische Jugendstrafverfahren, das weder einen bedingungslosen Anspruch auf einen Beistand noch die organisatorische und personelle Trennung zwischen untersuchenden und urteilenden Behörden sicherstellt, bleibt vorbehalten.
-...11
-...12
 
 8
 9
 10
-11
-12
 
 28
 
 Art. 1 Abs. 1 des BB vom 13. Dez. 1996 (AS 1998 2053)
 AS 2004 3877
 AS 2007 3839
-AS 2007 3839
-AS 2004 339 813
+
+Rechte des Kindes. Übereink.
 
 0.107
 
-Rechte des Kindes
+Artikel 40
+Das schweizerische Jugendstrafverfahren, das weder einen bedingungslosen Anspruch auf einen Beistand noch die organisatorische und personelle Trennung zwischen untersuchenden und urteilenden Behörden sicherstellt, bleibt vorbehalten.
+...11
+...12
+
+11
+12
+
+AS 2007 3839
+AS 2004 339 813
+
+29
+
+0.107
+
+Menschenrechte und Grundfreiheiten
 
 Geltungsbereich der Änderung am 20. März 2007
 Vertragsstaaten
@@ -2164,11 +2195,12 @@ Irland
 18. November 2002
 18. November 2002
 18. November 2002
-29
+
+30
 
 0.107
 
-Menschenrechte und Grundfreiheiten
+Rechte des Kindes. Übereink.
 
 Vertragsstaaten
 
@@ -2347,12 +2379,11 @@ Namibia
 18. November 2002
 18. November 2002
 18. November 2002
-
-30
+31
 
 0.107
 
-Rechte des Kindes
+Menschenrechte und Grundfreiheiten
 
 Vertragsstaaten
 
@@ -2529,11 +2560,12 @@ Tschechische Republik
 18. November 2002
 18. November 2002
 18. November 2002
-31
+
+32
 
 0.107
 
-Menschenrechte und Grundfreiheiten
+Rechte des Kindes. Übereink.
 
 Vertragsstaaten
 
@@ -2579,14 +2611,20 @@ Zypern
 
 a
 
-32
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
 
 Die Änderung gilt nicht für Tokelau.
 
-18. November 2002
-18. November 2002
-18. November 2002
-18. November 2002
-18. November 2002
-18. November 2002
-18. November 2002
+33
+
+0.107
+
+34
+
+Menschenrechte und Grundfreiheiten
