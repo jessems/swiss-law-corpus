@@ -4,8 +4,8 @@ sr: "0.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055"
 title: "Convenzione del 20 novembre 1989 sui diritti del fanciullo"
 lang: "it"
-version: "2010-04-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20100408/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20100408-it-pdf-a.pdf"
+version: "2014-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20140521/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20140521-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 13 dicembre 19962
 Ratificata dalla Svizzera con strumento depositato il 24 febbraio 1997
 Entrata in vigore per la Svizzera il 26 marzo 1997
 
-(Stato 8 aprile 2010)
+(Stato 21 maggio 2014)
 
 Preambolo
 Gli Stati parti alla presente Convenzione
@@ -58,7 +58,7 @@ RS 0.120
 
 0.107
 
-Diritto dell’uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 In considerazione del fatto che occorre preparare pienamente il fanciullo ad avere
 una sua vita individuale nella Società, ed educarlo nello spirito degli ideali proclamati nello Statuto delle Nazioni Unite, in particolare in uno spirito di pace, di dignità, di tolleranza, di libertà, di uguaglianza e di solidarietà,
@@ -138,7 +138,7 @@ entro i limiti delle risorse di cui dispongono e, se del caso, nell’ambito del
 
 0.107
 
-Diritto dell’uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 Art. 5
 Gli Stati parti rispettano la responsabilità, il diritto ed il dovere dei genitori o, se del
@@ -215,7 +215,7 @@ del suo grado di maturità.
 
 0.107
 
-Diritto dell’uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 2. A tal fine, si darà in particolare al fanciullo la possibilità di essere ascoltato in
 ogni procedura giudiziaria o amministrativa che lo concerne, sia direttamente, sia
@@ -315,7 +315,7 @@ oppure ad ogni altra persona che ha il suo affidamento.
 
 0.107
 
-Diritto dell’uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 2. Le suddette misure di protezione comporteranno, a seconda del caso, procedure
 efficaci per la creazione di programmi sociali finalizzati a fornire l’appoggio necessario al fanciullo e a coloro ai quali egli è affidato, nonché per altre forme di prevenzione, ed ai fini dell’individuazione, del rapporto, del rinvio, dell’inchiesta, della
@@ -408,7 +408,7 @@ ai quali il minore è affidato. Tale aiuto è concepito in modo tale che i minor
 
 0.107
 
-Diritto dell’uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 alla formazione, alle cure sanitarie, alla riabilitazione, alla preparazione al lavoro ed
 alle attività ricreative e possano beneficiare di questi servizi in maniera atta a concretizzare la più completa integrazione sociale ed il loro sviluppo personale, anche
@@ -501,7 +501,7 @@ delle possibilità:
 
 0.107
 
-Diritto dell’uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 a)
 
@@ -613,7 +613,7 @@ ogni adeguata misura a livello nazionale, bilaterale e multilaterale per impedir
 
 0.107
 
-Diritto dell’uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 a)
 
@@ -714,7 +714,7 @@ stata legalmente stabilita;
 
 0.107
 
-Diritto dell’uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 ii)
 
@@ -807,7 +807,7 @@ Nuovo testo giusta la Dec. del 12 dic. 1995, in vigore il 18 nov. 2002 (RU 2007 
 
 0.107
 
-Diritto dell’uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 7. In caso di decesso o di dimissioni di un membro del Comitato oppure se, per
 qualsiasi altro motivo, un membro dichiara di non poter più esercitare le sue funzioni in seno al Comitato, lo Stato parte che aveva presentato la sua candidatura
@@ -898,7 +898,7 @@ depositati presso il Segretario Generale dell’Organizzazione delle Nazioni Uni
 
 0.107
 
-Diritto dell’uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 Art. 48
 La presente Convenzione rimarrà aperta all’adesione di ogni Stato. Gli strumenti di
@@ -962,9 +962,9 @@ Fatto a New York, il 20 novembre 1989.
 
 0.107
 
-Diritto dell’uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
-Campo d’applicazione della Convenzione l'8 aprile 20107
+Campo d’applicazione il 21 maggio 20147
 Stati partecipanti
 
 Ratifica
@@ -1008,6 +1008,8 @@ Capo Verde
 Ceca, Repubblica*
 Ciad
 Cile
+Cina*
+Hong Konga
 
 28 marzo
 27 febbraio
@@ -1045,6 +1047,8 @@ Cile
 22 febbraio
 2 ottobre
 13 agosto
+2 marzo
+7 settembre
 
 7
 
@@ -1088,6 +1092,8 @@ Entrata in vigore
 1993 S
 1990
 1990
+1992
+1994
 
 27 aprile
 1994
@@ -1145,9 +1151,13 @@ Entrata in vigore
 1° gennaio 1993
 1° novembre 1990
 12 settembre 1990
+1° aprile
+1992
+7 settembre 1994
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (http://www.dfae.admin.ch/trattati).
+RU 1998 2055, 2004 339, 2007 417, 2010 1619 e 2014 1311.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 0.107
 
@@ -1160,8 +1170,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Cina*
-Hong Konga
 Macao
 Cipro
 Colombia*
@@ -1201,9 +1209,11 @@ Grecia
 Grenada
 Guatemala
 Guinea
+Guinea equatoriale
+Guinea-Bissau
+Guyana
+Haiti
 
-2 marzo
-7 settembre
 19 ottobre
 7 febbraio
 28 gennaio
@@ -1243,11 +1253,13 @@ Guinea
 5 novembre
 6 giugno
 13 luglio
+15 giugno
+20 agosto
+14 gennaio
+8 giugno
 
 Entrata in vigore
 
-1992
-1994
 1999
 1991
 1991
@@ -1287,9 +1299,11 @@ Entrata in vigore
 1990
 1990
 1990 A
+1992 A
+1990
+1991
+1995
 
-1° aprile
-7 settembre
 20 dicembre
 9 marzo
 27 febbraio
@@ -1329,9 +1343,11 @@ Entrata in vigore
 5 dicembre
 2 settembre
 2 settembre
+15 luglio
+19 settembre
+13 febbraio
+8 luglio
 
-1992
-1994
 1999
 1991
 1991
@@ -1371,12 +1387,16 @@ Entrata in vigore
 1990
 1990
 1990
+1992
+1990
+1991
+1995
 
 23
 
 0.107
 
-Diritto dell’uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 Stati partecipanti
 
@@ -1385,10 +1405,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Guinea equatoriale
-Guinea-Bissau
-Guyana
-Haiti
 Honduras
 India*
 Indonesia
@@ -1426,11 +1442,13 @@ Mauritania
 Maurizio
 Messico
 Micronesia
+Moldova
+Monaco*
+Mongolia
+Montenegro
+Mozambico
+Myanmar
 
-15 giugno
-20 agosto
-14 gennaio
-8 giugno
 10 agosto
 11 dicembre
 5 settembre
@@ -1468,15 +1486,17 @@ Micronesia
 26 luglio
 21 settembre
 5 maggio
+26 gennaio
+21 giugno
+5 luglio
+23 ottobre
+26 aprile
+15 luglio
 
 24
 
 Entrata in vigore
 
-1992 A
-1990
-1991
-1995
 1990
 1992 A
 1990
@@ -1514,11 +1534,13 @@ Entrata in vigore
 1990 A
 1990
 1993 A
+1993 A
+1993 A
+1990
+2006 S
+1994
+1991 A
 
-15 luglio
-19 settembre
-13 febbraio
-8 luglio
 9 settembre
 10 gennaio
 5 ottobre
@@ -1556,11 +1578,13 @@ Entrata in vigore
 2 settembre
 21 ottobre
 4 giugno
+25 febbraio
+21 luglio
+2 settembre
+3 giugno
+26 maggio
+14 agosto
 
-1992
-1990
-1991
-1995
 1990
 1993
 1990
@@ -1598,6 +1622,12 @@ Entrata in vigore
 1990
 1990
 1993
+1993
+1993
+1990
+2006
+1994
+1991
 
 0.107
 
@@ -1612,12 +1642,6 @@ successione (S)
 
 Entrata in vigore
 
-Moldova
-Monaco*
-Mongolia
-Montenegro
-Mozambico
-Myanmar
 Namibia
 Nauru
 Nepal
@@ -1629,10 +1653,14 @@ Norvegia**
 Nuova Zelanda*
 Oman*
 Paesi Bassi* **
-Antille olandesi*
 Aruba*
+Curaçao* a
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)*
+Sint Maarten*
 Pakistan
 Palau
+Palestina
 Panama
 Papua Nuova Guinea
 Paraguay
@@ -1648,19 +1676,16 @@ Isole Caimane*
 Isole Falkland*
 Isole Turche e Caicos*
 Isole Vergini britanniche*
+Jersey
 Montserrat*
 Sant’Elena e dipendenze
 (Ascension e Tristan da
 Cunha)*
 gruppo Pitcairn (Ducie, Oeno,
 Henderson e Pitcairn)*
+Rep. Centrafricana
+Romania
 
-26 gennaio
-21 giugno
-5 luglio
-23 ottobre
-26 aprile
-15 luglio
 30 settembre
 27 luglio
 14 settembre
@@ -1672,10 +1697,56 @@ Henderson e Pitcairn)*
 6 aprile
 9 dicembre
 6 febbraio
-17 dicembre
 18 dicembre
+17 dicembre
+
+1990
+1994 A
+1990
+1990
+1990
+1991
+1995 A
+1991
+1993
+1996 A
+1995
+2000
+1997
+
+30 ottobre
+26 agosto
+14 ottobre
+4 novembre
+30 ottobre
+19 maggio
+19 gennaio
+7 febbraio
+6 maggio
+8 gennaio
+8 marzo
+18 dicembre
+17 dicembre
+
+1990
+1994
+1990
+1990
+1990
+1991
+1996
+1991
+1993
+1997
+1995
+2000
+1997
+
+17 dicembre
+17 dicembre
 12 novembre
 4 agosto
+2 aprile
 12 dicembre
 2 marzo
 25 settembre
@@ -1691,29 +1762,14 @@ Henderson e Pitcairn)*
 7 settembre
 7 settembre
 7 settembre
+29 aprile
 7 settembre
 
-1993 A
-1993 A
-1990
-2006 S
-1994
-1991 A
-1990
-1994 A
-1990
-1990
-1990
-1991
-1995 A
-1991
-1993
-1996 A
-1995
 1997
-2000
+1997
 1990
 1995 A
+2014 A
 1990
 1993
 1990
@@ -1729,29 +1785,14 @@ Henderson e Pitcairn)*
 1994
 1994
 1994
+2014
 1994
 
-25 febbraio
-21 luglio
-2 settembre
-3 giugno
-26 maggio
-14 agosto
-30 ottobre
-26 agosto
-14 ottobre
-4 novembre
-30 ottobre
-19 maggio
-19 gennaio
-7 febbraio
-6 maggio
-8 gennaio
-8 marzo
 17 dicembre
-18 dicembre
+17 dicembre
 12 dicembre
 3 settembre
+2 maggio
 11 gennaio
 1° aprile
 25 ottobre
@@ -1767,29 +1808,14 @@ Henderson e Pitcairn)*
 7 settembre
 7 settembre
 7 settembre
+29 aprile
 7 settembre
 
-1993
-1993
-1990
-2006
-1994
-1991
-1990
-1994
-1990
-1990
-1990
-1991
-1996
-1991
-1993
 1997
-1995
 1997
-2000
 1990
 1995
+2014
 1991
 1993
 1990
@@ -1805,6 +1831,7 @@ Henderson e Pitcairn)*
 1994
 1994
 1994
+2014
 1994
 
 7 settembre
@@ -1816,18 +1843,26 @@ Henderson e Pitcairn)*
 1994
 
 7 settembre
+23 aprile
+28 settembre
 
 1994
+1992
+1990
 
 7 settembre
+23 maggio
+28 ottobre
 
 1994
+1992
+1990
 
 25
 
 0.107
 
-Diritto dell’uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 Stati partecipanti
 
@@ -1836,8 +1871,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Rep. Centrafricana
-Romania
 Ruanda
 Russia
 Saint Kitts e Nevis
@@ -1877,9 +1910,11 @@ Turkmenistan
 Tuvalu
 Ucraina
 Uganda
+Ungheria
+Uruguay*
+Uzbekistan
+Vanuatu
 
-23 aprile
-28 settembre
 24 gennaio
 16 agosto
 24 luglio
@@ -1919,13 +1954,15 @@ Uganda
 22 settembre
 28 agosto
 17 agosto
+7 ottobre
+20 novembre
+29 giugno
+7 luglio
 
 26
 
 Entrata in vigore
 
-1992
-1990
 1991
 1990
 1990
@@ -1965,9 +2002,11 @@ Entrata in vigore
 1995 A
 1991
 1990
+1991
+1990
+1994 A
+1993
 
-23 maggio
-28 ottobre
 23 febbraio
 15 settembre
 2 settembre
@@ -2007,9 +2046,11 @@ Entrata in vigore
 22 ottobre
 27 settembre
 16 settembre
+6 novembre
+20 dicembre
+29 luglio
+6 agosto
 
-1992
-1990
 1991
 1990
 1990
@@ -2049,6 +2090,10 @@ Entrata in vigore
 1995
 1991
 1990
+1991
+1990
+1994
+1993
 
 0.107
 
@@ -2061,20 +2106,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Ungheria
-Uruguay*
-Uzbekistan
-Vanuatu
 Venezuela*
 Vietnam
 Yemen
 Zambia
 Zimbabwe
 
-7 ottobre
-20 novembre
-29 giugno
-7 luglio
 13 settembre
 28 febbraio
 1° maggio
@@ -2088,41 +2125,31 @@ a
 
 Entrata in vigore
 
-1991
-1990
-1994 A
-1993
 1990
 1990
 1991
 1991
 1990
 
-6 novembre
-20 dicembre
-29 luglio
-6 agosto
 13 ottobre
 2 settembre
 31 maggio
 5 gennaio
 11 ottobre
 
-1991
-1990
-1994
-1993
 1990
 1990
 1991
 1992
 1990
 
-Riserve e dichiarazioni, vedi qui appresso.
+Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, dichiarazioni ed obiezioni, ad eccezione di quelle della Svizzera, non sono
-pubblicate nella RU. I testi originali si possono consultare sotto: www.untreaty.un.org/ od
-ottenere presso il DDIP/DFAE, Sezione trattati internazionali, 3003 Berna.
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU, eccetto quelle della
+Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet
+dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
+Berna.
 Sino al 30 giu. 1997 la Conv. era applicabile a Hong Kong sulla base di una dichiarazione
 d’estensione territoriale del Regno Unito. A partire dal 1° lug. 1997 Hong Kong è
 divenuta una Regione amministrativa speciale (RAS) della Repubblica popolare di Cina.
@@ -2154,7 +2181,7 @@ RU 2007 3839
 
 0.107
 
-Diritto dell’uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 Articolo 40:
 È fatta salva la procedura penale minorile svizzera, la quale non garantisce né il
@@ -2406,7 +2433,7 @@ Entrata in vigore
 
 0.107
 
-Diritto dell’uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 Stati partecipanti
 
@@ -2883,7 +2910,7 @@ Entrata in vigore
 
 0.107
 
-Diritto dell’uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 Stati partecipanti
 
