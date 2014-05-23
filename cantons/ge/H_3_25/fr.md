@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 3 25"
 title: "Loi sur l’Aéroport international de Genève"
 lang: "fr"
-version: "2014-02-15"
-source: "https://www.lexfind.ch/tolv/174789/fr"
+version: "2014-05-24"
+source: "https://www.lexfind.ch/tolv/174791/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31358"
 format: "pdf"
 ---
@@ -78,8 +78,7 @@ c) 1 membre désigné en son sein par le Conseil administratif de la commune du 
 d) 1 membre désigné en son sein par le Conseil administratif de la commune de Meyrin;
 e) 2 membres désignés par le Conseil d’Etat, sur proposition des chefs des départements de l’économie publique des cantons romands;
 f) 1 membre désigné par le Conseil d’Etat, sur proposition des présidents des Conseils généraux des départements français limitrophes;
-g) 2 membres désignés par le Conseil d’Etat, parmi les compagnies aériennes opérant à Genève;
-h) 3 membres élus par le personnel de l’établissement. (2)
+g) 3 membres élus par le personnel de l’établissement. (14)
 2 Les administrateurs désignés par le Conseil d’Etat, conformément à l’alinéa 1, lettre b, doivent être choisis en fonction de leurs compétences ou de leur expérience dans le domaine
 de la gestion ou de l’aviation civile et représentant, dans la mesure du possible, les diverses tendances de la vie économique et sociale du canton et de sa région.(2)
 Mode d’élection
@@ -89,8 +88,8 @@ Mode d’élection
 cumul.
 5 Ont le droit de vote pour élire ces deux administrateurs, les employés de l’établissement y travaillant depuis au moins 2 ans à un poste à mi-temps au minimum.
 Art. 8 Durée du mandat
-1 Les administrateurs sont nommés ou élus pour une période de 4 ans, commençant le 1 er mars de l’année qui suit le renouvellement du Grand Conseil et du Conseil d’Etat. Ils sont
-rééligibles deux fois de suite.
+1 Les administrateurs sont nommés ou élus pour une période de 5 ans, commençant le 1 er juin de l’année qui suit le renouvellement du Grand Conseil et du Conseil d’Etat. Ils sont
+rééligibles deux fois de suite.(14)
 Absence
 
 2 Le membre du conseil d’administration qui n’assiste pas à la moitié des séances de ce conseil au cours d’un exercice est réputé démissionnaire de plein droit, sauf motif valable
@@ -105,8 +104,21 @@ pour le compte de celui-ci.
 Art. 10 Responsabilité
 Les membres du conseil d’administration sont personnellement responsables envers l’établissement des dommages qu’ils causent en manquant, consciemment ou par négligence, aux
 devoirs de leur fonction.
-Art. 11 Révocation
+Art. 10A(14) Secret de fonction
 
+1 Les administrateurs sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leur mandat.
+2 Cette obligation est rappelée dans l’arrêté de nomination, avec la précision que sa violation est sanctionnée par l’article 320 du code pénal suisse.
+3 A moins qu’une disposition légale n’en dispose autrement, l’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal suisse est :
+a) le président du conseil d’administration pour les membres du conseil d’administration, les membres de la direction et les collaborateurs de l’institution;
+b) le Conseil d’Etat pour le président du conseil d’administration.
+4 Les dispositions légales relatives au secret fiscal et à ses exceptions sont réservées.
+5 L’article 33 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, est réservé.
+6 Les alinéas 1 et 3 s’appliquent également à toute personne participant aux travaux du conseil, des commissions, des sous-commissions ou des groupes de travail en dépendant, y
+compris les personnes auditionnées qui doivent en être informées au préalable.
+Art. 10B(14) Exhortation
+Lors de l’entrée en fonction des administrateurs, le président du conseil d’administration doit attirer expressément leur attention sur les obligations mentionnées dans le présent chapitre
+et sur le fait qu’ils s’exposent à des sanctions en cas de violation de ces devoirs.
+Art. 11 Révocation
 Quel que soit le mode de nomination, le Conseil d’Etat peut en tout temps révoquer un membre du conseil d’administration pour justes motifs. Est notamment considéré comme tel le
 fait que, pendant la durée de ses fonctions, le membre du conseil d’administration s’est rendu coupable d’un acte grave, a manqué à ses devoirs ou est devenu incapable de bien gérer.
 Art. 12 Président, vice-présidents – Rémunération – Secrétariat
@@ -180,6 +192,7 @@ d’administration.
 Art. 20 Ressources
 1 Les ressources de l’établissement sont :
 a) les recettes aéronautiques;
+
 b) les recettes commerciales, soit notamment le produit des concessions, locations, droits de gérance ou rentes foncières;
 c) les contributions de la Confédération et, cas échéant, des cantons et autres collectivités et corporations publiques suisses et françaises;
 d) les contributions des compagnies aériennes et d’autres organismes publics ou privés;
@@ -193,7 +206,6 @@ Chapitre IV Commission consultative pour la lutte contre les nuisances dues au t
 Art. 22 Principe
 Il est institué une commission consultative pour la lutte contre les nuisances dues au trafic aérien (ci-après : la commission consultative).
 Art. 23 Buts en général
-
 1 La commission consultative a pour but de permettre les échanges d’informations et la concertation nécessaires entre l’établissement, les communes riveraines, les associations de
 protection de l’environnement et les utilisateurs, soit en particulier les compagnies aériennes.
 2 Elle veille à ce que l’établissement tienne compte, dans son activité, des objectifs de protection de l’environnement conformément à l’article 2, alinéa 2.
@@ -219,13 +231,12 @@ k) d’un professionnel de la navigation aérienne (pilote de ligne);
 l) d’un représentant de l’aviation générale;
 m) d’un architecte ou ingénieur acousticien.
 2 Les membres indiqués sous lettres e à l sont désignés par le Conseil d’Etat sur proposition des organismes et associations intéressées.
-Art. 26 Nomination et durée du mandat
-Les membres sont nommés par le Conseil d’Etat pour une période de 4 ans; leur mandat est renouvelable.
-Art. 27 Présidence
-1 La commission consultative est présidée par le directeur général de l’aéroport ou, en son absence, par le chef de service chargé de l’environnement.
-Secrétariat
-
-2 Le secrétariat de la commission consultative est assuré par la direction de l’aéroport.
+Art. 26(14) Nomination et durée du mandat
+Les membres sont nommés par le Conseil d’Etat pour une période de 5 ans; leur mandat est renouvelable.
+Art. 27(14) Présidence et vice-présidence
+1 La commission consultative choisit son président et son vice-président en son sein.
+2 Le président et le vice-président sont élus pour une durée de 5 ans.
+3 Le directeur général de l’aéroport et le chef de service chargé des questions d’environnement ne sont pas éligibles.
 Art. 28 Sous-commissions
 1 La commission consultative peut se subdiviser en sous-commissions pour l’étude de certaines questions spécifiques.
 2 Les sous-commissions font rapport à la commission plénière qui est seule habilitée à exprimer les avis prévus aux articles 23 et 24.
@@ -261,6 +272,7 @@ Art. 36 Charges financières
 nuisances qu'ils pourraient subir du fait de l'exploitation de ce dernier.(6)
 2 De même, l’établissement assume l’amortissement de ses biens propres.
 Art. 37 Réserve générale
+
 1 Le 50% au plus du solde le cas échéant disponible, après paiement des charges mentionnées à l’article 36, est attribué à la réserve générale de l’établissement.
 2 Le bénéfice de l’établissement après attribution prévue à l’alinéa 1 est versé à l’Etat.
 Art. 38(12) Compétences du Conseil d’Etat
@@ -317,6 +329,7 @@ Entrée en vigueur
 14.09.2012
 04.10.2013
 15.02.2014
+28.03.2014
 
 25.06.1994
 07.02.1997
@@ -331,6 +344,7 @@ Entrée en vigueur
 23.03.2013
 01.01.2014
 15.02.2014
+24.05.2014
 
 Modifications :
 1. n.t. : dénomination du département (25/1c)
@@ -346,3 +360,6 @@ Modifications :
 11. a. : 41/3
 12. n.t. : 13/2e 2°, 13/2e 3°, 38
 13. n.t. : rectification selon 7C/1, B 2 05 (25/1b, 25/1c)
+14. n. : 10A, 10B;
+n.t. : 8/1, 26, 27;
+a. : 7/1g (d. : 7/1h >> 7/1g)
