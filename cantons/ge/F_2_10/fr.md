@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 10"
 title: "Loi d'application de la loi fédérale sur les étrangers"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/175512/fr"
+version: "2014-05-24"
+source: "https://www.lexfind.ch/tolv/175513/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31431"
 format: "pdf"
 ---
@@ -43,9 +43,7 @@ de première instance(19).
 2 Les décisions du département de la solidarité et de l'emploi en matière de marché du travail, peuvent faire l'objet d'un recours auprès du Tribunal administratif de première
 instance(19) pour contrôle de la légalité de la décision attaquée. Le Conseil d'Etat reçoit copie du recours et, le cas échéant, peut inviter l'autorité de première instance à reconsidérer la
 décision entreprise.
-Art. 4 (18) Autorité de recours
-Lorsqu’il est compétent en matière de police des étrangers, le Tribunal administratif de première instance siège dans la composition d’un juge, qui le préside, et de deux juges
-assesseurs de formation juridique.
+Art. 4 (23)
 
 Chapitre II(4) Dispositions particulières
 Art. 5 (13) Mesures d’éloignement
@@ -88,12 +86,12 @@ a) ordonner l’interdiction de quitter un territoire assigné ou de pénétrer 
 b) ordonner la mise en rétention, la mise en détention en phase préparatoire, en vue de renvoi ou d'expulsion pour non-collaboration à l'obtention des documents de voyage ou
 pour insoumission (art. 73, 75, 76, 77 et 78 de la loi fédérale);
 c) soumettre un étranger à la fouille et à la saisie de ses biens au dehors de son domicile (art. 70, al. 1, de la loi fédérale; art. 9 de la loi sur l'asile);
-d) demander au président du Tribunal administratif de première instance (20) d'ordonner la fouille, à son domicile, d'un étranger et la saisie de ses biens, (art. 70, al. 1, de la loi
-fédérale; art. 9 de la loi sur l'asile) ou la perquisition d'un appartement ou d'autres locaux (art. 70, al. 2, de la loi fédérale).(13)
-3 Le président du Tribunal administratif de première instance (20) est compétent pour ordonner la fouille, à son domicile, d'un étranger et la saisie de ses biens (art. 70, al. 1, de la loi
-
-fédérale; art. 9 de la loi sur l'asile) ou la perquisition d'un appartement ou d'autres locaux (art. 70, al. 2, de la loi fédérale).(13)
+d) demander au Tribunal administratif de première instance d’ordonner la fouille, à son domicile, d’un étranger et la saisie de ses biens (art. 70, al. 1, de la loi fédérale; art. 9 de la
+loi sur l’asile) ou la perquisition d’un appartement ou d’autres locaux (art. 70, al. 2, de la loi fédérale). (23)
+3 Le Tribunal administratif de première instance est compétent pour ordonner la fouille, à son domicile, d’un étranger et la saisie de ses biens (art. 70, al. 1, de la loi fédérale; art. 9 de
+la loi sur l’asile) ou la perquisition d’un appartement ou d’autres locaux (art. 70, al. 2, de la loi fédérale).(23)
 4 Le Tribunal administratif de première instance (20) est compétent pour :
+
 a) examiner sur opposition la légalité et l'adéquation de l'interdiction de quitter un territoire assigné ou de pénétrer dans une région déterminée (art. 74 de la loi fédérale);
 b) prolonger à chaque fois de 6 mois au plus l'interdiction de quitter un territoire assigné ou de pénétrer dans une région déterminée;
 c) statuer sur les demandes de levée d'interdiction de quitter un territoire assigné ou de pénétrer dans une région déterminée déposées par l'étranger;
@@ -115,10 +113,10 @@ concernée devant l’officier de police. A défaut, ou si le mandataire ne peut
 5 Dans tous les cas, la décision de mise en rétention ou de mise en détention est communiquée par le moyen le plus rapide au mandataire qui doit pouvoir s'entretenir librement et
 sans délai avec son mandant.(13)
 6 Un téléphone est mis à disposition de l’étranger pour qu’il puisse prévenir une personne de son choix habitant en Suisse (art. 13d, al. 1, de la loi fédérale). (8)
-Art. 7B (4) Procédure devant le président du Tribunal administratif de première instance (20)
-1 Le président du Tribunal administratif de première instance (20) est saisi par l’officier de police d’une demande écrite et sommairement motivée en vue d’une fouille, à son domicile,
-d’un étranger ou de ses biens, ou d’une perquisition d’un appartement ou d’autres locaux.
-2 Il statue sans délai. Il peut se faire suppléer par chacun des membres titulaires ou suppléants du Tribunal administratif de première instance (20).
+Art. 7B (23) Procédure devant le Tribunal administratif de première instance
+1 Le Tribunal administratif de première instance est saisi par l’officier de police d’une demande écrite et sommairement motivée en vue d’une fouille, à son domicile, d’un étranger ou de
+ses biens, ou d’une perquisition d’un appartement ou d’autres locaux.
+2 Il statue sans délai.
 Art. 8 (4) Saisine du Tribunal administratif de première instance (20)
 1 Les interdictions de quitter un territoire assigné ou de pénétrer dans une région déterminée peuvent faire l'objet d'une opposition auprès du Tribunal administratif de première
 instance(20), dans un délai de 10 jours à compter de leur notification, pour contrôle de leur légalité et de leur adéquation. L'opposition n'a pas d'effet suspensif. Les requêtes de contrôle
@@ -127,8 +125,9 @@ de la légalité de la mise en rétention sont déposées dans un délai de 10 j
 administratif de première instance(20) d’une requête écrite et motivée, au plus tard 96 heures avant l’expiration des 6 mois d’interdiction.
 3 Les ordres de mise ou de maintien en détention de l’officier de police sont transmis sans délai au Tribunal administratif de première instance (20) pour contrôle de la légalité et de
 l’adéquation de la détention.
-4 S'il entend demander la prolongation de la détention en vue de renvoi ou d'expulsion, pour insoumission ou pour non collaboration à l'obtention des documents de voyage, l'office
-cantonal de la population doit saisir le Tribunal administratif de première instance (20) d'une requête écrite et motivée, au plus tard 96 heures avant l'expiration de la détention. (13)
+4 S’il entend demander la prolongation de la détention en vue de renvoi ou d’expulsion, pour insoumission ou pour non collaboration à l’obtention des documents de voyage, l’office
+cantonal de la population et des migrations doit saisir le Tribunal administratif de première instance d’une requête écrite et motivée, au plus tard 8 jours ouvrables avant l’expiration de la
+détention.(23)
 5 Les demandes de levée de détention et de levée d’interdiction de quitter un territoire assigné ou de pénétrer dans une région déterminée doivent être adressées par écrit au Tribunal
 administratif de première instance(20).
 Art. 9 (4) Procédure devant le Tribunal administratif de première instance (20)
@@ -141,8 +140,8 @@ Le Tribunal administratif de première instance (20) peut confirmer, réformer o
 par l'office cantonal de la population, sur les demandes de levée d'interdiction déposées par l'étranger et sur les requêtes du contrôle, a posteriori, de la légalité de la rétention. (13)
 3 Il dispose de 96 heures au plus après la mise en détention pour examiner la légalité et l'adéquation de la détention. Il peut confirmer, réformer ou annuler la décision de l'officier de
 police; le cas échéant, il ordonne la mise en liberté de l'étranger.(13)
-4 Il statue dans les 96 heures qui suivent sa saisine sur les requêtes de prolongation de détention de l’office cantonal de la population ou sur les demandes de levée de détention faites
-par l’étranger. Le cas échéant, il ordonne la mise en liberté de l’étranger.
+4 Il statue dans les 8 jours ouvrables qui suivent sa saisine sur les requêtes de prolongation de détention de l’office cantonal de la population et des migrations ou sur les demandes de
+levée de détention faites par l’étranger. Le cas échéant, il ordonne la mise en liberté de l’étranger.(23)
 5 Il statue au terme d’une procédure orale.
 6 Il notifie sa décision motivée à l’étranger, à son mandataire, ainsi qu’aux autorités concernées.
 Art. 10(4) Recours à la chambre administrative de la Cour de justice (19)
@@ -170,8 +169,8 @@ conditions de séjour jusqu'à l'exécution de son renvoi ou de son expulsion.
 
 Chapitre IIA(11) Dispositions pénales
 Art. 12C(13)
-
 Art. 12D(11) Compétences
+
 1 Le département (17) et le département de la solidarité et de l'emploi prononcent, dans leurs domaines de compétences respectifs, les sanctions pénales prévues par l'article 120 de la
 loi fédérale et ses ordonnances d'exécution.(13)
 2 (13)
@@ -258,6 +257,7 @@ vigueur
 21.02.2012
 10.05.2012
 03.09.2012
+28.03.2014
 
 01.01.2009
 01.01.2011
@@ -268,6 +268,7 @@ vigueur
 21.02.2012
 28.07.2012
 03.09.2012
+24.05.2014
 
 Modifications :
 1. n.t. : 6/2
@@ -299,3 +300,4 @@ a. : 12C, 12D/2
 20. n.t. : rectification selon 7C/1, B 2 05 (7/1b, 7/1d, 7/1e, 7/2d, 7/3, 7/4, 7A/3, 7B (note), 7B/1, 7B/2, 8 (note), 8/1, 8/2, 8/3, 8/4, 8/5, 9 (note), 9/1)
 21. n.t. : 6/3, 7/1a, 7/2a
 22. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+23. n.t. : 7/2d, 7/3, 7B, 8/4, 9/4; a. : 4
