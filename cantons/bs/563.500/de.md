@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "563.500"
 title: "Verordnung über die Bewilligung für die regelmässige und gewerbsmässige Personenbeförderung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/563.500/versions/2884/show_as_json"
+version: "2014-05-25"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/563.500/versions/2946/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3043"
 format: "lexwork"
 ---
@@ -15,35 +15,35 @@ Verordnung über die Bewilligung für die regelmässige und gewerbsmässige Pers
 
 (Personenbeförderungsverordnung, PBV)
 
-Vom 21. Dezember 1999 (Stand 1. Januar 2009)
+Vom 21. Dezember 1999 (Stand 25. Mai 2014)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
-gestützt auf die Art. 6 Abs. 2, Art. 32–36 und Art. 53 Abs. 6 der Verordnung über die Personenbeförderungskonzession (VPK) des Bundes vom 25. November 1998[^2],
+gestützt auf Art. 36 der Verordnung über die Personenbeförderung (VPB) des Bundes vom 4. November 2009 [^2], \*
 
 beschliesst:
 
 # I. Allgemeine Bestimmungen
 
-###### § 1 Bewilligungspflicht
+###### § 1 \* Bewilligungspflicht
 
-<sup>1</sup> Wer regelmässig und gewerbsmässig auf die in Art. 6 Abs. 2 der VPK genannten Arten Personen befördern will, bedarf einer kantonalen Bewilligung nach den Bestimmungen in Art. 32–35 der VPK.
+<sup>1</sup> Wer regelmässig und gewerbsmässig auf die in Art. 7 der VPB genannten Arten Personen befördern will, bedarf einer kantonalen Bewilligung nach den Bestimmungen in Art. 30 – 34 der VPB.
 
-<sup>2</sup> Die Bestimmungen in den Art. 1–4, 8, 13–24 und 48–49 der VPK sind anwendbar.
+<sup>2</sup> Die Bestimmungen im Bundesgesetz über die Personenbeförderung (Personenbeförderungsgesetz, PBG), in der VPB und im Bundesgesetz über die Zulassung als Strassentransportunternehmen (STUG) sind anwendbar, sofern nachfolgend nicht ausdrücklich etwas anderes geregelt ist.
 
 ###### § 2 Regelmässige und gewerbsmässige Personenbeförderung auf dem Rhein
 
 <sup>1</sup> Die Personenbeförderung mit Grossschiffen auf dem schweizerischen Rheinabschnitt unterliegt der Gesetzgebung der Zentralkommission für die Rheinschiffahrt.
 
-<sup>2</sup> Für die Personenbeförderung mit Kleinschiffen auf dem baselstädtischen Rheinabschnitt und die Regelung der Zuständigkeiten gelten die Bestimmungen der Kleinschiffahrtsverordnung vom 4. September 1979.
+<sup>2</sup> Für die Personenbeförderung mit Kleinschiffen auf dem baselstädtischen Rheinabschnitt und die Regelung der Zuständigkeiten gelten die Bestimmungen der Kleinschiffahrtsverordnung vom 26. August 2008. \*
 
 # II. Zuständigkeit und Verfahren
 
-###### § 3 Vollzugsbehörden
+###### § 3 \* Vollzugsbehörden
 
-<sup>1</sup> Das Bau- und Verkehrsdepartement entscheidet über die Erteilung und Erneuerung von kantonalen Bewilligungen gemäss Art. 6 Abs. 2 und Art. 32–35 der VPK und ist für die Aufsicht über die Einhaltung der für eine Bewilligung notwendigen Voraussetzungen zuständig.
+<sup>1</sup> Das Bau- und Verkehrsdepartement entscheidet über die Erteilung und Erneuerung von kantonalen Bewilligungen (gemäss Art. 31 und Art. 32 der VPB). Es ist für die Einhaltung der für die Bewilligung notwendigen Voraussetzungen zuständig.
 
-<sup>2</sup> Die Aufsicht über die Einhaltung der technischen Anforderungen und der Zulassungsvorschriften der eingesetzten Fahrzeuge im Strassenverkehr obliegt der Verkehrsabteilung der Kantonspolizei.
+<sup>2</sup> Die Aufsicht über die Einhaltung der technischen Anforderungen und der Zulassungsvorschriften der eingesetzten Fahrzeuge im Strassenverkehr obliegt der Abteilung Verkehr der Kantonspolizei.
 
 ###### § 4 Bewilligungsgesuche
 
@@ -53,19 +53,19 @@ beschliesst:
 
 <sup>3</sup> Das Bau- und Verkehrsdepartement kann weitere Angaben verlangen, sofern diese für den Bewilligungsentscheid massgebend sind.
 
-###### § 5 Vernehmlassungsverfahren
+###### § 5 \* Vernehmlassungsverfahren
 
-<sup>1</sup> Vor dem Bewilligungsentscheid werden die davon betroffenen öffentlichen Transportunternehmungen und Amtsstellen angehört, speziell was die Voraussetzungen für die Erteilung und Erneuerung einer Bewilligung gemäss Art. 32 Abs. 1 lit. a–d der VPK betrifft.
+<sup>1</sup> Vor dem Bewilligungsentscheid werden die davon betroffenen öffentlichen Transportunternehmungen und Amtsstellen angehört, speziell was die Voraussetzungen für die Erteilung und Erneuerung einer Bewilligung gemäss Art. 9 des PBG sowie Art. 30 und 31 der VPB betrifft.
 
-<sup>2</sup> Strassenpolizeilichen Aspekte, insbesondere die Zulassung der Fahrzeuge und die vorgesehene Fahrstrecke, einschliesslich der Haltestellen, werden durch die Verkehrsabteilung der Kantonspolizei beurteilt.
+<sup>2</sup> Strassenpolizeiliche Aspekte, insbesondere die Zulassung der Fahrzeuge und die vorgesehene Fahrstrecke, einschliesslich der Haltestellen, werden durch die Abteilung Verkehr der Kantonspolizei beurteilt.
 
-###### § 6 Meldepflicht
+###### § 6 \* Meldepflicht
 
-<sup>1</sup> Fahrzeugwechsel und andere wesentliche Änderungen, die Angaben gemäss § 4 betreffen, sind dem Bau- und Verkehrsdepartement umgehend zu melden.
+<sup>1</sup> Änderung und Übertragung der Bewilligung (gemäss Art. 32 der VPB), Fahrzeugwechsel und andere wesentliche Änderungen, die Angaben gemäss § 4 betreffen, sind dem Bau- und Verkehrsdepartement umgehend zu melden.
 
-###### § 7 Verzicht
+###### § 7 \* Verzicht
 
-<sup>1</sup> Die Inhaberin oder der Inhaber einer Bewilligung meldet den Verzicht auf die Bewilligung schriftlich dem Bau- und Verkehrsdepartement.
+<sup>1</sup> Die Inhaberin oder der Inhaber einer Bewilligung meldet den Verzicht auf die Bewilligung (gemäss Art. 33 der VPB) schriftlich dem Bau- und Verkehrsdepartement.
 
 # III. Fahrbetrieb und technische Vorschriften
 
@@ -75,29 +75,29 @@ beschliesst:
 
 <sup>2</sup> An die Bewilligung können Auflagen geknüpft werden, wenn die Bewilligung ohne diese verweigert werden müsste.
 
-###### § 9 Technische Vorschriften
+###### § 9 \* Technische Vorschriften
 
-<sup>1</sup> Es gelten die Bestimmungen in den Artikeln 25–29 der VPK sinngemäss.
+<sup>1</sup> Es gelten die Bestimmungen in den Artikeln 24 – 29 der VPB sinngemäss.
 
 # IV. Gebühren
 
-###### § 10 Grundgebühr
+###### § 10 \* Grundgebühr
 
-<sup>1</sup> Die Grundgebühren für Bewilligungsentscheide werden in einem Rahmen von CHF 500 bis CHF 2000 festgesetzt.
+<sup>1</sup> Die Grundgebühren für Bewilligungsentscheide betragen CHF 250 bis CHF 1'000, in komplexen Fällen bis zu CHF 2'000.
 
-<sup>2</sup> Zur Bemessung der Höhe der Gebühren können die Bestimmungen des Gesetzes über die Verwaltungsgebühren vom 9. März 1972 und der Verordnung über den Strassenverkehr vom 7. Dezember 1964 ergänzend angewendet werden.
+<sup>2</sup> Zur Bemessung der Höhe der Gebühren können die Bestimmungen der Verordnung zum Gesetz über die Verwaltungsgebühren vom 9. März 1972 und der Verordnung über den Strassenverkehr vom 17. Mai 2011 ergänzend angewendet werden.
 
 ###### § 11 Regalgebühr
 
-<sup>1</sup> Es wird eine Regalgebühr erhoben. Sie wird für die ganze Geltungsdauer der verliehenen Bewilligung berechnet. Bei nicht ganzjährigem Betrieb wird die Gebühr pro rata temporis monatsweise berechnet.
+<sup>1</sup> Es wird eine Regalgebühr erhoben. Sie wird für die ganze Geltungsdauer der verliehenen Bewilligung und in Anlehnung an die Ansätze in der Verordnung über die Gebühren und Abgaben des Bundesamtes für Verkehr (Gebührenverordnung BAV) vom 25. November 1998 berechnet. Bei nicht ganzjährigem Betrieb wird die Abgabe pro rata temporis monatsweise berechnet. \*
 
-<sup>2</sup> Gestützt auf Art. 19 lit. c. der Gebührenverordnung BAV vom 25. November 1998 beträgt die Regalgebühr für jedes Geltungsjahr der Bewilligung und pro Fahrt 4 Franken je 10 Personen Sitzplatzkapazität.
+<sup>2</sup> … \*
 
 ###### § 12 Sonderregelungen
 
-<sup>1</sup> Für Fahrten, die gemäss Art. 32 Abs. 2 VPK die Kantonsgrenzen überschreiten, kann die Grundgebühr angemessen reduziert werden.
+<sup>1</sup> Für Fahrten, die gemäss Art. 34 Abs. 2 der VPB die Kantonsgrenzen überschreiten, kann die Grundgebühr angemessen reduziert werden. \*
 
-<sup>2</sup> Bei Schülertransporten gemäss Art. 11 Abs. 1 lit. a. der VPK wird die Grundgebühr auf die Hälfte reduziert, und die Regalgebühr entfällt.
+<sup>2</sup> Bei Schülerinnen- und Schülertransporten gemäss Art. 7 lit. b der VPB wird die Grundgebühr auf die Hälfte reduziert, und die Regalgebühr entfällt. \*
 
 <sup>3</sup> Behörden und Institutionen des Kantons sind von der Gebührenpflicht befreit, wenn die Bewilligung Dienstleistungen betrifft, die sie für sich selbst in Anspruch nehmen.
 
@@ -105,11 +105,11 @@ beschliesst:
 
 <sup>1</sup> Das Gebühreninkasso erfolgt durch das Bau- und Verkehrsdepartement.
 
-# V. Strafverfolgung
+# V. Rechtspflege, Strafverfolgung und Verwaltungsmassnahmen \*
 
-###### § 14
+###### § 14 \*
 
-<sup>1</sup> Es gelten die Bestimmungen nach Art. 50 der VPK.
+<sup>1</sup> Es gelten die Bestimmungen nach Art. 57 Abs. 1, 60 Abs. 1 und 61 des PBG sowie in Art. 11 des STUG.
 
 # VI. Rechtsmittel
 
@@ -119,11 +119,7 @@ beschliesst:
 
 # VII. Übergangsbestimmungen
 
-###### § 16
-
-<sup>1</sup> Bestehende Bewilligungen bleiben in Kraft. Änderungen, Übertragungen und Verzicht gemäss Art. 34 VPK werden dem Bau- und Verkehrsdepartement gemeldet.
-
-<sup>2</sup> ... \*
+###### § 16 \* …
 
 Diese Verordnung ist zu publizieren; sie wird auf den 1. Januar 2000 wirksam.
 
@@ -135,14 +131,46 @@ KB 29.12.1999
 |---|---|---|---|---|
 | 21.12.1999 | 01.01.2000 | Erlass | Erstfassung | KB 29.12.1999 |
 | 09.12.2008 | 01.01.2009 | § 16 Abs. 2 | aufgehoben | - |
+| 20.05.2014 | 25.05.2014 | Ingress | geändert | - |
+| 20.05.2014 | 25.05.2014 | § 1 | totalrevidiert | - |
+| 20.05.2014 | 25.05.2014 | § 2 Abs. 2 | geändert | - |
+| 20.05.2014 | 25.05.2014 | § 3 | totalrevidiert | - |
+| 20.05.2014 | 25.05.2014 | § 5 | totalrevidiert | - |
+| 20.05.2014 | 25.05.2014 | § 6 | totalrevidiert | - |
+| 20.05.2014 | 25.05.2014 | § 7 | totalrevidiert | - |
+| 20.05.2014 | 25.05.2014 | § 9 | totalrevidiert | - |
+| 20.05.2014 | 25.05.2014 | § 10 | totalrevidiert | - |
+| 20.05.2014 | 25.05.2014 | § 11 Abs. 1 | geändert | - |
+| 20.05.2014 | 25.05.2014 | § 11 Abs. 2 | aufgehoben | - |
+| 20.05.2014 | 25.05.2014 | § 12 Abs. 1 | geändert | - |
+| 20.05.2014 | 25.05.2014 | § 12 Abs. 2 | geändert | - |
+| 20.05.2014 | 25.05.2014 | Titel V. | geändert | - |
+| 20.05.2014 | 25.05.2014 | § 14 | totalrevidiert | - |
+| 20.05.2014 | 25.05.2014 | § 16 | aufgehoben | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.12.1999 | 01.01.2000 | Erstfassung | KB 29.12.1999 |
+| Ingress | 20.05.2014 | 25.05.2014 | geändert | - |
+| § 1 | 20.05.2014 | 25.05.2014 | totalrevidiert | - |
+| § 2 Abs. 2 | 20.05.2014 | 25.05.2014 | geändert | - |
+| § 3 | 20.05.2014 | 25.05.2014 | totalrevidiert | - |
+| § 5 | 20.05.2014 | 25.05.2014 | totalrevidiert | - |
+| § 6 | 20.05.2014 | 25.05.2014 | totalrevidiert | - |
+| § 7 | 20.05.2014 | 25.05.2014 | totalrevidiert | - |
+| § 9 | 20.05.2014 | 25.05.2014 | totalrevidiert | - |
+| § 10 | 20.05.2014 | 25.05.2014 | totalrevidiert | - |
+| § 11 Abs. 1 | 20.05.2014 | 25.05.2014 | geändert | - |
+| § 11 Abs. 2 | 20.05.2014 | 25.05.2014 | aufgehoben | - |
+| § 12 Abs. 1 | 20.05.2014 | 25.05.2014 | geändert | - |
+| § 12 Abs. 2 | 20.05.2014 | 25.05.2014 | geändert | - |
+| Titel V. | 20.05.2014 | 25.05.2014 | geändert | - |
+| § 14 | 20.05.2014 | 25.05.2014 | totalrevidiert | - |
+| § 16 | 20.05.2014 | 25.05.2014 | aufgehoben | - |
 | § 16 Abs. 2 | 09.12.2008 | 01.01.2009 | aufgehoben | - |
 
 [^1]: Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten innerhalb der kantonalen Verwaltung geändert worden. Mit der ZuständigkeitsV vom 9. 12. 2008, § 3 Ziff. 60 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110) ist die vorliegende V an die damals neuen Zuständigkeitsregelungen angepasst worden (betr. §§ 3 Abs. 1; 4 Abs. 1 und 3; 6; 7; 13; 15; 16 Abs. 1).
-[^2]: Diese Verordnung ist aufgehoben. Massgebend ist jetzt die Verordnung über die Personenbeförderung (VPB) vom 4. 11. 2009 (SR 745.11).
+[^2]: SR 745.11.
 [^3]: § 4 Abs. 2: Dieser Anhang wird hier nicht abgedruckt. Er kann beim Bau- und Verkehrsdepartement, Amt für Mobilität, eingesehen werden.
