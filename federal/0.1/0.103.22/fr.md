@@ -4,8 +4,8 @@ sr: "0.103.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202"
 title: "Deuxième protocole facultatif du 15 décembre 1989 se rapportant au Pacte international relatif aux droits civils et politiques, visant à abolir la peine de mort"
 lang: "fr"
-version: "2012-06-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20120613/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20120613-fr-pdf-a.pdf"
+version: "2014-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20140526/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20140526-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 17 décembre 19931
 Instrument d’adhésion déposé par la Suisse le 16 juin 1994
 Entré en vigueur pour la Suisse le 16 septembre 1994
 
-(Etat le 13 juin 2012)
+(Etat le 26 mai 2014)
 
 Les Etats parties au présent Protocole,
 convaincus que l’abolition de la peine de mort contribue à promouvoir la dignité
@@ -91,7 +91,7 @@ l’objet d’aucune des dérogations visées à l’art. 4 du Pacte.
 
 2
 
-Droits civils et politiques visant à abolir la peine de mort
+Abolition de la peine de mort. Deuxième prot. facultatif
 
 0.103.22
 
@@ -151,7 +151,13 @@ Unies.
 2. Le Secrétaire général de l’Organisation des Nations Unies transmettra une copie
 certifiée conforme du présent Protocole à tous les Etats visés à l’art. 48 du Pacte.
 
-Champ d'application le 13 juin 20123
+4
+
+0.103.22
+
+Abolition de la peine de mort. Deuxième prot. facultatif
+
+Champ d’application le 26 mai 20143
 Etats parties
 
 Ratification
@@ -168,6 +174,8 @@ Australie
 Autriche
 Azerbaïdjan*
 Belgique
+Bénin
+Bolivie
 Bosnie et Herzégovine
 Brésil*
 Bulgarie
@@ -180,13 +188,21 @@ Costa Rica
 Croatie
 Danemark
 Djibouti
+El Salvador*
 Equateur
 Espagne
 Estonie
 Finlande**
 France
+Gabon
 Géorgie
 Grèce*
+Guinée-Bissau*
+Honduras
+Hongrie
+Irlande
+Islande
+Italie
 
 28 août
 17 octobre
@@ -197,6 +213,8 @@ Grèce*
 2 mars
 22 janvier
 8 décembre
+5 juillet
+12 juillet
 16 mars
 25 septembre
 10 août
@@ -209,17 +227,23 @@ Grèce*
 12 octobre
 24 février
 5 novembre
+8 avril
 23 février
 11 avril
 30 janvier
 4 avril
 2 octobre
+2 avril
 22 mars
 5 mai
+24 septembre
+1er avril
+24 février
+18 juin
+2 avril
+14 février
 
 3
-
-4
 
 Entrée en vigueur
 
@@ -232,6 +256,8 @@ Entrée en vigueur
 1993
 1999 A
 1998
+2012 A
+2013 A
 2001
 2009 A
 1999
@@ -244,13 +270,21 @@ Entrée en vigueur
 1995 A
 1994
 2002 A
+2014 A
 1993 A
 1991
 2004 A
 1991
 2007 A
+2014 A
 1999 A
 1997 A
+2013
+2008
+1994 A
+1993 A
+1991
+1995
 
 28 novembre
 17 janvier
@@ -261,6 +295,8 @@ Entrée en vigueur
 2 juin
 22 avril
 8 mars
+5 octobre
+12 octobre
 16 juin
 25 décembre
 10 novembre
@@ -273,13 +309,21 @@ Entrée en vigueur
 12 janvier
 24 mai
 5 février
+8 juillet
 23 mai
 11 juillet
 30 avril
 11 juillet
 2 janvier
+2 juillet
 22 juin
 5 août
+24 décembre
+1er juillet
+24 mai
+18 septembre
+11 juillet
+14 mai
 
 2002
 2008
@@ -290,6 +334,8 @@ Entrée en vigueur
 1993
 1999
 1999
+2012
+2013
 2001
 2009
 1999
@@ -302,21 +348,31 @@ Entrée en vigueur
 1996
 1994
 2003
+2014
 1993
 1991
 2004
 1991
 2008
+2014
 1999
 1997
+2013
+2008
+1994
+1993
+1991
+1995
 
-RO 1994 2202, 2006 1649, 2007 4667, 2008 4195, 2009 1289 et 2012 3597.
+RO 1994 2202, 2006 1649, 2007 4667, 2008 4195, 2009 1289, 2012 3597, 2014 1363.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
+
+5
 
 0.103.22
 
-Droits civils et politiques visant à abolir la peine de mort
+Droits de l’homme et libertés fondamentales
 
 Etats parties
 
@@ -325,14 +381,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
-Honduras
-Hongrie
-Irlande
-Islande
-Italie
 Kirghizistan
+Lettonie
 Libéria
 Liechtenstein
 Lituanie
@@ -360,6 +410,7 @@ Partie caraïbe (Bonaire, Sint
 Eustatius et Saba)
 Sint Maarten
 Philippines
+Pologne
 Portugal
 République tchèque
 Roumanie
@@ -371,13 +422,12 @@ Rwanda
 Saint-Marin
 Serbie
 Seychelles
+Slovaquie
+Slovénie
+Suède**
 
-1er avril
-24 février
-18 juin
-2 avril
-14 février
 6 décembre
+19 avril
 16 septembre
 10 décembre
 27 mars
@@ -402,12 +452,8 @@ Seychelles
 26 mars
 26 mars
 
-2008
-1994 A
-1993 A
-1991
-1995
 2010 A
+2013 A
 2005 A
 1998 A
 2002
@@ -432,12 +478,8 @@ Seychelles
 1991
 1991
 
-1er juillet
-24 mai
-18 septembre
-11 juillet
-14 mai
 6 mars
+19 juillet
 16 décembre
 10 mars
 27 juin
@@ -462,12 +504,8 @@ Seychelles
 11 juillet
 11 juillet
 
-2008
-1994
-1993
-1991
-1995
 2011
+2013
 2005
 1999
 2002
@@ -495,6 +533,7 @@ Seychelles
 26 mars
 26 mars
 20 novembre
+25 avril
 17 octobre
 15 juin
 27 février
@@ -506,10 +545,14 @@ Seychelles
 17 août
 6 septembre
 15 décembre
+22 juin
+10 mars
+11 mai
 
 1991
 1991
 2007
+2014
 1990
 2004 A
 1991
@@ -521,10 +564,14 @@ Seychelles
 2004
 2001 A
 1994 A
+1999
+1994
+1990
 
 11 juillet
 11 juillet
 20 février
+25 juillet
 11 juillet
 15 septembre
 11 juillet
@@ -536,10 +583,14 @@ Seychelles
 17 novembre
 6 décembre
 15 mars
+22 septembre
+10 juin
+11 juillet
 
 1991
 1991
 2008
+2014
 1991
 2004
 1991
@@ -551,11 +602,17 @@ Seychelles
 2004
 2001
 1995
-5
+1999
+1994
+1991
+
+6
+
+Entrée en vigueur
 
 0.103.22
 
-Droits de l’homme et libertés fondamentales
+Abolition de la peine de mort. Deuxième prot. facultatif
 
 Etats parties
 
@@ -564,9 +621,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Slovaquie
-Slovénie
-Suède**
 Suisse
 Timor-Leste
 Turkménistan
@@ -575,9 +629,6 @@ Ukraine
 Uruguay
 Venezuela
 
-22 juin
-10 mars
-11 mai
 16 juin
 18 septembre
 11 janvier
@@ -591,13 +642,8 @@ Venezuela
 
 a
 
-6
-
 Entrée en vigueur
 
-1999
-1994
-1990
 1994 A
 2003 A
 2000 A
@@ -606,9 +652,6 @@ Entrée en vigueur
 1993
 1993
 
-22 septembre
-10 juin
-11 juillet
 16 septembre
 18 décembre
 11 avril
@@ -617,9 +660,6 @@ Entrée en vigueur
 21 avril
 22 mai
 
-1999
-1994
-1991
 1994
 2003
 2000
@@ -631,7 +671,15 @@ Entrée en vigueur
 Réserves et déclarations.
 Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
-et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
-http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
+http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 Pour le Royaume en Europe.
+
+7
+
+0.103.22
+
+8
+
+Droits de l’homme et libertés fondamentales

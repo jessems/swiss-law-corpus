@@ -4,8 +4,8 @@ sr: "0.103.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202"
 title: "Zweites Fakultativprotokoll vom 15. Dezember 1989 zum Internationalen Pakt über bürgerliche und politische Rechte zur Abschaffung der Todesstrafe"
 lang: "de"
-version: "2012-06-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20120613/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20120613-de-pdf-a.pdf"
+version: "2014-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20140526/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20140526-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 17. Dezember 19932
 Schweizerische Beitrittsurkunde hinterlegt am 16. Juni 1994
 In Kraft getreten für die Schweiz am 16. September 1994
 
-(Stand am 13. Juni 2012)
+(Stand am 26. Mai 2014)
 
 Die Vertragsstaaten dieses Protokolls,
 im Vertrauen darauf, dass die Abschaffung der Todesstrafe zur Förderung der Menschenwürde und zur fortschreitenden Entwicklung der Menschenrechte beiträgt,
@@ -88,7 +88,7 @@ darf das in Artikel 1 Absatz 1 des Protokolls gewährleistete Recht nicht nach A
 
 2
 
-Abschaffung der Todesstrafe
+Abschaffung der Todesstrafe. Zweites Fakultativprotokoll
 
 0.103.22
 
@@ -145,9 +145,9 @@ Paktes bezeichneten Staaten beglaubigte Abschriften dieses Protokolls.
 
 0.103.22
 
-Abschaffung der Todesstrafe
+Abschaffung der Todesstrafe. Zweites Fakultativprotokoll
 
-Geltungsbereich am 13. Juni 20124
+Geltungsbereich am 26. Mai 20144
 Vertragsstaaten
 
 Ratifikation
@@ -162,6 +162,8 @@ Argentinien
 Aserbaidschan*
 Australien
 Belgien
+Benin
+Bolivien
 Bosnien und Herzegowina
 Brasilien*
 Bulgarien
@@ -171,11 +173,14 @@ Dänemark
 Deutschland**
 Dschibuti
 Ecuador
+El Salvador*
 Estland
 Finnland**
 Frankreich
+Gabun
 Georgien
 Griechenland*
+Guinea-Bissau*
 Honduras
 Irland
 Island
@@ -185,13 +190,9 @@ Kap Verde
 Kirgisistan
 Kolumbien
 Kroatien
+Lettland
 Liberia
 Liechtenstein
-Litauen
-Luxemburg
-Malta
-Mazedonien
-Mexiko
 
 17. Oktober
 2007 B
@@ -202,6 +203,10 @@ Mexiko
 2. Oktober
 1990 B
 8. Dezember 1998
+5. Juli
+2012 B
+12. Juli
+2013 B
 16. März
 2001
 25. September 2009 B
@@ -217,16 +222,21 @@ Mexiko
 5. November 2002 B
 23. Februar
 1993 B
+8. April
+2014 B
 30. Januar
 2004 B
 4. April
 1991
 2. Oktober
 2007 B
+2. April
+2014 B
 22. März
 1999 B
 5. Mai
 1997 B
+24. September 2013
 1. April
 2008
 18. Juni
@@ -243,16 +253,10 @@ Mexiko
 1997 B
 12. Oktober
 1995 B
+19. April
+2013 B
 16. September 2005 B
 10. Dezember 1998 B
-27. März
-2002
-12. Februar
-1992
-29. Dezember 1994 B
-26. Januar
-1995 B
-26. September 2007 B
 
 17. Januar
 2008
@@ -264,6 +268,10 @@ Mexiko
 1991
 8. März
 1999
+5. Oktober
+2012
+12. Oktober
+2013
 16. Juni
 2001
 25. Dezember 2009
@@ -277,16 +285,21 @@ Mexiko
 2003
 23. Mai
 1993
+8. Juli
+2014
 30. April
 2004
 11. Juli
 1991
 2. Januar
 2008
+2. Juli
+2014
 22. Juni
 1999
 5. August
 1997
+24. Dezember 2013
 1. Juli
 2008
 18. September 1993
@@ -303,22 +316,15 @@ Mexiko
 5. November 1997
 12. Januar
 1996
+19. Juli
+2013
 16. Dezember 2005
 10. März
 1999
-27. Juni
-2002
-12. Mai
-1992
-29. März
-1995
-26. April
-1995
-26. Dezember 2007
 
 4
 
-AS 1994 2202, 2006 1649, 2007 4667, 2008 4195, 2009 1289 und 2012 3597.
+AS 1994 2202, 2006 1649, 2007 4667, 2008 4195, 2009 1289, 2012 3597 und 2014 1363.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -336,6 +342,11 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Litauen
+Luxemburg
+Malta
+Mazedonien
+Mexiko
 Moldau*
 Monaco
 Mongolei
@@ -356,6 +367,7 @@ Norwegen
 Panama
 Paraguay
 Philippinen
+Polen
 Portugal
 Ruanda
 Rumänien
@@ -374,10 +386,15 @@ Türkei
 Turkmenistan
 Ukraine
 Ungarn
-Uruguay
-Usbekistan
-Venezuela
 
+27. März
+2002
+12. Februar
+1992
+29. Dezember 1994 B
+26. Januar
+1995 B
+26. September 2007 B
 20. September 2006 B
 28. März
 2000 B
@@ -401,6 +418,15 @@ Venezuela
 26. März
 1991
 
+27. Juni
+2002
+12. Mai
+1992
+29. März
+1995
+26. April
+1995
+26. Dezember 2007
 20. Dezember 2006
 28. Juni
 2000
@@ -437,6 +463,8 @@ Venezuela
 18. August
 2003 B
 20. November 2007
+25. April
+2014
 17. Oktober
 1990
 15. Dezember 2008 B
@@ -469,11 +497,6 @@ Venezuela
 2007 B
 24. Februar
 1994 B
-21. Januar
-1993
-23. Dezember 2008 B
-22. Februar
-1993
 
 11. Juli
 1991
@@ -487,6 +510,8 @@ Venezuela
 18. November 2003
 20. Februar
 2008
+25. Juli
+2014
 11. Juli
 1991
 15. März
@@ -516,18 +541,12 @@ Venezuela
 2007
 24. Mai
 1994
-21. April
-1993
-23. März
-2009
-22. Mai
-1993
 
 6
 
 0.103.22
 
-Abschaffung der Todesstrafe
+Abschaffung der Todesstrafe. Zweites Fakultativprotokoll
 
 Vertragsstaaten
 
@@ -537,18 +556,32 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Uruguay
+Usbekistan
+Venezuela
 Vereinigtes Königreich
 Guernsey
 Insel Man
 Jersey
 Zypern
 
+21. Januar
+1993
+23. Dezember 2008 B
+22. Februar
+1993
 10. Dezember 1999
 10. Dezember 1999
 10. Dezember 1999
 10. Dezember 1999
 10. September 1999 B
 
+21. April
+1993
+23. März
+2009
+22. Mai
+1993
 10. März
 2000
 10. März
