@@ -4,14 +4,13 @@ sr: "0.103.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202"
 title: "Secondo protocollo facoltativo al Patto internazionale relativo ai diritti civili e politici, volto ad abolire la pena di morte, del 15 dicembre 1989"
 lang: "it"
-version: "2012-06-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20120613/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20120613-it-pdf-a.pdf"
+version: "2014-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20140526/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20140526-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
-
 0.103.22
+Traduzione1
 
 Secondo Protocollo facoltativo
 al Patto internazionale relativo ai diritti civili
@@ -21,7 +20,7 @@ Approvato dall’Assemblea federale il 17 dicembre 19932
 Istrumento di adesione depositato dalla Svizzera il 16 giugno 1994
 Entrato in vigore per la Svizzera il 16 settembre 1994
 
-(Stato 13 giugno 2012)
+(Stato 26 maggio 2014)
 
 Gli Stati parte al presente Protocollo,
 Persuasi che l’abolizione della pena di morte contribuisca a promuovere la dignità
@@ -39,11 +38,7 @@ Art. 1
 1. Nessuna persona soggetta alla giurisdizione di uno Stato parte al presente Protocollo può essere giustiziata.
 2. Ogni Stato parte adotta tutte le misure necessarie ai fini dell’abolizione della pena
 di morte nella sua giurisdizione.
-Art. 2
-1. Non è ammessa alcuna riserva al presente Protocollo, fatta salva quella formulata
-in occasione della ratifica o dell’adesione, che prevede l’applicazione della pena di
-morte in tempo di guerra a seguito di una condanna per un crimine di carattere
-militare, di estrema gravità, commesso in tempo di guerra.
+
 RU 1994 2202; FF 1993 I 787
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -59,6 +54,11 @@ RS 0.103.2
 
 Diritti dell’uomo e libertà fondamentali
 
+Art. 2
+1. Non è ammessa alcuna riserva al presente Protocollo, fatta salva quella formulata
+in occasione della ratifica o dell’adesione, che prevede l’applicazione della pena di
+morte in tempo di guerra a seguito di una condanna per un crimine di carattere
+militare, di estrema gravità, commesso in tempo di guerra.
 2. Lo Stato parte che formula tale riserva comunicherà al Segretario generale delle
 Nazioni Unite, in occasione della ratifica o dell’adesione, le pertinenti disposizioni
 della sua legislazione interna che trovano applicazione in tempo di guerra.
@@ -85,7 +85,6 @@ aggiuntive al Patto6.
 2. Impregiudicata la possibilità di formulare la riserva ai sensi dell’articolo 2 del
 presente Protocollo, il diritto garantito dall’articolo 1 paragrafo 1 del presente Protocollo non può essere oggetto di nessuna delle deroghe contemplate dall’articolo 4 del
 Patto.
-
 4
 5
 6
@@ -96,7 +95,7 @@ RS 0.103.2
 RS 0.103.2
 RS 0.103.2
 
-Diritti civili e politici
+Abolizione della pena di morte. Secondo Prot. facoltativo
 
 0.103.22
 
@@ -172,9 +171,9 @@ RS 0.103.2
 
 0.103.22
 
-Diritti civili e politici
+Abolizione della pena di morte. Secondo Prot. facoltativo
 
-Campo d'applicazione il 13 giugno 201210
+Campo d’applicazione il 26 maggio 201410
 Stati partecipanti
 
 Ratifica
@@ -189,6 +188,8 @@ Australia
 Austria
 Azerbaigian*
 Belgio
+Benin
+Bolivia
 Bosnia e Erzegovina
 Brasile*
 Bulgaria
@@ -202,22 +203,22 @@ Costa Rica
 Croazia
 Danimarca
 Ecuador
+El Salvador*
 Estonia
 Filippine
 Finlandia**
 Francia
+Gabon
 Georgia
 Germania**
 Gibuti
 Grecia*
+Guinea-Bissau*
 Honduras
 Irlanda
 Islanda
 Italia
 Kirghizistan
-Liberia
-Liechtenstein
-Lituania
 
 17 ottobre
 22 settembre
@@ -226,6 +227,8 @@ Lituania
 2 marzo
 22 gennaio
 8 dicembre
+5 luglio
+12 luglio
 16 marzo
 25 settembre
 10 agosto
@@ -239,22 +242,22 @@ Lituania
 12 ottobre
 24 febbraio
 23 febbraio
+8 aprile
 30 gennaio
 20 novembre
 4 aprile
 2 ottobre
+2 aprile
 22 marzo
 18 agosto
 5 novembre
 5 maggio
+24 settembre
 1° aprile
 18 giugno
 2 aprile
 14 febbraio
 6 dicembre
-16 settembre
-10 dicembre
-27 marzo
 
 10
 
@@ -267,6 +270,8 @@ Entrata in vigore
 1993
 1999 A
 1998
+2012 A
+2013 A
 2001
 2009 A
 1999
@@ -280,22 +285,22 @@ Entrata in vigore
 1995 A
 1994
 1993 A
+2014 A
 2004 A
 2007
 1991
 2007 A
+2014 A
 1999 A
 1992
 2002 A
 1997 A
+2013
 2008
 1993 A
 1991
 1995
 2010 A
-2005 A
-1998 A
-2002
 
 17 gennaio
 22 dicembre
@@ -304,6 +309,8 @@ Entrata in vigore
 2 giugno
 22 aprile
 8 marzo
+5 ottobre
+12 ottobre
 16 giugno
 25 dicembre
 10 novembre
@@ -317,22 +324,22 @@ Entrata in vigore
 12 gennaio
 24 maggio
 23 maggio
+8 luglio
 30 aprile
 20 febbraio
 11 luglio
 2 gennaio
+2 luglio
 22 giugno
 18 novembre
 5 febbraio
 5 agosto
+24 dicembre
 1° luglio
 18 settembre
 11 luglio
 14 maggio
 6 marzo
-16 dicembre
-10 marzo
-27 giugno
 
 2008
 2006
@@ -341,6 +348,8 @@ Entrata in vigore
 1993
 1999
 1999
+2012
+2013
 2001
 2009
 1999
@@ -354,24 +363,24 @@ Entrata in vigore
 1996
 1994
 1993
+2014
 2004
 2008
 1991
 2008
+2014
 1999
 1992
 2003
 1997
+2013
 2008
 1993
 1991
 1995
 2011
-2005
-1999
-2002
 
-RU 1994 2202, 2006 1649, 2007 4667, 2008 4195, 2009 1289 e 2012 3597.
+RU 1994 2202, 2006 1649, 2007 4667, 2008 4195, 2009 1289, 2012 3597 e 2014 1363.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -388,6 +397,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Lettonia
+Liberia
+Liechtenstein
+Lituania
 Lussemburgo
 Macedonia
 Malta
@@ -409,6 +422,7 @@ Sant’Eustachio e Saba)
 Sint Maarten
 Panama
 Paraguay
+Polonia
 Portogallo
 Regno Unito
 Guernesey
@@ -427,10 +441,11 @@ Svezia**
 Svizzera
 Timor-Leste
 Turchia
-Turkmenistan
-Ucraina
-Ungheria
 
+19 aprile
+16 settembre
+10 dicembre
+27 marzo
 12 febbraio
 26 gennaio
 29 dicembre
@@ -448,6 +463,10 @@ Ungheria
 26 marzo
 26 marzo
 
+2013 A
+2005 A
+1998 A
+2002
 1992
 1995 A
 1994 A
@@ -465,6 +484,10 @@ Ungheria
 1991
 1991
 
+19 luglio
+16 dicembre
+10 marzo
+27 giugno
 12 maggio
 26 aprile
 29 marzo
@@ -482,6 +505,10 @@ Ungheria
 11 luglio
 11 luglio
 
+2013
+2005
+1999
+2002
 1992
 1995
 1995
@@ -503,6 +530,7 @@ Ungheria
 26 marzo
 21 gennaio
 18 agosto
+25 aprile
 17 ottobre
 10 dicembre
 10 dicembre
@@ -521,14 +549,12 @@ Ungheria
 16 giugno
 18 settembre
 2 marzo
-11 gennaio
-25 luglio
-24 febbraio
 
 1991
 1991
 1993 A
 2003 A
+2014
 1990
 1999
 1999
@@ -547,14 +573,12 @@ Ungheria
 1994 A
 2003 A
 2006
-2000 A
-2007 A
-1994 A
 
 11 luglio
 11 luglio
 21 aprile
 18 novembre
+25 luglio
 11 luglio
 10 marzo
 10 marzo
@@ -573,14 +597,12 @@ Ungheria
 16 settembre
 18 dicembre
 2 giugno
-11 aprile
-25 ottobre
-24 maggio
 
 1991
 1991
 1993
 2003
+2014
 1991
 2000
 2000
@@ -599,9 +621,6 @@ Ungheria
 1994
 2003
 2006
-2000
-2007
-1994
 
 6
 
@@ -609,7 +628,7 @@ Entrata in vigore
 
 0.103.22
 
-Diritti civili e politici
+Abolizione della pena di morte. Secondo Prot. facoltativo
 
 Stati partecipanti
 
@@ -618,10 +637,16 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Turkmenistan
+Ucraina
+Ungheria
 Uruguay
 Uzbekistan
 Venezuela
 
+11 gennaio
+25 luglio
+24 febbraio
 21 gennaio
 23 dicembre
 22 febbraio
@@ -633,14 +658,23 @@ a
 
 Entrata in vigore
 
+2000 A
+2007 A
+1994 A
 1993
 2008 A
 1993
 
+11 aprile
+25 ottobre
+24 maggio
 21 aprile
 23 marzo
 22 maggio
 
+2000
+2007
+1994
 1993
 2009
 1993
