@@ -4,8 +4,8 @@ sr: "0.814.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125"
 title: "Basler Übereinkommen vom 22. März 1989 über die Kontrolle der grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer Entsorgung (mit Anlagen)"
 lang: "de"
-version: "2011-11-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20111109/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20111109-de-pdf-a.pdf"
+version: "2014-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20140527/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20140527-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Abgeschlossen in Basel am 22. März 1989
 Schweizerische Ratifikationsurkunde hinterlegt am 31. Januar 1990
 In Kraft getreten für die Schweiz am 5. Mai 1992
 
-(Stand am 9. November 2011)
+(Stand am 27. Mai 2014)
 
 Präambel
 Die Vertragsparteien dieses Übereinkommens
@@ -94,7 +94,8 @@ Abfälle auf ein Mindestmass zu beschränken,
 
 2
 
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+Kontrolle der grenzüberschreitenden Verbringung
+gefährlicher Abfälle und ihrer Entsorgung. Basler Übereink.
 
 0.814.05
 
@@ -117,6 +118,7 @@ und in dem festen Willen, durch strenge Kontrollen die menschliche Gesundheit un
 die Umwelt vor den nachteiligen Folgen zu schützen, die sich aus der Erzeugung
 und Behandlung gefährlicher Abfälle und anderer Abfälle ergeben können,
 haben folgendes vereinbart:
+
 Art. 1
 
 Geltungsbereich des Übereinkommens
@@ -138,7 +140,6 @@ als «andere Abfälle».
 (3) Abfälle, die wegen ihrer Radioaktivität anderen internationalen, insbesondere
 für radioaktives Material geltenden Kontrollsystemen, einschliesslich internationaler
 Übereinkünfte unterliegen, sind vom Geltungsbereich dieses Übereinkommens ausgenommen.
-
 3
 
 0.814.05
@@ -210,7 +211,8 @@ Land- oder Meeresgebiet und jeden Luftraum, innerhalb dessen ein Staat
 nach dem Völkerrecht verwaltungsrechtliche Zuständigkeit in Bezug auf den
 Schutz der menschlichen Gesundheit oder der Umwelt ausübt;
 
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+Kontrolle der grenzüberschreitenden Verbringung
+gefährlicher Abfälle und ihrer Entsorgung. Basler Übereink.
 
 0.814.05
 
@@ -245,13 +247,13 @@ Art. 3
 
 Innerstaatliche Begriffsbestimmungen von gefährlichen Abfällen
 
-(1) Jede Vertragspartei teilt binnen sechs Monaten, nachdem sie Vertragspartei dieses Übereinkommens geworden ist, dem Sekretariat des Übereinkommens mit, welche ausser den in den Anlagen I und II aufgeführten Abfälle aufgrund innerstaatli5
+(1) Jede Vertragspartei teilt binnen sechs Monaten, nachdem sie Vertragspartei dieses Übereinkommens geworden ist, dem Sekretariat des Übereinkommens mit, wel5
 
 0.814.05
 
 Schutz des ökologischen Gleichgewichts
 
-cher Rechtsvorschriften als gefährlich gelten oder bezeichnet sind, sowie die Vorschriften für die Verfahren der grenzüberschreitenden Verbringung, die auf solche
+che ausser den in den Anlagen I und II aufgeführten Abfälle aufgrund innerstaatlicher Rechtsvorschriften als gefährlich gelten oder bezeichnet sind, sowie die Vorschriften für die Verfahren der grenzüberschreitenden Verbringung, die auf solche
 Abfälle Anwendung finden.
 (2) Jede Vertragspartei teilt in der Folge dem Sekretariat jede bedeutende Änderung
 der nach Absatz 1 erteilten Informationen mit.
@@ -307,7 +309,8 @@ sicherzustellen, dass die grenzüberschreitende Verbringung gefährlicher Abfäl
 umweltgerechten und wirksamen Behandlung solcher Abfälle vereinbar ist,
 und die so durchgeführt wird, dass die menschliche Gesundheit und die Um-
 
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+Kontrolle der grenzüberschreitenden Verbringung
+gefährlicher Abfälle und ihrer Entsorgung. Basler Übereink.
 
 0.814.05
 
@@ -355,13 +358,13 @@ allen Personen unter ihrer Hoheitsgewalt die Beförderung oder die Entsorgung ge
 b)
 
 verlangen, dass gefährliche Abfälle und andere Abfälle, die Gegenstand einer grenzüberschreitenden Verbringung sein sollen, in Übereinstimmung mit
-allgemein angenommenen und anerkannten internationalen Regeln und
 7
 
 0.814.05
 
 Schutz des ökologischen Gleichgewichts
 
+allgemein angenommenen und anerkannten internationalen Regeln und
 Normen im Bereich der Verpackung, der Kennzeichnung und der Beförderung verpackt, gekennzeichnet und befördert werden und dass einschlägigen
 international anerkannten Gepflogenheiten gebührend Rechnung getragen
 wird;
@@ -407,7 +410,8 @@ anderer Abfälle, die in andere Länder und insbesondere in Entwicklungsländer 
 
 8
 
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+Kontrolle der grenzüberschreitenden Verbringung
+gefährlicher Abfälle und ihrer Entsorgung. Basler Übereink.
 
 Art. 5
 
@@ -450,13 +454,13 @@ umgehend den Eingang der Notifikation. Er kann der notifizierenden Stelle danach
 binnen 60 Tagen eine schriftliche Antwort zukommen lassen, in der er seine Zustimmung zu der Verbringung mit oder ohne Auflagen erteilt, die Erlaubnis für die
 Verbringung verweigert oder zusätzliche Informationen verlangt. Der Ausfuhrstaat
 erlaubt erst dann, mit der grenzüberschreitenden Verbringung zu beginnen, wenn er
-die schriftliche Zustimmung des Durchfuhrstaats erhalten hat. Beschliesst eine Vertragspartei jedoch zu irgendeinem Zeitpunkt, im allgemeinen oder unter bestimmten
-9
+die schriftliche Zustimmung des Durchfuhrstaats erhalten hat. Beschliesst eine Ver9
 
 0.814.05
 
 Schutz des ökologischen Gleichgewichts
 
+tragspartei jedoch zu irgendeinem Zeitpunkt, im allgemeinen oder unter bestimmten
 Voraussetzungen keine vorherige schriftliche Zustimmung zu der grenzüberschreitenden Verbringung gefährlicher Abfälle oder anderer Abfälle in der Durchfuhr zu
 verlangen, oder ändert sie ihre Vorschriften in dieser Hinsicht, so teilt sie nach Artikel 13 den übrigen Vertragsparteien ihren Beschluss sofort mit. Geht in diesem
 letzteren Fall binnen 60 Tagen nach Eingang der Notifikation des Durchfuhrstaats
@@ -492,14 +496,16 @@ Abfälle für eine Zeitspanne von höchstens 12 Monaten erfassen.
 betreffenden Abfalls unterzeichnet. Sie verlangen auch, dass der Entsorger sowohl
 den Exporteur als auch die zuständige Behörde des Ausfuhrstaats von der Übernahme der betreffenden Abfälle durch den Entsorger sowie zu gegebener Zeit vom
 Abschluss der Entsorgung entsprechend den in der Notifikation angegebenen Einzelheiten informiert. Geht eine derartige Information im Ausfuhrstaat nicht ein, so teilt
-die zuständige Behörde des Ausfuhrstaats oder der Exporteur dem Einfuhrstaat dies
-mit.
+
 10
 
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+Kontrolle der grenzüberschreitenden Verbringung
+gefährlicher Abfälle und ihrer Entsorgung. Basler Übereink.
 
 0.814.05
 
+die zuständige Behörde des Ausfuhrstaats oder der Exporteur dem Einfuhrstaat dies
+mit.
 (10) Die aufgrund dieses Artikels erforderliche Notifikation und Antwort werden
 der zuständigen Behörde der betroffenen Vertragsparteien oder im Fall von Nichtvertragsparteien der entsprechenden staatlichen Behörde übermittelt.
 (11) Jede grenzüberschreitende Verbringung gefährlicher Abfälle oder anderer
@@ -544,16 +550,15 @@ d)
 
 die im Wesentlichen nicht mit den Papieren übereinstimmt oder
 
-e)
-
-die zu einer vorsätzlichen Beseitigung (z. B. Einbringen [dumping]) gefährlicher Abfälle oder anderer Abfälle entgegen diesem Übereinkommen und
-allgemeinen Grundsätzen des Völkerrechts führt.
-
 11
 
 0.814.05
+e)
 
 Schutz des ökologischen Gleichgewichts
+
+die zu einer vorsätzlichen Beseitigung (z. B. Einbringen [dumping]) gefährlicher Abfälle oder anderer Abfälle entgegen diesem Übereinkommen und
+allgemeinen Grundsätzen des Völkerrechts führt.
 
 (2) Gilt eine grenzüberschreitende Verbringung gefährlicher Abfälle oder anderer
 Abfälle infolge des Verhaltens des Exporteurs oder des Erzeugers als unerlaubter
@@ -592,21 +597,21 @@ Internationale Zusammenarbeit
 (1) Die Vertragsparteien arbeiten zusammen, um die umweltgerechte Behandlung
 gefährlicher Abfälle und anderer Abfälle zu verbessern und zu verwirklichen.
 (2) Zu diesem Zweck werden die Vertragsparteien
+a)
 
 12
-
-a)
 
 auf Anfrage Informationen auf zweiseitiger oder mehrseitiger Grundlage zur
 Förderung der umweltgerechten Behandlung gefährlicher Abfälle und anderer Abfälle einschliesslich der Harmonisierung technischer Normen und Gepflogenheiten für die angemessene Behandlung gefährlicher Abfälle und anderer Abfälle zur Verfügung stellen;
 
+Kontrolle der grenzüberschreitenden Verbringung
+gefährlicher Abfälle und ihrer Entsorgung. Basler Übereink.
+
+0.814.05
+
 b)
 
 bei der Überwachung der Auswirkungen der Behandlung gefährlicher Abfälle auf die menschliche Gesundheit und die Umwelt zusammenarbeiten;
-
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
-
-0.814.05
 
 c)
 
@@ -646,15 +651,15 @@ enthalten, die nicht weniger umweltgerecht sind als die in dem Übereinkommen
 vorgesehenen; dabei sind die Interessen der Entwicklungsländer besonders zu berücksichtigen.
 (2) Die Vertragsparteien notifizieren dem Sekretariat alle in Absatz 1 genannten
 zweiseitigen, mehrseitigen oder regionalen Übereinkünfte oder anderen Vereinbarungen sowie alle Übereinkünfte und anderen Vereinbarungen, die sie, bevor dieses
-Übereinkommen für sie in Kraft trat, zum Zweck der Kontrolle der ausschliesslich
-zwischen den Vertragsparteien der Übereinkünfte erfolgenden grenzüberschreitenden Verbringung gefährlicher Abfälle und anderer Abfälle geschlossen haben. Das
-Übereinkommen berührt nicht die aufgrund solcher Übereinkünfte erfolgende grenz13
+13
 
 0.814.05
 
 Schutz des ökologischen Gleichgewichts
 
-überschreitende Verbringung, sofern die Übereinkünfte mit der in dem Übereinkommen vorgeschriebenen umweltgerechten Behandlung gefährlicher Abfälle
+Übereinkommen für sie in Kraft trat, zum Zweck der Kontrolle der ausschliesslich
+zwischen den Vertragsparteien der Übereinkünfte erfolgenden grenzüberschreitenden Verbringung gefährlicher Abfälle und anderer Abfälle geschlossen haben. Das
+Übereinkommen berührt nicht die aufgrund solcher Übereinkünfte erfolgende grenzüberschreitende Verbringung, sofern die Übereinkünfte mit der in dem Übereinkommen vorgeschriebenen umweltgerechten Behandlung gefährlicher Abfälle
 und anderer Abfälle vereinbar sind.
 Art. 12
 
@@ -713,17 +718,18 @@ die von ihnen nach Artikel 5 bestimmten zuständigen Behörden und Anlaufstellen
 b)
 
 Informationen über die grenzüberschreitende Verbringung gefährlicher Abfälle oder anderer Abfälle, an der sie beteiligt waren, darunter
-i) die Menge der ausgeführten gefährlichen Abfälle und anderen Abfälle,
-ihre Gruppe, ihre Eigenschaften, ihren Bestimmungsort, einen etwaigen
-Durchfuhrstaat und die Entsorgungsmethode entsprechend den Angaben in der Antwort auf die Notifikation;
 
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+Kontrolle der grenzüberschreitenden Verbringung
+gefährlicher Abfälle und ihrer Entsorgung. Basler Übereink.
 
 0.814.05
 
-ii)
+i)
 
-die Menge der eingeführten gefährlichen Abfälle und anderen Abfälle,
+die Menge der ausgeführten gefährlichen Abfälle und anderen Abfälle,
+ihre Gruppe, ihre Eigenschaften, ihren Bestimmungsort, einen etwaigen
+Durchfuhrstaat und die Entsorgungsmethode entsprechend den Angaben in der Antwort auf die Notifikation;
+ii) die Menge der eingeführten gefährlichen Abfälle und anderen Abfälle,
 ihre Gruppe, Eigenschaften, Herkunft und Entsorgungsmethoden;
 iii) Entsorgungen, die nicht planmässig verliefen;
 iv) Bemühungen zur Verringerung der Menge der gefährlichen Abfälle
@@ -774,17 +780,19 @@ Finanzielle Fragen
 Bedürfnissen verschiedener Regionen und Subregionen regionale oder subregionale
 Zentren für Ausbildung und für die Weitergabe von Technologie in Bezug auf die
 Behandlung gefährlicher Abfälle und anderer Abfälle und der möglichst weitgehenden Vermeidung ihrer Erzeugung errichtet werden sollen. Die Vertragsparteien
+
+15
+
+0.814.05
+
+Schutz des ökologischen Gleichgewichts
+
 beschliessen die Schaffung angemessener Mechanismen zur freiwilligen Finanzierung.
 (2) Die Vertragsparteien erwägen die Errichtung eines revolvierenden Fonds, der als
 Übergangslösung in Notfällen helfen kann, die durch die grenzüberschreitende
 Verbringung gefährlicher Abfälle und anderer Abfälle oder die Entsorgung dieser
 Abfälle entstehenden Schäden auf ein Mindestmass zu beschränken.
-15
-
-0.814.05
 Art. 15
-
-Schutz des ökologischen Gleichgewichts
 
 Konferenz der Vertragsparteien
 
@@ -802,6 +810,9 @@ Geschäftsordnung sowie eine Finanzordnung, die insbesondere die finanzielle Bet
 (4) Die Vertragsparteien prüfen auf ihrer ersten Tagung gegebenenfalls erforderliche zusätzliche Massnahmen, die ihnen bei der Erfüllung ihrer Verantwortlichkeiten für den Schutz und die Bewahrung der Meeresumwelt im Rahmen dieses Übereinkommens helfen können.
 (5) Die Konferenz der Vertragsparteien prüft und bewertet laufend die wirksame
 Durchführung dieses Übereinkommens; ausserdem
+
+16
+
 a)
 
 fördert sie die Angleichung geeigneter Leitvorstellungen, Strategien und
@@ -826,19 +837,18 @@ e)
 
 setzt sie die für die Durchführung des Übereinkommens für notwendig erachteten Nebenorgane ein.
 
+Kontrolle der grenzüberschreitenden Verbringung
+gefährlicher Abfälle und ihrer Entsorgung. Basler Übereink.
+
+0.814.05
+
 (6) Die Vereinten Nationen, ihre Sonderorganisationen sowie jeder Staat, der nicht
 Vertragspartei dieses Übereinkommens ist, können auf den Tagungen der Konferenz
 der Vertragsparteien als Beobachter vertreten sein. Andere nationale oder internationale, staatliche oder nichtstaatliche Stellen oder Einrichtungen, die auf Gebieten im
 Zusammenhang mit gefährlichen Abfällen und anderen Abfällen fachlich befähigt
 sind und dem Sekretariat ihren Wunsch mitgeteilt haben, auf einer Tagung der
 Konferenz der Vertragsparteien als Beobachter vertreten zu sein, können zugelassen
-werden, sofern nicht mindestens ein Drittel der anwesenden Vertragsparteien wider16
-
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
-
-0.814.05
-
-spricht. Die Zulassung und Teilnahme von Beobachtern unterliegen der von der
+werden, sofern nicht mindestens ein Drittel der anwesenden Vertragsparteien widerspricht. Die Zulassung und Teilnahme von Beobachtern unterliegen der von der
 Konferenz der Vertragsparteien beschlossenen Geschäftsordnung.
 (7) Die Konferenz der Vertragsparteien nimmt drei Jahre nach Inkrafttreten dieses
 Übereinkommens und mindestens alle sechs Jahre danach eine Bewertung ihrer
@@ -885,29 +895,29 @@ von Vertragsparteien, die für die Entsorgung gefährlicher Abfälle und anderer
 g)
 
 es nimmt Informationen von Vertragsparteien entgegen und übermittelt ihnen Informationen darüber, wo
-– technische Hilfe und Ausbildung zu erhalten sind;
-– technische und wissenschaftliche Fachkenntnisse verfügbar sind;
-– Beratung und Sachkenntnis zu erhalten sind;
-– Ressourcen verfügbar sind,
-um ihnen auf Ersuchen auf Gebieten wie etwa den folgenden zu helfen:
-– Handhabung des in diesem Übereinkommen vorgesehenen Notifikationssystems;
-– Behandlung gefährlicher Abfälle und anderer Abfälle;
+
 17
 
 0.814.05
+–
+–
+–
+–
 
 Schutz des ökologischen Gleichgewichts
 
-–
+technische Hilfe und Ausbildung zu erhalten sind;
+technische und wissenschaftliche Fachkenntnisse verfügbar sind;
+Beratung und Sachkenntnis zu erhalten sind;
+Ressourcen verfügbar sind,
 
-umweltgerechte Technologien in Bezug auf gefährliche Abfälle und andere Abfälle wie etwa abfallarme und abfallfreie Technologien;
-Bewertung der Entsorgungsmöglichkeiten und Deponien;
-Überwachung gefährlicher Abfälle und anderer Abfälle und
-Gegenmassnahmen in Notfällen;
-
-–
-–
-–
+um ihnen auf Ersuchen auf Gebieten wie etwa den folgenden zu helfen:
+– Handhabung des in diesem Übereinkommen vorgesehenen Notifikationssystems;
+– Behandlung gefährlicher Abfälle und anderer Abfälle;
+– umweltgerechte Technologien in Bezug auf gefährliche Abfälle und andere Abfälle wie etwa abfallarme und abfallfreie Technologien;
+– Bewertung der Entsorgungsmöglichkeiten und Deponien;
+– Überwachung gefährlicher Abfälle und anderer Abfälle und
+– Gegenmassnahmen in Notfällen;
 h)
 
 es stellt den Vertragsparteien auf Ersuchen Informationen über Berater oder
@@ -944,18 +954,20 @@ Konferenz der Vertragsparteien auch eine Bewertung der Art und Weise vor, in der
 das vorläufige Sekretariat die ihm insbesondere in Absatz 1 übertragenen Aufgaben
 erfüllt hat, und beschliesst die für die Wahrnehmung dieser Aufgaben am besten
 geeigneten Strukturen.
+
+18
+
+Kontrolle der grenzüberschreitenden Verbringung
+gefährlicher Abfälle und ihrer Entsorgung. Basler Übereink.
+
+0.814.05
+
 Art. 17 Änderung des Übereinkommens
 (1) Jede Vertragspartei kann Änderungen dieses Übereinkommens und jede Vertragspartei eines Protokolls kann Änderungen des betreffenden Protokolls vorschlagen. In diesen Änderungen werden unter anderem einschlägige wissenschaftliche
 und technische Erwägungen gebührend berücksichtigt.
 (2) Änderungen dieses Übereinkommens werden auf einer Tagung der Konferenz
 der Vertragsparteien beschlossen. Änderungen eines Protokolls werden auf einer
 Tagung der Vertragsparteien des betreffenden Protokolls beschlossen. Der Wortlaut
-18
-
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
-
-0.814.05
-
 einer vorgeschlagenen Änderung des Übereinkommens oder, sofern in einem Protokoll nichts anderes vorgesehen ist, des betreffenden Protokolls wird den Vertragsparteien mindestens sechs Monate vor der Tagung, auf der die Änderung zur Beschlussfassung vorgeschlagen wird, vom Sekretariat übermittelt. Das Sekretariat
 übermittelt vorgeschlagene Änderungen auch den Unterzeichnern des Übereinkommens zur Kenntnisnahme.
 (3) Die Vertragsparteien bemühen sich nach Kräften um eine Einigung durch Konsens über eine vorgeschlagene Änderung dieses Übereinkommens. Sind alle Bemühungen um einen Konsens erschöpft und wird keine Einigung erzielt, so wird als
@@ -981,18 +993,17 @@ Art. 18
 Beschlussfassung über Anlagen und Änderungen von Anlagen
 
 (1) Die Anlagen dieses Übereinkommens oder eines Protokolls sind Bestandteil des
-Übereinkommens beziehungsweise des betreffenden Protokolls; sofern nicht ausdrücklich etwas anderes vorgesehen ist, stellt eine Bezugnahme auf das Übereinkommen oder seine Protokolle gleichzeitig eine Bezugnahme auf die Anlagen dar.
-Diese Anlagen beschränken sich auf wissenschaftliche, technische und verwaltungsmässige Angelegenheiten.
-(2) Sofern in einem Protokoll in Bezug auf seine Anlagen nichts anderes vorgesehen
-ist, findet folgendes Verfahren auf den Vorschlag weiterer Anlagen des Übereinkommens oder von Anlagen eines Protokolls, die Beschlussfassung darüber und das
-Inkrafttreten derselben Anwendung:
-
-19
+Übereinkommens beziehungsweise des betreffenden Protokolls; sofern nicht ausdrücklich etwas anderes vorgesehen ist, stellt eine Bezugnahme auf das Überein19
 
 0.814.05
 
 Schutz des ökologischen Gleichgewichts
 
+kommen oder seine Protokolle gleichzeitig eine Bezugnahme auf die Anlagen dar.
+Diese Anlagen beschränken sich auf wissenschaftliche, technische und verwaltungsmässige Angelegenheiten.
+(2) Sofern in einem Protokoll in Bezug auf seine Anlagen nichts anderes vorgesehen
+ist, findet folgendes Verfahren auf den Vorschlag weiterer Anlagen des Übereinkommens oder von Anlagen eines Protokolls, die Beschlussfassung darüber und das
+Inkrafttreten derselben Anwendung:
 a)
 
 Anlagen dieses Übereinkommens und seiner Protokolle werden nach dem in
@@ -1029,19 +1040,21 @@ hat, kann das Sekretariat davon in Kenntnis setzen; in diesem Fall unterrichtet 
 gleichzeitig und sofort unmittelbar oder über das Sekretariat die Vertragspartei,
 gegen welche die Behauptung vorgebracht wird. Alle diesbezüglichen Informationen
 sollen den Vertragsparteien vom Sekretariat übermittelt werden.
+
+20
+
+Kontrolle der grenzüberschreitenden Verbringung
+gefährlicher Abfälle und ihrer Entsorgung. Basler Übereink.
+
 Art. 20
+
+0.814.05
 
 Beilegung von Streitigkeiten
 
 (1) Im Falle einer Streitigkeit zwischen Vertragsparteien über die Auslegung oder
 Einhaltung dieses Übereinkommens oder eines dazugehörigen Protokolls bemühen
 sich diese Vertragsparteien, die Streitigkeit durch Verhandlung oder andere friedliche Mittel eigener Wahl beizulegen.
-
-20
-
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
-
-0.814.05
 
 (2) Können die betroffenen Vertragsparteien ihre Streitigkeit nicht durch die in
 Absatz 1 bezeichneten Mittel beilegen, so wird die Streitigkeit, falls die Streitparteien dies vereinbaren, dem Internationalen Gerichtshof oder einem Schiedsverfahren unter den in Anlage VI über das Schiedsverfahren festgelegten Bedingungen
@@ -1071,18 +1084,17 @@ Ratifikation, Annahme, förmliche Bestätigung oder Genehmigung
 durch Staaten und Namibia, vertreten durch den Rat der Vereinten Nationen für
 Namibia, sowie der förmlichen Bestätigung oder Genehmigung durch Organisationen der wirtschaftlichen und/oder politischen Integration. Die Ratifikations- und
 Annahmeurkunden, die Urkunden der förmlichen Bestätigung oder die Genehmigungsurkunden werden beim Depositar hinterlegt.
-(2) Jede in Absatz 1 bezeichnete Organisation, die Vertragspartei dieses Übereinkommens wird, ohne dass einer ihrer Mitgliedstaaten Vertragspartei ist, ist durch
-alle Verpflichtungen aus dem Übereinkommen gebunden. Sind ein oder mehrere
-Mitgliedstaaten einer solchen Organisation Vertragspartei des Übereinkommens, so
-entscheiden die Organisationen und die Mitgliedstaaten über ihre jeweiligen Verantwortlichkeiten hinsichtlich der Erfüllung ihrer Verpflichtungen aus dem Übereinkommen. In diesen Fällen sind die Organisation und die Mitgliedstaaten nicht
-berechtigt, die Rechte aufgrund des Übereinkommens gleichzeitig auszuüben.
-
 21
 
 0.814.05
 
 Schutz des ökologischen Gleichgewichts
 
+(2) Jede in Absatz 1 bezeichnete Organisation, die Vertragspartei dieses Übereinkommens wird, ohne dass einer ihrer Mitgliedstaaten Vertragspartei ist, ist durch
+alle Verpflichtungen aus dem Übereinkommen gebunden. Sind ein oder mehrere
+Mitgliedstaaten einer solchen Organisation Vertragspartei des Übereinkommens, so
+entscheiden die Organisationen und die Mitgliedstaaten über ihre jeweiligen Verantwortlichkeiten hinsichtlich der Erfüllung ihrer Verpflichtungen aus dem Übereinkommen. In diesen Fällen sind die Organisation und die Mitgliedstaaten nicht
+berechtigt, die Rechte aufgrund des Übereinkommens gleichzeitig auszuüben.
 (3) In ihren Urkunden der förmlichen Bestätigung oder Genehmigungsurkunden
 erklären die in Absatz 1 bezeichneten Organisationen den Umfang ihrer Zuständigkeiten in Bezug auf die durch dieses Übereinkommen erfassten Angelegenheiten.
 Diese Organisationen teilen dem Depositar auch jede wesentliche Änderung des
@@ -1116,6 +1128,14 @@ Art. 25
 Inkrafttreten
 
 (1) Dieses Übereinkommen tritt am neunzigsten Tag nach dem Zeitpunkt der Hinterlegung der zwanzigsten Ratifikations- oder Annahmeurkunde, Urkunde der förmlichen Bestätigung, Genehmigungs- oder Beitrittsurkunde in Kraft.
+
+22
+
+Kontrolle der grenzüberschreitenden Verbringung
+gefährlicher Abfälle und ihrer Entsorgung. Basler Übereink.
+
+0.814.05
+
 (2) Für jeden Staat oder jede Organisation der wirtschaftlichen und/oder politischen
 Integration, die nach dem Zeitpunkt der Hinterlegung der zwanzigsten Ratifikations-, Annahme- oder Genehmigungsurkunde, Urkunde der förmlichen Bestätigung
 oder Beitrittsurkunde dieses Übereinkommen ratifiziert, annimmt, genehmigt oder
@@ -1123,13 +1143,6 @@ förmlich bestätigt oder ihm beitritt, tritt das Übereinkommen am neunzigsten 
 nach dem Zeitpunkt der Hinterlegung der Ratifikations-, Annahme- oder Genehmigungsurkunde, der Urkunde der förmlichen Bestätigung oder der Beitrittsurkunde
 durch den betreffenden Staat oder die betreffende Organisation der wirtschaftlichen
 und/oder politischen Integration in Kraft.
-
-22
-
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
-
-0.814.05
-
 (3) Für die Zwecke der Absätze I und 2 zählt eine von einer Organisation der wirtschaftlichen und/oder politischen Integration hinterlegte Urkunde nicht als zusätzliche Urkunde zu den von den Mitgliedstaaten der betreffenden Organisation hinterlegten Urkunden.
 Art. 26
 
@@ -1165,15 +1178,23 @@ Verbindliche Wortlaute
 
 Der urschriftliche arabische, chinesische, englische, französische, russische und
 spanische Wortlaut dieses Übereinkommens ist gleichermassen verbindlich.
-Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
-Geschehen zu Basel am 22. März 1989.
-(Es folgen die Unterschriften)
 
 23
 
 0.814.05
 
 Schutz des ökologischen Gleichgewichts
+
+Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
+Geschehen zu Basel am 22. März 1989.
+(Es folgen die Unterschriften)
+
+24
+
+Kontrolle der grenzüberschreitenden Verbringung
+gefährlicher Abfälle und ihrer Entsorgung. Basler Übereink.
+
+0.814.05
 
 Anlage I2
 
@@ -1197,10 +1218,7 @@ Y15
 Y16
 Y17
 Y18
-
 2
-
-24
 
 Klinischer Abfall, der bei der ärztlichen Versorgung in Krankenhäusern,
 medizinischen Zentren und Kliniken anfällt
@@ -1231,13 +1249,14 @@ Abfälle explosiver Art, die keiner sonstigen Rechtsvorschrift unterliegen
 Abfälle aus der Herstellung, Zubereitung und Verwendung von Fotochemikalien und Verarbeitungsmaterialien
 Abfälle aus der Oberflächenbehandlung von Metallen und Kunststoffen
 Rückstände aus der industriellen Abfallentsorgung
-
 Bereinigt gemäss dem Beschluss IV/9 vom 27. Febr. 1998, in Kraft getreten für die
 Schweiz am 6. Nov. 1998 (AS 2007 197).
 
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+25
 
 0.814.05
+
+Schutz des ökologischen Gleichgewichts
 
 Abfälle, die folgende Bestandteile enthalten
 Y19
@@ -1312,36 +1331,41 @@ c)
 Die Nennung eines Abfalls in Anlage IX schliesst nicht aus, dass ein solcher
 Abfall im Einzelfall als gefährlich nach Artikel 1 Absatz 1 Buchstabe a) des
 Übereinkommens gilt, wenn er in Anlage I genannte Stoffe in solchen Mengen enthält, dass er Eigenschaften nach Anlage III aufweist.
-25
-
-0.814.05
-d)
 
 26
 
-Schutz des ökologischen Gleichgewichts
+Kontrolle der grenzüberschreitenden Verbringung
+gefährlicher Abfälle und ihrer Entsorgung. Basler Übereink.
+
+d)
+
+0.814.05
 
 Die Anlagen VIII und IX berühren nicht die Anwendung des Artikels 1
 Absatz 1 Buchstabe a) des Übereinkommens zum Zweck einer Einstufung
 von Abfällen.
-
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
-
-0.814.05
-Anlage II
-
-Gruppen von Abfällen, die besonderer Prüfung bedürfen
-Y46
-Y47
-
-Haushaltsabfälle
-Rückstände aus der Verbrennung von Haushaltsabfällen
 
 27
 
 0.814.05
 
 Schutz des ökologischen Gleichgewichts
+
+Anlage II
+
+Gruppen von Abfällen, die besonderer Prüfung bedürfen
+Y46
+Y47
+
+28
+
+Haushaltsabfälle
+Rückstände aus der Verbrennung von Haushaltsabfällen
+
+Kontrolle der grenzüberschreitenden Verbringung
+gefährlicher Abfälle und ihrer Entsorgung. Basler Übereink.
+
+0.814.05
 
 Anlage III
 
@@ -1367,12 +1391,6 @@ H4.2
 4.3
 
 H4.3
-
-5.1
-
-H5.1
-
-28
 
 Explosivstoffe
 Ein explosiver Stoff oder Abfall ist ein fester oder flüssiger
@@ -1402,16 +1420,18 @@ Stoffe oder Abfälle, die in Berührung mit Wasser entzündbare
 Gase entwickeln
 Stoffe oder Abfälle, die sich durch Reaktion mit Wasser selbst
 entzünden oder gefährliche Mengen entzündbarer Gase freisetzen können.
-Oxidierende Stoffe
-Stoffe oder Abfälle, die zwar selbst nicht zwangsläufig entzündbar sind, die jedoch im Allgemeinen durch Freisetzen von
-Sauerstoff das Entzünden anderer Stoffe auslösen oder dazu
-beitragen können.
 
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+29
 
 0.814.05
 
+Schutz des ökologischen Gleichgewichts
+
 VN-Klasse* Codenummer Eigenschaften
+
+5.1
+
+H5.1
 
 5.2
 
@@ -1447,6 +1467,12 @@ H13
 
 *
 
+30
+
+Oxidierende Stoffe
+Stoffe oder Abfälle, die zwar selbst nicht zwangsläufig entzündbar sind, die jedoch im Allgemeinen durch Freisetzen von
+Sauerstoff das Entzünden anderer Stoffe auslösen oder dazu
+beitragen können.
 Organische Peroxide
 Organische Stoffe oder Abfälle, welche die bivalente O-OStruktur enthalten, sind wärmeinstabile Stoffe, bei denen eine
 exotherme Zersetzung unter Selbstbeschleunigung eintreten
@@ -1482,11 +1508,10 @@ Entspricht der Einteilung in Gefahrenklassen, die in den Empfehlungen der Verein
 Nationen über die Beförderung gefährlicher Güter (ST/SG/AC.10/1/Rev. 5,
 Vereinte Nationen, New York, 1988) enthalten ist.
 
-29
+Kontrolle der grenzüberschreitenden Verbringung
+gefährlicher Abfälle und ihrer Entsorgung. Basler Übereink.
 
 0.814.05
-
-Schutz des ökologischen Gleichgewichts
 
 Prüfungen
 Die Gefahren, die von bestimmten Abfallarten ausgehen können, sind noch nicht
@@ -1496,14 +1521,16 @@ möglichen Gefahren dieser Stoffe für den Menschen und/oder die Umwelt zu entwi
 worden. Zahlreiche Staaten haben eigene Prüfungen entwickelt, die auf die in Anlage I aufgeführten Stoffe angewandt werden können, um festzustellen, ob diese
 Stoffe eine der in dieser Anlage aufgeführten Eigenschaften besitzen.
 
-30
-
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+31
 
 0.814.05
+
+Schutz des ökologischen Gleichgewichts
+
 Anlage IV
 
 Entsorgungsverfahren
+
 A. Verfahren, bei denen Wiedergewinnung, Verwertung,
 Rückgewinnung und unmittelbare Wiederverwendung oder andere
 Weiterverwendung der Abfälle nicht möglich ist
@@ -1525,6 +1552,8 @@ D12
 D13
 D14
 D15
+
+32
 
 Ablagerungen in oder auf dem Boden (d. h. Deponien usw.)
 Behandlung im Boden (z. B. biologischer Abbau von flüssigen oder
@@ -1550,11 +1579,10 @@ Rekonditionierung vor Anwendung eines der in Abschnitt A beschriebenen Verfahren
 Lagerung bis zur Anwendung eines der in Abschnitt A beschriebenen
 Verfahren (Zwischenlagerung)
 
-31
+Kontrolle der grenzüberschreitenden Verbringung
+gefährlicher Abfälle und ihrer Entsorgung. Basler Übereink.
 
 0.814.05
-
-Schutz des ökologischen Gleichgewichts
 
 B. Verfahren, bei denen Wiedergewinnung, Verwertung,
 Rückgewinnung und unmittelbare oder andere Wiederverwendung
@@ -1573,8 +1601,6 @@ R10
 R11
 R12
 R13
-
-32
 
 Verwendung als Brennstoff (ausser bei Direktverbrennung) oder andere
 Mittel der Energieerzeugung
@@ -1596,9 +1622,12 @@ Verfahren zu unterziehen
 Ansammlung von Stoffen, die für eines der in Abschnitt B beschriebenen
 Verfahren vorgesehen sind.
 
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+33
 
 0.814.05
+
+Schutz des ökologischen Gleichgewichts
+
 Anlage V-A
 
 Bei der Notifikation anzugebende Informationen
@@ -1625,6 +1654,8 @@ Bei der Notifikation anzugebende Informationen
 20.
 
 21.
+
+34
 
 Begründung für die Ausfuhr der Abfälle
 Abfallexporteura)
@@ -1659,11 +1690,10 @@ Abfälle würden nicht umweltgerecht in Übereinstimmung mit den Gesetzen
 und sonstigen Vorschriften des Einfuhrlandes behandelt werden
 Informationen über den Vertrag zwischen dem Exporteur und dem Entsorger
 
-33
+Kontrolle der grenzüberschreitenden Verbringung
+gefährlicher Abfälle und ihrer Entsorgung. Basler Übereink.
 
 0.814.05
-
-Schutz des ökologischen Gleichgewichts
 
 Anmerkungen
 a)
@@ -1676,8 +1706,6 @@ e)
 f)
 
 g)
-
-34
 
 Vollständiger Name und vollständige Anschrift, Telefon-, Telex- oder Telefaxnummer
 sowie Name, Anschrift, Telefon-, Telex- oder Telefaxnummer der Kontaktperson.
@@ -1695,9 +1723,12 @@ anzugeben.
 Soweit diese Angaben zur Einschätzung der Gefahr und zur Beurteilung der Eignung des
 vorgesehenen Entsorgungsverfahrens erforderlich sind.
 
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+35
 
 0.814.05
+
+Schutz des ökologischen Gleichgewichts
+
 Anlage V-B
 
 Im Begleitschein anzugebende Informationen
@@ -1751,11 +1782,12 @@ Anmerkungen
 Die im Begleitschein anzugebenden Informationen sind nach Möglichkeit zusammen mit den
 nach den Beförderungsregeln vorgeschriebenen Angaben in einem einzigen Dokument zusammenzufassen. Ist dies nicht möglich, so sollen diese Informationen die nach den Beförderungsregeln vorgeschriebenen Angaben nicht wiederholen, sondern ergänzen. Der Begleitschein enthält Anweisungen darüber, wer die Angaben beizubringen und die Vordrucke auszufüllen hat.
 
-35
+36
+
+Kontrolle der grenzüberschreitenden Verbringung
+gefährlicher Abfälle und ihrer Entsorgung. Basler Übereink.
 
 0.814.05
-
-Schutz des ökologischen Gleichgewichts
 
 Anlage VI
 
@@ -1787,11 +1819,11 @@ seiner Ernennung fordert der Vorsitzende des Schiedsgerichts die Partei, die noc
 keinen Schiedsrichter bestellt hat, auf, diese Bestellung binnen zwei Monaten vorzunehmen. Nach Ablauf dieser Frist unterrichtet er den Generalsekretär der Vereinten Nationen, der diese Ernennung binnen einer Frist von weiteren zwei Monaten
 vornimmt.
 
-36
-
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+37
 
 0.814.05
+
+Schutz des ökologischen Gleichgewichts
 
 Art. 5
 (1) Das Schiedsgericht trifft seine Entscheidungen nach Massgabe des Völkerrechts
@@ -1823,11 +1855,12 @@ notwendig, so darf diese fünf Monate nicht überschreiten.
 (2) Der Spruch des Schiedsgerichts ist mit einer Begründung zu versehen. Er ist
 endgültig und für die Streitparteien bindend.
 
-37
+38
+
+Kontrolle der grenzüberschreitenden Verbringung
+gefährlicher Abfälle und ihrer Entsorgung. Basler Übereink.
 
 0.814.05
-
-Schutz des ökologischen Gleichgewichts
 
 (3) Streitigkeiten zwischen den Parteien über die Auslegung oder die Vollstreckung
 des Schiedsspruchs können von jeder Partei dem Schiedsgericht, das den Spruch
@@ -1835,11 +1868,12 @@ gefällt hat, oder, falls dieses Gericht nicht befasst werden kann, einem andere
 Gericht unterbreitet werden, das zu diesem Zweck auf die gleiche Weise gebildet
 wird wie das erste.
 
-38
-
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+39
 
 0.814.05
+
+Schutz des ökologischen Gleichgewichts
+
 Anlage VIII3
 
 Liste A
@@ -1905,14 +1939,15 @@ Jarosit, Hämatit usw.
 
 3
 
+40
+
 Eingefügt durch den Beschluss VI/35, in Kraft getreten am 20. Nov. 2003 (AS 2007 197).
 Bereinigt gemäss Berichtigung, in Kraft seit 28. Aug. 2008 (AS 2009 5063).
 
-39
+Kontrolle der grenzüberschreitenden Verbringung
+gefährlicher Abfälle und ihrer Entsorgung. Basler Übereink.
 
 0.814.05
-
-Schutz des ökologischen Gleichgewichts
 
 A1080
 
@@ -1979,16 +2014,16 @@ oder damit in einem solchen Ausmass verunreinigt sind, dass sie in Anlage III fe
 5
 6
 
-40
-
 Es wird darauf hingewiesen, dass der Spiegeleintrag in Liste B (B1160) keine Ausnahme
 erwähnt.
 Dieser Eintrag umfasst nicht Schrott von Kraftwerkseinrichtungen.
 PCB mit einer Konzentration von ≥ 50 mg/kg.
 
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+41
 
 0.814.05
+
+Schutz des ökologischen Gleichgewichts
 
 A2
 
@@ -2076,11 +2111,12 @@ A3090
 Abfälle aus Lederstaub, -asche, -schlamm und -mehl, die Chrom(VI)Verbindungen oder Biozide enthalten [siehe den diesbezüglichen Eintrag
 in Liste B (B3100)]
 
-41
+42
+
+Kontrolle der grenzüberschreitenden Verbringung
+gefährlicher Abfälle und ihrer Entsorgung. Basler Übereink.
 
 0.814.05
-
-Schutz des ökologischen Gleichgewichts
 
 A3100
 
@@ -2160,15 +2196,15 @@ im Rahmen von Forschungsvorhaben anfallen
 
 7
 
-42
-
 Der Grenzwert von 50 mg/kg wird als ein für alle Abfälle international anwendbarer Wert
 betrachtet. Viele Länder haben für bestimmte Abfallarten jedoch bereits einen niedrigeren
 Grenzwert eingeführt (z.B. 20 mg/kg).
 
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+43
 
 0.814.05
+
+Schutz des ökologischen Gleichgewichts
 
 A4030
 
@@ -2239,15 +2275,16 @@ solchen Konzentrationen enthalten, dass sie eine der in Anlage III festgelegten 
 8
 9
 
+44
+
 «Verfallsdatum überschritten» bedeutet, dass sie binnen der vom Hersteller empfohlenen
 Frist nicht verwendet wurden.
 Dieser Eintrag schliesst mit chemischen Holzschutzmitteln behandeltes Holz nicht ein.
 
-43
+Kontrolle der grenzüberschreitenden Verbringung
+gefährlicher Abfälle und ihrer Entsorgung. Basler Übereink.
 
 0.814.05
-
-Schutz des ökologischen Gleichgewichts
 
 A4140
 
@@ -2268,14 +2305,15 @@ In Liste B nicht aufgeführte gebrauchte Aktivkohle [siehe den diesbezüglichen 
 
 10
 
-44
-
 «Verfallsdatum überschritten» bedeutet, dass sie binnen der vom Hersteller empfohlenen
 Frist nicht verwendet wurden.
 
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+45
 
 0.814.05
+
+Schutz des ökologischen Gleichgewichts
+
 Anlage IX11
 
 Liste B
@@ -2326,14 +2364,17 @@ massiver, bearbeiteter Form (Bleche, Grobblech, Träger, Stäbe usw.):
 
 11
 
-Eingefügt durch den Beschluss VII/19, in Kraft getreten am 8. Okt. 2005 (AS 2007 197).
-Bereinigt gemäss Berichtigung, in Kraft seit 28. Aug. 2008 (AS 2009 5063).
+46
 
-45
+Eingefügt durch den Beschluss VII/19, in Kraft getreten am 8. Okt. 2005 (AS 2007 197).
+Bereinigt gemäss Berichtigung in Kraft getreten am 26. Febr., 8. April und vom 28. Aug.
+2008 (AS 2009 5063) und gemäss Änd. vom 10. Mai 2013, in Kraft seit 27. Mai 2014
+(AS 2014 2617).
+
+Kontrolle der grenzüberschreitenden Verbringung
+gefährlicher Abfälle und ihrer Entsorgung. Basler Übereink.
 
 0.814.05
-
-Schutz des ökologischen Gleichgewichts
 
 B1030
 
@@ -2387,15 +2428,14 @@ Abfälle:
 – Oberflächenschlacke aus dem Badverzinken (> 90 % Zn)
 – Bodenschlacke aus dem Badverzinken (> 92 % Zn)
 – Zinkrückstände aus dem Druckguss (> 85 % Zn)
-– Zinkrückstände aus dem Feuerverzinken (in der Masse) (> 92 % Zn)
+– Zinkrückstände aus dem Feuerverzinken (in der Masse) (> 92 %
+Zn)
 – Zinkkrätze
 – Alukrätze (oder Abschöpfungen), ausgenommen Salzschlacke
 
 12
 
 13
-
-46
 
 Es wird darauf hingewiesen, dass selbst im Falle niedriger anfänglicher Verunreinigung
 mit in Anlage I genannten Stoffen spätere Prozesse einschliesslich der Verwertung
@@ -2405,9 +2445,11 @@ Der Status der Zinkasche wird zur Zeit überprüft; die Konferenz der Vereinten 
 für Handel und Entwicklung (UNCTAD) empfiehlt, Zinkaschen nicht als gefährlich
 einzustufen.
 
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+47
 
 0.814.05
+
+Schutz des ökologischen Gleichgewichts
 
 – zur Weiterverarbeitung oder Raffination bestimmte Schlacken aus der
 Kupferproduktion, die weder Arsen noch Blei noch Cadmium in
@@ -2427,8 +2469,8 @@ Elektrische und elektronische Geräte:
 Akkumulatoren oder andere in Liste A enthaltene Batterien, Quecksilberschalter, Glas aus Kathodenstrahlröhren, sonstiges beschichtetes
 Glas oder PCB-haltige Kondensatoren enthalten oder die nicht durch in
 Anlage I genannte Bestandteile (z. B. Cadmium, Quecksilber, Blei,
-PCB) verunreinigt sind oder von solchen Bestandteilen oder Verunreinigungen soweit befreit wurden, dass sie keine der in Anlage III festgelegten Eigenschaften aufweisen [siehe den diesbezüglichen Eintrag in
-Liste A (A1180)]
+PCB) verunreinigt sind oder von solchen Bestandteilen oder Verunreinigungen soweit befreit wurden, dass sie keine der in Anlage III festgelegten Eigenschaften aufweisen [siehe den diesbezüglichen Eintrag
+in Liste A (A1180)]
 – zur unmittelbaren Wiederverwendung15, jedoch nicht zur Verwertung
 oder Beseitigung16 bestimmte elektrische und elektronische Geräte
 (einschliesslich Leiterplatten)
@@ -2453,6 +2495,8 @@ Liste A:
 14
 15
 16
+
+48
 
 Scandium
 Vanadium
@@ -2480,11 +2524,10 @@ Aufrüstung, jedoch nicht grösseren Zusammenbau.
 In einigen Ländern werden die zur unmittelbaren Wiederverwendung bestimmten
 Gegenstände nicht als Abfall eingestuft.
 
-47
-
 0.814.05
 
-Schutz des ökologischen Gleichgewichts
+Kontrolle der grenzüberschreitenden Verbringung
+gefährlicher Abfälle und ihrer Entsorgung. Basler Übereink.
 
 – Lanthanoide (Seltenerdmetalle):
 
@@ -2580,14 +2623,13 @@ Abfälle aus dem Bergbau in nichtdisperser Form:
 andere Weise zerteilt
 – Glimmerabfall
 – Abfälle aus Leuzit, Nephelin und Nephelinsyenit
-
-48
-
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+– Feldspatabfälle
+49
 
 0.814.05
 
-– Feldspatabfälle
+Schutz des ökologischen Gleichgewichts
+
 – Flussspatabfälle
 – feste Siliciumdioxidabfälle mit Ausnahme solcher, die in Giessereien
 verwendet werden
@@ -2650,11 +2692,12 @@ B2100
 Abfälle aus Aluminiumhydraten, Aluminiumoxid und Rückständen aus
 der Aluminiumoxidherstellung ausgenommen Stoffe, die zur Gasreinigung oder zu Flockungs- und Filtrierprozessen verwendet wurden
 
-49
+50
+
+Kontrolle der grenzüberschreitenden Verbringung
+gefährlicher Abfälle und ihrer Entsorgung. Basler Übereink.
 
 0.814.05
-
-Schutz des ökologischen Gleichgewichts
 
 B2110
 
@@ -2714,14 +2757,14 @@ folgende Stoffe:
 17
 18
 
-50
-
 Die Konzentration von Benzo[a]pyren sollte nicht 50 mg/kg oder höher sein.
 Solche Kunststoffabfälle werden als vollständig polymerisiert betrachtet.
 
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+51
 
 0.814.05
+
+Schutz des ökologischen Gleichgewichts
 
 – Folgende fluorierte Polymerabfälle19:
 – Perfluorethylen/-propylen (FEP)
@@ -2740,12 +2783,24 @@ Abfälle und Ausschuss von Papier und Pappe:
 Wellpappe
 – hauptsächlich aus gebleichter, nicht in der Masse gefärbter Holzcellulose bestehendes anderes Papier und daraus bestehende andere
 Pappe
-– hauptsächlich aus mechanischen Halbstoffen bestehendes Papier und
-daraus bestehende Pappe (beispielsweise Zeitungen, Zeitschriften
-und ähnliche Drucksachen)
+– hauptsächlich aus mechanischen Halbstoffen bestehendes Papier
+und daraus bestehende Pappe (beispielsweise Zeitungen, Zeitschriften und ähnliche Drucksachen)
 – andere, einschliesslich, aber nicht begrenzt auf:
 i) geklebte/laminierte Pappe (Karton)
 ii) nicht sortierter Ausschuss
+
+B3026
+
+Folgende Abfälle aus der Vorbehandlung von Verbundverpackungen
+für Flüssigkeiten, die keine der in Anlage I genannten Stoffe in solchen
+Konzentrationen enthalten, dass sie eine der in Anlage III festgelegten
+Eigenschaften aufweisen:
+– nichttrennbare Kunststofffraktion
+– nichttrennbare Kunststoff-Aluminium-Fraktion
+
+B3027
+
+Abfälle aus Selbstklebeetiketten, die Rohstoffe aus der Etikettenherstellung enthalten
 
 B3030
 
@@ -2756,6 +2811,20 @@ anderen Abfällen vermischt sind:
 und Reissspinnstoff):
 – weder gekrempelt noch gekämmt
 – andere
+
+19
+
+52
+
+– Beim Endverbraucher anfallende Abfälle gehören nicht zu diesem Eintrag.
+– Die Abfälle dürfen nicht vermischt sein.
+– Die bei offener Verbrennung entstehenden Probleme sind zu berücksichtigen.
+
+Kontrolle der grenzüberschreitenden Verbringung
+gefährlicher Abfälle und ihrer Entsorgung. Basler Übereink.
+
+0.814.05
+
 – Abfälle von Wolle oder feinen oder groben Tierhaaren, einschliesslich
 Garnabfälle, jedoch ausschliesslich Reissspinnstoff:
 – Kämmlinge von Wolle oder feinen Tierhaaren
@@ -2765,27 +2834,14 @@ Garnabfälle, jedoch ausschliesslich Reissspinnstoff:
 – Garnabfälle
 – Reissspinnstoff
 – andere
-
-19
-
-– Beim Endverbraucher anfallende Abfälle gehören nicht zu diesem Eintrag.
-– Die Abfälle dürfen nicht vermischt sein.
-– Die bei offener Verbrennung entstehenden Probleme sind zu berücksichtigen.
-
-51
-
-0.814.05
-
-Schutz des ökologischen Gleichgewichts
-
 – Flachswerg und -abfälle
-– Werg und Abfälle (einschliesslich Garnabfälle und Reissspinnstoff) von
-Hanf (Cannabis sativa L.)
-– Werg und Abfälle (einschliesslich Garnabfälle und Reissspinnstoff) von
-Jute und anderen Basttextilfasern (ausschliesslich Flachs, Hanf und
-Ramie)
-– Werg und Abfälle (einschliesslich Garnabfälle und Reissspinnstoff) von
-Sisal und anderen Agavetextilfasern
+– Werg und Abfälle (einschliesslich Garnabfälle und Reissspinnstoff)
+von Hanf (Cannabis sativa L.)
+– Werg und Abfälle (einschliesslich Garnabfälle und Reissspinnstoff)
+von Jute und anderen Basttextilfasern (ausschliesslich Flachs, Hanf
+und Ramie)
+– Werg und Abfälle (einschliesslich Garnabfälle und Reissspinnstoff)
+von Sisal und anderen Agavetextilfasern
 – Werg, Kämmlinge und Abfälle (einschliesslich Garnabfälle und Reissspinnstoff) von Kokos
 – Werg, Kämmlinge und Abfälle (einschliesslich Garnabfälle und Reissspinnstoff) von Abaca (Manilahanf oder Musa textilis Nee)
 – Werg, Kämmlinge und Abfälle (einschliesslich Garnabfälle und Reissspinnstoff) von Ramie und anderen Pflanzentextilfasern, die anderweitig weder genannt noch inbegriffen sind
@@ -2810,6 +2866,12 @@ Folgende Stoffe, sofern sie nicht mit anderen Abfällen vermischt sind:
 – andere Gummiabfälle (sofern nicht unter einer anderen Position
 aufgeführt)
 
+53
+
+0.814.05
+
+Schutz des ökologischen Gleichgewichts
+
 B3050
 
 Abfälle aus nicht behandeltem Kork und Holz:
@@ -2822,15 +2884,7 @@ B3060
 Abfälle aus der Agro- und Nahrungsmittelindustrie, sofern nicht infektiös:
 – Weintrub
 – getrocknete und sterilisierte pflanzliche Abfälle, Rückstände und
-Nebenerzeugnisse, auch Pellets oder Viehfutter, sofern nicht unter einer
-anderen Position aufgeführt oder enthalten
-
-52
-
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
-
-0.814.05
-
+Nebenerzeugnisse, auch Pellets oder Viehfutter, sofern nicht unter einer anderen Position aufgeführt oder enthalten
 – Degras: Rückstände aus der Verarbeitung von Fettstoffen oder
 tierischen oder pflanzlichen Wachsen
 – Abfälle aus Knochen und Hornteilen, unverarbeitet, entfettet, nur
@@ -2839,9 +2893,9 @@ entgelatiniert
 – Fischabfälle
 – Kakaoschalen, Kakaohäutchen und anderer Kakaoabfall
 – Andere Abfälle aus der Agro- und Nahrungsmittelindustrie,
-ausgenommen Nebenerzeugnisse, die den für menschliche und tierische
-Ernährung geltenden nationalen bzw. internationalen Auflagen und
-Normen genügen
+ausgenommen Nebenerzeugnisse, die den für menschliche und tierische Ernährung geltenden nationalen bzw. internationalen Auflagen
+und Normen genügen
+
 B3065
 
 Altspeisefette und –öle tierischen oder pflanzlichen Ursprungs
@@ -2886,6 +2940,13 @@ B3130
 Abfälle von polymerisierten Ethern und nicht gefährlichen
 Monomerethern, die keine Peroxide bilden können
 
+54
+
+Kontrolle der grenzüberschreitenden Verbringung
+gefährlicher Abfälle und ihrer Entsorgung. Basler Übereink.
+
+0.814.05
+
 B3140
 
 Altreifen, sofern sie nicht für ein in Anlage IV Abschnitt A festgelegtes
@@ -2904,12 +2965,6 @@ Lösemittel, Schwermetalle oder Biozide in solchen Mengen enthalten,
 dass sie dadurch gefährlich werden [siehe den diesbezüglichen Eintrag in
 Liste A (A4070)]
 
-53
-
-0.814.05
-
-Schutz des ökologischen Gleichgewichts
-
 B4020
 
 Abfälle aus der Herstellung, Formulierung und Verwendung von Harzen,
@@ -2925,11 +2980,11 @@ B4030
 Gebrauchte Einwegphotoapparate mit nicht in Liste A enthaltenen
 Batterien
 
-54
-
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+55
 
 0.814.05
+
+Schutz des ökologischen Gleichgewichts
 
 Geltungsbereich am 9. November 201120
 Vertragsstaaten
@@ -3115,15 +3170,16 @@ Dominica
 
 20
 
+56
+
 AS 1992 1164, 2004 1185, 2005 5009, 2007 5091, 2010 3537 und 2011 437. Eine
 aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
-
-55
+(www.eda.admin.ch/vertraege).
 
 0.814.05
 
-Schutz des ökologischen Gleichgewichts
+Kontrolle der grenzüberschreitenden Verbringung
+gefährlicher Abfälle und ihrer Entsorgung. Basler Übereink.
 
 Vertragsstaaten
 
@@ -3176,7 +3232,6 @@ Kiribati
 Kolumbien*
 Komoren
 Kongo (Brazzaville)
-Kongo (Kinshasa)
 
 10. Juli
 2000 B
@@ -3255,8 +3310,6 @@ Kongo (Kinshasa)
 1994 B
 20. April
 2007 B
-6. Oktober
-1994 B
 
 8. Oktober
 2000
@@ -3332,14 +3385,11 @@ Kongo (Kinshasa)
 1995
 19. Juli
 2007
-4. Januar
-1995
-
-56
-
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+57
 
 0.814.05
+
+Schutz des ökologischen Gleichgewichts
 
 Vertragsstaaten
 
@@ -3349,6 +3399,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kongo (Kinshasa)
 Korea (Nord-)
 Korea (Süd-)
 Kroatien
@@ -3393,6 +3444,8 @@ Norwegen*
 Oman
 Österreich
 
+6. Oktober
+1994 B
 10. Juli
 2008 B
 28. Februar
@@ -3471,6 +3524,8 @@ Oman
 12. Januar
 1993
 
+4. Januar
+1995
 8. Oktober
 2008
 29. Mai
@@ -3548,11 +3603,13 @@ Oman
 1995
 12. April
 1993
-57
+
+58
 
 0.814.05
 
-Schutz des ökologischen Gleichgewichts
+Kontrolle der grenzüberschreitenden Verbringung
+gefährlicher Abfälle und ihrer Entsorgung. Basler Übereink.
 
 Vertragsstaaten
 
@@ -3605,7 +3662,6 @@ Tschad
 Tschechische Republik
 Tunesien
 Türkei
-Turkmenistan
 
 26. Juli
 1994 B
@@ -3681,7 +3737,6 @@ Turkmenistan
 1995 B
 22. Juni
 1994
-25. September 1996 B
 
 24. Oktober
 1994
@@ -3760,65 +3815,76 @@ Turkmenistan
 9. Januar
 1996
 20. September 1994
-24. Dezember 1996
-
-58
-
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+59
 
 0.814.05
 
 Vertragsstaaten
 
+Schutz des ökologischen Gleichgewichts
+
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Inkrafttreten
-
+Turkmenistan
+25. September 1996 B
 Uganda
-Ukraine
-Ungarn
-Uruguay*
-Usbekistan
-Venezuela*
-Vereinigte Arabische Emirate
-Vereinigtes Königreich*
-Akrotiri und Dhekelia
-Britisches Antarktis-Territorium
-Guernsey
-Insel Man
-Jersey
-Vietnam
-Zentralafrikanische Republik
-Zypern
-
 11. März
 1999 B
+Ukraine
 8. Oktober
 1999 B
+Ungarn
 21. Mai
 1990
+Uruguay*
 20. Dezember 1991
+Usbekistan
 7. Februar
 1996 B
+Venezuela*
 3. März
 1998
+Vereinigte Arabische Emirate
 17. November 1992
+Vereinigtes Königreich*
 7. Februar
 1994
+Akrotiri und Dhekelia
 6. September 2006
-7. Februar
+Britisches Antarktis-Territorium 7. Februar
 1994
+Guernsey
 27. November 2002
+Insel Man
 12. Dezember 2001
+Jersey
 14. September 2007
+Vietnam
 13. März
 1995 B
+Zentralafrikanische Republik
 24. Februar
 2006 B
+Zypern
 17. September 1992
+*
+**
 
+a
+
+b
+
+c
+d
+e
+
+60
+
+Inkrafttreten
+
+24. Dezember 1996
 9. Juni
 1999
 6. Januar
@@ -3847,17 +3913,6 @@ Zypern
 2006
 16. Dezember 1992
 
-*
-**
-
-a
-
-b
-
-c
-d
-e
-
 Vorbehalte und Erklärungen
 Einwendungen
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
@@ -3874,11 +3929,3 @@ anwendbar.
 Das Übereinkommen gilt für die Färöer und Grönland.
 Das Übereink. gilt nicht für Tokelau.
 Für das Königreich in Europa.
-
-59
-
-0.814.05
-
-60
-
-Schutz des ökologischen Gleichgewichts

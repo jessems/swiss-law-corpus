@@ -4,8 +4,8 @@ sr: "0.814.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125"
 title: "Convenzione di Basilea del 22 marzo 1989 sul controllo dei movimenti oltre frontiera di rifiuti pericolosi e sulla loro eliminazione (con All.)"
 lang: "it"
-version: "2011-11-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20111109/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20111109-it-pdf-a.pdf"
+version: "2014-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20140527/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20140527-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conchiusa a Basilea il 22 marzo 1989
 Ratificata con strumenti depositati dalla Svizzera il 31 gennaio 1990
 Entrata in vigore per la Svizzera il 5 maggio 1992
 
-(Stato 9 novembre 2011)
+(Stato 27 maggio 2014)
 
 Preambolo
 Le Parti alla presente Convenzione,
@@ -57,7 +57,7 @@ Raccolta.
 
 0.814.05
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 convinte parimenti che i movimenti oltre frontiera di tali rifiuti, dallo Stato di produzione verso qualsiasi altro Stato, dovrebbero essere autorizzati soltanto se sono
 effettuati in condizioni che non comportano alcun pericolo per la salute umana e per
@@ -98,7 +98,7 @@ altri rifiuti,
 2
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione
+e della loro eliminazione. Conv. di Basilea
 
 0.814.05
 
@@ -148,7 +148,7 @@ della presente Convenzione.
 0.814.05
 Art. 2
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Definizioni
 
@@ -189,7 +189,7 @@ una zona non sottoposta alla giurisdizione nazionale di alcuno Stato;
 4
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione
+e della loro eliminazione. Conv. di Basilea
 
 0.814.05
 
@@ -238,7 +238,7 @@ che vengono loro trasmesse dalla Segreteria in applicazione del paragrafo 3.
 0.814.05
 Art. 4
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Obblighi generali
 
@@ -303,7 +303,7 @@ pericolosi e di altri rifiuti siano comunicate agli Stati interessati, conformem
 salute umana e per l’ambiente dei suddetti movimenti;
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione
+e della loro eliminazione. Conv. di Basilea
 
 0.814.05
 
@@ -357,7 +357,7 @@ di rifiuti pericolosi e di altri rifiuti vengano autorizzati soltanto:
 
 0.814.05
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 a)
 
@@ -408,7 +408,7 @@ dalla data in cui il cambiamento è stato deciso.
 8
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione
+e della loro eliminazione. Conv. di Basilea
 
 Art. 6
 
@@ -460,7 +460,7 @@ esportazione, rispettivamente
 
 0.814.05
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 b)
 
@@ -509,7 +509,7 @@ rifiuti provenienti da una Parte attraverso uno o più Stati che non sono Parte.
 10
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione
+e della loro eliminazione. Conv. di Basilea
 
 Art. 8
 
@@ -577,7 +577,7 @@ del caso, da lui stesso, entro un termine di 30 giorni dal momento in cui lo Sta
 
 0.814.05
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 importazione ha avuto conoscenza del traffico illecito oppure entro un altro termine
 convenuto fra gli Stati interessati. A tale scopo le Parti interessate cooperano, secondo le necessità, per eliminare i rifiuti secondo metodi ecologicamente razionali.
@@ -627,7 +627,7 @@ e d) del paragrafo 2 dell’articolo 4.
 4. Conto tenuto delle necessità dei Paesi in via di sviluppo, si incoraggia la cooperazione fra le Parti e le competenti organizzazioni internazionali in vista di promuo12
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione
+e della loro eliminazione. Conv. di Basilea
 
 0.814.05
 
@@ -681,7 +681,7 @@ sottoposta alla loro giurisdizione nazionale;
 
 0.814.05
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 d)
 
@@ -756,7 +756,7 @@ movimento l’ha richiesto.
 14
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione
+e della loro eliminazione. Conv. di Basilea
 
 Art. 14
 
@@ -816,7 +816,7 @@ esamina e adotta i protocolli, a seconda del bisogno;
 0.814.05
 e)
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 istituisce gli organi sussidiari ritenuti necessari all’applicazione della presente Convenzione.
 
@@ -877,7 +877,7 @@ informazioni su:
 – le competenze tecniche e scientifiche disponibili;
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione
+e della loro eliminazione. Conv. di Basilea
 
 –
 –
@@ -934,7 +934,7 @@ paragrafo l che precede, e deciderà delle strutture che meglio si confanno all�
 0.814.05
 Art. 17
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Emendamenti alla Convenzione
 
@@ -979,7 +979,7 @@ scientifiche, tecniche e amministrative.
 18
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione
+e della loro eliminazione. Conv. di Basilea
 
 0.814.05
 
@@ -1034,7 +1034,7 @@ Parti in causa si sforzeranno di dirimere la controversia mediante trattative o 
 
 0.814.05
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Corte Internazionale di Giustizia o a una procedura arbitrale nelle condizioni definite
 nell’allegato VI relativo all’arbitrato. Tuttavia, se le Parti non pervengono ad un
@@ -1084,7 +1084,7 @@ Parti.
 20
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione
+e della loro eliminazione. Conv. di Basilea
 
 Art. 23
 
@@ -1131,7 +1131,7 @@ detta organizzazione.
 0.814.05
 Art. 26
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Riserve e dichiarazioni
 
@@ -1168,7 +1168,7 @@ Fatta a Basilea, il 22 marzo millenovecentoottantanove.
 22
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione
+e della loro eliminazione. Conv. di Basilea
 
 0.814.05
 
@@ -1235,7 +1235,7 @@ Aggiornato dalla Dec. IV/9 del 27 feb. 1998, in vigore per la Svizzera dal 6 nov
 
 0.814.05
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Rifiuti contenenti:
 Y19
@@ -1324,7 +1324,7 @@ dell’articolo 1 paragrafo 1 della Convenzione, ai fini della caratterizzazione
 dei rifiuti.
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione
+e della loro eliminazione. Conv. di Basilea
 
 0.814.05
 
@@ -1341,7 +1341,7 @@ Residui provenienti dell’incenerimento dei rifiuti urbani
 
 0.814.05
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Allegato III
 
@@ -1417,7 +1417,7 @@ infiammabili in quantità pericolosa.
 26
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione
+e della loro eliminazione. Conv. di Basilea
 
 0.814.05
 
@@ -1508,7 +1508,7 @@ o immediati sull’ambiente.
 
 0.814.05
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Classe
 ONU
@@ -1545,13 +1545,14 @@ se esse presentano una o più proprietà fra quelle elencate nel presente allega
 28
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione
+e della loro eliminazione. Conv. di Basilea
 
 0.814.05
 
 Allegato IV
 
 Operazioni d’eliminazione
+
 A. Operazioni che non portano a una possibilità di ricupero,
 di riciclaggio, di riutilizzazione, di reimpiego diretto o di qualsiasi
 altra utilizzazione dei rifiuti
@@ -1606,7 +1607,7 @@ Deposito preliminare a una delle operazioni della sezione A
 
 0.814.05
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 B. Operazioni che portano a una possibilità di ricupero,
 di riciclaggio, di riutilizzazione, di reimpiego diretto o di qualsiasi
@@ -1649,7 +1650,7 @@ Raccolta delle sostanze in vista di sottoporle a una delle operazioni
 elencate nella sezione B
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione
+e della loro eliminazione. Conv. di Basilea
 
 0.814.05
 
@@ -1718,7 +1719,7 @@ e l’eliminatore.
 
 0.814.05
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Note vedi nell’osservazioni alla fine dell’allegato V-A.
 1)
@@ -1746,7 +1747,7 @@ stimata sia le quantità stimate per ogni trasporto.
 Nella misura in cui tale informazione è necessaria ai fini di valutare i rischi e di determinare l’opportunità dell’operazione di eliminazione proposta.
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione
+e della loro eliminazione. Conv. di Basilea
 
 0.814.05
 
@@ -1811,7 +1812,7 @@ a fornire informazioni e a compilare i moduli.
 
 0.814.05
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Allegato VI
 
@@ -1844,11 +1845,10 @@ Art. 5
 della presente Convenzione.
 2. Ogni tribunale arbitrale istituito ai sensi del presente allegato stabilisce le proprie
 regole di procedura.
-
 34
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione
+e della loro eliminazione. Conv. di Basilea
 
 0.814.05
 
@@ -1885,7 +1885,7 @@ altro tribunale arbitrale istituito allo scopo nello stesso modo del primo.
 
 0.814.05
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Allegato VIII3
 
@@ -1949,11 +1949,11 @@ esclusi quelli specificatamente inclusi nell’elenco B.
 
 36
 
-Introdotto dalla Dec. VI/35 (RU 2007 197). Aggiornato dall'emendamento entrato in
+Introdotto dalla Dec. VI/35 (RU 2007 197). Aggiornato dall’emendamento entrato in
 vigore il 28 ago. 2008 (RU 2009 5063).
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione
+e della loro eliminazione. Conv. di Basilea
 
 0.814.05
 
@@ -2049,7 +2049,7 @@ Concentrazioni di PCB uguali o superiori a 50 mg/kg.
 
 0.814.05
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 A2020
 
@@ -2153,7 +2153,7 @@ nell’elenco B
 38
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione
+e della loro eliminazione. Conv. di Basilea
 
 0.814.05
 
@@ -2242,7 +2242,7 @@ Questa voce non include il legno trattato con prodotti chimici di conservazione.
 
 0.814.05
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 A4070
 
@@ -2307,7 +2307,7 @@ corrispondente nell’elenco B [B2060])
 «Scaduti» significa non utilizzati nel periodo raccomandato dal produttore.
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione
+e della loro eliminazione. Conv. di Basilea
 
 0.814.05
 
@@ -2361,14 +2361,15 @@ in forma finita (lamierino, lamiera, travi, barrette, ecc.):
 
 12
 
-Introdotto dalla Dec. VII/19 (RU 2007 197). Aggiornato dall'emendamento entrato in
-vigore il 28 ago. 2008 (RU 2009 5063).
+Introdotto dalla Dec. VII/19 (RU 2007 197). Aggiornato dagli emendamenti in vigore dal
+26 feb., 8 apr. e 28 ago. 2008 (RU 2009 5063) e dalla mod. del 10 mag. 2013, in vigore
+dal 27 mag. 2014 (RU 2014 2617).
 
 41
 
 0.814.05
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 B1030
 
@@ -2424,8 +2425,7 @@ zinco (> 90 % Zn)
 – Scorie di fondo derivanti dalla galvanizzazione delle lastre di zinco
 (> 92 % Zn)
 – Scorie di fonderia di zinco sotto pressione (> 85 % Zn)
-– Scorie di lastre di zinco galvanizzate per immersione a caldo (bagni)
-(> 92 % Zn)
+– Scorie di lastre di zinco galvanizzate per immersione a caldo (bagni) (> 92 % Zn)
 – Schiumature da fonderia di zinco
 – Schiumature di alluminio (o schiume) scorie salate escluse
 
@@ -2446,7 +2446,7 @@ raccomandazione della Conferenza delle Nazioni Unite per il commercio e lo svilu
 0.814.05
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione
+e della loro eliminazione. Conv. di Basilea
 
 – Scorie derivanti dalla lavorazione del rame per ulteriore lavorazione e
 raffinazione, non contenenti arsenico, piombo o cadmio in misura tale
@@ -2524,7 +2524,7 @@ In alcuni Paesi, tali materiali destinati al riutilizzo diretto non sono conside
 
 0.814.05
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 – Lantanidi (metalli delle terre rare):
 
@@ -2624,7 +2624,7 @@ tagliati, mediante segatura o altrimenti
 44
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione
+e della loro eliminazione. Conv. di Basilea
 
 0.814.05
 
@@ -2652,8 +2652,7 @@ desolforazione dei gas di scarico
 demolizione di edifici
 – Scorie derivanti dalla produzione del rame, chimicamente stabilizzate,
 con elevato contenuto di ferro (oltre il 20 %) e trattati conformemente
-alle specifiche industriali (ad esempio, DIN 4301 e DIN 8201), destinati
-principalmente alla costruzione e alle applicazioni abrasive
+alle specifiche industriali (ad esempio, DIN 4301 e DIN 8201), destinati principalmente alla costruzione e alle applicazioni abrasive
 – Zolfo in forma solida
 – Calcare proveniente dalla produzione del calcio cianammide (avente un
 pH inferiore a 9)
@@ -2704,7 +2703,7 @@ Residui di bauxite («fango rosso») (pH moderato inferiore a 11,5)
 
 0.814.05
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 B2120
 
@@ -2720,8 +2719,8 @@ corrispondente nell’elenco A [A3200])
 
 B3
 
-Rifiuti contenenti principalmente costituenti organici che possono a
-loro volta contenere metalli o composti inorganici
+Rifiuti contenenti principalmente costituenti organici che possono
+a loro volta contenere metalli o composti inorganici
 
 B3010
 
@@ -2768,7 +2767,7 @@ La concentrazione di benzo[a]pirene non dovrebbe essere uguale o superiore a 50 
 È inteso che tali residui sono completamente polimerizzati.
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione
+e della loro eliminazione. Conv. di Basilea
 
 0.814.05
 
@@ -2793,13 +2792,26 @@ imbianchita, per lo più non colorata
 i) cartone laminato
 ii) residui non assortiti
 
+B3026
+
+I seguenti rifiuti da pretrattamento di imballaggi compositi adibiti al
+contenimento di liquidi, non contenenti materiali indicati all’allegato I
+in concentrazioni sufficienti da presentare caratteristiche stabilite
+all’allegato III:
+– frazione di plastica non separabile
+– frazione di plastica-alluminio non separabile
+
+B3027
+
+Rifiuti di etichette laminate autoadesive contenenti materie prime utilizzate nella fabbricazione di materiale per etichette
+
 B3030
 
 Residui tessili
 I seguenti materiali purché non mescolati con altri rifiuti e preparati
 conformemente a determinate specificazioni:
-– Rifiuti di seta (inclusi bozzoli non adatti all’avvolgimento, rifiuti filati o
-catarzo)
+– Rifiuti di seta (inclusi bozzoli non adatti all’avvolgimento, rifiuti filati
+o catarzo)
 – non cardati né pettinati
 – altri
 – Rifiuti di lana o di peli fini o grossolani di animali, inclusi rifiuti filati,
@@ -2807,6 +2819,20 @@ escluso il catarzo
 – cascame di lana o di peli fini di animali
 – altri rifiuti di lana o di peli fini di animali
 – rifiuti di peli grossolani di animale
+
+20
+
+– I rifiuti di consumo sono esclusi da questa voce
+– I rifiuti non devono essere mescolati
+– Devono essere tenuti in considerazione i problemi che risultano dalle pratiche di
+incinerazione all’aperto.
+
+47
+
+0.814.05
+
+Protezione dell’equilibrio ecologico
+
 – Rifiuti di cotone (inclusi rifiuti filati e di catarzo)
 – rifiuti di filati (inclusi residui di fili)
 – catarzo
@@ -2814,20 +2840,6 @@ escluso il catarzo
 – Rifiuti e stoppe di lino
 – Rifiuti e stoppe (inclusi rifiuti filati e di catarzo) di canapa (Cannabis
 sativa L.)
-
-20
-
-– I rifiuti di consumo sono esclusi da questa voce
-– I rifiuti non devono essere mescolati
-– Devono essere tenuti in considerazione i problemi che risultano dalle pratiche di
-incinerazione all’aperto
-
-47
-
-0.814.05
-
-Protezione dell'equilibrio ecologico
-
 – Rifiuti e stoppe (inclusi rifiuti filati e di catarzo) di iuta ed altre fibre
 tessili (esclusi lino, canapa e ramiè)
 – Rifiuti e stoppe (inclusi rifiuti filati e di catarzo) di sisal ed altre fibre
@@ -2873,20 +2885,20 @@ non specificati o inclusi altrove
 – Mellon (grassi semiossidati): residui derivanti dal trattamento di
 sostanze grasse o cera animale o vegetale
 – Rifiuti di ossi o di corno grezzi sgrassati, semplicemente preparati
+
+48
+
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e della loro eliminazione. Conv. di Basilea
+
+0.814.05
+
 (ma non tagliati in forma), trattati all’acido o degelatinizzati
 – Rifiuti di pesce
 – Croste di cacao, gusci ed altri rifiuti di cacao
 – Altri rifiuti dell’industria agroalimentare esclusi i sottoprodotti
 conformi ai requisiti e alle norme nazionali e internazionali per il
 consumo umano e animale
-
-48
-
-Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione
-
-0.814.05
-
 B3065
 
 Rifiuti di grassi e oli commestibili di origine animale o vegetale
@@ -2957,17 +2969,24 @@ cui all’allegato III, ad esempio prodotti a base di acqua o colle a base di
 amido di caseina, destrina, eteri di cellulosa, alcool polivinilici (cfr. la
 voce corrispondente nell’elenco A [A3050])
 
-B4030
-
-Macchine fotografiche monouso, con batterie non incluse nell’elenco A
-
 49
 
 0.814.05
 
-Protezione dell'equilibrio ecologico
+B4030
 
-Campo d'applicazione il 9 novembre 201121
+50
+
+Protezione dell’equilibrio ecologico
+
+Macchine fotografiche monouso, con batterie non incluse nell’elenco A
+
+0.814.05
+
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e della loro eliminazione. Conv. di Basilea
+
+Campo d’applicazione il 9 novembre 201121
 Stati partecipanti
 
 Ratifica
@@ -3011,10 +3030,6 @@ Capo Verde
 Ceca, Repubblica
 Ciad
 Cile*
-Cina
-Hong Konga
-Macaob
-Cipro
 
 29 giugno
 1999 A
@@ -3076,11 +3091,6 @@ Cipro
 2004 A
 11 agosto
 1992
-17 dicembre 1991
-6 giugno
-1997
-15 dicembre 1999
-17 settembre 1992
 
 27 settembre
 14 dicembre
@@ -3116,18 +3126,8 @@ Cipro
 1° gennaio
 8 giugno
 9 novembre
-5 maggio
-1° luglio
-20 dicembre
-16 dicembre
 
 21
-
-50
-
-RU 1992 1162, 2004 1185, 2005 5009, 2007 5091, 2010 3537 e 2012 437.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
 
 1999
 1998
@@ -3163,15 +3163,16 @@ DFAE (www.dfae.admin.ch/trattati).
 1993
 2004
 1992
-1992
-1997
-1999
-1992
+
+RU 1992 1162, 2004 1185, 2005 5009, 2007 5091, 2010 3537 e 2012 437.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
+51
 
 0.814.05
 
-Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione
+Protezione dell’equilibrio ecologico
 
 Stati partecipanti
 
@@ -3180,6 +3181,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Cina
+Hong Konga
+Macaob
+Cipro
 Colombia*
 Comore
 Congo (Brazzaville)
@@ -3219,11 +3224,11 @@ Guinea equatoriale
 Guinea-Bissau
 Guyana
 Honduras
-India
-Indonesia*
-Iran
-Iraq
 
+17 dicembre
+6 giugno
+15 dicembre
+17 settembre
 31 dicembre
 31 ottobre
 20 aprile
@@ -3263,13 +3268,15 @@ Iraq
 9 febbraio
 4 aprile
 27 dicembre
-24 giugno
-20 settembre
-5 gennaio
-2 maggio
+
+52
 
 Entrata in vigore
 
+1991
+1997
+1999
+1992
 1996
 1994 A
 2007 A
@@ -3309,11 +3316,11 @@ Entrata in vigore
 2005 A
 2001 A
 1995 A
-1992
-1993 A
-1993 A
-2011 A
 
+5 maggio
+1° luglio
+20 dicembre
+16 dicembre
 31 marzo
 29 gennaio
 19 luglio
@@ -3353,11 +3360,11 @@ Entrata in vigore
 10 maggio
 3 luglio
 26 marzo
-22 settembre
-19 dicembre
-5 aprile
-31 luglio
 
+1992
+1997
+1999
+1992
 1997
 1995
 2007
@@ -3397,15 +3404,11 @@ Entrata in vigore
 2005
 2001
 1996
-1992
-1993
-1993
-2011
-51
 
 0.814.05
 
-Protezione dell'equilibrio ecologico
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e della loro eliminazione. Conv. di Basilea
 
 Stati partecipanti
 
@@ -3414,6 +3417,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+India
+Indonesia*
+Iran
+Iraq
 Irlanda
 Islanda
 Isole Cook
@@ -3453,11 +3460,11 @@ Montenegro
 Mozambico
 Namibia
 Nauru
-Nepal
-Nicaragua
-Niger
-Nigeria
 
+24 giugno
+20 settembre
+5 gennaio
+2 maggio
 7 febbraio
 28 giugno
 29 giugno
@@ -3497,15 +3504,13 @@ Nigeria
 13 marzo
 15 maggio
 12 novembre
-15 ottobre
-3 giugno
-17 giugno
-13 marzo
-
-52
 
 Entrata in vigore
 
+1992
+1993 A
+1993 A
+2011 A
 1994
 1995 A
 2004 A
@@ -3545,11 +3550,11 @@ Entrata in vigore
 1997 A
 1995 A
 2001 A
-1996 A
-1997 A
-1998 A
-1991
 
+22 settembre
+19 dicembre
+5 aprile
+31 luglio
 8 maggio
 26 settembre
 27 settembre
@@ -3589,11 +3594,11 @@ Entrata in vigore
 11 giugno
 13 agosto
 10 febbraio
-13 gennaio
-1° settembre
-15 settembre
-5 maggio
 
+1992
+1993
+1993
+2011
 1994
 1995
 2004
@@ -3633,15 +3638,11 @@ Entrata in vigore
 1997
 1995
 2002
-1997
-1997
-1998
-1992
+53
 
 0.814.05
 
-Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e della loro eliminazione
+Protezione dell’equilibrio ecologico
 
 Stati partecipanti
 
@@ -3650,6 +3651,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Nepal
+Nicaragua
+Niger
+Nigeria
 Norvegia*
 Nuova Zelandad
 Oman
@@ -3689,11 +3694,11 @@ Spagna*
 Sri Lanka
 Sudafrica
 Sudan
-Suriname
-Svezia
-Svizzera
-Swaziland
 
+15 ottobre
+3 giugno
+17 giugno
+13 marzo
 2 luglio
 20 dicembre
 8 febbraio
@@ -3733,13 +3738,15 @@ Swaziland
 28 agosto
 5 maggio
 9 gennaio
-20 settembre
-2 agosto
-31 gennaio
-8 agosto
+
+54
 
 Entrata in vigore
 
+1996 A
+1997 A
+1998 A
+1991
 1990
 1994
 1995 A
@@ -3779,11 +3786,11 @@ Entrata in vigore
 1992 A
 1994 A
 2006 A
-2011 A
-1991
-1990
-2005 A
 
+13 gennaio
+1° settembre
+15 settembre
+5 maggio
 5 maggio
 20 marzo
 9 maggio
@@ -3823,11 +3830,11 @@ Entrata in vigore
 26 novembre
 3 agosto
 9 aprile
-19 dicembre
-5 maggio
-5 maggio
-6 novembre
 
+1997
+1997
+1998
+1992
 1992
 1995
 1995
@@ -3867,15 +3874,11 @@ Entrata in vigore
 1992
 1994
 2006
-2011
-1992
-1992
-2005
-53
 
 0.814.05
 
-Protezione dell'equilibrio ecologico
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e della loro eliminazione. Conv. di Basilea
 
 Stati partecipanti
 
@@ -3884,6 +3887,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Suriname
+Svezia
+Svizzera
+Swaziland
 Tanzania
 Thailandia
 Togo
@@ -3903,6 +3910,10 @@ Vietnam
 Yemen
 Zambia
 
+20 settembre
+2 agosto
+31 gennaio
+8 agosto
 7 aprile
 24 novembre
 2 luglio
@@ -3933,10 +3944,12 @@ c
 d
 e
 
-54
-
 Entrata in vigore
 
+2011 A
+1991
+1990
+2005 A
 1993 A
 1997
 2004 A
@@ -3956,6 +3969,10 @@ Entrata in vigore
 1996 A
 1994 A
 
+19 dicembre
+5 maggio
+5 maggio
+6 novembre
 6 luglio
 22 febbraio
 30 settembre
@@ -3975,6 +3992,10 @@ Entrata in vigore
 21 maggio
 13 febbraio
 
+2011
+1992
+1992
+2005
 1993
 1998
 2004
@@ -4011,3 +4032,11 @@ dichiarazione cinese, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1
 La Conv. non s'applica né alle isole Färoer, né alla Groenlandia.
 La Conv. non s'applica a Tokelau.
 La Conv. s’applica al Regno in Europa.
+
+55
+
+0.814.05
+
+56
+
+Protezione dell’equilibrio ecologico

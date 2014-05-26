@@ -4,8 +4,8 @@ sr: "0.814.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125"
 title: "Convention de Bâle du 22 mars 1989 sur le contrôle des mouvements transfrontières de déchets dangereux et de leur élimination (avec annexes)"
 lang: "fr"
-version: "2011-11-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20111109/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20111109-fr-pdf-a.pdf"
+version: "2014-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20140527/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20140527-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,7 @@ Conclue à Bâle le 22 mars 1989
 Instrument de ratification déposé par la Suisse le 31 janvier 1990
 Entrée en vigueur pour la Suisse le 5 mai 1992
 
-(Etat le 9
-
-novembre 2011)
+(Etat le 27 mai 2014)
 
 Préambule
 Les Parties à la présente Convention,
@@ -45,7 +43,8 @@ ou l’élimination de déchets dangereux et d’autres déchets d’origine ét
 territoire,
 reconnaissant également le sentiment croissant favorable à l’interdiction des mouvements transfrontières de déchets dangereux et de leur élimination dans d’autres
 Etats, en particulier dans les pays en développement,
-
+convaincues que les déchets dangereux et d’autres déchets devraient, dans toute la
+mesure où cela est compatible avec une gestion écologiquement rationnelle et efficace, être éliminés dans l’Etat où ils ont été produits,
 RO 1992 1125
 
 1
@@ -54,8 +53,6 @@ RO 1992 1125
 
 Protection de l’équilibre écologique
 
-convaincues que les déchets dangereux et d’autres déchets devraient, dans toute la
-mesure où cela est compatible avec une gestion écologiquement rationnelle et efficace, être éliminés dans l’Etat où ils ont été produits,
 conscientes également que les mouvements transfrontières de ces déchets de l’Etat
 de leur production vers tout autre Etat ne devraient être autorisés que lorsqu’ils sont
 réalisés dans des conditions ne présentant aucun danger pour la santé humaine et
@@ -86,17 +83,17 @@ droit international des traités s’appliqueront,
 conscientes que la nécessité de continuer à mettre au point et à appliquer des techniques peu polluantes et écologiquement rationnelles, des mesures de recyclage et
 des systèmes appropriés de maintenance et de gestion en vue de réduire au minimum
 la production de déchets dangereux et d’autres déchets,
+conscientes également du fait que la communauté internationale est de plus en plus
+préoccupée par la nécessité de contrôler rigoureusement les mouvements transfrontières de déchets dangereux et d’autres déchets et par la nécessité de réduire dans la
+mesure du possible ces mouvements au minimum,
 
 2
 
 Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
+et de leur élimination. Conv. de Bâle
 
 0.814.05
 
-conscientes également du fait que la communauté internationale est de plus en plus
-préoccupée par la nécessité de contrôler rigoureusement les mouvements transfrontières de déchets dangereux et d’autres déchets et par la nécessité de réduire dans la
-mesure du possible ces mouvements au minimum,
 préoccupées par le problème du trafic transfrontière illicite de déchets dangereux, et
 d’autres déchets,
 tenant compte aussi de ce que les pays en développement n’ont que des capacités
@@ -115,6 +112,7 @@ déterminées à protéger par un contrôle strict la santé humaine et l’envi
 contre les effets nocifs qui peuvent résulter de la production et de la gestion des
 déchets dangereux et d’autres déchets,
 sont convenues de ce qui suit:
+
 Art. 1
 
 Champ d’application de la Convention
@@ -140,24 +138,20 @@ aux fins de la présente Convention.
 de contrôle internationaux, y compris des instruments internationaux, s’appliquant
 spécifiquement aux matières radioactives sont exclus du champ d’application de la
 présente Convention.
+4. Les déchets provenant de l’exploitation normale d’un navire et dont le rejet fait
+l’objet d’un autre instrument international sont exclus du champ d’application de la
+présente Convention.
 
 3
 
 0.814.05
+Art. 2
 
 Protection de l’équilibre écologique
-
-4. Les déchets provenant de l’exploitation normale d’un navire et dont le rejet fait
-l’objet d’un autre instrument international sont exclus du champ d’application de la
-présente Convention.
-Art. 2
 
 Définitions
 
 Aux fins de la présente Convention:
-
-4
-
 1.
 
 On entend par «déchets» des substances ou objets qu’on élimine, qu’on a
@@ -213,13 +207,16 @@ zone terrestre, maritime ou aérienne à l’intérieur de laquelle un Etat exer
 conformément au droit international des compétences administratives et réglementaires en matière de protection de la santé humaine ou de
 l’environnement.
 
+10. On entend par «Etat d’exportation» toute Partie d’où est prévu le déclenchement ou où est déclenché un mouvement transfrontière de déchets dangereux
+ou d’autres déchets.
+
+4
+
 Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
+et de leur élimination. Conv. de Bâle
 
 0.814.05
 
-10. On entend par «Etat d’exportation» toute Partie d’où est prévu le déclenchement ou où est déclenché un mouvement transfrontière de déchets dangereux
-ou d’autres déchets.
 11. On entend par «Etat d’importation» toute Partie vers laquelle est prévu ou a
 lieu un mouvement transfrontière de déchets dangereux ou d’autres déchets
 pour qu’ils y soient éliminés ou aux fins de chargement avant l’élimination
@@ -254,17 +251,16 @@ Définitions nationales des déchets dangereux
 mois après être devenue Partie à la Convention, des déchets, autres que ceux indiqués dans les annexes I et II, qui sont considérés ou définis comme dangereux par sa
 législation nationale, ainsi que de toute autre disposition concernant les procédures
 en matière de mouvement transfrontière applicables à ces déchets.
-
+2. Chacune des Parties informe par la suite le secrétariat de toute modification
+importante aux renseignements communiqués par elle en application du par. 1.
+3. Le secrétariat informe immédiatement toutes les Parties des renseignements qu’il
+a reçus en application des par. 1 et 2.
 5
 
 0.814.05
 
 Protection de l’équilibre écologique
 
-2. Chacune des Parties informe par la suite le secrétariat de toute modification
-importante aux renseignements communiqués par elle en application du par. 1.
-3. Le secrétariat informe immédiatement toutes les Parties des renseignements qu’il
-a reçus en application des par. 1 et 2.
 4. Les Parties sont tenues de mettre à la disposition de leurs exportateurs les renseignements qui leur sont communiqués par le secrétariat en application du par. 3.
 Art. 4
 
@@ -320,14 +316,14 @@ e)
 Interdire les exportations de déchets dangereux ou d’autres déchets à destination des Etats ou groupes d’Etats appartenant à des organisations d’intégration politique ou économique qui sont Parties, particulièrement les pays
 en développement, qui ont interdit par leur législation toute importation, ou
 si elle a des raisons de croire que les déchets en question n’y seront pas gérés
+selon des méthodes écologiquement rationnelles telles que définies par les
+critères que retiendront les Parties à leur première réunion;
 
 Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
+et de leur élimination. Conv. de Bâle
 
 0.814.05
 
-selon des méthodes écologiquement rationnelles telles que définies par les
-critères que retiendront les Parties à leur première réunion;
 f)
 
 Exiger que les renseignements sur les mouvements transfrontières proposés
@@ -440,7 +436,7 @@ vigueur de la Convention à leur égard, des organes qu’elles ont désignés
 comme correspondant et autorités compétentes.
 
 Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
+et de leur élimination. Conv. de Bâle
 
 3.
 
@@ -455,9 +451,7 @@ Mouvements transfrontières entre Parties
 
 1. L’Etat d’exportation informe par écrit, par l’intermédiaire de l’autorité compétente de l’Etat d’exportation, l’autorité compétente des Etats concernés de tout mouvement transfrontière de déchets dangereux ou d’autres déchets envisagé, ou exige
 du producteur ou de l’exportateur qu’il le fasse. Ces notifications doivent contenir
-les déclarations et renseignements spécifiés à l’annexe V–A, rédigés dans une langue
-acceptable pour l’Etat d’importation. Une seule notification est envoyée à chacun
-des Etats concernés.
+les déclarations et renseignements spécifiés à l’annexe V–A, rédigés dans une langue acceptable pour l’Etat d’importation. Une seule notification est envoyée à chacun des Etats concernés.
 2. L’Etat d’importation accuse par écrit réception de la notification à celui qui l’a
 donnée en consentant au mouvement avec ou sans réserve, ou en refusant l’autorisation de procéder au mouvement, ou en demandant un complément d’information.
 Une copie de la réponse définitive de l’Etat d’importation est envoyée aux autorités
@@ -488,18 +482,20 @@ aucune réponse dans un délai de 60 jours à compter de la réception de la not
 donnée par l’Etat de transit, l’Etat d’exportation peut permettre que cette exportation
 se fasse à travers l’Etat de transit.
 5. Lorsque, dans un mouvement transfrontière de déchets, ces déchets ne sont juridiquement définis ou considérés comme dangereux que:
-a)
 
-Par l’Etat d’exportation, les dispositions du par. 9 du présent article qui
-s’appliquent à l’importateur ou à l’éliminateur et à l’Etat d’importation
 9
 
 0.814.05
 
 Protection de l’équilibre écologique
 
+a)
+
+Par l’Etat d’exportation, les dispositions du par. 9 du présent article qui
+s’appliquent à l’importateur ou à l’éliminateur et à l’Etat d’importation
 s’appliqueront mutatis mutandis à l’exportateur et à l’Etat d’exportation,
 respectivement;
+
 b)
 
 Par l’Etat d’importation ou par les Etats d’importation et de transit qui sont
@@ -514,9 +510,7 @@ s’appliqueront audit Etat.
 
 6. L’Etat d’exportation peut, sous réserve du consentement écrit des Etats concernés, autoriser le producteur ou l’exportateur à utiliser une procédure de notification
 générale lorsque des déchets dangereux ou d’autres déchets ayant les mêmes caractéristiques physiques et chimiques sont régulièrement expédiés au même éliminateur
-par le même poste douanier de sortie de l’Etat d’exportation, le même poste douanier
-d’entrée du pays d’importation et, en cas de transit, par les mêmes postes douaniers
-d’entrée et de sortie du ou des Etats de transit.
+par le même poste douanier de sortie de l’Etat d’exportation, le même poste douanier d’entrée du pays d’importation et, en cas de transit, par les mêmes postes douaniers d’entrée et de sortie du ou des Etats de transit.
 7. Les Etats concernés peuvent subordonner leur consentement écrit à l’emploi de la
 procédure de notification générale visée au par. 6 à1 la communication de certains
 renseignements, tels que la quantité exacte des déchets dangereux ou d’autres déchets, à expédier ou la liste périodique de ces déchets.
@@ -539,7 +533,7 @@ d’autres déchets soit couvert par une assurance, un cautionnement ou d’autr
 RO 1993 2934
 
 Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
+et de leur élimination. Conv. de Bâle
 
 Art. 7
 
@@ -606,14 +600,14 @@ b)
 éliminés d’une autre manière conformément aux dispositions de la présente
 Convention,
 
-dans un délai de 30 jours à compter du moment où l’Etat d’exportation a été informé
-du trafic illicite ou tout autre délai dont les Etats concernés pourraient convenir. A
 11
 
 0.814.05
 
 Protection de l’équilibre écologique
 
+dans un délai de 30 jours à compter du moment où l’Etat d’exportation a été informé
+du trafic illicite ou tout autre délai dont les Etats concernés pourraient convenir. A
 cette fin, les Parties concernées ne s’opposent pas au retour de ces déchets dans
 l’Etat d’exportation ni ne l’entravent ou ne l’empêchent.
 3. Lorsqu’un mouvement transfrontière de déchets dangereux ou d’autres déchets
@@ -653,18 +647,17 @@ Coopèrent, sous réserve des dispositions de leurs lois, réglementations et po
 méthodes plus efficaces pour en assurer la gestion d’une manière écologiquement rationnelle, notamment en étudiant les conséquences économiques,
 sociales et environnementales de l’adoption de ces innovations ou perfectionnements techniques;
 
-d)
-
-Coopèrent activement, sous réserve des dispositions de leurs lois, réglementations et politiques nationales, au transfert des techniques relatives à la ges-
-
 Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
+et de leur élimination. Conv. de Bâle
 
 0.814.05
 
-tion écologiquement rationnelle des déchets dangereux et d’autres déchets et
+d)
+
+Coopèrent activement, sous réserve des dispositions de leurs lois, réglementations et politiques nationales, au transfert des techniques relatives à la gestion écologiquement rationnelle des déchets dangereux et d’autres déchets et
 des systèmes d’organisation de cette gestion. Elles coopèrent aussi pour favoriser le développement des moyens techniques des Parties et notamment
 de celles qui auraient besoin d’une aide technique dans ce domaine et en feraient la demande;
+
 e)
 
 Coopèrent à la mise au point de directives techniques et/ou de codes de bonne pratique appropriés.
@@ -688,20 +681,20 @@ développement.
 entièrement entre les Parties auxdits accords. Les dispositions de la présente
 Convention sont sans effet sur les mouvements transfrontières conformes à de tels
 accords, à condition que ceux-ci soient compatibles avec la gestion écologiquement
-rationnelle des déchets dangereux et d’autres déchets tel que prescrit dans la présente
-Convention.
-
-13
-
-0.814.05
+rationnelle des déchets dangereux et d’autres déchets tel que prescrit dans la présente Convention.
 Art. 12
-
-Protection de l’équilibre écologique
 
 Consultations sur les questions de responsabilité
 
 Les Parties coopèrent en vue d’adopter le plus tôt possible un protocole établissant
 les procédures appropriées en ce qui concerne la responsabilité et l’indemnisation en
+
+13
+
+0.814.05
+
+Protection de l’équilibre écologique
+
 cas de dommages résultant d’un mouvement transfrontière de déchets dangereux et
 d’autres déchets et de leur élimination2.
 Art. 13
@@ -757,19 +750,17 @@ b)
 Des renseignements sur les mouvements transfrontières de déchets dangereux ou d’autres déchets auxquels elles ont participé, et notamment:
 i) La quantité de déchets dangereux et d’autres déchets exportée, la catégorie à laquelle ils appartiennent et leurs caractéristiques, leur destination, le pays éventuel de transit et la méthode d’élimination utilisée
 comme spécifiée dans leur prise de position;
+ii) La quantité de déchets dangereux et d’autres déchets importée, la catégorie à laquelle ils appartiennent et leurs caractéristiques, leur origine et
+la méthode d’élimination utilisée;
+iii) Les éliminations auxquelles il n’a pas été procédé comme prévu;
 
 RO 1993 2934
 
 Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
+et de leur élimination. Conv. de Bâle
 
 0.814.05
 
-ii)
-
-La quantité de déchets dangereux et d’autres déchets importée, la catégorie à laquelle ils appartiennent et leurs caractéristiques, leur origine et
-la méthode d’élimination utilisée;
-iii) Les éliminations auxquelles il n’a pas été procédé comme prévu;
 iv) Les efforts entrepris pour parvenir à réduire le volume de déchets dangereux ou d’autres déchets faisant l’objet de mouvements transfrontières.
 c)
 
@@ -822,18 +813,18 @@ et la réduction de leur production. Les Parties décideront de l’institution 
 provisoire à faire face aux situations d’urgence afin de limiter au minimum les
 dommages entraînés par des accidents découlant du mouvement transfrontière ou de
 l’élimination des déchets dangereux et d’autres déchets.
-
-15
-
-0.814.05
 Art. 15
-
-Protection de l’équilibre écologique
 
 Conférence des Parties
 
 1. Il est institué une Conférence des Parties. La première session de la Conférence
 des Parties sera convoquée par le Directeur exécutif du PNUE un an au plus tard
+15
+
+0.814.05
+
+Protection de l’équilibre écologique
+
 après l’entrée en vigueur de la présente Convention. Par la suite, les sessions ordinaires de la Conférence des Parties auront lieu régulièrement, selon la fréquence
 déterminée par la Conférence à sa première session.
 2. Des sessions extraordinaires de la Conférence des Parties pourront avoir lieu à
@@ -882,18 +873,18 @@ le Secrétariat de son désir de se faire représenter en qualité d’observate
 session de la Conférence des Parties peut être admis à y prendre part, à moins qu’un
 tiers au moins des Parties présentes n’y fasse objection. L’admission et la participation des observateurs sont subordonnées au respect du règlement intérieur adopté par
 la Conférence des Parties.
-16
-
-Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
-
-0.814.05
-
 7. Trois ans après l’entrée en vigueur de la présente Convention, et par la suite au
 moins tous les six ans, la Conférence des Parties entreprend une évaluation de son
 efficacité et, si elle le juge nécessaire, envisage l’adoption d’une interdiction totale
-ou partielle des mouvements transfrontières de déchets dangereux et d’autres déchets
-à la lumière des informations scientifiques, environnementales, techniques et économiques les plus récentes.
+16
+
+Contrôle des mouvements transfrontières de déchets dangereux
+et de leur élimination. Conv. de Bâle
+
+0.814.05
+
+ou partielle des mouvements transfrontières de déchets dangereux et d’autres déchets à la lumière des informations scientifiques, environnementales, techniques et
+économiques les plus récentes.
 Art. 16
 
 Secrétariat
@@ -947,16 +938,14 @@ Convention;
 dangereux et d’autres déchets telles que les techniques peu polluantes et
 sans déchets;
 – l’évaluation des moyens et sites d’élimination;
+– la surveillance des déchets dangereux et d’autres déchets; et
+– les interventions en cas d’urgence;
+
 17
 
 0.814.05
-–
-–
 
 Protection de l’équilibre écologique
-
-la surveillance des déchets dangereux et d’autres déchets; et
-les interventions en cas d’urgence;
 
 h)
 
@@ -1001,10 +990,11 @@ la présente Convention ou aux Protocoles, sauf s’il en est disposé autrement
 lesdits protocoles, est communiqué par le Secrétariat aux Parties six mois au moins
 avant la réunion à laquelle il est proposé pour adoption. Le Secrétariat communique
 aussi les amendements proposés aux signataires de la présente Convention pour information.
+
 18
 
 Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
+et de leur élimination. Conv. de Bâle
 
 0.814.05
 
@@ -1021,10 +1011,10 @@ d’acceptation des amendements sont déposés auprès du Dépositaire. Les amen
 Parties les ayant acceptés le quatre-vingt-dixième jour après que le Dépositaire a
 reçu leur instrument de ratification, d’approbation, de confirmation formelle ou
 d’acceptation par les trois quarts au moins des Parties les ayant acceptés ou par les
-deux tiers au moins des Parties au protocole considéré les ayant acceptés, sauf disposition contraire dudit protocole. Les amendements entrent en vigueur à l’égard de
-toute autre Partie le quatre-vingt-dixième jour après le dépôt par ladite Partie de son
-instrument de ratification, d’approbation, de confirmation formelle ou d’acceptation
-des amendements.
+deux tiers au moins des Parties au protocole considéré les ayant acceptés, sauf
+disposition contraire dudit protocole. Les amendements entrent en vigueur à l’égard
+de toute autre Partie le quatre-vingt-dixième jour après le dépôt par ladite Partie de
+son instrument de ratification, d’approbation, de confirmation formelle ou d’acceptation des amendements.
 6. Aux fins du présent article, l’expression «Parties présentes et ayant exprimé leur
 vote» s’entend des Parties présentes qui ont émis un vote affirmatif ou négatif.
 Art. 18
@@ -1103,7 +1093,7 @@ Cette déclaration est notifiée par écrit au Secrétariat qui la communique au
 20
 
 Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
+et de leur élimination. Conv. de Bâle
 
 Art. 21
 
@@ -1201,7 +1191,7 @@ dénoncer la Convention par notification écrite donnée au Dépositaire.
 22
 
 Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
+et de leur élimination. Conv. de Bâle
 
 0.814.05
 
@@ -1234,124 +1224,208 @@ Annexe I3
 Catégories de déchets à contrôler
 Flux de déchets
 Y1
-Y2
-Y3
-Y4
-Y5
-Y6
-Y7
-Y8
-Y9
-Y10
-Y11
-Y12
-Y13
-Y14
-Y15
-Y16
-Y17
-Y18
 
 Déchets cliniques provenant de soins médicaux dispensés dans des
 hôpitaux, centres médicaux et cliniques
+
+Y2
+
 Déchets issus de la production et de la préparation de produits
 pharmaceutiques
+
+Y3
+
 Déchets de médicaments et produits pharmaceutiques
+
+Y4
+
 Déchets issus de la production, de la préparation et de l’utilisation de
 biocides et de produits phytopharmaceutiques
+
+Y5
+
 Déchets issus de la fabrication, de la préparation et de l’utilisation des
 produits de préservation du bois
+
+Y6
+
 Déchets issus de la production, de la préparation et de l’utilisation de
 solvants organiques
+
+Y7
+
 Déchets cyanurés de traitements thermiques et d’opérations de trempe
+
+Y8
+
 Déchets d’huiles minérales impropres à l’usage initialement prévu
+
+Y9
+
 Mélanges et émulsions huile/eau ou hydrocarbure/eau
+
+Y10
+
 Substances et articles contenant, ou contaminés par, des diphényles
-polychlorés (PCB), des terphényles polychlorés (PCT) ou des diphényles
-polybromés (PBB)
+polychlorés (PCB), des terphényles polychlorés (PCT) ou des diphényles polybromés (PBB)
+
+Y11
+
 Résidus goudronneux de raffinage, de distillation ou de toute opération de
 pyrolyse
+
+Y12
+
 Déchets issus de la production, de la préparation et de l’utilisation
 d’encres, de colorants, de pigments, de peintures, de laques ou de vernis
+
+Y13
+
 Déchets issus de la production, de la préparation et de l’utilisation de
 résines, de latex, de plastifiants ou de colles et adhésifs
+
+Y14
+
 Déchets de substances chimiques non identifiées et/ou nouvelles qui
 proviennent d’activités de recherche, de développement ou d’enseignement,
 et dont les effets sur l’homme et/ou sur l’environnement ne sont pas connus
+
+Y15
+
 Déchets de caractère explosible non soumis à une législation différente
+
+Y16
+
 Déchets issus de la production, de la préparation et de l’utilisation de
 produits et matériels photographiques
+
+Y17
+
 Déchets de traitements de surface des métaux et matières plastiques
+
+Y18
+
 Résidus d’opérations d’élimination des déchets industriels
 
-Déchets ayant comme constituants:
-Y19
-Y20
-Y21
 3
 
 24
-
-Métaux carbonyles
-Béryllium, composés du béryllium
-Composés du chrome hexavalent
 
 Mise à jour selon la D IV/9 du 27 fév. 1998, en vigueur pour la Suisse depuis le
 6 nov. 1998 (RO 2007 197).
 
 Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
+et de leur élimination. Conv. de Bâle
 
 0.814.05
 
+Déchets ayant comme constituants:
+Y19
+
+Métaux carbonyles
+
+Y20
+
+Béryllium, composés du béryllium
+
+Y21
+
+Composés du chrome hexavalent
+
 Y22
-Y23
-Y24
-Y25
-Y26
-Y27
-Y28
-Y29
-Y30
-Y31
-Y32
-Y33
-Y34
-Y35
-Y36
-Y37
-Y38
-Y39
-Y40
-Y41
-Y42
-Y43
-Y44
-Y45
 
 Composés du cuivre
+
+Y23
+
 Composés du zinc
+
+Y24
+
 Arsenic, composés de l’arsenic
+
+Y25
+
 Sélénium, composés du sélénium
+
+Y26
+
 Cadmium, composés du cadmium
+
+Y27
+
 Antimoine, composés de l’antimoine
+
+Y28
+
 Tellure, composés du tellure
+
+Y29
+
 Mercure, composés du mercure
+
+Y30
+
 Thallium, composés du thallium
+
+Y31
+
 Plomb, composés du plomb
+
+Y32
+
 Composés inorganiques du fluor, à l’exclusion du fluorure de calcium
+
+Y33
+
 Cyanures inorganiques
+
+Y34
+
 Solutions acides ou acides sous forme solide
+
+Y35
+
 Solutions basiques ou bases sous forme solide
+
+Y36
+
 Amiante (poussières et fibres)
+
+Y37
+
 Composés organiques du phosphore
+
+Y38
+
 Cyanures organiques
+
+Y39
+
 Phénols, composés phénolés, y compris les chlorophénols
+
+Y40
+
 Ethers
+
+Y41
+
 Solvants organiques halogénés
+
+Y42
+
 Solvants organiques, sauf solvants halogénés
+
+Y43
+
 Tout produit de la famille des dibenzofurannes polychlorés
+
+Y44
+
 Tout produit de la famille des dibenzoparadioxines polychlorées
+
+Y45
+
 Composés organohalogénés autres que les matières figurant dans la
 présente Annexe (par exemple Y39, Y41, Y42, Y43, Y44).
 
@@ -1360,6 +1434,12 @@ a)
 Pour faciliter l’application de la Convention et sous réserve des al. b), c) et
 d), les déchets énumérés dans l’annexe VIII sont considérés comme dangereux aux termes de l’al. a) du par. 1 de l’art. 1 de la Convention et les déchets énumérés dans l’annexe IX ne sont pas visés à l’al. a) du par. 1 de l’art.
 1 de la Convention.
+
+25
+
+0.814.05
+
+Protection de l’équilibre écologique
 
 b)
 
@@ -1380,27 +1460,29 @@ d)
 Les annexes VIII et IX sont sans incidence sur l’application de l’al. a) du
 par. 1 de l’art. 1 de la Convention aux fins de la caractérisation des déchets.
 
-25
+26
+
+Contrôle des mouvements transfrontières de déchets dangereux
+et de leur élimination. Conv. de Bâle
 
 0.814.05
-
-Protection de l’équilibre écologique
 
 Annexe II
 
 Catégories de déchets demandant un examen spécial
 Y46
-Y47
-
-26
 
 Déchets ménagers collectés
+
+Y47
+
 Résidus provenant de l’incinération des déchets ménagers
 
-Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
+27
 
 0.814.05
+
+Protection de l’équilibre écologique
 
 Annexe III
 
@@ -1467,6 +1549,8 @@ H4.3
 
 H5.1
 
+28
+
 Matières ou déchets qui, au contact de l’eau, émettent des gaz
 inflammables
 Matières ou déchets qui, par réaction avec l’eau, sont susceptibles
@@ -1475,11 +1559,11 @@ en quantités dangereuses.
 Matières comburantes
 Matières ou déchets qui, sans être toujours combustibles euxmêmes, peuvent, en général en cédant de l’oxygène, provoquer
 ou favoriser la combustion d’autres matières.
-27
+
+Contrôle des mouvements transfrontières de déchets dangereux
+et de leur élimination. Conv. de Bâle
 
 0.814.05
-
-Protection de l’équilibre écologique
 
 Classe
 ONU*
@@ -1557,16 +1641,15 @@ un produit de lixiviation, qui possède l’une des caractéristiques
 
 *
 
-28
-
 Cette numérotation correspond au système de classification de danger adopté dans
 les recommandations des Nations Unies pour le transport des marchandises dangereuses
 (ST/SG/AC.10/1/Rev. 5, Nations Unies, New York, 1988).
 
-Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
+29
 
 0.814.05
+
+Protection de l’équilibre écologique
 
 Epreuves
 Les dangers que certains types de déchets sont susceptibles de présenter ne sont pas
@@ -1581,14 +1664,15 @@ présentent une quelconque des caractéristiques énumérées dans la présente 
 
 4
 
+30
+
 Le renvoi a été adapté en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur les
 publications officielles (RS 170.512).
 
-29
-
 0.814.05
 
-Protection de l’équilibre écologique
+Contrôle des mouvements transfrontières de déchets dangereux
+et de leur élimination. Conv. de Bâle
 
 Annexe IV
 
@@ -1598,92 +1682,73 @@ de recyclage, de réutilisation, de réemploi direct, ou toute autre
 utilisation des déchets
 La section A récapitule toutes ces opérations d’élimination telles qu’elles sont effectuées en pratique.
 D1
+
 Dépôt sur ou dans le sol (par exemple mise en décharge, etc.)
+
 D2
+
 Traitement en milieu terrestre (par exemple biodégradation de déchets
 liquides ou de boues dans les sols, etc.)
+
 D3
-Injection en profondeur (par exemple des déchets pompables dans des
-puits, des dômes de sel ou des failles géologiques naturelles, etc.)
+
+Injection en profondeur (par exemple des déchets pompables dans des puits,
+des dômes de sel ou des failles géologiques naturelles, etc.)
+
 D4
+
 Lagunage (par exemple déversement de déchets liquides ou de boues dans
 des puits, des étangs ou des bassins, etc.)
+
 D5
-Mise en décharge spécialement aménagée (par exemple placement dans
-des alvéoles étanches séparées, recouvertes et isolées les unes des autres
-et de l’environnement, etc.)
+
+Mise en décharge spécialement aménagée (par exemple placement dans des
+alvéoles étanches séparées, recouvertes et isolées les unes des autres et de
+l’environnement, etc.)
+
 D6
+
 Rejet dans le milieu aquatique sauf l’immersion en mer
+
 D7
+
 Immersion en mer, y compris enfouissement dans le sous-sol marin
+
 D8
-Traitement biologique non spécifié ailleurs dans la présente Annexe,
-aboutissant à des composés ou à des mélanges qui sont éliminés selon
-l’un des procédés énumérés à la section A
+
+Traitement biologique non spécifié ailleurs dans la présente Annexe, aboutissant à des composés ou à des mélanges qui sont éliminés selon l’un des
+procédés énumérés à la section A
+
 D9
+
 Traitement physico-chimique non spécifié ailleurs dans la présente
-Annexe, aboutissant à des composés ou à des mélanges qui sont éliminés
-selon l’un des procédés énumérés à la section A (par exemple
+Annexe, aboutissant à des composés ou à des mélanges qui sont éliminés selon l’un des procédés énumérés à la section A (par exemple
 évaporation, séchage, calcination, neutralisation, précipitation, etc.)
+
 D10
+
 Incinération à terre
+
 D11
+
 Incinération en mer
+
 D12
-Stockage permanent (par exemple placement de conteneurs dans une
-mine, etc.)
+
+Stockage permanent (par exemple placement de conteneurs dans une mine,
+etc.)
+
 D13
+
 Regroupement préalablement à l’une des opérations de la section A
+
 D14
+
 Reconditionnement préalablement à l’une des opérations de la section A
+
 D15
+
 Stockage préalablement à l’une des opérations de la section A
-
-B. Opérations débouchant sur une possibilité de récupération,
-de recyclage, de réutilisation, de réemploi direct,
-ou toute autre utilisation des déchets
-La section B est censée récapituler toutes ces opérations, concernant des matières
-qui sont considérées ou légalement définies comme déchets dangereux et qui auraient sinon subi l’une des opérations énoncées à la section A.
-
-30
-
-Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
-
-R1
-R2
-R3
-R4
-R5
-R6
-R7
-R8
-R9
-R10
-R11
-R12
-R13
-
-0.814.05
-
-Utilisation comme combustible (autrement qu’en incinération directe) ou
-autre moyen de produire de l’énergie
-Récupération ou régénération des solvants
-Recyclage ou récupération de substances organiques qui ne sont pas
-utilisées comme solvants
-Recyclage ou récupération des métaux ou des composés métalliques
-Recyclage ou récupération d’autres matières inorganiques
-Régénération des acides ou des bases
-Récupération des produits servant à capter les polluants
-Récupération des produits provenant des catalyseurs
-Régénération ou autres réemplois des huiles usées
-Epandage sur le sol au profit de l’agriculture ou de l’écologie
-Utilisation de matériaux résiduels obtenus à partir de l’une des opérations
-numérotées R1 à R10
-Echange de déchets en vue de les soumettre à l’une des opérations
-numérotées R1 à R11
-Mise en réserve de matériaux en vue de les soumettre à l’une des
-opérations figurant à la section B
 
 31
 
@@ -1691,106 +1756,168 @@ opérations figurant à la section B
 
 Protection de l’équilibre écologique
 
+B. Opérations débouchant sur une possibilité de récupération,
+de recyclage, de réutilisation, de réemploi direct,
+ou toute autre utilisation des déchets
+La section B est censée récapituler toutes ces opérations, concernant des matières
+qui sont considérées ou légalement définies comme déchets dangereux et qui auraient sinon subi l’une des opérations énoncées à la section A.
+R1
+
+Utilisation comme combustible (autrement qu’en incinération directe) ou
+autre moyen de produire de l’énergie
+
+R2
+
+Récupération ou régénération des solvants
+
+R3
+
+Recyclage ou récupération de substances organiques qui ne sont pas
+utilisées comme solvants
+
+R4
+
+Recyclage ou récupération des métaux ou des composés métalliques
+
+R5
+
+Recyclage ou récupération d’autres matières inorganiques
+
+R6
+
+Régénération des acides ou des bases
+
+R7
+
+Récupération des produits servant à capter les polluants
+
+R8
+
+Récupération des produits provenant des catalyseurs
+
+R9
+
+Régénération ou autres réemplois des huiles usées
+
+R10
+
+Epandage sur le sol au profit de l’agriculture ou de l’écologie
+
+R11
+
+Utilisation de matériaux résiduels obtenus à partir de l’une des opérations
+numérotées R1 à R10
+
+R12
+
+Echange de déchets en vue de les soumettre à l’une des opérations
+numérotées R1 à R11
+
+R13
+
+Mise en réserve de matériaux en vue de les soumettre à l’une des
+opérations figurant à la section B
+
+32
+
+0.814.05
+
+Contrôle des mouvements transfrontières de déchets dangereux
+et de leur élimination. Conv. de Bâle
+
 Annexe V–A
 
 Informations à fournir lors de la notification
 1.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-11.
-12
-13.
-
-14.
-15.
-16.
-17.
-18.
-19.
-20.
-
-21.
-
-32
 
 Motif de l’exportation de déchets
+
+2.
+
 Exportateur des déchets1)
+
+3.
+
 Producteur(s) des déchets et lieu de production1)
+
+4.
+
 Eliminateur des déchets et lieu effectif d’élimination1)
-Transporteur(s) prévu(s) des déchets ou leurs agents, lorsqu’ils sont
-connus1)
+
+5.
+
+Transporteur(s) prévu(s) des déchets ou leurs agents, lorsqu’ils sont connus1)
+
+6.
+
 Pays d’exportation des déchets
 Autorité compétente2)
+
+7.
+
 Pays de transit prévus
 Autorité compétente2)
+
+8.
+
 Pays d’importation des déchets
 Autorité compétente
+
+9.
+
 Notification générale ou notification unique
-Date(s) prévue(s) du(des) transfert(s), durée de l’exportation des déchets
-et itinéraire prévu (notamment points d’entrée et de sortie)3)
+
+10.
+
+Date(s) prévue(s) du(des) transfert(s), durée de l’exportation des déchets et
+itinéraire prévu (notamment points d’entrée et de sortie)3)
+
+11.
+
 Moyen(s) de transport prévu(s) (route, rail, mer, air, voie de navigation
 intérieure, etc.)
+
+12.
+
 Informations relatives à l’assurance4)
-Dénomination et description physique des déchets, y compris numéro Y
-et numéro ONU, composition de ceux-ci5) et renseignements sur toute
-disposition particulière relative à la manipulation, notamment mesures
-d’urgence à prendre en cas d’accident
+
+13.
+
+Dénomination et description physique des déchets, y compris numéro Y et
+numéro ONU, composition de ceux-ci5) et renseignements sur toute disposition particulière relative à la manipulation, notamment mesures d’urgence à
+prendre en cas d’accident
+
+14.
+
 Type de conditionnement prévu (par exemple vrac, fûts, citernes)
+
+15.
+
 Quantité estimée en poids/volume6)
+
+16.
+
 Processus dont proviennent les déchets7)
+
+17.
+
 Pour les déchets énumérés à l’Annexe I, classification de l’Annexe III,
 caractéristique de danger, numéro H, classe de l’ONU
+
+18.
+
 Mode d’élimination selon l’Annexe IV
+
+19.
+
 Déclaration du producteur et de l’exportateur certifiant l’exactitude des
 informations
+
+20.
+
 Informations (y compris la description technique de l’installation)
-communiquées à l’exportateur ou au producteur par l’éliminateur des
-déchets et sur lesquelles ce dernier s’est fondé pour estimer qu’il n’y a
-aucune raison de croire que les déchets ne seront pas gérés selon des
-méthodes écologiquement rationnelles, conformément aux lois et
-règlements du pays importateur
-Renseignements concernant le contrat conclu entre l’exportateur et
-l’éliminateur.
-
-Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
-
-0.814.05
-
-Notes
-1)
-
-2)
-3)
-4)
-5)
-
-6)
-7)
-
-Nom et adresse complets, numéros de téléphone, de télex ou de télécopieur, ainsi que
-nom, adresse et numéro de téléphone, de télex ou de télécopieur de la personne à
-contacter.
-Nom et adresse complets, numéros de téléphone, de télex ou de télécopieur.
-En cas de notification générale couvrant plusieurs transferts, indiquer soit les dates
-prévues de chaque transport, soit, si celles-ci ne sont pas connues, la fréquence prévue des
-transports.
-Informations à fournir sur les dispositions pertinentes relatives à l’assurance et sur
-la manière dont l’exportateur, le transporteur et l’éliminateur s’en acquittent.
-Indiquer la nature et la concentration des composés les plus dangereux au regard de la
-toxicité et des autres dangers présentés par les déchets tant pour la manipulation que pour
-le mode d’élimination prévu.
-En cas de notification générale couvrant plusieurs transferts, indiquer à la fois la quantité
-totale estimée et les quantités estimées pour chacun des transferts.
-Dans la mesure où ce renseignement est nécessaire pour évaluer les risques et déterminer
-la validité de l’opération d’élimination proposée.
+communiquées à l’exportateur ou au producteur par l’éliminateur des déchets et sur lesquelles ce dernier s’est fondé pour estimer qu’il n’y a aucune
+raison de croire que les déchets ne seront pas gérés selon des méthodes éco-
 
 33
 
@@ -1798,56 +1925,125 @@ la validité de l’opération d’élimination proposée.
 
 Protection de l’équilibre écologique
 
+logiquement rationnelles, conformément aux lois et règlements du pays
+importateur
+21.
+
+Renseignements concernant le contrat conclu entre l’exportateur et
+l’éliminateur.
+
+Notes
+1)
+
+2)
+3)
+
+4)
+5)
+
+6)
+7)
+
+34
+
+Nom et adresse complets, numéros de téléphone, de télex ou de télécopieur, ainsi que
+nom, adresse et numéro de téléphone, de télex ou de télécopieur de la personne à
+contacter.
+Nom et adresse complets, numéros de téléphone, de télex ou de télécopieur.
+En cas de notification générale couvrant plusieurs transferts, indiquer soit les dates
+prévues de chaque transport, soit, si celles-ci ne sont pas connues, la fréquence prévue
+des transports.
+Informations à fournir sur les dispositions pertinentes relatives à l’assurance et sur
+la manière dont l’exportateur, le transporteur et l’éliminateur s’en acquittent.
+Indiquer la nature et la concentration des composés les plus dangereux au regard de la
+toxicité et des autres dangers présentés par les déchets tant pour la manipulation que
+pour le mode d’élimination prévu.
+En cas de notification générale couvrant plusieurs transferts, indiquer à la fois la quantité totale estimée et les quantités estimées pour chacun des transferts.
+Dans la mesure où ce renseignement est nécessaire pour évaluer les risques et déterminer la validité de l’opération d’élimination proposée.
+
+0.814.05
+
+Contrôle des mouvements transfrontières de déchets dangereux
+et de leur élimination. Conv. de Bâle
+
 Annexe V–B
 
 Informations à fournir dans le document de mouvement
 01.
-02.
-03.
-04.
-05.
-06.
 
 Exportateur des déchets*
+
+02.
+
 Producteur(s) des déchets et lieu de production*
+
+03.
+
 Eliminateur des déchets et lieu effectif d’élimination*
+
+04.
+
 Transporteur(s) des déchets ou son(ses) agent(s)
+
+05.
+
 Sujet à notification générale ou à notification unique
+
+06.
+
 Date du début du mouvement transfrontière et date(s) et signature de la
 réception par chaque personne qui prend en charge les déchets
+
+07.
+
 Moyen de transport (route, rail, voie de navigation intérieure, mer, air),
 y compris pays d’exportation, de transit et d’importation, ainsi que points
 d’entrée et de sortie lorsque ceux-ci sont connus
-Description générale des déchets (état physique, appellation exacte et
-classe d’expédition ONU, numéro ONU, numéro Y et numéro H le cas
-échéant)
-Renseignements sur les dispositions particulières relatives
+
+08.
+
+Description générale des déchets (état physique, appellation exacte et classe
+d’expédition ONU, numéro ONU, numéro Y et numéro H le cas échéant)
+
+09.
+
+Renseignements
+sur
+les
+dispositions
+particulières
+relatives
 à la manipulation, y compris mesures d’intervention en cas d’accident
+
+10.
+
 Type et nombre de colis
+
+11.
+
 Quantité en poids/volume
+
+12.
+
 Déclaration du producteur ou de l’exportateur certifiant l’exactitude des
 informations
+
+13.
+
 Déclaration du producteur ou de l’exportateur certifiant l’absence
 d’objections de la part des autorités compétentes de tous les Etats
 concernés qui sont Parties
+
+14.
+
 Attestation de l’éliminateur de la réception à l’installation d’élimination
 désignée et indication de la méthode d’élimination et de la date
 approximative d’élimination
 
-07.
-08.
-09.
-10.
-11.
-12.
-13.
-14.
-
 *
 
 Nom et adresse complets, numéros de téléphone, de télex ou de télécopieur,
-ainsi que nom, adresse et numéro de téléphone, de télex ou de télécopieur de la personne
-à contacter en cas d’urgence
+ainsi que nom, adresse et numéro de téléphone, de télex ou de télécopieur de la personne à contacter en cas d’urgence
 
 Notes
 Les informations à fournir sur le document de mouvement devraient, chaque fois que possible,
@@ -1855,12 +2051,11 @@ Les informations à fournir sur le document de mouvement devraient, chaque fois 
 transports. En cas d’impossibilité, ces informations devraient compléter et non répéter celles
 exigées par la réglementation des transports. Le document de mouvement contiendra des instructions quant à la personne habilitée à fournir les renseignements et à remplir les formulaires.
 
-34
-
-Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
+35
 
 0.814.05
+
+Protection de l’équilibre écologique
 
 Annexe VI
 
@@ -1889,11 +2084,12 @@ tribunal arbitral dans un nouveau délai de deux mois. Dès sa désignation, le 
 dans un délai de deux mois. Passé ce délai, il saisit le Secrétaire général de l’Organisation des Nations Unies, qui procède à cette nomination dans un nouveau délai de
 deux mois.
 
-35
+36
+
+Contrôle des mouvements transfrontières de déchets dangereux
+et de leur élimination. Conv. de Bâle
 
 0.814.05
-
-Protection de l’équilibre écologique
 
 Art. 5
 1. Le tribunal rend sa sentence conformément au droit international et aux dispositions de la présente Convention.
@@ -1921,22 +2117,22 @@ période qui ne devrait pas excéder cinq mois.
 2. La sentence du tribunal arbitral est motivée. Elle est définitive et obligatoire pour
 les Parties au différend.
 
-36
-
-Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
-
-0.814.05
-
-3. Tout différend qui pourrait surgir entre les Parties concernant l’interprétation ou
-l’exécution de la sentence peut être soumis par l’une des deux Parties au tribunal
-arbitral qui l’a rendue, ou, si ce dernier ne peut en être saisi, à un autre tribunal arbitral constitué à cet effet de la même manière que le premier.
-
 37
 
 0.814.05
 
 Protection de l’équilibre écologique
+
+3. Tout différend qui pourrait surgir entre les Parties concernant l’interprétation ou
+l’exécution de la sentence peut être soumis par l’une des deux Parties au tribunal
+arbitral qui l’a rendue, ou, si ce dernier ne peut en être saisi, à un autre tribunal arbitral constitué à cet effet de la même manière que le premier.
+
+38
+
+Contrôle des mouvements transfrontières de déchets dangereux
+et de leur élimination. Conv. de Bâle
+
+0.814.05
 
 Annexe VIII5
 
@@ -1962,6 +2158,7 @@ métaux suivants:
 – sélénium
 – tellure
 – thallium
+à l’exception des déchets de ce type inscrits sur la liste B.
 
 A1020
 
@@ -1992,23 +2189,20 @@ A1050
 
 Boues de galvanisation
 
-à l’exception des déchets de ce type inscrits sur la liste B.
+A1060
+
+Liqueurs provenant du décapage des métaux
 
 5
-
-38
 
 Introduite par la D VI/35 (RO 2007 197). Mise à jour selon les corrections entrées en
 vigueur les 26 fév., 8 avril et 28 août 2008 (RO 2009 5063).
 
-Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
+39
 
 0.814.05
 
-A1060
-
-Liqueurs provenant du décapage des métaux
+Protection de l’équilibre écologique
 
 A1070
 
@@ -2081,17 +2275,18 @@ l’annexe III [voir rubrique correspondante de la liste B (B1110)]8
 7
 8
 
+40
+
 Il est à noter que la rubrique correspondante de la liste B (B1160) ne prévoit pas
 d’exceptions.
 Cette rubrique n’inclut pas les déchets agglomérés provenant de la production d’énergie
 électrique.
 Concentration de PCB égale ou supérieure à 50 mg/kg.
 
-39
+Contrôle des mouvements transfrontières de déchets dangereux
+et de leur élimination. Conv. de Bâle
 
 0.814.05
-
-Protection de l’équilibre écologique
 
 A1190
 
@@ -2176,20 +2371,19 @@ A3070
 Déchets de phénols et composés phénolés, y compris les chlorophénols,
 sous forme de liquides ou de boues
 
-9
-
-40
-
-Les concentrations de PCB sont de 50 mg/kg ou plus.
-
-Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
-
-0.814.05
-
 A3080
 
 Déchets d’éthers, à l’exception de ceux figurant sur la liste B
+
+9
+
+Les concentrations de PCB sont de 50 mg/kg ou plus.
+
+41
+
+0.814.05
+
+Protection de l’équilibre écologique
 
 A3090
 
@@ -2252,18 +2446,6 @@ Déchets bitumineux (à l’exclusion des ciments asphaltiques) provenant du
 raffinage, de la distillation et de tout traitement pyrolitique de matières
 organiques
 
-10
-
-Le taux de 50 mg/kg est considéré comme un niveau pratique sur le plan international
-pour tous les déchets. Cependant, plusieurs pays ont individuellement fixé des niveaux
-réglementaires plus bas (par exemple 20 mg/kg) pour certains déchets.
-
-41
-
-0.814.05
-
-Protection de l’équilibre écologique
-
 A3200
 
 Enrobés contenant du goudron et provenant de la construction et de
@@ -2278,6 +2460,19 @@ A4010
 
 Déchets issus de la production, de la préparation et de l’utilisation de
 produits pharmaceutiques, à l’exception de ceux figurant sur la liste B
+
+10
+
+42
+
+Le taux de 50 mg/kg est considéré comme un niveau pratique sur le plan international
+pour tous les déchets. Cependant, plusieurs pays ont individuellement fixé des niveaux
+réglementaires plus bas (par exemple 20 mg/kg) pour certains déchets.
+
+Contrôle des mouvements transfrontières de déchets dangereux
+et de leur élimination. Conv. de Bâle
+
+0.814.05
 
 A4020
 
@@ -2334,22 +2529,7 @@ Déchets provenant des installations industrielles antipollution d’épuration
 des rejets gazeux industriels, à l’exception de ceux qui figurent sur la liste
 B
 
-11
-12
-
-42
-
-Ils sont dits «périmés» pour n’avoir pas été utilisés dans les délais recommandés par le
-fabricant.
-Cette rubrique n’inclut pas le bois traité avec des produits chimiques en vue de sa
-préservation.
-
-Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
-
 A4110
-
-0.814.05
 
 Déchets contenant, consistant en, ou contaminés par l’une des substances
 suivantes:
@@ -2365,6 +2545,20 @@ A4130
 Déchets d’emballages et de récipients contenant des substances de
 l’annexe I à des concentrations suffisantes pour qu’ils présentent l’une des
 caractéristiques de danger figurant à l’annexe III
+
+11
+12
+
+Ils sont dits «périmés» pour n’avoir pas été utilisés dans les délais recommandés par le
+fabricant.
+Cette rubrique n’inclut pas le bois traité avec des produits chimiques en vue de sa
+préservation.
+
+43
+
+0.814.05
+
+Protection de l’équilibre écologique
 
 A4140
 
@@ -2384,14 +2578,15 @@ Charbon actif usagé ne figurant pas sur la liste B
 
 13
 
+44
+
 Ils sont dits «périmés» pour n’avoir pas été utilisés dans les délais recommandés par le
 fabricant.
 
-43
+Contrôle des mouvements transfrontières de déchets dangereux
+et de leur élimination. Conv. de Bâle
 
 0.814.05
-
-Protection de l’équilibre écologique
 
 Annexe IX14
 
@@ -2438,22 +2633,22 @@ alliages, sous forme finie (feuilles, tôles, poutrelles, barres/tiges, etc.):
 – débris d’antimoine
 – débris de béryllium
 – débris de cadmium
-
-14
-
-44
-
-Introduite par la D VII/19 (RO 2007 197). Mise à jour selon les corrections entrées en
-vigueur les 26 fév., 8 avril et 28 août 2008 (RO 2009 5063).
-
-Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
-
-0.814.05
-
 – débris de plomb (à l’exception des accumulateurs électriques au plomb
 et à l’acide)
 – débris de sélénium
+
+14
+
+Introduite par la D VII/19 (RO 2007 197). Mise à jour selon les corrections entrées en
+vigueur les 26 fév., 8 avr. et 28 août 2008 (RO 2009 5063) et l’am. du 10 mai 2013 en
+vigueur depuis le 27 mai 2014 (RO 2014 2617).
+
+45
+
+0.814.05
+
+Protection de l’équilibre écologique
+
 – débris de tellure
 B1030
 
@@ -2510,10 +2705,18 @@ Déchets contenant des métaux et provenant de la fonte, de la fusion et
 de l’affinage des métaux:
 – Mattes de galvanisation
 – Ecumes et laitiers de zinc
+– mattes de surface de la galvanisation (> 90 % Zn)
+– mattes de fonds de la galvanisation (> 92 % Zn)
+– laitiers de fonderie sous pression (> 85 % Zn)
+– laitiers provenant de la galvanisation à chaud (procédé discontinu)
+(> 92 % Zn)
+– résidus provenant de l’écumage du zinc
 
 15
 
 16
+
+46
 
 Il est à noter que même en cas de faible niveau de contamination initiale par des
 constituants figurant à l’annexe I, les traitements ultérieurs, y compris le recyclage,
@@ -2523,18 +2726,11 @@ Le statut à accorder aux cendres de zinc est actuellement à l’étude, et il 
 par la Conférence des Nations Unies sur le commerce et le développement (CNUCED)
 que ces cendres ne soient pas classées comme matières dangereuses.
 
-45
+Contrôle des mouvements transfrontières de déchets dangereux
+et de leur élimination. Conv. de Bâle
 
 0.814.05
 
-Protection de l’équilibre écologique
-
-– mattes de surface de la galvanisation (> 90 % Zn)
-– mattes de fonds de la galvanisation (> 92 % Zn)
-– laitiers de fonderie sous pression (> 85 % Zn)
-– laitiers provenant de la galvanisation à chaud (procédé discontinu)
-(> 92 % Zn)
-– résidus provenant de l’écumage du zinc
 – Résidus provenant de l’écumage de l’aluminium, à l’exception des
 scories salées
 – Scories provenant du traitement du cuivre destinées à un affinage
@@ -2546,12 +2742,6 @@ de la fusion du cuivre
 un affinage ultérieur
 – Scories d’étain contenant du tantale, contenant moins de 0,5 % d’étain
 B1110
-
-17
-18
-19
-
-46
 
 Assemblages électriques et électroniques:
 – Assemblages électroniques constitués uniquement de métaux ou
@@ -2568,6 +2758,19 @@ rubrique correspondante de la liste A (A1180)]
 composants et fils électriques) destinés à une réutilisation directe18 et
 non au recyclage ou à l’élimination définitive19
 
+B1115
+
+Déchets de câbles métalliques revêtus de matières plastiques ou isolés
+par des matières plastiques, non inscrits à la rubrique A - A1190, à
+l’exclusion de ceux qui sont destinés à des opérations visées à
+l’Annexe IV A ou à toute autre opération d’élimination impliquant, à
+un stade quelconque, un procédé thermique non contrôlé, tel que le
+brûlage à l’air libre
+
+17
+18
+19
+
 Cette rubrique n’inclut pas les débris provenant de la production des générateurs
 électriques.
 La réutilisation peut inclure la réparation, la remise en état ou l’amélioration, mais pas un
@@ -2575,19 +2778,7 @@ réassemblage majeur.
 Dans certains pays, ces matières destinées à être réutilisées directement ne sont pas
 considérées comme des déchets.
 
-0.814.05
-
-Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
-
-B1115
-
-Déchets de câbles métalliques revêtus de matières plastiques ou isolés
-par des matières plastiques, non inscrits à la rubrique A - A1190, à
-l’exclusion de ceux qui sont destinés à des opérations visées à l’Annexe
-IV A ou à toute autre opération d’élimination impliquant, à un stade
-quelconque, un procédé thermique non contrôlé, tel que le brûlage à
-l’air libre
+47
 
 B1120
 
@@ -2679,11 +2870,6 @@ B1210
 
 Laitiers (scories) provenant de l’industrie sidérurgique, y compris les
 laitiers (scories) utilisés comme source de dioxyde titane et de vanadium
-47
-
-0.814.05
-
-Protection de l’équilibre écologique
 
 B1220
 
@@ -2699,6 +2885,13 @@ Battitures provenant de la fabrication du fer et de l’acier
 B1240
 
 Battitures d’oxyde de cuivre
+
+48
+
+Contrôle des mouvements transfrontières de déchets dangereux
+et de leur élimination. Conv. de Bâle
+
+0.814.05
 
 B1250
 
@@ -2739,8 +2932,8 @@ B2040
 Autres déchets contenant principalement des matières inorganiques:
 – Sulfate de calcium partiellement raffiné provenant de la désulfuration
 des fumées
-– Déchets d’enduits ou de plaques au plâtre provenant de la démolition de
-bâtiments
+– Déchets d’enduits ou de plaques au plâtre provenant de la démolition
+de bâtiments
 – Scories provenant de la production du cuivre, chimiquement
 stabilisées, contenant une quantité importante de fer (supérieure
 à 20 %) et traitées conformément aux spécifications industrielles
@@ -2754,18 +2947,17 @@ calcique (ayant un pH inférieur à 9)
 – Débris de béton
 – Déchets de verre contenant du lithium-tantale et du lithium-niobium
 
-48
-
-Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
-
-0.814.05
-
 B2050
 
 Cendres volantes de centrales électriques alimentées au charbon,
 ne figurant pas sur la liste A [voir rubrique correspondante sur la liste A
 (A2060)]
+
+49
+
+0.814.05
+
+Protection de l’équilibre écologique
 
 B2060
 
@@ -2815,7 +3007,7 @@ correspondante de la liste A A3200)
 
 B3
 
-Déchets ayant des constituants essentiellement organiques pouvant
+Déchets ayant principalement des constituants organiques pouvant
 contenir des métaux et des matières inorganiques
 
 B3010
@@ -2827,19 +3019,6 @@ qu’elles soient préparées selon certaines spécifications:
 – Déchets plastiques de polymères et copolymères non halogénés
 comprenant, mais non limités à21:
 – éthylène
-
-20
-21
-
-La concentration de benzo[a]pyrène ne devrait pas être égale ou supérieure à 50 mg/kg.
-Il est entendu que ces déchets sont entièrement polymérisés.
-
-49
-
-0.814.05
-
-Protection de l’équilibre écologique
-
 – styrène
 – polypropylène
 – térephtalate de polyéthylène
@@ -2847,18 +3026,46 @@ Protection de l’équilibre écologique
 – butadiène
 – polyacétales
 – polyamides
-– térephtalates de polybutylène
-– polycarbonates
-– polyéthers
-– sulfures de polyphénylène
-– polymères acryliques
-– alcanes C10-C13 (plastifiants)
-– polyuréthannes (ne contenant pas de CFC)
-– polysiloxanes
-– polyméthacrylate de méthyle
-– alcool polyvinylique
-– butyral de polyvinyle
-– acétate polyvinylique
+
+20
+21
+
+50
+
+La concentration de benzo[a]pyrène ne devrait pas être égale ou supérieure à 50 mg/kg.
+Il est entendu que ces déchets sont entièrement polymérisés.
+
+Contrôle des mouvements transfrontières de déchets dangereux
+et de leur élimination. Conv. de Bâle
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+0.814.05
+
+térephtalates de polybutylène
+polycarbonates
+polyéthers
+sulfures de polyphénylène
+polymères acryliques
+alcanes C10-C13 (plastifiants)
+polyuréthannes (ne contenant pas de CFC)
+polysiloxanes
+polyméthacrylate de méthyle
+alcool polyvinylique
+butyral de polyvinyle
+acétate polyvinylique
+
 – Déchets de résine ou produits de condensation traités comprenant:
 – résines uréiques de formaldéhyde
 – résines phénoliques de formaldéhyde
@@ -2880,29 +3087,41 @@ Matières ci-après, à condition qu’elles ne soient pas mélangées avec des
 déchets dangereux:
 – Déchets et débris de papier ou de carton provenant:
 – de papiers ou cartons écrus ou de papiers ou cartons ondulés
-
-22
-
-50
-
-– Cette rubrique ne couvre pas les déchets produits après l’étape de la consommation
-– Les déchets doivent être homogènes.
-– Les problèmes découlant des pratiques de brûlage à l’air libre doivent être prises en
-considération.
-
-Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
-
-0.814.05
-
 – d’autres papiers ou cartons obtenus principalement à partir de pâtes
 chimiques blanchies, non colorés dans la masse
 – de papiers ou cartons obtenus essentiellement à partir de pâtes
 mécaniques (par exemple journaux, périodiques et imprimés
 similaires)
 – autres, comprenant mais non limités aux:
-i) cartons contrecollés
+i) cartons entrecollés
 ii) rebuts non triés
+
+22
+
+– Cette rubrique ne couvre pas les déchets produits après l’étape de la consommation
+– Les déchets doivent être homogènes.
+– Les problèmes découlant des pratiques de brûlage à l’air libre doivent être prises en
+considération.
+
+51
+
+0.814.05
+
+Protection de l’équilibre écologique
+
+B3026
+
+Déchets ci-après, issus du prétraitement d’emballages composites pour
+liquides, ne contenant pas de matières visées à l’Annexe I à des concentrations suffisantes pour présenter une des caractéristiques de danger figurant
+dans l’Annexe III:
+– Fraction non séparable de plastique
+– Fraction non séparable de plastique-aluminium
+
+B3027
+
+Déchets de pelliculage d’étiquettes adhésives contenant des matières
+premières utilisées dans la fabrication des étiquettes
+
 B3030
 
 Déchets de matières textiles
@@ -2938,11 +3157,13 @@ les effilochés) de ramie et d’autres fibres textiles végétales,
 non dénommés ni compris ailleurs
 – Déchets (y compris les déchets de fils, blousses et effilochés)
 – de fibres synthétiques
-51
+
+52
+
+Contrôle des mouvements transfrontières de déchets dangereux
+et de leur élimination. Conv. de Bâle
 
 0.814.05
-
-Protection de l’équilibre écologique
 
 – de fibres artificielles
 – Articles de friperie
@@ -3007,12 +3228,11 @@ B3080
 
 Déchets, rognures et débris de caoutchouc
 
-52
-
-Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
+53
 
 0.814.05
+
+Protection de l’équilibre écologique
 
 B3090
 
@@ -3074,11 +3294,12 @@ B4030
 Appareils photographiques jetables hors d’usage, ne contenant pas de
 piles figurant sur la liste A
 
-53
+54
+
+Contrôle des mouvements transfrontières de déchets dangereux
+et de leur élimination. Conv. de Bâle
 
 0.814.05
-
-Protection de l’équilibre écologique
 
 Champ d’application le 9 novembre 201123
 Etats parties
@@ -3122,6 +3343,9 @@ Cameroun
 Canada
 Cap-Vert
 Chili*
+Chine
+Hong Kong a
+Macao b
 
 5 mai
 29 juin
@@ -3157,10 +3381,11 @@ Chili*
 28 août
 2 juillet
 11 août
+17 décembre
+6 juin
+15 décembre
 
 23
-
-54
 
 Entrée en vigueur
 
@@ -3198,6 +3423,9 @@ Entrée en vigueur
 1992
 1999 A
 1992
+1991
+1997
+1999
 
 3 août
 27 septembre
@@ -3233,6 +3461,9 @@ Entrée en vigueur
 26 novembre
 30 septembre
 9 novembre
+5 mai
+1er juillet
+20 décembre
 
 1994
 1999
@@ -3268,13 +3499,19 @@ Entrée en vigueur
 1992
 1999
 1992
+1992
+1997
+1999
 
 RO 1992 1161, 2004 1185, 2005 5009, 2007 5091, 2010 3537 et 2012 437.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
+55
+
+0.814.05
+
+Protection de l’équilibre écologique
 
 Etats parties
 
@@ -3283,9 +3520,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Chine
-Hong Kong a
-Macao b
 Chypre
 Colombie*
 Comores
@@ -3326,10 +3560,10 @@ Iles Cook
 Inde
 Indonésie*
 Iran
+Iraq
+Irlande
+Islande
 
-17 décembre
-6 juin
-15 décembre
 17 septembre
 31 décembre
 31 octobre
@@ -3370,14 +3604,14 @@ Iran
 24 juin
 20 septembre
 5 janvier
+2 mai
+7 février
+28 juin
 
-0.814.05
+56
 
 Entrée en vigueur
 
-1991
-1997
-1999
 1992
 1996
 1994 A
@@ -3418,10 +3652,10 @@ Entrée en vigueur
 1992
 1993 A
 1993 A
+2011 A
+1994
+1995 A
 
-5 mai
-1er juillet
-20 décembre
 16 décembre
 31 mars
 29 janvier
@@ -3462,10 +3696,10 @@ Entrée en vigueur
 22 septembre
 19 décembre
 5 avril
+31 juillet
+8 mai
+26 septembre
 
-1992
-1997
-1999
 1992
 1997
 1995
@@ -3506,11 +3740,12 @@ Entrée en vigueur
 1992
 1993
 1993
-55
+2011
+1994
+1995
 
-0.814.05
-
-Protection de l’équilibre écologique
+Contrôle des mouvements transfrontières de déchets dangereux
+et de leur élimination. Conv. de Bâle
 
 Etats parties
 
@@ -3519,9 +3754,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Iraq
-Irlande
-Islande
 Israël
 Italie* **
 Jamaïque
@@ -3563,10 +3795,9 @@ Namibie
 Nauru
 Népal
 Nicaragua
+Niger
+Nigéria
 
-2 mai
-7 février
-28 juin
 14 décembre
 7 février
 23 janvier
@@ -3608,14 +3839,13 @@ Nicaragua
 12 novembre
 15 octobre
 3 juin
+17 juin
+13 mars
 
-56
+0.814.05
 
 Entrée en vigueur
 
-2011 A
-1994
-1995 A
 1994
 1994
 2003 A
@@ -3657,10 +3887,9 @@ Entrée en vigueur
 2001 A
 1996 A
 1997 A
+1998 A
+1991
 
-31 juillet
-8 mai
-26 septembre
 14 mars
 8 mai
 23 avril
@@ -3702,10 +3931,9 @@ Entrée en vigueur
 10 février
 13 janvier
 1er septembre
+15 septembre
+5 mai
 
-2011
-1994
-1995
 1995
 1994
 2003
@@ -3747,9 +3975,13 @@ Entrée en vigueur
 2002
 1997
 1997
+1998
+1992
+57
 
-Contrôle des mouvements transfrontières de déchets dangereux
-et de leur élimination
+0.814.05
+
+Protection de l’équilibre écologique
 
 Etats parties
 
@@ -3758,8 +3990,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Niger
-Nigéria
 Norvège*
 Nouvelle-Zélande d
 Oman
@@ -3801,9 +4031,9 @@ Slovénie
 Somalie
 Soudan
 Sri Lanka
+Suède
+Suisse
 
-17 juin
-13 mars
 2 juillet
 20 décembre
 8 février
@@ -3845,13 +4075,13 @@ Sri Lanka
 26 juillet
 9 janvier
 28 août
+2 août
+31 janvier
 
-0.814.05
+58
 
 Entrée en vigueur
 
-1998 A
-1991
 1990
 1994
 1995 A
@@ -3893,9 +4123,9 @@ Entrée en vigueur
 2010 A
 2006 A
 1992 A
+1991
+1990
 
-15 septembre
-5 mai
 5 mai
 20 mars
 9 mai
@@ -3937,9 +4167,9 @@ Entrée en vigueur
 24 octobre
 9 avril
 26 novembre
+5 mai
+5 mai
 
-1998
-1992
 1992
 1995
 1995
@@ -3981,11 +4211,11 @@ Entrée en vigueur
 2010
 2006
 1992
-57
+1992
+1992
 
-0.814.05
-
-Protection de l’équilibre écologique
+Contrôle des mouvements transfrontières de déchets dangereux
+et de leur élimination. Conv. de Bâle
 
 Etats parties
 
@@ -3994,8 +4224,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Suède
-Suisse
 Suriname
 Syrie
 Swaziland
@@ -4016,8 +4244,6 @@ Vietnam
 Yémen
 Zambie
 
-2 août
-31 janvier
 20 septembre
 22 janvier
 8 août
@@ -4049,12 +4275,10 @@ c
 d
 e
 
-58
+0.814.05
 
 Entrée en vigueur
 
-1991
-1990
 2011 A
 1992
 2005 A
@@ -4075,8 +4299,6 @@ Entrée en vigueur
 1996 A
 1994 A
 
-5 mai
-5 mai
 19 décembre
 5 mai
 6 novembre
@@ -4097,8 +4319,6 @@ Entrée en vigueur
 21 mai
 13 février
 
-1992
-1992
 2011
 1992
 2005
@@ -4122,7 +4342,7 @@ Entrée en vigueur
 Réserves et déclarations.
 Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
-et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 Du 30 oct. 1995 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
@@ -4138,3 +4358,11 @@ de Chine. En vertu de la déclaration chinoise, la Convention est également app
 La Convention s’applique au îles Féroé et au Groenland.
 La Convention ne s’applique pas aux Tokélaou.
 Pour le Royaume en Europe.
+
+59
+
+0.814.05
+
+60
+
+Protection de l’équilibre écologique
