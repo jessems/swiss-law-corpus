@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "760.1"
 title: "Gesetz über die Förderung des öffentlichen Verkehrs"
 lang: "de"
-version: "1992-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/760.1/versions/236/show_as_json"
+version: "2014-05-28"
+source: "https://ar.clex.ch/api/de/texts_of_law/760.1/versions/853/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1973"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Förderung des öffentlichen Verkehrs
 
-vom 28.04.1991 (Stand 01.01.1992)
+vom 28.04.1991 (Stand 28.05.2014)
 
 Die Landsgemeinde des Kantons Appenzell A.Rh.,
 
@@ -135,15 +135,15 @@ beschliesst:
 
 <sup>1</sup> Jährlich wiederkehrende Kantonsbeiträge sind ins Budget aufzunehmen.
 
-<sup>2</sup> Über einmalige Kantonsbeiträge beschliesst der Regierungsrat im Rahmen seiner verfassungsmässigen Finanzkompetenz, im Übrigen der Kantonsrat auf Antrag des Regierungsrates abschliessend.
+<sup>2</sup> Über einmalige Kantonsbeiträge beschliesst der Regierungsrat im Rahmen seiner verfassungsmässigen Finanzkompetenz. Der Kantonsrat beschliesst über neue Ausgaben bis maximal 5 Mio. Franken. Über höhere Beiträge beschliessen die Stimmberechtigten. \*
 
 ###### Art. 16 Gemeindebeiträge
 
 <sup>1</sup> Die betroffenen Gemeinden erstatten dem Kanton 50 % der nicht anderweitig gedeckten Kosten gemäss Art. 13 Abs. 1 zurück. Die Gemeindebeiträge gelten als gebundene Ausgaben.
 
-<sup>2</sup> Die Verteilung auf die Gemeinden richtet sich nach deren Interesse.
+<sup>2</sup> Die Verteilung auf die Gemeinden richtet sich nach einem an der Bevölkerungszahl gemessenen Grundbeitrag sowie an den Frequenzzahlen der durch die Linie direkt erschlossenen Haltestellen. \*
 
-<sup>3</sup> Können sich die Gemeinden nicht einigen, entscheidet der Regierungsrat.
+<sup>3</sup> Näheres regelt die Verordnung. \*
 
 # (4.) IV. Organisation
 
@@ -201,12 +201,18 @@ Lf. Nr. / Abl. 365
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 28.04.1991 | 01.01.1992 | Erlass | Erstfassung | 365 |
+| 24.03.2014 | 28.05.2014 | Art. 15 Abs. 2 | geändert | 1269 / 2013, S. 1076 |
+| 24.03.2014 | 28.05.2014 | Art. 16 Abs. 2 | geändert | 1269 / 2013, S. 1076 |
+| 24.03.2014 | 28.05.2014 | Art. 16 Abs. 3 | geändert | 1269 / 2013, S. 1076 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 28.04.1991 | 01.01.1992 | Erstfassung | 365 |
+| Art. 15 Abs. 2 | 24.03.2014 | 28.05.2014 | geändert | 1269 / 2013, S. 1076 |
+| Art. 16 Abs. 2 | 24.03.2014 | 28.05.2014 | geändert | 1269 / 2013, S. 1076 |
+| Art. 16 Abs. 3 | 24.03.2014 | 28.05.2014 | geändert | 1269 / 2013, S. 1076 |
 
 [^1]: SR 742.101
 [^2]: SR 742.40
