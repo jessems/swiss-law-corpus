@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 80.01"
 title: "Règlement sur la mobilité douce"
 lang: "fr"
-version: "2014-02-15"
-source: "https://www.lexfind.ch/tolv/180196/fr"
+version: "2014-05-28"
+source: "https://www.lexfind.ch/tolv/180198/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31939"
 format: "pdf"
 ---
@@ -62,31 +62,14 @@ instruments de planification cantonale.
 piloter les projets permettant la mise en œuvre des mesures y figurant et d’en assurer un suivi régulier.
 Art. 6 Consultation
 1 L’établissement du plan directeur et de son plan d’actions se base sur un processus de participation et de consultation large.
-2 Le coordinateur « mobilité douce » peut s’appuyer sur des structures de consultation existantes, telles que la commission des pistes cyclables telle que visée aux articles 7 et suivants
-et le Conseil des déplacements.
+2 La consultation peut notamment avoir lieu entre le coordinateur « mobilité douce » et le Conseil des déplacements visé aux articles 15 et 16 de la loi d'application de la législation
+fédérale sur la circulation routière, du 18 décembre 1987.(2)
 
-Chapitre II Commission des pistes cyclables
-Art. 7 Constitution et composition
-1 Il est institué, sous la désignation de « commission des pistes cyclables » (ci-après : la commission), une commission composée de deux représentants du département, d’un
-représentant du département de la sécurité et de l’économie(1) et des associations PRO VELO Suisse et Touring Club Suisse.
-2 La commission est présidée par le directeur de la voirie cantonale qui fixe les séances d’entente avec les membres. La tenue des procès-verbaux des séances est assurée par la
-voirie cantonale.
-Art. 8 Rôle
-1 Le rôle de la commission consiste à donner, à titre consultatif, son avis sur toutes les questions concernant l’aménagement de pistes cyclables sur le réseau routier cantonal.
-2 Elle peut notamment présenter toutes suggestions relatives à l’amélioration de l’état existant, émettre des préavis sur des projets des nouvelles réalisations du département et se
-prononcer sur les priorités à accorder aux différents objets prévus dans les programmes quinquennaux.
-Art. 9 Durée du mandat
-Au début de chaque législature du Conseil d’Etat et pour la durée de celle-ci, les diverses associations et les départements concernés désignent leurs déléguées.
-Art. 10 Frais
-1 Les frais d’administration éventuels sont supportés par le département.
-2 Les fonctions des membres de la commission qui ne font pas partie des membres du personnel de l’administration cantonale sont rétribuées selon les articles 24 et suivants du
-règlement sur les commissions officielles, du 10 mars 2010.
-
-Chapitre III Dispositions finales et transitoires
-Art. 11 Clause abrogatoire
+Chapitre II(2) Dispositions finales et transitoires
+Art. 7 (2) Clause abrogatoire
 Le présent règlement annule et remplace l’arrêté du département des constructions et des technologies de l’information instituant une commission des pistes cyclables, du 1 er juin
 2010.
-Art. 12 Entrée en vigueur
+Art. 8 (2) Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
 RSG
@@ -105,9 +88,17 @@ Entrée en vigueur
 
 04.12.2013
 
+1. n.t. : rectification selon 7C/1, B 2 05 (1/1, 5/1, 5/3, 7/1)
+
 15.02.2014
 
 15.02.2014
+
+2. n.t. : 6/2;
+a. : chap. II (d. : chap. III >> chap. II), 7, 8, 9, 10 ( d. : 11-12 >> 7-8)
+
+21.05.2014
+
+28.05.2014
 
 Modifications :
-1. n.t. : rectification selon 7C/1, B 2 05 (1/1, 5/1, 5/3, 7/1) 1.
