@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "365.150"
 title: "Reglement betreffend das Halten von Hunden"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/365.150/versions/2627/show_as_json"
+version: "2014-05-29"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/365.150/versions/2940/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3991"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement betreffend das Halten von Hunden
 
-Vom 21. April 2011 (Stand 1. Juni 2013)
+Vom 21. April 2011 (Stand 29. Mai 2014)
 
 Das Veterinäramt Basel-Stadt,
 
@@ -68,7 +68,7 @@ beschliesst:
   -  Erlenmatt (Ausgenommen auf asphaltierten Wegen: Leinenpflicht)
   -  Giessliweg: Anlage
   -  Gotthelfplatz
-  -  Guisan-Promenade
+  -  …
   -  Helvetiaplatz (beidseits Bündnerstrasse) (Ausgenommen Ring um die Anlage: Leinenpflicht)
   -  Horburgpark
   -  Kannenfeldpark
@@ -141,6 +141,7 @@ beschliesst:
   -  Elsässerrheinweg
   -  Erlenmatt: asphaltierte Wege
   -  Falkensteinerpark
+  -  Guisan-Promenade
   -  Helvetiaplatz: Ring um die Anlage
   -  Kasernenmatte: Ring um die Rasenfläche
   -  Klingentalweglein
@@ -195,13 +196,17 @@ KB 30.04.2011
 |---|---|---|---|---|
 | 21.04.2011 | 01.05.2011 | Erlass | Erstfassung | KB 30.04.2011 |
 | 28.05.2013 | 01.06.2013 | § 4 Abs. 1, lit. a), 49. | geändert | - |
+| 08.05.2014 | 29.05.2014 | § 4 Abs. 1, lit. a), 15. | aufgehoben | - |
+| 08.05.2014 | 29.05.2014 | § 5 Abs. 1, lit. a), 12a. | eingefügt | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.04.2011 | 01.05.2011 | Erstfassung | KB 30.04.2011 |
+| § 4 Abs. 1, lit. a), 15. | 08.05.2014 | 29.05.2014 | aufgehoben | - |
 | § 4 Abs. 1, lit. a), 49. | 28.05.2013 | 01.06.2013 | geändert | - |
+| § 5 Abs. 1, lit. a), 12a. | 08.05.2014 | 29.05.2014 | eingefügt | - |
 
 [^1]: SG 365.110.
 [^2]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstaben.
