@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.01"
 title: "Règlement d’application de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers"
 lang: "fr"
-version: "2014-05-14"
-source: "https://www.lexfind.ch/tolv/171032/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/171034/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31000"
 format: "pdf"
 ---
@@ -220,9 +220,10 @@ N°
 
 1.
 
+Fonction /
+
 UO libellé
 
-Fonction /
 libellé du poste (33)
 
 Classe de fonction
@@ -492,11 +493,11 @@ Directeur
 
 27(43)
 
-Inspection cantonale des finances
+Service d’audit interne de l’Etat de Genève
 
 Directeur
 
-30(43)
+30(44)
 
 Direction de l’organisation et de la sécurité de l’information
 
@@ -558,11 +559,11 @@ Directeur
 
 27(43)
 
-Office des bâtiments
+Direction générale de l’office des bâtiments
 
 Directeur général
 
-29(43)
+30(44)
 
 OBA – Direction de la gestion et valorisation
 
@@ -992,7 +993,7 @@ Directeur général
 
 Office de l'urbanisme
 
-Directeur du développement urbain – rive droite
+Directeur du développement urbain – PAV et IC
 
 27(43)
 
@@ -3053,6 +3054,8 @@ a. : annexe (3.8, 4.9 ( d. : 4.10-4.23 >>
 (d. : 7.8-7.13 >> 7.6-7.11), 8.5, 8.9, 8.12 ( d. : 8.6-8.22 >> 8.5-8.19), 9.10
 (d. : 9.11-9.12 >> 9.10-9.11), 10
 (d. : 11-22 >> 10-21), 19.3 (d. : 19.4-19.9 >> 19.3-19.8))
+44. n.t. : annexe (4.12, 4.23)
+28.05.2014
 
 01.02.1982
 
@@ -3105,3 +3108,5 @@ Modifications et commentaire :
 16.10.2013
 18.12.2013
 14.05.2014
+
+01.06.2014
