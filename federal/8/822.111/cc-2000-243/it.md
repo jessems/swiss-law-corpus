@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/243"
 title: "Ordinanza 1 del 10 maggio 2000 concernente la legge sul lavoro (OLL 1)"
 short: "OLL 1"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20130101-it-pdf-a.pdf"
+version: "2014-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20140601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20140601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la legge sul lavoro
 822.111
 
 (OLL 1)
-del 10 maggio 2000 (Stato 1° gennaio 2013)
+del 10 maggio 2000 (Stato 1° giugno 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 40 della legge del 13 marzo 19641 sul lavoro (legge, LL);
@@ -127,7 +127,7 @@ Abrogato dall’art. 22 dell’O del 28 set. 2007 sulla protezione dei giovani l
 con effetto dal 1° gen. 2008 (RU 2007 4959).
 Introdotto dal n. I dell’O del 7 apr. 2004, in vigore dal 1° gen. 2005 (RU 2004 2411).
 
-Ordinanza 1 concernente la legge sul lavoro
+LF sul lavoro. O 1
 
 822.111
 
@@ -261,7 +261,7 @@ La designazione dell’unità amministrativa è stata adattata in applicazione d
 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod.
 è tenuto conto in tutto il presente testo.
 
-Ordinanza 1 concernente la legge sul lavoro
+LF sul lavoro. O 1
 
 Art. 11
 
@@ -387,7 +387,7 @@ ziato sui singoli giorni feriali e per i singoli lavoratori o gruppi di lavorato
 
 6
 
-Ordinanza 1 concernente la legge sul lavoro
+LF sul lavoro. O 1
 
 Art. 17
 
@@ -492,11 +492,9 @@ ammontare ad almeno 35 ore consecutive.
 3 Il lavoratore chiamato a prestare lavoro domenicale non può essere impiegato per
 
 più di sei giorni consecutivi. Sono fatte salve le disposizioni sul lavoro continuo.
-Le domeniche che cadono durante le ferie dei lavoratori che lavorano di domenica
+4 Le domeniche che cadono durante le ferie dei lavoratori che lavorano di domenica
+
 non possono essere computate alle domeniche libere prescritte dalla legge.
-
-4
-
 5 La durata cumulata del giorno di riposo compensativo ai sensi dell’articolo 20
 
 capoverso 2 della legge e del riposo giornaliero deve ammontare a 35 ore consecutive; esso deve coprire obbligatoriamente il periodo compreso tra le 06.00 e le 20.00.
@@ -518,7 +516,7 @@ Prolungamento con compensazione
 di quattro ore al massimo purché essa non venga superata nella media semestrale:
 8
 
-Ordinanza 1 concernente la legge sul lavoro
+LF sul lavoro. O 1
 
 822.111
 
@@ -654,7 +652,7 @@ salvo l’articolo 20 capoverso 3 della legge.
 
 10
 
-Ordinanza 1 concernente la legge sul lavoro
+LF sul lavoro. O 1
 
 822.111
 
@@ -824,7 +822,7 @@ della legge è ammesso purché:10
 Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3111).
 
-Ordinanza 1 concernente la legge sul lavoro
+LF sul lavoro. O 1
 
 822.111
 
@@ -970,16 +968,14 @@ residenza, indennità di economia domestica né indennità per figli.
 
 14
 
-Ordinanza 1 concernente la legge sul lavoro
+LF sul lavoro. O 1
 
 822.111
 
-La legislazione federale sull’assicurazione per la vecchiaia e per i superstiti è
+3 La legislazione federale sull’assicurazione per la vecchiaia e per i superstiti è
+
 applicabile per analogia alla valutazione del salario in natura, delle prestazioni di
 servizio e delle mance.
-
-3
-
 4 Se diverse prescrizioni della legge sull’assegnazione di supplementi salariali sono
 
 applicabili per lo stesso periodo di tempo, è pagato il supplemento più favorevole al
@@ -1112,7 +1108,7 @@ se il lavoratore non è esposto ad attività gravose dal profilo fisico, psichic
 
 16
 
-Ordinanza 1 concernente la legge sul lavoro
+LF sul lavoro. O 1
 
 822.111
 
@@ -1282,7 +1278,7 @@ e.
 i giorni, notti od ore permessi, l’orario permesso, la durata del riposo e le
 pause da osservare, la rotazione delle squadre ed eventuali deroghe;
 
-Ordinanza 1 concernente la legge sul lavoro
+LF sul lavoro. O 1
 
 822.111
 
@@ -1406,7 +1402,7 @@ questione dia il suo consenso.
 
 20
 
-Ordinanza 1 concernente la legge sul lavoro
+LF sul lavoro. O 1
 
 822.111
 
@@ -1451,15 +1447,21 @@ e di maternità
 
 oltre la durata ordinaria concordata del lavoro giornaliero; questa durata non supera
 in alcun modo le nove ore.
-2 Per allattare durante il primo anno di vita, il tempo dedicato all’allattamento va
+2 Alle madri allattanti devono essere concessi i tempi necessari all’allattamento o al
 
-computato come segue sul tempo di lavoro:
-a.
+tiraggio del latte. Di questi, durante il primo anno di vita del bambino vengono
+computati come tempo di lavoro retribuito:
 
 15
 
-il periodo che una madre dedica all’allattamento all’interno dell’azienda è
-considerato tempo di lavoro;
+a.
+
+per una durata del lavoro giornaliero fino a quattro ore: almeno 30 minuti;
+
+b.
+
+per una durata del lavoro giornaliero superiore a quattro ore: almeno
+60 minuti;
 
 Abrogati dall’art. 22 dell’O del 28 set. 2007 sulla protezione dei giovani lavoratori,
 con effetto dal 1° gen. 2008 (RU 2007 4959).
@@ -1467,19 +1469,11 @@ con effetto dal 1° gen. 2008 (RU 2007 4959).
 21
 
 822.111
+c.
 
 Tutela dei lavoratori
 
-b.
-
-se la lavoratrice lascia il posto di lavoro per allattare, la metà del tempo di
-assenza va riconosciuto come tempo di lavoro;
-
-c.
-
-il restante tempo dedicato all’allattamento non deve essere compensato, né
-anteriormente né posteriormente, e non può essere computato su altri periodi
-di riposo o di riposo compensativo legali.
+per una durata del lavoro giornaliero superiore a sette ore: almeno 90 minuti.16
 
 Art. 61
 
@@ -1507,16 +1501,19 @@ losi o gravosi soltanto se, in base a una valutazione dei rischi, non risultano 
 concrete per la salute della madre e del bambino o se è possibile ovviare a tali
 minacce mediante adeguate misure di protezione. Sono fatti salvi ulteriori motivi di
 esclusione di cui al capoverso 4.
-2 Se soltanto mediante l’adozione di adeguate misure di protezione è possibile eli-
+2 Se soltanto mediante l’adozione di adeguate misure di protezione è possibile elimi-
 
-minare minacce pericolose per la salute della madre e del bambino, l’efficacia di
-queste misure deve essere verificata periodicamente, almeno ogni trimestre. Se
-l’obiettivo di protezione non viene raggiunto, occorre procedere conformemente agli
-articoli 64 capoverso 2 e 65 della presente ordinanza.
+nare minacce pericolose per la salute della madre e del bambino, l’efficacia di queste
+misure deve essere verificata periodicamente, almeno ogni trimestre. Se l’obiettivo
+di protezione non viene raggiunto, occorre procedere conformemente agli articoli 64
+capoverso 3 e 65 della presente ordinanza.17
 3 Sono considerati lavori pericolosi o gravosi per le donne incinte e le madri allat-
 
 tanti tutti quei lavori che, per esperienza, si ripercuotono negativamente sulla salute
 di queste donne e dei loro bambini. Ne fanno parte in particolare:
+
+16
+17
 
 22
 
@@ -1544,7 +1541,12 @@ f.
 
 i lavori sottoposti agli effetti di radiazioni nocive o al rumore;
 
-Ordinanza 1 concernente la legge sul lavoro
+Nuovo testo giusta il n. I dell’O del 30 apr. 2014, in vigore dal 1° giu. 2014
+(RU 2014 999).
+Nuovo testo giusta il n. I dell’O del 30 apr. 2014, in vigore dal 1° giu. 2014
+(RU 2014 999).
+
+LF sul lavoro. O 1
 
 822.111
 
@@ -1557,7 +1559,7 @@ h.
 i lavori nell’ambito di sistemi di organizzazione del tempo di lavoro che, per
 esperienza, portano a un forte aggravio.
 
-4 Il Dipartimento federale dell’economia, della formazione e della ricerca16 stabili-
+4 Il Dipartimento federale dell’economia, della formazione e della ricerca18 stabili-
 
 sce in un’ordinanza i criteri di valutazione dei lavori pericolosi o gravosi elencati nel
 capoverso 3. Esso definisce inoltre le sostanze, i microrganismi e i lavori che, per
@@ -1573,7 +1575,7 @@ Valutazione dei rischi e informazione
 con lavori pericolosi o gravosi per la madre e il bambino giusta
 l’articolo 62 deve, mediante un esperto competente, procedere alla valutazione dei
 rischi secondo i principi dell’articolo 11a segg. dell’ordinanza del 19 dicembre
-198317 sulla prevenzione degli infortuni e delle malattie professionali e alle prescrizioni specifiche sul ricorso a specialisti in caso di maternità.
+198319 sulla prevenzione degli infortuni e delle malattie professionali e alle prescrizioni specifiche sul ricorso a specialisti in caso di maternità.
 2 La valutazione dei rischi è effettuata prima dell’assunzione di donne in un’azienda
 
 o in una parte dell’azienda giusta l’articolo 62 e in occasione di ogni modifica
@@ -1588,7 +1590,7 @@ le prescrizioni giusta l’articolo 62 capoverso 4;
 
 b.
 
-le prescrizioni dell’ordinanza 3 del 18 agosto 199318 concernente la legge; e
+le prescrizioni dell’ordinanza 3 del 18 agosto 199320 concernente la legge; e
 
 c.
 
@@ -1600,10 +1602,10 @@ malattie professionali.
 esauriente e adeguato, le donne che svolgono lavori gravosi e pericolosi sui pericoli
 e i provvedimenti connessi con la gravidanza e la maternità.
 
-16
-
-17
 18
+
+19
+20
 
 La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
@@ -1643,20 +1645,23 @@ b.
 svolge lavori connessi con un elevato potenziale di pericolo giusta l’articolo
 62 capoverso 4.
 
-Art. 65
+Art. 6521
 
 Lavori vietati durante la maternità
 (art. 35 LL)
 
-Se non è possibile un trasferimento giusta l’articolo 64 capoverso 2, la donna in
+Se non è possibile un trasferimento giusta l’articolo 64 capoverso 3, la donna in
 questione non può più essere occupata nell’azienda o nella parte d’azienda interessata dal pericolo.
 Art. 66
 
-Lavori vietati
+Lavori sotterranei nelle miniere22
 (art. 36a LL)
 
-È vietato impiegare le donne in cantieri di costruzione sotterranei, salvo che si tratti
-di:
+È vietato impiegare donne in lavori sotterranei nelle miniere, salvo che si tratti di:23
+
+21
+22
+23
 
 24
 
@@ -1676,7 +1681,14 @@ d.
 
 attività di breve durata a carattere non manuale.
 
-Ordinanza 1 concernente la legge sul lavoro
+Nuovo testo giusta il n. I dell’O del 30 apr. 2014, in vigore dal 1° giu. 2014
+(RU 2014 999).
+Nuovo testo giusta il n. I dell’O del 30 apr. 2014, in vigore dal 1° giu. 2014
+(RU 2014 999).
+Nuovo testo giusta il n. I dell’O del 30 apr. 2014, in vigore dal 1° giu. 2014
+(RU 2014 999).
+
+LF sul lavoro. O 1
 
 822.111
 
@@ -1690,7 +1702,7 @@ o emanato dal datore di lavoro
 
 1 La delegazione dei lavoratori è eletta liberamente se l’elezione è avvenuta secondo
 
-i principi degli articoli 5–7 della legge del 17 dicembre 199319 sulla partecipazione.
+i principi degli articoli 5–7 della legge del 17 dicembre 199324 sulla partecipazione.
 2 Se il regolamento aziendale è emanato dal datore di lavoro, un esemplare è affisso
 
 nell’azienda in luogo ben visibile o è distribuito ai lavoratori. Entro quattro settimane, i lavoratori possono esprimere per scritto il loro parere o devono essere ascoltati personalmente dal datore di lavoro.
@@ -1701,7 +1713,7 @@ Pubblicazione del regolamento aziendale
 
 1 Il regolamento aziendale va affisso nell’azienda in luogo ben visibile o distribuito
 ai lavoratori.
-2 Esso va inviato all’autorità cantonale.20
+2 Esso va inviato all’autorità cantonale.25
 
 Sezione 2: Ulteriori obblighi nei confronti dei lavoratori
 Art. 69
@@ -1721,8 +1733,8 @@ verso 1 lettera b della legge le prescrizioni della legge e della presente ordin
 materia di protezione dei giovani, di maternità e di attribuzione di periodi di riposo
 compensativi per il lavoro notturno.
 
-19
-20
+24
+25
 
 RS 822.14
 Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
@@ -1800,7 +1812,7 @@ la durata (giornaliera e settimanale) del lavoro effettivamente svolto, inclusi
 il lavoro compensativo e il lavoro straordinario nonché la loro posizione
 sull’arco della giornata;
 
-Ordinanza 1 concernente la legge sul lavoro
+LF sul lavoro. O 1
 
 d.
 
@@ -1866,10 +1878,10 @@ Segreteria di Stato dell'economia
 
 1 La SECO è il servizio della Confederazione preposto alla protezione dei lavoratori.
 
-Esso esplica in particolare i seguenti compiti:21
+Esso esplica in particolare i seguenti compiti:26
 a.
 
-21
+26
 
 controlla e coordina l’applicazione della legge da parte dei Cantoni e vigila
 sull’uniformità dell’applicazione del diritto;
@@ -1923,7 +1935,7 @@ nelle amministrazioni pubbliche;
 j.
 
 applica la procedura di approvazione dei piani giusta gli articoli 7 e 8 della
-legge nell’ambito del coordinamento della procedura federale giusta l’articolo 62a – 62c della legge federale del 21 marzo 199722 sull’organiz-zazione
+legge nell’ambito del coordinamento della procedura federale giusta l’articolo 62a – 62c della legge federale del 21 marzo 199727 sull’organiz-zazione
 del Governo e dell’Amministrazione.
 
 2 Sempreché lo esigano i compiti di cui al capoverso 1, la SECO ha accesso a tutte le
@@ -1935,7 +1947,7 @@ parzialmente taluni compiti di un Cantone quando per mancanza di personale, di
 mezzi o della necessaria formazione, il Cantone non è in grado di assolverli.
 4 La SECO può prescrivere moduli uniformi per domande, permessi e approvazioni.
 
-Art. 7623
+Art. 7628
 Art. 77
 
 Decisioni della SECO e misure sostitutive
@@ -1950,15 +1962,15 @@ legale. In caso di pericolo imminente, egli può emanare decisioni a titolo prev
 misure preventive vanno confermate e motivate successivamente. Al datore di
 lavoro va impartito un termine entro il quale deve ristabilire l’ordine legale e darne
 conferma.
-22
-23
+27
+28
 
 28
 
 RS 172.010
 Abrogato dal n. I dell’O del 6 lug. 2011, con effetto dal 1° ago. 2011 (RU 2011 3381).
 
-Ordinanza 1 concernente la legge sul lavoro
+LF sul lavoro. O 1
 
 822.111
 
@@ -1966,7 +1978,7 @@ Ordinanza 1 concernente la legge sul lavoro
 
 misure imposte, la SECO adotta le misure che si impongono a spese del datore di
 lavoro e pronuncia le sanzioni penali appropriate.
-4 …24
+4 …29
 
 Art. 78
 
@@ -2027,7 +2039,7 @@ indispensabile all’esercizio dell’attività e garantiscano la loro indipende
 
 3 La SECO emana direttive circa il livello qualitativo della formazione e del perfezionamento professionale e il numero delle persone preposte alla vigilanza da im-
 
-24
+29
 
 Abrogato dal n. IV 37 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
@@ -2079,7 +2091,7 @@ dell’anno di riferimento.
 4 L’autorità cantonale trasmette alla SECO una copia dei permessi concernenti la
 
 durata del lavoro da essa rilasciati e lo informa delle decisioni e dei provvedimenti
-presi conformemente agli articoli 51 capoversi 2 e 3, 52 e 53 della legge.25
+presi conformemente agli articoli 51 capoversi 2 e 3, 52 e 53 della legge.30
 
 Sezione 3: Commissione federale del lavoro
 Art. 81
@@ -2101,14 +2113,14 @@ le associazioni padronali e dei lavoratori, entrambe con sette membri;
 
 d.
 
-le organizzazioni femminili con un membro.26
+le organizzazioni femminili con un membro.31
 
 2 La presidenza è assunta dal direttore della Direzione del lavoro della SECO o dal
 
 suo supplente.
 
-25
-26
+30
+31
 
 30
 
@@ -2117,7 +2129,7 @@ Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 200
 Nuovo testo giusta il n. I dell’O del 6 lug. 2011, in vigore dal 1° ago. 2011
 (RU 2011 3381).
 
-Ordinanza 1 concernente la legge sul lavoro
+LF sul lavoro. O 1
 
 822.111
 
@@ -2189,7 +2201,7 @@ personali non degni di particolare protezione, qualora si possa far valere un in
 pubblico o un interesse privato superiore.
 
 Sezione 2: Sistemi di informazione e di documentazione
-Art. 8527
+Art. 8532
 
 Sistema di informazione e di documentazione della Confederazione
 (art. 44b LL e. 96 LAINF)
@@ -2246,7 +2258,7 @@ la data di registrazione nel sistema e la data di cancellazione.
 
 a.
 
-27
+32
 
 32
 
@@ -2257,7 +2269,7 @@ legge;
 Nuovo testo giusta il n. I dell’O del 6 mag. 2009, in vigore dal 1° giu. 2009
 (RU 2009 2399).
 
-Ordinanza 1 concernente la legge sul lavoro
+LF sul lavoro. O 1
 
 822.111
 
@@ -2274,7 +2286,7 @@ d.
 le decisioni, le valutazioni dei rischi, le perizie, le denunce e le sentenze
 penali.
 
-Art. 8628
+Art. 8633
 
 Sistemi di informazione e di documentazione dei Cantoni
 (art. 44b LL)
@@ -2298,7 +2310,7 @@ c.
 i piani, le descrizioni dei piani, le approvazioni dei piani e i permessi
 d’esercizio.
 
-Art. 8729
+Art. 8734
 
 Scambio di dati e sicurezza dei dati
 (art. 44 cpv. 2, 44a e 44b LL)
@@ -2329,8 +2341,8 @@ la gestione spetta all’autorità cantonale competente.
 della loro validità, sempreché non debbano essere consegnati all’Archivio federale.
 Tale scadenza non vale per i dati resi anonimi, elaborati per scopi di pianificazione,
 ricerca o statistica.
-28
-29
+33
+34
 
 Nuovo testo giusta il n. I dell’O del 6 mag. 2009, in vigore dal 1° giu. 2009
 (RU 2009 2399).
@@ -2360,7 +2372,7 @@ informazione è disciplinata dalla legge del 19 giugno 1992 sulla protezione dei
 Capitolo 9: Disposizioni finali
 Sezione 1: Diritto previgente: abrogazione
 Art. 91
-L’ordinanza 1 del 14 gennaio 196630 concernente la legge sul lavoro è abrogata.
+L’ordinanza 1 del 14 gennaio 196635 concernente la legge sul lavoro è abrogata.
 
 Sezione 2: Disposizioni transitorie
 Art. 92
@@ -2371,10 +2383,10 @@ del diritto anteriore
 I permessi concernenti la durata del lavoro rilasciati in virtù del diritto anteriore
 rimangono in vigore fino alla loro scadenza, tuttavia la più tardi fino al 31 marzo
 2003.
-Art. 9331
+Art. 9336
 
-30
-31
+35
+36
 
 34
 
@@ -2383,7 +2395,7 @@ Art. 9331
 Abrogato dal n. IV 37 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
-Ordinanza 1 concernente la legge sul lavoro
+LF sul lavoro. O 1
 
 822.111
 
@@ -2394,11 +2406,11 @@ Art. 94
 
 (art. 83–91) entrano in vigore contemporaneamente alla legge federale del 24 marzo
 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di
-dati personali32.
+dati personali37.
 
-32
+37
 
-RU 2000 1891 1914. Questa L è entrata in vigore il 1° set. 2000.
+RU 2000 1891. Questa L è entrata in vigore il 1° set. 2000.
 
 35
 
@@ -2444,7 +2456,7 @@ interrompere;
 
 lavoro notturno e domenicale per l’esecuzione di esperimenti tecnici o scientifici di lunga durata;
 
-Ordinanza 1 concernente la legge sul lavoro
+LF sul lavoro. O 1
 
 822.111
 
