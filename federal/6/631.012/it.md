@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2014-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20140501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20140501-it-pdf-a.pdf"
+version: "2014-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20140601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20140601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° maggio 2014)
+del 4 aprile 2007 (Stato 1° giugno 2014)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -151,7 +151,7 @@ Nuovo testo giusta il n. 2 dell’all. 7 all’O del 26 ott. 2011 sulle importaz
 in vigore dal 1° gen. 2012 (RU 2011 5325).
 RS 916.01
 
-Agevolazioni doganali. O del DFF
+O sulle agevolazioni doganali
 
 631.012
 
@@ -295,7 +295,7 @@ Nuovo testo giusta il n. 2 dell’all. dell’all. 7 all’O del 26 ott. 2011 su
 agricole, vigore dal 1° gen. 2012 (RU 2011 5325).
 RS 916.01
 
-Agevolazioni doganali. O del DFF
+O sulle agevolazioni doganali
 
 631.012
 
@@ -466,7 +466,7 @@ la data di fabbricazione.
 Nuovo testo giusta il n. I dell’O del DFF del 17 lug. 2007, in vigore dal 1° lug. 2009
 (RU 2009 3731).
 
-Agevolazioni doganali. O del DFF
+O sulle agevolazioni doganali
 
 631.012
 
@@ -596,7 +596,7 @@ c.
 
 ogni irregolarità in correlazione con merci fruenti di agevolazioni doganali.
 
-Agevolazioni doganali. O del DFF
+O sulle agevolazioni doganali
 
 Art. 26
 
@@ -681,7 +681,7 @@ La presente ordinanza entra in vigore il 1° maggio 2007.
 
 631.012
 
-Agevolazioni doganali. O del DFF
+O sulle agevolazioni doganali
 
 Allegato 114
 (art. 3)
@@ -757,8 +757,8 @@ nov. 2012 (RU 2012 6799), dell’O del DFF del 9 nov. 2012 (RU 2012 6289), delle
 2013 (RU 2013 2801), dell’O del DFF dell’11 set. 2013 (RU 2013 3169), della DGD del
 27 set. 2013 (RU 2013 3259), del 28 ott. 2013 (RU 2013 3547), del 21 nov. 2013 (RU
 2013 4127), del 24 dic. 2013 (RU 2014 65), del 28 gen. 2014 (RU 2014 367), del
-26 feb. 2014 (RU 2014 563) e del 23 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014
-985).
+26 feb. 2014 (RU 2014 563), del 23 apr. 2014 (RU 2014 985) e del 23 mag. in vigore dal
+1° giu. 2014 (RU 2014 1331).
 RS 632.10 all.
 
 11
@@ -895,7 +895,7 @@ prodotti farmaceutici
 
 631.012
 
-Agevolazioni doganali. O del DFF
+O sulle agevolazioni doganali
 
 Voce di tariffa
 
@@ -1125,7 +1125,7 @@ grano duro precotto
 
 631.012
 
-Agevolazioni doganali. O del DFF
+O sulle agevolazioni doganali
 
 Voce di tariffa
 
@@ -1188,7 +1188,7 @@ Frumento (grano) tenero
 1005.
 1007
 
-1007
+1008
 
 99 29
 10 00
@@ -1198,7 +1198,7 @@ Frumento (grano) tenero
 90 29
 90 29
 
-90 29
+10 29
 
 Farro
 Segala da semina
@@ -1271,7 +1271,7 @@ Designazione della merce
 
 Impiego
 
-1007
+1008
 
 Grano saraceno
 
@@ -1313,15 +1313,15 @@ per l’alimentazione
 umana, senza residui
 per il foraggiamento
 
-1007
+1008
 
-1007
+1008
 
-1007
+1008
 
-1007
+1008
 
-1007
+1008
 
 1008.
 
@@ -1330,17 +1330,17 @@ per il foraggiamento
 1102.
 1103.
 
-90 29
+10 29
 
-90 29
+29 29
 
-90 29
+30 20
 
-90 29
+40 29
 
-90 29
+50 29
 
-90 29
+60 39
 
 90 27
 
@@ -1393,13 +1393,13 @@ esente
 
 1.50
 
-3.50
+5.––
 
-3.50
+5.––
 
-3.50
+5.––
 
-3.50
+5.––
 
 20.—
 20.—
@@ -1412,7 +1412,7 @@ esente
 
 631.012
 
-Agevolazioni doganali. O del DFF
+O sulle agevolazioni doganali
 
 Voce di tariffa
 
@@ -1557,8 +1557,7 @@ di frumento segalato o di triticale, mondati o perlati
 29 32 – – – di orzo
 29 99 – – – di altri cereali
 29 99 – – – di altri cereali
-30 89 – Germi di frumento, interi, schiacciati,
-in fiocchi o macinati
+30 89 – Germi di frumento, interi, schiacciati, in fiocchi o macinati
 
 18
 
@@ -1634,7 +1633,7 @@ sgrassatura parziale
 ––.20
 
 10.—
-8.40
+10.80
 
 10.—
 10.—
@@ -1643,7 +1642,7 @@ sgrassatura parziale
 
 631.012
 
-Agevolazioni doganali. O del DFF
+O sulle agevolazioni doganali
 
 Voce di tariffa
 
@@ -1911,7 +1910,7 @@ peso lordo
 
 631.012
 
-Agevolazioni doganali. O del DFF
+O sulle agevolazioni doganali
 
 Voce di tariffa
 
@@ -2090,7 +2089,7 @@ deodorizzazione)
 
 631.012
 
-Agevolazioni doganali. O del DFF
+O sulle agevolazioni doganali
 
 Voce di tariffa
 
@@ -2277,7 +2276,7 @@ deodorizzazione)
 
 631.012
 
-Agevolazioni doganali. O del DFF
+O sulle agevolazioni doganali
 
 Voce di tariffa
 
@@ -2448,7 +2447,7 @@ deodorizzazione)
 
 631.012
 
-Agevolazioni doganali. O del DFF
+O sulle agevolazioni doganali
 
 Voce di tariffa
 
@@ -2486,12 +2485,12 @@ della raffinazione:
 desacidificazione,
 decolorazione,
 deodorizzazione)
+per la fabbricazione
 1512.
 Frazioni dell’olio di girasole o di
-per la fabbricazione
 19 18 cartamo, non modificate chimicamente, di grassi o di oli
-aventi un punto di fusione più elevato
 commestibili
+aventi un punto di fusione più elevato
 di quello dell’olio di girasole o di
 cartamo, raffinati
 Osservazione:
@@ -2625,7 +2624,7 @@ peso lordo
 
 631.012
 
-Agevolazioni doganali. O del DFF
+O sulle agevolazioni doganali
 
 Voce di tariffa
 
@@ -2820,7 +2819,7 @@ deodorizzazione)
 
 631.012
 
-Agevolazioni doganali. O del DFF
+O sulle agevolazioni doganali
 
 Voce di tariffa
 
@@ -2963,8 +2962,7 @@ Merci nel traffico con la Comunità
 economica europea, con l’Associazione
 europea di libero scambio e con paesi
 che beneficiano di agevolazioni secondo l’ordinanza del 25 giugno 199516
-sulle
-aliquote di dazio per le merci nel
+sulle aliquote di dazio per le merci nel
 traffico con gli Stati con cui esistono
 accordi di libero scambio: fr. 4.80.
 2001.
@@ -2976,6 +2974,14 @@ Cetriolini, in recipienti
 2001.
 Peperoncini (capsicum annuum L.),
 90 98 in recipienti eccedenti 50 kg
+2002.
+Polpe, puré e concentrati di pomodori,
+90 10 in recipienti di più di 5 kg, il cui tenore
+in estratto secco è di 25 % in peso o
+più,
+composti di pomodori e acqua, con o
+senza aggiunta di sale o altre sostanze
+di conservazione o di condimento
 
 16
 
@@ -3004,14 +3010,15 @@ loro esteri e di acido
 gluconico
 
 –.10
+esente
 
 per la raffinazione
 
-7.10
+2.60
 
 per usi tecnici
 
-3.––
+2.40
 
 utilizzato come sostanza nutritiva per i batteri
 nell’ambito della
@@ -3021,7 +3028,7 @@ per la fabbricazione di
 corn flakes e prodotti
 simili
 
-––.40
+––.30
 
 per l’ulteriore
 lavorazione industriale
@@ -3029,35 +3036,30 @@ per l’ulteriore
 lavorazione industriale
 per l’ulteriore
 lavorazione industriale
+per l’ulteriore lavorazione e condizionamento in recipienti
+ermeticamente chiusi di
+5 kg o meno, nonché
+fabbricazione
+industriale di polvere di
+pomodoro
 
 3.—
-
-1.70
 
 6.—
 
 3.—
 3.—
+esente
 
 631.012
 
-Agevolazioni doganali. O del DFF
+O sulle agevolazioni doganali
 
 Voce di tariffa
 
+2002.
+
 Designazione della merce
-
-2002.
-
-Polpe, puré e concentrati di pomodori,
-90 10 in recipienti di più di 5 kg, il cui tenore
-in estratto secco è di 25 % in peso o
-più,
-composti di pomodori e acqua, con o
-senza aggiunta di sale o altre sostanze
-di conservazione o di condimento
-
-2002.
 
 Polpe di pomodori, il cui tenore in
 90 10 estratto secco è di 7 a 10 % in peso
@@ -3098,8 +3100,8 @@ Aloe vera
 
 Patate dolci, tagliate, imbianchite in
 99 99 acqua bollente, immerse in una soluzione zuccherina e congelate
-2009.
 Succhi d’uva, non concentrati, non
+2009.
 61 11 fermentati, senza aggiunta di alcole,
 in recipienti di capacità eccedente 3 l
 
@@ -3108,6 +3110,11 @@ in recipienti di capacità eccedente 3 l
 Altri succhi di frutta diversa dalla
 81 10 frutta tropicale, senza aggiunta di
 89 89 zuccheri o di altri dolcificanti
+2009.
+Succhi di frutta tropicali, senza aggiun89 81 ta di zuccheri o di altri dolcificanti
+2102.
+Sospensioni di lievito «Metiozim»
+10 99
 
 Impiego
 
@@ -3116,12 +3123,6 @@ favore
 Fr. / 100 kg
 peso lordo
 
-per l’ulteriore lavorazione e condizionamento in recipienti
-ermeticamente chiusi di
-5 kg o meno, nonché
-fabbricazione
-industriale di polvere di
-pomodoro
 per la fabbricazione di
 salse pronte per il
 consumo
@@ -3158,10 +3159,13 @@ di frutta
 per la fabbricazione di
 prodotti della voce di
 tariffa 2007
+per l’ulteriore lavorazione industriale
+per l’estrazione della
+materia farmaceutica
+di base «S-adenosil-Lmetionina (SAMe)»
 
 15.—
 
-esente
 4.50
 
 3.—
@@ -3170,6 +3174,8 @@ esente
 ––.10
 
 —.10
+—.10
+1.—
 
 33
 
@@ -3177,26 +3183,20 @@ esente
 
 Voce di tariffa
 
+2102.
+
+2103.
+2103.
+
+2106.
+2106.
+2106.
+
+2106.
+
 Ordinamento generale delle dogane
 
 Designazione della merce
-
-2009.
-
-Succhi di frutta tropicali, senza aggiun89 81 ta di zuccheri o di altri dolcificanti
-2102.
-Sospensioni di lievito «Metiozim»
-10 99
-2102.
-
-2103.
-2103.
-
-2106.
-2106.
-2106.
-
-2106.
 
 Lieviti della cantina di fermentazione,
 10 99 con un tenore in estratto secco
@@ -3247,14 +3247,20 @@ Alcole etilico non denaturato con titolo
 90 10 alcolometrico volumico inferiore a
 80 % vol
 
+2302.
+2302.
+
 34
+
+30 10
+
+Crusche di frumento
+
+Crusche di malto di frumento
+30 10 aromatizzate
 
 Impiego
 
-per l’ulteriore lavorazione industriale
-per l’estrazione della
-materia farmaceutica
-di base «S-adenosil-Lmetionina (SAMe)»
 per l’ulteriore lavorazione per l’ottenimento
 diestratti, polvere e
 fiocchi per l’industria
@@ -3294,14 +3300,16 @@ all’alcosuisse, centro
 di profitti della Regia
 federale degli alcool,
 per scorte obbligatorie
+per usi dietetici per
+l’alimentazione umana
+per usi come prodotto
+ausiliario per la
+preparazione del pane
 
 Dazio di
 favore
 Fr. / 100 kg
 peso lordo
-
-—.10
-1.—
 
 1.—
 
@@ -3322,39 +3330,16 @@ peso lordo
 
 15.—
 
+70.—
+70.—
+
 631.012
 
-Agevolazioni doganali. O del DFF
+O sulle agevolazioni doganali
 
 Voce di tariffa
 
 Designazione della merce
-
-Impiego
-
-2302.
-
-Crusche di frumento
-
-per usi dietetici per
-l’alimentazione umana
-per usi come prodotto
-ausiliario per la
-preparazione del pane
-per usi come ausiliare
-tecnologico per alimenti per animali della
-specie bovina, bovina,
-caprina, suina ed
-equina nonché per
-conigli e volatili da
-cortile
-
-2302.
-
-30 10
-
-Crusche di malto di frumento
-30 10 aromatizzate
 
 2309.
 
@@ -3386,12 +3371,12 @@ Preparazioni a base di caolino
 3906.
 Copolimero aggiunto di acrilonitrile90 90 metacrilato su elastomero di
 butadine/acrilonitrile
-Massa fibrosa costituita da fibrille
 3920.
+Massa fibrosa costituita da fibrille
 10 00 di polietilene, sotto forma di lastre
 rettangolari inzuppate d’acqua
-Altre lastre, altri fogli e pellicole di
 3920.
+Altre lastre, altri fogli e pellicole di
 10 00/ materie plastiche non alveolari, diversi
 73 00 da quelli di fibra vulcanizzata, non
 79 90/ rinforzati né stratificati, né parimenti
@@ -3399,10 +3384,28 @@ Altre lastre, altri fogli e pellicole di
 
 4104.
 4105.
+4106.
 
 Cuoi umidi sottoposti a preconciatura,
 11 00 d’un tenore in acqua superiore al 50 %
 19 00 in peso
+
+Impiego
+
+Dazio di
+favore
+Fr. / 100 kg
+peso lordo
+
+per usi come ausiliare
+tecnologico per alimenti per animali della
+specie bovina, bovina,
+caprina, suina ed
+equina nonché per
+conigli e volatili da
+cortile
+
+esente
 
 per usi come solvente,
 per la raffinazione e
@@ -3416,15 +3419,6 @@ detta «autocopiante»
 per l’ulteriore lavorazione
 per la fabbricazione di
 fogli d’imballaggio
-
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
-
-70.—
-70.—
-esente
 
 1.50
 ––.10
@@ -3454,6 +3448,10 @@ per la concia
 —.30
 
 10 00
+21 00
+31 00
+40 00
+91 00
 
 35
 
@@ -3461,11 +3459,11 @@ per la concia
 
 Voce di tariffa
 
-4106.
-
 Ordinamento generale delle dogane
 
 Designazione della merce
+
+4703.
 
 Paste chimiche di legno, al solfato,
 11 00 diverse da quelle per dissoluzione
@@ -3494,7 +3492,7 @@ al capitolo 48
 4804.
 Carta e cartone Kraft
 11 00
-
+4804.
 4804.
 
 19 00
@@ -3516,24 +3514,18 @@ procedimento chimico al solfato o alla
 soda, di peso per m2 superiore a 115 g e
 con resistenza minima alla rottura
 (metodo Mullen) di 393 kPa
+4810.
+Cartone di cellulosa, in rotoli
+13 10 di peso eccedente 150 g per m2
 
 36
+
+Impiego
 
 Dazio di
 favore
 Fr. / 100 kg
 peso lordo
-
-21 00
-31 00
-40 00
-91 00
-
-4703.
-
-4804.
-
-Impiego
 
 per la fabbricazione di
 carte e cartoni, pannolini e simili
@@ -3572,6 +3564,13 @@ o di display
 
 ––.10
 
+per la fabbricazione di
+ritagli d’imballaggi per
+sigarette, cosiddetti
+«hinge lid (HL)»
+
+6.—
+
 —.10
 
 ––.10
@@ -3579,27 +3578,21 @@ o di display
 
 631.012
 
-Agevolazioni doganali. O del DFF
+O sulle agevolazioni doganali
 
 Voce di tariffa
 
+4810.
+
+4810.
+
 Designazione della merce
-
-4810.
-
-Cartone di cellulosa, in rotoli
-13 10 di peso eccedente 150 g per m2
-
-4810.
 
 Carta, liscia non stampata, imbianchita,
 13 10 senza fibre approntate meccanicamente,
 14 10 ricoperta su una faccia con caolino, in
 19 00 rotoli o in fogli, di peso eccedente
 150 g per m2
-
-4810.
-
 39 10
 
 Cartone Kraft, patinato su una faccia
@@ -3641,10 +3634,6 @@ Filati di cotone, contenenti, in peso,
 
 Impiego
 
-per la fabbricazione di
-ritagli d’imballaggi per
-sigarette, cosiddetti
-«hinge lid (HL)»
 ricopertura di lastre di
 polistirolo spongioso
 utilizzate per la fabbricazione di display o
@@ -3658,8 +3647,6 @@ Dazio di
 favore
 Fr. / 100 kg
 peso lordo
-
-6.—
 
 6.—
 
@@ -3836,7 +3823,7 @@ ricami industriali
 
 631.012
 
-Agevolazioni doganali. O del DFF
+O sulle agevolazioni doganali
 
 Voce di tariffa
 
@@ -4092,7 +4079,7 @@ della voce di tariffa
 
 631.012
 
-Agevolazioni doganali. O del DFF
+O sulle agevolazioni doganali
 
 Voce di tariffa
 
@@ -4301,7 +4288,7 @@ ospedali e nelle cliniche
 
 631.012
 
-Agevolazioni doganali. O del DFF
+O sulle agevolazioni doganali
 
 Voce di tariffa
 
@@ -4527,7 +4514,7 @@ Impiego
 
 631.012
 
-Agevolazioni doganali. O del DFF
+O sulle agevolazioni doganali
 
 Allegato 2
 (art. 8 cpv. 1 e 17 cpv. 3)
