@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/58"
 title: "Ordonnance du DFF du 9 janvier 2012 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2014-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20140501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20140501-fr-pdf-a.pdf"
+version: "2014-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20140601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20140601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 9 janvier 2012 (Etat le 1er mai 2014)
+du 9 janvier 2012 (Etat le 1er juin 2014)
 
 Le Département fédéral des finances (DFF),
 vu les art. 6, al. 2 à 4, et 7, al. 1, de l’ordonnance du 23 novembre 2011
@@ -141,40 +141,49 @@ Facteur de
 réduction
 en %
 
-38.40
-193.45
-650.60
+Différence
+de prix
+après réduction
 
-10
-10
-10
+Différence
+de prix maximale
+selon prot. n° 26
+
+Différence de prix
+déterminante Suisse – UE
+fr./100 kg c
+
+59.30
+207.05
+656.55
+
+20
+20
+20
+
+47.45
+165.65
+525.25
+
+19.95
+170.25
+546.80
+
+19.95
+165.65
+525.25
 
 Différence
 de prix
 après réduction
 
 Différence de prix
-déterminante Suisse – UE
+déterminante
+Suisse – autres pays
 fr./100 kg c
-
-Différence
-de prix maximale
-selon prot. n° 26
 
  
 UE
-
-34.55
-174.10
-585.55
-
-19.95
-170.25
-546.80
-
-19.95
-170.25
-546.80
 
 2.2 Exportations vers d’autres pays
 Sigle
@@ -184,6 +193,7 @@ VMP
 BUT
 
 4
+
 5
 6
 
@@ -198,26 +208,17 @@ Facteur de
 réduction
 en %
 
-30.45
-202.45
-675.25
+54.90
+238.95
+684.10
 
-10
-10
-10
+20
+20
+20
 
-Différence
-de prix
-après réduction
-
-27.40
-182.20
-607.75
-
-Différence de prix
-déterminante
-Suisse – autres pays
-fr./100 kg c
+43.90
+191.15
+547.30
 
 
 
@@ -225,12 +226,13 @@ monde
 
 
 
-27.40
-182.20
-607.75
+43.90
+191.15
+547.30
 
-Nouvelle teneur selon le ch. I de l’O du DFF du 2 juin 2014, en vigueur depuis le
-1er mai 2014 (RO 2014 1395).
+Nouvelle teneur selon le ch. I de l’O du DFF du 2 juin 2014 (RO 2014 1395). Mise à jour
+selon le ch. I de l’O du DFF du 4 juin 2014, en vigueur depuis le 1er juin 2014
+(RO 2014 1401).
 RS 632.10, annexe
 Prot. no 2 du 22 juillet 1972 concernant certains produits agricoles transformés
 (RS 0.632.401.2).
@@ -246,25 +248,110 @@ graisse du lait en relation avec la protéine du lait est inférieur à 1,04:
 Taux en fr.
 par 100 kg
 
+cUE  b
+VMP
+
+Taux graisse du lait UE =
+
+VMP
+
+a
+
+MMP
+
+MMP
+
+VMP
+
+cUE  a
+
+MMP
+
+ cUE  a
+
+VMP
+
+a
+
+MMP
+
+MMP
+
+a
+
+VMP
+
+VMP
+
+b
+
 =
 
-604.70
+586.80
 
 =
 
-52.10
+52.30
+
+ b MMP  a MMP  b VMP
+
+VMP
+
+Taux protéine du lait UE =
+
+ cUE  b
+MMP
+
+b
 
 3.2 Exportations vers d’autres pays, sous réserve de l’art. 2, al. 2
 Taux en fr.
 par 100 kg
 
+c monde  b
+VMP
+
+Taux graisse du lait monde =
+
+a
+
+VMP
+
+c monde  a
+b
+
+VMP
+
+ c monde  b
+MMP
+
+VMP
+
+ b MMP  a MMP  b VMP
+
+VMP
+
+Taux protéine du lait monde =
+
+MMP
+
+ cmonde  a
+
+MMP
+
+MMP
+
 =
 
-629.90
+617.80
 
 =
 
-73.70
+122.00
+
+VMP
+
+ a MMP  b MMP  a VMP
 
 4. Les taux suivants sont applicables aux produits de base dont le rapport de la
 graisse du lait en relation avec la protéine du lait est égal ou supérieur à 1,04:
@@ -272,13 +359,49 @@ graisse du lait en relation avec la protéine du lait est égal ou supérieur à
 Taux en fr.
 par 100 kg
 
+c UE  b
+BUT
+
+Taux graisse du lait UE =
+
+a
+
+BUT
+
+b
+
+BUT
+
+ c UE  b
+VMP
+
+BUT
+
+ b VMP  a VMP  b BUT
+
+c UE  a
+BUT
+
+Taux protéine du lait UE =
+
+VMP
+
+VMP
+
+ c UE  a
+VMP
+
 =
 
-667.00
+640.60
 
 =
 
-–12.70
+–3.60
+
+BUT
+
+ a VMP  b VMP  a BUT
 
 3
 
@@ -290,13 +413,49 @@ Tarifs douaniers
 Taux en fr.
 par 100 kg
 
+c monde  b
+BUT
+
+Taux graisse du lait monde =
+
+a
+
+BUT
+
+Taux protéine du lait monde =
+
+b
+
+BUT
+
+ c monde  b
+VMP
+
+BUT
+
+ b VMP  a VMP  b BUT
+
+c monde  a
+BUT
+
+VMP
+
+VMP
+
+ c monde  a
+VMP
+
 =
 
-741.70
+666.60
 
 =
 
-–42.50
+71.40
+
+BUT
+
+ a VMP  b VMP  a BUT
 
 5. En dérogation aux ch. 3 et 4, les taux suivants sont valables pour les matières de
 base du lait ci-après, pour autant que le produit agricole transformé présente une
@@ -315,7 +474,7 @@ fabrication de glaces comestibles
 Crème fraîche, sauf celle pour la
 fabrication de glaces comestibles
 
-18 fr. 90 par 100 kg de matière
+16 fr. 80 par 100 kg de matière
 de base
 Réduction de 15 % des taux
 selon ch. 3 et 4
@@ -368,24 +527,24 @@ les Etats membres de l’UE
 Pour les exportations
 vers les autres pays
 
-37.85a
-37.85a
-37.85a
-37.85a
-37.85a
-37.85a
-37.85a
-37.85a
+36.85a
+36.85a
+36.85a
+36.85a
+36.85a
+36.85a
+36.85a
+36.85a
 23.05c
 
-37.50b
-37.50b
-37.50b
-37.50b
-37.50b
-37.50b
-37.50b
-37.50b
+36.45b
+36.45b
+36.45b
+36.45b
+36.45b
+36.45b
+36.45b
+36.45b
 23.05c
 
 Le taux des contributions à l’exportation se calcule sur la base de la
