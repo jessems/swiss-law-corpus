@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 23.03"
 title: "Règlement sur l'organisation et la gouvernance des systèmes d'information et de communication"
 lang: "fr"
-version: "2013-07-03"
-source: "https://www.lexfind.ch/tolv/179938/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/179939/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31883"
 format: "pdf"
 ---
@@ -138,8 +138,8 @@ a) prend, conjointement avec les maîtres de fichiers, toutes les mesures approp
 2° appliquer les dispositions de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001 (ci-après : la loi sur
 l’information);
 b) sépare, au sein de son organisation, les tâches normatives et de contrôle de la sécurité de l’information, de celles liées à sa mise en œuvre opérationnelle.
-2 Seules la Cour des comptes, l’inspection cantonale des finances et la direction générale disposent de l’autorité pour réaliser ou mandater des audits relativement à la sécurité de
-l’information.
+2 Seuls la Cour des comptes, le service d'audit interne de l'Etat de Genève et la direction générale disposent de l’autorité pour réaliser ou mandater des audits relativement à la sécurité
+de l’information.(1)
 Art. 9 Mandats externes et sous-traitance
 1 La direction générale peut fournir des services à des bénéficiaires extérieurs à l’administration cantonale, au travers de conventions prévoyant son indemnisation sous la forme
 financière ou sous la forme de subvention pour prestations en nature (subvention non monétaire), conformément à la loi sur les indemnités et les aides financières, du 15 décembre
@@ -211,7 +211,8 @@ l’application de la loi sur l’information,
 collaboration avec la direction générale;
 b) de communiquer à la direction générale :
 1° la définition des besoins du département en matière de sécurité de l’information, sur la base d’une analyse des risques,
-2° les failles et faiblesses en matière de sécurité de l’information constatées dans son département, en particulier lors des audits de l’inspection cantonale des finances;
+2° les failles et faiblesses en matière de sécurité de l’information constatées dans son département, en particulier lors des audits du service d'audit interne de l'Etat de
+Genève;(1)
 c) de collaborer avec la direction générale et l’ensemble des parties prenantes pour que les mesures correctrices soient apportées, en tenant compte des risques encourus;
 d) de contribuer à l’organisation des audits en matière de sécurité de l’information menés par la direction générale.
 3 Le responsable départemental de la sécurité de l’information est en principe rattaché à l’office départemental responsable de l’organisation de l’information.
@@ -292,8 +293,8 @@ Art. 19 Rapport annuel d’activité
 La commission établit chaque année un rapport d’activité à l’attention du Conseil d’Etat.
 
 Section 5 Collège spécialisé des systèmes d’information
-Art. 20 Mission
 
+Art. 20 Mission
 Le collège spécialisé a pour mission :
 a) d’être la principale plate-forme d’échange de concertation, d’information et de collaboration entre la direction générale et les départements, afin notamment de contribuer à :
 1° la cohérence des systèmes d’information et de communication de l’administration cantonale,
@@ -465,10 +466,17 @@ B 4 23.03
 
 R sur l'organisation et la gouvernance des systèmes d'information et de communication
 
-Modification : néant
-
 Date d'adoption
-26.06.2013
 
 Entrée en vigueur
+
+26.06.2013
+
 03.07.2013
+
+28.05.2014
+
+01.06.2014
+
+Modifications :
+1. n.t. : 8/2, 12/2b 2°
