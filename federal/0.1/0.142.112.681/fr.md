@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/243"
 title: "Accord du 21 juin 1999 entre la Confédération suisse d'une part, et la Communauté européenne et ses États membres, d'autre part, sur la libre circulation des personnes (avec annexes, prot. et acte final)"
 short: "ALCP"
 lang: "fr"
-version: "2013-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20130901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20130901-fr-pdf-a.pdf"
+version: "2014-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20140601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20140601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 8 octobre 19991
 Instrument de ratification suisse déposé le 16 octobre 2000
 Entré en vigueur le 1er juin 2002
 
-(Etat le 1er septembre 2013)
+(Etat le 1er juin 2014)
 
 La Confédération suisse,
 d’une part,
@@ -60,7 +60,7 @@ FF 2008 1927).
 
 0.142.112.681
 
-Amitié. Etablissement et séjour
+Migration
 
 I. Dispositions de base
 Art. 1
@@ -197,7 +197,7 @@ d’un titre de séjour temporaire en titre durable.
 0.142.112.681
 Art. 8
 
-Amitié. Etablissement et séjour
+Migration
 
 Coordination des systèmes de sécurité sociale
 
@@ -304,7 +304,7 @@ vigueur depuis le 1er juin 2009 (RO 2009 2421 2411, 2012 4479; FF 2008 1927).
 
 0.142.112.681
 
-Amitié. Etablissement et séjour
+Migration
 
 notification, la période transitoire prend fin au terme de la période de deux ans visée
 à l’al. 1. 6
@@ -339,8 +339,8 @@ services libéralisés par un accord spécifique relatif à la prestation de ser
 les parties contractantes (y inclus l’accord sur certains aspects relatifs aux marchés
 publics pour autant qu’il couvre la prestation de services) ne sont pas soumis au
 contrôle de la priorité du travailleur intégré dans le marché régulier du travail. Pour
-la même période, des conditions de qualification peuvent être maintenues, pour des
 6
+
 7
 
 8
@@ -348,7 +348,8 @@ la même période, des conditions de qualification peuvent être maintenues, pou
 6
 
 Mesures prorogées jusqu’au 31 mai 2014 par notification de la Suisse du 27 mai 2011
-(RO 2011 4127).
+(RO 2011 4127) et jusqu’au 31 mai 2016 par notification de la Suisse du 28 mai 2014
+(RO 2014 1893).
 Introduit par l’art. 2 let. b du Prot. du 26 oct. 2004 relatif à l’extension de l’Ac. sur la
 libre circulation des personnes aux nouveaux Etats membres de la CE, approuvé par
 l’Ass. féd. le 17 déc. 2004, en vigueur depuis le 1er avril 2006 (RO 2006 995 979;
@@ -362,6 +363,7 @@ Libre circulation des personnes. Ac. avec la CE
 
 0.142.112.681
 
+la même période, des conditions de qualification peuvent être maintenues, pour des
 titres de séjour d’une durée inférieure à quatre mois9 et pour les personnes prestataires de services dans les quatre secteurs susmentionnés, visés à l’art. 5, par. 1, de
 l’accord.
 Avant le 31 mai 2007, le Comité mixte examine le fonctionnement des mesures transitoires prévues dans le présent paragraphe sur la base d’un rapport élaboré par chacune des parties contractantes qui les applique. A l’issue de cet examen, et au plus
@@ -389,8 +391,8 @@ les parties contractantes (y compris l’accord sur certains aspects relatifs au
 publics dans la mesure où il couvre la prestation de services) ne sont pas soumis au
 contrôle de la priorité du travailleur intégré dans le marché régulier du travail. Pour
 la même période, des conditions de qualification peuvent être maintenues pour les
-titres de séjour d’une durée inférieure à quatre mois13 et pour les personnes prestataires de services, visées à l’art. 5, par. 1, du présent accord, dans les quatre secteurs
-susmentionnés.
+titres de séjour d’une durée inférieure à quatre mois13 et pour les personnes prestatai-
+
 9
 10
 11
@@ -415,8 +417,10 @@ contingents mentionnés au par. 3b même pour une durée inférieure à quatre m
 
 0.142.112.681
 
-Amitié. Etablissement et séjour
+Migration
 
+res de services, visées à l’art. 5, par. 1, du présent accord, dans les quatre secteurs
+susmentionnés.
 Dans les deux ans à compter de l’entrée en vigueur du protocole au présent accord
 concernant la participation, en tant que parties contractantes, de la République de
 Bulgarie et de la Roumanie, le Comité mixte examine le fonctionnement des mesures transitoires prévues au présent paragraphe sur la base d’un rapport établi par
@@ -565,7 +569,7 @@ entre la Suisse et les nouveaux États membres.
 
 0.142.112.681
 
-Amitié. Etablissement et séjour
+Migration
 
 Nonobstant les dispositions de l’alinéa précédent, le nombre de nouveaux titres de
 séjour délivrés à des travailleurs salariés ou indépendants de la Communauté européenne ne peut pas être limité à moins de 15 000 par année pour les nouveaux titres
@@ -697,7 +701,7 @@ FF 2004 5523 6187).
 
 0.142.112.681
 
-Amitié. Etablissement et séjour
+Migration
 
 à un an ont automatiquement droit à la prolongation de leur titre de séjour; ces travailleurs salariés et indépendants auront en conséquence à partir de l’entrée en
 vigueur de l’accord les droits liés à la libre circulation des personnes établis dans les
@@ -789,7 +793,7 @@ contient les déclarations.
 0.142.112.681
 Art. 16
 
-Amitié. Etablissement et séjour
+Migration
 
 Référence au droit communautaire
 
@@ -891,7 +895,7 @@ les conditions prévues par ledit traité.
 0.142.112.681
 Art. 25
 
-Amitié. Etablissement et séjour
+Migration
 
 Entrée en vigueur et durée
 
@@ -1011,7 +1015,7 @@ adhésion à l’UE), approuvé par l’Ass. féd. le 13 juin 2008, en vigueur d
 
 0.142.112.681
 
-Amitié. Etablissement et séjour
+Migration
 
 Les ressortissants des parties contractantes ont aussi le droit de se rendre dans une
 autre partie contractante ou d’y rester après la fin d’un emploi d’une durée inférieure
@@ -1121,7 +1125,7 @@ Telles qu’en vigueur à la date de la signature de l’Ac.
 
 0.142.112.681
 
-Amitié. Etablissement et séjour
+Migration
 
 II. Travailleurs salariés
 Art. 6
@@ -1215,7 +1219,7 @@ dans l’entreprise.
 
 0.142.112.681
 
-Amitié. Etablissement et séjour
+Migration
 
 Ces dispositions ne portent pas atteinte aux législations ou réglementations qui, dans
 l’Etat d’accueil, accordent des droits plus étendus aux travailleurs salariés en provenance de l’autre partie contractante.
@@ -1316,7 +1320,7 @@ mutandis, aux indépendants visés dans le présent chapitre.
 0.142.112.681
 Art. 16
 
-Amitié. Etablissement et séjour
+Migration
 
 Exercice de la puissance publique
 
@@ -1419,7 +1423,7 @@ Telle qu’en vigueur à la date de la signature de l’Ac.
 
 0.142.112.681
 
-Amitié. Etablissement et séjour
+Migration
 
 (4) Les dispositions des art. 17, point a), et 19 de la présente annexe ne préjugent
 pas de l’applicabilité des dispositions législatives, réglementaires et administratives
@@ -1517,7 +1521,7 @@ secondaires, à la fin de la présente annexe et celles de l’annexe 1 du Prot.
 
 0.142.112.681
 
-Amitié. Etablissement et séjour
+Migration
 
 risé à acquérir une résidence secondaire ou un logement de vacances. Pour cette
 catégorie de ressortissants, le présent accord n’affecte pas les règles en vigueur concernant le placement pur de capitaux et le commerce de terrains non bâtis et de
@@ -1615,7 +1619,7 @@ zones frontalières de la Suisse ou des ses Etats limitrophes.
 0.142.112.681
 Art. 31
 
-Amitié. Etablissement et séjour
+Migration
 
 Réglementation du séjour des indépendants
 
@@ -1712,10 +1716,11 @@ perturbations graves ou de menace de perturbations graves du marché immobilier
 
 0.142.112.681
 
-Amitié. Etablissement et séjour
+Migration
 
 agricole de la République tchèque, le Comité mixte, à la demande de la République
 tchèque, peut décider de proroger la période de transition de trois ans au maximum.
+
 2. Estonie
 a. L’Estonie peut maintenir en vigueur pendant sept ans à compter de son adhésion
 à l’UE sa législation en vigueur à la date de signature du présent protocole concernant l’acquisition de terres agricoles et de forêts par des ressortissants suisses et par
@@ -1737,6 +1742,7 @@ d. S’il existe, à l’expiration de la période de transition, des indices su
 perturbations graves ou de menace de perturbations graves du marché immobilier
 agricole estonien, le Comité mixte, à la demande de la République d’Estonie, peut
 décider de proroger la période transitoire de trois ans au maximum.
+
 3. Chypre
 Chypre peut maintenir en vigueur pendant cinq ans à compter de son adhésion à
 l’UE sa législation en vigueur au 31 décembre 2000 concernant l’acquisition de
@@ -1777,6 +1783,7 @@ pas leur siège statuaire, leur administration centrale ou leur établissement p
 Chypre ne peuvent acquérir des immeubles pour les utiliser comme résidence
 secondaire sans l’autorisation préalable du Conseil des ministres, qui a délégué son
 autorité aux officiers de district, comme indiqué ci-dessus.
+
 4. Lettonie
 a. La Lettonie peut maintenir en vigueur pendant sept ans à compter de son adhésion à l’UE les règles prévues dans sa législation modifiant la loi sur la privatisation
 des terres agricoles (en vigueur depuis le 14 avril 2003) concernant l’acquisition de
@@ -1790,6 +1797,7 @@ la Commission soumet un rapport au Comité mixte. Le Comité mixte peut décider
 de raccourcir ou de clôturer la période transitoire prévue au point a.
 c. S’il existe, à l’expiration de la période transitoire, des indices suffisants de perturbations graves ou de menace de perturbations graves du marché immobilier agricole letton, le Comité mixte, à la demande de la Lettonie, peut décider de proroger la
 période transitoire de trois ans au maximum.
+
 5. Lituanie
 a. La Lituanie peut maintenir en vigueur pendant sept ans à compter de son adhésion à l’UE sa législation en vigueur à la date de signature du présent protocole
 concernant l’acquisition de terres agricoles et de forêts par des ressortissants suisses
@@ -1803,7 +1811,7 @@ ressortissants et personnes morales suisses, ainsi que les organisations suisses
 
 0.142.112.681
 
-Amitié. Etablissement et séjour
+Migration
 
 personnalité juridique mais dotées de la capacité civile prévue par la législation
 suisse, ne peuvent acquérir des terres agricoles ni des forêts avant la fin de la période
@@ -1817,6 +1825,7 @@ la Commission soumet un rapport au Comité mixte. Le Comité mixte peut décider
 de raccourcir ou de clôturer la période transitoire prévue au point a.
 d. S’il existe, à l’expiration de la période transitoire, des indices suffisants de perturbations graves ou de menace de perturbations graves du marché immobilier agricole lituanien, le Comité mixte, à la demande de la République de Lituanie, peut
 décider de proroger la période transitoire de trois ans au maximum.
+
 6. Hongrie
 a. La Hongrie peut maintenir en vigueur pendant cinq ans à compter de son adhésion à l’UE les dispositions de sa loi LV de 1994 sur les terres agricoles concernant
 l’acquisition de résidences secondaires.
@@ -1848,6 +1857,7 @@ des critères transparents, objectifs, stables et publics. Ces critères sont ap
 manière non discriminatoire.
 g. S’il existe, à l’expiration de la période transitoire, des indices suffisants de perturbations graves ou de menace de perturbations graves du marché immobilier agricole hongrois, le Comité mixte, à la demande de la République de Hongrie, peut
 décider de proroger la période transitoire de trois ans au maximum.
+
 7. Malte
 Les acquisitions d’immeubles dans les îles maltaises sont régies par la loi sur la propriété immobilière (acquisitions par des non-résidents) (Cap. 246 de la législation
 maltaise). Cette loi dispose ce qui suit:
@@ -1888,7 +1898,7 @@ celles auxquelles sont soumis les ressortissants de la République de Pologne.
 
 0.142.112.681
 
-Amitié. Etablissement et séjour
+Migration
 
 c. La Pologne peut maintenir en vigueur pendant douze ans à compter de son adhésion à l’UE sa législation concernant l’acquisition de terres agricoles et de forêts. Un
 ressortissant suisse ou une personne morale constituée conformément à la législation
@@ -1921,6 +1931,7 @@ f. Pendant la période transitoire, la Pologne applique une procédure d’autor
 prévue par la loi qui assure que l’octroi de l’autorisation pour l’acquisition
 d’immeubles en Pologne est fondé sur des critères transparents, objectifs, stables et
 publics. Ces critères sont appliqués de manière non discriminatoire.
+
 9. Slovénie
 a. Si, jusqu’à la fin d’une période de sept ans maximum après l’adhésion de la Slovénie à l’UE, des difficultés surviennent, qui sont graves et qui menacent de persister sur le marché immobilier ou qui pourraient entraîner une grave détérioration du
 marché immobilier d’une région donnée, la Slovénie peut demander l’autorisation de
@@ -1941,6 +1952,7 @@ parties concernées.
 d. Les mesures autorisées en vertu du point b peuvent déroger aux règles du présent
 accord dans la mesure et pour la durée strictement nécessaires pour atteindre les
 objectifs visés au point a.
+
 10. Slovaquie
 a. La Slovaquie peut maintenir en vigueur pendant sept ans à compter de son adhésion à l’UE sa législation concernant l’acquisition de terres agricoles et de forêts par
 des non-résidents. Selon cette législation, un non-résident peut acquérir des droits de
@@ -1968,7 +1980,7 @@ proroger la période transitoire de trois ans au maximum.
 
 0.142.112.681
 
-Amitié. Etablissement et séjour
+Migration
 
 Annexe II42
 
@@ -2062,6 +2074,8 @@ b)
 
 En ce qui concerne la convention d’assurance chômage du 20 octobre
 198248, modifiée par le protocole additionnel du 22 décembre 199249:
+i) En application de l’art. 8, par. 5, l’Allemagne (commune de Büsingen)
+participe, à hauteur du montant de la contribution cantonale selon le
 
 JO L 166 du 30.4.2004, p. 1; RS 0.831.109.268.1.
 JO L 284 du 30.10.2009, p. 43.
@@ -2074,14 +2088,10 @@ RS 0.837.913.61
 39
 
 0.142.112.681
-i)
 
-Amitié. Etablissement et séjour
+Migration
 
-En application de l’art. 8, par. 5, l’Allemagne (commune de Büsingen)
-participe, à hauteur du montant de la contribution cantonale selon le
 droit suisse, au coût des places effectives de mesures relatives au marché du travail occupées par des travailleurs soumis à cette disposition.
-
 Espagne-Suisse
 Le point 17 du protocole final de la convention de sécurité sociale du 13 octobre
 196950, modifiée par la convention complémentaire du 11 juin 198251; les personnes
@@ -2105,6 +2115,9 @@ prévoyance professionnelle (loi fédérale sur la prévoyance professionnelle v
 survivants et invalidité).»;
 g) A l’annexe IX, partie II, le texte suivant est ajouté:
 «Suisse
+Les rentes de survivants et d’invalidité au titre du régime obligatoire de prévoyance
+professionnelle (loi fédérale sur la prévoyance professionnelle vieillesse, survivants
+et invalidité).»;
 
 50
 51
@@ -2128,9 +2141,6 @@ Libre circulation des personnes. Ac. avec la CE
 
 0.142.112.681
 
-Les rentes de survivants et d’invalidité au titre du régime obligatoire de prévoyance
-professionnelle (loi fédérale sur la prévoyance professionnelle vieillesse, survivants
-et invalidité).»;
 h) A l’annexe X, le texte suivant est ajouté:
 «Suisse
 1. Les prestations complémentaires (Loi fédérale sur les prestations complémentaires du 19 mars 1965) et les prestations similaires prévues par les législations cantonales.
@@ -2167,17 +2177,15 @@ Les dispositions juridiques suisses régissant l’assurance-maladie obligatoire
 s’appliquent aux personnes suivantes qui ne résident pas en Suisse:
 i) les personnes soumises aux dispositions juridiques suisses en vertu du
 titre II du règlement;
+ii) les personnes pour lesquelles la Suisse assumera la charge des prestations en vertu des art. 24, 25 et 26 du règlement;
+iii) les personnes au bénéfice de prestations de l’assurance chômage suisse;
 
 41
 
 0.142.112.681
 
-Amitié. Etablissement et séjour
+Migration
 
-ii)
-
-les personnes pour lesquelles la Suisse assumera la charge des prestations en vertu des art. 24, 25 et 26 du règlement;
-iii) les personnes au bénéfice de prestations de l’assurance chômage suisse;
 iv) les membres de la famille des personnes visées aux points i) et iii) ou
 d’un travailleur salarié ou non salarié résidant en Suisse qui est assuré
 au titre du régime d’assurance maladie suisse, sauf si ces membres de la
@@ -2217,14 +2225,15 @@ chemin du travail ou de maladie professionnelle, même s’il existe un droit à
 couvertes par une assurance obligatoire dans leur Etat de résidence en vertu du point
 3, let. b), ainsi que les membres de leur famille, bénéficient des dispositions de l’art.
 19 du règlement pendant leur séjour en Suisse.
+6. Aux fins de l’application des art. 18, 19, 20 et 27 du règlement en Suisse,
+l’assureur compétent prend en charge la totalité des coûts facturés.
+
 42
 
 Libre circulation des personnes. Ac. avec la CE
 
 0.142.112.681
 
-6. Aux fins de l’application des art. 18, 19, 20 et 27 du règlement en Suisse,
-l’assureur compétent prend en charge la totalité des coûts facturés.
 7. Les périodes d’assurance d’indemnités journalières accomplies dans l’assurance
 d’un autre Etat auquel le présent accord s’applique sont prises en compte pour
 réduire ou lever une éventuelle réserve dans l’assurance d’indemnités journalières en
@@ -2266,26 +2275,28 @@ le passé sont concernées.
 Règlement (CEE) nº 574/72 du Conseil, du 21 mars 1972, fixant les modalités d’application du règlement (CEE) no 1408/71 relatif à l’application des
 régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non
 salariés et aux membres de leur famille qui se déplacent à l’intérieur de la
+Communauté62, modifié en dernier lieu par le règlement (CE) no 120/2009
 
 57
 58
 59
 60
 61
+62
 
 JO L 284 du 30.10.2009, p. 1; RS 0.831.109.268.11.
 Pas publié au RO.
 Pas publié au RO.
 RO 2004 121, 2008 4219 4273, 2009 4831.
 JO L 177 du 4.7.2008, p. 1.
+RO 2005 3909, 2008 4273, 2009 621 4845
 
 43
 
 0.142.112.681
 
-Amitié. Etablissement et séjour
+Migration
 
-Communauté62, modifié en dernier lieu par le règlement (CE) no 120/2009
 du 9 février 200963, tel qu’applicable entre la Suisse et les Etats membres
 avant l’entrée en vigueur de la présente décision, dans la mesure où le
 règlement (CE) no 883/2004 ou (CE) no 987/2009 y fait référence ou lorsque
@@ -2337,7 +2348,6 @@ européen et du Conseil68.
 Décision F1 de la commission administrative pour la coordination des systèmes de sécurité sociale du 12 juin 2009 concernant l’interprétation de
 l’art. 68 du règlement (CE) no 883/2004 du Parlement européen et du
 
-62
 63
 64
 65
@@ -2347,7 +2357,6 @@ l’art. 68 du règlement (CE) no 883/2004 du Parlement européen et du
 
 44
 
-RO 2005 3909, 2008 4273, 2009 621 4845
 JO L 39 du 10.2.2009, p. 29.
 JO L 209 du 25.7.1998, p. 46.
 JO C 106 du 24.4.2010, p. 1.
@@ -2432,7 +2441,7 @@ JO C 106 du 24.4.2010, p. 23.
 
 0.142.112.681
 
-Amitié. Etablissement et séjour
+Migration
 
 13.
 
@@ -2573,7 +2582,7 @@ Qui est de 12 mois.
 
 0.142.112.681
 
-Amitié. Etablissement et séjour
+Migration
 
 tions du droit à l’indemnité de chômage ont droit aux prestations de
 l’assurance chômage dans les conditions prévues par la loi.
@@ -2643,7 +2652,7 @@ Suisse dans les 5 ans suivant l’entrée en vigueur du présent accord.
 
 0.142.112.681
 
-Amitié. Etablissement et séjour
+Migration
 
 Annexe III90
 
@@ -2753,7 +2762,7 @@ b.
 
 52
 
-Amitié. Etablissement et séjour
+Migration
 
 le rectificatif à la directive 2005/36/CE du Parlement européen et du
 Conseil du 7 septembre 2005 relative à la reconnaissance des qualifications professionnelles (JO L 93 du 4.4.2008, p. 28),
@@ -2849,7 +2858,7 @@ salarié.
 
 d.
 
-Amitié. Etablissement et séjour
+Migration
 
 Requiert au minimum 18 ans d’enseignement consistant en au moins
 9 ans d’enseignement général, 4 ans d’éducation et de formation professionnelles dispensées en partie sur le lieu de travail et en partie par
@@ -2999,7 +3008,7 @@ Anestesiologia
 
 Pays
 
-Amitié. Etablissement et séjour
+Migration
 
 Dénomination
 
@@ -3123,7 +3132,7 @@ Durée minimale de formation: 4 ans
 
 0.142.112.681
 
-Amitié. Etablissement et séjour
+Migration
 
 Pays
 
@@ -3254,7 +3263,7 @@ Psichiatria e psicoterapia infantile e dell’adolescenza
 
 Pays
 
-Amitié. Etablissement et séjour
+Migration
 
 Dénomination
 
@@ -3308,7 +3317,13 @@ Allergologia e immunologia clinica
 Médecine nucléaire
 Durée minimale de formation: 4 ans
 
+Suisse
+
 60
+
+Médecine nucléaire
+Nuklearmedizin
+Medicina nucleare
 
 0.142.112.681
 
@@ -3318,15 +3333,9 @@ Pays
 
 Dénomination
 
-Suisse
-
-Médecine nucléaire
-Nuklearmedizin
-Medicina nucleare
 Chirurgie dentaire, orale et maxillo-faciale
 (formation médicale de base et formation dentaire)
 Durée minimale de formation: 4 ans
-
 Suisse
 
 Chirurgie orale et maxillo-faciale
@@ -3406,43 +3415,43 @@ infirmier
 1er juin
 2002
 
+Ecoles qui proposent des filières
+de formation
+reconnues par
+l’Etat
+
+Infirmière,
+infirmier
+
 1. Diplomierte
 Pflegefachfrau,
 diplomierter
 Pflegefachmann
 Infermiera diplomata e infermiere
 diplomato
+2. Bachelor of
+Science en soins
+infirmiers
 
 Pflegefachfrau,
 Pflegefachmann
 Infermiera,
 infermiere
 
+30 septembre
+2011
+
 61
 
 0.142.112.681
 
-2. Bachelor of
-Science en soins
-infirmiers
+Migration
 
-Amitié. Etablissement et séjour
-
-Ecoles qui proposent des filières
-de formation
-reconnues par
-l’Etat
 Schulen, die staatlich anerkannte
 Bildungsgänge
 durchführen
 Scuole che propongono dei cicli di
 formazione riconosciuti dallo Stato
-
-Infirmière,
-infirmier
-
-30 septembre
-2011
 
 Pflegefachfrau,
 Pflegefachmann
@@ -3511,8 +3520,6 @@ L’annexe V, point 5.3.3, de la directive, est complétée par le texte suivant
 Orthodontie
 Pays
 
-62
-
 Titre de formation
 
 Organisme qui délivre le titre de
@@ -3520,10 +3527,6 @@ formation
 
 Date de
 référence
-
-0.142.112.681
-
-Libre circulation des personnes. Ac. avec la CE
 
 Suisse
 
@@ -3533,6 +3536,9 @@ d’orthodontiste
 Département fédéral de
 l’intérieur et Société Suisse
 d’Odonto-stomatologie
+
+1er juin
+2002
 
 Diplom für
 Kieferorthopädie
@@ -3548,8 +3554,11 @@ Dipartimento federale
 dell’interno e Società Svizzera
 di Odontologia e Stomatologia
 
-1er juin
-2002
+62
+
+0.142.112.681
+
+Libre circulation des personnes. Ac. avec la CE
 
 Oralchirurgie/Mundchirurgie
 Pays
@@ -3641,20 +3650,10 @@ Titre professionnel
 Date de
 référence
 
-63
-
-0.142.112.681
-
 Suisse
 
 Sage-femme
 diplômée
-Diplomierte
-Hebamme
-Levatrice
-diplomata
-
-Amitié. Etablissement et séjour
 
 Ecoles qui proposent des filières de
 formation reconnues
@@ -3665,17 +3664,27 @@ durchführen
 Scuole che propongono dei cicli di
 formazione riconosciuti dallo Stato
 
+Sage-femme
+
 1er juin
 2002
 
-Sage-femme
+Diplomierte
+Hebamme
+Levatrice
+diplomata
 
 Hebamme
 
 Levatrice
 
 »
+63
+
+0.142.112.681
 n.
+
+Migration
 
 L’annexe V, point 5.6.2, de la directive, est complétée par le texte suivant:
 
@@ -3767,9 +3776,14 @@ Haute école
 spécialisée de Suisse
 occidentale (HES-SO)
 zusammen mit der
-Berner Fachhoch-
+Berner Fachhochschule (BFH)
 
 2007–2008
+
+Master of Arts FHNW Fachhochschule
+in Architektur
+Nordwestschweiz
+FHNW
 
 64
 
@@ -3780,30 +3794,6 @@ de formation
 Année
 académique de
 référence
-
-0.142.112.681
-
-Libre circulation des personnes. Ac. avec la CE
-
-Pays
-
-Titre de formation
-
-Organisme qui délivre
-le titre de formation
-
-Certificat qui
-accompagne le titre
-de formation
-
-Année
-académique de
-référence
-
-Master of Arts FHNW Fachhochschule
-in Architektur
-Nordwestschweiz
-FHNW
 
 –
 
@@ -3825,16 +3815,35 @@ Zürcher Fachhochschule (ZFH),
 Zürcher Hochschule
 für Angewandte
 Wissenschaften
-(ZHAW),
-Departement
-Architektur,
-Gestaltung und
-Bauingenieurwesen
 
 –
 
 2007–2008
 
+0.142.112.681
+
+Libre circulation des personnes. Ac. avec la CE
+
+Pays
+
+Titre de formation
+
+Organisme qui délivre
+le titre de formation
+
+Certificat qui
+accompagne le titre
+de formation
+
+Année
+académique de
+référence
+
+(ZHAW),
+Departement
+Architektur,
+Gestaltung und
+Bauingenieurwesen
 Master of Science
 MSc in Architecture,
 Architecte (arch.
@@ -3852,8 +3861,6 @@ ETH in Architektur,
 Eidgenössische Technische Hochschule Zürich
 
 2007–2008
-
-schule (BFH)
 
 »
 p.
@@ -3887,12 +3894,7 @@ arch. dipl. PF
 Architekt REG A
 Architetto REG A
 »
-65
-
-0.142.112.681
 2 a.
-
-Amitié. Etablissement et séjour
 
 377 L 0249: directive 77/249/CEE du Conseil du 22 mars 1977 tendant à
 faciliter l’exercice effectif de la libre prestation de services par les avocats
@@ -3903,14 +3905,24 @@ modifiée par:
 de la République portugaise et aux adaptations des traités (JO L 302 du
 15.11.1985, p. 160),
 – la décision 95/1/CE, Euratom, CECA, du Conseil de l’Union européenne, du 1er janvier 1995, portant adaptation des instruments relatifs à
+65
+
+0.142.112.681
+
+–
+
+–
+
+Migration
+
 l’adhésion de nouveaux Etats membres à l’Union Européenne (JO L 1
 du 1.1.1995, p. 1),
-– 1 2003 T: acte relatif aux conditions d’adhésion de la République tchèque, de la République d’Estonie, de la République de Chypre, de la
+1 2003 T: acte relatif aux conditions d’adhésion de la République tchèque, de la République d’Estonie, de la République de Chypre, de la
 République de Lettonie, de la République de Lituanie, de la République
 de Hongrie, de la République de Malte, de la République de Pologne,
 de la République de Slovénie et de la République slovaque et aux adaptations des traités qui fondent l’Union européenne (JO L 236 du
 23.9.2003, p. 33),
-– la directive 2006/100/CE du Conseil du 20 novembre 2006 portant
+la directive 2006/100/CE du Conseil du 20 novembre 2006 portant
 adaptation de certaines directives dans le domaine de la libre circulation
 des personnes, en raison de l’adhésion de la Bulgarie et de la Roumanie
 (JO L 363 du 20.12.2006, p. 141).
@@ -3938,36 +3950,38 @@ modifiée par:
 – 1 2003 T: acte relatif aux conditions d’adhésion de la République tchèque, de la République d’Estonie, de la République de Chypre, de la
 République de Lettonie, de la République de Lituanie, de la République
 de Hongrie, de la République de Malte, de la République de Pologne,
-
-66
-
-Libre circulation des personnes. Ac. avec la CE
-
-–
-
-0.142.112.681
-
 de la République de Slovénie et de la République slovaque et aux
 adaptations des traités qui fondent l’Union européenne (JO L 236 du
 23.9.2003, p. 33),
-la directive 2006/100/CE du Conseil du 20 novembre 2006 portant
+– la directive 2006/100/CE du Conseil du 20 novembre 2006 portant
 adaptation de certaines directives dans le domaine de la libre circulation
 des personnes, en raison de l’adhésion de la Bulgarie et de la Roumanie
 (JO L 363 du 20.12.2006, p. 141).
 
 b.
 
+66
+
 Aux fins du présent accord, la directive 98/5/CE est adaptée comme suit:
 1. A l’art. 1, par. 2, le point a) est complété par le texte suivant:
 «Suisse:
 Advokat, Rechtsanwalt, Anwalt, Fürsprecher, Fürsprech
+
+Libre circulation des personnes. Ac. avec la CE
+
+2.
+
+3.
+
+0.142.112.681
+
 Avocat
 Avvocato.».
-2. Les art. 16 et 17 ne s’appliquent pas. Toutefois, le coordonnateur
+Les art. 16 et 17 ne s’appliquent pas. Toutefois, le coordonnateur
 suisse désigné par la Suisse conformément à l’art. 56 de la directive
 2005/36/CE informe la Commission, en mettant le Comité mixte en
 copie, de la législation adoptée sur la base de la directive 98/5/CE.
-3. L’art. 14 est mis en œuvre comme suit:
+L’art. 14 est mis en œuvre comme suit:
 La Commission communique aux Etats membres les informations relatives aux autorités compétentes désignées par la Suisse dès que cette
 dernière l’en a informée, en mettant le Comité mixte en copie.
 
@@ -3998,28 +4012,24 @@ du commerce et de la distribution des produits toxiques (JO L 307 du
 18.11.1974, p. 5),
 modifiée par:
 – la décision 95/1/CE, Euratom, CECA, du Conseil de l’Union européenne du 1er janvier 1995 portant adaptation des instruments relatifs à
-67
-
-0.142.112.681
-
-–
-
-–
-
-Amitié. Etablissement et séjour
-
 l’adhésion de nouveaux Etats membres à l’Union Européenne (JO L 1
 du 1.1.1995, p. 1),
-1 2003 T: acte relatif aux conditions d’adhésion de la République tchèque, de la République d’Estonie, de la République de Chypre, de la
+– 1 2003 T: acte relatif aux conditions d’adhésion de la République tchèque, de la République d’Estonie, de la République de Chypre, de la
 République de Lettonie, de la République de Lituanie, de la République
 de Hongrie, de la République de Malte, de la République de Pologne,
 de la République de Slovénie et de la République slovaque et aux adaptations des traités qui fondent l’Union européenne (JO L 236 du
 23.9.2003, p. 33),
-la directive 2006/101/CE du Conseil du 20 novembre 2006 portant
+– la directive 2006/101/CE du Conseil du 20 novembre 2006 portant
 adaptation des directives 73/239/CEE, 74/557/CEE et 2002/83/CE dans
+
+67
+
+0.142.112.681
+
+Migration
+
 le domaine de la libre prestation de services, en raison de l’adhésion de
 la Bulgarie et de la Roumanie (JO L 363 du 20.12.2006, p. 238).
-
 b.
 
 Aux fins du présent accord, la directive 74/557/CEE est adaptée comme suit:
@@ -4052,17 +4062,16 @@ sur la base de la directive 86/653/CEE.
 Section B:
 Actes dont les parties prennent acte
 Les parties contractantes prennent acte de la teneur de l’acte suivant:
+7.
 
 68
 
-Libre circulation des personnes. Ac. avec la CE
-
-7.
-
-0.142.112.681
-
 389 X 0601: recommandation 89/601/CEE de la Commission, du 8 novembre 1989, concernant la formation des personnels de santé en matière de
 cancer (JO L 346 du 27.11.1989, p. 1).
+
+Libre circulation des personnes. Ac. avec la CE
+
+0.142.112.681
 
 Protocole sur les résidences secondaires au Danemark
 Les Parties contractantes conviennent que le Protocole no 1 du Traité instituant la
@@ -4079,7 +4088,7 @@ accord.
 
 0.142.112.681
 
-Amitié. Etablissement et séjour
+Migration
 
 Acte final
 
@@ -4155,7 +4164,7 @@ RS 0.632.401.2
 
 0.142.112.681
 
-Amitié. Etablissement et séjour
+Migration
 
 sentée dans l’un des Etats membres des Communautés européennes, signée à Dublin
 le 15 juin 1990).
@@ -4236,4 +4245,4 @@ En outre, 2011 travailleurs de courte durée sont admis, par an, pour un séjour
 
 74
 
-Amitié. Etablissement et séjour
+Migration

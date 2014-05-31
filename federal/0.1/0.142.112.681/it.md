@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/243"
 title: "Accordo del 21 giugno 1999 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall'altra, sulla libera circolazione delle persone (con allegati, protocolli e atto finale)"
 short: "ALC"
 lang: "it"
-version: "2013-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20130901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20130901-it-pdf-a.pdf"
+version: "2014-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20140601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20140601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale l’8 ottobre 19991
 Ratificato con strumenti depositati il 16 ottobre 2000
 Entrato in vigore il 1° giugno 2002
 
-(Stato 1° settembre 2013)
+(Stato 1° giugno 2014)
 
 La Confederazione svizzera
 da una parte,
@@ -40,7 +40,7 @@ la Repubblica di Slovenia, la Repubblica Slovacca, la Repubblica di Finlandia,
 il Regno di Svezia e il Regno Unito di Gran Bretagna e Irlanda del Nord,
 dall’altra,2
 in appresso denominate «parti contraenti»,
-convinti che la libertà delle persone di circolare sul territorio dell’altra parte costituisca un elemento importante per lo sviluppo armonioso delle loro relazioni,
+convinti che la libertà delle persone di circolare sul territorio dell’altra parte costituisca un elemento importante per lo sviluppo armonioso delle loro relazioni;
 decisi ad attuare la libera circolazione delle persone tra loro basandosi sulle disposizioni applicate nella Comunità europea,
 hanno deciso di concludere il seguente Accordo:
 
@@ -57,7 +57,7 @@ FF 2008 1823).
 
 0.142.112.681
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 I. Disposizioni di base
 Art. 1
@@ -188,7 +188,7 @@ sistemi di sicurezza sociale per garantire in particolare:
 
 0.142.112.681
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 a)
 
@@ -299,13 +299,14 @@ Introdotto dall’art. 2 n. 2 del Prot. del 27 mag. 2008 (partecipazione della B
 e della Romania successivamente all’adesione all’UE), approvato dall’AF il 13 giu. 2008
 e in vigore dal 1° giu. 2009 (RU 2009 2421 2411, 2012 4479; FF 2008 1823).
 Misure prorogate fino al 31 mag. 2014 giusta la comunicazione della Svizzera del
-27 mag. 2011 (RU 2011 4127).
+27 mag. 2011 (RU 2011 4127) e fino al 31 mag. 2016 dalla comunicazione della Svizzera
+del 28 mag. 2014 (RU 2014 1893).
 
 5
 
 0.142.112.681
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 da un Accordo specifico relativo alla prestazione di servizi tra le parti contraenti
 (compreso l’Accordo su alcuni aspetti relativi agli appalti pubblici, purché copra la
@@ -416,7 +417,7 @@ Misure prorogate fino al 31 mag. 2014 giusta la comunicazione della Svizzera del
 
 0.142.112.681
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 (3) A decorrere dall’entrata in vigore del presente Accordo, e al massimo fino al
 termine del quinto anno, la Svizzera riserva ogni anno, nell’ambito dei suoi contingenti globali, i seguenti quantitativi minimi di nuove carte di soggiorno a lavoratori
@@ -490,8 +491,8 @@ libera circolazione delle persone ai nuovi Stati membri della CE, approvato dall
 17 dic. 2004 e in vigore dal 1° apr. 2006 (RU 2006 995 979; FF 2004 5203 5863).
 Queste carte di soggiorno sono rilasciate in aggiunta rispetto ai contingenti di cui
 all’art. 10 dell’Acc., riservati ai lavoratori dipendenti e autonomi che sono cittadini degli
-Stati membri al momento della firma dell’Acc. (21 giu. 1999) o cittadini della Repubblica di Cipro o della Repubblica di Malta. Queste carte di soggiorno sono anche in aggiunta
-rispetto alle carte di soggiorno concesse in base ad accordi bilaterali esistenti di scambi di
+Stati membri al momento della firma dell’Acc. (21 giu. 1999) o cittadini della Repubblica
+di Cipro o della Repubblica di Malta. Queste carte di soggiorno sono anche in aggiunta rispetto alle carte di soggiorno concesse in base ad accordi bilaterali esistenti di scambi di
 tirocinanti.
 Introdotto dall’art. 2 n. 2 del Prot. del 27 mag. 2008 (partecipazione della Bugaria
 e della Romania successivamente all’adesione all’UE), approvato dall’AF il 13 giu. 2008
@@ -571,7 +572,7 @@ Prorogato fino a detta data dalla notifica del 29 mag 2009 (RU 2009 3075).
 
 0.142.112.681
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 Fino al
 
@@ -596,13 +597,13 @@ anno
 
 29 000
 
-(4b)21 Qualora Malta subisca o preveda perturbazioni del suo mercato del lavoro
-che possano minacciare seriamente il tenore di vita o il livello dell’occupazione in
-una data regione o in un dato settore, e decida di invocare le disposizioni contenute
-nella sezione 2 «Libera circolazione delle persone» dell’allegato XI dell’atto di
-adesione, le misure restrittive adottate da Malta nei confronti degli altri Stati membri
-dell’UE possono essere applicate anche alla Svizzera. In tal caso, la Svizzera ha la
-facoltà di adottare nei confronti di Malta misure reciproche equivalenti
+(4b)21 Qualora Malta subisca o preveda perturbazioni del suo mercato del lavoro che
+possano minacciare seriamente il tenore di vita o il livello dell’occupazione in una
+data regione o in un dato settore, e decida di invocare le disposizioni contenute nella
+sezione 2 «Libera circolazione delle persone» dell’allegato XI dell’atto di adesione,
+le misure restrittive adottate da Malta nei confronti degli altri Stati membri dell’UE
+possono essere applicate anche alla Svizzera. In tal caso, la Svizzera ha la facoltà di
+adottare nei confronti di Malta misure reciproche equivalenti
 Malta e la Svizzera possono ricorrere a questa procedura fino al 30 aprile 2011.
 (4c.)22 Alla fine del periodo indicato al paragrafo 1b e nel presente paragrafo e fino
 a dieci anni dopo l’entrata in vigore del Protocollo al presente Accordo relativo alla
@@ -704,7 +705,7 @@ e in vigore dal 1° giu. 2009 (RU 2009 2421 2411, 2012 4479; FF 2008 1823).
 
 0.142.112.681
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 nessi alla libera circolazione delle persone stabilite specificati nelle disposizioni di
 base del presente Accordo, in particolare all’articolo 7.
@@ -804,7 +805,7 @@ proposta a tal fine al Comitato misto. Le modifiche del presente Accordo entrano
 
 0.142.112.681
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 vigore dopo la conclusione delle rispettive procedure interne, ad eccezione delle
 modifiche degli allegati II e III, che sono decise dal Comitato misto e possono
@@ -937,7 +938,7 @@ Questo Accordo è rinnovato per un periodo indeterminato (vedi l’art. 1 del DF
 
 0.142.112.681
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 (4) I sette accordi di cui al paragrafo 1 cessano di applicarsi dopo sei mesi dal ricevimento della notifica relativa al mancato rinnovo di cui al paragrafo 2 o alla denuncia di cui al paragrafo 3.
 Fatto a Lussemburgo, addì ventun giugno millenovecentonovantanove, in duplice
@@ -998,7 +999,7 @@ giu. 2008 e in vigore dal 1° giu. 2009 (RU 2009 2421 2411, 2012 4479; FF 2008 1
 
 0.142.112.681
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 I cittadini delle parti contraenti hanno altresì il diritto di recarsi in un’altra parte
 contraente o di rimanervi al termine di un impiego di durata inferiore a un anno, per
@@ -1116,7 +1117,7 @@ Secondo il testo in vigore al momento della firma dell’Acc.
 
 0.142.112.681
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 II. Lavoratori dipendenti
 Art. 6
@@ -1206,7 +1207,7 @@ inoltre del diritto di eleggibilità negli organi di rappresentanza dei lavorato
 
 0.142.112.681
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 Queste disposizioni non infirmano le norme legislative o regolamentari che, nello
 Stato ospitante, accordano diritti più ampi ai lavoratori dipendenti provenienti
@@ -1306,7 +1307,7 @@ a un’attività indipendente e al suo esercizio, lo stesso trattamento riservat
 0.142.112.681
 Art. 16
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 Esercizio della pubblica potestà
 
@@ -1404,7 +1405,7 @@ Secondo il testo in vigore al momento della firma dell’Acc.
 
 0.142.112.681
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 (4) Le disposizioni dell’articolo 17, lettera a) e dell’articolo 19 del presente Allegato non pregiudicano l’applicabilità delle disposizioni legislative, regolamentari e
 amministrative di ciascuna parte contraente per quanto riguarda le prestazioni di
@@ -1507,7 +1508,7 @@ alla fine del presente allegato e quelle dell’allegato 1 del prot. del 27 mag.
 
 0.142.112.681
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 (3) Un frontaliero gode dei medesimi diritti conferiti a un cittadino nazionale per
 quanto riguarda l’acquisto degli immobili necessari allo svolgimento di un’attività
@@ -1607,7 +1608,7 @@ lavoratore autonomo) riceve una carta di soggiorno della durata di sei mesi. Egl
 
 0.142.112.681
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 riceve una carta di soggiorno della durata di almeno cinque anni purché dimostri alle
 autorità nazionali competenti, prima del termine del periodo di sei mesi, di esercitare
@@ -1696,7 +1697,7 @@ in merito alla proroga, per un massimo di tre anni, del periodo transitorio.
 
 0.142.112.681
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 2. Estonia
 a. L’Estonia può mantenere in vigore, per sette anni a decorrere dalla data della sua
@@ -1720,6 +1721,7 @@ periodo transitorio indicato alla lettera a.
 d. Se vi sono prove sufficienti che, alla scadenza del periodo transitorio, vi saranno
 gravi perturbazioni o il rischio di gravi perturbazioni sul mercato dei terreni agricoli
 dell’Estonia il Comitato misto, su richiesta dell’Estonia, decide in merito alla proroga, per un massimo di tre anni, del periodo transitorio.
+
 3. Cipro
 Cipro può mantenere, per cinque anni a decorrere dalla data della sua adesione
 all’UE, la sua legislazione in vigore al 31 dicembre 2000 riguardante l’acquisto di
@@ -1742,20 +1744,21 @@ imprese in settori considerati vantaggiosi per l’economia cipriota.
 
 La legge sopramenzionata è stata modificata dalla legge n. 54(I)/2003 del 2003
 sull’acquisto di beni immobili (da parte di stranieri) (modifica). La nuova legge non
-impone alcuna restrizione ai cittadini dell’UE e alle società registrate nell’UE per
-quanto riguarda l’acquisto di beni immobili legati a una residenza primaria e a
 32
 
 Libera circolazione delle persone. Acc. con la CE
 
 0.142.112.681
 
+impone alcuna restrizione ai cittadini dell’UE e alle società registrate nell’UE per
+quanto riguarda l’acquisto di beni immobili legati a una residenza primaria e a
 investimenti esteri diretti, né per quanto riguarda l’acquisto di beni immobili da
 parte di agenti e promotori immobiliari dell’UE. Per quanto riguarda l’acquisto di
 residenze secondarie, la legge stabilisce che, per un periodo di cinque anni a decorrere dall’adesione di Cipro all’UE, i cittadini dell’UE che non risiedono permanentemente a Cipro e le società registrate nell’UE che non hanno la sede sociale,
 l’amministrazione centrale o la sede principale a Cipro, non possono acquistare beni
 immobili per usarli come residenza secondaria senza previa autorizzazione del
 Consiglio dei Ministri, che ha delegato la sua autorità, come sopra indicato, ai funzionari distrettuali.
+
 4. Lettonia
 a. La Lettonia può mantenere in vigore, per sette anni a decorrere dalla data della
 sua adesione all’UE, le norme stabilite nella legge recante modifica della legge sulla
@@ -1774,6 +1777,7 @@ c. Se vi sono prove sufficienti che, alla scadenza del periodo transitorio, vi s
 gravi perturbazioni o il rischio di gravi perturbazioni sul mercato dei terreni agricoli
 della Lettonia il Comitato misto, su richiesta della Lettonia, decide in merito alla
 proroga, per un massimo di tre anni, del periodo transitorio.
+
 5. Lituania
 a. La Lituania può mantenere in vigore, per sette anni a decorrere dalla data della
 sua adesione all’UE, la sua legislazione esistente al momento della firma del presente protocollo relativa all’acquisto di terreni agricoli e foreste da parte di cittadini
@@ -1783,16 +1787,15 @@ cittadino svizzero può, per quanto riguarda l’acquisto di terreni agricoli e 
 essere trattato meno favorevolmente di quanto previsto alla data della firma del
 presente protocollo, o essere trattato in modo più restrittivo rispetto a un cittadino di
 un paese terzo. Conformemente a questa legislazione, i cittadini e le persone giuridiche svizzeri, così come le organizzazioni costituite in Svizzera senza lo status di
-persone giuridiche, ma dotate della capacità civile prevista dalla legislazione svizzera, non possono acquistare terreni agricoli e foreste prima della fine del periodo
-transitorio di sette anni definito nel trattato di adesione della Repubblica di Lituania
-all’Unione europea.
-
 33
 
 0.142.112.681
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
+persone giuridiche, ma dotate della capacità civile prevista dalla legislazione svizzera, non possono acquistare terreni agricoli e foreste prima della fine del periodo
+transitorio di sette anni definito nel trattato di adesione della Repubblica di Lituania
+all’Unione europea.
 b. I cittadini svizzeri che desiderano stabilirsi come agricoltori autonomi e risiedere
 in Lituania, e che vi hanno risieduto legalmente ed esercitato un’attività agricola per
 almeno tre anni in modo continuativo, non sono soggetti alle disposizioni di cui alla
@@ -1805,6 +1808,7 @@ d. Se vi sono prove sufficienti che, alla scadenza del periodo transitorio, vi s
 gravi perturbazioni o il rischio di gravi perturbazioni sul mercato dei terreni agricoli
 della Lituania il Comitato misto, su richiesta della Lituania, decide in merito alla
 proroga, per un massimo di tre anni, del periodo transitorio.
+
 6. Ungheria
 a. L’Ungheria può mantenere in vigore, per cinque anni a decorrere dalla data della
 sua adesione all’UE, le disposizioni contenute nella legge LV del 1994 sui terreni
@@ -1829,21 +1833,21 @@ dell’Ungheria.
 e. Un riesame generale di queste misure transitorie è svolto nel terzo anno successivo alla data di adesione dell’Ungheria all’UE. A tal fine la Commissione presenta
 una relazione al Comitato misto. Il Comitato misto può decidere di abbreviare o di
 porre fine al periodo transitorio indicato alla lettera c.
-f. Nel caso in cui l’Ungheria applichi procedure di autorizzazione per l’acquisto di
-terreni agricoli durante il periodo transitorio, tali procedure devono essere basate su
-criteri oggettivi, stabili, trasparenti e pubblici. Tali criteri sono applicati in modo non
-discriminatorio.
-
 34
 
 Libera circolazione delle persone. Acc. con la CE
 
 0.142.112.681
 
+f. Nel caso in cui l’Ungheria applichi procedure di autorizzazione per l’acquisto di
+terreni agricoli durante il periodo transitorio, tali procedure devono essere basate su
+criteri oggettivi, stabili, trasparenti e pubblici. Tali criteri sono applicati in modo non
+discriminatorio.
 g. Se vi sono prove sufficienti che, alla scadenza del periodo transitorio, vi saranno
 gravi perturbazioni o il rischio di gravi perturbazioni sul mercato dei terreni agricoli
 dell’Ungheria il Comitato misto, su richiesta dell’Ungheria, decide in merito alla
 proroga, per un massimo di tre anni, del periodo transitorio.
+
 7. Malta
 L’acquisto di beni immobili nelle isole maltesi è disciplinato dalla legge sulla proprietà immobiliare (acquisto da parte di non residenti) (Cap. 246 della legislazione di
 Malta). Tale legge stabilisce quanto segue:
@@ -1885,6 +1889,12 @@ b. I cittadini svizzeri che hanno risieduto legalmente in Polonia per quattro an
 modo continuativo non sono soggetti, per quanto riguarda l’acquisto di residenze
 secondarie, alle disposizioni di cui alla lettera a o a qualsiasi procedura diversa da
 quelle cui sono soggetti i cittadini della Polonia.
+35
+
+0.142.112.681
+
+Migrazione
+
 c. La Polonia può mantenere in vigore, per dodici anni a decorrere dalla data della
 sua adesione all’UE, la sua legislazione relativa all’acquisto di terreni agricoli e
 foreste. In nessun caso i cittadini svizzeri o le persone giuridiche costituite secondo
@@ -1892,12 +1902,6 @@ le leggi svizzere possono, per quanto riguarda l’acquisto di terreni agricoli 
 foreste, essere trattati meno favorevolmente di quanto previsto alla data della firma
 del presente protocollo. Conformemente a tale legislazione, un cittadino svizzero
 deve soddisfare le condizioni stabilite nella legge del 24 marzo 1920 sull’acquisto di
-35
-
-0.142.112.681
-
-Amicizia. Domicilio. Dimora
-
 beni immobili da parte di stranieri modificata (Dz.U. 1996, Nr. 54, poz. 245 con
 emendamenti).
 d. I cittadini svizzeri che desiderano stabilirsi come agricoltori autonomi e che
@@ -1926,29 +1930,30 @@ f. Durante il periodo transitorio la Polonia applica una procedura di autorizzaz
 stabilita per legge che garantirà che la concessione di autorizzazioni per l’acquisto di
 beni immobili sul suo territorio sia basata su criteri trasparenti, oggettivi, stabili e
 pubblici. Tali criteri sono applicati in modo non discriminatorio.
+
 9. Slovenia
 a. Se, fino alla fine di un periodo di al massimo sette anni a decorrere dall’adesione
 della Slovenia all’UE, sorgono difficoltà che sono gravi e possono persistere sul
 mercato dei beni immobili, o che potrebbero comportare un serio deterioramento del
 mercato dei beni immobili in una data area, la Slovenia può chiedere l’autorizzazione ad adottare misure di protezione per risollevare la situazione di tale mercato.
-b. Su richiesta della Slovenia il Comitato misto determina, con procedura
-d’urgenza, le misure di protezione che ritiene necessarie, specificando le condizioni
-e le modalità della loro attuazione.
-c. In caso di gravi difficoltà sul mercato immobiliare e su esplicita richiesta della
-Slovenia, il Comitato misto delibera entro cinque giorni lavorativi dal ricevimento
-della richiesta accompagnata dalle informazioni necessarie. Le misure così decise
-
 36
 
 Libera circolazione delle persone. Acc. con la CE
 
 0.142.112.681
 
+b. Su richiesta della Slovenia il Comitato misto determina, con procedura
+d’urgenza, le misure di protezione che ritiene necessarie, specificando le condizioni
+e le modalità della loro attuazione.
+c. In caso di gravi difficoltà sul mercato immobiliare e su esplicita richiesta della
+Slovenia, il Comitato misto delibera entro cinque giorni lavorativi dal ricevimento
+della richiesta accompagnata dalle informazioni necessarie. Le misure così decise
 sono applicabili immediatamente e tengono conto degli interessi di tutte le parti
 interessate.
 d. Le misure autorizzate in virtù della lettera b possono comportare deroghe alle
 disposizioni del presente accordo in una misura e per i periodi strettamente necessari
 per raggiungere gli obiettivi di cui alla lettera a.
+
 10. Slovacchia
 a. La Slovacchia può mantenere in vigore, per sette anni a decorrere dalla data della
 sua adesione all’UE, la sua legislazione relativa all’acquisto di terreni agricoli e
@@ -1979,7 +1984,7 @@ alla proroga, per un massimo di tre anni, del periodo transitorio.
 
 0.142.112.681
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 Allegato II42
 
@@ -2080,7 +2085,7 @@ RS 0.837.913.61
 
 0.142.112.681
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 Spagna-Svizzera
 Il punto 17 del protocollo finale della convenzione sulla sicurezza sociale del
@@ -2174,7 +2179,7 @@ ai sensi degli articoli 24, 25 e 26 del regolamento;
 
 0.142.112.681
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 iii) le persone che beneficiano delle prestazioni di disoccupazione
 dell’assicurazione svizzera;
@@ -2271,7 +2276,7 @@ RU 2005 3909, 2008 4273, 2009 621 4845
 
 0.142.112.681
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 la Commissione del 9 febbraio 200963, applicabile tra la Svizzera e gli Stati
 membri prima dell’entrata in vigore della presente decisione, quando vi si fa
@@ -2407,7 +2412,7 @@ GU C 106 del 24.4.2010, pag. 23.
 
 0.142.112.681
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 13.
 
@@ -2540,7 +2545,7 @@ GU C 106 del 24.4.2010, pag. 51.
 
 0.142.112.681
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 1.
 
@@ -2602,6 +2607,7 @@ Gli assegni per grandi invalidi previsti dalla legge federale del 19 giugno 1959
 sull’assicurazione per l’invalidità (LAI) e della legge federale del 20 dicembre 1946
 sull’assicurazione per la vecchiaia e per i superstiti (LAVS), modificata l’8 ottobre
 1999, sono concessi esclusivamente se la persona interessata risiede in Svizzera.
+
 III. Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 Fatto salvo l’articolo 10, paragrafo 2 del regolamento (CEE) n. 1408/71, la prestazione di uscita prevista dalla legge federale del 17 dicembre 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità è versata
 a richiesta a un lavoratore dipendente o autonomo che intenda lasciare definitivamente la Svizzera e che non sarà più soggetto alla legislazione svizzera in forza del
@@ -2612,7 +2618,7 @@ cinque anni dall’entrata in vigore del presente accordo.
 
 0.142.112.681
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 Allegato III90
 
@@ -2724,7 +2730,7 @@ b.
 
 52
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 rettifica della direttiva 2005/36/CE del Parlamento europeo e del Consiglio, del 7 settembre 2005, relativa al riconoscimento delle qualifiche
 professionali (GU L 93 del 4.4.2008, pag. 28).
@@ -2818,7 +2824,7 @@ dentiste, maître
 
 d.
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 Il ciclo di formazione ha una durata di almeno 18 anni, di cui almeno
 nove anni di istruzione di base, quattro anni di istruzione e di formazione professionale, in parte acquisita sul posto di lavoro e in parte
@@ -2964,7 +2970,7 @@ Anesthésiologie
 
 Paese
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 Denominazione
 
@@ -3080,7 +3086,7 @@ Neurologie
 
 Paese
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 Denominazione
 
@@ -3196,7 +3202,7 @@ Médecine physique et réadaptation
 
 Paese
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 Denominazione
 
@@ -3305,7 +3311,7 @@ Chirurgie orale et maxillo-faciale
 0.142.112.681
 h.
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 Nell’allegato V, punto 5.1.4., della direttiva è aggiunto il testo seguente:
 
@@ -3523,7 +3529,7 @@ d’Odonto-stomatologie
 
 0.142.112.681
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 Chirurgia odontostomatologica
 Paese
@@ -3702,7 +3708,7 @@ riferimento
 0.142.112.681
 o.
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 Nell’allegato V, punto 5.7.1., della direttiva è aggiunto il testo seguente:
 
@@ -3883,7 +3889,7 @@ motivo dell’adesione della Bulgaria e della Romania (GU L 363 del
 
 0.142.112.681
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 b.
 
@@ -3993,7 +3999,7 @@ tossiche per l’ambiente (RS 814.812.31, 814.812.32 e 814.812.33).
 
 b.
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 All’articolo 7, il paragrafo 5 è così modificato:
 La Commissione comunica agli Stati membri le informazioni relative
@@ -4039,7 +4045,7 @@ Finlandia all’Unione europea, concernente le Isole Åland, si applica anche al
 
 0.142.112.681
 
-Amicizia. Domicilio. Dimora
+Migrazione
 
 Atto finale
 I plenipotenziari:
@@ -4108,7 +4114,9 @@ La Svizzera ribadisce la propria volontà di rafforzare la cooperazione con l’
 suoi Stati membri nel settore della politica in materia di migrazione e di asilo. In tale
 prospettiva essa è disposta a partecipare al sistema di coordinamento dell’UE in
 materia di domande d’asilo e propone l’avvio di negoziati per la conclusione di una
-convenzione parallela alla convenzione di Dublino (convenzione sulla determina91
+convenzione parallela alla convenzione di Dublino (convenzione sulla determinazione dello Stato competente per l’esame di una domanda di asilo presentata in uno
+degli Stati membri delle Comunità europee, firmata a Dublino il 15 giugno 1990).
+91
 
 RS 0.632.401.2
 
@@ -4116,10 +4124,7 @@ RS 0.632.401.2
 
 0.142.112.681
 
-Amicizia. Domicilio. Dimora
-
-zione dello Stato competente per l’esame di una domanda di asilo presentata in uno
-degli Stati membri delle Comunità europee, firmata a Dublino il 15 giugno 1990).
+Migrazione
 
 Dichiarazione della Svizzera sul riconoscimento dei diplomi
 di architetto
