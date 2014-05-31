@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122"
 title: "Bundesgesetz vom 7. Oktober 1983 über den Umweltschutz (Umweltschutzgesetz, USG)"
 short: "USG"
 lang: "de"
-version: "2013-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20131101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20131101-de-pdf-a.pdf"
+version: "2014-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20140601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20140601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 814.01
 
 (Umweltschutzgesetz, USG)
-vom 7. Oktober 1983 (Stand am 1. November 2013)
+vom 7. Oktober 1983 (Stand am 1. Juni 2014)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 74 Absatz 1 der Bundesverfassung1,2
@@ -90,15 +90,7 @@ Ausnahmen für die Gesamtverteidigung
 
 Soweit die Gesamtverteidigung es erfordert, regelt der Bundesrat durch Verordnung
 die Ausnahmen von Bestimmungen dieses Gesetzes.
-Art. 6
-
-Information und Beratung
-
-1 Die Behörden informieren die Öffentlichkeit sachgerecht über den Umweltschutz
-
-und den Stand der Umweltbelastung.8
-2 Die Umweltschutzfachstellen (Art. 42) beraten Behörden und Private.9
-3 Sie empfehlen Massnahmen zur Verminderung der Umweltbelastung.
+Art. 68
 
 2. Kapitel: Allgemeine Bestimmungen
 Art. 7
@@ -110,12 +102,19 @@ Definitionen
 sind Luftverunreinigungen, Lärm, Erschütterungen, Strahlen,
 Gewässerverunreinigungen oder andere Eingriffe in Gewässer, Bodenbelastungen,
 Veränderungen des Erbmaterials von Organismen oder der biologischen Vielfalt, die
-durch den Bau und Betrieb von Anlagen, durch den Umgang mit Stoffen, Organismen oder Abfällen oder durch die Bewirtschaftung des Bodens erzeugt werden.10
+durch den Bau und Betrieb von Anlagen, durch den Umgang mit Stoffen, Organismen oder Abfällen oder durch die Bewirtschaftung des Bodens erzeugt werden.9
 
 2 Luftverunreinigungen, Lärm, Erschütterungen und Strahlen werden beim Austritt
 
 aus Anlagen als Emissionen, am Ort ihres Einwirkens als Immissionen bezeichnet.
+3 Luftverunreinigungen
 
+sind Veränderungen des natürlichen Zustandes der Luft,
+namentlich durch Rauch, Russ, Staub, Gase, Aerosole, Dämpfe, Geruch oder Abwärme.10
+
+4 Dem Lärm sind Infra- und Ultraschall gleichgestellt.
+4bis Bodenbelastungen sind physikalische, chemische und biologische Veränderungen der natürlichen Beschaffenheit des Bodens. Als Boden gilt nur die oberste,
+unversiegelte Erdschicht, in der Pflanzen wachsen können.11
 6
 7
 8
@@ -128,48 +127,49 @@ Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
 (AS 1997 1155; BBl 1993 II 1445).
 Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit
 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
-(AS 1997 1155; BBl 1993 II 1445).
-Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
-(AS 1997 1155; BBl 1993 II 1445).
+Aufgehoben durch Art. 2 Ziff. 1 des BB vom 27. Sept. 2013 (Arhus-Konvention), mit
+Wirkung seit 1. Juni 2014 (AS 2014 1021; BBl 2012 4323).
 Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit
 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
+(AS 1997 1155; BBl 1993 II 1445).
 
 Umweltschutzgesetz
 
 814.01
 
-3 Luftverunreinigungen
-
-sind Veränderungen des natürlichen Zustandes der Luft,
-namentlich durch Rauch, Russ, Staub, Gase, Aerosole, Dämpfe, Geruch oder Abwärme.11
-
-4 Dem Lärm sind Infra- und Ultraschall gleichgestellt.
-4bis Bodenbelastungen sind physikalische, chemische und biologische Veränderungen der natürlichen Beschaffenheit des Bodens. Als Boden gilt nur die oberste,
-unversiegelte Erdschicht, in der Pflanzen wachsen können.12
 5 Stoffe sind natürliche oder durch ein Produktionsverfahren hergestellte chemische
 
 Elemente und deren Verbindungen. Ihnen gleichgestellt sind Zubereitungen
-(Gemenge, Gemische, Lösungen) und Gegenstände, die solche Stoffe enthalten.13
+(Gemenge, Gemische, Lösungen) und Gegenstände, die solche Stoffe enthalten.12
 5bis Organismen sind zelluläre und nichtzelluläre biologische Einheiten, die zur
 Vermehrung oder zur Weitergabe von Erbmaterial fähig sind. Ihnen gleichgestellt
-sind Gemische und Gegenstände, die solche Einheiten enthalten.14
+sind Gemische und Gegenstände, die solche Einheiten enthalten.13
 5ter Gentechnisch veränderte Organismen sind Organismen, deren genetisches Mate-
 
-rial so verändert worden ist, wie dies unter natürlichen Bedingungen durch Kreuzung oder natürliche Rekombination nicht vorkommt.15
-5quater Pathogene Organismen sind Organismen, die Krankheiten verursachen können.16
+rial so verändert worden ist, wie dies unter natürlichen Bedingungen durch Kreuzung oder natürliche Rekombination nicht vorkommt.14
+5quater Pathogene Organismen sind Organismen, die Krankheiten verursachen können.15
 6 Abfälle sind bewegliche Sachen, deren sich der Inhaber entledigt oder deren Ent-
 
-sorgung im öffentlichen Interesse geboten ist.17
+sorgung im öffentlichen Interesse geboten ist.16
 6bis Die Entsorgung der Abfälle umfasst ihre Verwertung oder Ablagerung sowie die
-
 Vorstufen Sammlung, Beförderung, Zwischenlagerung und Behandlung. Als
 Behandlung gilt jede physikalische, chemische oder biologische Veränderung der
-Abfälle.18
+Abfälle.17
 6ter Als Umgang gilt jede Tätigkeit im Zusammenhang mit Stoffen, Organismen oder
 
 Abfällen, insbesondere das Herstellen, Einführen, Ausführen, Inverkehrbringen,
-Verwenden, Lagern, Transportieren oder Entsorgen.19
+Verwenden, Lagern, Transportieren oder Entsorgen.18
+7 Anlagen sind Bauten, Verkehrswege und andere ortsfeste Einrichtungen sowie
+
+Terrainveränderungen. Den Anlagen sind Geräte, Maschinen, Fahrzeuge, Schiffe
+und Luftfahrzeuge gleichgestellt.
+8 Umweltinformationen
+
+sind Informationen im Bereich dieses Gesetzes und im
+Bereich der Gesetzgebung über den Natur- und Heimatschutz, den Landschaftsschutz, den Gewässerschutz, den Schutz vor Naturgefahren, die Walderhaltung, die
+Jagd, die Fischerei, die Gentechnik sowie den Klimaschutz.19
+
 11
 12
 13
@@ -178,10 +178,9 @@ Verwenden, Lagern, Transportieren oder Entsorgen.19
 16
 17
 18
+
 19
 
-Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
-(AS 1997 1155; BBl 1993 II 1445).
 Eingefügt durch Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
 (AS 1997 1155; BBl 1993 II 1445).
 Fassung gemäss Anhang Ziff. II 2 des Chemikaliengesetzes vom 15. Dez. 2000, in Kraft
@@ -199,18 +198,15 @@ Eingefügt durch Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
 Eingefügt durch Ziff. I des BG vom 21. Dez. 1995 (AS 1997 1155; BBl 1993 II 1445).
 Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit
 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+Eingefügt durch Art. 2 Ziff. 1 des BB vom 27. Sept. 2013 (Arhus-Konvention), in Kraft
+seit 1. Juni 2014 (AS 2014 1021; BBl 2012 4323).
 
 3
 
 814.01
+Art. 8
 
 Schutz des ökologischen Gleichgewichts
-
-7 Anlagen sind Bauten, Verkehrswege und andere ortsfeste Einrichtungen sowie
-
-Terrainveränderungen. Den Anlagen sind Geräte, Maschinen, Fahrzeuge, Schiffe
-und Luftfahrzeuge gleichgestellt.
-Art. 8
 
 Beurteilung von Einwirkungen
 
@@ -252,6 +248,11 @@ Umweltverträglichkeitsprüfung unterstellt sind Anlagen, welche Umweltbereiche 
 den Schutz der Umwelt voraussichtlich nur mit projekt- oder standortspezifischen
 Massnahmen sichergestellt werden kann.
 
+3 Der Bundesrat bezeichnet die Anlagetypen, die der Umweltverträglichkeitsprüfung
+unterstehen; er kann Schwellenwerte festlegen, ab denen die Prüfung durchzuführen
+ist. Er überprüft die Anlagetypen und die Schwellenwerte periodisch und passt sie
+gegebenenfalls an.
+
 20
 21
 22
@@ -270,14 +271,9 @@ Eingefügt durch Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007
 
 Umweltschutzgesetz
 
-814.01
-
-3 Der Bundesrat bezeichnet die Anlagetypen, die der Umweltverträglichkeitsprüfung
-unterstehen; er kann Schwellenwerte festlegen, ab denen die Prüfung durchzuführen
-ist. Er überprüft die Anlagetypen und die Schwellenwerte periodisch und passt sie
-gegebenenfalls an.
-
 Art. 10b
+
+814.01
 
 Umweltverträglichkeitsbericht
 
@@ -292,11 +288,9 @@ a.
 
 den Ausgangszustand;
 
-b.
-
-das Vorhaben, einschliesslich der vorgesehenen Massnahmen zum Schutze
-der Umwelt und für den Katastrophenfall;
-
+b.24 das Vorhaben, einschliesslich der vorgesehenen Massnahmen zum Schutze
+der Umwelt und für den Katastrophenfall, sowie einen Überblick über die
+wichtigsten allenfalls vom Gesuchsteller geprüften Alternativen;
 c.
 
 die voraussichtlich verbleibende Belastung der Umwelt.
@@ -331,11 +325,88 @@ jedermann eingesehen werden, soweit nicht überwiegende private oder öffentlich
 Interessen die Geheimhaltung erfordern.
 2 Das Fabrikations- und Geschäftsgeheimnis bleibt in jedem Fall gewahrt.
 
+24
+
+Fassung gemäss Art. 2 Ziff. 1 des BB vom 27. Sept. 2013 (Arhus-Konvention), in Kraft
+seit 1. Juni 2014 (AS 2014 1021; BBl 2012 4323).
+
 5
 
 814.01
 
 Schutz des ökologischen Gleichgewichts
+
+4. Kapitel:25 Umweltinformationen
+Art. 10e
+
+Umweltinformation und -beratung
+
+1 Die Behörden informieren die Öffentlichkeit sachgerecht über den Umweltschutz
+
+und den Stand der Umweltbelastung; insbesondere:
+a.
+
+veröffentlichen sie die Erhebungen über die Umweltbelastung und über den
+Erfolg der Massnahmen dieses Gesetzes (Art. 44);
+
+b.
+
+können sie, soweit dies von allgemeinem Interesse ist, nach Anhören der
+Betroffenen veröffentlichen:
+1. die Prüfergebnisse der Konformitätsbewertung serienmässig hergestellter Anlagen (Art. 40),
+2. die Ergebnisse der Kontrolle von Anlagen,
+3. die Auskünfte nach Artikel 46.
+
+2 Vorbehalten bleiben überwiegende private und öffentliche Geheimhaltungsinteressen; das Fabrikations- und Geschäftsgeheimnis bleibt in jedem Fall gewahrt.
+3 Die Umweltschutzfachstellen beraten Behörden und Private. Sie informieren die
+
+Bevölkerung über umweltverträgliches Verhalten und empfehlen Massnahmen zur
+Verminderung der Umweltbelastung.
+4 Die Umweltinformationen sind wenn möglich als offene digitale Datensätze zur
+
+Verfügung zu stellen.
+Art. 10f
+
+Umweltberichte
+
+Der Bundesrat beurteilt mindestens alle vier Jahre den Zustand der Umwelt in der
+Schweiz und erstattet der Bundesversammlung über die Ergebnisse Bericht.
+Art. 10g
+
+Öffentlichkeitsprinzip bei Umweltinformationen
+
+1 Jede Person hat das Recht, in amtlichen Dokumenten enthaltene Umweltinforma-
+
+tionen sowie Informationen im Bereich der Energievorschriften, die sich auch auf
+die Umwelt beziehen, einzusehen und von den Behörden Auskünfte über den Inhalt
+dieser Dokumente zu erhalten.
+2 Bei Behörden des Bundes richtet sich der Anspruch nach dem Öffentlichkeits-
+
+gesetz vom 17. Dezember 200426 (BGÖ). Artikel 23 BGÖ findet nur Anwendung
+auf Dokumente, die Informationen nach Absatz 1 im Bereich von Kernanlagen
+enthalten.
+3 Das Einsichtsrecht gilt auch bei öffentlich-rechtlichen Körperschaften und Pri-
+
+vaten, die mit Vollzugsaufgaben betraut wurden, ohne dass ihnen Verfügungskompetenz im Sinne von Artikel 5 des Verwaltungsverfahrensgesetzes vom
+
+25
+26
+
+6
+
+Eingefügt durch Art. 2 Ziff. 1 des BB vom 27. Sept. 2013 (Arhus-Konvention), in Kraft
+seit 1. Juni 2014 (AS 2014 1021; BBl 2012 4323).
+SR 152.3
+
+Umweltschutzgesetz
+
+814.01
+
+20. Dezember 196827 zukommt. In diesen Fällen erlässt die zuständige Vollzugsbehörde Verfügungen nach Artikel 15 BGÖ.
+4 Bei Behörden der Kantone richtet sich der Anspruch nach dem kantonalen Recht.
+
+Soweit die Kantone noch keine Bestimmungen über den Zugang zu Dokumenten
+erlassen haben, wenden sie die Bestimmungen dieses Gesetzes und des BGÖ sinngemäss an.
 
 2. Titel: Begrenzung der Umweltbelastung
 1. Kapitel:
@@ -385,6 +456,16 @@ Vorschriften über Brenn- und Treibstoffe.
 
 durch unmittelbar auf dieses Gesetz abgestützte Verfügungen vorgeschrieben.
 
+27
+
+SR 172.021
+
+7
+
+814.01
+
+Schutz des ökologischen Gleichgewichts
+
 2. Abschnitt: Immissionen
 Art. 13
 
@@ -404,13 +485,7 @@ Die Immissionsgrenzwerte für Luftverunreinigungen sind so festzulegen, dass nac
 dem Stand der Wissenschaft oder der Erfahrung Immissionen unterhalb dieser Werte
 a.
 
-6
-
 Menschen, Tiere und Pflanzen, ihre Lebensgemeinschaften und Lebensräume nicht gefährden;
-
-Umweltschutzgesetz
-
-814.01
 
 b.
 
@@ -458,6 +533,13 @@ Erleichterungen im Einzelfall
 1 Wäre eine Sanierung nach Artikel 16 Absatz 2 im Einzelfall unverhältnismässig,
 
 gewähren die Behörden Erleichterungen.
+
+8
+
+Umweltschutzgesetz
+
+814.01
+
 2 Die Immissionsgrenzwerte für Luftverunreinigungen und Erschütterungen sowie
 
 der Alarmwert für Lärmimmissionen dürfen jedoch nicht überschritten werden.
@@ -469,12 +551,6 @@ Umbau und Erweiterung sanierungsbedürftiger Anlagen
 
 sie gleichzeitig saniert wird.
 2 Erleichterungen nach Artikel 17 können eingeschränkt oder aufgehoben werden.
-
-7
-
-814.01
-
-Schutz des ökologischen Gleichgewichts
 
 4. Abschnitt:
 Zusätzliche Vorschriften für den Schutz vor Lärm
@@ -525,23 +601,17 @@ Baubewilligungen in lärmbelasteten Gebieten
 1 Baubewilligungen für neue Gebäude, die dem längeren Aufenthalt von Personen
 
 dienen, werden unter Vorbehalt von Absatz 2 nur erteilt, wenn die Immissionsgrenzwerte nicht überschritten werden.
+9
+
+814.01
+
+Schutz des ökologischen Gleichgewichts
+
 2 Sind die Immissionsgrenzwerte überschritten, so werden Baubewilligungen für
 
 Neubauten, die dem längeren Aufenthalt von Personen dienen, nur erteilt, wenn die
-Räume zweckmässig angeordnet und die allenfalls notwendigen zusätzlichen Schallschutzmassnahmen getroffen werden.24
-
-24
-
-8
-
-Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
-(AS 1997 1155; BBl 1993 II 1445).
-
-Umweltschutzgesetz
-
+Räume zweckmässig angeordnet und die allenfalls notwendigen zusätzlichen Schallschutzmassnahmen getroffen werden.28
 Art. 23
-
-814.01
 
 Planungswerte
 
@@ -555,7 +625,7 @@ Anforderungen an Bauzonen
 
 enthalt von Personen dienen, dürfen nur in Gebieten vorgesehen werden, in denen
 die Lärmimmissionen die Planungswerte nicht überschreiten oder in denen diese
-Werte durch planerische, gestalterische oder bauliche Massnahmen eingehalten werden können. Die Umzonung von Bauzonen gilt nicht als Ausscheidung neuer Bauzonen.25
+Werte durch planerische, gestalterische oder bauliche Massnahmen eingehalten werden können. Die Umzonung von Bauzonen gilt nicht als Ausscheidung neuer Bauzonen.29
 2 Werden die Planungswerte in einer bestehenden, aber noch nicht erschlossenen
 
 Bauzone für Wohngebäude oder andere Gebäude, die dem längeren Aufenthalt von
@@ -572,26 +642,28 @@ allein erzeugten Lärmimmissionen die Planungswerte in der Umgebung nicht übers
 2 Besteht ein überwiegendes öffentliches, namentlich auch raumplanerisches Inter-
 
 esse an der Anlage und würde die Einhaltung der Planungswerte zu einer unverhältnismässigen Belastung für das Projekt führen, so können Erleichterungen gewährt
-werden.26 Dabei dürfen jedoch unter Vorbehalt von Absatz 3 die Immissionsgrenzwerte nicht überschritten werden.
+werden.30 Dabei dürfen jedoch unter Vorbehalt von Absatz 3 die Immissionsgrenzwerte nicht überschritten werden.
 3 Können bei der Errichtung von Strassen, Flughäfen, Eisenbahnanlagen oder ande-
 
 ren öffentlichen oder konzessionierten ortsfesten Anlagen durch Massnahmen bei
 der Quelle die Immissionsgrenzwerte nicht eingehalten werden, müssen auf Kosten
 des Eigentümers der Anlage die vom Lärm betroffenen Gebäude durch Schallschutzfenster oder ähnliche bauliche Massnahmen geschützt werden.
+28
+29
+30
 
-25
-26
+10
 
+Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
+(AS 1997 1155; BBl 1993 II 1445).
 Satz eingefügt durch Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
 (AS 1997 1155; BBl 1993 II 1445).
 Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
 (AS 1997 1155; BBl 1993 II 1445).
 
-9
+Umweltschutzgesetz
 
 814.01
-
-Schutz des ökologischen Gleichgewichts
 
 2. Kapitel: Umweltgefährdende Stoffe
 Art. 26
@@ -601,14 +673,14 @@ Selbstkontrolle
 1 Stoffe dürfen nicht für Verwendungen in Verkehr gebracht werden, bei denen sie,
 
 ihre Folgeprodukte oder Abfälle bei vorschriftsgemässem Umgang die Umwelt oder
-mittelbar den Menschen gefährden können.27
+mittelbar den Menschen gefährden können.31
 2 Der Hersteller oder der Importeur führt zu diesem Zweck eine Selbstkontrolle
 
 durch.
 3 Der Bundesrat erlässt Vorschriften über Art, Umfang und Überprüfung der Selbst-
 
-kontrolle.28
-Art. 2729
+kontrolle.32
+Art. 2733
 
 Information der Abnehmer
 
@@ -625,8 +697,8 @@ Umwelt oder mittelbar der Mensch nicht gefährdet werden kann.
 
 2 Der Bundesrat erlässt Vorschriften über Art, Inhalt und Umfang der Information
 
-der Abnehmer.30
-Art. 2831
+der Abnehmer.34
+Art. 2835
 
 Umweltgerechter Umgang
 
@@ -642,16 +714,18 @@ Vorschriften des Bundesrates
 1 Der Bundesrat kann über Stoffe, die aufgrund ihrer Eigenschaften, Verwendungs-
 
 art oder Verbrauchsmenge die Umwelt oder mittelbar den Menschen gefährden können, Vorschriften erlassen.
+2 Diese Vorschriften betreffen namentlich:
 
-27
-28
-29
-30
+a.
+
 31
+32
+33
+34
+35
 
-10
-
-Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
+Stoffe, die gemäss ihrer Bestimmung in die Umwelt gelangen, wie Stoffe zur
+Bekämpfung von Unkräutern und Schädlingen, einschliesslich VorratsFassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
 (AS 1997 1155; BBl 1993 II 1445).
 Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
 (AS 1997 1155; BBl 1993 II 1445).
@@ -662,23 +736,19 @@ seit 1. Aug. 2005 (AS 2004 4763, 2005 2293 Art. 1; BBl 2000 687).
 Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
 (AS 1997 1155; BBl 1993 II 1445).
 
-Umweltschutzgesetz
+11
 
 814.01
 
-2 Diese Vorschriften betreffen namentlich:
+Schutz des ökologischen Gleichgewichts
 
-a.
-
-Stoffe, die gemäss ihrer Bestimmung in die Umwelt gelangen, wie Stoffe zur
-Bekämpfung von Unkräutern und Schädlingen, einschliesslich Vorratsschutz- und Holzschutzmittel, sowie Dünger, Wachstumsregulatoren, Streusalze und Treibgase;
-
+schutz- und Holzschutzmittel, sowie Dünger, Wachstumsregulatoren, Streusalze und Treibgase;
 b.
 
 Stoffe, die oder deren Folgeprodukte sich in der Umwelt anreichern können,
 wie chlorhaltige organische Verbindungen und Schwermetalle.
 
-3. Kapitel:32 Umgang mit Organismen
+3. Kapitel:36 Umgang mit Organismen
 Art. 29a
 
 Grundsätze
@@ -696,7 +766,7 @@ die biologische Vielfalt und deren nachhaltige Nutzung nicht beeinträchtigen.
 
 2 Für den Umgang mit gentechnisch veränderten Organismen gilt das Gentechnik-
 
-gesetz vom 21. März 200333.
+gesetz vom 21. März 200337.
 3 Vorschriften in anderen Bundesgesetzen, die den Schutz der Gesundheit des Men-
 
 schen vor unmittelbaren Gefährdungen durch Organismen bezwecken, bleiben
@@ -717,22 +787,7 @@ oder Bewilligungspflicht ein.
 
 der Melde- oder Bewilligungspflicht oder Ausnahmen davon vorsehen, wenn nach
 dem Stand der Wissenschaft oder nach der Erfahrung eine Verletzung der Grundsätze von Artikel 29a ausgeschlossen ist.
-
-32
-
-33
-
-Eingefügt durch Ziff. I des BG vom 21. Dez. 1995 (AS 1997 1155; BBl 1993 II 1445).
-Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit
-1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-SR 814.91
-
-11
-
-814.01
 Art. 29c
-
-Schutz des ökologischen Gleichgewichts
 
 Freisetzungsversuche
 
@@ -743,9 +798,30 @@ eine Bewilligung des Bundes.
 2 Der Bundesrat bestimmt die Anforderungen und das Verfahren. Er regelt insbe-
 
 sondere:
-a. die Anhörung von Fachleuten;
-b. die finanzielle Sicherstellung der Massnahmen, mit denen allfällige schädliche oder lästige Einwirkungen festgestellt, abgewehrt oder behoben werden;
-c. die Information der Öffentlichkeit.
+36
+
+37
+
+12
+
+Eingefügt durch Ziff. I des BG vom 21. Dez. 1995 (AS 1997 1155; BBl 1993 II 1445).
+Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit
+1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+SR 814.91
+
+Umweltschutzgesetz
+
+a.
+b.
+
+c.
+
+814.01
+
+die Anhörung von Fachleuten;
+die finanzielle Sicherstellung der Massnahmen, mit denen allfällige schädliche oder lästige Einwirkungen festgestellt, abgewehrt oder behoben werden;
+die Information der Öffentlichkeit.
+
 3 Für bestimmte pathogene Organismen kann er Vereinfachungen der Bewilligungs-
 
 pflicht oder Ausnahmen davon vorsehen, wenn nach dem Stand der Wissenschaft oder
@@ -771,31 +847,18 @@ dungen in der Umwelt in Verkehr gebracht werden.
 
 Information der Öffentlichkeit. Für bestimmte pathogene Organismen kann er Vereinfachungen der Bewilligungspflicht oder Ausnahmen davon vorsehen, wenn nach
 dem Stand der Wissenschaft oder nach der Erfahrung eine Verletzung der Grundsätze von Artikel 29a ausgeschlossen ist.
-Art. 29dbis 34
+Art. 29dbis 38
 
 Einspracheverfahren
 
 1 Gesuche um Bewilligungen nach den Artikeln 29c Absatz 1, 29d Absatz 3 und 29f
 
 Absatz 2 Buchstabe b werden von der Bewilligungsbehörde im Bundesblatt publiziert und während 30 Tagen öffentlich aufgelegt.
-2 Wer nach den Vorschriften des Bundesgesetzes vom 20. Dezember 196835 über
-
+2 Wer nach den Vorschriften des Bundesgesetzes vom 20. Dezember 196839 über
 das Verwaltungsverfahren Partei ist, kann während der Auflagefrist bei der Bewilligungsbehörde Einsprache erheben. Wer keine Einsprache erhebt, ist vom weiteren
 Verfahren ausgeschlossen.
-34
-35
-
-12
-
-Eingefügt durch Ziff. II 1 des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3233; BBl 2009 5435).
-SR 172.021
-
-Umweltschutzgesetz
 
 Art. 29e
-
-814.01
 
 Information der Abnehmer
 
@@ -803,9 +866,21 @@ Information der Abnehmer
 
 a.
 
+38
+39
+
 über deren Eigenschaften informieren, die für die Anwendung der Grundsätze von Artikel 29a von Bedeutung sind;
 
+Eingefügt durch Ziff. II 1 des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3233; BBl 2009 5435).
+SR 172.021
+
+13
+
+814.01
 b.
+
+Schutz des ökologischen Gleichgewichts
 
 so anweisen, dass beim bestimmungsgemässen Umgang die Grundsätze von
 Artikel 29a nicht verletzt werden.
@@ -854,32 +929,33 @@ Art. 29g
 Beratende Kommissionen
 
 Die Eidgenössische Fachkommission für die biologische Sicherheit und die Eidgenössische Ethikkommission für die Biotechnologie im Ausserhumanbereich
-(Art. 22 und 23 Gentechnikgesetz vom 21. März 200336) beraten den Bundesrat beim
+(Art. 22 und 23 Gentechnikgesetz vom 21. März 200340) beraten den Bundesrat beim
 Erlass von Vorschriften und beim Vollzug der Bestimmungen über Organismen.
-Art. 29h
+Art. 29h41
 
-Aktenzugang
-
-Jede Person hat Anspruch, auf Gesuch hin bei der Vollzugsbehörde Zugang zu
-Informationen zu erhalten, die beim Vollzug dieses Gesetzes, anderer Bundesgesetze
-oder völkerrechtliche Vereinbarungen über den Umgang mit pathogenen oder gestützt auf Artikel 29f besonders geregelten Organismen erhoben werden. Kein Anspruch besteht, wenn überwiegende private oder öffentliche Interessen entgegenstehen.
-36
-
-SR 814.91
-
-13
-
-814.01
-
-Schutz des ökologischen Gleichgewichts
-
-4. Kapitel:37 Abfälle
+4. Kapitel:42 Abfälle
 1. Abschnitt: Vermeidung und Entsorgung von Abfällen
 Art. 30
 
 Grundsätze
 
 1 Die Erzeugung von Abfällen soll soweit möglich vermieden werden.
+40
+41
+42
+
+14
+
+SR 814.91
+Aufgehoben durch Art. 2 Ziff. 1 des BB vom 27. Sept. 2013 (Arhus-Konvention), mit
+Wirkung seit 1. Juni 2014 (AS 2014 1021; BBl 2012 4323).
+Ursprünglich 3. Kap. Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft
+seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
+
+Umweltschutzgesetz
+
+814.01
+
 2 Abfälle müssen soweit möglich verwertet werden.
 3 Abfälle müssen umweltverträglich und, soweit es möglich und sinnvoll ist, im
 
@@ -926,11 +1002,6 @@ ein Mindestpfand zu erheben und dieses bei der Rücknahme zurückzuerstatten.
 3 Er kann für die Schaffung einer Pfandausgleichskasse sorgen und insbesondere
 
 vorschreiben, dass:
-
-37
-
-14
-
 a.
 
 diejenigen, die pfandbelastete Produkte in Verkehr bringen, Überschüsse aus
@@ -942,14 +1013,7 @@ die Überschüsse für die Deckung von Verlusten aus der Pfandrückerstattung
 und für die Förderung des Rücklaufs pfandbelasteter Produkte verwendet
 werden müssen.
 
-Ursprünglich 3. Kap. Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft
-seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
-
-Umweltschutzgesetz
-
 Art. 30c
-
-814.01
 
 Behandlung
 
@@ -963,6 +1027,12 @@ das Verbrennen natürlicher Wald-, Feld- und Gartenabfälle, wenn dadurch keine
 3 Der Bundesrat kann für bestimmte Abfälle weitere Vorschriften über die Behand-
 
 lung erlassen.
+15
+
+814.01
+
+Schutz des ökologischen Gleichgewichts
+
 Art. 30d
 
 Verwertung
@@ -1015,22 +1085,29 @@ nur mit einer Bewilligung des Bundesamts ausgeführt werden dürfen;
 d.
 
 nur von Unternehmungen entgegengenommen oder eingeführt werden dürfen, die über eine Bewilligung des Kantons verfügen.
-15
-
-814.01
-
-Schutz des ökologischen Gleichgewichts
 
 3 Diese Bewilligungen werden erteilt, wenn Gewähr für eine umweltverträgliche
 
 Entsorgung der Abfälle besteht.
-4 …38
+4 …43
+
+43
+
+16
+
+Aufgehoben durch Ziff. I 2 des BG vom 21. Dez. 2007 über die Aufhebung und
+Vereinfachung von Bewilligungsverfahren, mit Wirkung seit 1. Juni 2008
+(AS 2008 2265; BBl 2007 315).
+
+Umweltschutzgesetz
+
+814.01
 
 Art. 30g
 1 Der Bundesrat kann über den Verkehr mit anderen Abfällen Vorschriften nach
 
 Artikel 30f Absätze 1 und 2 erlassen, wenn keine Gewähr für eine umweltverträgliche Entsorgung besteht.
-2 …39
+2 …44
 
 Art. 30h
 
@@ -1062,13 +1139,6 @@ Sie vermeiden Überkapazitäten an Abfallanlagen.
 
 Führt die Vermittlung des Bundes nicht zu einer Einigung, so kann der Bundesrat
 die Kantone anweisen:
-
-38
-
-39
-
-16
-
 a.
 
 festzulegen, aus welchen Gebieten den Anlagen Abfälle zur Behandlung,
@@ -1081,18 +1151,8 @@ Standorte für Abfallanlagen festzulegen;
 c.
 
 anderen Kantonen geeignete Abfallanlagen zur Verfügung zu stellen; nötigenfalls regelt er die Kostenverteilung.
-Aufgehoben durch Ziff. I 2 des BG vom 21. Dez. 2007 über die Aufhebung und
-Vereinfachung von Bewilligungsverfahren, mit Wirkung seit 1. Juni 2008
-(AS 2008 2265; BBl 2007 315).
-Aufgehoben durch Ziff. I 2 des BG vom 21. Dez. 2007 über die Aufhebung und
-Vereinfachung von Bewilligungsverfahren, mit Wirkung seit 1. Juni 2008
-(AS 2008 2265; BBl 2007 315).
-
-Umweltschutzgesetz
 
 Art. 31b
-
-814.01
 
 Entsorgung der Siedlungsabfälle
 
@@ -1100,10 +1160,22 @@ Entsorgung der Siedlungsabfälle
 
 lichen Abwasserreinigung sowie Abfälle, deren Inhaber nicht ermittelt werden kann
 oder zahlungsunfähig ist, werden von den Kantonen entsorgt. Für Abfälle, die nach
-besonderen Vorschriften des Bundes vom Inhaber verwertet oder von Dritten zurückgenommen werden müssen, richtet sich die Entsorgungspflicht nach Artikel 31c.
+besonderen Vorschriften des Bundes vom Inhaber verwertet oder von Dritten zu44
+
+Aufgehoben durch Ziff. I 2 des BG vom 21. Dez. 2007 über die Aufhebung und
+Vereinfachung von Bewilligungsverfahren, mit Wirkung seit 1. Juni 2008
+(AS 2008 2265; BBl 2007 315).
+
+17
+
+814.01
+
+Schutz des ökologischen Gleichgewichts
+
+rückgenommen werden müssen, richtet sich die Entsorgungspflicht nach Artikel 31c.
 2 Die Kantone legen für diese Abfälle Einzugsgebiete fest und sorgen für einen wirt-
 
-schaftlichen Betrieb der Abfallanlagen.40
+schaftlichen Betrieb der Abfallanlagen.45
 3 Der Inhaber muss die Abfälle den von den Kantonen vorgesehenen Sammlungen
 
 oder Sammelstellen übergeben.
@@ -1135,7 +1207,7 @@ Abfälle, für die der Bundesrat die Kostentragung anders regelt.
 
 wegen Zahlungsunfähigkeit nicht erfüllen, so tragen die Kantone die Kosten der
 Entsorgung.
-Art. 32a41
+Art. 32a46
 
 Finanzierung bei Siedlungsabfällen
 
@@ -1145,8 +1217,10 @@ abfälle, soweit sie ihnen übertragen ist, mit Gebühren oder anderen Abgaben d
 Verursachern überbunden werden. Bei der Ausgestaltung der Abgaben werden
 insbesondere berücksichtigt:
 
-40
-41
+45
+46
+
+18
 
 a.
 
@@ -1156,17 +1230,6 @@ b.
 
 die Kosten für Bau, Betrieb und Unterhalt der Abfallanlagen;
 
-Fassung gemäss Ziff. II des BG vom 20. Juni 1997, in Kraft seit 1. Nov. 1997
-(AS 1997 2243; BBl 1996 IV 1217).
-Eingefügt durch Ziff. II des BG vom 20. Juni 1997, in Kraft seit 1. Nov. 1997
-(AS 1997 2243; BBl 1996 IV 1217).
-
-17
-
-814.01
-
-Schutz des ökologischen Gleichgewichts
-
 c.
 
 die zur Substanzerhaltung solcher Anlagen erforderlichen Abschreibungen;
@@ -1175,7 +1238,16 @@ d.
 
 die Zinsen;
 
+Fassung gemäss Ziff. II des BG vom 20. Juni 1997, in Kraft seit 1. Nov. 1997
+(AS 1997 2243; BBl 1996 IV 1217).
+Eingefügt durch Ziff. II des BG vom 20. Juni 1997, in Kraft seit 1. Nov. 1997
+(AS 1997 2243; BBl 1996 IV 1217).
+
+Umweltschutzgesetz
+
 e.
+
+814.01
 
 der geplante Investitionsbedarf für Unterhalt, Sanierung und Ersatz, für Anpassungen an gesetzliche Anforderungen sowie für betriebliche Optimierungen.
 
@@ -1186,7 +1258,7 @@ finanziert werden.
 3 Die Inhaber der Abfallanlagen müssen die erforderlichen Rückstellungen bilden.
 4 Die Grundlagen für die Berechnung der Abgaben sind öffentlich zugänglich.
 
-Art. 32abis 42
+Art. 32abis 47
 
 Vorgezogene Entsorgungsgebühr
 
@@ -1199,7 +1271,7 @@ Entsorgungsgebühr zu entrichten. Diese wird für die Finanzierung der Entsorgun
 der Abfälle durch Private oder öffentlichrechtliche Körperschaften verwendet.
 2 Der Bundesrat legt aufgrund der Entsorgungskosten den Mindest- und den Höchst-
 
-betrag der Gebühr fest. In diesem Rahmen bestimmt das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation43 die Höhe der Gebühr.
+betrag der Gebühr fest. In diesem Rahmen bestimmt das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation48 die Höhe der Gebühr.
 3 Der Bundesrat regelt die Erhebung und Verwendung der Gebühr. Er kann insbe-
 
 sondere vorschreiben, dass diejenigen, die Produkte in Verkehr bringen, den Verbraucher über die Höhe der Gebühr in geeigneter Weise in Kenntnis setzen.
@@ -1221,31 +1293,29 @@ die Sicherstellung erst 60 Tage nach Eingang der Meldung aussetzt oder aufhört.
 4 Der Bundesrat kann über die Sicherstellung Vorschriften erlassen. Insbesondere
 
 kann er:
+a.
 
-42
-43
+47
+48
 
-18
+deren Umfang und Dauer festlegen oder dies im Einzelfall der Behörde
+überlassen;
 
 Ursprünglich Art. 32a.
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
 wurde im ganzen Text vorgenommen.
 
-Umweltschutzgesetz
+19
 
 814.01
-
-a.
-
-deren Umfang und Dauer festlegen oder dies im Einzelfall der Behörde
-überlassen;
-
 b.
+
+Schutz des ökologischen Gleichgewichts
 
 vorsehen, dass das Gelände von Deponien bei ihrem Abschluss in das Eigentum des Kantons übergeht, und Vorschriften über eine allfällige Entschädigung erlassen.
 
-Art. 32bbis 44
+Art. 32bbis 49
 
 Finanzierung bei Aushubmaterial von belasteten Standorten
 
@@ -1280,7 +1350,7 @@ gemacht werden. Es gilt die entsprechende Zivilprozessordnung.
 
 gemacht werden.
 
-4. Abschnitt:45 Sanierung belasteter Standorte
+4. Abschnitt:50 Sanierung belasteter Standorte
 Art. 32c
 
 Pflicht zur Sanierung
@@ -1295,28 +1365,31 @@ und die Dringlichkeit von Sanierungen Vorschriften erlassen.
 3 Sie können die Untersuchung, Überwachung und Sanierung belasteter Standorte
 
 selber durchführen oder Dritte damit beauftragen, wenn:
+
+49
+50
+
+20
+
 a.
-44
-45
 
 dies zur Abwehr einer unmittelbar drohenden Einwirkung notwendig ist;
-Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Nov. 2006
-(AS 2006 2677; BBl 2003 5008 5043).
-Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Nov. 2006
-(AS 2006 2677; BBl 2003 5008 5043).
-
-19
-
-814.01
-
-Schutz des ökologischen Gleichgewichts
 
 b.
 
 der Pflichtige nicht in der Lage ist, für die Durchführung der Massnahmen
 zu sorgen; oder
 
+Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Nov. 2006
+(AS 2006 2677; BBl 2003 5008 5043).
+Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Nov. 2006
+(AS 2006 2677; BBl 2003 5008 5043).
+
+Umweltschutzgesetz
+
 c.
+
+814.01
 
 der Pflichtige trotz Mahnung und Fristansetzung untätig bleibt.
 
@@ -1342,7 +1415,7 @@ ursacher dies verlangt oder die Behörde die Massnahmen selber durchführt.
 
 den Eintrag vorgesehenen Standortes, dass dieser nicht belastet ist, so trägt das
 zuständige Gemeinwesen die Kosten für die notwendigen Untersuchungsmassnahmen.
-Art. 32dbis.46
+Art. 32dbis.51
 
 Sicherstellung der Kostendeckung
 
@@ -1372,21 +1445,21 @@ wer Abfälle zur Ablagerung ausführt, auf der Ausfuhr von Abfällen.
 2 Er legt die Abgabesätze fest und berücksichtigt dabei insbesondere die zu erwar-
 
 tenden Kosten und die verschiedenen Arten von Deponien. Die Abgabesätze betragen höchstens 20 Prozent der durchschnittlichen Ablagerungskosten.
+3 Der Bund verwendet den Ertrag aus den Abgaben ausschliesslich für die Abgel-
 
-46
+tung der Kosten von folgenden Massnahmen:
 
-20
+51
 
 Eingefügt durch Ziff. I des BG vom 22. März 2013, in Kraft seit 1. Nov. 2013
 (AS 2013 3241; BBl 2012 9391 9403).
 
-Umweltschutzgesetz
+21
 
 814.01
 
-3 Der Bund verwendet den Ertrag aus den Abgaben ausschliesslich für die Abgel-
+Schutz des ökologischen Gleichgewichts
 
-tung der Kosten von folgenden Massnahmen:
 a.
 
 Erstellung der Kataster belasteter Standorte, wenn deren Inhabern bis am
@@ -1401,7 +1474,7 @@ die seit dem 1. Februar 1996 keine Abfälle mehr gelangt sind, wenn:
 oder
 2. auf den Standort zu einem wesentlichen Teil Siedlungsabfälle abgelagert worden sind;
 
-c.47 Untersuchung, Überwachung und Sanierung von belasteten Standorten bei
+c.52 Untersuchung, Überwachung und Sanierung von belasteten Standorten bei
 Schiessanlagen, die nicht einem überwiegend gewerblichen Zweck dienen,
 wenn:
 1. auf Standorte in Grundwasserschutzzonen nach dem 31. Dezember
@@ -1428,7 +1501,7 @@ für Abgeltungen nach Absatz 3 Buchstabe c bei 300-m-Schiessanlagen pauschal 800
 
 c.
 
-für die übrigen Standorte 40 Prozent der anrechenbaren Kosten.48
+für die übrigen Standorte 40 Prozent der anrechenbaren Kosten.53
 
 5 Der Bundesrat erlässt Vorschriften über das Verfahren der Abgabenerhebung und
 
@@ -1437,9 +1510,11 @@ der Abgeltungen sowie über die anrechenbaren Kosten.
 
 Sanierung von belasteten Standorten eigene Abgaben vorsehen.
 
-47
+52
 
-48
+53
+
+22
 
 Fassung gemäss Ziff. I des BG vom 20. März 2009 (Abgeltungsansprüche bei
 Sanierungen von Schiessanlagen), in Kraft seit 1. Okt. 2009 (AS 2009 4739;
@@ -1448,13 +1523,11 @@ Fassung gemäss Ziff. I des BG vom 20. März 2009 (Abgeltungsansprüche bei
 Sanierungen von Schiessanlagen), in Kraft seit 1. Okt. 2009 (AS 2009 4739;
 BBl 2008 9213 9223).
 
-21
+Umweltschutzgesetz
 
 814.01
 
-Schutz des ökologischen Gleichgewichts
-
-5. Kapitel:49 Belastungen des Bodens
+5. Kapitel:54 Belastungen des Bodens
 Art. 33
 
 Massnahmen gegen Bodenbelastungen
@@ -1462,8 +1535,8 @@ Massnahmen gegen Bodenbelastungen
 1 Zur langfristigen Erhaltung der Bodenfruchtbarkeit werden Massnahmen gegen
 
 chemische und biologische Bodenbelastungen in den Ausführungsvorschriften zum
-Gewässerschutzgesetz vom 24. Januar 199150, zum Katastrophenschutz, zur Luftreinhaltung, zum Umgang mit Stoffen und Organismen sowie zu den Abfällen und
-zu den Lenkungsabgaben geregelt.51
+Gewässerschutzgesetz vom 24. Januar 199155, zum Katastrophenschutz, zur Luftreinhaltung, zum Umgang mit Stoffen und Organismen sowie zu den Abfällen und
+zu den Lenkungsabgaben geregelt.56
 2 Der Boden darf nur so weit physikalisch belastet werden, dass seine Fruchtbarkeit
 
 nicht nachhaltig beeinträchtigt wird; dies gilt nicht für die bauliche Nutzung des
@@ -1481,7 +1554,7 @@ Anlagen, über die Verwendung von Stoffen und Organismen oder über physikalisch
 2 Gefährdet die Bodenbelastung Menschen, Tiere oder Pflanzen, so schränken die
 
 Kantone die Nutzung des Bodens im erforderlichen Mass ein.
-3 Soll der Boden gartenbaulich, land- oder waldwirtschaftlich52 genutzt werden und
+3 Soll der Boden gartenbaulich, land- oder waldwirtschaftlich57 genutzt werden und
 
 ist eine standortübliche Bewirtschaftung ohne Gefährdung von Menschen, Tieren
 oder Pflanzen nicht möglich, so ordnen die Kantone Massnahmen an, mit denen die
@@ -1501,12 +1574,10 @@ mehr gewährleistet ist.
 
 Stand der Wissenschaft oder der Erfahrung bestimmte Nutzungen ohne Gefährdung
 von Menschen, Tieren oder Pflanzen nicht möglich sind.
-49
-50
-51
-52
-
-22
+54
+55
+56
+57
 
 Ursprünglich 4. Kap. Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft
 seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
@@ -1516,11 +1587,13 @@ in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 Ausdruck gemäss Ziff. II 1 des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3233; BBl 2009 5435). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 
-Umweltschutzgesetz
+23
 
 814.01
 
-6. Kapitel:53 Lenkungsabgaben
+Schutz des ökologischen Gleichgewichts
+
+6. Kapitel:58 Lenkungsabgaben
 Art. 35a
 
 Flüchtige organische Verbindungen
@@ -1585,25 +1658,25 @@ Prozentsatz für die einzelnen Stufen im Voraus fest.
 
 gleichmässig an die Bevölkerung verteilt. Der Bundesrat regelt Art und Verfahren
 der Verteilung. Er kann die Kantone, öffentlichrechtliche Körperschaften oder Private mit der Verteilung beauftragen.
-53
+58
+
+24
 
 Eingefügt durch Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
 (AS 1997 1155; BBl 1993 II 1445).
 
-23
-
-814.01
-
-Schutz des ökologischen Gleichgewichts
+Umweltschutzgesetz
 
 Art. 35b
+
+814.01
 
 Schwefelgehalt von Heizöl «Extraleicht»
 
 1 Wer Heizöl «Extraleicht» mit einem Schwefelgehalt von mehr als 0,1 Prozent
 
 (% Masse) einführt oder im Inland herstellt oder gewinnt, entrichtet dem Bund eine
-Lenkungsabgabe.54
+Lenkungsabgabe.59
 2 Von der Abgabe befreit ist Heizöl «Extraleicht» mit einem Schwefelgehalt von
 
 mehr als 0,1 Prozent (% Masse), das durch- oder ausgeführt wird.
@@ -1630,7 +1703,7 @@ die Bedürfnisse der Landesversorgung.
 
 gleichmässig an die Bevölkerung verteilt. Der Bundesrat regelt Art und Verfahren
 der Verteilung. Er kann die Kantone, öffentlichrechtliche Körperschaften oder Private mit der Verteilung beauftragen.
-Art. 35bbis 55
+Art. 35bbis 60
 
 Schwefelgehalt von Benzin und Dieselöl
 
@@ -1651,10 +1724,8 @@ legen.
 
 sichtigt dabei insbesondere:
 
-54
-55
-
-24
+59
+60
 
 a.
 
@@ -1664,21 +1735,21 @@ b.
 
 die Anforderungen des Klimaschutzes;
 
+c.
+
+die Mehrkosten der Herstellung und der Verteilung von Benzin und Dieselöl
+mit einem Schwefelgehalt von 0,001 Prozent (% Masse);
 Fassung gemäss Anhang 2 Ziff. 6 des Mineralölsteuergesetzes vom 21. Juni 1996,
 in Kraft seit 1. Jan. 1997 (AS 1996 3371; BBl 1995 III 137).
 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4215; BBl 2002 6464).
 
-Umweltschutzgesetz
+25
 
 814.01
-
-c.
-
-die Mehrkosten der Herstellung und der Verteilung von Benzin und Dieselöl
-mit einem Schwefelgehalt von 0,001 Prozent (% Masse);
-
 d.
+
+Schutz des ökologischen Gleichgewichts
 
 die Bedürfnisse der Landesversorgung.
 
@@ -1696,11 +1767,11 @@ Abgabepflicht und Verfahren
 a.
 
 für Abgaben auf flüchtigen organischen Verbindungen: die bei der Einfuhr
-nach dem Zollgesetz vom 1. Oktober 192556 (ZG) Zahlungspflichtigen sowie
+nach dem Zollgesetz vom 1. Oktober 192561 (ZG) Zahlungspflichtigen sowie
 die Hersteller und Erzeuger im Inland;
 
-b.57 für Abgaben auf Heizöl «Extraleicht» sowie auf Benzin und Dieselöl: die
-nach dem Mineralölsteuergesetz vom 21. Juni 199658 (MinöStG) Steuerpflichtigen.59
+b.62 für Abgaben auf Heizöl «Extraleicht» sowie auf Benzin und Dieselöl: die
+nach dem Mineralölsteuergesetz vom 21. Juni 199663 (MinöStG) Steuerpflichtigen.64
 2 Kann erst nach der Abgabeerhebung nachgewiesen werden, dass die Vorausset-
 
 zungen für eine Abgabebefreiung gegeben sind, so werden die Abgaben zurückerstattet. Der Bundesrat kann die Anforderungen an den Nachweis festlegen und die
@@ -1708,21 +1779,24 @@ Rückerstattung ausschliessen, wenn sie einen unverhältnismässigen Aufwand erf
 3 Der
 
 Bundesrat regelt das Verfahren für die Erhebung und Rückerstattung der
-Abgaben auf flüchtigen organischen Verbindungen. Ist die Ein- oder Ausfuhr betroffen, so gelten die entsprechenden Verfahrensbestimmungen der Zollgesetzgebung.60
+Abgaben auf flüchtigen organischen Verbindungen. Ist die Ein- oder Ausfuhr betroffen, so gelten die entsprechenden Verfahrensbestimmungen der Zollgesetzgebung.65
 
 3bis Ist die Ein- oder Ausfuhr, die Herstellung oder die Gewinnung im Inland von
 Heizöl «Extraleicht», Benzin oder Dieselöl betroffen, so gelten für die Erhebung und
-Rückerstattung die entsprechenden Verfahrensbestimmungen des MinöStG.61
+Rückerstattung die entsprechenden Verfahrensbestimmungen des MinöStG.66
 4 Wer Stoffe oder Organismen, die der Abgabe unterworfen sind, im Inland herstellt
 
 oder erzeugt, muss diese deklarieren.
-56
 
-57
-58
-59
-60
 61
+
+62
+63
+64
+65
+66
+
+26
 
 [BS 6 465; AS 1956 587, 1959 1343 Art. 11 Ziff. III, 1973 644, 1974 1857 Anhang
 Ziff. 7, 1980 1793 Ziff. I 1, 1992 1670 Ziff. III, 1994 1634 Ziff. I 3, 1995 1816,
@@ -1741,11 +1815,9 @@ Eingefügt durch Anhang 2 Ziff. 6 des Mineralölsteuergesetzes vom 21. Juni 1996
 (AS 1996 3371; BBl 1995 III 137). Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in
 Kraft seit 1. Jan. 2004 (AS 2003 4215; BBl 2002 6464).
 
-25
+Umweltschutzgesetz
 
 814.01
-
-Schutz des ökologischen Gleichgewichts
 
 3. Titel: Vollzug, Förderung und Verfahren
 1. Kapitel: Vollzug
@@ -1755,7 +1827,7 @@ Art. 36
 Vollzugskompetenzen der Kantone
 
 Unter Vorbehalt von Artikel 41 obliegt der Vollzug dieses Gesetzes den Kantonen.
-Art. 3762
+Art. 3767
 
 Ausführungsvorschriften der Kantone
 
@@ -1793,18 +1865,14 @@ b.
 
 vorsehen, dass die für anwendbar erklärten Vorschriften und Normen auf
 besondere Art veröffentlicht werden und dass auf die Übersetzung in die
-Amtssprachen verzichtet wird.63
+Amtssprachen verzichtet wird.68
 
-2 Er kann völkerrechtliche Vereinbarungen abschliessen über:64
+2 Er kann völkerrechtliche Vereinbarungen abschliessen über:69
 
-a.
-62
-63
-64
+67
+68
+69
 
-26
-
-technische Vorschriften;
 Fassung gemäss Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007
 (AS 2007 2701, 2012 2389; BBl 2005 5351 5391).
 Eingefügt durch Anhang Ziff. II 2 des Chemikaliengesetzes vom 15. Dez. 2000, in Kraft
@@ -1812,12 +1880,17 @@ seit 1. Jan. 2005 (AS 2004 4763, 2005 2293 Art. 1; BBl 2000 687).
 Fassung gemäss Anhang Ziff. II 2 des Chemikaliengesetzes vom 15. Dez. 2000, in Kraft
 seit 1. Aug. 2005 (AS 2004 4763, 2005 2293 Art. 1; BBl 2000 687).
 
-Umweltschutzgesetz
+27
 
 814.01
+a.
 
-abis.65 umweltgefährdende Stoffe (Art. 26–29);
-b.66 Vermeidung und Entsorgung von Abfällen;
+Schutz des ökologischen Gleichgewichts
+
+technische Vorschriften;
+
+abis.70 umweltgefährdende Stoffe (Art. 26–29);
+b.71 Vermeidung und Entsorgung von Abfällen;
 c.
 
 Zusammenarbeit in grenznahen Gebieten durch die Schaffung zwischenstaatlicher Kommissionen mit beratender Funktion;
@@ -1830,9 +1903,9 @@ e.
 
 Forschung und Ausbildung.
 
-3 …67
+3 …72
 
-Art. 4068
+Art. 4073
 
 Inverkehrbringen serienmässig hergestellter Anlagen
 
@@ -1854,20 +1927,18 @@ und Treibstoffe), 26 (Selbstkontrolle), 27 (Information der Abnehmer), 29 (Vorsc
 Entsorgungsgebühr), 32e Absätze 1–4 (Abgabe zur Finanzierung von Sanierungen),
 35a–35c (Lenkungsabgaben), 39 (Ausführungsvorschriften und völkerrechtliche
 Vereinbarungen), 40 (Inverkehrbringen serienmässig hergestellter Anlagen) und 46
-Absatz 3 (Angaben über Stoffe und Organismen); er kann für bestimmte Teilaufgaben die Kantone beiziehen.69
+Absatz 3 (Angaben über Stoffe und Organismen); er kann für bestimmte Teilaufgaben die Kantone beiziehen.74
 2 Die Bundesbehörde, die ein anderes Bundesgesetz oder einen Staatsvertrag voll-
 
 zieht, ist bei der Erfüllung dieser Aufgabe auch für den Vollzug des Umweltschutzgesetzes zuständig. Sie hört vor ihrem Entscheid die betroffenen Kantone an. Das
-Bundesamt und die übrigen betroffenen Bundesstellen wirken nach den Artikeln 62a
-und 62b des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März
-199770 beim Vollzug mit.71
 
-65
-66
-67
-68
-69
 70
+71
+72
+73
+74
+
+28
 
 Eingefügt durch Anhang Ziff. II 2 des Chemikaliengesetzes vom 15. Dez. 2000, in Kraft
 seit 1. Aug. 2005 (AS 2004 4763, 2005 2293 Art. 1; BBl 2000 687).
@@ -1878,22 +1949,22 @@ mit Wirkung seit 1. Sept. 2005 (AS 2005 4099; BBl 2004 533).
 Fassung gemäss Anhang Ziff. 2 des BG vom 6. Okt. 1995 über die technischen Handelshemmnisse, in Kraft seit 1. Juli 1996 (AS 1996 1725; BBl 1995 II 521).
 Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit
 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-SR 172.010
 
-27
+Umweltschutzgesetz
 
 814.01
 
-Schutz des ökologischen Gleichgewichts
-
+Bundesamt und die übrigen betroffenen Bundesstellen wirken nach den Artikeln 62a
+und 62b des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März
+199775 beim Vollzug mit.76
 3 Eignet sich das Verfahren nach Absatz 2 für bestimmte Aufgaben nicht, so regelt
 
-der Bundesrat den Vollzug durch die betroffenen Bundesstellen.72
+der Bundesrat den Vollzug durch die betroffenen Bundesstellen.77
 4 Die Vollzugsbehörden des Bundes berücksichtigen die Umweltschutzmassnahmen
 
-der Kantone.73
+der Kantone.78
 
-2a. Abschnitt:74 Zusammenarbeit mit der Wirtschaft
+2a. Abschnitt:79 Zusammenarbeit mit der Wirtschaft
 Art. 41a
 1 Der Bund und, im Rahmen ihrer Zuständigkeit, die Kantone arbeiten für den Voll-
 
@@ -1913,26 +1984,18 @@ Umweltschutzfachstellen
 1 Die Kantone richten für die Beurteilung von Umweltschutzfragen eine Fachstelle
 
 ein oder bezeichnen hiefür geeignete bestehende Amtsstellen.
-2 Das Bundesamt ist die Fachstelle des Bundes.75
+2 Das Bundesamt ist die Fachstelle des Bundes.80
 
-Art. 43
-
-Auslagerung von Vollzugsaufgaben76
-
-Die Vollzugsbehörden können öffentlichrechtliche Körperschaften oder Private mit
-Vollzugsaufgaben betrauen, insbesondere mit der Kontrolle und Überwachung.
-
-71
-
-72
-
-73
-74
 75
 76
 
-28
+77
 
+78
+79
+80
+
+SR 172.010
 Fassung gemäss Ziff. I 14 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
@@ -1944,14 +2007,20 @@ Eingefügt durch Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
 (AS 1997 1155; BBl 1993 II 1445).
 Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
 (AS 1997 1155; BBl 1993 II 1445).
-Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
-(AS 1997 1155; BBl 1993 II 1445).
 
-Umweltschutzgesetz
-
-Art. 43a77
+29
 
 814.01
+
+Schutz des ökologischen Gleichgewichts
+
+Art. 43
+
+Auslagerung von Vollzugsaufgaben81
+
+Die Vollzugsbehörden können öffentlichrechtliche Körperschaften oder Private mit
+Vollzugsaufgaben betrauen, insbesondere mit der Kontrolle und Überwachung.
+Art. 43a82
 
 Umweltzeichen und Umweltmanagement
 
@@ -1980,8 +2049,8 @@ fen den Erfolg der Massnahmen dieses Gesetzes.
 Datensammlungen.
 3 Er bestimmt, welche Angaben, die auf Grund der Gentechnik-, Lebensmittel-,
 
-Heilmittel-, Chemikalien-, Landwirtschafts-, Epidemien- und Tierseuchengesetzgebung über Stoffe und Organismen erhoben werden, dem Bundesamt zur Verfügung zu stellen sind.78
-Art. 44a79
+Heilmittel-, Chemikalien-, Landwirtschafts-, Epidemien- und Tierseuchengesetzgebung über Stoffe und Organismen erhoben werden, dem Bundesamt zur Verfügung zu stellen sind.83
+Art. 44a84
 
 Massnahmenpläne bei Luftverunreinigungen
 
@@ -1997,33 +2066,34 @@ zu schaffen sind.
 3 Sieht ein Plan Massnahmen vor, die in die Zuständigkeit des Bundes fallen, so
 
 stellen die Kantone dem Bundesrat die entsprechenden Anträge.
-Art. 4580
 
-Periodische Kontrollen
+81
+82
+83
+84
 
-Der Bundesrat kann die regelmässige Kontrolle von Anlagen wie Ölfeuerungen,
-Abfallanlagen und Baumaschinen vorschreiben.
+30
 
-77
-78
-79
-80
-
+Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
+(AS 1997 1155; BBl 1993 II 1445).
 Eingefügt durch Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
 (AS 1997 1155; BBl 1993 II 1445).
 Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit
 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 Eingefügt durch Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
 (AS 1997 1155; BBl 1993 II 1445).
-Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
-(AS 1997 1155; BBl 1993 II 1445).
 
-29
+Umweltschutzgesetz
+
+Art. 4585
 
 814.01
-Art. 46
 
-Schutz des ökologischen Gleichgewichts
+Periodische Kontrollen
+
+Der Bundesrat kann die regelmässige Kontrolle von Anlagen wie Ölfeuerungen,
+Abfallanlagen und Baumaschinen vorschreiben.
+Art. 46
 
 Auskunftspflicht
 
@@ -2033,63 +2103,64 @@ künfte zu erteilen, nötigenfalls Abklärungen durchzuführen oder zu dulden.
 2 Der Bundesrat oder die Kantone können anordnen, dass Verzeichnisse mit Anga-
 
 ben über Luftverunreinigungen, Lärm und Erschütterungen, über Abfälle und deren
-Entsorgung sowie über die Art, Menge und Beurteilung von Stoffen und Organismen geführt, aufbewahrt und den Behörden auf Verlangen zugestellt werden.81
+Entsorgung sowie über die Art, Menge und Beurteilung von Stoffen und Organismen geführt, aufbewahrt und den Behörden auf Verlangen zugestellt werden.86
 3 Der Bundesrat kann anordnen, dass Angaben gemacht werden über Stoffe oder
 
-Organismen, welche die Umwelt gefährden können oder erstmals in Verkehr gebracht werden sollen.82
+Organismen, welche die Umwelt gefährden können oder erstmals in Verkehr gebracht werden sollen.87
 Art. 47
+1 und 2
 
-Information und Schweigepflicht
+Amtsgeheimnis88
+…89
 
-1 Die
-
-Prüfergebnisse für die Konformitätsbewertung serienmässig hergestellter
-Anlagen sind auf Anfrage bekannt zu geben und periodisch zu veröffentlichen.83
-
-2 Die zuständigen Behörden können die Ergebnisse der Kontrolle von Anlagen und
-
-die Auskünfte nach Artikel 46 nach Anhören der Betroffenen veröffentlichen, wenn
-sie von allgemeinem Interesse sind. Auf Anfrage sind die Ergebnisse der Kontrolle
-bekannt zu geben, wenn nicht überwiegende Interessen entgegenstehen. Das Fabrikations- und Geschäftsgeheimnis bleibt in jedem Fall gewahrt.
 3 Alle mit dem Vollzug dieses Gesetzes beauftragten Personen sowie Experten und
 
 Mitglieder von Kommissionen und Fachausschüssen unterstehen dem Amtsgeheimnis.
 4 Vertrauliche Informationen, die beim Vollzug dieses Gesetzes erhoben werden,
 
-dürfen an ausländische Behörden und internationale Organisationen nur dann weitergegeben werden, wenn eine völkerrechtliche Vereinbarung, Beschlüsse internationaler Organisationen oder ein Bundesgesetz dies bestimmen.84 Der Bundesrat regelt
-die Zuständigkeiten und das Verfahren.85
+dürfen an ausländische Behörden und internationale Organisationen nur dann weitergegeben werden, wenn eine völkerrechtliche Vereinbarung, Beschlüsse internationaler Organisationen oder ein Bundesgesetz dies bestimmen.90 Der Bundesrat regelt
+die Zuständigkeiten und das Verfahren.91
 Art. 48
 
 Gebühren
 
-1 Für Bewilligungen, Kontrollen und besondere Dienstleistungen nach diesem Ge-
+1 Für
 
-setz wird eine Gebühr erhoben.
-2 Im Bund bestimmt der Bundesrat, in den Kantonen die nach kantonalem Recht
+Bewilligungen, Kontrollen und besondere Dienstleistungen nach diesem
+Gesetz wird eine Gebühr erhoben.
 
-zuständige Behörde die Ansätze.
-
-81
-82
-83
-84
 85
-
-30
+86
+87
+88
+89
+90
+91
 
 Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
 (AS 1997 1155; BBl 1993 II 1445).
 Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
 (AS 1997 1155; BBl 1993 II 1445).
-Fassung gemäss Anhang Ziff. 2 des BG vom 6. Okt. 1995 über die technischen Handelshemmnisse, in Kraft seit 1. Juli 1996 (AS 1996 1725; BBl 1995 II 521).
+Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
+(AS 1997 1155; BBl 1993 II 1445).
+Fassung gemäss Art. 2 Ziff. 1 des BB vom 27. Sept. 2013 (Aarhus-Konvention), in Kraft
+seit 1. Juni 2014 (AS 2014 1021; BBl 2012 4323).
+Aufgehoben durch Art. 2 Ziff. 1 des BB vom 27. Sept. 2013 (Aarhus-Konvention), mit
+Wirkung seit 1. Juni 2014 (AS 2014 1021; BBl 2012 4323).
 Fassung gemäss Anhang Ziff. II 2 des Chemikaliengesetzes vom 15. Dez. 2000, in Kraft
 seit 1. Aug. 2005 (AS 2004 4763, 2005 2293 Art. 1; BBl 2000 687).
 Eingefügt durch Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
 (AS 1997 1155; BBl 1993 II 1445).
 
-Umweltschutzgesetz
+31
 
 814.01
+
+Schutz des ökologischen Gleichgewichts
+
+2 Im Bund bestimmt der Bundesrat, in den Kantonen die nach kantonalem Recht
+
+zuständige Behörde die Ansätze.
 
 2. Kapitel: Förderung
 Art. 49
@@ -2098,11 +2169,11 @@ Ausbildung und Forschung
 
 1 Der Bund kann die Aus- und Weiterbildung der mit Aufgaben nach diesem Gesetz
 
-betrauten Personen fördern.86
+betrauten Personen fördern.92
 2 Er
 
 kann Forschungsarbeiten und Technologiefolgen-Abschätzungen in Auftrag
-geben oder unterstützen.87
+geben oder unterstützen.93
 
 3 Er
 
@@ -2111,8 +2182,8 @@ Umweltbelastung im öffentlichen Interesse vermindert werden kann. Die Finanzhil
 einer kommerziellen Verwertung der Entwicklungsergebnisse nach Massgabe der
 erzielten Erträge zurückerstattet werden. Im Rhythmus von fünf Jahren beurteilt der
 Bundesrat generell die Wirkung der Förderung und erstattet den eidgenössischen
-Räten über die Ergebnisse Bericht.88
-Art. 5089
+Räten über die Ergebnisse Bericht.94
+Art. 5095
 
 Beiträge für Umweltschutzmassnahmen bei Strassen
 
@@ -2123,7 +2194,7 @@ a.
 
 für Umweltschutzmassnahmen bei Nationalstrassen und bei Hauptstrassen,
 die mit Bundeshilfe auszubauen sind, nach Massgabe der Bestimmungen des
-Bundesgesetzes vom 22. März 198590 über die Verwendung der zweckgebundenen Mineralölsteuer (MinVG); bei den Hauptstrassen sind diese
+Bundesgesetzes vom 22. März 198596 über die Verwendung der zweckgebundenen Mineralölsteuer (MinVG); bei den Hauptstrassen sind diese
 Beiträge Bestandteil der Globalbeiträge nach MinVG;
 
 b.
@@ -2137,13 +2208,14 @@ Massnahmen.
 
 Umweltschutzmassnahmen bei den Hauptstrassen, die mit Bundeshilfe auszubauen
 sind, und bei den übrigen Strassen.
+92
+93
+94
+95
 
-86
-87
-88
-89
+96
 
-90
+32
 
 Fassung gemäss Anhang Ziff. 18 des BG vom 5. Okt. 1990 über Finanzhilfen und Abgeltungen (Subventionsgesetz), in Kraft seit 1. April 1991 (AS 1991 857; BBl 1987 I 369).
 Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit
@@ -2154,13 +2226,11 @@ Fassung gemäss Ziff. II 22 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanz
 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 SR 725.116.2
 
-31
-
-814.01
-
-Schutz des ökologischen Gleichgewichts
+Umweltschutzgesetz
 
 Art. 51
+
+814.01
 
 Kontroll- und Überwachungseinrichtungen
 
@@ -2173,11 +2243,11 @@ Abfallanlagen
 1 Der Bund kann für den Bau von Abfallanlagen, die insbesondere den Abfallinha-
 
 bern mehrerer Kantone dienen, Bürgschaften übernehmen, sofern die Finanzierung
-nicht anders sichergestellt werden kann.91
+nicht anders sichergestellt werden kann.97
 2 Die Bundesversammlung bewilligt mit einem mehrjährigen Verpflichtungskredit
 
-den Höchstbetrag für die Übernahme von Bürgschaften.92
-Art. 5393
+den Höchstbetrag für die Übernahme von Bürgschaften.98
+Art. 5399
 
 Internationale Zusammenarbeit zum Schutz der Umwelt
 
@@ -2208,11 +2278,9 @@ Jahre bewilligt.
 
 bewilligten Mittel und erstattet der Bundesversammlung darüber Bericht.
 
-91
-92
-93
-
-32
+97
+98
+99
 
 Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
 (AS 1997 1155; BBl 1993 II 1445).
@@ -2222,21 +2290,23 @@ Aufgehoben durch Anhang Ziff. 18 des Subventionsgesetzes vom 5. Okt. 1990
 (AS 1991 857; BBl 1987 I 369). Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in
 Kraft seit 1. Jan. 2004 (AS 2003 4061 4062; BBl 2002 7911).
 
-Umweltschutzgesetz
+33
 
 814.01
 
-3. Kapitel: Verfahren
-1. Abschnitt: Rechtspflege94
-Art. 5495
+Schutz des ökologischen Gleichgewichts
 
-…96
+3. Kapitel: Verfahren
+1. Abschnitt: Rechtspflege100
+Art. 54101
+
+…102
 
 Das Beschwerdeverfahren richtet sich nach den allgemeinen Bestimmungen über die
 Bundesrechtspflege.
 
-2. Abschnitt: Verbandsbeschwerde gegen Verfügungen über Anlagen97
-Art. 5598
+2. Abschnitt: Verbandsbeschwerde gegen Verfügungen über Anlagen103
+Art. 55104
 
 Beschwerdeberechtigte Organisationen
 
@@ -2249,8 +2319,7 @@ Die Organisation ist gesamtschweizerisch tätig.
 
 b.
 
-Sie verfolgt rein ideelle Zwecke; allfällige wirtschaftliche Tätigkeiten müssen
-der Erreichung der ideellen Zwecke dienen.
+Sie verfolgt rein ideelle Zwecke; allfällige wirtschaftliche Tätigkeiten müssen der Erreichung der ideellen Zwecke dienen.
 
 2 Das Beschwerderecht steht den Organisationen nur für Rügen in Rechtsbereichen
 
@@ -2264,11 +2333,13 @@ sation.
 nalen Unterorganisationen für deren örtliches Tätigkeitsgebiet generell zur Erhebung
 von Einsprachen und im Einzelfall zur Erhebung von Beschwerden ermächtigen.
 
-94
-95
-96
-97
-98
+100
+101
+102
+103
+104
+
+34
 
 Eingefügt durch Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007
 (AS 2007 2701; BBl 2005 5351 5391).
@@ -2282,12 +2353,11 @@ Fassung gemäss Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007
 (AS 2007 2701; BBl 2005 5351 5391). Die Bestimmung über die wirtschaftliche Tätigkeit in Abs. 1 Bst. b tritt am 1. Juli 2010 in Kraft (siehe Ziff. III Abs. 3 der
 genannten Änd.).
 
-33
+Umweltschutzgesetz
+
+Art. 55a105
 
 814.01
-Art. 55a99
-
-Schutz des ökologischen Gleichgewichts
 
 Eröffnung der Verfügung
 
@@ -2298,13 +2368,13 @@ kantonalen Publikationsorgan.
 2 Sieht das Bundesrecht oder das kantonale Recht ein Einspracheverfahren vor, so
 
 sind auch die Gesuche nach Absatz 1 zu veröffentlichen.
-Art. 55b100
+Art. 55b106
 
 Verlust der Beschwerdelegitimation
 
 1 Organisationen, die kein Rechtsmittel ergriffen haben, können sich am weiteren
 
-Verfahren nur noch als Partei beteiligen, wenn sie durch eine Änderung der Verfügung beschwert sind. Für Enteignungen gilt das Bundesgesetz vom 20. Juni 1930101
+Verfahren nur noch als Partei beteiligen, wenn sie durch eine Änderung der Verfügung beschwert sind. Für Enteignungen gilt das Bundesgesetz vom 20. Juni 1930107
 über die Enteignung.
 2 Hat sich eine Organisation an einem Einspracheverfahren nach Bundesrecht oder
 
@@ -2317,28 +2387,32 @@ vorbringen.
 4 Die Absätze 2 und 3 gelten auch für Einsprachen und Beschwerden nach kanto-
 
 nalem Recht gegen Nutzungspläne.
-Art. 55c102
+Art. 55c108
 
 Vereinbarungen zwischen Gesuchstellern und Organisationen
 
 1 Treffen Gesuchsteller und Organisation Vereinbarungen über Verpflichtungen, die
 
-Belange des öffentlichen Rechts betreffen, so gelten diese ausschliesslich als gemeinsame Anträge an die Behörde. Diese berücksichtigt das Ergebnis in ihrer Verfügung oder ihrem Entscheid. Sie verzichtet darauf, wenn es Mängel nach Artikel 49
-des Bundesgesetzes vom 20. Dezember 1968103 über das Verwaltungsverfahren
-aufweist.
+Belange des öffentlichen Rechts betreffen, so gelten diese ausschliesslich als
+gemeinsame Anträge an die Behörde. Diese berücksichtigt das Ergebnis in ihrer
+Verfügung oder ihrem Entscheid. Sie verzichtet darauf, wenn es Mängel nach Artikel 49 des Bundesgesetzes vom 20. Dezember 1968109 über das Verwaltungsverfahren aufweist.
 2 Vereinbarungen zwischen Gesuchstellern und Organisationen über finanzielle oder
 andere Leistungen sind nicht zulässig, soweit diese bestimmt sind für:
 
+105
+106
+107
+108
+109
+
 a.
 
-die Durchsetzung von Verpflichtungen des öffentlichen Rechts, insbesondere
-behördlicher Auflagen;
+die Durchsetzung von Verpflichtungen des öffentlichen Rechts, insbesondere behördlicher Auflagen;
 
 b.
 
-Massnahmen, die das öffentliche Recht nicht vorsieht oder die in keinem Zusammenhang mit dem Vorhaben stehen;
-
-99
+Massnahmen, die das öffentliche Recht nicht vorsieht oder die in keinem
+Zusammenhang mit dem Vorhaben stehen;
 
 Eingefügt durch Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007
 (AS 2007 2701; BBl 2005 5351 5391).
@@ -2349,18 +2423,12 @@ Eingefügt durch Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007
 (AS 2007 2701; BBl 2005 5351 5391).
 SR 172.021
 
-100
-101
-102
-103
-
-34
-
-Umweltschutzgesetz
-
-c.
+35
 
 814.01
+c.
+
+Schutz des ökologischen Gleichgewichts
 
 die Abgeltung eines Rechtsmittelverzichts oder eines anderen prozessualen
 Verhaltens.
@@ -2369,20 +2437,20 @@ Verhaltens.
 
 missbräuchlich ist oder die Organisation unzulässige Leistungen im Sinne von
 Absatz 2 gefordert hat.
-Art. 55d104
+Art. 55d110
 
 Vorzeitiger Baubeginn
 
 Mit Bauarbeiten kann vor Abschluss des Verfahrens begonnen werden, soweit der
 Ausgang des Verfahrens die Arbeiten nicht beeinflussen kann.
-Art. 55e105
+Art. 55e111
 
 Verfahrenskosten
 
 Unterliegt die Organisation im Verfahren, so werden ihr für die Beschwerdeführung
 vor Bundesbehörden die Kosten auferlegt.
 
-3. Abschnitt:106
+3. Abschnitt:112
 Verbandsbeschwerde gegen Bewilligungen von Organismen
 Art. 55f
 1 Gegen
@@ -2401,24 +2469,24 @@ worden.
 2 Der Bundesrat bezeichnet die zur Beschwerde berechtigten Organisationen.
 3 Die Artikel 55a und 55b Absätze 1 und 2 sind anwendbar.
 
-104
+110
 
 Eingefügt durch Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007
 (AS 2007 2701; BBl 2005 5351 5391).
-105 Eingefügt durch Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007
+111 Eingefügt durch Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007
 (AS 2007 2701; BBl 2005 5351 5391).
-106 Eingefügt durch Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007
+112 Eingefügt durch Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007
 (AS 2007 2701; BBl 2005 5351 5391).
 
-35
+36
+
+Umweltschutzgesetz
 
 814.01
 
-Schutz des ökologischen Gleichgewichts
-
 4. Abschnitt:
 Behörden- und Gemeindebeschwerde, Enteignung, Kosten von
-Sicherungs- und Behebungsmassnahmen107
+Sicherungs- und Behebungsmassnahmen113
 Art. 56
 
 Behördenbeschwerde
@@ -2426,11 +2494,11 @@ Behördenbeschwerde
 1 Das Bundesamt ist berechtigt, gegen Verfügungen der kantonalen Behörden in
 
 Anwendung dieses Gesetzes und seiner Ausführungsbestimmungen die Rechtsmittel
-des eidgenössischen und des kantonalen Rechts zu ergreifen.108
+des eidgenössischen und des kantonalen Rechts zu ergreifen.114
 2 Die gleiche Berechtigung steht auch den Kantonen zu, soweit Einwirkungen aus
 
 Nachbarkantonen auf ihr Gebiet strittig sind.
-3 …109
+3 …115
 
 Art. 57
 
@@ -2445,11 +2513,11 @@ Enteignung
 
 1 Soweit der Vollzug dieses Gesetzes es erfordert, können Bund und Kantone die
 
-notwendigen Rechte enteignen oder dieses Recht Dritten übertragen.110
+notwendigen Rechte enteignen oder dieses Recht Dritten übertragen.116
 2 Die
 
 Kantone können in ihren Ausführungsvorschriften das Bundesgesetz vom
-20. Juni 1930 über die Enteignung111 für anwendbar erklären. Sie sehen vor, dass:
+20. Juni 1930 über die Enteignung117 für anwendbar erklären. Sie sehen vor, dass:
 a.
 
 die Kantonsregierung über streitig gebliebene Einsprachen entscheidet;
@@ -2462,18 +2530,16 @@ genau bestimmen lassen.
 
 3 Für Werke, die das Gebiet mehrerer Kantone beanspruchen, gilt das eidgenössi-
 
-sche Enteignungsrecht.112 Das Eidgenössische Departement für Umwelt, Verkehr,
+sche Enteignungsrecht.118 Das Eidgenössische Departement für Umwelt, Verkehr,
 Energie und Kommunikation entscheidet über die Enteignung.
 
-107
-108
+113
+114
 
-109
-110
-111
-112
-
-36
+115
+116
+117
+118
 
 Eingefügt durch Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007
 (AS 2007 2701; BBl 2005 5351 5391).
@@ -2488,11 +2554,13 @@ SR 711
 Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
 (AS 1997 1155; BBl 1993 II 1445).
 
-Umweltschutzgesetz
-
-Art. 59113
+37
 
 814.01
+
+Schutz des ökologischen Gleichgewichts
+
+Art. 59119
 
 Kosten von Sicherungs- und Behebungsmassnahmen
 
@@ -2500,15 +2568,15 @@ Die Kosten von Massnahmen, welche die Behörden zur Abwehr einer unmittelbar
 drohenden Einwirkung sowie zu deren Feststellung und Behebung treffen, werden
 dem Verursacher überbunden.
 
-4. Titel:114 Haftpflicht
+4. Titel:120 Haftpflicht
 Art. 59a
 
-Allgemeine Bestimmungen115
+Allgemeine Bestimmungen121
 
 1 Der Inhaber eines Betriebs oder einer Anlage, mit denen eine besondere Gefahr für
 
 die Umwelt verbunden ist, haftet für den Schaden aus Einwirkungen, die durch die
-Verwirklichung dieser Gefahr entstehen. Bei Schäden, die beim Umgang mit pathogenen Organismen entstehen, gilt Artikel 59abis.116
+Verwirklichung dieser Gefahr entstehen. Bei Schäden, die beim Umgang mit pathogenen Organismen entstehen, gilt Artikel 59abis.122
 2 In der Regel mit einer besonderen Gefahr für die Umwelt verbunden sind nament-
 
 lich Betriebe und Anlagen:
@@ -2524,24 +2592,26 @@ c.
 
 in denen mit wassergefährdenden Flüssigkeiten umgegangen wird;
 
-d.117 in denen Stoffe vorhanden sind, für welche der Bundesrat zum Schutz der
+d.123 in denen Stoffe vorhanden sind, für welche der Bundesrat zum Schutz der
 Umwelt eine Bewilligungspflicht einführt oder andere besondere Vorschriften erlässt.
 3 Von der Haftpflicht wird befreit, wer beweist, dass der Schaden durch höhere
 
 Gewalt oder durch grobes Verschulden des Geschädigten oder eines Dritten verursacht worden ist.
-4 Die Artikel 42–47 und 49–53 des Obligationenrechts118 sind anwendbar.119
+4 Die Artikel 42–47 und 49–53 des Obligationenrechts124 sind anwendbar.125
 5 Für die Haftungsbestimmungen in anderen Bundesgesetzen gilt der Vorbehalt nach
 
 Artikel 3.
 6 Bund, Kantone und Gemeinden haften ebenfalls nach den Absätzen 1–5.
 
-113
-114
-115
-116
-117
-118
 119
+120
+121
+122
+123
+124
+125
+
+38
 
 Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
 (AS 1997 1155; BBl 1993 II 1445).
@@ -2557,13 +2627,11 @@ SR 220
 Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit
 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 
-37
+Umweltschutzgesetz
 
 814.01
 
-Schutz des ökologischen Gleichgewichts
-
-Art. 59abis 120 Pathogene Organismen
+Art. 59abis 126 Pathogene Organismen
 1 Die bewilligungs- oder meldepflichtige Person, die mit pathogenen Organismen im
 
 geschlossenen System umgeht, solche Organismen im Versuch freisetzt oder sie
@@ -2574,7 +2642,7 @@ von Produkten dieser Betriebe durch erlaubt in Verkehr gebrachte pathogene Organ
 Organismen:
 a.
 
-in land- oder waldwirtschaftlichen Produktionsmitteln121 enthalten sind;
+in land- oder waldwirtschaftlichen Produktionsmitteln127 enthalten sind;
 oder
 
 b.
@@ -2618,23 +2686,23 @@ Sachverhalt ausserdem von Amtes wegen feststellen lassen.
 
 digen und angemessenen Massnahmen ersetzen, die ergriffen wurden, um zerstörte
 oder beschädigte Bestandteile der Umwelt wieder herzustellen oder sie durch
-gleichwertige Bestandteile zu ersetzen. Sind die zerstörten oder beschädigten Um120
+gleichwertige Bestandteile zu ersetzen. Sind die zerstörten oder beschädigten Um126
 
 Eingefügt durch Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit
 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-121 Ausdruck gemäss Ziff. II 1 des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010
+127 Ausdruck gemäss Ziff. II 1 des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3233; BBl 2009 5435). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 
-38
-
-Umweltschutzgesetz
+39
 
 814.01
+
+Schutz des ökologischen Gleichgewichts
 
 weltbestandteile nicht Gegenstand eines dinglichen Rechts oder ergreift der Berechtigte die nach den Umständen gebotenen Massnahmen nicht, so steht der Ersatzanspruch dem zuständigen Gemeinwesen zu.
 10 Von der Haftpflicht wird befreit, wer beweist, dass der Schaden durch höhere
 Gewalt oder durch grobes Verschulden des Geschädigten oder eines Dritten verursacht worden ist.
-11 Die Artikel 42–47 und 49–53 des Obligationenrechts122 sind anwendbar.
+11 Die Artikel 42–47 und 49–53 des Obligationenrechts128 sind anwendbar.
 12 Bund, Kantone und Gemeinden haften ebenfalls nach den Absätzen 1–11.
 
 Art. 59b
@@ -2642,7 +2710,7 @@ Art. 59b
 Sicherstellung
 
 Zum Schutz der Geschädigten kann der Bundesrat:
-a.123 den Inhabern bestimmter Betriebe oder Anlagen sowie den bewilligungsoder meldepflichtigen Personen, die mit pathogenen Organismen umgehen,
+a.129 den Inhabern bestimmter Betriebe oder Anlagen sowie den bewilligungsoder meldepflichtigen Personen, die mit pathogenen Organismen umgehen,
 vorschreiben, dass sie ihre Haftpflicht durch Versicherung oder in anderer
 Form sicherstellen;
 b.
@@ -2662,17 +2730,21 @@ e.
 
 vorsehen, dass das Gelände von Deponien bei ihrem Abschluss in das Eigentum des Kantons übergeht, und Vorschriften über eine allfällige Entschädigung erlassen.
 
-Art. 59c124
+Art. 59c130
 
 Verjährung
 
-1 Die Ersatzansprüche verjähren nach Artikel 60 des Obligationenrechts125.
+1 Die Ersatzansprüche verjähren nach Artikel 60 des Obligationenrechts131.
 2 Ist
 
 der Schaden wegen des Umgangs mit pathogenen Organismen entstanden,
 verjähren die Ersatzansprüche drei Jahre, nachdem die geschädigte Person Kenntnis
 vom Schaden und von der haftpflichtigen Person erlangt hat, spätestens aber
 30 Jahre nachdem:
+
+128
+129
+
 a.
 
 das Ereignis, das den Schaden verursacht hat, im Betrieb oder in der Anlage
@@ -2682,23 +2754,20 @@ b.
 
 die pathogenen Organismen in Verkehr gebracht worden sind.
 
-122
-123
-
 SR 220
 Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit
 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-124 Eingefügt durch Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit
+130 Eingefügt durch Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit
 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-125 SR 220
+131 SR 220
 
-39
+40
+
+Umweltschutzgesetz
+
+Art. 59d132
 
 814.01
-
-Schutz des ökologischen Gleichgewichts
-
-Art. 59d126
 
 Verjährung des Rückgriffsrechts
 
@@ -2706,14 +2775,14 @@ Das Rückgriffsrecht verjährt nach Artikel 59c. Die dreijährige Frist beginnt 
 laufen, sobald die Ersatzleistung vollständig erbracht und die mithaftpflichtige
 Person bekannt ist.
 
-5. Titel:127 Strafbestimmungen128
+5. Titel:133 Strafbestimmungen134
 Art. 60
 
 Vergehen
 
 1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätz-
 
-lich:129
+lich:135
 a.
 
 die zur Verhinderung von Katastrophen verfügten Sicherheitsmassnahmen
@@ -2735,22 +2804,20 @@ d.
 mit Stoffen entgegen den Anweisungen so umgeht, dass sie, ihre Folgeprodukte oder Abfälle die Umwelt oder mittelbar den Menschen gefährden
 können (Art. 28);
 
-e.130 Vorschriften über Stoffe oder Organismen verletzt (Art. 29, 29b Abs. 2, 29f,
+e.136 Vorschriften über Stoffe oder Organismen verletzt (Art. 29, 29b Abs. 2, 29f,
 30a Bst. b und 34 Abs. 1);
-f.131 mit Organismen so umgeht, dass die Grundsätze von Artikel 29a Absatz 1
+f.137 mit Organismen so umgeht, dass die Grundsätze von Artikel 29a Absatz 1
 verletzt werden;
-g.132 beim Umgang mit pathogenen Organismen nicht alle notwendigen Einschliessungsmassnahmen trifft (Art. 29b Abs. 1);
+g.138 beim Umgang mit pathogenen Organismen nicht alle notwendigen Einschliessungsmassnahmen trifft (Art. 29b Abs. 1);
 
-126
-127
-128
-
-129
-130
-131
 132
+133
+134
 
-40
+135
+136
+137
+138
 
 Eingefügt durch Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit
 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
@@ -2767,21 +2834,23 @@ Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kra
 Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit
 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 
-Umweltschutzgesetz
+41
 
 814.01
 
-h.133 pathogene Organismen ohne Bewilligung im Versuch freisetzt oder für
+Schutz des ökologischen Gleichgewichts
+
+h.139 pathogene Organismen ohne Bewilligung im Versuch freisetzt oder für
 Verwendungen in der Umwelt in Verkehr bringt (Art. 29c Abs. 1 und 29d
 Abs. 3 und 4);
-i.134 Organismen, von denen er weiss oder wissen muss, dass bei bestimmten
+i.140 Organismen, von denen er weiss oder wissen muss, dass bei bestimmten
 Verwendungen die Grundsätze von Artikel 29a Absatz 1 verletzt werden, in
 Verkehr bringt (Art. 29d Abs. 1);
-j.135 Organismen in Verkehr bringt, ohne den Abnehmer entsprechend zu informieren und anzuweisen (Art. 29e Abs. 1);
-k.136 mit Organismen entgegen den Anweisungen umgeht (Art. 29e Abs. 2);
+j.141 Organismen in Verkehr bringt, ohne den Abnehmer entsprechend zu informieren und anzuweisen (Art. 29e Abs. 1);
+k.142 mit Organismen entgegen den Anweisungen umgeht (Art. 29e Abs. 2);
 l.
 
-…137
+…143
 
 m. eine Deponie ohne Bewilligung errichtet oder betreibt (Art. 30e Abs. 2);
 n.
@@ -2799,23 +2868,25 @@ p.
 
 Vorschriften über den Verkehr mit Sonderabfällen verletzt (Art. 30f Abs. 1);
 
-q.138 Vorschriften über Abfälle (Art. 30a Bst. b) verletzt.
-2 Handelt der Täter fahrlässig, so ist die Strafe Geldstrafe bis zu 180 Tagessätzen.139
+q.144 Vorschriften über Abfälle (Art. 30a Bst. b) verletzt.
+2 Handelt der Täter fahrlässig, so ist die Strafe Geldstrafe bis zu 180 Tagessätzen.145
 
 Art. 61
 
 Übertretungen
 
-1 Mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich:140
+1 Mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich:146
 
-133
-134
-135
-136
-137
-138
 139
 140
+141
+142
+143
+144
+145
+146
+
+42
 
 a.
 
@@ -2851,11 +2922,9 @@ Fassung gemäss Ziff. II 1 des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010
 Fassung gemäss Ziff. II 1 des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3233; BBl 2009 5435).
 
-41
+Umweltschutzgesetz
 
 814.01
-
-Schutz des ökologischen Gleichgewichts
 
 e.
 
@@ -2894,17 +2963,17 @@ m. Vorschriften über physikalische Belastungen und die Nutzung des Bodens
 (Art. 33 Abs. 2 und 34 Abs. 1 und 2) sowie über Massnahmen zur Verminderung der Bodenbelastung (Art. 34 Abs. 3) verletzt;
 n.
 
-Vorschriften über das Inverkehrbringen serienmässig hergestellter Anlagen141 verletzt (Art. 40);
+Vorschriften über das Inverkehrbringen serienmässig hergestellter Anlagen147 verletzt (Art. 40);
 
 o.
 
 von der zuständigen Behörde verlangte Auskünfte verweigert oder unrichtige Angaben macht (Art. 46);
 
-p.142 Vorschriften über die Sicherstellung der Haftpflicht verletzt (Art. 59b).
+p.148 Vorschriften über die Sicherstellung der Haftpflicht verletzt (Art. 59b).
 2 Handelt der Täter fahrlässig, so ist die Strafe Busse.
 3 Versuch und Gehilfenschaft sind strafbar.
 
-Art. 61a143
+Art. 61a149
 
 Widerhandlungen gegen die Vorschriften über die Lenkungsabgaben
 
@@ -2913,50 +2982,50 @@ Widerhandlungen gegen die Vorschriften über die Lenkungsabgaben
 35bbis hinterzieht, gefährdet oder sich oder einem anderen einen unrechtmässigen
 Abgabevorteil (Befreiung oder Rückerstattung von Abgaben) verschafft, wird mit
 Busse bis zum Fünffachen der hinterzogenen oder gefährdeten Abgabe oder des
-Vorteils bestraft. Kann der Abgabebetrag zahlenmässig nicht genau ermittelt werden, so wird er geschätzt.144
+Vorteils bestraft. Kann der Abgabebetrag zahlenmässig nicht genau ermittelt werden, so wird er geschätzt.150
 2 Der Versuch, sich oder einem anderen einen unrechtmässigen Abgabevorteil zu
 
 verschaffen, ist strafbar.
 
-141
-142
+147
+148
 
 Früher: Typenprüfungen und Kennzeichnungen
 Fassung gemäss Ziff. II 1 des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3233; BBl 2009 5435).
-143 Eingefügt durch Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
+149 Eingefügt durch Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
 (AS 1997 1155; BBl 1993 II 1445).
-144 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+150 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4215; BBl 2002 6464).
 
-42
-
-Umweltschutzgesetz
+43
 
 814.01
 
+Schutz des ökologischen Gleichgewichts
+
 3 Die Zollverwaltung verfolgt und beurteilt Widerhandlungen nach den Absätzen 1
 
-und 2 nach den entsprechenden Verfahrensbestimmungen des ZG145.
+und 2 nach den entsprechenden Verfahrensbestimmungen des ZG151.
 4 Stellt ein Verhalten gleichzeitig eine durch die Zollverwaltung zu beurteilende
 
 Widerhandlung nach den Absätzen 1 oder 2 und eine Widerhandlung gegen die
-Zollgesetzgebung oder gegen das MinöStG146 dar, so wird die für die schwerere
-Widerhandlung verwirkte Strafe angewendet; diese kann angemessen erhöht werden.147
+Zollgesetzgebung oder gegen das MinöStG152 dar, so wird die für die schwerere
+Widerhandlung verwirkte Strafe angewendet; diese kann angemessen erhöht werden.153
 Art. 62
 
 Anwendung des Verwaltungsstrafrechts
 
-1 Die Artikel 6 und 7 des Bundesgesetzes vom 22. März 1974148 über das Verwal-
+1 Die Artikel 6 und 7 des Bundesgesetzes vom 22. März 1974154 über das Verwal-
 
 tungsstrafrecht gelten für strafbare Handlungen nach diesem Gesetz.
 2 Für Widerhandlungen gegen die Vorschriften über Lenkungsabgaben gelten zudem
 
-die übrigen Bestimmungen des Bundesgesetzes vom 22. März 1974149 über das
-Verwaltungsstrafrecht.150
+die übrigen Bestimmungen des Bundesgesetzes vom 22. März 1974155 über das
+Verwaltungsstrafrecht.156
 
-6. Titel:151 Schlussbestimmungen
-Art. 63152
+6. Titel:157 Schlussbestimmungen
+Art. 63158
 Art. 64
 
 Anpassung von Verordnungen des Bundes
@@ -2971,15 +3040,17 @@ Umweltrecht der Kantone
 
 brauch gemacht hat, können die Kantone im Rahmen dieses Gesetzes nach Anhören
 des Eidgenössischen Departements für Umwelt, Verkehr, Energie und Kommunikation eigene Vorschriften erlassen.
-145
-
-146
-147
-148
-149
-150
 151
+
 152
+153
+154
+155
+156
+157
+158
+
+44
 
 [BS 6 465; AS 1956 587, 1959 1343 Art. 11 Ziff. III, 1973 644, 1974 1857 Anhang
 Ziff. 7, 1980 1793 Ziff. I 1, 1992 1670 Ziff. III, 1994 1634 Ziff. I 3, 1995 1816,
@@ -2998,22 +3069,20 @@ Ursprünglich 5. Tit.
 Aufgehoben durch Ziff. II 32 des BG vom 20. März 2008 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 
-43
+Umweltschutzgesetz
 
 814.01
-
-Schutz des ökologischen Gleichgewichts
 
 2 Die Kantone dürfen keine neuen Immissionsgrenzwerte, Alarmwerte oder Planungs-
 
 werte festlegen und keine neuen Bestimmungen über Konformitätsbewertungen
-serienmässig hergestellter Anlagen sowie über den Umgang mit Stoffen oder Organismen erlassen.153 Bestehende kantonale Vorschriften gelten bis zum Inkrafttreten
+serienmässig hergestellter Anlagen sowie über den Umgang mit Stoffen oder Organismen erlassen.159 Bestehende kantonale Vorschriften gelten bis zum Inkrafttreten
 entsprechender Vorschriften des Bundesrates.
 Art. 66
 
 Änderung von Bundesgesetzen
 
-…154
+…160
 Art. 67
 
 Referendum und Inkrafttreten
@@ -3021,13 +3090,19 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 1985155
+Datum des Inkrafttretens: 1. Januar 1985161
 
-153
+159
 
 Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit
 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-154 Die Änderungen können unter AS 1984 1122 konsultiert werden.
-155 BRB vom 12. Sept. 1984
+160 Die Änderungen können unter AS 1984 1122 konsultiert werden.
+161 BRB vom 12. Sept. 1984
 
-44
+45
+
+814.01
+
+46
+
+Schutz des ökologischen Gleichgewichts

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122"
 title: "Loi fédérale du 7 octobre 1983 sur la protection de l'environnement (Loi sur la protection de l'environnement, LPE)"
 short: "LPE"
 lang: "fr"
-version: "2013-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20131101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20131101-fr-pdf-a.pdf"
+version: "2014-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20140601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20140601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection de l’environnement
 814.01
 
 (Loi sur la protection de l’environnement, LPE)
-du 7 octobre 1983 (Etat le 1er novembre 2013)
+du 7 octobre 1983 (Etat le 1er juin 2014)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 74, al. 1, de la Constitution1,2
@@ -76,7 +76,7 @@ Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1
 814.01
 Art. 4
 
-Protection de l’environnement
+Protection de l’équilibre écologique
 
 Prescriptions d’exécution fondées sur d’autres lois fédérales
 
@@ -95,15 +95,7 @@ Exceptions pour la défense nationale
 
 Si les intérêts de la défense nationale l’exigent, le Conseil fédéral règle par voie
 d’ordonnance les exceptions aux dispositions de la présente loi.
-Art. 6
-
-Information et conseils
-
-1 Les autorités renseignent le public de manière objective sur la protection de l’envi-
-
-ronnement et sur l’état des nuisances qui y portent atteinte.8
-2 Les services spécialisés (art. 42) conseillent les autorités et les particuliers.9
-3 Ils recommandent l’adoption de mesures visant à réduire les nuisances.
+Art. 68
 
 Chapitre 2
 
@@ -119,7 +111,14 @@ rayons, les pollutions des eaux et les autres interventions dont elles peuvent f
 l’objet, les atteintes portées au sol, les modifications du patrimoine génétique
 d’organismes ou de la diversité biologique, qui sont dus à la construction ou à
 l’exploitation d’installations, à l’utilisation de substances, d’organismes ou de
-déchets ou à l’exploitation des sols.10
+déchets ou à l’exploitation des sols.9
+2 Les pollutions atmosphériques, le bruit, les vibrations et les rayons sont dénommés
+émissions au sortir des installations, immissions au lieu de leur effet.
+3 Par pollutions atmosphériques, on entend les modifications de l’état naturel de l’air
+
+provoquées notamment par la fumée, la suie, la poussière, les gaz, les aérosols, les
+vapeurs, les odeurs ou les rejets thermiques.10
+4 Les infrasons et les ultrasons sont assimilés au bruit.
 
 6
 7
@@ -133,58 +132,57 @@ Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1
 (RO 1997 1155; FF 1993 II 1337).
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 21 mars 2003 sur le génie génétique,
 en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
-Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
-(RO 1997 1155; FF 1993 II 1337).
-Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
-(RO 1997 1155; FF 1993 II 1337).
+Abrogé par l’art. 2 ch. 1 de l’AF du 27 sept. 2013 (Conv. d’Aarhus), avec effet au
+1er juin 2014 (RO 2014 1021; FF 2012 4027).
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 21 mars 2003 sur le génie génétique,
 en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
+Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
+(RO 1997 1155; FF 1993 II 1337).
+
+Protection de l’environnement. LF
 
 814.01
 
-LF
-
-2 Les pollutions atmosphériques, le bruit, les vibrations et les rayons sont dénommés
-émissions au sortir des installations, immissions au lieu de leur effet.
-3 Par pollutions atmosphériques, on entend les modifications de l’état naturel de l’air
-
-provoquées notamment par la fumée, la suie, la poussière, les gaz, les aérosols, les
-vapeurs, les odeurs ou les rejets thermiques.11
-4 Les infrasons et les ultrasons sont assimilés au bruit.
 4bis Par atteintes portées au sol, on entend les modifications physiques, chimiques ou
 biologiques de l’état naturel des sols. Par sol, on entend la couche de terre meuble de
-l’écorce terrestre où peuvent pousser les plantes.12
+l’écorce terrestre où peuvent pousser les plantes.11
 5 Par substances, on entend les éléments chimiques et leurs combinaisons, naturels
 
-ou générés par un processus de production. Les préparations (compositions, mélanges, solutions) et objets contenant de telles substances leur sont assimilés.13
+ou générés par un processus de production. Les préparations (compositions, mélanges, solutions) et objets contenant de telles substances leur sont assimilés.12
 5bis Par organisme, on entend toute entité biologique, cellulaire ou non, capable de se
 reproduire ou de transférer du matériel génétique. Les mélanges ou objets qui
-contiennent de telles entités sont assimilés aux organismes.14
+contiennent de telles entités sont assimilés aux organismes.13
 5ter Par organisme génétiquement modifié, on entend tout organisme dont le matériel
 
-génétique a subi une modification qui ne se produit pas naturellement, ni par multiplication ni par recombinaison naturelle.15
+génétique a subi une modification qui ne se produit pas naturellement, ni par multiplication ni par recombinaison naturelle.14
 5quater Par organisme pathogène, on entend tout organisme qui peut provoquer des
-maladies.16
+maladies.15
 6 Par déchets, on entend les choses meubles dont le détenteur se défait ou dont l’éli-
 
-mination est commandée par l’intérêt public.17
+mination est commandée par l’intérêt public.16
 6bis L’élimination des déchets comprend leur valorisation ou leur stockage définitif
 
-ainsi que les étapes préalables que sont la collecte, le transport, le stockage provisoire et le traitement. Par traitement, on entend toute modification physique, biologique ou chimique des déchets.18
+ainsi que les étapes préalables que sont la collecte, le transport, le stockage provisoire et le traitement. Par traitement, on entend toute modification physique, biologique ou chimique des déchets.17
+6ter Par utilisation, on entend toute opération impliquant des substances, des organis-
+
+mes ou des déchets, notamment leur production, leur importation, leur exportation,
+leur mise dans le commerce, leur emploi, leur entreposage, leur transport et leur élimination.18
+7 Par installations, on entend les bâtiments, les voies de communication ou autres
+
+ouvrages fixes ainsi que les modifications de terrain. Les outils, machines, véhicules,
+bateaux et aéronefs sont assimilés aux installations.
 
 11
 12
 13
+
 14
 
 15
-
 16
 17
 18
 
-Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
-(RO 1997 1155; FF 1993 II 1337).
 Introduit par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
 (RO 1997 1155; FF 1993 II 1337).
 Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 15 déc. 2000 sur les produits
@@ -201,21 +199,23 @@ Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1
 (RO 1997 1155; FF 1993 II 1337).
 Introduit par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
 (RO 1997 1155; FF 1993 II 1337).
+Introduit par le ch. I de la LF du 21 déc. 1995 (RO 1997 1155; FF 1993 II 1337).
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 21 mars 2003 sur le génie génétique,
+en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
 
 3
 
 814.01
 
-Protection de l’environnement
+Protection de l’équilibre écologique
 
-6ter Par utilisation, on entend toute opération impliquant des substances, des organis-
+8 Par
 
-mes ou des déchets, notamment leur production, leur importation, leur exportation,
-leur mise dans le commerce, leur emploi, leur entreposage, leur transport et leur élimination.19
-7 Par installations, on entend les bâtiments, les voies de communication ou autres
+informations sur l’environnement, on entend les informations relatives au
+domaine d’application de la présente loi et de la législation sur la protection de la
+nature et du paysage, la protection des sites naturels, la protection des eaux, la protection contre les dangers naturels, la sauvegarde des forêts, la chasse, la pêche, le
+génie génétique et la protection du climat.19
 
-ouvrages fixes ainsi que les modifications de terrain. Les outils, machines, véhicules,
-bateaux et aéronefs sont assimilés aux installations.
 Art. 8
 
 Evaluation des atteintes
@@ -243,16 +243,14 @@ catastrophes et désignent un organe d’alerte.
 procédés de fabrication, s’il n’existe pas d’autres moyens propres à assurer une protection efficace de la population et de l’environnement.
 
 19
-
 20
 21
 22
 
 4
 
-Introduit par le ch. I de la LF du 21 déc. 1995 (RO 1997 1155; FF 1993 II 1337).
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 21 mars 2003 sur le génie génétique,
-en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
+Introduit par l’art. 2 ch. 1 de l’AF du 27 sept. 2013 (Conv. d’Aarhus), en vigueur depuis le
+1er juin 2014 (RO 2014 1021; FF 2012 4027).
 Abrogé par le ch. I de la LF du 20 déc. 2006, avec effet au 1er juil. 2007 (RO 2007 2701;
 FF 2005 5041 5081).
 Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
@@ -260,9 +258,9 @@ Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
 (RO 1997 1155; FF 1993 II 1337).
 
-814.01
+Protection de l’environnement. LF
 
-LF
+814.01
 
 Chapitre 323 Etude de l’impact sur l’environnement
 Art. 10a
@@ -299,10 +297,7 @@ a.
 
 l’état initial;
 
-b.
-
-le projet, y compris les mesures prévues pour la protection de l’environnement et pour les cas de catastrophes;
-
+b.24 le projet, y compris les mesures prévues pour la protection de l’environnement et pour les cas de catastrophe, ainsi qu’un aperçu des éventuelles solutions de remplacement principales étudiées par le requérant;
 c.
 
 les nuisances dont on peut prévoir qu’elles subsisteront.
@@ -315,6 +310,21 @@ protection nécessaires.
 
 mentaires. Elle peut commander des expertises; au préalable, elle offre aux intéressés
 la possibilité de donner leur avis.
+
+23
+24
+
+Introduit par le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007
+(RO 2007 2701; FF 2005 5041 5081).
+Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 27 sept. 2013 (Conv. d’Aarhus), en vigueur
+depuis le 1er juin 2014 (RO 2014 1021; FF 2012 4027).
+
+5
+
+814.01
+
+Protection de l’équilibre écologique
+
 Art. 10c
 
 Examen du rapport
@@ -323,18 +333,6 @@ Examen du rapport
 
 ils proposent les mesures nécessaires à l’autorité qui prend la décision. Le Conseil
 fédéral édicte des dispositions sur les délais.
-
-23
-
-Introduit par le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007
-(RO 2007 2701; FF 2005 5041 5081).
-
-5
-
-814.01
-
-Protection de l’environnement
-
 2 L’autorité compétente consulte l’Office fédéral de l’environnement (Office) lors-
 
 que la décision à prendre porte sur des raffineries, des usines d’aluminium, des
@@ -348,6 +346,79 @@ Publicité du rapport
 
 qu’aucun intérêt public ou privé prépondérant n’exige le respect du secret.
 2 Le secret de fabrication et d’affaires est dans tous les cas protégé.
+
+Chapitre 425 Informations sur l’environnement
+Art. 10e
+
+Informations et conseils sur l’environnement
+
+1 Les
+
+autorités renseignent le public de manière objective sur la protection de
+l’environnement et sur l’état des nuisances qui y portent atteinte; en particulier:
+a.
+
+elles publient les enquêtes sur les nuisances grevant l’environnement et les
+résultats des mesures prises en vertu de la présente loi (art. 44);
+
+b.
+
+elles peuvent publier, après avoir consulté les intéressés et pour autant que
+les informations concernées soient d’intérêt général:
+1. les résultats de l’évaluation de la conformité des installations fabriquées
+en série (art. 40),
+2. les résultats des contrôles d’installations,
+3. les renseignements visés à l’art. 46.
+
+2 Les intérêts prépondérants privés ou publics au maintien du secret sont réservés; le
+
+secret de fabrication et d’affaires est protégé dans tous les cas.
+3 Les services spécialisés conseillent les autorités et les particuliers. Ils renseignent la
+
+population sur ce qu’est un comportement respectueux de l’environnement et recommandent des mesures visant à réduire les nuisances.
+4 Les informations sur l’environnement doivent être publiées si possible sous forme
+
+de données numériques ouvertes.
+
+25
+
+6
+
+Introduit par l’art. 2 ch. 1 de l’AF du 27 sept. 2013 (Conv. d’Aarhus), en vigueur depuis le
+1er juin 2014 (RO 2014 1021; FF 2012 4027).
+
+Protection de l’environnement. LF
+
+Art. 10f
+
+814.01
+
+Rapports sur l’environnement
+
+Le Conseil fédéral évalue au moins tous les quatre ans l’état de l’environnement en
+Suisse et présente les résultats à l’Assemblée fédérale dans un rapport.
+Art. 10g
+
+Principe de transparence pour les informations sur l’environnement
+
+1 Toute personne a le droit de consulter les informations sur l’environnement conte-
+
+nues dans les documents officiels et celles relevant de dispositions sur l’énergie et
+qui se rapportent à l’environnement, ou d’obtenir de la part des autorités des renseignements sur le contenu de ces documents.
+2 La loi du 17 décembre 2004 sur la transparence (LTrans)26 régit les demandes
+d’accès adressées aux autorités fédérales. L’art. 23 LTrans n’est pas applicable, sauf
+pour les documents contenant des informations visées à l’al. 1 relatives aux installations nucléaires.
+3 Le droit de consulter les documents s’applique aussi aux documents émanant des
+
+corporations de droit public et des particuliers chargés d’accomplir des tâches
+d’exécution sans bénéficier de la compétence de décision au sens de l’art. 5 de la loi
+fédérale du 20 décembre 1968 sur la procédure administrative27. Dans ces cas,
+l’autorité d’exécution compétente rend des décisions conformément à l’art. 15
+LTrans.
+4 Le droit cantonal régit les demandes d’accès adressées aux autorités cantonales. Si
+
+les cantons n’ont pas encore édicté de dispositions sur l’accès aux documents, la
+présente loi et la LTrans sont applicables par analogie.
 
 Titre 2
 Chapitre 1
@@ -371,6 +442,19 @@ d’exploitation et pour autant que cela soit économiquement supportable.
 3 Les émissions seront limitées plus sévèrement s’il appert ou s’il y a lieu de présu-
 
 mer que les atteintes, eu égard à la charge actuelle de l’environnement, seront nuisibles ou incommodantes.
+
+26
+27
+
+RS 152.3
+RS 172.021
+
+7
+
+814.01
+
+Protection de l’équilibre écologique
+
 Art. 12
 
 Limitations d’émissions
@@ -400,12 +484,6 @@ des prescriptions sur les combustibles et carburants.
 2 Les limitations figurent dans des ordonnances ou, pour les cas que celles-ci n’ont
 
 pas visés, dans des décisions fondées directement sur la présente loi.
-
-6
-
-814.01
-
-LF
 
 Section 2
 
@@ -454,6 +532,10 @@ Les valeurs limites d’immissions s’appliquant au bruit et aux vibrations son
 de manière que, selon l’état de la science et l’expérience, les immissions inférieures à
 ces valeurs ne gênent pas de manière sensible la population dans son bien-être.
 
+8
+
+Protection de l’environnement. LF
+
 Section 3
 
 Assainissements
@@ -461,6 +543,8 @@ Assainissements
 Art. 16
 
 Obligation d’assainir
+
+814.01
 
 1 Les installations qui ne satisfont pas aux prescriptions de la présente loi et aux dis-
 
@@ -477,13 +561,7 @@ au détenteur de l’installation de proposer un plan d’assainissement.
 4 S’il y a urgence, les autorités ordonnent l’assainissement à titre préventif. En cas
 
 d’impérieuse nécessité, elles peuvent décider la fermeture de l’installation.
-
-7
-
-814.01
 Art. 17
-
-Protection de l’environnement
 
 Allégements dans certains cas particuliers
 
@@ -525,6 +603,12 @@ Isolation acoustique des immeubles existants
 construits dans le voisinage de routes, d’aéroports, d’installations ferroviaires ou
 d’autres installations fixes publiques ou concessionnées existants, les propriétaires
 des immeubles touchés sont tenus de protéger les locaux destinés au séjour prolongé
+9
+
+814.01
+
+Protection de l’équilibre écologique
+
 des personnes au moyen de fenêtres antibruit ou par d’autres aménagements similaires.
 2 Les propriétaires des installations fixes à l’origine du bruit supportent les frais des
 
@@ -548,12 +632,6 @@ doit prévoir des aménagements adéquats de lutte contre le bruit extérieur et
 de même que contre les vibrations.
 2 Le Conseil fédéral fixe par voie d’ordonnance la protection minimale à assurer.
 
-8
-
-814.01
-
-LF
-
 Art. 22
 
 Permis de construire dans les zones affectées par le bruit
@@ -566,7 +644,7 @@ d’immissions ne sont pas dépassées.
 
 veaux immeubles destinés au séjour prolongé de personnes ne seront délivrés que si
 les pièces ont été judicieusement disposées et si les mesures complémentaires de
-lutte contre le bruit qui pourraient encore être nécessaires ont été prises.24
+lutte contre le bruit qui pourraient encore être nécessaires ont été prises.28
 Art. 23
 
 Valeurs de planification
@@ -576,7 +654,7 @@ fixes et en vue de la planification de nouvelles zones à bâtir, le Conseil fé
 des valeurs limites de planification inférieures aux valeurs limites d’immissions.
 Art. 24
 
-Exigences requises pour les zones à bâtir25
+Exigences requises pour les zones à bâtir29
 
 1 Les nouvelles zones à bâtir destinées à la construction de logements ou d’autres
 
@@ -584,7 +662,24 @@ immeubles destinés au séjour prolongé de personnes, ne peuvent être prévues
 des endroits où les immissions causées par le bruit ne dépassent pas les valeurs de
 planification, ou en des endroits dans lesquels des mesures de planification, d’aménagement ou de construction permettent de respecter ces valeurs. Le changement
 d’affectation de zones à bâtir n’est pas réputé délimitation de nouvelles zones à
-bâtir.26
+bâtir.30
+28
+29
+30
+
+10
+
+Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
+(RO 1997 1155; FF 1993 II 1337).
+Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
+(RO 1997 1155; FF 1993 II 1337).
+Phrase introduite par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
+(RO 1997 1155; FF 1993 II 1337).
+
+Protection de l’environnement. LF
+
+814.01
+
 2 Les zones à bâtir existantes mais non encore équipées, qui sont destinées à la cons-
 
 truction de logements ou d’autres immeubles destinés au séjour prolongé de personnes et dans lesquelles les valeurs de planification sont dépassées, doivent être affectées à une utilisation moins sensible au bruit à moins que des mesures de planification, d’aménagement ou de construction permettent de respecter les valeurs de planification dans la plus grande partie de ces zones.
@@ -595,28 +690,10 @@ Construction d’installations fixes
 1 De nouvelles installations fixes ne peuvent être construites que si les immissions
 
 causées par le bruit de ces seules installations ne dépassent pas les valeurs de planification dans le voisinage; l’autorité qui délivre l’autorisation peut exiger un pronostic de bruit.
-
-24
-25
-26
-
-Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
-(RO 1997 1155; FF 1993 II 1337).
-Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
-(RO 1997 1155; FF 1993 II 1337).
-Phrase introduite par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
-(RO 1997 1155; FF 1993 II 1337).
-
-9
-
-814.01
-
-Protection de l’environnement
-
 2 Des allégements peuvent être accordés si l’observation des valeurs de planification
 
 constitue une charge disproportionnée pour une installation présentant un intérêt
-public prépondérant, relevant notamment de l’aménagement du territoire.27 Néanmoins, en cette circonstance et sous réserve de l’al. 3, les valeurs limites d’immissions ne doivent pas être dépassées.
+public prépondérant, relevant notamment de l’aménagement du territoire.31 Néanmoins, en cette circonstance et sous réserve de l’al. 3, les valeurs limites d’immissions ne doivent pas être dépassées.
 3 Si, lors de la construction de nouvelles routes, d’aéroports, d’installations ferroviai-
 
 res ou d’autres installations fixes publiques ou concessionnées, l’application de
@@ -635,12 +712,30 @@ Contrôle autonome
 1 Il est interdit de mettre dans le commerce des substances, lorsqu’elles-mêmes, leurs
 
 dérivés ou leurs déchets peuvent, même s’ils sont utilisés conformément aux prescriptions, constituer une menace pour l’environnement ou, indirectement, pour
-l’homme.28
+l’homme.32
 2 Le fabricant ou l’importateur exerce à cet effet un contrôle autonome.
 3 Le Conseil fédéral peut édicter des prescriptions sur les modalités et l’étendue du
 
-contrôle autonome ainsi que sur les modalités de vérification de sa réalisation.29
-Art. 2730
+contrôle autonome ainsi que sur les modalités de vérification de sa réalisation.33
+
+31
+32
+33
+
+Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
+(RO 1997 1155; FF 1993 II 1337).
+Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
+(RO 1997 1155; FF 1993 II 1337).
+Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
+(RO 1997 1155; FF 1993 II 1337).
+
+11
+
+814.01
+
+Protection de l’équilibre écologique
+
+Art. 2734
 
 Information du preneur
 
@@ -658,39 +753,15 @@ conforme aux prescriptions ne puisse constituer une menace pour l’environnemen
 
 2 Le Conseil fédéral édicte des dispositions sur la nature, le contenu et l’étendue des
 
-informations à fournir au preneur.31
-
-27
-28
-29
-30
-31
-
-10
-
-Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
-(RO 1997 1155; FF 1993 II 1337).
-Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
-(RO 1997 1155; FF 1993 II 1337).
-Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
-(RO 1997 1155; FF 1993 II 1337).
-Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
-(RO 1997 1155; FF 1993 II 1337).
-Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 15 déc. 2000 sur les produits
-chimiques, en vigueur depuis le 1er août 2005 (RO 2004 4763, 2005 2293; FF 2000 623).
-
-814.01
-
-LF
-
+informations à fournir au preneur.35
 Art. 28
 
 Utilisation respectueuse de l’environnement
 
 1 Quiconque utilise des substances, leurs dérivés ou leurs déchets doit procéder de
 
-manière à ce que cette utilisation ne puisse constituer une menace pour l’environnement ou, indirectement, pour l’homme.32
-2 Les instructions des fabricants ou des importateurs doivent être observées.33
+manière à ce que cette utilisation ne puisse constituer une menace pour l’environnement ou, indirectement, pour l’homme.36
+2 Les instructions des fabricants ou des importateurs doivent être observées.37
 
 Art. 29
 
@@ -701,6 +772,13 @@ Prescriptions du Conseil fédéral
 leurs propriétés, du mode de leur application ou des quantités utilisées, peuvent
 menacer l’environnement ou, indirectement, l’homme.
 2 Ces prescriptions visent notamment:
+
+34
+35
+36
+37
+
+12
 
 a.
 
@@ -714,7 +792,20 @@ des substances qui, elles-mêmes ou par leurs dérivés, peuvent s’accumuler
 dans l’environnement, telles que les combinaisons organiques de chlore ou
 les métaux lourds.
 
-Chapitre 334 Utilisation d’organismes
+Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
+(RO 1997 1155; FF 1993 II 1337).
+Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 15 déc. 2000 sur les produits
+chimiques, en vigueur depuis le 1er août 2005 (RO 2004 4763, 2005 2293; FF 2000 623).
+Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
+(RO 1997 1155; FF 1993 II 1337).
+Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
+(RO 1997 1155; FF 1993 II 1337).
+
+Protection de l’environnement. LF
+
+814.01
+
+Chapitre 338 Utilisation d’organismes
 Art. 29a
 
 Principes
@@ -733,32 +824,10 @@ ses éléments.
 
 2 L’utilisation d’organismes génétiquement modifiés est régie par la loi du 21 mars
 
-2003 sur le génie génétique35.
+2003 sur le génie génétique39.
 3 Les prescriptions prévues par d’autres lois fédérales et visant à protéger la santé de
 
 l’homme contre les menaces directes constituées par des organismes sont réservées.
-
-32
-33
-34
-
-35
-
-Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
-(RO 1997 1155; FF 1993 II 1337).
-Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
-(RO 1997 1155; FF 1993 II 1337).
-Introduit par le ch. I de la LF du 21 déc. 1995 (RO 1997 1155; FF 1993 II 1337).
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 21 mars 2003 sur le génie génétique,
-en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
-RS 814.91
-
-11
-
-814.01
-
-Protection de l’environnement
-
 Art. 29b
 
 Activités en milieu confiné
@@ -787,6 +856,11 @@ soumise à l’autorisation de la Confédération.
 2 Le Conseil fédéral fixe les conditions et la procédure. Il arrête notamment les
 
 modalités relatives à:
+
+38
+
+39
+
 a.
 
 l’audition d’experts;
@@ -799,6 +873,16 @@ les atteintes nuisibles ou incommodantes éventuelles ou pour y remédier;
 c.
 
 l’information du public.
+Introduit par le ch. I de la LF du 21 déc. 1995 (RO 1997 1155; FF 1993 II 1337).
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 21 mars 2003 sur le génie génétique,
+en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
+RS 814.91
+
+13
+
+814.01
+
+Protection de l’équilibre écologique
 
 3 Il
 
@@ -824,13 +908,6 @@ autonome ainsi que sur sa vérification.
 3 Toute mise dans le commerce d’organismes pathogènes en vue de leur utilisation
 
 dans l’environnement est soumise à l’autorisation de la Confédération.
-
-12
-
-814.01
-
-LF
-
 4 Le Conseil fédéral fixe les conditions à remplir pour obtenir l’autorisation et la
 
 procédure régissant sa délivrance, ainsi que les modalités relatives à l’information du
@@ -838,7 +915,7 @@ public. Il peut prévoir une autorisation simplifiée ou une dérogation au rég
 l’autorisation pour certains organismes pathogènes si, compte tenu de l’expérience
 acquise ou des connaissances scientifiques les plus récentes, il est avéré que toute
 violation des principes définis à l’art. 29a est exclue.
-Art. 29dbis36
+Art. 29dbis 40
 
 Procédure d’opposition
 
@@ -847,7 +924,7 @@ Procédure d’opposition
 al. 2, let. b, sont publiées dans la Feuille fédérale par l’autorité qui délivre l’autorisation et sont mises à l’enquête publique pendant 30 jours.
 2 Quiconque a qualité de partie en vertu de la loi fédérale du 20 décembre 1968 sur la
 
-procédure administrative37 peut faire opposition auprès de l’autorité qui délivre
+procédure administrative41 peut faire opposition auprès de l’autorité qui délivre
 l’autorisation pendant le délai de mise à l’enquête. Toute personne qui n’a pas fait
 opposition est exclue de la suite de la procédure.
 Art. 29e
@@ -868,7 +945,20 @@ organismes sont utilisés conformément à leur destination, les principes défi
 
 2 Le preneur doit observer les instructions du fabricant et de l’importateur.
 
+40
+41
+
+14
+
+Introduit par le ch. II 1 de la LF du 19 mars 2010, en vigueur depuis le 1er août 2010
+(RO 2010 3233; FF 2009 4887).
+RS 172.021
+
+Protection de l’environnement. LF
+
 Art. 29f
+
+814.01
 
 Autres prescriptions du Conseil fédéral
 
@@ -879,9 +969,6 @@ d’organismes, de leurs métabolites et de leurs déchets si, en raison de leur
 l’art. 29a risquent d’être violés.
 
 2 Il peut notamment:
-
-36
-37
 
 a.
 
@@ -898,16 +985,7 @@ c.
 prescrire des mesures visant à lutter contre certains organismes ou à prévenir
 leur apparition;
 
-Introduit par le ch. II 1 de la LF du 19 mars 2010, en vigueur depuis le 1er août 2010
-(RO 2010 3233; FF 2009 4887).
-RS 172.021
-
-13
-
-814.01
 d.
-
-Protection de l’environnement
 
 prescrire des mesures visant à empêcher toute atteinte à la diversité biologique et à l’utilisation durable de ses éléments;
 
@@ -925,18 +1003,11 @@ Commissions consultatives
 
 La Commission fédérale d’experts pour la sécurité biologique et la Commission
 fédérale d’éthique pour la biotechnologie dans le domaine non humain (art. 22 et 23
-de la loi du 21 mars 2003 sur le génie génétique38) conseillent le Conseil fédéral
+de la loi du 21 mars 2003 sur le génie génétique42) conseillent le Conseil fédéral
 dans l’élaboration de prescriptions et dans l’exécution des dispositions sur les organismes.
-Art. 29h
+Art. 29h43
 
-Accès du public aux dossiers
-
-Toute personne qui en fait la demande à l’autorité d’exécution a accès aux informations obtenues lors de l’exécution de la présente loi, d’autres lois fédérales ou
-d’accords internationaux, et qui concernent l’utilisation d’organismes pathogènes ou
-faisant l’objet de la réglementation spéciale prévue à l’art. 29f. Elle ne peut pas faire
-valoir ce droit si des intérêts privés ou publics prépondérants s’y opposent.
-
-Chapitre 439 Déchets
+Chapitre 444 Déchets
 Section 1
 Limitation et élimination des déchets
 Art. 30
@@ -948,17 +1019,27 @@ Principes
 3 Les déchets doivent être éliminés d’une manière respectueuse de l’environnement
 
 et, pour autant que ce soit possible et approprié, sur le territoire national.
+42
+43
+44
+
+RS 814.91
+Abrogé par l’art. 2 ch. 1 de l’AF du 27 sept. 2013 (Conv. d’Aarhus), avec effet
+au 1er juin 2014 (RO 2014 1021; FF 2012 4027).
+Anciennement chap. 3. Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur
+depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
+
+15
+
+814.01
+
+Protection de l’équilibre écologique
+
 Art. 30a
 
 Limitation
 
 Le Conseil fédéral peut:
-
-38
-39
-
-14
-
 a.
 
 interdire la mise dans le commerce de produits destinés à un usage unique et
@@ -968,14 +1049,6 @@ de courte durée, si les avantages liés à cet usage ne justifient pas les atte
 b.
 
 interdire l’utilisation de substances ou d’organismes qui compliquent notablement l’élimination ou qui peuvent constituer une menace pour l’environnement lors de leur élimination;
-
-RS 814.91
-Anciennement chap. 3. Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur
-depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
-
-814.01
-
-LF
 
 c.
 
@@ -1025,33 +1098,32 @@ Traitement
 
 contenir le moins possible de carbone organique et à être aussi peu solubles dans
 l’eau que possible.
-2 Il est interdit d’incinérer les déchets ailleurs que dans une installation,40 à l’excep-
-
-tion des déchets naturels, provenant des forêts, des champs et des jardins, si leur
+2 Il est interdit d’incinérer les déchets ailleurs que dans une installation,45 à l’exception des déchets naturels, provenant des forêts, des champs et des jardins, si leur
 incinération n’entraîne pas d’immissions excessives.
 3 Le Conseil fédéral peut édicter des prescriptions supplémentaires sur le traitement
 
 de certains déchets.
+45
+
+16
+
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051)
+
+Protection de l’environnement. LF
+
 Art. 30d
+
+814.01
 
 Valorisation
 
 Le Conseil fédéral peut:
 a.
 
-40
-
 prescrire que certains déchets doivent être valorisés si cela est économiquement supportable et plus respectueux de l’environnement que ne le seraient
 un autre mode d’élimination et la production de produits nouveaux;
 
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051)
-
-15
-
-814.01
 b.
-
-Protection de l’environnement
 
 restreindre les utilisations de certains matériaux et produits, si cela permet
 d’accroître les débouchés pour des produits d’un usage équivalent qui sont
@@ -1101,18 +1173,18 @@ ne peuvent être pris en charge ou importés que par des entreprises titulaires
 d’une autorisation du canton.
 
 3 Ces autorisations ne sont délivrées que s’il est garanti que les déchets seront éliminés d’une manière respectueuse de l’environnement.
-4 …41
+4 …46
 
-41
-
-16
+46
 
 Abrogé par le ch. I 2 de la LF du 21 déc. 2007 sur la suppression et la simplification de
 procédures d’autorisation, avec effet au ler juin 2008 (RO 2008 2265; FF 2007 311).
 
+17
+
 814.01
 
-LF
+Protection de l’équilibre écologique
 
 Art. 30g
 
@@ -1121,7 +1193,7 @@ Mouvements d’autres déchets
 1 Le Conseil fédéral peut édicter des prescriptions au sens de l’art. 30f, al. 1 et 2, sur
 
 les mouvements d’autres déchets, s’il n’est pas garanti que ces derniers seront éliminés d’une manière respectueuse de l’environnement.
-2 …42
+2 …47
 
 Art. 30h
 
@@ -1159,7 +1231,9 @@ des déchets.
 fédération. Si la médiation de la Confédération ne permet pas d’aboutir à un accord,
 le Conseil fédéral peut ordonner aux cantons:
 
-42
+47
+
+18
 
 a.
 
@@ -1180,12 +1254,11 @@ déchets appropriées; le cas échéant, il règle la répartition des frais.
 Abrogé par le ch. I 2 de la LF du 21 déc. 2007 sur la suppression et la simplification de
 procédures d’autorisation, avec effet au ler juin 2008 (RO 2008 2265; FF 2007 311).
 
-17
+Protection de l’environnement. LF
 
-814.01
 Art. 31b
 
-Protection de l’environnement
+814.01
 
 Elimination des déchets urbains
 
@@ -1197,7 +1270,7 @@ par le détenteur ou repris par un tiers, leur élimination est régie par l’a
 2 Les
 
 cantons définissent des zones d’apport pour ces déchets et veillent à
-l’exploitation économique des installations d’élimination des déchets.43
+l’exploitation économique des installations d’élimination des déchets.48
 
 3 Le détenteur doit disposer ses déchets de telle façon qu’ils puissent être collectés
 
@@ -1232,7 +1305,7 @@ déchets pour lesquels le Conseil fédéral prévoit des dispositions particuli�
 
 vabilité, de satisfaire aux exigences au sens de l’al. 1, les cantons assument le coût de
 l’élimination.
-Art. 32a44
+Art. 32a49
 
 Financement de l’élimination des déchets urbains
 
@@ -1242,19 +1315,19 @@ autant que celle-ci leur soit confiée, soient mis, par l’intermédiaire d’�
 d’autres taxes, à la charge de ceux qui sont à l’origine de ces déchets. Le montant des
 taxes est fixé en particulier en fonction:
 
-43
-44
-
-18
+48
+49
 
 Nouvelle teneur selon le ch. II de la LF du 20 juin 1997, en vigueur depuis le
 1er nov. 1997 (RO 1997 2243; FF 1996 IV 1213).
 Introduit par le ch. II de la LF du 20 juin 1997, en vigueur depuis le 1er nov. 1997
 (RO 1997 2243; FF 1996 IV 1213).
 
+19
+
 814.01
 
-LF
+Protection de l’équilibre écologique
 
 a.
 
@@ -1287,7 +1360,7 @@ nécessaires.
 4 Les bases de calcul qui servent à fixer le montant des taxes sont accessibles au
 
 public.
-Art. 32abis 45
+Art. 32abis 50
 
 Taxe d’élimination anticipée
 
@@ -1300,7 +1373,7 @@ détenteurs et qui doivent être traités séparément ou dont la valorisation e
 appropriée. Cette taxe est utilisée pour financer l’élimination des déchets, qu’elle soit
 assumée par des particuliers ou par des corporations de droit public.
 2 Compte tenu du coût de l’élimination, le Conseil fédéral fixe un taux de taxation
-minimal et un taux de taxation maximal. Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication46 fixe le taux de taxation, qui se situe dans cette fourchette.
+minimal et un taux de taxation maximal. Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication51 fixe le taux de taxation, qui se situe dans cette fourchette.
 3 Le Conseil fédéral définit les modalités de perception et d’affectation de la taxe. Il
 
 peut notamment prescrire que quiconque met dans le commerce des produits doit,
@@ -1313,19 +1386,19 @@ Garantie financière en matière de décharges contrôlées
 
 couverture des frais résultant de la fermeture, des interventions ultérieures et de l’assainissement au moyen d’une provision, d’une assurance ou de toute autre manière.
 
-45
-46
+50
+51
+
+20
 
 Anciennement art. 32a.
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de
 cette mod. dans tout le texte.
 
-19
+Protection de l’environnement. LF
 
 814.01
-
-Protection de l’environnement
 
 2 Si le détenteur de la décharge contrôlée est lui-même le garant, il communique
 
@@ -1344,7 +1417,7 @@ b.
 prévoir que la propriété du bien-fonds sur lequel la décharge contrôlée est
 sise sera transférée au canton après la fermeture de celle-ci, et régler la question de l’indemnisation.
 
-Art. 32bbis 47
+Art. 32bbis 52
 
 Financement de l’élimination de matériaux d’excavation
 de sites pollués
@@ -1375,7 +1448,7 @@ La procédure civile correspondante est applicable.
 
 1er novembre 2021.
 
-Section 448
+Section 453
 
 Assainissement de sites pollués par des déchets
 
@@ -1385,19 +1458,19 @@ Obligation d’assainir
 
 1 Les cantons veillent à ce que soient assainis les décharges contrôlées et les autres
 
-sites pollués par des déchets (sites pollués), lorsqu’ils engendrent des atteintes nuisibles ou incommodantes ou qu’il existe un danger concret que de telles atteintes appa47
-48
-
-20
+sites pollués par des déchets (sites pollués), lorsqu’ils engendrent des atteintes nuisibles ou incommodantes ou qu’il existe un danger concret que de telles atteintes appa52
+53
 
 Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er nov. 2006
 (RO 2006 2677; FF 2003 4527 4562).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er nov. 2006
 (RO 2006 2677; FF 2003 4527 4562).
 
+21
+
 814.01
 
-LF
+Protection de l’équilibre écologique
 
 raissent. Le Conseil fédéral peut édicter des dispositions sur la nécessité de
 l’assainissement, sur les objectifs et sur l’urgence des assainissements.
@@ -1443,7 +1516,7 @@ concernée l’exige ou qu’une autorité prend les mesures elle-même.
 
 (art. 32c, al. 2) n’est pas pollué, la collectivité publique compétente prend à sa charge
 les frais des mesures d’investigation nécessaires.
-Art. 32dbis 49
+Art. 32dbis 54
 
 Garantie de la couverture des frais
 
@@ -1457,18 +1530,18 @@ d’engendrer des atteintes nuisibles ou incommodantes.
 de l’intensité de la pollution. Il est adapté lorsque l’amélioration de l’état des
 connaissances le justifie.
 
-49
+54
+
+22
 
 Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er nov. 2013
 (RO 2013 3241; FF 2012 8671 8683).
 
-21
-
-814.01
-
-Protection de l’environnement
+Protection de l’environnement. LF
 
 Art. 32e
+
+814.01
 
 Taxe destinée au financement des mesures
 
@@ -1501,7 +1574,7 @@ l’investigation, la surveillance et l’assainissement des sites pollués sur 
 1. le responsable ne peut être identifié ou est insolvable,
 2. le site a servi en grande partie au stockage définitif des déchets urbains;
 
-c.50 l’investigation, la surveillance et l’assainissement de sites pollués aux abords
+c.55 l’investigation, la surveillance et l’assainissement de sites pollués aux abords
 de stands de tir, à l’exclusion des stands de tir à but essentiellement commercial, si:
 1. aucun déchet n’y a plus été déposé après le 31 décembre 2012 dans le
 cas des sites situés dans une zone de protection des eaux souterraines,
@@ -1517,11 +1590,9 @@ al. 5).
 compte de l’évolution technologique bénéficient de ce financement. Les montants
 sont versés aux cantons en fonction de leurs dépenses et s’élèvent:
 
-50
+55
 
-51
-
-22
+56
 
 a.
 
@@ -1534,7 +1605,7 @@ dans le cas d’installations de tir à 300 m;
 
 c.
 
-à 40 % des coûts imputables dans le cas des autres sites.51
+à 40 % des coûts imputables dans le cas des autres sites.56
 
 Nouvelle teneur selon le ch. I de la LF du 20 mars 2009 (Indemnisation pour
 l’assainissement de stands de tir), en vigueur depuis le 1er oct. 2009 (RO 2009 4739;
@@ -1542,10 +1613,12 @@ FF 2008 8253 8263).
 Nouvelle teneur selon le ch. I de la LF du 20 mars 2009 (Indemnisation pour
 l’assainissement de stands de tir), en vigueur depuis le 1er oct. 2009 (RO 2009 4739;
 FF 2008 8253 8263).
+
+23
 
 814.01
 
-LF
+Protection de l’équilibre écologique
 
 5 Le Conseil fédéral édicte des dispositions sur la procédure de perception de la taxe,
 ainsi que sur le financement des mesures et les coûts imputables.
@@ -1553,7 +1626,7 @@ ainsi que sur le financement des mesures et les coûts imputables.
 
 l’investigation, de la surveillance et de l’assainissement des sites pollués.
 
-Chapitre 552 Atteintes portées au sol
+Chapitre 557 Atteintes portées au sol
 Art. 33
 
 Mesures de lutte contre les atteintes aux sols
@@ -1561,8 +1634,8 @@ Mesures de lutte contre les atteintes aux sols
 1 Les mesures visant à conserver à long terme la fertilité des sols en les protégeant
 
 des atteintes chimiques et biologiques sont arrêtées dans les dispositions d’exécution
-relatives à la loi fédérale du 24 janvier 1991 sur la protection des eaux53, à la protection contre les catastrophes, à la protection de l’air, à l’utilisation de substances et
-d’organismes ainsi qu’aux déchets et aux taxes d’incitation.54
+relatives à la loi fédérale du 24 janvier 1991 sur la protection des eaux58, à la protection contre les catastrophes, à la protection de l’air, à l’utilisation de substances et
+d’organismes ainsi qu’aux déchets et aux taxes d’incitation.59
 2 Il n’est permis de porter atteinte physiquement à un sol que dans la mesure où sa
 
 fertilité n’en est pas altérée durablement; cette disposition ne concerne pas les terrains destinés à la construction. Le Conseil fédéral peut édicter des prescriptions ou
@@ -1578,17 +1651,19 @@ tons, en accord avec la Confédération, renforcent autant que nécessaire les p
 2 Si les atteintes constituent une menace pour l’homme, pour les animaux ou pour les
 
 plantes, les cantons restreignent autant que nécessaire l’utilisation du sol.
-3 S’il est prévu d’utiliser le sol à des fins horticoles, agricoles ou forestières55 et s’il
+3 S’il est prévu d’utiliser le sol à des fins horticoles, agricoles ou forestières60 et s’il
 
 est impossible de l’exploiter d’une manière conforme à la pratique courante sans
 menacer l’homme, les animaux ou les plantes, les cantons prennent des mesures
 propres à réduire les atteintes portées au sol de manière à permettre au moins une
 exploitation inoffensive.
 
-52
-53
-54
-55
+57
+58
+59
+60
+
+24
 
 Anciennement chap. 4. Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995,
 en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
@@ -1599,13 +1674,11 @@ Nouvelle expression selon le ch. II 1 de la LF du 19 mars 2010, en vigueur depui
 1er août 2010 (RO 2010 3233; FF 2009 4887). Il a été tenu compte de cette mod. dans tout
 le texte.
 
-23
-
-814.01
-
-Protection de l’environnement
+Protection de l’environnement. LF
 
 Art. 35
+
+814.01
 
 Valeurs indicatives et valeurs d’assainissement applicables
 aux atteintes aux sols
@@ -1621,7 +1694,7 @@ long terme.
 
 duquel, selon l’état de la science ou l’expérience, certaines exploitations mettent forcément en péril l’homme, les animaux ou les plantes.
 
-Chapitre 656 Taxes d’incitation
+Chapitre 661 Taxes d’incitation
 Art. 35a
 
 Composés organiques volatils
@@ -1659,16 +1732,16 @@ sont pas dangereux pour l’environnement.
 6 Le taux de taxation se monte au maximum à cinq francs par kilogramme de composés organiques volatils, auquel s’ajoute le renchérissement à partir de l’entrée en
 vigueur de la présente disposition.
 
-56
-
-24
+61
 
 Introduit par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
 (RO 1997 1155; FF 1993 II 1337).
 
+25
+
 814.01
 
-LF
+Protection de l’équilibre écologique
 
 7 Le Conseil fédéral fixe le taux de taxation d’après les objectifs de protection de
 
@@ -1705,7 +1778,7 @@ Teneur en soufre de l’huile de chauffage «extra-légère»
 1 Quiconque importe, fabrique ou extrait sur le territoire suisse de l’huile de chauf-
 
 fage «extra-légère» d’une teneur en soufre supérieure à 0,1 pour cent (% masse)
-acquitte à la Confédération une taxe d’incitation.57
+acquitte à la Confédération une taxe d’incitation.62
 2 Est exonérée de la taxe l’huile de chauffage «extra-légère» d’une teneur en soufre
 
 supérieure à 0,1 % (% masse) lorsqu’elle transite par la Suisse ou qu’elle est exportée.
@@ -1736,18 +1809,18 @@ tion, est réparti de manière égale entre la population. Le Conseil fédéral 
 modalités de la répartition. Il peut charger les cantons, des corporations de droit
 public ou des particuliers d’assurer celle-ci.
 
-57
+62
+
+26
 
 Nouvelle teneur selon le ch. 6 de l’annexe 2 à la LF du 21 juin 1996 sur l’imposition des
 huiles minérales, en vigueur depuis le 1er janv. 1997 (RO 1996 3371; FF 1995 III 133).
 
-25
+Protection de l’environnement. LF
+
+Art. 35bbis 63
 
 814.01
-
-Protection de l’environnement
-
-Art. 35bbis 58
 
 Teneur en soufre de l’essence et de l’huile diesel
 
@@ -1798,20 +1871,18 @@ Assujettissement à la taxe et procédure
 a.
 
 sur les composés organiques volatils, ceux qui, selon la loi fédérale du
-1er octobre 1925 sur les douanes59, sont assujettis pour les opérations
+1er octobre 1925 sur les douanes64, sont assujettis pour les opérations
 d’importation, ainsi que les fabricants et producteurs sur le territoire suisse;
 
-b.60 sur l’huile de chauffage «extra-légère», sur l’essence et sur l’huile diesel,
+b.65 sur l’huile de chauffage «extra-légère», sur l’essence et sur l’huile diesel,
 ceux qui, selon la loi du 21 juin 1996 sur l’imposition des huiles minérales
-(Limpmin)61, sont soumis à l’impôt.62
-58
-59
+(Limpmin)66, sont soumis à l’impôt.67
+63
+64
 
-60
-61
-62
-
-26
+65
+66
+67
 
 Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4215; FF 2002 6004).
@@ -1826,9 +1897,11 @@ RS 641.61
 Nouvelle teneur selon le ch. 6 de l’annexe 2 à la LF du 21 juin 1996 sur l’imposition des
 huiles minérales, en vigueur depuis le 1er janv. 1997 (RO 1996 3371; FF 1995 III 133).
 
+27
+
 814.01
 
-LF
+Protection de l’équilibre écologique
 
 2 Si la légitimité d’une exonération de la taxe ne peut être prouvée qu’après que
 
@@ -1838,10 +1911,10 @@ modalités selon lesquelles la preuve doit être faite, et il peut exclure un re
 
 taxe sur les composés organiques volatils. En ce qui concerne l’importation et le
 transit, les dispositions de procédure applicables sont celles de la législation sur les
-douanes.63
+douanes.68
 3bis En ce qui concerne l’importation ou l’exportation, la fabrication ou l’extraction
 sur le territoire suisse d’huile de chauffage «extra-légère», d’essence ou d’huile diesel, les dispositions de procédure applicables à la perception et au remboursement
-sont celles de la Limpmin.64
+sont celles de la Limpmin.69
 4 Quiconque produit en Suisse des substances ou des organismes soumis à la taxe
 
 doit les déclarer.
@@ -1859,7 +1932,7 @@ Art. 36
 Compétence exécutive des cantons
 
 Sous réserve de l’art. 41, l’exécution de la présente loi incombe aux cantons.
-Art. 3765
+Art. 3770
 
 Dispositions d’exécution des cantons
 
@@ -1876,10 +1949,12 @@ Surveillance et coordination
 
 1 La Confédération surveille l’application de la présente loi.
 
-63
-64
+68
+69
 
-65
+70
+
+28
 
 Nouvelle teneur selon le ch. 6 de l’annexe 2 à la LF du 21 juin 1996 sur l’imposition des
 huiles minérales, en vigueur depuis le 1er janv. 1997 (RO 1996 3371; FF 1995 III 133).
@@ -1889,11 +1964,9 @@ minérales (RO 1996 3371; FF 1995 III 133). Nouvelle teneur selon le ch. I de la
 Nouvelle teneur selon le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007
 (RO 2007 2701, 2012 2389; FF 2005 5041 5081).
 
-27
+Protection de l’environnement. LF
 
 814.01
-
-Protection de l’environnement
 
 2 Elle coordonne les mesures d’exécution des cantons ainsi que celles de ses propres
 
@@ -1917,7 +1990,7 @@ de ces prescriptions et normes;
 b.
 
 prévoir que les prescriptions et normes déclarées applicables fassent l’objet
-d’un mode de publication particulier et ne soient pas traduites dans les langues officielles.66
+d’un mode de publication particulier et ne soient pas traduites dans les langues officielles.71
 
 2 Il peut conclure des accords internationaux relatifs à:
 
@@ -1925,8 +1998,8 @@ a.
 
 des prescriptions techniques;
 
-abis.67 des substances dangereuses pour l’environnement (art. 26 à 29);
-b.68 la limitation et l’élimination des déchets;
+abis.72 des substances dangereuses pour l’environnement (art. 26 à 29);
+b.73 la limitation et l’élimination des déchets;
 c.
 
 la collaboration dans les régions frontalières par l’entremise de commissions
@@ -1940,9 +2013,9 @@ e.
 
 la recherche et la formation.
 
-3 …69
+3 …74
 
-Art. 4070
+Art. 4075
 
 Mise sur le marché d’installations fabriquées en série
 
@@ -1955,13 +2028,11 @@ subordonner la mise sur le marché d’installations fabriquées en série à un
 peut reconnaître des essais, des évaluations de la conformité, des marques
 d’épreuve des enregistrements et des homologations étrangers.
 
-66
-67
-68
-69
-70
-
-28
+71
+72
+73
+74
+75
 
 Introduit par le ch. II 2 de l’annexe à la LF du 15 déc. 2000 sur les produits chimiques,
 en vigueur depuis le 1er janv. 2005 (RO 2004 4763; FF 2000 623).
@@ -1975,11 +2046,12 @@ Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 6 oct. 1995 sur les ent
 techniques au commerce, en vigueur depuis le 1er juil. 1996 (RO 1996 1725; FF 1995 II
 489).
 
+29
+
 814.01
-
-LF
-
 Art. 41
+
+Protection de l’équilibre écologique
 
 Compétence exécutive de la Confédération
 
@@ -1990,22 +2062,22 @@ compensation relative à la consigne), 30f et 30g (importation et exportation de
 déchets), 31a, al. 2, et 31c, al. 3 (mesures de la Confédération relatives à
 l’élimination des déchets), 32abis (taxe d’élimination anticipée), 32e, al. 1 à 4 (taxe),
 35a à 35c (taxes d’incitation), 39 (prescriptions d’exécution et accords internationaux), 40 (mise sur le marché d’installations fabriquées en série) et 46, al. 3 (renseignements sur les substances et les organismes); les cantons peuvent être appelés à
-coopérer à l’exécution de certaines tâches.71
+coopérer à l’exécution de certaines tâches.76
 2 L’autorité fédérale qui exécute une autre loi fédérale ou un traité international est,
 
 dans l’accomplissement de cette tâche, responsable également de l’application de la
 loi sur la protection de l’environnement. Avant de prendre sa décision, elle consulte
 les cantons concernés. L’Office et les autres services fédéraux concernés collaborent
 à l’exécution conformément aux art. 62a et 62b de la loi fédérale du 21 mars 1997
-sur l’organisation du gouvernement et de l’administration72.73
+sur l’organisation du gouvernement et de l’administration77.78
 3 Si la procédure prévue à l’al. 2 n’est pas adaptée à certaines tâches, le Conseil fédé-
 
-ral réglemente l’exécution de celles-ci par les services fédéraux concernés.74
+ral réglemente l’exécution de celles-ci par les services fédéraux concernés.79
 4 Les autorités fédérales chargées de l’exécution tiennent compte des mesures prises
 
-par les cantons aux fins de protéger l’environnement.75
+par les cantons aux fins de protéger l’environnement.80
 
-Section 2a76 Collaboration avec l’économie
+Section 2a81 Collaboration avec l’économie
 Art. 41a
 1 La Confédération et, dans le cadre de leurs compétences, les cantons, collaborent
 avec les organisations économiques pour exécuter la présente loi.
@@ -2015,14 +2087,16 @@ des délais.
 3 Avant d’édicter des prescriptions d’exécution, ils examinent les mesures que l’éco-
 
 nomie a prises de son plein gré. Si possible et si nécessaire, ils reprennent, partiellement ou totalement, des accords sectoriels dans le droit d’exécution.
-71
-72
-73
-
-74
-
-75
 76
+77
+78
+
+79
+
+80
+81
+
+30
 
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 21 mars 2003 sur le génie génétique,
 en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
@@ -2037,11 +2111,7 @@ Anciennement al. 3.
 Introduite par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
 (RO 1997 1155; FF 1993 II 1337).
 
-29
-
-814.01
-
-Protection de l’environnement
+Protection de l’environnement. LF
 
 Section 3
 
@@ -2051,20 +2121,22 @@ Art. 42
 
 Services spécialisés de la protection de l’environnement
 
+814.01
+
 1 Pour assurer l’examen des questions relatives à la protection de l’environnement,
 
 les cantons créent un service spécialisé ou désignent à cet effet des offices existants
 en mesure d’assumer cette tâche.
-2 L’Office est le service spécialisé de la Confédération.77
+2 L’Office est le service spécialisé de la Confédération.82
 
 Art. 43
 
-Délégation de tâches d’exécution78
+Délégation de tâches d’exécution83
 
 Les autorités exécutives peuvent confier à des collectivités de droit public ou à des
 particuliers l’accomplissement de diverses tâches d’exécution, notamment en matière
 de contrôle et de surveillance.
-Art. 43a79
+Art. 43a84
 
 Label écologique et management environnemental
 
@@ -2096,14 +2168,12 @@ fédéral et cantonal.
 
 en vertu de la législation sur le génie génétique, les denrées alimentaires, les produits
 thérapeutiques, les produits chimiques et l’agriculture ainsi que sur les épidémies et
-les épizooties sont communiquées à l’Office.80
+les épizooties sont communiquées à l’Office.85
 
-77
-78
-79
-80
-
-30
+82
+83
+84
+85
 
 Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
 (RO 1997 1155; FF 1993 II 1337).
@@ -2114,11 +2184,12 @@ Introduit par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil.
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 21 mars 2003 sur le génie génétique,
 en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
 
+31
+
 814.01
+Art. 44a86
 
-LF
-
-Art. 44a81
+Protection de l’équilibre écologique
 
 Plans de mesures relatifs aux pollutions atmosphériques
 
@@ -2132,7 +2203,7 @@ créées.
 3 Si le plan prévoit des mesures de la compétence de la Confédération, les cantons
 
 présenteront leurs propositions au Conseil fédéral.
-Art. 4582
+Art. 4587
 
 Contrôles périodiques
 
@@ -2149,22 +2220,17 @@ cation de la présente loi et, s’il le faut, de procéder à des enquêtes ou 
 
 sur les pollutions atmosphériques, le bruit et les vibrations, sur les déchets et leur
 élimination ainsi que sur la nature, la quantité et les propriétés des substances et des
-organismes, que ces relevés soient conservés et qu’ils soient communiqués aux autorités qui le demandent.83
+organismes, que ces relevés soient conservés et qu’ils soient communiqués aux autorités qui le demandent.88
 3 Le Conseil fédéral peut ordonner que des renseignements soient fournis sur des
 
-substances ou des organismes qui peuvent constituer une menace pour l’environnement ou qui sont mis dans le commerce pour la première fois.84
-Art. 47
+substances ou des organismes qui peuvent constituer une menace pour l’environnement ou qui sont mis dans le commerce pour la première fois.89
 
-Information et obligation de garder le secret
+86
+87
+88
+89
 
-1 Les résultats d’expertise servant à l’évaluation de la conformité des installations
-
-fabriquées en série doivent être communiqués sur demande et publiés périodiquement.85
-81
-82
-83
-84
-85
+32
 
 Introduit par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
 (RO 1997 1155; FF 1993 II 1337).
@@ -2174,30 +2240,25 @@ Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1
 (RO 1997 1155; FF 1993 II 1337).
 Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
 (RO 1997 1155; FF 1993 II 1337).
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 6 oct. 1995 sur les entraves
-techniques au commerce, en vigueur depuis le 1er juil. 1996 (RO 1996 1725; FF 1995 II
-489).
 
-31
+Protection de l’environnement. LF
+
+Art. 47
 
 814.01
 
-Protection de l’environnement
+Secret de fonction90
 
-2 Après avoir consulté les personnes touchées, les autorités compétentes peuvent
-
-publier les résultats des contrôles d’installations et des renseignements en vertu de
-l’art. 46, s’ils sont d’intérêt général. Sur demande, ces résultats seront communiqués,
-à moins que des intérêts prépondérants ne s’y opposent. Le secret de fabrication et
-d’affaires est dans tous les cas protégé.
+1 et 2 … 91
 3 Toutes les personnes chargées de l’application de la présente loi, de même que les
+
 experts ou les membres de commissions et groupes de travail, sont tenus de respecter
 le secret de fonction.
 4 La communication à une autorité étrangère et à des organisations internationales
 
 d’informations confidentielles recueillies dans le cadre de l’exécution de la présente
-loi n’est autorisée que si elle est prévue par un accord international, par des résolutions d’organisations internationales ou par une loi fédérale.86 Le Conseil fédéral
-règle les compétences et la procédure.87
+loi n’est autorisée que si elle est prévue par un accord international, par des résolutions d’organisations internationales ou par une loi fédérale.92 Le Conseil fédéral
+règle les compétences et la procédure.93
 Art. 48
 
 Emoluments
@@ -2219,20 +2280,26 @@ Formation et recherche
 
 1 La Confédération peut encourager la formation et le perfectionnement profession-
 
-nels des personnes chargées d’assumer des tâches relevant de la présente loi.88
+nels des personnes chargées d’assumer des tâches relevant de la présente loi.94
 2 Elle peut commander et soutenir des travaux de recherche et des évaluations des
 
-choix technologiques.89
-3 Elle peut promouvoir le développement d’installations et de procédés qui permettent dans l’intérêt public de réduire les atteintes à l’environnement. En règle générale, les aides financières ne peuvent excéder 50 pour cent des coûts. Si les résultats
+choix technologiques.95
+3 Elle peut promouvoir le développement d’installations et de procédés qui permet-
+
+tent dans l’intérêt public de réduire les atteintes à l’environnement. En règle générale, les aides financières ne peuvent excéder 50 pour cent des coûts. Si les résultats
 des travaux de développement sont utilisés à des fins commerciales, ces aides doivent être remboursées à concurrence des bénéfices réalisés. Le Conseil fédéral éva-
 
-86
-87
-88
-89
+90
+91
+92
+93
+94
+95
 
-32
-
+Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 27 sept. 2013 (Conv. d’Aarhus), en vigueur
+depuis le 1er juin 2014 (RO 2014 1021; FF 2012 4027).
+Abrogés par l’art. 2 ch. 1 de l’AF du 27 sept. 2013 (Conv. d’Aarhus), avec effet au
+1er juin 2014 (RO 2014 1021; FF 2012 4027).
 Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 15 déc. 2000 sur les produits
 chimiques, en vigueur depuis le 1er août 2005 (RO 2004 4763, 2005 2293; FF 2000 623).
 Introduit par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
@@ -2242,13 +2309,15 @@ vigueur depuis le 1er avril 1991 (RO 1991 857; FF 1987 I 369).
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 21 mars 2003 sur le génie génétique,
 en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
 
+33
+
 814.01
 
-LF
+Protection de l’équilibre écologique
 
 lue tous les cinq ans l’effet de ces mesures d’encouragement et présente un rapport
-aux Chambres fédérales.90
-Art. 5091
+aux Chambres fédérales.96
+Art. 5097
 
 Subventions aux mesures de protection le long des routes
 
@@ -2262,7 +2331,7 @@ des mesures de protection de l’environnement à prendre le long des routes
 nationales et le long des routes principales qui doivent être aménagées avec
 l’aide fédérale, conformément aux dispositions de la loi fédérale du 22 mars
 1985 concernant l’utilisation de l’impôt sur les huiles minérales à affectation
-obligatoire (LUMin)92; pour les routes principales, ces subventions font partie intégrante des contributions globales prévues dans la LUMin;
+obligatoire (LUMin)98; pour les routes principales, ces subventions font partie intégrante des contributions globales prévues dans la LUMin;
 
 b.
 
@@ -2289,34 +2358,33 @@ Installations de traitement des déchets
 1 La Confédération peut se porter caution pour la construction d’installations d’élimi-
 
 nation des déchets, et notamment de celles qui sont à la disposition de plusieurs
-cantons, lorsque le financement ne peut être assuré d’une autre manière.93
+cantons, lorsque le financement ne peut être assuré d’une autre manière.99
 2 L’Assemblée fédérale vote un crédit d’engagement pluriannuel jusqu’à concur-
 
-rence duquel la Confédération peut se porter caution.94
+rence duquel la Confédération peut se porter caution.100
 
-90
-91
-92
-93
-94
+96
 
 Introduit par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
 (RO 1997 1155; FF 1993 II 1337).
+97
 Nouvelle teneur selon le ch. II 22 de la LF du 6 oct. 2006 (Réforme de la péréquation
 financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+98
 RS 725.116.2
+99
 Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
 (RO 1997 1155; FF 1993 II 1337).
-Introduit par le ch. 18 de l’annexe à la LF du 5 oct. 1990 sur les subventions, en vigueur
+100 Introduit par le ch. 18 de l’annexe à la LF du 5 oct. 1990 sur les subventions, en vigueur
 depuis le 1er avril 1991 (RO 1991 857; FF 1987 I 369).
 
-33
+34
+
+Protection de l’environnement. LF
+
+Art. 53101
 
 814.01
-
-Protection de l’environnement
-
-Art. 5395
 
 Coopération internationale en faveur de la protection
 de l’environnement
@@ -2353,40 +2421,36 @@ Chapitre 3
 Section 1
 
 Procédure
-Voies de droit96
+Voies de droit102
 
-Art. 5497
+Art. 54103
 
-…98
+…104
 
 La procédure de recours est régie par les dispositions générales de la procédure fédérale.
 
-95
-
-96
-97
-98
-
-34
+101
 
 Abrogé par le ch. 18 de l’annexe à la LF du 5 oct. 1990 sur les subventions (RO 1991 857;
 FF 1987 I 369). Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis
 le 1er janv. 2004 (RO 2003 4061; FF 2002 7337).
-Introduit par le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007
+102 Introduit par le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007
 (RO 2007 2701; FF 2005 5041 5081).
-Nouvelle teneur selon le ch. 91 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur
+103 Nouvelle teneur selon le ch. 91 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur
 depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-Abrogé par le ch. I de la LF du 20 déc. 2006, avec effet au 1er juil. 2007 (RO 2007 2701;
+104 Abrogé par le ch. I de la LF du 20 déc. 2006, avec effet au 1er juil. 2007 (RO 2007 2701;
 FF 2005 5041 5081).
+
+35
 
 814.01
 
-LF
+Protection de l’équilibre écologique
 
 Section 2
 Recours des organisations contre les décisions concernant
-des installations99
-Art. 55100
+des installations105
+Art. 55106
 
 Organisations ayant qualité pour recourir
 
@@ -2416,7 +2480,7 @@ recours.
 
 qu’elles sont indépendantes sur le plan juridique, à faire opposition de manière
 générale et à faire recours dans des cas particuliers, pour leur champ d’activité local.
-Art. 55a101
+Art. 55a107
 
 Notification de la décision
 
@@ -2427,22 +2491,24 @@ ou les publie dans la Feuille fédérale ou dans l’organe officiel du canton.
 
 le droit fédéral ou cantonal prévoit une procédure d’opposition, la
 demande doit également être publiée conformément à l’al. 1.
-Art. 55b102
+Art. 55b108
 
 Perte de la qualité pour recourir
 
 1 Les organisations qui n’ont pas formé de recours ne peuvent intervenir comme
 
 parties dans la suite de la procédure que si une modification de la décision leur porte
-atteinte. En cas d’expropriation, la loi fédérale du 20 juin 1930 sur l’expropriation103
+atteinte. En cas d’expropriation, la loi fédérale du 20 juin 1930 sur l’expropriation109
 est applicable.
 
-99
-100
+105
+106
 
-101
-102
-103
+107
+108
+109
+
+36
 
 Introduit par le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007
 (RO 2007 2701; FF 2005 5041 5081).
@@ -2455,11 +2521,9 @@ Introduit par le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil.
 (RO 2007 2701; FF 2005 5041 5081).
 RS 711
 
-35
+Protection de l’environnement. LF
 
 814.01
-
-Protection de l’environnement
 
 2 Si une organisation n’a pas participé à une procédure d’opposition prévue par le
 
@@ -2473,7 +2537,7 @@ l’organisation ne peut plus les faire valoir dans une procédure ultérieure.
 4 Les al. 2 et 3 s’appliquent également aux oppositions et recours formés contre des
 
 plans d’affectation en vertu du droit cantonal.
-Art. 55c104
+Art. 55c110
 
 Accords entre requérants et organisations
 
@@ -2482,7 +2546,7 @@ Accords entre requérants et organisations
 ments relevant du droit public a uniquement valeur de proposition commune à
 l’endroit de l’autorité. Celle-ci le prend en considération dans sa décision pour autant
 qu’aucun vice ne soit constaté au sens de l’art. 49 de la loi fédérale du 20 décembre
-1968 sur la procédure administrative105.
+1968 sur la procédure administrative111.
 2 Les accords entre requérants et organisations qui portent sur des prestations, finan-
 
 cières ou autres, sont illicites lorsqu’ils:
@@ -2503,36 +2567,36 @@ prévoient d’indemniser la renonciation à un recours ou un autre comportement
 3 L’autorité de recours n’entre pas en matière sur un recours si celui-ci est abusif ou
 
 si l’organisation a émis des prétentions à des prestations illicites au sens de l’al. 2.
-Art. 55d106
+Art. 55d112
 
 Début des travaux avant la fin de la procédure
 
 Les travaux peuvent être entrepris avant la fin de la procédure, pour autant que
 l’issue de cette dernière ne puisse avoir d’incidence sur ces travaux.
-Art. 55e107
+Art. 55e113
 
 Frais de procédure
 
 L’organisation qui succombe supporte les frais de la procédure de recours auprès des
 autorités fédérales.
 
-104
+110
 
 Introduit par le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007
 (RO 2007 2701; FF 2005 5041 5081).
-105 RS 172.021
-106 Introduit par le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007
+111 RS 172.021
+112 Introduit par le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007
 (RO 2007 2701; FF 2005 5041 5081).
-107 Introduit par le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007
+113 Introduit par le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007
 (RO 2007 2701; FF 2005 5041 5081).
 
-36
+37
 
 814.01
 
-LF
+Protection de l’équilibre écologique
 
-Section 3108
+Section 3114
 Recours des organisations contre des autorisations concernant
 des organismes
 Art. 55f
@@ -2553,7 +2617,7 @@ l’organisation a été fondée dix ans au moins avant l’introduction du reco
 
 Section 4
 Recours des autorités et des communes, expropriation, frais résultant
-de mesures de sécurité ou du rétablissement de l’état antérieur109
+de mesures de sécurité ou du rétablissement de l’état antérieur115
 Art. 56
 
 Droit de recours des autorités
@@ -2561,10 +2625,10 @@ Droit de recours des autorités
 1 L’Office est habilité à user de toutes les voies de recours prévues par le droit fédé-
 
 ral et le droit cantonal contre les décisions rendues par des autorités cantonales en
-application de la présente loi ou de ses dispositions d’exécution.110
+application de la présente loi ou de ses dispositions d’exécution.116
 2 Les cantons ont le même droit de recours lorsque des atteintes émanant d’un canton
 voisin affectent leur territoire.
-3 …111
+3 …117
 
 Art. 57
 
@@ -2572,34 +2636,34 @@ Droit de recours des communes
 
 Les communes sont habilitées à user des moyens de recours prévus par le droit fédéral et le droit cantonal contre les décisions des autorités fédérales ou cantonales fondées sur la présente loi et ses dispositions d’exécution, en tant qu’elles sont concernées par lesdites décisions et qu’elles ont un intérêt digne de protection à ce que celles-ci soient annulées ou modifiées.
 
-108
+114
 
 Introduite par le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007
 (RO 2007 2701; FF 2005 5041 5081).
-109 Introduit par le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007
+115 Introduit par le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007
 (RO 2007 2701; FF 2005 5041 5081).
-110 Nouvelle teneur selon le ch. I 14 de la LF du 18 juin 1999 sur la coordination et
+116 Nouvelle teneur selon le ch. I 14 de la LF du 18 juin 1999 sur la coordination et
 la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
 (RO 1999 3071; FF 1998 2221).
-111 Abrogé par le ch. 91 de l’annexe à la LF du 17 juin 2005 sur le TAF, avec effet au
+117 Abrogé par le ch. 91 de l’annexe à la LF du 17 juin 2005 sur le TAF, avec effet au
 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
-37
+38
 
-814.01
-
-Protection de l’environnement
+Protection de l’environnement. LF
 
 Art. 58
+
+814.01
 
 Expropriation
 
 1 Si l’exécution de la présente loi l’exige, la Confédération et les cantons peuvent
 
-exercer le droit d’expropriation ou le conférer à des tiers.112
+exercer le droit d’expropriation ou le conférer à des tiers.118
 2 Dans leurs prescriptions d’exécution, les cantons peuvent déclarer applicable la loi
 
-fédérale du 20 juin 1930 sur l’expropriation113. Ils prévoient que:
+fédérale du 20 juin 1930 sur l’expropriation119. Ils prévoient que:
 a.
 
 le gouvernement cantonal statue sur les oppositions non réglées;
@@ -2610,8 +2674,8 @@ le président de la commission fédérale d’estimation peut autoriser l’appl
 
 3 La législation fédérale sur l’expropriation est applicable lorsqu’il s’agit d’ouvrages
 
-situés sur le territoire de plusieurs cantons.114 Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication statue sur l’expropriation.
-Art. 59115
+situés sur le territoire de plusieurs cantons.120 Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication statue sur l’expropriation.
+Art. 59121
 
 Frais résultant de mesures de sécurité ou du rétablissement
 de l’état antérieur
@@ -2620,31 +2684,29 @@ Les frais provoqués par des mesures que les autorités prennent pour empêcher 
 atteinte imminente, ainsi que pour en déterminer l’existence et y remédier, sont mis à
 la charge de celui qui en est la cause.
 
-Titre 4116
+Titre 4122
 
 Responsabilité civile
 
 Art. 59a
 
-Dispositions générales117
+Dispositions générales123
 
 1 Le détenteur d’une entreprise ou d’une installation qui présente un danger particu-
 
 lier pour l’environnement répond des dommages résultant des atteintes que la réalisation de ce danger entraîne. En cas de dommage dû à l’utilisation d’organismes
-pathogènes, l’art. 59abis est applicable.118
+pathogènes, l’art. 59abis est applicable.124
 2 Présentent en règle générale un danger particulier pour l’environnement, notam-
 
 ment les entreprises et installations suivantes:
 
-112
-113
-114
-115
-116
-117
 118
-
-38
+119
+120
+121
+122
+123
+124
 
 Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
 (RO 1997 1155; FF 1993 II 1337).
@@ -2660,9 +2722,11 @@ en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
 Nouvelle teneur de la phrase selon le ch. 4 de l’annexe à la LF du 21 mars 2003 sur le
 génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
 
+39
+
 814.01
 
-LF
+Protection de l’équilibre écologique
 
 a.
 
@@ -2677,19 +2741,19 @@ c.
 
 celles dans lesquelles sont utilisés des liquides pouvant altérer les eaux;
 
-d.119 celles qui détiennent des substances dont l’utilisation est soumise à autorisation par le Conseil fédéral, ou pour lesquelles le Conseil fédéral édicte
+d.125 celles qui détiennent des substances dont l’utilisation est soumise à autorisation par le Conseil fédéral, ou pour lesquelles le Conseil fédéral édicte
 d’autres prescriptions particulières pour protéger l’environnement.
 3 Est libéré de cette responsabilité, celui qui prouve que le dommage est dû à la force
 
 majeure ou à une faute grave du lésé ou d’un tiers.
-4 Les art. 42 à 47 et 49 à 53 du code des obligations120 sont applicables.121
+4 Les art. 42 à 47 et 49 à 53 du code des obligations126 sont applicables.127
 5 La réserve prévue à l’art. 3 est applicable aux dispositions sur la responsabilité
 
 civile contenues dans d’autres lois fédérales.
 6 La Confédération, les cantons et les communes sont également responsables aux
 
 termes des al. 1 à 5.
-Art. 59abis 122 Organismes pathogènes
+Art. 59abis 128 Organismes pathogènes
 1 Toute personne soumise au régime de la notification ou de l’autorisation qui utilise
 
 des organismes pathogènes en milieu confiné, qui dissémine de tels organismes dans
@@ -2701,8 +2765,8 @@ ces exploitants, le titulaire de l’autorisation est seul à répondre du domma
 organismes:
 a.
 
-sont contenus dans des moyens de production123 de l’agriculture ou de
-l’économie forestière124;
+sont contenus dans des moyens de production129 de l’agriculture ou de
+l’économie forestière130;
 
 b.
 
@@ -2712,13 +2776,15 @@ sont issus de ces matières auxiliaires.
 
 ayant utilisé ces organismes de manière inadéquate ou ayant contribué de toute autre
 manière à la réalisation ou à l’aggravation du dommage est réservée.
-119
-120
-121
-122
-123
+125
+126
+127
+128
+129
 
-124
+130
+
+40
 
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 21 mars 2003 sur le génie génétique,
 en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
@@ -2733,11 +2799,9 @@ le texte.
 Nouvelle expression selon le ch. II 1 de la LF du 19 mars 2010, en vigueur depuis le
 1er août 2010 (RO 2010 3233; FF 2009 4887).
 
-39
+Protection de l’environnement. LF
 
 814.01
-
-Protection de l’environnement
 
 4 Si le dommage est causé par la mise dans le commerce autorisée de tout autre orga-
 
@@ -2778,7 +2842,7 @@ mesures commandées par les circonstances, le droit à réparation revient à la
 10 Celui qui apporte la preuve que le dommage est dû à la force majeure ou à une
 
 faute grave du lésé ou d’un tiers est déchargé de sa responsabilité.
-11 Les art. 42 à 47 et 49 à 53 du code des obligations125 sont applicables.
+11 Les art. 42 à 47 et 49 à 53 du code des obligations131 sont applicables.
 12 La Confédération, les cantons et les communes sont également responsables aux
 termes des al. 1 à 12.
 
@@ -2787,22 +2851,22 @@ Art. 59b
 Garantie
 
 Afin de protéger la partie lésée, le Conseil fédéral peut:
-a.126 obliger les détenteurs de certaines entreprises ou installations ainsi que les
+a.132 obliger les détenteurs de certaines entreprises ou installations ainsi que les
 personnes soumises au régime de la notification ou de l’autorisation qui utilisent des organismes pathogènes à fournir des garanties, sous la forme d’une
 assurance ou d’une autre manière, pour couvrir leur responsabilité civile;
 
-125
-126
-
-40
+131
+132
 
 RS 220
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 21 mars 2003 sur le génie génétique,
 en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
 
+41
+
 814.01
 
-LF
+Protection de l’équilibre écologique
 
 b.
 
@@ -2823,13 +2887,13 @@ e.
 prévoir que la propriété du bien-fonds sur lequel la décharge contrôlée est
 sise sera transférée au canton après la fermeture de celle-ci, et régler la question de l’indemnisation.
 
-Art. 59c127
+Art. 59c133
 
 Prescription
 
 1 La prescription des actions en réparation du dommage est régie par l’art. 60 du
 
-code des obligations128.
+code des obligations134.
 2 Si le dommage est dû à l’utilisation d’organismes pathogènes, les actions en répa-
 
 ration du dommage se prescrivent par trois ans à compter du jour où le lésé a eu
@@ -2844,7 +2908,7 @@ b.
 
 les organismes pathogènes ont été mis dans le commerce.
 
-Art. 59d129
+Art. 59d135
 
 Prescription de l’action récursoire
 
@@ -2852,31 +2916,31 @@ L’action récursoire se prescrit selon l’art. 59c. Le délai de trois ans co
 jour où la réparation a été complètement exécutée et où l’identité de la personne
 civilement coresponsable est connue.
 
-127
+133
 
 Introduit par le ch. 4 de l’annexe à la LF du 21 mars 2003 sur le génie génétique, en
 vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
-128 RS 220
-129 Introduit par le ch. 4 de l’annexe à la LF du 21 mars 2003 sur le génie génétique, en
+134 RS 220
+135 Introduit par le ch. 4 de l’annexe à la LF du 21 mars 2003 sur le génie génétique, en
 vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
 
-41
+42
 
-814.01
+Protection de l’environnement. LF
 
-Protection de l’environnement
+Titre 5136
 
-Titre 5130
-
-Dispositions pénales131
+Dispositions pénales137
 
 Art. 60
 
 Délits
 
+814.01
+
 1 Sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécu-
 
-niaire celui qui, intentionnellement:132
+niaire celui qui, intentionnellement:138
 a.
 
 aura omis de prendre les mesures de sécurité arrêtées en vue de la protection
@@ -2900,25 +2964,23 @@ aura utilisé contrairement aux instructions, des substances de manière telle
 qu’elles-mêmes, leurs dérivés ou leurs déchets pouvaient constituer une
 menace pour l’environnement ou, indirectement pour l’homme (art. 28);
 
-e.133 aura contrevenu aux prescriptions sur les substances et les organismes
+e.139 aura contrevenu aux prescriptions sur les substances et les organismes
 (art. 29, 29b, al. 2, 29f, 30a, let. b, et 34, al. 1);
-f.134 aura utilisé des organismes d’une manière qui contrevenait aux principes
+f.140 aura utilisé des organismes d’une manière qui contrevenait aux principes
 définis à l’art. 29a, al. 1;
-g.135 aura omis de prendre toutes les mesures de confinement nécessaires lors de
+g.141 aura omis de prendre toutes les mesures de confinement nécessaires lors de
 l’utilisation d’organismes pathogènes (art. 29b, al. 1);
-h.136 aura, sans autorisation, disséminé à titre expérimental des organismes pathogènes dans l’environnement ou mis de tels organismes dans le commerce en
+h.142 aura, sans autorisation, disséminé à titre expérimental des organismes pathogènes dans l’environnement ou mis de tels organismes dans le commerce en
 vue d’une utilisation dans l’environnement (art. 29c, al. 1, et 29d, al. 3 et 4);
 
-130
-131
-
-132
-133
-134
-135
 136
+137
 
-42
+138
+139
+140
+141
+142
 
 Anciennement tit. quatrième.
 A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
@@ -2935,17 +2997,19 @@ en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 21 mars 2003 sur le génie génétique,
 en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
 
+43
+
 814.01
 
-LF
+Protection de l’équilibre écologique
 
-i.137 aura mis dans le commerce des organismes dont il savait ou devait savoir que
+i.143 aura mis dans le commerce des organismes dont il savait ou devait savoir que
 certaines utilisations contreviendraient aux principes définis à l’art. 29a, al. 1
 (art. 29d, al. 1);
-j.138 aura mis dans le commerce des organismes sans fournir au preneur les
+j.144 aura mis dans le commerce des organismes sans fournir au preneur les
 informations et instructions nécessaires (art. 29e, al. 1);
-k.139 aura utilisé des organismes sans observer les instructions (art. 29e, al. 2);
-l.140 …
+k.145 aura utilisé des organismes sans observer les instructions (art. 29e, al. 2);
+l.146 …
 m. aura aménagé ou exploité une décharge sans autorisation (art. 30e, al. 2);
 n.
 
@@ -2962,23 +3026,25 @@ p.
 aura enfreint les prescriptions sur les mouvements de déchets spéciaux
 (art. 30f, al. 1);
 
-q.141 aura enfreint les prescriptions sur les déchets (art. 30a, let. b).
+q.147 aura enfreint les prescriptions sur les déchets (art. 30a, let. b).
 2 Si l’auteur a agi par négligence, la peine sera une peine pécuniaire de 180 jours-
 
-amende au plus.142
+amende au plus.148
 Art. 61
 
 Contraventions
 
-1 Sera puni d’une amende de 20 000 francs au plus celui qui, intentionnellement:143
+1 Sera puni d’une amende de 20 000 francs au plus celui qui, intentionnellement:149
 
-137
-138
-139
-140
-141
-142
 143
+144
+145
+146
+147
+148
+149
+
+44
 
 a.
 
@@ -3014,11 +3080,9 @@ Nouvelle teneur selon le ch. II 1 de la LF du 19 mars 2010, en vigueur depuis le
 Nouvelle teneur selon le ch. II 1 de la LF du 19 mars 2010, en vigueur depuis le
 1er août 2010 (RO 2010 3233; FF 2009 4887).
 
-43
+Protection de l’environnement. LF
 
 814.01
-
-Protection de l’environnement
 
 e.
 
@@ -3060,19 +3124,19 @@ sols (art. 33, al. 2, et 34, al. 1 et 2) ainsi que sur les mesures visant à ré
 les atteintes aux sols (art. 34, al. 3);
 n.
 
-aura enfreint les prescriptions sur la mise sur le marché d’installations fabriquées en série144 (art. 40);
+aura enfreint les prescriptions sur la mise sur le marché d’installations fabriquées en série150 (art. 40);
 
 o.
 
 aura refusé de donner des renseignements ou fait de fausses déclarations à
 l’autorité compétente (art. 46);
 
-p.145 aura enfreint les prescriptions sur la couverture de la responsabilité civile
+p.151 aura enfreint les prescriptions sur la couverture de la responsabilité civile
 (art. 59b).
 2 Si l’auteur a agi par négligence, la peine sera l’amende.
 3 La tentative et la complicité sont punissables.
 
-Art. 61a146
+Art. 61a152
 
 Infractions aux prescriptions sur les taxes d’incitation
 
@@ -3081,63 +3145,65 @@ Infractions aux prescriptions sur les taxes d’incitation
 art. 35a, 35b ou 35bbis, en aura mis en péril la perception ou aura procuré à lui-même
 ou à un tiers un avantage fiscal illicite relatif à l’acquittement de cette taxe (exonération ou remboursement) sera puni d’une amende pouvant atteindre le quintuple du
 
-144
-145
+150
+151
 
 Anciennement: expertises des types et marques d’épreuve.
 Nouvelle teneur selon le ch. II 1 de la LF du 19 mars 2010, en vigueur depuis le
 1er août 2010 (RO 2010 3233; FF 2009 4887).
-146 Introduit par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
+152 Introduit par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
 (RO 1997 1155; FF 1993 II 1337).
 
-44
+45
 
 814.01
 
-LF
+Protection de l’équilibre écologique
 
-montant concerné. S’il n’est pas possible de chiffrer précisément le montant à acquitter au titre de la taxe, il est estimé.147
+montant concerné. S’il n’est pas possible de chiffrer précisément le montant à acquitter au titre de la taxe, il est estimé.153
 2 La tentative de procurer à soi-même ou à un tiers un avantage fiscal illicite relatif
 
 au paiement de la taxe est punissable.
 3 L’administration des douanes apprécie la gravité des infractions au sens des al. 1 et
 
 2, et poursuit les auteurs de ces infractions, selon les dispositions de procédure de la
-loi fédérale du 1er octobre 1925 sur les douanes148.
+loi fédérale du 1er octobre 1925 sur les douanes154.
 4 Si l’acte punissable constitue à la fois une infraction au sens de l’al. 1 ou 2 et une
-infraction à la législation douanière ou à la Limpmin149, la peine applicable sera celle
-de l’infraction la plus grave; cette peine peut être aggravée de manière proportionnelle.150
+infraction à la législation douanière ou à la Limpmin155, la peine applicable sera celle
+de l’infraction la plus grave; cette peine peut être aggravée de manière proportionnelle.156
 
 Art. 62
 
 Application du droit pénal administratif
 
-1 Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif151
+1 Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif157
 
 s’appliquent aux infractions à la présente loi.
 2 Les infractions aux prescriptions sur les taxes d’incitation sont également régies par
 
-les autres dispositions de la loi fédérale sur le droit pénal administratif.152
+les autres dispositions de la loi fédérale sur le droit pénal administratif.158
 
-Titre 6153
+Titre 6159
 
 Dispositions finales
 
-Art. 63154
+Art. 63160
 Art. 64
 
 Adaptation d’ordonnances de la Confédération
 
 Lorsqu’elles ne sont pas conformes aux dispositions de la présente loi, les prescriptions régissant la protection de l’environnement, adoptées en vertu d’autres lois fédérales, seront adaptées selon un programme à déterminer par le Conseil fédéral.
 
-147
-148
-149
-150
-151
-152
 153
 154
+155
+156
+157
+158
+159
+160
+
+46
 
 Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 4215; FF 2002 6004).
@@ -3152,12 +3218,11 @@ Anciennement tit. cinquième.
 Abrogé par le ch. II 32 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 
-45
+Protection de l’environnement. LF
 
-814.01
 Art. 65
 
-Protection de l’environnement
+814.01
 
 Droit cantonal régissant la protection de l’environnement
 
@@ -3169,13 +3234,13 @@ fédéral de l’environnement, des transports, de l’énergie et de la communi
 2 Les cantons ne peuvent fixer de nouvelles valeurs d’immission, d’alarme ou de
 
 planification, ni arrêter de nouvelles dispositions sur l’évaluation de la conformité
-d’installations fabriquées en série et sur l’utilisation de substances ou d’organismes.155 Les prescriptions cantonales existantes ont effet jusqu’à l’entrée en
+d’installations fabriquées en série et sur l’utilisation de substances ou d’organismes.161 Les prescriptions cantonales existantes ont effet jusqu’à l’entrée en
 vigueur de prescriptions correspondantes du Conseil fédéral.
 Art. 66
 
 Modification de lois fédérales
 
-…156
+…162
 Art. 67
 
 Délai référendaire et entrée en vigueur
@@ -3183,13 +3248,19 @@ Délai référendaire et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 1985157
+Date de l’entrée en vigueur: 1er janvier 1985163
 
-155
+161
 
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 21 mars 2003 sur le génie génétique,
 en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
-156 Les mod. peuvent être consultées au RO 1984 1122.
-157 ACF du 12 sept. 1984
+162 Les mod. peuvent être consultées au RO 1984 1122.
+163 ACF du 12 sept. 1984
 
-46
+47
+
+814.01
+
+48
+
+Protection de l’équilibre écologique
