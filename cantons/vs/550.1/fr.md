@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "fr"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/96417/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/96419/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19018"
 format: "pdf"
 ---
@@ -290,6 +290,106 @@ Les faits constatés personnellement par un agent de la police cantonale font
 foi, jusqu'à preuve du contraire, en matière de contravention aux lois
 administratives et de police.
 
+Chapitre 4bis:
+Art. 27bis 6
+1
+
+Mesures de surveillance secrètes
+
+Observation préventive
+
+Afin d'empêcher la commission de crimes ou de délits, la police cantonale
+peut, avant l'ouverture d'une procédure pénale, observer secrètement des
+personnes et des choses dans des lieux librement accessibles, effectuer des
+enregistrements audio et vidéo, utiliser des moyens techniques de localisation,
+aux conditions suivantes:
+a) elle dispose d'indices sérieux laissant présumer que des crimes ou des
+délits pourraient être commis;
+b) d'autres formes d'investigation n'auraient aucune chance d'aboutir ou
+seraient excessivement difficiles.
+2
+La poursuite d'une observation préventive au-delà d'un mois est soumise à
+l'autorisation du tribunal des mesures de contraintes.
+
+550.1
+-7Les articles 141 et 283 du code de procédure pénale suisse (CPP)
+s'appliquent par analogie.
+3
+
+Art. 27ter 6
+
+Recherches préliminaires secrètes
+
+1
+
+Afin d'empêcher la commission de crimes ou de délits et de déceler la
+commission d'éventuelles infractions, la police cantonale peut, avant
+l'ouverture d'une procédure pénale, mener des recherches préliminaires
+secrètes aux conditions suivantes:
+a) elle dispose d'indices sérieux laissant présumer que des crimes ou des
+délits pourraient être commis;
+b) d'autres mesures de recherches d'informations paraîtraient vouées à l'échec
+ou seraient excessivement difficiles.
+2
+La poursuite de recherches préliminaires secrètes au-delà d'un mois est
+soumise à l'autorisation du tribunal des mesures de contraintes.
+3
+L'agent affecté aux recherches préliminaires secrètes n'est pas muni d'une
+identité d'emprunt. Sa véritable identité ainsi sa que fonction figurent dans les
+dossiers de la procédure et sont divulguées lors des auditions.
+4
+Au surplus, les articles 141 et 283 CPP s'appliquent par analogie.
+Art. 27quater 6
+
+Investigation préliminaire secrète
+
+1
+
+Afin d'empêcher la commission de crimes ou de délits, la police cantonale
+peut, avant l'ouverture d'une procédure pénale, ordonner une investigation
+préliminaire secrète aux conditions suivantes:
+a) des soupçons suffisants laissent présumer qu'une infraction au sens de
+l'article 286 alinéa 2 CPP pourrait être commise;
+b) cette mesure se justifie au regard de la gravité de l'infraction;
+c) d'autres formes d'investigation n'auraient aucune chance d'aboutir ou
+seraient excessivement difficiles.
+2
+Le commandant de la police cantonale peut doter l'agent infiltré d'une
+identité d'emprunt.
+3
+L'intervention d'un agent infiltré requiert l'autorisation du tribunal des
+mesures de contrainte. La police cantonale adresse sa demande au plus tard 24
+heures après que l'investigation préliminaire secrète ait été ordonnée.
+Art 27quinquies 6
+1
+
+Agent infiltré et identité d'emprunt
+
+L'agent infiltré peut être doté d'une fausse identité attestée par un titre
+(identité d'emprunt).
+2
+Le commandant de la police cantonale effectue les démarches pour
+l'obtention des titres fictifs nécessaires et pour fournir un crédit financier en
+cas de besoin.
+3
+Il est interdit à l'agent infiltré d'utiliser à d'autres fins les identités d'emprunt
+fournies pour la pratique de son activité ciblée.
+4
+Le commandant de la police cantonale, l'agent infiltré concerné et le tribunal
+des mesures de contrainte, ne divulgueront sous aucun prétexte les identités
+d'emprunt.
+5
+L'agent infiltré conserve l'ensemble des pièces relatives à son activité.
+
+550.1
+-8Les informations recueillies au cours d'une investigation préliminaire secrète
+ne peuvent servir de preuve ou être exploitées pour d'autres investigations que
+si la personne qui les a recueillies a été désignée comme agent infiltré et que
+sa désignation a été autorisée par le tribunal des mesures de contrainte.
+7
+Les articles 141, 151 et 285a à 298d CPP s'appliquent par analogie.
+6
+
 Chapitre 5: Dispositions finales et transitoires
 Art. 28
 Abrogations
@@ -305,9 +405,7 @@ cantonale;
 l'arrêté du 11 juin 1926 concernant la solde des agents de la sûreté;
 la décision du Conseil d'Etat du 6 juillet 1928 concernant la solde;
 la loi du 28 mai 1930 sur la police cantonale.
-
-550.1
--7Art. 29
+Art. 29
 Dispositions d'application
 La date de l'entrée en vigueur de la présente loi sera fixée par le Conseil d'Etat
 qui édictera les dispositions nécessaires à son application.
@@ -332,6 +430,8 @@ suisse du 11.02.2009
 5
 Modification selon l'art. 71 ch. 3 de la loi sur
 le personnel de l'Etat du Valais 19.11.2010
+6
+Modification du 13 décembre 2013
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -346,6 +446,8 @@ et 493
 BO No 26/2010
 BO No 48/2010;
 26/2011
+BO No 4/2014, BO
+No 34/2014
 
 Entrée en
 vigueur
@@ -355,3 +457,4 @@ vigueur
 01.07.2007
 01.01.2011
 01.07.2011
+01.06.14
