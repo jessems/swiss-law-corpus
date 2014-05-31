@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 08"
 title: "Loi sur l’information du public, l’accès aux documents et la protection des données personnelles"
 lang: "fr"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/175053/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/175054/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31380"
 format: "pdf"
 ---
@@ -397,8 +397,7 @@ d) les résultats de ce traitement ne soient le cas échéant publiés que sous 
 e) le préposé cantonal en soit préalablement informé avec les précisions utiles sur le traitement qu’il est prévu de faire des données personnelles et sa nécessité;
 f) le traitement portant sur des données personnelles sensibles ou impliquant l’établissement de profils de la personnalité fasse préalablement l’objet d’une autorisation du Conseil
 d’Etat, qui doit requérir le préavis du préposé cantonal et assortir au besoin sa décision de charges ou conditions.
-2 Les compétences et les règles de fonctionnement de la commission externe d’évaluation des politiques publiques sont réservées, de même que celles de l’office cantonal de la
-statistique.
+2 Les compétences et les règles de fonctionnement de la Cour des comptes sont réservées, de même que celles de l’office cantonal de la statistique. (11)
 Art. 42(2) Vidéosurveillance
 1 Dans la mesure où elles ne sont pas dictées par l’accomplissement légal de tâches au sens de l’article 35, la création et l’exploitation d’un système de vidéosurveillance ne sont licites
 que si, cumulativement :
@@ -566,9 +565,8 @@ Art. 55(2) Ressources
 Budget spécifique
 
 1 Les ressources mises à la disposition du préposé cantonal et de son secrétariat sont définies par la loi budgétaire annuelle et libellées sous un centre de responsabilité spécifique.
-2 Elles sont gérées par le préposé cantonal conformément aux prescriptions en vigueur dans l'administration cantonale, sans préjudice des compétences dévolues aux organes de
-contrôle instaurés par la loi sur la surveillance de la gestion administrative et financière et l'évaluation des politiques publiques, du 19 janvier 1995, et la loi instituant une Cour des
-comptes, du 10 juin 2005.
+2 Elles sont gérées par le préposé cantonal conformément aux prescriptions en vigueur dans l’administration cantonale, sans préjudice des compétences dévolues aux organes
+instaurés par la loi sur la surveillance de l’Etat, du 13 mars 2014. (11)
 Secrétariat permanent
 
 3 Il dispose d’un secrétariat permanent rattaché administrativement au département présidentiel et doté de personnel administratif et technique (PAT). (8)
@@ -716,8 +714,8 @@ f) la démonstration par l’institution requérante d’un traitement conforme 
 lettre a, et sa vérification par l’autorité requise, en application de l’article 39, alinéa 2 ab initio;
 g) la communication subséquente au responsable, au sens de l’article 39, alinéa 2;
 h) l’obligation de consultation préalable des personnes concernées, au sens de l’article 39, alinéa 10.
-3 Dans le cadre de la mise en œuvre, de l’exploitation et du développement des 10 prestations d’impulsion visées à l’alinéa 1, les institutions publiques soumises tant à la
-présente loi qu’à la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993, sont également autorisées :
+3 Dans le cadre de la mise en œuvre, de l’exploitation et du développement des 10 prestations d’impulsion visées à l’alinéa 1, les institutions publiques soumises tant à la présente loi
+qu’à la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993, sont également autorisées :
 a) à se prévaloir de l’article 2A, alinéa 1, de la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993, même lorsque les informations ou les
 documents sollicités contiennent des données personnelles;
 b) à ne pas appliquer la procédure prévue aux articles 39, alinéas 1, 2, 3, 10 et 11.
@@ -800,3 +798,5 @@ n.t. : 54/1, 55/3
 20.09.2013 01.12.2013
 10. n. : 48/3
 29.11.2013 01.02.2014
+11. n.t. : 41/2, 55/2
+13.03.2014 01.06.2014
