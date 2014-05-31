@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "172.101"
 title: "Verordnung über die Organisation der kantonalen Verwaltung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/71480/de"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/71482/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14143"
 format: "pdf"
 ---
@@ -281,7 +281,8 @@ e) Steuerverwaltung
 f) Polizei
 41)
 g) …
-h) Amt für Militär und Zivilschutz
+45)
+h) …
 14)
 i) Feuerpolizei
 37)
@@ -313,7 +314,7 @@ nem Departement zu.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2013
+1/2015
 
 5
 
@@ -428,7 +429,7 @@ am 1. Januar 2011 (Amtsblatt 2010, S. 1881).
 1. Januar 2012 (Amtsblatt 2011, S.1666).
 Schaffhauser Rechtsbuch 1997
 
-1/2014
+1/2015
 
 7
 
@@ -440,6 +441,8 @@ Organisationsverordnung
 1. Januar 2013 (Amtsblatt 2012, S. 1817).
 44) Fassung gemäss RRB vom 3. Dezember 2013, in Kraft getreten am
 1. Januar 2014 (Amtsblatt 2013, S. 1801).
+45) Aufgehoben durch RRB vom 27. Mai 2014, in Kraft getreten am
+1. Juni 2014 (Amtsblatt 2014, S. 803).
 
 8
 
