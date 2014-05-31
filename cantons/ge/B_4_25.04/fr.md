@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 25.04"
 title: "Règlement concernant les inventaires et l’assurance-incendie des biens de l’Etat"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/171733/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/171734/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31064"
 format: "pdf"
 ---
@@ -28,7 +28,7 @@ Art. 1 Etablissement et tenue de l’inventaire
 2 Les départements édictent des directives détaillées pour l’établissement et la tenue à jour des inventaires.
 3 Sont responsables de l’établissement et de la tenue à jour de l’inventaire :
 a) les chefs de service de l’Etat : pour le matériel, le mobilier et tous autres objets mis à leur disposition;
-b) l’office des bâtiments(4) de l’Etat : pour les immeubles, propriété de l’Etat;
+b) la direction générale de l’office des bâtiments de l’Etat : pour les immeubles, propriété de l’Etat; (7)
 c) les autres personnes et institutions, dépositaires de matériel, mobilier et autres objets, mis à leur disposition par l’Etat.
 Art. 2 Organe de surveillance et pouvoirs d’investigation
 1 Le contrôle financier cantonal est chargé de la surveillance des inventaires et des biens inventoriés.
@@ -58,9 +58,9 @@ Art. 9 Organismes responsables des estimations
 les renseignements utiles à la conclusion de l’assurance.
 2 Pour l’assurance des biens mobiliers et du matériel, les renseignements doivent être communiqués par :
 a) les chefs de service, directeurs d’écoles, instituts, laboratoires et autres organes officiels;
-b) l’office des bâtiments(4) de l’Etat, lorsqu’il prend en charge les frais d’équipements et d’installations.
+b) la direction générale de l’office des bâtiments de l’Etat, lorsqu’elle prend en charge les frais d’équipements et d’installations. (7)
 3 Pour l’assurance des immeubles, les organes suivants procèdent à leur estimation et en fixent la valeur locative :
-a) l’office des bâtiments(4) de l’Etat, pour les immeubles dont il a la gérance;
+a) la direction générale de l’office des bâtiments de l’Etat, pour les immeubles dont elle a la gérance; (7)
 b) les responsables des organismes de droit public, dont les biens immobiliers appartenant à l’Etat ne sont pas gérés par l’organe désigné sous lettre a ci-dessus, mais sont
 couverts par l’intermédiaire de l’office du personnel, division des assurances sociales.
 Art. 10 Modification du risque
@@ -99,6 +99,7 @@ Entrée en vigueur
 11.11.2008
 03.09.2012
 15.05.2014
+28.05.2014
 
 01.01.1994
 29.01.2004
@@ -106,6 +107,7 @@ Entrée en vigueur
 11.11.2008
 03.09.2012
 15.05.2014
+01.06.2014
 
 Modifications :
 1. n.t. : dénomination du département (5/2, 7/1-3, 12/2)
@@ -114,3 +116,4 @@ Modifications :
 4. n.t. : rectification selon 7C/1, B 2 05 (1/3b, 9/2b, 9/3a)
 5. n.t. : rectification selon 7C/1, B 2 05 (12/2)
 6. n.t. : rectification selon 7C/1, B 2 05 (12/2)
+7. n.t. :1/3b, 9/2b, 9/3a
