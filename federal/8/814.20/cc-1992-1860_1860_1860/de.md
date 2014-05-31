@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860"
 title: "Bundesgesetz vom 24. Januar 1991 über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG)"
 short: "GSchG"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1860_1860_1860-20140101-de-pdf-a.pdf"
+version: "2014-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860/20140601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1860_1860_1860-20140601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 814.20
 
 (Gewässerschutzgesetz, GSchG)
-vom 24. Januar 1991 (Stand am 1. Januar 2014)
+vom 24. Januar 1991 (Stand am 1. Juni 2014)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 76 Absätze 2 und 3 der Bundesverfassung1,2
@@ -1388,17 +1388,14 @@ schutzpolizei und einen Schadendienst.
 3 Bund und Kantone können für den Vollzug öffentlich-rechtliche Körperschaften
 
 und Private beiziehen, insbesondere für die Kontrolle und Überwachung.
-Art. 50
+Art. 5039
 
 Information und Beratung
 
 1 Bund und Kantone prüfen die Auswirkungen der Massnahmen dieses Gesetzes und
 
-informieren die Öffentlichkeit über den Gewässerschutz und den Zustand der Gewässer.
-2 Die Gewässerschutzfachstellen beraten Behörden und Private.
-3 Sie empfehlen Massnahmen zur Verhinderung und zur Verminderung nachteiliger
-
-Einwirkungen auf die Gewässer.
+informieren die Öffentlichkeit über den Gewässerschutz und den Zustand der Gewässer; insbesondere:
+a.
 
 35
 
@@ -1406,6 +1403,10 @@ Einwirkungen auf die Gewässer.
 37
 
 38
+39
+
+veröffentlichen sie die Erhebungen über den Erfolg der Massnahmen dieses
+Gesetzes;
 
 Fassung gemäss Ziff. I 15 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
@@ -1415,13 +1416,29 @@ Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Ausdruck gemäss Anhang Ziff. 5 des Gentechnikgesetzes vom 21. März 2003, in Kraft
 seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391). Diese Änd. ist im ganzen Erlass berücksichtigt.
 SR 172.010
+Fassung gemäss Art. 2 Ziff. 2 des BB vom 27. Sept. 2013 (Aarhus-Konvention), in Kraft
+seit 1. Juni 2014 (AS 2014 1021; BBl 2012 4323).
 
 19
 
 814.20
-Art. 51
+b.
 
 Schutz des ökologischen Gleichgewichts
+
+können sie, soweit dies von allgemeinem Interesse ist, nach Anhören der
+Betroffenen die Ergebnisse der Erhebungen und Kontrollen an privaten und
+öffentlichen Gewässern veröffentlichen (Art. 52).
+
+2 Vorbehalten bleiben überwiegende private und öffentliche Geheimhaltungsinteres-
+
+sen; das Fabrikations- und Geschäftsgeheimnis bleibt in jedem Fall gewahrt.
+3 Die
+
+Gewässerschutzfachstellen beraten Behörden und Private. Sie empfehlen
+Massnahmen zur Verhinderung und zur Verminderung nachteiliger Einwirkungen
+auf die Gewässer.
+Art. 51
 
 Düngerberatung
 
@@ -1440,19 +1457,15 @@ erforderlichen Auskünfte erteilen.
 2 Die mit dem Vollzug dieses Gesetzes beauftragten Personen sowie Experten und
 
 Mitglieder von Kommissionen und Fachausschüssen unterstehen dem Amtsgeheimnis.
-3 Die
+3 …40
 
-Behörden können die Ergebnisse dieser Erhebungen und Kontrollen nach
-Anhören der Betroffenen veröffentlichen, wenn sie von allgemeinem Interesse sind.
-Auf Anfrage sind die Ergebnisse der Kontrolle bekannt zu geben, wenn nicht überwiegende Interessen entgegenstehen. Das Fabrikations- und Geschäftsgeheimnis
-bleibt in jedem Fall gewahrt.
 Art. 53
 
 Zwangsmassnahmen
 
 Die Behörden können die von ihnen angeordneten Massnahmen zwangsweise durchsetzen. Soweit das kantonale Recht keine oder keine strengeren Vorschriften enthält,
 ist im kantonalen Verfahren Artikel 41 des Verwaltungsverfahrensgesetzes vom
-20. Dezember 196839 anwendbar.
+20. Dezember 196841 anwendbar.
 Art. 54
 
 Kosten von Sicherungs- und Behebungsmassnahmen
@@ -1460,7 +1473,21 @@ Kosten von Sicherungs- und Behebungsmassnahmen
 Die Kosten von Massnahmen, welche die Behörden zur Abwehr einer unmittelbar
 drohenden Gefahr für die Gewässer sowie zur Feststellung und zur Behebung eines
 Schadens treffen, werden dem Verursacher überbunden.
+
+40
+41
+
+20
+
+Aufgehoben durch Art. 2 Ziff. 2 des BB vom 27. Sept. 2013(Aarhus-Konvention), mit
+Wirkung seit 1. Juni 2014 (AS 2014 1021; BBl 2012 4323).
+SR 172.021
+
+Gewässerschutzgesetz
+
 Art. 55
+
+814.20
 
 Gebühren des Bundes
 
@@ -1476,17 +1503,6 @@ Interkantonale Gewässer
 1 Berührt ein ober- oder ein unterirdisches Gewässer das Gebiet mehrerer Kantone,
 
 so hat jeder Kanton diejenigen Massnahmen zu treffen, die zum Schutz dieses Gewässers und im Interesse der anderen Kantone notwendig sind.
-
-39
-
-20
-
-SR 172.021
-
-Gewässerschutzgesetz
-
-814.20
-
 2 Können sich die Kantone über die Massnahmen nicht einigen, so entscheidet der
 
 Bundesrat.
@@ -1538,6 +1554,13 @@ Gesetzes erforderlich sind. Sie teilen die Ergebnisse den Bundesstellen mit.
 Kantone erstellen ein Inventar über die Wasserversorgungsanlagen und
 Grundwasservorkommen auf ihrem Gebiet. Das Inventar ist öffentlich, soweit nicht
 Interessen der Gesamtverteidigung die Geheimhaltung erfordern.
+
+21
+
+814.20
+
+Schutz des ökologischen Gleichgewichts
+
 Art. 59
 
 Ermittlung der Abflussmenge Q347
@@ -1551,13 +1574,7 @@ Bevor eine Behörde einen Eingriff bewilligt, der sich auf ein Gewässer in der 
 einer Station für hydrologische oder andere Erhebungen auswirken kann, unterrichtet
 sie die für die Station zuständige Stelle.
 
-21
-
-814.20
-
-Schutz des ökologischen Gleichgewichts
-
-3. Kapitel:40 Finanzierung
+3. Kapitel:42 Finanzierung
 Art. 60a
 1 Die Kantone sorgen dafür, dass die Kosten für Bau, Betrieb, Unterhalt, Sanierung
 
@@ -1589,8 +1606,19 @@ finanziert werden.
 den.
 4 Die Grundlagen für die Berechnung der Abgaben sind öffentlich zugänglich.
 
-4. Kapitel:41 Förderung
-Art. 6142
+42
+
+22
+
+Eingefügt durch Ziff. I des BG vom 20. Juni 1997, in Kraft seit 1. Nov. 1997
+(AS 1997 2243; BBl 1996 IV 1217).
+
+Gewässerschutzgesetz
+
+814.20
+
+4. Kapitel:43 Förderung
+Art. 6144
 
 Abwasseranlagen
 
@@ -1610,23 +1638,7 @@ Kanalisationen, die anstelle von Anlagen und Einrichtungen nach Buchstabe a erst
 2 Die Höhe der Abgeltungen richtet sich nach der Menge Stickstoff, die durch die
 
 Massnahmen nach Absatz 1 eliminiert wird.
-40
-41
-42
-
-22
-
-Eingefügt durch Ziff. I des BG vom 20. Juni 1997, in Kraft seit 1. Nov. 1997
-(AS 1997 2243; BBl 1996 IV 1217).
-Ursprünglich 3. Kap.
-Fassung gemäss Ziff. II 23 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-
-Gewässerschutzgesetz
-
-Art. 6243
-
-814.20
+Art. 6245
 
 Abfallanlagen
 
@@ -1645,6 +1657,11 @@ die notwendigen Kapazitäten verfügen, bis spätestens 31. Oktober 1999 verlän
 wenn die Umstände es erfordern.
 2bis Der Anspruch auf Bundesbeiträge nach Absatz 2 bleibt erhalten, wenn:
 
+43
+44
+
+45
+
 a.
 
 der erstinstanzliche Entscheid über die Erstellung einer Anlage innerhalb der
@@ -1660,11 +1677,23 @@ c.
 der neue erstinstanzliche Entscheid vor dem 1. November 2005 getroffen
 wird; und
 
+Ursprünglich 3. Kap.
+Fassung gemäss Ziff. II 23 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+Fassung gemäss Ziff. I des BG vom 20. Juni 1997, in Kraft seit 1. Nov. 1997
+(AS 1997 2243; BBl 1996 IV 1217). Siehe auch die SchlB dieser Änd. am Ende
+dieses Textes.
+
+23
+
+814.20
 d.
 
-mit dem Bau vor dem 1. November 2006 begonnen wird.44
+Schutz des ökologischen Gleichgewichts
 
-3 …45
+mit dem Bau vor dem 1. November 2006 begonnen wird.46
+
+3 …47
 4 Die Abgeltungen betragen:
 
 a.
@@ -1674,9 +1703,9 @@ den Absätzen 1 und 2;
 
 b.
 
-…46
+…48
 
-Art. 62a47
+Art. 62a49
 
 Massnahmen der Landwirtschaft
 
@@ -1684,32 +1713,6 @@ Massnahmen der Landwirtschaft
 
 der Landwirtschaft zur Verhinderung der Abschwemmung und Auswaschung von
 Stoffen, wenn:
-
-43
-
-44
-45
-46
-47
-
-Fassung gemäss Ziff. I des BG vom 20. Juni 1997, in Kraft seit 1. Nov. 1997
-(AS 1997 2243; BBl 1996 IV 1217). Siehe auch die SchlB dieser Änd. am Ende
-dieses Textes.
-Eingefügt durch Ziff. I des BG vom 8. Okt. 2004, in Kraft seit 1. Okt. 2006
-(AS 2006 3859; BBl 2003 8025 8043).
-Aufgehoben durch Ziff. II 33 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-Aufgehoben durch Ziff. II 33 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-Eingefügt durch Anhang Ziff. 6 des Landwirtschaftsgesetzes vom 29. April 1998, in Kraft
-seit. 1. Jan. 1999 (AS 1998 3033; BBl 1996 IV 1).
-
-23
-
-814.20
-
-Schutz des ökologischen Gleichgewichts
-
 a.
 
 die Massnahmen zur Erfüllung der Anforderungen an die Wasserqualität der
@@ -1729,16 +1732,48 @@ die Massnahmen wirtschaftlich nicht tragbar sind.
 
 Stoffe, deren Abschwemmung und Auswaschung verhindert wird, sowie nach den
 Kosten der Massnahmen, die nicht durch Beiträge nach dem Landwirtschaftsgesetz
-vom 29. April 199848 oder nach dem Bundesgesetz vom 1. Juli 196649 über den
-Natur- und Heimatschutz abgegolten werden.50
-3 …51
+vom 29. April 199850 oder nach dem Bundesgesetz vom 1. Juli 196651 über den
+Natur- und Heimatschutz abgegolten werden.52
+3 …53
 4 Das Bundesamt für Landwirtschaft gewährt die Abgeltungen als globale Beiträge
 
 auf der Grundlage von Programmvereinbarungen, die mit den Kantonen für jedes
 Gebiet abgeschlossen werden, in dem Massnahmen erforderlich sind. Für die Beurteilung, ob die Programme einen sachgemässen Gewässerschutz gewährleisten,
+
+46
+47
+48
+49
+50
+51
+52
+
+53
+
+24
+
+Eingefügt durch Ziff. I des BG vom 8. Okt. 2004, in Kraft seit 1. Okt. 2006
+(AS 2006 3859; BBl 2003 8025 8043).
+Aufgehoben durch Ziff. II 33 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+Aufgehoben durch Ziff. II 33 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+Eingefügt durch Anhang Ziff. 6 des Landwirtschaftsgesetzes vom 29. April 1998, in Kraft
+seit. 1. Jan. 1999 (AS 1998 3033; BBl 1996 IV 1).
+SR 910.1
+SR 451
+Fassung gemäss Ziff. II 23 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+Aufgehoben durch Ziff. II 23 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung
+seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+
+Gewässerschutzgesetz
+
+814.20
+
 hört es das Bundesamt für Umwelt an. Die Kantone sprechen die Abgeltungen den
-einzelnen Anspruchsberechtigten zu.52
-Art. 62b53
+einzelnen Anspruchsberechtigten zu.54
+Art. 62b55
 
 Revitalisierung von Gewässern
 
@@ -1756,40 +1791,12 @@ Wirksamkeit der Massnahmen.
 4 Keine Beiträge werden an den Rückbau einer Anlage geleistet, wenn der Inhaber
 
 dazu verpflichtet ist.
-
-48
-49
-50
-
-51
-
-52
-
-53
-
-24
-
-SR 910.1
-SR 451
-Fassung gemäss Ziff. II 23 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-Aufgehoben durch Ziff. II 23 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung
-seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-Fassung gemäss Ziff. II 23 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-Eingefügt durch Ziff. I des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit
-1. Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
-
-Gewässerschutzgesetz
-
-814.20
-
 5 Den Bewirtschaftern des Gewässerraums werden die Abgeltungen gemäss Land-
 
-wirtschaftsgesetz vom 29. April 199854 für die extensive Nutzung ihrer Flächen
+wirtschaftsgesetz vom 29. April 199856 für die extensive Nutzung ihrer Flächen
 entrichtet. Das Landwirtschaftsbudget sowie der entsprechende Zahlungsrahmen
 werden zu diesem Zweck aufgestockt.
-Art. 62c55
+Art. 62c57
 
 Planung der Sanierung bei Schwall und Sunk sowie
 des Geschiebehaushalts
@@ -1800,13 +1807,37 @@ an die Planung gemäss Artikel 83b, sofern diese bis zum 31. Dezember 2014 beim
 Bund eingereicht wird.
 2 Die Abgeltungen betragen 35 Prozent der anrechenbaren Kosten.
 
-Art. 6356
+Art. 6358
 
 Allgemeine Voraussetzungen für die Gewährung der Abgeltungen
 
 Die Abgeltungen werden nur geleistet, wenn die vorgesehene Lösung auf einer
 zweckmässigen Planung beruht, einen sachgemässen Gewässerschutz gewährleistet,
 dem Stand der Technik entspricht und wirtschaftlich ist.
+
+54
+
+55
+56
+57
+58
+
+Fassung gemäss Ziff. II 23 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+Eingefügt durch Ziff. I des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit
+1. Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
+SR 910.1
+Eingefügt durch Ziff. I des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit
+1. Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
+Fassung gemäss Ziff. I des BG vom 20. Juni 1997, in Kraft seit 1. Nov. 1997
+(AS 1997 2243; BBl 1996 IV 1217).
+
+25
+
+814.20
+
+Schutz des ökologischen Gleichgewichts
+
 Art. 64
 
 Grundlagenbeschaffung, Ausbildung und Aufklärung
@@ -1814,7 +1845,7 @@ Grundlagenbeschaffung, Ausbildung und Aufklärung
 1 Der Bund kann den Kantonen im Rahmen der bewilligten Kredite Abgeltungen
 
 leisten für die Ermittlung der Ursachen der ungenügenden Wasserqualität eines
-wichtigen Gewässers im Hinblick auf die Sanierungsmassnahmen.57
+wichtigen Gewässers im Hinblick auf die Sanierungsmassnahmen.59
 2 Er kann Finanzhilfen an die Ausbildung von Fachpersonal und an die Aufklärung
 
 der Bevölkerung gewähren.
@@ -1828,58 +1859,63 @@ diese Inventare nach den Richtlinien des Bundes erstellt werden; und
 
 b.
 
-die Gesuche vor dem 1. November 2010 eingereicht werden.58
+die Gesuche vor dem 1. November 2010 eingereicht werden.60
 
-4 Die Leistungen des Bundes betragen höchstens 40 Prozent der Kosten.59
+4 Die Leistungen des Bundes betragen höchstens 40 Prozent der Kosten.61
 
-54
-55
-56
-57
-
-58
-
-59
-
-SR 910.1
-Eingefügt durch Ziff. I des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit
-1. Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
-Fassung gemäss Ziff. I des BG vom 20. Juni 1997, in Kraft seit 1. Nov. 1997
-(AS 1997 2243; BBl 1996 IV 1217).
-Fassung gemäss Ziff. II 23 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-Fassung gemäss Ziff. II 23 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-Fassung gemäss Ziff. I des BG vom 20. Juni 1997, in Kraft seit 1. Nov. 1997
-(AS 1997 2243; BBl 1996 IV 1217).
-
-25
-
-814.20
-Art. 64a60
-
-Schutz des ökologischen Gleichgewichts
+Art. 64a62
 
 Risikogarantie
 
 Der Bund kann für Erfolg versprechende neuartige Anlagen und Einrichtungen eine
 Risikogarantie übernehmen. Diese darf 60 Prozent der anrechenbaren Kosten nicht
 übersteigen.
-Art. 6561
+Art. 6563
 
 Finanzierung
 
 1 Die Bundesversammlung bewilligt mit einfachem Bundesbeschluss einen befris-
 
-teten Rahmenkredit für die Zusicherung von Beiträgen.62
+teten Rahmenkredit für die Zusicherung von Beiträgen.64
 2 Sie bewilligt jeweils für vier Jahre mit einfachem Bundesbeschluss die Mittel für
 
-die Zahlung der Abgeltungen, die in Anwendung von Artikel 13 Absatz 6 des Subventionsgesetzes vom 5. Oktober 199063 dem Grundsatz nach zugesichert worden
+die Zahlung der Abgeltungen, die in Anwendung von Artikel 13 Absatz 6 des Subventionsgesetzes vom 5. Oktober 199065 dem Grundsatz nach zugesichert worden
 sind.
 3 Sie bewilligt mit einem mehrjährigen Verpflichtungskredit den Höchstbetrag, bis
 zu dem der Bund Risikogarantien nach Artikel 64a übernehmen darf.
 
+59
+
+60
+
+61
+62
+63
+64
+
+65
+
+26
+
+Fassung gemäss Ziff. II 23 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+Fassung gemäss Ziff. II 23 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+Fassung gemäss Ziff. I des BG vom 20. Juni 1997, in Kraft seit 1. Nov. 1997
+(AS 1997 2243; BBl 1996 IV 1217).
+Eingefügt durch Ziff. I des BG vom 20. Juni 1997, in Kraft seit 1. Nov. 1997
+(AS 1997 2243; BBl 1996 IV 1217).
+Fassung gemäss Ziff. I des BG vom 20. Juni 1997, in Kraft seit 1. Nov. 1997
+(AS 1997 2243; BBl 1996 IV 1217).
+Fassung gemäss Ziff. II 23 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+SR 616.1
+
+Gewässerschutzgesetz
+
 Art. 66
+
+814.20
 
 Rückforderung
 
@@ -1888,40 +1924,14 @@ Rückforderung
 auch, wenn eine Anlage oder eine Einrichtung zweckentfremdet wird.
 2 Die Ansprüche des Bundes verjähren fünf Jahre nach ihrer Entstehung.
 
-5. Kapitel:64 Verfahren
-Art. 6765
+5. Kapitel:66 Verfahren
+Art. 6767
 
 Rechtspflege
 
 Das Beschwerdeverfahren richtet sich nach den allgemeinen Bestimmungen über die
 Bundesrechtspflege.
-
-60
-61
-62
-
-63
-64
-65
-
-26
-
-Eingefügt durch Ziff. I des BG vom 20. Juni 1997, in Kraft seit 1. Nov. 1997
-(AS 1997 2243; BBl 1996 IV 1217).
-Fassung gemäss Ziff. I des BG vom 20. Juni 1997, in Kraft seit 1. Nov. 1997
-(AS 1997 2243; BBl 1996 IV 1217).
-Fassung gemäss Ziff. II 23 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-SR 616.1
-Ursprünglich 4. Kap.
-Fassung gemäss Anhang Ziff. 92 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-
-Gewässerschutzgesetz
-
-Art. 67a66
-
-814.20
+Art. 67a68
 
 Behördenbeschwerde
 
@@ -1929,9 +1939,9 @@ Behördenbeschwerde
 
 Anwendung dieses Gesetzes und seiner Ausführungsbestimmungen die Rechtsmittel
 des eidgenössischen und des kantonalen Rechts zu ergreifen.
-2 …67
+2 …69
 
-Art. 6868
+Art. 6870
 
 Landumlegung, Enteignung und Besitz
 
@@ -1946,7 +1956,16 @@ einen freihändigen Erwerb oder für eine Landumlegung nicht zum Ziele führen.
 3 Die
 
 Kantone können in ihren Ausführungsvorschriften das Bundesgesetz vom
-20. Juni 193069 über die Enteignung als anwendbar erklären; sie sehen vor, dass:
+20. Juni 193071 über die Enteignung als anwendbar erklären; sie sehen vor, dass:
+
+66
+67
+68
+
+69
+70
+71
+
 a.
 
 die Kantonsregierung über streitig gebliebene Einsprachen entscheidet;
@@ -1957,23 +1976,9 @@ der Präsident der Eidgenössischen Schätzungskommission das abgekürzte
 Verfahren bewilligen kann, wenn sich die von der Enteignung Betroffenen
 genau bestimmen lassen.
 
-4 Für Werke, die das Gebiet mehrerer Kantone beanspruchen, ist das eidgenössische
-
-Enteignungsrecht anwendbar. Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation entscheidet über die Enteignung.
-5 Die genutzten Flächen des Gewässerraums bleiben soweit wie möglich im Besitz
-der Landwirte. Sie gelten als Biodiversitätsförderflächen.70
-
-4. Titel:71 …
-Art. 69
-
-66
-
-67
-68
-69
-70
-71
-
+Ursprünglich 4. Kap.
+Fassung gemäss Anhang Ziff. 92 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 Eingefügt durch Ziff. I 15 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
@@ -1982,10 +1987,6 @@ mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 Fassung gemäss Ziff. I des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit
 1. Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
 SR 711
-Fassung gemäss Anhang Ziff. 6 des BG vom 22. März 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3463 3863; BBl 2012 2075).
-Aufgehoben durch Anhang Ziff. 2 des BG vom 21. Dez. 1995, mit Wirkung seit
-1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
 
 27
 
@@ -1993,14 +1994,32 @@ Aufgehoben durch Anhang Ziff. 2 des BG vom 21. Dez. 1995, mit Wirkung seit
 
 Schutz des ökologischen Gleichgewichts
 
-5. Titel: Strafbestimmungen72
+4 Für Werke, die das Gebiet mehrerer Kantone beanspruchen, ist das eidgenössische
+
+Enteignungsrecht anwendbar. Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation entscheidet über die Enteignung.
+5 Die genutzten Flächen des Gewässerraums bleiben soweit wie möglich im Besitz
+der Landwirte. Sie gelten als Biodiversitätsförderflächen.72
+
+4. Titel: …
+Art. 6973
+
+5. Titel: Strafbestimmungen74
 Art. 70
 
 Vergehen
 
 1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätz-
 
-lich:73
+lich:75
+
+72
+73
+74
+
+75
+
+28
+
 a.
 
 Stoffe, die das Wasser verunreinigen können, widerrechtlich mittelbar oder
@@ -2031,26 +2050,31 @@ f.
 ohne Bewilligung der kantonalen Behörde oder entgegen den Bedingungen
 einer erteilten Bewilligung feste Stoffe in einen See einbringt (Art. 39
 Abs. 2);
+Fassung gemäss Anhang Ziff. 6 des BG vom 22. März 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3463 3863; BBl 2012 2075).
+Aufgehoben durch Anhang Ziff. 2 des BG vom 21. Dez. 1995, mit Wirkung seit
+1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
+Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
+von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
+Fassung gemäss Ziff. II 2 des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3233; BBl 2009 5435).
+
+Gewässerschutzgesetz
 
 g.
 
+814.20
+
 ohne Bewilligung oder entgegen den Bedingungen einer erteilten Bewilligung Kies, Sand oder anderes Material ausbeutet oder vorbereitende Grabungen dazu vornimmt (Art. 44).
 
-2 Handelt der Täter fahrlässig, so ist die Strafe Geldstrafe bis zu 180 Tagessätzen.74
+2 Handelt der Täter fahrlässig, so ist die Strafe Geldstrafe bis zu 180 Tagessätzen.76
 
 Art. 71
 
 Übertretungen
 
-1 Mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich:75
-
-72
-
-73
-74
-75
-
-28
+1 Mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich:77
 
 a.
 
@@ -2061,37 +2085,23 @@ b.
 einer unter Hinweis auf die Strafandrohung dieses Artikels an ihn gerichteten
 Einzelverfügung zuwiderhandelt.
 
-Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
-von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
-Fassung gemäss Ziff. II 2 des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3233; BBl 2009 5435).
-Fassung gemäss Ziff. II 2 des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3233; BBl 2009 5435).
-Fassung gemäss Ziff. II 2 des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3233; BBl 2009 5435).
-
-Gewässerschutzgesetz
-
-814.20
-
 2 Handelt der Täter fahrlässig, so ist die Strafe Busse.
 3 Gehilfenschaft ist strafbar.
-4 …76
+4 …78
 
 Art. 72
 
 Anwendung des Strafgesetzbuches
 
 Erfüllt eine Widerhandlung gegen dieses Gesetz gleichzeitig den Tatbestand von
-Artikel 234 des Strafgesetzbuches77, so ist nur diese Bestimmung anwendbar. Im
+Artikel 234 des Strafgesetzbuches79, so ist nur diese Bestimmung anwendbar. Im
 übrigen finden die Strafbestimmungen des vorliegenden Gesetzes neben denjenigen
 des Strafgesetzbuches Anwendung.
 Art. 73
 
 Anwendung des Verwaltungsstrafrechts
 
-Die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 197478 gelten
+Die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 197480 gelten
 sinngemäss für strafbare Handlungen nach diesem Gesetz.
 
 6. Titel: Schlussbestimmungen
@@ -2100,12 +2110,36 @@ Art. 74
 
 Aufhebung des Gewässerschutzgesetzes
 
-Das Bundesgesetz vom 8. Oktober 197179 über den Schutz der Gewässer gegen Verunreinigung (Gewässerschutzgesetz) wird aufgehoben.
+Das Bundesgesetz vom 8. Oktober 197181 über den Schutz der Gewässer gegen Verunreinigung (Gewässerschutzgesetz) wird aufgehoben.
+
+76
+77
+78
+79
+80
+81
+
+Fassung gemäss Ziff. II 2 des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3233; BBl 2009 5435).
+Fassung gemäss Ziff. II 2 des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3233; BBl 2009 5435).
+Aufgehoben durch Ziff. II 2 des BG vom 19. März 2010, mit Wirkung seit 1. Aug. 2010
+(AS 2010 3233; BBl 2009 5435).
+SR 311.0
+SR 313.0
+[AS 1972 950, 1979 1573 Art. 38, 1980 1796, 1982 1961, 1984 1122 Art. 66 Ziff. 3,
+1985 660 Ziff. I 51, 1991 362 Ziff. II 402 857 Anhang Ziff. 19, 1992 288 Anhang Ziff. 32]
+
+29
+
+814.20
 Art. 75
+
+Schutz des ökologischen Gleichgewichts
 
 Änderungen von Bundesgesetzen
 
-…80
+…82
 
 2. Kapitel: Übergangsbestimmungen
 1. Abschnitt:
@@ -2116,26 +2150,7 @@ Art. 76
 Beseitigung nicht verschmutzten Abwassers
 
 Die Kantone sorgen dafür, dass spätestens 15 Jahre nach Inkrafttreten dieses Gesetzes die Wirkung einer Abwasserreinigungsanlage nicht mehr durch stetig anfallendes, nicht verschmutztes Abwasser (Art. 12 Abs. 3) beeinträchtigt wird.
-76
-77
-78
-79
-80
-
-Aufgehoben durch Ziff. II 2 des BG vom 19. März 2010, mit Wirkung seit 1. Aug. 2010
-(AS 2010 3233; BBl 2009 5435).
-SR 311.0
-SR 313.0
-[AS 1972 950, 1979 1573 Art. 38, 1980 1796, 1982 1961, 1984 1122 Art. 66 Ziff. 3,
-1985 660 Ziff. I 51, 1991 362 Ziff. II 402 857 Anhang Ziff. 19, 1992 288 Anhang Ziff. 32]
-Die Änderungen können unter AS 1992 1860 konsultiert werden.
-
-29
-
-814.20
 Art. 77
-
-Schutz des ökologischen Gleichgewichts
 
 Lagereinrichtungen für Hofdünger
 
@@ -2143,7 +2158,7 @@ Die Kantone legen die Frist zur Anpassung der Kapazität von Lagereinrichtungen 
 Hofdünger nach der Dringlichkeit des Einzelfalls fest. Sie sorgen dafür, dass innert
 15 Jahren nach Inkrafttreten dieses Gesetzes sämtliche Lagereinrichtungen saniert
 sind.
-Art. 78 und 7981
+Art. 78 und 7983
 
 2. Abschnitt: Wasserentnahmen
 Art. 80
@@ -2157,11 +2172,26 @@ werden, als dies ohne entschädigungsbegründende Eingriffe in bestehende Wasser
 2 Die Behörde ordnet weitergehende Sanierungsmassnahmen an, wenn es sich um
 
 Fliessgewässer in Landschaften oder Lebensräumen handelt, die in nationalen oder
-kantonalen Inventaren aufgeführt sind, oder wenn dies andere überwiegende öffentliche Interessen fordern. Das Verfahren für die Feststellung der Entschädigungspflicht und die Festsetzung der Entschädigung richtet sich nach dem Enteignungsgesetz vom 20. Juni 193082.
+kantonalen Inventaren aufgeführt sind, oder wenn dies andere überwiegende öffentliche Interessen fordern. Das Verfahren für die Feststellung der Entschädigungspflicht und die Festsetzung der Entschädigung richtet sich nach dem Enteignungsgesetz vom 20. Juni 193084.
 3 Sind von der Anordnung weitergehender Sanierungsmassnahmen in inventarisier-
 
-ten Gebieten nach Absatz 2 Kleinwasserkraftwerke oder andere Anlagen an Fliessgewässern, die einen denkmalschützerischen Wert aufweisen, betroffen, so wägt die
-Behörde zwischen den Interessen des Denkmal- und des Inventarschutzes ab.83
+ten Gebieten nach Absatz 2 Kleinwasserkraftwerke oder andere Anlagen an Fliess82
+83
+84
+
+30
+
+Die Änderungen können unter AS 1992 1860 konsultiert werden.
+Aufgehoben durch Ziff. II 33 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+SR 711
+
+Gewässerschutzgesetz
+
+814.20
+
+gewässern, die einen denkmalschützerischen Wert aufweisen, betroffen, so wägt die
+Behörde zwischen den Interessen des Denkmal- und des Inventarschutzes ab.85
 Art. 81
 
 Sanierungsfristen
@@ -2171,28 +2201,8 @@ Sanierungsfristen
 des Einzelfalls fest.
 2 Sie sorgt dafür, dass die Sanierungen bis spätestens Ende 2012 abgeschlossen
 
-sind.84
-
-81
-82
-83
-84
-
-30
-
-Aufgehoben durch Ziff. II 33 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-SR 711
-Eingefügt durch Ziff. I des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit
-1. Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
-Fassung gemäss Ziff. I 11 des BG vom 19. Dez. 2003 über das Entlastungsprogramm 2003,
-in Kraft seit 1. Jan. 2005 (AS 2004 1633; BBl 2003 5615).
-
-Gewässerschutzgesetz
-
+sind.86
 Art. 82
-
-814.20
 
 Grundlagen für die Sanierung
 
@@ -2232,12 +2242,27 @@ ses Gesetzes erteilt worden ist, muss der Schutz des Gewässers unterhalb der En
 als dies ohne entschädigungsbegründende Eingriffe in bestehende Wassernutzungsrechte möglich ist. Keine Entschädigungspflicht begründen Massnahmen nach Artikel 31 des Gesetzes, sofern die Konzession nach dem 1. Juni 1987 erteilt worden ist.
 2 Fordern überwiegende öffentliche Interessen einen weitergehenden Schutz, so ord-
 
-net die Behörde die notwendigen Massnahmen nach diesem Gesetz an. Das Verfahren für die Feststellung der Entschädigungspflicht und die Festsetzung der Entschädigung richtet sich nach dem Enteignungsgesetz vom 20. Juni 193085.
+net die Behörde die notwendigen Massnahmen nach diesem Gesetz an. Das Verfahren für die Feststellung der Entschädigungspflicht und die Festsetzung der Entschädigung richtet sich nach dem Enteignungsgesetz vom 20. Juni 193087.
 3 Die Behörde ordnet die Massnahmen spätestens vor dem Beginn der Bauarbeiten
 
 für die Anlagen zur Wasserentnahme an.
+85
+86
+87
 
-2bis. Abschnitt:86 Schwall und Sunk sowie Geschiebehaushalt
+Eingefügt durch Ziff. I des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit
+1. Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
+Fassung gemäss Ziff. I 11 des BG vom 19. Dez. 2003 über das Entlastungsprogramm 2003,
+in Kraft seit 1. Jan. 2005 (AS 2004 1633; BBl 2003 5615).
+SR 711
+
+31
+
+814.20
+
+Schutz des ökologischen Gleichgewichts
+
+2bis. Abschnitt:88 Schwall und Sunk sowie Geschiebehaushalt
 Art. 83a
 
 Sanierungsmassnahmen
@@ -2245,26 +2270,13 @@ Sanierungsmassnahmen
 Die Inhaber bestehender Wasserkraftwerke und anderer Anlagen an Gewässern sind
 verpflichtet, innert 20 Jahren nach Inkrafttreten dieser Bestimmung die geeigneten
 Sanierungsmassnahmen nach den Vorgaben der Artikel 39a und 43a zu treffen.
-
-85
-86
-
-SR 711
-Eingefügt durch Ziff. I des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit
-1. Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
-
-31
-
-814.20
 Art. 83b
-
-Schutz des ökologischen Gleichgewichts
 
 Planung und Berichterstattung
 
 1 Die Kantone planen die Massnahmen nach Artikel 83a und legen die Fristen zu
 
-deren Umsetzung fest. Die Planung umfasst auch die Massnahmen, die nach Artikel 10 des Bundesgesetzes vom 21. Juni 199187 über die Fischerei von den Inhabern
+deren Umsetzung fest. Die Planung umfasst auch die Massnahmen, die nach Artikel 10 des Bundesgesetzes vom 21. Juni 199189 über die Fischerei von den Inhabern
 von Wasserkraftwerken zu treffen sind.
 2 Die Kantone reichen die Planung bis zum 31. Dezember 2014 dem Bund ein.
 3 Sie erstatten dem Bund alle vier Jahre Bericht über die durchgeführten Massnah-
@@ -2276,21 +2288,24 @@ Art. 84
 1 Über Abgeltungsgesuche für Anlagen und Einrichtungen, mit deren Erstellung vor
 
 Inkrafttreten dieses Gesetzes begonnen wurde, wird nach dem bisherigen Recht entschieden. Die Abgeltung ist nach der im Zeitpunkt der Zusicherung geltenden Finanzkraft der Kantone zu bemessen.
-2 …88
+2 …90
 
 3. Kapitel: Referendum und Inkrafttreten
 Art. 85
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. November 199289
+Datum des Inkrafttretens: 1. November 199291
 
-87
 88
 89
+90
+91
 
 32
 
+Eingefügt durch Ziff. I des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit
+1. Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
 SR 923.0
 Aufgehoben durch Ziff. I des BG vom 20. Juni 1997, mit Wirkung seit 1. Nov. 1997
 (AS 1997 2243; BBl 1996 IV 1217).
@@ -2300,26 +2315,26 @@ Gewässerschutzgesetz
 
 814.20
 
-Schlussbestimmung der Änderung vom 20. Juni 199790
+Schlussbestimmung der Änderung vom 20. Juni 199792
 1 Gesuche um Abgeltungen nach Artikel 61 Absatz 2 Buchstaben a, b, c, e und f des
 
-Gewässerschutzgesetzes in der Fassung vom 24. Januar 199191 werden nach diesem
+Gewässerschutzgesetzes in der Fassung vom 24. Januar 199193 werden nach diesem
 Recht beurteilt, wenn sie vor dem 1. Januar 1995 eingereicht wurden. An die Stelle
 der darin enthaltenen Bedingung, dass mit der Erstellung innerhalb von fünf Jahren
 nach Inkrafttreten des Gesetzes begonnen wird, tritt die Bedingung, dass der erstinstanzliche Entscheid über die Erstellung der Anlage vor dem 1. November 1997
 getroffen ist.
 2 Gesuche um Abgeltungen nach Artikel 61 Absatz 1 Buchstabe c des Gewässer-
 
-schutzgesetzes in der Fassung vom 18. März 199492 werden nach diesem Recht
+schutzgesetzes in der Fassung vom 18. März 199494 werden nach diesem Recht
 beurteilt, wenn sie vor dem 1. November 2002 eingereicht werden und die Massnahmen vor diesem Datum getroffen und abgerechnet sind.
 3 Gesuche um Abgeltungen nach Artikel 61 Absatz 2 des Gewässerschutzgesetzes in
 
 der Fassung vom 18. März 1994, die vor Inkrafttreten dieser Änderung eingereicht
 wurden, werden nach dem neuen Recht beurteilt.
 
-90
-91
 92
+93
+94
 
 AS 1997 2243; BBl 1996 IV 1217
 AS 1992 1860
