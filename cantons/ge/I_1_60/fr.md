@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 60"
 title: "Loi sur le tourisme"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/176447/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/176448/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31512"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Art. 3 Principes
 3 L’Etat, la Ville de Genève, l’Association des communes genevoises, les milieux du tourisme ainsi que les milieux économiques concernés sont représentés au sein des instances
 dirigeantes de la fondation. La représentation des milieux du tourisme est majoritaire.(11)
 4 La fondation soumet chaque année un rapport de gestion au Conseil d’Etat; celui-ci est transmis au Grand Conseil pour information. (11)
-5 La fondation est soumise au contrôle de l’inspection cantonale des finances. (11)
+5 La fondation est soumise aux contrôles institués par la loi sur la surveillance de l’Etat, du 13 mars 2014. (13)
 6 La fondation veille à une utilisation rationnelle et efficace des ressources mises à sa disposition. (11)
 7 L’application de l’article 84 du code civil suisse demeure réservée. (11)
 Art. 4 Tâches
@@ -293,8 +293,10 @@ Entrée en vigueur
 01.01.2013
 
 12.11.2012
+13.03.2014
 
 12.11.2012
+01.06.2014
 
 Modifications :
 1. n.t. : 20/2
@@ -313,3 +315,4 @@ a. : 17/1a, 17/1b, 17/1c, chap. II du titre III 20-21, chap. III du titre III 22
 n.t. : 2, chap. II du titre I, 3/1, 3/3, 3/4, 4/1c, 4/1d, 4/2, chap. III du titre I, 6, 7, 18;
 a. : titre I ( d. : titres II-V >> chap. IV-VIII), 5/2, chap. I du titre III ( d. : chap. IV du titre III >> chap. VI)
 12. n.t. : rectification selon 7C/1, B 2 05 (2/b, 4/1c, 4/1d, 5/2, chap. III du titre I, 6/1, 6/3, 6/4, 6/5, 7/1, 7/3)
+13. n.t. : 3/5
