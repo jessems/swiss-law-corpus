@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GE"
 number: "D 1 10.10"
-title: "Règlement sur la gestion des risques"
+title: "Règlement sur la gestion des risques --> D 1 09.10 --> D 1 05.10"
 lang: "fr"
-version: "2013-09-25"
-source: "https://www.lexfind.ch/tolv/180191/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/180192/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31937"
 format: "pdf"
 ---
@@ -19,8 +19,8 @@ du 18 septembre 2013
 (Entrée en vigueur : 25 septembre 2013)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993;
-vu la loi sur la surveillance de la gestion administrative et financière et l'évaluation des politiques publiques, du 19 janvier 1995,
+vu la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013;
+vu la loi sur la surveillance de l'Etat, du 13 mars 2014, (1)
 arrête :
 
 Chapitre I Dispositions générales
@@ -74,13 +74,14 @@ Cette règle vaut par analogie pour le pouvoir judiciaire.
 Art. 12 Rapports annuels individuels sur les risques
 1 Les départements et la chancellerie d’Etat établissent annuellement un rapport individuel sur les risques qu'eux-mêmes, les entités qui leur sont rattachées ainsi que les entités du
 périmètre de consolidation placées sous leur surveillance, encourent.
-2 Les rapports individuels sur les risques doivent être transmis pour information au responsable de la gestion globale des risques de l'Etat de Genève ainsi qu’à l’inspection cantonale
-des finances au 31 mars de chaque année.
+2 Les rapports individuels sur les risques doivent être transmis pour information au responsable de la gestion globale des risques de l'Etat de Genève ainsi qu'au service d'audit interne
+de l'Etat de Genève au 31 mars de chaque année. (1)
 Art. 13 Rapport annuel consolidé sur les risques
 1 Les rapports individuels sur la gestion des risques sont consolidés annuellement dans un rapport global sur la gestion des risques de l'Etat de Genève, y compris le pouvoir judiciaire,
 et des entités du périmètre de consolidation établi par le responsable de la gestion globale des risques de l'Etat de Genève.
 2 Le rapport global est transmis au Conseil d'Etat au 31 mai de chaque année pour approbation.
-3 Après approbation par le Conseil d’Etat, le responsable de la gestion globale des risques de l'Etat de Genève transmet le rapport global à l'inspection cantonale des finances.
+3 Après approbation par le Conseil d’Etat, le responsable de la gestion globale des risques de l'Etat de Genève transmet le rapport global au service d'audit interne de l'Etat de
+Genève.(1)
 
 Chapitre III Compétences et responsabilités
 Art. 14 Compétences principales
@@ -91,8 +92,8 @@ a) fixe la stratégie de traitement des risques majeurs;
 b) approuve le rapport annuel consolidé sur les risques.
 Art. 16 Comité d'audit
 Le comité d'audit rend un préavis au Conseil d'Etat sur l'approbation du rapport consolidé sur les risques.
-Art. 17 Responsable de la gestion globale des risques de l'Etat de Genève
 
+Art. 17 Responsable de la gestion globale des risques de l'Etat de Genève
 Le responsable de la gestion globale des risques de l'Etat de Genève :
 a) établit annuellement le rapport consolidé sur les risques;
 b) rédige la directive transversale;
@@ -123,10 +124,17 @@ D 1 10.10
 
 R sur la gestion des risques
 
-Modification : néant
-
 Date d'adoption
-18.09.2013
 
 Entrée en vigueur
+
+18.09.2013
+
 25.09.2013
+
+28.05.2014
+
+01.06.2014
+
+Modifications :
+1. n.t. : cons., 12/2, 13/3
