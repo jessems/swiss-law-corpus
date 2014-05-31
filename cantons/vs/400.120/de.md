@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.120"
 title: "Reglement über die Übernahme der Fahrkosten im öffentlichen Verkehr der Lernenden und Schüler der Sekundarstufe II"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/99968/de"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/99971/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19527"
 format: "pdf"
 ---
@@ -77,6 +77,9 @@ vom Departement, das für Bildung zuständig ist, bewilligt worden sein;1
 b) Schüler, die vom Departement, das für Bildung zuständig ist, eine
 Bewilligung haben, eine Ausbildung in einer öffentlichen Schule,
 ausserhalb des Kantons, zu absolvieren.1
+c) Schüler, die vom Departement, das für die Bildung zuständig ist, eine
+Bewilligung haben, einen Sprachaustausch von mindestens 6 Monaten in
+einer öffentlichen Schule eines anderen Kantons zu besuchen.2
 6
 Die Fahrkosten mit den öffentlichen Verkehrsmitteln an den Arbeits- oder
 den Praktikumsort (Fachmaturitäten Gesundheit-Sozialarbeit, kaufmännische
@@ -117,11 +120,12 @@ Schülerlisten fristgerecht. Sie bestätigen die Richtigkeit der Angaben.1
 Die jeweiligen Dienststellen des für Bildung zuständigen Departements
 leiten die Listen mit den Lernenden und Schülern, die eine der unter Art. 3
 Bst. b des vorliegenden Reglements aufgeführten Schulen besuchen, zur
-Validierung des Wohnsitzes an die Gemeinden weiter. Für die Überprüfung
-der Daten gilt als Stichdatum der 31. März des Kalenderjahres.1
 
 400.120
--3Die jeweiligen Dienststellen des für Bildung zuständigen Departements
+-3Validierung des Wohnsitzes an die Gemeinden weiter. Für die Überprüfung
+der Daten gilt als Stichdatum der 31. März des Kalenderjahres.1
+4
+Die jeweiligen Dienststellen des für Bildung zuständigen Departements
 leiten die von den Gemeinden validierten Listen an die für den Verkehr
 zuständige Dienststelle weiter.1
 5
@@ -130,8 +134,6 @@ aufgeführten Lernenden und Schüler die in Art. 3 Bst. c des vorliegenden
 Reglements beschriebenen Anspruchsvoraussetzungen erfüllen. Sie berechnet
 die Höhe des Rail-Checks und gibt die Checks in Zusammenarbeit mit den
 Transportunternehmen aus.1
-4
-
 Art. 5
 
 Fahrkosten der Lehrlinge, die überbetriebliche Kurse (üK)
@@ -171,21 +173,24 @@ an die Berechtigten versandt wird. Grundsätzlich kann mit dem Rail-Check
 ein persönliches und nicht-übertragbares Streckenabonnement erworben
 werden.1
 1bis
-Die Höhe des Rail-Checks entspricht zwei Dritteln des Betrags eines
-Streckenabonnements 2. Klasse zwischen dem Wohnort und dem Schulort; es
-werden maximal zwei Drittel eines Generalabonnements 2. Klasse
-übernommen (Preis je nach Altersklasse). Der Restbetrag des Abonnements
-geht zulasten der Eltern.1
-1ter
-Lernende, die nur einen Tag pro Woche die Schule besuchen oder für die
-zwei- bis dreimal jährlich Blockkurse stattfinden, können mit dem Rail-Check
-weiterhin eine Mehrfahrtenkarte mit maximal 13 Fahrten erwerben. In diesem
-Fall muss das dazu nötige Halbtax-Abo - da es ebenfalls in der Freizeit
-genutzt wird - von den Eltern übernommen und beim Kauf der
-Mehrfahrtenkarten am Schalter vorgewiesen werden.1
+Grundsätzlich entspricht die Höhe des Rail-Checks der Hälfte des Betrags
+eines Streckenabonnements 2. Klasse zwischen dem Wohnort und dem
+Schulort, je nach Strecke und öffentlicher Haltestelle, die von der zuständigen
+Dienststelle der Sektion Verkehr berücksichtigt wird. In jedem Fall wird
+maximal die Hälfte eines Generalabonnements 2. Klasse übernommen (Preis
+je nach Altersklasse). Der Restbetrag des Abonnements geht zu Lasten der
+Eltern.1, 2
 
 400.120
--4Der Rail-Check muss gebraucht werden, um ein Abonnement zu kaufen, das
+-4Für Lernende, die nur einen Tag in der Woche die Schule besuchen oder
+zwei – drei Mal pro Jahr einen Blockkurs sowie für Studenten, die während
+der Woche in einem anerkannten und im Wallis gelegenen Internat wohnen,
+können maximal 13 Mehrfachfahrkarten zum halben Preis mit dem
+Rail-Check erwerben. Das in diesem Fall notwendige Halbtaxabonnement,
+das auch für private Zwecke benutzt werden kann, geht zulasten der Eltern
+und muss beim Kauf der Mehrfachfahrkarten vorgewiesen werden.1, 2
+2
+Der Rail-Check muss gebraucht werden, um ein Abonnement zu kaufen, das
 den Mobilitätsbedürfnissen des Berechtigten am besten entspricht. Allfällige
 Mehrkosten für den gewählten Abonnementstyp gehen zulasten der Eltern.
 3
@@ -195,7 +200,7 @@ Je nach Art des gewählten Abonnements oder falls Jugendliche aufgrund der
 beruflichen Tätigkeit, des Generalabonnements der Eltern oder aus anderen
 Gründen Vergünstigungen auf die Tarife der Transportunternehmen erhalten,
 muss der Betrag des Rail-Checks nicht vollständig verwendet werden.1
-2
+1ter
 
 Art. 8
 Ausgabedaten der Rail-Checks
@@ -219,11 +224,10 @@ kann.1
 Art. 9
 Finanzierung
 1
-Grundsätzlich beträgt die Beteiligung der Eltern einen Drittel der Fahrkosten
-für die öffentlichen Verkehrsmittel, die verbleibenden zwei Drittel werden zu
-gleichen Teilen vom Kanton Wallis und von der Wohnsitzgemeinde des
-Berechtigten übernommen. Die Bestimmungen von Art. 4, Abs. 3 sind
-anwendbar.1
+Grundsätzlich beträgt die Beteiligung der Eltern die Hälfte der Fahrkosten
+für die öffentlichen Verkehrsmittel, die verbleibende Hälfte wird zu gleichen
+Teilen vom Kanton Wallis und von der Wohnsitzgemeinde des Berechtigten
+übernommen. Die Bestimmungen von Art. 4 Abs. 3 sind anwendbar.1, 2
 2
 Die Gemeinden erhalten von den Transportunternehmen direkt die
 Rechnungen, die nach Schulstufe sortiert sind und die Namen der
@@ -243,21 +247,21 @@ die
 Transportunternehmen innerhalb der gegebenen Frist zu bezahlen.
 Anfechtungen zum Wohnsitz von Berechtigten müssen nachträglich von den
 betroffenen Gemeinden selbstständig geregelt werden.1
-3
-Es ist möglich, dass die Gemeinden Rückerstattungsanträge von Personen
+
+400.120
+-5Es ist möglich, dass die Gemeinden Rückerstattungsanträge von Personen
 erhalten, die ihren Fahrausweis bereits vor Erhalt des Rail-Checks erworben
 haben. Diese Beträge erstatten die Gemeinden auf Vorweisen der Belege
 zurück. Danach stellen sie an das für Bildung zuständige Departement einen
 Antrag auf Überweisung des Kantonsanteils.1
-
-400.120
--5Nehmen Lernende oder Schüler während des Schuljahres im Kanton
+4
+Nehmen Lernende oder Schüler während des Schuljahres im Kanton
 Wohnsitz, kommen die Bestimmung in Art. 4 zur Anwendung; als Stichdatum
 gilt das Meldedatum bei der Gemeinde. Die Wohnsitzgemeinde muss die
 entsprechenden Rechnungen fristgerecht bezahlen und sendet daraufhin ihren
 Antrag auf Überweisung des Kantonsanteils an das für Bildung zuständige
 Departement.1
-4
+3
 
 Art. 10
 
@@ -298,27 +302,33 @@ Bestimmungen des Gesetzes vom 6. Oktober 1976 über das
 Verwaltungsverfahren und die Verwaltungsrechtspflege mit Beschwerde beim
 Staatsrat angefochten werden; dieser entscheidet endgültig.
 So beschlossen im Staatsrat zu Sitten, den 6. Juni 2012.
-Die Präsidentin des Staatsrates: Esther Waeber-Kalbermatten
-Der Staatskanzler: Philipp Spörri
 
 400.120
--6Titel und Änderungen
+-6Die Präsidentin des Staatsrates: Esther Waeber-Kalbermatten
+Der Staatskanzler: Philipp Spörri
+Titel und Änderungen
+Reglement über die Übernahme der
+Fahrkosten im öffentlichen Verkehr der
+Lernenden und Schüler der Sekundarstufe
+II vom 6. Juni 2012
 1
-
 Änderung vom 19.06.2013
-
 Neuer Titel durch Änderung vom 19.06.2013
+2
+Änderungen vom 28. Mai 2014
 
 Powered by TCPDF (www.tcpdf.org)
 
 Veröffentlichung
+GS/VS 2012,249
 
 Inkrafftreten
-
-GS/VS 2012,249
-Abl. Nr. 26/2013
-Abl. Nr. 26/2013
-
 1.09.2012
+
+Abl. Nr. 26/2013
+Abl. Nr. 26/2013
+Abl. Nr. 23/2014
+
 1.06.2013
 1.06.2013
+01.06.14
