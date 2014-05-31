@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 3 15.09"
 title: "Règlement sur l'aide au sport"
 lang: "fr"
-version: "2010-11-11"
-source: "https://www.lexfind.ch/tolv/177965/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/177966/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31660"
 format: "pdf"
 ---
@@ -57,8 +57,8 @@ Art. 6 Liquidités
 2 Les conditions relatives au dépôt ainsi qu'à la rémunération des avoirs du fonds sont définies au préalable par convention avec le département des finances.
 Art. 7 Etats financiers et système de contrôle interne
 1 Le fonds est soumis aux directives du Conseil d'Etat en matière de présentation des comptes et les normes Swiss GAAP RPC sont notamment applicables.
-2 La commission met en place un système de contrôle interne adapté à ses missions et à sa structure dans le respect des articles 1 et 2 de la loi sur la surveillance de la gestion
-administrative et financière et l'évaluation des politiques publiques, du 19 janvier 1995.
+2 La commission met en place un système de contrôle interne adapté à ses missions et à sa structure dans le respect des articles 50 et 51 de la loi sur la gestion administrative et
+financière de l'Etat, du 4 octobre 2013.(1)
 Art. 8 Organe de révision
 1 Les états financiers du fonds sont soumis au contrôle d'un organe de révision, dont le choix est avalisé par le département.
 2 Le mandat du réviseur est d'une année, renouvelable au maximum 4 fois.
@@ -141,10 +141,17 @@ I 3 15.09
 
 R sur l’aide au sport
 
-Modification : néant
-
 Date d'adoption
-03.11.2010
 
 Entrée en vigueur
+
+03.11.2010
+
 11.11.2010
+
+28.05.2014
+
+01.06.2014
+
+Modification :
+1. n.t. : 7/2
