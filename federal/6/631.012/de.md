@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2014-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20140501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20140501-de-pdf-a.pdf"
+version: "2014-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20140601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20140601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Mai 2014)
+vom 4. April 2007 (Stand am 1. Juni 2014)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -723,8 +723,8 @@ vom 24. Mai 2013 (AS 2013 1539), vom 24. Juni 2013 (AS 2013 2063), vom 30. Juli
 2013 (AS 2013 2471), vom 27. Aug. 2013 (AS 2013 2801), der V des EFD vom 11. Sept.
 2013 (AS 2013 3169), der V der OZD vom 27. Sept. 2013 (AS 2013 3259), vom 28. Okt.
 2013 (AS 2013 3547), vom 21. Nov. 2013 (AS 2013 4127), vom 24. Dez. 2013 (AS 2014
-65), vom 28. Jan. 2014 (AS 2014 367), vom 26. Febr. 2014 (AS 2014 563) und vom 23.
-April 2014, in Kraft seit 1. Mai 2014 (AS 2014 985).
+65), vom 28. Jan. 2014 (AS 2014 367), vom 26. Febr. 2014 (AS 2014 563), vom 23. April
+2014 (AS 2014 985) und vom 23. Mai 2014, in Kraft seit 1. Juni 2014 (AS 2014 1331).
 SR 632.10 Anhang
 
 631.012
@@ -775,7 +775,6 @@ Länge von weniger als 20 cm
 0404.
 Molke in Pulverform, demineralisiert
 10 00
-
 0405.
 
 10 19
@@ -783,6 +782,10 @@ Molke in Pulverform, demineralisiert
 Ziegenbutter
 
 Verwendung
+
+Zollansatz
+Fr. je 100 kg
+brutto
 
 zur Herstellung von
 Trockenfleisch
@@ -800,15 +803,7 @@ und das Hausgeflügel)
 zur Herstellung von
 Gelatine
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
 1190.––
-1190.––
-––.10
-
-—.10
 
 zur Herstellung von
 Tierfutter für andere
@@ -841,6 +836,11 @@ pharmazeutischen
 Produkten
 
 50.—
+
+1190.––
+––.10
+
+—.10
 
 —.10
 
@@ -910,6 +910,7 @@ Spirituosen
 
 0601.
 0804.
+0805.
 
 11 10
 19 10
@@ -934,8 +935,6 @@ Waren dieser Nummern
 Tulpenzwiebeln, ruhend
 Feigen, getrocknet
 
-0805.
-
 Bitterorangen, nicht gewickelt, in
 10 00 loser Schüttung
 0809.
@@ -945,13 +944,12 @@ Kirschen
 29 10
 29 11
 0809.
-
-12
-
 Pflaumen (einschliesslich Zwetsch40 12 gen)
 40 13
 40 92
 40 93
+
+12
 
 zur Herstellung von
 Spirituosen
@@ -1097,6 +1095,7 @@ Stärke
 1001.
 
 1001.
+
 1002.
 1002.
 1003.
@@ -1104,9 +1103,16 @@ Stärke
 1005.
 1007.
 1008.
+1008.
+1008.
+1008.
+
+14
 
 99 29
 99 29
+
+Weichweizen
 
 Weichweizen
 99 29 Bemerkung:
@@ -1114,6 +1120,7 @@ Weichweizen
 99 29
 
 99 29
+
 10 00
 90 29
 90 49
@@ -1124,11 +1131,6 @@ Weichweizen
 10 29
 29 29
 30 20
-40 29
-
-14
-
-Weichweizen
 
 Die Zollbegünstigung wird gewährt,
 wenn aus dem Weizen mindestens
@@ -1137,6 +1139,7 @@ Stärke verarbeitet wird.
 Weichweizen
 
 Dinkel
+
 Saatroggen
 Roggen
 Gerste
@@ -1147,7 +1150,6 @@ Buchweizen
 Buchweizen
 Hirse
 Kanariensaat
-Fonio (Digitaria spp.)
 
 zur Herstellung, durch
 Extrusion, von aufgeblähten Paniermehlersatz oder Binde-/
@@ -1156,7 +1158,8 @@ Tarifnummer
 1904.1090
 zur Herstellung von
 Erzeugnissen durch
-Aufblähen oder Rösten
+Aufblähen oder
+Rösten
 zu Grünschnittzwecken
 zur Herstellung von
 Kaffeesurrogaten
@@ -1181,9 +1184,6 @@ Futtermittelanfall
 zur Herstellung von
 Nahrungsmitteln mit
 Futtermittelanfall
-zur Herstellung von
-Nahrungsmitteln mit
-Futtermittelanfall
 
 Zollansatz
 Fr. je 100 kg
@@ -1196,6 +1196,7 @@ brutto
 2.—
 
 2.—
+
 frei
 2.—
 1.85
@@ -1206,7 +1207,6 @@ frei
 1.50
 frei
 1.50
-3.50
 
 631.012
 
@@ -1220,7 +1220,7 @@ Verwendung
 
 1008.
 
-Quinoa (Chenopodium quinoa)
+Fonio (Digitaria spp.)
 
 zur Herstellung von
 Nahrungsmitteln mit
@@ -1231,6 +1231,9 @@ Futtermittelanfall
 zur Herstellung von
 Nahrungsmitteln mit
 Futtermittelanfall
+zur Herstellung von
+Nahrungsmitteln mit
+Futtermittelanfall
 zur menschlichen
 Ernährung ohne
 Futtermittelanfall
@@ -1241,15 +1244,23 @@ zur menschlichen
 Ernährung ohne
 Futtermittelanfall
 
+1008.
+1008.
+1008.
+1102.
+1102.
+1102.
+1103.
+
+40 29
 50 29
 60 39
 90 27
-
-1102. 20 10
+20 10
 90 51
 90 61
-1103.
 
+Quinoa (Chenopodium quinoa)
 Triticale
 Anderes Getreide
 Mehl von Mais
@@ -1271,7 +1282,6 @@ Triticale
 Triticale
 19 29 – – – von Hafer
 19 29 – – – von Hafer
-19 39 – – – von Reis
 
 zur Herstellung von
 Teigwaren
@@ -1295,17 +1305,15 @@ Ernährung ohne
 Futtermittelanfall
 zu technischen
 Zwecken
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
 
 Zollansatz
 Fr. je 100 kg
 brutto
 
-3.50
-3.50
-3.50
+5.––
+5.––
+5.––
+5.––
 20.—
 20.—
 20.—
@@ -1320,7 +1328,6 @@ brutto
 40.—
 10.—
 10.—
-4.50
 
 15
 
@@ -1332,8 +1339,24 @@ Zollordnung im Allgemeinen
 
 Warenbezeichnung
 
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+
+4.50
+
 19 39 – – – von Reis
-19 99 – – – von anderem Getreide
+
+zu technischen
+Zwecken
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zu technischen
+Zwecken
+
+4.50
+
 19 99 – – – von anderem Getreide
 – Agglomerate in Form von Pellets
 20 19 – – von Weizen
@@ -1341,8 +1364,6 @@ Warenbezeichnung
 Triticale
 20 99 – – von anderem Getreide
 20 99 – – von anderem Getreide
-1104.
-
 Getreidekörner, anders bearbeitet
 (z. B. geschält, gequetscht, in Flocken,
 gerollt, geschnitten oder geschrotet),
@@ -1359,34 +1380,31 @@ Flocken oder gemahlen
 (z.B. geschält, gerollt, geschnitten
 oder geschrotet)
 22 20 – – von Hafer
-22 20 – – von Hafer
 
 16
-
-Verwendung
-
-zu technischen
-Zwecken
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zu technischen
-Zwecken
-zu technischen
-Zwecken
-zu technischen
-Zwecken
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zu technischen
-Zwecken
 
 Zollansatz
 Fr. je 100 kg
 brutto
 
-4.50
+19 39 – – – von Reis
+
+19 99 – – – von anderem Getreide
+
+1104.
+
+Verwendung
+
+zu technischen
+Zwecken
+zu technischen
+Zwecken
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zu technischen
+Zwecken
+
 10.—
 10.—
 
@@ -1415,16 +1433,11 @@ Zwecken
 zur menschlichen
 Ernährung ohne
 Futtermittelanfall
-zur Herstellung von
-Nahrungsmitteln mit
-Futtermittelanfall
-
-10.—
 
 10.—
 10.—
 
-8.80
+10.—
 
 631.012
 
@@ -1434,6 +1447,7 @@ Tarifnummer
 
 Warenbezeichnung
 
+22 20 – – von Hafer
 22 20 – – Mahlhafer, geschält, noch ca.
 10 % ungeschälte Körner
 enthaltend
@@ -1457,15 +1471,12 @@ geschält oder gerollt
 30 89 – Weizenkeime, ganz, gequetscht,
 in Flocken oder gemahlen
 30 89 – Weizenkeime
-30 89 – Getreidekeime, ganz, gequetscht,
-in Flocken oder gemahlen
 
 Verwendung
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
+zur Herstellung von
+Nahrungsmitteln mit
+Futtermittelanfall
 zur Herstellung von
 fertigen Haferprodukten für die menschliche
 Ernährung
@@ -1475,7 +1486,15 @@ Futtermittelanfall
 zur Herstellung von
 Cornflakes
 
+Zollansatz
+Fr. je 100 kg
+brutto
+
+8.80
 —.60
+
+10.—
+––.20
 
 zu technischen
 Zwecken
@@ -1512,23 +1531,17 @@ nicht zur Teilentfettung
 zur Teilentfettung für
 die menschliche
 Ernährung
-zu technischen
-Zwecken
-
-10.—
-––.20
 
 40.—
 ––.35
 10.—
-8.40
+10.80
 10.—
 10.—
 10.—
 26.13
 
 28.80
-10.—
 
 17
 
@@ -1536,12 +1549,13 @@ Zwecken
 
 Tarifnummer
 
-1107.
-
 Zollordnung im Allgemeinen
 
 Warenbezeichnung
 
+30 89 – Getreidekeime, ganz, gequetscht,
+in Flocken oder gemahlen
+1107.
 Malz, auch geröstet
 – nicht geröstet
 10 12 – – nicht zerkleinert
@@ -1549,7 +1563,6 @@ Malz, auch geröstet
 – geröstet
 20 12 – – nicht zerkleinert
 20 93 – – anderes
-
 1107.
 
 10 12
@@ -1583,12 +1596,24 @@ Sojabohnen
 
 Verwendung
 
+Zollansatz
+Fr. je 100 kg
+brutto
+
+zu technischen
+Zwecken
+
+10.—
+
 zur menschlichen
 Ernährung ohne
 Futtermittelanfall
 zur menschlichen
 Ernährung ohne
 Futtermittelanfall
+
+1.50
+
 zur menschlichen
 Ernährung ohne
 Futtermittelanfall
@@ -1622,11 +1647,6 @@ der
 Tarifnummer
 2103.9000
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
-1.50
 10.—
 
 1.50
@@ -2025,10 +2045,6 @@ Olivenöl und seine Fraktionen, auch
 
 Verwendung
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
 zur Nachraffination
 und anschliessenden
 Herstellung von
@@ -2052,19 +2068,23 @@ Desodorieren.)
 zur Herstellung von
 Speiseölen und -fetten
 
-139.75
-
 zur Herstellung von
 Speiseölen und -fetten
-
-146.15
 
 zu technischen
 Zwecken
 
+Zollansatz
+Fr. je 100 kg
+brutto
+
+139.75
+
 140.90
 
 144.90
+
+146.15
 
 1.—
 
@@ -2194,7 +2214,6 @@ Einzelverkauf genügt nicht.
 1511.
 Fraktionen des Palmöls
 90 18
-
 1511.
 
 1511.
@@ -2790,10 +2809,10 @@ ungefähr 2 cm
 Rindfleisch, gekocht und gefroren, in
 50 99 Würfeln mit einer Kantenlänge von
 ungefähr 2 cm oder gewolft
-1701.
-Kristallzucker, fest, unbearbeitet,
-12 00 ohne Zusatz von Aroma- oder
-13 00 Farbstoffen
+1701
+Kristallzucker, fest, unbearbeitet, ohne
+12 00 Zusatz von Aroma- oder Farbstoffen
+13 00
 14 00
 99 99
 1701.
@@ -2863,12 +2882,12 @@ Ester und Gluconsäure
 
 zur Raffinierung
 
-7.10
+2.60
 
 zu technischen
 Zwecken
 
-3.––
+2.40
 
 als Nährstoff für
 Bakterien bei der
@@ -2877,7 +2896,7 @@ zur Herstellung von
 Cornflakes und
 dergleichen
 
-––.40
+––.30
 
 zur industriellen
 Weiterverarbeitung
@@ -2886,7 +2905,7 @@ Weiterverarbeitung
 
 3.—
 
-1.70
+frei
 
 6.—
 
@@ -3089,25 +3108,6 @@ von Kaugummi
 
 20.—
 
-zur Weiterverarbeitung, andere als
-Herstellung von
-alkoholhaltigen
-Getränken
-direkt an alcosuisse
-Profitcenter der Eidg.
-Alkoholverwaltung
-eingehend, für Pflichtlager
-zur Denaturierung
-durch alcosuisse,
-Profitcenter der Eidg.
-Alkoholverwaltung
-direkt an alcosuisse
-Profitcenter der Eidg.
-Alkoholverwaltung
-eingehend, für Pflichtlager
-
-4.—
-
 Sojasauce
 Gewürzsaucen
 
@@ -3156,6 +3156,23 @@ Gärkellerhefen mit einem
 
 Verwendung
 
+zur Weiterverarbeitung, andere als
+Herstellung von
+alkoholhaltigen
+Getränken
+direkt an alcosuisse
+Profitcenter der Eidg.
+Alkoholverwaltung
+eingehend, für Pflichtlager
+zur Denaturierung
+durch alcosuisse,
+Profitcenter der Eidg.
+Alkoholverwaltung
+direkt an alcosuisse
+Profitcenter der Eidg.
+Alkoholverwaltung
+eingehend, für Pflichtlager
+
 1.—
 
 10.—
@@ -3164,6 +3181,8 @@ Verwendung
 ––.10
 
 ––.10
+
+4.—
 
 18.—
 
@@ -3325,7 +3344,6 @@ Sulfat-Holzzellstoff, anderer als
 4703.
 Sulfat-Holzzellstoff, anderer als
 21 00 solcher zum Auflösen
-
 4705.
 
 Halbzellstoff aus Holz, chemisch,
@@ -3388,26 +3406,25 @@ Papier und Pappe oder
 Windeln und dgl.
 
 —.10
-
-zur Herstellung von
-Karton zu Verpackungszwecken oder
-Displays
-
-––.10
-
-zur Herstellung von
-Karton zu Verpackungszwecken oder
-Displays
-zur Herstellung von
-Karton zu Verpackungszwecken oder
-Displays
-zur Herstellung von
-Karton zu Verpackungszwecken oder
-Displays
-
-––.10
-
 —.10
+
+zur Herstellung von
+Karton zu Verpackungszwecken oder
+Displays
+
+––.10
+
+zur Herstellung von
+Karton zu Verpackungszwecken oder
+Displays
+zur Herstellung von
+Karton zu Verpackungszwecken oder
+Displays
+zur Herstellung von
+Karton zu Verpackungszwecken oder
+Displays
+
+––.10
 
 ––.10
 
@@ -3427,9 +3444,8 @@ Kraftpapier, maschinenglatt oder
 31 90 einseitig glatt, in Rollen, mit einem
 auf den gesamten Fasergehalt bezogenen Anteil an im Sulfat- oder Natronverfahren chemisch gewonnenen
 Fasern aus Holz von mindestens 80
-Gewichtsprozent, einem Quadratmetergewicht von 115 g und einer
-minimalen Berstfestigkeit nach
-Mullen von 393 kPa
+Gewichtsprozent, einem Quadratmetergewicht von 115 g und einer minimalen Berstfestigkeit nach Mullen von
+393 kPa
 4810.
 Karton aus Zellulose, in Rollen,
 13 10 mit einem Quadratmetergewicht
@@ -3593,10 +3609,6 @@ als 60 g
 
 Verwendung
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
 zur Herstellung von
 Kautschukfäden und
 -kordeln, mit Spinnstoffen überzogen der
@@ -3616,7 +3628,15 @@ Tarifnummer 5607
 gewerbsmässige
 Stickerei
 
+Zollansatz
+Fr. je 100 kg
+brutto
+
 ––.10
+
+––.10
+
+50.—
 
 gewerbsmässige
 Stickerei
@@ -3634,10 +3654,6 @@ gewerbsmässige
 Stickerei
 
 ––.10
-
-––.10
-
-50.—
 
 20.—
 
