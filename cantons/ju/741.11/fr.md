@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "741.11"
 title: "Loi sur la circulation routière et l'imposition des véhicules routiers et des bateaux"
 lang: "fr"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/49142/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/49144/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9277"
 format: "pdf"
 ---
@@ -35,14 +35,11 @@ Signalisation
 
 Art. 2 1 Il appartient à l'Etat de surveiller la signalisation et le marquage
 des routes publiques.
-2
+2 L'Etat pourvoit à la signalisation et au marquage de ses propres routes.
 
-L'Etat pourvoit à la signalisation et au marquage de ses propres routes.
 Pour les routes communales et pour les routes publiques appartenant à
 des propriétaires privés, cette tâche incombe aux communes.
-3
-
-Les communes requerront l'approbation de l'Etat en ce qui concerne :
+3 Les communes requerront l'approbation de l'Etat en ce qui concerne :
 
 a) la réglementation des conditions de priorité;
 b) les interdictions de circuler;
@@ -62,16 +59,20 @@ Recours
 Art. 3 1 Les décisions prises en matière de circulation routière peuvent
 faire l'objet d'un recours auprès du juge administratif conformément au
 Code de procédure administrative4).7)
-2
+2 …8)
+3 Les prescriptions spéciales de procédure du droit fédéral sont réservées.
 
-…8)
-
-3
-
-Les prescriptions spéciales de procédure du droit fédéral sont réservées.
-
-SECTION 2 : Prescriptions complémentaires sur la circulation
+SECTION 2 : Prescriptions
 routière
+
+complémentaires
+
+sur
+
+la
+
+circulation
+
 Compétence
 
 Art. 4 Le Gouvernement édicte des prescriptions complémentaires pour
@@ -84,28 +85,28 @@ Art. 5 1 L'exercice de la police de la circulation incombe aux organes de la
 police de l'Etat. Le Gouvernement a qualité pour conférer aux communes
 ou à d'autres organisations certaines attributions relevant de la police de la
 circulation.
-2
+2 Lors des travaux de construction et d'entretien des routes, l'exercice de la
 
-Lors des travaux de construction et d'entretien des routes, l'exercice de la
 police de la circulation incombe aussi au personnel de l'Etat et des
 communes chargé de surveiller et d'entretenir les routes. L'Etat et les
 communes peuvent déléguer ces attributions sous leur surveillance à
 l'entreprise de construction ou à une autre organisation.
 Manifestations
-sur des routes
-cantonales
+sur et hors de la
+voie publique
 
-Art. 6 Les manifestations sportives de marche, les compétitions, etc., sur
-des routes cantonales ne sont admises qu'avec l'autorisation de l'autorité
+Art. 612) Les manifestations et les compétitions, même pédestres, sur et
+hors de la voie publique ne sont admises qu'avec l'autorisation de l'autorité
 compétente.
 
 Examens
-médicaux
+médicaux et
+expertises
 
-Art. 7 Les examens médicaux des conducteurs de véhicules automobiles,
-prescrits par le droit sur la circulation routière de la Confédération, sont
-confiés à des médecins autorisés à exercer leur profession dans le canton
-du Jura.
+Art. 712) Les examens médicaux et expertises des conducteurs de
+véhicules automobiles, prescrits par le droit fédéral, sont confiés à des
+médecins-conseils ou à des instituts spécialisés reconnus par l'autorité
+compétente.
 
 Perception
 ultérieure des
@@ -128,9 +129,9 @@ remises en prêt.
 
 Nul ne peut prétendre à l'attribution d'un numéro d'immatriculation
 particulier.
-3
+3 L'attribution
 
-L'attribution de numéros d'immatriculation particuliers sur demande du
+de numéros d'immatriculation particuliers sur demande du
 détenteur ou par voie d'enchères est réglée par voie d'ordonnance.
 SECTION 3 : Imposition des véhicules routiers et des bateaux9)
 Principe
@@ -139,9 +140,8 @@ Art. 9 1 Les véhicules routiers qui circulent sur la voie publique et dont le
 lieu de stationnement est dans le canton du Jura sont soumis à un impôt
 calculé en fonction du poids total du véhicule et du nombre de jours
 pendant lesquels ce dernier a été autorisé à circuler.
-2
+2 Les bateaux munis du signe distinctif jurassien sont soumis à un impôt
 
-Les bateaux munis du signe distinctif jurassien sont soumis à un impôt
 calculé en fonction de la puissance propulsive de leur moteur ou de la
 surface vélique. Le poids maximal du bateau peut également être pris en
 compte.10)
@@ -176,9 +176,8 @@ interdite.
 Exceptions
 générales
 
-2
+2 Ne tombent pas sous le coup de cette interdiction les véhicules à moteur
 
-Ne tombent pas sous le coup de cette interdiction les véhicules à moteur
 utilisés par :
 a) l'armée, la protection civile, les organes de secours en cas de
 catastrophes et de la défense;
@@ -192,7 +191,7 @@ l'entretien des routes;
 f) la construction et l'entretien d'installations;
 g) le trafic interne des entreprises;
 h) l'accès dans les limites de terrains privés;
-i) la formation des conducteurs de véhicules automobiles.
+f) la formation des conducteurs de véhicules automobiles.
 
 Autres
 exceptions
@@ -216,7 +215,7 @@ Parlement.
 Entrée en
 vigueur
 
-Art. 15 Le Gouvernement fixe la date de l'entrée en vigueur6) de la
+Art. 15 Le Gouvernement fixe la date de l'entrée en vigueur 6) de la
 présente loi.
 Delémont, le 26 octobre 1978
 
@@ -225,37 +224,30 @@ DE LA REPUBLIQUE ET CANTON DU JURA
 Le président : François Lachat
 Le secrétaire général : Joseph Boinay
 
-5
-
-741.11
-
 1)
 
 RS 741.01
 RSJU 101
-3)
-Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
-l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991 (RSJU
-172.111)
-4)
-RSJU 175.1
-5)
-Abrogé par l'art. 51 de la loi du 24 mars 1999 sur les déchets, en vigueur depuis le
+3) Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
+l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991
+(RSJU 172.111)
+4) RSJU 175.1
+5) Abrogé par l'art. 51 de la loi du 24 mars 1999 sur les déchets, en vigueur depuis le
 1er juillet 1999
-6)
-1er janvier 1979
-7)
-Nouvelle teneur selon le ch. l de la loi du 3 septembre 2003, en vigueur depuis le
+6) 1er janvier 1979
+7) Nouvelle teneur selon le ch. l de la loi du 3 septembre 2003, en vigueur depuis le
 1er janvier 2004
-8)
-Abrogé par le ch. l de la loi du 3 septembre 2003, en vigueur depuis le 1er janvier 2004
-9)
-Nouvelle teneur du titre selon la loi du 3 décembre 2003, en vigueur depuis le 1er mars
-2004
-10)
-Introduit par le ch. l de la loi du 3 décembre 2003, en vigueur depuis le 1er mars 2004
-11)
-Introduit par le ch. I de la loi du 19 décembre 2008, en vigueur depuis le 1er avril 2009
+8) Abrogé par le ch. l de la loi du 3 septembre 2003, en vigueur depuis le 1 er janvier 2004
+9) Nouvelle teneur du titre selon le ch. I de la loi du 3 décembre 2003, en vigueur depuis
+le 1er mars 2004
+10) Introduit par le ch. l de la loi du 3 décembre 2003, en vigueur depuis le 1 er mars 2004
+11) Introduit par le ch. I de la loi du 19 décembre 2008, en vigueur depuis le 1 er avril 2009
+12) Nouvelle teneur selon le ch. I de la loi du 26 février 2014, en vigueur depuis le 1 er juin
+2014
 2)
+
+5
+
+741.11
 
 6
