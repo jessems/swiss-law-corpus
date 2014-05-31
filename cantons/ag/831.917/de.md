@@ -1,26 +1,23 @@
 ---
 jurisdiction: "AG"
 number: "831.917"
-title: "Geschäftsreglement der SVA Aargau"
+title: "Organisationsreglement der SVA Aargau"
 lang: "de"
-version: "2013-06-04"
-source: "https://www.lexfind.ch/tolv/6191/de"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/6192/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1639"
 format: "pdf"
 ---
 
 831.917
 
-Geschäftsreglement der SVA Aargau
-Vom 4. Juni 2013 (Stand 4. Juni 2013)
+Organisationsreglement der SVA Aargau *
+Vom 4. Juni 2013 (Stand 1. Juni 2014)
 
 Die Verwaltungskommission der SVA Aargau,
 gestützt auf § 6 des Einführungsgesetzes zu den Bundesgesetzen über die Altersund Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG)
-vom 15. März 1994 1) sowie gestützt auf § 7 des Einführungsgesetzes zum Bundesgesetz über die Familienzulagen (EG FamZG) vom 24. März 2009 2) und auf § 24
-des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung
-(EG KVG) vom 5. September 1995 3) sowie gestützt auf § 46 Abs. 1 des Gesetzes
-über die Grundzüge des Personalrechts (PersG) vom 16. Mai 2000 4), unter Berücksichtigung der Public Corporate Governance Richtlinien des Kantons Aargau vom
-7. März 2007,
+vom 15. März 1994 1),
+unter Berücksichtigung der Richtlinien zur Public Corporate Governance (PCGRichtlinien) des Kantons Aargau vom 18. September 2013, *
 beschliesst:
 
 1. Die Verwaltungskommission
@@ -32,16 +29,23 @@ wählt die Präsidentin oder den Präsidenten und die übrigen vier Mitglieder f
 Amtsdauer von vier Jahren (§ 5 und 7 EG AHVG/IVG).
 2
 Sie konstituiert sich selber.
+§ 2
+Aufgaben und Befugnisse
+Der Verwaltungskommission obliegen namentlich folgende Aufgaben (§ 6 EG
+AHVG/IVG): *
+a)
+die Wahl der Vizepräsidentin oder des Vizepräsidenten und der Protokollführerin oder des Protokollführers,
+b)
+die grundsätzliche Leitung und Überwachung der Geschäftsführung der SVA
+Aargau und der Gemeindezweigstellen,
+c) * der Erlass des Organisationsreglements,
+d)
+der Erlass personalrechtlicher Vorschriften im Rahmen der Personalgesetzgebung,
+1
 
 1)
-2)
-3)
-4)
 
 SAR 831.100
-SAR 815.200
-SAR 837.100
-SAR 165.100
 
 * Änderungstabellen am Schluss des Erlasses
 AGS 2013/4-7
@@ -49,21 +53,8 @@ AGS 2013/4-7
 1
 
 831.917
-§ 2
-Aufgaben und Befugnisse
-1
-Der Verwaltungskommission obliegen namentlich folgende Aufgaben (Art. 6
-EG AHVG/IVG):
-a)
-die Wahl der Vizepräsidentin oder des Vizepräsidenten und der Protokollführerin oder des Protokollführers,
-b)
-die grundsätzliche Leitung und Überwachung der Geschäftsführung der SVA
-Aargau und der Gemeindezweigstellen,
-c)
-der Erlass des Geschäftsreglements,
-d)
-der Erlass personalrechtlicher Vorschriften im Rahmen der Personalgesetzgebung,
 e)
+
 die Wahl der Revisionsstelle für die SVA Aargau und die Arbeitgeberkontrolle,
 f)
 die Festsetzung der Verwaltungskostenbeiträge,
@@ -75,25 +66,30 @@ die Verabschiedung der Jahresrechnung und des Jahresberichts.
 Im Weiteren nimmt sie folgende Aufgaben wahr: Sie
 a)
 legt das Leitbild, die Unternehmensstrategie und die Jahresziele fest,
-b)
-wahrt die Interessen der SVA Aargau und des Kantons als Träger,
+b) * stimmt die Interessen zwischen Kanton und SVA Aargau im Sinne der Public
+Corporate Governance Richtlinien des Kantons Aargau ab,
 c)
 beschliesst das Budget der SVA Aargau mit Einschluss des Budgetantrags an
 das Bundesamt für Sozialversicherungen (BSV),
 d)
 sorgt für ein angemessenes Risikomanagement und Internes Kontrollsystem,
+dbis) * ermöglicht internen Hinweisgebern von Unregelmässigkeiten, Korruption
+oder Gesetzesverletzungen den direkten Zugang zur Präsidentin bzw. zum
+Präsidenten des Ausschusses Finanzen & Risiko,
 e)
 verantwortet die Anlagestrategie und erlässt dazu ein Anlagereglement,
 f)
 nimmt die jährliche Zielvereinbarung der IV-Stelle mit dem BSV zur Kenntnis,
-g)
-genehmigt die Schaffung neuer beziehungsweise Änderung bestehender Abteilungen,
+g) * legt die Bereiche fest,
 h)
 bereitet die Wahl der Direktorin oder des Direktors zuhanden des Regierungsrats vor,
 i)
 verabschiedet die Zielvereinbarung sowie die jährliche Beurteilung der Direktorin oder des Direktors,
+ibis) * genehmigt die Ernennung und Abberufung der Mitglieder der Geschäftsleitung auf Antrag der Direktorin oder des Direktors,
 j)
 genehmigt die Zielvereinbarungen und die jährliche Beurteilung der Geschäftsleitung durch die Direktorin oder den Direktor auf der Basis der Unternehmensziele,
+jbis) * erlässt ein vom Regierungsrat zu genehmigendes Vergütungsreglement für die
+Verwaltungskommission und die Geschäftsleitung,
 k)
 legt die Entschädigung der Direktorin oder des Direktors und der Mitglieder
 der Geschäftsleitung fest,
@@ -106,18 +102,18 @@ beschliesst über die Übernahme weiterer Aufgaben durch die SVA Aargau
 vorbehältlich der Zustimmung der Bundesbehörden,
 o)
 verabschiedet die Leistungsvereinbarungen mit dem Kanton,
-p)
-erteilt die Zustimmung zu Gründungen, Kauf oder Verkauf von Beteiligungen
-sowie für die Auslagerungen von Aufgaben,
+p) * stimmt ihr Vorgehen beim Eingehen von Kooperationen und Beteiligungen
+mit dem Kanton ab und erteilt die Zustimmung zu Gründungen, Kauf oder
+Verkauf von Beteiligungen sowie für die Auslagerung von Aufgaben,
+q)
+nennt die zur Vertretung der SVA Aargau berechtigten Personen und erlässt
+ein Unterschriftenreglement,
 
 2
 
 831.917
-q)
-
-nennt die zur Vertretung der SVA Aargau berechtigten Personen und erlässt
-ein Unterschriftenreglement,
 r)
+
 entscheidet über die Führung von Rechtsstreitigkeiten mit grundlegender Bedeutung für die SVA Aargau und behandelt Aufsichtsbeschwerden gegen die
 SVA Aargau und deren Geschäftsleitung,
 s)
@@ -129,11 +125,14 @@ dem Jahresbericht über die Ergebnisse Bericht,
 u)
 plant ihre Erneuerung zuhanden des Regierungsrats unter Berücksichtigung
 der Public Corporate Governance Richtlinien des Kantons Aargau.
+2bis
+Die Verwaltungskommission kann zur Erfüllung ihrer Aufgaben Dritte beiziehen. *
 3
 Im Bereich des Vollzugs des Bundesrechts steht der Verwaltungskommission kein
 materielles Weisungsrecht zu.
 § 3
 Sitzungen
+1
 Die Präsidentin oder der Präsident führt den Vorsitz.
 2
 Die oder der Vorsitzende kann in begründeten Fällen die telefonische Teilnahme
@@ -150,8 +149,6 @@ der Behandlung von Budget und Jahresrechnung teil, ausserdem bei anderen Geschä
 Die oder der Vorsitzende kann Fachpersonen zu den Sitzungen einladen. Diese
 können fachliche Stellungnahmen abgeben und Fragen der Verwaltungskommission
 beantworten.
-1
-
 § 4
 Einberufung
 1
@@ -166,13 +163,11 @@ Jedes Mitglied der Verwaltungskommission kann unter Angabe der Gründe die
 unverzügliche Einberufung einer Sitzung verlangen.
 4
 Werden Verhandlungsthemen später bekannt gegeben oder Unterlagen später zugestellt, können Beschlüsse nur im Einverständnis aller Mitglieder gefasst werden.
-
 3
 
 831.917
 § 5
 Beschlussfassung
-1
 Die Verwaltungskommission ist beschlussfähig, wenn die Mehrheit ihrer Mitglieder anwesend ist. Sie beschliesst mit der Mehrheit der abgegebenen Stimmen.
 2
 Bei Stimmengleichheit hat die oder der Vorsitzende den Stichentscheid.
@@ -181,31 +176,34 @@ Zirkularbeschlüsse sind zulässig, wenn nicht die Art des Geschäfts eine Sitzu
 erfordert. Ein Zirkularbeschluss kommt zustande, wenn nicht ein Mitglied eine Sitzung verlangt.
 4
 Die Abstimmungen und Wahlen erfolgen offen.
+1
+
 § 6
 Protokoll
+1
 Über die Verhandlungen und Beschlüsse der Verwaltungskommission wird ein
 Protokoll geführt.
 2
 Bei Abwesenheit der Protokollführerin oder des Protokollführers bestimmt die
 oder der Vorsitzende eine Stellvertretung.
 3
-Die Protokolle sind zu nummerieren und enthalten in der Regel für jedes Traktandum eine Darstellung der Grundlagen, der Anträge (Gegenanträge) sowie der Beschlüsse mit Angabe der Stimmverhältnisse, namentlich der Anzahl Gegenstimmen
-und Enthaltungen. Stellungnahmen einzelner Mitglieder sind auf deren Wunsch in
-das Protokoll aufzunehmen.
+Die Protokolle sind zu nummerieren und enthalten in der Regel für jedes Traktandum eine Darstellung der Grundlagen, der Anträge (Gegenanträge) sowie der
+Beschlüsse mit Angabe der Stimmverhältnisse, namentlich der Anzahl Gegenstimmen und Enthaltungen. Stellungnahmen einzelner Mitglieder sind auf deren Wunsch
+in das Protokoll aufzunehmen.
 4
 Das Protokoll ist von der oder dem Vorsitzenden und von der Protokollführerin
 oder dem Protokollführer zu unterzeichnen und an der nächsten Sitzung zu genehmigen.
-1
-
 § 7
 Sorgfalts- und Treuepflicht
+1
 Die Mitglieder der Verwaltungskommission erfüllen ihre Aufgaben im Rahmen
 des geltenden Rechts mit aller Sorgfalt und wahren die Interessen der SVA Aargau
-in guten Treuen.
+und des Kantons als Träger in guten Treuen. *
 2
 Bei Interessenkonflikten besteht eine Ausstandspflicht. Die Mitglieder haben allfällige Interessenskonflikte umgehend der Präsidentin oder dem Präsidenten mitzuteilen. Die Verwaltungskommission entscheidet, ob ein Ausstandsgrund vorliegt. Im
 Falle eines Ausstandsgrundes darf die oder der Betroffene weder bei der Diskussion
-noch bei der Beschlussfassung anwesend sein.
+noch bei der Beschlussfassung anwesend sein. Interessenkonflikte sind dem Kanton
+mitzuteilen. *
 3
 Die Mitglieder und die Protokollführerin oder der Protokollführer sind über alle
 Angelegenheiten zur Verschwiegenheit verpflichtet.
@@ -215,22 +213,23 @@ Verträge zwischen der SVA Aargau und einem Mitglied der Verwaltungskommission m
 Die Mitglieder der Verwaltungskommission haben bei Amtsende sämtliche im
 Zusammenhang mit der SVA Aargau stehenden Akten zurückzugeben oder deren
 Vernichtung zu bestätigen.
-1
 
 4
 
 831.917
 § 8
 Auskunfts- und Einsichtsrechte
-1
 Jedes Mitglied kann Auskunft über alle Angelegenheiten der SVA Aargau verlangen.
 2
 In den Sitzungen sind alle Mitglieder der Verwaltungskommission und der Geschäftsleitung zur Auskunft verpflichtet.
 3
 Ersuchen um Auskunft ausserhalb der Sitzungen oder um Einsicht in Geschäftsdokumente sind von der Präsidentin oder dem Präsidenten zu bewilligen, sofern die
 Auskunft oder die Einsicht zur Erfüllung der Aufgabe als Mitglied der Verwaltungskommission oder einer besonderen Aufgabe erforderlich ist. Abgelehnte Gesuche können der Verwaltungskommission zum Entscheid vorgelegt werden.
+1
+
 § 9
 Die Präsidentin oder der Präsident
+1
 Der Präsidentin oder dem Präsidenten der Verwaltungskommission stehen folgende Aufgaben und Kompetenzen zu: Sie oder er
 a)
 bereitet alle Geschäfte der Verwaltungskommission vor,
@@ -250,8 +249,6 @@ f)
 mitunterzeichnet die Mandate an die Revisionsstellen.
 2
 Die Präsidentin oder der Präsident wird im Verhinderungsfall durch die Vizepräsidentin oder den Vizepräsidenten oder durch ein anderes Mitglied der Verwaltungskommission vertreten.
-1
-
 § 10
 Ausschüsse
 1
@@ -259,8 +256,7 @@ Die Verwaltungskommission führt zur Vorbereitung ihrer Geschäfte drei Ausschü
 2
 Alle Mitglieder der Verwaltungskommission wirken in mindestens einem Ausschuss mit. Die Präsidentin oder der Präsident kann in einem oder mehreren Ausschüssen Einsitz nehmen, nicht aber einen Vorsitz übernehmen.
 3
-Die Direktorin oder der Direktor sowie die zuständigen Bereichsleitungen nehmen
-in der Regel an den Sitzungen der Ausschüsse teil.
+Das zuständige Mitglied der Geschäftsleitung nimmt an den Sitzungen der Ausschüsse teil. *
 4
 Die Ausschüsse können nach Rücksprache mit der Geschäftsleitung interne und
 externe Fachpersonen zu Sitzungen einladen.
@@ -270,7 +266,6 @@ externe Fachpersonen zu Sitzungen einladen.
 831.917
 § 11
 Aufgaben der Ausschüsse
-1
 Der Ausschuss Nomination und Entschädigung
 a)
 bereitet Geschäfte in den Bereichen Ernennung und Entschädigung der Direktion und der Geschäftsleitung vor und berichtet über die Vorkehrungen der
@@ -293,13 +288,14 @@ sowie Gesetzgebungsfragen, Trägerstrategie und Leistungsvereinbarungen mit dem
 Kanton.
 4
 Die Bestimmungen der Verwaltungskommission hinsichtlich Sitzungen, Einberufung, Beschlussfassung und Protokoll gelten sinngemäss auch für die Ausschüsse.
+1
 
 2. Direktion und Geschäftsleitung
 § 12
 Die Direktorin oder der Direktor
 1
 Die Direktorin oder der Direktor leitet die SVA Aargau gemäss den gesetzlichen
-Bestimmungen und dem vorliegenden Geschäftsreglement.
+Bestimmungen und dem vorliegenden Organisationsreglement. *
 2
 Sie oder er
 a)
@@ -312,32 +308,25 @@ den Vollzug der bundesrechtlichen Aufgaben erforderlichen Massnahmen,
 c)
 bezeichnet eine Stellvertreterin oder einen Stellvertreter unter Vorbehalt der
 Genehmigung durch die Verwaltungskommission,
-d)
-ernennt die Bereichsleitenden sowie die Generalsekretärin oder den Generalsekretär unter Vorbehalt der Genehmigung durch die Verwaltungskommission,
-e)
-beaufsichtigt die Aufgabenerfüllung der Bereichsleitenden sowie der Generalsekretärin oder des Generalsekretärs und verantwortet die Zielvereinbarungen
-und die jährliche Beurteilung auf Basis der Unternehmensziele,
-
+d) * ernennt die Mitglieder der Geschäftsleitung und beruft sie ab unter Vorbehalt
+der Genehmigung durch die Verwaltungskommission,
+e) * beaufsichtigt die Aufgabenerfüllung der Mitglieder der Geschäftsleitung und
+verantwortet die Zielvereinbarungen und die jährliche Beurteilung auf Basis
+der Unternehmensziele,
+f) * kann eine erweiterte Geschäftsleitung bilden,
+g) * entscheidet über die Einreichung von Strafanzeigen.
 6
 
 831.917
-f)
-
-bereitet für die Verwaltungskommission Entscheide vor zu Aufsichtsbeschwerden gegen die SVA Aargau; vorbehalten bleiben die Ausstandsbestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 1),
-g)
-entscheidet über die Einreichung von Strafanzeigen,
-h)
-erstattet der Verwaltungskommission in jeder Sitzung systematisch und
-schriftlich Bericht über den Geschäftsgang, getroffene Massnahmen sowie
-den Vollzug der von der Verwaltungskommission gefassten Beschlüsse. Besondere Vorkommnisse meldet die Direktorin oder der Direktor umgehend
-schriftlich der Präsidentin oder dem Präsidenten.
-3
+h) * …
 Sie oder er kann Aufgaben im Rahmen des vorliegenden Reglements an die Mitglieder der Geschäftsleitung delegieren. Vorbehalten bleiben unübertragbare Aufgaben gemäss Bundesgesetzgebung.
+
+3
+
 § 13
 Die Geschäftsleitung
-Die Direktorin oder der Direktor bildet zusammen mit den Bereichsleitenden und
-der Generalsekretärin oder dem Generalsekretär die Geschäftsleitung. Sie oder er hat
-den Vorsitz und trifft, falls sich die Geschäftsleitung nicht einig ist, den Endentscheid.
+Die Direktorin oder der Direktor bildet zusammen mit den Bereichsleitenden die
+Geschäftsleitung. Sie oder er hat den Vorsitz und trifft, falls sich die Geschäftsleitung nicht einig ist, den Endentscheid. *
 2
 Die Geschäftsleitung
 a)
@@ -351,13 +340,11 @@ d)
 erstellt Budget, Jahresrechnung und Jahresbericht zuhanden der Verwaltungskommission,
 e)
 stellt ein wirksames Prozess- und Qualitätsmanagement sicher,
-f)
-legt auf der Grundlage des Geschäftsreglements die Detailorganisation SVA
-Aargau fest,
+f) * legt auf der Grundlage des Organisationsreglements die Detailorganisation
+SVA Aargau fest,
 g)
 legt den Stellenplan im Rahmen des Budgets fest,
-h)
-entscheidet über die Einleitung von Rechtsmittelverfahren,
+h) * …
 i)
 sorgt für die Revision und Kontrolle der Gemeindezweigstellen,
 j)
@@ -369,20 +356,18 @@ l)
 regelt die Stellvertretung innerhalb der Geschäftsleitung,
 m) erfüllt alle weiteren Aufgaben, die keinem Organ zugeordnet sind. Im Zweifelsfall stimmt sich die Geschäftsleitung mit der Präsidentin beziehungsweise
 dem Präsidenten der Verwaltungskommission ab.
+n) * erstattet der Verwaltungskommission in jeder Sitzung systematisch und
+schriftlich Bericht über den Geschäftsgang, getroffene Massnahmen sowie
+den Vollzug der von der Verwaltungskommission gefassten Beschlüsse. Besondere Vorkommnisse meldet das zuständige Mitglied der Geschäftsleitung
+umgehend schriftlich der Präsidentin oder dem Präsidenten der Verwaltungskommission.
+3
+Jedes Mitglied der Geschäftsleitung verfügt über ein Einsichtsrecht in Akten der
+SVA Aargau, soweit sie für die Aufgabenerfüllung der Geschäftsleitung von Bedeutung sind.
 1
-
-1)
-
-SAR 271.200
 
 7
 
 831.917
-3
-
-Jedes Mitglied der Geschäftsleitung verfügt über ein Einsichtsrecht in Akten der
-SVA Aargau, soweit sie für die Aufgabenerfüllung der Geschäftsleitung von Bedeutung sind.
-
 § 14
 Sitzungen der Geschäftsleitung
 Die Geschäftsleitung wird durch die Direktorin oder den Direktor oder durch die
@@ -396,10 +381,9 @@ lassen.
 Dieses wird den Mitgliedern zugestellt und an der folgenden Sitzung zur Genehmigung vorgelegt.
 1
 
-3. Bereiche, Abteilungen und Generalsekretariat
+3. Bereiche *
 § 15
 Gliederung
-1
 Die SVA Aargau ist gegliedert in die Bereiche
 a)
 Ausgleichskasse inklusive kantonale Familienausgleichskasse,
@@ -408,9 +392,13 @@ IV-Stelle,
 c)
 Finanzen und Ressourcen.
 2
-Sie verfügt über ein Generalsekretariat.
+…*
+
+1
+
 § 16
 Aufgaben und Befugnisse der Bereichsleitungen
+1
 Die Bereichsleitungen
 a)
 planen und veranlassen Massnahmen, die für die Erfüllung ihres Aufgabenbereichs und für die korrekte Prozessanwendung nötig sind,
@@ -418,6 +406,7 @@ b)
 bestimmen geeignete Leistungsmessgrössen und stellen sicher, dass die Bereichs- und Abteilungsziele erreicht werden,
 c)
 planen den Personaleinsatz,
+cbis) * sind für das Eingehen und Beenden von Arbeitsverhältnissen sowie personalrechtliche Sanktionen in ihrem Bereich zuständig sowie für Anträge für Nebenbeschäftigungen,
 d)
 setzen die Ressourcen wirtschaftlich ein,
 e)
@@ -429,8 +418,6 @@ in ausserordentlichen Situationen ab,
 g)
 bereiten Geschäfte zuhanden der Geschäftsleitung vor.
 
-1
-
 8
 
 831.917
@@ -441,8 +428,10 @@ a)
 den Erlass der erforderlichen Verfügungen,
 b)
 die Behandlung von Beschwerden,
-c)
-die Antragstellung zur Einleitung von Rechtsmittelverfahren,
+bbis) * das Führen von Beschwerden unter Vorbehalt der Rechtsmittelverfahren im
+Sinne von § 2 Abs. 2 lit. r,
+c) * die Antragstellung zur Einleitung von Rechtsmittelverfahren im Sinne von § 2
+Abs. 2 lit. r,
 d)
 die Festsetzung von Ordnungsbussen,
 e)
@@ -472,3 +461,323 @@ Vizepräsident
 MERZ
 
 9
+
+831.917
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+
+10
+
+Inkrafttreten
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+
+Element
+Erlasstitel
+Ingress
+§ 2 Abs. 1
+§ 2 Abs. 1, lit. c)
+§ 2 Abs. 2, lit. b)
+§ 2 Abs. 2, lit. dbis)
+§ 2 Abs. 2, lit. g)
+§ 2 Abs. 2, lit. ibis)
+§ 2 Abs. 2, lit. jbis)
+§ 2 Abs. 2, lit. p)
+§ 2 Abs. 2bis
+§ 7 Abs. 1
+§ 7 Abs. 2
+§ 10 Abs. 3
+§ 12 Abs. 1
+§ 12 Abs. 2, lit. d)
+§ 12 Abs. 2, lit. e)
+§ 12 Abs. 2, lit. f)
+§ 12 Abs. 2, lit. g)
+§ 12 Abs. 2, lit. h)
+§ 13 Abs. 1
+§ 13 Abs. 2, lit. f)
+§ 13 Abs. 2, lit. h)
+§ 13 Abs. 2, lit. n)
+Titel 3.
+§ 15 Abs. 2
+§ 16 Abs. 1, lit. cbis)
+§ 16 Abs. 2, lit. bbis)
+§ 16 Abs. 2, lit. c)
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
+
+AGS Fundstelle
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+
+831.917
+
+Änderungstabelle - Nach Paragraph
+Element
+Erlasstitel
+Ingress
+§ 2 Abs. 1
+§ 2 Abs. 1, lit. c)
+§ 2 Abs. 2, lit. b)
+§ 2 Abs. 2, lit. dbis)
+§ 2 Abs. 2, lit. g)
+§ 2 Abs. 2, lit. ibis)
+§ 2 Abs. 2, lit. jbis)
+§ 2 Abs. 2, lit. p)
+§ 2 Abs. 2bis
+§ 7 Abs. 1
+§ 7 Abs. 2
+§ 10 Abs. 3
+§ 12 Abs. 1
+§ 12 Abs. 2, lit. d)
+§ 12 Abs. 2, lit. e)
+§ 12 Abs. 2, lit. f)
+§ 12 Abs. 2, lit. g)
+§ 12 Abs. 2, lit. h)
+§ 13 Abs. 1
+§ 13 Abs. 2, lit. f)
+§ 13 Abs. 2, lit. h)
+§ 13 Abs. 2, lit. n)
+Titel 3.
+§ 15 Abs. 2
+§ 16 Abs. 1, lit. cbis)
+§ 16 Abs. 2, lit. bbis)
+§ 16 Abs. 2, lit. c)
+
+Beschluss
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+
+Inkrafttreten
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
+
+AGS Fundstelle
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+AGS 2015/3-2
+
+11
