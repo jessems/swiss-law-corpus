@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/243"
 title: "Verordnung 1 vom 10. Mai 2000 zum Arbeitsgesetz (ArGV 1)"
 short: "ArGV 1"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20130101-de-pdf-a.pdf"
+version: "2014-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20140601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20140601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Arbeitsgesetz
 822.111
 
 (ArGV 1)
-vom 10. Mai 2000 (Stand am 1. Januar 2013)
+vom 10. Mai 2000 (Stand am 1. Juni 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 40 des Arbeitsgesetzes vom 13. März 1964 (Gesetz, ArG)1,
@@ -131,7 +131,7 @@ mit Wirkung seit 1. Jan. 2008 (AS 2007 4959).
 Eingefügt durch Ziff. I der V vom 7. April 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 2411).
 
-Verordnung 1 zum Arbeitsgesetz
+V 1 zum Arbeitsgesetz
 
 822.111
 
@@ -259,7 +259,7 @@ Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
 wurde im ganzen Text vorgenommen.
 
-Verordnung 1 zum Arbeitsgesetz
+V 1 zum Arbeitsgesetz
 
 822.111
 
@@ -376,7 +376,7 @@ der Arbeit ist in diesem Fall an die Arbeitszeit anzurechnen.
 
 6
 
-Verordnung 1 zum Arbeitsgesetz
+V 1 zum Arbeitsgesetz
 
 Art. 16
 
@@ -500,7 +500,7 @@ Feiertagsarbeit
 
 8
 
-Verordnung 1 zum Arbeitsgesetz
+V 1 zum Arbeitsgesetz
 
 822.111
 
@@ -620,7 +620,7 @@ der zulässigen täglichen Arbeitsdauer geleistet werden, wenn es sich um vorüb
 eintreten und deren Folgen nicht auf andere zumutbare Weise beseitigt werden können, besonders wenn:
 10
 
-Verordnung 1 zum Arbeitsgesetz
+V 1 zum Arbeitsgesetz
 
 822.111
 
@@ -766,7 +766,7 @@ verfahren vermutet.
 
 12
 
-Verordnung 1 zum Arbeitsgesetz
+V 1 zum Arbeitsgesetz
 
 822.111
 
@@ -913,6 +913,7 @@ Lohn- und Zeitzuschlag bei Nachtarbeit
 1 Dauernde oder regelmässig wiederkehrende Nachtarbeit leistet ein Arbeitnehmer,
 
 der in 25 und mehr Nächten pro Kalenderjahr zum Einsatz gelangt.
+
 12
 13
 
@@ -923,7 +924,7 @@ Fassung gemäss Ziff. I der v vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
 Eingefügt durch Ziff. I der v vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3111).
 
-Verordnung 1 zum Arbeitsgesetz
+V 1 zum Arbeitsgesetz
 
 822.111
 
@@ -1049,7 +1050,7 @@ beträgt.
 Fassung gemäss Ziff. I der V vom 29. Okt. 2008, in Kraft seit 1. Dez. 2008
 (AS 2008 5181).
 
-Verordnung 1 zum Arbeitsgesetz
+V 1 zum Arbeitsgesetz
 
 822.111
 
@@ -1185,7 +1186,7 @@ a.
 bei sporadisch oder periodisch wiederkehrenden Einsätzen nicht mehr als
 drei Monate pro Betrieb und Kalenderjahr umfasst; oder
 
-Verordnung 1 zum Arbeitsgesetz
+V 1 zum Arbeitsgesetz
 
 b.
 
@@ -1348,7 +1349,7 @@ Gesundheit des in der Nacht beschäftigten Arbeitnehmers oder der Arbeitnehmerin
 haben können.
 20
 
-Verordnung 1 zum Arbeitsgesetz
+V 1 zum Arbeitsgesetz
 
 822.111
 
@@ -1432,7 +1433,6 @@ oder die betroffene Arbeitnehmerin einwilligt.
 
 2. Abschnitt: Weitere Massnahmen
 Art. 46
-
 (Art. 17e ArG)
 
 Der Arbeitgeber hat als weitere Massnahmen bei Nachtarbeit insbesondere:
@@ -1471,9 +1471,7 @@ Arbeitszeit und Stillzeit bei Schwangerschaft und Mutterschaft
 
 liche Dauer der täglichen Arbeit hinaus beschäftigt werden, jedoch keinesfalls über
 9 Stunden hinaus.
-2 Für das Stillen im ersten Lebensjahr ist die Stillzeit wie folgt an die Arbeitszeit
 
-anzurechnen:
 15
 
 22
@@ -1481,24 +1479,25 @@ anzurechnen:
 Aufgehoben durch Art. 22 der Jugendarbeitsschutzverordnung vom 28. Sept. 2007,
 mit Wirkung seit 1. Jan. 2008 (AS 2007 4959).
 
-Verordnung 1 zum Arbeitsgesetz
+V 1 zum Arbeitsgesetz
 
 822.111
 
+2 Stillenden Müttern sind die für das Stillen oder für das Abpumpen von Milch
+
+erforderlichen Zeiten freizugeben. Davon wird im ersten Lebensjahr des Kindes als
+bezahlte Arbeitszeit angerechnet:
 a.
 
-Stillzeit im Betrieb gilt als Arbeitszeit;
+bei einer täglichen Arbeitszeit von bis zu 4 Stunden: mindestens 30 Minuten;
 
 b.
 
-verlässt die Arbeitnehmerin den Arbeitsort zum Stillen, ist die Hälfte dieser
-Abwesenheit als Arbeitszeit anzuerkennen;
+bei einer täglichen Arbeitszeit von mehr als 4 Stunden: mindestens 60 Minuten;
 
 c.
 
-die übrige Stillzeit darf weder vor- noch nachgeholt werden, sie darf auch
-nicht anderen gesetzlichen Ruhe- oder Ausgleichsruhezeiten angerechnet
-werden.
+bei einer täglichen Arbeitszeit von mehr als 7 Stunden: mindestens 90 Minuten.16
 
 Art. 61
 
@@ -1529,15 +1528,28 @@ vorliegt, oder wenn eine solche durch geeignete Schutzmassnahmen ausgeschaltet
 werden kann. Vorbehalten bleiben weitere Ausschlussgründe nach Absatz 4.
 2 Kann eine gefährliche gesundheitliche Belastung für Mutter und Kind nur durch
 
-das Ergreifen geeigneter Schutzmassnahmen ausgeschaltet werden, ist deren Wirksamkeit periodisch, mindestens vierteljährlich zu überprüfen. Stellt sich dabei heraus, dass das Schutzziel nicht erreicht wird, ist nach den Artikeln 64 Absatz 2 bzw.
-65 zu verfahren.
+das Ergreifen geeigneter Schutzmassnahmen ausgeschaltet werden, ist deren Wirksamkeit periodisch, mindestens vierteljährlich zu überprüfen. Stellt sich dabei heraus, dass das Schutzziel nicht erreicht wird, ist nach Artikel 64 Absatz 3 beziehungsweise nach Artikel 65 zu verfahren.17
 3 Als gefährliche und beschwerliche Arbeiten für schwangere Frauen und stillende
 
 Mütter gelten alle Arbeiten, die sich erfahrungsgemäss nachteilig auf die Gesundheit
 dieser Frauen und ihrer Kinder auswirken. Dazu gehören namentlich:
 a.
 
+16
+17
+
 das Bewegen schwerer Lasten von Hand;
+
+Fassung gemäss Ziff. I der V vom 30. April 2014, in Kraft seit 1. Juni 2014
+(AS 2014 999).
+Fassung gemäss Ziff. I der V vom 30. April 2014, in Kraft seit 1. Juni 2014
+(AS 2014 999).
+
+23
+
+822.111
+
+Arbeitnehmerschutz
 
 b.
 
@@ -1558,11 +1570,6 @@ Arbeiten bei Kälte oder Hitze oder bei Nässe;
 f.
 
 Arbeiten unter Einwirkung schädlicher Strahlen oder Lärm;
-23
-
-822.111
-
-Arbeitnehmerschutz
 
 g.
 
@@ -1573,7 +1580,7 @@ h.
 Arbeiten in Arbeitszeitsystemen, die erfahrungsgemäss zu einer starken
 Belastung führen.
 
-4 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)16
+4 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)18
 
 legt in einer Verordnung fest, wie die in Absatz 3 aufgeführten gefährlichen und
 beschwerlichen Arbeiten zu beurteilen sind. Überdies definiert es Stoffe, Mikroorganismen und Arbeiten, die auf Grund der Erfahrung und dem Stand der Wissenschaft mit einem besonderen hohen Gefahrenpotenzial für Mutter und Kind verbunden sind und die bei jeder Beschäftigung von schwangeren Frauen und stillenden
@@ -1586,7 +1593,7 @@ Risikobeurteilung und Unterrichtung
 1 Ein Betrieb mit gefährlichen und beschwerlichen Arbeiten für Mutter und Kind
 
 nach Artikel 62 hat die Risikobeurteilung durch eine fachlich kompetente Person
-nach den Grundsätzen der Artikel 11a ff. der Verordnung vom 19. Dezember 198317
+nach den Grundsätzen der Artikel 11a ff. der Verordnung vom 19. Dezember 198319
 über die Verhütung von Unfällen und Berufskrankheiten und den spezifischen Vorschriften über den Beizug von fachlich kompetenten Personen bei Mutterschaft vorzunehmen.
 2 Die Risikobeurteilung erfolgt erstmals vor Beginn der Beschäftigung von Frauen
 
@@ -1595,38 +1602,38 @@ in einem Betrieb oder Betriebsteil nach Artikel 62 und bei jeder bedeutenden Än
 Spezialisten der Arbeitssicherheit vorgeschlagenen Schutzmassnahmen. Bei der
 Risikobeurteilung sind zu beachten:
 
+18
+
+19
+20
+
+24
+
 a.
 
 die Vorschriften nach Artikel 62 Absatz 4;
 
 b.
 
-die Vorschriften der Verordnung 3 vom 18. August 199318 zum Arbeitsgesetz; und
+die Vorschriften der Verordnung 3 vom 18. August 199320 zum Arbeitsgesetz; und
 
 c.
 
 die Verordnung vom 19. Dezember 1983 über die Verhütung von Unfällen
 und Berufskrankheiten.
 
-4 Der Arbeitgeber hat dafür zu sorgen, dass Frauen mit beschwerlichen und gefähr-
-
-lichen Arbeiten über die mit der Schwangerschaft und der Mutterschaft in Zusammenhang stehenden Gefahren und Massnahmen rechtzeitig, umfassend und angemessen informiert sowie angeleitet werden.
-
-16
-
-17
-18
-
-24
-
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 SR 832.30
 SR 822.113
 
-Verordnung 1 zum Arbeitsgesetz
+V 1 zum Arbeitsgesetz
 
 822.111
+
+4 Der Arbeitgeber hat dafür zu sorgen, dass Frauen mit beschwerlichen und gefähr-
+
+lichen Arbeiten über die mit der Schwangerschaft und der Mutterschaft in Zusammenhang stehenden Gefahren und Massnahmen rechtzeitig, umfassend und angemessen informiert sowie angeleitet werden.
 
 3. Abschnitt: Beschäftigungseinschränkungen und -verbote
 Art. 64
@@ -1655,20 +1662,26 @@ b.
 feststeht, dass die betroffene Frau Umgang hat mit Stoffen, Mikroorganismen oder Arbeiten ausführt, die mit einem hohen Gefahrenpotenzial nach
 Artikel 62 Absatz 4 verbunden sind.
 
-Art. 65
+Art. 6521
 
 Verbotene Arbeiten während der Mutterschaft
 (Art. 35 ArG)
 
-Ist eine Versetzung nach Artikel 64 Absatz 2 nicht möglich, darf die betroffene Frau
-im von der Gefahr betroffenen Betrieb oder Betriebsteil nicht mehr beschäftigt werden.
+Ist eine Versetzung nach Artikel 64 Absatz 3 nicht möglich, darf die betroffene Frau
+im von der Gefahr betroffenen Betrieb oder Betriebsteil nicht mehr beschäftigt
+werden.
 Art. 66
 
-Verbotene Arbeiten
+Untertagearbeiten in Bergwerken22
 (Art. 36a ArG)
 
-Frauen dürfen nicht zu Arbeiten auf Untertage-Baustellen herangezogen werden,
-ausser für:
+Frauen dürfen nicht für Untertagearbeiten in Bergwerken beschäftigt werden, ausser
+für:23
+
+21
+22
+23
+
 a.
 
 wissenschaftliche Tätigkeiten;
@@ -1676,6 +1689,19 @@ wissenschaftliche Tätigkeiten;
 b.
 
 Dienstleistungen der ersten Hilfe und der medizinischen Erstversorgung;
+
+Fassung gemäss Ziff. I der V vom 30. April 2014, in Kraft seit 1. Juni 2014
+(AS 2014 999).
+Fassung gemäss Ziff. I der V vom 30. April 2014, in Kraft seit 1. Juni 2014
+(AS 2014 999).
+Fassung gemäss Ziff. I der V vom 30. April 2014, in Kraft seit 1. Juni 2014
+(AS 2014 999).
+
+25
+
+822.111
+
+Arbeitnehmerschutz
 
 c.
 
@@ -1685,12 +1711,6 @@ d.
 
 kurzfristige Tätigkeiten nicht handwerklicher Art.
 
-25
-
-822.111
-
-Arbeitnehmerschutz
-
 6. Kapitel:
 Besondere Pflichten der Arbeitgeber und Arbeitnehmer
 1. Abschnitt: Betriebsordnung
@@ -1699,10 +1719,12 @@ Art. 67
 Vereinbarte oder erlassene Betriebsordnung
 (Art. 37 ArG)
 
-1 Als frei gewählt gilt die Arbeitnehmervertretung, wenn die Wahl nach den Grund-
+1 Als
 
-sätzen der Artikel 5–7 des Mitwirkungsgesetzes vom 17. Dezember 199319 erfolgt
-ist.
+frei gewählt gilt die Arbeitnehmervertretung, wenn die Wahl nach den
+Grundsätzen der Artikel 5–7 des Mitwirkungsgesetzes vom 17. Dezember 199324
+erfolgt ist.
+
 2 Wird die Betriebsordnung vom Arbeitgeber erlassen, so ist der Entwurf
 
 im Betrieb
@@ -1716,7 +1738,7 @@ Bekanntmachung der Betriebsordnung
 1 Die Betriebsordnung ist im Betrieb gut sichtbar anzuschlagen oder den Arbeitneh-
 
 mern oder Arbeitnehmerinnen auszuhändigen.
-2 Die Betriebsordnung ist der kantonalen Behörde zuzustellen.20
+2 Die Betriebsordnung ist der kantonalen Behörde zuzustellen.25
 
 2. Abschnitt:
 Weitere Pflichten gegenüber Arbeitnehmern und Arbeitnehmerinnen
@@ -1732,10 +1754,8 @@ zwei Wochen vor einem geplanten Einsatz mit neuen Arbeitszeiten.
 2 Besondere Schutzvorschriften nach Artikel 47 Absatz 1 Buchstabe b des Gesetzes
 
 sind die Vorschriften des Gesetzes und dieser Verordnung über den Jugendschutz,
-die Mutterschaft und die zu gewährenden Ausgleichsruhezeiten für geleistete Nachtarbeit.
-
-19
-20
+24
+25
 
 26
 
@@ -1743,11 +1763,12 @@ SR 822.14
 Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
 (AS 2002 1347).
 
-Verordnung 1 zum Arbeitsgesetz
-
-Art. 70
+V 1 zum Arbeitsgesetz
 
 822.111
+
+die Mutterschaft und die zu gewährenden Ausgleichsruhezeiten für geleistete Nachtarbeit.
+Art. 70
 
 Information und Anleitung der Arbeitnehmer
 (Art. 48 ArG)
@@ -1799,6 +1820,12 @@ Verzeichnisse und andere Unterlagen
 1 Die Verzeichnisse und Unterlagen haben alle Angaben zu enthalten, die für den
 
 Vollzug des Gesetzes notwendig sind, namentlich müssen daraus ersichtlich sein:
+27
+
+822.111
+
+Arbeitnehmerschutz
+
 a.
 
 die Personalien der Arbeitnehmer und der Arbeitnehmerinnen;
@@ -1807,11 +1834,6 @@ b.
 
 die Art der Beschäftigung sowie Ein- und Austritt der Arbeitnehmer oder der
 Arbeitnehmerinnen;
-27
-
-822.111
-
-Arbeitnehmerschutz
 
 c.
 
@@ -1870,6 +1892,12 @@ Vollzugs- und Aufsichtsbehörden zu halten.
 
 für nicht in der Schweiz geborene Ausländer und Ausländerinnen von der zuständigen Polizeibehörde unentgeltlich ausgestellt.
 
+28
+
+V 1 zum Arbeitsgesetz
+
+822.111
+
 7. Kapitel: Aufgaben und Organisation der Behörden
 1. Abschnitt: Bund
 Art. 75
@@ -1879,18 +1907,7 @@ SECO
 
 1 Das SECO ist die Fachstelle des Bundes für den Arbeitnehmerschutz. Es hat na-
 
-mentlich folgende Aufgaben:21
-21
-
-28
-
-Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
-(AS 2002 1347).
-
-Verordnung 1 zum Arbeitsgesetz
-
-822.111
-
+mentlich folgende Aufgaben:26
 a.
 
 Es beaufsichtigt und koordiniert die Durchführung des Gesetzes durch die
@@ -1937,7 +1954,7 @@ j.
 
 Es führt das Plangenehmigungsverfahren nach den Artikeln 7 und 8 des
 Gesetzes im koordinierten Bundesverfahren nach Artikel 62a–62c des
-Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199722
+Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199727
 durch.
 
 2 Soweit es die Aufgaben nach Absatz 1 erfordern, hat das SECO Zutritt zu allen
@@ -1950,22 +1967,12 @@ oder sachlicher Mittel seine Aufgaben nicht erfüllen kann.
 4 Für Gesuche, Bewilligungen und Genehmigungen kann das SECO einheitliche
 
 Formulare vorschreiben.
-Art. 7623
-Art. 77
+26
+27
 
-Verfügungen des SECO und Ersatzmassnahmen
-(Art. 42, 50, 51 und 53 ArG)
-
-1 Das SECO kann in seinem Aufgabenbereich gegenüber dem Arbeitgeber Verfü-
-
-gungen erlassen und ihn auffordern, die notwendigen Massnahmen zur Her-
-
-22
-23
-
+Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1347).
 SR 172.010
-Aufgehoben durch Ziff. I der V vom 6. Juli 2011, mit Wirkung seit 1. Aug. 2011
-(AS 2011 3381).
 
 29
 
@@ -1973,7 +1980,15 @@ Aufgehoben durch Ziff. I der V vom 6. Juli 2011, mit Wirkung seit 1. Aug. 2011
 
 Arbeitnehmerschutz
 
-beiführung des gesetzmässigen Zustandes zu treffen. Ist Gefahr im Verzug, können
+Art. 7628
+Art. 77
+
+Verfügungen des SECO und Ersatzmassnahmen
+(Art. 42, 50, 51 und 53 ArG)
+
+1 Das SECO kann in seinem Aufgabenbereich gegenüber dem Arbeitgeber Verfü-
+
+gungen erlassen und ihn auffordern, die notwendigen Massnahmen zur Herbeiführung des gesetzmässigen Zustandes zu treffen. Ist Gefahr im Verzug, können
 Verfügungen im Sinne vorsorglicher Massnahmen getroffen werden.
 2 Die in Absatz 1 genannten Verfügungen sind schriftlich zu eröffnen; vorsorgliche
 
@@ -1983,7 +1998,7 @@ darüber Bericht zu erstatten hat.
 3 Kommt der Arbeitgeber nicht innert der gesetzten Frist den Verfügungen und
 
 angeordneten Massnahmen nach, so ergreift das SECO die zur Durchsetzung notwendigen Massnahmen unter Kosten- und Straffolge für den Arbeitgeber.
-4 ...24
+4 ...29
 
 Art. 78
 
@@ -2003,6 +2018,12 @@ Aufgaben
 1 Soweit der Vollzug des Gesetzes und der Verordnungen nicht dem Bunde vor-
 
 behalten ist, nehmen die kantonalen Behörden diesen wahr; insbesondere haben sie:
+
+28
+29
+
+30
+
 a.
 
 Kontrollen in den Betrieben über die Einhaltung der Vorschriften des Gesetzes und der Verordnungen durchzuführen;
@@ -2012,15 +2033,20 @@ b.
 Arbeitgeber und Arbeitnehmer, Bauherren, Planer und andere mit Aufgaben
 des Arbeitsgesetzes betraute Personen in Fragen der Anwendung des Gesetzes und der Verordnungen zu beraten;
 
+Aufgehoben durch Ziff. I der V vom 6. Juli 2011, mit Wirkung seit 1. Aug. 2011
+(AS 2011 3381).
+Aufgehoben durch Ziff. IV 37 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+
+V 1 zum Arbeitsgesetz
+
 c.
+
+822.111
 
 Arbeitgeber, Arbeitnehmer, deren Organisationen sowie weitere Fachorganisationen und andere interessierte Stellen über aktuelle Fragen und Entwicklungen zu informieren.
 
 2 Die Kantone sorgen dafür, dass:
-
-24
-
-30
 
 a.
 
@@ -2030,13 +2056,6 @@ b.
 
 weibliches Aufsichtspersonal für spezifische Frauenanliegen eingesetzt wird
 oder beigezogen werden kann;
-
-Aufgehoben durch Ziff. IV 37 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-
-Verordnung 1 zum Arbeitsgesetz
-
-822.111
 
 c.
 
@@ -2088,18 +2107,10 @@ des Berichtsjahres einzureichen.
 
 kantonale Behörde hat dem SECO eine Ausfertigung der erteilten
 Arbeitszeitbewilligungen zuzustellen und ihm Kenntnis zu geben von ihren Verfügungen und Massnahmen, die sie nach den Artikeln 51 Absätze 2 und 3 sowie 52
-und 53 des Gesetzes getroffen hat.25
+und 53 des Gesetzes getroffen hat.30
 
-3. Abschnitt: Eidgenössische Arbeitskommission
-Art. 81
-(Art. 43 ArG)
-1 Die Eidgenössische Arbeitskommission besteht aus 19 Mitgliedern. In der Kom-
+30
 
-mission sind vertreten:
-a.
-25
-
-die Kantone mit zwei Mitgliedern;
 Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
 (AS 2002 1347).
 
@@ -2108,6 +2119,16 @@ Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
 822.111
 
 Arbeitnehmerschutz
+
+3. Abschnitt: Eidgenössische Arbeitskommission
+Art. 81
+(Art. 43 ArG)
+1 Die Eidgenössische Arbeitskommission besteht aus 19 Mitgliedern. In der Kom-
+
+mission sind vertreten:
+a.
+
+die Kantone mit zwei Mitgliedern;
 
 b.
 
@@ -2119,7 +2140,7 @@ die Arbeitgeberverbände und die Arbeitnehmerverbände mit je sieben Mitgliedern
 
 d.
 
-die Frauenorganisationen mit einem Mitglied.26
+die Frauenorganisationen mit einem Mitglied.31
 
 2 Den Vorsitz führt der Direktor oder die Direktorin für Arbeit im Staatssekretariat
 
@@ -2158,26 +2179,24 @@ Bekanntgabe von besonders schützenswerten Personendaten
 wurde oder ihr nicht aus den Umständen ersichtlich ist, muss die betroffene Person
 über die Bekanntgabe und den tatsächlichen Umfang der Personendaten informiert
 werden und es ist ihr Gelegenheit einzuräumen, sich dazu zu äussern.
-2 Auf die Einräumung des rechtlichen Gehörs vor der Datenbekanntgabe kann ver-
-
-zichtet werden, wenn die Gefahr besteht, dass Rechtsansprüche oder wichtige Interessen Dritter beeinträchtigt oder die Erfüllung gesetzlicher Aufgaben vereitelt werden, oder wenn der Betroffene innert Frist nicht reagiert oder unauffindbar ist.
-3 Eine generelle Datenbekanntgabe besonders schützenswerter Personendaten erfolgt
-
-allein zu statistischen Zwecken des Bundesamtes für Statistik, sofern sich dieses für
-die nachgefragten Informationen auf eine gesetzliche Grundlage mit klar umschrie-
-
-26
+31
 
 32
 
 Fassung gemäss Ziff. I der V vom 6. Juli 2011, in Kraft seit 1. Aug. 2011
 (AS 2011 3381).
 
-Verordnung 1 zum Arbeitsgesetz
+V 1 zum Arbeitsgesetz
 
 822.111
 
-benem Aufgabenprofil berufen kann, und die Datenweitergabe an Dritte nicht oder
+2 Auf die Einräumung des rechtlichen Gehörs vor der Datenbekanntgabe kann ver-
+
+zichtet werden, wenn die Gefahr besteht, dass Rechtsansprüche oder wichtige Interessen Dritter beeinträchtigt oder die Erfüllung gesetzlicher Aufgaben vereitelt werden, oder wenn der Betroffene innert Frist nicht reagiert oder unauffindbar ist.
+3 Eine generelle Datenbekanntgabe besonders schützenswerter Personendaten erfolgt
+
+allein zu statistischen Zwecken des Bundesamtes für Statistik, sofern sich dieses für
+die nachgefragten Informationen auf eine gesetzliche Grundlage mit klar umschriebenem Aufgabenprofil berufen kann, und die Datenweitergabe an Dritte nicht oder
 nur in anonymisierter Form möglich ist.
 4 Die Einwilligung der betroffenen Person nach Artikel 44a Absatz 2 des Gesetzes
 wird vorausgesetzt, wenn die Datenbekanntgabe von grosser Dringlichkeit für den
@@ -2197,10 +2216,10 @@ schützenswerte Personendaten bekannt gegeben werden, wenn ein öffentliches ode
 ein erhebliches privates Interesse geltend gemacht werden kann.
 
 2. Abschnitt: Informations- und Dokumentationssysteme
-Art. 8527
+Art. 8532
 
 Informations- und Dokumentationssystem des Bundes
-(Art. 44b ArG, Art. 96 UVG))
+(Art. 44b ArG, Art. 96 UVG)
 
 1 Das SECO führt im Rahmen seiner Aufsichts- und Vollzugstätigkeiten ein automa-
 
@@ -2231,6 +2250,15 @@ f.
 die Adressverwaltung.
 
 2 Das System enthält zu jedem Betrieb:
+32
+
+Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 2009 2399).
+
+33
+
+822.111
+
+Arbeitnehmerschutz
 
 a.
 
@@ -2250,16 +2278,6 @@ das Datum der Aufnahme in das System sowie das Datum der Löschung.
 
 3 Das System kann außerdem enthalten:
 
-27
-
-Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 2009 2399).
-
-33
-
-822.111
-
-Arbeitnehmerschutz
-
 a.
 
 Pläne, Planbeschreibungen, Plangenehmigungen und Betriebsbewilligungen
@@ -2277,7 +2295,7 @@ d.
 
 Verfügungen, Risikobeurteilungen, Gutachten, Anzeigen und Strafurteile.
 
-Art. 8628
+Art. 8633
 
 Informations- und Dokumentationssysteme der Kantone
 (Art. 44b ArG)
@@ -2300,10 +2318,10 @@ c.
 
 Pläne, Planbeschreibungen, Plangenehmigungen und Betriebsbewilligungen.
 
-Art. 8729
+Art. 8734
 
 Datenaustausch und -sicherheit
-Art. 44 Abs. 2, 44a und 44b ArG)
+(Art. 44 Abs. 2, 44a und 44b ArG)
 
 1 Die Behörden des Bundes und der Kantone, die für den Vollzug des Gesetzes oder
 
@@ -2321,7 +2339,20 @@ Abrufverfahren auf alle nicht besonders schützenswerten Personendaten.
 
 SECO und die Kantone ergreifen die erforderlichen Massnahmen, damit
 unbefugte Dritte nicht auf die Daten zugreifen können.
+
+33
+34
+
+34
+
+Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 2009 2399)
+Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 2009 2399).
+
+V 1 zum Arbeitsgesetz
+
 Art. 88
+
+822.111
 
 Eingabe, Mutation und Archivierung von Daten
 (Art. 44b ArG)
@@ -2333,20 +2364,7 @@ erfolgt die Verwaltung durch die zuständige Behörde.
 
 nichten, sofern sie nicht dem Bundesarchiv übergeben werden müssen. Für anonymisierte Daten, die zu Zwecken der Planung, Forschung oder Statistik erarbeitet
 worden sind, gilt diese Frist nicht.
-
-28
-29
-
-34
-
-Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 2009 2399)
-Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 2009 2399).
-
-Verordnung 1 zum Arbeitsgesetz
-
 Art. 89
-
-822.111
 
 Datenschutz
 (Art. 16 Abs. 2 DSG, Art. 44–46 ArG)
@@ -2365,7 +2383,7 @@ richtet sich nach dem Bundesgesetz vom 19. Juni 1992 über den Datenschutz.
 9. Kapitel: Schlussbestimmungen
 1. Abschnitt: Aufhebung bisherigen Rechts
 Art. 91
-Die Verordnung 1 vom 14. Januar 196630 zum Arbeitsgesetz wird aufgehoben.
+Die Verordnung 1 vom 14. Januar 196635 zum Arbeitsgesetz wird aufgehoben.
 
 2. Abschnitt: Übergangsbestimmungen
 Art. 92
@@ -2374,32 +2392,40 @@ Unter altem Recht erlassene Arbeitszeitbewilligungen
 
 Arbeitszeitbewilligungen, die gestützt auf das bisherige Gesetz erlassen worden
 sind, bleiben bis zu ihrem Ablauf in Kraft, jedoch längstens bis am 31. März 2003.
-Art. 9331
+Art. 9336
 
-3. Abschnitt: Inkrafttreten
-Art. 94
-1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. August 2000 in Kraft.
-2 Die Bestimmungen des 8. Kapitels über den Datenschutz und die Datenverwaltung
-
-(Art. 83–91) treten gleichzeitig mit dem Bundesgesetz vom 24. März 200032 über
-die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von
-Personendaten in Kraft.
-
-30
-31
-32
+35
+36
 
 [AS 1966 86, 1969 77 Ziff. II Bst. E Ziff. 1 368, 1972 868, 1974 1817, 1977 2367,
 1978 1707, 1979 643, 1989 2483, 2000 187 Art. 22 Abs. 1 Ziff. 8]
 Aufgehoben durch Ziff. IV 37 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-AS 2000 1891 1914. Dieses BG ist am 1. Sept. 2000 in Kraft getreten.
 
 35
 
 822.111
 
 Arbeitnehmerschutz
+
+3. Abschnitt: Inkrafttreten
+Art. 94
+1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. August 2000 in Kraft.
+2 Die Bestimmungen des 8. Kapitels über den Datenschutz und die Datenverwaltung
+
+(Art. 83–91) treten gleichzeitig mit dem Bundesgesetz vom 24. März 200037 über
+die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von
+Personendaten in Kraft.
+
+37
+
+36
+
+AS 2000 1891. Dieses BG ist am 1. Sept. 2000 in Kraft getreten.
+
+822.111
+
+V 1 zum Arbeitsgesetz
 
 Anhang
 (Art. 28 Abs. 4)
@@ -2431,11 +2457,11 @@ sie einen hohen Aktualitätsbezug aufweisen.
 Extrudieren, inkl. direkt damit verbundene Veredelungsverfahren
 Nacht- und Sonntagsarbeit für alle direkten Herstellverfahren.
 
-36
-
-Verordnung 1 zum Arbeitsgesetz
+37
 
 822.111
+
+Arbeitnehmerschutz
 
 9. Chemische, chemisch-physikalische und biologische Arbeitsverfahren
 Nacht- und Sonntagsarbeit für Verfahren, die aus technischen Gründen nicht unterbrochen werden können;
@@ -2474,15 +2500,21 @@ Nacht- und Sonntagsarbeit für Vortriebs- und Sicherungsarbeiten.
 15. Uhrenindustrie
 Teilweise Sonntagsarbeit für die Überprüfung von mechanischen und automatischen
 Uhrwerken, die anschliessende Reglage sowie für die Chronometer-Prüfung.
-37
+38
+
+V 1 zum Arbeitsgesetz
 
 822.111
-
-Arbeitnehmerschutz
 
 16. Elektronikindustrie
 Nacht- und Sonntagsarbeit für die Produktion integrierter Schaltkreise (Mikroelektronik).
 17. Glasindustrie
 Nacht- und Sonntagsarbeit zur Verarbeitung von Rohmaterial zu Glas.
 
-38
+39
+
+822.111
+
+40
+
+Arbeitnehmerschutz
