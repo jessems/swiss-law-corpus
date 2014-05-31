@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.06"
 title: "Règlement d’application des dispositions fédérales relatives à la protection contre les accidents majeurs et les organismes dangereux pour l’environnement"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/175027/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/175028/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31378"
 format: "pdf"
 ---
@@ -27,9 +27,10 @@ vu l’ordonnance fédérale sur la protection contre les accidents majeurs, du 
 vu l’ordonnance fédérale sur l’utilisation des organismes en milieu confiné, du 25 août 1999 (ci-après : OUC);
 vu l’ordonnance fédérale sur l’utilisation d’organismes dans l’environnement, du 25 août 1999 (ci-après : ODE);
 vu l’ordonnance fédérale sur les installations de transport par conduites, du 2 février 2000 (ci-après : OITC);
-vu la convention de la CEE/ONU du 17 mars 1992 sur les effets transfrontières des accidents;
-vu la loi d’application de la loi fédérale sur la protection de l’environnement, du 2 octobre 1997;
-vu la loi sur les constructions et les installations diverses, du 14 avril 1988,
+vu l'ordonnance fédérale sur les conseillers à la sécurité pour le transport de marchandises dangereuses par route, par rail ou par voie navigable, du 15 juin 2001 (ci-après : OCS); (13)
+vu la convention de la CEE/ONU du 17 mars 1992 sur les effets transfrontières des accidents; (13)
+vu la loi d’application de la loi fédérale sur la protection de l’environnement, du 2 octobre 1997; (13)
+vu la loi sur les constructions et les installations diverses, du 14 avril 1988, (13)
 arrête :
 
 Chapitre I Dispositions générales
@@ -60,7 +61,7 @@ Art. 4 (3) Composition
 1 La commission est composée des représentants des services suivants, nommés par le Conseil d'Etat : (10)
 a) l’office cantonal de la protection de la population et des affaires militaires (12);
 b) la direction générale de l'eau (7);
-c) le service de l'environnement des entreprises (ci-après : service); (10)
+c) le service de l'environnement et des risques majeurs (ci-après : service); (13)
 d) la police;
 e) le service du pharmacien cantonal;
 f) l’office de l’urbanisme(11);
@@ -96,19 +97,21 @@ doivent être prises par les entreprises;
 g) de requérir des entreprises les plans d’intervention et de se prononcer sur leur recevabilité;
 h) de coordonner les inspections d’entreprises (art. 15, OPAM);
 i) de coordonner le prononcé de décisions, dans les cas où plusieurs autorités sont compétentes; dans la mesure du possible, une décision unique sera rendue;
+
 j) de se prononcer, dans le cadre des études d’impact sur l’environnement (EIE), sur les aspects liés à la protection contre les accidents majeurs;
 k) de recevoir ou requérir les rapports sur les accidents majeurs survenus dans des entreprises et d’informer les autorités concernées (art. 11, al. 3 et 4, OPAM);
-
 l) de fournir périodiquement à l’Office fédéral de l’environnement, des forêts et du paysage les informations exigées par les articles 16 et 17, OPAM;
 m) de renseigner, sur demande, l’office de l’urbanisme (11) dans le cadre de la coordination prévue par l’article 8 de la loi fédérale sur l’aménagement du territoire, du 22 juin
 1979, en ce qui concerne l’implantation de nouvelles installations soumises à l’OPAM dans des zones à forte densité de population (zones d’habitation, centres commerciaux,
-stades de sport, etc.), ainsi que l’utilisation des zones à bâtir dans le voisinage d’installations existantes soumises à l’OPAM.(3)
+stades de sport, etc.), ainsi que l’utilisation des zones à bâtir dans le voisinage d’installations existantes soumises à l’OPAM;(3)
+n) de fournir les renseignements aux services concernés, à la Confédération et à la population, dans les limites prescrites par l'OPAM et la loi sur l'information du public, l'accès
+aux documents et la protection des données personnelles, du 5 octobre 2001.(13)
 Art. 9 Autres attributions en matière de risque
 Le service (10) est chargé :
 a) de faire appliquer les dispositions de l’article 10, alinéa 1, LPE aux entreprises qui, en cas d’événements extraordinaires, pourraient causer de graves dommages à la
 population ou à l’environnement (art. 1, al. 5, OPAM);
-b) de se prononcer sur les estimations de danger et les analyses de risques effectuées dans le cadre des procédures d’approbation des plans, ainsi que d’exercer les autres
-compétences conférées aux cantons par l’OITC (art. 2, 5, al. 1, lettre b, et al. 2, 7, lettres b et c, et 28, OITC);
+b) de se prononcer sur les estimations de danger et les analyses de risques effectuées dans le cadre des procédures d'autorisation de construire, ainsi que d'exercer les autres
+compétences conférées aux cantons par l'OITC (art. 2, 5, al. 1, lettre b, et al. 2, 7, lettres b et c, et 28, OITC);(13)
 c) d’établir et de tenir à jour le cadastre cantonal des risques;
 d) d’appliquer les dispositions de la convention de la CEE/ONU du 17 mars 1992 sur les effets transfrontières des accidents dont la compétence est réservée aux cantons (art. 4,
 6 et 8 à 12).
@@ -117,20 +120,17 @@ Le service (10) est chargé :
 a) d’examiner les rapports succincts des entreprises (art. 6, al. 1 et 2, lettre a, OPAM), de vérifier si l’estimation de l’ampleur des dommages que pourraient subir la population ou
 l’environnement (art. 5, al. 1, lettre f, OPAM) est plausible et, le cas échéant, d’ordonner au détenteur de procéder à une étude de risque (art. 6 et annexe 4.2, OPAM);
 b) de coordonner l’application des dispositions précitées avec celles de l’OUC définies à l’article 16 du présent règlement.
-Art. 11 Autres procédures cantonales
-1 A titre préventif, le contrôle de la conformité des entreprises à l’OPAM doit également être assuré dans le cadre des procédures suivantes :
-a) la procédure d'approbation du dossier d'aménagement au sens des articles 8 à 10 du règlement sur la protection de l'environnement des entreprises, du 7 décembre 2010; (10)
-b) la procédure d’autorisation, au sens de la loi sur les constructions et les installations diverses, du 14 avril 1988, dans les cas où la procédure d’approbation des plans n’est pas
-requise;
-c) la procédure d’autorisation d’exploiter, au sens de la loi sur la gestion des déchets, du 20 mai 1999, dans les cas où la procédure d’approbation des plans n’est pas requise;
-d) la procédure d’autorisation concernant les laboratoires d’analyses médicales ou de fabrication de produits destinés à la recherche ou à l’analyse médicale, au sens de l’article
-100 de la loi sur la santé, du 7 avril 2006.(4)
-2 A cette fin, les autorités compétentes sollicitent le préavis du service (10).
+Art. 11(13) Préavis
+Le service émet les préavis qui relèvent de sa compétence dans le cadre des procédures suivantes :
+a) la procédure d'autorisation de construire, au sens de la loi sur les constructions et les installations diverses, du 14 avril 1988;
+b) la procédure d'autorisation d'exploiter, au sens de la loi sur la gestion des déchets, du 20 mai 1999;
+c) la procédure d'autorisation concernant les laboratoires d'analyses médicales ou de fabrication de produits destinés à la recherche ou à l'analyse médicale, au sens de l'article
+100 de la loi sur la santé, du 7 avril 2006.
 
 Section 3 Voies de communication
 Art. 12 Autorités compétentes
 1 Le service est compétent pour l'application de l'OPAM aux voies de communication. (10)
-2 Sont réservées les compétences du département de l’environnement, des transports et de l’agriculture (13), s’agissant des mesures ordonnées dans le cadre de ses attributions, soit
+2 Sont réservées les compétences du département de l’environnement, des transports et de l’agriculture (14), s’agissant des mesures ordonnées dans le cadre de ses attributions, soit
 notamment les mesures de limitation de la circulation, les autorisations spéciales pour certains véhicules et les expertises des véhicules et des bateaux.
 Art. 13 Attributions
 Le service est chargé : (10)
@@ -187,23 +187,78 @@ d) sur demande, de fournir à la population les renseignements disponibles (art.
 e) elle est également compétente pour lutter contre les organismes nuisibles pour l’environnement et d’en informer l’Office fédéral de l’environnement (art. 32, al. 1 et 2, ODE). (3)
 2 La direction générale de l’agriculture (7) fournit son préavis aux autorités fédérales compétentes :
 a) lors des demandes d’autorisation de dissémination expérimentales (art. 14 et 18, al. 4, lettre c, ODE);
+
 b) lors de l’octroi des autorisations de dissémination expérimentales (art. 19, al. 1, ODE).
 
-Chapitre V Instruction, émoluments et exécution forcée
+Chapitre V(13) Conseillers à la sécurité pour le transport de marchandises dangereuses par route
+Art. 18A(13) Autorité compétente
+Le service est chargé de rendre les décisions et d'effectuer les contrôles dans les entreprises en application de l'OCS.
+
+Chapitre VI(13) Formulaire d'auto-évaluation
+Art. 18B(13) Formulaire d'auto-évaluation
+1 Quiconque détient ou exploite une entreprise est tenu, en cas de projet de construction d'une installation soumis à la loi sur les constructions et les installations diverses, du 14 avril
+1988, de remplir un formulaire d'auto‑évaluation lui permettant d'établir si son projet a des répercussions en matière de protection contre les accidents majeurs et les organismes
+dangereux pour l'environnement.
+2 La liste des secteurs d'activités et des installations concernés par des répercussions potentielles en matière de protection contre les accidents majeurs et les organismes dangereux
+pour l'environnement est établie par le service.
+3 Le formulaire d'auto-évaluation est joint par le requérant à sa demande d'autorisation de construire définitive ou accélérée. Le formulaire d'auto‑évaluation n'est pas requis dans le
+cadre d'une demande d'autorisation de construire préalable.
+4 Le département chargé des constructions requiert un préavis du service au sens de l'article 3, alinéa 3, de la loi sur les constructions et les installations diverses, du 14 avril 1988,
+avant de statuer sur la demande d'autorisation de construire.
+
+Chapitre VII(13) Instruction, émoluments et exécution forcée
 Art. 19 Recours à des experts
 1 Lorsque l’autorité le juge nécessaire, elle peut mandater des experts externes, aux frais du détenteur, pour la constitution de dossiers ou l’élaboration de propositions.
 2 La nécessité est notamment établie dans les cas suivants :
 a) risque imminent;
 b) dossiers incomplets ou ne répondant pas à la demande de l’autorité, après avertissement.
-Art. 20(10) Emoluments
-Le règlement sur la protection de l'environnement des entreprises, du 7 décembre 2010, est applicable aux prestations relatives à la protection de l'environnement des entreprises
-fournies en vertu du présent règlement.
+Art. 20(13) Emoluments
+1 Les visites de contrôle et les enquêtes subséquentes donnent lieu à la perception d'un émolument selon le tarif horaire, lorsque la prestation du service dépasse une demi-journée de
+travail.
+2 Le service peut renoncer à la perception de l'émolument dans le cas de contrôles d'installations ou de chantiers conformes.
+3 Les prestations énumérées à l'article 20D qui dépassent une heure donnent lieu à la perception d'un émolument selon le tarif horaire.
+Art. 20A(13) Tarif horaire
+Les tarifs horaires sont les suivants :
+a) intervention du directeur du service
+
+135 F
+
+b) intervention d'un adjoint scientifique ou d'un chef de secteur 115 F
+c) intervention d'un inspecteur
+
+95 F
+
+d) intervention d'un secrétaire ou d'un technicien
+
+80 F
+
+Art. 20B(13) Décisions
+1 Le montant des émoluments relatifs aux décisions est le suivant :
+a) pour l'examen d'un rapport succinct en matière de protection contre les accidents majeurs, selon la complexité du dossier
+
+de 600 à 1 500 F
+
+b) pour l'examen d'une étude de risques en matière de protection contre les accidents majeurs, selon la complexité du dossier de 1 000 à 3 000 F
+c) pour l'examen d'un rapport en cas d'accident majeur, selon la complexité du dossier
+
+de 600 à 1 500 F
+
+2 Un émolument complémentaire de 200 à 500 F peut être perçu lorsque l'instruction d'un dossier entraîne des frais particuliers, tels que visites supplémentaires et examens
+complémentaires.
+Art. 20C(13) Reproduction de documents
+Les émoluments dus au titre de la reproduction de documents sont régis par le règlement sur les émoluments de l'administration cantonale, du 15 septembre 1975.
+Art. 20D(13) Prestations gratuites
+Les prestations suivantes sont gratuites pour autant que la prestation du service ne dépasse pas une heure :
+a) les renseignements donnés oralement;
+b) la consultation de documents du service;
+c) les conseils aux entreprises et aux particuliers;
+d) la fourniture d'un renseignement issu du cadastre des risques.
 Art. 21 Mesures provisionnelles, exécution forcée et sanctions
 1 Si les contrôles révèlent des situations illicites, les autorités compétentes arrêtent les mesures nécessaires en impartissant des délais appropriés.
 2 Si, dans le délai imparti, le détenteur n’applique pas, après avertissement, les mesures qui lui sont imposées, celles-ci seront appliquées d’office et à ses frais.
 3 Par ailleurs, les autorités précitées dénoncent les infractions qu’elles constatent et infligent les amendes qui relèvent de leur compétence.
 
-Chapitre VI Dispositions finales et transitoires
+Chapitre VIII(13) Dispositions finales et transitoires
 Art. 22 Clause abrogatoire
 Les chapitres IV (article 7) et VII (articles 20 à 25) du règlement d’application transitoire de la loi fédérale sur la protection de l’environnement, du 1 er juillet 1987, sont abrogés.
 Art. 23 Entrée en vigueur
@@ -252,10 +307,14 @@ vigueur
 
 03.09.2012
 04.03.2013
-15.05.2014
+04.12.2013
 
 03.09.2012
 04.03.2013
+01.06.2014
+
+15.05.2014
+
 15.05.2014
 
 Modifications :
@@ -274,4 +333,6 @@ a. : 4/1g (d. : 4/1h >> 4/1g),
 13/l (d. : 13/m-n >> 13/l-m)
 11. n.t. : rectification selon 7C/1, B 2 05 (4/1f, 8/m, 12/2, 14/1)
 12. n.t. : rectification selon 7C/1, B 2 05 (4/1a)
-13. n.t. : rectification selon 7C/1, B 2 05 (12/2)
+13. n. : (d. : 6°-8°cons. >> 7°-9°cons.) 6°cons., 8/n, ( d. : chap. V-VI >> chap. VII-VIII) chap. V, 18A, chap. VI, 18B, 20A, 20B, 20C, 20D;
+n.t. : 4/1c, 9/b, 11, 20
+14. n.t. : rectification selon 7C/1, B 2 05 (12/2)
