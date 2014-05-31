@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 2 20.03"
 title: "Règlement relatif à la caisse cantonale genevoise de chômage"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/180007/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/180008/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31892"
 format: "pdf"
 ---
@@ -66,9 +66,9 @@ Art. 7 Représentation
 1 En matière financière, la caisse est engagée valablement par la signature collective de 2 membres de la direction.
 2 Pour la signature des décisions individuelles et la gestion courante des dossiers, d'autres membres du personnel désignés par le directeur peuvent également engager la caisse par
 délégation de compétence conformément à l'article 6, alinéa 3.
-Art. 8 Contrôle interne
-La caisse met en place un système de contrôle interne adapté à ses missions et à sa structure dans le respect des articles 1 et 2 de la loi sur la surveillance de la gestion administrative
-et financière et l'évaluation des politiques publiques, du 19 janvier 1995.
+Art. 8 (2) Contrôle interne
+La caisse met en place un système de contrôle interne adapté à ses missions et à sa structure dans le respect des articles 50 et 51 de la loi sur la gestion administrative et financière de
+l'Etat, du 4 octobre 2013.
 
 Chapitre III Contrôle et responsabilité
 Art. 9 Contrôle
@@ -100,8 +100,11 @@ Entrée en vigueur
 01.01.2012
 
 15.05.2014
+28.05.2014
 
 15.05.2014
+01.06.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1/2, 3/2, 6/3)
+2. n.t. : 8
