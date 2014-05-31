@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 lang: "fr"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/174689/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/174691/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31350"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ n’attribue cette compétence au bureau ou à une commission du Grand Conseil; 
 q) exercer le droit d’initiative cantonal; (47)
 r) se prononcer sur les demandes de levée d'immunité; revêtant un caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal
 fédéral, les décisions en matière de levée d’immunité ne sont pas sujettes à recours cantonal;(83)
-s) saisir la Cour des comptes. Cette compétence peut également être exercée par la commission des finances ou la commission de contrôle de gestion. (58)
+s) saisir la Cour des comptes. Cette compétence est exercée par la commission des finances ou la commission de contrôle de gestion. (111)
 Art. 3 (105) Modes d’initiatives
 Les députés titulaires exercent leur droit d’initiative en présentant :
 a) un projet de loi;
@@ -1370,16 +1370,12 @@ c) la gestion et l’activité des organismes publics ou privés subventionnés 
 d) le respect des conditions de dotation faites par l’Etat.
 3 La Banque cantonale de Genève, les communes et les institutions qui en dépendent ne sont pas soumises à l’alinéa 2.
 4 La commission contrôle la réforme de l’Etat.
-5 Elle est en outre saisie de l’intégralité :
-a) des rapports de l’inspection cantonale des finances;
-b) des rapports d’audit;
-c) des rapports de la commission externe d’évaluation des politiques publiques; (53)
-d) des rapports de la Cour des comptes. (58)
+5 Les rapports des organes ou entités de contrôle et de surveillance de l’Etat, qu’ils soient internes ou externes, ainsi que les rapports ponctuels en matière de surveillance de l’Etat lui
+sont transmis.(111)
 6 Par ailleurs, la commission examine les objets que le Grand Conseil décide de lui renvoyer, touchant notamment le domaine de la gestion publique.
-7 La commission peut, en vertu de l’article 24 de la loi sur la surveillance de la gestion administrative et financière et l’évaluation des politiques publiques, du 19 janvier 1995, procéder
-à toutes interventions utiles. Dans la mesure où elle le juge nécessaire pour accomplir sa tâche, elle a le droit de demander directement les renseignements et documents qu’elle juge
-utiles aux services et entités qu’elle est chargée de surveiller, sans que le secret de fonction ne lui soit opposable. Peuvent refuser de répondre les personnes dont le secret est protégé
-par la législation fédérale, à moins que le bénéficiaire du secret ne consente à la révélation. (58)
+7 La commission peut procéder à toutes interventions utiles. Dans la mesure où elle le juge nécessaire pour accomplir sa tâche, elle a le droit de demander directement les
+renseignements et documents qu’elle juge utiles aux services et entités qu’elle est chargée de surveiller sans que le secret de fonction ne lui soit opposable. Peuvent refuser de
+répondre les personnes dont le secret est protégé par la législation fédérale, à moins que le bénéficiaire du secret ne consente à la révélation. (111)
 8 La commission de contrôle de gestion a seule qualité pour adresser au Grand Conseil des rapports et des recommandations destinés au Conseil d’Etat. Elle ne peut casser ou
 modifier directement les prescriptions ou décisions des autorités, des services et des entités soumises à son contrôle.(45)
 9 Il est procédé aux auditions ou à des investigations sur place à huis clos. Les débats de la commission ont lieu hors la présence de tierces personnes, sauf le secrétaire de la
@@ -1399,10 +1395,10 @@ Art. 201C(31) Rapport annuel
 2 Le rapport approuvé par le Grand Conseil est mis à la disposition du public.
 
 Section 4B (72)
-
 [Art. 201D, 201E] (72)
 
 Section 5 Commission fiscale
+
 Art. 202 Composition et attributions
 1 Dès le début de la législature, le Grand Conseil nomme une commission fiscale composée de 15 membres.
 2 Cette commission examine les objets que le Grand Conseil décide de lui renvoyer, touchant le domaine de la fiscalité.
@@ -1481,10 +1477,10 @@ Art. 212 (64) Composition et attributions
 compétente dans les domaines touchant la police et la sécurité des personnes et des biens.
 
 Section 8(19)
-
 [Art. 213, 214, 215] (19)
 
 Section 9 Commission législative
+
 Art. 216 Composition et attributions
 1 Dès le début de la législature, le Grand Conseil nomme une commission législative composée de 9 membres.
 2 Cette commission peut être chargée de vérifier la constitutionnalité d’un projet, de le faire concorder et de le coordonner avec la législation existante, de rectifier sa rédaction, d’en
@@ -1560,11 +1556,11 @@ opter entre son mandat de député ou de député suppléant et sa fonction inco
 6 Si le député ou le député suppléant ne s’exécute pas, le Grand Conseil le déclare d’office démissionnaire.
 
 Section 17 Commission des visiteurs officiels du Grand Conseil
-
 Art. 225 Composition
 1 Dès le début de la législature, le Grand Conseil nomme une commission des visiteurs officiels du Grand Conseil de 9 membres. (34)
 2 Si aucun membre de la commission ne fait partie du bureau du Grand Conseil, celui-ci peut se faire représenter par l’un de ses membres, avec voix consultative, aux réunions de la
 commission. (34)
+
 3 Deux représentants du secrétariat général du Grand Conseil assurent le secrétariat de la commission. (76)
 Art. 226 Organisation
 La commission se réunit dans un délai de 30 jours à compter de la date de sa constitution ou de son renouvellement et désigne un président, un vice-président et un rapporteur.
@@ -1648,7 +1644,6 @@ b) la commission peut prendre position ou y renoncer dans un délai suffisant fi
 intercantonale ou du traité;
 c) la commission est informée par le Conseil d'Etat de la suite donnée à ses observations au plus tard lors de la signature de la convention. La commission peut toutefois
 demander au Conseil d'Etat que cette information lui soit communiquée avant la clôture de ses travaux, et formuler le cas échéant de nouvelles propositions;
-
 d) en cas d'urgence, le Conseil d'Etat consulte la présidence de la commission qui en informe la commission;
 e) en cas d'impossibilité pour la commission d'assumer les tâches prévues au présent article, le bureau y supplée. (69)
 6 La commission est régulièrement informée par le Conseil d’Etat des développements dans le domaine de la coopération transfrontalière, en particulier en ce qui concerne les
@@ -1730,11 +1725,11 @@ Art. 230J(37) Détermination du Grand Conseil
 3 A défaut de décision contraire, la commission d’enquête parlementaire est réputée dissoute dès le vote du Grand Conseil sur son rapport.
 
 Titre V Dispositions finales et transitoires
-
 Art. 231 Difficultés d’application
 Les difficultés auxquelles peut donner lieu l’application du présent règlement sont tranchées par le bureau qui, s’il le juge opportun, consulte la commission législative.
 Art. 232 Mode de révision
 Toute proposition ayant pour objet de modifier le présent règlement doit, si elle est prise en considération, être renvoyée à une commission.
+
 Art. 233 Clause abrogatoire
 La loi portant règlement du Grand Conseil de la République et canton de Genève, du 9 octobre 1969, est abrogée.
 Art. 234 (79) Dispositions transitoires(104)
@@ -1977,6 +1972,7 @@ a. : 95/1a ch. 9 lettre h, 143/a 3°, 162
 n.t. : 2/l
 110. n.t. : 2/h, 2/i, 66/b, 67/c, 173, 173A, 201, 223/2, 223/3;
 a. : 67/d, 95/1a ch. 16, 128, 129
+111. n.t. : 2/s, 201A/5, 201A/7
 
 14.06.2007 28.08.2007
 
@@ -2025,3 +2021,4 @@ a. : 67/d, 95/1a ch. 16, 128, 129
 20.09.2013 20.09.2013
 20.09.2013 16.11.2013
 04.10.2013 01.01.2014
+13.03.2014 01.06.2014
