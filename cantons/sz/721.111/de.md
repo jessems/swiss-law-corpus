@@ -3,29 +3,29 @@ jurisdiction: "SZ"
 number: "721.111"
 title: "Verordnung über Abgeltungen und Bewirtschaftungsbeiträge"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/85004/de"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/85007/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17228"
 format: "pdf"
 ---
 
 721.111
-Verordnung über Abgeltungen und Bewirtschaftungsbeiträge
+Verordnung
+über
+Abgeltungen
+(Abgeltungsverordnung) 1 2
 
-1 2
+und
+
+Bewirtschaftungsbeiträge
 
 (Vom 9. Dezember 1992)
 
 Der Regierungsrat des Kantons Schwyz, 3
-gestützt auf § 23 Abs. 2 des Gesetzes vom 24. September 1992 über den Biotop- und Artenschutz sowie den ökologischen Ausgleich 4 und der Verordnung
-vom 4. April 2001 über die regionale Förderung der Qualität und der Vernetzung
-von
-ökologischen
-Ausgleichsflächen
-in
-der
-Landwirtschaft
-(ÖkoQualitätsverordnung, ÖQV), 5
+gestützt auf § 23 Abs. 2 des Gesetzes über den Biotop- und Artenschutz sowie
+den ökologischen Ausgleich vom 24. September 1992 (Biotopschutzgesetz) 4
+und die Verordnung über die Direktzahlungen an die Landwirtschaft vom
+23. Oktober 2013 (Direktzahlungsverordnung, DZV) 5,
 
 beschliesst:
 I. Abgeltungen
@@ -65,20 +65,19 @@ Für Flächen, die nicht bewirtschaftet werden müssen, werden keine Bewirtschaf
 
 Beitragssystem
 
-Die Bewirtschaftungs- und Pflegebeiträge werden zusätzlich zu den Ökobeiträgen nach der DZV und zu den Vernetzungsbeiträgen nach ÖQV ausgerichtet. Die
-Qualitätsbeiträge nach ÖQV werden angerechnet.
+Die Bewirtschaftungs- und Pflegebeiträge werden zusätzlich zu den Biodiversitätsbeiträgen nach DZV ausgerichtet.
 2
 Bei angeordnetem, periodischem Schnittverzicht wird die Ertragseinbusse im
 Verzichtsjahr abgegolten und für die zusätzliche Erschwernis im Folgejahr ein
+erhöhter Bewirtschaftungsbeitrag ausgerichtet. Der Auszahlungsmodus wird in
+den Bewirtschaftungsverträgen festgelegt.
 1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 1
 
 721.111
-erhöhter Bewirtschaftungsbeitrag ausgerichtet. Der Auszahlungsmodus wird in
-den Bewirtschaftungsverträgen festgelegt.
 § 4 10
 
 Beitragsberechnung für Streue- und Trockenstandorte
@@ -89,68 +88,70 @@ sich wie folgt (Fr./Are/Jahr):
 1
 
 1. Grundbeiträge
-a) Mähnutzung (ohne Weide)
-b) Weidenutzung
-c) Zuschlag (nur bei Mähnutzung)
+a)
+b)
+c)
+d)
+e)
+
+Mähnutzung (ohne Weide)
+Weidenutzung
+Zuschlag Extensivwiese
+Zuschlag Streufläche
+Zuschlag Extensivweide
 
 Ackerbauzone;
 Übergangszonen
 
-1.-5.-15.--
-
 Hügel- Bergzone Bergzone Sömmerungszone
 1 und 2 3 und 4 gebiet
 
-2.-5.-12.--
+-.--.--.--.--.--.-15.-- 12.-7.-20.-- 17.-- 12.-4.50 4.50 4.50
 
-3.-5.-7.--
+-.--.-5.50
+9.50
+4.50
 
-9.-3.-4.50
-
-10.-5.--.--
+10.-3.50
+-.--.--.--
 
 2. Bonusbeiträge für naturschützerische Zusatzleistungen
 a) Mahd mit Balkenmäher
 1.-b) Mahd mit Sense
-2.-c) Alternierendes Stehenlassen auf 10-20% der Fläche oder
+3.-c) Alternierendes Stehenlassen auf 10–20% der Fläche oder
 gestaffelter Schnitt gemäss Vertrag
 1.-d) Zusätzliche Mahd gemäss Vertrag (Problempflanzenbekämpfung)
 5.-e) Pflegeschnitt auf beweideten Flächen, mit selektivem Stehenlassen
 von Einzelsträuchern und Einzelbäumen gemäss Vertrag
 3.-f) Spätere Schnittzeitpunkte als gemäss DZV: mindestens 2 Wochen
 1.-mindestens 4 Wochen
-2.-g) Erstellung und Unterhalt von Abzäunungen
+4.-g) Erstellung und Unterhalt von Abzäunungen
 Richtpreise im Anhang
 
 3. Bonusbeiträge für Bewirtschaftungserschwernisse
-a) Naturräumliche Erschwernisse (Verbuschung, Nässe, Hindernisse,
-Steine, Unebenheiten):
+a) Naturräumliche Erschwernisse (Einzelsträucher, Bäume, Steine/Felsbrocken,
+Nässe, erschwerende Kleintopografie):
 leichte
-mittlere
-grosse
-sehr grosse
-b) Maschinelle Erschliessung (Zufahrt mit Transporter):
-eingeschränkt
-teilweise nicht möglich
-nicht möglich
-
 -.50
-1.-2.-5.-1.-2.-5.--
-
-Der Zuschlag gemäss Abs. 1 Ziff. 1 Bst. c wird für Flächen ausserhalb der
-landwirtschaftlichen Nutzfläche ausbezahlt, bei denen kein Anspruch auf Ökobeiträge nach DZV besteht.
+mittlere
+1.-grosse
+2.-sehr grosse
+5.-b) Maschinelle Erschliessung (Zufahrt mit Transporter):
+eingeschränkt
+1.-teilweise nicht möglich
+2.-nicht möglich
+5.-Die Zuschläge gemäss Abs. 1 Ziff. 1 Bst. c, d und e werden für Flächen ausbezahlt, bei denen kein Anspruch auf Biodiversitätsbeiträge nach DZV besteht.
 3
-Als Voraussetzung für den Grundbeitrag muss mindestens eine der folgenden
-naturschützerischen Zusatzleistungen vereinbart werden (ohne Anrechnung als
-Bonusbeitrag):
+Als Voraussetzung für den Bewirtschaftungsbeitrag muss mindestens eine der
+folgenden naturschützerischen Zusatzleistungen vereinbart werden (ohne Anrechnung als Bonusbeitrag):
 a) meldepflichtiger, schutzzielgemässer Grabenunterhalt bei Feuchtstandorten;
 b) ganzjähriges Weideverbot auf Trockenstandorten;
+c) Mahd mit Balkenmäher oder mit Sense;
 2
 
 2
 
 721.111
-c) Mahd mit Balkenmäher oder mit Sense;
 d) alternierendes Stehenlassen auf 10-20% der Fläche;
 e) gestaffelter Schnitt gemäss Vertrag oder späterer Schnitt als gemäss DZV.
 § 5 11
@@ -206,18 +207,21 @@ Die Höhe und Berechnung der Bewirtschaftungsbeiträge sind Gegenstand von
 verwaltungsrechtlichen Verträgen zwischen der Grundeigentümerin oder dem
 Grundeigentümer und der Bewirtschafterin oder dem Bewirtschafter einerseits
 sowie dem zuständigen Departement andererseits.
-§ 8 14
-SRSZ 1.2.2014
 
-Auszahlung
+SRSZ 1.1.2015
+
 3
 
 721.111
+§ 8 14
+
+Auszahlung
+
 Die Abgeltungen und Bewirtschaftungsbeiträge werden jährlich Ende Dezember
 ausbezahlt. Die Auszahlung erfolgt direkt an die Beitragsberechtigten.
 2
-Die Auszahlung erfolgt gleichzeitig mit den Ökobeiträgen nach DZV und den
-Beiträgen nach ÖQV. Sie erfolgt auf Anweisung des zuständigen Departements.
+Die Auszahlung erfolgt gleichzeitig mit den Beiträgen nach DZV. Sie erfolgt auf
+Anweisung des zuständigen Departements.
 1
 
 §9
@@ -234,15 +238,17 @@ Zu Unrecht bezogene Abgeltungen und Beiträge sind zurückzuerstatten.
 
 Kommunale Abgeltungen und Bewirtschaftungsbeiträge
 
-Die Regelungen dieser Verordnung gelten nach § 19 des Gesetzes über den
-Biotopschutz und den ökologischen Ausgleich 16 auch für Abgeltungen und Bewirtschaftungsbeiträge der Gemeinden.
+1
+Die Regelungen dieser Verordnung gelten nach § 19 des Biotopschutzgesetzes
+auch für Abgeltungen und Bewirtschaftungsbeiträge der Gemeinden.
 2
 Die kantonale Fachstelle für den Naturschutz kann auf Antrag der Gemeinde
 die jährlichen Auszahlungen durchführen. Sie veranlasst gestützt auf die Vereinbarungen der Gemeinde die Auszahlungen an die Bewirtschafterinnen und Bewirtschafter, rechnet die Bundessubventionen ab und stellt der Gemeinde die
 Nettobeiträge gesamthaft in Rechnung.
-1
+3
+Für die Administration der kommunalen Beitragszahlungen durch die Fachstelle Naturschutz gemäss § 11 Abs. 2 wird den Gemeinden ein Administrationszuschlag von 5% der an die Bewirtschaftenden geleisteten Abgeltungen und Bewirtschaftungsbeiträge in Rechnung gestellt.
 
-§ 11a 17
+§ 11a 16
 
 Bundesbeiträge an Gemeinden und Dritte
 
@@ -251,26 +257,27 @@ Bundesbeiträge an die kantonale Fachstelle Naturschutz zu richten.
 2
 Die jährlich wiederkehrenden Bundesbeiträge an die Pflege und Bewirtschaftung der kommunalen Schutzobjekte werden in der Programmvereinbarung zwischen Bund und Kanton festgelegt. Sie werden nach Massgabe der beitragspflichtigen Vertragsflächen anteilsmässig an die Gemeinden weitergeleitet.
 3
-Die Bundesbeiträge für ausserordentliche, durch Gemeinden oder Dritte ausgeführte Schutz- und Pflegemassnahmen nach § 17 des Gesetzes über den Biotopschutz und den ökologischen Ausgleich 18 werden in der Programmvereinbarung zwischen Bund und Kanton festgelegt. Sie werden vollumfänglich an die
-betreffende Gemeinde oder an die betreffende Organisation oder Privatperson
-weitergeleitet.
+Die Bundesbeiträge für ausserordentliche, durch Gemeinden oder Dritte ausgeführte Schutz- und Pflegemassnahmen nach § 17 des Biotopschutzgesetzes
+werden in der Programmvereinbarung zwischen Bund und Kanton festgelegt. Sie
+werden vollumfänglich an die betreffende Gemeinde oder an die betreffende
+Organisation oder Privatperson weitergeleitet.
 1
 
-IV. Übergangs- und Schlussbestimmungen
-§ 12 19
-
-Erstmalige Anwendung
-
-Die neuen Ansätze nach §§ 4f. gelten erstmals ab dem Bewirtschaftungsjahr
-2009.
 4
 
 721.111
-§ 13
+IV. Übergangs- und Schlussbestimmungen
+§ 12 17
+
+Erstmalige Anwendung
+
+Die neuen Ansätze nach §§ 4 f. gelten erstmals ab dem Bewirtschaftungsjahr
+2014.
+§ 13 18
 
 Verfahren
 
-Auf das Verfahren finden die Vorschriften des Verwaltungsrechtspflegegesetzes
+Auf das Verfahren finden die Vorschriften des Verwaltungsrechtspflegegesetzes 19
 Anwendung.
 § 14 20
 
@@ -321,14 +328,6 @@ Wiesen extensiv
 Streuflächen
 Streuflächen
 Nutzungsverzicht
-Wiesen extensiv
-Streuflächen
-Wiesen extensiv
-Streuflächen
-Streuflächen
-Nutzungsverzicht
-Wiesen extensiv
-Streuflächen
 
 Wiesen intensiv
 Wiesen wenig intensiv
@@ -340,38 +339,46 @@ Wiesen extensiv
 Streuflächen
 Wiesen intensiv
 Wiesen wenig intensiv
-
-Bergzonen
-3 und 4
-
 Wiesen extensiv
 Streuflächen
-Wiesen intensiv
-Wiesen wenig intensiv
 
-Sömmerungsgebiet
-SRSZ 1.2.2014
-
-Wiesen extensiv
-Streuflächen
-Wiesen intensiv
+SRSZ 1.1.2015
 
 Ertragseinbusse
 Fr./Are/Jahr
 
-28.-36.-24.-32.-10.-18.-7.-4.-25.-36.-12.-23.-10.-3.-21.-30.-9.-18.-8.-2.-17.-24.-5
+28.-36.-24.-32.-10.-18.-7.-4.-25.-36.-12.-23.-10.-3.-5
 
 721.111
+Bergzonen
+3 und 4
+
+Wiesen intensiv
+Wiesen wenig intensiv
+
+Sömmerungsgebiet
+
+Wiesen extensiv
+Streuflächen
+Wiesen intensiv
 Wiesen wenig intensiv
 Wiesen extensiv
 Streuflächen
 
+Wiesen extensiv
+Streuflächen
+Wiesen extensiv
+Streuflächen
+Streuflächen
+Nutzungsverzicht
+Wiesen extensiv
+Streuflächen
 Wiesen extensiv
 Streuflächen
 Streuflächen
 Nutzungsverzicht
 
-7.-14.-3.-2.--
+21.-30.-9.-18.-8.-2.-17.-24.-7.-14.-3.-2.--
 
 II. Richtpreise für die Entschädigung naturschützerisch bedingter Abzäunungen
 Art der Abzäunung
@@ -429,63 +436,73 @@ Fr./m’/Jahr
 
 1
 
-GS 18-294 mit Änderungen vom 22. Februar 2000 (GS 19-557), vom 4. Juni 2002 (GS 20226), vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159d), vom 17. Juni 2008 (GS 2222ae), vom 30. Juni 2009 (GS 22-70) und vom 17. Dezember 2013 (RRB Anpassung an neue
-Kantonsverfassung, GS 23-97).
+GS 18-294 mit Änderungen vom 22. Februar 2000 (GS 19-557), vom 4. Juni 2002 (GS 20226), vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159d), vom 17. Juni 2008 (GS 2222ae), vom 30. Juni 2009 (GS 22-70), vom 17. Dezember 2013 (RRB Anpassung an neue
+Kantonsverfassung, GS 23-97) und vom 13. Mai 2014 (GS 24-6).
 2
-Erlasstitel in der Fassung vom 4. Juni 2002.
+Erlasstitel in der Fassung vom 13. Mai 2014.
 3
-Ingress in der Fassung vom 30. Juni 2009.
+Ingress in der Fassung vom 13. Mai 2014.
 4
 SRSZ 721.110.
 5
-SR 910.14.
+SR 910.13.
 6
-Abs. 1 in der Fassung vom 30. Juni 2009.
-7
 
+Abs. 1 in der Fassung vom 30. Juni 2009.
 Abs. 1 und 2 (neu) in der Fassung vom 30. Juni 2009. Bisherige Abs. 2 und 3 werden zu Abs. 3
 und 4.
 8
 Verordnung vom 7. Dezember 1998 über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV), SR 910.13.
 9
-Überschrift und Abs. 1 in der Fassung vom und Abs. 2 aufgehoben am 30. Juni 2009. Bisheriger Abs. 3 wird zu Abs. 2.
+Überschrift in der Fassung vom und Abs. 2 aufgehoben am 30. Juni 2009, bisheriger Abs. 3
+wird zu Abs. 2; Abs. 1 in der Fassung vom 13. Mai 2014.
 10
-Fassung vom 30. Juni 2009.
+Fassung vom 13. Mai 2014.
 11
+Fassung vom 30. Juni 2009.
+7
 
-Fassung vom 30. Juni 2009.
-Fassung vom 30. Juni 2009.
-13
-Fassung vom 30. Juni 2009.
-14
-Fassung vom 30. Juni 2009.
-15
-Abs. 2 in der Fassung vom 30. Juni 2009; Abs. 1 in der Fassung vom 17. Dezember 2013.
-16
-SRSZ 721.110.
-17
-Neu eingefügt am 11. Dezember 2007; Abs. 3 in der Fassung vom 17. Dezember 2013.
-18
-SRSZ 721.110.
-19
-Fassung vom 30. Juni 2009; Abs. 2 wird aufgehoben.
-20
-Fassung vom 17. Juni 2008.
-21
-In Kraft getreten am 18. Dezember 1992; Änderungen vom 22. Februar 2000 am 3. März
-2000 (Abl 2000 303), vom 4. Juni 2002 am 1. Januar 2002 (Abl 2002 956), vom 11. Dezember
 6
-12
 
 721.111
+12
+13
+14
+
+Fassung vom 30. Juni 2009.
+Fassung vom 30. Juni 2009.
+Abs. 1 in der Fassung vom 30. Juni 2009; Abs. 2 in der Fassung vom 13. Mai 2014.
+
+15
+
+Abs. 2 in der Fassung vom 30. Juni 2009; Abs. 1 in der Fassung vom und Abs. 3 neu eingefügt
+am 13. Mai 2014.
+16
+Neu eingefügt am 11. Dezember 2007; Abs. 3 in der Fassung vom 13. Mai 2014.
+17
+Fassung vom 13. Mai 2014; Abs. 2 aufgehoben am 30. Juni 2009.
+18
+
+Fassung vom 13. Mai 2014.
+SRSZ 234.110.
+20
+Fassung vom 17. Juni 2008.
+19
+
+21
+
+In Kraft getreten am 18. Dezember 1992; Änderungen vom 22. Februar 2000 am 3. März
+2000 (Abl 2000 303), vom 4. Juni 2002 am 1. Januar 2002 (Abl 2002 956), vom 11. Dezember
 2007 am 1. Januar 2008 (Abl 2007 2402), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008
-1339), vom 30. Juni 2009 am 1. Juli 2009 (Abl 2009 1471) und vom 17. Dezember 2013 am
-1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+1339), vom 30. Juni 2009 am 1. Juli 2009 (Abl 2009 1471), vom 17. Dezember 2013 am 1.
+Januar 2014 (Abl 2013 2974) und vom 13. Mai 2014 am 1. Juni 2014 (Abl 2014 1193) in Kraft
+getreten.
 22
 GS 17-550.
 23
+
 Neu eingefügt am 30. Juni 2009.
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 7
