@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05.01"
 title: "Règlement d'application de la loi sur la formation professionnelle"
 lang: "fr"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/173018/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/173019/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31196"
 format: "pdf"
 ---
@@ -521,9 +521,9 @@ Art. 65 Commission et experts
 
 Art. 66 Indemnités
 Les personnes participant aux séances du conseil et des commissions convoquées par le secrétariat reçoivent une indemnité dont le montant est fixé par le Conseil d’Etat.
-Art. 67(1) Organe de contrôle de la comptabilité de la fondation
-Sous réserve de la compétence de l’inspection cantonale des finances, le contrôle de la comptabilité de la fondation est soumis à une société fiduciaire agréée par la Chambre des
-experts comptables, conformément à l’article 12 des statuts de la fondation.
+Art. 67(9) Organe de contrôle de la comptabilité de la fondation
+Sous réserve de la compétence du service d'audit interne de l'Etat de Genève, le contrôle de la comptabilité de la fondation est soumis à une société fiduciaire agréée par la Chambre
+des experts comptables, conformément à l’article 12 des statuts de la fondation.
 
 Section 3 Présentation des requêtes et versement des contributions
 Art. 68 Requêtes des entreprises privées
@@ -765,3 +765,5 @@ n.t. : 16, 17/2, 18, 25/3, 28/1, 31, 39, 52/3, chap. II du titre X, 93
 04.03.2013 04.03.2013
 8. n.t. : Remplacement de « office de la jeunesse » par « office de l'enfance et de la jeunesse » : 86C/2d
 24.04.2013 01.05.2013
+9. n.t. : 67
+28.05.2014 01.06.2014
