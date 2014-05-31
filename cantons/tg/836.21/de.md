@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "836.21"
 title: "Reglement der Familienausgleichskasse des Kantons Thurgau"
 lang: "de"
-version: "2004-06-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/836.21/versions/676/show_as_json"
+version: "2014-06-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/836.21/versions/2286/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17978"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement der Familienausgleichskasse des Kantons Thurgau
 
-vom 05.06.1961 (Stand 01.06.2004)
+vom 05.06.1961 (Stand 01.06.2014)
 
 ###### § 1 Bezeichnung der Kasse
 
@@ -21,7 +21,7 @@ vom 05.06.1961 (Stand 01.06.2004)
 
 ###### § 2 Geschäftsführung
 
-<sup>1</sup> Die Geschäftsordnung der Familienausgleichskasse des Kantons Thurgau (im folgenden «Kasse» genannt) wird auf Grund von Artikel 63, Absatz 4 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946[^1] der AHV-Ausgleichskasse des Kantons Thurgau übertragen.
+<sup>1</sup> Die Geschäftsordnung der Familienausgleichskasse des Kantons Thurgau (im folgenden «Kasse» genannt) wird auf Grund von Art. 63 Abs. 4 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946[^1] der AHV-Ausgleichskasse des Kantons Thurgau übertragen.
 
 <sup>2</sup> Die Kasse nimmt ihre Tätigkeit am 1. Juli 1961 auf. Sie hat ihre Verwaltungskosten der AHV-Ausgleichskasse zu vergüten.
 
@@ -29,12 +29,12 @@ vom 05.06.1961 (Stand 01.06.2004)
 
 ###### § 3 Aufsicht
 
-<sup>1</sup> Das Departement für Inneres und Volkswirtschaft führt die unmittelbare Aufsicht über die Organisation und Geschäftsführung der Kasse. Es unterbreitet dem Regierungsrat als oberste Aufsichtsbehörde Antrag über:
+<sup>1</sup> Das Departement für Finanzen und Soziales führt die unmittelbare Aufsicht über die Organisation und Geschäftsführung der Kasse. Es unterbreitet dem Regierungsrat als oberste Aufsichtsbehörde Antrag über: \*
 
 - 1. die Festsetzung der Beiträge der Arbeitgeber;
 - 2. die Festsetzung der Höhe der Zulagen;
 - 3. die Höhe der Vergütung an die AHV-Ausgleichskasse für die entstandenen Verwaltungskosten;
-- 4. die Vergütung an die Munizipalgemeinden für die Führung der Zweigstellen;
+- 4. die Vergütung an die Munizipalgemeinden[^2] für die Führung der Zweigstellen;
 - 5. die Genehmigung des Jahresberichts und der Jahresrechnung.
 
 ###### § 4 Kassenorgane
@@ -79,7 +79,7 @@ vom 05.06.1961 (Stand 01.06.2004)
 
 ###### § 7 Kosten der Zweigstellen
 
-<sup>1</sup> Die Kosten der Gemeindezweigstellen sind von den Munizipalgemeinden zu tragen. Die Kasse leistet ihnen einen Verwaltungskostenbeitrag, dessen Höhe vom Regierungsrat festgesetzt wird.
+<sup>1</sup> Die Kosten der Gemeindezweigstellen sind von den Munizipalgemeinden[^3] zu tragen. Die Kasse leistet ihnen einen Verwaltungskostenbeitrag, dessen Höhe vom Regierungsrat festgesetzt wird.
 
 ###### § 8 Revision
 
@@ -95,11 +95,11 @@ vom 05.06.1961 (Stand 01.06.2004)
 
 ###### § 11 Auszahlung
 
-<sup>1</sup> Die Auszahlung der Kinderzulagen direkt an den Zulagenberechtigten gemäss § 8, Absatz 3 der Vollzugsverordnung des Regierungsrates zum Gesetz über die Ausrichtung von Kinderzulagen vom 5. April 1961 erfolgt nur auf Grund einer Bescheinigung des Arbeitgebers über die Dauer der Beschäftigung. Der Arbeitnehmer hat die Bescheinigung selber zu beschaffen und der Kasse einzureichen.
+<sup>1</sup> Die Auszahlung der Kinderzulagen direkt an den Zulagenberechtigten gemäss § 8 Abs. 3 der Vollzugsverordnung des Regierungsrates zum Gesetz über die Ausrichtung von Kinderzulagen vom 5. April 1961 erfolgt nur auf Grund einer Bescheinigung des Arbeitgebers über die Dauer der Beschäftigung. Der Arbeitnehmer hat die Bescheinigung selber zu beschaffen und der Kasse einzureichen.
 
 ###### § 12 Inkrafttreten
 
-<sup>1</sup> Dieses Reglement tritt am 1. Juli 1961 in Kraft[^2]
+<sup>1</sup> Dieses Reglement tritt am 1. Juli 1961 in Kraft[^4]
 
 ABl. 23/1961
 
@@ -109,8 +109,11 @@ ABl. 23/1961
 |---|---|---|---|---|
 | Erlass | 05.06.1961 | 01.07.1961 | Erstfassung | ABl. 23/1961 |
 | § 2 Abs. 3 | 16.12.1986 | 01.01.1987 | eingefügt | 50/1986 |
+| § 3 Abs. 1 | 29.04.2014 | 01.06.2014 | geändert | 19/2014 |
 | § 4a | 09.12.2003 | 01.06.2004 | eingefügt | 50/2003 |
 | § 5 Abs. 1, 8. | 16.12.1986 | 01.01.1987 | eingefügt | 50/1986 |
 
 [^1]: SR 831.10
-[^2]: Vom RR erlassen.
+[^2]: Jetzt Politische Gemeinden.
+[^3]: Jetzt Politische Gemeinden.
+[^4]: Vom RR erlassen.
