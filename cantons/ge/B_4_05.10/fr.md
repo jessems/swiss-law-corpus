@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2014-05-07"
-source: "https://www.lexfind.ch/tolv/169791/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/169793/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -78,8 +78,7 @@ b) la direction générale des finances de l’Etat, qui comprend :
 1° la direction finance et comptabilité de l’Etat de Genève,
 2° la direction de la trésorerie générale de l’Etat de Genève,
 3° la direction du budget de l’Etat de Genève,
-4° la direction de la centrale commune d’achats,
-5° la direction générale des investissements;
+4° la direction de la centrale commune d’achats;
 c) la direction générale de l’administration fiscale cantonale, qui comprend :
 1° la direction des personnes morales, des titres et de l’immobilier,
 2° la direction des personnes physiques,
@@ -90,23 +89,22 @@ c) la direction générale de l’administration fiscale cantonale, qui comprend
 d) la direction générale de l’office du personnel de l’Etat, qui comprend :
 1° la direction administration et finances,
 2° la direction du développement des ressources humaines;
-e) l’office des bâtiments, qui comprend :
-1° la direction de la planification opérationnelle,
-2° la direction des constructions,
-3° la direction des rénovations,
-4° la direction de l’ingénierie et énergie,
-5° la direction de la gestion et valorisation,
-6° la direction administrative et support;
+e) la direction générale de l’office des bâtiments, qui comprend :
+1° la direction des constructions,
+2° la direction des rénovations,
+3° la direction de l’ingénierie et énergie,
+4° la direction de la gestion et valorisation,
+5° la direction administrative et support; (5)
 f) l’office des poursuites, qui comprend :
 1° la direction de la préexécution,
 2° la direction de l’exécution,
 3° la direction financière,
-4° la direction logistique;
+4° la direction du support juridique et de la logistique; (5)
 g) l’office des faillites, qui comprend :
 1° la direction de l’exécution forcée,
 2° la direction administration, finances et logistique.
-2 L’organisme suivant est rattaché administrativement au département, soit pour lui au secrétariat général :
-– l’inspection cantonale des finances.
+2 L'organisme suivant est rattaché administrativement au département, soit pour lui au secrétariat général :
+– le service d'audit interne de l'Etat de Genève. (5)
 3 Les organismes suivants sont placés sous la surveillance du département :
 a) l’autorité cantonale de surveillance des fondations et des institutions de prévoyance;
 b) les Rentes genevoises – Assurance pour la vieillesse;
@@ -183,8 +181,8 @@ a) le secrétariat général, qui comprend :
 6° la direction administrative,
 7° la cellule communication,
 8° le délégué aux violences domestiques,
-9° le service de la promotion économique, (3)
-10° le service du commerce; (3)
+9° le service de la promotion économique, (4)
+10° le service du commerce; (4)
 b) le corps de police, qui comprend :
 1° la gendarmerie,
 2° la police judiciaire,
@@ -202,12 +200,12 @@ c) l'office cantonal de la détention, qui comprend :
 3° la prison de Champ-Dollon,
 4° l'établissement fermé de La Brenaz,
 5° l'établissement fermé de Favra,
-6° l'établissement fermé de Curabilis, (1)
-7° l'établissement de Riant-Parc, (1)
-8° l'établissement de Villars, (1)
-9° l'établissement ouvert Le Vallon, (1)
-10° l'établissement ouvert de Montfleury, (1)
-11° le centre éducatif de détention et d'observation de la Clairière; (1)
+6° l'établissement fermé de Curabilis, (2)
+7° l'établissement de Riant-Parc, (2)
+8° l'établissement de Villars, (2)
+9° l'établissement ouvert Le Vallon, (2)
+10° l'établissement ouvert de Montfleury, (2)
+11° le centre éducatif de détention et d'observation de la Clairière; (2)
 d) l'office cantonal de la population et des migrations, qui comprend :
 1° le bureau de l’intégration des étrangers,
 2° le service Suisses,
@@ -224,8 +222,8 @@ f) l’office cantonal de l’inspection et des relations du travail, qui compre
 1° le service de la main-d’œuvre étrangère,
 2° le service de l’inspection du travail,
 3° le service du travail au noir,
-4° le registre du commerce;(3)
-g) (3)
+4° le registre du commerce;(4)
+g) (4)
 h) la direction générale des systèmes d’information, qui comprend :
 1° la direction des services aux clients,
 2° la direction des infrastructures,
@@ -299,14 +297,13 @@ c) la direction générale du génie civil, qui comprend :
 3° la direction de l'entretien des routes;
 d) la direction générale des véhicules, qui comprend :
 1° le service cantonal des véhicules,
-2° le service cantonal de la fourrière des véhicules; (2)
+2° le service cantonal de la fourrière des véhicules; (3)
 e) la direction générale de l’environnement, qui comprend :
-1° le service d’étude de l’impact sur l’environnement,
+1° le service de l'environnement et des risques majeurs, (1)
 2° le service de géologie, sols et déchets,
 3° le service de l’air, du bruit et des rayonnements non ionisants,
 4° le service de management environnemental,
-5° le service de l’environnement des entreprises,
-6° le service de toxicologie de l’environnement bâti;
+5° le service de toxicologie de l’environnement bâti; (1)
 f) la direction générale de l’eau, qui comprend :
 1° le service de la planification de l’eau,
 2° le service de l’écologie de l’eau,
@@ -404,18 +401,27 @@ Entrée en vigueur
 
 11.12.2013
 
+04.12.2013
+
+01.06.2014
+
 19.03.2014
 
 26.03.2014
 
 16.04.2014
 30.04.2014
+28.05.2014
 
 23.04.2014
 07.05.2014
+01.06.2014
 
 Modifications :
-1. n. : (d. : 5/1c 6°-10° >> 5/1c 7°-11°)
+1. n.t. : 7/1e 1°;
+a. : 7/1e 5° (d. : 7/1e 6° >> 7/1e 5°)
+2. n. : (d. : 5/1c 6°-10° >> 5/1c 7°-11°)
 5/1c 6°
-2. n.t. : 7/1d
-3. n. : 5/1a 9°, 5/1a 10°, 5/1f 4°; a. : 5/1g
+3. n.t. : 7/1d
+4. n. : 5/1a 9°, 5/1a 10°, 5/1f 4°; a. : 5/1g
+5. n.t. : 3/1e, 3/1f 4°, 3/2; a. : 3/1b 5°
