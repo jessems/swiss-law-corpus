@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 16"
 title: "Loi sur la surveillance des fondations de droit civil et des institutions de prévoyance"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/180013/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/180014/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31893"
 format: "pdf"
 ---
@@ -96,7 +96,7 @@ De par la loi
 a) de membre du Conseil d'Etat, de chancelier d'Etat ou de vice-chancelier d'Etat;
 b) de député au Grand Conseil;
 c) de magistrat du pouvoir judiciaire;
-d) de magistrat et de membre du personnel subordonné à la Cour des comptes et à l'inspection cantonale des finances;
+d) de magistrat et de membre du personnel subordonné à une entité de surveillance au sens de la loi sur la surveillance de l’Etat, du 13 mars 2014; (1)
 e) de membre d'un organe ou de la direction d'une entité soumise à la surveillance de l'autorité de surveillance.
 2 Si le cas d’incompatibilité survient en cours de mandat, la personne concernée perd de plein droit la qualité de membre du conseil avec effet au jour de la survenance du cas
 d’incompatibilité.
@@ -222,12 +222,10 @@ intégralement.
 
 Chapitre III Finances et comptabilité
 Art. 26 Gestion financière et contrôle interne
-1 Sous réserve de dispositions contraires du droit fédéral en matière de prévoyance professionnelle, l'autorité de surveillance est soumise aux lois suivantes et à leurs dispositions
-d'exécution :
-a) la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993;
-b) la loi sur la surveillance de la gestion administrative et financière et l'évaluation des politiques publiques, du 19 janvier 1995, pour ce qui concerne le système de contrôle
-interne;
-c) la loi instituant une Cour des comptes, du 10 juin 2005.
+1 Sous réserve de dispositions contraires du droit fédéral en matière de prévoyance professionnelle, l’autorité de surveillance est soumise aux lois suivantes et à leurs dispositions
+d’exécution :
+a) la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013;
+b) la loi sur la surveillance de l’Etat, du 13 mars 2014. (1)
 2 L'autorité de surveillance met en place un système de contrôle interne adapté à sa mission et à sa structure.
 3 Les excédents annuels sont affectés à une réserve qui sert à couvrir les éventuels déficits et autres charges exceptionnelles.
 Art. 27 Etats financiers
@@ -276,7 +274,6 @@ c) la surveillance par les autorités fédérales imposée par le droit fédéra
 Art. 35 Rapport annuel
 1 Le rapport annuel est soumis à l’approbation du Conseil d’Etat, qui en informe le Grand Conseil.
 2 Le Conseil d’Etat peut fixer des exigences de forme relatives à la présentation du rapport annuel.
-
 3 Le droit fédéral est réservé.
 
 Chapitre V Dispositions finales et transitoires
@@ -305,10 +302,17 @@ E 1 16
 
 L sur la surveillance des fondations de droit civil et des institutions de prévoyance
 
-Modification : néant
-
 Date d'adoption
-14.10.2011
 
 Entrée en vigueur
+
+14.10.2011
+
 01.01.2012
+
+13.03.2014
+
+01.06.2014
+
+Modifications :
+1. n.t. : 10/1d, 26/1
