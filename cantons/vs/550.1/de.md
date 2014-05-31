@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/96417/de"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/96419/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19018"
 format: "pdf"
 ---
@@ -323,6 +323,107 @@ Tatsachen sind bis zum Beweis des Gegenteils massgebend in Sachen
 550.1
 -7Übertretungen der Verwaltungs- und Polizeigesetze.
 
+Kapitel 4bis:
+Art. 27bis
+
+6
+
+Verdeckte Überwachungsmassnahmen
+Vorbeugende Observation
+
+1
+
+Zur Verhinderung von Verbrechen oder Vergehen kann die Kantonspolizei
+vor Eröffnung eines Strafverfahrens Personen und Sachen an allgemein
+zugänglichen Orten verdeckt beobachten, Bild- und Tonaufzeichnungen
+machen und technische Mittel zur Lokalisation einsetzen, wenn:
+a) aufgrund ernsthafter Anhaltspunkte anzunehmen ist, dass es zu
+Verbrechen oder Vergehen kommen könnte;
+b) die Ermittlungen sonst aussichtlos wären oder unverhältnismässig
+erschwert würden.
+2
+Hat eine Observation einen Monat gedauert, so bedarf ihre Fortsetzung der
+Genehmigung durch das Zwangsmassnahmengericht.
+3
+Die Artikel 141 und 283 der Schweizerischen Strafprozessordnung (StPO)
+sind sinngemäss anwendbar.
+Art. 27ter 6
+
+Präventive verdeckte Fahndung
+
+1
+
+Zur Verhinderung von Verbrechen oder Vergehen und zum Aufdecken von
+Straftaten kann die Kantonspolizei vor Eröffnung eines Strafverfahrens unter
+folgenden Voraussetzungen präventive verdeckte Fahndungen anstellen:
+a) aufgrund ernsthafter Anhaltspunkte anzunehmen ist, dass es zu
+Verbrechen oder Vergehen kommen könnte;
+b) andere Massnahmen zur Informationsbeschaffung aussichtslos wären oder
+unverhältnismässig erschwert würden.
+2
+Hat eine präventive verdeckte Fahndung einen Monat gedauert, so bedarf
+ihre Fortsetzung der Genehmigung durch das Zwangsmassnahmengericht.
+3
+Der mit der präventiven verdeckten Fahndung betraute Agent ist nicht mit
+einer Legende ausgestattet. Seine wahre Identität und seine Funktion stehen in
+den Akten und werden bei Einvernahmen offengelegt.
+4
+Im Übrigen sind die Artikel 141 und 283 StPO sinngemäss anwendbar.
+Art. 27quater 6
+1
+
+Präventive verdeckte Ermittlung
+
+Zur Verhinderung von Verbrechen oder Vergehen kann die Kantonspolizei
+vor Eröffnung eines Strafverfahrens eine präventive verdeckte Ermittlung
+anordnen, wenn:
+a) hinreichende Anzeichen bestehen, dass es zu einer Straftat im Sinne von
+Artikel 286 Absatz 2 StPO kommen könnte;
+b) die Schwere dieser Straftat eine präventive verdeckte Ermittlung
+rechtfertigt;
+c) die Ermittlungen sonst aussichtslos wären oder unverhältnismässig
+erschwert würden.
+2
+Der Kommandant der Kantonspolizei kann einen verdeckten Ermittler mit
+einer Legende ausstatten, die ihre wahre Identität verschleiert.
+
+550.1
+-8Der Einsatz eines verdeckten Ermittlers bedarf der Bewilligung durch das
+Zwangsmassnahmengericht. Die Kantonspolizei stellt den Antrag innert 24
+Stunden nach Anordnung der präventiven verdeckten Ermittlung.
+3
+
+Art. 27quinquies 6
+
+Verdeckter Ermittler und Legende
+
+1
+
+Der verdeckte Ermittler kann mit einer durch Urkunden abgesicherten
+falschen Identität (Legende) ausgestattet werden.
+2
+Der Kommandant der Kantonspolizei unternimmt die nötigen Schritte, um
+die nötigen fiktiven Urkunden zu beschaffen und gewährt im Bedarfsfall einen
+Finanzkredit.
+3
+Dem verdeckten Ermittler ist untersagt, die im Rahmen einer gezielten
+Tätigkeit erhaltene Legende für andere Zwecke zu benutzen.
+4
+Der Kommandant der Kantonspolizei, der betroffene verdeckte Ermittler und
+das Zwangsmassnahmengericht dürfen die Legenden unter keinen Umständen
+preisgeben.
+5
+Der verdeckte Ermittler bewahrt alle Akten im Zusammenhang mit seiner
+Tätigkeit auf.
+6
+Die im Verlauf einer präventiven verdeckten Ermittlung gesammelten
+Informationen können nur dann als Beweise dargelegt oder für weitere
+Ermittlungen verwendet werden, wenn die Person, die sie gesammelt hat, als
+verdeckter Ermittler ernannt und als solcher vom Zwangsmassnahmengericht
+bewilligt wurde.
+7
+Die Artikel 141, 151 und 285a bis 298d StPO sind sinngemäss anwendbar.
+
 5. Kapitel:
 
 Schluss- und Übergangsbestimmungen
@@ -349,7 +450,9 @@ Ausführungsbestimmungen
 Der Staatsrat bestimmt das Datum des Inkrafttretens dieses Gesetzes und
 erlässt die zu dessen Anwendung notwendigen Ausführungsbestimmungen.
 So angenommen in zweiter Lesung in der Sitzung des Grossen Rates vom
-20. Januar 1953.
+
+550.1
+-920. Januar 1953.
 Der Präsident des Grossen Rates: F. Imhof
 Die Schriftführer: L. Stoffel, Al. Theytaz
 Titel und Änderungen
@@ -374,6 +477,8 @@ Straf-prozessordnung vom 11.02.2009
 Änderung gemäss Art. 71 Ziff. 3 des Gesetzes
 über das Personal des Staates Wallis vom 19.
 Nov. 2010
+6
+Änderung vom 13. Dezember 2013
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -395,6 +500,11 @@ Abl. Nr. 48/2010;
 26/2011
 
 01.07.2011
+
+Abl. Nr. 4/2014,
+Abl. Nr. 34/2014
+
+01.06.14
 
 01.05.2005
 01.07.2007
