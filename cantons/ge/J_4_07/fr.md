@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 07"
 title: "Loi sur l'Hospice général"
 lang: "fr"
-version: "2014-02-15"
-source: "https://www.lexfind.ch/tolv/178620/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/178621/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31723"
 format: "pdf"
 ---
@@ -186,7 +186,6 @@ Art. 22 Organe de révision
 3 Il s'acquitte des tâches que la loi lui attribue selon les directives et le cahier des charges édictés à son intention par le conseil d'administration et collabore de manière appropriée avec
 les personnes responsables du contrôle interne.
 4 Ses rapports sont communiqués au conseil d'administration et au Conseil d'Etat.
-5 Les compétences de l'inspection cantonale des finances sont réservées.
 
 Chapitre V Statut du personnel, secret de fonction, communication de données et obligation de renseigner
 Art. 23 Statut du personnel
@@ -283,12 +282,14 @@ Entrée en vigueur
 27.11.2011
 04.10.2013
 15.02.2014
+13.03.2014
 
 01.01.2011
 31.08.2010
 01.01.2013
 01.01.2014
 15.02.2014
+01.06.2014
 
 Modifications :
 1. n.t. : 24/7
@@ -296,3 +297,4 @@ Modifications :
 3. a. : 6/2d
 4. n.t. : 30/1, 31; a. : 30/2b
 5. n.t. : rectification selon 7C/1, B 2 05 (5/1)
+6. a. : 22/5
