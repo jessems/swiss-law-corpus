@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 40.01"
 title: "Règlement d’application de la loi instituant 2 fonds pour le développement des énergies renouvelables et les économies d’énergie"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/170269/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/170270/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30925"
 format: "pdf"
 ---
@@ -41,10 +41,10 @@ e) d’inciter les propriétaires d’installations de production et de consomma
 f) d’encourager la création et le développement d’entreprises œuvrant dans le domaine des énergies renouvelables et des économies d’énergie;
 g) d’encourager le savoir-faire, la formation et le perfectionnement professionnel dans le domaine des énergies renouvelables et des économies d’énergie;
 h) de maintenir et de créer des emplois dans le domaine des énergies renouvelables et des économies d’énergie.
-Art. 3 Centre intercollectivités pour la maîtrise de l’énergie
+Art. 3 (9) Centre intercollectivités pour la maîtrise de l’énergie
 Sous le nom de centre intercollectivités pour la maîtrise de l’énergie (ci‑après : centre) il est institué un organisme technique constitué de la mise en commun de prestations de l’office
-cantonal de l’énergie(8) (ci-après : l’office cantonal (8)), de l’office des bâtiments(4), du service de l’énergie de la Ville de Genève, des services d’autres communes genevoises ainsi que
-de l’Association des communes genevoises.
+cantonal de l’énergie (ci-après : l’office cantonal), de la direction générale de l’office des bâtiments, du service de l’énergie de la Ville de Genève, des services d’autres communes
+genevoises ainsi que de l’Association des communes genevoises.
 Art. 4 Commissions d’attribution
 1 Le Conseil d’Etat nomme la commission d’attribution (ci-après : la commission) de 11 membres pour chacun des 2 fonds :
 a) 4 membres représentant l’Etat;
@@ -214,6 +214,7 @@ R d’application de la loi instituant 2 fonds pour le développement des énerg
 18.05.2010
 31.10.2012
 04.03.2013
+28.05.2014
 
 01.07.2001
 28.02.2006
@@ -223,6 +224,7 @@ R d’application de la loi instituant 2 fonds pour le développement des énerg
 18.05.2010
 07.11.2012
 04.03.2013
+01.06.2014
 
 Modifications :
 1. n.t. : 3, 10/1, 11/1, 19/1, 20/1
@@ -233,3 +235,4 @@ Modifications :
 6. n.t. : rectification selon 7C/1, B 2 05 (5/1)
 7. n.t. : 5/1
 8. n.t. : rectification selon 7C/1, B 2 05 (3, 10/1, 11/1, 19/1, 20/1)
+9. n.t. : 3
