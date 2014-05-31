@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.21"
 title: "Règlement sur les émoluments du service de l'air, du bruit et des rayonnements non ionisants en matière de protection contre le bruit, les vibrations et les rayonnements non ionisants"
 lang: "fr"
-version: "2013-04-24"
-source: "https://www.lexfind.ch/tolv/179053/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/179054/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31761"
 format: "pdf"
 ---
@@ -41,7 +41,9 @@ a) la fourniture d’extraits du cadastre des immissions sonores ou du cadastre 
 b) la fourniture de photocopies de documents du service;
 c) le contrôle et l’expertise technique d’une installation;
 d) l’enquête consécutive à une plainte;
-e) l’expertise sur demande.
+e) l’expertise sur demande;
+f) la décision ordonnant l'assainissement en matière de protection contre le bruit et les vibrations produits par les activités des entreprises, y compris les établissements
+publics.(5)
 Art. 4 Prestations gratuites
 Ne donnent pas lieu à la perception d’un émolument les prestations suivantes :
 a) les renseignements donnés oralement pour autant que la prestation du service ne dépasse pas une heure;
@@ -49,7 +51,9 @@ b) la consultation de documents du service.
 Art. 5 Perception
 Les émoluments prévus par le présent règlement sont perçus pour le compte de l’Etat.
 Art. 6 Principe
-1 Est tenu d’acquitter un émolument celui qui sollicite une prestation au sens de l’article 3, lettres a, b et e.
+1 Est tenu d'acquitter un émolument :
+a) celui qui sollicite une prestation au sens de l'article 3, lettres a, b et e;
+b) l'entreprise qui fait l'objet d'une décision d'assainissement en matière de protection contre le bruit et les vibrations produits par les activités de ses installations. (5)
 2 En cas de contrôle et d'expertise technique, celui qui ne respecte pas les valeurs limites fixées par les législations relatives aux immissions sonores, aux vibrations et aux
 rayonnements non ionisants ou, à défaut, par l'état de la science et l'expérience (ci-après : valeurs limites) s'acquitte d'un émolument (art. 3, lettre c).
 3 Lorsque l'enquête consécutive à une plainte (art. 3, lettre d) révèle que les valeurs limites ne sont pas respectées, l'alinéa 2 est applicable.
@@ -65,13 +69,18 @@ Art. 10 Utilisation et reproduction des données
 Lorsqu’un administré reçoit des données, il s’engage, lorsqu’il les utilise, à mentionner leur source ainsi que la date d'émission ou de mise à jour.
 
 Chapitre II Montant des émoluments
-Art. 11 Photocopies
-1 L’émolument dû au titre de la production de photocopies est de :
-a) 2 F par page de la première à la dixième page;
-b) 1 F par page dès la onzième page.
-2 Le temps consacré par le service à la recherche d’informations et à la photocopie est facturé à part, lorsqu'il excède une heure, selon le tarif fixé à l’article 13, lettre d.
-Art. 12 Extraits des cadastres
-L’émolument perçu pour un extrait de cadastre des immissions sonores et des rayonnements non ionisants est fixé à 20 F (format A4) et à 40 F (format A3).
+Art. 11(5) Reproduction de documents
+Les émoluments dus au titre de la reproduction de documents sont régis par le règlement sur les émoluments de l'administration cantonale, du 15 septembre 1975.
+Art. 12(5) Extraits des cadastres
+La fourniture d'un extrait des cadastres des immissions sonores et des rayonnements non ionisants donne lieu à la perception d'un émolument selon le tarif horaire, lorsque la prestation
+du service dépasse une heure de travail.
+Art. 12A(5) Emoluments pour le contrôle des émissions sonores et des vibrations d'une installation
+L'émolument pour le contrôle des émissions sonores et des vibrations d'une installation est calculé selon le tarif horaire de l'article 13. Un émolument pour la location d'équipements
+nécessaires à la mesure peut être perçu selon l'article 14.
+Art. 12B(5) Emoluments de décisions d'assainissement
+1 L'émolument relatif à la décision ordonnant l'assainissement d'une installation est de 115 F.
+2 L'application du tarif horaire de l'article 13 est cependant réservée en cas de dossiers nécessitant des investigations complémentaires ou comportant plusieurs installations sur un
+même site.
 Art. 13 Fixation des émoluments selon tarif horaire
 Les tarifs horaires sont les suivants :
 a) intervention du directeur du service
@@ -100,7 +109,6 @@ Les décisions prises en vertu du présent règlement peuvent faire l'objet d'un
 
 Chapitre IV Dispositions finales et transitoires
 Art. 16 Clause abrogatoire
-
 Le règlement fixant le tarif applicable aux analyses effectuées par le service de l'écotoxicologue cantonal, du 30 mars 1994, est abrogé.
 Art. 17 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
@@ -133,8 +141,10 @@ vigueur
 14.11.2012
 
 17.04.2013
+04.12.2013
 
 24.04.2013
+01.06.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, 1)
@@ -142,3 +152,4 @@ Modifications :
 3. n.t. : intitulé du règlement;
 Remplacement de « service de protection contre le bruit et les rayonnements non ionisants » par « service de l’air, du bruit et des rayonnements non ionisants » : 1
 4. n.t. : 15
+5. n. : 3/f, 12A, 12B; n.t. : 6/1, 11, 12
