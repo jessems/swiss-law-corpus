@@ -1,211 +1,120 @@
 ---
 jurisdiction: "VD"
 number: "340.11.9.1"
-title: "RÈGLEMENT concernant la Fondation pour toxicomanes internés et condamnés"
+title: "RÈGLEMENT concernant la Fondation latine Projets pilotes - Addictions"
 lang: "fr"
-version: "1991-10-16"
-source: "https://www.lexfind.ch/tolv/110829/fr"
+version: "2014-06-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/340.11.9.1?id=c97b5d0a-a41b-468c-8a2b-6e8242c9ddbf"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20669"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 10.12.1987, entrée en vigueur le 01.01.1989 - Etat au 01.04.2004 (en vigueur)
-
 RÈGLEMENT
-concernant la Fondation pour toxicomanes internés et condamnés
-(Rin-Toxic)
 
-340.11.9.1
+concernant la Fondation latine Projets pilotes - Addictions
 
-du 10 décembre 1987
+(R Addiction)
 
-vu le concordat du 22 octobre 1984 sur l'exécution des peines et mesures concernant les adultes et les jeunes adultes dans
-les cantons romands et du Tessin (concordat) A
+du 22 mars 2012
+
+LA CONFÉRENCE LATINE DES CHEFS DES DÉPARTEMENTS DE JUSTICE ET POLICE (CLDJP)
+
+La Conférence latine des autorités cantonales compétentes en matière d'exécution des peines et des mesures (ci-après : la Conférence)
+
+vu l'article 387, alinéa 5 du Code pénal suisse[^1]
+
+vu les articles 1 et 4, alinéa 2, lettres b) et e) du Concordat du 10 avril 2006 sur l'exécution des peines privatives de liberté et des mesures concernant les adultes et les jeunes adultes dans les cantons latins (ci-après : le Concordat latin)[^2]
+
 arrête
 
-Art. 1
-Constitution
-1
-Il est créé, pour l'exécution des jugements concernant les délinquantes et délinquants toxicomanes, une fondation de droit
-public qui porte le nom de «Fondation romande pour toxicomanes internés et condamnés».
-Art. 2
-Buts
-1
-La fondation a pour buts:
-a. d'augmenter les possibilités de placement et de prise en charge des toxicomanes internés d'une part, des
-toxicomanes condamnés et motivés en cours de détention pour suivre un traitement d'autre part;
-b. d'aménager et d'administrer à cette fin divers établissements spécialisés et répondant à des problématiques
-spécifiques;
-c. de soutenir et de participer financièrement à l'aménagement et à l'administration de centres spécialisés pour
-toxicomanes dont la conférence a juridiquement le contrôle.
-Art. 3
-Siège, surveillance
-1
-La fondation a son siège à Delémont.
-2
+###### Art. 1 Constitution
 
-Elle est placée sous la surveillance de l'autorité compétente du Canton du Jura.
+<sup>1</sup> Il est créé une fondation de droit public pour encourager l'expérimentation de nouvelles formes d'exécution des peines et des mesures frappant des personnes condamnées en raison d'une addiction et qui porte le nom de "Fondation latine Projets pilotes - Addictions" (ci-après : la Fondation).
 
-Art. 4
-Dotation
-1
-Le capital de dotation est constitué par un montant de Fr. 1 500 000.- .
-2
+###### Art. 2 Définition
 
-Le Canton du Jura verse une contribution de Fr. 300 000.- et les autres cantons concordataires, une contribution de Fr. 200
-000.- .
-3
+<sup>1</sup> La personne condamnée au sens de l'article premier est celle qui souffre d'addictions ou de troubles psychiques dont l'origine est la dépendance.
 
-Par décision prise à l'unanimité de ses membres, la conférence peut autoriser un canton à faire un apport en nature en lieu
-et place de sa contribution financière.
-Art. 5
-Ressources 1
-1
-Les ressources de la fondation sont:
-a. le produit des prix de pension encaissés auprès de l'autorité de placement pour les pensionnaires des
-établissements spécialisés dont elle est propriétaire;
-b. les subventions.
-2
+###### Art. 3 But
 
-La fondation peut, moyennant l'accord de son conseil, recevoir des dons et toute autre donation en nature susceptible de
-contribuer à la réalisation de son but.
-3
+<sup>1</sup> La Fondation a pour but d'accompagner ou de soutenir des projets présentés par les cantons latins et novateurs dans la prise en charge institutionnelle ou ambulatoire de délinquants souffrant d'addictions internés et condamnés.
 
-En outre, les cantons concordataires, hormis le Canton du Tessin, couvrent le déficit d'exploitation des établissements
-administrés par la fondation, la participation de chacun étant arrêtée annuellement en fonction:
-a. de la population de résidence de chaque canton pour la moitié du déficit,
-b. du nombre de journées de placement ordonnées par chaque canton pour l'autre moitié du déficit.
-Art. 6
-Organes
-1
-Les organes de la fondation sont:
-a. le conseil de fondation;
-b. le contrôleur des finances.
+###### Art. 4 Siège, surveillance
 
-340.11.9.1
+<sup>1</sup> La Fondation a son siège à Delémont.
 
-R. Fondation pour toxicomanes internés et condamnés
+<sup>2</sup> Elle est placée sous la surveillance de l'autorité compétente du canton du Jura.
 
-Art. 7
-Constitution et organisation du conseil de fondation
-1
-Le conseil de fondation est formé de 7 à 9 membres. Le président et le secrétaire de la conférence en font partie de droit.
-Les autres sont désignés par la conférence.
-2
+###### Art. 5 Dotation
 
-Les membres désignés, nommés pour une période de quatre ans, sont rééligibles pour trois périodes au plus.
+<sup>1</sup> Le capital de dotation est constitué par l'apport à la Fondation de la totalité de l'actif net de la Fondation romande pour toxicomanes internés et condamnés selon bilan de liquidation approuvé par la Conférence.
 
-3
+###### Art. 6 Ressources
 
-Le conseil de fondation décide librement de son organisation interne. Il peut déléguer des pouvoirs déterminés à l'un ou
-l'autre de ses membres, ou encore à des tiers, il désigne les personnes autorisées à représenter la fondation envers les tiers et
-détermine le mode de signature.
-4
+<sup>1</sup> Les ressources de la Fondation sont constituées par:
 
-Le conseil de fondation se réunit aussi souvent que les affaires de la fondation l'exigent, mais au moins deux fois par an.
-La présence de la majorité des membres est requise pour que le conseil puisse délibérer valablement. Les décisions sont
-prises à la majorité des voix exprimées. Elles peuvent également être prises par voie de circulation. En cas d'égalité des
-voix, c'est le président qui départage. Il est tenu un procès-verbal des décisions, signé par le président et le secrétaire du
-conseil.
-Art. 8
-Attributions du conseil de fondation
-1
-Le conseil de fondation est l'organe responsable de l'administration, de la direction et de la gestion de la fondation.
-2
+- a. les revenus de son patrimoine ;
+- b. les dons et les legs ;
+- c. les éventuelles contributions financières des cantons concordataires, sur décision de la Conférence ;
+- d. tout autre revenu ou libéralité.
 
-Il dispose à cet effet des pouvoirs les plus étendus sous réserve toutefois de la nomination de la direction des
-établissements spécialisés propriété de la fondation pour laquelle l'accord de la conférence est nécessaire.
-Art. 9
-Contrôleur des finances
-1
-L'organe chargé du contrôle des comptes du Département de la justice et de l'intérieur du Canton du Jura a qualité pour
-vérifier chaque année la gestion, les comptes et les placements de la fortune.
-2
+<sup>2</sup> La Fondation peut, moyennant l'accord de son conseil, recevoir des dons et toute autre donation en nature susceptible de contribuer à la réalisation de son but.
 
-Il doit établir chaque année, à l'intention du conseil de fondation et de l'autorité de surveillance, un rapport écrit sur le
-résultat de ses investigations.
-Art. 10
-Rapport de gestion
-1
-Chaque année, le conseil de fondation adresse à la conférence un rapport de gestion exposant son activité et celle de la
-fondation.
-Art. 11
-1
+###### Art. 7 Organes
 
-Sous réserve des dispositions du Code civil A, la conférence est l'organe supérieur de surveillance de la fondation. Elle est
-compétente notamment pour:
-– approuver la gestion
-– fixer le prix de pension
-– décider de la répartition du déficit.
-Art. 12
-1
-2
+<sup>1</sup> Les organes de la Fondation sont:
 
-Le présent règlement a été accepté à l'unanimité par les membres de la conférence.
+- a. le Conseil de fondation ;
+- b. l'organe de révision.
 
-Il entre en vigueur dès le 1er janvier 1989, après avoir été adopté par les cantons concordataires selon les règles qui leur
-sont propres.
+###### Art. 8 Constitution et organisation du Conseil de fondation
 
-en vigueur
-Etat au 01.04.2004
+<sup>1</sup> Le Conseil de fondation est formé de 7 à 9 membres. Le président et le secrétaire général de la Conférence en font partie de droit. Les autres sont désignés par la Conférence.
 
-Tableau des modifications ( Rin-Toxic )
+<sup>2</sup> Les membres désignés, nommés pour une période de quatre ans, sont rééligibles pour trois périodes au plus.
 
-340.11.9.1
+<sup>3</sup> Le Conseil de fondation décide librement de son organisation interne. Il peut constituer un bureau et peut déléguer des pouvoirs déterminés à l'un ou à l'autre de ses membres, ou encore à des tiers.
 
-Règlement concernant la Fondation pour toxicomanes internés et
-condamnés (Rin-Toxic)
+<sup>4</sup> Il désigne les personnes autorisées à représenter la Fondation envers les tiers et détermine le mode de signatures.
 
-340.11.9.1-01
+<sup>5</sup> Le Conseil de fondation se réunit aussi souvent que les affaires de la Fondation l'exigent, mais au moins une fois par an. La présence de la majorité des membres est requise pour que le Conseil puisse délibérer valablement.
 
-du 10.12.1987
+<sup>6</sup> Les décisions sont prises à la majorité des voix exprimées. Elles peuvent également être prises par voie de circulation. En cas d'égalité des voix, le président départage. Il est tenu un procès-verbal des décisions.
 
-(RA/FAO 1989 6)
+###### Art. 9 Attributions du Conseil de fondation
 
-ev le 01.01.1989
+<sup>1</sup> Le Conseil de fondation est l'organe responsable de l'administration, de la direction et de la gestion de la Fondation.
 
-(RA/FAO 1989 6)
+<sup>2</sup> Sur proposition du secrétaire du Conseil, il se prononce sur l'accompagnement et le soutien de projets-pilotes.
 
-modif. en
+<sup>3</sup> Le cas échéant, il alloue une aide financière sur la base d'un mandat de prestation définissant les objectifs à atteindre, leur financement et la procédure d'évaluation.
 
-(RA/FAO 1991 581)
+###### Art. 10 Organe de révision
 
-ev le 16.10.1991
+<sup>1</sup> Le Contrôle des finances du canton du Jura a qualité pour vérifier chaque année la gestion, les comptes et les placements de la fortune.
 
-(RA/FAO 1991 581)
+<sup>2</sup> Il doit établir chaque année, à l'intention du Conseil de fondation et de l'autorité de surveillance, un rapport écrit sur le résultat de ses investigations.
 
-bloc le 16.10.1991
-Art.
-5
+###### Art. 11 Rapport d'activité
 
-Alinéa(s)
-1 ch. 3
+<sup>1</sup> Chaque année, le Conseil de fondation adresse à la Conférence un rapport d'activité.
 
-En vigueur le
+<sup>2</sup> Il le soumet préalablement à la Commission concordataire latine et à la Commission latine de probation pour avis.
 
-Etat
-Modification
+###### Art. 12 Organe supérieur de surveillance
 
-historique
+<sup>1</sup> Sous réserve des dispositions du Code civil[^3] , la Conférence est l'organe supérieur de surveillance de la Fondation.
 
-340.11.9.1
+###### Art. 13 Dispositions transitoires et finales
 
-Tableau des commentaires (Rin-Toxic)
+<sup>1</sup> Le présent règlement a été accepté à l'unanimité des membres de la Conférence.
 
-en vigueur
+<sup>2</sup> Il abroge le règlement du 10 décembre 1987 concernant la Fondation romande pour toxicomanes internés et condamnés à la date fixée par la Conférence après avoir constaté que la procédure de liquidation dedite fondation est terminée.
 
-lien vers acte en vigueur
+<sup>3</sup> Il entre en vigueur à la date fixée par la Conférence, après avoir été adopté par les cantons concordataires selon les règles qui leur sont propres.
 
-Règlement concernant la Fondation pour toxicomanes internés et
-condamnés (Rin-Toxic)
-du 10.12.1987
+<sup>4</sup> Il est publié sur le site internet de la Conférence.
 
-Préambule
-Comm. A : Concordat du 10.04.2006 sur l'exécution des peines privatives de liberté et des mesures
-concernant les adultes et les jeunes adultes dans les cantons latins (RSV 340.93)
-
-Art. 11
-
-lien vers article
-
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
+[^1]: Code pénal suisse du 21.12.1937, RS 311.0
+[^2]: Concordat du 10.04.2006 sur l'exécution des peines privatives de liberté et des mesures concernant les adultes et les jeunes adultes dans les cantons latins (BLV 340.93)
+[^3]: Code civil suisse du 10 décembre 1907, RS 210
