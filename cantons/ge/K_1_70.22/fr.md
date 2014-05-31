@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.22"
 title: "Règlement sur les émoluments du service de toxicologie de l’environnement bâti"
 lang: "fr"
-version: "2013-04-24"
-source: "https://www.lexfind.ch/tolv/179062/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/179063/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31762"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 23 mai 2007
 (Entrée en vigueur : 31 mai 2007)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 2 et 48 de la loi fédérale sur la protection de l'environnement, du 7 octobre 1983;
 vu les articles 1, alinéa 2, 2 et 3 du règlement sur les émoluments de l’administration cantonale, du 15 septembre 1975,
 arrête :
@@ -60,11 +60,8 @@ Art. 10 Utilisation et reproduction des données
 Lorsqu’un administré reçoit des données, il s’engage, lorsqu’il les utilise, à mentionner leur source ainsi que la date d'émission ou de mise à jour.
 
 Chapitre II Montant des émoluments
-Art. 11 Photocopies
-1 L’émolument dû au titre de la production de photocopies est de :
-a) 2 F par page de la première à la dixième page;
-b) 1 F par page dès la onzième page.
-2 Le temps consacré par le service à la recherche d’informations et à la photocopie est facturé à part, lorsqu’il excède une heure, selon le tarif fixé à l’article 12, lettre d.
+Art. 11(4) Reproduction de documents
+Les émoluments dus au titre de la reproduction de documents sont régis par le règlement sur les émoluments de l'administration cantonale, du 15 septembre 1975.
 Art. 12 Fixation des émoluments selon tarif horaire
 Les tarifs horaires sont les suivants :
 a) intervention du directeur du service
@@ -104,24 +101,18 @@ Le montant des émoluments relatifs aux analyses est le suivant :
 a) pour des analyses d’amiante dans des matériaux, par échantillon
 b) pour des analyses d’amiante dans l’air, prélèvement VDI, par échantillon
 
+c) pour des analyses de solvants dans l’air sur charbon actif, pour le 1 er échantillon
+pour les suivants, par échantillon
+d) pour de la gravimétrie sur filtre, par échantillon
+
 100 F
 1 500 F
 
-c) pour des analyses de solvants dans l’air sur charbon actif, pour le 1 er échantillon
-pour les suivants, par échantillon
-
 100 F
 50 F
-
-d) pour de la gravimétrie sur filtre, par échantillon
-
 25 F
 
 e) pour des brouillards d’huile, pour le 1 er échantillon
-
-100 F
-50 F
-
 pour les suivants, par échantillon
 f) pour l’analyse de COV dans l’air par thermodésorption (rapport inclus), pour le 1 er échantillon
 pour les suivants, par échantillon
@@ -132,6 +123,8 @@ pour les suivants, par échantillon
 i) pour l’analyse de métaux dans plastiques, bois, peintures (ICP/MS), pour le 1 er échantillon
 pour les suivants, par échantillon
 
+100 F
+50 F
 430 F
 160 F
 260 F
@@ -191,12 +184,15 @@ Entrée en vigueur
 10.09.2008
 01.01.2011
 17.04.2013
+04.12.2013
 
 18.09.2008
 01.01.2011
 24.04.2013
+01.06.2014
 
 Modifications :
 1. n. : 14A; n.t. : intitulé du règlement
 2. n.t. : rectification selon 7C/1, B 2 05 (16/1)
 3. n.t. : 16
+4. n.t. : 11
