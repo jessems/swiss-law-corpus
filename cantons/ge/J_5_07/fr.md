@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 07"
 title: "Loi instituant une assurance en cas de maternité et d’adoption"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/173954/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/173957/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31290"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ c) les personnes domiciliées dans le canton qui payent des cotisations à l’a
 cotiser;
 d) les employeurs tenus de verser des cotisations selon la loi sur l’assurance-vieillesse et survivants qui ont un établissement stable dans le canton de Genève.
 2 Les cotisations sont perçues sur le revenu d’une activité lucrative déterminant pour l’AVS. Leur taux est fixé périodiquement par le Conseil d’Etat de manière à couvrir les frais
-découlant de l’application de la présente loi. Il s'élève au maximum à 0,1 %, sous réserve de l’article 27, alinéa 4, de la présente loi.
+découlant de l’application de la présente loi. Il s'élève au maximum à 0,1%, sous réserve de l’article 27, alinéa 4, de la présente loi.
 3 Les salariés et les employeurs cotisent à parts égales.
 4 Sous réserve de l'article 27, alinéa 5, de la présente loi, les cotisations des salariés dont l’employeur n’est pas tenu de payer des cotisations et les cotisations des indépendants sont
 égales à la part du salarié.
@@ -103,7 +103,7 @@ f) allocations d'adoption versées par le canton ou le pays de domicile.
 
 Chapitre IV Calcul des prestations et montant
 Art. 10 Calcul des prestations et montant
-1 L'allocation est versée sous forme d'indemnités journalières. Elle est égale à 80 % du gain assuré.
+1 L'allocation est versée sous forme d'indemnités journalières. Elle est égale à 80% du gain assuré.
 2 On entend par gain assuré le revenu moyen de l'activité lucrative obtenu avant le début du droit à l'allocation. Pour déterminer ce revenu, l'article 11, alinéa 1, de la loi fédérale est
 applicable.
 3 Le gain assuré ne peut dépasser le montant maximal déterminant pour l'assurance-accidents obligatoire.
@@ -130,7 +130,6 @@ b) 1 membre par parti politique représenté au Grand Conseil et élu par celui-
 c) 4 membres représentant paritairement les employés et les employeurs, désignés par le Conseil d’Etat sur proposition des partenaires sociaux.
 4 Les avoirs du fonds ne doivent pas, en règle générale, être inférieurs au tiers des dépenses annuelles de celui-ci.
 5 Le fonds est exonéré des impôts cantonaux et communaux.
-6 Le contrôle périodique du fonds est assuré par l'inspection cantonale des finances.
 
 Chapitre VI Organisation, exercice du droit, compensation et sanctions
 Art. 14 Organes
@@ -145,7 +144,7 @@ c) les créances découlant de la législation sur les allocations familiales.
 Art. 17(2) Sanctions
 1 A moins d'encourir une peine plus sévère en vertu du droit fédéral, tout contrevenant à la présente loi ou ses règlements ou arrêtés d’exécution sera puni d'une amende de 100 à
 60 000 F.
-2 Le département de l'emploi, des affaires sociales et de la santé (6) prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
+2 Le département de l'emploi, des affaires sociales et de la santé (7) prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
 3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (4)
 
 Chapitre VII Voies de droit
@@ -208,8 +207,8 @@ Cotisations des salariés dont l'employeur n'est pas tenu de payer des cotisatio
 5 En dérogation à l'article 3, alinéa 4, de la présente loi et jusqu'au 31 décembre 2005, les cotisations des salariés dont l’employeur n’est pas tenu de payer des cotisations et les
 cotisations des indépendants sont :
 a) égales à la part du salarié lorsque le revenu de l’activité lucrative est inférieur à 60 000 F par année;
-b) égales à la part du salarié augmentée du 66 % de la part de l’employeur lorsque le revenu de l’activité lucrative se situe entre 60 000 F et 100 000 F par année;
-c) égales à la part du salarié augmentée du 75 % de la part de l’employeur lorsque le revenu de l’activité lucrative est supérieur à 100 000 F par année.
+b) égales à la part du salarié augmentée du 66% de la part de l’employeur lorsque le revenu de l’activité lucrative se situe entre 60 000 F et 100 000 F par année;
+c) égales à la part du salarié augmentée du 75% de la part de l’employeur lorsque le revenu de l’activité lucrative est supérieur à 100 000 F par année.
 Allocations de maternité
 
 6 La présente loi s'applique lorsque l'accouchement est intervenu après son entrée en vigueur.
@@ -243,6 +242,7 @@ Entrée en vigueur
 24.01.2008
 27.08.2009
 26.09.2010
+13.03.2014
 15.05.2014
 
 28.02.2006
@@ -250,6 +250,7 @@ Entrée en vigueur
 01.07.2008
 01.01.2011
 01.01.2011
+01.06.2014
 15.05.2014
 
 Modifications :
@@ -258,4 +259,5 @@ Modifications :
 3. n.t. : 4/1c 3°
 4. n.t. : 17/3
 5. n.t. : 20, 23/3
-6. n.t. : rectification selon 7C/1, B 2 05 (17/2)
+6. a. : 13/6
+7. n.t. : rectification selon 7C/1, B 2 05 (17/2)
