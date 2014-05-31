@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 1 10.02"
 title: "Règlement d’application des prescriptions fédérales sur le tir hors du service"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/173371/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/173372/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31233"
 format: "pdf"
 ---
@@ -175,7 +175,7 @@ a) en qualité de représentants du canton :
 1° le conseiller d'Etat chargé du département (qui la préside),
 2° le directeur général de l'office cantonal de la protection de la population et des affaires militaires, (14)
 3° le président de la commission cantonale de tir,
-4° un représentant de l’office des bâtiments(15),
+4° un représentant de la direction générale de l’office des bâtiments, (16)
 5° le président de l'Association sportive genevoise de tir; (6)
 b) en qualité de représentants des communes :
 1° le président de l’Association des communes genevoises (ci-après : l’Association),
@@ -196,7 +196,7 @@ b) donner son accord de principe au sujet des subventions sollicitées en vertu 
 permettant de délibérer et rendre ses décisions en connaissance de cause.(1)
 Art. 19(8) Stand cantonal de Bernex
 1 La gestion du stand cantonal de Bernex, la maintenance de ses installations techniques ainsi que sa conformité avec les exigences de la protection de l'environnement sont du ressort
-du département. La maintenance de ses bâtiments est du ressort de l'office des bâtiments du département des finances(15).
+du département. La maintenance de ses bâtiments est du ressort de la direction générale de l'office des bâtiments du département des finances.(16)
 2 L'utilisation des installations du stand précité donne lieu au paiement de redevances, dont les montants et les modalités sont arrêtés par le département. Le produit de ces
 redevances est viré aux fonds constitués en vertu de l'article 17 du présent règlement.
 3 La totalité des frais annuels d'entretien des installations de tir du stand cantonal de Bernex est imputée aux fonds constitués en vertu de l'article 17 du présent règlement.
@@ -254,6 +254,7 @@ Entrée en vigueur
 03.09.2012
 19.12.2012
 15.05.2014
+28.05.2014
 
 18.05.2010
 01.01.2011
@@ -262,6 +263,7 @@ Entrée en vigueur
 03.09.2012
 01.01.2013
 15.05.2014
+01.06.2014
 
 Modifications :
 1. n.t. : 1/1, 2/1, 4, 7/1, 7/2b, 7/2g, 8/2-3, 10, 11/1, 12/3, 14/3, 16/1, 17/2, 18 (note), 18/2a 1°-2°, 18/7, 19/2, 20, 22/2
@@ -282,3 +284,4 @@ a. : 1/3
 13. n.t. : rectification selon 7C/1, B 2 05 (2 (note), 2/1, 16/3a, 18/2a 4°, 19/1, 22/2)
 14. n.t. : 18/2a 2°
 15. n.t. : rectification selon 7C/1, B 2 05 (2 (note), 2/1, 16/3a, 18/2a 4°, 19/1, 22/2)
+16. n.t. : 18/2a 4°, 19/1
