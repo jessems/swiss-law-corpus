@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "621.1"
 title: "Verordnung über die Steuerung von Finanzen und Leistungen"
 lang: "de"
-version: "2013-09-01"
-source: "https://www.lexfind.ch/tolv/111104/de"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/111116/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20693"
 format: "pdf"
 ---
@@ -1968,11 +1968,12 @@ Gliederung in Artikel 172 kommentiert.
 4 Die Direktionen und die Staatskanzlei sind für die Kommentierung in ihren Bereichen zuständig. Die Finanzdirektion sorgt für di
 
 Kommentierung der übergeordneten Bereiche.
-Art. 174
+Art. 174 [Fassung vom 19. 2. 2014]
 Verabschiedung des Voranschlags und des Aufgaben- und Finanzplans
 
-Der Regierungsrat verabschiedet den Voranschlag und den Aufgaben- und Finanzplan bis spätestens im September des Vorjahr
-zuhanden des Grossen Rates.
+Der Regierungsrat verabschiedet den Voranschlag und den Aufgaben- und Finanzplan zeitlich so, dass die mit der Vorberatung
+beauftragte Kommission spätestens zweieinhalb Monate und der Grosse Rat spätestens einen Monat vor Beginn der Session die
+Dokumente erhalten.
 3. Hochrechnungsprozess
 
 Art. 175
@@ -2215,12 +2216,9 @@ Bern, 3. Dezember 2003
 Im Namen des Regierungsrates
 Der Präsident: Gasche
 Der Staatsschreiber: Nuspliger
-Anhang Kontenrahmen
-1
-Anhang Deckungsbeitragsausweis
-2
-Anhang Ausgabenbefugnisse
-3
+Anhang 1 Kontenrahmen
+Anhang 2 Deckungsbeitragsausweis
+Anhang 3 Ausgabenbefugnisse
 
 Anhang 2
 zu Artikel 104
@@ -2394,3 +2392,5 @@ BAG 10–108, in Kraft am 1. 1. 2011
 BAG 13–16, in Kraft am 1. 5. 2013
 5.6.2013 V
 Schiffsliegeplatzverordnung, BAG 13–53 (Art. 17), in Kraft am 1. 9. 2013
+19.2.2014 V
+über die Organisation und die Aufgaben der Staatskanzlei, BAG 14–28 (II.), in Kraft am 1. 6. 2014
