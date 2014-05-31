@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/128461/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/128466/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -215,19 +215,20 @@ Activités annexes
 1 Les membres du Conseil-exécutif ne peuvent, sous réserve des dispositions qui suivent, exercer aucune
 
 autre charge publique cantonale ou communale ni aucune autre activité professionnelle.
-2 Avec l’approbation du Conseil-exécutif, ils peuvent siéger dans les organes administratifs d’entreprises
+2 Avec l'approbation du Conseil-exécutif, ils peuvent siéger dans les organes administratifs d'entreprises
 
-et d’organisations économiques ou d’utilité publique si l’intérêt du canton le requiert. Le Conseil-exécutif
+et d'organisations économiques ou d'utilité publique si l'intérêt du canton le requiert. Le Conseil-exécutif
 rend compte de ces activités dans le rapport de gestion.
-3 Dans les six derniers mois de leur mandat, les membres du Conseil-exécutif peuvent, avec l’approbation
+3 Dans les six derniers mois de leur mandat, les membres du Conseil-exécutif peuvent, avec l'approbation
 
-du Conseil-exécutif, exercer une autre activité annexe pour autant qu’aucun intérêt public prépondérant ne
-s’y oppose. Le Conseil-exécutif communique les activités annexes approuvées à la Commission de haute
-surveillance, les publie dans la Feuille officielle cantonale et en rend compte dans le rapport de gestion.
+du Conseil-exécutif, exercer une autre activité annexe pour autant qu'aucun intérêt public prépondérant ne
+s'y oppose. Le Conseil-exécutif communique les activités annexes approuvées à la Commission de
+gestion [Teneur du 4. 6. 2013] , les publie dans la Feuille officielle cantonale et en rend compte dans le
+rapport de gestion.
 4 La rémunération obtenue dans l'exercice de tels mandats est versée au canton, à l'exception des jetons
 
 de présence et des remboursements de frais.
-5 Le Conseil-exécutif arrête la décision d’approbation en qualité de dernière instance cantonale.
+5 Le Conseil-exécutif arrête la décision d'approbation en qualité de dernière instance cantonale.
 
 Art. 17a [Introduit le 7. 4. 2009]
 Election à l’Assemblée fédérale
@@ -282,6 +283,7 @@ personnes privées ou à des institutions extérieures à l'administration.
 et de la loi. Il l'adapte aux conditions nouvelles.
 Art. 21
 Répartition des tâches
+
 1 Le Conseil-exécutif définit par voie d'ordonnance, dans les limites de la présente loi, les tâches des
 
 Directions et de la Chancellerie d'Etat ainsi que des offices et des autres unités administratives qui leur
@@ -364,8 +366,8 @@ veillent à éviter les charges administratives inutiles.
 2.1. Généralités
 Art. 25
 Structure
-1 L'administration centrale se compose de sept Directions et de la Chancellerie d'Etat.
 
+1 L'administration centrale se compose de sept Directions et de la Chancellerie d'Etat.
 2 Les Directions et la Chancellerie d'Etat se composent d'offices et d'unités administratives assimilées. Le
 
 Conseil-exécutif désigne par voie d'ordonnance les offices et les unités administratives qui leur sont
@@ -417,9 +419,9 @@ cantonales, de la gestion du personnel, des impôts, de l'informatique et de la 
 développement de l'organisation de l'administration.
 Art. 32 [Teneur du 14. 4. 2003]
 Direction de l'instruction publique
+
 La Direction de l'instruction publique accomplit les tâches qui lui sont attribuées dans les domaines de la
 formation et de la culture.
-
 Art. 33 [Teneur du 19. 4. 2004]
 Direction des travaux publics, des transports et de l'énergie
 La Direction des travaux publics, des transports et de l'énergie accomplit les tâches qui lui sont attribuées
@@ -477,10 +479,10 @@ Art. 38
 2 Le territoire cantonal se subdivise en 26 districts: Aarberg, Aarwangen, Bas-Simmental, Berne,
 
 Berthoud, Bienne, Büren, Cerlier, Courtelary, Fraubrunnen, Frutigen, Gessenay, Haut-Simmental,
+
 Interlaken, Konolfingen, Laupen, Moutier, La Neuveville, Nidau, Oberhasli, Schwarzenburg, Seftigen,
 Signau, Thoune, Trachselwald, Wangen.
 3 L'appartenance des communes à un district est définie à l'annexe 1. [Teneur du 28. 3. 2006]
-
 4 Le Conseil-exécutif procède aux adaptations de l'annexe requises suite à la création, à la suppression
 
 ou à la fusion de communes. Il adapte l'annexe lorsqu'il approuve le changement de nom d'une commune.
@@ -561,7 +563,6 @@ d
 en procédure pénale, la langue de la personne inculpée.
 
 IIa Contrôle des finances [Introduit le 1. 12. 1999]
-
 Art. 40a [Introduit le 1. 12. 1999]
 Le Contrôle des finances est un office indépendant conformément à la législation spéciale sur le Contrôle
 des finances.
@@ -715,13 +716,13 @@ générale, il n'y a pas de représentation particulière au sein des institutio
 2 Les représentants et représentantes du canton s'emploient à faire prévaloir l'efficacité dans
 
 l'accomplissement des tâches, l'économie et la rentabilité dans la gestion et le respect des prescriptions
+
 légales.
 3 Ils sont nommés par le Conseil-exécutif, qui peut déléguer cette attribution aux Directions ou à la
 
 Chancellerie d'Etat.
 4. Assurance-qualité [Introduit le 26. 3. 2002]
 Art. 48a [Introduit le 26. 3. 2002]
-
 Principe
 1 Les Directions garantissent la qualité des activités administratives des unités qui leur sont
 
@@ -797,7 +798,6 @@ dispositions d'autres actes législatifs en vigueur au moment de l'entrée en vi
 de la présente loi, la concordance entre les dispositions de lois, de décrets, d'ordonnances et d'autres
 actes législatifs dans lesquelles sont attribuées des tâches ou énoncées les dénominations d'unités
 administratives, et les dispositions de la présente loi et ses dispositions d'exécution.
-
 Art. 52
 Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
@@ -841,6 +841,7 @@ Entrée en vigueur
 2 L'entrée en vigueur peut avoir lieu de manière échelonnée.
 
 Berne, 20 juin 1995
+
 Au nom du Grand Conseil,
 le président: Emmenegger
 le chancelier: Nuspliger
@@ -848,7 +849,6 @@ ACE no 3233 du 29 novembre 1995:
 entrée en vigueur le 1er janvier 1996. L'article 53, chiffre 15 LOCA n'entre en vigueur que le 1er janvier
 1997.
 Annexe 1
-
 à l'article 38
 Les districts énumérés à l'article 38 se composent des communes suivantes:
 1. District germanophone d'Aarberg, ayant pour chef-lieu Aarberg:
@@ -864,6 +864,7 @@ Les districts énumérés à l'article 38 se composent des communes suivantes:
 10. Commune municipale de Rapperswil (BE),
 11. Commune municipale de Schüpfen,
 12. Commune municipale de Seedorf (BE).
+
 2. District germanophone d'Aarwangen, ayant pour chef-lieu Aarwangen:
 1. Commune municipale d'Aarwangen,
 2. Commune municipale d'Auswil,
@@ -890,7 +891,6 @@ Les districts énumérés à l'article 38 se composent des communes suivantes:
 23. ... [Abrogé le 13. 10. 2009]
 24. Commune municipale d'Ursenbach,
 25. Commune municipale de Wynau.
-
 3. District germanophone de Berne, ayant pour chef-lieu Bern:
 1. Commune municipale de Bern,
 2. Commune municipale de Bolligen,
@@ -905,6 +905,7 @@ Les districts énumérés à l'article 38 se composent des communes suivantes:
 11. Commune municipale de Vechigen,
 12. Commune municipale de Wohlen bei Bern,
 13. Commune municipale de Zollikofen.
+
 4. District bilingue de Bienne, ayant pour chef-lieu Biel/Bienne: [Teneur du 15. 12. 2004]
 1. Commune municipale de Biel/Bienne, [Teneur du 15. 12. 2004]
 2. Commune municipale d'Evilard.
@@ -1407,6 +1408,7 @@ Il comprend en outre les eaux du lac de Thoune touchant aux communes riveraines.
 24. ... [Abrogé le 29. 4. 2008]
 25. Commune municipale de Wiedlisbach,
 26. Commune mixte de Wolfisberg.
+
 Annexe 2 [Introduite le 28. 3. 2006]
 à l'article 39a [Teneur du 7. 11. 2012]
 Les régions administratives et les arrondissements administratifs énumérés à l'article 39a se composent
@@ -1493,8 +1495,8 @@ Commune municipale de Court,
 46. Commune municipale de Tavannes,
 47. Commune municipale de Tramelan,
 48. ... [Abrogé le 6. 11. 2013]
-49. Commune municipale de Villeret.
 
+49. Commune municipale de Villeret.
 2. Région administrative bilingue du Seeland
 a) Arrondissement administratif de Biel/Bienne
 1. Commune municipale d'Aegerten,
@@ -1537,8 +1539,8 @@ b) Arrondissement administratif du Seeland [Teneur du 11. 6. 2009]
 14. Commune municipale de Finsterhennen,
 15. Commune municipale de Gals,
 16. Commune municipale de Gampelen,
-17. Commune municipale de Grossaffoltern,
 
+17. Commune municipale de Grossaffoltern,
 18. Commune municipale de Hagneck,
 19. Commune municipale de Hermrigen,
 20. Commune municipale de Jens,
@@ -1665,8 +1667,8 @@ b) Arrondissement administratif de l'Emmental
 34. Commune municipale de Sumiswald,
 35. Commune municipale de Trachselwald,
 36. Commune municipale de Trub,
-
 37. Commune municipale de Trubschachen,
+
 38. Commune municipale d'Utzenstorf,
 39. Commune municipale de Willadingen,
 40. Commune municipale de Wynigen,
@@ -1738,8 +1740,8 @@ Commune municipale de Bern,
 32. Commune municipale de Häutligen,
 33. Commune municipale de Herbligen,
 34. Commune municipale d'Iffwil,
-
 35. Commune municipale d'Ittigen,
+
 36. Commune municipale de Jaberg,
 37. Commune municipale de Jegenstorf,
 38. Commune municipale de Kaufdorf,
@@ -1780,9 +1782,9 @@ Commune municipale de Bern,
 73. Commune municipale d'Oppligen,
 74. Commune municipale d'Ostermundigen,
 75. Commune municipale de Riggisberg,
-
 76. Commune municipale de Rubigen,
 77. Commune municipale de Rüeggisberg,
+
 78. Commune municipale de Rümligen,
 79. Commune municipale de Rüschegg,
 80. ... [Abrogé le 5. 8. 2008]
@@ -1855,10 +1857,10 @@ Commune municipale de Heiligenschwendi,
 11. Commune municipale de Hilterfingen,
 12. ... [Abrogé le 6. 11. 2013]
 13. Commune municipale de Homberg,
-
 14. Commune municipale de Horrenbach-Buchen,
 15. ... [Abrogé le 6. 11. 2013]
 16. ... [Abrogé le 5. 8. 2008]
+
 17. ... [Abrogé le 6. 11. 2013]
 18. Commune municipale d'Oberhofen am Thunersee,
 19. Commune municipale d'Oberlangenegg,
@@ -1898,9 +1900,9 @@ c) Arrondissement administratif de Frutigen et du Bas-Simmental
 6. Commune municipale de Frutigen,
 7. Commune municipale de Kandergrund,
 8. Commune municipale de Kandersteg,
-
 9. Commune municipale de Krattigen,
 10. Commune municipale d'Oberwil im Simmental,
+
 11. Commune municipale de Reichenbach im Kandertal,
 12. Commune municipale de Spiez,
 13. Commune municipale de Wimmis.
@@ -1940,9 +1942,9 @@ Appendice
 ROB 95–116; en vigueur dès le 1. 1. 1996
 Modifications
 19.2.1997 O
-
 ROB 97–27; en vigueur dès le 1. 7. 1996
 1.12.1999 L
+
 ROB 00–29 (art. 30); L cantonale sur le Contrôle des finances; en vigueur dès le 1. 1. 2001
 30.1.2001 AGC
 ROB 01–54; en vigueur dès le 1. 10. 2001
@@ -1995,10 +1997,9 @@ ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur
 personnes du même sexe; en vigueur dès le 1. 1. 2007
 28.3.2006 L
 ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2009 [ACE no 2008 du
-
 3. 12. 2008] et le 1. 1. 2010 (ROB 09–90) [ACE no 1248 du 1. 7. 2009]
-
 8.8.2006 AGC
+
 ROB 06–98; AGC concernant la fusion des communes municipales de Gutenberg et de Madiswil en une
 commune municipale du nom de Madiswil; en vigueur dès le 1. 1. 2007
 8.8.2006 AGC
@@ -2052,9 +2053,9 @@ de Madiswil en une commune municipale du nom de Madiswil; en vigueur dès le 1. 
 ROB 10–110 (ch. 2); AGC concernant la fusion des communes municipales de Bettenhausen et de
 Bollodingen en une commune municipale du nom de Bettenhausen; en vigueur dès le 1. 1. 2011
 19.10.2010 AGC
-
 ROB 10–111 (ch. 3); AGC concernant la fusion des communes municipales de Wahlern et d'Albliggen en
 une commune municipale du nom de Schwarzenburg; en vigueur dès le 1. 1. 2011
+
 25.11.2010 AGC
 ROB 10–112 (ch. 2); AGC concernant la fusion des communes municipales de Busswil et de Lyss en une
 commune municipale du nom de Lyss; en vigueur dès le 1. 1. 2011
@@ -2070,3 +2071,5 @@ ROB 12–103; en vigueur dès le 1. 1. 2013
 ROB 13–97; en vigueur dès le 1. 1. 2014
 13.11.2013 L
 ROB 13–100 (II.); L sur les droits politiques (LDP); en vigueur dès le 1. 1. 2014
+4.6.2013 L
+ROB 13–86 (art. 108); L sur le Grand Conseil (LGC); en vigueur dès le 1. 6. 2014
