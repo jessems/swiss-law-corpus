@@ -1,179 +1,184 @@
 ---
 jurisdiction: "FR"
 number: "342.17"
-title: "Reglement über die Stiftung für Rauschgiftabhängige im Straf- und Massnahmenvollzug"
+title: "Reglement über die Stiftung der lateinischen Schweiz Pilotprojekte - Sucht"
 lang: "fr"
-version: "1991-09-03"
-source: "https://www.lexfind.ch/tolv/19751/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/19753/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4566"
 format: "pdf"
 ---
 
 342.17
 Règlement
-du 10 décembre 1987
+du 22 mars 2012
 
-concernant la Fondation pour toxicomanes internés et
-condamnés
+concernant la Fondation latine Projets pilotes – Addictions
 
-La Conférence des autorités cantonales compétentes en
-matière pénitentiaire (Conférence)
-Vu le concordat du 22 octobre 1984 sur l’exécution des peines et mesures
-concernant les adultes et les jeunes adultes dans les cantons romands et du
-Tessin (concordat) ;
+La Conférence latine des autorités cantonales compétentes en
+matière d’exécution des peines et des mesures (la Conférence)
+Vu l’article 387 al. 5 CP ;
+Vu les articles 1 et 4 al. 2 let. b et e du Concordat du 10 avril 2006 sur
+l’exécution des peines privatives de liberté et des mesures concernant les
+adultes et les jeunes adultes dans les cantons latins (ci-après : le Concordat
+latin) ;
 
-Arrête :
+Décide :
 Art. 1
-
 Constitution
-
-Il est créé, pour l’exécution des jugements concernant les délinquantes et
-délinquants toxicomanes, une fondation de droit public qui porte le nom de
-Fondation romande pour toxicomanes internés et condamnés.
+Il est créé une fondation de droit public pour encourager l’expérimentation
+de nouvelles formes d’exécution des peines et des mesures frappant des
+personnes condamnées en raison d’une addiction et qui porte le nom de
+« Fondation latine Projets pilotes – Addictions » (ci-après : la Fondation).
 Art. 2
 
-Buts
+Définition
 
-La fondation a pour buts :
-a) d’augmenter les possibilités de placement et de prise en charge des
-toxicomanes internés, d’une part, des toxicomanes condamnés et
-motivés en cours de détention pour suivre un traitement, d’autre part ;
-b) d’aménager et d’administrer à cette fin divers établissements spécialisés
-et répondant à des problèmes spécifiques ;
-c) de soutenir et de participer financièrement à l’aménagement et à
-l’administration de centres spécialisés pour toxicomanes dont la
-Conférence a juridiquement le contrôle.
+La personne condamnée au sens de l’article 1 est celle qui souffre
+d’addictions ou de troubles psychiques dont l’origine est la dépendance.
 Art. 3
-Siège, surveillance
-1. La fondation a son siège à Delémont.
-2. Elle est placée sous la surveillance de l’autorité compétente du canton
-du Jura.
 
-1
+But
 
-Fondation pour toxicomanes internés et condamnés – R
+La Fondation a pour but d’accompagner ou de soutenir des projets
+présentés par les cantons latins et novateurs dans la prise en charge
+institutionnelle ou ambulatoire de délinquants *) souffrant d’addictions
+internés et condamnés.
+*) Les
+
+termes du présent règlement désignant des personnes s’appliquent
+indifféremment aux femmes et aux hommes.
 
 Art. 4
+Siège, surveillance
+1 La Fondation a son siège à Delémont.
+2 Elle est placée sous la surveillance de 1’autorité compétente du canton du
+Jura.
+1
+
+Fondation latine Projets pilotes - Addictions – R
+
+Art. 5
 
 342.17
 
 Dotation
 
-1. Le capital de dotation est constitué par un montant de 1 500 000 francs.
-Le canton du Jura verse une contribution de 300 000 francs et les autres
-cantons concordataires une contribution de 200 000 francs.
-2. Par décision prise à l’unanimité de ses membres, la Conférence
-romande des autorités cantonales compétentes en matière pénitentiaire
-(la Conférence) peut autoriser un canton à faire un apport en nature en
-lieu et place de sa contribution financière.
-Art. 5
+Le capital de dotation est constitué par l’apport à la Fondation de la totalité
+de l’actif net de la Fondation romande pour toxicomanes internés et
+condamnés selon bilan de liquidation approuvé par la Conférence.
+Art. 6
 
 Ressources
 
-1. Les ressources de la fondation sont :
-a) le produit des prix de pension encaissés auprès de l’autorité de
-placement pour les pensionnaires des établissements spécialisés
-dont elle est propriétaire ;
-b) les subventions.
-2. La fondation peut, moyennant l’accord de son conseil, recevoir des
-dons et toute autre donation en nature susceptibles de contribuer à la
-réalisation de son but.
-3. En outre, les cantons concordataires, hormis le canton du Tessin,
-couvrent le déficit d’exploitation des établissements administrés par la
-fondation, la participation de chacun étant arrêtée annuellement en
-fonction :
-a) de la population de résidence de chaque canton pour la moitié du
-déficit ;
-b) du nombre de journées de placement ordonnées par chaque canton
-pour l’autre moitié du déficit.
-Art. 6
+1 Les ressources de la Fondation sont constituées par :
+
+a) les revenus de son patrimoine ;
+b) les dons et les legs ;
+c) les éventuelles contributions financières des cantons concordataires, sur
+décision de la Conférence ;
+d) tout autre revenu ou libéralité.
+2 La Fondation peut, moyennant l’accord de son conseil, recevoir des dons
+et toute autre donation en nature susceptible de contribuer à la réalisation
+de son but.
+Art. 7
 
 Organes
 
-Les organes de la fondation sont :
-a) le conseil de fondation ;
-b) le contrôleur des finances.
-Art. 7
-Constitution et organisation du conseil de fondation
-1. Le conseil de fondation est formé de sept à neuf membres. Le président
-et le secrétaire de la Conférence en font partie de droit. Les autres sont
+Les organes de la Fondation sont :
+a) le Conseil de fondation ;
+b) l’organe de révision.
+Art. 8
+Constitution et organisation du Conseil de fondation
+1 Le Conseil de fondation est formé de 7 à 9 membres. Le président et le
+secrétaire général de la Conférence en font partie de droit. Les autres sont
 désignés par la Conférence.
-2. Les membres désignés, nommés pour une période de quatre ans, sont
+2 Les membres désignés, nommés pour une période de quatre ans, sont
 rééligibles pour trois périodes au plus.
+3 Le Conseil de fondation décide librement de son organisation interne. Il
+peut constituer un bureau et peut déléguer des pouvoirs déterminés à 1’un
+ou à l’autre de ses membres, ou encore à des tiers.
+4 Il désigne les personnes autorisées à représenter la Fondation envers les
+tiers et détermine le mode de signatures.
+5 Le Conseil de fondation se réunit aussi souvent que les affaires de la
+Fondation 1’exigent, mais au moins une fois par an. La présence de la
+majorité des membres est requise pour que le Conseil puisse délibérer
+valablement.
 
 2
 
-Fondation pour toxicomanes internés et condamnés – R
+Fondation latine Projets pilotes - Addictions – R
 
 342.17
 
-3. Le conseil de fondation décide librement de son organisation interne. Il
-peut déléguer des pouvoirs déterminés à l’un ou l’autre de ses membres
-ou encore à des tiers. Il désigne les personnes autorisées à représenter la
-fondation envers les tiers et détermine le mode de signature.
-4. Le conseil de fondation se réunit aussi souvent que les affaires de la
-fondation l’exigent, mais au moins deux fois par an. La présence de la
-majorité des membres est requise pour que le conseil puisse délibérer
-valablement. Les décisions sont prises à la majorité des voix exprimées.
-Elles peuvent également être prises par voie de circulation. En cas
-d’égalité des voix, c’est le président qui départage. Il est tenu un
-procès-verbal des décisions, signé par le président et le secrétaire du
-conseil.
-Art. 8
+6 Les décisions sont prises à la majorité des voix exprimées. Elles peuvent
 
-Attributions du conseil de fondation
-
-1. Le conseil de fondation est l’organe responsable de l’administration, de
-la direction et de la gestion de la fondation.
-2. Il dispose à cet effet des pouvoirs les plus étendus, sous réserve
-toutefois de la nomination de la direction des établissements spécialisés
-propriété de la fondation pour laquelle l’accord de la Conférence est
-nécessaire.
+également être prises par voie de circulation. En cas d’égalité des voix, le
+président départage. Il est tenu un procès-verbal des décisions.
 Art. 9
 
-Contrôleur des finances
+Attributions du Conseil de fondation
 
-1. L’organe chargé du contrôle des comptes du Département de la justice
-et de l’intérieur du canton du Jura a qualité pour vérifier chaque année
-la gestion, les comptes et les placements de la fortune.
-2. Il doit établir chaque année, à l’intention du conseil de fondation et de
-l’autorité de surveillance, un rapport écrit sur le résultat de ses
-investigations.
+1 Le Conseil de fondation est l’organe responsable de l’administration, de la
+
+direction et de la gestion de la Fondation.
+2 Sur proposition du secrétaire du Conseil, il se prononce sur
+l’accompagnement et le soutien de projets-pilotes.
+3 Le cas échéant, il alloue une aide financière sur la base d’un mandat de
+prestation définissant les objectifs à atteindre, leur financement et la
+procédure d’évaluation.
 Art. 10
 
-Rapport de gestion
+Organe de révision
 
-Chaque année, le conseil de fondation adresse à la Conférence un rapport
-de gestion exposant son activité et celle de la fondation.
+1 Le Contrôle des finances du canton du Jura a qualité pour vérifier chaque
+
+année la gestion, les comptes et les placements de la fortune.
+
+2 Il doit établir chaque année, à l’intention du Conseil de fondation et de
+
+l’autorité de surveillance, un rapport écrit sur le résultat de ses
+investigations.
 Art. 11
 
-Haute surveillance
+Rapport d’activité
 
-Sous réserve des dispositions du code civil suisse, la Conférence est
-l’organe supérieur de surveillance de la fondation ; elle est compétente
-notamment pour :
-– approuver la gestion ;
-– fixer le prix de pension ;
-– décider de la couverture du déficit.
+1 Chaque année, le Conseil de fondation adresse à la Conférence un rapport
+
+d’activité.
+
+2 Il le soumet préalablement à la Commission concordataire latine et à la
+
+Commission latine de probation pour avis.
+Art. 12
+
+Organe supérieur de surveillance
+
+Sous réserve des dispositions du code civil, la Conférence est l’organe
+supérieur de surveillance de la Fondation.
+Art. 13
+
+Dispositions transitoires et finales
+
+1
+
+Le présent règlement a été accepté à l’unanimité des membres de la
+Conférence.
+2 Il abroge le règlement du 10 décembre 1987 concernant la Fondation
+romande pour toxicomanes internés et condamnés à la date fixée par la
+Conférence après avoir constaté que la procédure de liquidation dedite
+Fondation est terminée.
+3 Il entre en vigueur à la date fixée par la Conférence, après avoir été adopté
+par les cantons concordataires selon les règles qui leur sont propres. 1)
+4 Il est publié sur le site internet de la Conférence.
 3
 
-Fondation pour toxicomanes internés et condamnés – R
-
-Art. 12
+Fondation latine Projets pilotes - Addictions – R
 
 342.17
 
-Entrée en vigueur
+1) Date d’entrée en vigueur : 1er juin 2014.
 
-1. Le présent règlement a été accepté à l’unanimité par les membres de la
-Conférence.
-2. Il entre en vigueur dès le 1er janvier 1989, après avoir été adopté par les
-cantons concordataires selon les règles qui leur sont propres.
-
-Version originelle
-Adoption par arrêté du 12.12.1989
-
-Version modifiée le 21.4.1991
-Adoption par arrêté du 3.9.1991
+Adopté par le Conseil d’Etat le 26.2.2013.
 
 4

@@ -1,190 +1,195 @@
 ---
 jurisdiction: "FR"
 number: "342.17"
-title: "Reglement über die Stiftung für Rauschgiftabhängige im Straf- und Massnahmenvollzug"
+title: "Reglement über die Stiftung der lateinischen Schweiz Pilotprojekte - Sucht"
 lang: "de"
-version: "1991-09-03"
-source: "https://www.lexfind.ch/tolv/19751/de"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/19753/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4566"
 format: "pdf"
 ---
 
 342.17
 Reglement
-vom 10. Dezember 1987
+vom 22. März 2012
 
-über die Stiftung für Rauschgiftabhängige im Straf- und
-Massnahmenvollzug
+über die Stiftung der lateinischen Schweiz Pilotprojekte –
+Sucht
 
-Die westschweizerische Konferenz der für das Gefängniswesen
-zuständigen kantonalen Behörden (Konferenz)
-gestützt auf das Konkordat vom 22. Oktober 1984 über den Straf- und
-Massnahmenvollzug an Erwachsenen und jungen Erwachsenen in den
-westschweizerischen Kantonen und im Kanton Tessin (Konkordat);
+Die Konferenz der für den Vollzug von Strafen und
+Massnahmen zuständigen kantonalen Behörden der
+lateinischen Schweiz (die Konferenz)
+gestützt auf Artikel 387 Abs. 5 StGB;
+gestützt auf die Artikel 1 und 4 Abs. 2 Bst. b und e des Konkordats vom 10.
+April 2006 über den Vollzug der Freiheitsstrafen und Massnahmen an
+Erwachsenen und jungen Erwachsenen in den Kantonen der lateinischen
+Schweiz (nachfolgend: Konkordat der lateinischen Schweiz);
 
 beschliesst:
 Art. 1
-
 Errichtung
-
-Für
-Rauschgiftabhängige
-im
-Massnahmenvollzug
-und
-für
-Rauschgiftabhängige, welche zu einer Strafe verurteilt wurden, wird eine
-Stiftung des öffentlichen Rechts errichtet. Diese trägt den Namen
-«Westschweizer Stiftung für Rauschgiftabhängige im Straf- und
-Massnahmenvollzug».
+Es wird eine öffentlich-rechtliche Stiftung errichtet zur Förderung der
+Erprobung neuer Formen des Straf- und Massnahmenvollzugs für
+suchtbedingt verurteilte Personen, die den Namen «Stiftung der
+lateinischen Schweiz Pilotprojekte – Sucht» (nachfolgend: die Stiftung)
+trägt.
 Art. 2
 
-Zweck
+Definition
 
-Die Stiftung hat zum Zweck:
-a) das Angebot an Therapieplätzen einerseits für Rauschgiftabhängige im
-Massnahmenvollzug und andererseits für Rauschgiftabhängige im
-Strafvollzug, die sich während der Haft einer Behandlung unterziehen
-wollen, zu erweitern;
-b) verschiedene geeignete Anstalten, die dieser besonderen Aufgabe
-entsprechen, einzurichten und zu verwalten;
-c) die Errichtung und Verwaltung von geeigneten Therapieheimen für
-Rauschgiftabhängige, deren Kontrolle rechtlich der Konferenz zusteht,
-zu unterstützen und sich daran finanziell zu beteiligen.
+Mit den verurteilten Personen im Sinne des Artikels 1 sind Personen
+gemeint, die unter einer Sucht oder psychischen Störungen leiden, die auf
+eine Abhängigkeit zurückzuführen sind.
 Art. 3
-Sitz, Aufsicht
-1. Die Stiftung hat ihren Sitz in Delsberg.
+Zweck
+Die Stiftung hat zum Zweck, Projekte zu begleiten oder zu unterstützen, die
+von Kantonen der lateinischen Schweiz vorgebracht werden und die
+innovative Herangehensweisen in der stationären oder ambulanten
+Betreuung von suchtkranken straffälligen Personen *) im Straf- oder
+Massnahmenvollzug aufweisen.
+*) Die
+
+in diesem Reglement verwendeten Personenbezeichnungen gelten
+gleichermassen für Frauen und Männer.
 
 1
 
-Stiftung für Rauschgiftabhängige im Straf- und Massnahmenvollzug – R
+Stiftung der lateinischen Schweiz Pilotprojekte - Sucht – R
+
+Art. 4
 
 342.17
 
-2. Sie wird der Aufsicht der zuständigen Behörde des Kantons Jura
+Sitz, Aufsicht
+
+1 Die Stiftung hat ihren Sitz in Delsberg.
+2 Sie wird der Aufsicht der zuständigen Behörde des Kantons Jura
 unterstellt.
-Art. 4
+
+Art. 5
 
 Dotation
 
-1. Das Dotationskapital beträgt 1 500 000 Franken.
-Der Kanton Jura leistet einen Beitrag von 300 000 Franken, die anderen
-Konkordatskantone je 200 000 Franken.
-2. Mit einstimmigem Beschluss ihrer Mitglieder kann die Konferenz einen
-Kanton ermächtigen, seinen Anteil statt durch den finanziellen Beitrag
-durch eine Sachleistung zu erbringen.
-Art. 5
-Geldmittel
-1. Die Geldmittel der Stiftung bestehen aus:
-a) dem Ertrag der Pensionspreise, welche die Einweisungsbehörde für
-die Insassen dieser Anstalten, deren Eigentümerin sie ist, bezahlen;
-b) den Subventionen.
-2. Die Stiftung kann mit Zustimmung des Stiftungsrates Spenden und jede
-andere Sachschenkung, die geeignet ist, zur Verwirklichung des
-Zweckes beizutragen, entgegennehmen.
-3. Darüber hinaus decken die Konkordatskantone, mit Ausnahme des
-Kantons Tessin, das Betriebsdefizit der Anstalten, die von der Stiftung
-verwaltet werden. Die Beteiligung eines jeden erfolgt nach
-alljährlichem Beschluss im Verhältnis:
-a) zu der sich in jedem Kanton aufhaltenden Bevölkerung für die
-Hälfte des Defizites;
-b) zur Anzahl der von jedem Kanton angeordneten Einweisungstage
-für die andere Hälfte des Defizites.
+Das Dotationskapital wird gemäss der von der Konferenz genehmigten
+Liquidationsbilanz aus dem gesamten Nettovermögen der Stiftung für
+Rauschgiftabhängige im Straf- und Massnahmenvollzug in die Stiftung
+eingebracht.
 Art. 6
+Geldmittel
+1 Die Geldmittel der Stiftung bestehen aus:
+a) den Einnahmen aus dem Stiftungsvermögen;
+b) Spenden und Legaten;
+c) den allfälligen finanziellen Beiträgen der Konkordatskantone, auf
+Beschluss der Konferenz;
+d) allen weiteren Einnahmen oder Schenkungen.
+2 Die Stiftung kann mit Zustimmung des Stiftungsrates Spenden und jede
+andere Sachschenkung entgegennehmen, die geeignet ist, zur
+Verwirklichung des Stiftungszweckes beizutragen.
+Art. 7
 
 Organe
 
 Die Organe der Stiftung sind:
 a) der Stiftungsrat;
-b) das Kontrollorgan.
-Art. 7
+b) die Revisionsstelle.
+Art. 8
+
 Ernennung und Organisation des Stiftungsrates
-1. Der Stiftungsrat setzt sich aus sieben bis neun Mitgliedern zusammen.
+
+1 Der Stiftungsrat setzt sich aus sieben bis neun Mitgliedern zusammen.
+
 Der Präsident und der Sekretär der Konferenz sind von Rechts wegen
 Mitglieder. Die anderen Mitglieder werden durch die Konferenz
 bezeichnet.
+2 Die bezeichneten Mitglieder, die für eine Periode von vier Jahren ernannt
+werden, sind für höchstens drei Perioden wiederwählbar.
+3 Der Stiftungsrat entscheidet frei über seine interne Organisation. Er kann
+ein Büro eröffnen und bestimmte Aufgaben an eines seiner Mitglieder oder
+auch an Dritte übertragen.
 
 2
 
-Stiftung für Rauschgiftabhängige im Straf- und Massnahmenvollzug – R
+Stiftung der lateinischen Schweiz Pilotprojekte - Sucht – R
 
 342.17
 
-2. Die bezeichneten Mitglieder, welche für eine Periode von vier Jahren
-ernannt werden, sind für höchstens drei Perioden wiederwählbar.
-3. Der Stiftungsrat entscheidet frei über seine interne Organisation. Er
-kann bestimmte Aufgaben an eines seiner Mitglieder oder auch an
-Dritte delegieren. Er bezeichnet die Personen, die ermächtigt sind, die
-Stiftung gegenüber Dritten zu vertreten, und bestimmt die Art der
-Unterzeichnung.
-4. Der Stiftungsrat versammelt sich so oft, als es die
-Stiftungsangelegenheiten erfordern, jedoch mindestens zweimal
-jährlich. Damit er gültig beraten kann, ist die Anwesenheit der Mehrheit
-der Mitglieder erforderlich. Die Beschlüsse erfolgen aufgrund der
-Mehrheit der abgegebenen Stimmen. Sie können ebenfalls auf dem
-Zikulationswege erfolgen. Bei Stimmengleichheit kommt dem
-Präsidenten der Stichentscheid zu. Die Beschlüsse sind in einem
-Protokoll festzuhalten, das vom Präsidenten und dem Sekretär des
-Stiftungsrates zu unterzeichnen ist.
-Art. 8
+4 Er bezeichnet die Personen, die ermächtigt sind, die Stiftung gegenüber
+
+Dritten zu vertreten, und bestimmt die Art der Unterzeichnung.
+5
+Der Stiftungsrat versammelt sich so oft, wie es die
+Stiftungsangelegenheiten erfordern, jedoch mindestens einmal jährlich. Zur
+rechtsgültigen Beratung ist die Anwesenheit der Mehrheit der Mitglieder
+erforderlich.
+6 Die Beschlüsse erfolgen aufgrund der Mehrheit der abgegebenen
+Stimmen. Sie können ebenfalls auf dem Zirkulationsweg erfolgen. Bei
+Stimmengleichheit kommt dem Präsidenten der Stichentscheid zu. Die
+Beschlüsse werden in einem Protokoll festgehalten.
+Art. 9
 
 Befugnisse des Stiftungsrates
 
-1. Der Stiftungsrat ist das verantwortliche Organ für die Verwaltung, die
+1 Der Stiftungsrat ist das verantwortliche Organ für die Verwaltung, die
+
 Leitung und die Geschäftsführung der Stiftung.
-2. Er verfügt zu diesem Zweck über weitestgehende Befugnisse, unter
-Vorbehalt jedoch der Bestellung der Direktion der geeigneten
-Anstalten, die im Eigentum der Stiftung stehen. Für die Bestellung
-dieser Direktion ist das Einverständnis der Konferenz erforderlich.
-Art. 9
-
-Kontrollorgan
-
-1. Das mit der Kontrolle der Abrechnungen des Departementes für Justiz
-und des Innern des Kantons Jura betraute Organ ist zuständig, jedes
-Jahr die Geschäftsführung, die Rechnungen und die Anlagen des
-Vermögens zu überprüfen.
-2. Es muss jährlich zuhanden des Stiftungsrates und der Aufsichtsbehörde
-einen schriftlichen Bericht über das Ergebnis seiner Ermittlungen
-erstellen.
+2 Er entscheidet auf Antrag der Sekretärin oder des Sekretärs des
+Stiftungsrats über die Begleitung und Unterstützung von Pilotprojekten.
+3 Er gewährt gegebenenfalls eine Finanzhilfe auf der Grundlage eines
+Leistungsauftrags, in dem die zu erreichenden Ziele, deren Finanzierung
+sowie das Bewertungsverfahren festgelegt sind.
 Art. 10
+
+Revisionsstelle
+
+1
+
+Die Finanzkontrolle des Kantons Jura ist zuständig, jährlich die
+Geschäftsführung, die Rechnungen und die Vermögensanlagen zu prüfen.
+2 Sie muss jährlich zuhanden des Stiftungsrats und der Aufsichtsbehörde
+einen schriftlichen Bericht über das Ergebnis ihrer Ermittlungen erstellen.
+Art. 11
 
 Geschäftsbericht
 
-Jedes Jahr unterbreitet der Stiftungsrat der Konferenz
-Geschäftsbericht über seine Tätigkeit und diejenige der Stiftung.
+1
 
-einen
-
-3
-
-Stiftung für Rauschgiftabhängige im Straf- und Massnahmenvollzug – R
-
-Art. 11
-
-342.17
+Der Stiftungsrat unterbreitet der Konferenz jährlich einen
+Geschäftsbericht.
+2 Er unterbreitet den Bericht vorgängig der Konkordatskommission der
+lateinischen Schweiz und der Kommission für Bewährungshilfe der
+lateinischen Schweiz zur Stellungnahme.
+Art. 12
 
 Oberaufsicht
 
 Unter Vorbehalt der Bestimmungen des Schweizerischen Zivilgesetzbuches
-ist die Konferenz die obere Aufsichtsbehörde der Stiftung; sie ist
-insbesondere zuständig für:
-– die Genehmigung der Geschäftsführung;
-– die Festsetzung des Pensionspreises;
-– den Entscheid über die Deckung des Fehlbetrages.
-Art. 12
+ist die Konferenz die obere Aufsichtsbehörde der Stiftung.
+Art. 13
 
-Inkrafttreten
+Übergangs- und Schlussbestimmungen
 
-1. Das vorliegende Reglement wurde von den Konferenzmitgliedern
-einstimmig angenommen.
-2. Es tritt am 1. Januar 1989 in Kraft, nachdem es von den
-Konkordatskantonen gemäss deren eigenem Recht angenommen wurde.
+1
 
-Ursprüngliche Fassung
-Genehmigung durch Beschluss vom 12.12.1989
+Dieses Reglement wurde von den Konferenzmitgliedern einstimmig
+angenommen.
+3
 
-Am 21.4.1991 geänderte Fassung
-Genehmigung durch Beschluss vom 3.9.1991
+Stiftung der lateinischen Schweiz Pilotprojekte - Sucht – R
+
+342.17
+
+2
+
+Das Reglement vom 10. Dezember 1987 über die Stiftung für
+Rauschgiftabhängige im Straf- und Massnahmenvollzug wird auf das von
+der Konferenz festgelegte Datum aufgehoben, nachdem festgestellt wurde,
+dass das Liquidationsverfahren der besagten Stiftung abgeschlossen ist.
+3 Das Reglement tritt am von der Konferenz festgelegten Datum in Kraft,
+nachdem es von den Konkordatskantonen gemäss deren eigenem Recht
+verabschiedet wurde. 1)
+4 Es wird auf der Internetseite der Konferenz veröffentlicht.
+1) Datum des Inkrafttretens : 1. Juni 2014.
+
+Vom Staatsrat am 26.2.2013 verabschiedet.
 
 4
