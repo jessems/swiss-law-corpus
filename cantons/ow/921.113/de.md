@@ -1,97 +1,87 @@
 ---
 jurisdiction: "OW"
 number: "921.113"
-title: "Ausführungsbestimmungen zur Förderung besonders umweltfreundlicher und nachhaltiger Bewirtschaftungsformen, Anlagen und Einrichtungen"
+title: "Ausführungsbestimmungen über die Förderung der Landschaftsqualität und Vernetzung"
 lang: "de"
-version: "2010-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/921.113/versions/619/show_as_json"
+version: "2014-06-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/921.113/versions/862/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13180"
 format: "lexwork"
 ---
 
 921.113
 
-Ausführungsbestimmungen<br>zur Förderung besonders umweltfreundlicher und nachhaltiger Bewirtschaftungsformen, Anlagen und Einrichtungen
+Ausführungsbestimmungen<br>über die Förderung der Landschaftsqualität und Vernetzung
 
-vom 01.12.2009 (Stand 01.01.2010)
+vom 06.05.2014 (Stand 01.06.2014)
 
 Der Regierungsrat des Kantons Obwalden,
 
-gestützt auf Artikel 3 Absatz 1 Buchstabe c des kantonalen Landwirtschaftsgesetzes vom 25. Januar 2008[^1],
+gestützt auf Artikel 75 Ziffer 2 der Kantonsverfassung vom 19. Mai 1968[^1] sowie Artikel 3 Absatz 1 Buchstabe c und f des kantonalen Landwirtschaftsgesetzes vom 25. Januar 2008[^2],
 
 beschliesst:
 
-# 1. Grundsatz
+# 1. Grundsatz und Voraussetzungen
 
 ###### Art. 1 Grundsatz
 
-<sup>1</sup> Der Kanton fördert mit Beiträgen im Rahmen des jährlichen Voranschlags Massnahmen zur Verbesserung der ökologischen Qualität bei Vernetzungsprojekten.
+<sup>1</sup> Der Kanton fördert im Rahmen von Landschaftsqualitätsprojekten Massnahmen zur Erhaltung, Förderung und Weiterentwicklung vielfältiger Kulturlandschaften und im Rahmen von Vernetzungsprojekten die Vernetzung von Biodiversitätsförderflächen mit Beiträgen.
 
 ###### Art. 2 Voraussetzungen
 
-<sup>1</sup> Beiträge für Massnahmen zur Verbesserung der ökologischen Qualität bei Vernetzungsprojekten werden ausgerichtet, wenn diese im Kanton liegen und die Voraussetzungen von Art. 3, 4 und 6 der Öko-Qualitätsverordnung des Bundes (ÖQV)[^2] erfüllen bzw. durch die Massnahmen diese Voraussetzungen erfüllt werden.
+<sup>1</sup> Beiträge für die Förderung von Massnahmen zur Umsetzung von Landschaftsqualitätsprojekten sowie von Vernetzungsprojekten werden ausgerichtet, wenn diese im Kanton liegen und die Voraussetzungen von Art. 61 bis 64 der Direktzahlungsverordnung[^3] erfüllen.
+
+# 2. Beiträge
 
 ###### Art. 3 Beiträge
 
-<sup>1</sup> Beiträge im Umfang von höchstens 60 Prozent der anrechenbaren Kosten werden der Trägerschaft ausgerichtet für:
+<sup>1</sup> Die Höhe der Beiträge je Massnahme bei den Landschaftsqualitätsbeiträgen richtet sich nach den vom Bundesamt für Landwirtschaft genehmigten Ansätzen im kantonalen Landschaftsqualitätsprojekt. Diese betragen im Rahmen des jährlichen Budgets höchstens 10 Prozent als Gegenleistung zu den vom Bund übernommenen 90 Prozent.
 
-- a. die Neupflanzung von standortgerechten Hecken, Feld- und Ufergehölzen sowie Einzelbäumen und Alleen mit einheimischen Arten;
-- b. die Neuerstellung und die periodische Wiederinstandstellung von Wassergraben, Tümpeln und Teichen;
-- c. die Neuanlage und die periodische Wiederinstandstellung von Trockenmauern, Steinhaufen und -wällen;
-- d. standortgerechte Impfsaaten zur Förderung der Artenvielfalt auf extensiv und wenig intensiv genutzten ökologischen Ausgleichsflächen.
+<sup>2</sup> Die Höhe der Beiträge für die Vernetzungsprojekte entsprechen den Beiträgen gemäss Anhang 7 Ziffer 3.2.1 der Direktzahlungsverordnung[^4]. Diese betragen im Rahmen des jährlichen Budgets höchstens 10 Prozent als Gegenleistung zu den vom Bund übernommenen 90 Prozent.
 
-<sup>2</sup> Beiträge unter Fr. 100.– werden nicht ausbezahlt.
+# 3. Verfahren
 
-###### Art. 4 Anrechenbare Kosten
+###### Art. 4 Beitragsgesuche und Auszahlung der Beiträge
 
-<sup>1</sup> Als anrechenbare Kosten nach Art. 3 Abs. 1 dieser Ausführungsbestimmungen gelten nur jene Kosten, die in unmittelbarem Zusammenhang mit den Massnahmen zur Verbesserung der ökologischen Qualität stehen.
+<sup>1</sup> Für die Anmeldung und Einreichung des Beitragsgesuchs sowie für die Auszahlung der Beiträge gemäss Art. 3 dieser Ausführungsbestimmungen gelten sinngemäss die Bestimmungen von Art. 98 bis 100 beziehungsweise Art. 109 und 110 der Direktzahlungsverordnung[^5].
 
-<sup>2</sup> Das Amt für Landwirtschaft und Umwelt legt die anrechenbaren Kosten fest.
+###### Art. 5 Kontrollen und Verwaltungssanktionen
 
-<sup>3</sup> Die Gesuchsteller oder Gesuchstellerinnen haben sich mit wenigstens zehn Prozent an den anrechenbaren Kosten zu beteiligen.
+<sup>1</sup> Die Kontrolle zur Einhaltung der Bestimmungen dieser Ausführungsbestimmungen sowie allfällige Kürzungen oder Verweigerungen von Beiträgen richten sich nach Art. 101 bis 107 der Direktzahlungsverordnung[^6] und nach den Vorgaben in den vom Bundesamt für Landwirtschaft beziehungsweise vom Kanton genehmigten kantonalen Landschaftsqualitäts- und Vernetzungsprojekten.
 
-###### Art. 5 Beitragsausschluss
+<sup>2</sup> Die Kontrollen werden, soweit möglich, zusammen mit den andern öffentlich-rechtlichen Kontrollen zum Bezug der Direktzahlungen nach der Direktzahlungsverordnung[^7] und der Ausführungsbestimmungen über ökologische Ausgleichszahlungen[^8] durchgeführt.
 
-<sup>1</sup> Für gleiche Massnahmen nach Art. 3 Abs. 1 dieser Ausführungsbestimmungen werden, mit Ausnahme der periodischen Wiederinstandstellung, nur einmal Beiträge ausgerichtet.
+###### Art. 6 Unterlagen
 
-<sup>2</sup> Massnahmen nach Art. 3 Abs. 1 dieser Ausführungsbestimmungen, welche gemäss dem Bundesgesetz über den Natur- und Heimatschutz (NHG)[^3] beitragsberechtigt sind, werden nicht unterstützt.
+<sup>1</sup> Das Amt für Landwirtschaft und Umwelt erlässt Weisungen über die Form und den Inhalt der Gesuche sowie über die Anforderungen an die Nachweispflicht und die Kontrolle und regelt Einzelheiten in einer Vereinbarung mit dem Gesuchsteller beziehungsweise der Gesuchstellerin.
 
-# 2. Verfahren
+**Informationen zum Erlass**
 
-###### Art. 6 Beitragsgesuche a. Einreichungstermin
+Ursprüngliche Fundstelle: OGS 2014, 19
 
-<sup>1</sup> Das Gesuch für Beiträge nach Art. 3 Abs. 1 dieser Ausführungsbestimmungen ist bis spätestens 31. Oktober beim Amt für Landwirtschaft und Umwelt einzureichen.
+Ursprüngliches Inkrafttreten: 1. Juni 2014
 
-###### Art. 7 b. Unterlagen
+Aufgehobener Erlass: AB zur Förderung besonders umweltfreundlicher und nachhaltiger Bewirtschaftungsformen, Anlagen und Einrichtungen vom 1. Dezemeber 2009 (OGS 2009, 58)
 
-<sup>1</sup> Die Gesuchsunterlagen für Beiträge nach Art. 3 Abs. 1 dieser Ausführungsbestimmungen müssen mindestens einen Planausschnitt mit den eingezeichneten Massnahmen sowie eine Zusammenstellung der Kosten und der Restfinanzierung enthalten.
-
-<sup>2</sup> Das Amt für Landwirtschaft und Umwelt erlässt Weisungen über die Form und den Inhalt der Gesuche sowie über die Anforderungen an die Nachweispflicht.
-
-###### Art. 8 Auszahlung der Beiträge
-
-<sup>1</sup> Die Beiträge werden nach Erbringen des Nachweises bis spätestens 31. Dezember des Gesuchsjahres ausbezahlt.
-
-# 3. Schlussbestimmungen
-
-###### Art. 9 Inkrafttreten
-
-<sup>1</sup> Diese Ausführungsbestimmungen treten am 1. Januar 2010 in Kraft.
-
-OGS 2009, 58
+OGS 2014, 19
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 01.12.2009 | 01.01.2010 | Erlass | Erstfassung | OGS 2009, 58 |
+| 06.05.2014 | 01.06.2014 | Erlass | Erstfassung | OGS 2014, 19 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 01.12.2009 | 01.01.2010 | Erstfassung | OGS 2009, 58 |
+| Erlass | 06.05.2014 | 01.06.2014 | Erstfassung | OGS 2014, 19 |
 
-[^1]: GDB 921.1
-[^2]: SR 910.14
-[^3]: SR 451
+[^1]: GDB 101.0
+[^2]: GDB 921.1
+[^3]: SR 910.13
+[^4]: SR 910.13
+[^5]: SR 910.13
+[^6]: SR 910.13
+[^7]: SR 910.13
+[^8]: GDB 786.111
