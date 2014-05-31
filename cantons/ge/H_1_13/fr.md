@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 13"
 title: "Loi sur la Fondation des parkings"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/171696/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/171697/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31059"
 format: "pdf"
 ---
@@ -103,8 +103,8 @@ Art. 16 Incompatibilité
 Les membres du conseil de fondation, quel que soit leur mode de désignation, ne doivent ni directement ni indirectement être fournisseurs de la fondation ou chargés de travaux pour
 son compte.
 Art. 17 Organe de contrôle
-1 Sous réserve de la compétence de l’inspection cantonale des finances et de l’accord du Conseil d’Etat, le conseil de fondation confie chaque année le contrôle des comptes à une
-société fiduciaire ou à des experts-comptables agréés étrangers à la gestion de la fondation.
+1 Sans préjudice des compétences des entités de surveillance de l’Etat et avec l’accord du Conseil d’Etat, le conseil de fondation confie chaque année le contrôle des comptes à une
+société fiduciaire ou à des experts-comptables agréés étrangers à la gestion de la fondation.(12)
 2 L’organe de contrôle établit chaque année un rapport écrit qui est soumis au conseil de fondation. Il est tenu d’assister à la réunion du conseil de fondation au cours de laquelle son
 rapport est examiné.
 Art. 18 Comptabilité
@@ -170,6 +170,7 @@ Entrée en vigueur
 14.09.2012
 12.10.2012
 04.10.2013
+13.03.2014
 
 28.02.2006
 16.05.2006
@@ -181,6 +182,7 @@ Entrée en vigueur
 23.03.2013
 08.12.2012
 01.01.2014
+01.06.2014
 
 Modifications :
 1. n. : 13A-13B;
@@ -196,3 +198,4 @@ a. : 13/2
 9. n.t. : 21/4
 10. n.t. : 13/a, 13A/1, 13B, 14/2
 11. n. : 19/4; n.t. : 18/1, 19/3; a. : 20
+12. n.t. : 17/1
