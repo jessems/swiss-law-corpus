@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/705"
 title: "Legge federale del 21 marzo 2003 sull'ingegneria genetica nel settore non umano (Legge sull'ingegneria genetica, LIG)"
 short: "LIG"
 lang: "it"
-version: "2013-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20131101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-705-20131101-it-pdf-a.pdf"
+version: "2014-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20140601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-705-20140601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’ingegneria genetica nel settore non umano
 814.91
 
 (Legge sull’ingegneria genetica, LIG)
-del 21 marzo 2003 (Stato 1° novembre 2013)
+del 21 marzo 2003 (Stato 1° giugno 2014)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 74 capoverso 1, 118 capoverso 2 lettera a e 120 capoverso 2
@@ -151,7 +151,7 @@ veicoli, i battelli e gli aeromobili.
 
 2
 
-Legge sull’ingegneria genetica
+Ingegneria genetica. L
 
 814.91
 
@@ -307,7 +307,7 @@ chiusi.
 
 4
 
-Legge sull’ingegneria genetica
+Ingegneria genetica. L
 
 Art. 11
 
@@ -452,7 +452,7 @@ particolari.
 Nuova espr. giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3233; FF 2009 4721). Di detta mod. é tenuto conto in tutto il presente testo.
 
-Legge sull’ingegneria genetica
+Ingegneria genetica. L
 
 814.91
 
@@ -478,12 +478,11 @@ Art. 18
 
 Accesso agli atti e informazione del pubblico
 
-1 Su domanda, ognuno ha diritto di accedere, presso l’autorità esecutiva competente,
+1 Il diritto di accedere a informazioni contenute in documenti ufficiali in merito
 
-alle informazioni rilevate nell’ambito dell’esecuzione della presente legge, di altre
-leggi federali o di accordi internazionali in merito all’utilizzazione di organismi
-geneticamente modificati o di prodotti da essi ottenuti. Tale diritto non sussiste se vi
-si oppongono interessi pubblici o privati preponderanti.
+all’utilizzazione di organismi geneticamente modificati o di prodotti da essi ottenuti
+è disciplinato dagli articoli 10e capoverso 4 e 10g della legge del 7 ottobre 198310
+sulla protezione dell’ambiente.11
 2 Le
 
 autorità, sentiti gli interessati, possono pubblicare le informazioni ottenute
@@ -501,6 +500,9 @@ proprietà, del loro modo d’impiego o della quantità usata, possono essere vi
 principi di cui agli articoli 6–9.
 2 In particolare, il Consiglio federale può:
 
+10
+11
+
 a.
 
 disciplinare il trasporto, l’importazione, l’esportazione e il transito;
@@ -514,16 +516,20 @@ c.
 
 prescrivere provvedimenti intesi a combattere determinati organismi geneticamente modificati o a prevenirne l’apparizione;
 
-d.
-
-prescrivere provvedimenti volti a evitare pregiudizi alla diversità biologica e
-alla sua utilizzazione sostenibile;
+RS 814.01
+Nuovo testo giusta l’art. 2 n. 3 del DF del 27 set. 2013 (Convenzione di Aarhus), in
+vigore dal 1° giu. 2014 (RU 2014 1021; FF 2012 3841).
 
 7
 
 814.91
 
 Protezione dell'equilibrio ecologico
+
+d.
+
+prescrivere provvedimenti volti a evitare pregiudizi alla diversità biologica e
+alla sua utilizzazione sostenibile;
 
 e.
 
@@ -579,14 +585,14 @@ protezione e di utilizzazione devono esservi rappresentati in modo adeguato.
 
 federale per l’emanazione di prescrizioni e alle autorità per l’esecuzione. Essa viene
 sentita in merito alle domande d’autorizzazione. Può emanare raccomandazioni
-relative a tali domande; in casi importanti e motivati, può chiedere preventivamente
-perizie ed esami.
 8
 
-Legge sull’ingegneria genetica
+Ingegneria genetica. L
 
 814.91
 
+relative a tali domande; in casi importanti e motivati, può chiedere preventivamente
+perizie ed esami.
 3 La Commissione collabora con altre commissioni federali e cantonali che si occu-
 
 pano di questioni legate alla biotecnologia.
@@ -640,17 +646,18 @@ le proprietà di organismi geneticamente modificati.
 mente modificati. Il Consiglio federale stabilisce quali dati concernenti organismi
 geneticamente modificati che sono stati rilevati sulla base di altre leggi federali
 debbano essere messi a disposizione dell’autorità federale che effettua il rilevamento.
-4 Le indicazioni a proposito della cui segretezza vi è un interesse degno di protezio-
-
-ne, quali le indicazioni concernenti i segreti d’affari e di fabbricazione, sono trattate
-in maniera confidenziale.
 
 9
 
 814.91
-Art. 25
 
 Protezione dell'equilibrio ecologico
+
+4 Le indicazioni a proposito della cui segretezza vi è un interesse degno di protezio-
+
+ne, quali le indicazioni concernenti i segreti d’affari e di fabbricazione, sono trattate
+in maniera confidenziale.
+Art. 25
 
 Tasse
 
@@ -672,7 +679,7 @@ piego nonché sulle opportunità e i rischi della biotecnologia.
 incaricate dell’adempimento dei compiti previsti nella presente legge.
 
 Capitolo 4: Rimedi giuridici
-Art. 2710
+Art. 2712
 
 Procedura di ricorso
 
@@ -692,15 +699,14 @@ Art. 29
 
 Ricorso delle autorità
 
-1 L’Ufficio federale dell’ambiente11 può impugnare con i rimedi giuridici del diritto
+1 L’Ufficio federale dell’ambiente13 può impugnare con i rimedi giuridici del diritto
 
 cantonale e del diritto federale le decisioni delle autorità cantonali prese in applicazione della presente legge e delle sue disposizioni d’esecuzione.
 2 Lo stesso diritto spetta anche ai Cantoni per controversie riguardanti gli effetti
 
 provenienti da Cantoni vicini.
-
-10
-11
+12
+13
 
 10
 
@@ -709,7 +715,7 @@ federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 
-Legge sull’ingegneria genetica
+Ingegneria genetica. L
 
 814.91
 
@@ -728,8 +734,8 @@ messa in commercio autorizzata di organismi geneticamente modificati, incombe
 esclusivamente alla persona soggetta all’obbligo di autorizzazione se gli organismi:
 a.
 
-sono contenuti in mezzi di produzione12 dell’agricoltura o della economia
-forestale13; o
+sono contenuti in mezzi di produzione14 dell’agricoltura o della economia
+forestale15; o
 
 b.
 
@@ -765,8 +771,8 @@ difettoso per il solo fatto che successivamente sia stato messo in commercio un
 prodotto migliorato.
 7 Il danno deve essersi verificato a causa:
 
-12
-13
+14
+15
 
 a.
 
@@ -793,7 +799,7 @@ Protezione dell'equilibrio ecologico
 8 È liberato dalla responsabilità civile colui che prova che il danno è stato causato da
 
 forza maggiore o da colpa grave del danneggiato o di terzi.
-9 Sono applicabili gli articoli 42–47e 49–53 del Codice delle obbligazioni14.
+9 Sono applicabili gli articoli 42–47e 49–53 del Codice delle obbligazioni16.
 10 La Confederazione, i Cantoni e i Comuni rispondono anch’essi secondo i capoversi 1–9.
 
 Art. 31
@@ -849,7 +855,7 @@ Garanzia
 Allo scopo di proteggere il danneggiato, il Consiglio federale può:
 a.
 
-14
+16
 
 12
 
@@ -858,7 +864,7 @@ forniscano garanzie, sotto forma di assicurazione o in altro modo, per coprire
 la loro responsabilità civile;
 RS 220
 
-Legge sull’ingegneria genetica
+Ingegneria genetica. L
 
 814.91
 
@@ -875,7 +881,7 @@ d.
 
 prevedere che la garanzia sia sospesa o cessi soltanto 60 giorni dopo il ricevimento della notifica.
 
-Capitolo 6: Disposizioni penali15
+Capitolo 6: Disposizioni penali17
 Art. 35
 1 Chiunque intenzionalmente:
 
@@ -925,11 +931,11 @@ j.
 
 viola prescrizioni particolari concernenti l’utilizzazione di organismi geneticamente modificati (art. 19),
 
-è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.16
+è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.18
 
-15
+17
 
-16
+18
 
 A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
 la chiave di conversione dell’art. 333 cpv. 2 – 6 del Codice penale (RS 311.0), nel testo
@@ -943,10 +949,10 @@ Nuovo testo della comminatoria giusta il n. I della LF del 19 mar. 2010, in vigo
 
 Protezione dell'equilibrio ecologico
 
-2 …17
+2 …19
 3 Se l’autore ha agito per negligenza, la pena è una pena pecuniaria sino a 180 ali-
 
-quote giornaliere.18
+quote giornaliere.20
 
 Capitolo 7: Disposizioni finali
 Art. 36
@@ -961,7 +967,7 @@ Periodo transitorio per l’impiego di geni resistenti agli antibiotici
 I geni resistenti agli antibiotici impiegati nella medicina umana e veterinaria possono
 essere utilizzati nelle immissioni sperimentali nell’ambiente fino al 31 dicembre
 2008.
-Art. 37a19
+Art. 37a21
 
 Periodo transitorio per la messa in commercio di organismi
 geneticamente modificati
@@ -977,18 +983,18 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200420
-All. n. 4, art. 54 cpv. 2 II° per.: 1° agosto 200521
-All. n. 3, art. 7a, 7c e 29 n. 1 lett. abis e aquater: 2 maggio 200622
+Data dell’entrata in vigore: 1° gennaio 200422
+All. n. 4, art. 54 cpv. 2 II° per.: 1° agosto 200523
+All. n. 3, art. 7a, 7c e 29 n. 1 lett. abis e aquater: 2 maggio 200624
 All. n. 3, rimanenti modifiche: ulteriormente
 
-17
-18
 19
-
 20
 21
+
 22
+23
+24
 
 14
 
@@ -1003,7 +1009,7 @@ DCF del 19 nov. 2003.
 RU 2005 2601 2293
 RU 2006 1425
 
-Legge sull’ingegneria genetica
+Ingegneria genetica. L
 
 814.91
 Allegato
@@ -1011,9 +1017,9 @@ Allegato
 
 Modifica del diritto vigente
 Le seguenti leggi sono modificate come segue:
-…23
+…25
 
-23
+25
 
 Le mod. possono essere consultate alla RU 2003 4803.
 
