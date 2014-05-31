@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.112"
 title: "Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/177.112/versions/865/show_as_json"
+version: "2014-06-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/177.112/versions/996/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18147"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals
 
-vom 09.12.2003 (Stand 01.01.2014)
+vom 09.12.2003 (Stand 01.06.2014)
 
 # 1. Allgemeine Bestimmungen
 
@@ -23,7 +23,7 @@ vom 09.12.2003 (Stand 01.01.2014)
 
 <sup>1</sup> Diese Verordnung regelt das Dienstverhältnis der beim Kanton tätigen Mitarbeiterinnen und Mitarbeiter.
 
-<sup>2</sup> Sie ist auf das Personal der Ausgleichskasse des Kantons Thurgau, der Familienausgleichskasse des Kantons Thurgau und der Pädagogischen Hochschule nur anwendbar, wenn und soweit die für diese Anstalten massgebenden Bestimmungen dies vorsehen.
+<sup>2</sup> Sie ist auf das Personal der AHV-Ausgleichskasse des Kantons Thurgau, der IV-Stelle des Kantons Thurgau, der Familienausgleichskasse des Kantons Thurgau und der Pädagogischen Hochschule nur anwendbar, wenn und soweit die für diese Anstalten massgebenden Bestimmungen dies vorsehen. \*
 
 <sup>3</sup> Sie findet keine Anwendung auf Magistratspersonen, auf das Personal der Thurgauer Kantonalbank, der Elektrizitätswerk des Kantons Thurgau AG, der Gebäudeversicherung des Kantons Thurgau und der Spital Thurgau AG.
 
@@ -862,6 +862,7 @@ ABl. 50/2003
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 09.12.2003 | 01.06.2004 | Erstfassung | ABl. 50/2003 |
+| § 1 Abs. 2 | 29.04.2014 | 01.06.2014 | geändert | ABl. 19/2014 |
 | § 4a | 16.01.2006 | 01.01.2006 | eingefügt | ABl. 3/2006 |
 | § 6 Abs. 1 | 23.11.2010 | 01.01.2011 | geändert | ABl. 47/2010 |
 | § 8 Abs. 2 | 25.09.2012 | 01.01.2013 | geändert | ABl. 40/2012 |
