@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.1"
 title: "Personalverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/125913/de"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/125921/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22521"
 format: "pdf"
 ---
@@ -73,9 +73,10 @@ Rektorin oder der Rektor durch Reglement fest, welche Leitungsfunktionen in der 
 Hochschule die entsprechenden Zuständigkeiten innehaben.
 7 Wo im Nachfolgenden die Zuständigkeit der Direktionen, der Staatskanzlei oder der Amtsvorsteherinnen
 
-und Amtsvorsteher gegeben ist, gilt diese auch für die Beauftragte oder den Beauftragten für Datenschutz
+und Amtsvorsteher gegeben ist, gilt diese auch für die Beauftragte oder den Beauftragten für Datenschutz,
 
-sowie für die Vorsteherin oder den Vorsteher der Finanzkontrolle. [Eingefügt am 17. 10. 2012]
+für die Vorsteherin oder den Vorsteher der Finanzkontrolle sowie die Generalsekretärin oder den
+Generalsekretär des Grossen Rates. [Fassung vom 19. 2. 2014]
 Art. 3
 Gleichstellung von Frauen und Männern
 1 Die Förderung der tatsächlichen Gleichstellung von Frauen und Männern hat insbesondere das Ziel,
@@ -137,6 +138,7 @@ Art. 7
 1 Die Mitarbeiterinnen und Mitarbeiter sind über Massnahmen zur Überwachung von Verhalten und
 
 Leistung mit technischen Mitteln vorgängig zu informieren.
+
 2 Vorbehalten bleiben Massnahmen im Rahmen eines gerichtspolizeilichen Ermittlungsverfahrens.
 
 Art. 8
@@ -204,6 +206,7 @@ kann die Schaffung von befristeten Stellen einschränken, soweit nicht die Justi
 4 Die Einreihung von neu geschaffenen Stellen wird durch das Personalamt überprüft. Artikel 196 bleibt
 
 vorbehalten. [Fassung vom 18. 8. 2010]
+
 5 ... [Aufgehoben am 18. 8. 2010]
 
 Art. 12
@@ -638,9 +641,9 @@ Bei Abweichung von den in Anhang II festgelegten Werten ist die Zustimmung des P
 erforderlich. [Fassung vom 18. 8. 2010]
 4 Das Anfangsgehalt der oder des Beauftragten für Datenschutz wird von der Justiz-, Gemeinde- und
 
-Kirchendirektion nach Rücksprache mit dem Präsidium der Oberaufsichtskommission nach den
-Grundsätzen von Artikel 39 und 40 festgelegt. Bei Abweichung von den in Anhang II festgelegten Werten
-ist die Zustimmung des Personalamts erforderlich. [Fassung vom 18. 8. 2010]
+Kirchendirektion nach Rücksprache mit dem Präsidium der Geschäftsprüfungskommission [Fassung vom
+19. 2. 2014] nach den Grundsätzen von Artikel 39 und 40 festgelegt. Bei Abweichung von den in Anhang II
+festgelegten Werten ist die Zustimmung des Personalamts erforderlich. [Fassung vom 18. 8. 2010]
 5 Die Zuständigkeit zur Festlegung des Anfangsgehalts der Mitarbeiterinnen und Mitarbeiter der
 
 Universität, der Berner Fachhochschule und der Pädagogischen Hochschule richtet sich nach der
@@ -845,7 +848,7 @@ Geistliche,
 
 q
 
-Ratssekretärin oder Ratssekretär. [Eingefügt am 18. 8. 2010]
+Generalsekretärin oder Generalsekretär des Grossen Rates. [Fassung vom 19. 2. 2014]
 
 2 Der Regierungsrat legt für diese Funktionen den Gehaltsaufstieg oder die Anzahl der Gehaltsstufen
 
@@ -2996,9 +2999,9 @@ Schlichtungsverfahren nach Gleichstellungsgesetz
 
 Schlichtungsverfahren nach dem Einführungsgesetz [Fassung vom 18. 8. 2010] vom 16. November 1998
 zum Bundesgesetz über die Gleichstellung von Frau und Mann (EG GlG [BSG 152.072]).
-2 Bei Mitarbeiterinnen und Mitarbeitern, die vom Volk oder vom Grossen Rat gewählt werden, handelt an
+2 Bei Mitarbeiterinnen und Mitarbeitern, die vom Volk oder vom Grossen Rat gewählt werden, handelt
 
-Stelle der Anstellungsbehörde: [Fassung vom 18. 8. 2010]
+anstelle der Anstellungsbehörde: [Fassung vom 18. 8. 2010]
 a
 
 die Justizleitung für die Mitglieder der Gerichtsbehörden und der Staatsanwaltschaft, [Fassung
@@ -3015,8 +3018,12 @@ Regierungsstatthalter und für die oder den Beauftragten für Datenschutz,
 
 d
 
-der Regierungsrat für die Staatsschreiberin oder den Staatsschreiber und für die Ratssekretärin
-oder den Ratssekretär.
+der Regierungsrat für die Staatsschreiberin oder den Staatsschreiber, [Fassung vom 19. 2. 2014]
+
+e
+
+das Büro des Grossen Rates für die Generalsekretärin oder den Generalsekretär des Grossen
+Rates. [Eingefügt am 19. 2. 2014]
 
 3 Bei Diskriminierung durch sexuelle Belästigung erfolgt die Vertretung durch die Anstellungsbehörde
 
@@ -3067,7 +3074,6 @@ vom 2. 11. 2005]
 bisherigen Absatz 3]
 
 Art. 215
-
 Mutterschaft
 Mitarbeiterinnen, deren Kind am 13. Mai 2005 oder später geboren wird, haben Anspruch auf sechzehn
 Wochen Mutterschaftsurlaub unabhängig von den geleisteten Dienstjahren.
@@ -3161,7 +3167,7 @@ Bern, 18. Mai 2005
 Im Namen des Regierungsrates
 Die Präsidentin: Egger-Jenzer
 Der Staatsschreiber: Nuspliger
-Anhang I [Fassung vom 17. 10. 2012]
+Anhang I [Fassung vom 19. 2. 2014]
 Einreihung der Stellen in die Gehaltsklassen
 Mit * ergänzte Funktionen werden nach Artikel 34a durch die Bewertungskommission begleitet.
 GK Stellenbezeichnung
@@ -3174,10 +3180,11 @@ GK Stellenbezeichnung
 30 Vorsteher(in) Finanzkontrolle
 29 Direktor(in) Psychiatriezentrum Münsingen
 29 Direktor(in) Psychiatrische Dienste Biel-Seeland-Berner Jura
+29 Generalsekretär(in) des Grossen Rates [Eingefügt am 19. 2. 2014]
 29 Generalstaatsanwältin-Stellvertreterin, Generalstaatsanwalt-Stellvertreter
+
 29 Rektor(in) Pädagogische Hochschule (PH)
 29 Verwaltungsdirektor(in) Universität
-
 29 Vizedirektor(in) Klinik I
 29 Vorsteher(in) Amt für Berner Wirtschaft
 29 Vorsteher(in) Amt für Freiheitsentzug und Betreuung
@@ -3217,10 +3224,10 @@ GK Stellenbezeichnung
 28 Vorsteher(in) Finanzverwaltung
 28 Vorsteher(in) Kantonales Jugendamt
 28 Vorsteher(in) Kantonales Laboratorium
+
 28 Vorsteher(in) Kantonsapothekeramt
 28 Vorsteher(in) Mittelschul- und Berufsbildungsamt
 28 Vorsteher(in) Sozialamt
-
 28 Vorsteher(in) Spitalamt
 28 Vorsteher(in) Strassenverkehrs- und Schifffahrtsamt
 27 Abteilungsleiter(in) Klinik
@@ -3238,7 +3245,6 @@ GK Stellenbezeichnung
 27 Leiter(in) Ressourcen Direktion II
 27 Präsident(in) KESB
 27 Projektleiter(in) lI
-27 Ratssekretär(in)
 27 Staatsarchivar(in)
 27 Stv. Generalsekretär(in) II
 27 Ausserordentliche(r) Professor(in)
@@ -3260,9 +3266,9 @@ GK Stellenbezeichnung
 26 Vorsteher(in) Kantonale Sprachheilschule
 26 Vorsteher(in) regionales Betreibungs- und Konkursamt
 25 Abteilungsvorsteher(in) II
+
 25 Abteilungsvorsteher(in) II Polizei
 25 Bau-Projektmanager(in) l
-
 25 Direktor(in) Anstalt III
 25 Dozent(in) I
 25 Fachbereichsleiter(in) Inforama I
@@ -3303,9 +3309,9 @@ GK Stellenbezeichnung
 23 Abteilungsvorsteher(in) IV Polizei
 23 Abteilungsvorsteher(in) IV Spezialfahndung Polizei
 23 Architekt(in) I / Ingenieur(in) I
+
 23 Bereichsleiter I Anstalt
 23 Bereichsleiter(in) Fischerei I
-
 23 Bereichsleiter(in) Forstwirtschaft
 23 Bereichsleiter(in) Jagd
 23 Bereichsleiter(in) Naturschutz I
@@ -3346,9 +3352,9 @@ GK Stellenbezeichnung
 22 Gefängnisleiter(in) Ill
 22 HR-Fachspezialist(in) l
 22 Informatiker(in) lI
+
 22 Lehrer(in) / Berater(in) Inforama l
 22 Leiter(in) Personaldienst l
-
 22 Leiter(in) Finanzen IV
 22 Leiter(in) Fischereiwirtschaft
 22 Oberassistent(in)
@@ -3388,9 +3394,9 @@ GK Stellenbezeichnung
 21 Wissenschaftliche(r) Mitarbeiter(in) III
 20 Abteilungsvorsteher(in) VII
 20 Architekt(in) III / Ingenieur(in) III
+
 20 Assistent(in) I
 20 Assistenzarzt, -ärztin II
-
 20 Chef(in) Administration Polizei
 20 Dienstchef(in) Aus- und Weiterbildung Polizei
 20 Dienstchef(in) I
@@ -3431,8 +3437,8 @@ GK Stellenbezeichnung
 19 Fachspezialist(in) Finanz- und Rechnungswesen II
 19 Gruppenchef(in) Fahndung Polizei
 19 Höhere(r) Sachbearbeiter(in) II
-19 Informatiker(in) V
 
+19 Informatiker(in) V
 19 Lehrer(in) / Berater(in) Inforama lV
 19 Leiter(in) geschützte Werkstätten II
 19 Leiter(in) Hotellerie II
@@ -3474,8 +3480,8 @@ GK Stellenbezeichnung
 18 Personalfachmann,-frau l
 18 Leiter(in) Physiotherapie
 18 Leiter(in) Teilbereich Hotellerie I
-18 Leiter(in) von Teilbereichen Schulverwaltung
 
+18 Leiter(in) von Teilbereichen Schulverwaltung
 18 Milchwirtschaftliche(r) Inspektor(in)
 18 Mitarbeiter(in) I Fahndung Polizei
 18 Personalfachmann,-frau l
@@ -3517,8 +3523,8 @@ GK Stellenbezeichnung
 17 Mitarbeiter(in) II Fahndung Polizei
 17 Mitarbeiter(in) Regionale Einsatzzentrale Polizei
 17 Mitarbeiter(in) Unfalldienst Polizei
-17 Musiktherapeut(in)
 
+17 Musiktherapeut(in)
 17 Naturschutzaufseher(in) I
 17 Personalfachmann, -frau II
 17 Physiotherapeut(in) I
@@ -3559,8 +3565,8 @@ GK Stellenbezeichnung
 16 Mitarbeiter(in) I Polizei mit besonderen Aufgaben
 16 Mitarbeiter(in) I Verkehr Polizei
 16 Naturschutzaufseher(in) II
-16 Personalfachmann, -frau III
 
+16 Personalfachmann, -frau III
 16 Physiotherapeut(in) II
 16 Sachbearbeiter(in) Ia
 16 Sachbearbeiter(in) Tax. Gruppenchef, -chefin II
@@ -3602,8 +3608,8 @@ GK Stellenbezeichnung
 15 Übersetzer(in)-Terminologe / -Terminologin III
 15 Verkehrsexperte, -expertin lV
 15 Werkführer(in) Landwirtschaft I
-14 Aktivierungstherapeut(in) I
 
+14 Aktivierungstherapeut(in) I
 14 Betreuer(in) II
 14 Bibliotheksleiter(in) II
 14 Dipl. Krankenschwester, -pfleger DN I
@@ -3645,8 +3651,8 @@ GK Stellenbezeichnung
 13 Mitarbeiter(in) Sicherheitsdienst I
 13 Miterzieher(in) I
 13 Personalassistent(in) lII
-13 Pfleger(in) FA SRK II
 
+13 Pfleger(in) FA SRK II
 13 Pharma-Assistent(in) I
 13 Präparator(in)
 13 Sachbearbeiter(in) Id
@@ -3687,9 +3693,9 @@ GK Stellenbezeichnung
 11 Leitende(r) Telefonist(in) II
 11 Medizinische(r) Praxisassistent(in) II
 11 Miterzieher(in) III
+
 11 Pharma-Assistent(in) II
 11 Sachbearbeiter(in) IIa
-
 11 Sekretär(in) II
 11 Strassenmeister(in) II
 11 Technische(r) Sachbearbeiter(in) IV
@@ -3803,7 +3809,7 @@ Hotellerie-Mitarbeiter(in) IId
 
 6
 
-Kurier(in) I/Weibel(in) I
+Kurier(in) I/ Weibel(in) I
 
 6
 
@@ -4533,3 +4539,5 @@ Inkrafttreten
 2. Die Änderung in Anhang I betreffend Rektor(in) Berner Fachhochschule (BFH), Vorsteher(in)
 Alters- und Behindertenamt, Vorsteher(in) Amt für Kultur und Fachspezialist(in) I+D tritt
 rückwirkend auf den 1. Januar 2012 in Kraft.
+19.2.2014 V
+über die Organisation und die Aufgaben der Staatskanzlei, BAG 14–28 (II.), in Kraft am 1. 6. 2014

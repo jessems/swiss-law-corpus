@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.1"
 title: "Personalverordnung"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/125913/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/125921/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22521"
 format: "pdf"
 ---
@@ -75,8 +75,10 @@ Pédagogique désignées comme telles par le recteur ou la rectrice par voie de 
 
 7 Toute compétence ressortissant ci-après aux Directions, à la Chancellerie d'Etat ou aux chefs et cheffes
 
-d'office ressortit aussi au délégué ou à la déléguée à la protection des données ainsi qu'au chef ou à la
-cheffe du Contrôle des finances. [Introduit le 17. 10. 2012]
+d'office ressortit aussi au délégué ou à la déléguée à la protection des données, au chef ou à la cheffe du
+Contrôle des finances ainsi qu'au secrétaire général ou à la secrétaire générale du Grand Conseil. [Teneur
+du 19. 2. 2014]
+
 Art. 3
 Egalité entre femmes et hommes
 1 L’encouragement de la réalisation de l’égalité de fait entre femmes et hommes vise en particulier la
@@ -653,9 +655,9 @@ personnel est nécessaire. [Teneur du 18. 8. 2010]
 
 Direction de la justice, des affaires communales et des affaires ecclésiastiques, après consultation de la
 
-présidence de la Commission de haute surveillance, en vertu des principes fixés aux articles 39 et 40. En
-cas d'écart par rapport aux valeurs déterminées à l'annexe II, l'accord de l'Office du personnel est
-nécessaire. [Teneur du 18. 8. 2010]
+présidence de la Commission de gestion [Teneur du 19. 2. 2014] , en vertu des principes fixés aux articles
+39 et 40. En cas d'écart par rapport aux valeurs déterminées à l'annexe II, l'accord de l'Office du personnel
+est nécessaire. [Teneur du 18. 8. 2010]
 5 La fixation du traitement de départ des collaborateurs et collaboratrices de l'Université, de la Haute
 
 école spécialisée bernoise et de la Haute école pédagogique relève de la législation spéciale. En cas
@@ -871,7 +873,7 @@ ecclésiastiques,
 
 q
 
-secrétaire du parlement. [Introduite le 18. 8. 2010]
+secrétaire général ou secrétaire générale du Grand Conseil. [Teneur du 19. 2. 2014]
 
 2 Le Conseil-exécutif fixe chaque année la progression du traitement ou le nombre d'échelons octroyés à
 
@@ -3079,7 +3081,12 @@ et préfètes ainsi que le délégué ou la déléguée à la protection des don
 
 d
 
-le Conseil-exécutif pour le chancelier ou la chancelière et pour le ou la secrétaire du parlement.
+le Conseil-exécutif pour le chancelier ou la chancelière, [Teneur du 19. 2. 2014]
+
+e
+
+le Bureau du Grand Conseil pour le secrétaire général ou la secrétaire générale du Grand
+Conseil. [Introduite le 19. 2. 2014]
 
 3 En cas de discrimination par harcèlement sexuel, la représentation du canton incombe à l'autorité
 
@@ -3127,9 +3134,9 @@ du traitement annuel. [Teneur du 2. 11. 2005]
 4 La prime de fidélité peut être convertie totalement ou partiellement en congé payé. [Ancien alinéa 3]
 
 Art. 215
+
 Maternité
 Les agentes ayant donné naissance à un enfant le 13 mai 2005 ou plus tard ont droit à un congé de
-
 maternité de 16 semaines quel que soit leur nombre d’années de service.
 Art. 216
 Allocation d'entretien
@@ -3238,8 +3245,8 @@ CT Intitulé du poste
 29 Directeur(trice) du Centre psychiatrique de Münsingen
 29 Directeur(trice) des Services psychiatriques du Jura bernois-Bienne-Seelandl
 29 Recteur/trice de la Haute Ecole Pédagogique (HEP)
-29 Directeur administratif/directrice administrative de l'Université
 
+29 Directeur administratif/directrice administrative de l'Université
 29 Vice-directeur de clinique I
 29 Chef(fe) de l'Office de l'économie bernoise
 29 Chef(fe) de l'Office de la privation de liberté et des mesures d'encadrement
@@ -3250,6 +3257,7 @@ CT Intitulé du poste
 29 Chef(fe) de l'Office des ponts et chaussées
 29 Procureur(e) général(e) suppléant(e)
 29 Chef(fe) de l'Office des eaux et des déchets
+29 Secrétaire général(e) du Grand Conseil [Introduit le 19. 2. 2014]
 28 Médecin-chef(fe)
 28 Chef(fe) de service juridique de Direction Ia
 28 Chef(fe) des ressources de Direction I
@@ -3280,9 +3288,9 @@ CT Intitulé du poste
 28 Président(e) de tribunal
 28 Président(e) de l'autorité de conciliation
 28 Juge à titre principal de la Commission des recours en matière fiscale
+
 28 Procureur(e)
 28 Chef(fe) d'état major de la Direction de la magistrature
-
 28 Préfet(e)
 28 Chef(fe) de l'Office des personnes âgées et handicapées
 28 Chef(fe) de l'Office de la culture
@@ -3303,7 +3311,6 @@ CT Intitulé du poste
 27 Chef(fe) de l'Office de la communication [Teneur du 2. 7. 2008]
 27 Chef(fe) de l'Office des services centralisés de la Direction de l'instruction publique
 27 Chef(fe) de l'Office de la coordination environnementale et de l'énergie [Teneur du 26. 10. 2005]
-27 Secrétaire du parlement
 27 Chef(fe) de l'Office de l'information géographique
 27 Planificateur/trice des finances
 27 Délégué(e) à la protection des données
@@ -3324,8 +3331,8 @@ CT Intitulé du poste
 26 Conservateur/trice en chef du registre foncier
 26 Chef(fe) d'office régional des poursuites et des faillites
 25 Chef(fe) de projet IV
-25 Chef(fe) de projet de construction l
 
+25 Chef(fe) de projet de construction l
 25 Chef(fe) de section II
 25 Chef(fe) de section II Police
 25 Directeur/trice d'établissement III
@@ -3495,8 +3502,8 @@ CT Intitulé du poste
 19 Collaborateur/trice spécialisé(e) supérieur(e) II
 19 Directeur/trice d'ateliers protégés II
 19 Chef(fe) d'hôtellerie II
-19 Infirmier/ère clinicien(ne) I
 
+19 Infirmier/ère clinicien(ne) I
 19 Psychologue IV
 19 Réviseur(euse) II
 19 Assistant(e) social(e) I
@@ -3623,8 +3630,8 @@ d'opération, etc.
 16 Educateur/trice spécialisé(e) IV
 16 Cantonnier/ère chef(fe) de groupe
 16 Collaborateur/trice spécialisé(e) technique Ia
-16 Maître/sse de formation en hygiène dentaire à l'Université
 
+16 Maître/sse de formation en hygiène dentaire à l'Université
 16 Garde-faune II
 16 Comptable lI
 16 Spécialiste du personnel lll
@@ -3708,8 +3715,8 @@ d'opération, etc.
 13 Aide-éducateur/trice I
 13 Infirmier/ère-assistant(e) CC CRS II
 13 Pharmacien(ne)-assistant(e) I
-
 13 Préparateur/trice
+
 13 Collaborateur/trice spécialisé(e) Id
 13 Responsable de secrétariat III
 13 Artisan(e) spécialisé(e) II
@@ -3751,8 +3758,8 @@ d'opération, etc.
 11 Assistant(e) médical(e) II
 11 Aide-éducateur/trice III
 11 Pharmacien(ne)-assistant(e) II
-
 11 Collaborateur/trice spécialisé(e) IIa
+
 11 Secrétaire II
 11 Cantonnier/ère II
 11 Collaborateur/trice technique spécialisé(e) IV
@@ -4041,3 +4048,6 @@ Entrée en vigueur
 spécialisée bernoise (HESB), de chef(fe) de l'Office des personnes âgées et handicapées, de
 chef(fe) de l'Office de la culture et de spécialiste I+D entre en vigueur avec effet rétroactif au 1er
 janvier 2012.
+19.2.2014 O
+ROB 14–28 (II.); O sur l'organisation et les tâches de la Chancellerie d'Etat (O d'organisation CHA, OO
+CHA); en vigueur dès le 1. 6. 2014
