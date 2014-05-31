@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "171.110"
 title: "Geschäftsordnung des Kantonsrates Schaffhausen"
 lang: "de"
-version: "2013-11-08"
-source: "https://www.lexfind.ch/tolv/70804/de"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/70806/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14019"
 format: "pdf"
 ---
@@ -621,35 +621,40 @@ Antrag stellen will, hat beim Präsidium das Wort zu verlangen.
 2 Das Präsidium erteilt das Wort in der Reihenfolge der Anmeldungen.
 3 Sprecher und Sprecherinnen der Kommissionen und des Regierungsrates können das Wort jederzeit verlangen.
 4
-Das Wort kann jederzeit verlangt werden, um die Beachtung der
+Fraktionserklärungen in knapper Form sind zulässig. Sie dürfen
+höchstens drei Minuten dauern, sind vor Beginn der Sitzung dem
+Ratspräsidium anzumelden und in schriftlicher Form dem Ratssek25)
+retariat abzugeben. Eine Diskussion findet nicht statt.
+5 Das Wort kann jederzeit verlangt werden, um die Beachtung der
 Geschäftsordnung zu fordern oder Ordnungsanträge zu stellen.
-Ausserdem hat ein Ratsmitglied, das im Kantonsrat persönlich angegriffen worden ist, im Rahmen einer persönlichen Erklärung je4)
-derzeit das Recht auf eine kurze Erwiderung.
+Ausserdem hat ein Ratsmitglied, das im Kantonsrat persönlich angegriffen worden ist, im Rahmen einer persönlichen Erklärung je26)
+derzeit das Recht auf eine kurze Erwiderung
 
 § 42
 Zur gleichen Sache darf einem Ratsmitglied in der Regel das RedebeWort nicht mehr als zweimal erteilt werden. Einem Mitglied, das schränkung
 noch nicht gesprochen hat, muss das Wort vor andern Mitgliedern,
 die zur gleichen Sache schon gesprochen haben, erteilt werden.
-2 Schweifen Redner oder Rednerinnen ab, so werden sie vom Präsidium ermahnt, sich an das zur Beratung stehende Geschäft zu
-halten. Wird der Mahnung nicht Folge geleistet, so hat das Präsidium das Recht, dem Redner bzw. der Rednerin das Wort für dieses
 1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2012
+1/2015
 
 11
 
 171.110
 
 Geschäftsordnung des Kantonsrates Schaffhausen
+Schweifen Redner oder Rednerinnen ab, so werden sie vom Präsidium ermahnt, sich an das zur Beratung stehende Geschäft zu
+halten. Wird der Mahnung nicht Folge geleistet, so hat das Präsidium das Recht, dem Redner bzw. der Rednerin das Wort für dieses
 Geschäft zu entziehen. Erhebt der Redner bzw. die Rednerin Ein7)
 spruch gegen den Wortentzug, so entscheidet der Kantonsrat
 ohne Diskussion sofort.
 3 Durch Beschluss der Mehrheit der anwesenden Ratsmitglieder
 kann die Redezeit eingeschränkt werden.
-§ 43
+2
 
+§ 43
 Ordnungsruf
 
 1 Verletzt ein Ratsmitglied den Anstand oder äussert es sich belei7)
@@ -663,7 +668,6 @@ nungsruf, so entscheidet der Kantonsrat ohne Diskussion sofort.
 § 44
 Eintreten
 
-1
 Bei der Beratung einer Vorlage findet in der Regel zuerst eine
 Eintretensdiskussion statt. Sie gibt Gelegenheit, eine Beurteilung
 der Vorlage vorzunehmen und grundsätzlich Stellung zu beziehen.
@@ -672,8 +676,7 @@ Dabei haben die Sprechenden der Kommissionen und des Regierungsrates den Vorrang
 beschlossen. Kein Eintretensbeschluss ist erforderlich, wenn das
 Geschäft aus einem nicht teilbaren Antrag besteht, oder dessen
 Behandlung die Verfassung oder ein Gesetz vorschreibt.
-3
-Beschliesst der Rat Nichteintreten, so gilt das Geschäft als erledigt und wird von der Traktandenliste gestrichen.
+3 Beschliesst der Rat Nichteintreten, so gilt das Geschäft als erledigt und wird von der Traktandenliste gestrichen.
 4... 5)
 
 Beratung der
@@ -684,6 +687,8 @@ nicht zweimalige Beratung beschlossen wird.
 2 Der Kantonsrat 7) kann beschliessen, dass in der ersten Lesung
 die Verfassungs- und Gesetzesbestimmungen durch das Vizepräsidium vorgelesen werden.
 3... 5)
+
+1
 
 § 45
 
@@ -1346,7 +1351,7 @@ am 1. Januar 2003 (Amtsblatt 2002, S. 1759).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2014
+1/2015
 
 23
 
@@ -1381,6 +1386,10 @@ am 1. Januar 2009 (Amtsblatt 2008, S. 1663).
 1. Januar 2013 (Amtsblatt 2013, S. 480).
 24) Fassung gemäss KRB vom 4. November 2013, in Kraft getreten am
 8. November 2013 (Amtsblatt 2013, S. 1645).
+25) Fassung gemäss KRB vom 5. Mai 2014, in Kraft getreten am 1. Juni
+2014 (Amtsblatt 2014, S. 691).
+26) Eingefügt gemäss KRB vom 5. Mai 2014, in Kraft getreten am 1. Juni
+2014 (Amtsblatt 2014, S. 691).
 
 24
 
