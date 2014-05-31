@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "631.51"
 title: "Verordnung über die Organisation des kantonalen Steueramtes"
 lang: "de"
-version: "2014-01-01"
-source: "https://zh.odat.ch/cc/631.51-083.html"
+version: "2014-06-01"
+source: "https://zh.odat.ch/cc/631.51-085.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22800"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -30,9 +30,9 @@ Das kantonale Steueramt vollzieht die kantonalen und eidgenössischen Steuergese
 
 Das Steueramt ist wie folgt gegliedert:
 
-- a. Bereich Finanzen mit den Dienstabteilungen Rechnungswesen und Controlling, Bundessteuer, Quellensteuer und Allgemeine Dienste,
+- a. [^3] Bereich Finanzen mit den Dienstabteilungen Rechnungswesen und Controlling, Quellensteuer sowie Bundessteuer mit der Gruppe Bezugsdienste,
 - b. Bereich Produktion mit den Divisionen Süd, Nord, Stadt Zürich, Bau, Konsum, Dienstleistungen und Bücherrevision sowie der Dienstabteilung Wertschriften und der Dienstabteilung Inventarkontrolle und Erbschaftssteuer,
-- c. Bereich Logistik mit den Dienstabteilungen Logistik und Zentrale Aktenkanzlei,
+- c. [^3] Bereich Logistik mit den Dienstabteilungen Logistik und Zentrale Aktenkanzlei sowie den Gruppen Strategische Projekte und IT Controlling,
 - d. Bereich Recht mit den Dienstabteilungen Recht und Spezialdienste,
 - e. Stabsbereich Qualitätssteuerung mit den Gruppen Inspektorat, Revisorat, Internes Kontrollsystem und Facility Management.
 
@@ -74,38 +74,39 @@ Die Dienstabteilung Rechnungswesen und Controlling erfüllt folgende Aufgaben:
 - b. Mitwirkung bei der Vorbereitung des Globalbudgets und des Konsolidierten Entwicklungs- und Finanzplans,
 - c. Controlling über die Einhaltung der Vorgaben des Globalbudgets und des Konsolidierten Entwicklungs- und Finanzplans.
 
-###### § 7 b. Dienstabteilung Bundessteuer
+###### § 7[^3] b. Dienstabteilung Bundessteuer
 
 Die Dienstabteilung Bundessteuer erfüllt folgende Aufgaben:
 
 - a. Eröffnung von Steuerveranlagungen und Bezug der direkten Bundessteuer,
 - b. Repartition der kantonalen Anteile an der direkten Bundessteuer,
-- c. Durchführung des Erlassverfahrens hinsichtlich der direkten Bundessteuer,
-- d. Bezug von Nachsteuern und Bussen hinsichtlich der direkten Bundessteuer,
-- e. Festsetzung und Bezug von Bussen wegen Verletzung von Verfahrenspflichten,
-- f. Veranlagung der direkten Bundessteuer für Personen ohne Staatssteuerpflicht sowie in anderen Sonderfällen,
-- g. Ausarbeitung von Meldungen für die AHV-Kassen.
+- c. Bezug von Nachsteuern und Bussen hinsichtlich der direkten Bundessteuer,
+- d. Festsetzung und Bezug von Bussen wegen Verletzung von Verfahrenspflichten,
+- e. Durchführung des Steuererklärungsverfahrens für juristische Personen, soweit diese Aufgabe vom Kanton wahrgenommen wird,
+- f. Meldung der Daten für den Ressourcenausgleich des NFA.
 
-###### § 8 c. Dienstabteilung Quellensteuer
+###### § 7a[^4] c. Gruppe Bezugsdienste
+
+<sup>1</sup> Die Gruppe Bezugsdienste erfüllt folgende Aufgaben:
+
+- a. Vertretung des Kantons in zugewiesenen Inkassoverfahren,
+- b. Durchführung von Sicherungsmassnahmen für die vom Kanton bezogenen Steuern,
+- c. Entscheid über Rekurse hinsichtlich des Bezugs der Staats- und Gemeindesteuern,
+- d. Durchführung des Erlassverfahrens hinsichtlich der direkten Bundessteuer und der Nachsteuern und der Bussen wegen Steuerhinterziehung bei den Staats- und Gemeindesteuern,
+- e. Vorbereitung des Entscheids über Rekurse hinsichtlich des Erlasses von Staats- und Gemeindesteuern, sofern die Rekurse von Steuerpflichtigen erhoben worden sind.
+
+<sup>2</sup> Sie steht unter der Leitung der Chefin oder des Chefs der Dienstabteilung Bundessteuer.
+
+###### § 8[^3] d. Dienstabteilung Quellensteuer
 
 Die Dienstabteilung Quellensteuer erfüllt folgende Aufgaben:
 
 - a. Vollzug der Bestimmungen über die Quellensteuern,
 - b. Entscheid in Streitigkeiten über Steuerpflicht und Steuerabzug bei den Quellensteuern,
 - c. Entscheid über Einsprachen gegen die Festsetzung der Quellensteuern,
-- d. [^3] Vertretung des Kantons in Rechtsmittelverfahren vor dem Steuerrekursgericht hinsichtlich der Quellensteuern,
-- e. Prüfung und Genehmigung von Spesenreglementen.
+- d. [^5] Vertretung des Kantons in Rechtsmittelverfahren vor dem Steuerrekursgericht hinsichtlich der Quellensteuern.
 
-###### § 9 d. Dienstabteilung Allgemeine Dienste
-
-Die Dienstabteilung Allgemeine Dienste erfüllt folgende Aufgaben:
-
-- a. Vertretung des Kantons in zugewiesenen Inkassoverfahren,
-- b. Vertretung des Steueramtes in Aufsichtsbeschwerdeverfahren,
-- c. Entscheid über Gesuche um Akteneinsicht und Aktenherausgabe sowie Vorbereitung des Entscheids über die Entbindung vom Amtsgeheimnis,
-- d. Entscheid über Rekurse hinsichtlich des Bezugs der Staats- und Gemeindesteuern sowie Vorbereitung des Entscheids über Rekurse hinsichtlich der Ausstellung eines Steuerausweises bei einer Datensperrung,
-- e. Vorbereitung des Entscheids über Rekurse hinsichtlich des Erlasses von Staats- und Gemeindesteuern, sofern die Rekurse von Steuerpflichtigen erhoben worden sind,
-- f. Einreichung von Strafanzeigen. Vorbehalten bleibt § 17 lit. c.
+###### § 9[^6]
 
 ###### § 10 Bereich Produktion – a. Divisionen Nord, Süd, Stadt Zürich, Bau, Dienstleistungen und Konsum
 
@@ -113,7 +114,7 @@ Die Divisionen Nord, Süd, Stadt Zürich, Bau, Dienstleistungen und Konsum erfü
 
 - a. Einschätzung der ihnen zugeteilten Steuerpflichtigen für Staats- und Gemeindesteuern und direkte Bundessteuer sowie Festsetzung des Rückerstattungsanspruchs bei der Verrechnungssteuer,
 - b. Entscheid über Einsprachen gegen die Einschätzung und die Festsetzung des Rückerstattungsanspruchs bei der Verrechnungssteuer,
-- c. [^3] Vertretung des Kantons in Rechtsmittelverfahren vor dem Steuerrekursgericht hinsichtlich der Staats- und Gemeindesteuern, der direkten Bundessteuer und der Verrechnungssteuer.
+- c. [^5] Vertretung des Kantons in Rechtsmittelverfahren vor dem Steuerrekursgericht hinsichtlich der Staats- und Gemeindesteuern, der direkten Bundessteuer und der Verrechnungssteuer.
 
 ###### § 11 b. Division Bücherrevision
 
@@ -122,7 +123,7 @@ Die Division Bücherrevision erfüllt folgende Aufgaben:
 - a. Durchführung von Buchprüfungen im Einschätzungsverfahren,
 - b. Einschätzung der von den Divisionen zugewiesenen Steuerpflichtigen für Staats- und Gemeindesteuern und direkte Bundessteuer sowie Festsetzung des Rückerstattungsanspruchs bei der Verrechnungssteuer,
 - c. Entscheid über Einsprachen gegen die Einschätzung und die Festsetzung des Rückerstattungsanspruchs bei der Verrechnungssteuer,
-- d. [^3] Vertretung des Kantons in Rechtsmittelverfahren vor dem Steuerrekursgericht hinsichtlich der Staats- und Gemeindesteuern, der direkten Bundessteuer und der Verrechnungssteuer.
+- d. [^5] Vertretung des Kantons in Rechtsmittelverfahren vor dem Steuerrekursgericht hinsichtlich der Staats- und Gemeindesteuern, der direkten Bundessteuer und der Verrechnungssteuer.
 
 ###### § 12 c. Dienstabteilung Wertschriften
 
@@ -142,23 +143,38 @@ Die Dienstabteilung Inventarkontrolle und Erbschaftssteuer erfüllt folgende Auf
 - b. Einschätzung von verstorbenen Steuerpflichtigen und deren Ehegatten sowie von Erbengemeinschaften für Staats- und Gemeindesteuern und direkte Bundessteuer sowie Festsetzung des Rückerstattungsanspruchs bei der Verrechnungssteuer,
 - c. Einschätzung der ergänzenden Vermögenssteuer bei mehreren Steuerpflichtigen,
 - d. Entscheid über Einsprachen gegen die Einschätzung und die Festsetzung des Rückerstattungsanspruchs bei der Verrechnungssteuer,
-- e. [^3] Vertretung des Kantons in Rechtsmittelverfahren vor dem Steuerrekursgericht hinsichtlich der Staats- und Gemeindesteuern, der direkten Bundessteuer und der Verrechnungssteuer,
+- e. [^5] Vertretung des Kantons in Rechtsmittelverfahren vor dem Steuerrekursgericht hinsichtlich der Staats- und Gemeindesteuern, der direkten Bundessteuer und der Verrechnungssteuer,
 - f. Durchführung von Gemeindesteuerausscheidungen,
 - g. Entscheid über Einsprachen hinsichtlich der Gemeindesteuerausscheidungen,
 - h. Bezeichnung des Einschätzungsortes für die Staatssteuer in Streitfällen,
-- i. Vollzug des Erbschafts- und Schenkungssteuergesetzes für die Finanzdirektion,
-- j. Entscheid über Einsprachen gegen Erbschafts- und Schenkungssteuern,
-- k. Vertretung des Kantons in Rechtsmittelverfahren hinsichtlich der Erbschafts- und Schenkungssteuern.
+- i. [^4] Ausarbeitung von Meldungen für die AHV-Kassen,
+- j. Vollzug des Erbschafts- und Schenkungssteuergesetzes für die Finanzdirektion,
+- k. Entscheid über Einsprachen gegen Erbschafts- und Schenkungssteuern,
+- l. Vertretung des Kantons in Rechtsmittelverfahren hinsichtlich der Erbschafts- und Schenkungssteuern.
 
 ###### § 14 Bereich Logistik – a. Dienstabteilung Logistik
 
-Die Dienstabteilung Logistik erfüllt folgende Aufgaben:
+Die Dienstabteilung Logistik erfüllt folgende Aufgaben:[^3]
 
 - a. Steuerung und Führung der Informatikbelange sowie Integration, Bereitstellung und Sicherstellung des Betriebs der IT-Infrastruktur für das Steueramt und amtsübergreifend für die Finanzdirektion,
-- b. Führung des IT-Projektportfoliomanagements,
-- c. Führung des Steuerregisters.
+- b. Führung des Steuerregisters.
 
-###### § 15 b. Dienstabteilung Zentrale Aktenkanzlei
+###### § 14a[^4] b. Gruppe Strategische Projekte
+
+Die Gruppe Strategische Projekte erfüllt folgende Aufgaben:
+
+- a. Führung des IT-Projektportfolios,
+- b. Führung der strategischen Projekte.
+
+###### § 14b[^4] c. Gruppe IT Controlling
+
+Die Gruppe IT Controlling erfüllt folgende Aufgaben:
+
+- a. Rechnungsführung für den Fachbereich IT,
+- b. Controlling über die Einhaltung der Vorgaben des Budgets im Fachbereich IT,
+- c. Vertragsmanagement für den Bereich Logistik.
+
+###### § 15 d. Dienstabteilung Zentrale Aktenkanzlei
 
 Die Dienstabteilung Zentrale Aktenkanzlei erfüllt folgende Aufgaben:
 
@@ -168,7 +184,7 @@ Die Dienstabteilung Zentrale Aktenkanzlei erfüllt folgende Aufgaben:
 - d. Führen der Telefonzentrale und des Postdienstes,
 - e. Umteilung von Steuerpflichtigen und Ausstellen von Wohnsitzbestätigungen.
 
-###### § 16 Bereich Recht – a. Dienstabteilung Recht
+###### § 16[^3] Bereich Recht – a. Dienstabteilung Recht
 
 Die Dienstabteilung Recht erfüllt folgende Aufgaben:
 
@@ -177,7 +193,11 @@ Die Dienstabteilung Recht erfüllt folgende Aufgaben:
 - c. Bearbeitung von Rechtsfragen, insbesondere betreffend gemeinnützige Zuwendungen, Vorsorge und Doppelbesteuerungsabkommen,
 - d. Durchführung von Verständigungsverfahren zur Vermeidung interkantonaler und internationaler Doppelbesteuerung, soweit das Steueramt dafür zuständig ist,
 - e. Vertretung des Kantons in Beschwerdeverfahren vor Verwaltungsgericht und Bundesgericht hinsichtlich der Staats- und Gemeindesteuern, der direkten Bundessteuer und der Verrechnungssteuer. Vorbehalten bleiben §§ 13 lit. k und 17 lit. b,
-- f. Betrieb der juristischen Bibliothek und Datenbank.
+- f. Vertretung des Steueramtes in Aufsichtsbeschwerdeverfahren,
+- g. Entscheid über Gesuche um Akteneinsicht und Aktenherausgabe sowie Vorbereitung des Entscheids über die Entbindung vom Amtsgeheimnis,
+- h. Vorbereitung des Entscheids über Rekurse hinsichtlich der Ausstellung eines Steuerausweises bei einer Datensperrung,
+- i. Einreichung von Strafanzeigen, unter Vorbehalt von § 17 lit. c,
+- j. Betrieb der juristischen Bibliothek und Datenbank.
 
 ###### § 17 b. Dienstabteilung Spezialdienste
 
@@ -245,4 +265,7 @@ Diese Verordnung tritt am 1. Februar 2009 in Kraft.
 
 [^1]: OS 64, 16; Begründung siehe ABl 2009, 46.
 [^2]: LS 631.1.
-[^3]: Fassung gemäss RRB vom 28. August 2013 (OS 68, 379; ABl 2013-09-13). In Kraft seit 1. Januar 2014.
+[^3]: Fassung gemäss RRB vom 21. Mai 2014 (OS 69, 298; ABl 2014-06-06). In Kraft seit 1. Juni 2014.
+[^4]: Eingefügt durch RRB vom 21. Mai 2014 (OS 69, 298; ABl 2014-06-06). In Kraft seit 1. Juni 2014.
+[^5]: Fassung gemäss RRB vom 28. August 2013 (OS 68, 379; ABl 2013-09-13). In Kraft seit 1. Januar 2014.
+[^6]: Aufgehoben durch RRB vom 21. Mai 2014 (OS 69, 298; ABl 2014-06-06). In Kraft seit 1. Juni 2014.
