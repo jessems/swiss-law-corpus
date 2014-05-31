@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/243"
 title: "Ordonnance 1 du 10 mai 2000 relative à la loi sur le travail (OLT 1)"
 short: "OLT 1"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20130101-fr-pdf-a.pdf"
+version: "2014-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20140601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20140601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative à la loi sur le travail
 822.111
 
 (OLT 1)
-du 10 mai 2000 (Etat le 1er janvier 2013)
+du 10 mai 2000 (Etat le 1er juin 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 40 de la loi du 13 mars 1964 sur le travail (loi, LTr)1,
@@ -122,7 +122,7 @@ effet au 1er janv. 2008 (RO 2007 4959).
 Introduit par le ch. I de l’O du 7 avril 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 2411).
 
-O 1 relative à la loi sur le travail
+LF sur le travail. O 1
 
 Section 3
 Art. 5
@@ -263,7 +263,7 @@ La désignation de l’unité administrative a été adaptée en application de 
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
 de cette mod. dans tout le texte.
 
-O 1 relative à la loi sur le travail
+LF sur le travail. O 1
 
 822.111
 
@@ -290,7 +290,9 @@ Médecins-assistants, éducateurs et assistants sociaux
 2 Sont réputées éducateurs les personnes ayant achevé une formation pédagogique
 
 spécialisée reconnue ou une formation de base suivie d’une formation complémentaire équivalente.
-3 Sont réputées assistants sociaux les personnes ayant achevé une formation sociopédagogique ou sociopsychologique spécialisée et reconnue ou une formation de base
+3 Sont réputées assistants sociaux les personnes ayant achevé une formation sociopé-
+
+dagogique ou sociopsychologique spécialisée et reconnue ou une formation de base
 suivie d’une formation complémentaire équivalente.
 
 Chapitre 2
@@ -385,7 +387,7 @@ continu.
 
 6
 
-O 1 relative à la loi sur le travail
+LF sur le travail. O 1
 
 822.111
 
@@ -520,7 +522,7 @@ vail effectuées le dimanche est accordé dans un délai de quatre semaines.
 
 8
 
-O 1 relative à la loi sur le travail
+LF sur le travail. O 1
 
 Section 3
 Art. 22
@@ -664,7 +666,7 @@ nécessité de prévenir une avarie inévitable de biens, notamment de matières
 premières ou de denrées alimentaires, pour autant que ne soit pas visée une
 augmentation de la production;
 
-O 1 relative à la loi sur le travail
+LF sur le travail. O 1
 
 g.
 
@@ -814,7 +816,7 @@ e.
 la durée effective du travail n’excède pas 10 heures dans un intervalle de
 24 heures.
 
-O 1 relative à la loi sur le travail
+LF sur le travail. O 1
 
 822.111
 
@@ -966,7 +968,7 @@ b.
 Introduit par le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010
 (RO 2010 3111).
 
-O 1 relative à la loi sur le travail
+LF sur le travail. O 1
 
 822.111
 
@@ -1107,7 +1109,7 @@ Nouvelle teneur selon le ch. I de l’O du 29 oct. 2008, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 29 oct. 2008, en vigueur depuis le 1er déc. 2008
 (RO 2008 5181).
 
-O 1 relative à la loi sur le travail
+LF sur le travail. O 1
 
 822.111
 
@@ -1262,7 +1264,7 @@ l’horaire prévu, avec indication des repos et des pauses, de la rotation des
 travail en trois équipes ou davantage ou de travail continu, la demande peut
 renvoyer à des graphiques indiquant les horaires et les plans d’équipes;
 
-O 1 relative à la loi sur le travail
+LF sur le travail. O 1
 
 822.111
 
@@ -1411,7 +1413,7 @@ c.
 
 à des contraintes excessives d’ordre physique, psychique ou mental;
 
-O 1 relative à la loi sur le travail
+LF sur le travail. O 1
 
 822.111
 
@@ -1500,29 +1502,31 @@ Durée du travail en cas de grossesse et de maternité; temps consacré
 
 femmes enceintes et des mères qui allaitent; cette durée n’excède en aucun cas
 9 heures.
-2 Au cours de la première année de la vie de l’enfant:
+2 Les mères qui allaitent peuvent disposer des temps nécessaires pour allaiter ou tirer
 
+leur lait. Au cours de la première année de la vie de l’enfant, le temps pris pour
+allaiter ou tirer le lait est comptabilisé comme temps de travail rémunéré dans les
+limites suivantes:
 a.
 
-l’intégralité du temps consacré à l’allaitement est réputée temps de travail
-lorsque la travailleuse allaite son enfant dans l’entreprise;
+pour une journée de travail jusqu’à 4 heures: 30 minutes au minimum;
 
 b.
 
-la moitié du temps consacré à l’allaitement est réputée temps de travail lorsque la travailleuse quitte son lieu de travail pour allaiter;
+pour une journée de travail de plus de 4 heures: 60 minutes au minimum;
 
 c.
 
-aucun rattrapage, ni antérieur, ni ultérieur, n’est dû pour la seconde moitié
-du temps consacré à l’allaitement, qui n’est pas non plus imputée sur
-d’autres périodes de repos ou de repos compensatoire légales.
+pour une journée de travail de plus de 7 heures: 90 minutes au minimum.17
 
 Art. 61
 
 Allégement de la tâche
 (art. 35 LTr)
 
-1 Les femmes enceintes exerçant principalement leur activité en station debout
+1 Les
+
+femmes enceintes exerçant principalement leur activité en station debout
 bénéficient, à partir de leur quatrième mois de grossesse, d’un repos quotidien de
 12 heures et, en sus des pauses prévues à l’art. 15 de la loi, d’une courte pause de
 10 minutes après chaque tranche de 2 heures de travail.
@@ -1543,13 +1547,16 @@ Activités dangereuses ou pénibles en cas de grossesse et de maternité
 
 mères qui allaitent à des travaux dangereux ou pénibles que lorsque l’inexistence de
 16
+17
 
 22
 
 Abrogés par l’art. 22 de l’O du 28 sept. 2007 sur la protection des jeunes travailleurs,
 avec effet au 1er janv. 2008 (RO 2007 4959).
+Nouvelle teneur selon le ch. I de l’O du 30 avril 2014, en vigueur depuis le 1er juin 2014
+(RO 2014 999).
 
-O 1 relative à la loi sur le travail
+LF sur le travail. O 1
 
 822.111
 
@@ -1560,8 +1567,8 @@ d’y parer. Sont réservées les interdictions d’affectation énoncées à l�
 
 contraintes dangereuses pour la santé de la mère ou celle de l’enfant, l’efficacité de
 ces mesures est soumise, à intervalles de trois mois au maximum, à un contrôle
-périodique. En cas d’inaptitude à assurer la protection adéquate, les art. 64, al. 2, et
-65 sont applicables.
+périodique. En cas d’inaptitude à assurer la protection adéquate, les art. 64, al. 3, et
+65 sont applicables.18
 3 Est réputée travail pénible ou dangereux pour les femmes enceintes et les mères
 
 qui allaitent toute activité dont l’expérience a démontré l’impact préjudiciable sur
@@ -1601,7 +1608,7 @@ h.
 des travaux reposant sur un système d’organisation du temps de travail dont
 l’expérience a révélé les fortes contraintes.
 
-4 Le Département fédéral de l’économie, de la formation et de la recherche17 définit
+4 Le Département fédéral de l’économie, de la formation et de la recherche19 définit
 par voie d’ordonnance les critères d’évaluation des activités dangereuses ou pénibles
 au sens de l’al. 3. Il détermine en outre les substances, micro-organismes et activités
 qui, à la lumière de l’expérience et de l’état des connaissances scientifiques, présentent un potentiel de risque particulièrement élevé pour la santé de la mère et de
@@ -1617,16 +1624,15 @@ Analyse de risques; information
 
 pour l’enfant au sens de l’art. 62 est, en cas de maternité d’une travailleuse, tenue de
 confier l’analyse de risques qui s’impose à un spécialiste au sens des art. 11a ss de
-l’ordonnance du 19 décembre 1983 sur la prévention des accidents18 et des prescriptions spécifiques sur l’obligation de faire appel à des spécialistes.
-
-17
 
 18
+19
 
+Nouvelle teneur selon le ch. I de l’O du 30 avril 2014, en vigueur depuis le 1er juin 2014
+(RO 2014 999).
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
 l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
 été tenu compte de cette mod. dans tout le texte.
-RS 832.30
 
 23
 
@@ -1634,6 +1640,7 @@ RS 832.30
 
 Protection des travailleurs
 
+l’ordonnance du 19 décembre 1983 sur la prévention des accidents20 et des prescriptions spécifiques sur l’obligation de faire appel à des spécialistes.
 2 L’analyse de risques précède l’entrée en service de femmes dans une entreprise ou
 
 partie d’entreprise au sens de l’art. 62, et est répétée lors de toute modification
@@ -1649,7 +1656,7 @@ des prescriptions énoncées à l’art. 62, al. 4;
 b.
 
 des prescriptions de l’ordonnance 3 du 18 août 1993 relative à la loi sur le
-travail19;
+travail21;
 
 c.
 
@@ -1677,6 +1684,12 @@ vail n’est pas complètement rétablie au cours des premiers mois suivant l’
 3 L’employeur transfère toute femme enceinte ou mère qui allaite à un poste équiva-
 
 lent mais qui ne présente aucun danger pour elle lorsque:
+
+20
+21
+
+24
+
 a.
 
 l’analyse de risques révèle un danger pour la sécurité ou la santé de la mère
@@ -1688,32 +1701,28 @@ b.
 les substances ou micro-organismes au contact desquels se trouve l’intéressée ou les activités qu’elle exerce présentent manifestement un potentiel
 de risque élevé au sens de l’art. 62, al. 4.
 
-Art. 65
+RS 832.30
+RS 822.113
+
+LF sur le travail. O 1
+
+Art. 6522
+
+822.111
 
 Travaux interdits au cours de la maternité
 (art. 35 LTr)
 
-En cas d’impossibilité d’un transfert au sens de l’art. 64, al. 2, toute affectation de
-l’intéressée dans l’entreprise ou la partie de l’entreprise comportant le risque en
+En cas d’impossibilité d’un transfert au sens de l’art. 64, al. 3, toute affectation de
+l’intéressée dans l’entreprise ou la partie de l’entrepirse comportant le risque en
 question est interdite.
-
-19
-
-24
-
-RS 822.113
-
-O 1 relative à la loi sur le travail
-
 Art. 66
 
-822.111
-
-Travaux interdits
+Travaux souterrains dans les mines23
 (art. 36a LTr)
 
-Il est interdit d’occuper des femmes dans des chantiers de construction souterrains,
-hormis pour exercer:
+Il est interdit d’occuper des femmes aux travaux souterrains dans les mines, hormis
+pour excercer:24
 a.
 
 des activités scientifiques;
@@ -1741,7 +1750,7 @@ Règlement établi par convention ou par l’employeur
 
 1 La délégation des travailleurs est réputée librement élue lorsque son élection a lieu
 
-conformément aux art. 5 à 7 de la loi du 17 décembre 1993 sur la participation20.
+conformément aux art. 5 à 7 de la loi du 17 décembre 1993 sur la participation25.
 2 Lorsque l’employeur établit lui-même le règlement d’entreprise, il en affiche le
 
 projet dans l’entreprise, à un endroit bien en vue, ou le distribue aux travailleurs. Il
@@ -1755,7 +1764,26 @@ Communication du règlement
 1 L’employeur affiche le règlement d’entreprise à un endroit bien en vue ou le distri-
 
 bue aux travailleurs.
-2 Le règlement d’entreprise est remis à l’autorité cantonale.21
+2 Le règlement d’entreprise est remis à l’autorité cantonale.26
+
+22
+23
+24
+25
+
+Nouvelle teneur selon le ch. I de l’O du 30 avril 2014, en vigueur depuis le 1er juin 2014
+(RO 2014 999).
+Nouvelle teneur selon le ch. I de l’O du 30 avril 2014, en vigueur depuis le 1er juin 2014
+(RO 2014 999).
+Nouvelle teneur selon le ch. I de l’O du 30 avril 2014, en vigueur depuis le 1er juin 2014
+(RO 2014 999).
+RS 822.14
+
+25
+
+822.111
+
+Protection des travailleurs
 
 Section 2
 
@@ -1772,19 +1800,6 @@ la protection
 horaires de travail en vigueur dans l’entreprise, tels qu’horaires usuels, services de
 piquet, plans d’interventions et horaires bénéficiant d’un permis. Les dates
 d’introduction des horaires de travail en vigueur sont communiquées aux travailleurs
-20
-21
-
-RS 822.14
-Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 1347).
-
-25
-
-822.111
-
-Protection des travailleurs
-
 suffisamment tôt, en règle générale deux semaines au plus tard avant une intervention prévue sur la base de nouveaux horaires.
 2 Sont réputées dispositions spéciales de protection selon l’art. 47, al. 1, let. b, de la
 
@@ -1818,6 +1833,17 @@ de même pour les visites effectuées à l’improviste.
 communique aux travailleurs ou à leurs représentants dans
 l’entreprise les instructions données par l’autorité d’exécution
 
+26
+
+26
+
+Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1347).
+
+LF sur le travail. O 1
+
+822.111
+
 Section 3
 Obligations envers les organes d’exécution et de surveillance
 Art. 72
@@ -1832,14 +1858,7 @@ local de l’entreprise, réfectoires et foyers compris.
 
 tions, autorisés à interroger l’employeur de même que, en dehors de la présence de
 tiers, les travailleurs occupés dans l’entreprise, sur l’application de la loi, des ordonnances et des décisions officielles.
-
-26
-
-O 1 relative à la loi sur le travail
-
 Art. 73
-
-822.111
 
 Registres et autres pièces
 (art. 46 LTr)
@@ -1900,7 +1919,13 @@ partir de l’expiration de leur validité.
 3 Les
 
 organes d’exécution et de surveillance ont compétence, pour autant que
-l’accomplissement de leurs tâches l’exige, pour consulter des registres et pièces supplémentaires. L’autorité compétente en la matière peut en disposer si les besoins de
+l’accomplissement de leurs tâches l’exige, pour consulter des registres et pièces sup27
+
+822.111
+
+Protection des travailleurs
+
+plémentaires. L’autorité compétente en la matière peut en disposer si les besoins de
 l’enquête l’exigent. Pièces et registres sont restitués à l’employeur dès la fin de
 l’investigation.
 Art. 74
@@ -1909,17 +1934,12 @@ Attestation d’âge
 (art. 29, al. 4, LTr)
 
 1 L’employeur tient une attestation d’âge à la disposition des autorités d’exécution et
+
 de surveillance pour chaque jeune travailleur.
 2 L’attestation d’âge est délivrée gratuitement par l’officier de l’état civil du lieu de
 
 naissance ou d’origine ou, pour les étrangers nés hors de Suisse, par l’autorité de
 police compétente en la matière.
-
-27
-
-822.111
-
-Protection des travailleurs
 
 Chapitre 7
 Section 1
@@ -1934,7 +1954,12 @@ SECO
 
 1 Le SECO représente le service de la Confédération auquel ressortit la protection
 
-des travailleurs. Il est notamment chargé:22
+des travailleurs. Il est notamment chargé:27
+
+27
+
+28
+
 a.
 
 de contrôler et de coordonner l’application de la loi par les cantons et de
@@ -1975,6 +2000,13 @@ h.
 d’assurer la gestion des relations publiques et des contacts internationaux
 dans le domaine de la protection des travailleurs;
 
+Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1347).
+
+LF sur le travail. O 1
+
+822.111
+
 i.
 
 d’appliquer la loi et ses ordonnances dans les entreprises et les administrations fédérales;
@@ -1984,7 +2016,7 @@ j.
 d’appliquer la procédure d’approbation des plans selon les art. 7 et 8 de la loi
 dans le cadre de la procédure fédérale coordonnée fixée à l’art. 62a à 62c de
 la loi du 21 mars 1997 sur l’organisation du gouvernement et de
-l’administration23.
+l’administration28.
 
 2 Les entreprises donnent au SECO accès à leurs locaux, pour autant que l’exigent
 
@@ -1993,24 +2025,10 @@ les tâches fixées à l’al. 1.
 
 lement ou partiellement certaines tâches incombant à un canton qui se trouve, faute
 de personnel, de formation ou d’infrastructure, dans l’impossibilité d’y faire face.
-
-22
-23
-
-28
-
-Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 1347).
-RS 172.010
-
-O 1 relative à la loi sur le travail
-
-822.111
-
 4 Le SECO peut prescrire l’emploi de formulaires uniformes pour les demandes,
 
 permis et approbations.
-Art. 7624
+Art. 7629
 Art. 77
 
 Décisions du SECO et mesures compensatoires
@@ -2029,7 +2047,7 @@ appliquer la loi et donner confirmation des mesures prises.
 
 tion du délai imparti, le SECO ordonne l’exécution aux frais de l’employeur et sous
 réserve de sanctions pénales.
-4 …25
+4 …30
 
 Art. 78
 
@@ -2041,22 +2059,31 @@ en partie ou en totalité contraires à la loi, le SECO donne les directives né
 S’il y a péril en la demeure ou atteinte grave à des biens juridiques, le SECO prend
 les mesures nécessaires au respect de la loi.
 
+28
+29
+30
+
+RS 172.010
+Abrogé par le ch. I de l’O du 6 juillet 2011, avec effet au 1er août 2011 (RO 2002 1347).
+Abrogé par le ch. IV 37 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+
+29
+
+822.111
+
 Section 2
-
-Cantons
-
 Art. 79
 
+Protection des travailleurs
+
+Cantons
 Attributions
 (art. 41 LTr)
 
 1 Pour autant que l’exécution de la loi et des ordonnances ne soit pas réservée à la
 
 Confédération, elle incombe aux autorités cantonales, qui sont notamment chargées:
-
-24
-25
-
 a
 
 d’effectuer dans les entreprises les contrôles nécessaires pour s’assurer de
@@ -2067,16 +2094,7 @@ b.
 de conseiller, en matière d’application de la loi et des ordonnances, les employeurs, travailleurs, maîtres d’ouvrage, planificateurs et autres personnes
 chargées de tâches prévues par la loi;
 
-Abrogé par le ch. I de l’O du 6 juillet 2011, avec effet au 1er août 2011 (RO 2002 1347).
-Abrogé par le ch. IV 37 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-
-29
-
-822.111
 c.
-
-Protection des travailleurs
 
 d’informer les employeurs, les travailleurs, leurs organisations, ainsi que les
 autres organisations professionnelles ou services intéressés sur les questions
@@ -2116,6 +2134,8 @@ Communication et présentation de rapports
 
 1 Les cantons communiquent au SECO:
 
+30
+
 a.
 
 la composition des autorités d’exécution et les autorités de recours qu’ils désignent, conformément à l’art. 41, al. 1, de la loi;
@@ -2133,6 +2153,10 @@ d.
 
 les décisions concernant les mesures d’ordre administratif, les décisions pénales et les ordonnances de non-lieu en version intégrale et motivée.
 
+LF sur le travail. O 1
+
+822.111
+
 2 Les
 
 cantons communiquent annuellement au SECO les données que requiert
@@ -2145,20 +2169,9 @@ suivent l’année de référence.
 4 L’autorité cantonale envoie au SECO un exemplaire des permis concernant la
 
 durée du travail qu’elle a délivrés et l’informe des décisions et mesures prises en
-vertu des art. 51, al. 2 et 3, 52 et 53 de la loi.26
-
-26
-
-30
-
-Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 1347).
-
-O 1 relative à la loi sur le travail
+vertu des art. 51, al. 2 et 3, 52 et 53 de la loi.31
 
 Section 3
-
-822.111
 
 Commission fédérale du travail
 
@@ -2180,7 +2193,7 @@ sept représentent les associations patronales, et sept les associations de trav
 
 d.
 
-un représente les organisations féminines.27
+un représente les organisations féminines.32
 
 2 Le directeur en charge de la Direction du travail du Secrétariat d’Etat à l’économie
 
@@ -2194,6 +2207,20 @@ d’experts pour l’étude de questions déterminées.
 5 Le Département fédéral de l’économie, de la formation et de la recherche édicte un
 
 règlement intérieur d’entente avec la commission.
+
+31
+32
+
+Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1347).
+Nouvelle teneur selon le ch. I de l’O du 6 juillet 2011, en vigueur depuis 1er août 2011
+(RO 2002 1347).
+
+31
+
+822.111
+
+Protection des travailleurs
 
 Chapitre 8 Protection et gestion des données
 Section 1
@@ -2211,18 +2238,7 @@ de la Commission fédérale du travail ainsi qu’aux experts consultés et aux 
 2 Les experts ou inspecteurs spécialisés auxquels il est fait appel sont informés par
 
 écrit de leur obligation de garder le secret à l’égard de tiers.
-
-27
-
-Nouvelle teneur selon le ch. I de l’O du 6 juillet 2011, en vigueur depuis 1er août 2011
-(RO 2002 1347).
-
-31
-
-822.111
 Art. 83
-
-Protection des travailleurs
 
 Communication de données personnelles sensibles
 (art. 44a LTr)
@@ -2256,6 +2272,13 @@ Communication de données personnelles non sensibles
 
 20 mars 1981 sur l’assurance-accidents obtiennent la communication générale de
 données personnelles non sensibles.
+
+32
+
+LF sur le travail. O 1
+
+822.111
+
 2 Des données personnelles non sensibles peuvent également, à titre exceptionnel et
 
 sur demande motivée, être communiquées à des tiers, pour autant qu’ils puissent
@@ -2265,7 +2288,7 @@ Section 2
 
 Systèmes d’information et de documentation
 
-Art. 8528
+Art. 8533
 
 Système d’information et de documentation de la Confédération
 (art. 44b LTr, art. 96 LAA)
@@ -2273,11 +2296,6 @@ Système d’information et de documentation de la Confédération
 1 Le SECO exploite, dans le cadre de son activité de surveillance et d’exécution, un
 
 système d’information et de documentation automatisé pour:
-
-28
-
-32
-
 a.
 
 les permis concernant la durée du travail;
@@ -2285,13 +2303,6 @@ les permis concernant la durée du travail;
 b.
 
 les procédures d’approbation des plans selon l’art. 7, al. 4, de la loi;
-
-Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juin 2009
-(RO 2009 2399).
-
-O 1 relative à la loi sur le travail
-
-822.111
 
 c.
 
@@ -2331,6 +2342,8 @@ la date de l’enregistrement dans le système ainsi que la date de l’effaceme
 
 3 Le système peut contenir en outre:
 
+33
+
 a.
 
 des plans, des descriptifs de plans, des approbations des plans et des autorisations d’exploiter selon l’art. 7, al. 4, de la loi;
@@ -2348,7 +2361,15 @@ d.
 des décisions, des analyses de risques, des expertises, des dénonciations et
 des sanctions pénales.
 
-Art. 8629
+Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juin 2009
+(RO 2009 2399).
+
+33
+
+822.111
+Art. 8634
+
+Protection des travailleurs
 
 Systèmes d’information et de documentation des cantons
 (art. 44b LTr)
@@ -2359,8 +2380,6 @@ cantonale exploite, dans le cadre de son activité de surveillance et
 d’exécution, un système d’information et de documentation sur les entreprises
 industrielles.
 2 Le système contient pour chaque entreprise industrielle:
-
-29
 
 a.
 
@@ -2375,15 +2394,7 @@ c.
 
 les plans, les descriptifs de plans, les approbations des plans et les autorisations d’exploiter.
 
-Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juin 2009
-(RO 2009 2399).
-
-33
-
-822.111
-Art. 8730
-
-Protection des travailleurs
+Art. 8735
 
 Echange de données et sécurité des données
 (art. 44, al. 2, 44a et 44b LTr)
@@ -2417,7 +2428,22 @@ Confédération, par l’autorité compétente en la matière pour le canton.
 
 aux Archives fédérales, détruites cinq ans après l’expiration de leur validité. Ce délai
 ne s’applique pas aux données rendues anonymes et traitées à des fins de planification, de recherche ou de statistique.
+
+34
+35
+
+34
+
+Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juin 2009
+(RO 2009 2399).
+Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juin 2009
+(RO 2009 2399).
+
+LF sur le travail. O 1
+
 Art. 89
+
+822.111
 
 Protection des données
 (art. 16, al. 2, LPD, art. 44 à 46 LTr)
@@ -2432,25 +2458,14 @@ Disposition pénale
 La poursuite pénale pour violation de la protection des données ou infraction à
 l’obligation de renseigner est régie par la loi fédérale du 19 juin 1992 sur la protection des données.
 
-30
-
-34
-
-Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juin 2009
-(RO 2009 2399).
-
-O 1 relative à la loi sur le travail
-
 Chapitre 9
 Section 1
-
-822.111
 
 Dispositions finales
 Abrogation du droit en vigueur
 
 Art. 91
-L’ordonnance 1 du 14 janvier 1966 concernant la loi sur le travail31 est abrogée.
+L’ordonnance 1 du 14 janvier 1966 concernant la loi sur le travail36 est abrogée.
 
 Section 2
 
@@ -2463,7 +2478,7 @@ droit
 
 Les permis concernant la durée de travail délivrés sur la base de l’ancienne loi conserveront leur validité jusqu’à leur expiration, sans excéder toutefois la date du
 31 mars 2003.
-Art. 9332
+Art. 9337
 
 Section 3
 
@@ -2474,24 +2489,33 @@ Art. 94
 2 Les dispositions du chapitre 8 concernant la protection des données et la gestion
 
 des données (art. 83 à 91) entrent en vigueur simultanément avec la loi fédérale du
-24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement
-de données personnelles33.
 
-31
-32
-33
+36
+37
 
 [RO 1966 85 1587 ch. II, 1969 81 ch. II let. E ch. 1 376, 1972 880, 1974 1817,
 1977 2367, 1978 1707, 1979 643, 1989 2483, 2000 187 art. 22 al. 1 ch. 8]
 Abrogé par le ch. IV 37 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-RO 2000 1891 1914. Cette loi est entrée en vigueur le 1er sept. 2000.
 
 35
 
 822.111
 
 Protection des travailleurs
+
+24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement
+de données personnelles38.
+
+38
+
+36
+
+RO 2000 1891. Cette loi est entrée en vigueur le 1er sept. 2000.
+
+822.111
+
+LF sur le travail. O 1
 
 Annexe
 (art. 28, al. 4)
@@ -2524,11 +2548,11 @@ injection, soufflage ou extrusion, y compris les procédés d’ennoblissement s
 rattachant directement
 Travail de nuit et du dimanche pour tous les procédés de fabrication directs.
 
-36
-
-O 1 relative à la loi sur le travail
+37
 
 822.111
+
+Protection des travailleurs
 
 9. Procédés de travail chimiques, physiques et biologiques
 Travail de nuit et du dimanche pour les procédés de travail que des raisons techniques empêchent d’interrompre;
@@ -2575,11 +2599,11 @@ pour le maniement d’installations de coulage sous pression ou de filage;
 Travail de nuit et du dimanche pour le maniement d’installations de traitement
 thermique.
 
-37
+38
+
+LF sur le travail. O 1
 
 822.111
-
-Protection des travailleurs
 
 14. Construction de tunnels et de galeries
 Travail de nuit et du dimanche pour le creusement et les tâches imposées par la
@@ -2593,4 +2617,10 @@ Travail de nuit et du dimanche pour la production de circuits intégrés (micro�
 Travail de nuit et du dimanche pour la transformation de la matière première en
 verre.
 
-38
+39
+
+822.111
+
+40
+
+Protection des travailleurs
