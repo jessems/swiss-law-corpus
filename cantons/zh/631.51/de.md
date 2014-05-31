@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "631.51"
 title: "Verordnung über die Organisation des kantonalen Steueramtes"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/127814/de"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/127817/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22800"
 format: "pdf"
 ---
@@ -25,13 +25,14 @@ A. Auftrag und Gliederung
 genössischen Steuergesetze.
 § 2. Das Steueramt ist wie folgt gegliedert:
 Gliederung
-a. Bereich Finanzen mit den Dienstabteilungen Rechnungswesen und
-Controlling, Bundessteuer, Quellensteuer und Allgemeine Dienste,
+a.5 Bereich Finanzen mit den Dienstabteilungen Rechnungswesen und
+Controlling, Quellensteuer sowie Bundessteuer mit der Gruppe
+Bezugsdienste,
 b. Bereich Produktion mit den Divisionen Süd, Nord, Stadt Zürich,
 Bau, Konsum, Dienstleistungen und Bücherrevision sowie der
 Dienstabteilung Wertschriften und der Dienstabteilung Inventarkontrolle und Erbschaftssteuer,
-c. Bereich Logistik mit den Dienstabteilungen Logistik und Zentrale
-Aktenkanzlei,
+c.5 Bereich Logistik mit den Dienstabteilungen Logistik und Zentrale Aktenkanzlei sowie den Gruppen Strategische Projekte und
+IT Controlling,
 d. Bereich Recht mit den Dienstabteilungen Recht und Spezialdienste,
 e. Stabsbereich Qualitätssteuerung mit den Gruppen Inspektorat,
 Revisorat, Internes Kontrollsystem und Facility Management.
@@ -43,16 +44,18 @@ a. die Chefin oder der Chef des Bereichs Finanzen,
 b. die Chefin oder der Chef des Bereichs Produktion,
 c. die Chefin oder der Chef des Bereichs Logistik,
 d. die Chefin oder der Chef des Bereichs Recht,
-e. die Chefin oder der Chef des Stabsbereichs Qualitätssteuerung,
-f. die Konsulentin oder der Konsulent Steuergesetzgebung,
-g. die Konsulentin oder der Konsulent Unternehmenssteuern.
-1. 1. 14 - 83
+
+1. 7. 14 - 85
 
 1
 
 631.51
 
 Verordnung über die Organisation des kantonalen Steueramtes
+
+e. die Chefin oder der Chef des Stabsbereichs Qualitätssteuerung,
+f. die Konsulentin oder der Konsulent Steuergesetzgebung,
+g. die Konsulentin oder der Konsulent Unternehmenssteuern.
 
 B. Geschäftsleitung und Kommission Rechtsetzung
 Geschäftsleitung
@@ -87,14 +90,11 @@ und des Konsolidierten Entwicklungs- und Finanzplans.
 b. Dienstabteilung
 Bundessteuer
 
-§ 7. Die Dienstabteilung Bundessteuer erfüllt folgende Aufgaben:
+§ 7.5 Die Dienstabteilung Bundessteuer erfüllt folgende Aufgaben:
 a. Eröffnung von Steuerveranlagungen und Bezug der direkten Bundessteuer,
 b. Repartition der kantonalen Anteile an der direkten Bundessteuer,
-c. Durchführung des Erlassverfahrens hinsichtlich der direkten Bundessteuer,
-d. Bezug von Nachsteuern und Bussen hinsichtlich der direkten Bundessteuer,
-e. Festsetzung und Bezug von Bussen wegen Verletzung von Verfahrenspflichten,
-f. Veranlagung der direkten Bundessteuer für Personen ohne Staatssteuerpflicht sowie in anderen Sonderfällen,
-g. Ausarbeitung von Meldungen für die AHV-Kassen.
+c. Bezug von Nachsteuern und Bussen hinsichtlich der direkten Bundessteuer,
+d. Festsetzung und Bezug von Bussen wegen Verletzung von Verfahrenspflichten,
 
 2
 
@@ -102,29 +102,28 @@ Verordnung über die Organisation des kantonalen Steueramtes
 
 631.51
 
-§ 8. Die Dienstabteilung Quellensteuer erfüllt folgende Aufgaben: c. Dienstabteilung
+e. Durchführung des Steuererklärungsverfahrens für juristische Personen, soweit diese Aufgabe vom Kanton wahrgenommen wird,
+f. Meldung der Daten für den Ressourcenausgleich des NFA.
+§ 7 a.4 1 Die Gruppe Bezugsdienste erfüllt folgende Aufgaben:
+c. Gruppe
+Bezugsdienste
+a. Vertretung des Kantons in zugewiesenen Inkassoverfahren,
+b. Durchführung von Sicherungsmassnahmen für die vom Kanton
+bezogenen Steuern,
+c. Entscheid über Rekurse hinsichtlich des Bezugs der Staats- und
+Gemeindesteuern,
+d. Durchführung des Erlassverfahrens hinsichtlich der direkten Bundessteuer und der Nachsteuern und der Bussen wegen Steuerhinterziehung bei den Staats- und Gemeindesteuern,
+e. Vorbereitung des Entscheids über Rekurse hinsichtlich des Erlasses von Staats- und Gemeindesteuern, sofern die Rekurse von
+Steuerpflichtigen erhoben worden sind.
+2 Sie steht unter der Leitung der Chefin oder des Chefs der Dienstabteilung Bundessteuer.
+§ 8.5 Die Dienstabteilung Quellensteuer erfüllt folgende Aufgaben: d. Dienstabteilung
 a. Vollzug der Bestimmungen über die Quellensteuern,
 Quellensteuer
 b. Entscheid in Streitigkeiten über Steuerpflicht und Steuerabzug bei
 den Quellensteuern,
 c. Entscheid über Einsprachen gegen die Festsetzung der Quellensteuern,
-d.3 Vertretung des Kantons in Rechtsmittelverfahren vor dem Steuerrekursgericht hinsichtlich der Quellensteuern,
-e. Prüfung und Genehmigung von Spesenreglementen.
-§ 9. Die Dienstabteilung Allgemeine Dienste erfüllt folgende d. Dienstabteilung
-Aufgaben:
-Allgemeine
-a. Vertretung des Kantons in zugewiesenen Inkassoverfahren,
-Dienste
-b. Vertretung des Steueramtes in Aufsichtsbeschwerdeverfahren,
-c. Entscheid über Gesuche um Akteneinsicht und Aktenherausgabe
-sowie Vorbereitung des Entscheids über die Entbindung vom
-Amtsgeheimnis,
-d. Entscheid über Rekurse hinsichtlich des Bezugs der Staats- und
-Gemeindesteuern sowie Vorbereitung des Entscheids über Rekurse
-hinsichtlich der Ausstellung eines Steuerausweises bei einer Datensperrung,
-e. Vorbereitung des Entscheids über Rekurse hinsichtlich des Erlasses von Staats- und Gemeindesteuern, sofern die Rekurse von
-Steuerpflichtigen erhoben worden sind,
-f. Einreichung von Strafanzeigen. Vorbehalten bleibt § 17 lit. c.
+d.3 Vertretung des Kantons in Rechtsmittelverfahren vor dem Steuerrekursgericht hinsichtlich der Quellensteuern.
+§ 9.6
 § 10. Die Divisionen Nord, Süd, Stadt Zürich, Bau, Dienstleis- Bereich
 Produktion
 tungen und Konsum erfüllen folgende Aufgaben:
@@ -138,7 +137,7 @@ setzung des Rückerstattungsanspruchs bei der Verrechnungssteuer,
 c.3 Vertretung des Kantons in Rechtsmittelverfahren vor dem Steuerrekursgericht hinsichtlich der Staats- und Gemeindesteuern, der
 direkten Bundessteuer und der Verrechnungssteuer.
 
-1. 1. 14 - 83
+1. 7. 14 - 85
 
 3
 
@@ -194,19 +193,32 @@ Verordnung über die Organisation des kantonalen Steueramtes
 631.51
 
 h. Bezeichnung des Einschätzungsortes für die Staatssteuer in Streitfällen,
-i. Vollzug des Erbschafts- und Schenkungssteuergesetzes für die
+i.4 Ausarbeitung von Meldungen für die AHV-Kassen,
+j. Vollzug des Erbschafts- und Schenkungssteuergesetzes für die
 Finanzdirektion,
-j. Entscheid über Einsprachen gegen Erbschafts- und Schenkungssteuern,
-k. Vertretung des Kantons in Rechtsmittelverfahren hinsichtlich der
+k. Entscheid über Einsprachen gegen Erbschafts- und Schenkungssteuern,
+l. Vertretung des Kantons in Rechtsmittelverfahren hinsichtlich der
 Erbschafts- und Schenkungssteuern.
-§ 14. Die Dienstabteilung Logistik erfüllt folgende Aufgaben:
+§ 14. Die Dienstabteilung Logistik erfüllt folgende Aufgaben:5
 Bereich Logistik
 a. Steuerung und Führung der Informatikbelange sowie Integration, a. DienstBereitstellung und Sicherstellung des Betriebs der IT-Infrastruktur abteilung
 Logistik
 für das Steueramt und amtsübergreifend für die Finanzdirektion,
-b. Führung des IT-Projektportfoliomanagements,
-c. Führung des Steuerregisters.
-§ 15. Die Dienstabteilung Zentrale Aktenkanzlei erfüllt folgende b. Dienstabteilung
+b. Führung des Steuerregisters.
+§ 14 a.4 Die Gruppe Strategische Projekte erfüllt folgende Auf- b. Gruppe
+Strategische
+gaben:
+Projekte
+a. Führung des IT-Projektportfolios,
+b. Führung der strategischen Projekte.
+§ 14 b.4 Die Gruppe IT Controlling erfüllt folgende Aufgaben:
+c. Gruppe
+IT Controlling
+a. Rechnungsführung für den Fachbereich IT,
+b. Controlling über die Einhaltung der Vorgaben des Budgets im
+Fachbereich IT,
+c. Vertragsmanagement für den Bereich Logistik.
+§ 15. Die Dienstabteilung Zentrale Aktenkanzlei erfüllt folgende d.5 Dienstabteilung
 Aufgaben:
 Zentrale
 a. Bewirtschaftung der Steuerakten,
@@ -215,20 +227,14 @@ b. Verarbeitung von eingehenden Informationen und Meldungen,
 c. Scanning von Steuerdokumenten,
 d. Führen der Telefonzentrale und des Postdienstes,
 e. Umteilung von Steuerpflichtigen und Ausstellen von Wohnsitzbestätigungen.
-§ 16. Die Dienstabteilung Recht erfüllt folgende Aufgaben:
+§ 16.5 Die Dienstabteilung Recht erfüllt folgende Aufgaben:
 Bereich Recht
 a. Diensta. Entscheid über Steuerbefreiungen,
 abteilung
 b. Vertretung des Kantons in Rechtsmittelverfahren hinsichtlich der Recht
 Steuerbefreiung,
-c. Bearbeitung von Rechtsfragen, insbesondere betreffend gemeinnützige Zuwendungen, Vorsorge und Doppelbesteuerungsabkommen,
-d. Durchführung von Verständigungsverfahren zur Vermeidung interkantonaler und internationaler Doppelbesteuerung, soweit das
-Steueramt dafür zuständig ist,
-e. Vertretung des Kantons in Beschwerdeverfahren vor Verwaltungsgericht und Bundesgericht hinsichtlich der Staats- und Gemeindesteuern, der direkten Bundessteuer und der Verrechnungssteuer.
-Vorbehalten bleiben §§ 13 lit. k und 17 lit. b,
-f. Betrieb der juristischen Bibliothek und Datenbank.
 
-1. 1. 14 - 83
+1. 7. 14 - 85
 
 5
 
@@ -236,6 +242,17 @@ f. Betrieb der juristischen Bibliothek und Datenbank.
 
 Verordnung über die Organisation des kantonalen Steueramtes
 
+c. Bearbeitung von Rechtsfragen, insbesondere betreffend gemeinnützige Zuwendungen, Vorsorge und Doppelbesteuerungsabkommen,
+d. Durchführung von Verständigungsverfahren zur Vermeidung interkantonaler und internationaler Doppelbesteuerung, soweit das
+Steueramt dafür zuständig ist,
+e. Vertretung des Kantons in Beschwerdeverfahren vor Verwaltungsgericht und Bundesgericht hinsichtlich der Staats- und Gemeindesteuern, der direkten Bundessteuer und der Verrechnungssteuer.
+Vorbehalten bleiben §§ 13 lit. k und 17 lit. b,
+f. Vertretung des Steueramtes in Aufsichtsbeschwerdeverfahren,
+g. Entscheid über Gesuche um Akteneinsicht und Aktenherausgabe
+sowie Vorbereitung des Entscheids über die Entbindung vom Amtsgeheimnis,
+h. Vorbereitung des Entscheids über Rekurse hinsichtlich der Ausstellung eines Steuerausweises bei einer Datensperrung,
+i. Einreichung von Strafanzeigen, unter Vorbehalt von § 17 lit. c,
+j. Betrieb der juristischen Bibliothek und Datenbank.
 b. Dienstabteilung
 Spezialdienste
 
@@ -266,32 +283,26 @@ Gemeindesteuerämtern hinsichtlich des Steuerbezugs und der
 Rechnungsführung,
 b. Beratung der Gemeindesteuerämter hinsichtlich des Steuerbezugs
 und der Rechnungsführung.
-
-c. Gruppe
-Internes
-Kontrollsystem
-
-§ 20. Die Gruppe Internes Kontrollsystem erfüllt folgende Aufgaben:
-a. Organisation des internen Kontrollsystems für ausserhalb des
-Steuerrechts liegende Risiken,
-b. Antragstellung hinsichtlich der Massnahmen zur Qualitätssicherung bei ausserhalb des Steuerrechts liegenden Risiken.
-
-d. Gruppe
-Facility
-Management
-
-§ 21. Die Gruppe Facility Management erfüllt folgende Aufgaben:
-a. Koordination des Gebäudebetriebs,
-b. Raum- und Infrastrukturplanung, Flächenmanagement sowie
-Bereitstellung von zentralen Einrichtungen und Arbeitsplätzen,
-c. Sicherstellen der zentralen Dienstleistungen sowie der Arbeitssicherheit, des Gesundheitsschutzes und der betrieblichen Notfallorganisation.
-
 6
 
 Verordnung über die Organisation des kantonalen Steueramtes
 
 631.51
 
+§ 20. Die Gruppe Internes Kontrollsystem erfüllt folgende Auf- c. Gruppe
+Internes
+gaben:
+Kontrollsystem
+a. Organisation des internen Kontrollsystems für ausserhalb des
+Steuerrechts liegende Risiken,
+b. Antragstellung hinsichtlich der Massnahmen zur Qualitätssicherung bei ausserhalb des Steuerrechts liegenden Risiken.
+§ 21. Die Gruppe Facility Management erfüllt folgende Aufgaben: d. Gruppe
+Facility
+a. Koordination des Gebäudebetriebs,
+Management
+b. Raum- und Infrastrukturplanung, Flächenmanagement sowie
+Bereitstellung von zentralen Einrichtungen und Arbeitsplätzen,
+c. Sicherstellen der zentralen Dienstleistungen sowie der Arbeitssicherheit, des Gesundheitsschutzes und der betrieblichen Notfallorganisation.
 § 22. Die Konsulentin oder der Konsulent Steuergesetzgebung Konsulentin
 oder Konsulent
 erfüllt folgende Hauptaufgaben:
@@ -314,6 +325,15 @@ D. Schlussbestimmungen
 § 24. Die Finanzdirektion kann Aufgaben und Befugnisse der Finanzdirektion
 einzelnen Organisationseinheiten des Steueramtes näher umschreiben
 und ihnen besondere Aufgaben oder neue Geschäfte zuweisen.
+
+1. 7. 14 - 85
+
+7
+
+631.51
+
+Verordnung über die Organisation des kantonalen Steueramtes
+
 § 25. Diese Verordnung tritt am 1. Februar 2009 in Kraft.
 
 Inkrafttreten
@@ -324,8 +344,12 @@ OS 64, 16; Begründung siehe ABl 2009, 46.
 LS 631.1.
 3 Fassung gemäss RRB vom 28. August 2013 (OS 68, 379; ABl 2013-09-13). In
 Kraft seit 1. Januar 2014.
+4 Eingefügt durch RRB vom 21. Mai 2014 (OS 69, 298; ABl 2014-06-06). In
+Kraft seit 1. Juni 2014.
+5 Fassung gemäss RRB vom 21. Mai 2014 (OS 69, 298; ABl 2014-06-06). In
+Kraft seit 1. Juni 2014.
+6 Aufgehoben durch RRB vom 21. Mai 2014 (OS 69, 298; ABl 2014-06-06). In
+Kraft seit 1. Juni 2014.
 2
 
-1. 1. 14 - 83
-
-7
+8
