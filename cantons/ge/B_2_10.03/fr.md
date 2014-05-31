@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 2 10.03"
 title: "Règlement relatif à l’édition de la Feuille d’avis officielle de la République et canton de Genève"
 lang: "fr"
-version: "2012-09-14"
-source: "https://www.lexfind.ch/tolv/177941/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/177942/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31657"
 format: "pdf"
 ---
@@ -171,8 +171,8 @@ Chapitre VI Dispositions financières
 Art. 28(46) Règlement des comptes
 
 Le règlement des comptes a lieu chaque mois et le paiement est effectué dans les 30 jours qui suivent la fin du mois.
-Art. 29(43) Contrôle
-L’inspection cantonale des finances a le droit de vérifier en tout temps la comptabilité et d’exiger toutes justifications.
+Art. 29(49) Contrôle
+Le service d'audit interne de l'Etat de Genève a le droit de vérifier en tout temps la comptabilité et d’exiger toutes justifications.
 Art. 30 Cautionnement
 1 Pour la sûreté de l’exécution de ses engagements et pour la durée du contrat, l’adjudicataire est tenu de fournir un cautionnement de 100 000 F. (45)
 2 Ce cautionnement est constitué par des titres de fonds suisses déposés à la caisse de l’Etat ou par toute autre garantie jugée suffisante par le Conseil d’Etat.
@@ -282,118 +282,189 @@ Vente au numéro de la Feuille d’avis officielle
 
 2,70 F
 
-3) Publicité et autres avis (hors TVA)
+3)(48) Publicité et autres avis (hors TVA)
 a)
-
-Prix au ½ module (51 x 20 mm non-cumulable)
-noir/blanc
-quadrichromie
-
-90 F
-120 F
 
 b)
 
-Prix au module de base (51 x 40 mm cumulable)
-noir/blanc
-quadrichromie
-
-160 F
-210 F
-
 c)
-
-Prix pleine page (216 x 265 mm)
-noir/blanc
-quadrichromie
-
-3 500 F
-4 500 F
 
 d)
 
-Prix ½ de page (216 x 130 mm – 106 x 265 mm)
+e)
+
+Prix au module de base (51 x 40 mm
+cumulable)
+noir/blanc
+quadrichromie
+
+85 F
+135 F
+
+Prix pleine page (216 x 265 mm miroir –
+216 mm x 285 mm franc-bord)
 noir/blanc
 quadrichromie
 
 1 800 F
-2 340 F
+2 500 F
 
-e)
-
-Prix ¼ de page (106 x 130 mm – 161 x 85 mm)
+Prix ½ page (216 x 130 mm – 106 x 265
+mm)
 noir/blanc
 quadrichromie
 
 950 F
-1 230 F
+1 400 F
 
-f)
-
-Prix 4 e de couverture (216 x 256 mm)
+Prix ¼ de page (106 x 130 mm – 161 x 85
+mm)
 noir/blanc
 quadrichromie
 
-4 200 F
-5 400 F
+490 F
+750 F
 
-g)
+Prix 4 e de couverture (216 x 255 mm)
+noir/blanc
+quadrichromie
+
+2 100 F
+2 900 F
+
+f)
 
 Oreille de Une (51 x 55 mm)
 noir/blanc
 quadrichromie
 
-400 F
-500 F
+g)
 
-h)
-
-Bandeau de Une (161 x 40 mm)
+Bandeau de Une (161 x 34 mm)
 noir/blanc
 quadrichromie
 
-550 F
-750 F
+350 F
+450 F
 
-i)
+h)
 
-Supplément divers : emplacement prescrit
+Supplément divers : emplacement
+prescrit
 
 + 20%
 
-j)
+i)
 
-Les tarifs des éditions tous ménages correspondent à 2 fois le prix de base.
+Les tarifs des éditions tous ménages sont les suivants :
+Module de base (51 x 40 mm cumulable)
+noir/blanc
+quadrichromie
+Oreille de Une (51 x 55 mm)
+noir/blanc
+quadrichromie
+
+1/1 page – 24 modules (216 x 265 mm)
+noir/blanc
+quadrichromie
+
+7 000 F
+9 000 F
+
+170 F
+250 F
+
+370 F
+580 F
+
+Les tarifs de la rubrique Bonnes adresses sont les suivants :
+Module de base (51 x 40 mm cumulable)
+noir/blanc
+quadrichromie
+
+n)
+
+1 900 F
+2 460 F
+
+Les tarifs de la rubrique Memento communal sont les suivants :
+4 Modules (106 x 85 mm ou 216 x 40
+mm)
+noir/blanc
+quadrichromie
+
+m)
+
+3 600 F
+4 680 F
+
+Les tarifs des éditions spéciales des communes genevoises sont les suivants :
+Module de base (51 x 40 mm cumulable)
+noir/blanc
+quadrichromie
+
+l)
+
+800 F
+1 000 F
+
+1 100 F
+1 300 F
+
+1/4 page – 6 modules (106 x 130 mm)
+noir/blanc
+quadrichromie
 
 k)
 
-Tarif Web emplacement unique Skyscraper
+320 F
+420 F
+
+Bandeau de Une (161 x 34 mm)
+noir/blanc
+quadrichromie
+
+1/2 page – 12 modules (216 x 130 mm)
+noir/blanc
+quadrichromie
+
+j)
+
+250 F
+300 F
+
+70 F
+95 F
+
+Tarif Web emplacement unique
+Skyscraper
 120 x 600 pixels
 Page d’accueil
-
-l)
 
 par mois
 
 700 F
 
-Moteur de recherche par mois
+Moteur de recherche
+
+par mois
 
 600 F
 
 Autres pages
 
-300 F
-
 par mois
 
-Des prix spéciaux (tarifs d’encartage, triage augmenté et rabais) peuvent être définis par la chancellerie d’Etat en accord avec l’adjudicataire, pour autant qu’ils soient
-suffisamment diffusés.
+300 F
+
+Des prix spéciaux (tarifs d’encartage, triage augmenté et rabais) peuvent être définis par la chancellerie d’Etat en
+accord avec l’adjudicataire, pour autant qu’ils soient suffisamment diffusés.
 
 4) Actes et avis officiels (hors TVA) : largeur colonne 51 mm
 a)
 
-Tarif officiel, le mm
+Tarif officiel, le
+mm
 
 b)
 
@@ -573,10 +644,16 @@ n. : 19/2; n.t. : 12, 21/2
 07.07.2011
 
 47. n. : 33A/3, annexe; n.t. : 25/1
+48. n.t. : annexe (3)
+49. n.t. : 29
 
 21.08.2012
+21.05.2014
+28.05.2014
 
 01.01.2012
 14.09.2012
+03.06.2014
+01.06.2014
 
 Modifications :
