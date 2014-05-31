@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 36.01"
 title: "Règlement d’application de la loi sur l’intégration des personnes handicapées"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/176667/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/176668/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31533"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Il est constitué un fonds ayant pour but de financer les mesures prévues par l
 (ci-après : fonds).
 Art. 4 Ressources
 1 Le fonds est alimenté annuellement par une subvention de l’Etat de Genève et de contributions provenant d’autres sources, notamment de fondations privées.
-2 La contribution de l’Etat au fonds est gérée par le service financier du département. Le contrôle est effectué par l’inspection cantonale des finances.
+2 La contribution de l’Etat au fonds est gérée par le service financier du département. Le contrôle est effectué par le service d'audit interne de l'Etat de Genève. (5)
 Art. 5 Subvention de l’Etat
 1 Chaque année, sur proposition du département, le Conseil d’Etat fixe le montant de la subvention.
 2 Inscrite au projet de budget de l’Etat, cette subvention est soumise pour approbation par le Conseil d’Etat au Grand Conseil.
@@ -249,9 +249,11 @@ Entrée en vigueur
 
 10.03.2010
 03.09.2012
+28.05.2014
 
 01.06.2010
 03.09.2012
+01.06.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2, 26/1, 27/1, 28/2b)
@@ -261,3 +263,4 @@ n.t. : cons., 1, chap. III, 13/2, 18, chap. IV, 19, 20, 21, 22, 23, 24/2, 25, 26
 a. : 11, 27
 3. a. : 30/3, 32, 33
 4. n.t. : rectification selon 7C/1, B 2 05 (20/2, 25/2, 26/2, 26/3, 28/2b)
+5. n.t. : 4/2
