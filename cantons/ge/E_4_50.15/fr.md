@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 50.15"
 title: "Règlement sur le service de probation et d'insertion"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/177349/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/177350/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31593"
 format: "pdf"
 ---
@@ -92,8 +92,8 @@ Art. 9 Avoirs des personnes prises en charge
 service gère ces montants en accord avec l’intéressé.
 Art. 10 Aides accordées et contrôle
 1 Le service tient à la disposition des autorités compétentes le détail des aides financières accordées.
-2 Le contrôle financier et administratif est exercé dans le cadre défini notamment par la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013 (5), et la loi sur la
-surveillance de la gestion administrative et financière et l'évaluation des politiques publiques, du 19 janvier 1995.
+2 Le contrôle financier et administratif est exercé dans le cadre défini notamment par la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013, et la loi sur la
+surveillance de l'Etat, du 13 mars 2014.(6)
 
 Chapitre IV Voies de droit
 Art. 11(2) Recours
@@ -130,12 +130,14 @@ Entrée en vigueur
 03.09.2012
 19.12.2012
 15.05.2014
+28.05.2014
 
 18.05.2010
 14.04.2011
 03.09.2012
 01.01.2013
 15.05.2014
+01.06.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (6/2, 6/4)
@@ -143,3 +145,4 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (6/2, 6/4)
 4. n.t. : 1/1, 12
 5. n.t. : rectification selon 7C/1, B 2 05 (6/2, 6/4, 10/2)
+6. n.t. : 10/2
