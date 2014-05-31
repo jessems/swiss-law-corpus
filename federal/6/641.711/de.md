@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Verordnung vom 30. November 2012 über die Reduktion der CO<sub>2</sub>-Emissionen (CO<sub>2</sub>-Verordnung)"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20140101-de-pdf-a.pdf"
+version: "2014-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20140601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20140601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 641.711
 
 (CO2-Verordnung)
-vom 30. November 2012 (Stand am 1. Januar 2014)
+vom 30. November 2012 (Stand am 1. Juni 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf das CO2-Gesetz vom 23. Dezember 20111 (CO2-Gesetz),
@@ -3475,7 +3475,8 @@ a:
 
 m: Leergewicht des Personenwagens nach Artikel 7 VTS42 über die technischen
 Anforderungen an Strassenfahrzeuge in fahrbereitem Zustand in kg
-Mi,t: durchschnittliches Leergewicht der im Referenzjahr erstmals in Verkehr gesetzten Personenwagen des Importeurs i in kg
+Mi,t: durchschnittliches Leergewicht der im Referenzjahr erstmals in Verkehr
+gesetzten Personenwagen des Importeurs i in kg
 Mt-2:durchschnittliches Leergewicht der in der Schweiz im vorletzten Kalenderjahr vor dem Referenzjahr erstmals in Verkehr gesetzten Personenwagen in
 kg
 
@@ -3496,13 +3497,17 @@ Das durchschnittliche Leergewicht betrug im Jahr:
 
 1493 kg
 
+2013
+
+1492 kg
+
 41
 42
 
 48
 
-Bereinigt gemäss Ziff. I der V des UVEK vom 3. Mai 2013, in Kraft seit 1. Juni 2013
-(AS 2013 1343).
+Bereinigt gemäss Ziff. I der V des UVEK vom 9. Mai 2014, in Kraft seit 1. Juni 2014
+(AS 2014 1103).
 SR 741.41
 
 CO2-Verordnung
