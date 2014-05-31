@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "622.1"
 title: "Gesetz über die Finanzkontrolle"
 lang: "de"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/110659/de"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/110672/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20654"
 format: "pdf"
 ---
@@ -213,8 +213,8 @@ Sonderprüfungen
 
 a
 
-auf Anordnung der Finanzkommission [Fassung vom 19. 1. 2009] , der Oberaufsichtskommission
-oder des Regierungsrates,
+auf Anordnung der Finanzkommission [Fassung vom 19. 1. 2009] , der
+Geschäftsprüfungskommission [Fassung vom 4. 6. 2013] oder des Regierungsrates,
 
 b
 
@@ -222,13 +222,14 @@ auf Antrag einer Direktion, der Staatskanzlei oder der obersten Gerichtsbehörde
 
 3 Sonderprüfungsaufträge an Dritte erteilt die Finanzkommission [Fassung vom 19. 1. 2009] , die
 
-Oberaufsichtskommission oder der Regierungsrat. Dritte sind vertraglich auf Verfassung und Gesetz zu
-verpflichten, insbesondere auf die Geheimhaltung der gewonnenen Informationen und Erkenntnisse.
+Geschäftsprüfungskommission [Fassung vom 4. 6. 2013] oder der Regierungsrat. Dritte sind vertraglich auf
+Verfassung und Gesetz zu verpflichten, insbesondere auf die Geheimhaltung der gewonnenen
+Informationen und Erkenntnisse.
 Art. 17
 Beratung
-1 Die Finanzkommission [Fassung vom 19. 1. 2009] , die Oberaufsichtskommission [Fassung vom 9. 2. 2004]
+1 Die Finanzkommission [Fassung vom 19. 1. 2009] , die Geschäftsprüfungskommission [Fassung vom 4. 6.
 
-und der Regierungsrat können sich in Fachfragen von der Finanzkontrolle beraten lassen.
+2013] und der Regierungsrat können sich in Fachfragen von der Finanzkontrolle beraten lassen.
 2 Die obersten Gerichtsbehörden, die Direktionen und die Staatskanzlei können sich beraten lassen,
 
 soweit diese Beratung in der Leistungsvereinbarung vorgesehen ist.
@@ -270,13 +271,12 @@ Geschäftsverkehr mit dem Regierungsrat
 
 Art. 22 [Fassung vom 9. 2. 2004]
 Geschäftsverkehr mit dem Grossen Rat
-1 Die Finanzkontrolle verkehrt direkt mit der Finanzkommission [Fassung vom 19. 1. 2009] und mit der
+1 Die Finanzkontrolle verkehrt direkt mit der Finanzkommission, der Geschäftsprüfungskommission und
 
-Oberaufsichtskommission.
+der Justizkommission. [Fassung vom 4. 6. 2013]
 2 Sie verkehrt nach Orientierung der Finanzkommission [Fassung vom 19. 1. 2009] direkt mit weiteren
 
 Organen des Grossen Rates.
-
 3 Die Finanzkommission [Fassung vom 19. 1. 2009] lädt die Vorsteherin oder den Vorsteher periodisch zu
 
 einer Aussprache ein.
@@ -307,23 +307,24 @@ kantonalen Anstalt die Ergebnisse ihrer Prüfung schriftlich mit.
 Ergebnisse der Prüfung zusätzlich auch dem zuständigen Amt mitgeteilt.
 3 Die Ergebnisse der Prüfung der Jahresrechnung teilt die Finanzkontrolle der Finanzkommission
 
-[Fassung vom 19. 1. 2009] , der Oberaufsichtskommission sowie dem Regierungsrat, den Direktionen und
-der Staatskanzlei mit. [Fassung vom 4. 6. 2007]
+[Fassung vom 19. 1. 2009] , der Geschäftsprüfungskommission [Fassung vom 4. 6. 2013] sowie dem
+Regierungsrat, den Direktionen und der Staatskanzlei mit. [Fassung vom 4. 6. 2007]
 4 Die Ergebnisse der Prüfung der Jahresrechnung kantonaler Anstalten teilt sie der Anstalt, der
 
-Finanzkommission [Fassung vom 19. 1. 2009] , der Oberaufsichtskommission, dem Regierungsrat und der
-zuständigen Direktion mit. [Fassung vom 4. 6. 2007]
+Finanzkommission [Fassung vom 19. 1. 2009] , der Geschäftsprüfungskommission [Fassung vom 4. 6. 2013] ,
+dem Regierungsrat und der zuständigen Direktion mit. [Fassung vom 4. 6. 2007]
 5 Die Ergebnisse von Spezialprüfungen gemäss Artikel 16 Buchstabe a teilt sie der geprüften Stelle sowie
 
 im Rahmen ihrer Quartalsberichte der Finanzkommission [Fassung vom 19. 1. 2009] , der
-Oberaufsichtskommission und dem Regierungsrat mit. [Fassung vom 4. 6. 2007]
+Geschäftsprüfungskommission [Fassung vom 4. 6. 2013] und dem Regierungsrat mit. [Fassung vom 4. 6.
+2007]
 6 Die Ergebnisse von Sonderprüfungen teilt sie der geprüften und der auftraggebenden Stelle mit.
 
 [Fassung vom 4. 6. 2007]
 7 Die wesentlichsten Ergebnisse der Prüfungen teilt sie im Rahmen ihrer Quartalsberichte der
 
-Finanzkommission [Fassung vom 19. 1. 2009] , der Oberaufsichtskommission sowie dem Regierungsrat mit.
-[Fassung vom 4. 6. 2007]
+Finanzkommission [Fassung vom 19. 1. 2009] , der Geschäftsprüfungskommission [Fassung vom 4. 6. 2013]
+sowie dem Regierungsrat mit. [Fassung vom 4. 6. 2007]
 8 Bestehen Hinweise auf strafbare Handlungen, meldet die Finanzkontrolle diese der zuständigen
 
 Direktion und der Justiz-, Gemeinde- und Kirchendirektion. [Fassung vom 4. 6. 2007] Die zuständige
@@ -337,8 +338,8 @@ Geringfügige Beanstandungen
 Mängel und Fehler von geringer Bedeutung, die nicht bereits im Rahmen der Prüfung behoben werden
 können, sind innert einer von der Finanzkontrolle anzusetzenden Frist zu beheben. Die geprüfte Stelle
 meldet den Vollzug der Finanzkontrolle schriftlich vor Ablauf dieser Frist.
-Art. 26
 
+Art. 26
 Wesentliche Beanstandungen
 Bei Beanstandungen von wesentlicher Bedeutung weist die Finanzkontrolle die geprüfte Stelle an, innert
 angemessener Frist auf dem Dienstweg schriftlich Stellung zu nehmen und Auskunft über die getroffenen
@@ -358,9 +359,8 @@ Staatskanzlei. Das Verfahren richtet sich sinngemäss nach den Vorschriften des 
 3 Ist die Finanzkontrolle mit der Erledigung durch den Regierungsrat nicht einverstanden, unterbreitet sie
 
 dessen Entscheid mit ihrer Stellungnahme und ihrem Antrag der Finanzkommission [Fassung vom 19. 1.
-2009] oder der Oberaufsichtskommission, wenn diese eine Sonderprüfung angeordnet hat. [Eingefügt am 4.
-6. 2007]
-
+2009] oder der Geschäftsprüfungskommission [Fassung vom 4. 6. 2013] , wenn diese eine Sonderprüfung
+angeordnet hat. [Eingefügt am 4. 6. 2007]
 7.3 Öffentlichkeit
 Art. 28
 Akteneinsicht
@@ -397,7 +397,9 @@ Finanzkommission [Fassung vom 19. 1. 2009] und des Regierungsrates die Öffentli
 Art. 30
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
-1. Gesetz vom 8. November 1988 über den Grossen Rat (Grossratsgesetz; GRG) [BSG 151.21]
+1. Gesetz vom 8. November 1988 über den Grossen Rat (Grossratsgesetz; GRG) [Aufgehoben
+durch G vom 4. 6. 2013 über den Grossen Rat, BSG 151.21 ]
+
 2. Gesetz vom 20. Juni 1995 über die Organisation des Regierungsrates und der Verwaltung
 (Organisationsgesetz, OrG) [BSG 152.01]
 3. Gesetz vom 10. November 1987 über den Finanzhaushalt (Finanzhaushaltgesetz, FHG)
@@ -405,7 +407,6 @@ Folgende Erlasse werden geändert:
 
 4. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Alters- und
 Hinterlassenenversicherung (EG AHVG) [BSG 841.11]
-
 5. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Invalidenversicherung (EG
 IVG) [BSG 841.21]
 6. Lotteriegesetz vom 4. Mai 1993 [BSG 935.52]
@@ -454,3 +455,6 @@ BAG 00–29, in Kraft am 1. 6. 2000 bzw. 1. 1. 2001 und 1. 1. 2002
 BAG 07–137, in Kraft am 1. 1. 2008
 19.1.2009 G
 über den Grossen Rat, BAG 09–86 (II.), in Kraft am 1. 6. 2010
+4.6.2013 G
+
+über den Grossen Rat, BAG 13–86 (Art. 108), in Kraft am 1. 6. 2014

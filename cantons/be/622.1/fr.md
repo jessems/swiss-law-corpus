@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "622.1"
 title: "Gesetz über die Finanzkontrolle"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/110659/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/110672/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20654"
 format: "pdf"
 ---
@@ -117,9 +117,9 @@ comptes des établissements cantonaux (art. 15, 1er al., lit. e) et pour les ré
 organisations au sens de l'article 16, lettre b.
 4. Collaboration
 Art. 12 [Teneur du 4. 6. 2007]
-Recours à des experts, des expertes ou à des sociétés d’audit [Teneur du 4. 6. 2007]
-Le Contrôle des finances peut recourir à des experts, des expertes ou à des sociétés d’audit si l’exécution
-de ses tâches requiert des connaissances particulières ou qu’il ne puisse pas les assumer avec l’effectif
+Recours à des experts, des expertes ou à des sociétés d'audit [Teneur du 4. 6. 2007]
+Le Contrôle des finances peut recourir à des experts, des expertes ou à des sociétés d'audit si l'exécution
+de ses tâches requiert des connaissances particulières ou qu'il ne puisse pas les assumer avec l'effectif
 ordinaire de son personnel.
 
 Art. 13
@@ -214,23 +214,23 @@ Mandats de contrôle extraordinaire
 
 a
 
-sur ordre de la Commission des finances [Teneur du 19. 1. 2009] , de la Commission de haute
-surveillance ou du Conseil-exécutif,
+sur ordre de la Commission des finances [Teneur du 19. 1. 2009] , de la Commission de gestion
+[Teneur du 4. 6. 2013] ou du Conseil-exécutif,
 
 b
 
 sur demande d'une Direction, de la Chancellerie d'Etat ou d'une autorité judiciaire suprême.
 
-3 La Commission des finances [Teneur du 19. 1. 2009] , la Commission de haute surveillance ou le Conseil-
+3 La Commission des finances [Teneur du 19. 1. 2009] , la Commission de gestion [Teneur du 4. 6. 2013] ou
 
-exécutif sont compétents pour attribuer des mandats de contrôle extraordinaire à des tiers. Ces derniers
-seront aussi liés par contrat à la Constitution et à la loi, notamment à l'obligation de garder le secret sur les
-informations obtenues et les conclusions dégagées.
+le Conseil-exécutif sont compétents pour attribuer des mandats de contrôle extraordinaire à des tiers. Ces
+derniers seront aussi liés par contrat à la Constitution et à la loi, notamment à l'obligation de garder le
+secret sur les informations obtenues et les conclusions dégagées.
 Art. 17
 Activités de conseil
-1 La Commission des finances [Teneur du 19. 1. 2009] , la Commission de haute surveillance [Teneur du 9.
+1 La Commission des finances [Teneur du 19. 1. 2009] , la Commission de gestion [Teneur du 4. 6. 2013] et
 
-2. 2004] et le Conseil-exécutif peuvent demander au Contrôle des finances des conseils techniques.
+le Conseil-exécutif peuvent demander au Contrôle des finances des conseils techniques.
 2 Les autorités judiciaires suprêmes, les Directions et la Chancellerie d'Etat peuvent faire de même dans
 
 la mesure où la convention de prestations le prévoit.
@@ -273,9 +273,9 @@ Relations avec le Conseil-exécutif
 vues.
 Art. 22 [Teneur du 9. 2. 2004]
 Relations avec le Grand Conseil
-1 Le Contrôle des finances traite directement avec la Commission des finances [Teneur du 19. 1. 2009] et
+1 Le Contrôle des finances traite directement avec la Commission des finances, la Commission de gestion
 
-avec la Commission de haute surveillance.
+et la Commission de justice. [Teneur du 4. 6. 2013]
 
 2 Il traite directement avec les autres organes du Grand Conseil après en avoir informé la Commission
 
@@ -309,22 +309,23 @@ la Chancellerie d'Etat, les autorités judiciaires suprêmes ou les établisseme
 les résultats sont aussi communiqués à l'office compétent.
 3 Le Contrôle des finances communique les résultats de la révision des comptes annuels à la Commission
 
-des finances [Teneur du 19. 1. 2009] , à la Commission de haute surveillance, ainsi qu'au Conseil-exécutif,
-aux Directions et à la Chancellerie d'Etat. [Teneur du 4. 6. 2007]
+des finances [Teneur du 19. 1. 2009] , à la Commission de gestion [Teneur du 4. 6. 2013] , ainsi qu'au
+Conseil-exécutif, aux Directions et à la Chancellerie d'Etat. [Teneur du 4. 6. 2007]
 4 Il communique les résultats de la révision des comptes annuels des établissements cantonaux aux
 
 établissements concernés, à la Commission des finances [Teneur du 19. 1. 2009] , à la Commission de
-haute surveillance, au Conseil-exécutif et à la Direction compétente. [Teneur du 4. 6. 2007]
+gestion [Teneur du 4. 6. 2013] , au Conseil-exécutif et à la Direction compétente. [Teneur du 4. 6. 2007]
 5 Il communique les résultats des mandats de contrôle spécial selon l'article 16, lettre a, aux services
 
 concernés ainsi que, lors de son rapport trimestriel, à la Commission des finances [Teneur du 19. 1. 2009] ,
-à la Commission de haute surveillance et au Conseil-exécutif. [Teneur du 4. 6. 2007]
+à la Commission de gestion [Teneur du 4. 6. 2013] et au Conseil-exécutif. [Teneur du 4. 6. 2007]
 6 Il communique les résultats des mandats de contrôle extraordinaire aux services concernés ainsi qu'aux
 
 mandants ou aux mandantes. [Teneur du 4. 6. 2007]
 7 Lors de son rapport trimestriel, il communique les résultats les plus importants des contrôles à la
 
-Commission des finances [Teneur du 19. 1. 2009] , à la Commission de haute surveillance et au Conseilexécutif. [Teneur du 4. 6. 2007]
+Commission des finances [Teneur du 19. 1. 2009] , à la Commission de gestion [Teneur du 4. 6. 2013] et au
+Conseil-exécutif. [Teneur du 4. 6. 2007]
 8 En cas de soupçon d'actes punissables, le Contrôle des finances informe la Direction compétente et la
 
 Direction de la justice, des affaires communales et des affaires ecclésiastiques. La Direction compétente
@@ -360,7 +361,8 @@ d'Etat. Les dispositions de la loi du 23 mai 1989 sur la procédure et la juridi
 3 S'il n'est pas d'accord avec les mesures arrêtées par le Conseil-exécutif, le Contrôle des finances
 
 soumet la décision gouvernementale accompagnée de son propre avis et d'une proposition à la
-Commission des finances [Teneur du 19. 1. 2009] ou à la Commission de haute surveillance, lorsque celleci a ordonné un mandat de contrôle extraordinaire. [Introduit le 4. 6. 2007]
+Commission des finances [Teneur du 19. 1. 2009] ou à la Commission de gestion [Teneur du 4. 6. 2013] ,
+lorsque celle-ci a ordonné un mandat de contrôle extraordinaire. [Introduit le 4. 6. 2007]
 7.3 Publicité
 Art. 28
 Consultation des documents
@@ -396,7 +398,9 @@ du 19. 1. 2009] et le Conseil-exécutif, informer directement le public.
 Art. 30
 Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
-1. Loi du 8 novembre 1988 sur le Grand Conseil (LGC): [RSB 151.21]
+1. Loi du 8 novembre 1988 sur le Grand Conseil (LGC): [Abrogée par L du 4. 6. 2013 sur le Grand
+Conseil (LGC); RSB 151.21]
+
 2. Loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation,
 LOCA): [RSB 152.01]
 3. Loi du 10 novembre 1987 sur les finances (LF): [Abrogée par L du 26. 3. 2002 sur le pilotage des
@@ -404,7 +408,6 @@ finances et des prestations (LFP); RSB 620.0]
 
 4. Loi du 23 juin 1993 portant introduction de la loi fédérale sur l'assurance-vieillesse et survivants
 (LiLAVS): [RSB 841.11]
-
 5. Loi du 23 juin 1993 portant introduction de la loi fédérale sur l'assurance-invalidité (LiLAI): [RSB
 841.21]
 
@@ -450,3 +453,5 @@ ROB 04–48 (II.); L sur le Grand Conseil (LGC); en vigueur dès le 1. 9. 2004
 ROB 07–137; en vigueur dès le 1. 1. 2008
 19.1.2009 L
 ROB 09–86 (II.); L sur le Grand Conseil (LGC); en vigueur dès le 1. 6. 2010
+4.6.2013 L
+ROB 13–86 (art. 108); L sur le Grand Conseil (LGC); en vigueur dès le 1. 6. 2014
