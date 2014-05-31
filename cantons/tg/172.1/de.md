@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "172.1"
 title: "Reglement des Regierungsrates"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/87321/de"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/87327/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17717"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 172.1
 
 Reglement des Regierungsrates (Geschäftsreglement)
-vom 19. Dezember 1989 (Stand 1. Januar 2014)
+vom 19. Dezember 1989 (Stand 1. Juni 2014)
 
 1. Regierungsrat
 1.1. Allgemeines
@@ -132,7 +132,8 @@ Behandlung der Korrespondenzen
 1 Die Korrespondenzen werden einem Departement oder der Staatskanzlei zur Erledigung oder Ablage überwiesen.
 § 17 *
 Beantwortung parlamentarischer Vorstösse
-1 Für die mündliche Beantwortung parlamentarischer Vorstösse unterbreiten das zuständige Departement oder die Staatskanzlei einen schriftlichen Entwurf. Der Regierungsrat legt die Grundzüge der Beantwortung verbindlich fest.
+1 Für die mündliche Beantwortung parlamentarischer Vorstösse unterbreiten das
+zuständige Departement oder die Staatskanzlei einen schriftlichen Entwurf. Der Regierungsrat legt die Grundzüge der Beantwortung verbindlich fest.
 § 18
 Beschlussfassung
 1 Jedes Mitglied ist zur Stimmabgabe verpflichtet.
@@ -226,8 +227,7 @@ Erlass
 § 21 Abs. 2
 § 21 Abs. 2
 § 21 Abs. 3
-
-6
+Anhang 1
 
 Beschluss
 19.12.1989
@@ -256,6 +256,7 @@ Beschluss
 28.11.2000
 29.05.2012
 29.05.2012
+29.04.2014
 
 Inkrafttreten
 01.01.1990
@@ -284,6 +285,18 @@ Inkrafttreten
 01.01.2001
 01.06.2012
 01.06.2012
+01.06.2014
+
+Anhang 2
+Anhang 2
+
+10.12.2013
+29.04.2014
+
+01.01.2014
+01.06.2014
+
+6
 
 Änderung
 Erstfassung
@@ -311,6 +324,11 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+Name und Inhalt
+geändert
+Inhalt geändert
+Name und Inhalt
 geändert
 
 Amtsblatt
@@ -340,11 +358,13 @@ ABl. 48/2000
 ABl. 48/2000
 ABl. 22/2012
 ABl. 22/2012
+ABl. 19/2014
+ABl. 50/2013
+ABl. 19/2014
 
 172.1
 
-Anhang 1:
-(Fassung gemäss RRB vom 17. März 2008, in Kraft gesetzt auf den 1. Juni 2008)
+Anhang 11)
 
 Departementsverteilung
 
@@ -360,35 +380,36 @@ Chefin:
 Stellvertreter:
 
 Monika Knill
-Bernhard Koch
+Jakob Stark, Dr. phil.
 
 Departement für Justiz und Sicherheit (DJS)
 Chef:
-Stellvertreter:
+Stellvertreterin:
 
 Claudius Graf-Schelling, Dr. iur.
-Jakob Stark, Dr. phil.
+Carmen Haag
 
 Departement für Bau und Umwelt (DBU)
-Chef:
+Chefin:
 Stellvertreter:
 
-Jakob Stark, Dr. phil.
+Carmen Haag
 Kaspar Schläpfer, Dr. iur.
 
 Departement für Finanzen und Soziales (DFS)
 Chef:
 Stellvertreter:
 
-Bernhard Koch
+Jakob Stark, Dr. phil.
 Claudius Graf-Schelling, Dr. iur.
+
+1) Fassung gemäss RRB vom 26. Februar 2014, in Kraft gesetzt auf den 1. Juni 2014.
 
 1
 
 172.1
 
 Anhang 21)
-
 Gliederung der Staatskanzlei und der Departemente
 
 Staatskanzlei (SK)
@@ -400,7 +421,7 @@ die Rechtsetzung und instruiert im Beschwerdeverfahren des Regierungsrates.
 
 Departement für Inneres und Volkswirtschaft (DIV)
 Generalsekretariat;
-Inneres: Staatsarchiv; Amt für Geoinformation; Sozialversicherungszentrum Thurgau;
+Inneres: Staatsarchiv; Amt für Informatik; Amt für Geoinformation.
 Volkswirtschaft: Amt für Wirtschaft und Arbeit; Landwirtschaftsamt; Bildungs- und
 Beratungszentrum Arenenberg; Veterinäramt.
 Das Departement verkehrt auch mit den Landeskirchen, übt die allgemeine Aufsicht
@@ -411,17 +432,13 @@ Departement für Erziehung und Kultur (DEK)
 Generalsekretariat;
 Erziehung: Amt für Volksschule; Amt für Mittel- und Hochschulen; Amt für Berufsbildung und Berufsberatung; Sportamt;
 Kultur: Kantonsbibliothek; Kulturamt; Amt für Archäologie.
-
-1)
-
-Fassung gemäss RRB vom 10. Dezember 2013, in Kraft getreten auf den 1. Januar 2014.
+Das Departement ist auch zuständig für Kinder-, Jugend- und Familienfragen sowie
+für die Verwaltung des Lotterie- und des Sportfonds. Es verkehrt mit der Pädagogischen Hochschule Thurgau.
+1) Fassung gemäss RRB vom 29. April 2014, in Kraft gesetzt auf den 1. Juni 2014.
 
 1
 
 172.1
-Das Departement ist auch zuständig für Kinder-, Jugend- und Familienfragen sowie
-für die Verwaltung des Lotterie- und des Sportfonds. Es verkehrt mit der Pädagogischen Hochschule Thurgau.
-
 Departement für Justiz und Sicherheit (DJS)
 Generalsekretariat;
 Justiz: Amt für Handelsregister und Zivilstandswesen; Grundbuch- und Notariatsinspektorat; Konkursamt und Betreibungsinspektorat; Staatsanwaltschaft; Massnahmenzentrum Kalchrain; Strassenverkehrsamt; Eichamt; Migrationsamt; Jagdund Fischereiverwaltung;
@@ -432,18 +449,18 @@ Gebäudeversicherung.
 
 Departement für Bau und Umwelt (DBU)
 Generalsekretariat;
-Bau: Amt für Raumplanung; Hochbauamt; Tiefbauamt; Amt für Denkmalpflege;
+Bau: Amt für Raumentwicklung; Hochbauamt; Tiefbauamt; Amt für Denkmalpflege;
 Umwelt: Amt für Umwelt, Forstamt.
 Das Departement ist auch zuständig für Fragen der Wohnbauförderung und das
-öffentliche Beschaffungswesen sowie für die Medienpolitik.
+öffentliche Beschaffungswesen.
 
 Departement für Finanzen und Soziales (DFS)
 Generalsekretariat;
-Finanzen: Personalamt; Amt für Informatik; Finanzkontrolle; Finanzverwaltung;
-Steuerverwaltung;
-Soziales: Sozialamt des Kantons Thurgau; Gesundheitsamt; Kantonsärztlicher
-Dienst; Kantonsapotheker; Kantonales Laboratorium.
+Finanzen: Personalamt; Finanzkontrolle; Finanzverwaltung; Steuerverwaltung;
+Soziales: Sozialamt des Kantons Thurgau; Sozialversicherungszentrum Thurgau;
+Amt für Gesundheit; Kantonsapotheker; Kantonales Laboratorium.
+Der Kantonsärztliche Dienst ist Teil des Amtes für Gesundheit.
 Das Departement verkehrt mit der Thurgauer Kantonalbank, der Spital Thurgau AG
-und der Pensionskasse Thurgau. Es ist auch für das Salzregal zuständig.
+und der Pensionskasse Thurgau. Es ist auch für das Salzregal sowie für die Medienpolitik zuständig.
 
 2
