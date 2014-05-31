@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.08"
 title: "Règlement sur la protection de l'air"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/173081/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/173082/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31202"
 format: "pdf"
 ---
@@ -22,7 +22,8 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur la protection de l'environnement, du 7 octobre 1983 (ci‑après : la loi fédérale);
 vu l'ordonnance fédérale sur la protection de l'air (OPair), du 16 décembre 1985 (ci-après : l'ordonnance fédérale);
 vu l'ordonnance fédérale sur la taxe d'incitation sur les composés organiques volatils (OCOV), du 12 novembre 1997;
-vu la loi d'application de la loi fédérale sur la protection de l'environnement, du 2 octobre 1997,
+vu l'ordonnance fédérale sur le registre des rejets de polluants et des transferts de déchets et de polluants dans les eaux usées, du 15 décembre 2006 (ci‑après : ORRTP); (5)
+vu la loi d'application de la loi fédérale sur la protection de l'environnement, du 2 octobre 1997, (5)
 arrête :
 
 Chapitre I Dispositions générales
@@ -50,13 +51,14 @@ celles relatives à l'aménagement du territoire, à la mobilité et à l'énerg
 4 Elle participe à l'atteinte des objectifs de protection de la santé, du climat et du développement durable.
 Art. 3 Moyens
 Les outils à disposition pour mettre en œuvre la politique de protection de l'air sont principalement :
-a) l'élaboration de préavis, notamment dans le cadre d'études d'impact sur l'environnement, d'études environnementales stratégiques ou d'autorisations de construire,
-d'aménager ou d'exploiter, ou encore d'autorisations énergétiques;
-b) l'ensemble des mesures et des démarches préventives mises en œuvre dans le cadre de différentes politiques sectorielles pour limiter les émissions de polluants de l'air;
-c) le contrôle préventif du respect des valeurs limites des émissions fixées dans l'ordonnance fédérale, en particulier le contrôle des émissions des installations stationnaires;
-d) les mesures d'assainissement de l'air, visant la réduction des immissions excessives et décidées dans le cadre du plan de mesures OPair selon les articles 31 à 34 de
-l'ordonnance fédérale;
-e) les mesures urgentes de limitation des émissions introduites lorsque les concentrations de polluants menacent gravement la santé de la population.
+a) l'élaboration de préavis, notamment dans le cadre d'études de l'impact sur l'environnement, d'études environnementales stratégiques, d'autorisations de construire,
+d'autorisations d'exploiter et d'autorisations énergétiques;(5)
+b) la prise de décisions administratives en matière de limitation des émissions des installations stationnaires; (5)
+c) l'ensemble des mesures et des démarches préventives mises en œuvre dans le cadre de différentes politiques sectorielles pour limiter les émissions de polluants de l'air; (5)
+d) le contrôle préventif du respect des valeurs limites des émissions fixées dans l'ordonnance fédérale, en particulier le contrôle des émissions des installations stationnaires; (5)
+e) les mesures d'assainissement de l'air, visant la réduction des immissions excessives et décidées dans le cadre du plan de mesures OPair selon les articles 31 à 34 de
+l'ordonnance fédérale;(5)
+f) les mesures urgentes de limitation des émissions introduites lorsque les concentrations de polluants menacent gravement la santé de la population. (5)
 
 Chapitre III Stratégie, plan de mesures OPair et comité de pilotage de la politique de protection de l'air
 Art. 4 Stratégie de protection de l'air
@@ -81,9 +83,9 @@ ainsi que le calendrier.
 5 Le Conseil d'Etat arrête le plan de mesures OPair dans le cadre de l'adoption de la stratégie globale de protection de l'air.
 Art. 6 Comité de pilotage de la politique de protection de l'air
 1 Le comité de pilotage de la politique de protection de l'air (ci-après : comité de pilotage) est composé des directeurs généraux ou directrices générales de la direction générale de
-l'environnement(6), de l’office cantonal de l’énergie, de la direction générale des transports (6), de l'office de l'urbanisme, de la direction générale de la santé, de la direction générale
-des affaires économiques ainsi que du directeur général de l'office cantonal de la protection de la population et des affaires militaires. Il est présidé par le directeur général de la
-direction générale de l'environnement(6). Le service de l’air, du bruit et des rayonnements non ionisants en assure le secrétariat. (4)
+l'environnement, de l'office cantonal de l'énergie, de la direction générale des transports, de l'office de l'urbanisme, de la direction générale de la santé et de la direction générale des
+affaires économiques. Il est présidé par le directeur général de la direction générale de l'environnement. Le service de l’air, du bruit et des rayonnements non ionisants en assure le
+secrétariat.(5)
 2 Le comité de pilotage élabore la stratégie globale de protection de l'air ainsi que le plan de mesures OPair avec le soutien du service de l’air, du bruit et des rayonnements non
 ionisants(3). Dans ce cadre, le comité de pilotage sollicite les préavis nécessaires des départements et des services de l'administration cantonale, des établissements de droit public
 chargés par la suite d'exécuter les mesures ainsi que des communes ou des associations concernées.
@@ -99,14 +101,13 @@ l'ordonnance fédérale) fournissent annuellement au comité de pilotage les bil
 Chapitre IV Missions du service de l’air, du bruit et des rayonnements non ionisants(3)
 Art. 7 Missions du service de l’air, du bruit et des rayonnements non ionisants (3)
 1 Le service de l’air, du bruit et des rayonnements non ionisants (3) du département chargé de l'environnement est le service spécialisé en matière de protection de l'air, les
-
 compétences en la matière attribuées à d'autres services étant réservées.
 2 Le service de l’air, du bruit et des rayonnements non ionisants (3) est notamment chargé :
-a) d'émettre les préavis requis dans le cadre de procédures de demandes d'autorisation de construire, d'aménager ou d'exploiter, d'autorisations énergétiques, d'études d'impact
-sur l'environnement ou d'études stratégiques pour assurer que les installations ou les constructions projetées soient conformes aux valeurs limites de l'ordonnance fédérale et
-que les valeurs limites d'immission fixées à l'annexe 7 de l'ordonnance fédérale ne soient pas dépassées;
-b) de procéder au contrôle des émissions et d'ordonner, le cas échéant, l'assainissement des installations stationnaires de combustion, nouvelles et existantes, dans le cadre de
-l'article 14 du présent règlement, à l'exception de celles des entreprises au sens de l'annexe 3, chiffre 1, alinéa 1, lettres b, c et d, de l'ordonnance fédérale;
+a) d'émettre les préavis requis dans le cadre des procédures d'autorisation de construire ou d'exploiter, d'autorisations énergétiques, d'études de l'impact sur l'environnement ou
+d'études stratégiques pour assurer que les installations ou les constructions projetées soient conformes aux valeurs limites de l'ordonnance fédérale et que les valeurs limites
+d'immission fixées à l'annexe 7 de l'ordonnance fédérale ne soient pas dépassées;(5)
+b) de procéder au contrôle des émissions et d'ordonner, le cas échéant, l'assainissement des installations stationnaires de combustion, nouvelles et existantes, dans le cadre des
+articles 14 et 15 du présent règlement;(5)
 c) de procéder à la limitation préventive des émissions des chantiers et à leur mise en conformité;
 d) de vérifier, sur demande des autorités compétentes, que les mesures des émissions, les expertises ou les projets soumis dans le cadre de différentes procédures sont
 conformes aux dispositions de l'ordonnance fédérale et à ses directives d'application;
@@ -114,11 +115,14 @@ e) de surveiller l'état et l'évolution de la pollution de l'air sur le territo
 f) d'effectuer des études ou des expertises, notamment à la demande des autorités compétentes, permettant de déterminer si des immissions excessives sont causées par une
 installation ou une infrastructure destinée aux transports;
 g) d'assurer le secrétariat du comité de pilotage;
-h) de participer à l'élaboration de la stratégie globale de protection de l'air et du plan de mesures OPair.
+h) de participer à l'élaboration de la stratégie globale de protection de l'air et du plan de mesures OPair;
+i) de rendre les décisions, notamment d'assainissement, et de prononcer les sanctions relevant de sa compétence; (5)
+j) d'exécuter les missions relevant de la compétence du canton énoncées dans l'OCOV; (5)
+k) d'exécuter les missions relevant de la compétence du canton énoncées dans l'ORRTP. (5)
 
 Chapitre V Emissions
 Section 1 Véhicules et infrastructures destinées aux transports
-Art. 8 (5) Limitation préventive des émissions dues aux véhicules
+Art. 8 (6) Limitation préventive des émissions dues aux véhicules
 Le service cantonal des véhicules ainsi que la gendarmerie veillent à ce que les mesures fixées par la législation sur la circulation routière et sur la navigation, en matière de limitation
 des émissions des véhicules, soient respectées et correctement appliquées.
 Art. 9 Limitation préventive des émissions dues aux infrastructures destinées aux transports
@@ -182,17 +186,22 @@ Installations existantes
 
 4 Le contrôle de la limitation préventive des émissions des installations stationnaires existantes destinées au chauffage des locaux d'une puissance calorifique :
 a) inférieure ou égale à 1 MW est du ressort des maîtres ramoneurs officiels;
+
 b) supérieure à 1 MW est du ressort du service de l’air, du bruit et des rayonnements non ionisants (3).
 5 L'assainissement des installations stationnaires existantes destinées au chauffage des locaux est du ressort du service de l’air, du bruit et des rayonnements non ionisants (3).
-Art. 15 Installations stationnaires des entreprises
-1 Les installations stationnaires des entreprises, y compris les installations de combustion pour la production de chaleur industrielle au sens de l'annexe 3, chiffre 1, alinéa 1, lettres b, c
-et d, de l'ordonnance fédérale, relèvent de la compétence du service de l'environnement des entreprises qui autorise les nouvelles installations, à l'exception des installations dans les
-établissements publics qui sont du ressort du service de l’air, du bruit et des rayonnements non ionisants(3).(2)
-2 Le service de l'environnement des entreprises statue également sur les mesures et le contrôle de la limitation préventive des émissions, ainsi que sur l'octroi d'autorisations
+Art. 15(5) Installations stationnaires des entreprises
+1 Le service de l'air, du bruit et des rayonnements non ionisants est compétent pour l'exécution de l'ordonnance fédérale en ce qui concerne les installations stationnaires des
+entreprises, comprenant les installations de chauffage et les installations de production de chaleur industrielle, nouvelles et existantes.
+Formulaire d'auto-évaluation
 
-d'aménager ou sur l'assainissement d'installations stationnaires des entreprises, à l'exception des installations dans les établissements publics, qui sont du ressort du service de l’air, du
-bruit et des rayonnements non ionisants(3).(2)
-3 En cas d'émissions importantes, il requiert un préavis du service de l’air, du bruit et des rayonnements non ionisants (3).
+2 Quiconque détient ou exploite une entreprise est tenu, en cas de projet de construction d'une installation soumis à autorisation de construire au sens de la loi sur les constructions et
+les installations diverses, du 14 avril 1988, de remplir un formulaire d'auto-évaluation lui permettant d'établir si son projet a des répercussions sur la qualité de l'air.
+3 La liste des secteurs d'activités et des installations concernées par des répercussions potentielles sur la qualité de l'air est établie par le service de l'air, du bruit et des rayonnements
+non ionisants.
+4 Le formulaire d'auto-évaluation est joint par le requérant à sa demande d'autorisation de construire définitive ou accélérée. Le formulaire d'auto‑évaluation n'est pas requis dans le
+cadre d'une demande d'autorisation de construire préalable.
+5 Le département chargé des constructions requiert un préavis du service de l'air, du bruit et des rayonnements non ionisants au sens de l'article 3, alinéa 3, de la loi sur les
+constructions et les installations diverses, du 14 avril 1988, avant de statuer sur la demande d'autorisation de construire.
 Art. 16 Emissions des chantiers
 La limitation préventive des émissions et/ou la mise en conformité des chantiers au sens des articles 19a et 19b de l'ordonnance fédérale, du chiffre 88 de l'annexe 2 et du chiffre 3 de
 l'annexe 4 de l'ordonnance fédérale, notamment l'application des directives fédérales qui l'accompagnent, sont du ressort du service de l’air, du bruit et des rayonnements non
@@ -200,15 +209,14 @@ ionisants(3).
 
 Section 4 Composés organiques volatils
 Art. 17 Bilan de composés organiques volatils
-1 Le service de l'environnement des entreprises est l'autorité compétente au sens des articles 8, 9, 10, 20, 21 et 22 de l'ordonnance fédérale sur la taxe d'incitation sur les composés
-organiques volatils, du 12 novembre 1997 (ci‑après : OCOV).
-2 A ce titre, il est chargé :
+1 Le service de l'air, du bruit et des rayonnements non ionisants est l'autorité compétente au sens des articles 4 à 6 de l'ordonnance fédérale sur la taxe d'incitation sur les composés
+organiques volatils, du 12 novembre 1997 (ci‑après : OCOV).(5)
+2 A ce titre, il est notamment chargé : (5)
 a) de vérifier l'exonération de la taxe pour les quantités négligeables ainsi que pour les mesures prises pour réduire les émissions (art. 9 OCOV);
 b) de vérifier les bilans de composés organiques volatils pour les détenteurs désirant bénéficier d'une exonération de la taxe en vertu de l'article 35a, alinéa 3, lettre c, ou alinéa
 4, de la loi fédérale ou d'une autorisation liée à une procédure d'engagement formel (art. 10 et 21 OCOV);
 c) de statuer sur l'établissement des bilans de composés organiques volatils (art. 10, al. 5, OCOV);
 d) de statuer sur les procédures d'engagement formel (art. 21 OCOV).
-3 En cas d'émissions importantes, il requiert un préavis du service de l’air, du bruit et des rayonnements non ionisants (3).
 
 Chapitre VI Immissions
 Art. 18 Détermination et appréciation des immissions
@@ -221,8 +229,8 @@ compétente peut demander au détenteur des prévisions sur les immissions.
 2 Les prévisions indiqueront quelles immissions pourraient se produire, dans quels territoires, dans quelle proportion et à quelle fréquence.
 3 Les prévisions indiqueront la nature et l'intensité des émissions ainsi que les conditions de dispersion et les méthodes de calcul.
 Art. 20 Surveillance de certaines installations
-1 L'autorité compétente peut, sur préavis du service de l’air, du bruit et des rayonnements non ionisants (3), exiger du détenteur de l'installation dont les émissions sont importantes qu'il
-surveille à l'aide de mesures les immissions dans le territoire touché.
+1 Le service de l'air, du bruit et des rayonnements non ionisants peut exiger du détenteur de l'installation dont les émissions sont importantes qu'il surveille à l'aide de mesures les
+immissions dans le territoire touché.(5)
 2 Le service de l’air, du bruit et des rayonnements non ionisants (3) peut être mandaté moyennant rémunération pour effectuer la surveillance des immissions des installations visées par
 l'alinéa 1 lorsque l'autorité compétente n'est pas le canton.
 Art. 21 Mesures contre les immissions excessives
@@ -262,6 +270,7 @@ d'office les mesures qui n'ont pas été exécutées dans les 24 heures qui suiv
 2 Toutefois, en cas de danger imminent, ces autorités peuvent prendre immédiatement les mesures nécessaires. Elles en informent les intéressés dans les délais les plus courts.
 3 Dans les autres cas, si le délai d'exécution est expiré sans résultat, il n'est procédé d'office aux mesures ordonnées qu'à l'échéance d'un nouveau délai de 5 jours.
 Art. 26 Réfection des travaux
+
 Les travaux qui ne sont pas exécutés conformément aux mesures prescrites et dans les règles de l'art doivent être refaits sur demande de l'autorité compétente ou être, au besoin,
 exécutés d'office.
 Art. 27 Sanctions
@@ -272,7 +281,6 @@ Art. 27 Sanctions
 Section 2 Recouvrement des frais
 Art. 28 Emoluments
 1 Les autorités compétentes peuvent percevoir un émolument pour les décisions, prestations et mesures découlant du présent règlement.
-
 2 Le Conseil d'Etat arrête le tarif des émoluments par voie de règlements séparés.
 Art. 29 Frais des travaux d'office
 1 Les frais résultant de l'exécution de travaux d'office sont mis à la charge des intéressés par la notification d'un bordereau par les départements respectifs des autorités compétentes.
@@ -318,13 +326,19 @@ Modifications :
 des rayonnements non ionisants » : 1/b, 6/1, 6/2, chap. IV, art. 7 (note), 7/1, 7/2, 9, 10/1, 10/2, 10/3, 12/1, 14/1, 14/3, 14/4b, 14/5, 15/1, 15/2, 15/3, 16, 17/3, 18/1, 20/1, 20/2,
 22/2, 23/3
 4. n.t. : 6/1, 8, 10/1 phr. 1, 10/2 phr. 1
-5. n.t. : 8
-6. n.t. : rectification selon 7C/1, B 2 05 (6/1)
+5. n. : (d. : 4°cons. >> 5°cons.) 4°cons.,
+(d. : 3/b-e >> 3/c-f) 3/b, 7/2i, 7/2j, 7/2k;
+n.t. : 3/a, 6/1, 7/2a, 7/2b, 15, 17/1, 17/2 phr. 1, 20/1;
+a. : 17/3
+6. n.t. : 8
+7. n.t. : rectification selon 7C/1, B 2 05 (6/1)
 
 06.06.2012 13.06.2012
 31.10.2012 07.11.2012
 07.11.2012 14.11.2012
 
 19.12.2012 01.01.2013
+04.12.2013 01.06.2014
+
 16.04.2014 23.04.2014
 15.05.2014 15.05.2014
