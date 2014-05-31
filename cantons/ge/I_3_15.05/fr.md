@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 3 15.05"
 title: "Règlement relatif à la répartition des bénéfices de la Loterie romande"
 lang: "fr"
-version: "2014-04-02"
-source: "https://www.lexfind.ch/tolv/179558/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/179559/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31833"
 format: "pdf"
 ---
@@ -51,8 +51,8 @@ Art. 5 Liquidités
 2 Les conditions relatives au dépôt ainsi qu'à la rémunération des avoirs du fonds sont définies au préalable par convention avec le département des finances.
 Art. 6 Normes comptables et système de contrôle interne
 1 Le fonds applique les normes Swiss GAAP RPC .
-2 Il met en place un système de contrôle interne adapté à ses missions et à sa structure dans le respect des articles 1 et 2 de la loi sur la surveillance de la gestion administrative et
-financière et l'évaluation des politiques publiques, du 19 janvier 1995.
+2 Il met en place un système de contrôle interne adapté à ses missions et à sa structure dans le respect des articles 50 et 51 de la loi sur la gestion administrative et financière de l'Etat,
+du 4 octobre 2013.(5)
 Art. 7 Organe de révision
 1 Les états financiers du fonds sont soumis au contrôle d'un organe de révision dont le choix est avalisé par le département.
 2 Le mandat du réviseur est d'une année, renouvelable au maximum 4 fois.
@@ -91,8 +91,8 @@ h) d'engager et de licencier le personnel éventuel du fonds, soumis par analogi
 i) d'établir un règlement de fonctionnement qui doit être soumis à la ratification du département; (3)
 j) d'établir et de publier un rapport annuel, conformément à l'article 9 du présent règlement. (3)
 Art. 14 Critères de répartition
-1 Dans l'élaboration de ses propositions d'attributions des bénéfices de la Loterie romande, l'organe de répartition applique les conditions-cadres intercantonales, ainsi que les critères
 
+1 Dans l'élaboration de ses propositions d'attributions des bénéfices de la Loterie romande, l'organe de répartition applique les conditions-cadres intercantonales, ainsi que les critères
 du présent règlement.
 2 Les bénéfices ne peuvent être attribués qu'en faveur de la bienfaisance ou de l'utilité publique; ils ne peuvent être destinés à assurer l'exécution d'obligations légales, de droit public,
 au sens de l'article 5 de la loi fédérale.
@@ -158,8 +158,10 @@ Entrée en vigueur
 13.10.2011
 
 26.03.2014
+28.05.2014
 
 02.04.2014
+01.06.2014
 
 Modifications :
 1. n.t. : 11; a. : 12
@@ -167,3 +169,4 @@ Modifications :
 3. n. : (d. : 4/2 >> 4/4) 4/2-3, ( d. : 13/d-h >> 13/f-j) 13/d-e, 14A, 14B, ( d. : 15/2-3 >> 15/3-4) 15/2;
 n.t. : 15/1
 4. n. : 14A/1h; n.t. : 2, 14A/1b
+5. n.t. : 6/2
