@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "620.0"
 title: "Gesetz über die Steuerung von Finanzen und Leistungen"
 lang: "fr"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/111290/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/111304/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20711"
 format: "pdf"
 ---
@@ -697,53 +697,25 @@ Dépenses périodiques
 sur la base des charges nettes annuelles.
 Art. 48
 Dépenses nouvelles et dépenses liées
-1 Une dépense est considérée comme liée
+1 Une dépense est considérée comme nouvelle [Teneur du 4. 6. 2013]
 
 a
 
-lorsque le principe de la dépense et son montant sont prescrits par une règle de droit ou un
-jugement;
-
-b
-
-lorsqu'elle est absolument indispensable à l'accomplissement d'une tâche administrative prescrite
-par la loi;
-
-c
-
-lorsqu'elle découle impérativement de l'exécution d'un contrat approuvé par l'organe compétent;
-
-d
-
-lorsqu'elle est nécessaire pour financer des travaux destinés à préserver la valeur des bâtiments
-et à garantir l'accomplissement des tâches;
-
-e
-
-lorsqu'elle est nécessaire pour couvrir les frais de loyer d'unités administratives qui se trouvent
-dans des locaux loués, ou
-
-f
-
-lorsqu'elle est nécessaire au remplacement d'équipements et d'installations, techniquement
-obsolètes ou défectueux.
-
-2 Au surplus, une dépense est considérée comme nouvelle
-
-a
-
-lorsque l'organe compétent pour l'octroi de l'autorisation de dépenses dispose d'une liberté
-d'action relativement grande quant au montant de la dépense, à la date à laquelle elle sera
-engagée ou quant à d'autres modalités d'exécution essentielles, ou
+lorsque, pour ce qui est de son montant, de la date à laquelle elle sera engagée ou d'autres
+modalités, l'organe compétent dispose d'une liberté d'action ou
 
 b
 
 lorsqu'une loi qualifie la dépense de nouvelle.
 
-3 Les autorisations de dépenses du Conseil-exécutif doivent être transmises pour information à la
+2 Une dépense est liée si elle n'est pas considérée comme nouvelle au sens de l'alinéa 1. [Teneur du 4. 6.
 
-Commission des finances [Teneur du 19. 1. 2009] du Grand Conseil lorsqu'il s'agit de dépenses liées qui
-relèveraient de la compétence du Grand Conseil si elles étaient nouvelles.
+2013]
+3 Les autorisations de dépenses du Conseil-exécutif, accompagnées des rapports, sont portées à la
+
+connaissance de la Commission des finances si elles concernent des dépenses liées qui, si elles étaient
+nouvelles, ressortiraient au Grand Conseil. Le rapport motive en détail le caractère lié des dépenses.
+[Teneur du 4. 6. 2013]
 4 Les autorisations de dépenses du Conseil-exécutif doivent en outre être publiées dans la Feuille
 
 officielle lorsqu'il s'agit de dépenses liées qui relèveraient de la votation facultative si elles étaient
@@ -751,7 +723,6 @@ nouvelles.
 3.3 Formes d'autorisation de dépenses
 Art. 49
 Autorisations de dépenses ordinaires et extraordinaires
-
 1 Les dépenses sont autorisées sous forme de crédits d'engagement et de crédits complémentaires.
 2 La forme ordinaire de l'autorisation de dépenses est le crédit d'engagement.
 3 L'octroi du crédit d'engagement doit en principe intervenir avant la réalisation.
@@ -765,6 +736,7 @@ jusqu'à concurrence d'un montant déterminé.
 2 Le crédit d'engagement annuel porte sur des engagements qui entraînent des paiements pour l'année
 
 budgétaire exclusivement.
+
 3 Le crédit d'engagement pluriannuel porte sur des engagements qui entraînent des paiements au-delà de
 
 l'année budgétaire.
@@ -819,7 +791,6 @@ du montant du complément.
 
 au renchérissement ou à l'évolution des devises si l'autorisation de dépenses contient une clause
 d'indexation des prix ou des taux de change.
-
 4 L'unité administrative compétente dans le domaine d'activité concerné peut contracter un engagement
 
 impossible à différer si elle ne peut requérir à temps le crédit complémentaire auprès de l'organe
@@ -905,7 +876,6 @@ des prestations.
 5 Le Grand Conseil approuve les dépassements des crédits budgétaires dans le compte administratif lors
 
 de l'adoption du rapport de gestion.
-
 Art. 58
 b Engagements impossibles à différer
 Le Conseil-exécutif peut, avant l'autorisation du crédit supplémentaire déjà, contracter des engagements
@@ -916,6 +886,7 @@ c Dépassements de crédit
 1 Le Conseil-exécutif peut autoriser des écarts soumis à crédit supplémentaire par rapport aux soldes
 
 arrêtés dans le budget si l'écart ne dépasse pas un million de francs par groupe de produits.
+
 2 Le Grand Conseil approuve les dépassements de crédit autorisés par le Conseil-exécutif au moment de
 
 l'adoption du rapport de gestion.
@@ -936,8 +907,8 @@ des indications sur la concordance avec le programme gouvernemental de législat
 
 b
 
-des indications sur la concordance avec le plan directeur cantonal et les principales planifications
-sectorielles,
+des indications sur la concordance avec le plan directeur cantonal, le plan des investissements et
+les principales planifications sectorielles, [Teneur du 4. 6. 2013]
 
 c
 
@@ -978,9 +949,9 @@ b
 le calcul des coûts, des prestations et des rentrées financières des groupes de produits.
 
 4 Il porte sur l'exercice budgétaire suivant et les trois années civiles qui lui succèdent.
-5 Au plan formel, il est un rapport du Conseil-exécutif. Il est soumis au Grand Conseil en même temps que
+5 Au plan formel, il est un rapport soumis au Grand Conseil en même temps que le budget pour qu'il
 
-le budget pour qu'il en prenne connaissance.
+l'approuve. [Teneur du 4. 6. 2013]
 Art. 62
 Budget
 1 Le budget sert à piloter les finances et les prestations à court terme.
@@ -1046,7 +1017,8 @@ subventions cantonales,
 b
 
 d'un rapport du Conseil-exécutif pour ce qui est des autres parties et des chiffres clés (art.58ss
-de la loi du 8 novembre 1988 sur le Grand Conseil; LGC [RSB 151.21]).
+de la loi du 8 novembre 1988 sur le Grand Conseil; LGC [Abrogée par L du 4. 6. 2013 sur le Grand
+Conseil (LGC); RSB 151.21]).
 
 5 Le Grand Conseil traite le budget au plus tard en novembre de l'exercice précédent. S'il ne l'arrête pas,
 
@@ -1137,11 +1109,11 @@ le rapport de révision du Contrôle des finances.
 
 5 Il est soumis à l'approbation du Grand Conseil.
 
-Art. 64
+Art. 64 [Teneur du 4. 6. 2013]
 Pilotage parlementaire
-Le Grand Conseil assume sa fonction de pilotage en légiférant, en arrêtant le budget, en examinant les
-rapports du Conseil-exécutif, en prenant position sur ces rapports et en utilisant les instruments
-parlementaires.
+
+Le Grand Conseil assume sa fonction de pilotage en légiférant, en arrêtant le budget, en approuvant le
+plan intégré mission-financement et le rapport de gestion, en examinant d'autres rapports du Conseilexécutif, en prenant position sur ces rapports et en utilisant les outils parlementaires.
 Art. 65
 Controlling
 1 Le Conseil-exécutif, les Directions et les offices mettent en œuvre un système de controlling adapté et
@@ -1215,6 +1187,7 @@ a Principes
 1 Les émoluments sont déterminés afin de couvrir la totalité des coûts qu'entraîne la prestation concernée
 
 pour le canton. La législation spéciale est réservée.
+
 2 Si la couverture des coûts exige un émolument manifestement disproportionné par rapport à la valeur
 
 objective de la prestation, le montant de l'émolument fixé dans le barème est limité à la valeur objective de
@@ -1275,7 +1248,6 @@ Perception, réduction, exonération
 2 Les dispositions concernant l'assistance judiciaire [Teneur du 20. 11. 2012] sont réservées.
 
 Art. 74
-
 Exigibilité et intérêt moratoire
 1 Les émoluments sont exigibles à la date de présentation de la facture ou à celle de la notification de la
 
@@ -1289,6 +1261,7 @@ intérêts moratoires en matière d'impôts.
 limite par voie d'ordonnance.
 6. Compétences
 Art. 75
+
 Grand Conseil
 1 Le Grand Conseil dispose des compétences suivantes:
 
@@ -1303,7 +1276,7 @@ arrêter le budget (art. 62, al. 4, lit.a);
 
 c
 
-prendre connaissance du plan intégré «mission-financement» (art. 61, al. 5);
+approuver le plan intégré mission-financement (art. 61, al. 5); [Teneur du 4. 6. 2013]
 
 d
 
@@ -1357,12 +1330,12 @@ a Généralités
 
 a
 
-adopter le budget (art. 62, al. 4) et le rapport de gestion (art. 63, al. 5) à l'intention du Grand
-Conseil;
+adopter le budget (art. 62, al. 4), le plan intégré mission-financement (art. 61, al. 5) et le rapport
+de gestion (art. 63, al. 5) à l'intention du Grand Conseil; [Teneur du 4. 6. 2013]
 
 b
 
-arrêter le plan intégré «mission-financement» (art. 62, al. 5);
+... [Abrogée le 4. 6. 2013]
 
 c
 
@@ -1507,7 +1480,6 @@ c Compétences en matière d'autorisation de dépenses
 1 Le Conseil-exécutif peut, par voie d'ordonnance, déléguer la totalité ou une partie des compétences en
 
 matière d'autorisation de dépenses que lui confèrent la Constitution et la loi aux Directions et à la
-
 Chancellerie d'Etat ainsi qu'à d'autres autorités. [Teneur du 11. 6. 2009]
 2 Il peut, par voie d'ordonnance, habiliter les Directions et la Chancellerie d'Etat à déléguer totalement ou
 
@@ -1613,7 +1585,6 @@ sociales et des dépenses d'énergie.
 7. Dispositions transitoires
 Art. 81
 Objectifs de réforme
-
 La généralisation de la Nouvelle gestion publique poursuit les objectifs d'effet suivants:
 a
 
@@ -1638,6 +1609,7 @@ accroître la transparence des prestations publiques.
 
 Art. 82
 Généralisation progressive de NOG 2000
+
 a Principes
 1 Si lors de la généralisation de NOG2000, le Conseil-exécutif n'a pas encore mis en vigueur la présente
 
@@ -1687,7 +1659,6 @@ Art. 86
 f Grand Conseil [Teneur du 31. 3. 2008]
 A compter de l'entrée en vigueur de la présente loi pour la Chancellerie d'Etat et jusqu'à l'entrée en
 vigueur d'une réglementation définitive dans la législation régissant le Grand Conseil, le Grand Conseil
-
 tient un compte spécial.
 Art. 87
 Suivi des bonus et malus accumulés
@@ -1700,6 +1671,7 @@ tard.
 chef ou à la cheffe d'office.
 Art. 88
 Dérogations aux exigences légales et techniques pendant la phase de généralisation
+
 Le Conseil-exécutif est autorisé, pendant les cinq années qui suivent la première entrée en vigueur
 partielle de la présente loi, à déroger aux prescriptions légales et techniques en matière de gestion
 financière. Il peut à cet égard notamment
@@ -1743,12 +1715,12 @@ conformément à l’alinéa 2. [Teneur du 4. 9. 2006]
 Art. 91
 Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
-1. Loi du 8 novembre 1988 sur le Grand Conseil (LGC) [RSB 151.21]:
+1. Loi du 8 novembre 1988 sur le Grand Conseil (LGC) [Abrogée par L du 4. 6. 2013 sur le Grand
+Conseil (LGC); RSB 151.21]:
 2. Loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (Loi
 d'organisation, LOCA) [RSB 152.01]:
 3. Loi du 5 novembre 1992 sur le statut général de la fonction publique (Loi sur le personnel, LPers)
 [RSB 153.01]:
-
 4. Loi du 21 janvier 1998 sur la formation et l'orientation professionnelles (LFOP) [Abrogée par L du
 14. 6. 2005 sur la formation professionnelle, la formation continue et l'orientation professionnelle (LFOP);
 RSB 435.11]:
@@ -1761,6 +1733,7 @@ Les actes législatifs suivants sont abrogés:
 (RSB 153.02),
 2. loi du 10 novembre 1987 sur les finances (LF) (RSB 620.0).
 Art. 93
+
 Entrée en vigueur
 1 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 2 Il peut prévoir une entrée en vigueur de toute la loi ou de certaines parties, échelonnée dans le temps et
@@ -1801,7 +1774,6 @@ ROB 03–115; en vigueur dès le 1. 1. 2004 et le 1. 1. 2005
 Modifications
 9.2.2004 L
 ROB 04–48 (II.); L sur le Grand Conseil (LGC); en vigueur dès le 1. 1. 2005
-
 28.3.2006 L
 ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2010 (ROB 09–90)
 [ACE no 1248 du 1. 7. 2009]
@@ -1817,7 +1789,10 @@ ROB 09–147 (art. 99); L sur l'organisation des autorités judiciaires et du Mi
 vigueur dès le 1. 1. 2011 [ [ACE no 591 du 21. 4. 2010; ROB 10–44]]
 27.10.2010 O
 ROB 10–109; O sur les adaptations de lois relevant de la technique législative dans le cadre de la
+
 réorganisation de l'administration de la justice et des tribunaux; en vigueur dès le 1. 1. 2011
 20.11.2012 L
 ROB 13–23; L concernant la mise à jour de la réorganisation de l'administration de la justice et des
 tribunaux; en vigueur dès le 1. 6. 2013
+4.6.2013 L
+ROB 13–86 (art. 108); L sur le Grand Conseil (LGC); en vigueur dès le 1. 6. 2014
