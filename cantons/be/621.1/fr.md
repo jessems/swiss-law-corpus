@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "621.1"
 title: "Verordnung über die Steuerung von Finanzen und Leistungen"
 lang: "fr"
-version: "2013-09-01"
-source: "https://www.lexfind.ch/tolv/111104/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/111116/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20693"
 format: "pdf"
 ---
@@ -1909,10 +1909,11 @@ Chancellerie d’Etat selon la structure prévue à l’article 172.
 4 Les Directions et la Chancellerie d’Etat sont compétentes pour les commentaires concernant leur domaine. Les commentaires
 
 relatifs aux domaines supérieurs incombent à la Direction des finances.
-Art. 174
+Art. 174 [Teneur du 19. 2. 2014]
 Adoption du budget et du plan intégré «mission-financement»
-Le Conseil-exécutif adopte le budget et le plan intégré «mission-financement» à l’intention du Grand Conseil au plus tard au
-mois de septembre de l’exercice précédent.
+Le Conseil-exécutif adopte le budget et le plan intégré «mission-financement» de façon à ce que la commission consultative et
+le Grand Conseil reçoivent respectivement les documents deux mois et demi et un mois au plus tard avant le début de la
+session.
 3. Processus d'extrapolation
 Art. 175
 Préparation de l’extrapolation
@@ -2206,7 +2207,7 @@ Directions, Chancellerie d'Etat
 
 Excepté les crédits d'engagement
 portant sur plusieurs années et
-supérieurs à 100 00
+supérieurs à 100 000
 
 supérieure à 500 000 et inférieure ou
 égale à 1 million
@@ -2343,3 +2344,6 @@ dès le 1. 1. 2011
 ROB 13–16; en vigueur dès le 1. 5. 2013
 5.6.2013 O
 ROB 13–53 (art. 17); O sur les places d'amarrage (OPA); en vigueur dès le 1. 9. 2013
+19.2.2014 O
+ROB 14–28 (II.); O sur l'organisation et les tâches de la Chancellerie d'Etat (O d'organisation CHA, OO CHA); en vigueur dès le
+1. 6. 2014
