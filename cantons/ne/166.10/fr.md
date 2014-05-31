@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "166.10"
 title: "Loi sur le notariat"
 lang: "fr"
-version: "2013-02-01"
-source: "https://www.lexfind.ch/tolv/55840/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/55841/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10517"
 format: "pdf"
 ---
@@ -19,10 +19,12 @@ sur le notariat (LN)
 
 Etat au
 er
-1 février 2013
+1 juin 2014
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-vu les articles 52 et 55 du titre final du code civil suisse1);
+vu les articles 52, 55 et 55a du titre final du code civil suisse1);
+vu l'ordonnance sur l'acte authentique électronique (OAAE), du 23 septembre
+20112);
 sur la proposition du Conseil d'Etat, du 15 mai 1996,
 décrète:
 
@@ -30,7 +32,7 @@ CHAPITRE PREMIER
 Statut de la fonction
 Statut
 
-Article premier2)
+Article premier3)
 l'Etat.
 
 1
@@ -43,12 +45,12 @@ Il exerce une profession libérale, de manière indépendante et sous sa propre
 responsabilité.
 3
 
-Abrogé
+Abrogé.
 
 Port du titre de
 notaire
 
-Art. 1a3) 1Peut seule porter le titre de notaire la personne qui est en
+Art. 1a4) 1Peut seule porter le titre de notaire la personne qui est en
 possession du brevet délivré par le Conseil d'Etat et qui exerce sa profession
 en qualité d’officier public.
 2
@@ -76,16 +78,19 @@ a) règle générale
 
 Art. 3 La pratique du notariat est incompatible avec toute autre activité
 lucrative prépondérante.
-
 o
 
 FO 1996 N 66
 1)
-RS 210
+er
+RS 210. Teneur selon L du 25 mars 2014 (FO 2014 N° 15) avec effet au 1 juin 2014
 2)
 er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+RS 943.033. Teneur selon L du 25 mars 2014 (FO 2014 N° 15) avec effet au 1 juin 2014
 3)
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+4)
 er
 Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 
@@ -111,7 +116,7 @@ c) les activités à caractère spéculatif.
 c) activités
 compatibles
 
-Art. 54)
+Art. 55)
 
 1
 
@@ -137,7 +142,7 @@ Organisation
 Section 1: Brevet de notaire
 Conditions
 
-Art. 75)
+Art. 76)
 
 1
 
@@ -162,9 +167,8 @@ autorisation du département.
 
 L'autorisation est délivrée au candidat qui:
 
-a) remplit les conditions prévues à l'article 7, à la réserve de la lettre d;
-4)
 5)
+6)
 
 2
 
@@ -175,12 +179,13 @@ er
 Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 
 166.10
+a) remplit les conditions prévues à l'article 7, à la réserve de la lettre d;
 b) justifie d'un engagement auprès d'un maître de stage autorisé à pratiquer
 dans le canton.
 Durée du stage
 a) en général
 
-Art. 96) 1Le stage de notaire dure vingt-quatre mois, en principe sans
+Art. 97) 1Le stage de notaire dure vingt-quatre mois, en principe sans
 interruption.
 2
 
@@ -205,7 +210,7 @@ Il ne peut avoir lieu simultanément avec un stage d'avocat.
 
 Rémunération
 
-Art. 127)
+Art. 128)
 
 1
 
@@ -239,7 +244,7 @@ b) Commission
 d'examen du
 notariat
 
-Art. 158) 1La Commission d'examen du notariat se compose de cinq
+Art. 159) 1La Commission d'examen du notariat se compose de cinq
 membres, avec un suppléant chacun, nommés par le Conseil d'Etat au début
 de chaque législature.
 2
@@ -250,9 +255,9 @@ de Neuchâtel.
 
 Le président de la commission est désigné par le Conseil d'Etat.
 
-6)
 7)
 8)
+9)
 
 er
 
@@ -268,7 +273,7 @@ Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 Obtention du
 brevet
 
-Art. 169) 1Le Conseil d’Etat délivre le brevet de notaire au candidat qui a
+Art. 1610) 1Le Conseil d’Etat délivre le brevet de notaire au candidat qui a
 réussi l’examen et qui remplit toutes les autres conditions prévues à l’article 7.
 2
 
@@ -278,10 +283,9 @@ La délivrance du brevet est publiée dans la Feuille officielle.
 
 Abrogé.
 
-Assermentation et
-remise du sceau
+Assermentation
 
-Art. 16a10) 1La ou le titulaire du brevet de notaire ou la ou le notaire honoraire
+Art. 16a11) 1La ou le titulaire du brevet de notaire ou la ou le notaire honoraire
 qui entend exercer ou reprendre l'exercice de sa profession en qualité d’officier
 public demande à être assermenté.
 2
@@ -290,8 +294,35 @@ Elle ou il prête serment devant la conseillère d'Etat ou le conseiller d'Etat 
 charge du département.
 3
 
-Après l'assermentation, elle ou il reçoit son sceau de notaire du canton de
-Neuchâtel.
+Abrogé.
+
+Sceau et signature Art. 16b12)
+
+1
+
+Après l’assermentation, la chancellerie d'Etat délivre à la ou au
+titulaire du brevet de notaire son sceau de notaire du canton.
+2
+
+Elle reçoit le dépôt de sa signature.
+
+3
+
+L'adoption d'une signature et d'un sceau électroniques est fixée par le
+règlement selon une procédure analogue.
+Registre des
+notaires
+
+Art. 16c13) 1La chancellerie d'Etat tient un registre des notaires habilités à
+exercer leur profession en qualité d'officier public.
+2
+
+Elle pourvoit à l'enregistrement des notaires dans le registre suisse des
+personnes habilitées à dresser des actes authentiques.
+3
+
+Le règlement peut prévoir la tenue dans ce registre de données
+supplémentaires relatives au notaire et à ses activités.
 
 Section 2: Surveillance
 Conseil d'Etat
@@ -315,6 +346,27 @@ chargé de l'application de la présente loi et de ses dispositions d'exécution
 
 Il prend toutes les décisions qui ne sont pas expressément réservées à une
 autre autorité.
+
+10)
+
+er
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+er
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011 et modifié
+er
+par L du 25 mars 2014 (FO 2014 N° 15) avec effet au 1 juin 2014
+12)
+er
+Introduit par L du 25 mars 2014 (FO 2014 N° 15) avec effet au 1 juin 2014
+13)
+er
+Introduit par L du 25 mars 2014 (FO 2014 N° 15) avec effet au 1 juin 2014
+11)
+
+4
+
+166.10
 3
 
 Il consulte au besoin le Conseil notarial.
@@ -322,7 +374,7 @@ Il consulte au besoin le Conseil notarial.
 Conseil notarial
 a) composition
 
-Art. 1911) 1Le Conseil notarial (ci-après nommé le Conseil) se compose de
+Art. 1914) 1Le Conseil notarial (ci-après nommé le Conseil) se compose de
 cinq membres, titulaires du brevet de notaire, nommés par le Conseil d'Etat au
 début de chaque législature.
 2
@@ -344,21 +396,6 @@ Art. 20 1Le Conseil veille à ce que les notaires remplissent leurs devoirs
 professionnels et ne compromettent pas la réputation du notariat. Sa
 surveillance concerne aussi bien la manière de traiter les affaires que
 l'exercice technique de la fonction.
-9)
-
-er
-
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-er
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-11)
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-10)
-
-4
-
-166.10
 2
 
 Le Conseil informe le département des irrégularités qu'il constate et saisit au
@@ -375,7 +412,7 @@ c) inspection des
 activités
 notariales
 
-Art. 2112)
+Art. 2115)
 
 1
 
@@ -406,11 +443,10 @@ professionnelles des notaires et des fonds qui leur sont confiés.
 Il requiert à cet effet le concours d'un organe de contrôle indépendant agréé
 par le Conseil d'Etat.
 e) inspection du
-Art. 22a13) 1Le Conseil organise l'inspection des activités des notaires
-traitement des
-lorsqu'ils agissent comme autorité au sens de la loi sur le traitement des actes
+Art. 22a16) 1Le Conseil organise l'inspection des activités des notaires
+traitement des lorsqu'ils agissent comme autorité au sens de la loi sur le traitement des actes
 actes à cause
-14)
+17)
 de mort et actes à cause de mort et actes similaires (LACDM), du 2 novembre 2010 .
 similaires
 2
@@ -418,10 +454,26 @@ similaires
 Cette inspection porte sur le respect par les notaires des prescriptions légales
 et réglementaires en matière de traitement des actes à cause de mort et actes
 similaires.
+14)
 
+er
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+16)
+er
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+17)
+RSN 214.10
+15)
+
+5
+
+166.10
 f) indemnisation
 
-Art. 2315) L'indemnisation des membres du Conseil est arrêtée par le Conseil
+Art. 2318) L'indemnisation des membres du Conseil est arrêtée par le Conseil
 d'Etat.
 
 Section 3: Mesures disciplinaires
@@ -435,29 +487,11 @@ disciplinaire de la Commission de surveillance du notariat.
 
 Le fait que le notaire renonce à l'exercice de ses fonctions ne met pas fin à sa
 responsabilité disciplinaire.
-
-12)
-
-er
-
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-er
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-14)
-RSN 214.10
-15)
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-13)
-
-5
-
-166.10
 Commission de
 surveillance du
 notariat
 
-Art. 2516) 1La Commission de surveillance du notariat (ci-après nommé la
+Art. 2519) 1La Commission de surveillance du notariat (ci-après nommé la
 Commission de surveillance) se compose de cinq membres, avec un
 suppléant chacun, nommés par le Conseil d'Etat au début de chaque
 législature.
@@ -494,7 +528,7 @@ de son octroi.
 Suspension
 d'office
 
-Art. 2817) 1Le notaire sous curatelle de portée générale ou protégé par un
+Art. 2820) 1Le notaire sous curatelle de portée générale ou protégé par un
 mandat pour cause d’inaptitude, déclaré en faillite, en sursis concordataire ou
 contre lequel un acte de défaut de biens définitif a été délivré est suspendu de
 plein droit.
@@ -503,6 +537,24 @@ plein droit.
 Les autorités judiciaires communiquent d'office leurs décisions à la
 Commission de surveillance. L'office des poursuites et l'office des faillites
 l'informent d'office des actes de défaut de biens qu'ils délivrent.
+
+18)
+
+er
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+20)
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011 et L du 6
+er
+novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1 janvier 2013
+19)
+
+6
+
+166.10
 3
 
 La présidente ou le président de la Commission de surveillance ordonne la
@@ -513,7 +565,7 @@ a) en cas de
 poursuite
 pénale
 
-Art. 2918) 1Lorsqu'un notaire fait l'objet d'une poursuite pénale et que la nature
+Art. 2921) 1Lorsqu'un notaire fait l'objet d'une poursuite pénale et que la nature
 ou la gravité des faits qui lui sont reprochés le justifie, la Commission de
 surveillance peut prononcer sa suspension provisoire jusqu'à droit connu au
 pénal.
@@ -524,32 +576,12 @@ information pénale ouverte contre une ou un notaire pour un crime ou un délit.
 b) pour d'autres
 motifs
 
-Art. 3019) La Commission de surveillance peut également prononcer la
+Art. 3022) La Commission de surveillance peut également prononcer la
 suspension provisoire d'un notaire qui se trouve dans une situation
-16)
-
-er
-
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011 et L du 6
-er
-novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1 janvier 2013
-18)
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-19)
-er
-Teneur selon L du 6 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1 janvier
-2013
-17)
-
-6
-
-166.10
 manifestement incompatible avec la charge officielle dont il est revêtu,
 notamment en raison d'une procédure d'institution d'une curatelle de portée
 générale ou d'un grave endettement.
+
 c) procédure
 
 Art. 31
@@ -565,7 +597,7 @@ loi sont applicables par analogie.
 Procédure
 disciplinaire
 
-Art. 3220) 1La procédure disciplinaire est introduite par dénonciation du
+Art. 3223) 1La procédure disciplinaire est introduite par dénonciation du
 département, du Conseil ou de toute personne intéressée.
 2
 
@@ -602,6 +634,23 @@ Art. 35 1La poursuite disciplinaire se prescrit par un an à compter du jour où
 le département, le Conseil ou la Commission de surveillance ont eu
 connaissance de l'acte fautif et, dans tous les cas, par cinq ans dès le jour où il
 a été commis.
+
+21)
+
+er
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+er
+Teneur selon L du 6 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1 janvier
+2013
+23)
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+22)
+
+7
+
+166.10
 2
 
 Si l'acte est punissable pénalement, la poursuite disciplinaire est possible tant
@@ -613,26 +662,13 @@ contraventions s'appliquent par analogie.
 Restitution du
 brevet
 
-Art. 3621) 1Le brevet retiré disciplinairement peut être restitué par la
+Art. 3624) 1Le brevet retiré disciplinairement peut être restitué par la
 Commission de surveillance:
 a) si les conditions d'obtention du brevet sont réunies;
 b) si un délai de dix ans s'est écoulé depuis le retrait du brevet et, en cas de
 condamnation pénale, si celle-ci a été radiée au casier judiciaire;
 c) si la restitution du brevet n'est pas de nature à porter atteinte à la réputation
 du notariat.
-
-20)
-21)
-
-er
-
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-
-7
-
-166.10
 2
 
 Le requérant doit en outre avoir réparé le dommage causé et mené une vie
@@ -689,6 +725,15 @@ civile
 Art. 41 1Pour garantir la réparation des dommages qu'il est susceptible de
 causer dans l'exercice de ses fonctions, le notaire est tenu de conclure une
 assurance-responsabilité civile.
+24)
+
+8
+
+er
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+
+166.10
 2
 
 Le Conseil d'Etat fixe le montant minimum de la couverture.
@@ -701,20 +746,11 @@ par le notaire.
 Exception Notaire agissant
 comme autorité
 
-Art. 42a22) La responsabilité civile des notaires agissant en qualité d'autorité
+Art. 42a25) La responsabilité civile des notaires agissant en qualité d'autorité
 dans le cadre du traitement des actes à cause de mort et actes similaires est
 régie par la législation sur la responsabilité des collectivités publiques et de
 leurs agents.
 
-22)
-
-8
-
-er
-
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-
-166.10
 Section 5: Rétribution du notaire
 Mode de
 rétribution
@@ -728,13 +764,13 @@ c) au remboursement de ses débours.
 
 Tarif
 
-Art. 4423) Le Conseil d'Etat édicte le tarif des émoluments et des honoraires
+Art. 4426) Le Conseil d'Etat édicte le tarif des émoluments et des honoraires
 principaux dus à la ou au notaire pour son activité notariale.
 
 Fixation des
 honoraires
 
-Art. 4524) Hormis ceux qui sont tarifés, la ou le notaire fixe ses honoraires en
+Art. 4527) Hormis ceux qui sont tarifés, la ou le notaire fixe ses honoraires en
 tenant compte du temps nécessaire à l'affaire, de sa nature et de sa difficulté,
 de l'importance de ses vacations et de la responsabilité qu'il encourt.
 
@@ -748,7 +784,7 @@ Application du tarif
 
 1
 
-Art. 4625) Il est interdit à la ou au notaire de déroger aux normes du tarif et
+Art. 4628) Il est interdit à la ou au notaire de déroger aux normes du tarif et
 de pactiser sur les émoluments et honoraires tarifés avec les parties ou leurs
 intermédiaires.
 2
@@ -771,41 +807,35 @@ l'instrumentation, répondent solidairement du paiement de la créance du
 notaire, nonobstant toute convention contraire entre elles.
 Litiges
 
-Art. 4826) 1La ou le juge civil tranche les litiges relatifs aux émoluments, aux
+Art. 4829) 1La ou le juge civil tranche les litiges relatifs aux émoluments, aux
 honoraires tarifés, aux honoraires et aux débours des notaires.
 2
 
 La procédure est régie par le Code de procédure civile (CPC), du 19
-décembre 200827).
-Art. 4928)
-Art. 5029)
-
-23)
-
-er
-
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+décembre 200830).
 25)
+
 er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-26)
+
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 er
 Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 27)
-RS 272
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 28)
 er
-Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 29)
 er
-Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-24)
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+26)
 
 9
 
 166.10
+Art. 4931)
+Art. 5032)
 CHAPITRE 3
 
 Devoirs généraux des notaires et conditions requises pour
@@ -813,7 +843,7 @@ instrumenter
 Section 1: Devoirs généraux
 Inhabilité
 
-Art. 5130)
+Art. 5133)
 
 1
 
@@ -847,7 +877,7 @@ Il sauvegarde équitablement et impartialement les intérêts en cause.
 Restitution des
 pièces
 
-Art. 52a31) 1Avant de clore son dossier, la ou le notaire restitue aux parties
+Art. 52a34) 1Avant de clore son dossier, la ou le notaire restitue aux parties
 toutes les pièces que celles-ci lui ont confiées.
 2
 
@@ -864,6 +894,24 @@ Il doit refuser d'instrumenter:
 
 a) si le contenu de l'acte n'est pas conforme au droit, ainsi qu'aux pouvoirs et
 aux décisions officielles qu'il détient;
+30)
+
+RS 272
+er
+Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+32)
+er
+Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+33)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+34)
+er
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+31)
+
+10
+
+166.10
 b) s'il a des doutes sur la capacité de discernement d'une personne appelée à
 concourir à l'acte.
 Constatations et
@@ -875,16 +923,6 @@ constatés.
 
 Il vérifie l'identité et les pouvoirs des comparants et des personnes
 représentées.
-30)
-31)
-
-10
-
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-er
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-
-166.10
 3
 
 Il veille à ce que les autorisations et les ratifications nécessaires soient
@@ -892,7 +930,7 @@ délivrées. A défaut, il les requiert d'office.
 Réquisitions
 d'inscriptions
 
-Art. 5532)
+Art. 5535)
 foncier.
 
 1
@@ -901,9 +939,8 @@ Le notaire requiert d'office l'inscription de ses actes au registre
 
 2
 
-Il est en outre chargé de requérir l'inscription des cédules hypothécaires au
-porteur ou créées au nom du propriétaire, ainsi que des cédules hypothécaires
-de registre.
+Abrogé.
+
 Communications
 aux services
 administratifs
@@ -960,42 +997,43 @@ b) la publicité collective organisée dans l'intérêt général de la professi
 c) les annonces pour des activités qui ne relèvent pas du notariat mais sont
 compatibles avec son exercice.
 
-Section 2: Conditions requises pour instrumenter
-Règle générale
+35)
 
-Art. 60 1Le notaire qui satisfait à toutes les conditions légales d'exercice de
-ses fonctions peut instrumenter de plein droit.
-2
-
-La chancellerie d'Etat lui délivre un sceau officiel et reçoit le dépôt de sa
-signature.
-Dans l'espace
-
-Art. 61
-32)
-
-1
-
-Le notaire peut instrumenter sur l'ensemble du territoire cantonal.
 er
 
-Teneur selon L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1 février 2013
+Teneur selon L du L du 25 mars 2014 (FO 2014 N° 15) avec effet au 1 juin 2014
 
 11
 
 166.10
+Section 2: Conditions requises pour instrumenter
+Règle générale
+
+Art. 6036) 1Le notaire qui satisfait à toutes les conditions légales d'exercice de
+ses fonctions peut instrumenter de plein droit.
+2
+
+Abrogé.
+
+Dans l'espace
+
+Art. 6137)
+
+1
+
+Le notaire peut instrumenter sur l'ensemble du territoire cantonal.
+
 2
 
 Il est seul compétent pour passer les actes relatifs aux droits réels sur les
-immeubles situés dans le canton, ainsi que pour requérir l'inscription de titres
-de gage immobilier au porteur ou au nom du propriétaire.
+immeubles situés dans le canton.
 3
 
 Il peut passer hors du canton les actes relatifs aux droits réels immobiliers qui
 sont de sa compétence.
 Limite d'âge
 
-Art. 6233)
+Art. 6238)
 révolus.
 
 1
@@ -1025,24 +1063,23 @@ L'original de l'acte constitue la minute.
 Mesures
 conservatoires
 
-Art. 64
+Art. 6439)
 
 1
 
-L'acte notarié est établi sur du papier et en caractères inaltérables.
+L'acte notarié est établi sur du papier.
 
 2
 
-Il est conservé dans des conditions qui en excluent toute dégradation.
+Il peut être établi sous la forme électronique lorsque la loi le prévoit.
 
 3
 
-Le Conseil d'Etat arrête les dispositions d'exécution nécessaires. Il peut
-notamment prescrire ou autoriser l'utilisation d'un papier ou de moyens
-d'écriture et de reproduction déterminés.
+Il est établi de manière à ce que son contenu soit inaltérable.
+
 Langue
 
-Art. 6534)
+Art. 6540)
 
 1
 
@@ -1069,6 +1106,27 @@ ou dans l'interligne.
 
 Les indications numériques et chronologiques importantes sont écrites en
 toutes lettres.
+36)
+
+er
+
+Teneur selon L du 25 mars 2014 (FO 2014 N° 15) avec effet au 1 juin 2014
+er
+Teneur selon L du 25 mars 2014 (FO 2014 N° 15) avec effet au 1 juin 2014
+38)
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+39)
+er
+Teneur selon L du 25 mars 2014 (FO 2014 N° 15) avec effet au 1 juin 2014
+40)
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+37)
+
+12
+
+166.10
 b) modifications
 
 Art. 67 1Le Conseil d'Etat arrête la forme des modifications qui peuvent être
@@ -1078,19 +1136,6 @@ apportées au corps de l'acte.
 Les modifications faites sous une autre forme ne jouissent pas de la foi
 publique. Si elles affectent un élément essentiel de l'acte, celui-ci perd son
 caractère d'acte authentique.
-
-33)
-34)
-
-12
-
-er
-
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-
-166.10
 c) expéditions
 
 Art. 68 1Les modifications apportées à l'original sont introduites dans le corps
@@ -1157,6 +1202,42 @@ tous les comparants.
 
 L'acte mentionne l'accomplissement de ces formalités.
 
+a bis) procèsArt. 72a41) 1Les procès-verbaux d'assemblées peuvent être instrumentés par
+verbaux
+le notaire postérieurement à la tenue de l'assemblée.
+d'assemblées
+2
+
+L'instrumentation doit toutefois s'achever dans les dix jours qui suivent
+l'assemblée.
+3
+
+Le notaire instrumentant est tenu d'assister à l'assemblée.
+
+4
+
+Il est inhabile s'il entend lui-même prendre part au vote.
+
+5
+
+Les procès-verbaux d'assemblées doivent être signés par le notaire ainsi que
+par le président et le secrétaire de l'assemblée; pour le surplus l'article 72 est
+applicable.
+6
+
+La présente disposition peut être appliquée par analogie aux procès-verbaux
+authentiques de séances de l'organe exécutif d'une personne morale.
+
+41)
+
+er
+
+Introduit par L du 25 mars 2014 (FO 2014 N° 15) avec effet au 1 juin 2014
+
+13
+
+166.10
+
 b) cas spéciaux
 
 Art. 73 1Si l'un des comparants ne peut signer, le notaire mentionne le fait et
@@ -1167,12 +1248,12 @@ Les muets et les sourds-muets qui savent écrire mentionnent de leur main,
 avant la signature, qu'ils ont lu l'acte et l'ont trouvé conforme à leur volonté.
 3
 
-Les dispositions des articles 500, 501 et 502 du code civil suisse35) sont
+Les dispositions des articles 500, 501 et 502 du code civil suisse42) sont
 réservées.
 c) traduction:
 1. par le notaire
 
-Art. 7436) 1Si une partie ou un comparant ne comprend pas la langue de
+Art. 7443) 1Si une partie ou un comparant ne comprend pas la langue de
 l'acte, celui-ci fait l'objet d'une traduction.
 2
 
@@ -1182,27 +1263,13 @@ faire lui-même la traduction orale ou écrite.
 
 La ou le notaire en fait mention dans l’acte.
 
-2. traduction écrite Art. 74a37)
+2. traduction écrite Art. 74a44)
 
 1
 
 Si l’une des parties ou l’un des comparants le demande, l’acte fait
 l’objet d’une traduction écrite dont la conformité est attestée par la traductrice
 ou le traducteur.
-35)
-
-RS 210
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45 et FO 2011 N° 17) avec effet au 1
-janvier 2011
-37)
-er
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-36)
-
-13
-
-166.10
 2
 
 L’original de la traduction, au besoin complété par les modifications, est
@@ -1210,7 +1277,7 @@ annexé à l’acte comme pièce justificative.
 3. par un
 traducteur
 
-Art. 74b38) S'il est fait appel à une traductrice ou un traducteur lors de la
+Art. 74b45) S'il est fait appel à une traductrice ou un traducteur lors de la
 stipulation de l'acte, celle-ci ou celui-ci atteste de la fidélité de sa traduction
 orale par une mention dans l'acte qu'elle ou il contresigne
 
@@ -1226,6 +1293,15 @@ des cas d'espèce.
 
 L'acte simplifié indique la disposition ou la décision qui l'autorise.
 
+Forme
+électronique
+
+Art. 75a46) Les actes notariés suivants peuvent être établis en la forme
+électronique:
+a) les expéditions;
+b) les légalisations;
+c) les vidimus de copies.
+
 Section 2: Inobservation des règles prescrites
 Perte du caractère
 d'acte authentique
@@ -1234,6 +1310,26 @@ Art. 76 L'acte notarié n'a pas le caractère d'un acte authentique, notamment:
 a) si le notaire se trouve dans un cas d'inhabilité, s'il est atteint par la limite
 d'âge ou si les conditions requises pour instrumenter dans l'espace ne sont
 pas remplies;
+42)
+
+RS 210
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45 et FO 2011 N° 17) avec effet au 1
+janvier 2011
+44)
+er
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+45)
+er
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+46)
+er
+Introduit par L du 25 mars 2014 (FO 2014 N° 15) avec effet au 1 juin 2014
+43)
+
+14
+
+166.10
 b) si l'acte ne mentionne pas le lieu et la date de sa passation ou s'il ne
 désigne pas les parties et les comparants d'une manière qui exclut toute
 équivoque;
@@ -1251,7 +1347,7 @@ qui s'y rapportent.
 
 b) exceptions
 
-Art. 7839)
+Art. 7847)
 
 1
 
@@ -1267,22 +1363,14 @@ d) les actes prévus sous lettres b et c ainsi que les autres actes analogues
 
 Le notaire conserve une copie des actes mentionnés sous lettres a et c, avec
 les pièces qui s'y rapportent.
+3
+
+Le Conseil d'Etat règle les modalités de la conservation, lorsque ces actes ont
+été établis en la forme électronique.
 c) testament
 
 Art. 79 1La minute du testament peut être supprimée à la demande écrite du
 testateur, conformément à l'article 510 du code civil suisse.
-38)
-39)
-
-14
-
-er
-
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-
-166.10
 2
 
 Un procès-verbal authentique remplace l'acte supprimé.
@@ -1290,7 +1378,7 @@ Un procès-verbal authentique remplace l'acte supprimé.
 d) pacte
 successoral
 
-Art. 79a40) 1La minute du pacte successoral peut être supprimée à la
+Art. 79a48) 1La minute du pacte successoral peut être supprimée à la
 demande écrite et unanime de toutes les parties à l'acte, en application par
 analogie à l'article 510 CC.
 2
@@ -1315,6 +1403,20 @@ désignation d'expédition.
 
 Il peut être fait des expéditions partielles désignées comme telles.
 
+47)
+
+er
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011 et L du
+er
+25 mars 2014 (FO 2014 N° 15) avec effet au 1 juin 2014
+48)
+er
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+
+15
+
+166.10
 b) auteur
 
 Art. 82 Seul peut délivrer l'expédition d'un acte le notaire qui en a signé la
@@ -1323,7 +1425,7 @@ département.
 
 c) destinataires
 
-Art. 8341) 1Le notaire délivre une expédition à toutes les personnes
+Art. 8349) 1Le notaire délivre une expédition à toutes les personnes
 auxquelles l'acte confère des droits ou des obligations ou qui ont à faire la
 preuve des faits pour la constatation desquels l'acte a été dressé.
 2
@@ -1339,10 +1441,23 @@ qu'aux contractants.
 
 La minute indique tous les destinataires des expéditions.
 
+c bis) expédition
+électronique
+
+Art. 83a50) 1Le Conseil d'Etat peut prescrire que le notaire établit une
+expédition électronique de chaque minute.
+2
+
+Les expéditions électroniques et les pièces justificatives sont conservées
+électroniquement par le notaire.
+3
+
+Le Conseil d'Etat fixe les modalités de la conservation électronique.
+
 d) nouvelle
 expédition
 
-Art. 8442) 1Si l'expédition constitue un titre de créance ou de pouvoir, une
+Art. 8451) 1Si l'expédition constitue un titre de créance ou de pouvoir, une
 nouvelle expédition ne peut être délivrée que moyennant le consentement écrit
 du débiteur ou du représenté.
 2
@@ -1351,12 +1466,12 @@ La nouvelle expédition indique qu'elle est un titre de remplacement.
 
 3
 
-Abrogé
+Abrogé.
 
 Usage du sceau
 
-Art. 8543) 1Le sceau officiel accompagne la signature du notaire sur les actes
-qu'il délivre, les relations et les réquisitions.
+Art. 8552) 1Le sceau accompagne la signature du notaire sur les actes qu'il
+délivre, les relations et les réquisitions.
 2
 
 Il peut être apposé sur les pièces mentionnées dans un acte.
@@ -1367,24 +1482,7 @@ Tout autre usage qui n'est pas prévu par la loi est interdit.
 
 Pièces
 justificatives
-40)
 
-er
-
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-42)
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-43)
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-41)
-
-15
-
-166.10
 Art. 86 1Le notaire ne peut se dessaisir d'une pièce conservée à l'appui d'un
 acte que si le département ou un jugement l'y autorise.
 2
@@ -1395,8 +1493,33 @@ CHAPITRE 5
 Archives notariales et mesures conservatoires
 Définition
 
-Art. 8744) Les minutes, les registres et les pièces justificatives conservées à
+Art. 8753) Les minutes, les registres et les pièces justificatives conservées à
 l'appui des actes constituent les archives notariales.
+49)
+
+er
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011 et L du
+er
+25 mars 2014 (FO 2014 N° 15) avec effet au 1 juin 2014
+50)
+er
+Introduit par L du 25 mars 2014 (FO 2014 N° 15) avec effet au 1 juin 2014
+51)
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+52)
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011 et L du
+er
+25 mars 2014 (FO 2014 N° 15) avec effet au 1 juin 2014
+53)
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+
+16
+
+166.10
 2
 
 Les répertoires alphabétiques des actes à cause de mort et actes similaires
@@ -1424,13 +1547,10 @@ tant qu'il exerce ses fonctions.
 
 Le notaire est toutefois autorisé à les déposer, après un délai de dix ans, au
 lieu fixé par le Conseil d'Etat.
-b) après cessation Art. 90
+b) après cessation Art. 90 1Lorsqu'un notaire renonce à exercer ses fonctions, est atteint par la
 des fonctions
-
-1
-
-Lorsqu'un notaire renonce à exercer ses fonctions, est atteint par la
 limite d'âge, décède ou si son brevet lui est retiré, ses archives notariales sont
+
 déposées et conservées au lieu fixé par le Conseil d'Etat.
 2
 
@@ -1442,6 +1562,11 @@ délai de quinze ans au plus.
 
 A l'échéance du délai, les archives sont déposées au lieu fixé par le Conseil
 d'Etat.
+c) accès aux actes Art. 90a54) Les accès aux actes conservés électroniquement sont transférés
+conservés
+aux archives de l'Etat ou au notaire successeur ou au notaire commissaire.
+électroniquement
+
 Consultation
 
 Art. 91 1Les archives notariales sont accessibles au public après un délai de
@@ -1450,30 +1575,15 @@ Art. 91 1Les archives notariales sont accessibles au public après un délai de
 
 Le délai est de 85 ans dans les domaines qui touchent à la sphère intime des
 personnes.
-Art. 9245)
+Art. 9255)
 Notaire
 commissaire
 a) nomination
 
-Art. 9346) 1Le Conseil d'Etat nomme un notaire commissaire chaque fois que
+Art. 9356) 1Le Conseil d'Etat nomme un notaire commissaire chaque fois que
 la sauvegarde des intérêts du public ou la conservation des actes l'exige, en
 particulier lorsqu'un notaire n'est plus en droit ou en mesure d'exercer ses
 fonctions.
-44)
-
-er
-
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-er
-Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-46)
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-45)
-
-16
-
-166.10
 2
 
 Il nomme également une ou un notaire commissaire pour procéder à la
@@ -1484,6 +1594,21 @@ b) mission
 
 Art. 94 1Le notaire commissaire dresse l'inventaire des archives notariales et
 pourvoit à leur conservation.
+54)
+
+er
+
+Introduit par L du 25 mars 2014 (FO 2014 N° 15) avec effet au 1 juin 2014
+er
+Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+56)
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+55)
+
+17
+
+166.10
 2
 
 Il exécute les mesures arrêtées par le Conseil d'Etat.
@@ -1506,7 +1631,7 @@ département lui désigne un suppléant.
 e) destruction des
 dossiers
 
-Art. 96a47) 1Si aucune ou aucun notaire n'a été autorisé à conserver les
+Art. 96a57) 1Si aucune ou aucun notaire n'a été autorisé à conserver les
 archives notariales d'une ou d'un notaire ayant cessé définitivement son
 activité notariale, la ou le notaire-commissaire doit procéder à la destruction
 des archives personnelles de celle-ci ou celui-ci, aux frais de la ou du notaire
@@ -1524,13 +1649,13 @@ CHAPITRE 6
 Voies de droit
 Recours
 
-Art. 9748) 1Les décisions du département et de la Commission d'examen du
+Art. 9758) 1Les décisions du département et de la Commission d'examen du
 notariat ainsi que celles de la Commission de surveillance du notariat peuvent
 faire l'objet d'un recours à la Cour de droit public du Tribunal cantonal.
 2
 
 La procédure de recours est régie par la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 197949).
+administratives (LPJA), du 27 juin 197959).
 
 CHAPITRE 7
 Dispositions transitoires et finales
@@ -1540,28 +1665,11 @@ a) stage
 
 Art. 98 1Les candidats qui ont commencé valablement leur stage avant
 l'entrée en vigueur de la présente loi restent soumis aux dispositions de la loi
-sur le notariat, du 27 février 197350).
+sur le notariat, du 27 février 197360).
 2
 
 L'examen est cependant régi par la présente loi dès son entrée en vigueur.
 
-47)
-
-er
-
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-Teneur selon L du 19 juin 2002 (FO 2002 N° 47) et L du 2 novembre 2010 (FO 2010 N° 45)
-er
-avec effet au 1 janvier 2011
-49)
-RSN 152.130
-50)
-RLN V 303
-48)
-
-17
-
-166.10
 b) formation des
 stagiaires
 
@@ -1573,6 +1681,23 @@ c) incompatibilités
 Art. 100 1Le notaire qui exerce des activités devenues incompatibles avec la
 pratique du notariat est tenu d'y mettre fin, s'il entend continuer à pratiquer le
 notariat, dans un délai d'un an dès l'entrée en vigueur de la présente loi.
+57)
+
+er
+
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+Teneur selon L du 19 juin 2002 (FO 2002 N° 47) et L du 2 novembre 2010 (FO 2010 N° 45)
+er
+avec effet au 1 janvier 2011
+59)
+RSN 152.130
+60)
+RLN V 303
+58)
+
+18
+
+166.10
 2
 
 Si les circonstances l'exigent, le Conseil d'Etat peut prolonger ce délai jusqu'à
@@ -1582,12 +1707,12 @@ d) limite d'âge
 Art. 101 Ne sont pas visés par la limite d'âge prévue à l'article 62, les
 notaires qui, à l'entrée en vigueur de la présente loi, ont déjà atteint l'âge de 65
 ans.
-Art. 102 à 104 51)
+Art. 102 à 104 61)
 
 Abrogation du droit Art. 105
 antérieur
 
-La loi sur le notariat, du 27 février 197352), est abrogée.
+La loi sur le notariat, du 27 février 197362), est abrogée.
 
 Promulgation
 
@@ -1608,15 +1733,15 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 22 décembre 1997.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1998.
 
-51)
-52)
-
-18
+61)
+62)
 
 er
 
 Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 RLN V 303
+
+19
 
 166.10
 TABLE DES MATIERES
@@ -1628,7 +1753,7 @@ Article
 
 Statut de la fonction
 Statut .....................................................................................................
-Port du titre de notaire.............................................................................
+Port du titre de notaire ............................................................................
 Fonction .................................................................................................
 Incompatibilités ......................................................................................
 a) règle générale ...................................................................................
@@ -1649,17 +1774,20 @@ CHAPITRE 2
 Organisation
 Section 1: Brevet de notaire
 Conditions ..............................................................................................
-Admission au stage ................................................................................
+Admission au stage ...............................................................................
 Durée du stage ......................................................................................
 a) en général .........................................................................................
 b) durée réduite .....................................................................................
 Déroulement ..........................................................................................
 Rémunération ........................................................................................
-Formation ...............................................................................................
-Examen ..................................................................................................
+Formation ..............................................................................................
+Examen .................................................................................................
 a) organisation
 b) Commission d'examen du notariat .....................................................
 Obtention du brevet ...............................................................................
+Assermentation ......................................................................................
+Sceau et signature .................................................................................
+Registre des notaires .............................................................................
 
 7
 8
@@ -1673,10 +1801,9 @@ Obtention du brevet ............................................................
 14
 15
 16
-
-Assermentation et remise du sceau ........................................................
-
 16a
+16b
+16c
 
 Section 2: Surveillance
 Conseil d'Etat .........................................................................................
@@ -1707,8 +1834,7 @@ Sanctions disciplinaires .......................................................
 Retrait du brevet ....................................................................................
 Suspension d'office ................................................................................
 Suspension provisoire ............................................................................
-a) en cas de poursuite pénale ................................................................
-b) pour d'autres motifs ...........................................................................
+20
 
 24
 25
@@ -1716,11 +1842,10 @@ b) pour d'autres motifs ........................................................
 27
 28
 29
-29
-30
-19
 
 166.10
+a) en cas de poursuite pénale ...............................................................
+b) pour d'autres motifs ...........................................................................
 c) procédure ..........................................................................................
 Procédure disciplinaire ...........................................................................
 Dépôt du sceau ......................................................................................
@@ -1729,6 +1854,8 @@ Prescription ...................................................................
 Restitution du brevet ..............................................................................
 Relation avec le barreau ........................................................................
 
+29
+30
 31
 32
 33
@@ -1757,7 +1884,7 @@ Mode de rétribution ...........................................................
 Tarif .......................................................................................................
 Fixation des honoraires ..........................................................................
 Application du tarif .................................................................................
-Modalités d'exécution .............................................................................
+Modalités d'exécution ............................................................................
 Litiges .....................................................................................................
 Abrogé ....................................................................................................
 Abrogé ....................................................................................................
@@ -1798,9 +1925,9 @@ Publicité .....................................................................
 59
 
 Section 2: Conditions requises pour instrumenter
-Règle générale .......................................................................................
+Règle générale ......................................................................................
 Dans l'espace ........................................................................................
-Limite d'âge ............................................................................................
+Limite d'âge ...........................................................................................
 
 60
 61
@@ -1812,119 +1939,125 @@ Section 1: Forme des actes
 Actes authentiques ................................................................................
 Mesures conservatoires .........................................................................
 Langue ...................................................................................................
-Texte ......................................................................................................
-a) principes ............................................................................................
-20
 
 63
 64
 65
-66
-66
+21
 
 166.10
+
+Texte .....................................................................................................
+66
+a) principes ............................................................................................
+66
 b) modifications .....................................................................................
+67
 c) expéditions ........................................................................................
+68
 Contenu .................................................................................................
+69
 a) en général .........................................................................................
-b) pouvoirs des comparants ...................................................................
+69
+b) pouvoirs des comparants ..................................................................
+70
 c) pièces justificatives ............................................................................
+71
 Passation ...............................................................................................
+72
 a) lecture et signature ............................................................................
-b) cas spéciaux ......................................................................................
+72
+a bis) Procès-verbaux d'assemblées ...................................................... lecture
+72a et signature
+b) cas spéciaux .....................................................................................
+73
 c) traduction
 1. par le notaire .......................................................................................
-2. traduction écrite ..................................................................................
-3. par un traducteur .................................................................................
-Forme simplifiée .....................................................................................
-
-67
-68
-69
-69
-70
-71
-72
-72
-73
 74
+2. traduction écrite ..................................................................................
 74a
+3. par un traducteur ................................................................................
 74b
+Forme simplifiée ....................................................................................
 75
-
+Forme électronique ................................................................................
+75a
 Section 2: Inobservation des règles prescrites
 Perte du caractère d'acte authentique ....................................................
 
 76
 
 Section 3: Conservation et délivrance des actes
-Conservation ..........................................................................................
-a) principe ..............................................................................................
+Conservation .........................................................................................
+77
+a) principe .............................................................................................
+77
 b) exceptions .........................................................................................
-c) testament ..........................................................................................
-d) pacte successoral ..............................................................................
-Répertoire ..............................................................................................
-Expédition ..............................................................................................
-a) nature et forme ..................................................................................
-b) auteur ................................................................................................
-c) destinataires ......................................................................................
-d) nouvelle expédition ............................................................................
-Usage du sceau .....................................................................................
-Pièces justificatives ................................................................................
-
-77
-77
 78
+c) testament ..........................................................................................
 79
+d) pacte successoral ..............................................................................
 79a
+Répertoire ..............................................................................................
 80
+Expédition ..............................................................................................
 81
+a) nature et forme ..................................................................................
 81
+b) auteur ................................................................................................
 82
+c) destinataires ......................................................................................
 83
+c bis) Expédition électronique ................................................................ destinataires
+83a
+d) nouvelle expédition ............................................................................
 84
+Usage du sceau .....................................................................................
 85
+Pièces justificatives ................................................................................
 86
 
 CHAPITRE 5
 Archives notariales et mesures conservatoires
-Définition ................................................................................................
-Propriété ................................................................................................
-Conservation ..........................................................................................
-a) chez le notaire ...................................................................................
-b) après cessation des fonctions ...........................................................
-Consultation ...........................................................................................
-Abrogé ....................................................................................................
-Notaire commissaire ..............................................................................
-a) nomination .........................................................................................
-b) mission ..............................................................................................
-c) achèvement des actes .......................................................................
-d) inhabilité ............................................................................................
-e)destructions des dossiers....................................................................
 
+Définition ................................................................................................
 87
+Propriété ................................................................................................
 88
+Conservation .........................................................................................
 89
+a) chez le notaire ...................................................................................
 89
+b) après cessation des fonctions ...........................................................
 90
+c) accès aux actes conservés électroniquement .................................... après
+90acessation de
+Consultation ...........................................................................................
 91
+Abrogé ....................................................................................................
 92
+Notaire commissaire ..............................................................................
 93
+a) nomination ........................................................................................
 93
+b) mission ..............................................................................................
 94
+c) achèvement des actes ......................................................................
 95
+d) inhabilité ............................................................................................
 96
+e)destructions des dossiers ...................................................................
 96a
 
+22
+
+166.10
 CHAPITRE 6
 Voies de droit
 Recours .................................................................................................
 
 97
 
-21
-
-166.10
 CHAPITRE 7
 Dispositions transitoires et finales
 Dispositions transitoires .........................................................................
@@ -1936,9 +2069,7 @@ Abrogé ........................................................................
 Abrogé ...................................................................................................
 Abrogé ....................................................................................................
 Abrogation du droit antérieur ..................................................................
-Promulgation ..........................................................................................
-
-22
+Promulgation .........................................................................................
 
 98
 98
@@ -1950,3 +2081,5 @@ Promulgation ...................................................................
 104
 105
 106
+
+23
