@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/679_705_685"
 title: "Legge federale del 19 dicembre 1958 sulla circolazione stradale (LCStr)"
 short: "LCStr"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20140101-it-pdf-a.pdf"
+version: "2014-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20140601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20140601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla circolazione stradale
 741.01
 
 (LCStr)
-del 19 dicembre 1958 (Stato 1° gennaio 2014)
+del 19 dicembre 1958 (Stato 1° giugno 2014)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 82 capoversi 1 e 2, 110 capoverso 1 lettera a, 122 capoverso 1 e
@@ -313,9 +313,9 @@ e peso
 
 1 Il peso massimo consentito per veicoli o combinazioni di veicoli è di
 
-40 t; nel trasporto combinato il peso massimo consentito è di 44 t. La
-lunghezza massima consentita per le combinazioni di veicoli è di
-18,75 m.23
+40 t; nel trasporto combinato il peso massimo consentito è di 44 t;
+l’altezza massima consentita è di 4 m e la larghezza massima consentita è di 2,55 m o di 2,6 m per i veicoli climatizzati. La lunghezza
+massima consentita per le combinazioni di veicoli è di 18,75 m.23
 1bis Il Consiglio federale emana prescrizioni sulle dimensioni e sul
 peso dei veicoli a motore e dei loro rimorchi. A tal fine tiene conto
 delle esigenze della sicurezza stradale, dell’economia e dell’ambiente,
@@ -332,8 +332,8 @@ Per. introdotto dal n. 4 dell’all. alla L del 13 dic. 2002 sui disabili, in vi
 Nuovo testo giusta il n. I 1 della LF dell’8 ott. 1999 concernente l’Acc. fra la
 Confederazione Svizzera e la Comunità europea sul trasporto di merci e di passeggeri su
 strada e per ferrovia, in vigore dal 1° gen. 2001 (RU 2000 2877; FF 1999 5092).
-Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6291; FF 2010 7455).
+Nuovo testo giusta l’art. 7 della LF del 13 dic. 2013 sul corridoio di quattro metri, in
+vigore dal 1° giu. 2014 (RU 2014 1111; FF 2013 3185).
 Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291;
 FF 2010 7455).
 
@@ -545,6 +545,12 @@ Licenza
 per allievo
 conducente
 
+32
+33
+34
+
+8
+
 1 La licenza per allievo conducente è rilasciata se il richiedente:
 
 a.
@@ -556,13 +562,6 @@ b.
 
 dimostra di possedere le attitudini fisiche e psichiche necessarie per condurre con sicurezza veicoli a motore.
 
-2 La prova di cui al capoverso 1 lettera b è fornita:
-32
-33
-34
-
-8
-
 Nuovo testo giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° feb. 2005
 (RU 2002 2767, 2004 5053 art. 1 cpv. 1; FF 1999 3837).
 Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
@@ -573,6 +572,8 @@ FF 2010 7455).
 Circolazione stradale. LF
 
 741.01
+
+2 La prova di cui al capoverso 1 lettera b è fornita:
 
 a.
 
@@ -621,7 +622,6 @@ prova
 autoveicoli è rilasciata in prova. Il periodo di prova è di tre anni.
 2 La licenza di condurre in prova è rilasciata se il richiedente:
 
-a.
 35
 36
 37
@@ -629,8 +629,6 @@ a.
 39
 40
 41
-
-ha frequentato la formazione prescritta; e
 
 Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
 (RU 1975 1257 1268 art. 1; FF 1973 II 1053).
@@ -652,6 +650,10 @@ Introdotto dal n. I della LF del 14 dic. 2001, in vigore dal 1° dic. 2005 (RU 2
 741.01
 
 Circolazione stradale
+
+a.
+
+ha frequentato la formazione prescritta; e
 
 b.
 
@@ -742,7 +744,7 @@ condurre
 tima è sottoposta a un esame di verifica, segnatamente in caso di:
 a.
 
-...
+…
 
 b.
 
@@ -1459,7 +1461,7 @@ g.
 
 la pubblicità per mezzo di veicoli a motore;
 
-h.80 ...
+h.80 …
 i.
 
 gli odocronografi, i tacografi e simili; esso prescrive tali apparecchi, in particolare per il controllo del tempo di lavoro dei
@@ -2256,7 +2258,7 @@ dell’alito, vi si sottrae o elude lo scopo di questo provvedimento.
 
 senza il consenso della persona indiziata. Sono riservati altri mezzi di
 prova dell’inattitudine alla guida.
-5 ...109
+5 …109
 6 Mediante ordinanza l’Assemblea federale fissa il tasso alcolemico a
 
 contare dal quale si ammette l’inattitudine alla guida secondo la presente legge (ebrietà), indipendentemente da altre prove e dal grado
@@ -3011,7 +3013,7 @@ responsabilità civile, ma non a quelle sull’obbligo dell’assicurazione.
 Non sono inoltre assoggettati all’obbligo dell’assicurazione i veicoli a
 motore per i quali la Confederazione garantisce come un assicuratore il
 risarcimento dei danni da essi cagionati.
-2 ...151
+2 …151
 3 La Confederazione e i Cantoni liquidano conformemente alle dispo-
 
 sizioni valide per le assicurazioni di responsabilità civile i sinistri
@@ -3628,7 +3630,7 @@ un veicolo, di un’impresa o di una manifestazione sportiva alle disposizioni d
 generali sull’amministrazione della giustizia federale.187
 
 Titolo quarto a:188 Sistemi d’informazione
-Capo primo: ...
+Capo primo: …
 Art. 89a a 89h
 
 Capo secondo:
@@ -4509,7 +4511,7 @@ FF 2010 7455).
 
 Circolazione stradale
 
-4. 210 ...
+4. 210 …
 5.211 Chiunque imita gli effetti degli speciali segnalatori dei veicoli
 del servizio antincendio, del servizio sanitario, della polizia, delle
 dogane o di quelli dei veicoli postali di montagna,
@@ -5190,7 +5192,7 @@ cui il veicolo è provvisto o avrebbe dovuto essere provvisto della
 licenza di circolazione e delle targhe del nuovo Cantone di stanza. Il
 Cantone di precedente stanza rimborsa le imposte che ha riscosso dopo
 detto giorno.239
-3 ... 240
+3 … 240
 4 I Cantoni possono riscuotere imposte sui veicoli a motore della Con-
 
 federazione per l’uso fuori servizio. I velocipedi della Confederazione
@@ -5247,7 +5249,7 @@ progressi tecnici nel settore della circolazione stradale e dall’esecuzione di
 Consiglio federale può disciplinare diversamente la competenza delle
 autorità e prevedere le altre eccezioni alla presente legge derivanti
 dagli usi internazionali.
-7 ...243
+7 …243
 8 Il
 
 Consiglio federale può vietare, contingentare, sottomettere ad
@@ -5256,7 +5258,7 @@ Stato estero ordina tali provvedimenti nei confronti dei veicoli svizzeri
 e dei loro conducenti, oppure applica loro prescrizioni di circolazione
 più severe rispetto a quelle applicate ai propri veicoli e loro conducenti.244
 
-9 ...245
+9 …245
 10 Il Consiglio federale può sottoporre ad autorizzazione determinati
 lavori ai veicoli, nella misura in cui lo esigano la sicurezza della circolazione o la protezione dell’ambiente. Esso fissa le esigenze poste al
 rilascio dell’autorizzazione e disciplina la sorveglianza.246
