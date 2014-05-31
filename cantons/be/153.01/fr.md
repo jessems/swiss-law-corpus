@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.01"
 title: "Personalgesetz"
 lang: "fr"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/126281/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/126283/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22583"
 format: "pdf"
 ---
@@ -652,9 +652,10 @@ soumis à la surveillance du Tribunal administratif;
 
 d
 
-le chancelier ou la chancelière d'Etat, le ou la secrétaire du parlement ainsi que le délégué ou la
-déléguée à la protection des données sont soumis à la surveillance de la Commission de haute
-surveillance du Grand Conseil;
+le chancelier ou la chancelière d'Etat, le secrétaire général ou la secrétaire générale du Grand
+Conseil [Teneur du 4. 6. 2013] ainsi que le délégué ou la déléguée à la protection des données
+sont soumis à la surveillance de la Commission de gestion [Teneur du 4. 6. 2013] du Grand
+Conseil;
 
 e
 
@@ -707,9 +708,10 @@ Ministère public; [Teneur du 11. 6. 2009]
 
 b
 
-la Commission de haute surveillance du Grand Conseil pour ce qui concerne le chancelier ou la
-chancelière d'Etat, le ou la secrétaire du parlement ainsi que le délégué ou la déléguée à la
-protection des données; [Teneur du 31. 3. 2008]
+la Commission de gestion [Teneur du 4. 6. 2013] du Grand Conseil pour ce qui concerne le
+chancelier ou la chancelière d'Etat, le secrétaire général ou la secrétaire générale du Grand
+Conseil [Teneur du 4. 6. 2013] ainsi que le délégué ou la déléguée à la protection des données;
+[Teneur du 31. 3. 2008]
 
 c
 
@@ -771,9 +773,9 @@ Art. 49
 Evaluation de la hiérarchie
 Les Directions et la Chancellerie d’Etat peuvent instaurer des systèmes et instruments d’évaluation des
 supérieurs hiérarchiques afin de garantir la qualité de l’encadrement.
+
 Art. 50
 Certificat de travail
-
 1 Les agents et les agentes peuvent demander en tout temps un certificat portant sur la nature et la durée
 
 des rapports de travail, ainsi que sur leurs performances et leur conduite.
@@ -829,10 +831,10 @@ Les agents et les agentes sont tenus de servir l’intérêt de leur employeur e
 en faisant preuve d’initiative.
 Art. 56
 Participation à la formation
+
 Le Conseil-exécutif règle, par voie d’ordonnance, l’éventualité et les modalités d’une obligation des
 agents et des agentes de collaborer à la formation d’apprentis et d’apprenties ainsi que de stagiaires.
 Art. 57
-
 Horaire de travail et formes de travail
 Le Conseil-exécutif fixe l’horaire de travail et les formes de travail par voie d’ordonnance. Il est en
 particulier habilité à différencier les diverses catégories de personnel et à adopter des réglementations
@@ -909,6 +911,7 @@ une indemnisation équitable dans les six mois suivant cette communication.
 3 L’autorité d'engagement [Teneur du 2. 4. 2008] peut, par décision ou par contrat, renoncer totalement ou
 
 partiellement aux droits de l’employeur.
+
 Art. 61
 Interdiction d’accepter des dons
 1 Il est interdit aux agents et aux agentes d’accepter ou de se faire promettre, pour eux-mêmes ou pour
@@ -982,10 +985,10 @@ et la durée des paiements. Le traitement continue d’être versé pendant deux
 Art. 66
 Congé de maternité
 Les agentes ont droit au congé payé de maternité. Le Conseil-exécutif en fixe la durée compte tenu de la
+
 durée des rapports de travail.
 Art. 67
 Poursuite du versement du traitement aux membres de la famille
-
 1 En cas de décès d’un agent ou d’une agente, les membres de sa famille ou d’autres personnes qui
 
 étaient à sa charge ont le droit de percevoir son traitement depuis la date du décès jusqu’à la fin du mois
@@ -1041,11 +1044,11 @@ pris en compte pour la progression du traitement.
 3 Une progression de traitement peut exceptionnellement être accordée à un agent, à une agente ou à
 
 une catégorie professionnelle lorsque les circonstances particulières l’exigent.
+
 4 Il n’existe pas de droit à la progression du traitement.
 5 Le Conseil-exécutif règle les détails par voie d’ordonnance.
 
 Art. 73
-
 Exceptions à l’évaluation des performances et du comportement
 Le Conseil-exécutif désigne les fonctions dont les tâches rendent inopportune une évaluation des
 performances et du comportement influant sur le traitement. Il fixe la progression du traitement ou le
@@ -1113,7 +1116,6 @@ Prestataires de services à titre accessoire
 1 Les prestataires de services à titre accessoire perçoivent pour leur activité une indemnité, dont le
 
 montant est fixé par le Conseil-exécutif ou par l’unité administrative habilitée par lui.
-
 2 Les montants des indemnités fixés par le droit fédéral sont réservés.
 
 4.1.4 Réglementations spéciales
@@ -1161,20 +1163,23 @@ b
 c
 d
 e
-f
 
 3600 francs
 3000 francs
 2400 francs
 1800 francs
 1200 francs
-600 francs
 
 pour un enfant,
 pour deux enfants,
 pour trois enfants,
 pour quatre enfants,
 pour cinq enfants,
+
+f
+
+600 francs
+
 pour six enfants.
 
 2 Les parents de plus de six enfants remplissant les conditions ne reçoivent pas d’allocation d’entretien.
@@ -1182,7 +1187,6 @@ pour six enfants.
 
 ont tout de même droit à l’allocation d’entretien. Si le père et la mère perçoivent tous les deux l’allocation
 d’entretien prévue par la présente loi ou des allocations analogues versées par d’autres employeurs, le
-
 montant total qu’ils perçoivent à eux deux ne peut être supérieur au montant maximal fixé à l’alinéa 1.
 4 Les agents et les agentes travaillant à temps partiel ont droit à l’allocation d’entretien
 
@@ -1238,12 +1242,12 @@ durée maximale d’un mois civil ou d’une indemnité en espèces équivalente
 2 Le Conseil-exécutif fixe, par voie d’ordonnance, le montant de la prime de fidélité en fonction de la durée
 
 des rapports de travail.
+
 Art. 92
 Autres systèmes d’incitation
 Le Conseil-exécutif peut instaurer, par voie d’ordonnance, d’autres systèmes d’incitation dans le but
 d’encourager les performances et de préserver la compétitivité du canton sur le marché de l’emploi.
 4.4 Contributions à la formation
-
 Art. 93
 1 L’employeur peut prendre en charge la totalité ou une partie des frais de formation, de perfectionnement
 
@@ -1298,12 +1302,12 @@ sont pas des vacances, des jours fériés ou des jours chômés.
 
 4.6 Prescription
 Art. 97
+
 Les prétentions découlant des rapports de travail, y compris les indemnités de départ conformément à
 l’article 32 et les indemnisations conformément aux articles 51 et 54, se prescrivent par cinq ans à compter
 de la date d’exigibilité.
 5. Protection d'assurance
 Art. 98
-
 Assurances [Teneur du 2. 4. 2008]
 1 Les agents et les agentes sont assurés conformément aux prescriptions de la loi fédérale du 20 mars
 
@@ -1360,6 +1364,7 @@ prendra en particulier en considération les circonstances dans lesquelles le do
 comportement dont ont jusque-là fait preuve les personnes responsables ainsi que la situation financière
 de celles-ci si elle est difficile.
 Art. 103
+
 Responsabilité
 1 Les personnes responsables répondent du dommage qu’elles causent intentionnellement ou par
 
@@ -1367,7 +1372,6 @@ négligence grave vis-à-vis du canton ou de l’organisation publique qui les e
 2 Lorsque plusieurs personnes responsables ont causé ensemble le dommage, elles répondent
 
 proportionnellement à leur faute vis-à-vis du canton ou de l’organisation publique.
-
 3 Le canton ou l’organisation publique concernée peut renoncer totalement ou partiellement à exercer ses
 
 droits envers les personnes responsables si cela s’avère justifié compte tenu des circonstances. Il ou elle
@@ -1428,7 +1432,6 @@ et motivée.
 
 dépens.
 Art. 107
-
 Décision
 1 Sous réserve de prescriptions contraires de la présente loi ou de la législation spéciale, l'employeur rend
 
@@ -1507,7 +1510,6 @@ solidarité annuelle visant à indemniser les charges que l’exécution de la p
 associations de personnel. La contribution de solidarité équivaut au maximum à deux pour mille d’un
 traitement de base annuel brut situé au milieu de l’échelle des traitements. La convention collective de
 travail fixe le mode de perception et l’affectation de la contribution de solidarité.
-
 9. Dispositions transitoires et dispositions finales
 Art. 111
 Rapports de travail existants
@@ -1558,6 +1560,7 @@ associations de personnel.
 
 prise en compte de l’expérience et l’évaluation systématique des performances des agents et des agentes.
 2. Si le «Projet populaire pour un système de salaires équitable» déposé le 16 avril 2004 est rejeté et que
+
 la modification de la loi du 5 novembre 1992 sur le statut général de la fonction publique (loi sur le
 personnel, LPers) adoptée le 20 novembre 2003 par le Grand Conseil soit adoptée en votation populaire,
 l’article 72 entre en vigueur avec le libellé suivant (formulation conforme au projet vert, renonciation à la
@@ -1569,7 +1572,6 @@ de traitement. Le Conseil-exécutif fixe la valeur de l’échelon par voie d’
 
 conformément à l’article 48. Un perfectionnement professionnel utile à l’exercice de la fonction peut être
 pris en compte pour la progression du traitement.
-
 3 Une progression de traitement peut exceptionnellement être accordée à un collaborateur, à une agent, à
 
 une agente ou à une catégorie professionnelle lorsque les circonstances particulières l’exigent.
@@ -1615,6 +1617,7 @@ Abrogation d’actes législatifs
 Les actes législatifs suivants sont abrogés:
 1. loi du 5 novembre 1992 sur le statut général de la fonction publique (loi sur le personnel, LPers;
 RSB 153.01),
+
 2. ordonnance du 12 mai 1993 sur le statut général de la fonction publique (ordonnance sur le
 personnel, OPers) (RSB 153.011.1),
 3. ordonnance du 5 mai 1999 sur le placement du personnel de l’administration cantonale
@@ -1623,7 +1626,6 @@ personnel, OPers) (RSB 153.011.1),
 l’administration cantonale bernoise (décret sur les traitements) (RSB 153.311),
 5. ordonnance du 26 juin 1996 sur les traitements (OTr) (RSB 153.311.1).
 Art. 119
-
 Publication
 La publication conformément à l'article 54 de la loi du 5 mai 1980 sur les droits politiques (LDP) [Abrogée
 par L du 5. 6. 2012 sur les droits politiques (LDP); RSB 141.1] intervient après la validation des résultats de la
@@ -1797,6 +1799,7 @@ ROB 09–86 (II.); L sur le Grand Conseil (LGC); en vigueur dès le 1. 6. 2010
 ROB 09–147 (art. 99); L sur l'organisation des autorités judiciaires et du Ministère public (LOJM); en
 vigueur dès le 1. 6. 2010 ( art. 19, al. 1) et le 1. 1. 2011 [ACE no 591 du 21. 4. 2010; ROB 10–44]
 5.4.2011 L
+
 ROB 11–95 (II.); L sur les Eglises nationales bernoises (L sur les Eglises, LEgl); en vigueur dès le 1. 1.
 2012
 1.2.2012 L
@@ -1804,3 +1807,5 @@ ROB 12–47 (art. 84); L sur la protection de l'enfant et de l'adulte (LPEA); en
 20.11.2012 L
 ROB 13–23; L concernant la mise à jour de la réorganisation de l'administration de la justice et des
 tribunaux; en vigueur dès le 1. 6. 2013
+4.6.2013 L
+ROB 13–86 (art. 108); L sur le Grand Conseil (LGC); en vigueur dès le 1. 6. 2014

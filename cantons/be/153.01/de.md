@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.01"
 title: "Personalgesetz"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/126281/de"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/126283/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22583"
 format: "pdf"
 ---
@@ -641,8 +641,9 @@ Verwaltungsjustizbehörden,
 
 d
 
-die Oberaufsichtskommission des Grossen Rates für die Staatsschreiberin oder den
-Staatsschreiber, für die Ratssekretärin oder den Ratssekretär und für die Beauftragte oder den
+die Geschäftsprüfungskommission [Fassung vom 4. 6. 2013] des Grossen Rates für die
+Staatsschreiberin oder den Staatsschreiber, für die die Generalsekretärin oder den
+Generalsekretär des Grossen Rates [Fassung vom 4. 6. 2013] und für die Beauftragte oder den
 Beauftragten für Datenschutz, [Fassung vom 31. 3. 2008]
 
 e
@@ -695,8 +696,9 @@ Staatsanwaltschaft gemäss GSOG, [Fassung vom 11. 6. 2009]
 
 b
 
-die Oberaufsichtskommission des Grossen Rates für die Staatsschreiberin oder den
-Staatsschreiber, für die Ratssekretärin oder den Ratssekretär und für die Beauftragte oder den
+die Geschäftsprüfungskommission [Fassung vom 4. 6. 2013] des Grossen Rates für die
+Staatsschreiberin oder den Staatsschreiber, für die die Generalsekretärin oder den
+Generalsekretär des Grossen Rates [Fassung vom 4. 6. 2013] und für die Beauftragte oder den
 Beauftragten für Datenschutz, [Fassung vom 31. 3. 2008]
 
 c
@@ -714,8 +716,8 @@ sie Anspruch auf Parteikostenersatz.
 Art. 42
 ... [Aufgehoben am 5. 4. 2011]
 Art. 43 [Fassung vom 5. 4. 2011]
-Folgen unverschuldeter Abberufung oder Nichtwiederwahl
 
+Folgen unverschuldeter Abberufung oder Nichtwiederwahl
 Im Falle einer unverschuldeten Abberufung oder Nichtwiederwahl gelten die Bestimmungen der Artikel 31
 bis 36. Das Abberufungsgericht stellt fest, ob die Nichtwiederwahl oder die Auflösung vor Ablauf der
 Amtsdauer unverschuldet ist oder nicht.
@@ -1768,3 +1770,5 @@ am 1. 6. 2010 (Art. 19) bzw. 1. 1. 2011; RRB Nr. 591 vom 21. 4. 2010; BAG 10–4
 über den Kindes- und Erwachsenenschutz, BAG 12–47 (Art. 84), in Kraft am 1. 7. 2012
 20.11.2012 G
 BAG 13–23, in Kraft am 1. 6. 2013
+4.6.2013 G
+über den Grossen Rat, BAG 13–86 (Art. 108), in Kraft am 1. 6. 2014
