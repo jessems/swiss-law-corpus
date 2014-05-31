@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.060"
 title: "Verordnung zum Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/45358/de"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/45359/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8449"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ getreten
 6) Aufgehoben gemäss RB vom 1. November 2011; am 1. Januar 2012 in Kraft
 
 getreten
-01.01.2014
+01.06.2014
 
 1
 
@@ -79,7 +79,7 @@ Betriebsbeiträge
 Art. 4
 1 3)
 Fallbeiträge werden ausgerichtet für die stationäre Behandlung von
-KVG- und UVG-versicherten Personen mit Wohnsitz im Kanton
+KVG- und IV-/MV-versicherten Personen mit Wohnsitz im Kanton
 Graubünden.
 2
 Voraussetzung für die Beitragsleistung des Kantons gemäss Artikel 41
@@ -101,7 +101,7 @@ Das Departement teilt die Gesamtkredite für den Notfall- und Krankentransportdi
 
 getreten
 2) Fassung gemäss RB vom 1. November 2011; am 1. Januar 2012 in Kraft getreten
-3) Fassung gemäss RB vom 17. Dezember 2013; am 1. Januar 2014 in Kraft getreten
+3) Fassung gemäss RB vom 13. Mai 2014; am 1. Juni 2014 in Kraft getreten
 4) Aufgehoben gemäss RB vom 1. November 2011; am 1. Januar 2012 in Kraft
 
 getreten
@@ -121,7 +121,7 @@ getreten
 
 2
 
-01.01.2014
+01.06.2014
 
 Verordnung zum Krankenpflegegesetz
 
@@ -185,7 +185,7 @@ getreten
 getreten
 9) Fassung gemäss RB vom 17. Dezember 2013; am 1. Januar 2014 in Kraft getreten
 
-01.01.2014
+01.06.2014
 
 3
 
@@ -252,7 +252,7 @@ getreten
 
 4
 
-01.01.2014
+01.06.2014
 
 Verordnung zum Krankenpflegegesetz
 
@@ -307,7 +307,7 @@ Anforderungen an die Strukturqualität sind und
 getreten
 2) Fassung gemäss RB vom 17. Dezember 2013; am 1. Januar 2014 in Kraft getreten
 
-01.01.2014
+01.06.2014
 
 5
 
@@ -368,7 +368,7 @@ getreten
 
 6
 
-01.01.2014
+01.06.2014
 
 Verordnung zum Krankenpflegegesetz
 
@@ -418,7 +418,7 @@ getreten
 3) Einfügung gemäss RB vom 21. Dezember 2010: am 1. Januar 2011 in Kraft
 
 getreten
-01.01.2014
+01.06.2014
 
 7
 
@@ -447,7 +447,7 @@ getreten
 
 8
 
-01.01.2014
+01.06.2014
 
 Verordnung zum Krankenpflegegesetz
 
@@ -519,7 +519,7 @@ getreten
 8) Fassung gemäss RB vom 21. Dezember 2010; am 1. Januar 2011 in Kraft
 
 getreten
-01.01.2014
+01.06.2014
 
 9
 
@@ -584,7 +584,7 @@ getreten
 
 10
 
-01.01.2014
+01.06.2014
 
 Verordnung zum Krankenpflegegesetz
 
@@ -637,7 +637,7 @@ getreten
 4) Fassung gemäss RB vom 21. Dezember 2010; am 1. Januar 2011 in Kraft
 
 getreten
-01.01.2014
+01.06.2014
 
 11
 
@@ -706,7 +706,7 @@ getreten
 
 12
 
-01.01.2014
+01.06.2014
 
 Verordnung zum Krankenpflegegesetz
 
@@ -765,7 +765,7 @@ Dezember 2010; am 1. Januar 2011 in Kraft getreten
 5) Fassung gemäss RB vom 17. Dezember 2013; am 1. Januar 2014 in Kraft getreten
 6) Fassung gemäss RB vom 17. Dezember 2013; am 1. Januar 2014 in Kraft getreten
 7) Fassung gemäss RB vom 17. Dezember 2013; am 1. Januar 2014 in Kraft getreten
-01.01.2014
+01.06.2014
 
 13
 
@@ -830,7 +830,7 @@ getreten
 
 14
 
-01.01.2014
+01.06.2014
 
 Verordnung zum Krankenpflegegesetz
 
@@ -847,20 +847,17 @@ Ausbildungsbeiträge in den Ausbildungsfonds des Spitex Verbands Graubünden ent
 Das Reglement des Ausbildungsfonds und die Höhe der zu entrichtenden
 Ausbildungsbeiträge bedürfen der Genehmigung der Regierung.
 Art. 26
-1 3)
-Pflegende Angehörige sind auf ihr Begehren durch die Dienste der Anstellung
+3)Pflegende Angehörige können auf ihr Begehren durch die Dienste der Anstellung
 häuslichen Pflege und Betreuung im Umfang des Ergebnisses der pflegender
 Angehöriger
-Bedarfsklärung und im Rahmen ihrer Kompetenzen anzustellen, wenn:
+Bedarfsklärung und im Rahmen ihrer Kompetenzen angestellt werden,
+wenn:
 a) 4)sie eine Bestätigung über die erfolgreiche Absolvierung des PflegePflegehelferinnenkurses beziehungsweise des Pflegehelferkurses des
 Schweizerischen Roten Kreuzes vorweisen oder über eine Ausbildung gemäss Artikel 13 Absatz 2 oder 3 der Verordnung zum Gesundheitsgesetz verfügen;
 b) der Einsatz einer Langzeitsituation entspricht und die Anstellung auf
 mindestens zwei Monate angelegt ist;
 c) sie noch nicht das AHV-Alter erreicht haben.
-2 5)
-Auf begründetes Gesuch können die Dienste im Einzelfall vom
-Gesundheitsamt von der Anstellungspflicht befreit werden.
-Art. 27 6)
+Art. 27 5)
 Die den Gemeinden einzureichenden Unterlagen wie auch die Periodizität Gemeinden
 der Auszahlung der kommunalen Leistungsbeiträge haben die Dienste und
 die anerkannten Pflegefachpersonen mit den zahlungspflichtigen Wohnsitzgemeinden zu vereinbaren.
@@ -869,19 +866,12 @@ die anerkannten Pflegefachpersonen mit den zahlungspflichtigen Wohnsitzgemeinden
 
 getreten
 2) Fassung gemäss RB vom 17. Dezember 2013; am 1. Januar 2014 in Kraft getreten
-3) Fassung gemäss RB vom 18. Dezember 2012; am 1. Januar 2013 in Kraft
+3) Fassung gemäss RB vom 13. Mai 2014; am 1. Juni 2014 in Kraft getreten
+4) Fassung gemäss RB vom 13. Mai 2014; am 1. Juni 2014 in Kraft getreten
+5) Fassung gemäss RB vom 21. Dezember 2010; am 1. Januar 2011 in Kraft
 
 getreten
-4) Fassung gemäss RB vom 18. Dezember 2012; am 1. Januar 2013 in Kraft
-
-getreten
-5) Einfügung gemäss RB vom 18. Dezember 2012; am 1. Januar 2013 in Kraft
-
-getreten
-6) Fassung gemäss RB vom 21. Dezember 2010; am 1. Januar 2011 in Kraft
-
-getreten
-01.01.2014
+01.06.2014
 
 15
 
@@ -937,7 +927,7 @@ getreten
 
 16
 
-01.01.2014
+01.06.2014
 
 Verordnung zum Krankenpflegegesetz
 
@@ -995,7 +985,7 @@ getreten
 3) Einfügung gemäss RB vom 1. November 2011; am 1. Januar 2012 in Kraft
 
 getreten
-01.01.2014
+01.06.2014
 
 17
 
@@ -1069,7 +1059,7 @@ getreten
 
 18
 
-01.01.2014
+01.06.2014
 
 Verordnung zum Krankenpflegegesetz
 
@@ -1121,7 +1111,7 @@ getreten
 getreten
 3) Fassung gemäss RB vom 17. Dezember 2013; am 1. Januar 2014 in Kraft getreten
 
-01.01.2014
+01.06.2014
 
 19
 
@@ -1155,7 +1145,7 @@ d) Reglement zur Entlastung und Anstellung von pflegenden Angehörigen vom 7. Ju
 
 20
 
-01.01.2014
+01.06.2014
 
 506.060
 
@@ -1315,7 +1305,7 @@ Pflegebedarf in Minuten
 
 1) Fassung gemäss RB vom 17. Dezember 2013; am 1. Januar 2014 in Kraft getreten
 
-01.01.2014
+01.06.2014
 
 21
 
@@ -1483,7 +1473,7 @@ als 30m2 inklusive Vorplatz und Nasszelle beziehungsweise eines zu-
 
 22
 
-01.01.2014
+01.06.2014
 
 Verordnung zum Krankenpflegegesetz
 
@@ -1523,7 +1513,7 @@ Kosten gemäss der Tabelle "Maximale Kostenbeteiligung der
 Bewohnerinnen und Bewohner der Alters- und Pflegeheime und Pflegegruppen".
 1) Fassung gemäss RB vom 17. Dezember 2013; am 1. Januar 2014 in Kraft getreten
 
-01.01.2014
+01.06.2014
 
 23
 
@@ -1600,7 +1590,7 @@ Dienste der häuslichen Pflege und Betreuung
 
 24
 
-01.01.2014
+01.06.2014
 
 Verordnung zum Krankenpflegegesetz
 
@@ -1616,6 +1606,6 @@ wird den Betrieben im Folgejahr in Rechnung gestellt.
 
 1) Fassung gemäss RB vom 17. Dezember 2013; am 1. Januar 2014 in Kraft getreten
 
-01.01.2014
+01.06.2014
 
 25

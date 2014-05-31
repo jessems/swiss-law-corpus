@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.060"
 title: "Verordnung zum Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen"
 lang: "it"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/45358/it"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/45359/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8449"
 format: "pdf"
 ---
@@ -59,7 +59,7 @@ contiene una clausola di rincaro, può essere approvato per due anni.
 2012
 7) Testo giusta DG del 18 dicembre 2012; entrato in vigore il 1° gennaio 2013
 
-1.1.2014
+1.6.2014
 
 1
 
@@ -75,7 +75,7 @@ Ordinanza della legge sulla cura degli ammalati
 
 Art. 4
 1 2)
-Vengono versati sussidi per caso per il trattamento stazionario di persone assicurate LAMal e LAINF domiciliate nel Cantone dei Grigioni.
+Vengono versati sussidi per caso per il trattamento stazionario di persone assicurate LAMal e AI/AM domiciliate nel Cantone dei Grigioni.
 2 3)
 Il presupposto per il sussidio del Cantone conformemente all'articolo 41 capoverso 3 LAMal è costituito da una garanzia dell'assunzione
 delle spese del medico cantonale o del suo sostituto.
@@ -101,8 +101,14 @@ Art.
 
 6 11)
 
+Art.
+
+7
+
+Documentazione
+da inoltrare 12)
 1) Testo giusta DG del 1° novembre 2011; entrato in vigore il 1° gennaio 2012
-2) Testo giusta DG del 17 dicembre 2013; entrato in vigore il 1° gennaio 2014
+2) Testo giusta DG del 13 maggio 2014; entrato in vigore il 1° giugno 2014
 3) Testo giusta DG del 1° novembre 2011; entrato in vigore il 1° gennaio 2012
 4) Abrogazione giusta DG del 1° novembre 2011; entrata in vigore il 1° gennaio
 
@@ -126,19 +132,18 @@ Art.
 11) Abrogazione giusta DG del 1° novembre 2011; entrata in vigore il 1° gennaio
 
 2012
+12) Testo giusta DG del 1° novembre 2011; entrato in vigore il 1° gennaio 2012
 
 2
 
-1.1.2014
+1.6.2014
 
 Ordinanza della legge sulla cura degli ammalati
 
 506.060
 
-Art. 7
-2)Gli ospedali che figurano sull'elenco degli ospedali del Cantone e che Documentazione
-1)
-sono situati nel Cantone devono inoltrare all'Ufficio dell'igiene pubblica i da inoltrare
+1)Gli ospedali che figurano sull'elenco degli ospedali del Cantone e che
+sono situati nel Cantone devono inoltrare all'Ufficio dell'igiene pubblica i
 seguenti documenti:
 a) la statistica ospedaliera e la statistica medica secondo le direttive dell'Ufficio federale di statistica;
 b) i numeri provvisori di casi con indicazioni relative alla provenienza,
@@ -146,50 +151,48 @@ all'età, a chi si assume i costi e al tipo di assicurazione dei singoli
 casi, entro dieci giorni dalla conclusione di un trimestre;
 c) i dati della statistica medica compresi i dati facoltativi nell'insieme
 minimo di dati, entro 30 giorni dalla fine di un trimestre;
-d) 3)i dati relativi ai pazienti, per quanto questi siano necessari alla veriverifica dell'obbligo di versare sussidi e alla concessione di sussidi;
-e) 4)dati relativi allo spettro e alla quantità di prestazioni;
-f) 5)i dati finanziari determinanti per il sussidio cantonale in base a un
+d) 2)i dati relativi ai pazienti, per quanto questi siano necessari alla veriverifica dell'obbligo di versare sussidi e alla concessione di sussidi;
+e) 3)dati relativi allo spettro e alla quantità di prestazioni;
+f) 4)i dati finanziari determinanti per il sussidio cantonale in base a un
 modulo messo a disposizione dall'Ufficio dell'igiene pubblica;
-g) 6)il conto d'esercizio REKOLE aggregato secondo il modello ITARK di H+ Gli Ospedali Svizzeri;
-h) 7)il calcolo dei costi, il risultato dei rilevamenti della qualità prescritti
+g) 5)il conto d'esercizio REKOLE aggregato secondo il modello ITARK di H+ Gli Ospedali Svizzeri;
+h) 6)il calcolo dei costi, il risultato dei rilevamenti della qualità prescritti
 prescritti dal Governo, nonché i dati e i documenti necessari per il
 calcolo dei sussidi e per la verifica dell'autorizzazione d'esercizio,
 entro il 31 marzo dell'anno seguente;
-8)il conto annuale sottoposto a una revisione ordinaria conformei)
+7)il conto annuale sottoposto a una revisione ordinaria conformei)
 mente all'articolo 727 CO insieme alla contabilità degli investimenti,
 nonché il rapporto completo dell'ufficio di revisione, entro il 30 aprile
 dell'anno seguente.
-Art. 7a 9)
+
+Art. 7a 8)
 Gli ospedali soddisfano il requisito delle condizioni di impiego usuali nel Condizioni
 ramo se nei contratti d'impiego con i collaboratori non rimangono al di d'impiego
+sotto delle disposizioni previste dal regolamento modello per il personale
+della Federazione grigionese ospedali e case di cura.
 1) Testo giusta DG del 1° novembre 2011; entrato in vigore il 1° gennaio 2012
-2) Testo giusta DG del 1° novembre 2011; entrato in vigore il 1° gennaio 2012
+2) Introduzione giusta DG del 1° novembre 2011; entrata in vigore il 1° gennaio
+
+2012
 3) Introduzione giusta DG del 1° novembre 2011; entrata in vigore il 1° gennaio
 
 2012
-4) Introduzione giusta DG del 1° novembre 2011; entrata in vigore il 1° gennaio
-
-2012
-5) Nuova numerazione a seguito dell'introduzione delle lett. d) ed e); entrata in
+4) Nuova numerazione a seguito dell'introduzione delle lett. d) ed e); entrata in
 
 vigore il 1° gennaio 2012
-6) Testo giusta DG del 18 dicembre 2012; entrato in vigore il 1° gennaio 2013
-7) Testo giusta DG del 17 dicembre 2013; entrato in vigore il 1° gennaio 2014
+5) Testo giusta DG del 18 dicembre 2012; entrato in vigore il 1° gennaio 2013
+6) Testo giusta DG del 17 dicembre 2013; entrato in vigore il 1° gennaio 2014
+7) Introduzione giusta DG del 18 dicembre 2012; entrata in vigore il 1° gennaio
+
+2013
 8) Introduzione giusta DG del 18 dicembre 2012; entrata in vigore il 1° gennaio
 
 2013
-9) Introduzione giusta DG del 18 dicembre 2012; entrata in vigore il 1° gennaio
-
-2013
-1.1.2014
+1.6.2014
 
 3
 
 506.060
-
-Ordinanza della legge sulla cura degli ammalati
-sotto delle disposizioni previste dal regolamento modello per il personale
-della Federazione grigionese ospedali e case di cura.
 
 Versamento dei
 sussidi
@@ -197,6 +200,7 @@ sussidi
 Riduzioni dei
 sussidi
 
+Ordinanza della legge sulla cura degli ammalati
 Art. 8 1)
 1
 Per la fine di ogni mese, l'Ufficio dell'igiene pubblica versa degli acconti
@@ -238,6 +242,9 @@ nell'assicurazione malattie (OCPre) e al manuale REKOLE® di H+
 Gli Ospedali Svizzeri.
 2
 L'anno d'esercizio deve corrispondere all'anno civile.
+3
+Gli ospedali con un reparto di cura devono tenere una contabilità separata per quest'ultimo.
+
 1) Testo giusta DG del 1° novembre 2011; entrato in vigore il 1° gennaio 2012
 2) Introduzione giusta DG del 1° novembre 2011; entrata in vigore il 1° gennaio
 
@@ -246,16 +253,13 @@ L'anno d'esercizio deve corrispondere all'anno civile.
 
 4
 
-1.1.2014
+1.6.2014
 
 Ordinanza della legge sulla cura degli ammalati
 
-506.060
-
-3
-Gli ospedali con un reparto di cura devono tenere una contabilità separata per quest'ultimo.
-
 III.
+
+506.060
 
 Sussidi alle offerte per la cura e l'assistenza stazionarie
 a pazienti lungodegenti e persone anziane
@@ -278,9 +282,7 @@ Sono considerate case per anziani e di cura e unità di cura economiche le Deter
 dei costi
 istituzioni con i minori costi medi per giorno di cura che
 riconosciuti
-2)
-a)
-dispongono di un'autorizzazione d'esercizio senza condizioni e
+a) 2)dispongono di un'autorizzazione d'esercizio senza condizioni e
 soddisfano i requisiti posti alla qualità della struttura prescritti
 dall'articolo 16 capoverso 1 lettere e nonché g, dall'articolo 17 capoverso 1 e dall'articolo 18 dell'ordinanza relativa alla legge sull'igiene
 pubblica e che
@@ -296,6 +298,7 @@ delle case per anziani e di cura e delle unità di cura economiche.
 4 5)
 I costi riconosciuti e la partecipazione ai costi degli ospiti sono stabiliti
 nell'appendice 1 all'ordinanza.
+
 1) Testo giusta DG del 21 dicembre 2010; entrato in vigore il 1° gennaio 2011
 2) Testo giusta DG del 17 dicembre 2013; entrato in vigore il 1° gennaio 2014
 3) Testo giusta DG del 18 dicembre 2012; entrato in vigore il 1° gennaio 2013
@@ -303,7 +306,7 @@ nell'appendice 1 all'ordinanza.
 5) Introduzione giusta DG del 18 dicembre 2012; entrata in vigore il 1° gennaio
 
 2013
-1.1.2014
+1.6.2014
 
 5
 
@@ -369,7 +372,7 @@ annuale e le riserve vincolate per la sistemazione e il rinnovo degli
 
 6
 
-1.1.2014
+1.6.2014
 
 Ordinanza della legge sulla cura degli ammalati
 
@@ -419,7 +422,7 @@ di cura di persone che entrano in una casa per anziani o di cura o in un'unità 
 2) Introduzione giusta DG del 21 dicembre 2010; entrata in vigore il 1° gennaio
 
 2011
-1.1.2014
+1.6.2014
 
 7
 
@@ -497,7 +500,7 @@ f) … 9)
 
 8
 
-1.1.2014
+1.6.2014
 
 Ordinanza della legge sulla cura degli ammalati
 
@@ -554,7 +557,7 @@ zione malattie obbligatoria versa contributi.
 2013
 10) Testo giusta DG del 21 dicembre 2010; entrato in vigore il 1° gennaio 2011
 
-1.1.2014
+1.6.2014
 
 9
 
@@ -620,7 +623,7 @@ tardi cinque giorni dopo il primo intervento.
 
 10
 
-1.1.2014
+1.6.2014
 
 Ordinanza della legge sulla cura degli ammalati
 
@@ -683,7 +686,7 @@ vigore il 1° gennaio 2011
 8) Introduzione giusta DG del 21 dicembre 2010; entrata in vigore il 1° gennaio
 
 2011
-1.1.2014
+1.6.2014
 
 11
 
@@ -747,7 +750,7 @@ annua.
 
 12
 
-1.1.2014
+1.6.2014
 
 Ordinanza della legge sulla cura degli ammalati
 
@@ -786,17 +789,14 @@ formazione da versare vanno sottoposti al Governo per approvazione.
 1
 
 Art. 26
-1 6)
-I congiunti che dispensano cure devono essere assunti dietro loro Assunzione di
+6)I congiunti che dispensano cure possono essere assunti dietro loro Assunzione di
 che
 richiesta dai servizi di cura e assistenza a domicilio, in misura pari al congiunti
 dispensano cure
 risultato della verifica del bisogno e nei limiti delle proprie competenze,
 se:
-a) 7)possono dimostrare di aver concluso con successo un corso di
-ausiliario di cure della Croce Rossa Svizzera oppure dispongono di
-una formazione conformemente all'articolo 13 capoverso 2 o 3
-dell'ordinanza relativa alla legge sull'igiene pubblica;
+a) 7)possono dimostrare di aver concluso con successo un corso di ausiliario di cure della Croce Rossa Svizzera oppure dispongono di una
+formazione conformemente all'articolo 13 capoverso 2 o 3 dell'ordinanza relativa alla legge sull'igiene pubblica;
 1) Testo giusta DG del 21 dicembre 2010; entrato in vigore il 1° gennaio 2011
 2) Testo giusta DG del 21 dicembre 2010; entrato in vigore il 1° gennaio 2011
 3) Introduzione giusta DG del 21 dicembre 2010; entrata in vigore il 1° gennaio
@@ -806,10 +806,10 @@ dell'ordinanza relativa alla legge sull'igiene pubblica;
 
 2011
 5) Testo giusta DG del 17 dicembre 2013; entrato in vigore il 1° gennaio 2014
-6) Testo giusta DG del 18 dicembre 2012; entrato in vigore il 1° gennaio 2013
-7) Testo giusta DG del 18 dicembre 2012; entrato in vigore il 1° gennaio 2013
+6) Testo giusta DG del 13 maggio 2014; entrato in vigore il 1° giugno 2014
+7) Testo giusta DG del 13 maggio 2014; entrato in vigore il 1° giugno 2014
 
-1.1.2014
+1.6.2014
 
 13
 
@@ -869,7 +869,7 @@ dei requisiti posti alla qualità della struttura nell'anno di sussidio.
 
 14
 
-1.1.2014
+1.6.2014
 
 Ordinanza della legge sulla cura degli ammalati
 
@@ -913,7 +913,7 @@ L'anno d'esercizio deve corrispondere all'anno civile.
 3) Introduzione giusta DG del 21 dicembre 2010; entrata in vigore il 1° gennaio
 
 2011
-1.1.2014
+1.6.2014
 
 15
 
@@ -985,7 +985,7 @@ lettera a va allestito al più tardi per l'esercizio 2014.
 
 16
 
-1.1.2014
+1.6.2014
 
 Ordinanza della legge sulla cura degli ammalati
 
@@ -1046,7 +1046,7 @@ lettera c;
 6) Testo giusta DG del 1° novembre 2011; entrato in vigore il 1° gennaio 2012
 7) Testo giusta DG del 17 dicembre 2013; entrato in vigore il 1° gennaio 2014
 
-1.1.2014
+1.6.2014
 
 17
 
@@ -1100,7 +1100,7 @@ dispensano cure del 7 luglio 1998 5).
 
 18
 
-1.1.2014
+1.6.2014
 
 506.060
 
@@ -1253,7 +1253,7 @@ nessuno
 
 1) Testo giusta DG del 17 dicembre 2013; entrato in vigore il 1° gennaio 2014
 
-1.1.2014
+1.6.2014
 
 19
 
@@ -1416,7 +1416,7 @@ superiore a 30m2 inclusi atrio e servizio o di una camera supplemen-
 
 20
 
-1.1.2014
+1.6.2014
 
 Ordinanza della legge sulla cura degli ammalati
 
@@ -1454,7 +1454,7 @@ cura e delle unità di cura".
 
 1) Testo giusta DG del 17 dicembre 2013; entrato in vigore il 1° gennaio 2014
 
-1.1.2014
+1.6.2014
 
 21
 
@@ -1530,7 +1530,7 @@ Partecipazione ai costi massima degli utenti dei servizi di cura e assistenza a 
 
 22
 
-1.1.2014
+1.6.2014
 
 Ordinanza della legge sulla cura degli ammalati
 
@@ -1547,6 +1547,6 @@ viene fatturata agli esercizi nell'anno successivo.
 
 1) Testo giusta DG del 17 dicembre 2013; entrato in vigore il 1° gennaio 2014
 
-1.1.2014
+1.6.2014
 
 23
