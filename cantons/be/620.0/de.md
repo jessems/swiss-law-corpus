@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "620.0"
 title: "Gesetz über die Steuerung von Finanzen und Leistungen"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/111290/de"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/111304/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20711"
 format: "pdf"
 ---
@@ -698,61 +698,32 @@ Wiederkehrende Ausgaben
 2 Für die Bestimmung der Ausgabenbefugnis bei wiederkehrenden Ausgaben wird auf den Nettoaufwand
 
 abgestellt, der in einem Jahr anfällt.
-Art. 48
+Art. 48 [Fassung vom 4. 6. 2013]
 Neue und gebundene Ausgaben
-1 Eine Ausgabe gilt als gebunden, wenn sie
+1 Eine Ausgabe ist neu,
 
 a
 
-durch einen Rechtssatz oder ein Gerichtsurteil grundsätzlich und dem Umfang nach
-vorgeschrieben ist,
+wenn ein Entscheidungsspielraum besteht bezüglich ihrer Höhe, des Zeitpunkts ihrer Vornahme
+oder anderer Modalitäten,
 
 b
 
-zur Erfüllung einer gesetzlich geordneten Verwaltungsaufgabe unbedingt erforderlich ist,
+wenn ein Gesetz die Ausgabe als neu qualifiziert.
 
-c
+2 Eine Ausgabe ist gebunden, wenn sie nicht nach Absatz 1 neu ist.
+3 Ausgabenbewilligungen des Regierungsrates einschliesslich des Vortrags dazu, welcher die
 
-sich aus der Erfüllung eines vom zuständigen Organ genehmigten Vertrags zwingend ergibt,
-
-d
-
-bei baulichen Massnahmen zur Erhaltung der vorhandenen Bausubstanz und zur Sicherung der
-Aufgabenerfüllung erforderlich ist,
-
-e
-
-für Mietzinskosten erforderlich ist, die für bestehende und schon in Mietobjekten untergebrachte
-Verwaltungseinheiten anfallen oder
-
-f
-
-zum Ersatz bestehender, technisch überalterter oder defekter Einrichtungen und Anlagen
-erforderlich ist.
-
-2 Eine Ausgabe gilt im Übrigen als neu, wenn
-
-a
-
-dem für die Ausgabenbewilligung zuständigen Organ bezüglich der Höhe, dem Zeitpunkt der
-Vornahme oder anderer wesentlicher Modalitäten eine verhältnismässig grosse Handlungsfreiheit
-zusteht oder
-
-b
-
-ein Gesetz die Ausgabe als neu qualifiziert.
-
-3 Ausgabenbewilligungen des Regierungsrates sind der Finanzkommission [Fassung vom 19. 1. 2009] des
-
-Grossen Rates zur Kenntnis zu bringen, wenn die bewilligten gebundenen Ausgaben, wären sie neu, in die
-Zuständigkeit des Grossen Rates fallen würden.
+Gebundenheit einlässlich begründet, sind der Finanzkommission des Grossen Rates zur Kenntnis zu
+bringen, wenn diese Ausgaben, wären sie neu, in die Zuständigkeit des Grossen Rates fallen würden.
 4 Ausgabenbewilligungen des Regierungsrates sind überdies im Amtsblatt zu veröffentlichen, wenn die
 
 bewilligten gebundenen Ausgaben, wären sie neu, der fakultativen Volksabstimmung unterstehen würden.
+[Fassung vom 26. 3. 2002]
+
 3.3 Formen von Ausgabenbewilligungen
 Art. 49
 Ordentliche und ausserordentliche Ausgabenbewilligungen
-
 1 Ausgaben werden in der Form von Verpflichtungskrediten und Zusatzkrediten bewilligt.
 2 Die ordentliche Form der Ausgabenbewilligung ist der Verpflichtungskredit.
 3 Ein Verpflichtungskredit ist grundsätzlich vor der Realisierung zu bewilligen.
@@ -766,6 +737,7 @@ Zweck Verpflichtungen einzugehen.
 2 Einjährige Verpflichtungskredite enthalten Verpflichtungen, welche ausschliesslich Zahlungen im Jahr
 
 des Voranschlags zur Folge haben.
+
 3 Mehrjährige Verpflichtungskredite enthalten Verpflichtungen, welche Zahlungen über das Jahr des
 
 Voranschlags hinaus zur Folge haben.
@@ -820,7 +792,6 @@ Ausgabenbewilligung eine Preisstands- oder Wechselkursklausel enthält.
 
 mit bedeutenden nachteiligen Folgen möglich, dürfen unaufschiebbare Verpflichtungen durch die sachlich
 zuständige Stelle eingegangen werden.
-
 5 Übersteigt infolge des Zusatzkredits die Gesamtausgabe neu die abschliessende Ausgabenbefugnis
 
 des Grossen Rates, so orientiert der Regierungsrat bei unaufschiebbaren Verpflichtungen (Abs. 4)
@@ -904,7 +875,6 @@ Leistungsrechnung,
 
 im Rahmen der Genehmigung des Geschäftsberichts genehmigt.
 Art. 58
-
 b Unaufschiebbare Verpflichtungen
 Der Regierungsrat kann bereits vor der Bewilligung des Nachkredits Verpflichtungen eingehen, wenn ein
 Aufschub für den Kanton erhebliche nachteilige Folgen hätte.
@@ -917,6 +887,7 @@ bewilligen, wenn diese eine Million Franken pro Produktgruppe nicht übersteigen
 
 Genehmigung des Geschäftsberichts.
 4. Steuerungsinstrumente und Steuerung
+
 Art. 60
 Richtlinien der Regierungspolitik
 Der Regierungsrat unterbreitet dem Grossen Rat die Richtlinien der Regierungspolitik gemäss Artikel 2a
@@ -933,8 +904,8 @@ Aussagen über die Abstimmung mit den Richtlinien der Regierungspolitik,
 
 b
 
-Aussagen über die Abstimmung mit dem kantonalen Richtplan und mit wesentlichen
-Sachplanungen,
+Aussagen über die Abstimmung mit dem kantonalen Richtplan, der Investitionsplanung und mit
+wesentlichen Sachplanungen, [Fassung vom 4. 6. 2013]
 
 c
 
@@ -975,9 +946,9 @@ b
 die Kosten-, Leistungs- und Erlösrechnung der Produktgruppen.
 
 4 Er umfasst das nächste Voranschlagsjahr und die drei darauf folgenden Kalenderjahre.
-5 Der Aufgaben- und Finanzplan ist formell ein Bericht des Regierungsrates. Er wird dem Grossen Rat
+5 Der Aufgaben- und Finanzplan ist formell ein Bericht. Er wird dem Grossen Rat zusammen mit dem
 
-zusammen mit dem Voranschlag zur Kenntnisnahme unterbreitet.
+Voranschlag zur Genehmigung unterbreitet. [Fassung vom 4. 6. 2013]
 Art. 62
 Voranschlag
 1 Der Voranschlag dient der kurzfristigen Steuerung von Finanzen und Leistungen.
@@ -1043,7 +1014,8 @@ Regierungsrates an den Grossen Rat,
 b
 
 bezüglich der übrigen Teile und Kennziffern ein Bericht des Regierungsrates an den Grossen Rat
-(Art. 58 ff. des Gesetzes vom 8. November 1988 über den Grossen Rat; GRG [BSG 151.21]).
+(Art. 58 ff. des Gesetzes vom 8. November 1988 über den Grossen Rat; GRG [Aufgehoben durch
+G vom 4. 6. 2013 über den Grossen Rat, BSG 151.21 ]).
 
 5 Der Grosse Rat behandelt den Voranschlag spätestens im November des vorangehenden Jahres.
 
@@ -1135,11 +1107,13 @@ den Prüfbericht der Finanzkontrolle.
 
 5 Der Geschäftsbericht wird dem Grossen Rat zur Genehmigung unterbreitet.
 
-Art. 64
+Art. 64 [Fassung vom 4. 6. 2013]
 Parlamentarische Steuerung
 Der Grosse Rat nimmt seine Steuerungsfunktion durch Rechtsetzung, Beschluss über den Voranschlag,
-Behandlung von Berichten des Regierungsrates, Stellungnahmen zu diesen Berichten und durch Einsatz
-parlamentarischer Instrumente wahr.
+Genehmigung des Aufgaben- und Finanzplans sowie des Geschäftsberichts, Behandlung weiterer
+Berichte des Regierungsrates, Stellungnahmen zu diesen Berichten und durch Einsatz parlamentarischer
+
+Instrumente wahr.
 Art. 65
 Controlling
 1 Der Regierungsrat, die Direktionen und die Ämter führen ein angemessenes, aufeinander abgestimmtes
@@ -1276,7 +1250,6 @@ Tagen zu bezahlen.
 
 geschuldet.
 3 Die Gesetzgebung kann Fälligkeit und Höhe des Zinssatzes abweichend regeln.
-
 4 Verzugszinse von geringer Höhe werden nicht erhoben. Der Regierungsrat regelt den Grenzwert durch
 
 Verordnung.
@@ -1296,7 +1269,7 @@ den Beschluss des Voranschlags (Art. 62 Abs. 4 Bst. a),
 
 c
 
-die Kenntnisnahme vom Aufgaben- und Finanzplan (Art. 61 Abs. 5),
+die Genehmigung des Aufgaben- und Finanzplans (Art. 61 Abs. 5), [Fassung vom 4. 6. 2013]
 
 d
 
@@ -1351,12 +1324,13 @@ a Allgemeines
 
 a
 
-die Verabschiedung des Voranschlags (Art. 62 Abs. 4) und des Geschäftsberichts (Art. 63 Abs.
-5) zuhanden des Grossen Rates,
+die Verabschiedung des Voranschlags (Art. 62 Abs. 4), des Aufgaben- und Finanzplans (Art. 61
+Abs. 5) und des Geschäftsberichts (Art. 63 Abs. 5) zuhanden des Grossen Rates, [Fassung vom
+4. 6. 2013]
 
 b
 
-den Beschluss des Aufgaben- und Finanzplans (Art. 62 Abs. 5),
+... [Aufgehoben am 4. 6. 2013]
 
 c
 
@@ -1507,7 +1481,6 @@ Ausgabenbefugnisse ganz oder teilweise an die ihnen unterstellten Organisationse
 weiterzuübertragen.
 Art. 79
 Finanzdirektion
-
 Der Finanzdirektion obliegen namentlich
 a
 
@@ -1688,7 +1661,6 @@ weiter bilanziert und müssen bis spätestens zum 31. Dezember 2008 ausgeglichen
 2 Die Zuständigkeit zur Verfügung über Boni und Mali geht mit dem Inkrafttreten des Gesetzes auf die
 
 Amtsvorsteherin oder den Amtsvorsteher über.
-
 Art. 88
 Abweichungen von gesetzlichen und fachlichen Anforderungen in der Einführungsphase
 Der Regierungsrat ist befugt, in den ersten fünf Jahren seit dem ersten teilweisen Inkrafttreten des
@@ -1734,7 +1706,8 @@ Regierungsrates gemäss Absatz 2 abzustimmen. [Fassung vom 4. 9. 2006]
 Art. 91
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
-1. Gesetz vom 8. November 1988 über den Grossen Rat [BSG 151.21] (Grossratsgesetz; GRG):
+1. Gesetz vom 8. November 1988 über den Grossen Rat [Aufgehoben durch G vom 4. 6. 2013 über
+den Grossen Rat, BSG 151.21 ] (Grossratsgesetz; GRG):
 2. Gesetz vom 20. Juni 1995 über die Organisation des Regierungsrates und der Verwaltung [BSG
 152.01] (Organisationsgesetz, OrG):
 3. Gesetz vom 5. November 1992 über das öffentliche Dienstrecht (Personalgesetz, PG)
@@ -1748,7 +1721,6 @@ Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 1. Gesetz vom 7. Februar 1990 über die Stellenschaffung, -plafonierung und -bewirtschaftung (BSG
 153.02),
-
 2. Gesetz vom 10. November 1987 über den Finanzhaushalt (Finanzhaushaltgesetz, FHG) (BSG
 620.0).
 Art. 93
@@ -1758,6 +1730,7 @@ Inkrafttreten
 
 Kraft setzen.
 Bern, 26. März 2002
+
 Im Namen des Grossen Rates
 Die Präsidentin: Egger-Jenzer
 Der Vizestaatsschreiber: Krähenbühl
@@ -1803,8 +1776,9 @@ Datenschutzgesetz, BAG 08–102 (II.), in Kraft am 1. 12. 2008
 11.6.2009 G
 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft, BAG 09–147 (Art. 99), in Kraft
 am 1. 1. 2011
-
 27.10.2010 V
 BAG 10–109, in Kraft am 1. 1. 2011
 20.11.2012 G
 BAG 13–23, in Kraft am 1. 6. 2013
+4.6.2013 G
+über den Grossen Rat, BAG 13–86 (Art. 108), in Kraft am 1. 6. 2014
