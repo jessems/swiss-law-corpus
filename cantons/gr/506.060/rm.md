@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.060"
 title: "Verordnung zum Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen"
 lang: "rm"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/45358/rm"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/45359/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8449"
 format: "pdf"
 ---
@@ -49,21 +49,14 @@ Art.
 5) versiun tenor CR dal 1. da november 2011; entrà en vigur il 1. da schaner 2012
 6) abolì tenor CR dal 1. da november 2011; entrà en vigur il 1. da schaner 2012
 
-1-1-2014
+1-6-2014
 
 1
 
 506.060
 
-Ordinaziun tar la lescha per promover la tgira da persunas malsaunas
-
 Approvaziun da
 las tariffas
-
-Art. 3 1)
-Per regla vegnan contracts tariffars approvads per 1 onn. Sch'il contract
-cuntegna ina clausula davart la chareschia, po el vegnir approvà per 2
-onns.
 
 Contribuziuns pro
 cas 2)
@@ -72,10 +65,14 @@ Ulteriuras
 contribuziuns
 da gestiun
 
+Art. 3 1)
+Per regla vegnan contracts tariffars approvads per 1 onn. Sch'il contract
+cuntegna ina clausula davart la chareschia, po el vegnir approvà per 2
+onns.
 Art. 4
 1 3)
 I vegnan pajadas contribuziuns pro cas per il tractament staziunar da
-persunas assicuradas tenor la LAMal e tenor la LAA cun domicil en il
+persunas assicuradas tenor la LAMal e tenor la AI/AMil cun domicil en il
 chantun Grischun.
 2
 La premissa per il pajament da la contribuziun dal chantun tenor l'artitgel
@@ -99,7 +96,7 @@ provediment sin ils ospitals.
 
 1) versiun tenor CR dals 18 da december 2012; entrà en vigur il 1. da schaner 2013
 2) versiun tenor CR dal 1. da november 2011; entrà en vigur il 1. da schaner 2012
-3) versiun tenor CR dals 17 da december 2013; entrà en vigur il 1. da schaner 2014
+3) versiun tenor CR dals 13 da matg 2014; entrà en vigur il 1. da zercladur 2014
 4) abolì tenor CR dal 1. da november 2011; entrà en vigur il 1. da schaner 2012
 5) abolì tenor CR dal 1. da november 2011; entrà en vigur il 1. da schaner 2012
 6) abolì tenor CR dal 1. da november 2011; entrà en vigur il 1. da schaner 2012
@@ -109,7 +106,7 @@ provediment sin ils ospitals.
 
 2
 
-1-1-2014
+1-6-2014
 
 Ordinaziun tar la lescha per promover la tgira da persunas malsaunas
 
@@ -165,14 +162,11 @@ vigur il 1. da schaner 2012
 8) versiun tenor CR dals 18 da december 2012; entrà en vigur il 1. da schaner 2013
 9) versiun tenor CR dals 17 da december 2013; entrà en vigur il 1. da schaner 2014
 
-1-1-2014
+1-6-2014
 
 3
 
 506.060
-
-Ordinaziun tar la lescha per promover la tgira da persunas malsaunas
-
 i)
 
 Cundiziuns
@@ -238,7 +232,7 @@ e che han lur lieu da domicil en il chantun èn obligads:
 
 4
 
-1-1-2014
+1-6-2014
 
 Ordinaziun tar la lescha per promover la tgira da persunas malsaunas
 
@@ -298,13 +292,11 @@ sanadad; e
 2011
 2) versiun tenor CR dals 17 da december 2013; entrà en vigur il 1. da schaner 2014
 
-1-1-2014
+1-6-2014
 
 5
 
 506.060
-
-Ordinaziun tar la lescha per promover la tgira da persunas malsaunas
 1)han realisà l'onn che preceda l'onn, il qual è vegnì prendì il conclus,
 almain 80 pertschient dals dis da tgira ch'èn vegnids cumprovads da
 las instituziuns tenor la litera a.
@@ -365,7 +357,7 @@ transitorica, e quai per mintga stgalim da basegn da tgira, paja l'uffizi da
 
 6
 
-1-1-2014
+1-6-2014
 
 Ordinaziun tar la lescha per promover la tgira da persunas malsaunas
 
@@ -421,15 +413,13 @@ regenza.
 1) integrà tenor CR dals 21 da december 2010; entrà en vigur il 1. da schaner 2011
 2) integrà tenor CR dals 21 da december 2010; entrà en vigur il 1. da schaner 2011
 
-1-1-2014
+1-6-2014
 
 7
 
 506.060
 
 Vischnancas
-
-Ordinaziun tar la lescha per promover la tgira da persunas malsaunas
 
 Art. 11e 1)
 1
@@ -499,7 +489,7 @@ il dretg da survegnir contribuziuns, sch'ellas ed els:
 
 8
 
-1-1-2014
+1-6-2014
 
 Ordinaziun tar la lescha per promover la tgira da persunas malsaunas
 
@@ -556,14 +546,11 @@ tecnica medicinala che ston vegnir survegliads permanentamain;
 8) versiun tenor CR dals 21 da december 2010; entrada en vigur il 1. da schaner
 
 2011
-1-1-2014
+1-6-2014
 
 9
 
 506.060
-
-Ordinaziun tar la lescha per promover la tgira da persunas malsaunas
-
 b)
 c)
 
@@ -626,7 +613,7 @@ durant maximalmain 60 dis:
 
 10
 
-1-1-2014
+1-6-2014
 
 Ordinaziun tar la lescha per promover la tgira da persunas malsaunas
 
@@ -690,13 +677,11 @@ vigur il 1. da schaner 2011
 7) versiun tenor CR dals 18 da december 2012; entrà en vigur il 1. da schaner 2013
 8) versiun tenor CR dals 18 da december 2012; entrà en vigur il 1. da schaner 2013
 
-1-1-2014
+1-6-2014
 
 11
 
 506.060
-
-Ordinaziun tar la lescha per promover la tgira da persunas malsaunas
 alineas 1 e 2 da la lescha è decisiva la media aritmetica graduada da la
 media dals custs dals servetschs economics che han ina incarica da
 prestaziun communala.
@@ -750,7 +735,7 @@ december 2010; entrà en vigur il 1. da schaner 2011
 
 12
 
-1-1-2014
+1-6-2014
 
 Ordinaziun tar la lescha per promover la tgira da persunas malsaunas
 
@@ -814,13 +799,11 @@ las contribuziuns
 6) integrà tenor CR dals 21 da december 2010; entrà en vigur il 1. da schaner 2011
 7) integrà tenor CR dals 21 da december 2010; entrà en vigur il 1. da schaner 2011
 
-1-1-2014
+1-6-2014
 
 13
 
 506.060
-
-Ordinaziun tar la lescha per promover la tgira da persunas malsaunas
 1 1)
 Ina reducziun tenor l'artitgel 31f litera a da la lescha vegn fatga, sche
 las pretensiuns al persunal tenor l'artitgel 22 litera c da l'ordinaziun tar la
@@ -834,6 +817,7 @@ e da praticum che mancan.
 Il reglament dal fond da scolaziun e l'import da las contribuziuns da
 scolaziun che ston vegnir pajadas ston vegnir approvads da la regenza.
 
+Art.
 Engaschament da
 confamigliaras e
 da confamigliars
@@ -841,8 +825,7 @@ che tgiran
 
 Vischnancas
 
-Art. 26
-2)Confamigliaras e confamigliars che tgiran pon – sin lur dumonda –
+confamigliars che tgiran pon – sin lur dumonda –
 vegnir engaschads dals servetschs da la tgira ed assistenza a chasa en la
 dimensiun dals resultats dal scleriment dal basegn ed en il rom da lur
 cumpetenzas, sche:
@@ -850,53 +833,54 @@ a) 3)ellas ed els preschentan ina conferma d'avair absolvì cun success il
 curs da gidantras respectivamain da gidanters da tgira da la crusch
 cotschna svizra u disponan d'ina scolaziun tenor l'artitgel 13 alinea 2
 u 3 da l'ordinaziun tar la lescha da sanadad;
-b) l'acziun correspunda ad ina situaziun da lunga durada e
-l'engaschament è concepì per la durada d'almain 2 mais;
+b) l'acziun correspunda ad ina situaziun da lunga durada e l'engaschament è concepì per la durada d'almain 2 mais;
 c) ellas ed els n'han betg anc cuntanschì la vegliadetgna da la AVS.
-2 4)
-Sin dumonda motivada pon ils servetschs vegnir deliberads en il cas
-singul da l'uffizi da sanadad da lur obligaziun d'engaschament.
-1
-
-Art. 27 5)
+Art. 27 4)
 Ils documents che ston vegnir inoltrads a las vischnancas sco er la
 periodicitad dal pajament da las contribuziuns communalas da prestaziun
 ston ils servetschs e las tgirunzas ed ils tgirunzs diplomads renconuschids
 fixar cun las vischnancas da domicil ch'èn obligadas da pajar.
 
-1) versiun tenor CR dals 17 da december 2013; entrà en vigur il 1. da schaner 2014
-2) versiun tenor CR dals 18 da december 2012; entrà en vigur il 1. da schaner 2013
-3) versiun tenor CR dals 18 da december 2012; entrà en vigur il 1. da schaner 2013
-4)
+VI.
 
-integraziun tenor CR dals 18 da december 2012; entrà en vigur il 1. da schaner
-2013
-5) versiun tenor CR dals 21 da december 2010; entrada en vigur il 1. da schaner
+Purschida da
+prestaziuns da
+servetsch
+
+26
+
+2)Confamigliaras e
+
+Contribuziuns als servetschs da la cussegliaziun per
+mammas e per babs 5)
+
+Art. 28
+La cussegliaziun per la tgira ed assistenza da poppins e d'uffants pitschens
+ha da cuntegnair almain las suandantas purschidas:
+a) in'emprima cussegliaziun che vegn fatga a chasa;
+1) versiun tenor CR dals 17 da december 2013; entrà en vigur il 1. da schaner 2014
+2) versiun tenor CR dals 13 da matg 2014; entrà en vigur il 1. da zercladur 2014
+3) versiun tenor CR dals 13 da matg 2014; entrà en vigur il 1. da zercladur 2014
+4) versiun tenor CR dals 21 da december 2010; entrada en vigur il 1. da schaner
+
 2011
+5) versiun tenor CR dal 1. da november 2011; entrà en vigur il 1. da schaner 2012
 
 14
 
-1-1-2014
+1-6-2014
 
 Ordinaziun tar la lescha per promover la tgira da persunas malsaunas
-
-VI.
+b)
+c)
 
 506.060
 
-Contribuziuns als servetschs da la cussegliaziun per
-mammas e per babs 1)
-
-Art. 28
-La cussegliaziun per la tgira ed assistenza da poppins e d'uffants pitschens Purschida da
-prestaziuns da
-ha da cuntegnair almain las suandantas purschidas:
-servetsch
-a) in'emprima cussegliaziun che vegn fatga a chasa;
-b) ina cussegliaziun per mais en in post da cussegliaziun da la regiun u
+ina cussegliaziun per mais en in post da cussegliaziun da la regiun u
 sco visita a chasa;
-c) cussegliaziun per telefon a 5 lavurdis per emna durant mintgamai 1
+cussegliaziun per telefon a 5 lavurdis per emna durant mintgamai 1
 ura.
+
 Art. 29
 Fin ils 31 da mars da l'onn suandant han servetschs che fan valair in dretg Contribuziuns
 1. documents
@@ -912,13 +896,14 @@ c) d'inoltrar ils documents ch'èn necessaris per controllar che las
 pretensiuns a la qualitad da structura da l'onn da contribuziun sajan
 ademplidas.
 Art. 30
-1
-Sin basa dals uffants annunziads tenor l'artitgel 30 alinea 1 litera b 2) paja 2. pajament
+Sin basa dals uffants annunziads tenor l'artitgel 30 alinea 1 litera b 1) paja 2. pajament
 l'uffizi da sanadad contribuziuns provisoricas mintgamai fin la fin da
 fanadur.
 2
 L'artitgel 24 alineas 2 e 3 vala confurm al senn.
-Art. 31 3)
+1
+
+Art. 31 2)
 Ils servetschs da la cussegliaziun per mammas e per babs han d'ademplir 3. qualitad da la
 structura
 las suandantas pretensiuns a la qualitad da la structura:
@@ -926,35 +911,29 @@ a) la manadra u il manader sto avair in diplom renconuschì en tut la
 Svizra sco tgirunza u sco tgirunz u ina scolaziun equivalenta sco er
 ina furmaziun supplementara en cussegliaziun ch'è renconuschida da
 l'uffizi da sanadad e che ha durà almain 300 lecziuns;
-1) versiun tenor CR dal 1. da november 2011; entrà en vigur il 1. da schaner 2012
-2) recte: artitgel 29 litera b
-3) versiun tenor CR dals 21 da december 2010; entrada en vigur il 1. da schaner
+b) las collavuraturas ed ils collavuraturs ston avair in diplom
+renconuschì en tut la Svizra sco tgirunza u sco tgirunz ubain ina
+scolaziun equivalenta sco er ina furmaziun supplementara en
+cussegliaziun ch'è renconuschida da l'uffizi da sanadad e che ha durà
+almain 90 lecziuns;
+c) ils servetschs han in concept da cussegliaziun;
+d) almain 80 pertschient dals geniturs respectivamain d'autras persunas
+da referiment dals uffants en l'emprim onn da lur vita che vivan en il
+
+1) recte: artitgel 29 litera b
+2) versiun tenor CR dals 21 da december 2010; entrada en vigur il 1. da schaner
 
 2011
-1-1-2014
+1-6-2014
 
 15
 
 506.060
 
-Ordinaziun tar la lescha per promover la tgira da persunas malsaunas
-b)
-
-c)
-d)
-
 e)
 
 4. rendaquint
 
-las collavuraturas ed ils collavuraturs ston avair in diplom
-renconuschì en tut la Svizra sco tgirunza u sco tgirunz ubain ina
-scolaziun equivalenta sco er ina furmaziun supplementara en
-cussegliaziun ch'è renconuschida da l'uffizi da sanadad e che ha durà
-almain 90 lecziuns;
-ils servetschs han in concept da cussegliaziun;
-almain 80 pertschient dals geniturs respectivamain d'autras persunas
-da referiment dals uffants en l'emprim onn da lur vita che vivan en il
 territori, nua ch'ils servetschs èn activs, ston vegnir cussegliads en
 furma d'ina visita a chasa u en il post da cussegliaziun;
 per onn sto vegnir organisà almain in curs da furmaziun per geniturs
@@ -987,24 +966,15 @@ Il departament po limitar per regiun d'ospital il dumber da dis cun dretg
 da survegnir ina indemnisaziun sco er il dumber da medias e da medis che
 han il dretg da survegnir ina indemnisaziun.
 
-1) integrà tenor CR dals 21 da december 2010; entrà en vigur il 1. da schaner 2011
-2) integrà tenor CR dal 1. da november 2011; entrà en vigur il 1. da schaner 2012
-3) integrà tenor CR dal 1. da november 2011; entrà en vigur il 1. da schaner 2012
-
-16
-
-1-1-2014
-
-506.060
-
-Ordinaziun tar la lescha per promover la tgira da persunas malsaunas
-
 VIII. Plazzas da scolaziun per scolas dals fatgs da la sanadad
-e socials 1)
-Art. 31c 2)
+e socials 4)
+Cumpensaziun da
+la lavur prestada
+
+Art. 31c 5)
 1
-Ils manaschis che vegnan subvenziunads dal chantun ston indemnisar la Cumpensaziun da
-lavur prestada da las praticantas e dals praticants en la dimensiun dal la lavur prestada
+Ils manaschis che vegnan subvenziunads dal chantun ston indemnisar la
+lavur prestada da las praticantas e dals praticants en la dimensiun dal
 dumber da plazzas da praticum fixà tenor l'artitgel 22 alinea 2 da la
 lescha.
 2
@@ -1012,83 +982,89 @@ Sche la lavur prestada vegn indemnisada tras pajaments dal salari da la
 scola, vegn l'indemnisaziun scuntrada cun la contribuziun da prestaziun
 che vegn pajada il quart quartal a las furnituras ed als furniturs da
 prestaziuns dals fatgs da la sanadad e socials.
+
+1) integrà tenor CR dals 21 da december 2010; entrà en vigur il 1. da schaner 2011
+2) integrà tenor CR dal 1. da november 2011; entrà en vigur il 1. da schaner 2012
+3) integrà tenor CR dal 1. da november 2011; entrà en vigur il 1. da schaner 2012
+4) integraziun tenor CR dals 18 da december 2012; entrà en vigur il 1. da schaner
+
+2013
+5) integraziun tenor CR dals 18 da december 2012; entrà en vigur il 1. da schaner
+
+2013
+
+16
+
+1-6-2014
+
+Ordinaziun tar la lescha per promover la tgira da persunas malsaunas
+
 3
+
+506.060
+
 L'import da l'indemnisaziun vegn fixà en l'agiunta 3 da l'ordinaziun.
 
 IX.
 
-Disposiziuns finalas 3)
+Disposiziuns finalas 1)
 
-Art. 32 4)
+Art. 32 2)
 Il quint annual tenor las directivas da l'artitgel 9 alinea 1 litera a sto vegnir Disposiziuns
 transitoricas
 fatg il pli tard per l'onn da gestiun 2014.
 1. ospitals
 Art.
 
-33 5)
+33 3)
 
 Art.
 
-34 6)
+34 4)
 
 Art. 35
 1
 Rendaquints parzials da projects da construcziun vegnan renconuschids 2. chasas da
-persunas attemsco rendaquints tenor l'artitgel 49c da la lescha 7).
+persunas attemsco rendaquints tenor l'artitgel 49c da la lescha 5).
 padas e da tgira
-2 8)
+2 6)
 Il quint annual tenor las directivas da l'artitgel 11c alinea 1 sto vegnir sco er gruppas da
 tgira
 fatg il pli tard per l'onn da gestiun 2014.
-
-1) integraziun tenor CR dals 18 da december 2012; entrà en vigur il 1. da schaner
-
-2013
-2) integraziun tenor CR dals 18 da december 2012; entrà en vigur il 1. da schaner
-
-2013
-3) versiun tenor CR dals 18 da december 2012; entrà en vigur il 1. da schaner 20
-4) versiun tenor CR dal 1. da november 2011; entrà en vigur il 1. da schaner 201
-5) abolì tenor CR
-
-13
-2
-
-dal 1. da november 2011; entrà en vigur il 1. da schaner 2012
-
-6) abolì tenor CR dal 1. da november 2011; entrà en vigur il 1. da schaner 2012
-7) DG 506.000
-8) integrà tenor CR dals 21 da december 2010; entrà en vigur il 1. da schaner 2011
-
-1-1-2014
-
-17
-
-506.060
-
-Ordinaziun tar la lescha per promover la tgira da persunas malsaunas
-
-Art. 35a 1)
-3. servetschs da la Las premissas da la renconuschientscha tenor l'artitgel 17 literas b, f e g
-tgira ed assistenza ston vegnir ademplidas fin la fin da l'onn 2011.
+Art. 35a 7)
+Las premissas da la renconuschientscha tenor l'artitgel 17 literas b, f e g 3. servetschs da la
+tgira ed assistenza
+ston vegnir ademplidas fin la fin da l'onn 2011.
 a chasa sco er tgirunzas e tgirunzs
 renconuschids
 
-Midada
+Art. 35b 8)
+L'ordinaziun tar la lescha da sanadad dals 16 da december 2008 vegn Midada
 da relaschs
-
-Art. 35b 2)
-L'ordinaziun tar la lescha da sanadad dals 16 da december 2008 vegn
 midada sco suonda:
 Art.
 17 al. 4 lit. c
-4
 Tar il dumber da persunal che resulta da l'alinea 3 ston vegnir
 adids ils suandants supplements:
 c) 4 pertschient per la direcziun, per la gestiun, per
 l'administraziun e per la garanzia da la qualitad sin plaun da
 la direcziun da la staziun;
+4
+
+1) versiun tenor CR dals 18 da december 2012; entrà en vigur il 1. da schaner 2013
+2) versiun tenor CR dal 1. da november 2011; entrà en vigur il 1. da schaner 2012
+3) abolì tenor CR dal 1. da november 2011; entrà en vigur il 1. da schaner 2012
+4) abolì tenor CR dal 1. da november 2011; entrà en vigur il 1. da schaner 2012
+5) DG 506.000
+6) integrà tenor CR dals 21 da december 2010; entrà en vigur il 1. da schaner 2011
+7) integrà tenor CR dal 1. da november 2011; entrà en vigur il 1. da schaner 2012
+8) versiun tenor CR dals 17 da december 2013; entrà en vigur il 1. da schaner 2014
+
+1-6-2014
+
+17
+
+506.060
 Art.
 21 lit. a
 Ils servetschs da la tgira e da l'assistenza a chasa adempleschan las
@@ -1105,10 +1081,6 @@ er a las qualificaziuns minimalas dal persunal tenor il contract
 administrativ tranter la federaziun svizra da spitex e
 santésuisse.
 d) abolì
-
-Optometrista u
-optometrist
-
 Art.
 33a
 1
@@ -1119,25 +1091,17 @@ La permissiun per lavurar sco optometrista u sco optometrist
 vegn concedida, sche la petenta u sch'il petent ademplescha las
 premissas tenor l'artitgel 30 da la lescha da sanadad.
 
-1) integrà tenor CR dal 1. da november 2011; entrà en vigur il 1. da schaner 2012
-2) versiun tenor CR dals 17 da december 2013; entrà en vigur il 1. da schaner 2014
+Optometrista u
+optometrist
 
-18
-
-1-1-2014
-
-Ordinaziun tar la lescha per promover la tgira da persunas malsaunas
-
-506.060
+Entrada en vigur,
+aboliziun dal
+dretg vertent
 
 Art. 36
-1
-Questa ordinaziun entra en vigur ensemen cun la revisiun parziala da la Entrada en vigur,
-dal
-lescha per promover la tgira da persunas malsaunas dals 13 da zercladur aboliziun
-dretg vertent
-1)
-2007 .
+Questa ordinaziun entra en vigur ensemen cun la revisiun parziala da la
+lescha per promover la tgira da persunas malsaunas dals 13 da zercladur
+2007 1).
 2
 Per questa data vegnan abolidas:
 a) l'ordinaziun tar la lescha per promover la tgira da persunas malsaunas
@@ -1149,6 +1113,7 @@ l'engaschament d'organisaziuns surregiunalas dals 7 da fanadur
 1998 4);
 d) il reglament per distgargiar ed engaschar confamigliaras e
 confamigliars che tgiran dals 7 da fanadur 1998 5).
+1
 
 1) 1. da schaner 2008
 2) CUL 2004, FUC 2004_4396; DG 506.060
@@ -1156,13 +1121,13 @@ confamigliars che tgiran dals 7 da fanadur 1998 5).
 4) CUL 1998, 4125; DG 506.100
 5) CUL 1998, 4130; DG 506.110
 
-1-1-2014
+18
 
-19
-
-506.060
+1-6-2014
 
 Ordinaziun tar la lescha per promover la tgira da persunas malsaunas
+
+506.060
 
 Agiunta 1
 (art. 11 al. 4)
@@ -1327,11 +1292,9 @@ fr./di
 
 1) versiun tenor CR dals 17 da december 2013; entrà en vigur il 1. da schaner 2014
 
-20
+1-6-2014
 
-1-1-2014
-
-Ordinaziun tar la lescha per promover la tgira da persunas malsaunas
+19
 
 506.060
 
@@ -1505,13 +1468,14 @@ passa 30m2 inclusiv ina plazza davantvart ed in local sanitar
 
 1) versiun tenor CR dals 17 da december 2013; entrà en vigur il 1. da schaner 2014
 
-1-1-2014
+20
 
-21
+1-6-2014
+
+Ordinaziun tar la lescha per promover la tgira da persunas malsaunas
 
 506.060
 
-Ordinaziun tar la lescha per promover la tgira da persunas malsaunas
 respectivamain d'ina chombra supplementara: 1 franc per m2 e di da
 tgira per la surfatscha da basa che surpassa ils 30m2;
 c) supplements individuals per prestaziuns da confort (p.ex. service en
@@ -1555,18 +1519,15 @@ glista da las chasas da tgira, per ils custs da pensiun renconuschids, per ils
 custs da reparaziun e da renovaziun e per l'assistenza 50 % dals custs
 1) versiun tenor CR dals 17 da december 2013; entrà en vigur il 1. da schaner 2014
 
-22
+1-6-2014
 
-1-1-2014
-
-Ordinaziun tar la lescha per promover la tgira da persunas malsaunas
+21
 
 506.060
-
 tenor la tabella "Custs che dastgan vegnir adossads maximalmain a las
 abitantas ed als abitants da las chasa da persunas attempadas e da tgira sco
 er da las gruppas da tgira".
 
-1-1-2014
+22
 
-23
+1-6-2014
