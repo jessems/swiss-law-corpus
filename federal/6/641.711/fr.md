@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Ordonnance du 30 novembre 2012 sur la réduction des émissions de CO<sub>2</sub> (Ordonnance sur le CO<sub>2</sub>)"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20140101-fr-pdf-a.pdf"
+version: "2014-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20140601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20140601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la réduction des émissions de CO2
 641.711
 
 (Ordonnance sur le CO2)
-du 30 novembre 2012 (Etat le 1er janvier 2014)
+du 30 novembre 2012 (Etat le 1er juin 2014)
 
 Le Conseil fédéral suisse,
 vu la loi du 23 décembre 2011 sur le CO2 (loi sur le CO2)1,
@@ -150,7 +150,7 @@ du 9.10.2007, p. 1; modifiée en dernier lieu par le R (UE) no 678/2011, JO L 18
 
 641.711
 
-O sur le CO2
+CO2. O
 
 Section 4
 Prise en compte des réductions d’émissions réalisées à l’étranger
@@ -301,7 +301,7 @@ prouvées. Les réductions d’émissions qui découlent exclusivement de l’oc
 
 641.711
 
-O sur le CO2
+CO2. O
 
 d’aides financières ou de fonds provenant du supplément visé à l’art. 15b de la loi du
 26 juin 1998 sur l’énergie6 ne sont pas prises en compte.
@@ -442,7 +442,7 @@ lesquels se fonde le rapport.
 
 641.711
 
-O sur le CO2
+CO2. O
 
 Chapitre 3
 Mesures techniques visant à réduire les émissions de CO2 des
@@ -580,7 +580,7 @@ type peuvent fournir à l’Office fédéral des routes (OFROU) les données req
 
 641.711
 
-O sur le CO2
+CO2. O
 
 pour le calcul des émissions de CO2 déterminantes jusqu’au 31 janvier suivant
 l’année de référence, notamment pour chaque voiture de tourisme:
@@ -735,7 +735,7 @@ Cf. note ad art. 27, al. 1.
 
 641.711
 
-O sur le CO2
+CO2. O
 
 2 Les petits importateurs doivent remplir le rapport d’expertise (formulaire 13.20 A)
 
@@ -864,7 +864,7 @@ RS 725.13
 
 641.711
 
-O sur le CO2
+CO2. O
 
 Chapitre 4
 Section 1
@@ -1015,7 +1015,7 @@ RS 814.600
 
 641.711
 
-O sur le CO2
+CO2. O
 
 Art. 47
 
@@ -1166,7 +1166,7 @@ des années précédentes.
 
 641.711
 
-O sur le CO2
+CO2. O
 
 3 L’OFEV
 
@@ -1312,7 +1312,7 @@ mes.
 
 641.711
 
-O sur le CO2
+CO2. O
 
 5 Il peut demander toutes les informations qui lui sont nécessaires pour ouvrir le
 
@@ -1474,7 +1474,7 @@ d’éq.-CO2 par an.
 
 641.711
 
-O sur le CO2
+CO2. O
 
 2 L’ampleur de la réduction des émissions de gaz à effet de serre est fixée par un
 
@@ -1641,7 +1641,7 @@ L’OFEV définit l’engagement de réduction par voie de décision.
 
 641.711
 
-O sur le CO2
+CO2. O
 
 Art. 71
 
@@ -1793,7 +1793,7 @@ Si l’entreprise risque de ne pas atteindre son objectif, l’OFEV peut exiger 
 
 641.711
 
-O sur le CO2
+CO2. O
 
 Art. 78
 
@@ -1966,7 +1966,7 @@ RS 730.0
 
 641.711
 
-O sur le CO2
+CO2. O
 
 3 Les négociations avec l’exploitant de la centrale sont menées conjointement par
 
@@ -2120,7 +2120,7 @@ RS 730.0
 
 641.711
 
-O sur le CO2
+CO2. O
 
 Art. 92
 
@@ -2279,7 +2279,7 @@ la taxe.
 
 641.711
 
-O sur le CO2
+CO2. O
 
 Art. 98
 
@@ -2435,7 +2435,7 @@ la communication.
 
 641.711
 
-O sur le CO2
+CO2. O
 
 4 L’OFEV, l’OFEN et les cantons fixent les critères d’utilisation des aides financiè-
 
@@ -2592,7 +2592,7 @@ RS 952.0
 
 641.711
 
-O sur le CO2
+CO2. O
 
 2 La demande de garantie du cautionnement doit contenir:
 
@@ -2757,7 +2757,7 @@ RS 833.1
 
 641.711
 
-O sur le CO2
+CO2. O
 
 a.
 
@@ -2896,7 +2896,7 @@ RS 412.10
 
 641.711
 
-O sur le CO2
+CO2. O
 
 Chapitre 11
 Art. 130
@@ -3044,14 +3044,14 @@ Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 23 oct. 2013, en vigueu
 
 641.711
 
-O sur le CO2
+CO2. O
 
 Chapitre 12
+Dispositions finales
 Section 1
+Abrogation et modification du droit en vigueur
 Art. 136
 
-Dispositions finales
-Abrogation et modification du droit en vigueur
 Abrogation du droit en vigueur
 
 Les ordonnances suivantes sont abrogées:
@@ -3202,7 +3202,7 @@ un plan de suivi au sens de l’art. 51 au plus tard le 31 mai 2013.
 
 641.711
 
-O sur le CO2
+CO2. O
 
 2 Les entreprises qui, à l’entrée en vigueur de la présente ordonnance, exercent une
 
@@ -3300,7 +3300,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2013.
 
 641.711
 
-O sur le CO2
+CO2. O
 
 Annexe 1
 (art. 1, al. 2)
@@ -3492,9 +3492,10 @@ d’émissions réalisées avant le 1er janvier 2013.
 
 RS 0.814.011
 
-O sur le CO2
-
 641.711
+
+CO2. O
+
 Annexe 3
 (art. 5, let. a)
 
@@ -3612,7 +3613,7 @@ RS 741.41
 
 641.711
 
-O sur le CO2
+CO2. O
 
 Annexe 542
 (art. 28, al. 1)
@@ -3639,7 +3640,7 @@ a:
 
 m: poids à vide au sens de l’art. 7 OETV43, exprimé en kg, de la voiture de tourisme en conditions de marche
 Mi,t: poids à vide moyen, exprimé en kg, des voitures de tourisme de l’importateur i immatriculées pour la première fois durant l’année de référence
-Mt-2: poids à vide moyen, exprimé en kg, des voitures de tourisme immatriculées
+Mt-2:poids à vide moyen, exprimé en kg, des voitures de tourisme immatriculées
 pour la première fois en Suisse durant l’avant-dernière année civile précédant l’année de référence
 
 3
@@ -3659,11 +3660,15 @@ Le poids à vide moyen s’élevait aux valeurs suivantes pour les années indiq
 
 1493 kg
 
+2013
+
+1492 kg
+
 42
 43
 
-Mise à jour selon le ch. I de l’O du DETEC du 3 mai 2013, en vigueur depuis le
-1er juin 2013 (RO 2013 1343).
+Mise à jour selon le ch. I de l’O du DETEC du 9 mai 2014, en vigueur depuis le
+1er juin 2014 (RO 2014 1103).
 RS 741.41
 
 49
@@ -3730,14 +3735,15 @@ fours rotatifs ou dans d’autres types de fours avec une capacité de productio
 une capacité de production installée supérieure à 75 tonnes par jour;
 14. fabrication de matériau isolant en laine minérale à partir de verre, de roche
 ou de laitier, avec une capacité de fusion supérieure à 20 tonnes par jour;
-15. séchage ou calcination du plâtre ou fabrication de plaques de plâtre ou
-d’autres compositions à base de plâtre, lorsque des unités de combustion
+
 50
 
-O sur le CO2
+CO2. O
 
 641.711
 
+15. séchage ou calcination du plâtre ou fabrication de plaques de plâtre ou
+d’autres compositions à base de plâtre, lorsque des unités de combustion
 d’une puissance calorifique totale de combustion supérieure à 20 MW sont
 exploitées;
 16. production de pâte à papier à partir du bois ou d’autres matières fibreuses;
@@ -3825,7 +3831,7 @@ d’électricité) injectés dans des réseaux régionaux de chauffage ou de ref
 
 641.711
 
-O sur le CO2
+CO2. O
 
 Annexe 8
 (art. 45, al. 1)
@@ -3948,7 +3954,7 @@ Acide adipique
 
 641.711
 
-O sur le CO2
+CO2. O
 
 Produit
 
@@ -4071,14 +4077,15 @@ pour 2020: 0,3
 
 56
 
-Décision 2010/2/UE de la Commission du 24 déc. 2009 établissant, conformément à la
-directive 2003/87/CE du Parlement européen et du Conseil, la liste des secteurs et soussecteurs considérés comme exposés à un risque important de fuite de carbone, JO L 1 du
-5.1.2010, p. 10; modifiée en dernier lieu par la décision 2012/498/UE, JO L 241 du
-17.09.2012, p. 52.
+D 2010/2/UE de la Commission du 24 déc. 2009 établissant, conformément à la directive
+2003/87/CE du Parlement européen et du Conseil, la liste des secteurs et sous-secteurs
+considérés comme exposés à un risque important de fuite de carbone, JO L 1 du 5.1.2010,
+p. 10; modifiée en dernier lieu par la décision 2012/498/UE, JO L 241 du 17.09.2012,
+p. 52.
 
 641.711
 
-O sur le CO2
+CO2. O
 
 Annexe 10
 (art. 86, al. 1, et 89, al. 2)
@@ -4336,7 +4343,7 @@ RS 632.10, annexe
 
 641.711
 
-O sur le CO2
+CO2. O
 
 No du tarif
 des douanes

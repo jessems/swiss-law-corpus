@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Ordinanza del 30 novembre 2012 sulla riduzione delle emissioni di CO<sub>2</sub> (Ordinanza sul CO<sub>2</sub>)"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20140101-it-pdf-a.pdf"
+version: "2014-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20140601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20140601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulla riduzione delle emissioni di CO2
 641.711
 
 (Ordinanza sul CO2)
-del 30 novembre 2012 (Stato 1° gennaio 2014)
+del 30 novembre 2012 (Stato 1° giugno 2014)
 
 Il Consiglio federale svizzero,
 vista la legge del 23 dicembre 20111 sul CO2 (legge sul CO2),
@@ -145,9 +145,9 @@ sistemi, componenti ed entità tecniche destinati a tali veicoli (direttiva quad
 del 9.10.2007, pag. 1; modificata da ultimo dal regolamento (UE) n. 678/2011, GU L 185
 del 15.7.2011, pag. 30.
 
-Ordinanza sul CO2
-
 641.711
+
+CO2. O
 
 2 Le riduzioni delle emissioni conseguite all’estero sono computabili se:
 
@@ -299,11 +299,11 @@ devono essere notificate all’UFAM.
 
 RS 730.0
 
-Ordinanza sul CO2
+641.711
+
+CO2. O
 
 Art. 12
-
-641.711
 
 Attestati per imprese con impegno di riduzione
 
@@ -439,9 +439,9 @@ fatta eccezione per il Liechtenstein, è considerata come immatricolazione all�
 
 RS 631.0
 
-Ordinanza sul CO2
-
 641.711
+
+CO2. O
 
 4 Se il termine secondo il capoverso 1 crea disparità di trattamento tra gli importatori
 
@@ -567,9 +567,9 @@ e.
 
 il codice del titolare dell’approvazione del tipo.
 
-Ordinanza sul CO2
-
 641.711
+
+CO2. O
 
 2 Se questi dati non sono forniti, sono determinanti per le emissioni di CO2 di
 
@@ -700,11 +700,11 @@ nell’ambito dell’approccio comunitario integrato finalizzato a ridurre le em
 dei veicoli leggeri, versione secondo GU L 140 del 5.6.2009, pag. 1.
 Cfr. nota all’art. 27 cpv. 1.
 
-Ordinanza sul CO2
+641.711
+
+CO2. O
 
 Art. 30
-
-641.711
 
 Procedura per i costruttori
 
@@ -835,9 +835,9 @@ Imprese tenute a partecipare
 
 RS 725.13
 
-Ordinanza sul CO2
-
 641.711
+
+CO2. O
 
 2 Un’impresa che avvia un’attività secondo l’allegato 6 lo notifica all’UFAM al più
 
@@ -978,11 +978,11 @@ dei diritti di emissione di cui al capoverso 1.
 
 RS 814.600
 
-Ordinanza sul CO2
+641.711
+
+CO2. O
 
 Art. 48
-
-641.711
 
 Certificati di riduzione delle emissioni
 
@@ -1129,11 +1129,11 @@ b.
 
 qualsiasi modifica delle informazioni di contatto.
 
-Ordinanza sul CO2
+641.711
+
+CO2. O
 
 Art. 54
-
-641.711
 
 Compiti dei Cantoni
 
@@ -1274,11 +1274,11 @@ iscritti nel Registro dello scambio di quote di emissioni.
 zione delle emissioni sono valide solamente se sono iscritte nel Registro dello scambio di quote di emissioni.
 18
 
-Ordinanza sul CO2
+641.711
+
+CO2. O
 
 Art. 61
-
-641.711
 
 Trasferimento
 
@@ -1440,11 +1440,11 @@ e.
 
 l’economicità dei possibili provvedimenti di riduzione dei gas serra;
 
-Ordinanza sul CO2
+641.711
+
+CO2. O
 
 f.
-
-641.711
 
 la quota di energia elettrica prodotta che rispetto al 2012 è inoltre utilizzata
 al di fuori dell’impresa;
@@ -1621,7 +1621,9 @@ gas serra dell’impresa sono state superiori o inferiori rispetto al percorso d
 
 22
 
-Ordinanza sul CO2
+641.711
+
+CO2. O
 
 a.
 
@@ -1630,8 +1632,6 @@ di almeno il 10 per cento l’anno per tre anni consecutivi; oppure
 b.
 
 di almeno il 30 per cento in un anno.
-
-641.711
 
 2 Adegua l’obiettivo di emissione retroattivamente all’inizio dell’anno in cui per la
 
@@ -1775,11 +1775,11 @@ Rendimento globale
 deve ammontare ad almeno il 58,5 per cento.
 24
 
-Ordinanza sul CO2
+641.711
+
+CO2. O
 
 Art. 82
-
-641.711
 
 Impianti non considerati centrali
 
@@ -1927,11 +1927,11 @@ immessa in consumo, sono superiori a 1000 tonnellate di CO2.
 
 RS 641.61
 
-Ordinanza sul CO2
+641.711
+
+CO2. O
 
 Art. 88
-
-641.711
 
 Raggruppamenti di compensazione
 
@@ -2076,14 +2076,14 @@ a partire dal 1° gennaio 2016:
 
 RS 641.61
 
-Ordinanza sul CO2
+641.711
+
+CO2. O
 
 1.
 2.
 
 c.
-
-641.711
 
 a 72 franchi per tonnellata di CO2, se nel 2014 le emissioni di CO2
 derivanti dai combustibili sono state superiori al 76 per cento di quelle
@@ -2238,11 +2238,11 @@ periodo di cinque anni e devono essere presentati, su richiesta, all’AFD.
 
 30
 
-Ordinanza sul CO2
+641.711
+
+CO2. O
 
 Art. 102
-
-641.711
 
 Importo minimo ed emolumento sull’importo della restituzione
 
@@ -2395,9 +2395,9 @@ b.
 
 l’utilizzazione dell’aiuto finanziario globale.
 
-Ordinanza sul CO2
-
 641.711
+
+CO2. O
 
 3 Il Cantone mette a disposizione, su richiesta, dell’UFAM i documenti necessari per
 
@@ -2552,9 +2552,9 @@ sioni.
 
 34
 
-Ordinanza sul CO2
-
 641.711
+
+CO2. O
 
 Sezione 3: Distribuzione alla popolazione
 Art. 119
@@ -2697,9 +2697,9 @@ datori di lavoro non sono prese in considerazione.
 
 RS 814.018
 
-Ordinanza sul CO2
-
 641.711
+
+CO2. O
 
 4 Le casse di compensazione distribuiscono la quota spettante all’economia, detraendola dai conteggi dei contributi dei datori di lavoro esigibili nell’anno di riscossione o versandola ai datori di lavoro. Gli importi non detraibili sono versati a partire
 da un importo di 50 franchi.
@@ -2831,11 +2831,11 @@ tutte le informazioni rilevanti ai fini dell’esecuzione della presente ordinan
 Nuovo testo giusta il n. I dell’O del DATEC del 7 nov. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3841).
 
-Ordinanza sul CO2
+641.711
+
+CO2. O
 
 b.
-
-641.711
 
 tutti i libri contabili, i documenti commerciali, i dati elettronici e gli atti rilevanti ai fini dell’esecuzione della presente ordinanza.
 
@@ -2994,11 +2994,11 @@ crediti di cui al capoverso 1 lettera b siano convertiti in attestati.
 [RU 2012 355 1817]
 La mod. può essere consultata alla RU 2012 7005.
 
-Ordinanza sul CO2
+641.711
+
+CO2. O
 
 Art. 139
-
-641.711
 
 Trasferimento dei certificati di riduzione delle emissioni
 non utilizzati
@@ -3137,7 +3137,7 @@ importi restituiti provvisoriamente, compresi gli interessi.
 RS 814.600
 RU 2008 5
 
-Ordinanza sul CO2
+CO2. O
 
 641.711
 
@@ -3270,7 +3270,7 @@ NF3
 
 641.711
 
-Ordinanza sul CO2
+CO2. O
 
 Allegato 2
 (art. 4 cpv. 2 lett. b)
@@ -3382,9 +3382,10 @@ negli edifici.
 
 RS 641.61
 
-Ordinanza sul CO2
-
 641.711
+
+CO2. O
+
 Allegato 4
 (art. 25 cpv. 2)
 
@@ -3493,6 +3494,21 @@ Svizzera nel penultimo anno civile precedente l’anno di riferimento
 Peso a vuoto medio
 
 Il peso a vuoto medio era nel:
+2010
+
+di 1453 kg
+
+2011
+
+di 1465 kg
+
+2012
+
+di 1493 kg
+
+2013
+
+di 1492 kg
 
 42
 
@@ -3500,25 +3516,14 @@ Il peso a vuoto medio era nel:
 
 48
 
-2010
-
-1453 kg
-
-2011
-
-1465 kg
-
-2012
-
-di 1493 kg
-
-Aggiornato dal n. I dell’O del DATEC del 3 mag. 2013, in vigore dal 1° giu. 2013
-(RU 2013 1343).
+Aggiornato dal n. I dell’O del DATEC del 9 mag. 2014, in vigore dal 1° giu. 2014
+(RU 2014 1103).
 RS 741.41
 
-Ordinanza sul CO2
-
 641.711
+
+CO2. O
+
 Allegato 6
 (art. 40 cpv. 1)
 
@@ -3604,7 +3609,7 @@ giorno;
 
 641.711
 
-Ordinanza sul CO2
+CO2. O
 
 Allegato 7
 (art. 42 cpv. 1 lett. a e 66 cpv. 1 lett. a)
@@ -3700,7 +3705,7 @@ di cui all’articolo 143.
 
 641.711
 
-Ordinanza sul CO2
+CO2. O
 
 Allegato 9
 (art. 46 cpv. 1)
@@ -3865,11 +3870,11 @@ a titolo gratuito.
 
 54
 
-Ordinanza sul CO2
+641.711
+
+CO2. O
 
 2
-
-641.711
 
 Fattori di adeguamento
 
@@ -4047,7 +4052,7 @@ a un potere calorifico a una densità*
 
 641.711
 
-Ordinanza sul CO2
+CO2. O
 
 Allegato 1146
 (art. 94 cpv. 2)
