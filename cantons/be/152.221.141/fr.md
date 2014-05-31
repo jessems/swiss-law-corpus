@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.141"
 title: "Verordnung über die Organisation und die Aufgaben der Polizei- und Militärdirektion"
 lang: "fr"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/127087/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/127092/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22700"
 format: "pdf"
 ---
@@ -195,7 +195,8 @@ la Direction par la Police cantonale ou les offices;
 
 d
 
-assure les relations avec le Conseil-exécutif, les Directions et la Chancellerie d'Etat;
+assure les relations avec le Conseil-exécutif, les Directions, la Chancellerie d'Etat, les organes du
+Grand Conseil et les autorités de la Confédération et des autres cantons; [Teneur du 19. 2. 2014]
 
 e
 
@@ -518,7 +519,7 @@ Art. 15
 Modification de textes législatifs
 Les actes législatifs suivants sont modifiés:
 1. loi du 11 septembre 1985 sur les secours en cas de catastrophe et la défense générale dans le
-canton de Berne (LCD) [Abrogée; actuellement L du 24. 6. 2004 sur la protection de la population et
+canton de Berne (LCD) [Abrogée; actuellement L du 19. 3. 2014 sur la protection de la population et
 sur la protection civile (LCPPCi); RSB 521.1],
 2. ordonnance du 17 décembre 1986 sur les secours en cas de catastrophe et la défense générale
 dans le canton de Berne (OCD) [Abrogée, actuellement O du 27. 10. 2004 sur la protection de la
@@ -582,3 +583,6 @@ administratives; en vigueur dès le 1. 1. 2009
 ROB 11–20; en vigueur dès le 1. 5. 2011
 5.12.2012 O
 ROB 13–7 (art. 10); O sur l'exercice de la prostitution (OEP); en vigueur dès le 1. 4. 2013
+19.2.2014 O
+ROB 14–28 (II.); O sur l'organisation et les tâches de la Chancellerie d'Etat (O d'organisation CHA, OO
+CHA); en vigueur dès le 1. 6. 2014
