@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 11.01"
 title: "Règlement d'application de la loi sur les indemnités et les aides financières"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/178656/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/178657/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31727"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ du 20 juin 2012
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 35 et suivants de la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993;
-vu la loi sur la surveillance de la gestion administrative et financière et l’évaluation des politiques publiques, du 19 janvier 1995;
+vu la loi sur la surveillance de l'Etat, du 13 mars 2014; (3)
 vu la loi sur les indemnités et les aides financières, du 15 décembre 2005,
 arrête :
 
@@ -209,10 +209,13 @@ Entrée en vigueur
 
 12.12.2012
 06.11.2013
+28.05.2014
 
 19.12.2012
 01.01.2014
+01.06.2014
 
 Modifications :
 1. n.t. : 18/1, 18/2
 2. n. : (d. : 4/1l-m >> 4/1m-n) 4/1l
+3. n.t. : 2°cons.
