@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/128461/de"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/128466/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -225,8 +225,8 @@ ist. Der Regierungsrat informiert über die Tätigkeiten im Geschäftsbericht.
 
 Regierungsrates mit Genehmigung des Regierungsrates eine andere Nebenbeschäftigung ausüben,
 sofern keine überwiegenden öffentlichen Interessen entgegenstehen. Die genehmigten
-Nebenbeschäftigungen werden der Oberaufsichtskommission mitgeteilt, im Amtsblatt publiziert und im
-Geschäftsbericht ausgewiesen.
+Nebenbeschäftigungen werden der Geschäftsprüfungskommission [Fassung vom 4. 6. 2013] mitgeteilt, im
+Amtsblatt publiziert und im Geschäftsbericht ausgewiesen.
 4 Entschädigungen aus solcher Tätigkeit gehen an den Kanton. Ausgenommen sind Sitzungsgelder und
 
 Spesenvergütungen.
@@ -2020,3 +2020,5 @@ BAG 12–103, in Kraft am 1. 1. 2013
 BAG 13–97, in Kraft am 1. 1. 2014
 13.11.2013 G
 über die politischen Rechte, BAG 13–100 (II.), in Kraft am 1. 1. 2014
+4.6.2013 G
+über den Grossen Rat, BAG 13–86 (Art. 108), in Kraft am 1. 6. 2014
