@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.141"
 title: "Verordnung über die Organisation und die Aufgaben der Polizei- und Militärdirektion"
 lang: "de"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/127087/de"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/127092/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22700"
 format: "pdf"
 ---
@@ -97,15 +97,7 @@ Fachkommission für Sport, [Fassung vom 14. 5. 2008]
 
 c
 
-... [Aufgehoben am 17. 11. 1999]
-
-d
-
-... [Aufgehoben am 9. 6. 1999]
-
-e
-
-... [Aufgehoben am 9. 6. 1999]
+Kommission für das Prostitutionsgewerbe. [Eingefügt am 5. 12. 2012]
 
 2 Der Regierungsrat und die Direktion können weitere beratende Kommissionen einsetzen. Die
 
@@ -179,7 +171,6 @@ IV. Aufgaben der Organisationseinheiten
 Art. 7
 Generalsekretariat (GS POM)
 Das Generalsekretariat
-
 a
 
 unterstützt und berät die Direktorin oder den Direktor in der Führung und Aufgabenerfüllung der
@@ -197,7 +188,9 @@ unterbreiten, sofern nichts anderes festgelegt wird;
 
 d
 
-besorgt den Geschäftsverkehr mit dem Regierungsrat, den Direktionen und der Staatskanzlei;
+besorgt den Geschäftsverkehr mit dem Regierungsrat, den Direktionen, der Staatskanzlei, den
+Organen des Grossen Rates sowie den Behörden des Bundes und anderer Kantone; [Fassung
+vom 19. 2. 2014]
 
 e
 
@@ -566,3 +559,7 @@ BAG 08–60, in Kraft am 1. 8. 2008
 BAG 08–122, in Kraft am 1. 1. 2009
 9.2.2011 v
 BAG 11–20, in Kraft am 1. 5. 2011
+5.12.2012 V
+über das Prostitutionsgewerbe, BAG 13–7 (Art. 10), in Kraft am 1. 4. 2013
+19.2.2014 V
+über die Organisation und die Aufgaben der Staatskanzlei, BAG 14–28 (II.), in Kraft am 1. 6. 2014
