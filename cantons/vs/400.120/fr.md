@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.120"
 title: "Reglement über die Übernahme der Fahrkosten im öffentlichen Verkehr der Lernenden und Schüler der Sekundarstufe II"
 lang: "fr"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/99968/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/99971/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19527"
 format: "pdf"
 ---
@@ -75,6 +75,9 @@ durée minimale d'une année et qui sont autorisés par le Département en
 charge de la formation;1
 b) les étudiants autorisés par le Département en charge de la formation à
 suivre une formation dans une école publique hors canton.1
+c) les étudiants autorisés par le Département en charge de la formation à
+effectuer un échange linguistique d’au moins six mois dans une école
+publique hors canton.2
 6
 Les frais de déplacement en transport public pour se rendre sur le lieu de
 travail ou de stage (maturités spécialisées santé-social, maturité
@@ -117,19 +120,18 @@ transmettent aux communes pour validation du domicile les listes des
 apprentis et des étudiants fréquentant un établissement défini à l'article 3 lettre
 b du présent règlement. La date de référence pour le contrôle des données est
 le 31 mars de l'année en cours.1
-4
-Les services concernés du département en charge de la formation
-transmettent les listes validées par les communes au service en charge des
 
 400.120
--31
-
-transports.
+-3Les services concernés du département en charge de la formation
+transmettent les listes validées par les communes au service en charge des
+transports.1
 5
 Le service en charge des transports vérifie que les apprentis et les étudiants
 figurant sur les listes remplissent la condition d'octroi prévue à l'article 3 lettre
 c du présent règlement. Il calcule le montant des bons (ci-après «rail-check»)
 et les émet en collaboration avec les CFF.1
+4
+
 Art. 5
 
 Frais de déplacement pour les apprentis suivant des cours
@@ -168,32 +170,36 @@ La prise en charge des frais de déplacement en transport public se fait sous la
 forme d'un rail-check envoyé aux ayants droit. Le rail-check permet, en
 principe, d'acquérir un abonnement de parcours personnel et intransmissible.1
 1bis
-Le montant du rail-check correspond aux deux tiers de l'abonnement de
-parcours deuxième classe entre les lieux de domicile et de cours, mais au
-maximum aux deux tiers du prix selon l'âge de l'abonnement général
-deuxième classe, le solde du prix de l'abonnement choisi étant à la charge des
-parents.1
+Le montant du rail-check correspond en principe à la moitié de
+l'abonnement de parcours deuxième classe entre les lieux de domicile et de
+cours, selon le trajet et l’arrêt de transport public déterminés et pris en compte
+par le service en charge de la section des transports. En tous les cas, le
+montant maximum du rail-check s’élève à la moitié du prix, déterminé selon
+l'âge de l’ayant droit, de l'abonnement général deuxième classe, le solde du
+prix de l'abonnement choisi étant à la charge des parents.1, 2
 1ter
 Pour les apprentis qui n'ont qu'un seul jour de cours par semaine ou des
-cours-blocs deux ou trois fois l'an, l'acquisition d'un maximum de 13 cartes
-multicourses demi-tarif couverte par le rail-check reste possible. Dans ce cas,
-l'abonnement demi-tarif obligatoire couvrant également la partie «loisir» est à
-la charge des parents et doit être présenté au guichet lors de l'achat de cartes
-multicourses.1
+cours-blocs deux ou trois fois l'an, ainsi que pour les étudiants résidant en
+semaine dans un internat agréé, situé en Valais, l'acquisition d'un maximum de
+13 cartes multicourses demi-tarif couverte par le rail-check reste possible.
+Dans ce cas, l'abonnement demi-tarif obligatoire couvrant également la partie
+«loisir» est à la charge des parents et doit être présenté au guichet lors de
+
+400.120
+-41, 2
+
+l'achat de cartes multicourses.
 2
 Le rail-check doit être utilisé pour acheter un abonnement répondant le
 mieux aux besoins de mobilité de l’ayant droit. Les surcoûts éventuels
 découlant du type d’abonnement choisi sont à la charge des parents.
-
-400.120
--4La validité du rail-check est limitée dans le temps.
+3
+La validité du rail-check est limitée dans le temps.
 4
 Selon le type d'abonnement choisi et pour les jeunes qui bénéficient de
 réductions sur les tarifs des entreprises de transport de par l'activité
 professionnelle, la détention d'un abonnement général des parents ou autres, le
 montant du rail-check peut ne pas être totalement utilisé.1
-3
-
 Art. 8
 Dates d’émission des rail-check
 1
@@ -216,10 +222,10 @@ titre de transport et une attestation du nouveau domicile afin que celui-ci
 Art. 9
 Financement
 1
-La participation parentale s'élève en principe à un tiers des frais de
-déplacement en transport public, les deux tiers restants étant pris en charge à
-parts égales entre le canton du Valais et la commune de domicile de l'ayant
-droit. Les dispositions de l'article 4 alinéa 3 sont applicables.1
+La participation parentale s’élève en principe à 50 pourcent des frais de
+déplacement en transport public, le 50 pourcent restant étant pris en charge à
+parts égales entre le canton du Valais et la commune de domicile de l’ayant
+droit. Les dispositions de l’article 4 alinéa 3 sont applicables.1, 2
 2
 Les communes reçoivent directement des entreprises de transport les factures
 par degré avec notamment le nom des ayants droit, les montants utilisés ainsi
@@ -241,12 +247,12 @@ participation cantonale au Département en charge de la formation.1
 Pour les apprentis et les étudiants arrivant dans le canton en cours d'année,
 les dispositions de l'article 4 sont applicables, la date de référence étant celle
 de l'annonce d'arrivée dans la commune. La commune de domicile est tenue
-de payer les factures dans les délais impartis et de transmettre ensuite les
-demandes de versement de la participation cantonale au Département en
-charge de la formation.1
 
 400.120
--5Art. 10
+-5de payer les factures dans les délais impartis et de transmettre ensuite les
+demandes de versement de la participation cantonale au Département en
+charge de la formation.1
+Art. 10
 
 Remises consenties par les entreprises de transport
 
@@ -284,23 +290,36 @@ administratives du 6 octobre 1976, qui statue de manière définitive.
 Ainsi adopté en Conseil d’Etat, le 6 juin 2012.
 La présidente du Conseil d’Etat: Esther Waeber-Kalbermatten
 Le chancelier d'Etat: Philipp Spörri
-Intitulé et modifications
+
+400.120
+-6Intitulé et modifications
+Règlement concernant les modalités de prise
+en charge des frais de déplacement en
+transport public pour les apprentis et
+étudiants du secondaire du deuxième degré
+général du 6 juin 2012
 1
-
 Modification du 19.06.2013
-
 Nouveau titre selon modification du
 19.06.2013
+2
+Modification du 28 mai 2014
 
 Powered by TCPDF (www.tcpdf.org)
 
 Publication
 RO/VS 2012,230
-BO No 26/2013
-BO No 26/2013
 
 Entrée en
 vigueur
-1.09.2012
-1.06.2013
-1.06.2013
+01.09.2012
+
+BO No 26/2013
+BO No 26/2013
+
+01.06.2013
+01.06.2013
+
+BO No 23/2014
+
+01.06.14
