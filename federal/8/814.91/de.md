@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/705"
 title: "Bundesgesetz vom 21. März 2003 über die Gentechnik im Ausserhumanbereich (Gentechnikgesetz, GTG)"
 short: "GTG"
 lang: "de"
-version: "2013-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20131101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-705-20131101-de-pdf-a.pdf"
+version: "2014-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20140601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-705-20140601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 814.91
 
 (Gentechnikgesetz, GTG)
-vom 21. März 2003 (Stand am 1. November 2013)
+vom 21. März 2003 (Stand am 1. Juni 2014)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 74 Absatz 1, 118 Absatz 2 Buchstabe a und 120 Absatz 2
@@ -474,11 +474,11 @@ Art. 18
 
 Aktenzugang und Information der Öffentlichkeit
 
-1 Jede Person hat Anspruch, auf Gesuch hin bei der zuständigen Vollzugsbehörde
+1 Der Anspruch auf Zugang zu Informationen in amtlichen Dokumenten über den
 
-Zugang zu Informationen zu erhalten, die beim Vollzug dieses Gesetzes, anderer
-Bundesgesetze oder völkerrechtlichen Vereinbarungen über den Umgang mit gentechnisch veränderten Organismen oder mit daraus gewonnenen Erzeugnissen
-erhoben werden. Kein Anspruch besteht, wenn überwiegende private oder öffentliche Interessen entgegenstehen.
+Umgang mit gentechnisch veränderten Organismen oder mit daraus gewonnenen
+Erzeugnissen richtet sich nach Artikel 10g des Umweltschutzgesetzes vom
+7. Oktober 198310.11
 2 Die Behörden können nach Anhören der Betroffenen Auskünfte aus dem Vollzug
 
 (Art. 24 Abs. 1) sowie Ergebnisse von Erhebungen oder Kontrollen veröffentlichen,
@@ -496,6 +496,9 @@ deren Eigenschaften, deren Verwendungsart oder deren Verbrauchsmenge die
 Grundsätze von Artikel 6–9 verletzt werden können.
 2 Er kann insbesondere:
 
+10
+11
+
 a.
 
 den Transport sowie die Ein-, Aus- und Durchfuhr regeln;
@@ -504,6 +507,10 @@ b.
 
 den Umgang mit bestimmten gentechnisch veränderten Organismen einer
 speziellen Bewilligung unterstellen, einschränken oder verbieten;
+
+SR 814.01
+Fassung gemäss Art. 2 Ziff. 3 des BB vom 27. Sept. 2013(Aarhus-Konvention), in Kraft
+seit 1. Juni 2014 (AS 2014 1021; BBl 2012 4323).
 
 7
 
@@ -676,7 +683,7 @@ Einsatz sowie die Chancen und Risiken der Biotechnologie.
 ten Personen fördern.
 
 4. Kapitel: Rechtspflege
-Art. 2710
+Art. 2712
 
 Beschwerdeverfahren
 
@@ -697,15 +704,15 @@ Art. 29
 
 Behördenbeschwerde
 
-1 Das Bundesamt für Umwelt11 ist berechtigt, gegen Verfügungen von kantonalen
+1 Das Bundesamt für Umwelt13 ist berechtigt, gegen Verfügungen von kantonalen
 
 Behörden in Anwendung dieses Gesetzes und seiner Ausführungserlasse die
 Rechtsmittel des kantonalen und eidgenössischen Rechts zu ergreifen.
 2 Die gleiche Berechtigung steht auch Kantonen zu, soweit Beeinträchtigungen aus
 
 Nachbarkantonen auf ihr Gebiet strittig sind.
-10
-11
+12
+13
 
 10
 
@@ -735,7 +742,7 @@ veränderte Organismen wegen der Veränderung des genetischen Materials entsteht
 haftet ausschliesslich die bewilligungspflichtige Person, wenn die Organismen:
 a.
 
-in land- oder waldwirtschaftlichen Produktionsmitteln12 enthalten sind; oder
+in land- oder waldwirtschaftlichen Produktionsmitteln14 enthalten sind; oder
 
 b.
 
@@ -787,7 +794,7 @@ der Weitergabe des veränderten Erbmaterials der Organismen.
 
 Gewalt oder durch grobes Verschulden des Geschädigten oder eines Dritten verursacht worden ist.
 
-12
+14
 
 Ausdruck gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3233; BBl 2009 5435). Diese Änd. wurde im ganzen Erlass berücksichtigt.
@@ -798,7 +805,7 @@ Ausdruck gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010
 
 Schutz des ökologischen Gleichgewichts
 
-9 Die Artikel 42–47 und 49–53 des Obligationenrechts13 sind anwendbar.
+9 Die Artikel 42–47 und 49–53 des Obligationenrechts15 sind anwendbar.
 10 Bund, Kantone und Gemeinden haften ebenfalls nach den Absätzen 1–9.
 
 Art. 31
@@ -853,7 +860,7 @@ Sicherstellung
 
 Der Bundesrat kann zum Schutz von Geschädigten:
 
-13
+15
 
 12
 
@@ -881,11 +888,11 @@ d.
 vorsehen, dass die Sicherstellung erst 60 Tage nach Eingang der Meldung
 aussetzt oder aufhört.
 
-6. Kapitel: Strafbestimmungen14
+6. Kapitel: Strafbestimmungen16
 Art. 35
 1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätz-
 
-lich:15
+lich:17
 a.
 
 mit gentechnisch veränderten Organismen so umgeht, dass die Grundsätze
@@ -901,7 +908,7 @@ c.
 gentechnisch veränderte Organismen ohne Bewilligung im Versuch freisetzt
 oder in Verkehr bringt (Art. 11 Abs. 1 und 12 Abs. 1);
 
-d.16 gentechnisch veränderte Organismen in Verkehr bringt, ohne die Abnehmerin oder den Abnehmer entsprechend zu informieren und anzuweisen
+d.18 gentechnisch veränderte Organismen in Verkehr bringt, ohne die Abnehmerin oder den Abnehmer entsprechend zu informieren und anzuweisen
 (Art. 15 Abs. 1);
 e.
 
@@ -912,13 +919,13 @@ f.
 Bestimmungen über die Trennung des Warenflusses und über Vorkehrungen
 zur Vermeidung von Verunreinigungen verletzt (Art. 16);
 
-g.17 gentechnisch veränderte Organismen in Verkehr bringt, ohne sie für die Abnehmerin oder den Abnehmer als solche zu kennzeichnen (Art. 17 Abs. 1);
+g.19 gentechnisch veränderte Organismen in Verkehr bringt, ohne sie für die Abnehmerin oder den Abnehmer als solche zu kennzeichnen (Art. 17 Abs. 1);
 
-14
-
-15
 16
+
 17
+18
+19
 
 h.
 
@@ -949,10 +956,10 @@ Schutz des ökologischen Gleichgewichts
 
 besondere Vorschriften über den Umgang mit gentechnisch veränderten Organismen (Art. 19) verletzt.
 
-2 …18
+2 …20
 3 Handelt die Täterin oder der Täter fahrlässig, so ist die Strafe Geldstrafe bis zu
 
-180 Tagessätzen.19
+180 Tagessätzen.21
 
 7. Kapitel: Schlussbestimmungen
 Art. 36
@@ -966,7 +973,7 @@ Art. 37
 
 Resistenzgene gegen in der Human- und Veterinärmedizin eingesetzte Antibiotika
 dürfen in Freisetzungsversuchen noch bis 31. Dezember 2008 verwendet werden.
-Art. 37a20
+Art. 37a22
 
 Übergangsfrist für das Inverkehrbringen gentechnisch veränderter
 Organismen
@@ -981,17 +988,17 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 200421
-Anhang Ziff. 4 Art. 54 Abs. 2 zweiter Satz: 1. August 200522
-Anhang Ziff. 3 Art. 7a, 7c und 29 Ziff. 1 Bst. abis und aquater: 2. Mai 200623
+Datum des Inkrafttretens: 1. Januar 200423
+Anhang Ziff. 4 Art. 54 Abs. 2 zweiter Satz: 1. August 200524
+Anhang Ziff. 3 Art. 7a, 7c und 29 Ziff. 1 Bst. abis und aquater: 2. Mai 200625
 die anderen Art. des Anhangs Ziff. 3: zu einem späteren Zeitpunkt
-18
-19
 20
-
 21
 22
+
 23
+24
+25
 
 14
 
@@ -1013,9 +1020,9 @@ Anhang
 (Art. 36)
 
 Änderung bisherigen Rechts
-…24
+…26
 
-24
+26
 
 Die Änderungen können unter AS 2003 4803 konsultiert werden.
 

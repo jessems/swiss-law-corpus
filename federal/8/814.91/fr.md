@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/705"
 title: "Loi fédérale du 21 mars 2003 sur l'application du génie génétique au domaine non humain (Loi sur le génie génétique, LGG)"
 short: "LGG"
 lang: "fr"
-version: "2013-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20131101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-705-20131101-fr-pdf-a.pdf"
+version: "2014-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20140601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-705-20140601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ au domaine non humain
 814.91
 
 (Loi sur le génie génétique, LGG)
-du 21 mars 2003 (Etat le 1er novembre 2013)
+du 21 mars 2003 (Etat le 1er juin 2014)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 74, al. 1, 118, al. 2, let. a, et 120, al. 2, de la Constitution1,
@@ -155,7 +155,7 @@ pour examen ainsi que l’importation; n’est pas considérée comme une mise e
 
 2
 
-Loi sur le génie génétique
+Génie génétique. LF
 
 814.91
 
@@ -311,11 +311,11 @@ vétérinaire.
 
 4
 
-Loi sur le génie génétique
+814.91
+
+Génie génétique. LF
 
 Art. 10
-
-814.91
 
 Activités en milieu confiné
 
@@ -449,7 +449,7 @@ Nouvelle expression selon le ch. I de la LF du 19 mars 2010, en vigueur depuis l
 1er août 2010 (RO 2010 3233; FF 2009 4887). Il a été tenu compte de cette modification
 dans tout le présent texte.
 
-Loi sur le génie génétique
+Génie génétique. LF
 
 Art. 16
 
@@ -499,16 +499,20 @@ Art. 18
 
 Accès du public aux dossiers et information
 
-1 Toute personne qui en fait la demande à l’autorité d’exécution compétente a accès
+1 L’accès aux informations contenues dans les documents officiels relatifs à l’utili-
 
-aux informations obtenues lors de l’exécution de la présente loi, d’autres lois fédérales ou d’accords internationaux, et qui concernent l’utilisation d’organismes génétiquement modifiés ou de produits qui en sont issus. Elle ne peut pas faire valoir ce
-droit si des intérêts privés ou publics prépondérants s’y opposent.
+sation d’organismes génétiquement modifiés ou de produits qui en sont issus est régi
+par l’art. 10g de la loi fédérale du 7 octobre 1983 sur la protection de l’environnement10.11
 2 Après avoir consulté les personnes concernées, les autorités peuvent publier les
 
 informations acquises lors de l’exécution de la présente loi (art. 24, al. 1) ainsi que
 les résultats de relevés et de contrôles, s’ils sont d’intérêt général. Elles peuvent
-communiquer ces informations à une autorité étrangère ou à une organisation internationale dans la mesure où une loi fédérale ou un accord international le prévoit. Le
-secret de fabrication et le secret d’affaires sont protégés.
+communiquer ces informations à une autorité étrangère ou à une organisation inter10
+11
+
+RS 814.01
+Nouvelle teneur selon l’art. 2 ch. 3 de l’AF du 27 sept. 2013 (Conv. d’Aarhus), en vigueur
+depuis le 1er juin 2014 (RO 2014 1021; FF 2012 4027).
 
 7
 
@@ -516,6 +520,8 @@ secret de fabrication et le secret d’affaires sont protégés.
 
 Protection de l’équilibre écologique
 
+nationale dans la mesure où une loi fédérale ou un accord international le prévoit. Le
+secret de fabrication et le secret d’affaires sont protégés.
 Art. 19
 
 Autres prescriptions du Conseil fédéral
@@ -584,14 +590,13 @@ Coordination de l’exécution
 
 quement modifiés en vertu d’une autre loi fédérale ou d’une convention internationale est également chargée d’assurer dans ce cadre l’exécution de la présente loi.
 Les autorités fédérales prennent leurs décisions avec l’accord des autres services
-fédéraux concernés et, quand le droit fédéral le prévoit, après avoir consulté les cantons concernés.
-
 8
 
-Loi sur le génie génétique
+Génie génétique. LF
 
 814.91
 
+fédéraux concernés et, quand le droit fédéral le prévoit, après avoir consulté les cantons concernés.
 2 Si l’utilisation d’organismes génétiquement modifiés est soumise non seulement à
 
 une procédure fédérale de notification ou d’autorisation, mais aussi à une procédure
@@ -698,7 +703,7 @@ Chapitre 4
 
 Voies de droit
 
-Art. 2710
+Art. 2712
 
 Procédure de recours
 
@@ -706,14 +711,14 @@ Procédure de recours
 
 fédérale.
 
-10
+12
 
 10
 
 Nouvelle teneur selon le ch. 93 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 
-Loi sur le génie génétique
+Génie génétique. LF
 
 Art. 28
 
@@ -732,7 +737,7 @@ Art. 29
 
 Droit de recours des autorités
 
-1 L’Office fédéral de l’environnement11 est habilité à user des moyens de recours
+1 L’Office fédéral de l’environnement13 est habilité à user des moyens de recours
 
 prévus par le droit cantonal et le droit fédéral contre les décisions prises par les
 autorités cantonales en application de la présente loi et de ses actes d’exécution.
@@ -759,8 +764,8 @@ exploitants agricoles ou forestiers ou aux consommateurs des produits de ces
 exploitants un dommage dû à la modification du matériel génétique de ces organismes, le titulaire de l’autorisation est seul à répondre du dommage si ces organismes:
 a.
 
-sont contenus dans des moyens de production12 de l’agriculture ou de
-l’économie forestière13;
+sont contenus dans des moyens de production14 de l’agriculture ou de
+l’économie forestière15;
 
 b.
 
@@ -770,14 +775,11 @@ sont issus de ces moyens de production.
 
 organismes de manière inadéquate ou ayant contribué de toute autre manière à la
 réalisation ou à l’aggravation du dommage est réservée.
-4 Si le dommage est causé par la mise en circulation autorisée de tout autre orga-
-
-nisme génétiquement modifié et qu’il est dû à la modification du matériel génétique
-de cet organisme, le titulaire de l’autorisation en répond, pour autant que
-11
-12
 
 13
+14
+
+15
 
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
@@ -793,6 +795,10 @@ Nouvelle expression selon le ch. I de la LF du 19 mars 2010, en vigueur depuis l
 
 Protection de l’équilibre écologique
 
+4 Si le dommage est causé par la mise en circulation autorisée de tout autre orga-
+
+nisme génétiquement modifié et qu’il est dû à la modification du matériel génétique
+de cet organisme, le titulaire de l’autorisation en répond, pour autant que
 l’organisme soit défectueux. Il répond également des défauts que l’état des connaissances scientifiques et de la technique n’a pas permis de détecter au moment de la
 mise en circulation de l’organisme concerné.
 5 Un organisme génétiquement modifié est considéré comme défectueux lorsqu’il
@@ -831,7 +837,7 @@ au transfert du matériel génétique modifié de ces organismes.
 8 Celui qui apporte la preuve que le dommage est dû à la force majeure ou à une
 
 faute grave du lésé ou d’un tiers est déchargé de sa responsabilité.
-9 Les art. 42 à 47 et 49 à 53 du code des obligations14 sont applicables.
+9 Les art. 42 à 47 et 49 à 53 du code des obligations16 sont applicables.
 10 La Confédération, les cantons et les communes sont également responsables aux
 termes des al. 1 à 9.
 
@@ -856,9 +862,15 @@ Prescription
 
 jour où le lésé a eu connaissance du dommage et de l’identité de la personne légalement responsable, mais au plus par 30 ans à compter du jour où:
 
-14
+16
 
 12
+
+RS 220
+
+Génie génétique. LF
+
+814.91
 
 a.
 
@@ -868,12 +880,6 @@ l’entreprise ou l’installation ou
 b.
 
 les organismes génétiquement modifiés ont été mis en circulation.
-
-RS 220
-
-Loi sur le génie génétique
-
-814.91
 
 2 L’action récursoire se prescrit également selon l’al. 1. Le délai de trois ans court à
 
@@ -914,16 +920,16 @@ réception de la notification.
 
 Chapitre 6
 
-Dispositions pénales15
+Dispositions pénales17
 
 Art. 35
 1 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécu-
 
-niaire celui qui, intentionnellement: 16
+niaire celui qui, intentionnellement: 18
 
-15
+17
 
-16
+18
 
 a.
 
@@ -933,10 +939,6 @@ b.
 
 utilise des organismes génétiquement modifiés sans prendre toutes les mesures de confinement nécessaires ou exerce une activité en milieu confiné sans
 l’avoir notifiée ou sans être titulaire d’une autorisation (art. 10);
-
-c.
-
-sans autorisation, dissémine à titre expérimental des organismes génétiquement modifiés dans l’environnement ou met de tels organismes en circulation (art. 11, al. 1, et 12, al. 1);
 
 A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
 selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
@@ -949,6 +951,10 @@ Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
 814.91
 
 Protection de l’équilibre écologique
+
+c.
+
+sans autorisation, dissémine à titre expérimental des organismes génétiquement modifiés dans l’environnement ou met de tels organismes en circulation (art. 11, al. 1, et 12, al. 1);
 
 d.
 
@@ -985,10 +991,10 @@ j.
 contrevient à des prescriptions spécifiques concernant l’utilisation
 d’organismes génétiquement modifiés (art. 19).
 
-2 … 17
+2 … 19
 3 Si l’auteur de l’infraction agit par négligence, la peine est une peine pécuniaire de
 
-180 jours-amende au plus. 18
+180 jours-amende au plus. 20
 
 Chapitre 7
 
@@ -1008,8 +1014,8 @@ L’utilisation, dans le cadre de disséminations expérimentales, de gènes qui
 une résistance aux antibiotiques utilisés en médecine humaine ou vétérinaire est
 autorisée jusqu’au 31 décembre 2008.
 
-17
-18
+19
+20
 
 14
 
@@ -1018,9 +1024,9 @@ FF 2009 4887).
 Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
 1er août 2010 (RO 2010 3233; FF 2009 4887).
 
-Loi sur le génie génétique
+Génie génétique. LF
 
-Art. 37a19
+Art. 37a21
 
 814.91
 
@@ -1038,16 +1044,16 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200420
-Annexe ch. 4, art. 54 al. 2, 2e phrase: 1er août 200521
-Annexe ch. 3, art. 7a, 7c et 29, ch. 1, let. abis et aquater: 2 mai 200622
+Date de l’entrée en vigueur: 1er janvier 200422
+Annexe ch. 4, art. 54 al. 2, 2e phrase: 1er août 200523
+Annexe ch. 3, art. 7a, 7c et 29, ch. 1, let. abis et aquater: 2 mai 200624
 les autres art.: ultérieurement
 
-19
-
-20
 21
+
 22
+23
+24
 
 Introduit par le ch. I de la LF du 19 mars 2010 (RO 2010 3233; FF 2009 4887). Nouvelle
 teneur selon le ch. 7 de l’annexe à la LF du 22 mars 2013, en vigueur depuis le
@@ -1066,10 +1072,9 @@ Annexe
 (art. 36)
 
 Modification du droit en vigueur
-Les lois mentionnées ci-après sont modifiées comme suit:
-…23
+…25
 
-23
+25
 
 16
 
