@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2014-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20140501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20140501-fr-pdf-a.pdf"
+version: "2014-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20140601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20140601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er mai 2014)
+du 4 avril 2007 (Etat le 1er juin 2014)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -142,7 +142,7 @@ Nouvelle teneur selon le ch. 2 de l’annexe 7 à l’O du 26 oct. 2011 sur les 
 agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
 RS 916.01
 
-Allégements douaniers. O
+O sur les allégements douaniers
 
 631.012
 
@@ -281,7 +281,7 @@ montant versé à tort.
 
 4
 
-Allégements douaniers. O
+O sur les allégements douaniers
 
 631.012
 
@@ -435,7 +435,7 @@ c.
 
 les documents de vente et de livraison.
 
-Allégements douaniers. O
+O sur les allégements douaniers
 
 631.012
 
@@ -580,7 +580,7 @@ l’entreprise.
 
 8
 
-Allégements douaniers. O
+O sur les allégements douaniers
 
 Section 2
 
@@ -694,7 +694,7 @@ La présente ordonnance entre en vigueur le 1er mai 2007.
 
 631.012
 
-Allégements douaniers. O
+O sur les allégements douaniers
 
 Annexe 114
 (art. 3)
@@ -773,8 +773,8 @@ du 26 sept. 2012 (RO 2012 5419), du 28 nov. 2012 (RO 2012 6799), du DFF du
 30 juil. 2013 (RO 2013 2471), du 27 août 2013 (RO 2013 3801), du DFF du 11 sept. 2013
 (RO 2013 3169), de la DGD du 27 sept. 2013 (RO 2013 3259), du 28 oct. 2013
 (RO 2013 3547), du 21 nov. 2013 (RO 2013 4127), du 24 déc. 2013 (RO 2014 65), du
-28 janv. 2014 (RO 2014 367), du 26 fév. 2014 (RO 2014 563) et du 23 avril 2014, en
-vigueur depuis le 1er mai 2014 (RO 2014 985).
+28 janv. 2014 (RO 2014 367), du 26 fév. 2014 (RO 2014 563), du 23 avril 2014
+(RO 2014 985) et du 23 mai 2014, en vigueur depuis le 1er juin 2014 (RO 2014 1331).
 RS 632.10 annexe
 
 11
@@ -803,14 +803,10 @@ Abats comestibles des animaux des
 
 0206.
 
-30 91
-49 91
-
 Couennes de porc, fraîches,
-réfrigérées ou congelées
-
+30 91 réfrigérées ou congelées
+49 91
 0207.
-
 Viandes et abats comestibles des
 14 99 volailles du no 0105, congelés
 27 99
@@ -821,8 +817,8 @@ Viandes et abats comestibles des
 0208.
 
 Viandes et abats comestibles de
-10 00 lapins
-90 10 ou de lièvres ou de gibier, congelés
+10 00 lapins ou de lièvres ou de gibier,
+90 10 congelés
 
 0301.
 
@@ -851,8 +847,8 @@ Taux du droit
 Fr. par 100 kg
 brut
 
-pour la fabrication
-de viande séchée
+pour la fabrication de
+viande séchée
 pour la fabrication de
 fourrages pour animaux
 autres que de rente
@@ -923,7 +919,7 @@ d’engraissement
 
 631.012
 
-Allégements douaniers. O
+O sur les allégements douaniers
 
 No du tarif
 
@@ -1162,7 +1158,7 @@ exempt
 
 631.012
 
-Allégements douaniers. O
+O sur les allégements douaniers
 
 No du tarif
 
@@ -1362,6 +1358,9 @@ pour l’affouragement
 1008.
 
 1102.
+1102.
+1102.
+1103.
 
 40 29
 
@@ -1372,6 +1371,9 @@ pour l’affouragement
 90 27
 
 20 10
+90 51
+
+90 61
 
 Quinoa (Chenopodium quinoa)
 
@@ -1380,13 +1382,7 @@ Triticale
 Autres céréales
 
 Farine de maïs
-
-1102. 90 51 Farine de riz
-1102.
-1103.
-
-90 61
-
+Farine de riz
 Farines d’autres céréales
 
 Gruaux, semoules et agglomérés sous
@@ -1422,13 +1418,13 @@ Taux du droit
 Fr. par 100 kg
 brut
 
-3.50
+5.––
 
-3.50
+5.––
 
-3.50
+5.––
 
-3.50
+5.––
 
 20.—
 20.—
@@ -1460,7 +1456,7 @@ pour usages techniques
 
 631.012
 
-Allégements douaniers. O
+O sur les allégements douaniers
 
 No du tarif
 
@@ -1675,7 +1671,7 @@ humaine sans résidus
 pour l’affouragement
 
 10.—
-8.40
+10.80
 
 10.—
 10.—
@@ -1689,7 +1685,7 @@ pour l’affouragement
 
 631.012
 
-Allégements douaniers. O
+O sur les allégements douaniers
 
 No du tarif
 
@@ -1945,7 +1941,7 @@ brut
 
 631.012
 
-Allégements douaniers. O
+O sur les allégements douaniers
 
 No du tarif
 
@@ -2122,7 +2118,7 @@ décoloration, désodorisation.)
 
 631.012
 
-Allégements douaniers. O
+O sur les allégements douaniers
 
 No du tarif
 
@@ -2310,7 +2306,7 @@ alimentaire
 
 631.012
 
-Allégements douaniers. O
+O sur les allégements douaniers
 
 No du tarif
 
@@ -2496,7 +2492,7 @@ décoloration, désodorisation.)
 
 631.012
 
-Allégements douaniers. O
+O sur les allégements douaniers
 
 No du tarif
 
@@ -2673,7 +2669,7 @@ brut
 
 631.012
 
-Allégements douaniers. O
+O sur les allégements douaniers
 
 No du tarif
 
@@ -2859,7 +2855,7 @@ décoloration, désodorisation.)
 
 631.012
 
-Allégements douaniers. O
+O sur les allégements douaniers
 
 No du tarif
 
@@ -2963,7 +2959,7 @@ leurs esters et d’acide
 gluconique
 
 ––.10
-1.70
+exempt
 
 31
 
@@ -3044,11 +3040,11 @@ brut
 
 pour le raffinage
 
-7.10
+2.60
 
 pour usages techniques
 
-3.—
+2.40
 
 utilisé comme substance nutritive pour les
 bactéries lors de la
@@ -3058,7 +3054,7 @@ pour la fabrication de
 corn flakes et produits
 similaires
 
-––.40
+––.30
 
 pour la mise en œuvre
 industrielle
@@ -3099,7 +3095,7 @@ exempt
 
 631.012
 
-Allégements douaniers. O
+O sur les allégements douaniers
 
 No du tarif
 
@@ -3396,7 +3392,7 @@ exempt
 
 631.012
 
-Allégements douaniers. O
+O sur les allégements douaniers
 
 No du tarif
 
@@ -3651,7 +3647,7 @@ exempt
 
 631.012
 
-Allégements douaniers. O
+O sur les allégements douaniers
 
 No du tarif
 
@@ -3915,7 +3911,7 @@ rubans et sangles
 
 631.012
 
-Allégements douaniers. O
+O sur les allégements douaniers
 
 No du tarif
 
@@ -4155,7 +4151,7 @@ broderie industrielle
 
 631.012
 
-Allégements douaniers. O
+O sur les allégements douaniers
 
 No du tarif
 
@@ -4308,6 +4304,9 @@ linge de lit du numéro
 du tarif 6302
 pour utilisation dans les
 hôpitaux et cliniques
+
+––.10
+
 pour utilisation dans les
 hôpitaux et cliniques
 
@@ -4396,8 +4395,6 @@ Platine, sous formes brutes ou en
 
 Palladium
 
-––.10
-
 40.––
 
 27.—
@@ -4408,7 +4405,7 @@ Palladium
 
 631.012
 
-Allégements douaniers. O
+O sur les allégements douaniers
 
 No du tarif
 
