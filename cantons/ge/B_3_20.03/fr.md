@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 3 20.03"
 title: "Règlement relatif à la signature des actes authentiques et autres actes concernant le domaine immobilier"
 lang: "fr"
-version: "2014-03-12"
-source: "https://www.lexfind.ch/tolv/174843/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/174844/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31363"
 format: "pdf"
 ---
@@ -62,7 +62,7 @@ et permanents sur les immeubles appartenant à l'Etat de Genève.
 a) le conseiller d’Etat chargé du département des finances;
 b) dans les limites des compétences financières qui leur sont attribuées :
 1° le secrétaire général ou des secrétaires généraux adjoints du département des finances,
-2° le directeur général de l'office des bâtiments ou un directeur de cet office.
+2° le directeur général de l'office des bâtiments ou un autre membre de la direction. (8)
 Art. 4 (7) Actes authentiques relevant de la législation sur le logement
 Sont délégués pour, au nom de l'Etat de Genève, signer les actes authentiques de constitution, modification, novation et radiation de cédules hypothécaires garantissant les prêts de
 l'Etat de Genève consentis en application de la législation cantonale sur le logement et les actes authentiques modifiant l'état foncier d'immeubles grevés de restrictions de droit public
@@ -117,6 +117,10 @@ Entrée en vigueur
 06.11.2013
 12.03.2014
 
+28.05.2014
+
+01.06.2014
+
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4)
 2. n.t. : 1/1, 2/1j, 2/2, 3/2
@@ -127,3 +131,4 @@ Modifications :
 7. n. : (d. : 3-8 >> 4-9) 3;
 n.t. : 1, 2 (note), 2/2b, 4/b 2°, 4/b 3°, 5;
 a. : 2/1j
+8. n.t. : 3/2b 2°
