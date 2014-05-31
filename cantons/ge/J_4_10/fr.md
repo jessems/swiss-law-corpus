@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 10"
 title: "Loi d'application de la loi fédérale sur l'aide aux victimes d'infractions"
 lang: "fr"
-version: "2011-05-01"
-source: "https://www.lexfind.ch/tolv/179950/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/179951/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31885"
 format: "pdf"
 ---
@@ -71,9 +71,9 @@ Art. 12 Financement du centre de consultation et des prestations d'aide
 1 Les frais de fonctionnement du centre de consultation sont financés moyennant une subvention cantonale annuelle inscrite au budget de l'Etat. Cette subvention est une indemnité
 financière régie par la loi sur les indemnités et les aides financières, du 15 décembre 2005.
 2 Les prestations versées à titre d'aide sur la base de la présente loi sont supportées par l'Etat.
-3 Les lois suivantes s'appliquent :
-a) la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993;
-b) la loi sur la surveillance de la gestion administrative et financière et l'évaluation des politiques publiques, du 19 janvier 1995.
+3 Les lois suivantes s’appliquent :
+a) la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013;
+b) la loi sur la surveillance de l’Etat, du 13 mars 2014. (1)
 Art. 13 Facturation intercantonale
 Le Conseil d'Etat désigne par règlement l'organisme chargé, en l'absence de réglementation intercantonale, de la facturation intercantonale pour les prestations accordées par le centre
 de consultation à des personnes domiciliées dans un autre canton.
@@ -122,10 +122,17 @@ J 4 10
 
 L d’application de la loi fédérale sur l’aide aux victimes d’infractions
 
-Modification : néant
-
 Date d'adoption
-11.02.2011
 
 Entrée en vigueur
+
+11.02.2011
+
 01.05.2011
+
+13.03.2014
+
+01.06.2014
+
+Modification :
+1. n.t. : 12/3
