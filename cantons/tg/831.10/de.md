@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "831.10"
 title: "Verordnung des Regierungsrates zum Einführungsgesetz über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/831.10/versions/881/show_as_json"
+version: "2014-06-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/831.10/versions/2393/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17420"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung des Regierungsrates zum Einführungsgesetz über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung
 
-vom 03.12.2013 (Stand 01.01.2014)
+vom 03.12.2013 (Stand 01.06.2014)
 
 ###### § 1 Zuständiges Departement
 
-<sup>1</sup> Das Departement für Inneres und Volkswirtschaft ist zuständiges Departement.
+<sup>1</sup> Das Departement für Finanzen und Soziales ist zuständiges Departement. \*
 
 ###### § 2 Aufgaben der Chefin oder des Chefs des Sozialversicherungszentrums Thurgau
 
@@ -52,7 +52,7 @@ vom 03.12.2013 (Stand 01.01.2014)
 
 ###### § 5 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung und das Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung vom 12. Juni 2013 treten auf den 1. Januar 2014 in Kraft.
+<sup>1</sup> Diese Verordnung und das Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung vom 12. Juni 2013 treten auf den 1. Januar 2014 in Kraft[^1].
 
 49/2013
 
@@ -61,3 +61,6 @@ vom 03.12.2013 (Stand 01.01.2014)
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 03.12.2013 | 01.01.2014 | Erstfassung | 49/2013 |
+| § 1 Abs. 1 | 29.04.2014 | 01.06.2014 | geändert | 19/2014 |
+
+[^1]: Vom Bund genehmigt am 23. Januar 2014.
