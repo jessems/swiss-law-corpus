@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 20.01"
 title: "Règlement d’application de la loi sur la gestion des déchets"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/173856/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/173857/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31278"
 format: "pdf"
 ---
@@ -284,7 +284,7 @@ Art. 40(24) Requête en autorisation d’exploiter
 support informatique).
 2 La requête en autorisation d'exploiter contient les documents suivants :
 a) le plan de situation de l'installation;
-b) l'extrait du plan du registre foncier authentifié par son numéro d'enregistrement dans le journal de l’office du registre foncier et de la mensuration officielle (29) ou certifié
+b) l'extrait du plan du registre foncier authentifié par son numéro d'enregistrement dans le journal de l’office du registre foncier et de la mensuration officielle (30) ou certifié
 conforme par un ingénieur géomètre officiel. Dans ce plan doivent être précisés notamment l'aire de l'installation, les limites de propriété, l'aménagement des accès, le sens de
 circulation prévu, les emplacements de stationnement, les raccordements à la voie publique, les raccords aux canalisations d'évacuation des eaux, les bâtiments et les
 constructions existantes;
@@ -478,14 +478,8 @@ a) les renseignements donnés oralement pour autant que la prestation du service
 b) la consultation de documents du service.
 Art. 61(17) Projets pilotes
 La délivrance d'une autorisation d'un projet pilote donne lieu à la perception d'un émolument facturé selon le tarif horaire.
-Art. 62(17) Photocopies
-1 L'émolument dû au titre de la production de photocopies est de:
-a) par page de la première à la dixième page 2 F
-b) par page dès la onzième page
-
-1F
-
-2 Le temps consacré par le service à la recherche d'informations et à la photocopie est facturé à part lorsqu'il excède une heure selon le tarif fixé à l'article 55, lettre d.
+Art. 62(29) Reproduction de documents
+Les émoluments dus au titre de la reproduction de documents sont régis par le règlement sur les émoluments de l'administration cantonale, du 15 septembre 1975.
 
 Titre VIII Dispositions finales et transitoires(17)
 Art. 63(17) Dispositions transitoires
@@ -514,15 +508,27 @@ Déchets urbains communaux
 Déchets urbains issus de collectes communales : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés
 directement dans les fosses de stockage »
 
+278
+
+0
+
 2
 
 Déchets urbains encombrants, issus de collectes communales : « déchets dont l'une des dimensions est supérieure à 60 cm, ou l'une des particularités
 nécessite un broyage préalable avant leur déversement dans les fosses de stockage »
 
+330
+
+0
+
 3
 
 Déchets de voirie, soit les balayures, les déchets de marchés et du nettoyage des rues, les bennes des centres funéraires : « déchets dont la plus
 grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les fosses de stockage »
+
+278
+
+0
 
 4
 
@@ -530,23 +536,7 @@ Déchets de voirie encombrants, soit les balayures, les déchets de marchés et 
 l'une des dimensions est supérieure à 60 cm, ou l'une des particularités nécessite un broyage préalable avant leur déversement dans les fosses de
 stockage »
 
-278
-
-0
-
 330
-
-0
-
-278
-
-0
-
-330
-
-0
-
-278
 
 0
 
@@ -555,6 +545,10 @@ Déchets agricoles
 
 Déchets non compostables des entreprises agricoles : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés
 directement dans les fosses de stockage »
+
+278
+
+0
 
 6
 
@@ -566,18 +560,6 @@ particularités nécessite un broyage préalable avant leur déversement dans le
 0
 
 278
-
-0
-
-338
-
-0
-
-430
-
-0
-
-441
 
 0
 
@@ -601,8 +583,20 @@ avant leur déversement dans les fosses de stockage »
 Déchets industriels confidentiels, c'est-à-dire les déchets devant être soit broyés dans l'installation prévue à cet effet avant d'être incinérés, soit introduits
 directement dans les fours : « déchets qui, du fait de leur caractère spécial, ne peuvent pas être déchargés dans les fosses de stockage ou dans les
 barges »
-Autres déchets industriels
 
+338
+
+0
+
+430
+
+0
+
+441
+
+0
+
+Autres déchets industriels
 13
 
 Garnitures de voitures, soit notamment les sièges, les tapis et les garnitures intérieures
@@ -698,6 +692,14 @@ préalable avant leur déversement dans les fosses de stockage et dont la qualit
 
 0
 
+278
+
+0
+
+430
+
+0
+
 41
 
 Déchets de chantier
@@ -706,21 +708,13 @@ Déchets de chantier
 Déchets de chantier, soit les déchets combustibles et non recyclables, tels que les déchets de matière plastique, de bois et de cartons et papiers souillés
 mélangés : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les fosses de stockage »
 
-278
-
-0
-
 43
 
 Déchets de chantier encombrants, soit les déchets combustibles et non recyclables, tels que les déchets de matière plastique, de bois et de cartons et
 papiers souillés mélangés : « déchets dont l'une des dimensions est supérieure à 60 cm ou l'une des particularités nécessite un broyage préalable avant
 leur déversement dans les fosses de stockage »
-
-430
-
-0
-
 Plantes-hôtes d'organismes particulièrement nuisibles, dits de quarantaine, ou terres ou substrats contenant de tels plantes ou organismes
+
 50
 
 Déchets issus de travaux sur des platanes (taille, élagage, abattage, dessouchage)
@@ -832,7 +826,6 @@ Taxes de traitement
 diminuée par l'usine des Cheneviers de 80% au maximum pour le code 30 et de 20% au maximum pour les codes 40 et 41, en fonction de critères de qualité et/ou de quantité de
 déchets livrés. L'usine des Cheneviers informe préalablement le département des rabais accordés.
 4 La taxe de traitement des déchets issus du refus de traitement final des installations cantonales de traitement des déchets organiques (code 19) peut être diminuée par l'usine des
-
 Cheneviers de 20% au maximum, en fonction de critères de qualité et/ou de quantité de déchets livrés. L'usine des Cheneviers informe préalablement le département des rabais
 accordés.
 5 La taxe de traitement des déchets composés de restes d'aliments provenant des services de restauration à bord au sens de l'ordonnance fédérale concernant l'élimination des sousproduits animaux, du 25 mai 2011 (code 10A), est majorée de 40 F lors de livraisons effectuées en dehors des heures d'ouverture de l'usine des Cheneviers.
@@ -930,11 +923,13 @@ vigueur
 07.11.2012
 12.12.2012
 26.06.2013
+04.12.2013
 15.05.2014
 
 14.11.2012
 01.01.2013
 01.01.2014
+01.06.2014
 15.05.2014
 
 Modifications et commentaires :
@@ -993,4 +988,5 @@ le 30.01.2013)
 26. n.t. : Remplacement de « service de protection de l’air » par « service de l’air, du bruit et des rayonnements non ionisants » : 15B/3
 27. n.t. : 53, annexe
 28. n.t. : annexe
-29. n.t. : rectification selon 7C/1, B 2 05 (40/2b)
+29. n.t. : 62
+30. n.t. : rectification selon 7C/1, B 2 05 (40/2b)
