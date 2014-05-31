@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.103"
 title: "Verordnung über das Polizei-Informationssystem POLIS"
 lang: "de"
-version: "2013-03-01"
-source: "https://zh.odat.ch/cc/551.103-080.html"
+version: "2014-06-01"
+source: "https://zh.odat.ch/cc/551.103-085.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21770"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,15 +16,15 @@ Verordnung über das Polizei-Informationssystem POLIS (POLIS-Verordnung)
 
 Der Regierungsrat,
 
-gestützt auf § 35 Abs. 1 lit. c des Polizeiorganisationsgesetzes (POG) vom 29. November 2004[^2],
+gestützt auf § 60 Abs. 1 lit. b und c des Polizeigesetzes (PolG) vom 23. April 2007[^2][^3]
 
 beschliesst:
 
 # I. Allgemeine Bestimmungen
 
-###### § 1 Gegenstand
+###### § 1[^3] Gegenstand
 
-Diese Verordnung regelt den Betrieb und die Benützung des Datenbearbeitungs- und Informationssystems POLIS der Kantonspolizei und der Stadtpolizeien Zürich und Winterthur.
+Diese Verordnung regelt den Betrieb und die Benützung des Datenbearbeitungs- und Informationssystems POLIS.
 
 ###### § 2 Betreiber
 
@@ -32,23 +32,21 @@ Betreiber von POLIS sind die Kantonspolizei und die Stadtpolizeien Zürich und W
 
 ###### § 3 Weitere beteiligte Polizeien
 
-<sup>1</sup> Die Betreiber gewähren auf Gesuch weiteren kommunalen Polizeien den Zugriff auf POLIS, soweit dies zur Erfüllung der polizeilichen Aufgaben notwendig ist, insbesondere bei Übernahme kriminalpolizeilicher Aufgaben gemäss § 20 des Polizeiorganisationsgesetzes[^2]. Das Gesuch ist bei der Kantonspolizei einzureichen.
+<sup>1</sup> Gesuche weiterer kommunaler Polizeien um Zugriff auf POLIS gemäss § 54 Abs. 4 PolG sind bei der Kantonspolizei einzureichen.[^3]
 
 <sup>2</sup> Für den Umgang mit den in POLIS gespeicherten Daten unterstehen die weiteren kommunalen Polizeien den gleichen Vorschriften wie die Betreiber.
 
-###### § 4 Zweck von POLIS
+###### § 4[^3] Zweck von POLIS
 
-<sup>1</sup> POLIS dient den beteiligten Polizeien bei der Erfüllung ihrer gesetzlichen Aufgaben zur Rationalisierung der Arbeitsabläufe, dem Informations- und Datenaustausch, der gemeinsamen Datenhaltung sowie statistischen Erhebungen.
+POLIS dient folgenden Zwecken:[^4]
 
-<sup>2</sup> POLIS dient folgenden Zwecken:[^3]
-
-- a. Erfüllung der Aufgaben als Strafverfolgungsbehörde gemäss StPO[^4],
+- a. Erfüllung der Aufgaben als Strafverfolgungsbehörde gemäss StPO[^5],
 - b. Erstellen von Berichten und Lagebeurteilungen,
 - c. Festhalten von ungesicherten Sachverhalten (Arbeitsregister),
 - d. Dokumentation polizeilichen Handelns,
 - e. Recherche,
 - f. Erstellen von Täterschaftsprofilen,
-- g. Datenübermittlung in Systeme des Bundes, insbesondere in RIPOL, JANUS und ISA,
+- g. Datenübermittlung in Systeme des Bundes,
 - h. Datenübermittlung in die interkantonale ViCLAS-Datenbank,
 - i. Datenaustausch mit weiteren Justiz-, Polizei- und Verwaltungsbehörden,
 - j. Datenübernahme von Polizeien, die nicht an POLIS beteiligt sind,
@@ -56,7 +54,7 @@ Betreiber von POLIS sind die Kantonspolizei und die Stadtpolizeien Zürich und W
 - l. Automatisierte Akten- und Datenverwaltung nach definierten Aufbewahrungsfristen,
 - m. Statistische Auswertungen.
 
-###### § 5 Bestandteile von POLIS
+###### § 5[^3] Bestandteile von POLIS
 
 POLIS besteht aus:
 
@@ -64,9 +62,11 @@ POLIS besteht aus:
 - b. dem Rapport,
 - c. der Personendatenbank,
 - d. der Geschäftsdatenbank,
-- e. der Recherche,
-- f. der Archiv-Datenbank,
-- g. der Hotelkontrolle.
+- e. den themenspezifischen Datenbanken,
+- f. der Recherche,
+- g. der Archiv-Datenbank,
+- h. der Gästekontrolle von Beherbergungsbetrieben (Gästekontrolle),
+- i. der Asservaten-Datenbank.
 
 # II. Inhalt einzelner Bestandteile von POLIS
 
@@ -110,7 +110,7 @@ Der Datensatz über das Geschäft (Falldatensatz) kann folgende Daten enthalten:
 - m. Arbeitsort,
 - n. Konfession,
 - o. Anzahl Kinder,
-- p. [^5] Vormundin oder Vormund bzw. Beiständin oder Beistand,
+- p. [^6] Vormundin oder Vormund bzw. Beiständin oder Beistand,
 - q. Ausweispapier,
 - r. Foto, Haarfarbe, Grösse,
 - s. Telefon/Fax/Mobiltelefon usw. (Kommunikationsmittel),
@@ -121,7 +121,26 @@ Der Datensatz über das Geschäft (Falldatensatz) kann folgende Daten enthalten:
 - x. Erfassungsdatum, Erfassungs-Sachbearbeiter,
 - y. Mutationsdatum, Mutations-Sachbearbeiter.
 
-<sup>2</sup> Für Rapporte werden Personenkategorien mit definierten Datenfeldern zur Verfügung gestellt. Für die einzelnen Personenkategorien werden die im Anhang dieser Verordnung bezeichneten Daten erfasst.
+<sup>2</sup> Für Rapporte werden Personenkategorien mit definierten Datenfeldern zur Verfügung gestellt.[^3]
+
+###### § 7a[^7] Inhalt der themenspezifischen Datenbanken
+
+Die themenspezifischen Datenbanken können Journal-, Personen- und Geschäftsdaten gemäss §§ 6 und 7 enthalten.
+
+###### § 7b[^7] Inhalt der Gästekontrolle
+
+Die Gästekontrolle kann folgende Daten enthalten:
+
+- a. Name, Vorname,
+- b. Geschlecht,
+- c. Geburtsdatum,
+- d. Nationalität,
+- e. Adresse,
+- f. Ausweispapier (bei ausländischer Staatsangehörigkeit),
+- g. Ausweisnummer (bei ausländischer Staatsangehörigkeit),
+- h. Aufenthaltsdaten,
+- i. Fahrzeugdaten,
+- j. Bemerkungen (z. B. Gruppenbuchungen).
 
 ###### § 8 Datenfelder für Rapporte
 
@@ -136,9 +155,9 @@ Für Rapporte werden Bausteine mit Datenfeldern zur Verfügung gestellt. Mit den
 
 # III. Bekanntgabe von Daten
 
-###### § 9 Ausschreibungen in RIPOL
+###### § 9[^3] Ausschreibungen in RIPOL und SIS
 
-Die in POLIS erfassten Daten können soweit erforderlich in das Fahndungssystem RIPOL übermittelt werden. Die Ausschreibungen von ungeklärten Straftaten betreffen Personen-, Sach- und Fahrzeugfahndungen. Diese werden nach Eingabe durch die ausschreibende Behörde über die Filtrierstelle der Kantonspolizei in RIPOL verbreitet.
+Die in POLIS erfassten Daten können soweit erforderlich in die Fahndungssysteme RIPOL und SIS übermittelt werden. Die Ausschreibungen von ungeklärten Straftaten betreffen Personen-, Sach- und Fahrzeugfahndungen. Diese werden nach Eingabe durch die ausschreibende Behörde über die Filtrierstelle der Kantonspolizei verbreitet.
 
 ###### § 10 Amts- und Rechtshilfe
 
@@ -173,7 +192,7 @@ Die in POLIS erfassten Daten können soweit erforderlich in das Fahndungssystem 
 <sup>3</sup> Die Akteneinsicht kann eingeschränkt oder ganz verweigert werden, wenn
 
 - a. in laufenden Verfahren der Untersuchungszweck gefährdet würde oder
-- b. [^6] eine der Voraussetzungen gemäss § 23 des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007 (IDG)[^7] gegeben ist.
+- b. [^8] eine der Voraussetzungen gemäss § 23 des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007 (IDG)[^9] gegeben ist.
 
 <sup>4</sup> Gesuche werden von derjenigen Polizei bearbeitet, die für die entsprechenden Daten verantwortlich ist. Entspricht die Polizei dem Gesuch nicht, erlässt sie einen begründeten Entscheid.
 
@@ -183,7 +202,7 @@ Die in POLIS erfassten Daten können soweit erforderlich in das Fahndungssystem 
 
 ###### § 12 Auskunftsrecht
 
-<sup>1</sup> Die Wahrnehmung des Auskunftsrechts gemäss § 20 Abs. 2 IDG[^7] erfolgt im gleichen Verfahren wie die Akteneinsicht nach § 11 dieser Verordnung. Gesuche müssen die Angaben gemäss § 11 Abs. 2 lit. a und lit. e oder lit. f enthalten.[^6]
+<sup>1</sup> Die Wahrnehmung des Auskunftsrechts gemäss § 20 Abs. 2 IDG[^9] erfolgt im gleichen Verfahren wie die Akteneinsicht nach § 11 dieser Verordnung. Gesuche müssen die Angaben gemäss § 11 Abs. 2 lit. a und lit. e oder lit. f enthalten.[^8]
 
 <sup>2</sup> Die Auskunftserteilung erfolgt kostenlos. Eine angemessene Beteiligung an den Kosten kann verlangt werden, wenn
 
@@ -196,17 +215,17 @@ Die in POLIS erfassten Daten können soweit erforderlich in das Fahndungssystem 
 
 ###### § 13 Andere Rechte
 
-<sup>1</sup> Gesuche zur Wahrnehmung von anderen Rechten, insbesondere des Berichtigungsrechts nach § 21 IDG[^7], sind schriftlich bei einer der an POLIS beteiligten Polizeien einzureichen.[^6]
+<sup>1</sup> Gesuche zur Wahrnehmung von anderen Rechten, insbesondere des Berichtigungsrechts nach § 21 IDG[^9], sind schriftlich bei einer der an POLIS beteiligten Polizeien einzureichen.[^8]
 
 <sup>2</sup> Gesuche müssen die Angaben gemäss § 11 Abs. 2 lit. a und lit. e oder lit. f enthalten sowie den Nachweis eines schützenswerten Interesses.
 
-<sup>3</sup> Insbesondere in Fällen von Freispruch, Einstellung des Strafverfahrens, Nichtanhandnahme des Strafverfahrens oder von Sistierung kann die betroffene Person unter Vorlage des entsprechenden formell rechtskräftigen Entscheides oder des Entscheides über die Sistierung eine ergänzende Eintragung in POLIS erwirken. Die Polizei nimmt die Eintragung unabhängig vom Ersuchen der betroffenen Person von Amtes wegen vor, wenn ihr entsprechende Entscheide zugestellt werden.
+<sup>3</sup> In Fällen von Freispruch, Einstellung oder Nichtanhandnahme von Strafverfahren erfolgt die Nachführung der Eintragungen in POLIS gemäss § 54 a Abs. 1 PolG von Amtes wegen. Erhält die Polizei keine Mitteilung von einem solchen Abschluss eines Strafverfahrens, kann die betroffene Person unter Vorlage des formell rechtskräftigen Entscheids die Nachführung verlangen.[^3]
 
 # V. Schutz und Sicherheit der Daten
 
 ###### § 14 Verantwortung und Aufsicht
 
-<sup>1</sup> Für die Datenhaltung und -pflege ist die Polizei verantwortlich, welche die Daten zur Erfüllung ihrer Aufgaben bearbeitet oder bearbeiten lässt. Die Hauptverantwortung im Sinne von § 5 Abs. 1 IDG[^7] und § 27 der Verordnung über die Information und den Datenschutz vom 28. Mai 2008[^8] trägt die Kantonspolizei.[^6]
+<sup>1</sup> Für die Datenhaltung und -pflege ist die Polizei verantwortlich, welche die Daten zur Erfüllung ihrer Aufgaben bearbeitet oder bearbeiten lässt.[^3]
 
 <sup>2</sup> Die an POLIS beteiligten Polizeien bestimmen je eine Datenverantwortliche oder einen Datenverantwortlichen. Diese koordinieren die Tätigkeiten unter der Hauptverantwortung der oder des Datenverantwortlichen der Kantonspolizei. Die Datenverantwortlichen überwachen die Einhaltung dieser Verordnung und der gestützt darauf erlassenen Weisungen.
 
@@ -216,7 +235,7 @@ Die in POLIS erfassten Daten können soweit erforderlich in das Fahndungssystem 
 
 <sup>1</sup> Die Benutzerinnen oder Benutzer haben auf diejenigen Daten Zugriff, die sie zur Erfüllung ihrer jeweiligen gesetzlichen Aufgaben benötigen.
 
-<sup>2</sup> Die Sicherheitsdirektion[^9] regelt für die einzelnen Benutzergruppen die Zugriffsrechte. Die Freigabe an die einzelnen Benutzerinnen und Benutzer erfolgt unter der Verantwortung der jeweiligen Datenverantwortlichen der beteiligten Polizeien.
+<sup>2</sup> Die Sicherheitsdirektion[^10] regelt für die einzelnen Benutzergruppen die Zugriffsrechte. Die Freigabe an die einzelnen Benutzerinnen und Benutzer erfolgt unter der Verantwortung der jeweiligen Datenverantwortlichen der beteiligten Polizeien.
 
 <sup>3</sup> Die an POLIS beteiligten Polizeien erlassen Weisungen über die Form der Datenbearbeitung und legen Benutzergruppen fest.
 
@@ -226,7 +245,7 @@ Die in POLIS erfassten Daten können soweit erforderlich in das Fahndungssystem 
 
 <sup>2</sup> Die an POLIS beteiligten Polizeien treffen in ihren Bereichen die gemäss den datenschutzrechtlichen Bestimmungen angemessenen organisatorischen und technischen Massnahmen.
 
-<sup>3</sup> Der Zugriff auf POLIS wird mit individuellen Benutzerprofilen und Passwörtern gesichert.
+<sup>3</sup> Der Zugriff auf POLIS erfolgt mit starker Authentifizierung.[^3]
 
 <sup>4</sup> Die an POLIS beteiligten Polizeien regeln die Zugangsberechtigung zu den Datenstationen und sichern die Arbeitsräume wirksam gegen den Zutritt unbefugter Personen.
 
@@ -246,14 +265,14 @@ Die in POLIS erfassten Daten können soweit erforderlich in das Fahndungssystem 
 
 <sup>4</sup> Übertretungen erhalten eine Löschfrist zwischen zwei und fünf Jahren, solche des kommunalen Rechts werden in der Regel nach zwei Jahren gelöscht.
 
-| <sup>5</sup>Im Übrigen gelten folgende Löschfristen: a. Aussergewöhnliche Todesfälle | 30 Jahre |
+| <sup>5</sup>Im Übrigen gelten folgende Löschfristen:<sup>[^3]</sup> a. Aussergewöhnliche Todesfälle | 30 Jahre |
 |---|---|
 | b. Grossereignisse/Katastrophen | 30 Jahre |
 | c. Vermisste | 30 Jahre |
 | d. Ausweisverluste | 15 Jahre |
-| e. Fürsorgerische Freiheitsentzüge | 15 Jahre |
+| e. Fürsorgerische Unterbringungen | 15 Jahre |
 | f. Aufzubewahrende Zuschriften | 10 Jahre |
-| g.<sup>[^3]</sup> Hotelmeldescheine | 3 Jahre |
+| g. Gewaltschutzverfahren | 10 Jahre |
 | h. Leumunds-, Bürgerrechtsberichte | 10 Jahre |
 | i. Suizidversuche | 10 Jahre |
 | k. Aufenthaltsnachforschungen | 5 Jahre |
@@ -263,10 +282,11 @@ Die in POLIS erfassten Daten können soweit erforderlich in das Fahndungssystem 
 | o. Personen- und Fahrzeugmeldekarten | 5 Jahre |
 | p. Übrige Berichte | 5 Jahre |
 | q. Andere Ereignisse | 5 Jahre |
+| r. Daten der Gästekontrolle | 3 Jahre |
 
 <sup>6</sup> Nach dem Festhalten von ungesicherten Sachverhalten (Arbeitsregister) sind Dokumente über geklärte Straftaten dem entsprechenden POLIS-Geschäft beizufügen; sie werden mit der Lauffrist des Geschäftes gelöscht. Dokumente über ungeklärt gebliebene Straftaten sind gemäss Verjährungsfrist des Straftatbestandes zu löschen.
 
-<sup>7</sup> Vorbehalten bleiben die gesetzlichen Bestimmungen über die Archivierung[^10].
+<sup>7</sup> Vorbehalten bleiben die gesetzlichen Bestimmungen über die Archivierung[^11].
 
 # VI. Schlussbestimmungen
 
@@ -284,96 +304,22 @@ Die Aufbewahrungsdauer von vor Inkrafttreten dieser Verordnung in POLIS erfasste
 
 ###### § 21 Inkrafttreten
 
-Diese Verordnung tritt zusammen mit dem Polizeiorganisationsgesetz[^2] in Kraft[^11].
+Diese Verordnung tritt zusammen mit dem Polizeiorganisationsgesetz[^12] in Kraft[^13].
 
-# Anhang
-
-# Personalien in Polizeiakten
-
-<sup>1</sup> Die einheitliche Anwendung von Personendaten in den Akten der Polizei unterscheidet zwischen
-
-# einfachen
-
-und
-
-# erweiterten
-
-Personalien. Die Darstellung der Datenfelder ist durch das POLIS vorgegeben.
-
-<sup>2</sup> Einfache Personalien werden insbesondere für die Personenqualifikationen «Geschädigt», «Auskunftsperson», «Fund durch», «Verzeigt» oder «Ausgeschrieben» verwendet.
-
-<sup>3</sup> Erweiterte Personalien werden insbesondere für die Personenqualifikationen «Angeschuldigt», «Beteiligt», «Entwichen», «Vermisst» oder «Verstorben» erhoben.
-
-# Juristische Personen
-
-Firma/Institution Firmenname, Filiale bzw. Name der Institution Branche
-
-Für Vertreter/Vertreterinnen von juristischen Personen werden die einfachen Personalien mit Funktion (z. B. Geschäftsführer) und die Geschäftsadressangaben verwendet.
-
-# Einfache Personalien
-
-| Name | Die Doppelnamen sind nach schweizerischem Recht zu erfassen, ohne Bindestrich |
-|---|---|
-| Geschlecht |  |
-| Geburtsname | Bei beiden Geschlechtern |
-| Vorname | Zuerst Rufname dann alle übrigen Vornamen |
-| Geboren | Tag, Monat, Jahr |
-| Heimatort | Nur bei schweizerischen Staatsangehörigen zu erfassen, wobei alle Bürgerorte aufzuführen sind |
-| Nationalität Beruf Strasse, Hausnummer | Bei allen Personen die Staatsangehörigkeit |
-| Ort | PLZ, Ort (Stadt Zürich zusätzlich Stadtkreis) |
-| Adresszusatz |  |
-| Telefon, Fax | Hierunter fallen auch E-Mail-Adressen |
-| Weitere nach Bedarf zur Verfügung stehende Untertitel: |  |
-| Sprache | Nur bei Fremdsprachigen. Die Verständigungssprache ist aufzuführen |
-
-| Führerausweis | Aufzuführen sind die Kategorien, das Datum der Ausstellung sowie allenfalls gegenüber der Person bestehende administrative Massnahmen |
-|---|---|
-| Bezug zum Ereignis | Bezug zur Person oder zum Fall |
-| Versicherung | Firma und Agentur |
-| Bemerkungen | Hinweise oder sonstige Anmerkungen |
-
-# Erweiterte Personalien[^5]
-
-| Name | Die Doppelnamen sind nach schweizerischem Recht zu erfassen, ohne Bindestrich |
-|---|---|
-| Geschlecht |  |
-| Geburtsname | Bei beiden Geschlechtern |
-| Vorname | Zuerst Rufname dann alle übrigen Vornamen |
-| Spitzname | Übernamen, nicht aber Aliasnamen (Falschnamen) |
-| Geboren in | Tag, Monat, Jahr und Geburtsort |
-| Konfession |  |
-| Heimatort | Nur bei schweizerischen Staatsangehörigen zu erfassen, wobei alle Bürgerorte aufzuführen sind. |
-| Nationalität | Staatsangehörigkeit |
-| Eltern | Bei verheirateten Eltern: Vorname des Vaters, Vorname und Geburtsname der Mutter Bei unverheirateten Eltern: Vorname und Familienname beider Elternteile |
-| Beruf |  |
-| Zivilstand |  |
-| Ehegatte/Lebenspartner/Lebenspartnerin | Vorname, Familienname und Geburtsname des gegenwärtigen, des geschiedenen oder verstorbenen Ehegatten bzw. des Lebenspartners, der Lebenspartnerin |
-| Anzahl Kinder |  |
-| Militär Einteilung/ Grad | Nur bei Schweizer Bürgern/Bürgerinnen, die sich zur Tatzeit im Militärdienst befanden |
-| Vormundin/Vormund | Name/Adresse der Vormundin/des Vormundes, gegebenenfalls der Kindes- und Erwachsenenschutzbehörde |
-
-| Beiständin/Beistand | Name/Adresse der Beiständin/des Beistandes, gegebenenfalls der Kindes- und Erwachsenenschutzbehörde |
-|---|---|
-| Strasse, Hausnummer |  |
-| Ort | PLZ, Ort (Stadt Zürich zusätzlich Stadtkreis) |
-| Adresszusatz |  |
-| Telefon, Fax | Hierunter fallen auch E-Mail-Adressen |
-| Ausweis | Bei Ausländern/Ausländerinnen: ausländerrechtlicher Status (illegal, B, C, F, N), Ausweis-Nr., Ausstellungsort und -datum, Gültigkeitsdauer |
-| Weitere nach Bedarf zur Verfügung stehende Untertitel: |  |
-| Sprache | Nur bei Fremdsprachigen. Die Verständigungssprache ist aufzuführen |
-| Führerausweis | Aufzuführen sind die Kategorien, das Datum der Ausstellung sowie allenfalls gegenüber der Person bestehende administrative Massnahmen |
-| Bezug zum Ereignis | Bezug zur Person oder zum Fall |
-| Versicherung | Firma und Agentur |
-| Bemerkungen | Hinweis darauf, wenn Identität nicht feststeht. Zeit des polizeilichen Gewahrsams oder sonstige Anmerkungen |
+# Anhang[^14]
 
 [^1]: OS 60, 484; ABl 2005, 1563.
-[^2]: LS 551.1.
-[^3]: Fassung gemäss RRB vom 21. November 2012 (OS 68, 63; ABl 2012-11-30). In Kraft seit 1. März 2013.
-[^4]: SR 312.0.
-[^5]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 610; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
-[^6]: Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 336; ABl 2008, 916). In Kraft seit 1. Oktober 2008.
-[^7]: LS 170.4.
-[^8]: LS 170.41.
-[^9]: Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft seit 1. Mai 2006.
-[^10]: LS 432.11; LS 432.111. Heute: LS 170.6; LS 170.61.
-[^11]: In Kraft seit 1. Januar 2006 (OS 60, 472).
+[^2]: LS 550.1.
+[^3]: Fassung gemäss RRB vom 12. Februar 2014 (OS 69, 203; ABl 2014-02-21). In Kraft seit 1. Juni 2014.
+[^4]: Fassung gemäss RRB vom 21. November 2012 (OS 68, 63; ABl 2012-11-30). In Kraft seit 1. März 2013.
+[^5]: SR 312.0.
+[^6]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 610; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
+[^7]: Eingefügt durch RRB vom 12. Februar 2014 (OS 69, 203; ABl 2014-02-21). In Kraft seit 1. Juni 2014.
+[^8]: Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 336; ABl 2008, 916). In Kraft seit 1. Oktober 2008.
+[^9]: LS 170.4.
+[^10]: Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft seit 1. Mai 2006.
+[^11]: LS 432.11; LS 432.111. Heute: LS 170.6; LS 170.61.
+[^12]: LS 551.1.
+[^13]: In Kraft seit 1. Januar 2006 (OS 60, 472).
+[^14]: Aufgehoben durch RRB vom 12. Februar 2014 (OS 69, 203; ABl 2014-02-21). In Kraft seit 1. Juni 2014.
+[^15]: LS 170.41.
