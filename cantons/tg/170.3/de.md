@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "170.3"
 title: "Gesetz über die Verantwortlichkeit"
 lang: "de"
-version: "2004-06-01"
-source: "https://www.lexfind.ch/tolv/184575/de"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/88743/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17950"
 format: "pdf"
 ---
@@ -23,7 +23,7 @@ und die Personen, die mit öffentlichen Aufgaben dieser Gemeinwesen betraut sind
 seien sie Behördemitglieder, Mitarbeitende, seien sie vollamtlich, nebenamtlich,
 ständig oder vorübergehend tätig. *
 2 Für die Kantonalbank und das kantonale Elektrizitätswerk gelten die besonderen
-Bestimmungen ihrer Organisationsgesetze1).
+Bestimmungen ihrer Organisationsgesetze 1).
 § 2
 Begriffsbestimmungen
 1 In den nachfolgenden Bestimmungen werden unter Staat alle in § 1 Absatz 1 erwähnten Gemeinwesen und unter mit öffentlichen Aufgaben betraute Personen alle
@@ -57,7 +57,7 @@ Fahrlässigkeit.
 3 Wird eine Verfügung, ein Entscheid oder ein Urteil im Rechtsmittel- oder im Aufsichtsverfahren geändert, haftet der Staat nur bei Vorsatz einer unteren Instanz.
 § 5
 Haftung aus rechtmässiger Tätigkeit
-1 Für den Schaden, der einem Dritten durch rechtmässige Tätigkeit des Staates ent steht, haftet der Staat, soweit dies gesetzlich vorgesehen ist.
+1 Für den Schaden, der einem Dritten durch rechtmässige Tätigkeit des Staates entsteht, haftet der Staat, soweit dies gesetzlich vorgesehen ist.
 2 Wenn jedoch einem Einzelnen oder einem beschränkten Kreis von Dritten durch
 staatliche Eingriffsmassnahmen ein unverhältnismässig schwerer Schaden zugefügt
 wird, ist der Staat nach Billigkeit zum Ersatz verpflichtet. Diese Verpflichtung ent fällt teilweise oder ganz, wenn der Geschädigte die staatliche Eingriffsmassnahme
@@ -80,14 +80,11 @@ an der amtlichen Verrichtung.
 
 Verantwortlichkeitsgesetz (VerantwG)
 
-§ 8
-
 170.3
 
+§ 8
 Verjährung
-
-Forderungen gegen den Staat verjähren nach einem Jahr seit Kenntnis des Schadens und des ersatzpflichtigen Gemeinwesens, jedenfalls aber nach zehn Jahren.
-1
+1 Forderungen gegen den Staat verjähren nach einem Jahr seit Kenntnis des Schadens und des ersatzpflichtigen Gemeinwesens, jedenfalls aber nach zehn Jahren.
 
 2.2. Haftung der mit öffentlichen Aufgaben betrauten Person
 gegenüber dem Staat *
@@ -120,22 +117,22 @@ Verantwortlichkeitsgesetz (VerantwG)
 2.3. Gemeinsame Bestimmungen
 § 12
 Zuständigkeit und Verfahren
-1 Über Ansprüche Dritter aus diesem Gesetz sowie über Ansprüche des Staates gegen mit öffentlichen Aufgaben betraute Personen oder mit öffentlichen Aufgaben
-betrauter Personen gegen den Staat entscheidet das Verwaltungsgericht im Verfah ren der verwaltungsrechtlichen Klage. *
+1 Über Ansprüche Dritter aus diesem Gesetz sowie über Ansprüche des Staates ge gen mit öffentlichen Aufgaben betraute Personen oder mit öffentlichen Aufgaben
+betrauter Personen gegen den Staat entscheidet das Verwaltungsgericht im Verfahren
+der verwaltungsrechtlichen Klage. *
 2 Das Bundesgericht beurteilt Ansprüche Dritter gegen den Staat, die mit Verrichtungen des Regierungsrates, des Obergerichtes, des Kriminalgerichtes 1) oder des Kassationsgerichtes2) begründet werden, sowie Ansprüche des Staates gegen Mitglieder
-des Regierungsrates oder gegen Mitglieder und Angestellte der kantonalen Gerich te. *
+des Regierungsrates oder gegen Mitglieder und Angestellte der kantonalen Gerichte. *
 3 Die Gerichte dürfen rechtsmittelfähige rechtskräftige Verfügungen, Entscheide und
 Urteile nicht auf Rechtsverletzung überprüfen.
 § 13
 Ergänzendes Recht
 1 Soweit dieser Abschnitt keine eigene Regelung trifft, sind die Bestimmungen des
-Schweizerischen Obligationenrechtes3) anwendbar.
+Schweizerischen Obligationenrechtes 3) anwendbar.
 
 3. Die strafrechtliche Verantwortlichkeit
 § 14
 Grundsatz
-1 Für die strafrechtliche Verfolgung der mit öffentlichen Aufgaben betrauten Personen sind die Vorschriften des eidgenössischen sowie des kantonalen Straf- und
-Strafprozessrechtes massgebend. *
+1 Für die strafrechtliche Verfolgung der mit öffentlichen Aufgaben betrauten Personen sind die Vorschriften des eidgenössischen sowie des kantonalen Straf- und Strafprozessrechtes massgebend. *
 § 15
 Ausnahmen
 1 Die Strafverfolgung von Mitgliedern des Grossen Rates, des Regierungsrates und
@@ -163,8 +160,7 @@ Verantwortlichkeitsgesetz (VerantwG)
 4. Die disziplinarische Verantwortlichkeit
 § 16 *
 Grundsatz
-1 Verletzen Personen, die vom Volk, vom Grossen Rat oder von einer anderen Behörde auf Amtsdauer gewählt sind, vorsätzlich oder fahrlässig ihre Dienstpflichten,
-werden sie disziplinarisch zur Verantwortung gezogen.
+1 Verletzen Personen, die vom Volk, vom Grossen Rat oder von einer anderen Behörde auf Amtsdauer gewählt sind, vorsätzlich oder fahrlässig ihre Dienstpflichten, werden sie disziplinarisch zur Verantwortung gezogen.
 2 Die Gemeinden können für ihre auf Amtsdauer gewählten Personen abweichende
 Bestimmungen vorsehen.
 3 Die vermögensrechtliche und die strafrechtliche Verantwortlichkeit werden durch
@@ -183,7 +179,7 @@ befristete Kürzung der Besoldung;
 3.
 disziplinarische Entlassung.
 2 Sie können miteinander verbunden werden.
-3 Art und Umfang der Massnahme sind nach dem Verschulden des Fehlbaren zu be stimmen. Die Beweggründe, die persönlichen Verhältnisse, die bisherige Führung
+3 Art und Umfang der Massnahme sind nach dem Verschulden des Fehlbaren zu bestimmen. Die Beweggründe, die persönlichen Verhältnisse, die bisherige Führung
 und das verletzte Amtsinteresse sind zu berücksichtigen.
 § 19
 Verfahren
@@ -200,8 +196,10 @@ Gelegenheit zur Stellungnahme einzuräumen. Er darf einen Rechtsbeistand beizieh
 
 Verantwortlichkeitsgesetz (VerantwG)
 
-Das Verfahren ist durch Beschluss der Disziplinarbehörde abzuschliessen. Derselbe ist schriftlich zu eröffnen. Er enthält den Sachverhalt, die Entscheidungsgründe,
-den Entscheid und die Rechtsmittelbelehrung. Die Kosten können ganz oder teilweise dem fehlbaren Beamten auferlegt werden.
+Das Verfahren ist durch Beschluss der Disziplinarbehörde abzuschliessen. Derselbe
+ist schriftlich zu eröffnen. Er enthält den Sachverhalt, die Entscheidungsgründe, den
+Entscheid und die Rechtsmittelbelehrung. Die Kosten können ganz oder teilweise
+dem fehlbaren Beamten auferlegt werden.
 5 Liegt kein Disziplinarfehler vor und hat der Beamte durch das Verfahren unverschuldet erhebliche Nachteile erlitten, steht ihm gegenüber dem Staat Anspruch auf
 Entschädigung und in besonders schweren Fällen auf Genugtuung zu.
 4
@@ -216,7 +214,7 @@ Verjährung
 1 Disziplinarvergehen verjähren fünf Jahre nach ihrer Begehung. Sieht das Strafrecht
 eine längere Verjährungsfrist vor, gilt diese.
 2 Für Beginn, Ruhen und Unterbrechung der Verjährung sind die Bestimmungen des
-Schweizerischen Strafgesetzbuches1) sinngemäss anwendbar.
+Schweizerischen Strafgesetzbuches 1) sinngemäss anwendbar.
 
 5. Übergangs- und Schlussbestimmungen
 § 22
@@ -244,18 +242,15 @@ Aufhebung bisherigen Rechts, ABl. 1979, Seite 577.
 
 Verantwortlichkeitsgesetz (VerantwG)
 
-§ 25
-
 170.3
 
+§ 25
 Inkrafttreten
+1 Dieses Gesetz tritt nach Annahme durch das Volk und nach Genehmigung von
+§ 12 Absatz 2 durch die Eidgenössischen Räte 1) auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft. 2)
 
-Dieses Gesetz tritt nach Annahme durch das Volk und nach Genehmigung von
-§ 12 Absatz 2 durch die Eidgenössischen Räte 3) auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft.4)
-1
-
-3)
-4)
+1)
+2)
 
 Genehmigt durch BB vom 9. Oktober 1980.
 In Kraft gesetzt auf den 1. Januar 1981.
