@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2014-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20140501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20140501-de-pdf-a.pdf"
+version: "2014-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20140601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20140601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 26. Oktober 2011 (Stand am 1. Mai 2014)
+vom 26. Oktober 2011 (Stand am 1. Juni 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177
@@ -1105,22 +1105,20 @@ Zollkontingent
 2. Marktordnung Zucht- und Nutztiere und Samen von Stieren
 Für die Einfuhr der aufgeführten Tiere und für Rindersperma ist eine GEB erforderlich. Ausnahmen sind in Artikel 31 der Tierzuchtverordnung vom 31. Oktober
 2012 (TZV; SR 916.310) geregelt.
+Marktordnungsspezifische Vorschriften wie die Verteilung der Zollkontingente sind
+in der TZV geregelt.
 
 27
 
 18
 
-Bereinigt gemäss Ziff. I der V des WBF vom 17. Sept. 2012 (AS 2012 5059), vom
-31. Okt. 2012 (AS 2012 6229), vom 18. März. 2013 (AS 2013 901), vom 17. Sept. 2013
-(AS 2013 3185) und Ziff. II Abs. 1 der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3931).
+Bereinigt gemäss Ziff. II Abs. 1 der V vom 23. Okt. 2013 (AS 2013 3931) und der V des
+BLW vom 20. Mai 2014, in Kraft seit 1. Juni 2014 (AS 2014 1203).
 
 916.01
 
 Agrareinfuhrverordnung
 
-Marktordnungsspezifische Vorschriften wie die Verteilung der Zollkontingente sind
-in der TZV geregelt.
 [1]
 
 Aufgeführt sind vom Generaltarif abweichende Zollansätze.
@@ -1221,6 +1219,7 @@ Fleisch und Fleischwaren von Wildschweinen sowie Diät- und Kindernährmittel
 gehören nicht zum Geltungsbereich der SV. Sie sind weder bewilligungspflichtig,
 noch werden sie dem Zollkontingent angerechnet. Tarifnummern, in die diese Produkte eingereiht werden können, sind in der 5. Spalte mit den Ergänzungen [3-3]
 oder [3-4] bezeichnet.
+
 19
 
 916.01
@@ -7691,24 +7690,24 @@ Zollansatz je 100 kg brutto
 1702.9034
 1702.9038
 
-10.00
-10.00
-10.00
+5.00
+5.00
+5.00
 18.70
 18.70
-10.00
-6.00
-8.00
-16.60
-7.10
-16.60
+5.00
+4.80
+6.40
+13.40
+6.70
+13.40
 0.00
-10.00
+5.00
 0.00
-8.00
+6.40
 18.70
 18.70
-4.50
+1.50
 0.00
 10.00
 10.00
@@ -7906,18 +7905,6 @@ brutto
 (CHF)
 [1]
 
-Tarifnummer Zollansatz
-je 100 kg
-brutto
-(CHF)
-[1]
-
-Tarifnummer Zollansatz
-je 100 kg
-brutto
-(CHF)
-[1]
-
 0505.9011
 0511.9919
 0713.1011
@@ -7998,45 +7985,139 @@ brutto
 1104.1290
 1104.1993
 
-0511.9110
-0709.9991
-0713.1091
-0713.3111
-0713.3212
-0713.3391
-0713.3511
-0713.3912
-0713.4091
-0713.6011
-0713.9022
-0714.3010
-0802.2110
-0802.3110
-0813.4081
-0813.5081
-1001.1931
-1001.9931
-1002.9031
-1003.9020
-1003.9059
-1004.9031
-1005.9021
-1006.1021
-1006.3021
-1007.9031
-1008.1039
-1008.2940
-1008.4031
-1008.5039
-1008.6049
-1008.9040
-1102.2020
-1102.9052
-1103.1320
-1103.1929
-1103.2022
-1104.1912
-1104.2220
+28
+
+4.70
+3.70
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.70
+0.70
+3.70
+0.00
+1.00 *
+1.00 *
+0.90 *
+2.30 *
+42.00
+0.00
+6.00
+10.00 *
+10.00 *
+0.20
+10.00 *
+3.00
+0.30 *
+57.00
+10.00 *
+12.00 *
+14.00 *
+15.00 *
+15.00 *
+17.00 *
+14.70
+23.30 *
+
+Tarifnummer Zollansatz
+je 100 kg
+brutto
+(CHF)
+[1]
+
+4.70 0511.9110
+0.00 0709.9991
+0.00 0713.1091
+0.00 0713.3111
+0.00 0713.3212
+0.00 0713.3391
+0.00 0713.3511
+0.00 0713.3912
+0.00 0713.4091
+0.00 0713.6011
+0.00 0713.9022
+0.00 0714.3010
+0.00 0802.2110
+0.00 0802.3110
+0.00 0813.4081
+3.70 0813.5081
+11.90 1001.1931
+40.00 1001.9931
+55.00 1002.9031
+51.50 1003.9020
+10.00 * 1003.9059
+0.00 1004.9031
+43.00 1005.9021
+0.60 1006.1021
+0.00 1006.3021
+0.00 1007.9031
+10.00 * 1008.1039
+0.00 1008.2940
+0.10 1008.4031
+10.00 * 1008.5039
+10.00 * 1008.6049
+10.00 * 1008.9040
+22.15 1102.2020
+12.00 * 1102.9052
+15.00 * 1103.1320
+11.70 1103.1929
+15.00 * 1103.2022
+20.00 1104.1912
+21.00 * 1104.2220
+
+0.00
+6.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+10.00 *
+10.00 *
+10.00 *
+5.00 *
+10.00 *
+10.00 *
+1.50
+10.00 *
+10.00 *
+10.00 *
+3.00
+0.00
+10.00 *
+10.00 *
+10.00 *
+0.30 *
+8.00
+1.70
+11.00
+20.00
+15.00 *
+15.00 *
+20.00
+
+Tarifnummer Zollansatz
+je 100 kg
+brutto
+(CHF)
+[1]
 
 0511.9911
 0712.9070
@@ -8078,170 +8159,48 @@ brutto
 1104.1922
 1104.2230
 
-28
-
-4.70
 3.70
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.70
-0.70
-3.70
-0.00
-0.70 *
-0.70 *
-0.60
-1.40 *
-42.00
-0.00
 6.00
-7.00
-7.00
-0.20
-7.00
-3.00
-0.20
-57.00
-7.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+3.70
+10.00 *
+10.00 *
 9.00 *
-11.00
-12.00 *
-12.00
-14.00 *
-14.70
-22.00 *
-
-4.70
+0.30 *
+1.50 *
 0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-3.70
-11.90
-40.00
-55.00
-51.50
-7.00
-0.00
-43.00
-0.60
-0.00
-0.00
-7.00
-0.00
-0.10
-7.00
-7.00
-7.00 *
-22.15
-9.00
-12.00 *
-11.70
-12.00 *
-20.00
-18.00 *
-
-0.00
-6.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-7.00
-7.00
-7.00
-3.00 *
-6.00 *
-7.00
-1.50
-7.00
-7.00
-7.00
-3.00
-0.00
-7.00
-7.00 *
-7.00
-0.20
-8.00
-1.70
-11.00
-20.00
-12.00
-12.00 *
-20.00
-
-3.70
-6.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-3.70
-7.00 *
-7.00 *
-6.00
-0.20 *
-0.90 *
-0.00
-7.00
+10.00 *
 0.00
 0.00
 7.00
 0.10
-7.00
-7.00 *
-0.20
-0.70
-12.00 *
-10.00
-12.00 *
+10.00 *
+10.00 *
+0.30 *
+1.00 *
+15.00 *
+13.00 *
+15.00 *
 23.00
 0.00
-14.00 *
-14.00 *
+17.00 *
+18.00 *
 14.70
 
-Fassung gemäss Ziff. I der V des BLW vom 22. April 2014, in Kraft seit 1. Mai 2014
-(AS 2014 957).
+Fassung gemäss Ziff. I der V des BLW vom 20. Mai 2014, in Kraft seit 1. Juni 2014
+(AS 2014 1205).
 
 59
 
@@ -8496,7 +8455,7 @@ brutto
 60
 
 0.00
-22.00 *
+23.30 *
 2.70
 0.00
 2.70
@@ -8551,7 +8510,7 @@ brutto
 0.00
 
 24.15
-14.00 *
+18.00 *
 0.00
 0.00
 3.70
@@ -8605,8 +8564,8 @@ brutto
 0.00
 0.00
 
-11.00 *
-17.00 *
+14.00 *
+20.00 *
 8.70
 9.70
 4.70
@@ -8859,7 +8818,7 @@ brutto
 0.00
 0.00
 0.00
-160.85 *
+161.00 *
 11.70
 0.00
 
@@ -8879,7 +8838,7 @@ brutto
 0.00
 2.70
 0.00
-3.20 *
+4.85 *
 17.70
 
 0.00
@@ -8891,14 +8850,14 @@ brutto
 1.70
 0.00
 0.00
-1.00
+4.00 *
 5.00
 0.00
 0.00
 0.00
 0.00
-3.20 *
-3.20 *
+4.85 *
+4.85 *
 0.00
 
 Die Zollansätze können vom Generaltarif abweichen. Neu festgelegte Zollansätze sind
