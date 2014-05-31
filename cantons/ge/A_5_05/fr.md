@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2014-05-01"
-source: "https://www.lexfind.ch/tolv/169877/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/169878/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30888"
 format: "pdf"
 ---
@@ -917,9 +917,9 @@ Art. 141 (53) Mode et date
 de la période allant du 1er septembre au 15 novembre.
 2 La Cour des comptes entre en fonction le 1 er janvier.
 Art. 142 (31) Conditions
-1 Les candidats qui se présentent pour la première fois à l’une des fonctions proposées doivent justifier qu’ils remplissent les conditions prévues par la loi sur la Cour des comptes.
-L’article 24, alinéas 5, 6 et 7, leur est en outre applicable à chaque élection générale, ou à une élection partielle pour les candidats qui se présentent pour la première fois à une fonction
-de magistrat à la Cour des comptes.
+1 Les candidats qui se présentent pour la première fois à l’une des fonctions proposées doivent justifier qu’ils remplissent les conditions prévues par la loi sur la surveillance de l’Etat,
+du 13 mars 2014. (62) L’article 24, alinéas 5, 6 et 7, leur est en outre applicable à chaque élection générale, ou à une élection partielle pour les candidats qui se présentent pour la
+première fois à une fonction de magistrat à la Cour des comptes.
 2 Si un candidat est élu bien que ne remplissant pas ces conditions, le Conseil d’Etat prononce la nullité de son élection et il est procédé à une élection complémentaire pour pourvoir le
 siège vacant.
 Art. 143 (53)
@@ -981,6 +981,7 @@ candidats égal à celui des sièges restant à pourvoir et être approuvée par
 Election tacite
 
 2 Les candidats sont déclarés élus sans scrutin.
+
 Election complémentaire
 
 3 Si les signataires de la liste initiale ne font pas usage de leur droit de dépôt, ils perdent leur droit prioritaire et un scrutin a lieu selon la procédure qui règle les élections générales.
@@ -1054,9 +1055,8 @@ connaît la fausseté,
 4° valide sans droit un bulletin électronique, (38)
 5° signe pour un tiers une demande de vote par correspondance, sauf si ce tiers est incapable de la faire lui-même pour cause d’infirmité,
 6° vote plus d’une fois dans une même opération électorale;
-(9)
-b)
 
+b) (9)
 c) concernant le bulletin :
 1° reproduit sans droit ou contrefait un bulletin,
 2° distribue ou fait distribuer un bulletin reproduit sans droit ou contrefait,
@@ -1284,3 +1284,7 @@ a. : 53/4, 98, 103/5, 103/6, 105, § 4 de la section 2 du chap. II du titre II, 
 24.01.2014 01.05.2014
 61. n.t. : rectification selon 7C/1, B 2 05 (4/1, 10/b, 12, 13/1a, 13/1b, 13/2, 45/3, 83A/1, 132/1, 132/2, 132/3, 135/1, 135/2, 140/2, 140/3)
 15.02.2014 15.02.2014
+
+62. n.t. : 142/1 phr. 1
+
+13.03.2014 01.06.2014
