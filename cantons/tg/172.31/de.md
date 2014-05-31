@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "172.31"
 title: "Reglement des Regierungsrates über den Einsatz der Informatik"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/172.31/versions/994/show_as_json"
+version: "2014-06-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/172.31/versions/995/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18444"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement des Regierungsrates über den Einsatz der Informatik
 
-vom 17.12.1991 (Stand 01.01.2010)
+vom 17.12.1991 (Stand 01.06.2014)
 
 # 1. Allgemeines
 
@@ -111,11 +111,11 @@ vom 17.12.1991 (Stand 01.01.2010)
 
 ###### § 12 Informatik-Kommission
 
-<sup>1</sup> Die Informatik-Kommission ist organisatorisch dem Departement für Finanzen und Soziales angegliedert.
+<sup>1</sup> Die Informatik-Kommission ist organisatorisch dem Departement für Inneres und Volkswirtschaft angegliedert. \*
 
-<sup>2</sup> Sie setzt sich zusammen aus dem Präsidenten, einem Vertreter der Departemente, der Staatskanzlei und der Gerichte sowie den Chefs des Amtes für Informatik, der Finanzverwaltung, des Personalamtes, der Büromaterial-, Lehrmittel- und Drucksachenzentrale und des Staatsarchivs. \*
+<sup>2</sup> Sie setzt sich zusammen aus dem Präsidenten, je einem Vertreter der Departemente, der Staatskanzlei und der Gerichte sowie den Chefs des Amtes für Informatik, der Finanzverwaltung, des Personalamtes, der Büromaterial-, Lehrmittel- und Drucksachenzentrale und des Staatsarchivs. \*
 
-<sup>3</sup> Der Sekretär des Departementes für Finanzen und Soziales ist Präsident der Informatik-Kommission. Der Chef des Departementes für Finanzen und Soziales nimmt nach Möglichkeit an den Sitzungen teil.
+<sup>3</sup> Der Generalsekretär des Departementes für Inneres und Volkswirtschaft ist Präsident der Informatik-Kommission. Der Chef des Departementes für Inneres und Volkswirtschaft nimmt nach Möglichkeit an den Sitzungen teil. \*
 
 ###### § 13 Aufgaben der Informatik-Kommission
 
@@ -135,7 +135,7 @@ vom 17.12.1991 (Stand 01.01.2010)
 
 <sup>1</sup> Für jedes Departement und die Gerichte wird von den zuständigen Departementschefs beziehungsweise dem Präsidenten des Obergerichts je ein Koordinator bestimmt. \*
 
-<sup>2</sup> Die Koordinatoren der Departemente sind den Departementssekretariaten zu unterstellen.
+<sup>2</sup> Die Koordinatoren der Departemente sind den Generalsekretariaten unterstellt. \*
 
 <sup>3</sup> Die Tätigkeit der Koordinatoren umfasst insbesondere:
 
@@ -148,11 +148,11 @@ vom 17.12.1991 (Stand 01.01.2010)
 
 ###### § 15a \* Betriebskommission Büroinformationssysteme
 
-<sup>1</sup> Die Betriebskommission Büroinformationssysteme (BK BIS) ist organisatorisch dem Departement für Finanzen und Soziales angegliedert und wird von diesem gewählt.
+<sup>1</sup> Die Betriebskommission Büroinformationssysteme (BK BIS) ist organisatorisch dem Departement für Inneres und Volkswirtschaft angegliedert und wird von diesem gewählt. \*
 
-<sup>2</sup> Sie setzt sich zusammen aus dem Vorsitzenden, den Koordinatoren und Koordinatorinnen, dem Chef des Amtes für Informatik, einem Vertreter des Staatsarchivs, des Personalamtes sowie dem Abteilungsleiter Konzern des Amtes für Informatik, letzterer mit beratender Stimme.
+<sup>2</sup> Sie setzt sich zusammen aus dem Vorsitzenden, den Koordinatoren und Koordinatorinnen, dem Chef des Amtes für Informatik, einem Vertreter des Staatsarchivs, des Personalamtes sowie dem Abteilungsleiter Konzern und Ämter des Amtes für Informatik, letzterer mit beratender Stimme. \*
 
-<sup>3</sup> Vorsitzender ist der Generalsekretär des Departementes für Finanzen und Soziales.
+<sup>3</sup> Vorsitzender ist der Generalsekretär des Departementes für Inneres und Volkswirtschaft. \*
 
 <sup>4</sup> Die Leiter von Projekten, die in enger Beziehung zu den Büroinformationssystemen stehen, nehmen während der Projektdauer in der BK BIS Einsitz.
 
@@ -219,7 +219,7 @@ vom 17.12.1991 (Stand 01.01.2010)
 
 ###### § 22 Auseinandersetzungen
 
-<sup>1</sup> Bei Auseinandersetzungen zwischen Anwendern und Informatikorganen entscheidet der Chef des Departementes für Finanzen und Soziales nach Rücksprache mit dem Chef des Departementes, welchem der Anwender angehört.
+<sup>1</sup> Bei Auseinandersetzungen zwischen Anwendern und Informatikorganen entscheidet der Chef des Departementes für Inneres und Volkswirtschaft nach Rücksprache mit dem Chef des Departementes, welchem der Anwender angehört. \*
 
 ###### § 23 Aufhebung bisherigen Rechtes
 
@@ -244,12 +244,19 @@ vom 17.12.1991 (Stand 01.01.2010)
 | § 8 Abs. 1 | 13.12.1994 | 01.01.1995 | geändert | 50/1994 |
 | § 8 Abs. 4 | 13.12.1994 | 01.01.1995 | eingefügt | 50/1994 |
 | § 11 | 27.03.2001 | 31.03.2001 | geändert | 13/2001 |
+| § 12 Abs. 1 | 29.04.2014 | 01.06.2014 | geändert | 19/2014 |
 | § 12 Abs. 2 | 22.04.2008 | 01.05.2008 | geändert | 17/2008 |
+| § 12 Abs. 2 | 29.04.2014 | 01.06.2014 | geändert | 19/2014 |
+| § 12 Abs. 3 | 29.04.2014 | 01.06.2014 | geändert | 19/2014 |
 | § 13 Abs. 1 | 27.03.2001 | 31.03.2001 | geändert | 13/2001 |
 | § 13 Abs. 2 | 27.03.2001 | 31.03.2001 | geändert | 13/2001 |
 | § 15 Abs. 1 | 28.09.1999 | 01.01.2000 | geändert | - |
+| § 15 Abs. 2 | 29.04.2014 | 01.06.2014 | geändert | 19/2014 |
 | § 15 Abs. 3, 3. | 13.12.1994 | 01.01.1995 | geändert | 50/1994 |
 | § 15a | 01.12.2009 | 01.01.2010 | eingefügt | 50/2009 |
+| § 15a Abs. 1 | 29.04.2014 | 01.06.2014 | geändert | 19/2014 |
+| § 15a Abs. 2 | 29.04.2014 | 01.06.2014 | geändert | 19/2014 |
+| § 15a Abs. 3 | 29.04.2014 | 01.06.2014 | geändert | 19/2014 |
 | § 15b | 01.12.2009 | 01.01.2010 | eingefügt | 50/2009 |
 | § 15c | 01.12.2009 | 01.01.2010 | eingefügt | 50/2009 |
 | § 16 | 13.12.1994 | 01.01.1995 | geändert | 50/1994 |
@@ -257,3 +264,4 @@ vom 17.12.1991 (Stand 01.01.2010)
 | § 19 | 13.12.1994 | 01.01.1995 | geändert | 50/1994 |
 | § 20 Abs. 1 | 13.12.1994 | 01.01.1995 | geändert | 50/1994 |
 | § 21 | 27.03.2001 | 31.03.2001 | aufgehoben | 13/2001 |
+| § 22 Abs. 1 | 29.04.2014 | 01.06.2014 | geändert | 19/2014 |
