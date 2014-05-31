@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 lang: "fr"
-version: "2014-04-26"
-source: "https://www.lexfind.ch/tolv/171589/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/171590/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31050"
 format: "pdf"
 ---
@@ -361,7 +361,7 @@ b) coordonne de manière rationnelle et efficace l’usage des moyens administra
 c) détermine la dotation des juridictions en greffiers, greffiers-adjoints, collaborateurs scientifiques et personnel administratif;
 d) détermine les qualifications du personnel du pouvoir judiciaire et le recrute dans le cadre de son budget de fonctionnement tel qu’approuvé par le Grand Conseil;
 e) surveille le fonctionnement des greffes et des services centraux;
-f) organise le contrôle de gestion et l’audit interne;
+f) organise le contrôle de gestion, le contrôle interne et l’audit interne; (20)
 g) établit le rapport annuel de gestion du pouvoir judiciaire et le transmet au Conseil d’Etat et au Grand Conseil;
 h) valide l’élection du président et du vice-président des tribunaux ainsi que celle des premiers procureurs, puis en communique le résultat au Conseil d’Etat et au Grand Conseil;
 i) approuve les règlements des juridictions;
@@ -456,6 +456,41 @@ Art. 56 Procédure
 2 Elle est intégrée au projet de budget général de l’Etat, sous un chapitre séparé du projet de budget du département de la sécurité et de l’économie (19).
 3 Si le Conseil d’Etat modifie la proposition de la commission de gestion, la proposition initiale doit figurer en marge du projet de budget.
 
+Titre VA(20) Contrôle interne et surveillance
+Art. 56A(20) Contrôle interne et gestion des risques
+1 Le pouvoir judiciaire met en place, conformément aux dispositions de la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013, un système de contrôle interne et de
+gestion des risques, destiné à donner à la commission de gestion et au Grand Conseil une assurance raisonnable sur la maîtrise des risques.
+2 Le pouvoir judiciaire met en place un système de contrôle interne adapté à sa mission et à sa structure, conformément aux dispositions de la loi sur la gestion administrative et
+financière de l’Etat, du 4 octobre 2013, et de ses dispositions d’exécution.
+3 Il se dote d’un système de gestion des risques adapté à sa mission, destiné à donner au Grand Conseil une assurance raisonnable sur la maîtrise des risques.
+4 Il applique par analogie les modalités de fonctionnement du système de contrôle interne et du système de gestion des risques arrêtés par le Conseil d’Etat pour l’administration
+cantonale. Il veille à la cohérence de son système de contrôle interne avec le système de contrôle interne transversal de l’administration cantonale.
+Art. 56B(20) Organisation de l’audit interne
+1 La commission de gestion désigne un comité d’audit et un auditeur interne.
+2 L’auditeur interne est rattaché à la commission de gestion. Il exerce ses tâches de contrôle de manière indépendante et autonome.
+3 Sur préavis du comité d’audit, la commission de gestion peut autoriser l’auditeur interne à recourir aux services de tiers ou, avec l’accord du Conseil d’Etat, au service d’audit interne
+de l’Etat.
+4 Les articles 9, alinéa 2, 11 à 15 et 17 de la loi sur la surveillance de l’Etat, du 13 mars 2014, sont applicables par analogie.
+Art. 56C(20) Champ d’application de l’audit interne
+1 Le champ d’application de l’audit interne comprend l’ensemble du pouvoir judiciaire, à l’exclusion de la Cour d’appel du pouvoir judiciaire.
+2 L’auditeur interne du pouvoir judiciaire vérifie en outre la cohérence du système de contrôle interne du pouvoir judiciaire avec le système de contrôle interne transversal de l’Etat. Il
+collabore à cet effet avec le service d’audit interne de l’Etat.
+Art. 56D(20) Accès de l’auditeur interne aux procédures judiciaires
+L’auditeur interne peut consulter les décisions et dossiers judiciaires.
+Art. 56E (20) Communication des rapports d’audit interne
+1 Les rapports d’audits sont confidentiels. Ils sont communiqués à la commission de gestion.
+2 Ils sont également communiqués à la commission de contrôle de gestion et à la commission des finances du Grand Conseil ainsi qu’au service d’audit interne institué par la loi sur la
+surveillance de l’Etat, du 13 mars 2014, lorsqu’ils portent sur la gestion administrative et financière.
+Art. 56F(20) Exercice de la haute surveillance
+1 Lorsqu’elle est informée par l’auditeur interne d’anomalies ou de manquements ayant une importance particulière, la commission de gestion en informe la commission de contrôle de
+gestion du Grand Conseil.
+2 La commission de contrôle de gestion du Grand Conseil peut en tout temps solliciter de la Cour des comptes ou du service d’audit interne la réalisation d’un contrôle. Elle peut
+également, avec l’accord du pouvoir judiciaire, mandater un auditeur externe.
+Art. 56G(20) Rapport annuel de l’audit interne
+1 Le comité d’audit adresse à la commission de gestion, pour approbation, un rapport annuel d’activité faisant état des missions réalisées et du suivi des recommandations émises.
+2 Le rapport annuel est communiqué à la commission de contrôle de gestion du Grand Conseil, à la commission des finances, à la Cour des comptes et, pour information, au Conseil
+d’Etat.
+
 Titre VI Levée du secret de fonction
 Art. 57 Compétence du conseil supérieur de la magistrature
 1 Le conseil supérieur de la magistrature est compétent pour statuer sur la levée du secret de fonction auquel sont tenus les magistrats du pouvoir judiciaire.
@@ -481,6 +516,7 @@ Art.60 Conditions
 Le secret de fonction n’est levé que si la révélation est indispensable à la protection d’intérêts supérieurs publics ou privés.
 
 Titre VII Information
+
 Art.61 Publication de la jurisprudence
 1 Les juridictions publient leurs décisions de principe et les désignent comme telles.
 2 Elles ont la faculté de publier d’autres décisions.
@@ -519,7 +555,6 @@ c) disposent d’une bonne expérience professionnelle;
 d) disposent d’une expérience ou de connaissances suffisantes dans le domaine d’exercice de la médiation;
 e) disposent de qualifications et d’aptitudes particulières en matière de médiation;
 f) ne font l’objet d’aucune condamnation pour un crime ou un délit relatif à des faits portant atteinte à la probité et à l’honneur.
-
 Art. 68 Commission de préavis
 1 Le Conseil d’Etat instaure une commission de préavis (ci-après : la commission) composée :
 a) d’un représentant du département de la sécurité et de l’économie (19), désigné par le Conseil d’Etat;
@@ -567,6 +602,7 @@ Art. 73 Mesures
 Le Conseil d’Etat retire l’autorisation d’exercer leur fonction aux médiateurs qui :
 a) ne remplissent pas ou ne remplissent plus les conditions énumérées à l’article 67;
 b sont incapables de l’exercer notamment en raison de leur état de santé.
+
 Art. 74 Tableau
 1 Le Conseil d’Etat dresse et tient à jour un tableau des médiateurs assermentés.
 2 Le cas échéant, le tableau mentionne les qualifications particulières ou les domaines de spécialité des médiateurs.
@@ -605,7 +641,6 @@ g) désigne parmi les procureurs ou premiers procureurs ceux qui sont chargés d
 h) convoque la séance plénière du Ministère public;
 i) exerce les autres attributions que la loi lui confère.
 3 Il exerce les compétences prévues à l’alinéa 2, lettres e, f et g, après avoir consulté la séance plénière du Ministère public.
-
 Art. 80 Election des premiers procureurs
 1 Les premiers procureurs sont élus parmi les procureurs par un collège composé :
 a) du procureur général;
@@ -647,6 +682,7 @@ d) au tribunal désigné à l’article 356, alinéa 2, CPC en matière d’arbi
 3 Il exerce en outre les compétences attribuées au juge par :
 a) la LP;
 b) l’article 15 de la loi fédérale sur la protection des données, du 19 juin 1992.
+
 4 Il est compétent pour exécuter les actes d’entraide prévus par l’article 11 de la loi fédérale sur le droit international privé, du 18 décembre 1987.
 Art. 87 Juges des affaires commerciales
 Siégeant en séance plénière, le Tribunal civil désigne un ou plusieurs juges des affaires commerciales, chargés des procédures économiques, financières ou commerciales complexes.
@@ -685,7 +721,6 @@ Section 1 Tribunal des mesures de contrainte
 Art. 93 Composition
 Le Tribunal des mesures de contrainte siège dans la composition d’un juge unique.
 Art. 94 Compétence
-
 1 Le Tribunal des mesures de contrainte est la juridiction prévue par :
 a) l’article 18, alinéa 1, CPP;
 b) l’article 7, alinéa 1, lettre a, PPMin.
@@ -727,6 +762,7 @@ Le Tribunal d’application des peines et des mesures exerce les compétences qu
 
 Titre IV(12) Tribunal de protection de l’adulte et de l’enfant
 Chapitre I(12) Tribunal de protection de l’adulte et de l’enfant
+
 Art. 103 (12) Dotation
 1 Le Tribunal de protection de l’adulte et de l’enfant est doté de 8 postes de juge titulaire.
 2 Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal de protection de l’adulte et de l’enfant.
@@ -764,7 +800,6 @@ Art. 109 Conciliation volontaire
 tient lieu de conciliation obligatoire lorsque celle-ci est prévue par le CPC.
 
 Titre V Tribunal des prud’hommes
-
 Art. 110 Dotation, composition et compétence
 La dotation, la composition et la compétence du Tribunal des prud’hommes sont régies par la loi sur le Tribunal des prud’hommes, du 11 février 2010.
 
@@ -805,6 +840,7 @@ Art. 117 Dotation
 2010, sont rattachés à la chambre des prud’hommes. Ils sont désignés selon l’article 6 de cette loi parmi les juges prud’hommes ayant précédemment siégé au Tribunal des
 prud’hommes pendant 3 ans au moins. (3)
 5 12 juges assesseurs, dont 6 titulaires du brevet d’avocat et 6 bénéficiaires du titre d’expert-réviseur agréé au sens de la loi fédérale sur l’agrément et la surveillance des réviseurs, du
+
 16 décembre 2005, sont rattachés à la chambre de surveillance.(11)
 6 22 juges assesseurs, dont 6 médecins et 6 spécialistes de l’éducation, sont rattachés à la chambre pénale d’appel et de révision.
 7 20 juges assesseurs, représentants paritairement les partenaires sociaux, sont rattachés à la chambre des assurances sociales. Ils doivent bénéficier d’une formation spécifique sur
@@ -842,7 +878,6 @@ a) des appels et des recours dirigés contre les jugements du Tribunal des baux 
 b) des recours dirigés contre les décisions au fond de la commission de conciliation en matière de baux et loyers.
 
 Section 3 Chambre des prud’hommes
-
 Art. 123 Composition
 1 La chambre des prud’hommes siège dans la composition d’un juge, qui la préside, d’un juge prud’homme employeur et d’un juge prud’homme salarié.
 2 Lorsqu’une demande est fondée sur la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, la chambre des prud’hommes comprend au moins une personne de
@@ -886,6 +921,7 @@ b) la PPMin attribue à l’autorité de recours des mineurs.
 Section 2 Chambre pénale d’appel et de révision
 Art. 129 Composition
 1 La chambre pénale d’appel et de révision siège dans la composition de 3 juges.
+
 2 Lorsqu’elle statue en appel ou en révision des jugements du Tribunal criminel, elle s’adjoint 4 juges assesseurs. (11)
 3 Lorsqu’elle statue en appel des jugements du Tribunal des mineurs, elle s’adjoint 2 juges assesseurs, soit un médecin et un spécialiste de l’éducation. (11)
 Art. 130 Compétence
@@ -926,7 +962,6 @@ prépondérant au sens de l’article 86, alinéa 3, de la loi fédérale sur le
 
 Section 2 Chambre des assurances sociales
 Art. 133 (11) Composition
-
 1 La chambre des assurances sociales siège dans la composition d’un juge et 2 juges assesseurs, représentant chacun l’un des partenaires sociaux.
 2 Lorsqu’elle entend se prononcer sur une question de principe ou modifier la jurisprudence, la chambre des assurances sociales siège dans la composition de 5 juges et de 2 juges
 assesseurs, représentant chacun l’un des partenaires sociaux.
@@ -973,6 +1008,7 @@ Art. 137 Statut
 La Cour d’appel du pouvoir judiciaire n’est pas soumise :
 a) à la surveillance du conseil supérieur de la magistrature;
 b) à la gestion de la commission de gestion du pouvoir judiciaire.
+
 Art. 138 Compétence
 La Cour d’appel du pouvoir judiciaire connaît des recours dirigés contre les décisions :
 a) du conseil supérieur de la magistrature;
@@ -1013,7 +1049,6 @@ sociales de la Cour de justice.
 épuisé.
 8 Les procédures pendantes devant la Cour d’appel de la magistrature au moment de l’entrée en vigueur de la présente loi sont reprises par la Cour d’appel du pouvoir judiciaire.
 9 La Cour de justice dispose d’un délai au 1 er janvier 2013 pour respecter les articles 35, 36 et 61.
-
 Modification du 29 juin 2012
 
 10 Les dispositions des articles 14, 14a, 52, alinéas 3 et 4, du titre final du code civil suisse sont applicables aux affaires qui relèvent du Tribunal de protection de l’adulte et de
@@ -1064,6 +1099,7 @@ b) les membres de la commission de gestion du pouvoir judiciaire;
 c) les membres de la commission de préavis de la médiation.
 2 L’alinéa 1 ne s’applique pas aux personnes démissionnaires avec effet la veille de l’entrée en vigueur de la présente loi.
 3 Les postes vacants sont pourvus au gré d’une élection ou d’une nomination complémentaires.
+
 4 En dérogation à l’article 80, alinéa 1, les premiers procureurs provisoires désignés selon l’article 162, alinéas 16 à 18, de la loi sur l’organisation judiciaire, du 22 novembre 1941, sont
 maintenus de plein droit en tant que premiers procureurs.(2)
 5 L’article 17, alinéa 1, dans sa teneur du 27 mai 2011 s’applique lors du premier renouvellement du conseil supérieur de la magistrature postérieur à son adoption. (11)
@@ -1127,6 +1163,8 @@ n.t. : 15, 22;
 a. : 19/1, 19/2 (d. : 19/3-8 >> 19/1-6)
 18. n.t. : 91/1, 117/1
 19. n.t. : rectification selon 7C/1, B 2 05 (56/2, 68/1a)
+20. n. : titre VA de la 1 re partie, 56A, 56B, 56C, 56D, 56E, 56F, 56G;
+n.t. : 41/1f
 
 29.06.2012 01.01.2013
 03.09.2012 03.09.2012
@@ -1137,3 +1175,4 @@ a. : 19/1, 19/2 (d. : 19/3-8 >> 19/1-6)
 
 14.02.2014 26.04.2014
 15.02.2014 15.02.2014
+13.03.2014 01.06.2014
