@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.05"
 title: "Règlement d'organisation du Département de l'éducation et de la famille"
 lang: "fr"
-version: "2013-11-13"
-source: "https://www.lexfind.ch/tolv/58639/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/58640/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11085"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ novembre
 Règlement
 d'organisation du Département de l'éducation et de la
 famille (RO-DEF)
+
+Etat au
+er
+1 juin 2014
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
@@ -397,25 +401,29 @@ protection de
 l'adulte et de la
 jeunesse
 
-Art. 16 1Le service de protection de l'adulte et de la jeunesse assure la
+Art. 1610) 1Le service de protection de l'adulte et de la jeunesse assure la
 prévention, la promotion et la protection de la jeunesse et prend en charge les
 adultes en difficulté sociale.
 2Il gère et finance le dispositif de prise en charge ambulatoire des enfants et
 
 celui de l'accueil extrafamilial des enfants.
-3Il comprend:
+3
 
-a) l'office de protection de l'enfant de Neuchâtel;
-b) l’office de protection de l'enfant de La Chaux-de-Fonds;
-c) l'office de protection de l'adulte;
-d) l'office de l'accueil extrafamilial.
-4Ses attributions et son organisation font l'objet d'un règlement spécial10).
+Il comprend:
+
+a) l'office de protection de l'enfant (OPE);
+b) l'office de protection de l'adulte (OPA);
+c) l'office de l'accueil extrafamilial (OAEF).
+4Ses attributions et son organisation font l'objet d'un règlement spécial11).
 
 8)
 
 RSN 410.810
 RSN 414.112
 10)
+er
+Teneur selon A du 26 mai 2014 (FO 2014 N° 22) avec effet au 1 juin 2014
+11)
 RSN 213.31
 9)
 
@@ -427,12 +435,12 @@ Statistiques
 Art. 17 1Les services du département collaborent avec le service de
 statistique, en charge de la collecte, du traitement, de l’exploitation et de la
 diffusion des informations statistiques sur l’enseignement.
+2Le
+
 service de l’enseignement obligatoire bénéficie du soutien logistique et
 méthodologique du service de statistique pour la passation, la correction et
 l’analyse des épreuves cantonales et pour la production et l'exploitation de
 diverses statistiques scolaires.
-2Le
-
 Matériel scolaire
 
 Art. 18 Les responsabilités pédagogiques, financières et administratives,
