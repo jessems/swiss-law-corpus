@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 10"
 title: "Loi sur les allocations familiales"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/170644/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/170646/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30966"
 format: "pdf"
 ---
@@ -187,7 +187,7 @@ d’employeurs et de salariés.
 cantonal de compensation des allocations familiales prévu par l'article 31. (13)
 Art. 15(15) Procédure d’autorisation
 1 Les associations qui veulent obtenir une autorisation de pratiquer pour une caisse d'allocations familiales doivent présenter une demande écrite au département de l'emploi, des
-affaires sociales et de la santé(20) (ci-après : département) et joindre les statuts de la caisse, ainsi que les documents nécessaires pour déterminer si les conditions de l'article 14 sont
+affaires sociales et de la santé(21) (ci-après : département) et joindre les statuts de la caisse, ainsi que les documents nécessaires pour déterminer si les conditions de l'article 14 sont
 réalisées.
 2 La décision du département peut faire l’objet d’un recours, dans un délai de 30 jours à partir de sa notification, devant la chambre des assurances sociales de la Cour de justice (17).
 Art. 16(13) Fusion et dissolution d'une caisse; retrait de l'autorisation
@@ -195,7 +195,7 @@ Art. 16(13) Fusion et dissolution d'une caisse; retrait de l'autorisation
 la dissolution.(15)
 2 Lorsque l'une des conditions énumérées à l'article 14 n'est plus remplie de façon permanente ou que les organes d'une caisse se sont rendus coupables de manquements graves et
 réitérés à leurs devoirs, le département retire l'autorisation de pratiquer ou dissout la caisse. La décision du département peut faire l’objet d’un recours, dans un délai de 30 jours à partir
-de sa notification, devant la chambre des assurances sociales de la Cour de justice(17).(15)
+de sa notification, devant la chambre des assurances sociales de la Cour de justice(17).
 3 L'excédent de liquidation est versé au fonds cantonal de compensation des allocations familiales, sous réserve d'une reprise de cet excédent par une autre caisse ou par les
 associations fondatrices, pour les allocations familiales de leurs membres, lorsqu'il y a fusion ou dissolution.
 Art. 17 Contrôle et révision
@@ -301,9 +301,8 @@ b) les frais de gestion. (13)
 a) 1 président désigné par le Conseil d’Etat;
 b) 4 membres désignés par les partenaires sociaux en fonction de leurs compétences en matière d’assurances sociales et de gestion financières, à raison de deux pour l’Union
 des associations patronales genevoises et 2 pour la Communauté genevoise d’action syndicale;
-c) 1 représentant du département (20).(10)
+c) 1 représentant du département (21).
 5 Le fonds est exonéré des impôts cantonaux et communaux.
-6 Le contrôle périodique du fonds est assuré par l’Inspection cantonale des finances.
 Art. 32(13) Compétences et fonctionnement du conseil d'administration du fonds cantonal de compensation
 1 Le conseil d'administration veille à l'équilibre financier du fonds de compensation en constituant une réserve adéquate de couverture des risques de fluctuation.
 2 Il est chargé de collecter les données à l'intention des autorités fédérales.
@@ -340,8 +339,8 @@ de la procédure.
 être formé recours.
 Art. 38A(16) Recours et action
 1 Les décisions sur opposition, et celles contre lesquelles la voie de l’opposition n’est pas ouverte, peuvent faire l’objet d’un recours auprès de la chambre des assurances sociales de
-
 la Cour de justice, dans un délai de 30 jours à partir de leur notification.
+
 2 La chambre des assurances sociales de la Cour de justice, saisie par la voie d’action directe, statue sur les différends entre caisses d’allocations familiales relatifs à l’application de la
 présente loi.
 Art. 38B(9) Révision et reconsidération
@@ -468,6 +467,7 @@ L sur les allocations familiales
 01.01.2011
 23.06.2011
 16.11.2012
+13.03.2014
 15.05.2014
 
 01.01.2011
@@ -476,6 +476,7 @@ L sur les allocations familiales
 01.01.2011
 01.01.2012
 01.01.2013
+01.06.2014
 15.05.2014
 
 Modifications et commentaire :
@@ -503,4 +504,5 @@ a. : 9, 31/7, 42
 17. n.t. : rectification selon 7C/1, B 2 05 (15/2, 16/2)
 18. n.t. : 8, 27/3
 19. n.t. : 2/c, 2/d, 27/2
-20. n.t. : rectification selon 7C/1, B 2 05 (15/1, 31/4c)
+20. a. : 31/6
+21. n.t. : rectification selon 7C/1, B 2 05 (15/1, 31/4c)
