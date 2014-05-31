@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 06.01"
 title: "Règlement d'application de la loi sur le financement de la solidarité internationale"
 lang: "fr"
-version: "2014-03-12"
-source: "https://www.lexfind.ch/tolv/169510/fr"
+version: "2014-06-01"
+source: "https://www.lexfind.ch/tolv/169511/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30860"
 format: "pdf"
 ---
@@ -145,8 +145,7 @@ Art. 14 Contrôles
 1 Le département a le droit d'exiger en tout temps des organismes subventionnés la production de leurs livres et pièces comptables, ainsi que tout autre document utile.
 2 Il vérifie que les fonds octroyés pour un projet ne sont ni thésaurisés ni utilisés à d'autres fins que celles prévues.
 3 Il peut avoir recours à une évaluation indépendante des projets et procède ponctuellement à un contrôle sur le terrain.
-4 Les comptes et la gestion des entités bénéficiant de subventions sont contrôlés, conformément aux dispositions de la loi sur la surveillance de la gestion administrative et financière
-et l'évaluation des politiques publiques, du 19 janvier 1995.
+4 Les comptes et la gestion des entités bénéficiant de subventions sont contrôlés, conformément aux dispositions de la loi sur la surveillance de l'Etat, du 13 mars 2014. (8)
 Art. 15 Réexamen
 1 Lorsque des éléments importants d'un projet se sont modifiés au point que celui-ci ne répond plus aux critères fixés dans le présent règlement, le département peut supprimer la
 subvention octroyée et exiger la restitution des fonds déjà versés.
@@ -185,6 +184,7 @@ fonctionnement courant de l'Etat, hors imputations internes, consacré à la sol
 Modification du 29 novembre 2006
 
 3 Pour les années 2006, 2007 et 2008, et en dérogation à l'article 19, le Conseil d'Etat fixe chaque année le montant total, en pourcentage du budget de fonctionnement courant de
+
 l'Etat (hors imputations internes, subventions redistribuées, CR autofinancés et autres) consacré à la solidarité internationale. (1)
 
 RSG
@@ -216,12 +216,14 @@ Entrée en vigueur
 03.09.2012
 04.03.2013
 05.03.2014
+28.05.2014
 
 18.05.2010
 07.07.2011
 03.09.2012
 04.03.2013
 12.03.2014
+01.06.2014
 
 Modifications :
 1. n. : 3/1f, 3/1g, 5/5, 9/3, 21/3;
@@ -233,3 +235,4 @@ n.t. : 11/3
 5. n.t. : rectification selon 7C/1, B 2 05 (4/1, 4/3, 11/2d, 11/2e)
 6. n.t. : rectification selon 7C/1, B 2 05 (4/2, 9/3)
 7. n. : 5/6, 5/7; n.t. : 4/1, 4/3, 5/4, 8/2, 8/5, 11
+8. n.t. : 14/4
