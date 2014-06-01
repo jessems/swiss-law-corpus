@@ -4,14 +4,14 @@ sr: "0.747.305.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/983_1025_1031"
 title: "Convention du 6 mars 1948 portant création de l'organisation maritime internationale (avec annexes)"
 lang: "fr"
-version: "2008-12-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/983_1025_1031/20081207/fr/xml/fedlex-data-admin-ch-eli-cc-1958-983_1025_1031-20081207-fr-xml-1.xml"
+version: "2014-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/983_1025_1031/20140602/fr/xml/fedlex-data-admin-ch-eli-cc-1958-983_1025_1031-20140602-fr-xml.xml"
 format: "akn"
 ---
 
 0.747.305.91
 
-<sup></sup>RO **1958** 1025; FF **1954** II 473
+RO **1958** 1025; FF **1954** II 473
 
 Texte original
 
@@ -19,7 +19,7 @@ Convention<br>portant création de l’organisation maritime internationale<sup>
 
 Conclue à Genève le 6 mars 1948<br>Approuvée par l’Assemblée fédérale le 6 juin 1955[^2]<br>Entrée en vigueur le 17 mars 1958
 
-(État le 7 décembre 2008)
+(État le 2 juin 2014)
 
 Les états parties à la présente convention
 
@@ -62,21 +62,19 @@ Tous les États peuvent devenir membres de l’Organisation aux conditions prév
 
 ###### Art. 5
 
-Les Membres des Nations Unies peuvent devenir membres de l’Organisation en adhérant à la Convention conformément aux dispositions de l’art. 76[^7].
+Les Membres des Nations Unies peuvent devenir membres de l’Organisation en adhérant à la Convention conformément aux dispositions l’art. 76[^7].
 
 ###### Art. 6
 
-Les États non membres des Nations Unies qui ont été invités à envoyer des représentants à la Conférence maritime des Nations Unies convoquée à Genève le 19 février 1948 peuvent devenir membres en adhérant à la Convention conformément aux dispositions de l’art. 76.
+Les États non membres des Nations Unies qui ont été invités à envoyer des représentants à la Conférence maritime des Nations Unies convoquée à Genève le 19 février 1948 peuvent devenir membres en adhérant à la Convention conformément aux dispositions de l’art. 71.
 
 ###### Art. 7
 
-Tout État qui n’a pas qualité pour devenir membre en vertu de l’art. 5 ou de l’art. 6 peut demander, par l’intermédiaire du Secrétaire général de l’Organisation, à devenir membre; il sera admis comme membre quand il aura adhéré à la Convention conformément aux dispositions de l’art. 76, à condition que, sur la recommandation du Conseil, sa demande d’admission ait été agréée par les deux tiers des membres de l’Organisation autres que les membres associés.
+Tout État qui n’a pas qualité pour devenir membre en vertu de l’art. 5 ou de l’art. 6 peut demander, par l’intermédiaire du Secrétaire général de l’Organisation, à devenir membre; il sera admis comme membre quand il aura adhéré à la Convention conformément aux dispositions de l’art. 71, à condition que, sur la recommandation du Conseil, sa demande d’admission ait été agréée par les deux tiers des membres de l’Organisation autres que les membres associés.
 
 ###### Art. 8
 
-Tout territoire ou groupe de territoires auquel la Convention a été rendue applicable, en vertu de l’art. 77[^8], par le Membre qui assure ses relations internationales ou par les Nations Unies, peut devenir membre associé de l’Organisation par notification écrite
-
-donnée au Secrétaire général de l’Organisation par notification écrite donnée au Secrétaire général de l’Organisation des Nations Unies par le membre responsable, ou, le cas échéant, par l’Organisation des Nations Unies.
+Tout territoire ou groupe de territoires auquel la Convention a été rendue applicable, en vertu de l’art. 77[^8], par le Membre qui assure ses relations internationales ou par les Nations Unies, peut devenir membre associé de l’Organisation par notification écrite donnée au Secrétaire général de l’Organisation par notification écrite donnée au Secrétaire général de l’Organisation des Nations Unies par le membre responsable, ou, le cas échéant, par l’Organisation des Nations Unies.
 
 ###### Art. 9[^9]
 
@@ -119,9 +117,10 @@ Les fonctions de l’Assemblée sont les suivantes:
 - g) voter le budget et déterminer le fonctionnement financier de l’Organisation, conformément à la partie XIII[^12];
 - h) examiner les dépenses et approuver les comptes de l’Organisation;
 - i) remplir les fonctions dévolues à l’Organisation, sous la réserve que l’Assemblée renverra au Conseil les questions visées aux par. a) et b) de l’art. 2 pour qu’il formule, à leur sujet, des recommandations ou propose des instruments appropriés; sous réserve en outre que tous instruments ou recommandations soumis par le Conseil à l’Assemblée et que celle-ci n’aura pas acceptés seront renvoyés au Conseil pour nouvel examen, accompagnés éventuellement des observations de l’Assemblée;
-- j) recommander aux Membres l’adoption de règles et de directives relatives à la sécurité maritime, à la prévention de la pollution des mers par les navires, à la lutte contre cette pollution et à d’autres questions concernant les effets de la navigation maritime sur le milieu marin assignées à l’Organisation aux termes ou en vertu d’instruments internationaux, ou l’adoption d’amendements à ces règles et directives qui lui ont été soumis;
+- j) recommander aux Membres l’adoption de règles et de directives relatives à la sécurité maritime, à la prévention de la pollution des mers par les navires, à la lutte contre cette pollution et à d’autres questions concernant les effets
+- de la navigation maritime sur le milieu marin assignées à l’Organisation aux termes ou en vertu d’instruments internationaux, ou l’adoption d’amendements à ces règles et directives qui lui ont été soumis;
 - k) prendre toute mesure qu’elle jugerait appropriée pour favoriser la coopération technique conformément aux dispositions de l’al. e) de l’art. 2, en tenant compte des besoins propres aux pays en développement;
-- l)[^13] décider de réunir une conférence internationale ou de suivre toute autre procédure appropriée pour l’adoption des convention internationales ou des amendements à des conventions internationales élaborés par le Comité de la sécurité maritime, le Comité juridique, le Comité de la protection du milieu marin, le Comité de la coopération technique, le Comité de la simplification des formalités ou par d’autres organes de l’Organisation;
+- l) [^13] décider de réunir une conférence internationale ou de suivre toute autre procédure appropriée pour l’adoption des convention internationales ou des amendements à des conventions internationales élaborés par le Comité de la sécurité maritime, le Comité juridique, le Comité de la protection du milieu marin, le Comité de la coopération technique, le Comité de la simplification des formalités ou par d’autres organes de l’Organisation;
 - m) renvoyer au Conseil, pour examen ou décision, toute affaire de la compétence de l’Organisation, étant entendu, toutefois que la charge de faire des recommandations, prévue à l’al. j) du présent article, ne doit pas être déléguée.
 
 # Partie VI Le Conseil
@@ -510,7 +509,7 @@ Fait à Genève, le 6 mars 1948
 
 Annexe I
 
-Annexe II
+*Annexe II*
 
 (Mentionnée à l’art. 70[^53])
 
@@ -532,9 +531,9 @@ Section 3
 
 Pour l’application des dispositions des sections 1 et 2 de la présente Annexe, les membres se conformeront, dans la mesure du possible, aux clauses types de la Convention générale sur les privilèges et immunités des institutions spécialisées.
 
-# Champ d'application le 2 mai 2007[^54]
+Champ d’application le 2 juin 2014
 
-| États parties | Ratification<br>Adhésion (A)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
+| Etats parties | Ratification Adhésion (A) Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 28 février | 1995 | 28 février | 1995 |
 | Albanie | 24 mai | 1993 | 24 mai | 1993 |
@@ -565,8 +564,8 @@ Pour l’application des dispositions des sections 1 et 2 de la présente Annexe
 | Cap-Vert | 24 août | 1976 | 24 août | 1976 |
 | Chili | 17 février | 1972 | 17 février | 1972 |
 | Chine | 1<sup>er</sup> mars | 1973 | 1<sup>er</sup> mars | 1973 |
-| [tab]Hong Kong<sup>a</sup> | 1<sup>er</sup> juillet | 1997 | 1<sup>er</sup> juillet | 1997 |
-| [tab]Macao<sup>b</sup> | 19 décembre | 1999 | 19 décembre | 1999 |
+| [tab] Hong Kong<sup>a</sup> | 1<sup>er</sup> juillet | 1997 | 1<sup>er</sup> juillet | 1997 |
+| [tab] Macao<sup>b</sup> | 19 décembre | 1999 | 19 décembre | 1999 |
 | Chypre | 21 novembre | 1973 | 21 novembre | 1973 |
 | Colombie | 19 novembre | 1974 | 19 novembre | 1974 |
 | Comores | 3 août | 2001 | 3 août | 2001 |
@@ -579,18 +578,18 @@ Pour l’application des dispositions des sections 1 et 2 de la présente Annexe
 | Croatie | 8 juillet | 1992 | 8 juillet | 1992 |
 | Cuba<sup>*</sup> | 6 mai | 1966 | 6 mai | 1966 |
 | Danemark<sup>*</sup> | 3 juin | 1959 | 3 juin | 1959 |
-| [tab]Îles Féroé | 18 décembre | 2002 | 18 décembre | 2002 |
+| [tab] Iles Féroé | 18 décembre | 2002 | 18 décembre | 2002 |
 | Djibouti | 20 février | 1979 | 20 février | 1979 |
 | Dominique | 18 décembre | 1979 | 18 décembre | 1979 |
-| Égypte | 17 mars | 1958 | 17 mars | 1958 |
+| Egypte | 17 mars | 1958 | 17 mars | 1958 |
 | El Salvador | 12 février | 1981 | 12 février | 1981 |
-| Émirats arabes unis | 4 mars | 1980 | 4 mars | 1980 |
-| Équateur<sup>*</sup> | 12 juillet | 1956 | 17 mars | 1958 |
-| Érythrée | 31 août | 1993 | 31 août | 1993 |
+| Emirats arabes unis | 4 mars | 1980 | 4 mars | 1980 |
+| Equateur<sup>*</sup> | 12 juillet | 1956 | 17 mars | 1958 |
+| Erythrée | 31 août | 1993 | 31 août | 1993 |
 | Espagne<sup>*</sup> | 23 janvier | 1962 | 23 janvier | 1962 |
 | Estonie | 31 janvier | 1992 | 31 janvier | 1992 |
-| États-Unis<sup>*</sup> | 17 août | 1950 | 17 mars | 1958 |
-| Éthiopie | 3 juillet | 1975 | 3 juillet | 1975 |
+| Etats-Unis<sup>*</sup> | 17 août | 1950 | 17 mars | 1958 |
+| Ethiopie | 3 juillet | 1975 | 3 juillet | 1975 |
 | Fidji | 14 mars | 1983 | 14 mars | 1983 |
 | Finlande<sup>*</sup> | 21 avril | 1959 | 21 avril | 1959 |
 | France | 9 avril | 1952 | 17 mars | 1958 |
@@ -608,7 +607,8 @@ Pour l’application des dispositions des sections 1 et 2 de la présente Annexe
 | Haïti | 23 juin | 1953 | 17 mars | 1958 |
 | Honduras | 23 août | 1954 | 17 mars | 1958 |
 | Hongrie | 10 juin | 1970 | 10 juin | 1970 |
-| Îles Marshall | 26 mars | 1998 | 26 mars | 1998 |
+| Iles Cook | 18 juillet | 2008 | 18 juillet | 2008 |
+| Iles Marshall | 26 mars | 1998 | 26 mars | 1998 |
 | Inde<sup>*</sup> | 6 janvier | 1959 | 6 janvier | 1959 |
 | Indonésie<sup>*</sup> | 18 janvier | 1961 | 18 janvier | 1961 |
 | Iran | 2 janvier | 1958 | 17 mars | 1958 |
@@ -653,13 +653,17 @@ Pour l’application des dispositions des sections 1 et 2 de la présente Annexe
 | Norvège<sup>*</sup> | 29 décembre | 1958 | 29 décembre | 1958 |
 | Nouvelle-Zélande | 9 novembre | 1960 | 9 novembre | 1960 |
 | Oman | 30 janvier | 1974 | 30 janvier | 1974 |
+| Ouganda | 30 juin | 2009 | 30 juin | 2009 |
 | Pakistan | 21 novembre | 1958 | 21 novembre | 1958 |
+| Palaos | 8 septembre | 2011 | 8 septembre | 2011 |
 | Panama | 31 décembre | 1958 | 31 décembre | 1958 |
 | Papouasie-Nouvelle-Guinée | 6 mai | 1976 | 6 mai | 1976 |
 | Paraguay | 15 mars | 1993 | 15 mars | 1993 |
 | Pays-Bas | 31 mars | 1949 | 17 mars | 1958 |
-| [tab]Antilles néerlandaises | 3 octobre | 1949 | 17 mars | 1958 |
-| [tab]Aruba<sup>c</sup> | 1<sup>er</sup> janvier | 1986 | 1<sup>er</sup> janvier | 1986 |
+| [tab] Aruba<sup>c</sup> | 1<sup>er</sup> janvier | 1986 | 1<sup>er</sup> janvier | 1986 |
+| Curaçao | 3 octobre | 1949 | 17 mars | 1958 |
+| Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 3 octobre | 1949 | 17 mars | 1958 |
+| Sint Maarten | 3 octobre | 1949 | 17 mars | 1958 |
 | Pérou | 15 avril | 1968 | 15 avril | 1968 |
 | Philippines | 9 novembre | 1964 | 9 novembre | 1964 |
 | Pologne<sup>*</sup> | 16 mars | 1960 | 16 mars | 1960 |
@@ -674,7 +678,7 @@ Pour l’application des dispositions des sections 1 et 2 de la présente Annexe
 | Saint-Kitts-et-Nevis | 8 octobre | 2001 | 8 octobre | 2001 |
 | Saint-Marin | 12 mars | 2002 | 12 mars | 2002 |
 | Saint-Vincent-et-les Grenadines | 29 avril | 1981 | 29 avril | 1981 |
-| Salomon, Îles | 27 juin | 1988 | 27 juin | 1988 |
+| Salomon, Iles | 27 juin | 1988 | 27 juin | 1988 |
 | Samoa | 25 octobre | 1996 | 25 octobre | 1996 |
 | Sao Tomé-et-Principe | 9 juillet | 1990 | 9 juillet | 1990 |
 | Sénégal | 7 novembre | 1960 | 7 novembre | 1960 |
@@ -713,7 +717,7 @@ Pour l’application des dispositions des sections 1 et 2 de la présente Annexe
 | b | Du 2 février 1990 au 19 décembre 1999, la Convention était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. A partir du 20 décembre 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 13 avril 1987, la Convention est également applicable à la RAS Macao à partir du 20 décembre 1999 |  |  |  |
 | c | Au 1<sup>er</sup> janvier 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis son autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le fonctionnement des relations constitutionnelles internes au sein du Royaume. |  |  |  |
 
-## Réserves et déclarations
+Réserves et déclarations
 
 Cambodge
 
@@ -733,17 +737,17 @@ Le Gouvernement danois approuve le programme de travail adopté à la première 
 
 Si l’Organisation venait à s’occuper de question revêtant un caractère purement commercial ou économique, le Gouvernement danois pourrait être amené à invoquer les dispositions de l’art. 59 de la Convention, relatif au retrait des membres de l’Organisation.
 
-Équateur
+Equateur
 
-Le Gouvernement équatorien déclare que les mesures protectionnistes adoptées en ce qui concerne sa marine marchande nationale et la flotte marchande de la Grande Colombie (Flotta Mercante Grancolombiana), dont les navires sont considérés comme équatoriens du fait de la participation que le Gouvernement Équatorien possède dans ladite flotte, ont uniquement pour objet de favoriser le développement de la marine marchande nationale et de la flotte marchande de la Grande Colombie et sont conformes aux buts de l’Organisation maritime intergouvernementale, tels qu’ils sont définis à l’art. 1, b, de la Convention. En conséquence, le Gouvernement équatorien examinera à nouveau toutes recommandations que l’Organisation pourra formuler à ce sujet.
+Le Gouvernement équatorien déclare que les mesures protectionnistes adoptées en ce qui concerne sa marine marchande nationale et la flotte marchande de la Grande Colombie (Flotta Mercante Grancolombiana), dont les navires sont considérés comme équatoriens du fait de la participation que le Gouvernement Equatorien possède dans ladite flotte, ont uniquement pour objet de favoriser le développement de la marine marchande nationale et de la flotte marchande de la Grande Colombie et sont conformes aux buts de l’Organisation maritime intergouvernementale, tels qu’ils sont définis à l’art. 1, b, de la Convention. En conséquence, le Gouvernement équatorien examinera à nouveau toutes recommandations que l’Organisation pourra formuler à ce sujet.
 
 Espagne
 
 … l’Organisation maritime consultative intergouvernementale ne pourra étendre son action à des questions d’ordre économique ou commercial et devra se limiter à l’examen des questions de caractère technique.
 
-États-Unis
+Etats-Unis
 
-Étant entendu qu’aucune des dispositions de la Convention relative à la création d’une Organisation intergouvernementale consultative de la navigation maritime ne vise à modifier la législation nationale concernant les pratiques commerciales restrictives, il est déclaré par la présente que la ratification de la Convention par le Gouvernement des États-Unis n’a et n’aura pas pour effet de changer ou de modifier en aucune façon l’application des lois des États-Unis dirigées contre les trusts.
+Etant entendu qu’aucune des dispositions de la Convention relative à la création d’une Organisation intergouvernementale consultative de la navigation maritime ne vise à modifier la législation nationale concernant les pratiques commerciales restrictives, il est déclaré par la présente que la ratification de la Convention par le Gouvernement des Etats-Unis n’a et n’aura pas pour effet de changer ou de modifier en aucune façon l’application des lois des Etats-Unis dirigées contre les trusts.
 
 Finlande
 
@@ -785,7 +789,7 @@ En devenant membre de l’Organisation, le Gouvernement du Royaume du Maroc tien
 
 Mexique
 
-le Gouvernement des États-Unis du Mexique, en adhérant à la Convention relative à la création d’une Organisation intergouvernementale consultative de la navigation maritime, considère qu’aucune disposition de ladite Convention ne vise à modifier les législations nationales touchant les pratiques commerciales restrictives et déclare expressément que l’adhésion du Mexique à cet instrument n’a pas et n’aura pas pour effet de modifier en quoi que ce soit l’application des lois contre les monopoles en vigueur sur le territoire de la République mexicaine.
+le Gouvernement des Etats-Unis du Mexique, en adhérant à la Convention relative à la création d’une Organisation intergouvernementale consultative de la navigation maritime, considère qu’aucune disposition de ladite Convention ne vise à modifier les législations nationales touchant les pratiques commerciales restrictives et déclare expressément que l’adhésion du Mexique à cet instrument n’a pas et n’aura pas pour effet de modifier en quoi que ce soit l’application des lois contre les monopoles en vigueur sur le territoire de la République mexicaine.
 
 Norvège
 
@@ -812,9 +816,9 @@ Turquie
 [^1]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 14 nov. 1975, approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le 10 nov. 1984 (RO 1982 671 670; FF 1980 II 721).
 [^2]: RO 1958 1023
 [^3]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 14 nov. 1975, approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le 10 nov. 1984 (RO 1982 671 670; FF 1980 II 721).
-[^4]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 17 nov. 1977, approuvée par l’Ass. fèd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le 10 nov. 1984 (RO 1984 1268, 1982 670; FF 1980 II 721).
+[^4]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 17 nov. 1977, approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le 10 nov. 1984 (RO 1984 1268, 1982 670; FF 1980 II 721).
 [^5]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 17 nov. 1977, approuvée par l’Ass. féd. le 9 déc. 1980, et en vigueur pour la Suisse depuis le 10 nov. 1984 (RO 1984 1268, 1982 670; FF 1980 II 721).
-[^6]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 17 nov. 1977, approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le 10 nov. 1984 (RO 1984 1268, 1982 670; FF 1980 II 721). Selon la même disposition, les anciens articles 3 à 31 deviennent les articles 2 à 30 et les références aux articles qui figurent dans le texte de la convention pour modifiées en conséquence.
+[^6]: Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 17 nov. 1977, approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le 10 nov. 1984 (RO 1984 1268, 1982 670; FF 1980 II 721). Selon la même disp., les anciens articles 3 à 31 deviennent les articles 2 à 30 et les références aux articles qui figurent dans le texte de la convention pour modifiées en conséquence.
 [^7]: Nouvelle référence selon les Am. adoptés par l’Assemblée générale de l’OMCI le 7 nov. 1991, en vigueur pour la Suisse depuis le 7 déc. 2008 (RO 2025 438). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
 [^8]: Nouvelle référence selon les Am. adoptés par l’Assemblée générale de l’OMCI le 7 nov. 1991, en vigueur pour la Suisse depuis le 7 déc. 2008 (RO 2025 438).
 [^9]: Nouvelle teneur selon la Résolution de l’Assemblée de l’OMCI du 17 oct. 1974, approuvée par l’Ass. féd. le 24 sept. 1975 et en vigueur pour la Suisse depuis le 1er avril 1978 (RO 1978 365, 1977 1074 art. 1er let. d; FF 1975 I 937).
@@ -862,4 +866,3 @@ Turquie
 [^51]: Nouvelle référence selon les Am. adoptés par l’Assemblée générale de l’OMCI le 7 nov. 1991, en vigueur pour la Suisse depuis le 7 déc. 2008 (RO 2025 438).
 [^52]: Nouvelle référence selon les Am. adoptés par l’Assemblée générale de l’OMCI le 7 nov. 1991, en vigueur pour la Suisse depuis le 7 déc. 2008 (RO 2025 438).
 [^53]: Nouvelle référence selon les Am. adoptés par l’Assemblée générale de l’OMCI le 7 nov. 1991, en vigueur pour la Suisse depuis le 7 déc. 2008 (RO 2025 438).
-[^54]: Une version du champ d’application mise à jour est publiée sur la plateforme de publication du droit fédéral «Fedlex» à l’adresse suivante: www.fedlex.admin.ch/fr/treaty .
