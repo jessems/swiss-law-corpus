@@ -4,14 +4,14 @@ sr: "0.747.305.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/983_1025_1031"
 title: "Convenzione del 6 marzo 1948 istitutiva dell'Organizzazione marittima internazionale (con All.)"
 lang: "it"
-version: "2008-12-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/983_1025_1031/20081207/it/xml/fedlex-data-admin-ch-eli-cc-1958-983_1025_1031-20081207-it-xml-1.xml"
+version: "2014-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/983_1025_1031/20140602/it/xml/fedlex-data-admin-ch-eli-cc-1958-983_1025_1031-20140602-it-xml.xml"
 format: "akn"
 ---
 
 0.747.305.91
 
-<sup></sup>RU **1958** 1031; FF **1954** II 473 ediz. franc. **19**54 II ediz. ted.
+<sup></sup>
 
 Traduzione[^1]
 
@@ -19,7 +19,7 @@ Convenzione istitutiva<br>dell’Organizzazione marittima internazionale<sup>[^2
 
 Conchiusa a Ginevra il 6 marzo 1948<br>Approvata dall’Assemblea federale il 6 giugno 1955[^3]<br>Entrata in vigore il 17 marzo 1958
 
-(Stato 7 dicembre 2008)
+(Stato 2 giugno 2014)
 
 Gli stati che partecipano alla presente convenzione decidono di istituire l’Organizzazione marittima internazionale (chiamata qui di seguito «l’Organizzazione»).
 
@@ -173,7 +173,7 @@ Il consiglio sottoporrà all’Assemblea i rendiconti finanziari dell’Organizz
 
 a) Il Consiglio può conchiudere accordi o prendere disposizioni concernenti i rapporti con le altre organizzazioni, conformemente alle disposizioni della Parte XVI[^22]. Questi accordi e queste disposizioni soggiacciono all’approvazione dell’Assemblea.
 
-b) Tenuto conto delle disposizioni della Parte XVI e dei rapporti intrattenuti con altri organismi dai rispettivi comitati in virtù degli articoli 28, 33, 38, 43 e 48, il Consiglio assicura, tra le sessioni dell’Assemblea, le relazioni con le altre organizzazioni.[^23]
+b) Tenuto conto delle disposizioni della Parte XVI e dei rapporti intrattenuti con altri organismi dai rispettivi comitati in virtù degli articoli 28, 33, 38, 43 e 48, il Consiglio assicura, tra le sessioni dell’Assemblea, le relazioni con le altre organizzazioni. [^23]
 
 ###### Art. 26[^24]
 
@@ -433,11 +433,11 @@ Ogni membro si impegna ad applicare le disposizioni dell’Allegato II della pre
 
 ###### Art. 71[^45]
 
-I testi dei progetti d’emendamenti alla Convenzione sono comunicati ai Membri dalla Segreteria generale sei mesi almeno primo che siano sottoposti all’esame dell’Assemblea. Gli emendamenti sono adottati dall’Assemblea alla maggioranza di due terzi dei voti. Dodici mesi dopo la sua approvazione da parte dei due terzi dei Membri dell’Organizzazione, esclusi i Membri associati, ogni emendamento entra in vigore per tutti i Membri. Se, entro un termine di 60 giorni dall’inizio di questo periodo di dodici mesi, un Membro comunica il ritiro dall’Organizzazione a cagione di un emendamento, il ritiro ha effetto, nonostante le disposizioni dell’articolo 78[^46], alla data in cui entra in vigore l’emendamento.
+I testi dei progetti d’emendamenti alla Convenzione sono comunicati ai Membri dalla Segreteria generale sei mesi almeno primo che siano sottoposti all’esame dell’Assemblea. Gli emendamenti sono adottati dall’Assemblea alla maggioranza di due terzi dei voti. Dodici mesi dopo la sua approvazione da parte dei due terzi dei Membri dell’Organizzazione, esclusi i Membri associati, ogni emendamento entra in vigore per tutti i Membri. Se, entro un termine di 60 giorni dall’inizio di questo periodo di dodici mesi, un Membro comunica il ritiro dall’Organizzazione a cagione di un emendamento, il ritiro ha effetto, nonostante le disposizioni dell’articolo 58, alla data in cui entra in vigore l’emendamento.
 
 ###### Art. 72
 
-Ogni emendamento, approvato conformemente alle disposizioni dell’articolo 71[^47], è depositato presso il Segretario generale dell’Organizzazione delle Nazioni Unite, che immediatamente ne comunicherà il testo a tutti i membri.
+Ogni emendamento, approvato conformemente alle disposizioni dell’articolo 71[^46], è depositato presso il Segretario generale dell’Organizzazione delle Nazioni Unite, che immediatamente ne comunicherà il testo a tutti i membri.
 
 ###### Art. 73
 
@@ -445,13 +445,13 @@ Le dichiarazioni o accettazioni previste nell’articolo 71 sono notificate medi
 
 # Parte XIX Interpretazione
 
-###### Art. 74[^48]
+###### Art. 74[^47]
 
 Ogni questione o disputa riguardante l’interpretazione o l’applicazione della Convenzione verrà demandata all’Assemblea per la sua soluzione, o verrà risolta in qualsiasi altro modo sul quale si accorderanno le Parti in disputa. Nulla nel presente articolo preclude a qualsiasi organo dell’Organizzazione la possibilità di risolvere una qualsiasi questione o disputa che possa sorgere nell’esercizio delle sue funzioni.
 
 ###### Art. 75
 
-Qualsiasi questione giuridica che non possa essere regolata con i rimedi indicati nell’articolo 74[^49] può essere deferita dall’Organizzazione alla Corte Internazionale di Giustizia per parere consultivo conformemente all’articolo 96 della Carta delle Nazioni Unite[^50].
+Qualsiasi questione giuridica che non possa essere regolata con i rimedi indicati nell’articolo 74[^48] può essere deferita dall’Organizzazione alla Corte Internazionale di Giustizia per parere consultivo conformemente all’articolo 96 della Carta delle Nazioni Unite[^49].
 
 # Parte XX Disposizioni varie
 
@@ -473,19 +473,19 @@ b. La presente Convenzione si applica ai territori di cui i membri assicurano le
 
 c. Qualunque dichiarazione fatta conformemente alla lettera a del presente articolo è comunicata al Segretario generale dell’Organizzazione delle Nazioni Unite, il quale ne manda copia a tutti gli Stati invitati alla Conferenza marittima delle Nazioni Unite, come pure a tutti gli altri Stati che fossero divenuti membri.
 
-d. Nel caso in cui, in virtù di un accordo di amministrazione fiduciaria, l’Organizzazione delle Nazioni Unite è l’Autorità incaricata dell’amministrazione di certi territori, l’Organizzazione delle Nazioni Unite può accettare la Convenzione in nome di uno, di alcuni o di tutti i territori sotto la sua amministrazione fiduciaria, conformemente alla procedura indicata nell’articolo 76[^51].
+d. Nel caso in cui, in virtù di un accordo di amministrazione fiduciaria, l’Organizzazione delle Nazioni Unite è l’Autorità incaricata dell’amministrazione di certi territori, l’Organizzazione delle Nazioni Unite può accettare la Convenzione in nome di uno, di alcuni o di tutti i territori sotto la sua amministrazione fiduciaria, conformemente alla procedura indicata nell’articolo 76[^50].
 
 ###### Art. 78 Recesso
 
 a. I membri possono recedere dall’Organizzazione mediante notificazione scritta al Segretario generale delle Nazioni Unite. Questi ne informa immediatamente gli altri membri e il Segretario generale dell’Organizzazione. La notificazione del recesso può essere fatta in qualunque momento dopo un periodo di dodici mesi a contare dalla data dell’entrata in vigore della Convenzione. Il recesso ha effetto dodici mesi dopo il ricevimento della notificazione scritta da parte del Segretario generale dell’Organizzazione delle Nazioni Unite.
 
-b. L’applicazione della Convenzione ai territori o gruppi di territori indicati nell’articolo 77[^52] può cessare in qualunque momento mediante notificazione scritta indirizzata al Segretario generale dell’Organizzazione delle Nazioni Unite da parte del membro incaricato delle loro relazioni esterne oppure delle Nazioni Unite se si tratta di territorio del quale esse hanno l’amministrazione fiduciaria. Il Segretario generale delle Nazioni Unite ne dà immediatamente avviso a tutti i membri e al Segretario generale dell’Organizzazione. La notificazione ha effetto dodici mesi dopo la data nella quale essa è giunta al Segretario generale delle Nazioni Unite.
+b. L’applicazione della Convenzione ai territori o gruppi di territori indicati nell’articolo 77[^51] può cessare in qualunque momento mediante notificazione scritta indirizzata al Segretario generale dell’Organizzazione delle Nazioni Unite da parte del membro incaricato delle loro relazioni esterne oppure delle Nazioni Unite se si tratta di territorio del quale esse hanno l’amministrazione fiduciaria. Il Segretario generale delle Nazioni Unite ne dà immediatamente avviso a tutti i membri e al Segretario generale dell’Organizzazione. La notificazione ha effetto dodici mesi dopo la data nella quale essa è giunta al Segretario generale delle Nazioni Unite.
 
 # Parte XXI Entrata in vigore
 
 ###### Art. 79
 
-La presente Convenzione entra in vigore allorché vi avranno aderito conformemente all’articolo 76[^53] ventun nazioni, sette delle quali devono possedere un tonnellaggio complessivo pari, almeno, a un milione di tonnellate di stazza lorda.
+La presente Convenzione entra in vigore allorché vi avranno aderito conformemente all’articolo 76[^52] ventun nazioni, sette delle quali devono possedere un tonnellaggio complessivo pari, almeno, a un milione di tonnellate di stazza lorda.
 
 ###### Art. 80
 
@@ -509,7 +509,7 @@ Allegato I
 
 Allegato II
 
-(indicato nell’art. 70[^54])
+(indicato nell’art. 70[^53])
 
 # Capacità giuridica, privilegi e immunità
 
@@ -529,7 +529,7 @@ Capo III
 
 Nell’applicare le disposizioni dei Capi primo e secondo del presente Allegato, i membri si uniformeranno, per quanto sia possibile, alle clausole normali della Convenzione generale su i privilegi e le immunità delle istituzioni specializzate.
 
-# Campo d'applicazione il 2 maggio 2007[^55]
+# Campo d’applicazione il 2 giugno 2014[^54]
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -561,21 +561,22 @@ Nell’applicare le disposizioni dei Capi primo e secondo del presente Allegato,
 | Ceca, Repubblica | 18 giugno | 1993 | 18 giugno | 1993 |
 | Cile | 17 febbraio | 1972 | 17 febbraio | 1972 |
 | Cina | 1° marzo | 1973 | 1° marzo | 1973 |
-| [tab]Hong Kong<sup>a</sup> | 1° luglio | 1997 | 1° luglio | 1997 |
-| [tab]Macao<sup>b</sup> | 19 dicembre | 1999 | 19 dicembre | 1999 |
+| Hong Kong<sup>a</sup> | 1° luglio | 1997 | 1° luglio | 1997 |
+| Macao<sup>b</sup> | 19 dicembre | 1999 | 19 dicembre | 1999 |
 | Cipro | 21 novembre | 1973 | 21 novembre | 1973 |
 | Colombia | 19 novembre | 1974 | 19 novembre | 1974 |
 | Comore | 3 agosto | 2001 | 3 agosto | 2001 |
 | Congo (Brazzaville) | 5 settembre | 1975 | 5 settembre | 1975 |
 | Congo (Kinshasa) | 16 agosto | 1973 | 16 agosto | 1973 |
+| Cook, Isole | 18 luglio | 2008 | 18 luglio | 2008 |
 | Corea (Nord) | 16 aprile | 1986 | 16 aprile | 1986 |
 | Corea (Sud) | 10 aprile | 1962 | 10 aprile | 1962 |
 | Costa Rica | 4 marzo | 1981 | 4 marzo | 1981 |
-| Côte d'Ivoire | 4 novembre | 1960 | 4 novembre | 1960 |
+| Côte d’Ivoire | 4 novembre | 1960 | 4 novembre | 1960 |
 | Croazia | 8 luglio | 1992 | 8 luglio | 1992 |
 | Cuba<sup>*</sup> | 6 maggio | 1966 | 6 maggio | 1966 |
 | Danimarca<sup>*</sup> | 3 giugno | 1959 | 3 giugno | 1959 |
-| [tab]Isole Faeröer | 18 dicembre | 2002 | 18 dicembre | 2002 |
+| Faeröer, Isole | 18 dicembre | 2002 | 18 dicembre | 2002 |
 | Dominica | 18 dicembre | 1979 | 18 dicembre | 1979 |
 | Dominicana, Repubblica | 25 agosto | 1953 | 17 marzo | 1958 |
 | Ecuador<sup>*</sup> | 12 luglio | 1956 | 17 marzo | 1958 |
@@ -650,9 +651,12 @@ Nell’applicare le disposizioni dei Capi primo e secondo del presente Allegato,
 | Nuova Zelanda | 9 novembre | 1960 | 9 novembre | 1960 |
 | Oman | 30 gennaio | 1974 | 30 gennaio | 1974 |
 | Paesi Bassi | 31 marzo | 1949 | 17 marzo | 1958 |
-| [tab]Antille olandesi | 3 ottobre | 1949 | 17 marzo | 1958 |
-| [tab]Aruba<sup>c</sup> | 1° gennaio | 1986 | 1° gennaio | 1986 |
+| Aruba<sup>c</sup> | 1° gennaio | 1986 | 1° gennaio | 1986 |
+| Curaçao | 3 ottobre | 1949 | 17 marzo | 1958 |
+| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 3 ottobre | 1949 | 17 marzo | 1958 |
+| Sint Maarten | 3 ottobre | 1949 | 17 marzo | 1958 |
 | Pakistan | 21 novembre | 1958 | 21 novembre | 1958 |
+| Palau | 8 settembre | 2011 | 8 settembre | 2011 |
 | Panama | 31 dicembre | 1958 | 31 dicembre | 1958 |
 | Papua Nuova Guinea | 6 maggio | 1976 | 6 maggio | 1976 |
 | Paraguay | 15 marzo | 1993 | 15 marzo | 1993 |
@@ -698,6 +702,7 @@ Nell’applicare le disposizioni dei Capi primo e secondo del presente Allegato,
 | Turkmenistan | 26 agosto | 1993 | 26 agosto | 1993 |
 | Tuvalu | 19 maggio | 2004 | 19 maggio | 2004 |
 | Ucraina | 28 marzo | 1994 | 28 marzo | 1994 |
+| Uganda | 30 giugno | 2009 | 30 giugno | 2009 |
 | Ungheria | 10 giugno | 1970 | 10 giugno | 1970 |
 | Uruguay | 10 maggio | 1968 F | 10 maggio | 1968 |
 | Vanuatu | 21 ottobre | 1986 | 21 ottobre | 1986 |
@@ -806,58 +811,57 @@ Turchia
 
 L’accettazione non produce effetto sulle disposizioni della legislazione turca concernente il cabotaggio e il monopolio.
 
-[^1]: Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1984 (RU 1982 671 670, FF 1980 II 681).
+[^1]: RU 1958 1031; FF 1954 II 473 ediz. franc. 1954 II ediz. ted. Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
+[^2]: Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1984 (RU 1982 671 670; FF 1980 II 681).
 [^3]: RU 1958 1029
-[^4]: Nuovo testo giusta la resoluzione dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670, FF 1980 II 681).
-[^5]: Nuovo testa giusta la risoluzione dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dal’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 12681982 670, FF 1980 II 681).
-[^6]: Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670, FF 1980 II 681). Giusta detta risoluzione, gli originari art. 3 a 31 diventano art. 2 a 30, le riferenze a detti articoli che figurano nel testo della conv., sono stati adattati in conseguenza.
+[^4]: Nuovo testo giusta la resoluzione dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670; FF 1980 II 681).
+[^5]: Nuovo testa giusta la risoluzione dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dal’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU1984 1268 1982 670; FF 1980 II 681).
+[^6]: Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670; FF 1980 II 681). Giusta detta risoluzione, gli originari art. 3 a 31 diventano art. 2 a 30, le riferenze a detti articoli che figurano nel testo della conv., sono stati adattati in conseguenza.
 [^7]: Nuovo riferimento giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI il 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
 [^8]: Nuovo riferimento giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI il 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
 [^9]: Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 17 ott. 1974, approvata dall’Ass. fed. il 24 set. 1975, in vigore per la Svizzera il 1° apr. 1978 (RU 1978 365, 1977 1074 art. 1 cpv. 1 lett. d; FF 1975 I 917).
 [^10]: Nuovo testo giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI del 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
-[^11]: Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670, FF 1980 II 709).
-[^12]: Nuovo riferimento giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI il 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438
+[^11]: Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670; FF 1980 II 709).
+[^12]: Nuovo riferimento giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI il 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
 [^13]: Nuovo testo giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI del 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
 [^14]: Nuovo testo giusta gli emendamenti dell’Assemblea generale dell’Organizzazione del 4 nov. 1993, in vigore dal 7 nov. 2002 (RU 2004 3291).
 [^15]: Nuovo testo giusta gli emendamenti dell’Assemblea generale dell’Organizzazione del 4 nov. 1993, in vigore dal 7 nov. 2002 (RU 2004 3291).
-[^16]: Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 15 nov. 1979, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1276 1982 670, FF 1980 II 681).
+[^16]: Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 15 nov. 1979, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1276 1982 670; FF 1980 II 681).
 [^17]: Nuovo testo giusta gli emendamenti dell’Assemblea generale dell’Organizzazione I del 4 nov. 1993, in vigore dal 7 nov. 2002 (RU 2004 3291).
 [^18]: Nuovo testo giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI del 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
-[^19]: Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670, FF 1980 II 681).
-[^20]: Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670, FF 1980 II 681).
-[^21]: Nuovo testa giusta la risoluzione dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670, FF 1980 II 681).
+[^19]: Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681).
+[^20]: Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681).
+[^21]: Nuovo testa giusta la risoluzione dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670; FF 1980 II 681).
 [^22]: Nuovo riferimento giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI il 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
 [^23]: Nuovo testo giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI del 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
-[^24]: Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670, FF 1980 II 681).
-[^25]: Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 17 ott. 1974, approvata dall’Ass. fed. il 24 sett. 1975, in vigore per la Svizzera dal 1° apr. 1978 (RU 1978 365,1977 1074 Art. 1 lett d, FF 1980 II 917).
-[^26]: Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670, FF 1980 II 681).
-[^27]: Espressione introdotta dalla risoluzione dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670, FF 1980 II 681).
-[^28]: Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670, FF 1980 II 681).
+[^24]: Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681).
+[^25]: Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 17 ott. 1974, approvata dall’Ass. fed. il 24 set. 1975, in vigore per la Svizzera dal 1° apr. 1978 (RU 1978 365,1977 1074 Art. 1 lett d; FF 1980 II 917).
+[^26]: Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681).
+[^27]: Espr. introdotta dalla risoluzione dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670; FF 1980 II 681).
+[^28]: Nuovo testa giusta la risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681).
 [^29]: Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 17 ott. 1974, approvata dall’Ass. fed. il 24 set. 1975, in vigore per la svizzera il 1° apr. 1978 (RU 1978 365, 1977 1074 art. 1 cpv. 1 lett. d; FF 1975 I 917).
-[^30]: Abrogato dalla risoluzione dell’Assemblea generale dell’OMCI del 17 ott. 1974, approvata dall’Ass. fed. il 24 set. 1975 (RU 1978 365; FF 1975 I 917). Nuovo testa giusta la risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670, FF 1980 II 681). Giusta la risoluzione dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670, FF 1980 II 681), gli originari art. 32 a 42 diventano art. 31 a 41, le riferenze a detti articoli che figurano nel testo della conv., sono stati adattati in conseguenza.
-[^31]: Introdotto dalla risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670, FF 1980 II 681).
-[^32]: Espressione introdotta dalla risoluzione dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 12681982 670, FF 1980 II 681).
-[^33]: Introdotto dalla risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag.1982 (RU 1982 671 670, FF 1980 II 681).
-[^34]: Introdotta dalla risoluzione dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670, FF 1980 II 681).
+[^30]: Abrogato dalla risoluzione dell’Assemblea generale dell’OMCI del 17 ott. 1974, approvata dall’Ass. fed. il 24 set. 1975 (RU 1978 365; FF 1975 I 917). Nuovo testa giusta la risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681). Giusta la risoluzione dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670; FF 1980 II 681), gli originari art. 32 a 42 diventano art. 31 a 41, le riferenze a detti articoli che figurano nel testo della conv., sono stati adattati in conseguenza.
+[^31]: Introdotto dalla risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681).
+[^32]: Espr. introdotta dalla risoluzione dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 12681982 670; FF 1980 II 681).
+[^33]: Introdotto dalla risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag.1982 (RU 1982 671 670; FF 1980 II 681).
+[^34]: Introdotta dalla risoluzione dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670; FF 1980 II 681).
 [^35]: Introdotta dagli emendamenti adottati dell’Assemblea generale dell’OMCI del 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
-[^36]: Le originari parti XI a XX diventano parti XII a XXI, rispettivamente gli art. 47 a 77 diventano art. 52 a 82, le riferenze a tali parti ed articoli che figurano nel testo della conv., sono stati adattati in conseguenza (RU 2025 438). Giusta la risoluzione dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670, FF 1980 II 681), le originari parti VIII a XVII diventano parti XI a XX, rispettivamente gli art. 33 a 63 diventano art. 43 a 73, le riferenze a tali parti ed art. che figurano nel testo della Conv., sono stati adattati in conseguenza.
-[^37]: Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670, FF 1980 II 681).
-[^38]: Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670, FF 1980 II 681).
-[^39]: Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670, FF 1980 II 681).
-[^40]: Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670, FF 1980 II 681).
+[^36]: Le originari parti XI a XX diventano parti XII a XXI, rispettivamente gli art. 47 a 77 diventano art. 52 a 82, le riferenze a tali parti ed articoli che figurano nel testo della conv., sono stati adattati in conseguenza (RU 2025 438).Giusta la risoluzione dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670; FF 1980 II 681), le originari parti VIII a XVII diventano parti XI a XX, rispettivamente gli art. 33 a 63 diventano art. 43 a 73, le riferenze a tali parti ed art. che figurano nel testo della Conv., sono stati adattati in conseguenza.
+[^37]: Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681).
+[^38]: Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681).
+[^39]: Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681).
+[^40]: Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681).
 [^41]: Nuovo testo giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI del 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
 [^42]: Nuovo testo giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI del 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
-[^43]: Nuovo testa giusta la risoluzione dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670, FF 1980 II 681).
+[^43]: Nuovo testa giusta la risoluzione dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670; FF 1980 II 681).
 [^44]: RS 0.120
-[^45]: Nuovo testa giusta la risoluzione dell’Assemblea generale dell’OMCI del 15 nov. 1979, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1276 1982 670, FF 1980 II 681).
+[^45]: Nuovo testa giusta la risoluzione dell’Assemblea generale dell’OMCI del 15 nov. 1979, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1276 1982 670; FF 1980 II 681).
 [^46]: Nuovo riferimento giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI il 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
-[^47]: Nuovo riferimento giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI il 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
-[^48]: Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670, FF 1980 II 681).
-[^49]: Nuovo riferimento giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI il 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
-[^50]: RS 0.120
+[^47]: Nuovo testo giusta la risoluzione dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681).
+[^48]: Nuovo riferimento giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI il 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
+[^49]: RS 0.120
+[^50]: Nuovo riferimento giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI il 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
 [^51]: Nuovo riferimento giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI il 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
 [^52]: Nuovo riferimento giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI il 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
 [^53]: Nuovo riferimento giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI il 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
-[^54]: Nuovo riferimento giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI il 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
-[^55]: Una versione aggiornata del campo d’applicazione è pubblicata sulla piattaforma di pubblicazione del diritto federale «Fedlex» all’indirizzo seguente: www.fedlex.admin.ch/it/treaty .
+[^54]: RU 1976 1853, 1978 364, 1980 1661, 1982 1550, 1984 270 1268, 1987 1147 1174, 1989 404, 1990 1700, 2003 3537, 2004 3291, 2007 4407 e 2014 1425. Una versione aggiornata del campo d’applicazione è pubblicata sulla piattaforma di pubblicazione del diritto federale «Fedlex» all’indirizzo seguente: www.fedlex.admin.ch/it/treaty .
