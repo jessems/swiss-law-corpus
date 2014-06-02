@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/226"
 title: "Ordonnance du 14 mars 2008 sur l'approvisionnement en électricité (OApEl)"
 short: "OApEl"
 lang: "fr"
-version: "2014-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20140401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20140401-fr-pdf-a.pdf"
+version: "2014-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20140603/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20140603-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’approvisionnement en électricité
 734.71
 
 (OApEl)
-du 14 mars 2008 (Etat le 1er avril 2014)
+du 14 mars 2008 (Etat le 3 juin 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 30, al. 2, de la loi fédérale du 23 mars 2007 sur l’approvisionnement en
@@ -744,11 +744,11 @@ réseau imputables
 
 des règles transparentes et non discriminatoires pour l’octroi d’exceptions au sens de
 l’art. 17, al. 6, LApEl.
-
 18
 
-Introduit par le ch. III 2 de l’O du 7 mars 2014, en vigueur depuis le 1er avril 2014 (RO
-2014 611).
+Introduit par le ch. III 2 de l’O du 7 mars 2014, en vigueur depuis le 1er avril 2014
+(RO 2014 611). Erratum du 3 juin 2014, ne concerne que les textes allemand et italien
+(RO 2014 1323).
 
 11
 

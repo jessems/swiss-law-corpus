@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/226"
 title: "Stromversorgungsverordnung vom 14. März 2008 (StromVV)"
 short: "StromVV"
 lang: "de"
-version: "2014-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20140401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20140401-de-pdf-a.pdf"
+version: "2014-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20140603/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20140603-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Stromversorgungsverordnung
 734.71
 
 (StromVV)
-vom 14. März 2008 (Stand am 1. April 2014)
+vom 14. März 2008 (Stand am 3. Juni 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 30 Absatz 2 des Stromversorgungsgesetzes vom 23. März 20071
@@ -646,7 +646,7 @@ Verbrauchscharakteristik eine Kundengruppe. Die Bildung separater Kundengruppen 
 zulässig, wenn deren Bezugsprofile in erheblichem Mass voneinander abweichen.
 Für Endverbraucher mit Eigenverbrauch nach Artikel 2 Absatz 2 Buchstabe a der
 Energieverordnung vom 7. Dezember 199818, deren Anlage eine Anschlussleistung
-von unter 10 kW hat, ist für die Bildung von Kundengruppen ausschliesslich die
+von unter 10 kVA hat, ist für die Bildung von Kundengruppen ausschliesslich die
 Verbrauchscharakteristik massgebend.19
 2 Der Netznutzungstarif muss bei Spannungsebenen unter 1 kV für Endverbraucher
 
@@ -676,7 +676,7 @@ Elektrizitätstarifen durch Senkung der Netznutzungs- bzw. Elektrizitätstarife 
 
 SR 730.01
 Eingefügt durch Ziff. III 2 der V vom 7. März 2014, in Kraft seit 1. April 2014
-(AS 2014 611).
+(AS 2014 611). Berichtigung vom 3. Juni 2014 (AS 2014 1323).
 
 Stromversorgungsverordnung
 

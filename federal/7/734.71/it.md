@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/226"
 title: "Ordinanza del 14 marzo 2008 sull'approvvigionamento elettrico (OAEl)"
 short: "OAEl"
 lang: "it"
-version: "2014-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20140401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20140401-it-pdf-a.pdf"
+version: "2014-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20140603/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20140603-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’approvvigionamento elettrico
 734.71
 
 (OAEl)
-del 14 marzo 2008 (Stato 1° aprile 2014)
+del 14 marzo 2008 (Stato 3 giugno 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 30 capoverso 2 della legge del 23 marzo 20071
@@ -652,7 +652,7 @@ clienti separati per consumatori finali comparabili è ammessa soltanto se i lor
 profili di acquisto differiscono tra loro in misura considerevole. Per i consumatori
 finali che utilizzano tutta o parte dell’energia prodotta per il consumo proprio ai
 sensi dell’articolo 2 capoverso 2 lettera a dell’ordinanza sull’energia del 7 dicembre
-199818, con un impianto di potenza allacciata inferiore a 10 kW, ai fini della creazione di gruppi di clienti sono determinanti esclusivamente le caratteristiche di
+199818, con un impianto di potenza allacciata inferiore a 10 kVA, ai fini della creazione di gruppi di clienti sono determinanti esclusivamente le caratteristiche di
 consumo.19
 2 A livelli di tensione inferiori a 1 kV per immobili usati tutto l’anno senza misurazione della potenza, la tariffa per l’utilizzazione della rete per i consumatori finali
 deve consistere per almeno il 70 per cento in una tariffa di lavoro non decrescente
@@ -680,6 +680,7 @@ delle tariffe per l’utilizzazione della rete o delle tariffe dell’elettricit
 
 RS 730.01
 Introdotto dal n. III 2 dell’O del 7 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 611).
+Correzione del 3 giu. 2014 (RU 2014 1323).
 
 Approvvigionamento elettrico. O
 
@@ -1323,7 +1324,6 @@ e. uguale o maggiore del 3,5 per cento e minore
 del 4,0 per cento,
 f. uguale o maggiore del 4,0 per cento e minore
 del 4,5 per cento,
-g. uguale o maggiore del 4,5 per cento e minore
 
 20
 
@@ -1336,12 +1336,15 @@ g. uguale o maggiore del 4,5 per cento e minore
 
 Approvvigionamento elettrico. O
 
+g.
 h.
 
+uguale o maggiore del 4,5 per cento e minore
 del 5,0 per cento,
 uguale o maggiore del 5,0 per cento,
 
 734.71
+
 4,75 per cento;
 5,00 per cento.
 
