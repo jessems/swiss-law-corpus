@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Convention de Stockholm du 22 mai 2001 sur les polluants organiques persistants (Convention POP) (avec annexes)"
 lang: "fr"
-version: "2012-10-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20121027/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20121027-fr-pdf-a.pdf"
+version: "2014-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20140603/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20140603-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 2 juin 20031
 Instrument de ratification déposé par la Suisse le 30 juillet 2003
 Entrée en vigueur pour la Suisse le 17 mai 2004
 
-(Etat le 27 octobre 2012)
+(Etat le 3 juin 2014)
 
 Les Parties à la présente Convention,
 reconnaissant que les polluants organiques persistants possèdent des propriétés toxiques, résistent à la dégradation, s’accumulent dans les organismes vivants et sont
@@ -97,9 +97,9 @@ des pesticides et des substances chimiques industrielles à se doter de tels sys
 
 RS 0.120
 
-Polluants organiques persistants
-
 0.814.03
+
+Conv. POP
 
 reconnaissant qu’il importe de mettre au point et d’utiliser des procédés et des substances chimiques de remplacement qui soient écologiquement rationnels,
 résolues à protéger la santé humaine et l’environnement contre les incidences néfastes des polluants organiques persistants,
@@ -144,7 +144,7 @@ a.
 interdit et/ou prend les mesures juridiques et administratives qui s’imposent
 pour éliminer:
 i) la production et l’utilisation des substances chimiques inscrites à
-l’annexe A, suivant les dispositions de ladite annexe;
+l’annexe A, suivant les dispositions de ladite annexe,
 ii) l’importation et l’exportation des substances chimiques inscrites à
 l’annexe A, conformément aux dispositions du par. 2;
 
@@ -167,7 +167,7 @@ a.
 
 que toute substance chimique inscrite à l’annexe A ou à l’annexe B est importée uniquement:
 i) en vue d’une élimination écologiquement rationnelle telle que prévue à
-l’al. d) du par. 1 de l’art. 6; ou
+l’al. d) du par. 1 de l’art. 6, ou
 ii) en vue d’une utilisation ou dans un but autorisés pour cette Partie en
 vertu de l’annexe A ou de l’annexe B;
 
@@ -178,9 +178,9 @@ dans un but acceptable concernant la production ou l’utilisation, compte tenu
 de toutes dispositions pertinentes des instruments internationaux en vigueur
 sur le consentement préalable en connaissance de cause, est exportée uniquement:
 i) en vue d’une élimination écologiquement rationnelle telle que prévue à
-l’al. d) du par. 1 de l’art. 6;
+l’al. d) du par. 1 de l’art. 6,
 ii) vers une Partie qui est autorisée à utiliser cette substance chimique en
-vertu de l’annexe A ou de l’annexe B; ou
+vertu de l’annexe A ou de l’annexe B, ou
 iii) vers un Etat non Partie à la présente Convention, sur certification annuelle à la Partie exportatrice. Cette certification doit préciser l’utilisation prévue de la substance chimique et comprendre une déclaration à
 l’effet que l’Etat d’importation s’engage, s’agissant de cette substance
 chimique, à:
@@ -204,9 +204,9 @@ Convention» comprend, s’agissant d’une substance chimique donnée, tout
 Etat ou organisation régionale d’intégration économique qui n’a pas accepté
 d’être tenu par les dispositions de la Convention pour cette substance chimique.
 
-Polluants organiques persistants
-
 0.814.03
+
+Conv. POP
 
 3 Chaque Partie qui applique un ou des régimes de réglementation et d’évaluation
 
@@ -312,22 +312,22 @@ a.
 sous-régional, et l’appliquer ensuite dans le cadre du plan de mise en œuvre
 visé à l’art. 7, afin d’identifier, de caractériser et de gérer les rejets de substances chimiques inscrites à l’annexe C et de faciliter l’application des al. b)
 à e). Ce plan d’action doit comporter les éléments suivants:
-i) une évaluation des rejets actuels et projetés, et notamment l’établissement et la tenue à jour d’inventaires des sources et d’estimations des rejets, compte tenu des catégories de sources énumérées à l’annexe C;
+i) une évaluation des rejets actuels et projetés, et notamment l’établissement et la tenue à jour d’inventaires des sources et d’estimations des rejets, compte tenu des catégories de sources énumérées à l’annexe C,
 ii) une évaluation de l’efficacité des législations et politiques appliquées
-par la Partie pour gérer ces rejets;
+par la Partie pour gérer ces rejets,
 iii) des stratégies visant à assurer le respect des obligations au titre du présent paragraphe, compte tenu des évaluations prévues aux points i) et
-ii);
+ii),
 
-Polluants organiques persistants
+Conv. POP
 
 0.814.03
 
 iv) des mesures visant à faire connaître les stratégies susmentionnées et à
-promouvoir l’éducation et la formation en la matière;
+promouvoir l’éducation et la formation en la matière,
 v) un examen de ces stratégies tous les cinq ans, pour déterminer dans
 quelle mesure elles ont permis à la Partie de s’acquitter des obligations
 au titre du présent paragraphe; les résultats de ces examens figureront
-dans les rapports présentés en application de l’art. 15;
+dans les rapports présentés en application de l’art. 15,
 vi) un calendrier de mise en œuvre du plan d’action, y compris des stratégies et mesures qui y sont énoncées;
 b.
 
@@ -363,7 +363,7 @@ e.
 encourager, conformément à son plan d’action, le recours aux meilleures
 techniques disponibles et aux meilleures pratiques environnementales:
 i) pour les sources existantes, à l’intérieur des catégories de sources énumérées à la partie II de l’annexe C et de catégories de sources telles que
-celles énumérées à la partie III de ladite annexe;
+celles énumérées à la partie III de ladite annexe,
 ii) pour les sources nouvelles, à l’intérieur de catégories de sources telles
 que celles énumérées à la partie III de l’annexe C pour lesquelles cette
 Partie ne l’a pas fait en vertu de l’al. d).
@@ -423,7 +423,7 @@ manière à protéger la santé humaine et l’environnement, chaque Partie:
 
 8
 
-Polluants organiques persistants
+Conv. POP
 
 0.814.03
 
@@ -454,15 +454,15 @@ d.
 prend des mesures appropriées pour s’assurer que les déchets, y compris les
 produits et articles une fois réduits à l’état de déchets:
 i) sont manipulés, recueillis, transportés et emmagasinés d’une manière
-écologiquement rationnelle;
+écologiquement rationnelle,
 ii) sont éliminés de manière à ce que les polluants organiques persistants
 qu’ils contiennent soient détruits ou irréversiblement transformés, de
 telle sorte qu’ils ne présentent plus les caractéristiques de polluants organiques persistants, ou autrement éliminés d’une manière écologiquement rationnelle lorsque la destruction ou la transformation irréversible ne constitue pas l’option préférable du point de vue écologique ou
 la teneur en polluants organiques persistants est faible, compte tenu des
 règles, normes et directives internationales, y compris celles qui pourraient être élaborées conformément au par. 2, et des régimes régionaux
-et mondiaux pertinents régissant la gestion des déchets dangereux;
+et mondiaux pertinents régissant la gestion des déchets dangereux,
 iii) ne puissent être soumis à des opérations d’élimination susceptibles
-d’aboutir à la récupération, au recyclage, à la régénération, à la réutilisation directe ou à d’autres utilisations des polluants organiques persistants;
+d’aboutir à la récupération, au recyclage, à la régénération, à la réutilisation directe ou à d’autres utilisations des polluants organiques persistants,
 iv) ne font pas l’objet de mouvements transfrontières sans qu’il soit tenu
 compte des règles, normes et directives internationales pertinentes;
 
@@ -546,7 +546,7 @@ et équilibrée de toutes les informations fournies.
 
 10
 
-Polluants organiques persistants
+Conv. POP
 
 0.814.03
 
@@ -652,11 +652,11 @@ pas considérées comme confidentielles. Les Parties qui échangent d’autres i
 
 12
 
-Polluants organiques persistants
+0.814.03
+
+Conv. POP
 
 Art. 10
-
-0.814.03
 
 Information, sensibilisation et éducation du public
 
@@ -803,9 +803,9 @@ priée aux Parties qui sont des pays en développement ou à économie en transi
 afin de les aider, compte tenu de leurs besoins particuliers, à développer et à renforcer leurs moyens de s’acquitter de leurs obligations au titre de la Convention.
 14
 
-Polluants organiques persistants
-
 0.814.03
+
+Conv. POP
 
 3 A cet égard, l’assistance technique devant être fournie par les pays développés
 
@@ -911,9 +911,9 @@ entre elles.
 suite périodiquement, l’efficacité du mécanisme institué en vertu du présent article,
 sa capacité à faire face aux besoins en évolution des Parties qui sont des pays en dé16
 
-Polluants organiques persistants
-
 0.814.03
+
+Conv. POP
 
 veloppement ou à économie en transition, les critères et directives visés au par. 7, le
 niveau de financement ainsi que l’efficacité des organismes institutionnels chargés
@@ -1046,9 +1046,9 @@ visée à l’al. a) du par. 2.
 l’expiration du délai stipulé dans cette déclaration ou jusqu’à l’expiration d’un délai
 18
 
-Polluants organiques persistants
-
 0.814.03
+
+Conv. POP
 
 de trois mois à compter du dépôt de la notification écrite de sa révocation auprès du
 dépositaire.
@@ -1172,9 +1172,9 @@ d.
 
 établir et transmettre aux Parties des rapports périodiques fondés sur les informations reçues en vertu de l’art. 15 et d’autres informations disponibles;
 
-Polluants organiques persistants
-
 0.814.03
+
+Conv. POP
 
 e.
 
@@ -1302,11 +1302,11 @@ n’exercent pas leur droit de vote si l’un quelconque de leurs Etats membres 
 sien, et inversement.
 22
 
-Polluants organiques persistants
+0.814.03
+
+Conv. POP
 
 Art. 24
-
-0.814.03
 
 Signature
 
@@ -1397,7 +1397,7 @@ Fait à Stockholm, le vingt-deux mai deux mille un.
 
 0.814.03
 
-Polluants organiques persistants
+Conv. POP
 
 Annexe A5
 
@@ -1487,6 +1487,12 @@ tableau ci-dessus.
 
 Protection de l’équilibre écologique
 
+Substance chimique
+
+Activité
+
+Dérogation spécifique
+
 Dieldrine*
 No de CAS: 60-57-1
 
@@ -1495,12 +1501,6 @@ Utilisation
 
 Néant
 Activités agricoles
-
-Substance chimique
-
-Activité
-
-Dérogation spécifique
 
 Endosulfan technique*
 (No de CAS: 115-29-7) et
@@ -1558,7 +1558,8 @@ Néant
 Articles, conformément aux dispositions de la partie IV de la présente
 Annexe
 
-Production
+Hexachlorobenzène
+No de CAS: 118-74-1
 
 Telle qu’autorisée pour les Parties
 inscrites sur le registre
@@ -1567,20 +1568,12 @@ Solvant dans les pesticides
 Intermédiaire en circuit fermé sur
 un site déterminé7
 
-Hexachlorobenzène
-No de CAS: 118-74-1
-
+Production
 Utilisation
-
-Lindane*
 
 7
 
 26
-
-Production
-
-Néant
 
 Veuillez noter que, si la dérogation spécifique pour l’utilisation de l’hexachlorobenzène
 en tant qu’intermédiaire en circuit fermé sur un site déterminé n’est plus valable, cette
@@ -1588,7 +1581,7 @@ utilisation reste néanmoins possible en vertu de la note (iii).
 
 0.814.03
 
-Polluants organiques persistants
+Conv. POP
 
 Substance chimique
 
@@ -1596,10 +1589,13 @@ Activité
 
 Dérogation spécifique
 
+Lindane*
 No de CAS: 58-89-9
 
+Production
 Utilisation
 
+Néant
 Produit pharmaceutique pour le
 traitement de deuxième ligne des
 poux et de la gale chez l’homme
@@ -1672,13 +1668,13 @@ est toujours en circulation dans cette Partie. Le Secrétariat met ces notificat
 iii) La présente note, qui ne s’applique pas aux substances chimiques dont le
 nom est suivi d’un astérisque dans la colonne «Substance chimique» de la
 partie I de la présente annexe, ne doit pas être considérée comme constituant
+une dérogation spécifique concernant la production et l’utilisation aux fins
 27
 
 0.814.03
 
 Protection de l’équilibre écologique
 
-une dérogation spécifique concernant la production et l’utilisation aux fins
 du par. 2 de l’art. 3. Etant donné que des quantités appréciables de la substance chimique ne sont pas censées atteindre les êtres humains et l’environnement lors de la production et de l’utilisation d’un intermédiaire en circuit
 fermé sur un site déterminé, une Partie qui en notifie le Secrétariat peut
 autoriser la production et l’utilisation, comme intermédiaire en circuit fermé
@@ -1719,7 +1715,7 @@ s’agissant de l’élimination de l’utilisation des polychlorobiphényles da
 Conférence des Parties, prend des mesures conformément aux priorités
 ci-après:
 
-Polluants organiques persistants
+Conv. POP
 
 0.814.03
 
@@ -1838,7 +1834,7 @@ deux, la Conférence des Parties évaluera les progrès faits par les Parties da
 
 0.814.03
 
-Polluants organiques persistants
+Conv. POP
 
 réalisation de leur objectif ultime d’éliminer l’hexabromodiphényléther et l’heptabromodiphényléther contenus dans les articles et déterminera s’il est nécessaire de
 maintenir la présente dérogation. Dans tous les cas, celle-ci expirera au plus tard en
@@ -1976,18 +1972,11 @@ Pucerons, noctuelle, termites
 
 32
 
-Polluants organiques persistants
-
 0.814.03
+
+Conv. POP
 
 Partie I
-
-33
-
-0.814.03
-
-Protection de l’équilibre écologique
-
 Substance chimique
 
 Activité
@@ -2045,8 +2034,6 @@ No de CAS: 143-50-0
 
 8
 
-34
-
 Production
 Utilisation
 
@@ -2059,9 +2046,11 @@ conformément au par. 9 de l’art. 4 de la Convention, aucun nouvel enregistrem
 être accepté pour ces dérogations spécifiques, lesquelles sont indiquées en italique dans le
 tableau ci-dessus.
 
+33
+
 0.814.03
 
-Polluants organiques persistants
+Protection de l’équilibre écologique
 
 Substance chimique
 
@@ -2156,15 +2145,15 @@ Utilisation
 
 9
 
+34
+
 Veuillez noter que, si la dérogation spécifique pour l’utilisation de l’hexachlorobenzène
 en tant qu’intermédiaire en circuit fermé sur un site déterminé n’est plus valable, cette
 utilisation reste néanmoins possible en vertu de la note (iii).
 
-35
-
 0.814.03
 
-Protection de l’équilibre écologique
+Conv. POP
 
 Substance chimique
 
@@ -2235,11 +2224,11 @@ du par. 2 de l’art. 3. Etant donné que des quantités appréciables de la sub
 fermé sur un site déterminé, une Partie qui en notifie le Secrétariat peut autoriser la production et l’utilisation, comme intermédiaire en circuit fermé sur
 un site déterminé, de quantités d’une substance chimique inscrite à la présente annexe chimiquement transformées lors de la fabrication d’autres substances chimiques qui, compte tenu des critères énoncés au par. 1 de l’annexe
 D, ne présentent pas les caractéristiques d’un polluant organique persistant.
-36
-
-Polluants organiques persistants
+35
 
 0.814.03
+
+Protection de l’équilibre écologique
 
 Cette notification comprend des données sur la production totale et l’utilisation de cette substance chimique ou une estimation plausible de ces données
 et des informations sur la nature du processus en circuit fermé sur un site
@@ -2266,6 +2255,8 @@ Polychlorobiphényles
 Chaque Partie:
 a.
 
+36
+
 s’agissant de l’élimination de l’utilisation des polychlorobiphényles dans les
 équipements (par exemple transformateurs, condensateurs, ou autres réceptacles contenant des liquides) d’ici à 2025, sous réserve d’examen par la
 Conférence des Parties, prend des mesures conformément aux priorités
@@ -2277,13 +2268,9 @@ les équipements contenant plus de 0,05 % et de 5 litres de polychlorobiphényle
 iii) s’efforcer d’identifier et de retirer de la circulation les équipements
 contenant plus de 0,005 % et de 0,05 litres de polychlorobiphényles;
 
-37
+Conv. POP
 
 0.814.03
-
-38
-
-Protection de l’équilibre écologique
 
 b.
 
@@ -2335,9 +2322,11 @@ Conférence des Parties examine les progrès accomplis dans l’élimination des
 polychlorobiphényles tous les cinq ans ou selon une autre périodicité, le cas
 échéant, compte tenu des rapports susvisés.
 
-Polluants organiques persistants
+37
 
 0.814.03
+
+Protection de l’équilibre écologique
 
 Partie III
 Définitions
@@ -2387,11 +2376,11 @@ réalisation de leur objectif ultime d’éliminer l’hexabromodiphényléther 
 maintenir la présente dérogation. Dans tous les cas, celle-ci expirera au plus tard en
 2030.
 
-39
+38
+
+Conv. POP
 
 0.814.03
-
-Protection de l’équilibre écologique
 
 Partie V
 Tétrabromodiphényléther et pentabromodiphényléther
@@ -2424,11 +2413,11 @@ réalisation de leur objectif ultime d’éliminer le tétrabromodiphényléther
 maintenir la présente dérogation. Dans tous les cas, celle-ci expirera au plus tard en
 2030.
 
-40
+39
 
 0.814.03
 
-Polluants organiques persistants
+Protection de l’équilibre écologique
 
 Annexe B10
 
@@ -2469,6 +2458,8 @@ Produit intermédiaire
 
 11
 
+40
+
 Mise à jour selon les D. n. SC-4/10 à SC-4/18 de la Conférence des Parties adoptées le 8
 mai 2009, en vigueur depuis le 26 août 2010 (RO 2011 4405). Conformément au par. 4 de
 l’art. 22 de la Conv., les mod. sont entrées en vigueur pour le Canada le 4 avril 2011 et
@@ -2481,11 +2472,9 @@ conformément au par. 9 de l’art. 4 de la Convention, aucun nouvel enregistrem
 être accepté pour cette dérogation spécifique, laquelle est indiquée en italique dans le
 tableau ci-dessus.
 
-41
-
 0.814.03
 
-Protection de l’équilibre écologique
+Conv. POP
 
 Substance chimique
 
@@ -2534,8 +2523,6 @@ perfluorooctane sulfonate de
 didécyldiméthylammonium
 (No de CAS: 251099-16-8)
 
-42
-
 Utilisation
 
 But acceptable:
@@ -2564,11 +2551,13 @@ couplage de charge)
 fourmis coupeuses de feuilles
 Atta spp. et Acromyrmex spp.
 
+41
+
 0.814.03
 
-Polluants organiques persistants
-
 Substance chimique
+
+Protection de l’équilibre écologique
 
 Activité
 
@@ -2599,6 +2588,9 @@ les termites
 revêtements
 – Caoutchouc et matières plastiques
 Notes:
+
+42
+
 i)
 
 Sauf disposition contraire de la Convention, les quantités d’une substance
@@ -2613,11 +2605,9 @@ en circulation avant ou à la date d’entrée en vigueur de l’obligation pert
 relevant de la présente annexe, pour autant que la Partie ait notifié le Secrétariat qu’un type particulier d’article est toujours en circulation dans cette
 Partie. Le Secrétariat met ces notifications à la disposition du public.
 
-43
+Conv. POP
 
 0.814.03
-
-Protection de l’équilibre écologique
 
 iii) La présente note ne doit pas être considérée comme constituant une dérogation spécifique concernant la production ou l’utilisation aux fins du par. 2 de
 l’art. 3. Etant donné que des quantités appréciables de la substance chimique
@@ -2658,11 +2648,11 @@ solutions de rechange locales sûres, efficaces et abordables.
 
 besoin de DDT pour la lutte contre les vecteurs pathogènes, elle le notifie au Secré-
 
-44
-
-Polluants organiques persistants
+43
 
 0.814.03
+
+Protection de l’équilibre écologique
 
 tariat aussitôt que possible pour être immédiatement inscrite sur le registre DDT.
 Elle le notifie en même temps à l’Organisation mondiale de la santé.
@@ -2722,11 +2712,11 @@ solutions de remplacement en toute sécurité.
 7 Une Partie peut à tout moment se retirer du registre DDT, moyennant notification
 
 écrite au Secrétariat. Ce retrait prend effet à la date indiquée dans la notification.
-45
+44
+
+Conv. POP
 
 0.814.03
-
-Protection de l’équilibre écologique
 
 Partie III
 Acide perfluorooctane sulfonique, ses sels et fluorure de perfluorooctane
@@ -2773,9 +2763,6 @@ les incidences sur l’environnement de ces solutions de remplacement.
 
 divers buts acceptables et dérogations spécifiques précédents, en se basant sur les
 informations scientifiques, techniques, environnementales et économiques disponibles, notamment:
-
-46
-
 a.
 
 Les informations fournies dans les rapports visés au par. 3;
@@ -2784,9 +2771,11 @@ b.
 
 Les informations sur la production et l’utilisation de ces substances;
 
-Polluants organiques persistants
+45
 
 0.814.03
+
+Protection de l’équilibre écologique
 
 c.
 
@@ -2814,11 +2803,11 @@ dans la notification.
 
 pas à ces substances.
 
-47
+46
 
 0.814.03
 
-Protection de l’équilibre écologique
+Conv. POP
 
 Annexe C12
 
@@ -2843,8 +2832,6 @@ production et de rejet de ces substances dans l’environnement:
 
 12
 
-48
-
 a.
 
 les incinérateurs de déchets, y compris les co-incinérateurs de déchets municipaux, dangereux ou médicaux, ou de boues d’épuration;
@@ -2864,11 +2851,12 @@ vigueur pour tous les Etats parties le 26 août 2010, selon l’art. 22, par. 3,
 Convention, sauf pour le Canada, le 4 avril 2011, et l’Espagne, le 14 nov. 2011, conformément à l’art. 22, par. 4, de la Convention. La Nouvelle-Zélande a soumis une notification au dépositaire conformément aux al. b et c du par. 3, et au par. 4 de l’art. 22 de la
 Convention. Les Amendements ne sont pas entrés en vigueur pour cet Etat partie.
 
-Polluants organiques persistants
-
-d.
+47
 
 0.814.03
+d.
+
+Protection de l’équilibre écologique
 
 les procédés thermiques suivants dans l’industrie métallurgique:
 i) production secondaire de cuivre,
@@ -2934,11 +2922,11 @@ le chauffage lent de câbles en cuivre;
 
 m. les raffineries d’huiles usées.
 
-49
+48
+
+Conv. POP
 
 0.814.03
-
-Protection de l’équilibre écologique
 
 Partie IV
 Définitions
@@ -2977,9 +2965,6 @@ techniques disponibles que les meilleures pratiques environnementales
 Il conviendrait de donner la priorité à l’examen des méthodes permettant de prévenir
 la formation et le rejet des substances chimiques énumérées à la partie I. Parmi les
 mesures utiles, on peut citer les suivantes:
-
-50
-
 a.
 
 utilisation d’une technologie produisant peu de déchets;
@@ -2992,9 +2977,11 @@ c.
 
 promotion de la récupération et du recyclage des déchets, ainsi que des substances produites et utilisées dans les procédés appliqués;
 
-Polluants organiques persistants
+49
 
 0.814.03
+
+Protection de l’équilibre écologique
 
 d.
 
@@ -3033,6 +3020,8 @@ Pour déterminer en quoi consistent les meilleures techniques disponibles, il fa
 de façon générale comme dans les cas particuliers, accorder une attention particulière aux facteurs énumérés ci-après, en ayant à l’esprit les coûts et avantages probables de la mesure envisagée et les considérations de précaution et de prévention:
 a.
 
+50
+
 considérations générales:
 i) nature, effets et masse des rejets concernés; les techniques peuvent varier en fonction des dimensions de la source,
 ii) date de mise en service des installations nouvelles ou existantes,
@@ -3045,11 +3034,10 @@ vii) nécessité de protéger la santé des travailleurs et d’assurer leur sé
 sur le lieu de travail,
 viii) procédés, installations ou modes d’exploitation comparables qui ont été
 testés avec succès à une échelle industrielle,
-51
+
+Conv. POP
 
 0.814.03
-
-Protection de l’équilibre écologique
 
 ix) progrès de la technique et évolution des connaissances scientifiques;
 b.
@@ -3075,17 +3063,21 @@ température d’incinération et le temps de séjour.
 C. Meilleures pratiques environnementales
 La Conférence des Parties pourra établir des directives au sujet des meilleures pratiques environnementales.
 
-52
-
-Polluants organiques persistants
+51
 
 0.814.03
+
+Protection de l’équilibre écologique
+
 Annexe D
 
 Informations requises et critères de sélection
 1 Une Partie qui soumet une proposition d’inscription d’une substance chimique aux
 
 annexes A, B et/ou C identifie cette substance de la manière décrite à l’al. a) et fournit des informations sur cette substance, et le cas échéant sur ses produits de transformation, qui ont trait aux critères de sélection énoncés aux al. b) à e):
+
+52
+
 a.
 
 identité de la substance chimique:
@@ -3121,11 +3113,9 @@ des sources de rejet potentiellement préoccupantes,
 ii) données de surveillance indiquant qu’une propagation à longue distance de la substance par l’air, l’eau ou des espèces migratrices, avec un
 potentiel de transfert dans un environnement récepteur, peut s’être produite, ou
 
-53
+Conv. POP
 
 0.814.03
-
-Protection de l’équilibre écologique
 
 iii) propriétés de la substance du point de vue de son devenir dans l’environnement et/ou résultats de modèles démontrant qu’elle peut être propagée dans l’environnement sur de longues distances par l’air, l’eau ou
 des espèces migratrices, et aboutir à un environnement récepteur en des
@@ -3150,11 +3140,12 @@ ses moyens, fournit des informations supplémentaires à l’appui de l’examen
 proposition visé au par. 6 de l’art. 8. Pour élaborer une telle proposition, une Partie
 peut faire appel aux compétences techniques de n’importe quelle source.
 
-54
-
-Polluants organiques persistants
+53
 
 0.814.03
+
+Protection de l’équilibre écologique
+
 Annexe E
 
 Informations requises pour le descriptif des risques
@@ -3162,6 +3153,9 @@ Le but de l’examen est d’évaluer si une substance chimique est susceptible,
 de sa propagation à longue distance dans l’environnement, d’avoir des effets nocifs
 importants sur la santé humaine et/ou l’environnement, justifiant l’adoption de mesures au niveau mondial. A cette fin, un descriptif des risques qui complète et évalue
 les informations visées à l’annexe D est élaboré; ce descriptif comporte, dans la mesure du possible, les types d’informations suivants:
+
+54
+
 a.
 
 sources, y compris, le cas échéant, des indications sur:
@@ -3201,12 +3195,9 @@ g.
 
 statut de la substance chimique au regard des conventions internationales.
 
-55
+Conv. POP
 
 0.814.03
-
-Protection de l’équilibre écologique
-
 Annexe F
 
 Informations se rapportant aux considérations
@@ -3218,9 +3209,6 @@ cette fin, des informations pertinentes devraient être fournies sur les inciden
 Conférence des Parties de prendre une décision. Ces informations devraient tenir
 dûment compte des capacités et des situations différentes des Parties, et devraient
 inclure l’examen des éléments énumérés dans la liste indicative qui suit:
-
-56
-
 a.
 
 efficacité et efficience des éventuelles mesures de réglementation pour répondre aux objectifs de réduction des risques:
@@ -3265,10 +3253,12 @@ g.
 
 toute mesure nationale ou régionale de réglementation adoptée, y compris
 informations sur les solutions de remplacement et autres informations pertinentes sur la gestion des risques.
-
-Polluants organiques persistants
+55
 
 0.814.03
+
+Protection de l’équilibre écologique
+
 Annexe G13
 
 Procédure d’arbitrage
@@ -3301,14 +3291,14 @@ l’Organisation des Nations Unies, qui procède à cette désignation dans un n
 délai de deux mois.
 13
 
+56
+
 Introduite par la D. n. SC-1/2 de la Conférence des Parties du 6 mai 2005, en vigueur
 pour la Suisse depuis le 27 mars 2007 (RO 2007 3715).
 
-57
+Conv. POP
 
 0.814.03
-
-Protection de l’équilibre écologique
 
 2. Si, dans un délai de deux mois après la nomination du deuxième arbitre, le Président du tribunal arbitral n’est pas désigné, le Secrétaire général de l’Organisation des
 Nations Unies procède, à la requête d’une partie, à sa désignation dans un nouveau
@@ -3344,11 +3334,11 @@ Art. 10
 Toute Partie ayant, en ce qui concerne l’objet du différend, un intérêt d’ordre juridique susceptible d’être affecté par la décision en l’espèce peut intervenir dans la
 procédure avec le consentement du tribunal.
 
-58
-
-Polluants organiques persistants
+57
 
 0.814.03
+
+Protection de l’équilibre écologique
 
 Art. 11
 Le tribunal peut connaître et décider des demandes reconventionnelles directement
@@ -3384,11 +3374,11 @@ surgir entre les parties liées par la sentence définitive en application de l�
 être soumise par l’une ou l’autre des parties à la décision du tribunal arbitral qui a
 prononcé la sentence.
 
-59
+58
+
+Conv. POP
 
 0.814.03
-
-Protection de l’équilibre écologique
 
 II. Procédure de conciliation
 La procédure de conciliation aux fins du par. 6 de l’art. 18 de la Convention est la
@@ -3423,11 +3413,11 @@ Art. 6
 La commission de conciliation prend ses décisions à la majorité des voix de ses
 membres.
 
-60
-
-Polluants organiques persistants
+59
 
 0.814.03
+
+Protection de l’équilibre écologique
 
 Art. 7
 La commission de conciliation présente, dans les douze mois suivant sa création, un
@@ -3441,24 +3431,26 @@ Les frais de la commission sont supportés par les parties au différend dans de
 proportions dont elles conviennent. La commission tient un relevé de tous ses frais
 et en fournit un état final aux parties.
 
-61
+60
 
 0.814.03
 
-Protection de l’équilibre écologique
+Conv. POP
 
-Champ d’application le 10 novembre 201114
+Champ d’application le 3 juin 201414
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Afghanistan
 Afrique du Sud
 Albanie
 Algérie
 Allemagne
 Angola
 Antigua-et-Barbuda
+Arabie Saoudite
 Argentine*
 Arménie
 Australie*
@@ -3489,16 +3481,15 @@ Hong Kong
 Macao
 Chypre
 Colombie
-Comores
-Congo (Brazzaville)
-Congo (Kinshasa)
 
+20 février
 4 septembre
 4 octobre
 22 septembre
 25 avril
 23 octobre
 10 septembre
+25 juillet
 25 janvier
 26 novembre
 20 mai
@@ -3529,22 +3520,19 @@ Congo (Kinshasa)
 13 août
 7 mars
 22 octobre
-23 février
-12 février
-23 mars
 
 14
 
-62
-
 Entrée en vigueur
 
+2013 A
 2002
 2004
 2006
 2002
 2006 A
 2003
+2012
 2005
 2003
 2004
@@ -3575,16 +3563,15 @@ Entrée en vigueur
 2004
 2005 A
 2008
-2007
-2007
-2005 A
 
+21 mai
 17 mai
 2 janvier
 21 décembre
 17 mai
 21 janvier
 17 mai
+23 octobre
 25 avril
 17 mai
 18 août
@@ -3615,16 +3602,15 @@ Entrée en vigueur
 11 novembre
 5 juin
 20 janvier
-24 mai
-13 mai
-21 juin
 
+2013
 2004
 2005
 2006
 2004
 2007
 2004
+2012
 2005
 2004
 2004
@@ -3655,23 +3641,26 @@ Entrée en vigueur
 2004
 2005
 2009
-2007
-2007
-2005
 
-RO 2004 2837 4353, 2005 4443, 2006 849, 2007 597 5089, 2009 3725, 2010 2299 et
-2012 435. Une version du champ d’application mise à jour est publiée sur le site web du
-DFAE (www.dfae.admin.ch/traites).
+RO 2004 2837 4353, 2005 4443, 2006 849, 2007 597 5089, 2009 3725, 2010 2299,
+2012 435, 2014 1427.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
+
+61
 
 0.814.03
 
-Polluants organiques persistants
+Protection de l’équilibre écologique
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Comores
+Congo (Brazzaville)
+Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)*
 Costa Rica
@@ -3679,6 +3668,7 @@ Côte d’Ivoire
 Croatie
 Cuba
 Danemark a
+Iles Féroé
 Djibouti
 Dominique
 Egypte
@@ -3686,7 +3676,7 @@ El Salvador*
 Emirats arabes unis
 Equateur
 Erythrée
-Espagne
+Espagne*
 Estonie*
 Ethiopie
 Fidji
@@ -3713,11 +3703,10 @@ Irlande
 Islande
 Jamaïque
 Japon
-Jordanie
-Kazakhstan
-Kenya
-Kirghizistan
 
+23 février
+12 février
+23 mars
 26 août
 25 janvier
 6 février
@@ -3725,6 +3714,7 @@ Kirghizistan
 30 janvier
 21 décembre
 17 décembre
+10 février
 11 mars
 8 août
 2 mai
@@ -3759,13 +3749,14 @@ Kirghizistan
 29 mai
 1er juin
 30 août
-8 novembre
-9 novembre
-24 septembre
-12 décembre
+
+62
 
 Entrée en vigueur
 
+2007
+2007
+2005 A
 2002 A
 2007
 2007
@@ -3773,6 +3764,7 @@ Entrée en vigueur
 2007
 2007
 2003
+2012
 2004
 2003 A
 2003
@@ -3807,11 +3799,10 @@ Entrée en vigueur
 2002
 2007
 2002 A
-2004
-2007
-2004
-2006
 
+24 mai
+13 mai
+21 juin
 17 mai
 25 avril
 7 mai
@@ -3819,6 +3810,7 @@ Entrée en vigueur
 30 avril
 20 mars
 17 mai
+10 février
 9 juin
 17 mai
 17 mai
@@ -3853,11 +3845,10 @@ Entrée en vigueur
 17 mai
 30 août
 17 mai
-6 février
-7 février
-23 décembre
-12 mars
 
+2007
+2007
+2005
 2004
 2007
 2007
@@ -3865,6 +3856,7 @@ Entrée en vigueur
 2007
 2008
 2004
+2012
 2004
 2004
 2004
@@ -3899,21 +3891,20 @@ Entrée en vigueur
 2004
 2007
 2004
-2005
-2008
-2004
-2007
-63
 
 0.814.03
 
-Protection de l’équilibre écologique
+Conv. POP
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Jordanie
+Kazakhstan
+Kenya
+Kirghizistan
 Kiribati
 Koweït
 Laos
@@ -3955,11 +3946,11 @@ Ouganda
 Pakistan
 Palaos
 Panama
-Papouasie-Nouvelle-Guinée
-Paraguay
-Pays-Bas* c
-Pérou
 
+8 novembre
+9 novembre
+24 septembre
+12 décembre
 7 septembre
 12 juin
 28 juin
@@ -4001,15 +3992,13 @@ Pérou
 17 avril
 8 septembre
 5 mars
-7 octobre
-1er avril
-28 janvier
-14 septembre
-
-64
 
 Entrée en vigueur
 
+2004
+2007
+2004
+2006
 2004
 2006
 2006
@@ -4051,11 +4040,11 @@ Entrée en vigueur
 2008
 2011
 2003
-2003
-2004
-2002
-2005
 
+6 février
+7 février
+23 décembre
+12 mars
 6 décembre
 10 septembre
 26 septembre
@@ -4097,11 +4086,11 @@ Entrée en vigueur
 16 juillet
 7 décembre
 17 mai
-17 mai
-30 juin
-17 mai
-13 décembre
 
+2005
+2008
+2004
+2007
 2004
 2006
 2006
@@ -4143,20 +4132,21 @@ Entrée en vigueur
 2008
 2011
 2004
-2004
-2004
-2004
-2005
+63
 
 0.814.03
 
-Polluants organiques persistants
+Protection de l’équilibre écologique
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Papouasie-Nouvelle-Guinée
+Paraguay
+Pays-Bas* c
+Pérou
 Philippines
 Pologne
 Portugal
@@ -4178,7 +4168,7 @@ Serbie*
 Seychelles
 Sierra Leone
 Singapour
-Slovaquie*
+Slovaquie
 Slovénie*
 Somalie
 Soudan
@@ -4198,11 +4188,11 @@ Trinité-et-Tobago
 Tunisie
 Turquie
 Tuvalu
-Ukraine
-Union européenne (UE)*
-Uruguay
-Vanuatu*
 
+7 octobre
+1er avril
+28 janvier
+14 septembre
 27 février
 23 octobre
 15 juillet
@@ -4244,13 +4234,15 @@ Vanuatu*
 17 juin
 14 octobre
 19 janvier
-25 septembre
-16 novembre
-9 février
-16 septembre
+
+64
 
 Entrée en vigueur
 
+2003
+2004
+2002
+2005
 2004
 2008
 2004
@@ -4292,11 +4284,11 @@ Entrée en vigueur
 2004
 2009
 2004 A
-2007
-2004
-2004
-2005
 
+17 mai
+30 juin
+17 mai
+13 décembre
 27 mai
 21 janvier
 13 octobre
@@ -4338,12 +4330,12 @@ Entrée en vigueur
 15 septembre
 12 janvier
 17 mai
-24 décembre
-14 février
-17 mai
-15 décembre
 
 2004
+2004
+2004
+2005
+2004
 2009
 2004
 2005
@@ -4384,30 +4376,35 @@ Entrée en vigueur
 2004
 2010
 2004
-2007
-2005
-2004
-2005
-65
 
 0.814.03
 
-Protection de l’équilibre écologique
+Conv. POP
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Ukraine
+Union européenne (UE)*
+Uruguay
+Vanuatu*
 Venezuela*
 Vietnam
 Yémen
 Zambie
+Zimbabwe
 
+25 septembre
+16 novembre
+9 février
+16 septembre
 19 avril
 22 juillet
 9 janvier
 7 juillet
+1er mars
 
 *
 
@@ -4415,30 +4412,51 @@ a
 b
 c
 
-66
-
 Entrée en vigueur
 
+2007
+2004
+2004
+2005
 2005
 2002
 2004
 2006
+2012
 
+24 décembre
+14 février
+17 mai
+15 décembre
 18 juillet
 17 mai
 17 mai
 5 octobre
+30 mai
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
-http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
-La Convention ne s’applique pas aux îles Féroés et au Groenland.
-La Convention ne s’applique pas aux Tokélaou.
-Pour le Royaume en Europe.
-
+2007
+2005
+2004
+2005
 2005
 2004
 2004
 2006
+2012
+
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
+http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+La Convention ne s’applique pas au Groenland.
+La Convention ne s’applique pas aux Tokélaou.
+Pour le Royaume en Europe.
+
+65
+
+0.814.03
+
+66
+
+Protection de l’équilibre écologique
