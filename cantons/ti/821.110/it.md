@@ -1,18 +1,17 @@
 ---
 jurisdiction: "TI"
 number: "821.110"
-title: "Regolamento della Legge cantonale sul registro dei tumori del 21 giugno 1994"
+title: "Regolamento della legge sul registro dei tumori"
 lang: "it"
-version: "1998-06-16"
-source: "https://www.lexfind.ch/tolv/103799/it"
+version: "2014-06-03"
+source: "https://www.lexfind.ch/tolv/103801/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19972"
 format: "pdf"
 ---
 
 6.1.1.4
 Regolamento
-della Legge cantonale sul registro dei tumori
-del 21 giugno 1994
+della Legge sul Registro dei tumori1
 (del 9 giugno 1998)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
@@ -36,10 +35,13 @@ maligne e semimaligne, vista in un’ottica di ricerca eziologica mirata all’e
 valutazione di misure di prevenzione, di diagnosi precoci e di monitoraggio;
 c) la conduzione di studi specifici negli ambiti definiti alla lettera b);
 d) la valutazione dell’effetto della lotta contro il cancro sul tasso di sopravvivenza;
-e) la collaborazione a studi clinici condotti nel quadro della lotta contro il cancro.
+e) la collaborazione a studi clinici condotti nel quadro della lotta contro il cancro;
 f) la collaborazione con l’Istituto Svizzero per la ricerca applicata sul cancro (SIAK) e con
 l’Istituto Internazionale per la ricerca applicata sul cancro (IARC) dell’Organizzazione mondiale
-della Sanità (OMS) negli ambiti definiti dalle lettere a), b), c), d), e).
+della Sanità (OMS) negli ambiti definiti dalle lettere a), b), c), d), e);
+g) l’organizzazione del Programma di screening mammografico tramite il Centro programma
+2
+screening Ticino (CPST).
 Dati
 a) in generale
 Art. 2
@@ -67,42 +69,32 @@ p) stato socioprofessionale
 q) età
 r) data del decesso.
 c) dati medici
+1
+2
+
+Titolo modificato dal R 28.5.2014; in vigore dal 3.6.2014 - BU 2014, 286.
+Lett. introdotta dal R 28.5.2014; in vigore dal 3.6.2014 - BU 2014, 286.
+
 Art. 4
 Il registro raccoglie, elabora e conserva i seguenti dati medici:
 a) data della diagnosi clinica
 b) data della conferma morfologica
 c) base diagnostica
-
-1
-
-d)
-e)
-f)
-g)
-h)
+d) metodo di detezione
+e) localizzazione del tumore primario ICD-0
+f) istologia ICD-0
+g) comportamento biologico del tumore
+h) grado di differenziazione del tumore
 i)
-l)
-m)
-n)
-o)
-p)
-q)
-r)
-
-metodo di detezione
-localizzazione del tumore primario ICD-0
-istologia ICD-0
-comportamento biologico del tumore
-grado di differenziazione del tumore
 stadiazione del tumore
+l)
 aspettative terapeutiche
-tipo di trattamento
-data dell’ultimo contatto
-stato all’ultimo contatto
-causa del decesso
-abitudini
-fattori di rischio.
-
+m) tipo di trattamento
+n) data dell’ultimo contatto
+o) stato all’ultimo contatto
+p) causa del decesso
+q) abitudini
+r) fattori di rischio.
 Fonti
 a) altre banche dati
 Art. 5
@@ -147,12 +139,15 @@ a) schedario medico statistico
 (art. 2 Legge sul registro dei tumori)
 Art. 10
 L’accesso allo schedario medico statistico è consentito:
-a) a tutti i dipendenti del registro;
-b) a chiunque giustifichi un interesse compatibile con gli scopi previsti all’art. 2;
-c) al tecnico responsabile dell’impianto informatico e dell’elaborazione statistica dei dati, sotto
-vigilanza e controllo di una persona responsabile.
 
-2
+a)
+b)
+c)
+
+a tutti i dipendenti del registro;
+a chiunque giustifichi un interesse compatibile con gli scopi previsti all’art. 2;
+al tecnico responsabile dell’impianto informatico e dell’elaborazione statistica dei dati, sotto
+vigilanza e controllo di una persona responsabile.
 
 b) schedario anagrafico e schedario cartaceo
 1L’accesso allo schedario contenente i dati anagrafici ed a quello cartaceo è consentito
@@ -165,6 +160,33 @@ Trasmissione dei dati
 Art. 12
 Il registro trasmette i dati riguardanti cittadini domiciliati in altri cantoni al registro
 competente per quel territorio.
+Centro programma screening Ticino (CPST)
+a) scopo
+3
+Art. 12a 1Il Centro programma screening Ticino (CPST) ha lo scopo di promuovere,
+implementare, gestire organizzativamente e finanziariamente il Programma cantonale di screening
+mammografico ai sensi dell’ordinanza federale sulla garanzia della qualità dei programmi di
+diagnosi precoce del cancro del seno mediante mammografia del 23 giugno 1999.
+2Esso è inserito presso il Registro cantonale dei tumori dell’Istituto cantonale di patologia (ICP).
+b) raccolta dati personali
+4
+Art. 12b Il CPST riceve dal Registro cantonale dei tumori i dati personali di cui agli art. 2, 3 e 5
+lett. d necessari per l’attuazione del Programma di screening mammografico.
+Accreditamento al Programma
+di screening mammografico
+5
+Art. 12c 1Il Consiglio di Stato, sentito il preavviso del CPST, supportato dal Gruppo tecnico di
+accompagnamento, può accreditare i fornitori di prestazioni che vogliono aderire al Programma di
+screening mammografico se i criteri previsti nelle Direttive del Programma di screening
+mammografico sono adempiuti.
+2Allo scopo di garantire un esame di screening mammografico di qualità, ed in particolare di
+assicurare un numero minimo sufficiente di esami per singolo fornitore di prestazioni, il Consiglio di
+Stato, sentito il preavviso del CPST, supportato dal Gruppo tecnico di accompagnamento, può
+rifiutare di accreditare dei fornitori di prestazioni.
+3Il Consiglio di Stato, su segnalazione del CPST, supportato dal Gruppo tecnico di
+accompagnamento, può procedere alla revoca dell’accreditamento se i requisiti imposti dalle
+Direttive non sono più adempiuti.
+4Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
 Commissione di vigilanza e di consulenza
 (art. 7 legge sul registro dei tumori)
 a) composizione
@@ -180,8 +202,17 @@ e) un rappresentante dell’Ente ospedaliero cantonale,
 f) un rappresentante delle Cliniche private,
 g) un rappresentante delle Associazioni dei pazienti.
 3La Commissione nomina al suo interno un presidente.
+3
+
+Art. introdotto dal R 28.5.2014; in vigore dal 3.6.2014 - BU 2014, 286.
+Art. introdotto dal R 28.5.2014; in vigore dal 3.6.2014 - BU 2014, 286.
+5
+Art. introdotto dal R 28.5.2014; in vigore dal 3.6.2014 - BU 2014, 286.
+4
+
 4Il responsabile del registro partecipa alle riunioni della Commissione senza diritto di voto.
 5Per il segretariato la Commissione può far capo all’Istituto di Patologia.
+
 b) periodo di incarico
 1La Commissione rimane in carica quattro anni e sino al 30 giugno dell’anno successivo
 Art. 14
@@ -212,14 +243,11 @@ prevenire o a far cessare le violazioni.
 Entrata in vigore
 Art. 19
 Il presente regolamento è pubblicato sul Bollettino ufficiale delle leggi e degli atti
-1
+6
 esecutivi del Cantone Ticino ed entra immmediatamente in vigore.
-1
-
-Entrata in vigore: 16 giugno 1998 - BU 1998, 189.
-
-3
 
 Pubblicato nel BU 1998, 189.
 
-4
+6
+
+Entrata in vigore: 16 giugno 1998 - BU 1998, 189.
