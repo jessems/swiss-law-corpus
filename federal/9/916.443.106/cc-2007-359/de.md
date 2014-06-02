@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2014-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140517/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140517-de-pdf-a.pdf"
+version: "2014-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140603/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140603-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 17. Mai 2014)
+vom 16. Mai 2007 (Stand am 3. Juni 2014)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -263,8 +263,8 @@ Aug. 2013 (AS 2013 2487), vom 14. Aug. 2013 (AS 2013 2697), vom 19. Sept. 2013 (
 vom 11. Nov. 2013 (AS 2013 4089), vom 13. Nov. 2013 (AS 2013 4093), vom 11. Dez.
 2013 (AS 2013 5345), vom 7. Jan. 2014 (AS 2014 203), vom 24. Jan. 2014 (AS 2014
 391), vom 18. Febr. 2014 (AS 2014 509), vom 4. März 2014 (AS 2014 567), vom 13.
-März 2014 (AS 2014 705), vom 2. April 2014 (AS 2014 873) und vom 15. Mai 2014, in
-Kraft seit 17. Mai 2014 (AS 2014 1209).
+März 2014 (AS 2014 705), vom 2. April 2014 (AS 2014 873), vom 15. Mai 2014 (AS
+2014 1209) und vom 26. Mai 2014, in Kraft seit 3. Juni 2014 (AS 2014 1265).
 
 916.443.106
 
@@ -546,8 +546,8 @@ Fassung gemäss ABl. L 343 vom 23.12.2011, S. 65.
 Verordnung (EG) Nr. 136/2004 der Kommission vom
 22. Januar 2004 mit Verfahren für die Veterinärkontrollen von
 aus Drittländern eingeführten Erzeugnissen an den Grenzkontrollstellen der Gemeinschaft, ABl. L 21 vom 28.1.2004, S. 11;
-zuletzt geändert durch Durchführungsverordnung (EU)
-Nr. 359/2014, ABl. L 107 vom 10.4.2014, S. 10.
+zuletzt geändert durch die Durchführungsverordnung (EU)
+Nr. 494/2014, ABl. L 139 vom 14.5.2014, S. 11.
 
 8
 
