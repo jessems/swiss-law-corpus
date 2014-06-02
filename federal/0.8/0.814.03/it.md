@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Convenzione di Stoccolma del 22 maggio 2001 sugli inquinanti organici persistenti (Convenzione POP) (con allegati)"
 lang: "it"
-version: "2012-10-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20121027/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20121027-it-pdf-a.pdf"
+version: "2014-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20140603/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20140603-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 2 giugno 20032
 Ratificata con strumenti depositati dalla Svizzera il 30 luglio 2003
 Entrata in vigore per la Svizzera il 17 maggio 2004
 
-(Stato 27 ottobre 2012)
+(Stato 3 giugno 2014)
 
 Le Parti alla presente Convenzione,
 riconoscendo che gli inquinanti organici persistenti possiedono proprietà tossiche,
@@ -60,7 +60,7 @@ RS 0.814.05
 
 0.814.03
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 rammentando altresì le disposizioni pertinenti della Dichiarazione di Rio
 sull’ambiente e lo sviluppo e dell’Agenda 21;
@@ -101,9 +101,9 @@ pubblico e senza provocare distorsioni del commercio e degli investimenti intern
 
 RS 0.120
 
-Inquinanti organici persistenti
-
 0.814.03
+
+Conv. POP
 
 incoraggiando le Parti che non dispongono di sistemi di regolamentazione e di
 valutazione dei pesticidi e delle sostanze chimiche industriali a dotarsi di tali sistemi;
@@ -162,7 +162,7 @@ conformemente alle disposizioni di detto allegato.
 
 0.814.03
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 2 Ciascuna Parte adotta misure affinché:
 
@@ -214,9 +214,9 @@ dei nuovi pesticidi o delle nuove sostanze chimiche industriali adotta misure di
 regolamentazione volte a prevenire la produzione e l’uso di nuovi pesticidi o di
 4
 
-Inquinanti organici persistenti
-
 0.814.03
+
+Conv. POP
 
 nuove sostanze chimiche industriali che, in base ai criteri enunciati nell’allegato D
 paragrafo 1, presentano le caratteristiche degli inquinanti organici persistenti.
@@ -275,7 +275,7 @@ delle deroghe iscritte nel registro.
 
 0.814.03
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 6 Prima dell’esame di una deroga iscritta nel registro, la Parte interessata presenta al
 
@@ -320,7 +320,7 @@ relazione all’adempimento degli obblighi del presente paragrafo; i risultati d
 vi) un calendario d’attuazione del piano d’azione, comprese le strategie e le
 misure in esso definite;
 
-Inquinanti organici persistenti
+Conv. POP
 
 0.814.03
 
@@ -378,7 +378,7 @@ linea di principio, la base dei valori limite di emissione intesi a prevenire e,
 
 0.814.03
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 emissioni delle sostanze chimiche elencate nell’allegato C parte I e il
 loro impatto sull’ambiente nel complesso. In particolare:
@@ -429,7 +429,7 @@ b)
 
 identifica, nella misura del possibile, le scorte composte da sostanze chimiche elencate nell’allegato A o nell’allegato B o contenenti dette sostanze sulla base delle strategie previste nella lettera a);
 
-Inquinanti organici persistenti
+Conv. POP
 
 0.814.03
 
@@ -488,7 +488,7 @@ inquinanti organici persistenti di cui al paragrafo 1 d) ii).
 0.814.03
 Art. 7
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Piani d’attuazione
 
@@ -554,7 +554,7 @@ eventuali preoccupazioni manifestate dalla Parte in questione e i motivi che giu
 Comitato respinge nuovamente la proposta, la Parte può impugnare la decisione del
 Comitato e la Conferenza delle Parti esamina la questione in occasione della ses10
 
-Inquinanti organici persistenti
+Conv. POP
 
 0.814.03
 
@@ -605,7 +605,7 @@ conto delle raccomandazioni del Comitato, comprese eventuali incertezze scientif
 0.814.03
 Art. 9
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Scambio di informazioni
 
@@ -678,9 +678,9 @@ g)
 l’elaborazione e l’attuazione di programmi di educazione e formazione a
 livello nazionale e internazionale.
 
-Inquinanti organici persistenti
-
 0.814.03
+
+Conv. POP
 
 2 Ciascuna Parte assicura, nella misura delle sue possibilità, che il pubblico abbia
 
@@ -758,7 +758,7 @@ analisi e il loro scambio;
 
 0.814.03
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 c)
 
@@ -820,7 +820,7 @@ ziario e incentivi alle attività nazionali volte a realizzare l’obiettivo del
 Convenzione conformemente ai propri piani, priorità e programmi nazionali.
 14
 
-Inquinanti organici persistenti
+Conv. POP
 
 0.814.03
 
@@ -869,7 +869,7 @@ riguarderanno in particolare:
 
 0.814.03
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 a)
 
@@ -930,9 +930,9 @@ preso per attuare le disposizioni della presente Convenzione e all’efficacia d
 misure per il raggiungimento degli obiettivi della Convenzione.
 16
 
-Inquinanti organici persistenti
-
 0.814.03
+
+Conv. POP
 
 2 Ciascuna Parte fornisce al Segretariato:
 
@@ -1008,7 +1008,7 @@ inadempienti.
 0.814.03
 Art. 18
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Composizione delle controversie
 
@@ -1069,7 +1069,7 @@ stessa.
 
 18
 
-Inquinanti organici persistenti
+Conv. POP
 
 0.814.03
 
@@ -1137,7 +1137,7 @@ dalla Convenzione, che abbia comunicato al Segretariato il proprio desiderio di
 
 0.814.03
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 essere rappresentato a una riunione della Conferenza delle Parti in veste di osservatore, può essere ammesso ad assistervi, a condizione che almeno un terzo delle Parti
 presenti non vi si opponga. L’ammissione e la partecipazione degli osservatori sono
@@ -1204,9 +1204,9 @@ quarti delle Parti presenti e votanti.
 
 20
 
-Inquinanti organici persistenti
-
 0.814.03
+
+Conv. POP
 
 4 L’emendamento è comunicato dal depositario a tutte le Parti per ratifica, accetta-
 
@@ -1267,7 +1267,7 @@ adesione relativo a detto emendamento.
 
 0.814.03
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 5 Per la proposta, l’adozione e l’entrata in vigore di ogni emendamento agli allega-
 
@@ -1327,9 +1327,9 @@ suoi Stati membri non possono esercitare parallelamente i diritti conferiti in v
 della Convenzione.
 22
 
-Inquinanti organici persistenti
-
 0.814.03
+
+Conv. POP
 
 3 Nel proprio strumento di ratifica, di accettazione, di approvazione o di adesione, le
 
@@ -1386,7 +1386,7 @@ Unite.
 0.814.03
 Art. 30
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Testi autentici
 
@@ -1402,7 +1402,7 @@ Fatto a Stoccolma il ventidue maggio duemilauno.
 
 0.814.03
 
-Inquinanti organici persistenti
+Conv. POP
 
 Allegato A6
 
@@ -1492,7 +1492,7 @@ essere ammesse nuove registrazioni.
 
 0.814.03
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Sostanza chimica
 
@@ -1596,7 +1596,7 @@ rimane possibile conformemente alla nota (iii).
 
 0.814.03
 
-Inquinanti organici persistenti
+Conv. POP
 
 Sostanza chimica
 
@@ -1683,7 +1683,7 @@ dell’allegato D paragrafo 1, non presentano le caratteristiche degli inquinant
 
 0.814.03
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 organici persistenti. Detta notifica deve includere i dati relativi alla produzione totale e all’uso della sostanza chimica, o una stima realistica di tali
 dati, e informazioni concernenti la natura del processo in sistema chiuso
@@ -1723,7 +1723,7 @@ dalla circolazione le attrezzature contenenti più dello 0,05 per cento e di
 5 litri di bifenili policlorurati,
 iii) impegnarsi a identificare e ritirare dalla circolazione le attrezzature contenenti più dello 0,005 per cento e di 0,05 litri di bifenili policlorurati;
 
-Inquinanti organici persistenti
+Conv. POP
 
 0.814.03
 
@@ -1779,7 +1779,7 @@ i rapporti descritti nella lettera g) sono considerati, se del caso, dalla Confe
 
 0.814.03
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Parte III
 Definizioni
@@ -1829,7 +1829,7 @@ la presente deroga. In ogni caso, quest’ultima scadrà al più tardi nel 2030.
 
 0.814.03
 
-Inquinanti organici persistenti
+Conv. POP
 
 Parte V
 Tetrabromodifeniletere e pentabromodifeniletere
@@ -1896,7 +1896,7 @@ Monochamus leuconotus )
 
 0.814.03
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Coltura
 
@@ -1968,7 +1968,7 @@ Afidi, nottua, termiti
 
 0.814.03
 
-Inquinanti organici persistenti
+Conv. POP
 
 Allegato B9
 
@@ -2026,7 +2026,7 @@ possono essere ammesse nuove registrazioni.
 
 0.814.03
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Sostanza chimica
 
@@ -2114,7 +2114,7 @@ Acromyrmex spp.
 
 0.814.03
 
-Inquinanti organici persistenti
+Conv. POP
 
 Sostanza chimica
 
@@ -2171,7 +2171,7 @@ della produzione e dell’uso di un prodotto intermedio in sistemi chiusi limi35
 
 0.814.03
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 tati a un sito non dovrebbero esserci quantitativi apprezzabili della sostanza
 chimica che raggiungono l’essere umano o l’ambiente, una Parte, previa
@@ -2216,7 +2216,7 @@ forma decisa dalla Conferenza delle Parti in consultazione con l’Organizzazion
 mondiale della sanità.
 36
 
-Inquinanti organici persistenti
+Conv. POP
 
 0.814.03
 
@@ -2278,7 +2278,7 @@ l’intenzione di produrli o di utilizzarli per uno scopo accettabile. La presen
 
 0.814.03
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 tenuta di detto Registro è garantita dal Segretariato. Se una Parte non iscritta al
 registro constata l’esigenza di ricorrere all’acido perfluorottano solfonico, ai suoi
@@ -2348,7 +2348,7 @@ società, potrebbero esistere altre applicazioni di queste sostanze di cui i Pae
 
 38
 
-Inquinanti organici persistenti
+Conv. POP
 
 0.814.03
 
@@ -2366,7 +2366,7 @@ sostanze.
 
 0.814.03
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Allegato C11
 
@@ -2421,7 +2421,7 @@ della Conv. le mod. sono in vigore per il Canada dal 4 apr. 2011 e per la Spagna
 Zelanda ha sottoposto una notifica al depositario. Per tale Stato parte gli emendamenti
 non sono dunque entrati in vigore.
 
-Inquinanti organici persistenti
+Conv. POP
 
 0.814.03
 
@@ -2503,7 +2503,7 @@ numero di atomi di cloro da uno a dieci;
 0.814.03
 b)
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 per «policlorodibenzo-p-diossine» e «policlorodibenzofurani» si intendono i
 composti aromatici triciclici formati da due anelli benzenici collegati da due
@@ -2563,7 +2563,7 @@ miglioramento della gestione dei rifiuti allo scopo di porre fine alla combustio
 combustione nelle discariche. Nell’ambito dello studio dei progetti di costruzione di nuovi impianti per lo smaltimento dei rifiuti, bisognerebbe tener
 conto delle alternative, come le attività volte a ridurre al minimo la produzione di rifiuti urbani e sanitari, tra cui il recupero delle risorse, la riutiliz-
 
-Inquinanti organici persistenti
+Conv. POP
 
 0.814.03
 
@@ -2619,7 +2619,7 @@ parte V sezione A, per determinare le migliori tecniche disponibili si possono p
 
 0.814.03
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 i)
 
@@ -2639,7 +2639,7 @@ ambientali.
 
 44
 
-Inquinanti organici persistenti
+Conv. POP
 
 0.814.03
 Allegato D
@@ -2691,7 +2691,7 @@ oppure
 
 0.814.03
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 iii) proprietà della sostanza relative al suo comportamento nell’ambiente
 e/o risultati di modelli che dimostrano che la sostanza chimica può
@@ -2722,7 +2722,7 @@ tecniche di qualsiasi fonte.
 
 46
 
-Inquinanti organici persistenti
+Conv. POP
 
 0.814.03
 Allegato E
@@ -2774,7 +2774,7 @@ status della sostanza chimica ai sensi delle convenzioni internazionali.
 
 0.814.03
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Allegato F
 
@@ -2836,12 +2836,12 @@ g)
 qualsiasi misura di controllo nazionale o regionale adottata, comprese informazioni sulle alternative e altre informazioni pertinenti concernenti la
 gestione dei rischi.
 
-Inquinanti organici persistenti
+Conv. POP
 
 0.814.03
 Allegato G12
 
-Composizione delle controversie
+Composizione delle cotntroversie
 I. Procedura di arbitrato
 La procedura di arbitrato prevista per gli scopi di cui all’articolo 18 paragrafo 2 (a)
 della Convenzione si svolge nel seguente modo:
@@ -2883,7 +2883,7 @@ vigore per la Svizzera dal 27 mar. 2007 (RU 2007 3715).
 
 0.814.03
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 2. Se entro due mesi dalla nomina del secondo arbitro non è stato designato il presidente del tribunale arbitrale, il Segretario Generale delle Nazioni Unite procede, su
 richiesta di una delle Parti, alla designazione del presidente entro un nuovo termine
@@ -2925,7 +2925,7 @@ previo consenso del tribunale.
 
 50
 
-Inquinanti organici persistenti
+Conv. POP
 
 0.814.03
 
@@ -2961,7 +2961,7 @@ definitiva ai sensi dell’articolo 16 per quanto concerne l’interpretazione o
 
 0.814.03
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 II. Procedura di conciliazione
 La procedura di conciliazione prevista per gli scopi di cui all’articolo 18 paragrafo 6
@@ -2992,7 +2992,7 @@ membri.
 
 52
 
-Inquinanti organici persistenti
+Conv. POP
 
 0.814.03
 
@@ -3011,18 +3011,20 @@ ne fornisce un estratto finale alle.
 
 0.814.03
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
-Campo d’applicazione il 10 novembre 201113
+Campo d’applicazione il 3 giugno 201413
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Afghanistan
 Albania
 Algeria
 Angola
 Antigua e Barbuda
+Arabia Saudita
 Argentina*
 Armenia
 Australia*
@@ -3055,13 +3057,13 @@ Cina*
 Hong Kong
 Macao
 Cipro
-Colombia
-Comore
 
+20 febbraio
 4 ottobre
 22 settembre
 23 ottobre
 10 settembre
+25 luglio
 25 gennaio
 26 novembre
 20 maggio
@@ -3094,8 +3096,6 @@ Comore
 13 agosto
 13 agosto
 7 marzo
-22 ottobre
-23 febbraio
 
 13
 
@@ -3103,10 +3103,12 @@ Comore
 
 Entrata in vigore
 
+2013 A
 2004
 2006
 2006 A
 2003
+2012
 2005
 2003
 2004
@@ -3139,13 +3141,13 @@ Entrata in vigore
 2004
 2004
 2005 A
-2008
-2007
 
+21 maggio
 2 gennaio
 21 dicembre
 21 gennaio
 17 maggio
+23 ottobre
 25 aprile
 17 maggio
 18 agosto
@@ -3178,13 +3180,18 @@ Entrata in vigore
 11 novembre
 11 novembre
 5 giugno
-20 gennaio
-24 maggio
 
+Completa quelli in RU 2004 2797 4353, 2005 4443, 2006 849, 2007 597 5089,
+2009 3725, 2010 2299, 2012 435 e 2014 1427.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
+2013
 2005
 2006
 2007
 2004
+2012
 2005
 2004
 2004
@@ -3217,23 +3224,18 @@ Entrata in vigore
 2004
 2004
 2005
-2009
-2007
-
-RU 2004 2836 4353, 2005 4443, 2006 849, 2007 597 5089, 2009 3725, 2010 2299 e 2012
-435.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
 
 0.814.03
 
-Inquinanti organici persistenti
+Conv. POP
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Colombia
+Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
@@ -3243,6 +3245,7 @@ Côte d’Ivoire
 Croazia
 Cuba
 Danimarcaa
+Faeröer, Isole
 Dominica
 Dominicana, Repubblica
 Ecuador
@@ -3276,10 +3279,9 @@ Indonesia
 Iran
 Irlanda
 Islanda
-Isole Cook
-Isole Marshall
-Kazakistan
 
+22 ottobre
+23 febbraio
 12 febbraio
 23 marzo
 26 agosto
@@ -3289,6 +3291,7 @@ Kazakistan
 30 gennaio
 21 dicembre
 17 dicembre
+10 febbraio
 8 agosto
 4 maggio
 7 giugno
@@ -3322,12 +3325,11 @@ Kazakistan
 6 febbraio
 5 agosto
 29 maggio
-29 giugno
-27 gennaio
-9 novembre
 
 Entrata in vigore
 
+2008
+2007
 2007
 2005 A
 2002 A
@@ -3337,6 +3339,7 @@ Entrata in vigore
 2007
 2007
 2003
+2012
 2003 A
 2007
 2004
@@ -3370,10 +3373,9 @@ Entrata in vigore
 2006
 2010
 2002
-2004 A
-2003 A
-2007
 
+20 gennaio
+24 maggio
 13 maggio
 21 giugno
 17 maggio
@@ -3383,6 +3385,7 @@ Entrata in vigore
 30 aprile
 20 marzo
 17 maggio
+10 febbraio
 17 maggio
 2 agosto
 5 settembre
@@ -3416,10 +3419,9 @@ Entrata in vigore
 7 maggio
 3 novembre
 17 maggio
-27 settembre
-17 maggio
-7 febbraio
 
+2009
+2007
 2007
 2005
 2004
@@ -3429,6 +3431,7 @@ Entrata in vigore
 2007
 2008
 2004
+2012
 2004
 2007
 2004
@@ -3462,20 +3465,20 @@ Entrata in vigore
 2006
 2010
 2004
-2004
-2004
-2008
 55
 
 0.814.03
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Isole Cook
+Isole Marshall
+Kazakistan
 Kenya
 Kirghizistan
 Kiribati
@@ -3518,10 +3521,10 @@ Oman
 Paesi Bassi* c
 Pakistan
 Palau
-Panama
-Papua Nuova Guinea
-Paraguay
 
+29 giugno
+27 gennaio
+9 novembre
 24 settembre
 12 dicembre
 7 settembre
@@ -3564,14 +3567,14 @@ Paraguay
 28 gennaio
 17 aprile
 8 settembre
-5 marzo
-7 ottobre
-1° aprile
 
 56
 
 Entrata in vigore
 
+2004 A
+2003 A
+2007
 2004
 2006
 2004
@@ -3614,10 +3617,10 @@ Entrata in vigore
 2002
 2008
 2011
-2003
-2003
-2004
 
+27 settembre
+17 maggio
+7 febbraio
 23 dicembre
 12 marzo
 6 dicembre
@@ -3660,10 +3663,10 @@ Entrata in vigore
 17 maggio
 16 luglio
 7 dicembre
-17 maggio
-17 maggio
-30 giugno
 
+2004
+2004
+2008
 2004
 2007
 2004
@@ -3706,19 +3709,19 @@ Entrata in vigore
 2004
 2008
 2011
-2004
-2004
-2004
 
 0.814.03
 
-Inquinanti organici persistenti
+Conv. POP
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Panama
+Papua Nuova Guinea
+Paraguay
 Perù
 Polonia
 Portogallo
@@ -3739,10 +3742,10 @@ Serbia*
 Sierra Leone
 Singapore
 Siria
-Slovacchia*
+Slovacchia
 Slovenia*
 Somalia
-Spagna
+Spagna*
 Sri Lanka
 Sudafrica
 Sudan
@@ -3761,10 +3764,10 @@ Turchia
 Tuvalu
 Ucraina
 Uganda
-Ungheria
-Unione Europea*
-Uruguay
 
+5 marzo
+7 ottobre
+1° aprile
 14 settembre
 23 ottobre
 15 luglio
@@ -3807,12 +3810,12 @@ Uruguay
 19 gennaio
 25 settembre
 20 luglio
-14 marzo
-16 novembre
-9 febbraio
 
 Entrata in vigore
 
+2003
+2003
+2004
 2005
 2008
 2004
@@ -3855,10 +3858,10 @@ Entrata in vigore
 2004 A
 2007
 2004 A
-2008
-2004
-2004
 
+17 maggio
+17 maggio
+30 giugno
 13 dicembre
 21 gennaio
 13 ottobre
@@ -3901,10 +3904,10 @@ Entrata in vigore
 17 maggio
 24 dicembre
 18 ottobre
-12 giugno
-14 febbraio
-17 maggio
 
+2004
+2004
+2004
 2005
 2009
 2004
@@ -3946,59 +3949,76 @@ Entrata in vigore
 2010
 2004
 2007
-2004
-2008
-2005
 2004
 57
 
 0.814.03
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Ungheria
+Unione Europea*
+Uruguay
 Vanuatu*
 Venezuela*
 Vietnam
 Yemen
 Zambia
+Zimbabwe
 
+14 marzo
+16 novembre
+9 febbraio
 16 settembre
 19 aprile
 22 luglio
 9 gennaio
 7 luglio
+1° marzo
 
 Entrata in vigore
 
+2008
+2004
+2004
 2005
 2005
 2002
 2004
 2006
+2012
 
+12 giugno
+14 febbraio
+17 maggio
 15 dicembre
 18 luglio
 17 maggio
 17 maggio
 5 ottobre
+30 maggio
 
+2008
+2005
+2004
 2005
 2005
 2004
 2004
 2006
+2012
 
 * Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
-può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-a La Conv. non vale per le Isole Färoer e la Groenlandia.
+Le riserve e dichiarazioni non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna
+a La Conv. non si applica alla Groenlandia.
 b La Conv. non vale per Tokelau.
 c Al Regno in Europa.
 
