@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2014-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140517/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140517-it-pdf-a.pdf"
+version: "2014-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140603/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140603-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 17 maggio 2014)
+del 16 maggio 2007 (Stato 3 giugno 2014)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -267,9 +267,9 @@ giu. 2012 (RU 2012 3469), del 16 nov. 2012 (RU 2012 6439), del 28 feb. 2013 (RU 
 3265), del 6 nov. 2013 (RU 2013 4005), dell’11 nov. 2013 (RU 2013 4089), del 13 nov.
 2013 (RU 2013 4093), dell’11 dic. 2013 (RU 2013 5345), del 7 gen. 2014 (RU 2014 203),
 del 24 gen. 2014 (RU 2014 391), del 18 feb. 2014 (RU 2014 509), del 4 mar. 2014
-(RU 2014 567), del 13 mar. 2014 (RU 2014 705), del 2 apr. 2014, in vigore dal
-4 apr. 2014 (RU 2014 873) e del 15 mag. 2014, in vigore dal 17 mag. 2014 (RU 2014
-1209).
+(RU 2014 567), del 13 mar. 2014 (RU 2014 705), del 2 apr. 2014 (RU 2014 873),
+del 15 mag. 2014 (RU 2014 1209) e del 26 mag. 2014, in vigore dal 3 giu. 2014 (RU
+2014 1265).
 
 916.443.106
 
@@ -546,13 +546,13 @@ del 23.12.2011, pag. 65.
 
 18. fieno e paglia
 
-Regolamento (CE) n. 136/2004 della Commissione del
-22 gennaio 2004 che fissa le modalità dei controlli veterinari
+Regolamento (CE) n. 136/2004 della Commissione, del
+22 gennaio 2004, che fissa le modalità dei controlli veterinari
 da effettuare ai posti d’ispezione frontalieri della Comunità sui
 prodotti importati da paesi terzi, GU L 21 del 28.1.2004,
 pag. 11;
-modificato in ultimo dal regolamento di esecuzione (UE)
-n. 359/2014, GU L 107 del 10.4.2014, pag. 10.
+modificato in ultimo dal regolamento di esecuzione
+(UE) n. 494, GU L 139 dal 14.5.2014, pag. 11.
 
 8
 
