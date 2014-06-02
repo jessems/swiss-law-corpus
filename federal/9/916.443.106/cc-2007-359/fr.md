@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2014-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140517/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140517-fr-pdf-a.pdf"
+version: "2014-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140603/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140603-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 17 mai 2014)
+du 16 mai 2007 (Etat le 3 juin 2014)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -248,18 +248,6 @@ JO L 70 du 17.3.2011, p. 40;
 modifiée en dernier lieu par la décision d’exécution
 2013/422/UE, JO L 209 du 3.8.2013, p. 21.
 
-2. produits à base de viande;
-estomacs, vessies et boyaux
-traités destinés à la
-consommation humaine
-
-Décision 2007/777/CE de la Commission du
-29 novembre 2007 établissant les conditions sanitaires et
-de police sanitaire ainsi que les modèles de certificats pour
-l’importation de certains produits à base de viande et
-d’estomacs, vessies et boyaux traités destinés à la consommation humaine en provenance de pays tiers et abrogeant la
-décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49;
-
 20
 
 4
@@ -275,8 +263,9 @@ du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013 (RO 2013 2343), du 6 août 2013
 du 6 nov. 2013 (RO 2013 4005), du 11 nov. 2013 (RO 2013 4089), du 13 nov. 2013
 (RO 2013 4093), du 11 déc. 2013 (RO 2013 5345), du 7 janv. 2014 (RO 2014 203),
 du 24 janv. 2014 (RO 2014 391), du 18 fév. 2014 (RO 2014 509), du 4 mars 2014
-(RO 2014 567), du 13 mars 2014 (RO 2014 705), du 2 avril 2014 (RO 2011 873) et du
-15 mai 2014, en vigueur depuis le 17 mai 2014 (RO 2014 1209).
+(RO 2014 567), du 13 mars 2014 (RO 2014 705), du 2 avril 2014 (RO 2011 873), du
+15 mai 2014 (RO 2014 1209) et du 26 mai 2014, en vigueur depuis le 3 juin 2014
+(RO 2014 1265).
 
 916.443.106
 
@@ -286,6 +275,17 @@ Catégorie
 
 Texte législatif de l’UE
 
+2. produits à base de viande;
+estomacs, vessies et boyaux
+traités destinés à la
+consommation humaine
+
+Décision 2007/777/CE de la Commission du
+29 novembre 2007 établissant les conditions sanitaires et
+de police sanitaire ainsi que les modèles de certificats pour
+l’importation de certains produits à base de viande et
+d’estomacs, vessies et boyaux traités destinés à la consommation humaine en provenance de pays tiers et abrogeant la
+décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49;
 modifiée en dernier lieu par la décision d’exécution
 2014/175/UE, JO L 95 du 29.3.2014, p. 31.
 Décision 2007/453/CE de la Commission du 29 juin 2007
@@ -300,6 +300,7 @@ conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
 modifiée en dernier lieu par la décision d’exécution
 2013/422/UE, JO L 209 du 3.8.2013, p. 21.
+
 3. équidés; sperme, ovules et
 embryons de l’espèce équine
 
@@ -346,15 +347,6 @@ JO L 57 du 28.2.2006, p. 19;
 modifiée en dernier lieu par la décision d’exécution
 2013/309/UE, JO L 172 du 25.6.2013, p. 32.
 
-6. sperme d’animaux domestiques de l’espèce bovine
-
-Décision d’exécution 2011/630/UE de la Commission du
-20 septembre 2011 relative aux importations dans l’Union de
-sperme d’animaux domestiques de l’espèce bovine, JO L 247
-du 24.9.2011, p. 32;
-modifiée en dernier lieu par le règlement (UE) no 519/2013,
-JO L 158 du 10.6.2013, p. 74.
-
 5
 
 916.443.106
@@ -365,13 +357,21 @@ Catégorie
 
 Texte législatif de l’UE
 
-7. sperme de porcs
-domestiques
+6. sperme d’animaux domestiques de l’espèce bovine
 
+Décision d’exécution 2011/630/UE de la Commission du
+20 septembre 2011 relative aux importations dans l’Union de
+sperme d’animaux domestiques de l’espèce bovine, JO L 247
+du 24.9.2011, p. 32;
+modifiée en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
 Décision d’exécution 2012/137/UE de la Commission du
 1er mars 2012 relative à l’importation dans l’Union de sperme
 d’animaux domestiques de l’espèce porcine, version du
 JO L 64 du 3.3.2012, p. 29.
+
+7. sperme de porcs
+domestiques
 
 8. sperme, ovules et
 embryons d’ovins et de
@@ -430,17 +430,6 @@ JO L 70 du 17.3.2011, p. 40;
 modifiée en dernier lieu par la décision d’exécution
 2013/422/UE, JO L 209 du 3.8.2013, p. 21.
 
-12. escargots, cuisses de
-grenouilles, gélatine, miel et
-gelée royale destinés à la
-consommation humaine
-
-Décision 2003/812/CE de la Commission du
-17 novembre 2003 établissant des listes de pays tiers en provenance desquels les Etats membres doivent autoriser
-l’importation de certains produits destinés à la consommation
-humaine visés par la directive 92/118/CEE du Conseil,
-JO L 305 du 22.11.2003, p. 17;
-
 6
 
 916.443.106
@@ -451,6 +440,16 @@ Catégorie
 
 Texte législatif de l’UE
 
+12. escargots, cuisses de
+grenouilles, gélatine, miel et
+gelée royale destinés à la
+consommation humaine
+
+Décision 2003/812/CE de la Commission du
+17 novembre 2003 établissant des listes de pays tiers en provenance desquels les Etats membres doivent autoriser
+l’importation de certains produits destinés à la consommation
+humaine visés par la directive 92/118/CEE du Conseil,
+JO L 305 du 22.11.2003, p. 17;
 modifiée en dernier lieu par la décision 2006/696/CE, JO L 295
 du 25.10.2006, p. 1.
 Décision 2011/163/UE de la Commission du 16 mars 2011
@@ -459,6 +458,7 @@ conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
 modifiée en dernier lieu par la décision d’exécution
 2013/422/UE, JO L 209 du 3.8.2013, p. 21.
+
 13. sous-produits animaux
 
 Règlement (CE) no 1069/2009 du Parlement européen et du
@@ -500,19 +500,19 @@ Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
-modifiée en dernier lieu par la décision d’exécution
-2013/422/UE, JO L 209 du 3.8.2013, p. 21.
 
 7
 
 916.443.106
 
-Production agricole
-
 Catégorie
+
+Production agricole
 
 Texte législatif de l’UE
 
+modifiée en dernier lieu par la décision d’exécution
+2013/422/UE, JO L 209 du 3.8.2013, p. 21.
 15. poissons, mollusques,
 crustacés d’aquaculture,
 produits de ces animaux et
@@ -569,8 +569,8 @@ Règlement (CE) no 136/2004 de la Commission du
 aux postes d’inspection frontaliers de la Communauté lors de
 l’importation des produits en provenance de pays tiers,
 JO L 21 du 28.1.2004, p. 11;
-modifié en dernier lieu par le règlement d’exécution (UE)
-no 359/2014, JO L 107 du 10.4.2014, p. 10.
+modifié en dernier par le règlement d’exécution (UE)
+no 494/2014 , JO L 139 du 14.5.2014, p. 11.
 
 8
 
