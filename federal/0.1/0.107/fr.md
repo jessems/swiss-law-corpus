@@ -4,8 +4,8 @@ sr: "0.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055"
 title: "Convention du 20 novembre 1989 relative aux droits de l'enfant"
 lang: "fr"
-version: "2014-05-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20140521/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20140521-fr-pdf-a.pdf"
+version: "2014-06-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20140604/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20140604-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 13 décembre 19961
 Instrument de ratification déposé par la Suisse le 24 février 1997
 Entrée en vigueur pour la Suisse le 26 mars 1997
 
-(Etat le 21 mai 2014)
+(Etat le 4 juin 2014)
 
 Préambule
 Les Etats parties à la présente Convention,
@@ -2217,7 +2217,7 @@ RO 2004 339 813
 
 Droits de l’enfant. Conv.
 
-Champ d’application de l’Amendement le 20 mars 2007
+Champ d’application de l’Amendement le 4 juin 201412
 Etats parties
 
 Ratification
@@ -2263,9 +2263,6 @@ Djibouti
 Dominique
 Egypte
 Emirats arabes unis
-Equateur
-Espagne
-Estonie
 
 5 août
 21 janvier
@@ -2306,9 +2303,8 @@ Estonie
 5 juillet
 28 décembre
 11 novembre
-25 février
-13 janvier
-6 décembre
+
+12
 
 Entrée en vigueur
 
@@ -2351,9 +2347,6 @@ Entrée en vigueur
 2001
 1998
 1997
-1998
-1998
-2000
 
 18 novembre
 18 novembre
@@ -2367,9 +2360,6 @@ Entrée en vigueur
 18 novembre
 23 septembre
 29 juin
-18 novembre
-18 novembre
-18 novembre
 18 novembre
 18 novembre
 18 novembre
@@ -2437,9 +2427,11 @@ Entrée en vigueur
 2002
 2002
 2002
-2002
-2002
-2002
+
+RO 2007 4095, 2014 1417.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
+
 29
 
 0.107
@@ -2452,11 +2444,15 @@ Ratification
 Déclaration de
 succession (S)
 
+Equateur
+Espagne
+Estonie
 Ethiopie
 Fidji
 Finlande
 France
 Géorgie
+Ghana
 Grèce
 Grenade
 Guatemala
@@ -2492,16 +2488,16 @@ Malte
 Maroc
 Maurice
 Mauritanie
-Mexique
-Moldova
-Monaco
-Mongolie
 
+25 février
+13 janvier
+6 décembre
 15 avril
 20 août
 3 janvier
 20 juin
 11 avril
+3 février
 23 septembre
 20 mai
 26 décembre
@@ -2537,20 +2533,20 @@ Mongolie
 27 janvier
 25 août
 20 août
-22 septembre
-30 janvier
-26 mai
-19 décembre
 
 30
 
 Entrée en vigueur
 
 1998
+1998
+2000
+1998
 1997
 1997
 1997
 2000
+2011
 1997
 1999
 2002
@@ -2586,16 +2582,16 @@ Entrée en vigueur
 1997
 1999
 1999
-1997
-1998
-1999
-1997
 
 18 novembre
 18 novembre
 18 novembre
 18 novembre
 18 novembre
+18 novembre
+18 novembre
+18 novembre
+3 février
 18 novembre
 18 novembre
 26 décembre
@@ -2631,16 +2627,16 @@ Entrée en vigueur
 18 novembre
 18 novembre
 18 novembre
-18 novembre
-18 novembre
-18 novembre
-18 novembre
 
 2002
 2002
 2002
 2002
 2002
+2002
+2002
+2002
+2011
 2002
 2002
 2002
@@ -2676,10 +2672,6 @@ Entrée en vigueur
 2002
 2002
 2002
-2002
-2002
-2002
-2002
 
 0.107
 
@@ -2691,6 +2683,10 @@ Ratification
 Déclaration de
 succession (S)
 
+Mexique
+Moldova
+Monaco
+Mongolie
 Monténégro
 Mozambique
 Myanmar
@@ -2707,8 +2703,11 @@ Palaos
 Panama
 Paraguay
 Pays-Bas
-Antilles néerlandaises
 Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pérou
 Philippines
 Pologne
@@ -2728,14 +2727,11 @@ Sierra Leone
 Singapour
 Slovaquie
 Soudan
-Sri Lanka
-Suède
-Suisse
-Suriname
-Swaziland
-Syrie
-Tchad
 
+22 septembre
+30 janvier
+26 mai
+19 décembre
 23 octobre
 4 mars
 9 juin
@@ -2752,8 +2748,80 @@ Tchad
 5 novembre
 12 décembre
 4 décembre
-4 décembre
 18 décembre
+4 décembre
+
+1997
+1998
+1999
+1997
+2006 S
+1999
+2000
+2001
+2003
+2001
+2000
+2000
+2002
+1997
+1997
+2000
+2002
+1996
+2003
+1996
+2000
+1996
+
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+3 juin
+18 novembre
+18 novembre
+18 novembre
+23 janvier
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+12 décembre
+18 novembre
+18 novembre
+18 novembre
+
+2002
+2002
+2002
+2002
+2006
+2002
+2002
+2002
+2003
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2003
+2002
+2002
+2002
+
+4 décembre
+4 décembre
 26 janvier
 14 janvier
 2 septembre
@@ -2773,34 +2841,9 @@ Tchad
 29 mars
 29 juillet
 9 avril
-29 février
-17 octobre
-2 décembre
-23 mai
-17 janvier
-16 juin
-16 mai
 
-Entrée en vigueur
-
-2006 S
-1999
-2000
-2001
-2003
-2001
-2000
-2000
-2002
-1997
-1997
-2000
-2002
-1996
-2003
 1996
 1996
-2000
 2000
 1998
 1999
@@ -2820,30 +2863,7 @@ Entrée en vigueur
 2000
 1999
 2001
-2000
-1996
-1997
-2002
-2002
-2000
-2002
 
-3 juin
-18 novembre
-18 novembre
-18 novembre
-23 janvier
-18 novembre
-18 novembre
-18 novembre
-18 novembre
-18 novembre
-18 novembre
-18 novembre
-18 novembre
-18 novembre
-12 décembre
-18 novembre
 18 novembre
 18 novembre
 18 novembre
@@ -2865,30 +2885,7 @@ Entrée en vigueur
 18 novembre
 18 novembre
 18 novembre
-18 novembre
-18 novembre
-18 novembre
-18 novembre
-18 novembre
-18 novembre
-18 novembre
 
-2006
-2002
-2002
-2002
-2003
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2003
-2002
 2002
 2002
 2002
@@ -2910,13 +2907,9 @@ Entrée en vigueur
 2002
 2002
 2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
+
+Entrée en vigueur
+
 31
 
 0.107
@@ -2929,6 +2922,13 @@ Ratification
 Déclaration de
 succession (S)
 
+Sri Lanka
+Suède
+Suisse
+Suriname
+Swaziland
+Syrie
+Tchad
 Thaïlande
 Togo
 Trinité-et-Tobago
@@ -2942,6 +2942,13 @@ Yémen
 Zambie
 Zimbabwe
 
+29 février
+17 octobre
+2 décembre
+23 mai
+17 janvier
+16 juin
+16 mai
 30 avril
 19 juin
 1er novembre
@@ -2963,6 +2970,13 @@ L’amendement ne vaut pas pour Tokélaou.
 
 Entrée en vigueur
 
+2000
+1996
+1997
+2002
+2002
+2000
+2002
 1998
 1996
 1996
@@ -2981,7 +2995,21 @@ Entrée en vigueur
 18 novembre
 18 novembre
 18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
 
+2002
+2002
+2002
+2002
+2002
+2002
+2002
 2002
 2002
 2002
