@@ -4,8 +4,8 @@ sr: "0.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055"
 title: "Übereinkommen vom 20. November 1989 über die Rechte des Kindes"
 lang: "de"
-version: "2014-05-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20140521/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20140521-de-pdf-a.pdf"
+version: "2014-06-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20140604/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20140604-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 19962
 Ratifikationsurkunde durch die Schweiz hinterlegt am 24. Februar 1997
 In Kraft getreten für die Schweiz am 26. März 1997
 
-(Stand am 21. Mai 2014)
+(Stand am 4. Juni 2014)
 
 Präambel
 Die Vertragsstaaten dieses Übereinkommens –
@@ -2027,7 +2027,7 @@ AS 2004 339 813
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich der Änderung am 20. März 2007
+Geltungsbereich der Änderung am 4. Juni 201413
 Vertragsstaaten
 
 Ratifikation
@@ -2067,6 +2067,7 @@ Fidschi
 Finnland
 Frankreich
 Georgien
+Ghana
 Grenada
 Griechenland
 Guatemala
@@ -2074,10 +2075,6 @@ Guinea
 Guyana
 Haiti
 Heiliger Stuhl
-Indonesien
-Irak
-Iran
-Irland
 
 28. Dezember 1998
 21. Januar
@@ -2136,6 +2133,8 @@ Irland
 1997
 11. April
 2000
+3. Februar
+2011
 20. Mai
 1999
 23. September 1997
@@ -2146,10 +2145,6 @@ Irland
 20. Dezember 2000
 15. August
 1996
-17. Dezember 1998
-31. Dezember 2001
-13. November 2001
-18. November 2002
 
 18. November 2002
 18. November 2002
@@ -2184,6 +2179,8 @@ Irland
 18. November 2002
 18. November 2002
 18. November 2002
+3. Februar
+2011
 18. November 2002
 18. November 2002
 26. Dezember 2002
@@ -2191,12 +2188,13 @@ Irland
 18. November 2002
 18. November 2002
 18. November 2002
-18. November 2002
-18. November 2002
-18. November 2002
-18. November 2002
+
+13
 
 30
+
+AS 2007 4095 und 2014 1417. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.107
 
@@ -2209,6 +2207,10 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Indonesien
+Irak
+Iran
+Irland
 Island
 Israel
 Italien
@@ -2249,11 +2251,11 @@ Mexiko
 Moldau
 Monaco
 Mongolei
-Montenegro
-Mosambik
-Myanmar
-Namibia
 
+17. Dezember 1998
+31. Dezember 2001
+13. November 2001
+18. November 2002
 14. Januar
 2000
 27. Dezember 1999
@@ -2323,14 +2325,11 @@ Namibia
 26. Mai
 1999
 19. Dezember 1997
-23. Oktober
-2006 N
-4. März
-1999
-9. Juni
-2000
-11. Dezember 2001
 
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
 18. November 2002
 18. November 2002
 18. November 2002
@@ -2374,11 +2373,6 @@ Namibia
 18. November 2002
 18. November 2002
 18. November 2002
-3. Juni
-2006
-18. November 2002
-18. November 2002
-18. November 2002
 31
 
 0.107
@@ -2392,11 +2386,18 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Montenegro
+Mosambik
+Myanmar
+Namibia
 Neuseelanda
 Nicaragua
 Niederlande
 Aruba
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Niger
 Norwegen
 Oman
@@ -2429,20 +2430,35 @@ Sri Lanka
 Südafrika
 Sudan
 Suriname
-Swasiland
-Syrien
-Thailand
-Togo
-Trinidad und Tobago
-Tschad
-Tschechische Republik
 
+23. Oktober
+2006 N
+4. März
+1999
+9. Juni
+2000
+11. Dezember 2001
 16. Juni
 2000
 23. Januar
 2003
 4. Dezember 1996
 18. Dezember 2000
+4. Dezember 1996
+
+3. Juni
+2006
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+23. Januar
+2003
+18. November 2002
+18. November 2002
+18. November 2002
+
+4. Dezember 1996
 4. Dezember 1996
 24. Oktober
 2001
@@ -2501,24 +2517,7 @@ Tschechische Republik
 2001
 23. Mai
 2002
-17. Januar
-2002
-16. Juni
-2000
-30. April
-1998
-19. Juni
-1996
-1. November 1996
-16. Mai
-2002
-23. Mai
-2000
 
-18. November 2002
-23. Januar
-2003
-18. November 2002
 18. November 2002
 18. November 2002
 18. November 2002
@@ -2553,13 +2552,6 @@ Tschechische Republik
 18. November 2002
 18. November 2002
 18. November 2002
-18. November 2002
-18. November 2002
-18. November 2002
-18. November 2002
-18. November 2002
-18. November 2002
-18. November 2002
 
 32
 
@@ -2574,6 +2566,13 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Swasiland
+Syrien
+Thailand
+Togo
+Trinidad und Tobago
+Tschad
+Tschechische Republik
 Tunesien
 Türkei
 Uganda
@@ -2586,6 +2585,19 @@ Vereinigtes Königreich
 Vietnam
 Zypern
 
+17. Januar
+2002
+16. Juni
+2000
+30. April
+1998
+19. Juni
+1996
+1. November 1996
+16. Mai
+2002
+23. Mai
+2000
 29. März
 2001
 9. Dezember 1999
@@ -2605,6 +2617,13 @@ Zypern
 2000
 20. September 2001
 
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
 18. November 2002
 18. November 2002
 18. November 2002
