@@ -4,8 +4,8 @@ sr: "0.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055"
 title: "Convenzione del 20 novembre 1989 sui diritti del fanciullo"
 lang: "it"
-version: "2014-05-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20140521/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20140521-it-pdf-a.pdf"
+version: "2014-06-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20140604/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20140604-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 13 dicembre 19962
 Ratificata dalla Svizzera con strumento depositato il 24 febbraio 1997
 Entrata in vigore per la Svizzera il 26 marzo 1997
 
-(Stato 21 maggio 2014)
+(Stato 4 giugno 2014)
 
 Preambolo
 Gli Stati parti alla presente Convenzione
@@ -1008,8 +1008,6 @@ Capo Verde
 Ceca, Repubblica*
 Ciad
 Cile
-Cina*
-Hong Konga
 
 28 marzo
 27 febbraio
@@ -1047,8 +1045,6 @@ Hong Konga
 22 febbraio
 2 ottobre
 13 agosto
-2 marzo
-7 settembre
 
 7
 
@@ -1092,8 +1088,6 @@ Entrata in vigore
 1993 S
 1990
 1990
-1992
-1994
 
 27 aprile
 1994
@@ -1151,9 +1145,6 @@ Entrata in vigore
 1° gennaio 1993
 1° novembre 1990
 12 settembre 1990
-1° aprile
-1992
-7 settembre 1994
 
 RU 1998 2055, 2004 339, 2007 417, 2010 1619 e 2014 1311.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
@@ -1170,6 +1161,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Cina*
+Hong Konga
 Macao
 Cipro
 Colombia*
@@ -1211,9 +1204,9 @@ Guatemala
 Guinea
 Guinea equatoriale
 Guinea-Bissau
-Guyana
-Haiti
 
+2 marzo
+7 settembre
 19 ottobre
 7 febbraio
 28 gennaio
@@ -1255,11 +1248,11 @@ Haiti
 13 luglio
 15 giugno
 20 agosto
-14 gennaio
-8 giugno
 
 Entrata in vigore
 
+1992
+1994
 1999
 1991
 1991
@@ -1301,9 +1294,9 @@ Entrata in vigore
 1990 A
 1992 A
 1990
-1991
-1995
 
+1° aprile
+7 settembre
 20 dicembre
 9 marzo
 27 febbraio
@@ -1345,9 +1338,9 @@ Entrata in vigore
 2 settembre
 15 luglio
 19 settembre
-13 febbraio
-8 luglio
 
+1992
+1994
 1999
 1991
 1991
@@ -1389,8 +1382,6 @@ Entrata in vigore
 1990
 1992
 1990
-1991
-1995
 
 23
 
@@ -1405,6 +1396,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Guyana
+Haiti
 Honduras
 India*
 Indonesia
@@ -1446,9 +1439,9 @@ Moldova
 Monaco*
 Mongolia
 Montenegro
-Mozambico
-Myanmar
 
+14 gennaio
+8 giugno
 10 agosto
 11 dicembre
 5 settembre
@@ -1490,13 +1483,13 @@ Myanmar
 21 giugno
 5 luglio
 23 ottobre
-26 aprile
-15 luglio
 
 24
 
 Entrata in vigore
 
+1991
+1995
 1990
 1992 A
 1990
@@ -1538,9 +1531,9 @@ Entrata in vigore
 1993 A
 1990
 2006 S
-1994
-1991 A
 
+13 febbraio
+8 luglio
 9 settembre
 10 gennaio
 5 ottobre
@@ -1582,9 +1575,9 @@ Entrata in vigore
 21 luglio
 2 settembre
 3 giugno
-26 maggio
-14 agosto
 
+1991
+1995
 1990
 1993
 1990
@@ -1626,8 +1619,6 @@ Entrata in vigore
 1993
 1990
 2006
-1994
-1991
 
 0.107
 
@@ -1642,6 +1633,8 @@ successione (S)
 
 Entrata in vigore
 
+Mozambico
+Myanmar
 Namibia
 Nauru
 Nepal
@@ -1683,9 +1676,9 @@ Sant’Elena e dipendenze
 Cunha)*
 gruppo Pitcairn (Ducie, Oeno,
 Henderson e Pitcairn)*
-Rep. Centrafricana
-Romania
 
+26 aprile
+15 luglio
 30 settembre
 27 luglio
 14 settembre
@@ -1700,6 +1693,8 @@ Romania
 18 dicembre
 17 dicembre
 
+1994
+1991 A
 1990
 1994 A
 1990
@@ -1714,6 +1709,8 @@ Romania
 2000
 1997
 
+26 maggio
+14 agosto
 30 ottobre
 26 agosto
 14 ottobre
@@ -1728,6 +1725,8 @@ Romania
 18 dicembre
 17 dicembre
 
+1994
+1991
 1990
 1994
 1990
@@ -1843,20 +1842,12 @@ Romania
 1994
 
 7 settembre
-23 aprile
-28 settembre
 
 1994
-1992
-1990
 
 7 settembre
-23 maggio
-28 ottobre
 
 1994
-1992
-1990
 
 25
 
@@ -1871,6 +1862,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Rep. Centrafricana
+Romania
 Ruanda
 Russia
 Saint Kitts e Nevis
@@ -1912,9 +1905,9 @@ Ucraina
 Uganda
 Ungheria
 Uruguay*
-Uzbekistan
-Vanuatu
 
+23 aprile
+28 settembre
 24 gennaio
 16 agosto
 24 luglio
@@ -1956,13 +1949,13 @@ Vanuatu
 17 agosto
 7 ottobre
 20 novembre
-29 giugno
-7 luglio
 
 26
 
 Entrata in vigore
 
+1992
+1990
 1991
 1990
 1990
@@ -2004,9 +1997,9 @@ Entrata in vigore
 1990
 1991
 1990
-1994 A
-1993
 
+23 maggio
+28 ottobre
 23 febbraio
 15 settembre
 2 settembre
@@ -2048,9 +2041,9 @@ Entrata in vigore
 16 settembre
 6 novembre
 20 dicembre
-29 luglio
-6 agosto
 
+1992
+1990
 1991
 1990
 1990
@@ -2092,8 +2085,6 @@ Entrata in vigore
 1990
 1991
 1990
-1994
-1993
 
 0.107
 
@@ -2106,12 +2097,16 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Uzbekistan
+Vanuatu
 Venezuela*
 Vietnam
 Yemen
 Zambia
 Zimbabwe
 
+29 giugno
+7 luglio
 13 settembre
 28 febbraio
 1° maggio
@@ -2125,18 +2120,24 @@ a
 
 Entrata in vigore
 
+1994 A
+1993
 1990
 1990
 1991
 1991
 1990
 
+29 luglio
+6 agosto
 13 ottobre
 2 settembre
 31 maggio
 5 gennaio
 11 ottobre
 
+1994
+1993
 1990
 1990
 1991
@@ -2201,7 +2202,7 @@ RU 2004 339 813
 
 Diritti del fanciullo. Conv.
 
-Campo d’applicazione dell’emendamento il 20 marzo 2007
+Campo d’applicazione dell’emendamento il 4 giugno 201413
 Stati partecipanti
 
 Ratifica
@@ -2247,10 +2248,6 @@ Dominica
 Ecuador
 Egitto
 Emirati Arabi Uniti
-Estonia
-Etiopia
-Figi
-Filippine
 
 21 gennaio
 17 gennaio
@@ -2291,10 +2288,8 @@ Filippine
 25 febbraio
 28 dicembre
 11 novembre
-6 dicembre
-15 aprile
-20 agosto
-14 gennaio
+
+13
 
 Entrata in vigore
 
@@ -2337,10 +2332,6 @@ Entrata in vigore
 1998
 1998
 1997
-2000
-1998
-1997
-1998
 
 18 novembre
 18 novembre
@@ -2352,10 +2343,6 @@ Entrata in vigore
 18 novembre
 23 settembre
 29 giugno
-18 novembre
-18 novembre
-18 novembre
-18 novembre
 18 novembre
 18 novembre
 18 novembre
@@ -2425,10 +2412,11 @@ Entrata in vigore
 2002
 2002
 2002
-2002
-2002
-2002
-2002
+
+RU 2007 4095 e 2014 1417.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
 29
 
 0.107
@@ -2441,10 +2429,15 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Estonia
+Etiopia
+Figi
+Filippine
 Finlandia
 Francia
 Georgia
 Germania
+Ghana
 Giamaica
 Giappone
 Gibuti
@@ -2480,16 +2473,16 @@ Mali
 Malta
 Marocco
 Mauritania
-Maurizio
-Messico
-Moldova
-Monaco
-Mongolia
 
+6 dicembre
+15 aprile
+20 agosto
+14 gennaio
 3 gennaio
 20 giugno
 11 aprile
 25 giugno
+3 febbraio
 6 aprile
 12 giugno
 21 settembre
@@ -2525,20 +2518,20 @@ Mongolia
 1° maggio
 27 gennaio
 20 agosto
-25 agosto
-22 settembre
-30 gennaio
-26 maggio
-19 dicembre
 
 30
 
 Entrata in vigore
 
+2000
+1998
+1997
+1998
 1997
 1997
 2000
 1997
+2011
 1998
 2003
 2001
@@ -2574,16 +2567,16 @@ Entrata in vigore
 1997
 1997
 1999
-1999
-1997
-1998
-1999
-1997
 
 18 novembre
 18 novembre
 18 novembre
 18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+3 febbraio
 18 novembre
 12 giugno
 18 novembre
@@ -2619,16 +2612,16 @@ Entrata in vigore
 18 novembre
 18 novembre
 18 novembre
-18 novembre
-18 novembre
-18 novembre
-18 novembre
-18 novembre
 
 2002
 2002
 2002
 2002
+2002
+2002
+2002
+2002
+2011
 2002
 2003
 2002
@@ -2664,11 +2657,6 @@ Entrata in vigore
 2002
 2002
 2002
-2002
-2002
-2002
-2002
-2002
 
 0.107
 
@@ -2680,6 +2668,13 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
+Maurizio
+Messico
+Moldova
+Monaco
+Mongolia
 Montenegro
 Mozambico
 Myanmar
@@ -2692,6 +2687,10 @@ Oman
 Paesi Bassi
 Antille Olandesi
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Pakistan
 Palau
 Panama
@@ -2715,16 +2714,12 @@ Siria
 Slovacchia
 Spagna
 Sri Lanka
-Sudafrica
-Sudan
-Suriname
-Svezia
-Svizzera
-Swaziland
-Thailandia
-Togo
-Trinidad e Tobago
 
+25 agosto
+22 settembre
+30 gennaio
+26 maggio
+19 dicembre
 23 ottobre
 4 marzo
 9 giugno
@@ -2737,6 +2732,67 @@ Trinidad e Tobago
 4 dicembre
 4 dicembre
 18 dicembre
+4 dicembre
+
+1999
+1997
+1998
+1999
+1997
+2006 S
+1999
+2000
+2001
+2003
+2001
+2000
+2000
+2002
+1996
+1996
+2000
+1996
+
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+3 giugno
+18 novembre
+18 novembre
+18 novembre
+23 gennaio
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+
+2002
+2002
+2002
+2002
+2002
+2006
+2002
+2002
+2002
+2003
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+
+4 dicembre
+4 dicembre
 19 gennaio
 26 aprile
 5 novembre
@@ -2760,30 +2816,9 @@ Trinidad e Tobago
 29 luglio
 13 gennaio
 29 febbraio
-5 agosto
-9 aprile
-23 maggio
-17 ottobre
-2 dicembre
-17 gennaio
-30 aprile
-19 giugno
-1° novembre
 
-Entrata in vigore
-
-2006 S
-1999
-2000
-2001
-2003
-2001
-2000
-2000
-2002
 1996
 1996
-2000
 2000
 2002
 1996
@@ -2807,26 +2842,7 @@ Entrata in vigore
 1999
 1998
 2000
-1997
-2001
-2002
-1996
-1997
-2002
-1998
-1996
-1996
 
-3 giugno
-18 novembre
-18 novembre
-18 novembre
-23 gennaio
-18 novembre
-18 novembre
-18 novembre
-18 novembre
-18 novembre
 18 novembre
 18 novembre
 18 novembre
@@ -2852,26 +2868,7 @@ Entrata in vigore
 18 novembre
 18 novembre
 18 novembre
-18 novembre
-18 novembre
-18 novembre
-18 novembre
-18 novembre
-18 novembre
-18 novembre
-18 novembre
-18 novembre
 
-2006
-2002
-2002
-2002
-2003
-2002
-2002
-2002
-2002
-2002
 2002
 2002
 2002
@@ -2890,15 +2887,6 @@ Entrata in vigore
 2002
 2002
 2003
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
 2002
 2002
 2002
@@ -2918,6 +2906,15 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Sudafrica
+Sudan
+Suriname
+Svezia
+Svizzera
+Swaziland
+Thailandia
+Togo
+Trinidad e Tobago
 Tunisia
 Turchia
 Ucraina
@@ -2930,6 +2927,15 @@ Yemen
 Zambia
 Zimbabwe
 
+5 agosto
+9 aprile
+23 maggio
+17 ottobre
+2 dicembre
+17 gennaio
+30 aprile
+19 giugno
+1° novembre
 29 marzo
 9 dicembre
 3 luglio
@@ -2950,6 +2956,15 @@ L’emendamento non vale per il Tokelau.
 
 Entrata in vigore
 
+1997
+2001
+2002
+1996
+1997
+2002
+1998
+1996
+1996
 2001
 1999
 2003
@@ -2964,7 +2979,25 @@ Entrata in vigore
 
 18 novembre
 18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
 
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
 2002
 2002
 
