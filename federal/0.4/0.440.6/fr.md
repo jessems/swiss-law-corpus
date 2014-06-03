@@ -4,8 +4,8 @@ sr: "0.440.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/674"
 title: "Convention du 17 octobre 2003 pour la sauvegarde du patrimoine culturel immatériel"
 lang: "fr"
-version: "2013-06-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20130604/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20130604-fr-pdf-a.pdf"
+version: "2014-06-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20140604/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20140604-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Entrée en vigueur pour la Suisse le 16 octobre 2008
 
 (Etat le 4
 
-juin 2013)
+juin 2014)
 
 La Conférence générale de l’Organisation des Nations Unies pour l’éducation,
 la science et la culture,
@@ -115,7 +115,7 @@ la coopération et l’assistance internationales.
 
 RS 0.451.41
 
-Sauvegarde du patrimoine culturel immatériel
+Sauvegarde du patrimoine culturel immatériel. Conv.
 
 Art. 2
 
@@ -226,7 +226,7 @@ des Etats membres du Comité.
 
 4
 
-Sauvegarde du patrimoine culturel immatériel
+Sauvegarde du patrimoine culturel immatériel. Conv.
 
 0.440.6
 
@@ -357,7 +357,7 @@ d’adopter une politique générale visant à mettre en valeur la fonction du
 patrimoine culturel immatériel dans la société et à intégrer la sauvegarde de
 ce patrimoine dans des programmes de planification;
 
-Sauvegarde du patrimoine culturel immatériel
+Sauvegarde du patrimoine culturel immatériel. Conv.
 
 0.440.6
 
@@ -467,7 +467,7 @@ par la diffusion des meilleures pratiques selon les modalités qu’il aura dét
 
 8
 
-Sauvegarde du patrimoine culturel immatériel
+Sauvegarde du patrimoine culturel immatériel. Conv.
 
 0.440.6
 
@@ -606,7 +606,7 @@ notamment le Programme des Nations Unies pour le développement,
 ainsi que d’autres organisations internationales,
 iii) des organismes publics ou privés ou des personnes privées;
 
-Sauvegarde du patrimoine culturel immatériel
+Sauvegarde du patrimoine culturel immatériel. Conv.
 
 0.440.6
 
@@ -712,7 +712,7 @@ Convention.
 
 12
 
-Sauvegarde du patrimoine culturel immatériel
+Sauvegarde du patrimoine culturel immatériel. Conv.
 
 0.440.6
 
@@ -814,7 +814,7 @@ une intention différente, considéré comme étant:
 
 14
 
-Sauvegarde du patrimoine culturel immatériel
+Sauvegarde du patrimoine culturel immatériel. Conv.
 
 0.440.6
 
@@ -853,7 +853,7 @@ RS 0.120
 
 Arts. Culture
 
-Champ d’application le 4 juin 20136
+Champ d’application le 4 juin 20146
 Etats parties
 
 Ratification
@@ -862,11 +862,15 @@ Afghanistan
 Albanie
 Algérie
 Allemagne
+Andorre
+Antigua-et-Barbuda
 Arabie Saoudite*
 Argentine*
 Arménie
 Autriche
 Azerbaïdjan
+Bahamas
+Bahreïn
 Bangladesh
 Barbade
 Bélarus
@@ -887,27 +891,27 @@ Cameroun
 Chili
 Chine
 Hong Kong
+Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
 Chypre
 Colombie*
 Corée (Nord)
 Corée (Sud)
-Costa Rica
-Côte d’Ivoire
-Croatie
-Cuba
-Danemarka
 
 30 mars
 4 juin
 15 mars
 10 avril
+8 novembre
+25 avril
 10 janvier
 9 août
 18 mai
 9 avril
 18 janvier
+15 mai
+7 mars
 11 juin
 2 octobre
 3 février
@@ -928,17 +932,13 @@ Danemarka
 10 décembre
 2 décembre
 6 janvier
+20 novembre
 16 juillet
 28 septembre
 24 février
 19 mars
 21 novembre
 9 février
-23 février
-13 juillet
-28 juillet
-29 mai
-30 octobre
 
 6
 
@@ -950,11 +950,15 @@ Entrée en vigueur
 2006
 2004
 2013
+2013
+2013
 2008
 2006
 2006
 2009
 2007
+2014
+2014
 2009
 2008
 2005
@@ -975,27 +979,27 @@ Entrée en vigueur
 2008
 2004
 2005
+2013
 2012
 2010
 2006
 2008
 2008
 2005
-2007
-2006
-2005
-2007
-2009
 
 30 septembre
 4 juillet
 20 avril
 10 juillet
+8 février
+25 juillet
 10 avril
 9 novembre
 18 août
 9 juillet
 18 avril
+15 août
+7 juillet
 11 septembre
 2 janvier
 20 avril
@@ -1016,27 +1020,27 @@ Entrée en vigueur
 10 mars
 20 avril
 20 avril
+20 février
 16 octobre
 28 décembre
 24 mai
 19 juin
 21 février
 20 avril
-23 mai
-13 octobre
-20 avril
-29 août
-30 janvier
 
 2009
 2006
 2006
+2013
+2014
 2013
 2008
 2006
 2006
 2009
 2007
+2014
+2014
 2009
 2009
 2006
@@ -1057,30 +1061,32 @@ Entrée en vigueur
 2009
 2006
 2006
+2013
 2012
 2010
 2006
 2008
 2009
 2006
-2007
-2006
-2006
-2007
-2010
 
-RO 2008 4816, 2010 89 3527, 2012 107, 2013 2085.
+RO 2008 4816, 2010 89 3527, 2012 107, 2013 2085, 2014 1421.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
 0.440.6
 
-Sauvegarde du patrimoine culturel immatériel
+Sauvegarde du patrimoine culturel immatériel. Conv.
 
 Etats parties
 
 Ratification
 
+Costa Rica
+Côte d’Ivoire
+Croatie
+Cuba
+Danemarka
+Groenland
 Djibouti
 Dominique
 Egypte
@@ -1120,13 +1126,13 @@ Kirghizistan
 Laos
 Lesotho
 Lettonie
-Liban
-Lituanie
-Luxembourg
-Macédoine
-Madagascar
-Malawi
 
+23 février
+13 juillet
+28 juillet
+29 mai
+30 octobre
+17 décembre
 30 août
 5 septembre
 3 août
@@ -1166,15 +1172,15 @@ Malawi
 26 novembre
 29 juillet
 14 janvier
-8 janvier
-21 janvier
-31 janvier
-13 juin
-31 mars
-16 mars
 
 Entrée en vigueur
 
+2007
+2006
+2005
+2007
+2009
+2013
 2007
 2005
 2005
@@ -1214,13 +1220,13 @@ Entrée en vigueur
 2009
 2008
 2005
-2007
-2005
-2006
-2006
-2006
-2010
 
+23 mai
+13 octobre
+20 avril
+29 août
+30 janvier
+17 décembre
 30 novembre
 20 avril
 20 avril
@@ -1260,190 +1266,189 @@ Entrée en vigueur
 26 février
 29 octobre
 20 avril
+
+2007
+2006
+2006
+2007
+2010
+2013
+2007
+2006
+2006
+2012
+2006
+2008
+2011
+2007
+2006
+2006
+2010
+2013
+2006
+2006
+2011
+2008
+2007
+2009
+2007
+2008
+2010
+2009
+2006
+2006
+2006
+2008
+2006
+2010
+2006
+2008
+2006
+2010
+2006
+2012
+2008
+2007
+2010
+2008
+2006
+17
+
+0.440.6
+
+Arts. Culture
+
+Etats parties
+
+Ratification
+
+Liban
+Lituanie
+Luxembourg
+Macédoine
+Madagascar
+Malaisie*
+Malawi
+Mali
+Maroc
+Maurice
+Mauritanie
+Mexique
+Micronésie
+Moldova
+Monaco
+Mongolie
+Monténégro
+Mozambique
+Namibie
+Nauru
+Népal
+Nicaragua
+Niger
+Nigéria
+Norvège
+Oman
+Ouganda
+Ouzbékistan
+Pakistan
+Palaos
+Palestine
+Panama
+Papouasie-Nouvelle-Guinée
+Paraguay
+Pays-Bas
+Aruba
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Pérou
+Philippines
+Pologne
+Portugal
+Qatar
+République centrafricaine
+République dominicaine
+
+8 janvier
+21 janvier
+31 janvier
+13 juin
+31 mars
+23 juillet
+16 mars
+3 juin
+6 juillet
+4 juin
+15 novembre
+14 décembre
+13 février
+24 mars
+4 juin
+29 juin
+14 septembre
+18 octobre
+19 septembre
+1er mars
+15 juin
+14 février
+27 avril
+21 octobre
+17 janvier
+4 août
+13 mai
+29 janvier
+7 octobre
+2 novembre
+8 décembre
+20 août
+12 septembre
+14 septembre
+15 mai
+15 mai
+
+2007
+2005
+2006
+2006
+2006
+2013
+2010
+2005
+2006
+2004
+2006
+2005
+2013
+2006
+2007
+2005
+2009
+2007
+2007
+2013
+2010
+2006
+2007
+2005
+2007
+2005
+2009
+2008
+2005
+2011
+2011
+2004
+2008
+2006
+2012
+2012
+
 8 avril
 20 avril
 30 avril
 13 septembre
 30 juin
+23 octobre
 16 juin
-
-2007
-2006
-2006
-2012
-2006
-2008
-2011
-2007
-2006
-2006
-2010
-2013
-2006
-2006
-2011
-2008
-2007
-2009
-2007
-2008
-2010
-2009
-2006
-2006
-2006
-2008
-2006
-2010
-2006
-2008
-2006
-2010
-2006
-2012
-2008
-2007
-2010
-2008
-2006
-2007
-2006
-2006
-2006
-2006
-2010
-17
-
-0.440.6
-
-Etats parties
-
-Arts. Culture
-
-Ratification
-
-Mali
-3 juin
-Maroc
-6 juillet
-Maurice
-4 juin
-Mauritanie
-15 novembre
-Mexique
-14 décembre
-Micronésie
-13 février
-Moldova
-24 mars
-Monaco
-4 juin
-Mongolie
-29 juin
-Monténégro
-14 septembre
-Mozambique
-18 octobre
-Namibie
-19 septembre
-Nauru
-1er mars
-Népal
-15 juin
-Nicaragua
-14 février
-Niger
-27 avril
-Nigéria
-21 octobre
-Norvège
-17 janvier
-Oman
-4 août
-Ouganda
-13 mai
-Ouzbékistan
-29 janvier
-Pakistan
-7 octobre
-Palaos
-2 novembre
-Palestine
-8 décembre
-Panama
-20 août
-Papouasie-Nouvelle-Guinée
-12 septembre
-Paraguay
-14 septembre
-Pays-Bas
-15 mai
-Aruba
-15 mai
-Partie caraïbe (Bonaire,
-Sint Eustatius et Saba)
-15 mai
-Pérou
-23 septembre
-Philippines
-18 août
-Pologne
-16 mai
-Portugal
-21 mai
-Qatar
-1er septembre
-République centrafricaine
-7 décembre
-République dominicaine
-2 octobre
-République tchèque
-18 février
-Roumanie
-20 janvier
-Rwanda
-21 janvier
-Sainte-Lucie
-1er février
-Saint-Vincent-et-les Grenadines 25 septembre
-Sao Tomé-et-Principe
-25 juillet
-Sénégal
-5 janvier
-18
-
-Entrée en vigueur
-
-2005
-2006
-2004
-2006
-2005
-2013
-2006
-2007
-2005
-2009
-2007
-2007
-2013
-2010
-2006
-2007
-2005
-2007
-2005
-2009
-2008
-2005
-2011
-2011
-2004
-2008
-2006
-2012
-2012
-
 20 avril
 6 octobre
 20 avril
@@ -1474,6 +1479,13 @@ Entrée en vigueur
 15 août
 15 août
 
+2007
+2006
+2006
+2006
+2006
+2013
+2010
 2006
 2006
 2006
@@ -1504,6 +1516,15 @@ Entrée en vigueur
 2012
 2012
 
+15 mai
+23 septembre
+18 août
+16 mai
+21 mai
+1er septembre
+7 décembre
+2 octobre
+
 2012
 2005
 2006
@@ -1511,13 +1532,6 @@ Entrée en vigueur
 2008
 2008
 2004
-2006
-2009
-2006
-2013
-2007
-2009
-2006
 2006
 
 15 août
@@ -1528,13 +1542,6 @@ Entrée en vigueur
 1er décembre
 20 avril
 2 janvier
-18 mai
-20 avril
-21 avril
-1er mai
-25 décembre
-25 octobre
-20 avril
 
 2012
 2006
@@ -1544,84 +1551,102 @@ Entrée en vigueur
 2008
 2006
 2007
-2009
-2006
-2013
-2007
-2009
-2006
-2006
+
+18
+
+Entrée en vigueur
 
 0.440.6
 
-Sauvegarde du patrimoine culturel immatériel
+Sauvegarde du patrimoine culturel immatériel. Conv.
 
 Etats parties
 
 Ratification
 
+République tchèque
+18 février
+Roumanie
+20 janvier
+Rwanda
+21 janvier
+Sainte-Lucie
+1er février
+Saint-Vincent-et-les Grenadines 25 septembre
+Samoa
+13 novembre
+Sao Tomé-et-Principe
+25 juillet
+Sénégal
+5 janvier
 Serbie
-Seychelles
-Slovaquie
-Slovénie
-Soudan
-Sri Lanka
-Suède
-Suisse
-Swaziland
-Syrie*
-Tadjikistan
-Tanzanie
-Tchad
-Togo
-Tonga
-Trinité-et-Tobago
-Tunisie
-Turkménistan
-Turquie
-Ukraine
-Uruguay
-Vanuatu
-Venezuela
-Vietnam
-Yémen
-Zambie
-Zimbabwe
-
 30 juin
+Seychelles
 15 février
+Slovaquie
 24 mars
+Slovénie
 18 septembre
+Soudan
 19 juin
+Sri Lanka
 21 avril
+Suède
 26 janvier
+Suisse
 16 juillet
+Swaziland
 30 décembre
+Syrie*
 11 mars
+Tadjikistan
 17 août
+Tanzanie
 18 octobre
+Tchad
 17 juin
+Togo
 5 février
+Tonga
 26 janvier
+Trinité-et-Tobago
 22 juillet
+Tunisie
 24 juillet
+Turkménistan
 25 novembre
+Turquie
 27 mars
+Ukraine
 27 mai
+Uruguay
 18 janvier
+Vanuatu
 22 septembre
+Venezuela
 12 avril
+Vietnam
 20 septembre
+Yémen
 8 octobre
+Zambie
 10 mai
+Zimbabwe
 30 mai
-
 *
 
 a
 
 Entrée en vigueur
 
+2009
+2006
+2013
+2007
+2009
+2013
+2006
+2006
 2010
 2005
 2006
@@ -1650,6 +1675,14 @@ Entrée en vigueur
 2006
 2006
 
+18 mai
+20 avril
+21 avril
+1er mai
+25 décembre
+13 février
+25 octobre
+20 avril
 30 septembre
 20 avril
 24 juin
@@ -1678,6 +1711,14 @@ Entrée en vigueur
 10 août
 30 août
 
+2009
+2006
+2013
+2007
+2009
+2014
+2006
+2006
 2010
 2006
 2006
@@ -1708,10 +1749,11 @@ Entrée en vigueur
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet de l’Organisation des Nations
-Unies pour l’éducation, la science et la culture (UNESCO): http://portal.unesco.org (voir
-«textes normatifs») ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
-La convention ne s'applique ni aux Iles Féroé ni au Groenland.
+anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations
+Unies pour l’éducation, la science et la culture (UNESCO):
+www.unesco.org/new/fr/unesco/resources/publications/ ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
+La convention ne s’applique pas aux Iles Féroé.
 
 19
 
