@@ -4,8 +4,8 @@ sr: "0.440.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/674"
 title: "Übereinkommen vom 17. Oktober 2003 zur Bewahrung des immateriellen Kulturerbes"
 lang: "de"
-version: "2013-06-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20130604/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20130604-de-pdf-a.pdf"
+version: "2014-06-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20140604/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20140604-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 20. März 20082
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Juli 2008
 In Kraft getreten für die Schweiz am 16. Oktober 2008
 
-(Stand am 4. Juni 2013)
+(Stand am 4. Juni 2014)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen für Bildung,
 Wissenschaft und Kultur,
@@ -110,7 +110,7 @@ die Förderung der internationalen Zusammenarbeit und Unterstützung.
 
 SR 0.451.41
 
-Bewahrung des immateriellen Kulturerbes
+Bewahrung des immateriellen Kulturerbes. Übereink.
 
 Art. 2
 
@@ -220,7 +220,7 @@ Wahl bestellt werden, ist jedoch auf zwei Jahre begrenzt. Diese Staaten werden b
 der ersten Wahl durch Los ermittelt.
 4
 
-Bewahrung des immateriellen Kulturerbes
+Bewahrung des immateriellen Kulturerbes. Übereink.
 
 0.440.6
 
@@ -337,7 +337,7 @@ jeder Vertragsstaat aussagekräftige Informationen über diese Inventarlisten vo
 
 6
 
-Bewahrung des immateriellen Kulturerbes
+Bewahrung des immateriellen Kulturerbes. Übereink.
 
 Art. 13
 
@@ -447,7 +447,7 @@ Absatz 1 genannte Liste aufnehmen.
 
 8
 
-Bewahrung des immateriellen Kulturerbes
+Bewahrung des immateriellen Kulturerbes. Übereink.
 
 Art. 18
 
@@ -571,7 +571,7 @@ und das Komitee eine Vereinbarung über die bewilligte internationale Unterstüt
 
 10
 
-Bewahrung des immateriellen Kulturerbes
+Bewahrung des immateriellen Kulturerbes. Übereink.
 
 0.440.6
 
@@ -675,7 +675,7 @@ Schirmherrschaft der UNESCO zu Gunsten des Fonds durchgeführten internationalen
 
 12
 
-Bewahrung des immateriellen Kulturerbes
+Bewahrung des immateriellen Kulturerbes. Übereink.
 
 0.440.6
 
@@ -776,7 +776,7 @@ UNESCO hinterlegt wird.
 zu dem Tag unberührt, an dem der Rücktritt wirksam wird.
 14
 
-Bewahrung des immateriellen Kulturerbes
+Bewahrung des immateriellen Kulturerbes. Übereink.
 
 Art. 37
 
@@ -849,9 +849,9 @@ SR 0.120
 
 0.440.6
 
-Bewahrung des immateriellen Kulturerbes
+Bewahrung des immateriellen Kulturerbes. Übereink.
 
-Geltungsbereich am 4. Juni 20137
+Geltungsbereich am 4. Juni 20147
 Vertragsstaaten
 
 Ratifikation
@@ -862,11 +862,15 @@ Afghanistan
 Ägypten
 Albanien
 Algerien
+Andorra
+Antigua und Barbuda
 Äquatorialguinea
 Argentinien*
 Armenien
 Aserbaidschan
 Äthiopien
+Bahamas
+Bahrain
 Bangladesch
 Barbados
 Belarus
@@ -888,15 +892,12 @@ Hongkong
 Costa Rica
 Côte d’Ivoire
 Dänemarka
+Grönland
 Deutschland
 Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador
-El Salvador
-Eritrea
-Estland
-Fidschi
 
 30. März
 2009
@@ -906,6 +907,9 @@ Fidschi
 2006
 15. März
 2004
+8. November 2013
+25. April
+2013
 17. Juni
 2010
 9. August
@@ -916,6 +920,10 @@ Fidschi
 2007
 24. Februar
 2006
+15. Mai
+2014
+7. März
+2014
 11. Juni
 2009
 2. Oktober
@@ -955,6 +963,7 @@ Fidschi
 2006
 30. Oktober
 2009
+17. Dezember 2013
 10. April
 2013
 5. September 2005
@@ -964,13 +973,6 @@ Fidschi
 2007
 13. Februar
 2008
-13. September 2012
-7. Oktober
-2010
-27. Januar
-2006
-19. Januar
-2010
 
 30. September 2009
 20. April
@@ -979,6 +981,10 @@ Fidschi
 2006
 20. April
 2006
+8. Februar
+2014
+25. Juli
+2013
 17. September 2010
 9. November 2006
 18. August
@@ -987,6 +993,10 @@ Fidschi
 2007
 24. Mai
 2006
+15. August
+2014
+7. Juli
+2014
 11. September 2009
 2. Januar
 2009
@@ -1026,6 +1036,7 @@ Fidschi
 2006
 30. Januar
 2010
+17. Dezember 2013
 10. Juli
 2013
 20. April
@@ -1035,17 +1046,10 @@ Fidschi
 30. November 2007
 13. Mai
 2008
-13. Dezember 2012
-7. Januar
-2011
-27. April
-2006
-19. April
-2010
 
 7
 
-AS 2008 4801, 2010 89 3527, 2012 107 und 2013 2085.
+AS 2008 4801, 2010 89 3527, 2012 107, 2013 2085 und 2014 1421.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -1061,6 +1065,10 @@ Ratifikation
 
 Inkrafttreten
 
+El Salvador
+Eritrea
+Estland
+Fidschi
 Finnland
 Frankreich
 Gabun
@@ -1089,6 +1097,7 @@ Katar
 Kenia
 Kirgisistan
 Kolumbien*
+Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)
@@ -1101,12 +1110,14 @@ Lettland
 Libanon
 Litauen
 Luxemburg
-Madagaskar
-Malawi
-Mali
-Marokko
-Mauretanien
 
+13. September 2012
+7. Oktober
+2010
+27. Januar
+2006
+19. Januar
+2010
 21. Februar
 2013
 11. Juli
@@ -1156,6 +1167,7 @@ Mauretanien
 6. November 2006
 19. März
 2008
+20. November 2013
 16. Juli
 2012
 28. September 2010
@@ -1177,16 +1189,14 @@ Mauretanien
 2005
 31. Januar
 2006
-31. März
-2006
-16. März
-2010
-3. Juni
-2005
-6. Juli
-2006
-15. November 2006
 
+13. Dezember 2012
+7. Januar
+2011
+27. April
+2006
+19. April
+2010
 21. Mai
 2013
 11. Oktober
@@ -1239,6 +1249,8 @@ Mauretanien
 2007
 19. Juni
 2008
+20. Februar
+2013
 16. Oktober
 2012
 28. Dezember 2010
@@ -1262,22 +1274,12 @@ Mauretanien
 2006
 30. April
 2006
-30. Juni
-2006
-16. Juni
-2010
-20. April
-2006
-6. Oktober
-2006
-15. Februar
-2007
 
 18
 
 0.440.6
 
-Bewahrung des immateriellen Kulturerbes
+Bewahrung des immateriellen Kulturerbes. Übereink.
 
 Vertragsstaaten
 
@@ -1285,6 +1287,12 @@ Ratifikation
 
 Inkrafttreten
 
+Madagaskar
+Malawi
+Malaysia*
+Mali
+Marokko
+Mauretanien
 Mauritius
 Mazedonien
 Mexiko
@@ -1320,17 +1328,22 @@ Portugal
 Ruanda
 Rumänien
 Sambia
+Samoa
 São Tomé und Príncipe
 Saudi-Arabien*
 Schweden
-Schweiz
-Senegal
-Serbien
-Seychellen
-Simbabwe
-Slowakei
-Slowenien
 
+31. März
+2006
+16. März
+2010
+23. Juli
+2013
+3. Juni
+2005
+6. Juli
+2006
+15. November 2006
 4. Juni
 2004
 13. Juni
@@ -1359,6 +1372,18 @@ Slowenien
 15. Mai
 2012
 
+30. Juni
+2006
+16. Juni
+2010
+23. Oktober
+2013
+20. April
+2006
+6. Oktober
+2006
+15. Februar
+2007
 20. April
 2006
 13. September 2006
@@ -1418,25 +1443,13 @@ Slowenien
 2006
 10. Mai
 2006
+13. November 2013
 25. Juli
 2006
 10. Januar
 2008
 26. Januar
 2011
-16. Juli
-2008
-5. Januar
-2006
-30. Juni
-2010
-15. Februar
-2005
-30. Mai
-2006
-24. März
-2006
-18. September 2008
 
 15. August
 2012
@@ -1473,24 +1486,14 @@ Slowenien
 2006
 10. August
 2006
+13. Februar
+2014
 25. Oktober
 2006
 10. April
 2008
 26. April
 2011
-16. Oktober
-2008
-20. April
-2006
-30. September 2010
-20. April
-2006
-30. August
-2006
-24. Juni
-2006
-18. Dezember 2008
 19
 
 0.440.6
@@ -1503,6 +1506,13 @@ Ratifikation
 
 Inkrafttreten
 
+Schweiz
+Senegal
+Serbien
+Seychellen
+Simbabwe
+Slowakei
+Slowenien
 Spanien
 Sri Lanka
 St. Lucia
@@ -1532,6 +1542,19 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+16. Juli
+2008
+5. Januar
+2006
+30. Juni
+2010
+15. Februar
+2005
+30. Mai
+2006
+24. März
+2006
+18. September 2008
 25. Oktober
 2006
 21. April
@@ -1583,6 +1606,18 @@ Zypern
 24. Februar
 2006
 
+16. Oktober
+2008
+20. April
+2006
+30. September 2010
+20. April
+2006
+30. August
+2006
+24. Juni
+2006
+18. Dezember 2008
 25. Januar
 2007
 21. Juli
@@ -1642,7 +1677,8 @@ a
 20
 
 Vorbehalte und Erklärungen
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und Kultur (UNESCO): http://portal.unesco.org/fr/ev.phpURL_ID=12024&URL_DO=DO_TOPIC&URL_SECTION=201.html eingesehen oder
-bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Das Übereinkommen gilt nicht für die Färöer und Grönland.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internet-Seite der Organisation der Vereinten
+Nationen für Bildung, Wissenschaft und Kultur (UNESCO):
+www.unesco.org/new/fr/unesco/resources/publications/ eingesehen oder bei der Direktion
+für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Das Übereinkommen gilt nicht für die Färöer.
