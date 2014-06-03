@@ -4,8 +4,8 @@ sr: "0.440.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/674"
 title: "Convenzione del 17 ottobre 2003 per la salvaguardia del patrimonio culturale immateriale"
 lang: "it"
-version: "2013-06-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20130604/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20130604-it-pdf-a.pdf"
+version: "2014-06-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20140604/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20140604-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall'Assemblea federale il 20 marzo 20082
 Strumento di ratifica depositato dalla Svizzera il 16 luglio 2008
 Entrata in vigore per la Svizzera il 16 ottobre 2008
 
-(Stato 4 giugno 2013)
+(Stato 4 giugno 2014)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’educazione,
 la scienza e la cultura,
@@ -115,7 +115,7 @@ promuovere la cooperazione internazionale e il sostegno.
 
 RS 0.451.41
 
-Salvaguardia del patrimonio culturale immateriale
+Salvaguardia del patrimonio culturale immateriale. Conv.
 
 Art. 2
 
@@ -221,7 +221,7 @@ posti vacanti.
 
 4
 
-Salvaguardia del patrimonio culturale immateriale
+Salvaguardia del patrimonio culturale immateriale. Conv.
 
 0.440.6
 
@@ -353,7 +353,7 @@ b)
 designare o istituire uno o più organismi competenti per la salvaguardia del
 patrimonio culturale immateriale presenti sul suo territorio;
 
-Salvaguardia del patrimonio culturale immateriale
+Salvaguardia del patrimonio culturale immateriale. Conv.
 
 0.440.6
 
@@ -460,7 +460,7 @@ divulgando le prassi migliori secondo le modalità da lui determinate.
 
 8
 
-Salvaguardia del patrimonio culturale immateriale
+Salvaguardia del patrimonio culturale immateriale. Conv.
 
 0.440.6
 
@@ -590,7 +590,7 @@ b)
 
 fondi stanziati a tal fine dalla Conferenza generale dell’UNESCO;
 
-Salvaguardia del patrimonio culturale immateriale
+Salvaguardia del patrimonio culturale immateriale. Conv.
 
 0.440.6
 
@@ -695,7 +695,7 @@ dell’umanità» prima dell’entrata in vigore della presente Convenzione.
 
 12
 
-Salvaguardia del patrimonio culturale immateriale
+Salvaguardia del patrimonio culturale immateriale. Conv.
 
 0.440.6
 
@@ -739,6 +739,9 @@ Art. 35
 Ordinamenti costituzionali federali o non unitari
 
 Le seguenti disposizioni si applicano agli Stati contraenti aventi un regime costituzionale federale o non unitario:
+a)
+
+per quanto riguarda le disposizioni della presente Convenzione la cui attuazione dipende dalla competenza del potere legislativo federale o centrale, gli
 
 13
 
@@ -746,20 +749,15 @@ Le seguenti disposizioni si applicano agli Stati contraenti aventi un regime cos
 
 Arti. Cultura
 
-a)
-
-per quanto riguarda le disposizioni della presente Convenzione la cui attuazione dipende dalla competenza del potere legislativo federale o centrale, gli
 obblighi del Governo federale o centrale sono gli stessi degli Stati contraenti
 che non sono Stati federali;
-
 b)
+
+Art. 36
 
 per quanto riguarda le disposizioni della presente Convenzione la cui attuazione dipende dalla competenza di un singolo Stato federale, Paese, provincia o Cantone che non è tenuto, in virtù del regime costituzionale della Federazione, a prendere misure legislative, il Governo federale informa le
 autorità competenti di tali Stati, Paesi, province o Cantoni in merito alle
 disposizioni in questione con avviso favorevole alla loro adozione.
-
-Art. 36
-
 Denuncia
 
 1. Ciascuno Stato contraente può denunciare la presente Convenzione.
@@ -795,13 +793,13 @@ emendamenti alla presente Convenzione entrano in vigore tre mesi dopo il deposit
 degli strumenti menzionati al paragrafo 3 del presente articolo da due terzi degli
 Stati contraenti. Successivamente, per ciascuno Stato contraente che ratifica, accetta,
 approva o aderisce a un emendamento, tale emendamento entra in vigore tre mesi
+dopo che lo Stato contraente ha depositato il suo strumento di ratifica, di accettazione, di approvazione o di adesione.
 14
 
-Salvaguardia del patrimonio culturale immateriale
+Salvaguardia del patrimonio culturale immateriale. Conv.
 
 0.440.6
 
-dopo che lo Stato contraente ha depositato il suo strumento di ratifica, di accettazione, di approvazione o di adesione.
 5. La procedura stabilita ai paragrafi 3 e 4 non si applica agli emendamenti apportati
 all’articolo 5 riguardanti il numero degli Stati membri del Comitato. Questi emendamenti entrano in vigore al momento della loro adozione.
 6. Uno Stato che aderisce alla presente Convenzione dopo l’entrata in vigore degli
@@ -840,7 +838,7 @@ RS 0.120
 
 Arti. Cultura
 
-Campo d’applicazione il 4 giugno 20137
+Campo d’applicazione il 4 giugno 20147
 Stati partecipanti
 
 Ratifica
@@ -848,11 +846,15 @@ Ratifica
 Afghanistan
 Albania
 Algeria
+Andorra
+Antigua e Barbuda
 Arabia Saudita*
 Argentina*
 Armenia
 Austria
 Azerbaigian
+Bahama
+Bahrein
 Bangladesh
 Barbados
 Belarus
@@ -877,23 +879,23 @@ Cina
 Hong Kong
 Cipro
 Colombia*
+Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
-Corea (Sud)
-Costa Rica
-Côte d'Ivoire
-Croazia
-Cuba
 
 30 marzo
 4 giugno
 15 marzo
+8 novembre
+25 aprile
 10 gennaio
 9 agosto
 18 maggio
 9 aprile
 18 gennaio
+15 maggio
+7 marzo
 11 giugno
 2 ottobre
 3 febbraio
@@ -918,14 +920,10 @@ Cuba
 6 gennaio
 24 febbraio
 19 marzo
+20 novembre
 16 luglio
 28 settembre
 21 novembre
-9 febbraio
-23 febbraio
-13 luglio
-28 luglio
-29 maggio
 
 7
 
@@ -936,11 +934,15 @@ Entrata in vigore
 2009
 2006
 2004
+2013
+2013
 2008
 2006
 2006
 2009
 2007
+2014
+2014
 2009
 2008
 2005
@@ -965,23 +967,23 @@ Entrata in vigore
 2005
 2006
 2008
+2013
 2012
 2010
 2008
-2005
-2007
-2006
-2005
-2007
 
 30 settembre
 4 luglio
 20 aprile
+8 febbraio
+25 luglio
 10 aprile
 9 novembre
 18 agosto
 9 luglio
 18 aprile
+15 agosto
+7 luglio
 11 settembre
 2 gennaio
 20 aprile
@@ -1006,27 +1008,27 @@ Entrata in vigore
 20 aprile
 24 maggio
 19 giugno
+20 febbraio
 16 ottobre
 28 dicembre
 21 febbraio
-20 aprile
-23 maggio
-13 ottobre
-20 aprile
-29 agosto
 
-RU 2008 4801, 2010 89 3527, 2012 107 e 2013 2085.
+RU 2008 4801, 2010 89 3527, 2012 107, 2013 2085 e 2014 1421.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
 2009
 2006
 2006
+2014
+2013
 2008
 2006
 2006
 2009
 2007
+2014
+2014
 2009
 2009
 2006
@@ -1051,24 +1053,26 @@ DFAE (www.dfae.admin.ch/trattati).
 2006
 2006
 2008
+2013
 2012
 2010
 2009
-2006
-2007
-2006
-2006
-2007
 
 0.440.6
 
-Salvaguardia del patrimonio culturale immateriale
+Salvaguardia del patrimonio culturale immateriale. Conv.
 
 Stati partecipanti
 
 Ratifica
 
+Corea (Sud)
+Costa Rica
+Côte d'Ivoire
+Croazia
+Cuba
 Danimarcaa
+Groenlandia
 Dominica
 Dominicana, Repubblica
 Ecuador
@@ -1107,14 +1111,14 @@ Kazakistan
 Kenya
 Kirghizistan
 Laos
-Lesotho
-Lettonia
-Libano
-Lituania
-Lussemburgo
-Macedonia
 
+9 febbraio
+23 febbraio
+13 luglio
+28 luglio
+29 maggio
 30 ottobre
+17 dicembre
 5 settembre
 2 ottobre
 13 febbraio
@@ -1153,16 +1157,16 @@ Macedonia
 24 ottobre
 6 novembre
 26 novembre
-29 luglio
-14 gennaio
-8 gennaio
-21 gennaio
-31 gennaio
-13 giugno
 
 Entrata in vigore
 
+2005
+2007
+2006
+2005
+2007
 2009
+2013
 2005
 2006
 2008
@@ -1201,14 +1205,14 @@ Entrata in vigore
 2007
 2006
 2009
-2008
-2005
-2007
-2005
-2006
-2006
 
+20 aprile
+23 maggio
+13 ottobre
+20 aprile
+29 agosto
 30 gennaio
+17 dicembre
 20 aprile
 2 gennaio
 13 maggio
@@ -1247,14 +1251,14 @@ Entrata in vigore
 24 gennaio
 6 febbraio
 26 febbraio
-29 ottobre
-20 aprile
-8 aprile
-20 aprile
-30 aprile
-13 settembre
 
+2006
+2007
+2006
+2006
+2007
 2010
+2013
 2006
 2007
 2008
@@ -1293,12 +1297,6 @@ Entrata in vigore
 2008
 2007
 2010
-2008
-2006
-2007
-2006
-2006
-2006
 17
 
 0.440.6
@@ -1309,8 +1307,15 @@ Stati partecipanti
 
 Ratifica
 
+Lesotho
+Lettonia
+Libano
+Lituania
+Lussemburgo
+Macedonia
 Madagascar
 Malawi
+Malaysia*
 Mali
 Marocco
 Mauritania
@@ -1347,16 +1352,16 @@ Qatar
 Rep. Centrafricana
 Romania
 Ruanda
-Saint Lucia
-Saint Vincent e Grenadine
-São Tomé e Príncipe
-Seicelle
-Senegal
-Serbia
-Siria*
 
+29 luglio
+14 gennaio
+8 gennaio
+21 gennaio
+31 gennaio
+13 giugno
 31 marzo
 16 marzo
+23 luglio
 3 giugno
 6 luglio
 15 novembre
@@ -1379,8 +1384,15 @@ Siria*
 15 maggio
 15 maggio
 
+2008
+2005
+2007
+2005
+2006
+2006
 2006
 2010
+2013
 2005
 2006
 2006
@@ -1403,8 +1415,15 @@ Siria*
 2012
 2012
 
+29 ottobre
+20 aprile
+8 aprile
+20 aprile
+30 aprile
+13 settembre
 30 giugno
 16 giugno
+23 ottobre
 20 aprile
 6 ottobre
 15 febbraio
@@ -1427,8 +1446,15 @@ Siria*
 15 agosto
 15 agosto
 
+2008
+2006
+2007
+2006
+2006
+2006
 2006
 2010
+2013
 2006
 2006
 2007
@@ -1465,13 +1491,6 @@ Siria*
 7 dicembre
 20 gennaio
 21 gennaio
-1° febbraio
-25 settembre
-25 luglio
-15 febbraio
-5 gennaio
-30 giugno
-11 marzo
 
 2012
 2005
@@ -1487,13 +1506,6 @@ Siria*
 2004
 2006
 2013
-2007
-2009
-2006
-2005
-2006
-2010
-2005
 
 15 agosto
 20 aprile
@@ -1509,13 +1521,6 @@ Siria*
 20 aprile
 20 aprile
 21 aprile
-1° maggio
-25 dicembre
-25 ottobre
-20 aprile
-20 aprile
-30 settembre
-20 aprile
 
 2012
 2006
@@ -1531,13 +1536,6 @@ Siria*
 2006
 2006
 2013
-2007
-2009
-2006
-2006
-2006
-2010
-2006
 
 18
 
@@ -1545,12 +1543,20 @@ Entrata in vigore
 
 0.440.6
 
-Salvaguardia del patrimonio culturale immateriale
+Salvaguardia del patrimonio culturale immateriale. Conv.
 
 Stati partecipanti
 
 Ratifica
 
+Saint Lucia
+Saint Vincent e Grenadine
+Samoa
+São Tomé e Príncipe
+Seicelle
+Senegal
+Serbia
+Siria*
 Slovacchia
 Slovenia
 Spagna
@@ -1579,6 +1585,14 @@ Yemen
 Zambia
 Zimbabwe
 
+1° febbraio
+25 settembre
+13 novembre
+25 luglio
+15 febbraio
+5 gennaio
+30 giugno
+11 marzo
 24 marzo
 18 settembre
 25 ottobre
@@ -1609,6 +1623,14 @@ Zimbabwe
 
 Entrata in vigore
 
+2007
+2009
+2013
+2006
+2005
+2006
+2010
+2005
 2006
 2008
 2006
@@ -1637,6 +1659,14 @@ Entrata in vigore
 2006
 2006
 
+1° maggio
+25 dicembre
+13 febbraio
+25 ottobre
+20 aprile
+20 aprile
+30 settembre
+20 aprile
 24 giugno
 18 dicembre
 25 gennaio
@@ -1665,6 +1695,14 @@ Entrata in vigore
 10 agosto
 30 agosto
 
+2007
+2009
+2014
+2006
+2006
+2006
+2010
+2006
 2006
 2008
 2007
@@ -1694,12 +1732,12 @@ Entrata in vigore
 2006
 
 * Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, francese e inglese,
-può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite per
-l’educazione, la scienza e la cultura (UNESCO): http://portal.unesco.org (vedi «textes
-normatifs») oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP),
-Sezione trattati internazionali, 3003 Berna.
-a La Convenzione non si applica alle Isole Faeroer e alla Groenlandia.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
+essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione,
+la scienza e la cultura (UNESCO): www.unesco.org/new/fr/unesco/resources/publications/
+oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
+Trattati internazionali, 3003 Berna.
+a La Conv. non si applica alle Isole Faeroer.
 
 19
 
