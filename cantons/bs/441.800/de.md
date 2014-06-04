@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "441.800"
 title: "Studierenden-Ordnung der Universität Basel"
 lang: "de"
-version: "2014-01-19"
-source: "https://www.lexfind.ch/tolv/10011/de"
+version: "2014-06-05"
+source: "https://www.lexfind.ch/tolv/10015/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2761"
 format: "pdf"
 ---
@@ -14,14 +14,14 @@ Studierenden-Ordnung
 441.800
 
 Studierenden-Ordnung der Universität Basel 1)
-Vom 28. September 2011 (Stand 19. Januar 2014)
+Vom 28. September 2011 (Stand 5. Juni 2014)
 Die Regenz der Universität Basel,
 gestützt auf § 12 lit. m und n des Statuts der Universität Basel vom
 12. Dezember 2007 2),
 beschliesst:
 
 I. Allgemeine Bestimmungen
-§ 1.
+§ 1
 
 Geltungsbereich
 
@@ -49,7 +49,7 @@ Personen gemäss Abs. 1 lit. a) bis d) sind Benutzerinnen und Benutzer der Unive
 Recht der Universität Basel.
 1
 
-§ 2.
+§ 2
 
 Verfassungsmässige Rechte
 
@@ -69,7 +69,7 @@ SG 440.110.
 1
 
 441.800
-§ 3.
+§ 3
 
 Universität: Organisation / Behörden / Personal
 
@@ -91,7 +91,7 @@ Darüber hinaus bietet die Universität Basel im Rahmen der universitären Weite
 (DAS) und Master of Advanced Studies (MAS) Programme an.
 1
 
-§ 4.
+§ 4
 
 Erwerb von Kreditpunkten
 
@@ -105,8 +105,7 @@ aufzuwenden ist. Als Richtwert wird ein Kreditpunkt für 30 Stunden
 studentischer Arbeitszeit einer bzw. eines durchschnittlichen Studierenden vergeben. Dabei werden nur ganze Kreditpunkte vergeben.
 3
 Die Modalitäten der Leistungsüberprüfung einer Lehrveranstaltung
-sind unabhängig von der Zuordnung zu einem Studiengang oder
--fach. Es wird die gleiche Anzahl Kreditpunkte vergeben. Für gleiche
+sind unabhängig von der Zuordnung zu einem Studiengang oder fach. Es wird die gleiche Anzahl Kreditpunkte vergeben. Für gleiche
 und ähnliche Studienleistungen können nur einmal Kreditpunkte erworben werden.
 4
 Studienordnungen können vorsehen, dass eine beschränkte Anzahl
@@ -115,12 +114,13 @@ von Kreditpunkten durch Beteiligung an der universitären Selbstverwaltung erwor
 Die Studierenden erhalten regelmässig eine Datenabschrift über bestandene und in der Regel auch über nicht bestandene Leistungsüberprüfungen.
 1
 
-§ 5.
+§ 5
 
 Anerkennung von Studienleistungen im Bachelor- und
 Masterstudiengang
 
-Die Universität Basel anerkennt Studienleistungen, die in einem anderen Studiengang oder an einer anderen von der Universität Basel
+Die Universität Basel anerkennt Studienleistungen, die in einem
+anderen Studiengang oder an einer anderen von der Universität Basel
 anerkannten Hochschule erworben wurden, sofern die Fähigkeiten
 und Kenntnisse inhaltlicher Bestandteil des beantragten Bacheloroder Masterstudiengangs der Universität Basel sind.
 2
@@ -144,7 +144,7 @@ Im Rahmen eines Studienvertrages können Studienleistungen bzw.
 Kreditpunkte auch ausserhalb der Universität Basel erbracht bzw. erworben und angerechnet werden.
 3
 
-§ 6.
+§ 6
 
 Informationen
 
@@ -157,7 +157,7 @@ Die Studierenden sind gehalten, sich über den Universitäts- und Studienbetrieb
 Die Fakultäten sorgen für eine adäquate Studienfachberatung.
 1
 
-§ 7.
+§ 7
 
 Datenschutz
 
@@ -166,7 +166,7 @@ Die Universität Basel erhebt zur Erfüllung ihrer Aufgaben Personendaten von St
 Die Universität Basel veröffentlicht die erworbenen Titel und akademischen Grade mit den persönlichen Daten der Studierenden.
 1
 
-§ 8.
+§ 8
 
 Änderung persönlicher Daten und Adressänderungen
 
@@ -177,7 +177,7 @@ Adressänderungen sind innert zehn Tagen über die von der Universität Basel zu
 Postzustellungen an die bisherige Adresse gelten als rechtmässig erfolgt, wenn die Adressänderung nicht rechtzeitig vorgenommen wurde.
 1
 
-§ 9.
+§ 9
 
 E-Mail Account
 
@@ -186,7 +186,7 @@ Den Studierenden wird eine persönliche E-Mail Adresse mit entsprechendem E-Mail
 Informationen gelten als verbindlich zugestellt, sobald sie vom EMail Account abrufbar sind.
 1
 
-§ 10.
+§ 10
 
 Nachweis über Teilnahmeberechtigung
 
@@ -203,7 +203,7 @@ Wer dieser Pflicht nicht nachkommt oder die Berechtigung, Leistungen in Anspruch
 entsprechenden Leistung ausgeschlossen.
 2
 
-§ 11.
+§ 11
 
 Disziplinarmassnahmen
 
@@ -248,7 +248,7 @@ Weitere rechtliche Massnahmen, namentlich die Einleitung einer
 Strafverfolgung oder der Entzug von Titeln, bleiben vorbehalten.
 1
 
-§ 12.
+§ 12
 
 Spezielle Rechte Studierender der Universität Basel
 
@@ -268,7 +268,7 @@ Universität Basel und im Rahmen des Universitätsstatuts massgebenden Bestimmun
 2
 
 II. Zulassung
-§ 13.
+§ 13
 
 Allgemein
 
@@ -280,7 +280,7 @@ ausgeschlossen worden ist oder einen solchen/ein solches bereits erfolgreich abg
 Die Zulassung oder Ablehnung wird vom Rektorat verfügt.
 1
 
-§ 14.
+§ 14
 
 Sprachkenntnisse
 
@@ -289,7 +289,7 @@ Die hauptsächlichen Unterrichtssprachen sind Deutsch und Englisch.
 Allfällige besondere sprachliche Erfordernisse werden in den fakultären Studienordnungen geregelt.
 1
 
-§ 15.
+§ 15
 
 Zulassung zum Bachelorstudium
 
@@ -297,7 +297,7 @@ Die Zulassung zum Bachelorstudium setzt ein anerkanntes Reifezeugnis oder einen 
 Universität Basel anerkannten Hochschule voraus.
 1
 
-§ 16.
+§ 16
 
 Zulassung zum Masterstudium
 
@@ -321,7 +321,7 @@ können. Die Einschreibung erfolgt in diesem Fall auf Bachelorstufe.
 Der Erwerb des Bachelorgrades ist jedoch ausgeschlossen.
 4
 
-§ 17.
+§ 17
 
 Abschluss einer Fachhochschule/Pädagogischen Hochschule
 
@@ -332,7 +332,7 @@ der Abschluss einen Notendurchschnitt von mind. 5 / ungerundet
 gilt gleichermassen.
 1
 
-§ 18.
+§ 18
 
 Abschlüsse von ausländischen Hochschulen
 
@@ -342,7 +342,7 @@ dann den Zugang zum Masterstudium, wenn dieser im Hochschulsystem seines Erwerbs
 an einer Universität erlaubt. Es kann der Nachweis eines Studienplatzes verlangt werden. § 17 3) gilt gleichermassen.
 1
 
-§ 19.
+§ 19
 
 Zulassung zum Doktorat
 
@@ -355,11 +355,42 @@ Zulassung zum Doktorat.
 3
 Die Zulassung erfolgt auf Antrag der Fakultät durch das Rektorat.
 4
-Die Doktorierenden müssen sich zum nächstmöglichen Termin immatrikulieren und bleiben während der gesamten Dauer der Doktoratsausbildung eingeschrieben.
+Erfüllt ein Abschluss die in der jeweiligen Promotionsordnung genannten Voraussetzungen nur teilweise, kann die Zulassung zum
+Doktorat mit der Auflage erfolgen, zusätzliche Studienleistungen zu
+erbringen. In der Regel sind dies Lehrveranstaltungen aus dem Masterstudium. Eine Zulassung mit Auflagen ist jedoch nur möglich,
+wenn die Auflagen 24 Kreditpunkte nicht überschreiten, die fehlenden Kenntnisse und Fähigkeiten keine grundlegende Voraussetzung
+für das Doktorat sind und in der jeweiligen Promotionsordnung keine
+Zulassungsbedingungen darstellen. Die Höhe der Auflagen als auch
+der Zeitpunkt ihrer Erfüllung sind in der Doktoratsvereinbarung festzuhalten. 4)
 1
 
+3)
+4)
+
+6
+
+§ 18: der korrekte Verweis lautet "§ 16".
+§ 19 Abs. 4 in der Fassung des Beschlusses der Regenz vom 9. 4. 2014 (wirksam seit 5. 6. 2014).
+
+Studierenden-Ordnung
+
+441.800
+
+Ist keine Zulassung gemäss Abs. 4 möglich, kann die Fakultät mit
+Einverständnis der Erstbetreuerin / des Erstbetreuers dennoch eine
+Zulassung beantragen, damit die fehlenden Kenntnisse und Fähigkeiten aus dem Master- oder Bachelorangebot vorgängig erworben werden können. Die Erfüllung der Bedingungen wird zeitlich befristet.
+Die Einschreibung erfolgt in diesem Fall auf Masterstufe. Der Erwerb
+des Mastergrades ist jedoch ausgeschlossen. Es fallen die Gebühren
+für ordentliche Studierende im Bachelor- oder Masterstudium gemäss
+Gebührenordnung an. 5)
+6
+Die Doktorierenden müssen sich zum nächstmöglichen Termin immatrikulieren und bleiben während der gesamten Dauer der Doktoratsausbildung eingeschrieben. 6)
+7
+Eine Beurlaubung ist für Doktorierende nur bei Vorliegen von triftigen Gründen gemäss § 25 Abs. 2 möglich. 7)
+5
+
 III. Immatrikulation, Anmeldung und Rückmeldung
-§ 20.
+§ 20
 
 Immatrikulation
 
@@ -368,26 +399,15 @@ immatrikuliert sein, in der sie Leistungen der Universität beanspruchen. Die Im
 2
 Die gleichzeitige Immatrikulation an mehreren schweizerischen
 Hochschulen bedarf der Bewilligung des Rektorats.
-1
-
-3)
-
-6
-
-§ 18: der korrekte Verweis lautet "§ 16".
-
-Studierenden-Ordnung
-
-441.800
-
+3
 Die gleichzeitige Einschreibung in mehreren Studiengängen ist in
 der Regel nicht möglich. Über Ausnahmen entscheidet das Rektorat.
 Es holt zuvor die Stellungnahme der Fakultäten ein.
 4
 Studierende gemäss § 1 Abs. 1 lit. a), die im Rahmen eines Abkom mens an einer anderen Hochschule studieren, bleiben an der Universität Basel immatrikuliert und bezahlen die volle Semestergebühr.
-3
+1
 
-§ 21.
+§ 21
 
 Anmeldung zum Studium
 
@@ -402,7 +422,23 @@ Die Bearbeitung der Anmeldung wird eingestellt, wenn das Dossier
 nicht innert der gesetzten Frist vollständig vorliegt.
 1
 
-§ 22.
+§ 19 Abs. 5 beigefügt durch Beschluss der Regenz vom 9. 4. 2014 (wirksam
+seit 5. 6. 2014).
+§ 19 Abs. 6 beigefügt durch Beschluss der Regenz vom 9. 4. 2014 (wirksam
+seit 5. 6. 2014).
+7)
+§ 19 Abs. 7 beigefügt durch Beschluss der Regenz vom 9. 4. 2014 (wirksam
+seit 5. 6. 2014).
+5)
+
+6)
+
+7
+
+441.800
+§ 22
+
+Universität: Organisation / Behörden / Personal
 
 Rückmeldung
 
@@ -410,7 +446,7 @@ Studierende und Doktorierende haben für das kommende Semester
 fristgerecht eine Rückmeldung über die Online-Services vorzunehmen.
 2
 Mit der Rückmeldung wird wahlweise einer der folgenden Vorgänge
-eingeleitet: 4)
+eingeleitet: 8)
 a)
 Semestereinschreibung
 b)
@@ -421,7 +457,7 @@ d)
 Exmatrikulation auf eigenes Begehren.
 1
 
-§ 23.
+§ 23
 
 Semestereinschreibung
 
@@ -432,40 +468,40 @@ Vorlesungsbeginn eingereicht werden. Die Rückzahlung der Semestergebühr wird d
 und der Studienbescheinigungen vorgenommen.
 1
 
-§ 24.
+§ 24
 
 Studiengang- oder Studienfachwechsel
 
 Ein Wechsel des Studiengangs oder des Studienfaches wird wie eine
 Anmeldung zum Studium behandelt. Ein Antrag auf Studiengangoder Studienfachwechsel ist dem Studiensekretariat fristgerecht einzureichen und es sind die Bestimmungen über die Anmelde- und die
 Zulassungsvoraussetzungen zu beachten.
-1
-
-4)
-
-Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder
--ziffern.
-
-7
-
-441.800
-
-Universität: Organisation / Behörden / Personal
-
+2
 Studierende, die infolge eines definitiven Ausschlusses oder nach
 dem Erwerb eines akademischen Grades in ihrem Studiengang oder
 Studienfach nicht mehr weiter studieren können, müssen zum nächstmöglichen Termin einen Studiengang- bzw. Studienfachwechsel vornehmen oder die Exmatrikulation einleiten. Gleiches gilt für Studierende, die infolge Aufhebung des Studienangebots in ihrem Studiengang oder Studienfach nicht mehr weiterstudieren können.
 3
 Der Studiengang- respektive Studienfachwechsel wird vom Rektorat
 verfügt.
-2
+1
 
-§ 25.
+§ 25
 
 Beurlaubung
 
 Studierende, die keine Leistungen der universitären Lehre und Forschung beanspruchen und keine Kreditpunkte erwerben, können insgesamt für höchstens zwei Semester beurlaubt werden. Die Beurlaubung ist mit der Rückmeldung zu beantragen.
-2
+1
+
+8)
+
+8
+
+Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder
+-ziffern.
+
+Studierenden-Ordnung
+
+441.800
+
 Aus triftigen Gründen (insbesondere Krankheit, Schwanger- oder
 Elternschaft, Militärdienst, Zivildienst) können Studierende darüber
 hinaus für weitere Semester beurlaubt werden.
@@ -476,9 +512,9 @@ möglich.
 Beurlaubte bleiben immatrikuliert und haben eine reduzierte Semestergebühr zu entrichten.
 5
 Die Beurlaubung wird in den universitären Ausweisen vermerkt.
-1
+2
 
-§ 26.
+§ 26
 
 Belegen von Lehrveranstaltungen
 
@@ -489,7 +525,7 @@ und somit für den Erwerb von Kreditpunkten.
 Studierende sind verpflichtet, Lehrveranstaltungen über die OnlineServices oder gemäss dem für sie vorgesehenen Verfahren zu belegen.
 1
 
-§ 27.
+§ 27
 
 Lehrveranstaltungen mit Teilnahmebedingungen
 
@@ -504,13 +540,7 @@ werden kann.
 Die Fakultäten können die Teilnahme an Lehrveranstaltungen Studierenden eines bestimmten Studiengangs bzw. -fachs oder bestimmten Studierendengruppen (wie z. B. Studienanfängerinnen und Studienanfängern) vorbehalten.
 1
 
-8
-
-Studierenden-Ordnung
-
-§ 28.
-
-441.800
+§ 28
 
 Exmatrikulation
 
@@ -533,9 +563,15 @@ sich eines Disziplinarfehlers nach § 11 dieser Ordnung schuldig gemacht hat und
 Die Studierenden erhalten eine Exmatrikulationsbestätigung.
 1
 
+9
+
+441.800
+
+Universität: Organisation / Behörden / Personal
+
 IV. Studierende anderer Hochschulen sowie Schülerinnen und
 Schüler
-§ 29.
+§ 29
 
 Studierende im Rahmen eines Abkommens
 
@@ -550,7 +586,7 @@ erwerben.
 Bezahlen die Studierenden an der anderen Hochschule die volle Gebühr, sind sie an der Universität Basel von dieser in der Regel befreit.
 1
 
-§ 30.
+§ 30
 
 Studierende im Rahmen der freien Mobilität
 
@@ -563,7 +599,7 @@ Sie entrichten an der Universität Basel keine Semester- oder Hörergebühren.
 Sie sind nicht berechtigt, akademische Abschlüsse zu erwerben.
 1
 
-§ 31.
+§ 31
 
 Gaststudierende/Gastdoktorierende
 
@@ -571,14 +607,7 @@ Als Gaststudentin/Gaststudent kann zugelassen werden, wer an einer von der Unive
 während mindestens eines Jahres erfolgreich studiert hat. Die Zulassung beschränkt sich auf die bisherige Studienrichtung und Studienstufe und ist auf maximal drei Semester begrenzt. Gaststudierende
 entrichten an der Universität Basel die ordentliche Semestergebühr
 für Studierende und können Kreditpunkte erwerben.
-1
-
-9
-
-441.800
-
-Universität: Organisation / Behörden / Personal
-
+2
 Als Gastdoktorandin/Gastdoktorand kann zugelassen werden, wer
 an einer von der Universität Basel anerkannten universitären Hochschule bereits im Doktorat eingeschrieben ist und sich an der Universität Basel zu Forschungszwecken aufhält. Dies setzt die schriftliche
 Bestätigung eines Fakultätsmitglieds der Gruppierung I voraus, die
@@ -586,9 +615,15 @@ Betreuung während des Forschungsaufenthaltes zu übernehmen. Die
 Zulassung ist in der Regel auf maximal drei Semester begrenzt. Gastdoktorierende entrichten an der Universität Basel die ordentliche Semestergebühr für Doktorierende und können Kreditpunkte erwerben.
 3
 Gaststudierende und Gastdoktorierende sind nicht berechtigt, akademische Abschlüsse zu erwerben.
-2
+1
 
-§ 32.
+10
+
+Studierenden-Ordnung
+
+§ 32
+
+441.800
 
 Schülerinnen und Schüler
 
@@ -604,7 +639,7 @@ dem Statut der skuba.
 1
 
 V. Studierende in der universitären Weiterbildung
-§ 33.
+§ 33
 
 Aufnahme in Weiterbildungsstudiengänge
 
@@ -621,38 +656,42 @@ festgelegte Kursgeld zu entrichten.
 1
 
 VI. Hörerinnen und Hörer
-§ 34.
+§ 34
 
 Hörerinnen und Hörer
 
 Interessierte Personen können gegen Gebühr ohne Immatrikulation
 als Hörerinnen bzw. als Hörer die im Vorlesungsverzeichnis entsprechend gekennzeichneten Lehrveranstaltungen besuchen. Für den Besuch der übrigen Lehrveranstaltungen bedarf es der ausdrücklichen
 Zustimmung der betreffenden Dozierenden.
-1
-
-10
-
-Studierenden-Ordnung
-
-441.800
-
-Der Schein für Hörerinnen und Hörer berechtigt zum Besuch der
-eingetragenen Lehrveranstaltungen und zum Einholen von Bescheinigungen über die besuchten Lehrveranstaltungen.
+2
+Die Hörerinnen bzw. Hörer sind verpflichtet, Lehrveranstaltungen
+gemäss dem für sie vorgesehenen Verfahren zu belegen. 9)
 3
 Die Hörerinnen bzw. Hörer legen keine Prüfungen ab und können
 keine Kreditpunkte oder akademischen Abschlüsse erwerben. Die erbrachten Studienleistungen werden nicht an ein Studium angerechnet.
-2
+1
+
+9)
+
+§ 34 Abs. 2 in der Fassung des Beschlusses der Regenz vom 9. 4. 2014 (wirksam seit 5. 6. 2014).
+
+11
+
+441.800
+
+Universität: Organisation / Behörden / Personal
 
 VII. Studentische Vereine
-§ 35.
+§ 35
 
 Grundsatz
 
-Für die Gründung, die Organisation und die Auflösung studentischer Vereine im universitären Bereich gelten die Bestimmungen des
+Für die Gründung, die Organisation und die Auflösung studentischer
+Vereine im universitären Bereich gelten die Bestimmungen des
 schweizerischen Zivilgesetzbuches.
 1
 
-§ 36.
+§ 36
 
 Antrag auf Registrierung
 
@@ -670,7 +709,7 @@ Eine allfällige Registrierung oder Abweisung des Antrages wird vom
 Rektorat schriftlich mitgeteilt.
 1
 
-§ 37.
+§ 37
 
 Rechte registrierter Vereine
 
@@ -688,28 +727,27 @@ Alle registrierten Vereine geniessen die gleichen Rechte.
 
 VIII. Recht auf Veröffentlichung und auf die Benutzung von
 Universitätslokalitäten
-§ 38.
+§ 38
 
 Grundsatz
 
 Die Studierenden haben das Recht, in den Räumen der Universität
 sowie auf deren Areal ihre Meinung frei zu äussern und Veröffentlichungen anzubringen, aufzulegen und zu verteilen, sofern dadurch die
 universitären Bestimmungen und Weisungen nicht verletzt werden.
-1
-
-11
-
-441.800
-
-Universität: Organisation / Behörden / Personal
-
+2
 Die Verwaltung der Universität Basel bzw. die zuständige universitäre Einheit weist die Örtlichkeiten zu.
 3
 Alle Veröffentlichungen haben das Datum der Ausgabe und die
 Herausgeberschaft klar zu bezeichnen.
-2
+1
 
-§ 39.
+12
+
+Studierenden-Ordnung
+
+§ 39
+
+441.800
 
 Massnahmen bei Missbrauch
 
@@ -718,7 +756,7 @@ kann Veröffentlichungen entfernen lassen, wenn sie den universitären
 Bestimmungen oder Weisungen widersprechen, unsittlichen oder widerrechtlichen Inhalts sind.
 1
 
-§ 40.
+§ 40
 
 Nutzung von Universitätsräumen
 
@@ -737,7 +775,7 @@ Nutzung der Räumlichkeiten der Universität Basel unentgeltlich.
 1
 
 IX. Rechtsverfahren
-§ 41. 5)
+§ 41 10)
 
 Rechtsschutz
 
@@ -750,19 +788,8 @@ Kantonen Basel-Landschaft und Basel-Stadt über die gemeinsame
 Trägerschaft der Universität Basel vom 27. Juni 2006.
 1
 
-5)
-
-§ 41 in der Fassung des Beschlusses der Regenz vom 11. 12. 2013 (wirksam
-seit 19. 1. 2014).
-
-12
-
-Studierenden-Ordnung
-
-441.800
-
 X. Schlussbestimmung
-§ 42.
+§ 42
 
 Wirksamkeit
 
@@ -772,5 +799,10 @@ ab 15. Februar 2012 für das Bewerbungsverfahren für das Herbstsemester 2012.
 Sie ersetzt die Studierenden-Ordnung der Universität Basel vom 18.
 Mai 2005.
 1
+
+10)
+
+§ 41 in der Fassung des Beschlusses der Regenz vom 11. 12. 2013 (wirksam
+seit 19. 1. 2014).
 
 13
