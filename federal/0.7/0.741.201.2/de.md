@@ -4,8 +4,8 @@ sr: "0.741.201.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/626_626_626"
 title: "Protokoll vom 1. März 1973 über Strassenmarkierungen zum Europäischen Zusatzübereinkommen zum Übereinkommen über Strassenverkehrszeichen, das in Wien am 8. November 1968 zur Unterzeichnung aufgelegt wurde (mit Anhang)"
 lang: "de"
-version: "2008-11-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/626_626_626/20081125/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-626_626_626-20081125-de-pdf-a.pdf"
+version: "2014-06-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/626_626_626/20140605/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-626_626_626-20140605-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 15. Dezember 19782
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Dezember 1991
 In Kraft getreten für die Schweiz am 11. Dezember 1992
 
-(Stand am 25. November 2008)
+(Stand am 5. Juni 2014)
 
 Die Vertragsparteien
 die auch Vertragsparteien des am 8. November 19683 in Wien zur Unterzeichnung
@@ -30,6 +30,7 @@ aufgelegten Übereinkommens über Strassenverkehrszeichen und des am 1. Mai
 19714 in Genf zur Unterzeichnung aufgelegten Europäischen Zusatzübereinkommens zu diesem Übereinkommen sind,
 in dem Wunsch, eine grössere Einheitlichkeit der Vorschriften über Strassenmarkierungen in Europa herbeizuführen,
 haben folgendes vereinbart:
+
 Art. 1
 Die Vertragsparteien, die auch Vertragsparteien des am 8. November 1968 in Wien
 zur Unterzeichnung aufgelegten Übereinkommens über Strassenverkehrszeichen und
@@ -38,6 +39,7 @@ Art. 2
 1. Dieses Protokoll liegt bis zum 28. Februar 1974 den Staaten zur Unterzeichnung
 auf, die das am 8. November 1968 in Wien zur Unterzeichnung aufgelegte Übereinkommen über Strassenverkehrszeichen und das am 1. Mai 1971 in Genf zur Unterzeichnung aufgelegte Europäische Zusatzübereinkommen zu diesem Übereinkommen unterzeichnet haben oder diesem beigetreten sind, und die entweder Mitglied
 der Wirtschaftskommission für Europa der Vereinten Nationen oder zur Kommission nach Absatz 8 ihres Auftrags in beratender Eigenschaft zugelassen sind.
+
 AS 1993 626; BBl 1978 I 1440
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der
@@ -79,19 +81,19 @@ Art. 4
 1. Dieses Protokoll tritt zwölf Monate nach der Hinterlegung der zehnten Ratifikations- oder Beitrittsurkunde in Kraft.
 2. Für jeden Staat, der dieses Protokoll nach der Hinterlegung der zehnten Ratifikations- oder Beitrittsurkunde ratifiziert oder ihm beitritt, tritt es zwölf Monate nach
 der Hinterlegung seiner Ratifikations- oder Beitrittsurkunde in Kraft.
-3. Liegt der sich aus den Absätzen 1 und 2 ergebende Tag des Inkrafttretens vor dem
-sich aus der Anwendung des Artikels 39 des am 8. November 1968 in Wien zur
+3. Liegt der sich aus den Absätzen 1 und 2 ergebende Tag des Inkrafttretens vor
+dem sich aus der Anwendung des Artikels 39 des am 8. November 1968 in Wien zur
 Unterzeichnung aufgelegten Übereinkommens über Strassenverkehrszeichen ergebenden Tag, so tritt dieses Protokoll zu dem letztgenannten Zeitpunkt nach Absatz 1
 in Kraft.
-Art. 5
-Im Verhältnis unter den Vertragsparteien hebt dieses Protokoll bei seinem Inkrafttreten die Bestimmungen hinsichtlich des Protokolls über Strassenverkehrszeichen
 
 2
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
+Art. 5
+Im Verhältnis unter den Vertragsparteien hebt dieses Protokoll bei seinem Inkrafttreten die Bestimmungen hinsichtlich des Protokolls über Strassenverkehrszeichen
 der am 16. September 1950 in Genf unterzeichneten Europäischen Zusatzvereinbarung zum Abkommen über den Strassenverkehr und zum Protokoll über Strassenverkehrszeichen des Jahres 1949, das in Genf am 16. Dezember 1955 unterzeichnete
 Übereinkommen über die Kennzeichnung der Baustellen und das am 13. Dezember
 1957 unterzeichnete Europäische Übereinkommen über Strassenmarkierungen auf
@@ -125,16 +127,15 @@ nach Eingang ihrer Notifikation beim Generalsekretär in Kraft.
 
 3. Wenn ein Änderungsvorschlag nicht nach Absatz 2 angenommen wurde und
 während der im Absatz 1 festgesetzten Zwölfmonatsfrist weniger als die Hälfte der
-Gesamtzahl der Vertragsparteien dem Generalsekretär notifiziert, dass sie den Vorschlag ablehnen, und wenn wenigstens ein Drittel der Gesamtzahl der Vertragsparteien, aber nicht weniger als fünf, ihm mitteilt, dass sie den Vorschlag annehmen
-oder dass sie die Einberufung einer Konferenz wünschen, um die Änderung zu
-prüfen, beruft der Generalsekretär eine Konferenz zur Prüfung der vorgeschlagenen
-
-3
+Gesamtzahl der Vertragsparteien dem Generalsekretär notifiziert, dass sie den Vorschlag ablehnen, und wenn wenigstens ein Drittel der Gesamtzahl der Vertragspar3
 
 0.741.201.2
 
 Strassenverkehr
 
+teien, aber nicht weniger als fünf, ihm mitteilt, dass sie den Vorschlag annehmen
+oder dass sie die Einberufung einer Konferenz wünschen, um die Änderung zu
+prüfen, beruft der Generalsekretär eine Konferenz zur Prüfung der vorgeschlagenen
 Änderung oder jedes anderen Vorschlags ein, der ihm gegebenenfalls auf Grund von
 Absatz 4 vorgelegt wird.
 4. Wenn nach Absatz 3 eine Konferenz einberufen wird, lädt der Generalsekretär
@@ -156,10 +157,8 @@ notifizieren, dass sie die Änderung ablehnen.
 
 b)
 
-Jede Vertragspartei, die während der erwähnten Zwölfmonatsfrist eine
-Änderung abgelehnt hat, kann jederzeit dem Generalsekretär notifizieren,
-dass sie die Änderung, annimmt, und der Generalsekretär übermittelt diese
-Notifikation allen anderen Vertragsparteien. Die Änderung tritt für die Vertragspartei, die ihre Annahme notifiziert hat, sechs Monate nach Eingang der
+Jede Vertragspartei, die während der erwähnten Zwölfmonatsfrist eine Änderung abgelehnt hat, kann jederzeit dem Generalsekretär notifizieren, dass
+sie die Änderung, annimmt, und der Generalsekretär übermittelt diese Notifikation allen anderen Vertragsparteien. Die Änderung tritt für die Vertragspartei, die ihre Annahme notifiziert hat, sechs Monate nach Eingang der
 Notifikation beim Generalsekretär oder nach Ablauf der genannten Zwölfmonatsfrist, wenn dieser Zeitpunkt später ist, in Kraft.
 
 6. Gilt der Änderungsvorschlag nach Absatz 2 als nicht angenommen und sind die
@@ -168,19 +167,22 @@ nicht erfüllt, so gilt der Änderungsvorschlag als abgelehnt.
 7. Unabhängig von dem in den Absätzen 1 bis 6 vorgesehenen Änderungsverfahren
 kann der Anhang dieses Protokolls im Einvernehmen zwischen den zuständigen
 Verwaltungen aller Vertragsparteien abgeändert werden. Wenn die Verwaltung einer
-Vertragspartei erklärt hat, dass sie ihr Einverständnis auf Grund ihrer innerstaatlichen Rechtsvorschriften von der Einwirkung einer Sondergenehmigung oder von der
-Zustimmung eines gesetzgebenden Organs abhängig machen muss, so gilt die Zustimmung der zuständigen Verwaltung der betreffenden Vertragspartei zu der Änderung des Anhangs erst von dem Zeitpunkt ab als gegeben, an dem diese Verwaltung
-dem Generalsekretär erklärt, dass die erforderlichen Genehmigungen oder Zustimmungen erwirkt wurden. Dieses Übereinkommen zwischen den zuständigen Verwaltungen kann eine Bestimmung vorsehen, nach der die früheren Bestimmungen
-des Anhangs während einer Übergangsfrist ganz oder teilweise mit den neuen Bestimmungen in Kraft bleiben. Der Generalsekretär setzt den Zeitpunkt des Inkrafttretens der neuen Bestimmungen fest.
-8. Jeder Staat notifiziert dem Generalsekretär bei der Unterzeichnung, der Ratifikation oder dem Beitritt die Bezeichnung und Anschrift seiner zuständigen Verwaltung
-für die Abgabe des in Absatz 7 vorgesehenen Einverständnisses.
+Vertragspartei erklärt hat, dass sie ihr Einverständnis auf Grund ihrer innerstaatlichen Rechtsvorschriften von der Einwirkung einer Sondergenehmigung oder von
+der Zustimmung eines gesetzgebenden Organs abhängig machen muss, so gilt die
+Zustimmung der zuständigen Verwaltung der betreffenden Vertragspartei zu der
+Änderung des Anhangs erst von dem Zeitpunkt ab als gegeben, an dem diese Verwaltung dem Generalsekretär erklärt, dass die erforderlichen Genehmigungen oder
+Zustimmungen erwirkt wurden. Dieses Übereinkommen zwischen den zuständigen
+Verwaltungen kann eine Bestimmung vorsehen, nach der die früheren Bestimmungen des Anhangs während einer Übergangsfrist ganz oder teilweise mit den neuen
+Bestimmungen in Kraft bleiben. Der Generalsekretär setzt den Zeitpunkt des Inkrafttretens der neuen Bestimmungen fest.
 
 4
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
+8. Jeder Staat notifiziert dem Generalsekretär bei der Unterzeichnung, der Ratifikation oder dem Beitritt die Bezeichnung und Anschrift seiner zuständigen Verwaltung
+für die Abgabe des in Absatz 7 vorgesehenen Einverständnisses.
 Art. 7
 Jede Vertragspartei kann dieses Protokoll durch eine an den Generalsekretär gerichtete schriftliche Notifikation kündigen. Die Kündigung wird ein Jahr nach Eingang
 der Notifikation beim Generalsekretär wirksam. Jede Vertragspartei, die nicht mehr
@@ -219,9 +221,9 @@ SR 0.120
 Strassenverkehr
 
 Art. 11
-1. Jeder Staat kann bei der Unterzeichnung dieses Protokolls oder bei der Hinterlegung seiner Ratifikations- oder Beitrittsurkunde erklären, dass er sich durch Artikel
-9 nicht als gebunden betrachtet. Die anderen Vertragsparteien sind gegenüber einer
-Vertragspartei, die eine solche Erklärung abgegeben hat, durch Artikel 9 nicht gebunden.
+1. Jeder Staat kann bei der Unterzeichnung dieses Protokolls oder bei der Hinterlegung seiner Ratifikations- oder Beitrittsurkunde erklären, dass er sich durch Artikel 9 nicht als gebunden betrachtet. Die anderen Vertragsparteien sind gegenüber
+einer Vertragspartei, die eine solche Erklärung abgegeben hat, durch Artikel 9 nicht
+gebunden.
 2. Andere Vorbehalte zu diesem Protokoll als die nach Absatz 1 sind zulässig, wenn
 sie schriftlich erklärt und, wenn sie vor der Hinterlegung der Ratifikations- oder
 Beitrittsurkunde erklärt wurden, in dieser Urkunde bestätigt werden.
@@ -231,8 +233,7 @@ dem Generalsekretär schriftlich mit, inwieweit die von ihm zu dem am 8. Novembe
 Europäischen Zusatzübereinkommen zu diesem Übereinkommen gemachten Vorbehalte auf dieses Protokoll Anwendung finden. Jene dieser Vorbehalte, die nicht
 Gegenstand einer Notifikation bei der Hinterlegung der Ratifikations- oder Beitrittsurkunde zu diesem Protokoll gewesen wären, gelten als nicht anwendbar auf dieses
 Protokoll.
-4. Der Generalsekretär teilt die in Anwendung dieses Artikels gemachten Vorbehalte
-und abgegebenen Notifikationen allen in Artikel 2 dieses Protokolls bezeichneten
+4. Der Generalsekretär teilt die in Anwendung dieses Artikels gemachten Vorbehalte und abgegebenen Notifikationen allen in Artikel 2 dieses Protokolls bezeichneten
 Staaten mit.
 5. Jeder Staat, der nach diesem Artikel einen Vorbehalt gemacht oder eine Erklärung oder Notifikation abgegeben hat, kann diese jederzeit durch eine an den Generalsekretär gerichtete Notifikation zurückziehen.
 6. Jeder nach Absatz 2 gemachte oder nach Absatz 3 notifizierte Vorbehalt
@@ -270,7 +271,7 @@ d)
 den Zeitpunkt des Inkrafttretens von Änderungen zu diesem Protokoll nach
 Artikel 6 Absätze 2, 5 und 7;
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 e)
 
@@ -298,7 +299,8 @@ Strassenverkehr
 Anhang 6
 1. Im Sinne dieses Anhangs ist «Übereinkommen» das am 8. November 1968 in
 Wien zur Unterzeichnung aufgelegte Übereinkommen über Strassenverkehrszeichen.
-2. Dieser Anhang enthält nur Zusätze und Änderungen zu den entsprechenden Bestimmungen des Übereinkommens.
+2. Dieser Anhang enthält nur Zusätze und Änderungen zu den entsprechenden
+Bestimmungen des Übereinkommens.
 3. . . .
 4. Zu Artikel 27 des Übereinkommens
 Absatz 5
@@ -341,7 +343,7 @@ verboten oder beschränkt sind, gelb sein;»
 Bereinigt gemäss der am 27. Nov. 1995 in Kraft getretenen Änd. (AS 1996 502) und der
 am 28. März 2006 in Kraft getretenen Änd. (AS 2007 3713).
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
@@ -427,7 +429,7 @@ Unter Berücksichtigung der gegenwärtigen Konstruktionsmerkmale der Kraftfahrze
 wird empfohlen, 1 m (3 Fuss 4 Zoll) für die Augenhöhe und 1,20 m (4 Fuss) für die Höhe
 des Gegenstandes anzunehmen.
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
@@ -448,10 +450,8 @@ Nummer 18
 Diese Nummer lautet: «Auf Strassen mit drei Fahrstreifen sind zwei Markierungsarten möglich:
 a)
 
-Die Fahrbahn kann in zwei breitere Fahrstreifen eingeteilt werden, eine
-Lösung, die für Strassen vorzuziehen ist, auf denen der Anteil einspuriger
-Fahrzeuge gross ist und/oder wenn der Strassenabschnitt mit diesen zwei
-Fahrstreifen verhältnismässig kurz und von einem anderen ähnlichen Abschnitt entfernt ist (Zeichnungen A-12 c, A-12 d, A-13 b, A-17 und A-18).
+Die Fahrbahn kann in zwei breitere Fahrstreifen eingeteilt werden, eine Lösung, die für Strassen vorzuziehen ist, auf denen der Anteil einspuriger Fahrzeuge gross ist und/oder wenn der Strassenabschnitt mit diesen zwei Fahrstreifen verhältnismässig kurz und von einem anderen ähnlichen Abschnitt
+entfernt ist (Zeichnungen A-12 c, A-12 d, A-13 b, A-17 und A-18).
 
 b)
 
@@ -512,7 +512,7 @@ durch Leitlinien ergänzt werden.»
 
 12
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
@@ -597,7 +597,7 @@ Die Bestimmung dieser Ziffer wird nicht angewendet.
 
 14
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
@@ -622,7 +622,7 @@ Längsmarkierungen
 
 Strassenverkehr
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
@@ -640,7 +640,7 @@ Markierung von Fahrbahnen mit Gegenverkehr und drei Fahrstreifen
 
 18
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
@@ -660,7 +660,7 @@ darunter einen Umkehrfahrstreifen
 
 20
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
@@ -669,6 +669,7 @@ Zeichnung A-6
 21
 
 0.741.201.2
+
 Zeichnung A-7
 Markierung von Einbahnstrassen
 
@@ -676,7 +677,7 @@ Markierung von Einbahnstrassen
 
 Strassenverkehr
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
@@ -691,7 +692,7 @@ Markierung einer Fahrbahn der Autobahn
 
 Strassenverkehr
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
@@ -703,7 +704,7 @@ Prot. über Strassenmarkierungen
 
 Strassenverkehr
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
@@ -723,7 +724,7 @@ mit beschränkter Sichtweite
 
 28
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
@@ -743,7 +744,7 @@ mit beschränkter Sichtweite
 
 30
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
@@ -757,7 +758,7 @@ Zeichnung A-18
 
 Strassenverkehr
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
@@ -769,7 +770,7 @@ Prot. über Strassenmarkierungen
 
 Strassenverkehr
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
@@ -784,7 +785,7 @@ Vorankündigungspfeil
 
 Strassenverkehr
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
@@ -796,7 +797,7 @@ Prot. über Strassenmarkierungen
 
 Strassenverkehr
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
@@ -806,6 +807,7 @@ Markierung der Fahrbahn bei Hindernissen
 39
 
 0.741.201.2
+
 Zeichnung A-28
 Markierung mit Leitlinien an Kreuzungen
 
@@ -813,7 +815,7 @@ Markierung mit Leitlinien an Kreuzungen
 
 Strassenverkehr
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
@@ -823,6 +825,7 @@ Markierung mit Leitlinien und Pfeilen an Kreuzungen
 41
 
 0.741.201.2
+
 Zeichnung A-29 b
 Markierung mit Leitlinien und Pfeilen an Kreuzungen
 
@@ -830,7 +833,7 @@ Markierung mit Leitlinien und Pfeilen an Kreuzungen
 
 Strassenverkehr
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
@@ -840,6 +843,7 @@ Haltlinie
 43
 
 0.741.201.2
+
 Zeichnung A-31
 Einordnungsfahrstreifen vor Kreuzungen
 
@@ -847,7 +851,7 @@ Einordnungsfahrstreifen vor Kreuzungen
 
 Strassenverkehr
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
@@ -857,13 +861,14 @@ Rechtwinklige Kreuzung mit einer Vorfahrtstrasse
 45
 
 0.741.201.2
+
 Zeichnung A-33
 
 46
 
 Strassenverkehr
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
@@ -881,7 +886,7 @@ Warndreieck zur Warnung vor einer Kreuzung mit einer Vorfahrtstrasse
 
 48
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
@@ -893,7 +898,7 @@ Prot. über Strassenmarkierungen
 
 Strassenverkehr
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
@@ -903,6 +908,7 @@ Rechtwinklige Kreuzung, bei der der Radweg gleichfalls Vorfahrt hat
 51
 
 0.741.201.2
+
 Zeichnung A-39
 Einordnungspfeile
 
@@ -910,7 +916,7 @@ Einordnungspfeile
 
 Strassenverkehr
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
@@ -929,13 +935,14 @@ Kreuzungen, wo ein Einordnen vor der ersten Kreuzung erforderlich ist
 
 54
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
 55
 
 0.741.201.2
+
 Zeichnung A-43 a
 Buchstaben für Aufschriften auf Strassen mit einer
 Geschwindigkeitsbegrenzung von 60 km/h oder weniger
@@ -944,7 +951,7 @@ Geschwindigkeitsbegrenzung von 60 km/h oder weniger
 
 Strassenverkehr
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
@@ -954,6 +961,7 @@ Buchstaben für Aufschriften auf Strassen mit einer Geschwindigkeitsbeschränkun
 57
 
 0.741.201.2
+
 Zeichnung A-43 c
 Buchstaben für Aufschriften auf Strassen mit einer
 Geschwindigkeitsbeschränkung von 60 km/h oder weniger
@@ -962,7 +970,7 @@ Geschwindigkeitsbeschränkung von 60 km/h oder weniger
 
 Strassenverkehr
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
@@ -981,7 +989,7 @@ Buchstaben für Aufschriften auf Strassen mit einer Geschwindigkeitsbegrenzung v
 
 60
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
@@ -992,6 +1000,7 @@ Geschwindigkeitsbegrenzung von 60 km/h oder weniger
 61
 
 0.741.201.2
+
 Zeichnung A-45
 Beispiel einer Aufschrift auf Strassen mit einer
 Geschwindigkeitsbeschränkung von 60 km/h oder weniger
@@ -1000,7 +1009,7 @@ Geschwindigkeitsbeschränkung von 60 km/h oder weniger
 
 Strassenverkehr
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
@@ -1011,6 +1020,7 @@ Geschwindigkeitsbeschränkung von 60 km/h oder weniger
 63
 
 0.741.201.2
+
 Zeichnung A-47 a
 Ziffern für Aufschriften auf Strassen mit einer
 Geschwindigkeitsbeschränkung von 60 km/h oder weniger
@@ -1019,7 +1029,7 @@ Geschwindigkeitsbeschränkung von 60 km/h oder weniger
 
 Strassenverkehr
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
@@ -1039,7 +1049,7 @@ von 60 km/h oder weniger
 
 66
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
@@ -1050,6 +1060,7 @@ von 60 km/h oder weniger
 67
 
 0.741.201.2
+
 Zeichnung A-49 a
 Buchstaben für Aufschriften auf Strassen mit einer
 Geschwindigkeitsbeschränkung von mehr als 60 km/h oder ohne
@@ -1059,7 +1070,7 @@ Geschwindigkeitsbeschränkung
 
 Strassenverkehr
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
@@ -1071,6 +1082,7 @@ Geschwindigkeitsbeschränkung
 69
 
 0.741.201.2
+
 Zeichnung A-50
 Buchstaben für Aufschriften auf Strassen mit einer
 Geschwindigkeitsbeschränkung von mehr als 60 km/h oder ohne
@@ -1080,7 +1092,7 @@ Geschwindigkeitsbeschränkung
 
 Strassenverkehr
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
@@ -1092,6 +1104,7 @@ Geschwindigkeitsbeschränkung
 71
 
 0.741.201.2
+
 Zeichnung A-52
 Beispiel einer Aufschrift auf Strassen mit einer
 Geschwindigkeitsbeschränkung von mehr als 60 km/h oder ohne
@@ -1101,7 +1114,7 @@ Geschwindigkeitsbeschränkung
 
 Strassenverkehr
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
@@ -1113,6 +1126,7 @@ Geschwindigkeitsbeschränkung
 73
 
 0.741.201.2
+
 Zeichnung A-54
 Beispiel einer Aufschrift auf Strassen mit einer
 Geschwindigkeitsbeschränkung von mehr als 60 km/h oder ohne
@@ -1122,7 +1136,7 @@ Geschwindigkeitsbeschränkung
 
 Strassenverkehr
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
@@ -1132,6 +1146,7 @@ Markierung eines Parkverbots
 75
 
 0.741.201.2
+
 Zeichnung A-56
 Markierung eines Parkverbots
 
@@ -1139,7 +1154,7 @@ Markierung eines Parkverbots
 
 Strassenverkehr
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
@@ -1149,7 +1164,7 @@ Prot. über Strassenmarkierungen
 
 Strassenverkehr
 
-Geltungsbereich des Protokolls am 25. November 20088
+Geltungsbereich am 5. Juni 20148
 Vertragsstaaten
 
 Ratifikation
@@ -1157,6 +1172,7 @@ Beitritt (B)
 Nachfolgeerklärung (N)
 
 Albanien
+Aserbaidschan*
 Belarus*
 Belgien
 Bosnien und Herzegowina
@@ -1167,13 +1183,14 @@ Finnland*
 Georgien
 Griechenland
 Italien
+Kasachstan
 Luxemburg
 Mazedonien
 Montenegro
 Niederlande* a
 Österreich*
 Polen*
-Russland *
+Russland*
 Schweden*
 Schweiz*
 Serbien
@@ -1183,6 +1200,7 @@ Ukraine*
 Ungarn*
 
 6. Juni
+11. Juli
 25. April
 16. November
 12. Januar
@@ -1193,6 +1211,7 @@ Ungarn*
 15. Mai
 18. Dezember
 7. Februar
+7. Juni
 25. November
 20. Dezember
 23. Oktober
@@ -1219,6 +1238,7 @@ a
 Inkrafttreten
 
 2005 B
+2011 B
 1984 B
 1988
 1994 N
@@ -1229,6 +1249,7 @@ Inkrafttreten
 2001 B
 1986 B
 1997 B
+2011 B
 1975
 1999 N
 2006 N
@@ -1245,6 +1266,7 @@ Inkrafttreten
 1976
 
 6. Juni
+11. Juli
 25. April
 16. November
 6. März
@@ -1255,6 +1277,7 @@ Inkrafttreten
 15. Mai
 18. Dezember
 7. Februar
+7. Juni
 25. April
 17. November
 3. Juni
@@ -1271,6 +1294,7 @@ Inkrafttreten
 25. April
 
 2006
+2012
 1985
 1989
 1992
@@ -1281,6 +1305,7 @@ Inkrafttreten
 2002
 1987
 1998
+2012
 1985
 1991
 2006
@@ -1296,17 +1321,18 @@ Inkrafttreten
 1985
 1985
 
-Vorbehalte und Erklärungen
+Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
 der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
 Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Für das Königreich in Europa
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 1993 626, 1996 502, 2004 3991, 2009 615 und 2014 1423.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
-Prot. über Strassenmarkierungen
+Strassenmarkierungen. Prot.
 
 0.741.201.2
 
