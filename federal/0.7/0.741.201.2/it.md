@@ -4,8 +4,8 @@ sr: "0.741.201.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/626_626_626"
 title: "Protocollo del 1<sup>o</sup> marzo 1973 sulla segnaletica sul piano stradale aggiuntivo all'Accordo europeo completante la Convenzione sulla segnaletica stradale aperta alla firma a Vienna l'8 novembre 1968 (con All.)"
 lang: "it"
-version: "2008-11-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/626_626_626/20081125/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-626_626_626-20081125-it-pdf-a.pdf"
+version: "2014-06-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/626_626_626/20140605/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-626_626_626-20140605-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 15 dicembre 19782
 Strumento di ratifica depositato dalla Svizzera l’11 dicembre 1991
 Entrato in vigore per la Svizzera l’11 dicembre 1992
 
-(Stato 25 novembre 2008)
+(Stato 5 giugno 2014)
 
 Le Parti contraenti,
 Parti alla Convenzione sulla segnaletica stradale aperta alla firma a Vienna
@@ -320,8 +320,7 @@ le date di entrata in vigore del presente Protocollo in virtù dell’articolo 4
 
 d)
 
-la data di entrata in vigore degli emendamenti al presente Protocollo in
-conformità con i paragrafi 2, 5 e 7 dell’articolo 6;
+la data di entrata in vigore degli emendamenti al presente Protocollo in conformità con i paragrafi 2, 5 e 7 dell’articolo 6;
 
 Segnaletica stradale. Prot. aggiuntivo
 
@@ -339,8 +338,7 @@ Art. 13
 Dopo il 1° marzo 1974, l’originale del presente Protocollo sarà depositato presso il
 Segretario generale dell’Organizzazione delle Nazioni Unite, che ne trasmetterà copie
 certificate conformi a tutti gli Stati di cui all’articolo 2 del presente Protocollo.
-In fede di che, i sottoscritti, a tal fine debitamente autorizzati, hanno firmato il
-presente Protocollo.
+In fede di che, i sottoscritti, a tal fine debitamente autorizzati, hanno firmato il presente Protocollo.
 Fatto a Ginevra, il 1° marzo 1973, in un solo esemplare, in lingua francese, inglese e
 russa, i tre testi facenti ugualmente fede.
 
@@ -539,10 +537,9 @@ Sulle strade a tre corsie, sono possibili i due metodi seguenti:
 a)
 
 La carreggiata può essere suddivisa in 2 corsie più larghe, ciò che può essere
-considerato preferibile per le strade ove circola una notevole quantità di
-veicoli a due ruote e (o) se il tratto trasformato a due corsie è relativamente
-corto e distante da un altro tratto analogo (figure A-12 (c), A-12 (d), A-13 (b),
-A-17 ed A-18).
+considerato preferibile per le strade ove circola una notevole quantità di veicoli a due ruote e (o) se il tratto trasformato a due corsie è relativamente corto
+e distante da un altro tratto analogo (figure A-12 (c), A-12 (d), A-13 (b), A-17
+ed A-18).
 
 b)
 
@@ -554,9 +551,8 @@ CD non si sovrappongono. Se invece si sovrappongono, questo tipo di tracciamento
 è sufficiente nei due sensi. Per evitare ciò, si potrà adottare lo schema della
 figura A-13 (c). La figura A-14 illustra il segnalamento di una strada a profilo
 verticale convesso. Lo schema è lo stesso, sia che i tratti AB e CD si
-sovrappongono oppure no. Nelle curve combinate con una pendenza importante, possono adottarsi gli stessi schemi. Nelle curve in piano, due corsie
-possono essere destinate al senso di marcia che percorre l’esterno della curva,
-il quale gode di una migliore visibilità nel caso dei sorpassi. La figura A-19
+sovrappongono oppure no. Nelle curve combinate con una pendenza importante, possono adottarsi gli stessi schemi. Nelle curve in piano, due corsie possono essere destinate al senso di marcia che percorre l’esterno della curva, il
+quale gode di una migliore visibilità nel caso dei sorpassi. La figura A-19
 fornisce un esempio di tale segnalamento, il quale è identico sia che i tratti AB
 e CD si sovrappongano oppure no».
 
@@ -615,9 +611,6 @@ Paragrafo 32
 «Le strisce di arresto possono essere integrate da strisce longitudinali (figura A-31).
 Esse possono anche essere integrate dalla parola «STOP» tracciata sulla carreggiata
 (figura A-32)».
-C. Strisce che indicano il punto dove i conducenti devono dare la precedenza
-Paragrafo 33
-Questo paragrafo è redatto come segue:
 
 13
 
@@ -625,6 +618,9 @@ Questo paragrafo è redatto come segue:
 
 Circolazione stradale
 
+C. Strisce che indicano il punto dove i conducenti devono dare la precedenza
+Paragrafo 33
+Questo paragrafo è redatto come segue:
 «La larghezza minima delle strisce dovrebbe essere di 20 cm (8 pollici) e la larghezza
 massima di 60 cm (24 pollici) (figura A-34 (a». La lunghezza dei tratti dovrebbe
 essere almeno il doppio della loro larghezza. La striscia può essere sostituita da una
@@ -659,23 +655,23 @@ Negli attraversamenti obliqui i quadrati potrebbero essere sostituiti da paralle
 dell’attraversamento (diagramma A-37). Non si dovrebbero impiegare né inserti né
 chiodi. Il diagramma A-38 illustra un esempio di intersezione dove la pista ciclabile fa
 parte di una strada con precedenza».
-9. Ad Allegato 8 alla Convenzione (Segni sulla carreggiata) – Capitolo IV (Altri segni)
-A. Frecce di preselezione
-Paragrafo 39
-Tale paragrafo è redatto come segue:
+
 14
 
 Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
+9. Ad Allegato 8 alla Convenzione (Segni sulla carreggiata) – Capitolo IV (Altri
+segni)
+A. Frecce di preselezione
+Paragrafo 39
+Tale paragrafo è redatto come segue:
 «Sulle strade con un numero sufficiente di corsie per consentire una preselezione dei
-veicoli in prossimità di un’intersezione, le corsie da impiegare possono essere
-contrassegnate a mezzo dì frecce di preselezione demarcate sulla pavimentazione
-(diagramma da A-39 a A-41). Delle frecce di preselezione possono essere utilizzate
-anche sulle strade a senso unico per confermare il senso di marcia. La lunghezza delle
-frecce di preselezione non dovrebbe essere inferiore a 2 m (6 piedi 7 pollici). Le frecce
-di preselezione possono essere completate da iscrizioni sulla carreggiata».
+veicoli in prossimità di un’intersezione, le corsie da impiegare possono essere contrassegnate a mezzo dì frecce di preselezione demarcate sulla pavimentazione (diagramma da A-39 a A-41). Delle frecce di preselezione possono essere utilizzate anche
+sulle strade a senso unico per confermare il senso di marcia. La lunghezza delle frecce
+di preselezione non dovrebbe essere inferiore a 2 m (6 piedi 7 pollici). Le frecce di
+preselezione possono essere completate da iscrizioni sulla carreggiata».
 B. Strisce parallele oblique
 Paragrafo 40
 Detto paragrafo è redatto come segue:
@@ -704,6 +700,12 @@ i)
 
 Segni indicanti un divieto di sosta.
 
+15
+
+0.741.201.2
+
+Circolazione stradale
+
 Paragrafo 45
 Tale paragrafo è redatto come segue:
 «Le figure A-55 ed A-56 esemplificano segni orizzontali che indicano un divieto di
@@ -714,18 +716,8 @@ Segni su ostacoli
 
 Paragrafo 46
 Tale paragrafo è redatto come segue:
-15
-
-0.741.201.2
-
-Circolazione stradale
-
 «La figura A-57 fornisce un esempio di segnalazione sugli ostacoli. Per la realizzazione di tali segni devono essere tracciate strisce alternate nere e bianche oppure nere
 e gialle».
-
-Figure
-Figura A-1
-Strisce longitudinali*
 
 16
 
@@ -733,17 +725,21 @@ Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
-Figura A-2
-Segnalamento orizzontale delle carreggiate a doppio senso di circolazione
-ed a 2 corsie
+Figure
+Figura A-1
+Strisce longitudinali*
 
 17
 
 0.741.201.2
 
-18
-
 Circolazione stradale
+
+Figura A-2
+Segnalamento orizzontale delle carreggiate a doppio senso di circolazione
+ed a 2 corsie
+
+18
 
 Segnaletica stradale. Prot. aggiuntivo
 
@@ -885,7 +881,6 @@ Segnaletica stradale. Prot. aggiuntivo
 35
 
 0.741.201.2
-
 Figura A-23
 Freccia di rientro
 
@@ -1264,7 +1259,7 @@ Circolazione stradale
 
 Segnaletica stradale. Prot. aggiuntivo
 
-Campo d’applicazione il 25 novembbre 20088
+Campo d’applicazione il 5 giugno 20148
 Stati partecipanti
 
 Ratifica
@@ -1274,6 +1269,7 @@ successione (S)
 
 Albania
 Austria*
+Azerbaigian*
 Belarus*
 Belgio
 Bosnia e Erzegovina
@@ -1285,6 +1281,7 @@ Georgia
 Germania*
 Grecia
 Italia
+Kazakistan
 Lussemburgo
 Macedonia
 Montenegro
@@ -1294,12 +1291,13 @@ Russia*
 Serbia
 Slovacchia*
 Svezia*
-Svizzera*
+Svizzera
 Ucraina*
-Ungheria*
+Ungheria
 
 6 giugno
 11 agosto
+11 luglio
 25 aprile
 16 novembre
 12 gennaio
@@ -1311,6 +1309,7 @@ Ungheria*
 3 agosto
 18 dicembre
 7 febbraio
+7 giugno
 25 novembre
 20 dicembre
 23 ottobre
@@ -1334,6 +1333,7 @@ Entrata in vigore
 
 2005 A
 1981
+2011 A
 1984 A
 1988
 1994 S
@@ -1345,6 +1345,7 @@ Entrata in vigore
 1978
 1986 A
 1997 A
+2011 A
 1975
 1999 S
 2006 S
@@ -1360,6 +1361,7 @@ Entrata in vigore
 
 6 giugno
 25 aprile
+11 luglio
 25 aprile
 16 novembre
 6 marzo
@@ -1371,6 +1373,7 @@ Entrata in vigore
 25 aprile
 18 dicembre
 7 febbraio
+7 giugno
 25 aprile
 17 novembre
 3 giugno
@@ -1386,6 +1389,7 @@ Entrata in vigore
 
 2006
 1985
+2012
 1985
 1989
 1992
@@ -1397,6 +1401,7 @@ Entrata in vigore
 1985
 1987
 1998
+2012
 1985
 1991
 2006
@@ -1410,15 +1415,15 @@ Entrata in vigore
 1985
 1985
 
-Riserve e dichiarazioni
-Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU. Il
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il
 testo, in francese e inglese, può essere consultare sul sito Internet dell’Organizzazione delle
-Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Per il Regno in Europa.
 
+Completa quelli in RU 1993 626, 1996 502, 2004 3991, 2009 615 e 2014 1423.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
+(www.dfae.admin.ch/trattati).
 
 79
 
