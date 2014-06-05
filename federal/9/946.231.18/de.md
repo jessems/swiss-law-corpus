@@ -4,8 +4,8 @@ sr: "946.231.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/371"
 title: "Verordnung vom 25. Mai 2005 über Massnahmen gegenüber dem Sudan"
 lang: "de"
-version: "2013-10-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20131010/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-371-20131010-de-pdf-a.pdf"
+version: "2014-06-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20140606/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-371-20140606-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.18
 
-vom 25. Mai 2005 (Stand am 10. Oktober 2013)
+vom 25. Mai 2005 (Stand am 6. Juni 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -132,7 +132,7 @@ Buchstabe a;
 SR 946.202
 SR 514.51
 
-Massnahmen gegenüber Sudan
+Massnahmen gegenüber Sudan. V
 
 d.
 
@@ -235,10 +235,9 @@ Finanzsanktionen richten
 
 8
 
-In der AS nicht veröffentlicht (siehe AS 2013 255 1225 3289). Der Inhalt des Anhangs
-kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden
-oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos
-eingesehen werden.
+In der AS nicht veröffentlicht (siehe AS 2013 255 1225 3289, 2014 1409). Der Inhalt des
+Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt
+werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
 
 5
 
