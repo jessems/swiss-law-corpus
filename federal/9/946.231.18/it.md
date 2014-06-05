@@ -4,15 +4,15 @@ sr: "946.231.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/371"
 title: "Ordinanza del 25 maggio 2005 che istituisce provvedimenti nei confronti del Sudan"
 lang: "it"
-version: "2013-10-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20131010/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-371-20131010-it-pdf-a.pdf"
+version: "2014-06-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20140606/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-371-20140606-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.18
 Ordinanza
 che istituisce provvedimenti nei confronti del Sudan
-del 25 maggio 2005 (Stato 10 ottobre 2013)
+del 25 maggio 2005 (Stato 6 giugno 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -73,7 +73,7 @@ conto in tutto il presente testo.
 
 946.231.18
 
-Commercio con l'estero
+Commercio con l’estero
 
 4 Sono fatte salve le disposizioni della legge del 13 dicembre 19964 sul controllo dei
 beni a duplice impiego e della legge del 13 dicembre 19965 sul materiale bellico.
@@ -131,7 +131,7 @@ costituzione in pegno delle risorse medesime.
 RS 946.202
 RS 514.51
 
-Provvedimenti nei confronti del Sudan
+Provvedimenti nei confronti del Sudan. O
 
 Art. 4
 
@@ -191,7 +191,7 @@ SECO; esso può ordinare sequestri e confische.
 
 946.231.18
 
-Commercio con l'estero
+Commercio con l’estero
 
 Sezione 3: Pubblicazione ed entrata in vigore6
 Art. 7a7
@@ -221,7 +221,7 @@ allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255
 
 946.231.18
 
-Provvedimenti nei confronti del Sudan
+Provvedimenti nei confronti del Sudan. O
 
 Allegato9
 (art. 2 cpv. 1 e 4 cpv. 1)
@@ -232,10 +232,10 @@ organizzazioni interessate dalle sanzioni finanziarie
 
 9
 
-Non pubblicato nella RU (vedi RU 2013 255 1225 e 3289). È possibile ordinare il
-contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna
-oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica
-economica esterna > Sanzioni / Embarghi.
+Non pubblicato nella RU (vedi RU 2013 255 1225 3289, 2014 1409). È possibile ordinare
+il contenuto dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003
+Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi >
+Politica economica esterna > Sanzioni / Embarghi.
 
 5
 
@@ -243,4 +243,4 @@ economica esterna > Sanzioni / Embarghi.
 
 6
 
-Commercio con l'estero
+Commercio con l’estero
