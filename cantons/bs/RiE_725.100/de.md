@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 725.100"
 title: "Ordnung über die Parkraumbewirtschaftung"
 lang: "de"
-version: "2013-11-18"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20725.100/versions/2779/show_as_json"
+version: "2014-06-09"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20725.100/versions/2961/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5174"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ RiE 725.100
 
 Ordnung über die Parkraumbewirtschaftung
 
-Vom 30. Januar 2013 (Stand 18. November 2013)
+Vom 30. Januar 2013 (Stand 9. Juni 2014)
 
 Der Einwohnerrat Riehen
 
@@ -163,8 +163,8 @@ KB 06.02.2013
 |---|---|---|---|---|
 | 30.01.2013 | 18.11.2013 | Erlass | Erstfassung | KB 06.02.2013 |
 | 29.05.2013 | 18.11.2013 | § 2 Abs. 2 | geändert | - |
-| 29.05.2013 | 18.11.2013 | § 13 Abs. 2<sup>bis</sup> | eingefügt | - |
 | 29.05.2013 | 18.11.2013 | § 14 Abs. 1 | geändert | - |
+| 29.04.2014 | 09.06.2014 | § 13 Abs. 2<sup>bis</sup> | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -172,7 +172,7 @@ KB 06.02.2013
 |---|---|---|---|---|
 | Erlass | 30.01.2013 | 18.11.2013 | Erstfassung | KB 06.02.2013 |
 | § 2 Abs. 2 | 29.05.2013 | 18.11.2013 | geändert | - |
-| § 13 Abs. 2<sup>bis</sup> | 29.05.2013 | 18.11.2013 | eingefügt | - |
+| § 13 Abs. 2<sup>bis</sup> | 29.04.2014 | 09.06.2014 | geändert | - |
 | § 14 Abs. 1 | 29.05.2013 | 18.11.2013 | geändert | - |
 
 [^1]: SG 724.100.
