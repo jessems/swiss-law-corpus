@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 725.100"
 title: "Ordnung über die Parkraumbewirtschaftung"
 lang: "de"
-version: "2013-11-18"
-source: "https://www.lexfind.ch/tolv/22723/de"
+version: "2014-06-09"
+source: "https://www.lexfind.ch/tolv/22724/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5174"
 format: "pdf"
 ---
@@ -14,10 +14,11 @@ Parkraumbewirtschaftung: Ordnung
 RiE 725.100
 
 Ordnung über die Parkraumbewirtschaftung
-Vom 30. Januar 2013 (Stand 18. November 2013)
+Vom 30. Januar 2013 (Stand 9. Juni 2014)
 Der Einwohnerrat Riehen
-erlässt auf Antrag des Gemeinderats und der Sachkommission Mobilität und Versorgung sowie gestützt auf § 4 des Gesetzes über die
-Inanspruchnahme der Allmend durch die Verwaltung und durch Private vom 24. März 1927 1) und auf die Gemeindeordnung vom 27. Februar 2002 2)
+erlässt auf Antrag des Gemeinderats und der Sachkommission Mobilität und Versorgung sowie gestützt auf § 4 des Gesetzes über die Inanspruchnahme der Allmend durch die Verwaltung und durch Private
+vom 24. März 1927 1) und auf die Gemeindeordnung vom 27. Februar
+2002 2)
 folgende Ordnung:
 
 A. Allgemeines
@@ -30,8 +31,9 @@ und in Anwendung der bundesrechtlichen Vorschriften zeitlich beschränkt und tei
 2
 Die Parkraumbewirtschaftung bezweckt
 a)
-die Reduktion des Pendler- und Suchverkehrs zum Schutz
-der Anwohnerinnen und Anwohner vor Strassenverkehrslärm und Luftverschmutzung;
+die Reduktion des Pendler- und Suchverkehrs zum Schutz der
+Anwohnerinnen und Anwohner vor Strassenverkehrslärm
+und Luftverschmutzung;
 b)
 eine zweckmässige Nutzung des vorhandenen öffentlichen
 Parkraums;
@@ -74,8 +76,7 @@ Riehen: Einwohnergemeinde
 
 d)
 
-Übrige Zonen: Zeitlich unbeschränktes, gebührenfreies Parkieren, räumlich durch Parkfelder begrenzt oder räumlich
-unbegrenzt im Rahmen der gesetzlichen Vorschriften.
+Übrige Zonen: Zeitlich unbeschränktes, gebührenfreies Parkieren, räumlich durch Parkfelder begrenzt oder räumlich unbegrenzt im Rahmen der gesetzlichen Vorschriften.
 2
 Die Parkierzonen ergeben sich aus dem Plan «Parkraumbewirtschaftung Riehen» im Anhang 3) zu dieser Ordnung. 4)
 § 3.
@@ -109,14 +110,25 @@ Temporär verfügte Parkierungsbeschränkungen bleiben vorbehalten.
 
 Kantonale Parkkarten und Sonderbewilligungen
 
-Die für das ganze Kantonsgebiet ausgestellten Parkkarten, insbesondere die Gewerbeparkkarten 5) sowie die Tages- oder Halbtages-Besucherparkkarten gelten auch in Riehen. Für sie kommt das kantonale Recht zur Anwendung.
+Die für das ganze Kantonsgebiet ausgestellten Parkkarten, insbesondere die Gewerbeparkkarten 5) sowie die Tages- oder Halbtages-Besucherparkkarten gelten auch in Riehen. Für sie kommt das kantonale
+Recht zur Anwendung.
 2
 Das Gleiche gilt für die Sonderbewilligungen für diensthabende Ärztinnen und Ärzte sowie für gehbehinderte Personen.
 1
 
-§ 2 Abs. 2: Dieser Anhang wird hier nicht abgedruckt; er kann auf der Internetseite der Gemeinde Riehen www.riehen.ch eingesehen werden.
-§ 2 Abs. 2 in der Fassung des ERB vom 29. 5. 2013 (wirksam seit 18. 11.
-2013).
+§ 6.
+
+Anwohnerparkkarte
+
+Die nachstehenden Personen und Betriebe haben Anspruch auf eine
+Anwohnerparkkarte:
+a)
+Einwohnerinnen und Einwohner der Gemeinde Riehen für
+jeden auf ihren Namen und ihre Riehener Adresse eingelösten leichten Motorwagen;
+1
+
+§ 2 Abs. 2: Dieser Anhang wird hier nicht abgedruckt; er kann auf der Inter netseite der Gemeinde Riehen www.riehen.ch eingesehen werden.
+§ 2 Abs. 2 in der Fassung des ERB vom 29. 5. 2013 (wirksam seit 18. 11. 2013).
 5)
 § 5 Abs. 1: Die kantonalrechtlichen Grundlagen für die regionale Gewerbeparkkarte liegen derzeit noch nicht vor.
 3)
@@ -127,30 +139,21 @@ Das Gleiche gilt für die Sonderbewilligungen für diensthabende Ärztinnen und 
 
 Parkraumbewirtschaftung: Ordnung
 
-§ 6.
-
-RiE 725.100
-
-Anwohnerparkkarte
-
-Die nachstehenden Personen und Betriebe haben Anspruch auf eine
-Anwohnerparkkarte:
-a)
-Einwohnerinnen und Einwohner der Gemeinde Riehen für
-jeden auf ihren Namen und ihre Riehener Adresse eingelösten leichten Motorwagen;
 b)
-in der Gemeinde Riehen ansässige Betriebe für jeden auf ihren Namen und die entsprechende Riehener Adresse eingelösten leichten Motorwagen;
 c)
-weitere Personengruppen, welche von der Parkraumbewirtschaftung in gleichem Mass betroffen sind wie die Anspruchsberechtigten gemäss Bst. a. Der Gemeinderat legt den
-Kreis der Personengruppen fest.
+
 d)
-Für das Ausstellen der Anwohnerparkkarte wird eine Bearbeitungsgebühr von CHF 40 erhoben.
 e)
-Die Anwohnerparkkarte wird für eine 5-jährige Gültigkeitsdauer ausgestellt.
-1
 
 § 7.
 
+RiE 725.100
+
+in der Gemeinde Riehen ansässige Betriebe für jeden auf ihren Namen und die entsprechende Riehener Adresse eingelösten leichten Motorwagen;
+weitere Personengruppen, welche von der Parkraumbewirtschaftung in gleichem Mass betroffen sind wie die Anspruchsberechtigten gemäss Bst. a. Der Gemeinderat legt den Kreis
+der Personengruppen fest.
+Für das Ausstellen der Anwohnerparkkarte wird eine Bearbeitungsgebühr von CHF 40 erhoben.
+Die Anwohnerparkkarte wird für eine 5-jährige Gültigkeitsdauer ausgestellt.
 Parkkarten für Angestellte
 
 In Riehen ansässige Arbeitgeberinnen und Arbeitgeber können für
@@ -184,22 +187,21 @@ Sie sind gut sichtbar hinter der Frontscheibe anzubringen.
 
 Ausgabe der Anwohner- und Angestelltenparkkarten
 
-Die Anwohner- und Angestelltenparkkarten werden von der Gemeindeverwaltung ausgestellt, sofern die Voraussetzungen gemäss
+Die Anwohner- und Angestelltenparkkarten werden von der
+Gemeindeverwaltung ausgestellt, sofern die Voraussetzungen gemäss
 §§ 6 oder 7 dieser Ordnung erfüllt sind. Die Anspruchsberechtigung
 ist von der Antragstellerin oder dem Antragsteller mit geeigneten
 Mitteln nachzuweisen.
+2
+Parkkarten, welche nicht mehr gebraucht werden oder für deren Besitz die Voraussetzungen nicht mehr erfüllt sind, sind der Ausgabestelle zurückzugeben.
 1
 
 3
 
 RiE 725.100
+§ 11.
 
 Riehen: Einwohnergemeinde
-
-Parkkarten, welche nicht mehr gebraucht werden oder für deren Besitz die Voraussetzungen nicht mehr erfüllt sind, sind der Ausgabestelle zurückzugeben.
-2
-
-§ 11.
 
 Verweigerung der Parkierungsbewilligung und Entzug
 
@@ -215,8 +217,7 @@ werden.
 
 Änderung der Voraussetzungen
 
-Änderungen der auf der Anwohner- oder Angestelltenparkkarte
-vermerkten Tatsachen sind innert 14 Tagen der Ausgabestelle zu melden.
+Änderungen der auf der Anwohner- oder Angestelltenparkkarte vermerkten Tatsachen sind innert 14 Tagen der Ausgabestelle zu melden.
 1
 
 C. Parkieren in der Zone «Parkieren gegen Gebühr»
@@ -231,16 +232,15 @@ Die Bemessung der Benützungsgebühr in den Zonen «Parkieren gegen Gebühr» ri
 Für das längerdauernde Parkieren werden Parkgebühren in zwei
 Tarifstufen erhoben: 6)
 a)
-Gebiet A: hoher Parkierdruck
-CHF 1.50 pro halbe Stunde
+Gebiet A: hoher Parkierdruck CHF 1.00 für jede weitere halbe Stunde
 b)
 Gebiet B: niedriger Parkierdruck
-CHF 1.50 pro Stunde
+CHF 0.50 ab der zweiten
+halben Stunde
 3
 Der Gemeinderat kann dabei eine gewisse Zeiteinheit des Parkierens von der Gebührenpflicht ausnehmen.
 4
-Parkkarten befreien nicht vom Entrichten der Parkinggebühren.
-Vorbehalten bleiben Ausnahmeregelungen gemäss kantonalen Bestimmungen.
+Parkkarten befreien nicht vom Entrichten der Parkinggebühren. Vorbehalten bleiben Ausnahmeregelungen gemäss kantonalen Bestimmungen.
 1
 
 D. Parkieren in der weissen Zone
@@ -249,17 +249,20 @@ D. Parkieren in der weissen Zone
 Parkflächen mit zeitlicher Beschränkung
 
 Der Einwohnerrat legt für bestimmte Gebiete in der weissen Zone
-Parkflächen fest, auf welchen das Parkieren gebührenfrei, aber zeitlich nur beschränkt zugelassen ist. 7)
+Parkflächen fest, auf welchen das Parkieren gebührenfrei, aber zeitlich
+nur beschränkt zugelassen ist. 7)
 2
 Die entsprechenden Parkplätze werden speziell signalisiert.
 1
 
+§ 13 Abs. 2bis (eingefügt durch ERB vom 29. 5. 2013) in der Fassung des ERB
+vom 29. 4. 2014 (wirksam seit 9. 6. 2014).
+7)
+§ 14 Abs. 1 in der Fassung des ERB vom 29. 5. 2013 (wirksam seit 18. 11.
+2013).
 6)
 
 4
-
-§ 13 Abs. 2bis eingefügt durch ERB vom 29. 5. 2013 (wirksam seit 18. 11.
-2013).
 
 Parkraumbewirtschaftung: Ordnung
 
@@ -289,10 +292,8 @@ Diese Ordnung wird publiziert. Sie unterliegt dem Referendum. Der
 Gemeinderat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt
 der Wirksamkeit. 8)
 
-§ 14 Abs. 1 in der Fassung des ERB vom 29. 5. 2013 (wirksam seit 18. 11.
-2013).
 8)
+
 Wirksam seit 18. 11. 2013.
-7)
 
 5
