@@ -4,8 +4,8 @@ sr: "0.946.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/19"
 title: "Convention régionale du 15 juin 2011 sur les règles d'origine préférentielles paneuroméditerranéennes (avec annexes)"
 lang: "fr"
-version: "2014-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/19/20140311/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-19-20140311-fr-pdf-a.pdf"
+version: "2014-06-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/19/20140610/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-19-20140610-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conclue à Bruxelles le 15 juin 2011
 Instrument d’acceptation déposé par la Suisse le 28 novembre 2011
 Entrée en vigueur pour la Suisse le 1er janvier 2012
 
-(Etat le 11 mars 2014)
+(Etat le 10 juin 2014)
 
 L’Union européenne,
 l’Islande,
@@ -98,15 +98,14 @@ Dispositions générales
 Art. 1
 1. La présente Convention arrête les dispositions concernant l’origine des marchandises échangées dans le cadre des accords de libre-échange pertinents conclus entre
 les Parties contractantes.
-
+2. La notion de «produits originaires» et les méthodes de coopération administrative
+correspondantes sont définies dans les appendices de la présente Convention.
 2
 
 Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
 
-2. La notion de «produits originaires» et les méthodes de coopération administrative
-correspondantes sont définies dans les appendices de la présente Convention.
 L’appendice I expose les règles générales relatives à la définition de la notion de
 «produits originaires» et les méthodes de coopération administrative.
 L’appendice II établit les dispositions particulières applicables entre certaines Parties
@@ -114,19 +113,19 @@ contractantes par dérogation aux dispositions visées à l’appendice I.
 3. Sont Parties contractantes à la présente Convention:
 –
 
-l’Union européenne,
+l’Union européenne;
 
 –
 
-les Etats de l’AELE énumérés dans le préambule,
+les Etats de l’AELE énumérés dans le préambule;
 
 –
 
-le Royaume du Danemark en ce qui concerne les Îles Féroé,
+le Royaume du Danemark en ce qui concerne les Îles Féroé;
 
 –
 
-les participants au processus de Barcelone énumérés dans le préambule,
+les participants au processus de Barcelone énumérés dans le préambule;
 
 –
 
@@ -159,6 +158,8 @@ représentées.
 Toute Partie contractante peut demander la convocation d’une réunion.
 4. Le comité mixte établit son règlement intérieur, qui contient, entre autres dispositions, les modalités de convocation des réunions, de désignation de son président et
 de définition du mandat de ce dernier.
+5. Le comité mixte peut décider d’instituer tout sous-comité ou groupe de travail
+susceptible de l’assister dans l’exercice de ses fonctions.
 
 3
 
@@ -166,8 +167,6 @@ de définition du mandat de ce dernier.
 
 Commerce extérieur
 
-5. Le comité mixte peut décider d’instituer tout sous-comité ou groupe de travail
-susceptible de l’assister dans l’exercice de ses fonctions.
 Art. 4
 1. Le comité mixte est responsable de la gestion et de la bonne mise en œuvre de la
 présente Convention. A cette fin, les Parties contractantes l’informent régulièrement
@@ -212,17 +211,16 @@ contractantes un accord de libre-échange en vigueur qui prévoie des règles d�
 préférentielles.
 2. Une partie tierce introduit, par écrit, une demande d’adhésion auprès du dépositaire.
 3. Le dépositaire soumet la demande à l’appréciation du comité mixte.
-
+4. La décision du comité mixte invitant une tierce partie à adhérer à la présente
+Convention est transmise au dépositaire, qui la communique dans un délai de deux
+mois à la partie tierce requérante avec un texte de la convention en vigueur à cette
+date. Une seule Partie contractante ne peut pas s’opposer à cette décision.
 4
 
 Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
 
-4. La décision du comité mixte invitant une tierce partie à adhérer à la présente
-Convention est transmise au dépositaire, qui la communique dans un délai de deux
-mois à la partie tierce requérante avec un texte de la convention en vigueur à cette
-date. Une seule Partie contractante ne peut pas s’opposer à cette décision.
 5. Une partie tierce invitée à devenir Partie contractante à la présente Convention
 dépose, à cet effet, un instrument d’adhésion auprès du dépositaire. Ledit instrument
 est accompagné d’une traduction de la convention dans la ou les langues officielles
@@ -290,7 +288,7 @@ Règles d’origine préférentielles paneuroméditerranéennes. Conv. régional
 
 0.946.31
 
-Champ d’application le 20 janvier 20142
+Champ d’application le 10 juin 20142
 Etats parties
 
 Ratification
@@ -298,6 +296,7 @@ Ratification
 Albanie
 Croatie
 Danemark-Iles Féroé
+Egypte
 Islande
 Jordanie
 Liechtenstein
@@ -312,6 +311,7 @@ Union européenne
 5 mars
 20 janvier
 9 septembre
+23 avril
 12 mars
 16 août
 28 novembre
@@ -328,6 +328,7 @@ Entrée en vigueur
 2012
 2012
 2013
+2014
 2012
 2013
 2011
@@ -342,6 +343,7 @@ Entrée en vigueur
 1er mai
 1er mars
 1er novembre
+1er juin
 1er mai
 1er octobre
 1er janvier
@@ -356,6 +358,7 @@ Entrée en vigueur
 2012
 2012
 2013
+2014
 2012
 2013
 2012
@@ -372,13 +375,12 @@ Entrée en vigueur
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Union européen:
-www.consilium.europa.eu/App/accords/Default.aspx?command=details&id=297&lang=E
-N&aid=2010035&doclang=EN ou obtenus à la Direction du droit international public
-(DDIP), Section des traités internationaux, 3003 Berne.
+www.consilium.europa.eu/agreements ou obtenus à la Direction du droit international
+public (DDIP), Section des traités internationaux, 3003 Berne.
 
 2
 
-RO 2012 117 3927, 2014 401.
+RO 2012 117 3927, 2014 401 2165.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -456,6 +458,7 @@ déclaration d’origine EUR-MED
 Exportateur agréé
 Validité de la preuve de l’origine
 Production de la preuve de l’origine
+Importation par envois échelonnés
 
 Art. 17
 Art. 18
@@ -465,24 +468,22 @@ Art. 21
 Art. 22
 Art. 23
 Art. 24
+Art. 25
 8
 
 Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
-Art. 25
+0.946.31
+
 Art. 26
 Art. 27
 Art. 28
-
-0.946.31
-
 Art. 29
 Art. 30
 
-Importation par envois échelonnés
 Exemptions de la preuve de l’origine
 Documents probants
-Conservation des preuves de l’origine, de la déclaration du fournisseur et des documents probants
+Conservation des preuves de l’origine et des documents probants
 Discordances et erreurs formelles
 Montants exprimés en euros
 
@@ -661,7 +662,7 @@ une autre Partie contractante s’ils y sont obtenus par incorporation de matiè
 6
 
 FF 1992 IV 541
-Dut fait de l’existence d’une union douanière entre le Liechtenstein et la Suisse, les
+Du fait de l’existence d’une union douanière entre le Liechtenstein et la Suisse, les
 produits originaires du Liechtenstein sont considérés comme originaires de Suisse.
 
 11
@@ -2418,12 +2419,13 @@ chap. 4 utilisées doivent être entièrement obtenues
 ou
 
 Fabrication dans laquelle:
-– toutes les matières du chap. 4 utilisées doivent être
-entièrement obtenues,
+– toutes les matières du chap. 4 utilisées doivent
+être entièrement obtenues,
 – tous les jus de fruits (à l’exclusion des jus
 d’ananas, de limes, de limettes ou de pamplemousse) du no 2009 utilisés doivent être déjà originaires, et
-– la valeur de toutes les matières du chap. 17 utilisées ne doit pas excéder 30 % du prix départ usine
-du produit
+– la valeur de toutes les matières du chap. 17
+utilisées ne doit pas excéder 30 % du prix départ
+usine du produit
 
 (4)
 
@@ -2461,10 +2463,10 @@ similaires, les fleurs coupées et les feuillages
 pour ornement)
 
 Fabrication dans laquelle:
-– toutes les matières du chap. 6 utilisées doivent être
-entièrement obtenues, et
-– la valeur de toutes les matières utilisées ne doit pas
-excéder 50 % du prix départ usine du produit
+– toutes les matières du chap. 6 utilisées doivent
+être entièrement obtenues, et
+– la valeur de toutes les matières utilisées ne doit
+pas excéder 50 % du prix départ usine du produit
 
 Chapitre 7
 
@@ -2481,8 +2483,9 @@ melons
 Fabrication dans laquelle:
 – tous les fruits utilisés doivent être entièrement
 obtenus, et
-– la valeur de toutes les matières du chap. 17 utilisées ne doit pas excéder 30 % du prix départ usine
-du produit
+– la valeur de toutes les matières du chap. 17
+utilisées ne doit pas excéder 30 % du prix départ
+usine du produit
 
 ex Chapitre 9
 
@@ -2695,7 +2698,8 @@ Huiles végétales et leurs fractions:
 (de coprah), de palmiste ou de babassu, de
 tung (d’abrasin), d’oléococca et d’oïticica,
 cire de myrica, cire du Japon, fractions de
-l’huile de jojoba et huiles destinées à des usages techniques ou industriels autres que la
+l’huile de jojoba et huiles destinées à des
+usages techniques ou industriels autres que la
 fabrication de produits pour l’alimentation
 humaine
 – fractions solides, à l’exclusion de celles de
@@ -2718,8 +2722,8 @@ Fabrication à partir des autres matières des nos 1507 à
 1515
 Fabrication dans laquelle toutes les matières végétales utilisées doivent être entièrement obtenues
 Fabrication dans laquelle:
-– toutes les matières du chap. 2 utilisées doivent être
-entièrement obtenues, et
+– toutes les matières du chap. 2 utilisées doivent
+être entièrement obtenues, et
 – toutes les matières végétales utilisées doivent
 être entièrement obtenues. Toutefois, des matières
 des nos 1507, 1508, 1511 et 1513 peuvent être utilisées
@@ -2764,7 +2768,8 @@ aquatiques
 
 Fabrication:
 – à partir des animaux du chap. 1, et/ou
-– dans laquelle toutes les matières du chap. 3 utilisées doivent être entièrement obtenues
+– dans laquelle toutes les matières du chap. 3
+utilisées doivent être entièrement obtenues
 
 ex Chapitre 17 Sucres et sucreries; à l’exclusion des:
 ex 1701
@@ -2797,9 +2802,6 @@ Fabrication dans laquelle la valeur de toutes les
 d’aromatisants ou de colorants
 matières du chap. 17 utilisées ne doit pas excéder
 30 % du prix départ usine du produit
-– autres
-Fabrication dans laquelle toutes les matières utilisées
-doivent être déjà originaires
 
 (4)
 
@@ -2819,8 +2821,14 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 (3)
 
+ou
+
+– autres
+
 ex 1703
 
+Fabrication dans laquelle toutes les matières utilisées
+doivent être déjà originaires
 Mélasses résultant de l’extraction ou du raffinage Fabrication dans laquelle la valeur de toutes les
 du sucre, additionnées d’aromatisants ou de
 matières du chap. 17 utilisées ne doit pas excéder
@@ -2833,22 +2841,44 @@ Sucreries sans cacao (y compris le chocolat
 blanc)
 
 Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
 – dans laquelle la valeur de toutes les matières du
-chap. 17 utilisées ne doit pas excéder 30 % du prix
-départ usine du produit
+chap. 17 utilisées ne doit pas excéder 30 % du
+prix départ usine du produit
 
 Chapitre 18
 
 Cacao et ses préparations
 
 Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
 – dans laquelle la valeur de toutes les matières du
-chap. 17 utilisées ne doit pas excéder 30 % du prix
-départ usine du produit
+chap. 17 utilisées ne doit pas excéder 30 % du
+prix départ usine du produit
+
+49
+
+(4)
+
+0.946.31
+
+Commerce extérieur
+
+Position SH
+
+Désignation du produit
+
+Ouvraison ou transformation appliquée à des matières non originaires conférant le caractère de produit originaire
+
+(1)
+
+(2)
+
+(3)
 
 1901
 
@@ -2865,81 +2895,27 @@ entièrement dégraissée, non dénommées ni
 comprises ailleurs:
 – extraits de malt
 Fabrication à partir des céréales du chap. 10
-
-49
-
-ou
-
-(4)
-
-0.946.31
-
-Commerce extérieur
-
-Position SH
-
-Désignation du produit
-
-Ouvraison ou transformation appliquée à des matières non originaires conférant le caractère de produit originaire
-
-(1)
-
-(2)
-
-(3)
-
 – autres
-
 Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
 – dans laquelle la valeur de toutes les matières du
-chap. 17 utilisées ne doit pas excéder 30 % du prix
-départ usine du produit
-
-1902
-
-1903
-1904
-
-50
-
+chap. 17 utilisées ne doit pas excéder 30 % du
+prix départ usine du produit
 Pâtes alimentaires, même cuites ou farcies (de
 viande ou d’autres substances) ou bien autrement
 préparées, telles que spaghetti, macaroni, nouilles, lasagnes, gnocchi, ravioli, cannelloni; couscous, même préparé:
-– contenant en poids 20 % ou moins de viandes,
-d’abats, de poissons, de crustacés ou de mollusques
-– contenant en poids plus de 20 % de viandes,
-d’abats, de poissons, de crustacés ou de mollusques
+Fabrication dans laquelle toutes les céréales et leurs
+– contenant en poids 20 % ou moins de viandes, d’abats, de poissons, de crustacés ou de dérivés utilisés (à l’exclusion du blé dur et de ses
+dérivés) doivent être entièrement obtenus
+mollusques
+
+1902
+
+50
 
 ou
-
-Fabrication dans laquelle toutes les céréales et leurs
-dérivés utilisés (à l’exclusion du blé dur et de ses
-dérivés) doivent être entièrement obtenus
-Fabrication dans laquelle:
-– toutes les céréales et leurs dérivés utilisés (à
-l’exclusion du blé dur et de ses dérivés) sont entièrement obtenus, et
-– toutes les matières des chap. 2 et 3 utilisées
-doivent être entièrement obtenues
-Tapioca et succédanés préparés à partir de
-Fabrication à partir de matières de toute position, à
-fécules sous forme de flocons, grumeaux,
-l’exclusion de la fécule de pommes de terre du
-grains perlés, criblures ou formes similaires
-no 1108
-Produits à base de céréales obtenus par soufflage Fabrication:
-ou grillage (corn flakes, par exemple); céréales
-– à partir de matières de toute position, à l’exclusion
-(autres que le maïs) en grains ou sous forme de
-des matières du no 1806,
-flocons ou d’autres grains travaillés (à
-– dans laquelle toutes les céréales et la farine (à
-l’exclusion de la farine, du gruau et de la semoul’exclusion du blé dur et du maïs de la variété Zea
-le), précuites ou autrement préparées, non
-indurata, et leurs dérivés) utilisées doivent être
-dénommées ni comprises ailleurs
-entièrement obtenues, et
 
 (4)
 
@@ -2959,9 +2935,44 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 (3)
 
+ou
+
+– contenant en poids plus de 20 % de viandes,
+d’abats, de poissons, de crustacés ou de mollusques
+
+1903
+1904
+
 1905
 
-Produits de la boulangerie, de la pâtisserie ou de
+Fabrication dans laquelle:
+– toutes les céréales et leurs dérivés utilisés (à
+l’exclusion du blé dur et de ses dérivés) sont entièrement obtenus, et
+– toutes les matières des chap. 2 et 3 utilisées
+doivent être entièrement obtenues
+Fabrication à partir de matières de toute position, à
+Tapioca et succédanés préparés à partir de
+l’exclusion de la fécule de pommes de terre du
+fécules sous forme de flocons, grumeaux,
+grains perlés, criblures ou formes similaires
+no 1108
+Produits à base de céréales obtenus par soufflage Fabrication:
+ou grillage (corn flakes, par exemple); céréales
+– à partir de matières de toute position, à
+(autres que le maïs) en grains ou sous forme de
+l’exclusion des matières du no 1806,
+– dans laquelle toutes les céréales et la farine (à
+flocons ou d’autres grains travaillés (à
+l’exclusion du blé dur et du maïs de la variété Zea
+l’exclusion de la farine, du gruau et de la semouindurata, et leurs dérivés) utilisées doivent être
+le), précuites ou autrement préparées, non
+entièrement obtenues, et
+dénommées ni comprises ailleurs
+– dans laquelle la valeur de toutes les matières du
+chap. 17 utilisées ne doit pas excéder 30 % du
+prix départ usine du produit
+Produits de la boulangerie, de la pâtisserie ou de Fabrication à partir de matières de toute position,
+à l’exclusion des matières du chap. 11
 la biscuiterie, même additionnés de cacao;
 hosties, cachets vides des types utilisés pour
 médicaments, pains à cacheter, pâtes séchées de
@@ -2970,51 +2981,11 @@ produits similaires
 
 ex Chapitre 20 Préparations de légumes, de fruits ou d’autres
 parties de plantes; à l’exclusion des:
-ex 2001
-Ignames, patates douces et parties comestibles
-similaires de plantes d’une teneur en poids
-d’amidon ou de fécule égale ou supérieure à 5 %,
-préparées ou conservées au vinaigre ou à l’acide
-acétique
-ex 2004 et
-Pommes de terre, sous forme de farines, semouex 2005
-les ou flocons, préparées ou conservées autrement qu’au vinaigre ou à l’acide acétique
-2006
-Légumes, fruits, écorces de fruits et autres
-parties de plantes, confits au sucre (égouttés,
-glacés ou cristallisés)
-2007
-Confitures, gelées, marmelades, purées et pâtes
-de fruits, obtenues par cuisson, avec ou sans
-addition de sucre ou d’autres édulcorants
 
 51
 
-ou
-
-– dans laquelle la valeur de toutes les matières du
-chap. 17 utilisées ne doit pas excéder 30 % du prix
-départ usine du produit
-Fabrication à partir de matières de toute position,
-à l’exclusion des matières du chap. 11
-
 Fabrication dans laquelle les fruits et les légumes
 utilisés doivent être entièrement obtenus
-Fabrication à partir de matières de toute position, à
-l’exclusion des matières de la même position que le
-produit
-Fabrication à partir de matières de toute position, à
-l’exclusion des matières de la même position que le
-produit.
-Fabrication dans laquelle la valeur de toutes les
-matières du chap. 17 utilisées ne doit pas excéder
-30 % du prix départ usine du produit
-Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
-– dans laquelle la valeur de toutes les matières du
-chap. 17 utilisées ne doit pas excéder 30 % du prix
-départ usine du produit
 
 (4)
 
@@ -3034,11 +3005,54 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 (3)
 
+ex 2001
+
+Ignames, patates douces et parties comestibles
+similaires de plantes d’une teneur en poids
+d’amidon ou de fécule égale ou supérieure à 5 %,
+préparées ou conservées au vinaigre ou à l’acide
+acétique
+Pommes de terre, sous forme de farines, semoules ou flocons, préparées ou conservées autrement qu’au vinaigre ou à l’acide acétique
+Légumes, fruits, écorces de fruits et autres
+parties de plantes, confits au sucre (égouttés,
+glacés ou cristallisés)
+Confitures, gelées, marmelades, purées et pâtes
+de fruits, obtenues par cuisson, avec ou sans
+addition de sucre ou d’autres édulcorants
+
+Fabrication à partir de matières de toute position, à
+l’exclusion des matières de la même position que le
+produit
+
+ex 2004 et
+ex 2005
+2006
+2007
+
 ex 2008
 
 – Fruits à coques, sans addition de sucre ou
 d’alcool
+– Beurre d’arachide; mélanges à base de
+céréales; cœurs de palmier; maïs
 
+52
+
+ou
+
+Fabrication à partir de matières de toute position, à
+l’exclusion des matières de la même position que le
+produit.
+Fabrication dans laquelle la valeur de toutes les
+matières du chap. 17 utilisées ne doit pas excéder
+30 % du prix départ usine du produit
+Fabrication:
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
+– dans laquelle la valeur de toutes les matières du
+chap. 17 utilisées ne doit pas excéder 30 % du
+prix départ usine du produit
 Fabrication dans laquelle la valeur de tous les fruits à
 coques et les graines oléagineuses originaires des
 nos 0801, 0802 et 1202 à 1207 utilisés doit excéder
@@ -3046,55 +3060,6 @@ nos 0801, 0802 et 1202 à 1207 utilisés doit excéder
 Fabrication à partir de matières de toute position, à
 l’exclusion des matières de la même position que
 le produit
-Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
-– dans laquelle la valeur de toutes les matières du
-chap. 17 utilisées ne doit pas excéder 30 % du prix
-départ usine du produit
-Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
-– dans laquelle la valeur de toutes les matières du
-chap. 17 utilisées ne doit pas excéder 30 % du prix
-départ usine du produit
-
-– Beurre d’arachide; mélanges à base de céréales; cœurs de palmier; maïs
-– Autres, à l’exclusion des fruits (y compris les
-fruits à coques), cuits autrement qu’à l’eau ou
-à la vapeur, sans addition de sucre, congelés
-
-2009
-
-Jus de fruits (y compris les moûts de raisins) ou
-de légumes, non fermentés, sans addition
-d’alcool, avec ou sans addition de sucre ou
-d’autres édulcorants
-
-ex Chapitre 21 Préparations alimentaires diverses; à l’exclusion
-des:
-2101
-
-2103
-
-52
-
-ou
-
-Fabrication à partir de matières de toute position, à
-l’exclusion des matières de la même position que
-le produit
-Extraits, essences et concentrés de café, de thé ou Fabrication:
-de maté et préparations à base de ces produits ou – à partir de matières de toute position, à l’exclusion
-à base de café, thé ou maté; chicorée torréfiée et
-des matières de la même position que le produit, et
-autres succédanés torréfiés du café et leurs
-– dans laquelle toute la chicorée utilisée doit être
-extraits, essences et concentrés
-entièrement obtenue
-Préparations pour sauces et sauces préparées;
-condiments et assaisonnements composés; farine
-de moutarde et moutarde préparée:
 
 (4)
 
@@ -3114,22 +3079,74 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 (3)
 
-– Préparations pour sauces et sauces préparées;
-condiments et assaisonnements composés
+2009
+
+– Autres, à l’exclusion des fruits (y compris les Fabrication:
+fruits à coques), cuits autrement qu’à l’eau ou – à partir de matières de toute position, à
+à la vapeur, sans addition de sucre, congelés
+l’exclusion des matières de la même position que
+le produit, et
+– dans laquelle la valeur de toutes les matières du
+chap. 17 utilisées ne doit pas excéder 30 % du
+prix départ usine du produit
+Jus de fruits (y compris les moûts de raisins) ou Fabrication:
+de légumes, non fermentés, sans addition
+– à partir de matières de toute position, à
+d’alcool, avec ou sans addition de sucre ou
+l’exclusion des matières de la même position que
+d’autres édulcorants
+le produit, et
+– dans laquelle la valeur de toutes les matières du
+chap. 17 utilisées ne doit pas excéder 30 % du
+prix départ usine du produit
+
+ex Chapitre 21 Préparations alimentaires diverses; à l’exclusion
+des:
+2101
+
+2103
+
+53
+
+ou
 
 Fabrication à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit
+Extraits, essences et concentrés de café, de thé ou Fabrication:
+de maté et préparations à base de ces produits ou – à partir de matières de toute position, à
+à base de café, thé ou maté; chicorée torréfiée et
+l’exclusion des matières de la même position que
+autres succédanés torréfiés du café et leurs
+le produit, et
+extraits, essences et concentrés
+– dans laquelle toute la chicorée utilisée doit être
+entièrement obtenue
+Préparations pour sauces et sauces préparées;
+condiments et assaisonnements composés; farine
+de moutarde et moutarde préparée:
+– Préparations pour sauces et sauces préparées; Fabrication à partir de matières de toute position, à
+condiments et assaisonnements composés
 l’exclusion des matières de la même position que le
 produit. Toutefois, la farine de moutarde ou la moutarde préparée peuvent être utilisées
-Fabrication à partir de matières de toute position
-Fabrication à partir de matières de toute position, à
-l’exclusion des légumes préparés ou conservés des
-nos 2002 à 2005
-Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
-– dans laquelle la valeur de toutes les matières du
-chap. 17 utilisées ne doit pas excéder 30 % du prix
-départ usine du produit
+
+(4)
+
+0.946.31
+
+Commerce extérieur
+
+Position SH
+
+Désignation du produit
+
+Ouvraison ou transformation appliquée à des matières non originaires conférant le caractère de produit originaire
+
+(1)
+
+(2)
+
+(3)
 
 ex 2104
 
@@ -3142,31 +3159,46 @@ soupes, potages ou bouillons préparés
 Préparations alimentaires non dénommées ni
 comprises ailleurs
 
+Fabrication à partir de matières de toute position
+Fabrication à partir de matières de toute position, à
+l’exclusion des légumes préparés ou conservés des
+nos 2002 à 2005
+Fabrication:
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
+– dans laquelle la valeur de toutes les matières du
+chap. 17 utilisées ne doit pas excéder 30 % du
+prix départ usine du produit
+
 ex Chapitre 22 Boissons, liquides alcooliques et vinaigres; à
 l’exclusion des:
 
 2202
 
-53
+54
 
 ou
 
 Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
 – dans laquelle tout le raisin ou toutes les matières
 dérivées du raisin utilisés doivent être entièrement obtenus
 Eaux, y compris les eaux minérales et les eaux
 Fabrication:
 gazéifiées, additionnées de sucre ou d’autres
-– à partir de matières de toute position, à l’exclusion
+– à partir de matières de toute position, à
 édulcorants ou aromatisées, et autres boissons
-des matières de la même position que le produit,
-non alcooliques, à l’exclusion des jus de fruits ou – dans laquelle la valeur de toutes les matières du
+l’exclusion des matières de la même position que
+non alcooliques, à l’exclusion des jus de fruits ou
+le produit,
 o
 de légumes du n 2009
-chap. 17 utilisées ne doit pas excéder 30 % du prix
-départ usine du produit, et
+– dans laquelle la valeur de toutes les matières du
+chap. 17 utilisées ne doit pas excéder 30 % du
+prix départ usine du produit, et
 – dans laquelle tous les jus de fruits utilisés (à
 l’exclusion des jus d’ananas, de limes, de limettes
 ou de pamplemousse) doivent être déjà originaires
@@ -3175,7 +3207,7 @@ ou de pamplemousse) doivent être déjà originaires
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -3197,17 +3229,17 @@ Alcool éthylique non dénaturé d’un titre alcoométrique volumique de 80 % v
 2208
 
 Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières des nos 2207 ou 2208, et
+– à partir de matières de toute position, à
+l’exclusion des matières des nos 2207 ou 2208, et
 – dans laquelle tout le raisin ou toutes les matières
 dérivées du raisin utilisés doivent être entièrement
 obtenus ou dans laquelle, si toutes les autres matières utilisées sont déjà originaires, de l’arak peut
 être utilisé dans une proportion n’excédant
 pas 5 % en volume
 Alcool éthylique non dénaturé, d’un titre alcoo- Fabrication:
-métrique volumique de moins de 80 % vol; eaux- – à partir de matières de toute position, à l’exclusion
+métrique volumique de moins de 80 % vol; eaux- – à partir de matières de toute position, à
 de-vie, liqueurs et autres boissons spiritueuses
-des matières des nos 2207 ou 2208, et
+l’exclusion des matières des nos 2207 ou 2208, et
 – dans laquelle tout le raisin ou toutes les matières
 dérivées du raisin utilisés doivent être entièrement
 obtenus ou dans laquelle, si toutes les autres matières utilisées sont déjà originaires, de l’arak peut
@@ -3226,7 +3258,7 @@ Résidus de l’amidonnerie du maïs (à l’exclusion
 des eaux de trempe concentrées), d’une teneur
 en protéines, calculée sur la matière sèche, supérieure à 40 % en poids
 
-54
+55
 
 ou
 
@@ -3242,7 +3274,7 @@ entièrement obtenu
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -3272,10 +3304,10 @@ doivent être entièrement obtenues
 ou
 
 Fabrication dans laquelle:
-– toutes les céréales, le sucre, les mélasses, la viande
-ou le lait utilisés doivent être déjà originaires, et
-– toutes les matières du chap. 3 utilisées doivent être
-entièrement obtenues
+– toutes les céréales, le sucre, les mélasses, la
+viande ou le lait utilisés doivent être déjà originaires, et
+– toutes les matières du chap. 3 utilisées doivent
+être entièrement obtenues
 
 ex Chapitre 24 Tabacs et succédanés de tabac fabriqués; à
 l’exclusion des:
@@ -3299,7 +3331,7 @@ ciments; à l’exclusion des:
 ex 2504
 ex 2515
 
-55
+56
 
 Graphite naturel cristallin, enrichi de carbone,
 purifié et broyé
@@ -3320,7 +3352,7 @@ si déjà sciées) d’une épaisseur excédant 25 cm
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -3373,7 +3405,7 @@ ex 2519
 ex Chapitre 27 Combustibles minéraux, huiles minérales et
 produits de leur distillation; matières bitumineuses; cires minérales; à l’exclusion des:
 
-56
+57
 
 ou
 
@@ -3400,7 +3432,7 @@ le produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -3465,7 +3497,7 @@ de la même position que le produit peuvent être
 utilisées, à condition que leur valeur totale n’excède
 pas 50 % du prix départ usine du produit
 
-57
+58
 
 ou
 
@@ -3473,7 +3505,7 @@ ou
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -3528,7 +3560,7 @@ de la même position que le produit peuvent être
 utilisées, à condition que leur valeur totale n’excède
 pas 50 % du prix départ usine du produit
 
-58
+59
 
 ou
 
@@ -3536,7 +3568,7 @@ ou
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -3585,7 +3617,7 @@ ex 2840
 
 Perborate de sodium
 
-59
+60
 
 ou
 
@@ -3625,7 +3657,7 @@ produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -3649,19 +3681,22 @@ Fabrication à partir de matières de toute position.
 Toutefois, la valeur de toutes les matières du no 2909
 utilisées ne doit pas excéder 20 % du prix départ
 usine du produit
-Fabrication à partir de matières de toute position.
-Toutefois, la valeur de toutes les matières des
+– Composés de mercure d’acides nucléiques et Fabrication à partir de matières de toute position.
+leurs sels, de constitution chimique définie ou Toutefois, la valeur de toutes les matières des
+non; autres composés hétérocycliques
 nos 2852, 2932, 2933 et 2934 utilisées ne doit pas
 excéder 20 % du prix départ usine du produit
 
-Fabrication dans laquelle la valeur de
-toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du
-produit
-Fabrication dans laquelle la valeur de
-toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du
-produit
+ex Chapitre 29 Produits chimiques organiques; à l’exclusion
+des:
+
+ex 2901
+
+61
+
+ou
+
+Hydrocarbures acycliques utilisés comme carburants ou comme combustibles
 
 Fabrication à partir de matières de toute position, à
 l’exclusion des matières de la même position que le
@@ -3678,30 +3713,24 @@ de la même position que le produit peuvent être
 utilisées, à condition que leur valeur totale n’excède
 pas 50 % du prix départ usine du produit
 
+(4)
+
+Fabrication dans laquelle la valeur de
+toutes les matières utilisées ne doit pas
+excéder 40 % du prix départ usine du
+produit
+Fabrication dans laquelle la valeur de
+toutes les matières utilisées ne doit pas
+excéder 40 % du prix départ usine du
+produit
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
 excéder 40 % du prix départ usine du
 produit
 
-– Composés de mercure d’acides nucléiques et
-leurs sels, de constitution chimique définie ou
-non; autres composés hétérocycliques
-ex Chapitre 29 Produits chimiques organiques; à l’exclusion
-des:
-
-ex 2901
-
-60
-
-Hydrocarbures acycliques utilisés comme carburants ou comme combustibles
-
-ou
-
-(4)
-
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -3766,7 +3795,7 @@ leurs dérivés halogénés, sulfonés, nitrés ou
 nitrosés
 2933
 
-61
+62
 
 Composés hétérocycliques à hétéroatome(s)
 d’azote exclusivement
@@ -3803,7 +3832,7 @@ produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -3839,7 +3868,7 @@ ex Chapitre 30 Produits pharmaceutiques; à l’exclusion des:
 
 3002
 
-62
+63
 
 Sang humain; sang animal préparé en vue
 d’usages thérapeutiques, prophylactiques ou de
@@ -3880,7 +3909,7 @@ produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -3896,9 +3925,21 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 – sang humain
 
+– sang animal préparé en vue d’usages thérapeutiques ou prophylactiques
+
+– constituants du sang à l’exclusion des antisérums, de l’hémoglobine, des globulines du sang et des sérum-globulines
+– hémoglobine, globulines du sang et
+du sérum-globulines
+
+– autres
+
 3003 et 3004
 
-63
+64
+
+Médicaments (à l’exclusion des produits des
+nos 3002, 3005 ou 3006):
+– obtenus à partir d’amicacin du no 2941
 
 ou
 
@@ -3907,35 +3948,26 @@ compris à partir des autres matières du no 3002.
 Toutefois, les matières visées ci-contre peuvent être
 utilisées, à condition que leur valeur totale n’excède
 pas 20 % du prix départ usine du produit
-– sang animal préparé en vue d’usages théra- Fabrication à partir de matières de toute position, y
-peutiques ou prophylactiques
-compris à partir des autres matières du no 3002.
-Toutefois, les matières visées ci-contre peuvent être
-utilisées, à condition que leur valeur totale n’excède
-pas 20 % du prix départ usine du produit
-– constituants du sang à l’exclusion des anti- Fabrication à partir de matières de toute position, y
-sérums, de l’hémoglobine, des globulines
-compris à partir des autres matières du no 3002.
-Toutefois, les matières visées ci-contre peuvent être
-du sang et des sérum-globulines
-utilisées, à condition que leur valeur totale n’excède
-pas 20 % du prix départ usine du produit
-– hémoglobine, globulines du sang et
-Fabrication à partir de matières de toute position, y
-du sérum-globulines
-compris à partir des autres matières du no 3002.
-Toutefois, les matières visées ci-contre peuvent être
-utilisées, à condition que leur valeur totale n’excède
-pas 20 % du prix départ usine du produit
-– autres
 Fabrication à partir de matières de toute position, y
 compris à partir des autres matières du no 3002.
 Toutefois, les matières visées ci-contre peuvent être
 utilisées, à condition que leur valeur totale n’excède
 pas 20 % du prix départ usine du produit
-Médicaments (à l’exclusion des produits des
-nos 3002, 3005 ou 3006):
-– obtenus à partir d’amicacin du no 2941
+Fabrication à partir de matières de toute position, y
+compris à partir des autres matières du no 3002.
+Toutefois, les matières visées ci-contre peuvent être
+utilisées, à condition que leur valeur totale n’excède
+pas 20 % du prix départ usine du produit
+Fabrication à partir de matières de toute position, y
+compris à partir des autres matières du no 3002.
+Toutefois, les matières visées ci-contre peuvent être
+utilisées, à condition que leur valeur totale n’excède
+pas 20 % du prix départ usine du produit
+Fabrication à partir de matières de toute position, y
+compris à partir des autres matières du no 3002.
+Toutefois, les matières visées ci-contre peuvent être
+utilisées, à condition que leur valeur totale n’excède
+pas 20 % du prix départ usine du produit
 Fabrication à partir de matières de toute position, à
 l’exclusion des matières de la même position que le
 produit. Toutefois, des matières des nos 3003 et 3004
@@ -3946,7 +3978,7 @@ n’excède pas 20 % du prix départ usine du produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -3963,9 +3995,12 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 – autres
 
 Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit.
-Toutefois, des matières des nos 3003 et 3004 peuvent être utilisées, à condition que leur valeur totale n’excède pas 20 % du prix départ usine du produit, et
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit. Toutefois, des matières des nos 3003
+et 3004 peuvent être utilisées, à condition que leur
+valeur totale n’excède pas 20 % du prix départ
+usine du produit, et
 – dans laquelle la valeur de toutes les matières
 utilisées ne doit pas excéder 50 % du prix départ
 usine du produit
@@ -3977,24 +4012,24 @@ ex 3006
 – Déchets pharmaceutiques visés à la note 4 k)
 du présent chapitre
 – Barrières anti-adhérence stériles pour la
-chirurgie ou l’art dentaire, résorbables ou non:
+chirurgie ou l’art dentaire, résorbables ou
+non:
 – en matières plastiques
-Fabrication dans laquelle la valeur de toutes les
-matières du chap. 39 utilisées ne doit pas excéder
-20 % du prix départ usine du produit(5)
+
 – en tissu
 
 – Appareillages identifiables de stomie
 
-64
+65
 
 ou
 
+Fabrication dans laquelle la valeur de toutes les
+matières du chap. 39 utilisées ne doit pas excéder
+20 % du prix départ usine du produit(5)
 Fabrication à partir(7):
 – de fibres naturelles,
-– de fibres synthétiques ou artificielles discontinues,
-non cardées ni peignées ni autrement transformées
-pour la filature
+– de fibres synthétiques ou artificielles discontinues, non cardées ni peignées ni autrement transformées pour la filature
 ou
 – de matières chimiques ou de pâtes textiles
 Fabrication dans laquelle la valeur de toutes les
@@ -4010,7 +4045,7 @@ produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -4034,16 +4069,16 @@ leur valeur totale n’excède pas 20 % du prix départ
 usine du produit
 Fabrication:
 Engrais minéraux ou chimiques contenant deux
-ou trois éléments fertilisants: azote, phosphore et – à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit.
+ou trois éléments fertilisants: azote, phosphore et – à partir de matières de toute position, à
+l’exclusion des matières de la même position que
 potassium; autres engrais; produits du présent
-Toutefois, des matières de la même position que le
+le produit. Toutefois, des matières de la même
 chapitre présentés soit en tablettes ou formes
-produit peuvent être utilisées, à condition que leur
+position que le produit peuvent être utilisées, à
 similaires, soit en emballages d’un poids brut
-valeur totale n’excède pas 20 % du prix départ
+condition que leur valeur totale n’excède pas
 n’excédant pas 10 kg, à l’exclusion du:
-usine du produit, et
+20 % du prix départ usine du produit, et
 – nitrate de sodium
 – dans laquelle la valeur de toutes les matières
 – cyanamide calcique
@@ -4074,7 +4109,7 @@ peintures et vernis; mastics; encres; à l’exclusion
 des:
 ex 3201
 
-65
+66
 
 Tanins et leurs sels, éthers, esters et autres
 dérivés
@@ -4099,7 +4134,7 @@ produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -4117,8 +4152,8 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 Laques colorantes; préparations visées à la note 3 Fabrication à partir de matières de toute position, à
 l’exclusion des matières des nos 3203, 3204 et 3205.
-du présent chapitre, à base de laques colorantes(3)
-Toutefois, des matières du no 3205 peuvent être
+du présent chapitre, à base de laques coloranToutefois, des matières du no 3205 peuvent être
+tes(3)
 utilisées, à condition que leur valeur totale n’excède
 pas 20 % du prix départ usine du produit
 
@@ -4161,7 +4196,7 @@ d’entretien, bougies et articles similaires, pâtes à
 modeler, «cires pour l’art dentaire» et compositions pour l’art dentaire à base de plâtre; à
 l’exclusion des:
 
-66
+67
 
 ou
 
@@ -4186,7 +4221,7 @@ produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -4218,32 +4253,28 @@ pas 50 % du prix départ usine du produit
 3404
 
 Cires artificielles et cires préparées:
-– à base de paraffines, de cires de pétrole ou de
-minéraux bitumineux, de résidus paraffineux
-
-– autres
-
-67
-
-ou
-
-Fabrication à partir de matières de toute position, à
-l’exclusion des matières de la même position que le
+– à base de paraffines, de cires de pétrole ou de Fabrication à partir de matières de toute position, à
+minéraux bitumineux, de résidus paraffineux l’exclusion des matières de la même position que le
 produit. Toutefois, des matières de la même position
 que le produit peuvent être utilisées, à condition que
 leur valeur totale n’excède pas 50 % du prix départ
 usine du produit
+– autres
 Fabrication à partir de matières de toute position, à
 l’exclusion des:
 – huiles hydrogénées ayant le caractère des cires du
 no 1516,
-– acides gras de constitution chimique non définie et
-des alcools gras industriels ayant le caractère des
-cires du no 3823, et
+– acides gras de constitution chimique non définie
+et des alcools gras industriels ayant le caractère
+des cires du no 3823, et
 – matières du no 3404
 Ces matières peuvent toutefois être utilisées, à
 condition que leur valeur totale n’excède pas 20 % du
 prix départ usine du produit
+
+68
+
+ou
 
 (4)
 
@@ -4254,7 +4285,7 @@ produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -4315,108 +4346,14 @@ que le produit peuvent être utilisées, à condition que
 leur valeur totale n’excède pas 20 % du prix départ
 usine du produit
 
-68
-
-(4)
-
-Fabrication dans laquelle la valeur de
-toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du
-produit
-
-Fabrication dans laquelle la valeur de
-toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du
-produit
-Fabrication dans laquelle la valeur de
-toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du
-produit
-
-Fabrication dans laquelle la valeur de
-toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du
-produit
-
-0.946.31
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
-
-Position SH
-
-Désignation du produit
-
-Ouvraison ou transformation appliquée à des matières non originaires conférant le caractère de produit originaire
-
-(1)
-
-(2)
-
-(3)
-
-ex Chapitre 37 Produits photographiques ou cinématographiques; à l’exclusion des:
-
-3701
-
-Plaques et films plans, photographiques, sensibilisés, non impressionnés, en autres matières que
-le papier, le carton ou les textiles; films photographiques plans à développement et tirage
-instantanés, sensibilisés, non impressionnés,
-même en chargeurs:
-– films couleur pour appareils photographiques
-à développement instantané, en chargeurs
-
-– autres
-
-3702
-
-3704
-
 69
 
-Pellicules photographiques sensibilisées, non
-impressionnées, en rouleaux, en autres matières
-que le papier, le carton ou les textiles; pellicules
-photographiques à développement et tirage
-instantanés en rouleaux, sensibilisées, non
-impressionnées
-Plaques, pellicules, films, papiers, cartons et
-textiles, photographiques, impressionnés, mais
-non développés
-
-ou
-
 (4)
 
-Fabrication à partir de matières de toute position, à
-l’exclusion des matières de la même position que le
-produit. Toutefois, des matières de la même position
-que le produit peuvent être utilisées, à condition que
-leur valeur totale n’excède pas 20 % du prix départ
-usine du produit
-
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
 excéder 40 % du prix départ usine du
 produit
-
-Fabrication à partir de matières de toute position, à
-l’exclusion des matières des nos 3701 et 3702. Toutefois, des matières du no 3702 peuvent être utilisées, à
-condition que leur valeur totale n’excède pas 30 % du
-prix départ usine du produit
-Fabrication à partir de matières de toute position, à
-l’exclusion des matières des nos 3701 et 3702. Toutefois, des matières des nos 3701 et 3702 peuvent être
-utilisées, à condition que leur valeur totale n’excède
-pas 20 % du prix départ usine du produit
-Fabrication à partir de matières de toute position, à
-l’exclusion des matières des nos 3701 et 3702
-
-Fabrication dans laquelle la valeur de
-toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du
-produit
-
-Fabrication à partir de matières de toute position, à
-l’exclusion des matières des nos 3701 à 3704
 
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
@@ -4426,6 +4363,7 @@ Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
 excéder 40 % du prix départ usine du
 produit
+
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
 excéder 40 % du prix départ usine du
@@ -4447,17 +4385,17 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 (3)
 
-ex Chapitre 38 Produits divers des industries chimiques; à
-l’exclusion des:
+ex Chapitre 37 Produits photographiques ou cinématographiques; à l’exclusion des:
+
+3701
+
+3702
+
+3704
+
+70
 
 ou
-
-– Graphite colloïdal en suspension dans l’huile
-et graphite semi-colloïdal; pâtes carbonées
-pour électrodes
-– Graphite en pâte consistant en un mélange de
-graphite dans une proportion de plus de 30 %
-en poids et d’huiles minérales
 
 Fabrication à partir de matières de toute position, à
 l’exclusion des matières de la même position que le
@@ -4465,12 +4403,96 @@ produit. Toutefois, des matières de la même position
 que le produit peuvent être utilisées, à condition que
 leur valeur totale n’excède pas 20 % du prix départ
 usine du produit
-Fabrication dans laquelle la valeur de toutes les
+
+Plaques et films plans, photographiques, sensibilisés, non impressionnés, en autres matières que
+le papier, le carton ou les textiles; films photographiques plans à développement et tirage
+instantanés, sensibilisés, non impressionnés,
+même en chargeurs:
+– films couleur pour appareils photographiques Fabrication à partir de matières de toute position, à
+à développement instantané, en chargeurs
+l’exclusion des matières des nos 3701 et 3702. Toutefois, des matières du no 3702 peuvent être utilisées, à
+condition que leur valeur totale n’excède pas 30 % du
+prix départ usine du produit
+– autres
+Fabrication à partir de matières de toute position, à
+l’exclusion des matières des nos 3701 et 3702. Toutefois, des matières des nos 3701 et 3702 peuvent être
+utilisées, à condition que leur valeur totale n’excède
+pas 20 % du prix départ usine du produit
+Pellicules photographiques sensibilisées, non
+Fabrication à partir de matières de toute position, à
+impressionnées, en rouleaux, en autres matières l’exclusion des matières des nos 3701 et 3702
+que le papier, le carton ou les textiles; pellicules
+photographiques à développement et tirage
+instantanés en rouleaux, sensibilisées, non
+impressionnées
+Plaques, pellicules, films, papiers, cartons et
+Fabrication à partir de matières de toute position, à
+textiles, photographiques, impressionnés, mais
+l’exclusion des matières des nos 3701 à 3704
+non développés
+
+(4)
+
+Fabrication dans laquelle la valeur de
+toutes les matières utilisées ne doit pas
+excéder 40 % du prix départ usine du
+produit
+
+Fabrication dans laquelle la valeur de
+toutes les matières utilisées ne doit pas
+excéder 40 % du prix départ usine du
+produit
+Fabrication dans laquelle la valeur de
+toutes les matières utilisées ne doit pas
+excéder 40 % du prix départ usine du
+produit
+Fabrication dans laquelle la valeur de
+toutes les matières utilisées ne doit pas
+excéder 40 % du prix départ usine du
+produit
+Fabrication dans laquelle la valeur de
+toutes les matières utilisées ne doit pas
+excéder 40 % du prix départ usine du
+produit
+
+0.946.31
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+
+Position SH
+
+Désignation du produit
+
+Ouvraison ou transformation appliquée à des matières non originaires conférant le caractère de produit originaire
+
+(1)
+
+(2)
+
+(3)
+
+ou
+
+ex Chapitre 38 Produits divers des industries chimiques; à
+l’exclusion des:
+
+ex 3801
+
+Fabrication à partir de matières de toute position, à
+l’exclusion des matières de la même position que le
+produit. Toutefois, des matières de la même position
+que le produit peuvent être utilisées, à condition que
+leur valeur totale n’excède pas 20 % du prix départ
+usine du produit
+– Graphite colloïdal en suspension dans l’huile Fabrication dans laquelle la valeur de toutes les
 matières utilisées ne doit pas excéder 50 % du prix
+et graphite semi-colloïdal; pâtes carbonées
+pour électrodes
 départ usine du produit
-Fabrication dans laquelle la valeur de toutes les
-matières du no 3403 utilisées ne doit pas excéder
+– Graphite en pâte consistant en un mélange de Fabrication dans laquelle la valeur de toutes les
+graphite dans une proportion de plus de 30 % matières du no 3403 utilisées ne doit pas excéder
 20 % du prix départ usine du produit
+en poids et d’huiles minérales
 
 ex 3803
 
@@ -4497,9 +4519,7 @@ Poix noire (brai ou poix de goudron végétal)
 
 Distillation de goudron de bois
 
-ex 3801
-
-70
+71
 
 (4)
 
@@ -4531,7 +4551,7 @@ produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -4585,7 +4605,7 @@ départ usine du produit
 
 3811
 
-71
+72
 
 ou
 
@@ -4605,7 +4625,7 @@ matières du no 3811 utilisées ne doit pas excéder
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -4638,7 +4658,7 @@ départ usine du produit
 
 3820
 
-72
+73
 
 ou
 
@@ -4655,10 +4675,10 @@ matières utilisées ne doit pas excéder 50 % du prix
 dénommés ni compris ailleurs; préparations
 conçues pour enlever les peintures ou les vernis départ usine du produit
 Eléments chimiques dopés en vue de leur utilisa- Fabrication dans laquelle la valeur de toutes les
-matières utilisées ne doit pas excéder 50 % du prix
 tion en électronique, sous forme de disques,
-départ usine du produit
+matières utilisées ne doit pas excéder 50 % du prix
 plaquettes ou formes analogues; composés
+départ usine du produit
 chimiques dopés en vue de leur utilisation en
 électronique
 Fabrication dans laquelle la valeur de toutes les
@@ -4678,7 +4698,7 @@ départ usine du produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -4718,7 +4738,7 @@ départ usine du produit
 – alcools gras industriels
 3824
 
-73
+74
 
 Liants préparés pour moules ou noyaux de
 fonderie; produits chimiques et préparations des
@@ -4761,7 +4781,7 @@ produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -4777,11 +4797,12 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 3901 à 3915
 
-74
+75
 
 ou
 
-– sulfonates de pétrole, à l’exclusion des sulfonates de pétrole de métaux alcalins,
+– sulfonates de pétrole, à l’exclusion des
+sulfonates de pétrole de métaux alcalins,
 d’ammonium ou d’éthanolamines; acides
 sulfoniques d’huiles de minéraux bitumineux, thiophénés, et leurs sels
 – échangeurs d’ions
@@ -4790,13 +4811,13 @@ vide dans les tubes ou valves électriques
 – oxydes de fer alcalinisés pour l’épuration
 des gaz
 – eaux ammoniacales et crude ammoniac
-provenant de l’épuration du gaz d’éclairage
+provenant de l’épuration du gaz
+d’éclairage
 – acides sulfonaphténiques et leurs sels insolubles dans l’eau et leurs esters
 – huiles de fusel et huile de Dippel
 – mélanges de sels ayant différents anions
-– pâtes à base de gélatine pour reproductions
-graphiques, même sur un support en papier
-ou en matières textiles
+– pâtes à base de gélatine pour reproductions graphiques, même sur un support en
+papier ou en matières textiles
 – autres
 Fabrication dans laquelle la valeur de toutes les
 matières utilisées ne doit pas excéder 50 % du prix
@@ -4810,7 +4831,7 @@ exposées ci-après:
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -4824,21 +4845,22 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 (3)
 
-ou
-
 – produits d’homopolymérisation d’addition
+dans lesquels la part d’un monomère représente plus de 99 % en poids de la teneur totale du polymère
+
 Fabrication dans laquelle:
-dans lesquels la part d’un monomère représen- – la valeur de toutes les matières utilisées ne doit pas
-te plus de 99 % en poids de la teneur totale du
-excéder 50 % du prix départ usine du produit, et
-polymère
+– la valeur de toutes les matières utilisées ne doit
+pas excéder 50 % du prix départ usine du produit,
+et
 – dans la limite indiquée ci-dessus, la valeur de
-toutes les matières du chap. 39 utilisées ne doit pas
-excéder 20 % du prix départ usine du produit(5)
-– autres
+toutes les matières du chap. 39 utilisées ne doit
+pas excéder 20 % du prix départ usine du produit(5)
 Fabrication dans laquelle la valeur de toutes les
 matières du chap. 39 utilisées ne doit pas excéder
 20 % du prix départ usine du produit(5)
+
+– autres
+
 ex 3907
 
 – copolymères obtenus à partir de copolymères
@@ -4858,7 +4880,9 @@ nos ex 3916, ex 3917, ex 3920 et ex 3921 pour
 lesquels les règles applicables sont exposées
 ci-après:
 
-75
+76
+
+ou
 
 Fabrication à partir de matières de toute position, à
 l’exclusion des matières de la même position que le
@@ -4881,6 +4905,7 @@ Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
 excéder 25 % du prix départ usine du
 produit
+
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
 excéder 25 % du prix départ usine du
@@ -4888,7 +4913,7 @@ produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -4919,11 +4944,12 @@ excéder 25 % du prix départ usine du
 produit
 
 Fabrication dans laquelle:
-– la valeur de toutes les matières utilisées ne doit pas
-excéder 50 % du prix départ usine du produit, et
+– la valeur de toutes les matières utilisées ne doit
+pas excéder 50 % du prix départ usine du produit,
+et
 – dans la limite indiquée ci-dessus, la valeur de
-toutes les matières du chap. 39 utilisées ne doit pas
-excéder 20 % du prix départ usine du produit(5)
+toutes les matières du chap. 39 utilisées ne doit
+pas excéder 20 % du prix départ usine du produit(5)
 Fabrication dans laquelle la valeur de toutes les
 matières du chap. 39 utilisées ne doit pas excéder
 20 % du prix départ usine du produit(5)
@@ -4933,9 +4959,32 @@ toutes les matières utilisées ne doit pas
 excéder 25 % du prix départ usine du
 produit
 
+– autres
+
+ex 3916 et
+ex 3917
+
+Profilés et tubes
+
 ex 3920
 
-76
+– Feuilles ou pellicules d’ionomères
+
+77
+
+ou
+
+Fabrication dans laquelle:
+– la valeur de toutes les matières utilisées ne doit
+pas excéder 50 % du prix départ usine du produit,
+et
+– dans la limite indiquée ci-dessus, la valeur de
+toutes les matières de la même position que le
+produit utilisées ne doit pas excéder 20 % du prix
+départ usine du produit
+Fabrication à partir d’un sel partiel de thermoplastique qui est un copolymère d’éthylène et de l’acide
+métacrylique partiellement neutralisé avec des ions
+métalliques, principalement de zinc et de sodium
 
 (4)
 
@@ -4943,114 +4992,10 @@ Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
 excéder 25 % du prix départ usine du
 produit
-Profilés et tubes
-Fabrication dans laquelle:
 Fabrication dans laquelle la valeur de
-– la valeur de toutes les matières utilisées ne doit pas toutes les matières utilisées ne doit pas
-excéder 50 % du prix départ usine du produit, et
+toutes les matières utilisées ne doit pas
 excéder 25 % du prix départ usine du
-– dans la limite indiquée ci-dessus, la valeur de
 produit
-toutes les matières de la même position que le
-produit utilisées ne doit pas excéder 20 % du prix
-départ usine du produit
-Fabrication dans laquelle la valeur de
-– Feuilles ou pellicules d’ionomères
-Fabrication à partir d’un sel partiel de thermoplastitoutes les matières utilisées ne doit pas
-que qui est un copolymère d’éthylène et de l’acide
-excéder 25 % du prix départ usine du
-métacrylique partiellement neutralisé avec des ions
-produit
-métalliques, principalement de zinc et de sodium
-– Feuilles en cellulose régénérée, en polyamides Fabrication dans laquelle la valeur de toutes les
-ou en polyéthylène
-matières de la même position que le produit utilisées
-ne doit pas excéder 20 % du prix départ usine du
-produit
-– autres
-
-ex 3916 et
-ex 3917
-
-ou
-
-0.946.31
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
-
-Position SH
-
-Désignation du produit
-
-Ouvraison ou transformation appliquée à des matières non originaires conférant le caractère de produit originaire
-
-(1)
-
-(2)
-
-(3)
-
-ex 3921
-
-Bandes métallisées en matières plastiques
-
-Fabrication à partir de bandes hautement transparentes en polyester d’une épaisseur inférieure
-à 23 microns(6)
-
-3922 à 3926
-
-Ouvrages en matières plastiques
-
-Fabrication dans laquelle la valeur de toutes les
-matières utilisées ne doit pas excéder 50 % du prix
-départ usine du produit
-
-ou
-
-ex Chapitre 40 Caoutchouc et ouvrages en caoutchouc; à
-l’exclusion des:
-ex 4001
-4005
-
-4012
-
-ex 4017
-
-Fabrication à partir de matières de toute position, à
-l’exclusion des matières de la même position que le
-produit
-Plaques de crêpe de caoutchouc pour semelles
-Laminage de feuilles de crêpe de caoutchouc naturel
-Caoutchouc mélangé, non vulcanisé, sous formes Fabrication dans laquelle la valeur de toutes les
-primaires ou en plaques, feuilles ou bandes
-matières utilisées, à l’exclusion du caoutchouc
-naturel, ne doit pas excéder 50 % du prix départ usine
-du produit
-Pneumatiques rechapés ou usagés en caoutchouc;
-bandages, bandes de roulement pour pneumatiques et «flaps» en caoutchouc:
-– pneumatiques et bandages (pleins ou creux),
-Rechapage de pneumatiques ou de bandages usagés
-rechapés en caoutchouc
-– autres
-Fabrication à partir de matières de toute position, à
-l’exclusion des matières des nos 4011 et 4012
-Ouvrages en caoutchouc durci
-Fabrication à partir de caoutchouc durci
-
-ex Chapitre 41 Peaux (autres que les pelleteries) et cuirs; à
-l’exclusion des:
-ex 4102
-
-77
-
-Peaux brutes d’ovins, délainées
-
-Fabrication à partir de matières de toute position, à
-l’exclusion des matières de la même position que
-le produit
-Délainage des peaux d’ovins
-
-(4)
 
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
@@ -5073,72 +5018,66 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 (3)
 
-4104 à 4106
+– Feuilles en cellulose régénérée, en polyamides ou en polyéthylène
 
-Cuirs et peaux épilés et peaux d’animaux dépourvus de poils, tannés ou en croûte, même
-refendus, mais non autrement préparés
-
-4107, 4112
-et 4113
-
-Cuirs préparés après tannage ou après dessèchement et cuirs et peaux parcheminés, épilés, et
-cuirs préparés après tannage et cuirs et peaux
-parcheminés, d’animaux dépourvus de poils,
-même refendus, autres que ceux du no 4114
-Cuirs et peaux vernis ou plaqués; cuirs et peaux
-métallisés
-
-Retannage de peaux ou de cuirs prétannés
-ou
-Fabrication à partir de matières de toute position, à
-l’exclusion des matières de la même position que le
+Fabrication dans laquelle la valeur de toutes les
+matières de la même position que le produit utilisées
+ne doit pas excéder 20 % du prix départ usine du
 produit
-Fabrication à partir de matières de toute position, à
-l’exclusion des matières des nos 4104 à 4113
+Fabrication à partir de bandes hautement transparentes en polyester d’une épaisseur inférieure
+à 23 microns(6)
 
-ex 4114
+ex 3921
 
-Chapitre 42
+Bandes métallisées en matières plastiques
 
-Ouvrages en cuir; articles de bourrellerie ou de
-sellerie; articles de voyage, sacs à main et contenants similaires; ouvrages en boyaux
+3922 à 3926
 
-ex Chapitre 43 Pelleteries et fourrures; pelleteries factices; à
+Ouvrages en matières plastiques
+
+ex Chapitre 40 Caoutchouc et ouvrages en caoutchouc; à
 l’exclusion des:
-ex 4302
+ex 4001
+4005
 
-Pelleteries tannées ou apprêtées, assemblées:
-– nappes, sacs, croix, carrés et présentations
-similaires
-– autres
+4012
 
-4303
-
-Vêtements, accessoires du vêtement et autres
-articles en pelleteries
+ex 4017
 
 78
 
 ou
 
-Fabrication à partir de matières des nos 4104 à 4106,
-4107, 4112 ou 4113, à condition que leur valeur
-totale n’excède pas 50 % du prix départ usine du
+Fabrication dans laquelle la valeur de toutes les
+matières utilisées ne doit pas excéder 50 % du prix
+départ usine du produit
+
+Fabrication à partir de matières de toute position, à
+l’exclusion des matières de la même position que le
 produit
+Plaques de crêpe de caoutchouc pour semelles
+Laminage de feuilles de crêpe de caoutchouc naturel
+Caoutchouc mélangé, non vulcanisé, sous formes Fabrication dans laquelle la valeur de toutes les
+primaires ou en plaques, feuilles ou bandes
+matières utilisées, à l’exclusion du caoutchouc
+naturel, ne doit pas excéder 50 % du prix départ usine
+du produit
+Pneumatiques rechapés ou usagés en caoutchouc;
+bandages, bandes de roulement pour pneumatiques et «flaps» en caoutchouc:
+– pneumatiques et bandages (pleins ou creux), Rechapage de pneumatiques ou de bandages usagés
+rechapés en caoutchouc
+– autres
 Fabrication à partir de matières de toute position, à
-l’exclusion des matières de la même position que
-le produit
-Fabrication à partir de matières de toute position, à
-l’exclusion des matières de la même position que
-le produit
-Blanchiment ou teinture, avec coupe et assemblage
-de peaux tannées ou apprêtées, non assemblées
-Fabrication à partir de peaux tannées ou apprêtées,
-non assemblées
-Fabrication à partir de peaux tannées ou apprêtées,
-non assemblées du no 4302
+l’exclusion des matières des nos 4011 et 4012
+Ouvrages en caoutchouc durci
+Fabrication à partir de caoutchouc durci
 
 (4)
+
+Fabrication dans laquelle la valeur de
+toutes les matières utilisées ne doit pas
+excéder 25 % du prix départ usine du
+produit
 
 0.946.31
 
@@ -5155,6 +5094,98 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 (2)
 
 (3)
+
+ex Chapitre 41 Peaux (autres que les pelleteries) et cuirs; à
+l’exclusion des:
+ex 4102
+4104 à 4106
+
+Peaux brutes d’ovins, délainées
+Cuirs et peaux épilés et peaux d’animaux dépourvus de poils, tannés ou en croûte, même
+refendus, mais non autrement préparés
+
+4107, 4112
+et 4113
+
+Cuirs préparés après tannage ou après dessèchement et cuirs et peaux parcheminés, épilés, et
+cuirs préparés après tannage et cuirs et peaux
+parcheminés, d’animaux dépourvus de poils,
+même refendus, autres que ceux du no 4114
+Cuirs et peaux vernis ou plaqués; cuirs et peaux
+métallisés
+
+ex 4114
+
+Chapitre 42
+
+Ouvrages en cuir; articles de bourrellerie ou de
+sellerie; articles de voyage, sacs à main et contenants similaires; ouvrages en boyaux
+
+ex Chapitre 43 Pelleteries et fourrures; pelleteries factices; à
+l’exclusion des:
+ex 4302
+
+79
+
+Pelleteries tannées ou apprêtées, assemblées:
+– nappes, sacs, croix, carrés et présentations
+similaires
+– autres
+
+ou
+
+Fabrication à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit
+Délainage des peaux d’ovins
+Retannage de peaux ou de cuirs prétannés
+ou
+Fabrication à partir de matières de toute position, à
+l’exclusion des matières de la même position que le
+produit
+Fabrication à partir de matières de toute position, à
+l’exclusion des matières des nos 4104 à 4113
+
+Fabrication à partir de matières des nos 4104 à 4106,
+4107, 4112 ou 4113, à condition que leur valeur
+totale n’excède pas 50 % du prix départ usine du
+produit
+Fabrication à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit
+Fabrication à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit
+Blanchiment ou teinture, avec coupe et assemblage
+de peaux tannées ou apprêtées, non assemblées
+Fabrication à partir de peaux tannées ou apprêtées,
+non assemblées
+
+(4)
+
+0.946.31
+
+Commerce extérieur
+
+Position SH
+
+Désignation du produit
+
+Ouvraison ou transformation appliquée à des matières non originaires conférant le caractère de produit originaire
+
+(1)
+
+(2)
+
+(3)
+
+4303
+
+Vêtements, accessoires du vêtement et autres
+articles en pelleteries
+
+Fabrication à partir de peaux tannées ou apprêtées,
+non assemblées du no 4302
 
 ex Chapitre 44 Bois, charbon de bois et ouvrages en bois; à
 l’exclusion des:
@@ -5187,9 +5218,8 @@ ex 4409
 ex 4410 à
 ex 4413
 ex 4415
-ex 4416
 
-79
+80
 
 ou
 
@@ -5212,16 +5242,12 @@ similaires
 Caisses, caissettes, cageots, cylindres et emballa- Fabrication à partir de planches non coupées à
 ges similaires, en bois
 dimension
-Fabrication à partir de merrains, même sciés sur les
-Futailles, cuves, baquets et autres ouvrages de
-deux faces principales, mais non autrement travaillés
-tonnellerie et leurs parties, en bois
 
 (4)
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -5235,10 +5261,14 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 (3)
 
-ex 4418
+ex 4416
 
+Futailles, cuves, baquets et autres ouvrages de
+tonnellerie et leurs parties, en bois
 – Ouvrages de menuiserie et pièces de charpente pour construction, en bois
 
+Fabrication à partir de merrains, même sciés sur les
+deux faces principales, mais non autrement travaillés
 Fabrication à partir de matières de toute position, à
 l’exclusion des matières de la même position que le
 produit. Toutefois, des panneaux cellulaires en bois
@@ -5248,6 +5278,8 @@ Transformation sous forme de baguettes ou de
 moulures
 Fabrication à partir de bois de toute position, à
 l’exclusion des bois filés du no 4409
+
+ex 4418
 
 – Baguettes et moulures
 ex 4421
@@ -5289,7 +5321,7 @@ ex Chapitre 48 Papiers et cartons; ouvrages en pâte de cellulose,
 en papier ou en carton; à l’exclusion des:
 ex 4811
 
-80
+81
 
 Papiers et cartons simplement réglés, lignés ou
 quadrillés
@@ -5303,7 +5335,7 @@ Fabrication à partir de matières servant à la fabrication du papier du chap. 
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -5355,20 +5387,22 @@ ex Chapitre 49 Produits de l’édition, de la presse ou des autres
 industries graphiques; textes manuscrits ou
 dactylographiés et plans; à l’exclusion des:
 
-81
+82
 
 ou
 
 Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
 – dans laquelle la valeur de toutes les matières
 utilisées ne doit pas excéder 50 % du prix départ
 usine du produit
 Fabrication à partir de matières servant à la fabrication du papier du chap. 47
 Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
 – dans laquelle la valeur de toutes les matières
 utilisées ne doit pas excéder 50 % du prix départ
 usine du produit
@@ -5384,7 +5418,7 @@ le produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -5422,7 +5456,7 @@ ex 5003
 
 5007
 
-82
+83
 
 Déchets de soie (y compris les cocons non
 dévidables, les déchets de fils et les effilochés),
@@ -5431,13 +5465,13 @@ Fils de soie et fils de déchets de soie
 
 Tissus de soie ou de déchets de soie:
 – incorporant des fils de caoutchouc
-– autres
 
 ou
 
 Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
 – dans laquelle la valeur de toutes les matières
 utilisées ne doit pas excéder 50 % du prix départ
 usine du produit
@@ -5455,13 +5489,12 @@ ou autrement travaillées pour la filature,
 – de matières chimiques ou de pâtes textiles, ou
 – de matières servant à la fabrication du papier
 Fabrication à partir de fils simples(7)
-Fabrication à partir(7):
 
 (4)
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -5475,8 +5508,9 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 (3)
 
-ou
+– autres
 
+Fabrication à partir(7):
 – de fils de coco,
 – de fibres naturelles,
 – de fibres synthétiques ou artificielles discontinues
@@ -5490,13 +5524,16 @@ de préparation ou de finissage (telles que lavage,
 blanchiment, mercerisage, thermofixage, lainage,
 calandrage, opération de rétrécissement, fini permanent, décatissage, imprégnation, stoppage et épincetage), à condition que la valeur des tissus non imprimés utilisés n’excède pas 47,5 % du prix départ usine
 du produit
+
 ex Chapitre 51 Laine, poils fins ou grossiers; fils et tissus de
 crin; à l’exclusion des:
 5106 à 5110
 
 5111 à 5113
 
-83
+84
+
+ou
 
 Fabrication à partir de matières de toute position, à
 l’exclusion des matières de la même position que le
@@ -5519,7 +5556,7 @@ Fabrication à partir(7):
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -5559,7 +5596,7 @@ Tissus de coton:
 – incorporant des fils de caoutchouc
 – autres
 
-84
+85
 
 Fabrication à partir de matières de toute position, à
 l’exclusion des matières de la même position que le
@@ -5580,7 +5617,7 @@ Fabrication à partir(7):
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -5633,13 +5670,13 @@ fils de papier:
 – incorporant des fils de caoutchouc
 Fabrication à partir de fils simples(7)
 
-85
+86
 
 (4)
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -5689,7 +5726,7 @@ artificiels:
 – incorporant des fils de caoutchouc
 – autres
 
-86
+87
 
 Fabrication à partir de fils simples(7)
 Fabrication à partir(7):
@@ -5700,7 +5737,7 @@ ou
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -5729,7 +5766,7 @@ Tissus de fibres synthétiques ou artificielles
 discontinues:
 – incorporant des fils de caoutchouc
 
-87
+88
 
 ou
 
@@ -5761,7 +5798,7 @@ Fabrication à partir de fils simples(7)
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -5797,7 +5834,7 @@ ficelles, cordes et cordages; articles de corderie;
 à l’exclusion des:
 5602
 
-88
+89
 
 ou
 
@@ -5818,7 +5855,7 @@ Fabrication à partir(7):
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -5836,7 +5873,7 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 5604
 
-89
+90
 
 Fils et cordes de caoutchouc, recouverts de
 textiles; fils textiles, lames et formes similaires
@@ -5860,8 +5897,8 @@ est, dans tous les cas, inférieur à 9 décitex, peuvent
 n’excède pas 40 % du prix départ usine du produit
 Fabrication à partir(7):
 – de fibres naturelles,
-– de fibres artificielles discontinues obtenues à partir
-de caséine, ou
+– de fibres artificielles discontinues obtenues à
+partir de caséine, ou
 – de matières chimiques ou de pâtes textiles
 
 Fabrication à partir de fils ou de cordes de caoutchouc, non recouverts de matières textiles
@@ -5875,7 +5912,7 @@ autrement travaillées pour la filature,
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -5917,7 +5954,7 @@ pour la filature,
 
 Chapitre 57
 
-90
+91
 
 Tapis et autres revêtements de sol en matières
 textiles:
@@ -5945,7 +5982,7 @@ support
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -5969,9 +6006,7 @@ Fabrication à partir(7):
 – de fils de coco ou de jute,
 – de fils de filaments synthétiques ou artificiels,
 – de fibres naturelles, ou
-– de fibres synthétiques ou artificielles discontinues,
-non cardées ni peignées ou autrement travaillées
-pour la filature
+– de fibres synthétiques ou artificielles discontinues, non cardées ni peignées ou autrement travaillées pour la filature
 De la toile de jute peut être utilisée en tant que
 support
 
@@ -5983,7 +6018,7 @@ dentelles; tapisseries; passementeries; broderies;
 – incorporant des fils de caoutchouc
 – autres
 
-91
+92
 
 ou
 
@@ -6005,7 +6040,7 @@ du produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -6037,13 +6072,14 @@ produit
 
 5902
 
-92
+93
 
 ou
 
 Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
 – dans laquelle la valeur de toutes les matières
 utilisées ne doit pas excéder 50 % du prix départ
 usine du produit
@@ -6055,8 +6091,8 @@ pour la chapellerie
 Nappes tramées pour pneumatiques obtenues à
 partir de fils à haute ténacité de nylon ou d’autres
 polyamides, de polyesters ou de rayonne viscose:
-– contenant 90 % ou moins en poids de matières Fabrication à partir de fils
-textiles
+– contenant 90 % ou moins en poids de matiè- Fabrication à partir de fils
+res textiles
 – autres
 Fabrication à partir de matières chimiques ou de pâtes
 textiles
@@ -6065,7 +6101,7 @@ textiles
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -6087,6 +6123,14 @@ plastique, autres que ceux du no 5902
 
 5904
 
+Linoléums, même découpés; revêtements de sol
+consistant en un enduit ou un recouvrement
+appliqué sur un support textile, même découpés
+Revêtements muraux en matières textiles:
+– imprégnés, enduits ou recouverts de caoutchouc, de matière plastique ou d’autres matières, ou stratifiés avec du caoutchouc, de la
+matière plastique ou d’autres matières
+– autres
+
 Fabrication à partir de fils
 ou
 Impression accompagnée d’au moins deux opérations
@@ -6096,14 +6140,14 @@ calandrage, opération de rétrécissement, fini permanent, décatissage, impré
 du produit
 Fabrication à partir de fils(7)
 
-Linoléums, même découpés; revêtements de sol
-consistant en un enduit ou un recouvrement
-appliqué sur un support textile, même découpés
-Revêtements muraux en matières textiles:
+5905
+
+94
+
+ou
+
 Fabrication à partir de fils
-– imprégnés, enduits ou recouverts de caoutchouc, de matière plastique ou d’autres matières, ou stratifiés avec du caoutchouc, de la
-matière plastique ou d’autres matières
-– autres
+
 Fabrication à partir(7):
 – de fils de coco,
 – de fibres naturelles,
@@ -6113,17 +6157,11 @@ pour la filature, ou
 – de matières chimiques ou de pâtes textiles
 ou
 
-5905
-
-93
-
-ou
-
 (4)
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -6148,7 +6186,7 @@ du produit
 
 5907
 
-94
+95
 
 Tissus caoutchoutés, autres que ceux du no 5902:
 – tissus de bonneterie
@@ -6159,8 +6197,8 @@ non cardées ni peignées ou autrement travaillées
 pour la filature, ou
 – de matières chimiques ou de pâtes textiles
 Fabrication à partir de matières chimiques
-– autres tissus obtenus à partir de fils de filaments synthétiques, contenant plus de 90 % en
-poids de matières textiles
+– autres tissus obtenus à partir de fils de filaments synthétiques, contenant plus de 90 %
+en poids de matières textiles
 – autres
 Fabrication à partir de fils
 Autres tissus imprégnés, enduits ou recouverts;
@@ -6178,7 +6216,7 @@ du produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -6209,18 +6247,18 @@ Produits et articles textiles pour usages techniques:
 Fabrication à partir de fils ou de déchets de tissus ou
 feutre, du no 5911
 de chiffons du no 6310
-– tissus feutrés ou non, des types communément Fabrication à partir(7):
-utilisés sur les machines à papier ou pour
+– tissus feutrés ou non, des types communéFabrication à partir(7):
+ment utilisés sur les machines à papier ou
 – de fils de coco,
-d’autres usages techniques, même imprégnés – des matières suivantes:
-ou enduits, tubulaires ou sans fin, à chaînes
+pour d’autres usages techniques, même im– des matières suivantes:
+prégnés ou enduits, tubulaires ou sans fin, à
 – fils de polytétrafluoroéthylène(8),
 – fils de polyamide, retors et enduits, imprégnés
-et/ou à trames simples ou multiples, ou tissés
+chaînes et/ou à trames simples ou multiples,
 ou couverts de résine phénolique,
-à plat, à chaînes et/ou à trames multiples du
-– fils de polyamide aromatique obtenus par polyno 5911
-condensation de méta-phénylènediamine et
+ou tissés à plat, à chaînes et/ou à trames mulo
+– fils de polyamide aromatique obtenus par potiples du n 5911
+lycondensation de méta-phénylènediamine et
 d’acide isophtalique,
 – monofils en polytétrafluoroéthylène(8),
 – fils de fibres textiles synthétiques en poly(pphénylènetéréphtalamide),
@@ -6228,7 +6266,7 @@ d’acide isophtalique,
 
 5909 à 5911
 
-95
+96
 
 ou
 
@@ -6236,7 +6274,7 @@ ou
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -6286,7 +6324,7 @@ autrement, de deux ou plusieurs pièces de
 bonneterie qui ont été découpées en forme ou
 obtenues directement en forme
 
-96
+97
 
 ou
 
@@ -6294,7 +6332,7 @@ ou
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -6334,7 +6372,7 @@ feuille de polyester aluminisée
 
 6213 et 6214
 
-97
+98
 
 ou
 
@@ -6362,7 +6400,7 @@ produit(9)
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -6401,7 +6439,7 @@ d’une feuille de polyester aluminisée
 
 – autres
 
-98
+99
 
 ou
 
@@ -6416,8 +6454,9 @@ Fabrication à partir de tissus non recouverts dont la
 valeur n’excède pas 40 % du prix départ usine du
 produit(9)
 Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
 – dans laquelle la valeur de toutes les matières
 utilisées ne doit pas excéder 40 % du prix départ
 usine du produit
@@ -6427,7 +6466,7 @@ Fabrication à partir de fils(9)
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -6463,7 +6502,7 @@ articles de campement:
 – en nontissés
 – autres
 
-99
+100
 
 ou
 
@@ -6495,7 +6534,7 @@ Fabrication à partir de fils simples écrus(7) (9)
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -6544,7 +6583,7 @@ ex Chapitre 65 Coiffures et parties de coiffures; à l’exclusion
 des:
 6505
 
-100
+101
 
 Chapeaux et autres coiffures en bonneterie ou
 confectionnés à l’aide de dentelles, de feutre ou
@@ -6571,7 +6610,7 @@ Fabrication à partir de fils ou de fibres textiles(9)
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -6608,7 +6647,7 @@ Produits céramiques
 
 ex Chapitre 70 Verre et ouvrages en verre; à l’exclusion des:
 
-101
+102
 
 Fabrication à partir de matières de toute position, à
 l’exclusion des matières de la même position que le
@@ -6648,7 +6687,7 @@ produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -6676,15 +6715,16 @@ Fabrication à partir des matières du no 7001
 7009
 7010
 
-102
+103
 
 Verre des nos 7003, 7004 ou 7005, courbé,
 biseauté, gravé, percé, émaillé ou autrement
 travaillé, mais non encadré ni associé à d’autres
 matières:
-– plaques de verre (substrats), recouvertes d’une
-couche de métal diélectrique,
-semi-conductrices selon les normes SEMII(11)
+– plaques de verre (substrats), recouvertes
+d’une couche de métal diélectrique,
+semi-conductrices selon les normes
+SEMII(11)
 – autres
 Verre de sécurité, consistant en verres trempés
 ou formés de feuilles contrecollées
@@ -6714,7 +6754,7 @@ départ usine du produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -6771,7 +6811,7 @@ ex 7104
 7106, 7108 et
 7110
 
-103
+104
 
 Pierres gemmes (précieuses ou fines) et pierres
 synthétiques ou reconstituées, travaillées
@@ -6793,7 +6833,7 @@ brutes
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -6839,7 +6879,7 @@ Bijouterie de fantaisie
 ex Chapitre 72 Fonte, fer et acier; à l’exclusion des:
 7207
 
-104
+105
 
 Demi-produits en fer ou en aciers non alliés
 
@@ -6866,7 +6906,7 @@ Fabrication à partir des matières des nos 7201, 7202,
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -6922,7 +6962,7 @@ des:
 ex 7301
 7302
 
-105
+106
 
 Palplanches
 Eléments de voies ferrées, en fonte, fer ou acier:
@@ -6948,7 +6988,7 @@ Fabrication à partir des matières du no 7206
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -7000,7 +7040,7 @@ ex Chapitre 74 Cuivre et ouvrages en cuivre; à l’exclusion des:
 
 7401
 
-106
+107
 
 Mattes de cuivre; cuivre de cément (précipité
 de cuivre)
@@ -7011,8 +7051,9 @@ Fabrication dans laquelle la valeur de toutes les
 matières du no 7315 utilisées ne doit pas excéder
 50 % du prix départ usine du produit
 Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
 – dans laquelle la valeur de toutes les matières
 utilisées ne doit pas excéder 50 % du prix départ
 usine du produit
@@ -7024,7 +7065,7 @@ produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -7066,7 +7107,7 @@ ex Chapitre 75 Nickel et ouvrages en nickel; à l’exclusion des:
 
 7501 à 7503
 
-107
+108
 
 Mattes de nickel, sinters d’oxydes de nickel et
 autres produits intermédiaires de la métallurgie
@@ -7087,8 +7128,9 @@ Fabrication à partir de matières de toute position, à
 l’exclusion des matières de la même position que le
 produit
 Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
 – dans laquelle la valeur de toutes les matières
 utilisées ne doit pas excéder 50 % du prix départ
 usine du produit
@@ -7100,7 +7142,7 @@ le produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -7131,19 +7173,21 @@ Ouvrages en aluminium autres que toiles métalliques (y compris les toiles conti
 fin), grillages et treillis, en fils métalliques, de
 tôles ou bandes déployées, en aluminium
 
-108
+109
 
 ou
 
 Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
 – dans laquelle la valeur de toutes les matières
 utilisées ne doit pas excéder 50 % du prix départ
 usine du produit
 Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
 – dans laquelle la valeur de toutes les matières
 utilisées ne doit pas excéder 50 % du prix départ
 usine du produit
@@ -7154,10 +7198,10 @@ Fabrication à partir de matières de toute position, à
 l’exclusion des matières de la même position que le
 produit
 Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit.
-Toutefois, peuvent être utilisés des toiles métalliques (y compris les toiles continues ou sans fin),
-des grillages et treillis, en fils métalliques, des tôles ou bandes déployées, en aluminium, et
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit. Toutefois, peuvent être utilisés des toiles métalliques (y compris les toiles continues ou
+sans fin), des grillages et treillis, en fils métalliques, des tôles ou bandes déployées, en aluminium, et
 – dans laquelle la valeur de toutes les matières
 utilisées ne doit pas excéder 50 % du prix départ
 usine du produit
@@ -7166,7 +7210,7 @@ usine du produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -7199,17 +7243,14 @@ Déchets et débris de plomb
 
 ex Chapitre 79 Zinc et ouvrages en zinc; à l’exclusion des:
 
-7901
-
-109
-
-Zinc sous forme brute
+110
 
 ou
 
 Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
 – dans laquelle la valeur de toutes les matières
 utilisées ne doit pas excéder 50 % du prix départ
 usine du produit
@@ -7222,21 +7263,18 @@ Fabrication à partir de matières de toute position, à
 l’exclusion des matières de la même position que le
 produit
 Fabrication:
-- à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
+- à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
 - dans laquelle la valeur de toutes les matières
 utilisées ne doit pas excéder 50 % du prix départ
 usine du produit
-Fabrication à partir de matières de toute position, à
-l’exclusion des matières de la même position que le
-produit. Toutefois, les déchets et débris du no 7902 ne
-peuvent pas être utilisés
 
 (4)
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -7250,19 +7288,30 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 (3)
 
+7901
+
+Zinc sous forme brute
+
 7902
 
 Déchets et débris de zinc
 
 Fabrication à partir de matières de toute position, à
 l’exclusion des matières de la même position que le
+produit. Toutefois, les déchets et débris du no 7902 ne
+peuvent pas être utilisés
+Fabrication à partir de matières de toute position, à
+l’exclusion des matières de la même position que le
 produit
 
 ex Chapitre 80 Etain et ouvrages en étain; à l’exclusion des:
 
+ou
+
 Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
 – dans laquelle la valeur de toutes les matières
 utilisées ne doit pas excéder 50 % du prix départ
 usine du produit
@@ -7286,96 +7335,13 @@ Chapitre 81
 
 Autres métaux communs; cermets; ouvrages en
 ces matières:
-– autres métaux communs, ouvrés; ouvrages en
+– autres métaux communs, ouvrés; ouvrages en Fabrication dans laquelle la valeur de toutes les
 autres métaux communs
-– autres
-
-110
-
-ou
-
-Fabrication dans laquelle la valeur de toutes les
 matières de la même position que le produit utilisées
 ne doit pas excéder 50 % du prix départ usine du
 produit
-Fabrication à partir de matières de toute position, à
-l’exclusion des matières de la même position que le
-produit
-
-(4)
-
-0.946.31
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
-
-Position SH
-
-Désignation du produit
-
-Ouvraison ou transformation appliquée à des matières non originaires conférant le caractère de produit originaire
-
-(1)
-
-(2)
-
-(3)
-
-ex Chapitre 82 Outils et outillage, articles de coutellerie et
-couverts de table, en métaux communs; parties
-de ces articles, en métaux communs; à
-l’exclusion des:
-8206
-Outils d’au moins deux des nos 8202 à 8205,
-conditionnés en assortiments pour la vente
-au détail
-
-8207
-
-8208
-
-ex 8211
 
 111
-
-ou
-
-Fabrication à partir de matières de toute position, à
-l’exclusion des matières de la même position que le
-produit
-Fabrication à partir de matières de toute position, à
-l’exclusion des matières des nos 8202 à 8205. Toutefois, des outils des nos 8202 à 8205 peuvent être
-utilisés dans la composition de l’assortiment, à
-condition que leur valeur totale n’excède pas 15 % du
-prix départ usine de cet assortiment
-Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
-– dans laquelle la valeur de toutes les matières
-utilisées ne doit pas excéder 40 % du prix départ
-usine du produit
-
-Outils interchangeables pour outillage à main,
-mécaniques ou non, ou pour machines-outils (à
-emboutir, à estamper, à poinçonner, à tarauder, à
-fileter, à percer, à aléser, à brocher, à fraiser, à
-tourner, à visser, par exemple), y compris les
-filières pour l’étirage ou le filage (extrusion) des
-métaux ainsi que les outils de forage ou de
-sondage
-Couteaux et lames tranchantes, pour machines ou Fabrication:
-pour appareils mécaniques
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
-– dans laquelle la valeur de toutes les matières
-utilisées ne doit pas excéder 40 % du prix départ
-usine du produit
-Couteaux (autres que ceux du no 8208) à lame
-Fabrication à partir de matières de toute position, à
-tranchante ou dentelée, y compris les serpettes
-l’exclusion des matières de la même position que le
-fermantes
-produit. Toutefois, des lames de couteaux et des
-manches en métaux communs peuvent être utilisés
 
 (4)
 
@@ -7395,28 +7361,105 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 (3)
 
-8214
-
-Autres articles de coutellerie (tondeuses, fendoirs, couperets, hachoirs de boucher ou de
-cuisine et coupe-papier, par exemple); outils et
-assortiments d’outils de manucures ou de pédicures (y compris les limes à ongles)
-Cuillers, fourchettes, louches, écumoires, pelles à
-tarte, couteaux spéciaux à poisson ou à beurre,
-pinces à sucre et articles similaires
+– autres
 
 Fabrication à partir de matières de toute position, à
 l’exclusion des matières de la même position que le
-produit. Toutefois, des manches en métaux communs
-peuvent être utilisés
+produit
 
-8215
+ex Chapitre 82 Outils et outillage, articles de coutellerie et
+couverts de table, en métaux communs; parties
+de ces articles, en métaux communs; à
+l’exclusion des:
+8206
+Outils d’au moins deux des nos 8202 à 8205,
+conditionnés en assortiments pour la vente
+au détail
+
+8207
+
+8208
+
+112
 
 ou
 
+Fabrication à partir de matières de toute position, à
+l’exclusion des matières de la même position que le
+produit
+Fabrication à partir de matières de toute position, à
+l’exclusion des matières des nos 8202 à 8205. Toutefois, des outils des nos 8202 à 8205 peuvent être
+utilisés dans la composition de l’assortiment, à
+condition que leur valeur totale n’excède pas 15 % du
+prix départ usine de cet assortiment
+Fabrication:
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
+– dans laquelle la valeur de toutes les matières
+utilisées ne doit pas excéder 40 % du prix départ
+usine du produit
+
+Outils interchangeables pour outillage à main,
+mécaniques ou non, ou pour machines-outils (à
+emboutir, à estamper, à poinçonner, à tarauder, à
+fileter, à percer, à aléser, à brocher, à fraiser, à
+tourner, à visser, par exemple), y compris les
+filières pour l’étirage ou le filage (extrusion) des
+métaux ainsi que les outils de forage ou de
+sondage
+Couteaux et lames tranchantes, pour machines ou Fabrication:
+pour appareils mécaniques
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
+– dans laquelle la valeur de toutes les matières
+utilisées ne doit pas excéder 40 % du prix départ
+usine du produit
+
 (4)
+
+0.946.31
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+
+Position SH
+
+Désignation du produit
+
+Ouvraison ou transformation appliquée à des matières non originaires conférant le caractère de produit originaire
+
+(1)
+
+(2)
+
+(3)
+
+ex 8211
+
+Couteaux (autres que ceux du no 8208) à lame
+tranchante ou dentelée, y compris les serpettes
+fermantes
+
+8214
+
+8215
 
 Fabrication à partir de matières de toute position, à
 l’exclusion des matières de la même position que le
+produit. Toutefois, des lames de couteaux et des
+manches en métaux communs peuvent être utilisés
+Fabrication à partir de matières de toute position, à
+Autres articles de coutellerie (tondeuses, fenl’exclusion des matières de la même position que le
+doirs, couperets, hachoirs de boucher ou de
+produit. Toutefois, des manches en métaux communs
+cuisine et coupe-papier, par exemple); outils et
+assortiments d’outils de manucures ou de pédicu- peuvent être utilisés
+res (y compris les limes à ongles)
+Cuillers, fourchettes, louches, écumoires, pelles à Fabrication à partir de matières de toute position, à
+tarte, couteaux spéciaux à poisson ou à beurre,
+l’exclusion des matières de la même position que le
+pinces à sucre et articles similaires
 produit. Toutefois, des manches en métaux communs
 peuvent être utilisés
 
@@ -7425,6 +7468,10 @@ l’exclusion des:
 ex 8302
 
 ex 8306
+
+113
+
+ou
 
 Fabrication à partir de matières de toute position, à
 l’exclusion des matières de la même position que le
@@ -7443,22 +7490,103 @@ produit. Toutefois, les autres matières du no 8306
 peuvent être utilisées, à condition que leur valeur totale
 n’excède pas 30 % du prix départ usine du produit
 
+(4)
+
+0.946.31
+
+Commerce extérieur
+
+Position SH
+
+Désignation du produit
+
+Ouvraison ou transformation appliquée à des matières non originaires conférant le caractère de produit originaire
+
+(1)
+
+(2)
+
+(3)
+
 ex Chapitre 84 Réacteurs nucléaires, chaudières, machines,
 appareils et engins mécaniques; parties de ces
 machines ou appareils; à l’exclusion des:
 
-112
+ou
 
 Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
 – dans laquelle la valeur de toutes les matières
 utilisées ne doit pas excéder 40 % du prix départ
 usine du produit
+Fabrication à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit
+
+ex 8401
+
+Eléments de combustible nucléaire
+
+8402
+
+Chaudières à vapeur (générateurs de vapeur),
+Fabrication:
+autres que les chaudières pour le chauffage
+– à partir de matières de toute position, à
+central conçues pour produire à la fois de l’eau
+l’exclusion des matières de la même position que
+chaude et de la vapeur à basse pression; chaudièle produit, et
+res dites «à eau surchauffée»
+– dans laquelle la valeur de toutes les matières
+utilisées ne doit pas excéder 40 % du prix départ
+usine du produit(12)
+Fabrication à partir de matières de toute position, à
+Chaudières pour le chauffage central autres que
+l’exclusion des matières des nos 8403 et 8404
+celles du no 8402 et appareils auxiliaires pour
+chaudières pour le chauffage central
+
+8403 et ex
+8404
+8406
+
+Turbines à vapeur
+
+8407
+
+Moteurs à piston alternatif ou rotatif, à allumage
+par étincelles (moteurs à explosion)
+
+114
+
+Fabrication dans laquelle la valeur de toutes les
+matières utilisées ne doit pas excéder 40 % du prix
+départ usine du produit
+Fabrication dans laquelle la valeur de toutes les
+matières utilisées ne doit pas excéder 40 % du prix
+départ usine du produit
+
+(4)
 
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
 excéder 30 % du prix départ usine du
+produit
+
+Fabrication dans laquelle la valeur de
+toutes les matières utilisées ne doit pas
+excéder 30 % du prix départ usine du
+produit
+Fabrication dans laquelle la valeur de
+toutes les matières utilisées ne doit pas
+excéder 25 % du prix départ usine du
+produit
+
+Fabrication dans laquelle la valeur de
+toutes les matières utilisées ne doit pas
+excéder 40 % du prix départ usine du
 produit
 
 0.946.31
@@ -7477,94 +7605,50 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 (3)
 
-ex 8401
-
-Eléments de combustible nucléaire
-
-Fabrication à partir de matières de toute position, à
-l’exclusion des matières de la même position que
-le produit
-
-8402
-
-8403 et ex
-8404
-8406
-8407
 8408
+
+Moteurs à piston, à allumage par compression
+(moteur diesel ou semi-diesel)
+
 8409
 
-113
-
-ou
-
-(4)
-
-Fabrication dans laquelle la valeur de
-toutes les matières utilisées ne doit pas
-excéder 30 % du prix départ usine du
-produit
-Chaudières à vapeur (générateurs de vapeur),
-Fabrication:
-Fabrication dans laquelle la valeur de
-autres que les chaudières pour le chauffage
-– à partir de matières de toute position, à l’exclusion toutes les matières utilisées ne doit pas
-central conçues pour produire à la fois de l’eau
-des matières de la même position que le produit, et excéder 25 % du prix départ usine du
-chaude et de la vapeur à basse pression; chaudiè- – dans laquelle la valeur de toutes les matières
-produit
-res dites «à eau surchauffée»
-utilisées ne doit pas excéder 40 % du prix départ
-(12)
-usine du produit
-Chaudières pour le chauffage central autres que
-Fabrication à partir de matières de toute position, à
-Fabrication dans laquelle la valeur de
-celles du no 8402 et appareils auxiliaires pour
-l’exclusion des matières des nos 8403 et 8404
-toutes les matières utilisées ne doit pas
-chaudières pour le chauffage central
-excéder 40 % du prix départ usine du
-produit
-Turbines à vapeur
-Fabrication dans laquelle la valeur de toutes les
-matières utilisées ne doit pas excéder 40 % du prix
-départ usine du produit
-Moteurs à piston alternatif ou rotatif, à allumage Fabrication dans laquelle la valeur de toutes les
-par étincelles (moteurs à explosion)
-matières utilisées ne doit pas excéder 40 % du prix
-départ usine du produit
-Moteurs à piston, à allumage par compression
-Fabrication dans laquelle la valeur de toutes les
-(moteur diesel ou semi-diesel)
-matières utilisées ne doit pas excéder 40 % du prix
-départ usine du produit
-Fabrication dans laquelle la valeur de toutes les
-Parties reconnaissables comme étant exclusivematières utilisées ne doit pas excéder 40 % du prix
-ment ou principalement destinées aux moteurs
-départ usine du produit
+Parties reconnaissables comme étant exclusivement ou principalement destinées aux moteurs
 des nos 8407 ou 8408
-
-0.946.31
-
-Commerce extérieur
-
-Position SH
-
-Désignation du produit
-
-Ouvraison ou transformation appliquée à des matières non originaires conférant le caractère de produit originaire
-
-(1)
-
-(2)
-
-(3)
-
-8411
-
 Turboréacteurs, turbopropulseurs et autres
 turbines à gaz
+
+Fabrication dans laquelle la valeur de toutes les
+matières utilisées ne doit pas excéder 40 % du prix
+départ usine du produit
+Fabrication dans laquelle la valeur de toutes les
+matières utilisées ne doit pas excéder 40 % du prix
+départ usine du produit
+Fabrication:
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
+– dans laquelle la valeur de toutes les matières
+utilisées ne doit pas excéder 40 % du prix départ
+usine du produit
+Fabrication dans laquelle la valeur de toutes les
+matières utilisées ne doit pas excéder 40 % du prix
+départ usine du produit
+Fabrication:
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
+– dans laquelle la valeur de toutes les matières
+utilisées ne doit pas excéder 40 % du prix départ
+usine du produit
+Fabrication:
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
+– dans laquelle la valeur de toutes les matières
+utilisées ne doit pas excéder 40 % du prix départ
+usine du produit
+
+8411
 
 8412
 
@@ -7578,129 +7662,10 @@ ex 8414
 
 Ventilateurs industriels et similaires
 
-8415
-
-Machines et appareils pour le conditionnement
-de l’air comprenant un ventilateur à moteur et
-des dispositifs propres à modifier la température
-et l’humidité, y compris ceux dans lesquels le
-degré hygrométrique n’est pas réglable séparément
-
-Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
-– dans laquelle la valeur de toutes les matières
-utilisées ne doit pas excéder 40 % du prix départ
-usine du produit
-Fabrication dans laquelle la valeur de toutes les
-matières utilisées ne doit pas excéder 40 % du prix
-départ usine du produit
-Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
-– dans laquelle la valeur de toutes les matières
-utilisées ne doit pas excéder 40 % du prix départ
-usine du produit
-Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
-– dans laquelle la valeur de toutes les matières
-utilisées ne doit pas excéder 40 % du prix départ
-usine du produit
-Fabrication dans laquelle la valeur de toutes les
-matières utilisées ne doit pas excéder 40 % du prix
-départ usine du produit
-
-114
-
-ou
-
-(4)
-
-Fabrication dans laquelle la valeur de
-toutes les matières utilisées ne doit pas
-excéder 25 % du prix départ usine du
-produit
-
-Fabrication dans laquelle la valeur de
-toutes les matières utilisées ne doit pas
-excéder 25 % du prix départ usine du
-produit
-Fabrication dans laquelle la valeur de
-toutes les matières utilisées ne doit pas
-excéder 25 % du prix départ usine du
-produit
-
-0.946.31
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
-
-Position SH
-
-Désignation du produit
-
-Ouvraison ou transformation appliquée à des matières non originaires conférant le caractère de produit originaire
-
-(1)
-
-(2)
-
-(3)
-
-8418
-
-Réfrigérateurs, congélateurs-conservateurs et
-autres matériels, machines et appareils pour la
-production du froid, à équipement électrique ou
-autre; pompes à chaleur autres que les machines
-et appareils pour le conditionnement de l’air du
-no 8415
-
-ex 8419
-
-8420
-
-8423
-
 115
 
 ou
 
-Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit,
-– dans laquelle la valeur de toutes les matières
-utilisées ne doit pas excéder 40 % du prix départ
-usine du produit, et
-– dans laquelle la valeur de toutes les matières non
-originaires utilisées ne doit pas excéder la valeur
-de toutes les matières originaires utilisées
-Machines pour les industries du bois, de la pâte à Fabrication dans laquelle:
-papier, du papier et du carton
-– la valeur de toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du produit, et
-– dans la limite indiquée ci-dessus, la valeur de
-toutes les matières de la même position que le
-produit utilisées ne doit pas excéder 25 % du prix
-départ usine du produit
-Calandres et laminoirs, autres que pour les
-Fabrication dans laquelle:
-métaux ou le verre, et cylindres pour ces machi- – la valeur de toutes les matières utilisées ne doit pas
-nes
-excéder 40 % du prix départ usine du produit, et
-– dans la limite indiquée ci-dessus, la valeur de
-toutes les matières de la même position que le
-produit utilisées ne doit pas excéder 25 % du prix
-départ usine du produit
-Appareils et instruments de pesage, y compris les Fabrication:
-bascules et balances à vérifier les pièces usinées, – à partir de matières de toute position, à l’exclusion
-mais à l’exclusion des balances sensibles à un
-des matières de la même position que le produit, et
-poids de 5 cg ou moins; poids pour toutes balan- – dans laquelle la valeur de toutes les matières
-ces
-utilisées ne doit pas excéder 40 % du prix départ
-usine du produit
-
 (4)
 
 Fabrication dans laquelle la valeur de
@@ -7710,12 +7675,7 @@ produit
 
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
-excéder 30 % du prix départ usine du
-produit
-
-Fabrication dans laquelle la valeur de
-toutes les matières utilisées ne doit pas
-excéder 30 % du prix départ usine du
+excéder 25 % du prix départ usine du
 produit
 
 Fabrication dans laquelle la valeur de
@@ -7739,68 +7699,59 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 (3)
 
-8425 à 8428
+8415
 
-Machines et appareils de levage, de chargement,
-de déchargement ou de manutention
+Machines et appareils pour le conditionnement
+de l’air comprenant un ventilateur à moteur et
+des dispositifs propres à modifier la température
+et l’humidité, y compris ceux dans lesquels le
+degré hygrométrique n’est pas réglable séparément
+Réfrigérateurs, congélateurs-conservateurs et
+autres matériels, machines et appareils pour la
+production du froid, à équipement électrique ou
+autre; pompes à chaleur autres que les machines
+et appareils pour le conditionnement de l’air du
+no 8415
 
-Fabrication dans laquelle:
-– la valeur de toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du produit, et
-– dans la limite indiquée ci-dessus, la valeur de
-toutes les matières du no 8431 utilisées ne doit pas
-excéder 10 % du prix départ usine du produit
-
-8429
-
-Bouteurs (bulldozers), bouteurs biais (angledozers), niveleuses, décapeuses (scrapers), pelles
-mécaniques, excavateurs, chargeuses et chargeuses-pelleteuses, compacteuses et rouleaux compresseurs, autopropulsés:
-– rouleaux compresseurs
 Fabrication dans laquelle la valeur de toutes les
 matières utilisées ne doit pas excéder 40 % du prix
 départ usine du produit
-– autres
-Fabrication dans laquelle:
-– la valeur de toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du produit, et
-– dans la limite indiquée ci-dessus, la valeur de
-toutes les matières du no 8431 utilisées ne doit pas
-excéder 10 % du prix départ usine du produit
-Autres machines et appareils de terrassement,
-Fabrication dans laquelle:
-nivellement, décapage, excavation, compactage, – la valeur de toutes les matières utilisées ne doit pas
-extraction ou forage de la terre, des minéraux ou
-excéder 40 % du prix départ usine du produit, et
-des minerais; sonnettes de battage et machines
-– dans la limite indiquée ci-dessus, la valeur de
-pour l’arrachage des pieux; chasse-neige
-toutes les matières du no 8431 utilisées ne doit pas
-excéder 10 % du prix départ usine du produit
-Parties reconnaissables comme étant exclusiveFabrication dans laquelle la valeur de toutes les
-ment ou principalement destinées aux rouleaux
-matières utilisées ne doit pas excéder 40 % du prix
-compresseurs
-départ usine du produit
 
-8430
+8418
 
-ex 8431
+ex 8419
 
 116
 
 ou
 
+Fabrication:
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit,
+– dans laquelle la valeur de toutes les matières
+utilisées ne doit pas excéder 40 % du prix départ
+usine du produit, et
+– dans laquelle la valeur de toutes les matières non
+originaires utilisées ne doit pas excéder la valeur
+de toutes les matières originaires utilisées
+Machines pour les industries du bois, de la pâte à Fabrication dans laquelle:
+papier, du papier et du carton
+– la valeur de toutes les matières utilisées ne doit
+pas excéder 40 % du prix départ usine du produit,
+et
+– dans la limite indiquée ci-dessus, la valeur de
+toutes les matières de la même position que le
+produit utilisées ne doit pas excéder 25 % du prix
+départ usine du produit
+
 (4)
 
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
-excéder 30 % du prix départ usine du
+excéder 25 % du prix départ usine du
 produit
 
-Fabrication dans laquelle la valeur de
-toutes les matières utilisées ne doit pas
-excéder 30 % du prix départ usine du
-produit
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
 excéder 30 % du prix départ usine du
@@ -7822,12 +7773,169 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 (3)
 
-8439
+8420
 
+Calandres et laminoirs, autres que pour les
+métaux ou le verre, et cylindres pour ces machines
+
+8423
+
+8425 à 8428
+
+8429
+
+117
+
+ou
+
+Fabrication dans laquelle:
+– la valeur de toutes les matières utilisées ne doit
+pas excéder 40 % du prix départ usine du produit,
+et
+– dans la limite indiquée ci-dessus, la valeur de
+toutes les matières de la même position que le
+produit utilisées ne doit pas excéder 25 % du prix
+départ usine du produit
+Appareils et instruments de pesage, y compris les Fabrication:
+bascules et balances à vérifier les pièces usinées, – à partir de matières de toute position, à
+mais à l’exclusion des balances sensibles à un
+l’exclusion des matières de la même position que
+poids de 5 cg ou moins; poids pour toutes balanle produit, et
+ces
+– dans laquelle la valeur de toutes les matières
+utilisées ne doit pas excéder 40 % du prix départ
+usine du produit
+Machines et appareils de levage, de chargement, Fabrication dans laquelle:
+de déchargement ou de manutention
+– la valeur de toutes les matières utilisées ne doit
+pas excéder 40 % du prix départ usine du produit,
+et
+– dans la limite indiquée ci-dessus, la valeur de
+toutes les matières du no 8431 utilisées ne doit pas
+excéder 10 % du prix départ usine du produit
+Bouteurs (bulldozers), bouteurs biais (angledozers), niveleuses, décapeuses (scrapers), pelles
+mécaniques, excavateurs, chargeuses et chargeuses-pelleteuses, compacteuses et rouleaux compresseurs, autopropulsés:
+– rouleaux compresseurs
+Fabrication dans laquelle la valeur de toutes les
+matières utilisées ne doit pas excéder 40 % du prix
+départ usine du produit
+
+(4)
+
+Fabrication dans laquelle la valeur de
+toutes les matières utilisées ne doit pas
+excéder 30 % du prix départ usine du
+produit
+
+Fabrication dans laquelle la valeur de
+toutes les matières utilisées ne doit pas
+excéder 25 % du prix départ usine du
+produit
+
+Fabrication dans laquelle la valeur de
+toutes les matières utilisées ne doit pas
+excéder 30 % du prix départ usine du
+produit
+
+0.946.31
+
+Commerce extérieur
+
+Position SH
+
+Désignation du produit
+
+Ouvraison ou transformation appliquée à des matières non originaires conférant le caractère de produit originaire
+
+(1)
+
+(2)
+
+(3)
+
+– autres
+
+Fabrication dans laquelle:
+– la valeur de toutes les matières utilisées ne doit
+pas excéder 40 % du prix départ usine du produit,
+et
+– dans la limite indiquée ci-dessus, la valeur de
+toutes les matières du no 8431 utilisées ne doit pas
+excéder 10 % du prix départ usine du produit
+Fabrication dans laquelle:
+– la valeur de toutes les matières utilisées ne doit
+pas excéder 40 % du prix départ usine du produit,
+et
+– dans la limite indiquée ci-dessus, la valeur de
+toutes les matières du no 8431 utilisées ne doit pas
+excéder 10 % du prix départ usine du produit
+Fabrication dans laquelle la valeur de toutes les
+matières utilisées ne doit pas excéder 40 % du prix
+départ usine du produit
+Fabrication dans laquelle:
+– la valeur de toutes les matières utilisées ne doit
+pas excéder 40 % du prix départ usine du produit,
+et
+– dans la limite indiquée ci-dessus, la valeur de
+toutes les matières de la même position que le
+produit utilisées ne doit pas excéder 25 % du prix
+départ usine du produit
+
+8430
+
+Autres machines et appareils de terrassement,
+nivellement, décapage, excavation, compactage,
+extraction ou forage de la terre, des minéraux ou
+des minerais; sonnettes de battage et machines
+pour l’arrachage des pieux; chasse-neige
+
+ex 8431
+
+Parties reconnaissables comme étant exclusivement ou principalement destinées aux rouleaux
+compresseurs
 Machines et appareils pour la fabrication de la
 pâte de matières fibreuses cellulosiques ou pour
 la fabrication ou le finissage du papier ou du
 carton
+
+8439
+
+118
+
+ou
+
+(4)
+
+Fabrication dans laquelle la valeur de
+toutes les matières utilisées ne doit pas
+excéder 30 % du prix départ usine du
+produit
+
+Fabrication dans laquelle la valeur de
+toutes les matières utilisées ne doit pas
+excéder 30 % du prix départ usine du
+produit
+
+Fabrication dans laquelle la valeur de
+toutes les matières utilisées ne doit pas
+excéder 30 % du prix départ usine du
+produit
+
+0.946.31
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+
+Position SH
+
+Désignation du produit
+
+Ouvraison ou transformation appliquée à des matières non originaires conférant le caractère de produit originaire
+
+(1)
+
+(2)
+
+(3)
 
 8441
 
@@ -7845,15 +7953,9 @@ Machines utilisées dans l’industrie textile des
 nos 8444 à 8447
 
 Fabrication dans laquelle:
-– la valeur de toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du produit, et
-– dans la limite indiquée ci-dessus, la valeur de
-toutes les matières de la même position que le
-produit utilisées ne doit pas excéder 25 % du prix
-départ usine du produit
-Fabrication dans laquelle:
-– la valeur de toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du produit, et
+– la valeur de toutes les matières utilisées ne doit
+pas excéder 40 % du prix départ usine du produit,
+et
 – dans la limite indiquée ci-dessus, la valeur de
 toutes les matières de la même position que le
 produit utilisées ne doit pas excéder 25 % du prix
@@ -7866,7 +7968,7 @@ départ usine du produit
 ex 8448
 8452
 
-117
+119
 
 ou
 
@@ -7889,11 +7991,6 @@ toutes les matières utilisées ne doit pas
 excéder 30 % du prix départ usine du
 produit
 
-Fabrication dans laquelle la valeur de
-toutes les matières utilisées ne doit pas
-excéder 30 % du prix départ usine du
-produit
-
 0.946.31
 
 Commerce extérieur
@@ -7910,8 +8007,6 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 (3)
 
-ou
-
 – machines à coudre, piquant uniquement le
 point de navette, dont la tête pèse au plus
 16 kg sans moteur ou 17 kg avec moteur
@@ -7921,15 +8016,16 @@ point de navette, dont la tête pèse au plus
 
 8480
 
-8482
+120
 
-118
+ou
 
 Fabrication dans laquelle:
-– la valeur de toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du produit,
+– la valeur de toutes les matières utilisées ne doit
+pas excéder 40 % du prix départ usine du produit,
 – la valeur de toutes les matières non originaires
-utilisées dans l’assemblage de la tête (moteur exclu) ne doit pas excéder la valeur de toutes les matières originaires utilisées, et
+utilisées dans l’assemblage de la tête (moteur exclu) ne doit pas excéder la valeur de toutes les
+matières originaires utilisées, et
 – les mécanismes de tension du fil, le mécanisme du
 crochet et le mécanisme zigzag doivent
 être originaires
@@ -7955,21 +8051,8 @@ départ usine du produit
 métaux (autres que les lingotières), les carbures
 métalliques, le verre, les matières minérales, le
 caoutchouc ou les matières plastiques
-Roulements à billes, à galets, à rouleaux ou à
-Fabrication:
-aiguilles
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
-– dans laquelle la valeur de toutes les matières
-utilisées ne doit pas excéder 40 % du prix départ
-usine du produit
 
 (4)
-
-Fabrication dans laquelle la valeur de
-toutes les matières utilisées ne doit pas
-excéder 25 % du prix départ usine du
-produit
 
 0.946.31
 
@@ -7987,15 +8070,33 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 (3)
 
+8482
+
+Roulements à billes, à galets, à rouleaux ou à
+aiguilles
+
 8484
+
+Fabrication:
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
+– dans laquelle la valeur de toutes les matières
+utilisées ne doit pas excéder 40 % du prix départ
+usine du produit
+Fabrication dans laquelle la valeur de toutes les
+matières utilisées ne doit pas excéder 40 % du prix
+départ usine du produit
 
 Joints métalloplastiques; jeux ou assortiments de
 joints de composition différente présentés en
 pochettes, enveloppes ou emballages analogues;
 joints d’étanchéité mécaniques
-– Machines-outils travaillant par enlèvement de
+– Machines-outils travaillant par enlèvement de Fabrication dans laquelle la valeur de toutes les
 toute matière et opérant par laser ou autre
-faisceau de lumière ou de photons, par ultrasons, par électro-érosion, par procédés électrochimiques, par faisceaux d’électrons, par
+matières utilisées ne doit pas excéder 40 % du prix
+faisceau de lumière ou de photons, par ultra- départ usine du produit
+sons, par électro-érosion, par procédés électrochimiques, par faisceaux d’électrons, par
 faisceaux ioniques ou par jet de plasma, leurs
 parties et accessoires
 – Machines (y compris les presses) à rouler,
@@ -8009,40 +8110,18 @@ leurs parties et accessoires
 – Les instruments de traçage masqueurs conçus
 pour la production de masques à partir de
 substrats recouverts d’une résine photosensible; leurs parties et accessoires;
-– Moules, pour le moulage par injection ou par
-compression
-
-Fabrication dans laquelle la valeur de toutes les
-matières utilisées ne doit pas excéder 40 % du prix
-départ usine du produit
 
 ex 8486
 
-– Machines et appareils de levage, de chargement, de déchargement ou de manutention
-
-119
+121
 
 ou
 
 (4)
 
-Fabrication dans laquelle la valeur de toutes les
-matières utilisées ne doit pas excéder 40 % du prix
-départ usine du produit
-
-Fabrication dans laquelle la valeur de toutes les
-matières utilisées ne doit pas excéder 50 % du prix
-départ usine du produit
-Fabrication dans laquelle:
-– la valeur de toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du produit, et
-– dans la limite indiquée ci-dessus, la valeur de
-toutes les matières du no 8431 utilisées ne doit pas
-excéder 10 % du prix départ usine du produit
-
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
-excéder 30 % du prix départ usine du
+excéder 25 % du prix départ usine du
 produit
 
 0.946.31
@@ -8061,6 +8140,25 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 (3)
 
+– Moules, pour le moulage par injection ou par
+compression
+
+Fabrication dans laquelle la valeur de toutes les
+matières utilisées ne doit pas excéder 50 % du prix
+départ usine du produit
+Fabrication dans laquelle:
+– la valeur de toutes les matières utilisées ne doit
+pas excéder 40 % du prix départ usine du produit,
+et
+– dans la limite indiquée ci-dessus, la valeur de
+toutes les matières du no 8431 utilisées ne doit pas
+excéder 10 % du prix départ usine du produit
+Fabrication dans laquelle la valeur de toutes les
+matières utilisées ne doit pas excéder 40 % du prix
+départ usine du produit
+
+– Machines et appareils de levage, de chargement, de déchargement ou de manutention
+
 8487
 
 Parties de machines ou d’appareils, non dénommées ni comprises ailleurs dans le présent
@@ -8068,54 +8166,34 @@ chapitre, ne comportant pas de connexions
 électriques, de parties isolées électriquement, de
 bobinages, de contacts ni d’autres caractéristiques électriques
 
-Fabrication dans laquelle la valeur de toutes les
-matières utilisées ne doit pas excéder 40 % du prix
-départ usine du produit
-
 ex Chapitre 85 Machines, appareils et matériels électriques et
 leurs parties; appareils d’enregistrement ou de
 reproduction du son; appareils d’enregistrement
 ou de reproduction des images et du son en
 télévision, et parties et accessoires de ces appareils; à l’exclusion des:
 8501
+
+122
+
 Moteurs et machines génératrices, électriques, à
 l’exclusion des groupes électrogènes
-
-8502
-
-Groupes électrogènes et convertisseurs rotatifs électriques
-
-ex 8504
-
-Unités d’alimentation électrique du type utilisé
-avec les machines automatiques de traitement de
-l’information
-
-120
 
 ou
 
 Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
 – dans laquelle la valeur de toutes les matières
 utilisées ne doit pas excéder 40 % du prix départ
 usine du produit
 Fabrication dans laquelle:
-– la valeur de toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du produit, et
+– la valeur de toutes les matières utilisées ne doit
+pas excéder 40 % du prix départ usine du produit,
+et
 – dans la limite indiquée ci-dessus, la valeur de
 toutes les matières du no 8503 utilisées ne doit pas
 excéder 10 % du prix départ usine du produit
-Fabrication dans laquelle:
-– la valeur de toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du produit, et
-– dans la limite indiquée ci-dessus, la valeur de
-toutes les matières des no 8501 et 8503 utilisées ne
-doit pas excéder 10 % du prix départ usine du produit
-Fabrication dans laquelle la valeur de toutes les
-matières utilisées ne doit pas excéder 40 % du prix
-départ usine du produit
 
 (4)
 
@@ -8123,10 +8201,12 @@ Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
 excéder 30 % du prix départ usine du
 produit
+
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
 excéder 30 % du prix départ usine du
 produit
+
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
 excéder 30 % du prix départ usine du
@@ -8148,46 +8228,87 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 (3)
 
+8502
+
+Groupes électrogènes et convertisseurs rotatifs électriques
+
+ex 8504
 ex 8517
 
-Autres appareils pour la transmission ou la
-réception de la voix, d’images ou d’autres
-données, y compris les appareils pour la communication dans un réseau sans fil (tel qu’un réseau
-local ou étendu), autres que ceux des nos 8443,
-8525, 8527 ou 8528
-Microphones et leurs supports; haut-parleurs,
-même montés dans leurs enceintes; amplificateurs électriques d’audiofréquence; appareils
-électriques d’amplification du son
-
-Fabrication dans laquelle:
-– la valeur de toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du produit, et
-– la valeur de toutes les matières non originaires
-utilisées ne doit pas excéder la valeur de toutes les
-matières originaires utilisées
-Fabrication dans laquelle:
-– la valeur de toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du produit, et
-– la valeur de toutes les matières non originaires
-utilisées ne doit pas excéder la valeur de toutes les
-matières originaires utilisées
-Fabrication dans laquelle:
-– la valeur de toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du produit, et
-– la valeur de toutes les matières non originaires
-utilisées ne doit pas excéder la valeur de toutes les
-matières originaires utilisées
-Fabrication dans laquelle:
-– la valeur de toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du produit, et
-– la valeur de toutes les matières non originaires
-utilisées ne doit pas excéder la valeur de toutes les
-matières originaires utilisées
-Fabrication dans laquelle la valeur de toutes les
-matières utilisées ne doit pas excéder 40 % du prix
-départ usine du produit
-
 ex 8518
+
+123
+
+ou
+
+Fabrication dans laquelle:
+– la valeur de toutes les matières utilisées ne doit
+pas excéder 40 % du prix départ usine du produit,
+et
+– dans la limite indiquée ci-dessus, la valeur de
+toutes les matières des no 8501 et 8503 utilisées
+ne doit pas excéder 10 % du prix départ usine du
+produit
+Unités d’alimentation électrique du type utilisé
+Fabrication dans laquelle la valeur de toutes les
+avec les machines automatiques de traitement de matières utilisées ne doit pas excéder 40 % du prix
+l’information
+départ usine du produit
+Autres appareils pour la transmission ou la
+Fabrication dans laquelle:
+réception de la voix, d’images ou d’autres
+– la valeur de toutes les matières utilisées ne doit
+données, y compris les appareils pour la commupas excéder 40 % du prix départ usine du produit,
+nication dans un réseau sans fil (tel qu’un réseau
+et
+local ou étendu), autres que ceux des nos 8443,
+– la valeur de toutes les matières non originaires
+8525, 8527 ou 8528
+utilisées ne doit pas excéder la valeur de toutes les
+matières originaires utilisées
+Microphones et leurs supports; haut-parleurs,
+Fabrication dans laquelle:
+même montés dans leurs enceintes; amplifica– la valeur de toutes les matières utilisées ne doit
+teurs électriques d’audiofréquence; appareils
+pas excéder 40 % du prix départ usine du produit,
+électriques d’amplification du son
+et
+– la valeur de toutes les matières non originaires
+utilisées ne doit pas excéder la valeur de toutes les
+matières originaires utilisées
+
+(4)
+
+Fabrication dans laquelle la valeur de
+toutes les matières utilisées ne doit pas
+excéder 30 % du prix départ usine du
+produit
+
+Fabrication dans laquelle la valeur de
+toutes les matières utilisées ne doit pas
+excéder 25 % du prix départ usine du
+produit
+
+Fabrication dans laquelle la valeur de
+toutes les matières utilisées ne doit pas
+excéder 25 % du prix départ usine du
+produit
+
+0.946.31
+
+Commerce extérieur
+
+Position SH
+
+Désignation du produit
+
+Ouvraison ou transformation appliquée à des matières non originaires conférant le caractère de produit originaire
+
+(1)
+
+(2)
+
+(3)
 
 8519
 
@@ -8202,11 +8323,44 @@ de signaux vidéophoniques
 
 8522
 
+Fabrication dans laquelle:
+– la valeur de toutes les matières utilisées ne doit
+pas excéder 40 % du prix départ usine du produit,
+et
+– la valeur de toutes les matières non originaires
+utilisées ne doit pas excéder la valeur de toutes les
+matières originaires utilisées
+Fabrication dans laquelle:
+– la valeur de toutes les matières utilisées ne doit
+pas excéder 40 % du prix départ usine du produit,
+et
+– la valeur de toutes les matières non originaires
+utilisées ne doit pas excéder la valeur de toutes les
+matières originaires utilisées
+Fabrication dans laquelle la valeur de toutes les
+matières utilisées ne doit pas excéder 40 % du prix
+départ usine du produit
+
 Parties et accessoires reconnaissables comme
 étant exclusivement ou principalement destinés
 aux appareils des nos 8519 à 8521
+Disques, bandes, dispositifs de stockage rémanent des données à base de semi-conducteurs,
+«cartes intelligentes» et autres supports pour
+l’enregistrement du son ou pour enregistrements
+analogues, même enregistrés, y compris les
+matrices et moules galvaniques pour la fabrication des disques, à l’exclusion des produits du
+chap. 37
+– Disques, bandes et autres dispositifs de
+Fabrication dans laquelle la valeur de toutes les
+stockage rémanent des données et autres sup- matières utilisées ne doit pas excéder 40 % du prix
+ports pour l’enregistrement du son ou pour
+départ usine du produit
+enregistrements analogues, vierges, à
+l’exclusion des produits du chap. 37
 
-121
+8523
+
+124
 
 ou
 
@@ -8214,16 +8368,9 @@ ou
 
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
-excéder 25 % du prix départ usine du
-produit
-Fabrication dans laquelle la valeur de
-toutes les matières utilisées ne doit pas
-excéder 25 % du prix départ usine du
-produit
-Fabrication dans laquelle la valeur de
-toutes les matières utilisées ne doit pas
 excéder 30 % du prix départ usine du
 produit
+
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
 excéder 30 % du prix départ usine du
@@ -8231,7 +8378,7 @@ produit
 
 0.946.31
 
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Position SH
 
@@ -8245,52 +8392,40 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 (3)
 
-8523
-
-Disques, bandes, dispositifs de stockage rémanent des données à base de semi-conducteurs,
-«cartes intelligentes» et autres supports pour
-l’enregistrement du son ou pour enregistrements
-analogues, même enregistrés, y compris les
-matrices et moules galvaniques pour la fabrication des disques, à l’exclusion des produits du
-chap. 37
-– Disques, bandes et autres dispositifs de
-stockage rémanent des données et autres supports pour l’enregistrement du son ou pour
-enregistrements analogues, vierges, à
-l’exclusion des produits du chap. 37
-– Disques, bandes et autres dispositifs de
-stockage rémanent des données et autres supports pour l’enregistrement du son ou pour
-enregistrements analogues, enregistrés, à
-l’exclusion des produits du chap. 37
-
 ou
 
-Fabrication dans laquelle la valeur de toutes les
-matières utilisées ne doit pas excéder 40 % du prix
-départ usine du produit
-
+– Disques, bandes et autres dispositifs de
 Fabrication dans laquelle:
-– la valeur de toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du produit, et
+stockage rémanent des données et autres sup- – la valeur de toutes les matières utilisées ne doit
+ports pour l’enregistrement du son ou pour
+pas excéder 40 % du prix départ usine du produit,
+enregistrements analogues, enregistrés, à
+et
+l’exclusion des produits du chap. 37
 – dans la limite indiquée ci-dessus, la valeur de
 toutes les matières du no 8523 utilisées ne doit pas
 excéder 10 % du prix départ usine du produit
 – Matrices et moules galvaniques pour la
 Fabrication dans laquelle:
-fabrication des disques, à l’exclusion des pro- – la valeur de toutes les matières utilisées ne doit pas
-duits du chap. 37
-excéder 40 % du prix départ usine du produit, et
+fabrication des disques, à l’exclusion des
+– la valeur de toutes les matières utilisées ne doit
+produits du chap. 37
+pas excéder 40 % du prix départ usine du produit,
+et
 – dans la limite indiquée ci-dessus, la valeur de
 toutes les matières du no 8523 utilisées ne doit pas
 excéder 10 % du prix départ usine du produit
-– Cartes à déclenchement par effet de proximité Fabrication:
-et cartes à puce comportant deux circuits élec- – à partir de matières de toute position, à l’exclusion
-troniques intégrés ou plus
-des matières de la même position que le produit, et
+– Cartes à déclenchement par effet de proximi- Fabrication:
+té et cartes à puce comportant deux circuits
+– à partir de matières de toute position, à
+électroniques intégrés ou plus
+l’exclusion des matières de la même position que
+le produit, et
 – dans laquelle la valeur de toutes les matières
 utilisées ne doit pas excéder 40 % du prix départ
 usine du produit
 
-122
+125
 
 (4)
 
@@ -8298,10 +8433,12 @@ Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
 excéder 30 % du prix départ usine du
 produit
+
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
 excéder 30 % du prix départ usine du
 produit
+
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
 excéder 30 % du prix départ usine du
@@ -8309,7 +8446,7 @@ produit
 
 0.946.31
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+Commerce extérieur
 
 Position SH
 
@@ -8329,15 +8466,14 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 8526
 
-8527
-
-123
+126
 
 ou
 
 Fabrication dans laquelle:
-– la valeur de toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du produit, et
+– la valeur de toutes les matières utilisées ne doit
+pas excéder 40 % du prix départ usine du produit,
+et
 – dans la limite indiquée ci-dessus, la valeur de
 toutes les matières des nos 8541 et 8542 utilisées
 ne doit pas excéder 10 % du prix départ usine du
@@ -8349,29 +8485,22 @@ grâce à l’introduction sélective d’un dopant adéquat,
 qu’il soit ou non assemblée et/ou testée dans un pays
 autre que ceux visés à l’art. 3
 Appareils d’émission pour la radiodiffusion ou la Fabrication dans laquelle:
-– la valeur de toutes les matières utilisées ne doit pas
 télévision, même incorporant un appareil de
-excéder 40 % du prix départ usine du produit, et
+– la valeur de toutes les matières utilisées ne doit
+pas excéder 40 % du prix départ usine du produit,
 réception ou un appareil d’enregistrement ou de
-– la valeur de toutes les matières non originaires
 reproduction du son; caméras de télévision,
-utilisées ne doit pas excéder la valeur de toutes les
-appareils photographiques numériques et camésmatières originaires utilisées
+et
+appareils photographiques numériques et camés- – la valeur de toutes les matières non originaires
 copes
-Appareils de radiodétection et de radiosondage
-Fabrication dans laquelle:
-(radars), appareils de radionavigation et appareils – la valeur de toutes les matières utilisées ne doit pas
-de radiotélécommande
-excéder 40 % du prix départ usine du produit, et
-– la valeur de toutes les matières non originaires
 utilisées ne doit pas excéder la valeur de toutes les
 matières originaires utilisées
-Appareils récepteurs pour la radiodiffusion,
+Appareils de radiodétection et de radiosondage
 Fabrication dans laquelle:
-même combinés, sous une même enveloppe, à un – la valeur de toutes les matières utilisées ne doit pas
-appareil d’enregistrement ou de reproduction du
-excéder 40 % du prix départ usine du produit, et
-son ou à un appareil d’horlogerie
+(radars), appareils de radionavigation et appareils – la valeur de toutes les matières utilisées ne doit
+de radiotélécommande
+pas excéder 40 % du prix départ usine du produit,
+et
 – la valeur de toutes les matières non originaires
 utilisées ne doit pas excéder la valeur de toutes les
 matières originaires utilisées
@@ -8387,10 +8516,88 @@ Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
 excéder 25 % du prix départ usine du
 produit
+
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
 excéder 25 % du prix départ usine du
 produit
+
+0.946.31
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+
+Position SH
+
+Désignation du produit
+
+Ouvraison ou transformation appliquée à des matières non originaires conférant le caractère de produit originaire
+
+(1)
+
+(2)
+
+(3)
+
+8527
+
+Appareils récepteurs pour la radiodiffusion,
+Fabrication dans laquelle:
+même combinés, sous une même enveloppe, à un – la valeur de toutes les matières utilisées ne doit
+appareil d’enregistrement ou de reproduction du
+pas excéder 40 % du prix départ usine du produit,
+son ou à un appareil d’horlogerie
+et
+– la valeur de toutes les matières non originaires
+utilisées ne doit pas excéder la valeur de toutes les
+matières originaires utilisées
+Moniteurs et projecteurs, n’incorporant pas
+d’appareil de réception de télévision; appareils
+récepteurs de télévision, même incorporant un
+appareil récepteur de radiodiffusion ou un
+appareil d’enregistrement ou de reproduction du
+son ou des images
+Fabrication dans laquelle la valeur de toutes les
+– Moniteurs et projecteurs, n’incorporant pas
+d’appareil de réception de télévision, des ty- matières utilisées ne doit pas excéder 40 % du prix
+pes exclusivement ou principalement destinés départ usine du produit
+à une machine automatique de traitement de
+l’information du no 8471
+– Autres moniteurs et projecteurs,
+Fabrication dans laquelle:
+n’incorporant pas d’appareil de réception de – la valeur de toutes les matières utilisées ne doit
+télévision; Appareils récepteurs de télévision,
+pas excéder 40 % du prix départ usine du produit,
+même incorporant un appareil récepteur de
+et
+radiodiffusion ou un appareil
+– la valeur de toutes les matières non originaires
+d’enregistrement ou de reproduction du son
+utilisées ne doit pas excéder la valeur de toutes les
+ou des images
+matières originaires utilisées
+Parties reconnaissables comme étant exclusivement ou principalement destinées aux appareils
+des nos 8525 à 8528:
+– reconnaissables comme étant exclusivement Fabrication dans laquelle la valeur de toutes les
+matières utilisées ne doit pas excéder 40 % du prix
+ou principalement destinées aux appareils
+départ usine du produit
+d’enregistrement ou de reproduction vidéophoniques
+
+8528
+
+8529
+
+127
+
+ou
+
+(4)
+
+Fabrication dans laquelle la valeur de
+toutes les matières utilisées ne doit pas
+excéder 25 % du prix départ usine du
+produit
+
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
 excéder 25 % du prix départ usine du
@@ -8412,107 +8619,41 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 (3)
 
-8528
-
-Moniteurs et projecteurs, n’incorporant pas
-d’appareil de réception de télévision; appareils
-récepteurs de télévision, même incorporant un
-appareil récepteur de radiodiffusion ou un
-appareil d’enregistrement ou de reproduction du
-son ou des images
-– Moniteurs et projecteurs, n’incorporant pas
-d’appareil de réception de télévision, des types exclusivement ou principalement destinés
-à une machine automatique de traitement de
-l’information du no 8471
-– Autres moniteurs et projecteurs, n’incorporant
-pas d’appareil de réception de télévision; Appareils récepteurs de télévision, même incorporant un appareil récepteur de radiodiffusion
-ou un appareil d’enregistrement ou de reproduction du son ou des images
-Parties reconnaissables comme étant exclusivement ou principalement destinées aux appareils
-des nos 8525 à 8528:
-– reconnaissables comme étant exclusivement
-ou principalement destinées aux appareils
-d’enregistrement ou de reproduction vidéophoniques
 – reconnaissables comme étant exclusivement
 ou principalement destinées aux moniteurs et
 projecteurs, n’incorporant pas d’appareil de
-réception de télévision, des types exclusivement ou principalement destinés à une machine automatique de traitement de l’information
-du no 8471
-
-8529
-
-124
-
-ou
-
-(4)
-
-Fabrication dans laquelle la valeur de toutes les
-matières utilisées ne doit pas excéder 40 % du prix
-départ usine du produit
-Fabrication dans laquelle:
-– la valeur de toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du produit, et
-– la valeur de toutes les matières non originaires
-utilisées ne doit pas excéder la valeur de toutes les
-matières originaires utilisées
-
-Fabrication dans laquelle la valeur de
-toutes les matières utilisées ne doit pas
-excéder 25 % du prix départ usine du
-produit
-
-Fabrication dans laquelle la valeur de toutes les
-matières utilisées ne doit pas excéder 40 % du prix
-départ usine du produit
-Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
-– dans laquelle la valeur de toutes les matières
-utilisées ne doit pas excéder 40 % du prix départ
-usine du produit
-
-Fabrication dans laquelle la valeur de
-toutes les matières utilisées ne doit pas
-excéder 30 % du prix départ usine du
-produit
-
-0.946.31
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
-
-Position SH
-
-Désignation du produit
-
-Ouvraison ou transformation appliquée à des matières non originaires conférant le caractère de produit originaire
-
-(1)
-
-(2)
-
-(3)
-
+réception de télévision, des types exclusivement ou principalement destinés à une machine automatique de traitement de
+l’information du no 8471
 – autres
 
 8535
 
 8536
 
-125
+128
 
 ou
 
+Fabrication:
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
+– dans laquelle la valeur de toutes les matières
+utilisées ne doit pas excéder 40 % du prix départ
+usine du produit
 Fabrication dans laquelle:
-– la valeur de toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du produit, et
+– la valeur de toutes les matières utilisées ne doit
+pas excéder 40 % du prix départ usine du produit,
+et
 – la valeur de toutes les matières non originaires
 utilisées ne doit pas excéder la valeur de toutes les
 matières originaires utilisées
 Appareillage pour la coupure, le sectionnement, Fabrication dans laquelle:
-la protection, le branchement, le raccordement ou – la valeur de toutes les matières utilisées ne doit pas
+la protection, le branchement, le raccordement ou – la valeur de toutes les matières utilisées ne doit
 la connexion des circuits électriques pour une
-excéder 40 % du prix départ usine du produit, et
+pas excéder 40 % du prix départ usine du produit,
 tension excédant 1000 V
+et
 – dans la limite indiquée ci-dessus, la valeur de
 toutes les matières du no 8538 utilisées ne doit pas
 excéder 10 % du prix départ usine du produit
@@ -8522,15 +8663,61 @@ la connexion des circuits électriques pour une
 tension n’excédant pas 1000 V; connecteurs pour
 fibres optiques, faisceaux ou câbles de fibres
 optiques:
-– Appareillage pour la coupure, le sectionneFabrication dans laquelle:
-ment, la protection, le branchement, le raccor- – la valeur de toutes les matières utilisées ne doit pas
-dement ou la connexion des circuits électriexcéder 40 % du prix départ usine du produit, et
-ques pour une tension n’excédant pas 1000 V – dans la limite indiquée ci-dessus, la valeur de
+
+(4)
+
+Fabrication dans laquelle la valeur de
+toutes les matières utilisées ne doit pas
+excéder 30 % du prix départ usine du
+produit
+
+Fabrication dans laquelle la valeur de
+toutes les matières utilisées ne doit pas
+excéder 25 % du prix départ usine du
+produit
+
+Fabrication dans laquelle la valeur de
+toutes les matières utilisées ne doit pas
+excéder 30 % du prix départ usine du
+produit
+
+0.946.31
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+
+Position SH
+
+Désignation du produit
+
+Ouvraison ou transformation appliquée à des matières non originaires conférant le caractère de produit originaire
+
+(1)
+
+(2)
+
+(3)
+
+– Appareillage pour la coupure, le sectionnement, la protection, le branchement, le raccordement ou la connexion des circuits électriques pour une tension n’excédant pas
+1000 V
+
+Fabrication dans laquelle:
+– la valeur de toutes les matières utilisées ne doit
+pas excéder 40 % du prix départ usine du produit,
+et
+– dans la limite indiquée ci-dessus, la valeur de
 toutes les matières du no 8538 utilisées ne doit pas
 excéder 10 % du prix départ usine du produit
+
 – Connecteurs pour fibres optiques, faisceaux
 ou câbles de fibres optiques
 – en matières plastiques
+
+8537
+
+129
+
+ou
+
 Fabrication dans laquelle la valeur de toutes les
 matières utilisées ne doit pas excéder 50 % du prix
 départ usine du produit
@@ -8538,13 +8725,29 @@ départ usine du produit
 Fabrication à partir de matières de toute position, à
 l’exclusion des matières de la même position que le
 produit
+– en cuivre
+Fabrication:
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
+– dans laquelle la valeur de toutes les matières
+utilisées ne doit pas excéder 50 % du prix départ
+usine du produit
+Tableaux, panneaux, consoles, pupitres, armoires Fabrication dans laquelle:
+et autres supports comportant plusieurs appareils – la valeur de toutes les matières utilisées ne doit
+des nos 8535 ou 8536, pour la commande ou la
+pas excéder 40 % du prix départ usine du produit,
+distribution électrique, y compris ceux incorpoet
+rant des instruments ou appareils du chap. 90
+– dans la limite indiquée ci-dessus, la valeur de
+ainsi que les appareils de commande numérique,
+toutes les matières du no 8538 utilisées ne doit pas
+excéder 10 % du prix départ usine du produit
+autres que les appareils de commutation du
+no 8517
 
 (4)
 
-Fabrication dans laquelle la valeur de
-toutes les matières utilisées ne doit pas
-excéder 25 % du prix départ usine du
-produit
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
 excéder 30 % du prix départ usine du
@@ -8571,60 +8774,47 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 (3)
 
-ou
-
-– en cuivre
-
-8537
-
 ex 8541
 
-8542
-
-126
-
-Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
-– dans laquelle la valeur de toutes les matières
-utilisées ne doit pas excéder 50 % du prix départ
-usine du produit
-Tableaux, panneaux, consoles, pupitres, armoires Fabrication dans laquelle:
-et autres supports comportant plusieurs appareils – la valeur de toutes les matières utilisées ne doit pas
-des nos 8535 ou 8536, pour la commande ou la
-excéder 40 % du prix départ usine du produit, et
-distribution électrique, y compris ceux incorpo- – dans la limite indiquée ci-dessus, la valeur de
-rant des instruments ou appareils du chap. 90
-toutes les matières du no 8538 utilisées ne doit pas
-ainsi que les appareils de commande numérique,
-excéder 10 % du prix départ usine du produit
-autres que les appareils de commutation du
-no 8517
 Diodes, transistors et dispositifs similaires à
 Fabrication:
 semi-conducteurs, à l’exclusion des disques
-– à partir de matières de toute position, à l’exclusion
+– à partir de matières de toute position, à
 (wafers) non encore découpés en microplaquettes
-des matières de la même position que le produit, et
+l’exclusion des matières de la même position que
+le produit, et
 – dans laquelle la valeur de toutes les matières
 utilisées ne doit pas excéder 40 % du prix départ
 usine du produit
 Circuits intégrés électroniques
 – Circuits intégrés monolithiques
 Fabrication dans laquelle:
-– la valeur de toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du produit, et
+– la valeur de toutes les matières utilisées ne doit
+pas excéder 40 % du prix départ usine du produit,
+et
 – dans la limite indiquée ci-dessus, la valeur de
-toutes les matières des no 8541 et 8542 utilisées ne
-doit pas excéder 10 % du prix départ usine du produit
+toutes les matières des no 8541 et 8542 utilisées
+ne doit pas excéder 10 % du prix départ usine du
+produit
+ou
+L’opération de diffusion, dans laquelle les circuits
+intégrés sont formés sur un support semi-conducteur,
+grâce à l’introduction sélective d’un dopant adéquat,
+qu’il soit ou non assemblée et/ou testée dans un pays
+autre que ceux visés à l’art. 3
+– Puces multiples faisant partie de machines ou Fabrication dans laquelle la valeur de toutes les
+matières utilisées ne doit pas excéder 40 % du prix
+d’appareils, non dénommées ni comprises
+départ usine du produit
+ailleurs dans le présent chapitre
+
+8542
+
+130
+
 ou
 
 (4)
-
-Fabrication dans laquelle la valeur de
-toutes les matières utilisées ne doit pas
-excéder 30 % du prix départ usine du
-produit
 
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
@@ -8652,18 +8842,28 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 (3)
 
-– Puces multiples faisant partie de machines ou
-d’appareils, non dénommées ni comprises
-ailleurs dans le présent chapitre
 – autres
+
+Fabrication dans laquelle:
+– la valeur de toutes les matières utilisées ne doit
+pas excéder 40 % du prix départ usine du produit,
+et
+– dans la limite indiquée ci-dessus, la valeur de
+toutes les matières des nos 8541 et 8542 utilisées
+ne doit pas excéder 10 % du prix départ usine du
+produit
+Fabrication dans laquelle la valeur de toutes les
+matières utilisées ne doit pas excéder 40 % du prix
+départ usine du produit
 
 8544
 
 8545
 
 8546
+8547
 
-127
+131
 
 Fils, câbles (y compris les câbles coaxiaux) et
 autres conducteurs isolés pour l’électricité
@@ -8678,21 +8878,6 @@ Isolateurs en toutes matières pour l’électricité
 
 ou
 
-L’opération de diffusion, dans laquelle les circuits
-intégrés sont formés sur un support semi-conducteur,
-grâce à l’introduction sélective d’un dopant adéquat,
-qu’il soit ou non assemblée et/ou testée dans un pays
-autre que ceux visés à l’art. 3
-Fabrication dans laquelle la valeur de toutes les
-matières utilisées ne doit pas excéder 40 % du prix
-départ usine du produit
-Fabrication dans laquelle:
-– la valeur de toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du produit, et
-– dans la limite indiquée ci-dessus, la valeur de
-toutes les matières des nos 8541 et 8542 utilisées
-ne doit pas excéder 10 % du prix départ usine du
-produit
 Fabrication dans laquelle la valeur de toutes les
 matières utilisées ne doit pas excéder 40 % du prix
 départ usine du produit
@@ -8700,9 +8885,13 @@ départ usine du produit
 Fabrication dans laquelle la valeur de toutes les
 matières utilisées ne doit pas excéder 40 % du prix
 départ usine du produit
-Fabrication dans laquelle la valeur de toutes les
-matières utilisées ne doit pas excéder 40 % du prix
-départ usine du produit
+Pièces isolantes, entièrement en matières isolan- Fabrication dans laquelle la valeur de toutes les
+tes ou comportant de simples pièces métalliques matières utilisées ne doit pas excéder 40 % du prix
+d’assemblage (douilles à pas de vis, par exemple) départ usine du produit
+noyées dans la masse, pour machines, appareils
+ou installations électriques, autres que les isolateurs du no 8546; tubes isolateurs et leurs pièces
+de raccordement, en métaux communs; isolés
+intérieurement
 
 (4)
 
@@ -8727,14 +8916,8 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 (3)
 
-8547
+8548
 
-Pièces isolantes, entièrement en matières isolantes ou comportant de simples pièces métalliques
-d’assemblage (douilles à pas de vis, par exemple)
-noyées dans la masse, pour machines, appareils
-ou installations électriques, autres que les isolateurs du no 8546; tubes isolateurs et leurs pièces
-de raccordement, en métaux communs; isolés
-intérieurement
 Déchets et débris de piles de batteries de piles et
 d’accumulateurs électriques; piles et batteries de
 piles électriques hors d’usage et accumulateurs
@@ -8742,12 +8925,6 @@ piles électriques hors d’usage et accumulateurs
 machines ou d’appareils, non dénommées ni
 comprises ailleurs dans le présent chapitre:
 – micro-assemblages électroniques
-
-Fabrication dans laquelle la valeur de toutes les
-matières utilisées ne doit pas excéder 40 % du prix
-départ usine du produit
-
-8548
 
 – autres
 
@@ -8757,21 +8934,25 @@ ferrées ou similaires et leurs parties; appareils
 mécaniques (y compris électromécaniques) de
 signalisation pour voies de communications; à
 l’exclusion des:
+8608
+Matériel fixe de voies ferrées ou similaires;
+appareils mécaniques (y compris électromécaniques) de signalisation, de sécurité, de contrôle ou
+de commande pour voies ferrées ou similaires,
+routières ou fluviales, aires ou parcs de stationnement, installations portuaires ou aérodromes;
+leurs parties
 
-128
+132
 
 ou
 
 Fabrication dans laquelle:
-– la valeur de toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du produit, et
+– la valeur de toutes les matières utilisées ne doit
+pas excéder 40 % du prix départ usine du produit,
+et
 – dans la limite indiquée ci-dessus, la valeur de
 toutes les matières des nos 8541 et 8542 utilisées
 ne doit pas excéder 10 % du prix départ usine du
 produit
-Fabrication dans laquelle la valeur de toutes les
-matières utilisées ne doit pas excéder 40 % du prix
-départ usine du produit
 Fabrication dans laquelle la valeur de toutes les
 matières utilisées ne doit pas excéder 40 % du prix
 départ usine du produit
@@ -8781,6 +8962,23 @@ départ usine du produit
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
 excéder 25 % du prix départ usine du
+produit
+
+Fabrication dans laquelle la valeur de toutes les
+matières utilisées ne doit pas excéder 40 % du prix
+départ usine du produit
+
+Fabrication:
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
+– dans laquelle la valeur de toutes les matières
+utilisées ne doit pas excéder 40 % du prix départ
+usine du produit
+
+Fabrication dans laquelle la valeur de
+toutes les matières utilisées ne doit pas
+excéder 30 % du prix départ usine du
 produit
 
 0.946.31
@@ -8798,20 +8996,6 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 (2)
 
 (3)
-
-8608
-
-Matériel fixe de voies ferrées ou similaires;
-Fabrication:
-appareils mécaniques (y compris électromécani- – à partir de matières de toute position, à l’exclusion
-ques) de signalisation, de sécurité, de contrôle ou
-des matières de la même position que le produit, et
-de commande pour voies ferrées ou similaires,
-– dans laquelle la valeur de toutes les matières
-routières ou fluviales, aires ou parcs de stationutilisées ne doit pas excéder 40 % du prix départ
-nement, installations portuaires ou aérodromes;
-usine du produit
-leurs parties
 
 ex Chapitre 87 Voitures automobiles, tracteurs, cycles et autres
 véhicules terrestres, leurs parties et accessoires; à
@@ -8823,17 +9007,19 @@ entrepôts, les ports ou les aéroports pour le
 transport des marchandises sur de courtes distances; chariots-tracteurs des types utilisés dans les
 gares; leurs parties
 8710
+
 Chars et automobiles blindées de combat, armés
 ou non; leurs parties
 
 8711
 
-129
-
 Motocycles (y compris les cyclomoteurs) et
 cycles équipés d’un moteur auxiliaire, avec ou
 sans side-cars; side-cars:
 – à moteur à piston alternatif, d’une cylindrée:
+– n’excédant pas 50 cm3
+
+133
 
 ou
 
@@ -8841,17 +9027,27 @@ Fabrication dans laquelle la valeur de toutes les
 matières utilisées ne doit pas excéder 40 % du prix
 départ usine du produit
 Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
 – dans laquelle la valeur de toutes les matières
 utilisées ne doit pas excéder 40 % du prix départ
 usine du produit
 Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
 – dans laquelle la valeur de toutes les matières
 utilisées ne doit pas excéder 40 % du prix départ
 usine du produit
+
+Fabrication dans laquelle:
+– la valeur de toutes les matières utilisées ne doit
+pas excéder 40 % du prix départ usine du produit,
+et
+– la valeur de toutes les matières non originaires
+utilisées ne doit pas excéder la valeur de toutes les
+matières originaires utilisées
 
 (4)
 
@@ -8864,9 +9060,10 @@ Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
 excéder 30 % du prix départ usine du
 produit
+
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
-excéder 30 % du prix départ usine du
+excéder 20 % du prix départ usine du
 produit
 
 0.946.31
@@ -8885,49 +9082,69 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 (3)
 
-– n’excédant pas 50 cm3
+ou
+
+– excédant 50 cm3
 
 ex 8712
 
 8715
 
-130
+8716
 
-ou
+134
 
 Fabrication dans laquelle:
-– la valeur de toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du produit, et
-– la valeur de toutes les matières non originaires
-utilisées ne doit pas excéder la valeur de toutes les
-matières originaires utilisées
-– excédant 50 cm3
-Fabrication dans laquelle:
-– la valeur de toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du produit, et
+– la valeur de toutes les matières utilisées ne doit
+pas excéder 40 % du prix départ usine du produit,
+et
 – la valeur de toutes les matières non originaires
 utilisées ne doit pas excéder la valeur de toutes les
 matières originaires utilisées
 – autres
 Fabrication dans laquelle:
-– la valeur de toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du produit, et
+– la valeur de toutes les matières utilisées ne doit
+pas excéder 40 % du prix départ usine du produit,
+et
 – la valeur de toutes les matières non originaires
 utilisées ne doit pas excéder la valeur de toutes les
 matières originaires utilisées
 Bicyclettes qui ne comportent pas de roulement à Fabrication à partir de matières de toute position, à
 billes
 l’exclusion des matières du no 8714
+Landaus, poussettes et voitures similaires pour le Fabrication:
+transport des enfants, et leurs parties:
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
+– dans laquelle la valeur de toutes les matières
+utilisées ne doit pas excéder 40 % du prix départ
+usine du produit
+Remorques et semi-remorques pour tous véhicu- Fabrication:
+les; autres véhicules non automobiles; leurs
+– à partir de matières de toute position, à
+parties
+l’exclusion des matières de la même position que
+le produit, et
+– dans laquelle la valeur de toutes les matières
+utilisées ne doit pas excéder 40 % du prix départ
+usine du produit
 
 (4)
 
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
-excéder 20 % du prix départ usine du
+excéder 25 % du prix départ usine du
 produit
+
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
-excéder 25 % du prix départ usine du
+excéder 30 % du prix départ usine du
+produit
+
+Fabrication dans laquelle la valeur de
+toutes les matières utilisées ne doit pas
+excéder 30 % du prix départ usine du
 produit
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
@@ -8938,15 +9155,6 @@ Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
 excéder 30 % du prix départ usine du
 produit
-Landaus, poussettes et voitures similaires pour le Fabrication:
-Fabrication dans laquelle la valeur de
-transport des enfants, et leurs parties:
-– à partir de matières de toute position, à l’exclusion toutes les matières utilisées ne doit pas
-des matières de la même position que le produit, et excéder 30 % du prix départ usine du
-– dans laquelle la valeur de toutes les matières
-produit
-utilisées ne doit pas excéder 40 % du prix départ
-usine du produit
 
 0.946.31
 
@@ -8964,22 +9172,9 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 (3)
 
-8716
+ou
 
-Remorques et semi-remorques pour tous véhicules; autres véhicules non automobiles; leurs
-parties
-
-Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
-– dans laquelle la valeur de toutes les matières
-utilisées ne doit pas excéder 40 % du prix départ
-usine du produit
-
-Fabrication dans laquelle la valeur de
-toutes les matières utilisées ne doit pas
-excéder 30 % du prix départ usine du
-produit
+(4)
 
 ex Chapitre 88 Véhicules aériens, véhicules spatiaux et leurs
 parties; à l’exclusion des:
@@ -9008,6 +9203,39 @@ Fabrication à partir de matières de toute position, à
 l’exclusion des matières de la même position que
 le produit
 
+Chapitre 89
+
+Bateaux et autres engins flottants
+
+Fabrication à partir de matières de toute position, à
+l’exclusion des matières de la même position que le
+produit. Toutefois, les coques du no 8906 ne peuvent
+pas être utilisées
+
+Fabrication dans laquelle la valeur de
+toutes les matières utilisées ne doit pas
+excéder 40 % du prix départ usine du
+produit
+
+ex Chapitre 90 Instruments et appareils d’optique, de photogra- Fabrication:
+phie ou de cinématographie, de mesure, de
+– à partir de matières de toute position, à
+contrôle ou de précision; instruments et appareils
+l’exclusion des matières de la même position que
+médico-chirurgicaux; leurs parties et accessoires;
+le produit, et
+à l’exclusion des:
+– dans laquelle la valeur de toutes les matières
+utilisées ne doit pas excéder 40 % du prix départ
+usine du produit
+
+Fabrication dans laquelle la valeur de
+toutes les matières utilisées ne doit pas
+excéder 30 % du prix départ usine du
+produit
+
+135
+
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
 excéder 40 % du prix départ usine du
@@ -9019,26 +9247,6 @@ produit
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
 excéder 30 % du prix départ usine du
-produit
-
-Chapitre 89
-
-Bateaux et autres engins flottants
-
-Fabrication à partir de matières de toute position, à
-l’exclusion des matières de la même position que le
-produit. Toutefois, les coques du no 8906 ne peuvent
-pas être utilisées
-
-131
-
-ou
-
-(4)
-
-Fabrication dans laquelle la valeur de
-toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du
 produit
 
 0.946.31
@@ -9057,63 +9265,56 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 (3)
 
-ou
-
-ex Chapitre 90 Instruments et appareils d’optique, de photogra- Fabrication:
-phie ou de cinématographie, de mesure, de
-– à partir de matières de toute position, à l’exclusion
-contrôle ou de précision; instruments et appareils
-des matières de la même position que le produit, et
-médico-chirurgicaux; leurs parties et accessoires; – dans laquelle la valeur de toutes les matières
-à l’exclusion des:
-utilisées ne doit pas excéder 40 % du prix départ
-usine du produit
 9001
+
 Fibres optiques et faisceaux de fibres optiques;
-Fabrication dans laquelle la valeur de toutes les
 câbles de fibres optiques autres que ceux du
-matières utilisées ne doit pas excéder 40 % du prix
 no 8544; matières polarisantes en feuilles ou en
-départ usine du produit
 plaques; lentilles (y compris les verres de
 contact), prismes, miroirs et autres éléments
 d’optique en toutes matières, non montés, autres
 que ceux en verre non travaillé optiquement
-Fabrication dans laquelle la valeur de toutes les
-9002
 Lentilles, prismes, miroirs et autres éléments
-matières utilisées ne doit pas excéder 40 % du prix
 d’optiques en toutes matières, montés, pour
-départ usine du produit
 instruments ou appareils, autres que ceux en
 verre non travaillé optiquement
-9004
 Lunettes (correctives, protectrices ou autres) et
-Fabrication dans laquelle la valeur de toutes les
 articles similaires
+
+Fabrication dans laquelle la valeur de toutes les
 matières utilisées ne doit pas excéder 40 % du prix
 départ usine du produit
+
+9002
+
+9004
 ex 9005
+
+136
+
 Jumelles, longues-vues, télescopes optiques et
+leurs bâtis, à l’exclusion des lunettes astronomiques et de leurs bâtis
+
+ou
+
+(4)
+
+Fabrication dans laquelle la valeur de toutes les
+matières utilisées ne doit pas excéder 40 % du prix
+départ usine du produit
+Fabrication dans laquelle la valeur de toutes les
+matières utilisées ne doit pas excéder 40 % du prix
+départ usine du produit
 Fabrication:
-leurs bâtis, à l’exclusion des lunettes astronomi- – à partir de matières de toute position, à l’exclusion
-ques et de leurs bâtis
-des matières de la même position que le produit,
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit,
 – dans laquelle la valeur de toutes les matières
 utilisées ne doit pas excéder 40 % du prix départ
 usine du produit, et
 – dans laquelle la valeur de toutes les matières non
 originaires utilisées ne doit pas excéder la valeur
 de toutes les matières originaires utilisées
-
-132
-
-(4)
-
-Fabrication dans laquelle la valeur de
-toutes les matières utilisées ne doit pas
-excéder 30 % du prix départ usine du
-produit
 
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
@@ -9147,15 +9348,14 @@ production de la lumière-éclair en photographie,
 
 9011
 
-ex 9014
-
-133
+137
 
 ou
 
 Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit,
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit,
 – dans laquelle la valeur de toutes les matières
 utilisées ne doit pas excéder 40 % du prix départ
 usine du produit, et
@@ -9164,9 +9364,10 @@ originaires utilisées ne doit pas excéder la valeur
 de toutes les matières originaires utilisées
 Caméras et projecteurs cinématographiques,
 Fabrication:
-même incorporant des appareils d’enregistrement – à partir de matières de toute position, à l’exclusion
+même incorporant des appareils d’enregistrement – à partir de matières de toute position, à
 ou de reproduction du son
-des matières de la même position que le produit,
+l’exclusion des matières de la même position que
+le produit,
 – dans laquelle la valeur de toutes les matières
 utilisées ne doit pas excéder 40 % du prix départ
 usine du produit, et
@@ -9174,19 +9375,16 @@ usine du produit, et
 originaires utilisées ne doit pas excéder la valeur
 de toutes les matières originaires utilisées
 Microscopes optiques, y compris les microscopes Fabrication:
-pour la photomicrographie, la cinéphotomicro– à partir de matières de toute position, à l’exclusion
+pour la photomicrographie, la cinéphotomicro– à partir de matières de toute position, à
 graphie ou la microprojection
-des matières de la même position que le produit,
+l’exclusion des matières de la même position que
+le produit,
 – dans laquelle la valeur de toutes les matières
 utilisées ne doit pas excéder 40 % du prix départ
 usine du produit, et
 – dans laquelle la valeur de toutes les matières non
 originaires utilisées ne doit pas excéder la valeur
 de toutes les matières originaires utilisées
-Autres instruments et appareils de navigation
-Fabrication dans laquelle la valeur de toutes les
-matières utilisées ne doit pas excéder 40 % du prix
-départ usine du produit
 
 (4)
 
@@ -9221,25 +9419,38 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 (3)
 
+ex 9014
+
+Autres instruments et appareils de navigation
+
 9015
-
-Instruments et appareils de géodésie, de topographie, d’arpentage, de nivellement, de photogrammétrie, d’hydrographie, d’océanographie,
-d’hydrologie, de météorologie ou de géophysique, à l’exclusion des boussoles; télémètres
-Balances sensibles à un poids de 5 cg ou moins,
-avec ou sans poids
-
-Fabrication dans laquelle la valeur de toutes les
-matières utilisées ne doit pas excéder 40 % du prix
-départ usine du produit
 
 9016
 9017
 
 9018
 
+138
+
+ou
+
+Fabrication dans laquelle la valeur de toutes les
+matières utilisées ne doit pas excéder 40 % du prix
+départ usine du produit
+Instruments et appareils de géodésie, de topogra- Fabrication dans laquelle la valeur de toutes les
+matières utilisées ne doit pas excéder 40 % du prix
+phie, d’arpentage, de nivellement, de photodépart usine du produit
+grammétrie, d’hydrographie, d’océanographie,
+d’hydrologie, de météorologie ou de géophysique, à l’exclusion des boussoles; télémètres
+Balances sensibles à un poids de 5 cg ou moins, Fabrication dans laquelle la valeur de toutes les
+avec ou sans poids
+matières utilisées ne doit pas excéder 40 % du prix
+départ usine du produit
 Instruments de dessin, de traçage ou de calcul
-(machines à dessiner, pantographes, rapporteurs,
+Fabrication dans laquelle la valeur de toutes les
+(machines à dessiner, pantographes, rapporteurs, matières utilisées ne doit pas excéder 40 % du prix
 étuis de mathématiques, règles et cercles à
+départ usine du produit
 calcul, par exemple); instruments de mesure de
 longueurs, pour emploi à la main (mètres,
 micromètres, pieds à coulisse et calibres, par
@@ -9250,38 +9461,16 @@ chirurgie, l’art dentaire ou l’art vétérinaire, y
 compris les appareils de scintigraphie et autres
 appareils électromédicaux ainsi que les appareils
 pour tests visuels:
-– fauteuils de dentiste incorporant des appareils
+– fauteuils de dentiste incorporant des appareils Fabrication à partir de matières de toute position, y
 pour l’art dentaire ou crachoirs fontaines
-– autres
-
-134
-
-ou
+compris à partir des autres matières du no 9018
 
 (4)
-
-Fabrication dans laquelle la valeur de toutes les
-matières utilisées ne doit pas excéder 40 % du prix
-départ usine du produit
-Fabrication dans laquelle la valeur de toutes les
-matières utilisées ne doit pas excéder 40 % du prix
-départ usine du produit
-
-Fabrication à partir de matières de toute position, y
-compris à partir des autres matières du no 9018
 
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
 excéder 40 % du prix départ usine du
 produit
-Fabrication:
-Fabrication dans laquelle la valeur de
-– à partir de matières de toute position, à l’exclusion toutes les matières utilisées ne doit pas
-des matières de la même position que le produit, et excéder 25 % du prix départ usine du
-– dans laquelle la valeur de toutes les matières
-produit
-utilisées ne doit pas excéder 40 % du prix départ
-usine du produit
 
 0.946.31
 
@@ -9299,32 +9488,9 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 (3)
 
+– autres
+
 9019
-
-Appareils de mécanothérapie; appareils de
-massage; appareils de psychotechnie; appareils
-d’ozonothérapie, d’oxygénothérapie,
-d’aérosolthérapie, appareils respiratoires de
-réanimation et autres appareils de thérapie respiratoire
-Autres appareils respiratoires et masques à gaz, à
-l’exclusion des masques de protection dépourvus
-de mécanisme et d’élément filtrant amovible
-
-Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
-– dans laquelle la valeur de toutes les matières
-utilisées ne doit pas excéder 40 % du prix départ
-usine du produit
-Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
-– dans laquelle la valeur de toutes les matières
-utilisées ne doit pas excéder 40 % du prix départ
-usine du produit
-Fabrication dans laquelle la valeur de toutes les
-matières utilisées ne doit pas excéder 40 % du prix
-départ usine du produit
 
 9020
 
@@ -9332,32 +9498,49 @@ départ usine du produit
 
 9025
 
-9026
-
-135
-
-Machines et appareils d’essais de dureté, de
-traction, de compression, d’élasticité ou d’autres
-propriétés mécaniques des matériaux (métaux,
-bois, textiles, papier, matières plastiques, par
-exemple)
-Densimètres, aréomètres, pèse-liquides et instruments flottants similaires, thermomètres,
-pyromètres, baromètres, hygromètres et psychromètres, enregistreurs ou non, même combinés entre eux
-Instruments et appareils pour la mesure ou le
-contrôle du débit, du niveau, de la pression ou
-d’autres caractéristiques variables des liquides ou
-des gaz (débitmètres, indicateurs de niveau,
-manomètres, compteurs de chaleur, par exemple), à l’exclusion des instruments et appareils
-des nos 9014, 9015, 9028 ou 9032
+139
 
 ou
 
+Fabrication:
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
+– dans laquelle la valeur de toutes les matières
+utilisées ne doit pas excéder 40 % du prix départ
+usine du produit
+Appareils de mécanothérapie; appareils de
+Fabrication:
+massage; appareils de psychotechnie; appareils
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+d’ozonothérapie, d’oxygénothérapie,
+d’aérosolthérapie, appareils respiratoires de
+le produit, et
+– dans laquelle la valeur de toutes les matières
+réanimation et autres appareils de thérapie respiratoire
+utilisées ne doit pas excéder 40 % du prix départ
+usine du produit
+Autres appareils respiratoires et masques à gaz, à Fabrication:
+l’exclusion des masques de protection dépourvus – à partir de matières de toute position, à
+de mécanisme et d’élément filtrant amovible
+l’exclusion des matières de la même position que
+le produit, et
+– dans laquelle la valeur de toutes les matières
+utilisées ne doit pas excéder 40 % du prix départ
+usine du produit
+Machines et appareils d’essais de dureté, de
 Fabrication dans laquelle la valeur de toutes les
-matières utilisées ne doit pas excéder 40 % du prix
+traction, de compression, d’élasticité ou d’autres matières utilisées ne doit pas excéder 40 % du prix
+propriétés mécaniques des matériaux (métaux,
 départ usine du produit
-Fabrication dans laquelle la valeur de toutes les
+bois, textiles, papier, matières plastiques, par
+exemple)
+Densimètres, aréomètres, pèse-liquides et insFabrication dans laquelle la valeur de toutes les
+truments flottants similaires, thermomètres,
 matières utilisées ne doit pas excéder 40 % du prix
-départ usine du produit
+pyromètres, baromètres, hygromètres et psydépart usine du produit
+chromètres, enregistreurs ou non, même combinés entre eux
 
 (4)
 
@@ -9365,6 +9548,12 @@ Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
 excéder 25 % du prix départ usine du
 produit
+
+Fabrication dans laquelle la valeur de
+toutes les matières utilisées ne doit pas
+excéder 25 % du prix départ usine du
+produit
+
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
 excéder 25 % du prix départ usine du
@@ -9386,8 +9575,14 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 (3)
 
-9027
+9026
 
+Instruments et appareils pour la mesure ou le
+contrôle du débit, du niveau, de la pression ou
+d’autres caractéristiques variables des liquides ou
+des gaz (débitmètres, indicateurs de niveau,
+manomètres, compteurs de chaleur, par exemple), à l’exclusion des instruments et appareils
+des nos 9014, 9015, 9028 ou 9032
 Instruments et appareils pour analyses physiques
 ou chimiques (polarimètres, réfractomètres,
 spectromètres, analyseurs de gaz ou de fumées,
@@ -9404,35 +9599,32 @@ Fabrication dans laquelle la valeur de toutes les
 matières utilisées ne doit pas excéder 40 % du prix
 départ usine du produit
 
+9027
+
 9028
 
 – autres
 
-9029
-
-136
-
-Autres compteurs (compteurs de tours, compteurs de production, taximètres, totalisateurs de
-chemin parcouru, podomètres, par exemple);
-indicateurs de vitesse et tachymètres, autres que
-ceux des nos 9014 ou 9015; stroboscopes
+140
 
 ou
+
+(4)
+
+Fabrication dans laquelle la valeur de toutes les
+matières utilisées ne doit pas excéder 40 % du prix
+départ usine du produit
 
 Fabrication dans laquelle la valeur de toutes les
 matières utilisées ne doit pas excéder 40 % du prix
 départ usine du produit
 Fabrication dans laquelle:
-– la valeur de toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du produit, et
+– la valeur de toutes les matières utilisées ne doit
+pas excéder 40 % du prix départ usine du produit,
+et
 – la valeur de toutes les matières non originaires
 utilisées ne doit pas excéder la valeur de toutes les
 matières originaires utilisées
-Fabrication dans laquelle la valeur de toutes les
-matières utilisées ne doit pas excéder 40 % du prix
-départ usine du produit
-
-(4)
 
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
@@ -9455,8 +9647,12 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 (3)
 
-9030
+9029
 
+Autres compteurs (compteurs de tours, compteurs de production, taximètres, totalisateurs de
+chemin parcouru, podomètres, par exemple);
+indicateurs de vitesse et tachymètres, autres que
+ceux des nos 9014 ou 9015; stroboscopes
 Oscilloscopes, analyseurs de spectre et autres
 instruments et appareils pour la mesure ou le
 contrôle de grandeurs électriques, à l’exception
@@ -9473,6 +9669,8 @@ Fabrication dans laquelle la valeur de toutes les
 matières utilisées ne doit pas excéder 40 % du prix
 départ usine du produit
 
+9030
+
 9031
 9032
 9033
@@ -9482,41 +9680,29 @@ ailleurs dans le présent chapitre, pour machines,
 appareils, instruments ou articles du chap. 90
 
 ex Chapitre 91 Horlogerie; à l’exclusion des:
-9105
 
-137
-
-Réveils, pendules, horloges et appareils
-d’horlogerie similaires, à mouvement autre que
-de montre
+141
 
 ou
 
+Fabrication dans laquelle la valeur de toutes les
+matières utilisées ne doit pas excéder 40 % du prix
+départ usine du produit
+
+Fabrication dans laquelle la valeur de toutes les
+matières utilisées ne doit pas excéder 40 % du prix
+départ usine du produit
+Fabrication dans laquelle la valeur de toutes les
+matières utilisées ne doit pas excéder 40 % du prix
+départ usine du produit
+Fabrication dans laquelle la valeur de toutes les
+matières utilisées ne doit pas excéder 40 % du prix
+départ usine du produit
+Fabrication dans laquelle la valeur de toutes les
+matières utilisées ne doit pas excéder 40 % du prix
+départ usine du produit
+
 (4)
-
-Fabrication dans laquelle la valeur de toutes les
-matières utilisées ne doit pas excéder 40 % du prix
-départ usine du produit
-Fabrication dans laquelle la valeur de toutes les
-matières utilisées ne doit pas excéder 40 % du prix
-départ usine du produit
-Fabrication dans laquelle la valeur de toutes les
-matières utilisées ne doit pas excéder 40 % du prix
-départ usine du produit
-Fabrication dans laquelle la valeur de toutes les
-matières utilisées ne doit pas excéder 40 % du prix
-départ usine du produit
-Fabrication dans laquelle:
-– la valeur de toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du produit, et
-– la valeur de toutes les matières non originaires
-utilisées ne doit pas excéder la valeur de toutes les
-matières originaires utilisées
-
-Fabrication dans laquelle la valeur de
-toutes les matières utilisées ne doit pas
-excéder 30 % du prix départ usine du
-produit
 
 0.946.31
 
@@ -9534,61 +9720,55 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 (3)
 
-9109
+9105
 
-Mouvements d’horlogerie, complets et assemblés, autres que de montre
+Réveils, pendules, horloges et appareils
+d’horlogerie similaires, à mouvement autre que
+de montre
+
+9109
 
 9110
 
 9111
 
-9112
-
-9113
-
-138
+142
 
 ou
 
 Fabrication dans laquelle:
-– la valeur de toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du produit, et
+– la valeur de toutes les matières utilisées ne doit
+pas excéder 40 % du prix départ usine du produit,
+et
+– la valeur de toutes les matières non originaires
+utilisées ne doit pas excéder la valeur de toutes les
+matières originaires utilisées
+Mouvements d’horlogerie, complets et assemFabrication dans laquelle:
+blés, autres que de montre
+– la valeur de toutes les matières utilisées ne doit
+pas excéder 40 % du prix départ usine du produit,
+et
 – la valeur de toutes les matières non originaires
 utilisées ne doit pas excéder la valeur de toutes les
 matières originaires utilisées
 Mouvements d’horlogerie complets, non assem- Fabrication dans laquelle:
 blés ou partiellement assemblés (chablons);
-– la valeur de toutes les matières utilisées ne doit pas
+– la valeur de toutes les matières utilisées ne doit
 mouvements d’horlogerie incomplets, assemblés;
-excéder 40 % du prix départ usine du produit, et
+pas excéder 40 % du prix départ usine du produit,
 ébauches de mouvements d’horlogerie
+et
 – Toutefois, la valeur de toutes les matières du
 no 9114 utilisées ne doit pas excéder 10 % du prix
 départ usine du produit
 Boîtes de montres et leurs parties
 Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
 – dans laquelle la valeur de toutes les matières
 utilisées ne doit pas excéder 40 % du prix départ
 usine du produit
-Cages et cabinets d’appareils d’horlogerie et
-Fabrication:
-leurs parties
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
-– dans laquelle la valeur de toutes les matières
-utilisées ne doit pas excéder 40 % du prix départ
-usine du produit
-Bracelets de montres et leurs parties
-Fabrication dans laquelle la valeur de toutes les
-– en métaux communs, même dorés ou argenmatières utilisées ne doit pas excéder 40 % du prix
-tés, ou en plaqués ou doublés de médépart usine du produit
-taux précieux
-– autres
-Fabrication dans laquelle la valeur de toutes les
-matières utilisées ne doit pas excéder 50 % du prix
-départ usine du produit
 
 (4)
 
@@ -9596,14 +9776,17 @@ Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
 excéder 30 % du prix départ usine du
 produit
+
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
 excéder 30 % du prix départ usine du
 produit
+
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
 excéder 30 % du prix départ usine du
 produit
+
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
 excéder 30 % du prix départ usine du
@@ -9625,46 +9808,95 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 (3)
 
+9112
+
+Cages et cabinets d’appareils d’horlogerie et
+leurs parties
+
+Fabrication:
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
+– dans laquelle la valeur de toutes les matières
+utilisées ne doit pas excéder 40 % du prix départ
+usine du produit
+
+9113
+
+Bracelets de montres et leurs parties
+– en métaux communs, même dorés ou argentés, ou en plaqués ou doublés de métaux précieux
+– autres
+
 Chapitre 92
 
+Chapitre 93
+
+ou
+
+Fabrication dans laquelle la valeur de
+toutes les matières utilisées ne doit pas
+excéder 30 % du prix départ usine du
+produit
+
+Fabrication dans laquelle la valeur de toutes les
+matières utilisées ne doit pas excéder 40 % du prix
+départ usine du produit
+Fabrication dans laquelle la valeur de toutes les
+matières utilisées ne doit pas excéder 50 % du prix
+départ usine du produit
 Instruments de musique; parties et accessoires de Fabrication dans laquelle la valeur de toutes les
 ces instruments
 matières utilisées ne doit pas excéder 40 % du prix
 départ usine du produit
-
-Chapitre 93
-
 Armes, munitions et leurs parties et accessoires
-
-ex Chapitre 94 Meubles; mobilier médico-chirurgical; articles de
-literie et similaires; appareils d’éclairage non
-dénommés ni compris ailleurs; lampes-réclames,
-enseignes lumineuses, plaques indicatrices
-lumineuses et articles similaires; constructions
-préfabriquées; à l’exclusion des:
-ex 9401 et
-Meubles en métaux communs, contenant des
-ex 9403
-tissus non rembourrés de coton d’un poids
-maximal de 300 g/m2
-
-139
-
-ou
-
-(4)
 
 Fabrication dans laquelle la valeur de toutes les
 matières utilisées ne doit pas excéder 50 % du prix
 départ usine du produit
-Fabrication à partir de matières de toute position, à
+
+ex Chapitre 94 Meubles; mobilier médico-chirurgical; articles de Fabrication à partir de matières de toute position, à
+literie et similaires; appareils d’éclairage non
 l’exclusion des matières de la même position que
-le produit
+dénommés ni compris ailleurs; lampes-réclames, le produit
+enseignes lumineuses, plaques indicatrices
+lumineuses et articles similaires; constructions
+préfabriquées; à l’exclusion des:
+
+143
+
+(4)
 
 Fabrication dans laquelle la valeur de
 toutes les matières utilisées ne doit pas
 excéder 40 % du prix départ usine du
 produit
+
+0.946.31
+
+Commerce extérieur
+
+Position SH
+
+Désignation du produit
+
+Ouvraison ou transformation appliquée à des matières non originaires conférant le caractère de produit originaire
+
+(1)
+
+(2)
+
+(3)
+
+ex 9401 et
+ex 9403
+
+Meubles en métaux communs, contenant des
+tissus non rembourrés de coton d’un poids
+maximal de 300 g/m2
+
+9405
+
+9406
 
 Fabrication à partir de matières de toute position, à
 l’exclusion des matières de la même position que
@@ -9673,95 +9905,42 @@ ou
 Fabrication à partir de tissus de coton présentés sous
 des formes déjà prêtes à l’usage des nos 9401
 ou 9403, à condition que:
-– leur valeur ne doit pas excéder 25 % du prix départ
-usine du produit, et
+– leur valeur ne doit pas excéder 25 % du prix
+départ usine du produit, et
 – toutes les autres matières utilisées soient déjà
 originaires et classées dans une position autre que
 les nos 9401 ou 9403
-
-Fabrication dans laquelle la valeur de
-toutes les matières utilisées ne doit pas
-excéder 40 % du prix départ usine du
-produit
-
-0.946.31
-
-Commerce extérieur
-
-Position SH
-
-Désignation du produit
-
-Ouvraison ou transformation appliquée à des matières non originaires conférant le caractère de produit originaire
-
-(1)
-
-(2)
-
-(3)
-
-9405
-
-Appareils d’éclairage (y compris les projecteurs)
+Appareils d’éclairage (y compris les projecteurs) Fabrication dans laquelle la valeur de toutes les
 et leurs parties, non dénommés ni compris
-ailleurs; lampes-réclames, enseignes lumineuses,
+matières utilisées ne doit pas excéder 50 % du prix
+ailleurs; lampes-réclames, enseignes lumineuses, départ usine du produit
 plaques indicatrices lumineuses et articles
 similaires, possédant une source d’éclairage fixée
 à demeure, et leurs parties non dénommées ni
 comprises ailleurs
 Constructions préfabriquées
-
 Fabrication dans laquelle la valeur de toutes les
 matières utilisées ne doit pas excéder 50 % du prix
 départ usine du produit
-
-9406
 
 ex Chapitre 95 Jouets, jeux, articles pour divertissements ou
 pour sports; leurs parties et accessoires; à
 l’exclusion des:
-ex 9503
-Autres jouets; modèles réduits et modèles similaires pour le divertissement, animés ou non;
-puzzles de tout genre
 
-ex 9506
-
-Clubs de golf et parties de clubs
-
-ex Chapitre 96 Ouvrages divers; à l’exclusion des:
-ex 9601 et
-ex 9602
-
-140
-
-Ouvrages en matières animales, végétales ou
-minérales à tailler
+144
 
 ou
 
-Fabrication dans laquelle la valeur de toutes les
-matières utilisées ne doit pas excéder 50 % du prix
-départ usine du produit
 Fabrication à partir de matières de toute position, à
 l’exclusion des matières de la même position que le
 produit
-Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
-– dans laquelle la valeur de toutes les matières
-utilisées ne doit pas excéder 50 % du prix départ
-usine du produit
-Fabrication à partir de matières de toute position, à
-l’exclusion des matières de la même position que le
-produit. Toutefois, des ébauches pour la fabrication
-de têtes de club de golf peuvent être utilisées
-Fabrication à partir de matières de toute position, à
-l’exclusion des matières de la même position que le
-produit
-Fabrication à partir de matières à tailler travaillées de
-la même position que le produit
 
 (4)
+
+Fabrication dans laquelle la valeur de
+toutes les matières utilisées ne doit pas
+excéder 40 % du prix départ usine du
+produit
 
 0.946.31
 
@@ -9779,8 +9958,49 @@ Ouvraison ou transformation appliquée à des matières non originaires conféra
 
 (3)
 
+ex 9503
+
+Autres jouets; modèles réduits et modèles similaires pour le divertissement, animés ou non;
+puzzles de tout genre
+
+ex 9506
+
+Clubs de golf et parties de clubs
+
+Fabrication:
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
+– dans laquelle la valeur de toutes les matières
+utilisées ne doit pas excéder 50 % du prix départ
+usine du produit
+Fabrication à partir de matières de toute position, à
+l’exclusion des matières de la même position que le
+produit. Toutefois, des ébauches pour la fabrication
+de têtes de club de golf peuvent être utilisées
+
+ex Chapitre 96 Ouvrages divers; à l’exclusion des:
+ex 9601 et
+ex 9602
 ex 9603
 
+9605
+
+145
+
+ou
+
+Fabrication à partir de matières de toute position, à
+l’exclusion des matières de la même position que le
+produit
+Fabrication à partir de matières à tailler travaillées de
+la même position que le produit
+Fabrication dans laquelle la valeur de toutes les
+matières utilisées ne doit pas excéder 50 % du prix
+départ usine du produit
+
+Ouvrages en matières animales, végétales ou
+minérales à tailler
 Articles de brosserie (à l’exclusion des balais et
 balayettes en bottes liées, emmanchés ou non, et
 des pinceaux obtenus à partir de poils de martres
@@ -9789,13 +10009,30 @@ la main, autres qu’à moteur; tampons et rouleaux
 à peindre; raclettes en caoutchouc ou en matières
 souples analogues
 Assortiments de voyage pour la toilette des
-personnes, la couture ou le nettoyage des chaussures ou des vêtements
+Chaque article qui constitue l’assortiment doit respecpersonnes, la couture ou le nettoyage des chaus- ter la règle qui s’y appliquerait s’il n’était pas ainsi
+sures ou des vêtements
+présenté en assortiment. Toutefois, des articles non
+originaires peuvent être incorporés, à condition que
+leur valeur totale n’excède pas 15 % du prix départ
+usine de l’assortiment
 
-Fabrication dans laquelle la valeur de toutes les
-matières utilisées ne doit pas excéder 50 % du prix
-départ usine du produit
+(4)
 
-9605
+0.946.31
+
+Commerce extérieur
+
+Position SH
+
+Désignation du produit
+
+Ouvraison ou transformation appliquée à des matières non originaires conférant le caractère de produit originaire
+
+(1)
+
+(2)
+
+(3)
 
 9606
 
@@ -9805,24 +10042,10 @@ boutons-pression; ébauches de boutons
 
 9608
 
-Stylos et crayons à bille; stylos et marqueurs à
-mèche feutre ou à autres pointes poreuses; stylos
-à plume et autres stylos; stylets pour duplicateurs; porte-mine; porte-plume, porte-crayon et
-articles similaires; parties (y compris les capuchons et les agrafes) de ces articles, à l’exclusion
-de celles du no 9609
-
-141
-
-ou
-
-Chaque article qui constitue l’assortiment doit respecter la règle qui s’y appliquerait s’il n’était pas ainsi
-présenté en assortiment. Toutefois, des articles non
-originaires peuvent être incorporés, à condition que
-leur valeur totale n’excède pas 15 % du prix départ
-usine de l’assortiment
 Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
+– à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit, et
 – dans laquelle la valeur de toutes les matières
 utilisées ne doit pas excéder 50 % du prix départ
 usine du produit
@@ -9832,54 +10055,51 @@ produit. Toutefois, des plumes à écrire ou des pointes
 pour plumes de la même position peuvent
 être utilisées
 
-(4)
-
-0.946.31
-
-Commerce extérieur
-
-Position SH
-
-Désignation du produit
-
-Ouvraison ou transformation appliquée à des matières non originaires conférant le caractère de produit originaire
-
-(1)
-
-(2)
-
-(3)
-
-9612
-
-Rubans encreurs pour machines à écrire et
-rubans encreurs similaires, encrés ou autrement
-préparés en vue de laisser des empreintes, même
-montés sur bobines ou en cartouches; tampons
-encreurs même imprégnés, avec ou sans boîte
-
-ex 9613
-
-Briquets à système d’allumage piézo-électrique
-
 ex 9614
 
-Pipes et têtes de pipes
-
+Stylos et crayons à bille; stylos et marqueurs à
+mèche feutre ou à autres pointes poreuses; stylos
+à plume et autres stylos; stylets pour duplicateurs; porte-mine; porte-plume, porte-crayon et
+articles similaires; parties (y compris les capuchons et les agrafes) de ces articles, à l’exclusion
+de celles du no 9609
+Rubans encreurs pour machines à écrire et
 Fabrication:
-– à partir de matières de toute position, à l’exclusion
-des matières de la même position que le produit, et
+rubans encreurs similaires, encrés ou autrement
+– à partir de matières de toute position, à
+préparés en vue de laisser des empreintes, même
+l’exclusion des matières de la même position que
+montés sur bobines ou en cartouches; tampons
+le produit, et
+encreurs même imprégnés, avec ou sans boîte
 – dans laquelle la valeur de toutes les matières
 utilisées ne doit pas excéder 50 % du prix départ
 usine du produit
+Briquets à système d’allumage piézo-électrique
 Fabrication dans laquelle la valeur de toutes les
 matières du no 9613 utilisées ne doit pas excéder
 30 % du prix départ usine du produit
+Pipes et têtes de pipes
 Fabrication à partir d’ébauchons
 
 Chapitre 97
 
 Objets d’art, de collection ou d’antiquité
+
+9612
+
+ex 9613
+
+146
+
+ou
+
+Fabrication à partir de matières de toute position, à
+l’exclusion des matières de la même position que
+le produit
+
+(4)
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 (1)
 (2)
@@ -9894,15 +10114,9 @@ Objets d’art, de collection ou d’antiquité
 (11)
 (12)
 
-142
+147
 
-ou
-
-(4)
-
-Fabrication à partir de matières de toute position, à
-l’exclusion des matières de la même position que
-le produit
+0.946.31
 
 Les traitements spécifiques sont exposés dans les notes introductives 7.1 et 7.3.
 Les traitements spécifiques sont exposés dans la note introductive 7.2.
@@ -9922,9 +10136,10 @@ SEMI — Semiconductor Equipement and Materials Institute Incorporated.
 
 Cette règle est applicable jusqu’au 31.12.2005.
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
-
 0.946.31
+
+Commerce extérieur
+
 Annexe IIIa
 
 Modèles de certificat de circulation des marchandises EUR.1
@@ -9936,85 +10151,6 @@ Règles d’impression
 longueur. Le papier à utiliser est un papier de couleur blanche sans pâtes mécaniques, collé pour écritures et pesant au minimum 25 grammes au mètre carré. Il est
 revêtu d’une impression de fond guillochée de couleur verte, rendant apparentes
 toutes les falsifications par moyens mécaniques ou chimiques.
-2. Les autorités compétentes des Parties contractantes peuvent se réserver le droit
-d’imprimer les certificats ou confier cette tâche à des imprimeries agréées. Dans ce
-dernier cas, référence à cet agrément est faite sur chaque certificat. Chaque certificat
-est revêtu d’une mention indiquant le nom et l’adresse de l’imprimeur ou d’un signe
-permettant l’identification de celui-ci. Il porte en outre un numéro de série, imprimé
-ou non, destiné à l’individualiser.
-
-143
-
-0.946.31
-
-144
-
-Commerce extérieur
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
-
-0.946.31
-
-145
-
-0.946.31
-
-146
-
-Commerce extérieur
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
-
-0.946.31
-
-Déclaration de l’exportateur
-Je soussigné, exportateur des marchandises désignées au recto,
-déclare que ces marchandises remplissent les conditions requises pour l’obtention
-du certificat ci-annexé;
-précise les circonstances qui ont permis à ces marchandises de remplir ces conditions:
-.......................................................................................................................................
-.......................................................................................................................................
-.......................................................................................................................................
-.......................................................................................................................................
-présente les pièces justificatives suivantes(1):
-.......................................................................................................................................
-.......................................................................................................................................
-.......................................................................................................................................
-.......................................................................................................................................
-m’engage à présenter, à la demande des autorités compétentes, toutes justifications
-supplémentaires que celles-ci jugeraient nécessaires en vue de la délivrance du
-certificat ci-annexé, ainsi qu’à accepter, le cas échéant, tout contrôle par lesdites
-autorités de ma comptabilité et des circonstances de la fabrication des marchandises
-susvisées;
-demande la délivrance du certificat ci-annexé pour ces marchandises.
-.......................................................................................................................................
-(lieu et date)
-
-.......................................................................................................................................
-(signature)
-
-(1)
-
-Par exemple: documents d’importation, certificats de circulation, factures, déclarations
-du fabricant, etc., se référant aux produits mis en œuvre ou aux marchandises réexportées
-en l’état.
-
-147
-
-0.946.31
-
-Commerce extérieur
-
-Annexe IIIb
-
-Modèles de certificat de circulation des marchandises EUR-MED
-et de demande de certificat de circulation des marchandises
-EUR-MED
-Règles d’impression
-1. Le format du certificat est de 210 × 297 millimètres, une tolérance maximale
-de 5 millimètres en moins et de 8 millimètres en plus étant admise en ce qui concerne la longueur. Le papier utilisé est un papier de couleur blanche sans pâtes mécaniques, collé pour écritures et pesant au minimum 25 grammes au mètre carré. Il est
-revêtu d’une impression de fond guillochée de couleur verte rendant apparente toute
-falsification par moyens mécaniques ou chimiques.
 2. Les autorités compétentes des Parties contractantes peuvent se réserver le droit
 d’imprimer les certificats ou confier cette tâche à des imprimeries agréées. Dans ce
 dernier cas, référence à cet agrément est faite sur chaque certificat. Chaque certificat
@@ -10083,6 +10219,85 @@ en l’état.
 Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
+Annexe IIIb
+
+Modèles de certificat de circulation des marchandises EUR-MED
+et de demande de certificat de circulation des marchandises
+EUR-MED
+Règles d’impression
+1. Le format du certificat est de 210 × 297 millimètres, une tolérance maximale
+de 5 millimètres en moins et de 8 millimètres en plus étant admise en ce qui concerne la longueur. Le papier utilisé est un papier de couleur blanche sans pâtes mécaniques, collé pour écritures et pesant au minimum 25 grammes au mètre carré. Il est
+revêtu d’une impression de fond guillochée de couleur verte rendant apparente toute
+falsification par moyens mécaniques ou chimiques.
+2. Les autorités compétentes des Parties contractantes peuvent se réserver le droit
+d’imprimer les certificats ou confier cette tâche à des imprimeries agréées. Dans ce
+dernier cas, référence à cet agrément est faite sur chaque certificat. Chaque certificat
+est revêtu d’une mention indiquant le nom et l’adresse de l’imprimeur ou d’un signe
+permettant l’identification de celui-ci. Il porte en outre un numéro de série, imprimé
+ou non, destiné à l’individualiser.
+
+153
+
+0.946.31
+
+154
+
+Commerce extérieur
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+
+0.946.31
+
+155
+
+0.946.31
+
+156
+
+Commerce extérieur
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+
+0.946.31
+
+Déclaration de l’exportateur
+Je soussigné, exportateur des marchandises désignées au recto,
+déclare que ces marchandises remplissent les conditions requises pour l’obtention
+du certificat ci-annexé;
+précise les circonstances qui ont permis à ces marchandises de remplir ces conditions:
+.......................................................................................................................................
+.......................................................................................................................................
+.......................................................................................................................................
+.......................................................................................................................................
+présente les pièces justificatives suivantes(1):
+.......................................................................................................................................
+.......................................................................................................................................
+.......................................................................................................................................
+.......................................................................................................................................
+m’engage à présenter, à la demande des autorités compétentes, toutes justifications
+supplémentaires que celles-ci jugeraient nécessaires en vue de la délivrance du
+certificat ci-annexé, ainsi qu’à accepter, le cas échéant, tout contrôle par lesdites
+autorités de ma comptabilité et des circonstances de la fabrication des marchandises
+susvisées;
+demande la délivrance du certificat ci-annexé pour ces marchandises.
+.......................................................................................................................................
+(lieu et date)
+
+.......................................................................................................................................
+(signature)
+
+(1)
+
+Par exemple: documents d’importation, certificats de circulation, factures, déclarations
+du fabricant, etc., se référant aux produits mis en œuvre ou aux marchandises réexportées
+en l’état.
+
+157
+
+0.946.31
+
+Commerce extérieur
+
 Annexe IVa
 
 Texte de la déclaration d’origine
@@ -10118,11 +10333,11 @@ Version allemande
 Der Ausführer (Ermächtigter Ausführer; Bewilligungs-Nr. ……(1)) der Waren, auf
 die sich dieses Handelspapier bezieht, erklärt, dass diese Waren, soweit nicht anderes angegeben, präferenzbegünstigte ……(2) Ursprungswaren sind.
 
-153
+158
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
 
 Version estonienne
 Käesoleva dokumendiga hõlmatud toodete eksportija (tolliameti kinnitus nr. ……(1))
@@ -10159,11 +10374,11 @@ Version de l’ancienne République yougoslave de Macédoine
 одобрение бр. ……(1)) изjавува дека, освен ако тоа не е jасно поинаку
 назначено, овие производи се со ……(2) преференциjaлно потекло.
 
-154
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+159
 
 0.946.31
+
+Commerce extérieur
 
 Version maltaise
 L-esportatur tal-prodotti koperti b’dan id-dokument (awtorizzazzjoni tad-dwana nru.
@@ -10201,11 +10416,11 @@ Version slovène
 Izvoznik blaga, zajetega s tem dokumentom (pooblastilo carinskih organov št
 ……(1)) izjavlja, da, razen če ni drugače jasno navedeno, ima to blago preferencialno
 ……(2) poreklo.
-155
+160
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
 
 Version slovaque
 Vývozca výrobkov uvedených v tomto dokumente (číslo povolenia ……(1)) vyhlasuje, že okrem zreteľne označených, majú tieto výrobky preferenčný pôvod v
@@ -10235,11 +10450,11 @@ Version turque
 açıkça belirtilmedikçe, bu maddelerin …… tercihli menşeli(2) maddeler olduğunu
 beyan eder.
 
-156
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+161
 
 0.946.31
+
+Commerce extérieur
 
 ................................................................................................................................... (3)
 
@@ -10256,6 +10471,8 @@ déclaration)
 (3)
 (4)
 
+162
+
 Si la déclaration d’origine est établie par un exportateur agréé, le numéro d’autorisation
 de cet exportateur doit être mentionné ici. Si la déclaration d’origine n’est pas établie par
 un exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu
@@ -10268,12 +10485,9 @@ Ces indications sont facultatives si les informations figurent dans le document 
 Dans les cas où l’exportateur n’est pas tenu de signer, la dispense de signature dégage
 aussi de l’obligation d’indiquer le nom du signataire.
 
-157
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
-
 Annexe IVb
 
 Texte de la déclaration d’origine EUR-MED
@@ -10310,11 +10524,11 @@ preferencijalnog podrijetla.
 – cumulation applied with …… (nom du/des pays)
 – no cumulation applied(3)
 
-158
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+163
 
 0.946.31
+
+Commerce extérieur
 
 Version tchèque
 Vývozce výrobků uvedených v tomto dokumentu (číslo povolení ……(1)) prohlašuje, že kromě zřetelně označených mají tyto výrobky preferenční původ v ……(2).
@@ -10355,11 +10569,11 @@ no ……(1)) déclare que, sauf indication claire du contraire, ces produits on
 préférentielle ……(2).
 – cumulation applied with …… (nom du/des pays)
 – no cumulation applied(3)
-159
+164
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
 
 Version italienne
 L’esportatore delle merci contemplate nel presente documento (autorizzazione
@@ -10400,11 +10614,11 @@ Version monténégrine
 ……(1)) изјављује да су, осим ако је тo другачије изричито наведено, ови
 производи ……(2) преференцијалног пориjекла.
 
-160
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+165
 
 0.946.31
+
+Commerce extérieur
 
 Izvoznik proizvoda obuhvaćenih ovom ispravom (carinsko ovlašćenje br ……(1))
 izjavljuje da su, osim ako je to drugačije izričito navedeno, ovi proizvodi ……(2)
@@ -10443,11 +10657,11 @@ preferencijalnog porekla.
 – cumulation applied with …… (nom du/des pays)
 – no cumulation applied(3)
 
-161
+166
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
 
 Version slovène
 Izvoznik blaga, zajetega s tem dokumentom (pooblastilo carinskih organov št
@@ -10483,11 +10697,11 @@ Version des Îles Féroé
 váttar, at um ikki nakað annað er tilskilað, eru hesar vørur upprunavørur ……(2).
 – cumulation applied with …… (nom du/des pays)
 – no cumulation applied(3)
-162
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+167
 
 0.946.31
+
+Commerce extérieur
 
 Version islandaise
 Útflytjandi framleiðsluvara sem skjal þetta tekur til (leyfi tollyfirvalda nr ……(1)),
@@ -10520,6 +10734,8 @@ déclaration)
 (4)
 (5)
 
+168
+
 Si la déclaration d’origine est établie par un exportateur agréé, le numéro d’autorisation
 de cet exportateur doit être mentionné ici. Si la déclaration d’origine n’est pas établie par
 un exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu
@@ -10533,12 +10749,9 @@ Ces indications sont facultatives si les informations figurent dans le document 
 Dans les cas où l’exportateur n’est pas tenu de signer, la dispense de signature dégage
 aussi de l’obligation d’indiquer le nom du signataire.
 
-163
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
-
 Annexe V
 
 Liste des Parties contractantes qui n’appliquent pas
@@ -10568,11 +10781,12 @@ Les Iles Féroé,
 
 Les participants au processus de stabilisation et d’association de l’Union européenne.
 
-164
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+169
 
 0.946.31
+
+Commerce extérieur
+
 Appendice II
 
 Dispositions particulières
@@ -10601,6 +10815,8 @@ Annexe C
 Annexe D
 
 Annexe E
+
+170
 
 Echanges entre l’Union européenne et les participants au processus
 de stabilisation et d’association de l’Union européenne
@@ -10634,13 +10850,11 @@ Déclaration du fournisseur relative à des marchandises ayant subi
 une ouvraison ou une transformation dans un Etat de l’AELE ou en
 Tunisie sans avoir acquis le caractère originaire à titre préférentiel
 
-165
-
-0.946.31
-
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Annexe F
+
+0.946.31
 
 Déclaration à long terme du fournisseur relative à des marchandises
 ayant subi une ouvraison ou une transformation dans un Etat de
@@ -10658,11 +10872,12 @@ considérées comme des produits originaires dans le commerce diagonal visé à
 l’art. 3 de l’appendice I, pour autant qu’un certificat EUR-MED ou une déclaration
 d’origine EUR-MED ait été établi dans le pays d’origine.
 
-166
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+171
 
 0.946.31
+
+Commerce extérieur
+
 Annexe I
 
 Echanges entre l’Union européenne et
@@ -10718,11 +10933,11 @@ en emballages immédiats, d’un contenu excédant 2 kg
 – – autres
 – – – autres
 
-167
+172
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
 
 Code NC
 
@@ -10780,11 +10995,12 @@ provenant du lait, moins de 5 % de saccharose ou d’isoglucose,
 moins de 5 % de glucose ou d’amidon ou de fécule
 – – – – – autres
 
-168
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+173
 
 0.946.31
+
+Commerce extérieur
+
 Annexe II
 
 Echanges entre l’Union européenne et la République algérienne
@@ -10830,12 +11046,13 @@ peut être établie si les produits concernés peuvent être considérés comme 
 visé aux art. 2 et 3 de la présente annexe, et qu’ils remplissent les autres conditions
 prévues à l’appendice I.
 
-169
+174
 
-0.946.31
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+
 Art. 5
 
-Commerce extérieur
+0.946.31
 
 Déclarations du fournisseur
 
@@ -10876,11 +11093,11 @@ aux dispositions du droit interne du pays dans lequel la déclaration est établ
 portent la signature manuscrite originale du fournisseur. La déclaration peut aussi
 être établie à la main; dans ce cas, elle est écrite à l’encre en caractères d’imprimerie.
 
-170
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+175
 
 0.946.31
+
+Commerce extérieur
 
 6. Le fournisseur qui établit une déclaration doit pouvoir produire à tout moment, à
 la demande des autorités douanières du pays dans lequel la déclaration est établie,
@@ -10927,11 +11144,11 @@ douanières du pays où ces déclarations ont été prises en considération pou
 d’une déclaration d’origine ont des doutes fondés quant à l’authenticité du document
 ou à l’exactitude des renseignements fournis dans ce document.
 
-171
+176
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
 
 2. Aux fins de l’application des dispositions du par. 1, les autorités douanières du
 pays visé à ce paragraphe renvoient la déclaration du fournisseur et la ou les factures, le ou les bons de livraison ou tout autre document commercial concernant les
@@ -10971,11 +11188,12 @@ délivrent un nouveau certificat de circulation des marchandises EUR.1 à la dem
 de l’exportateur, si le traitement ou la transformation auxquels il a été procédé sont
 conformes aux dispositions de la présente Convention.
 
-172
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+177
 
 0.946.31
+
+Commerce extérieur
+
 Annexe III
 
 Echanges entre l’Union européenne et le Royaume du Maroc
@@ -11019,12 +11237,13 @@ peut être établie si les produits concernés peuvent être considérés comme 
 visé aux art. 2 et 3 de la présente annexe, et qu’ils remplissent les autres conditions
 prévues à l’appendice I.
 
-173
+178
 
-0.946.31
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+
 Art. 5
 
-Commerce extérieur
+0.946.31
 
 Déclarations du fournisseur
 
@@ -11066,11 +11285,11 @@ portent la signature manuscrite originale du fournisseur. La déclaration peut a
 être établie à la main; dans ce cas, elle est écrite à l’encre en caractères
 d’imprimerie.
 
-174
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+179
 
 0.946.31
+
+Commerce extérieur
 
 6. Le fournisseur qui établit une déclaration doit pouvoir produire à tout moment, à
 la demande des autorités douanières du pays dans lequel la déclaration est établie,
@@ -11117,11 +11336,11 @@ douanières du pays où ces déclarations ont été prises en considération pou
 d’une déclaration d’origine ont des doutes fondés quant à l’authenticité du document
 ou l’exactitude des renseignements fournis dans ce document.
 
-175
+180
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
 
 2. Aux fins de l’application des dispositions du par. 1, les autorités douanières du
 pays visé à ce paragraphe renvoient la déclaration du fournisseur ou la déclaration à
@@ -11161,11 +11380,12 @@ nouveau certificat de circulation des marchandises EUR.1 à la demande de
 l’exportateur, si le traitement ou la transformation auxquels il a été procédé sont
 conformes aux dispositions de la présente Convention.
 
-176
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+181
 
 0.946.31
+
+Commerce extérieur
+
 Annexe IV
 
 Echanges entre l’Union européenne et la République de Tunisie
@@ -11209,12 +11429,13 @@ peut être établie si les produits concernés peuvent être considérés comme 
 visé aux art. 2 et 3 de la présente annexe, et qu’ils remplissent les autres conditions
 prévues à l’appendice I.
 
-177
+182
 
-0.946.31
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+
 Art. 5
 
-Commerce extérieur
+0.946.31
 
 Déclarations du fournisseur
 
@@ -11256,11 +11477,11 @@ portent la signature manuscrite originale du fournisseur. La déclaration peut a
 être établie à la main; dans ce cas, elle est écrite à l’encre en caractères
 d’imprimerie.
 
-178
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+183
 
 0.946.31
+
+Commerce extérieur
 
 6. Le fournisseur qui établit une déclaration doit pouvoir produire à tout moment, à
 la demande des autorités douanières du pays dans lequel la déclaration est établie,
@@ -11307,11 +11528,11 @@ douanières du pays où ces déclarations ont été prises en considération pou
 d’une déclaration d’origine ont des doutes fondés quant à l’authenticité du document
 ou l’exactitude des renseignements fournis dans ce document.
 
-179
+184
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
 
 2. Aux fins de l’application des dispositions du par. 1, les autorités douanières du
 pays visé à ce paragraphe renvoient la déclaration du fournisseur ou la déclaration à
@@ -11351,11 +11572,12 @@ nouveau certificat de circulation des marchandises EUR.1 à la demande de
 l’exportateur, si le traitement ou la transformation auxquels il a été procédé sont
 conformes aux dispositions de la présente Convention.
 
-180
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+185
 
 0.946.31
+
+Commerce extérieur
+
 Annexe V
 
 Ceuta et Melilla
@@ -11402,13 +11624,13 @@ point a), à condition que:
 i) ces produits aient fait l’objet d’ouvraisons ou de transformations
 suffisantes au sens de l’art. 5 de l’appendice I, ou que
 
-181
+186
 
-0.946.31
-
-Commerce extérieur
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 ii)
+
+0.946.31
 
 ces produits soient originaires de Ceuta et Melilla ou de l’Union
 européenne, à condition qu’ils aient été soumis à des ouvraisons
@@ -11424,11 +11646,12 @@ cas de produits originaires de Ceuta et Melilla, le caractère originaire doit �
 4. Les autorités douanières espagnoles sont chargées d’assurer à Ceuta et Melilla
 l’application de la présente Convention.
 
-182
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+187
 
 0.946.31
+
+Commerce extérieur
+
 Annexe VI
 
 Déclaration commune
@@ -11438,12 +11661,11 @@ système harmonisé sont acceptés par les Parties contractantes autres que l’
 européenne comme produits originaires de l’Union européenne au sens de la présente Convention.
 2. La convention s’applique mutatis mutandis pour la définition du caractère originaire des produits mentionnés ci-dessus.
 
-183
+188
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
-
 Annexe VII
 
 Déclaration commune
@@ -11453,11 +11675,12 @@ Parties contractantes autres que l’Union européenne comme produits originaire
 l’Union européenne au sens de la présente Convention.
 2. La convention s’applique mutatis mutandis pour la définition du caractère originaire des produits mentionnés ci-dessus.
 
-184
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+189
 
 0.946.31
+
+Commerce extérieur
+
 Annexe VIII
 
 Echanges entre la République de Turquie
@@ -11513,11 +11736,11 @@ en emballages immédiats, d’un contenu excédant 2 kg
 – – autres
 – – – autres
 
-185
+190
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
 
 Code NC
 
@@ -11577,14 +11800,15 @@ moins de 5 % de glucose ou d’amidon ou de fécule
 
 (1)
 
-186
-
 Ce produit n’est pas exclu du cumul visé à l’art. 1er de la présente annexe dans les
 échanges préférentiels entre la République de Turquie et l’ancienne République yougoslave de Macédoine.
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+191
 
 0.946.31
+
+Commerce extérieur
+
 Annexe IX
 
 Echanges entre la République de Turquie et
@@ -11629,12 +11853,13 @@ peut être établie si les produits concernés peuvent être considérés comme 
 et 3 de la présente annexe, et qu’ils remplissent les autres conditions prévues à
 l’appendice I de la présente Convention.
 
-187
+192
 
-0.946.31
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+
 Art. 5
 
-Commerce extérieur
+0.946.31
 
 Déclarations du fournisseur
 
@@ -11679,13 +11904,12 @@ la demande des autorités douanières du pays dans lequel la déclaration est é
 tous les documents appropriés établissant que les informations qu’elle contient sont
 correctes.
 
-188
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
-
-Art. 6
+193
 
 0.946.31
+Art. 6
+
+Commerce extérieur
 
 Documents probants
 
@@ -11733,11 +11957,11 @@ long terme du fournisseur et la ou les factures, le ou les bons de livraison ou 
 autre document commercial concernant les marchandises couvertes par cette déclaration aux autorités douanières du pays où la déclaration a été établie en indiquant, le
 cas échéant, les motifs de fond ou de forme de la demande de contrôle.
 
-189
+194
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
 
 A l’appui de leur demande de contrôle a posteriori, elles joignent tous les documents
 et renseignements obtenus qui donnent à penser que les mentions portées sur la
@@ -11770,11 +11994,12 @@ traitement ou une transformation, les autorités compétentes délivrent un nouv
 certificat de circulation des marchandises EUR.1 à la demande de l’exportateur, si le
 traitement ou la transformation auxquels il a été procédé sont conformes aux dispositions de la présente Convention.
 
-190
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+195
 
 0.946.31
+
+Commerce extérieur
+
 Annexe X
 
 Echanges entre la République de Turquie et
@@ -11817,12 +12042,13 @@ peut être établie si les produits concernés peuvent être considérés comme 
 et 3 de la présente annexe, et qu’ils remplissent les autres conditions prévues à
 l’appendice I.
 
-191
+196
 
-0.946.31
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+
 Art. 5
 
-Commerce extérieur
+0.946.31
 
 Déclarations du fournisseur
 
@@ -11867,13 +12093,12 @@ la demande des autorités douanières du pays dans lequel la déclaration est é
 tous les documents appropriés établissant que les informations qu’elle contient sont
 correctes.
 
-192
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
-
-Art. 6
+197
 
 0.946.31
+Art. 6
+
+Commerce extérieur
 
 Documents probants
 
@@ -11921,11 +12146,11 @@ long terme du fournisseur et la ou les factures, le ou les bons de livraison ou 
 autre document commercial concernant les marchandises couvertes par cette déclaration aux autorités douanières du pays où la déclaration a été établie en indiquant, le
 cas échéant, les motifs de fond ou de forme de la demande de contrôle.
 
-193
+198
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
 
 A l’appui de leur demande de contrôle a posteriori, elles joignent tous les documents
 et renseignements obtenus qui donnent à penser que les mentions portées sur la
@@ -11957,11 +12182,12 @@ un traitement ou une transformation, les autorités compétentes délivrent un n
 certificat de circulation des marchandises EUR.1 à la demande de l’exportateur, si le
 traitement ou la transformation auxquels il a été procédé sont conformes aux dispositions de la présente Convention.
 
-194
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+199
 
 0.946.31
+
+Commerce extérieur
+
 Annexe XI
 
 Echanges entre les Etats de l’AELE et
@@ -12003,12 +12229,13 @@ peut être établie si les produits concernés peuvent être considérés comme 
 aux art. 2 et 3 de la présente annexe, et qu’ils remplissent les autres conditions
 prévues à l’appendice I.
 
-195
+200
 
-0.946.31
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+
 Art. 5
 
-Commerce extérieur
+0.946.31
 
 Déclarations du fournisseur
 
@@ -12054,13 +12281,12 @@ d’imprimerie.
 la demande des autorités douanières du pays dans lequel la déclaration est établie,
 tous les documents appropriés établissant que les informations qu’elle contient sont
 correctes.
-196
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
-
-Art. 6
+201
 
 0.946.31
+Art. 6
+
+Commerce extérieur
 
 Documents probants
 
@@ -12108,11 +12334,11 @@ long terme du fournisseur et la ou les factures, le ou les bons de livraison ou 
 autre document commercial concernant les marchandises couvertes par cette déclaration aux autorités douanières du pays où la déclaration a été établie en indiquant, le
 cas échéant, les motifs de fond ou de forme de la demande de contrôle.
 
-197
+202
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
 
 A l’appui de leur demande de contrôle a posteriori, elles joignent tous les documents
 et renseignements obtenus qui donnent à penser que les mentions portées sur la
@@ -12147,11 +12373,12 @@ nouveau certificat de circulation des marchandises EUR.1 à la demande de
 l’exportateur, si le traitement ou la transformation auxquels il a été procédé sont
 conformes aux dispositions de la présente Convention.
 
-198
-
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+203
 
 0.946.31
+
+Commerce extérieur
+
 Annexe XII
 
 Echanges dans le cadre de l’accord de libre-échange
@@ -12164,12 +12391,11 @@ contractantes lorsque les échanges concernant ces matières ne sont pas libéra
 dans le cadre des accords de libre-échange conclus entre le pays de destination finale
 et le pays d’origine des matières utilisées pour la fabrication de ce produit.
 
-199
+204
+
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
-
 Annexe A
 
 Déclaration du fournisseur relative à des marchandises
@@ -12214,15 +12440,17 @@ originaires de l’Union européenne, d’Algérie, du Maroc ou de Tunisie;
 les marchandises figurant ci-après ont fait l’objet d’une ouvraison ou transformation hors de l’Union européenne, d’Algérie, du Maroc ou de Tunisie
 conformément à l’art. 11 de l’appendice I de la Convention régionale sur les
 règles d’origine préférentielles paneuroméditerranéennes et y ont acquis la
-valeur ajoutée totale précisée ci-dessous:
+vale¨
 
-200
+ur ajoutée totale précisée ci-dessous:
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+205
+
+0.946.31
 
 Désignation des marchandises fournies
 
-0.946.31
+Commerce extérieur
 
 Valeur ajoutée totale acquise hors de l’Union
 européenne, d’Algérie, du Maroc ou de Tunisie(4)
@@ -12240,6 +12468,8 @@ personne qui signe la déclaration)
 (3)
 
 (4)
+
+206
 
 Lorsque la facture, le bon de livraison ou un autre document commercial auquel la
 déclaration est annexée se rapporte à des marchandises de différents types ou à des
@@ -12280,12 +12510,9 @@ matières qui y ont été incorporées. Le montant exact de la valeur ajoutée t
 hors de l’Union européenne, d’Algérie, du Maroc ou de Tunisie doit être précisé par
 unité des marchandises mentionnées dans la première colonne.
 
-201
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
-
 Annexe B
 
 Déclaration à long terme du fournisseur relative
@@ -12333,19 +12560,19 @@ conformément à l’art. 11 de l’appendice I de la Convention régionale sur 
 règles d’origine préférentielles paneuroméditerranéennes et y ont acquis la
 valeur ajoutée totale précisée ci-dessous:
 
-202
+207
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+0.946.31
 
 Désignation des marchandises fournies
 
-0.946.31
+Commerce extérieur
 
 Valeur ajoutée totale acquise hors de l’Union
 européenne, d’Algérie, du Maroc ou de Tunisie(5)
 
 La présente déclaration est valable pour toutes les expéditions futures de ces marchandises effectuées de ..................................................................................................
-à ................................................................................................................................. (6)
+à .................................................................................................................................. (6)
 Je m’engage à informer immédiatement ……(1) de la cessation éventuelle de validité
 de la présente déclaration.
 .......................................................................................................................................
@@ -12361,6 +12588,8 @@ personne qui signe la déclaration)
 (2)
 
 (3)
+
+208
 
 Nom et adresse du client.
 Lorsque la facture, le bon de livraison ou un autre document commercial auquel la
@@ -12390,18 +12619,15 @@ entrer dans la fabrication d’une machine dont la règle d’origine limite la 
 matières non originaires utilisées à un pourcentage déterminé de sa valeur, il convient
 d’indiquer la valeur des barres non originaires dans la troisième colonne.
 
-203
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
-0.946.31
 (4)
 
 (5)
 
 (6)
 
-204
-
-Commerce extérieur
+0.946.31
 
 Les termes «valeur des matières» désignent la valeur en douane, au moment de
 l’importation, des matières non originaires utilisées ou, si elle n’est pas connue et ne peut
@@ -12418,9 +12644,12 @@ Indiquer les dates. La période de validité de la déclaration à long terme du
 devrait pas normalement dépasser 12 mois, sous réserve des conditions fixées par les
 autorités douanières du pays où la déclaration à long terme du fournisseur est établie.
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+209
 
 0.946.31
+
+Commerce extérieur
+
 Annexe C
 
 Déclaration du fournisseur relative à des marchandises
@@ -12469,13 +12698,13 @@ conformément à l’art. 11 de l’appendice I de la Convention régionale sur 
 règles d’origine préférentielles paneuroméditerranéennes et y ont acquis la
 valeur ajoutée totale précisée ci-dessous:
 
-205
+210
 
-0.946.31
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Désignation des marchandises fournies
 
-Commerce extérieur
+0.946.31
 
 Valeur ajoutée totale acquise hors de l’Algérie, du
 Maroc, de la Tunisie ou de la Turquie(4)
@@ -12493,8 +12722,6 @@ personne qui signe la déclaration)
 (3)
 
 (4)
-
-206
 
 Lorsque la facture, le bon de livraison ou un autre document commercial auquel la
 déclaration est annexée se rapporte à des marchandises de différents types ou à des
@@ -12533,9 +12760,12 @@ matières qui y ont été incorporées. Le montant exact de la valeur ajoutée t
 hors de l’Algérie, du Maroc, de la Tunisie ou de la Turquie doit être précisé par unité des
 marchandises mentionnées dans la première colonne.
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+211
 
 0.946.31
+
+Commerce extérieur
+
 Annexe D
 
 Déclaration à long terme du fournisseur relative à
@@ -12585,19 +12815,19 @@ conformément à l’art. 11 de l’appendice I de la Convention régionale sur 
 règles d’origine préférentielles paneuroméditerranéennes et y ont acquis la
 valeur ajoutée totale précisée ci-dessous:
 
-207
+212
 
-0.946.31
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 Désignation des marchandises fournies
 
-Commerce extérieur
+0.946.31
 
 Valeur ajoutée totale acquise hors de l’Algérie,
 du Maroc, de la Tunisie ou de la Turquie(5)
 
 La présente déclaration est valable pour toutes les expéditions futures de ces marchandises effectuées de .............................................................................................. (6)
-à ......................................................................................................................................
+à .....................................................................................................................................
 Je m’engage à informer immédiatement ……(1) de la cessation éventuelle de validité
 de la présente déclaration.
 .......................................................................................................................................
@@ -12613,8 +12843,6 @@ personne qui signe la déclaration)
 (2)
 
 (3)
-
-208
 
 Nom et adresse du client.
 Lorsque la facture, le bon de livraison ou un autre document commercial auquel la
@@ -12644,15 +12872,18 @@ entrer dans la fabrication d’une machine dont la règle d’origine limite la 
 matières non originaires utilisées à un pourcentage déterminé de sa valeur, il convient
 d’indiquer la valeur des barres non originaires dans la troisième colonne.
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+213
 
+0.946.31
 (4)
 
 (5)
 
 (6)
 
-0.946.31
+214
+
+Commerce extérieur
 
 Les termes «valeur des matières» désignent la valeur en douane, au moment de
 l’importation, des matières non originaires utilisées ou, si elle n’est pas connue et ne peut
@@ -12668,12 +12899,9 @@ Indiquer les dates. La période de validité de la déclaration à long terme du
 devrait pas normalement dépasser 12 mois, sous réserve des conditions fixées par les
 autorités douanières du pays où la déclaration à long terme du fournisseur est établie.
 
-209
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
-
 Annexe E
 
 Déclaration du fournisseur relative à des marchandises
@@ -12718,13 +12946,13 @@ de l’AELE ou de Tunisie;
 les marchandises figurant ci-après ont fait l’objet d’une ouvraison ou transformation hors d’un Etat de l’AELE ou de Tunisie conformément à l’art. 11
 de l’appendice I de la Convention régionale sur les règles d’origine préférentielles paneuroméditerranéennes et y ont acquis la valeur ajoutée totale précisée ci-dessous:
 
-210
+215
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+0.946.31
 
 Désignation des marchandises fournies
 
-0.946.31
+Commerce extérieur
 
 Valeur ajoutée totale acquise hors d’un Etat de l’AELE
 ou de Tunisie(4)
@@ -12742,6 +12970,8 @@ personne qui signe la déclaration)
 (3)
 
 (4)
+
+216
 
 Lorsque la facture, le bon de livraison ou un autre document commercial auquel la
 déclaration est annexée se rapporte à des marchandises de différents types ou à des
@@ -12780,12 +13010,9 @@ incorporées. Le montant exact de la valeur ajoutée totale acquise hors d’un 
 l’AELE ou de Tunisie doit être précisé par unité des marchandises mentionnées dans la
 première colonne.
 
-211
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
 0.946.31
-
-Commerce extérieur
-
 Annexe F
 
 Déclaration à long terme du fournisseur relative
@@ -12830,19 +13057,19 @@ de l’AELE ou de Tunisie;
 les marchandises figurant ci-après ont fait l’objet d’une ouvraison ou transformation hors d’un Etat de l’AELE ou de Tunisie conformément à l’art. 11
 de l’appendice I de la Convention régionale sur les règles d’origine préférentielles paneuroméditerranéennes et y ont acquis la valeur ajoutée totale précisée ci-dessous:
 
-212
+217
 
-Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
+0.946.31
 
 Désignation des marchandises fournies
 
-0.946.31
+Commerce extérieur
 
 Valeur ajoutée totale acquise hors d’un Etat de l’AELE
 ou de Tunisie(5)
 
-La présente déclaration est valable pour toutes les expéditions futures de ces marchandises effectuées du .................................................................................................
-à ................................................................................................................................. (6)
+La présente déclaration est valable pour toutes les expéditions futures de ces marchandises effectuées du ..................................................................................................
+à .................................................................................................................................. (6)
 Je m’engage à informer immédiatement ……(1) de la cessation éventuelle de validité
 de la présente déclaration.
 .......................................................................................................................................
@@ -12858,6 +13085,8 @@ personne qui signe la déclaration)
 (2)
 
 (3)
+
+218
 
 Nom et adresse du client.
 Lorsque la facture, le bon de livraison ou un autre document commercial auquel la
@@ -12887,18 +13116,15 @@ entrer dans la fabrication d’une machine dont la règle d’origine limite la 
 matières non originaires utilisées à un pourcentage déterminé de sa valeur, il convient
 d’indiquer la valeur des barres non originaires dans la troisième colonne.
 
-213
+Règles d’origine préférentielles paneuroméditerranéennes. Conv. régionale
 
-0.946.31
 (4)
 
 (5)
 
 (6)
 
-214
-
-Commerce extérieur
+0.946.31
 
 Les termes «valeur des matières» désignent la valeur en douane au moment de
 l’importation des matières non originaires mises en œuvre ou, si elle n’est pas connue ou
@@ -12913,3 +13139,11 @@ première colonne.
 Indiquer les dates. La période de validité de la déclaration à long terme du fournisseur ne
 devrait pas normalement dépasser 12 mois, sous réserve des conditions fixées par les
 autorités douanières du pays où la déclaration à long terme du fournisseur est établie.
+
+219
+
+0.946.31
+
+220
+
+Commerce extérieur
