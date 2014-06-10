@@ -4,8 +4,8 @@ sr: "0.311.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/358"
 title: "Übereinkommen vom 9. Dezember 1948 über die Verhütung und Bestrafung des Völkermordes"
 lang: "de"
-version: "2012-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/358/20120125/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-358-20120125-de-pdf-a.pdf"
+version: "2014-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/358/20140611/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-358-20140611-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 9. März 20002
 Schweizerische Ratifikationsurkunde hinterlegt am 7. September 2000
 Für die Schweiz in Kraft getreten am 6. Dezember 2000
 
-(Stand am 25. Januar 2012)
+(Stand am 11. Juni 2014)
 
 Die Vertragsparteien,
 Nach Erwägung der Erklärung, die von der Generalversammlung der Vereinten
@@ -117,7 +117,7 @@ Die Vertragschliessenden Parteien verpflichten sich, in derartigen Fällen die A
 
 2
 
-Verhütung und Bestrafung des Völkermordes
+Verhütung und Bestrafung des Völkermordes. Übereink.
 
 0.311.11
 
@@ -200,7 +200,7 @@ c)
 
 den Zeitpunkt, zu dem diese Konvention gemäss Artikel XIII in Kraft tritt;
 
-Verhütung und Bestrafung des Völkermordes
+Verhütung und Bestrafung des Völkermordes. Übereink.
 
 d)
 
@@ -234,7 +234,7 @@ Vereinten Nationen registriert.
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich am 25. Januar 20124
+Geltungsbereich am 11. Juni 20144
 Vertragsstaaten
 
 Ratifikation
@@ -418,13 +418,13 @@ Frankreich
 
 6
 
-AS 2002 2611, 2006 1853, 2009 2545 und 2012 621.
+AS 2002 2606, 2006 1853, 2009 2545, 2012 621 und 2014 1897.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
 0.311.11
 
-Verhütung und Bestrafung des Völkermordes
+Verhütung und Bestrafung des Völkermordes. Übereink.
 
 Vertragsstaaten
 
@@ -441,6 +441,7 @@ Ghana
 Griechenland**
 Guatemala
 Guinea
+Guinea-Bissau
 Haiti
 Honduras
 Indien*
@@ -448,13 +449,13 @@ Irak
 Iran
 Irland**
 Island
-Israel
+Israel*
 Italien**
 Jamaika
 Jemen*
 Jordanien
 Kambodscha
-Kanada
+Kanada*
 Kap Verde
 Kasachstan
 Kirgisistan
@@ -476,7 +477,6 @@ Liechtenstein
 Litauen
 Luxemburg
 Malaysia*
-Malediven
 
 21. Januar
 1983 B
@@ -488,6 +488,7 @@ Malediven
 13. Januar
 1950
 7. September 2000 B
+24. September 2013 B
 14. Oktober
 1950
 5. März
@@ -550,8 +551,6 @@ Malediven
 7. Oktober
 1981 B
 20. Dezember 1994 B
-24. April
-1984 B
 
 21. April
 1983
@@ -566,6 +565,7 @@ Malediven
 12. Januar
 1951
 6. Dezember 2000
+23. Dezember 2013
 12. Januar
 1951
 3. Juni
@@ -627,8 +627,6 @@ Malediven
 1982
 20. März
 1995
-23. Juli
-1984
 
 7
 
@@ -644,7 +642,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Malediven
 Mali
+Malta
 Marokko*
 Mazedonien
 Mexiko**
@@ -663,6 +663,7 @@ Nigeria
 Norwegen**
 Österreich
 Pakistan
+Palästina
 Panama
 Papua-Neuguinea
 Paraguay
@@ -673,6 +674,7 @@ Portugal*
 Ruanda
 Rumänien*
 Russland*
+San Marino
 Saudi-Arabien
 Schweden**
 Schweiz
@@ -683,13 +685,13 @@ Simbabwe
 Singapur*
 Slowakei
 Slowenien
-Spanien**
-Sri Lanka**
-St. Vincent und die Grenadinen
-Südafrika
 
+24. April
+1984 B
 16. Juli
 1974 B
+6. Juni
+2014 B
 24. Januar
 1958 B
 18. Januar
@@ -724,6 +726,8 @@ Südafrika
 1958 B
 12. Oktober
 1957
+2. April
+2014 B
 11. Januar
 1950
 27. Januar
@@ -742,6 +746,7 @@ Südafrika
 2. November 1950 B
 3. Mai
 1954
+8. November 2013 B
 13. Juli
 1950 B
 27. Mai
@@ -761,14 +766,12 @@ Südafrika
 1993 N
 6. Juli
 1992 N
-13. September 1968 B
-12. Oktober
-1950 B
-9. November 1981 B
-10. Dezember 1998 B
 
+23. Juli
+1984
 14. Oktober
 1974
+4. September 2014
 24. April
 1958
 17. November 1991
@@ -803,6 +806,8 @@ Südafrika
 1958
 10. Januar
 1958
+1. Juli
+2014
 12. Januar
 1951
 27. April
@@ -823,6 +828,8 @@ Südafrika
 1951
 1. August
 1954
+6. Februar
+2014
 12. Januar
 1951
 25. August
@@ -840,19 +847,12 @@ Südafrika
 1993
 25. Juni
 1991
-12. Dezember 1968
-12. Januar
-1951
-7. Februar
-1982
-10. März
-1999
 
 8
 
 0.311.11
 
-Verhütung und Bestrafung des Völkermordes
+Verhütung und Bestrafung des Völkermordes. Übereink.
 
 Vertragsstaaten
 
@@ -862,6 +862,10 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Spanien**
+Sri Lanka**
+St. Vincent und die Grenadinen
+Südafrika
 Sudan
 Syrien
 Taiwan (Chinesisches Taipeh)
@@ -884,6 +888,11 @@ Vereinigtes Königreich* **
 Vietnam*
 Zypern**
 
+13. September 1968 B
+12. Oktober
+1950 B
+9. November 1981 B
+10. Dezember 1998 B
 13. Oktober
 2003 B
 25. Juni
@@ -920,6 +929,13 @@ Zypern**
 29. März
 1982 B
 
+12. Dezember 1968
+12. Januar
+1951
+7. Februar
+1982
+10. März
+1999
 11. Januar
 2004
 23. September 1955
@@ -974,7 +990,7 @@ Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentl
 Die französischen und englischen Texte können auf der Internetseite der Vereinten
 Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Dieses Übereink.gilt für die Gebiete.
+Dieses Übereink. gilt für die Überseegebiete.
 Auf Grund einer Erklärung der Volksrepublik China vom 6. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auf die Besondere Verwaltungsregion (SAR) Hongkong
 anwendbar.
 Auf Grund einer Erklärung der Volksrepublik China vom 17. Dezember 1999 ist das

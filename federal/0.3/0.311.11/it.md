@@ -4,8 +4,8 @@ sr: "0.311.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/358"
 title: "Convenzione del 9 dicembre 1948 per la prevenzione e la repressione del delitto di genocidio"
 lang: "it"
-version: "2012-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/358/20120125/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-358-20120125-it-pdf-a.pdf"
+version: "2014-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/358/20140611/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-358-20140611-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 9 marzo 20002
 Ratificata con strumenti depositati il 7 settembre 2000
 Entrata in vigore per la Svizzera il 6 dicembre 2000
 
-(Stato 25 gennaio 2012)
+(Stato 11 giugno 2014)
 
 Le Alte Parti Contraenti,
 considerando che l’Assemblea Generale delle Nazioni Unite, nella
@@ -32,6 +32,7 @@ all’umanità;
 convinte che la cooperazione internazionale è necessaria per liberare
 l’umanità da un flagello così odioso,
 convengono quanto segue:
+
 Art. I
 Le Parti contraenti confermano che il genocidio, sia che venga commesso in tempo di
 pace sia che venga commesso in tempo di guerra, è un crimine di diritto internazionale
@@ -63,8 +64,7 @@ trasferimento forzato di fanciulli da un gruppo ad un altro.
 
 RU 2002 2606; FF 1999 4611
 1
-Il testo originale franc. è pubblicato sotto lo stesso numero nell’edizione francese della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 2002 2605
 
@@ -125,11 +125,12 @@ qualsiasi degli altri atti elencati all’articolo III.
 
 2
 
-L’espressione «costituzionalmente responsabili» è ripresa dal testo inglese, ma non è
-invece contenuta nei testi francese e spagnolo, i quali, ai sensi dell’art. X della Convenzione, fanno egualmente fede insieme con il testo cinese, inglese e russo.
+L’espr. «costituzionalmente responsabili» è ripresa dal testo inglese, ma non è invece
+contenuta nei testi francese e spagnolo, i quali, ai sensi dell’art. X della Conv., fanno
+egualmente fede insieme con il testo cinese, inglese e russo.
 RS 0.120
 
-Prevenzione e repressione del delitto di genocidio
+Prevenzione e repressione del delitto di genocidio. Conv.
 
 0.311.11
 
@@ -225,7 +226,7 @@ tutti gli Stati non membri previsti nell’articolo XI.
 
 4
 
-Prevenzione e repressione del delitto di genocidio
+Prevenzione e repressione del delitto di genocidio. Conv.
 
 0.311.11
 
@@ -240,7 +241,7 @@ alla data della sua entrata in vigore.
 
 Repressione di taluni reati
 
-Campo di applicazione il 25 gennaio 20125
+Campo d’applicazione l’11 giugno 20145
 Stati partecipanti
 
 Ratifica
@@ -256,7 +257,7 @@ Antigua e Barbuda
 Arabia Saudita
 Argentina*
 Armenia
-Australiaa * **
+Australia a * **
 Austria
 Azerbaigian
 Bahamas
@@ -273,18 +274,15 @@ Bulgaria*
 Burkina Faso
 Burundi
 Cambogia
-Canada
+Canada*
 Capo Verde
 Ceca, Repubblica
 Cile
 Cina* **
-Hong Kongb
-Macaoc
+Hong Kong b
+Macao c
 Cipro**
 Colombia
-Comore
-Congo (Kinshasa)
-Corea (Nord)
 
 22 marzo
 12 maggio
@@ -320,9 +318,6 @@ Corea (Nord)
 17 dicembre
 29 marzo
 27 ottobre
-27 settembre
-31 maggio
-31 gennaio
 
 5
 
@@ -364,9 +359,6 @@ Entrata in vigore
 1999
 1982 A
 1959
-2004 A
-1962 S
-1989 A
 
 20 giugno
 1956
@@ -423,19 +415,14 @@ Entrata in vigore
 1982
 25 gennaio
 1960
-26 dicembre 2004
-30 giugno
-1960
-1° maggio
-1989
 
-RU 2002 2611, 2006 1853, 2009 2545 e 2012 621.
+RU 2002 2606, 2006 1853, 2009 2545, 2012 621 e 2014 1897.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (www.dfae.admin.ch/trattati).
 
 0.311.11
 
-Prevenzione e repressione del delitto di genocidio
+Prevenzione e repressione del delitto di genocidio. Conv.
 
 Stati partecipanti
 
@@ -444,9 +431,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Comore
+Congo (Kinshasa)
+Corea (Nord)
 Corea (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croazia**
 Cuba
 Danimarca**
@@ -470,6 +460,7 @@ Giordania
 Grecia**
 Guatemala
 Guinea
+Guinea-Bissau
 Haiti
 Honduras
 India*
@@ -477,17 +468,13 @@ Iran
 Iraq
 Irlanda**
 Islanda
-Israele
+Israele*
 Italia**
 Kazakstan
-Kirghizistan
-Kuwait
-Laos
-Lesotho
-Lettonia
-Libano
-Liberia
 
+27 settembre
+31 maggio
+31 gennaio
 14 ottobre
 14 ottobre
 18 dicembre
@@ -514,6 +501,7 @@ Liberia
 8 dicembre
 13 gennaio
 7 settembre
+24 settembre
 14 ottobre
 5 marzo
 27 agosto
@@ -524,16 +512,12 @@ Liberia
 9 marzo
 4 giugno
 26 agosto
-5 settembre
-7 marzo
-8 dicembre
-29 novembre
-14 aprile
-17 dicembre
-9 giugno
 
 Entrata in vigore
 
+2004 A
+1962 S
+1989 A
 1950 A
 1950 A
 1995 A
@@ -560,6 +544,7 @@ Entrata in vigore
 1954
 1950
 2000 A
+2013 A
 1950
 1952
 1959
@@ -570,14 +555,10 @@ Entrata in vigore
 1950
 1952 A
 1998 A
-1997 A
-1995 A
-1950 A
-1974 A
-1992 A
-1953
-1950
 
+26 dicembre
+30 giugno
+1° maggio
 12 gennaio
 12 gennaio
 17 marzo
@@ -604,6 +585,7 @@ Entrata in vigore
 8 marzo
 12 gennaio
 6 dicembre
+23 dicembre
 12 gennaio
 3 giugno
 25 novembre
@@ -614,14 +596,10 @@ Entrata in vigore
 12 gennaio
 2 settembre
 24 novembre
-4 dicembre
-5 giugno
-8 marzo
-27 febbraio
-13 luglio
-7 marzo
-12 gennaio
 
+2004
+1960
+1989
 1951
 1951
 1996
@@ -648,6 +626,7 @@ Entrata in vigore
 1955
 1951
 2000
+2013
 1951
 1952
 1959
@@ -658,13 +637,6 @@ Entrata in vigore
 1951
 1952
 1998
-1997
-1995
-1951
-1975
-1992
-1954
-1951
 
 7
 
@@ -679,6 +651,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Kirghizistan
+Kuwait
+Laos
+Lesotho
+Lettonia
+Libano
+Liberia
 Libia
 Liechtenstein
 Lituania
@@ -687,6 +666,7 @@ Macedonia
 Malaysia*
 Maldive
 Mali
+Malta
 Marocco*
 Messico**
 Moldova
@@ -703,26 +683,21 @@ Norvegia**
 Nuova Zelanda
 Paesi Bassi**
 Pakistan
+Palestina
 Panama
 Papua Nuova Guinea
 Paraguay
 Perù
 Polonia*
 Portogallo*
-Regno Unito* **
-Bermuda
-Gibelterra
-Isola di Man
-Isole Falkland
-Isole Turche e Caicos
-Isole Vergini britanniche
-Isole del Canale
-Sant'Elena
-gruppo Pitcairn (Ducie, Oeno,
-Henderson e Pitcairn)
-Romania*
-Ruanda
 
+5 settembre
+7 marzo
+8 dicembre
+29 novembre
+14 aprile
+17 dicembre
+9 giugno
 16 maggio
 24 marzo
 1° febbraio
@@ -731,6 +706,7 @@ Ruanda
 20 dicembre
 24 aprile
 16 luglio
+6 giugno
 24 gennaio
 22 luglio
 26 gennaio
@@ -747,22 +723,25 @@ Ruanda
 28 dicembre
 20 giugno
 12 ottobre
+2 aprile
 11 gennaio
 27 gennaio
 3 ottobre
 24 febbraio
 14 novembre
 9 febbraio
-30 gennaio
-30 gennaio
-30 gennaio
-30 gennaio
-30 gennaio
-30 gennaio
-30 gennaio
-30 gennaio
-30 gennaio
 
+8
+
+Entrata in vigore
+
+1997 A
+1995 A
+1950 A
+1974 A
+1992 A
+1953
+1950
 1989 A
 1994 A
 1996 A
@@ -771,6 +750,7 @@ Ruanda
 1994 A
 1984 A
 1974 A
+2014 A
 1958 A
 1952
 1993 A
@@ -787,22 +767,21 @@ Ruanda
 1978
 1966 A
 1957
+2014 A
 1950
 1982 A
 2001
 1960
 1950 A
 1999 A
-1970 A
-1970 A
-1970 A
-1970 A
-1970 A
-1970 A
-1970 A
-1970 A
-1970 A
 
+4 dicembre
+5 giugno
+8 marzo
+27 febbraio
+13 luglio
+7 marzo
+12 gennaio
 14 agosto
 22 giugno
 1° maggio
@@ -811,6 +790,7 @@ Ruanda
 20 marzo
 23 luglio
 14 ottobre
+4 settembre
 24 aprile
 20 ottobre
 26 aprile
@@ -827,22 +807,21 @@ Ruanda
 28 marzo
 18 settembre
 10 gennaio
+1° luglio
 12 gennaio
 27 aprile
 1° gennaio
 14 maggio
 12 febbraio
 10 maggio
-30 aprile
-30 aprile
-30 aprile
-30 aprile
-30 aprile
-30 aprile
-30 aprile
-30 aprile
-30 aprile
 
+1997
+1995
+1951
+1975
+1992
+1954
+1951
 1989
 1994
 1996
@@ -851,6 +830,7 @@ Ruanda
 1995
 1984
 1974
+2014
 1958
 1952
 1993
@@ -867,45 +847,17 @@ Ruanda
 1979
 1966
 1958
+2014
 1951
 1982
 2002
 1960
 1951
 1999
-1970
-1970
-1970
-1970
-1970
-1970
-1970
-1970
-1970
-
-30 gennaio
-2 novembre
-16 aprile
-
-1970 A
-1950 A
-1975 A
-
-30 aprile
-31 gennaio
-15 luglio
-
-1970
-1951
-1975
-
-8
-
-Entrata in vigore
 
 0.311.11
 
-Prevenzione e repressione del delitto di genocidio
+Prevenzione e repressione del delitto di genocidio. Conv.
 
 Stati partecipanti
 
@@ -914,8 +866,24 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
+Regno Unito* **
+Bermuda
+Gibelterra
+Isola di Man
+Isole Falkland
+Isole Turche e Caicos
+Isole Vergini britanniche
+Isole del Canale
+Sant’Elena
+gruppo Pitcairn (Ducie,
+Oeno, Henderson e Pitcairn)
+Romania*
+Ruanda
 Russia*
 Saint Vincent e Grenadine
+San Marino
 Seicelle
 Senegal
 Serbia*
@@ -940,15 +908,53 @@ Turchia
 Ucraina*
 Uganda
 Ungheria*
-Uruguay
-Uzbekistan
-Venezuela*
-Vietnam*
-Yemen*
-Zimbabwe
 
+30 gennaio
+30 gennaio
+30 gennaio
+30 gennaio
+30 gennaio
+30 gennaio
+30 gennaio
+30 gennaio
+30 gennaio
+
+1970 A
+1970 A
+1970 A
+1970 A
+1970 A
+1970 A
+1970 A
+1970 A
+1970 A
+
+30 aprile
+30 aprile
+30 aprile
+30 aprile
+30 aprile
+30 aprile
+30 aprile
+30 aprile
+30 aprile
+
+1970
+1970
+1970
+1970
+1970
+1970
+1970
+1970
+1970
+
+30 gennaio
+2 novembre
+16 aprile
 3 maggio
 9 novembre
+8 novembre
 5 maggio
 4 agosto
 12 marzo
@@ -973,17 +979,13 @@ Zimbabwe
 15 novembre
 14 novembre
 7 gennaio
-11 luglio
-9 settembre
-12 luglio
-9 giugno
-9 febbraio
-13 maggio
 
-Entrata in vigore
-
+1970 A
+1950 A
+1975 A
 1954
 1981 A
+2013 A
 1992 A
 1983 A
 2001 A
@@ -1008,15 +1010,13 @@ Entrata in vigore
 1954
 1995 A
 1952 A
-1967
-1999 A
-1960 A
-1981 A
-1987 A
-1991 A
 
+30 aprile
+31 gennaio
+15 luglio
 1° agosto
 7 febbraio
+6 febbraio
 3 agosto
 2 novembre
 10 giugno
@@ -1041,15 +1041,13 @@ Entrata in vigore
 13 febbraio
 12 febbraio
 6 aprile
-9 ottobre
-8 dicembre
-10 ottobre
-7 settembre
-10 maggio
-11 agosto
 
+1970
+1951
+1975
 1954
 1982
+2014
 1992
 1983
 2001
@@ -1074,6 +1072,50 @@ Entrata in vigore
 1955
 1996
 1952
+
+9
+
+0.311.11
+
+Repressione di taluni reati
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Uruguay
+Uzbekistan
+Venezuela*
+Vietnam*
+Yemen*
+Zimbabwe
+
+11 luglio
+9 settembre
+12 luglio
+9 giugno
+9 febbraio
+13 maggio
+
+Entrata in vigore
+
+1967
+1999 A
+1960 A
+1981 A
+1987 A
+1991 A
+
+9 ottobre
+8 dicembre
+10 ottobre
+7 settembre
+10 maggio
+11 agosto
+
 1967
 1999
 1960
@@ -1083,20 +1125,14 @@ Entrata in vigore
 
 * Riserve e dichiarazioni.
 ** Obiezioni.
-
-Le obiezioni non sono pubblicate nella RU.
-Il testo originale si può consultare all’indirizzo: http://treaties.un.org oppure ottenuto presso il
-DDIP/DFAE, Sezione Trattati internazionali, 3003 Berna.
-a Applicabile ai territori d'oltremare.
+Le riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU. Il testo, in francese e
+inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
+a Applicabile ai territori d’oltremare.
 b In base a una dichiarazione della Repubblica Popolare Cinese del 6 giu. 1997, la Conv. è
 applicabile dal 1° lug. 1997 alla Regione amministrativa speciale (RAS) di Hong Kong.
 c In base a una dichiarazione della Repubblica Popolare Cinese del 17 dic. 1999, la Conv. è
 applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao.
 
-9
-
-0.311.11
-
 10
-
-Repressione di taluni reati
