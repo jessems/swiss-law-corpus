@@ -4,8 +4,8 @@ sr: "0.975.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/641_641_641"
 title: "Convenzione dell'11 ottobre 1985 istitutiva dell'Agenzia multilaterale per la garanzia degli investimenti (con All.)"
 lang: "it"
-version: "2010-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/641_641_641/20101018/it/pdf-a/fedlex-data-admin-ch-eli-cc-1989-641_641_641-20101018-it-pdf-a.pdf"
+version: "2014-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/641_641_641/20140611/it/pdf-a/fedlex-data-admin-ch-eli-cc-1989-641_641_641-20140611-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 9 ottobre 19872
 Ratificata dalla Svizzera con strumento depositato 1’8 febbraio 1988
 Entrata in vigore per la Svizzera il 12 aprile 1988
 
-(Stato 18 ottobre 2010)
+(Stato 11 giugno 2014)
 
 Preambolo
 Gli Stati Contraenti,
@@ -53,7 +53,7 @@ RU 1989 640
 
 0.975.1
 
-Cooperazione economica e tecnica
+Protezione degli investimenti
 
 Capitolo I
 Istituzione, Stato giuridico, finalità e definizioni
@@ -125,7 +125,7 @@ all’Allegato (A) della presente, così come periodicamente emendato dal
 Consiglio dei Governatori di cui all’articolo 30 (qui di seguito denominato
 Consiglio).
 
-Agenzia multilaterale per la garanzia degli investimenti
+Agenzia multilaterale per la garanzia degli investimenti. Conv. istitutiva
 
 0.975.1
 
@@ -180,7 +180,7 @@ azioni di capitale sociale menzionate accanto al suo nome all’allegato (A) all
 
 0.975.1
 
-Cooperazione economica e tecnica
+Protezione degli investimenti
 
 do le disposizioni e condizioni decise dal Consiglio, ma in nessun caso ad un prezzo
 di emissione inferiore alla pari. Nessun membro potrà sottoscrivere meno di cinquanta azioni. Il Consiglio può decidere le norme in base alle quali i membri sottoscrivono titoli addizionali del capitale sociale autorizzato.
@@ -225,7 +225,7 @@ il tasso di cambio, di una moneta rispetto ad un’altra, detto valore sarà rag
 
 4
 
-Agenzia multilaterale per la garanzia degli investimenti
+Agenzia multilaterale per la garanzia degli investimenti. Conv. istitutiva
 
 Art. 10
 
@@ -261,105 +261,122 @@ membro, conformemente all’Articolo 7 ii).
 
 Capitolo III
 Operazioni
-Art. 11
+Art. 113
 
 Rischi coperti
 
 a) Facendo valere le disposizioni dei paragrafi b) e c) qui di seguito, l’Agenzia può
-garantire investimenti contro perdita risultante dai seguenti tipi di rischio:
+garantire investimenti contro perdite risultanti dai seguenti tipi di rischio:
+
+3
+
 i)
 
 Trasferimento di valuta
-qualsiasi introduzione, imputabile al Governo ospite, di restrizioni al trasferimento fuori dal Paese ospite, di valuta locale in una valuta convertibile od
-altro tipo di valuta accettabile all’assicurato, ivi compresa la mancanza del
-Governo ospite di provvedere entro un periodo di tempo ragionevole ad una
-richiesta di trasferimento di fondi avanzata dallo stesso;
+qualsiasi introduzione, imputabile al Governo ospite, di restrizioni al trasferimento fuori dal Paese ospite di valuta locale in una valuta convertibile o in
+un altro tipo di valuta accettabile dall’assicurato, ivi compreso il fatto che il
+Governo ospite non dia seguito entro un periodo di tempo ragionevole alla
+richiesta di trasferimento dell'assicurato stesso;
 
 ii)
 
 Espropriazione e provvedimenti analoghi
-qualsiasi atto legislativo o amministrativo od omissione imputabile al
-Governo ospite che privi l’assicurato del godimento, o controllo, o sostanziale profitto derivante dal proprio investimento, ad eccezione di misure non
-discriminatorie di portata generale normalmente adottate dai governi per
+qualsiasi atto legislativo o amministrativo o omissione imputabile al
+Governo ospite che privi l’assicurato del godimento, o controllo, o sostanziale profitto derivante dal proprio investimento, ad eccezione di misure non discriminatorie di portata generale normalmente adottate dai governi per
 regolare l’attività economica sul territorio nazionale;
 
-iii) Inadempienza contrattuale
-qualsiasi disconoscimento o inadempienza da parte del Governo ospite, di un
-contratto stipulato con l’assicurato qualora:
+Nuovo testo giusta il n. I della mod. del 30 lug. 2010, in vigore dal 14 nov. 2010
+(RU 2014 2045).
+
 5
 
 0.975.1
 
-Cooperazione economica e tecnica
+Protezione degli investimenti
 
-a)
-b)
-c)
-
-l’assicurato non possa ricorrere in giudizio o ad arbitrato per quanto
-riguarda detto disconoscimento o violazione, ovvero qualora
-non venga emessa sentenza entro i termini previsti dai contratti di
-garanzia in conformità con i regolamenti dell’Agenzia, ovvero qualora
-la sentenza emessa non possa trovare attuazione;
-
+iii) Inadempienza contrattuale
+qualsiasi disconoscimento o inadempienza da parte del Governo ospite di un
+contratto stipulato con l’assicurato qualora (a) l’assicurato non possa ricorrere in giudizio o ad arbitrato per quanto riguarda detto disconoscimento o
+inadempienza, (b) non venga emessa sentenza entro i termini previsti dai
+contratti di garanzia in conformità con i regolamenti dell’Agenzia o (c) la
+sentenza emessa non possa trovare attuazione;
 iv) Stato di guerra e disordini civili
 qualsiasi azione militare o disordine civile nel territorio del Paese ospite cui
-si applica la presente Convenzione, come previsto all’articolo 66.
-b) Su istanza congiunta dell’investitore e del Paese ospite, il Consiglio di amministrazione, a maggioranza qualificata, potrà approvare l’estensione della copertura
-prevista dal presente articolo a specifici rischi non commerciali non contemplati nel
-capoverso a) di cui sopra, ma in nessun caso a rischi di svalutazione o deprezzamento valutario.
+si applica la presente Convenzione, come previsto nell’articolo 66.
+b) Inoltre il Consiglio di amministrazione, a maggioranza qualificata, potrà approvare l’estensione della copertura prevista dal presente articolo a specifici rischi non
+commerciali non contemplati nel paragrafo a) di cui sopra, ma in nessun caso a
+rischi di svalutazione o deprezzamento valutario.
 c) Non sono contemplate perdite risultanti da:
 i)
 
 azioni od omissioni del governo ospite cui l’assicurato abbia dato il proprio
-consenso o di cui si sia reso responsabile, nonché
+consenso o di cui si sia reso responsabile; nonché
 
 ii)
 
 azioni od omissioni del governo ospite o altri eventi verificatisi prima della
 conclusione del contratto di garanzia.
 
-Art. 12
+Art. 124
 
 Investimenti aventi diritto a copertura
 
 a) Gli investimenti aventi diritto a copertura comprenderanno interessi azionari,
 inclusi prestiti a medio o lungo termine accesi o garantiti da azionisti di un’azienda,
 nonché quelle forme di investimento diretto specificate dal Consiglio di amministrazione.
-b) Il Consiglio di amministrazione, a maggioranza qualificata, potrà estendere il
-diritto di copertura a qualsiasi altra forma di investimento a medio o lungo termine,
-tuttavia prestiti diversi da quelli contemplati al paragrafo a) potranno avere diritto a
-copertura solo se connessi ad un investimento specifico già coperto o che sarà coperto dall’Agenzia.
-c) Le garanzie saranno limitate ad investimenti la cui attuazione sarà successiva alla
-registrazione, da parte dell’Agenzia, della richiesta di garanzia. Tali investimenti
-potranno includere:
+b) I prestiti diversi da quelli contemplati nel paragrafo a) hanno diritto a copertura
+(i) se intesi a finanziare oppure connessi a investimenti o progetti specifici che
+presentano altre forme di investimento diretto, garantiti o meno dall’Agenzia, a
+prescindere da quando tali altri investimenti sono stati effettuati; oppure (ii) se
+approvati dal Consiglio di amministrazione a maggioranza qualificata.
+c) Il Consiglio di amministrazione, a maggioranza qualificata, potrà estendere il
+diritto di copertura a qualsiasi altra forma di investimento a medio o lungo termine.
+d) In linea di principio le garanzie saranno limitate a investimenti la cui attuazione
+sarà successiva alla registrazione, da parte dell’Agenzia, della richiesta di garanzia
+oppure alla ricezione, da parte dell’Agenzia, di altre prove convincenti che dimostrano l’intenzione dell’investitore di ottenere garanzie dall’Agenzia. Tali investimenti potranno includere:
 i)
 
-qualsiasi trasferimento di valuta estera inteso ad ammodernare, espandere o
-sviluppare un investimento esistente; nonché
-
-ii)
-
-l’impiego di guadagni risultanti da investimenti esistenti, che diversamente
-verrebbero trasferiti fuori del Paese ospite.
-
-d) Nel garantire un investimento, l’Agenzia dovrà accertare:
+4
 
 6
 
+ogni trasferimento di valuta estera inteso ad ammodernare, espandere o sviluppare un investimento esistente. In tal caso sia l’investimento originale sia
+
+Nuovo testo giusta il n. II della mod. del 30 lug. 2010, in vigore dal 14 nov. 2010
+(RU 2014 2045).
+
+Agenzia multilaterale per la garanzia degli investimenti. Conv. istitutiva
+
+0.975.1
+
+l’investimento aggiuntivo saranno considerati come aventi diritto a copertura;
+ii)
+
+l’impiego di guadagni risultanti da investimenti esistenti, che potrebbero
+essere trasferiti fuori dal Paese ospite in altro modo;
+
+iii) l’acquisizione di un investimento esistente da parte di un nuovo investitore
+avente diritto a copertura;
+iv) gli investimenti esistenti, qualora un investitore avente diritto a copertura
+intenda assicurare un insieme di investimenti sia nuovi sia esistenti;
+v)
+
+gli investimenti esistenti appartenenti a un investitore avente diritto a copertura che portano a uno sviluppo o a un miglioramento del relativo progetto
+oppure nei quali l’investitore dimostra un interesse a medio o lungo termine
+per il progetto e per i quali l’Agenzia è fiduciosa che il progetto continui ad
+avere un importante impatto nel Paese ospite in termini di sviluppo; nonché
+
+vi) gli altri investimenti approvati dal Consiglio di amministrazione a maggioranza qualificata.
+e) Nel garantire un investimento, l’Agenzia dovrà accertare:
 i)
 
-la validità economica dell’investimento ed il contributo che potrà dare allo
+la validità economica dell’investimento e il contributo che potrà dare allo
 sviluppo del Paese ospite;
 
 ii)
 
 la rispondenza dell’investimento alle leggi ed ai regolamenti del Paese
 ospite;
-
-Agenzia multilaterale per la garanzia degli investimenti
-
-0.975.1
 
 iii) la rispondenza dell’investimento agli obiettivi di sviluppo convenuti ed alle
 priorità del Paese ospite; nonché
@@ -387,6 +404,12 @@ b) Qualora ai fini del paragrafo a) di cui sopra, l’investitore abbia più naz
 nazionalità di un membro prevarrà su quella di un non membro e la nazionalità del
 Paese ospite prevarrà sulla nazionalità di qualsiasi altro membro.
 c) Su richiesta congiunta dell’investitore e del Paese ospite, il Consiglio di amministrazione, a maggioranza qualificata, potrà estendere il diritto alla copertura ad una
+7
+
+0.975.1
+
+Protezione degli investimenti
+
 persona fisica che abbia la nazionalità del Paese ospite ovvero ad una persona giuridica costituita in società per azioni nel Paese ospite o la cui maggioranza di capitale
 sia posseduta da cittadini del Paese ospite purché i beni investiti non provengano da
 Paese ospite.
@@ -409,13 +432,7 @@ Termini e condizioni
 
 I termini e le condizioni di ogni contratto di garanzia saranno determinati dall’Agenzia conformemente alle norme ed ai regolamenti fissati dal Consiglio di amministrazione, purché l’Agenzia non copra la totalità delle perdite dell’investimento assicurato. I contratti di garanzia saranno approvati dal Presidente secondo le direttive del
 Consiglio di amministrazione.
-
-7
-
-0.975.1
 Art. 17
-
-Cooperazione economica e tecnica
 
 Pagamento delle richieste di indennizzo
 
@@ -439,7 +456,13 @@ tutti i membri.
 c) Le somme in valuta del Paese ospite acquisite dall’Agenzia in veste di surrogante
 conformemente al paragrafo a) di cui sopra otterranno, da parte del Paese ospite,
 relativamente al loro utilizzo e conversione, un trattamento favorevole analogo a
-quello spettante si fondi in possesso dell’assicurato. In ogni caso, tali somme potranno essere utilizzate dall’Agenzia per far fronte alle sue spese amministrative e ad
+quello spettante si fondi in possesso dell’assicurato. In ogni caso, tali somme potran8
+
+Agenzia multilaterale per la garanzia degli investimenti. Conv. istitutiva
+
+0.975.1
+
+no essere utilizzate dall’Agenzia per far fronte alle sue spese amministrative e ad
 altri costi. L’Agenzia cercherà inoltre di accordarsi con i Paesi ospiti per altri impieghi di tali valute nella misura in cui esse non siano convertibili.
 Art. 19
 
@@ -458,13 +481,7 @@ un membro o sua agenzia, ovvero da un’agenzia regionale di garanzia degli inve
 amministrazione, a maggioranza qualificata, fisserà periodicamente il tetto massimo
 dell’eventuale responsabilità che l’Agenzia può assumersi per i contratti riassicurativi. Per determinati investimenti effettuati oltre dodici mesi prima della avvenuta
 ricezione, da parte dell’Agenzia, della richiesta di riassicurazione, il tetto massimo
-sarà inizialmente pari al 10 per cento della responsabilità globale assunta dal8
-
-Agenzia multilaterale per la garanzia degli investimenti
-
-0.975.1
-
-l’Agenzia in base al presente Capitolo. Le condizioni per il diritto di copertura assicurativa specificata agli articoli 11–14 troveranno applicazione nei confronti degli
+sarà inizialmente pari al 10 per cento della responsabilità globale assunta dall’Agenzia in base al presente Capitolo. Le condizioni per il diritto di copertura assicurativa specificata agli articoli 11–14 troveranno applicazione nei confronti degli
 interventi riassicurativi, salvo che gli investimenti riassicurati non necessitino di
 essere attuati successivamente all’istanza di riassicurazione.
 b) I contratti di riassicurazione specificheranno diritto ed obblighi reciproci
@@ -479,7 +496,13 @@ contempleranno il ricorso a strumenti amministrativi conformemente all’articol
 prima che un qualsivoglia pagamento sia effettuato dall’Agenzia. La surrogazione
 diverrà effettiva nei confronti del Paese ospite interessato solo dopo l’approvazione
 della riassicurazione effettuata dall’Agenzia. L’Agenzia includerà nei contratti riassicurativi disposizioni che prevedano l’obbligo per il riassicurato di far diligentemente valere i diritti e le rivendicazioni relativi all’investimento riassicurato.
+
+9
+
+0.975.1
 Art. 21
+
+Protezione degli investimenti
 
 Cooperazione con assicuratori privati e riassicuratori
 
@@ -498,12 +521,6 @@ a) Salvo diversamente disposto dal Consiglio a maggioranza qualificata, l’ammo
 in base al presente Capitolo non eccederà il 150 per cento del totale dell’intero
 capitale sottoscritto, delle riserve e di quelle quote di copertura riassicurativa dell’Agenzia come stabilito dal Consiglio di Amministrazione. Il Consiglio di amministrazione rivedrà periodicamente il coefficiente rischio del portafoglio detenuto
 dall’Agenzia alla luce dell’esperienza acquisita relativamente alle richieste di indennizzo, grado di diversificazione del rischio, copertura riassicurativa ed altri fattori
-9
-
-0.975.1
-
-Cooperazione economica e tecnica
-
 rilevanti, onde accertare se raccomandare o meno al Consiglio ritocchi all’ammontare complessivo delle eventuali responsabilità globali. Il tetto massimo stabilito dal
 Consiglio non dovrà mai in nessun caso superare il quintuplo dell’ammontare dell’intero capitale sottoscritto dall’Agenzia, delle riserve e di quelle quote di copertura
 riassicurativa ritenuta appropriata.
@@ -527,6 +544,13 @@ Promozione degli investimenti
 
 a) L’agenzia effettuerà attività di ricerca, svolgerà azioni di promozione dei flussi di
 investimento e divulgherà informazioni relative alle possibilità di investimento nei
+
+10
+
+Agenzia multilaterale per la garanzia degli investimenti. Conv. istitutiva
+
+0.975.1
+
 Paesi in via di sviluppo al fine di migliorare il clima atto a favorire flussi di investimenti esteri verso quei Paesi. L’Agenzia potrà – su richiesta di un membro – fornire
 consulenza ed assistenza tecnica per migliorare le condizioni di investimento nel
 territorio di detto Paese membro. Nello svolgere queste attività, l’Agenzia:
@@ -543,9 +567,6 @@ iii) coordinerà la propria azione a quella delle altre agenzie che si occupano 
 promozione degli investimenti esteri, ed in particolare la International
 Finance Corporation (Società finanziaria Internazionale).
 b) Inoltre l’Agenzia:
-
-10
-
 i)
 
 incoraggerà la risoluzione amichevole di vertenze fra investitori e Paesi ospiti;
@@ -557,10 +578,6 @@ specie con potenziali Paesi ospiti i quali assicureranno che all’Agenzia, per
 gli investimenti da essa garantiti, sia riservato un trattamento non meno
 favorevole di quello accordato dal Paese interessato, in un accordo in materia di investimenti, ad una agenzia di garanzia degli investimenti o Stato più
 favoriti, detti accordi dovranno essere autorizzati dal Consiglio di amministrazione a maggioranza qualificata;
-
-Agenzia multilaterale per la garanzia degli investimenti
-
-0.975.1
 
 iii) promuoverà e favorirà la conclusione di accordi fra i suoi Paesi membri per
 l’incentivazione e la tutela degli investimenti.
@@ -581,7 +598,13 @@ Gestione finanziaria
 L’Agenzia svolgerà le proprie attività secondo una sana gestione imprenditoriale ed
 una prudente gestione finanziaria per essere sempre in grado di far fronte ai propri
 impegni finanziari.
+
+11
+
+0.975.1
 Art. 26
+
+Protezione degli investimenti
 
 Premi e oneri
 
@@ -608,12 +631,6 @@ Art. 29
 Conti finanziari
 
 L’Agenzia pubblicherà un Rapporto Annuale con i rendiconti delle proprie operazioni e di quelle dello Sponsorship Trust Fund (Fondo fiduciario di sponsorizzazione) previsto dall’Allegato I alla presente Convenzione, debitamente verificati dai
-11
-
-0.975.1
-
-Cooperazione economica e tecnica
-
 revisori esterni. L’Agenzia invierà, ad intervalli regolari, ai propri membri una sintesi della propria situazione finanziaria ed un conto profitti e perdite illustrante i
 risultati delle operazioni effettuate.
 
@@ -633,6 +650,13 @@ a) Tutti i poteri dell’Agenzia saranno detenuti dal Consiglio dei Governatori,
 eccezione per quei poteri che, in base alla presente Convenzione, sono specificamente conferiti ad un diverso organo dell’Agenzia. Il Consiglio dei Governatori
 potrà demandare al Consiglio di amministrazione l’esercizio di uno qualsiasi dei
 suoi poteri, ad eccezione del potere di:
+
+12
+
+Agenzia multilaterale per la garanzia degli investimenti. Conv. istitutiva
+
+0.975.1
+
 i)
 
 ammettere nuovi membri e fissare le condizioni relative alla loro ammissione;
@@ -662,12 +686,6 @@ b) Il Consiglio dei Governatori sarà composto da un Governatore e da un suo sup
 Governatori quale Presidente.
 c) Il Consiglio terrà una riunione annuale ed altre riunioni che riterrà opportune o
 che saranno convocate dal Consiglio di amministrazione. Il Consiglio di amministrazione convocherà una riunione del Consiglio (dei Governatori) ogni qualvolta
-12
-
-Agenzia multilaterale per la garanzia degli investimenti
-
-0.975.1
-
 cinque membri o dei membri che detengono il 25 per cento dei voti complessivi lo
 richiedano.
 Art. 32
@@ -686,6 +704,13 @@ determinante.
 c) Il Consiglio (dei Governatori) stabilirà il mandato degli amministratori. Il primo
 Consiglio di amministrazione sarà istituito dal Consiglio dei Governatori nel corso
 della sua riunione inaugurale.
+
+13
+
+0.975.1
+
+Protezione degli investimenti
+
 d) Il Consiglio di amministrazione si riunirà su convocazione del suo Presidente che
 agirà di propria iniziativa o su richiesta di tre amministratori.
 e) Fintanto che il Consiglio (dei Governatori) non deciderà che l’Agenzia deve
@@ -709,13 +734,6 @@ rispetterà il carattere internazionale del proprio mandato e si asterrà dal te
 influenzare il Presidente e il personale durante lo svolgimento dei loro compiti.
 d) Nel nominare il personale, il Presidente, considerata l’assoluta necessità di assicurare il massimo grado di efficienza e di competenza tecnica, avrà cura di reclutare
 personale la cui rappresentatività geografica sia la più ampia possibile.
-
-13
-
-0.975.1
-
-Cooperazione economica e tecnica
-
 e) Presidente e personale manterranno in ogni circostanza il massimo grado di
 riservatezza relativamente alle informazioni raccolte nell’espletamento delle attività
 dell’Agenzia.
@@ -732,7 +750,14 @@ Rapporti con le Organizzazioni Internazionali
 
 L’Agenzia, nei termini previsti dalla presente Convenzione, coopererà con le Nazioni Unite e con qualsiasi organizzazione intergovernativa avente specifiche responsabilità nei suoi relativi campi, ed in particolare con la Banca e con la International
 Finance Corporation.
+
+14
+
+Agenzia multilaterale per la garanzia degli investimenti. Conv. istitutiva
+
 Art. 36
+
+0.975.1
 
 Ubicazione della sede principale
 
@@ -761,12 +786,6 @@ dell’Agenzia, l’autorizzazione si riterrà accordata salvo obiezione avanzat
 Paese membro entro un periodo di tempo ragionevole fissato dall’Agenzia all’atto
 della notifica dell’atto proposto.
 
-14
-
-Agenzia multilaterale per la garanzia degli investimenti
-
-0.975.1
-
 Capitolo VI
 Votazione, adeguamenti delle sottoscrizioni e rappresentazione
 Art. 39
@@ -784,7 +803,13 @@ categoria riceveranno quel numero supplementare di voti necessario affinché la
 somma dei voti complessivi della categoria corrisponda ad una data percentuale dei
 voti. I voti supplementari saranno distribuiti fra i membri di tale categoria proporzionalmente ai voti per quote sottoscritte che ciascun membro detiene rispetto alla
 somma dei voti attribuiti per sottoscrizione quote alla categoria in oggetto. Tali voti
-supplementari saranno soggetti ad un adeguamento automatico al fine di salvaguardare una data percentuale e saranno annullati al termine del triennio sopra menzionato.
+supplementari saranno soggetti ad un adeguamento automatico al fine di salvaguar15
+
+0.975.1
+
+Protezione degli investimenti
+
+dare una data percentuale e saranno annullati al termine del triennio sopra menzionato.
 c) Durante il terzo anno successivo all’entrata in vigore della presente Convenzione,
 il Consiglio (dei Governatori) effettuerà una revisione della distribuzione delle quote
 e baserà la propria decisione sui seguenti principi:
@@ -809,13 +834,6 @@ e) Qualora il capitale azionario dell’Agenzia venga aumentato conformemente
 all’articolo 5 paragrafo c), ogni membro che lo richieda sarà autorizzato a sottoscrivere una parte dell’aumento equivalente al rapporto tra la quota sottoscritta e il
 capitale azionario complessivo dell’Agenzia, ma a nessun membro sarà fatto obbligo
 di sottoscrivere parte dell’aumento di capitale.
-
-15
-
-0.975.1
-
-Cooperazione economica e tecnica
-
 f) Il Consiglio (dei Governatori) emanerà norme relative alle ulteriori sottoscrizioni
 previste al paragrafo (e) del presente articolo. Tali norme contempleranno adeguati
 limiti di tempo per la presentazione da parte dei membri delle richieste relative a
@@ -836,6 +854,12 @@ Elezione degli amministratori
 
 a) Gli amministratori sono eletti in conformità alla Tabella B.
 b) Gli amministratori rimangono in carica fin quando non vengano eletti i loro successori. Se la carica di un amministratore si rende vacante oltre novanta giorni prima
+16
+
+Agenzia multilaterale per la garanzia degli investimenti. Conv. istitutiva
+
+0.975.1
+
 del termine del suo mandato, i Governatori che avevano eletto l’ex amministratore
 eleggono un altro amministratore per il resto del mandato. Ai fini dell’elezione è
 richiesta la maggioranza dei voti. Mentre la carica rimane vacante, il sostituto
@@ -853,12 +877,6 @@ da quella maggioranza degli amministratori aventi non meno della metà dei voti
 complessivi.
 c) Il Consiglio di amministrazione potrà disporre che il suo Presidente, nell’interesse supremo dell’Agenzia, chiede al Consiglio di amministrazione di deliberare
 su di una specifica questione senza che sia necessario indire una sua convocazione.
-
-16
-
-Agenzia multilaterale per la garanzia degli investimenti
-
-0.975.1
 
 Capitolo VII
 Privilegi ed immunità
@@ -885,6 +903,13 @@ Attività finanziarie
 a) Le proprietà e le attività finanziarie dell’Agenzia, ovunque ubicate e da chiunque
 detenute, saranno esenti da perquisizioni, requisizioni, confische o altre forme di
 sequestro a seguito di procedimento esecutivo o legislativo.
+
+17
+
+0.975.1
+
+Protezione degli investimenti
+
 b) Nella misura necessaria all’espletamento delle proprie attività, in base alla presente Convenzione, tutte le proprietà e le attività finanziarie dell’Agenzia saranno
 esenti da qualsiasi tipo di restrizione, regolamentazione, controllo e moratoria; sempre che le attività finanziarie acquisite dall’Agenzia per successione o surrogazione
 di un assicurato, di ente riassicurato o di un investitore assicurato presso un ente
@@ -904,12 +929,7 @@ essere situati.
 b) Alle comunicazioni ufficiali dell’Agenzia sarà accordato – da parte di ciascun
 membro – lo stesso trattamento che viene accordato alle comunicazioni ufficiali
 della Banca.
-17
-
-0.975.1
 Art. 47
-
-Cooperazione economica e tecnica
 
 Tasse
 
@@ -933,9 +953,15 @@ Funzionari dell’Agenzia
 Tutti i Governatori, gli amministratori, i supplenti, il Presidente e il personale dell’Agenzia:
 i)
 
+18
+
 saranno esenti da procedimenti legali per gli atti da essi compiuti nell’esercizio delle loro funzioni;
 
+Agenzia multilaterale per la garanzia degli investimenti. Conv. istitutiva
+
 ii)
+
+0.975.1
 
 Non trattandosi di cittadini locali, godranno degli stessi privilegi rispetto alle
 restrizioni in materia di immigrazione, ai requisiti in materia di registrazione
@@ -963,11 +989,6 @@ dall’Agenzia, quale tale rinuncia non pregiudichi gli interessi della stessa. 
 potrà rinunciare alla immunità di un membro del suo personale qualora ritenga che
 essa ostacoli il corso della giustizia e che la sua rinunzia non sia di pregiudizio agli
 interessi dell’Agenzia.
-18
-
-Agenzia multilaterale per la garanzia degli investimenti
-
-0.975.1
 
 Capitolo VIII
 Ritiro, sospensione di un membro e cessazione delle attività
@@ -989,6 +1010,13 @@ Sospensione di un membro
 a) Qualora un membro ometta di ottemperare ai propri obblighi di cui alla presente
 Convenzione, il Consiglio potrà sospenderlo con decisione adottata a maggioranza
 semplice.
+
+19
+
+0.975.1
+
+Protezione degli investimenti
+
 b) Durante la sua sospensione, un membro non godrà dei diritti previsti dalla presente Convenzione, fatto salvo il diritto di ritiro ed altri diritti previsti dal presente
 capitolo nonché dal capitolo IX, mentre rimarrà assoggettato a tutti i suoi obblighi.
 c) Onde determinare la possibilità dei diritti ad una garanzia o ad una riassicurazione emessa in base al Capitolo III o all’Allegato I della presente Convenzione, un
@@ -1016,12 +1044,6 @@ b) In caso di emergenza, il Consiglio di amministrazione potrà sospendere tutte
 attività dell’Agenzia per un periodo che non ecceda la durata dell’emergenza stessa,
 purché siano prese le necessarie misure a salvaguardia degli interessi dell’Agenzia e
 di terzi.
-19
-
-0.975.1
-
-Cooperazione economica e tecnica
-
 c) La decisione di sospendere le operazioni non inciderà sugli obblighi assunti dai
 membri in base alla presente Convenzione né sugli obblighi assunti dall’Agenzia nei
 confronti dei detentori di una garanzia o di una polizza riassicurativa o nei confronti
@@ -1039,6 +1061,13 @@ b) Nessuna ripartizione degli utili sarà effettuata nei confronti dei membri fi
 che tutti i debiti nei confronti dei detentori di garanzie e di altri creditori non saranno
 stati saldati e comunque regolati e fintanto che il Consiglio di amministrazione non
 avrà deciso di effettuare una tale distribuzione.
+
+20
+
+Agenzia multilaterale per la garanzia degli investimenti. Conv. istitutiva
+
+0.975.1
+
 c) Fatto salvo quanto sopra, l’Agenzia distribuirà le disponibilità rimanenti ai propri
 membri proporzionalmente alla quota di capitale sottoscritta da ognuno di loro.
 L’Agenzia provvederà inoltre a distribuire le rimanenti disponibilità dello Sponsorship Trust Fund, di cui all’allegato I alla presente Convenzione, ai membri sponsorizzatori in base al rapporto tra quota di investimenti sponsorizzata da ognuno di loro
@@ -1061,15 +1090,7 @@ in seno al Consiglio di amministrazione, potrà inviare un suo rappresentante ad
 assistere a quelle riunioni del Consiglio di amministrazione in cui la questione è
 dibattuta.
 b) Ogni qualvolta il Consiglio di amministrazione deliberi conformemente al paragrafo a) di cui sopra, qualunque membro potrà richiedere che la questione sia
-demandata al Consiglio (dei Governatori) la cui decisione sarà inappellabile. Nel-
-
-20
-
-Agenzia multilaterale per la garanzia degli investimenti
-
-0.975.1
-
-l’attesa che il Consiglio deliberi, l’Agenzia potrà, se necessario, agire sulla base
+demandata al Consiglio (dei Governatori) la cui decisione sarà inappellabile. Nell’attesa che il Consiglio deliberi, l’Agenzia potrà, se necessario, agire sulla base
 della delibera presa dal Consiglio di amministrazione.
 Art. 57
 
@@ -1086,7 +1107,12 @@ dall’allegato II alla presente Convenzione, o ii) tramite accordo da stipulars
 l’Agenzia ed il membro in questione quale prassi alternativa per la composizione di
 simili controversie. In quest’ultimo caso, l’allegato II alla presente Convenzione
 servirà da base per tale accordo che dovrà, ad ogni modo, essere approvato dal Consiglio di amministrazione a maggioranza qualificata prima che l’Agenzia avvii qualsiasi operazione nel territorio del Paese interessato.
+21
+
+0.975.1
 Art. 58
+
+Protezione degli investimenti
 
 Controversie tra detentori di garanzia o di una polizza
 riassicurativa
@@ -1118,12 +1144,6 @@ delle perdite contemplato agli articoli 1 e 3 dell’allegato I alla presente Co
 richiederanno il voto favorevole del Governatore di ognuno di detti Stati
 membri.
 
-21
-
-0.975.1
-
-Cooperazione economica e tecnica
-
 b) Le tabelle A e B della presente Convenzione potranno essere emendate dal Consiglio a maggioranza qualificata.
 c) Qualora un emendamento incide su di una disposizione prevista dall’allegato I
 alla presente Convenzione, il totale dei voti comprenderà i voti aggiuntivi attribuiti
@@ -1140,6 +1160,12 @@ sottoposto al Consiglio (dei Governatori) per essere approvato conformemente
 all’articolo 59. Una volta che un emendamento sia stato debitamente approvato dal
 Consiglio, l’Agenzia lo notificherà formalmente a tutti i membri. Gli emendamenti
 entreranno in vigore per tutti i membri novanta giorni dopo la data della loro notifica, salvo che il Consiglio non specifichi una diversa data.
+
+22
+
+Agenzia multilaterale per la garanzia degli investimenti. Conv. istitutiva
+
+0.975.1
 
 Capitolo XI
 Disposizioni finali
@@ -1158,14 +1184,7 @@ non meno di un terzo del capitale autorizzato dell’Agenzia come prescritto dal
 c) Per ogni Stato che provveda a depositare il proprio strumento di ratifica, accettazione o approvazione successivamente all’entrata in vigore della presente Convenzione, la Convenzione entrerà in vigore a partire dalla data di tale deposito.
 d) Qualora la presente Convenzione non sia entrata in vigore entro due anni dalla
 data in cui è stata posta alla firma, il Presidente della Banca convocherà una conferenza dei Paesi interessati per determinare quale linea di condotta seguire.
-
-22
-
-Agenzia multilaterale per la garanzia degli investimenti
-
 Art. 62
-
-0.975.1
 
 Assemblea inaugurale
 
@@ -1185,9 +1204,19 @@ Art. 64
 Registrazione
 
 Il depositario provvederà a registrare la presente Convenzione presso il Segretariato
-delle Nazioni Unite conformemente all’articolo 102 della Carta delle Nazioni Unite3
+delle Nazioni Unite conformemente all’articolo 102 della Carta delle Nazioni Unite5
 ed ai relativi Regolamenti adottati dall’assemblea generale.
+
+5
+
+RS 0.120
+
+23
+
+0.975.1
 Art. 65
+
+Protezione degli investimenti
 
 Notifica
 
@@ -1222,17 +1251,7 @@ relazioni internazionali, fatta eccezione per quei territori espressamente esclu
 detto membro con notifica scritta al depositario della presente Convenzione al
 momento della ratifica, accettazione o approvazione della Convenzione stessa, o in
 data successiva.
-
-3
-
-RS 0.120
-
-23
-
-0.975.1
 Art. 67
-
-Cooperazione economica e tecnica
 
 Revisioni periodiche
 
@@ -1248,7 +1267,7 @@ propria firma posta in calce adempie alle funzioni demandatele con la presente C
 
 24
 
-Agenzia multilaterale per la garanzia degli investimenti
+Agenzia multilaterale per la garanzia degli investimenti. Conv. istitutiva
 
 0.975.1
 Allegato II
@@ -1298,7 +1317,7 @@ carico stabilita conformemente al paragrafo b) articolo 1 del presente Allegato.
 
 0.975.1
 
-Cooperazione economica e tecnica
+Protezione degli investimenti
 
 b) Nessun membro sarà tenuto ad effettuare un qualsivoglia versamento a seguito di
 una richiesta conforme alle disposizioni del presente articolo qualora il totale dei
@@ -1340,7 +1359,7 @@ riassicurativa ottenuta.
 
 26
 
-Agenzia multilaterale per la garanzia degli investimenti
+Agenzia multilaterale per la garanzia degli investimenti. Conv. istitutiva
 
 Art. 6
 
@@ -1368,7 +1387,7 @@ e saranno altrimenti tralasciati nella determinazione del potere di voto dei mem
 
 0.975.1
 
-Cooperazione economica e tecnica
+Protezione degli investimenti
 
 Allegato II
 
@@ -1411,7 +1430,7 @@ raccomandazioni.
 
 28
 
-Agenzia multilaterale per la garanzia degli investimenti
+Agenzia multilaterale per la garanzia degli investimenti. Conv. istitutiva
 
 0.975.1
 
@@ -1462,7 +1481,7 @@ avviata l’udienza relativa alla controversia. Nel caso in cui un arbitro (incl
 
 0.975.1
 
-Cooperazione economica e tecnica
+Protezione degli investimenti
 
 sarà nominato secondo i criteri seguiti per la nomina del suo predecessore e avrà gli
 stessi poteri e doveri dell’arbitro al quale succede.
@@ -1500,7 +1519,7 @@ Articolo come avente carattere vincolante ed esecutorio nell’ambito dei propri
 territori al pari di un giudizio finale reso da una corte operante in quel dato Paese
 membro. L’esecuzione della decisione sarà regolata dalle leggi relative all’ese30
 
-Agenzia multilaterale per la garanzia degli investimenti
+Agenzia multilaterale per la garanzia degli investimenti. Conv. istitutiva
 
 0.975.1
 
@@ -1522,7 +1541,7 @@ designata del Paese membro interessato conformemente all’Articolo 38 della pre
 
 0.975.1
 
-Cooperazione economica e tecnica
+Protezione degli investimenti
 
 Tabella A
 
@@ -1608,11 +1627,11 @@ Stati Uniti d’America
 
 32
 
+Agenzia multilaterale per la garanzia degli investimenti. Conv. istitutiva
+
 0.975.1
 
-Agenzia multilaterale per la garanzia degli investimenti
-
-Categoria II4
+Categoria II6
 Paese
 
 Numero
@@ -1744,16 +1763,16 @@ Gambia
 0,96
 0,50
 
-4
+6
 
 I Paesi che figurano nella Categoria 2 sono Paesi membri in via di sviluppo ai fini della
-presente Convenzione.
+presente Conv.
 
 33
 
 0.975.1
 
-Cooperazione economica e tecnica
+Protezione degli investimenti
 
 Paese
 
@@ -1903,9 +1922,9 @@ Panama
 
 34
 
-0.975.1
+Agenzia multilaterale per la garanzia degli investimenti. Conv. istitutiva
 
-Agenzia multilaterale per la garanzia degli investimenti
+0.975.1
 
 Paese
 
@@ -2052,7 +2071,7 @@ Total
 
 36
 
-Cooperazione economica e tecnica
+Protezione degli investimenti
 
 Numero
 di azioni
@@ -2076,7 +2095,7 @@ Sottoscrizione
 
 1000,00
 
-Agenzia multilaterale per la garanzia degli investimenti
+Agenzia multilaterale per la garanzia degli investimenti. Conv. istitutiva
 
 0.975.1
 Tabella B
@@ -2115,7 +2134,7 @@ al raggiungimento di tale percentuale.
 
 0.975.1
 
-Cooperazione economica e tecnica
+Protezione degli investimenti
 
 11. Qualora non tutti i restanti Amministratori siano stati eletti dopo la seconda
 votazione, si terranno ulteriori votazioni in base agli stessi criteri, fino a che tutti i
@@ -2124,11 +2143,11 @@ ritenersi eletto dal totale di tali voti.
 
 38
 
+Agenzia multilaterale per la garanzia degli investimenti. Conv. istitutiva
+
 0.975.1
 
-Agenzia multilaterale per la garanzia degli investimenti
-
-Campo d’applicazione il 18 ottobre 20105
+Campo d’applicazione l’11 giugno 20147
 Stati partecipanti
 
 Ratifica
@@ -2170,9 +2189,9 @@ Cina
 Hong Kong
 Cipro
 Colombia
+Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
-Corea (Sud)
 
 16 giugno
 15 ottobre
@@ -2211,11 +2230,11 @@ Corea (Sud)
 4 giugno
 11 marzo
 8 settembre
+25 febbraio
 5 luglio
 7 febbraio
-24 novembre
 
-5
+7
 
 Entrata in vigore
 
@@ -2256,9 +2275,9 @@ Entrata in vigore
 1997
 1987
 1995
+2013 A
 1990
 1989
-1987
 
 16 giugno
 15 ottobre
@@ -2297,9 +2316,9 @@ Entrata in vigore
 1° luglio
 12 aprile
 30 novembre
+25 febbraio
 16 ottobre
 7 febbraio
-12 aprile
 
 2003
 1991
@@ -2338,24 +2357,25 @@ Entrata in vigore
 1997
 1988
 1995
+2013
 1991
 1989
-1988
 
-Completa quello in RU 2005 2103 e 2010 4949.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+RU 2005 2103, 2010 4949 e 2014 2045.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 39
 
 0.975.1
 
-Cooperazione economica e tecnica
+Protezione degli investimenti
 
 Stati partecipanti
 
 Ratifica
 
+Corea (Sud)
 Costa Rica
 Côte d’Ivoire
 Croazia
@@ -2401,8 +2421,8 @@ Israele
 Italia
 Kazakistan
 Kenya
-Kirghizistan
 
+24 novembre
 19 marzo
 7 giugno
 6 settembre
@@ -2448,12 +2468,12 @@ Kirghizistan
 29 aprile
 18 settembre
 28 novembre
-28 settembre
 
 40
 
 Entrata in vigore
 
+1987
 1993
 1988
 1991
@@ -2499,8 +2519,8 @@ Entrata in vigore
 1988
 1992
 1988
-1992
 
+12 aprile
 8 febbraio
 7 giugno
 19 marzo
@@ -2546,8 +2566,8 @@ Entrata in vigore
 29 aprile
 12 agosto
 28 novembre
-21 settembre
 
+1988
 1994
 1988
 1993
@@ -2593,16 +2613,18 @@ Entrata in vigore
 1988
 1993
 1988
-1993
+
+Agenzia multilaterale per la garanzia degli investimenti. Conv. istitutiva
 
 0.975.1
-
-Agenzia multilaterale per la garanzia degli investimenti
 
 Stati partecipanti
 
 Ratifica
 
+Entrata in vigore
+
+Kirghizistan
 Kosovo
 Kuwait
 Laos
@@ -2632,24 +2654,24 @@ Mozambico
 Namibia
 Nepal
 Nicaragua
+Niger
 Nigeria
 Norvegia
 Nuova Zelanda
 Oman
 Paesi Bassi
-Antille olandesi
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Pakistan
 Palau
 Panama
 Papua Nuova Guinea
 Paraguay
-Perù
-Polonia
-Portogallo
-Qatar
-Regno Unito
 
+28 settembre
 29 giugno
 6 luglio
 5 aprile
@@ -2679,6 +2701,7 @@ Regno Unito
 25 settembre
 23 settembre
 13 aprile
+10 maggio
 8 marzo
 3 luglio
 22 aprile
@@ -2686,19 +2709,8 @@ Regno Unito
 9 ottobre
 9 ottobre
 9 ottobre
-1° dicembre
-16 dicembre
-21 febbraio
-29 ottobre
-26 maggio
-5 giugno
-28 dicembre
-6 giugno
-27 giugno
-12 aprile
 
-Entrata in vigore
-
+1992
 2009
 1987
 2000
@@ -2728,6 +2740,7 @@ Entrata in vigore
 1990
 1993
 1992
+2012
 1988
 1989
 2008
@@ -2735,17 +2748,8 @@ Entrata in vigore
 1987
 1987
 1987
-1986
-1997
-1997
-1990
-1992
-1991
-1989
-1988
-1996
-1988
 
+21 settembre
 29 giugno
 12 aprile
 5 aprile
@@ -2775,6 +2779,7 @@ Entrata in vigore
 25 settembre
 9 febbraio
 12 giugno
+10 maggio
 12 aprile
 9 agosto
 22 aprile
@@ -2782,17 +2787,8 @@ Entrata in vigore
 12 aprile
 12 aprile
 12 aprile
-12 aprile
-16 dicembre
-21 febbraio
-21 ottobre
-30 giugno
-2 dicembre
-29 giugno
-6 giugno
-22 ottobre
-12 aprile
 
+1993
 2009
 1988
 2000
@@ -2822,6 +2818,7 @@ Entrata in vigore
 1990
 1994
 1992
+2012
 1988
 1989
 2008
@@ -2829,26 +2826,53 @@ Entrata in vigore
 1988
 1988
 1988
+
+9 ottobre
+9 ottobre
+1° dicembre
+16 dicembre
+21 febbraio
+29 ottobre
+26 maggio
+
+1987
+1987
+1986
+1997
+1997
+1990
+1992
+
+12 aprile
+12 aprile
+12 aprile
+16 dicembre
+21 febbraio
+21 ottobre
+30 giugno
+
+1988
+1988
 1988
 1997
 1997
 1991
 1992
-1991
-1990
-1988
-1996
-1988
 41
 
 0.975.1
 
-Cooperazione economica e tecnica
+Protezione degli investimenti
 
 Stati partecipanti
 
 Ratifica
 
+Perù
+Polonia
+Portogallo
+Qatar
+Regno Unito
 Rep. Centrafricana
 Romania
 Ruanda
@@ -2858,6 +2882,7 @@ Saint Lucia
 Saint Vincent e Grenadine
 Salomone, Isole
 Samoa
+São Tomé e Príncipe
 Seicelle
 Senegal
 Serbia
@@ -2871,6 +2896,7 @@ Sri Lanka
 Stati Uniti
 Sudafrica
 Sudan
+Sudan del Sud
 Suriname
 Svezia
 Svizzera
@@ -2888,12 +2914,12 @@ Ucraina
 Uganda
 Ungheria
 Uruguay
-Uzbekistan
-Vanuatu
-Venezuela
-Vietnam
-Yemen
 
+5 giugno
+28 dicembre
+6 giugno
+27 giugno
+12 aprile
 8 settembre
 22 giugno
 27 ottobre
@@ -2903,6 +2929,7 @@ Yemen
 8 giugno
 27 ottobre
 17 marzo
+20 dicembre
 20 agosto
 10 marzo
 6 settembre
@@ -2916,6 +2943,7 @@ Yemen
 12 aprile
 2 marzo
 21 agosto
+18 aprile
 2 luglio
 31 dicembre
 8 febbraio
@@ -2933,16 +2961,16 @@ Yemen
 18 maggio
 21 aprile
 9 dicembre
-24 settembre
-27 luglio
-30 novembre
-4 aprile
-10 gennaio
 
 42
 
 Entrata in vigore
 
+1991
+1989
+1988
+1996
+1988
 2000
 1992
 1989
@@ -2952,6 +2980,7 @@ Entrata in vigore
 1990
 2005
 1987
+2012 A
 1992
 1987
 1991
@@ -2965,6 +2994,7 @@ Entrata in vigore
 1988
 1994
 1991
+2012 A
 2003
 1987
 1988
@@ -2982,12 +3012,12 @@ Entrata in vigore
 1992
 1988
 1992
-1992
-1988
-1993
-1994
-1990
 
+2 dicembre
+29 giugno
+6 giugno
+22 ottobre
+12 aprile
 8 settembre
 10 settembre
 27 settembre
@@ -2997,6 +3027,7 @@ Entrata in vigore
 10 settembre
 27 ottobre
 12 aprile
+20 dicembre
 15 settembre
 12 aprile
 19 marzo
@@ -3010,6 +3041,7 @@ Entrata in vigore
 12 aprile
 10 marzo
 7 novembre
+18 aprile
 2 luglio
 12 aprile
 12 aprile
@@ -3027,12 +3059,12 @@ Entrata in vigore
 10 giugno
 21 aprile
 1° marzo
-4 novembre
-27 luglio
-9 maggio
-5 ottobre
-12 marzo
 
+1991
+1990
+1988
+1996
+1988
 2000
 1992
 2002
@@ -3042,6 +3074,7 @@ Entrata in vigore
 1990
 2005
 1988
+2012
 1992
 1988
 1993
@@ -3055,6 +3088,7 @@ Entrata in vigore
 1988
 1994
 1991
+2012
 2003
 1988
 1988
@@ -3072,34 +3106,54 @@ Entrata in vigore
 1992
 1988
 1993
+
+Agenzia multilaterale per la garanzia degli investimenti. Conv. istitutiva
+
+Stati partecipanti
+
+Ratifica
+
+Uzbekistan
+Vanuatu
+Venezuela
+Vietnam
+Yemen
+Zambia
+Zimbabwe
+
+24 settembre
+27 luglio
+30 novembre
+4 aprile
+10 gennaio
+6 giugno
+2 aprile
+
+0.975.1
+
+Entrata in vigore
+
+1992
+1988
+1993
+1994
+1990
+1988
+1992
+
+4 novembre
+27 luglio
+9 maggio
+5 ottobre
+12 marzo
+6 giugno
+10 aprile
+
 1993
 1988
 1994
 1994
 1996
-
-0.975.1
-
-Agenzia multilaterale per la garanzia degli investimenti
-
-Stati partecipanti
-
-Zambia
-Zimbabwe
-
-Ratifica
-
-6 giugno
-2 aprile
-
-Entrata in vigore
-
-1988
-1992
-
-6 giugno
-10 aprile
-
 1988
 1992
 
@@ -3109,4 +3163,4 @@ Entrata in vigore
 
 44
 
-Cooperazione economica e tecnica
+Protezione degli investimenti
