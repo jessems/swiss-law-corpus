@@ -4,8 +4,8 @@ sr: "916.404.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/775"
 title: "Ordinanza del 26 ottobre 2011 concernente la banca dati sul traffico di animali (Ordinanza BDTA)"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/775/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-775-20140101-it-pdf-a.pdf"
+version: "2014-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/775/20140611/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-775-20140611-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernente la banca dati sul traffico di animali
 916.404.1
 
 (Ordinanza BDTA)
-del 26 ottobre 2011 (Stato 1° gennaio 2014)
+del 26 ottobre 2011 (Stato 11 giugno 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 15a capoverso 4, 16 e 53 capoverso 1 della legge del 1° luglio 19661
@@ -724,10 +724,10 @@ Compiti del gestore per l’esecuzione
 della legislazione sull’agricoltura
 
 1 Il gestore invia, entro 15 giorni dal termine del rispettivo periodo di calcolo di cui
-all’articolo 33 OPD29, per via elettronica ai detentori di animali un elenco degli
+all’articolo 3629 OPD30, per via elettronica ai detentori di animali un elenco degli
 animali della specie bovina e dei bufali in loro possesso, comprese le indicazioni di
 cui all’articolo 10 lettere a e b, nonché i dati sul tipo di utilizzazione ai sensi del
-capoverso 3.30
+capoverso 3.31
 2 Mette a disposizione degli organi cantonali competenti, dell’UFAG e dell’Ufficio
 
 federale di statistica i dati di cui all’articolo 10 conformemente alle indicazioni
@@ -746,16 +746,17 @@ all’entrata a seconda del precedente tipo di utilizzazione dell’animale.
 4 Mette a disposizione dei detentori di animali e dei servizi amministrativi di cui
 
 all’articolo 13 capoverso 3 uno strumento che consente loro di convertire in unità di
-bestiame grosso l’effettivo di animali della specie bovina e di bufali per un periodo a
-loro scelta di un anno al massimo.
 
 28
 29
 30
+31
 
 10
 
 Introdotto dal n. I dell’O del 15 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1753).
+Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 17 nov. 2004
+sulle pubblicazioni ufficiali (RS 170.512).
 RS 910.13
 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3999).
@@ -764,16 +765,18 @@ Ordinanza BDTA
 
 916.404.1
 
+bestiame grosso l’effettivo di animali della specie bovina e di bufali per un periodo a
+loro scelta di un anno al massimo.
 5 Garantisce che le aziende dedite alla trasformazione e al commercio della carne
 
 intenzionate a presentare una domanda di attribuzione di quote del contingente
-secondo l’articolo 24b dell’ordinanza del 26 novembre 200331 sul bestiame da
+secondo l’articolo 24b dell’ordinanza del 26 novembre 200332 sul bestiame da
 macello (OBM) possano registrarsi nella BDTA e assegna loro un numero BDTA.
 Con la domanda devono essere notificati il nome, l’indirizzo, il numero di telefono e
-la lingua per la corrispondenza.32
+la lingua per la corrispondenza.33
 6 Garantisce che le domande per l’ottenimento di quote del contingente secondo
 l’articolo 24b OBM possano essere presentate alla BDTA mediante il portale
-Internet di Agate.33
+Internet di Agate.34
 7 Per ciascun periodo di calcolo, per permesso generale d’importazione (PGI), rileva
 
 i seguenti dati e li trasmette all’UFAG entro il 7 settembre precedente l’inizio del
@@ -785,7 +788,7 @@ il numero di animali macellati secondo l’articolo 24a OBM;
 b.
 
 il PGI dell’avente diritto a una quota di contingente secondo l’articolo 14
-dell’ordinanza del 26 ottobre 201134 sulle importazioni agricole.35
+dell’ordinanza del 26 ottobre 201135 sulle importazioni agricole.36
 
 Art. 22
 
@@ -794,13 +797,12 @@ Compiti del gestore nel settore degli equidi
 1 Il gestore attribuisce ad ogni equide un codice UELN in base alla notifica di
 
 nascita. Le deroghe per le organizzazioni riconosciute all’estero sono disciplinate
-dall’articolo 15f OFE36.37
+dall’articolo 15f OFE37.38
 2 Trasmette
 
 al proprietario e al detentore di animali, in seguito alla notifica di
 nascita, un attestato di registrazione contenente:
 
-31
 32
 33
 34
@@ -826,8 +828,7 @@ d.
 
 una sezione per l’adempimento dell’obbligo di comunicazione in caso di
 cambiamento del detentore di cui all’articolo 23 dell’ordinanza del 18 agosto
-200438 sui medicamenti veterinari e della dichiarazione sanitaria di cui
-all’articolo 24 dell’ordinanza del 23 novembre 200539 concernente la macellazione e il controllo delle carni.
+200439 sui medicamenti veterinari e della dichiarazione sanitaria di cui
 
 RS 916.341
 Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3999).
@@ -838,14 +839,15 @@ RS 916.401
 Nuovo testo giusta il n. 1 dell’all. all’O del 30 nov. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6859).
 RS 812.212.27
-RS 817.190
 
 11
 
 916.404.1
-Art. 23
 
 Produzione agricola
+
+all’articolo 24 dell’ordinanza del 23 novembre 200540 concernente la macellazione e il controllo delle carni.
+Art. 23
 
 Notifica in caso di sospetto di infrazione
 
@@ -879,7 +881,7 @@ tori di animali.
 2 Prepara i passaporti per gli animali della specie bovina destinati all’esportazione.
 3 Prepara i passaporti per equidi o trasmette i dati necessari a tale scopo ai servizi
 
-competenti per il rilascio degli stessi ai sensi dell’articolo 15dbis OFE40.
+competenti per il rilascio degli stessi ai sensi dell’articolo 15dbis OFE41.
 4 In caso di cambiamento dello scopo d’utilizzo di un equide da animale da reddito
 
 ad animale domestico, recapita al proprietario il corrispondente autoadesivo da
@@ -893,6 +895,7 @@ Prestazioni supplementari
 lare quelli del tipo indicato qui di seguito:
 
 40
+41
 
 12
 
@@ -912,6 +915,11 @@ d.
 
 stato sanitario dell’azienda detentrice e stato di salute degli animali;
 
+RS 817.190
+RS 916.401
+
+Ordinanza BDTA
+
 e.
 
 somministrazione di medicamenti;
@@ -919,10 +927,6 @@ somministrazione di medicamenti;
 f.
 
 classificazione neutrale della qualità delle carcasse di animali.
-
-RS 916.401
-
-Ordinanza BDTA
 
 916.404.1
 
@@ -943,38 +947,31 @@ Esecuzione
 2 Può eseguire controlli presso il gestore senza preavviso.
 3 LʼUfficio federale della sicurezza alimentare e di veterinaria stabilisce il genere di
 controlli che gli organi incaricati dellʼesecuzione della legislazione sulle epizoozie
-sono tenuti a effettuare presso le aziende detentrici di animali.41
+sono tenuti a effettuare presso le aziende detentrici di animali.42
 4 La
 
 frequenza e il coordinamento dei controlli sono retti dall’ordinanza del
-23 ottobre 201342 sul coordinamento dei controlli delle aziende agricole.43
+23 ottobre 201343 sul coordinamento dei controlli delle aziende agricole.44
 
 4bis Le competenti autorità cantonali provvedono affinché i dati relativi ai controlli
 vengano registrati o trasferiti nel sistema d’informazione centrale ai sensi dell’articolo 165d della legge del 29 aprile 1998 sull’agricoltura e dell’articolo 54a della
-legge del 1° luglio 1966 sulle epizoozie.44
+legge del 1° luglio 1966 sulle epizoozie.45
 5 Per l’esecuzione dei controlli i Cantoni possono avvalersi di organi accreditati
 
-conformemente alla norma europea ISO/IEC 1702045 «Criteri generali per il funzionamento di vari tipi di organismi che effettuano attività di ispezione» e all’ordinanza
-del 17 giugno 199646 sull’accreditamento e sulla designazione.
+conformemente alla norma europea ISO/IEC 1702046 «Criteri generali per il funzionamento di vari tipi di organismi che effettuano attività di ispezione» e all’ordinanza
+del 17 giugno 199647 sull’accreditamento e sulla designazione.
 Art. 28
 
 Abrogazione e modifica del diritto vigente
 
 L’abrogazione e la modifica del diritto vigente sono disciplinate nell’allegato 2.
-Art. 29
 
-Disposizione transitoria
-
-1 Il proprietario di equidi vivi che al 31 dicembre 2012 non è ancora registrato nella
-
-banca dati deve farsi registrare presso il gestore della banca dati secondo l’articolo 8
-capoverso 1.
-41
 42
 43
 44
 45
 46
+47
 
 Nuovo testo giusta il n. I 13 dell’O del 4 set. 2013 (Riorganizzazione del settore della
 sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 3041).
@@ -990,13 +987,20 @@ RS 946.512
 13
 
 916.404.1
+Art. 29
 
 Produzione agricola
 
-2 Per gli equidi in vita al 31 dicembre 2012 che non sono ancora registrati nella
+Disposizione transitoria
 
-banca dati il proprietario deve notificare al gestore, entro il 31 dicembre 2012, i
-seguenti dati:
+1 Il proprietario di equidi vivi che al 30 novembre 2013 non è ancora registrato nella
+
+banca dati deve farsi registrare presso il gestore della banca dati secondo l’articolo 8
+capoverso 1.48
+2 Per gli equidi in vita al 30 novembre 2013 che non sono ancora registrati nella
+
+banca dati il proprietario deve notificare al gestore, entro il 30 novembre 2013, i
+seguenti dati:49
 a.
 
 numero Agate del proprietario;
@@ -1028,7 +1032,7 @@ razza, colore e sesso dell’animale;
 h.
 
 scopo d’utilizzo (animale da reddito, animale domestico) di cui all’articolo 3
-dell’ordinanza del 18 agosto 200447 sui medicamenti veterinari;
+dell’ordinanza del 18 agosto 200450 sui medicamenti veterinari;
 
 i.
 
@@ -1041,7 +1045,7 @@ se per l’equide è già stato rilasciato un passaporto per equide.
 3 Se dev’essere notificato un evento secondo l’allegato 1 numero 3, questo equide va
 
 registrato preliminarmente.
-Art. 29a48
+Art. 29a51
 
 Disposizione transitoria della modifica del 23 ottobre 2013
 
@@ -1052,11 +1056,17 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2012.
 
-47
 48
+49
+50
+51
 
 14
 
+Nuovo testo giusta il n. I dell’O del 15 mag. 2013, in vigore dal 1° giu. 2013
+(RU 2013 1753). Correzione dell’11 giu. 2014 (RU 2014 1389).
+Nuovo testo giusta il n. I dell’O del 15 mag. 2013, in vigore dal 1° giu. 2013
+(RU 2013 1753). Correzione dell’11 giu. 2014 (RU 2014 1389).
 RS 812.212.27
 Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3999).
 
@@ -1064,14 +1074,14 @@ Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2
 
 Ordinanza BDTA
 
-Allegato 149
+Allegato 152
 (art. 5, 6, 8, 9, 11, 14, 15, 22 e 29)
 
 Dati da notificare al gestore
 1. Dati per animali della specie bovina
 Per animali della specie bovina devono essere notificati i seguenti dati:
 
-49
+52
 
 a.
 
@@ -1131,10 +1141,10 @@ alla macellazione di un animale:
 4. data di macellazione,
 5. data della notifica,
 6. esito della classificazione neutrale della qualità ai sensi dell’articolo 3
-capoverso 1 dell’ordinanza del 26 novembre 200350 sul bestiame da
+capoverso 1 dell’ordinanza del 26 novembre 200353 sul bestiame da
 macello,
 7. numero BDTA del richiedente, se la macellazione deve essere fatta
-valere nell’ambito di una domanda per l’ottenimento di quote del contingente di cui all’articolo 24b dell’ordinanza del 26 novembre 200351
+valere nell’ambito di una domanda per l’ottenimento di quote del contingente di cui all’articolo 24b dell’ordinanza del 26 novembre 200354
 sul bestiame da macello;
 
 f.
@@ -1169,8 +1179,8 @@ al cambiamento del tipo di utilizzazione di una madre:
 Per animali della specie suina devono essere notificati i seguenti dati:
 a.
 
-50
-51
+53
+54
 
 16
 
@@ -1242,7 +1252,7 @@ alla nascita di un animale:
 
 916.404.1
 
-52
+55
 
 18
 
@@ -1261,7 +1271,7 @@ equide,
 equide,
 7. eventuale castrazione conformemente al passaporto per equide,
 8. data d’importazione,
-9. scopo d’utilizzo di cui all’articolo 3 dell’ordinanza del 18 agosto 200452
+9. scopo d’utilizzo di cui all’articolo 3 dell’ordinanza del 18 agosto 200455
 sui medicamenti veterinari:
 – animale da reddito
 – animale domestico conformemente al passaporto per equide,
@@ -1412,14 +1422,14 @@ Allegato 2
 
 Abrogazione e modifica del diritto vigente
 I
-L’ordinanza del 23 novembre 200553 concernente la banca dati sul traffico di animali (Ordinanza BDTA) è abrogata.
+L’ordinanza del 23 novembre 200556 concernente la banca dati sul traffico di animali (Ordinanza BDTA) è abrogata.
 II
 Le ordinanze qui appresso sono modificate come segue:
 
-…54
+…57
 
-53
-54
+56
+57
 
 [RU 2005 5573, 2007 4477 n. IV 75 4659 6167 all. n. 3, 2008 2275 n. II 2 3579 5879,
 2009 4255 all. n. I, 2010 2531]
