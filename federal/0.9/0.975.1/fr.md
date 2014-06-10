@@ -4,14 +4,14 @@ sr: "0.975.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/641_641_641"
 title: "Convention du 11 octobre 1985 portant création de l'Agence multilatérale de garantie des investissements (avec annexes et appendices)"
 lang: "fr"
-version: "2010-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/641_641_641/20101018/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-641_641_641-20101018-fr-pdf-a.pdf"
+version: "2014-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/641_641_641/20140611/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-641_641_641-20140611-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduction1
-
 0.975.1
+
+Traduction1
 
 Convention
 portant création de l’Agence multilatérale
@@ -21,24 +21,26 @@ Approuvée par l’Assemblée fédérale le 9 octobre 19872
 Instrument de ratification déposé par la Suisse le 8 février 1988
 Entrée en vigueur pour la Suisse le 12 avril 1988
 
-(Etat le 18 octobre 2010)
+(Etat le 11
+
+juin 2014)
 
 Préambule
 Les Etats Contractants
-Considérant qu’il est nécessaire de renforcer la coopération internationale pour
+considérant qu’il est nécessaire de renforcer la coopération internationale pour
 stimuler le développement économique et d’encourager le rôle joué dans ce développement par les investissements étrangers en général et les investissements étrangers privés en particulier;
-Reconnaissant que les apports d’investissements étrangers aux pays en développement seraient facilités et encouragés par une diminution des préoccupations liées aux
+reconnaissant que les apports d’investissements étrangers aux pays en développement seraient facilités et encouragés par une diminution des préoccupations liées aux
 risques non commerciaux;
-Souhaitant encourager la fourniture aux pays en développement, à des fins productives, de ressources financières et techniques assorties de conditions compatibles
+souhaitant encourager la fourniture aux pays en développement, à des fins productives, de ressources financières et techniques assorties de conditions compatibles
 avec leurs besoins, leurs politiques et leurs objectifs de développement, sur la base
 de normes stables et équitables pour le traitement des investissements étrangers;
-Convaincus de l’importance du rôle que pourrait jouer dans la promotion des investissements étrangers une Agence Multilatérale de Garantie des Investissements dont
+convaincus de l’importance du rôle que pourrait jouer dans la promotion des investissements étrangers une Agence Multilatérale de Garantie des Investissements dont
 l’action viendrait s’ajouter à celle des organismes nationaux et régionaux de garantie
 des investissements et des assureurs privés contre les risques non commerciaux; et
-Conscients qu’une telle Agence devrait, dans toute la mesure du possible, remplir
-ses obligations sans recourir à son capital appelable et que la réalisation d’un tel
-objectif serait facilitée par la poursuite de l’amélioration des conditions de l’investissement;
-Sont convenus de ce qui suit:
+conscients qu’une telle Agence devrait, dans toute la mesure du possible, remplir ses
+obligations sans recourir à son capital appelable et que la réalisation d’un tel objectif
+serait facilitée par la poursuite de l’amélioration des conditions de l’investissement;
+sont convenus de ce qui suit:
 
 RO 1989 641; FF 1987 I 134
 1
@@ -112,7 +114,7 @@ Etat membre, son gouvernement ou toute entité publique d’un Etat membre,
 sur les territoires, au sens de l’art. 66, duquel doit être exécuté l’investissement que l’Agence a garanti ou réassuré ou envisage de garantir ou de
 réassurer.
 
-Agence multilatérale de garantie des investissements
+Agence multilatérale de garantie des investissements. Conv.
 
 0.975.1
 
@@ -225,7 +227,7 @@ valeur d’une monnaie par rapport à une autre monnaie, ladite valeur est raiso
 
 4
 
-Agence multilatérale de garantie des investissements
+Agence multilatérale de garantie des investissements. Conv.
 
 Art. 10
 
@@ -257,13 +259,16 @@ c) L’équivalent des montants remboursés à un Etat membre en application du 
 
 Chapitre III
 Opérations
-Art. 11
+Art. 113
 
 Risques assurés
 
 a) Sous réserve des dispositions des sections b) et c) ci-après, l’Agence peut garantir
 les investissements admissibles contre les pertes résultant d’une ou de plusieurs des
 catégories de risque ci-après:
+
+3
+
 i)
 
 Risque de transfert
@@ -277,11 +282,10 @@ ii)
 
 Expropriation et autres mesures analogues
 le fait que le gouvernement d’accueil ait pris toute mesure législative ou
-administrative ou qu’il ait omis de prendre toute mesure législative ou
-administrative, lorsque ledit fait a pour conséquence de priver l’investisseur
-assuré de ses droits sur son capital ou son investissement ou d’une part
-substantielle des avantages découlant de son investissement, à l’exception
-des mesures ordinaires non discriminatoires d’application générale que les
+administrative ou qu’il ait omis de prendre toute mesure législative ou administrative, lorsque ledit fait a pour conséquence de priver l’investisseur assuré de ses droits sur son capital ou son investissement ou d’une part substan-
+
+Nouvelle teneur selon le ch. I de la mod. du 30 juil. 2010, en vigueur depuis le
+14 nov. 2010 (RO 2014 2045).
 
 5
 
@@ -289,67 +293,86 @@ des mesures ordinaires non discriminatoires d’application générale que les
 
 Protection des investissements
 
-gouvernements prennent normalement pour réglementer, l’activité économique sur leurs territoires;
+tielle des avantages découlant de son investissement, à l’exception des mesures ordinaires non discriminatoires d’application générale que les gouvernements prennent normalement pour réglementer l’activité économique sur
+leurs territoires;
 iii) Rupture de contrat
 toute dénonciation ou rupture par le gouvernement d’accueil d’un contrat
-conclu avec l’investisseur assuré, dans les cas où
-a) l’investisseur assuré ne dispose pas de voie de recours lui permettant de
-demander à une instance judiciaire ou arbitrale de statuer sur une action
-en dénonciation ou rupture de contrat ou
-b) une décision n’est pas rendue par une telle instance dans un délai raisonnable, défini par le contrat de garantie conformément au règlement
-de l’Agence, ou
-c) une telle décision ne peut être exécutée; et
+conclu avec l’investisseur assuré, dans les cas où (a) l’investisseur assuré ne
+dispose pas de voie de recours lui permettant de demander à une instance
+judiciaire ou arbitrale de statuer sur une action en dénonciation ou rupture de
+contrat ou (b) une décision n’est pas rendue par une telle instance dans un
+délai raisonnable, défini par le contrat de garantie conformément au règlement de l’Agence, ou (c) une telle décision ne peut être exécutée; et
 iv) Conflits armés et troubles civils
 toute action militaire ou tout trouble civil dans tout territoire du pays
 d’accueil auquel la présente Convention est applicable conformément à
 l’art. 66.
-b) Si l’investisseur et le pays d’accueil le demandent conjointement, le Conseil
-d’Administration, par décision prise à la majorité spéciale, peut étendre la couverture prévue dans le présent article à des risques non commerciaux autres que les risques visés dans la section a) ci-dessus, mais en aucun cas aux risques de dévaluation
-ou de dépréciation du change.
+b) Au surplus, le Conseil d’Administration, par décision prise à la majorité spéciale,
+peut étendre la couverture prévue dans le présent article à des risques non commerciaux autres que les risques visés dans la section a) ci-dessus, mais en aucun cas aux
+risques de dévaluation ou de dépréciation du change.
 c) Les pertes résultant de l’un quelconque des faits énumérés ci-dessous ne sont pas
 couvertes:
 i)
 
 toute action ou omission du gouvernement d’accueil à laquelle l’investisseur
-assuré a consenti ou dont il est dûment responsable; et
+assuré a consenti ou dont il est dûment responsable;
 
 ii)
 
 toute action ou omission du gouvernement d’accueil ou tout autre fait intervenu avant la conclusion du contrat de garantie.
 
-Art. 12
+Art. 124
 
 Investissements admissibles
 
-a) Les investissements admissibles comprennent des prises de participation, y
-compris les prêts à moyen ou à long terme accordés ou garantis par les détenteurs du
-capital de l’entreprise intéressée, et toutes formes d’investissement direct jugées
+a) Les investissements admissibles comprennent des prises de participation,
+y compris les prêts à moyen ou à long terme accordés ou garantis par les détenteurs
+du capital de l’entreprise intéressée, et toutes formes d’investissement direct jugées
 admissibles par le Conseil d’Administration.
-b) Le Conseil d’Administration peut, par décision prise à la majorité spéciale,
-inclure parmi les investissements admissibles toutes autres formes d’investissements
-à moyen ou à long terme, à l’exception toutefois des prêts autres que ceux mentionnés à la section a) ci-dessus qui ne peuvent être couverts que s’ils sont liés à un
-investissement spécifique couvert ou devant être couvert par l’Agence.
-c) Les garanties sont limitées aux investissements dont l’exécution commence après
-l’enregistrement de la demande de garantie par l’Agence. Lesdits investissements
-peuvent comprendre:
+b) Les prêts autres que ceux visés à la section a) ci-dessus sont admissibles (i) s’ils
+servent à financer ou s’ils sont liés à un investissement ou à un projet spécifique
+incluant une autre forme d’investissement direct, qu’il soit ou non garanti par
+l’Agence et indépendamment de la date de l’investissement, ou (ii) s’ils sont approuvés à la majorité spéciale par le Conseil d’Administration.
+c) Le Conseil d’Administration peut, par décision prise à la majorité spéciale,
+étendre les investissements admissibles à toute autre forme d’investissement à
+moyen ou à long terme.
+4
 
 6
 
-Agence multilatérale de garantie des investissements
+Nouvelle teneur selon le ch. II de la mod. du 30 juil. 2010, en vigueur depuis le
+14 nov. 2010 (RO 2014 2045).
+
+Agence multilatérale de garantie des investissements. Conv.
 
 0.975.1
 
+d) En règle générale, les garanties sont limitées aux investissements dont l’exécution commence après l’enregistrement de la demande de garantie par l’Agence ou la
+réception par l’Agence d’autres preuves satisfaisantes attestant l’intention de l’investisseur d’obtenir des garanties de l’Agence. Lesdits investissements peuvent comprendre:
 i)
 
 tout transfert de devises effectué en vue de moderniser, de renforcer ou de
-développer un investissement existant; et
+développer un investissement existant, auquel cas l’investissement initial et
+l’investissement supplémentaire sont tous deux des investissements admissibles;
 
 ii)
 
 l’utilisation du produit d’investissements existants qui pourrait être transféré
-à l’étranger.
+à l’étranger;
 
-d) Lorsqu’elle garantit un investissement, l’Agence s’assure:
+iii) l’acquisition d’un investissement existant par un nouvel investisseur admissible;
+iv) des investissements existants lorsqu’un investisseur admissible essaie de
+faire assurer un groupe d’investissements existants et nouveaux;
+v)
+
+des investissements existants détenus par un investisseur admissible en cas
+d’amélioration ou d’extension du projet sous-jacent ou lorsque l’investisseur
+démontre d’une autre manière un engagement à moyen ou à long terme dans
+le projet, et que l’Agence est convaincue que le projet a toujours un impact
+important sur le développement du pays d’accueil; et
+
+vi) d’autres investissements approuvés par le Conseil d’Administration à la
+majorité spéciale.
+e) Lorsqu’elle garantit un investissement, l’Agence s’assure:
 i)
 
 que ledit investissement est économiquement justifié et qu’il contribuera au
@@ -363,8 +386,7 @@ pays d’accueil;
 iii) que ledit investissement est compatible avec les objectifs et les priorités
 déclarés du pays d’accueil en matière de développement; et
 iv) des conditions offertes aux investissements dans le pays d’accueil et,
-notamment, de l’existence d’un régime juste et équitable et de protections
-juridiques.
+notamment, de l’existence d’un régime juste et équitable et de protections juridiques.
 Art. 13
 
 Investisseurs admissibles
@@ -381,9 +403,15 @@ ii)
 que ladite personne morale soit constituée conformément au droit d’un Etat
 membre et ait son établissement principal dans ledit Etat, ou que la majorité
 de son capital soit détenue par un Etat membre ou par des Etats membres ou
+
+7
+
+0.975.1
+
+Protection des investissements
+
 par des nationaux dudit ou desdits Etat(s) membre(s), à condition, dans les
 deux cas ci-dessus, que le pays d’accueil soit un Etat membre différent; et
-
 iii) que ladite personne morale, qu’elle appartienne ou non à des intérêts privés,
 opère sur une base commerciale.
 b) Au cas où l’investisseur a plus d’une nationalité, aux fins d’application de la
@@ -397,13 +425,7 @@ d’accueil, ou à une personne morale constituée conformément au droit du pay
 d’accueil, ou dont la majorité du capital appartient à des nationaux dudit pays, sous
 réserve que les avoirs en cause soient transférés d’un Etat membre autre que le pays
 d’accueil dans ledit pays d’accueil.
-
-7
-
-0.975.1
 Art. 14
-
-Protection des investissements
 
 Pays d’accueil admissibles
 
@@ -436,7 +458,14 @@ pourvu que la législation du pays d’accueil lui offre la possibilité de les 
 difficulté. Lesdits contrats peuvent exiger l’écoulement de délais raisonnables entre
 la date du fait générateur de la demande d’indemnisation et le versement d’une
 indemnité.
+
+8
+
+Agence multilatérale de garantie des investissements. Conv.
+
 Art. 18
+
+0.975.1
 
 Subrogation
 
@@ -452,14 +481,7 @@ tout état de cause, l’Agence peut affecter ces montants au paiement de ses d�
 d’administration et d’autres frais. Elle cherche à conclure avec les pays d’accueil des
 accords sur d’autres utilisations de leur monnaie dans la mesure où celle-ci n’est pas
 librement utilisable.
-
-8
-
-Agence multilatérale de garantie des investissements
-
 Art. 19
-
-0.975.1
 
 Relations avec d’autres organismes nationaux et régionaux
 
@@ -484,7 +506,13 @@ s’appliquent aux opérations de réassurance, excepté qu’il n’est pas exi
 investissements réassurés soient effectués après la demande de réassurance.
 b) Les droits et obligations réciproques de l’Agence et de l’Etat membre, ou de
 l’organisme, réassuré sont spécifiés dans un contrat de réassurance conclu conformément aux règles et règlements de réassurance adoptés par le Conseil d’Administration. Le Conseil d’Administration approuve chaque contrat de réassurance
-relatif à un investissement effectué avant que l’Agence ait reçu la demande de réassurance, en veillant à minimiser les risques, et à s’assurer que l’Agence perçoit des
+relatif à un investissement effectué avant que l’Agence ait reçu la demande de réas9
+
+0.975.1
+
+Protection des investissements
+
+surance, en veillant à minimiser les risques, et à s’assurer que l’Agence perçoit des
 primes correspondant au risque qu’elle prend et que l’entité réassurée est résolue à
 promouvoir de nouveaux investissements dans les Etats membres en développement.
 c) L’Agence, dans la mesure du possible, fait en sorte qu’elle-même ou l’entité
@@ -496,13 +524,7 @@ La subrogation ne peut être opposée au pays d’accueil concerné qu’après 
 celui-ci a approuvé la réassurance par l’Agence. L’Agence inclut dans les contrats
 de réassurance des dispositions prévoyant que l’entité réassurée doit faire valoir avec
 une diligence raisonnable les droits ou créances liés à l’investissement réassuré.
-
-9
-
-0.975.1
 Art. 21
-
-Protection des investissements
 
 Coopération avec des assureurs et des réassureurs privés
 
@@ -538,6 +560,10 @@ d’Administration peut fixer:
 
 10
 
+Agence multilatérale de garantie des investissements. Conv.
+
+0.975.1
+
 i)
 
 le montant cumulatif maximum des engagements que l’Agence peut prendre
@@ -554,11 +580,7 @@ pour des motifs de diversification des risques, à l’égard d’un seul projet
 d’un seul pays d’accueil ou de certaines catégories d’investissement ou de
 risque.
 
-Agence multilatérale de garantie des investissements
-
 Art. 23
-
-0.975.1
 
 Promotion de l’investissement
 
@@ -597,19 +619,19 @@ iii) favorise et facilite la conclusion d’accords, entre ses Etats membres, au
 de la promotion et de la protection des investissements.
 c) Dans ses activités de promotion, l’Agence attache une importance particulière à
 l’accroissement des flux d’investissement entre ses pays membres en développement.
+
+11
+
+0.975.1
 Art. 24
+
+Protection des investissements
 
 Garanties applicables aux investissements parrainés
 
 Outre les opérations de garantie effectuées par l’Agence en application du présent
 chapitre, l’Agence peut garantir des investissements dans le cadre des arrangements
 de parrainage prévus à l’Annexe I à la présente Convention.
-
-11
-
-0.975.1
-
-Protection des investissements
 
 Chapitre IV
 Clauses financières
@@ -655,7 +677,7 @@ pertes et profits indiquant le résultat de ses opérations.
 
 12
 
-Agence multilatérale de garantie des investissements
+Agence multilatérale de garantie des investissements. Conv.
 
 0.975.1
 
@@ -760,7 +782,7 @@ large que possible.
 
 14
 
-Agence multilatérale de garantie des investissements
+Agence multilatérale de garantie des investissements. Conv.
 
 0.975.1
 
@@ -868,7 +890,7 @@ augmentation du capital.
 
 16
 
-Agence multilatérale de garantie des investissements
+Agence multilatérale de garantie des investissements. Conv.
 
 0.975.1
 
@@ -974,7 +996,7 @@ même traitement que les communications officielles de la Banque.
 
 18
 
-Agence multilatérale de garantie des investissements
+Agence multilatérale de garantie des investissements. Conv.
 
 Art. 47
 
@@ -1073,7 +1095,7 @@ prolonger la période de suspension ou de le réhabiliter.
 
 20
 
-Agence multilatérale de garantie des investissements
+Agence multilatérale de garantie des investissements. Conv.
 
 Art. 53
 
@@ -1169,7 +1191,7 @@ réassurance.
 
 22
 
-Agence multilatérale de garantie des investissements
+Agence multilatérale de garantie des investissements. Conv.
 
 0.975.1
 
@@ -1257,16 +1279,16 @@ Art. 64
 Enregistrement
 
 Le dépositaire enregistre la présente Convention au Secrétariat de l’Organisation des
-Nations Unies conformément à l’art. 102 de la Charte des Nations Unies3 et du
+Nations Unies conformément à l’art. 102 de la Charte des Nations Unies5 et du
 Règlement y relatif adopté par l’Assemblée générale.
 
-3
+5
 
 24
 
 RS 0.120
 
-Agence multilatérale de garantie des investissements
+Agence multilatérale de garantie des investissements. Conv.
 
 Art. 65
 
@@ -1372,7 +1394,7 @@ de verser audit Fonds une fraction dudit montant calculée conformément aux dis
 
 26
 
-Agence multilatérale de garantie des investissements
+Agence multilatérale de garantie des investissements. Conv.
 
 0.975.1
 
@@ -1447,7 +1469,7 @@ supplémentaires ne sont utilisées que pour les décisions relatives à des inv
 
 28
 
-Agence multilatérale de garantie des investissements
+Agence multilatérale de garantie des investissements. Conv.
 
 0.975.1
 Annexe II
@@ -1547,7 +1569,7 @@ Président du Tribunal), un successeur lui est nommé selon les mêmes modalité
 a les mêmes pouvoirs et devoirs que son prédécesseur.
 30
 
-Agence multilatérale de garantie des investissements
+Agence multilatérale de garantie des investissements. Conv.
 
 0.975.1
 
@@ -1609,7 +1631,7 @@ présente Annexe est faite par écrit. Elle est adressée par l’Agence à l’
 
 0.975.1
 
-Agence multilatérale de garantie des investissements
+Agence multilatérale de garantie des investissements. Conv.
 
 Appendice A
 
@@ -1699,7 +1721,7 @@ Suisse
 
 Protection des investissements
 
-Catégorie II4
+Catégorie II6
 Pays
 
 Nombre
@@ -1831,16 +1853,16 @@ Gambie
 0,96
 0,50
 
-4
+6
 
 34
 
-Les pays inscrits dans la Catégorie II sont les pays en développement aus fins de la
+Les pays inscrits dans la Catégorie II sont les pays en développement aux fins de la
 présente Convention.
 
 0.975.1
 
-Agence multilatérale de garantie des investissements
+Agence multilatérale de garantie des investissements. Conv.
 
 Pays
 
@@ -2128,7 +2150,7 @@ Yougoslavie
 
 0.975.1
 
-Agence multilatérale de garantie des investissements
+Agence multilatérale de garantie des investissements. Conv.
 
 Pays
 
@@ -2205,7 +2227,7 @@ inférieur, et ainsi de suite jusqu’à ce que ledit pourcentage soit atteint.
 
 38
 
-Agence multilatérale de garantie des investissements
+Agence multilatérale de garantie des investissements. Conv.
 
 0.975.1
 
@@ -2221,7 +2243,7 @@ est réputé avoir été élu par la totalité desdites voix.
 
 Protection des investissements
 
-Champ d’application le 18 octobre 20105
+Champ d’application le 11 juin 20147
 Etats parties
 
 Ratification
@@ -2263,9 +2285,9 @@ Chine
 Hong Kong
 Chypre
 Colombie
+Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
-Corée (Sud)
 
 16 juin
 2 mars
@@ -2304,11 +2326,11 @@ Corée (Sud)
 4 juin
 11 mars
 8 septembre
+25 février
 5 juillet
 7 février
-24 novembre
 
-5
+7
 
 40
 
@@ -2351,9 +2373,9 @@ Entrée en vigueur
 1997
 1987
 1995
+2013 A
 1990
 1989
-1987
 
 16 juin
 10 mars
@@ -2392,9 +2414,9 @@ Entrée en vigueur
 1er juillet
 12 avril
 30 novembre
+25 février
 16 octobre
 7 février
-12 avril
 
 2003
 1994
@@ -2433,22 +2455,23 @@ Entrée en vigueur
 1997
 1988
 1995
+2013
 1991
 1989
-1988
 
-RO 2005 2103 et 2010 4949.
+RO 2005 2103, 2010 4949, 2014 2045.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 0.975.1
 
-Agence multilatérale de garantie des investissements
+Agence multilatérale de garantie des investissements. Conv.
 
 Etats parties
 
 Ratification
 
+Corée (Sud)
 Costa Rica
 Côte d’Ivoire
 Croatie
@@ -2494,8 +2517,8 @@ Japon
 Jordanie
 Kazakhstan
 Kenya
-Kirghizistan
 
+24 novembre
 19 mars
 7 juin
 6 septembre
@@ -2541,10 +2564,10 @@ Kirghizistan
 16 décembre
 18 septembre
 28 novembre
-28 septembre
 
 Entrée en vigueur
 
+1987
 1993
 1988
 1991
@@ -2590,8 +2613,8 @@ Entrée en vigueur
 1986
 1992
 1988
-1992
 
+12 avril
 8 février
 7 juin
 19 mars
@@ -2637,8 +2660,8 @@ Entrée en vigueur
 12 avril
 12 août
 28 novembre
-21 septembre
 
+1988
 1994
 1988
 1993
@@ -2684,7 +2707,6 @@ Entrée en vigueur
 1988
 1993
 1988
-1993
 41
 
 0.975.1
@@ -2695,6 +2717,7 @@ Etats parties
 
 Ratification
 
+Kirghizistan
 Kosovo
 Koweït
 Laos
@@ -2724,6 +2747,7 @@ Mozambique
 Namibie
 Népal
 Nicaragua
+Niger
 Nigéria
 Norvège
 Nouvelle-Zélande
@@ -2736,12 +2760,10 @@ Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
-Antilles néerlandaises
 Aruba
-Pérou
-Philippines
-Pologne
+Curaçao
 
+28 septembre
 29 juin
 6 juillet
 5 avril
@@ -2771,6 +2793,7 @@ Pologne
 25 septembre
 23 septembre
 13 avril
+10 mai
 8 mars
 3 juillet
 22 avril
@@ -2785,14 +2808,12 @@ Pologne
 9 octobre
 9 octobre
 9 octobre
-5 juin
-22 novembre
-28 décembre
 
 42
 
 Entrée en vigueur
 
+1992
 2009
 1987
 2000
@@ -2822,6 +2843,7 @@ Entrée en vigueur
 1990
 1993
 1992
+2012
 1988
 1989
 2008
@@ -2836,10 +2858,8 @@ Entrée en vigueur
 1987
 1987
 1987
-1991
-1993
-1989
 
+21 septembre
 29 juin
 12 avril
 5 avril
@@ -2869,6 +2889,7 @@ Entrée en vigueur
 25 septembre
 9 février
 12 juin
+10 mai
 12 avril
 9 août
 22 avril
@@ -2883,10 +2904,8 @@ Entrée en vigueur
 12 avril
 12 avril
 12 avril
-2 décembre
-8 février
-29 juin
 
+1993
 2009
 1988
 2000
@@ -2916,6 +2935,7 @@ Entrée en vigueur
 1990
 1994
 1992
+2012
 1988
 1989
 2008
@@ -2930,18 +2950,21 @@ Entrée en vigueur
 1988
 1988
 1988
-1991
-1994
-1990
 
 0.975.1
 
-Agence multilatérale de garantie des investissements
+Agence multilatérale de garantie des investissements. Conv.
 
 Etats parties
 
 Ratification
 
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
+Pérou
+Philippines
+Pologne
 Portugal
 Qatar
 République centrafricaine
@@ -2956,6 +2979,7 @@ Saint-Kitts-et-Nevis
 Saint-Vincent-et-les Grenadines
 Salomon, Iles
 Samoa
+Sao Tomé-et-Principe
 Sénégal
 Serbie
 Seychelles
@@ -2964,6 +2988,7 @@ Singapour
 Slovaquie
 Slovénie
 Soudan
+Soudan du Sud
 Sri Lanka
 Suède
 Suisse
@@ -2980,13 +3005,12 @@ Trinité-et-Tobago
 Tunisie
 Turkménistan
 Turquie
-Ukraine
-Uruguay
-Vanuatu
-Venezuela
-Vietnam
-Yémen
 
+9 octobre
+9 octobre
+5 juin
+22 novembre
+28 décembre
 6 juin
 27 juin
 8 septembre
@@ -3001,6 +3025,7 @@ Yémen
 8 juin
 27 octobre
 17 mars
+20 décembre
 10 mars
 6 septembre
 20 août
@@ -3009,6 +3034,7 @@ Yémen
 20 septembre
 6 septembre
 21 août
+18 avril
 27 mai
 31 décembre
 8 février
@@ -3025,15 +3051,14 @@ Yémen
 7 juin
 26 septembre
 3 juin
-27 septembre
-9 décembre
-27 juillet
-30 novembre
-4 avril
-10 janvier
 
 Entrée en vigueur
 
+1987
+1987
+1991
+1993
+1989
 1988
 1996
 2000
@@ -3048,6 +3073,7 @@ Entrée en vigueur
 1990
 2005
 1987
+2012 A
 1987
 1991
 1992
@@ -3056,6 +3082,7 @@ Entrée en vigueur
 1990
 1991
 1991
+2012 A
 1988
 1987
 1988
@@ -3072,13 +3099,12 @@ Entrée en vigueur
 1988
 1992
 1988
-1993
-1992
-1988
-1993
-1994
-1990
 
+12 avril
+12 avril
+2 décembre
+8 février
+29 juin
 6 juin
 22 octobre
 8 septembre
@@ -3093,6 +3119,7 @@ Entrée en vigueur
 10 septembre
 27 octobre
 12 avril
+20 décembre
 12 avril
 19 mars
 15 septembre
@@ -3101,6 +3128,7 @@ Entrée en vigueur
 1er janvier
 19 mars
 7 novembre
+18 avril
 27 mai
 12 avril
 12 avril
@@ -3117,13 +3145,12 @@ Entrée en vigueur
 7 juin
 1er octobre
 3 juin
-19 juillet
-1er mars
-27 juillet
-9 mai
-5 octobre
-12 mars
 
+1988
+1988
+1991
+1994
+1990
 1988
 1996
 2000
@@ -3138,6 +3165,7 @@ Entrée en vigueur
 1990
 2005
 1988
+2012
 1988
 1993
 1992
@@ -3146,6 +3174,7 @@ Entrée en vigueur
 1993
 1993
 1991
+2012
 1988
 1988
 1988
@@ -3162,13 +3191,6 @@ Entrée en vigueur
 1988
 1993
 1988
-1994
-1993
-1988
-1994
-1994
-1996
-
 43
 
 0.975.1
@@ -3179,9 +3201,21 @@ Etats parties
 
 Ratification
 
+Ukraine
+Uruguay
+Vanuatu
+Venezuela
+Vietnam
+Yémen
 Zambie
 Zimbabwe
 
+27 septembre
+9 décembre
+27 juillet
+30 novembre
+4 avril
+10 janvier
 6 juin
 2 avril
 
@@ -3189,11 +3223,29 @@ Zimbabwe
 
 Entrée en vigueur
 
+1993
+1992
+1988
+1993
+1994
+1990
 1988
 1992
 
+19 juillet
+1er mars
+27 juillet
+9 mai
+5 octobre
+12 mars
 6 juin
 10 avril
 
+1994
+1993
+1988
+1994
+1994
+1996
 1988
 1992

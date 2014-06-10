@@ -4,8 +4,8 @@ sr: "0.975.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/641_641_641"
 title: "Übereinkommen vom 11. Oktober 1985 zur Schaffung der Multilateralen Investitionsgarantieagentur (mit Beilagen und Anhängen)"
 lang: "de"
-version: "2010-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/641_641_641/20101018/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-641_641_641-20101018-de-pdf-a.pdf"
+version: "2014-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/641_641_641/20140611/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-641_641_641-20140611-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 9. Oktober 19871
 Schweizerische Ratifikationsurkunde hinterlegt am 8. Februar 1988
 In Kraft getreten für die Schweiz am 12. April 1988
 
-(Stand am 18. Oktober 2010)
+(Stand am 11. Juni 2014)
 
 Präambel
 Die Vertragsstaaten sind,
@@ -50,7 +50,7 @@ AS 1989 640
 
 0.975.1
 
-Wirtschaftliche und technische Zusammenarbeit
+Investitionsschutz
 
 Kapitel I
 Gründung, Rechtsstellung, Aufgaben und Definitionen
@@ -115,7 +115,7 @@ Mitglied, die Regierung oder eine andere Behörde eines Mitgliedstaates, auf
 dessen Hoheitsgebiet gemäss Artikel 66 eine Investition getätigt werden soll,
 die von der Agentur garantiert oder rückversichert worden oder deren Garantie oder Rückversicherung von der Agentur vorgesehen ist.
 
-Multilaterale Investitionsagentur
+Schaffung der Multilateralen Investitionsgarantieagentur. Übereink.
 
 0.975.1
 
@@ -172,7 +172,7 @@ Für jedes andere Mitglied legt der Gouverneursrat die Zahl der zu zeichnenden
 
 0.975.1
 
-Wirtschaftliche und technische Zusammenarbeit
+Investitionsschutz
 
 Anteile und die Bedingungen fest, doch darf der Ausgabepreis auf keinen Fall unter
 dem Nennwert liegen. Jedes Mitglied muss mindestens 50 Anteile zeichnen. Der
@@ -225,7 +225,7 @@ i)
 
 der Abruf zur Erfüllung von Forderungen aus einem Garantie- oder Rückversicherungsvertrag erfolgte und der Agentur die geleistete Zahlung nachträglich ganz oder teilweise in einer frei konvertiblen Währung zurückerstattet wird,
 
-Multilaterale Investitionsagentur
+Schaffung der Multilateralen Investitionsgarantieagentur. Übereink.
 
 ii)
 
@@ -244,16 +244,18 @@ Bestandteil seiner abrufbaren Zeichnungen gemäss Artikel 7 Ziffer ii).
 
 Kapitel III
 Geschäftstätigkeit
-Art. 11
+Art. 112
 
 Risikodeckung
 
-a) Unter Vorbehalt der Absätze b) und c) dieses Artikels kann die Agentur versicherbare Investitionen gegen eines oder mehrere der folgenden Risiken versichern:
+a) Unter Vorbehalt der Absätze (b) und (c) dieses Artikels kann die Agentur versicherbare Investitionen gegen eines oder mehrere der folgenden Risiken versichern:
 i)
 
 Transferrisiko
-Restriktionen der Regierung des Empfängerlandes für den Transfer der Landeswährung ausser Landes in eine frei konvertible Währung oder in eine andere vom versicherten Investor akzeptierte Währung. Als Transferrisiken
-gelten auch Fälle, in denen die Regierung des Empfängerlandes einem Gesuch des Investors für einen solchen Transfer nicht binnen angemessener
+Restriktionen der Regierung des Empfängerlandes für den Transfer der Landeswährung ausser Landes in eine frei konvertible Währung oder in eine
+andere vom versicherten Investor akzeptierte Währung. Als Transferrisiken
+gelten auch Fälle, in denen die Regierung des Empfängerlandes einem
+Gesuch des Investors für einen solchen Transfer nicht binnen angemessener
 Frist stattgibt.
 
 ii)
@@ -261,33 +263,40 @@ ii)
 Enteignung und ähnliche Massnahmen
 Gesetzgeberische oder administrative Massnahmen oder Unterlassungen der
 Regierung des Empfängerlandes, die dem Investor das Eigentum an seinen
-Investitionen oder die Kontrolle darüber entziehen oder seine Erträge wesentlich schmälern. Davon ausgenommen sind die üblichen allgemein anwendbaren und nichtdiskriminierenden Massnahmen, die eine Regierung zur
-gesetzlichen Regelung der Wirtschaftstätigkeit auf ihrem Hoheitsgebiet ergreift.
+Investitionen oder die Kontrolle darüber entziehen oder seine Erträge
+wesentlich schmälern. Davon ausgenommen sind die üblichen allgemein
+anwendbaren und nichtdiskriminierenden Massnahmen, die eine Regierung
+zur gesetzlichen Regelung der Wirtschaftstätigkeit auf ihrem Hoheitsgebiet
+ergreift.
 
 iii) Vertragsverletzung
-Vertragskündigung oder -verletzung von seiten der Regierung des Empfängerlandes, falls a) dem betreffenden Investor zur Geltendmachung seiner
+Vertragskündigung oder -verletzung vonseiten der Regierung des Empfängerlandes, falls (a) dem betreffenden Investor zur Geltendmachung seiner
 Forderungen aus Vertragskündigung oder -verletzung der Zugang zu einer
-Gerichts- oder Schiedsgerichtsbehörde verwehrt ist, b) ein Entscheid einer
+Gerichts- oder Schiedsgerichtsbehörde verwehrt ist, (b) ein Entscheid einer
 solchen Behörde nicht binnen angemessener Frist ergeht, die gemäss den
-Statuten der Agentur in den Garantieverträgen vorgeschrieben ist, oder c) eine ergangene Entscheidung nicht vollstreckt werden kann.
+Statuten der Agentur in den Garantieverträgen vorgeschrieben ist, oder (c)
+eine ergangene Entscheidung nicht vollstreckt werden kann.
+2
+
+Fassung gemäss Ziff. I der Änd. vom 30. Juli 2010, in Kraft seit 14. Nov. 2010
+(AS 2014 2045).
 
 5
 
 0.975.1
 
-Wirtschaftliche und technische Zusammenarbeit
+Investitionsschutz
 
 iv) Krieg und Bürgerkriegsunruhen
 Bewaffnete Konflikte oder Bürgerkriegsunruhen in den Gebieten des Empfängerlandes, die gemäss Artikel 66 zum Geltungsbereich des Übereinkommens gehören.
-b) Der Exekutivrat kann die Garantie auf gemeinsamen Antrag des Investors und
-des Empfängerlandes hin mit qualifizierter Mehrheit auf bestimmte andere nichtkommerzielle Risiken als die in Absatz a) dieses Artikels aufgeführten ausdehnen.
-Durch Entwertung oder Abwertung einer Währung bedingte Risiken bleiben jedoch
-auf jeden Fall ausgeschlossen.
-c) Nicht gedeckt werden Verluste, die zurückzuführen sind auf
+b) Ausserdem kann der Exekutivrat die Garantie mit qualifizierter Mehrheit auf
+bestimmte andere nichtkommerzielle Risiken als die in Absatz (a) dieses Artikels
+aufgeführten ausdehnen. Durch Entwertung oder Abwertung einer Währung bedingte Risiken bleiben jedoch auf jeden Fall ausgeschlossen.
+c) Nicht gedeckt werden Verluste, die zurückzuführen sind auf:
 i)
 
 eine Massnahme oder Unterlassung der Regierung eines Empfängerlandes,
-mit welcher der Investor einverstanden oder für die er verantwortlich war,
+mit welcher der Investor einverstanden oder für die er verantwortlich war;
 und
 
 ii)
@@ -295,48 +304,71 @@ ii)
 eine Massnahme oder Unterlassung der Regierung eines Empfängerlandes
 oder auf ein anderes Ereignis, die vor Abschluss des Garantievertrags erfolgten.
 
-Art. 12
+Art. 123
 
 Versicherbare Investitionen
 
 a) Als versicherbare Investitionen gelten Beteiligungen, einschliesslich von den
 Kapitalinhabern des betreffenden Unternehmens gewährte oder garantierte mittelund langfristige Darlehen, sowie die vom Exekutivrat als versicherbar bezeichneten
 Formen von Direktinvestitionen.
-b) Der Exekutivrat kann die Versicherbarkeit mit qualifizierter Mehrheit auf jede
-Form von mittel- oder langfristigen Investitionen ausdehnen. In Absatz a) nicht
-erwähnte Darlehen können jedoch nur dann versichert werden, wenn sie mit einer
-bestimmten Investition verbunden sind, die von der Agentur versichert ist oder versichert werden soll.
-c) Die Versicherung ist auf Investitionen beschränkt, die erst nach Registrierung des
-Antrags auf Garantie bei der Agentur vorgenommen werden. Zu den versicherbaren
-Investitionen gehören auch
+b) Andere als in Absatz (a) genannte Darlehen sind versicherbar, falls (i) sie der
+Finanzierung von bestimmten Investitionen oder Projekten dienen oder anderweitig
+mit bestimmten Investitionen oder Projekten verbunden sind, die bereits eine andere
+durch die Agentur versicherte oder nicht versicherte Form der Direktinvestition
+enthalten, unabhängig vom Zeitpunkt dieser anderen Investition; oder falls (ii) der
+Exekutivrat einer anderen Garantie mit qualifizierter Mehrheit zustimmt.
+c) Der Exekutivrat kann die Versicherbarkeit mit qualifizierter Mehrheit auf jede
+Form von mittel- oder langfristigen Investitionen ausdehnen.
+d) Die Versicherung ist in der Regel auf Investitionen beschränkt, die erst nach
+Registrierung des Antrags auf Garantie bei der Agentur vorgenommen werden oder
+nachdem die Agentur einen anderen glaubwürdigen Nachweis dafür erhalten hat,
+dass der Investor eine Garantie der Agentur anzufordern gedenkt. Zu den versicherbaren Investitionen gehören auch:
+
+3
+
+6
+
 i)
 
-der Transfer von Devisen zur Modernisierung, zum Ausbau oder zur Erweiterung bestehender Investitionen und
+der Transfer von Devisen zur Modernisierung, zum Ausbau oder zur Erweiterung bestehender Investitionen, wobei sowohl die bestehende als auch die
+zusätzliche Investition versicherbar sind;
 
 ii)
 
-die Anlage der Erträge aus einer bestehenden Investition, die sonst ins Ausland ausgeführt werden könnten.
+die Anlage der Erträge aus einer bestehenden Investition, die sonst ins Ausland ausgeführt werden könnten;
 
-d) Bevor die Agentur eine Investition versichert, vergewissert sie sich,
+Fassung gemäss Ziff. II der Änd. vom 30. Juli 2010, in Kraft seit 14. Nov. 2010
+(AS 2014 2045).
+
+Schaffung der Multilateralen Investitionsgarantieagentur. Übereink.
+
+0.975.1
+
+iii) der Erwerb einer bestehenden Investition durch einen neuen versicherbaren
+Investor;
+iv) bestehende Investitionen, die Teil einer Gruppe aus bestehenden und neuen
+Investitionen eines versicherbaren Investors sind;
+v)
+
+bestehende Investitionen im Besitz eines versicherbaren Investors, bei denen
+das zugrundeliegende Projekt verbessert oder erweitert wird oder der Investor sein mittel- und langfristiges Interesse am Projekt anderweitig unter
+Beweis stellt und sich die Agentur vergewissert hat, dass das Projekt weiterhin einen bedeutenden Beitrag zur Entwicklung des Empfängerlandes leistet;
+und
+
+vi) andere vom Exekutivrat mit qualifizierter Mehrheit angenommene Investitionen.
+e) Bevor die Agentur eine Investition versichert, vergewissert sie sich:
 i)
 
 dass diese wirtschaftlich begründet ist und dass sie zur Entwicklung des
-Empfängerlandes beiträgt,
+Empfängerlandes beiträgt;
 
 ii)
 
 dass die Investition dem Recht und den Vorschriften des Empfängerlandes
-entspricht,
+entspricht;
 
 iii) dass die Investition mit den entwicklungspolitischen Zielen und Prioritäten
-des Empfängerlandes übereinstimmt,
-
-6
-
-Multilaterale Investitionsagentur
-
-0.975.1
-
+des Empfängerlandes übereinstimmt;
 iv) wie die Rahmenbedingungen für Investitionen im Empfängerland sind und
 dass, insbesondere, eine gerechte Behandlung und ein angemessener Rechtsschutz gewährleistet sind.
 Art. 13
@@ -361,6 +393,13 @@ b) Ist der Investor Staatsangehöriger mehrerer Länder, so hat in bezug auf Abs
 dieses Artikels die Staatsangehörigkeit eines Mitgliedstaates Vorrang vor jener eines
 Nichtmitgliedstaates und die Staatsangehörigkeit des Empfängerlandes vor jener
 anderer Mitgliedstaaten.
+
+7
+
+0.975.1
+
+Investitionsschutz
+
 c) Auf gemeinsamen Antrag von Investor und Empfängerland hin kann der Exekutivrat mit qualifizierter Mehrheit auch eine natürliche Person mit der Staatsangehörigkeit des Empfängerlandes oder eine juristische Person versichern, die im
 Empfängerland eingetragen ist oder deren Kapitalmehrheit Staatsangehörigen des
 Empfängerlandes gehört, sofern die investierten Vermögenswerte aus dem Ausland
@@ -385,12 +424,7 @@ Die Agentur legt die Geschäftsbedingungen für jeden Garantievertrag nach den v
 Exekutivrat verabschiedeten Vorschriften und Richtlinien fest. Die vollumfängliche
 Deckung von Investitionen ist jedoch ausgeschlossen. Die Garantieverträge werden
 auf Weisung des Exekutivrats vom Präsidenten genehmigt.
-7
-
-0.975.1
 Art. 17
-
-Wirtschaftliche und technische Zusammenarbeit
 
 Auszahlung von Versicherungsansprüchen
 
@@ -414,6 +448,12 @@ Rechte.
 c) Das Empfängerland gesteht den gemäss Absatz a) auf die Agentur subrogierten
 Beträgen in seiner Landeswährung dieselbe Behandlung betreffend Verwendung und
 Umtausch zu, wie wenn sie noch Eigentum des versicherten Investors wären. Es
+8
+
+Schaffung der Multilateralen Investitionsgarantieagentur. Übereink.
+
+0.975.1
+
 steht der Agentur auf jeden Fall frei, solche Beträge für die Bezahlung ihrer administrativen Ausgaben oder anderer Kosten zu verwenden. Soweit die betreffenden
 Währungen nicht frei konvertibel sind, ist die Agentur bestrebt, mit den jeweiligen
 Empfängerländern andere Vereinbarungen über ihre Verwendung zu treffen.
@@ -433,12 +473,6 @@ a) Die Agentur kann bestimmte Investitionen gegen Verluste aus einem nichtkommer
 wenn diese von einem Mitgliedstaat, einer seiner Organisationen oder von einer
 regionalen Investitionsversicherungsagentur, deren Kapitalmehrheit Mitgliedstaaten
 gehört, garantiert wurden. In gewissen Abständen legt der Exekutivrat mit qualifizierter Mehrheit eine Höchstgrenze für die Haftung der Agentur aufgrund von
-8
-
-Multilaterale Investitionsagentur
-
-0.975.1
-
 Rückversicherungsverträgen fest. Für bestimmte Investitionen, die mehr als zwölf
 Monate vor Eingang des Rückversicherungsantrags bei der Agentur erfolgten, werden zunächst höchstens 10 Prozent der gesamten von der Agentur im Rahmen dieses
 Kapitels übernommenen Haftung aufgewendet. Die in den Artikeln 11 bis 14 enthaltenen Bedingungen für die Versicherbarkeit von Investitionen gelten analog für
@@ -456,6 +490,12 @@ sehen vor, dass vor einer Auszahlung durch die Agentur die Rechtsmittel gemäss
 Artikel 17 ergriffen worden sind. Gegenüber dem betreffenden Empfängerland wird
 die Subrogation erst rechtswirksam, wenn dieses die Rückversicherung durch die
 Agentur genehmigt hat. Die Agentur verpflichtet den Rückversicherten dazu, seine
+9
+
+0.975.1
+
+Investitionsschutz
+
 Rechte und Forderungen im Zusammenhang mit der rückversicherten Investition mit
 gebührender Sorgfalt geltend zu machen.
 Art. 21
@@ -479,12 +519,6 @@ Beschränkung der Garantieverpflichtungen
 a) Die gesamte von der Agentur im Rahmen dieses Kapitels übernommene Haftung
 darf 150 Prozent des vollen gezeichneten Kapitals der Agentur, zuzüglich Reserven
 und eines bestimmten vom Exekutivrat festgelegten Teils der Rückversicherungsdeckung nicht überschreiten. Vorbehalten bleibt ein mit qualifizierter Mehrheit
-9
-
-0.975.1
-
-Wirtschaftliche und technische Zusammenarbeit
-
 gefasster Beschluss des Gouverneursrats. Der Exekutivrat überprüft in gewissen
 Abständen die effektive Risikobelastung der Agentur anhand der eingegangenen
 Forderungen, der Risikostreuung, der Rückversicherungsdeckung und weiterer
@@ -510,6 +544,12 @@ Art. 23
 Investitionsförderung
 
 a) Im Hinblick auf eine Verbesserung des Investitionsklimas in den Entwicklungsländern führt die Agentur Untersuchungen durch, setzt sich für die Förderung des
+10
+
+Schaffung der Multilateralen Investitionsgarantieagentur. Übereink.
+
+0.975.1
+
 Investitionsflusses ein und informiert über Investitionsmöglichkeiten in diesen
 Staaten. Auf Wunsch eines Mitgliedstaates kann die Agentur zur Verbesserung der
 Investitionsbedingungen diesem technische Hilfe und Beratung gewähren. Im Rahmen dieser Tätigkeit hat die Agentur
@@ -526,9 +566,6 @@ beseitigen und
 iii) ihre Arbeit mit anderen Organisationen für die Investitionsförderung und
 insbesondere mit der Internationalen Finanzkorporation zu koordinieren.
 b) Zudem hat die Agentur
-
-10
-
 i)
 
 sich für die friedliche Beilegung von Streitigkeiten zwischen Investoren und
@@ -541,10 +578,6 @@ Agentur garantierten Investitionen eine mindestens gleich gute Behandlung
 zugesichert wird, wie sie der betreffende Mitgliedstaat der meistbegünstigten
 Investitionsgarantieagentur oder dem meistbegünstigten Staat in Investitionsabkommen einräumt; derartige Abkommen müssen vom Exekutivrat mit
 qualifizierter Mehrheit genehmigt werden,
-
-Multilaterale Investitionsagentur
-
-0.975.1
 
 iii) unter seinen Mitgliedern den Abschluss von Investitionsförderungs- und Investitionsschutzabkommen zu fördern und zu erleichtern.
 c) Bei ihrer Tätigkeit zur Investitionsförderung berücksichtigt die Agentur in erster
@@ -565,7 +598,13 @@ Geschäftsführung
 
 Die Agentur arbeitet nach den Grundsätzen einer soliden Geschäftspolitik und einer
 vernünftigen Geschäftsführung im Bestreben, ihren Zahlungsverpflichtungen jederzeit nachzukommen.
+
+11
+
+0.975.1
 Art. 26
+
+Investitionsschutz
 
 Prämien und Gebühren
 
@@ -590,13 +629,7 @@ Budget
 
 Der Präsident legt dem Exekutivrat das Jahresbudget der Agentur zur Genehmigung
 vor.
-
-11
-
-0.975.1
 Art. 29
-
-Wirtschaftliche und technische Zusammenarbeit
 
 Buchhaltung
 
@@ -617,6 +650,13 @@ Gouverneursrat
 
 a) Alle Befugnisse der Agentur liegen beim Gouverneursrat, mit Ausnahme derjenigen, die im Übereinkommen ausdrücklich einem anderen Organ der Agentur übertragen werden. Der Gouverneursrat kann alle seine Befugnisse auf den Exekutivrat
 übertragen, mit Ausnahme der folgenden:
+
+12
+
+Schaffung der Multilateralen Investitionsgarantieagentur. Übereink.
+
+0.975.1
+
 i)
 
 Aufnahme von neuen Mitgliedern und Festsetzen der Aufnahmebedingungen,
@@ -640,14 +680,8 @@ ix) Verteilung der Vermögenswerte an die Mitglieder bei der Auflösung der
 Agentur und
 x)
 
-12
-
 Änderung dieses Übereinkommens und der dazugehörigen Beilagen und
 Anhänge.
-
-Multilaterale Investitionsagentur
-
-0.975.1
 
 b) Jedes Mitglied entsendet einen nach seinem eigenen Verfahren ernannten Gouverneur und einen Stellvertreter in den Gouverneursrat. Ein stellvertretender Gouverneur verfügt nur in Abwesenheit des betreffenden Gouverneurs über ein Stimmrecht. Der Gouverneursrat bestimmt einen der Gouverneure zum Vorsitzenden.
 c) Der Gouverneursrat tritt alljährlich zusammen. Weitere Tagungen können vom
@@ -668,6 +702,13 @@ c) Die Amtszeit der Direktoren wird vom Gouverneursrat bestimmt. Der erste
 Exekutivrat wird an der Gründungsversammlung eingesetzt.
 d) Der Vorsitzende des Exekutivrats beruft diesen von sich aus oder auf Antrag von
 drei Direktoren ein.
+
+13
+
+0.975.1
+
+Investitionsschutz
+
 e) Solange der Gouverneursrat nicht beschliesst, die Agentur benötige einen ständigen Exekutivrat am Hauptsitz der Agentur, erhalten die Direktoren und ihre Stellvertreter nur ihre Kosten für die Teilnahme an Tagungen des Exekutivrats und die
 Erfüllung anderer amtlicher Aufgaben für die Agentur vergütet. Sobald der Exekutivrat zum ständigen Gremium wird, legt der Gouverneursrat die Bezüge der Direktoren und ihrer Stellvertreter fest.
 Art. 33
@@ -682,13 +723,6 @@ c) Präsident und Personal stehen bei der Erfüllung ihrer Aufgaben ausschliessl
 im Dienst der Agentur und anerkennen keine anderen vorgesetzten Stellen. Jedes
 Mitglied der Agentur respektiert den internationalen Charakter dieser Verpflichtung
 und unterlässt jeglichen Versuch, den Präsidenten oder das Personal bei der Erfüllung ihrer Pflichten zu beeinflussen.
-
-13
-
-0.975.1
-
-Wirtschaftliche und technische Zusammenarbeit
-
 d) Der Präsident stellt bei der Einstellung von Personal in allererster Linie ein
 Höchstmass an Leistungsfähigkeit und fachlichem Können sicher und trifft seine
 Auswahl gleichzeitig nach einer möglichst breiten geografischen Skala.
@@ -711,7 +745,14 @@ Verhältnis zu Internationalen Organisationen
 
 Die Agentur arbeitet im Rahmen dieses Übereinkommens mit den Vereinten Nationen und mit weiteren zwischenstaatlichen Organisationen zusammen, die mit Aufgaben in verwandten Tätigkeitsgebieten betraut sind, insbesondere auch mit der
 Weltbank und der Internationalen Finanzkorporation.
+
+14
+
+Schaffung der Multilateralen Investitionsgarantieagentur. Übereink.
+
 Art. 36
+
+0.975.1
 
 Geschäftssitz
 
@@ -735,13 +776,6 @@ allen Angelegenheiten im Zusammenhang mit diesem Übereinkommen in Verbindung se
 Erklärungen des betreffenden Mitglieds betrachtet werden. In Angelegenheiten im
 Zusammenhang mit den Artikeln 19–21 und mit Organisationen oder Versicherern
 des betreffenden Mitglieds nimmt die Agentur auf Wunsch mit diesem Rücksprache.
-
-14
-
-Multilaterale Investitionsagentur
-
-0.975.1
-
 b) Bedarf die Agentur für eine Massnahme der Genehmigung des betreffenden
 Mitglieds, so gilt diese als stillschweigend erteilt, wenn das Mitglied nicht innert
 einer angemessenen Frist, die ihm die Agentur bei der Ankündigung der geplanten
@@ -764,6 +798,12 @@ Kapitalanteilstimmen weniger als 40 % der Gesamtstimmen der Agentur erreicht, so
 erhalten die Mitglieder der betreffenden Kategorie so viele Zusatzstimmen, bis sie
 zusammen diesen Prozentsatz erreichen. Diese Zusatzstimmen werden unter den
 Mitgliedern der betreffenden Kategorie im Verhältnis zu ihrem Anteil an den Kapitalanteilstimmen der ganzen Kategorie verteilt. Damit der verlangte Prozentsatz
+15
+
+0.975.1
+
+Investitionsschutz
+
 immer gewährleistet ist, wird die Anzahl dieser Zusatzstimmen jeweils automatisch
 angepasst. Nach Ablauf der erwähnten Übergangszeit von drei Jahren werden sie
 aufgehoben.
@@ -782,13 +822,6 @@ iii) Der Gouverneursrat ergreift Massnahmen, um den Mitgliedern die Zeichnung de
 d) Während der in Absatz b) dieses Artikels vorgesehenen Übergangszeit von drei
 Jahren fassen der Gouverneursrat und der Exekutivrat ihre Beschlüsse mit qualifizierter Mehrheit. Vorbehalten sind Beschlüsse, für die das Übereinkommen eine
 grössere Mehrheit verlangt.
-
-15
-
-0.975.1
-
-Wirtschaftliche und technische Zusammenarbeit
-
 e) Bei einer Erhöhung des Stammkapitals nach Artikel 5 Absatz c) kann sich jedes
 Mitglied auf Wunsch an dieser Kapitalerhöhung mit der Zeichnung eines Anteils
 beteiligen, der seinem bisherigen Anteil am Stammkapital der Agentur entspricht. Es
@@ -813,6 +846,12 @@ Art. 41
 Wahl der Direktoren
 
 a) Die Wahl der Direktoren erfolgt gemäss Anhang B.
+16
+
+Schaffung der Multilateralen Investitionsgarantieagentur. Übereink.
+
+0.975.1
+
 b) Direktoren bleiben im Amt, bis ihre Nachfolger gewählt sind. Verwaist das Amt
 eines Direktors mehr als neunzig Tage vor Ablauf seiner Amtszeit, so wählen die
 Gouverneure, die den bisherigen Direktor gewählt hatten, für den Rest der Amtszeit
@@ -830,12 +869,6 @@ b) Der Exekutivrat ist beschlussfähig, wenn die Mehrheit der Direktoren anwesen
 ist und diese mindestens die Hälfte der Gesamtstimmenzahl vertreten.
 c) Der Exekutivrat kann ein Verfahren festlegen, wonach sein Vorsitzender, wenn
 dies seines Erachtens im Interesse der Agentur liegt, dem Exekutivrat eine bestimmte Frage zur Abstimmung vorlegen kann, ohne eine Sitzung des Exekutivrats einzuberufen.
-
-16
-
-Multilaterale Investitionsagentur
-
-0.975.1
 
 Kapitel VII
 Vorrechte und Immunitäten
@@ -860,7 +893,13 @@ Vermögenswerte der Agentur geniessen, unabhängig davon, an welchem Ort und in
 wessen Besitz sie sich befinden, Schutz vor jeglicher Form der Beschlagnahmung,
 Pfändung oder Vollstreckung, solange nicht ein rechtskräftiges Urteil oder eine
 rechtskräftige Entscheidung gegen die Agentur ergangen ist.
+
+17
+
+0.975.1
 Art. 45
+
+Investitionsschutz
 
 Vermögenswerte
 
@@ -877,13 +916,7 @@ betreffenden Mitgliedstaates geltenden Devisenbeschränkungen, -vorschriften und
 c) Für den Anwendungsbereich dieses Kapitels schliesst der Begriff «Vermögenswerte» auch die Vermögenswerte des in der Beilage I zu diesem Übereinkommen
 vorgesehenen Treuhandfonds und weitere Vermögenswerte ein, welche die Agentur
 im Rahmen ihrer Zielsetzung verwaltet.
-
-17
-
-0.975.1
 Art. 46
-
-Wirtschaftliche und technische Zusammenarbeit
 
 Archive und Nachrichtenverkehr
 
@@ -906,6 +939,13 @@ seien Staatsangehörige des Aufenthaltslandes.
 c) Von der Agentur versicherte oder rückversicherte Investitionen (und die entsprechenden Zinsen) oder von der Agentur rückversicherte Versicherungspolicen (und
 die entsprechenden Prämien und damit verbundenen Einkünfte) unterliegen, unabhängig davon, in wessen Besitz sie sich befinden, keiner Besteuerung, i) die diese
 Investitionen oder Versicherungspolicen nur deshalb benachteiligt, weil sie von der
+
+18
+
+Schaffung der Multilateralen Investitionsgarantieagentur. Übereink.
+
+0.975.1
+
 Agentur garantiert oder rückversichert wurden oder ii) deren einzige rechtliche
 Grundlage der Sitz eines Büros oder einer Geschäftsstelle der Agentur ist.
 Art. 48
@@ -927,14 +967,7 @@ Mitgliedstaaten den in vergleichbarem Rang stehenden Vertretern, Bediensteten un
 
 iii) erhalten in bezug auf Reiseerleichterungen die gleichen Vorrechte, wie sie
 die Mitgliedstaaten den in vergleichbarem Rang stehenden Vertretern, Bediensteten und Angestellten anderer Mitglieder gewähren.
-
-18
-
-Multilaterale Investitionsagentur
-
 Art. 49
-
-0.975.1
 
 Anwendung dieses Kapitels
 
@@ -965,6 +998,12 @@ Jedes Mitglied kann, sobald dieses Übereinkommen ihm gegenüber seit mindestens
 drei Jahren in Kraft ist, jederzeit aus der Agentur austreten, indem es dem Hauptsitz
 der Agentur eine schriftliche Anzeige zugehen lässt. Die Agentur setzt die Weltbank
 als Depositar dieses Übereinkommens vom Eingang einer solchen Notifikation in
+19
+
+0.975.1
+
+Investitionsschutz
+
 Kenntnis. Der Austritt wird 90 Tage nach Eingang der Anzeige bei der Agentur
 wirksam. Bis zu diesem Zeitpunkt kann das betreffende Mitglied den Austritt widerrufen.
 Art. 52
@@ -980,13 +1019,6 @@ diesem Kapitel und im Kapitel IX vorgesehenen Rechte. Es hat jedoch weiterhin
 allen seinen Verpflichtungen nachzukommen.
 c) In Fragen der Gewährung von Garantien oder Rückversicherungen gemäss Kapitel III oder Beilage I zu diesem Übereinkommen, wird ein suspendiertes Mitglied
 nicht als Mitglied betrachtet.
-
-19
-
-0.975.1
-
-Wirtschaftliche und technische Zusammenarbeit
-
 d) Die Mitgliedschaft eines suspendierten Mitglieds erlöscht ein Jahr nach dem
 Zeitpunkt der Suspendierung automatisch, sofern der Gouverneursrat nicht eine
 Verlängerung der Suspendierung oder eine volle Wiederherstellung der Mitgliedschaft beschliesst.
@@ -1010,7 +1042,14 @@ Notsituation einstellen.
 c) Eine vorübergehende Einstellung der Geschäftstätigkeit hat keine Auswirkungen
 auf die Verpflichtungen der Mitglieder aus diesem Übereinkommen oder auf die
 Verpflichtungen der Agentur gegenüber versicherten oder rückversicherten Investoren oder gegenüber Dritten.
+
+20
+
+Schaffung der Multilateralen Investitionsgarantieagentur. Übereink.
+
 Art. 55
+
+0.975.1
 
 Auflösung der Agentur
 
@@ -1024,12 +1063,6 @@ sind oder dafür vorgesorgt ist und wenn der Gouverneursrat die Verteilung besch
 c) Unter Vorbehalt der vorhergehenden Bestimmungen verteilt die Agentur die
 noch vorhandenen Vermögenswerte an die Mitglieder im Verhältnis zu den von
 ihnen gezeichneten Kapitalanteilen. Die Agentur verteilt noch vorhandene Vermögenswerte des in der Beilage I zu diesem Übereinkommen vorgesehenen Treuhandfonds unter die am Fonds beteiligten Mitgliedstaaten im Verhältnis zum Anteil,
-20
-
-Multilaterale Investitionsagentur
-
-0.975.1
-
 den die von ihnen verbürgten Investitionen an den insgesamt verbürgten Investitionen darstellen. Ein Mitglied hat erst dann Anspruch auf die ihm zugesprochenen
 Vermögenswerte der Agentur oder des Treuhandfonds, nachdem es alle seine Verbindlichkeiten gegenüber der Agentur erfüllt hat. Eine Verteilung der Vermögenswerte erfolgt zu dem vom Gouverneursrat bestimmten Zeitpunkt und zu von diesem
 für recht und billig erachteten Bedingungen.
@@ -1047,6 +1080,13 @@ b) Hat der Exekutivrat nach Absatz a) dieses Artikels entschieden, so kann jedes
 Mitglied verlangen, dass die Frage noch dem Gouverneursrat vorgelegt wird; dieser
 entscheidet endgültig. Solange die Angelegenheit vor dem Gouverneursrat hängig
 ist, kann die Agentur, wenn sie dies für notwendig erachtet, aufgrund der Entscheidung des Exekutivrats handeln.
+
+21
+
+0.975.1
+
+Investitionsschutz
+
 Art. 57
 
 Streitigkeiten zwischen der Agentur und Mitgliedern
@@ -1062,13 +1102,6 @@ Verfahren gemäss Beilage II zu diesem Übereinkommen oder ii) nach einem andere
 Verfahren. Im zweiten Fall stützt sich die entsprechende Vereinbarung auf Beilage II
 zu diesem Übereinkommen und bedarf in jedem Fall einer mit qualifizierter Mehrheit erteilten Genehmigung des Exekutivrats, bevor die Agentur ihre Tätigkeit auf
 dem Hoheitsgebiet des betreffenden Mitglieds aufnehmen darf.
-
-21
-
-0.975.1
-
-Wirtschaftliche und technische Zusammenarbeit
-
 Art. 58
 
 Streitigkeiten mit Beteiligung von versicherten und rückversicherten
@@ -1100,7 +1133,13 @@ mit qualifizierter Mehrheit abgeändert werden.
 c) Für die Änderung einer Bestimmung der Beilage I zu diesem Übereinkommen
 werden zur Gesamtstimmenzahl auch die zusätzlichen Stimmen gezählt, welche die
 am Fonds beteiligten Mitgliedstaaten und die Empfängerländer verbürgter Investitionen nach Artikel 7 dieser Beilage erhalten.
+22
+
+Schaffung der Multilateralen Investitionsgarantieagentur. Übereink.
+
 Art. 60
+
+0.975.1
 
 Verfahren
 
@@ -1109,12 +1148,6 @@ er von einem Mitglied, einem Gouverneur oder einem Direktor ausgeht, dem Vorsitz
 Empfehlung der vorgeschlagenen Änderung durch den Exekutivrat wird diese anschliessend dem Gouverneursrat zur Genehmigung gemäss Artikel 59 vorgelegt.
 Nach der ordnungsgemässen Genehmigung der Änderung durch den Gouverneursrat
 bestätigt die Agentur diese in einer allen Mitgliedern zugestellten offiziellen Mitteilung. Änderungen treten für alle Mitglieder 90 Tage nach dem Zeitpunkt der offiziellen Mitteilung in Kraft, sofern nicht der Gouverneursrat eine andere Frist festsetzt.
-
-22
-
-Multilaterale Investitionsagentur
-
-0.975.1
 
 Kapitel XI
 Schlussbestimmungen
@@ -1147,25 +1180,23 @@ Art. 63
 Depositar
 
 Ratifikations-, Annahme- oder Genehmigungsurkunden zu diesem Übereinkommen
-und diesbezügliche Änderungen werden bei der Weltbank hinterlegt, welche Depositar dieses Übereinkommens ist. Sie übermittelt ihren Mitgliedstaaten und der
+und diesbezügliche Änderungen werden bei der Weltbank hinterlegt, welche Deposi-
+
+23
+
+0.975.1
+
+Investitionsschutz
+
+tar dieses Übereinkommens ist. Sie übermittelt ihren Mitgliedstaaten und der
 Schweiz beglaubigte Abschriften dieses Übereinkommens.
 Art. 64
 
 Registrierung
 
-Der Depositar hat dieses Übereinkommen gemäss Artikel 102 der Charta der Vereinten Nationen2 und den entsprechenden Vorschriften der Generalversammlung auf
+Der Depositar hat dieses Übereinkommen gemäss Artikel 102 der Charta der Vereinten Nationen4 und den entsprechenden Vorschriften der Generalversammlung auf
 dem Sekretariat der Vereinten Nationen registrieren zu lassen.
-
-2
-
-SR 0.120
-
-23
-
-0.975.1
 Art. 65
-
-Wirtschaftliche und technische Zusammenarbeit
 
 Notifikation
 
@@ -1211,10 +1242,13 @@ Geschehen in Seoul, am 11. Oktober 1985, in einer englischen Urschrift, die im
 Archiv der Internationalen Bank für Wiederaufbau und Entwicklung hinterlegt wird.
 Diese hat sich mit ihrer untenstehenden Unterschrift dazu bereit erklärt, die Aufgaben des Depositars im Sinne dieses Übereinkommens zu übernehmen.
 (Es folgen die Unterschriften)
+4
 
 24
 
-Multilaterale Investitionsagentur
+SR 0.120
+
+Schaffung der Multilateralen Investitionsgarantieagentur. Übereink.
 
 0.975.1
 Beilage I
@@ -1258,7 +1292,7 @@ Beilage in den Fonds einzuzahlen.
 
 0.975.1
 
-Wirtschaftliche und technische Zusammenarbeit
+Investitionsschutz
 
 b) Kein Mitglied ist verpflichtet, auf eine gemäss den Bestimmungen dieses Artikels erfolgte Zahlungsaufforderung hin den verlangten Betrag zu bezahlen, wenn
 dieses Mitglied in der Folge insgesamt mehr einbezahlt hätte, als alle Garantien für
@@ -1299,7 +1333,7 @@ Verluste der am Fonds beteiligten Mitgliedstaaten aufgrund einer Rückversicheru
 
 26
 
-Multilaterale Investitionsagentur
+Schaffung der Multilateralen Investitionsgarantieagentur. Übereink.
 
 Art. 6
 
@@ -1332,7 +1366,7 @@ weitere Bedeutung.
 
 0.975.1
 
-Wirtschaftliche und technische Zusammenarbeit
+Investitionsschutz
 
 Beilage II
 
@@ -1376,7 +1410,7 @@ Empfehlungen.
 
 28
 
-Multilaterale Investitionsagentur
+Schaffung der Multilateralen Investitionsgarantieagentur. Übereink.
 
 0.975.1
 
@@ -1429,7 +1463,7 @@ ersetzt, und übernimmt dessen sämtliche Befugnisse und Pflichten.
 
 0.975.1
 
-Wirtschaftliche und technische Zusammenarbeit
+Investitionsschutz
 
 d) Für die erste Verhandlung legt der Präsident, für die folgenden Sitzungen das
 Gericht selber Ort und Zeit der Sitzung fest.
@@ -1469,7 +1503,7 @@ auf die Vollstreckung von Urteilen anwendbaren Recht. Die darin vorgesehenen
 Bestimmungen über die Beschränkungen der Vollstreckbarkeit bleiben vorbehalten.
 30
 
-Multilaterale Investitionsagentur
+Schaffung der Multilateralen Investitionsgarantieagentur. Übereink.
 
 0.975.1
 
@@ -1490,7 +1524,7 @@ an die vom betreffenden Mitglied gemäss Artikel 38 dieses Übereinkommens bezei
 
 0.975.1
 
-Wirtschaftliche und technische Zusammenarbeit
+Investitionsschutz
 
 Anhang A
 
@@ -1577,9 +1611,9 @@ Zeichnung
 
 0.975.1
 
-Multilaterale Investitionsagentur
+Schaffung der Multilateralen Investitionsgarantieagentur. Übereink.
 
-Kategorie II3
+Kategorie II5
 Staaten
 
 Afghanistan
@@ -1621,7 +1655,7 @@ Guinea
 Guinea-Bissau
 Guyana
 
-3
+5
 
 Anzahl Anteile
 
@@ -1713,9 +1747,55 @@ Entwicklungsländer betrachtet.
 
 0.975.1
 
-Wirtschaftliche und technische Zusammenarbeit
-
 Staaten
+
+Haiti
+Honduras
+Indien
+Indonesien
+Iran, Islamische Republik
+Irak
+Israel
+Jamaika
+Jemen, Arabische Republik
+Jemen, Demokratische Volksrepublik
+Jugoslawien
+Jordanien
+Kambodscha
+Kamerun
+Kapverden
+Katar
+Kenia
+Kolumbien
+Komoren
+Kongo
+Korea (Süd-)
+Kuwait
+Laos, Demokratische Volksrepublik
+Lesotho
+Libanon
+Liberia
+Libyen
+Madagaskar
+Malawi
+Malaysia
+Malediven
+Mali
+Malta
+Marokko
+Mauretanien
+Mauritius
+Mexiko
+Mosambik
+Myanmar
+Nepal
+Nicaragua
+Niger
+Nigeria
+
+34
+
+Investitionsschutz
 
 Anzahl Anteile
 
@@ -1810,102 +1890,11 @@ Zeichnung
 0,62
 8,44
 
-Haiti
-Honduras
-Indien
-Indonesien
-Iran, Islamische Republik
-Irak
-Israel
-Jamaika
-Jemen, Arabische Republik
-Jemen, Demokratische Volksrepublik
-Jugoslawien
-Jordanien
-Kambodscha
-Kamerun
-Kapverden
-Katar
-Kenia
-Kolumbien
-Komoren
-Kongo
-Korea (Süd-)
-Kuwait
-Laos, Demokratische Volksrepublik
-Lesotho
-Libanon
-Liberia
-Libyen
-Madagaskar
-Malawi
-Malaysia
-Malediven
-Mali
-Malta
-Marokko
-Mauretanien
-Mauritius
-Mexiko
-Mosambik
-Myanmar
-Nepal
-Nicaragua
-Niger
-Nigeria
-
-34
+Schaffung der Multilateralen Investitionsgarantieagentur. Übereink.
 
 0.975.1
 
-Multilaterale Investitionsagentur
-
 Staaten
-
-Oman
-Pakistan
-Panama
-Papua-Neuguinea
-Paraguay
-Peru
-Philippinen
-Portugal
-Rumänien
-Ruanda
-St. Christopher und Nevis
-St. Lucia
-St. Vincent und Grenadinen
-Salomon-Inseln
-Sambia
-Samoa
-Sao Tomé und Principe
-Saudi-Arabien
-Senegal
-Seychellen
-Sierra Leone
-Simbabwe
-Singapur
-Somalia
-Spanien
-Sri Lanka
-Sudan
-Surinam
-Syrien, Arabische Republik
-Swasiland
-Tansania
-Thailand
-Togo
-Trinidad und Tobago
-Tschad
-Tunesien
-Türkei
-Uganda
-Ungarn
-Uruguay
-Vanuatu
-Venezuela
-Vereinigte Arabische Emirate
-Vietnam
 
 Anzahl Anteile
 
@@ -2001,13 +1990,66 @@ Zeichnung
 14,27
 3,72
 2,20
+
+Oman
+Pakistan
+Panama
+Papua-Neuguinea
+Paraguay
+Peru
+Philippinen
+Portugal
+Rumänien
+Ruanda
+St. Christopher und Nevis
+St. Lucia
+St. Vincent und Grenadinen
+Salomon-Inseln
+Sambia
+Samoa
+Sao Tomé und Principe
+Saudi-Arabien
+Senegal
+Seychellen
+Sierra Leone
+Simbabwe
+Singapur
+Somalia
+Spanien
+Sri Lanka
+Sudan
+Surinam
+Syrien, Arabische Republik
+Swasiland
+Tansania
+Thailand
+Togo
+Trinidad und Tobago
+Tschad
+Tunesien
+Türkei
+Uganda
+Ungarn
+Uruguay
+Vanuatu
+Venezuela
+Vereinigte Arabische Emirate
+Vietnam
+
 35
 
 0.975.1
 
-Wirtschaftliche und technische Zusammenarbeit
-
 Staaten
+
+Zaire
+Zentralafrikanische Republik
+Zypern
+Total
+
+36
+
+Investitionsschutz
 
 Anzahl Anteile
 
@@ -2028,14 +2070,7 @@ Zeichnung
 405,27
 1000,00
 
-Zaire
-Zentralafrikanische Republik
-Zypern
-Total
-
-36
-
-Multilaterale Investitionsagentur
+Schaffung der Multilateralen Investitionsgarantieagentur. Übereink.
 
 0.975.1
 Anhang B
@@ -2077,9 +2112,9 @@ als einstimmig gewählt.
 
 0.975.1
 
-Wirtschaftliche und technische Zusammenarbeit
+Investitionsschutz
 
-Geltungsbereich am 18. Oktober 20104
+Geltungsbereich am 11. Juni 20146
 Vertragsstaaten
 
 Ratifikation
@@ -2125,6 +2160,7 @@ Dominikanische Republik
 Dschibuti
 Ecuador
 El Salvador
+Eritrea
 
 16. Juni
 2003
@@ -2140,8 +2176,8 @@ El Salvador
 29. November 1990
 16. September 1992
 22. September 1992
-1991
 21. Februar
+1991
 10. Februar
 1999
 2. Juni
@@ -2190,6 +2226,8 @@ El Salvador
 1986
 17. Juni
 1991
+11. Oktober
+1995
 
 16. Juni
 2003
@@ -2250,8 +2288,8 @@ El Salvador
 1988
 12. April
 1988
-1991
 7. Oktober
+1991
 7. März
 1997
 12. Januar
@@ -2259,17 +2297,17 @@ El Salvador
 12. April
 1988
 20. Dezember 1991
+10. September 1996
 
-4
+6
 
 38
 
-AS 2005 2103 und 2010 4949. Eine aktualisierte Fassung des Geltungsbereiches findet
-sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+AS 2005 2103, 2010 4949 und 2014 2045. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.975.1
 
-Multilaterale Investitionsagentur
+Schaffung der Multilateralen Investitionsgarantieagentur. Übereink.
 
 Vertragsstaaten
 
@@ -2277,7 +2315,6 @@ Ratifikation
 
 Inkrafttreten
 
-Eritrea
 Estland
 Fidschi
 Finnland
@@ -2315,6 +2352,7 @@ Katar
 Kenia
 Kirgisistan
 Kolumbien
+Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)
@@ -2323,8 +2361,6 @@ Kroatien
 Kuwait
 Laos
 
-11. Oktober
-1995
 24. September 1992
 24. Mai
 1990
@@ -2346,8 +2382,8 @@ Laos
 19. November 1993
 12. Juli
 2006
-1989
 18. Januar
+1989
 11. Dezember 1996
 30. Juni
 1992
@@ -2373,8 +2409,8 @@ Laos
 1. Dezember 1999
 7. Oktober
 1988
-1987
 29. Oktober
+1987
 20. April
 1993
 18. September 1992
@@ -2383,6 +2419,8 @@ Laos
 28. November 1988
 28. September 1992
 8. September 1995
+25. Februar
+2013 B
 5. Juli
 1990
 7. Februar
@@ -2396,7 +2434,6 @@ Laos
 5. April
 2000
 
-10. September 1996
 24. September 1992
 24. September 1990
 28. Dezember 1988
@@ -2458,6 +2495,8 @@ Laos
 28. November 1988
 21. September 1993
 30. November 1995
+25. Februar
+2013
 16. Oktober
 1991
 7. Februar
@@ -2476,7 +2515,7 @@ Laos
 
 0.975.1
 
-Wirtschaftliche und technische Zusammenarbeit
+Investitionsschutz
 
 Vertragsstaaten
 
@@ -2513,7 +2552,11 @@ Neuseeland
 Nicaragua
 Niederlande
 Aruba
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
+Niger
 Nigeria
 Norwegen
 Oman
@@ -2525,9 +2568,6 @@ Papua-Neuguinea
 Paraguay
 Peru
 Philippinen
-Polen
-Portugal
-Ruanda
 
 30. Januar
 1987
@@ -2549,8 +2589,8 @@ Ruanda
 1991
 19. Mai
 2005
-1990
 5. Oktober
+1990
 13. Februar
 1990
 16. September 1992
@@ -2577,33 +2617,10 @@ Ruanda
 1992
 9. Oktober
 1987
-1987
-9. Oktober
 9. Oktober
 1987
-8. März
-1988
-3. Juli
-1989
-24. Januar
-1989
-17. September 1997
-1. Dezember 1986
-16. Dezember 1997
-21. Februar
-1997
-1990
-29. Oktober
-26. Mai
-1992
-5. Juni
-1991
-22. November 1993
-28. Dezember 1989
-6. Juni
-1988
-27. Oktober
-1989
+9. Oktober
+1987
 
 12. April
 1988
@@ -2658,6 +2675,38 @@ Ruanda
 1988
 12. April
 1988
+
+9. Oktober
+1987
+9. Oktober
+1987
+10. Mai
+2012
+8. März
+1988
+3. Juli
+1989
+24. Januar
+1989
+17. September 1997
+1. Dezember 1986
+16. Dezember 1997
+21. Februar
+1997
+29. Oktober
+1990
+26. Mai
+1992
+5. Juni
+1991
+22. November 1993
+
+12. April
+1988
+12. April
+1988
+10. Mai
+2012
 12. April
 1988
 9. August
@@ -2677,17 +2726,12 @@ Ruanda
 2. Dezember 1991
 8. Februar
 1994
-29. Juni
-1990
-6. Juni
-1988
-27. September 2002
 
 40
 
 0.975.1
 
-Multilaterale Investitionsagentur
+Schaffung der Multilateralen Investitionsgarantieagentur. Übereink.
 
 Vertragsstaaten
 
@@ -2695,11 +2739,15 @@ Ratifikation
 
 Inkrafttreten
 
+Polen
+Portugal
+Ruanda
 Rumänien
 Russland
 Salomoninseln
 Sambia
 Samoa
+São Tomé und Príncipe
 Saudi-Arabien
 Schweden
 Schweiz
@@ -2718,6 +2766,7 @@ St. Lucia
 St. Vincent und die Grenadinen
 Südafrika
 Sudan
+Südsudan
 Suriname
 Swasiland
 Syrien
@@ -2735,11 +2784,12 @@ Turkmenistan
 Uganda
 Ukraine
 Ungarn
-Uruguay
-Usbekistan
-Vanuatu
-Venezuela
 
+28. Dezember 1989
+6. Juni
+1988
+27. Oktober
+1989
 22. Juni
 1992
 29. Dezember 1992
@@ -2749,11 +2799,12 @@ Venezuela
 1988
 17. März
 1987
+20. Dezember 2012 B
 6. August
 1986
 31. Dezember 1987
-1988
 8. Februar
+1988
 10. März
 1987
 6. September 1991
@@ -2780,6 +2831,8 @@ Venezuela
 1994
 21. August
 1991
+18. April
+2012 B
 2. Juli
 2003
 3. April
@@ -2810,12 +2863,12 @@ Venezuela
 27. September 1993
 21. April
 1988
-9. Dezember 1992
-24. September 1992
-27. Juli
-1988
-30. November 1993
 
+29. Juni
+1990
+6. Juni
+1988
+27. September 2002
 10. September 1992
 29. Dezember 1992
 27. Oktober
@@ -2824,6 +2877,7 @@ Venezuela
 1988
 12. April
 1988
+20. Dezember 2012
 12. April
 1988
 12. April
@@ -2856,6 +2910,8 @@ Venezuela
 10. März
 1994
 7. November 1991
+18. April
+2012
 2. Juli
 2003
 18. April
@@ -2889,19 +2945,11 @@ Venezuela
 1994
 21. April
 1988
-1. März
-1993
-4. November 1993
-27. Juli
-1988
-9. Mai
-1994
-
 41
 
 0.975.1
 
-Wirtschaftliche und technische Zusammenarbeit
+Investitionsschutz
 
 Vertragsstaaten
 
@@ -2909,6 +2957,10 @@ Ratifikation
 
 Inkrafttreten
 
+Uruguay
+Usbekistan
+Vanuatu
+Venezuela
 Vereinigte Arabische Emirate
 Vereinigte Staaten
 Vereinigtes Königreich
@@ -2916,6 +2968,11 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+9. Dezember 1992
+24. September 1992
+27. Juli
+1988
+30. November 1993
 20. Oktober
 1993
 12. April
@@ -2928,6 +2985,13 @@ Zypern
 11. März
 1987
 
+1. März
+1993
+4. November 1993
+27. Juli
+1988
+9. Mai
+1994
 20. Oktober
 1993
 12. April
