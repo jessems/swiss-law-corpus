@@ -4,8 +4,8 @@ sr: "0.732.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/505_527_527"
 title: "Statut de l'Agence internationale de l'énergie atomique du 26 octobre 1956 (avec annexe)"
 lang: "fr"
-version: "2009-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/505_527_527/20091030/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-505_527_527-20091030-fr-pdf-a.pdf"
+version: "2014-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/505_527_527/20140612/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-505_527_527-20140612-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,11 @@ Approuvé par l’Assemblée fédérale le 18 mars 19571
 Instrument de ratification déposé par la Suisse le 5 avril 1957
 Entré en vigueur pour la Suisse le 29 juillet 1957
 
-(Etat le 30 octobre 2009)
+(Etat le 12
 
 Art. I
+
+juin 2014)
 
 Création de l’Agence
 
@@ -43,7 +45,7 @@ Fonctions
 A. L’Agence a pour attributions:
 1.
 
-D’encourager et de faciliter, dans le monde entier, le développement et
+d’encourager et de faciliter, dans le monde entier, le développement et
 l’utilisation pratique de l’énergie atomique à des fins pacifiques et la recherche dans ce domaine; si elle y est invitée, d’agir comme intermédiaire pour
 obtenir d’un de ses membres qu’il fournisse à un autre membre des services,
 des produits, de l’équipement ou des installations; et d’accomplir toutes opérations ou de rendre tous services de nature à contribuer au développement
@@ -52,7 +54,7 @@ recherche dans ce domaine;
 
 2.
 
-De pourvoir, en conformité du présent statut, à la fourniture des produits,
+de pourvoir, en conformité du présent statut, à la fourniture des produits,
 services, équipement et installations qui sont nécessaires au développement
 et à l’utilisation pratique de l’énergie atomique à des fins pacifiques,
 notamment à la production d’énergie électrique, ainsi qu’à la recherche dans
@@ -60,7 +62,7 @@ ce domaine, en tenant dûment compte des besoins des régions sous-développées
 
 3.
 
-De favoriser l’échange de renseignements scientifiques et techniques sur
+de favoriser l’échange de renseignements scientifiques et techniques sur
 l’utilisation de l’énergie atomique à des fins pacifiques;
 
 RO 1958 527; FF 1957 I 853
@@ -71,23 +73,23 @@ RO 1958 525
 
 0.732.011
 
-Energie
+Energie nucléaire
 
 4.
 
-De développer les échanges et les moyens de formation de savants et de spécialistes dans le domaine de l’utilisation de l’énergie atomique à des fins
+de développer les échanges et les moyens de formation de savants et de spécialistes dans le domaine de l’utilisation de l’énergie atomique à des fins
 pacifiques;
 
 5.
 
-D’instituer et d’appliquer des mesures visant à garantir que les produits fissiles spéciaux et autres produits, les services, l’équipement, les installations et
+d’instituer et d’appliquer des mesures visant à garantir que les produits fissiles spéciaux et autres produits, les services, l’équipement, les installations et
 les renseignements fournis par l’Agence ou à sa demande ou sous sa direction ou sous son contrôle ne sont pas utilisés de manière à servir à des fins
 militaires; et d’étendre l’application de ces garanties, à la demande des parties, à tout accord bilatéral ou multilatéral ou, à la demande d’un Etat, à telle
 ou telle des activités de cet Etat dans le domaine de l’énergie atomique;
 
 6.
 
-D’établir ou d’adopter, en consultation et, le cas échéant, en collaboration
+d’établir ou d’adopter, en consultation et, le cas échéant, en collaboration
 avec les organes compétents des Nations Unies et avec les institutions spécialisées intéressées, des normes de sécurité destinées à protéger la santé et à
 réduire au minimum les dangers auxquels sont exposés les personnes et les
 biens (y compris de telles normes pour les conditions de travail); de prendre
@@ -100,7 +102,7 @@ de l’énergie atomique;
 
 7.
 
-D’acquérir ou d’implanter les installations, le matériel et l’équipement
+d’acquérir ou d’implanter les installations, le matériel et l’équipement
 nécessaires à l’exercice de ses attributions, lorsque les installations, le matériel et l’équipement dont elle pourrait disposer par ailleurs dans la région
 intéressée sont insuffisants ou ne sont disponibles qu’à des conditions
 qu’elle ne juge pas satisfaisantes.
@@ -111,29 +113,30 @@ B. Dans l’exercice de ses fonctions, l’Agence:
 
 1.
 
-Agit selon les buts et principes adoptés par les Nations Unies en vue de favoriser la paix et la coopération internationales, conformément à la politique
+agit selon les buts et principes adoptés par les Nations Unies en vue de favoriser la paix et la coopération internationales, conformément à la politique
 suivie par les Nations Unies en vue de réaliser un désarmement universel
 garanti et conformément à tout accord international conclu en application de
 cette politique;
 
 2.
 
-Etablit un contrôle sur l’utilisation des produits fissiles spéciaux reçus par
+établit un contrôle sur l’utilisation des produits fissiles spéciaux reçus par
 elle, de manière à assurer que ces produits ne servent qu’à des fins pacifiques;
 
 3.
 
-Répartit ses ressources de manière à assurer leur utilisation efficace et pour
-le plus grand bien général dans toutes les régions du monde, en tenant compte des besoins particuliers des régions sous-développées;
+répartit ses ressources de manière à assurer leur utilisation efficace et pour le
+plus grand bien général dans toutes les régions du monde, en tenant compte
+des besoins particuliers des régions sous-développées;
 
 4.
 
-Adresse des rapports annuels sur ses travaux à l’Assemblée générale des
+adresse des rapports annuels sur ses travaux à l’Assemblée générale des
 Nations Unies et, lorsqu’il y a lieu, au Conseil de sécurité. Si des questions
 qui sont de la compétence du Conseil de sécurité viennent à se poser dans le
 cadre des travaux de l’Agence, elle en saisit le Conseil de sécurité, organe
 
-Agence internationale de l’énergie atomatique
+Agence internationale de l’énergie atomatique. Statut
 
 0.732.011
 
@@ -142,7 +145,7 @@ sécurité internationales; elle peut également prendre les mesures permises
 par le présent statut, notamment celles que prévoit le par. C de l’art. XII;
 5.
 
-Adresse au Conseil économique et social et aux autres organes des Nations
+adresse au Conseil économique et social et aux autres organes des Nations
 Unies des rapports sur les questions de leur compétence.
 
 C. Dans l’exercice de ces fonctions, l’Agence ne subordonne pas l’aide qu’elle
@@ -185,7 +188,7 @@ RS 0.120
 
 0.732.011
 
-Energie
+Energie nucléaire
 
 C. La Conférence générale élit, au début de chaque session, son Président et les
 autres membres de son Bureau. Ils restent en fonctions pour la durée de la session.
@@ -203,68 +206,68 @@ dans le cadre du présent statut ou concernent les pouvoirs et fonctions de l’
 E. La Conférence générale:
 1.
 
-Elit les membres du Conseil des gouverneurs conformément à l’art. VI;
+élit les membres du Conseil des gouverneurs conformément à l’art. VI;
 
 2.
 
-Approuve l’admission de nouveaux membres conformément à l’art. IV;
+approuve l’admission de nouveaux membres conformément à l’art. IV;
 
 3.
 
-Suspend les privilèges et les droits d’un membre conformément à l’art. XIX;
+suspend les privilèges et les droits d’un membre conformément à l’art. XIX;
 
 4.
 
-Etudie le rapport annuel du Conseil;
+étudie le rapport annuel du Conseil;
 
 5.
 
-Conformément à l’art. XIV, adopte le budget de l’Agence recommandé par
-le Conseil ou le renvoie au Conseil avec ses recommandations sur l’ensemble ou sur une partie de ce budget, pour que le Conseil le lui soumette à
-nouveau;
+conformément à l’art. XIV, adopte le budget de l’Agence recommandé par le
+Conseil ou le renvoie au Conseil avec ses recommandations sur l’ensemble
+ou sur une partie de ce budget, pour que le Conseil le lui soumette à nouveau;
 
 6.
 
-Approuve les rapports à adresser aux Nations Unies, comme il est prévu
-dans l’accord qui établit les relations entre l’Agence et les Nations Unies,
-sauf les rapports mentionnés au par. C de l’art. XII, ou les renvoie au
-Conseil avec ses recommandations;
+approuve les rapports à adresser aux Nations Unies, comme il est prévu dans
+l’accord qui établit les relations entre l’Agence et les Nations Unies, sauf les
+rapports mentionnés au par. C de l’art. XII, ou les renvoie au Conseil avec
+ses recommandations;
 
 7.
 
-Approuve tout accord ou tous accords entre l’Agence et les Nations Unies ou
+approuve tout accord ou tous accords entre l’Agence et les Nations Unies ou
 d’autres organisations comme il est prévu à l’art. XVI, ou les renvoie au
 Conseil avec ses recommandations, pour qu’il les lui soumette à nouveau;
 
 8.
 
-Approuve les règles et restrictions dans le cadre desquelles le Conseil peut
+approuve les règles et restrictions dans le cadre desquelles le Conseil peut
 contracter des emprunts, conformément au par. G de l’art. XIV; approuve les
 règles suivant lesquelles l’Agence peut accepter des contributions volontaires; et approuve, conformément au par. F de l’art. XIV, l’usage qui peut être
 fait du fonds général mentionné dans ce paragraphe;
 
 9.
 
-Approuve les amendements au présent statut, conformément au par. C de
+approuve les amendements au présent statut, conformément au par. C de
 l’art. XVIII;
 
-10. Approuve la nomination du Directeur général, conformément au par. A de
+10. approuve la nomination du Directeur général, conformément au par. A de
 l’art. VII.
 
 4
 
-Agence internationale de l’énergie atomatique
+Agence internationale de l’énergie atomatique. Statut
 
 0.732.011
 
 F. La Conférence générale a qualité pour:
 1.
 
-Statuer sur toute question dont le Conseil des gouverneurs l’aura expressément saisie à cette fin;
+statuer sur toute question dont le Conseil des gouverneurs l’aura expressément saisie à cette fin;
 
 2.
 
-Soumettre des sujets à l’examen du Conseil et l’inviter à présenter des rapports sur toute question relative aux fonctions de l’Agence.
+soumettre des sujets à l’examen du Conseil et l’inviter à présenter des rapports sur toute question relative aux fonctions de l’Agence.
 
 Art. VI
 
@@ -291,15 +294,17 @@ suivantes où n’est situé aucun des dix Membres visés ci-dessus:
 2.
 
 La Conférence générale élit au Conseil des gouverneurs:
-a) Vingt membres de l’Agence, en tenant dûment compte d’une représentation équitable, au Conseil dans son ensemble, des Membres des
-régions mentionnées à l’al. A-1 du présent article, de manière que le
-conseil comprenne en tout temps dans cette catégorie cinq représentants
-de la région «Amérique latine», quatre représentants de la région
-«Europe occidentale», trois représentants de la région «Europe orientale», quatre représentants de la région «Afrique», deux représentants de
-la région «Moyen-Orient et Asie du Sud», un représentant de la région
-«Asie du Sud-Est et Pacifique» et un représentant de la région «Extrême-Orient». Aucun membre de cette catégorie ne peut, à l’expiration de
-son mandat, être réélu dans cette catégorie pour un nouveau mandat;
-b) Un autre membre parmi les Membres des régions suivantes:
+a) vingt membres de l’Agence, en tenant dûment compte d’une représentation équitable, au Conseil dans son ensemble, des Membres des régions
+mentionnées à l’al. A-1 du présent article, de manière que le conseil
+comprenne en tout temps dans cette catégorie cinq représentants de la
+région «Amérique latine», quatre représentants de la région «Europe
+occidentale», trois représentants de la région «Europe orientale», quatre
+représentants de la région «Afrique», deux représentants de la région
+«Moyen-Orient et Asie du Sud», un représentant de la région «Asie du
+Sud-Est et Pacifique» et un représentant de la région «Extrême-Orient».
+Aucun membre de cette catégorie ne peut, à l’expiration de son mandat,
+être réélu dans cette catégorie pour un nouveau mandat;
+b) un autre membre parmi les Membres des régions suivantes:
 Moyen-Orient et Asie du Sud
 Asie du Sud-Est et Pacifique
 Extrême-Orient;
@@ -313,9 +318,9 @@ l’Ass. féd. le 13 juin 1986, en vigueur pour la Suisse depuis le 28 déc. 198
 0.732.011
 c)
 
-Energie
+Energie nucléaire
 
-Un autre membre parmi les Membres des régions suivantes:
+un autre membre parmi les Membres des régions suivantes:
 Afrique
 Moyen-Orient et Asie du Sud
 Asie du Sud-Est et Pacifique;
@@ -366,7 +371,7 @@ Nouvelle teneur approuvée par la Conférence générale de l’Agence le 28 sep
 l’Ass. féd. le 5 juin 1973, en vigueur pour la Suisse depuis le 1er juin 1973
 (RO 1973 1194 1193; FF 1972 II 1369).
 
-Agence internationale de l’énergie atomatique
+Agence internationale de l’énergie atomatique. Statut
 
 0.732.011
 
@@ -417,7 +422,7 @@ G. Dans le présent article, le terme «personnel» s’entend également des ga
 0.732.011
 Art. VIII
 
-Energie
+Energie nucléaire
 
 Echange de renseignements
 
@@ -461,7 +466,7 @@ doivent être faites le 1er novembre de chaque année au plus tard.
 
 8
 
-Agence internationale de l’énergie atomatique
+Agence internationale de l’énergie atomatique. Statut
 
 0.732.011
 
@@ -494,24 +499,24 @@ I. L’Agence doit aussitôt que possible établir ou acquérir ce qui lui para�
 en fait de:
 1.
 
-Matériel, équipement et installations pour la réception, l’entreposage et la
+matériel, équipement et installations pour la réception, l’entreposage et la
 distribution de produits;
 
 2.
 
-Moyens de protection;
+moyens de protection;
 
 3.
 
-Mesures sanitaires et mesures de sécurité adéquates;
+mesures sanitaires et mesures de sécurité adéquates;
 
 4.
 
-Laboratoires de contrôle pour l’analyse et la vérification des produits reçus;
+laboratoires de contrôle pour l’analyse et la vérification des produits reçus;
 
 5.
 
-Logements et bâtiments administratifs pour le personnel requis par ce qui
+logements et bâtiments administratifs pour le personnel requis par ce qui
 précède.
 
 J. Les produits fournis en vertu du présent article sont utilisés de la manière fixée
@@ -540,7 +545,7 @@ but et la portée du projet, est soumise à l’examen du Conseil des gouverneur
 
 0.732.011
 
-Energie
+Energie nucléaire
 
 B. L’Agence peut également aider tout membre ou groupe de membres, sur sa
 demande, à conclure des arrangements pour obtenir de sources extérieures les
@@ -559,36 +564,36 @@ membres qui possèdent les titres requis.
 E. Avant d’approuver un projet en vertu du présent article, le Conseil des gouverneurs tient dûment compte:
 1.
 
-De l’utilité du projet, y compris ses possibilités de réalisation du point de
-vue scientifique et technique;
+de l’utilité du projet, y compris ses possibilités de réalisation du point de vue
+scientifique et technique;
 
 2.
 
-De l’existence de plans adéquats, de fonds suffisants et du personnel technique qualifié pour assurer la bonne exécution du projet;
+de l’existence de plans adéquats, de fonds suffisants et du personnel technique qualifié pour assurer la bonne exécution du projet;
 
 3.
 
-De l’existence de règles sanitaires et de règles de sécurité adéquates pour la
+de l’existence de règles sanitaires et de règles de sécurité adéquates pour la
 manutention et l’entreposage des produits et pour le fonctionnement des installations;
 
 4.
 
-De l’impossibilité où se trouve le membre ou groupe de membres qui fait la
+de l’impossibilité où se trouve le membre ou groupe de membres qui fait la
 demande de se procurer les moyens financiers, les produits, les installations,
 l’équipement et les services nécessaires;
 
 5.
 
-De la répartition équitable des produits et autres ressources à la disposition
-de l’Agence;
+de la répartition équitable des produits et autres ressources à la disposition de
+l’Agence;
 
 6.
 
-Des besoins particuliers des régions sous-développées du monde;
+des besoins particuliers des régions sous-développées du monde;
 
 7.
 
-De toutes autres questions pertinentes.
+de toutes autres questions pertinentes.
 
 F. Après avoir approuvé un projet, l’Agence conclut, avec le membre ou groupe de
 membres ayant soumis le projet, un accord qui doit:
@@ -597,49 +602,50 @@ membres ayant soumis le projet, un accord qui doit:
 
 1.
 
-Prévoir l’affectation à ce projet de tous produits fissiles spéciaux et autres
+prévoir l’affectation à ce projet de tous produits fissiles spéciaux et autres
 produits pouvant être nécessaires;
 
 2.
 
-Prévoir le transfert des produits fissiles spéciaux du lieu de leur entreposage,
+prévoir le transfert des produits fissiles spéciaux du lieu de leur entreposage,
 qu’il s’agisse de produits sous la garde de l’Agence ou du membre qui les
 fournit pour les projets de l’Agence, au membre ou groupe de membres qui
 soumet le projet, dans des conditions qui soient propres à assurer la sécurité
 de toute livraison requise et conformes aux normes sanitaires et normes de
 sécurité;
 
-Agence internationale de l’énergie atomatique
+Agence internationale de l’énergie atomatique. Statut
 
 0.732.011
 
 3.
 
-Définir les conditions, notamment les prix, auxquelles tous produits, services, équipement et installations sont fournis par l’Agence elle-même et, si
-ces produits, services, équipement et installations doivent être fournis par un
+définir les conditions, notamment les prix, auxquelles tous produits, services,
+équipement et installations sont fournis par l’Agence elle-même et, si ces
+produits, services, équipement et installations doivent être fournis par un
 membre, énoncer les conditions convenues entre le membre ou groupe de
 membres qui soumet le projet et le membre qui fournit l’aide;
 
 4.
 
-Prévoir l’engagement par le membre ou groupe de membres qui soumet le
+prévoir l’engagement par le membre ou groupe de membres qui soumet le
 projet: a) que l’aide accordée ne sera pas utilisée de manière à servir à des
 fins militaires; b) que le projet sera soumis aux garanties prévues à l’art. XII,
 les garanties pertinentes étant spécifiées dans l’accord;
 
 5.
 
-Prévoir les mesures appropriées en ce qui concerne les droits et intérêts de
+prévoir les mesures appropriées en ce qui concerne les droits et intérêts de
 l’Agence et du membre ou des membres intéressés pour toutes inventions ou
 découvertes, ou tous brevets s’y rapportant, qui découleraient du projet;
 
 6.
 
-Prévoir les mesures appropriées en ce qui concerne le règlement des différends;
+prévoir les mesures appropriées en ce qui concerne le règlement des différends;
 
 7.
 
-Comprendre toutes autres dispositions jugées appropriées.
+comprendre toutes autres dispositions jugées appropriées.
 
 G. Les dispositions du présent article s’appliquent également, le cas échéant, à toute
 demande de produits, de services, d’installations ou d’équipement relative à un
@@ -653,26 +659,27 @@ par les parties intéressées à appliquer des garanties, l’Agence a les respo
 les droits suivants, dans la mesure où ils s’appliquent à ce projet ou à cet arrangement:
 1.
 
-Examiner les plans des installations et de l’équipement spécialisés, y compris les réacteurs nucléaires, et les approuver uniquement pour s’assurer
-qu’ils ne serviront pas à des fins militaires, qu’ils sont conformes aux normes sanitaires et normes de sécurité requises, et qu’ils permettront d’appliquer efficacement les garanties prévues dans le présent article;
+examiner les plans des installations et de l’équipement spécialisés, y compris
+les réacteurs nucléaires, et les approuver uniquement pour s’assurer qu’ils ne
+serviront pas à des fins militaires, qu’ils sont conformes aux normes sanitaires et normes de sécurité requises, et qu’ils permettront d’appliquer efficacement les garanties prévues dans le présent article;
 
 2.
 
-Exiger l’application de toutes mesures sanitaires et mesures de sécurité prescrites par l’Agence;
+exiger l’application de toutes mesures sanitaires et mesures de sécurité prescrites par l’Agence;
 
 3.
 
-Exiger la tenue et la présentation de relevés d’opérations pour faciliter la
+exiger la tenue et la présentation de relevés d’opérations pour faciliter la
 comptabilité des matières brutes et des produits fissiles spéciaux utilisés ou
 produits dans le cadre du projet ou de l’arrangement;
 
 4.
 
-Demander et recevoir des rapports sur l’avancement des travaux;
+demander et recevoir des rapports sur l’avancement des travaux;
 
 5.
 
-Approuver les procédés à employer pour le traitement chimique des matières
+approuver les procédés à employer pour le traitement chimique des matières
 irradiées, uniquement pour s’assurer que ce traitement chimique ne se prêtera pas au détournement de produits pouvant servir à des fins militaires et
 sera conforme aux normes sanitaires et normes de sécurité applicables; exiger que les produits fissiles spéciaux récupérés ou obtenus comme sousproduits soient utilisés à des fins pacifiques, sous la garantie continuelle de
 l’Agence, pour des travaux de recherche ou dans des réacteurs, existants ou
@@ -680,7 +687,7 @@ en construction, qui seront spécifiés par le membre ou les membres intéres11
 
 0.732.011
 
-Energie
+Energie nucléaire
 
 sés; exiger que soit mis en dépôt auprès de l’Agence tout excédent de produits fissiles spéciaux récupérés ou obtenus comme sous-produits en sus des
 quantités nécessaires aux usages indiqués ci-dessus, afin d’éviter le stockage
@@ -690,7 +697,7 @@ aux membres intéressés, sur leur demande, pour être utilisés par eux aux
 conditions spécifiées ci-dessus;
 6.
 
-Envoyer sur le territoire de l’Etat ou des Etats bénéficiaires des inspecteurs
+envoyer sur le territoire de l’Etat ou des Etats bénéficiaires des inspecteurs
 désignés par l’Agence après consultation de l’Etat ou des Etats intéressés,
 qui, à tout moment, auront accès à tout lieu, à toute personne qui, de par sa
 profession, s’occupe de produits, équipement ou installations qui doivent
@@ -705,7 +712,7 @@ l’exercice de leurs fonctions;
 
 7.
 
-En cas de violation et de manquement, si l’Etat ou les Etats bénéficiaires ne
+en cas de violation et de manquement, si l’Etat ou les Etats bénéficiaires ne
 prennent pas, dans un délai raisonnable, les mesures correctives demandées,
 l’Agence a le droit d’interrompre son aide ou d’y mettre fin, et de reprendre
 tous produits et tout équipement fournis par elle ou par un membre en exécution du projet.
@@ -728,7 +735,7 @@ des gouverneurs. Le Conseil enjoint à l’Etat ou aux Etats bénéficiaires de 
 immédiatement à toute violation dont l’existence est constatée. Le Conseil porte
 cette violation à la connaissance de tous les membres et en saisit le Conseil de sécu12
 
-Agence internationale de l’énergie atomatique
+Agence internationale de l’énergie atomatique. Statut
 
 0.732.011
 
@@ -760,16 +767,16 @@ B. Les dépenses de l’Agence sont classées dans les catégories suivantes:
 1.
 
 Dépenses d’administration. Ces dépenses comprennent:
-a. Les dépenses de personnel de l’Agence, à l’exclusion de celles qui se
+a. les dépenses de personnel de l’Agence, à l’exclusion de celles qui se
 rapportent aux agents employés pour s’occuper des produits, des services, de l’équipement et des installations visés à l’al. B-2 ci-dessous; le
 coût des réunions; les dépenses entraînées par la préparation des projets
 de l’Agence et la diffusion d’informations;
-b. Les dépenses entraînées par l’application des garanties prévues à
+b. les dépenses entraînées par l’application des garanties prévues à
 l’art. XII, en ce qui concerne les projets de l’Agence, ou à l’al. A-5 de
 l’art. III, en ce qui concerne les accords bilatéraux ou multilatéraux,
 ainsi que les frais de manutention et d’entreposage des produits fissiles
 spéciaux incombant à l’Agence, autres que les frais d’entreposage et de
-manutention visés au par. E ci-dessous;
+manutention visés au par. E ci-dessous.
 
 2.
 
@@ -785,7 +792,7 @@ l’application de garanties passés entre l’Agence et des parties à des acco
 
 0.732.011
 
-Energie
+Energie nucléaire
 
 D. Le Conseil des gouverneurs répartit entre les membres de l’Agence les dépenses
 visées à l’al. B-1 ci-dessus suivant un barème fixé par la Conférence générale. Pour
@@ -830,7 +837,7 @@ instructions du Conseil des gouverneurs, et ses membres.
 
 14
 
-Agence internationale de l’énergie atomatique
+Agence internationale de l’énergie atomatique. Statut
 
 Art. XVI
 
@@ -846,12 +853,12 @@ B. L’accord ou les accords établissant les relations de l’Agence avec les N
 Unies prévoient que:
 1.
 
-L’Agence soumet aux Nations Unies les rapports visés aux al. B-4 et B-5 de
+l’Agence soumet aux Nations Unies les rapports visés aux al. B-4 et B-5 de
 l’art. III;
 
 2.
 
-L’Agence examine les résolutions la concernant qui sont adoptées par
+l’Agence examine les résolutions la concernant qui sont adoptées par
 l’Assemblée générale ou l’un des Conseils des Nations Unies, et, lorsqu’elle
 y est invitée, soumet à l’organe approprié des Nations Unies des rapports sur
 les mesures prises par elle ou par ses membres, en conformité du présent statut, comme suite à un tel examen.
@@ -892,15 +899,15 @@ RS 0.193.501
 
 0.732.011
 
-Energie
+Energie nucléaire
 
 C. Les amendements prennent effet à l’égard de tous les membres quand ils sont:
 (i)
 
-Approuvés par la Conférence générale à la majorité des deux tiers des membres présents et votants, après examen des observations présentées par le
+approuvés par la Conférence générale à la majorité des deux tiers des membres présents et votants, après examen des observations présentées par le
 Conseil des gouverneurs sur chaque amendement proposé;
 
-(ii) Acceptés par les deux tiers des membres conformément à leurs règles constitutionnelles respectives. L’acceptation se fait par le dépôt d’un instrument
+(ii) acceptés par les deux tiers des membres conformément à leurs règles constitutionnelles respectives. L’acceptation se fait par le dépôt d’un instrument
 d’acceptation auprès du gouvernement dépositaire mentionné au par. C de
 l’art. XXI.
 D. A tout moment après l’expiration d’un délai de cinq ans à compter de la date à
@@ -936,25 +943,25 @@ Aux fins du présent statut:
 
 1.
 
-Par «produit fissile spécial», il faut entendre le plutonium 239, l’uranium
+par «produit fissile spécial», il faut entendre le plutonium 239, l’uranium
 233; l’uranium enrichi en uranium 235 ou 233; tout produit contenant un ou
 plusieurs des isotopes ci-dessus; et tels autres produits fissiles que le Conseil
 des gouverneurs désignera de temps à autre. Toutefois, le terme «produit fissile spécial» ne s’applique pas aux matières brutes.
 
 2.
 
-Par «uranium enrichi en uranium 235 ou 233», il faut entendre l’uranium
+par «uranium enrichi en uranium 235 ou 233», il faut entendre l’uranium
 contenant soit de l’uranium 235, soit de l’uranium 233, soit ces deux isotopes en quantité telle que le rapport entre la somme de ces deux isotopes et
 l’isotope 238 soit supérieur au rapport entre l’isotope 235 et l’isotope 238
 dans l’uranium naturel.
 
-Agence internationale de l’énergie atomatique
+Agence internationale de l’énergie atomatique. Statut
 
 3.
 
 0.732.011
 
-Par «matière brute», il faut entendre l’uranium contenant le mélange
+par «matière brute», il faut entendre l’uranium contenant le mélange
 d’isotopes qui se trouve dans la nature; l’uranium dont la teneur en U 235 est
 inférieure à la normale; le thorium; toutes les matières mentionnées ci-dessus
 sous forme de métal, d’alliage, de composés chimiques ou de concentrés;
@@ -1002,7 +1009,7 @@ RS 0.120
 
 0.732.011
 
-Energie
+Energie nucléaire
 
 B. Les accords conclus entre l’Agence et l’un ou plusieurs de ses membres, les
 accords entre l’Agence et une ou plusieurs autres organisations et les accords
@@ -1023,7 +1030,7 @@ cinquante-six.
 
 18
 
-Agence internationale de l’énergie atomatique
+Agence internationale de l’énergie atomatique. Statut
 
 0.732.011
 Annexe
@@ -1048,37 +1055,37 @@ budget de l’Agence.
 C. La Commission préparatoire:
 1.
 
-Elira son bureau, établira son règlement intérieur, se réunira aussi souvent
+élira son bureau, établira son règlement intérieur, se réunira aussi souvent
 qu’il le faudra, choisira le lieu de ses réunions et créera les comités qu’elle
 jugera nécessaires;
 
 2.
 
-Nommera un secrétaire exécutif et recrutera le personnel nécessaire, dont
-elle fixera les pouvoirs et les fonctions;
+nommera un secrétaire exécutif et recrutera le personnel nécessaire, dont elle
+fixera les pouvoirs et les fonctions;
 
 3.
 
-Prendra toutes dispositions utiles pour la première session de la Conférence
+prendra toutes dispositions utiles pour la première session de la Conférence
 générale et rédigera notamment un ordre du jour provisoire et un projet de
 règlement intérieur, étant entendu que cette session devra se tenir aussitôt
 que possible après l’entrée en vigueur du présent statut;
 
 4.
 
-Désignera les membres du premier Conseil des gouverneurs en application
+désignera les membres du premier Conseil des gouverneurs en application
 des al. A-1 et A-2 et du par. B de l’art. Vl;
 
 5.
 
-Rédigera, pour la première session de la Conférence générale et la première
+rédigera, pour la première session de la Conférence générale et la première
 réunion du Conseil des gouverneurs, des études, rapports et recommandations qui porteront sur celles des questions auxquelles s’intéresse l’Agence
 qui demandent un examen immédiat, notamment:
-a. Le financement de l’Agence;
-b. Les programmes et le budget pour la première année d’activité de
-l’Agence;
-c. Les problèmes techniques relatifs au programme des futures opérations
-de l’Agence;
+a. le financement de l’Agence,
+b. les programmes et le budget pour la première année d’activité de
+l’Agence,
+c. les problèmes techniques relatifs au programme des futures opérations
+de l’Agence,
 
 19
 
@@ -1086,8 +1093,8 @@ de l’Agence;
 d.
 e.
 
-La création d’un secrétariat permanent de l’Agence;
-L’emplacement du siège permanent de l’Agence;
+la création d’un secrétariat permanent de l’Agence,
+l’emplacement du siège permanent de l’Agence;
 
 6.
 
@@ -1104,20 +1111,20 @@ b.
 
 20
 
-Energie
+Energie nucléaire
 
-Entamera des négociations avec les Nations Unies pour préparer,
+entamera des négociations avec les Nations Unies pour préparer,
 conformément à l’art. XVI du présent statut, un projet d’accord à soumettre à la Conférence générale à sa première session et au Conseil des
 gouverneurs à sa première réunion;
-Fera des recommandations à la Conférence générale, à sa première session, et au Conseil des gouverneurs, à sa première réunion, au sujet des
+fera des recommandations à la Conférence générale, à sa première session, et au Conseil des gouverneurs, à sa première réunion, au sujet des
 relations, dont il est question à l’art. XVI du présent statut, entre
 l’Agence et d’autres organisations internationales.
 
 0.732.011
 
-Agence internationale de l’énergie atomatique
+Agence internationale de l’énergie atomatique. Statut
 
-Champ d’application le 30 octobre 20099
+Champ d’application le 12 juin 20149
 Etats parties
 
 Ratification
@@ -1137,6 +1144,7 @@ Arménie
 Australie
 Autriche
 Azerbaïdjan
+Bahamas
 Bahreïn
 Bangladesh
 Bélarus
@@ -1147,9 +1155,11 @@ Bolivie
 Bosnie et Herzégovine
 Botswana
 Brésil
+Brunéi
 Bulgarie
 Burkina Faso
 Burundi
+Cambodge
 Cameroun
 Canada
 Chili
@@ -1159,9 +1169,6 @@ Colombie
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Sud)
-Costa Rica
-Côte d’Ivoire
-Croatie
 
 31 mai
 6 juin
@@ -1175,6 +1182,7 @@ Croatie
 29 juillet
 10 mai
 30 mai
+7 janvier
 23 juin
 27 septembre
 8 avril
@@ -1185,9 +1193,11 @@ Croatie
 18 octobre
 20 mars
 29 juillet
+18 février
 17 août
 14 septembre
 24 juin
+23 novembre
 13 juillet
 29 juillet
 19 septembre
@@ -1197,9 +1207,6 @@ Croatie
 15 juillet
 10 octobre
 8 août
-25 mars
-19 novembre
-12 février
 
 9
 
@@ -1217,6 +1224,7 @@ Entrée en vigueur
 1957
 1957
 2001 A
+2014 A
 2009 A
 1972 A
 1957
@@ -1227,8 +1235,10 @@ Entrée en vigueur
 1995 A
 2002 A
 1957
+2014 A
 1957
 1998 A
+2009 A
 2009 A
 1964 A
 1957
@@ -1239,9 +1249,6 @@ Entrée en vigueur
 2009 A
 1961 A
 1957
-1965
-1963 A
-1993 A
 
 29 juillet
 29 juillet
@@ -1255,6 +1262,7 @@ Entrée en vigueur
 29 juillet
 29 juillet
 30 mai
+7 janvier
 23 juin
 27 septembre
 29 juillet
@@ -1265,9 +1273,11 @@ Entrée en vigueur
 18 octobre
 20 mars
 29 juillet
+18 février
 17 août
 14 septembre
 24 juin
+23 novembre
 13 juillet
 29 juillet
 19 septembre
@@ -1277,9 +1287,6 @@ Entrée en vigueur
 15 juillet
 10 octobre
 8 août
-25 mars
-19 novembre
-12 février
 
 1957
 1957
@@ -1293,6 +1300,7 @@ Entrée en vigueur
 1957
 1957
 2001
+2014
 2009
 1972
 1957
@@ -1303,8 +1311,10 @@ Entrée en vigueur
 1995
 2002
 1957
+2014
 1957
 1998
+2009
 2009
 1964
 1957
@@ -1315,18 +1325,17 @@ Entrée en vigueur
 2009
 1961
 1957
-1965
-1963
-1993
 
+RO 1970 112, 1972 2404, 1977 2138, 1978 36, 1984 268, 1987 1141, 1991 2217,
+2005 1579, 2010 55, 2014 2005.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 21
 
 0.732.011
 
-Energie
+Energie nucléaire
 
 Etats parties
 
@@ -1335,8 +1344,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Costa Rica
+Côte d’Ivoire
+Croatie
 Cuba
 Danemark
+Dominique
 Egypte
 El Salvador
 Emirats arabes unis
@@ -1346,6 +1359,7 @@ Espagne
 Estonie
 Etats-Unis*
 Ethiopie
+Fidji
 Finlande
 France
 Gabon
@@ -1372,15 +1386,15 @@ Kazakhstan
 Kenya
 Kirghizistan
 Koweït
+Laos
 Lesotho
-Lettonie
-Liban
-Libéria
-Libye
-Liechtenstein
 
+25 mars
+19 novembre
+12 février
 1er octobre
 16 juillet
+17 février
 4 septembre
 22 novembre
 15 janvier
@@ -1390,6 +1404,7 @@ Liechtenstein
 31 janvier
 29 juillet
 30 septembre
+2 novembre
 7 janvier
 29 juillet
 21 janvier
@@ -1416,19 +1431,19 @@ Liechtenstein
 12 juillet
 10 septembre
 1er décembre
+4 novembre
 13 juillet
-10 avril
-29 juin
-5 octobre
-9 septembre
-13 décembre
 
 22
 
 Entrée en vigueur
 
+1965
+1963 A
+1993 A
 1957
 1957
+2012 A
 1957
 1957
 1976 A
@@ -1438,6 +1453,7 @@ Entrée en vigueur
 1992 A
 1957
 1957
+2012 A
 1958 A
 1957
 1964 A
@@ -1464,15 +1480,15 @@ Entrée en vigueur
 1965 A
 2003 A
 1964 A
+2011
 2009 A
-1997 A
-1961
-1962
-1963
-1968 A
 
+25 mars
+19 novembre
+12 février
 1er octobre
 29 juillet
+17 février
 4 septembre
 22 novembre
 15 janvier
@@ -1482,6 +1498,7 @@ Entrée en vigueur
 31 janvier
 29 juillet
 30 septembre
+2 novembre
 7 janvier
 29 juillet
 21 janvier
@@ -1508,15 +1525,15 @@ Entrée en vigueur
 12 juillet
 10 septembre
 1er décembre
+4 novembre
 13 juillet
-10 avril
-29 juin
-5 octobre
-9 septembre
-13 décembre
 
+1965
+1963
+1993
 1957
 1957
+2012
 1957
 1957
 1976
@@ -1526,6 +1543,7 @@ Entrée en vigueur
 1992
 1957
 1957
+2012
 1958
 1957
 1964
@@ -1552,16 +1570,12 @@ Entrée en vigueur
 1965
 2003
 1964
+2011
 2009
-1997
-1961
-1962
-1963
-1968
 
 0.732.011
 
-Agence internationale de l’énergie atomatique
+Agence internationale de l’énergie atomatique. Statut
 
 Etats parties
 
@@ -1570,6 +1584,13 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
+Lettonie
+Liban
+Libéria
+Libye
+Liechtenstein
 Lituanie
 Luxembourg
 Macédoine
@@ -1601,19 +1622,20 @@ Ouzbékistan
 Pakistan
 Palaos
 Panama
+Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
-Antilles néerlandaises
 Aruba
-Pérou
-Philippines
-Pologne
-Portugal
-Qatar
-République centrafricaine
-République dominicaine
-République tchèque
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 
+10 avril
+29 juin
+5 octobre
+9 septembre
+13 décembre
 18 novembre
 29 janvier
 24 février
@@ -1645,21 +1667,17 @@ République tchèque
 2 mai
 2 mars
 2 mars
+4 avril
 30 septembre
 30 juillet
 30 juillet
-1er janvier
-30 septembre
-2 septembre
-31 juillet
-12 juillet
-27 février
-5 janvier
-11 juillet
-27 septembre
+30 juillet
 
-Entrée en vigueur
-
+1997 A
+1961
+1962
+1963
+1968 A
 1993 A
 1958
 1994 A
@@ -1691,19 +1709,17 @@ Entrée en vigueur
 1957
 2007 A
 1966
+2012 A
 1957
 1957
 1957
-1986
 1957
-1958
-1957
-1957
-1976 A
-2001 A
-1957
-1993 A
 
+10 avril
+29 juin
+5 octobre
+9 septembre
+13 décembre
 18 novembre
 29 janvier
 24 février
@@ -1735,19 +1751,17 @@ Entrée en vigueur
 29 juillet
 2 mars
 2 mars
+4 avril
 30 septembre
 30 juillet
 30 juillet
-1er janvier
-30 septembre
-2 septembre
-31 juillet
-29 juillet
-27 février
-5 janvier
-29 juillet
-27 septembre
+30 juillet
 
+1997
+1961
+1962
+1963
+1968
 1993
 1958
 1994
@@ -1779,24 +1793,28 @@ Entrée en vigueur
 1957
 2007
 1966
+2012
 1957
 1957
 1957
-1986
 1957
-1958
-1957
-1957
-1976
-2001
-1957
-1993
 
+30 juillet
+30 juillet
+
+1957
+1957
+
+30 juillet
+30 juillet
+
+1957
+1957
 23
 
 0.732.011
 
-Energie
+Energie nucléaire
 
 Etats parties
 
@@ -1805,9 +1823,19 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Pérou
+Philippines
+Pologne
+Portugal
+Qatar
+République centrafricaine
+République dominicaine
+République tchèque
 Roumanie
 Royaume-Uni*
+Rwanda
 Russie
+Saint-Marin
 Saint-Siège
 Sénégal
 Serbie
@@ -1820,11 +1848,14 @@ Soudan
 Sri Lanka
 Suède
 Suisse*
+Swaziland
 Syrie
 Tadjikistan
 Tanzanie
 Tchad
 Thaïlande
+Togo
+Trinité-et-Tobago
 Tunisie
 Turquie
 Ukraine*
@@ -1835,9 +1866,19 @@ Yémen
 Zambie
 Zimbabwe
 
+30 septembre
+2 septembre
+31 juillet
+12 juillet
+27 février
+5 janvier
+11 juillet
+27 septembre
 12 avril
 29 juillet
+4 septembre
 8 avril
+25 novembre
 20 août
 1er novembre
 31 octobre
@@ -1850,11 +1891,14 @@ Zimbabwe
 22 août
 19 juin
 5 avril
+15 février
 6 juin
 10 septembre
 6 janvier
 2 novembre
 15 octobre
+1er novembre
+9 novembre
 14 octobre
 19 juillet
 31 juillet
@@ -1865,15 +1909,23 @@ Zimbabwe
 8 janvier
 1er août
 
-*
-
 24
 
 Entrée en vigueur
 
 1957
+1958
 1957
 1957
+1976 A
+2001 A
+1957
+1993 A
+1957
+1957
+2012 A
+1957
+2013 A
 1957
 1960 A
 2001 A
@@ -1886,11 +1938,14 @@ Entrée en vigueur
 1957
 1957
 1957
+2013 A
 1963
 2001 A
 1976 A
 2005 A
 1957
+2012 A
+2012 A
 1957
 1957
 1957
@@ -1901,9 +1956,19 @@ Entrée en vigueur
 1969 A
 1986
 
+30 septembre
+2 septembre
+31 juillet
+29 juillet
+27 février
+5 janvier
+29 juillet
+27 septembre
 29 juillet
 29 juillet
+4 septembre
 29 juillet
+25 novembre
 20 août
 1er novembre
 31 octobre
@@ -1916,11 +1981,14 @@ Entrée en vigueur
 22 août
 29 juillet
 29 juillet
+15 février
 6 juin
 10 septembre
 6 janvier
 2 novembre
 15 octobre
+1er novembre
+9 novembre
 14 octobre
 29 juillet
 31 juillet
@@ -1932,8 +2000,18 @@ Entrée en vigueur
 1er août
 
 1957
+1958
 1957
 1957
+1976
+2001
+1957
+1993
+1957
+1957
+2012
+1957
+2013
 1957
 1960
 2001
@@ -1946,11 +2024,14 @@ Entrée en vigueur
 1957
 1957
 1957
+2013
 1963
 2001
 1976
 2005
 1957
+2012
+2012
 1957
 1957
 1957
@@ -1961,15 +2042,26 @@ Entrée en vigueur
 1969
 1986
 
-Réserves et déclarations.
-Les réserves et déclarations, à l'exception de celles de la Suisse ne sont pas publiées au
-RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit international
-public (DDIP), Section des traités internationaux, 3003 Berne.
+Agence internationale de l’énergie atomatique. Statut
 
-Agence internationale de l’énergie atomatique
+Etats parties
+
+*
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
 
 0.732.011
+
+Entrée en vigueur
+
+Réserves et déclarations.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
+des Nations Unies: http://untreaty.un.org ou obtenus à la Direction du droit international
+public (DDIP), Section des traités internationaux, 3003 Berne.
 
 Réserves et déclarations
 Suisse10
@@ -1991,4 +2083,4 @@ AF du 18 mars 1957 (RO 1958 525)
 
 26
 
-Energie
+Energie nucléaire
