@@ -4,8 +4,8 @@ sr: "0.191.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/435_431_431"
 title: "Wiener Übereinkommen vom 18. April 1961 über diplomatische Beziehungen"
 lang: "de"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/435_431_431/20130201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1964-435_431_431-20130201-de-pdf-a.pdf"
+version: "2014-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/435_431_431/20140612/de/pdf-a/fedlex-data-admin-ch-eli-cc-1964-435_431_431-20140612-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 21. Juni 19632
 Schweizerische Ratifikationsurkunde hinterlegt am 30. Oktober 1963
 In Kraft getreten für die Schweiz am 24. April 1964
 
-(Stand am 1. Februar 2013)
+(Stand am 12. Juni 2014)
 
 Die Vertragsstaaten dieses Übereinkommens,
 eingedenk dessen, dass die Völker aller Staaten von alters her die besondere Stellung
@@ -62,7 +62,7 @@ SR 0.120
 
 0.191.01
 
-Diplomatische Beziehungen
+Diplomatische und konsularische Beziehungen. Sondermissionen
 
 c.
 
@@ -131,7 +131,7 @@ zu fördern und ihre wirtschaftlichen, kulturellen und wissenschaftlichen Bezieh
 
 2
 
-Wiener Übereinkommen
+Diplomatische Beziehungen. Wiener Übereink.
 
 0.191.01
 
@@ -169,7 +169,7 @@ sind.
 
 0.191.01
 
-Diplomatische Beziehungen
+Diplomatische und konsularische Beziehungen. Sondermissionen
 
 Art. 9
 1. Der Empfangsstaat kann dem Entsendestaat jederzeit ohne Angabe von Gründen
@@ -216,7 +216,7 @@ normal hält.
 
 4
 
-Wiener Übereinkommen
+Diplomatische Beziehungen. Wiener Übereink.
 
 0.191.01
 
@@ -259,7 +259,7 @@ Vorrangs des Vertreters des Heiligen Stuhls angenommen hat oder künftig annimmt
 
 0.191.01
 
-Diplomatische Beziehungen
+Diplomatische und konsularische Beziehungen. Sondermissionen
 
 Art. 17
 Die Rangfolge der Mitglieder des diplomatischen Personals der Mission wird vom
@@ -292,7 +292,7 @@ dürfen sie nur mit Zustimmung des Missionschefs betreten.
 
 6
 
-Wiener Übereinkommen
+Diplomatische Beziehungen. Wiener Übereink.
 
 0.191.01
 
@@ -332,7 +332,7 @@ Mission jedoch nur mit Zustimmung des Empfangsstaats gestattet.
 
 0.191.01
 
-Diplomatische Beziehungen
+Diplomatische und konsularische Beziehungen. Sondermissionen
 
 2. Die amtliche Korrespondenz der Mission ist unverletzlich. Als «amtliche Korrespondenz» gilt die gesamte Korrespondenz, welche die Mission und ihre Aufgaben
 betrifft.
@@ -367,7 +367,7 @@ sein Vermögen ist ebenfalls unverletzlich.
 
 8
 
-Wiener Übereinkommen
+Diplomatische Beziehungen. Wiener Übereink.
 
 0.191.01
 
@@ -414,7 +414,7 @@ ausschliesslich bei einem diplomatischen Vertreter beschäftigt sind, sofern sie
 
 0.191.01
 
-Diplomatische Beziehungen
+Diplomatische und konsularische Beziehungen. Sondermissionen
 
 a.
 
@@ -473,7 +473,7 @@ Auflagen wie zum Beispiel Beschlagnahmen, Kontributionen und Einquartierungen.
 
 10
 
-Wiener Übereinkommen
+Diplomatische Beziehungen. Wiener Übereink.
 
 0.191.01
 
@@ -519,7 +519,7 @@ Wahrnehmung ihrer Aufgaben nicht ungebührlich behindert.
 
 0.191.01
 
-Diplomatische Beziehungen
+Diplomatische und konsularische Beziehungen. Sondermissionen
 
 Art. 38
 1. Soweit der Empfangsstaat nicht zusätzliche Vorrechte und Immunitäten gewährt,
@@ -556,7 +556,7 @@ Posten oder in seinen Heimatstaat zurückzukehren, durch das Hoheitsgebiet eines
 dritten Staates, oder befindet er sich im Hoheitsgebiet dieses Staates, der erforderlichenfalls seinen Pass mit einem Sichtvermerk versehen hat, so gewährt ihm dieser
 12
 
-Wiener Übereinkommen
+Diplomatische Beziehungen. Wiener Übereink.
 
 0.191.01
 
@@ -592,7 +592,7 @@ Die dienstliche Tätigkeit eines diplomatischen Vertreters wird unter anderem da
 
 0.191.01
 
-Diplomatische Beziehungen
+Diplomatische und konsularische Beziehungen. Sondermissionen
 
 a.
 
@@ -651,7 +651,7 @@ b.
 wenn Staaten auf Grund von Gewohnheit oder Vereinbarung einander eine
 günstigere Behandlung gewähren als es nach diesem Übereinkommen erforderlich ist.
 
-Wiener Übereinkommen
+Diplomatische Beziehungen. Wiener Übereink.
 
 0.191.01
 
@@ -692,7 +692,7 @@ SR 0.193.501
 
 0.191.01
 
-Diplomatische Beziehungen
+Diplomatische und konsularische Beziehungen. Sondermissionen
 
 Art. 53
 Die Urschrift dieses Übereinkommens, dessen chinesischer, englischer, französischer, russischer und spanischer Wortlaut gleichermassen verbindlich ist, wird beim
@@ -708,9 +708,9 @@ Geschehen zu Wien am achtzehnten April neunzehnhunderteinundsechzig.
 
 0.191.01
 
-Wiener Übereinkommen
+Diplomatische Beziehungen. Wiener Übereink.
 
-Geltungsbereich am 1. Februar 20135
+Geltungsbereich am 12. Juni 20145
 Vertragsstaaten
 
 Ratifikation
@@ -744,6 +744,7 @@ Bolivien
 Bosnien und Herzegowina
 Botsuana*
 Brasilien
+Brunei
 Bulgarien* **
 Burkina Faso
 Burundi
@@ -752,9 +753,6 @@ China*
 Chinesisches Taipei (Taiwan)
 Costa Rica
 Côte d’Ivoire
-Dänemark**
-Deutschland* **
-Dominica
 
 6. Oktober
 1965 B
@@ -801,6 +799,8 @@ Dominica
 1969 B
 25. März
 1965
+24. Mai
+2013 B
 17. Januar
 1968
 4. Mai
@@ -814,10 +814,6 @@ Dominica
 9. November 1964
 1. Oktober
 1962 B
-2. Oktober
-1968
-11. November 1964
-24. November 1987 N
 
 5. November 1965
 9. Juli
@@ -862,6 +858,8 @@ Dominica
 1969
 24. April
 1965
+23. Juni
+2013
 16. Februar
 1968
 3. Juni
@@ -876,22 +874,20 @@ Dominica
 9. Dezember 1964
 24. April
 1964
-1. November 1968
-11. Dezember 1964
-3. November 1978
 
 5
 
 AS 1974 1162, 1976 1462, 1977 1408, 1979 557, 1980 327, 1981 2059, 1982 2075,
 1984 412 1535, 1985 1258, 1987 416, 1988 1606, 1991 896, 1993 2346, 2003 2414,
-2006 4427, 2009 3183 und 2013 473. Eine aktualisierte Fassung des Geltungsbereiches
-findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+2006 4427, 2009 3183, 2013 473 und 2014 1895.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 17
 
 0.191.01
 
-Diplomatische Beziehungen
+Diplomatische und konsularische Beziehungen. Sondermissionen
 
 Vertragsstaaten
 
@@ -901,6 +897,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Dänemark**
+Deutschland* **
+Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador
@@ -911,6 +910,7 @@ Fidschi
 Finnland
 Frankreich* **
 Gabun
+Gambia
 Georgien
 Ghana
 Grenada
@@ -928,7 +928,7 @@ Irak*
 Iran
 Irland**
 Island
-Israel
+Israel*
 Italien
 Jamaika
 Japan* **
@@ -936,16 +936,16 @@ Jemen
 Jordanien
 Kambodscha*
 Kamerun
-Kanada**
+Kanada* **
 Kap Verde
 Kasachstan
 Katar*
 Kenia
-Kirgisistan
-Kiribati
-Kolumbien
-Komoren
 
+2. Oktober
+1968
+11. November 1964
+24. November 1987 N
 14. Januar
 1964
 2. November 1978 B
@@ -961,6 +961,8 @@ Komoren
 31. Dezember 1970
 2. April
 1964 B
+28. März
+2013 B
 12. Juli
 1993 B
 28. Juni
@@ -985,7 +987,8 @@ Komoren
 1965 B
 4. Juni
 1982 B
-15. Oktober 1963
+15. Oktober
+1963
 3. Februar
 1965
 10. Mai
@@ -1017,38 +1020,33 @@ Komoren
 1986 B
 1. Juli
 1965 B
-7. Oktober
-1994 B
-2. April
-1982 N
-5. April
-1973
-27. September 2004 B
 
+1. November 1968
+11. Dezember 1964
+3. November 1978
 24. April
 1964
 2. Dezember 1978
-21. Oktober
-1964
+21. Oktober 1964
 8. Januar
 1966
 13. Februar
 1997
 20. November 1991
-10. Oktober
-1970
+10. Oktober 1970
 8. Januar
 1970
 30. Januar
 1971
 2. Mai
 1964
+27. April
+2013
 11. August
 1993
 24. April
 1964
-2. Oktober
-1992
+2. Oktober 1992
 15. August
 1970
 24. April
@@ -1098,19 +1096,12 @@ Komoren
 1986
 31. Juli
 1965
-6. November 1994
-12. Juli
-1979
-5. Mai
-1973
-27. Oktober
-2004
 
 18
 
 0.191.01
 
-Wiener Übereinkommen
+Diplomatische Beziehungen. Wiener Übereink.
 
 Vertragsstaaten
 
@@ -1120,6 +1111,10 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kirgisistan
+Kiribati
+Kolumbien
+Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)
@@ -1160,10 +1155,14 @@ Nauru
 Nepal*
 Neuseeland**
 Nicaragua
-Niederlande* **
-Aruba
-Curaçao
 
+7. Oktober
+1994 B
+2. April
+1982 N
+5. April
+1973
+27. September 2004 B
 11. März
 1963 B
 19. Juli
@@ -1235,10 +1234,13 @@ Curaçao
 23. September 1970
 31. Oktober
 1975 B
-7. September 1984 B
-7. September 1984 B
-7. September 1984 B
 
+6. November 1994
+12. Juli
+1979
+5. Mai
+1973
+27. Oktober 2004
 24. April
 1964
 18. August
@@ -1246,8 +1248,7 @@ Curaçao
 28. November 1980
 27. Januar
 1971
-8. Oktober
-1991
+8. Oktober 1991
 24. April
 1964
 22. August
@@ -1276,8 +1277,7 @@ Curaçao
 1. November 2007
 27. April
 1968
-1. Oktober
-1964
+1. Oktober 1964
 19. Juli
 1968
 8. September 1991
@@ -1300,28 +1300,29 @@ Curaçao
 18. Dezember 1981
 6. April
 1980
-14. Oktober
-1992
+14. Oktober 1992
 31. Januar
 1978
-28. Oktober
-1965
-23. Oktober
-1970
+28. Oktober 1965
+23. Oktober 1970
 30. November 1975
-7. Oktober
-1984
-7. Oktober
-1984
-7. Oktober
-1984
-
 19
 
 0.191.01
 
+Diplomatische und konsularische Beziehungen. Sondermissionen
+
 Vertragsstaaten
 
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Niederlande* **
+Aruba
+Curaçao
 Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
 Sint Maarten
@@ -1331,6 +1332,7 @@ Norwegen
 Oman
 Österreich
 Pakistan
+Palästina
 Panama
 Papua-Neuguinea
 Paraguay
@@ -1362,19 +1364,14 @@ Sri Lanka
 St. Kitts und Nevis
 St. Lucia
 St. Vincent und die Grenadinen
-Südafrika
-Sudan*
-Suriname
 
-20
+7. September 1984 B
+7. September 1984 B
+7. September 1984 B
 
-Diplomatische Beziehungen
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Inkrafttreten
+7. Oktober
+7. Oktober
+7. Oktober
 
 7. September 1984 B
 7. September 1984 B
@@ -1389,6 +1386,8 @@ Inkrafttreten
 1966
 29. März
 1962
+2. April
+2014 B
 4. Dezember 1963
 4. Dezember 1975 N
 23. Dezember 1969 B
@@ -1413,7 +1412,8 @@ Inkrafttreten
 1981 B
 21. März
 1967
-30. Oktober 1963
+30. Oktober
+1963
 12. Oktober
 1972
 12. März
@@ -1441,12 +1441,6 @@ Inkrafttreten
 1986 N
 27. April
 1999 N
-21. August
-1989
-13. April
-1981 B
-28. Oktober
-1992 B
 
 7. Oktober
 1984
@@ -1463,6 +1457,8 @@ Inkrafttreten
 1966
 24. April
 1964
+2. Mai
+2014
 24. April
 1964
 16. September 1975
@@ -1473,18 +1469,15 @@ Inkrafttreten
 15. Dezember 1965
 19. Mai
 1965
-11. Oktober
-1968
+11. Oktober 1968
 15. Mai
 1964
 15. Dezember 1968
 24. April
 1964
-24. Oktober
-1964
+24. Oktober 1964
 25. November 1987
-8. Oktober
-1965
+8. Oktober 1965
 2. Juni
 1983
 12. März
@@ -1517,16 +1510,17 @@ Inkrafttreten
 2010
 22. Februar
 1978
-27. Oktober
-1979
-20. September 1989
-13. Mai
-1981
-27. November 1992
+27. Oktober 1979
+
+20
+
+1984
+1984
+1984
 
 0.191.01
 
-Wiener Übereinkommen
+Diplomatische Beziehungen. Wiener Übereink.
 
 Vertragsstaaten
 
@@ -1536,6 +1530,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Südafrika
+Sudan*
+Suriname
 Swasiland
 Syrien*
 Tadschikistan
@@ -1559,11 +1556,17 @@ Usbekistan
 Venezuela*
 Vereinigte Arabische Emirate
 Vereinigtes Königreich**
-Vereinigte Staaten**
+Vereinigte Staaten* **
 Vietnam*
 Zentralafrikanische Republik
 Zypern
 
+21. August
+1989
+13. April
+1981 B
+28. Oktober
+1992 B
 25. April
 1969 B
 4. August
@@ -1610,6 +1613,10 @@ Zypern
 1973
 10. September 1968 B
 
+20. September 1989
+13. Mai
+1981
+27. November 1992
 25. Mai
 1969
 3. September 1978
@@ -1632,16 +1639,13 @@ Zypern
 1968
 5. April
 1985
-25. Oktober
-1996
-23. Oktober
-1978
+25. Oktober 1996
+23. Oktober 1978
 15. Mai
 1965
 12. Juli
 1964
-24. Oktober
-1965
+24. Oktober 1965
 9. April
 1970
 1. April
@@ -1650,14 +1654,12 @@ Zypern
 1965
 26. März
 1977
-1. Oktober
-1964
+1. Oktober 1964
 13. Dezember 1972
 25. September 1980
 18. April
 1973
-10. Oktober
-1968
+10. Oktober 1968
 
 *
 **
@@ -1675,4 +1677,4 @@ Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 22
 
-Diplomatische Beziehungen
+Diplomatische und konsularische Beziehungen. Sondermissionen
