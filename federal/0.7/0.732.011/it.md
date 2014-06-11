@@ -4,8 +4,8 @@ sr: "0.732.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/505_527_527"
 title: "Statuto dell'Agenzia internazionale dell'energia nucleare, del 26 ottobre 1956 (con All.)"
 lang: "it"
-version: "2009-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/505_527_527/20091030/it/pdf-a/fedlex-data-admin-ch-eli-cc-1958-505_527_527-20091030-it-pdf-a.pdf"
+version: "2014-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/505_527_527/20140612/it/pdf-a/fedlex-data-admin-ch-eli-cc-1958-505_527_527-20140612-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 18 marzo 19572
 Istrumento di ratificazione depositato per la Svizzera il 5 aprile 1957
 Entrato in vigore per la Svizzera il 29 luglio 1957
 
-(Stato 30 ottobre 2009)
+(Stato 12 giugno 2014)
 
 Art. I
 
@@ -73,7 +73,7 @@ RU 1958 525
 
 0.732.011
 
-Energia
+Energia nucleare
 
 4.
 
@@ -138,7 +138,7 @@ particolare quelli previsti nella lettera C dell’articolo XII;
 presenta al Consiglio economico e sociale, e agli altri organi delle Nazioni
 Unite, rapporti sui problemi di loro competenza.
 
-Agenzia internazionale dell'energia nucleare. Statuto
+Agenzia internazionale dell’energia nucleare. Statuto
 
 0.732.011
 
@@ -193,7 +193,7 @@ Ora: Consiglio dei governatori.
 
 0.732.011
 
-Energia
+Energia nucleare
 
 due terzi dei membri presenti e votanti. Le deliberazioni sulle altre faccende, compresa la determinazione di nuove faccende o categorie di faccende per le quali sia
 richiesta una maggioranza di due terzi è presa a maggioranza dei membri presenti e
@@ -269,7 +269,7 @@ Ora: Consiglio dei governatori.
 Ora: Consiglio dei governatori.
 Ora: Consiglio dei governatori.
 
-Agenzia internazionale dell'energia nucleare. Statuto
+Agenzia internazionale dell’energia nucleare. Statuto
 
 2.
 
@@ -319,18 +319,18 @@ Estremo Oriente;
 
 Ora: Consiglio dei governatori.
 Nuovo testo approvato dalla Conferenza generale dell’Agenzia il 28 set. 1970 e dall’Ass.
-fed. il 5 giu. 1973, in vigore per la Svizzera dal 1° giu. 1973
-(RU 1973 1194 1193; FF 1972 II 1137).
+fed. il 5 giu. 1973, in vigore per la Svizzera dal 1° giu. 1973 (RU 1973 1194 1193; FF
+1972 II 1137).
 Nuovo testo approvato dalla Conferenza generale dell’Agenzia il 27 set. 1984 e dall’Ass.
-fed. il 19 giu. 1986, in vigore per la Svizzera dal 28 dic. 1989
-(RU 1990 566 565; FF 1985 II 145).
+fed. il 19 giu. 1986, in vigore per la Svizzera dal 28 dic. 1989 (RU 1990 566 565; FF
+1985 II 145).
 
 5
 
 0.732.011
 c)
 
-Energia
+Energia nucleare
 
 un altro membro fra i Membri delle regioni seguenti:
 Africa
@@ -375,20 +375,20 @@ Le adunanze sono fatte nella sede dell’Agenzia, eccetto che il Consiglio non d
 6
 
 Nuovo testo approvato dalla Conferenza generale dell’Agenzia il 28 set. 1970 e dall’Ass.
-fed. il 5 giu. 1973, in vigore per la Svizzera dal 1° giu. 1973
-(RU 1973 1194 1193; FF 1972 II 1137).
+fed. il 5 giu. 1973, in vigore per la Svizzera dal 1° giu. 1973 (RU 1973 1194 1193; FF
+1972 II 1137).
 Nuovo testo approvato dalla Conferenza generale dell’Agenzia il 28 set. 1970 e dall’Ass.
-fed. il 5 giu. 1973, in vigore per la Svizzera dal 1° giu. 1973
-(RU 1973 1194 1193; FF 1972 II 1137).
+fed. il 5 giu. 1973, in vigore per la Svizzera dal 1° giu. 1973 (RU 1973 1194 1193; FF
+1972 II 1137).
 Nuovo testo approvato dalla Conferenza generale dell’Agenzia il 28 set. 1970 e dall’Ass.
-fed. il 5 giu. 1973, in vigore per la Svizzera dal 1° giu. 1973
-(RU 1973 1194 1193; FF 1972 II 1137).
+fed. il 5 giu. 1973, in vigore per la Svizzera dal 1° giu. 1973 (RU 1973 1194 1193; FF
+1972 II 1137).
 Ora: Consiglio dei governatori.
 Ora: Consiglio dei governatori.
 Ora: Consiglio dei governatori.
 Ora: Consiglio dei governatori.
 
-Agenzia internazionale dell'energia nucleare. Statuto
+Agenzia internazionale dell’energia nucleare. Statuto
 
 0.732.011
 
@@ -445,7 +445,7 @@ Ora: Consiglio dei governatori.
 
 0.732.011
 
-Energia
+Energia nucleare
 
 F. Nell’adempimento dei loro doveri, il direttore generale e il personale non
 domandano né accettano istruzioni fuori dell’Agenzia. Essi si astengono da ogni atto
@@ -494,7 +494,7 @@ quelli che il membro ha messo a disposizione della medesima, come anche a fornir
 Ora: Consiglio dei governatori.
 Ora: Consiglio dei governatori.
 
-Agenzia internazionale dell'energia nucleare. Statuto
+Agenzia internazionale dell’energia nucleare. Statuto
 
 0.732.011
 
@@ -562,7 +562,7 @@ Ora: Consiglio dei governatori.
 0.732.011
 Art. X
 
-Energia
+Energia nucleare
 
 Servizi, attrezzature, impianti
 
@@ -625,7 +625,7 @@ dell’Agenzia;
 Ora: Consiglio dei governatori.
 Ora: Consiglio dei governatori.
 
-Agenzia internazionale dell'energia nucleare. Statuto
+Agenzia internazionale dell’energia nucleare. Statuto
 
 6.
 
@@ -709,7 +709,7 @@ chiedere e ricevere rapporti sull’avanzamento dei lavori;
 
 0.732.011
 
-Energia
+Energia nucleare
 
 5.
 
@@ -764,7 +764,7 @@ previste nel numero 2, lettera A, del presente articolo, e tutte le altre condiz
 prescritte nell’accordo conchiuso tra l’Agenzia e lo Stato o gli Stati interessati. Di
 12
 
-Agenzia internazionale dell'energia nucleare. Statuto
+Agenzia internazionale dell’energia nucleare. Statuto
 
 0.732.011
 
@@ -824,7 +824,7 @@ Ora: Consiglio dei governatori.
 0.732.011
 2.
 
-Energia
+Energia nucleare
 
 le spese per i materiali, gli impianti, gli arredamenti e le attrezzature, acquistati o stabiliti dall’Agenzia nell’esercizio dei suoi compiti come anche il
 costo dei materiali, dei servizi, delle attrezzature e degli impianti da essa
@@ -876,7 +876,7 @@ Ora: Consiglio dei governatori.
 Ora: Consiglio dei governatori.
 Ora: Consiglio dei governatori.
 
-Agenzia internazionale dell'energia nucleare. Statuto
+Agenzia internazionale dell’energia nucleare. Statuto
 
 Art. XV
 
@@ -944,7 +944,7 @@ Ora: Consiglio dei governatori.
 0.732.011
 Art. XVIII
 
-Energia
+Energia nucleare
 
 Emendamenti e disdette
 
@@ -995,7 +995,7 @@ dell’esercizio dei privilegi e dei diritti di membro, mediante una risoluzione
 Ora: Consiglio dei governatori.
 Ora: Consiglio dei governatori.
 
-Agenzia internazionale dell'energia nucleare. Statuto
+Agenzia internazionale dell’energia nucleare. Statuto
 
 0.732.011
 
@@ -1060,7 +1060,7 @@ Ora: Consiglio dei governatori.
 
 0.732.011
 
-Energia
+Energia nucleare
 
 d’accettazione depositati successivamente avranno effetto come prima saranno stati
 comunicati.
@@ -1100,7 +1100,7 @@ Fatto, nella Sede dell’Organizzazione delle Nazioni Unite, il ventisei ottobre
 
 RS 0.120
 
-Agenzia internazionale dell'energia nucleare. Statuto
+Agenzia internazionale dell’energia nucleare. Statuto
 
 0.732.011
 Allegato I
@@ -1163,7 +1163,7 @@ Ora: Consiglio dei governatori.
 
 0.732.011
 
-Energia
+Energia nucleare
 
 a.
 b.
@@ -1211,9 +1211,9 @@ Ora: Consiglio dei governatori.
 
 0.732.011
 
-Agenzia internazionale dell'energia nucleare. Statuto
+Agenzia internazionale dell’energia nucleare. Statuto
 
-Campo di applicazione il 30 ottobre 200964
+Campo d’applicazione il 12 giugno 201464
 Stati partecipanti
 
 Ratifica
@@ -1231,6 +1231,7 @@ Armenia
 Australia
 Austria
 Azerbaigian
+Bahama
 Bahrein
 Bangladesh
 Belarus
@@ -1241,9 +1242,11 @@ Bolivia
 Bosnia e Erzegovina
 Botswana
 Brasile
+Brunei
 Bulgaria
 Burkina Faso
 Burundi
+Cambogia
 Camerun
 Canada
 Ceca, Repubblica
@@ -1253,13 +1256,6 @@ Cina
 Cipro
 Colombia
 Congo (Brazzaville)
-Congo (Kinshasa)
-Corea (Sud)
-Costa Rica
-Côte d'Ivoire
-Croazia
-Cuba
-Danimarca
 
 31 maggio
 23 agosto
@@ -1271,6 +1267,7 @@ Danimarca
 29 luglio
 10 maggio
 30 maggio
+7 gennaio
 23 giugno
 27 settembre
 8 aprile
@@ -1281,9 +1278,11 @@ Danimarca
 18 ottobre
 20 marzo
 29 luglio
+18 febbraio
 17 agosto
 14 settembre
 24 giugno
+23 novembre
 13 luglio
 29 luglio
 27 settembre
@@ -1293,13 +1292,6 @@ Danimarca
 7 giugno
 30 settembre
 15 luglio
-10 ottobre
-8 agosto
-25 marzo
-19 novembre
-12 febbraio
-1° ottobre
-16 luglio
 
 64
 
@@ -1315,6 +1307,7 @@ Entrata in vigore
 1957
 1957
 2001 A
+2014 A
 2009 A
 1972 A
 1957
@@ -1325,8 +1318,10 @@ Entrata in vigore
 1995 A
 2002 A
 1957
+2014 A
 1957
 1998 A
+2009 A
 2009 A
 1964 A
 1957
@@ -1337,13 +1332,6 @@ Entrata in vigore
 1965 A
 1960
 2009 A
-1961 A
-1957
-1965
-1963 A
-1993 A
-1957
-1957
 
 29 luglio
 23 agosto
@@ -1355,6 +1343,7 @@ Entrata in vigore
 29 luglio
 29 luglio
 30 maggio
+7 gennaio
 23 giugno
 27 settembre
 29 luglio
@@ -1365,9 +1354,11 @@ Entrata in vigore
 18 ottobre
 20 marzo
 29 luglio
+18 febbraio
 17 agosto
 14 settembre
 24 giugno
+23 novembre
 13 luglio
 29 luglio
 27 settembre
@@ -1377,13 +1368,6 @@ Entrata in vigore
 7 giugno
 30 settembre
 15 luglio
-10 ottobre
-8 agosto
-25 marzo
-19 novembre
-12 febbraio
-1° ottobre
-29 luglio
 
 1957
 1957
@@ -1395,6 +1379,7 @@ Entrata in vigore
 1957
 1957
 2001
+2014
 2009
 1972
 1957
@@ -1405,7 +1390,9 @@ Entrata in vigore
 1995
 2002
 1957
+2014
 1957
+2009
 2009
 1964
 1957
@@ -1416,22 +1403,17 @@ Entrata in vigore
 1965
 1960
 2009
-1961
-1957
-1965
-1963
-1993
-1957
-1957
 
+RU 1970 112, 1972 2178, 1977 2138, 1978 36, 1984 268, 1987 1141, 1991 2217, 2005
+1579, 2010 55 e 2014 2005.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 21
 
 0.732.011
 
-Energia
+Energia nucleare
 
 Stati partecipanti
 
@@ -1440,6 +1422,14 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Congo (Kinshasa)
+Corea (Sud)
+Costa Rica
+Côte d'Ivoire
+Croazia
+Cuba
+Danimarca
+Dominica
 Dominicana, Repubblica
 Ecuador
 Egitto
@@ -1448,6 +1438,7 @@ Emirati Arabi Uniti
 Eritrea
 Estonia
 Etiopia
+Figi
 Filippine
 Finlandia
 Francia
@@ -1473,18 +1464,15 @@ Israele
 Italia
 Kazakstan
 Kenya
-Kirghizistan
-Kuwait
-Lesotho
-Lettonia
-Libano
-Liberia
-Libia
-Liechtenstein
-Lituania
-Lussemburgo
-Macedonia
 
+10 ottobre
+8 agosto
+25 marzo
+19 novembre
+12 febbraio
+1° ottobre
+16 luglio
+17 febbraio
 11 luglio
 3 marzo
 4 settembre
@@ -1493,6 +1481,7 @@ Macedonia
 20 dicembre
 31 gennaio
 30 settembre
+2 novembre
 2 settembre
 7 gennaio
 29 luglio
@@ -1518,22 +1507,19 @@ Macedonia
 30 settembre
 14 febbraio
 12 luglio
-10 settembre
-1° dicembre
-13 luglio
-10 aprile
-29 giugno
-5 ottobre
-9 settembre
-13 dicembre
-18 novembre
-29 gennaio
-24 febbraio
 
 22
 
 Entrata in vigore
 
+1961 A
+1957
+1965
+1963 A
+1993 A
+1957
+1957
+2012 A
 1957
 1958
 1957
@@ -1542,6 +1528,7 @@ Entrata in vigore
 2002 A
 1992 A
 1957
+2012 A
 1958
 1958 A
 1957
@@ -1567,18 +1554,15 @@ Entrata in vigore
 1957
 1994 A
 1965 A
-2003 A
-1964 A
-2009 A
-1997 A
-1961
-1962
-1963
-1968 A
-1993 A
-1958
-1994 A
 
+10 ottobre
+8 agosto
+25 marzo
+19 novembre
+12 febbraio
+1° ottobre
+29 luglio
+17 febbraio
 29 luglio
 3 marzo
 4 settembre
@@ -1587,6 +1571,7 @@ Entrata in vigore
 20 dicembre
 31 gennaio
 30 settembre
+2 novembre
 2 settembre
 7 gennaio
 29 luglio
@@ -1612,18 +1597,15 @@ Entrata in vigore
 30 settembre
 14 febbraio
 12 luglio
-10 settembre
-1° dicembre
-13 luglio
-10 aprile
-29 giugno
-5 ottobre
-9 settembre
-13 dicembre
-18 novembre
-29 gennaio
-24 febbraio
 
+1961
+1957
+1965
+1963
+1993
+1957
+1957
+2012
 1957
 1958
 1957
@@ -1632,6 +1614,7 @@ Entrata in vigore
 2002
 1992
 1957
+2012
 1958
 1958
 1957
@@ -1657,21 +1640,10 @@ Entrata in vigore
 1957
 1994
 1965
-2003
-1964
-2009
-1997
-1961
-1962
-1963
-1968
-1993
-1958
-1994
-
-Agenzia internazionale dell'energia nucleare. Statuto
 
 0.732.011
+
+Agenzia internazionale dell’energia nucleare. Statuto
 
 Stati partecipanti
 
@@ -1682,6 +1654,18 @@ successione (S)
 
 Entrata in vigore
 
+Kirghizistan
+Kuwait
+Laos
+Lesotho
+Lettonia
+Libano
+Liberia
+Libia
+Liechtenstein
+Lituania
+Lussemburgo
+Macedonia
 Madagascar
 Malawi
 Malaysia
@@ -1706,8 +1690,200 @@ Norvegia
 Nuova Zelanda
 Oman
 Paesi Bassi
-Antille olandesi
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
+Papua Nuova Guinea
+
+10 settembre
+1° dicembre
+4 novembre
+13 luglio
+10 aprile
+29 giugno
+5 ottobre
+9 settembre
+13 dicembre
+18 novembre
+29 gennaio
+24 febbraio
+22 marzo
+2 ottobre
+15 gennaio
+10 agosto
+29 settembre
+17 settembre
+23 novembre
+31 dicembre
+7 aprile
+24 settembre
+19 settembre
+20 settembre
+30 ottobre
+18 settembre
+18 ottobre
+17 febbraio
+8 luglio
+25 marzo
+27 marzo
+25 marzo
+10 giugno
+13 settembre
+5 febbraio
+30 luglio
+30 luglio
+30 luglio
+
+2003 A
+1964 A
+2011
+2009 A
+1997 A
+1961
+1962
+1963
+1968 A
+1993 A
+1958
+1994 A
+1965 A
+2006 A
+1969 A
+1961 A
+1997 A
+1957
+2003 A
+1974 A
+1958
+1997 A
+1957
+1973 A
+2006 A
+2006 A
+1957
+1983 A
+2008 A
+1977 A
+1969 A
+1964 A
+1957
+1957
+2009 A
+1957
+1957
+1957
+
+10 settembre
+1° dicembre
+4 novembre
+13 luglio
+10 aprile
+29 giugno
+5 ottobre
+9 settembre
+13 dicembre
+18 novembre
+29 gennaio
+24 febbraio
+22 marzo
+2 ottobre
+15 gennaio
+10 agosto
+29 settembre
+17 settembre
+23 novembre
+31 dicembre
+7 aprile
+24 settembre
+19 settembre
+20 settembre
+30 ottobre
+18 settembre
+18 ottobre
+17 febbraio
+8 luglio
+25 marzo
+27 marzo
+25 marzo
+29 luglio
+13 settembre
+5 febbraio
+30 luglio
+30 luglio
+30 luglio
+
+2003
+1964
+2011
+2009
+1997
+1961
+1962
+1963
+1968
+1993
+1958
+1994
+1965
+2006
+1969
+1961
+1997
+1957
+2003
+1974
+1958
+1997
+1957
+1973
+2006
+2006
+1957
+1983
+2008
+1977
+1969
+1964
+1957
+1957
+2009
+1957
+1957
+1957
+
+30 luglio
+30 luglio
+4 aprile
+
+1957
+1957
+2012 A
+
+30 luglio
+30 luglio
+4 aprile
+
+1957
+1957
+2012
+
+23
+
+0.732.011
+
+Energia nucleare
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Entrata in vigore
+
 Pakistan
 Palau
 Panama
@@ -1719,56 +1895,38 @@ Qatar
 Regno Unito*
 Rep. Centrafricana
 Romania
+Ruanda
 Russia
+San Marino
 Santa Sede
 Seicelle
 Senegal
 Serbia
 Sierra Leone
 Singapore
+Siria
+Slovacchia
+Slovenia
+Spagna
+Sri Lanka
+Stati Uniti*
+Sudafrica
+Sudan
+Svezia
+Svizzera*
+Swaziland
+Tagikistan
+Tanzania
+Thailandia
+Togo
+Trinidad e Tobago
+Tunisia
+Turchia
+Ucraina*
+Uganda
+Ungheria
+Uruguay
 
-22 marzo
-1965 A
-2 ottobre
-2006 A
-15 gennaio
-1969 A
-10 agosto
-1961 A
-29 settembre 1997 A
-17 settembre 1957
-23 novembre 2003 A
-31 dicembre 1974 A
-7 aprile
-1958
-24 settembre 1997 A
-19 settembre 1957
-20 settembre 1973 A
-30 ottobre
-2006 A
-18 settembre 2006 A
-18 ottobre
-1957
-17 febbraio
-1983 A
-8 luglio
-2008 A
-25 marzo
-1977 A
-27 marzo
-1969 A
-25 marzo
-1964 A
-10 giugno
-1957
-13 settembre 1957
-5 febbraio
-2009 A
-30 luglio
-1957
-30 luglio
-1957
-1° gennaio 1986
 2 maggio
 1957
 2 marzo
@@ -1789,8 +1947,10 @@ Singapore
 2001 A
 12 aprile
 1957
+4 settembre 2012 A
 8 aprile
 1957
+25 novembre 2013 A
 20 agosto
 1957
 22 aprile
@@ -1802,49 +1962,46 @@ Singapore
 1967 A
 5 gennaio
 1967 A
-
-22 marzo
-1965
-2 ottobre
-2006
-15 gennaio
-1969
-10 agosto
-1961
-29 settembre 1997
-17 settembre 1957
-23 novembre 2003
-31 dicembre 1974
-7 aprile
-1958
-24 settembre 1997
-19 settembre 1957
-20 settembre 1973
-30 ottobre
-2006
-18 settembre 2006
-18 ottobre
+6 giugno
+1963
+27 settembre 1993 A
+21 settembre 1992 A
+26 agosto
 1957
-17 febbraio
-1983
-8 luglio
-2008
-25 marzo
-1977
-27 marzo
-1969
-25 marzo
-1964
+22 agosto
+1957
 29 luglio
 1957
-13 settembre 1957
-5 febbraio
-2009
-30 luglio
+6 giugno
 1957
-30 luglio
+17 luglio
+1958
+19 giugno
 1957
-1° gennaio 1986
+5 aprile
+1957
+15 febbraio
+2013 A
+10 settembre 2001 A
+6 gennaio
+1976 A
+15 ottobre
+1957
+1° novembre 2012 A
+9 novembre 2012 A
+14 ottobre
+1957
+19 luglio
+1957
+31 luglio
+1957
+30 agosto
+1967 A
+8 agosto
+1957
+22 gennaio
+1963
+
 29 luglio
 1957
 2 marzo
@@ -1865,8 +2022,10 @@ Singapore
 2001
 29 luglio
 1957
+4 settembre 2012
 29 luglio
 1957
+25 novembre 2013
 20 agosto
 1957
 22 aprile
@@ -1878,11 +2037,51 @@ Singapore
 1967
 5 gennaio
 1967
-23
+6 giugno
+1963
+27 settembre 1993
+21 settembre 1992
+26 agosto
+1957
+22 agosto
+1957
+29 luglio
+1957
+29 luglio
+1957
+17 luglio
+1958
+29 luglio
+1957
+29 luglio
+1957
+15 febbraio
+2013
+10 settembre 2001
+6 gennaio
+1976
+15 ottobre
+1957
+1° novembre 2012
+9 novembre 2012
+14 ottobre
+1957
+29 luglio
+1957
+31 luglio
+1957
+30 agosto
+1967
+8 agosto
+1957
+22 gennaio
+1963
+
+24
 
 0.732.011
 
-Energia
+Agenzia internazionale dell’energia nucleare. Statuto
 
 Stati partecipanti
 
@@ -1891,25 +2090,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Siria
-Slovacchia
-Slovenia
-Spagna
-Sri Lanka
-Stati Uniti*
-Sudafrica
-Sudan
-Svezia
-Svizzera*
-Tagikistan
-Tanzania
-Thailandia
-Tunisia
-Turchia
-Ucraina*
-Uganda
-Ungheria
-Uruguay
 Uzbekistan
 Venezuela*
 Vietnam
@@ -1917,25 +2097,6 @@ Yemen
 Zambia
 Zimbabwe
 
-6 giugno
-27 settembre
-21 settembre
-26 agosto
-22 agosto
-29 luglio
-6 giugno
-17 luglio
-19 giugno
-5 aprile
-10 settembre
-6 gennaio
-15 ottobre
-14 ottobre
-19 luglio
-31 luglio
-30 agosto
-8 agosto
-22 gennaio
 26 gennaio
 19 agosto
 20 luglio
@@ -1945,29 +2106,8 @@ Zimbabwe
 
 *
 
-24
-
 Entrata in vigore
 
-1963
-1993 A
-1992 A
-1957
-1957
-1957
-1957
-1958
-1957
-1957
-2001 A
-1976 A
-1957
-1957
-1957
-1957
-1967 A
-1957
-1963
 1994 A
 1957
 1976 S
@@ -1975,25 +2115,6 @@ Entrata in vigore
 1969 A
 1986
 
-6 giugno
-27 settembre
-21 settembre
-26 agosto
-22 agosto
-29 luglio
-29 luglio
-17 luglio
-29 luglio
-29 luglio
-10 settembre
-6 gennaio
-15 ottobre
-14 ottobre
-29 luglio
-31 luglio
-30 agosto
-8 agosto
-22 gennaio
 26 gennaio
 19 agosto
 2 luglio
@@ -2001,25 +2122,6 @@ Entrata in vigore
 8 gennaio
 1° agosto
 
-1963
-1993
-1992
-1957
-1957
-1957
-1957
-1958
-1957
-1957
-2001
-1976
-1957
-1957
-1957
-1957
-1967
-1957
-1963
 1994
 1957
 1976
@@ -2028,14 +2130,9 @@ Entrata in vigore
 1986
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni, non sono pubblicate nella RU. Il testo, in inglese, può essere
-consultato sul sito Internet dell’Agenzia internazionale dell’energia atomica (AIEA):
-www.iaea.org oppure ottenuto presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione Trattati internazionali, 3003 Berna.
-
-Agenzia internazionale dell'energia nucleare. Statuto
-
-0.732.011
+Le riserve e le dichiarazioni, non sono pubblicate nella RU, ad ececzione di quelle della
+Svizzera. Il testo, in inglese, può essere consultato sul sito Internet dell’Agenzia internazionale dell’energia atomica (AIEA): www.iaea.org oppure ottenuto presso la Direzione
+del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 Riserve e dichiarazioni
 Svizzera65
@@ -2048,7 +2145,7 @@ clausola sostitutiva o completiva del medesimo nello statuto o in altro accordo.
 
 65
 
-DF del 18 mar. 1957 (RU 1958 527).
+DF del 18 mar. 1957 (RU 1995 525).
 
 25
 
@@ -2056,4 +2153,4 @@ DF del 18 mar. 1957 (RU 1958 527).
 
 26
 
-Energia
+Energia nucleare
