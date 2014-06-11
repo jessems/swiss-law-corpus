@@ -4,8 +4,8 @@ sr: "0.732.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/505_527_527"
 title: "Statut der Internationalen Atomenergie-Agentur vom 26. Oktober 1956 (mit Anhang)"
 lang: "de"
-version: "2009-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/505_527_527/20091030/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-505_527_527-20091030-de-pdf-a.pdf"
+version: "2014-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/505_527_527/20140612/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-505_527_527-20140612-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 18. März 19572
 Schweizerische Ratifikationsurkunde hinterlegt am 5. April 1957
 In Kraft getreten für die Schweiz am 29. Juli 1957
 
-(Stand am 30. Oktober 2009)
+(Stand am 12. Juni 2014)
 
 Art. I
 
@@ -68,7 +68,7 @@ AS 1958 503
 
 0.732.011
 
-Energie
+Kernenergie
 
 3.
 
@@ -175,7 +175,7 @@ SR 0.120
 
 0.732.011
 
-Energie
+Kernenergie
 
 C. Die Agentur beruht auf dem Grundsatz der souveränen Gleichheit aller ihrer
 Mitglieder; jedes Mitglied hat in gutem Glauben den Verpflichtungen nachzukommen, die es gemäss dem Statut übernommen hat, um allen Mitgliedern die aus der
@@ -313,7 +313,7 @@ für die Schweiz am 28. Dez. 1989 (AS 1990 566 565; BBl 1985 II 157).
 
 0.732.011
 
-Energie
+Kernenergie
 
 testen fortgeschritten sind, sowie das in der Technologie der Atomenergie,
 einschliesslich der Erzeugung von Ausgangsmaterial, am weitesten fortgeschrittene Mitglied aus jedem der folgenden geographischen Räume, sofern
@@ -415,7 +415,7 @@ Heute: Gouverneursrat.
 
 0.732.011
 
-Energie
+Kernenergie
 
 fordert werden kann. Diese Berichte werden zusammen mit dem Jahresbericht
 spätestens einen Monat vor der ordentlichen Jahrestagung der Generalkonferenz den
@@ -520,7 +520,7 @@ Heute: Gouverneursrat.
 
 0.732.011
 
-Energie
+Kernenergie
 
 zur Verfügung gestellte Material für die Zeit des Kalenderjahres bestimmt, das auf
 das Jahr folgt, in dem dieses Statut für das betreffende Mitglied in Kraft getreten ist.
@@ -644,7 +644,7 @@ Heute: Gouverneursrat.
 
 0.732.011
 
-Energie
+Kernenergie
 
 F. Bei Genehmigung eines Projekts trifft die Agentur mit dem das Projekt unterbreitenden Mitglied oder der betreffenden Mitgliedergruppe eine Vereinbarung; diese
 Vereinbarung:
@@ -755,7 +755,7 @@ Nichteinhaltung aller sonstigen in der Vereinbarung zwischen der Agentur
 
 0.732.011
 
-Energie
+Kernenergie
 
 und dem betreffenden Staat oder den betreffenden Staaten vorgeschriebenen
 Bedingungen vorliegt. Die von der Agentur bezeichneten Inspektoren werden von Vertretern der Behörden des betreffenden Staates begleitet, wenn
@@ -856,7 +856,7 @@ Heute: Gouverneursrat.
 
 0.732.011
 
-Energie
+Kernenergie
 
 schen der Agentur und den Parteien bilateraler oder multilateraler Übereinkünfte
 zurückerstattet werden.
@@ -960,7 +960,7 @@ Heute: Gouverneursrat.
 0.732.011
 Art. XVIII
 
-Energie
+Kernenergie
 
 Änderungen des Statuts; Austritt
 
@@ -1068,7 +1068,7 @@ Heute: Gouverneursrat.
 
 0.732.011
 
-Energie
+Kernenergie
 
 E. Dieses Statut, der Anhang ausgenommen, tritt in Kraft, sobald achtzehn Staaten
 Ratifikationsurkunden gemäss dem Buchstaben B dieses Artikels hinterlegt haben,
@@ -1162,7 +1162,7 @@ b) Arbeitsprogramm und Budget für das erste Jahr der Agentur;
 
 0.732.011
 
-Energie
+Kernenergie
 
 c)
 d)
@@ -1196,7 +1196,7 @@ dieses Statuts vorgesehenen Beziehungen der Agentur zu anderen internationalen O
 
 Internationale Atomenergie-Agentur. Statut
 
-Geltungsbereich am 30. Oktober 200965
+Geltungsbereich am 12. Juni 201465
 Vertragsstaaten
 
 Ratifikation
@@ -1215,6 +1215,7 @@ Armenien
 Aserbaidschan
 Äthiopien
 Australien
+Bahamas
 Bahrain
 Bangladesch
 Belarus
@@ -1225,6 +1226,7 @@ Bolivien
 Bosnien und Herzegowina
 Botsuana
 Brasilien
+Brunei
 Bulgarien
 Burkina Faso
 Burundi
@@ -1234,16 +1236,12 @@ Costa Rica
 Côte d’Ivoire
 Dänemark
 Deutschland
+Dominica
 Dominikanische Republik
 Ecuador
 El Salvador
 Eritrea
 Estland
-Finnland
-Frankreich
-Gabun
-Georgien
-Ghana
 
 31. Mai
 1957
@@ -1260,6 +1258,8 @@ Ghana
 30. September 1957
 29. Juli
 1957
+7. Januar
+2014 B
 23. Juni
 2009 B
 27. September 1972 B
@@ -1279,6 +1279,8 @@ Ghana
 2002 B
 29. Juli
 1957
+18. Februar
+2014 B
 17. August
 1957
 14. September 1998 B
@@ -1294,6 +1296,8 @@ Ghana
 1957
 1. Oktober
 1957
+17. Februar
+2012 B
 11. Juli
 1957
 3. März
@@ -1302,15 +1306,6 @@ Ghana
 20. Dezember 2002 B
 31. Januar
 1992 B
-7. Januar
-1958 B
-29. Juli
-1957
-21. Januar
-1964 B
-23. Februar
-1996 B
-28. September 1960 B
 
 29. Juli
 1957
@@ -1327,6 +1322,8 @@ Ghana
 30. September 1957
 29. Juli
 1957
+7. Januar
+2014
 23. Juni
 2009
 27. September 1972
@@ -1346,6 +1343,8 @@ Ghana
 2002
 29. Juli
 1957
+18. Februar
+2014
 17. August
 1957
 14. September 1998
@@ -1361,6 +1360,8 @@ Ghana
 1957
 1. Oktober
 1957
+17. Februar
+2012
 29. Juli
 1957
 3. März
@@ -1369,26 +1370,19 @@ Ghana
 20. Dezember 2002
 31. Januar
 1992
-7. Januar
-1958
-29. Juli
-1957
-21. Januar
-1964
-23. Februar
-1996
-28. September 1960
 
 65
 
+AS 1970 109, 1972 2350, 1977 2138, 1978 36, 1984 268, 1987 1141, 1991 2217,
+2005 1579, 2010 55 und 2014 2005.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 23
 
 0.732.011
 
-Energie
+Kernenergie
 
 Vertragsstaaten
 
@@ -1398,6 +1392,12 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Fidschi
+Finnland
+Frankreich
+Gabun
+Georgien
+Ghana
 Griechenland
 Guatemala
 Haiti
@@ -1415,6 +1415,7 @@ Jamaika
 Japan
 Jemen
 Jordanien
+Kambodscha
 Kamerun
 Kanada
 Kasachstan
@@ -1428,21 +1429,24 @@ Korea (Süd-)
 Kroatien
 Kuba
 Kuwait
+Laos
 Lesotho
 Lettland
 Libanon
 Liberia
 Libyen
 Liechtenstein
-Litauen
-Luxemburg
-Madagaskar
-Malawi
-Malaysia
-Mali
-Malta
-Marokko
 
+2. November 2012 B
+7. Januar
+1958 B
+29. Juli
+1957
+21. Januar
+1964 B
+23. Februar
+1996 B
+28. September 1960 B
 30. September 1957
 29. März
 1957
@@ -1473,6 +1477,7 @@ Marokko
 1994 B
 18. April
 1966 B
+23. November 2009 B
 13. Juli
 1964 B
 29. Juli
@@ -1496,6 +1501,7 @@ Marokko
 1. Oktober
 1957
 1. Dezember 1964 B
+4. November 2011
 13. Juli
 2009 B
 10. April
@@ -1506,20 +1512,17 @@ Marokko
 1962
 9. September 1963
 13. Dezember 1968 B
-18. November 1993 B
-29. Januar
-1958
-22. März
-1965 B
-2. Oktober
-2006 B
-15. Januar
-1969 B
-10. August
-1961 B
-29. September 1997 B
-17. September 1957
 
+2. November 2012
+7. Januar
+1958
+29. Juli
+1957
+21. Januar
+1964
+23. Februar
+1996
+28. September 1960
 30. September 1957
 29. Juli
 1957
@@ -1550,6 +1553,7 @@ Marokko
 1994
 18. April
 1966
+23. November 2009
 13. Juli
 1964
 29. Juli
@@ -1573,6 +1577,7 @@ Marokko
 1. Oktober
 1957
 1. Dezember 1964
+4. November 2011
 13. Juli
 2009
 10. April
@@ -1583,19 +1588,6 @@ Marokko
 1962
 9. September 1963
 13. Dezember 1968
-18. November 1993
-29. Januar
-1958
-22. März
-1965
-2. Oktober
-2006
-15. Januar
-1969
-10. August
-1961
-29. September 1997
-17. September 1957
 
 24
 
@@ -1611,6 +1603,14 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Litauen
+Luxemburg
+Madagaskar
+Malawi
+Malaysia
+Mali
+Malta
+Marokko
 Marshallinseln
 Mauretanien
 Mauritius
@@ -1628,7 +1628,10 @@ Neuseeland
 Nicaragua
 Niederlande
 Aruba
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Niger
 Nigeria
 Norwegen
@@ -1637,25 +1640,26 @@ Oman
 Pakistan
 Palau
 Panama
+Papua-Neuguinea
 Paraguay
 Peru
 Philippinen
 Polen
 Portugal
-Rumänien
-Russland
-Sambia
-Saudi-Arabien
-Schweden
-Schweiz*
-Senegal
-Serbien
-Seychellen
-Sierra Leone
-Simbabwe
-Singapur
-Slowakei
 
+18. November 1993 B
+29. Januar
+1958
+22. März
+1965 B
+2. Oktober
+2006 B
+15. Januar
+1969 B
+10. August
+1961 B
+29. September 1997 B
+17. September 1957
 26. Januar
 1994 B
 23. November 2004 B
@@ -1681,57 +1685,24 @@ Slowakei
 1977 B
 30. Juli
 1957
-1. Januar
-1986
 30. Juli
 1957
-27. März
-1969 B
-25. März
-1964 B
-10. Juni
+30. Juli
 1957
-5. Februar
-2009 B
-10. Mai
-1957
-2. Mai
-1957
-2. März
-2007 B
-2. März
-1966
-30. September 1957
-30. September 1957
-2. September 1958
-31. Juli
-1957
-12. Juli
-1957
-12. April
-1957
-8. April
-1957
-8. Januar
-1969 B
-13. Dezember 1962 B
-19. Juni
-1957
-5. April
-1957
-1. November 1960 B
-31. Oktober
-2001 B
-22. April
-2003 B
-4. Juni
-1967 B
-1. August
-1986
-5. Januar
-1967 B
-27. September 1993 B
 
+18. November 1993
+29. Januar
+1958
+22. März
+1965
+2. Oktober
+2006
+15. Januar
+1969
+10. August
+1961
+29. September 1997
+17. September 1957
 26. Januar
 1994
 23. November 2004
@@ -1757,8 +1728,43 @@ Slowakei
 1977
 30. Juli
 1957
-1. Januar
-1986
+30. Juli
+1957
+30. Juli
+1957
+
+30. Juli
+1957
+30. Juli
+1957
+27. März
+1969 B
+25. März
+1964 B
+10. Juni
+1957
+5. Februar
+2009 B
+10. Mai
+1957
+2. Mai
+1957
+2. März
+2007 B
+2. März
+1966
+4. April
+2012 B
+30. September 1957
+30. September 1957
+2. September 1958
+31. Juli
+1957
+12. Juli
+1957
+
+30. Juli
+1957
 30. Juli
 1957
 27. März
@@ -1777,6 +1783,8 @@ Slowakei
 2007
 2. März
 1966
+4. April
+2012
 30. September 1957
 30. September 1957
 2. September 1958
@@ -1784,34 +1792,12 @@ Slowakei
 1957
 29. Juli
 1957
-29. Juli
-1957
-29. Juli
-1957
-8. Januar
-1969
-13. Dezember 1962
-29. Juli
-1957
-29. Juli
-1957
-1. November 1960
-31. Oktober
-2001
-22. April
-2003
-4. Juni
-1967
-1. August
-1986
-5. Januar
-1967
-27. September 1993
+
 25
 
 0.732.011
 
-Energie
+Kernenergie
 
 Vertragsstaaten
 
@@ -1821,15 +1807,33 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Ruanda
+Rumänien
+Russland
+Sambia
+San Marino
+Saudi-Arabien
+Schweden
+Schweiz*
+Senegal
+Serbien
+Seychellen
+Sierra Leone
+Simbabwe
+Singapur
+Slowakei
 Slowenien
 Spanien
 Sri Lanka
 Südafrika
 Sudan
+Swasiland
 Syrien
 Tadschikistan
 Tansania
 Thailand
+Togo
+Trinidad und Tobago
 Tschad
 Tschechische Republik
 Tunesien
@@ -1844,9 +1848,32 @@ Vereinigte Arabische Emirate
 Vereinigte Staaten*
 Vereinigtes Königreich*
 Vietnam
-Zentralafrikanische Republik
-Zypern
 
+4. September 2012 B
+12. April
+1957
+8. April
+1957
+8. Januar
+1969 B
+25. November 2013 B
+13. Dezember 1962 B
+19. Juni
+1957
+5. April
+1957
+1. November 1960 B
+31. Oktober
+2001 B
+22. April
+2003 B
+4. Juni
+1967 B
+1. August
+1986
+5. Januar
+1967 B
+27. September 1993 B
 21. September 1992 B
 26. August
 1957
@@ -1856,6 +1883,8 @@ Zypern
 1957
 17. Juli
 1958
+15. Februar
+2013 B
 6. Juni
 1963
 10. September 2001 B
@@ -1863,6 +1892,8 @@ Zypern
 1976 B
 15. Oktober
 1957
+1. November 2012 B
+9. November 2012 B
 2. November 2005 B
 27. September 1993 B
 14. Oktober
@@ -1889,11 +1920,32 @@ Zypern
 1957
 20. Juli
 1976 N
-5. Januar
-2001 B
-7. Juni
-1965 B
 
+4. September 2012
+29. Juli
+1957
+29. Juli
+1957
+8. Januar
+1969
+25. November 2013
+13. Dezember 1962
+29. Juli
+1957
+29. Juli
+1957
+1. November 1960
+31. Oktober
+2001
+22. April
+2003
+4. Juni
+1967
+1. August
+1986
+5. Januar
+1967
+27. September 1993
 21. September 1992
 26. August
 1957
@@ -1903,6 +1955,8 @@ Zypern
 1957
 17. Juli
 1958
+15. Februar
+2013
 6. Juni
 1963
 10. September 2001
@@ -1910,6 +1964,8 @@ Zypern
 1976
 15. Oktober
 1957
+1. November 2012
+9. November 2012
 2. November 2005
 27. September 1993
 14. Oktober
@@ -1936,12 +1992,37 @@ Zypern
 1957
 2. Juli
 1976
+
+26
+
+0.732.011
+
+Internationale Atomenergie-Agentur. Statut
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Zentralafrikanische Republik
+Zypern
+
 5. Januar
-2001
 7. Juni
-1965
 
 *
+
+Inkrafttreten
+
+2001 B
+1965 B
+
+5. Januar
+7. Juni
+
+2001
+1965
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden mit Ausnahme derjenigen der Schweiz in der AS
@@ -1954,21 +2035,15 @@ Schweiz66
 Bei Anlass der Hinterlegung ihrer Ratifikationsurkunde betreffend das Statut der
 Internationalen Atomenergie-Agentur bringt die Schweiz den Vorbehalt von allgemeiner Tragweite an, dass ihre Mitarbeit an der Internationalen AtomenergieAgentur, insbesondere was die Beziehungen dieser Organisation zur Organisation
 der Vereinten Nationen betrifft, nicht über den Rahmen hinausgehen kann, der durch
-66
-
-26
-
-BB vom 18. März 1957 (AS 1958 503)
-
-Internationale Atomenergie-Agentur. Statut
-
-0.732.011
-
 ihre Stellung als immerwährend neutraler Staat vorgezeichnet ist. Im Sinne dieses
 allgemeinen Vorbehalts bringt sie im Besonderen ihren Vorbehalt sowohl gegenüber
 dem Wortlaut des Artikels III Buchstabe B Ziffer 4 des Statuts zum Ausdruck als
 auch gegenüber jeder ähnlichen Bestimmung, welche die erwähnten Bestimmungen
 in diesem Statut oder in einer anderen Vereinbarung ersetzen oder ergänzen könnte.
+
+66
+
+BB vom 18. März 1957 (AS 1958 503)
 
 27
 
@@ -1976,4 +2051,4 @@ in diesem Statut oder in einer anderen Vereinbarung ersetzen oder ergänzen kön
 
 28
 
-Energie
+Kernenergie
