@@ -4,8 +4,8 @@ sr: "0.191.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/435_431_431"
 title: "Convention de Vienne du 18 avril 1961 sur les relations diplomatiques"
 lang: "fr"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/435_431_431/20130201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1964-435_431_431-20130201-fr-pdf-a.pdf"
+version: "2014-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/435_431_431/20140612/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1964-435_431_431-20140612-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 21 juin 19631
 Instrument de ratification déposé par la Suisse le 30 octobre 1963
 Entrée en vigueur pour la Suisse le 24 avril 1964
 
-(Etat le 1er février 2013)
+(Etat le 12 juin 2014)
 
 Les Etats Parties à la présente Convention,
 rappelant que, depuis une époque reculée, les peuples de tous les pays reconnaissent
@@ -42,17 +42,17 @@ Aux fins de la présente Convention, les expressions suivantes s’entendent com
 est précisé ci-dessous:
 a.
 
-L’expression « chef de mission » s’entend de la personne chargée par l’Etat
+l’expression « chef de mission » s’entend de la personne chargée par l’Etat
 accréditant d’agir en cette qualité;
 
 b.
 
-L’expression « membres de la mission » s’entend du chef de la mission et
-des membres du personnel de la mission;
+l’expression « membres de la mission » s’entend du chef de la mission et des
+membres du personnel de la mission;
 
 c.
 
-L’expression « membres du personnel de la mission» s’entend des membres
+l’expression « membres du personnel de la mission» s’entend des membres
 du personnel diplomatique, du personnel administratif et technique et du
 personnel de service de la mission;
 
@@ -66,39 +66,37 @@ RS 0.120
 
 0.191.01
 
-Relations diplomatiques
+Relations diplomatiques et consulaires. Missions spéciales
 
 d.
 
-L’expression « membres du personnel diplomatique» s’entend des membres
+l’expression « membres du personnel diplomatique» s’entend des membres
 du personnel de la mission qui ont la qualité de diplomates;
 
 e.
 
-L’expression « agent diplomatique » s’entend du chef de la mission ou d’un
+l’expression « agent diplomatique » s’entend du chef de la mission ou d’un
 membre du personnel diplomatique de la mission;
 
 f.
 
-L’expression « membres du personnel administratif et technique » s’entend
+l’expression « membres du personnel administratif et technique » s’entend
 des membres du personnel de la mission employés dans le service administratif et technique de la mission;
 
 g.
 
-L’expression « membres du personnel de service» s’entend des membres du
+l’expression « membres du personnel de service» s’entend des membres du
 personnel de la mission employés au service domestique de la mission;
 
 h.
 
-L’expression « domestique privé » s’entend des personnes employées au
-service domestique d’un membre de la mission, qui, ne sont pas des
-employés de l’Etat accréditant;
+l’expression « domestique privé » s’entend des personnes employées au service domestique d’un membre de la mission, qui, ne sont pas des employés
+de l’Etat accréditant;
 
 i.
 
-L’expression «locaux de la mission» s’entend des bâtiments ou des parties
-de bâtiments et du terrain attenant qui, quel qu’en soit le propriétaire, sont
-utilisés aux fins de la mission, y compris la résidence du chef de la mission.
+l’expression «locaux de la mission» s’entend des bâtiments ou des parties de
+bâtiments et du terrain attenant qui, quel qu’en soit le propriétaire, sont utilisés aux fins de la mission, y compris la résidence du chef de la mission.
 
 Art. 2
 L’établissement de relations diplomatiques entre Etats et l’envoi de missions diplomatiques permanentes se font par consentement- mutuel.
@@ -106,25 +104,25 @@ Art. 3
 1. Les fonctions d’une mission diplomatique consistent notamment à:
 a.
 
-Représenter l’Etat accréditant auprès de l’Etat accréditaire;
+représenter l’Etat accréditant auprès de l’Etat accréditaire;
 
 b.
 
-Protéger dans l’Etat accréditaire les intérêts de l’Etat accréditant et de ses
+protéger dans l’Etat accréditaire les intérêts de l’Etat accréditant et de ses
 ressortissants, dans les limites admises par le droit international
 
 c.
 
-Négocier avec le gouvernement de l’Etat accréditaire;
+négocier avec le gouvernement de l’Etat accréditaire;
 
 d.
 
-S’informer par tous les moyens licites des conditions et de l’évolution des
+s’informer par tous les moyens licites des conditions et de l’évolution des
 événements dans l’Etat accréditaire et faire rapport à ce sujet au gouvernement de l’Etat accréditant;
 
 e.
 
-Promouvoir des relations amicales et développer les relations économiques,
+promouvoir des relations amicales et développer les relations économiques,
 culturelles et scientifiques entre l’Etat accréditant et l’Etat accréditaire.
 
 2. Aucune disposition de la présente Convention ne saurait être interprétée comme
@@ -137,7 +135,7 @@ refus d’agrément.
 
 2
 
-Conv. de Vienne
+Relations diplomatiques. Conv. de Vienne
 
 0.191.01
 
@@ -176,7 +174,7 @@ accréditaire.
 
 0.191.01
 
-Relations diplomatiques
+Relations diplomatiques et consulaires. Missions spéciales
 
 2. Si l’Etat accréditant refuse d’exécuter, ou n’exécute pas dans un délai raisonnable, les obligations qui lui incombent aux termes du par. 1 du présent article, l’Etat
 accréditaire peut refuser de reconnaître à la personne en cause la qualité de membre
@@ -186,21 +184,24 @@ Art. 10
 autre ministère dont il aura été convenu:
 a.
 
-La nomination des membres de la mission, leur arrivée et leur départ définitif ou la cessation de leurs fonctions dans la mission;
+la nomination des membres de la mission, leur arrivée et leur départ définitif
+ou la cessation de leurs fonctions dans la mission;
 
 b.
 
-L’arrivée et le départ définitif d’une personne appartenant à la famille d’un
+l’arrivée et le départ définitif d’une personne appartenant à la famille d’un
 membre de la mission, et, s’il y a lieu, le fait qu’une personne devient ou
 cesse d’être membre de la famille d’un membre de la mission;
 
 c.
 
-L’arrivée et le départ définitif de domestiques privés au service des personnes visées à l’alinéa a ci-dessus, et, s’il y a lieu, le fait qu’ils quittent le service desdites personnes;
+l’arrivée et le départ définitif de domestiques privés au service des personnes
+visées à l’alinéa a ci-dessus, et, s’il y a lieu, le fait qu’ils quittent le service
+desdites personnes;
 
 d.
 
-L’engagement et le congédiement de personnes résidant dans l’Etat accréditaire, en tant que membres de la mission ou en tant que domestiques privés
+l’engagement et le congédiement de personnes résidant dans l’Etat accréditaire, en tant que membres de la mission ou en tant que domestiques privés
 ayant droit aux privilèges et immunités.
 
 2. Toutes les fois qu’il est possible, l’arrivée et le départ définitif doivent également
@@ -223,7 +224,7 @@ selon la pratique en vigueur dans l’Etat accréditaire, qui doit être appliqu
 manière uniforme.
 4
 
-Conv. de Vienne
+Relations diplomatiques. Conv. de Vienne
 
 0.191.01
 
@@ -232,17 +233,17 @@ Art. 14
 1. Les chefs de mission sont répartis en trois classes, à savoir:
 a.
 
-Celle des ambassadeurs ou nonces accrédités auprès des chefs d’Etat et des
+celle des ambassadeurs ou nonces accrédités auprès des chefs d’Etat et des
 autres chefs de mission ayant un rang équivalent;
 
 b.
 
-Celle des envoyés, ministres ou internonces accrédités auprès des chefs
+celle des envoyés, ministres ou internonces accrédités auprès des chefs
 d’Etat;
 
 c.
 
-Celle des chargés d’affaires accrédités auprès des Ministres des Affaires
+celle des chargés d’affaires accrédités auprès des Ministres des Affaires
 étrangères.
 
 2. Sauf en ce qui touche la préséance et l’étiquette, aucune différence n’est faite
@@ -272,7 +273,7 @@ par le chef de la mission, soit, au cas où celui-ci est empêché de le faire, 
 
 0.191.01
 
-Relations diplomatiques
+Relations diplomatiques et consulaires. Missions spéciales
 
 Ministère des Affaires étrangères de l’Etat accréditant, au Ministère des Affaires
 étrangères de l’Etat accréditaire ou à tel autre ministère dont il aura été convenu.
@@ -311,7 +312,7 @@ Les archives et documents de la mission sont inviolables à tout moment et en qu
 
 6
 
-Conv. de Vienne
+Relations diplomatiques. Conv. de Vienne
 
 0.191.01
 
@@ -352,7 +353,7 @@ des mains du commandant de l’aéronef.
 
 0.191.01
 
-Relations diplomatiques
+Relations diplomatiques et consulaires. Missions spéciales
 
 Art. 28
 Les droits et redevances perçus par la mission pour des actes officiels sont exempts
@@ -371,19 +372,19 @@ Art. 31
 sauf s’il s’agit:
 a.
 
-D’une action réelle concernant un immeuble privé situé sur le territoire de
+d’une action réelle concernant un immeuble privé situé sur le territoire de
 l’Etat accréditaire, à moins que l’agent diplomatique ne le possède pour le
 compte de l’Etat accréditant aux fins de la mission;
 
 b.
 
-D’une action concernant une succession, dans laquelle l’agent diplomatique
+d’une action concernant une succession, dans laquelle l’agent diplomatique
 figure comme exécuteur testamentaire, administrateur, héritier ou légataire, à
 titre privé et non pas au nom de l’Etat accréditant;
 
 c.
 
-D’une action concernant une activité professionnelle ou commerciale, quelle
+d’une action concernant une activité professionnelle ou commerciale, quelle
 qu’elle soit, exercée par l’agent diplomatique dans l’Etat accréditaire en
 dehors de ses fonctions officielles.
 
@@ -398,7 +399,7 @@ Art. 32
 2. La renonciation doit toujours être expresse.
 8
 
-Conv. de Vienne
+Relations diplomatiques. Conv. de Vienne
 
 0.191.01
 
@@ -414,12 +415,12 @@ sécurité sociale qui peuvent être en vigueur dans l’Etat accréditaire.
 2. L’exemption prévue au par. 1 du présent article s’applique également aux domestiques privés qui sont au service exclusif de l’agent diplomatique, à condition:
 a.
 
-Qu’ils ne soient pas ressortissants de l’Etat accréditaire ou n’y aient pas leur
+qu’ils ne soient pas ressortissants de l’Etat accréditaire ou n’y aient pas leur
 résidence permanente; et
 
 b.
 
-Qu’ils soient soumis aux dispositions de sécurité sociale qui peuvent être en
+qu’ils soient soumis aux dispositions de sécurité sociale qui peuvent être en
 vigueur dans l’Etat accréditant ou dans un Etat tiers.
 
 3. L’agent diplomatique qui a à son service des personnes auxquelles l’exemption
@@ -434,37 +435,37 @@ Art. 34
 L’agent diplomatique est exempt de tous impôts et taxes, personnels ou réels, nationaux, régionaux ou communaux, à l’exception:
 a.
 
-Des impôts indirects d’une nature telle qu’ils sont normalement incorporés
+des impôts indirects d’une nature telle qu’ils sont normalement incorporés
 dans le prix des marchandises ou des services;
 
 b.
 
-Des impôts et taxes sur les biens immeubles privés situés sur le territoire de
+des impôts et taxes sur les biens immeubles privés situés sur le territoire de
 l’Etat accréditaire, à moins que l’agent diplomatique ne les possède pour le
 compte de l’Etat accréditant, aux fins de la mission;
 
 c.
 
-Des droits de succession perçus par l’Etat accréditaire, sous réserve des dispositions du par. 4 de l’art. 39;
+des droits de succession perçus par l’Etat accréditaire, sous réserve des dispositions du par. 4 de l’art. 39;
 
 d.
 
-Des impôts et taxes sur les revenus privés qui ont leur source dans l’Etat
+des impôts et taxes sur les revenus privés qui ont leur source dans l’Etat
 accréditaire et des impôts sur le capital prélevés sur les investissements effectués dans des entreprises commerciales situées dans l’Etat accréditaire;
 
 9
 
 0.191.01
 
-Relations diplomatiques
+Relations diplomatiques et consulaires. Missions spéciales
 
 e.
 
-Des impôts et taxes perçus en rémunération de services particuliers rendus;
+des impôts et taxes perçus en rémunération de services particuliers rendus;
 
 f.
 
-Des droits d’enregistrement, de greffe, d’hypothèque et de timbre en ce qui
+des droits d’enregistrement, de greffe, d’hypothèque et de timbre en ce qui
 concerne les biens immobiliers, sous réserve des dispositions de l’art. 23.
 
 Art. 35
@@ -477,11 +478,11 @@ redevances connexes autres que frais d’entreposage, de transport et frais aff�
 des services analogues sur:
 a.
 
-Les objets destinés à l’usage officiel de la mission;
+les objets destinés à l’usage officiel de la mission;
 
 b.
 
-Les objets destinés à l’usage personnel de l’agent diplomatique ou des membres de sa famille qui font partie de son ménage, y compris les effets destinés à son installation.
+les objets destinés à l’usage personnel de l’agent diplomatique ou des membres de sa famille qui font partie de son ménage, y compris les effets destinés à son installation.
 
 2. L’agent diplomatique est exempté de l’inspection de son bagage personnel, à
 moins qu’il n’existe des motifs sérieux de croire qu’il contient des objets ne bénéficiant pas des exemptions mentionnées au par. 1 du présent article, ou des objets dont
@@ -506,7 +507,7 @@ l’immunité; pour les actes accomplis dans l’exercice de leurs fonctions, et
 
 10
 
-Conv. de Vienne
+Relations diplomatiques. Conv. de Vienne
 
 0.191.01
 
@@ -552,7 +553,7 @@ mission ou membre de la famille d’un membre de la mission.
 
 0.191.01
 
-Relations diplomatiques
+Relations diplomatiques et consulaires. Missions spéciales
 
 Art. 40
 1. Si l’agent diplomatique traverse le territoire ou se trouve sur le territoire d’un Etat
@@ -581,7 +582,7 @@ L’agent diplomatique n’exercera pas dans l’Etat accréditaire une activit�
 
 12
 
-Conv. de Vienne
+Relations diplomatiques. Conv. de Vienne
 
 0.191.01
 
@@ -589,12 +590,12 @@ Art. 43
 Les fonctions d’un agent diplomatique prennent fin notamment:
 a.
 
-Par la notification de l’Etat accréditant à l’Etat accréditaire que les fonctions
+par la notification de l’Etat accréditant à l’Etat accréditaire que les fonctions
 de l’agent diplomatique ont pris fin;
 
 b.
 
-Par la notification de l’Etat accréditaire à l’Etat accréditant que, conformément au par. 2 de l’art. 9, cet Etat refuse de reconnaître l’agent diplomatique
+par la notification de l’Etat accréditaire à l’Etat accréditant que, conformément au par. 2 de l’art. 9, cet Etat refuse de reconnaître l’agent diplomatique
 comme membre de la mission.
 
 Art. 44
@@ -607,18 +608,18 @@ En cas de rupture des relations diplomatiques entre deux Etats, ou si une missio
 rappelée définitivement ou temporairement:
 a.
 
-L’Etat accréditaire est tenu, même en cas de conflit armé, de respecter et de
+l’Etat accréditaire est tenu, même en cas de conflit armé, de respecter et de
 protéger les locaux de la mission, ainsi que ses biens et ses archives;
 
 b.
 
-L’Etat accréditant peut confier la garde des locaux de la mission, avec les
+l’Etat accréditant peut confier la garde des locaux de la mission, avec les
 biens qui s’y trouvent, ainsi que les archives, à un Etat tiers acceptable pour
 l’Etat accréditaire;
 
 c.
 
-L’Etat accréditant peut confier la protection de ses intérêts et de ceux de ses
+l’Etat accréditant peut confier la protection de ses intérêts et de ceux de ses
 ressortissants à un Etat tiers acceptable pour l’Etat accréditaire.
 
 Art. 46
@@ -631,7 +632,7 @@ fera pas de discrimination entre les Etats.
 2. Toutefois, ne seront pas considérés comme discriminatoires:
 a
 
-Le fait pour l’Etat accréditaire d’appliquer restrictivement l’une des dispositions de la présente Convention parce qu’elle est ainsi appliquée à sa mission
+le fait pour l’Etat accréditaire d’appliquer restrictivement l’une des dispositions de la présente Convention parce qu’elle est ainsi appliquée à sa mission
 dans l’Etat accréditant;
 
 13
@@ -639,11 +640,10 @@ dans l’Etat accréditant;
 0.191.01
 b.
 
-Relations diplomatiques
+Relations diplomatiques et consulaires. Missions spéciales
 
-Le fait pour des Etats de se faire mutuellement bénéficier, par coutume ou
-par voie d’accord, d’un traitement plus favorable que ne le requièrent les
-dispositions de la présente Convention.
+le fait pour des Etats de se faire mutuellement bénéficier, par coutume ou par
+voie d’accord, d’un traitement plus favorable que ne le requièrent les dispositions de la présente Convention.
 
 Art. 48
 La présente Convention sera ouverte à la signature de tous les Etats membres de
@@ -676,17 +676,17 @@ appartenant à l’une des quatre catégories mentionnées à l’art. 48:
 
 a.
 
-Les signatures apposées à la présente Convention et le dépôt des instruments
+les signatures apposées à la présente Convention et le dépôt des instruments
 de ratification ou d’adhésion, conformément aux art. 48, 49 et 50
 
 b.
 
-La date à laquelle la présente Convention entrera en vigueur, conformément
-à l’art. 51.
+la date à laquelle la présente Convention entrera en vigueur, conformément à
+l’art. 51.
 
 RS 0.193.501
 
-Conv. de Vienne
+Relations diplomatiques. Conv. de Vienne
 
 0.191.01
 
@@ -703,9 +703,9 @@ Fait à Vienne, le dix-huit avril mil neuf cent soixante et un.
 
 0.191.01
 
-Relations diplomatiques
+Relations diplomatiques et consulaires. Missions spéciales
 
-Champ d’application le 1er février 20134
+Champ d’application le 12 juin 20144
 Etats parties
 
 Ratification
@@ -739,16 +739,16 @@ Bolivie
 Bosnie et Herzégovine
 Botswana*
 Brésil
+Brunéi
 Bulgarie* **
 Burkina Faso
 Burundi
 Cambodge*
 Cameroun
-Canada**
+Canada* **
 Cap-Vert
 Chili
 Chine*
-Chypre
 
 6 octobre
 21 août
@@ -776,6 +776,7 @@ Chypre
 1er septembre
 11 avril
 25 mars
+24 mai
 17 janvier
 4 mai
 1er mai
@@ -785,7 +786,6 @@ Chypre
 30 juillet
 9 janvier
 25 novembre
-10 septembre
 
 4
 
@@ -819,6 +819,7 @@ Entrée en vigueur
 1993 S
 1969 A
 1965
+2013 A
 1968
 1987 A
 1968 A
@@ -828,7 +829,6 @@ Entrée en vigueur
 1979 A
 1968
 1975 A
-1968 A
 
 5 novembre
 20 septembre
@@ -856,6 +856,7 @@ Entrée en vigueur
 6 mars
 11 mai
 24 avril
+23 juin
 16 février
 3 juin
 31 mai
@@ -865,7 +866,6 @@ Entrée en vigueur
 29 août
 8 février
 25 décembre
-10 octobre
 
 1965
 1989
@@ -893,6 +893,7 @@ Entrée en vigueur
 1992
 1969
 1965
+2013
 1968
 1987
 1968
@@ -902,17 +903,16 @@ Entrée en vigueur
 1979
 1968
 1975
-1968
 
 RO 1974 1161, 1976 1462, 1977 1408, 1979 557, 1980 327, 1981 2059, 1982 2075,
 1984 412 1535, 1985 1258, 1987 416, 1988 1606, 1991 896, 1993 2346, 2003 2414,
-2006 4427, 2009 3183 et 2013 473.
+2006 4427, 2009 3183, 2013 473, 2014 1895.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
 0.191.01
 
-Conv. de Vienne
+Relations diplomatiques. Conv. de Vienne
 
 Etats parties
 
@@ -921,6 +921,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Chypre
 Colombie
 Comores
 Congo (Brazzaville)
@@ -941,12 +942,13 @@ Equateur
 Erythrée
 Espagne
 Estonie
-Etats-Unis**
+Etats-Unis* **
 Ethiopie
 Fidji
 Finlande
 France* **
 Gabon
+Gambie
 Géorgie
 Ghana
 Grèce**
@@ -963,9 +965,8 @@ Inde
 Indonésie
 Iran
 Iraq*
-Irlande**
-Islande
 
+10 septembre
 5 avril
 27 septembre
 11 mars
@@ -992,6 +993,7 @@ Islande
 9 décembre
 31 décembre
 2 avril
+28 mars
 12 juillet
 28 juin
 16 juillet
@@ -1008,11 +1010,10 @@ Islande
 4 juin
 3 février
 15 octobre
-10 mai
-18 mai
 
 Entrée en vigueur
 
+1968 A
 1973
 2004 A
 1963 A
@@ -1039,6 +1040,7 @@ Entrée en vigueur
 1969
 1970
 1964 A
+2013 A
 1993 A
 1962
 1970
@@ -1055,9 +1057,8 @@ Entrée en vigueur
 1982 A
 1965
 1963
-1967
-1971 A
 
+10 octobre
 5 mai
 27 octobre
 24 avril
@@ -1084,6 +1085,7 @@ Entrée en vigueur
 8 janvier
 30 janvier
 2 mai
+27 avril
 11 août
 24 avril
 15 août
@@ -1100,9 +1102,8 @@ Entrée en vigueur
 4 juillet
 5 mars
 24 avril
-9 juin
-17 juin
 
+1968
 1973
 2004
 1964
@@ -1129,6 +1130,7 @@ Entrée en vigueur
 1970
 1971
 1964
+2013
 1993
 1964
 1970
@@ -1145,13 +1147,11 @@ Entrée en vigueur
 1982
 1965
 1964
-1967
-1971
 17
 
 0.191.01
 
-Relations diplomatiques
+Relations diplomatiques et consulaires. Missions spéciales
 
 Etats parties
 
@@ -1160,7 +1160,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Israël
+Irlande**
+Islande
+Israël*
 Italie
 Jamaïque
 Japon* **
@@ -1202,9 +1204,9 @@ Namibie
 Nauru
 Népal*
 Nicaragua
-Niger
-Nigéria
 
+10 mai
+18 mai
 11 août
 25 juin
 5 juin
@@ -1247,13 +1249,13 @@ Nigéria
 5 mai
 28 septembre
 31 octobre
-5 décembre
-19 juin
 
 18
 
 Entrée en vigueur
 
+1967
+1971 A
 1970
 1969
 1963 A
@@ -1296,9 +1298,9 @@ Entrée en vigueur
 1978 S
 1965 A
 1975 A
-1962 A
-1967
 
+9 juin
+17 juin
 10 septembre
 25 juillet
 24 avril
@@ -1341,9 +1343,9 @@ Entrée en vigueur
 31 janvier
 28 octobre
 30 novembre
-24 avril
-19 juillet
 
+1967
+1971
 1970
 1969
 1964
@@ -1386,12 +1388,10 @@ Entrée en vigueur
 1978
 1965
 1975
-1964
-1967
 
 0.191.01
 
-Conv. de Vienne
+Relations diplomatiques. Conv. de Vienne
 
 Etats parties
 
@@ -1402,12 +1402,15 @@ succession (S)
 
 Entrée en vigueur
 
+Niger
+Nigéria
 Norvège
 Nouvelle-Zélande**
 Oman
 Ouganda
 Ouzbékistan
 Pakistan
+Palestine
 Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
@@ -1443,16 +1446,16 @@ Sierra Leone
 Singapour
 Slovaquie
 Slovénie
-Somalie
-Soudan*
-Sri Lanka
 
+5 décembre
+19 juin
 24 octobre
 23 septembre
 31 mai
 15 avril
 2 mars
 29 mars
+2 avril
 4 décembre
 4 décembre
 23 décembre
@@ -1460,12 +1463,15 @@ Sri Lanka
 7 septembre
 7 septembre
 
+1962 A
+1967
 1967
 1970
 1974 A
 1965 A
 1992 A
 1962
+2014 A
 1963
 1975 S
 1969 A
@@ -1473,12 +1479,15 @@ Sri Lanka
 1984 A
 1984 A
 
+24 avril
+19 juillet
 23 novembre
 23 octobre
 30 juin
 15 mai
 1er avril
 24 avril
+2 mai
 24 avril
 16 septembre
 22 janvier
@@ -1486,12 +1495,15 @@ Sri Lanka
 7 octobre
 7 octobre
 
+1964
+1967
 1967
 1970
 1974
 1965
 1992
 1964
+2014
 1964
 1975
 1970
@@ -1527,9 +1539,6 @@ Sri Lanka
 1er avril
 28 mai
 6 juillet
-29 mars
-13 avril
-2 juin
 
 1984 A
 1984 A
@@ -1559,9 +1568,6 @@ Sri Lanka
 2005 A
 1993 S
 1992 S
-1968 A
-1981 A
-1978
 
 7 octobre
 7 octobre
@@ -1591,9 +1597,6 @@ Sri Lanka
 1er mai
 1er janvier
 25 juin
-28 avril
-13 mai
-2 juillet
 
 1984
 1984
@@ -1623,14 +1626,11 @@ Sri Lanka
 2005
 1993
 1991
-1968
-1981
-1978
 19
 
 0.191.01
 
-Relations diplomatiques
+Relations diplomatiques et consulaires. Missions spéciales
 
 Etats parties
 
@@ -1639,6 +1639,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Somalie
+Soudan*
+Sri Lanka
 Suède
 Suisse
 Suriname
@@ -1665,6 +1668,9 @@ Yémen
 Zambie
 Zimbabwe
 
+29 mars
+13 avril
+2 juin
 21 mars
 30 octobre
 28 octobre
@@ -1698,6 +1704,9 @@ Zimbabwe
 
 Entrée en vigueur
 
+1968 A
+1981 A
+1978
 1967
 1963
 1992 A
@@ -1724,6 +1733,9 @@ Entrée en vigueur
 1975 S
 1991 A
 
+28 avril
+13 mai
+2 juillet
 20 avril
 24 avril
 27 novembre
@@ -1750,6 +1762,9 @@ Entrée en vigueur
 24 octobre
 12 juin
 
+1968
+1981
+1978
 1967
 1964
 1992
@@ -1779,6 +1794,6 @@ Entrée en vigueur
 Réserves et déclarations.
 Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
-et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
 http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.

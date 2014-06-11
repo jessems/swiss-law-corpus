@@ -4,8 +4,8 @@ sr: "0.191.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/435_431_431"
 title: "Convenzione di Vienna del 18 aprile 1961 sulle relazioni diplomatiche"
 lang: "it"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/435_431_431/20130201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1964-435_431_431-20130201-it-pdf-a.pdf"
+version: "2014-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/435_431_431/20140612/it/pdf-a/fedlex-data-admin-ch-eli-cc-1964-435_431_431-20140612-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 21 giugno 19632
 Istrumento di ratificazione depositato dalla Svizzera il 30 ottobre 1963
 Entrata in vigore per la Svizzera il 24 aprile 1964
 
-(Stato 1° febbraio 2013)
+(Stato 12 giugno 2014)
 
 Gli Stati Parte alla presente Convenzione,
 memori che fino dall’antichità i popoli di ogni paese riconoscono lo stato degli
@@ -63,7 +63,7 @@ RS 0.120
 
 0.191.01
 
-Relazioni diplomatiche
+Relazioni diplomatiche e consolari - Missioni speciali
 
 c.
 
@@ -136,7 +136,7 @@ ricevuto il gradimento dello Stato accreditatario.
 
 2
 
-Conv. di Vienna
+Relazioni diplomatiche. Conv. di Vienna
 
 0.191.01
 
@@ -180,7 +180,7 @@ giunta sul territorio dello Stato accreditatario.
 
 0.191.01
 
-Relazioni diplomatiche
+Relazioni diplomatiche e consolari - Missioni speciali
 
 2. Ove lo Stato accreditante neghi d’eseguire oppure non eseguisce entro un termine
 ragionevole le obbligazioni che gli spettano secondo il paragrafo 1, lo Stato accreditatario può ricusare di riconoscere la qualità di membro della missione alla persona
@@ -230,7 +230,7 @@ maniera uniforme.
 
 4
 
-Conv. di Vienna
+Relazioni diplomatiche. Conv. di Vienna
 
 0.191.01
 
@@ -280,7 +280,7 @@ Affari esteri dello Stato accreditatario o a un altro ministero convenuto.
 
 0.191.01
 
-Relazioni diplomatiche
+Relazioni diplomatiche e consolari - Missioni speciali
 
 2. Qualora nessun membro del personale diplomatico della missione sia presente
 nello Stato accreditatario, un membro del personale amministrativo e tecnico può,
@@ -314,7 +314,7 @@ negozia con lo Stato accreditante o il capomissione.
 
 6
 
-Conv. di Vienna
+Relazioni diplomatiche. Conv. di Vienna
 
 0.191.01
 
@@ -349,7 +349,7 @@ destinatario la valigia diplomatica affidatagli.
 
 0.191.01
 
-Relazioni diplomatiche
+Relazioni diplomatiche e consolari - Missioni speciali
 
 7. La valigia diplomatica può essere affidata al comandante d’un aeromobile commerciale che deve atterrare in un punto d’entrata autorizzato. Egli deve essere latore
 d’un documento ufficiale indicante il numero dei colli costituenti la valigia, ma non
@@ -390,7 +390,7 @@ dall’agente diplomatico fuori delle sue funzioni ufficiali nello Stato accredi
 
 8
 
-Conv. di Vienna
+Relazioni diplomatiche. Conv. di Vienna
 
 0.191.01
 
@@ -438,7 +438,7 @@ regionale o comunale, ma non:
 
 0.191.01
 
-Relazioni diplomatiche
+Relazioni diplomatiche e consolari - Missioni speciali
 
 a.
 
@@ -497,7 +497,7 @@ cittadini dello Stato accreditatario.
 
 10
 
-Conv. di Vienna
+Relazioni diplomatiche. Conv. di Vienna
 
 0.191.01
 
@@ -543,7 +543,7 @@ compiuti da tale persona nell’esercizio delle sue funzioni come membro della m
 
 0.191.01
 
-Relazioni diplomatiche
+Relazioni diplomatiche e consolari - Missioni speciali
 
 3. Morendo un membro della missione, i membri della sua famiglia continuano a
 godere dei privilegi e delle immunità che loro spettano fino al decorso di un termine
@@ -580,7 +580,7 @@ Stato accreditatario o per il tramite di esso, oppure con un altro ministero con
 
 12
 
-Conv. di Vienna
+Relazioni diplomatiche. Conv. di Vienna
 
 0.191.01
 
@@ -636,7 +636,7 @@ temporanea degli interessi e dei cittadini dello Stato terzo.
 
 0.191.01
 
-Relazioni diplomatiche
+Relazioni diplomatiche e consolari - Missioni speciali
 
 Art. 47
 1. Nell’applicare le disposizioni della presente Convenzione, lo Stato accreditatario
@@ -682,7 +682,7 @@ adesione.
 
 RS 0.193.501
 
-Conv. di Vienna
+Relazioni diplomatiche. Conv. di Vienna
 
 0.191.01
 
@@ -713,9 +713,9 @@ Fatto a Vienna, il diciotto aprile millenovecentosessantuno.
 
 0.191.01
 
-Relazioni diplomatiche
+Relazioni diplomatiche e consolari - Missioni speciali
 
-Campo d’applicazione il 1° febbraio 20135
+Campo d’applicazione il 12 giugno 20145
 Stati partecipanti
 
 Ratifica
@@ -747,19 +747,19 @@ Bolivia
 Bosnia e Erzegovina
 Botswana*
 Brasile
+Brunei
 Bulgaria* **
 Burkina Faso
 Burundi
 Cambogia*
 Camerun
-Canada**
+Canada*
 Capo Verde
 Ceca, Repubblica
 Ciad
 Cile
 Cina*
 Cipro
-Colombia
 
 6 ottobre
 8 febbraio
@@ -785,6 +785,7 @@ Colombia
 1° settembre
 11 aprile
 25 marzo
+24 maggio
 17 gennaio
 4 maggio
 1° maggio
@@ -797,7 +798,6 @@ Colombia
 9 gennaio
 25 novembre
 10 settembre
-5 aprile
 
 5
 
@@ -829,6 +829,7 @@ Entrata in vigore
 1993 S
 1969 A
 1965
+2013 A
 1968
 1987 A
 1968 A
@@ -841,7 +842,6 @@ Entrata in vigore
 1968
 1975 A
 1968 A
-1973
 
 5 novembre
 9 marzo
@@ -867,6 +867,7 @@ Entrata in vigore
 6 marzo
 11 maggio
 24 aprile
+23 giugno
 16 febbraio
 3 giugno
 31 maggio
@@ -879,7 +880,6 @@ Entrata in vigore
 8 febbraio
 25 dicembre
 10 ottobre
-5 maggio
 
 1965
 1988
@@ -905,6 +905,7 @@ Entrata in vigore
 1992
 1969
 1965
+2013
 1968
 1987
 1968
@@ -917,17 +918,16 @@ Entrata in vigore
 1968
 1975
 1968
-1973
 
-Completa quelli in RU 1974 1161, 1976 1462, 1977 1408, 1979 557, 1980 327,
-1981 2059, 1982 2075, 1984 412 1535, 1985 1258, 1987 416, 1988 1606, 1991 896,
-1993 2346, 2003 2414, 2006 4427, 2009 3183 e 2013 473.
+RU 1974 1161, 1976 1462, 1977 1408, 1979 557, 1980 327, 1981 2059, 1982 2075, 1984
+412 1535, 1985 1258, 1987 416, 1988 1606, 1991 896, 1993 2346, 2003 2414, 2006
+4427, 2009 3183, 2013 473 e 2014 1895.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
 0.191.01
 
-Conv. di Vienna
+Relazioni diplomatiche. Conv. di Vienna
 
 Stati partecipanti
 
@@ -936,6 +936,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Colombia
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
@@ -960,6 +961,7 @@ Filippine
 Finlandia
 Francia* **
 Gabon
+Gambia
 Georgia
 Germania* **
 Ghana
@@ -978,9 +980,8 @@ Haiti**
 Honduras
 India
 Indonesia
-Iran
-Iraq*
 
+5 aprile
 27 settembre
 11 marzo
 19 luglio
@@ -1005,6 +1006,7 @@ Iraq*
 9 dicembre
 31 dicembre
 2 aprile
+28 marzo
 12 luglio
 11 novembre
 28 giugno
@@ -1023,11 +1025,10 @@ Iraq*
 13 febbraio
 15 ottobre
 4 giugno
-3 febbraio
-15 ottobre
 
 Entrata in vigore
 
+1973
 2004 A
 1963 A
 1965
@@ -1052,6 +1053,7 @@ Entrata in vigore
 1969
 1970
 1964 A
+2013 A
 1993 A
 1964
 1962
@@ -1070,9 +1072,9 @@ Entrata in vigore
 1968 A
 1965 A
 1982 A
-1965
-1963
 
+5 maggio
+1973
 27 ottobre
 2004
 24 aprile
@@ -1115,6 +1117,8 @@ Entrata in vigore
 1971
 2 maggio
 1964
+27 aprile
+2013
 11 agosto
 1993
 11 dicembre 1964
@@ -1146,15 +1150,11 @@ Entrata in vigore
 14 novembre 1965
 4 luglio
 1982
-5 marzo
-1965
-24 aprile
-1964
 17
 
 0.191.01
 
-Relazioni diplomatiche
+Relazioni diplomatiche e consolari - Missioni speciali
 
 Stati partecipanti
 
@@ -1163,10 +1163,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Iran
+Iraq*
 Irlanda**
 Islanda
 Isole Marshall
-Israele
+Israele*
 Italia
 Kazakstan
 Kenya
@@ -1205,9 +1207,9 @@ Nauru
 Nepal*
 Nicaragua
 Niger
-Nigeria
-Norvegia
 
+3 febbraio
+15 ottobre
 10 maggio
 18 maggio
 9 agosto
@@ -1250,13 +1252,13 @@ Norvegia
 28 settembre
 31 ottobre
 5 dicembre
-19 giugno
-24 ottobre
 
 18
 
 Entrata in vigore
 
+1965
+1963
 1967
 1971 A
 1991 A
@@ -1299,9 +1301,11 @@ Entrata in vigore
 1965 A
 1975 A
 1962 A
-1967
-1967
 
+5 marzo
+1965
+24 aprile
+1964
 9 giugno
 1967
 17 giugno
@@ -1375,13 +1379,10 @@ Entrata in vigore
 30 novembre 1975
 24 aprile
 1964
-19 luglio
-1967
-23 novembre 1967
 
 0.191.01
 
-Conv. di Vienna
+Relazioni diplomatiche. Conv. di Vienna
 
 Stati partecipanti
 
@@ -1392,6 +1393,8 @@ successione (S)
 
 Entrata in vigore
 
+Nigeria
+Norvegia
 Nuova Zelanda**
 Oman
 Paesi Bassi
@@ -1401,6 +1404,7 @@ Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
 Sint Maarten
 Pakistan
+Palestina
 Panama
 Papua Nuova Guinea
 Paraguay
@@ -1431,21 +1435,26 @@ Slovenia
 Somalia
 Spagna
 Sri Lanka
-Stati Uniti**
+Stati Uniti d’America*
 Sudafrica
-Sudan*
-Suriname
-Svezia
 
+19 giugno
+24 ottobre
 23 settembre
 31 maggio
 
+1967
+1967
 1970
 1974 A
 
+19 luglio
+23 novembre
 23 ottobre
 30 giugno
 
+1967
+1967
 1970
 1974
 
@@ -1464,6 +1473,7 @@ Svezia
 7 settembre
 7 settembre
 29 marzo
+2 aprile
 4 dicembre
 4 dicembre
 23 dicembre
@@ -1496,13 +1506,11 @@ Svezia
 2 giugno
 13 novembre
 21 agosto
-13 aprile
-28 ottobre
-21 marzo
 
 1984 A
 1984 A
 1962
+2014 A
 1963
 1975 S
 1969 A
@@ -1535,13 +1543,11 @@ Svezia
 1978
 1972
 1989
-1981 A
-1992 A
-1967
 
 7 ottobre
 7 ottobre
 24 aprile
+2 maggio
 24 aprile
 16 settembre
 22 gennaio
@@ -1574,13 +1580,11 @@ Svezia
 2 luglio
 13 dicembre
 20 settembre
-13 maggio
-27 novembre
-20 aprile
 
 1984
 1984
 1964
+2014
 1964
 1975
 1970
@@ -1613,14 +1617,11 @@ Svezia
 1978
 1972
 1989
-1981
-1992
-1967
 19
 
 0.191.01
 
-Relazioni diplomatiche
+Relazioni diplomatiche e consolari - Missioni speciali
 
 Stati partecipanti
 
@@ -1629,6 +1630,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Sudan*
+Suriname
+Svezia
 Svizzera
 Swaziland
 Tagikistan
@@ -1654,6 +1658,9 @@ Yemen
 Zambia
 Zimbabwe
 
+13 aprile
+28 ottobre
+21 marzo
 30 ottobre
 25 aprile
 6 maggio
@@ -1686,6 +1693,9 @@ Zimbabwe
 
 Entrata in vigore
 
+1981 A
+1992 A
+1967
 1963
 1969 A
 1996 A
@@ -1711,6 +1721,9 @@ Entrata in vigore
 1975 S
 1991 A
 
+13 maggio
+27 novembre
+20 aprile
 24 aprile
 25 maggio
 5 giugno
@@ -1736,12 +1749,9 @@ Entrata in vigore
 24 ottobre
 12 giugno
 
-Riserve e dichiarazioni.
-Obiezioni.
-Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi originali
-si possono consultare sotto: http://treaties.un.org/ od ottenere presso il DDIP/DFAE,
-Sezione trattati internazionali, 3003 Berna.
-
+1981
+1992
+1967
 1964
 1969
 1996
@@ -1766,3 +1776,10 @@ Sezione trattati internazionali, 3003 Berna.
 1976
 1964
 1991
+
+Riserve e dichiarazioni.
+Obiezioni.
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. Il testo, in francese e
+inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
