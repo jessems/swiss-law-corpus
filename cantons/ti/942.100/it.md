@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "942.100"
 title: "Legge sugli esercizi alberghieri e sulla ristorazione"
 lang: "it"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/122571/it"
+version: "2014-06-13"
+source: "https://www.lexfind.ch/tolv/122574/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22103"
 format: "pdf"
 ---
@@ -275,9 +275,10 @@ Art. 35
 adibiti ai fumatori.
 3Il divieto di cui al cpv. 1 non si applica alle camere degli esercizi con alloggio.
 Interventi di controllo
+1
 Art. 36
-Gli agenti della polizia cantonale e della polizia comunale come pure i funzionari
-preposti dell’autorità cantonale possono:
+Gli agenti e gli assistenti della polizia cantonale e della polizia comunale come pure i
+funzionari preposti dell’autorità cantonale possono:
 a) ispezionare gli esercizi;
 b) accertare l’identità di chi vi si trova;
 c) ordinare lo sgombero dell’esercizio, qualora si verificassero disordini.
@@ -316,12 +317,14 @@ Ammonimento
 Art. 43
 Le infrazioni di lieve gravità sono punibili con l’ammonimento.
 Multe
+1
+
+Art. modificato dalla L 14.4.2014; in vigore dal 13.6.2014 - BU 2014, 296.
+
 1Le infrazioni alla legge e al regolamento di applicazione, sono punite con una multa da
 Art. 44
 un minimo di fr. 50.– ad un massimo di fr. 40’000.–.
-
 2L’importo minimo per le contravvenzioni relative alla vendita di bevande alcoliche ai sensi dell’art.
-
 24 e al divieto di fumo ai sensi dell’art. 35 è fissato a fr. 200.–.
 3Sono punibili:
 a) il gerente o chi lo sostituisce ai sensi dell’art. 22 cpv. 2;
@@ -329,6 +332,7 @@ b) il cliente quando non si attiene ai divieti stabiliti dalla presente legge o 
 gerente.
 4Al contravventore non domiciliato in Svizzera può essere chiesto un deposito cauzionale
 proporzionato alla gravità dei fatti oppure un’altra garanzia adeguata.
+
 Revoca
 Art. 45
 L’autorizzazione è revocata:
@@ -345,7 +349,7 @@ Art. 47
 giudicato inerenti alle violazioni delle norme previste dalla presente legge.
 2La pubblicazione avviene sul Foglio ufficiale.
 Competenze
-1
+2
 1Il municipio punisce le infrazioni relative agli ambiti di sua competenza; è applicabile la
 Art. 48
 legge organica comunale del 10 marzo 1987.
@@ -366,7 +370,7 @@ le sentenze ed i decreti di accusa aventi tratto a comportamenti illeciti.
 CAPITOLO XIV
 Procedura di ricorso
 In generale
-2
+3
 1Contro le decisioni dei municipi e del Dipartimento è dato ricorso al Consiglio di Stato.
 Art. 50
 È riservato l’art. 52.
@@ -374,21 +378,20 @@ Art. 50
 amministrativo.
 Art. 51
 
-3
+4
 
 …
 
 CAPITOLO XV
-Norme finali, transitorie e abrogative
-
-1
+2
 
 Art. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 368.
 Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 480.
-3
+4
 Art. abrogato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 368.
-2
+3
 
+Norme finali, transitorie e abrogative
 Competenze comunali
 Art. 52
 Il municipio disciplina mediante ordinanza le materie delegategli dalla presente legge.
@@ -431,10 +434,10 @@ Entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum la legge è pubblicata sul
 Art. 59
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato fissa la data dell’entrata in vigore. 4
+2Il Consiglio di Stato fissa la data dell’entrata in vigore. 5
 
 Pubblicata nel BU 2011, 135.
 
-4
+5
 
 Entrata in vigore: 1° aprile 2011 - BU 2011, 135.
