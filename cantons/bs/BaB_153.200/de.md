@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 153.200"
 title: "Reglement für die Institutionen und die Zentralen Dienste"
 lang: "de"
-version: "2007-03-11"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20153.200/versions/2958/show_as_json"
+version: "2014-06-13"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20153.200/versions/2962/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5118"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ BaB 153.200
 
 Reglement für die Institutionen und die Zentralen Dienste
 
-Vom 24. Mai 2005 (Stand 11. März 2007)
+Vom 24. Mai 2005 (Stand 13. Juni 2014)
 
 Der Bürgerrat der Stadt Basel
 
@@ -28,12 +28,12 @@ erlässt in Ausführung von § 14 Abs. 2 Ziff. 8a und 9, § 21b Abs. 2 und § 21
 <sup>2</sup> Es bestehen die folgenden Institutionen der Bürgergemeinde der Stadt Basel in Form einer selbständigen Stiftung des öffentlichen Rechts:
 
 - 1. das Bürgerspital Basel;
-- 2. die Sozialhilfe der Stadt Basel;
+- 2. \* …
 - 3. das Bürgerliche Waisenhaus.
 
 <sup>3</sup> Die Zentralen Dienste bilden die Geschäftsstelle von Bürgergemeinderat und Bürgerrat. \*
 
-<sup>4</sup> Vorbehalten bleiben besondere organisatorische Bestimmungen des Rahmenkontrakts «Sozialhilfe» sowie weiterer Vereinbarungen des Bürgergemeinderats oder des Bürgerrats mit Dritten mit organisatorischen Inhalten, namentlich von diesem Reglement abweichende Zuständigkeiten, und die Bestimmungen betreffend die Dienstverhältnisse und Besoldungen der Bürgergemeinde.
+<sup>4</sup> … \*
 
 # II. Aufgaben
 
@@ -58,7 +58,7 @@ erlässt in Ausführung von § 14 Abs. 2 Ziff. 8a und 9, § 21b Abs. 2 und § 21
 - 1. nimmt die von den Direktionen erlassenen und von den Leitungsausschüssen genehmigten Bestimmungen über die Organisation und die Zuständigkeiten zur Kenntnis und prüft, ob die Vorgaben des übergeordneten Rechts eingehalten werden;
 - 2. \* beschliesst Investitionen im Verwaltungsvermögen ab CHF 250'000 bis zu CHF 1 Million;
 - 3. \* beschliesst im Verwaltungsvermögen Rechtsgeschäfte über Eigentum und beschränkte dingliche Rechte an Grundstücken ab CHF 500'000 bis zu CHF 1'500'000, mit Zustimmung der Aufsichtskommission bis zu CHF 3'000'000;
-- 3a. \* beschliesst Anlagen im Finanzvermögen in Immobilien und Mobilien ab CHF 500'000;
+- 3a. \* der Bürgerrat beschliesst Anlagen im Finanzvermögen in Immobilien und Mobilien sowie Rechtsgeschäfte über beschränkte dingliche Rechte an Grundstücken ab CHF 500'000;
 - 4. bestimmt auf Antrag der Institutionen und der Zentralen Dienste die Revisionsstelle und legt auf deren Antrag das Revisionsmandat fest;
 - 5. nimmt die Zuständigkeiten gemäss Personalrecht der Bürgergemeinde wahr;
 - 6. entscheidet Personalrekurse in zweiter Instanz;
@@ -70,7 +70,7 @@ erlässt in Ausführung von § 14 Abs. 2 Ziff. 8a und 9, § 21b Abs. 2 und § 21
 <sup>1</sup> Es werden als Departemente geführt:
 
 - 1. das Bürgerspital Basel;
-- 2. die Sozialhilfe der Stadt Basel;
+- 2. \* …
 - 3. das Bürgerliche Waisenhaus;
 - 4. die Zentralen Dienste.
 
@@ -84,15 +84,13 @@ erlässt in Ausführung von § 14 Abs. 2 Ziff. 8a und 9, § 21b Abs. 2 und § 21
 
 <sup>2</sup> Diese bestehen aus der Departementsvorsteherin oder dem Departementsvorsteher, der Statthalterin oder dem Statthalter und der Direktorin oder dem Direktor.
 
-<sup>3</sup>
-
-Die Leitungsausschüsse
+<sup>3</sup> Die Leitungsausschüsse
 
 - 1. bereiten die Geschäfte zuhanden des Bürgerrats und des Bürgergemeinderats vor;
 - 2. genehmigen die Bestimmungen der Direktionen über die Organisation und die Zuständigkeiten der Institutionen beziehungsweise der Zentralen Dienste;
 - 3. \* beschliessen im Verwaltungsvermögen Investitionen ab CHF 100'000 bis zu CHF 250'000;
 - 3a. \* beschliessen im Verwaltungsvermögen Rechtsgeschäfte über Eigentum und beschränkte dingliche Rechte an Grundstücken ab CHF 100'000 bis zu CHF 500'000;
-- 4. \* beschliessen Anlagen im Finanzvermögen in Immobilen und Mobilien ab CHF 100'000 bis zu CHF 500'000;
+- 4. \* die Leitungsausschüsse beschliessen Anlagen im Finanzvermögen in Immobilien und Mobilien sowie Rechtsgeschäfte über beschränkte dingliche Rechte an Grundstücken ab CHF 100'000 bis zu CHF 500'000;
 - 5. setzen die Taxen für die Inanspruchnahme von Leistungen der Institutionen und der Zentralen Dienste fest;
 - 6. genehmigen Veränderungen des Soll-Stellenplans;
 - 7. legen die Zuständigkeit zum Entscheid über Personalrekurse in erster Instanz fest;
@@ -111,27 +109,13 @@ Die Leitungsausschüsse
 - 5. bestimmen im Rahmen der Vorgaben die Organisation und die Zuständigkeiten ihrer Institution beziehungsweise der Zentralen Dienste unter Vorbehalt der Genehmigung durch die Leitungsausschüsse;
 - 6. legen fest, wer Verfügungen erlassen kann;
 - 7. \* beschliessen im Verwaltungsvermögen Investitionen sowie Rechtsgeschäfte über Eigentum und beschränkte dingliche Rechte an Grundstücken bis zu CHF 100'000, vorbehalten bleibt eine vom Leitungsausschuss übertragene weitergehende Delegation von ihm zustehenden Kompetenzen;
-- 7a. \* beschliessen Anlagen im Finanzvermögen in Immobilen und Mobilien bis zu CHF 100'000, vorbehalten bleibt eine vom Leitungsausschuss übertragene weitergehende Delegation von ihm zustehenden Kompetenzen;
+- 7a. \* die Direktionen beschliessen Anlagen im Finanzvermögen in Immobilien und Mobilien sowie Rechtsgeschäfte über beschränkte dingliche Rechte an Grundstücken bis zu CHF 100'000, vorbehalten bleibt eine vom Leitungsausschuss übertragene weitergehende Delegation von ihm zustehenden Kompetenzen;
 - 7b. \* beschliessen Anlagen in Geld und Wertpapieren unter Einhaltung der Anlagevorschriften abschliessend;
 - 8. schaffen im Rahmen der bewilligten Mittel und unter Vorbehalt der Genehmigung von Änderungen des Soll-Stellenplans durch die Leistungsausschüsse Stellen und heben Stellen auf;
 - 9. nehmen alle Zuständigkeiten wahr, die nicht ausdrücklich einem anderen Organ zustehen;
 - 10. \* entscheiden im Einzelfall im Rahmen der Bestimmungen des Stifters über die der Institution bzw. den Zentralen Diensten gewidmeten unselbständigen Stiftungen und Fonds bis zu dem vom Leitungsausschuss übertragenen Kompetenzbetrag.
 
-###### § 8 Besondere Bestimmungen für die Sozialhilfe
-
-<sup>1</sup> Aufgrund des Rahmenvertrages mit dem Kanton bestehen in der Sozialhilfe in Abweichung zu diesem Reglement die folgenden Organe:
-
-- 1. der Verwaltungsrat;
-- 2. der Delegationsrat;
-- 3. die Leitung der Sozialhilfestelle (als Direktion).
-
-<sup>2.</sup> Die Zuständigkeiten dieser Organe richten sich nach dem Rahmenvertrag.
-
-<sup>3</sup> Der Delegationsrat besteht aus den Verwaltungsratsmitgliedern der Bürgergemeinde; er
-
-- 1. verfügt über das der Institution gewidmete Vermögen unselbständiger Stiftungen und Fonds mit Einschluss des Ertrags im Rahmen der Bestimmungen des Stifters abschliessend;
-- 2. entscheidet Personalrekurse in erster Instanz;
-- 3. nimmt zusammen mit der Direktorin oder dem Direktor die Zuständigkeiten des Leitungsausschusses wahr, soweit aufgrund des Rahmenvertrags nicht der Verwaltungsrat zuständig ist.
+###### § 8 \* …
 
 # V. Controlling
 
@@ -263,14 +247,11 @@ KB 24.12.2005
 | 13.02.2007 | 11.03.2007 | § 3 | totalrevidiert | - |
 | 13.02.2007 | 11.03.2007 | § 4 Abs. 1, lit. 2. | geändert | - |
 | 13.02.2007 | 11.03.2007 | § 4 Abs. 1, lit. 3. | geändert | - |
-| 13.02.2007 | 11.03.2007 | § 4 Abs. 1, lit. 3a. | eingefügt | - |
 | 13.02.2007 | 11.03.2007 | § 4 Abs. 1, lit. 8. | eingefügt | - |
 | 13.02.2007 | 11.03.2007 | § 6 Abs. 3, lit. 3. | geändert | - |
 | 13.02.2007 | 11.03.2007 | § 6 Abs. 3, lit. 3a. | eingefügt | - |
-| 13.02.2007 | 11.03.2007 | § 6 Abs. 3, lit. 4. | geändert | - |
 | 13.02.2007 | 11.03.2007 | § 6 Abs. 3, lit. 8. | eingefügt | - |
 | 13.02.2007 | 11.03.2007 | § 7 Abs. 2, lit. 7. | geändert | - |
-| 13.02.2007 | 11.03.2007 | § 7 Abs. 2, lit. 7a. | eingefügt | - |
 | 13.02.2007 | 11.03.2007 | § 7 Abs. 2, lit. 7b. | eingefügt | - |
 | 13.02.2007 | 11.03.2007 | § 7 Abs. 2, lit. 10. | eingefügt | - |
 | 13.02.2007 | 11.03.2007 | § 10 Abs. 1, lit. 4. | geändert | - |
@@ -279,26 +260,37 @@ KB 24.12.2005
 | 13.02.2007 | 11.03.2007 | § 17 Abs. 2 | geändert | - |
 | 13.02.2007 | 11.03.2007 | § 17 Abs. 3 | geändert | - |
 | 13.02.2007 | 11.03.2007 | § 19 Abs. 2 | geändert | - |
+| 13.05.2014 | 13.06.2014 | § 1 Abs. 2, lit. 2. | aufgehoben | - |
+| 13.05.2014 | 13.06.2014 | § 1 Abs. 4 | aufgehoben | - |
+| 13.05.2014 | 13.06.2014 | § 4 Abs. 1, lit. 3a. | geändert | - |
+| 13.05.2014 | 13.06.2014 | § 5 Abs. 1, lit. 2. | aufgehoben | - |
+| 13.05.2014 | 13.06.2014 | § 6 Abs. 3, lit. 4. | geändert | - |
+| 13.05.2014 | 13.06.2014 | § 7 Abs. 2, lit. 7a. | geändert | - |
+| 13.05.2014 | 13.06.2014 | § 8 | aufgehoben | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.05.2005 | 01.01.2006 | Erstfassung | KB 24.12.2005 |
+| § 1 Abs. 2, lit. 2. | 13.05.2014 | 13.06.2014 | aufgehoben | - |
 | § 1 Abs. 3 | 13.02.2007 | 11.03.2007 | geändert | - |
+| § 1 Abs. 4 | 13.05.2014 | 13.06.2014 | aufgehoben | - |
 | § 3 | 13.02.2007 | 11.03.2007 | totalrevidiert | - |
 | § 4 Abs. 1, lit. 2. | 13.02.2007 | 11.03.2007 | geändert | - |
 | § 4 Abs. 1, lit. 3. | 13.02.2007 | 11.03.2007 | geändert | - |
-| § 4 Abs. 1, lit. 3a. | 13.02.2007 | 11.03.2007 | eingefügt | - |
+| § 4 Abs. 1, lit. 3a. | 13.05.2014 | 13.06.2014 | geändert | - |
 | § 4 Abs. 1, lit. 8. | 13.02.2007 | 11.03.2007 | eingefügt | - |
+| § 5 Abs. 1, lit. 2. | 13.05.2014 | 13.06.2014 | aufgehoben | - |
 | § 6 Abs. 3, lit. 3. | 13.02.2007 | 11.03.2007 | geändert | - |
 | § 6 Abs. 3, lit. 3a. | 13.02.2007 | 11.03.2007 | eingefügt | - |
-| § 6 Abs. 3, lit. 4. | 13.02.2007 | 11.03.2007 | geändert | - |
+| § 6 Abs. 3, lit. 4. | 13.05.2014 | 13.06.2014 | geändert | - |
 | § 6 Abs. 3, lit. 8. | 13.02.2007 | 11.03.2007 | eingefügt | - |
 | § 7 Abs. 2, lit. 7. | 13.02.2007 | 11.03.2007 | geändert | - |
-| § 7 Abs. 2, lit. 7a. | 13.02.2007 | 11.03.2007 | eingefügt | - |
+| § 7 Abs. 2, lit. 7a. | 13.05.2014 | 13.06.2014 | geändert | - |
 | § 7 Abs. 2, lit. 7b. | 13.02.2007 | 11.03.2007 | eingefügt | - |
 | § 7 Abs. 2, lit. 10. | 13.02.2007 | 11.03.2007 | eingefügt | - |
+| § 8 | 13.05.2014 | 13.06.2014 | aufgehoben | - |
 | § 10 Abs. 1, lit. 4. | 13.02.2007 | 11.03.2007 | geändert | - |
 | Titel VI. | 13.02.2007 | 11.03.2007 | geändert | - |
 | § 16 | 13.02.2007 | 11.03.2007 | totalrevidiert | - |
