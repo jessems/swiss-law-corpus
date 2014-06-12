@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "943.100"
 title: "Legge sui campeggi"
 lang: "it"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/100419/it"
+version: "2014-06-13"
+source: "https://www.lexfind.ch/tolv/100425/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19589"
 format: "pdf"
 ---
 
-11.3.2.2
+943.100
+
 Legge
 sui campeggi
 (del 26 gennaio 2004)
@@ -33,24 +34,20 @@ Principio
 Art. 2
 2Fa eccezione al principio di cui al cpv. 1 l’attendamento a scopo di bivacco in montagna.
 Campeggiare; definizione
-1
-Art. 3
+Art. 31
 Sono considerati «campeggiare» la sosta e il pernottamento temporaneo al di fuori del
 proprio domicilio, utilizzando in particolare installazioni mobili quali tende, «roulottes»,
 «motorhomes».
 Installazioni mobili
-2
 1Nei campeggi, è ammesso unicamente lo stazionamento di installazioni mobili, che
-Art. 4
+Art. 42
 durante il periodo di permanenza non possono restare inoccupate per più di cinque giorni
 consecutivi.
 Rimane riservato quanto previsto dall’art. 4a.
 2Il Consiglio di Stato, in casi eccezionali e per un periodo transitorio, può prolungare sino a sette
 giorni il periodo stabilito dal cpv. 1.
 Installazioni fisse
-3
-1Nei campeggi di vacanza è possibile riservare una porzione dell’area attrezzata e
-Art. 4a
+Art. 4a3 1Nei campeggi di vacanza è possibile riservare una porzione dell’area attrezzata e
 destinata stabilmente al soggiorno di ospiti all’installazione di bungalow fissi (costruzioni leggere o
 prefabbricati) di proprietà dei campeggi.
 2Quest’area deve risultare complementare rispetto alla parte rimanente del campeggio e,
@@ -69,14 +66,15 @@ Zone riservate a campeggio
 1I campeggi sono ammessi solo in zone riservate a tale scopo da un piano regolatore
 Art. 6
 comunale o piano di utilizzazione cantonale.
+Art. modificato dala L 25.9.2012; in vigore dal 1.1.2013 - BU 2012, 553.
+Art. modificato dala L 25.9.2012; in vigore dal 1.1.2013 - BU 2012, 553.
+3 Art. introdotto dalla L 25.9.2012; in vigore dal 1.1.2013 - BU 2012, 553.
 1
-
-Art. modificato dala L 25.9.2012; in vigore dal 1.1.2013 - BU 2012, 553.
-Art. modificato dala L 25.9.2012; in vigore dal 1.1.2013 - BU 2012, 553.
-3
-Art. introdotto dalla L 25.9.2012; in vigore dal 1.1.2013 - BU 2012, 553.
 2
 
+1
+
+943.100
 2Fanno eccezione a questo principio i campeggi occasionali.
 
 Domanda di costruzione
@@ -86,8 +84,7 @@ dettagliate della sistemazione, dell’organizzazione e dell’equipaggiamento d
 un rapporto tecnico esplicativo.
 2Il regolamento stabilisce le modalità e precisa il contenuto del piano globale.
 Permanenza prolungata
-4
-Art. 8
+Art. 84
 Quando il piano regolatore e il piano globale di cui all’art. 7 cpv. 1 lo prevedono è
 possibile destinare un’area del campeggio, non superiore al 30% del numero dei posti totali, allo
 stazionamento di installazioni mobili che possono restare inoccupate per più giorni o di
@@ -110,8 +107,7 @@ Chiusura temporanea
 Art. 12
 «motorhomes» devono essere liberi; restano riservate la possibilità del deposito di «roulottes» e
 «motorhomes» sull’area adibita a questo scopo e indicata sul piano globale, così come le
-5
-installazioni fisse di cui all’art. 4a.
+installazioni fisse di cui all’art. 4a.5
 2Il Municipio competente può concedere, di volta in volta, deroghe a quanto prescritto al cpv. 1
 qualora siano date sufficienti garanzie riguardo al mantenimento delle «roulottes» e
 «motorhomes» in installazioni mobili.
@@ -128,22 +124,22 @@ Requisiti del titolare
 Art. 14
 o unione di persone, dev’essere solvibile e non condannato alla pena detentiva o alla pena
 pecuniaria per reati intenzionali a meno che la condanna non sia eliminata dal casellario
-6
-giudiziale.
+giudiziale.6
 2Il Municipio può assumere presso uffici pubblici ulteriori informazioni.
 Assicurazione obbligatoria
 Art. 15
 Il titolare deve stipulare un’assicurazione per le conseguenze derivanti dalla
 responsabilità civile. Il regolamento stabilisce le prestazioni minime.
 Requisiti del gerente
-4
-
 Art. modificato dalla L 25.9.2012; in vigore dal 1.1.2013 - BU 2012, 553.
 Cpv. modificato dalla L 25.9.2012; in vigore dal 1.1.2013 - BU 2012, 553.
-6
-Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 21.
+6 Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 21.
+4
 5
 
+2
+
+943.100
 1Il gerente, in proprio o per conto del titolare, deve possedere i requisiti indicati per il
 Art. 16
 titolare.
@@ -160,9 +156,7 @@ L’autorizzazione può essere sospesa, qualora non siano adempiuti i requisiti 
 di regolamento per l’ottenimento della stessa o quando intervengano temporaneamente situazioni
 di pericolo.
 Estinzione dell’autorizzazione
-7
-1L’autorizzazione si estingue:
-Art. 19
+Art. 197 1L’autorizzazione si estingue:
 a) con la morte del titolare o lo scioglimento della persona giuridica o la divisione dell’unione di
 persone;
 b) con la rinuncia del titolare;
@@ -192,21 +186,25 @@ Servizi igienici
 Art. 22
 2Il regolamento di applicazione ne stabilisce il numero e le caratteristiche.
 Controlli
-1Quando le circostanze lo richiedono, gli agenti della polizia cantonale e comunale
-Art. 23
-possono:
+Art. 238 1Quando le circostanze lo richiedono, gli agenti e gli assistenti della polizia cantonale e
+comunale possono:
 a) ispezionare i campeggi;
 b) verificare i dati personali di chi si trova;
 c) allontanare i campeggiatori che provocano disordini.
-2Il titolare rispettivamente il gerente presta la sua collaborazione agli agenti di polizia e ai preposti
-ai controlli designati dalle autorità cantonali, comunali e dagli Enti turistici.
+2Il titolare rispettivamente il gerente presta la sua collaborazione agli agenti e agli assistenti di
+polizia nonché ai preposti ai controlli designati dalle autorità cantonali, comunali e dagli Enti
+turistici.
 Capitolo V
 Tasse
-Tassa di rilascio
 7
+8
 
 Art. modificato dalla L 25.9.2012; in vigore dal 1.1.2013 - BU 2012, 553.
+Art. modificato dalla L 14.4.2014; in vigore dal 13.6.2014 - BU 2014, 296.
+3
 
+943.100
+Tassa di rilascio
 Art. 24
 Per il rilascio dell’autorizzazione è prelevata una tassa da un minimo di fr. 200.-- ad un
 massimo di fr. 5000.-- secondo il genere e l’importanza del campeggio.
@@ -240,9 +238,7 @@ b) quando, dopo un provvedimento di sospensione, si persiste o si ricade nella s
 per la quale era stata sospesa l’autorizzazione o non si provvede a rimuovere il motivo che ha
 causato la sospensione.
 Autorità di ricorso
-8
-1Contro le decisioni del Municipio l’interessato può ricorrere al Consiglio di Stato.
-Art. 30
+Art. 309 1Contro le decisioni del Municipio l’interessato può ricorrere al Consiglio di Stato.
 2Contro le decisioni del Consiglio di Stato è data facoltà di ricorso al Tribunale cantonale
 amministrativo.
 Capitolo VII
@@ -254,12 +250,13 @@ Entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata
 Art. 32
 nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa l’entrata in vigore. 9
-
+2Il Consiglio di Stato ne fissa l’entrata in vigore.10
 Pubblicata nel BU 2004, 199.
 
-8
 9
+10
+
+4
 
 Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 480.
 Entrata in vigore: 1° giugno 2004 - BU 2004, 202.
