@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2014-06-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140603/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140603-de-pdf-a.pdf"
+version: "2014-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140613/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140613-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 3. Juni 2014)
+vom 16. Mai 2007 (Stand am 13. Juni 2014)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -264,7 +264,8 @@ vom 11. Nov. 2013 (AS 2013 4089), vom 13. Nov. 2013 (AS 2013 4093), vom 11. Dez.
 2013 (AS 2013 5345), vom 7. Jan. 2014 (AS 2014 203), vom 24. Jan. 2014 (AS 2014
 391), vom 18. Febr. 2014 (AS 2014 509), vom 4. März 2014 (AS 2014 567), vom 13.
 März 2014 (AS 2014 705), vom 2. April 2014 (AS 2014 873), vom 15. Mai 2014 (AS
-2014 1209) und vom 26. Mai 2014, in Kraft seit 3. Juni 2014 (AS 2014 1265).
+2014 1209), vom 26. Mai 2014 (AS 2014 1265) und vom 12. Juni 2014, in Kraft seit 13.
+Juni 2014 (AS 2014 1711).
 
 916.443.106
 
@@ -296,8 +297,8 @@ Einfuhr von lebenden Equiden sowie von Equidensperma,
 -eizellen und -embryonen zulassen, und zur Änderung der
 Entscheidungen 93/195/EWG und 94/63/EG, ABl. L 73 vom
 11.3.2004, S. 1;
-zuletzt geändert durch Durchführungsbeschluss 2014/127/EU,
-ABl. L 70 vom 11.3.2014, S. 28.
+zuletzt geändert durch Durchführungsbeschluss 2014/332/EU,
+ABl. L 167 vom 4.6.2014, S. 52.
 
 4. Geflügel; Eintagsküken;
 Bruteier; spezifiziert
@@ -744,8 +745,8 @@ des Rates aufgeführten Gebiete, Fassung gemäss ABl. L 32 vom
 Entscheidung 92/260/EWG der Kommission vom
 10. April 1992 über die tierseuchenrechtlichen Bedingungen
 und die Beurkundung für die zeitweilige Zulassung registrierter Pferde, ABl. L 130 vom 15.5.1992, S. 67;
-zuletzt geändert durch Durchführungsbeschluss 2013/718/EU,
-ABl. L 326 vom 6.12.2013, S. 49.
+zuletzt geändert durch Durchführungsbeschluss 2014/332/EU,
+ABl. L 167 vom 4.6.2014, S. 52.
 Entscheidung 2008/698/EG der Kommission vom
 8. August 2008 über die vorübergehende Zulassung und die
 Einfuhr registrierter Pferde aus Südafrika in die Gemeinschaft,
@@ -792,8 +793,8 @@ Entscheidung 93/197/EWG der Kommission vom
 und die Beurkundung für die Einfuhr von registrierten Equiden
 sowie Zucht- und Nutzequiden, ABl. L 86 vom 6.4.1993,
 S. 16;
-zuletzt geändert durch Durchführungsbeschluss 2013/718/EU,
-ABl. L 326 vom 6.12.2013, S. 49.
+zuletzt geändert durch Durchführungsbeschluss 2014/332/EU,
+ABl. L 167 vom 4.6.2014, S. 52.
 
 7. Geflügel; Eintagsküken;
 Bruteier; spezifiziert pathogenfreie Eier; Fleisch, Hackfleisch und Separatorenfleisch von Geflügel,
