@@ -4,8 +4,8 @@ sr: "0.748.112.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/1588_1588_1588"
 title: "Mehrseitige Vereinbarung vom 12. Februar 1981 über Flugsicherungs-Streckengebühren (mit Beilagen)"
 lang: "de"
-version: "2006-08-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1588_1588_1588/20060831/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1588_1588_1588-20060831-de-pdf-a.pdf"
+version: "2014-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1588_1588_1588/20140613/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1588_1588_1588-20140613-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 30. September 19822
 Schweizerische Ratifikationsurkunde hinterlegt am 9. Februar 1983
 In Kraft getreten für die Schweiz am 1. Januar 1986
 
-(Stand am 20. Februar 2007)
+(Stand am 13. Juni 2014)
 
 Die Bundesrepublik Deutschland, die Republik Österreich, das Königreich Belgien,
 Spanien, die Französische Republik, das Vereinigte Königreich Grossbritannien und
@@ -109,10 +109,9 @@ fest;
 
 c)
 
-sie genehmigt für jeden Erhebungszeitraum den Deckungssatz für die in
-Absatz 1 Buchstabe a dieses Artikels genannten Kosten;
+sie genehmigt für jeden Erhebungszeitraum den Deckungssatz für die in Absatz 1 Buchstabe a dieses Artikels genannten Kosten;
 
-Flugsicherungs-Streckengebühren
+Flugsicherungs-Streckengebühren. Mehrseitige Vereinb.
 
 0.748.112.12
 
@@ -198,10 +197,11 @@ befolgen kann, hat der Erweiterten Kommission diese Gründe in einer Erklärung 
 
 b)
 
-Beschlüsse nach Artikel 3 Absatz 2 Buchstaben i und j bedürfen der Zweidrittelmehrheit der abgegebenen Stimmen, wobei diese Stimmen die
-gewogene Mehrheit der Mitgliedstaaten der EUROCONTROL umfassen
-müssen, wie sie sich aus den Bestimmungen in Beilage 2 dieser Vereinbarung ergibt. EUROCONTROL teilt den Vertragsstaaten, die nicht Mitgliedstaaten der EUROCONTROL sind, alljährlich die Zahl der Stimmen mit,
-über die die Mitgliedstaaten der EUROCONTROL nach diesen Bestimmungen verfügen;
+Beschlüsse nach Artikel 3 Absatz 2 Buchstaben i und j bedürfen der Zweidrittelmehrheit der abgegebenen Stimmen, wobei diese Stimmen die gewogene Mehrheit der Mitgliedstaaten der EUROCONTROL umfassen müssen,
+wie sie sich aus den Bestimmungen in Beilage 2 dieser Vereinbarung ergibt.
+EUROCONTROL teilt den Vertragsstaaten, die nicht Mitgliedstaaten der
+EUROCONTROL sind, alljährlich die Zahl der Stimmen mit, über die die
+Mitgliedstaaten der EUROCONTROL nach diesen Bestimmungen verfügen;
 
 c)
 
@@ -217,8 +217,7 @@ Kommission durch einmütige Zustimmung aller Vertragsstaaten.
 
 b)
 
-In dem in Artikel 5 Absatz 1 Buchstabe c genannten Fall beschliesst der
-Erweiterte Ausschuss jedoch nach Absatz 1 Buchstabe b dieses Artikels.
+In dem in Artikel 5 Absatz 1 Buchstabe c genannten Fall beschliesst der Erweiterte Ausschuss jedoch nach Absatz 1 Buchstabe b dieses Artikels.
 
 Art. 7
 EUROCONTROL legt nach den geltenden Bestimmungen die FlugsicherungsStreckengebühren fest, die für jeden Flug in dem in Artikel 1 genannten Luftraum
@@ -231,7 +230,7 @@ der Luftfahrzeughalter war.
 
 4
 
-Flugsicherungs-Streckengebühren
+Flugsicherungs-Streckengebühren. Mehrseitige Vereinb.
 
 0.748.112.12
 
@@ -248,8 +247,7 @@ EUROCONTROL selbst oder auf ihr Ersuchen von einem Vertragsstaat eingeleitet.
 durchgeführt.
 3. Jeder Vertragsstaat teilt EUROCONTROL die bei ihm anzuwendenden Verfahren sowie die zuständigen Gerichte oder Verwaltungsbehörden mit.
 Art. 13
-Das Verfahren zur Einziehung wird im Gebiet des Vertragsstaates anhängig
-gemacht, in dem
+Das Verfahren zur Einziehung wird im Gebiet des Vertragsstaates anhängig gemacht, in dem
 a)
 
 der Schuldner seinen Wohnsitz oder Sitz hat;
@@ -282,8 +280,7 @@ rechtskräftige gerichtliche Entscheidungen;
 b)
 
 Entscheidungen/Entscheide einer Verwaltungsbehörde, gegen die gerichtlicher Rechtsschutz möglich war, aber infolge Abweisung der Beschwerde
-durch ein rechtskräftig gewordenes Gerichtsurteil, Zurückziehung der
-Beschwerde oder Fristablauf nicht mehr möglich ist.
+durch ein rechtskräftig gewordenes Gerichtsurteil, Zurückziehung der Beschwerde oder Fristablauf nicht mehr möglich ist.
 5
 
 0.748.112.12
@@ -310,8 +307,7 @@ Rechtsschutzmöglichkeiten ausschöpfen konnte;
 
 d)
 
-ein zuvor angestrengtes Verfahren über dieselben Gebühren bei einem
-Gericht oder einer Verwaltungsbehörde des ersuchten Staates anhängig ist;
+ein zuvor angestrengtes Verfahren über dieselben Gebühren bei einem Gericht oder einer Verwaltungsbehörde des ersuchten Staates anhängig ist;
 
 e)
 
@@ -324,8 +320,7 @@ f)
 das Gericht oder die Verwaltungsbehörde des Ursprungsstaates bei ihrer
 Entscheidung/ihrem Entscheid hinsichtlich einer Vorfrage, die den Personenstand, die Rechts- und Handlungsfähigkeit sowie die gesetzliche Vertretung einer natürlichen Person, die ehelichen Güterstände, das Gebiet des
 Erbrechts einschliesslich des Testamentsrechts betrifft, sich in Widerspruch
-zu einer Vorschrift des internationalen Privatrechts des ersuchten Staates
-gesetzt hat, es sei denn, dass die Entscheidung/der Entscheid nicht zu einem
+zu einer Vorschrift des internationalen Privatrechts des ersuchten Staates gesetzt hat, es sei denn, dass die Entscheidung/der Entscheid nicht zu einem
 anderen Ergebnis geführt hätte, wenn die Vorschriften des internationalen
 Privatrechts dieses Staates angewendet worden wären.
 
@@ -347,24 +342,20 @@ eine Ausfertigung der Entscheidung/des Entscheids;
 b)
 
 bei einer im Versäumnisverfahren ergangenen gerichtlichen Entscheidung
-die Urschrift oder eine beglaubigte Abschrift der Urkunde, aus der sich
-ergibt, dass das den Rechtsstreit einleitende Schriftstück dem Schuldner
-rechtzeitig zugestellt worden ist;
+die Urschrift oder eine beglaubigte Abschrift der Urkunde, aus der sich ergibt, dass das den Rechtsstreit einleitende Schriftstück dem Schuldner rechtzeitig zugestellt worden ist;
 
-Flugsicherungs-Streckengebühren
+Flugsicherungs-Streckengebühren. Mehrseitige Vereinb.
 
 0.748.112.12
 
 c)
 
-bei einer Entscheidung/einem Entscheid einer Verwaltungsbehörde eine
-Urkunde, aus der sich ergibt, dass die in Artikel 15 genannten Erfordernisse
-erfüllt worden sind;
+bei einer Entscheidung/einem Entscheid einer Verwaltungsbehörde eine Urkunde, aus der sich ergibt, dass die in Artikel 15 genannten Erfordernisse erfüllt worden sind;
 
 d)
 
-die Urkunde, aus der sich ergibt, dass die Entscheidung/der Entscheid im
-Ursprungsstaat vollstreckbar ist und dem Schuldner rechtzeitig zugestellt worden ist;
+die Urkunde, aus der sich ergibt, dass die Entscheidung/der Entscheid im Ursprungsstaat vollstreckbar ist und dem Schuldner rechtzeitig zugestellt worden
+ist;
 
 2. Auf Verlangen des Gerichts oder der Verwaltungsbehörde des ersuchten Staates
 ist eine ordnungsgemäss beglaubigte Übersetzung der Urkunden vorzulegen. Die
@@ -383,8 +374,7 @@ Fall nach Artikel 20. Die dem Vertragsstaat entstandenen Einziehungskosten werde
 von EUROCONTROL getragen.
 Art. 22
 Die zuständigen Behörden der Vertragsstaaten arbeiten zum Zweck der Festlegung
-und Einziehung der Flugsicherungs-Streckengebühren mit EUROCONTROL
-zusammen.
+und Einziehung der Flugsicherungs-Streckengebühren mit EUROCONTROL zusammen.
 Art. 23
 Wenn der Erweiterte Ausschuss einstimmig beschliesst, das Verfahren zur Einziehung einer Gebühr aufzugeben, können die betroffenen Vertragsstaaten alle ihnen
 geeignet erscheinenden Massnahmen treffen. In diesem Fall sind die Bestimmungen
@@ -417,9 +407,7 @@ dies für angemessen hält.
 5. Die Entscheidungen des Schiedsgerichts sind für die streitenden Parteien verbindlich.
 Art. 26
 Diese Vereinbarung tritt an die Stelle der Mehrseitigen Vereinbarung über die Erhebung von Streckennavigationsgebühren vom 8. September 1970.
-Diese Bestimmung hat keine Auswirkungen auf Abkommen zwischen EUROCONTROL und einem Nichtmitgliedstaat über die Einziehung von FlugsicherungsStreckengebühren hinsichtlich des in Artikel 1 genannten Luftraums; solche
-Abkommen bleiben in Kraft, bis dieser Staat Vertragspartei dieser Vereinbarung
-wird.
+Diese Bestimmung hat keine Auswirkungen auf Abkommen zwischen EUROCONTROL und einem Nichtmitgliedstaat über die Einziehung von FlugsicherungsStreckengebühren hinsichtlich des in Artikel 1 genannten Luftraums; solche Abkommen bleiben in Kraft, bis dieser Staat Vertragspartei dieser Vereinbarung wird.
 Art. 27
 1. Diese Vereinbarung liegt vor ihrem Inkrafttreten für jeden Staat zur Unterzeichnung auf, der zum Zeitpunkt der Unterzeichnung am System der Einziehung der
 Flugsicherungs-Streckengebühren teilnimmt oder der mit einmütiger Zustimmung
@@ -432,7 +420,7 @@ bezeichnet, gilt gleichzeitig als Ratifikation dieser Vereinbarung.
 
 8
 
-Flugsicherungs-Streckengebühren
+Flugsicherungs-Streckengebühren. Mehrseitige Vereinb.
 
 0.748.112.12
 
@@ -493,10 +481,9 @@ Texten ist der Wortlaut in französischer Sprache massgebend.
 SR 0.120
 SR 0.748.0
 
+Flugsicherungs-Streckengebühren. Mehrseitige Vereinb.
+
 0.748.112.12
-
-Flugsicherungs-Streckengebühren
-
 Beilage 1
 
 Fluginformationsgebiete
@@ -579,7 +566,7 @@ Art. 19 der Anlage 1 zum Übereinkommen (Satzung der Agentur)
 
 Siehe SR 0.748.05
 
-Flugsicherungs-Streckengebühren
+Flugsicherungs-Streckengebühren. Mehrseitige Vereinb.
 
 0.748.112.12
 
@@ -610,7 +597,6 @@ einziehen.
 Flugs der Luftfahrzeughalter war. Ist der Luftfahrzeughalter nicht bekannt, so gilt
 der Eigentümer des Luftfahrzeugs so lange als der Luftfahrzeughalter, bis er den
 Nachweis erbracht hat, wer der Halter war.
-
 7
 
 AS 1995 473 Ziff. I
@@ -627,7 +613,7 @@ Höhe der Summe der Gebühren erhoben, die im Zusammenhang mit diesem Flug im
 Luftraum der der Zuständigkeit der einzelnen Staaten unterliegenden Fluginformationsgebiete angefallen sind:
 R=
 
-∑
+
 n
 
 ri
@@ -666,7 +652,7 @@ Die vorgenannten Einflug- und Ausflugpunkte sind die in den nationalen Luftfahrt
 besagten Luftraums kreuzen, wobei die meistbeflogene Strecke zwischen zwei
 14
 
-Flugsicherungs-Streckengebühren
+Flugsicherungs-Streckengebühren. Mehrseitige Vereinb.
 
 0.748.112.12
 
@@ -741,8 +727,7 @@ Flüge, bei denen das Luftfahrzeug ohne Zwischenlandung wieder zum Startflugplat
 
 c)
 
-Flüge von Luftfahrzeugen mit einem zulässigen Starthöchstgewicht von
-weniger als zwei (2) metrischen Tonnen;
+Flüge von Luftfahrzeugen mit einem zulässigen Starthöchstgewicht von weniger als zwei (2) metrischen Tonnen;
 
 d)
 
@@ -758,14 +743,13 @@ Rettungsflüge.
 
 16
 
-Flugsicherungs-Streckengebühren
+Flugsicherungs-Streckengebühren. Mehrseitige Vereinb.
 
 0.748.112.12
 
 a)
 
-Flüge, die vollständig innerhalb des Luftraums der seiner Zuständigkeit
-unterliegenden Fluginformationsgebiete durchgeführt werden;8
+Flüge, die vollständig innerhalb des Luftraums der seiner Zuständigkeit unterliegenden Fluginformationsgebiete durchgeführt werden;8
 
 b)
 
@@ -774,8 +758,7 @@ Flüge von Militärluftfahrzeugen eines jeden beliebigen Staates;
 c)
 
 Übungsflüge, die ausschliesslich zum Zweck des Erwerbs eines Pilotenscheins oder einer Berechtigung für Luftfahrer durchgeführt werden, sofern
-dies im Flugplan entsprechend vermerkt ist. Diese Flüge dürfen keinen
-gewerblichen Zwecken dienen und nur im Luftraum des betreffenden Staates
+dies im Flugplan entsprechend vermerkt ist. Diese Flüge dürfen keinen gewerblichen Zwecken dienen und nur im Luftraum des betreffenden Staates
 durchgeführt werden; sie dürfen nicht zur Beförderung von Fluggästen oder
 zur Abstellung oder Überführung von Luftfahrzeugen dienen;
 
@@ -834,10 +817,9 @@ Fluginformationsgebiet Islas Canarias
 Französische Republik
 Oberes Fluginformationsgebiet France
 Fluginformationsgebiet Paris
-
 18
 
-Flugsicherungs-Streckengebühren
+Flugsicherungs-Streckengebühren. Mehrseitige Vereinb.
 
 0.748.112.12
 
@@ -901,10 +883,9 @@ Ab dem Beitritt Sloweniens
 
 Luftfahrt
 
+Flugsicherungs-Streckengebühren. Mehrseitige Vereinb.
+
 0.748.112.12
-
-Flugsicherungs-Streckengebühren
-
 Beilage 210
 
 Ab 1. August 1997 geltende Gebührensätze (Basissätze)
@@ -1145,9 +1126,9 @@ Göteborg
 273.04
 830.28
 
-0.748.112.12
+Flugsicherungs-Streckengebühren. Mehrseitige Vereinb.
 
-Flugsicherungs-Streckengebühren
+0.748.112.12
 
 Startflugplatz (oder erster Zielflugplatz)
 geographische Lage
@@ -1365,16 +1346,12 @@ London
 454.87
 497.76
 
-0.748.112.12
+Flugsicherungs-Streckengebühren. Mehrseitige Vereinb.
 
-Flugsicherungs-Streckengebühren
+0.748.112.12
 
 Startflugplatz (oder erster Zielflugplatz)
 geographische Lage
-
-Zone V
-(westlich von 40° WL und
-zwischen Äquator und 20° NB)
 
 Erster Zielflugplatz
 (oder Startflugplatz)
@@ -1472,6 +1449,11 @@ Prestwick
 524.83
 346.67
 358.15
+
+Zone V
+(westlich von 40° WL und
+zwischen Äquator und 20° NB)
+
 25
 
 0.748.112.12
@@ -1510,7 +1492,7 @@ Zürich
 1354.80
 1087.40
 
-Flugsicherungs-Streckengebühren
+Flugsicherungs-Streckengebühren. Mehrseitige Vereinb.
 
 0.748.112.12
 
@@ -1544,7 +1526,6 @@ Art. 3
 EUROCONTROL angegebenen Bankinstitut gutgeschrieben wird.
 2. Zahlungen per Scheck gelten – vorbehaltlich der Einlösung durch die Bank des
 Ausstellers – als am Tag des Eingangs des Schecks bei EUROCONTROL geleistet.
-
 12
 
 AS 1995 473 Ziff. II
@@ -1595,7 +1576,7 @@ werden.
 Der Ansatz der Verzugszinsen, die bei verspäteter Zahlung von FS-Streckengebühren ab
 1. Jan. 1997 erhoben werden, beträgt 7,27% pro Jahr (siehe AS 1997 15Ziff. II).
 
-Flugsicherungs-Streckengebühren
+Flugsicherungs-Streckengebühren. Mehrseitige Vereinb.
 
 0.748.112.12
 
@@ -1661,8 +1642,10 @@ ersehen sein:
 4. Das für die Erteilung der Annahmeanordnungen anzuwendende Verfahren wird
 durch die Ausführungsbestimmungen festgelegt; darin werden auch der Umfang der
 durchzuführenden Prüfungen und die erforderlichen Belege bestimmt.
-5. Da die Verjährung der Forderungen durch die jeweiligen innerstaatlichen Rechtsvorschriften geregelt wird, trifft der Leiter der Zentralen Gebührenstelle im Rahmen
-der ihm übertragenen Aufgaben alle zweckdienlichen Massnahmen, um zu vermeiden, dass eine Forderung ganz oder teilweise verjährt.
+5. Da die Verjährung der Forderungen durch die jeweiligen innerstaatlichen
+Rechtsvorschriften geregelt wird, trifft der Leiter der Zentralen Gebührenstelle im
+Rahmen der ihm übertragenen Aufgaben alle zweckdienlichen Massnahmen, um zu
+vermeiden, dass eine Forderung ganz oder teilweise verjährt.
 Art. 5
 1. Der Rechnungsführer trägt die Annahmeanordnungen unter dem Datum ihrer
 Ausstellung ein.
@@ -1670,7 +1653,7 @@ Ausstellung ein.
 nachstehend genannten Fällen sind die Einnahmen wie folgt zu verteilen:
 30
 
-Flugsicherungs-Streckengebühren
+Flugsicherungs-Streckengebühren. Mehrseitige Vereinb.
 
 0.748.112.12
 
@@ -1692,8 +1675,7 @@ Benutzers zwecks Einleitung des in Artikel 12 und den folgenden Artikeln der
 Mehrseitigen Vereinbarung vorgesehenen Verfahrens der zwangsweisen Einziehung
 dem Generaldirektor übergeben.
 3. Neben einem Zahlungsaufschub kann der Leiter der Zentralen Gebührenstelle
-einem Benutzer gestatten, beanstandete Beträge vorläufig von dem von ihm
-geschuldeten Betrag in Abzug zu bringen, bis die betreffenden Beanstandungen endgültig geklärt sind.
+einem Benutzer gestatten, beanstandete Beträge vorläufig von dem von ihm geschuldeten Betrag in Abzug zu bringen, bis die betreffenden Beanstandungen endgültig geklärt sind.
 4. Ungeachtet der Bestimmungen dieses Artikels unterrichtet der Leiter der Zentralen Gebührenstelle, wenn gegen einen Schuldner des Gebührensystems ein von den
 Gläubigern gemeinsam beantragtes Liquidationsverfahren oder ein Sanierungsverfahren eingeleitet wird, den Erweiterten Ausschuss von den ihm vorgeschlagenen
 Massnahmen zur Erleichterung der Beitreibung der Forderungen, einschliesslich der
@@ -1743,7 +1725,7 @@ berechtigt ist, oder sind die in dieser Finanzordnung vorgeschriebenen Formen ni
 beachtet worden, so hat der Rechnungsführer die Zahlung einzustellen.
 32
 
-Flugsicherungs-Streckengebühren
+Flugsicherungs-Streckengebühren. Mehrseitige Vereinb.
 
 0.748.112.12
 
@@ -1793,17 +1775,16 @@ für die Gebühren zu entrichten sind, weiterhin in Anspruch nimmt;
 (b) wenn ein zuständiges Gericht über das Vermögen des Schuldners den Konkurs verfügt oder dessen Zahlungsunfähigkeit festgestellt hat und/oder das
 zuständige Gericht Angaben oder eine Erklärung vorlegt, wonach die Aktiva
 des Konkursschuldners nicht ausreichen werden (oder ausgereicht haben),
-um der Organisation als nicht bevorrechtigtem Konkursgläubiger einen
-Anteil aus der Konkursmasse zu zahlen;
+um der Organisation als nicht bevorrechtigtem Konkursgläubiger einen Anteil aus der Konkursmasse zu zahlen;
 (c) wenn der Konkursantrag von dem zuständigen Gericht abgelehnt wird, weil
 keine ausreichende Konkursmasse zur Deckung der Verfahrenskosten vorhanden ist;
 (d) wenn der Schuldner, ohne dass ein Liquidationsverfahren stattfindet, infolge
 Einstellung der Geschäftstätigkeit aus dem Handelsregister (oder einem
 gleichwertigen Verzeichnis) gestrichen wird;
-(e) wenn die Vermögenswerte des Schuldners ohne Einschaltung einer
-Gerichtsinstanz veräussert werden (freiwillige Liquidation) und der Liquidator Nachweise vorlegt oder eine Erklärung abgibt, wonach die Liquidationsmasse nicht ausreichen wird (oder ausgereicht hat), um der Organisation
-als nicht bevorrechtigtem Gläubiger einen Anteil aus der Liquidationsmasse
-zu zahlen;
+(e) wenn die Vermögenswerte des Schuldners ohne Einschaltung einer Gerichtsinstanz veräussert werden (freiwillige Liquidation) und der Liquidator
+Nachweise vorlegt oder eine Erklärung abgibt, wonach die Liquidationsmasse nicht ausreichen wird (oder ausgereicht hat), um der Organisation als
+nicht bevorrechtigtem Gläubiger einen Anteil aus der Liquidationsmasse zu
+zahlen;
 (f) wenn der Schuldner (Luftfahrzeughalter oder Eigentümer) nicht ermittelt
 werden kann.
 2. Die Ausbuchung der Forderungen kann für den zum Zeitpunkt der Ausbuchung
@@ -1819,13 +1800,12 @@ jede der vorgenannten Ausbuchungsgenehmigungen muss diese Aufstellung folgende A
 
 34
 
-Flugsicherungs-Streckengebühren
+Flugsicherungs-Streckengebühren. Mehrseitige Vereinb.
 
 0.748.112.12
 
 (a) die Zahl der genehmigten Ausbuchungen;
-(b) den Namen des Schuldners und in jedem Einzelfall den ausgebuchten
-Betrag.
+(b) den Namen des Schuldners und in jedem Einzelfall den ausgebuchten Betrag.
 5. Bei der Ausbuchung nach den Absätzen 1–4 handelt es sich um eine verwaltungsmässige Massnahme, durch die das Recht der Vertragsstaaten und der Organisation, die ausstehenden Forderungen einzuziehen, nicht berührt wird; dementsprechend hat die Zentrale Gebührenstelle die Situation periodisch zu überprüfen und bei
 einer Änderung der Sachlage die im Hinblick auf die Einziehung der Forderungen
 notwendigen Massnahmen zu ergreifen.
@@ -1898,7 +1878,7 @@ mindestens fünf Jahren nach Ablauf seiner Amtszeit jegliche Tätigkeit bei der 
 
 36
 
-Flugsicherungs-Streckengebühren
+Flugsicherungs-Streckengebühren. Mehrseitige Vereinb.
 
 0.748.112.12
 
@@ -1962,7 +1942,7 @@ Mehrseitigen Vereinbarung über Flugsicherungs-Streckengebühren durch die vorst
 
 38
 
-Flugsicherungs-Streckengebühren
+Flugsicherungs-Streckengebühren. Mehrseitige Vereinb.
 
 0.748.112.12
 
@@ -2015,7 +1995,6 @@ Art. III
 
 1. Die Buchungsunterlage mit den dazugehörigen Belegen zum Nachweis der vereinnahmten Beträge bzw. der im Namen der Zentralen Gebührenstelle geleisteten
 Zahlungen ist der Annahme- bzw. der Auszahlungsanordnung beizufügen.
-
 39
 
 0.748.112.12
@@ -2063,8 +2042,7 @@ Art. IV
 (F.O. Art. 5 Abs. 3)
 
 1. Die Verwendung von Einnahmen nach Artikel 5 Absatz 3 der Finanzordnung von
-5000 US-Dollar und darüber unterliegt einer vorherigen Entscheidung des
-Erweiterten Ausschusses auf Vorschlag des Leiters der Zentralen Gebührenstelle.
+5000 US-Dollar und darüber unterliegt einer vorherigen Entscheidung des Erweiterten Ausschusses auf Vorschlag des Leiters der Zentralen Gebührenstelle.
 2. Über die Verwendung von Einnahmen nach Artikel 5 Absatz 3 der Finanzordnung, die weniger als 5000 US-Dollar betragen, entscheidet der Leiter der Zentralen
 Gebührenstelle nach Anhörung des Rechnungsführers.
 Art. V
@@ -2093,7 +2071,7 @@ oder
 der vorgeschlagene Zahlungsplan sich nicht auf mehr als 24 Monate
 erstreckt.
 
-Flugsicherungs-Streckengebühren
+Flugsicherungs-Streckengebühren. Mehrseitige Vereinb.
 
 0.748.112.12
 
@@ -2147,8 +2125,8 @@ die überfälligen Beträge mit den wirksamsten Mitteln und innerhalb der kürze
 
 b)
 
-die Rechte der Organisation insbesondere hinsichtlich des Vorgehens
-gemäss nachstehendem Absatz 4 zu wahren, indem die Beachtung eventueller Ausschlussfristen oder Verjährungsfristen sichergestellt wird.
+die Rechte der Organisation insbesondere hinsichtlich des Vorgehens gemäss nachstehendem Absatz 4 zu wahren, indem die Beachtung eventueller
+Ausschlussfristen oder Verjährungsfristen sichergestellt wird.
 
 2. Zu diesem Zweck legt der Leiter der Zentralen Gebührenstelle die Prioritäten für
 die verschiedenen Einziehungsmassnahmen fest, wobei folgendes zu berücksichtigen ist:
@@ -2179,11 +2157,9 @@ c)
 
 gegebenenfalls werden die in Absatz 3 a) und b) genannten Mahnungen von
 folgenden Massnahmen begleitet:
-– direkte Kontakte mit dem Schuldner, um eine sofortige Zahlung zu
-erreichen oder mit ihm über einen für EUROCONTROL annehmbaren
+– direkte Kontakte mit dem Schuldner, um eine sofortige Zahlung zu erreichen oder mit ihm über einen für EUROCONTROL annehmbaren
 Vorschlag zum Ausgleich der Forderung zu verhandeln;
-– Einschaltung einer innerstaatlichen Verwaltung, die dem Schuldner
-gegenüber ihren Einfluss geltend macht.
+– Einschaltung einer innerstaatlichen Verwaltung, die dem Schuldner gegenüber ihren Einfluss geltend macht.
 
 d)
 
@@ -2229,7 +2205,7 @@ Sitzung des Erweiterten Ausschusses Bericht.
 
 42
 
-Flugsicherungs-Streckengebühren
+Flugsicherungs-Streckengebühren. Mehrseitige Vereinb.
 
 Art. VIII
 
@@ -2243,16 +2219,14 @@ ermächtigt hat, Geschäfte über die betreffenden Konten abzuwickeln.
 2. Für die Benutzung dieser Konten und insbesondere für Zahlungen zu Lasten dieser Konten sind zwei Unterschriften erforderlich. Es gibt zwei Gruppen von Unterschriftsberechtigten:
 –
 
-diejenigen, die berechtigt sind, Zahlungen aus den Bankkonten zu genehmigen, d. h. der Leiter der Zentralen Gebührenstelle, der Leiter des Büros
-«Gebühreneinziehung» und alle sonstigen hierzu befugten Beamten;
+diejenigen, die berechtigt sind, Zahlungen aus den Bankkonten zu genehmigen, d. h. der Leiter der Zentralen Gebührenstelle, der Leiter des Büros «Gebühreneinziehung» und alle sonstigen hierzu befugten Beamten;
 
 –
 
 diejenigen, die berechtigt sind, für Zahlungen aus den Bankkonten gegenzuzeichnen, d. h. der Rechnungsführer, der unterstellte Rechnungsführer und
 alle anderen hierzu befugten Personen der Sektion «Rechnungsführung».
 
-Die vorgenannten Unterschriftsberechtigten sowie alle anderen eigens hierfür
-bestimmten Unterschriftsberechtigten sind befugt, Scheckeinreichungen und Bareinzahlungen auf die Bankkonten zu genehmigen. Hierzu reichen zwei beliebige
+Die vorgenannten Unterschriftsberechtigten sowie alle anderen eigens hierfür bestimmten Unterschriftsberechtigten sind befugt, Scheckeinreichungen und Bareinzahlungen auf die Bankkonten zu genehmigen. Hierzu reichen zwei beliebige
 dieser Unterschriften aus.
 3. Es ist darauf zu achten, dass
 –
@@ -2311,12 +2285,10 @@ Klasse 8 – Abschlusskonten
 wird den Vertretern der Vertragsstaaten im Erweiterten Ausschuss zur Kenntnis
 gebracht.
 4. Die internen Massnahmen zur Benutzung der Konten sowie zur Verbesserung
-und laufenden Anpassung des Kontenplans an die Erfordernisse der Zentralen
-Gebührenstelle werden vom Generaldirektor auf Vorschlag des Leiters der Zentralen
+und laufenden Anpassung des Kontenplans an die Erfordernisse der Zentralen Gebührenstelle werden vom Generaldirektor auf Vorschlag des Leiters der Zentralen
 Gebührenstelle angeordnet.
 5. Die Buchungsunterlagen und Belege über die Einnahmen und Ausgaben sowie
-die Kontoauszüge sind für einen Zeitraum von mindestens zehn Jahren nach
-Genehmigung der entsprechenden Jahresrechnungen aufzubewahren.
+die Kontoauszüge sind für einen Zeitraum von mindestens zehn Jahren nach Genehmigung der entsprechenden Jahresrechnungen aufzubewahren.
 Art. X
 
 (F.O. Art. 14)
@@ -2338,7 +2310,7 @@ Zeitraum, in dem der betreffende Flug durchgeführt wurde;
 
 Höhe des auszubuchenden Betrags;
 
-Flugsicherungs-Streckengebühren
+Flugsicherungs-Streckengebühren. Mehrseitige Vereinb.
 
 –
 
@@ -2365,6 +2337,7 @@ Luftfahrt
 Beilage
 
 Kontenplan
+
 Kontenplan für die Rechnungsführung der Zentralen Gebührenstelle
 Es sind folgende Kontenklassen zu unterscheiden:
 –
@@ -2423,7 +2396,6 @@ Klasse 3
 331120
 332000
 332010
-332020
 
 Kontokorrentkonten (Altes System)
 Kontokorrentkonten
@@ -2445,12 +2417,12 @@ Einzuziehende Gebühren – Spanien/Kanarische Inseln
 Einzuziehende Gebühren – FIR Santa Maria
 Eingezogene Gebühren – Staaten
 Eingezogene Gebühren – Belgien/Luxemburg
-Eingezogene Gebühren – Bundesrepublik Deutschland
 
 46
 
-Flugsicherungs-Streckengebühren
+Flugsicherungs-Streckengebühren. Mehrseitige Vereinb.
 
+332020
 332030
 332040
 332050
@@ -2478,6 +2450,7 @@ Flugsicherungs-Streckengebühren
 341000
 342000
 
+Eingezogene Gebühren – Bundesrepublik Deutschland
 Eingezogene Gebühren – Frankreich
 Eingezogene Gebühren – Vereinigtes Königreich
 Eingezogene Gebühren – Niederlande
@@ -2525,7 +2498,6 @@ Klasse 4
 431120
 432000
 432010
-432020
 
 Kontokorrentkonten (Neues System)
 Kontokorrentkonten
@@ -2547,13 +2519,13 @@ Einzuziehende Gebühren – Spanien/Kanarische Inseln
 Einzuziehende Gebühren – FIR Santa Maria
 Eingezogene Gebühren – Staaten
 Eingezogene Gebühren – Belgien/Luxemburg
-Eingezogene Gebühren – Bundesrepublik Deutschland
 
 0.748.112.12
 
 47
 
 0.748.112.12
+432020
 432030
 432040
 432050
@@ -2599,11 +2571,11 @@ Eingezogene Gebühren – Bundesrepublik Deutschland
 435060
 435070
 435080
-435090
 48
 
 Luftfahrt
 
+Eingezogene Gebühren – Bundesrepublik Deutschland
 Eingezogene Gebühren – Frankreich
 Eingezogene Gebühren – Vereinigtes Königreich
 Eingezogene Gebühren – Niederlande
@@ -2649,10 +2621,10 @@ Ausgezahlte Bankzinsen – Niederlande
 Ausgezahlte Bankzinsen – Irland
 Ausgezahlte Bankzinsen – Schweiz
 Ausgezahlte Bankzinsen – Portugal
-Ausgezahlte Bankzinsen – Österreich
 
-Flugsicherungs-Streckengebühren
+Flugsicherungs-Streckengebühren. Mehrseitige Vereinb.
 
+435090
 435100
 435110
 435120
@@ -2699,10 +2671,10 @@ Flugsicherungs-Streckengebühren
 461000
 461010
 461020
-461030
 
 0.748.112.12
 
+Ausgezahlte Bankzinsen – Österreich
 Ausgezahlte Bankzinsen – Spanien Kontinentalgebiet
 Ausgezahlte Bankzinsen – Spanien/Kanarische Inseln
 Ausgezahlte Bankzinsen – FIR Santa Maria
@@ -2749,13 +2721,13 @@ Sonstige Forderungen
 Verluste aus Wechselkursschwankungen
 Verluste in BF
 Verluste in DM
-Verluste in FF
 49
 
 0.748.112.12
 
 Luftfahrt
 
+461030
 461040
 461050
 461060
@@ -2787,6 +2759,7 @@ Luftfahrt
 491000
 492000
 
+Verluste in FF
 Verluste in £St.
 Verluste in Hfl
 Verluste in £Ir.
@@ -2834,7 +2807,6 @@ Klasse 5
 520240
 520300
 520310
-520320
 
 Finanzkonten
 Finanzkonten
@@ -2852,12 +2824,12 @@ Deutsche Bank AG Kontokorrent-Konto – US-$
 Deutsche Bank AG Terminkonto – US-$
 Société Générale Orly
 Société Générale Orly Kontokorrent-Konto – FF
-Société Générale Orly Terminkonto – FF
 
 50
 
-Flugsicherungs-Streckengebühren
+Flugsicherungs-Streckengebühren. Mehrseitige Vereinb.
 
+520320
 520330
 520340
 520400
@@ -2904,10 +2876,10 @@ Flugsicherungs-Streckengebühren
 522010
 522020
 522030
-522040
 
 0.748.112.12
 
+Société Générale Orly Terminkonto – FF
 Société Générale Orly Kontokorrent-Konto – US-$
 Société Générale Orly Terminkonto – US-$
 National Westminster Bank Ltd
@@ -2954,10 +2926,15 @@ Banque Internationale Luxembourg
 Banque Internationale Luxembourg Kontokorrent-Konto – LF
 Banque Internationale Luxembourg Terminkonto – LF
 Banque Internationale Luxembourg Kontokorrent-Konto – US-$
-Banque Internationale Luxembourg Terminkonto – US-$
 51
 
 0.748.112.12
+
+Luftfahrt
+
+522040
+
+Banque Internationale Luxembourg Terminkonto – US-$
 
 Klasse 6
 600000
@@ -2969,45 +2946,6 @@ Klasse 6
 620000
 630000
 631000
-631010
-631020
-631030
-631040
-631050
-631060
-631070
-631080
-631090
-631100
-631110
-631120
-632000
-632100
-632000
-640000
-641000
-641010
-641020
-641030
-641040
-641050
-641060
-641070
-641080
-641090
-641100
-641200
-641990
-642000
-642010
-642011
-642013
-642020
-642021
-642023
-52
-
-Luftfahrt
 
 Aufwandskonten
 Aufwandskonten
@@ -3054,10 +2992,47 @@ Bankgebühren BF
 Bankgebühren US-$
 Bankgebühren Deutsche Bank
 Bankgebühren DM
-Bankgebühren US-$
 
-Flugsicherungs-Streckengebühren
+631010
+631020
+631030
+631040
+631050
+631060
+631070
+631080
+631090
+631100
+631110
+631120
+632000
+632100
+632000
+640000
+641000
+641010
+641020
+641030
+641040
+641050
+641060
+641070
+641080
+641090
+641100
+641200
+641990
+642000
+642010
+642011
+642013
+642020
+642021
+52
 
+Flugsicherungs-Streckengebühren. Mehrseitige Vereinb.
+
+642023
 642030
 642031
 642033
@@ -3104,10 +3079,10 @@ Flugsicherungs-Streckengebühren
 650000
 660000
 670000
-680000
 
 0.748.112.12
 
+Bankgebühren US-$
 Bankgebühren Société Générale
 Bankgebühren FF
 Bankgebühren US-$
@@ -3154,13 +3129,13 @@ Für die FIR Santa Maria ausgezahlte Zinsen
 Abschreibung
 Verluste im Anlagevermögen durch Wechselkursschwankungen
 Verluste bei Steuern durch Wechselkursschwankungen
-Vereinnahmungskosten – Berichtigung der Kosten
 53
 
 0.748.112.12
 
 Luftfahrt
 
+680000
 681000
 682000
 683000
@@ -3169,6 +3144,7 @@ Luftfahrt
 691000
 692000
 
+Vereinnahmungskosten – Berichtigung der Kosten
 Vereinnahmungskosten – EURO (Benutzer)
 Vereinnahmungskosten – FIR Santa Maria (Benutzer)
 Vereinnahmungskosten – EURO (Staaten)
@@ -3216,7 +3192,6 @@ Klasse 7
 743000
 743010
 743011
-743013
 
 Ertragskonten
 Ertragskonten
@@ -3257,14 +3232,14 @@ Nicht eröffnet
 Haben-Zinsen
 Haben-Zinsen – Banque Bruxelles Lambert
 Haben-Zinsen – BF
-Haben-Zinsen – US-$
 
 54
 
-Flugsicherungs-Streckengebühren
+Flugsicherungs-Streckengebühren. Mehrseitige Vereinb.
 
 0.748.112.12
 
+743013
 743020
 743021
 743023
@@ -3307,6 +3282,7 @@ Flugsicherungs-Streckengebühren
 790000
 791000
 
+Haben-Zinsen – US-$
 Haben-Zinsen – Deutsche Bank
 Haben-Zinsen – DM
 Haben-Zinsen – US-$
@@ -3381,7 +3357,7 @@ Nicht eröffnet
 
 56
 
-Flugsicherungs-Streckengebühren
+Flugsicherungs-Streckengebühren. Mehrseitige Vereinb.
 
 0.748.112.12
 
@@ -3390,8 +3366,7 @@ des Geschäftsführenden Ausschusses
 Genehmigt durch die Erweiterte Kommission am 28. Januar 1986
 In Kraft getreten: Rückwirkend auf den 1. Januar 1986
 
-Für die Beratung des Erweiterten Ausschusses gilt die Geschäftsordnung des
-Geschäftsführenden Ausschusses mit den in der Beilage aufgeführten Abweichungen.
+Für die Beratung des Erweiterten Ausschusses gilt die Geschäftsordnung des Geschäftsführenden Ausschusses mit den in der Beilage aufgeführten Abweichungen.
 Art. 1
 
 Zusammensetzung des Ausschusses
@@ -3439,8 +3414,7 @@ Aufnahme in die Tagesordnung von einem Mitgliedstaat oder vom Generaldirektor
 beantragt worden ist, müssen auf der vorläufigen Tagesordnung stehen.
 2. Ausser in dringenden, in der Einberufung näher zu erläuternden Fällen wird die
 vorläufige Tagesordnung zusammen mit den entsprechenden Arbeitsunterlagen vom
-Sekretär mindestens drei Wochen vor Beginn der Sitzung abgesandt. Nur zur
-Information dienende Unterlagen können jedoch später übersandt werden.
+Sekretär mindestens drei Wochen vor Beginn der Sitzung abgesandt. Nur zur Information dienende Unterlagen können jedoch später übersandt werden.
 3. Die Tagesordnung wird vom Ausschuss zu Beginn jeder Sitzung angenommen.
 Die Aufnahme eines Punktes in die Tagesordnung, der nicht in der vorläufigen
 Tagesordnung enthalten ist, bedarf der Einstimmigkeit.
@@ -3471,13 +3445,14 @@ Abstimmungsverfahren
 
 1. Die Abstimmung erfolgt nach den Regeln, die in der Satzung der Agentur in
 Anlage 1 zum Übereinkommen niedergelegt sind.
-2. Bei Stimmengleichheit entscheidet der Präsident, ob während der gleichen Sitzung sofort nochmals abgestimmt werden oder der Vorschlag auf die Tagesordnung
+
 58
 
-Flugsicherungs-Streckengebühren
+Flugsicherungs-Streckengebühren. Mehrseitige Vereinb.
 
 0.748.112.12
 
+2. Bei Stimmengleichheit entscheidet der Präsident, ob während der gleichen Sitzung sofort nochmals abgestimmt werden oder der Vorschlag auf die Tagesordnung
 einer weiteren Sitzung gesetzt werden soll, deren Termin er festlegt. Ergibt sich bei
 der weiteren Sitzung ebenfalls Stimmengleichheit, so gibt die Stimme des Präsidenten den Ausschlag (Art. 14.3 der Satzung der Agentur).
 Art. 7
@@ -3500,8 +3475,7 @@ Art. 9
 
 Beschlussfassung auf dem Korrespondenzweg
 
-1. Aufgrund der zwischen den Sitzungen liegenden Zeitspanne kann der Generaldirektor den Ausschuss bitten, über Routinefragen und bestimmte Fragen von besonderer Bedeutung auf dem Korrespondenzweg zu beschliessen, wenn er einen
-Beschluss für dringend erforderlich hält.
+1. Aufgrund der zwischen den Sitzungen liegenden Zeitspanne kann der Generaldirektor den Ausschuss bitten, über Routinefragen und bestimmte Fragen von besonderer Bedeutung auf dem Korrespondenzweg zu beschliessen, wenn er einen Beschluss für dringend erforderlich hält.
 2. Die dem Ausschuss auf dem Korrespondenzweg vorgelegten Vorschläge gelten
 als genehmigt, sofern keine Gegenstimme erhoben wird. Stimmenthaltungen sind
 dem Sekretär ausdrücklich in derselben Weise schriftlich mitzuteilen wie die Stimmen für oder gegen den Vorschlag.
@@ -3565,7 +3539,7 @@ Tagesordnungen werden ausserdem in deutscher, niederländischer und portugiesisc
 
 60
 
-Flugsicherungs-Streckengebühren
+Flugsicherungs-Streckengebühren. Mehrseitige Vereinb.
 
 0.748.112.12
 Beilage
@@ -3589,9 +3563,8 @@ durch «Vertragsstaaten» zu ersetzen ist;
 
 b)
 
-die Artikel 2.1, 4.2, 4.4, 5.1, 6, 9.2 und 16 der Geschäftsordnung des
-Geschäftsführenden Ausschusses durch die nachstehenden Artikel 2, 3.1,
-3.2, 4, 5, 6 und 7 zu ersetzen sind.
+die Artikel 2.1, 4.2, 4.4, 5.1, 6, 9.2 und 16 der Geschäftsordnung des Geschäftsführenden Ausschusses durch die nachstehenden Artikel 2, 3.1, 3.2, 4,
+5, 6 und 7 zu ersetzen sind.
 
 Art. 2
 
@@ -3599,8 +3572,7 @@ Vorsitz
 
 Abweichend von Artikel 2.1 der Geschäftsordnung des Geschäftsführenden Ausschusses wählt der Erweiterte Ausschuss für FS-Streckengebühren für die Dauer
 eines Kalenderjahres aus den Reihen der Vertreter der Vertragsstaaten einen Präsidenten und einen Vizepräsidenten. Das Amt des Präsidenten und des Vizepräsidenten wird normalerweise zunächst von den Unterzeichnerstaaten der Mehrseitigen
-Vereinbarung über FS-Streckengebühren in alphabetischer Reihenfolge der
-Bezeichnung dieser Staaten in französischer Sprache und danach von eventuellen
+Vereinbarung über FS-Streckengebühren in alphabetischer Reihenfolge der Bezeichnung dieser Staaten in französischer Sprache und danach von eventuellen
 weiteren Vertragsstaaten in der Reihenfolge ihres Beitritts zur Mehrseitigen Vereinbarung wahrgenommen.
 Art. 3
 
@@ -3633,9 +3605,8 @@ Abstimmungsverfahren
 3. Berichte an die Erweiterte Kommission in Bezug auf
 a)
 
-Vereinbarungen zwischen EUROCONTROL und einem Staat, der die Einrichtungen und die technische Unterstützung EUROCONTROLs im
-Zusammenhang mit Flugsicherungsgebühren in Anspruch zu nehmen
-wünscht, die nicht unter die Mehrseitige Vereinbarung über FSStreckengebühren fallen;
+Vereinbarungen zwischen EUROCONTROL und einem Staat, der die Einrichtungen und die technische Unterstützung EUROCONTROLs im Zusammenhang mit Flugsicherungsgebühren in Anspruch zu nehmen wünscht,
+die nicht unter die Mehrseitige Vereinbarung über FS-Streckengebühren fallen;
 
 b)
 
@@ -3667,7 +3638,7 @@ werden die Beratungen des Erweiterten Ausschusses in Englisch und Französisch g
 Erweiterten Ausschusses werden ebenfalls in englischer und französischer
 Sprache vorgelegt;
 
-Flugsicherungs-Streckengebühren
+Flugsicherungs-Streckengebühren. Mehrseitige Vereinb.
 
 b)
 
@@ -3709,7 +3680,7 @@ keiner Regierung, Behörde, Organisation oder Person ausser dem Erweiterten Auss
 Art. 5
 Die Einstufung des Internen Rechnungsprüfers entspricht derjenigen eines Beamten
 der Laufbahngruppe A 4, 4. Dienstaltersstufe gemäss dem Verwaltungsstatut des
-festangestellten Personals der Agentur. Diese Einstufung wird während der gesamten Dauer seiner Amtszeit nicht geändert.
+
 15
 
 64
@@ -3717,10 +3688,11 @@ festangestellten Personals der Agentur. Diese Einstufung wird während der gesam
 AS 1988 578 Ziff. III. Ersetzt das in AS 1986 1648 veröffentlichte «Statut des ständigen
 Delegierten».
 
-Flugsicherungs-Streckengebühren
+Flugsicherungs-Streckengebühren. Mehrseitige Vereinb.
 
 0.748.112.12
 
+festangestellten Personals der Agentur. Diese Einstufung wird während der gesamten Dauer seiner Amtszeit nicht geändert.
 Art. 6
 Für den Internen Rechnungsprüfer sind die folgenden Bestimmungen des Verwaltungsstatuts des festangestellten Personals der Agentur sowie der entsprechenden
 Durchführungsverfügungen sinngemäss anwendbar:
@@ -3758,8 +3730,7 @@ f.
 Artikel 92 und 93 in Bezug auf Beschwerdeweg und Rechtsschutz und Artikel 100 und 103 in Bezug auf die Schlussvorschriften. Zur Anwendung der
 Bestimmungen von Artikel 92 und 93 sind alle Anträge oder Beschwerden
 an den Generaldirektor zu richten, und alle Klagen vor dem Verwaltungsgericht der Internationalen Arbeitsorganisation sind gegen die Organisation
-anzustrengen, die vom Generaldirektor vor Gericht vertreten wird. Die
-Bestimmungen des Artikel 93 treten jedoch erst mit dem Tage der Annahme
+anzustrengen, die vom Generaldirektor vor Gericht vertreten wird. Die Bestimmungen des Artikel 93 treten jedoch erst mit dem Tage der Annahme
 der in Artikel 11 Absatz 5 der Satzung des Verwaltungsgerichts der Internationalen Arbeitsorganisation vorgesehenen Erklärung durch den Verwaltungsrat dieser Organisation in Kraft;
 
 g.
@@ -3767,16 +3738,16 @@ g.
 Anhang II (Verfahren für die Gewährung der in Artikel 41 und 50 des Statuts vorgesehenen Vergütung), Anhang IIa (Regelung der Halbzeitbeschäftigung), Anhang III (Tabelle der Monatsgrundgehälter), Anhang IV (Versorgungsordnung) und Anhang V (Festlegung der Höhe und des Verfahrens für
 die Erhebung der Steuer auf die Dienstbezüge der Beschäftigten EUROCONTROLs).
 
-Art. 7
-Die zur Anwendung dieses Statuts erforderlichen Einzelentscheidungen werden vom
-Generaldirektor getroffen. Die Entscheidungen in Bezug auf die Anwendung von
-Artikel 40 (Urlaub aus persönlichen Gründen), 48 (Entlassung auf eigenen Antrag),
 65
 
 0.748.112.12
 
 Luftfahrt
 
+Art. 7
+Die zur Anwendung dieses Statuts erforderlichen Einzelentscheidungen werden vom
+Generaldirektor getroffen. Die Entscheidungen in Bezug auf die Anwendung von
+Artikel 40 (Urlaub aus persönlichen Gründen), 48 (Entlassung auf eigenen Antrag),
 55a (Halbzeitbeschäftigung), 59 Ziffer 1 letzter Absatz (Anrufung des Invaliditätsausschusses), 92 und 93 (Beschwerdeweg und Rechtsschutz) des Verwaltungsstatuts des festangestellten Personals der Agentur werden jedoch vom Generaldirektor nach Besprechung mit dem Präsidenten des Erweiterten Ausschusses
 getroffen.
 Art. 8
@@ -3793,18 +3764,20 @@ Bestimmungen für den Ständigen Delegierten und heben diese auf.
 
 66
 
+Flugsicherungs-Streckengebühren. Mehrseitige Vereinb.
+
 0.748.112.12
 
-Flugsicherungs-Streckengebühren
-
-Geltungsbereich der Vereinbarung am 1. September 200616
+Geltungsbereich am 13. Juni 201416
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
 
 Albanien
 Armenien
@@ -3816,16 +3789,19 @@ Deutschland
 EUROCONTROL
 Finnland
 Frankreich
+Georgien
 Griechenland
 Irland
 Italien
 Kroatien
+Lettland
 Litauen
 Luxemburg
 Malta
 Mazedonien
 Moldau
 Monaco
+Montenegro
 Niederlande
 Norwegen
 Österreich
@@ -3837,7 +3813,152 @@ Schweiz
 Serbien
 Slowakei
 Slowenien
+
+4. Februar
+2002 B
+26. Januar
+2006 B
+19. November 1984
+21. Januar
+2004 B
+28. April
+1997 B
+9. Juni
+1994 B
+2. März
+1984
+12. Februar
+1981 U
+8. November 2000 B
+21. September 1983
+6. November 2013 B
+15. Juli
+1988 B
+23. Juli
+1985
+12. Februar
+1996 B
+7. Januar
+1997 B
+10. November 2010 B
+27. Juli
+2006 B
+29. März
+1983
+8. Mai
+1989 B
+28. September 1998 B
+5. Januar
+2000 B
+21. Oktober
+1997 B
+3. Juni
+2006 N
+5. Dezember 1985
+21. Januar
+1994 B
+30. Dezember 1985
+29. Juli
+2004 B
+16. September 1983
+16. Juli
+1996 B
+5. Oktober
+1995 B
+9. Februar
+1983
+30. Mai
+2005 B
+26. November 1996 B
+22. August
+1995 B
+
+1. April
+2002
+1. März
+2006
+1. Januar
+1986
+1. März
+2004
+1. Juni
+1997
+1. August
+1994
+1. Januar
+1986
+1. Januar
+1986
+1. Januar
+2001
+1. Januar
+1986
+1. Januar
+2014
+1. September 1988
+1. Januar
+1986
+1. April
+1996
+1. März
+1997
+1. Januar
+2011
+1. September 2006
+1. Januar
+1986
+1. Juli
+1989
+1. November 1998
+1. März
+2000
+1. Dezember 1997
+30. Mai
+2005
+1. Januar
+1986
+1. März
+1994
+1. Januar
+1986
+1. September 2004
+1. Januar
+1986
+1. September 1996
+1. Dezember 1995
+1. Januar
+1986
+1. Juli
+2005
+1. Januar
+1997
+1. Oktober
+1995
+
+16
+
+AS 1986 1588, 1987 1157, 1989 469, 1990 1871, 1993 3434, 1994 1796, 1997 157 1654,
+2004 3185, 2007 441 und 2014 2163. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+
+67
+
+0.748.112.12
+
+Luftfahrt
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Unterzeichnet ohne
+Ratifikationsvorbehalt (U)
+Nachfolgeerklärung (N)
+
 Spanien
+
+4. Mai
+
 Tschechische Republik
 Türkei
 Ukraine
@@ -3845,120 +3966,27 @@ Ungarn
 Vereinigtes Königreich
 Zypern
 
-4. Februar
-26. Januar
-19. November
-21. Januar
-28. April
-9. Juni
-2. März
-12. Februar
-8. November
-21. September
-15. Juli
-23. Juli
-12. Februar
-7. Januar
-27. Juli
-29. März
-8. Mai
-28. September
-5. Januar
-21. Oktober
-5. Dezember
-21. Januar
-30. Dezember
-29. Juli
-16. September
-16. Juli
-5. Oktober
-9. Februar
-30. Mai
-26. November
-22. August
-4. Mai
-27. November
+27. November 1995 B
 12. Januar
+1989 B
 17. März
+2004 B
 12. Mai
+1992 B
 16. Januar
-27. November
+1984
+27. November 1990 B
 
-16
+68
 
 Inkrafttreten
 
-2002 B
-2006 B
-1984
-2004 B
-1997 B
-1994 B
-1984
-1981 U
-2000 B
-1983
-1988 B
-1985
-1996 B
-1997 B
-2006 B
-1983
-1989 B
-1998 B
-2000 B
-1997 B
-1985
-1994 B
-1985
-2004 B
-1983
-1996 B
-1995 B
-1983
-2005 B
-1996 B
-1995 B
 1987
-1995 B
-1989 B
-2004 B
-1992 B
-1984
-1990 B
 
-1. April
-1. März
-1. Januar
-1. März
-1. Juni
-1. August
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. September
-1. Januar
-1. April
-1. März
-1. September
-1. Januar
 1. Juli
-1. November
-1. März
-1. Dezember
-1. Januar
-1. März
-1. Januar
-1. September
-1. Januar
-1. September
-1. Dezember
-1. Januar
-1. Juli
-1. Januar
-1. Oktober
-1. Juli
+
+1987
+
 1. Januar
 1. März
 1. Mai
@@ -3966,52 +3994,9 @@ Inkrafttreten
 1. Januar
 1. Januar
 
-2002
-2006
-1986
-2004
-1997
-1994
-1986
-1986
-2001
-1986
-1988
-1986
-1996
-1997
-2006
-1986
-1989
-1998
-2000
-1997
-1986
-1994
-1986
-2004
-1986
-1996
-1995
-1986
-2005
-1997
-1995
-1987
 1996
 1989
 2004
 1992
 1986
 1991
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
-
-67
-
-0.748.112.12
-
-68
-
-Luftfahrt
