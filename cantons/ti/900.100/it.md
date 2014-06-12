@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "900.100"
 title: "Legge per l'innovazione economica"
 lang: "it"
-version: "2014-02-01"
-source: "https://www.lexfind.ch/tolv/116720/it"
+version: "2014-06-13"
+source: "https://www.lexfind.ch/tolv/116723/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21274"
 format: "pdf"
 ---
@@ -243,26 +243,31 @@ competenti stabiliti dal regolamento le informazioni specificate nella decisione
 2Su richiesta del Dipartimento competente, l'azienda deve autorizzare l'esame dei libri contabili e di
 altri documenti, come pure autorizzare le banche a fornire i dati corrispondenti alle informazioni
 richieste.
+3Il Dipartimento competente rende annualmente pubblica la lista delle aziende che ricevono dalle
+Autorità pubbliche aiuti, facilitazioni e sostegni di vario genere corredata dal tipo e dall’entità dei
+6
+vari aiuti. Il Consiglio di Stato disciplina i particolari.
 Sanzioni
 1Il Consiglio di Stato può revocare gli aiuti e ordinarne la restituzione parziale o totale, in
 Art. 27
 particolare qualora:
 a) siano state date informazioni false o inesatte;
-b) non siano più adempiuti le condizioni e gli obblighi stabiliti dalla legge e dalla decisione che
-concede gli aiuti;
-c) siano state accertate infrazioni perseguibili dal diritto penale o fiscale;
-
 3
 
 Cpv. introdotto dalla L 17.12.2008; in vigore dal 1.4.2009 - BU 2009, 175.
 Cpv. introdotto dalla L 17.12.2008; in vigore dal 1.4.2009 - BU 2009, 175.
 5
 Art. modificato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 16.
+6
+Cpv. introdotto dalla L 15.4.2014; in vigore dal 13.6.2014 - BU 2014, 298.
 4
 
-d)
+b)
 
-l'azienda beneficiaria trasferisca gli impianti o la sede fiscale fuori Cantone, metta in atto altre
+non siano più adempiuti le condizioni e gli obblighi stabiliti dalla legge e dalla decisione che
+concede gli aiuti;
+c) siano state accertate infrazioni perseguibili dal diritto penale o fiscale;
+d) l'azienda beneficiaria trasferisca gli impianti o la sede fiscale fuori Cantone, metta in atto altre
 modalità per ridurre fattori imponibili a danno del fisco cantonale o riduca senza grave motivo
 il capitale investito;
 e) l'azienda non ottempera l'obbligo di informazione contemplato dall'art. 26.
@@ -278,7 +283,7 @@ essere estesa a tutti gli attivi materiali ed immateriali, fino a concorrenza de
 dei danni accertati.
 Art. 29
 
-6
+7
 
 ...
 
@@ -300,12 +305,12 @@ Entrata in vigore
 1Trascorsi i termini per l'esercizio del diritto di referendum, la presente legge è
 Art. 32
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa la data dell'entrata in vigore.7
+2Il Consiglio di Stato ne fissa la data dell'entrata in vigore.8
 
 Pubblicata nel BU 1997, 438.
 
-6
 7
+8
 
 Art. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 42.
 Entrata in vigore: 1.1.1998 - BU 1997, 438.
