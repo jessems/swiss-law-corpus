@@ -4,8 +4,8 @@ sr: "0.748.112.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/1588_1588_1588"
 title: "Accord multilatéral du 12 février 1981 relatif aux redevances de route (avec annexes)"
 lang: "fr"
-version: "2006-08-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1588_1588_1588/20060831/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1588_1588_1588-20060831-fr-pdf-a.pdf"
+version: "2014-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1588_1588_1588/20140613/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1588_1588_1588-20140613-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,31 +20,33 @@ Approuvé par l’Assemblée fédérale le 30 septembre 19822
 Instrument de ratification déposé par la Suisse le 9 février 1983
 Entré en vigueur pour la Suisse le 1er janvier 1986
 
-(Etat le 20 février 2007)
+(Etat le 13
+
+juin 2014)
 
 La République fédérale d’Allemagne, la République d’Autriche, le Royaume de
 Belgique, l’Espagne, la République française, le Royaume-Uni de Grande-Bretagne
 et d’Irlande du Nord, l’Irlande, le Grand-Duché de Luxembourg, le Royaume des
 Pays-Bas, la République portugaise, la Confédération suisse,
-Ci-après dénommés «Les Etats contractants»,
+ci-après dénommés «Les Etats contractants»,
 l’Organisation européenne pour la sécurité de la navigation aérienne, ci-après
 dénommée «EUROCONTROL»,
-Considérant que les accords conclus par des Etats européens avec EUROCONTROL
+considérant que les accords conclus par des Etats européens avec EUROCONTROL
 en vue de la perception de redevances de route, doivent être remplacés du fait de la
 modification de la Convention internationale de coopération pour la sécurité de la
 navigation aérienne «EUROCONTROL» du 13 décembre 19603;
-Reconnaissant que la coopération sur le plan de l’établissement et de la perception
+reconnaissant que la coopération sur le plan de l’établissement et de la perception
 des redevances de route s’est avérée efficace dans le passé;
-Désireux de poursuivre et de renforcer la coopération qui a été instaurée;
-Décidés à mettre en œuvre, compte tenu des orientations recommandées par l’Organisation de l’Aviation Civile Internationale, un système européen uniforme de
+désireux de poursuivre et de renforcer la coopération qui a été instaurée;
+décidés à mettre en œuvre, compte tenu des orientations recommandées par l’Organisation de l’Aviation Civile Internationale, un système européen uniforme de
 redevances de route accessible au plus grand nombre possible d’Etats européens;
-Convaincus que cette uniformisation permettra également de faciliter la consultation
+convaincus que cette uniformisation permettra également de faciliter la consultation
 des usagers;
-Considérant qu’il est souhaitable que les Etats participant au système de redevances
+considérant qu’il est souhaitable que les Etats participant au système de redevances
 de route EUROCONTROL renforcent les pouvoirs de l’Organisation en matière de
 recouvrement des redevances;
-Reconnaissant qu’un tel système exige de nouvelles bases juridiques;
-Sont convenus des dispositions qui suivent:
+reconnaissant qu’un tel système exige de nouvelles bases juridiques;
+sont convenus des dispositions qui suivent:
 
 RO 1986 1588; FF 1982 I 931
 1
@@ -99,7 +101,7 @@ exprimées;
 
 2
 
-Redevances de route - Ac. multilatéral
+Redevances de route. Ac. multilatéral
 
 0.748.112.12
 
@@ -107,7 +109,8 @@ Redevances de route - Ac. multilatéral
 d’application;
 (f) de déterminer les principes applicables en matière d’exonération de redevances de route;
 (g) d’approuver les rapports du Comité élargi;
-(h) d’arrêter le règlement financier applicable au système de redevances de route;
+(h) d’arrêter le règlement financier applicable au système de redevances de
+route;
 (i)
 
 d’approuver les accords entre EUROCONTROL et tout Etat désireux
@@ -181,7 +184,7 @@ qualité.
 
 4
 
-Redevances de route - Ac. multilatéral
+Redevances de route. Ac. multilatéral
 
 0.748.112.12
 
@@ -255,7 +258,7 @@ analogue n’est requise.
 
 6
 
-Redevances de route - Ac. multilatéral
+Redevances de route. Ac. multilatéral
 
 0.748.112.12
 
@@ -322,7 +325,8 @@ Etats qui auront déposé leur instrument de ratification à une date antérieur
 4. Pour tout Etat dont l’instrument de ratification est déposé après la date de l’entrée
 en vigueur du présent Accord, celui-ci entrera en vigueur le premier jour du deuxième mois suivant la date du dépôt de son instrument de ratification.
 5. Par sa signature EUROCONTROL devient partie au présent Accord.
-6. Le Gouvernement du Royaume de Belgique avisera les Gouvernements des autres Etats signataires dudit Accord de toute signature dudit Accord, de tout dépôt
+6. Le Gouvernement du Royaume de Belgique avisera les Gouvernements des
+autres Etats signataires dudit Accord de toute signature dudit Accord, de tout dépôt
 d’instrument de ratification et de la date d’entrée en vigueur de l’Accord.
 Art. 28
 1. Tout Etat peut adhérer au présent Accord.
@@ -331,7 +335,7 @@ au par. 2 de l’art. 27, les Etats ne peuvent adhérer au présent Accord qu’
 l’approbation de la Commission élargie statuant à l’unanimité.
 8
 
-Redevances de route - Ac. multilatéral
+Redevances de route. Ac. multilatéral
 
 0.748.112.12
 
@@ -356,7 +360,8 @@ la Convention amendée de son intention de mettre fin à ladite Convention.
 Art. 30
 Le Gouvernement du Royaume de Belgique fera enregistrer le présent Accord
 auprès du Secrétaire général des Nations Unies, conformément à l’art. 102 de la
-Charte des Nations Unies4 et auprès du Conseil de l’Organisation de l’Aviation Civile Internationale, conformément à l’art. 83 de la Convention relative à l’aviation
+Charte des Nations Unies4 et auprès du Conseil de l’Organisation de l’Aviation
+Civile Internationale, conformément à l’art. 83 de la Convention relative à l’aviation
 civile internationale signée à Chicago le 7 décembre 19445.
 En foi de quoi, les Plénipotentiaires soussignés, après présentation de leurs pleins
 pouvoirs qui ont été reconnus en bonne et due forme, ont signé le présent Accord.
@@ -460,7 +465,7 @@ Région d’information de vol Zürich
 
 10
 
-Redevances de route - Ac. multilatéral
+Redevances de route. Ac. multilatéral
 
 0.748.112.12
 Annexe 2
@@ -521,7 +526,7 @@ avait cette qualité.
 
 RO 1995 473 ch. I
 
-Redevances de route - Ac. multilatéral
+Redevances de route. Ac. multilatéral
 
 0.748.112.12
 
@@ -530,8 +535,8 @@ Pour chaque vol pénétrant dans l’espace aérien des Régions d’information
 relevant de la compétence de plusieurs Etats contractants, une redevance (R) unique
 est perçue qui est égale à la somme des redevances engendrées par ce vol dans
 l’espace aérien des Régions d’information de vol relevant de la compétence de chaque Etat contractant:
-Σr
-R= i
+r
+R i
 n
 La redevance individuelle (ri) pour les vols dans l’espace aérien relevant de la compétence d’un Etat contractant est calculée conformément aux dispositions de l’art. 3.
 Art. 3
@@ -611,7 +616,7 @@ Internationales».
 
 14
 
-Redevances de route - Ac. multilatéral
+Redevances de route. Ac. multilatéral
 
 0.748.112.12
 
@@ -703,7 +708,7 @@ les tarifs sont publiés par les Etats contractants.
 
 Exonération supprimée à compter du 1er janv. 1996.
 
-Redevances de route - Ac. multilatéral
+Redevances de route. Ac. multilatéral
 
 0.748.112.12
 Annexe 1
@@ -764,8 +769,8 @@ Irlande
 Région supérieure d’information de vol Shannon
 Région d’information de vol Shannon
 Région de transition océanique de Shannon délimitée par les coordonnées ci-après:
-51° Nord 15° Ouest, 51° Nord 8° Ouest, 48°30 Nord 8° Ouest, 49° Nord 15° Ouest,
-51° Nord 15° Ouest au niveau de vol 55 et au-dessus
+51 Nord 15 Ouest, 51 Nord 8 Ouest, 4830 Nord 8 Ouest, 49 Nord 15 Ouest,
+51 Nord 15 Ouest au niveau de vol 55 et au-dessus
 Malte
 Région d’information de vol Malte
 Royaume de Norvège
@@ -793,7 +798,7 @@ Région d’information de vol Ljubljana9
 
 Dès l’adhésion de la Slovénie.
 
-Redevances de route - Ac. multilatéral
+Redevances de route. Ac. multilatéral
 
 0.748.112.12
 
@@ -950,7 +955,7 @@ SKK
 
 0.748.112.12
 
-Redevances de route - Ac. multilatéral
+Redevances de route. Ac. multilatéral
 
 Annexe 311
 
@@ -962,12 +967,12 @@ Aérodromes de départ (ou de première
 destination) situés
 
 Zone I
-(entre 14° O et 110° O et au
-nord de 55° N
+(entre 14 O et 110 O et au
+nord de 55 N
 excepté l’Islande)
 Zone II
-(entre 40° O et 110° O et
-28° N et 55° N)
+(entre 40 O et 110 O et
+28 N et 55 N)
 
 11
 
@@ -1016,7 +1021,6 @@ Frankfurt
 Genève
 Glasgow
 Göteborg
-Hamburg
 
 164.72
 2052.81
@@ -1045,7 +1049,6 @@ Hamburg
 867.04
 273.04
 830.28
-910.46
 
 RO 1997 1654
 
@@ -1066,6 +1069,7 @@ Aérodromes de première destination
 Montant de la
 redevance en ECU
 
+Hamburg
 Helsinki
 Istanbul/Atatürk
 Jeddah
@@ -1110,8 +1114,8 @@ Santa Maria, Açores
 Santiago, España
 Shannon
 Sofia
-Stockholm
 
+910.46
 688.78
 1463.11
 1970.63
@@ -1156,22 +1160,21 @@ Stockholm
 271.61
 80.56
 1410.19
-507.63
 
 0.748.112.12
 
-Redevances de route - Ac. multilatéral
+Redevances de route. Ac. multilatéral
 
 Aérodromes de départ (ou de première
 destination) situés
 
 Zone III
-(à l’ouest de 110° O et entre
-28° N et 55° N)
+(à l’ouest de 110 O et entre
+28 N et 55 N)
 
 Zone IV
-(à l’ouest de 40° O et entre
-20° N et 28° N incluant
+(à l’ouest de 40 O et entre
+20 N et 28 N incluant
 le Mexique)
 
 Aérodromes de première destination
@@ -1180,6 +1183,7 @@ Aérodromes de première destination
 Montant de la
 redevance en ECU
 
+Stockholm
 Stuttgart
 Tel-Aviv
 Tenerife
@@ -1190,6 +1194,7 @@ Warszawa
 Wien
 Zürich
 
+507.63
 980.26
 2086.49
 460.01
@@ -1256,7 +1261,6 @@ Köln-Bonn
 Las Palmas, Gran Canaria
 Lisboa
 London
-Luxembourg
 
 747.28
 917.79
@@ -1270,7 +1274,6 @@ Luxembourg
 595.35
 454.87
 497.76
-908.67
 23
 
 0.748.112.12
@@ -1279,8 +1282,8 @@ Aérodromes de départ (ou de première
 destination) situés
 
 Zone V
-(à l’ouest de 40° O et entre
-l’équateur et 20° N)
+(à l’ouest de 40 O et entre
+l’équateur et 20 N)
 
 24
 
@@ -1292,6 +1295,7 @@ Aérodromes de première destination
 Montant de la
 redevance en ECU
 
+Luxembourg
 Madrid
 Manchester
 Milano
@@ -1307,6 +1311,7 @@ Shannon
 Wien
 Zürich
 
+908.67
 609.22
 344.73
 1005.67
@@ -1351,7 +1356,6 @@ Paris
 Porto
 Porto Santo, Madeira
 Prestwick
-Roma
 
 903.14
 968.61
@@ -1382,11 +1386,10 @@ Roma
 524.83
 346.67
 358.15
-1466.96
 
 0.748.112.12
 
-Redevances de route - Ac. multilatéral
+Redevances de route. Ac. multilatéral
 
 Aérodromes de départ (ou de première
 destination) situés
@@ -1397,6 +1400,7 @@ Aérodromes de première destination
 Montant de la
 redevance en ECU
 
+Roma
 Salzburg
 Santa Maria, Açores
 Santiago, España
@@ -1407,6 +1411,7 @@ Toulouse-Blagnac
 Wien
 Zürich
 
+1466.96
 1168.93
 233.16
 546.96
@@ -1460,7 +1465,7 @@ par EUROCONTROL sous réserve que celui-ci soit honoré par la banque du tireur.
 
 RO 1995 473 ch. II
 
-Redevances de route - Ac. multilatéral
+Redevances de route. Ac. multilatéral
 
 0.748.112.12
 
@@ -1538,7 +1543,7 @@ Directeur général nomme un comptable dont les attributions et responsabilités
 
 28
 
-Redevances de route - Ac. multilatéral
+Redevances de route. Ac. multilatéral
 
 0.748.112.12
 
@@ -1613,7 +1618,7 @@ de route doit vérifier:
 
 30
 
-Redevances de route - Ac. multilatéral
+Redevances de route. Ac. multilatéral
 
 0.748.112.12
 
@@ -1692,7 +1697,7 @@ risque du taux de change lui incombe.
 
 32
 
-Redevances de route - Ac. multilatéral
+Redevances de route. Ac. multilatéral
 
 0.748.112.12
 
@@ -1713,7 +1718,8 @@ du fait qu’il n’existe pas d’actif suffisant pour en couvrir les frais;
 l’absence d’une procédure de liquidation suite à une cessation d’activité;
 (e) lorsque l’actif du débiteur fait l’objet d’une réalisation – sans intervention
 d’une instance judiciaire – (liquidation volontaire) et lorsque le liquidateur
-fournit des preuves ou une déclaration desquelles il ressort que l’actif net sera (ou était) insuffisant pour qu’un dividende puisse être payé à
+fournit des preuves ou une déclaration desquelles il ressort que l’actif net
+sera (ou était) insuffisant pour qu’un dividende puisse être payé à
 l’Organisation, en sa qualité de chirographaire;
 (f) lorsque le débiteur (exploitant ou propriétaire de l’aéronef) ne peut être
 retrouvé.
@@ -1774,7 +1780,7 @@ contractants.
 Nouvelle teneur approuvée par la Commission élargie le 7 juillet 1987
 (RO 1988 578 ch. II).
 
-Redevances de route - Ac. multilatéral
+Redevances de route. Ac. multilatéral
 
 0.748.112.12
 
@@ -1849,7 +1855,7 @@ de divergence entre les textes, le texte en langue française fera foi.
 
 36
 
-Redevances de route - Ac. multilatéral
+Redevances de route. Ac. multilatéral
 
 0.748.112.12
 
@@ -1922,7 +1928,7 @@ comporte les références appropriées.
 
 38
 
-Redevances de route - Ac. multilatéral
+Redevances de route. Ac. multilatéral
 
 0.748.112.12
 
@@ -2001,7 +2007,8 @@ Aviation
 d’EUROCONTROL et du débiteur;
 (b) il couvre exclusivement les arriérés;
 (c) il stipule que les factures devenues exigibles après la date de conclusion de
-l’accord de prorogation sont à acquitter en conformité des conditions de paiement;
+l’accord de prorogation sont à acquitter en conformité des conditions de
+paiement;
 (d) il prévoit le paiement éventuel d’intérêts aux taux en vigueur;
 (e) le premier paiement au titre des arriérés doit intervenir dans les quatre
 semaines suivant la date de signature de l’accord. Les intervalles entre les
@@ -2033,7 +2040,7 @@ des procédés de contrainte;
 
 40
 
-Redevances de route - Ac. multilatéral
+Redevances de route. Ac. multilatéral
 
 0.748.112.12
 
@@ -2145,7 +2152,7 @@ La comptabilité est tenue suivant la méthode dite «en partie double».
 
 42
 
-Redevances de route - Ac. multilatéral
+Redevances de route. Ac. multilatéral
 
 0.748.112.12
 
@@ -2211,6 +2218,7 @@ Aviation
 Annexe
 
 Plan comptable
+
 Nomenclature du système comptable du service central de redevances
 de route
 Les classes sont aménagées de manière à distinguer:
@@ -2269,7 +2277,6 @@ Classe 3
 331110
 331120
 332000
-332010
 
 Comptes de tiers (ancien système)
 Tiers
@@ -2290,12 +2297,12 @@ Redevances à percevoir Espagne continentale
 Redevances à percevoir Espagne Canaries
 Redevances à percevoir FIR de Santa Maria
 Redevances Etats perçues
-Redevances perçues Belgique/Luxembourg
 
 44
 
-Redevances de route - Ac. multilatéral
+Redevances de route. Ac. multilatéral
 
+332010
 332020
 332030
 332040
@@ -2324,6 +2331,7 @@ Redevances de route - Ac. multilatéral
 341000
 342000
 
+Redevances perçues Belgique/Luxembourg
 Redevances perçues R. F. d’Allemagne
 Redevances perçues France
 Redevances perçues Royaume-Uni
@@ -2371,7 +2379,6 @@ Classe 4
 431110
 431120
 432000
-432010
 
 Comptes de tiers (nouveau système)
 Tiers
@@ -2392,13 +2399,13 @@ Redevances à percevoir Espagne continentale
 Redevances à percevoir Espagne Canaries
 Redevances à percevoir FlR de Santa Maria
 Redevances Etats perçues
-Redevances perçues Belgique/Luxembourg
 
 0.748.112.12
 
 45
 
 0.748.112.12
+432010
 432020
 432030
 432040
@@ -2445,12 +2452,12 @@ Redevances perçues Belgique/Luxembourg
 435060
 435070
 435080
-435090
 
 46
 
 Aviation
 
+Redevances perçues Belgique/Luxembourg
 Redevances perçues R. F. d’Allemagne
 Redevances perçues France
 Redevances perçues Royaume-Uni
@@ -2497,10 +2504,10 @@ Intérêts bancaires remboursés Pays-Bas
 Intérêts bancaires remboursés Irlande
 Intérêts bancaires remboursés Suisse
 Intérêts bancaires remboursés Portugal
-Intérêts bancaires remboursés Autriche
 
-Redevances de route - Ac. multilatéral
+Redevances de route. Ac. multilatéral
 
+435090
 435100
 435110
 435120
@@ -2547,10 +2554,10 @@ Redevances de route - Ac. multilatéral
 461000
 461010
 461020
-461030
 
 0.748.112.12
 
+Intérêts bancaires remboursés Autriche
 Intérêts bancaires remboursés Espagne continentale
 Intérêts bancaires remboursés Espagne Canaries
 Intérêts bancaires remboursés FIR de Santa Maria
@@ -2597,7 +2604,6 @@ Créances autres
 Pertes sur fluctuations monétaires
 Pertes sur FB
 Pertes sur DM
-Pertes sur FF
 
 47
 
@@ -2605,6 +2611,7 @@ Pertes sur FF
 
 Aviation
 
+461030
 461040
 461050
 461060
@@ -2636,6 +2643,7 @@ Aviation
 491000
 492000
 
+Pertes sur FF
 Pertes sur LS
 Pertes sur FL
 Pertes sur LI
@@ -2683,7 +2691,6 @@ Classe 5
 520240
 520300
 520310
-520320
 
 Comptes financiers
 Comptes financiers
@@ -2701,12 +2708,12 @@ Deutsche Bank AG – Compte courant – EU $
 Deutsche Bank AG – Compte à terme – EU $
 Société Générale Orly
 Société Générale Orly – Compte courant FF
-Société Générale Orly – Compte à terme – FF
 
 48
 
-Redevances de route - Ac. multilatéral
+Redevances de route. Ac. multilatéral
 
+520320
 520330
 520340
 20400
@@ -2753,10 +2760,10 @@ Redevances de route - Ac. multilatéral
 522010
 522020
 522030
-522040
 
 0.748.112.12
 
+Société Générale Orly – Compte à terme – FF
 Société Générale Orly – Compte courant – EU $
 Société Générale Orly – Compte à terme – EU $
 National Westminster Bank Ltd
@@ -2803,11 +2810,16 @@ Banque Internationale Luxembourg
 Banque Internationale Luxembourg – Compte courant – FX
 Banque Internationale Luxembourg – Compte à terme – FX
 Banque Internationale Luxembourg – Compte courant – EU $
-Banque Internationale Luxembourg – Compte à terme – EU $
 
 49
 
 0.748.112.12
+
+Aviation
+
+522040
+
+Banque Internationale Luxembourg – Compte à terme – EU $
 
 Classe 6
 600000
@@ -2855,10 +2867,6 @@ Classe 6
 642020
 642021
 642023
-642030
-50
-
-Aviation
 
 Charges d’exploitation
 Charges d’exploitation
@@ -2906,10 +2914,12 @@ Charges bancaires EU $
 Charges bancaires Deutsche Bank
 Charges bancaires DM
 Charges bancaires EU $
-Charges bancaires Société Générale
 
-Redevances de route - Ac. multilatéral
+50
 
+Redevances de route. Ac. multilatéral
+
+642030
 642031
 642033
 642040
@@ -2956,10 +2966,10 @@ Redevances de route - Ac. multilatéral
 660000
 670000
 680000
-681000
 
 0.748.112.12
 
+Charges bancaires Société Générale
 Charges bancaires FF
 Charges bancaires EU $
 Charges bancaires National Westminster Bank
@@ -3006,7 +3016,6 @@ Amortissements
 Pertes sur immobilisations fluctuation monétaire
 Pertes sur impôts fluctuations monétaires
 Redevances Administratives régularisation-charges
-Redevances Administratives EURO (Usagers)
 
 51
 
@@ -3014,6 +3023,7 @@ Redevances Administratives EURO (Usagers)
 
 Aviation
 
+681000
 682000
 683000
 684000
@@ -3021,6 +3031,7 @@ Aviation
 691000
 692000
 
+Redevances Administratives EURO (Usagers)
 Redevances Administratives FIR de Santa Maria (Usagers)
 Redevances Administratives EURO (Etats)
 Redevances Administratives FIR de Santa Maria (Etat)
@@ -3068,7 +3079,6 @@ Classe 7
 743010
 743011
 7430l3
-743020
 
 Produits d’exploitation
 Produits d’exploitation
@@ -3110,12 +3120,12 @@ Intérêts bancaires positifs
 Intérêts positifs Banque de Bruxelles Lambert
 Intérêts positifs FB
 Intérêts positifs EU $
-Intérêts positifs Deutsche Bank
 
 52
 
-Redevances de route - Ac. multilatéral
+Redevances de route. Ac. multilatéral
 
+743020
 743021
 743023
 743030
@@ -3157,6 +3167,7 @@ Redevances de route - Ac. multilatéral
 790000
 791000
 
+Intérêts positifs Deutsche Bank
 Intérêts positifs DM
 Intérêts positifs EU $
 Intérêts positifs Société Générale
@@ -3204,7 +3215,6 @@ Classe 8
 811000
 812000
 813000
-890000
 
 Comptes de résultats
 Comptes de résultats
@@ -3212,7 +3222,6 @@ Compte d’exploitation
 Comptes d’exploitation antérieurs
 Compte d’exploitation de l’année
 Compte d’exploitation de l’année ancien système
-Bilan
 
 0.748.112.12
 
@@ -3220,17 +3229,21 @@ Bilan
 
 0.748.112.12
 
+Aviation
+
+890000
+
+Bilan
+
 Classe 9
 900000
-
-54
-
-Aviation
 
 Comptes spéciaux
 Non alloué
 
-Redevances de route - Ac. multilatéral
+54
+
+Redevances de route. Ac. multilatéral
 
 0.748.112.12
 
@@ -3276,7 +3289,6 @@ Ordre du jour et documents de travail
 et le soumet à l’approbation du Président. Tout point dont un Etat membre ou le
 Directeur général a demandé l’inscription à l’ordre du jour doit être inscrit à l’ordre
 du jour provisoire.
-
 55
 
 0.748.112.12
@@ -3320,14 +3332,14 @@ Mode de scrutin
 
 1. Le vote a lieu conformément aux dispositions des Statuts de l’Agence repris à
 l’annexe 1 à la Convention.
-2. En cas de partage égal des voix, le Président décide, soit de procéder à un deuxième scrutin au cours de la séance, soit d’inscrire la proposition à l’ordre du jour
-d’une nouvelle séance dont il fixe la date. Si le partage des voix se renouvelle lors de
-la nouvelle séance, la voix du Président est prépondérante (art. 14.3 des Statuts de
-l’Agence).
+2. En cas de partage égal des voix, le Président décide, soit de procéder à un
+deuxième scrutin au cours de la séance, soit d’inscrire la proposition à l’ordre du
+jour d’une nouvelle séance dont il fixe la date. Si le partage des voix se renouvelle
+lors de la nouvelle séance, la voix du Président est prépondérante (art. 14.3 des Statuts de l’Agence).
 
 56
 
-Redevances de route - Ac. multilatéral
+Redevances de route. Ac. multilatéral
 
 Art. 7
 
@@ -3419,7 +3431,7 @@ outre présentés en allemand, néerlandais et portugais.
 
 58
 
-Redevances de route - Ac. multilatéral
+Redevances de route. Ac. multilatéral
 
 0.748.112.12
 Annexe
@@ -3490,9 +3502,9 @@ réserve que ces suffrages comprennent la majorité pondérée des Etats membres
 EUROCONTROL, telle qu’elle résulte des dispositions reproduites à l’annexe 2 de
 l’Accord multilatéral, pour les rapports à soumettre à la Commission élargie en ce
 qui concerne:
-(a) les accords entre EUROCONTROL et tout Etat désireux d’utiliser les moyens ou l’assistance technique d’EUROCONTROL, en matière de redevances
-de navigation aérienne ne relevant pas de l’Accord multilatéral relatif aux
-redevances de route;
+(a) les accords entre EUROCONTROL et tout Etat désireux d’utiliser les
+moyens ou l’assistance technique d’EUROCONTROL, en matière de redevances de navigation aérienne ne relevant pas de l’Accord multilatéral relatif
+aux redevances de route;
 (b) les moyens nécessaires au fonctionnement du système de redevances de route et la présentation de l’annexe budgétaire relative aux activités d’EUROCONTROL en matière de redevances de route.
 4. Tout autre mesure à prendre par le Comité élargi pour les redevances de route est
 arrêtée à la majorité simple des suffrages exprimés.
@@ -3516,7 +3528,7 @@ correspondance générale et les documents de travail du Comité élargi sont
 (b) l’interprétation et la traduction des documents dans une autre langue officielle des Etats contractants sont assurées à la demande d’un Etat contractant; les dépenses en découlant sont alors supportées par l’Organisation.
 60
 
-Redevances de route - Ac. multilatéral
+Redevances de route. Ac. multilatéral
 
 0.748.112.12
 
@@ -3547,7 +3559,6 @@ Art. 5
 Le Vérificateur interne aux comptes est classé, par analogie, au grade A4, 4e échelon
 du Statut administratif du personnel permanent de l’Agence. Ce classement n’est pas
 modifié pendant toute la durée de son mandat.
-
 15
 
 RO 1988 578 ch. III. Remplace le «Statut du Délégué permanent» publié au
@@ -3617,9 +3628,9 @@ le Directeur général après consultation du Président du Comité élargi.
 
 62
 
-0.748.112.12
+Redevances de route. Ac. multilatéral
 
-Redevances de route - Ac. multilatéral
+0.748.112.12
 
 Art. 8
 La fonction de Vérificateur interne aux comptes est exclusive de tout emploi dans
@@ -3630,11 +3641,19 @@ Art. 10
 Les présentes dispositions remplacent et annulent avec effet au 1er octobre 1987
 celles applicables au Délégué permanent.
 
-Champ d'application le 1er septembre 200616
+63
+
+0.748.112.12
+
+Aviation
+
+Champ d’application le 13 juin 201416
 Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 Signature sans
 réserve de ratification
 (Si)
@@ -3655,14 +3674,27 @@ Espagne
 EUROCONTROL
 Finlande
 France
+Géorgie
 Grèce
 Hongrie
 Irlande
 Italie
+Lettonie
 Lituanie
 Luxembourg
 Macédoine
 Malte
+Moldova
+Monaco
+Monténégro
+Norvège
+Pays-Bas
+Pologne
+Portugal
+République tchèque
+Roumanie
+Royaume-Uni
+Serbie
 
 4 février
 2 mars
@@ -3678,58 +3710,67 @@ Malte
 12 février
 8 novembre
 21 septembre
+6 novembre
 15 juillet
 12 mai
 23 juillet
 12 février
+10 novembre
 27 juillet
 29 mars
 28 septembre
 8 mai
+5 janvier
+21 octobre
+3 juin
+21 janvier
+5 décembre
+29 juillet
+16 septembre
+27 novembre
+16 juillet
+16 janvier
+30 mai
 
 1er avril
-2002
-1986
 1er janvier
 1er mars
-2006
 1er janvier
-1986
 1er janvier
-1986
 1er mars
-2004
 1er juin
-1997
 1er janvier
-1991
 1er mars
-1997
 1er août
-1994
 1er juillet
-1987
 1er janvier
-1986
 1er janvier
-2001
 1er janvier
-1986
-1er septembre 1988
+1er janvier
+1er septembre
 1er juillet
-1992
 1er janvier
-1986
-1996
 1er avril
-1er septembre 2006
 1er janvier
-1986
-1er novembre 1998
+1er septembre
+1er janvier
+1er novembre
 1er juillet
-1989
+1er mars
+1er décembre
+30 mai
+1er mars
+1er janvier
+1er septembre
+1er janvier
+1er janvier
+1er septembre
+1er janvier
+1er juillet
 
 16
+
+64
 
 2002 A
 1984
@@ -3745,72 +3786,19 @@ Malte
 1981 Si
 2000 A
 1983
+2013 A
 1988 A
 1992 A
 1985
 1996 A
+2010 A
 2006 A
 1983
 1998 A
 1989 A
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
-
-63
-
-0.748.112.12
-
-Aviation
-
-Etats parties
-
-Ratification
-Adhésion (A)
-Signature sans
-réserve de ratification
-(Si)
-
-Moldova
-Monaco
-Norvège
-Pays-Bas
-Pologne
-Portugal
-République tchèque
-Roumanie
-Royaume-Uni
-Serbie
-Slovaquie
-Slovénie
-Suède
-Suisse
-Turquie
-Ukraine
-
-5 janvier
-21 octobre
-21 janvier
-5 décembre
-29 juillet
-16 septembre
-27 novembre
-16 juillet
-16 janvier
-30 mai
-26 novembre
-22 août
-5 octobre
-9 février
-12 janvier
-17 mars
-
-64
-
-Entrée en vigueur
-
 2000 A
 1997 A
+2006 S
 1994 A
 1985
 2004 A
@@ -3819,6 +3807,78 @@ Entrée en vigueur
 1996 A
 1984
 2005 A
+
+2002
+1986
+2006
+1986
+1986
+2004
+1997
+1991
+1997
+1994
+1987
+1986
+2001
+1986
+2014
+1988
+1992
+1986
+1996
+2011
+2006
+1986
+1998
+1989
+2000
+1997
+2005
+1994
+1986
+2004
+1986
+1996
+1996
+1986
+2005
+
+RO 1986 1588, 1987 1157, 1989 469, 1990 1871, 1993 3434, 1994 1796, 1997 157 1654,
+2004 3185, 2007 441, 2014 2163.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
+
+0.748.112.12
+
+Redevances de route. Ac. multilatéral
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+Signature sans
+réserve de ratification
+(Si)
+
+Slovaquie
+Slovénie
+Suède
+Suisse
+Turquie
+Ukraine
+
+26 novembre
+22 août
+5 octobre
+9 février
+12 janvier
+17 mars
+
+Entrée en vigueur
+
 1996 A
 1995 A
 1995 A
@@ -3826,30 +3886,24 @@ Entrée en vigueur
 1989 A
 2004 A
 
-1er mars
-2000
-1er décembre 1997
-1er mars
-1994
 1er janvier
-1986
-1er septembre 2004
-1er janvier
-1986
-1er janvier
-1996
-1er septembre 1996
-1er janvier
-1986
-1er juillet
-2005
-1997
-1er janvier
-1er octobre 1995
-1er décembre 1995
-1986
+1er octobre
+1er décembre
 1er janvier
 1er mars
-1989
 1er mai
+
+1997
+1995
+1995
+1986
+1989
 2004
+
+65
+
+0.748.112.12
+
+66
+
+Aviation

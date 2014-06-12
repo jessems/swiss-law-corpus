@@ -4,8 +4,8 @@ sr: "0.748.112.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/1588_1588_1588"
 title: "Accordo multilaterale del 12 febbraio 1981 sulle tasse di rotta (con All.)"
 lang: "it"
-version: "2006-08-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1588_1588_1588/20060831/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1588_1588_1588-20060831-it-pdf-a.pdf"
+version: "2014-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1588_1588_1588/20140613/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1588_1588_1588-20140613-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approvato dall’Assemblea federale il 30 settembre 19823
 Ratificato con strumento depositato dalla Svizzera il 9 febbraio 1983
 Entrato in vigore per la Svizzera il 1° gennaio 1986
 
-(Stato 20 febbraio 2007)
+(Stato 13 giugno 2014)
 
 La Repubblica Federale di Germania, La Repubblica d’Austria, Il Regno del Belgio,
 La Spagna, La Repubblica Francese, Il Regno Unito della Gran Bretagna
@@ -88,8 +88,7 @@ dei costi sostenuti dall’Eurocontrol per il funzionamento del sistema;
 (b) le tasse siano riscosse dall’Eurocontrol come una tassa unica per ciascun
 volo.
 2. Ai fini suddetti, la Commissione allargata è incaricata di:
-(a) stabilire i principi necessari per l’accertamento dei costi di cui al paragrafo
-1 (a);
+(a) stabilire i principi necessari per l’accertamento dei costi di cui al paragrafo 1 (a);
 (b) determinare la formula da applicarsi nel calcolo delle tasse di rotta;
 (c) approvare, per ciascun periodo di tassazione, l’aliquota secondo la quale
 dovranno essere recuperati i costi di cui al paragrafo 1 (a);
@@ -97,7 +96,7 @@ dovranno essere recuperati i costi di cui al paragrafo 1 (a);
 
 2
 
-Tasse die rotta – Acc. multilaterale
+Tasse die rotta. Acc. multilaterale
 
 0.748.112.12
 
@@ -105,7 +104,8 @@ Tasse die rotta – Acc. multilaterale
 pagamento come pure i tassi unitari e le tariffe ed il loro periodo di applicazione;
 (f) determinare i principi che regolano l’esenzione dalle tasse di rotta;
 (g) approvare i rapporti del Comitato allargato;
-(h) adottare il regolamento finanziario da applicare al sistema delle tasse di rotta;
+(h) adottare il regolamento finanziario da applicare al sistema delle tasse di
+rotta;
 (i)
 
 approvare gli accordi tra l’Eurocontrol ed ogni Stato che voglia avvalersi
@@ -134,15 +134,16 @@ con le tasse di rotta;
 allargata.
 2. Il Comitato allargato stabilirà il suo regolamento interno salve le disposizioni
 dell’articolo 6.2 (a).
-Art. 6
-1. Le decisioni della Commissione allargata saranno prese come segue:
-(a) nei casi previsti nell’articolo 3.2 (a) sino a (f) e (h), le decisioni richiederanno il voto unanime di tutti gli Stati Contraenti e saranno vincolanti per tutti
+
 3
 
 0.748.112.12
 
 Aviazione
 
+Art. 6
+1. Le decisioni della Commissione allargata saranno prese come segue:
+(a) nei casi previsti nell’articolo 3.2 (a) sino a (f) e (h), le decisioni richiederanno il voto unanime di tutti gli Stati Contraenti e saranno vincolanti per tutti
 gli Stati medesimi; in mancanza di unanimità la Commissione allargata adotterà una decisione con la maggioranza dei due terzi dei voti espressi; ogni
 Stato Contraente che, per motivi d’interesse nazionale, non è in grado di
 applicare tale decisione, presenterà alla suddetta Commissione una relazione
@@ -171,16 +172,16 @@ dell’Eurocontrol da pagare presso la sua sede.
 Art. 9
 La tassa è dovuta da colui che era l’esercente dell’aeromobile nel momento in cui il
 volo è stato effettuato.
-Art. 10
-Se non è conosciuta l’identità dell’esercente, il proprietario dell’aeromobile sarà
-considerato esercente a meno che egli non provi che l’esercente era un’altra persona.
 
 4
 
-Tasse die rotta – Acc. multilaterale
+Tasse die rotta. Acc. multilaterale
 
 0.748.112.12
 
+Art. 10
+Se non è conosciuta l’identità dell’esercente, il proprietario dell’aeromobile sarà
+considerato esercente a meno che egli non provi che l’esercente era un’altra persona.
 Art. 11
 Nel caso in cui il debitore non paghi quanto dovuto, possono essere prese le misure
 idonee per il recupero forzato.
@@ -208,9 +209,6 @@ adottate in uno Stato Contraente:
 ha respinto il ricorso mediante una decisione definitiva, sia perché il ricorso
 è stato ritirato, o, infine, perché il termine per la presentazione del ricorso è
 scaduto.
-Art. 16
-Le decisioni menzionate nell’articolo 15 non saranno riconosciute né rese esecutive
-nei seguenti casi:
 
 5
 
@@ -218,6 +216,9 @@ nei seguenti casi:
 
 Aviazione
 
+Art. 16
+Le decisioni menzionate nell’articolo 15 non saranno riconosciute né rese esecutive
+nei seguenti casi:
 (a) se la corte, il tribunale o l’organo amministrativo dello Stato d’origine non
 era competente secondo l’articolo 13
 (b) se la decisione è manifestamente incompatibile con il bene pubblico dello
@@ -246,16 +247,16 @@ dell’introduzione dell’istanza è stata consegnata in tempo utile al debitor
 soddisfacimento delle condizioni previste dall’articolo 15;
 (d) di un documento comprovante che la decisione è esecutiva nello Stato di
 origine e che il debitore ha ricevuto notifica della suddetta decisione in tempo utile.
-2. Una traduzione debitamente autenticata dei documenti sarà prodotta se la corte, il
-tribunale o l’organo amministrativo dello Stato destinatario la richiede. Non saranno
-necessarie legalizzazioni né altre analoghe formalità.
 
 6
 
-Tasse die rotta – Acc. multilaterale
+Tasse die rotta. Acc. multilaterale
 
 0.748.112.12
 
+2. Una traduzione debitamente autenticata dei documenti sarà prodotta se la corte, il
+tribunale o l’organo amministrativo dello Stato destinatario la richiede. Non saranno
+necessarie legalizzazioni né altre analoghe formalità.
 Art. 19
 1. L’istanza può essere respinta solo per uno dei motivi previsti nell’articolo 16. In
 nessun caso la decisione potrà essere oggetto di una revisione di merito nello Stato
@@ -284,16 +285,17 @@ Art. 25
 1. Qualunque controversia che possa sorgere o tra gli Stati Contraenti, oppure fra gli
 Stati contraenti e l’Eurocontrol che è rappresentata dalla Commissione allargata,
 relativa all’interpretazione od all’applicazione del presente Accordo o dei suoi
-annessi e che non sia stato possibile dirimere attraverso un negoziato diretto o qualunque altro metodo, sarà sottoposta ad arbitrato dietro richiesta di una delle parti.
-2. A tal fine, ognuna delle parti nominerà, in ogni caso, un arbitro e gli arbitri si
-accorderanno per la nomina di un terzo arbitro.
-3. Il tribunale arbitrale determinerà la propria procedura.
+
 7
 
 0.748.112.12
 
 Aviazione
 
+annessi e che non sia stato possibile dirimere attraverso un negoziato diretto o qualunque altro metodo, sarà sottoposta ad arbitrato dietro richiesta di una delle parti.
+2. A tal fine, ognuna delle parti nominerà, in ogni caso, un arbitro e gli arbitri si
+accorderanno per la nomina di un terzo arbitro.
+3. Il tribunale arbitrale determinerà la propria procedura.
 4. Ogni parte sosterrà le spese concernenti il proprio arbitro e la sua rappresentanza
 nel procedimento dinanzi al tribunale; le spese relative al terzo arbitro ed ogni altro
 onere saranno sostenute in parti uguali dalle parti contendenti. Il tribunale arbitrale
@@ -327,10 +329,9 @@ Accordo.
 6. Il Governo del Regno del Belgio notificherà ai Governi degli altri Stati firmatari
 del presente Accordo ogni firma del presente Accordo, il deposito di ogni strumento
 di ratifica e la data di entrata in vigore del presente Accordo.
-
 8
 
-Tasse die rotta – Acc. multilaterale
+Tasse die rotta. Acc. multilaterale
 
 0.748.112.12
 
@@ -359,8 +360,6 @@ Art. 30
 Il Governo del Regno del Belgio farà registrare il presente Accordo presso il Segretario Generale delle Nazioni Unite, in conformità a quanto disposto dall’articolo 102
 dello Statuto delle Nazioni Unite5 e presso il Consiglio dell’Organizzazione
 dell’Aviazione Civile Internazionale, come previsto dall’articolo 83 della Convenzione sull’Aviazione Civile Internazionale firmata a Chicago il 7 dicembre 19446.
-In fede di che, i sottoscritti Plenipotenziari, dopo la presentazione dei loro pieni
-poteri, riconosciuti in buona e debita forma, hanno firmato il presente Accordo.
 
 5
 6
@@ -374,6 +373,8 @@ RS 0.748.0
 
 Aviazione
 
+In fede di che, i sottoscritti Plenipotenziari, dopo la presentazione dei loro pieni
+poteri, riconosciuti in buona e debita forma, hanno firmato il presente Accordo.
 Fatto a Bruxelles il 12 febbraio 1981 nelle lingue tedesco, inglese, spagnolo, francese, olandese e portoghese, i sei testi facenti ugualmente fede, in unico originale
 che sarà depositato negli archivi del Governo del Regno del Belgio che ne trasmetterà copie autenticate ai Governi degli altri Stati firmatari. In caso di divergenza fra i
 testi, farà fede il testo in lingua francese.
@@ -381,7 +382,7 @@ testi, farà fede il testo in lingua francese.
 
 10
 
-Tasse die rotta – Acc. multilaterale
+Tasse die rotta. Acc. multilaterale
 
 0.748.112.12
 Annesso 1
@@ -483,7 +484,7 @@ Art. 19 dell’Allegato 1 alla Convenzione (Statuti dell’Agenzia)
 
 Vedi RS 0.748.05
 
-Tasse die rotta – Acc. multilaterale
+Tasse die rotta. Acc. multilaterale
 
 0.748.112.12
 
@@ -517,11 +518,10 @@ Art. 2
 Per ciascun volo attraverso lo spazio aereo di Regioni d’informazione di volo dipendenti dalla competenza di diversi Stati contraenti è riscossa una tassa (R) unica
 uguale alla somma delle tasse ingenerate da questo volo nello spazio aereo delle
 Regioni d’informazione di volo dipendenti dalla competenza di ciascuno Stato contraente:
-R=
-
+R
 8
 
-Σri
+ri
 n
 
 RU 1995 473 n. I
@@ -543,7 +543,7 @@ corrispondenti a detto volo. I saggi unitari possono all’occorrenza essere sta
 separatamente per i voli VFR e IFR.
 Art. 4
 Per un determinato volo, il numero d’unità di servizio designato da Ni, di cui all’articolo precedente, è ottenuto mediante la formula seguente:
-Ni = di ⋅ p
+Ni = di  p
 
 in cui (di) è il coefficiente di distanza corrispondente allo spazio aereo delle Regioni
 d’informazione di volo dipendenti dalla competenza dello Stato contraente (i) e p il
@@ -572,7 +572,7 @@ per ogni decollo o atterraggio effettuato sul territorio di uno Stato contraente
 
 14
 
-Tasse die rotta – Acc. multilaterale
+Tasse die rotta. Acc. multilaterale
 
 0.748.112.12
 
@@ -679,7 +679,7 @@ i voli svolti esclusivamente per verificare e collaudare equipaggiamenti utilizz
 
 Esenzione soppressa a contare dal 1° gen. 1996.
 
-Tasse die rotta – Acc. multilaterale
+Tasse die rotta. Acc. multilaterale
 
 0.748.112.12
 
@@ -737,7 +737,7 @@ Regione d’informazione di volo Reims
 
 18
 
-Tasse die rotta – Acc. multilaterale
+Tasse die rotta. Acc. multilaterale
 
 0.748.112.12
 
@@ -794,7 +794,7 @@ Aviazione
 
 0.748.112.12
 
-Tasse die rotta – Acc. multilaterale
+Tasse die rotta. Acc. multilaterale
 
 Allegato 210
 
@@ -1031,7 +1031,7 @@ Glasgow
 
 0.748.112.12
 
-Tasse die rotta – Acc. multilaterale
+Tasse die rotta. Acc. multilaterale
 
 Aerodromi di partenza (o di prima
 destinazione) situati
@@ -1253,7 +1253,7 @@ Lisboa
 
 0.748.112.12
 
-Tasse die rotta – Acc. multilaterale
+Tasse die rotta. Acc. multilaterale
 
 Aerodromi di partenza (o di prima
 destinazione) situati
@@ -1400,7 +1400,7 @@ Zürich
 1354.80
 1087.40
 
-Tasse die rotta – Acc. multilaterale
+Tasse die rotta. Acc. multilaterale
 
 0.748.112.12
 
@@ -1431,7 +1431,6 @@ Clausola 4
 1. I pagamenti devono essere corredati di un’indicazione dei riferimenti, date e
 somme in ECU dei fatturati pagati e delle note di credito dedotte. La necessità d’indicare le somme in ECU delle fatture vale anche per gli utenti che ricorrono alla
 possibilità di pagare in valuta nazionale.
-
 12
 
 RU 1995 473 n. II
@@ -1475,7 +1474,7 @@ esecuzione.
 L’aliquota d’interesse imposta sul pagamento tardivo dei disavanzi di rotta, in vigore
 dopo il 1° gen. 1997, è del 7,27 % all’anno (vedi RU 1997 157 n. II).
 
-Tasse die rotta – Acc. multilaterale
+Tasse die rotta. Acc. multilaterale
 
 0.748.112.12
 
@@ -1545,7 +1544,7 @@ tutto o in parte.
 
 30
 
-Tasse die rotta – Acc. multilaterale
+Tasse die rotta. Acc. multilaterale
 
 0.748.112.12
 
@@ -1554,7 +1553,8 @@ Art. 5
 2. Gli incassi che non provengono dalle tasse di rotta sono contabilizzati separatamente. Gli incassi seguenti sono ripartiti come segue:
 (a) gli interessi bancari ricevuti nel corso di un esercizio finanziario sono versati
 agli Stati contraenti in proporzione degli incassi delle tasse di rotta rimborsate ad ogni Stato contraente nel corso dell’esercizio considerato;
-(b) gli interessi di mora sono versati agli Stati contraenti ai quali spettano le tasse di rotta corrispondenti e in proporzione a quest’ultime.
+(b) gli interessi di mora sono versati agli Stati contraenti ai quali spettano le
+tasse di rotta corrispondenti e in proporzione a quest’ultime.
 3. Le modalità d’esecuzione regoleranno la destinazione di tutti gli altri incassi.
 Art. 6
 Nel quadro generale delle deleghe di potere previste all’articolo 2:
@@ -1625,7 +1625,7 @@ sospendere il pagamento.
 
 32
 
-Tasse die rotta – Acc. multilaterale
+Tasse die rotta. Acc. multilaterale
 
 0.748.112.12
 
@@ -1708,7 +1708,7 @@ allegata al bilancio. Per ognuna delle autorizzazioni precitate, deve essere men
 
 34
 
-Tasse die rotta – Acc. multilaterale
+Tasse die rotta. Acc. multilaterale
 
 0.748.112.12
 
@@ -1789,7 +1789,7 @@ sistema, nonché le scritture contabili, specialmente nei campi qui di seguito:
 – dati di base sulle distanze, i voli, le tasse unitarie e gli utenti,
 36
 
-Tasse die rotta – Acc. multilaterale
+Tasse die rotta. Acc. multilaterale
 
 –
 –
@@ -1853,7 +1853,7 @@ Il Regolamento finanziario applicabile al sistema delle tasse di rotta in vigore
 
 38
 
-Tasse die rotta – Acc. multilaterale
+Tasse die rotta. Acc. multilaterale
 
 0.748.112.12
 
@@ -1911,13 +1911,14 @@ Art. III
 1. Lo stato di liquidazione, corredato dei giustificativi sia degli introiti riscossi sia
 dei pagamenti effettuati per conto del Servizio centrale, va allegato a titolo di introito o di pagamento.
 2. Quando un giustificativo si riferisce a parecchie operazioni, lo stato di liquidazione deve recare i riferimenti appropriati.
-3. Lo stato di liquidazione contiene le informazioni qui appresso:
+
 39
 
 0.748.112.12
 
 Aviazione
 
+3. Lo stato di liquidazione contiene le informazioni qui appresso:
 –
 
 numero dello Stato,
@@ -1978,14 +1979,14 @@ paragrafo 1 (b) sono sottoposti all’approvazione del Comitato che si pronuncia
 eventualmente, per corrispondenza.
 3. Non è accordata un’estensione del termine se risulta che il rischio di non copertura dei crediti ne verrebbe aumentato.
 4. Ogni accordo di proroga deve essere conforme ai principi seguenti:
-(a) è concesso per scritto e richiede l’approvazione pure scritta, contemporaneamente e del debitore;
 
 40
 
-Tasse die rotta – Acc. multilaterale
+Tasse die rotta. Acc. multilaterale
 
 0.748.112.12
 
+(a) è concesso per scritto e richiede l’approvazione pure scritta, contemporaneamente e del debitore;
 (b) copre esclusivamente gli arretrati;
 (c) stipula che fatture diventate esigibili dopo la data di conclusione
 dell’accordo di proroga sono da pagare conformemente alle condizioni di
@@ -2020,16 +2021,17 @@ menzionati nel paragrafo 4 qui sotto, agendo in modo che possa essere evitata qu
 ricorso possibile a procedimenti di coercizione;
 (c) eventualmente i richiami di cui nel paragrafo 3 (a) e (b) sono accompagnati
 dai provvedimenti seguenti:
-– contatti diretti con il debitore onde tentare di ottenere il pagamento
-immediato o di negoziare con lui una proposta di appuramento accettabile da parte di EUROCONTROL;
 
 41
 
 0.748.112.12
 –
+–
 
 Aviazione
 
+contatti diretti con il debitore onde tentare di ottenere il pagamento
+immediato o di negoziare con lui una proposta di appuramento accettabile da parte di EUROCONTROL;
 domanda d’intervento di un’Amministrazione nazionale affinché essa
 usi tutta la sua influenza presso il debitore;
 
@@ -2067,6 +2069,9 @@ Art. VIII
 aperti conti, i nomi e i campioni di firma dei funzionari designati da lui e abilitati a
 disporre di detti conti.
 2. Per l’utilizzazione di questi conti e in particolare per i pagamenti effettuati a partire da essi sono necessarie due firme. I firmatari sono ripartiti in due gruppi:
+
+42
+
 –
 
 quelli con il potere d’autorizzare il pagamento a partire dai conti bancari
@@ -2078,14 +2083,11 @@ delle tasse di rotta», o qualsiasi altro funzionario designato), e
 quelli con il potere di controfirmare i pagamenti a partire dai conti bancari
 (vale a dire: il Contabile, l’aggiunto contabile o qualsiasi altro membro designato dalla Sezione contabilità).
 
-Per quanto concerne il deposito di assegni o di valuta nei conti bancari, sono autorizzati, con due firme congiunte, gli appartenenti ai predetti due gruppi.
-
-42
-
-Tasse die rotta – Acc. multilaterale
+Tasse die rotta. Acc. multilaterale
 
 0.748.112.12
 
+Per quanto concerne il deposito di assegni o di valuta nei conti bancari, sono autorizzati, con due firme congiunte, gli appartenenti ai predetti due gruppi.
 3. Bisogna badare che:
 –
 
@@ -2132,8 +2134,6 @@ Classe 5 – conti finanziari.
 I conti di gestione (oneri e proventi)
 Classe 6 – conti di oneri secondo il genere
 Classe 7 – conti di proventi secondo il genere
-I conti dei risultati (gestione e bilancio)
-Classe 8 – conti di risultati.
 
 43
 
@@ -2141,6 +2141,8 @@ Classe 8 – conti di risultati.
 
 Aviazione
 
+I conti dei risultati (gestione e bilancio)
+Classe 8 – conti di risultati.
 3. Un’istruzione interna, concernente la numerazione dei conti, come pure la terminologia utilizzata, va stabilita dal Capo del Servizio centrale e portata a conoscenza
 dei rappresentanti degli Stati contraenti in seno al Comitato.
 4. Le disposizioni interne concernenti l’esercizio e il miglioramento dei conti, come
@@ -2183,12 +2185,13 @@ finanziario dell’Agenzia e nell’articolo 10 delle sue modalità d’esecuzio
 
 44
 
-Tasse die rotta – Acc. multilaterale
+Tasse die rotta. Acc. multilaterale
 
 0.748.112.12
 Allegato
 
 Piano contabile
+
 Nomenclatura del sistema contabile del servizio centrale di tasse
 di rotta
 Le classi sono sistemate in modo da distinguere
@@ -2248,7 +2251,6 @@ Classe 3
 331120
 332000
 332010
-332020
 
 Conti di terzi (vecchio sistema)
 Terzi
@@ -2270,13 +2272,13 @@ Tasse da riscuotere Spagna Canarie
 Tasse da riscuotere FIR di Santa Maria
 Tasse riscosse Stati
 Tasse riscosse Belgio/Lussemburgo
-Tasse riscosse Germania
 45
 
 0.748.112.12
 
 Aviazione
 
+332020
 332030
 332040
 332050
@@ -2304,6 +2306,7 @@ Aviazione
 341000
 342000
 
+Tasse riscosse Germania
 Tasse riscosse Francia
 Tasse riscosse Regno Unito
 Tasse riscosse Paesi Bassi
@@ -2351,7 +2354,6 @@ Classe 4
 431120
 432000
 432010
-432020
 
 Conti di terzi (nuovo sistema)
 Terzi
@@ -2373,12 +2375,12 @@ Tasse da riscuotere Spagna Canarie
 Tasse da riscuotere FIR di Santa Maria
 Tasse riscosse Stati
 Tasse riscosse Belgio/Lussemburgo
-Tasse riscosse Germania
 
 46
 
-Tasse die rotta – Acc. multilaterale
+Tasse die rotta. Acc. multilaterale
 
+432020
 432030
 432040
 432050
@@ -2425,10 +2427,10 @@ Tasse die rotta – Acc. multilaterale
 435070
 435080
 435090
-435100
 
 0.748.112.12
 
+Tasse riscosse Germania
 Tasse riscosse Francia
 Tasse riscosse Regno Unito
 Tasse riscosse Paesi Bassi
@@ -2475,11 +2477,11 @@ Interessi bancari rimborsati Irlanda
 Interessi bancari rimborsati Svizzera
 Interessi bancari rimborsati Portogallo
 Interessi bancari rimborsati Austria
-Interessi bancari rimborsati Spagna continentale
 
 47
 
 0.748.112.12
+435100
 435110
 435120
 436000
@@ -2526,12 +2528,12 @@ Interessi bancari rimborsati Spagna continentale
 461010
 461020
 461030
-461040
 
 48
 
 Aviazione
 
+Interessi bancari rimborsati Spagna continentale
 Interessi bancari rimborsati Spagna Canarie
 Interessi bancari rimborsati FIR di Santa Maria
 Interessi fatturati
@@ -2578,10 +2580,10 @@ Perdite su fluttuazioni monetarie
 Perdite su FB
 Perdite su DM
 Perdite su FF
-Perdite su LS
 
-Tasse die rotta – Acc. multilaterale
+Tasse die rotta. Acc. multilaterale
 
+461040
 461050
 461060
 461070
@@ -2612,6 +2614,7 @@ Tasse die rotta – Acc. multilaterale
 491000
 492000
 
+Perdite su LS
 Perdite su FL
 Perdite su LI
 Perdite su FS
@@ -2659,7 +2662,6 @@ Classe 5
 520300
 520910
 520320
-520330
 
 Conti finanziari
 Conti finanziari
@@ -2678,13 +2680,13 @@ Deutsche Bank AG – Conto a termine – $ EU
 Société Générale Orly
 Société Générale Orly – Conto corrente FF
 Société Générale Orly – Conto a termine – FF
-Société Générale Orly – Conto corrente – $ EU
 
 0.748.112.12
 
 49
 
 0.748.112.12
+520330
 520340
 520400
 520410
@@ -2736,6 +2738,7 @@ Société Générale Orly – Conto corrente – $ EU
 
 Aviazione
 
+Société Générale Orly – Conto corrente – $ EU
 Société Générale Orly – Conto a termine – $ EU
 National Westminster Bank Ltd
 National Westminster Bank Ltd – Conto corrente – LS
@@ -2783,7 +2786,7 @@ Banque Internationale Lussemburgo – Conto a termine – FX
 Banque Internationale Lussemburgo – Conto corrente – $ EU
 Banque Internationale Lussemburgo Conto a termine $ EU
 
-Tasse die rotta – Acc. multilaterale
+Tasse die rotta. Acc. multilaterale
 
 Classe 6
 600000
@@ -2985,7 +2988,7 @@ Perdite su imposte fluttuazioni monetarie
 Tasse amministrative regolarizzazione oneri
 Tasse amministrative EURO (Utenti)
 
-Tasse die rotta – Acc. multilaterale
+Tasse die rotta. Acc. multilaterale
 
 0.748.112.12
 
@@ -3190,7 +3193,7 @@ Bilancio
 
 54
 
-Tasse die rotta – Acc. multilaterale
+Tasse die rotta. Acc. multilaterale
 
 Classe 9
 900000
@@ -3248,10 +3251,9 @@ Ordine del giorno e documenti di lavoro
 provvisorio e lo sottopone all’approvazione del Presidente. Qualsiasi punto la cui
 iscrizione all’ordine del giorno sia stata domandata da uno Stato membro o dal
 Direttore generale deve essere iscritta nell’ordine del giorno provvisorio.
-
 56
 
-Tasse die rotta – Acc. multilaterale
+Tasse die rotta. Acc. multilaterale
 
 0.748.112.12
 
@@ -3352,7 +3354,7 @@ Incompatibilità di funzioni
 qualsiasi mandato o servizio, anche gratuito, relativo ad affari privati a scopo lucrativo le cui attività abbiano una relazione diretta o indiretta con quelle d’EUROCONTROL.
 58
 
-Tasse die rotta – Acc. multilaterale
+Tasse die rotta. Acc. multilaterale
 
 Art. 13
 
@@ -3432,7 +3434,7 @@ lavoro sarebbero pervenute a uno o parecchi Stati contraenti a una data troppo t
 
 60
 
-Tasse die rotta – Acc. multilaterale
+Tasse die rotta. Acc. multilaterale
 
 Art. 4
 
@@ -3491,7 +3493,7 @@ spese che ne derivano sono allora sopportate dall’Organizzazione.
 
 62
 
-Tasse die rotta – Acc. multilaterale
+Tasse die rotta. Acc. multilaterale
 
 0.748.112.12
 
@@ -3590,7 +3592,7 @@ dal Direttore generale dopo consultazione del Presidente del Comitato allargato.
 
 64
 
-Tasse die rotta – Acc. multilaterale
+Tasse die rotta. Acc. multilaterale
 
 0.748.112.12
 
@@ -3609,13 +3611,15 @@ Le presenti disposizioni sostituiscono e annullano con effetto a contare dal 1°
 
 Aviazione
 
-Campo d'applicazione il 1° settembre 200616
+Campo d’applicazione il 13 giugno 201416
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 Firmato senza riserva
 di ratificazione (F)
+Dichiarazione di
+successione (S)
 
 Albania
 Armenia
@@ -3630,16 +3634,19 @@ Danimarca
 EUROCONTROL
 Finlandia
 Francia
+Georgia
 Germania
 Grecia
 Irlanda
 Italia
+Lettonia
 Lituania
 Lussemburgo
 Macedonia
 Malta
 Moldova
 Monaco
+Montenegro
 Norvegia
 Paesi Bassi
 Polonia
@@ -3650,11 +3657,6 @@ Serbia
 Slovacchia
 Slovenia
 Spagna
-Svezia
-Svizzera
-Turchia
-Ucraina
-Ungheria
 
 4 febbraio
 26 gennaio
@@ -3669,16 +3671,19 @@ Ungheria
 12 febbraio
 8 novembre
 21 settembre
+6 novembre
 2 marzo
 15 luglio
 23 luglio
 12 febbraio
+10 novembre
 27 luglio
 29 marzo
 28 settembre
 8 maggio
 5 gennaio
 21 ottobre
+3 giugno
 21 gennaio
 5 dicembre
 29 luglio
@@ -3689,11 +3694,6 @@ Ungheria
 26 novembre
 22 agosto
 4 maggio
-5 ottobre
-9 febbraio
-12 gennaio
-17 marzo
-12 maggio
 
 16
 
@@ -3714,16 +3714,19 @@ Entrata in vigore
 1981 F
 2000 A
 1983
+2013 A
 1984
 1988 A
 1985
 1996 A
+2010 A
 2006 A
 1983
 1998 A
 1989 A
 2000 A
 1997 A
+2006 S
 1994 A
 1985
 2004 A
@@ -3734,11 +3737,6 @@ Entrata in vigore
 1996 A
 1995 A
 1987
-1995 A
-1983
-1989 A
-2004 A
-1992 A
 
 1° aprile
 2002
@@ -3759,11 +3757,13 @@ Entrata in vigore
 1° gennaio 1986
 1° gennaio 2001
 1° gennaio 1986
+1° gennaio 2014
 1° gennaio 1986
 1° settembre 1988
 1° gennaio 1986
 1° aprile
 1996
+1° gennaio 2011
 1° settembre 2006
 1° gennaio 1986
 1° novembre 1998
@@ -3772,6 +3772,8 @@ Entrata in vigore
 1° marzo
 2000
 1° dicembre 1997
+30 maggio
+2005
 1° marzo
 1994
 1° gennaio 1986
@@ -3786,14 +3788,61 @@ Entrata in vigore
 1995
 1° luglio
 1987
-1° dicembre 1995
-1° gennaio 1986
+
+RU 1986 1588, 1987 1157, 1989 469, 1990 1871, 1993 3434, 1994 1796, 1997 157 1654,
+2004 3185, 2007 441 e 2014 2163.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
+0.748.112.12
+
+Tasse die rotta. Acc. multilaterale
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Firmato senza riserva
+di ratificazione (F)
+Dichiarazione di
+successione (S)
+
+Svezia
+Svizzera
+Turchia
+Ucraina
+Ungheria
+
+5 ottobre
+9 febbraio
+12 gennaio
+17 marzo
+12 maggio
+
+Entrata in vigore
+
+1995 A
+1983
+1989 A
+2004 A
+1992 A
+
+1° dicembre
+1° gennaio
 1° marzo
-1989
 1° maggio
-2004
 1° luglio
+
+1995
+1986
+1989
+2004
 1992
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+67
+
+0.748.112.12
+
+68
+
+Aviazione
