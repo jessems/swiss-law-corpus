@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2014-06-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140603/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140603-fr-pdf-a.pdf"
+version: "2014-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140613/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140613-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 3 juin 2014)
+du 16 mai 2007 (Etat le 13 juin 2014)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -66,10 +66,10 @@ RS 916.443.13
 5
 RS 916.443.14
 6
-Nouvelle teneur selon le ch. I de l’O du DFI du 8 avril 2009, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFI du 8 avr. 2009, en vigueur depuis le
 1er mai 2009 (RO 2009 1619).
 7
-Introduite par le ch. I de l’O du DFI du 8 avril 2009, en vigueur depuis le 1er mai 2009
+Introduite par le ch. I de l’O du DFI du 8 avr. 2009, en vigueur depuis le 1er mai 2009
 (RO 2009 1619).
 
 1
@@ -198,8 +198,8 @@ JO L 116 du 4.5.2007, p. 9; modifiée en dernier lieu par la D d’exécution 20
 JO L 21 du 24.1.2012, p. 1.
 Introduit par le ch. I de l’O du DFI du 27 août 2008, en vigueur depuis le 1er oct. 2008
 (RO 2008 4443).
-Introduit par le ch. I de l’O du DFI du 8 avril 2009, en vigueur depuis le 1er mai 2009
-(RO 2009 1619).
+Introduit par le ch. I de l’O du DFI du 8 avr. 2009, en vigueur depuis le 1er mai 2009 (RO
+2009 1619).
 Les mod. peuvent être consultées au RO 2007 2717.
 Abrogé par le ch. I de l’O du DFI du 31 oct. 2008, avec effet au 1er janv. 2009
 (RO 2008 5273).
@@ -263,9 +263,9 @@ du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013 (RO 2013 2343), du 6 août 2013
 du 6 nov. 2013 (RO 2013 4005), du 11 nov. 2013 (RO 2013 4089), du 13 nov. 2013
 (RO 2013 4093), du 11 déc. 2013 (RO 2013 5345), du 7 janv. 2014 (RO 2014 203),
 du 24 janv. 2014 (RO 2014 391), du 18 fév. 2014 (RO 2014 509), du 4 mars 2014
-(RO 2014 567), du 13 mars 2014 (RO 2014 705), du 2 avril 2014 (RO 2011 873), du
-15 mai 2014 (RO 2014 1209) et du 26 mai 2014, en vigueur depuis le 3 juin 2014
-(RO 2014 1265).
+(RO 2014 567), du 13 mars 2014 (RO 2014 705), du 2 avr. 2014 (RO 2011 873), du
+15 mai 2014 (RO 2014 1209), du 26 mai 2014 (RO 2014 1265) et du 12 juin 2014, en
+vigueur depuis le 13 juin 2014 (RO 2014 1711).
 
 916.443.106
 
@@ -311,7 +311,7 @@ les importations d’équidés vivants et de sperme, d’ovules
 et d’embryons de l’espèce équine, et modifiant les décisions
 93/195/CEE et 94/63/CE, JO L 73 du 11.3.2004, p. 1;
 modifiée en dernier lieu par la décision d’exécution
-2014/127/UE, JO L 70 du 11.3.2014, p. 28.
+2014/332/UE, JO L 167 du 4.6.2014, p. 52.
 
 4. volailles; poussins d’un
 jour; œufs à couver; œufs
@@ -764,7 +764,7 @@ relative aux conditions sanitaires et à la certification sanitaire
 requises pour l’admission temporaire de chevaux enregistrés,
 JO L 130 du 15.5.1992, p. 67;
 modifiée en dernier lieu par la décision d’exécution
-2013/718/UE, JO L 326 du 6.12.2013, p. 49.
+2014/332/UE, JO L 167 du 4.6.2014, p. 52.
 Décision 2008/698/CE de la Commission du 8 août 2008
 concernant l’admission temporaire et les importations dans la
 Communauté de chevaux enregistrés en provenance d’Afrique
@@ -811,7 +811,7 @@ relative aux conditions sanitaires et à la certification sanitaire
 requises pour les importations d’équidés enregistrés ainsi que
 d’équidés d’élevage et de rente, JO L 86 du 6.4.1993, p. 16;
 modifiée en dernier lieu par la décision d’exécution
-2013/718/UE, JO L 326 du 6.12.2013, p. 49.
+2014/332/UE, JO L 167 du 4.6.2014, p. 52.
 
 7. volailles; poussins d’un
 jour; œufs à couver; œufs
@@ -1487,7 +1487,7 @@ jusqu’au
 4.3.2011
 
 Introduite par le ch. II de l’O du DFI du 27 août 2008 (RO 2008 4443). Nouvelle teneur
-selon le ch. I al. 2 de l’O de l’OVF du 22 avril 2013, en vigueur depuis le 26 avril 2013
+selon le ch. I al. 2 de l’O de l’OVF du 22 avr. 2013, en vigueur depuis le 26 avr. 2013
 (RO 2013 1263).
 R (UE) no 142/2011 de la Commission du 25 février 2011 portant application du R (CE)
 no 1069/2009 du Parlement européen et du Conseil établissant des règles sanitaires applicables aux sous-produits animaux et produits dérivés non destinés à la consommation
@@ -1647,7 +1647,7 @@ produits à base de viande,
 du lait ou des produits de
 la laiterie
 
-Introduite par le ch. II de l’O du DFI du 8 avril 2009, en vigueur depuis le 1er mai 2009
+Introduite par le ch. II de l’O du DFI du 8 avr. 2009, en vigueur depuis le 1er mai 2009
 (RO 2009 1619). Mise à jour selon le ch. I de l’O de l’OVF du 26 juin 2013, en vigueur
 depuis le 1er juil. 2013 (RO 2013 2129).
 
