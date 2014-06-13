@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 lang: "fr"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/171590/fr"
+version: "2014-06-14"
+source: "https://www.lexfind.ch/tolv/171592/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31050"
 format: "pdf"
 ---
@@ -50,8 +50,9 @@ h) la Cour de justice, comprenant :
 – la chambre pénale de recours,
 – la chambre pénale d’appel et de révision,
 3° la Cour de droit public, soit :
+– la chambre constitutionnelle,
 – la chambre administrative,
-– la chambre des assurances sociales; (11)
+– la chambre des assurances sociales; (21)
 i) la Cour d’appel du pouvoir judiciaire.
 Art. 2 Indépendance
 1 Dans l’exercice de leurs attributions judiciaires, les juridictions et les magistrats qui les composent sont indépendants.
@@ -99,8 +100,8 @@ e) exercer quelque fonction officielle pour un Etat étranger ni accepter des ti
 f) siéger simultanément dans plus d’une juridiction;
 g) exercer quelque autre activité lucrative;
 h) exercer des fonctions de commissaire ou de membre d’une commission de surveillance, d’une commission des créanciers ou d’une administration spéciale, au sens de la loi
-fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889;(1)
 
+fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889;(1)
 i) être membres d’une commission officielle au sens de la loi sur les commissions officielles, du 18 septembre 2009, sauf lorsque la loi prévoit que l’un d’eux est membre de droit
 d’une commission. (11)
 2 L’alinéa 1, lettres c, g et i, ne s’applique pas : (11)
@@ -188,8 +189,8 @@ Les magistrats sont soumis à la surveillance du conseil supérieur de la magist
 Art. 16 Fonction du conseil
 1 Le conseil veille au bon fonctionnement des juridictions.
 2 Il s’assure notamment que les magistrats exercent leur charge avec dignité, rigueur, assiduité, diligence et humanité.
-3 Il évalue en outre les compétences des candidats à un poste de magistrat et formule des préavis. (17)
 
+3 Il évalue en outre les compétences des candidats à un poste de magistrat et formule des préavis. (17)
 Art. 17 Composition du conseil
 1 Le conseil est composé :
 a) du procureur général;
@@ -269,9 +270,9 @@ Art. 28 Pleines charges et demi-charges
 1 Les fonctions suivantes doivent être exercées à pleine charge :
 a) magistrat du Ministère public;
 b) président et vice-président des tribunaux.
+
 2 A concurrence de 20% de la dotation de la juridiction, les autres fonctions peuvent être exercées à demi-charge.
 3 Dans les limites fixées à l’alinéa 2 et après avoir recueilli le préavis du président du tribunal concerné et de la commission de gestion du pouvoir judiciaire, le conseil supérieur de la
-
 magistrature peut autoriser les juges titulaires exerçant une pleine charge à réduire leur taux d’activité de moitié. Il détermine la date à laquelle cette réduction prend effet si cela s’avère
 nécessaire pour assurer le bon fonctionnement du tribunal.
 4 En cas de vacance au sein d’un tribunal, les juges titulaires y exerçant une demi-charge peuvent, dans l’ordre de leur rang, revendiquer un poste à pleine charge.
@@ -350,8 +351,8 @@ commission de gestion.
 3 Les magistrats sont élus par la conférence des présidents de juridiction. L’article 30 s’applique par analogie.
 4 Le membre du personnel et son suppléant sont élus à bulletin secret selon le système majoritaire prévu par la législation genevoise sur les droits politiques. Peuvent participer à
 l’élection les membres du personnel qui, au 31 décembre de l’année précédente, sont au service du pouvoir judiciaire depuis 2 ans et exercent leur activité à mi-temps au moins.
-Art. 40 Présidence
 
+Art. 40 Présidence
 1 Le procureur général préside la commission de gestion.
 2 S’il est empêché ou récusé, la présidence est assurée par l’un des magistrats. Le rang est déterminant.
 Art. 41 Compétences
@@ -434,8 +435,8 @@ a) la loi générale relative au personnel de l’administration cantonale, du p
 b) la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre
 1973.
 Art. 53 Gestion administrative
-D’entente avec le Conseil d’Etat, la commission de gestion peut déléguer tout ou partie de la gestion administrative du personnel du pouvoir judiciaire à l’office du personnel de l’Etat.
 
+D’entente avec le Conseil d’Etat, la commission de gestion peut déléguer tout ou partie de la gestion administrative du personnel du pouvoir judiciaire à l’office du personnel de l’Etat.
 Art. 54 Serment
 Avant d’entrer en fonction, les membres du personnel du pouvoir judiciaire font le serment ou la promesse suivant :
 « Je jure ou je promets solennellement :
@@ -512,12 +513,11 @@ b) les magistrats qui la composent.
 Art. 59 Compétence de la commission de gestion du pouvoir judiciaire
 1 La commission de gestion du pouvoir judiciaire est compétente pour statuer sur la levée du secret de fonction auquel est tenu le personnel du pouvoir judiciaire.
 2 Le cas échéant, elle consulte le président de la juridiction concernée.
-Art.60 Conditions
+Art. 60 Conditions
 Le secret de fonction n’est levé que si la révélation est indispensable à la protection d’intérêts supérieurs publics ou privés.
 
 Titre VII Information
-
-Art.61 Publication de la jurisprudence
+Art. 61 Publication de la jurisprudence
 1 Les juridictions publient leurs décisions de principe et les désignent comme telles.
 2 Elles ont la faculté de publier d’autres décisions.
 3 La publication se fait notamment sous forme électronique. Elle doit toujours respecter les intérêts légitimes des parties.
@@ -600,9 +600,9 @@ e) une radiation définitive.
 4 La poursuite et la sanction disciplinaires se prescrivent par 7 ans.
 Art. 73 Mesures
 Le Conseil d’Etat retire l’autorisation d’exercer leur fonction aux médiateurs qui :
+
 a) ne remplissent pas ou ne remplissent plus les conditions énumérées à l’article 67;
 b sont incapables de l’exercer notamment en raison de leur état de santé.
-
 Art. 74 Tableau
 1 Le Conseil d’Etat dresse et tient à jour un tableau des médiateurs assermentés.
 2 Le cas échéant, le tableau mentionne les qualifications particulières ou les domaines de spécialité des médiateurs.
@@ -681,8 +681,8 @@ c) au tribunal de l’exécution; (7)
 d) au tribunal désigné à l’article 356, alinéa 2, CPC en matière d’arbitrage.
 3 Il exerce en outre les compétences attribuées au juge par :
 a) la LP;
-b) l’article 15 de la loi fédérale sur la protection des données, du 19 juin 1992.
 
+b) l’article 15 de la loi fédérale sur la protection des données, du 19 juin 1992.
 4 Il est compétent pour exécuter les actes d’entraide prévus par l’article 11 de la loi fédérale sur le droit international privé, du 18 décembre 1987.
 Art. 87 Juges des affaires commerciales
 Siégeant en séance plénière, le Tribunal civil désigne un ou plusieurs juges des affaires commerciales, chargés des procédures économiques, financières ou commerciales complexes.
@@ -833,14 +833,14 @@ mars 1981.
 Titre VIII Cour de justice
 Chapitre I Dispositions générales
 Art. 117 Dotation
-1 La Cour de justice est dotée de 33 postes de juge titulaire. (18)
+1 La Cour de justice est dotée de 35 postes de juge titulaire. (21)
 2 Un nombre équivalent de juges suppléants sont en outre affectés à la Cour de justice.
 3 10 juges assesseurs, soit 5 représentants des groupements de locataires et 5 représentants des milieux immobiliers, sont rattachés à la chambre des baux et loyers.
 4 5 juges prud’hommes employeurs et 5 juges prud’hommes salariés pour chacun des groupes professionnels visés à l’article 3 de la loi sur le Tribunal des prud’hommes, du 11 février
 2010, sont rattachés à la chambre des prud’hommes. Ils sont désignés selon l’article 6 de cette loi parmi les juges prud’hommes ayant précédemment siégé au Tribunal des
 prud’hommes pendant 3 ans au moins. (3)
-5 12 juges assesseurs, dont 6 titulaires du brevet d’avocat et 6 bénéficiaires du titre d’expert-réviseur agréé au sens de la loi fédérale sur l’agrément et la surveillance des réviseurs, du
 
+5 12 juges assesseurs, dont 6 titulaires du brevet d’avocat et 6 bénéficiaires du titre d’expert-réviseur agréé au sens de la loi fédérale sur l’agrément et la surveillance des réviseurs, du
 16 décembre 2005, sont rattachés à la chambre de surveillance.(11)
 6 22 juges assesseurs, dont 6 médecins et 6 spécialistes de l’éducation, sont rattachés à la chambre pénale d’appel et de révision.
 7 20 juges assesseurs, représentants paritairement les partenaires sociaux, sont rattachés à la chambre des assurances sociales. Ils doivent bénéficier d’une formation spécifique sur
@@ -850,7 +850,7 @@ Art. 118 Allocation des postes et répartition des juges (11)
 2 Dans la répartition des juges, elle tient compte notamment : (11)
 a) de l’expérience acquise dans les juridictions dont la chambre concernée connaît des jugements et décisions;
 b) des compétences particulières dans les branches du droit concernées, sanctionnées notamment par un titre universitaire ou l’expérience professionnelle;
-c) pour la chambre administrative, de l’équilibre des sensibilités politiques.
+c) pour la chambre constitutionnelle, de l’équilibre des sensibilités politiques. (21)
 Art. 118A Changements de jurisprudence et précédents
 1 Une chambre ne peut s’écarter de la jurisprudence arrêtée par une ou plusieurs autres chambres qu’avec l’accord des chambres intéressées réunies.
 2 Lorsqu’une chambre entend trancher une question juridique susceptible de concerner plusieurs chambres, elle demande l’accord des chambres intéressées réunies.
@@ -920,8 +920,8 @@ b) la PPMin attribue à l’autorité de recours des mineurs.
 
 Section 2 Chambre pénale d’appel et de révision
 Art. 129 Composition
-1 La chambre pénale d’appel et de révision siège dans la composition de 3 juges.
 
+1 La chambre pénale d’appel et de révision siège dans la composition de 3 juges.
 2 Lorsqu’elle statue en appel ou en révision des jugements du Tribunal criminel, elle s’adjoint 4 juges assesseurs. (11)
 3 Lorsqu’elle statue en appel des jugements du Tribunal des mineurs, elle s’adjoint 2 juges assesseurs, soit un médecin et un spécialiste de l’éducation. (11)
 Art. 130 Compétence
@@ -934,7 +934,18 @@ b) la PPMin attribue à la juridiction d’appel des mineurs.
 3 Elle exerce en outre les compétences que la LaCP lui attribue.
 
 Chapitre IV(11) Cour de droit public
-Section 1 Chambre administrative
+Section 1(21) Chambre constitutionnelle
+Art. 130A(21) Composition
+La chambre constitutionnelle siège dans la composition de 5 juges.
+Art. 130B(21) Compétence
+1 La chambre constitutionnelle connaît des recours :
+a) contre les lois constitutionnelles, les lois et les règlements du Conseil d’Etat;
+b) en matière de votations et d’élections;
+c) en matière de validité des initiatives populaires.
+2 Elle connaît en outre en instance cantonale unique des actions portant sur un conflit de compétence entre autorités. Les dispositions de la loi sur la procédure administrative, du 12
+septembre 1985, en matière de recours s’appliquent par analogie à ces actions.
+
+Section 2(21) Chambre administrative
 Art. 131 Composition
 1 La chambre administrative siège dans la composition de 3 juges.
 2 Elle siège dans la composition de 5 juges :
@@ -944,7 +955,8 @@ c) lorsqu’elle connaît des décisions du Conseil d’Etat;
 d) lorsqu’elle connaît des décisions du Grand Conseil;
 e) lorsque le règlement de la juridiction le prévoit.
 Art. 132 Compétence
-1 La chambre administrative est l’autorité supérieure ordinaire de recours en matière administrative. Les compétences de la chambre des assurances sociales sont réservées. (11)
+1 La chambre administrative est l’autorité supérieure ordinaire de recours en matière administrative. Les compétences de la chambre constitutionnelle et de la chambre des assurances
+sociales sont réservées.(21)
 2 Le recours à la chambre administrative est ouvert contre les décisions des autorités et juridictions administratives au sens des articles 4, 4A, 5, 6, alinéa 1, lettres a et e, et 57 de la loi
 sur la procédure administrative, du 12 septembre 1985. Sont réservées les exceptions prévues par la loi.
 3 La chambre administrative connaît en instance cantonale unique des actions fondées sur le droit public qui ne peuvent pas faire l’objet d’une décision au sens de l’alinéa 2 et qui
@@ -960,7 +972,7 @@ b) les décisions du Conseil d’Etat et du Grand Conseil portant sur la levée 
 prépondérant au sens de l’article 86, alinéa 3, de la loi fédérale sur le Tribunal fédéral, du 17 juin 2005.
 8 En outre, le recours à la chambre administrative n’est pas recevable contre les décisions pour lesquelles le droit fédéral ou une loi cantonale prévoit une autre voie de recours.
 
-Section 2 Chambre des assurances sociales
+Section 3(21) Chambre des assurances sociales
 Art. 133 (11) Composition
 1 La chambre des assurances sociales siège dans la composition d’un juge et 2 juges assesseurs, représentant chacun l’un des partenaires sociaux.
 2 Lorsqu’elle entend se prononcer sur une question de principe ou modifier la jurisprudence, la chambre des assurances sociales siège dans la composition de 5 juges et de 2 juges
@@ -995,6 +1007,7 @@ f) des contestations prévues à l’article 20 de la loi instituant une assuran
 g) des contestations prévues à l’article 20, alinéa 2, du règlement relatif à la reprise des mesures de formation scolaire spéciale de l’assurance-invalidité, du 10 décembre 2007.
 
 Titre IX Cour d’appel du pouvoir judiciaire
+
 Art. 135 (11) Dotation et composition
 1 La Cour d’appel du pouvoir judiciaire est dotée de 3 juges.
 2 Un nombre équivalent de juges suppléants sont en outre affectés à la Cour d’appel du pouvoir judiciaire.
@@ -1008,7 +1021,6 @@ Art. 137 Statut
 La Cour d’appel du pouvoir judiciaire n’est pas soumise :
 a) à la surveillance du conseil supérieur de la magistrature;
 b) à la gestion de la commission de gestion du pouvoir judiciaire.
-
 Art. 138 Compétence
 La Cour d’appel du pouvoir judiciaire connaît des recours dirigés contre les décisions :
 a) du conseil supérieur de la magistrature;
@@ -1053,6 +1065,12 @@ Modification du 29 juin 2012
 
 10 Les dispositions des articles 14, 14a, 52, alinéas 3 et 4, du titre final du code civil suisse sont applicables aux affaires qui relèvent du Tribunal de protection de l’adulte et de
 l’enfant.(12)
+Modification du 11 avril 2014
+
+11 La chambre administrative est compétente pour connaître des recours en matière de votations et élections dont elle est saisie lors de l’entrée en vigueur de la modification du 11 avril
+2014.(21)
+12 Dès l’entrée en vigueur de la modification du 11 avril 2014, les procédures de recours contre les lois constitutionnelles, les lois et les règlements du Conseil d’Etat, ainsi que les
+procédures de recours en matière de validité des initiatives populaires sont reprises par la chambre constitutionnelle de la Cour de justice.(21)
 Art. 144 Dispositions transitoires relatives aux magistrats
 1 A l’entrée en vigueur de la présente loi, les magistrats titulaires et les juges suppléants des juridictions suivantes y sont maintenus de plein droit :
 a) Ministère public;
@@ -1079,6 +1097,7 @@ l) les juges titulaires, les juges assesseurs et les juges suppléants du Tribun
 sociales de la Cour de justice;
 m) les juges titulaires et les juges suppléants de la Cour d’appel de la magistrature sont transférés de plein droit à la Cour d’appel du pouvoir judiciaire.
 3 Les magistrats visés aux alinéas 1 et 2 conservent le rang qui était le leur la veille de l’entrée en vigueur de la présente loi. Toutefois, les juges d’instruction dont la fonction
+
 immédiatement précédente était celle de magistrat du Ministère public retrouvent le rang qui était le leur dans cette dernière juridiction. De même, les magistrats de la Cour de justice
 dont la fonction immédiatement précédente était celle de juge au Tribunal administratif, au Tribunal cantonal des assurances sociales ou à la commission de surveillance des offices
 des poursuites et faillites conservent le rang qui était le leur au sein de ces dernières juridictions.(11)
@@ -1099,7 +1118,6 @@ b) les membres de la commission de gestion du pouvoir judiciaire;
 c) les membres de la commission de préavis de la médiation.
 2 L’alinéa 1 ne s’applique pas aux personnes démissionnaires avec effet la veille de l’entrée en vigueur de la présente loi.
 3 Les postes vacants sont pourvus au gré d’une élection ou d’une nomination complémentaires.
-
 4 En dérogation à l’article 80, alinéa 1, les premiers procureurs provisoires désignés selon l’article 162, alinéas 16 à 18, de la loi sur l’organisation judiciaire, du 22 novembre 1941, sont
 maintenus de plein droit en tant que premiers procureurs.(2)
 5 L’article 17, alinéa 1, dans sa teneur du 27 mai 2011 s’applique lors du premier renouvellement du conseil supérieur de la magistrature postérieur à son adoption. (11)
@@ -1164,7 +1182,6 @@ a. : 19/1, 19/2 (d. : 19/3-8 >> 19/1-6)
 18. n.t. : 91/1, 117/1
 19. n.t. : rectification selon 7C/1, B 2 05 (56/2, 68/1a)
 20. n. : titre VA de la 1 re partie, 56A, 56B, 56C, 56D, 56E, 56F, 56G;
-n.t. : 41/1f
 
 29.06.2012 01.01.2013
 03.09.2012 03.09.2012
@@ -1176,3 +1193,9 @@ n.t. : 41/1f
 14.02.2014 26.04.2014
 15.02.2014 15.02.2014
 13.03.2014 01.06.2014
+
+n.t. : 41/1f
+11.04.2014 14.06.2014
+21. n. : (d. : sections 1-2 du chap. IV du titre VIII de la 2 e partie >> sections 2-3 du chap. IV du titre VIII de la 2 e partie) section 1 du chap. IV du titre VIII de la 2 e partie, 130A,
+130B, 143/11, 143/12;
+n.t. : 1/h 3°, 117/1, 118/2c, 132/1 phr. 2
