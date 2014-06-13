@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/169878/fr"
+version: "2014-06-14"
+source: "https://www.lexfind.ch/tolv/169879/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30888"
 format: "pdf"
 ---
@@ -1035,8 +1035,9 @@ Titre III Voies de recours et sanctions pénales
 Chapitre I Voies de recours
 Art. 179 Recours en matière fédérale
 Les recours contre les votations fédérales et l’élection au Conseil national sont régis par les dispositions de la loi fédérale sur les droits politiques, du 17 décembre 1976.
-Art. 180 (43) Recours en matière cantonale et communale
-Le recours à la chambre administrative de la Cour de justice est ouvert contre les violations de la procédure des opérations électorales indépendamment de l'existence d'une décision.
+Art. 180 (63) Recours en matière cantonale et communale
+Le recours à la chambre constitutionnelle de la Cour de justice est ouvert contre les violations de la procédure des opérations électorales indépendamment de l’existence d’une
+décision.
 Art. 181 (46) Ouverture des urnes
 Si l’examen du recours nécessite un nouveau dépouillement, l’ouverture des urnes ou de l’urne électronique, l’article 74 s’applique.
 Art. 182 (46) Nouveau scrutin
@@ -1054,8 +1055,8 @@ a) concernant l’exercice du droit de vote :
 connaît la fausseté,
 4° valide sans droit un bulletin électronique, (38)
 5° signe pour un tiers une demande de vote par correspondance, sauf si ce tiers est incapable de la faire lui-même pour cause d’infirmité,
-6° vote plus d’une fois dans une même opération électorale;
 
+6° vote plus d’une fois dans une même opération électorale;
 b) (9)
 c) concernant le bulletin :
 1° reproduit sans droit ou contrefait un bulletin,
@@ -1286,5 +1287,7 @@ a. : 53/4, 98, 103/5, 103/6, 105, § 4 de la section 2 du chap. II du titre II, 
 15.02.2014 15.02.2014
 
 62. n.t. : 142/1 phr. 1
+63. n.t. : 180
 
 13.03.2014 01.06.2014
+11.04.2014 14.06.2014
