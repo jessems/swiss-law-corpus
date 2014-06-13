@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 5 10"
 title: "Loi sur la procédure administrative"
 lang: "fr"
-version: "2013-11-16"
-source: "https://www.lexfind.ch/tolv/174046/fr"
+version: "2014-06-14"
+source: "https://www.lexfind.ch/tolv/174048/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31296"
 format: "pdf"
 ---
@@ -65,10 +65,11 @@ g) les personnes, institutions et organismes investis du pouvoir de décision pa
 Art. 6 (5) Juridictions administratives
 1 Sont réputées juridictions administratives au sens de la présente loi :
 a) le Tribunal administratif de première instance; (19)
-b) la chambre administrative de la Cour de justice; (19)
-c) la chambre des assurances sociales de la Cour de justice; (19)
-d) le Conseil d’Etat lorsque le droit fédéral ou cantonal le désigne comme autorité de recours; (19)
-e) les autres autorités que le droit fédéral ou cantonal charge du contentieux administratif en les désignant comme autorités de recours. (19)
+b) la chambre constitutionnelle de la Cour de justice; (26)
+c) la chambre administrative de la Cour de justice; (26)
+d) la chambre des assurances sociales de la Cour de justice; (26)
+e) le Conseil d’Etat lorsque le droit fédéral ou cantonal le désigne comme autorité de recours; (26)
+f) les autres autorités que le droit fédéral ou cantonal charge du contentieux administratif en les désignant comme autorités de recours. (26)
 2 Les tribunaux civils et pénaux chargés de trancher des contestations de droit administratif ne sont pas réputés juridictions administratives.
 Art. 7 (15) Parties
 Ont qualité de partie les personnes dont les droits ou les obligations pourraient être touchés par la décision à prendre, ainsi que les autres personnes, organisations ou autorités qui
@@ -93,13 +94,12 @@ Cour de justice. En règle générale, le recourant est entendu.(19)
 4 Les dispositions réglementaires édictées par le Conseil d’Etat en matière d’assistance juridique s’appliquent pour le surplus. (22)
 
 Titre II Règles générales de procédure
-
 Chapitre I(11) Ouverture d’une procédure
 Art. 10A(11)
 Toute personne peut porter à la connaissance des autorités des faits susceptibles d’entraîner l’ouverture d’une procédure administrative. Toutefois, l’autorité ne donne aucune suite aux
 dénonciations anonymes.
 
-Chapitre IA Compétence
+Chapitre IA(11) Compétence
 Art. 11 Compétence
 1 La compétence des autorités est déterminée par la loi et ne peut être créée par accord entre les parties.
 2 L’autorité examine d’office sa compétence.
@@ -173,6 +173,7 @@ dernier mois, le délai expire le dernier jour dudit mois.
 4 Les écrits doivent parvenir à l’autorité ou être remis à son adresse à un bureau de poste suisse ou à une représentation diplomatique ou consulaire suisse au plus tard le dernier jour
 du délai avant minuit.
 5 Les délais sont réputés observés lorsqu’une partie s’adresse par erreur en temps utile à une autorité incompétente.
+
 Art. 17A(25)
 
 Chapitre III Etablissement des faits
@@ -255,8 +256,8 @@ Art. 28 Témoignage
 a) le Conseil d’Etat, les chefs de départements et le chancelier;
 b) les autorités administratives qui sont chargées d’instruire des procédures disciplinaires;
 c) les juridictions administratives.
-2 L’autorité cite les témoins par écrit. (6)
 
+2 L’autorité cite les témoins par écrit. (6)
 3 La citation mentionne le droit du témoin à être indemnisé et les conséquences du défaut.
 Art. 29 Défaut des témoins
 1 Le témoin cité qui, sans justifier de son absence, ne paraît pas à l’audience à laquelle il a été convoqué, peut être condamné à une amende n’excédant pas 1 000 F.
@@ -436,7 +437,8 @@ Sont susceptibles d’un recours :
 a) les décisions finales;
 b) les décisions par lesquelles l’autorité admet ou décline sa compétence;
 c) les décisions incidentes, si elles peuvent causer un préjudice irréparable ou si l'admission du recours peut conduire immédiatement à une décision finale qui permet d'éviter une
-procédure probatoire longue et coûteuse.(15)
+procédure probatoire longue et coûteuse;(15)
+d) les lois constitutionnelles, les lois et les règlements du Conseil d’Etat. (26)
 Art. 58(15)
 Art. 59 Autres exceptions(5)
 Le recours n’est en outre pas recevable contre :
@@ -447,7 +449,8 @@ d) les décisions que la loi déclare définitives ou non sujettes à recours. (
 Art. 60 Qualité pour recourir
 1 Ont qualité pour recourir :
 a) les parties à la procédure qui a abouti à la décision attaquée;
-b) toute personne qui est touchée directement par une décision et a un intérêt personnel digne de protection à ce qu’elle soit annulée ou modifiée;
+b) toute personne qui est touchée directement par une loi constitutionnelle, une loi, un règlement du Conseil d’Etat ou une décision et a un intérêt personnel digne de protection à
+ce que l’acte soit annulé ou modifié; (26)
 c) le Conseil d’Etat, s’agissant de décisions émanant des organes des communes, établissements et corporations de droit public, en tant qu’il allègue un conflit de compétence;
 d) les organes compétents des communes, établissements et corporations de droit public lorsqu’ils allèguent une violation de l’autonomie que leur garantit la loi et la constitution;
 e) les autorités, personnes et organisations auxquelles la loi reconnaît le droit de recourir.
@@ -463,9 +466,11 @@ Art. 62(19) Délai de recours
 1 Le délai de recours est de :
 a) 30 jours s’il s’agit d’une décision finale ou d’une décision en matière de compétence;
 b) 10 jours s’il s’agit d’une autre décision;
-c) 6 jours en matière de votations et d’élections.
+c) 6 jours en matière de votations et d’élections;
+d) 30 jours s’il s’agit d’une loi constitutionnelle, d’une loi ou d’un règlement du Conseil d’Etat. (26)
 2 Si la décision indique, par erreur, un délai supérieur au délai légal, le recours peut être formé jusqu’à l’expiration du délai indiqué.
-3 Le délai court dès le lendemain de la notification de la décision. (15)
+3 Le délai court dès le lendemain de la notification de la décision. En cas de recours contre une loi constitutionnelle ou une loi, il court dès le lendemain de sa promulgation. En cas de
+recours contre un règlement, il court dès le lendemain de sa publication.(26)
 4 La décision qui n'est remise que contre la signature du destinataire ou d'un tiers habilité est réputée reçue au plus tard 7 jours après la première tentative infructueuse de
 distribution.(15)
 5 Lorsqu’une personne à qui une décision devait être notifiée ne l’a pas reçue, sans sa faute, le délai de recours court du jour où cette personne a eu connaissance de la décision. (15)
@@ -491,19 +496,20 @@ Art. 65 Contenu
 1 L’acte de recours contient, sous peine d’irrecevabilité, la désignation de la décision attaquée et les conclusions du recourant.
 2 L’acte de recours contient également l’exposé des motifs ainsi que l’indication des moyens de preuve. Les pièces dont dispose le recourant doivent être jointes. A défaut, la juridiction
 saisie impartit un bref délai au recourant pour satisfaire à ces exigences, sous peine d’irrecevabilité.
-3 Sur demande motivée du recourant dont le recours répond aux exigences des alinéas 1 et 2, la juridiction saisie peut l’autoriser à compléter l’acte de recours et lui impartir à cet effet
-un délai supplémentaire convenable.
+3 En cas de recours contre une loi constitutionnelle, une loi ou un règlement du Conseil d’Etat, l’acte de recours contient un exposé détaillé des griefs du recourant. (26)
+4 Sur demande motivée du recourant dont le recours répond aux exigences des alinéas 1 à 3, la juridiction saisie peut l’autoriser à compléter l’acte de recours et lui impartir à cet effet
+un délai supplémentaire convenable. (26)
 
 Chapitre IA(22) Conciliation
 Art. 65A(22) En général
 1 Les juridictions administratives peuvent en tout temps procéder à une tentative de conciliation.
+
 2 Elles peuvent déléguer un de leurs magistrats à cet effet.
 Art. 65B(22) Conciliation en matière d’égalité
 1 Dans les procédures en matière d’égalité au sens de la loi fédérale en matière d’égalité entre femmes et hommes, du 24 mars 1995, il est procédé, dès réception du recours, à une
 tentative de conciliation, sauf si le recourant déclare d’emblée y renoncer. Les exigences de l’article 65, alinéa 2, ne sont pas applicables.
 2 Si le recourant a renoncé à la tentative de conciliation prévue par l’alinéa 1, il peut, de même que toute partie si le recourant ne s’y oppose pas, demander jusqu’au terme de
 l’instruction du recours qu’il soit procédé à une telle tentative.
-
 3 La conciliation est tentée par le Tribunal administratif de première instance, à qui le dossier est transmis sans délai à cet effet.
 4 Le Tribunal administratif de première instance siège dans la composition d’un juge, qui le préside, et de 2 juges assesseurs, un homme et une femme, de formation juridique. En
 dérogation à l’article 6, alinéa 1, lettre f, de la loi sur l’organisation judiciaire, du 26 septembre 2010, les juges assesseurs peuvent être pris parmi les conciliateurs-assesseurs institués
@@ -525,8 +531,9 @@ hommes, du 24 mars 1995, peut saisir le Tribunal administratif de première inst
 Chapitre II Effets et instruction du recours
 Art. 66 Effet suspensif
 1 Sauf disposition légale contraire, le recours a effet suspensif à moins que l’autorité qui a pris la décision attaquée n’ait ordonné l’exécution nonobstant recours.
-2 Toutefois, lorsque aucun intérêt public ou privé prépondérant ne s’y oppose, la juridiction de recours peut, sur la demande de la partie dont les intérêts sont gravement menacés,
-retirer ou restituer l’effet suspensif.
+2 En cas de recours contre une loi constitutionnelle, une loi ou un règlement du Conseil d’Etat, le recours n’a pas effet suspensif. (26)
+3 Toutefois, lorsque aucun intérêt public ou privé prépondérant ne s’y oppose, la juridiction de recours peut, sur la demande de la partie dont les intérêts sont gravement menacés,
+retirer ou restituer l’effet suspensif.(26)
 Art. 67 Effet dévolutif du recours
 1 Dès le dépôt du recours, le pouvoir de traiter l’affaire qui en est l’objet passe à l’autorité de recours.
 2 Toutefois, l’autorité de première instance peut, en cours de procédure, reconsidérer ou retirer sa décision. En pareil cas, elle notifie, sans délai, sa nouvelle décision aux parties et en
@@ -575,6 +582,7 @@ nommé un rapporteur, celui-ci opine le premier.
 
 Chapitre III Suspension et reprise de la procédure
 Art. 78 Motif de la suspension
+
 L’instruction du recours est suspendue par :
 a) la requête simultanée de toutes les parties;
 b) le décès d’une partie;
@@ -583,7 +591,6 @@ d) sa mise sous curatelle de portée générale; (24)
 e) la cessation des fonctions en vertu desquelles l’une des parties agissait;
 f) le décès, la démission, la suspension ou la destitution de l’avocat ou du mandataire qualifié constitué.
 Art. 79 Reprise
-
 1 L’instruction du recours est reprise, par déclaration écrite de la partie la plus diligente.
 2 Toutefois, l’autorité reprend d’office l’instruction du recours en l’absence de déclarations des parties, à l’échéance d’une année à compter du jour où la décision prononçant la
 suspension est communiquée aux parties.
@@ -656,13 +663,13 @@ Art. 89C(9) Suspension des délais
 Les délais en jours ou en mois fixés par la loi ou par l'autorité ne courent pas :
 a) du 7 e jour avant Pâques au 7 e jour après Pâques inclusivement;
 b) du 15 juillet au 15 août inclusivement;
+
 c) du 18 décembre au 2 janvier inclusivement. (15)
 Art. 89D(9) Huis clos
 La chambre des assurances sociales de la Cour de justice (19) peut ordonner le huis clos dans tous les cas où elle l'estime opportun.
 Art. 89E (9) Pouvoir de décision
 La chambre des assurances sociales de la Cour de justice (19) peut réformer au détriment du recourant la décision attaquée ou accorder plus que le recourant n'avait demandé. Elle doit
 préalablement donner aux parties l'occasion de se prononcer ou de retirer le recours.
-
 Art. 89F(9) Délai pour statuer
 La décision de la chambre des assurances sociales de la Cour de justice (19) doit intervenir dans un délai de 4 mois dès la clôture de l'instruction.
 Art. 89G(9) Communication des arrêts
@@ -775,10 +782,12 @@ vigueur
 11.10.2012
 09.09.2013
 20.09.2013
+11.04.2014
 
 01.01.2013
 09.09.2013
 16.11.2013
+14.06.2014
 
 Modifications :
 1. a. : 62 (ATF non publié)
@@ -817,3 +826,5 @@ a. : 21A, 63, 89H/5
 23. n.t. : 78/c
 24. n.t. : rectification selon 7B/3, B 2 05 (26/2, 78/c, 78/d)
 25. n. : 63; n.t. : 51/4 phr. 2; a. : 17A
+26. n. : (d. : 6/1b-e >> 6/1c-f) 6/1b, 57/d, 62/1d, 65/4, ( d. : 66/2 >> 66/3) 66/2;
+n.t. : 60/1b, 62/3, 65/3
