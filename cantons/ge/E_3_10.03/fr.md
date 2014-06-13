@@ -1,105 +1,113 @@
 ---
 jurisdiction: "GE"
 number: "E 3 10.03"
-title: "Règlement relatif au brevet de président du Tribunal des prud’hommes"
+title: "Règlement sur la formation des juges et présidents du Tribunal des prud'hommes"
 lang: "fr"
-version: "2011-04-14"
-source: "https://www.lexfind.ch/tolv/177842/fr"
+version: "2014-06-14"
+source: "https://silgeneve.ch/legis/program/books/rsg/htm/rsg_e3_10p03.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31645"
-format: "pdf"
+format: "portal-html"
 ---
 
-Règlement relatif au brevet de président du
-Tribunal des prud’hommes(1)
-(RBTPH)
+**Nouveau règlement**
 
-E 3 10.03
+Règlement sur la formation des juges et présidents du Tribunal des prud'hommes<br>(RFTPH)
 
-Tableau historique
-du 7 novembre 2001
-(Entrée en vigueur : 15 novembre 2001)
+du 20 mai 2014
 
-Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu l’article 6, alinéa 4, de la loi sur le Tribunal des prud’hommes, du 11 février 2010, (1)
+(Entrée en vigueur : 14 juin 2014)
+
+La COMMISSION DE GESTION DU POUVOIR JUDICIAIRE de la République et canton de Genève,
+
+vu l'article 41, alinéa 1, lettre j, de la loi sur l'organisation judiciaire du 26 septembre 2010;
+
+vu l'article 6, alinéa 4, de la loi sur le Tribunal des prud'hommes, du 11 février 2010,
+
 arrête :
 
-Chapitre I Enseignement
-Art. 1 Matières
-La formation spécifique prévue à l’article 6, alinéa 4, de la loi sur le Tribunal des prud’hommes, du 11 février 2010, porte sur les matières suivantes : (1)
-a) introduction au droit et à la partie générale du code des obligations;
-b) contrat de travail;
-c) conventions collectives de travail;
-d) loi sur le Tribunal des prud’hommes, du 11 février 2010, et principes généraux de procédure civile; (1)
-e) lois spéciales touchant au domaine du travail;
-f) protection des travailleurs.
-Art. 2 Cours
-1 Les cours sont organisés par le secrétariat général du pouvoir judiciaire, en collaboration avec la faculté de droit de l’Université de Genève.
-2 Les enseignants sont rémunérés à raison de 200 F de l’heure.
-3 Les cours sont gratuits.
-4 Un contrôle des présences est instauré.
+# Chapitre I Organisation de la formation
 
-Chapitre II Commission d’examens
-Art. 3 Composition
-1 La commission d’examens (ci-après : la commission) est présidée par le président de la Cour de justice ou un membre désigné par lui, qui en fait partie de droit. Elle se compose en
-outre de 7 membres et 6 suppléants, juges, anciens juges, professeurs à l’université ou avocats au barreau, nommés tous les 4 ans par le Conseil d’Etat sur proposition de la
-commission de gestion du pouvoir judiciaire.(1)
-2 Les membres de la commission reçoivent une indemnité.
-3 Le secrétariat de la commission est rattaché au secrétariat général du pouvoir judiciaire.
-Art. 4 Organisation
-1 La commission siège valablement lorsque 4 membres au moins sont présents.
-2 Elle se subdivise en sous-commissions de 2 membres pour apprécier les épreuves de l’examen.
-3 La commission se réunit en séance plénière à huis clos pour statuer sur les résultats de l’examen.
+###### Art. 1 Principe
 
-Chapitre III Examen
-Art. 5 Sessions
-1 Une session n’est organisée que lorsque 5 candidats au moins remplissant la condition énoncée à l’alinéa 2 le demandent. Toutefois, sur décision de la commission, une session
-extraordinaire peut être organisée en cas de besoin.
-2 Pour s’inscrire à l’examen, le candidat doit justifier avoir suivi les cours, sauf dispense accordée par le président de la commission en raison d’une formation spécifique antérieure.
-3 Un émolument de 300 F doit être versé préalablement à l’examen.
-4 Un délai de 6 mois au moins doit s’écouler entre deux sessions.
-5 Chaque session est annoncée dans la Feuille d’avis officielle, 2 mois au moins à l’avance.
-Art. 6 Nombre d’épreuves et champ
-L’examen comprend une épreuve écrite et une épreuve orale, portant sur une ou plusieurs des matières enseignées.
-Art. 7 Modalités
-La commission fixe les modalités de l’examen et en informe les candidats.
-Art. 8 Notes
-La note maximale pour chaque épreuve est 6. L’examen est admis si la moyenne des notes atteint 4.
-Art. 9 Echec
-Le candidat qui n’est pas reçu peut se représenter 2 fois. Après le troisième échec, le candidat est définitivement éliminé.
-Art. 10 Procès-verbal
-Le résultat de l’examen est consigné dans un procès-verbal conservé par le secrétariat de la commission.
-Art. 11 Recours
-1 La chambre administrative de la Cour de justice connaît des recours contre les décisions de la commission portant sur le résultat de l’examen. (1)
-2 Le recours peut être formé pour violation du droit.
+<sup>1</sup> Le pouvoir judiciaire organise, en principe une fois par législature, la formation des juges prud'hommes et des candidats au brevet de président, en collaboration notamment avec la faculté de droit de l'Université de Genève et les partenaires sociaux.
 
-Chapitre IV Délivrance du brevet
-Art. 12 Brevet
-En cas de réussite, le candidat reçoit un brevet délivré par le Conseil d’Etat.
+<sup>2</sup> La formation comprend :
 
-Chapitre V Dispositions finales et transitoires
-Art. 13 Entrée en vigueur
-Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d’avis officielle.
+- a) un premier cycle ouvert à l'ensemble des juges prud'hommes;
+- b) un second cycle ouvert aux candidats au brevet de président.
 
-RSG
+<sup>3</sup> La formation porte notamment sur les matières suivantes :
 
-Intitulé
+- a) introduction au droit et à la partie générale du droit des obligations;
+- b) contrat de travail, droit collectif du travail, loi sur le travail, loi fédérale sur l'égalité entre femmes et hommes et autres lois spéciales touchant au domaine du travail;
+- c) principes généraux de l'organisation judiciaire et de la procédure civile.
 
-E 3 10.03
+###### Art. 2 Commission d'organisation
 
-R relatif au brevet de président du Tribunal des prud'hommes
+<sup>1</sup> La commission de gestion du pouvoir judiciaire désigne une commission d'organisation après consultation du Tribunal des prud'hommes, de la Cour de justice, de la faculté de droit de l'Université de Genève et des partenaires sociaux.
 
-Date d'adoption
+<sup>2</sup> La commission d'organisation est présidée par le président du Tribunal des prud'hommes.
 
-Entrée en vigueur
+<sup>3</sup> Le secrétariat de la commission est assuré par le greffe du Tribunal des prud'hommes.
 
-07.11.2001
+###### Art. 3 Inscription aux cours
 
-15.11.2001
+<sup>1</sup> Les cours sont gratuits.
 
-06.04.2011
+<sup>2</sup> Ne peuvent s'inscrire au second cycle que les juges prud'hommes ayant réussi l'examen sanctionnant le premier cycle.
 
-14.04.2011
+# Chapitre II Organisation des examens
 
-Modifications :
-1. n.t. : intitulé du règlement, 1°cons., 1 phr. 1, 1/d, 3/1, 11/1;
-a. : 2°cons.
+###### Art. 4 Examens
+
+<sup>1</sup> Le premier cycle est sanctionné par une épreuve écrite et le second cycle par une épreuve orale.
+
+<sup>2</sup> La note maximale pour chaque épreuve est 6. L’examen est admis si la note atteint 4.
+
+<sup>3</sup> Le résultat de l’examen est consigné dans un procès-verbal conservé par le greffe du tribunal.
+
+###### Art. 5 Conditions d'inscription
+
+Pour s'inscrire, les candidats doivent justifier :
+
+- a) qu'ils ont suivi régulièrement les cours du cycle, sauf dispense accordée par le président du jury;
+- b) qu'ils se sont acquittés d'un émolument fixé par la commission de gestion du pouvoir judiciaire.
+
+###### Art. 6 Déroulement des examens
+
+<sup>1</sup> Des examens sont organisés une fois par législature pour chacun des cycles, en deux, voire trois sessions.
+
+<sup>2</sup> Chaque session d'examen est annoncée dans la Feuille d'avis officielle en principe 2 mois à l'avance.
+
+<sup>3</sup> Le candidat qui n'est pas reçu à la première session peut se représenter lors de la seconde session.
+
+<sup>4</sup> Exceptionnellement, une troisième session d'examen est organisée si au moins 6 candidats ayant échoué lors de la deuxième session le sollicitent.
+
+<sup>5</sup> Le candidat ayant échoué lors des sessions d'examen d'une législature et qui entend se représenter à l'examen lors d'une nouvelle législature doit suivre un nouveau cycle de formation complet.
+
+###### Art. 7 Jury
+
+<sup>1</sup> La commission de gestion du pouvoir judiciaire désigne un jury à l'occasion des sessions d'examen.
+
+<sup>2</sup> Le jury, composé de 6 membres au moins, est présidé par un juge de la chambre des prud'hommes de la Cour de justice et comprend le président ou, sur délégation, le vice-président du Tribunal des prud'hommes. Ses membres sont choisis parmi les juges ou anciens juges de carrière, les professeurs à la faculté de droit de l'Université de Genève et les avocats.
+
+<sup>3</sup> Les membres du jury perçoivent une indemnité fixée par la commission de gestion du pouvoir judiciaire.
+
+<sup>4</sup> Le secrétariat du jury est tenu par le greffe du Tribunal des prud'hommes.
+
+###### Art. 8 Brevet
+
+Les candidats qui ont réussi l'examen du second cycle reçoivent un brevet de président de Tribunal des prud'hommes, délivré par la commission de gestion du pouvoir judiciaire.
+
+# Chapitre III Entrée en vigueur
+
+###### Art. 9 Entrée en vigueur
+
+Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
+
+# Tableau des modifications
+
+| RSG Intitulé | Date d'adoption | Entrée en vigueur |
+|---|---|---|
+| E 3 10.03 R sur la formation des juges et présidents du Tribunal des prud'hommes | 20.05.2014 | 14.06.2014 |
+| Modification : néant |  |  |
