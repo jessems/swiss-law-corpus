@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05"
 title: "Loi sur l’administration des communes"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/176009/fr"
+version: "2014-06-14"
+source: "https://www.lexfind.ch/tolv/176012/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31471"
 format: "pdf"
 ---
@@ -206,9 +206,9 @@ plus de
 
 16. 80 membres pour la Ville de Genève.
 
-Art. 6 Nombre des conseillers municipaux
-Le Conseil d’Etat arrête avant toute élection générale le nombre des conseillers municipaux à élire dans chaque commune en se fondant sur l’état de la population au 31 décembre de
-l’année précédant l’élection.
+Art. 6 (42) Nombre des conseillers municipaux
+Le Conseil d'Etat arrête avant toute élection générale le nombre des conseillers municipaux à élire dans chaque commune en se fondant sur l'état de la population au 30 juin de l'année
+précédant l'élection.
 
 Art. 7 Incompatibilités
 a) magistrats communaux
@@ -409,7 +409,7 @@ x) les demandes de naturalisation d’étrangers âgés de plus de 25 ans; toute
 ou le maire de préaviser sur ces demandes;(10)
 y) (40)
 z) le préavis à donner sur les plans localisés de chemin pédestre. (13)
-2 Le conseil municipal peutégalement adopter, sous forme de délibération, des règlements ou des arrêtés de portée générale régissant les domaines relevant de la compétence des
+2 Le conseil municipal peut également adopter, sous forme de délibération, des règlements ou des arrêtés de portée générale régissant les domaines relevant de la compétence des
 communes. (18)
 3 Le conseil municipal se prononce à huis clos sur les demandes de levée du secret dans les cas où la loi impose une obligation de secret aux conseillers municipaux. (23)
 Art. 30A(7) Fonctions consultatives
@@ -504,8 +504,8 @@ Maire et adjoints
 Chapitre I Organisation
 Art. 39(40) Composition
 1 L’exécutif municipal est organisé et composé selon l’article 141 de la constitution de la République et canton de Genève, du 14 octobre 2012.
-2 Le Conseil d’Etat arrête avant toute élection générale le nombre de magistrats communaux à élire dans chaque commune en se fondant sur l’état de la population au 31 décembre de
-l’année précédant l’élection.
+2 Le Conseil d'Etat arrête avant toute élection générale le nombre de magistrats communaux à élire dans chaque commune en se fondant sur l'état de la population au 30 juin de
+l'année précédant l'élection.(42)
 Art. 40(40) Elections
 Les conseillers administratifs, maires et adjoints sont élus tous les 5 ans, selon le mode et la procédure prévus par les articles 55 et 141 de la constitution de la République et canton de
 Genève, du 14 octobre 2012, et par la loi sur l’exercice des droits politiques, du 15 octobre 1982.
@@ -571,7 +571,7 @@ r) d’engager et de nommer le personnel de l’administration municipale, de fi
 s) d’assermenter les agents municipaux ainsi que les autres personnes qui sont tenus au secret par une disposition légale expresse;
 t) de présenter à la nomination du Conseil d’Etat les officiers d’état civil et leurs suppléants;
 u) de fournir au Conseil d’Etat ou à ses départements les renseignements qui peuvent lui être demandés;
-v) d’édicter les règlements municipaux dans les domaines où le Conseil municipal n’a pas fait usage de la prérogative que lui accorde l’article 30 alinéa 2, à l’exclusion des
+v) d’édicter les règlements municipaux dans les domaines où le Conseil municipal n’a pas fait usage de la prérogative que lui accorde l’article 30, alinéa 2, à l’exclusion des
 domaines où les lois donnent cette compétence au Conseil municipal;(18)
 w) d’édicter les dispositions d’application des règlements municipaux adoptés par le Conseil municipal; (18)
 x) de former opposition dans le cadre de la procédure d’adoption des plans de zones, des plans localisés de quartier, des plans de site et leurs règlements, des plans
@@ -580,14 +580,14 @@ y) de se prononcer sur les demandes de levée du secret de fonction des conseill
 l’administration municipale.(23)
 Art. 49 Compétences de police
 Le conseil administratif, le maire ou les adjoints sont chargés, sous la surveillance du Conseil d’Etat, des services de police municipale et rurale ainsi que de l’exécution des mesures de
-police administratives prises par le Conseil d’Etat ou le département de la sécurité et de l’économie (42).
+police administratives prises par le Conseil d’Etat ou le département de la sécurité et de l’économie (43).
 Art. 50 Représentation
 1 Le conseil administratif ou le maire représente la commune envers les tiers.
 2 Le conseil administratif est engagé par la signature du maire ou par celle d’un conseiller administratif délégué, à l’exception des cas figurant à l’alinéa 3 pour lesquels il est lié par les
 signatures du maire et d’un conseiller administratif délégué.
-3 Le conseil administratif délègue ceux de ses membres qui sont chargés de représenter la commune dans la passation des actes prévus à l’article 30, lettre k.
+3 Le conseil administratif délègue ceux de ses membres qui sont chargés de représenter la commune dans la passation des actes prévus à l’article 30, alinéa 1, lettre k.
 4 Dans les communes jusqu’à 3 000 habitants, le conseil municipal peut déléguer un ou deux de ses membres pour assister le maire dans la passation des actes prévus à l’article 30,
-lettre k.
+alinéa 1, lettre k.
 5 Le conseil administratif peut, pour des cas précis, déléguer ses compétences de représentation. Cette délégation est en tout temps révocable.
 
 Titre IV(35) Intercommunalité
@@ -946,8 +946,10 @@ Entrée en vigueur
 
 26.04.2014
 
+11.04.2014
 15.05.2014
 
+14.06.2014
 15.05.2014
 
 Modifications :
@@ -1001,4 +1003,5 @@ n.t. : 4, 29/2, 32, 33/1, chap. V du titre II, 36/2, 36C/1, 36C/2, 36C/3, 36C/4,
 a. : 30/1y, 36A, 36B
 41. n. : (d. : 30/1k 4° >> 30/1k 5°) 30/1k 4°;
 n.t. : 30/1k 5°, 83/1
-42. n.t. : rectification selon 7C/1, B 2 05 (49)
+42. n.t. : 6, 39/2
+43. n.t. : rectification selon 7C/1, B 2 05 (49)
