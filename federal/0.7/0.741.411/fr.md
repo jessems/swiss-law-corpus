@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Accord du 20 mars 1958 concernant l'adoption de règlements techniques harmonisé de l'ONU applicables aux véhicules à roues, aux équipements et pièces susceptibles d'être montés ou utilisés sur les véhicules à roues et les conditions de reconnaissance réciproque des homologations délivrées conformément à ces règlements (avec règlements et annexes)"
 lang: "fr"
-version: "2014-03-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20140331/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20140331-fr-pdf-a.pdf"
+version: "2014-06-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20140617/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20140617-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -27,9 +27,9 @@ Entré en vigueur pour la Suisse le 28 août 1973
 Amendements adoptés le 18 août 1994
 Entrés en vigueur le 16 octobre 1995
 
-(Etat le 31
+(Etat le 17
 
-mars 2014)
+juin 2014)
 
 Préambule
 Les Parties contractantes,
@@ -453,32 +453,34 @@ Evaluation initiale
 
 1.1
 
-L’autorité d’homologation d’une Partie contractante doit vérifier – avant
-la délivrance d’une homologation de type – s’il existe des dispositions et
-des procédures satisfaisantes pour assurer un contrôle efficace, de telle
-sorte que les véhicules, équipements ou pièces en cours de production
-soient conformes au type homologué.
+L’autorité d’homologation d’une Partie contractante doit vérifier – avant la
+délivrance d’une homologation de type – s’il existe des dispositions et des
+procédures satisfaisantes pour assurer un contrôle efficace, de telle sorte que
+les véhicules, équipements ou pièces en cours de production soient conformes au type homologué.
 
 1.2.
 
 Il convient que soit vérifié à la satisfaction de l’autorité délivrant
-l’homologation de type si l’exigence énoncée au par. 1.1. est remplie,
-mais cette vérification peut aussi être effectuée, au nom et à la demande
-de l’autorité délivrant l’homologation de type, par l’autorité d’homologation d’une autre Partie contractante. Dans ce cas, cette dernière autorité d’homologation établit une déclaration de conformité indiquant les
-zones et unités de production qu’elle a visitées en ce qui concerne le(s)
-produit(s) faisant l’objet d’une demande d’homologation de type.
+l’homologation de type si l’exigence énoncée au par. 1.1. est remplie, mais
+cette vérification peut aussi être effectuée, au nom et à la demande de
+l’autorité délivrant l’homologation de type, par l’autorité d’homologation
+d’une autre Partie contractante. Dans ce cas, cette dernière autorité
+d’homologation établit une déclaration de conformité indiquant les zones et
+unités de production qu’elle a visitées en ce qui concerne le(s) produit(s) faisant l’objet d’une demande d’homologation de type.
 
 1.3.
 
-L’autorité d’homologation doit aussi accepter l’enregistrement du fabricant au titre de la norme ISO harmonisée 9002 (qui couvre le/les produit(s) à homologuer) ou d’une norme d’homologation équivalente comme satisfaisant aux prescriptions visées au par. 1.1. Le fabricant doit
-fournir les renseignements relatifs à l’enregistrement et s’engager à informer l’autorité d’homologation de toute modification ayant une incidence
-sur la validité ou l’objet de l’enregistrement.
+L’autorité d’homologation doit aussi accepter l’enregistrement du fabricant
+au titre de la norme ISO harmonisée 9002 (qui couvre le/les produit(s) à homologuer) ou d’une norme d’homologation équivalente comme satisfaisant
+aux prescriptions visées au par. 1.1. Le fabricant doit fournir les renseignements relatifs à l’enregistrement et s’engager à informer l’autorité
+d’homologation de toute modification ayant une incidence sur la validité ou
+l’objet de l’enregistrement.
 
 1.4.
 
 Dès réception d’une demande émanant de l’autorité d’une autre Partie
-contractante, l’autorité d’homologation envoie la déclaration de conformité visée dans la dernière phrase du par. 1.2., ou indique qu’elle n’est pas
-en mesure de fournir une telle déclaration.
+contractante, l’autorité d’homologation envoie la déclaration de conformité
+visée dans la dernière phrase du par. 1.2., ou indique qu’elle n’est pas en mesure de fournir une telle déclaration.
 
 2.
 
@@ -486,97 +488,70 @@ Conformité de la production
 
 2.1.
 
-Tout véhicule, équipement ou pièce, homologué en vertu du présent
-Accord ou d’un règlement distinct, doit-, être fabriqué de manière à être
-conforme au type homologué et doit satisfaire aux prescriptions de la
-présente annexe et de tout règlement distinct.
+Tout véhicule, équipement ou pièce, homologué en vertu du présent Accord
+ou d’un règlement distinct, doit-, être fabriqué de manière à être conforme au
+type homologué et doit satisfaire aux prescriptions de la présente annexe et
+de tout règlement distinct.
 
 2.2.
 
-L’autorité d’homologation d’une Partie contractante qui délivre une
-homologation de type doit s’assurer s’il existe des dispositions adéquates
-et des programmes d’inspection documentés, à convenir avec le fabricant
-pour chaque homologation, afin que soient effectués à des intervalles
-spécifiés les essais ou contrôles connexes nécessaires pour vérifier si la
-production reste conforme au type homologué, y compris, le cas échéant,
-les essais spécifiés dans le règlement distinct.
+L’autorité d’homologation d’une Partie contractante qui délivre une homologation de type doit s’assurer s’il existe des dispositions adéquates et des
+programmes d’inspection documentés, à convenir avec le fabricant pour
+chaque homologation, afin que soient effectués à des intervalles spécifiés les
+essais ou contrôles connexes nécessaires pour vérifier si la production reste
+conforme au type homologué, y compris, le cas échéant, les essais spécifiés
+dans le règlement distinct.
 
-2.3.
-
-Le détenteur de l’homologation est notamment tenu:
 11
 
 0.741.411
+2.3.
 
 Circulation routière
 
-2.3.1.
+Le détenteur de l’homologation est notamment tenu:
 
-De veiller à l’existence de procédures de contrôle efficace de la conformité des produits (véhicules, équipements ou pièces) à l’homologation de
-type.
-
-2.3.2.
-
-D’avoir accès à l’équipement nécessaire au contrôle de la conformité à
+2.3.1. De veiller à l’existence de procédures de contrôle efficace de la conformité
+des produits (véhicules, équipements ou pièces) à l’homologation de type.
+2.3.2. D’avoir accès à l’équipement nécessaire au contrôle de la conformité à
 chaque type homologué.
-
-2.3.3.
-
-De veiller à ce que les données concernant les résultats des essais soient
+2.3.3. De veiller à ce que les données concernant les résultats des essais soient
 enregistrées et à ce que les documents annexés soient tenus à disposition
 pendant une période fixée en accord avec l’autorité d’homologation. Cette
 période ne devra pas dépasser dix ans.
-
-2.3.4.
-
-D’analyser les résultats de chaque type d’essai, afin de contrôler et
-d’assurer la stabilité des caractéristiques du produit, eu égard aux variations inhérentes à une production industrielle.
-
-2.3.5.
-
-De faire en sorte que, pour chaque type de produit, soient effectués au
-moins des contrôles prescrits dans le présent appendice et les essais prescrits dans les règlements distincts applicables.
-
-2.3.6.
-
-De faire en sorte que tout prélèvement d’échantillons ou d’éprouvettes
+2.3.4. D’analyser les résultats de chaque type d’essai, afin de contrôler et d’assurer
+la stabilité des caractéristiques du produit, eu égard aux variations inhérentes
+à une production industrielle.
+2.3.5. De faire en sorte que, pour chaque type de produit, soient effectués au moins
+des contrôles prescrits dans le présent appendice et les essais prescrits dans
+les règlements distincts applicables.
+2.3.6. De faire en sorte que tout prélèvement d’échantillons ou d’éprouvettes
 mettant en évidence la non-conformité pour le type d’essai considéré soit
 suivi d’un nouvel échantillonnage et d’un nouvel essai. Toutes les dispositions nécessaires seront prises pour rétablir la conformité de la production
 correspondante.
-
 2.4.
 
-L’autorité qui a délivré l’homologation de type peut vérifier à tout moment les méthodes de contrôle de conformité appliquées dans chaque
-unité de production. La fréquence normale de ces vérifications doit être
-compatible avec les (éventuelles) dispositions acceptées conformément
-aux par. 1.2. ou 1.3. de la présente annexe et doit être de nature à assurer
-que les contrôles pertinents soient examinés au cours d’une période compatible avec le climat de confiance créé par l’autorité d’homologation.
+L’autorité qui a délivré l’homologation de type peut vérifier à tout moment
+les méthodes de contrôle de conformité appliquées dans chaque unité de
+production. La fréquence normale de ces vérifications doit être compatible
+avec les (éventuelles) dispositions acceptées conformément aux par. 1.2. ou
+1.3. de la présente annexe et doit être de nature à assurer que les contrôles
+pertinents soient examinés au cours d’une période compatible avec le climat
+de confiance créé par l’autorité d’homologation.
 
-2.4.1.
-
-Lors de chaque inspection, les registres d’essais et les registres de production doivent être mis à la disposition de l’inspecteur.
-
-2.4.2.
-
-Quand la nature de l’essai s’y prête, l’inspecteur peut prélever au hasard
-des échantillons qui seront essayés dans le laboratoire du fabricant (ou
-dans le service technique éventuellement prévu dans le règlement formant
-annexe au présent Accord). Le nombre minimum d’échantillons peut être
-déterminé en fonction des résultats des contrôles effectués par le fabricant
-lui-même.
-
-2.4.3.
-
-Quand le niveau de contrôle n’apparaît pas satisfaisant ou quand il semble
+2.4.1. Lors de chaque inspection, les registres d’essais et les registres de production
+doivent être mis à la disposition de l’inspecteur.
+2.4.2. Quand la nature de l’essai s’y prête, l’inspecteur peut prélever au hasard des
+échantillons qui seront essayés dans le laboratoire du fabricant (ou dans le
+service technique éventuellement prévu dans le règlement formant annexe au
+présent Accord). Le nombre minimum d’échantillons peut être déterminé en
+fonction des résultats des contrôles effectués par le fabricant lui-même.
+2.4.3. Quand le niveau de contrôle n’apparaît pas satisfaisant ou quand il semble
 nécessaire de vérifier la validité des essais effectués en application du par.
-2.4.2., l’inspecteur doit prélever des échantillons qui sont envoyés au
-service technique pour qu’il effectue les essais d’homologation de type.
-
-2.4.4.
-
-L’autorité d’homologation peut effectuer tout contrôle ou essai prescrit
-dans le présent appendice ou dans le règlement formant annexe au présent
-Accord.
+2.4.2., l’inspecteur doit prélever des échantillons qui sont envoyés au service
+technique pour qu’il effectue les essais d’homologation de type.
+2.4.4. L’autorité d’homologation peut effectuer tout contrôle ou essai prescrit dans
+le présent appendice ou dans le règlement formant annexe au présent Accord.
 
 12
 
@@ -585,14 +560,11 @@ véhicules à roues, aux équipements et au pièces susceptibles d’être
 montés ou utilisés sur un véhicule à roues et conditions de reconnaissance
 réciproque des homologations. Ac.
 
-2.4.5.
-
 0.741.411
 
-Quand des résultats obtenus au cours d’une inspection ne sont pas jugés
-satisfaisants, l’autorité d’homologation doit veiller à ce que toutes les
-dispositions nécessaires soient prises pour rétablir aussi rapidement que
-possible la conformité de production.
+2.4.5. Quand des résultats obtenus au cours d’une inspection ne sont pas jugés
+satisfaisants, l’autorité d’homologation doit veiller à ce que toutes les dispositions nécessaires soient prises pour rétablir aussi rapidement que possible
+la conformité de production.
 
 13
 
@@ -650,66 +622,40 @@ Portugal
 République tchèque
 
 18 avril
-2001 A
-6 septembre 2011 A
-29 novembre 1965
+6 septembre
+29 novembre
 25 février
-2000 A
 12 mars
-1971 A
 15 avril
-2002 A
 3 mai
-1995 A
 7 juillet
-1959 A
 12 janvier
-1994 S
-22 novembre 1999 A
-1er novembre 2004 A
+22 novembre
+1er novembre
 17 mars
-1994 S
 21 octobre
-1976 A
-5 décembre 2012 A
+5 décembre
 11 août
-1961 A
 2 mars
-1995 A
 19 juillet
-1976 A
 26 juin
-1958 Si
 6 octobre
-1992 A
 3 mai
-1960
 25 février
-1963
-25 septembre 1998 A
-9 novembre 2010 A
-19 novembre 1998 A
+25 septembre
+9 novembre
+19 novembre
 28 janvier
-2002 A
 13 octobre
-1971 A
 1er avril
-1998 S
 3 février
-2006 A
 23 octobre
-2006 S
 3 février
-1975 A
-27 novembre 2001 A
+27 novembre
 30 juin
-1960
 12 janvier
-1979 A
 29 janvier
-1980 A
 2 juin
-1993 S
 
 17 juin
 5 novembre
@@ -750,6 +696,42 @@ République tchèque
 4
 
 14
+
+2001 A
+2011 A
+1965
+2000 A
+1971 A
+2002 A
+1995 A
+1959 A
+1994 S
+1999 A
+2004 A
+1994 S
+1976 A
+2012 A
+1961 A
+1995 A
+1976 A
+1958 Si
+1992 A
+1960
+1963
+1998 A
+2010 A
+1998 A
+2002 A
+1971 A
+1998 S
+2006 A
+2006 S
+1975 A
+2001 A
+1960
+1979 A
+1980 A
+1993 S
 
 2001
 2011
@@ -921,6 +903,11 @@ Prescriptions uniformes relatives à l’homologation des projecteurs scellés
 asymétrique européen ou un faisceau-route ou les deux faisceaux
 Mis en application par la Suisse le 2 février 1996
 
+Règlement no 6 annexé à l’Accord
+Prescriptions uniformes relatives à l’homologation des indicateurs de direction
+des véhicules automobiles et de leurs remorques
+Mis en application par la Suisse le 2 février 1996
+
 5
 
 16
@@ -931,7 +918,7 @@ Le texte des R peut être consulté à l’adresse du site Internet des Nations 
 www.unece.org/trans/main/wp29/wp29regs.html
 Leur champ d’application peut être consulté à l’adresse du site Internet des Nations Unies:
 www.unece.org/trans/main/wp29/wp29wgs/wp29gen/wp29fdocstts.html
-(voir RO 2005 3765, 2011 891).
+(voir RO 2005 3765, 2011 891, 2014 2611).
 
 Adoption de prescriptions techniques uniformes applicables aux
 véhicules à roues, aux équipements et au pièces susceptibles d’être
@@ -939,11 +926,6 @@ montés ou utilisés sur un véhicule à roues et conditions de reconnaissance
 réciproque des homologations. Ac.
 
 0.741.411
-
-Règlement no 6 annexé à l’Accord
-Prescriptions uniformes relatives à l’homologation des indicateurs de direction
-des véhicules automobiles et de leurs remorques
-Mis en application par la Suisse le 2 février 1996
 
 Règlement no 7 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation des feux-position avant et
@@ -969,16 +951,16 @@ concerne la protection du conducteur contre le dispositif de conduite
 en cas de choc
 Mis en application par la Suisse le 2 février 1996
 
+Règlement no 13 annexé à l’Accord
+Prescriptions uniformes relatives à l’homologation des véhicules
+des catégories M, N et 0 en ce qui concerne le freinage
+Mis en application par la Suisse le 2 février 1996
+
 17
 
 0.741.411
 
 Circulation routière
-
-Règlement no 13 annexé à l’Accord
-Prescriptions uniformes relatives à l’homologation des véhicules
-des catégories M, N et 0 en ce qui concerne le freinage
-Mis en application par la Suisse le 2 février 1996
 
 Règlement no 13-H annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation des voitures particulières
@@ -1005,6 +987,12 @@ Prescriptions uniformes relatives à l’homologation des feux-brouillard avant
 pour véhicules automobiles
 Mis en application par la Suisse le 2 février 1996
 
+Règlement no 20 annexé à l’Accord
+Prescriptions uniformes relatives à l’homologation des projecteurs
+pour véhicules automobiles émettant un faisceau-croisement asymétrique et/ou
+un faisceau-route et équipés de lampes halogènes à incandescence (lampes H4)
+Mis en application par la Suisse le 2 février 1996
+
 18
 
 Adoption de prescriptions techniques uniformes applicables aux
@@ -1013,12 +1001,6 @@ montés ou utilisés sur un véhicule à roues et conditions de reconnaissance
 réciproque des homologations. Ac.
 
 0.741.411
-
-Règlement no 20 annexé à l’Accord
-Prescriptions uniformes relatives à l’homologation des projecteurs
-pour véhicules automobiles émettant un faisceau-croisement asymétrique et/ou
-un faisceau-route et équipés de lampes halogènes à incandescence (lampes H4)
-Mis en application par la Suisse le 2 février 1996
 
 Règlement no 21 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation des véhicules en ce qui
@@ -1045,16 +1027,17 @@ III. à l’homologation des véhicules automobiles équipés d’un moteur A-PC
 ce qui concerne les émissions de polluants visibles du moteur;
 IV. à la mesure de la puissance des moteurs APC.
 Mis en application par la Suisse le 2 février 1996
-19
-
-0.741.411
-
-Circulation routière
 
 Règlement no 25 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation des appuis-tête incorporés
 ou non dans les sièges des véhicules
 Mis en application par la Suisse le 2 février 1996
+
+19
+
+0.741.411
+
+Circulation routière
 
 Règlement no 27 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation des triangles
@@ -1082,6 +1065,12 @@ constitués par des blocs optiques halogènes («sealed beam» unit) (Bloc optiq
 SBH) émettant un faisceau-croisement asymétrique et/ou un faisceau-route
 Mis en application par la Suisse le 2 février 1996
 
+Règlement no 32 annexé à l’Accord
+Prescriptions uniformes relatives à l’homologation des véhicules en ce qui
+concerne le comportement de la structure du véhicule heurté en cas de collision
+par l’arrière
+Mis en application par la Suisse le 2 février 1996
+
 20
 
 Adoption de prescriptions techniques uniformes applicables aux
@@ -1090,12 +1079,6 @@ montés ou utilisés sur un véhicule à roues et conditions de reconnaissance
 réciproque des homologations. Ac.
 
 0.741.411
-
-Règlement no 32 annexé à l’Accord
-Prescriptions uniformes relatives à l’homologation des véhicules en ce qui
-concerne le comportement de la structure du véhicule heurté en cas de collision
-par l’arrière
-Mis en application par la Suisse le 2 février 1996
 
 Règlement no 33 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation des véhicules en ce qui
@@ -1120,17 +1103,17 @@ pour enfants à bord des véhicules à moteur
 («dispositifs de retenue pour enfants»)
 Mis en application par la Suisse le 2 février 1996
 
-21
-
-0.741.411
-
-Circulation routière
-
 Règlement no 49 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation des moteurs à allumage par
 compression (APC) et des véhicules équipés de moteurs APC en ce qui concerne
 les émissions de polluants par le moteur
 Mis en application par la Suisse le 2 février 1996
+
+21
+
+0.741.411
+
+Circulation routière
 
 Règlement no 50 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation des feux-position avant,
@@ -1158,6 +1141,12 @@ Règlement no 56 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation des projecteurs
 pour cyclomoteurs et véhicules y assimilés
 Mis en application par la Suisse le 2 février 1996
+
+Règlement no 57 annexé à l’Accord
+Prescriptions uniformes relatives à l’homologation des projecteurs
+pour motocycles et véhicules y assimilés
+Mis en application par la Suisse le 2 février 1996
+
 22
 
 Adoption de prescriptions techniques uniformes applicables aux
@@ -1166,11 +1155,6 @@ montés ou utilisés sur un véhicule à roues et conditions de reconnaissance
 réciproque des homologations. Ac.
 
 0.741.411
-
-Règlement no 57 annexé à l’Accord
-Prescriptions uniformes relatives à l’homologation des projecteurs
-pour motocycles et véhicules y assimilés
-Mis en application par la Suisse le 2 février 1996
 
 Règlement no 58 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation:
@@ -1196,16 +1180,16 @@ Prescriptions uniformes relatives à l’homologation des plaques d’identifica
 arrière pour véhicules lents (par construction) et leurs remorques
 Mis en application par la Suisse le 2 février 1996
 
+Règlement no 70 annexé à l’Accord
+Prescriptions uniformes relatives à l’homologation des plaques d’identification
+arrière pour véhicules lourds et longs
+Mis en application par la Suisse le 2 février 1996
+
 23
 
 0.741.411
 
 Circulation routière
-
-Règlement no 70 annexé à l’Accord
-Prescriptions uniformes relatives à l’homologation des plaques d’identification
-arrière pour véhicules lourds et longs
-Mis en application par la Suisse le 2 février 1996
 
 Règlement no 72 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation des projecteurs pour
@@ -1234,6 +1218,11 @@ Prescriptions uniformes relatives à l’homologation des véhicules en ce qui
 concerne l’équipement de direction
 Mis en application par la Suisse le 2 février 1996
 
+Règlement no 80 annexé à l’Accord
+Prescriptions uniformes relatives à l’homologation des sièges des autocars et
+de ces véhicules en ce qui concerne la résistance des sièges et de leurs ancrages
+Mis en application par la Suisse le 12 février 2011
+
 24
 
 Adoption de prescriptions techniques uniformes applicables aux
@@ -1242,11 +1231,6 @@ montés ou utilisés sur un véhicule à roues et conditions de reconnaissance
 réciproque des homologations. Ac.
 
 0.741.411
-
-Règlement no 80 annexé à l’Accord
-Prescriptions uniformes relatives à l’homologation des sièges des autocars et
-de ces véhicules en ce qui concerne la résistance des sièges et de leurs ancrages
-Mis en application par la Suisse le 12 février 2011
 
 Règlement no 82 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation des projecteurs pour
@@ -1271,12 +1255,6 @@ interne destinés à la propulsion des véhicules automobiles des catégories M 
 en ce qui concerne la mesure de la puissance nette
 Mis en application par la Suisse le 2 février 1996
 
-25
-
-0.741.411
-
-Circulation routière
-
 Règlement no 87 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation des feux-circulation diurnes
 pour véhicules à moteur
@@ -1286,6 +1264,11 @@ Règlement no 88 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation des pneus
 rétroréfléchissants pour véhicules à deux roues
 Mis en application par la Suisse le 2 février 1996
+25
+
+0.741.411
+
+Circulation routière
 
 Règlement no 91 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation des feux-position latéraux
@@ -1308,15 +1291,6 @@ Prescriptions uniformes relatives à l’homologation des véhicules électrique
 à la construction, à la sécurité fonctionnelle et aux dégagements d’hydrogène
 Mis en application par la Suisse le 23 août 1996
 
-26
-
-Adoption de prescriptions techniques uniformes applicables aux
-véhicules à roues, aux équipements et au pièces susceptibles d’être
-montés ou utilisés sur un véhicule à roues et conditions de reconnaissance
-réciproque des homologations. Ac.
-
-0.741.411
-
 Règlement no 101 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation des voitures particulières
 équipées d’un moteur à combustion interne en ce qui concerne la mesure
@@ -1325,6 +1299,15 @@ des véhicules des catégories M1 et N1 équipés d’un réseau de traction él
 en ce qui concerne la mesure de la consommation d’énergie électrique et
 de l’autonomie
 Mis en application par la Suisse le 1er janvier 1997
+
+26
+
+Adoption de prescriptions techniques uniformes applicables aux
+véhicules à roues, aux équipements et au pièces susceptibles d’être
+montés ou utilisés sur un véhicule à roues et conditions de reconnaissance
+réciproque des homologations. Ac.
+
+0.741.411
 
 Règlement no 102 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation:
@@ -1348,16 +1331,16 @@ au transport de marchandises dangereuses en ce qui concerne leurs
 caractéristiques particulières de construction
 Mis en application par la Suisse le 7 mai 1998
 
+Règlement no 106 annexé à l’Accord
+Prescriptions uniformes concernant l’homologation des pneumatiques pour
+véhicules agricoles et leurs remorques
+Mis en application par la Suisse le 7 mai 1998
+
 27
 
 0.741.411
 
 Circulation routière
-
-Règlement no 106 annexé à l’Accord
-Prescriptions uniformes concernant l’homologation des pneumatiques pour
-véhicules agricoles et leurs remorques
-Mis en application par la Suisse le 7 mai 1998
 
 Règlement no 107 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation des véhicules à deux étages
@@ -1384,6 +1367,11 @@ l’alimentation du moteur au gaz naturel comprimé (GNC) en ce qui concerne
 l’installation de ces organes.
 Mis en application par la Suisse le 28 décembre 2000
 
+Règlement no 111 annexé à l’Accord
+Prescriptions uniformes relatives à l’homologation des véhicules-citernes
+des catégories N et O en ce qui concerne la stabilité au retournement
+Mis en application par la Suisse le 28 décembre 2000
+
 28
 
 Adoption de prescriptions techniques uniformes applicables aux
@@ -1392,11 +1380,6 @@ montés ou utilisés sur un véhicule à roues et conditions de reconnaissance
 réciproque des homologations. Ac.
 
 0.741.411
-
-Règlement no 111 annexé à l’Accord
-Prescriptions uniformes relatives à l’homologation des véhicules-citernes
-des catégories N et O en ce qui concerne la stabilité au retournement
-Mis en application par la Suisse le 28 décembre 2000
 
 Règlement no 112 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation des projecteurs pour
@@ -1420,12 +1403,6 @@ III. d’un système de coussin(s) gonflable(s) de deuxième monte autre qu’un
 système monté sur un volant de direction.
 Mis en application par la Suisse le 1er février 2003
 
-29
-
-0.741.411
-
-Circulation routière
-
 Règlement no 115 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation:
 I. des dystèmes spéciaux d’adaptation au GPL (gaz de pétrole liquéfié)
@@ -1435,6 +1412,12 @@ II. des systèmes spéciaux d’adaptation au GNC (gaz naturel comprimé)
 pour véhicules automobiles leur permettant d’utiliser ce carburant
 dans leur système de propulsion.
 Mis en application par la Suisse le 30 octobre 2003
+
+29
+
+0.741.411
+
+Circulation routière
 
 Règlement no 116 annexé à l’Accord
 Prescriptions techniques uniformes relatives à la protection des véhicules
@@ -1457,15 +1440,6 @@ Prescriptions uniformes relatives à l’homologation des feux d’angle
 pour les véhicules à moteur
 Mis en application par la Suisse le 6 avril 2005
 
-30
-
-Adoption de prescriptions techniques uniformes applicables aux
-véhicules à roues, aux équipements et au pièces susceptibles d’être
-montés ou utilisés sur un véhicule à roues et conditions de reconnaissance
-réciproque des homologations. Ac.
-
-0.741.411
-
 Règlement no 120 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation des moteurs à combustion
 interne destinés aux tracteurs agricoles et forestiers ainsi qu’aux engins mobiles
@@ -1478,6 +1452,15 @@ Prescriptions uniformes relatives à l’homologation des véhicules
 en ce qui concerne l’emplacement et les moyens d’identification
 des commandes manuelles, des témoins et des indicateurs
 Mis en application par la Suisse le 18 janvier 2006
+
+30
+
+Adoption de prescriptions techniques uniformes applicables aux
+véhicules à roues, aux équipements et au pièces susceptibles d’être
+montés ou utilisés sur un véhicule à roues et conditions de reconnaissance
+réciproque des homologations. Ac.
+
+0.741.411
 
 Règlement no 122 annexé à l’Accord
 Prescriptions uniformes concernant l’homologation des véhicules des catégories
@@ -1494,12 +1477,6 @@ Prescriptions uniformes relatives à l’homologation des roues pour voitures
 particulières et leurs remorques
 Mis en application par la Suisse le 2 février 2007
 
-31
-
-0.741.411
-
-Circulation routière
-
 Règlement no 125 annexé à l’Accord
 Prescriptions uniformes concernant l’homologation des véhicules automobiles
 en ce qui concerne le champ de vision vers l’avant du conducteur
@@ -1510,5 +1487,49 @@ Prescriptions uniformes concernant l’homologation de systèmes
 de cloisonnement visant à protéger les passagers contre les déplacements
 de bagages et ne faisant pas partie des équipements d’origine du véhicule
 Mis en application par la Suisse le 9 novembre 2007
+
+Règlement no 127 annexé à l’Accord
+Prescriptions uniformes concernant l’homologation des véhicules automobiles
+en ce qui concerne la sécurité des piétons
+Mis en application par la Suisse le 17 novembre 2012
+
+31
+
+0.741.411
+
+Circulation routière
+
+Règlement no 128 annexé à l’Accord
+Prescriptions uniformes concernant l’homologation des sources lumineuses
+à diodes électroluminescentes (DEL) destinées à être utilisées dans les feux
+homologués des véhicules à moteur et leur remorques
+Mis en application par la Suisse le 17 novembre 2012
+
+Règlement no 129 annexé à l’Accord
+Prescriptions uniformes relatives à l’homologation des dispositifs de retenue
+pour enfants utilisés à bord des véhicules automobiles (ECRS)
+Mis en application par la Suisse le 9 juillet 2013
+
+Règlement no 130 annexé à l’Accord
+Prescriptions uniformes relatives à l’homologation des véhicules à moteur en ce
+qui concerne le système d’avertissement de franchissement de ligne (LDWS)
+Mis en application par la Suisse le 9 juillet 2013
+
+Règlement no 131 annexé à l’Accord
+Prescriptions uniformes relatives à l’homologation des véhicules à moteur en ce
+qui concerne les systèmes avancés de freinage d’urgence (AEBS)
+Mis en application par la Suisse le 9 juillet 2013
+
+Règlement no 132 annexé à l’Accord
+Prescriptions uniformes relatives à l’homologation des dispositifs antipollution
+de mise à niveau (DAM) destinés aux véhicules utilitaires lourds, tracteurs
+agricoles et forestiers et engins mobiles non routiers à moteurs à allumage par
+compression
+Mis en application par la Suisse le 17 juin 2014
+
+Règlement no 133 annexé à l’Accord
+Prescriptions uniformes relatives à l’homologation des véhicules automobiles en
+ce qui concerne leur aptitude à la réutilisation, au recyclage et à la valorisation
+Mis en application par la Suisse le 17 juin 2014
 
 32
