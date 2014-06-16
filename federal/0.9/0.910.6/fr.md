@@ -4,8 +4,8 @@ sr: "0.910.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/298"
 title: "Traité international du 3 novembre 2001 sur les ressources phytogénétiques pour l'alimentation et l'agriculture (avec appendices)"
 lang: "fr"
-version: "2013-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/298/20130531/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-298-20130531-fr-pdf-a.pdf"
+version: "2014-06-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/298/20140617/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-298-20140617-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvé par l’Assemblée fédérale le 18 juin 20041
 Instrument de ratification déposé par la Suisse le 22 novembre 2004
 Entré en vigueur pour la Suisse le 20 février 2005
 
-(Etat le 31 mai 2013)
+(Etat le 17
+
+juin 2014)
 
 Préambule
 Les Parties contractantes,
@@ -57,7 +59,7 @@ RO 2005 1787
 
 0.910.6
 
-Agriculture
+Promotion de l’agriculture en général
 
 affirmant également que les droits reconnus par le présent Traité de conserver,
 utiliser, échanger et vendre des semences de ferme et d’autres matériels de multiplication et de participer à la prise de décisions concernant l’utilisation des ressources
@@ -104,7 +106,7 @@ ressources phytogénétiques pour l’alimentation et l’agriculture, et le par
 
 RS 0.910.5
 
-Ressources phytogénétiques pour l'alimentation et l'agriculture
+Ressources phytogénétiques pour l’alimentation et l’agriculture. Tr. international
 
 0.910.6
 
@@ -153,7 +155,7 @@ RS 0.451.43
 
 0.910.6
 
-Agriculture
+Promotion de l’agriculture en général
 
 Partie II
 
@@ -215,7 +217,7 @@ limiter ou, si possible, éliminer les risques qui pèsent sur les ressources ph
 
 4
 
-Ressources phytogénétiques pour l'alimentation et l'agriculture
+Ressources phytogénétiques pour l’alimentation et l’agriculture. Tr. international
 
 Art. 6
 
@@ -281,7 +283,7 @@ l’alimentation et l’agriculture.
 
 0.910.6
 
-Agriculture
+Promotion de l’agriculture en général
 
 7.2 La coopération internationale a en particulier pour objet:
 a)
@@ -343,7 +345,7 @@ b)
 le droit de participer équitablement au partage des avantages découlant de
 l’utilisation des ressources phytogénétiques pour l’alimentation et l’agriculture;
 
-Ressources phytogénétiques pour l'alimentation et l'agriculture
+Ressources phytogénétiques pour l’alimentation et l’agriculture. Tr. international
 
 c)
 
@@ -392,7 +394,7 @@ l’alimentation et l’agriculture dans le Système multilatéral.
 
 0.910.6
 
-Agriculture
+Promotion de l’agriculture en général
 
 11.4 Dans les deux ans qui suivent l’entrée en vigueur du Traité, l’Organe directeur
 évalue les progrès réalisés dans l’inclusion dans le Système multilatéral des ressources phytogénétiques pour l’alimentation et l’agriculture visées à l’art. 11.3. Suite à
@@ -445,7 +447,7 @@ d)
 Les bénéficiaires ne peuvent revendiquer aucun droit de propriété intellectuelle ou autre droit limitant l’accès facilité aux ressources phytogénétiques
 pour l’alimentation et l’agriculture ou à leurs parties ou composantes génétiques, sous la forme reçue du Système multilatéral;
 
-Ressources phytogénétiques pour l'alimentation et l'agriculture
+Ressources phytogénétiques pour l’alimentation et l’agriculture. Tr. international
 
 0.910.6
 
@@ -504,7 +506,7 @@ conformément aux dispositions du présent article.
 
 0.910.6
 
-Agriculture
+Promotion de l’agriculture en général
 
 13.2 Les Parties contractantes conviennent que les avantages découlant de l’utilisation, y compris commerciale, des ressources phytogénétiques pour l’alimentation
 et l’agriculture dans le cadre du Système multilatéral sont partagés de manière juste
@@ -545,7 +547,7 @@ un ensemble de mesures telles que la création et le fonctionnement de
 groupes thématiques par plantes cultivées sur l’utilisation des ressources phytogénétiques pour l’alimentation et l’agriculture et la participation à ces groupes, tous les types de partenariats visant la recherchedéveloppement et les entreprises commerciales conjointes relatives au
 matériel reçu, la mise en valeur des ressources humaines et l’accès effectif aux installations de recherche.
 
-Ressources phytogénétiques pour l'alimentation et l'agriculture
+Ressources phytogénétiques pour l’alimentation et l’agriculture. Tr. international
 
 0.910.6
 
@@ -591,7 +593,7 @@ de technologies;
 
 0.910.6
 
-Agriculture
+Promotion de l’agriculture en général
 
 ii)
 
@@ -631,7 +633,7 @@ et de la stratégie de financement prévue à l’art. 18.
 13.6 Les Parties contractantes analysent les modalités d’une stratégie de contribution volontaire au partage des avantages, en vertu de laquelle les industries alimentaires qui tirent parti des ressources phytogénétiques pour l’alimentation et l’agriculture contribuent au Système multilatéral.
 12
 
-Ressources phytogénétiques pour l'alimentation et l'agriculture
+Ressources phytogénétiques pour l’alimentation et l’agriculture. Tr. international
 
 Partie V
 
@@ -682,7 +684,7 @@ ii) Les Parties contractantes sur le territoire desquelles les ressources géné
 
 0.910.6
 
-Agriculture
+Promotion de l’agriculture en général
 
 iii) Les avantages stipulés dans l’ATM précité qui vont au mécanisme mentionné à l’art. 19.3 f) sont appliqués en particulier à la conservation et à
 l’utilisation durable des ressources phytogénétiques pour l’alimentation
@@ -739,7 +741,7 @@ applicable.
 
 RS 0.451.43
 
-Ressources phytogénétiques pour l'alimentation et l'agriculture
+Ressources phytogénétiques pour l’alimentation et l’agriculture. Tr. international
 
 0.910.6
 
@@ -786,7 +788,7 @@ RS 0.451.43
 
 0.910.6
 
-Agriculture
+Promotion de l’agriculture en général
 
 Partie VI
 
@@ -837,7 +839,7 @@ e)
 Les Parties contractantes conviennent que les avantages financiers découlant
 de l’art. 13.2 d) font partie de la stratégie de financement.
 
-Ressources phytogénétiques pour l'alimentation et l'agriculture
+Ressources phytogénétiques pour l’alimentation et l’agriculture. Tr. international
 
 f)
 
@@ -902,7 +904,7 @@ fins de la mise en œuvre du présent Traité;
 
 0.910.6
 
-Agriculture
+Promotion de l’agriculture en général
 
 g)
 
@@ -961,7 +963,7 @@ adopté par l’Organe directeur.
 
 RS 0.451.43
 
-Ressources phytogénétiques pour l'alimentation et l'agriculture
+Ressources phytogénétiques pour l’alimentation et l’agriculture. Tr. international
 
 0.910.6
 
@@ -1020,7 +1022,7 @@ dans les six langues de l’Organisation des Nations Unies.
 
 0.910.6
 
-Agriculture
+Promotion de l’agriculture en général
 
 20.5 Le Secrétaire coopère avec les autres organisations et organes de traités, notamment le Secrétariat de la Convention sur la diversité biologique7, pour la réalisation des objectifs du présent Traité.
 Art. 21
@@ -1073,7 +1075,7 @@ Parties contractantes présentes à la session de l’Organe directeur.
 
 RS 0.451.43
 
-Ressources phytogénétiques pour l'alimentation et l'agriculture
+Ressources phytogénétiques pour l’alimentation et l’agriculture. Tr. international
 
 0.910.6
 
@@ -1130,7 +1132,7 @@ vingt instruments de ratification, d’acceptation, d’approbation ou d’adhé
 
 0.910.6
 
-Agriculture
+Promotion de l’agriculture en général
 
 28.2 Pour chaque Membre de la FAO et tout Etat qui, bien que n’étant pas Membre
 de la FAO, est membre de l’Organisation des Nations Unies, de l’une de ses institutions spécialisées ou de l’Agence internationale de l’énergie atomique qui ratifie,
@@ -1175,7 +1177,7 @@ immédiatement toutes les Parties contractantes.
 
 22
 
-Ressources phytogénétiques pour l'alimentation et l'agriculture
+Ressources phytogénétiques pour l’alimentation et l’agriculture. Tr. international
 
 Art. 33
 
@@ -1206,7 +1208,7 @@ font également foi.
 
 0.910.6
 
-Agriculture
+Promotion de l’agriculture en général
 
 Appendice I
 
@@ -1325,7 +1327,7 @@ Y compris Agropyron, Elymus et Secale.
 Non compris Zea perennis, Zea diploperennis et Zea
 luxurians.
 
-Ressources phytogénétiques pour l'alimentation et l'agriculture
+Ressources phytogénétiques pour l’alimentation et l’agriculture. Tr. international
 
 0.910.6
 
@@ -1405,7 +1407,7 @@ vermiculata
 
 0.910.6
 
-Agriculture
+Promotion de l’agriculture en général
 
 Appendice II
 
@@ -1445,7 +1447,7 @@ Traité et au droit international.
 
 26
 
-Ressources phytogénétiques pour l'alimentation et l'agriculture
+Ressources phytogénétiques pour l’alimentation et l’agriculture. Tr. international
 
 0.910.6
 
@@ -1488,7 +1490,7 @@ la majorité des voix de ses membres.
 
 0.910.6
 
-Agriculture
+Promotion de l’agriculture en général
 
 Art. 13
 Si l’une des parties au différend ne se présente pas devant le Tribunal arbitral ou ne
@@ -1523,7 +1525,7 @@ le Président étant choisi d’un commun accord par les membres ainsi désigné
 
 28
 
-Ressources phytogénétiques pour l'alimentation et l'agriculture
+Ressources phytogénétiques pour l’alimentation et l’agriculture. Tr. international
 
 0.910.6
 
@@ -1557,9 +1559,9 @@ celle-ci décide si elle est ou non compétente.
 
 0.910.6
 
-Agriculture
+Promotion de l’agriculture en général
 
-Champ d’application le 31 mai 20138
+Champ d’application le 17 juin 20148
 Etats parties
 
 Ratification
@@ -1771,13 +1773,11 @@ Entrée en vigueur
 2004
 2004
 
-RO 2005 1789, 2008 37, 2010 507, 2013 2199.
+RO 2005 1789, 2008 37, 2010 507, 2013 2199, 2014 2289.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-0.910.6
-
-Ressources phytogénétiques pour l'alimentation et l'agriculture
+Ressources phytogénétiques pour l’alimentation et l’agriculture. Tr. international
 
 Etats parties
 
@@ -1803,6 +1803,7 @@ Irlande*
 Islande
 Italie*
 Jamaïque
+Japon
 Jordanie
 Kenya
 Kirghizistan
@@ -1828,7 +1829,6 @@ Myanmar*
 Namibie
 Népal
 Nicaragua
-Niger
 
 9 juillet
 31 mars
@@ -1849,6 +1849,7 @@ Niger
 7 août
 18 mai
 14 mars
+30 juillet
 30 mai
 27 mai
 30 août
@@ -1874,7 +1875,8 @@ Niger
 7 octobre
 10 janvier
 22 novembre
-27 octobre
+
+0.910.6
 
 Entrée en vigueur
 
@@ -1897,6 +1899,7 @@ Entrée en vigueur
 2007 A
 2004
 2006 A
+2013 A
 2002
 2003 A
 2009 A
@@ -1922,7 +1925,6 @@ Entrée en vigueur
 2004
 2010 A
 2002 A
-2004
 
 6 octobre
 29 juin
@@ -1943,6 +1945,7 @@ Entrée en vigueur
 5 novembre
 29 juin
 12 juin
+28 octobre
 29 juin
 29 juin
 27 novembre
@@ -1968,7 +1971,6 @@ Entrée en vigueur
 29 juin
 9 avril
 29 juin
-29 juin
 
 2008
 2004
@@ -1989,6 +1991,7 @@ Entrée en vigueur
 2007
 2004
 2006
+2013
 2004
 2004
 2009
@@ -2014,18 +2017,18 @@ Entrée en vigueur
 2004
 2010
 2004
-2004
 31
 
 0.910.6
 
-Agriculture
+Promotion de l’agriculture en général
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Niger
 Norvège
 Oman
 Ouganda
@@ -2047,16 +2050,20 @@ Sainte-Lucie
 Samoa
 Sao Tomé-et-Principe
 Sénégal
+Serbie
 Seychelles
 Sierra Leone
 Slovaquie
 Slovénie
 Soudan
+Sri Lanka
 Suède*
 Suisse
+Swaziland
 Syrie
 Tanzanie
 Tchad
+Togo
 Trinité-et-Tobago
 Tunisie
 Turquie
@@ -2067,6 +2074,7 @@ Yémen
 Zambie
 Zimbabwe
 
+27 octobre
 3 août
 14 juillet
 25 mars
@@ -2088,16 +2096,20 @@ Zimbabwe
 9 mars
 7 avril
 25 octobre
+3 avril
 30 mai
 20 novembre
 8 juin
 11 janvier
 10 juin
+17 septembre
 31 mars
 22 novembre
+23 octobre
 26 août
 30 avril
 14 mars
+23 octobre
 27 octobre
 8 juin
 7 juin
@@ -2108,12 +2120,11 @@ Zimbabwe
 13 mars
 5 juillet
 
-*
-
 32
 
 Entrée en vigueur
 
+2004
 2004
 2004 A
 2003 A
@@ -2135,16 +2146,20 @@ Entrée en vigueur
 2006 A
 2006 A
 2006
+2013
 2006 A
 2002 A
 2010 A
 2006 A
 2002
+2013 A
 2004
 2004
+2012
 2003
 2004 A
 2006
+2007
 2004 A
 2004
 2007
@@ -2155,6 +2170,7 @@ Entrée en vigueur
 2006
 2005
 
+29 juin
 1er novembre
 12 octobre
 29 juin
@@ -2176,16 +2192,20 @@ Entrée en vigueur
 7 juin
 6 juillet
 23 janvier
+2 juillet
 28 août
 29 juin
 6 septembre
 11 avril
 29 juin
+16 décembre
 29 juin
 20 février
+21 janvier
 29 juin
 29 juin
 12 juin
+21 janvier
 25 janvier
 29 juin
 5 septembre
@@ -2200,6 +2220,7 @@ Entrée en vigueur
 2004
 2004
 2004
+2004
 2008
 2006
 2004
@@ -2217,16 +2238,20 @@ Entrée en vigueur
 2006
 2006
 2006
+2013
 2006
 2004
 2010
 2006
 2004
+2013
 2004
 2005
+2013
 2004
 2004
 2006
+2008
 2005
 2004
 2007
@@ -2237,8 +2262,29 @@ Entrée en vigueur
 2006
 2005
 
+Ressources phytogénétiques pour l’alimentation et l’agriculture. Tr. international
+
+Etats parties
+
+*
+
+Ratification
+Adhésion (A)
+
+0.910.6
+
+Entrée en vigueur
+
 Déclarations.
 Les déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent
 être consultés à l’adresse du site Internet de l’Organisation des Nations Unies pour
 l’Alimentation et l’Agriculture: www.fao.org/legal/treaties/en, ou obtenus à la Direction
 du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+
+33
+
+0.910.6
+
+34
+
+Promotion de l’agriculture en général
