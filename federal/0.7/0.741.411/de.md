@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Übereinkommen vom 20. März 1958 der Vereinten Nationen über die Annahme harmonisierter technischer Regelungen für Radfahrzeuge, Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder dafür verwendet werden können, und die Bedingungen für die gegenseitige Anerkennung von Genehmigungen, die nach diesen Regelungen erteilt wurden (mit R und Anhängen)"
 lang: "de"
-version: "2014-03-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20140331/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20140331-de-pdf-a.pdf"
+version: "2014-06-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20140617/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20140617-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -27,7 +27,7 @@ In Kraft getreten für die Schweiz am 28. August 1973
 Änderungen angenommen am 18. August 1994
 In Kraft getreten am 16. Oktober 1995
 
-(Stand am 31. März 2014)
+(Stand am 17. Juni 2014)
 
 Präambel
 Die Vertragsparteien
@@ -454,13 +454,13 @@ Art. 6
 Änderungsentwürfe zu Regelungen werden zur Abstimmung vorgelegt. Jedes Land
 hat als Vertragspartei des Übereinkommens, die die Regelung anwendet, eine Stimme. Der Ausschuss ist beschlussfähig, wenn wenigstens die Hälfte der Vertragsparteien, die die Regelung anwenden, anwesend ist. Dabei stimmen Organisationen für
 regionale Wirtschaftsintegration, die Vertragsparteien des Übereinkommens sind,
-mit der Stimmenzahl ihrer Mitgliedstaaten ab. Der Vertreter einer Organisation für
 11
 
 0.741.411
 
 Strassenverkehr
 
+mit der Stimmenzahl ihrer Mitgliedstaaten ab. Der Vertreter einer Organisation für
 regionale Wirtschaftsintegration kann im Namen ihrer souveränen Mitgliedstaaten,
 die die Regelung anwenden, die Stimmabgabe vornehmen. Für die Annahme von
 Änderungsentwürfen zu Regelungen ist eine Zweidrittelmehrheit der von den Anwesenden abgegebenen Stimmen erforderlich.
@@ -525,7 +525,6 @@ Vorschriften dieses Anhanges und der betreffenden Regelung eingehalten sind.
 Die Genehmigungsbehörde einer Vertragspartei, die eine Typengenehmigung nach einer diesem Übereinkommen angeschlossenen Regelung erteilt,
 muss prüfen, ob ausreichende Regelungen und durch Unterlagen belegte
 Überprüfungsmassnahmen vorhanden sind, die bei jeder Genehmigung mit
-
 13
 
 0.741.411
@@ -929,7 +928,7 @@ Die Geltungsbereiche der Reglemente werden in der AS nicht veröffentlicht.
 Sie können auf der Internetseite der Vereinten Nationen:
 http://www.unece.org/trans/main/wp29/wp29wgs/wp29gen/wp29fdocstts.html
 eingesehen oder beim Bundesamt für Strassen, 3003 Bern, bezogen werden
-(siehe: AS 2011 891).
+(siehe AS 2011 891, 2014 2611).
 
 0.741.411
 Annahme einheitlicher technischer Vorschriften für Radfahrzeuge,
@@ -1471,4 +1470,56 @@ Trennsystemen zum Schutz von Fahrzeuginsassen vor Gepäck,
 das sich aus seiner Lage verschiebt
 Angewendet durch die Schweiz seit dem 9. November 2007
 
+Reglement Nr. 127 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung der Fahrzeuge hinsichtlich
+ihres Fussgängerschutzes
+Angewendet durch die Schweiz seit dem 17. November 2012
+
+Reglement Nr. 128 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung von Leuchtdioden-Lichtquellen
+(LED) zur Verwendung in genehmigten Leuchteinheiten von Motorfahrzeugen
+und ihren Anhängern
+Angewendet durch die Schweiz seit dem 17. November 2012
+
+Reglement Nr. 129 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung von weiterentwickelten
+Kinder-Rückhaltesystemen (ECRS)
+Angewendet durch die Schweiz seit dem 9. Juli 2013
+
+Reglement Nr. 130 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen
+hinsichtlich ihres Spurhaltewarnsystems (LDWS)
+Angewendet durch die Schweiz seit dem 9. Juli 2013
+
 34
+
+0.741.411
+Annahme einheitlicher technischer Vorschriften für Radfahrzeuge,
+Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder
+dafür verwendet werden können, und die Bedingungen für die gegenseitige
+Anerkennung von Genehmigungen, die nach diesen Vorschriften erteilt wurden. Übereink.
+
+Reglement Nr. 131 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen
+hinsichtlich ihres Notbrems-Assistenzsystems (AEBS)
+Angewendet durch die Schweiz seit dem 9. Juli 2013
+
+Reglement Nr. 132 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung von NachrüstAbgasreinigungsanlagen (REC) für schwere Nutzfahrzeuge, land- und
+forstwirtschaftliche Traktoren und für mobile Maschinen und Geräte,
+ausgerüstet mit Kompressionszündungsmotoren
+Angewendet durch die Schweiz seit dem 17. Juni 2014
+
+Reglement Nr. 133 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen
+hinsichtlich ihrer Wiederverwendbarkeit, Rezyklierbarkeit und
+Verwertbarkeit
+Angewendet durch die Schweiz seit dem 17. Juni 2014
+
+35
+
+0.741.411
+
+36
+
+Strassenverkehr

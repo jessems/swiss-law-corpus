@@ -4,13 +4,14 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Accordo del 20 marzo 1958 concernente l'adozione di regolamenti tecnici armonizzati delle Nazioni Unite per i veicoli a ruote, gli equipaggiamenti e i pezzi che possono essere installati o usati in veicoli a ruote, nonché le condizioni per il riconoscimento reciproco di omologazioni concesse sulla base di tali regolamenti delle Nazioni Unite (con R e All.)"
 lang: "it"
-version: "2014-03-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20140331/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20140331-it-pdf-a.pdf"
+version: "2014-06-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20140617/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20140617-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.741.411
 Traduzione1
+
+0.741.411
 
 Accordo
 concernente l’accettazione di prescrizioni tecniche uniformi
@@ -26,7 +27,7 @@ Entrato in vigore per la Svizzera il 28 agosto 1973
 Emendamenti adottati il 18 agosto 1994
 Entrata in vigore il 16 ottobre 1995
 
-(Stato 31 marzo 2014)
+(Stato 17 giugno 2014)
 
 Preambolo
 Le Parti contraenti,
@@ -44,7 +45,7 @@ similmente omologati conformemente a dette prescrizioni dalle autorità competen
 di un’altra Parte contraente, hanno convenuto quanto segue:
 Art. 1
 1. Le Parti contraenti stabiliscono, mediante un Comitato d’amministrazione composto da tutte le Parti contraenti conformemente al regolamento interno riprodotto
-nell’appendice 1, e sulla base delle disposizioni dei paragrafi e degli articoli seguenRU 1996 2158
+nell’appendice 1, e sulla base delle disposizioni dei paragrafi e degli articoli seguenti, regolamenti concernenti i veicoli a ruote, gli equipaggiamenti e i pezzi che possoRU 1996 2158
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
@@ -63,7 +64,7 @@ RU 1973 1468; FF 1972 II 205
 
 Circolazione stradale
 
-ti, regolamenti concernenti i veicoli a ruote, gli equipaggiamenti e i pezzi che possono essere installati o usati in veicoli a ruote. All’occorrenza, le prescrizioni tecniche
+no essere installati o usati in veicoli a ruote. All’occorrenza, le prescrizioni tecniche
 comportano varianti e, nella misura del possibile, sono imperniate sulle prestazioni e
 prevedono metodi di prova. Condizioni concernenti la concessione di omologazioni
 di tipo e il loro riconoscimento reciproco sono previsti ad uso delle Parti contraenti
@@ -429,8 +430,7 @@ per prendere decisioni è costituito dalla metà almeno delle Parti contraenti c
 applicano il regolamento. Per il calcolo del quorum, le organizzazioni d’integrazione
 economica regionale, in quanto Parti contraenti dell’Accordo, dispongono di tanti
 voti quanti sono i loro Stati membri. Il rappresentante di un’organizzazione d’integrazione economica regionale può esprimere i voti degli Stati sovrani che applicano
-il regolamento in questione. Per essere adottato, ogni progetto di emendamento al
-regolamento deve raccogliere i due terzi dei voti dei membri presenti e votanti.
+
 10
 
 Accettazione di prescrizioni tecniche uniformi per i veicoli a ruote,
@@ -439,6 +439,15 @@ veicoli a ruote, nonché le condizioni per il riconoscimento reciproco
 di omologazioni, rilasciate sulla base di tali prescrizioni. Acc.
 
 0.741.411
+
+il regolamento in questione. Per essere adottato, ogni progetto di emendamento al
+regolamento deve raccogliere i due terzi dei voti dei membri presenti e votanti.
+
+11
+
+0.741.411
+
+Circolazione stradale
 
 Appendice 2
 
@@ -498,15 +507,18 @@ omologazione, affinché siano effettuati a intervalli prescritti le prove o i co
 tipo omologato, ivi comprese, se occorre, le prove prescritte nel regolamento
 distinto.
 
-11
-
-0.741.411
-
 2.3.
 
-Circolazione stradale
-
 Il detentore dell’omologazione è segnatamente tenuto a:
+
+12
+
+Accettazione di prescrizioni tecniche uniformi per i veicoli a ruote,
+gli equipaggiamenti e i pezzi che possono essere installati o usati in
+veicoli a ruote, nonché le condizioni per il riconoscimento reciproco
+di omologazioni, rilasciate sulla base di tali prescrizioni. Acc.
+
+0.741.411
 
 2.3.1. Garantire efficaci procedure di controllo della conformità dei prodotti (veicoli, equipaggiamenti o pezzi) durante l’omologazione di tipo.
 2.3.2. Avere accesso per ogni tipo omologato all’equipaggiamento necessario al
@@ -543,7 +555,15 @@ affinché effettui le prove di omologazione di tipo.
 2.4.4. L’autorità di omologazione può effettuare ogni controllo o prova prescritti
 nella presente appendice o nel regolamento allegato al presente Accordo.
 
-12
+13
+
+0.741.411
+
+Circolazione stradale
+
+2.4.5. Qualora i risultati ottenuti nel corso di un’ispezione non siano ritenuti soddisfacenti, l’autorità di omologazione garantisce che siano prese tutte le disposizioni necessarie per ristabilire al più presto la conformità di produzione.
+
+14
 
 Accettazione di prescrizioni tecniche uniformi per i veicoli a ruote,
 gli equipaggiamenti e i pezzi che possono essere installati o usati in
@@ -551,14 +571,6 @@ veicoli a ruote, nonché le condizioni per il riconoscimento reciproco
 di omologazioni, rilasciate sulla base di tali prescrizioni. Acc.
 
 0.741.411
-
-2.4.5. Qualora i risultati ottenuti nel corso di un’ispezione non siano ritenuti soddisfacenti, l’autorità di omologazione garantisce che siano prese tutte le disposizioni necessarie per ristabilire al più presto la conformità di produzione.
-
-13
-
-0.741.411
-
-Circolazione stradale
 
 Campo d’applicazione il 31 marzo 20145
 Stati partecipanti
@@ -606,8 +618,6 @@ Polonia*
 Portogallo
 Regno Unito
 Romania*
-Russia*
-Serbia
 
 6 settembre 2011 A
 25 febbraio
@@ -667,9 +677,6 @@ Serbia
 15 gennaio
 1963 A
 23 dicembre 1976 A
-19 dicembre 1986 A
-12 marzo
-2001 S
 
 5 novembre
 25 aprile
@@ -705,12 +712,8 @@ Serbia
 29 marzo
 16 marzo
 21 febbraio
-17 febbraio
-27 aprile
 
 5
-
-14
 
 2011
 2000
@@ -746,18 +749,17 @@ Serbia
 1980
 1963
 1977
-1987
-1992
 
 RU 1973 1475, 1977 767, 1980 673, 1987 1185, 1996 2172, 2005 1235, 2007 4401, 2010
 4213, 2011 891 e 2014 891.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
-Accettazione di prescrizioni tecniche uniformi per i veicoli a ruote,
-gli equipaggiamenti e i pezzi che possono essere installati o usati in
-veicoli a ruote, nonché le condizioni per il riconoscimento reciproco
-di omologazioni, rilasciate sulla base di tali prescrizioni. Acc.
+15
+
+0.741.411
+
+Circolazione stradale
 
 Stati partecipanti
 
@@ -768,6 +770,8 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Russia*
+Serbia
 Slovacchia
 Slovenia
 Spagna*
@@ -781,6 +785,8 @@ Ucraina*
 Ungheria*
 Unione europea*
 
+19 dicembre
+12 marzo
 28 maggio
 3 novembre
 11 agosto
@@ -796,10 +802,12 @@ Unione europea*
 
 *
 
-0.741.411
+16
 
 Entrata in vigore
 
+1986 A
+2001 S
 1993 S
 1992 S
 1961 A
@@ -813,6 +821,8 @@ Entrata in vigore
 1960
 1998 A
 
+17 febbraio
+27 aprile
 1° gennaio
 25 giugno
 10 ottobre
@@ -826,6 +836,8 @@ Entrata in vigore
 2 luglio
 24 marzo
 
+1987
+1992
 1993
 1991
 1961
@@ -845,11 +857,12 @@ inglese, può essere consultato sul sito Internet dell’Organizzazione delle Na
 http://untreaty.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
-15
+Accettazione di prescrizioni tecniche uniformi per i veicoli a ruote,
+gli equipaggiamenti e i pezzi che possono essere installati o usati in
+veicoli a ruote, nonché le condizioni per il riconoscimento reciproco
+di omologazioni, rilasciate sulla base di tali prescrizioni. Acc.
 
 0.741.411
-
-Circolazione stradale
 
 Regolamenti6
 
@@ -876,27 +889,26 @@ veicoli a motore a luce anabbagliante asimmetrica europea e/o luce di
 profondità o entrambe le luci
 Applicato dalla Svizzera dal 2 febbraio 1996
 
+6
+
+Il testo dei reg. e dei loro campi d’applicazione non sono pubblicati nella RU. Il testo può
+essere richiesto all’Ufficio federale delle strade (USTRA), 3003 Berna o essere consultato
+sul sito Internet dell’Organizzazione delle Nazioni Unite:
+www.unece.org/trans/main/wp29/wp29regs.html
+I campi d’applicazione possono essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite:
+www.unece.org/trans/main/wp29/wp29wgs/wp29gen/wp29fdocstts.html
+(vedi RU 2005 3765, 2011 891, 2014 2611).
+
+17
+
+0.741.411
+
+Circolazione stradale
+
 Regolamento n. 6 allegato all’accordo
 Prescrizioni uniformi relative all’omologazione degli indicatori di direzione per
 veicoli a motore e loro rimorchi
 Applicato dalla Svizzera dal 2 febbraio 1996
-6
-
-16
-
-I testi dei seguenti Reg., e dei loro campi d’applicazione, non sono pubblicati nella RU.
-Possono essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://www.unece.org/trans/main/wp29/wp29regs.html, (reg.)
-http://www.unece.org/trans/main/wp29/wp29wgs/wp29gen/wp29fdocstts.html, (campi)
-o richiesti all’Ufficio federale delle strade (USTRA), 3003 Berna.
-(vedi RU 2005 3765, 2011 891).
-
-Accettazione di prescrizioni tecniche uniformi per i veicoli a ruote,
-gli equipaggiamenti e i pezzi che possono essere installati o usati in
-veicoli a ruote, nonché le condizioni per il riconoscimento reciproco
-di omologazioni, rilasciate sulla base di tali prescrizioni. Acc.
-
-0.741.411
 
 Regolamento n. 7 allegato all’accordo
 Prescrizioni uniformi relative all’omologazione delle luci di posizione, luci di
@@ -925,11 +937,14 @@ Prescrizioni uniformi relative all’omologazione dei veicoli delle categorie M,
 e O per quanto riguarda la frenata
 Applicato dalla Svizzera dal 2 febbraio 1996
 
-17
+18
+
+Accettazione di prescrizioni tecniche uniformi per i veicoli a ruote,
+gli equipaggiamenti e i pezzi che possono essere installati o usati in
+veicoli a ruote, nonché le condizioni per il riconoscimento reciproco
+di omologazioni, rilasciate sulla base di tali prescrizioni. Acc.
 
 0.741.411
-
-Circolazione stradale
 
 Regolamento n. 13-H allegato all’accordo
 Prescrizioni uniformi sulle condizioni unitarie per l’omologazione
@@ -961,14 +976,11 @@ Prescrizioni uniformi relative all’omologazione dei fari allo iodio (H4) a luc
 anabbagliante asimmetrica e/o luce di profondità per veicoli a motore
 Applicato dalla Svizzera dal 2 febbraio 1996
 
-18
-
-Accettazione di prescrizioni tecniche uniformi per i veicoli a ruote,
-gli equipaggiamenti e i pezzi che possono essere installati o usati in
-veicoli a ruote, nonché le condizioni per il riconoscimento reciproco
-di omologazioni, rilasciate sulla base di tali prescrizioni. Acc.
+19
 
 0.741.411
+
+Circolazione stradale
 
 Regolamento n. 21 allegato all’accordo
 Prescrizioni uniformi relative all’omologazione dei veicoli a motore per quanto
@@ -1001,11 +1013,15 @@ Regolamento n. 25 allegato all’accordo
 Prescrizioni uniformi relative all’omologazione dei poggiatesta integrati e non
 integrati nei sedili
 Applicato dalla Svizzera dal 2 febbraio 1996
-19
+
+20
+
+Accettazione di prescrizioni tecniche uniformi per i veicoli a ruote,
+gli equipaggiamenti e i pezzi che possono essere installati o usati in
+veicoli a ruote, nonché le condizioni per il riconoscimento reciproco
+di omologazioni, rilasciate sulla base di tali prescrizioni. Acc.
 
 0.741.411
-
-Circolazione stradale
 
 Regolamento n. 27 allegato all’accordo
 Prescrizioni uniformi relative all’omologazione dei triangoli di veicolo fermo
@@ -1038,14 +1054,11 @@ concernente il comportamento della struttura dei veicolo in caso di urto dalla
 parte posteriore
 Applicato dalla Svizzera dal 2 febbraio 1996
 
-20
-
-Accettazione di prescrizioni tecniche uniformi per i veicoli a ruote,
-gli equipaggiamenti e i pezzi che possono essere installati o usati in
-veicoli a ruote, nonché le condizioni per il riconoscimento reciproco
-di omologazioni, rilasciate sulla base di tali prescrizioni. Acc.
+21
 
 0.741.411
+
+Circolazione stradale
 
 Regolamento n. 33 allegato all’accordo
 Prescrizioni uniformi relative all’omologazione dei veicoli a motore
@@ -1075,17 +1088,20 @@ per compressione per quanto riguarda l’emissione di materie inquinanti dal
 motore
 Applicato dalla Svizzera dal 2 febbraio 1996
 
-21
-
-0.741.411
-
-Circolazione stradale
-
 Regolamento n. 50 allegato all’accordo
 Prescrizioni uniformi relative all’omologazione delle luci di posizione, luci di
 coda, luci di fermata, indicatori di direzione lampeggianti e dei dispositivi per
 illuminare la targa posteriore dei motoveicoli e veicoli assimilati
 Applicato dalla Svizzera dal 2 febbraio 1996
+
+22
+
+Accettazione di prescrizioni tecniche uniformi per i veicoli a ruote,
+gli equipaggiamenti e i pezzi che possono essere installati o usati in
+veicoli a ruote, nonché le condizioni per il riconoscimento reciproco
+di omologazioni, rilasciate sulla base di tali prescrizioni. Acc.
+
+0.741.411
 
 Regolamento n. 51 allegato all’accordo
 Prescrizioni uniformi sulle condizioni uniformi per l’omologazione di veicoli a
@@ -1112,21 +1128,18 @@ Prescrizioni uniformi relative all’omologazione dei fari per motoveicoli e vei
 assimilati
 Applicato dalla Svizzera dal 2 febbraio 1996
 
-22
-
-Accettazione di prescrizioni tecniche uniformi per i veicoli a ruote,
-gli equipaggiamenti e i pezzi che possono essere installati o usati in
-veicoli a ruote, nonché le condizioni per il riconoscimento reciproco
-di omologazioni, rilasciate sulla base di tali prescrizioni. Acc.
-
-0.741.411
-
 Regolamento n. 58 allegato all’accordo
 Prescrizioni uniformi relative all’omologazione:
 I. dei dispositivi per la protezione posteriore;
 II. dei veicoli concernente il montaggio di dispositivi per la protezione;
 posteriore di tipo omologato;
 III. dei veicoli concernenti la loro protezione posteriore.
+23
+
+0.741.411
+
+Circolazione stradale
+
 Applicato dalla Svizzera dal 2 febbraio 1996
 
 Regolamento n. 65 allegato all’accordo
@@ -1150,12 +1163,6 @@ Prescrizioni uniformi relative all’omologazione dei pannelli di contrassegno p
 veicoli pesanti e lunghi
 Applicato dalla Svizzera dal 2 febbraio 1996
 
-23
-
-0.741.411
-
-Circolazione stradale
-
 Regolamento n. 72 allegato all’accordo
 Prescrizioni uniformi relative all’omologazione dei fari allo iodio (HS1) per luce
 anabbagliante asimmetrica e luce di profondità per motoveicoli
@@ -1165,6 +1172,15 @@ Regolamento n. 73 allegato all’accordo
 Prescrizioni uniformi relative all’omologazione dei veicoli commerciali,
 rimorchi e semirimorchi per quanto riguarda la loro protezione laterale
 Applicato dalla Svizzera dal 2 febbraio 1996
+
+24
+
+Accettazione di prescrizioni tecniche uniformi per i veicoli a ruote,
+gli equipaggiamenti e i pezzi che possono essere installati o usati in
+veicoli a ruote, nonché le condizioni per il riconoscimento reciproco
+di omologazioni, rilasciate sulla base di tali prescrizioni. Acc.
+
+0.741.411
 
 Regolamento n. 76 allegato all’accordo
 Prescrizioni uniformi relative all’omologazione dei fari a luce anabbagliante e
@@ -1187,15 +1203,6 @@ dei sedili degli autobus come anche di questi veicoli per quanto concerne
 la resistenza dei sedili e dei loro ancoraggi
 Applicato dalla Svizzera dal 12 febbraio 2011
 
-24
-
-Accettazione di prescrizioni tecniche uniformi per i veicoli a ruote,
-gli equipaggiamenti e i pezzi che possono essere installati o usati in
-veicoli a ruote, nonché le condizioni per il riconoscimento reciproco
-di omologazioni, rilasciate sulla base di tali prescrizioni. Acc.
-
-0.741.411
-
 Regolamento n. 82 allegato all’accordo
 Prescrizioni uniformi relative all’omologazione dei fari con lampadina allo
 iodio (HS2) per ciclomotori
@@ -1206,6 +1213,12 @@ Prescrizioni uniformi relative all’omologazione dei veicoli per quanto riguard
 l’emissione di materie inquinanti dal motore secondo le esigenze di consumo
 di carburante
 Applicato dalla Svizzera dal 2 febbraio 1996
+
+25
+
+0.741.411
+
+Circolazione stradale
 
 Regolamento n. 84 allegato all’accordo
 Prescrizioni uniformi relative all’omologazione dei veicoli muniti di un motore
@@ -1223,12 +1236,6 @@ Prescrizioni uniformi sulle condizioni unitarie per l’omologazione delle luci
 di circolazione diurna per veicoli a motore
 Applicato dalla Svizzera dal 12 febbraio 2011
 
-25
-
-0.741.411
-
-Circolazione stradale
-
 Regolamento n. 88 allegato all’accordo
 Prescrizioni uniformi relative all’omologazione dei pneumatici retroriflettenti
 per veicoli a due ruote
@@ -1244,6 +1251,15 @@ Prescrizioni uniformi sulle condizioni uniformi per l’omologazione
 dei proiettori dei veicoli a motore muniti di sorgenti luminose a scarica
 Applicato dalla Svizzera dal 12 febbraio 2011
 
+26
+
+Accettazione di prescrizioni tecniche uniformi per i veicoli a ruote,
+gli equipaggiamenti e i pezzi che possono essere installati o usati in
+veicoli a ruote, nonché le condizioni per il riconoscimento reciproco
+di omologazioni, rilasciate sulla base di tali prescrizioni. Acc.
+
+0.741.411
+
 Regolamento n. 99 allegato all’accordo
 Prescrizioni uniformi sulle condizioni uniformi per l’omologazione di sorgenti
 luminose a scarica per proiettori omologati di veicoli a motore
@@ -1254,15 +1270,6 @@ Condizioni uniformi per l’omologazione dei veicoli elettrici a batteria per
 quanto concerne le condizioni applicabili alla costruzione e alla sicurezza
 funzionale
 Applicato dalla Svizzera dal 23 agosto 1996
-
-26
-
-Accettazione di prescrizioni tecniche uniformi per i veicoli a ruote,
-gli equipaggiamenti e i pezzi che possono essere installati o usati in
-veicoli a ruote, nonché le condizioni per il riconoscimento reciproco
-di omologazioni, rilasciate sulla base di tali prescrizioni. Acc.
-
-0.741.411
 
 Regolamento n. 101 allegato all’accordo
 Condizioni uniformi per l’omologazione delle automobili con motore a
@@ -1283,6 +1290,12 @@ Condizioni uniformi per l’omologazione di catalizzatori di sostituzione
 per i veicoli a motore
 Applicato dalla Svizzera dal 23 febbraio 1997
 
+27
+
+0.741.411
+
+Circolazione stradale
+
 Regolamento n. 104 allegato all’accordo
 Condizioni unitarie per l’omologazione delle demarcazioni retroriflettenti per
 veicoli pesanti e lunghi e loro rimorchi
@@ -1292,12 +1305,6 @@ Regolamento n. 105 allegato all’accordo
 Condizioni unitarie per l’omologazione per veicoli adibiti al trasporto di merci
 pericolose per quanto concerne le loro caratteristiche particolari di costruzione
 Applicato dalla Svizzera dal 7 maggio 1998
-
-27
-
-0.741.411
-
-Circolazione stradale
 
 Regolamento n. 106 allegato all’accordo
 Condizioni unitarie per l’omologazione degli pneumatici per veicoli agricoli e
@@ -1320,15 +1327,6 @@ Condizioni uniformi per l’omologazione della fabbricazione di pneumatici
 rigommati per veicoli da lavoro e i loro rimorchi
 Applicato dalla Svizzera dal 23 giugno 1998
 
-Regolamento n. 110 allegato all’accordo
-Condizioni unitarie per l’omologazione di:
-I. parti di costruzione speciali per veicoli a motore nel cui sistema
-di propulsione viene impiegato gas naturale compresso (GNC);
-II. veicoli comprendenti l’installazione di parti di costruzione speciali di un tipo
-omologato per l’impiego di gas naturale compresso (GNC) nel suo sistema
-di propulsione.
-Applicato dalla Svizzera dal 28 dicembre 2000
-
 28
 
 Accettazione di prescrizioni tecniche uniformi per i veicoli a ruote,
@@ -1337,6 +1335,15 @@ veicoli a ruote, nonché le condizioni per il riconoscimento reciproco
 di omologazioni, rilasciate sulla base di tali prescrizioni. Acc.
 
 0.741.411
+
+Regolamento n. 110 allegato all’accordo
+Condizioni unitarie per l’omologazione di:
+I. parti di costruzione speciali per veicoli a motore nel cui sistema
+di propulsione viene impiegato gas naturale compresso (GNC);
+II. veicoli comprendenti l’installazione di parti di costruzione speciali di un tipo
+omologato per l’impiego di gas naturale compresso (GNC) nel suo sistema
+di propulsione.
+Applicato dalla Svizzera dal 28 dicembre 2000
 
 Regolamento n. 111 allegato all’accordo
 Condizioni unitarie per l’omologazione dei veicoli-cisterna delle classi N e O
@@ -1362,7 +1369,6 @@ II. della sostituzione di volante equipaggiato con un airbag di tipo omologato;
 III. della sostituzione di un sistema airbag diverso da quello installato
 sul volante.
 Applicato dalla Svizzera dal 1° febbraio 2003
-
 29
 
 0.741.411
@@ -1438,16 +1444,15 @@ Prescrizioni uniformi sulle condizioni uniformi per l’omologazione di ruote
 per autovetture e loro rimorchi
 Applicato dalla Svizzera dal 2 febbraio 2007
 
+Regolamento n. 125 allegato all’accordo
+Prescrizioni uniformi sulle condizioni uniformi per l’omologazione di veicoli
+a motore per quanto concerne il campo visivo anteriore del conducente
+Applicato dalla Svizzera dal 9 novembre 2007
 31
 
 0.741.411
 
 Circolazione stradale
-
-Regolamento n. 125 allegato all’accordo
-Prescrizioni uniformi sulle condizioni uniformi per l’omologazione di veicoli
-a motore per quanto concerne il campo visivo anteriore del conducente
-Applicato dalla Svizzera dal 9 novembre 2007
 
 Regolamento n. 126 allegato all’accordo
 Prescrizioni uniformi sulle condizioni uniformi per l’omologazione
@@ -1455,4 +1460,58 @@ di sistemi di separazione installabili per la protezione dei passeggeri
 da spostamenti di bagagli
 Applicato dalla Svizzera dal 9 novembre 2007
 
+Regolamento n. 127 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei veicoli a motore per quanto
+concerne la protezione dei pedoni
+Applicato dalla Svizzera dal 17 novembre 2012
+
+Regolamento n. 128 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione di sorgenti luminose LED
+da utilizzare in unità di illuminazione omologate di veicoli a motore e loro
+rimorchi
+Applicato dalla Svizzera dal 17 novembre 2012
+
+Regolamento n. 129 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei sistemi di ritenuta per
+fanciulli ulteriormente sviluppati (ECRS)
+Applicato dalla Svizzera dal 9 luglio 2013
+Campo d’applicazione del regolamento n. 129
+
+Prescrizioni uniformi relative all’omologazione di veicoli a motore per quanto
+concerne il sistema d’avviso di deviazione dalla corsia di marcia (LDWS)
+Applicato dalla Svizzera dal 9 luglio 2013
+Campo d’applicazione del regolamento n. 130
+
+Regolamento n. 131 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione di veicoli a motore per quanto
+concerne il dispositivo avanzato di frenata d’emergenza (AEBS)
+Applicato dalla Svizzera dal 9 luglio 2013
+
 32
+
+Accettazione di prescrizioni tecniche uniformi per i veicoli a ruote,
+gli equipaggiamenti e i pezzi che possono essere installati o usati in
+veicoli a ruote, nonché le condizioni per il riconoscimento reciproco
+di omologazioni, rilasciate sulla base di tali prescrizioni. Acc.
+
+0.741.411
+
+Regolamento n. 132 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei dispositivi retrofit di
+controllo delle emissioni (REC) per veicoli utilitari pesanti, trattori agricoli e
+forestali nonché macchine e apparecchi mobili, equipaggiati di motori
+ad accensione a compressione
+Applicato dalla Svizzera dal 17 giugno 2014
+
+Regolamento n. 133 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione di veicoli a motore per quanto
+concerne loro riutilizzabilità, riciclabilità e recuperabilità
+Applicato dalla Svizzera dal 17 giugno 2014
+
+33
+
+0.741.411
+
+34
+
+Circolazione stradale
