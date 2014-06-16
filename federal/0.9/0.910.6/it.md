@@ -4,8 +4,8 @@ sr: "0.910.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/298"
 title: "Trattato internazionale del 3 novembre 2001 sulle risorse fitogenetiche per l'alimentazione e l'agricoltura (con allegati)"
 lang: "it"
-version: "2013-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/298/20130531/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-298-20130531-it-pdf-a.pdf"
+version: "2014-06-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/298/20140617/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-298-20140617-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 18 giugno 20042
 Ratificato con strumenti depositati dalla Svizzera il 22 novembre 2004
 Entrato in vigore per la Svizzera il 20 febbraio 2005
 
-(Stato 31 maggio 2013)
+(Stato 17 giugno 2014)
 
 Preambolo
 Le Parti contraenti,
@@ -62,7 +62,7 @@ RU 2005 1787
 
 0.910.6
 
-Agricoltura
+Promozione dell’agricoltura in generale
 
 affermando che i contributi passati, presenti e futuri degli agricoltori di tutte le regioni
 del mondo, in particolare di quelli che vivono nei centri d’origine e di diversità, alla
@@ -103,7 +103,7 @@ convengono quanto segue:
 
 RS 0.910.5
 
-Risorse fitogenetiche per l’alimentazione e l’agricoltura
+Risorse fitogenetiche per l’alimentazione e l’agricoltura. Trattato internazionale
 
 0.910.6
 
@@ -155,7 +155,7 @@ RS 0.451.43
 0.910.6
 Art. 3
 
-Agricoltura
+Promozione dell’agricoltura in generale
 
 Campo di applicazione
 
@@ -218,7 +218,7 @@ f)
 verificare il mantenimento della vitalità, del grado di variazione e dell’integrità genetica delle raccolte di risorse fitogenetiche per l’alimentazione e
 l’agricoltura.
 
-Risorse fitogenetiche per l’alimentazione e l’agricoltura
+Risorse fitogenetiche per l’alimentazione e l’agricoltura. Trattato internazionale
 
 0.910.6
 
@@ -284,7 +284,7 @@ fitogenetiche per l’alimentazione e l’agricoltura.
 
 0.910.6
 
-Agricoltura
+Promozione dell’agricoltura in generale
 
 7.2 La cooperazione internazionale mira in particolare a:
 a)
@@ -346,7 +346,7 @@ b)
 il diritto di partecipare equamente alla ripartizione dei vantaggi derivanti
 dall’utilizzazione delle risorse fitogenetiche per l’alimentazione e l’agricoltura;
 
-Risorse fitogenetiche per l’alimentazione e l’agricoltura
+Risorse fitogenetiche per l’alimentazione e l’agricoltura. Trattato internazionale
 
 c)
 
@@ -396,7 +396,7 @@ fitogenetiche per l’alimentazione e l’agricoltura di cui all’articolo 11.3
 
 0.910.6
 
-Agricoltura
+Promozione dell’agricoltura in generale
 
 tale valutazione, l’organo direttivo decide se l’accesso debba continuare ad essere
 facilitato per le persone fisiche e giuridiche di cui all’articolo 11.3 che non abbiano
@@ -453,7 +453,7 @@ altro diritto che limiti l’accesso facilitato alle risorse fitogenetiche per
 l’alimentazione e l’agricoltura o a loro parti o componenti genetiche nella
 forma ricevuta dal sistema multilaterale;
 
-Risorse fitogenetiche per l’alimentazione e l’agricoltura
+Risorse fitogenetiche per l’alimentazione e l’agricoltura. Trattato internazionale
 
 0.910.6
 
@@ -513,7 +513,7 @@ l’agricoltura nell’ambito del sistema multilaterale debbano essere ripartiti
 
 0.910.6
 
-Agricoltura
+Promozione dell’agricoltura in generale
 
 giusto ed equo mediante i seguenti meccanismi: scambio di informazioni, accesso alle
 tecnologie e trasferimento di queste ultime, rafforzamento delle capacità e ripartizione
@@ -557,7 +557,7 @@ proprietà intellettuale, e il loro trasferimento, come indicato ai paragrafi i)
 e/o facilitati a condizioni giuste e il più possibile favorevoli, soprattutto
 nel caso delle tecnologie utilizzate a fini di conservazione e delle tecnologie destinate agli agricoltori dei paesi in via di sviluppo e, in particolare, dei paesi meno sviluppati e dei paesi in transizione, ivi comprese
 
-Risorse fitogenetiche per l’alimentazione e l’agricoltura
+Risorse fitogenetiche per l’alimentazione e l’agricoltura. Trattato internazionale
 
 0.910.6
 
@@ -602,7 +602,7 @@ forma e le modalità del pagamento conformemente alle prassi commerciali. L’or
 
 0.910.6
 
-Agricoltura
+Promozione dell’agricoltura in generale
 
 singole categorie di beneficiari che commercializzano detti prodotti; esso
 può anche decidere di esonerare da tali pagamenti i piccoli agricoltori dei
@@ -645,7 +645,7 @@ trasferimento delle tecnologie e lo scambio di informazioni in conformità alle 
 
 12
 
-Risorse fitogenetiche per l’alimentazione e l’agricoltura
+Risorse fitogenetiche per l’alimentazione e l’agricoltura. Trattato internazionale
 
 Art. 15
 
@@ -699,7 +699,7 @@ restano sotto l’autorità dei CIRA, i quali si impegnano a gestire e amministr
 
 0.910.6
 
-Agricoltura
+Promozione dell’agricoltura in generale
 
 approvate dalla Commissione delle risorse genetiche per l’alimentazione e
 l’agricoltura della FAO.
@@ -750,7 +750,7 @@ ricerca e di selezione o altre istituzioni a partecipare alle reti internazional
 
 RS 0.451.43
 
-Risorse fitogenetiche per l’alimentazione e l’agricoltura
+Risorse fitogenetiche per l’alimentazione e l’agricoltura. Trattato internazionale
 
 Art. 17
 
@@ -807,7 +807,7 @@ RS 0.451.43
 
 0.910.6
 
-Agricoltura
+Promozione dell’agricoltura in generale
 
 b)
 
@@ -867,7 +867,7 @@ presente Trattato attraverso il perseguimento dei suoi obiettivi e, in particola
 
 16
 
-Risorse fitogenetiche per l’alimentazione e l’agricoltura
+Risorse fitogenetiche per l’alimentazione e l’agricoltura. Trattato internazionale
 
 0.910.6
 
@@ -954,7 +954,7 @@ RS 0.451.43
 
 0.910.6
 
-Agricoltura
+Promozione dell’agricoltura in generale
 
 ma non dispongono del diritto di voto, salvo nei casi in cui siano stati debitamente
 autorizzati a sostituire un delegato.
@@ -1005,7 +1005,7 @@ b)
 aiutare l’organo direttivo a svolgere le sue funzioni ed assolvere tutti i compiti
 specifici che l’organo direttivo decida di affidargli;
 
-Risorse fitogenetiche per l’alimentazione e l’agricoltura
+Risorse fitogenetiche per l’alimentazione e l’agricoltura. Trattato internazionale
 
 c)
 
@@ -1072,7 +1072,7 @@ RS 0.451.43
 0.910.6
 Art. 23
 
-Agricoltura
+Promozione dell’agricoltura in generale
 
 Emendamenti al Trattato
 
@@ -1126,7 +1126,7 @@ dell’energia atomica a partire dalla data in cui il Trattato non è più apert
 Gli strumenti di adesione sono depositati presso il depositario.
 20
 
-Risorse fitogenetiche per l’alimentazione e l’agricoltura
+Risorse fitogenetiche per l’alimentazione e l’agricoltura. Trattato internazionale
 
 Art. 28
 
@@ -1179,7 +1179,7 @@ che non sia Parte contraente del presente Trattato ad aderirvi.
 0.910.6
 Art. 32
 
-Agricoltura
+Promozione dell’agricoltura in generale
 
 Denuncia
 
@@ -1217,7 +1217,7 @@ parimenti fede.
 
 0.910.6
 
-Risorse fitogenetiche per l’alimentazione e l’agricoltura
+Risorse fitogenetiche per l’alimentazione e l’agricoltura. Trattato internazionale
 
 Allegato I
 
@@ -1282,14 +1282,14 @@ Manihot
 Banana/banana da farinaMusa
 Riso
 Oryza
-Miglio perlato
 Pennisetum
-Phaseolus
+Miglio perlato
 Fagiolo
+Phaseolus
 Pisello
 Pisum
-Segale
 Secale
+Segale
 Patata
 Solanum
 Melanzana
@@ -1333,7 +1333,7 @@ Zea luxurians.
 
 0.910.6
 
-Agricoltura
+Promozione dell’agricoltura in generale
 
 Foraggi
 Genere
@@ -1411,7 +1411,7 @@ vermiculata
 
 24
 
-Risorse fitogenetiche per l’alimentazione e l’agricoltura
+Risorse fitogenetiche per l’alimentazione e l’agricoltura. Trattato internazionale
 
 0.910.6
 Allegato II
@@ -1451,7 +1451,7 @@ stabilisce le proprie norme di procedura.
 
 0.910.6
 
-Agricoltura
+Promozione dell’agricoltura in generale
 
 Art. 6
 Su richiesta di una delle parti in causa, il tribunale arbitrale può raccomandare le
@@ -1493,7 +1493,7 @@ difenda la sua causa, l’altra parte può chiedere al tribunale di continuare i
 presente dinanzi al tribunale o si astenga dal far valere i propri diritti non costituisce
 26
 
-Risorse fitogenetiche per l’alimentazione e l’agricoltura
+Risorse fitogenetiche per l’alimentazione e l’agricoltura. Trattato internazionale
 
 0.910.6
 
@@ -1533,7 +1533,7 @@ abbiano o meno lo stesso interesse, esse nominano i propri membri separatamente.
 
 0.910.6
 
-Agricoltura
+Promozione dell’agricoltura in generale
 
 Art. 3
 Qualora alcune parti in causa non abbiano nominato i propri membri entro due mesi
@@ -1555,11 +1555,11 @@ commissione a decidere se è competente o meno.
 
 28
 
+Risorse fitogenetiche per l’alimentazione e l’agricoltura. Trattato internazionale
+
 0.910.6
 
-Risorse fitogenetiche per l’alimentazione e l’agricoltura
-
-Campo d’applicazione il 31 maggio 20139
+Campo d’applicazione il 17 giugno 20149
 Stati partecipanti
 
 Ratifica
@@ -1602,6 +1602,8 @@ El Salvador
 Emirati Arabi Uniti
 Eritrea
 Estonia
+Etiopia
+Figi
 
 9 novembre
 12 maggio
@@ -1640,6 +1642,8 @@ Estonia
 16 febbraio
 10 giugno
 31 marzo
+18 giugno
+9 luglio
 
 9
 
@@ -1682,6 +1686,8 @@ Entrata in vigore
 2004 A
 2002
 2004 A
+2003
+2008 A
 
 7 febbraio
 10 agosto
@@ -1720,6 +1726,8 @@ Entrata in vigore
 29 giugno
 29 giugno
 29 giugno
+29 giugno
+6 ottobre
 
 2007
 2010
@@ -1758,24 +1766,24 @@ Entrata in vigore
 2004
 2004
 2004
+2004
+2008
 
-RU 2005 1789, 2008 37, 2010 507 e 2013 2199.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(www.dfae.admin.ch/trattati).
+RU 2005 1789, 2008 37, 2010 507, 2013 2199 e 2014 2289.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 29
 
 0.910.6
 
-Agricoltura
+Promozione dell’agricoltura in generale
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
-Etiopia
-Figi
 Filippine
 Finlandia*
 Francia
@@ -1783,6 +1791,7 @@ Gabon
 Germania*
 Ghana
 Giamaica
+Giappone
 Gibuti
 Giordania
 Grecia*
@@ -1817,9 +1826,9 @@ Mali
 Marocco
 Mauritania
 Maurizio
+Myanmar*
+Namibia
 
-18 giugno
-9 luglio
 28 settembre
 31 marzo
 11 luglio
@@ -1827,6 +1836,7 @@ Maurizio
 31 marzo
 28 ottobre
 14 marzo
+30 luglio
 8 maggio
 30 maggio
 31 marzo
@@ -1861,13 +1871,13 @@ Maurizio
 14 luglio
 11 febbraio
 27 marzo
+4 dicembre
+7 ottobre
 
 30
 
 Entrata in vigore
 
-2003
-2008 A
 2006 A
 2004
 2005
@@ -1875,6 +1885,7 @@ Entrata in vigore
 2004
 2002
 2006 A
+2013 A
 2006 A
 2002
 2004
@@ -1909,9 +1920,9 @@ Entrata in vigore
 2006
 2003 A
 2003 A
+2002 A
+2004
 
-29 giugno
-6 ottobre
 27 dicembre
 29 giugno
 9 ottobre
@@ -1919,6 +1930,7 @@ Entrata in vigore
 29 giugno
 29 giugno
 12 giugno
+28 ottobre
 6 agosto
 29 giugno
 29 giugno
@@ -1953,9 +1965,9 @@ Entrata in vigore
 12 ottobre
 29 giugno
 29 giugno
+29 giugno
+29 giugno
 
-2004
-2008
 2006
 2004
 2005
@@ -1963,6 +1975,7 @@ Entrata in vigore
 2004
 2004
 2006
+2013
 2006
 2004
 2004
@@ -1997,18 +2010,16 @@ Entrata in vigore
 2006
 2004
 2004
+2004
+2004
 
-0.910.6
-
-Risorse fitogenetiche per l’alimentazione e l’agricoltura
+Risorse fitogenetiche per l’alimentazione e l’agricoltura. Trattato internazionale
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
-Myanmar*
-Namibia
 Nepal
 Nicaragua
 Niger
@@ -2031,15 +2042,19 @@ Samoa
 São Tomé e Príncipe
 Seicelle
 Senegal
+Serbia
 Sierra Leone
 Siria
 Slovacchia
 Slovenia
 Spagna*
+Sri Lanka
 Sudan
 Svezia*
 Svizzera
+Swaziland
 Tanzania
+Togo
 Trinidad e Tobago
 Tunisia
 Turchia
@@ -2049,10 +2064,7 @@ Unione europea*
 Uruguay
 Venezuela
 Yemen
-Zambia
 
-4 dicembre
-7 ottobre
 10 gennaio
 22 novembre
 27 ottobre
@@ -2075,15 +2087,19 @@ Zambia
 7 aprile
 30 maggio
 25 ottobre
+3 aprile
 20 novembre
 26 agosto
 8 giugno
 11 gennaio
 31 marzo
+17 settembre
 10 giugno
 31 marzo
 22 novembre
+23 ottobre
 30 aprile
+23 ottobre
 27 ottobre
 8 giugno
 7 giugno
@@ -2093,12 +2109,11 @@ Zambia
 1° marzo
 17 maggio
 1° marzo
-13 marzo
+
+0.910.6
 
 Entrata in vigore
 
-2002 A
-2004
 2010 A
 2002 A
 2004
@@ -2121,15 +2136,19 @@ Entrata in vigore
 2006 A
 2006 A
 2006
+2013
 2002 A
 2003
 2010 A
 2006 A
 2004
+2013 A
 2002
 2004
 2004
+2012
 2004 A
+2007
 2004 A
 2004
 2007
@@ -2139,12 +2158,7 @@ Entrata in vigore
 2006
 2005
 2006 A
-2006
 
-29 giugno
-2004
-29 giugno
-2004
 9 aprile
 2010
 29 giugno
@@ -2186,6 +2200,8 @@ Entrata in vigore
 2006
 23 gennaio
 2006
+2 luglio
+2013
 29 giugno
 2004
 29 giugno
@@ -2195,14 +2211,19 @@ Entrata in vigore
 2006
 29 giugno
 2004
+16 dicembre 2013
 29 giugno
 2004
 29 giugno
 2004
 20 febbraio
 2005
+21 gennaio
+2013
 29 giugno
 2004
+21 gennaio
+2008
 25 gennaio
 2005
 29 giugno
@@ -2220,22 +2241,22 @@ Entrata in vigore
 2005
 30 maggio
 2006
-11 giugno
-2006
 
 31
 
 0.910.6
 
-Agricoltura
+Promozione dell’agricoltura in generale
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Zambia
 Zimbabwe
 
+13 marzo
 5 luglio
 
 *
@@ -2244,10 +2265,13 @@ Zimbabwe
 
 Entrata in vigore
 
+2006
 2005
 
+11 giugno
 3 ottobre
 
+2006
 2005
 
 Dichiarazioni.
