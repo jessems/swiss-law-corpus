@@ -4,8 +4,8 @@ sr: "0.975.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/982_1022_938"
 title: "Convenzione del 18 marzo 1965 per la composizione delle controversie relative agli investimenti fra Stati e cittadini d'altri Stati"
 lang: "it"
-version: "2007-05-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/982_1022_938/20070518/it/pdf-a/fedlex-data-admin-ch-eli-cc-1968-982_1022_938-20070518-it-pdf-a.pdf"
+version: "2014-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/982_1022_938/20140618/it/pdf-a/fedlex-data-admin-ch-eli-cc-1968-982_1022_938-20140618-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 12 marzo 19682
 Deposito dell’istrumento di ratificazione da parte della Svizzera: 15 maggio 1968
 Data dell’entrata in vigore per la Svizzera: 14 giugno 1968
 
-(Stato 18 maggio 2007)
+(Stato 18 giugno 2014)
 
 Preambolo
 Gli Stati contraenti
@@ -51,7 +51,7 @@ RU 1968 937
 
 0.975.2
 
-Cooperazione economica e tecnica
+Protezione degli investimenti
 
 Capitolo I
 Ufficio internazionale per la composizione delle controversie
@@ -89,7 +89,7 @@ anche da presidente.
 2
 
 Composizione delle controversie relative agli investimenti fra Stati
-e cittadini d’altri Stati
+e cittadini d’altri Stati. Conv.
 
 0.975.2
 
@@ -149,7 +149,7 @@ Le funzioni di membro del Consiglio amministrativo e di Presidente non sono rimu
 
 0.975.2
 
-Cooperazione economica e tecnica
+Protezione degli investimenti
 
 Sezione 3
 Del Segretariato
@@ -157,11 +157,9 @@ Art. 9
 Il Segretariato è composto di un Segretario generale, di uno o più Segretari generali
 aggiunti e del personale.
 Art. 10
-1) Il Segretario generale ed i Segretari generali aggiunti sono eletti, su presentazione
-del Presidente, dal Consiglio amministrativo, alla maggioranza dei due terzi dei
-membri, per un periodo non superiore ai sei anni e sono rieleggibili. Il Presidente,
-dopo aver consultato i membri del Consiglio amministrativo, presenta uno o più
-candidati per ogni funzione.
+1) Il Segretario generale ed i Segretari generali aggiunti sono eletti, su presentazione del Presidente, dal Consiglio amministrativo, alla maggioranza dei due terzi
+dei membri, per un periodo non superiore ai sei anni e sono rieleggibili. Il Presidente, dopo aver consultato i membri del Consiglio amministrativo, presenta uno o
+più candidati per ogni funzione.
 2) Le funzioni di Segretario generale e di Segretario generale aggiunto sono incompatibili con l’esercizio di qualsiasi funzione politica. Salvo deroga concessa dal
 Consiglio amministrativo, il Segretario generale ed i Segretari generali aggiunti non
 possono esercitare altri impieghi o svolgere altre attività professionali.
@@ -183,7 +181,7 @@ Art. 13
 4
 
 Composizione delle controversie relative agli investimenti fra Stati
-e cittadini d’altri Stati
+e cittadini d’altri Stati. Conv.
 
 0.975.2
 
@@ -220,7 +218,7 @@ Consiglio amministrativo, non sono membri della Banca.
 
 0.975.2
 
-Cooperazione economica e tecnica
+Protezione degli investimenti
 
 Sezione 6
 Statuti, immunità e privilegi
@@ -267,7 +265,7 @@ consiglieri, d’avvocati, di testimoni o di periti; tuttavia la lettera b è ap
 6
 
 Composizione delle controversie relative agli investimenti fra Stati
-e cittadini d’altri Stati
+e cittadini d’altri Stati. Conv.
 
 0.975.2
 
@@ -313,7 +311,7 @@ convenuto di sottoporre la controversia alla procedura di conciliazione o
 
 0.975.2
 
-Cooperazione economica e tecnica
+Protezione degli investimenti
 
 d’arbitrato, come pure tutte le persone giuridiche aventi la nazionalità dello
 Stato contraente, Parte nella controversia alla data di cui sopra, ma che le
@@ -353,7 +351,7 @@ al Segretario generale che ne trasmette copia alla controparte.
 8
 
 Composizione delle controversie relative agli investimenti fra Stati
-e cittadini d’altri Stati
+e cittadini d’altri Stati. Conv.
 
 0.975.2
 
@@ -369,17 +367,17 @@ Della costituzione della Commissione di conciliazione
 Art. 29
 1) La Commissione di conciliazione (appresso Commissione) è costituita appena
 possibile dopo l’avvenuta registrazione della richiesta conformemente all’articolo 28.
-2. a.
+2)
 
-La Commissione si compone di un conciliatore unico oppure d’un numero
-dispari di conciliatori, nominati conformemente all’accordo delle Parti.
-
+a.
 b.
 
-In mancanza d’accordo fra le Parti sul numero dei conciliatori e sul sistema
-di nomina, la Commissione si comporrà di tre conciliatori; ogni Parte ne
-nomina uno mentre il terzo, che funge da Presidente della Commissione, è
-eletto di comune accordo fra le Parti.
+La Commissione si compone di un conciliatore unico oppure d’un
+numero dispari di conciliatori, nominati conformemente all’accordo
+delle Parti.
+In mancanza d’accordo fra le Parti sul numero dei conciliatori e sul sistema di nomina, la Commissione si comporrà di tre conciliatori; ogni
+Parte ne nomina uno mentre il terzo, che funge da Presidente della
+Commissione, è eletto di comune accordo fra le Parti.
 
 Art. 30
 Se entro 90 giorni dalla notifica della registrazione della richiesta, conformemente
@@ -396,7 +394,7 @@ capoverso 1).
 
 0.975.2
 
-Cooperazione economica e tecnica
+Protezione degli investimenti
 
 Sezione 3
 Della procedura davanti alla Commissione
@@ -431,7 +429,7 @@ durante lo svolgimento della procedura come pure il processo verbale e le raccom
 10
 
 Composizione delle controversie relative agli investimenti fra Stati
-e cittadini d’altri Stati
+e cittadini d’altri Stati. Conv.
 
 0.975.2
 
@@ -456,16 +454,15 @@ Della costituzione del Tribunale
 Art. 37
 1) Il Tribunale arbitrale (dappresso: Tribunale) è costituito il più presto possibile,
 dopo la registrazione d’una domanda conformemente all’articolo 36.
-2) a.
+2)
 
-Il Tribunale è composto di un arbitro unico o d’un numero dispari di essi,
-designati conformemente all’accordo delle Parti.
-
+a.
 b.
 
-Se le Parti non s’accordano sul numero degli arbitri e sul modo di designarli,
-il Tribunale sarà composto di tre arbitri; ciascuna Parte ne nomina uno, e il
-terzo, che presiede il Tribunale, è designato d’intesa fra le Parti.
+Il Tribunale è composto di un arbitro unico o d’un numero dispari di
+essi, designati conformemente all’accordo delle Parti.
+Se le Parti non s’accordano sul numero degli arbitri e sul modo di designarli, il Tribunale sarà composto di tre arbitri; ciascuna Parte ne nomina uno, e il terzo, che presiede il Tribunale, è designato d’intesa fra le
+Parti.
 
 Art. 38
 Se il Tribunale non è stato costituito entro i 90 giorni successivi alla notificazione
@@ -479,7 +476,7 @@ dello Stato contraente il cui cittadino è Parte della controversia.
 
 0.975.2
 
-Cooperazione economica e tecnica
+Protezione degli investimenti
 
 Art. 39
 Gli arbitri, componenti della maggioranza, devono essere cittadini di Stati diversi da
@@ -520,7 +517,7 @@ b.
 recarsi in loco e procedere a tutte le indagini ch’esso ritenga necessarie.
 
 Composizione delle controversie relative agli investimenti fra Stati
-e cittadini d’altri Stati
+e cittadini d’altri Stati. Conv.
 
 0.975.2
 
@@ -557,7 +554,7 @@ Tribunale.
 
 0.975.2
 
-Cooperazione economica e tecnica
+Protezione degli investimenti
 
 4) Ogni membro del Tribunale può allegare alla sentenza sia il parere personale –
 rispondente o meno a quello della maggioranza – sia la menzione della propria
@@ -599,7 +596,7 @@ del presente capitolo.
 14
 
 Composizione delle controversie relative agli investimenti fra Stati
-e cittadini d’altri Stati
+e cittadini d’altri Stati. Conv.
 
 0.975.2
 
@@ -638,8 +635,7 @@ di tre membri scegliendoli nell’elenco degli arbitri. I membri del comitato no
 della controversia o dello Stato il cui cittadino è parte della controversia e tantomeno
 essere stati designati nell’elenco degli arbitri da uno degli Stati in questione o aver
 svolto le funzioni di conciliatore nell’affare in questione. Il Comitato ha la facoltà
-d’annullare la sentenza completamente o parzialmente per uno dei motivi menzionati
-nel capoverso 1).
+d’annullare la sentenza completamente o parzialmente per uno dei motivi menzionati nel capoverso 1).
 4) Le disposizioni degli articoli da 41 a 45, 48, 49, 53 e 54 come anche dei capitoli
 VI e VII s’applicano mutatis mutandis alla procedura davanti al Comitato.
 5) Il Comitato, qualora ritenga che circostanze lo esigano, può decidere di sospendere l’esecuzione della sentenza finché si sia pronunciato sulla domanda d’annullamento. Se la parte ricorrente chiede anche la sospensione dell’esecuzione,
@@ -652,7 +648,7 @@ più diligente, a un nuovo Tribunale costituito conformemente alla Sezione 2 del
 
 0.975.2
 
-Cooperazione economica e tecnica
+Protezione degli investimenti
 
 Sezione 6
 Del riconoscimento e dell’esecuzione della sentenza
@@ -692,7 +688,7 @@ o dimissione d’un conciliatore o d’un arbitro, è provveduto alla vacanza co
 16
 
 Composizione delle controversie relative agli investimenti fra Stati
-e cittadini d’altri Stati
+e cittadini d’altri Stati. Conv.
 
 0.975.2
 
@@ -728,7 +724,7 @@ Ciascuna Parte sopporta le altre proprie spese nate per bisogni della procedura.
 
 0.975.2
 
-Cooperazione economica e tecnica
+Protezione degli investimenti
 
 2) Nella procedura arbitrale il Tribunale stabilisce, salvo altro accordo fra le Parti,
 l’ammontare delle spese di esse nate per i bisogni della procedura, e decide le modalità di ripartizione e di pagamento di queste spese, degli onorari, delle spese dei
@@ -772,7 +768,7 @@ tutti i membri del Consiglio amministrativo.
 18
 
 Composizione delle controversie relative agli investimenti fra Stati
-e cittadini d’altri Stati
+e cittadini d’altri Stati. Conv.
 
 0.975.2
 
@@ -805,7 +801,7 @@ La presente Convenzione si applica a tutti i territori rappresentati sul piano i
 
 0.975.2
 
-Cooperazione economica e tecnica
+Protezione degli investimenti
 
 Art. 71
 Ciascun Stato contraente può disdire la presente Convenzione mediante notificazione indirizzata al depositario. La disdetta prende effetto dopo 6 mesi dal ricevimento della notificazione.
@@ -856,7 +852,7 @@ le disdette conformemente all’articolo 71.
 RS 0.120
 
 Composizione delle controversie relative agli investimenti fra Stati
-e cittadini d’altri Stati
+e cittadini d’altri Stati. Conv.
 
 0.975.2
 
@@ -877,9 +873,9 @@ Consigliere giuridico
 
 0.975.2
 
-Cooperazione economica e tecnica
+Protezione degli investimenti
 
-Campo d'applicazione il 18 maggio 20074
+Campo d’applicazione il 18 giugno 20144
 Stati partecipanti
 
 Ratifica
@@ -902,7 +898,6 @@ Barbados
 Belarus
 Belgio
 Benin
-Bolivia
 Bosnia e Erzegovina
 Botswana
 Brunei
@@ -911,6 +906,8 @@ Burkina Faso
 Burundi
 Cambogia
 Camerun
+Canada
+Capo Verde
 Ceca, Repubblica
 Ciad
 Cile
@@ -924,8 +921,6 @@ Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Sud)
 Costa Rica
-Côte d'Ivoire
-Croazia
 
 25 giugno
 1968
@@ -955,8 +950,6 @@ Croazia
 27 agosto
 1970
 6 settembre 1966
-23 giugno
-1995
 14 maggio
 1997
 15 gennaio
@@ -971,6 +964,8 @@ Croazia
 20 dicembre 2004
 3 gennaio
 1967
+1° novembre 2013
+27 dicembre 2010
 23 marzo
 1993
 29 agosto
@@ -993,9 +988,6 @@ Croazia
 1967
 27 aprile
 1993
-16 febbraio
-1966
-22 settembre 1998
 
 25 luglio
 14 novembre
@@ -1013,7 +1005,6 @@ Croazia
 9 agosto
 26 settembre
 14 ottobre
-23 luglio
 13 giugno
 14 febbraio
 16 ottobre
@@ -1022,6 +1013,8 @@ Croazia
 5 dicembre
 19 gennaio
 2 febbraio
+1° dicembre
+26 gennaio
 22 aprile
 14 ottobre
 24 ottobre
@@ -1035,15 +1028,10 @@ Croazia
 29 maggio
 23 marzo
 27 maggio
-14 ottobre
-22 ottobre
 
 4
 
 22
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 1968
 1991
@@ -1061,7 +1049,6 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 1992
 1970
 1966
-1995
 1997
 1970
 2002
@@ -1070,6 +1057,8 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 1969
 2005
 1967
+2013
+2011
 1993
 1966
 1991
@@ -1083,21 +1072,25 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 1970
 1967
 1993
-1966
-1998
+
+RU 1972 1869, 1974 1411, 1976 503, 1977 10, 1978 310, 1980 1478, 1982 1996, 1986
+2059, 1987 1867, 1991 803, 1992 997, 2003 3365, 2006 2795, 2008 43 e 2014 2167.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 0.975.2
 
 Composizione delle controversie relative agli investimenti fra Stati
-e cittadini d’altri Stati
+e cittadini d’altri Stati. Conv.
 
 Stati partecipanti
 
 Ratifica
 
+Côte d'Ivoire
+Croazia
 Danimarca
 Isole Faeröer
-Ecuador
 Egitto
 El Salvador
 Emirati Arabi Uniti
@@ -1119,6 +1112,7 @@ Grenada
 Guatemala
 Guinea
 Guyana
+Haiti
 Honduras
 Indonesia
 Irlanda
@@ -1127,6 +1121,7 @@ Israele
 Italia
 Kazakstan
 Kenya
+Kosovo
 Kuwait
 Lesotho
 Lettonia
@@ -1137,13 +1132,11 @@ Lussemburgo
 Macedonia
 Madagascar
 Malawi
-Malaysia
-Mali
-Malta
 
+16 febbraio
+22 settembre
 24 aprile
 30 ottobre
-15 gennaio
 3 maggio
 6 marzo
 23 dicembre
@@ -1165,6 +1158,7 @@ Malta
 21 gennaio
 4 novembre
 11 luglio
+27 ottobre
 14 febbraio
 28 settembre
 7 aprile
@@ -1173,6 +1167,7 @@ Malta
 29 marzo
 21 settembre
 3 gennaio
+29 giugno
 2 febbraio
 8 luglio
 8 agosto
@@ -1183,15 +1178,13 @@ Malta
 27 ottobre
 6 settembre
 23 agosto
-8 agosto
-3 gennaio
-3 novembre
 
 Entrata in vigore
 
+1966
+1998
 1968
 1968
-1986
 1972
 1984
 1981
@@ -1213,6 +1206,7 @@ Entrata in vigore
 2003
 1968
 1969
+2009
 1989
 1968
 1981
@@ -1221,6 +1215,7 @@ Entrata in vigore
 1971
 2000
 1967
+2009
 1979
 1969
 1997
@@ -1231,13 +1226,11 @@ Entrata in vigore
 1998
 1966
 1966
-1966
-1978
-2003
 
+14 ottobre
+22 ottobre
 24 maggio
 30 ottobre
-14 febbraio
 2 giugno
 5 aprile
 22 gennaio
@@ -1259,6 +1252,7 @@ Entrata in vigore
 20 febbraio
 4 dicembre
 10 agosto
+26 novembre
 16 marzo
 28 ottobre
 7 maggio
@@ -1267,6 +1261,7 @@ Entrata in vigore
 28 aprile
 21 ottobre
 2 febbraio
+29 luglio
 4 marzo
 7 agosto
 7 settembre
@@ -1277,13 +1272,11 @@ Entrata in vigore
 26 novembre
 14 ottobre
 14 ottobre
-14 ottobre
-2 febbraio
-3 dicembre
 
+1966
+1998
 1968
 1968
-1986
 1972
 1984
 1982
@@ -1305,6 +1298,7 @@ Entrata in vigore
 2003
 1968
 1969
+2009
 1989
 1968
 1981
@@ -1313,6 +1307,7 @@ Entrata in vigore
 1971
 2000
 1967
+2009
 1979
 1969
 1997
@@ -1323,41 +1318,47 @@ Entrata in vigore
 1998
 1966
 1966
-1966
-1978
-2003
 23
 
 0.975.2
 
-Cooperazione economica e tecnica
+Protezione degli investimenti
 
 Stati partecipanti
 
 Ratifica
 
+Malaysia
+Mali
+Malta
 Marocco
 Mauritania
 Maurizio
 Micronesia
+Moldova
 Mongolia
+Montenegro
 Mozambico
 Nepal
 Nicaragua
 Niger
 Nigeria
 Norvegia
-Nuova Zelanda*
+Nuova Zelandaa
 Oman
 Paesi Bassi
-Antille olandesi
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Pakistan
 Panama
 Papua Nuova Guinea
 Paraguay
 Perù
 Portogallo
+Qatar
 Regno Unito*
 Guernesey
 Isola di Man
@@ -1370,23 +1371,19 @@ Saint Lucia
 Saint Vincent e Grenadine
 Salomone, Isole
 Samoa
+São Tomé e Príncipe
 Seicelle
-Senegal
-Serbia
-Sierra Leone
-Singapore
-Siria
-Slovacchia
-Slovenia
-Somalia
-Spagna
-Sri Lanka
 
+8 agosto
+3 gennaio
+3 novembre
 11 maggio
 11 gennaio
 2 giugno
 24 giugno
+5 maggio
 14 giugno
+10 aprile
 7 giugno
 7 gennaio
 20 marzo
@@ -1397,12 +1394,18 @@ Sri Lanka
 24 luglio
 14 settembre
 14 settembre
+14 settembre
 
+1966
+1978
+2003
 1967
 1966
 1969
 1993
+2011
 1991
+2013
 1995
 1969
 1995
@@ -1413,21 +1416,50 @@ Sri Lanka
 1995
 1966
 1966
+1966
 
+14 ottobre
+2 febbraio
+3 dicembre
+10 giugno
+14 ottobre
+2 luglio
+24 luglio
+4 giugno
+14 luglio
+10 maggio
+7 luglio
+6 febbraio
+19 aprile
+14 dicembre
+14 ottobre
+15 settembre
+2 maggio
+23 agosto
+14 ottobre
+14 ottobre
+14 ottobre
+
+14 settembre
+14 settembre
 15 settembre
 8 aprile
 20 ottobre
 7 gennaio
 9 agosto
 2 luglio
+21 dicembre
 19 dicembre
 
+1966
+1966
 1966
 1996
 1978
 1983
 1993
 1984
+2010
 1966
 
 23 febbraio
@@ -1438,17 +1470,8 @@ Sri Lanka
 16 dicembre
 8 settembre
 25 aprile
+20 maggio
 20 marzo
-21 aprile
-9 maggio
-2 agosto
-14 ottobre
-25 gennaio
-27 maggio
-7 marzo
-29 febbraio
-18 agosto
-12 ottobre
 
 1966
 1975
@@ -1458,51 +1481,13 @@ Sri Lanka
 2002
 1981
 1978
+2013
 1978
-1967
-2007
-1966
-1968
-2006
-1994
-1994
-1968
-1994
-1967
 
-24
-
-Entrata in vigore
-
-10 giugno
-1967
-14 ottobre
-1966
-2 luglio
-1969
-24 luglio
-1993
-14 luglio
-1991
-7 luglio
-1995
-6 febbraio
-1969
-19 aprile
-1995
-14 dicembre 1966
-14 ottobre
-1966
-15 settembre 1967
-2 maggio
-1980
-23 agosto
-1995
 14 ottobre
 1966
 14 ottobre
 1966
-1° gennaio 1986
 15 ottobre
 1966
 8 maggio
@@ -1513,6 +1498,8 @@ Entrata in vigore
 8 settembre 1993
 1° agosto
 1984
+20 gennaio
+2011
 18 gennaio
 1967
 10 dicembre 1968
@@ -1533,37 +1520,59 @@ Entrata in vigore
 1981
 25 maggio
 1978
+19 giugno
+2013
 19 aprile
 1978
-21 maggio
-1967
-9 maggio
-2007
-14 ottobre
+
+24
+
+Entrata in vigore
+
 1966
-13 novembre 1968
-24 febbraio
-2006
-26 giugno
-1994
-6 aprile
-1994
-30 marzo
-1968
-17 settembre 1994
-11 novembre 1967
+1978
+2003
+1967
+1966
+1969
+1993
+2011
+1991
+2013
+1995
+1969
+1995
+1966
+1966
+1967
+1980
+1995
+1966
+1966
+1966
 
 0.975.2
 
 Composizione delle controversie relative agli investimenti fra Stati
-e cittadini d’altri Stati
+e cittadini d’altri Stati. Conv.
 
 Stati partecipanti
 
 Ratifica
 
+Senegal
+Serbia
+Sierra Leone
+Singapore
+Siria
+Slovacchia
+Slovenia
+Somalia
+Spagna
+Sri Lanka
 Stati Uniti
 Sudan
+Sudan del Sud
 Svezia
 Svizzera
 Swaziland
@@ -1580,13 +1589,23 @@ Uganda
 Ungheria
 Uruguay
 Uzbekistan
-Venezuela
 Yemen
 Zambia
 Zimbabwe
 
+21 aprile
+9 maggio
+2 agosto
+14 ottobre
+25 gennaio
+27 maggio
+7 marzo
+29 febbraio
+18 agosto
+12 ottobre
 10 giugno
 9 aprile
+18 aprile
 29 dicembre
 15 maggio
 14 giugno
@@ -1603,17 +1622,28 @@ Zimbabwe
 4 febbraio
 9 agosto
 26 luglio
-2 maggio
 21 ottobre
 17 giugno
 20 maggio
 
 *
+a
 
 Entrata in vigore
 
+1967
+2007
+1966
+1968
+2006
+1994
+1994
+1968
+1994
+1967
 1966
 1973
+2012
 1966
 1968
 1971
@@ -1630,13 +1660,23 @@ Entrata in vigore
 1987
 2000
 1995
-1995
 2004
 1970
 1994
 
+21 maggio
+8 giugno
+14 ottobre
+13 novembre
+24 febbraio
+26 giugno
+6 aprile
+30 marzo
+17 settembre
+11 novembre
 14 ottobre
 9 maggio
+18 maggio
 28 gennaio
 14 giugno
 14 luglio
@@ -1653,13 +1693,23 @@ Entrata in vigore
 6 marzo
 8 settembre
 25 agosto
-1° giugno
 20 novembre
 17 luglio
 19 giugno
 
+1967
+2007
+1966
+1968
+2006
+1994
+1994
+1968
+1994
+1967
 1966
 1973
+2012
 1967
 1968
 1971
@@ -1676,18 +1726,23 @@ Entrata in vigore
 1987
 2000
 1995
-1995
 2004
 1970
 1994
 
 Riserve e dichiarazioni, vedi qui appresso.
+La Conv. non vale per le Isole Cook, Niue e Tokélau.
 
 Riserve e dichiarazione
 Cina
 Conformemente all’articolo 25 par. 4 della convenzione, il Governo della Repubblica popolare di Cina dichiara che non sottoporrà i contenziosi relativi all’espropriazione o alla nazionalizzazione alla competenza del Centro.
-Nuova Zelanda
-La convenzione non s’applica alle Isole Cook, al Niué e Tokelau.
+
+25
+
+0.975.2
+
+Protezione degli investimenti
+
 Regno Unito
 Giusta l’articolo 70 della convenzione, il Regno Unito ha escluso, al momento della
 ratificazione e sino a contraria notificazione scritta, i Territori seguenti, dei quali
@@ -1695,12 +1750,6 @@ risponde quanto alle relazioni internazionali: Isole Anglonormanne, Isola di Man
 Rodesia de Sud, Brunei, Aden, Protettorato d’Arabia del Sud, Kamaran, Isole Kuria
 Muria, Perim. Il Regno Unito ha cessato d’essere responsabile per Kamaran e il
 Protettorato d’Arabia del Sud, il 28 novembre 1967, e per Aden, Kuria Muria e
-25
-
-0.975.2
-
-Cooperazione economica e tecnica
-
 Perim, il 30 novembre 1967. Con notificazione ricevuta il 10 novembre 1968, il
 Regno Unito ha tolto dall’elenco dei territori esclusi il Baliaggio di Guernesey che fa
 parte delle Isole Anglonormanne.
