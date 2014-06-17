@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.08"
 title: "Règlement relatif aux établissements ouverts ou fermés d’exécution des peines et des sanctions disciplinaires"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/172366/fr"
+version: "2014-06-18"
+source: "https://www.lexfind.ch/tolv/172367/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31138"
 format: "pdf"
 ---
@@ -36,30 +36,30 @@ arrête :
 Titre I Dispositions générales
 Art. 1 Champ d'application
 Le présent règlement définit l'affectation, les formes d'exécution, les règles et les régimes applicables dans les établissements suivants (ci-après : établissements) :
-a) Riant-Parc;
+a) (6);
 b) Villars;
 c) Le Vallon;
 d) Montfleury;
 e) Favra;
 f) la Brenaz.
-Art. 2 Riant-Parc et Villars
-1 Les établissements ouverts de Riant-Parc et Villars peuvent disposer d'une section fermée ainsi que de sections distinctes ou de secteurs aménagés, propres à garantir la mixité
-hommes-femmes, pour y accueillir :
+Art. 2 Villars(6)
+1 L'établissement ouvert de Villars peut disposer d'une section fermée ainsi que de sections distinctes ou de secteurs aménagés, propres à garantir la mixité hommes-femmes, pour y
+accueillir :(6)
 Affectation
 
 a) les personnes condamnées à une ou plusieurs peines privatives de liberté dont la durée totale est inférieure à 1 année ou qui doivent subir un solde de peine de moins de 6
 mois après imputation de la détention subie avant jugement, s'il n'y a pas lieu de craindre qu'elles ne s'enfuient ou ne commettent de nouvelles infractions;
 b) les personnes condamnées qui ont accompli, en règle générale, au moins la moitié de leur peine, s'il n'y a pas lieu de craindre qu'elles ne s'enfuient ou ne commettent de
 nouvelles infractions, pour une durée maximale, en principe, de 12 mois, comprenant les périodes de travail externe ainsi que de travail et logement externes.
-2 Les établissements de Riant-Parc et Villars peuvent également recevoir, sous réserve des priorités définies à l'alinéa 1 :
+2 L'établissement de Villars peut également recevoir, sous réserve des priorités définies à l'alinéa 1 : (6)
 a) les personnes condamnées à des peines privatives de liberté de 3 ans au maximum;
 b) les personnes condamnées qui doivent subir un solde de peine, après imputation de la détention subie avant jugement, de moins de 3 ans;
 c) les personnes détenues au bénéfice d'une décision d'exécution anticipée et passibles d'une peine privative de liberté de moins de 3 ans;
 d) les personnes détenues avant jugement et passibles d'une peine privative de liberté de moins de 3 ans, avec l'accord des autorités judiciaires.
-3 En règle générale, la durée du séjour aux établissements de Riant-Parc et Villars ne dépasse pas une année.
+3 En règle générale, la durée du séjour à l'établissement de Villars ne dépasse pas une année. (6)
 Formes d'exécution
 
-4 Les établissements peuvent pratiquer :
+4 L’établissement de Villars peut pratiquer :(6)
 a) l'exécution ordinaire, la semi-détention, les journées séparées, le travail externe ainsi que le travail et le logement externes;
 b) les arrêts en tant que sanction disciplinaire en ce qui concerne les personnes détenues des établissements et les personnes soumises au droit pénal militaire, si l'exécution a
 lieu en dehors du service.
@@ -110,8 +110,8 @@ Art. 6 Organisation et rattachement
 Art. 7 Buts des établissements
 1 Les établissements ont notamment pour but d'améliorer le comportement de la personne détenue et de lui permettre d'établir au point de vue social et professionnel des liens
 indispensables à sa réinsertion, afin de prévenir la récidive.
-2 Les établissements qui pratiquent la semi-détention ont pour but de maintenir, dans la mesure du possible, les relations sociales et professionnelles de la personne détenue et de lui
 
+2 Les établissements qui pratiquent la semi-détention ont pour but de maintenir, dans la mesure du possible, les relations sociales et professionnelles de la personne détenue et de lui
 assurer un accompagnement adéquat.
 Art. 8 Plan d'exécution de la sanction pénale ou à titre anticipé
 Les établissements élaborent un plan d'exécution de la sanction pénale en fonction de la forme d'exécution décidée et de la durée de la peine.
@@ -173,8 +173,8 @@ Chapitre III Hygiène corporelle et nourriture
 Art. 20 Hygiène
 Les personnes détenues observent une hygiène corporelle appropriée. L'établissement y pourvoit de manière adéquate.
 Art. 21 Promenade et exercices physiques
-1 Les personnes détenues dans les établissements de Riant-Parc, Villars, Favra et la Brenaz qui exécutent leur peine sous la forme de l'exécution ordinaire bénéficient d’au moins une
-heure de promenade par jour dans les cours réservées à cet usage.
+1 Les personnes détenues dans les établissements de Villars, Favra et la Brenaz qui exécutent leur peine sous la forme de l'exécution ordinaire bénéficient d'au moins une heure de
+promenade par jour dans les cours réservées à cet usage.(6)
 2 Dans les limites déterminées, elles peuvent se livrer à des exercices physiques.
 Art. 22 Repas
 1 Les repas sont servis aux heures fixées par le directeur de l'établissement.
@@ -185,9 +185,9 @@ Art. 23 Régime alimentaire
 
 Chapitre IV Service médical
 Art. 24 Service médical
+
 1 Sur demande, la personne détenue est autorisée à consulter un médecin. Le directeur de l'établissement peut contraindre une personne détenue à se soumettre à un contrôle médical,
 dans l'intérêt de celle-ci, des autres personnes détenues et du personnel.
-
 2 Les établissements bénéficient des services d'une unité mobile de médecine pénitentiaire ou d'un service médical sur site.
 3 En cas d'urgence ou de nécessité, la personne détenue peut être transférée dans un établissement hospitalier. Elle bénéficie alors du régime ordinaire des patients ou est placée, par
 nécessité, au quartier cellulaire de l'Hôpital cantonal. Est réservé l'article 92 du code pénal suisse.
@@ -214,8 +214,8 @@ Chapitre VI Contacts avec l'extérieur
 Art. 29 Autorisations de sortie
 Les autorisations de sortie sont octroyées conformément aux normes concordataires.
 Art. 30 Visites
-1 Les personnes détenues ont le droit de recevoir deux visiteurs dans les locaux communs, en principe deux fois par semaine aux établissements de Riant-Parc, Villars, Le Vallon et
-Montfleury et une fois par semaine aux établissements de Favra et de la Brenaz. Les visites en chambre ou en cellule sont interdites.
+1 Les personnes détenues ont le droit de recevoir deux visiteurs dans les locaux communs, en principe deux fois par semaine aux établissements de Villars, Le Vallon et Montfleury et
+une fois par semaine aux établissements de Favra et de la Brenaz. Les visites en chambre ou en cellule sont interdites.(6)
 2 Les visiteurs doivent être agréés auparavant par le directeur de l'établissement.
 3 La durée de la visite est, en principe, d'une heure.
 4 Pour le surplus, les modalités des visites sont fixées par le directeur de l'établissement.
@@ -265,7 +265,6 @@ Art. 41 Activités diverses – plan d'exécution de la sanction pénale
 tout temps, d'un contrôle par le directeur de l'établissement ou le personnel.
 
 Chapitre X Discipline et sanctions
-
 Art. 42(4) Devoir général
 Les personnes détenues ont l'obligation de respecter les dispositions du présent règlement, les instructions du directeur général de l'office cantonal de la détention, ainsi que les ordres
 du directeur de l'établissement et du personnel.
@@ -346,9 +345,9 @@ a) le règlement relatif aux établissements d'exécution de peines de courte du
 b) le règlement de la maison d'arrêt de Favra, du 15 octobre 1986.
 Art. 55 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
+
 Art. 56 Dispositions transitoires
 Les dispositions du code pénal suisse modifiées les 13 décembre 2002 et 24 mars 2006 relatives au régime d'exécution des peines et aux droits et obligations du détenu s'appliquent
-
 aussi aux personnes condamnées en vertu de l'ancien droit.
 
 RSG
@@ -381,8 +380,10 @@ Entrée en vigueur
 01.01.2013
 
 15.05.2014
+25.06.2014
 
 15.05.2014
+18.06.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (26/1)
@@ -392,3 +393,5 @@ a. : 9°cons.
 4. n.t. : 6/3, 9/3, 13/1, 14, 15/1, 17/2, 41/1, 42, 46/3, 46/4, 46/5, 47/2, 48, 49/1, 53;
 a. : 46/6 (d. : 46/7-9 >> 46/6-8)
 5. n.t. : rectification selon 7C/1, B 2 05 (26/1)
+6. n.t. : 2 (note), 2/1 phr. 1, 2/2 phr. 1, 2/3, 2/4 phr. 1, 21/1, 30/1;
+a. : 1/a
