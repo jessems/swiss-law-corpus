@@ -4,8 +4,8 @@ sr: "0.975.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/982_1022_938"
 title: "Convention du 18 mars 1965 pour le Règlement des Différends relatifs aux Investissements entre États et Ressortissants d'autres États"
 lang: "fr"
-version: "2007-05-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/982_1022_938/20070518/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1968-982_1022_938-20070518-fr-pdf-a.pdf"
+version: "2014-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/982_1022_938/20140618/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1968-982_1022_938-20140618-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,38 +14,38 @@ Texte original
 0.975.2
 
 Convention
-pour le Règlement des Différends relatifs
-aux Investissements
-entre Etats et Ressortissants d’autres Etats
+pour le Règlement des différends relatifs
+aux investissements
+entre Etats et ressortissants d’autres Etats
 Conclue à Washington le 18 mars 1965
 Signée par la Suisse le 22 septembre 1967
 Approuvée par l’Assemblée fédérale le 12 mars 19681
 Instrument de ratification déposé par la Suisse le 15 mai 1968
 Entrée en vigueur pour la Suisse le 14 juin 1968
 
-(Etat le 18 mai 2007)
+(Etat le 18 juin 2014)
 
 Préambule
 Les Etats contractants
-Considérant la nécessité de la coopération internationale pour le développement
+considérant la nécessité de la coopération internationale pour le développement
 économique, et le rôle joué dans ce domaine par les investissements privés internationaux;
-Ayant présent à l’esprit que des différends peuvent surgir à toute époque au sujet de
+ayant présent à l’esprit que des différends peuvent surgir à toute époque au sujet de
 tels investissements entre Etats contractants et ressortissants d’autres Etats contractants;
-Reconnaissant que si ces différends doivent normalement faire l’objet de recours aux
+reconnaissant que si ces différends doivent normalement faire l’objet de recours aux
 instances internes, des modes de règlement internationaux de ces différends peuvent
 être appropriés dans certains cas;
-Attachant une importance particulière à la création de mécanismes pour la conciliation et l’arbitrage internationaux auxquels les Etats contractants et les ressortissants
+attachant une importance particulière à la création de mécanismes pour la conciliation et l’arbitrage internationaux auxquels les Etats contractants et les ressortissants
 d’autres Etats contractants puissent, s’ils le désirent, soumettre leurs différends;
-Désirant établir ces mécanismes sous les auspices de la Banque Internationale pour
-la Reconstruction et le Développement;
-Reconnaissant que le consentement mutuel des parties de soumettre ces différends à
+désirant établir ces mécanismes sous les auspices de la Banque Internationale pour la
+Reconstruction et le Développement;
+reconnaissant que le consentement mutuel des parties de soumettre ces différends à
 la conciliation ou à l’arbitrage, en ayant recours auxdits mécanismes, constitue un
 accord ayant force obligatoire qui exige en particulier que toute recommandation des
 conciliateurs soit dûment prise en considération et que toute sentence arbitrale soit
 exécutée; et
-Déclarant qu’aucun Etat contractant, par le seul fait de sa ratification, de son acceptation ou de son approbation de la présente Convention et sans son consentement, ne
+déclarant qu’aucun Etat contractant, par le seul fait de sa ratification, de son acceptation ou de son approbation de la présente Convention et sans son consentement, ne
 sera réputé avoir assumé aucune obligation de recourir à la conciliation ou à l’arbitrage, en aucun cas particulier,
-Sont convenus de ce qui suit:
+sont convenus de ce qui suit:
 
 RO 1968 1022; FF 1967 II 1460
 1
@@ -92,8 +92,8 @@ Le Président de la Banque est de plein droit Président du Conseil Administrati
 Banque fait fonction de Président du Conseil Administratif.
 2
 
-Règlement des Différends relatifs aux Investissements entre Etats et
-Ressortissants d'autres Etats
+Règlement des différends relatifs aux investissements entre Etats et
+ressortissants d’autres Etats. Conv.
 
 0.975.2
 
@@ -187,8 +187,8 @@ Art. 13
 
 4
 
-Règlement des Différends relatifs aux Investissements entre Etats et
-Ressortissants d'autres Etats
+Règlement des différends relatifs aux investissements entre Etats et
+ressortissants d’autres Etats. Conv.
 
 0.975.2
 
@@ -275,8 +275,8 @@ déplacements et à leur séjour dans le pays où se déroule la procédure.
 
 6
 
-Règlement des Différends relatifs aux Investissements entre Etats et
-Ressortissants d'autres Etats
+Règlement des différends relatifs aux investissements entre Etats et
+ressortissants d’autres Etats. Conv.
 
 0.975.2
 
@@ -361,8 +361,8 @@ une procédure de conciliation doit adresser par écrit une requête à cet effe
 procédure relatif à l’introduction des instances de conciliation et d’arbitrage.
 8
 
-Règlement des Différends relatifs aux Investissements entre Etats et
-Ressortissants d'autres Etats
+Règlement des différends relatifs aux investissements entre Etats et
+ressortissants d’autres Etats. Conv.
 
 0.975.2
 
@@ -380,9 +380,7 @@ de conciliateurs nommés conformément à l’accord des parties
 
 b.
 
-A défaut d’accord entre les parties sur le nombre de conciliateurs et leur
-mode de nomination, la Commission comprend trois conciliateurs; chaque
-partie nomme un conciliateur et le troisième, qui est le président de la Commission, est nommé par accord des parties.
+A défaut d’accord entre les parties sur le nombre de conciliateurs et leur mode de nomination, la Commission comprend trois conciliateurs; chaque partie nomme un conciliateur et le troisième, qui est le président de la Commission, est nommé par accord des parties.
 
 Art. 30
 Si la Commission n’a pas été constituée dans les 90 jours suivant la notification de
@@ -439,8 +437,8 @@ recommandations de la Commission.
 
 10
 
-Règlement des Différends relatifs aux Investissements entre Etats et
-Ressortissants d'autres Etats
+Règlement des différends relatifs aux investissements entre Etats et
+ressortissants d’autres Etats. Conv.
 
 0.975.2
 
@@ -525,8 +523,8 @@ a.
 Demander aux parties de produire tous documents ou autres moyens de
 preuve, et
 
-Règlement des Différends relatifs aux Investissements entre Etats et
-Ressortissants d'autres Etats
+Règlement des différends relatifs aux investissements entre Etats et
+ressortissants d’autres Etats. Conv.
 
 b.
 
@@ -576,9 +574,10 @@ Art. 49
 de la sentence. La sentence est réputée avoir été rendue le jour de l’envoi desdites
 copies.
 (2) Sur requête d’une des parties, à présenter dans les 45 jours de la sentence, le
-Tribunal peut, après notification à l’autre partie, statuer sur toute question sur laquelle il aurait omis de se prononcer dans la sentence et corriger toute erreur matérielle contenue dans la sentence. Sa décision fait partie intégrante de la sentence et
-est notifiée aux parties dans les mêmes formes que celle-ci. Les délais prévus à
-l’art. 51, al. (2) et à l’art. 52, al. (2) courent à partir de la date de la décision correspondante.
+Tribunal peut, après notification à l’autre partie, statuer sur toute question sur laquelle il aurait omis de se prononcer dans la sentence et corriger toute erreur matérielle
+contenue dans la sentence. Sa décision fait partie intégrante de la sentence et est
+notifiée aux parties dans les mêmes formes que celle-ci. Les délais prévus à l’art. 51,
+al. (2) et à l’art. 52, al. (2) courent à partir de la date de la décision correspondante.
 
 Section 5
 De l’Interprétation, de la Révision et de l’Annulation de la Sentence
@@ -601,8 +600,8 @@ nouveau et, en tout cas, dans les trois ans suivant la date de la sentence.
 
 14
 
-Règlement des Différends relatifs aux Investissements entre Etats et
-Ressortissants d'autres Etats
+Règlement des différends relatifs aux investissements entre Etats et
+ressortissants d’autres Etats. Conv.
 
 0.975.2
 
@@ -698,8 +697,8 @@ d’incapacité ou de démission d’un conciliateur ou d’un arbitre, il est p
 vacance selon les dispositions du Chap. III, Section 2 ou du Chap. IV, Section 2.
 16
 
-Règlement des Différends relatifs aux Investissements entre Etats et
-Ressortissants d'autres Etats
+Règlement des différends relatifs aux investissements entre Etats et
+ressortissants d’autres Etats. Conv.
 
 0.975.2
 
@@ -774,8 +773,8 @@ porté devant la Cour Internationale de Justice à la demande de toute partie au
 
 18
 
-Règlement des Différends relatifs aux Investissements entre Etats et
-Ressortissants d'autres Etats
+Règlement des différends relatifs aux investissements entre Etats et
+ressortissants d’autres Etats. Conv.
 
 0.975.2
 
@@ -851,8 +850,8 @@ RS 120
 
 0.975.2
 
-Règlement des Différends relatifs aux Investissements entre Etats et
-Ressortissants d'autres Etats
+Règlement des différends relatifs aux investissements entre Etats et
+ressortissants d’autres Etats. Conv.
 
 Art. 75
 Le dépositaire donnera notification à tous les Etats signataires des informations concernant:
@@ -903,7 +902,7 @@ Conseiller juridique
 
 Protection des investissements
 
-Champ d’application le 18 mai 20073
+Champ d’application le 18 juin 20143
 Etats parties
 
 Ratification
@@ -927,7 +926,6 @@ Barbade
 Bélarus
 Belgique
 Bénin
-Bolivie
 Bosnie et Herzégovine
 Botswana
 Brunéi
@@ -936,6 +934,8 @@ Burkina Faso
 Burundi
 Cambodge
 Cameroun
+Canada
+Cap-Vert
 Chili
 Chine*
 Hong Kong
@@ -948,7 +948,6 @@ Congo (Kinshasa)
 Corée (Sud)
 Costa Rica
 Côte d’Ivoire
-Croatie
 
 25 juin
 1968
@@ -980,8 +979,6 @@ Croatie
 27 août
 1970
 6 septembre 1966
-23 juin
-1995
 14 mai
 1997
 15 janvier
@@ -996,6 +993,8 @@ Croatie
 20 décembre 2004
 3 janvier
 1967
+1er novembre 2013
+27 décembre 2010
 24 septembre 1991
 7 janvier
 1993
@@ -1016,7 +1015,6 @@ Croatie
 1993
 16 février
 1966
-22 septembre 1998
 
 25 juillet
 1968
@@ -1047,8 +1045,6 @@ Croatie
 26 septembre 1970
 14 octobre
 1966
-23 juillet
-1995
 13 juin
 1997
 14 février
@@ -1064,6 +1060,9 @@ Croatie
 2005
 2 février
 1967
+1er décembre 2013
+26 janvier
+2011
 24 octobre
 1991
 6 février
@@ -1085,31 +1084,31 @@ Croatie
 1993
 14 octobre
 1966
-22 octobre
-1998
 
 3
 
 22
 
+RO 1972 1694, 1974 1411, 1976 503, 1977 10, 1978 310, 1980 1478, 1982 1996,
+1986 2059, 1987 1867, 1991 803, 1992 997, 2003 3365, 2006 2795, 2008 43, 2014 2167.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(www.dfae.admin.ch/traites).
 
 0.975.2
 
-Règlement des Différends relatifs aux Investissements entre Etats et
-Ressortissants d'autres Etats
+Règlement des différends relatifs aux investissements entre Etats et
+ressortissants d’autres Etats. Conv.
 
 Etats parties
 
 Ratification
 
+Croatie
 Danemark
 Iles Féroé
 Egypte
 El Salvador
 Emirats arabes unis
-Equateur
 Espagne
 Estonie
 Etats-Unis
@@ -1125,6 +1124,7 @@ Grenade
 Guatemala
 Guinée
 Guyana
+Haïti
 Honduras
 Hongrie
 Indonésie
@@ -1137,6 +1137,7 @@ Japon
 Jordanie
 Kazakhstan
 Kenya
+Kosovo
 Koweït
 Lesotho
 Lettonie
@@ -1147,15 +1148,13 @@ Luxembourg
 Macédoine
 Madagascar
 Malaisie
-Malawi
-Mali
 
+22 septembre
 24 avril
 30 octobre
 3 mai
 6 mars
 23 décembre
-15 janvier
 18 août
 23 juin
 10 juin
@@ -1171,6 +1170,7 @@ Mali
 21 janvier
 4 novembre
 11 juillet
+27 octobre
 14 février
 4 février
 28 septembre
@@ -1183,6 +1183,7 @@ Mali
 30 octobre
 21 septembre
 3 janvier
+29 juin
 2 février
 8 juillet
 8 août
@@ -1193,17 +1194,15 @@ Mali
 27 octobre
 6 septembre
 8 août
-23 août
-3 janvier
 
 Entrée en vigueur
 
+1998
 1968
 1968
 1972
 1984
 1981
-1986
 1994
 1992
 1966
@@ -1219,6 +1218,7 @@ Entrée en vigueur
 2003
 1968
 1969
+2009
 1989
 1987
 1968
@@ -1231,6 +1231,7 @@ Entrée en vigueur
 1972
 2000
 1967
+2009
 1979
 1969
 1997
@@ -1241,15 +1242,13 @@ Entrée en vigueur
 1998
 1966
 1966
-1966
-1978
 
+22 octobre
 24 mai
 30 octobre
 2 juin
 5 avril
 22 janvier
-14 février
 17 septembre
 23 juillet
 14 octobre
@@ -1265,6 +1264,7 @@ Entrée en vigueur
 20 février
 4 décembre
 10 août
+26 novembre
 16 mars
 6 mars
 28 octobre
@@ -1277,6 +1277,7 @@ Entrée en vigueur
 29 novembre
 21 octobre
 2 février
+29 juillet
 4 mars
 7 août
 7 septembre
@@ -1287,15 +1288,13 @@ Entrée en vigueur
 26 novembre
 14 octobre
 14 octobre
-14 octobre
-2 février
 
+1998
 1968
 1968
 1972
 1984
 1982
-1986
 1994
 1992
 1966
@@ -1311,6 +1310,7 @@ Entrée en vigueur
 2003
 1968
 1969
+2009
 1989
 1987
 1968
@@ -1323,6 +1323,7 @@ Entrée en vigueur
 1972
 2000
 1967
+2009
 1979
 1969
 1997
@@ -1333,8 +1334,6 @@ Entrée en vigueur
 1998
 1966
 1966
-1966
-1978
 23
 
 0.975.2
@@ -1345,12 +1344,16 @@ Etats parties
 
 Ratification
 
+Malawi
+Mali
 Malte
 Maroc
 Maurice
 Mauritanie
 Micronésie
+Moldova
 Mongolie
+Monténégro
 Mozambique
 Népal
 Nicaragua
@@ -1366,11 +1369,15 @@ Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas*
-Antilles néerlandaises
 Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pérou
 Philippines
 Portugal
+Qatar
 République centrafricaine
 République tchèque
 Roumanie
@@ -1382,21 +1389,17 @@ Rwanda
 Sainte-Lucie
 Saint-Kitts-et-Nevis
 Saint-Vincent-et-les Grenadines
-Salomon, Iles
-Samoa
-Sénégal
-Serbie
-Seychelles
-Sierra Leone
-Singapour
-Slovaquie
 
+23 août
+3 janvier
 3 novembre
 11 mai
 2 juin
 11 janvier
 24 juin
+5 mai
 14 juin
+10 avril
 7 juin
 7 janvier
 20 mars
@@ -1413,21 +1416,18 @@ Slovaquie
 7 janvier
 14 septembre
 14 septembre
-24 décembre
-9 août
-17 novembre
-2 juillet
-23 février
-23 mars
-12 septembre
-19 décembre
+14 septembre
 
+1966
+1978
 2003
 1967
 1969
 1966
 1993
+2011
 1991
+2013
 1995
 1969
 1995
@@ -1444,10 +1444,53 @@ Slovaquie
 1983
 1966
 1966
-1985
+1966
+
+14 octobre
+2 février
+3 décembre
+10 juin
+2 juillet
+14 octobre
+24 juillet
+4 juin
+14 juillet
+10 mai
+7 juillet
+6 février
+19 avril
+14 décembre
+14 octobre
+15 septembre
+2 mai
+23 août
+14 octobre
+25 août
+15 octobre
+8 mai
+19 novembre
+6 février
+14 octobre
+14 octobre
+14 octobre
+
+14 septembre
+14 septembre
+9 août
+17 novembre
+2 juillet
+21 décembre
+23 février
+23 mars
+12 septembre
+19 décembre
+
+1966
+1966
 1993
 1978
 1984
+2010
 1966
 1993
 1975
@@ -1457,78 +1500,22 @@ Slovaquie
 4 juin
 4 août
 16 décembre
-8 septembre
-25 avril
-21 avril
-9 mai
-20 mars
-2 août
-14 octobre
-27 mai
 
 1979
 1984
 1995
 2002
-1981
-1978
-1967
-2007
-1978
-1966
-1968
-1994
 
-24
-
-Entrée en vigueur
-
-3 décembre 2003
-10 juin
-1967
-2 juillet
-1969
-14 octobre
-1966
-24 juillet
-1993
-14 juillet
-1991
-7 juillet
-1995
-6 février
-1969
-19 avril
-1995
-14 décembre 1966
-14 octobre
-1966
-15 septembre 1967
-2 mai
-1980
-23 août
-1995
-14 octobre
-1966
-25 août
-1995
-15 octobre
-1966
-8 mai
-1996
-19 novembre 1978
-6 février
-1983
 14 octobre
 1966
 14 octobre
 1966
-1986
-1er janvier
 8 septembre 1993
 17 décembre 1978
 1er août
 1984
+20 janvier
+2011
 14 octobre
 1966
 22 avril
@@ -1547,34 +1534,61 @@ Entrée en vigueur
 3 septembre 1995
 15 janvier
 2003
-8 octobre
-1981
-25 mai
-1978
-21 mai
-1967
-9 mai
-2007
-19 avril
-1978
-14 octobre
+
+24
+
+Entrée en vigueur
+
 1966
-13 novembre 1968
-26 juin
-1994
+1978
+2003
+1967
+1969
+1966
+1993
+2011
+1991
+2013
+1995
+1969
+1995
+1966
+1966
+1967
+1980
+1995
+1966
+1995
+1966
+1996
+1978
+1983
+1966
+1966
+1966
 
 0.975.2
 
-Règlement des Différends relatifs aux Investissements entre Etats et
-Ressortissants d'autres Etats
+Règlement des différends relatifs aux investissements entre Etats et
+ressortissants d’autres Etats. Conv.
 
 Etats parties
 
 Ratification
 
+Salomon, Iles
+Samoa
+Sao Tomé-et-Principe
+Sénégal
+Serbie
+Seychelles
+Sierra Leone
+Singapour
+Slovaquie
 Slovénie
 Somalie
 Soudan
+Soudan du Sud
 Sri Lanka
 Suède
 Suisse
@@ -1591,14 +1605,23 @@ Turkménistan
 Turquie
 Ukraine
 Uruguay
-Venezuela
 Yémen
 Zambie
 Zimbabwe
 
+8 septembre
+25 avril
+20 mai
+21 avril
+9 mai
+20 mars
+2 août
+14 octobre
+27 mai
 7 mars
 29 février
 9 avril
+18 avril
 12 octobre
 29 décembre
 15 mai
@@ -1615,18 +1638,28 @@ Zimbabwe
 3 mars
 7 juin
 9 août
-2 mai
 21 octobre
 17 juin
 20 mai
 
 *
+a
 
 Entrée en vigueur
 
+1981
+1978
+2013
+1967
+2007
+1978
+1966
+1968
+1994
 1994
 1968
 1973
+2012
 1967
 1966
 1968
@@ -1643,14 +1676,23 @@ Entrée en vigueur
 1989
 2000
 2000
-1995
 2004
 1970
 1994
 
+8 octobre
+25 mai
+19 juin
+21 mai
+8 juin
+19 avril
+14 octobre
+13 novembre
+26 juin
 6 avril
 30 mars
 9 mai
+18 mai
 11 novembre
 28 janvier
 14 juin
@@ -1667,14 +1709,23 @@ Entrée en vigueur
 2 avril
 7 juillet
 8 septembre
-1er juin
 20 novembre
 17 juillet
 19 juin
 
+1981
+1978
+2013
+1967
+2007
+1978
+1966
+1968
+1994
 1994
 1968
 1973
+2012
 1967
 1967
 1968
@@ -1691,29 +1742,23 @@ Entrée en vigueur
 1989
 2000
 2000
-1995
 2004
 1970
 1994
 
 Réserves et déclarations, voir ci-après.
-
-Réserves et déclarations
-Chine
-Conformément à l’art. 25, par. 4, de la convention, le Gouvernement de la République populaire de Chine déclare qu’il ne soumettra pas les différents concernant
-l’expropriation ou la nationalisation à la compétence du Centre.
-Nouvelle-Zélande
 La convention n’est pas applicable aux Iles Cook, à Nioué et Tokelau.
-Pays-Bas
-Par notification reçue le 24 mai 1976, les Pays-Bas ont limité l’application de la
-convention au Royaume en Europe et aux Antilles néerlandaises, le Surinam étant
-devenu indépendant le 25 novembre 1975.
 
 25
 
 0.975.2
 
 Protection des investissements
+
+Réserves et déclarations
+Chine
+Conformément à l’art. 25, par. 4, de la convention, le Gouvernement de la République populaire de Chine déclare qu’il ne soumettra pas les différents concernant
+l’expropriation ou la nationalisation à la compétence du Centre.
 
 Royaume-Uni
 Conformément à l’art. 70 de la convention, le Royaume-Uni a exclu, au moment où

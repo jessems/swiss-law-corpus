@@ -4,8 +4,8 @@ sr: "0.975.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/982_1022_938"
 title: "Übereinkommen vom 18. März 1965 zur Beilegung von Investitionsstreitigkeiten zwischen Staaten und Angehörigen anderer Staaten"
 lang: "de"
-version: "2007-05-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/982_1022_938/20070518/de/pdf-a/fedlex-data-admin-ch-eli-cc-1968-982_1022_938-20070518-de-pdf-a.pdf"
+version: "2014-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/982_1022_938/20140618/de/pdf-a/fedlex-data-admin-ch-eli-cc-1968-982_1022_938-20140618-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Genehmigt von der Bundesversammlung am 12. März 19682
 Schweizerische Ratifikationsurkunde hinterlegt am 15. Mai 1968
 In Kraft getreten für die Schweiz am 14. Juni 1968
 
-(Stand am 18. Mai 2007)
+(Stand am 18. Juni 2014)
 
 Präambel
 Die Vertragsstaaten,
@@ -54,7 +54,7 @@ AS 1968 981
 
 0.975.2
 
-Wirtschaftliche und technische Zusammenarbeit
+Investitionsschutz
 
 Kapitel I
 Das Internationale Zentrum zur Beilegung von Investitionsstreitigkeiten
@@ -89,7 +89,7 @@ handelt der amtierende Präsident als Vorsitzender des Verwaltungsrats.
 2
 
 Beilegung von Investitionsstreitigkeiten
-zwischen Staaten und Angehörigen anderer Staaten
+zwischen Staaten und Angehörigen anderer Staaten. Übereink.
 
 0.975.2
 
@@ -151,7 +151,7 @@ festgesetzten Frist daran teilgenommen hat.
 
 0.975.2
 
-Wirtschaftliche und technische Zusammenarbeit
+Investitionsschutz
 
 Art. 8
 Für die Wahrnehmung ihrer Aufgaben erhalten die Mitglieder und der Vorsitzende
@@ -185,7 +185,7 @@ beglaubigen.
 4
 
 Beilegung von Investitionsstreitigkeiten
-zwischen Staaten und Angehörigen anderer Staaten
+zwischen Staaten und Angehörigen anderer Staaten. Übereink.
 
 0.975.2
 
@@ -224,7 +224,7 @@ diesem Staat benannt.
 
 0.975.2
 
-Wirtschaftliche und technische Zusammenarbeit
+Investitionsschutz
 
 (3) Alle Benennungen werden dem Generalsekretär notifiziert und werden mit
 Eingang der Notifikation wirksam.
@@ -268,7 +268,7 @@ tätigen Personen sowie die Bediensteten des Sekretariats
 6
 
 Beilegung von Investitionsstreitigkeiten
-zwischen Staaten und Angehörigen anderer Staaten
+zwischen Staaten und Angehörigen anderer Staaten. Übereink.
 
 0.975.2
 
@@ -280,7 +280,8 @@ b.
 
 geniessen, falls sie nicht Angehörige des Staates sind, in dem sie ihre amtliche Tätigkeit ausüben, dieselben Befreiungen auf dem Gebiet der Einwanderung, der Ausländermeldepflicht, der Wehrpflicht und der Pflicht zu ähnlichen Leistungen sowie dieselben Erleichterungen im Devisen- und
 Reiseverkehr, wie sie von den Vertragsstaaten den in vergleichbarem Rang
-stehenden Vertretern und Bediensteten anderer Vertragsstaaten gewährt werden.
+stehenden Vertretern und Bediensteten anderer Vertragsstaaten gewährt
+werden.
 
 Art. 22
 Artikel 21 findet auf die Personen Anwendung, die als Parteien, Bevollmächtigte,
@@ -309,7 +310,7 @@ solche Honorare oder Aufwandsentschädigungen gezahlt werden.
 
 0.975.2
 
-Wirtschaftliche und technische Zusammenarbeit
+Investitionsschutz
 
 Kapitel II
 Die Zuständigkeit des Zentrums
@@ -352,7 +353,7 @@ jeden anderen Rechtsbehelf. Als Bedingung für seine Zustimmung zum Schiedsverfa
 8
 
 Beilegung von Investitionsstreitigkeiten
-zwischen Staaten und Angehörigen anderer Staaten
+zwischen Staaten und Angehörigen anderer Staaten. Übereink.
 
 0.975.2
 
@@ -394,7 +395,7 @@ ihrer Ernennung einigen, so besteht die Kommission aus drei Vermittlern,
 
 0.975.2
 
-Wirtschaftliche und technische Zusammenarbeit
+Investitionsschutz
 
 wobei jede Partei einen Vermittler ernennt und der dritte, der von Vorsitz in
 der Kommission führt, in gegenseitigen Einvernehmen von den Parteien ernannt wird.
@@ -431,7 +432,7 @@ Art. 34
 10
 
 Beilegung von Investitionsstreitigkeiten
-zwischen Staaten und Angehörigen anderer Staaten
+zwischen Staaten und Angehörigen anderer Staaten. Übereink.
 
 0.975.2
 
@@ -469,7 +470,7 @@ enthaltenen Angaben feststellt, dass die Streitigkeit offensichtlich nicht in di
 
 0.975.2
 
-Wirtschaftliche und technische Zusammenarbeit
+Investitionsschutz
 
 Abschnitt 2
 Bildung des Gerichts
@@ -509,7 +510,7 @@ geführt sind, müssen die in Artikel 14 Absatz 1 vorgesehenen Eigenschaften bes
 12
 
 Beilegung von Investitionsstreitigkeiten
-zwischen Staaten und Angehörigen anderer Staaten
+zwischen Staaten und Angehörigen anderer Staaten. Übereink.
 
 0.975.2
 
@@ -553,7 +554,7 @@ bedeutet das nicht, dass sie dem Vorbringen der anderen Partei zustimmt.
 
 0.975.2
 
-Wirtschaftliche und technische Zusammenarbeit
+Investitionsschutz
 
 (2) Wenn eine Partei in irgendeinem Stadium des Verfahrens nicht vor dem Gericht
 erscheint oder ihre Sache nicht vertritt, kann die andere Partei das Gericht ersuchen,
@@ -589,7 +590,7 @@ dieser Abschriften erlassen.
 14
 
 Beilegung von Investitionsstreitigkeiten
-zwischen Staaten und Angehörigen anderer Staaten
+zwischen Staaten und Angehörigen anderer Staaten. Übereink.
 
 0.975.2
 
@@ -629,7 +630,7 @@ Aufschub der Vollstreckung des Schiedsspruchs, so wird die Vollstreckung vorläu
 
 0.975.2
 
-Wirtschaftliche und technische Zusammenarbeit
+Investitionsschutz
 
 Art. 52
 (1) Jede Partei kann beim Generalsekretär schriftlich die Aufhebung eines Schiedsspruchs aus einem oder mehreren der folgenden Gründe beantragen:
@@ -683,7 +684,7 @@ auch keinen anderen Rechtsmitteln als denen, die in diesem Übereinkommen vorge-
 16
 
 Beilegung von Investitionsstreitigkeiten
-zwischen Staaten und Angehörigen anderer Staaten
+zwischen Staaten und Angehörigen anderer Staaten. Übereink.
 
 0.975.2
 
@@ -724,7 +725,7 @@ aus, auch wenn sein Name nicht mehr in dem Verzeichnis steht.
 
 0.975.2
 
-Wirtschaftliche und technische Zusammenarbeit
+Investitionsschutz
 
 (3) Tritt ein von einer Partei ernannter Vermittler oder Schiedsrichter ohne
 Zustimmung der Kommission, der er angehört, oder des Gerichts, dem er angehört,
@@ -759,7 +760,7 @@ Mitglieder im Voraus festsetzen.
 18
 
 Beilegung von Investitionsstreitigkeiten
-zwischen Staaten und Angehörigen anderer Staaten
+zwischen Staaten und Angehörigen anderer Staaten. Übereink.
 
 0.975.2
 
@@ -799,7 +800,7 @@ sofern sich die beteiligten Staaten nicht auf eine andere Art der Beilegung eini
 
 0.975.2
 
-Wirtschaftliche und technische Zusammenarbeit
+Investitionsschutz
 
 Kapitel IX
 Änderungen
@@ -809,8 +810,7 @@ Jeder Vertragsstaat kann Änderungen dieses Übereinkommens vorschlagen. Ein
 Verwaltungsrats, auf welcher der Vorschlag geprüft werden soll, mitzuteilen und ist
 von ihm unverzüglich allen Mitgliedern des Verwaltungsrats zu übermitteln.
 Art. 66
-(1) Wenn der Verwaltungsrat dies mit Zweidrittelmehrheit seiner Mitglieder
-beschliesst, wird der Änderungsvorschlag zum Zwecke der Ratifizierung, Annahme
+(1) Wenn der Verwaltungsrat dies mit Zweidrittelmehrheit seiner Mitglieder beschliesst, wird der Änderungsvorschlag zum Zwecke der Ratifizierung, Annahme
 oder Genehmigung allen Vertragsstaaten zugeleitet. Jede Änderung tritt 30 Tage
 nach dem Tag in Kraft, an dem die Verwahrstelle dieses Übereinkommens an die
 Vertragsstaaten die schriftliche Mitteilung abgesandt hat, dass alle Vertragsstaaten
@@ -836,7 +836,7 @@ Ratifikations-, Annahme- oder Genehmigungsurkunde später hinterlegt, tritt es
 20
 
 Beilegung von Investitionsstreitigkeiten
-zwischen Staaten und Angehörigen anderer Staaten
+zwischen Staaten und Angehörigen anderer Staaten. Übereink.
 
 0.975.2
 
@@ -880,7 +880,7 @@ SR 0.120
 0.975.2
 b.
 
-Wirtschaftliche und technische Zusammenarbeit
+Investitionsschutz
 
 die Hinterlegung von Ratifikations-, Annahme- oder Genehmigungsurkunden nach Artikel 73,
 
@@ -894,8 +894,7 @@ die Ausnahmen von der räumlichen Anwendung nach Artikel 70,
 
 e.
 
-den Tag des Inkrafttretens jeder Änderung dieses Übereinkommens nach
-Artikel 66,
+den Tag des Inkrafttretens jeder Änderung dieses Übereinkommens nach Artikel 66,
 
 f.
 
@@ -920,9 +919,9 @@ Leitender Rechtsberater
 0.975.2
 
 Beilegung von Investitionsstreitigkeiten
-zwischen Staaten und Angehörigen anderer Staaten
+zwischen Staaten und Angehörigen anderer Staaten. Übereink.
 
-Geltungsbereich am 18. Mai 20074
+Geltungsbereich am 18. Juni 20144
 Vertragsstaaten
 
 Ratifikation
@@ -944,7 +943,6 @@ Barbados
 Belarus
 Belgien
 Benin
-Bolivien
 Bosnien und Herzegowina
 Botsuana
 Brunei
@@ -960,7 +958,6 @@ Côte d’Ivoire
 Dänemark
 Färöer
 Deutschland
-Ecuador
 El Salvador
 Estland
 Fidschi
@@ -996,8 +993,6 @@ Georgien
 27. August
 1970
 6. September 1966
-23. Juni
-1995
 14. Mai
 1997
 15. Januar
@@ -1025,8 +1020,6 @@ Georgien
 1968
 18. April
 1969
-15. Januar
-1986
 6. März
 1984
 23. Juni
@@ -1068,8 +1061,6 @@ Georgien
 26. September 1970
 14. Oktober
 1966
-23. Juli
-1995
 13. Juni
 1997
 14. Februar
@@ -1098,8 +1089,6 @@ Georgien
 1968
 18. Mai
 1969
-14. Februar
-1986
 5. April
 1984
 23. Juli
@@ -1116,14 +1105,15 @@ Georgien
 
 4
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+AS 1972 1666, 1974 1411, 1976 503, 1977 10, 1978 310, 1980 1478, 1982 1996,
+1986 2059, 1987 1867, 1991 803, 1992 997, 2003 3365, 2006 2795, 2008 43 und
+2014 2167. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 23
 
 0.975.2
 
-Wirtschaftliche und technische Zusammenarbeit
+Investitionsschutz
 
 Vertragsstaaten
 
@@ -1137,6 +1127,7 @@ Griechenland
 Guatemala
 Guinea
 Guyana
+Haiti
 Honduras
 Indonesien
 Irland
@@ -1149,13 +1140,17 @@ Jemen
 Jordanien
 Kambodscha
 Kamerun
+Kanada
+Kap Verde
 Kasachstan
+Katar
 Kenia
 Kolumbien
 Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)
+Kosovo
 Kroatien
 Kuwait
 Lesotho
@@ -1171,11 +1166,6 @@ Mali
 Malta
 Marokko
 Mauretanien
-Mauritius
-Mazedonien
-Mikronesien
-Mongolei
-Mosambik
 
 13. Juli
 1966
@@ -1188,6 +1178,8 @@ Mosambik
 4. November 1968
 11. Juli
 1969
+27. Oktober
+2009
 14. Februar
 1989
 28. September 1968
@@ -1209,7 +1201,10 @@ Mosambik
 20. Dezember 2004
 3. Januar
 1967
+1. November 2013
+27. Dezember 2010
 21. September 2000
+21. Dezember 2010
 3. Januar
 1967
 15. Juli
@@ -1221,6 +1216,8 @@ Mosambik
 1970
 21. Februar
 1967
+29. Juni
+2009
 22. September 1998
 2. Februar
 1979
@@ -1248,16 +1245,6 @@ Mosambik
 1967
 11. Januar
 1966
-2. Juni
-1969
-27. Oktober
-1998
-24. Juni
-1993
-14. Juni
-1991
-7. Juni
-1995
 
 14. Oktober
 1966
@@ -1270,6 +1257,7 @@ Mosambik
 4. Dezember 1968
 10. August
 1969
+26. November 2009
 16. März
 1989
 28. Oktober
@@ -1291,8 +1279,13 @@ Mosambik
 2005
 2. Februar
 1967
+1. Dezember 2013
+26. Januar
+2011
 21. Oktober
 2000
+20. Januar
+2011
 2. Februar
 1967
 14. August
@@ -1304,6 +1297,8 @@ Mosambik
 1970
 23. März
 1967
+29. Juli
+2009
 22. Oktober
 1998
 4. März
@@ -1332,22 +1327,13 @@ Mosambik
 1967
 14. Oktober
 1966
-2. Juli
-1969
-26. November 1998
-24. Juli
-1993
-14. Juli
-1991
-7. Juli
-1995
 
 24
 
 0.975.2
 
 Beilegung von Investitionsstreitigkeiten
-zwischen Staaten und Angehörigen anderer Staaten
+zwischen Staaten und Angehörigen anderer Staaten. Übereink.
 
 Vertragsstaaten
 
@@ -1355,12 +1341,22 @@ Ratifikation
 
 Inkrafttreten
 
+Mauritius
+Mazedonien
+Mikronesien
+Moldau
+Mongolei
+Montenegro
+Mosambik
 Nepal
-Neuseeland*
+Neuseelanda
 Nicaragua
 Niederlande
 Aruba
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Niger
 Nigeria
 Norwegen
@@ -1380,6 +1376,7 @@ St. Lucia
 Salomoninseln
 Sambia
 Samoa
+São Tomé und Príncipe
 Saudi-Arabien
 Schweden
 Schweiz
@@ -1389,18 +1386,21 @@ Seychellen
 Sierra Leone
 Simbabwe
 Singapur
-Slowakei
-Slowenien
-Somalia
-Spanien
-Sri Lanka
-St. Vincent und die Grenadinen
-Sudan
-Swasiland
-Syrien
-Tansania
-Timor-Leste
 
+2. Juni
+1969
+27. Oktober
+1998
+24. Juni
+1993
+5. Mai
+2011
+14. Juni
+1991
+10. April
+2013
+7. Juni
+1995
 7. Januar
 1969
 2. April
@@ -1408,7 +1408,36 @@ Timor-Leste
 20. März
 1995
 14. September 1966
-24. Dezember 1985
+14. September 1966
+14. September 1966
+
+2. Juli
+1969
+26. November 1998
+24. Juli
+1993
+4. Juni
+2011
+14. Juli
+1991
+10. Mai
+2013
+7. Juli
+1995
+6. Februar
+1969
+2. Mai
+1980
+19. April
+1995
+14. Oktober
+1966
+14. Oktober
+1966
+14. Oktober
+1966
+
+14. September 1966
 14. September 1966
 14. November 1966
 23. August
@@ -1443,6 +1472,8 @@ Timor-Leste
 1970
 25. April
 1978
+20. Mai
+2013
 8. Mai
 1980
 29. Dezember 1966
@@ -1460,38 +1491,9 @@ Timor-Leste
 1994
 14. Oktober
 1968
-27. Mai
-1994
-7. März
-1994
-29. Februar
-1968
-18. August
-1994
-12. Oktober
-1967
-16. Dezember 2002
-9. April
-1973
-14. Juni
-1971
-25. Januar
-2006
-18. Mai
-1992
-23. Juli
-2002
 
-6. Februar
-1969
-2. Mai
-1980
-19. April
-1995
 14. Oktober
 1966
-1. Januar
-1986
 14. Oktober
 1966
 14. Dezember 1966
@@ -1525,6 +1527,8 @@ Timor-Leste
 1970
 25. Mai
 1978
+19. Juni
+2013
 7. Juni
 1980
 28. Januar
@@ -1533,7 +1537,7 @@ Timor-Leste
 1968
 21. Mai
 1967
-9. Mai
+8. Juni
 2007
 19. April
 1978
@@ -1542,31 +1546,11 @@ Timor-Leste
 19. Juni
 1994
 13. November 1968
-26. Juni
-1994
-6. April
-1994
-30. März
-1968
-17. September 1994
-11. November 1967
-15. Januar
-2003
-9. Mai
-1973
-14. Juli
-1971
-24. Februar
-2006
-17. Juni
-1992
-22. August
-2002
 25
 
 0.975.2
 
-Wirtschaftliche und technische Zusammenarbeit
+Investitionsschutz
 
 Vertragsstaaten
 
@@ -1574,6 +1558,18 @@ Ratifikation
 
 Inkrafttreten
 
+Slowakei
+Slowenien
+Somalia
+Spanien
+Sri Lanka
+St. Vincent und die Grenadinen
+Sudan
+Südsudan
+Swasiland
+Syrien
+Tansania
+Timor-Leste
 Togo
 Tonga
 Trinidad und Tobago
@@ -1587,7 +1583,6 @@ Ukraine
 Ungarn
 Uruguay
 Usbekistan
-Venezuela
 Vereinigte Arabische Emirate
 Vereinigte Staaten
 Vereinigtes Königreich*
@@ -1597,6 +1592,29 @@ Jersey
 Zentralafrikanische Republik
 Zypern
 
+27. Mai
+1994
+7. März
+1994
+29. Februar
+1968
+18. August
+1994
+12. Oktober
+1967
+16. Dezember 2002
+9. April
+1973
+18. April
+2012
+14. Juni
+1971
+25. Januar
+2006
+18. Mai
+1992
+23. Juli
+2002
 11. August
 1967
 21. März
@@ -1622,13 +1640,33 @@ Zypern
 2000
 26. Juli
 1995
-2. Mai
-1995
 23. Dezember 1981
 10. Juni
 1966
 19. Dezember 1966
 
+26. Juni
+1994
+6. April
+1994
+30. März
+1968
+17. September 1994
+11. November 1967
+15. Januar
+2003
+9. Mai
+1973
+18. Mai
+2012
+14. Juli
+1971
+24. Februar
+2006
+17. Juni
+1992
+22. August
+2002
 10. September 1967
 20. April
 1990
@@ -1653,8 +1691,6 @@ Zypern
 8. September 2000
 25. August
 1995
-1. Juni
-1995
 22. Januar
 1982
 14. Oktober
@@ -1670,31 +1706,32 @@ Zypern
 25. Dezember 1966
 
 *
+a
 
 23. Februar
 1966
 25. November 1966
 
 Vorbehalte und Erklärungen siehe hiernach.
+Das Übereinkommen gilt nicht für die Cook-Inseln, Niue und Tokelau.
 
 Vorbehalte und Erklärungen
 China
 Im Einklang mit Artikel 25 Absatz 4 des Übereinkommens, erklärt die Regierung
 der Volksrepublik China, dass sie nicht beabsichtigt die Streitigkeiten der Enteignung und Nationalisierung der Zuständigkeit des Zentrums zu unterwerfen.
-Neuseeland
-Das Übereinkommen gilt nicht für die Cook-Inseln, Niue und Tokelau.
+
+26
+
+Beilegung von Investitionsstreitigkeiten
+zwischen Staaten und Angehörigen anderer Staaten. Übereink.
+
+0.975.2
+
 Vereinigtes Königreich
 Gemäss Artikel 70 hat das Vereinigte Königreich im Zeitpunkt der Ratifikation und
 bis zur schriftlichen Notifikation des Gegenteils folgende Gebiete, für deren internationale Beziehungen es verantwortlich ist, ausgeschlossen: die Anglo-Normannischen Inseln, die Insel Man, Südrhodesien, Brunei, Aden, das Protektorat Südarabien, Kamaran, die Kuria Muria Inseln, Perim. Seit dem 28. November 1967 ist das
 Vereinigte Königreich für die internationalen Beziehungen von Kamaran und des
 Protektorats Südarabien und seit dem 30. November 1967 für diejenigen von Aden,
-26
-
-Beilegung von Investitionsstreitigkeiten
-zwischen Staaten und Angehörigen anderer Staaten
-
-0.975.2
-
 der Kura Muria Inseln und Perim nicht mehr verantwortlich. Durch Notifikation,
 eingegangen am 10. November 1968, hat das Vereinigte Königreich die Landvogtei
 Guernesey, die zu den anglo-normannischen Inseln gehört, von der Liste der ausgeschlossenen Hoheitsgebiete zurückgezogen.
@@ -1715,4 +1752,4 @@ Das Übereinkommen gilt auch für die Insel Man.
 
 28
 
-Wirtschaftliche und technische Zusammenarbeit
+Investitionsschutz
