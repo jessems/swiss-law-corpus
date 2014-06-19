@@ -4,8 +4,8 @@ sr: "0.979.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2646_2646_2646"
 title: "Statuts de la Banque internationale pour la Reconstruction et le Développement, du 22 juillet 1944 (avec annexes)"
 lang: "fr"
-version: "2012-06-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2646_2646_2646/20120627/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2646_2646_2646-20120627-fr-pdf-a.pdf"
+version: "2014-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2646_2646_2646/20140620/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2646_2646_2646-20140620-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,9 +22,9 @@ Approuvés par l’Assemblée fédérale le 4 octobre 19912
 Signés et acceptés par la Suisse le 29 mai 1992
 Entrés en vigueur pour la Suisse le 29 mai 1992
 
-(Etat le 27
+(Etat le 20
 
-juin 2012)
+juin 2014)
 
 Les Gouvernements aux noms desquels est signé le présent Accord conviennent de
 ce qui suit:
@@ -106,7 +106,7 @@ quelconque d’une augmentation de capital.
 
 Au 27 avril 1988, le capital autorisé de la Banque avait été porté à 1 420 500 parts.
 
-Banque internationale pour la reconstruction et le Développement
+Banque internationale pour la Reconstruction et le Développement. Statuts
 
 0.979.2
 
@@ -191,7 +191,7 @@ pourront être cédées qu’à la Banque.
 
 4
 
-Banque internationale pour la reconstruction et le Développement
+Banque internationale pour la Reconstruction et le Développement. Statuts
 
 Art. III
 
@@ -276,7 +276,7 @@ vertu de la présente Section.
 
 Section ajoutée par voie d’amendement entré en vigueur le 17 déc. 1965.
 
-Banque internationale pour la reconstruction et le Développement
+Banque internationale pour la Reconstruction et le Développement. Statuts
 
 Art. IV
 
@@ -363,7 +363,7 @@ change résultant de l’emploi du prêt à des dépenses sur ces territoires.
 
 8
 
-Banque internationale pour la reconstruction et le Développement
+Banque internationale pour la Reconstruction et le Développement. Statuts
 
 0.979.2
 
@@ -449,7 +449,7 @@ présent article. Cette réserve spéciale sera conservée sous telle forme liqu
 
 10
 
-Banque internationale pour la reconstruction et le Développement
+Banque internationale pour la Reconstruction et le Développement. Statuts
 
 0.979.2
 
@@ -535,7 +535,7 @@ admission;
 
 12
 
-Banque internationale pour la reconstruction et le Développement
+Banque internationale pour la Reconstruction et le Développement. Statuts
 
 0.979.2
 
@@ -625,7 +625,7 @@ prévues ci-dessus sous (b) pourra désigner un représentant pour assister à
 
 14
 
-Banque internationale pour la reconstruction et le Développement
+Banque internationale pour la Reconstruction et le Développement. Statuts
 
 0.979.2
 
@@ -705,7 +705,7 @@ transport et des besoins probables de la Banque. Dans les circonstances gra-
 
 16
 
-Banque internationale pour la reconstruction et le Développement
+Banque internationale pour la Reconstruction et le Développement. Statuts
 
 0.979.2
 
@@ -793,7 +793,7 @@ des parts, après remise de celles-ci par le Gouvernement, dans la
 
 18
 
-Banque internationale pour la reconstruction et le Développement
+Banque internationale pour la Reconstruction et le Développement. Statuts
 
 0.979.2
 
@@ -871,7 +871,7 @@ Tout Etat-membre recevant des actifs répartis par la Banque, en application
 du par. (h) ci-dessus, sera subrogé dans tous les droits dévolus à la Banque
 sur ces actifs avant leur répartition.
 
-Banque internationale pour la reconstruction et le Développement
+Banque internationale pour la Reconstruction et le Développement. Statuts
 
 Art. VII
 
@@ -955,7 +955,7 @@ l’emplacement d’un bureau ou autre centre d’opérations de la Banque.
 
 22
 
-Banque internationale pour la reconstruction et le Développement
+Banque internationale pour la Reconstruction et le Développement. Statuts
 
 0.979.2
 
@@ -1045,7 +1045,7 @@ de couvrir les dépenses d’administration de la Banque. Ce versement constitue
 section 8 (a). Le Gouvernement des Etats-Unis d’Amérique versera lesdits
 fonds à un compte spécial de dépôt et les transférera au Conseil des Gouverneurs de la Banque, lorsque la réunion initiale prévue à la section 3 du pré24
 
-Banque internationale pour la reconstruction et le Développement
+Banque internationale pour la Reconstruction et le Développement. Statuts
 
 0.979.2
 
@@ -1099,13 +1099,12 @@ copies certifiées à tous les Gouvernements dont l’affiliation sera agréée 
 
 26
 
-Banque internationale pour la reconstruction et le Développement
+Banque internationale pour la Reconstruction et le Développement. Statuts
 
 0.979.2
 Annexe A
 
 Souscriptions
-
 (en millions de dollars)
 Australie
 Belgique
@@ -1246,11 +1245,11 @@ réserve qu’après l’élection de six personnes, la septième pourra être �
 
 28
 
+Banque internationale pour la Reconstruction et le Développement. Statuts
+
 0.979.2
 
-Banque internationale pour la reconstruction et le Développement
-
-Champ d’application le 14 avril 20117
+Champ d’application le 20 juin 20147
 Etats parties
 
 Acceptation8
@@ -1292,6 +1291,9 @@ Cameroun
 Canada
 Cap-Vert
 Chili
+Chinea
+Hong Kong
+Chypre
 
 14 juillet
 26 décembre
@@ -1328,6 +1330,9 @@ Chili
 27 décembre
 20 novembre
 31 décembre
+15 mai
+18 juin
+21 décembre
 
 7
 
@@ -1370,6 +1375,9 @@ Entrée en vigueur
 1945
 1978
 1945
+1980
+1997
+1961
 
 14 juillet
 27 décembre
@@ -1406,6 +1414,9 @@ Entrée en vigueur
 27 décembre
 20 novembre
 31 décembre
+15 mai
+1er juillet
+21 décembre
 
 1955
 1945
@@ -1442,10 +1453,13 @@ Entrée en vigueur
 1945
 1978
 1945
+1980
+1997
+1961
 
-RO 1992 2646, 2005 2111 et 2011 2237
+RO 1992 2646, 2005 2111, 2011 2237, 2014 2391.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 La date de l’acceptation est aussi la date de la signature.
 
 29
@@ -1456,13 +1470,10 @@ Institutions de Bretton Woods
 
 Etats parties
 
-Acceptation
+Acceptation8
 Déclaration de
 succession (S)
 
-Chine*
-Hong Kong
-Chypre
 Colombie
 Comores
 Congo (Brazzaville)
@@ -1504,10 +1515,10 @@ Iles Marshall
 Inde
 Indonésie**
 Iran
+Iraq
+Irlande
+Islande
 
-15 mai
-18 juin
-21 décembre
 24 décembre
 28 octobre
 10 juillet
@@ -1549,14 +1560,14 @@ Iran
 27 décembre
 13 avril
 29 décembre
+26 décembre
+8 août
+27 décembre
 
 30
 
 Entrée en vigueur
 
-1980
-1997
-1961
 1946
 1976
 1963
@@ -1598,10 +1609,10 @@ Entrée en vigueur
 1945
 1967
 1945
+1945
+1957
+1945
 
-15 mai
-1er juillet
-21 décembre
 24 décembre
 28 octobre
 10 juillet
@@ -1643,10 +1654,10 @@ Entrée en vigueur
 27 décembre
 13 avril
 29 décembre
+27 décembre
+8 août
+27 décembre
 
-1980
-1997
-1961
 1946
 1976
 1963
@@ -1688,20 +1699,18 @@ Entrée en vigueur
 1945
 1967
 1945
+1945
+1957
+1945
 
-0.979.2
-
-Banque internationale pour la reconstruction et le Développement
+Banque internationale pour la Reconstruction et le Développement. Statuts
 
 Etats parties
 
-Acceptation
+Acceptation8
 Déclaration de
 succession (S)
 
-Iraq
-Irlande
-Islande
 Israël
 Italie
 Jamaïque
@@ -1742,10 +1751,11 @@ Namibie
 Népal
 Nicaragua
 Niger
+Nigéria
+Norvège
+Nouvelle-Zélande
+Oman
 
-26 décembre
-8 août
-27 décembre
 12 juillet
 27 mars
 21 février
@@ -1786,12 +1796,15 @@ Niger
 6 septembre
 14 mars
 24 avril
+30 mars
+27 décembre
+31 août
+23 décembre
+
+0.979.2
 
 Entrée en vigueur
 
-1945
-1957
-1945
 1954
 1947
 1963
@@ -1832,10 +1845,11 @@ Entrée en vigueur
 1961
 1946
 1963
+1961
+1945
+1961
+1971
 
-27 décembre
-8 août
-27 décembre
 12 juillet
 27 mars
 21 février
@@ -1876,10 +1890,11 @@ Entrée en vigueur
 6 septembre
 14 mars
 24 avril
+30 mars
+27 décembre
+31 août
+23 décembre
 
-1945
-1957
-1945
 1954
 1947
 1963
@@ -1920,7 +1935,10 @@ Entrée en vigueur
 1961
 1946
 1963
-
+1961
+1945
+1961
+1971
 31
 
 0.979.2
@@ -1929,14 +1947,10 @@ Institutions de Bretton Woods
 
 Etats parties
 
-Acceptation
+Acceptation8
 Déclaration de
 succession (S)
 
-Nigéria
-Norvège
-Nouvelle-Zélande
-Oman
 Ouganda
 Ouzbékistan
 Pakistan
@@ -1951,7 +1965,7 @@ Pologne
 Portugal
 Qatar
 République centrafricaine
-République dominicaine**
+République dominicaineb
 République tchèque
 Roumanie
 Royaume-Uni
@@ -1973,14 +1987,15 @@ Slovaquie
 Slovénie
 Somalie
 Soudan
+Soudan du Sud
 Sri Lanka
 Suède
 Suisse
+Suriname
+Swaziland
+Syrie
+Tadjikistan
 
-30 mars
-27 décembre
-31 août
-23 décembre
 27 septembre
 21 septembre
 11 juillet
@@ -2017,18 +2032,19 @@ Suisse
 25 février
 31 août
 5 septembre
+18 avril
 29 août
 31 août
 29 mai
+27 juin
+22 septembre
+10 avril
+4 juin
 
 32
 
 Entrée en vigueur
 
-1961
-1945
-1961
-1971
 1963
 1992
 1950
@@ -2065,14 +2081,15 @@ Entrée en vigueur
 1993 S
 1962
 1957
+2012
 1950
 1951
 1992
+1978
+1969
+1947
+1993
 
-30 mars
-27 décembre
-31 août
-23 décembre
 27 septembre
 21 septembre
 11 juillet
@@ -2109,14 +2126,15 @@ Entrée en vigueur
 25 février
 31 août
 5 septembre
+18 avril
 29 août
 31 août
 29 mai
+27 juin
+22 septembre
+10 avril
+4 juin
 
-1961
-1945
-1961
-1971
 1963
 1992
 1950
@@ -2153,24 +2171,23 @@ Entrée en vigueur
 1993
 1962
 1957
+2012
 1950
 1951
 1992
+1978
+1969
+1947
+1993
 
-0.979.2
-
-Banque internationale pour la reconstruction et le Développement
+Banque internationale pour la Reconstruction et le Développement. Statuts
 
 Etats parties
 
-Acceptation
+Acceptation8
 Déclaration de
 succession (S)
 
-Suriname
-Swaziland
-Syrie
-Tadjikistan
 Tanzanie
 Tchad
 Thaïlande
@@ -2181,7 +2198,29 @@ Trinité-et-Tobago
 Tunisie
 Turkménistan
 Turquie
+
+10 septembre
+10 juillet
+3 mai
+23 juillet
+1er août
+13 septembre
+16 septembre
+14 avril
+22 septembre
+11 mars
+24 juin
+3 septembre
+11 mars
+28 septembre
+30 décembre
+2 juillet
+3 octobre
+23 septembre
+29 septembre
+
 Tuvalu
+
 Ukraine
 Uruguay
 Vanuatu
@@ -2190,37 +2229,13 @@ Vietnam
 Yémen
 Zambie
 Zimbabwe
+a
+b
 
-27 juin
-22 septembre
-10 avril
-4 juin
-10 septembre
-10 juillet
-3 mai
-23 juillet
-1er août
-13 septembre
-16 septembre
-14 avril
-22 septembre
-11 mars
-24 juin
-3 septembre
-11 mars
-28 septembre
-30 décembre
-2 juillet
-3 octobre
-23 septembre
-29 septembre
+0.979.2
 
 Entrée en vigueur
 
-1978
-1969
-1947
-1993
 1962
 1963
 1949
@@ -2241,10 +2256,6 @@ Entrée en vigueur
 1965
 1980
 
-27 juin
-22 septembre
-10 avril
-4 juin
 10 septembre
 10 juillet
 3 mai
@@ -2265,10 +2276,6 @@ Entrée en vigueur
 23 septembre
 29 septembre
 
-1978
-1969
-1947
-1993
 1962
 1963
 1949
@@ -2289,8 +2296,8 @@ Entrée en vigueur
 1965
 1980
 
-* Date de la décision du Conseil des administrateurs de la BIRD.
-** Réadmission
+Date de la décision du Conseil des administrateurs de la BIRD.
+Réadmission
 
 33
 

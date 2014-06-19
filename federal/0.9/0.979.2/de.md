@@ -4,8 +4,8 @@ sr: "0.979.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2646_2646_2646"
 title: "Abkommen vom 22. Juli 1944 über die Internationale Bank für Wiederaufbau und Entwicklung (mit Anhängen)"
 lang: "de"
-version: "2012-06-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2646_2646_2646/20120627/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2646_2646_2646-20120627-de-pdf-a.pdf"
+version: "2014-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2646_2646_2646/20140620/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2646_2646_2646-20140620-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 4. Oktober 19912
 Durch die Schweiz unterzeichnet und angenommen am 29. Mai 1992
 In Kraft getreten für die Schweiz am 29. Mai 1992
 
-(Stand am 27. Juni 2012)
+(Stand am 20. Juni 2014)
 
 Die Regierungen, in deren Namen das vorliegende Abkommen unterzeichnet ist,
 kommen wie folgt überein:
@@ -95,7 +95,7 @@ Grundkapitals der Bank zeichnen können.
 
 Das genehmigte Grundkapital wurde am 27. April 1988 auf 1 420 500 Anteile erhöht.
 
-Internationale Bank für Wiederaufbau und Entwicklung
+Internationale Bank für Wiederaufbau und Entwicklung. Abk.
 
 0.979.2
 
@@ -174,7 +174,7 @@ unter (a) bezeichneten Währungsbetrags entspricht.
 
 4
 
-Internationale Bank für Wiederaufbau und Entwicklung
+Internationale Bank für Wiederaufbau und Entwicklung. Abk.
 
 0.979.2
 
@@ -248,7 +248,7 @@ lediglich zur Bestreitung der im Zusammenhang mit dem Vorhaben tatsächlich erwa
 
 6
 
-Internationale Bank für Wiederaufbau und Entwicklung
+Internationale Bank für Wiederaufbau und Entwicklung. Abk.
 
 0.979.2
 
@@ -325,7 +325,7 @@ dieses Artikels gewährte direkte Darlehen Anwendung:
 
 8
 
-Internationale Bank für Wiederaufbau und Entwicklung
+Internationale Bank für Wiederaufbau und Entwicklung. Abk.
 
 0.979.2
 
@@ -394,7 +394,7 @@ eineinhalb Prozent jährlich. Nach Ablauf dieser zehn Jahre kann die Bank
 den Provisionssatz sowohl für die ausstehenden Teile bereits garantierter
 10
 
-Internationale Bank für Wiederaufbau und Entwicklung
+Internationale Bank für Wiederaufbau und Entwicklung. Abk.
 
 0.979.2
 
@@ -466,7 +466,7 @@ die in Artikel I genannten Zwecke erreicht werden.
 
 12
 
-Internationale Bank für Wiederaufbau und Entwicklung
+Internationale Bank für Wiederaufbau und Entwicklung. Abk.
 
 Art. V
 
@@ -553,7 +553,7 @@ durch Erhöhung der Anzahl der zu wählenden Direktoren heraufsetzen.
 Fassung gemäss Beschluss des Gouverneursrats vom 30. Jan. 2009, in Kraft seit 27. Juni
 2012 (AS 2012 3545).
 
-Internationale Bank für Wiederaufbau und Entwicklung
+Internationale Bank für Wiederaufbau und Entwicklung. Abk.
 
 0.979.2
 
@@ -626,7 +626,7 @@ Artikel VIII getroffen werden.
 Angelegenheiten, die unmittelbar in den Aufgabenbereich einer internationalen Organisation von der Art, wie sie im vorhergehenden Absatz beschrieben
 16
 
-Internationale Bank für Wiederaufbau und Entwicklung
+Internationale Bank für Wiederaufbau und Entwicklung. Abk.
 
 0.979.2
 
@@ -708,7 +708,7 @@ diese Art suspendierte Mitglied verliert seine Mitgliedschaft automatisch ein Ja
 
 18
 
-Internationale Bank für Wiederaufbau und Entwicklung
+Internationale Bank für Wiederaufbau und Entwicklung. Abk.
 
 0.979.2
 
@@ -785,7 +785,7 @@ Grundkapital der Bank erst dann vorgenommen, wenn
 
 20
 
-Internationale Bank für Wiederaufbau und Entwicklung
+Internationale Bank für Wiederaufbau und Entwicklung. Abk.
 
 0.979.2
 
@@ -880,7 +880,7 @@ es sei denn, dass die Bank auf diese Immunität verzichtet;
 Befreiung von Einwanderungsbeschränkungen, von der Registrierungspflicht für Ausländer und von staatlichen Dienstverpflichtungen und die
 22
 
-Internationale Bank für Wiederaufbau und Entwicklung
+Internationale Bank für Wiederaufbau und Entwicklung. Abk.
 
 0.979.2
 
@@ -966,7 +966,7 @@ durch Verfügung der Bank bestimmten Instanz ernannt. Der Obmann hat
 «Fünfundachtzig Prozent» wurde durch die Änd. vom 16. Febr. 1989 an Stelle von «vier
 Fünftel» gesetzt.
 
-Internationale Bank für Wiederaufbau und Entwicklung
+Internationale Bank für Wiederaufbau und Entwicklung. Abk.
 
 0.979.2
 
@@ -1051,7 +1051,7 @@ nach dem 1. Januar 1946 vorgenommen wird.
 
 26
 
-Internationale Bank für Wiederaufbau und Entwicklung
+Internationale Bank für Wiederaufbau und Entwicklung. Abk.
 
 0.979.2
 
@@ -1175,9 +1175,16 @@ Insgesamt
 Der Anteil Dänemarks wird von der Bank festgesetzt, sobald Dänemark in
 Übereinstimmung mit diesen Artikeln des Abk. die Mitgliedschaft annimmt.
 
-Internationale Bank für Wiederaufbau und Entwicklung
+Internationale Bank für Wiederaufbau und Entwicklung. Abk.
 
 0.979.2
+
+29
+
+0.979.2
+
+Wirtschaftliche und technische Zusammenarbeit
+
 Anhang B
 
 Wahl der Direktoren
@@ -1208,13 +1215,13 @@ so finden weitere Wahlgänge nach den gleichen Grundsätzen statt, bis sieben Pe
 einfache Stimmenmehrheit der Reststimmen gewählt werden und gilt als mit allen
 diesen Stimmen gewählt.
 
-29
+30
 
 0.979.2
 
-Wirtschaftliche und technische Zusammenarbeit
+Internationale Bank für Wiederaufbau und Entwicklung. Abk.
 
-Geltungsbereich am 14. April 20117
+Geltungsbereich am 20. Juni 20147
 Vertragsstaaten
 
 Ratifikation
@@ -1259,6 +1266,7 @@ Côte d’Ivoire
 Dänemark
 Deutschland
 Dominica
+Dominikanische Republikb
 
 14. Juli
 1955
@@ -1317,6 +1325,7 @@ Dominica
 14. August
 1952
 29. September 1980
+18. September 1961
 
 14. Juli
 1955
@@ -1375,18 +1384,19 @@ Dominica
 14. August
 1952
 29. September 1980
+18. September 1961
 
 7
 
-30
-
-Diese Veröffentlichung ergänzt die früheren in AS 1992 2646, 2005 2111 und 2011 2237.
+AS 1992 2646, 2005 2111, 2011 2237 und 2014 2391.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
+
+31
 
 0.979.2
 
-Internationale Bank für Wiederaufbau und Entwicklung
+Wirtschaftliche und technische Zusammenarbeit
 
 Vertragsstaaten
 
@@ -1395,7 +1405,6 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Dominikanische Republikb
 Dschibuti
 Ecuador
 El Salvador
@@ -1439,8 +1448,8 @@ Kirgisistan
 Kiribati
 Kolumbien
 Komoren
+Kongo (Brazzaville)
 
-18. September 1961
 1. Oktober
 1980
 28. Dezember 1945
@@ -1507,8 +1516,9 @@ Komoren
 24. Dezember 1946
 28. Oktober
 1976
+10. Juli
+1963
 
-18. September 1961
 1. Oktober
 1980
 28. Dezember 1945
@@ -1575,11 +1585,14 @@ Komoren
 24. Dezember 1946
 28. Oktober
 1976
-31
+10. Juli
+1963
+
+32
 
 0.979.2
 
-Wirtschaftliche und technische Zusammenarbeit
+Internationale Bank für Wiederaufbau und Entwicklung. Abk.
 
 Vertragsstaaten
 
@@ -1588,7 +1601,6 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)
 Kosovo
@@ -1632,9 +1644,8 @@ Oman
 Österreich
 Pakistan
 Palau
+Panama
 
-10. Juli
-1963
 28. September 1963
 26. August
 1955
@@ -1704,9 +1715,9 @@ Palau
 11. Juli
 1950
 16. Dezember 1997
+14. März
+1946
 
-10. Juli
-1963
 28. September 1963
 26. August
 1955
@@ -1776,12 +1787,13 @@ Palau
 11. Juli
 1950
 16. Dezember 1997
-
-32
+14. März
+1946
+33
 
 0.979.2
 
-Internationale Bank für Wiederaufbau und Entwicklung
+Wirtschaftliche und technische Zusammenarbeit
 
 Vertragsstaaten
 
@@ -1790,7 +1802,6 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Panama
 Papua-Neuguinea
 Paraguay
 Peru
@@ -1824,6 +1835,7 @@ St. Lucia
 St. Vincent und die Grenadinen
 Südafrika
 Sudan
+Südsudan
 Suriname
 Swasiland
 Syrien
@@ -1835,8 +1847,6 @@ Togo
 Tonga
 Trinidad und Tobago
 
-14. März
-1946
 9. Oktober
 1975
 28. Dezember 1945
@@ -1888,6 +1898,8 @@ Trinidad und Tobago
 1982
 26. Dezember 1945
 5. September 1957
+18. April
+2012
 27. Juni
 1978
 22. September 1969
@@ -1905,8 +1917,6 @@ Trinidad und Tobago
 13. September 1985
 16. September 1963
 
-14. März
-1946
 9. Oktober
 1975
 28. Dezember 1945
@@ -1958,6 +1968,8 @@ Trinidad und Tobago
 1982
 27. Dezember 1945
 5. September 1957
+18. April
+2012
 27. Juni
 1978
 22. September 1969
@@ -1974,11 +1986,12 @@ Trinidad und Tobago
 1962
 13. September 1985
 16. September 1963
-33
+
+34
 
 0.979.2
 
-Wirtschaftliche und technische Zusammenarbeit
+Internationale Bank für Wiederaufbau und Entwicklung. Abk.
 
 Vertragsstaaten
 
@@ -2068,8 +2081,14 @@ Zypern
 a
 b
 
-34
-
 Datum des Beschlusses des Exekutivrats der Internationalen Bank für Wiederaufbau und
 Entwicklung
 Wiederaufnahme
+
+35
+
+0.979.2
+
+36
+
+Wirtschaftliche und technische Zusammenarbeit
