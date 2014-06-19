@@ -4,8 +4,8 @@ sr: "0.979.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2646_2646_2646"
 title: "Statuto della Banca Internazionale per la Ricostruzione e lo Sviluppo, del 22 luglio 1944 (con. All.)"
 lang: "it"
-version: "2012-06-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2646_2646_2646/20120627/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2646_2646_2646-20120627-it-pdf-a.pdf"
+version: "2014-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2646_2646_2646/20140620/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2646_2646_2646-20140620-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 4 ottobre 19912
 Firmato e accettato dalla Svizzera il 29 maggio 1992
 Entrato in vigore per la Svizzera il 29 maggio 1992
 
-(Stato 27 giugno 2012)
+(Stato 20 giugno 2014)
 
 I Governi nel nome dei quali è firmato il presente Accordo convengono quanto
 segue:
@@ -1302,7 +1302,7 @@ tali voti.
 
 Cooperazione economica e tecnica
 
-Campo d’applicazione il 14 aprile 20117
+Campo d’applicazione il 20 giugno 20147
 Stati partecipanti
 
 Ratifica
@@ -1347,6 +1347,7 @@ Cile
 Cinaa
 Hong Kong
 Cipro
+Colombia
 
 14 luglio
 15 ottobre
@@ -1386,6 +1387,7 @@ Cipro
 15 maggio
 18 giugno
 21 dicembre
+24 dicembre
 
 7
 
@@ -1431,6 +1433,7 @@ Entrata in vigore
 1980
 1997
 1961
+1946
 
 14 luglio
 15 ottobre
@@ -1470,10 +1473,11 @@ Entrata in vigore
 15 maggio
 1° luglio
 21 dicembre
+24 dicembre
 
-RU 1992 2646, 2005 2111 e 2011 2337.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+RU 1992 2646, 2005 2111, 2011 2237 e 2014 2391.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 1955
 1991
@@ -1513,6 +1517,7 @@ DFAE (www.dfae.admin.ch/trattati).
 1980
 1997
 1961
+1946
 
 0.979.2
 
@@ -1524,7 +1529,6 @@ Ratifica
 Dichiarazione di
 successione (S)
 
-Colombia
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
@@ -1568,8 +1572,8 @@ India
 Indonesiab
 Iran
 Iraq
+Irlanda
 
-24 dicembre
 28 ottobre
 10 luglio
 28 settembre
@@ -1613,10 +1617,10 @@ Iraq
 13 aprile
 29 dicembre
 26 dicembre
+8 agosto
 
 Entrata in vigore
 
-1946
 1976
 1963
 1963
@@ -1660,8 +1664,8 @@ Entrata in vigore
 1967
 1945
 1945
+1957
 
-24 dicembre
 28 ottobre
 10 luglio
 28 settembre
@@ -1705,8 +1709,8 @@ Entrata in vigore
 13 aprile
 29 dicembre
 27 dicembre
+8 agosto
 
-1946
 1976
 1963
 1963
@@ -1750,6 +1754,7 @@ Entrata in vigore
 1967
 1945
 1945
+1957
 29
 
 0.979.2
@@ -1762,7 +1767,6 @@ Ratifica
 Dichiarazione di
 successione (S)
 
-Irlanda
 Islanda
 Isole Marshall
 Israele
@@ -1806,8 +1810,8 @@ Nigeria
 Norvegia
 Nuova Zelanda
 Oman
+Paesi Bassi
 
-8 agosto
 27 dicembre
 21 maggio
 12 luglio
@@ -1851,12 +1855,12 @@ Oman
 27 dicembre
 31 agosto
 23 dicembre
+26 dicembre
 
 30
 
 Entrata in vigore
 
-1957
 1945
 1992
 1954
@@ -1900,8 +1904,8 @@ Entrata in vigore
 1945
 1961
 1971
+1945
 
-8 agosto
 27 dicembre
 21 maggio
 12 luglio
@@ -1945,8 +1949,8 @@ Entrata in vigore
 27 dicembre
 31 agosto
 23 dicembre
+27 dicembre
 
-1957
 1945
 1992
 1954
@@ -1990,6 +1994,7 @@ Entrata in vigore
 1945
 1961
 1971
+1945
 
 0.979.2
 
@@ -2001,7 +2006,6 @@ Ratifica
 Dichiarazione di
 successione (S)
 
-Paesi Bassi
 Pakistan
 Palau
 Panama
@@ -2037,6 +2041,7 @@ Sri Lanka
 Stati Uniti
 Sudafrica
 Sudan
+Sudan del Sud
 Suriname
 Svezia
 Svizzera
@@ -2046,7 +2051,6 @@ Tanzania
 Thailandia
 Timor Est
 
-26 dicembre
 11 luglio
 16 dicembre
 14 marzo
@@ -2082,6 +2086,7 @@ Timor Est
 20 dicembre
 26 dicembre
 5 settembre
+18 aprile
 27 giugno
 31 agosto
 29 maggio
@@ -2093,7 +2098,6 @@ Timor Est
 
 Entrata in vigore
 
-1945
 1950
 1996
 1946
@@ -2129,6 +2133,7 @@ Entrata in vigore
 1945
 1945
 1957
+2012
 1978
 1951
 1992
@@ -2138,7 +2143,6 @@ Entrata in vigore
 1949
 2002
 
-27 dicembre
 11 luglio
 16 dicembre
 14 marzo
@@ -2174,6 +2178,7 @@ Entrata in vigore
 27 dicembre
 27 dicembre
 5 settembre
+18 aprile
 27 giugno
 31 agosto
 29 maggio
@@ -2183,7 +2188,6 @@ Entrata in vigore
 3 maggio
 23 luglio
 
-1945
 1950
 1997
 1946
@@ -2219,6 +2223,7 @@ Entrata in vigore
 1945
 1945
 1957
+2012
 1978
 1951
 1992
