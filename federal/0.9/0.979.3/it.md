@@ -4,8 +4,8 @@ sr: "0.979.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2680_2680_2680"
 title: "Statuto dell'Associazione Internazionale di Sviluppo, del 26 gennaio 1960 (con All.)"
 lang: "it"
-version: "2011-04-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2680_2680_2680/20110414/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2680_2680_2680-20110414-it-pdf-a.pdf"
+version: "2014-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2680_2680_2680/20140620/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2680_2680_2680-20140620-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 4 ottobre 19912
 Firmato e accettato dalla Svizzera il 29 maggio 1992
 Entrato in vigore per la Svizzera il 29 maggio 1992
 
-(Stato 14 aprile 2011)
+(Stato 20 giugno 2014)
 
 I Governi a nome dei quali è firmato il presente Accordo,
 visto:
@@ -35,6 +35,7 @@ che la realizzazione di tali obiettivi sarebbe agevolata da un aumento dell’ap
 internazionale di capitali pubblici e privati destinati a mettere in valore le risorse dei
 Paesi meno avanzati,
 convengono con il presente Accordo quanto segue:
+
 Art. introduttivo
 È istituita l’Associazione Internazionale di Sviluppo (denominata in seguito «l’Associazione»), che funziona conformemente alle disposizioni seguenti:
 Art. I
@@ -47,7 +48,8 @@ del mondo, coperte da un’affiliazione all’Associazione, fornendo ad esse, pe
 possano far fronte ai loro bisogni importanti in materia di sviluppo, mezzi finanziari
 a condizioni più flessibili e meno gravose per la loro bilancia dei pagamenti di quelle
 dei mutui accordati secondo formule classiche, aiutando così la Banca Internazionale
-
+per la Ricostruzione e lo Sviluppo (denominata in seguito «la Banca») a realizzare i
+suoi obiettivi di sviluppo con il completamento della sua attività.
 RU 1992 2680; FF 1991 II 949
 1
 Traduzione dal testo originale inglese.
@@ -60,8 +62,6 @@ RU 1992 2570
 
 Cooperazione economica e tecnica
 
-per la Ricostruzione e lo Sviluppo (denominata in seguito «la Banca») a realizzare i
-suoi obiettivi di sviluppo con il completamento della sua attività.
 In tutte le proprie decisioni, l’Associazione s’ispira alle disposizioni del presente
 articolo.
 Art. II
@@ -99,14 +99,14 @@ alle disposizioni dell’Articolo XI, Sezione 4, o al giorno in cui il membro
 originario divenga membro, se lo diviene posteriormente; il secondo versamento, un anno dopo l’inizio delle operazioni dell’Associazione, e i versamenti seguenti durante ogni esercizio ulteriore, a intervalli di dodici mesi
 fino a concorrenza del versamento integrale del novanta per cento della
 sottoscrizione iniziale.
+(e) In sostituzione di qualsiasi parte della moneta di uno Stato membro versata o
+da versare all’Associazione, conformemente alle disposizioni del precedente
 2
 
-Associazione Internazionale di Sviluppo
+Associazione Internazionale di Sviluppo. Statuto
 
 0.979.3
 
-(e) In sostituzione di qualsiasi parte della moneta di uno Stato membro versata o
-da versare all’Associazione, conformemente alle disposizioni del precedente
 capoverso (d), o dell’Articolo IV, Sezione 2, e di cui l’Associazione non
 necessita per le proprie operazioni, l’Associazione accetta buoni o qualsiasi
 altra forma di obbligazioni, emessi dal Governo dello Stato membro o dal
@@ -188,7 +188,7 @@ provenga, a titolo di capitale, d’interesse o di altro onere, può essere util
 
 4
 
-Associazione Internazionale di Sviluppo
+Associazione Internazionale di Sviluppo. Statuto
 
 0.979.3
 
@@ -237,7 +237,8 @@ precedenti si applicano solo nei casi e nella misura in cui tale moneta non
 abbia costituito l’oggetto di un primo disborso o di una conversione nella
 moneta di un altro Stato membro.
 (b) Se la parità della moneta di uno Stato membro sia aumentata o se il corso di
-cambio della moneta di uno Stato membro abbia, secondo l’avviso dell’Associazione, subito un aumento importante all’interno dei territori di tale Stato membro, l’Associazione restituisce a quest’ultimo, entro un termine
+cambio della moneta di uno Stato membro abbia, secondo l’avviso dell’Associazione, subito un aumento importante all’interno dei territori di tale
+Stato membro, l’Associazione restituisce a quest’ultimo, entro un termine
 ragionevole, una somma nella sua moneta, corrispondente all’accrescimento
 di valore degli averi definiti in precedenza sotto (a).
 (c) L’Associazione può derogare alle disposizioni dei capoversi precedenti ove
@@ -271,7 +272,7 @@ in cui i mezzi di finanziamento sono forniti a un organismo ufficiale internazio
 cui territorio è situato il progetto formula obiezioni contro tale finanziamento, con la riserva che non occorre all’Associazione assicurarsi che i diversi
 6
 
-Associazione Internazionale di Sviluppo
+Associazione Internazionale di Sviluppo. Statuto
 
 0.979.3
 
@@ -364,7 +365,7 @@ Presidente, come pure gli altri agenti superiori e subalterni necessari per l’
 
 8
 
-Associazione Internazionale di Sviluppo
+Associazione Internazionale di Sviluppo. Statuto
 
 0.979.3
 
@@ -450,7 +451,7 @@ degli affari dell’Associazione.
 
 10
 
-Associazione Internazionale di Sviluppo
+Associazione Internazionale di Sviluppo. Statuto
 
 0.979.3
 
@@ -534,7 +535,7 @@ alla data in cui è ricevuta la notifica.
 
 12
 
-Associazione Internazionale di Sviluppo
+Associazione Internazionale di Sviluppo. Statuto
 
 0.979.3
 
@@ -616,7 +617,7 @@ disposizioni di detta Sezione 5 e tale Stato è considerato come membro
 dell’Associazione ai fini della Sezione 5, ma senza avere diritto di voto.
 14
 
-Associazione Internazionale di Sviluppo
+Associazione Internazionale di Sviluppo. Statuto
 
 0.979.3
 
@@ -705,7 +706,7 @@ accordato dagli Stati membri ai rappresentanti, funzionari e impiegati di
 rango analogo degli altri Stati membri.
 16
 
-Associazione Internazionale di Sviluppo
+Associazione Internazionale di Sviluppo. Statuto
 
 0.979.3
 
@@ -802,7 +803,7 @@ Accordo può entrare in vigore prima del 15 settembre 1960.
 
 18
 
-Associazione Internazionale di Sviluppo
+Associazione Internazionale di Sviluppo. Statuto
 
 0.979.3
 
@@ -860,12 +861,11 @@ Sezione 1.
 
 0.979.3
 
-Associazione Internazionale di Sviluppo
+Associazione Internazionale di Sviluppo. Statuto
 
 Allegato A
 
 Sottocrizioni iniziali
-
 (In milioni di dollari degli Stati Uniti)*
 Prima parte
 Australia
@@ -1026,7 +1026,7 @@ Total
 
 Cooperazione economica e tecnica
 
-Campo d’applicazione il 14 aprile 20114
+Campo d’applicazione il 20 giugno 20144
 Stati partecipanti
 
 Ratifica
@@ -1070,6 +1070,7 @@ Colombia
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
+Corea (Sud)
 
 2 febbraio
 15 ottobre
@@ -1108,6 +1109,7 @@ Congo (Kinshasa)
 9 dicembre
 8 novembre
 28 settembre
+18 maggio
 
 4
 
@@ -1152,6 +1154,7 @@ Entrata in vigore
 1977
 1963
 1963
+1961
 
 2 febbraio
 15 ottobre
@@ -1190,10 +1193,11 @@ Entrata in vigore
 9 dicembre
 8 novembre
 28 settembre
+18 maggio
 
-RU 1992 2701, 2005 2113 e 2011 1739.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+RU 1992 2680, 2005 2113, 2011 1739 e 2014 2393.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 1961
 1991
@@ -1232,10 +1236,11 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1977
 1963
 1963
+1961
 
 0.979.3
 
-Associazione Internazionale di Sviluppo
+Associazione Internazionale di Sviluppo. Statuto
 
 Stati partecipanti
 
@@ -1243,7 +1248,6 @@ Ratifica
 Dichiarazione di
 successione (S)
 
-Corea (Sud)
 Costa Rica
 Côte d’Ivoire
 Croazia
@@ -1287,8 +1291,8 @@ Islanda
 Isole Marshall
 Israele
 Italia
+Kazakstan
 
-18 maggio
 30 giugno
 11 marzo
 25 febbraio
@@ -1332,10 +1336,10 @@ Italia
 19 gennaio
 22 dicembre
 19 settembre
+23 luglio
 
 Entrata in vigore
 
-1961
 1961
 1963
 1993 S
@@ -1379,8 +1383,8 @@ Entrata in vigore
 1993
 1960
 1960
+1992
 
-18 maggio
 30 giugno
 11 marzo
 25 febbraio
@@ -1424,8 +1428,8 @@ Entrata in vigore
 19 gennaio
 22 dicembre
 24 settembre
+23 luglio
 
-1961
 1961
 1963
 1993
@@ -1469,6 +1473,7 @@ Entrata in vigore
 1993
 1960
 1960
+1992
 23
 
 0.979.3
@@ -1481,7 +1486,6 @@ Ratifica
 Dichiarazione di
 successione (S)
 
-Kazakstan
 Kenya
 Kirghizistan
 Kiribati
@@ -1493,6 +1497,7 @@ Lettonia
 Libano
 Liberia
 Libia
+Lituania
 Lussemburgo
 Macedonia
 Madagascar
@@ -1526,7 +1531,6 @@ Paraguay
 Perù
 Polonia
 
-23 luglio
 3 febbraio
 24 settembre
 2 ottobre
@@ -1538,6 +1542,7 @@ Polonia
 10 aprile
 28 marzo
 1° agosto
+23 settembre
 4 giugno
 25 febbraio
 25 settembre
@@ -1575,7 +1580,6 @@ Polonia
 
 Entrata in vigore
 
-1992
 1964
 1992
 1986
@@ -1587,6 +1591,7 @@ Entrata in vigore
 1962
 1962
 1961
+2011
 1964
 1993 S
 1963
@@ -1620,7 +1625,6 @@ Entrata in vigore
 1961
 1988
 
-23 luglio
 3 febbraio
 24 settembre
 2 ottobre
@@ -1632,6 +1636,7 @@ Entrata in vigore
 10 aprile
 28 marzo
 1° agosto
+23 settembre
 4 giugno
 25 febbraio
 25 settembre
@@ -1665,7 +1670,6 @@ Entrata in vigore
 30 agosto
 28 giugno
 
-1992
 1964
 1992
 1986
@@ -1677,6 +1681,7 @@ Entrata in vigore
 1962
 1962
 1961
+2011
 1964
 1993
 1963
@@ -1712,7 +1717,7 @@ Entrata in vigore
 
 0.979.3
 
-Associazione Internazionale di Sviluppo
+Associazione Internazionale di Sviluppo. Statuto
 
 Stati partecipanti
 
@@ -1744,6 +1749,7 @@ Sri Lanka
 Stati Uniti
 Sudafrica
 Sudan
+Sudan del Sud
 Svezia
 Svizzera
 Swaziland
@@ -1763,7 +1769,6 @@ Ungheria
 Uzbekistan
 Vanuatu
 Vietnam
-Yemen
 
 29 dicembre
 14 settembre
@@ -1789,6 +1794,7 @@ Yemen
 9 agosto
 12 ottobre
 25 agosto
+18 aprile
 21 giugno
 29 maggio
 22 settembre
@@ -1808,7 +1814,6 @@ Yemen
 24 settembre
 28 settembre
 27 luglio
-22 maggio
 
 Entrata in vigore
 
@@ -1836,6 +1841,7 @@ Entrata in vigore
 1960
 1960
 1960
+2012
 1960
 1992
 1969
@@ -1855,7 +1861,6 @@ Entrata in vigore
 1992
 1981
 1960
-1970
 
 29 dicembre
 24 settembre
@@ -1881,6 +1886,7 @@ Entrata in vigore
 24 settembre
 12 ottobre
 24 settembre
+18 aprile
 24 settembre
 29 maggio
 22 settembre
@@ -1900,7 +1906,6 @@ Entrata in vigore
 24 settembre
 28 settembre
 24 settembre
-22 maggio
 
 1992
 1960
@@ -1926,6 +1931,7 @@ Entrata in vigore
 1960
 1960
 1960
+2012
 1960
 1992
 1969
@@ -1945,7 +1951,6 @@ Entrata in vigore
 1992
 1981
 1960
-1970
 25
 
 0.979.3
@@ -1958,9 +1963,11 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Yemen
 Zambia
 Zimbabwe
 
+22 maggio
 23 settembre
 29 settembre
 
@@ -1968,11 +1975,14 @@ Zimbabwe
 
 Entrata in vigore
 
+1970
 1965
 1980
 
+22 maggio
 23 settembre
 29 settembre
 
+1970
 1965
 1980
