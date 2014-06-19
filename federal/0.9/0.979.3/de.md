@@ -4,8 +4,8 @@ sr: "0.979.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2680_2680_2680"
 title: "Abkommen vom 26. Januar 1960 über die Internationale Entwicklungsorganisation (mit Verzeichnis)"
 lang: "de"
-version: "2011-04-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2680_2680_2680/20110414/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2680_2680_2680-20110414-de-pdf-a.pdf"
+version: "2014-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2680_2680_2680/20140620/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2680_2680_2680-20140620-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 4. Oktober 19912
 Durch die Schweiz unterzeichnet und angenommen am 29. Mai 1992
 In Kraft getreten für die Schweiz am 29. Mai 1992
 
-(Stand am 14. April 2011)
+(Stand am 20. Juni 2014)
 
 Die Regierungen, in deren Namen dieses Abkommen unterzeichnet ist,
 in der Erwägung, –
@@ -35,6 +35,7 @@ dass eine Verstärkung des internationalen Flusses öffentlichen und privaten Ka
 das dem Ausbau der Produktionskräfte der Entwicklungsländer zugute kommt, das
 Erreichen dieser Ziele erleichtern würde –
 kommen hiermit wie folgt überein:
+
 Einführungsartikel
 Die Internationale Entwicklungsorganisation (im folgenden als «Organisation»
 bezeichnet) wird nach Massgabe der folgenden Bestimmungen errichtet, die auch
@@ -48,10 +49,9 @@ zu steigern und auf diese Weise den Lebensstandard zu heben; zu diesem Zweck
 stellt die Organisation insbesondere Finanzierungsmittel zur Deckung der wichtigsten Entwicklungsbedürfnisse dieser Gebiete zu Bedingungen bereit, die elastischer
 sind und die Zahlungsbilanz weniger belasten als die Bedingungen herkömmlicher
 Darlehen; hierdurch sollen die Entwicklungsziele der Internationalen Bank für
-
 AS 1992 2680; BBl 1991 II 1153
 1
-Übersetzung des englischen Originaltextes
+Übersetzung des englischen Originaltextes.
 2
 AS 1992 2570
 
@@ -59,7 +59,7 @@ AS 1992 2570
 
 0.979.3
 
-Wirtschaftliche und technische Zusammenarbeit
+Institutionen von Bretton Woods
 
 Wiederaufbau und Entwicklung (im folgenden als «Bank» bezeichnet) gefördert und
 ihre Tätigkeit ergänzt werden.
@@ -101,7 +101,7 @@ Abständen, bis der neunzigprozentige Teilbetrag der Erstzeichnung voll eingezah
 
 2
 
-Internationale Entwicklungsorganisation
+Internationale Entwicklungsorganisation. Abk.
 
 0.979.3
 
@@ -139,7 +139,7 @@ diesem Abkommen Zusatzzeichnungen genannt.
 
 0.979.3
 
-Wirtschaftliche und technische Zusammenarbeit
+Institutionen von Bretton Woods
 
 (b) Vorbehaltlich des Buchstaben (c) werden bei der Genehmigung von Zusatzzeichnungen die Beträge und die Bedingungen von der Organisation festgelegt.
 (c) Wird eine Zusatzzeichnung genehmigt, so ist jedem Mitglied Gelegenheit zu
@@ -178,7 +178,7 @@ erhalten hat, sowie die Beträge, welche hieraus als Kapitalrückzahlung, Zin-
 
 4
 
-Internationale Entwicklungsorganisation
+Internationale Entwicklungsorganisation. Abk.
 
 0.979.3
 
@@ -217,7 +217,7 @@ zur Zeit der Zeichnung geltenden Wert des von dem Mitglied gemäss
 
 0.979.3
 
-Wirtschaftliche und technische Zusammenarbeit
+Institutionen von Bretton Woods
 
 Artikel II Abschnitt 2 Buchstabe (d) in seiner Währung an die Organisation
 gezahlten Betrags und des gemäss diesem Buchstaben geleisteten Betrags
@@ -251,7 +251,7 @@ wird, in dessen oder deren Hoheitsgebieten das betreffende Vorhaben gelegen ist;
 
 6
 
-Internationale Entwicklungsorganisation
+Internationale Entwicklungsorganisation. Abk.
 
 0.979.3
 
@@ -294,7 +294,7 @@ Gebietskörperschaft eines Mitglieds oder solchen Hoheitsgebiets, für eine
 
 0.979.3
 
-Wirtschaftliche und technische Zusammenarbeit
+Institutionen von Bretton Woods
 
 mehrerer Mitglieder oder für eine öffentliche internationale oder regionale
 Organisation bereitstellen.
@@ -334,7 +334,7 @@ Ziele dieses Abkommens unparteiisch abzuwägen.
 
 8
 
-Internationale Entwicklungsorganisation
+Internationale Entwicklungsorganisation. Abk.
 
 Art. VI
 
@@ -372,7 +372,7 @@ Jahresversammlung des Gouverneursrats der Bank abgehalten.
 
 0.979.3
 
-Wirtschaftliche und technische Zusammenarbeit
+Institutionen von Bretton Woods
 
 (f) Der Gouverneursrat ist bei Anwesenheit einer Mehrheit von Gouverneuren,
 die mindestens zwei Drittel der gesamten Stimmrechte vertreten, beschlussfähig.
@@ -408,7 +408,7 @@ oder wenn alle Mitglieder, mit deren Stimmen er gewählt wurde, aus der Organisa
 Abgabe der Anzahl von Stimmen, zu deren Abgabe das Mitglied, das ihn ernannt hat, in der Organisation berechtigt ist. Jeder Direktor, der ein gewählter Direktor der Bank ist, hat das Recht zur Abgabe der Anzahl von Stimmen, zu deren Abgabe das oder die Mitglieder der Organisation, mit dessen
 10
 
-Internationale Entwicklungsorganisation
+Internationale Entwicklungsorganisation. Abk.
 
 0.979.3
 
@@ -445,7 +445,7 @@ noch ihr solche gewähren; dies schliesst jedoch nicht aus, dass die Organisa11
 
 0.979.3
 
-Wirtschaftliche und technische Zusammenarbeit
+Institutionen von Bretton Woods
 
 tion Mittel, die sie für ihre Finanzierungstätigkeit nicht benötigt, in Schuldtiteln der Bank anlegt.
 (b) Die Organisation kann mit der Bank Abmachungen über Einrichtungen, Personal und Dienstleistungen sowie über die Erstattung von Verwaltungskosten treffen, die von einer der beiden Organisationen im Interesse der anderen verauslagt worden sind.
@@ -480,7 +480,7 @@ Berichte, Übersichten und Veröffentlichungen.
 
 12
 
-Internationale Entwicklungsorganisation
+Internationale Entwicklungsorganisation. Abk.
 
 0.979.3
 
@@ -523,7 +523,7 @@ zu verstehen.
 
 0.979.3
 
-Wirtschaftliche und technische Zusammenarbeit
+Institutionen von Bretton Woods
 
 (c) Ist binnen sechs Monaten nach dem Erlöschen der Mitgliedschaft der Regierung oder innerhalb einer anderen zwischen der Organisation und der Regierung einvernehmlich festgesetzten Frist eine solche Vereinbarung nicht zustande gekommen, so gelten folgende Bestimmungen:
 (i) Die Regierung wird von jeder weiteren Zahlungsverpflichtung gegenüber der Organisation auf Grund ihrer Zeichnung befreit; sie hat jedoch
@@ -555,7 +555,7 @@ gegenüber der Organisation als Darlehensnehmer oder Bürge Verpflichtungen hat;
 
 14
 
-Internationale Entwicklungsorganisation
+Internationale Entwicklungsorganisation. Abk.
 
 0.979.3
 
@@ -599,7 +599,7 @@ betreffende Mitglied zuvor geregelt sind. Diese Verteilung wird zu den Zeitpunkt
 
 0.979.3
 
-Wirtschaftliche und technische Zusammenarbeit
+Institutionen von Bretton Woods
 
 vorgenommen, wie es der Organisation recht und billig erscheint. Die Verteilung an die einzelnen Mitglieder braucht in bezug auf die Art der zu verteilenden Vermögenswerte oder die Währungen, auf die sie lauten, nicht
 einheitlich zu erfolgen.
@@ -641,7 +641,7 @@ Die Archive der Organisation sind unverletzlich.
 
 16
 
-Internationale Entwicklungsorganisation
+Internationale Entwicklungsorganisation. Abk.
 
 0.979.3
 
@@ -682,7 +682,7 @@ ist; oder
 
 0.979.3
 
-Wirtschaftliche und technische Zusammenarbeit
+Institutionen von Bretton Woods
 
 (ii) deren einzige rechtliche Grundlage der Ausgabeort oder die Währung,
 in der dieses Papier ausgegeben oder zahlbar ist oder bezahlt wird, oder
@@ -724,7 +724,7 @@ kürzere Frist festgesetzt ist.
 
 18
 
-Internationale Entwicklungsorganisation
+Internationale Entwicklungsorganisation. Abk.
 
 Art. X
 
@@ -766,7 +766,7 @@ hinterlegt wird; jedoch kann keine Regierung Mitglied werden, solange dieses Abk
 
 0.979.3
 
-Wirtschaftliche und technische Zusammenarbeit
+Institutionen von Bretton Woods
 
 (c) Dieses Abkommen liegt für die Regierungen der im Verzeichnis A genannten Staaten bis zum Geschäftsschluss am 31. Dezember 1960 in der Hauptgeschäftsstelle der Bank zur Unterzeichnung auf; die Direktoren der Bank
 können jedoch die Zeit der Auflegung dieses Abkommens zur Unterzeichnung um höchstens sechs Monate verlängern, wenn es bis zu dem genannten
@@ -806,7 +806,7 @@ SR 0.120
 
 0.979.3
 
-Internationale Entwicklungsorganisation
+Internationale Entwicklungsorganisation. Abk.
 
 Verzeichnis A
 
@@ -859,7 +859,7 @@ Dollar der Vereinigten Staaten mit dem Gewicht und Feingehalt vom 1. Jan. 1960
 
 0.979.3
 
-Wirtschaftliche und technische Zusammenarbeit
+Institutionen von Bretton Woods
 
 Teil II
 Afghanistan
@@ -978,9 +978,9 @@ Gesamtsumme
 
 0.979.3
 
-Internationale Entwicklungsorganisation
+Internationale Entwicklungsorganisation. Abk.
 
-Geltungsbereich am 14. April 20114
+Geltungsbereich am 20. Juni 20144
 Vertragsstaaten
 
 Ratifikation
@@ -1026,6 +1026,7 @@ Ecuador
 El Salvador
 Eritrea
 Estland
+Fidschi
 
 2. Februar
 1961
@@ -1091,6 +1092,7 @@ Estland
 1994
 11. Oktober
 2008
+29. September 1972
 
 2. Februar
 1961
@@ -1155,16 +1157,19 @@ Estland
 1994
 11. Oktober
 2008
+29. September 1972
 
 4
 
-AS 1992 2703, 2005 2113 und 2011 1739. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+AS 1992 2703, 2005 2113, 2011 1739 und 2014 2393.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 23
 
 0.979.3
 
-Wirtschaftliche und technische Zusammenarbeit
+Institutionen von Bretton Woods
 
 Vertragsstaaten
 
@@ -1173,7 +1178,6 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Fidschi
 Finnland
 Frankreich
 Gabun
@@ -1217,8 +1221,8 @@ Kroatien
 Kuwait
 Laos
 Lesotho
+Lettland
 
-29. September 1972
 29. Dezember 1960
 30. Dezember 1960
 4. November 1963
@@ -1286,8 +1290,9 @@ Lesotho
 28. Oktober
 1963
 19. September 1968
+11. August
+1992
 
-29. September 1972
 29. Dezember 1960
 30. Dezember 1960
 4. November 1963
@@ -1354,12 +1359,14 @@ Lesotho
 28. Oktober
 1963
 19. September 1968
+11. August
+1992
 
 24
 
 0.979.3
 
-Internationale Entwicklungsorganisation
+Internationale Entwicklungsorganisation. Abk.
 
 Vertragsstaaten
 
@@ -1368,10 +1375,10 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Lettland
 Libanon
 Liberia
 Libyen
+Litauen
 Luxemburg
 Madagaskar
 Malawi
@@ -1413,14 +1420,13 @@ Russland
 Salomoninseln
 Sambia
 
-11. August
-1992
 10. April
 1962
 28. März
 1962
 1. August
 1961
+23. September 2011
 4. Juni
 1964
 25. September 1963
@@ -1487,14 +1493,13 @@ Sambia
 1980
 23. September 1965
 
-11. August
-1992
 10. April
 1962
 28. März
 1962
 1. August
 1961
+23. September 2011
 4. Juni
 1964
 25. September 1963
@@ -1562,7 +1567,7 @@ Sambia
 
 0.979.3
 
-Wirtschaftliche und technische Zusammenarbeit
+Institutionen von Bretton Woods
 
 Vertragsstaaten
 
@@ -1591,6 +1596,7 @@ St. Lucia
 St. Vincent und die Grenadinen
 Südafrika
 Sudan
+Südsudan
 Swasiland
 Syrien
 Tadschikistan
@@ -1613,6 +1619,7 @@ Vanuatu
 Vereinigte Arabische Emirate
 Vereinigte Staaten
 Vereinigtes Königreich
+Vietnam
 
 28. Juni
 1974
@@ -1649,6 +1656,8 @@ Vereinigtes Königreich
 1960
 25. August
 1960
+18. April
+2012
 22. September 1969
 28. Juni
 1962
@@ -1682,6 +1691,8 @@ Vereinigtes Königreich
 9. August
 1960
 14. September 1960
+27. Juli
+1960
 
 28. Juni
 1974
@@ -1716,6 +1727,8 @@ Vereinigtes Königreich
 12. Oktober
 1960
 24. September 1960
+18. April
+2012
 22. September 1969
 28. Juni
 1962
@@ -1748,36 +1761,34 @@ Vereinigtes Königreich
 23. Dezember 1981
 24. September 1960
 24. September 1960
+24. September 1960
 
 26
 
 0.979.3
 
-Internationale Entwicklungsorganisation
+Internationale Entwicklungsorganisation. Abk.
 
 Vertragsstaaten
 
 Ratifikation
 Nachfolgeerklärung (N)
 
-Vietnam
 Zentralafrikanische Republik
 Zypern
 
-27. Juli
 27. August
 2. März
 
 Inkrafttreten
 
-1960
 1963
 1962
 
-24. September 1960
 27. August
-1963
 2. März
+
+1963
 1962
 
 27
@@ -1786,4 +1797,4 @@ Inkrafttreten
 
 28
 
-Wirtschaftliche und technische Zusammenarbeit
+Institutionen von Bretton Woods
