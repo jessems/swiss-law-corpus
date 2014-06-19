@@ -4,8 +4,8 @@ sr: "0.979.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2680_2680_2680"
 title: "Statuts de l'Association Internationale de Développement, du 26 janvier 1960 (avec annexe)"
 lang: "fr"
-version: "2011-04-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2680_2680_2680/20110414/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2680_2680_2680-20110414-fr-pdf-a.pdf"
+version: "2014-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2680_2680_2680/20140620/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2680_2680_2680-20140620-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvés par l’Assemblée fédérale le 4 octobre 19912
 Signés et acceptés par la Suisse le 29 mai 1992
 Entrés en vigueur pour la Suisse le 29 mai 1992
 
-(Etat le 14 avril 2011)
+(Etat le 20 juin 2014)
 
 Les Gouvernements aux noms desquels est signé le présent Accord,
 vu
@@ -36,6 +36,7 @@ que la réalisation de ces objectifs serait facilitée par une augmentation de l
 international de capitaux publics et privés destinés à la mise en valeur des ressources
 des pays les moins avancés,
 conviennent par les présentes de ce qui suit:
+
 Art. introductif
 L’Association Internationale de Développement (dénommée ci-après «l’Association») est instituée et fonctionnera conformément aux dispositions suivantes:
 Art. I
@@ -49,8 +50,7 @@ leur fournissant notamment, afin de faire face à leurs besoins importants en ma
 de développement, des moyens financiers à des conditions plus souples et d’un poids
 moins lourd sur la balance des paiements que celles de prêts consentis selon des
 formules classiques, aidant ainsi la Banque Internationale pour la Reconstruction et
-le Développement (dénommée ci-après «la Banque») à atteindre ses objectifs de
-développement en complétant ses activités.
+
 RO 1992 2680; FF 1991 II 1121
 1
 Traduction du texte original anglais.
@@ -63,6 +63,8 @@ RO 1992 2570
 
 Institutions de Bretton Woods
 
+le Développement (dénommée ci-après «la Banque») à atteindre ses objectifs de
+développement en complétant ses activités.
 Dans toutes ses décisions, l’Association s’inspirera des dispositions du présent
 Article.
 Art. II
@@ -120,21 +122,20 @@ après le début des opérations de l’Association, et les versements suivants
 pendant chaque exercice ultérieur à intervalles de douze mois jusqu’à
 concurrence du règlement intégral des 90 % de la souscription initiale.
 
+Association Internationale de Développement. Statuts
+
+0.979.3
+
 e)
 
 En remplacement de toute partie de la monnaie d’un Etat-membre versée ou
 à verser à l’Association conformément aux dispositions de l’al. (d) ci-dessus,
-ou de l’art. IV, section 2, et dont l’Association n’a pas besoin pour ses opé-
-
-Association Internationale de Développement
-
-0.979.3
-
-rations, celle-ci acceptera des bons, ou toute autre forme d’obligations, émis
+ou de l’art. IV, section 2, et dont l’Association n’a pas besoin pour ses opérations, celle-ci acceptera des bons, ou toute autre forme d’obligations, émis
 par le gouvernement de l’Etat-membre ou par le dépositaire désigné par lui;
 ces titres seront incessibles, ne porteront pas intérêts, et seront payables à
 vue pour leur valeur nominale par inscription au crédit du compte ouvert à
 l’Association auprès du dépositaire désigné.
+
 f)
 
 Aux fins d’application du présent Accord, l’Association considérera comme
@@ -175,17 +176,17 @@ n’importe quel moment, à condition qu’une majoration particulière ne soit
 prise en considération qu’à la demande de l’Etat-membre intéressé. Les
 souscriptions qui répondent aux dispositions de la présente section sont dénommées ci-après souscriptions additionnelles.
 
-b)
-
-Sous réserve des dispositions de l’al. (c) ci-après, l’Association déterminera
-le montant, les modalités et les conditions des souscriptions additionnelles
-autorisées par elle.
-
 3
 
 0.979.3
 
 Institutions de Bretton Woods
+
+b)
+
+Sous réserve des dispositions de l’al. (c) ci-après, l’Association déterminera
+le montant, les modalités et les conditions des souscriptions additionnelles
+autorisées par elle.
 
 c)
 
@@ -240,14 +241,14 @@ l’art. II, section 2 (d) en paiement de la fraction de 90 % payable en monnaie
 dudit membre, ainsi que la monnaie qui en proviendrait, à titre de principal,
 d’intérêt ou d’autres charges, peut être utilisée par l’Association pour régler
 les dépenses administratives qu’elle encourt sur les territoires dudit membre,
-et, dans la mesure compatible avec une saine politique monétaire, pour payer
-des biens et services produits dans les territoires dudit membre et nécessaires
-à l’exécution de projets que l’Association finance sur ces territoires; en outre, ladite monnaie sera librement convertible ou autrement utilisable pour
 
-Association Internationale de Développement
+Association Internationale de Développement. Statuts
 
 0.979.3
 
+et, dans la mesure compatible avec une saine politique monétaire, pour payer
+des biens et services produits dans les territoires dudit membre et nécessaires
+à l’exécution de projets que l’Association finance sur ces territoires; en outre, ladite monnaie sera librement convertible ou autrement utilisable pour
 des projets financés par l’Association et exécutés en dehors des territoires du
 membre à la date et dans la mesure où le membre et l’Association conviennent que la situation économique et financière du membre le justifie.
 b)
@@ -291,14 +292,13 @@ conformément aux dispositions du présent alinéa, qu’il s’agisse ou non
 d’effets libellés en lesdites monnaies et acceptés conformément à l’art. II,
 section 2 (e), étant prévu toutefois que les dispositions précédentes ne sont
 applicables que dans les cas et dans la mesure où ladite monnaie n’a pas fait
-l’objet d’un premier débours ou d’un échange contre la monnaie d’un Etatmembre.
-
 5
 
 0.979.3
 
 Institutions de Bretton Woods
 
+l’objet d’un premier débours ou d’un échange contre la monnaie d’un Etatmembre.
 b)
 
 Si la parité de la monnaie d’un Etat-membre a augmenté ou si le taux de
@@ -357,12 +357,12 @@ e)
 L’Association ne fournira pas de moyens de financement pour un projet si
 l’Etat-membre sur les territoires duquel se situe ledit projet élève des objections contre ce financement, sous réserve qu’il ne sera pas nécessaire pour
 l’Association de s’assurer que les divers membres n’élèvent pas d’objection
-dans le cas où les moyens de financement sont fournis à un organisme officiel international ayant vocation pour l’ensemble ou une région du monde.
 
-Association Internationale de Développement
+Association Internationale de Développement. Statuts
 
 0.979.3
 
+dans le cas où les moyens de financement sont fournis à un organisme officiel international ayant vocation pour l’ensemble ou une région du monde.
 f)
 
 L’Association n’imposera pas de conditions tendant à ce que les sommes
@@ -412,16 +412,17 @@ au gouvernement d’un territoire couvert par une affiliation à l’Association
 une subdivision politique de l’un ou de l’autre, à une entité publique ou privée sur les territoires d’un ou de plusieurs Etats-membres, ou à un organisme
 officiel international ayant vocation pour l’ensemble ou une région du monde.
 
+7
+
+0.979.3
+
+Institutions de Bretton Woods
+
 d)
 
 Dans le cas d’un prêt consenti à une entité autre qu’un Etat-membre, l’Association pourra, à sa discrétion, exiger une ou plusieurs garanties appropriées, gouvernementales ou autres.
 
-7
-
-0.979.3
 e)
-
-Institutions de Bretton Woods
 
 Dans des cas exceptionnels, l’Association pourra ouvrir des crédits en devises destinés à régler des dépenses locales.
 
@@ -459,7 +460,7 @@ considérations économiques seront impartialement pesées afin d’atteindre le
 
 8
 
-Association Internationale de Développement
+Association Internationale de Développement. Statuts
 
 Art. VI
 
@@ -582,7 +583,7 @@ l’ayant nommé. Tout Administrateur, qui est un Administrateur élu de la
 Banque, disposera du nombre de voix attribuées dans l’Association à l’Etatmembre ou aux Etats-membres dont les votes ont contribué à son élection à
 la Banque. Tout Administrateur usera en bloc les voix dont il disposera.
 
-Association Internationale de Développement
+Association Internationale de Développement. Statuts
 
 0.979.3
 
@@ -705,7 +706,7 @@ net de l’Association, compte dûment tenu des fonds à affecter aux réserves 
 
 12
 
-Association Internationale de Développement
+Association Internationale de Développement. Statuts
 
 Art. VII
 
@@ -798,7 +799,7 @@ des souscriptions de tous les Etats-membres.
 
 14
 
-Association Internationale de Développement
+Association Internationale de Développement. Statuts
 
 d)
 
@@ -894,7 +895,7 @@ l’Association:
 
 16
 
-Association Internationale de Développement
+Association Internationale de Développement. Statuts
 
 (i)
 
@@ -1010,7 +1011,7 @@ par le Président de la Cour Permanente Internationale de Justice ou par telle
 autre autorité désignée par le règlement adopté par l’Association. Le surarbitre aura pleins pouvoirs pour régler toutes les questions de procédure sur
 lesquelles les parties seraient en désaccord.
 
-Association Internationale de Développement
+Association Internationale de Développement. Statuts
 
 Art. XI
 
@@ -1098,12 +1099,11 @@ RS 0.120
 
 0.979.3
 
-Association Internationale de Développement
+Association Internationale de Développement. Statuts
 
 Annexe A
 
 Souscriptions initiales
-
 (en millions de dollars des Etats-Unis)*
 Première Partie
 Allemagne
@@ -1265,7 +1265,7 @@ Total
 
 Institutions de Bretton Woods
 
-Champ d’application le 14 avril 20114
+Champ d’application le 20 juin 20144
 Etats parties
 
 Acceptation5
@@ -1308,6 +1308,8 @@ Chypre
 Colombie
 Comores
 Congo (Brazzaville)
+Congo (Kinshasa)
+Corée (Sud)
 
 2 février
 12 octobre
@@ -1345,6 +1347,8 @@ Congo (Brazzaville)
 16 juin
 9 décembre
 8 novembre
+28 septembre
+18 mai
 
 4
 
@@ -1390,6 +1394,8 @@ Entrée en vigueur
 1961
 1977
 1963
+1963
+1961
 
 2 février
 12 octobre
@@ -1427,6 +1433,8 @@ Entrée en vigueur
 16 juin
 9 décembre
 8 novembre
+28 septembre
+18 mai
 
 1961
 1960
@@ -1464,15 +1472,17 @@ Entrée en vigueur
 1961
 1977
 1963
+1963
+1961
 
-RO 1992 2702, 2005 2113 et 2011 1739.
+RO 1992 2680, 2005 2113, 2011 1739, 2014 2393.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 La date de l’acceptation est aussi la date de la signature.
 
 0.979.3
 
-Association Internationale de Développement
+Association Internationale de Développement. Statuts
 
 Etats parties
 
@@ -1480,8 +1490,6 @@ Acceptation
 Déclaration de
 succession (S)
 
-Congo (Kinshasa)
-Corée (Sud)
 Costa Rica
 Côte d'Ivoire
 Croatie
@@ -1523,9 +1531,10 @@ Irlande
 Islande
 Israël
 Italie
+Japon
+Jordanie
+Kazakhstan
 
-28 septembre
-18 mai
 30 juin
 11 mars
 25 février
@@ -1567,11 +1576,12 @@ Italie
 19 mai
 22 décembre
 19 septembre
+27 décembre
+4 octobre
+23 juillet
 
 Entrée en vigueur
 
-1963
-1961
 1961
 1963
 1993 S
@@ -1613,9 +1623,10 @@ Entrée en vigueur
 1961
 1960
 1960
+1960
+1960
+1992
 
-28 septembre
-18 mai
 30 juin
 11 mars
 25 février
@@ -1657,9 +1668,10 @@ Entrée en vigueur
 19 mai
 22 décembre
 24 septembre
+27 décembre
+4 octobre
+23 juillet
 
-1963
-1961
 1961
 1963
 1993
@@ -1701,7 +1713,9 @@ Entrée en vigueur
 1961
 1960
 1960
-
+1960
+1960
+1992
 23
 
 0.979.3
@@ -1716,9 +1730,6 @@ succession (S)
 
 Entrée en vigueur
 
-Japon
-Jordanie
-Kazakhstan
 Kenya
 Kirghizistan
 Kiribati
@@ -1730,6 +1741,7 @@ Lettonie
 Liban
 Libéria
 Libye
+Lituanie
 Luxembourg
 Macédoine
 Madagascar
@@ -1759,12 +1771,10 @@ Ouzbékistan
 Pakistan
 Palaos
 Panama
+Papouasie-Nouvelle-Guinée
+Paraguay
+Pays-Bas
 
-27 décembre 1960
-4 octobre
-1960
-23 juillet
-1992
 3 février
 1964
 24 septembre 1992
@@ -1784,6 +1794,7 @@ Panama
 1962
 1er août
 1961
+23 septembre 2011
 4 juin
 1964
 25 février
@@ -1827,12 +1838,13 @@ Panama
 1960
 16 décembre 1997
 1er septembre 1961
+9 octobre
+1975
+10 février
+1961
+30 juin
+1961
 
-27 décembre 1960
-4 octobre
-1960
-23 juillet
-1992
 3 février
 1964
 24 septembre 1992
@@ -1852,6 +1864,7 @@ Panama
 1962
 1er août
 1961
+23 septembre 2011
 4 juin
 1964
 25 février
@@ -1893,12 +1906,18 @@ Panama
 24 septembre 1960
 16 décembre 1997
 1er septembre 1961
+9 octobre
+1975
+10 février
+1961
+30 juin
+1961
 
 24
 
 0.979.3
 
-Association Internationale de Développement
+Association Internationale de Développement. Statuts
 
 Etats parties
 
@@ -1906,9 +1925,6 @@ Acceptation
 Déclaration de
 succession (S)
 
-Papouasie-Nouvelle-Guinée
-Paraguay
-Pays-Bas
 Pérou
 Philippines
 Pologne
@@ -1933,6 +1949,7 @@ Slovaquie
 Slovénie
 Somalie
 Soudan
+Soudan du Sud
 Sri Lanka
 Suède
 Suisse
@@ -1949,10 +1966,10 @@ Trinité-et-Tobago
 Tunisie
 Turquie
 Tuvalu
+Ukraine
+Vanuatu
+Vietnam
 
-9 octobre
-10 février
-30 juin
 30 août
 28 octobre
 28 juin
@@ -1977,6 +1994,7 @@ Tuvalu
 25 février
 31 août
 25 août
+18 avril
 27 juin
 21 juin
 29 mai
@@ -1993,12 +2011,12 @@ Tuvalu
 30 décembre
 22 décembre
 24 juin
+27 mai
+28 septembre
+27 juillet
 
 Entrée en vigueur
 
-1975
-1961
-1961
 1961
 1960
 1988
@@ -2023,6 +2041,7 @@ Entrée en vigueur
 1993 S
 1962
 1960
+2012
 1961
 1960
 1992
@@ -2039,10 +2058,10 @@ Entrée en vigueur
 1960
 1960
 2010
+2004
+1981
+1960
 
-9 octobre
-10 février
-30 juin
 30 août
 28 octobre
 28 juin
@@ -2067,6 +2086,7 @@ Entrée en vigueur
 25 février
 31 août
 24 septembre
+18 avril
 27 juin
 24 septembre
 29 mai
@@ -2083,10 +2103,10 @@ Entrée en vigueur
 30 décembre
 22 décembre
 24 juin
+27 mai
+28 septembre
+24 septembre
 
-1975
-1961
-1961
 1961
 1960
 1988
@@ -2111,6 +2131,7 @@ Entrée en vigueur
 1993
 1962
 1960
+2012
 1961
 1960
 1992
@@ -2127,7 +2148,9 @@ Entrée en vigueur
 1960
 1960
 2010
-
+2004
+1981
+1960
 25
 
 0.979.3
@@ -2140,41 +2163,20 @@ Acceptation
 Déclaration de
 succession (S)
 
-Ukraine
-Vanuatu
-Vietnam
+Entrée en vigueur
+
 Yémen
 Zambie
 Zimbabwe
 
-27 mai
-28 septembre
-27 juillet
 22 mai
-23 septembre
-29 septembre
+1970
+23 septembre 1965
+29 septembre 1980
+
+22 mai
+1970
+23 septembre 1965
+29 septembre 1980
 
 26
-
-Entrée en vigueur
-
-2004
-1981
-1960
-1970
-1965
-1980
-
-27 mai
-28 septembre
-24 septembre
-22 mai
-23 septembre
-29 septembre
-
-2004
-1981
-1960
-1970
-1965
-1980
