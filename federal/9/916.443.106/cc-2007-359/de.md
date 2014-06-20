@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2014-06-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140613/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140613-de-pdf-a.pdf"
+version: "2014-06-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140621/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140621-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 13. Juni 2014)
+vom 16. Mai 2007 (Stand am 21. Juni 2014)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -232,8 +232,8 @@ Beschluss 2011/163/EU der Kommission vom 16. März 2011
 zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
 vom 17.3.2011, S. 40;
-zuletzt geändert durch Durchführungsbeschluss 2013/422/EU,
-ABl. L 209 vom 3.8.2013, S. 21.
+zuletzt geändert durch Durchführungsbeschluss 2014/355/EU,
+ABl. L 175 vom 14.6.2014, S. 32.
 
 2. Fleischerzeugnisse;
 behandelte Mägen, Blasen
@@ -264,8 +264,8 @@ vom 11. Nov. 2013 (AS 2013 4089), vom 13. Nov. 2013 (AS 2013 4093), vom 11. Dez.
 2013 (AS 2013 5345), vom 7. Jan. 2014 (AS 2014 203), vom 24. Jan. 2014 (AS 2014
 391), vom 18. Febr. 2014 (AS 2014 509), vom 4. März 2014 (AS 2014 567), vom 13.
 März 2014 (AS 2014 705), vom 2. April 2014 (AS 2014 873), vom 15. Mai 2014 (AS
-2014 1209), vom 26. Mai 2014 (AS 2014 1265) und vom 12. Juni 2014, in Kraft seit 13.
-Juni 2014 (AS 2014 1711).
+2014 1209), vom 26. Mai 2014 (AS 2014 1265), vom 12. Juni 2014 (AS 2014 1711) und
+vom 19. Juni 2014, in Kraft seit 21. Juni 2014 (AS 2014 1887).
 
 916.443.106
 
@@ -285,8 +285,8 @@ Beschluss 2011/163/EU der Kommission vom 16. März 2011
 zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
 vom 17.3.2011, S. 40;
-zuletzt geändert durch Durchführungsbeschluss 2013/422/EU,
-ABl. L 209 vom 3.8.2013, S. 21.
+zuletzt geändert durch Durchführungsbeschluss 2014/355/EU,
+ABl. L 175 vom 14.6.2014, S. 32.
 3. Equiden; Equidensperma,
 -eizellen und -embryonen
 
@@ -321,8 +321,8 @@ Beschluss 2011/163/EU der Kommission vom 16. März 2011
 zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
 vom 17.3.2011, S. 40;
-zuletzt geändert durch Durchführungsbeschluss 2013/422/EU,
-ABl. L 209 vom 3.8.2013, S. 21.
+zuletzt geändert durch Durchführungsbeschluss 2014/355/EU,
+ABl. L 175 vom 14.6.2014, S. 32.
 
 5. Rinderembryonen
 
@@ -410,8 +410,8 @@ Beschluss 2011/163/EU der Kommission vom 16. März 2011
 zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
 vom 17.3.2011, S. 40;
-zuletzt geändert durch Durchführungsbeschluss 2013/422/EU,
-ABl. L 209 vom 3.8.2013, S. 21.
+zuletzt geändert durch Durchführungsbeschluss 2014/355/EU,
+ABl. L 175 vom 14.6.2014, S. 32.
 
 6
 
@@ -439,8 +439,8 @@ Beschluss 2011/163/EU der Kommission vom 16. März 2011
 zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
 vom 17.3.2011, S. 40;
-zuletzt geändert durch Durchführungsbeschluss 2013/422/EU,
-ABl. L 209 vom 3.8.2013, S. 21.
+zuletzt geändert durch Durchführungsbeschluss 2014/355/EU,
+ABl. L 175 vom 14.6.2014, S. 32.
 
 13. tierische Nebenprodukte
 
@@ -492,8 +492,8 @@ Landwirtschaftliche Produktion
 
 EU-Erlass
 
-zuletzt geändert durch Durchführungsbeschluss 2013/422/EU,
-ABl. L 209 vom 3.8.2013, S. 21.
+zuletzt geändert durch Durchführungsbeschluss 2014/355/EU,
+ABl. L 175 vom 14.6.2014, S. 32.
 15. Fische, Weichtiere und
 Krebstiere der Aquakultur
 und ihre Erzeugnisse sowie
@@ -517,8 +517,8 @@ Beschluss 2011/163/EU der Kommission vom 16. März 2011
 zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
 vom 17.3.2011, S. 40;
-zuletzt geändert durch Durchführungsbeschluss 2013/422/EU,
-ABl. L 209 vom 3.8.2013, S. 21.
+zuletzt geändert durch Durchführungsbeschluss 2014/355/EU,
+ABl. L 175 vom 14.6.2014, S. 32.
 
 16. Fischereierzeugnisse,
 Muscheln, Stachelhäuter,
