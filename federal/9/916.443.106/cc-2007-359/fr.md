@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2014-06-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140613/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140613-fr-pdf-a.pdf"
+version: "2014-06-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140621/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140621-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 13 juin 2014)
+du 16 mai 2007 (Etat le 21 juin 2014)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -246,7 +246,7 @@ relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
 modifiée en dernier lieu par la décision d’exécution
-2013/422/UE, JO L 209 du 3.8.2013, p. 21.
+2014/355/UE, JO L 175 du 14.6.2014, p. 32.
 
 20
 
@@ -264,8 +264,8 @@ du 6 nov. 2013 (RO 2013 4005), du 11 nov. 2013 (RO 2013 4089), du 13 nov. 2013
 (RO 2013 4093), du 11 déc. 2013 (RO 2013 5345), du 7 janv. 2014 (RO 2014 203),
 du 24 janv. 2014 (RO 2014 391), du 18 fév. 2014 (RO 2014 509), du 4 mars 2014
 (RO 2014 567), du 13 mars 2014 (RO 2014 705), du 2 avr. 2014 (RO 2011 873), du
-15 mai 2014 (RO 2014 1209), du 26 mai 2014 (RO 2014 1265) et du 12 juin 2014, en
-vigueur depuis le 13 juin 2014 (RO 2014 1711).
+15 mai 2014 (RO 2014 1209), du 26 mai 2014 (RO 2014 1265), du 12 juin 2014
+(RO 2014 1711) et du 19 juin 2014, en vigueur depuis le 21 juin 2014 (RO 2014 1887).
 
 916.443.106
 
@@ -299,7 +299,7 @@ relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
 modifiée en dernier lieu par la décision d’exécution
-2013/422/UE, JO L 209 du 3.8.2013, p. 21.
+2014/355/UE, JO L 175 du 14.6.2014, p. 32.
 
 3. équidés; sperme, ovules et
 embryons de l’espèce équine
@@ -334,7 +334,7 @@ relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
 modifiée en dernier lieu par la décision d’exécution
-2013/422/UE, JO L 209 du 3.8.2013, p. 21.
+2014/355/UE, JO L 175 du 14.6.2014, p. 32.
 
 5. embryons d’animaux
 de l’espèce bovine
@@ -428,7 +428,7 @@ relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
 modifiée en dernier lieu par la décision d’exécution
-2013/422/UE, JO L 209 du 3.8.2013, p. 21.
+2014/355/UE, JO L 175 du 14.6.2014, p. 32.
 
 6
 
@@ -457,7 +457,7 @@ relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
 modifiée en dernier lieu par la décision d’exécution
-2013/422/UE, JO L 209 du 3.8.2013, p. 21.
+2014/355/UE, JO L 175 du 14.6.2014, p. 32.
 
 13. sous-produits animaux
 
@@ -512,7 +512,7 @@ Production agricole
 Texte législatif de l’UE
 
 modifiée en dernier lieu par la décision d’exécution
-2013/422/UE, JO L 209 du 3.8.2013, p. 21.
+2014/355/UE, JO L 175 du 14.6.2014, p. 32.
 15. poissons, mollusques,
 crustacés d’aquaculture,
 produits de ces animaux et
@@ -537,7 +537,7 @@ relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
 modifiée en dernier lieu par la décision d’exécution
-2013/422/UE, JO L 209 du 3.8.2013, p. 21.
+2014/355/UE, JO L 175 du 14.6.2014, p. 32.
 
 16. produits de la pêche,
 mollusques bivalves,

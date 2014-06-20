@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2014-06-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140613/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140613-it-pdf-a.pdf"
+version: "2014-06-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140621/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140621-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 13 giugno 2014)
+del 16 maggio 2007 (Stato 21 giugno 2014)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -238,7 +238,7 @@ Decisione 2011/163/UE della Commissione, del
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
 del Consiglio, GU L 70 del 17.3.2011, pag. 40;
 modificata in ultimo dalla decisione di esecuzione
-2013/422/UE, GU L 209 del 3.8.2013, pag. 21.
+2014/355/UE, GU L 175 del 14.6.2014, pag. 32.
 
 2. prodotti a base di carne;
 stomaci, vesciche e intestini
@@ -268,8 +268,8 @@ giu. 2012 (RU 2012 3469), del 16 nov. 2012 (RU 2012 6439), del 28 feb. 2013 (RU 
 2013 (RU 2013 4093), dell’11 dic. 2013 (RU 2013 5345), del 7 gen. 2014 (RU 2014 203),
 del 24 gen. 2014 (RU 2014 391), del 18 feb. 2014 (RU 2014 509), del 4 mar. 2014
 (RU 2014 567), del 13 mar. 2014 (RU 2014 705), del 2 apr. 2014 (RU 2014 873),
-del 15 mag. 2014 (RU 2014 1209), del 26 mag. 2014 (RU 2014 1265) e del 12 giu. 2014,
-in vigore dal 13 giu. 2014 (RU 2014 1711).
+del 15 mag. 2014 (RU 2014 1209), del 26 mag. 2014 (RU 2014 1265), del 12 giu. 2014
+(RU 2014 1711) e del 19 giu. 2014, in vigore dal 21 giu. 2014 (RU 2014 1887).
 
 916.443.106
 
@@ -293,7 +293,7 @@ Decisione 2011/163/UE della Commissione, del
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
 del Consiglio, GU L 70 del 17.3.2011, pag. 40;
 modificata in ultimo dalla decisione di esecuzione
-2013/422/UE, GU L 209 del 3.8.2013, pag. 21.
+2014/355/UE, GU L 175 del 14.6.2014, pag. 32.
 3. equidi; sperma, ovuli ed
 embrioni della specie equina
 
@@ -324,7 +324,7 @@ Decisione 2011/163/UE della Commissione, del
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
 del Consiglio, GU L 70 del 17.3.2011, pag. 40;
 modificata in ultimo dalla decisione di esecuzione
-2013/422/UE, GU L 209 del 3.8.2013, pag. 21.
+2014/355/UE, GU L 175 del 14.6.2014, pag. 32.
 
 5. embrioni di bovini
 
@@ -417,7 +417,7 @@ Decisione 2011/163/UE della Commissione, del
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
 del Consiglio, GU L 70 del 17.3.2011, pag. 40;
 modificata in ultimo dalla decisione di esecuzione
-2013/422/UE, GU L 209 del 3.8.2013, pag. 21.
+2014/355/UE, GU L 175 del 14.6.2014, pag. 32.
 
 6
 
@@ -444,7 +444,7 @@ Decisione 2011/163/UE della Commissione, del
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
 del Consiglio, GU L 70 del 17.3.2011, pag. 40;
 modificata in ultimo dalla decisione di esecuzione
-2013/422/UE, GU L 209 del 3.8.2013, pag. 21.
+2014/355/UE, GU L 175 del 14.6.2014, pag. 32.
 
 13. sottoprodotti di origine
 animale
@@ -500,7 +500,7 @@ Produzione agricola
 Testo normativo dell’UE
 
 modificata in ultimo dalla decisione di esecuzione
-2013/422/UE, GU L 209 del 3.8.2013, pag. 21.
+2014/355/UE, GU L 175 del 14.6.2014, pag. 32.
 15. pesci, molluschi, crostacei d’acquacoltura, prodotti
 di questi animali e animali
 acquatici ornamentali
@@ -520,7 +520,7 @@ Decisione 2011/163/UE della Commissione, del
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
 del Consiglio, GU L 70 del 17.3.2011, pag. 40;
 modificata in ultimo dalla decisione di esecuzione
-2013/422/UE, GU L 209 del 3.8.2013, pag. 21.
+2014/355/UE, GU L 175 del 14.6.2014, pag. 32.
 
 16. prodotti della pesca,
 molluschi bivalvi, echinodermi, tunicati e gasteropodi
@@ -1000,8 +1000,6 @@ di origine animale da paesi terzi, GU L 285 dell’1.11.2003,
 pag. 38;
 modificata in ultimo dalla decisione 2004/414/CE, GU L 151
 del 30.4.2004, pag. 65.
-Decisione 2007/453/CE della Commissione, del
-29 giugno 2007, che fissa la qualifica sanitaria con riguardo
 
 14
 
@@ -1013,6 +1011,8 @@ Categoria
 
 Testo normativo dell’UE
 
+Decisione 2007/453/CE della Commissione, del
+29 giugno 2007, che fissa la qualifica sanitaria con riguardo
 alla BSE di uno Stato membro, di un paese terzo o di una
 delle loro regioni sulla base del loro rischio di BSE, GU L 172
 del 30.6.2007, pag. 84;
