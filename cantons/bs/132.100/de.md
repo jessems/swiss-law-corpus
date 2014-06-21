@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "132.100"
 title: "Gesetz über Wahlen und Abstimmungen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/132.100/versions/2007/show_as_json"
+version: "2014-06-22"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/132.100/versions/2971/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3739"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über Wahlen und Abstimmungen[^1]
 
 (Wahlgesetz)
 
-Vom 21. April 1994 (Stand 1. Januar 2012)
+Vom 21. April 1994 (Stand 22. Juni 2014)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -43,9 +43,9 @@ beschliesst:[^3]
 
 <sup>2</sup> Wer statt des Heimatscheins einen anderen Ausweis (Heimatausweis, Interimsschein usw.) hinterlegt, begründet politischen Wohnsitz nur mit dem Nachweis, dass er am Ort, wo der Heimatschein liegt, nicht im Stimmregister eingetragen ist.
 
-###### § 3 Stimmberechtigung
+###### § 3 \* Stimmberechtigung
 
-<sup>1</sup> Stimmberechtigt ist, wer das 18. Altersjahr zurückgelegt hat und nicht nach Art. 369 ZGB entmündigt ist.
+<sup>1</sup> Stimmberechtigt ist, wer das 18. Altersjahr zurückgelegt hat und nicht wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft steht oder durch eine vorsorgebeauftragte Person vertreten wird. \*
 
 ###### § 4 Stimmregister
 
@@ -688,11 +688,11 @@ Beim Regierungsrat kann Beschwerde erhoben werden:
 
 <sup>1</sup> Wird durch Aufhebung einer Wahl oder Abstimmung deren Wiederholung erforderlich, so sind unverzüglich die entsprechenden Anordnungen zu treffen.
 
-###### § 87 \* Ausübung des Mandates
+###### § 87 Ausübung des Mandates
 
-<sup>1</sup> Die gemäss § 56 gewählten Mitglieder des Grossen Rates haben bis zur Aufhebung der Wahl Sitz und Stimme.
+<sup>1</sup> Die gemäss § 56 gewählten Mitglieder des Grossen Rates haben bis zur Aufhebung der Wahl Sitz und Stimme. \*
 
-<sup>2</sup> In den übrigen Fällen üben die Gewählten ihr Amt erst aus, wenn ihre Wahl rechtskräftig für gültig erklärt worden ist.
+<sup>2</sup> In den übrigen Fällen üben die Gewählten ihr Amt bis zur Aufhebung der Wahl aus, sofern der gemäss § 81 oder § 84 erhobenen Beschwerde nicht die aufschiebende Wirkung erteilt wird. \*
 
 # 7. Abschnitt: Schlussbestimmungen
 
@@ -724,7 +724,7 @@ KB 16.11.1994
 | 15.11.2006 | 13.07.2006 | § 31 Abs. 1, lit. d) | aufgehoben | - |
 | 15.11.2006 | 13.07.2006 | § 82 | totalrevidiert | - |
 | 15.11.2006 | 13.07.2006 | § 84 | totalrevidiert | - |
-| 15.11.2006 | 13.07.2006 | § 87 | totalrevidiert | - |
+| 15.11.2006 | 13.07.2006 | § 87 Abs. 1 | geändert | - |
 | 27.06.2007 | 13.09.2007 | § 4 Abs. 3 | geändert | - |
 | 27.06.2007 | 13.09.2007 | § 4 Abs. 4 | geändert | - |
 | 27.06.2007 | 13.09.2007 | § 5 Abs. 3 | geändert | - |
@@ -763,12 +763,17 @@ KB 16.11.1994
 | 21.09.2011 | 06.11.2011 | § 76a | aufgehoben | - |
 | 21.09.2011 | 06.11.2011 | § 76b | aufgehoben | - |
 | 21.09.2011 | 06.11.2011 | § 76c | totalrevidiert | - |
+| 13.11.2013 | 22.06.2014 | § 3 | totalrevidiert | - |
+| 13.11.2013 | 22.06.2014 | § 3 Abs. 1 | geändert | KB 09.04.2014 |
+| 13.11.2013 | 22.06.2014 | § 87 Abs. 2 | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.04.1994 | 30.12.1994 | Erstfassung | KB 16.11.1994 |
+| § 3 | 13.11.2013 | 22.06.2014 | totalrevidiert | - |
+| § 3 Abs. 1 | 13.11.2013 | 22.06.2014 | geändert | KB 09.04.2014 |
 | § 4 Abs. 3 | 27.06.2007 | 13.09.2007 | geändert | - |
 | § 4 Abs. 4 | 27.06.2007 | 13.09.2007 | geändert | - |
 | § 5 Abs. 2 | 21.09.2011 | 06.11.2011 | aufgehoben | - |
@@ -812,7 +817,8 @@ KB 16.11.1994
 | § 79 Abs. 2 | 27.06.2007 | 13.09.2007 | geändert | - |
 | § 82 | 15.11.2006 | 13.07.2006 | totalrevidiert | - |
 | § 84 | 15.11.2006 | 13.07.2006 | totalrevidiert | - |
-| § 87 | 15.11.2006 | 13.07.2006 | totalrevidiert | - |
+| § 87 Abs. 1 | 15.11.2006 | 13.07.2006 | geändert | - |
+| § 87 Abs. 2 | 13.11.2013 | 22.06.2014 | geändert | - |
 
 [^1]: Von der Bundeskanzlei genehmigt am 2. 12. 1994.
 [^2]: SG 111.100.
