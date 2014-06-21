@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "111.100"
 title: "Verfassung des Kantons Basel-Stadt"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/111.100/versions/6355/show_as_json"
+version: "2014-06-22"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/111.100/versions/6356/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3293"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfassung des Kantons Basel-Stadt
 
-Vom 23. März 2005 (Stand 1. Juli 2012)
+Vom 23. März 2005 (Stand 22. Juni 2014)
 
 In Verantwortung gegenüber der Schöpfung und im Wissen um die Grenzen menschlicher Macht, gibt sich das Volk des Kantons Basel-Stadt die folgende Verfassung:
 
@@ -320,7 +320,7 @@ In Verantwortung gegenüber der Schöpfung und im Wissen um die Grenzen menschli
 
 ###### § 40 Voraussetzungen
 
-<sup>1</sup> Stimmberechtigt ist, wer das Schweizerbürgerrecht besitzt, das 18. Altersjahr zurückgelegt hat, im Kanton Basel-Stadt politischen Wohnsitz hat und nicht wegen psychischer Krankheit oder geistiger Behinderung entmündigt ist.
+<sup>1</sup> Stimmberechtigt ist, wer das Schweizerbürgerrecht besitzt, das 18. Altersjahr zurückgelegt hat, im Kanton Basel-Stadt politischen Wohnsitz hat und nicht wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft steht oder durch eine vorsorgebeauftragte Person vertreten wird. \*
 
 <sup>2</sup> Die Einwohnergemeinden können das Stimm- und Wahlrecht in Gemeindeangelegenheiten auf weitere Einwohner und Einwohnerinnen ausdehnen.
 
@@ -1169,12 +1169,14 @@ KB 02.04.2005
 | 23.03.2005 | 13.07.2006 | Erlass | Erstfassung | KB 02.04.2005 |
 | 21.09.2011 | 01.07.2012 | § 91 Abs. 1, lit. f) | aufgehoben | - |
 | 21.09.2011 | 01.07.2012 | § 110 Abs. 1, lit. d) | geändert | - |
+| 13.11.2013 | 22.06.2014 | § 40 Abs. 1 | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.03.2005 | 13.07.2006 | Erstfassung | KB 02.04.2005 |
+| § 40 Abs. 1 | 13.11.2013 | 22.06.2014 | geändert | - |
 | § 91 Abs. 1, lit. f) | 21.09.2011 | 01.07.2012 | aufgehoben | - |
 | § 110 Abs. 1, lit. d) | 21.09.2011 | 01.07.2012 | geändert | - |
 
