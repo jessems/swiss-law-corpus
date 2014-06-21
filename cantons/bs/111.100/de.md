@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "111.100"
 title: "Verfassung des Kantons Basel-Stadt"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/13591/de"
+version: "2014-06-22"
+source: "https://www.lexfind.ch/tolv/13593/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3293"
 format: "pdf"
 ---
@@ -14,9 +14,9 @@ format: "pdf"
 Verfassung
 
 Verfassung des Kantons Basel-Stadt 1)
-Vom 23. März 2005 (Stand 1. Juli 2012)
+Vom 23. März 2005 (Stand 22. Juni 2014)
 In Verantwortung gegenüber der Schöpfung und im Wissen um die
-Grenzen menschlicher Macht, gibt sich das Volk des Kantons BaselStadt die folgende Verfassung:
+Grenzen menschlicher Macht, gibt sich das Volk des Kantons Basel-Stadt die folgende Verfassung:
 
 I. Allgemeine Bestimmungen
 § 1.
@@ -53,12 +53,12 @@ Basel die Unterstützung des Bundes zu erreichen.
 Kantons- und länderübergreifende Zusammenarbeit
 
 Die Behörden des Kantons Basel-Stadt streben in der Region eine
-Verstärkung der Zusammenarbeit an. Sie arbeiten zur Erfüllung gemeinsamer oder regionaler Aufgaben mit den Behörden der Kantone,
-insbesondere des Kantons Basel-Landschaft, der Gemeinden der Agglomeration und der Region Oberrhein zusammen.
+Verstärkung der Zusammenarbeit an. Sie arbeiten zur Erfüllung
+gemeinsamer oder regionaler Aufgaben mit den Behörden der Kantone, insbesondere des Kantons Basel-Landschaft, der Gemeinden der
+Agglomeration und der Region Oberrhein zusammen.
 2
 Die Behörden des Kantons Basel-Stadt sind bestrebt, mit Behörden
-des In- und Auslandes in der Agglomeration und Region Vereinbarungen abzuschliessen, gemeinsam Institutionen zu schaffen und den
-gegenseitigen Lastenausgleich zu ordnen.
+des In- und Auslandes in der Agglomeration und Region Vereinbarungen abzuschliessen, gemeinsam Institutionen zu schaffen und den gegenseitigen Lastenausgleich zu ordnen.
 3
 Bei der Zusammenarbeit mit regionalen Gebietskörperschaften suchen sie eine Angleichung der Gesetzgebungen herbeizuführen.
 4
@@ -100,8 +100,8 @@ und Glauben.
 Grundpflichten und Verantwortung
 
 Jede Person ist verpflichtet, die Rechtsordnung zu befolgen.
-Jede Person trägt Verantwortung für sich selbst sowie gegenüber
-den Mitmenschen und der Umwelt.
+Jede Person trägt Verantwortung für sich selbst sowie gegenüber den
+Mitmenschen und der Umwelt.
 3
 Jede Person trägt nach ihren Kräften zur Bewältigung der Aufgaben
 in Staat und Gesellschaft bei.
@@ -123,10 +123,8 @@ Rechtsgleichheit und Diskriminierungsverbot
 Alle Menschen sind vor dem Gesetz gleich.
 2
 Niemand darf diskriminiert werden, namentlich nicht wegen der
-Rasse, des Geschlechts, des Alters, der Sprache, der genetischen
-Merkmale, der ethnischen und sozialen Herkunft, der sozialen Stellung, der Lebensform, der sexuellen Orientierung, der religiösen,
-weltanschaulichen und politischen Überzeugung oder wegen einer
-Behinderung.
+Rasse, des Geschlechts, des Alters, der Sprache, der genetischen Merkmale, der ethnischen und sozialen Herkunft, der sozialen Stellung, der
+Lebensform, der sexuellen Orientierung, der religiösen, weltanschaulichen und politischen Überzeugung oder wegen einer Behinderung.
 3
 Für Behinderte sind der Zugang zu Bauten und Anlagen sowie die
 Inanspruchnahme von Einrichtungen und Leistungen, die für die Öffentlichkeit bestimmt sind, soweit wirtschaftlich zumutbar, gewährleistet. Der Gesetzgeber konkretisiert die wirtschaftliche Zumutbarkeit.
@@ -137,10 +135,10 @@ Inanspruchnahme von Einrichtungen und Leistungen, die für die Öffentlichkeit b
 Gleichstellung von Frau und Mann
 
 Frau und Mann sind gleichberechtigt.
-2
 Sie haben ein Recht auf gleichen Zugang zu öffentlichen Bildungseinrichtungen und Ämtern, auf gleiche Ausbildung sowie auf gleichen
 Lohn für gleichwertige Arbeit.
 1
+2
 
 2
 
@@ -187,7 +185,8 @@ der Kommunikation,
 h)
 das Recht auf Ehe und Familie,
 i)
-das Recht auf ehe- und familienähnliche Formen des gemeinschaftlichen Zusammenlebens,
+das Recht auf ehe- und familienähnliche Formen des
+gemeinschaftlichen Zusammenlebens,
 j)
 der Schutz personenbezogener Daten sowie des Rechts auf
 Einsichtnahme und auf Berichtigung falscher Daten,
@@ -195,7 +194,8 @@ k)
 die Glaubens-, Gewissens- und Religionsfreiheit,
 l)
 die Informations-, Meinungs- und Medienfreiheit,
-m) die Versammlungs-, Vereinigungs- und Kundgebungsfreiheit,
+m)
+die Versammlungs-, Vereinigungs- und Kundgebungsfreiheit,
 n)
 das Recht auf Bildung,
 o)
@@ -305,13 +305,12 @@ des einzelnen Menschen.
 2
 Er wirkt auf die Erhaltung der natürlichen Lebensgrundlagen und
 auf eine nachhaltige Entwicklung hin, die den Bedürfnissen der gegenwärtigen Generation entspricht, aber zugleich die ökologischen,
-wirtschaftlichen und sozialen Bedürfnisse künftiger Generationen
-und ihre Möglichkeiten nicht gefährdet, ihre eigene Lebensweise zu
-wählen.
+wirtschaftlichen und sozialen Bedürfnisse künftiger Generationen und
+ihre Möglichkeiten nicht gefährdet, ihre eigene Lebensweise zu wählen.
 3
-Er sorgt für Chancengleichheit und fördert die kulturelle Vielfalt,
-die Integration und die Gleichberechtigung in der Bevölkerung sowie
-die wirtschaftliche Entfaltung.
+Er sorgt für Chancengleichheit und fördert die kulturelle Vielfalt, die
+Integration und die Gleichberechtigung in der Bevölkerung sowie die
+wirtschaftliche Entfaltung.
 1
 
 § 16.
@@ -475,8 +474,8 @@ Verkehrspolitik
 Der Staat ermöglicht und koordiniert eine sichere, wirtschaftliche,
 umweltgerechte und energiesparende Mobilität. Der öffentliche Verkehr geniesst Vorrang.
 2
-Der Staat setzt sich für einen attraktiven Agglomerationsverkehr,
-für rasche Verbindungen zu den schweizerischen Zentren und für den
+Der Staat setzt sich für einen attraktiven Agglomerationsverkehr, für
+rasche Verbindungen zu den schweizerischen Zentren und für den
 Anschluss an die internationalen Verkehrsachsen auf Schiene, Strasse
 sowie auf Luft- und Wasserwegen ein.
 1
@@ -521,9 +520,7 @@ Wasser.
 2
 Er ist für die Erhaltung der Vielfalt von Tieren und Pflanzen besorgt.
 3
-Er fördert die Wiederverwertung von Abfällen und Altstoffen und
-sichert die umweltgerechte Entsorgung nicht wieder verwendbarer
-Abfälle und die Reinigung der Abwässer.
+Er fördert die Wiederverwertung von Abfällen und Altstoffen und sichert die umweltgerechte Entsorgung nicht wieder verwendbarer Abfälle und die Reinigung der Abwässer.
 4
 Er schützt den Menschen und seine Umwelt vor Lärm und sonstigen
 lästigen und schädlichen Einflüssen und trifft Massnahmen zur Vermeidung und Minderung von Risiken.
@@ -546,7 +543,8 @@ Kultur
 Der Staat fördert das kulturelle Schaffen, die kulturelle Vermittlung
 und den kulturellen Austausch.
 2
-Er sorgt für die Erhaltung der Ortsbilder, Denkmäler und seiner eigenen oder der ihm anvertrauten Kulturgüter.
+Er sorgt für die Erhaltung der Ortsbilder, Denkmäler und seiner
+eigenen oder der ihm anvertrauten Kulturgüter.
 1
 
 § 36.
@@ -574,10 +572,14 @@ Der Staat übt die Hoheit über den öffentlichen Boden, die öffentlichen Gewä
 Dem Kanton steht die ausschliessliche Nutzung der Bodenschätze,
 der Erdwärme und des Salzverkaufs zu.
 3
-Der Kanton kann diese Befugnisse selbst ausnützen oder auf die Gemeinden oder Dritte übertragen.
+Der Kanton kann diese Befugnisse selbst ausnützen oder auf die
+Gemeinden oder Dritte übertragen.
 4
 Den Gemeinden stehen das Jagd- und Fischereiregal zu. Bestehende
 Privatrechte bleiben vorbehalten.
+5
+Der Kanton kann durch Gesetz im Rahmen der Wirtschaftsfreiheit
+weitere Monopole errichten.
 1
 
 8
@@ -585,10 +587,6 @@ Privatrechte bleiben vorbehalten.
 111.100
 
 Verfassung
-
-Der Kanton kann durch Gesetz im Rahmen der Wirtschaftsfreiheit
-weitere Monopole errichten.
-5
 
 IV. Bürgerrecht und Volksrechte
 IV.1. Bürgerrecht 2)
@@ -606,12 +604,10 @@ IV.2. Stimmrecht
 Voraussetzungen
 
 Stimmberechtigt ist, wer das Schweizerbürgerrecht besitzt, das 18.
-Altersjahr zurückgelegt hat, im Kanton Basel-Stadt politischen
-Wohnsitz hat und nicht wegen psychischer Krankheit oder geistiger
-Behinderung entmündigt ist.
+Altersjahr zurückgelegt hat, im Kanton Basel-Stadt politischen Wohnsitz hat und nicht wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft steht oder durch eine vorsorgebeauftragte Person vertreten wird. 3)
 2
-Die Einwohnergemeinden können das Stimm- und Wahlrecht in Gemeindeangelegenheiten auf weitere Einwohner und Einwohnerinnen
-ausdehnen.
+Die Einwohnergemeinden können das Stimm- und Wahlrecht in
+Gemeindeangelegenheiten auf weitere Einwohner und Einwohnerinnen ausdehnen.
 1
 
 § 41.
@@ -632,7 +628,8 @@ Initiativen und Referenden einzuleiten und zu unterzeichnen.
 
 Ausübung
 
-Das Stimmrecht wird am politischen Wohnsitz ausgeübt. Ausnahmen bestimmt das Gesetz.
+Das Stimmrecht wird am politischen Wohnsitz ausgeübt. Ausnahmen
+bestimmt das Gesetz.
 2
 Wer das Schweizerbürgerrecht besitzt, erwirbt mit der Niederlassung
 das Stimmrecht in Angelegenheiten des Kantons und der jeweiligen
@@ -648,8 +645,13 @@ Die Stimmberechtigten haben Anspruch darauf, dass bei Abstimmungen und Wahlen de
 
 2)
 
+3)
+
 Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder
 -ziffern.
+§ 40 Abs. 1 in der Fassung des GRB vom 13. 11. 2013, angenommen in der
+Volksabstimmung vom 9. 2. 2014 (wirksam seit 22. 6. 2014; Geschäftsnr.
+13.0303). Die eidgenössische Gewährleistung liegt noch nicht vor.
 
 9
 
@@ -693,8 +695,9 @@ Die Mitglieder der beiden eidgenössischen Räte werden für die gleiche Amtsdau
 
 Wahlkreise
 
-Für die Wahl des Grossen Rates ist die Stadt Basel in drei Wahlkreise eingeteilt; die Einwohnergemeinden Bettingen und Riehen bilden
-je einen Wahlkreis.
+Für die Wahl des Grossen Rates ist die Stadt Basel in drei Wahlkreise
+eingeteilt; die Einwohnergemeinden Bettingen und Riehen bilden je
+einen Wahlkreis.
 2
 Das Gesetz regelt die Ausgestaltung der Wahlkreise.
 1
@@ -785,7 +788,8 @@ einen Gegenvorschlag gegenüberstellen.
 Die Volksabstimmungen über Initiative und Gegenvorschlag finden
 gleichzeitig statt.
 3
-Die Stimmberechtigten können beiden Vorlagen zustimmen und angeben, welcher sie im Falle der Annahme beider Vorlagen den Vorzug geben.
+Die Stimmberechtigten können beiden Vorlagen zustimmen und angeben, welcher sie im Falle der Annahme beider Vorlagen den Vorzug
+geben.
 1
 
 11
@@ -1016,9 +1020,8 @@ V.3. Bürgergemeinden
 
 Aufgaben
 
-Die Bürgergemeinden verleihen das Gemeindebürgerrecht. Sie führen ihre Betriebe, verwalten ihre Vermögen und beaufsichtigen die
-ihnen zugeordneten Anstalten, Stiftungen und Korporationen. Es
-können ihnen weitere Aufgaben von öffentlichem Interesse übertragen werden.
+Die Bürgergemeinden verleihen das Gemeindebürgerrecht. Sie führen ihre Betriebe, verwalten ihre Vermögen und beaufsichtigen die ihnen zugeordneten Anstalten, Stiftungen und Korporationen. Es können ihnen weitere Aufgaben von öffentlichem Interesse übertragen
+werden.
 1
 
 V.4. Organisation und Stellung im Kanton
@@ -1094,8 +1097,8 @@ Wählbarkeit
 Alle im Kanton Stimmberechtigten sind in den Grossen Rat, in den
 Regierungsrat und in die Gerichte wählbar.
 2
-Das Gesetz kann die Wählbarkeit in richterliche Behörden an zusätzliche Voraussetzungen knüpfen und auf Personen ausdehnen, die
-im Kanton nicht stimmberechtigt sind.
+Das Gesetz kann die Wählbarkeit in richterliche Behörden an zusätzliche Voraussetzungen knüpfen und auf Personen ausdehnen, die im
+Kanton nicht stimmberechtigt sind.
 3
 Das Gesetz regelt die Wählbarkeit der übrigen Behördenmitglieder.
 1
@@ -1124,7 +1127,8 @@ Das Gesetz bestimmt das Nähere. Es kann weitere Unvereinbarkeiten für andere B
 
 Ausschluss von Verwandten und Angehörigen
 
-Das Gesetz regelt den Ausschluss von Verwandten und Angehörigen für die Zugehörigkeit zum Regierungsrat und zu richterlichen Behörden.
+Das Gesetz regelt den Ausschluss von Verwandten und Angehörigen
+für die Zugehörigkeit zum Regierungsrat und zu richterlichen Behörden.
 1
 
 16
@@ -1150,7 +1154,8 @@ Das Gesetz regelt die Amtsdauer weiterer Behördenmitglieder.
 
 Ausstand
 
-Behördenmitglieder begeben sich bei Geschäften, die sie unmittelbar persönlich betreffen, in den Ausstand.
+Behördenmitglieder begeben sich bei Geschäften, die sie unmittelbar
+persönlich betreffen, in den Ausstand.
 2
 Die Ausstandspflicht gilt für die Vorbereitung, die Beratung und die
 Beschlussfassung.
@@ -1189,8 +1194,9 @@ Das Gesetz regelt die Verantwortlichkeit der Behörden und des Personals der kan
 
 Haftung
 
-Der Kanton und die anderen Träger öffentlicher Aufgaben haften
-für den Schaden, den ihre Organe bei der Ausübung ihrer hoheitli chen Tätigkeit widerrechtlich verursachen.
+Der Kanton und die anderen Träger öffentlicher Aufgaben haften für
+den Schaden, den ihre Organe bei der Ausübung ihrer hoheitlichen
+Tätigkeit widerrechtlich verursachen.
 2
 Sie haften auch für den Schaden, den ihre Organe rechtmässig verursacht haben, wenn Einzelne besonders schwer betroffen sind und ihnen daher nicht zugemutet werden kann, den Schaden selbst zu tragen.
 3
@@ -1377,7 +1383,8 @@ beschliesst über Amnestie und Begnadigungen,
 e)
 entscheidet über Grenzbereinigungen des Kantons- und
 Stadtgebietes,
-f) 3) …
+f) 4)
+…
 g)
 entscheidet über die Zulässigkeit von Volksinitiativen oder
 legt diese Frage direkt dem Appellationsgericht zum Entscheid vor,
@@ -1414,10 +1421,10 @@ Regierungsrates fällt, hat dieser den Auftrag zu prüfen und dazu dem
 Grossen Rat zu berichten.
 1
 
-3)
+4)
 
-§ 91 Abs. 1 lit. f aufgehoben durch GRB vom 21. 9. 2011, angenommen in
-der Volksabstimmung vom 27. 11. 2011 (wirksam seit 1. 7. 2012; Geschäftsnr.
+§ 91 Abs. 1 lit. f aufgehoben durch GRB vom 21. 9. 2011, angenommen in der
+Volksabstimmung vom 27. 11. 2011 (wirksam seit 1. 7. 2012; Geschäftsnr.
 08.2131). Die eidgenössische Gewährleistung liegt noch nicht vor.
 
 20
@@ -1456,7 +1463,8 @@ Die Verhandlungen des Grossen Rates sind öffentlich.
 
 Einberufung
 
-Der Grosse Rat wird von seinem Präsidenten oder seiner Präsidentin einberufen.
+Der Grosse Rat wird von seinem Präsidenten oder seiner Präsidentin
+einberufen.
 2
 Er tagt, so oft es die Geschäfte erfordern.
 3
@@ -1494,8 +1502,7 @@ Der Regierungsrat hat das Recht, dem Grossen Rat Geschäfte zum
 Beschluss vorzulegen und Anträge zu stellen.
 2
 Die Mitglieder des Regierungsrates nehmen an den Sitzungen des
-Grossen Rates mit beratender Stimme teil. Sie haben das Recht, zu
-jedem in Beratung liegenden Gegenstand Anträge zu stellen.
+Grossen Rates mit beratender Stimme teil. Sie haben das Recht, zu jedem in Beratung liegenden Gegenstand Anträge zu stellen.
 1
 
 21
@@ -1546,8 +1553,8 @@ und die Umsetzung des kantonalen und kommunalen Handelns bestimmt,
 b)
 die kantonalen und kommunalen Tätigkeiten plant und koordiniert,
 c)
-regelmässig die künftige Regierungstätigkeit festlegt und über
-die Verwirklichung der damit verfolgten Ziele berichtet,
+regelmässig die künftige Regierungstätigkeit festlegt und
+über die Verwirklichung der damit verfolgten Ziele berichtet,
 d)
 den Kanton und die Stadt Basel nach innen und aussen vertritt.
 2
@@ -1559,8 +1566,8 @@ von unabhängigen Fachleuten beraten.
 
 Rechtsetzung
 
-Der Regierungsrat wirkt bei der Vorbereitung der Gesetzgebung
-und Beschlussfassung des Grossen Rates mit.
+Der Regierungsrat wirkt bei der Vorbereitung der Gesetzgebung und
+Beschlussfassung des Grossen Rates mit.
 2
 Der Regierungsrat erlässt rechtsetzende Bestimmungen in der Form
 der Verordnung, soweit er durch Verfassung oder Gesetz dazu ermächtigt ist.
@@ -1656,7 +1663,7 @@ c)
 
 die Wahlen, soweit sie nicht anderen Organen übertragen
 sind,
-d) 4) die Verleihung des Kantonsbürgerrechts,
+d) 5) die Verleihung des Kantonsbürgerrechts,
 e)
 die jährliche Rechenschaftsablage über alle Teile der kantonalen Verwaltung zuhanden des Grossen Rates,
 f)
@@ -1679,7 +1686,8 @@ Departement vor.
 Der Regierungsrat regelt die Stellvertretung des Präsidiums und der
 Departementsleitungen.
 5
-Durch Gesetz können selbstständige Verwaltungsbetriebe geschaffen werden.
+Durch Gesetz können selbstständige Verwaltungsbetriebe geschaffen
+werden.
 6
 Das Gesetz regelt die Anstellung des Personals der kantonalen Verwaltung.
 1
@@ -1713,7 +1721,7 @@ werden, wie namentlich für die Jugendstrafgerichtsbarkeit.
 Durch Gesetz können Verwaltungsstrafbefugnisse auch auf die Verwaltungsbehörden des Kantons und der Gemeinden übertragen werden. Die richterliche Überprüfung bleibt vorbehalten.
 1
 
-4)
+5)
 
 § 110 Abs. 1 lit. d in der Fassung des GRB vom 21. 9. 2011, angenommen in
 der Volksabstimmung vom 27. 11. 2011 (wirksam seit 1. 7. 2012; Geschäftsnr.
@@ -1745,10 +1753,10 @@ soweit diese Rüge nicht mit einem anderen Rechtsmittel geltend gemacht werden k
 b)
 auf Beschwerde oder auf Vorlage des Grossen Rates die Zulässigkeit von Volksinitiativen,
 c)
-Beschwerden wegen Missachtung von Inhalt und Zweck einer
-unformulierten Initiative durch den Grossen Rat,
+Beschwerden wegen Missachtung von Inhalt und Zweck einer unformulierten Initiative durch den Grossen Rat,
 d)
-Streitigkeiten betreffend den Schutz der Autonomie der Gemeinden.
+Streitigkeiten betreffend den Schutz der Autonomie der
+Gemeinden.
 2
 Beim Verfassungsgericht können durch Beschwerde nicht angefochten werden:
 a)
@@ -1757,7 +1765,8 @@ b)
 Gesetze, ausgenommen im Fall ihrer Anwendung oder bei
 Anfechtungen gemäss Abs. 1 lit. d),
 c)
-vom Gesetz als Ausnahmen bezeichnete Beschlüsse des Grossen Rates und des Regierungsrates,
+vom Gesetz als Ausnahmen bezeichnete Beschlüsse des
+Grossen Rates und des Regierungsrates,
 d)
 die Dringlicherklärung eines Gesetzes,
 e)
@@ -1885,8 +1894,7 @@ Finanzkontrolle
 Die Aufsicht über die staatlichen Finanzen ist durch unabhängige
 Kontrollorgane sicherzustellen.
 2
-Das Gesetz regelt die Aufsicht über die Verwendung staatlicher
-Leistungen an Dritte.
+Das Gesetz regelt die Aufsicht über die Verwendung staatlicher Leistungen an Dritte.
 1
 
 VIII. Kirchen und Religionsgemeinschaften
@@ -1911,8 +1919,9 @@ Selbstständigkeit
 
 Die öffentlichrechtlich anerkannten Kirchen und Religionsgemeinschaften ordnen ihre Verhältnisse selbstständig.
 2
-Sie geben sich eine Verfassung; deren Erlass und Änderung bedürfen der Zustimmung einer Mehrheit ihrer stimmenden Mitglieder und
-der Genehmigung des Regierungsrates.
+Sie geben sich eine Verfassung; deren Erlass und Änderung bedürfen
+der Zustimmung einer Mehrheit ihrer stimmenden Mitglieder und der
+Genehmigung des Regierungsrates.
 3
 Der Regierungsrat erteilt die Genehmigung, wenn weder Bundesrecht noch kantonales Recht entgegenstehen.
 4
@@ -1935,7 +1944,8 @@ Religion an, wenn sie die in deren Verfassung genannten Voraussetzungen erfüllt
 Der Austritt ist jederzeit mit schriftlicher Erklärung möglich.
 3
 Die Verfassungen der öffentlichrechtlich anerkannten Kirchen und
-Religionsgemeinschaften ordnen die Voraussetzungen des Stimmund Wahlrechtes.
+Religionsgemeinschaften ordnen die Voraussetzungen des Stimm- und
+Wahlrechtes.
 1
 
 § 129.
@@ -2013,8 +2023,8 @@ den jederzeitigen Austritt zulassen.
 2
 Es besteht kein Rechtsanspruch auf eine kantonale Anerkennung.
 3
-Die kantonale Anerkennung erfolgt mit Beschluss des Grossen Rates. Dieser bedarf der Zustimmung von mindestens 51 Mitgliedern
-des Grossen Rates. Er unterliegt nicht dem Referendum.
+Die kantonale Anerkennung erfolgt mit Beschluss des Grossen Rates. Dieser bedarf der Zustimmung von mindestens 51 Mitgliedern des
+Grossen Rates. Er unterliegt nicht dem Referendum.
 4
 Der Anerkennungsbeschluss legt die der Kirche oder Religionsgemeinschaft verliehenen Rechte und die von ihr zu erfüllenden Auflagen fest.
 1
@@ -2075,7 +2085,8 @@ zweier Jahre das entsprechende Verfahren fest.
 
 Teilrevision
 
-Die Teilrevision kann einzelne Bestimmungen oder mehrere sachlich zusammenhängende Bestimmungen umfassen.
+Die Teilrevision kann einzelne Bestimmungen oder mehrere sachlich
+zusammenhängende Bestimmungen umfassen.
 2
 Die Teilrevision erfolgt im Gesetzgebungsverfahren.
 3
@@ -2126,9 +2137,10 @@ Volksinitiativen
 
 Initiativen, die der Staatskanzlei gemäss § 4 des Gesetzes betreffend
 Initiativen und Referendum (IRG) vor Inkrafttreten dieser Verfassung zur Prüfung vorgelegt und publiziert worden sind, aber erst nach
-ihrem Inkrafttreten gemäss § 6 IRG eingereicht werden, benötigen
-für ihr Zustandekommen 3000 gültige Unterschriften. Die Sammelfrist des § 47 Abs. 4 dieser Verfassung läuft vom Inkrafttreten der
-neuen Verfassung an.
+ihrem Inkrafttreten gemäss § 6 IRG eingereicht werden, benötigen für
+ihr Zustandekommen 3000 gültige Unterschriften. Die Sammelfrist
+des § 47 Abs. 4 dieser Verfassung läuft vom Inkrafttreten der neuen
+Verfassung an.
 2
 Für Initiativen, die gemäss § 6 IRG vor dem Inkrafttreten der neuen
 Verfassung eingereicht worden sind, gelten die Bestimmungen des
