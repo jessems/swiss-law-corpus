@@ -4,15 +4,15 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordinanza dell' 8 giugno 2012 che istituisce provvedimenti nei confronti della Siria"
 lang: "it"
-version: "2013-11-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20131106/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20131106-it-pdf-a.pdf"
+version: "2014-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20140623/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20140623-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.172.7
 Ordinanza
 che istituisce provvedimenti nei confronti della Siria
-dell’8 giugno 2012 (Stato 6 novembre 2013)
+dell’8 giugno 2012 (Stato 23 giugno 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -1347,10 +1347,10 @@ organizzazioni interessate dalle sanzioni finanziarie
 
 26
 
-Non pubblicato nella RU (vedi RU 2013 255 583 1369 3675). È possibile ordinare il
-contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna
-oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica
-economica esterna > Sanzioni / Embarghi.
+Non pubblicato nella RU (vedi RU 2013 255 583 1369 3675, 2014 1891). È possibile
+ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36,
+3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi
+> Politica economica esterna > Sanzioni / Embarghi.
 
 Provvedimenti nei confronti della Siria. O
 
