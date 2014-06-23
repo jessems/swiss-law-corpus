@@ -4,8 +4,8 @@ sr: "0.221.211.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/307_307_307"
 title: "Convenzione delle Nazioni Unite dell'11 aprile 1980 sui contratti di compravendita internazionale di merci"
 lang: "it"
-version: "2012-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20120423/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20120423-it-pdf-a.pdf"
+version: "2014-06-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20140624/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20140624-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 6 ottobre 19892
 Strumento di adesione depositato dalla Svizzera il 21 febbraio 1990
 Entrata in vigore per la Svizzera il 1° marzo 1991
 
-(Stato 23 aprile 2012)
+(Stato 24 giugno 2014)
 
 Gli Stati partecipi della presente Convenzione,
 visti gli obiettivi generali iscritti nelle risoluzioni relative all’instaurazione di un
@@ -1407,7 +1407,7 @@ la presente Convenzione.
 Contratti di compravendita internazionale di merci.
 Conv. delle Nazioni Unite
 
-Campo d’applicazione il 23 aprile 20123
+Campo d’applicazione il 24 giugno 20143
 Stati partecipanti
 
 Ratifica
@@ -1425,10 +1425,12 @@ eccezione dell’Isola Christmas,
 delle Isole Cocos (Keeling) e
 delle Isole Ashmore e Cartier
 Austria
+Bahrein
 Belarus*
 Belgio
 Benin
 Bosnia e Erzegovina
+Brasile
 Bulgaria
 Burundi
 Canada*
@@ -1437,6 +1439,7 @@ Cile*
 Cina*
 Cipro
 Colombia
+Congo (Kinshasa)
 Corea (Sud)
 Croazia
 Cuba
@@ -1447,10 +1450,6 @@ Egitto
 El Salvador
 Estonia*
 Finlandia*
-Francia
-Gabon
-Georgia
-Germania*
 
 13 maggio
 19 luglio
@@ -1482,10 +1481,12 @@ Germania*
 
 17 marzo
 29 dicembre
+25 settembre
 9 ottobre
 31 ottobre
 29 luglio
 12 gennaio
+4 marzo
 9 luglio
 4 settembre
 23 aprile
@@ -1494,6 +1495,7 @@ Germania*
 11 dicembre
 7 marzo
 10 luglio
+11 giugno
 17 febbraio
 8 giugno
 2 novembre
@@ -1504,17 +1506,15 @@ Germania*
 27 novembre
 20 settembre
 15 dicembre
-6 agosto
-15 dicembre
-16 agosto
-21 dicembre
 
 1988
 1987
+2013 A
 1989 A
 1996 A
 2011 A
 1994 S
+2013 A
 1990 A
 1998 A
 1991 A
@@ -1523,6 +1523,7 @@ Germania*
 1986
 2005 A
 2001 A
+2014 A
 2004 A
 1998 S
 1994 A
@@ -1533,20 +1534,20 @@ Germania*
 2006 A
 1993 A
 1987
-1982
-2004 A
-1994 A
-1989
 
 1° aprile
 1989
 1° gennaio 1989
+1° ottobre
+2014
 1° novembre 1990
 1° novembre 1997
 1° agosto
 2012
 6 marzo
 1992
+1° aprile
+2014
 1° agosto
 1991
 1° ottobre
@@ -1561,6 +1562,8 @@ Germania*
 2006
 1° agosto
 2002
+1° luglio
+2015
 1° marzo
 2005
 8 ottobre
@@ -1576,16 +1579,13 @@ Germania*
 1° ottobre
 1994
 1° gennaio 1989
-1° gennaio 1988
-1° gennaio 2006
-1° settembre 1995
-1° gennaio 1991
 
 3
 
 Entrata in vigore
 
-RU 1991 307, 1993 2057, 1995 1215, 2004 3455, 2006 2021, 2009 1659 e 2012 2553.
+RU 1991 307, 1993 2057, 1995 1215, 2004 3455, 2006 2021, 2009 1659, 2012 2553 e
+2014 2153.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1602,6 +1602,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Francia
+Gabon
+Georgia
+Germania*
 Giappone
 Grecia
 Guinea
@@ -1612,10 +1616,10 @@ Israele
 Italia
 Kirghizistan
 Lesotho
-Lettonia*
+Lettonia
 Libano
 Liberia
-Lituania*
+Lituania
 Lussemburgo*
 Macedonia
 Mauritania
@@ -1642,11 +1646,11 @@ Slovenia
 Spagna
 Stati Uniti*
 Svezia*
-Svizzera
-Turchia
-Ucraina*
-Uganda
 
+6 agosto
+15 dicembre
+16 agosto
+21 dicembre
 1° luglio
 12 gennaio
 23 gennaio
@@ -1687,15 +1691,15 @@ Uganda
 24 luglio
 11 dicembre
 15 dicembre
-21 febbraio
-7 luglio
-3 gennaio
-12 febbraio
 
 30
 
 Entrata in vigore
 
+1982
+2004 A
+1994 A
+1989
 2008 A
 1998 A
 1991 A
@@ -1736,11 +1740,11 @@ Entrata in vigore
 1990 A
 1986
 1987
-1990 A
-2010 A
-1990 A
-1992 A
 
+1° gennaio 1988
+1° gennaio 2006
+1° settembre 1995
+1° gennaio 1991
 1° agosto
 2009
 1° febbraio 1999
@@ -1799,13 +1803,6 @@ Entrata in vigore
 1991
 1° gennaio 1988
 1° gennaio 1989
-1° marzo
-1991
-1° agosto
-2011
-1° febbraio 1991
-1° marzo
-1993
 
 0.221.211.1
 
@@ -1819,11 +1816,19 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Svizzera
+Turchia
+Ucraina*
+Uganda
 Ungheria*
 Uruguay
 Uzbekistan
 Zambia
 
+21 febbraio
+7 luglio
+3 gennaio
+12 febbraio
 16 giugno
 25 gennaio
 27 novembre
@@ -1833,16 +1838,28 @@ Zambia
 
 Entrata in vigore
 
+1990 A
+2010 A
+1990 A
+1992 A
 1983
 1999 A
 1996 A
 1986 A
 
+1° marzo
+1° agosto
+1° febbraio
+1° marzo
 1° gennaio
 1° febbraio
 1° dicembre
 1° gennaio
 
+1991
+2011
+1991
+1993
 1988
 2000
 1997
