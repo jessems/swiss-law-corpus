@@ -4,8 +4,8 @@ sr: "0.221.211.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/307_307_307"
 title: "Übereinkommen der Vereinten Nationen vom 11. April 1980 über Verträge über den internationalen Warenkauf"
 lang: "de"
-version: "2012-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20120423/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20120423-de-pdf-a.pdf"
+version: "2014-06-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20140624/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20140624-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 6. Oktober 19892
 Schweizerische Beitrittsurkunde hinterlegt am 21. Februar 1990
 In Kraft getreten für die Schweiz am 1. März 1991
 
-(Stand am 23. April 2012)
+(Stand am 24. Juni 2014)
 
 Die Vertragsstaaten dieses Übereinkommens,
 im Hinblick auf die allgemeinen Ziele der Entschliessungen, die von der Sechsten
@@ -129,7 +129,8 @@ b)
 die Wirkungen, die der Vertrag auf das Eigentum an der verkauften Ware
 haben kann.
 
-Verträge über den internationalen Warenkauf
+Verträge über den internationalen Warenkauf. Übereink. der
+Vereinten Nationen
 
 0.221.211.1
 
@@ -171,9 +172,7 @@ Art. 9
 haben, und an die Gepflogenheiten gebunden, die zwischen ihnen entstanden sind.
 2 Haben die Parteien nichts anderes vereinbart, so wird angenommen, dass sie sich in
 
-ihrem Vertrag oder bei seinem Abschluss stillschweigend auf Handelsbräuche bezogen haben, die sie kannten oder kennen mussten und die im internationalen Han-
-
-3
+ihrem Vertrag oder bei seinem Abschluss stillschweigend auf Handelsbräuche bezogen haben, die sie kannten oder kennen mussten und die im internationalen Han3
 
 0.221.211.1
 
@@ -220,7 +219,8 @@ stillschweigend die Menge und den Preis festsetzt oder deren Festsetzung ermögl
 
 4
 
-Verträge über den internationalen Warenkauf
+Verträge über den internationalen Warenkauf. Übereink. der
+Vereinten Nationen
 
 0.221.211.1
 
@@ -271,14 +271,15 @@ sofort angenommen werden, wenn sich aus den Umständen nichts anderes ergibt.
 
 entstandenen Gepflogenheiten oder der Handelsbräuche seine Zustimmung durch
 eine Handlung, die sich zum Beispiel auf die Absendung der Ware oder die Bezahlung des Preises bezieht, ohne den Anbietenden davon zu unterrichten, so ist die
-Annahme zum Zeitpunkt der Handlung wirksam, sofern diese innerhalb der in
-Absatz 2 vorgeschriebenen Frist vorgenommen wird.
+
 5
 
 0.221.211.1
 
 Obligationenrecht
 
+Annahme zum Zeitpunkt der Handlung wirksam, sofern diese innerhalb der in
+Absatz 2 vorgeschriebenen Frist vorgenommen wird.
 Art. 19
 1 Eine Antwort auf ein Angebot, die eine Annahme darstellen soll, aber Ergänzun-
 
@@ -316,15 +317,16 @@ Schriftstück, dass die Mitteilung nach den Umständen, unter denen sie abgesand
 worden ist, bei normaler Beförderung dem Anbietenden rechtzeitig zugegangen
 wäre, so ist die verspätete Annahme als Annahme wirksam, wenn der Anbietende
 nicht unverzüglich den Annehmenden mündlich davon unterrichtet, dass er sein
-Angebot als erloschen betrachtet, oder eine entsprechende schriftliche Mitteilung
-absendet.
 
 6
 
-Verträge über den internationalen Warenkauf
+Verträge über den internationalen Warenkauf. Übereink. der
+Vereinten Nationen
 
 0.221.211.1
 
+Angebot als erloschen betrachtet, oder eine entsprechende schriftliche Mitteilung
+absendet.
 Art. 22
 Eine Annahme kann zurückgenommen werden, wenn die Rücknahmeerklärung dem
 Anbietenden vor oder in dem Zeitpunkt zugeht, in dem die Annahme wirksam
@@ -355,14 +357,13 @@ Art. 27
 Soweit in diesem Teil des Übereinkommens nicht ausdrücklich etwas anderes bestimmt wird, nimmt bei einer Anzeige, Aufforderung oder sonstigen Mitteilung, die
 eine Partei gemäss diesem Teil mit den nach den Umständen geeigneten Mitteln
 macht, eine Verzögerung oder ein Irrtum bei der Übermittlung der Mitteilung oder
-deren Nichteintreffen dieser Partei nicht das Recht, sich auf die Mitteilung zu berufen.
-
 7
 
 0.221.211.1
 
 Obligationenrecht
 
+deren Nichteintreffen dieser Partei nicht das Recht, sich auf die Mitteilung zu berufen.
 Art. 28
 Ist eine Partei nach diesem Übereinkommen berechtigt, von der anderen Partei die
 Erfüllung einer Verpflichtung zu verlangen, so braucht ein Gericht eine Entscheidung auf Erfüllung in Natur nur zu fällen, wenn es dies auch nach seinem eigenen
@@ -400,13 +401,15 @@ Erfordert der Kaufvertrag eine Beförderung der Ware, so hat sie der Verkäufer 
 b)
 
 bezieht sich der Vertrag in Fällen, die nicht unter Buchstabe a fallen, auf bestimmte Ware oder auf gattungsmässig bezeichnete Ware, die aus einem bestimmten Bestand zu entnehmen ist, oder auf herzustellende oder zu erzeugende Ware und wussten die Parteien bei Vertragsabschluss, dass die Ware
-sich an einem bestimmten Ort befand oder dort herzustellen oder zu erzeugen war, so hat der Verkäufer die Ware dem Käufer an diesem Ort zur Verfügung zu stellen;
+sich an einem bestimmten Ort befand oder dort herzustellen oder zu erzeu-
 
-Verträge über den internationalen Warenkauf
-
-c)
+Verträge über den internationalen Warenkauf. Übereink. der
+Vereinten Nationen
 
 0.221.211.1
+
+gen war, so hat der Verkäufer die Ware dem Käufer an diesem Ort zur Verfügung zu stellen;
+c)
 
 in den anderen Fällen hat der Verkäufer die Ware dem Käufer an dem Ort
 zur Verfügung zu stellen, an dem der Verkäufer bei Vertragsabschluss seine
@@ -508,7 +511,8 @@ Rechts dem Käufer nicht unzumutbare Unannehmlichkeiten oder unverhältnismässi
 diesem Übereinkommen zu verlangen.
 10
 
-Verträge über den internationalen Warenkauf
+Verträge über den internationalen Warenkauf. Übereink. der
+Vereinten Nationen
 
 0.221.211.1
 
@@ -617,7 +621,8 @@ andere Rechte ausübt.
 Schiedsgericht dem Verkäufer keine zusätzliche Frist gewähren.
 12
 
-Verträge über den internationalen Warenkauf
+Verträge über den internationalen Warenkauf. Übereink. der
+Vereinten Nationen
 
 0.221.211.1
 
@@ -721,7 +726,8 @@ die unvollständige oder nicht vertragsgemässe Lieferung eine wesentliche Vertr
 
 14
 
-Verträge über den internationalen Warenkauf
+Verträge über den internationalen Warenkauf. Übereink. der
+Vereinten Nationen
 
 0.221.211.1
 
@@ -816,7 +822,8 @@ b)
 
 die Ware zu übernehmen.
 
-Verträge über den internationalen Warenkauf
+Verträge über den internationalen Warenkauf. Übereink. der
+Vereinten Nationen
 
 0.221.211.1
 
@@ -877,7 +884,6 @@ a)
 
 im Falle verspäteter Erfüllung durch den Käufer die Aufhebung nicht erklärt,
 bevor er erfahren hat, dass erfüllt worden ist, oder
-
 17
 
 0.221.211.1
@@ -924,7 +930,8 @@ Vertrag zugeordnet ist, sei es durch an der Ware angebrachte Kennzeichen, durch
 Beförderungsdokumente, durch eine Anzeige an den Käufer oder auf andere Weise.
 18
 
-Verträge über den internationalen Warenkauf
+Verträge über den internationalen Warenkauf. Übereink. der
+Vereinten Nationen
 
 0.221.211.1
 
@@ -1023,7 +1030,8 @@ Betracht gezogen haben.
 
 20
 
-Verträge über den internationalen Warenkauf
+Verträge über den internationalen Warenkauf. Übereink. der
+Vereinten Nationen
 
 0.221.211.1
 
@@ -1112,7 +1120,8 @@ verursacht wurde.
 
 22
 
-Verträge über den internationalen Warenkauf
+Verträge über den internationalen Warenkauf. Übereink. der
+Vereinten Nationen
 
 0.221.211.1
 
@@ -1211,7 +1220,8 @@ Partei ihre Verkaufsabsicht rechtzeitig angezeigt hat.
 
 24
 
-Verträge über den internationalen Warenkauf
+Verträge über den internationalen Warenkauf. Übereink. der
+Vereinten Nationen
 
 0.221.211.1
 
@@ -1311,7 +1321,8 @@ oder eine darauf bezogene einseitige Erklärung abgibt.
 
 26
 
-Verträge über den internationalen Warenkauf
+Verträge über den internationalen Warenkauf. Übereink. der
+Vereinten Nationen
 
 0.221.211.1
 
@@ -1400,7 +1411,8 @@ Verbindung, um die hierfür notwendige Koordinierung sicherzustellen.
 
 28
 
-Verträge über den internationalen Warenkauf
+Verträge über den internationalen Warenkauf. Übereink. der
+Vereinten Nationen
 
 0.221.211.1
 
@@ -1437,7 +1449,7 @@ befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
 
 Obligationenrecht
 
-Geltungsbereich am 23. April 20123
+Geltungsbereich am 24. Juni 20143
 Vertragsstaaten
 
 Ratifikation
@@ -1468,6 +1480,8 @@ Territorien Australiens auf dem
 Kontinent
 17. März
 1988
+Bahrain
+25. September 2013 B
 Belarus*
 9. Oktober
 1989 B
@@ -1480,6 +1494,9 @@ Benin
 Bosnien und Herzegowina
 12. Januar
 1994 N
+Brasilien
+4. März
+2013 B
 Bulgarien
 9. Juli
 1990 B
@@ -1530,11 +1547,6 @@ Irak
 Island*
 10. Mai
 2001 B
-Israel
-22. Januar
-2002 B
-Italien
-11. Dezember 1986
 3
 
 30
@@ -1559,12 +1571,16 @@ Inkrafttreten
 
 1. April
 1989
+1. Oktober
+2014
 1. November 1990
 1. November 1997
 1. August
 2012
 6. März
 1992
+1. April
+2014
 1. August
 1991
 1. Oktober
@@ -1600,18 +1616,14 @@ Inkrafttreten
 1991
 1. Juni
 2002
-1. Februar
-2003
-1. Januar
-1988
 
-AS 1991 307, 1993 2057, 1995 1215, 2004 3455, 2006 2021, 2009 1659 und 2012 2553.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 1991 307, 1993 2057, 1995 1215, 2004 3455, 2006 2021, 2009 1659, 2012 2553 und
+2014 2153. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.221.211.1
 
-Verträge über den internationalen Warenkauf
+Verträge über den internationalen Warenkauf. Übereink. der
+Vereinten Nationen
 
 Vertragsstaaten
 
@@ -1621,18 +1633,21 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Israel
+Italien
 Japan
 Kanada*
 Kirgisistan
 Kolumbien
+Kongo (Kinshasa)
 Korea (Süd-)
 Kroatien
 Kuba
 Lesotho
-Lettland*
+Lettland
 Libanon
 Liberia
-Litauen*
+Litauen
 Luxemburg*
 Mauretanien
 Mazedonien
@@ -1661,11 +1676,10 @@ Slowenien
 Spanien
 St. Vincent und die Grenadinen*
 Syrien
-Tschechische Republik*
-Türkei
-Uganda
-Ukraine*
 
+22. Januar
+2002 B
+11. Dezember 1986
 1. Juli
 2008 B
 23. April
@@ -1674,6 +1688,8 @@ Ukraine*
 1999 B
 10. Juli
 2001 B
+11. Juni
+2014 B
 17. Februar
 2004 B
 8. Juni
@@ -1734,14 +1750,11 @@ Ukraine*
 12. September 2000 B
 19. Oktober
 1982 B
-30. September 1993 N
-7. Juli
-2010 B
-12. Februar
-1992 B
-3. Januar
-1990 B
 
+1. Februar
+2003
+1. Januar
+1988
 1. August
 2009
 1. Mai
@@ -1750,6 +1763,8 @@ Ukraine*
 2000
 1. August
 2002
+1. Juli
+2015
 1. März
 2005
 8. Oktober
@@ -1816,14 +1831,6 @@ Ukraine*
 2001
 1. Januar
 1988
-1. Januar
-1993
-1. August
-2011
-1. März
-1993
-1. Februar
-1991
 31
 
 0.221.211.1
@@ -1838,12 +1845,23 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Tschechische Republik*
+Türkei
+Uganda
+Ukraine*
 Ungarn*
 Uruguay
 Usbekistan
 Vereinigte Staaten*
 Zypern
 
+30. September 1993 N
+7. Juli
+2010 B
+12. Februar
+1992 B
+3. Januar
+1990 B
 16. Juni
 1983
 25. Januar
@@ -1853,6 +1871,14 @@ Zypern
 7. März
 2005 B
 
+1. Januar
+1993
+1. August
+2011
+1. März
+1993
+1. Februar
+1991
 1. Januar
 1988
 1. Februar
