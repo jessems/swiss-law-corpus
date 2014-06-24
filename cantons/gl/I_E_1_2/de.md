@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "I E/1/2"
 title: "Verordnung zum kantonalen Gleichstellungsgesetz"
 lang: "de"
-version: "2005-09-28"
-source: "https://www.lexfind.ch/tolv/34330/de"
+version: "2014-06-25"
+source: "https://www.lexfind.ch/tolv/34331/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6945"
 format: "pdf"
 ---
 
 I E/1/2
 Verordnung zum kantonalen Gleichstellungsgesetz
-Vom 26. Juni 1996 (Stand 28. September 2005)
+Vom 26. Juni 1996 (Stand 25. Juni 2014)
 
 Der Landrat,
 gestützt auf Artikel 8 des Einführungsgesetzes vom 5. Mai 1996 zum Bundesgesetz über die Gleichstellung von Frau und Mann 1),
@@ -95,7 +95,7 @@ Vorläufige Befristung der Tätigkeit
 1
 
 Die Tätigkeit der Gleichstellungskommission wird bis auf das Ende der
-Amtsdauer 2014 befristet. *
+Amtsdauer 2018–2022 befristet. *
 2
 Als Grundlage für den Entscheid über den Fortbestand der Gleichstellungskommission erstattet diese einen Bericht über ihre Tätigkeiten und Erfahrungen sowie über die Entwicklung der tatsächlichen Gleichstellung von
 Frau und Mann. Sie unterbreitet gegebenenfalls Vorschläge zur Änderung
@@ -168,6 +168,16 @@ geändert
 
 SBE IX/5 257
 
+25.06.2014
+
+25.06.2014
+
+Art. 5 Abs. 1
+
+geändert
+
+SBE 2014 46
+
 4
 
 I E/1/2
@@ -192,5 +202,15 @@ Art. 5 Abs. 1
 geändert
 
 SBE IX/5 257
+
+Art. 5 Abs. 1
+
+25.06.2014
+
+25.06.2014
+
+geändert
+
+SBE 2014 46
 
 5
