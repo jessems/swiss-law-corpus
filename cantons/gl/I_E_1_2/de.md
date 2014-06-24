@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "I E/1/2"
 title: "Verordnung zum kantonalen Gleichstellungsgesetz"
 lang: "de"
-version: "2005-09-28"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20E/1/2/versions/705/show_as_json"
+version: "2014-06-25"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20E/1/2/versions/1666/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6945"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ I E/1/2
 
 Verordnung zum kantonalen Gleichstellungsgesetz
 
-Vom 26.06.1996 (Stand 28.09.2005)
+Vom 26.06.1996 (Stand 25.06.2014)
 
 Der Landrat,
 
@@ -59,7 +59,7 @@ verordnet:
 
 ###### Art. 5 Vorläufige Befristung der Tätigkeit
 
-<sup>1</sup> Die Tätigkeit der Gleichstellungskommission wird bis auf das Ende der Amtsdauer 2014 befristet. \*
+<sup>1</sup> Die Tätigkeit der Gleichstellungskommission wird bis auf das Ende der Amtsdauer 2018–2022 befristet. \*
 
 <sup>2</sup> Als Grundlage für den Entscheid über den Fortbestand der Gleichstellungskommission erstattet diese einen Bericht über ihre Tätigkeiten und Erfahrungen sowie über die Entwicklung der tatsächlichen Gleichstellung von Frau und Mann. Sie unterbreitet gegebenenfalls Vorschläge zur Änderung der sie betreffenden Vorschriften.
 
@@ -89,6 +89,7 @@ SBE VI/3 290
 |---|---|---|---|---|
 | 26.06.1996 | 01.07.1996 | Erlass | Erstfassung | SBE VI/3 290 |
 | 28.09.2005 | 28.09.2005 | Art. 5 Abs. 1 | geändert | SBE IX/5 257 |
+| 25.06.2014 | 25.06.2014 | Art. 5 Abs. 1 | geändert | SBE 2014 46 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -96,6 +97,7 @@ SBE VI/3 290
 |---|---|---|---|---|
 | Erlass | 26.06.1996 | 01.07.1996 | Erstfassung | SBE VI/3 290 |
 | Art. 5 Abs. 1 | 28.09.2005 | 28.09.2005 | geändert | SBE IX/5 257 |
+| Art. 5 Abs. 1 | 25.06.2014 | 25.06.2014 | geändert | SBE 2014 46 |
 
 [^1]: GS I E/1/1
 [^2]: GS II C/1/2 (nun Vollzugsverordnung zur Lohnverordnung)
