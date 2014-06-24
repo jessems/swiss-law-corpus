@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/6/1"
 title: "Gesetz über das Personalwesen"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/6/1/versions/714/show_as_json"
+version: "2014-06-25"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/6/1/versions/1010/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7320"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über das Personalwesen
 
 (Personalgesetz)
 
-Vom 05.05.2002 (Stand 01.01.2011)
+Vom 05.05.2002 (Stand 25.06.2014)
 
 (Erlassen von der Landsgemeinde am 5. Mai 2002)
 
@@ -186,10 +186,16 @@ Vom 05.05.2002 (Stand 01.01.2011)
 
 ###### Art. 28 Unvereinbarkeit mit dem Landratsamt
 
-<sup>1</sup> Dem Landrat dürfen keine Angestellten angehören,
+<sup>1</sup> Dem Landrat dürfen nicht angehören: \*
 
-- a. die aufgrund ihrer Kaderfunktion direkt einer Departementsvorsteherin oder einem Departementsvorsteher bzw. der Ratsschreiberin oder dem Ratsschreiber unterstellt sind oder
-- b. deren Funktion gemäss Besoldungsverordnung[^5] in Grundlohnklasse 25 und höher eingereiht ist.
+- a. \* die Ratsschreiberin oder der Ratsschreiber, die sie oder ihn stellvertretende Person sowie die weiteren, vom Regierungsrat zu bezeichnenden Angestellten der Staatskanzlei und weiterer Stabsstellen, welche Aufgabenerfüllungen durch den Regierungsrat oder den Landrat massgeblich beeinflussen können;
+- b. \* der Leiter oder die Leiterin der Finanzkontrolle;
+- c. \* Angestellte, die direkt einer Departementsvorsteherin oder einem Departementsvorsteher unterstellt sind;
+- d. \* Angestellte, die direkt einer Person gemäss Buchstabe c unterstellt sind und eine Verwaltungseinheit leiten;
+- e. \* die Mitglieder der Leitungen von ausgegliederten Verwaltungseinheiten und von selbstständigen Aufgabenträgern des kantonalen öffentlichen Rechts;
+- f. \* die Mitglieder der Schulleitungen kantonaler Schulen;
+- g. \* die ordentlichen Staats- und Jugendanwältinnen und -anwälte;
+- h. \* die ordentlichen Gerichtsschreiberinnen und -schreiber.
 
 ###### Art. 29 Arbeitszeit
 
@@ -201,11 +207,11 @@ Vom 05.05.2002 (Stand 01.01.2011)
 
 ###### Art. 31 Haftung für Schaden
 
-<sup>1</sup> Die Haftung für Schaden, den Angestellte des Kantons diesem oder Dritten zufügen, richtet sich nach dem Staatshaftungsgesetz[^6].
+<sup>1</sup> Die Haftung für Schaden, den Angestellte des Kantons diesem oder Dritten zufügen, richtet sich nach dem Staatshaftungsgesetz[^5].
 
 ###### Art. 32 Ausstand
 
-<sup>1</sup> Der Ausstand der Angestellten richtet sich nach Artikel 77 der Kantonsverfassung[^7] und nach den gesetzlichen Verfahrensordnungen.
+<sup>1</sup> Der Ausstand der Angestellten richtet sich nach Artikel 77 der Kantonsverfassung[^6] und nach den gesetzlichen Verfahrensordnungen.
 
 ###### Art. 33 \* Zuwendungen und andere Vorteile
 
@@ -334,7 +340,7 @@ Vom 05.05.2002 (Stand 01.01.2011)
 
 <sup>1</sup> Die Wahlbehörden können von der Wiederwahl von Angestellten absehen, wenn zureichende Gründe vorliegen.
 
-<sup>2</sup> Das Wiederwahlverfahren im Landrat richtet sich nach der Landratsverordnung[^8]. Wird eine Nichtwiederwahl erwogen, so führt der Regierungsrat die Stellungnahme der betreffenden Person im Bericht zuhanden des Landrates auf.
+<sup>2</sup> Das Wiederwahlverfahren im Landrat richtet sich nach der Landratsverordnung[^7]. Wird eine Nichtwiederwahl erwogen, so führt der Regierungsrat die Stellungnahme der betreffenden Person im Bericht zuhanden des Landrates auf.
 
 <sup>3</sup> Bei Beschwerden betreffend das Wiederwahlverfahren vor dem Landrat gilt Artikel 55 Absatz 3 sinngemäss.
 
@@ -362,7 +368,7 @@ Vom 05.05.2002 (Stand 01.01.2011)
 
 ###### Art. 54 Übrige Bestimmungen
 
-<sup>1</sup> Im Übrigen gelten die Bestimmungen der Datenschutzgesetzgebung[^9].
+<sup>1</sup> Im Übrigen gelten die Bestimmungen der Datenschutzgesetzgebung[^8].
 
 # 8. Rechtsschutz- und Ausführungsbestimmungen
 
@@ -374,7 +380,7 @@ Vom 05.05.2002 (Stand 01.01.2011)
 
 <sup>3</sup> Beschwerden gegen vorsorgliche Massnahmen gemäss Artikel 36 und gegen Beendigungen von Arbeitsverhältnissen aus wichtigen Gründen gemäss Artikel 42 kommt nur aufschiebende Wirkung zu, sofern dies die Beschwerdeinstanz anordnet.
 
-<sup>4</sup> Im Übrigen richtet sich der Rechtsschutz gegen Verfügungen und Entscheide gestützt auf dieses Gesetz und seine Ausführungsbestimmungen nach dem Verwaltungsrechtspflegegesetz.[^10]
+<sup>4</sup> Im Übrigen richtet sich der Rechtsschutz gegen Verfügungen und Entscheide gestützt auf dieses Gesetz und seine Ausführungsbestimmungen nach dem Verwaltungsrechtspflegegesetz.[^9]
 
 ###### Art. 56 Ausführungsbestimmungen und -vereinbarungen
 
@@ -410,7 +416,7 @@ Vom 05.05.2002 (Stand 01.01.2011)
 
 ###### Art. 61 Änderung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden die folgenden Gesetze geändert:[^11]
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden die folgenden Gesetze geändert:[^10]
 
 ###### Art. 62 Inkrafttreten
 
@@ -437,6 +443,15 @@ SBE VIII/4 238
 | 02.05.2010 | 01.01.2011 | Art. 11\* Abs. 2 | geändert | SBE XI/6 399 |
 | 02.05.2010 | 01.01.2011 | Art. 12 Abs. 2 | geändert | SBE XI/6 399 |
 | 02.05.2010 | 01.01.2011 | Art. 14 Abs. 2 | geändert | SBE XI/6 399 |
+| 05.05.2013 | 25.06.2014 | Art. 28 Abs. 1 | geändert | SBE 2013 19 |
+| 05.05.2013 | 25.06.2014 | Art. 28 Abs. 1, a. | geändert | SBE 2013 19 |
+| 05.05.2013 | 25.06.2014 | Art. 28 Abs. 1, b. | geändert | SBE 2013 19 |
+| 05.05.2013 | 25.06.2014 | Art. 28 Abs. 1, c. | eingefügt | SBE 2013 19 |
+| 05.05.2013 | 25.06.2014 | Art. 28 Abs. 1, d. | eingefügt | SBE 2013 19 |
+| 05.05.2013 | 25.06.2014 | Art. 28 Abs. 1, e. | eingefügt | SBE 2013 19 |
+| 05.05.2013 | 25.06.2014 | Art. 28 Abs. 1, f. | eingefügt | SBE 2013 19 |
+| 05.05.2013 | 25.06.2014 | Art. 28 Abs. 1, g. | eingefügt | SBE 2013 19 |
+| 05.05.2013 | 25.06.2014 | Art. 28 Abs. 1, h. | eingefügt | SBE 2013 19 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -454,6 +469,15 @@ SBE VIII/4 238
 | Art. 19 | 01.05.2005 | 01.07.2005 | totalrevidiert | SBE IX/4 215 |
 | Art. 23 | 01.05.2005 | 01.05.2005 | totalrevidiert | SBE IX/4 215 |
 | Art. 26 | 02.05.2004 | 07.05.2006 | totalrevidiert | SBE IX/2 122 |
+| Art. 28 Abs. 1 | 05.05.2013 | 25.06.2014 | geändert | SBE 2013 19 |
+| Art. 28 Abs. 1, a. | 05.05.2013 | 25.06.2014 | geändert | SBE 2013 19 |
+| Art. 28 Abs. 1, b. | 05.05.2013 | 25.06.2014 | geändert | SBE 2013 19 |
+| Art. 28 Abs. 1, c. | 05.05.2013 | 25.06.2014 | eingefügt | SBE 2013 19 |
+| Art. 28 Abs. 1, d. | 05.05.2013 | 25.06.2014 | eingefügt | SBE 2013 19 |
+| Art. 28 Abs. 1, e. | 05.05.2013 | 25.06.2014 | eingefügt | SBE 2013 19 |
+| Art. 28 Abs. 1, f. | 05.05.2013 | 25.06.2014 | eingefügt | SBE 2013 19 |
+| Art. 28 Abs. 1, g. | 05.05.2013 | 25.06.2014 | eingefügt | SBE 2013 19 |
+| Art. 28 Abs. 1, h. | 05.05.2013 | 25.06.2014 | eingefügt | SBE 2013 19 |
 | Art. 33 | 02.05.2004 | 07.05.2006 | totalrevidiert | SBE IX/2 122 |
 | Art. 50 Abs. 2 | 02.05.2004 | 07.05.2006 | geändert | SBE IX/2 122 |
 | Art. 56 Abs. 1 | 02.05.2004 | 07.05.2006 | geändert | SBE IX/2 122 |
@@ -462,10 +486,9 @@ SBE VIII/4 238
 [^2]: GS II D/2/1
 [^3]: GS II A/6/6
 [^4]: GS II A/3/2
-[^5]: ab 2008 Lohnverordnung, GS II C/1/1; ab Lohnband 12
-[^6]: GS II F/2
-[^7]: GS I A/1/1
-[^8]: GS II A/2/3
-[^9]: GS I F
-[^10]: GS III G/1
-[^11]: Die Änderungen wurden in den betroffenen Erlassen eingefügt.
+[^5]: GS II F/2
+[^6]: GS I A/1/1
+[^7]: GS II A/2/3
+[^8]: GS I F
+[^9]: GS III G/1
+[^10]: Die Änderungen wurden in den betroffenen Erlassen eingefügt.
