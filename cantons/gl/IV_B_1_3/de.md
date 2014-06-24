@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/1/3"
 title: "Gesetz über Schule und Bildung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/34663/de"
+version: "2014-06-25"
+source: "https://www.lexfind.ch/tolv/34664/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6994"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 IV B/1/3
 Gesetz über Schule und Bildung
 (Bildungsgesetz)
-Vom 6. Mai 2001 (Stand 1. Januar 2013)
+Vom 6. Mai 2001 (Stand 25. Juni 2014)
 
 Erlassen von der Landsgemeinde am 6. Mai 2001
 
@@ -762,6 +762,9 @@ Lehrpersonen
 Sofern das Gesetz nicht ausdrücklich etwas anderes bestimmt, sind unter
 dem Begriff Lehrpersonen alle Lehrkräfte der Volks- und Sonderschule zu
 verstehen. Für die Lehrpersonen des Freiwilligen Schulischen Zusatzangebotes, der Kantonsschule und der Berufsfachschulen gelten die Bestimmungen dieses Gesetzes, soweit nicht spezielle Vorschriften anwendbar sind.
+2
+Personen, die an kantonalen Schulen Funktionen der Schulleitung ausüben, unterstehen bezüglich der Unvereinbarkeiten den Bestimmungen für
+die Kantonsangestellten. *
 Art. 59
 
 Rechte der Lehrpersonen
@@ -807,13 +810,13 @@ An öffentlichen Schulen werden Lehrpersonen angestellt, die im Besitze eines an
 2
 Die Besetzung von Lehrstellen mit nicht stufengemäss ausgebildeten Lehrpersonen bedarf der Bewilligung des Departements. Diese Anstellungen
 sind in der Regel zu befristen. *
-3
-Vorbehalten bleiben allfällige Spezialbestimmungen in den Erlassen über
-das Freiwillige Schulische Zusatzangebot und über die Berufsschulen.
-
 13
 
 IV B/1/3
+3
+
+Vorbehalten bleiben allfällige Spezialbestimmungen in den Erlassen über
+das Freiwillige Schulische Zusatzangebot und über die Berufsschulen.
 Art. 63
 
 Anstellung; Teilzeitpensen
@@ -876,7 +879,6 @@ Als weitere Disziplinarmassnahmen fallen Lohnreduktion, Einstellung im
 Dienst und Entlassung in Betracht; darüber entscheidet die Anstellungsinstanz auf Antrag der Schulleitung. *
 4
 Die einzelnen Disziplinarmassnahmen können miteinander verbunden werden. *
-
 14
 
 IV B/1/3
@@ -2760,6 +2762,16 @@ geändert
 
 SBE XII/4 282
 
+05.05.2013
+
+25.06.2014
+
+Art. 58 Abs. 2
+
+eingefügt
+
+SBE 2013 20
+
 27
 
 IV B/1/3
@@ -3428,6 +3440,16 @@ totalrevidiert
 
 SBE XI/2 144
 
+Art. 58 Abs. 2
+
+05.05.2013
+
+25.06.2014
+
+eingefügt
+
+SBE 2013 20
+
 Art. 61
 
 03.05.2009
@@ -3558,16 +3580,6 @@ geändert
 
 SBE XI/2 144
 
-Art. 71
-
-01.05.2005
-
-01.07.2005
-
-totalrevidiert
-
-SBE IX/4 217
-
 29
 
 IV B/1/3
@@ -3580,6 +3592,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 71
+
+01.05.2005
+
+01.07.2005
+
+totalrevidiert
+
+SBE IX/4 217
 
 Art. 71
 
@@ -3981,16 +4003,6 @@ aufgehoben
 
 SBE X/5 329
 
-Art. 109 Abs. 2
-
-04.05.2003
-
-01.07.2003
-
-geändert
-
-SBE VIII/8 447
-
 30
 
 IV B/1/3
@@ -4003,6 +4015,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 109 Abs. 2
+
+04.05.2003
+
+01.07.2003
+
+geändert
+
+SBE VIII/8 447
 
 Art. 110
 
