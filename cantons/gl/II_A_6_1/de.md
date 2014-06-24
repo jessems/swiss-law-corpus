@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/6/1"
 title: "Gesetz über das Personalwesen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/36777/de"
+version: "2014-06-25"
+source: "https://www.lexfind.ch/tolv/36779/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7320"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 II A/6/1
 Gesetz über das Personalwesen
 (Personalgesetz)
-Vom 5. Mai 2002 (Stand 1. Januar 2011)
+Vom 5. Mai 2002 (Stand 25. Juni 2014)
 
 (Erlassen von der Landsgemeinde am 5. Mai 2002)
 
@@ -352,14 +352,24 @@ Unvereinbarkeit mit dem Landratsamt
 
 1
 
-Dem Landrat dürfen keine Angestellten angehören,
-a.
-die aufgrund ihrer Kaderfunktion direkt einer Departementsvorsteherin
-oder einem Departementsvorsteher bzw. der Ratsschreiberin oder
-dem Ratsschreiber unterstellt sind oder
-b.
-deren Funktion gemäss Besoldungsverordnung 2) in Grundlohnklasse
-25 und höher eingereiht ist.
+Dem Landrat dürfen nicht angehören: *
+a. * die Ratsschreiberin oder der Ratsschreiber, die sie oder ihn stellvertretende Person sowie die weiteren, vom Regierungsrat zu bezeichnenden Angestellten der Staatskanzlei und weiterer Stabsstellen, welche
+Aufgabenerfüllungen durch den Regierungsrat oder den Landrat massgeblich beeinflussen können;
+b. * der Leiter oder die Leiterin der Finanzkontrolle;
+c. * Angestellte, die direkt einer Departementsvorsteherin oder einem Departementsvorsteher unterstellt sind;
+d. * Angestellte, die direkt einer Person gemäss Buchstabe c unterstellt
+sind und eine Verwaltungseinheit leiten;
+e. * die Mitglieder der Leitungen von ausgegliederten Verwaltungseinheiten und von selbstständigen Aufgabenträgern des kantonalen öffentlichen Rechts;
+f. * die Mitglieder der Schulleitungen kantonaler Schulen;
+1)
+
+6
+
+GS II A/3/2
+
+II A/6/1
+g. * die ordentlichen Staats- und Jugendanwältinnen und -anwälte;
+h. * die ordentlichen Gerichtsschreiberinnen und -schreiber.
 Art. 29
 
 Arbeitszeit
@@ -368,16 +378,6 @@ Arbeitszeit
 
 Der Regierungsrat regelt die Arbeitszeit der Angestellten. Er fördert neue
 Arbeitszeitmodelle.
-
-1)
-2)
-
-6
-
-GS II A/3/2
-ab 2008 Lohnverordnung, GS II C/1/1; ab Lohnband 12
-
-II A/6/1
 Art. 30
 
 Tätigkeitsbereich und Stellvertretung
@@ -428,6 +428,16 @@ Administrativuntersuchung
 1
 
 Bestehen Anhaltspunkte, dass Pflichten verletzt worden sind, kann die zuständige Behörde zur Klärung des Sachverhalts eine Administrativuntersuchung einleiten.
+
+1)
+2)
+
+GS II F/2
+GS I A/1/1
+
+7
+
+II A/6/1
 Art. 36
 
 Vorsorgliche Massnahmen
@@ -439,18 +449,7 @@ wenn der geordnete Vollzug der Aufgaben gefährdet ist.
 2
 Ist der Vollzug von Aufgaben durch Gründe gefährdet, die in der angestellten Person liegen, so kann die zuständige Behörde insbesondere das Arbeitsverhältnis mit der Person vorläufig einstellen oder sie versetzen sowie
 den Lohn und weitere Leistungen kürzen oder streichen.
-
-1)
-2)
-
-GS II F/2
-GS I A/1/1
-
-7
-
-II A/6/1
 3
-
 Erweisen sich vorsorgliche Massnahmen als ungerechtfertigt, so werden
 die betroffenen Angestellten wieder in ihre Rechte eingesetzt. Zurückbehaltene Beträge auf Lohn oder auf weitere Leistungen werden ausbezahlt.
 
@@ -503,16 +502,16 @@ Art. 39
 Ordentliche Kündigung
 
 Die Arbeitsverhältnisse können beidseitig unter Einhaltung der gesetzlichen oder vereinbarten Fristen und Termine aufgelöst werden.
+8
+
+II A/6/1
 2
+
 Kündigungen seitens des Kantons müssen durch einen sachlichen Grund
 gerechtfertigt sein.
 3
 Die Bestimmungen des Schweizerischen Obligationenrechts über den
 Schutz bei Kündigung zur Unzeit gelten sinngemäss.
-
-8
-
-II A/6/1
 Art. 40
 
 Kündigungsfristen und -termine
@@ -569,16 +568,16 @@ Erreichen des 63. Altersjahres ordentlich, unter Einhaltung einer sechsmonatigen
 Während der Zeitdauer des vorzeitigen Altersrücktritts haben sie nach Erreichen von mindestens 20 Dienstjahren beim Kanton Anspruch auf eine
 Rente im Umfang von 90 Prozent der maximalen einfachen AHV-Altersrente.
 Bei Teilzeitbeschäftigung vermindert sich die Rente anteilsmässig.
+9
+
+II A/6/1
 3
+
 In finanziellen Härtefällen kann, zusätzlich zur Rente, wie sie gemäss Absatz 2 zur Auszahlung gelangt, die während der Zeitdauer des vorzeitigen
 Altersrücktritts entstehende Schmälerung der Vorsorgeleistung im Rahmen
 der entgangenen Prämienzahlungen durch eine Einlage des Kantons in die
 Pensionskasse ganz oder teilweise ausgeglichen werden.
-9
-
-II A/6/1
 4
-
 Die in Absatz 2 aufgeführten Leistungen werden gekürzt, soweit das Gesamteinkommen aufgrund von Ansprüchen gegenüber Dritten oder aus einem Ersatzerwerb zusammen mit Leistungen aus Renten und Vorsorge
 mehr als 90 Prozent des früheren Einkommens beträgt.
 Art. 44
@@ -619,15 +618,17 @@ Bei ungerechtfertigter fristloser Entlassung besteht überdies Anspruch auf
 Ersatz dessen, was Angestellte verdient hätten, wenn das Arbeitsverhältnis
 unter Einhaltung der Kündigungsfrist oder durch Ablauf der bestimmten Vertragszeit beendigt worden wäre. Die Angestellten müssen sich dabei anrechnen lassen, was sie infolge Beendigung des Arbeitsverhältnisses
 erspart haben und was sie durch anderweitige Arbeit verdient oder zu verdienen absichtlich unterlassen haben.
+
+10
+
+II A/6/1
 4
+
 Bei ungerechtfertigter Versetzung in den Ruhestand wird anstelle einer
 Entschädigung gemäss Absatz 2 zusätzlich zur allfälligen Rente gemäss Artikel 43 Absatz 2 die während der Zeitdauer des vorzeitigen und ordentlichen Altersrücktritts entstehende Schmälerung der Vorsorgeleistung im
 Rahmen der entgangenen Prämienzahlungen durch eine Einlage des
 Kantons in die Pensionskasse ausgeglichen.
 
-10
-
-II A/6/1
 6. Auf die Amtsdauer gewähltes Personal
 Art. 47
 1
@@ -671,13 +672,6 @@ Einstellung der Tätigkeit, Versetzung ins provisorische Arbeitsverhältnis, And
 2
 Disziplinarbehörden sind die jeweiligen zuständigen Behörden gemäss Artikel 7. Sie erstatten dem Landrat Bericht über Versetzungen ins provisorische Arbeitsverhältnis und Entlassungen von durch die Landsgemeinde
 oder dem Landrat gewähltem Personal. *
-Art. 51
-
-Übrige Bestimmungen
-
-1
-
-Im Übrigen gelten für das auf die Amtsdauer gewählte Personal die Bestimmungen gemäss diesem Gesetz und den zugehörigen Ausführungsbestimmungen.
 
 1)
 
@@ -686,6 +680,14 @@ GS II A/2/3
 11
 
 II A/6/1
+Art. 51
+
+Übrige Bestimmungen
+
+1
+
+Im Übrigen gelten für das auf die Amtsdauer gewählte Personal die Bestimmungen gemäss diesem Gesetz und den zugehörigen Ausführungsbestimmungen.
+
 7. Datenschutz
 Art. 52
 
@@ -714,10 +716,9 @@ Im Übrigen gelten die Bestimmungen der Datenschutzgesetzgebung 1).
 
 8. Rechtsschutz- und Ausführungsbestimmungen
 Art. 55
+1
 
 Verfahren bei Streitigkeiten; Rechtsschutz
-
-1
 
 Bei Streitigkeiten aus dem öffentlich-rechtlichen Arbeitsverhältnis oder
 über dessen Beendigung streben die Vertragspartner eine Einigung an.
@@ -731,15 +732,7 @@ Artikel 42 kommt nur aufschiebende Wirkung zu, sofern dies die Beschwerdeinstanz
 4
 Im Übrigen richtet sich der Rechtsschutz gegen Verfügungen und Entscheide gestützt auf dieses Gesetz und seine Ausführungsbestimmungen
 nach dem Verwaltungsrechtspflegegesetz. 2)
-Art. 56
-1
 
-Ausführungsbestimmungen und -vereinbarungen
-
-Der Regierungsrat erlässt die näheren Bestimmungen über die Rechte und
-Pflichten der Angestellten, insbesondere über die Arbeitszeit, den Bezug
-von Ferien und Urlaub, die zusätzlichen Entschädigungen (Spesen), die Personalbeurteilung sowie die Aus- und Weiterbildung. Er regelt zudem die Delegation seiner Wahlkompetenzen und die Aufgaben des Personaldienstes
-in den delegierten Bereichen. *
 1)
 2)
 
@@ -749,8 +742,17 @@ GS I F
 GS III G/1
 
 II A/6/1
-2
+Art. 56
 
+Ausführungsbestimmungen und -vereinbarungen
+
+1
+
+Der Regierungsrat erlässt die näheren Bestimmungen über die Rechte und
+Pflichten der Angestellten, insbesondere über die Arbeitszeit, den Bezug
+von Ferien und Urlaub, die zusätzlichen Entschädigungen (Spesen), die Personalbeurteilung sowie die Aus- und Weiterbildung. Er regelt zudem die Delegation seiner Wahlkompetenzen und die Aufgaben des Personaldienstes
+in den delegierten Bereichen. *
+2
 Der Regierungsrat kann Verwaltungseinheiten ermächtigen, für ihren Bereich Rechte und Pflichten durch von ihm zu genehmigende Vereinbarungen
 mit dem Personal festzulegen.
 3
@@ -790,6 +792,10 @@ Vollzug
 
 Der Regierungsrat bzw. die Verwaltungskommission der Gerichte ist mit
 dem Vollzug beauftragt.
+
+13
+
+II A/6/1
 Art. 60
 
 Aufhebung bisherigen Rechts
@@ -798,10 +804,6 @@ Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes werden alle entgegenstehenden Bestimmungen aufgehoben, insbesondere der Beschluss vom 5. Mai 1963
 betreffend die Ausrichtung von Teuerungszulagen an die Rentner und ehemaligen Sparmitglieder der Beamten- und Lehrerversicherungskasse.
-
-13
-
-II A/6/1
 Art. 61
 
 Änderung bisherigen Rechts
@@ -975,6 +977,96 @@ geändert
 
 SBE XI/6 399
 
+05.05.2013
+
+25.06.2014
+
+Art. 28 Abs. 1
+
+geändert
+
+SBE 2013 19
+
+05.05.2013
+
+25.06.2014
+
+Art. 28 Abs. 1, a.
+
+geändert
+
+SBE 2013 19
+
+05.05.2013
+
+25.06.2014
+
+Art. 28 Abs. 1, b.
+
+geändert
+
+SBE 2013 19
+
+05.05.2013
+
+25.06.2014
+
+Art. 28 Abs. 1, c.
+
+eingefügt
+
+SBE 2013 19
+
+05.05.2013
+
+25.06.2014
+
+Art. 28 Abs. 1, d.
+
+eingefügt
+
+SBE 2013 19
+
+05.05.2013
+
+25.06.2014
+
+Art. 28 Abs. 1, e.
+
+eingefügt
+
+SBE 2013 19
+
+05.05.2013
+
+25.06.2014
+
+Art. 28 Abs. 1, f.
+
+eingefügt
+
+SBE 2013 19
+
+05.05.2013
+
+25.06.2014
+
+Art. 28 Abs. 1, g.
+
+eingefügt
+
+SBE 2013 19
+
+05.05.2013
+
+25.06.2014
+
+Art. 28 Abs. 1, h.
+
+eingefügt
+
+SBE 2013 19
+
 15
 
 II A/6/1
@@ -1099,6 +1191,96 @@ Art. 26
 totalrevidiert
 
 SBE IX/2 122
+
+Art. 28 Abs. 1
+
+05.05.2013
+
+25.06.2014
+
+geändert
+
+SBE 2013 19
+
+Art. 28 Abs. 1, a.
+
+05.05.2013
+
+25.06.2014
+
+geändert
+
+SBE 2013 19
+
+Art. 28 Abs. 1, b.
+
+05.05.2013
+
+25.06.2014
+
+geändert
+
+SBE 2013 19
+
+Art. 28 Abs. 1, c.
+
+05.05.2013
+
+25.06.2014
+
+eingefügt
+
+SBE 2013 19
+
+Art. 28 Abs. 1, d.
+
+05.05.2013
+
+25.06.2014
+
+eingefügt
+
+SBE 2013 19
+
+Art. 28 Abs. 1, e.
+
+05.05.2013
+
+25.06.2014
+
+eingefügt
+
+SBE 2013 19
+
+Art. 28 Abs. 1, f.
+
+05.05.2013
+
+25.06.2014
+
+eingefügt
+
+SBE 2013 19
+
+Art. 28 Abs. 1, g.
+
+05.05.2013
+
+25.06.2014
+
+eingefügt
+
+SBE 2013 19
+
+Art. 28 Abs. 1, h.
+
+05.05.2013
+
+25.06.2014
+
+eingefügt
+
+SBE 2013 19
 
 Art. 33
 
