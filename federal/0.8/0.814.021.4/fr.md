@@ -4,8 +4,8 @@ sr: "0.814.021.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/456"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 3 décembre 1999"
 lang: "fr"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20130501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20130501-fr-pdf-a.pdf"
+version: "2014-06-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20140626/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20140626-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 6 juin 20021
 Instrument de ratification déposé par la Suisse le 28 août 2002
 Entrée en vigueur pour la Suisse le 26 novembre 2002
 
-(Etat le 1er mai 2013)
+(Etat le 26 juin 2014)
 
 Art. 1
 
@@ -102,13 +102,12 @@ Au par. 8 de l’art. 4 du Protocole, remplacer les mots: Art. 2A à 2E, art. 2G
 par les mots: Art. 2A à 2I
 J. Art. 5, par. 4
 Au par. 4 de l’art. 5, remplacer les mots: Art. 2A à 2H par les mots: Art. 2A à 2I
-
 2
 
 0.814.021.4
 
 Substances qui appauvrissent la couche d’ozone.
-Amendement au Prot. de Montréal du 3 déc. 1999
+Am. de 1999 au Prot. de Montréal
 
 K. Art. 5, par. 5 et 6
 Aux par. 5 et 6 de l’art. 5 du Protocole, remplacer les mots: Art. 2A à 2E par les
@@ -193,9 +192,9 @@ RO 2004 1567
 0.814.021.4
 
 Substances qui appauvrissent la couche d’ozone.
-Amendement au Prot. de Montréal du 3 déc. 1999
+Am. de 1999 au Prot. de Montréal
 
-Champ d’application le 1er mai 20135
+Champ d’application le 26 juin 20145
 Etats parties
 
 Ratification
@@ -209,12 +208,14 @@ Allemagne
 Andorre
 Angola
 Antigua-et-Barbuda
+Arabie Saoudite
 Argentine
 Arménie
 Australie
 Autriche
 Azerbaïdjan
 Bahamas
+Bahreïn
 Bangladesh
 Barbade
 Bélarus
@@ -222,6 +223,7 @@ Belgique
 Belize
 Bénin
 Bhoutan
+Bolivie
 Bosnie et Herzégovine
 Botswana
 Brésil
@@ -235,8 +237,6 @@ Canada
 Cap-Vert
 Chili
 Chine
-Hong Kong
-Macao
 
 17 juin
 11 novembre
@@ -246,12 +246,14 @@ Macao
 26 janvier
 21 juin
 29 juin
+14 mars
 28 août
 18 décembre
 17 août
 23 septembre
 31 août
 16 mars
+25 septembre
 24 août
 10 décembre
 13 mars
@@ -259,6 +261,7 @@ Macao
 17 janvier
 16 novembre
 23 août
+4 septembre
 11 octobre
 21 février
 30 juin
@@ -271,8 +274,6 @@ Macao
 9 février
 30 novembre
 3 mai
-19 mai
-19 mai
 19 mai
 
 5
@@ -287,12 +288,14 @@ Entrée en vigueur
 2009 A
 2011 A
 2010 A
+2014
 2006
 2008
 2005
 2004
 2012
 2005
+2013
 2010 A
 2002 A
 2007
@@ -300,6 +303,7 @@ Entrée en vigueur
 2008
 2007
 2004 A
+2013 A
 2011 A
 2013 A
 2004
@@ -313,8 +317,6 @@ Entrée en vigueur
 2011
 2000
 2010
-2010
-2010
 
 15 septembre
 9 février
@@ -324,12 +326,14 @@ Entrée en vigueur
 26 avril
 19 septembre
 27 septembre
+12 juin
 26 novembre
 18 mars
 15 novembre
 22 décembre
 29 novembre
 14 juin
+24 décembre
 22 novembre
 10 mars
 11 juin
@@ -337,6 +341,7 @@ Entrée en vigueur
 16 avril
 14 février
 21 novembre
+3 décembre
 9 janvier
 22 mai
 28 septembre
@@ -350,8 +355,6 @@ Entrée en vigueur
 28 février
 25 février
 17 août
-17 août
-17 août
 
 2004
 2005
@@ -361,12 +364,14 @@ Entrée en vigueur
 2009
 2011
 2010
+2014
 2006
 2009
 2005
 2004
 2012
 2005
+2013
 2010
 2003
 2007
@@ -374,6 +379,7 @@ Entrée en vigueur
 2008
 2008
 2004
+2013
 2012
 2013
 2004
@@ -387,11 +393,9 @@ Entrée en vigueur
 2012
 2002
 2010
-2010
-2010
 
 RO 2003 3298, 2004 3925, 2005 2345, 2006 847 2975, 2007 5087, 2009 3723, 2010
-1465, 2011 831, 2012 1569, 2013 405 1331.
+1465, 2011 831, 2012 1569, 2013 405 1331, 2014 2265.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -406,6 +410,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Hong Kong
+Macao
 Chypre
 Colombie
 Comores
@@ -443,15 +449,15 @@ Guinée
 Guinée équatoriale
 Guinée-Bissau
 Guyana
+Haïti
 Honduras
 Hongrie
 Iles Cook
 Iles Marshall
 Inde
-Indonésie
-Iran
-Iraq
 
+19 mai
+19 mai
 2 septembre
 15 septembre
 2 décembre
@@ -489,19 +495,19 @@ Iraq
 11 juillet
 12 novembre
 2 juin
+8 octobre
 14 septembre
 23 avril
 22 décembre
 19 mai
 3 mars
-26 janvier
-14 février
-25 juin
 
 6
 
 Entrée en vigueur
 
+2010
+2010
 2004
 2006 A
 2002 A
@@ -539,15 +545,15 @@ Entrée en vigueur
 2007 A
 2002 A
 2008
+2013 A
 2007 A
 2002
 2003 A
 2004 A
 2003 A
-2006
-2013
-2008 A
 
+17 août
+17 août
 1er décembre
 14 décembre
 2 mars
@@ -585,15 +591,15 @@ Entrée en vigueur
 9 octobre
 10 février
 31 août
+6 janvier
 13 décembre
 22 juillet
 21 mars
 17 août
 1er juin
-26 avril
-15 mai
-23 septembre
 
+2010
+2010
 2004
 2006
 2003
@@ -631,25 +637,26 @@ Entrée en vigueur
 2007
 2003
 2008
+2014
 2007
 2002
 2004
 2004
 2003
-2006
-2013
-2008
 
 0.814.021.4
 
 Substances qui appauvrissent la couche d’ozone.
-Amendement au Prot. de Montréal du 3 déc. 1999
+Am. de 1999 au Prot. de Montréal
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Indonésie
+Iran
+Iraq
 Irlande
 Islande
 Israël
@@ -657,6 +664,7 @@ Italie
 Jamaïque
 Japon
 Jordanie
+Kenya
 Kirghizistan
 Kiribati
 Koweït
@@ -665,6 +673,7 @@ Lesotho
 Lettonie
 Liban
 Libéria
+Libye
 Liechtenstein
 Lituanie
 Luxembourg
@@ -689,12 +698,10 @@ Namibie
 Nauru
 Népal
 Nicaragua
-Niger
-Nigéria
-Nioué
-Norvège
-Nouvelle-Zélande
 
+26 janvier
+14 février
+25 juin
 6 octobre
 31 mars
 15 avril
@@ -702,6 +709,7 @@ Nouvelle-Zélande
 24 septembre
 30 août
 1er février
+9 octobre
 5 octobre
 9 août
 30 juillet
@@ -710,6 +718,7 @@ Nouvelle-Zélande
 9 juillet
 21 novembre
 30 novembre
+15 avril
 23 décembre
 17 mars
 22 janvier
@@ -734,14 +743,12 @@ Nouvelle-Zélande
 10 septembre
 18 mai
 7 novembre
-25 août
-24 mai
-22 décembre
-29 novembre
-8 juin
 
 Entrée en vigueur
 
+2006
+2013
+2008 A
 2005
 2004
 2004
@@ -749,6 +756,7 @@ Entrée en vigueur
 2003 A
 2002
 2001
+2013
 2005
 2004 A
 2007 A
@@ -757,6 +765,7 @@ Entrée en vigueur
 2004
 2008 A
 2004 A
+2014
 2003
 2004
 2001
@@ -781,12 +790,10 @@ Entrée en vigueur
 2004 A
 2012 A
 2012
-2005
-2004
-2003 A
-2001
-2001
 
+26 avril
+15 mai
+23 septembre
 4 janvier
 29 juin
 14 juillet
@@ -794,6 +801,7 @@ Entrée en vigueur
 23 décembre
 28 novembre
 25 février
+7 janvier
 3 janvier
 7 novembre
 28 octobre
@@ -802,6 +810,7 @@ Entrée en vigueur
 7 octobre
 19 février
 28 février
+14 juillet
 22 mars
 15 juin
 25 février
@@ -826,12 +835,10 @@ Entrée en vigueur
 9 décembre
 16 août
 5 février
-23 novembre
-22 août
-21 mars
-27 février
-25 février
 
+2006
+2013
+2008
 2006
 2004
 2004
@@ -839,6 +846,7 @@ Entrée en vigueur
 2003
 2002
 2002
+2014
 2006
 2004
 2007
@@ -847,6 +855,7 @@ Entrée en vigueur
 2004
 2009
 2005
+2014
 2004
 2004
 2002
@@ -871,11 +880,6 @@ Entrée en vigueur
 2004
 2012
 2013
-2005
-2004
-2004
-2002
-2002
 7
 
 0.814.021.4
@@ -887,6 +891,11 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Niger
+Nigéria
+Nioué
+Norvège
+Nouvelle-Zélande
 Tokelau
 Oman
 Ouganda
@@ -894,6 +903,7 @@ Ouzbékistan
 Pakistan
 Palaos
 Panama
+Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Basa *
 Pérou
@@ -926,13 +936,12 @@ Slovénie
 Somalie
 Soudan
 Soudan du Sud
-Sri Lanka
-Suède
-Suisse
-Suriname
-Swaziland
-Syrie
 
+25 août
+24 mai
+22 décembre
+29 novembre
+8 juin
 8 juin
 19 janvier
 27 juillet
@@ -940,6 +949,7 @@ Syrie
 2 septembre
 29 mai
 5 décembre
+12 novembre
 18 juillet
 13 novembre
 26 septembre
@@ -972,17 +982,16 @@ Syrie
 1er août
 18 mai
 16 octobre
-27 novembre
-28 mars
-28 août
-29 mars
-16 décembre
-11 mai
 
 8
 
 Entrée en vigueur
 
+2005
+2004
+2003 A
+2001
+2001
 2001
 2005
 2007 A
@@ -990,6 +999,7 @@ Entrée en vigueur
 2005
 2001 A
 2001
+2013 A
 2006 A
 2001
 2012
@@ -1022,13 +1032,12 @@ Entrée en vigueur
 2001 A
 2004 A
 2012 A
-2002
-2002
-2002
-2006 A
-2005 A
-2012 A
 
+23 novembre
+22 août
+21 mars
+27 février
+25 février
 25 février
 19 avril
 25 octobre
@@ -1036,6 +1045,7 @@ Entrée en vigueur
 1er décembre
 25 février
 5 mars
+10 février
 16 octobre
 25 février
 25 décembre
@@ -1068,13 +1078,12 @@ Entrée en vigueur
 25 février
 16 août
 14 janvier
-25 février
-26 juin
-26 novembre
-27 juin
-16 mars
-9 août
 
+2005
+2004
+2004
+2002
+2002
 2002
 2005
 2007
@@ -1082,6 +1091,7 @@ Entrée en vigueur
 2005
 2002
 2002
+2014
 2006
 2002
 2012
@@ -1114,23 +1124,23 @@ Entrée en vigueur
 2002
 2004
 2013
-2003
-2002
-2002
-2006
-2006
-2012
 
 0.814.021.4
 
 Substances qui appauvrissent la couche d’ozone.
-Amendement au Prot. de Montréal du 3 déc. 1999
+Am. de 1999 au Prot. de Montréal
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Sri Lanka
+Suède
+Suisse
+Suriname
+Swaziland
+Syrie
 Tadjikistan
 Tanzanie
 Tchad
@@ -1153,6 +1163,12 @@ Yémen
 Zambie
 Zimbabwe
 
+27 novembre
+28 mars
+28 août
+29 mars
+16 décembre
+11 mai
 7 mai
 6 décembre
 2 janvier
@@ -1181,6 +1197,12 @@ a
 
 Entrée en vigueur
 
+2002
+2002
+2002
+2006 A
+2005 A
+2012 A
 2009 A
 2002
 2013
@@ -1203,6 +1225,12 @@ Entrée en vigueur
 2007 A
 2012 A
 
+25 février
+26 juin
+26 novembre
+27 juin
+16 mars
+9 août
 5 août
 6 mars
 2 avril
@@ -1225,6 +1253,12 @@ Entrée en vigueur
 9 janvier
 30 mai
 
+2003
+2002
+2002
+2006
+2006
+2012
 2009
 2003
 2013
