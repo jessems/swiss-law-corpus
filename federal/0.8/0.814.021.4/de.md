@@ -4,8 +4,8 @@ sr: "0.814.021.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/456"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 3. Dezember 1999"
 lang: "de"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20130501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20130501-de-pdf-a.pdf"
+version: "2014-06-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20140626/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20140626-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 6. Juni 20022
 Ratifikationsurkunde von der Schweiz hinterlegt am 28. August 2002
 In Kraft getreten für die Schweiz am 26. November 2002
 
-(Stand am 1. Mai 2013)
+(Stand am 26. Juni 2014)
 
 Art. 1
 
@@ -106,9 +106,10 @@ In Artikel 5 Absatz 4 des Protokolls werden die Worte Artikeln 2A bis 2H durch
 folgende Worte ersetzt: Artikeln 2A bis 2I
 2
 
-Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1999 des Prot.
-
 0.814.021.4
+
+Stoffe, die zu einem Abbau der Ozonschicht führen.
+Änd. von 1999 des Montrealer Prot.
 
 K. Artikel 5 Absätze 5 und 6
 In Artikel 5 Absätze 5 und 6 des Protokolls werden die Worte Artikeln 2A bis 2E
@@ -186,11 +187,12 @@ Vertragspartei des Protokolls am neunzigsten Tag nach dem Zeitpunkt der Hinterle
 
 4
 
-Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1999 des Prot.
-
 0.814.021.4
 
-Geltungsbereich am 1. Mai 20134
+Stoffe, die zu einem Abbau der Ozonschicht führen.
+Änd. von 1999 des Montrealer Prot.
+
+Geltungsbereich am 26. Juni 20144
 Vertragsstaaten
 
 Ratifikation
@@ -213,6 +215,7 @@ Aserbaidschan
 Äthiopien
 Australien
 Bahamas
+Bahrain
 Bangladesch
 Barbados
 Belarus
@@ -220,6 +223,7 @@ Belgien
 Belize
 Benin
 Bhutan
+Bolivien
 Bosnien und Herzegowina
 Botsuana
 Brasilien
@@ -233,10 +237,6 @@ Hongkong
 Macau
 Cook-Inseln
 Costa Rica
-Côte d’Ivoire
-Dänemark
-Deutschland
-Dominica
 
 17. Juni
 2004 B
@@ -264,6 +264,7 @@ Dominica
 2005
 16. März
 2005
+25. September 2013
 24. August
 2010 B
 10. Dezember 2002 B
@@ -276,6 +277,7 @@ Dominica
 16. November 2007
 23. August
 2004 B
+4. September 2013 B
 11. Oktober
 2011 B
 21. Februar
@@ -299,13 +301,6 @@ Dominica
 2010
 22. Dezember 2003 B
 1. Dezember 2008
-28. Juni
-2012
-24. September 2003
-28. Oktober
-2002
-7. März
-2006 B
 
 15. September 2004
 4. Juni
@@ -328,6 +323,7 @@ Dominica
 15. November 2005
 14. Juni
 2005
+24. Dezember 2013
 22. November 2010
 10. März
 2003
@@ -340,6 +336,7 @@ Dominica
 14. Februar
 2008
 21. November 2004
+3. Dezember 2013
 9. Januar
 2012
 22. Mai
@@ -365,17 +362,13 @@ Dominica
 2004
 1. März
 2009
-26. September 2012
-23. Dezember 2003
-26. Januar
-2003
-5. Juni
-2006
 
 4
 
 AS 2003 3294, 2004 3925, 2005 2345, 2006 847 2975, 2007 5087, 2009 3723, 2010
-1465, 2011 831, 2012 1569, 2013 405 und 1331. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+1465, 2011 831, 2012 1569, 2013 405 1331 und 2014 2265. Eine aktualisierte Fassung
+des Geltungsbereiches findet sich auf der Internetseite des EDA
+(www.eda.admin.ch/vertraege).
 
 5
 
@@ -391,6 +384,10 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Côte d’Ivoire
+Dänemark
+Deutschland
+Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador
@@ -411,6 +408,7 @@ Guatemala
 Guinea
 Guinea-Bissau
 Guyana
+Haiti
 Heiliger Stuhl*
 Honduras
 Indien
@@ -429,12 +427,14 @@ Kambodscha
 Kamerun
 Kanada
 Kap Verde
-Katar
-Kirgisistan
-Kiribati
-Kolumbien
-Komoren
 
+28. Juni
+2012
+24. September 2003
+28. Oktober
+2002
+7. März
+2006 B
 1. Oktober
 2009
 6. Februar
@@ -471,6 +471,8 @@ Komoren
 12. November 2002 B
 2. Juni
 2008
+8. Oktober
+2013 B
 5. Mai
 2008 B
 14. September 2007 B
@@ -504,15 +506,13 @@ Komoren
 9. Februar
 2001
 30. November 2011
-29. Januar
-2009
-5. Oktober
-2005
-9. August
-2004 B
-15. September 2006 B
-2. Dezember 2002 B
 
+26. September 2012
+23. Dezember 2003
+26. Januar
+2003
+5. Juni
+2006
 30. Dezember 2009
 7. Mai
 2013
@@ -551,6 +551,8 @@ Komoren
 2003
 31. August
 2008
+6. Januar
+2014
 3. August
 2008
 13. Dezember 2007
@@ -582,20 +584,13 @@ Komoren
 2002
 28. Februar
 2012
-29. April
-2009
-3. Januar
-2006
-7. November 2004
-14. Dezember 2006
-2. März
-2003
 
 6
 
-Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1999 des Prot.
-
 0.814.021.4
+
+Stoffe, die zu einem Abbau der Ozonschicht führen.
+Änd. von 1999 des Montrealer Prot.
 
 Vertragsstaaten
 
@@ -605,6 +600,12 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Katar
+Kenia
+Kirgisistan
+Kiribati
+Kolumbien
+Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)
@@ -616,6 +617,7 @@ Laos
 Lesotho
 Lettland
 Libanon
+Libyen
 Liberia
 Liechtenstein
 Litauen
@@ -641,14 +643,17 @@ Myanmar
 Namibia
 Nauru
 Nepal
-Neuseeland
-Tokelau
-Nicaragua
-Niederlande* a
-Niger
-Nigeria
-Niue
 
+29. Januar
+2009
+9. Oktober
+2013
+5. Oktober
+2005
+9. August
+2004 B
+15. September 2006 B
+2. Dezember 2002 B
 19. Oktober
 2001 B
 23. März
@@ -668,6 +673,8 @@ Niue
 9. Juli
 2004
 21. November 2008 B
+15. April
+2014
 30. November 2004 B
 23. Dezember 2003
 17. März
@@ -708,18 +715,17 @@ Niue
 10. September 2004 B
 18. Mai
 2012 B
-8. Juni
-2001
-8. Juni
-2001
-7. November 2012
-13. November 2001
-25. August
-2005
-24. Mai
-2004
-22. Dezember 2003 B
 
+29. April
+2009
+7. Januar
+2014
+3. Januar
+2006
+7. November 2004
+14. Dezember 2006
+2. März
+2003
 25. Februar
 2002
 21. Juni
@@ -740,6 +746,8 @@ Niue
 2004
 19. Februar
 2009
+14. Juli
+2014
 28. Februar
 2005
 22. März
@@ -784,20 +792,6 @@ Niue
 9. Dezember 2004
 16. August
 2012
-25. Februar
-2002
-25. Februar
-2002
-5. Februar
-2013
-25. Februar
-2002
-23. November 2005
-22. August
-2004
-21. März
-2004
-
 7
 
 0.814.021.4
@@ -812,12 +806,20 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Neuseeland
+Tokelau
+Nicaragua
+Niederlande* a
+Niger
+Nigeria
+Niue
 Norwegen
 Oman
 Österreich
 Pakistan
 Palau
 Panama
+Papua-Neuguinea
 Paraguay
 Peru
 Philippinen
@@ -831,6 +833,7 @@ Sambia
 Samoa
 San Marino
 São Tomé und Príncipe
+Saudi-Arabien
 Schweden
 Schweiz
 Senegal
@@ -846,16 +849,18 @@ Spanien
 Sri Lanka
 St. Kitts und Nevis
 St. Lucia
-St. Vincent und die Grenadinen
-Südafrika
-Sudan
-Südsudan
-Suriname
-Swasiland
-Syrien
-Tadschikistan
-Tansania
 
+8. Juni
+2001
+8. Juni
+2001
+7. November 2012
+13. November 2001
+25. August
+2005
+24. Mai
+2004
+22. Dezember 2003 B
 29. November 2001
 19. Januar
 2005
@@ -864,6 +869,7 @@ Tansania
 29. Mai
 2001 B
 5. Dezember 2001
+12. November 2013 B
 18. Juli
 2006 B
 26. September 2012
@@ -885,6 +891,8 @@ Tansania
 23. April
 2009 B
 19. November 2001 B
+14. März
+2014
 28. März
 2002
 28. August
@@ -913,22 +921,20 @@ Tansania
 8. Januar
 2009
 12. Dezember 2001
-11. Mai
-2009 B
-11. November 2004 B
-18. Mai
-2004 B
-16. Oktober
-2012 B
-29. März
-2006 B
-16. Dezember 2005 B
-11. Mai
-2012 B
-7. Mai
-2009 B
-6. Dezember 2002
 
+25. Februar
+2002
+25. Februar
+2002
+5. Februar
+2013
+25. Februar
+2002
+23. November 2005
+22. August
+2004
+21. März
+2004
 27. Februar
 2002
 19. April
@@ -939,6 +945,8 @@ Tansania
 2002
 5. März
 2002
+10. Februar
+2014
 16. Oktober
 2006
 25. Dezember 2012
@@ -963,6 +971,8 @@ Tansania
 2009
 25. Februar
 2002
+12. Juni
+2014
 26. Juni
 2002
 26. November 2002
@@ -991,30 +1001,13 @@ Tansania
 2009
 12. März
 2002
-9. August
-2009
-9. Februar
-2005
-16. August
-2004
-14. Januar
-2013
-27. Juni
-2006
-16. März
-2006
-9. August
-2012
-5. August
-2009
-6. März
-2003
 
 8
 
-Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1999 des Prot.
-
 0.814.021.4
+
+Stoffe, die zu einem Abbau der Ozonschicht führen.
+Änd. von 1999 des Montrealer Prot.
 
 Vertragsstaaten
 
@@ -1024,6 +1017,15 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+St. Vincent und die Grenadinen
+Südafrika
+Sudan
+Südsudan
+Suriname
+Swasiland
+Syrien
+Tadschikistan
+Tansania
 Thailand
 Timor-Leste
 Togo
@@ -1049,6 +1051,21 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+11. Mai
+2009 B
+11. November 2004 B
+18. Mai
+2004 B
+16. Oktober
+2012 B
+29. März
+2006 B
+16. Dezember 2005 B
+11. Mai
+2012 B
+7. Mai
+2009 B
+6. Dezember 2002
 14. November 2006
 16. September 2009 B
 26. November 2001
@@ -1090,6 +1107,24 @@ Zypern
 2008
 2. September 2004
 
+9. August
+2009
+9. Februar
+2005
+16. August
+2004
+14. Januar
+2013
+27. Juni
+2006
+16. März
+2006
+9. August
+2012
+5. August
+2009
+6. März
+2003
 12. Februar
 2007
 15. Dezember 2009
@@ -1140,8 +1175,7 @@ Zypern
 a
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite der Vereinten Nationen:
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
 Staatsverträge, 3003 Bern bezogen werden.
 Für das Königreich in Europa.
