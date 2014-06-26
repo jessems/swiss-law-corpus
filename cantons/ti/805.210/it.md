@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "805.210"
 title: "Decreto esecutivo concernente le tasse per decisioni amministrative, controlli, visite e ispezioni previste dalla legislazione sanitaria federale e cantonale"
 lang: "it"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/102842/it"
+version: "2014-06-27"
+source: "https://www.lexfind.ch/tolv/102845/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19883"
 format: "pdf"
 ---
@@ -26,10 +26,14 @@ le disposizioni della Legge federale del 15 dicembre 2000 sui medicamenti e i di
 (Legge sugli agenti terapeutici, LATer) e delle relative ordinanze
 decreta:
 Principio
+1
+1Per l’istruzione delle pratiche di concessione e revoca di autorizzazioni, per quelle
 Art. 1
-Per la concessione e la revoca di autorizzazioni, per i provvedimenti disciplinari e
-amministrativi e per i controlli, visite e ispezioni relativi al settore sanitario vengono prelevate le
-tasse di cui ai seguenti articoli.
+relative a provvedimenti disciplinari e amministrativi e per controlli, visite, ispezioni e consulenze
+relativi al settore sanitario vengono prelevate le tasse di cui ai seguenti articoli.
+2In casi motivati, e in particolare quando l’istante risiede all’estero, può essere chiesto un congruo
+anticipo sulle tasse previste da questo regolamento; in caso di mancato pagamento dell’anticipo la
+relativa istanza può essere dichiarata priva d’oggetto.
 Operatori sanitari
 Art. 2
 a) autorizzazione per l’applicazione di metodi di
@@ -46,10 +50,17 @@ d) esercizio limitato o dipendente di una
 da fr. 200.–
 professione sanitaria (art. 54 lett. a), 72 Lsan)
 a fr. 400.–
-e) nulla osta al libero esercizio di una professione da fr. 600.–
-medica universitaria da parte di cittadini esteri o a fr. 1500.–
-residenti fuori Cantone per un periodo non
-superiore ai 90 giorni (art. 35 LPMed)
+e) nulla osta al libero esercizio di una professione da fr. 450.–
+sanitaria quale prestatore di servizi
+a fr. 1500.–
+transfrontalieri per un periodo non superiore ai per le professioni
+2
+90 giorni (art. 35 LPMed; LDPS)
+universitarie;
+da fr. 250.– a
+600.–
+per le professioni
+non universitarie
 f)
 autorizzazioni uniche, di carattere eccezionale
 da fr. 200.–
@@ -61,63 +72,64 @@ sostituzioni, limitazioni o estensioni di attività o all’importo per
 simili
 una nuova
 autorizzazione
-h) esame e valutazione dei protocolli di ricerca da fino a fr. 5000.–
-parte del Comitato etico
+h) esame e valutazione dei protocolli di ricerca e
+fino a fr. 7000.–
+dei relativi emendamenti da parte del Comitato
+3
+etico
+1
+
+Art. modificato dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
+Lett. modificata dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
+3
+Lett. modificata dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
+2
+
 i)
+
 sanzioni disciplinari (richiamo, ammonimento,
-fino a fr. 3000.–
 revoca); (art. 59 Lsan, 43 LPMed)
+
+l)
+
+revoca di un’autorizzazione per motivi
+amministrativi
+
+fino a fr. 3000.–
 + le spese
 per eventuali
 perizie
-l)
-revoca di un’autorizzazione per motivi
 fino a fr. 500.–
-amministrativi
 + spese per
 eventuali perizie
+
 Strutture e servizi sanitari
 Art. 3
 a) autorizzazione d’esercizio per strutture sanitarie fr. 1300.–
 (art. 80 Lsan)
 + le spese per
-
-1
-
-b)
-
-c)
-
-d)
-
-e)
-
-f)
-g)
-h)
-i)
-
 collaudi e
 ispezioni
-autorizzazione d’esercizio per una farmacia,
+b) autorizzazione d’esercizio per una farmacia,
 fr. 1300.–
 drogheria o laboratorio d’analisi sanitarie (art.
 + le spese per
 83, 84 e 85 Lsan)
 collaudi e
 ispezioni
-autorizzazione d’esercizio per servizi di urgenza fr. 1300.–
+c) autorizzazione d’esercizio per servizi di urgenza fr. 1300.–
 medica negli ospedali e nelle cliniche
 + le spese per
 collaudi e
 ispezioni
-autorizzazione d’esercizio per servizi di
+d) autorizzazione d’esercizio per servizi di
 fr. 1300.–
-assistenza e cura a domicilio
-+ le spese per
+assistenza e cura a domicilio, centri terapeutici + le spese per
+4
+somatici diurni e notturni
 collaudi e
 ispezioni
-rinnovi e modifiche di autorizzazioni per
+e) rinnovi e modifiche di autorizzazioni per
 da fr. 400.–
 sostituzioni, limitazioni o estensioni di attività o fino all’importo
 simili
@@ -126,18 +138,19 @@ autorizzazione
 + le spese per
 collaudi e
 ispezioni
+f)
 revoca di un’autorizzazione per motivi
 fino a fr. 500.–
 amministrativi
-collaudi
+g) collaudi
 le spese effettive
-controlli, visite e ispezioni che richiedono
+h) controlli, visite e ispezioni che richiedono
 le spese effettive
 l’adozione di provvedimenti
+i)
 sopralluoghi a carattere informativo o di
 le spese effettive
 consulenza
-
 Agibilità e abitabilità degli edifici di
 uso pubblico e collettivo
 Art. 4
@@ -163,6 +176,34 @@ delle sue ordinanze
 a fr. 5000.–
 b) controlli, visite e ispezioni
 le spese effettive
+Polizia mortuaria
+4
+
+Lett. modificata dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
+
+5
+
+Art. 5a
+a) autorizzazione d’esercizio per aziende di pompe fr. 600.–
+funebri
+b) rinnovi e modifiche di autorizzazioni per
+da fr. 200.– fino
+sostituzioni, limitazioni o estensioni di attività o all’importo per
+simili
+una nuova
+autorizzazione +
+le spese per
+collaudi e
+ispezioni
+c) nulla osta all’esercizio per aziende di pompe
+fr. 400.–
+funebri estere attive a titolo di prestatori di servizi
+transfrontalieri per un periodo non superiore ai
+90 giorni
+d) revoca di un’autorizzazione
+fino a fr. 500.– +
+spese per
+eventuali perizie
 Fotocopie e lavori di cancelleria
 Art. 6
 a) fotocopie
@@ -187,9 +228,6 @@ Disposizioni abrogative
 Art. 7
 Il Decreto esecutivo concernente le tasse per autorizzazioni, controlli, visite e ispezioni
 previste dalla Legge sanitaria del 25 febbraio 1992 è abrogato.
-
-2
-
 Entrata in vigore
 Art. 8
 Il presente Decreto esecutivo è pubblicato nel Bollettino ufficiale delle leggi e degli atti
@@ -197,4 +235,6 @@ esecutivi ed entra in vigore il 1° gennaio 2009.
 
 Pubblicato nel BU 2008, 720.
 
-3
+5
+
+Art. introdotto dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
