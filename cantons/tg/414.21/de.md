@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "414.21"
 title: "Reglement über die Studiengänge Vorschulstufe und Primarstufe der Pädagogischen Hochschule Thurgau"
 lang: "de"
-version: "2012-12-29"
-source: "https://www.lexfind.ch/tolv/88630/de"
+version: "2014-06-28"
+source: "https://www.lexfind.ch/tolv/184337/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17933"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Reglement über die Studiengänge Vorschulstufe und
 Primarstufe der Pädagogischen Hochschule Thurgau
-vom 10. November 2009 (Stand 29. Dezember 2012)
+vom 10. November 2009 (Stand 28. Juni 2014)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -42,12 +42,13 @@ Ausbildungsabschlüsse, andere Qualifikationen, die Berufserfahrung und den Allg
 1
 
 414.21
-
-Studiengänge Vorschulstufe und Primarstufe - R
-
 § 4
+
+R - Studiengänge Vorschulstufe und Primarstufe
+
 Spezielle Zulassung
-1 Nach erfolgreichem Durchlaufen eines Aufnahmeverfahrens wird zugelassen, wer
+
+Nach erfolgreichem Durchlaufen eines Aufnahmeverfahrens wird zugelassen, wer
 über eine der folgenden Vorbildungen verfügt:
 1.
 Diplom einer dreijährigen Diplom-, Fach- oder Handelsmittelschule;
@@ -64,6 +65,8 @@ haben.
 Durchführung der Aufnahmeverfahren.
 4 Bei Personen, die den Äquivalenznachweis zur Fachmaturität für das Berufsfeld
 Pädagogik bereits erbracht haben, kann die sofortige Aufnahme vorgenommen werden.
+1
+
 § 5
 Aufnahmeprüfung
 1 Die Aufnahmeprüfung wird durchgeführt gemäss den Richtlinien der EDK für die
@@ -89,7 +92,7 @@ Ergebnisse der Abklärung in der Standortbestimmung.
 
 414.2
 
-Studiengänge Vorschulstufe und Primarstufe - R
+R - Studiengänge Vorschulstufe und Primarstufe
 
 414.21
 
@@ -128,7 +131,7 @@ Wohnsitz im Ausland ist beschränkt. Sie wird jährlich vom Schulrat festgelegt.
 Zuweisung des Studienjahres
 1 Die Zuweisung erfolgt in der Regel in das erste Studienjahr. Abweichungen sind
 namentlich in folgenden Fällen möglich:
-1. * ins zweite Studienjahr kann eintreten, wer über eine Maturität der Pädagogi schen Maturitätsschule Kreuzlingen und eine Bescheinigung über die erfolgreich absolvierte pädagogische Grundausbildung verfügt;
+1. * ins zweite Studienjahr kann eintreten, wer über eine Maturität der Pädagogischen Maturitätsschule Kreuzlingen und eine Bescheinigung über die erfolgreich absolvierte pädagogische Grundausbildung verfügt;
 2.
 wer aus einer anderen Lehrerbildungsinstitution an die Pädagogische Hochschule Thurgau wechselt, wird anhand der Vorkenntnisse einem Studienjahr
 zugewiesen; bei bestehenden Lücken in einzelnen Fächern ordnet der Prorektor oder die Prorektorin Lehre Auflagen zu deren Behebung an.
@@ -136,12 +139,13 @@ zugewiesen; bei bestehenden Lücken in einzelnen Fächern ordnet der Prorektor o
 3
 
 414.21
-
-Studiengänge Vorschulstufe und Primarstufe - R
-
 § 9
+
+R - Studiengänge Vorschulstufe und Primarstufe
+
 Wartefrist
-1 Wer an einer anderen Pädagogischen Hochschule oder anerkannten Lehrerbildungsinstitution infolge Nichteignung zum Beruf, einer strafrechtlichen Verurteilung, eines disziplinarrechtlichen Vergehens oder Nichtbestehens von Prüfungen
+
+Wer an einer anderen Pädagogischen Hochschule oder anerkannten Lehrerbildungsinstitution infolge Nichteignung zum Beruf, einer strafrechtlichen Verurteilung, eines disziplinarrechtlichen Vergehens oder Nichtbestehens von Prüfungen
 oder Praktika endgültig vom Weiterstudium ausgeschlossen wurde, kann frühestens
 nach einer zweijährigen Wartefrist zum Studium an der Pädagogischen Hochschule
 Thurgau zugelassen werden.
@@ -149,13 +153,15 @@ Thurgau zugelassen werden.
 so ist eine Zulassung zum Studium vor Ablauf der Wartefrist möglich, wenn der
 Student oder die Studentin nachweist, dass die Anforderungen, die zum Nichtbestehen geführt haben, nicht Bestandteil des Studiengangs sind, für den die Zulassung
 beantragt wird.
+1
+
 § 10
 Abweichungen
 1 Die Schulleitung kann aus wichtigen Gründen ausnahmsweise zugunsten eines
 Kandidaten oder einer Kandidatin von den Aufnahmebestimmungen abweichen.
 § 11
 Gaststudenten und Gaststudentinnen, Hörer und Hörerinnen
-1 Als Gaststudent oder Gaststudentin können an einer anderen Hochschule einge schriebene Studierende für bestimmte Veranstaltungen zugelassen werden.
+1 Als Gaststudent oder Gaststudentin können an einer anderen Hochschule eingeschriebene Studierende für bestimmte Veranstaltungen zugelassen werden.
 2 Als Hörer oder Hörerin kann für bestimmte Veranstaltungen zugelassen werden,
 wer das 17. Altersjahr vollendet hat.
 3 Es besteht kein Rechtsanspruch auf eine Zulassung und den Erwerb von Qualifikationen oder Abschlüssen.
@@ -167,7 +173,7 @@ Primarstufe können dieses um zusätzliche Fächer erweitern, indem sie die ents
 
 4
 
-Studiengänge Vorschulstufe und Primarstufe - R
+R - Studiengänge Vorschulstufe und Primarstufe
 
 414.21
 
@@ -217,12 +223,13 @@ Angelegenheit an die Beurteilungskonferenz weiter. Die Weiterleitung kann mit ei
 5
 
 414.21
-
-Studiengänge Vorschulstufe und Primarstufe - R
-
 § 16
+
+R - Studiengänge Vorschulstufe und Primarstufe
+
 Beurteilungskonferenz
-1 Die Beurteilungskonferenz setzt sich zusammen aus allen Dozenten und Dozentinnen, welche den Studenten oder die Studentin unterrichten, dem Mentor oder der
+
+Die Beurteilungskonferenz setzt sich zusammen aus allen Dozenten und Dozentinnen, welche den Studenten oder die Studentin unterrichten, dem Mentor oder der
 Mentorin sowie dem Prorektor oder der Prorektorin Lehre.
 2 Bei Zweifeln an der Eignung kann sie die Abklärungszeit verlängern oder vertiefte
 Abklärungen treffen und hierzu weitere Beurteilungspersonen beiziehen. Der Student oder die Studentin ist zur Mitarbeit verpflichtet. Die Beurteilungskonferenz teilt
@@ -231,6 +238,8 @@ der Studentin oder dem Studenten das Ergebnis der Abklärungen mit.
 den betreffenden Teilbereichen Auflagen zur Verbesserung an, wenn Aussicht auf
 genügende Entwicklung besteht. Allfällige Kosten gehen zu Lasten des Studenten
 oder der Studentin.
+1
+
 § 17
 Ausschluss
 1 Besteht keine Aussicht auf genügende Entwicklung in den betreffenden Teilbereichen oder hat trotz angeordneter Auflagen keine genügende Entwicklung stattgefunden, ordnet die Schulleitung den Ausschluss an.
@@ -255,7 +264,7 @@ Leistungsfähigkeit von Leistungsnachweisen befreien. Er oder sie setzt die Qual
 
 6
 
-Studiengänge Vorschulstufe und Primarstufe - R
+R - Studiengänge Vorschulstufe und Primarstufe
 
 414.21
 
@@ -314,7 +323,7 @@ wiederholt werden.
 
 414.21
 
-Studiengänge Vorschulstufe und Primarstufe - R
+R - Studiengänge Vorschulstufe und Primarstufe
 
 Wird in einer Modulwiederholung der Leistungsnachweis nicht erfüllt, ist eine erneute Wiederholung des Leistungsnachweises nicht möglich.
 3bis Bei einem nicht bestandenen Praktikum ist eine Wiederholung des Leistungsnachweises nicht möglich. Das Nichtbestehen führt zur einmaligen Modulwiederholung. *
@@ -352,7 +361,7 @@ das Basisstudium erfolgreich abgeschlossen wurde;
 
 8
 
-Studiengänge Vorschulstufe und Primarstufe - R
+R - Studiengänge Vorschulstufe und Primarstufe
 
 2.
 
@@ -385,7 +394,7 @@ fristgerecht abgegeben wurden;
 mindestens mit der Note E beurteilt wurden.
 3 Diplomarbeiten werden nicht angenommen, wenn sie ohne wichtigen Grund nach
 Ablauf der gesetzten Frist abgegeben wurden oder wenn unerlaubte Hilfsmittel verwendet wurden.
-4 Wird innert gesetzter Frist ein Gesuch gestellt, kann die Annahmefrist in begründe ten Fällen verlängert werden. Mit der Fristverlängerung ist in der Regel eine Verlängerung des Studiums um mindestens ein Semester verbunden.
+4 Wird innert gesetzter Frist ein Gesuch gestellt, kann die Annahmefrist in begründeten Fällen verlängert werden. Mit der Fristverlängerung ist in der Regel eine Verlängerung des Studiums um mindestens ein Semester verbunden.
 § 31
 Verbesserung
 1 Ungenügende Arbeiten werden unter Ansetzung einer Nachfrist zur einmaligen
@@ -397,7 +406,7 @@ die Schulleitung den Ausschluss an.
 
 414.21
 
-Studiengänge Vorschulstufe und Primarstufe - R
+R - Studiengänge Vorschulstufe und Primarstufe
 
 6. Diplomprüfungen
 § 32
@@ -439,7 +448,7 @@ verschafft, hat die Prüfung nicht bestanden.
 
 10
 
-Studiengänge Vorschulstufe und Primarstufe - R
+R - Studiengänge Vorschulstufe und Primarstufe
 
 414.21
 
@@ -459,6 +468,11 @@ das Thema der Diplomarbeit.
 2 Das Diplomzeugnis enthält die Abschlussnoten aller Studienfächer und der Diplomprüfung.
 3 Im Diplomzusatz («Diploma Supplement») werden die erreichten Leistungen näher
 umschrieben.
+4 Wer den Studiengang Vorschulstufe erfolgreich abgeschlossen hat, ist berechtigt,
+sich als «diplomierte Lehrerin für die Vorschulstufe (EDK)» oder «diplomierter
+Lehrer für die Vorschulstufe (EDK)» zu bezeichnen. Wer den Studiengang Primarstufe erfolgreich abgeschlossen hat, ist berechtigt, sich als «diplomierte Lehrerin für
+die Primarstufe (EDK)» oder «diplomierter Lehrer für die Primarstufe (EDK)» zu
+bezeichnen *
 
 7. Schlussbestimmungen
 § 39
@@ -481,10 +495,11 @@ Vom Regierungsrat genehmigt am 10. November 2009, in Kraft getreten am 14. Novem
 
 414.21
 
-Studiengänge Vorschulstufe und Primarstufe - R
+R - Studiengänge Vorschulstufe und Primarstufe
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 § 2 Abs. 1
 § 2 Abs. 3
 § 4 Abs. 1, 2.
@@ -497,10 +512,12 @@ Element
 § 22 Abs. 3bis
 § 25 Abs. 1
 § 25 Abs. 2
+§ 38 Abs. 4
 
 12
 
 Beschluss
+10.11.2009
 16.11.2012
 16.11.2012
 16.11.2012
@@ -513,8 +530,10 @@ Beschluss
 16.11.2012
 16.11.2012
 16.11.2012
+24.02.2014
 
 Inkrafttreten
+14.11.2009
 29.12.2012
 29.12.2012
 29.12.2012
@@ -527,8 +546,10 @@ Inkrafttreten
 29.12.2012
 29.12.2012
 29.12.2012
+28.06.2014
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
@@ -540,9 +561,11 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+eingefügt
 eingefügt
 
 Amtsblatt
+ABl. 46/2009
 51/2012
 51/2012
 51/2012
@@ -555,3 +578,4 @@ Amtsblatt
 51/2012
 51/2012
 51/2012
+26/2014
