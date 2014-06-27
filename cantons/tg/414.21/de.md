@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "414.21"
 title: "Reglement über die Studiengänge Vorschulstufe und Primarstufe der Pädagogischen Hochschule Thurgau"
 lang: "de"
-version: "2012-12-29"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/414.21/versions/581/show_as_json"
+version: "2014-06-28"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/414.21/versions/1019/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17933"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Studiengänge Vorschulstufe und Primarstufe der Pädagogischen Hochschule Thurgau
 
-vom 10.11.2009 (Stand 29.12.2012)
+vom 10.11.2009 (Stand 28.06.2014)
 
 # 1. Allgemeine Bestimmungen
 
@@ -368,6 +368,8 @@ vom 10.11.2009 (Stand 29.12.2012)
 
 <sup>3</sup> Im Diplomzusatz («Diploma Supplement») werden die erreichten Leistungen näher umschrieben.
 
+<sup>4</sup> Wer den Studiengang Vorschulstufe erfolgreich abgeschlossen hat, ist berechtigt, sich als «diplomierte Lehrerin für die Vorschulstufe (EDK)» oder «diplomierter Lehrer für die Vorschulstufe (EDK)» zu bezeichnen. Wer den Studiengang Primarstufe erfolgreich abgeschlossen hat, ist berechtigt, sich als «diplomierte Lehrerin für die Primarstufe (EDK)» oder «diplomierter Lehrer für die Primarstufe (EDK)» zu bezeichnen \*
+
 # 7. Schlussbestimmungen
 
 ###### § 39 ...[^2]
@@ -395,6 +397,7 @@ ABl. 46/2009
 | § 22 Abs. 3<sup>bis</sup> | 16.11.2012 | 29.12.2012 | eingefügt | 51/2012 |
 | § 25 Abs. 1 | 16.11.2012 | 29.12.2012 | geändert | 51/2012 |
 | § 25 Abs. 2 | 16.11.2012 | 29.12.2012 | eingefügt | 51/2012 |
+| § 38 Abs. 4 | 24.02.2014 | 28.06.2014 | eingefügt | 26/2014 |
 
 [^1]: 414.2
 [^2]: Aufhebung bisherigen Rechtes, ABl. 2009, Seite 3019.
