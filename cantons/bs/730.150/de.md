@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.150"
 title: "Spezielle Bauvorschriften / Bebauungspläne"
 lang: "de"
-version: "2014-05-04"
-source: "https://www.lexfind.ch/tolv/16849/de"
+version: "2014-06-29"
+source: "https://www.lexfind.ch/tolv/16861/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3877"
 format: "pdf"
 ---
@@ -149,6 +149,7 @@ Nr.
 
 Seite
 
+7
 13
 
 14
@@ -773,10 +774,12 @@ Seite
 
 144
 
-145
-
 147
 148
+
+150
+
+151
 
 RRB betreffend detaillierte spezielle Bauvorschriften
 für das Gebiet zwischen Peter Merian-Strasse, Nauenstrasse, Münchensteinerstrasse und Gleisareal. Vom
@@ -805,15 +808,17 @@ Schweiz Areal zwischen Güterstrasse, Thiersteinerallee,
 Hochstrasse, Uhlandstrasse und Tellstrasse. Vom 15.
 Dezember 1994 ......................................................................
 GRB betreffend Erlass spezieller Bauvorschriften für
-zwei Areale auf Gebiet der Psychiatrischen Universitätsklinik (Parzelle Nr. 687 in Sektion I des Grundbuches Basel-Stadt) sowie für ein Areal auf Gebiet des
-Bürgerspitals (Milchsuppe) (Parzelle Nr. 418 in Sektion
-I des Grundbuches Basel-Stadt). Vom 15. März 1995 .......
-GRB betreffend Erlass spezieller Bauvorschriften für
 die Küchengasse. Vom 13. September 1995 .......................
 GRB betreffend Festsetzung eines Überbauungsplanes,
 Erlass spezieller Bauvorschriften für das Areal Stadion
 St. Jakob zwischen St. Jakobs-Strasse, Gellertstrasse,
 Bahnareal und Birsstrasse. Vom 20. September 1995 .......
+GRB betreffend Festsetzung eines Überbauungsplanes
+und Erlass spezieller Bauvorschriften für einen Abschnitt der Parzelle 683 in Sektion VIII des Grundbuches Basel (Wettsteinallee / Rührbergerstrasse). Vom
+17. April 1996 ........................................................................
+GRB betreffend Festsetzung eines Überbauungsplanes
+und Erlass spezieller Bauvorschriften für das Areal
+Schwarzpark. Vom 5. Juni 1996 ...........................................
 
 111
 
@@ -828,11 +833,13 @@ Bahnareal und Birsstrasse. Vom 20. September 1995 .......
 122
 
 123
-
 127
+
 128
 
-129
+131
+
+132
 
 XIII
 
@@ -843,10 +850,6 @@ Hochbauten
 Nr.
 
 Seite
-
-150
-
-151
 
 152
 
@@ -869,14 +872,13 @@ Seite
 
 164
 
+165
+166
+
+167
+
 4)
 
-GRB betreffend Festsetzung eines Überbauungsplanes
-und Erlass spezieller Bauvorschriften für einen Abschnitt der Parzelle 683 in Sektion VIII des Grundbuches Basel (Wettsteinallee / Rührbergerstrasse). Vom
-17. April 1996 ........................................................................
-GRB betreffend Festsetzung eines Überbauungsplanes
-und Erlass spezieller Bauvorschriften für das Areal
-Schwarzpark. Vom 5. Juni 1996 ...........................................
 GRB betreffend Festsetzung eines Überbauungsplanes
 und Erlass spezieller Bauvorschriften für das Areal
 «Gehrhalde» in Riehen. Vom 12. März 1997 .....................
@@ -908,35 +910,43 @@ GRB betreffend Erlass eines Bebauungsplans (Bauvorschriften, Zuordnung der Lärm
 Areal Dornacherstrasse 324 (Feldschlösschen-Areal,
 neu: «Falkensteinerpark»), Falkensteinerstrasse, Dornacherstrasse, Gilgenbergerstrasse, Arlesheimerstrasse.
 Vom 12. Juni 2002 .................................................................
+GRB betreffend Bebauungsplan für das Gebiet Bahnhof
+St. Johann / Voltastrasse. Vom 15. Januar 2003 ................
+Beschluss des Gemeinderats Riehen betreffend Erlass
+eines Bebauungsplans an der Rudolf WackernagelStrasse. Vom 29. April 2003 .................................................
+RRB betreffend Festsetzung eines Bebauungsplans für
+die Liegenschaft Dufourstrasse 36 (Ecke Dufourstrasse /
+Brunngässlein). Vom 31. August 2004 ................................
 
 Titel gekürzt.
 
 XIV
 
-132
+134
 
-133
-
-135
+136
 
 137
 
 138
 
-139
+140
+143
 
-141
 144
 
-145
+147
 
-148
+149
 
 150
 
-151
+152
+154
 
-153
+158
+
+160
 
 730.150
 
@@ -944,11 +954,6 @@ Spezielle Bauvorschriften / Bebauungspläne: Inhaltsverzeichnis
 Nr.
 
 Seite
-
-165
-166
-
-167
 
 168
 
@@ -967,13 +972,10 @@ Seite
 
 176
 
-GRB betreffend Bebauungsplan für das Gebiet Bahnhof
-St. Johann / Voltastrasse. Vom 15. Januar 2003 .................
-Beschluss des Gemeinderats Riehen betreffend Erlass
-eines Bebauungsplans an der Rudolf WackernagelStrasse. Vom 29. April 2003 .................................................
-RRB betreffend Festsetzung eines Bebauungsplans für
-die Liegenschaft Dufourstrasse 36 (Ecke Dufourstrasse /
-Brunngässlein). Vom 31. August 2004 ................................
+177
+
+178
+
 GRB betreffend Erlass eines Bebauungsplans für das
 Areal «Grosspeter» / Grosspeterstrasse / Münchensteinerstrasse / St. Alban-Ring. Vom 21. Oktober 2004 ............
 GRB betreffend Änderung der Zonenzuweisung und
@@ -999,29 +1001,33 @@ eines Linienplans für das Areal Lerchenstrasse (Parzelle
 1760 in Sektion 4 des Grundbuchs Basel) im Bereich
 Ecke Lerchenstrasse und Unterer Batterieweg. Vom 30.
 Mai 2006 .................................................................................
+GRB betreffend Zonenänderung und Festsetzung eines
+Bebauungsplans im Geviert zwischen Aeschenvorstadt,
+Henric Petri-Strasse, Elisabethenstrasse und Sternengasse. Vom 25. Oktober 2006 ...............................................
+GRB betreffend Festsetzung eines Bebauungsplans für
+die Liegenschaft Zwingerstrasse 25. Vom 17. Januar
+2007 .........................................................................................
 
-155
+162
 
-159
+165
+168
 
-161
-
-163
-
-166
-169
+170
 
 171
 
-172
+181
 
-182
+183
 
-184
+185
 
-186
+188
 
-189
+190
+
+192
 
 XV
 
@@ -1032,10 +1038,6 @@ Hochbauten
 Nr.
 
 Seite
-
-177
-
-178
 
 179
 
@@ -1057,14 +1059,10 @@ Seite
 
 188
 
+189
+
 XVI
 
-GRB betreffend Zonenänderung und Festsetzung eines
-Bebauungsplans im Geviert zwischen Aeschenvorstadt,
-Henric Petri-Strasse, Elisabethenstrasse und Sternengasse. Vom 25. Oktober 2006 ..............................................
-GRB betreffend Festsetzung eines Bebauungsplans für
-die Liegenschaft Zwingerstrasse 25. Vom 17. Januar
-2007 ........................................................................................
 Beschluss des Gemeinderates betreffend Erlass des Bebauungsplans Liegenschaften Lörracherstrasse 153–163.
 Vom 17. April 2007 ...............................................................
 GRB betreffend Areal Sevogelpark, Festsetzung eines
@@ -1094,30 +1092,30 @@ Vom 7. Januar 2009 .............................................................
 Beschluss des Gemeindrates Bettingen betreffend Erlass
 eines Bebauungsplans Dorf (Gebiet). Vom 2. Dezember
 2008 / 1. Dezember 2009 .......................................................
+Beschluss des Gemeindrates Bettingen betreffend Erlass
+eines Bebauungsplans Chrischona (Gebiet). Vom 2. Dezember 2008 / 1. Dezember 2009 .........................................
 
-191
+194
 
-193
+196
 
-195
+198
 
-197
+201
 
-199
+206
 
-202
+208
 
-207
+211
 
-209
+213
 
-212
+215
 
-214
+217
 
-216
-
-218
+220
 
 730.150
 
@@ -1125,8 +1123,6 @@ Spezielle Bauvorschriften / Bebauungspläne: Inhaltsverzeichnis
 Nr.
 
 Seite
-
-189
 
 190
 
@@ -1148,8 +1144,6 @@ Seite
 
 199
 
-Beschluss des Gemeindrates Bettingen betreffend Erlass
-eines Bebauungsplans Chrischona (Gebiet). Vom 2. Dezember 2008 / 1. Dezember 2009 .........................................
 GRB betreffend Festsetzung eines Bebauungsplans, Änderung der Lärmempfindlichkeitsstufen sowie Abweisung von Einsprachen im Bereich Fasanenstrasse, Schorenweg, Egliseeweglein und in den Schorenmatten
 (Areal Schoren). Vom 10. März 2010 .................................
 GRB betreffend RailCity–Bahnhof SBB; Zonenänderung, Festsetzung eines Bebauungsplans, Zuweisung der
@@ -1181,21 +1175,19 @@ Beschluss des Einwohnerrates Riehen betreffend die
 Zonenänderung und die Zuordnung der Lärmempfindlichkeitsstufe und den Bebauungsplan für eine Zentrumsbebauung auf dem Areal der S-Bahn-Haltestelle
 Niederholz. Vom 2. November 2011....................................
 
-221
+223
 
-224
+227
 
-228
+229
 
-230
+232
 
-233
+235
 
 237
 
 239
-
-241
 
 243
 
@@ -1299,16 +1291,21 @@ Spezielle Nutzungsvorschriften Tierpark Lange Erlen .....
 281
 282
 
+730.150
+
 Spezielle Bauvorschriften / Bebauungspläne: Inhaltsverzeichnis
 Nr.
 
 207.7
 210
 
-730.150
+211
+
+212
+
 Seite
 
-Spezielle Nutzungsvorschriften Sportanlagen Schorenmatte ....................................................................................... 284
+Spezielle Nutzungsvorschriften Sportanlagen Schorenmatte .......................................................................................
 GRB betreffend Areal Aeschengraben, Zonenänderung,
 Festsetzung eines Bebauungsplans sowie Abweisungen
 von
@@ -1318,6 +1315,25 @@ Bereich
 Aeschengraben,
 Nauenstrasse, Parkweg (Areal Aeschengraben). Vom
 19. März 2014 .........................................................................
+GRB betreffend Nutzungsplanung „Am Depot Dreispitz“, Festsetzung eines Bebauungsplans, Änderung
+von Zone, Lärmempfindlichkeitsstufe und Wohnanteil,
+Festsetzung neuer Bau- und Strassenlinien im Gebiet
+zwischen Münchensteinerstrasse, Walkeweg, TramDepot Dreispitz und S-Bahn-Station Dreispitz (Irène
+Zurkinden-Platz). Vom 4. Juni 2014 ...................................
+GRB betreffend Aufhebung des Bebauungsplans Nr.
+145, Festsetzung eines neuen Bebauungsplans (Friedrich
+Miescher-Strasse, Flughafenstrasse, Im Burgfelderhof)
+und einer Zonenänderung, Änderung des Wohnflächenanteils, Änderung der Bau- und Strassenlinien sowie
+Änderung der Lärmempfindlichkeitsstufen. Vom 25.
+Juni 2014 ................................................................................
+
+284
+
+285
+
+288
+
+292
 
 XIX
 
@@ -1341,7 +1357,7 @@ Allmendstrasse / Bahndamm (DB) / Hirzbrunnenstrasse /
 Hersbergerweg / Zeglingerweg / Ormalingerstrasse /
 Hirzbrunnen-Promenade / Wittlingerstrasse / Rankstrasse ....
 Allmendstrasse / Grenzacherstrasse / Landauerstrasse ..............
-Allschwilerstrasse / Friedrichstrasse / KargerAG(Areal) ..........
+Allschwilerstrasse / Friedrichstrasse / KargerAG (Areal) .........
 Altes Kinderspital-Areal / Alemannengasse / Burgweg /
 Schaffhauserrheinweg / Römergasse
 Angensteinerstrasse / Hardstrasse / Grellingerstrasse / Engelgasse ..............................................................................................
@@ -1538,6 +1554,8 @@ Nr.
 Drahtzugstrasse / Clarastrasse / Riehenring ................................
 Dreirosen-Anlage / Dreirosen-Schulhaus (Areal) / Breisacherstrasse / Klybeckstrasse ...............................................................
 Dreirosen-Schulhaus (Areal) / Breisacherstrasse / Klybeckstrasse / Dreirosen-Anlage .................................................
+Dreispitz (Depot) / Münchensteinerstrasse / Walkeweg / Irène
+Zurkinden-Platz ...........................................................................
 Dufourstrasse (Ecke, Liegenschaft Dufourstrasse 36) / Brunngässlein .........................................................................................
 Dufourstrasse / Brunngässlein (Ecke, Liegenschaft Picassoplatz 8) ..........................................................................................
 Dufourstrasse / Burghof-Areal / St. Alban-Vorstadt ..................
@@ -1569,11 +1587,11 @@ Engelgasse / Lange Gasse .......................................................
 Engelgasse / St. Jakobs-Strasse / Schweizerischer Bankverein:
 Verwaltungsgebäude an der Gartenstrasse / Gartenstrasse
 (Südostseite) ................................................................................
-Erlenmatt (ehemaliges DB-Güterbahnhofareal) / Schwarzwald-allee / Erlenstrasse / Riehenring / Wiese .........................
 
 205
 143
 143
+211
 167
 171
 194
@@ -1600,7 +1618,6 @@ Erlenmatt (ehemaliges DB-Güterbahnhofareal) / Schwarzwald-allee / Erlenstrasse 
 134
 
 104
-172
 
 XXIII
 
@@ -1611,6 +1628,8 @@ Hochbauten
 
 Nr.
 
+Erlenmatt (ehemaliges DB-Güterbahnhofareal) / Schwarzwald-allee / Erlenstrasse / Riehenring / Wiese .........................
+172
 Erlenstrasse / Messeplatz / Feldbergstrasse / Sperrstrasse /
 Messezentrum Basel (Areal) / Riehenring / Riehenstrasse /
 Mattenstrasse / Bleichestrasse / Isteinerstrasse ........................
@@ -1641,20 +1660,18 @@ Fischerweg / Grenzacherstrasse / Burgweg / Alemannengasse ..
 142
 Flughafenstrasse / Friedmattweglein / Milchsuppenfeld, vorderes Luzernerring / Lachenstrasse ...............................................
 53
-Flughafenstrasse / Friedrich Miescher-Strasse / Im Burgfelderhof / Psychiatrische Universitätsklinik (Areal) / Milchsuppe
-(Areal) ..........................................................................................
-145
+Flughafenstrasse / Friedrich Miescher-Strasse / Im Burgfelder212
+hof ................................................................................................
 Flughafenstrasse / Neudorfstrasse / ImWasenboden (Areal) ....
 174
 Freizeitgartenareale (Spezielle Nutzungsvorschriften) .............. 207.5
 Friedmattweglein / Milchsuppenfeld, vorderes / Luzernerring /
-Lachenstrasse / Flughafenstrasse ...............................................
 53
-Friedrichstrasse / KargerAG(Areal) / Allschwilerstrasse ..........
+Lachenstrasse / Flughafenstrasse ...............................................
 170
-Friedrich Miescher-Strasse / Im Burgfelderhof / Psychiatrische
-Universitätsklinik (Areal) / Milchsuppe (Areal) / Flughafenstrasse ...........................................................................................
-145
+Friedrichstrasse / KargerAG(Areal) / Allschwilerstrasse ..........
+Friedrich Miescher-Strasse / Flughafenstrasse / Im Burgfelderhof .................................................................................................
+212
 Friedrich Oser-Strasse / Marignanostrasse / Oberer Batterieweg / Oscar Frey-Strasse / Arbedostrasse / Beim Buremichelskopf / Faidostrasse ..............................................................
 129
 Ganthaus (altes) / Steinentorstrasse / Klosterberg ......................
@@ -1771,7 +1788,7 @@ Bahnhof SBB Süd (Areal, Gundeldingen) / Margarethenstrasse ....................
 160
 Güterstrasse / Thiersteinerallee / Hochstrasse / Uhlandstrasse /
 144
-Tellstrasse / CoopSchweiz (Areal) ............................................
+Tellstrasse / Coop Schweiz (Areal) ...........................................
 Hammerstrasse / Klingentalstrasse / Sperrstrasse / Müllheimer90
 strasse / Claramatte / Claragraben .............................................
 Hardrain / Bethesda (Areal des Diakonats) / Gellertstrasse .....
@@ -1849,30 +1866,27 @@ Holeestrasse / Laupenring / Hofstetterstrasse .............................
 61
 Hüningerstrasse / Lichtstrasse / Elsässerstrasse ..........................
 187
-Im Burgfelderhof / Psychiatrische Universitätsklinik (Areal) /
-Milchsuppe (Areal) / Flughafenstrasse / Friedrich MiescherStrasse ...........................................................................................
-145
+Im Burgfelderhof / Friedrich Miescher-Strasse / Flughafenstrasse ............................................................................................
+212
 Im langen Loh (Siedlung) / Morgartenring / Wanderstrasse /
 Rigistrasse / Gottfried Keller-Strasse) ...................................... 207.4
 Im Sesselacker / Spiegelbergstrasse / Schönenbergstrasse / Löwenbergstrasse / Hauensteinstrasse ...........................................
 96
 Im Spitzacker / Hinterer Jakobsberg (Areal der Christoph
-Merian Stiftung) / Giornicostrasse / Seltisbergerstrasse ..........
 94
+Merian Stiftung) / Giornicostrasse / Seltisbergerstrasse ..........
 Im Wasenboden / Flughafenstrasse / Neudorfstrasse (Areal) ...
 174
-In den Schorenmatten (Areal Schoren) / Fasanenstrasse / Scho190
-renweg / Egliseeweglein ..............................................................
+In den Schorenmatten (Areal Schoren) / Fasanenstrasse / Schorenweg / Egliseeweglein ..............................................................
+190
 Innere Margarethenstrasse / Elisabethenanlage / Küchengasse /
 Binningerstrasse / Steinentorberg / Nauenstrasse / Heumattstrasse / Gartenstrasse / Centralbahnstrasse / Bahnhof SBB
-130
 (Areal) / Viaduktstrasse .............................................................
+130
 Innere Margarethenstrasse / Markthalle (Areal) / Steinentorberg / Viaduktstrasse ...................................................................
 173
-Isteinerstrasse / Erlenstrasse / Messeplatz / Feldbergstrasse /
-Sperrstrasse / Messezentrum Basel (Areal) / Riehenring /
-Riehenstrasse / Mattenstrasse / Bleichestrasse .........................
-182
+Irène Zurkinden-Platz / Dreispitz (Depot) / Münchensteiner211
+strasse / Walkeweg ......................................................................
 
 XXVII
 
@@ -1881,67 +1895,69 @@ XXVII
 Hochbauten
 
 Basel
-
-Nr.
-
+Isteinerstrasse / Erlenstrasse / Messeplatz / Feldbergstrasse /
+Sperrstrasse / Messezentrum Basel (Areal) / Riehenring /
+Riehenstrasse / Mattenstrasse / Bleichestrasse .........................
 Johanniterbrücke / St. Johanns-Vorstadt / Rheinschanze / St.
 Johanns-Rheinweg ......................................................................
-65
 Kantonsspital (jetzt Universitätsspital) 6) / Petersgraben / Spitalstrasse / Schanzenstrasse / Hebelstrasse ...............................
-107
 Karger AG (Areal) / Allschwilerstrasse / Friedrichstrasse ........
-170
-Karl Jaspers-Allee / Eisenbahnlinie (Liestalerstrasse) / Gellert57
-strasse / St. Alban-Ring / Gellertfeld ........................................
-Kasernenareal / Kasernenstrasse / Klybeckstrasse / Klingen125
-talgraben / Unterer Rheinweg ...................................................
+Karl Jaspers-Allee / Eisenbahnlinie (Liestalerstrasse) / Gellertstrasse / St. Alban-Ring / Gellertfeld ........................................
+Kasernenareal / Kasernenstrasse / Klybeckstrasse / Klingentalgraben / Unterer Rheinweg ...................................................
 Kasernenstrasse / Klybeckstrasse / Klingentalgraben / Unterer
 Rheinweg / Kasernenareal .........................................................
-125
 Kirschgartenstrasse / Henric Petri-Strasse ...................................
-63
 Klingelbergstrasse / Hochschulareal St. Johann / Campus
 Schällemätteli / Schanzenstrasse / Spitalstrasse / Pestalozzistrasse
-203
 Klingentalgraben / Unterer Rheinweg / Kasernenareal / Kasernenstrasse / Klybeckstrasse ........................................................
-125
 Klingentalstrasse / Sperrstrasse / Müllheimerstrasse / Claramatte / Claragraben / Hammerstrasse .......................................
-90
 Klingentalstrasse / Untere Rebgasse / Rappoltshof / Claraplatz
 / Claragraben ...............................................................................
-26
 Klosterberg / altes Ganthaus / Steinentorstrasse .........................
-156
 Klosterberg / Elisabethenstrasse ...................................................
-31
 Klybeckstrasse / Dreirosen-Anlage / Dreirosen-Schulhaus
-143
 (Areal) / Breisacherstrasse .........................................................
-Klybeckstrasse / Klingentalgraben / Unterer Rheinweg / Ka125
-sernenareal / Kasernenstrasse ....................................................
+Klybeckstrasse / Klingentalgraben / Unterer Rheinweg / Kasernenareal / Kasernenstrasse ....................................................
 Kohlenberggasse / Steinenbachgässlein / Steinenmühlesteg
-84
 (östlich) ........................................................................................
 Korrektionsplan Grossbasel: Ermächtigung des Regierungsrates / Grossbasel Korrektionsplan: Ermächtigung des Regierungsrates .....................................................................................
-41
 Küchengasse ....................................................................................
-147
 Küchengasse / Binningerstrasse / Steinentorberg / Nauenstrasse
 / Heumattstrasse / Gartenstrasse / Centralbahnstrasse /
 Bahnhof SBB (Areal) / Viaduktstrasse / Innere Margarethenstrasse / Elisabethenanlage ..................................................
-130
 Kuppel / Gaswerk / Binningerstrasse ...........................................
-195
-Lachenstrasse / Flughafenstrasse / Friedmattweglein / Milch53
-suppenfeld, vorderes / Luzernerring .........................................
+Lachenstrasse / Flughafenstrasse / Friedmattweglein / Milchsuppenfeld, vorderes / Luzernerring .........................................
 Landauerstrasse / Allmendstrasse / Grenzacherstrasse ..............
-54
-Lange Gasse / Engelgasse ..............................................................
-134
-Lange Gasse / Gartenstrasse .........................................................
-62
-Langen Erlen Tierpark (Spezielle Nutzungsvorschriften) ......... 207.6
 6)
+
+Nr.
+
+182
+65
+107
+170
+57
+125
+125
+63
+
+203
+125
+90
+26
+156
+31
+143
+125
+84
+
+41
+147
+
+130
+195
+53
+54
 
 Umbenennung «Kantonsspital» in «Universitätsspital» durch RRB vom 1.
 6. 2004 (wirksam seit 24. 6. 2004).
@@ -1956,75 +1972,72 @@ Basel
 
 Nr.
 
+Lange Gasse / Engelgasse ..............................................................
+134
+Lange Gasse / Gartenstrasse .........................................................
+62
+Langen Erlen Tierpark (Spezielle Nutzungsvorschriften) ......... 207.6
 Laupenring / Hofstetterstrasse / Holeestrasse .............................
+61
 Lautengartenstrasse / Malzgasse / Beim Goldenen Löwen
 (Areal Lautengarten) ..................................................................
+186
 Lautengartenstrasse / St. Alban-Vorstadt / Malzgasse ...............
+78
 Lehenmattstrasse / St. Alban-Teich / Sevogelstrasse /
+18
 Hardstrasse / St. Alban-Ring / Gellert / Zürcherstrasse ..........
-Lehenmattstrasse / Stadionstrasse / Gellertstrasse / Redingstrasse ....................................................................................
+Lehenmattstrasse / Stadionstrasse / Gellertstrasse / Re73
+dingstrasse ....................................................................................
 Lerchenstrasse / Unterer Batterieweg (Areal Lerchenstrasse) .
+176
 Lichtstrasse / Elsässerstrasse / Hüningerstrasse ..........................
+187
 Lindenhofareal / Münchensteinerstrasse / Nauenstrasse / Lindenhofstrasse ...............................................................................
+137
 Lindenhofstrasse / Lindenhofareal / Münchensteinerstrasse /
 Nauenstrasse ................................................................................
+137
 Lindenhofstrasse / Peter Merian-Strasse / Nauenstrasse / Münchensteinerstrasse / Gleisareal / Bahnhof SBB Masterplan /
 Gundeli-Passerelle ......................................................................
-Löwenbergstrasse / Hauensteinstrasse / Im Sesselacker / Spiegelbergstrasse / Schönenbergstrasse ..........................................
+138
+Löwenbergstrasse / Hauensteinstrasse / Im Sesselacker / Spie96
+gelbergstrasse / Schönenbergstrasse ..........................................
 Luzernerring / Lachenstrasse / Flughafenstrasse / Friedmattweglein / Milchsuppenfeld, vorderes .........................................
+53
 Magnolienpark / Gellertstrasse .....................................................
+206
 Malzgasse / Aeschenplatz / Pax-Areal / St. Alban-Anlage .........
+136
 Malzgasse / Beim Goldenen Löwen (Areal Lautengarten) /
 Lautengartenstrasse ....................................................................
+186
 Malzgasse / Lautengartenstrasse / St. Alban-Vorstadt ...............
+78
 Margarethenstrasse / Güterstrasse / Solothurnerstrasse / Meret
 Oppenheim-Strasse / Bahnhof SBB Süd (Areal, Gundeldingen) ...............................................................................................
+160
 Margarethenstrasse / SNCF Eilgut / Bahnhof SBB Masterplan,
+128
 Konzept 86 / Viaduktstrasse / Centralbahnstrasse ...................
 Marignanostrasse / Oberer Batterieweg / Oscar Frey-Strasse /
 Arbedostrasse / Beim Buremichelskopf / Faidostrasse /
 Friedrich-Oser-Strasse ................................................................
+129
 Markthalle (Areal) / Steinentorberg / Viaduktstrasse / Innere
 Margarethenstrasse .....................................................................
+173
 Martinskirchplatz / Eisengasse / Elftausendjungferngässlein .....
+124
 Mattenstrasse / Bleichestrasse / Isteinerstrasse / Erlenstrasse /
 Messeplatz / Feldbergstrasse / Sperrstrasse / Messezentrum
 Basel (Areal) / Riehenring / Riehenstrasse ..............................
-Mattenstrasse / Messe Basel (Areal Messeturm) / Messeplatz /
-Riehenring / Riehenstrasse / Rosentalstrasse ...........................
-Maulbeerstrasse / Schwarzwaldallee (westliche Seite) / Rosentalstrasse .......................................................................................
-Meret Oppenheim-Strasse / Bahnhof SBB Süd (Areal Gundeldingen) / Margarethenstrasse / Güterstrasse / Solothurnerstrasse ...........................................................................................
-
-61
-186
-78
-18
-73
-176
-187
-137
-137
-
-138
-96
-53
-206
-136
-186
-78
-
-160
-128
-
-129
-173
-124
-
 182
+Mattenstrasse / Messe Basel (Areal Messeturm) / Messeplatz /
 157
-64
-
-160
+Riehenring / Riehenstrasse / Rosentalstrasse ...........................
+Maulbeerstrasse / Schwarzwaldallee (westliche Seite) / Rosen64
+talstrasse .......................................................................................
 
 XXIX
 
@@ -2035,24 +2048,23 @@ Hochbauten
 
 Nr.
 
+Meret Oppenheim-Strasse / Bahnhof SBB Süd (Areal Gundeldingen) / Margarethenstrasse / Güterstrasse / Solothurnerstrasse ...........................................................................................
+160
 Messe Basel (Areal Messeturm) / Messeplatz / Riehenring /
-Riehenstrasse / Rosentalstrasse / Mattenstrasse ......................
 157
+Riehenstrasse / Rosentalstrasse / Mattenstrasse ......................
 Messeplatz / Feldbergstrasse / Sperrstrasse / Messezentrum
 Basel (Areal) / Riehenring / Riehenstrasse / Mattenstrasse /
 Bleichestrasse / Isteinerstrasse / Erlenstrasse ...........................
 182
 Messeplatz / Riehenring / Riehenstrasse / Rosentalstrasse /
-157
 Mattenstrasse / Messe Basel (Areal Messeturm) .....................
+157
 Messezentrum Basel (Areal) / Riehenring / Riehenstrasse /
 Mattenstrasse / Bleichestrasse / Isteinerstrasse / Erlenstrasse /
 Messeplatz / Feldbergstrasse / Sperrstrasse ..............................
 182
 Michelbacherstrasse / Oltingerstrasse / Belforterstrasse (Siedlung) / Hegenheimerstrasse / Theodor Herzl-Strasse .............. 207.3
-Milchsuppe (Areal) / Psychiatrische Universitätsklinik (Areal)
-/ Flughafenstrasse / Friedrich Miescher-Strasse / Im Burgfelderhof ............................................................................................
-145
 Milchsuppenfeld, vorderes / Luzernerring / Lachenstrasse /
 Flughafenstrasse / Friedmattweglein .........................................
 53
@@ -2089,6 +2101,9 @@ Münchensteinerstrasse / St. Alban-Ring / Grosspeter (Areal) /
 Grosspeterstrasse ........................................................................
 Münchensteinerstrasse / Stadtrandentwicklung Am Walkeweg
 / Walkeweg ................................................................................... 207.2
+Münchensteinerstrasse / Walkeweg / Irène Zurkinden-Platz /
+211
+Dreispitz (Depot) ........................................................................
 
 XXX
 
@@ -2183,8 +2198,6 @@ Picassoplatz / Dufourstrasse / St. Alban-Graben .........................
 Postbetriebsgebäude Basel 2 / Nauenstrasse / Gartenstrasse /
 Peter Merian-Strasse / Centralbahnstrasse / Bahnhof SBB
 (Areal) ..........................................................................................
-Psychiatrische Universitätsklinik (Areal) / Milchsuppe (Areal)
-/ Flughafenstrasse / Friedrich Miescher-Strasse / Im Burgfelderhof ............................................................................................
 RailCity / Bahnhof SBB / Centralbahnstrasse .............................
 Rankhof-Areal / Grenzacherstrasse / Eisenbahnweg .................
 Rankstrasse / Allmendstrasse / Bahndamm (DB) / Hirzbrunnenstrasse / Hersbergerweg / Zeglingerweg / Ormalingerstrasse / Hirzbrunnen-Promenade / Wittlingerstrasse ........
@@ -2199,6 +2212,9 @@ Rheinufer / Eisenbahnbrücke / Grenzacherpromenade (Naturschutzgebiet) / Eisenba
 Rheinufer / Elsässerrheinweg / Mülhauserstrasse / St. JohannsRing / St. Johanns-Parkweg / Schlachthof (Altes Areal) /
 Stadtgärtnerei (Altes Areal) / Elsässerstrasse ..........................
 Riehenring / Clarastrasse / Drahtzugstrasse ................................
+Riehenring / Riehenstrasse / Mattenstrasse / Bleichestrasse /
+Isteinerstrasse / Erlenstrasse / Messeplatz / Feldbergstrasse /
+Sperrstrasse / Messezentrum Basel (Areal) ..............................
 
 136
 
@@ -2215,8 +2231,6 @@ Riehenring / Clarastrasse / Drahtzugstrasse ................................
 204
 
 109
-
-145
 191
 97
 
@@ -2231,6 +2245,8 @@ Riehenring / Clarastrasse / Drahtzugstrasse ................................
 114
 205
 
+182
+
 Umbenennung «Kantonsspital» in «Universitätsspital» durch RRB vom 1. 6.
 2004 (wirksam seit 24. 6. 2004).
 
@@ -2244,35 +2260,31 @@ Basel
 
 Nr.
 
-Riehenring / Riehenstrasse / Mattenstrasse / Bleichestrasse /
-Isteinerstrasse / Erlenstrasse / Messeplatz / Feldbergstrasse /
-Sperrstrasse / Messezentrum Basel (Areal) ..............................
-182
 Riehenring / Riehenstrasse / Rosentalstrasse / Mattenstrasse /
-157
 Messe Basel (Areal Messeturm) / Messeplatz ..........................
+157
 Riehenstrasse / Mattenstrasse / Bleichestrasse / Isteinerstrasse /
 Erlenstrasse / Messeplatz / Feldbergstrasse / Sperrstrasse /
 Messezentrum Basel (Areal) / Riehenring ...............................
 182
 Riehenstrasse / Rosentalstrasse / Mattenstrasse / Messe Basel
-(Areal Messeturm) / Messeplatz / Riehenring .........................
 157
+(Areal Messeturm) / Messeplatz / Riehenring .........................
 Rigistrasse / Gottfried Keller-Strasse / Im langen Loh (Siedlung) / Morgartenrind / Wanderstrasse ..................................... 207.4
 Römergasse / Altes Kinderspital-Areal / Alemannengasse /
 198
 Burgweg / Schaffhauserrheinweg ...............................................
-Rosentalstrasse / Maulbeerstrasse / Schwarzwaldallee (west64
-liche Seite) ....................................................................................
-Rosentalstrasse / Mattenstrasse / Messe Basel (Areal Messe157
-turm) / Messeplatz / Riehenring / Riehenstrasse ......................
+Rosentalstrasse / Maulbeerstrasse / Schwarzwaldallee (westliche Seite) ....................................................................................
+64
+Rosentalstrasse / Mattenstrasse / Messe Basel (Areal Messeturm) / Messeplatz / Riehenring / Riehenstrasse ......................
+157
 Rührbergerstrasse / Wettsteinallee ...............................................
 150
 Rümelinbach / SNCF: Bahneinschnitt / Dorenbachviadukt /
-Oberwilerstrasse ..........................................................................
 13
-Rümelinbachweg / Holbeinstrasse / Schertlingasse .....................
+Oberwilerstrasse ..........................................................................
 98
+Rümelinbachweg / Holbeinstrasse / Schertlingasse .....................
 Schaffhauserrheinweg / Römergasse / Altes Kinderspital-Areal
 / Alemannengasse / Burgweg .....................................................
 198
@@ -2287,17 +2299,21 @@ Schlachthof (Altes Areal) / Stadtgärtnerei (Altes Areal) / Elsässerstrasse / R
 Schönbeinstrasse / Mittlere Strasse / Missionsstrasse .................
 14
 Schönenbergstrasse / Löwenbergstrasse / Hauensteinstrasse /
-96
 Im Sesselacker / Spiegelbergstrasse ...........................................
+96
 Schorenmatte Sportanlagen (Spezielle Nutzungsvorschriften) . 207.7
 Schorenweg / Egliseeweglein / In den Schorenmatten (Areal
-Schoren) / Fasanenstrasse ...........................................................
 190
+Schoren) / Fasanenstrasse ...........................................................
 Schwarzpark (Areal) / Gellertstrasse / Autobahn-Osttangente /
-St. Alban-Teich-Promenade / Redingstrasse ............................
 151
-Schwarzwaldallee (westliche Seite) / Rosentalstrasse / Maulbeerstrasse ....................................................................................
-64
+St. Alban-Teich-Promenade / Redingstrasse ............................
+Schwarzwaldallee (westliche Seite) / Rosentalstrasse / Maul64
+beerstrasse ....................................................................................
+Schwarzwaldbrücke / Breite-Zentrum (Areal) / Zürcherstrasse
+/ Farnsburgerstrasse / St. Alban-Rheinweg / Nationalstrasse
+N2 (Breitebrücken) .....................................................................
+132
 
 8)
 
@@ -2311,9 +2327,6 @@ XXXIII
 Hochbauten
 
 Basel
-Schwarzwaldbrücke / Breite-Zentrum (Areal) / Zürcherstrasse
-/ Farnsburgerstrasse / St. Alban-Rheinweg / Nationalstrasse
-N2 (Breitebrücken) .....................................................................
 Schweizerischer Bankverein: Verwaltungsgebäude an der Gartenstrasse / Gartenstrasse (Südostseite) / Engelgasse / St.
 Jakobs-Strasse .............................................................................
 Seltisbergerstrasse / Im Spitzacker / Hinterer Jakobsberg
@@ -2344,11 +2357,11 @@ St. Alban-Anlage / Sevogelstrasse (Gellert-Garage) ..................
 St. Alban-Graben / Dufourstrasse / St. Alban-Vorstadt ............
 St. Alben-Graben / Picassoplatz / Dufourstrasse ........................
 St. Alban-Rheinweg / Mühlegraben / Weidengasse / St. AlbanTal .................................................................................................
+St. Alban-Rheinweg / Nationalstrasse N2 (Breitebrücken) /
+Schwarzwaldbrücke / Breite-Zentrum (Areal) / Zürcherstrasse / Farnsburgerstrasse ........................................................
 9)
 
 Nr.
-
-132
 
 104
 94
@@ -2376,6 +2389,8 @@ Nr.
 204
 49
 
+132
+
 Umbenennung «Kantonsspital» in «Universitätsspital» durch RRB vom 1. 6.
 2004 (wirksam seit 24. 6. 2004).
 
@@ -2389,8 +2404,6 @@ Basel
 
 Nr.
 
-St. Alban-Rheinweg / Nationalstrasse N2 (Breitebrücken) /
-Schwarzwaldbrücke / Breite-Zentrum (Areal) / Zürcherstrasse / Farnsburgerstrasse ........................................................
 St. Alban-Ring / Gellert / Zürcherstrasse / Lehenmattstrasse /
 St. Alban-Teich / Sevogelstrasse / Hardstrasse ........................
 St. Alban-Ring / Gellertfeld / Karl Jaspers-Allee / Eisenbahnlinie (Liestalerstrasse) / Gellertstrasse ......................................
@@ -2425,8 +2438,10 @@ Johanniterbrücke ..............................................................
 Stadion St. Jakob (Areal) / Birsstrasse / St. Jakobs-Strasse /
 Gellertstrasse ...............................................................................
 Stadionstrasse / Gellertstrasse / Redingstrasse / Lehenmattstrasse ...........................................................................................
+Stadtgärtnerei (Altes Areal) / Elsässerstrasse / Rheinufer /
+Elsässerrheinweg / Mülhauserstrasse / St. Johanns-Ring / St.
+Johanns-Parkweg / Schlachthof (Altes Areal) .........................
 
-132
 18
 57
 168
@@ -2453,6 +2468,8 @@ Stadionstrasse / Gellertstrasse / Redingstrasse / Lehenmattstrasse .............
 148
 73
 
+114
+
 XXXV
 
 730.150
@@ -2463,10 +2480,6 @@ Basel
 
 Nr.
 
-Stadtgärtnerei (Altes Areal) / Elsässerstrasse / Rheinufer /
-Elsässerrheinweg / Mülhauserstrasse / St. Johanns-Ring / St.
-Johanns-Parkweg / Schlachthof (Altes Areal) .........................
-114
 Stadtrandentwicklung Am Walkeweg / Münchensteinerstrasse
 / Walkeweg ................................................................................... 207.2
 Stadtrandentwicklung Nordwest / Burgfelderstrasse (östlich) .. 207.1
@@ -2480,14 +2493,14 @@ Steinenbachgässlein / Steinenmühlesteg (östlich) / Kohlenberggasse ..........
 84
 Steinenbachgässlein / Steinenvorstadt ..........................................
 47
-Steinenmühlesteg (östlich) / Kohlenberggasse / Steinenbach84
-gässlein .........................................................................................
-Steinenring / Bundesplatz (Südseite) / Neubadstrasse / Bundes118
-strasse / Paulusgasse (Westseite) / Arnold Böcklin-Strasse ....
+Steinenmühlesteg (östlich) / Kohlenberggasse / Steinenbachgässlein .........................................................................................
+84
+Steinenring / Bundesplatz (Südseite) / Neubadstrasse / Bundesstrasse / Paulusgasse (Westseite) / Arnold Böcklin-Strasse ....
+118
 Steinentorberg / Nauenstrasse / Heumattstrasse / Gartenstrasse
 / Centralbahnstrasse / Bahnhof SBB (Areal) / Viaduktstrasse
-/ Innere Margarethenstrasse / Elisabethenanlage / Küchen130
-gasse / Binningerstrasse ..............................................................
+/ Innere Margarethenstrasse / Elisabethenanlage / Küchengasse / Binningerstrasse ..............................................................
+130
 Steinentorberg / Viaduktstrasse / Innere Margarethenstrasse /
 Markthalle (Areal) ......................................................................
 173
@@ -2497,10 +2510,10 @@ Steinentorstrasse / Wallstrasse / Bollwerk-Promenade ..............
 44
 Steinenvorstadt / Steinenbachgässlein ..........................................
 47
-Sternengasse / Aeschenvorstadt / Henric Petri-Strasse / Elisa177
-bethenstrasse ...............................................................................
-Stückfärberei (Industrieareal) / Hochbergerstrasse / Ba175
-denstrasse / Neuhausstrasse .......................................................
+Sternengasse / Aeschenvorstadt / Henric Petri-Strasse / Elisabethenstrasse ...............................................................................
+177
+Stückfärberei (Industrieareal) / Hochbergerstrasse / Badenstrasse / Neuhausstrasse .......................................................
+175
 Tellstrasse / Coop Schweiz (Areal) / Güterstrasse / Thiersteinerallee / Hochstrasse / Uhlandstrasse ......................................
 144
 Theaterstrasse / Stadttheater Basel ..............................................
@@ -2512,15 +2525,19 @@ Theodor Herzl-Strasse / Burgfelderstrasse / Waldighoferstrasse
 Theodor Herzl-Strasse / Michelbacherstrasse / Oltingerstrasse /
 Belforterstrasse (Siedlung) / Hegenheimerstrasse ................... 207.3
 Thiersteinerallee / Hochstrasse / Uhlandstrasse / Tellstrasse /
-144
 Coop Schweiz (Areal) / Güterstrasse .......................................
-Uhlandstrasse / Tellstrasse / Coop Schweiz (Areal) / Güter144
-strasse / Thiersteinerallee / Hochstrasse ...................................
+144
+Uhlandstrasse / Tellstrasse / Coop Schweiz (Areal) / Güterstrasse / Thiersteinerallee / Hochstrasse ...................................
+144
 Universitätsspital 10) / Petersgaben / Spitalstrasse / Schanzenstrasse / Hebelstrasse ............................................................
 107
 Untere Rebgasse / Rappoltshof / Claraplatz / Claragraben /
 Klingentalstrasse .........................................................................
 26
+Unterer Batterieweg (Areal Lerchenstrasse) / Lerchenstrasse .
+176
+Unterer Rheinweg / Kasernenareal / Kasernenstrasse / Klybeckstrasse / Klingentalgraben ..................................................
+125
 10)
 
 Umbenennung «Kantonsspital» in «Universitätsspital» durch RRB vom 1. 6.
@@ -2536,18 +2553,14 @@ Basel
 
 Nr.
 
-Unterer Batterieweg (Areal Lerchenstrasse) / Lerchenstrasse .
-176
-Unterer Rheinweg / Kasernenareal / Kasernenstrasse / Kly125
-beckstrasse / Klingentalgraben ..................................................
 Viaduktstrasse / Centralbahnstrasse / Margarethenstrasse /
-128
 SNCF Eilgut / Bahnhof SBB Masterplan, Konzept 86 ............
-Viaduktstrasse / Innere Margarethenstrasse / Elisabethenanlage / Küchengasse / Binningerstrasse / Steinentorberg / Nauenstrasse / Heumattstrasse / Gartenstrasse / Central130
-bahnstrasse / Bahnhof SBB (Areal) ..........................................
+128
+Viaduktstrasse / Innere Margarethenstrasse / Elisabethenanlage / Küchengasse / Binningerstrasse / Steinentorberg / Nauenstrasse / Heumattstrasse / Gartenstrasse / Centralbahnstrasse / Bahnhof SBB (Areal) ..........................................
+130
 Viaduktstrasse / Innere Margarethenstrasse / Markthalle
-173
 (Areal) / Steinentorberg .............................................................
+173
 Voltastrasse / Bahnhof St. Johann ................................................
 165
 Vorderer Jakobsberg ......................................................................
@@ -2556,16 +2569,18 @@ Waldighoferstrasse / Theodor Herzl-Strasse / Burgfelderstrasse
 ........................................................................................................
 140
 Walkeweg / Stadtrandentwicklung Am Walkeweg / Münchensteinerstrasse ................................................................................ 207.2
+Walkeweg / Irène Zurkinden-Platz / Dreispitz (Depot) / Mün211
+chensteinerstrasse ........................................................................
 Wallstrasse / Bollwerk-Promenade / Steinentorstrasse ..............
 44
 Wanderstrasse / Rigistrasse / Gottfried Keller-Strasse / Im langen Loh (Siedlung) / Morgartenring .......................................... 207.4
 Warteck (ehemalige Brauerei) / Grenzacherstrasse / Burgweg /
-142
 Alemannengasse / Fischerweg ...................................................
+142
 Wasserstrasse / Elsässerstrasse / Mülhauserstrasse / Mülhauserweglein ..........................................................................................
 81
-Weidengasse / St. Alban-Tal / St. Alban-Rheinweg / Mühlegraben ................................................................................................
-49
+Weidengasse / St. Alban-Tal / St. Alban-Rheinweg / Mühlegra49
+ben ................................................................................................
 Weidengasse / St. Alban-Teich / Zürcherstrasse (Sägeberg) .....
 68
 Wettsteinallee / Hoffmann-La Roche (Areal) .............................
@@ -2575,8 +2590,8 @@ Wettsteinallee / Rheinfelderstrasse / Chrischonaweglein ...........
 Wettsteinallee / Rührbergerstrasse ...............................................
 150
 Wildensteinerstrasse / Baldeggerstrasse / Bechburgerstrasse
-(Areal Wildensteinerstrasse) .....................................................
 185
+(Areal Wildensteinerstrasse) .....................................................
 Wittlingerstrasse / Rankstrasse / Allmendstrasse / Bahndamm
 (DB) / Hirzbrunnenstrasse / Hersbergerweg / Zeglingerweg /
 Ormalingerstrasse / Hirzbrunnen-Promenade .........................
@@ -2586,32 +2601,26 @@ Wolfareal ......................................................................
 Zeglingerweg / Ormalingerstrasse / Hirzbrunnen-Promenade /
 Wittlingerstrasse / Rankstrasse / Allmendstrasse / Bahndamm (DB) / Hirzbrunnenstrasse / Hersbergerweg ................
 97a
-Zeughausstrasse / Areal City Gate / St. Jakobs-Strasse / Singerstrasse ...........................................................................................
-197
+Zeughausstrasse / Areal City Gate / St. Jakobs-Strasse / Singer197
+strasse ...........................................................................................
 Zürcherstrasse / Farnsburgerstrasse / St. Alban-Rheinweg /
 Nationalstrasse N2 (Breitebrücken) / Schwarzwaldbrücke /
 Breite-Zentrum (Areal) ..............................................................
 132
-Zürcherstrasse / Lehenmattstrasse / St. Alban-Teich / Sevogelstrasse / Hardstrasse / St. Alban-Ring / Gellert ...................
-18
+Zürcherstrasse / Lehenmattstrasse / St. Alban-Teich / Sevo18
+gelstrasse / Hardstrasse / St. Alban-Ring / Gellert ...................
 Zürcherstrasse (Sägeberg) / Weidengasse / St. Alban-Teich .....
 68
+Zwingerstrasse 25 ...........................................................................
+178
 
 XXXVII
 
 730.150
 
-Hochbauten
-
-Basel
-
-Nr.
-
-Zwingerstrasse 25 ...........................................................................
-
-178
-
 XXXVIII
+
+Hochbauten
 
 Spezielle Bauvorschriften / Bebauungspläne: Alphabet. Reg. Bettingen 730.150
 
@@ -6637,19 +6646,39 @@ für Kantons- und Stadtplanung vom 6. Dezember 1985 der Zone für
 öffentliche Bauten und Anlagen zugewiesene Kasernenareal werden
 folgende spezielle Bauvorschriften erlassen:
 a)
-der Bereich zwischen den Gebäuden ist als öffentliche Grünanlage zu gestalten. Er darf oberirdisch nicht überbaut werden 1);
+Der Bereich zwischen den Gebäuden darf in der Regel oberirdisch nicht überbaut werden. Die bestehende Grünanlage
+ist zu erhalten. 1)
 b)
-das zuständige Departement kann ausnahmsweise Abweichungen von diesen Vorschriften bewilligen und namentlich
-die Erstellung kleinerer Bauten zulassen, die zur Ausstattung
-der öffentlichen Grünanlage dienen.
-
+Der Bereich zwischen den Gebäuden ist analog zu Allmend
+für die Öffentlichkeit zugänglich zu halten. 2)
+c)
+Die zur Erschliessung der Gebäude im Randbereich notwendigen Bauten und Anlagen sowie die zur Ausstattung von
+Allmend üblichen Bauten und Anlagen sind zulässig.
+Ebenfalls gestattet sind Bauten und Anlagen für Veranstaltungen und andere temporäre Nutzungen. 3)
+d)
+Auf der bestehenden Rasenfläche gelten die Bestimmungen
+für die Grünanlagenzone sinngemäss. 4)
+e)
+Das zuständige Departement kann Abweichungen vom Bebauungsplan zulassen, sofern dadurch die Gesamtkonzeption
+nicht beeinträchtigt wird. 5)
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
 1)
 
-Die Erstellung eines unterirdischen Parkhauses im Bereich des
-Kasernenareals (GRB vom 22. 10. 1986) ist in der Volksabstimmung vom
-3./5. 4. 1987 abgelehnt worden.
+lit. a in der Fassung des GRB vom 14. 5. 2014 (wirksam seit 29. 6. 2014;
+Geschäftsnr. 13.1061).
+lit. b in der Fassung des GRB vom 14. 5. 2014 (wirksam seit 29. 6. 2014;
+Geschäftsnr. 13.1061).
+3)
+lit. c beigefügt durch GRB vom 14. 5. 2014 (wirksam seit 29. 6. 2014;
+Geschäftsnr. 13.1061).
+4)
+lit. d beigefügt durch GRB vom 14. 5. 2014 (wirksam seit 29. 6. 2014;
+Geschäftsnr. 13.1061).
+5)
+lit. e beigefügt durch GRB vom 14. 5. 2014 (wirksam seit 29. 6. 2014;
+Geschäftsnr. 13.1061).
+2)
 
 91
 
@@ -7836,40 +7865,6 @@ Wirksam seit 29. 1. 1995.
 
 Spezielle Bauvorschriften / Bebauungspläne
 
-145
-Basel
-Psychiatrische Universitätsklinik (Areal) / Milchsuppe (Areal) /
-Flughafenstrasse / Friedrich Miescher-Strasse / Im Burgfelderhof
-Vom 15. März 1995
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates und gestützt auf § 8 des Hochbautengesetzes vom 11. Mai
-1939, beschliesst:
-Der Regierungsrat wird ermächtigt, innerhalb der im Plan zu den
-speziellen Bauvorschriften Nr. 11’907 des Hochbau- und Planungsamtes vom 10. Februar 1994, mit A, B und C bezeichneten Gebieten,
-unter den nachfolgenden Voraussetzungen spezielle Bauvorschriften
-zu erlassen:
-1.
-Es gilt die Ausnutzungsziffer von max. 1,5. Sofern die Anforderungen an eine besonders gute städtebauliche und
-architektonische Lösung der gesamten Überbauung erfüllt
-sind, kann ein Bonus von maximal 20% gewährt werden.
-2.
-50% der Fläche, welche hinter der Baulinie liegt, dürfen
-überbaut werden.
-3.
-Das mit C bezeichnete Gebiet darf nicht zu Wohnzwecken
-genutzt werden.
-
-Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum. 1)
-
-1)
-
-Wirksam seit 30. 4. 1995.
-
-127
-
-730.150
-
-Hochbauten
-
 147
 Basel
 Küchengasse
@@ -7891,11 +7886,11 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum. 1)
 
 Wirksam seit 29. 10. 1995.
 
-128
-
-Spezielle Bauvorschriften / Bebauungspläne
+127
 
 730.150
+
+Hochbauten
 
 148
 Basel
@@ -7934,11 +7929,11 @@ Ziff. 2.1.2. in der Fassung des GRB vom 13. 11. 1996 (wirksam seit 29. 11.
 1996).
 2)
 
-129
+128
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 2.1.3.
 Es dürfen namentlich Ateliers, Gewerberäume und Freizeiteinrichtungen von höchstens 2’230 m2 BGF erstellt werden.
@@ -7966,11 +7961,11 @@ Parkieren oder zu Lagerzwecken, ausgenommen bei Veranstaltungen, verwendet werde
 Ziff. 2.3. in der Fassung des GRB vom 13. 11. 1996 (wirksam seit 29. 11.
 1996).
 
-130
+129
 
 730.150
 
-Spezielle Bauvorschriften / Bebauungspläne
+Hochbauten
 
 2.6. 6)
 Für alle Veranstaltungen gelten die folgenden Auflagen:
@@ -8008,11 +8003,11 @@ Ratschlag Nr. 9385, Kommissionsbericht Nr. 9401).
 8)
 Wirksam seit 5. 11. 1995
 
-131
+130
 
 730.150
 
-Hochbauten
+Spezielle Bauvorschriften / Bebauungspläne
 
 150
 Basel
@@ -8049,11 +8044,11 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum. 1)
 
 Wirksam seit 3. 6. 1996.
 
-132
-
-Spezielle Bauvorschriften / Bebauungspläne
+131
 
 730.150
+
+Hochbauten
 
 151
 Basel
@@ -8084,11 +8079,11 @@ Begrünung erlaubt. Im Baubereich A1 beträgt die maximal zulässige
 Bruttogeschossfläche 1’630 m2, im Baubereich A2 1’640 m2 und im
 Baubereich A3 1’590 m2.
 
-133
+132
 
 730.150
 
-Hochbauten
+Spezielle Bauvorschriften / Bebauungspläne
 
 2.4.
 Innerhalb des Baubereiches B darf ein Gebäude mit höchstens 7
@@ -8121,11 +8116,11 @@ Ziff. 2.7. in der Fassung von Abschn. II. 17. des GRB vom 10. 12. 2008
 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
 Wirksam seit 21. 7. 1996.
 
-134
-
-Spezielle Bauvorschriften / Bebauungspläne
+133
 
 730.150
+
+Hochbauten
 
 152
 Riehen
@@ -8171,11 +8166,11 @@ Das zuständige Departement ist ermächtigt, Abweichungen
 von diesen Bauvorschriften zuzulassen, sofern dadurch die
 Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.
 
-135
+134
 
 730.150
 
-Hochbauten
+Spezielle Bauvorschriften / Bebauungspläne
 
 2.
 Der Regierungsrat ist ermächtigt, für das im Überbauungsplan
@@ -8190,11 +8185,11 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum. 1)
 
 Wirksam seit 27. 4. 1997.
 
-136
+135
 
 730.150
 
-Spezielle Bauvorschriften / Bebauungspläne
+Hochbauten
 
 153
 Riehen
@@ -8234,11 +8229,11 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum. 1)
 
 Wirksam seit 27. 4. 1997.
 
-137
+136
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 156
 Basel
@@ -8263,11 +8258,11 @@ und wird nach Eintritt der Rechtskraft wirksam. 1)
 
 Wirksam seit 24. 1. 1999.
 
-138
-
-Spezielle Bauvorschriften / Bebauungspläne
+137
 
 730.150
+
+Hochbauten
 
 157
 Basel
@@ -8301,11 +8296,11 @@ Ziff. 1 in der Fassung des GRB vom 7. 12. 2011 (wirksam seit 22. 1. 2012).
 Ziff. 2 in der Fassung des GRB vom 7. 12. 2011 (wirksam seit 22. 1. 2012).
 Ziff. 2.4 in der Fassung des GRB vom 7. 12. 2011 (wirksam seit 22. 1. 2012).
 
-139
+138
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 2.5. 4)
 Im Baubereich E darf ein Gebäude mit 14 oberirdischen Vollgeschossen und einer Wahnhöhe von maximal 45,90 m für Wohnen
@@ -8330,11 +8325,11 @@ Ziff. 2.5 in der Fassung des GRB vom 7. 12. 2011 (wirksam seit 22. 1. 2012).
 Ziff. 2.6 in der Fassung des GRB vom 7. 12. 2011 (wirksam seit 22. 1. 2012).
 Wirksam seit 3. 2. 2000.
 
-140
-
-Spezielle Bauvorschriften / Bebauungspläne
+139
 
 730.150
+
+Hochbauten
 
 158
 Riehen
@@ -8366,17 +8361,17 @@ b)
 
 c)
 
+140
+
 Von der hinter Bau- und Fussweglinien liegenden Fläche
 dürfen 50% dreigeschossig, die restliche Fläche darf erdgeschossig überbaut werden.
 Unter Wahrung des Lichtraumprofiles von 45° und der
 feuerpolizeilichen Vorschriften kann der zonengemässe Gebäudeabstand zwischen Bauten auf der gleichen Parzelle teilweise unterschritten werden.
 Im erdgeschossigen Bereich, südlich der Liegenschaft Rössligasse 33, kann eine Sammelstelle (S) für die Abfallentsorgung errichtet werden.
 
-141
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 5. Bereiche A, B und C:
 a)
@@ -8416,11 +8411,11 @@ einzureichen; es sind überwiegend standortheimische Pflanzen vorzusehen.
 Das zuständige Departement ist ermächtigt, Abweichungen von
 diesen Bauvorschriften zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.
 
-142
-
-Spezielle Bauvorschriften / Bebauungspläne
+141
 
 730.150
+
+Hochbauten
 
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum
 und wird nach Eintritt der Rechtskraft wirksam. 1)
@@ -8429,11 +8424,11 @@ und wird nach Eintritt der Rechtskraft wirksam. 1)
 
 Wirksam seit 25. 6. 2000.
 
-143
+142
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 159
 Riehen
@@ -8467,11 +8462,11 @@ und wird nach Eintritt der Rechtskraft wirksam. 1)
 
 Wirksam seit 21. 1. 2001.
 
-144
+143
 
 730.150
 
-Spezielle Bauvorschriften / Bebauungspläne
+Hochbauten
 
 160
 Basel
@@ -8508,11 +8503,11 @@ bestimmt.
 SG 730.100.
 GRB Nr. 146.
 
-145
+144
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 3.2.1 Auf den Baufeldern B bis G sind gegenüber der üblichen zonenmässigen Bebauung grössere Gebäudehöhen und Geschosszahlen sowie die ganze oder teilweise Überbauung der
 Freiflächen zulässig, sofern die Grenzabstände und der
@@ -8551,11 +8546,11 @@ ab Strassenebene eine Durchfahrtshöhe von min. 4,5 Metern
 freizuhalten.
 3.6 Die Freiflächen zwischen den Baufeldern sind analog zu Allmend für die Öffentlichkeit dauernd zugänglich zu halten.
 
-146
-
-Spezielle Bauvorschriften / Bebauungspläne
+145
 
 730.150
+
+Hochbauten
 
 3.7
 
@@ -8595,11 +8590,11 @@ und wird nach Eintritt der Rechtskraft wirksam. 4)
 Ziff. 3.7: Titel neu: Baumschutzgesetz (BSchG).
 Wirksam seit 4. 3. 2001.
 
-147
+146
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 161
 Riehen
@@ -8638,9 +8633,11 @@ gerechnet.
 Vom Baudepartement genehmigt am 19. Juli 2002
 SG 730.100.
 
-148
+147
 
-Spezielle Bauvorschriften / Bebauungspläne
+730.150
+
+Hochbauten
 
 d)
 
@@ -8651,8 +8648,6 @@ f)
 g)
 
 h)
-
-730.150
 
 In den Baufeldern A1–A4 sowie B2 für die gesamte Fläche,
 im Baubereich B1 für maximal 300 m2, im Baubereich B3 für
@@ -8687,11 +8682,11 @@ Referendum. 3)
 
 Wirksam seit 26. 11. 2001.
 
-149
+148
 
 730.150
 
-Hochbauten
+Spezielle Bauvorschriften / Bebauungspläne
 
 162
 Basel
@@ -8720,7 +8715,6 @@ werden genehmigt und die gelb gezeichneten Baulinien aufgehoben.
 IV.
 Dieser Beschluss ist zu publizieren. Er unterliegt dem Referendum
 und wird nach Eintritt der Rechtskraft wirksam. 3)
-
 1)
 2)
 3)
@@ -8729,11 +8723,11 @@ SG 730.100.
 SG 780.100.
 Wirksam seit 20. 1. 2002.
 
-150
-
-Spezielle Bauvorschriften / Bebauungspläne
+149
 
 730.150
+
+Hochbauten
 
 163
 Riehen
@@ -8779,13 +8773,18 @@ Der Erdgeschossfussboden des Baukörpers C liegt maximal
 Vom Baudepartement genehmigt am 31. Juli 2002.
 SG 730.100.
 
-151
+150
 
-730.150
-
-Hochbauten
+Spezielle Bauvorschriften / Bebauungspläne
 
 f)
+
+g)
+h)
+
+i)
+
+730.150
 
 Mit dem Baubegehren ist ein Umgebungsgestaltungs- und
 Bepflanzungsplan, der auch die zu begrünenden Dachflächen
@@ -8799,22 +8798,17 @@ eines Nahwärmeverbundes ein Gesamtenergiekonzept einzureichen.
 Das zuständige Departement wird ermächtigt, mit Zustimmung des Gemeinderats von Riehen Abweichungen von den
 Bauvorschriften zuzulassen, sofern dadurch die Gesamtkonzeption und das Siedlungsbild nicht beeinträchtigt wird.
 
-g)
-h)
-
-i)
-
 Dieser Beschluss wird publiziert; er unterliegt dem Referendum. 3)
 
 3)
 
 Wirksam seit 27. 5 .2002.
 
-152
+151
 
 730.150
 
-Spezielle Bauvorschriften / Bebauungspläne
+Hochbauten
 
 164
 Basel
@@ -8857,11 +8851,11 @@ Das zuständige Departement kann ausnahmsweise Abweichungen vom Bebauungsplan mi
 SG 730.100.
 SG 780.100.
 
-153
+152
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 II.
 Dem Geviert Falkensteiner-, Dornacher-, Gilgenberger- und Arlesheimerstrasse gemäss Plan Nr. 12’656 des Hochbau- und Planungsamtes vom 25. September 2001 werden im Planungsperimeter die
@@ -8874,11 +8868,11 @@ und wird nach Eintritt der Rechtskraft wirksam. 3)
 
 Wirksam seit 28. 7. 2002.
 
-154
-
-Spezielle Bauvorschriften / Bebauungspläne
+153
 
 730.150
+
+Hochbauten
 
 165
 Basel
@@ -8929,9 +8923,9 @@ B4:
 
 SG 730.100.
 
-155
+154
 
-730.150
+Spezielle Bauvorschriften / Bebauungspläne
 
 b)
 
@@ -8947,7 +8941,7 @@ g)
 
 h)
 
-Hochbauten
+730.150
 
 B5 bis B7:
 12’800 m2,
@@ -8980,8 +8974,6 @@ a)
 b)
 c)
 
-156
-
 Die maximal zulässige Bruttogeschossfläche für den Bereich
 C beträgt 28’100 m2; für die Teilbereiche beträgt sie:
 C1: 6’200 m2,
@@ -8994,8 +8986,9 @@ Die maximale Gebäudehöhe beträgt 20 m. Die Wandhöhen
 auf der Baulinie und auf der Hofseite sowie die Gebäudehöhe betragen für den Teilbereich C2 nördlich des Luzernerringviadukts maximal 25 m. Die Wand- und Gebäudehöhen
 auf der Baulinie und auf der Hofseite betragen für den Teilbereich C2 südlich des Luzernerringviadukts maximal 40 m.
 
-Spezielle Bauvorschriften / Bebauungspläne
+155
 
+730.150
 d)
 
 e)
@@ -9012,7 +9005,9 @@ k)
 
 l)
 
-730.150
+156
+
+Hochbauten
 
 Die maximale Gebäudetiefe beträgt 21 m hinter der Baulinie. Mehr als 15 m hinter der Baulinie liegende Gebäudeteile
 müssen zu den seitlichen Grundstücksgrenzen einen Abstand
@@ -9048,11 +9043,10 @@ die Baulinie, wird zugestimmt. Die maximale BGF von
 13'600 m2 darf dabei nicht überschritten werden. Der Regierungsrat wird ermächtigt, die im Bebauungsplan mit «a» bezeichnete Allmendparzellenfläche mit einem selbständigen
 und dauernden Baurecht zu belasten.
 Es ist im Bereich C kein Wohnanteil vorgeschrieben.
-157
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 2.4 Bereich D
 a)
@@ -9096,11 +9090,11 @@ und wird nach Eintritt der Rechtskraft wirksam. 2)
 
 Wirksam seit 2. 3. 2003.
 
-158
-
-Spezielle Bauvorschriften / Bebauungspläne
+157
 
 730.150
+
+Hochbauten
 
 166
 Riehen
@@ -9144,13 +9138,26 @@ Grenzen einzuhalten.
 Vom Baudepartement genehmigt am 27. 6. 2003.
 SG 730.100.
 
-159
+158
 
-730.150
-
-Hochbauten
+Spezielle Bauvorschriften / Bebauungspläne
 
 f)
+
+g)
+
+h)
+
+i)
+
+j)
+k)
+
+l)
+
+m)
+
+730.150
 
 Kleinbauten, wie Pergolen, gedeckte Sitzplätze, Werkzeugschöpfe sowie Schwimmbäder sind zulässig und zählen nicht
 zur überbauten Fläche. Diese Bauten dürfen die Qualität der
@@ -9176,30 +9183,17 @@ Der Gemeinderat Riehen wird ermächtigt, Abweichungen
 von den Bauvorschriften zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung und die Aussicht auf den
 Tüllingerhügel nicht beeinträchtigt werden.
 
-g)
-
-h)
-
-i)
-
-j)
-k)
-
-l)
-
-m)
-
 Dieser Beschluss wird publiziert. 3)
 
 3)
 
 Wirksam seit 8. 5. 2003.
 
-160
+159
 
 730.150
 
-Spezielle Bauvorschriften / Bebauungspläne
+Hochbauten
 
 167
 Basel
@@ -9233,11 +9227,11 @@ Nr. 5’590 für die Bau- und Strassenlinienänderung Brunngässlein/Dufourstras
 
 SG 730.100.
 
-161
+160
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 Dieser Beschluss ist mit Rechtsmittelbelehrung zu publizieren; er
 wird sofort wirksam. 2)
@@ -9246,11 +9240,11 @@ wird sofort wirksam. 2)
 
 Wirksam seit 9. 9. 2004.
 
-162
-
-Spezielle Bauvorschriften / Bebauungspläne
+161
 
 730.150
+
+Hochbauten
 
 168
 Basel
@@ -9283,11 +9277,11 @@ und zu begrünen.
 
 SG 730.100.
 
-163
+162
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 2.3
 Abweichungen sind nur zulässig, solange die im Bebauungsplan dargestellten Formen in ihren Grundzügen gewahrt bleiben und dadurch keine weitergehende Beeinträchtigung auf den Nachbarparzellen entsteht.
@@ -9319,11 +9313,11 @@ und deren Unterhalt. Die Baukosten werden den durch die Strasse
 erschlossenen privaten Grundstücken belastet, können jedoch von
 der Mehrwertabgabe abgezogen werden.
 
-164
-
-Spezielle Bauvorschriften / Bebauungspläne
+163
 
 730.150
+
+Hochbauten
 
 2.8
 Die Werkleitungserschliessung muss von der Grosspeterstrasse her
@@ -9351,11 +9345,11 @@ Referendum und wird nach Eintritt der Rechtskraft wirksam. 2)
 
 Wirksam seit 5. 12. 2004.
 
-165
+164
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 169
 Basel
@@ -9391,11 +9385,11 @@ und die folgenden Bruttogeschossflächen (BGF) bzw. Nettoladenflächen (NLF).
 SG 730.100.
 SR 814.011.
 
-166
-
-Spezielle Bauvorschriften / Bebauungspläne
+165
 
 730.150
+
+Hochbauten
 
 2.2
 Im Baubereich A und B darf ein Gebäude mit höchstens 25’000 m2
@@ -9422,11 +9416,11 @@ Das zuständige Departement kann ausnahmsweise Abweichungen
 vom Bebauungsplan und von seinen Bauvorschriften zulassen, sofern
 die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.
 
-167
+166
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 III.
 
@@ -9437,11 +9431,11 @@ Referendum und wird nach Eintritt der Rechtskraft wirksam. 3)
 
 Wirksam seit 23. 1. 2005.
 
-168
-
-Spezielle Bauvorschriften / Bebauungspläne
+167
 
 730.150
+
+Hochbauten
 
 170
 Basel
@@ -9484,11 +9478,11 @@ verzichtet werden.
 
 SG 730.100.
 
-169
+168
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 3.
 Das zuständige Departement kann ausnahmsweise Abweichungen
@@ -9506,11 +9500,11 @@ und wird nach Eintritt der Rechtskraft wirksam. 2)
 
 Wirksam seit 6. 3. 2005.
 
-170
-
-Spezielle Bauvorschriften / Bebauungspläne
+169
 
 730.150
+
+Hochbauten
 
 171
 Basel
@@ -9546,11 +9540,11 @@ zuzustellen.
 SG 730.100.
 Wirksam seit 14. 4. 2005.
 
-171
+170
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 172
 Basel
@@ -9585,11 +9579,11 @@ Gestaltung der öffentlichen Räume zu berücksichtigende Baubereiche mit Verkau
 SG 730.100.
 SG 780.100.
 
-172
-
-Spezielle Bauvorschriften / Bebauungspläne
+171
 
 730.150
+
+Hochbauten
 
 Pflichtbaulinie
 Überall, wo Baufelder an Allmend anstossen, muss entlang der Baulinie eine geschlossene Randbebauung erstellt werden. Nur in den
@@ -9620,11 +9614,11 @@ Von diesen Bestimmungen zur Volumenanordnung kann nur dann
 abgewichen werden, wenn ohne Nutzungserhöhung mittels eines Varianzverfahrens vorgängig die entsprechende Zustimmung des
 Regierungsrates eingeholt wurde.
 
-173
+172
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 Nutzungsverteilung
 Grossflächige Verkaufsnutzungen mit mehr als 1’200 m2 BGF dürfen
@@ -9652,11 +9646,11 @@ Dienstleistungs- und Gewerbenutzungen sowie quartierbezogene
 Verkaufsnutzungen bis 1’200 m2 BGF dürfen nur in den Baubereichen I1 und I5 angeordnet werden. Dabei dürfen keine störenden
 Immissionen irgendwelcher Art in die angrenzenden, den Wohnnutzungen dienenden Bereiche gelangen.
 
-174
-
-Spezielle Bauvorschriften / Bebauungspläne
+173
 
 730.150
+
+Hochbauten
 
 2.2.4. Baufeld J
 Gebäudevolumen
@@ -9682,11 +9676,11 @@ in den Erdgeschossen entlang der Pflichtbaulinie angeordnet werden. Dabei dürfe
 in die angrenzenden, den Wohnnutzungen dienenden Bereiche
 gelangen. Der Baubereich B5 ist für Schulraum und Wohnen bestimmt.
 
-175
+174
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 2.4. Baufeld C
 Nutzungsart und -mass
@@ -9713,11 +9707,11 @@ ein Freiflächenanteil von 50% eingehalten werden. Dieser darf in
 einzelnen Baufeldern unterschritten werden, sofern er innerhalb
 dieser Baufelder insgesamt eingehalten wird.
 
-176
-
-Spezielle Bauvorschriften / Bebauungspläne
+175
 
 730.150
+
+Hochbauten
 
 2.6.1. Baufeld E
 Gebäudevolumen
@@ -9746,11 +9740,11 @@ Dienstleistungs- und Gewerbenutzungen sowie quartierbezogene
 Verkaufsnutzungen bis 1’200 m2 BGF dürfen nur in den Baubereichen F3 und F5 angeordnet werden. Dabei dürfen keine störenden
 Immissionen irgendwelcher Art in die angrenzenden, den Wohnnutzungen dienenden Bereiche gelangen.
 
-177
+176
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 2.6.3. Baufeld G
 Gebäudevolumen
@@ -9777,11 +9771,11 @@ der Bedürfnisse der Bewohnerinnen und Bewohner der angrenzenden Wohnnutzung zu 
 eingehalten werden können, was eine entsprechend starke Einschränkung der freien Begehbarkeit mit konzentrierter Wegführung
 bedingt.
 
-178
-
-Spezielle Bauvorschriften / Bebauungspläne
+177
 
 730.150
+
+Hochbauten
 
 Dachgeschosse
 Zusätzlich zu den Vollgeschossen dürfen keine Dachgeschosse erstellt werden.
@@ -9813,11 +9807,11 @@ Mit der Abnahme der Bauten in den Baubereichen F1, F2, F4 oder
 I2, I3, I4 durch das Bauinspektorat, müssen die zur Einhaltung der
 Planungswerte der Empfindlichkeitsstufe III erforderlichen Lärmschutzwände an den Nordtangentenbrücken ihre Wirkung vollumfänglich entfalten.
 
-179
+178
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 Bei der etappenweisen Entwicklung der Baufelder in lärmbelasteten
 Gebieten ist dem Lärmschutz insofern zu genügen, als jeweils diejenigen Elemente des Lärmschutzriegels des nächsten Baufeldes zum
@@ -9841,11 +9835,11 @@ Das zuständige Departement wird ermächtigt, Abweichungen vom
 Bebauungsplan und den zugehörigen Vorschriften zuzulassen, sofern
 dadurch das Gesamtkonzept der Bebauung nicht beeinträchtigt wird.
 
-180
-
-Spezielle Bauvorschriften / Bebauungspläne
+179
 
 730.150
+
+Hochbauten
 
 III.
 
@@ -9862,11 +9856,11 @@ und wird nach Eintritt der Rechtskraft wirksam. 4)
 Angenommen in der Volksabstimmung vom 27. 2. 2005.
 Wirksam seit 28. 2. 2005.
 
-181
+180
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 173
 Basel
@@ -9897,11 +9891,11 @@ Jahres auf der Basis der ursprünglichen Pläne wiederherzustellen.
 
 SG 730.100.
 
-182
-
-Spezielle Bauvorschriften / Bebauungspläne
+181
 
 730.150
+
+Hochbauten
 
 2.3
 Die übrigen Bauten im Planungsperimeter sind in ihrer historischen
@@ -9931,11 +9925,11 @@ Ziff. 2.4 zweiter Satz in der Fassung von Abschn. II. 18. des GRB vom 10.
 12. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
 Wirksam seit 26. 6. 2005.
 
-183
+182
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 174
 Basel
@@ -9976,17 +9970,13 @@ Grundstücksgrenze heran gebaut werden.
 SG 730.100.
 SG 780.100.
 
-184
-
-Spezielle Bauvorschriften / Bebauungspläne
-
-c)
-
-d)
-
-e)
+183
 
 730.150
+
+Hochbauten
+
+c)
 
 Im Bereich der Nationalstrasse N2 Nordtangente (C) dürfen
 Bauten und Anlagen bis zur Höhenkote von 258,5 m ü.M. erstellt werden. Die Art. 22 bis 24 des Nationalstrassengesetzes
@@ -10000,6 +9990,10 @@ Zwischen den im Bebauungsplan bezeichneten Punkten A
 und B muss ein mindestens zwei Meter breiter Fussweg vorhanden sein. Bei Punkt A muss der Weg an den bestehenden
 Fussweg zur Hagenaustrasse anknüpfen, bei Punkt B an das
 vorhandene Trottoir entlang der Flughafenstrasse.
+
+d)
+
+e)
 
 3.
 Das zuständige Departement kann ausnahmsweise Abweichungen
@@ -10015,11 +10009,11 @@ und wird nach Eintritt der Rechtskraft wirksam. 3)
 
 Wirksam seit 25. 12. 2005.
 
-185
+184
 
 730.150
 
-Hochbauten
+Spezielle Bauvorschriften / Bebauungspläne
 
 175
 Basel
@@ -10054,11 +10048,11 @@ der Zone 5 zugewiesen ist.
 SG 730.100.
 SG 780.100.
 
-186
-
-Spezielle Bauvorschriften / Bebauungspläne
+185
 
 730.150
+
+Hochbauten
 
 2.3
 Insgesamt
@@ -10089,11 +10083,11 @@ der zuständigen Behörde periodisch. Im Falle eines erhöhten Fahrtenaufkommens
 die Bewilligungsbehörde Sanktionen, beispielsweise in Form von
 Betriebsanordnungen und Bussen. Die Sanktionen werden im Rahmen der Baubewilligung konkretisiert.
 
-187
+186
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 2.7 3)
 Der Anlieferungs- und Kundenverkehr ist über die Badenstrasse abzuwickeln. Die Ein- und Ausfahrt zur Kunden-Einstellhalle muss im
@@ -10129,11 +10123,11 @@ Ziff. 2.7 dritter Satz in der Fassung von Abschn. II. 19. des GRB vom 10.
 Angenommen in der Volksabstimmung vom 24. 9. 2006, wirksam seit 25. 9.
 2006.
 
-188
-
-Spezielle Bauvorschriften / Bebauungspläne
+187
 
 730.150
+
+Hochbauten
 
 176
 Basel
@@ -10173,13 +10167,13 @@ durch den Betrieb der Einstellhalle nicht behindert werden.
 
 SG 730.100.
 
-189
+188
 
-730.150
-
-Hochbauten
+Spezielle Bauvorschriften / Bebauungspläne
 
 e)
+
+730.150
 
 Die Gestaltung des Aussenraums hat erhöhten Ansprüchen
 zu genügen. Die Bodenbeschaffenheit und die Pflanzenwahl
@@ -10200,11 +10194,11 @@ Dieser Beschluss ist mit Rechtsmittelbelehrung zu publizieren. 2)
 
 Wirksam seit 4. 6. 2006.
 
-190
-
-Spezielle Bauvorschriften / Bebauungspläne
+189
 
 730.150
+
+Hochbauten
 
 177
 Basel
@@ -10236,11 +10230,11 @@ sind nicht gestattet.
 
 SG 730.100.
 
-191
+190
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 3.
 Das zuständige Departement kann ausnahmsweise Abweichungen
@@ -10260,11 +10254,11 @@ wirksam. 2)
 
 Wirksam seit 10. 12. 2006.
 
-192
-
-Spezielle Bauvorschriften / Bebauungspläne
+191
 
 730.150
+
+Hochbauten
 
 178
 Basel
@@ -10295,11 +10289,11 @@ Aussenraum (Balkone). Der Baubereich D hat eine maximale Gebäudehöhe von 286,8
 
 SG 730.100.
 
-193
+192
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 2.4
 Die Dachaufbauten entlang der Zwingerstrasse dürfen, sofern sie
@@ -10321,11 +10315,11 @@ wirksam. 2)
 
 Wirksam seit 4. 3. 2007.
 
-194
-
-Spezielle Bauvorschriften / Bebauungspläne
+193
 
 730.150
+
+Hochbauten
 
 179
 Riehen
@@ -10358,11 +10352,11 @@ Die Bebauung ist an das Fernwärmenetz der Gemeinde anzuschliessen.
 Vom Baudepartement genehmigt am 30. 5. 2007.
 SG 730.100.
 
-195
+194
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 2.5
 Bei sämtlichen Wohnungen ist sicherzustellen, dass sie ohne zusätzlichen baulichen Aufwand an das Kommunikationsnetz der Gemeinde
@@ -10377,11 +10371,11 @@ Dieser Beschluss wird mit Rechtsmittelbelehrung publiziert; er unterliegt der Ge
 
 Wirksam seit 30. 5. 2007.
 
-196
-
-Spezielle Bauvorschriften / Bebauungspläne
+195
 
 730.150
+
+Hochbauten
 
 180
 Basel
@@ -10421,17 +10415,17 @@ anderweitige Eingriffe erfolgen, welche die Blutbuche schädigen könnten. Zur G
 
 SG 730.100.
 
-197
+196
 
-730.150
-
-Hochbauten
+Spezielle Bauvorschriften / Bebauungspläne
 
 e)
 
 f)
 
 g)
+
+730.150
 
 Der bestehende Buchenhain ist zu schützen. Allfällige bauliche Eingriffe und Veränderungen im Bereich des Buchenhains sind nur nach Absprache mit den zuständigen Stellen
 und unter Einbezug einer entsprechenden Fachperson zulässig.
@@ -10454,11 +10448,11 @@ wirksam. 2)
 
 Wirksam seit 12. 8. 2007.
 
-198
-
-Spezielle Bauvorschriften / Bebauungspläne
+197
 
 730.150
+
+Hochbauten
 
 181
 Riehen
@@ -10503,13 +10497,18 @@ der Untergeschosse sind zulässig, soweit sie die Gesamtwirkung nicht beeinträc
 Vom Baudepartement genehmigt am 26. 5. 2008.
 SG 730.100.
 
-199
+198
 
-730.150
-
-Hochbauten
+Spezielle Bauvorschriften / Bebauungspläne
 
 f)
+
+g)
+
+h)
+i)
+
+730.150
 
 Die Wohnbauten sind mit Flachdächern zu versehen. Die
 Dachbegrünung ist mit einer Stärke von 0,20 m bis 0,25 m zu
@@ -10518,11 +10517,6 @@ Eingeschossige Nebenbauten ohne Wohnräume bis maximal
 3,00 m Höhe ab neuem Terrain können ausserhalb der Baufelder errichtet werden.
 Bauten mit einem Abstand von weniger als 10,00 m zur Baulinie müssen nicht parallel zur Baulinie angeordnet werden.
 Bei der Materialwahl und Farbgebung ist die Gesamtkonzeption zu berücksichtigen.
-
-g)
-
-h)
-i)
 
 2.2 Umgebungsgestaltung
 a)
@@ -10542,8 +10536,6 @@ b)
 
 c)
 
-200
-
 Die Zufahrten zu den Wohnbauten dienen dem Velo- und
 Fussgängerverkehr, sowie Notfall- und Zügelfahrzeugen. Sie
 sind mindestens 2,5 m breit. Die Neigung ist möglichst gering
@@ -10556,9 +10548,11 @@ Vom Steingrubenweg ist eine Autoeinstellhalle zu erschliessen, welche maximal 57
 des Areals am Steingrubenweg und am Bosenhaldenweg insgesamt 13 Besucherparkplätze zu erstellen. Bei jeder Parkierungsanlage ist ein Teil der Parkplätze für Behinderte vorzusehen. Bei den Besucherparkplätzen sowie bei den Ein- und
 Ausfahrten der Einstellhallen sind durch geeignete Massnahmen Störungen angrenzender Wohnungen möglichst gering zu halten.
 
-Spezielle Bauvorschriften / Bebauungspläne
+199
 
 730.150
+
+Hochbauten
 
 2.4 Energie, Ver- und Entsorgung
 a)
@@ -10591,11 +10585,11 @@ Referendum 3) und wird nach Eintritt der Rechtskraft wirksam. 4)
 Angenommen in der Volksabstimmung vom 23. 9. 2007.
 Wirksam seit 24. 9. 2007.
 
-201
+200
 
 730.150
 
-Hochbauten
+Spezielle Bauvorschriften / Bebauungspläne
 
 182
 Basel
@@ -10640,23 +10634,13 @@ Dieses G ist aufgehoben. Massgebend ist jetzt das Gesetz über die Nutzung
 des öffentlichen Raumes (NöRG) vom 16. 10. 2013 (SG 724.100).
 SG 730.100.
 
-202
-
-Spezielle Bauvorschriften / Bebauungspläne
-
-c)
-
-d)
-
-e)
-
-f)
-
-g)
-
-h)
+201
 
 730.150
+
+Hochbauten
+
+c)
 
 In den Baubereichen A1 und A2 sind drei Vollgeschosse zulässig. In den Randbereichen sind darüber hinaus auch Zwischengeschosse realisierbar. Der Baubereich A2 auf Erdgeschossniveau darf maximal zu 50% überbaut werden, wobei
 der grössere Anteil der verbleibenden unbebaubaren Fläche
@@ -10685,13 +10669,27 @@ wird auf 293,90 m ü.M. festgesetzt; unbeachtliche Bauteile
 bleiben vorbehalten. Es sind maximal 1'448 Abstellplätze für
 Personenwagen zulässig. Die zum Messeplatz und zur Rosental-Anlage gerichteten Fassaden sind architektonisch aufzuwerten.
 
-203
+d)
 
-730.150
+e)
 
-Hochbauten
+f)
+
+g)
+
+h)
+
+202
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 i)
+
+j)
+
+k)
+
+730.150
 
 Im Freiflächenbereich I sind einzelne Zufahrten für die Baubereiche A und H zulässig, wobei der überwiegende Teil davon für den ökologischen Ersatz und Ausgleich ausgestaltet
 werden muss. Der Freiflächenbereich I ist als qualitativ
@@ -10709,10 +10707,6 @@ Grünflächen müssen vollständig ersetzt werden, und zwar
 soweit möglich im Freiflächenbereich I oder, soweit dies
 nicht möglich ist, soweit möglich in der Nähe des Messeneubaus.
 
-j)
-
-k)
-
 3.
 Mit der Festsetzung dieses Bebauungsplans werden die folgenden
 Auflagen verbunden:
@@ -10720,20 +10714,20 @@ a)
 In den Baubereichen A2 und C2 sind auf Strassenniveau neben den Haupteingängen zu den Messehallen und der EventHalle öffentliche Nutzungen (beispielsweise Gastwirtschaftsbetriebe) vorzusehen, die für die Öffentlichkeit ganzjährig
 zugänglich sind und deren Publikumsverkehr zu einer Belebung des überdeckten Teils des Messeplatzes («City
 Lounge») beiträgt.
+
+203
+
+730.150
 b)
+
+c)
+
+Hochbauten
+
 Der überdeckte Teil des Messeplatzes («City Lounge») soll
 ein Anziehungspunkt des öffentlichen Lebens mit Anziehungskraft auf Quartier, Kanton und die ganze MetrobaselRegion sein, wo neben einem steten Publikumsverkehr auch
 Veranstaltungen aller Art stattfinden können. Der Betreiber
 der Baukörper in den Baubereichen A bis C hat in angemessener Weise zur Entwicklung und Gestaltung des öffentlichen Lebens in der «City Lounge» und auf dem übrigen Messeplatz beizutragen. Er hat die damit verbundenen Immissionen zu dulden, soweit der Messebetrieb dadurch nicht tangiert wird.
-
-204
-
-Spezielle Bauvorschriften / Bebauungspläne
-
-c)
-
-730.150
-
 Die Event-Halle soll im gleichen Rahmen, wie es bisher beim
 grossen Festsaal der Fall war, für regional verwurzelte
 Veranstaltungen zu angemessenen Konditionen zur Verfügung stehen.
@@ -10746,6 +10740,12 @@ nicht beeinträchtigt wird.
 III. Aufhebung anderer Erlasse
 Der Grossratsbeschluss betreffend Schweizer Mustermesse Basel,
 Areal nördlich des Messeplatzes vom 20. April 1988 wird aufgehoben.
+
+204
+
+Spezielle Bauvorschriften / Bebauungspläne
+
+730.150
 
 IV.
 
@@ -10761,6 +10761,10 @@ IX. Publikation und Referendum
 Dieser Beschluss ist zu publizieren. Er ist der Gesamtheit der Stimmberechtigten zur Annahme oder Verwerfung vorzulegen. 3) Der
 Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt
 der Wirksamkeit. 4)
+Der geplante Messeneubau muss bis spätestens vier Wochen vor der
+Volksabstimmung ausgesteckt werden. In den vier der Volksabstimmung vorangehenden Wochen soll zudem auf dem Messeplatz
+oder in unmittelbarer Nähe ein öffentlich zugänglicher Informationsraum eingerichtet werden, wo detaillierte Informationen zum Gegenstand dieses Beschlusses eingesehen werden können, darunter
+insbesondere ein Modell der geplanten Überbauung und von unabhängiger Seite bestätigte Visualisierungen der geplanten Überbauung.
 
 3)
 4)
@@ -10773,17 +10777,6 @@ Wirksam seit 1. 10. 2008.
 730.150
 
 Hochbauten
-
-Der geplante Messeneubau muss bis spätestens vier Wochen vor der
-Volksabstimmung ausgesteckt werden. In den vier der Volksabstimmung vorangehenden Wochen soll zudem auf dem Messeplatz
-oder in unmittelbarer Nähe ein öffentlich zugänglicher Informationsraum eingerichtet werden, wo detaillierte Informationen zum Gegenstand dieses Beschlusses eingesehen werden können, darunter
-insbesondere ein Modell der geplanten Überbauung und von unabhängiger Seite bestätigte Visualisierungen der geplanten Überbauung.
-
-206
-
-Spezielle Bauvorschriften / Bebauungspläne
-
-730.150
 
 183
 Basel
@@ -10815,20 +10808,20 @@ am 1. Januar 2008) oder eines vergleichbaren Standards erfüllen.
 
 SG 730.100.
 
-207
+206
 
-730.150
-
-Hochbauten
+Spezielle Bauvorschriften / Bebauungspläne
 
 c)
+
+d)
+
+730.150
 
 Der durch markante Bäume und zusammenhängende Grünflächen geprägte Charakter des Aussenraums ist zu sichern
 und weiter zu entwickeln.
 Künftige bauliche Entwicklungen innerhalb des Areals bleiben im Rahmen der Zonenordnung vorbehalten, sofern eine
 gute städtebauliche Gesamtwirkung erreicht wird, keine Widersprüche zur Gesamtkonzeption des Bebauungsplans entstehen und der durch markante Bäume und zusammenhängende Grünflächen geprägte Charakter des Aussenraums erhalten bleibt.
-
-d)
 
 3.
 Das zuständige Departement kann ausnahmsweise Abweichungen
@@ -10846,11 +10839,11 @@ und wird nach Eintritt der Rechtskraft wirksam. 2)
 
 Wirksam seit 29. 6. 2008.
 
-208
-
-Spezielle Bauvorschriften / Bebauungspläne
+207
 
 730.150
+
+Hochbauten
 
 184
 Basel
@@ -10892,11 +10885,11 @@ Terrains liegen, zählen nicht zum massgeblichen Bauvolumen.
 
 SG 730.100.
 
-209
+208
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 2.3 Massgebendes Terrain
 Als massgebende Terrainhöhe gilt der Niveaupunkt 257,82 m ü.M.
@@ -10931,8 +10924,6 @@ d)
 
 e)
 
-210
-
 Auf den Baufeldern 1 bis 6 sind die Bautypen A, B und C
 ohne eine bestimmte Reihenfolge zulässig. Die dargestellten
 Bauvolumen der Bautypen zeigen die maximal zulässige
@@ -10950,9 +10941,11 @@ Die maximale Gebäudehöhe darf nur durch unbeachtliche
 Bauteile wie technische Dachaufbauten und Fluchttreppenhäuser überragt werden. Sie sind ab den Gebäudefluchten
 innerhalb der 45° Dachprofillinie anzuordnen.
 
-Spezielle Bauvorschriften / Bebauungspläne
+209
 
 730.150
+
+Hochbauten
 
 2.6 Frei- und Grünräume
 a)
@@ -10994,11 +10987,11 @@ und wird nach Eintritt der Rechtskraft wirksam. 2)
 
 Wirksam seit 29. 6. 2008.
 
-211
+210
 
 730.150
 
-Hochbauten
+Spezielle Bauvorschriften / Bebauungspläne
 
 185
 Basel
@@ -11035,9 +11028,11 @@ m gegenüber dem obersten Vollgeschoss zurückgesetzt werden. Vorbehalten bleibe
 SG 730.100.
 Dieses Gesetz ist aufgehoben. Massgebend ist jetzt das Finanzhaushaltgesetz vom 14. 3. 2012 (SG 610.100).
 
-212
+211
 
-Spezielle Bauvorschriften / Bebauungspläne
+730.150
+
+Hochbauten
 
 d)
 
@@ -11048,8 +11043,6 @@ f)
 g)
 
 h)
-
-730.150
 
 Die im Blockrandbereich hofseitig nicht überbaute Fläche
 darf bis 1,5 m unter den massgeblichen Messpunkt (Wildensteinerstrasse / Baldeggerstrasse 254,07 m ü.M.; Bechburgerstrasse 253,50 m ü.M.) für die Wandhöhe abgegraben
@@ -11082,11 +11075,11 @@ und wird nach Eintritt der Rechtskraft wirksam. 3)
 
 Wirksam seit 20. 7. 2008.
 
-213
+212
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 186
 Basel
@@ -11126,11 +11119,11 @@ nicht beeinträchtigt wird.
 
 SG 730.100.
 
-214
-
-Spezielle Bauvorschriften / Bebauungspläne
+213
 
 730.150
+
+Hochbauten
 
 II. Publikation
 Dieser Beschluss ist zu publizieren; er wird sofort wirksam. 2)
@@ -11139,11 +11132,11 @@ Dieser Beschluss ist zu publizieren; er wird sofort wirksam. 2)
 
 Wirksam seit 7. 9. 2008.
 
-215
+214
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 187
 Basel
@@ -11178,11 +11171,11 @@ ist.
 SG 730.100.
 SG 780.100.
 
-216
-
-Spezielle Bauvorschriften / Bebauungspläne
+215
 
 730.150
+
+Hochbauten
 
 2.2 Aufbauten
 Die maximale Gebäudehöhe der Baufelder darf nur durch unbeachtliche Bauteile wie technische Aufbauten und Fluchttreppenhäuser überragt werden. Diese sind ab den Gebäudefluchten innerhalb
@@ -11207,11 +11200,11 @@ und wird nach Eintritt der Rechtskraft wirksam. 3)
 
 Wirksam seit 22. 2. 2009.
 
-217
+216
 
 730.150
 
-Hochbauten
+Spezielle Bauvorschriften / Bebauungspläne
 
 188
 Bettingen
@@ -11253,13 +11246,12 @@ Umgebung gewährleistet ist.
 Vom Bau- und Verkehrsdepartement genehmigt am 1. 7. 2009 / 14. 1. 2010.
 SG 730.100.
 
-218
-
-Spezielle Bauvorschriften / Bebauungspläne
-
-e)
+217
 
 730.150
+e)
+
+Hochbauten
 
 Zur Wahrung der Aussicht dürfen Einfriedungen entlang der
 westlichen Seite der Brohegasse, der nordwestlichen Seite
@@ -11297,11 +11289,11 @@ zulässig, wenn sie nicht beheizbar und nicht unterkellert sind.
 In der Landwirtschaftszone sind aus Gründen des Landschafts-,
 Ortsbild- und Aussichtsschutzes jegliche Bauten, Anlagen und Terrainveränderungen untersagt.
 
-219
+218
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 6.
 Der Gemeinderat ist ermächtigt, Abweichungen von diesen Bauvorschriften zuzulassen, sofern das Siedlungs- und Landschaftsbild nicht
@@ -11321,11 +11313,11 @@ Basel-Stadt wirksam. 3)
 Wirksam, mit Ausnahme von Ziff. 3 lit. b, seit 2. 7. 2009; Ziff. 3 lit. b
 wirksam seit 15. 1. 2010.
 
-220
+219
 
 730.150
 
-Spezielle Bauvorschriften / Bebauungspläne
+Hochbauten
 
 189
 Bettingen
@@ -11365,12 +11357,13 @@ ausnahmsweise von der zulässigen Gebäudehöhe, Geschosszahl und Gebäudelänge
 Vom Bau- und Verkehrsdepartement genehmigt am 1. 7. 2009 / 14. 1. 2010.
 SG 730.100.
 
-221
+220
 
-730.150
+Spezielle Bauvorschriften / Bebauungspläne
+
 d)
 
-Hochbauten
+730.150
 
 Gegenüber den Allmendparzellen Nr. 9051 und 9100
 (Chrischonarain) ist ein Grenzabstand von 10 Metern einzuhalten.
@@ -11405,11 +11398,11 @@ III.
 Die speziellen Bauvorschriften Nr. 155 vom 23. April 1998 werden
 aufgehoben.
 
-222
-
-Spezielle Bauvorschriften / Bebauungspläne
+221
 
 730.150
+
+Hochbauten
 
 Dieser Beschluss ist zu publizieren. Er wird sofort nach der Genehmigung durch das Bau- und Verkehrsdepartement des Kantons
 Basel-Stadt wirksam. 3)
@@ -11419,11 +11412,11 @@ Basel-Stadt wirksam. 3)
 Wirksam, mit Ausnahme von Ziff. 4 lit. b, seit 2. 7. 2009; Ziff. 4 lit. b
 wirksam seit 15. 1. 2010.
 
-223
+222
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 190
 Basel
@@ -11459,10 +11452,9 @@ Gebäudewände von 11 m zulässig.
 SG 730.100.
 SG 780.100.
 
-224
+223
 
-Spezielle Bauvorschriften / Bebauungspläne
-
+730.150
 b)
 
 c)
@@ -11471,7 +11463,7 @@ d)
 
 e)
 
-730.150
+Hochbauten
 
 Im Teilgebiet B ist eine BGF von 16'900 m2 bei drei Vollund einem Dachgeschoss zulässig. Gebäudewände dürfen die
 Höhe von 11 m erreichen. Dachgeschosse müssen auf 10%
@@ -11508,11 +11500,11 @@ In den Teilgebieten A und B ist von «In den Schorenmatten» zur
 jeweils mindestens ein öffentlich nutzbarer, durch Servitute gesicherter Fuss- und Veloweg durchs Areal auf unbestimmte Zeit zu dulden. Das öffentliche Wegrecht darf ohne Zustimmung der Bewilligungsbehörde weder geändert noch aufgehoben werden. Dies ist im
 Grundbuch anzumerken.
 
-225
+224
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 2.5
 Innerhalb der Teilgebiete sind die Verkehrsflächen auf ein notwendiges Minimum zu beschränken und dem Langsamverkehr sowie
@@ -11541,11 +11533,11 @@ berücksichtigen. In den Teilgebieten A–C sind dazu jeweils entsprechende Flä
 die durch Servitute gesicherten Wegflächen als mögliche Standorte
 mit einzubeziehen.
 
-226
-
-Spezielle Bauvorschriften / Bebauungspläne
+225
 
 730.150
+
+Hochbauten
 
 3.
 Das zuständige Departement kann Abweichungen vom Bebauungsplan ausnahmsweise zulassen, sofern dadurch die Gesamtkonzeption
@@ -11571,11 +11563,11 @@ und wird nach Eintritt der Rechtskraft wirksam. 3)
 
 Wirksam seit 25. 4. 2010.
 
-227
+226
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 191
 Basel
@@ -11614,19 +11606,13 @@ ist auch eine Anlieferung über die Zufahrt zwischen den Bereichen A und B mögl
 SG 730.100.
 SG 780.100.
 
-228
-
-Spezielle Bauvorschriften / Bebauungspläne
-
-c)
-
-d)
-
-e)
-
-f)
+227
 
 730.150
+
+Hochbauten
+
+c)
 
 Bestehende Fussgängerverbindungen von öffentlichem Interesse sind in ihrer Funktionalität und Qualität sicher zu stellen. Neue und zusätzliche Verbindungen müssen bezüglich
 Funktionalität und Qualität mindestens den bestehenden
@@ -11642,6 +11628,12 @@ Es sind innerhalb des Planungsperimeters mindestens 700
 öffentlich zugängliche gedeckte Veloabstellplätze zu erstellen, soweit aufgrund der allgemeinen gesetzlichen Vorschriften nicht eine grössere Mindestzahl von Veloabstellplätzen
 erstellt werden muss. Von den 700 Veloabstellplätzen können bis zu 200 nördlich des Bereichs B als nicht gedeckte
 Veloabstellplätze eingerichtet werden.
+
+d)
+
+e)
+
+f)
 
 3.
 Das zuständige Departement kann Abweichungen vom Bebauungsplan ausnahmsweise zulassen, sofern dadurch die Gesamtkonzeption
@@ -11659,11 +11651,11 @@ und wird nach Eintritt der Rechtskraft wirksam. 3)
 
 Wirksam seit 4. 7. 2010.
 
-229
+228
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 192
 Basel
@@ -11700,11 +11692,11 @@ bisher. Erweiterungen sind jedenfalls ausgeschlossen.
 
 SG 730.100.
 
-230
-
-Spezielle Bauvorschriften / Bebauungspläne
+229
 
 730.150
+
+Hochbauten
 
 1.2 Nutzungsmass Gebäude im Teilbereich A
 a)
@@ -11750,11 +11742,11 @@ reduzieren.
 Das zuständige Departement kann Abweichungen vom Bebauungsplan und den Vorschriften ausnahmsweise zulassen, sofern dadurch
 die Gesamtkonzeption nicht beeinträchtigt wird.
 
-231
+230
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 III. Publikation und Referendum
 Dieser Beschluss ist zu publizieren. Er unterliegt dem Referendum
@@ -11764,11 +11756,11 @@ und wird nach Eintritt der Rechtskraft wirksam. 2)
 
 Wirksam seit 25. 7. 2010.
 
-232
-
-Spezielle Bauvorschriften / Bebauungspläne
+231
 
 730.150
+
+Hochbauten
 
 193
 Basel
@@ -11817,11 +11809,11 @@ dem schraffierten Bereich mindestens 2 m von der Parzellengrenze zurückzuverset
 SG 730.100.
 Ziff. I. 1.: Bebauungsplan in der überarbeiteten Fassung vom 4. 2. 2010.
 
-233
+232
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 2.2 Baufeld 2: Weiteres Planungsverfahren
 a)
@@ -11861,19 +11853,19 @@ Randzonen sind mit der angrenzenden Gestaltung der
 2.3 Baufeld 3
 a)
 
-234
-
 Der Bau 21 im schraffierten Bereich 3a ist strukturell und in
 der äusseren Erscheinung zu erhalten. Die Tragkonstruktion
 soll substantiell erhalten bleiben und das Erscheinungsbild
 beibehalten oder möglichst genau rekonstruiert werden. Zudem sollen die wesentlichen Elemente der inneren Gebäudeorganisation sowie der Gestaltung der Raumhüllen beibehalten oder möglichst genau rekonstruiert werden, wobei die
 einschlägigen sicherheitstechnischen Anforderungen beachtet werden müssen.
 
-Spezielle Bauvorschriften / Bebauungspläne
-
-b)
+233
 
 730.150
+
+Hochbauten
+
+b)
 
 Die Bauten 52 und 71 im schraffierten Bereich 3b sind strukturell und in der äusseren Erscheinung zu erhalten. Die
 Tragkonstruktion soll substantiell erhalten bleiben und das
@@ -11915,23 +11907,16 @@ Das zuständige Departement kann ausnahmsweise Abweichungen
 von diesem Bebauungsplan zulassen, sofern die Gesamtkonzeption
 der Bebauung nicht beeinträchtigt wird.
 
-235
-
-730.150
-
-Hochbauten
-
 II.
 
 III. Publikation und Referendum
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum
 und wird nach Eintritt der Rechtskraft wirksam. 3)
-
 3)
 
 Wirksam seit 5. 12. 2010.
 
-236
+234
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -11977,7 +11962,7 @@ Wettsteinbrücke zulässig.
 
 SG 730.100.
 
-237
+235
 
 730.150
 
@@ -12006,7 +11991,7 @@ Referendum und wird nach Eintritt der Rechtskraft wirksam. 2)
 
 Wirksam seit 2. 1. 2011.
 
-238
+236
 
 730.150
 
@@ -12062,7 +12047,7 @@ jetzt
 
 das
 
-239
+237
 
 730.150
 
@@ -12083,7 +12068,7 @@ und wird nach Eintritt der Rechtskraft wirksam. 3)
 
 Wirksam seit 3. 4. 2011.
 
-240
+238
 
 730.150
 
@@ -12139,7 +12124,7 @@ jetzt
 
 das
 
-241
+239
 
 730.150
 
@@ -12155,7 +12140,7 @@ und wird nach Eintritt der Rechtskraft wirksam. 3)
 
 Wirksam seit 3. 4. 2011.
 
-242
+240
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -12201,7 +12186,7 @@ Baufeld B: Gebäudehöhe: 40m (314,5 mü.M.) BGF:
 SG 730.100.
 SG 780.100. Datum redaktionell berichtigt.
 
-243
+241
 
 730.150
 
@@ -12220,7 +12205,7 @@ h)
 
 i)
 
-244
+242
 
 Hochbauten
 
@@ -12296,7 +12281,7 @@ und wird nach Eintritt der Rechtskraft wirksam. 3)
 
 Wirksam seit 26. 6. 2011.
 
-245
+243
 
 730.150
 
@@ -12304,7 +12289,8 @@ Hochbauten
 
 198
 Basel
-Altes Kinderspital real / Alemannengasse / Burgweg / Schaffhauserrheinweg / Römergasse
+Altes Kinderspital-Areal / Alemannengasse / Burgweg /
+Schaffhauserrheinweg / Römergasse
 GRB vom 8. Juni 2011
 Der Grosse Rat des Kantons Basel-Stadt, gestützt auf §§ 101 und
 105 des Bau- und Planungsgesetzes vom 17. November 1999 1) und
@@ -12345,7 +12331,7 @@ aufgehoben.
 Massgebend
 Finanzhaushaltgesetz vom 14. 3. 2012 (SG 610.100).
 
-246
+244
 
 ist
 
@@ -12404,7 +12390,7 @@ Innerhalb des Areals werden zur Belichtung von Räumen
 notwendige Fensterflächen, die gegen einen anderen Baukörper gerichtet sind, mit einem Lichteinfallswinkel von
 mindestens 60°/360° angerechnet.
 
-247
+245
 
 730.150
 b)
@@ -12446,7 +12432,7 @@ a)
 b)
 c)
 
-248
+246
 
 Für Parkplätze ist auf dem Privatareal eine Tiefgarage
 vorzusehen. Oberirdische Parkplätze auf der Parzelle sind
@@ -12471,7 +12457,6 @@ II. Linienplan
 Der Nutzungsplan / Linienplan Nr. 13460 des Hochbau- und Planungsamts vom 19. Mai 2010 wird genehmigt.
 
 III. Zonenänderung
-
 Der Zonenänderungsplan Nr. 13450 des Hochbau- und Planungsamts vom 25. März 2010 wird verbindlich erklärt.
 
 IV. Publikation
@@ -12482,7 +12467,7 @@ und wird nach Eintritt der Rechtskraft wirksam. 3)
 
 Wirksam seit 24. 7. 2011.
 
-249
+247
 
 730.150
 
@@ -12536,7 +12521,7 @@ Vom Bau- und Verkehrsdepartement genehmigt am 28. 12. 2011.
 SG 730.100.
 SR 814.41.
 
-250
+248
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -12589,7 +12574,7 @@ fest. 4)
 
 Wirksam seit 29. 1. 2012.
 
-251
+249
 
 730.150
 
@@ -12638,7 +12623,7 @@ aufgehoben.
 Massgebend
 Finanzhaushaltgesetz vom 14. 3. 2012 (SG 610.100).
 
-252
+250
 
 ist
 
@@ -12679,7 +12664,7 @@ und wird nach Eintritt der Rechtskraft wirksam. 3)
 
 Wirksam seit 3. 6. 2012.
 
-253
+251
 
 730.150
 
@@ -12730,7 +12715,7 @@ Erscheinung treten.
 Vom Bau- und Verkehrsdepartement genehmigt am 14. 3. 2013.
 SG 730.100.
 
-254
+252
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -12783,7 +12768,7 @@ o)
 Die Ein- und Ausfahrten der Tiefgaragen bei den Baufeldern
 B, D1, D2 und D3 sind in den im Bebauungsplan bezeichneten Bereichen vorzusehen.
 
-255
+253
 
 730.150
 
@@ -12816,7 +12801,7 @@ Der Gemeinderat stellt nach Eintritt der Rechtskraft die Wirksamkeit fest. 3)
 
 Wirksam seit 5. 4. 2013.
 
-256
+254
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -12860,7 +12845,7 @@ unter angemessener Respektierung des wertvollen Siedlungscharakters erfolgen kan
 
 SG 730.100.
 
-257
+255
 
 730.150
 
@@ -12912,7 +12897,7 @@ für den Teilbereich G: in der Einheitlichkeit der Gebäude
 sowie in der modulierten Landschaft in Verbindung mit der
 Stellung der Gebäude;
 
-258
+256
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -12959,7 +12944,7 @@ Gestaltung von Bauten und Anlagen.
 4.3 Das zuständige Departement kann Verfahren des Nachweises
 bezüglich der Zulässigkeit gemäss der Ziffer 3.1 speziell regeln.
 
-259
+257
 
 730.150
 
@@ -12976,7 +12961,7 @@ und wird nach Eintritt der Rechtskraft wirksam. 2)
 
 Wirksam seit 24. 2. 2013.
 
-260
+258
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -13020,7 +13005,7 @@ Baufeld 2: 27'500 m2
 SG 730.100.
 Ziff. I: Die korrekte Nummer des Zonenänderungsplans lautet 13'662.
 
-261
+259
 
 730.150
 
@@ -13074,7 +13059,7 @@ Für gemäss Baumschutzgesetz geschützte Bäume, die gefällt
 werden müssen, sind Ersatzpflanzungen vorzusehen. Neue
 Bäume, die unmittelbar angrenzend an diesen Bebauungsplan auf Allmend gepflanzt werden, dürfen als Ersatzpflanzungen angerechnet werden.
 
-262
+260
 
 730.150
 
@@ -13117,7 +13102,7 @@ und wird nach Eintritt der Rechtskraft wirksam. 3)
 
 Wirksam seit 24. 2. 2013.
 
-263
+261
 
 730.150
 
@@ -13163,7 +13148,7 @@ Dieses G ist aufgehoben. Massgebend ist jetzt das Gesetz über die Nutzung
 des öffentlichen Raumes (NöRG) vom 16. 10. 2013 (SG 724.100).
 SG 730.100.
 
-264
+262
 
 730.150
 
@@ -13189,7 +13174,7 @@ wirksam. 3)
 
 Wirksam seit 2. 5. 2013.
 
-265
+263
 
 730.150
 
@@ -13231,7 +13216,7 @@ technisch notwendige Anlagen.
 
 SG 730.100.
 
-266
+264
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -13254,7 +13239,7 @@ Angenommen in der Volksabstimmung vom 24. 11. 2013, wirksam seit 25.
 11. 2013. Zurzeit ist gegen diesen Grossratsbeschluss eine
 Verwaltungsgerichtsbeschwerde hängig.
 
-267
+265
 
 730.150
 
@@ -13303,7 +13288,7 @@ Dachgeschosse sind nicht erlaubt.
 
 SG 730.100.
 
-268
+266
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -13358,7 +13343,7 @@ Bauvorschriften Nr. 18 werden für den Geltungsbereich des
 vorliegenden Bebauungsplans aufgehoben.
 3. Das zuständige Departement kann Abweichungen vom Bebauungsplan zulassen, sofern dadurch die Gesamtkonzeption nicht
 beeinträchtigt wird.
-269
+267
 
 730.150
 
@@ -13376,7 +13361,7 @@ und wird nach Eintritt der Rechtskraft wirksam. 2)
 
 Wirksam seit 27. 10. 2013.
 
-270
+268
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -13424,7 +13409,7 @@ SG 730.100.
 SG 789.100.
 SG 780.100.
 
-271
+269
 
 730.150
 
@@ -13461,7 +13446,7 @@ und wird nach Eintritt der Rechtskraft wirksam. 5)
 SG 730.100. Diese Änderungen werden hier nicht abgedruckt.
 Wirksam seit 2. 3. 2014.
 
-272
+270
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -13507,7 +13492,7 @@ SG 730.100.
 SG 789.100.
 SG 780.100.
 
-273
+271
 
 730.150
 
@@ -13556,7 +13541,7 @@ SG 730.100.
 SG 789.100.
 SG 780.100.
 
-274
+272
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -13596,7 +13581,7 @@ Bruttogeschossfläche von maximal 48'000 m 2 ist eine
 massvolle Verdichtung anzustreben. Mit der zweiten
 Nutzungsplanungsstufegemäss Ziff. 3 ist eine Detaillierung des Nutzungsmasses vorzunehmen.
 
-275
+273
 
 730.150
 
@@ -13631,7 +13616,7 @@ sprechen und wenn die öffentlichen und wesentlichen nachbarlichen Interessen ge
 vom Bebauungsplan ausnahmsweise zulassen, sofern dadurch die
 Gesamtkonzeption nicht beeinträchtigt wird.
 
-276
+274
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -13661,7 +13646,9 @@ historisch oder künstlerisch wertvolle Charakter nicht beeinträchtigt wird.
 werden, wenn die Verweigerung für die Eigentümerin oder
 den Eigentümer eine unzumutbare Härte darstellen würde
 oder wenn sie zur Gewährleistung eines zeitgemässen Wohnstandards oder zur Einhaltung umweltrechtlicher Vorschriften erforderlich sind.
-
+2.5. Der Regierungsrat kann im Rahmen eines Bebauungsplans
+zweiter Stufe von Ziffer 2.2. abweichende oder ergänzende
+Festsetzungen beschliessen. Dabei sind folgende Randbedingungen einzuhalten:
 1)
 2)
 3)
@@ -13670,25 +13657,23 @@ SG 730.100.
 SG 789.100.
 SG 780.100.
 
-277
+275
 
 730.150
 
 Hochbauten
 
-2.5. Der Regierungsrat kann im Rahmen eines Bebauungsplans
-zweiter Stufe von Ziffer 2.2. abweichende oder ergänzende
-Festsetzungen beschliessen. Dabei sind folgende Randbedingungen einzuhalten:
 a)
+b)
+
+276
+
 Der Bebauungsplan zweiter Stufe gewährleistet eine
 auf einer Gesamtkonzeption beruhende Weiter- oder
 Neuentwicklung der Siedlung.
-b)
 Der Bebauungsplan beruht auf Verfahren, welche die
 städtebauliche, architektonische und freiräumliche
 Qualität sicherstellen.
-
-278
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -13734,7 +13719,7 @@ SG 730.100.
 SG 789.100.
 SG 780.100.
 
-279
+277
 
 730.150
 
@@ -13743,26 +13728,20 @@ Hochbauten
 a)
 b)
 
-280
+278
 
 Der Bebauungsplan zweiter Stufe gewährleistet eine
 auf einer Gesamtkonzeption beruhende Weiterentwicklung der Siedlung.
 Der Bebauungsplan zweiter Stufe beruht auf Verfahren, welche die städtebauliche, architektonische und
 freiraumplanerische Qualität sicherstellen.
 
-730.150
-
 Spezielle Bauvorschriften / Bebauungspläne
+
+730.150
 
 207.5
 Basel
-Gesamtrevision des Zonenplans der Stadt
-Nutzungsvorschriften Freizeitgartenareale
-
-Basel:
-
-Spezielle
-
+Gesamtrevision des Zonenplans der Stadt Basel: Spezielle Nutzungsvorschriften Freizeitgartenareale
 GRB vom 15. Januar 2014
 Der Grosse Rat des Kantons Basel-Stadt, gestützt auf §§ 101 und
 105 des Bau- und Planungsgesetzes vom 17. November 1999 1), § 8 des
@@ -13792,7 +13771,7 @@ SG 730.100.
 SG 789.100.
 SG 780.100.
 
-281
+279
 
 730.150
 
@@ -13800,13 +13779,7 @@ Hochbauten
 
 207.6
 Basel
-Gesamtrevision des Zonenplans der Stadt
-Nutzungsvorschriften Tierpark Lange Erlen
-
-Basel:
-
-Spezielle
-
+Gesamtrevision des Zonenplans der Stadt Basel: Spezielle Nutzungsvorschriften Tierpark Lange Erlen
 GRB vom 15. Januar 2014
 Der Grosse Rat des Kantons Basel-Stadt, gestützt auf §§ 101 und
 105 des Bau- und Planungsgesetzes vom 17. November 1999 1), § 8 des
@@ -13844,7 +13817,7 @@ SG 730.100.
 SG 789.100.
 SG 780.100.
 
-282
+280
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -13859,7 +13832,7 @@ e) Es sind 47 öffentliche Parkplätze und 17 Parkplätze für Anlieferung und A
 in die Kanalisation abzuführen.
 3. Das zuständige Departement kann ausnahmsweise Abweichungen von diesen Nutzungsvorschriften zulassen, sofern die Gesamtkonzeption des Tierparks nicht beeinträchtigt wird.
 
-283
+281
 
 730.150
 
@@ -13867,11 +13840,8 @@ Hochbauten
 
 207.7
 Basel
-Gesamtrevision des Zonenplans der Stadt Basel:
+Gesamtrevision des Zonenplans der Stadt Basel: Spezielle
 Nutzungsvorschriften Sportanlagen Schorenmatte
-
-Spezielle
-
 GRB vom 15. Januar 2014
 Der Grosse Rat des Kantons Basel-Stadt, gestützt auf §§ 101 und
 105 des Bau- und Planungsgesetzes vom 17. November 1999 1), § 8 des
@@ -13908,7 +13878,7 @@ SG 730.100.
 SG 789.100.
 SG 780.100.
 
-284
+282
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -13950,7 +13920,7 @@ den Pflichtbaulinien stehenden Teile der Gebäudewände dominiert werden. Gegen 
 SG 730.100.
 SG 780.100.
 
-285
+283
 
 730.150
 
@@ -13992,7 +13962,7 @@ Baufeld A muss gegen die Liegenschaft Aeschengraben 21 keinen Lichteinfallswinke
 k. Die Erschliessung der unterirdischen Autoeinstellhalle darf nur
 über den im Plan dargestellten Punkt erfolgen. Alle Parkplätze
 sind unterirdisch anzuordnen.
-286
+284
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -14012,8 +13982,284 @@ IV. Publikation
 Dieser Beschluss ist zu publizieren. Er unterliegt dem Referendum
 und wird nach Eintritt der Rechtskraft wirksam. 3)
 
-3
+3)
 
 Wirksam seit 4. 5. 2014.
 
+285
+
+730.150
+
+Hochbauten
+
+211
+Basel
+Dreispitz (Depot) / Münchensteinerstrasse / Walkeweg / Irène
+Zurkinden-Platz
+GRB vom 4. Juni 2014
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf §§ 95, 101
+und 105 Abs. 1 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1) und §§ 11 und 13 des Umweltschutzgesetzes BaselStadt (USG BS) vom 13. März 1991 2), nach Einsichtnahme in den
+Ratschlag des Regierungsrates Nr. 13.1557.01 vom 15. Oktober 2013
+sowie nach dem mündlichen Antrag der Bau- und Raumplanungskommission und der Umwelt-, Verkehrs- und Energiekommission
+vom 4. Juni 2014, beschliesst:
+I.
+
+Zonenänderung
+
+Der Zonenänderungsplan Nr. 13'694 des Planungsamtes vom
+13. November 2012 wird verbindlich erklärt.
+II.
+III.
+
+IV. Bebauungsplan
+Der Bebauungsplan Nr. 13'692 des Planungsamtes vom 13. November 2012 wird verbindlich erklärt. Zum Bebauungsplan werden folgende Vorschriften erlassen:
+
+1)
+2)
+
+SG 730.100.
+SG 780.100.
+
+286
+
+Spezielle Bauvorschriften / Bebauungspläne
+
+730.150
+
+1. Zweck
+Der Bebauungsplan bezweckt, dass im Perimeter eine verbesserte
+Nutzung und Anbindung der Haltestellen des öffentlichen Verkehrs
+an die umliegenden Räume, eine verbesserte Abstellsituation für
+Zweiräder, eine hochwertige, öffentliche Aussenraumnutzung sowie
+ein markanter, mischgenutzter Hochbau realisiert werden können.
+Grundlage ist das überarbeitete Wettbewerbsprojekt des Projektteils
+«Am Depot Dreispitz» des offenen Wettbewerbs Bernoulli-Walkeweg.
+2. Freiraum und öffentliche Nutzungen
+2.1 Bis an die Fassade der Erdgeschosse des Hochbaus und mit Ausnahme des Zufahrtsbereichs zur Einstellhalle des Hochbaus sind
+alle Flächen, die planungsrechtlich einer Zone zugewiesen sind,
+öffentlich zugänglich und in ihrer Nutzung wie Allmend zu behandeln. Dies ist grundbuchlich zu sichern. Die zonenrechtlich
+verbindlichen Freiflächenanteile gelten damit im Perimeter als
+erfüllt.
+2.2 Im Bereich des Platzes sind ebenerdig mindestens 50 öffentlich
+zugängliche Veloplätze zu erstellen.
+2.3 Gemäss Planeintrag sind unterirdische, halboffene und öffentlich
+zugängliche Parkierungsanlagen für mindestens 20 Zweiräder
+(Bereich Z1) und je 100 Velos (Bereiche V1, V2) zu errichten.
+Die Zufahrten erfolgen über die Punkte A respektive B. Diese
+Anlagen sind rechtlich ausreichend zu sichern.
+2.4 In den Bereichen P1 und P2 sind weitere Zu- und Abgänge zu
+den Perrons zu errichten.
+2.5 Der gesamte Platzbereich ist frei von motorisiertem Verkehr zu
+gestalten. Unterirdische Bauten sind so zu dimensionieren, dass
+die Platznutzung im Sinne von Ziff. 2.1 schadlos möglich ist. Die
+Befahrbarkeit ist insbesondere für Fahrzeuge für Unterhalt, Rettung und Bespielung des Platzes zu gewährleisten. Er ist mit
+Bäumen und gemäss Planeintrag mit einer Mindestüberdeckung
+von 1,50 m auszubilden.
+3. Hochbau: Nutzung und Bauweise
+3.1 Die maximale Bruttogeschossfläche beträgt 10'000 m2.
+3.2 Es ist ein Wohnanteil von mindestens einem Drittel der Bruttogeschossfläche nachzuweisen.
+3.3 Das Erdgeschoss dient massgeblich publikumsorientierten Nutzungen.
+3.4 Alle oberirdischen Bauten und Anlagen sind innerhalb der
+Grenzen des Baubereichs gemäss Plan zu erstellen. Steildächer
+und zurückversetzte Dachgeschosse sind nicht zulässig. Über
+dem obersten Vollgeschoss sind keine weiteren, räumlich in Erscheinung tretende Dachaufbauten zugelassen, technische Aufbauten sind im Wesentlichen nicht höher als die Fassade zu führen. Unterirdische Bauten sind auch ausserhalb des Baubereichs
+zulässig, insofern die übrigen Vorschriften eingehalten werden.
+3.5 Gegenüber den Bebauungen am Walkeweg sowie der Münchensteinerstrasse ist ein Lichteinfallswinkel von 60° einzuhalten.
+
 287
+
+730.150
+
+Hochbauten
+
+3.6 Der Plan bezeichnet eine Linie mit Anbaupflicht, an der die
+Hauptfassade ab dem dritten Vollgeschoss zu errichten ist.
+Analog gilt dies für den Bereich mit Anbaupflicht.
+3.7 Im Bereich der Tramhaltestelle ist in den ersten beiden Vollgeschossen ein Rücksprung von mind. 4,0 m vorzusehen, der insbesondere als öffentlicher Wartebereich mit dient.
+3.8 Die Kubatur des Hochbaus hat sich am überarbeiteten Wettbewerbsprojekt zu orientieren, dies betrifft insbesondere die
+Auskragungen und Rücksprünge nach dem zweiten, fünften und
+siebten Vollgeschoss. Massgebliche Abweichungen von den Kubaturen sind nur ausnahmsweise möglich, sofern eine gute Gestaltung und die Wahrung der grundlegenden, stadträumlich-architektonischen Idee, sowie die funktionalen Elemente des zu
+Grunde liegenden Projekts nachgewiesen werden.
+3.9 Der Plan markiert jenen Bereich, der als Zufahrt für die mögliche Einstellhalle, für den beschränkten Warenumschlag sowie
+für das öffentliche Velo- und Zweiradparking dient.
+4. Umwelt
+4.1 Es dürfen maximal 50 Parkplätze erstellt werden, diese sind unterirdisch anzuordnen. Davon dürfen maximal 6 Parkplätze für
+Kundschaft von publikumsintensiven Nutzungen (Laden,
+Restaurant) genutzt werden. Alle anderen Plätze sind nicht öffentlich zugänglich zu machen. Die Zuteilung der nichtöffentlichen Plätze auf die Nutzungen Wohnen, Büro etc. ist freigestellt.
+4.2 Im Rahmen der Baubewilligung ist der Nachweis zu erbringen,
+dass das Gebäude in energetischer Hinsicht die gesetzlichen Minimalanforderungen deutlich übertrifft.
+4.3 Steht bei Neubauten eine nicht primär auf fossilen Brennstoffen
+basierende zentrale Energieversorgung zur Verfügung (Nahoder Fernwärmenetz), so muss diese genutzt werden, sofern der
+Primärenergiebedarf nicht regenerativ und auf der Parzelle gedeckt werden kann.
+4.4 Sofern die massgebenden Immissionsgrenzwerte an der Fassade
+überschritten sind, gilt diese als lärmbelastet. An lärmbelasteten
+Fassaden dürfen keine lärmempfindlichen Räume angeordnet
+werden, es sei denn, diese werden durch konzeptionelle, bauliche, gestalterische oder organisatorische Massnahmen geschützt.
+4.5 Die naturschutzrechtliche Kompensation der Eingriffe ist anteilig bei der Entwicklung des unmittelbar benachbarten Perimeters
+«Am Walkeweg» zu berücksichtigen.
+5. Ausnahmen
+Das zuständige Departement kann Abweichungen vom Bebauungsplan zulassen, sofern dadurch die Gesamtkonzeption nicht beeinträchtigt wird.
+V.
+
+288
+
+Spezielle Bauvorschriften / Bebauungspläne
+
+730.150
+
+VI.
+VII.
+
+Schlussbestimmung
+
+Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum
+und wird nach Eintritt der Rechtskraft wirksam. 3)
+
+3)
+
+Wirksam seit 25. 7. 2014.
+
+289
+
+730.150
+
+Hochbauten
+
+212
+Basel
+Friedrich Miescher-Strasse / Flughafenstrasse / Im Burgfelderhof
+GRB vom 25. Juni 2014
+Der Grosse Rat des Kantons Basel Stadt, gestützt auf die §§ 101
+und 105 des Bau- und Planungsgesetzes (BPG) vom 17. November
+1999 1), und nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 13.1289.01 vom 10. September 2013 sowie in den Bericht der
+Bau- und Raumplanungskommission Nr. 13.1289.02 vom 12. Juni
+2014, beschliesst:
+I.
+
+Aufhebung Bebauungsplan
+
+Der Bebauungsplan Nr. 145 2) vom 15. März 1995 wird aufgehoben.
+II.
+III.
+
+Festsetzung Zonenänderung
+
+Der Zonenänderungsplan Nr. 13'731 vom 29. Mai 2013 wird verbindlich erklärt.
+Zulässig sind Nutzungen im öffentlichen Interesse für Pflege, Unterkunft und Behandlung von Menschen.
+IV.
+V.
+
+Festsetzung Bebauungsplan
+
+1. Der Bebauungsplan Nr. 13'729 vom 29. Mai 2013 auf den Parzellen 687 und 418, beide Sektion 1, wird verbindlich erklärt.
+2. Zum Bebauungsplan werden folgende Vorschriften erlassen:
+2.1 Pflicht zur Durchführung von Wettbewerbsverfahren
+Um eine hohe städtebauliche und architektonische Qualität zu sichern, sind auf den Baufeldern für deren Neubebauung jeweils
+Wettbewerbsverfahren durchzuführen.
+
+1)
+2)
+
+SG 730.100.
+Grossratsbeschluss betreffend Erlass spezieller Bauvorschriften für zwei
+Areale auf Gebiet der Psychiatrischen Universitätsklinik (Parzelle Nr. 687
+in Sektion I des Grundbuches Basel-Stadt) sowie für ein Areal auf Gebiet
+des Bürgerspitals (Milchsuppe) (Parzelle Nr. 418 in Sektion I des
+Grundbuches Basel-Stadt).
+
+290
+
+Spezielle Bauvorschriften / Bebauungspläne
+
+730.150
+
+2.2 Ergänzender Bebauungsplan Baufeld A
+Falls im Baufeld A die Ausnutzung dereinst das zonenzulässige Mass
+übersteigt, werden die sondernutzungsplanerischen Vorgaben nach
+Massgabe des Wettbewerbssiegerprojektes in einem anschliessenden
+Bebauungsplanverfahren durch den Regierungsrat festgelegt; der
+Regierungsrat wird ermächtigt, dabei mit einem Bebauungsplan eine
+Erhöhung der zonengemässen Ausnutzung bis zu 20% zu beschliessen.
+2.3 Zonenänderung Baufeld B
+Der Regierungsrat wird ermächtigt, im Baufeld B eine Zonenänderung zu beschliessen.
+2.4 Überbauungsziffer
+a)
+Innerhalb der Baufelder darf die oberirdische Ausnutzung
+frei verteilt werden, sofern folgende Überbauungsziffern eingehalten sind: In den Baufeldern B, C und D je maximal 80%
+und in Baufeld E 60%.
+b)
+Im Rahmen von Wettbewerbsverfahren darf die südöstliche
+Baufeldgrenze mit untergeordneten Bauten (An- und Nebenbauten) überschritten werden, sofern die erforderlichen
+Abstände zur Nachbarbebauung eingehalten sind.
+2.5 Bauvolumen
+Betreffend Geschossigkeit gelten folgende Vorgaben:
+a)
+Entlang der Friedrich Miescher-Strasse sind maximal vier
+Vollgeschosse zulässig. Im Rahmen der Wettbewerbe darf
+eine partielle Fünfgeschossigkeit geprüft und als zulässig erklärt werden.
+b)
+Im übrigen Bereich sind drei Vollgeschosse zulässig. Im Rahmen der Wettbewerbe darf eine partielle Viergeschossigkeit
+geprüft und als zulässig erklärt werden.
+2.6 Generelle Anordnung der Bauten (Baufelder B, C, D, E)
+Die bestehende Orthogonalität der gebauten Anlage ist für künftige
+bauliche Entwicklungen auf den Baufeldern B, C, D, E zu übernehmen. Davon ausgenommen sind Nebenbauten und untergeordnete
+Bauteile.
+2.7 Lage der Hauptfassaden der Gebäude
+Die Gebäudefluchten der Hauptgebäude müssen entlang der Friedrich Miescher-Strasse zu zwei Drittel auf der Baufeldgrenze liegen.
+Im Erdgeschoss und obersten Geschoss sind Rücksprünge von der
+Hauptflucht zulässig. Die äussersten, markierten Eckpunkte (West
+und Nord) sind mit Haupt- oder Nebengebäuden zu besetzen.
+
+291
+
+730.150
+
+Hochbauten
+
+2.8 Erschliessungszone Friedrich Miescher-Strasse
+Die Erschliessungszone dient der Gebäudeerschliessung mit Zufahrten in die Einstellhalle(n), den Besucher- und Notzufahrten, Behinderten- und Besucherparkplätzen, Velo- und Rollerabstellplätze
+sowie Ver- und Entsorgung. Die Erschliessungszone ist so auszugestalten, dass entlang der Friedrich Miescher-Strasse eine gute Gesamtwirkung des Strassenraumes erzielt wird. Eine zweckmässige
+Begrünung ist anzustreben.
+2.9 Umgang mit Bestand im Baufeld E
+Das bestehende Ökonomiegebäude auf dem Baufeld E darf innerhalb der Baufeldgrenzen angemessen erweitert und angepasst werden.
+2.10 Auf-, An- und Nebenbauten
+Untergeordnete Auf-, An- und Nebenbauten sind zulässig, sofern
+diese sich gut in die Gesamtanlage einordnen. Diese dürfen innerhalb der Baufelder frei angeordnet werden.
+2.11 Begrünung, Ökologie
+Innerhalb der Freiflächen, welche ausserhalb der Baufeldgrenzen
+und Erschliessungszone sind und nicht der Feinerschliessung dienen,
+sind zwingend Ersatzmassnahmen für Objekte im Naturinventar
+vorzusehen.
+2.12 Erschliessung für Langsamverkehr
+Ausschliesslich für den Langsamverkehr ist von der Flughafenstrasse
+her ein Anschluss an das bestehende Wegnetz und mindestens eine
+Verbindung zur Friedrich Miescher-Strasse zu erhalten.
+2.13 Motorisierte Erschliessung
+Die Erschliessung, Vorfahrten sowie Zu- und Wegfahrten für Personenwagen und Anlieferung erfolgen ausschliesslich von der Friedrich Miescher-Strasse her in die Erschliessungszone.
+2.14 Abstellplätze und Parkierung Personenwagen
+Die Parkplätze für Personenwagen sind unterirdisch, möglichst unter
+den Gebäuden anzuordnen; für eine vorübergehend oberirdische
+Anordnung sind Abweichungen zulässig. Besucher- und Behindertenparkplätze dürfen innerhalb der Erschliessungszone oberirdisch
+angeordnet werden.
+2.15 Gesamtwirkung Gesamtanlage
+Die Bebauung und die begrünten Aussenräume sind so weiterzuentwickeln, dass sie eine hervorragende Gesamtwirkung der Gesamtanlage erzielen. Neubauten haben sich mit ihren Aussenräumen
+gut zu integrieren. Auf die Weiterentwicklung der parkartigen Freiraumqualitäten ist besonders zu achten.
+3. Ausnahmen
+Das zuständige Departement kann Abweichungen vom Bebauungsplan zulassen, sofern dadurch die Gesamtkonzeption nicht beeinträchtigt wird.
+
+292
+
+Spezielle Bauvorschriften / Bebauungspläne
+
+730.150
+
+VI.
+VII. Publikation
+Dieser Beschluss ist zu publizieren. Er unterliegt dem Referendum
+und wird nach Eintritt der Rechtskraft wirksam. 1)
+
+1)
+
+Wirksam seit 10. 8. 2014.
+
+293
