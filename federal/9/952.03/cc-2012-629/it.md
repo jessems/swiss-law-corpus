@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/629"
 title: "Ordinanza del 1° giugno 2012 sui fondi propri e sulla ripartizione dei rischi delle banche e delle società di intermediazione mobiliare (Ordinanza sui fondi propri, OFoP)"
 short: "OFoP"
 lang: "it"
-version: "2013-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20130301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-629-20130301-it-pdf-a.pdf"
+version: "2014-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20140630/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-629-20140630-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle banche e dei commercianti di valori mobiliari
 952.03
 
 (Ordinanza sui fondi propri, OFoP)
-del 1° giugno 2012 (Stato 1° marzo 2013)
+del 1° giugno 2012 (Stato 30 giugno 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 capoverso 2 lettera b, 3g, 4 capoversi 2 e 4, 4bis capoverso 2 e 56
@@ -72,7 +72,7 @@ RS 952.0
 
 952.03
 
-Credito
+Banche e casse di risparmio
 
 Art. 3
 
@@ -237,7 +237,7 @@ Centralbahnplatz 2, 4002 Basilea.
 
 952.03
 
-Credito
+Banche e casse di risparmio
 
 2 La FINMA pubblica un elenco delle agenzie di rating riconosciute.
 3 Se constata che un’agenzia di rating riconosciuta non adempie più le condizioni di
@@ -370,7 +370,7 @@ RS 952.02
 952.03
 Art. 11
 
-Credito
+Banche e casse di risparmio
 
 Gruppi finanziari subordinati
 
@@ -508,7 +508,7 @@ Capital», T1) e dei fondi propri complementari («Tier 2 Capital», T2).
 952.03
 Art. 19
 
-Credito
+Banche e casse di risparmio
 
 Copertura delle perdite
 
@@ -681,7 +681,7 @@ RS 952.02
 
 952.03
 
-Credito
+Banche e casse di risparmio
 
 2 La FINMA può emanare disposizioni di esecuzione tecniche relative al riconosci-
 
@@ -842,7 +842,7 @@ RS 952.02
 
 952.03
 
-Credito
+Banche e casse di risparmio
 
 momento in cui la quota dei fondi propri di base di qualità primaria scende sotto il
 5,125 per cento, essi siano annullati mediante:
@@ -987,7 +987,7 @@ il passivo fiscale decade automaticamente insieme alla posizione corrispondente;
 952.03
 b.
 
-Credito
+Banche e casse di risparmio
 
 questo è previsto espressamente dalla presente ordinanza o dalle disposizioni
 di esecuzione tecniche della FINMA.
@@ -1120,7 +1120,7 @@ capoverso 3 e 32, comprese eventuali deduzioni dai fondi propri di base di quali
 
 952.03
 
-Credito
+Banche e casse di risparmio
 
 primaria risultanti dai calcoli operati nell’ambito dei limiti 1 e 2 della franchigia
 (conformemente agli art. 37 cpv. 1 e 2, 38 cpv. 2 e 39 cpv. 1).
@@ -1253,7 +1253,7 @@ ponderate deve essere coperto con fondi propri di base di qualità primaria («q
 
 952.03
 
-Credito
+Banche e casse di risparmio
 
 CET1») e almeno il 6,0 per cento con fondi propri di base («quota dei fondi propri di
 base»).
@@ -1393,7 +1393,7 @@ Expected Positive Exposure
 
 952.03
 
-Credito
+Banche e casse di risparmio
 
 modello dei rischi di mercato o AMA11), la FINMA può richiedere un calcolo parallelo dei fondi propri necessari in base a un approccio standard che essa reputa adeguato.
 
@@ -1538,7 +1538,7 @@ importi assoluti delle posizioni negative nette come posizioni corte nette.
 952.03
 Art. 52
 
-Credito
+Banche e casse di risparmio
 
 Posizione netta in strumenti di capitale proprio di imprese attive
 nel settore finanziario
@@ -1686,7 +1686,7 @@ FINMA.
 
 952.03
 
-Credito
+Banche e casse di risparmio
 
 4 Questi metodi di calcolo si applicano a tutti i derivati, indipendentemente dal fatto
 
@@ -1861,7 +1861,7 @@ posizioni garantite direttamente o indirettamente da pegno immobiliare;
 
 952.03
 
-Credito
+Banche e casse di risparmio
 
 d.
 
@@ -2005,7 +2005,7 @@ determinare i fondi propri minimi destinati a coprire i rischi risultanti dagli 
 
 952.03
 
-Credito
+Banche e casse di risparmio
 
 di garanzia espliciti e impliciti nei confronti della controparte centrale. A tale scopo
 la FINMA si fonda sugli standard minimi di Basilea.
@@ -2136,7 +2136,7 @@ RS 956.1
 
 952.03
 
-Credito
+Banche e casse di risparmio
 
 Numero di giorni feriali bancari dopo
 la data d’adempimento convenuta
@@ -2281,7 +2281,7 @@ dalla somma dei fondi propri minimi calcolati in funzione di questi approcci.
 
 952.03
 
-Credito
+Banche e casse di risparmio
 
 Sezione 2: Approccio de minimis
 Art. 83
@@ -2400,7 +2400,7 @@ della FINMA.
 952.03
 Art. 91
 
-Credito
+Banche e casse di risparmio
 
 Indicatore di ricavo
 
@@ -2571,7 +2571,7 @@ inclusi in queste limitazioni.
 
 952.03
 
-Credito
+Banche e casse di risparmio
 
 Sezione 2: Limiti massimi dei grandi rischi
 Art. 97
@@ -2702,7 +2702,7 @@ banca;
 952.03
 b.
 
-Credito
+Banche e casse di risparmio
 
 l’importo risultante deve essere moltiplicato per uno dei seguenti fattori di
 conversione del credito:
@@ -2834,7 +2834,7 @@ ogni banca del gruppo finanziario o del conglomerato finanziario.
 
 952.03
 
-Credito
+Banche e casse di risparmio
 
 Sezione 5: Allentamenti e inasprimenti
 Art. 112
@@ -2994,7 +2994,7 @@ milioni di franchi svizzeri.
 
 952.03
 
-Credito
+Banche e casse di risparmio
 
 Art. 117
 
@@ -3134,7 +3134,7 @@ calcolate separatamente per i titoli di credito e di partecipazione ai sensi del
 
 952.03
 
-Credito
+Banche e casse di risparmio
 
 essere trattati conformemente all’articolo 103. Il risultato della somma delle singole
 posizioni lunghe corrisponde alla posizione complessiva specifica all’emittente.
@@ -3283,7 +3283,7 @@ all’8,5 per cento delle posizioni ponderate in funzione del rischio secondo l�
 
 952.03
 
-Credito
+Banche e casse di risparmio
 
 2 Le esigenze relative al cuscinetto di fondi propri devono essere adempiute median-
 
@@ -3396,7 +3396,7 @@ RS 952.02
 
 952.03
 
-Credito
+Banche e casse di risparmio
 
 Capitolo 4:
 Esigenze in materia di fondi propri non ponderati
@@ -3528,7 +3528,7 @@ quali sono necessari fondi propri.
 
 952.03
 
-Credito
+Banche e casse di risparmio
 
 2 Le banche che optano per detta possibilità determinano le loro posizioni ponderate
 
@@ -3657,7 +3657,7 @@ dal 1° gennaio 2016: 60 per cento dell’importo determinante;
 
 952.03
 
-Credito
+Banche e casse di risparmio
 
 d.
 
@@ -3835,7 +3835,7 @@ rischio. Siffatto capitale convertibile può tuttavia essere computato complessi
 952.03
 Art. 148
 
-Credito
+Banche e casse di risparmio
 
 Applicabilità del diritto anteriore per le banche di rilevanza
 sistemica
@@ -4674,15 +4674,11 @@ direttamente o indirettamente da pegno immobiliare per immobili d’abitazione i
 
 2.
 
-Il cuscinetto ammonta all’1 per cento delle posizioni di credito ponderate in
+Il cuscinetto ammonta al 2 per cento delle posizioni di credito ponderate in
 funzione del rischio.
 
-3.
-
-Il cuscinetto anticiclico è applicabile dal 30 settembre 2013 e dura sino
-all’abrogazione o alla modifica del presente allegato.
-
-Introdotto dal n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 693).
+Introdotto dal n. I dell’O del 13 feb. 2013 (RU 2013 693). Nuovo testo giusta il n. I dell’O
+del 22 gen. 2014, in vigore dal 30 giu. 2014 (RU 2014 437).
 
 Credito
 
