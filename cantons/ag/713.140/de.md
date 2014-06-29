@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.140"
 title: "Grossratsbeschluss über den kantonalen Richtplan"
 lang: "de"
-version: "2013-12-30"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.140/versions/1902/show_as_json"
+version: "2014-06-30"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.140/versions/1984/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1544"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Grossratsbeschluss über den kantonalen Richtplan
 
-Vom 20.09.2011 (Stand 30.12.2013)
+Vom 20.09.2011 (Stand 30.06.2014)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -64,7 +64,7 @@ Veröffentlichung: 16. Dezember 2011
 # Anhänge
 
 - [Anhang 01: Richtplan-Änderungen](#)
-- [Anhang 1: Anpassungen des kantonalen Richtplans](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/7307)
+- [Anhang 1: Anpassungen des kantonalen Richtplans](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/8434)
 
 # Änderungstabelle - Nach Beschluss
 
@@ -86,6 +86,8 @@ Veröffentlichung: 16. Dezember 2011
 | 27.08.2013 | 30.12.2013 | Anhang 1 | Inhalt geändert | 2013/7-09 |
 | 17.09.2013 | 30.12.2013 | Anhang 1 | Inhalt geändert | 2013/7-14 |
 | 17.09.2013 | 30.12.2013 | Anhang 1 | Inhalt geändert | 2013/7-13 |
+| 25.03.2014 | 30.06.2014 | Anhang 1 | Inhalt geändert | 2014/3-11 |
+| 25.03.2014 | 30.06.2014 | Anhang 1 | Inhalt geändert | 2014/3-10 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -107,5 +109,7 @@ Veröffentlichung: 16. Dezember 2011
 | Anhang 1 | 27.08.2013 | 30.12.2013 | Inhalt geändert | 2013/7-09 |
 | Anhang 1 | 17.09.2013 | 30.12.2013 | Inhalt geändert | 2013/7-14 |
 | Anhang 1 | 17.09.2013 | 30.12.2013 | Inhalt geändert | 2013/7-13 |
+| Anhang 1 | 25.03.2014 | 30.06.2014 | Inhalt geändert | 2014/3-11 |
+| Anhang 1 | 25.03.2014 | 30.06.2014 | Inhalt geändert | 2014/3-10 |
 
 [^1]: SAR 713.100
