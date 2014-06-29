@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.140"
 title: "Grossratsbeschluss über den kantonalen Richtplan"
 lang: "de"
-version: "2013-12-30"
-source: "https://www.lexfind.ch/tolv/5871/de"
+version: "2014-06-30"
+source: "https://www.lexfind.ch/tolv/5876/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1544"
 format: "pdf"
 ---
@@ -12,11 +12,10 @@ format: "pdf"
 713.140
 
 Grossratsbeschluss über den kantonalen Richtplan
-Vom 20. September 2011 (Stand 30. Dezember 2013)
+Vom 20. September 2011 (Stand 30. Juni 2014)
 
 Der Grosse Rat des Kantons Aargau,
-gestützt auf § 79 der Kantonsverfassung sowie § 9 Abs. 4 des Gesetzes über Raum ­
-entwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993 1),
+gestützt auf § 79 der Kantonsverfassung sowie § 9 Abs. 4 des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993 1),
 beschliesst:
 Ziff. 1
 1
@@ -28,21 +27,18 @@ Die für Einzelanpassungen in den Ziffern 8.1–8.3 aufgeführten Anforderungen 
 Massnahmen sind in den jeweiligen nachgeordneten Verfahren zu berücksichtigen.
 Ziff. 3
 1
-Die vor dem Inkrafttreten der Gesamtrevision des kantonalen Richtplans abschlies­
-send vorgeprüften Nutzungsplanvorlagen sind bei der Genehmigung gemäss den Be­
-stimmungen des bisherigen Richtplans zu beurteilen.
+Die vor dem Inkrafttreten der Gesamtrevision des kantonalen Richtplans abschliessend vorgeprüften Nutzungsplanvorlagen sind bei der Genehmigung gemäss den Bestimmungen des bisherigen Richtplans zu beurteilen.
 Ziff. 4
 1
 Die vor dem Inkrafttreten der Gesamtrevision des kantonalen Richtplans bei den
-Gemeinden eingereichten Baugesuche sind bei der Genehmigung gemäss den Be­
-stimmungen des bisherigen Richtplans zu behandeln.
+Gemeinden eingereichten Baugesuche sind bei der Genehmigung gemäss den Bestimmungen des bisherigen Richtplans zu behandeln.
 
 1)
 
 SAR 713.100
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 2011/6­13
+AGS 2011/6-13
 
 1
 
@@ -74,7 +70,207 @@ Veröffentlichung: 16. Dezember 2011
 2
 
 713.140
-Anhang 1) (Stand 30. Dezember 2013)
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+15.11.2011
+19.06.2012
+19.06.2012
+28.08.2012
+04.09.2012
+20.11.2012
+04.12.2012
+05.03.2013
+26.03.2013
+02.07.2013
+02.07.2013
+27.08.2013
+27.08.2013
+17.09.2013
+17.09.2013
+25.03.2014
+25.03.2014
+
+Inkrafttreten
+27.02.2012
+31.08.2012
+31.08.2012
+31.12.2012
+31.12.2012
+28.02.2013
+28.02.2013
+30.06.2013
+30.06.2013
+28.10.2013
+28.10.2013
+30.12.2013
+30.12.2013
+30.12.2013
+30.12.2013
+30.06.2014
+30.06.2014
+
+Element
+Anhang 01
+Anhang 01
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+
+Änderung
+eingefügt
+aufgehoben
+eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+
+AGS Fundstelle
+AGS 2012/1-2
+AGS 2012/5-7
+AGS 2012/5-7
+AGS 2012/7-17
+AGS 2012/7-18
+AGS 2013/1-15
+AGS 2013/1-16
+AGS 2013/3-5
+AGS 2013/3-13
+AGS 2013/6-6
+AGS 2013/6-7
+AGS 2013/7-10
+AGS 2013/7-9
+AGS 2013/7-13
+AGS 2013/7-14
+AGS 2014/3-11
+AGS 2014/3-10
+
+3
+
+713.140
+
+Änderungstabelle - Nach Paragraph
+Element
+Anhang 01
+Anhang 01
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+
+4
+
+Beschluss
+15.11.2011
+19.06.2012
+19.06.2012
+28.08.2012
+04.09.2012
+20.11.2012
+04.12.2012
+05.03.2013
+26.03.2013
+02.07.2013
+02.07.2013
+27.08.2013
+27.08.2013
+17.09.2013
+17.09.2013
+25.03.2014
+25.03.2014
+
+Inkrafttreten
+27.02.2012
+31.08.2012
+31.08.2012
+31.12.2012
+31.12.2012
+28.02.2013
+28.02.2013
+30.06.2013
+30.06.2013
+28.10.2013
+28.10.2013
+30.12.2013
+30.12.2013
+30.12.2013
+30.12.2013
+30.06.2014
+30.06.2014
+
+Änderung
+eingefügt
+aufgehoben
+eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+
+AGS Fundstelle
+AGS 2012/1-2
+AGS 2012/5-7
+AGS 2012/5-7
+AGS 2012/7-17
+AGS 2012/7-18
+AGS 2013/1-15
+AGS 2013/1-16
+AGS 2013/3-5
+AGS 2013/3-13
+AGS 2013/6-6
+AGS 2013/6-7
+AGS 2013/7-10
+AGS 2013/7-9
+AGS 2013/7-13
+AGS 2013/7-14
+AGS 2014/3-11
+AGS 2014/3-10
+
+713.140
+Anhang 1) (Stand 30. Juni 2014)
 
 Anpassungen des kantonalen Richtplans
 AGS 2012/1-2
@@ -90,6 +286,8 @@ AGS 2013/6-7
 AGS 2013/7-9
 AGS 2013/7-13
 AGS 2013/7-14
+AGS 2014/3-10
+AGS 2014/3-11
 
 1
 
