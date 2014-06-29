@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/629"
 title: "Ordonnance du 1<sup>er</sup> juin 2012 les fonds propres et la répartition des risques des banques et des maisons de titres (Ordonnance sur les fonds propres, OFR)"
 short: "OFR"
 lang: "fr"
-version: "2013-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20130301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-629-20130301-fr-pdf-a.pdf"
+version: "2014-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20140630/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-629-20140630-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des banques et des négociants en valeurs mobilières
 952.03
 
 (Ordonnance sur les fonds propres, OFR)
-du 1er juin 2012 (Etat le 1er mars 2013)
+du 1er juin 2012 (Etat le 30 juin 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 3, al. 2, let. b, 3g, 4, al. 2 et 4, 4bis, al. 2, et 56 de la loi
@@ -140,7 +140,7 @@ représentatif sur lequel au moins trois teneurs de marché indépendants
 
 RS 954.1
 
-Ordonnance sur les fonds propres
+O sur les fonds propres
 
 4.
 
@@ -299,7 +299,7 @@ l’intégration proportionnelle ou l’approche de déduction correspondante.
 
 RS 952.02
 
-Ordonnance sur les fonds propres
+O sur les fonds propres
 
 4 L’approche
 
@@ -442,7 +442,7 @@ quats. La FINMA détermine ce que doit contenir le justificatif des fonds propre
 
 6
 
-Ordonnance sur les fonds propres
+O sur les fonds propres
 
 952.03
 
@@ -585,7 +585,7 @@ b.
 les dispositions du titre 5 relatives au capital convertible des banques
 d’importance systémique.
 
-Ordonnance sur les fonds propres
+O sur les fonds propres
 
 Chapitre 2
 Section 1
@@ -751,7 +751,7 @@ l’art. 41.
 
 10
 
-Ordonnance sur les fonds propres
+O sur les fonds propres
 
 Art. 26
 
@@ -912,7 +912,7 @@ venir au plus tard:
 
 12
 
-Ordonnance sur les fonds propres
+O sur les fonds propres
 
 a.
 
@@ -1072,7 +1072,7 @@ prestations «defined benefit pension fund assets», conformément aux prescript
 
 Internal Ratings-based Approach
 
-Ordonnance sur les fonds propres
+O sur les fonds propres
 
 952.03
 
@@ -1199,7 +1199,7 @@ secteur financier sous forme de fonds propres de base durs, est tenue de traiter
 seuil, selon l’approche de la déduction correspondante, tous les instruments des
 16
 
-Ordonnance sur les fonds propres
+O sur les fonds propres
 
 952.03
 
@@ -1363,7 +1363,7 @@ de lutter contre les risques d’une croissance excessive du crédit.
 
 Cette disp. entre en vigueur le 1er janv. 2016 (voir art. 151, al. 2).
 
-Ordonnance sur les fonds propres
+O sur les fonds propres
 
 952.03
 
@@ -1507,7 +1507,7 @@ effectuée selon une des approches suivantes:
 
 20
 
-Ordonnance sur les fonds propres
+O sur les fonds propres
 
 a.
 
@@ -1663,7 +1663,7 @@ fonction du risque.
 
 22
 
-Ordonnance sur les fonds propres
+O sur les fonds propres
 
 952.03
 
@@ -1812,7 +1812,7 @@ d.
 
 les autres sûretés.
 
-Ordonnance sur les fonds propres
+O sur les fonds propres
 
 952.03
 
@@ -1975,7 +1975,7 @@ quote-part de la position nette selon l’art. 52 qui n’a pas été déduite d
 
 26
 
-Ordonnance sur les fonds propres
+O sur les fonds propres
 
 Art. 67
 
@@ -2112,7 +2112,7 @@ si les exigences minimales selon l’al. 5 sont remplies.
 RS 831.40
 RS 831.461.3
 
-Ordonnance sur les fonds propres
+O sur les fonds propres
 
 952.03
 
@@ -2254,7 +2254,7 @@ que des immeubles et d’autres immobilisations corporelles.
 
 30
 
-Ordonnance sur les fonds propres
+O sur les fonds propres
 
 Art. 79
 
@@ -2392,7 +2392,7 @@ en or s’élèvent à 8 % de la position nette.
 
 32
 
-Ordonnance sur les fonds propres
+O sur les fonds propres
 
 952.03
 
@@ -2546,7 +2546,7 @@ avec les valeurs positives d’autres segments;
 
 952.03
 
-Ordonnance sur les fonds propres
+O sur les fonds propres
 
 c.
 
@@ -2726,7 +2726,7 @@ Annonce des gros risques
 direction, à la surveillance et au contrôle et, dans le délai d’un mois, à la société
 36
 
-Ordonnance sur les fonds propres
+O sur les fonds propres
 
 952.03
 
@@ -2852,7 +2852,7 @@ lorsque l’une d’entre elles détient directement ou indirectement dans l’a
 une participation de plus de la moitié des voix ou exerce de toute autre
 manière une influence dominante sur elle;
 
-Ordonnance sur les fonds propres
+O sur les fonds propres
 
 952.03
 
@@ -3015,7 +3015,7 @@ crédit irrévocables communiquées à la contrepartie.
 
 40
 
-Ordonnance sur les fonds propres
+O sur les fonds propres
 
 Art. 114
 
@@ -3156,7 +3156,7 @@ compte à cet égard.
 
 42
 
-Ordonnance sur les fonds propres
+O sur les fonds propres
 
 Art. 119
 
@@ -3302,7 +3302,7 @@ a.
 
 la FINMA, pour ce qui est des grandes lignes; et
 
-Ordonnance sur les fonds propres
+O sur les fonds propres
 
 b.
 
@@ -3441,7 +3441,7 @@ façon suivante:
 
 46
 
-Ordonnance sur les fonds propres
+O sur les fonds propres
 
 952.03
 
@@ -3579,7 +3579,7 @@ couverture en espèces lors du calcul de la valeur des positions au bilan.
 
 48
 
-Ordonnance sur les fonds propres
+O sur les fonds propres
 
 952.03
 
@@ -3707,7 +3707,7 @@ mécanisme.
 12 septembre 2010 et qui ne font pas partie des fonds propres complémentaires selon
 50
 
-Ordonnance sur les fonds propres
+O sur les fonds propres
 
 952.03
 
@@ -3880,7 +3880,7 @@ Le taux de l’exigence de base selon l’art. 128, al. 1, se monte à 3,5 % à 
 
 52
 
-Ordonnance sur les fonds propres
+O sur les fonds propres
 
 Art. 146
 
@@ -4076,7 +4076,7 @@ des assurances
 
 952.03
 
-Ordonnance sur les fonds propres
+O sur les fonds propres
 
 Chiffre
 
@@ -4275,7 +4275,7 @@ fixe
 
 952.03
 
-Ordonnance sur les fonds propres
+O sur les fonds propres
 
 Chiffre
 
@@ -4551,7 +4551,7 @@ Autres immeubles et objets
 
 952.03
 
-Ordonnance sur les fonds propres
+O sur les fonds propres
 
 Chiffre
 
@@ -4798,12 +4798,8 @@ Suisse au sens de l’art. 72.
 
 2.
 
-Le volant anticyclique correspond à 1 % des positions pondérées en fonction
+Le volant anticyclique correspond à 2 % des positions pondérées en fonction
 des risques.
 
-3.
-
-Le volant anticyclique s’applique à partir du 30 septembre 2013 et dure jusqu’à l’abrogation ou la modification de la présente annexe.
-
-Introduite par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
-(RO 2013 693).
+Introduite par le ch. I de l’O du 13 fév. 2013 (RO 2013 693). Nouvelle teneur selon le
+ch. I de l’O du 22 janv. 2014, en vigueur depuis le 30 juin 2014 (RO 2014 437).
