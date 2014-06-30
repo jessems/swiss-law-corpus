@@ -3,18 +3,17 @@ jurisdiction: "OW"
 number: "651.214"
 title: "Schonvorschriften über die Fischerei"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/68365/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/68369/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13334"
 format: "pdf"
 ---
 
 651.214
 Schonvorschriften über die Fischerei
-vom 26. November 2012 (Stand 1. Januar 2013)
+vom 26. November 2012 (Stand 1. Juli 2014)
 Das Volkswirtschaftsdepartement des Kantons Obwalden,
-gestützt auf Artikel 2 Buchstabe e der Fischereiverordnung vom 18.
-Dezember 19971),
+gestützt auf Artikel 2 Buchstabe e der Fischereiverordnung vom 18. Dezember 19971),
 beschliesst:
 Art. 1
 
@@ -42,23 +41,18 @@ Felchen (Coregonus spp.)
 5.
 Zander (Sander lucioperca)
 15. April bis 31. Mai
-6.
-Regenbogenforelle (Oncorhynchus mykiss)
-a.
-im Lungerersee
-1. Dezember bis 25. Dezember
+6. * …
 2
 
 Für die einheimischen Krebse (Decapoda) gilt ein uneingeschränktes
 ganzjähriges Fangverbot.
 3
 
-Im Alpnachersee gelten die Schonzeiten gemäss § 18 der
-Ausführungsbestimmungen zur Vereinbarung über die Fischerei im
-Vierwaldstättersee vom 4. Juni 20082).
+Im Alpnachersee gelten die Schonzeiten gemäss § 18 der Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee
+vom 4. Juni 20082).
 
-1
-2
+1)
+2)
 
 GDB 651.21
 GDB 651.311; Absatznummer 4 formlos geändert in Absatznummer 3
@@ -72,8 +66,7 @@ Fangmindestmasse
 
 1
 
-Die nachgenannten Fische müssen von der Kopfspitze bis zu den
-Spitzen der natürlich ausgebreiteten Schwanzflosse mindestens folgende
+Die nachgenannten Fische müssen von der Kopfspitze bis zu den Spitzen der natürlich ausgebreiteten Schwanzflosse mindestens folgende
 Längen aufweisen (Massangaben in Zentimeter):
 1.
 Forellen (Salmo trutta)
@@ -83,17 +76,13 @@ im Sarnersee
 b.
 im Lungerersee
 35
-c.
-in der Sarneraa (Sarnen bis Alpnach, inkl. Wichelsee)
+b1. * im Wichelsee
+35
+c. * in Fliessgewässern
 24
-d.
-in der Engelbergeraa (Eugenisee bis Kantonsgrenze NW) 24
-e.
-im Arnibach, Engelberg (Grenzgewässer OW/NW)
-24
-f.
-in allen übrigen Gewässern
-22
+d. * …
+e. * …
+f. * …
 2.
 Äsche (Thymallus thymallus)
 35
@@ -114,9 +103,7 @@ Aal (Anguilla anguilla)
 50
 2
 
-Im Alpnachersee gelten die Fangmindestmasse gemäss § 19 der
-Ausführungsbestimmungen zur Vereinbarung über die Fischerei im
-Vierwaldstättersee vom 4. Juni 20083).
+Im Alpnachersee gelten die Fangmindestmasse gemäss § 19 der Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee vom 4. Juni 20083).
 Art. 3
 
 Aufhebung bisherigen Rechts
@@ -134,22 +121,26 @@ Inkrafttreten
 Diese Schonvorschriften treten unter dem Vorbehalt der Genehmigung
 durch den Bund5) am 1. Januar 2013 in Kraft.
 
-3
-4
-5
+3)
+4)
+5)
 
 2
 
-GDB 651.31
+GDB 651.311
 OGS 2010, 40
-Vom Eidgenössischen Departement für Umwelt,
-Kommunikation UVEK genehmigt am 22. Januar 2013
+Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK genehmigt am 22. Januar 2013
 
-Verkehr,
+651.214
+Informationen zum Erlass
+Ursprüngliche Fundstelle: OGS 2012, 64
+Ursprüngliches Inkrafttreten: 1. Januar 2013
+geändert durch:
+- Nachtrag vom 26. Mai 2014, vom Eidgenössischen Departement für
+Umwelt, Verkehr, Energie und Kommunikation UVEK genehmigt am 18.
+Juli 2014, in Kraft seit 1. Juli 2014 (OGS 2014, 24)
 
-Energie
-
-und
+3
 
 651.214
 
@@ -165,16 +156,67 @@ Element
 Fundstelle
 
 26.11.2012
+26.05.2014
+26.05.2014
 
 01.01.2013
-
-Erlass
+01.07.2014
+01.07.2014
 
 Erstfassung
+aufgehoben
+eingefügt
 
 OGS 2012, 64
+OGS 2014, 24
+OGS 2014, 24
 
-3
+26.05.2014
+
+01.07.2014
+
+geändert
+
+OGS 2014, 24
+
+26.05.2014
+
+01.07.2014
+
+aufgehoben
+
+OGS 2014, 24
+
+26.05.2014
+
+01.07.2014
+
+aufgehoben
+
+OGS 2014, 24
+
+26.05.2014
+
+01.07.2014
+
+Erlass
+Art. 1 Abs. 1, 6.
+Art. 2 Abs. 1,
+1., b1.
+Art. 2 Abs. 1,
+1., c.
+Art. 2 Abs. 1,
+1., d.
+Art. 2 Abs. 1,
+1., e.
+Art. 2 Abs. 1,
+1., f.
+
+aufgehoben
+
+OGS 2014, 24
+
+4
 
 651.214
 
@@ -190,13 +232,64 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Art. 1 Abs. 1, 6.
+Art. 2 Abs. 1,
+1., b1.
+Art. 2 Abs. 1,
+1., c.
+Art. 2 Abs. 1,
+1., d.
+Art. 2 Abs. 1,
+1., e.
+Art. 2 Abs. 1,
+1., f.
 
 26.11.2012
+26.05.2014
+26.05.2014
 
 01.01.2013
+01.07.2014
+01.07.2014
 
 Erstfassung
+aufgehoben
+eingefügt
 
 OGS 2012, 64
+OGS 2014, 24
+OGS 2014, 24
 
-4
+26.05.2014
+
+01.07.2014
+
+geändert
+
+OGS 2014, 24
+
+26.05.2014
+
+01.07.2014
+
+aufgehoben
+
+OGS 2014, 24
+
+26.05.2014
+
+01.07.2014
+
+aufgehoben
+
+OGS 2014, 24
+
+26.05.2014
+
+01.07.2014
+
+aufgehoben
+
+OGS 2014, 24
+
+5
