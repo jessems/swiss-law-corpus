@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "321.3"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/81173/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/81175/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16434"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Einführungsgesetz zur Schweizerischen
 Strafprozessordnung und zur
 Schweizerischen
 Jugendstrafprozessordnung (EG StPO)
-Vom 10. März 2010 (Stand 1. Januar 2013)
+Vom 10. März 2010 (Stand 1. Juli 2014)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 445 der Schweizerischen Strafprozessordnung (StPO)
@@ -109,10 +109,11 @@ Rechtshilfeangelegenheiten beauftragen.
 2
 
 321.3
+2
+
 In diesen Angelegenheiten kann auch der leitende Jugendanwalt oder
 die leitende Jugendanwältin einen Jugendanwalt oder eine Jugendanwältin oder einen Untersuchungsbeamten oder eine Untersuchungsbeamtin
 beauftragen.
-2
 
 1.4. Allgemeine Verfahrensvorschriften
 § 7
@@ -163,18 +164,19 @@ BGS 511.515.
 3
 
 321.3
+1quater
+
 Bei Informationen, die gestützt auf die Absätze 1 bis und 1ter erfolgen,
 informieren die Strafbehörden die Betroffenen in der Regel gleichzeitig
 mit der Information an die andere Behörde.*
 2
 Vorbehalten bleiben Mitteilungsrechte und -pflichten gemäss anderen Erlassen.
-1quater
-
 § 9bis*
 
 Orientierung der Öffentlichkeit über Strafverfahren nach Bundesrecht
 1
-Die Orientierung der Öffentlichkeit über Strafverfahren nach Bundesrecht richtet sich nach Artikel 74 der Schweizerischen Strafprozessordnung
+Die Orientierung der Öffentlichkeit über Strafverfahren nach Bundesrecht
+richtet sich nach Artikel 74 der Schweizerischen Strafprozessordnung
 (Strafprozessordnung, StPO) vom 5. Oktober 2007 1).
 § 9ter*
 
@@ -227,9 +229,7 @@ Die Anordnung von Zwangsmassnahmen obliegt den Staatsanwälten
 oder Staatsanwältinnen, den Jugendanwälten oder Jugendanwältinnen,
 den Gerichten und im Rahmen der gesetzlichen Befugnisse deren Verfahrensleitung.
 2
-Vorladungen können im Auftrag der Verfahrensleitung durch andere
-Mitarbeitende der Staatsanwaltschaft, der Jugendanwaltschaft und der
-Gerichte ergehen.
+Vorladungen können im Auftrag der Verfahrensleitung durch andere Mitarbeitende der Staatsanwaltschaft, der Jugendanwaltschaft und der Gerichte ergehen.
 3
 Vorbehalten bleiben die gesetzlichen Zuständigkeiten der Polizei.
 § 15
@@ -253,9 +253,8 @@ oder eine Polizeioffizierin der Kantonspolizei Solothurn.
 § 17
 Rechte und Pflichten der Inhaftierten (Art. 235 StPO)
 1
-Soweit der Vollzug der Untersuchungs- und Sicherheitshaft nicht in Artikel 234 und 235 StPO geregelt ist, richten sich die Rechte und Pflichten der
-Inhaftierten nach dem Gesetz über den Vollzug von Freiheitsstrafen, Ersatzfreiheitsstrafen, gemeinnütziger Arbeit, therapeutischen Massnahmen
-und Verwahrung1).
+Soweit der Vollzug der Untersuchungs- und Sicherheitshaft nicht in Artikel 234 und 235 StPO1) geregelt ist, richten sich die Rechte und Pflichten
+der Gefangenen nach dem Gesetz über den Justizvollzug (Justizvollzugsgesetz) vom 13. November 20132).*
 § 18
 
 Aussonderung zum Schutz von Berufsgeheimnissen
@@ -270,7 +269,9 @@ Stellung von verdeckten Ermittlerinnen und Ermittlern
 Der Regierungsrat kann die personalrechtliche Stellung von verdeckten
 Ermittlerinnen und Ermittlern regeln. Er kann dabei zum Schutz der verdeckten Ermittler und Ermittlerinnen vom allgemeinen Personalrecht abweichen.
 1)
+2)
 
+SR 312.0.
 BGS 331.11.
 
 5
@@ -296,14 +297,14 @@ Erlassen.
 Antragsrecht der Sozialhilfebehörden und weiterer Behörden bei
 Vernachlässigung von Unterhaltspflichten (Art. 217 StGB)
 1
-Bei Vernachlässigung von Unterhaltspflichten können im Sinne von Artikel 217 Absatz 2 StGB 1) das Departement des Innern, die Vorstehenden der
+Bei Vernachlässigung von Unterhaltspflichten können im Sinne von Artikel 217 Absatz 2 StGB1) das Departement des Innern, die Vorstehenden der
 Oberämter, die Sozialkommissionen der Sozialregionen sowie die Kindesund Erwachsenenschutzbehörden Strafantrag stellen.*
 § 22
 
 Genehmigung von Nichtanhandnahme-, Sistierungs und Einstellungsverfügungen; Rechtsmittel (Art. 310, 314 und 322 StPO)
 1
 Nichtanhandnahme-, Sistierungs- und Einstellungsverfügungen im Vorverfahren gegen erwachsene beschuldigte Personen bedürfen der Genehmigung durch den Oberstaatsanwalt oder die Oberstaatsanwältin. Er oder
-sie kann mit Zustimmung des Regierungsrates diese Aufgabe in einer Weisung an die Leitenden Staatsanwälte und Leitenden Staatsanwältinnen delegieren.
+sie kann mit Zustimmung des Regierungsrates diese Aufgabe in einer Wei sung an die Leitenden Staatsanwälte und Leitenden Staatsanwältinnen delegieren.
 
 1.8. Übertretungsstrafverfahren
 § 23
@@ -359,8 +360,7 @@ Freiheitsstrafen, gemeinnützige Arbeit und Massnahmen
 Für den Vollzug von Freiheitsstrafen, von gemeinnütziger Arbeit und von
 Massnahmen ist bei Erwachsenen das Departement des Innern zuständig.
 2
-Der Vollzug richtet sich nach dem Gesetz über den Vollzug von Freiheitsstrafen, Ersatzfreiheitsstrafen, gemeinnütziger Arbeit, therapeutischen
-Massnahmen und Verwahrung2).
+Der Vollzug richtet sich nach dem Justizvollzugsgesetz 2).*
 3
 Die zuständige Stelle des Departements trifft die in diesem Bereich notwendigen nachträglichen Anordnungen, soweit diese nicht durch das Bundesrecht oder das kantonale Recht ausdrücklich einer anderen Behörde
 vorbehalten werden.
@@ -368,6 +368,8 @@ vorbehalten werden.
 Eintreibung von finanziellen Leistungen (Art. 442 Abs. 3 StPO)
 1
 Die Eintreibung von finanziellen Leistungen, namentlich von Verfahrenskosten, Geldstrafen und Bussen, erfolgt durch die Zentrale Gerichtskasse.
+2
+Der Regierungsrat regelt die Einzelheiten sowie Ausnahmen in einer Verordnung.
 
 1)
 2)
@@ -378,9 +380,6 @@ BGS 331.11.
 7
 
 321.3
-Der Regierungsrat regelt die Einzelheiten sowie Ausnahmen in einer Verordnung.
-2
-
 § 29
 
 Verwertung von Gegenständen und Vermögenswerten
@@ -418,16 +417,16 @@ im Strafbefehlsverfahren (Art. 32 Abs. 2 JStPO)
 1
 Im Einverständnis der Jugendlichen sowie von deren Vertretung kann der
 Jugendanwalt oder die Jugendanwältin in denjenigen Fällen, welche zu einem Strafbefehl führen, eine mündliche Verhandlung ohne förmliche Einvernahme durchführen.
-
-8
-
-321.3
 1.12.3. Vollstreckung
 § 34
 Nachträgliche Entscheide
 1
 Der Jugendanwalt oder die Jugendanwältin ist zuständig für die nachträglichen richterlichen Entscheide und die Vollzugsentscheide.
+8
+
+321.3
 2
+
 In folgenden Fällen ist das Jugendgericht zuständig:
 a)
 Änderung einer Schutzmassnahme gemäss Artikel 12-14 Jugendstrafgesetz in eine Unterbringung und Umwandlung einer offenen
@@ -472,9 +471,6 @@ und 6 JStPO)
 Die Behörde, welche Schutzmassnahmen anordnet, entscheidet über die
 Kostenbeteiligung der oder des Jugendlichen und der Eltern.
 
-9
-
-321.3
 2. Begnadigung
 § 38
 Begnadigungsbehörde
@@ -486,13 +482,17 @@ Strafen in mildere Strafarten umgewandelt werden.
 Das Recht der Begnadigung steht zu:
 a)
 dem Kantonsrat gegen Urteile, durch die eine zwei Jahre übersteigende Freiheitsstrafe ausgesprochen wurde;
+9
+
+321.3
 b)
+
 dem Regierungsrat in allen übrigen Fällen.
+
 § 39
 Legitimation
 1
-Das Begnadigungsgesuch kann von der verurteilten Person, von ihrer gesetzlichen Vertretung und, mit Einwilligung der verurteilten Person, von
-ihrer Verteidigung, ihrem Ehegatten, ihrer Ehegattin, ihrem eingetragenen
+Das Begnadigungsgesuch kann von der verurteilten Person, von ihrer gesetzlichen Vertretung und, mit Einwilligung der verurteilten Person, von ihrer Verteidigung, ihrem Ehegatten, ihrer Ehegattin, ihrem eingetragenen
 Partner oder ihrer eingetragenen Partnerin gestellt werden.
 2
 Die Strafbehörde, welche das Strafurteil oder den Strafbefehl erlassen
@@ -522,13 +522,8 @@ beziehen, der in einem Strafurteil getroffen wurde.
 Im Übrigen regelt der Regierungsrat das Begnadigungsverfahren durch
 Verordnung.
 
-10
-
 3. Aufhebung von bisherigem Recht;
 Inkrafttreten
-
-321.3
-
 § 42
 Aufhebung und Entfernung von Erlassen
 1
@@ -543,6 +538,17 @@ Kantons Solothurn zum Konkordat über die Rechtshilfe und die interkantonale Zus
 Folgender Erlass wird aus der Gesetzessammlung entfernt:
 a)
 Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen vom 5. November 19923).
+1)
+2)
+3)
+
+10
+
+GS 85, 73 (BGS 321.1).
+GS 93, 120 (BGS 329.21).
+GS 93, 122 (BGS 329.22).
+
+321.3
 § 43
 Inkrafttreten
 1
@@ -551,14 +557,6 @@ Dieser Beschluss unterliegt dem fakultativen Referendum.
 Die Referendumsfrist ist am 2. Juli 2010 unbenutzt abgelaufen.
 Inkrafttreten am 1. Januar 2011.
 Publiziert im Amtsblatt vom 5. November 2010.
-
-1)
-2)
-3)
-
-GS 85, 73 (BGS 321.1).
-GS 93, 120 (BGS 329.21).
-GS 93, 122 (BGS 329.22).
 
 11
 
@@ -572,6 +570,8 @@ Beschluss
 25.01.2012
 11.03.2012
 11.03.2012
+13.11.2013
+13.11.2013
 
 12
 
@@ -583,6 +583,8 @@ Inkrafttreten
 01.01.2013
 01.07.2012
 01.07.2012
+01.07.2014
+01.07.2014
 
 Element
 § 9 Abs. 1bis
@@ -592,6 +594,8 @@ Element
 § 31 Abs. 2
 § 9bis
 § 9ter
+§ 17 Abs. 1
+§ 27 Abs. 2
 
 Änderung
 eingefügt
@@ -601,6 +605,8 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
 
 GS Fundstelle
 GS 2011, 28
@@ -610,6 +616,8 @@ GS 2012, 8
 GS 2012, 8
 GS 2012, 16
 GS 2012, 16
+GS 2013, 49
+GS 2013, 49
 
 321.3
 * Änderungstabelle - Nach Artikel
@@ -619,7 +627,9 @@ Element
 § 9 Abs. 1quater
 § 9bis
 § 9ter
+§ 17 Abs. 1
 § 21 Abs. 1
+§ 27 Abs. 2
 § 31 Abs. 2
 
 Beschluss
@@ -628,7 +638,9 @@ Beschluss
 09.11.2011
 11.03.2012
 11.03.2012
+13.11.2013
 25.01.2012
+13.11.2013
 25.01.2012
 
 Inkrafttreten
@@ -637,7 +649,9 @@ Inkrafttreten
 01.03.2012
 01.07.2012
 01.07.2012
+01.07.2014
 01.01.2013
+01.07.2014
 01.01.2013
 
 Änderung
@@ -648,6 +662,8 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 2011, 28
@@ -655,7 +671,9 @@ GS 2011, 28
 GS 2011, 28
 GS 2012, 16
 GS 2012, 16
+GS 2013, 49
 GS 2012, 8
+GS 2013, 49
 GS 2012, 8
 
 13
