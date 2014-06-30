@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "6.4.6.1.4"
 title: "Decreti esecutivi in materia tariffale non inseriti nella Raccolta delle leggi"
 lang: "it"
-version: "2014-04-15"
-source: "https://www.lexfind.ch/tolv/123894/it"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/123899/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22271"
 format: "pdf"
 ---
@@ -461,8 +461,6 @@ DE conc. le convenzioni sottoscritte tra la Clinica Santa Chiara, Locarno e gli 
 - 10 luglio 2012 (BU 2012, 418).
 
 DE conc. le convenzioni sottoscritte tra l’Ospedale Malcantonese, Castelrotto e gli assicuratori
-malattie, per quanto concerne le cure somatiche acute - 10 luglio 2012 (BU 2012, 419).
-DE conc. le convenzioni sottoscritte tra l’Ospedale Malcantonese, Castelrotto e gli assicuratori
 malattie, per quanto concerne le cure psichiatriche - 19 settembre 2012 (BU 2012, 511).
 DE conc. le convenzioni sottoscritte tra la Clinica Santa Croce, Orselina e gli assicuratori malattie 19 settembre 2012 (BU 2012, 513).
 DE conc. le convenzioni sottoscritte tra la Clinica psichiatrica cantonale, Mendrisio e gli
@@ -478,8 +476,6 @@ DE conc. la convenzione tariffale tra il gruppo Helsana Assicurazioni SA (Helsan
 Sansan, Avanex, Maxi.ch, Indivo) e il Centro dialisi Dialogo SA, per la remunerazione di
 prestazioni di dialisi - 14 maggio 2013 (BU 2013, 292).
 DE conc. le convenzioni sottoscritte tra la Clinica Santa Croce, Orselina e gli assicuratori malattie 14 maggio 2013 (BU 2013, 293).
-DE conc. le convenzioni sottoscritte tra l’Ospedale Malcantonese, Castelrotto e gli assicuratori
-malattie, per quanto concerne le cure somatico acute - 28 maggio 2013 (BU 2013, 345).
 DE conc. le convenzioni sottoscritte tra l’Organizzazione sociopsichiatrica cantonale, Mendrisio e
 gli assicuratori malattie, per degenze presso la Clinica psichiatrica cantonale - 25 giugno 2013 (BU
 2013, 363).
@@ -489,7 +485,7 @@ DE conc. la convenzione tariffale tra la Cooperativa di acquisti Helsana, Sanita
 Ingrado, Lugano, per la remunerazione di contributi per la cura ambulatoriale di pazienti
 tossicodipendenti mediante terapie controllate dal medico con prescrizione di medicamenti
 sostitutivi - 25 giugno 2013 (BU 2013, 365).
-DE conc. la convenzione trariffale tra la Cooperativa di acquisti Helsana, Sanitas, CPT (HSK) e
+DE conc. la convenzione tariffale tra la Cooperativa di acquisti Helsana, Sanitas, CPT (HSK) e
 Comunità familiare (Antenna Icaro), Lugano, per la remunerazione di contributi per la cura
 ambulatoriale di pazienti tossicodipendenti mediante terapie controllate dal medico con
 prescrizione di medicamenti sostitutivi - 25 giugno 2013 (BU 2013, 366).
@@ -500,10 +496,10 @@ DE conc. la convenzione tariffale tra il gruppo Helsana Assicurazioni SA (Helsan
 Sansan, Avanex, Maxi.ch, Indivo) e l’Ente Ospedaliero Cantonale, per il trattamento di casi e la
 remunerazione di prestazioni non disciplinate da SwissDRG in relazione al trapianto di cellule
 staminali ematopoietiche - 25 giugno 2013 (BU 2013, 367).
-
 DE conc. le convenzioni sottoscritte tra la Clinica Santa Chiara, Locarno e gli assicuratori malattie
 - 10 settembre 2013 (BU 2013, 425).
 DE conc. le convenzioni sottoscritte tra la Clinica Sant’Anna, Sorengo e gli assicuratori malattie 26 novembre 2013 (BU 2014, 25).
+
 DE conc. le convenzioni sottoscritte tra la Clinica Ars Medica, Gravesano e gli assicuratori malattie
 - 26 novembre 2013 (BU 2014, 26).
 DE conc. le convenzioni sottoscritte tra l’Ente ospedaliero cantonale (EOC) e gli assicuratori
@@ -513,6 +509,21 @@ DE conc. le convenzioni sottoscritte tra la Clinica Hildebrand, Brissago e gli a
 DE conc. la convenzione tariffale tra la Cooperativa di acquisti Helsana, Sanitas, CPT e l’Ente
 ospedaliero cantonale per la remunerazione di prestazioni di riabilitazione agli arti inferiori - 15
 aprile 2014 (BU 2014, 279).
+DE conc. le convenzioni sottoscritte tra l’Ospedale Malcantonese, Castelrotto e gli assicuratori
+malattie, per quanto concerne le cure somatico acute - 6 maggio 2014 (BU 2014, 305).
+DE conc. la tariffa provvisionale a partire dal 1° gennaio 2012 applicabile alla Hirslanden Klinik Im
+Park, Zurigo - 6 maggio 2014 (BU 2014, 306).
+DE conc. le convenzioni sottoscritte tra i fisioterapisti rappresentati dall’Associazione svizzera dei
+fisioterapisti indipendenti (ASPI) e tarifsuisse - 6 maggio 2014 (BU 2014, 307).
+DE conc. l’accordo sottoscritto tra la Clinica Fondazione Varini, Orselina e gli assicuratori malattie
+Assura e Supra, per quanto concerne la convenzione tariffale applicabile dal 1° gennaio 2014 - 4
+giugno 2014 (BU 2014, 416).
+DE conc. gli accordi tariffali per l’anno 2014 sottoscritti tra la Clinica Santa Chiara, Locarno e
+tarifsuisse, Assura e Supra - 1° luglio 2014 (BU 2014, 419).
+DE conc. le convenzioni sottoscritte tra l’Ordine dei Medici del Cantone Ticino (OMCT) e la
+Cooperativa di acquisti Helsana-Sanitas-CPT (HSK), per quanto attiene al valore del punto
+TarMed per le prestazioni ambulatoriali dei medici liberi professionisti - 11 novembre 2014 (BU
+2014, 552).
 
 NB: I seguenti DE non sono inseriti nella Raccolta leggi, il testo completo può essere richiesto
 all’Ufficio della legislazione e delle pari opportunità e della trasparenza a Bellinzona - tel.
