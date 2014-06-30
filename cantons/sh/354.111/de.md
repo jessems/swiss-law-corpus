@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "354.111"
 title: "Polizeiverordnung"
 lang: "de"
-version: "2013-11-01"
-source: "https://www.lexfind.ch/tolv/73599/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/73601/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14565"
 format: "pdf"
 ---
@@ -647,7 +647,7 @@ zuständigen Departement mit Busse bestraft.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2014
+1/2015
 
 13
 
@@ -692,22 +692,20 @@ wegen ordnungswidrigen Gebrauchs
 Bei Wegweisung/Fernhaltung:
 – mündliche (erstmalige) Anordnung
 – schriftliche Verfügung
+§ 33a
+Private Grossveranstaltungen
+
+14
 
 120 Franken
 kostenlos
 300 Franken
 
-§ 34
-Leichtfertiges
-Handeln oder
-besondere polizeiliche Leistungen
+16)
 
-14
-
-1 Zum Ersatz der Kosten wird in der Regel verpflichtet, wer nach
-Art. 28a PolG leichtfertig polizeiliche Massnahmen verursacht oder
-12)
-besondere polizeiliche Leistungen beansprucht.
+1 Die Schaffhauser Polizei kann Kostenersatz verlangen, wenn
+durch private Grossveranstaltungen ausserordentliche Polizeiein1)
+sätze gemäss Art. 26 PolG notwendig werden.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -715,7 +713,24 @@ Polizeiverordnung (PolV)
 
 354.111
 
-2 Leichtfertig verursachte polizeiliche Massnahmen liegen vor,
+2 Bei privaten Grossveranstaltungen, die ganz oder teilweise im öffentlichen Interesse liegen oder einem ideellen Zweck dienen, kann
+der Kostenersatz herabgesetzt oder ganz erlassen werden.
+3 Bei bewilligten Veranstaltungen, die der Ausübung des verfassungsmässig garantierten Demonstrationsrechts dienen, werden
+den Veranstaltern keine Kosten auferlegt, sofern sie nicht vorsätzlich oder grobfahrlässig gegen Auflagen der Bewilligung verstossen
+haben.
+4 Die Kosten für den Ordnungs- und Sicherheitsdienst bestimmen
+sich nach der geleisteten Einsatzzeit. Die ersten 12 Mann-Stunden
+inklusive Sachaufwand sind kostenlos. Für jede weitere volle Stunde richtet sich der Kostentarif für Personen- und Sachaufwand
+nach § 34 PolV.
+
+§ 34
+1 Zum Ersatz der Kosten wird in der Regel verpflichtet, wer nach
+Leichtfertiges
+Art. 28a PolG leichtfertig polizeiliche Massnahmen verursacht oder Handeln oder
+12)
+besondere polibesondere polizeiliche Leistungen beansprucht.
+zeiliche Leis2 Leichtfertig verursachte polizeiliche Massnahmen liegen vor,
+tungen
 wenn die betroffene Person einen Polizeieinsatz durch ihre vorsätzliche oder fahrlässige Handlungsweise zu verantworten hat.
 3 Besondere polizeiliche Leistungen stellen Aufwendungen dar,
 welche entweder nicht zum polizeilichen Grundauftrag (Sicherheit
@@ -746,31 +761,10 @@ pro Mitarbeiter
 Chauffeurdienste)
 und Stunde
 120 Franken
-– Ausnahmetransporte
-erste Stunde (pauschal) 240 Franken
-jede weitere Stunde
-pro Mitarbeiter
-120 Franken
-– Fahrzeugentschädigung
-pro Kilometer
-2 Franken
-– Motorboot
-pro Betriebsstunde
-150 Franken
-5
-Andere hier nicht aufgeführte Arbeiten bzw. Leistungen sowie allfällige Materialkosten werden dem Verursacher bzw. der Verursacherin nach effektivem Aufwand in Rechnung gestellt.
-
-IX. Schluss- und Übergangsbestimmungen
-§ 35
-Die Verordnung zum Bundesgesetz über den Strassenverkehr Änderungen
-8)
-(Kantonale Strassenverkehrsverordnung) vom 7. Juli 1992 wird bisherigen
-Rechts
-wie folgt geändert:
 
 Schaffhauser Rechtsbuch 1997
 
-1/2014
+1/2015
 
 15
 
@@ -778,6 +772,37 @@ Schaffhauser Rechtsbuch 1997
 
 Polizeiverordnung (PolV)
 
+–
+
+Ausnahmetransporte
+
+erste Stunde (pauschal)
+jede weitere Stunde
+pro Mitarbeiter
+
+240 Franken
+120 Franken
+
+–
+
+Fahrzeugentschädigung
+pro Kilometer
+2 Franken
+– Motorboot
+pro Betriebsstunde
+150 Franken
+5 Andere hier nicht aufgeführte Arbeiten bzw. Leistungen sowie allfällige Materialkosten werden dem Verursacher bzw. der Verursacherin nach effektivem Aufwand in Rechnung gestellt.
+
+IX. Schluss- und Übergangsbestimmungen
+§ 35
+Änderungen
+bisherigen
+Rechts
+
+Die Verordnung zum Bundesgesetz über den Strassenverkehr
+8)
+(Kantonale Strassenverkehrsverordnung) vom 7. Juli 1992 wird
+wie folgt geändert:
 § 3 Abs. 2
 2
 Im Rahmen der Zusammenarbeitsvereinbarungen mit der
@@ -800,17 +825,23 @@ für private Sicherheitsdienstleistungen
 11)
 
 Bewilligungen, welche vor Inkrafttreten der Änderung vom 22. Oktober 2013 dieser Verordnung erteilt worden sind, gelten vom Zeitpunkt ihrer Ausstellung an für die Dauer von drei Jahren.
+
 § 37
-
-Inkrafttreten und
-Aufhebung bisherigen Rechts
-
-Diese Verordnung tritt am 1. November 2012 in Kraft.
-9)
-Sie ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
-3 Sie ersetzt die kantonale Polizeiverordnung (PoV) vom 22. Oktober 2002.
 1
-2
+Diese Verordnung tritt am 1. November 2012 in Kraft.
+Inkrafttreten und
+Aufhebung bis- 2 Sie ist im Amtsblatt zu veröffentlichen 9) und in die kantonale Geherigen Rechts
+setzessammlung aufzunehmen.
+
+16
+
+Schaffhauser Rechtsbuch 1997
+
+Polizeiverordnung (PolV)
+
+354.111
+
+3 Sie ersetzt die kantonale Polizeiverordnung (PoV) vom 22. Oktober 2002.
 
 Fussnoten:
 1)
@@ -823,6 +854,12 @@ Fussnoten:
 8)
 9)
 10)
+11)
+12)
+13)
+14)
+15)
+16)
 
 SHR 354.100.
 SR 312.0.
@@ -835,25 +872,26 @@ SHR 741.011.
 Amtsblatt 2012, S. 1567.
 Aufgehoben durch RRB vom 22. Oktober 2013, in Kraft getreten am
 1. November 2013 (Amtsblatt 2013, S. 1547).
-11) Eingefügt durch RRB vom 22. Oktober 2013, in Kraft getreten am
+Eingefügt durch RRB vom 22. Oktober 2013, in Kraft getreten am
 1. November 2013 (Amtsblatt 2013, S. 1547).
-
-16
+Fassung gemäss RRB vom 22. Oktober 2013, in Kraft getreten am
+1. November 2013 (Amtsblatt 2013, S. 1547).
+SHR 172.201.
+SR 943.02.
+SHR 311.100.
+Eingefügt durch RRB vom 1. Juli 2014, in Kraft getreten am 1. Juli
+2014 (Amtsblatt 2014, S. 975).
 
 Schaffhauser Rechtsbuch 1997
 
-Polizeiverordnung (PolV)
+1/2015
+
+17
 
 354.111
 
-12) Fassung gemäss RRB vom 22. Oktober 2013, in Kraft getreten am
-1. November 2013 (Amtsblatt 2013, S. 1547).
-13) SHR 172.201.
-14) SR 943.02.
-15) SHR 311.100.
+18
+
+Polizeiverordnung (PolV)
 
 Schaffhauser Rechtsbuch 1997
-
-1/2014
-
-17
