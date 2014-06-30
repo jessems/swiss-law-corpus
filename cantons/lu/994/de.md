@@ -3,436 +3,236 @@ jurisdiction: "LU"
 number: "994"
 title: "Verordnung über die Verwendung der Lotteriegelder"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/61451/de"
+version: "2014-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/994/versions/2720/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11613"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 994
-Verordnung
-über die Verwendung der Lotteriegelder
+994
+
+Verordnung<br>über die Verwendung der Lotteriegelder
+
 (Lotteriegelderverordnung)
-vom 28. November 2006* (Stand 1. August 2012)
+
+vom 28.11.2006 (Stand 01.07.2014)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 8b Absatz 6 des Lotteriegesetzes vom 12. Mai 1986 1,
+
+gestützt auf § 8b Absatz 6 des Lotteriegesetzes vom 12. Mai 1986[^1],
+
 auf Antrag des Justiz- und Sicherheitsdepartementes,
+
 beschliesst:
 
-I. Beiträge
-1. Beiträge für kulturelle Belange
-§1
+# 1 Beiträge
 
-Grundsätze
+## 1.1 Beiträge für kulturelle Belange
 
-1
+###### § 1 Grundsätze
 
-Es können Beiträge an Bestrebungen von künstlerischem Wert von Kulturschaffenden
-und Kulturorganisationen geleistet werden. Neben der Förderung des Kulturschaffens ist
-die Vermittlung von kulturellen Werken an ein möglichst grosses Publikum und an die
-verschiedensten Bevölkerungsgruppen wichtig.
-2
+<sup>1</sup> Es können Beiträge an Bestrebungen von künstlerischem Wert von Kulturschaffenden und Kulturorganisationen geleistet werden. Neben der Förderung des Kulturschaffens ist die Vermittlung von kulturellen Werken an ein möglichst grosses Publikum und an die verschiedensten Bevölkerungsgruppen wichtig.
 
-Der Kanton kann mit Lotteriegeldern kulturelle Werke erwerben.
+<sup>2</sup> Der Kanton kann mit Lotteriegeldern kulturelle Werke erwerben.
 
-* G 2006 365
-1
-SRL Nr. 991
+###### § 2 Kriterien
 
-2
+<sup>1</sup> Bei der Leistung von Beiträgen sind insbesondere folgende Kriterien zu berücksichtigen:
 
-§2
+- a. kulturelle und künstlerische Qualität, welche sich vor allem in der herausragenden Gestaltung, im eigenständigen Ausdruck und in der originellen Darstellung eines Projekts zeigt,
+- b. Aktualität und Innovation, die sich in neuen Wegen, Formen und Inhalten eines Projekts ausdrücken,
+- c. Professionalität, die aus dem Erfahrungs- und Leistungsausweis von Kulturschaffenden und der Kontinuität und Ernsthaftigkeit ihres Schaffens ersichtlich ist,
+- d. Wirkung und Resonanz der Kulturvermittlung, welche insbesondere an der kompetenten Organisation und Öffentlichkeitsarbeit der Kulturveranstalterinnen und ‑veranstalter sowie an Besucherzahl, Besucherherkunft, Reichweite und Medienecho gemessen werden,
+- e. kulturelle Vielfalt, welche durch Projekte in verschiedenen Bevölkerungskreisen, Regionen und kulturellen Gebieten gefördert wird.
 
-Nr. 994
-Kriterien
+<sup>2</sup> Nicht zulässig sind Beiträge an
 
-1
+- a. kommerziell ausgerichtete Projekte und Institutionen,
+- b. Kulturschaffende in Ausbildung oder an deren Ausbildung,
+- c. lokale Vereinsanlässe,
+- d. ausschliesslich von Laien getragene Kulturprojekte.
 
-Bei der Leistung von Beiträgen sind insbesondere folgende Kriterien zu berücksichtigen:
-a. kulturelle und künstlerische Qualität, welche sich vor allem in der herausragenden
-Gestaltung, im eigenständigen Ausdruck und in der originellen Darstellung eines
-Projekts zeigt,
-b. Aktualität und Innovation, die sich in neuen Wegen, Formen und Inhalten eines
-Projekts ausdrücken,
-c. Professionalität, die aus dem Erfahrungs- und Leistungsausweis von Kulturschaffenden und der Kontinuität und Ernsthaftigkeit ihres Schaffens ersichtlich ist,
-d. Wirkung und Resonanz der Kulturvermittlung, welche insbesondere an der kompetenten Organisation und Öffentlichkeitsarbeit der Kulturveranstalterinnen und
--veranstalter sowie an Besucherzahl, Besucherherkunft, Reichweite und Medienecho
-gemessen werden,
-e. kulturelle Vielfalt, welche durch Projekte in verschiedenen Bevölkerungskreisen,
-Regionen und kulturellen Gebieten gefördert wird.
+## 1.2 … \*
 
-2
+###### § 3 \* …
 
-Nicht zulässig sind Beiträge an
-a. kommerziell ausgerichtete Projekte und Institutionen,
-b. Kulturschaffende in Ausbildung oder an deren Ausbildung,
-c. lokale Vereinsanlässe,
-d. ausschliesslich von Laien getragene Kulturprojekte.
+###### § 4 \* …
 
-2. Beiträge für sportliche Belange
-§3
+###### § 5 \* …
 
-Grundsätze
-Es können Beiträge für die sportliche Betätigung der Jugend und den Amateursport
-beziehungsweise den Breitensport geleistet werden.
-1
+###### § 6 \* …
 
-2
+###### § 7 \* …
 
-Unterstützt werden können der Sportbetrieb, der Kauf von Sportgeräten und Sportmaterial, die Erstellung oder Erneuerung von Sportanlagen sowie Sportveranstaltungen.
+## 1.3 Beiträge für Projekte der ausserschulischen Jugendförderung und der Elternbildung
 
-3
+###### § 8 Grundsatz
 
-Die Beitragsempfängerinnen und -empfänger müssen über ihre Vereins- oder Verbandszugehörigkeit grundsätzlich der Swiss Olympic Association (SOA) angeschlossen
-sein.
+<sup>1</sup> Es können Beiträge an gemeindeübergreifende Projekte der ausserschulischen Jugendförderung und der Elternbildung geleistet werden.
 
-Nr. 994
+###### § 9 Kriterien
 
-§4
+<sup>1</sup> Für die Unterstützung von Jugendprojekten wird die aktive Beteiligung von Jugendlichen aus verschiedenen Gemeinden vorausgesetzt.
 
-3
-Kriterien für Beiträge an den Sportbetrieb
+<sup>2</sup> Elternbildungsangebote müssen durch professionelle Institutionen der ausserschulischen Jugendarbeit erbracht werden.
 
-1
+## 1.4 Beiträge für Projekte der Denkmalpflege
 
-Sportverbänden und ähnlichen Sportorganisationen können für folgende Aktivitäten
-und Sportbetriebskosten Beiträge ausgerichtet werden:
-a. Aus- und Weiterbildungskurse,
-b. Kurse für Instruktorinnen und Instruktoren, Trainerinnen und Trainer, Leiterinnen
-und Leiter, Administratorinnen und Administratoren, Schieds- und Kampfrichterinnen und -richter,
-c. Trainingsangebote für Juniorinnen und Junioren (mehrmals pro Woche).
-2
+###### § 10 Grundsatz
 
-Für die folgenden Aktivitäten und Aufwendungen können Sportvereinen und Sportverbänden zusätzlich Beiträge ausgerichtet werden:
-a. Sportanlässe und Aktionen zur Förderung des Breitensports,
-b. Unterhalt von Sportanlagen sowie Anlagenfremdmieten.
-3
+<sup>1</sup> Es können Beiträge an den Unterhalt und die Erneuerung von Kulturdenkmälern geleistet werden, welche nicht nach kantonalem Recht unter Schutz gestellt wurden.
 
-Der Sportbetriebsbeitrag ergibt sich aus einem Beitrag pro Mitglied, das dem Verband
-gemeldet ist. Bei gesteigertem Trainingsaufwand kann der Beitrag erhöht werden.
-4
+###### § 11 Kriterien
 
-Zusätzlich kann Sportvereinen und -verbänden ein Beitrag pro Mannschaft ausgerichtet
-werden, sofern sie an Verbandsmeisterschaften teilnehmen.
-5
+<sup>1</sup> Bei der Leistung von Beiträgen sind insbesondere folgende Kriterien zu berücksichtigen:
 
-Für Aktionen zur Förderung des Breitensports können auch Nichtsportorganisationen
-Beiträge ausgerichtet werden.
-6
-Nicht zulässig sind Beiträge für
-a. Militär- und Polizeikurse,
-b. die Schuldentilgung,
-c. Sportveranstaltungen, die von touristischen Vereinen organisiert werden und deren
-Hauptzweck die Förderung des Fremdenverkehrs ist,
-d. Aktivitäten, die eine unzumutbare Belastung für die Bevölkerung und die Umwelt
-verursachen,
-e. Tätigkeiten mit grossen gesundheitlichen Risiken.
+- a. künstlerische Bedeutung des Kulturdenkmals,
+- b. wissenschaftliche Bedeutung des Kulturdenkmals,
+- c. typologische Bedeutung des Kulturdenkmals,
+- d. Nachhaltigkeit der Massnahme.
 
-§5
+## 1.5 Beiträge für den Natur- und Landschaftsschutz sowie den Umweltschutz
 
-Kriterien für Beiträge an den Kauf von Sportgeräten und Sportmaterial
+###### § 12 Grundsatz
 
-1
+<sup>1</sup> Es können Beiträge an Gemeinden, an Vereinigungen und Organisationen für den Natur- und Landschaftsschutz und für den Umweltschutz sowie an Private geleistet werden.
 
-Je nach Art der Sportgeräte und des Sportmaterials können Beiträge ausgerichtet werden für:
-a. Primärsportgeräte: Sportgeräte, die für die Ausübung des Sports zwingend sind,
-b. Sekundärsportgeräte: Sportgeräte, die als Ergänzung dienen (z.B. Fitnessgeräte),
-c. Hilfsmittel: wie Computer, Trainingsbücher, Ballwagen, Begleitboote,
-d. Geräte einer Anlage und Wartungsgeräte: wie Rasenmäher, Materialschränke,
-Trainerbank, Platzbeleuchtung, Zeitmessung, Eckfahnen, Stangen, Banden.
-2
+###### § 13 Kriterien
 
-Nicht zulässig sind Beiträge für:
-a. persönliche Ausrüstungsgegenstände: wie Schuhe aller Art, Ski-Ausrüstungen,
-Tennisschläger, Sportbekleidung,
-b. Verbrauchsmaterial: wie Bälle, Pucks oder Harz,
+<sup>1</sup> Beiträge können geleistet werden für
 
-4
+- a. die Erhaltung, Verbesserung oder Neuschaffung von Lebensräumen einheimischer Tiere und Pflanzen,
+- b. \* wissenschaftliche Untersuchungen, Informationstätigkeiten, Umweltberatung und Projekte im Bereich der nachhaltigen Entwicklung,
+- c. den Erwerb von Grundstücken oder dinglichen Rechten, sofern dieser einem Zweck nach den Unterabsätzen a oder b dient.
 
-Nr. 994
+## 1.6 Beiträge für wissenschaftliche, gemeinnützige und soziale Projekte und Institutionen von allgemeinem Interesse
 
-c. administrative Auslagen: etwa für Kuverts, Briefpapier, Werbung oder das Vereinsorgan,
-d. Preise: wie Pokale, Gutscheine, Medaillen.
+###### § 14
 
-§6
+<sup>1</sup> Das zu unterstützende Projekt oder die zu unterstützende Institution muss sich innerhalb der allgemeinen sozialpolitischen Zielsetzungen des Kantons bewegen.
 
-Kriterien für Beiträge an Sportanlagen
+<sup>2</sup> Investitionsbeiträge werden nur in Ausnahmefällen und nur kantonalen Institutionen gewährt.
 
-1
+<sup>3</sup> Beiträge an wissenschaftliche Arbeiten sind nur zulässig, wenn es sich um angewandte Forschung im wissenschaftlichen Bereich handelt.
 
-Es können Beiträge für Neu-, Um- und Anbauten sowie für Sanierungen von Sportanlagen und deren Nebengebäude ausgerichtet werden.
+<sup>4</sup> Die direkte Unterstützung von Privatpersonen ist ausgeschlossen.
 
-2
+## 1.7 Beiträge für die Katastrophenhilfe, die humanitäre Hilfe und für Projekte der Entwicklungszusammenarbeit
 
-Gesuchstellerinnen und Gesuchsteller können Sportvereine oder -verbände, Gemeinden
-oder privatrechtlich organisierte Interessierte (Genossenschaften, Aktiengesellschaften
-u.Ä.) sein.
-3
+###### § 15
 
-Nicht zulässig sind Beiträge für
-a. Anlagen oder Anlagenteile, die rein kommerziellen Zwecken oder jedenfalls keinen
-sportlichen Zwecken dienen,
-b. die Schuldentilgung,
-c. Sportanlagen der öffentlichen Hand, wenn mit der Realisierung des Bauvorhabens
-bereits vor der Bewilligung durch die kantonale Sportkommission begonnen wurde 2.
+<sup>1</sup> Es können namentlich kantonale Organisationen oder Organisationen mit einem direkten Bezug zum Kanton Luzern mit Beiträgen unterstützt werden. In der Entwicklungszusammenarbeit können weitere, gesamtschweizerisch tätige Organisationen berücksichtigt werden, wenn sie mit dem Gütesiegel der schweizerischen Fachstelle für gemeinnützige, Spenden sammelnde Organisationen (Zewo) ausgezeichnet wurden. Bei der humanitären Hilfe im Katastrophenfall kommen die Beiträge in erster Linie dem Internationalen Roten Kreuz, der Glückskette und der Caritas zugute.
 
-§7
+<sup>2</sup> Bei den Projektbeiträgen ist bezüglich Projektthemen und geografischer Verteilung auf einen Ausgleich zu achten.
 
-Kriterien für Beiträge an Sportveranstaltungen
+<sup>3</sup> Nicht zulässig sind Beiträge an
 
-Bei der Leistung von Beiträgen an Sportveranstaltungen sind insbesondere folgende
-Kriterien zu berücksichtigen:
-a. das Budget,
-b. die Anzahl teilnehmender Mannschaften oder Personen,
-c. die mindestens regionale, die nationale oder die internationale Bedeutung des
-Anlasses.
+- a. gewinnorientierte Organisationen,
+- b. einzelne Vereine,
+- c. Privatpersonen.
 
-3. Beiträge für Projekte der ausserschulischen Jugendförderung
-und der Elternbildung
-§8
+## 1.8 Beiträge für Projekte der Berglandwirtschaft und der Förderung von Randregionen
 
-Grundsatz
-Es können Beiträge an gemeindeübergreifende Projekte der ausserschulischen Jugendförderung und der Elternbildung geleistet werden.
+###### § 16
 
-§9
+<sup>1</sup> Die Zusprechung von Beiträgen für Projekte der Berglandwirtschaft und der Förderung von Randregionen richtet sich nach der Verordnung über den Gebirgshilfefonds für Strukturverbesserungen vom 22. Oktober 2002[^2].
 
-Kriterien
-Für die Unterstützung von Jugendprojekten wird die aktive Beteiligung von Jugendlichen aus verschiedenen Gemeinden vorausgesetzt.
+## 1.9 Beiträge für die Promotion des Kantons Luzern \*
 
-1
+###### § 16a \*
 
-2
+<sup>1</sup> Es können Beiträge geleistet werden für nicht rein kommerzielle Auftritte des Kantons oder seiner Regionen an Veranstaltungen, welche bezwecken, die Eigenheiten des Kantons, insbesondere dessen Kultur, in der Öffentlichkeit bekannt zu machen und das Interesse daran zu fördern (z.B. Auftritte als Gastkanton an Messen und Veranstaltungen).
 
-Eingefügt durch Änderung vom 3. Juli 2012, in Kraft seit dem 1. August 2012 (G 2012 184).
+# 2 Verfahren
 
-Nr. 994
+###### § 17 Beitragsgesuche
 
-5
+<sup>1</sup> Gesuche für Beiträge aus Lotteriegeldern sind beim fachlich zuständigen Departement einzureichen.
 
-2
+<sup>2</sup> Dem Gesuch sind alle sachdienlichen Unterlagen, mindestens aber ein Kostenvoranschlag und ein Finanzierungsplan beizulegen. Es ist anzugeben, an welche weiteren Stellen in der gleichen Sache Beitragsgesuche gerichtet wurden.
 
-Elternbildungsangebote müssen durch professionelle Institutionen der ausserschulischen Jugendarbeit erbracht werden.
+<sup>3</sup> Das zuständige Departement prüft die Unterlagen auf Vollständigkeit und kann weitere Unterlagen wie Statuten, Jahresrechnungen, Pläne oder Verträge einverlangen.
 
-4. Beiträge für Projekte der Denkmalpflege
-§ 10
+<sup>4</sup> Es kann im Weiteren ein Evaluationskonzept, ein Qualitätssystem oder ein Konzept über die Berichterstattung verlangen.
 
-Grundsatz
+###### § 18 Nachträgliche Gesuche
 
-Es können Beiträge an den Unterhalt und die Erneuerung von Kulturdenkmälern geleistet werden, welche nicht nach kantonalem Recht unter Schutz gestellt wurden.
+<sup>1</sup> Auf Gesuche, die gestellt werden, nachdem das zu unterstützende Projekt bereits in Angriff genommen wurde, wird nicht eingetreten.
 
-§ 11
+###### § 19 Investitionsbeiträge für Bauten und Anlagen
 
-Kriterien
+<sup>1</sup> Beiträge für Bauten und Anlagen werden in der Regel gestützt auf den Kostenvoranschlag, der als Kostendach gilt, zugesichert.
 
-Bei der Leistung von Beiträgen sind insbesondere folgende Kriterien zu berücksichtigen:
-a. künstlerische Bedeutung des Kulturdenkmals,
-b. wissenschaftliche Bedeutung des Kulturdenkmals,
-c. typologische Bedeutung des Kulturdenkmals,
-d. Nachhaltigkeit der Massnahme.
+<sup>2</sup> Beiträge werden unter dem Vorbehalt zugesichert, dass alle notwendigen Bewilligungen und Zustimmungen des eidgenössischen, des kantonalen und des kommunalen Rechts eingeholt und erteilt werden.
 
-5. Beiträge für den Natur- und Landschaftsschutz sowie den
-Umweltschutz
-§ 12
+<sup>3</sup> Nach Abschluss der Arbeiten ist der zuständigen Behörde die detaillierte Bauabrechnung vorzulegen. Der Beitrag wird gestützt auf die Bauabrechnung und allfällige weitere Abklärungen durch das zuständige Departement definitiv festgelegt.
 
-Grundsatz
-Es können Beiträge an Gemeinden, an Vereinigungen und Organisationen für den
-Natur- und Landschaftsschutz und für den Umweltschutz sowie an Private geleistet
-werden.
+<sup>4</sup> Der Beitrag kann nach Massgabe des Baufortschritts gestützt auf Teilabrechnungen in Teilbeträgen ausgerichtet werden. In diesem Fall ist ein genügend grosser Restbetrag bis zur Schlussabrechnung zurückzubehalten.
 
-§ 13
+###### § 20 Beiträge für Veranstaltungen
 
-Kriterien
-Beiträge können geleistet werden für
-a. die Erhaltung, Verbesserung oder Neuschaffung von Lebensräumen einheimischer
-Tiere und Pflanzen,
-b. wissenschaftliche Untersuchungen, Informationstätigkeiten, Umweltberatung und
-Projekte im Bereich der nachhaltigen Entwicklung, 3
-c. den Erwerb von Grundstücken oder dinglichen Rechten, sofern dieser einem Zweck
-nach den Unterabsätzen a oder b dient.
+<sup>1</sup> Beiträge für Veranstaltungen werden in der Form eines festen Beitrags oder einer Defizitgarantie gewährt. Unter gleichzeitiger Bestimmung eines Maximalbetrags kann die Übernahme eines prozentualen Anteils am Defizit zugesichert werden.
 
-3
+<sup>2</sup> Nach Abschluss der Veranstaltung ist dem in der Beitragszusicherung genannten zuständigen Departement die Abrechnung vorzulegen. Der Beitrag wird gestützt auf die Abrechnung und allfällige weitere Abklärungen durch das Departement definitiv festgelegt.
 
-Fassung gemäss Änderung vom 3. Juli 2012, in Kraft seit dem 1. August 2012 (G 2012 184).
+###### § 21 Auszahlung der Beiträge
 
-6
+<sup>1</sup> Das zuständige Departement überprüft die Einhaltung allfälliger Bedingungen und Auflagen und beauftragt anschliessend die zuständige Rechnungsstelle mit der Beitragsauszahlung.
 
-Nr. 994
+###### § 22 Kontrolle
 
-6. Beiträge für wissenschaftliche, gemeinnützige und soziale
-Projekte und Institutionen von allgemeinem Interesse
-§ 14
-1
-Das zu unterstützende Projekt oder die zu unterstützende Institution muss sich innerhalb der allgemeinen sozialpolitischen Zielsetzungen des Kantons bewegen.
-2
+<sup>1</sup> Das zuständige Departement sorgt für die Überprüfung der zweckmässigen Verwendung der gewährten Beiträge.
 
-Investitionsbeiträge werden nur in Ausnahmefällen und nur kantonalen Institutionen
-gewährt.
-3
-Beiträge an wissenschaftliche Arbeiten sind nur zulässig, wenn es sich um angewandte
-Forschung im wissenschaftlichen Bereich handelt.
-4
+<sup>2</sup> Es ist zur Überprüfung aller subventionierten Projekte, Objekte und Veranstaltungen befugt und kann von den Beitragsempfängerinnen und -empfängern die Vorlage aller zweckdienlichen Unterlagen verlangen.
 
-Die direkte Unterstützung von Privatpersonen ist ausgeschlossen.
+<sup>3</sup> Vorbehalten bleiben die Vorschriften über die Finanzkontrolle.
 
-7. Beiträge für die Katastrophenhilfe, die humanitäre Hilfe und
-für Projekte der Entwicklungszusammenarbeit
-§ 15
-1
+###### § 23 Rückforderung von Beiträgen
 
-Es können namentlich kantonale Organisationen oder Organisationen mit einem direkten Bezug zum Kanton Luzern mit Beiträgen unterstützt werden. In der Entwicklungszusammenarbeit können weitere, gesamtschweizerisch tätige Organisationen berücksichtigt werden, wenn sie mit dem Gütesiegel der schweizerischen Fachstelle für
-gemeinnützige, Spenden sammelnde Organisationen (Zewo) ausgezeichnet wurden. Bei
-der humanitären Hilfe im Katastrophenfall kommen die Beiträge in erster Linie dem
-Internationalen Roten Kreuz, der Glückskette und der Caritas zugute.
-2
+<sup>1</sup> Die Rückforderung von Beiträgen richtet sich nach den Bestimmungen des Staatsbeitragsgesetzes vom 17. September 1996[^3].
 
-Bei den Projektbeiträgen ist bezüglich Projektthemen und geografischer Verteilung auf
-einen Ausgleich zu achten.
-3
-Nicht zulässig sind Beiträge an
-a. gewinnorientierte Organisationen,
-b. einzelne Vereine,
-c. Privatpersonen.
+# 3 Schlussbestimmungen
 
-Nr. 994
+###### § 24 Übergangsbestimmung
 
-7
+<sup>1</sup> Diese Verordnung findet auf alle bei ihrem Inkrafttreten hängigen Beitragsgesuche Anwendung.
 
-8. Beiträge für Projekte der Berglandwirtschaft und
-der Förderung von Randregionen
-§ 16
-Die Zusprechung von Beiträgen für Projekte der Berglandwirtschaft und der Förderung
-von Randregionen richtet sich nach der Verordnung über den Gebirgshilfefonds für
-Strukturverbesserungen vom 22. Oktober 2002 4.
+###### § 25 Inkrafttreten
 
-9. Beiträge für die Promotion des Kantons Luzern 5
-§ 16a 6
-Es können Beiträge geleistet werden für nicht rein kommerzielle Auftritte des Kantons
-oder seiner Regionen an Veranstaltungen, welche bezwecken, die Eigenheiten des Kantons, insbesondere dessen Kultur, in der Öffentlichkeit bekannt zu machen und das Interesse daran zu fördern (z.B. Auftritte als Gastkanton an Messen und Veranstaltungen).
+<sup>1</sup> Die Verordnung tritt am 1. Januar 2007 in Kraft. Sie ist zu veröffentlichen.
 
-II. Verfahren
-§ 17
+G 2006 365
 
-Beitragsgesuche
+# Änderungstabelle - nach Paragraf
 
-1
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 28.11.2006 | 01.01.2007 | Erstfassung | G 2006 365 |
+| Titel 1.2 | 03.06.2014 | 01.07.2014 | aufgehoben | G 2014 273 |
+| § 3 | 03.06.2014 | 01.07.2014 | aufgehoben | G 2014 273 |
+| § 4 | 03.06.2014 | 01.07.2014 | aufgehoben | G 2014 273 |
+| § 5 | 03.06.2014 | 01.07.2014 | aufgehoben | G 2014 273 |
+| § 6 | 03.06.2014 | 01.07.2014 | aufgehoben | G 2014 273 |
+| § 7 | 03.06.2014 | 01.07.2014 | aufgehoben | G 2014 273 |
+| § 13 Abs. 1, b. | 03.07.2012 | 01.08.2012 | geändert | G 2012 184 |
+| Titel 1.9 | 03.07.2012 | 01.08.2012 | eingefügt | G 2012 184 |
+| § 16a | 03.07.2012 | 01.08.2012 | eingefügt | G 2012 184 |
 
-Gesuche für Beiträge aus Lotteriegeldern sind beim fachlich zuständigen Departement
-einzureichen.
-2
+# Änderungstabelle - nach Beschlussdatum
 
-Dem Gesuch sind alle sachdienlichen Unterlagen, mindestens aber ein Kostenvoranschlag und ein Finanzierungsplan beizulegen. Es ist anzugeben, an welche weiteren Stellen in der gleichen Sache Beitragsgesuche gerichtet wurden.
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 28.11.2006 | 01.01.2007 | Erlass | Erstfassung | G 2006 365 |
+| 03.07.2012 | 01.08.2012 | § 13 Abs. 1, b. | geändert | G 2012 184 |
+| 03.07.2012 | 01.08.2012 | Titel 1.9 | eingefügt | G 2012 184 |
+| 03.07.2012 | 01.08.2012 | § 16a | eingefügt | G 2012 184 |
+| 03.06.2014 | 01.07.2014 | Titel 1.2 | aufgehoben | G 2014 273 |
+| 03.06.2014 | 01.07.2014 | § 3 | aufgehoben | G 2014 273 |
+| 03.06.2014 | 01.07.2014 | § 4 | aufgehoben | G 2014 273 |
+| 03.06.2014 | 01.07.2014 | § 5 | aufgehoben | G 2014 273 |
+| 03.06.2014 | 01.07.2014 | § 6 | aufgehoben | G 2014 273 |
+| 03.06.2014 | 01.07.2014 | § 7 | aufgehoben | G 2014 273 |
 
-3
-
-Das zuständige Departement prüft die Unterlagen auf Vollständigkeit und kann weitere
-Unterlagen wie Statuten, Jahresrechnungen, Pläne oder Verträge einverlangen.
-4
-
-Es kann im Weiteren ein Evaluationskonzept, ein Qualitätssystem oder ein Konzept
-über die Berichterstattung verlangen.
-
-§ 18
-
-Nachträgliche Gesuche
-
-Auf Gesuche, die gestellt werden, nachdem das zu unterstützende Projekt bereits in
-Angriff genommen wurde, wird nicht eingetreten.
-4
-5
-6
-
-SRL Nr. 916
-Eingefügt durch Änderung vom 3. Juli 2012, in Kraft seit dem 1. August 2012 (G 2012 184).
-Eingefügt durch Änderung vom 3. Juli 2012, in Kraft seit dem 1. August 2012 (G 2012 184).
-
-8
-
-Nr. 994
-
-§ 19
-
-Investitionsbeiträge für Bauten und Anlagen
-
-1
-
-Beiträge für Bauten und Anlagen werden in der Regel gestützt auf den Kostenvoranschlag, der als Kostendach gilt, zugesichert.
-2
-
-Beiträge werden unter dem Vorbehalt zugesichert, dass alle notwendigen Bewilligungen und Zustimmungen des eidgenössischen, des kantonalen und des kommunalen
-Rechts eingeholt und erteilt werden.
-
-3
-
-Nach Abschluss der Arbeiten ist der zuständigen Behörde die detaillierte Bauabrechnung vorzulegen. Der Beitrag wird gestützt auf die Bauabrechnung und allfällige weitere Abklärungen durch das zuständige Departement definitiv festgelegt.
-4
-Der Beitrag kann nach Massgabe des Baufortschritts gestützt auf Teilabrechnungen in
-Teilbeträgen ausgerichtet werden. In diesem Fall ist ein genügend grosser Restbetrag bis
-zur Schlussabrechnung zurückzubehalten.
-
-§ 20
-
-Beiträge für Veranstaltungen
-
-1
-
-Beiträge für Veranstaltungen werden in der Form eines festen Beitrags oder einer
-Defizitgarantie gewährt. Unter gleichzeitiger Bestimmung eines Maximalbetrags kann
-die Übernahme eines prozentualen Anteils am Defizit zugesichert werden.
-2
-Nach Abschluss der Veranstaltung ist dem in der Beitragszusicherung genannten
-zuständigen Departement die Abrechnung vorzulegen. Der Beitrag wird gestützt auf die
-Abrechnung und allfällige weitere Abklärungen durch das Departement definitiv festgelegt.
-
-§ 21
-
-Auszahlung der Beiträge
-
-Das zuständige Departement überprüft die Einhaltung allfälliger Bedingungen und Auflagen und beauftragt anschliessend die zuständige Rechnungsstelle mit der Beitragsauszahlung.
-
-§ 22
-
-Kontrolle
-Das zuständige Departement sorgt für die Überprüfung der zweckmässigen Verwendung der gewährten Beiträge.
-1
-
-2
-
-Es ist zur Überprüfung aller subventionierten Projekte, Objekte und Veranstaltungen
-befugt und kann von den Beitragsempfängerinnen und -empfängern die Vorlage aller
-zweckdienlichen Unterlagen verlangen.
-3
-
-Vorbehalten bleiben die Vorschriften über die Finanzkontrolle.
-
-Nr. 994
-
-§ 23
-
-9
-Rückforderung von Beiträgen
-
-Die Rückforderung von Beiträgen richtet sich nach den Bestimmungen des Staatsbeitragsgesetzes vom 17. September 1996 7.
-
-III. Schlussbestimmungen
-§ 24
-
-Übergangsbestimmung
-
-Diese Verordnung findet auf alle bei ihrem Inkrafttreten hängigen Beitragsgesuche
-Anwendung.
-
-§ 25
-
-Inkrafttreten
-
-Die Verordnung tritt am 1. Januar 2007 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 28. November 2006
-Im Namen des Regierungsrates
-Der Schultheiss: Anton Schwingruber
-Der Staatsschreiber: Viktor Baumeler
-
-7
-
-SRL Nr. 601
+[^1]: SRL Nr. 991
+[^2]: SRL Nr. 916
+[^3]: SRL Nr. 601
