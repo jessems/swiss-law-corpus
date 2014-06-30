@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "730.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2013-06-01"
-source: "https://zh.odat.ch/cc/730.1-081.html"
+version: "2014-07-01"
+source: "https://zh.odat.ch/cc/730.1-085.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22687"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -185,9 +185,11 @@ Kompostierbare Abfälle, die nicht dezentral kompostiert werden können, sind un
 
 Der Regierungsrat kann für bestimmte Bauten die Erstellung eines Gebäudeenergieausweises der Kantone (GEAK) verlangen.
 
-###### § 14 Rechtsschutz
+###### § 14[^16] Rechtsschutz
 
-Streitigkeiten über die Anwendung der §§ 9, 11, 12 und 13 werden gemäss § 329 des Planungs- und Baugesetzes[^16] in erster Instanz durch das Baurekursgericht[^17], in zweiter Instanz durch das Verwaltungsgericht entschieden.
+<sup>1</sup> Streitigkeiten über die Anwendung der §§ 9–13 a werden in erster Instanz durch das Baurekursgericht entschieden.
+
+<sup>2</sup> Ausgenommen sind Akte des Regierungsrates.
 
 ## 2. Förderung[^14]
 
@@ -199,7 +201,7 @@ Die Gemeinden fördern die Information und die Beratung in Energiefragen.
 
 <sup>1</sup> Der Kanton[^1] kann die Energieplanung, Massnahmen zur rationellen Energienutzung und zur Nutzung von Abwärme und erneuerbaren Energien, die Ausarbeitung von Unterlagen für die Energieversorgung sowie die Information und die berufliche Weiterbildung auf den Gebieten der Energieversorgung und -nutzung fördern.
 
-<sup>2</sup> Der Kantonsrat bewilligt einen Rahmenkredit, aus dem der Regierungsrat oder die zuständige Direktion Subventionen gewähren kann[^18]
+<sup>2</sup> Der Kantonsrat bewilligt einen Rahmenkredit, aus dem der Regierungsrat oder die zuständige Direktion Subventionen gewähren kann[^17]
 
 - a. bis zur Hälfte der beitragsberechtigten Ausgaben
   - 1. an die Energieplanung der Gemeinden,
@@ -229,19 +231,25 @@ Die Gemeinden fördern die Information und die Beratung in Energiefragen.
 
 ###### § 19 Änderung bisherigen Rechts
 
-Das Gesetz über die Raumplanung und das öffentliche Baurecht (Planungs- und Baugesetz) vom 7. September 1975 wird wie folgt geändert: . . .[^19]
+Das Gesetz über die Raumplanung und das öffentliche Baurecht (Planungs- und Baugesetz) vom 7. September 1975 wird wie folgt geändert: . . .[^18]
 
 ###### § 20 Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung.
 
-<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^20].
+<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^19].
 
-# Übergangsbestimmungen[^21]
+# Übergangsbestimmungen[^20]
 
-- 1.12
+- 1. [^21]
 - 2. [^7] Während der Geltungsdauer des Energienutzungsbeschlusses vom 14. Dezember 1990[^22] finden die §§ 12 Abs. 2 und 13 Abs. 2 des Energiegesetzes keine Anwendung.
 - 3. Bestehende lüftungstechnische Anlagen sind spätestens fünf Jahre nach Inkrafttreten dieser Gesetzesänderung mit Wärmerückgewinnungseinrichtungen auszurüsten, soweit dies im Einzelfall wirtschaftlich ist.
+
+# Übergangsbestimmung zur Änderung vom 28. Oktober 2013
+
+(OS 69, 262)
+
+Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hängigen Rechtsmittel bestimmt sich nach bisherigem Recht. Die bisherigen Zuständigkeiten gelten auch dann, wenn die Rechtsmittelfrist vor dem Inkrafttreten des neuen Rechts zu laufen begonnen hat, aber erst nachher endet. Im Übrigen findet das neue Recht auf hängige Verfahren Anwendung.
 
 [^1]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 [^2]: OS 48, 757.
@@ -258,12 +266,13 @@ Das Gesetz über die Raumplanung und das öffentliche Baurecht (Planungs- und Ba
 [^13]: Aufgehoben durch G vom 11. Juli 2011 (OS 68, 178; ABl 2010, 371). In Kraft seit 1. Juni 2013.
 [^14]: Eingefügt durch G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Januar 1996 (OS 53, 302).
 [^15]: Eingefügt durch G vom 11. Juli 2011 (OS 68, 178; ABl 2010, 371). In Kraft seit 1. Juni 2013.
-[^16]: LS 700.1.
-[^17]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
-[^18]: Fassung gemäss Finanzausgleichsgesetz vom 12. Juli 2010; (OS 66, 747ABl 2009, 172). In Kraft seit 1. Januar 2012.
-[^19]: Text siehe OS 48, 757.
-[^20]: In Kraft gesetzt auf 1. Juli 1986 (OS 49, 589).
-[^21]: Fassung gemäss G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Oktober 1997 (OS 54, 120).
+[^16]: Fassung gemäss Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
+[^17]: Fassung gemäss Finanzausgleichsgesetz vom 12. Juli 2010; (OS 66, 747ABl 2009, 172). In Kraft seit 1. Januar 2012.
+[^18]: Text siehe OS 48, 757.
+[^19]: In Kraft gesetzt auf 1. Juli 1986 (OS 49, 589).
+[^20]: Fassung gemäss G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Oktober 1997 (OS 54, 120).
+[^21]: Aufgehoben durch G vom 2. Juli 2001 (OS 57, 51). In Kraft seit 1. Mai 2002 (OS 57, 157).
 [^22]: Aufgehoben per 1. Januar 1999.
-[^23]: Aufgehoben durch G vom 2. Juli 2001 (OS 57, 51). In Kraft seit 1. Mai 2002 (OS 57, 157).
+[^23]: LS 700.1.
 [^24]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+[^25]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
