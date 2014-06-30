@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/592"
 title: "Ordonnance du 18 août 2004 sur les médicaments vétérinaires (OMédV)"
 short: "OMédv"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20140101-fr-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20140701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les médicaments vétérinaires
 812.212.27
 
 (OMédV)
-du 18 août 2004 (Etat le 1er janvier 2014)
+du 18 août 2004 (Etat le 1er juillet 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 5, al. 2, let. b, 42, al. 3, 44 et 82, al. 2, de la loi du 15 décembre 2000
@@ -345,15 +345,6 @@ tre des médicaments destinés aux abeilles.
 en compte les médicaments visés à l’art. 25 de l’ordonnance du 17 octobre 2001 sur
 les médicaments17.
 
-Section 2
-Prescription et remise de médicaments destinés aux animaux de rente
-Art. 10
-
-Evaluation de l’état de santé, convention Médvét
-
-1 Avant de prescrire ou de remettre un médicament vétérinaire à consigner dans un
-
-registre en vertu de l’art. 26, les vétérinaires doivent évaluer personnellement l’état
 12
 13
 14
@@ -377,6 +368,15 @@ RS 812.212.21
 
 Substances thérapeutiques
 
+Section 2
+Prescription et remise de médicaments destinés aux animaux de rente
+Art. 10
+
+Evaluation de l’état de santé, convention Médvét
+
+1 Avant de prescrire ou de remettre un médicament vétérinaire à consigner dans un
+
+registre en vertu de l’art. 26, les vétérinaires doivent évaluer personnellement l’état
 de santé de l’animal de rente ou du groupe d’animaux de rente à traiter (visite du
 cheptel).
 2 Les vétérinaires et les cabinets vétérinaires peuvent conclure avec le détenteur
@@ -1147,21 +1147,13 @@ dix ans au minimum.
 
 production primaire sont régies par l’ordonnance du 23 octobre 2013 sur la coordination des contrôles dans les exploitations agricoles45.46
 3bis Les autorités cantonales compétentes veillent à ce que les données de contrôle
-soient saisies ou transférées dans le système d’information centralisé visé à l’art. 54a
-de la loi du 1er juillet 1966 sur les épizooties47.48
+soient saisies ou transférées dans le système d’information pour les données d’exécution du service vétérinaire public (ASAN) visé dans l’ordonnance du 6 juin 2014
+concernant les systèmes d’information du service vétérinaire public47.48
 4 Les cantons peuvent déléguer les contrôles à des services accrédités conformément
 
 à la norme ISO/IEC 17020 «Critères généraux pour le fonctionnement de différents
 types d’organismes procédant à l’inspection»49 et à l’ordonnance du 17 juin 1996
 sur l’accréditation et la désignation50.
-Art. 32
-
-Obligation de collaborer
-
-1 Les gérants de pharmacies vétérinaires privées ou de commerces de détail ainsi que
-
-les détenteurs d’animaux de rente sont tenus de prêter leur concours aux organes de
-contrôle. Ils doivent notamment:
 
 42
 43
@@ -1171,6 +1163,7 @@ contrôle. Ils doivent notamment:
 
 47
 48
+
 49
 50
 
@@ -1186,15 +1179,26 @@ RS 910.15
 Nouvelle teneur selon le ch. 2 de l’annexe 3 à l’O du 23 oct. 2013 sur la coordination des
 contrôles dans les exploitations agricoles, en vigueur depuis le 1er janv. 2014
 (RO 2013 3867).
-RS 916.40
+RS 916.408
 Introduit par le ch. 2 de l’annexe 3 à l’O du 23 oct. 2013 sur la coordination des contrôles
-dans les exploitations agricoles, en vigueur depuis le 1er janv. 2014 (RO 2013 3867).
+dans les exploitations agricoles (RO 2013 3867). Nouvelle teneur selon le ch. II 3 de
+l’annexe 3 à l’O du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public, en vigueur depuis le 1er juil. 2014 (RO 2014 1691).
 Le texte de cette norme peut être consulté et obtenu auprès de l’Association suisse de
 normalisation, Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
 RS 946.512
 
 Médicaments vétérinaires. O
 
+Art. 32
+
+812.212.27
+
+Obligation de collaborer
+
+1 Les gérants de pharmacies vétérinaires privées ou de commerces de détail ainsi que
+
+les détenteurs d’animaux de rente sont tenus de prêter leur concours aux organes de
+contrôle. Ils doivent notamment:
 a.
 
 leur permettre d’accéder à leurs locaux;
@@ -1211,71 +1215,61 @@ d.
 
 les assister lors du prélèvement d’échantillons.
 
-812.212.27
-
 2 La collaboration au contrôle ne donne droit à aucun dédommagement.
 
-Art. 33
+Art. 3351
 
-Comptes rendus périodiques51
+Comptes rendus
 
-1 Les organes de contrôle rendent compte périodiquement à l’OSAV:52
+1 Les organes d’exécution cantonaux saisissent régulièrement les données de con-
 
+trôle ci-dessous dans le système d’information pour les données d’exécution du
+service vétérinaire public (ASAN) visé dans l’ordonnance du 6 juin 2014 concernant
+les systèmes d’information du service vétérinaire public52:
 a.
 
-du nombre d’exploitations contrôlées;
+le nombre d’exploitations contrôlées;
 
 b.
 
-du nombre et du type de contestations;
+le nombre et le type de contestations;
 
 c.
 
-des mesures administratives ordonnées;
+les mesures administratives ordonnées;
 
 d.
 
-des plaintes pénales déposées.
+les plaintes pénales.
 
-2 L’OSAV évalue ces comptes rendus et les publie sous une forme appropriée.53
-3 Les organes de contrôle peuvent transmettre les rapports à l’office vétérinaire
+2 L’OSAV évalue ces données et les publie sous une forme appropriée.
 
-cantonal pour saisie dans le système d’information central au sens de l’art. 54a de la
-loi du 1er juillet 1966 sur les épizooties54.55
-Art. 3456
+Art. 3453
 
 Exigences auxquelles doivent satisfaire les organes de contrôle
 
 1 Les organes qui procèdent à des contrôles en vertu de la présente ordonnance
 
 doivent disposer d’un système d’assurance-qualité conforme aux normes internationales reconnues et être accrédités conformément à l’ordonnance du 17 juin 1996 sur
-l’accréditation et la désignation57.
+l’accréditation et la désignation54.
 2 Les contrôleurs doivent justifier de qualifications professionnelles adéquates et
 
 d’une expérience pratique; ils doivent au surplus suivre régulièrement une formation
 continue.
 3 Les contrôleurs doivent être indépendants des exploitations qu’ils contrôlent. Dans
 
-les cas mentionnés à l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative58, ils doivent se récuser.
+les cas mentionnés à l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative55, ils doivent se récuser.
 
 51
+
 52
 53
 54
 55
-56
-57
-58
 
-Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1455).
-Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1455).
-Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1455).
-RS 916.40
-Introduit par le ch. 3 de l’annexe à l’O du 15 nov. 2006 (RO 2006 5217). Nouvelle teneur
-selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1455).
+Nouvelle teneur selon le ch. II 3 de l’annexe 3 à l’O du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public, en vigueur depuis le 1er juil. 2014
+(RO 2014 1691).
+RS 916.408
 Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 26 oct. 2011 sur la coordination des
 contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
 RS 946.512
@@ -1293,7 +1287,7 @@ Art. 35
 
 Devoir de communication
 
-1 L’OSAV peut demander la mise à disposition des données suivantes:59
+1 L’OSAV peut demander la mise à disposition des données suivantes:56
 
 a.
 
@@ -1314,7 +1308,7 @@ s’agissant des autorités et des organismes concernés: les données nécessai
 
 2 L’institut transmet périodiquement à l’OSAV les données relatives aux ventes
 
-d’antibiotiques.60
+d’antibiotiques.57
 Art. 36
 
 Collections de données
@@ -1323,23 +1317,23 @@ Collections de données
 
 art. 33 et 35. Il s’en sert notamment pour élaborer une statistique des quantités de
 médicaments vétérinaires consommées afin de surveiller la situation en matière de
-résistance aux antibiotiques.61
+résistance aux antibiotiques.58
 2 Les organes de contrôle compétents en vertu de la présente ordonnance sont autori-
 
 sés à traiter les données personnelles de leur propre chef.
 3 L’OSAV et l’institut peuvent se transmettre les données collectées et les mettre à la
 
-disposition de l’OFSP et de l’OFAG.62
+disposition de l’OFSP et de l’OFAG.59
 4 Les données peuvent être publiées sous forme anonymisée.
 5 Le traitement des données personnelles est soumis à la loi fédérale du 19 juin 1992
 
-sur la protection des données63.
+sur la protection des données60.
 
+56
+57
+58
 59
 60
-61
-62
-63
 
 18
 
@@ -1376,11 +1370,11 @@ Art. 39
 
 Dispositions transitoires
 
-1 …64
+1 …61
 2 Les organes de contrôle doivent satisfaire aux exigences fixées à l’art. 34 dans un
 
 délai de cinq ans à compter de l’entrée en vigueur de la présente ordonnance.
-3 …65
+3 …62
 4 Les prémélanges pour aliments médicamenteux dont l’information n’indique pas si
 
 le mélange est adapté au procédé de préparation prévu (art. 19, let. c) peuvent encore
@@ -1400,8 +1394,8 @@ al. 2 à 4.
 3 Les art. 9 et 18 à 21 entrent en vigueur le 1er juillet 2005.
 4 Les art. 8, al. 2, et 11, al. 2, let. c, entrent en vigueur le 1er janvier 2006.
 
-64
-65
+61
+62
 
 Abrogé par le ch. II 1 de l’annexe 2 à l’O du 23 nov. 2005 sur les denrées alimentaires et
 les objets usuels, avec effet au 1er janv. 2006 (RO 2005 5451).
@@ -1481,7 +1475,7 @@ consignée.
 
 Médicaments vétérinaires. O
 
-Annexe 266
+Annexe 263
 (art. 12 à 14)
 
 Liste des principes actifs en médecine vétérinaire qui,
@@ -1509,7 +1503,7 @@ K
 Tr
 V
 
-66
+63
 
 Domaine d’application
 =
@@ -2741,9 +2735,9 @@ Annexe 3
 
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…67
+…64
 
-67
+64
 
 Les mod. peuvent être consultées au RO 2004 4057
 
@@ -2753,7 +2747,7 @@ Les mod. peuvent être consultées au RO 2004 4057
 
 Substances thérapeutiques
 
-Annexe 468
+Annexe 465
 (art. 10a)
 
 Substances et préparations dont l’administration
@@ -2761,7 +2755,7 @@ aux animaux de rente est interdite
 Il est interdit d’administrer aux animaux de rente les substances et les préparations
 suivantes:
 
-68
+65
 
 32
 
