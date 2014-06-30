@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "175.2"
 title: "Verwaltungsrechtspflegegesetz"
 lang: "de"
-version: "2013-05-06"
-source: "https://zh.odat.ch/cc/175.2-081.html"
+version: "2014-07-01"
+source: "https://zh.odat.ch/cc/175.2-085.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22111"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -255,7 +255,7 @@ Haben mehrere Beteiligte dasselbe Begehren gestellt oder richtet sich das Verfah
   - 1. einer Verwaltungseinheit der Direktion,
   - 2. einer Gemeinde oder einer Kreiswahlvorsteherschaft in Stimmrechtssachen des Kantons,
 - c. der Bezirksrat bei Anordnungen der politischen Gemeinden und der Schulgemeinden,
-- d. das Statthalteramt bei Anordnungen der politischen Gemeinden im Bereich der Ortspolizei, des Strassenwesens und des Feuerwehrwesens,
+- d. [^15] das Statthalteramt bei Anordnungen der politischen Gemeinden im Bereich der Ortspolizei und des Feuerwehrwesens,
 - e. der Kantonsrat hinsichtlich des Ergebnisses einer Kantonsratswahl; er entscheidet auf Antrag des Regierungsrates,
 - f. die Geschäftsleitung des Kantonsrates bei Anordnungen seiner Kommissionen,
 - g. die Verwaltungskommission der Geschäftsleitung des Kantonsrates bei Anordnungen in personalrechtlichen und administrativen Belangen
@@ -268,7 +268,7 @@ Haben mehrere Beteiligte dasselbe Begehren gestellt oder richtet sich das Verfah
 
 <sup>4</sup> Hat eine Rekursinstanz im Einzelfall Rat oder Weisung erteilt, dass oder wie eine Vorinstanz entscheiden soll, ist die der Rekursinstanz übergeordnete Verwaltungsbehörde für die Behandlung des Rekurses zuständig. In der Rechtsmittelbelehrung ist diese Behörde als Rekursinstanz anzugeben.
 
-###### § 19c[^15]
+###### § 19c[^16]
 
 ###### § 20[^7] Rekursgründe
 
@@ -320,7 +320,7 @@ In Stimmrechtssachen sind rekursberechtigt:
 
 <sup>3</sup> Die Beweismittel sollen genau bezeichnet und soweit möglich beigelegt werden.[^10]
 
-###### § 24[^15]
+###### § 24[^16]
 
 ###### § 25[^7] c. Aufschiebende Wirkung
 
@@ -408,7 +408,7 @@ Die Wiederholung einer Volkswahl oder Volksabstimmung wird nur dann angeordnet, 
 
 <sup>2</sup> Rekursentscheide werden, soweit die Rekursinstanz nichts anderes bestimmt, von der ersten Instanz vollstreckt. Die Kosten des Rekursverfahrens bezieht die Rekursinstanz.
 
-###### § 29a[^16] Fälligkeit von Forderungen
+###### § 29a[^17] Fälligkeit von Forderungen
 
 <sup>1</sup> Öffentlichrechtliche Forderungen der Verwaltungsbehörden und von Privatpersonen werden 30 Tage seit Zustellung der Rechnung fällig. Vorbehalten bleiben der Barbezug oder die Vorauszahlung, wo dies zur Vereinfachung des Verfahrens angezeigt ist, sowie die Stundung und Ratenzahlung in begründeten Fällen.
 
@@ -440,7 +440,7 @@ Die Wiederholung einer Volkswahl oder Volksabstimmung wird nur dann angeordnet, 
 
 ###### § 32[^3] Bestand und Sitz des Verwaltungsgerichts
 
-<sup>1</sup> Dem Verwaltungsgericht gehören vollamtliche sowie teilamtliche Mitglieder und Ersatzmitglieder an. Der Kantonsrat legt die Zahl der Mitglieder und der Ersatzmitglieder fest[^17].
+<sup>1</sup> Dem Verwaltungsgericht gehören vollamtliche sowie teilamtliche Mitglieder und Ersatzmitglieder an. Der Kantonsrat legt die Zahl der Mitglieder und der Ersatzmitglieder fest[^18].
 
 <sup>2</sup> Der Kantonsrat bestimmt den Sitz.
 
@@ -458,11 +458,11 @@ Die Wiederholung einer Volkswahl oder Volksabstimmung wird nur dann angeordnet, 
 
 <sup>3</sup> Für die Zugehörigkeit zur Verwaltung oder Geschäftsführung einer Handelsgesellschaft oder einer Genossenschaft zu wirtschaftlichen Zwecken ist für die vollamtlichen und die teilamtlichen Mitglieder die Bewilligung des Kantonsrates erforderlich.
 
-<sup>4</sup> Im Übrigen gelten die Unvereinbarkeitsbestimmungen des Gesetzes über die politischen Rechte[^18][^19].
+<sup>4</sup> Im Übrigen gelten die Unvereinbarkeitsbestimmungen des Gesetzes über die politischen Rechte[^19][^20].
 
-###### § 34a[^20] Offenlegung von Interessenbindungen
+###### § 34a[^21] Offenlegung von Interessenbindungen
 
-Für die Offenlegung von Interessenbindungen gilt § 7 GOG[^21].
+Für die Offenlegung von Interessenbindungen gilt § 7 GOG[^22].
 
 ###### § 35 Stellung des Verwaltungsgerichts
 
@@ -474,13 +474,13 @@ Für die Offenlegung von Interessenbindungen gilt § 7 GOG[^21].
 
 <sup>1</sup> Das Verwaltungsgericht bezeichnet den Präsidenten und die erforderlichen Vizepräsidenten jeweils bei Beginn und auf Mitte einer Amtsperiode. Präsident und Vizepräsidenten sind in erster Linie aus der Zahl der vollamtlichen Richter zu wählen.
 
-<sup>2</sup> Das Verwaltungsgericht stellt den Generalsekretär, dessen Stellvertreter sowie das juristische und administrative Personal an.[^22]
+<sup>2</sup> Das Verwaltungsgericht stellt den Generalsekretär, dessen Stellvertreter sowie das juristische und administrative Personal an.[^23]
 
 ###### § 37 Besoldung
 
 <sup>1</sup> Der Kantonsrat ordnet die Besoldung der Mitglieder und die Entschädigung der Ersatzrichter.
 
-<sup>2</sup> . . .[^23]
+<sup>2</sup> . . .[^24]
 
 ###### § 38[^7] Geschäftserledigung – a. Dreierbesetzung
 
@@ -508,7 +508,7 @@ Für die Offenlegung von Interessenbindungen gilt § 7 GOG[^21].
 - c. deren Streitwert Fr. 20 000 nicht übersteigt,
 - d. bei Streitigkeiten betreffend
   - 1. administrative Massnahmen im Strassenverkehr,
-  - 2. den Justizvollzug nach dem Straf- und Justizvollzugsgesetz vom 19. Juni 2006[^24],
+  - 2. den Justizvollzug nach dem Straf- und Justizvollzugsgesetz vom 19. Juni 2006[^25],
   - 3. die Entbindung vom Berufsgeheimnis,
   - 4. Massnahmen erstinstanzlicher Gerichte nach § 43 Abs. 1 lit. a–c.
 
@@ -516,7 +516,7 @@ Für die Offenlegung von Interessenbindungen gilt § 7 GOG[^21].
 
 <sup>3</sup> Sind Entscheide des Regierungsrates angefochten, ist die einzelrichterliche Beurteilung in den Fällen von Abs. 1 lit. c und d ausgeschlossen.
 
-###### § 39[^25] Gesamtgericht
+###### § 39[^26] Gesamtgericht
 
 <sup>1</sup> Das Gesamtgericht besteht aus den vollamtlichen und den teilamtlichen Mitgliedern. Dieses regelt organisatorische und personelle Angelegenheiten sowie Fragen der eigenen Verwaltung.
 
@@ -526,13 +526,13 @@ Für die Offenlegung von Interessenbindungen gilt § 7 GOG[^21].
 
 <sup>1</sup> Das Gesamtgericht regelt durch Verordnung
 
-- a. die Organisation und den Geschäftsgang[^26],
-- b. die Gebühren, Kosten und Entschädigungen[^27],
+- a. die Organisation und den Geschäftsgang[^27],
+- b. die Gebühren, Kosten und Entschädigungen[^28],
 - c. die Organisation und die Aufgaben des Sekretariats und der Kanzlei.
 
 <sup>2</sup> Verordnungen gemäss lit. a und b bedürfen der Genehmigung des Kantonsrates.
 
-###### § 40a[^28] Wahl- und Abstimmungsverfahren
+###### § 40a[^29] Wahl- und Abstimmungsverfahren
 
 Soweit gesetzlich nichts anderes vorgesehen ist, richtet sich das Verfahren für Wahlen und Abstimmungen bei Geschäften der Justizverwaltung nach den entsprechenden Bestimmungen für die Gemeindebehörden.
 
@@ -563,9 +563,9 @@ Die Beschwerde ist unzulässig gegen
 
 <sup>1</sup> Die Beschwerde ist unzulässig gegen Entscheide der erstinstanzlichen Zivil- und Strafgerichte, ausgenommen Beschwerden betreffend Massnahmen nach
 
-- a. §§ 3–14 des Gewaltschutzgesetzes vom 19. Juni 2006[^29],
-- b. Art. 73–78 des Bundesgesetzes über die Ausländerinnen und Ausländer vom 16. Dezember 2005[^30],
-- c. Art. 4–9 des Konkordates über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007[^31].
+- a. §§ 3–14 des Gewaltschutzgesetzes vom 19. Juni 2006[^30],
+- b. Art. 73–78 des Bundesgesetzes über die Ausländerinnen und Ausländer vom 16. Dezember 2005[^31],
+- c. Art. 4–9 des Konkordates über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007[^32].
 
 <sup>2</sup> Mit Beschwerde nach den Bestimmungen dieses Gesetzes können beim Obergericht angefochten werden:
 
@@ -580,14 +580,14 @@ Die Beschwerde ist unzulässig gegen
 - b. bei Begnadigungen,
 - c. gegen Zulassungsbeschränkungen an Hochschulen,
 - d. in Gemeindeangelegenheiten hinsichtlich Anordnungen des Regierungsrates
-  - 1. bei Grenzveränderungen unter Gemeinden nach § 2 Abs. 1 und 2 des Gemeindegesetzes vom 6. Juni 1926 (GG)[^32],
+  - 1. bei Grenzveränderungen unter Gemeinden nach § 2 Abs. 1 und 2 des Gemeindegesetzes vom 6. Juni 1926 (GG)[^33],
   - 2. bei der Vereinigung von Schulgemeinden nach § 4 Abs. 1 GG,
   - 3. bei der Bildung von Zweckverbänden nach § 7 Abs. 2 GG,
   - 4. über Staatsbeiträge nach § 8 GG,
   - 5. über das Recht anderer religiöser Gemeinschaften auf Angaben aus dem Einwohnerregister nach § 39 a Abs. 2 GG,
   - 6. bei Ausnahmebewilligungen nach § 88 a Abs. 3 GG,
   - 7. bei der Vereinigung von Friedensrichterkreisen nach § 100 a Abs. 1 GG,
-  - 8. [^33] bei der Festlegung der Zivilstands-, der Betreibungs- sowie der Kindes- und Erwachsenenschutzkreise,
+  - 8. [^34] bei der Festlegung der Zivilstands-, der Betreibungs- sowie der Kindes- und Erwachsenenschutzkreise,
 - e. gegen Anordnungen des Verkehrsrates über die Ausgestaltung der Grundversorgung und die Festlegung der übrigen Verkehrsangebote,
 - f. im Gesundheitsbereich gegen
   - 1. Leistungsaufträge des Regierungsrates für das Universitätsspital Zürich und das Kantonsspital Winterthur,
@@ -600,7 +600,7 @@ Die Beschwerde ist unzulässig gegen
 
 §§ 45–47.[^13]
 
-###### § 48[^15]
+###### § 48[^16]
 
 ###### § 49[^13][^10] Beschwerdeberechtigung
 
@@ -612,7 +612,7 @@ Die Beschwerdeberechtigung richtet sich nach den §§ 21 und 21 a.
 
 <sup>2</sup> Die Rüge der Unangemessenheit ist nur zulässig, wenn ein Gesetz dies vorsieht.
 
-###### § 51[^15]
+###### § 51[^16]
 
 ###### § 52[^7] Neue Vorbringen
 
@@ -638,9 +638,9 @@ Für die aufschiebende Wirkung gilt § 25 Abs. 1–3 sinngemäss.
 
 <sup>1</sup> Der Vorsitzende des Verwaltungsgerichtes prüft die eingehenden Beschwerden und ordnet zur Verbesserung allfälliger Mängel das Nötige an.
 
-<sup>2</sup> ...[^15]
+<sup>2</sup> ...[^16]
 
-<sup>3</sup> ...[^15]
+<sup>3</sup> ...[^16]
 
 ###### § 57[^7] b. Aktenbeizug
 
@@ -662,7 +662,7 @@ Die Vorinstanz und die am Verfahren Beteiligten erhalten Gelegenheit zur schrift
 
 ###### § 60 e. Beweiserhebungen
 
-Die zur Abklärung des Sachverhaltes erforderlichen Beweise werden von Amtes wegen erhoben. Die Durchführung des Beweisverfahrens kann ganz oder teilweise einer Abordnung oder einem Mitglied des Gerichtes übertragen werden. Die Bestimmungen der Zivilprozessordnung[^34] über das Beweisverfahren sind sinngemäss anzuwenden.
+Die zur Abklärung des Sachverhaltes erforderlichen Beweise werden von Amtes wegen erhoben. Die Durchführung des Beweisverfahrens kann ganz oder teilweise einer Abordnung oder einem Mitglied des Gerichtes übertragen werden. Die Bestimmungen der Zivilprozessordnung[^35] über das Beweisverfahren sind sinngemäss anzuwenden.
 
 ###### § 61 f. Schlussverhandlung
 
@@ -700,11 +700,11 @@ Sind Beweise erhoben worden, so erhalten die am Beschwerdeverfahren Beteiligten 
 
 <sup>3</sup> Der Entscheid kann vor der schriftlichen Mitteilung mündlich oder durch Zustellung des Dispositives eröffnet werden.
 
-###### § 65a[^35] d. Kosten
+###### § 65a[^36] d. Kosten
 
 <sup>1</sup> Das Verwaltungsgericht legt die Gerichtsgebühr nach seinem Zeitaufwand, nach der Schwierigkeit des Falls und nach dem Streitwert oder dem tatsächlichen Streitinteresse fest. Die Gebühr beträgt in der Regel Fr. 500 bis Fr. 50 000.
 
-<sup>2</sup> Im Übrigen richtet sich die Gebührenerhebung nach §§ 13–16 und nach der Verordnung des Verwaltungsgerichts[^27].
+<sup>2</sup> Im Übrigen richtet sich die Gebührenerhebung nach §§ 13–16 und nach der Verordnung des Verwaltungsgerichts[^28].
 
 <sup>3</sup> Bei personalrechtlichen Streitigkeiten mit einem Streitwert bis Fr. 30 000 werden keine Gebühren auferlegt. Vorbehalten bleibt die Kostenauflage an die unterliegende Partei, wenn sie durch ihre Prozessführung einen unangemessenen Aufwand verursacht hat.
 
@@ -718,21 +718,21 @@ Entscheide des Verwaltungsgerichts sind mit Eintritt der Rechtskraft vollstreckb
 
 Soweit keine besonderen Bestimmungen für das Verfahren bestehen, sind die Vorschriften über das Verwaltungsverfahren entsprechend anwendbar.
 
-###### § 71[^20] b. Zivilprozessordnung
+###### § 71[^21] b. Zivilprozessordnung
 
-Die Vorschriften der ZPO[^34] betreffend die Prozessleitung, das prozessuale Handeln und die Fristen (1. Teil, 9. Titel) sowie die für den Zivilprozess geltenden Verfahrensbestimmungen des GOG[^21] (6. Teil, 1. und 2. Abschnitt) finden ergänzend Anwendung.
+Die Vorschriften der ZPO[^35] betreffend die Prozessleitung, das prozessuale Handeln und die Fristen (1. Teil, 9. Titel) sowie die für den Zivilprozess geltenden Verfahrensbestimmungen des GOG[^22] (6. Teil, 1. und 2. Abschnitt) finden ergänzend Anwendung.
 
 ## C. Rekurs und Beschwerde in Steuersachen[^7]
 
 ###### § 72 Zuständigkeit
 
-Das Verwaltungsgericht ist in Steuersachen letzte Rekurs- und Beschwerdeinstanz nach den besonderen Bestimmungen der Steuergesetzgebung[^36].
+Das Verwaltungsgericht ist in Steuersachen letzte Rekurs- und Beschwerdeinstanz nach den besonderen Bestimmungen der Steuergesetzgebung[^37].
 
 ###### § 73[^3] Verfahren
 
-Für Beschwerde, Rekurs und Revision sowie für deren Wirkung, Verfahren und Entscheid gelten die Bestimmungen des Steuergesetzes[^36].
+Für Beschwerde, Rekurs und Revision sowie für deren Wirkung, Verfahren und Entscheid gelten die Bestimmungen des Steuergesetzes[^37].
 
-§§ 74–80 d.[^15]
+§§ 74–80 d.[^16]
 
 ## D. Verwaltungsrechtliche Klage[^7]
 
@@ -744,7 +744,7 @@ Das Verwaltungsgericht beurteilt im Klageverfahren als einzige Instanz:
 - b. Streitigkeiten aus verwaltungsrechtlichen Verträgen, ausgenommen Streitigkeiten aus Arbeitsverhältnissen, die mit öffentlichrechtlichem Vertrag begründet worden sind,
 - c. Streitigkeiten aus öffentlichem Recht, wenn ein anderes Gesetz deren erstinstanzliche Beurteilung durch ein Gericht vorschreibt.
 
-###### § 82[^15]
+###### § 82[^16]
 
 ###### § 83 Verfahren – a. Klageschrift
 
@@ -795,48 +795,48 @@ Die Revision rechtskräftiger Anordnungen von Verwaltungsbehörden, Rekurskommis
 
 Die Revision erfolgt, indem die Behörde die fragliche Anordnung aufhebt und eine neue erlässt.
 
-# Fünfter Abschnitt: Die Ombudsperson[^3][^22]
+# Fünfter Abschnitt: Die Ombudsperson[^3][^23]
 
 ###### § 87 Wahl
 
-<sup>1</sup> Der Kantonsrat wählt die kantonale Ombudsperson und ihre Ersatzleute für eine Amtsdauer von vier Jahren.[^22] Er bestimmt die Zahl der Ersatzleute. Er ordnet die Besoldung der Ombudsperson[^22] und die Entschädigung der Ersatzleute.
+<sup>1</sup> Der Kantonsrat wählt die kantonale Ombudsperson und ihre Ersatzleute für eine Amtsdauer von vier Jahren.[^23] Er bestimmt die Zahl der Ersatzleute. Er ordnet die Besoldung der Ombudsperson[^23] und die Entschädigung der Ersatzleute.
 
-<sup>2</sup> Ersatzleute amten nur, wenn die Ombudsperson[^22] ihre Obliegenheiten nicht rechtzeitig erfüllen kann.
+<sup>2</sup> Ersatzleute amten nur, wenn die Ombudsperson[^23] ihre Obliegenheiten nicht rechtzeitig erfüllen kann.
 
-<sup>3</sup> Die Ombudsperson ist unabhängig. Sie ist administrativ der Geschäftsleitung des Kantonsrates zugeordnet.[^37][^38]
+<sup>3</sup> Die Ombudsperson ist unabhängig. Sie ist administrativ der Geschäftsleitung des Kantonsrates zugeordnet.[^38][^39]
 
-###### § 87a[^39] Controlling und Rechnungslegung, Ausgabenbewilligung
+###### § 87a[^40] Controlling und Rechnungslegung, Ausgabenbewilligung
 
-<sup>1</sup> Die Ombudsperson ist dem Gesetz über Controlling und Rechnungslegung (CRG)[^40] und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
+<sup>1</sup> Die Ombudsperson ist dem Gesetz über Controlling und Rechnungslegung (CRG)[^41] und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
 
 <sup>2</sup> Sie führt eine eigene Rechnung. Sie unterbreitet dem Kantonsrat jährlich eine Übersicht über die Entwicklung der Leistungen und Finanzen, einen Budgetentwurf sowie einen Bericht über ihre Tätigkeit mit Einschluss einer Rechnung.
 
-<sup>3</sup> Sie ist bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 des CRG[^40] gelten sinngemäss.
+<sup>3</sup> Sie ist bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 des CRG[^41] gelten sinngemäss.
 
 ###### § 88 Sitz und Organisation
 
-<sup>1</sup> Der Kantonsrat bestimmt den Amtssitz der Ombudsperson[^22].
+<sup>1</sup> Der Kantonsrat bestimmt den Amtssitz der Ombudsperson[^23].
 
-<sup>2</sup> Die Ombudsperson[^22] bestellt ihre Kanzlei im Rahmen des vom Kantonsrat festzulegenden Stellenplans. Auf das Personal finden die Vorschriften für das Kanzleipersonal des Verwaltungsgerichts entsprechende Anwendung.
+<sup>2</sup> Die Ombudsperson[^23] bestellt ihre Kanzlei im Rahmen des vom Kantonsrat festzulegenden Stellenplans. Auf das Personal finden die Vorschriften für das Kanzleipersonal des Verwaltungsgerichts entsprechende Anwendung.
 
-<sup>3</sup> Übernimmt die Ombudsperson Aufgaben gemäss Art. 81 Abs. 4 KV[^8] in einer Gemeinde, nimmt sie ihre Tätigkeit spätestens ein Jahr nach Inkrafttreten der entsprechenden Bestimmung der Gemeindeordnung auf.[^41]
+<sup>3</sup> Übernimmt die Ombudsperson Aufgaben gemäss Art. 81 Abs. 4 KV[^8] in einer Gemeinde, nimmt sie ihre Tätigkeit spätestens ein Jahr nach Inkrafttreten der entsprechenden Bestimmung der Gemeindeordnung auf.[^42]
 
 ###### § 88a[^10] Personalrechtliche und administrative Belange
 
 Gegen Anordnungen der Ombudsperson in eigenen personalrechtlichen oder administrativen Belangen kann bei der Verwaltungskommission der Geschäftsleitung des Kantonsrates Rekurs erhoben werden.
 
-###### § 89[^42] Aufgabenbereich – a. Grundsatz
+###### § 89[^43] Aufgabenbereich – a. Grundsatz
 
-<sup>1</sup> Die Ombudsperson[^22] prüft, ob die Behörden nach Recht und Billigkeit verfahren.
+<sup>1</sup> Die Ombudsperson[^23] prüft, ob die Behörden nach Recht und Billigkeit verfahren.
 
-<sup>2</sup> Als Behörden gelten[^43]
+<sup>2</sup> Als Behörden gelten[^44]
 
 - a. alle Behörden und Ämter des Kantons und der Bezirke, einschliesslich der Vorsorgeeinrichtung für das Staatspersonal sowie der unselbstständigen und der selbstständigen kantonalen Anstalten und Körperschaften, ausgenommen die Zürcher Kantonalbank und die Elektrizitätswerke des Kantons Zürich,
 - b. alle Behörden und Ämter einer Gemeinde, deren Gemeindeordnung das Tätigwerden der Ombudsperson vorsieht.
 
 ###### § 90 b. Ausnahmen
 
-Der Überprüfung durch die Ombudsperson[^22] sind entzogen: a.[^43]
+Der Überprüfung durch die Ombudsperson[^23] sind entzogen: a.[^44]
 
 der Kantonsrat und die Kirchensynoden;
 
@@ -847,23 +847,23 @@ der Kantonsrat und die Kirchensynoden;
 
 ###### § 91 Verfahren – a. Einleitung
 
-<sup>1</sup> Die Ombudsperson[^22] wird auf Beschwerde eines an der Überprüfung rechtlich oder tatsächlich Interessierten hin tätig. Die Überprüfung kann sich auf eine laufende oder abgeschlossene Angelegenheit beziehen.
+<sup>1</sup> Die Ombudsperson[^23] wird auf Beschwerde eines an der Überprüfung rechtlich oder tatsächlich Interessierten hin tätig. Die Überprüfung kann sich auf eine laufende oder abgeschlossene Angelegenheit beziehen.
 
 <sup>2</sup> Sie kann auch von sich aus tätig werden.
 
 ###### § 92 b. Erhebungen
 
-<sup>1</sup> Die Ombudsperson[^22] kann den Sachverhalt nach § 7 Abs. 1 abklären.
+<sup>1</sup> Die Ombudsperson[^23] kann den Sachverhalt nach § 7 Abs. 1 abklären.
 
-<sup>2</sup> Die Behörden, mit denen sich die Ombudsperson[^22] in einem bestimmten Fall befasst, sind ihr zur Auskunft und zur Vorlage der Akten verpflichtet. Vorbehalten bleiben einschränkende Vorschriften des Bundes.
+<sup>2</sup> Die Behörden, mit denen sich die Ombudsperson[^23] in einem bestimmten Fall befasst, sind ihr zur Auskunft und zur Vorlage der Akten verpflichtet. Vorbehalten bleiben einschränkende Vorschriften des Bundes.
 
 <sup>3</sup> Die Behörden haben ihrerseits Anspruch auf Stellungnahme.
 
-<sup>4</sup> Die Ombudsperson[^22] ist gegenüber Dritten und gegenüber dem Beschwerdeführer in gleichem Mass zur Geheimhaltung verpflichtet wie die betreffenden Behörden.
+<sup>4</sup> Die Ombudsperson[^23] ist gegenüber Dritten und gegenüber dem Beschwerdeführer in gleichem Mass zur Geheimhaltung verpflichtet wie die betreffenden Behörden.
 
 ###### § 93 c. Erledigung
 
-Die Ombudsperson[^22] ist nicht befugt, Anordnungen zu treffen. Aufgrund ihrer Überprüfung kann sie
+Die Ombudsperson[^23] ist nicht befugt, Anordnungen zu treffen. Aufgrund ihrer Überprüfung kann sie
 
 - a. dem Beschwerdeführer Rat für sein weiteres Verhalten erteilen,
 - b. die Angelegenheit mit den Behörden besprechen,
@@ -871,17 +871,17 @@ Die Ombudsperson[^22] ist nicht befugt, Anordnungen zu treffen. Aufgrund ihrer �
 
 ###### § 94 d. Kosten
 
-<sup>1</sup> Die Inanspruchnahme der Ombudsperson[^22] ist unentgeltlich.
+<sup>1</sup> Die Inanspruchnahme der Ombudsperson[^23] ist unentgeltlich.
 
-<sup>2</sup> Eine Gemeinde, deren Gemeindeordnung das Tätigwerden der Ombudsperson vorsieht, beteiligt sich an den Kosten der Ombudsstelle.[^41]
+<sup>2</sup> Eine Gemeinde, deren Gemeindeordnung das Tätigwerden der Ombudsperson vorsieht, beteiligt sich an den Kosten der Ombudsstelle.[^42]
 
-<sup>3</sup> Die Höhe der jährlichen Beteiligung beträgt Fr. 1 bis Fr. 4 pro Einwohner und wird auf Antrag der Ombudsperson vom Kantonsrat festgelegt. Dieser berücksichtigt dabei die Anzahl Einwohner aller Gemeinden, deren Gemeindeordnung das Tätigwerden der Ombudsperson vorsieht.[^41]
+<sup>3</sup> Die Höhe der jährlichen Beteiligung beträgt Fr. 1 bis Fr. 4 pro Einwohner und wird auf Antrag der Ombudsperson vom Kantonsrat festgelegt. Dieser berücksichtigt dabei die Anzahl Einwohner aller Gemeinden, deren Gemeindeordnung das Tätigwerden der Ombudsperson vorsieht.[^42]
 
-<sup>4</sup> Verzichtet eine Gemeinde wieder auf die Tätigkeit der Ombudsperson, bleibt die finanzielle Verpflichtung gemäss Abs. 3 noch während eines Jahres nach Inkrafttreten der entsprechenden Bestimmung der Gemeindeordnung bestehen.[^41]
+<sup>4</sup> Verzichtet eine Gemeinde wieder auf die Tätigkeit der Ombudsperson, bleibt die finanzielle Verpflichtung gemäss Abs. 3 noch während eines Jahres nach Inkrafttreten der entsprechenden Bestimmung der Gemeindeordnung bestehen.[^42]
 
 ###### § 94a e. Schweigepflicht
 
-<sup>1</sup> Die Ombudsperson und ihr Personal haben über ihre Wahrnehmungen gegenüber Behörden und Privaten zu schweigen. Vorbehalten bleibt § 167 GOG[^21].[^20]
+<sup>1</sup> Die Ombudsperson und ihr Personal haben über ihre Wahrnehmungen gegenüber Behörden und Privaten zu schweigen. Vorbehalten bleibt § 167 GOG[^22].[^21]
 
 <sup>2</sup> Die Schweigepflicht entfällt, wenn
 
@@ -902,11 +902,11 @@ Das Gesetz über die Streitigkeiten im Verwaltungsfach vom 23. Juni 1831 sowie d
 
 ###### § 97 c. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
-Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 2. April 1911 wird wie folgt abgeändert: . . .[^44]
+Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 2. April 1911 wird wie folgt abgeändert: . . .[^45]
 
 ###### § 98 d. Armenfürsorgegesetz
 
-Das Gesetz über die Armenfürsorge vom 23. Oktober 1927 wird wie folgt abgeändert und ergänzt: . . .[^44]
+Das Gesetz über die Armenfürsorge vom 23. Oktober 1927 wird wie folgt abgeändert und ergänzt: . . .[^45]
 
 ###### § 99 e. Steuergesetze
 
@@ -916,7 +916,7 @@ Das Gesetz über die Armenfürsorge vom 23. Oktober 1927 wird wie folgt abgeänd
 
 ###### § 100 f. Verschiedene Gesetze
 
-Die nachstehenden Gesetze werden wie folgt abgeändert: . . .[^44]
+Die nachstehenden Gesetze werden wie folgt abgeändert: . . .[^45]
 
 ###### § 101 Übergangsbestimmungen – a. Anhängige Verfahren
 
@@ -960,45 +960,46 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 [^12]: Fassung gemäss G vom 6. September 1987 (OS 50, 221). In Kraft seit 1. Januar 1988 (OS 50, 223).
 [^13]: Aufgehoben durch G vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
 [^14]: SR 173.110.
-[^15]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^16]: Eingefügt durch Gesetz über die Verzugszinsen für öffentlichrechtliche Forderungen vom 17. Juni 2002 (OS 57, 277; ABl 2001, 1308). In Kraft seit 1. Juli 2003 (OS 58, 80).
-[^17]: LS 175.213.
-[^18]: LS 161.
-[^19]: Fassung gemäss G über die politischen Rechte vom 1. September 2003 (OS 58, 289; ABl 2002, 1507). In Kraft seit 1. Januar 2005 (OS 59, 194).
-[^20]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 572; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-[^21]: LS 211.1.
-[^22]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
-[^23]: Aufgehoben durch G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
-[^24]: LS 331.
-[^25]: Fassung gemäss G über die Wahl von teilamtlichen Mitgliedern der Gerichte vom 4. Januar 1999 (OS 56, 43). In Kraft seit 1. März 2000 (OS 56, 56).
-[^26]: LS 175.21.
-[^27]: LS 175.252.
-[^28]: Eingefügt durch G über die politischen Rechte vom 1. September 2003 (OS 58, 289; ABl 2002, 1507). In Kraft seit 1. Januar 2005 (OS 59, 194).
-[^29]: LS 351.
-[^30]: SR 142.20.
-[^31]: LS 551.19.
-[^32]: LS 131.1.
-[^33]: Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 26. September 2012.
-[^34]: SR 272.
-[^35]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
-[^36]: LS 631.1; LS 632.1.
-[^37]: Aufgehoben durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
-[^38]: Eingefügt durch Kantonsratsgesetz vom 17. Dezember 2012 (OS 68, 149; ABl 2012, 189). In Kraft seit 6. Mai 2013.
-[^39]: Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
-[^40]: LS 611.
-[^41]: Eingefügt durch G vom 9. Juli 2007 (OS 62, 446; ABl 2006, 1313). In Kraft seit 1. Januar 2008.
-[^42]: Fassung gemäss G vom 9. Juli 2007 (OS 62, 446; ABl 2006, 1313). In Kraft seit 1. Januar 2008.
-[^43]: Fassung gemäss Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573). In Kraft seit 1. Januar 2010 (OS 63, 152).
-[^44]: Text siehe OS 40, 566 ff.
-[^45]: Inkrafttreten: 1. Mai 1960 (OS 40, 593).
-[^46]: LS 151.
-[^47]: LS 230.
-[^48]: LS 413.30.
-[^49]: LS 700.1.
-[^50]: LS 711.1.
-[^51]: LS 712.1.
-[^52]: LS 732.1.
-[^53]: SR 721.80.
-[^54]: SR 832.10.
-[^55]: Eingefügt durch Gesetz über die Offenlegung von Interessenbindungen von Richterinnen und Richtern vom 13. Juni 1999 (OS 55, 434). In Kraft seit 1. Januar 2000 (OS 55, 496).
-[^56]: Formale Anpassung der Marginalien gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^15]: Fassung gemäss Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
+[^16]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^17]: Eingefügt durch Gesetz über die Verzugszinsen für öffentlichrechtliche Forderungen vom 17. Juni 2002 (OS 57, 277; ABl 2001, 1308). In Kraft seit 1. Juli 2003 (OS 58, 80).
+[^18]: LS 175.213.
+[^19]: LS 161.
+[^20]: Fassung gemäss G über die politischen Rechte vom 1. September 2003 (OS 58, 289; ABl 2002, 1507). In Kraft seit 1. Januar 2005 (OS 59, 194).
+[^21]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 572; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^22]: LS 211.1.
+[^23]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
+[^24]: Aufgehoben durch G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
+[^25]: LS 331.
+[^26]: Fassung gemäss G über die Wahl von teilamtlichen Mitgliedern der Gerichte vom 4. Januar 1999 (OS 56, 43). In Kraft seit 1. März 2000 (OS 56, 56).
+[^27]: LS 175.21.
+[^28]: LS 175.252.
+[^29]: Eingefügt durch G über die politischen Rechte vom 1. September 2003 (OS 58, 289; ABl 2002, 1507). In Kraft seit 1. Januar 2005 (OS 59, 194).
+[^30]: LS 351.
+[^31]: SR 142.20.
+[^32]: LS 551.19.
+[^33]: LS 131.1.
+[^34]: Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 26. September 2012.
+[^35]: SR 272.
+[^36]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
+[^37]: LS 631.1; LS 632.1.
+[^38]: Aufgehoben durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
+[^39]: Eingefügt durch Kantonsratsgesetz vom 17. Dezember 2012 (OS 68, 149; ABl 2012, 189). In Kraft seit 6. Mai 2013.
+[^40]: Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
+[^41]: LS 611.
+[^42]: Eingefügt durch G vom 9. Juli 2007 (OS 62, 446; ABl 2006, 1313). In Kraft seit 1. Januar 2008.
+[^43]: Fassung gemäss G vom 9. Juli 2007 (OS 62, 446; ABl 2006, 1313). In Kraft seit 1. Januar 2008.
+[^44]: Fassung gemäss Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573). In Kraft seit 1. Januar 2010 (OS 63, 152).
+[^45]: Text siehe OS 40, 566 ff.
+[^46]: Inkrafttreten: 1. Mai 1960 (OS 40, 593).
+[^47]: LS 151.
+[^48]: LS 230.
+[^49]: LS 413.30.
+[^50]: LS 700.1.
+[^51]: LS 711.1.
+[^52]: LS 712.1.
+[^53]: LS 732.1.
+[^54]: SR 721.80.
+[^55]: SR 832.10.
+[^56]: Eingefügt durch Gesetz über die Offenlegung von Interessenbindungen von Richterinnen und Richtern vom 13. Juni 1999 (OS 55, 434). In Kraft seit 1. Januar 2000 (OS 55, 496).
+[^57]: Formale Anpassung der Marginalien gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
