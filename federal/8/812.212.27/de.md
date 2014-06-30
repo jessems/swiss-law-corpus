@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/592"
 title: "Verordnung vom 18. August 2004 über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV)"
 short: "TAMV"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20140101-de-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20140701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20140701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 812.212.27
 
 (Tierarzneimittelverordnung, TAMV)
-vom 18. August 2004 (Stand am 1. Januar 2014)
+vom 18. August 2004 (Stand am 1. Juli 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5 Absatz 2 Buchstabe b, 42 Absatz 3, 44 und 82 Absatz 2
@@ -1111,8 +1111,8 @@ Heilmittel
 richten sich nach der Verordnung vom 23. Oktober 201347 über die Koordination der
 Kontrollen auf Landwirtschaftsbetrieben.48
 3bis Die zuständigen kantonalen Behörden sorgen dafür, dass die Kontrolldaten im
-zentralen Informationssystem nach Artikel 54a des Tierseuchengesetzes vom 1. Juli
-196649 erfasst oder dahin übermittelt werden.50
+Informationssystem für Vollzugsdaten des öffentlichen Veterinärdienstes (ASAN)
+nach der Verordnung vom 6. Juni 201449 über Informationssysteme für den öffentlichen Veterinärdienst erfasst oder dahin übermittelt werden.50
 4 Die Kantone können zur Kontrolle Stellen beiziehen, die nach der europäischen
 
 Norm ISO/IEC 17020 «Allgemeine Kriterien für den Betrieb verschiedener Typen
@@ -1143,16 +1143,22 @@ bei der Entnahme von Proben behilflich sein.
 
 2 Die Mitwirkung bei der Kontrolle wird nicht entschädigt.
 
-Art. 33
+Art. 3353
 
-Periodische Berichterstattung53
+Berichterstattung
 
-1 Die Kontrollorgane erstatten dem BLV periodisch Bericht über:54
+1 Die Kontrollorgane geben regelmässig die folgenden Daten in das Informations-
+
+system für Vollzugsdaten des öffentlichen Veterinärdienstes (ASAN) nach der
+Verordnung vom 6. Juni 201454 über Informationssysteme für den öffentlichen
+Veterinärdienst ein:
+a.
 
 47
 48
 49
 50
+
 51
 52
 53
@@ -1160,13 +1166,26 @@ Periodische Berichterstattung53
 
 16
 
-a.
-
 die Anzahl der kontrollierten Betriebe;
+
+SR 910.15
+Fassung gemäss Anhang 3 Ziff. 2 der V vom 23. Okt. 2013 über die Koordination der
+Kontrollen auf Landwirtschaftsbetrieben, in Kraft seit 1. Jan. 2014 (AS 2013 3867).
+SR 916.408
+Eingefügt durch Anhang 3 Ziff. 2 der V vom 23. Okt. 2013 über die Koordination der
+Kontrollen auf Landwirtschaftsbetrieben (AS 2013 3867). Fassung gemäss Anhang 3
+Ziff. II 3 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen
+Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
+Der Text dieser Norm kann eingesehen oder bezogen werden bei der SNV Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
+SR 946.512
+Fassung gemäss Anhang 3 Ziff. II 3 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
+SR 916.408
+
+Tierarzneimittelverordnung
 
 b.
 
-die Anzahl und Art der Beanstandungen;
+die Anzahl und die Art der Beanstandungen;
 
 c.
 
@@ -1176,27 +1195,11 @@ d.
 
 die erfolgten Strafanzeigen.
 
-SR 910.15
-Fassung gemäss Anhang 3 Ziff. 2 der V vom 23. Okt. 2013 über die Koordination der
-Kontrollen auf Landwirtschaftsbetrieben, in Kraft seit 1. Jan. 2014 (AS 2013 3867).
-SR 916.40
-Eingefügt durch Anhang 3 Ziff. 2 der V vom 23. Okt. 2013 über die Koordination der
-Kontrollen auf Landwirtschaftsbetrieben, in Kraft seit 1. Jan. 2014 (AS 2013 3867).
-Der Text dieser Norm kann eingesehen oder bezogen werden bei der SNV Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
-SR 946.512
-Fassung gemäss Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1455).
-Fassung gemäss Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1455).
-
-Tierarzneimittelverordnung
-
 812.212.27
 
-2 Das BLV wertet die Berichte aus und veröffentlicht sie in geeigneter Form.55
-3 Die Kontrollorgane können die Berichte dem kantonalen Veterinäramt zur Eingabe
+2 Das BLV wertet die Daten aus und veröffentlicht sie in geeigneter Form.
 
-in das zentrale Informationssystem nach Artikel 54a des Tierseuchengesetzes vom
-1. Juli 196656 übermitteln.57
-Art. 3458
+Art. 3455
 
 Anforderungen an die Kontrollorgane
 
@@ -1204,7 +1207,7 @@ Anforderungen an die Kontrollorgane
 
 müssen über ein Qualitätsmanagement-System nach international anerkannten
 Normen verfügen und nach der Akkreditierungs- und Bezeichnungsverordnung vom
-17. Juni 199659 akkreditiert sein.
+17. Juni 199656 akkreditiert sein.
 2 Die einzelnen Kontrolleurinnen und Kontrolleure müssen in ihrem Fachgebiet über
 
 eine ausreichende Qualifikation sowie über Erfahrung verfügen; darüber hinaus
@@ -1212,7 +1215,7 @@ müssen sie sich laufend fortbilden.
 3 Die Kontrolleurinnen und Kontrolleure müssen von den Betrieben, die sie kontrol-
 
 lieren, unabhängig sein. In den Fällen nach Artikel 10 des Bundesgesetzes vom
-20. Dezember 196860 über das Verwaltungsverfahren müssen sie in den Ausstand
+20. Dezember 196857 über das Verwaltungsverfahren müssen sie in den Ausstand
 treten.
 
 2. Abschnitt: Anforderungen an die Bearbeitung von Verbrauchsdaten
@@ -1220,7 +1223,7 @@ Art. 35
 
 Mitteilungspflicht
 
-1 Auf Verlangen des BLV haben zur Verfügung zu stellen:61
+1 Auf Verlangen des BLV haben zur Verfügung zu stellen:58
 
 a.
 
@@ -1237,21 +1240,14 @@ Behörden und Organisationen die Daten, die für den Vollzug dieser Verordnung e
 
 2 Das Institut übermittelt die Daten über den Vertrieb von Antibiotika periodisch an
 
-das BLV.62
+das BLV.59
 
 55
 56
 57
 58
 59
-60
-61
-62
 
-Fassung gemäss Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1455).
-SR 916.40
-Eingefügt durch Anhang Ziff. 3 der V vom 15. Nov. 2006 (AS 2006 5217). Fassung
-gemäss Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1455).
 Fassung gemäss Anhang 2 Ziff. 2 der Kontrollkoordinationsverordnung vom
 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
 SR 946.512
@@ -1270,7 +1266,7 @@ Datensammlung
 
 1 Das BLV bearbeitet die Personendaten, die ihm im Rahmen der Artikel 33 und 35
 
-zur Verfügung gestellt werden. Es erstellt damit namentlich eine TierarzneimittelVerbrauchsstatistik zur Überwachung der Antibiotikaresistenzsituation.63
+zur Verfügung gestellt werden. Es erstellt damit namentlich eine TierarzneimittelVerbrauchsstatistik zur Überwachung der Antibiotikaresistenzsituation.60
 2 Die
 
 nach dieser Verordnung zuständigen Kontrollorgane können selbstständig
@@ -1278,9 +1274,9 @@ Personendaten bearbeiten.
 
 3 Das BLV und das Institut können einander sowie dem BAG und dem BLW die
 
-erhobenen Daten zur Verfügung stellen.64
+erhobenen Daten zur Verfügung stellen.61
 4 Daten dürfen anonymisiert veröffentlicht werden.
-5 Sämtliche Bearbeitungen unterstehen dem Bundesgesetz vom 19. Juni 199265 über
+5 Sämtliche Bearbeitungen unterstehen dem Bundesgesetz vom 19. Juni 199262 über
 den Datenschutz.
 
 6. Kapitel: Schlussbestimmungen
@@ -1299,11 +1295,11 @@ Art. 39
 
 Übergangsbestimmungen
 
-1 …66
+1 …63
 2 Die Kontrollorgane haben die Anforderungen nach Artikel 34 bis spätestens fünf
 
 Jahre nach Inkrafttreten dieser Verordnung zu erfüllen.
-3 …67
+3 …64
 4 Arzneimittel-Vormischungen, deren Arzneimittelinformation keine Angaben über
 
 die Eignung der Mischung im vorgesehenen Verarbeitungsprozess enthalten (Art. 19
@@ -1313,11 +1309,11 @@ Bst. c), dürfen bis 1. Januar 2007 verwendet werden.
 Person aufbewahrt werden, müssen nach den Artikeln 4 und 5 etikettiert und mit
 einer Anwendungsanweisung versehen sein.
 
+60
+61
+62
 63
 64
-65
-66
-67
 
 18
 
@@ -1428,7 +1424,7 @@ ebenfalls dort festzuhalten.
 
 Heilmittel
 
-Anhang 268
+Anhang 265
 (Art. 12–14)
 
 Liste der veterinärmedizinischen Wirkstoffe,
@@ -1456,7 +1452,7 @@ K
 Tr
 V
 
-68
+65
 
 22
 
@@ -2690,9 +2686,9 @@ Anhang 3
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…69
+…66
 
-69
+66
 
 32
 
@@ -2701,14 +2697,14 @@ Die Änderungen können unter AS 2004 4057 konsultiert werden.
 Tierarzneimittelverordnung
 
 812.212.27
-Anhang 470
+Anhang 467
 (Art. 10a)
 
 Stoffe und Zubereitungen, die nicht an Nutztiere
 verabreicht werden dürfen
 Folgende Stoffe und Zubereitungen dürfen nicht an Nutztiere verabreicht werden:
 
-70
+67
 
 a.
 
