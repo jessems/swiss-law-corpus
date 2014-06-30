@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
 title: "Legge federale del 19 dicembre 1986 contro la concorrenza sleale (LCSl)"
 short: "LCSl"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20130101-it-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20140701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ contro la concorrenza sleale
 241
 
 (LCSl)
-del 19 dicembre 1986 (Stato 1° gennaio 2013)
+del 19 dicembre 1986 (Stato 1° luglio 2014)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 95 capoverso 1, 96, 97 capoversi 1 e 2 e 122 capoverso 1
@@ -118,14 +118,15 @@ indicare chiaramente il prezzo in contanti, il prezzo previsto dal contratto di
 credito e il tasso annuo effettivo;
 
 m.7 offre o conclude, nell’ambito di un’attività d’affari, un contratto di credito al
-consumo o una vendita a rate anticipate, utilizzando moduli contrattuali che
-contengono indicazioni incomplete o inesatte sull’oggetto del contratto, il
-prezzo, le condizioni di pagamento, la durata del contratto, il diritto di revoca o di disdetta del cliente o sul diritto di costui al pagamento anticipato del
-debito residuo;
-
+consumo utilizzando moduli contrattuali che contengono indicazioni incomplete o inesatte sull’oggetto del contratto, il prezzo, le condizioni di pagamento, la durata del contratto, il diritto di revoca o di disdetta del cliente o
+sul diritto di costui al pagamento anticipato del debito residuo;
+n.8 omette, in pubblici annunci concernenti un credito al consumo (lett. k) o un
+credito al consumo volto a finanziare beni e servizi (lett. l), di segnalare che
 5
 6
 7
+
+8
 
 2
 
@@ -133,15 +134,16 @@ Nuovo testo giusta il n. II 2 dell’all. 2 alla LF del 23 mar. 2001 sul credito
 in vigore dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
 Nuovo testo giusta il n. II 2 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo,
 in vigore dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
-Nuovo testo giusta il n. II 2 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo,
-in vigore dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
+Nuovo testo giusta il n. II della LF del 13 dic. 2013 (Abrogazione delle disposizioni
+concernenti il contratto di vendita a rate anticipate), in vigore dal 1° lug. 2014 (RU 2014
+869; FF 2013 3959 5017).
+Introdotta dal n. II 2 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore
+dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
 
-LCSl
+Concorrenza sleale. LF
 
 241
 
-n.8 omette, in pubblici annunci concernenti un credito al consumo (lett. k) o un
-credito al consumo volto a finanziare beni e servizi (lett. l), di segnalare che
 la concessione del credito al consumo è vietata se causa un eccessivo indebitamento del consumatore;
 o.9 trasmette o fa trasmettere mediante telecomunicazione pubblicità di massa
 che non ha relazione diretta con un contenuto richiesto e omette di chiedere
@@ -170,15 +172,14 @@ di:
 1. indicare in modo chiaro e completo la sua identità e il suo indirizzo di
 contatto, incluso il suo indirizzo di posta elettronica,
 2. indicare le singole fasi tecniche della conclusione di un contratto,
-8
+3. mettere a disposizione mezzi tecnici adeguati che permettono di individuare e correggere errori di immissione prima dell’invio dell’ordinazione,
+
 9
 10
 11
 12
 13
 
-Introdotta dal n. II 2 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore
-dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
 Introdotta dal n. 1 dell’all. alla LF del 24 mar. 2006, in vigore dal 1° apr. 2007
 (RU 2007 921; FF 2003 6883).
 Introdotta dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909;
@@ -196,10 +197,8 @@ FF 2009 5337).
 
 Concorrenza sleale
 
-3.
 4.
 
-mettere a disposizione mezzi tecnici adeguati che permettono di individuare e correggere errori di immissione prima dell’invio dell’ordinazione,
 confermare immediatamente per via elettronica l’ordinazione del cliente;
 
 t.14 nell’ambito di un concorso o di un’estrazione a sorte promette una vincita la
@@ -223,18 +222,24 @@ a.
 
 incita il cliente a rescindere un contratto per stipularne uno con lui;
 
-b.
+b.17
 
-…17
+…
 
 c.
 
 induce lavoratori, mandatari o altri ausiliari a rivelare o a spiare segreti di
 fabbrica o d’affari del loro datore di lavoro o del loro mandante;
 
-d.18 incita il compratore o creditato che ha concluso una vendita a rate anticipate
-o un contratto di credito al consumo, a revocare il contratto oppure il compratore che ha concluso una vendita a rate anticipate, a disdirla, per stipulare
-il contratto con lui.
+d.18 incita il consumatore che ha concluso un contratto di credito al consumo a
+revocare il contratto, per stipularne uno con lui.
+Art. 4a19
+
+Corruzione attiva e passiva
+
+1 Agisce in modo sleale chiunque:
+
+a.
 
 14
 15
@@ -243,8 +248,12 @@ il contratto con lui.
 
 18
 
+19
+
 4
 
+offre, promette o procura un indebito vantaggio a un lavoratore, a un associato, a un mandatario o a un altro ausiliario di un terzo nel settore privato, a
+favore di lui o di terzi, per indurlo a commettere un atto o un’omissione in
 Introdotta dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909;
 FF 2009 5337).
 Introdotta dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909;
@@ -254,26 +263,19 @@ FF 2009 5337).
 Abrogata dal n. 1 dall’art. 2 del DF del 7 ott. 2005 che approva e traspone nel diritto
 svizzero la Conv. penale del Consiglio d’Europa sulla corruzione e il relativo Prot.
 aggiuntivo, con effetto dal 1° lug. 2006 (RU 2006 2371; FF 2004 6189).
-Nuovo testo giusta il n. II 2 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo,
-in vigore dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
+Nuovo testo giusta il n. II della LF del 13 dic. 2013 (Abrogazione delle disposizioni
+concernenti il contratto di vendita a rate anticipate), in vigore dal 1° lug. 2014 (RU 2014
+869; FF 2013 3959 5017).
+Introdotto dal n. 1 dall’art. 2 del DF del 7 ott. 2005 che approva e traspone nel diritto
+svizzero la Conv. penale del Consiglio d’Europa sulla corruzione e il relativo Prot.
+aggiuntivo, in vigore dal 1° lug. 2006 (RU 2006 2371; FF 2004 6189).
+
+Concorrenza sleale. LF
 
 241
 
-LCSl
-
-Art. 4a19
-
-Corruzione attiva e passiva
-
-1 Agisce in modo sleale chiunque:
-
-a.
-
-offre, promette o procura un indebito vantaggio a un lavoratore, a un associato, a un mandatario o a un altro ausiliario di un terzo nel settore privato, a
-favore di lui o di terzi, per indurlo a commettere un atto o un’omissione in
 relazione con le sue attività di servizio o d’affari e contrastante coi doveri
 d’ufficio o sottostante al suo potere d’apprezzamento;
-
 b.
 
 in qualità di lavoratore, associato, mandatario o altro ausiliario di un terzo
@@ -319,19 +321,6 @@ Inosservanza di condizioni di lavoro
 Agisce in modo sleale, segnatamente, chiunque non rispetta condizioni di lavoro
 imposte anche al concorrente da norme giuridiche o per contratto o conformi agli usi
 professionali o locali.
-
-19
-
-Introdotto dal n. 1 dall’art. 2 del DF del 7 ott. 2005 che approva e traspone nel diritto
-svizzero la Conv. penale del Consiglio d’Europa sulla corruzione e il relativo Prot.
-aggiuntivo, in vigore dal 1° lug. 2006 (RU 2006 2371; FF 2004 6189).
-
-5
-
-241
-
-Concorrenza sleale
-
 Art. 820
 
 Utilizzazione di condizioni commerciali abusive
@@ -339,6 +328,17 @@ Utilizzazione di condizioni commerciali abusive
 Agisce segnatamente in modo sleale chiunque utilizza condizioni commerciali
 generali che, violando il principio della buona fede, comportano a detrimento dei
 consumatori un notevole e ingiustificato squilibrio tra i diritti e gli obblighi contrattuali.
+
+20
+
+Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° lug. 2012
+(RU 2011 4909; FF 2009 5337).
+
+5
+
+241
+
+Concorrenza sleale
 
 Sezione 2: Disposizioni di procedura21
 Art. 9
@@ -380,19 +380,27 @@ o lesi da concorrenza sleale nei loro interessi economici.
 da:25
 a.
 
-20
+associazioni professionali ed economiche autorizzate dai loro statuti a difendere gli interessi economici dei loro membri;
+
+b.
+
+organizzazioni d’importanza nazionale o regionale che per statuto si dedicano alla protezione dei consumatori.
+
+c.26 …
+3 Le azioni previste nell’articolo 9 capoversi 1 e 2 possono essere proposte anche
+
+dalla Confederazione, se essa ritiene necessario tutelare l’interesse pubblico, segnatamente se:
+a.
 21
 22
 23
 24
 25
+26
 
 6
 
-associazioni professionali ed economiche autorizzate dai loro statuti a difendere gli interessi economici dei loro membri;
-
-Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° lug. 2012
-(RU 2011 4909; FF 2009 5337).
+è minacciata o lesa la reputazione della Svizzera all’estero e le persone colpite nei loro interessi economici risiedono all’estero; o
 Nuovo testo giusta il n. II 15 dell’all. 1 al Codice di procedura civile del 19 dic. 2008,
 in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 Nuovo testo giusta il n. II 15 dell’all. 1 al Codice di procedura civile del 19 dic. 2008,
@@ -402,27 +410,15 @@ Nuovo testo giusta il n. II 15 dell’all. 1 al Codice di procedura civile del 1
 in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 Nuovo testo giusta il n. I della LF del 20 mar. 1992, in vigore dal 1° ago. 1992
 (RU 1992 1514; FF 1992 I 312).
+Introdotta dal n. I della LF del 20 mar. 1992 (RU 1992 1514; FF 1992 I 312). Abrogata
+dal n. I della LF del 17 giu. 2011, con effetto dal 1° apr. 2012 (RU 2011 4909; FF 2009
+5337).
 
-LCSl
+Concorrenza sleale. LF
+
+b.
 
 241
-
-b.
-
-organizzazioni d’importanza nazionale o regionale che per statuto si dedicano alla protezione dei consumatori.
-
-c.
-
-… 26
-
-3 Le azioni previste nell’articolo 9 capoversi 1 e 2 possono essere proposte anche
-
-dalla Confederazione, se essa ritiene necessario tutelare l’interesse pubblico, segnatamente se:
-a.
-
-è minacciata o lesa la reputazione della Svizzera all’estero e le persone colpite nei loro interessi economici risiedono all’estero; o
-
-b.
 
 sono minacciati o lesi gli interessi di molte persone, di un gruppo di soggetti
 appartenenti a un determinato settore economico oppure altri interessi collettivi.27
@@ -450,7 +446,9 @@ Inversione dell’onere della prova
 
 gazioni di fatto contenute nella pubblicità se, tenuto conto degli interessi legittimi
 dell’inserzionista e di ogni altra parte nel procedimento, tale esigenza sembra appropriata nel singolo caso.
-26
+2 … 33
+
+Art. 14 e 1534
 
 27
 28
@@ -458,10 +456,9 @@ dell’inserzionista e di ogni altra parte nel procedimento, tale esigenza sembr
 30
 31
 32
+33
+34
 
-Introdotta dal n. I della LF del 20 mar. 1992 (RU 1992 1514; FF 1992 I 312). Abrogata
-dal n. I della LF del 17 giu. 2011, con effetto dal 1° apr. 2012 (RU 2011 4909; FF 2009
-5337).
 Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909;
 FF 2009 5337).
 Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909;
@@ -473,16 +470,16 @@ Abrogati dal n. II 15 dell’all. 1 al Codice di procedura civile del 19 dic. 20
 dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° apr. 1994 (RU 1994 375;
 FF 1993 I 609).
+Abrogato dal n. II 15 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
+dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+Abrogati dal n. II 15 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
+dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
 7
 
 241
 
 Concorrenza sleale
-
-2 … 33
-
-Art. 14 e 1534
 
 Capitolo 3: Disposizioni di diritto amministrativo35
 Art. 16
@@ -518,16 +515,6 @@ Art. 18
 Indicazioni fallaci di prezzi
 
 È vietato, usando procedimenti che possono indurre in errore:
-
-33
-34
-35
-36
-37
-38
-
-8
-
 a.
 
 indicare prezzi;
@@ -535,23 +522,6 @@ indicare prezzi;
 b.
 
 annunciare riduzioni di prezzo; o
-
-Abrogato dal n. II 15 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
-dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-Abrogati dal n. II 15 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
-dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012
-(RU 2011 4909; FF 2009 5337).
-Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal
-1° gen. 2013 (RU 2012 6235; FF 2010 7073).
-Abrogato dall’art. 26 della LF del 17 giu. 2011 sulla metrologia, con effetto dal 1° gen.
-2013 (RU 2012 6235; FF 2010 7073).
-Introdotto dall’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen.
-2013 (RU 2012 6235; FF 2010 7073).
-
-241
-
-LCSl
 
 c.
 
@@ -565,6 +535,26 @@ Obbligo d’informare
 
 menti in quanto necessario per l’accertamento dei fatti.
 2 Sottostanno all’obbligo d’informare:
+
+35
+36
+37
+38
+
+8
+
+Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012
+(RU 2011 4909; FF 2009 5337).
+Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal
+1° gen. 2013 (RU 2012 6235; FF 2010 7073).
+Abrogato dall’art. 26 della LF del 17 giu. 2011 sulla metrologia, con effetto dal 1° gen.
+2013 (RU 2012 6235; FF 2010 7073).
+Introdotto dall’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen.
+2013 (RU 2012 6235; FF 2010 7073).
+
+Concorrenza sleale. LF
+
+241
 
 a.39 le persone e le ditte che offrono in vendita merci al consumatore o le producono, ne fanno commercio o le acquistano;
 b.
@@ -605,14 +595,23 @@ rare con le autorità estere competenti e con organizzazioni o enti internaziona
 particolare, coordinare le indagini, sempre che:
 a.
 
+tale collaborazione sia necessaria per lottare contro le pratiche d’affari sleali;
+e
+
+b.
+
+le autorità estere, le organizzazioni internazionali o gli enti internazionali
+siano vincolati al segreto d’ufficio o sottostiano a un corrispondente obbligo
+di discrezione.
+
+2 Il Consiglio federale può concludere accordi internazionali di collaborazione con le
+autorità estere di vigilanza per lottare contro le pratiche d’affari sleali.
+
 39
 40
 41
 42
 43
-
-tale collaborazione sia necessaria per lottare contro le pratiche d’affari sleali;
-e
 
 Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal
 1° gen. 2013 (RU 2012 6235; FF 2010 7073).
@@ -628,15 +627,6 @@ Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 201
 241
 
 Concorrenza sleale
-
-b.
-
-le autorità estere, le organizzazioni internazionali o gli enti internazionali
-siano vincolati al segreto d’ufficio o sottostiano a un corrispondente obbligo
-di discrezione.
-
-2 Il Consiglio federale può concludere accordi internazionali di collaborazione con le
-autorità estere di vigilanza per lottare contro le pratiche d’affari sleali.
 
 Art. 22
 
@@ -684,11 +674,21 @@ anni o con una pena pecuniaria.46
 e 10.
 3 La Confederazione ha i diritti procedurali di un accusatore privato.47
 
+Art. 24
+
+Violazione dell’obbligo d’indicare i prezzi al consumatore
+
+1 Chiunque, intenzionalmente:48
+
+a.49 viola l’obbligo di indicare i prezzi (art. 16) o il prezzo unitario (art. 16a);
+
 44
 45
 
 46
 47
+48
+49
 
 10
 
@@ -700,19 +700,16 @@ Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 1
 in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
 Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909;
 FF 2009 5337).
+Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal
+1° gen. 2013 (RU 2012 6235; FF 2010 7073).
+Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal
+1° gen. 2013 (RU 2012 6235; FF 2010 7073).
+
+Concorrenza sleale. LF
+
+b.
 
 241
-
-LCSl
-
-Art. 24
-
-Violazione dell’obbligo d’indicare i prezzi al consumatore
-
-1 Chiunque, intenzionalmente:48
-
-a.49 viola l’obbligo di indicare i prezzi (art. 16) o il prezzo unitario (art. 16a);
-b.
 
 contravviene alle prescrizioni sull’indicazione dei prezzi nella pubblicità
 (art. 17);
@@ -749,19 +746,21 @@ Dipartimento federale dell’economia, della formazione e della ricerca54, in co
 integrale, immediatamente e gratuitamente, tutte le sentenze, tutti i decreti penali e
 tutte le decisioni di non doversi procedere.55
 
-48
-49
+Capitolo 5: Disposizioni finali
+Art. 28
+
+Diritto previgente: abrogazione
+
+La legge federale del 30 settembre 194356 sulla concorrenza sleale è abrogata.
+
 50
 51
 52
 53
 54
 55
+56
 
-Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal
-1° gen. 2013 (RU 2012 6235; FF 2010 7073).
-Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal
-1° gen. 2013 (RU 2012 6235; FF 2010 7073).
 Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal
 1° gen. 2013 (RU 2012 6235; FF 2010 7073).
 Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002,
@@ -773,6 +772,7 @@ Nuova espr. giusta il n. I 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dip
 vigore dal 1° gen. 2013 (RU 2012 3655).
 Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012
 (RU 2011 4909; FF 2009 5337).
+[CS 2 935; RU 1962 1085 art. 2 , 1970 308, 1978 2057]
 
 11
 
@@ -780,12 +780,6 @@ Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 201
 
 Concorrenza sleale
 
-Capitolo 5: Disposizioni finali
-Art. 28
-
-Diritto previgente: abrogazione
-
-La legge federale del 30 settembre 194356 sulla concorrenza sleale è abrogata.
 Art. 29
 
 Referendum ed entrata in vigore
@@ -795,10 +789,8 @@ Referendum ed entrata in vigore
 
 Data dell’entrata in vigore: 1° marzo 198857
 
-56
 57
 
 12
 
-[CS 2 935; RU 1962 1085 art. 2 , 1970 308, 1978 2057]
 DCF del 14 dic. 1987
