@@ -3,90 +3,94 @@ jurisdiction: "FR"
 number: "721.1.53"
 title: "Beschluss über das Pilzreservat Moosboden, Gemeinde Cerniat, Staatswald Höllbach"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/23481/de"
+version: "2014-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.1.53/versions/5350/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5332"
-format: "pdf"
+format: "lexwork"
 ---
 
 721.1.53
-Beschluss
-vom 12. Oktober 1999
 
-über das Pilzreservat Moosboden, Gemeinde Cerniat,
-Staatswald Höllbach
+Beschluss über das Pilzreservat Moosboden, Gemeinde Cerniat, Staatswald Höllbach
+
+vom 12.10.1999 (Fassung in Kraft getreten am 01.07.2014)
+
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Bundesgesetz vom 1. Juli 1966 über den Natur- und
-Heimatschutz;
-gestützt auf die Verordnung vom 16. Januar 1991 über den Natur- und
-Heimatschutz;
-gestützt auf die Artikel 281 und 282 des Einführungsgesetzes vom 22.
-November 1911 zum Schweizerischen Zivilgesetzbuch für den Kanton
-Freiburg;
-gestützt auf den Beschluss vom 12. März 1973 betreffend den Schutz der
-freiburgischen Tier- und Pflanzenwelt;
-gestützt auf den Ausführungsbeschluss vom 28. Juni 1994 zur
-Bundesgesetzgebung über den Natur- und Heimatschutz;
-gestützt auf den Beschluss vom 13. Februar 1989 über das Pilzreservat
-Moosboden, Gemeinde Cerniat;
+
+gestützt auf das Bundesgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz;
+
+gestützt auf die Verordnung vom 16. Januar 1991 über den Natur- und Heimatschutz;
+
+gestützt auf die Artikel 281 und 282 des Einführungsgesetzes vom 22. November 1911 zum Schweizerischen Zivilgesetzbuch für den Kanton Freiburg;
+
+gestützt auf den Beschluss vom 12. März 1973 betreffend den Schutz der freiburgischen Tier- und Pflanzenwelt;
+
+gestützt auf den Ausführungsbeschluss vom 28. Juni 1994 zur Bundesgesetzgebung über den Natur- und Heimatschutz;
+
+gestützt auf den Beschluss vom 13. Februar 1989 über das Pilzreservat Moosboden, Gemeinde Cerniat;
+
 in Erwägung:
-Mit dem Beschluss vom 13. Februar 1989 wurde im Staatswald Höllbach
-auf dem Gebiet der Gemeinde Cerniat das Pilzreservat Moosboden
-errichtet, um wissenschaftliche Studien der Pilzökologie in einem typischen
-Waldtyp der Voralpen zu erlauben.
-Während der letzten 10 Jahre wurden die wissenschaftlichen Arbeiten von
-der Eidgenössischen Forschungsanstalt für Wald, Schnee und Landschaft
-(WSL) ausgeführt. Die WSL hat nun ein Folgeprogramm ausgearbeitet, das
-die Weiterführung der wertvollen langfristigen Datenreihe garantiert und
-aktuelle pilzökologische Fragestellungen untersucht. Dieses Programm
-verlangt, dass der Beschluss vom 13. Februar 1989 bis Ende 2009
-verlängert wird.
+
+Mit dem Beschluss vom 13. Februar 1989 wurde im Staatswald Höllbach auf dem Gebiet der Gemeinde Cerniat das Pilzreservat Moosboden errichtet, um wissenschaftliche Studien der Pilzökologie in einem typischen Waldtyp der Voralpen zu erlauben.
+
+Während der letzten 10 Jahre wurden die wissenschaftlichen Arbeiten von der Eidgenössischen Forschungsanstalt für Wald, Schnee und Landschaft (WSL) ausgeführt. Die WSL hat nun ein Folgeprogramm ausgearbeitet, das die Weiterführung der wertvollen langfristigen Datenreihe garantiert und aktuelle pilzökologische Fragestellungen untersucht. Dieses Programm verlangt, dass der Beschluss vom 13. Februar 1989 bis Ende 2009 verlängert wird.
+
 Auf Antrag der Direktion des Innern und der Landwirtschaft,
 
-1
-
-721.1.53
 beschliesst:
-Art. 1
-1 Als «Pilzreservat Moosboden» wird eine im Gelände näher bezeichnete
-und abgegrenzte Versuchsfläche auf Artikel Nr. 262 des Grundbuchs von
-Cerniat im Gebiet Moosboden/Obere Tatüren, Staatswald Höllbach
-ausgeschieden.
-2 Dieses Pilzreservat dient wissenschaftlichen Studien.
 
-Art. 2
-Im Reservat ist das Sammeln, Ausreissen und Zerstören von Pilzen
-untersagt.
-Art. 3
-Der Bestand des Reservats wird bis Ende 2009 verlängert.
-Art. 4
-Das Forstpersonal und die Wildhüter-Fischereiaufseher sind von Amtes
-wegen verpflichtet, jede Übertretung des vorliegenden Beschlusses
-anzuzeigen. Dieses Recht kann an Personen übertragen werden, die an den
-Studien im Reservat mitwirken; zu diesem Zweck wird ihnen vom Amt für
-Wald, Wild und Fischerei eine Legitimationskarte ausgestellt.
-Art. 5
-1 Wer gegen ein Verbot nach Artikel 2 verstösst, wird nach den
-Bestimmungen des Bundesrechts mit Busse bestraft.
-2 Zuwiderhandlungen werden nach dem Justizgesetz verfolgt und beurteilt.
+###### Art. 1
 
-Art. 6
-1 Das
+<sup>1</sup> Als «Pilzreservat Moosboden» wird eine im Gelände näher bezeichnete und abgegrenzte Versuchsfläche auf Artikel Nr. 262 des Grundbuchs von Cerniat im Gebiet Moosboden/Obere Tatüren, Staatswald Höllbach ausgeschieden.
 
-Amt für Wald, Wild und Fischerei wird mit dem Vollzug dieses
-Beschlusses beauftragt.
+<sup>2</sup> Dieses Pilzreservat dient wissenschaftlichen Studien.
 
-2 Dieser Beschluss tritt am 1. Januar 2000 in Kraft.
-3
-Er wird im Amtsblatt veröffentlicht
-Gesetzessammlung aufgenommen.
+###### Art. 2
 
-und
+<sup>1</sup> Im Reservat ist das Sammeln, Ausreissen und Zerstören von Pilzen untersagt.
 
-in
+###### Art. 3
 
-die
+<sup>1</sup> Der Bestand des Reservats wird bis Ende 2009 verlängert.
 
-Amtliche
+###### Art. 4 …
 
-2
+###### Art. 5 …
+
+###### Art. 6
+
+<sup>1</sup> Das Amt für Wald, Wild und Fischerei wird mit dem Vollzug dieses Beschlusses beauftragt.
+
+<sup>2</sup> Dieser Beschluss tritt am 1. Januar 2000 in Kraft.
+
+<sup>3</sup> Er wird im Amtsblatt veröffentlicht und in die Amtliche Gesetzessammlung aufgenommen.
+
+BL/AGS 1999 f 389 / d 396
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 12.10.1999 | Erlass | Grunderlass | 01.01.2000 | BL/AGS 1999 f 389 / d 396 |
+| 14.11.2002 | Art. 4 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 6 | geändert | 01.01.2003 | 2002_120 (d) |
+| 16.12.2003 | Art. 4 | geändert | 01.01.2004 | 2003_188 |
+| 20.06.2005 | Art. 5 | geändert | 01.07.2005 | 2005_059 |
+| 30.11.2010 | Art. 5 | geändert | 01.01.2011 | 2010_153 |
+| 11.12.2012 | Art. 5 | geändert | 01.01.2013 | 2012_122 |
+| 27.05.2014 | Art. 4 | aufgehoben | 01.07.2014 | 2014_052 |
+| 27.05.2014 | Art. 5 | aufgehoben | 01.07.2014 | 2014_052 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 12.10.1999 | 01.01.2000 | BL/AGS 1999 f 389 / d 396 |
+| Art. 4 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 4 | geändert | 16.12.2003 | 01.01.2004 | 2003_188 |
+| Art. 4 | aufgehoben | 27.05.2014 | 01.07.2014 | 2014_052 |
+| Art. 5 | geändert | 20.06.2005 | 01.07.2005 | 2005_059 |
+| Art. 5 | geändert | 30.11.2010 | 01.01.2011 | 2010_153 |
+| Art. 5 | geändert | 11.12.2012 | 01.01.2013 | 2012_122 |
+| Art. 5 | aufgehoben | 27.05.2014 | 01.07.2014 | 2014_052 |
+| Art. 6 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
