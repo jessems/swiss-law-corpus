@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Ordinanza del 24 ottobre 2007 sull'ammissione, il soggiorno e l'attività lucrativa (OASA)"
 short: "OASA"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20140101-it-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20140701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’ammissione, il soggiorno e l’attività lucrativa
 142.201
 
 (OASA)
-del 24 ottobre 2007 (Stato 1° gennaio 2014)
+del 24 ottobre 2007 (Stato 1° luglio 2014)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 16 dicembre 20051 sugli stranieri (LStr);
@@ -2863,7 +2863,7 @@ Comunicazione di dati personali a uno Stato non vincolato da
 nessuno degli Accordi di associazione alla normativa di Schengen
 
 È data una protezione adeguata dello straniero in questione ai sensi dell’articolo 102c capoverso 3 LAsi se sono fornite garanzie sufficienti, risultanti segnatamente dalle clausole contrattuali, sui punti seguenti:
-a.
+
 75
 76
 77
@@ -2873,8 +2873,15 @@ a.
 
 40
 
+a.
+
 i principi della legittimità e della buona fede nel trattamento dei dati nonché
 dell’esattezza dei dati sono rispettati;
+
+b.
+
+lo scopo della comunicazione è chiaramente stabilito;
+
 RS 810.12
 RS 361.3. Ora: O sul trattamento dei dati segnaletici di natura biometrica.
 RS 142.513
@@ -2885,10 +2892,6 @@ Introdotto dal n. I 3 dell’O del 22 ott. 2008, in vigore dal 12 dic. 2008 (RU 
 Ammissione, soggiorno ed attività lucrativa. O
 
 142.201
-
-b.
-
-lo scopo della comunicazione è chiaramente stabilito;
 
 c.
 
@@ -2947,12 +2950,18 @@ Art. 91
 Diritto previgente: abrogazione
 
 Le seguenti ordinanze sono abrogate:
-1.
 
 81
 82
 
+1.
+
 l’ordinanza d’esecuzione del 1° marzo 194982 della legge federale concernente la dimora e il domicilio degli stranieri;
+
+2.
+
+l’ordinanza del 20 aprile 198383 concernente la procedura di approvazione
+nel diritto in materia di stranieri;
 
 Introdotto dal n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6273).
 [RU 1949 233, 1980 1730 art. 16, 1983 534, 1986 1791 art. 57 cpv. 2, 1987 1669 art. 13
@@ -2963,11 +2972,6 @@ n. 2, 1989 2234 art. 57 cpv. 2, 1996 2243 n. I 31, 2006 965 all. n. 2 4705 n. II
 142.201
 
 Migrazione
-
-2.
-
-l’ordinanza del 20 aprile 198383 concernente la procedura di approvazione
-nel diritto in materia di stranieri;
 
 3.
 
@@ -2982,6 +2986,26 @@ l’ordinanza del 19 gennaio 196585 concernente l’assicurazione d’un permess
 l’ordinanza del 6 ottobre 198686 che limita l’effettivo degli stranieri.
 
 Art. 91a87
+
+Disposizione transitoria concernente i contingenti autonomi
+per i cittadini della Croazia
+
+1 Fino all’entrata in vigore del protocollo relativo all’estensione dell’accordo sulla
+
+libera circolazione delle persone alla Croazia, la Confederazione dispone di contingenti annuali supplementari per il rilascio di permessi di soggiorno di breve durata ai
+sensi dell’articolo 19 e di permessi di dimora ai sensi dell’articolo 20 ai cittadini
+della Croazia.
+2 Per le persone di cui al capoverso 1, la Confederazione dispone pro rata temporis
+
+dei contingenti annuali seguenti:
+a.
+
+permessi di dimora (art. 20): 50,
+
+b.
+
+permessi di soggiorno di breve durata (art. 19): 450.
+
 Art. 92
 
 Entrata in vigore
@@ -3005,8 +3029,8 @@ all. 3 n.1]
 1993 1460 2944, 1994 2310, 1995 4869 5243, 1997 2410, 1998 860 2726,
 2002 1769 3571 4167 n. II, 2004 4389 5397, 2005 4841, 2006 1945 all. 3
 n. 12 4705 n. II 87 4739 n. I 4 4869 n. I 6, 2007 4967]
-Introdotto dal n. I dell’O del 18 giu. 2008 (RU 2008 2737). Abrogato dal n. I dell’O del
-4 dic. 2009, con effetto dal 1° gen. 2010 (RU 2009 6413).
+Introdotto dal n. I dell’O del 18 giu. 2008 (RU 2008 2737). Nuovo testo giusta n. I dell’O
+del 29 nov. 2013, in vigore dal 1° lug. 2014 (RU 2013 4371, 2014 997).
 
 142.201
 
