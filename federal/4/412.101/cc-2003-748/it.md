@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Ordinanza del 19 novembre 2003 sulla formazione professionale (OFPr)"
 short: "OFPr"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20130101-it-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20140701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla formazione professionale
 412.101
 
 (OFPr)
-del 19 novembre 2003 (Stato 1° gennaio 2013)
+del 19 novembre 2003 (Stato 1° luglio 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 65 capoverso 1 della legge del 13 dicembre 20021
@@ -1690,17 +1690,17 @@ c.
 
 la designazione del ramo;
 
-Introdotta dal n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6005).
-
-Formazione professionale. O
-
-412.101
-
 d.
 
 se del caso, la delimitazione regionale;
 
+Introdotta dal n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6005).
+
+Formazione professionale. O
+
 e.
+
+412.101
 
 la delimitazione delle prestazioni in rapporto ad altri fondi per la formazione
 professionale.
@@ -1808,6 +1808,41 @@ lieri.
 4 Sono fatti salvi gli accordi internazionali.
 
 Art. 69a26
+
+Riconoscimento delle qualifiche professionali croate
+(art. 68 LFPr)
+
+1 Le qualifiche professionali croate conseguite da cittadini dell’UE/AELS che con-
+
+sentono di esercitare una professione regolamentata in Svizzera sono riconosciute in
+applicazione della direttiva 2005/36/CE27 nella versione in vigore secondo l’allegato
+III sezione A numero 1 dell’Accordo del 21 giugno 199928 tra la Confederazione
+Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla
+libera circolazione delle persone.
+
+26
+27
+28
+
+26
+
+Introdotto dal n. II dell’O del 14 set. 2005 (RU 2005 4645). Nuovo testo giusta il n. I
+dell’O del 20 giu. 2014, in vigore dal 1° lug. 2014 (RU 2014 1873).
+Direttiva 2005/36/CE del Parlamento europeo e del Consiglio del 7 settembre 2005
+relativa al riconoscimento delle qualifiche professionali.
+RS 0.142.112.681
+
+Formazione professionale. O
+
+412.101
+
+2 Per
+
+quanto riguarda il sistema settoriale di riconoscimento delle qualifiche di
+infermieri responsabili dell’assistenza generale sono applicabili le disposizioni
+pertinenti dell’allegato III numero 1 del trattato di adesione della Repubblica di
+Croazia all’UE29 e della direttiva 2013/25/UE30.
+
 Art. 70
 
 Provvedimenti di compensazione
@@ -1828,18 +1863,6 @@ al possesso di un determinato diploma o certificato.
 i cicli di formazione di adeguamento o altre procedure di qualificazione.
 4 I costi dei provvedimenti di compensazione sono addebitati ai candidati.
 
-26
-
-26
-
-Introdotto dal n. II dell’O del 14 set. 2005 (RU 2005 4645). Abrogato dal n. 2 dell’all.
-all’O dal 16 giu. 2006 sugli emolumenti della SEFRI, con effetto dal 1° ago. 2006
-(RU 2006 2639).
-
-Formazione professionale. O
-
-412.101
-
 Capitolo 10: Disposizioni finali
 Sezione 1: Esecuzione
 Art. 71
@@ -1854,23 +1877,48 @@ ti disciplinata.
 
 SEFRI è l’organo di contatto per il mutuo riconoscimento dei diplomi
 nell’ambito dell’esecuzione dei seguenti accordi internazionali:
+
+29
+
+30
+
+Trattato tra il Regno del Belgio, la Repubblica di Bulgaria, la Repubblica ceca, il Regno
+di Danimarca, la Repubblica federale di Germania, la Repubblica di Estonia, l’Irlanda, la
+Repubblica ellenica, il Regno di Spagna, la Repubblica francese, la Repubblica italiana, la
+Repubblica di Cipro, la Repubblica di Lettonia, la Repubblica di Lituania, il Granducato
+di Lussemburgo, la Repubblica di Ungheria, la Repubblica di Malta, il Regno dei Paesi
+Bassi, la Repubblica d’Austria, la Repubblica di Polonia, la Repubblica portoghese, la
+Romania, la Repubblica di Slovenia, la Repubblica slovacca, la Repubblica di Finlandia,
+il Regno di Svezia, il Regno Unito di Gran Bretagna e Irlanda del Nord (Stati membri
+dell’Unione europea) e la Repubblica di Croazia relativo all’adesione della Repubblica di
+Croazia all’Unione europea, versione GU L 112 del 24.4.2012, p. 10.
+Direttiva 2013/25/UE del Consiglio del 13 maggio 2013 che adegua determinate direttive
+in materia di diritto di stabilimento e libera prestazione dei servizi a motivo dell’adesione
+della Repubblica di Croazia, versione GU L 158 del 10.6.2013, p. 368.
+
+27
+
+412.101
+
+Istruzione professionale
+
 a.
 
-Accordo del 21 giugno 199927 tra la Confederazione Svizzera, da una parte,
+Accordo del 21 giugno 199931 tra la Confederazione Svizzera, da una parte,
 e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone;
 
 b.
 
-Convenzione del 4 gennaio 196028 istitutiva dell’Associazione europea di
+Convenzione del 4 gennaio 196032 istitutiva dell’Associazione europea di
 libero scambio (AELS).
 
-Art. 71a29
+Art. 71a33
 
 Emolumenti della SEFRI
 
 Gli emolumenti per le decisioni di prima istanza e le prestazioni riguardanti il campo
 d’attività della SEFRI sono disciplinati nell’ordinanza sugli emolumenti SEFRI del
-16 giugno 200630.
+16 giugno 200634.
 Art. 72
 
 Diritto d’accesso e obbligo d’informazione
@@ -1894,29 +1942,33 @@ mento penale.
 
 zione nel registro pubblico è cancellata.
 
-27
-28
-29
-30
-
-RS 0.142.112.681
-RS 0.632.31
-Introdotto dal n. 2 dell’all. all’O dal 16 giu. 2006 sugli emolumenti dell’UFFT, in vigore
-dal 1° ago. 2006 (RU 2006 2639).
-RS 412.109.3
-
-27
-
-412.101
-
-Istruzione professionale
-
 Sezione 2: Abrogazione e modifica del diritto vigente
 Art. 74
 1 L’abrogazione e la modifica del diritto vigente sono disciplinate nell’allegato.
 2 La SEFRI è competente dell’abrogazione dei regolamenti di tirocinio emanati dal
 
-DEFR in base all’articolo 12 della legge federale del 19 aprile 197831 sulla formazione professionale.
+DEFR in base all’articolo 12 della legge federale del 19 aprile 197835 sulla formazione professionale.
+
+31
+32
+33
+34
+35
+
+28
+
+RS 0.142.112.681
+RS 0.632.31
+Introdotto dal n. 2 dell’all. all’O dal 16 giu. 2006 sugli emolumenti del SEFRI, in vigore
+dal 1° ago. 2006 (RU 2006 2639).
+RS 412.109.3
+[RU 1979 1687, 1985 660 n. I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4, 1992 288 all.
+n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 n. 2 e all. n. 1, 1998 1822 art. 2, 1999 2374 n. I
+2, 2003 187 all. n. II 2. RU 2003 4557 all. ch. I 1]
+
+Formazione professionale. O
+
+412.101
 
 Sezione 3: Disposizioni transitorie
 Art. 75
@@ -1949,28 +2001,12 @@ di applicazione del diritto anteriore
 
 1 I responsabili della formazione professionale non soggetti al campo di applicazione
 
-della legge federale del 19 aprile 197832 sulla formazione professionale che hanno
+della legge federale del 19 aprile 197836 sulla formazione professionale che hanno
 svolto un’attività formativa per almeno cinque anni sono considerati qualificati ai
 sensi degli articoli 44 e 45.
 2 La Commissione federale per i responsabili della formazione professionale verifica
 
 l’equipollenza delle qualifiche dei seguenti responsabili della formazione professionale:
-
-31
-
-32
-
-28
-
-[RU 1979 1687, 1985 660 n. I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4, 1992 288 all.
-n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 n. 2 e all. n. 1, 1998 1822 art. 2, 1999 2374 n. I
-2, 2003 187 all. n. II 2. RU 2003 4557 all. ch. I 1]
-[RU 1979 1687]
-
-Formazione professionale. O
-
-412.101
-
 a.
 
 formatori attivi in corsi interaziendali e in altri luoghi di formazione equivalenti, in scuole d’arti e mestieri e in altre istituzioni riconosciute di formazione professionale pratica;
@@ -1986,7 +2022,17 @@ eventuali qualificazioni complementari.
 4 Eventuali qualificazioni complementari devono avvenire entro cinque anni dalla
 
 decisione della SEFRI.
-Art 76a33
+
+36
+
+[RU 1979 1687]
+
+29
+
+412.101
+Art 76a37
+
+Istruzione professionale
 
 Abilitazione all’insegnamento dell’educazione fisica
 
@@ -2004,20 +2050,13 @@ cui all’articolo 53 capoverso 2 LFPr sono interamente cofinanziati dalla Confe
 2 Durante i primi quattro anni dall’entrata in vigore della LFPr si applica il seguente
 
 disciplinamento:
-
-33
-34
-35
-36
-37
-
 a.
 
 i compiti di cui all’articolo 53 capoverso 2 LFPr per i quali finora la Confederazione ha versato contributi in base a una delle seguenti leggi sono sostenuti anche in seguito in base a tali leggi:
-1. legge federale del 19 aprile 197834 sulla formazione professionale,
-2. legge del 29 aprile 199835 sull’agricoltura,
-3. legge forestale del 4 ottobre 199136,
-4. legge federale del 19 giugno 199237 sugli aiuti finanziari alle scuole
+1. legge federale del 19 aprile 197838 sulla formazione professionale,
+2. legge del 29 aprile 199839 sull’agricoltura,
+3. legge forestale del 4 ottobre 199140,
+4. legge federale del 19 giugno 199241 sugli aiuti finanziari alle scuole
 superiori di lavoro sociale;
 
 b.
@@ -2026,19 +2065,7 @@ gli altri compiti di cui all’articolo 53 capoverso 2 LFPr sono sostenuti dalla
 Confederazione nei limiti dei mezzi a disposizione secondo l’articolo 53
 capoverso 1.
 
-Introdotto dall’art. 82 n. 3 dell’O del 23 mag. 2012 sulla promozione dello sport, in vigore
-dal 1° ott. 2012 (RU 2012 3967).
-[RU 1979 1687]
-RS 910.1
-RS 921.0
-[RU 1992 1973. RU 2003 4557 all. I 2]
-
-29
-
-412.101
 Art. 78
-
-Istruzione professionale
 
 Progetti di costruzione e locazioni
 (art. 73 cpv. 3 LFPr)
@@ -2052,6 +2079,26 @@ della LFPr, un programma dei locali con piano d’occupazione, un progetto preli
 preliminare, i sussidi sono concessi conformemente al diritto anteriore soltanto se un
 progetto di costruzione è presentato entro quattro anni dall’entrata in vigore della
 LFPr.
+
+37
+38
+39
+40
+41
+
+30
+
+Introdotto dall’art. 82 n. 3 dell’O del 23 mag. 2012 sulla promozione dello sport, in vigore
+dal 1° ott. 2012 (RU 2012 3967).
+[RU 1979 1687]
+RS 910.1
+RS 921.0
+[RU 1992 1973. RU 2003 4557 all. I 2]
+
+Formazione professionale. O
+
+412.101
+
 3 Se è stato assegnato un sussidio per un progetto di costruzione, il conteggio finale
 
 per il progetto realizzato va presentato al più tardi entro dieci anni dall’entrata in
@@ -2071,33 +2118,28 @@ Sezione 4: Entrata in vigore
 Art. 79
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-30
-
-Formazione professionale. O
+31
 
 412.101
+
+Istruzione professionale
+
 Allegato
 (art. 74)
 
 Abrogazione e modifica del diritto vigente
 I
-L’ordinanza del 7 novembre 197938 sulla formazione professionale (OFP) è
+L’ordinanza del 7 novembre 197942 sulla formazione professionale (OFP) è
 abrogata.
 II
 Le seguenti ordinanze sono modificate come segue:
-…39
+…43
 
-38
-39
+42
+43
+
+32
 
 [RU 1979 1712, 1985 670 n. I 1, 1993 7, 1996 208 art. 2 lett. b, 1998 1822 art. 26,
 2001 979 n. II].
 Le mod. possono essere consultate alla RU 2003 5047.
-
-31
-
-412.101
-
-32
-
-Istruzione professionale
