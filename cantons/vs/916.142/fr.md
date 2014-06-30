@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "916.142"
 title: "Verordnung über den Rebbau und den Wein"
 lang: "fr"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/97955/fr"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/97956/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19214"
 format: "pdf"
 ---
@@ -54,9 +54,11 @@ Il règle la collaboration entre les diverses autorités chargées de l'applicat
 de la présente ordonnance.
 3
 Il exerce la haute surveillance, sous réserve du droit fédéral.
-Art. 3
-Service
+Art. 3 4
 1
+
+Service de l’agriculture
+
 Le Service cantonal de l'agriculture (ci-après: le Service) est compétent pour:
 a) autoriser la plantation de vignes;
 
@@ -76,11 +78,15 @@ i) exercer la haute surveillance sur le contrôle.
 2
 Il est chargé de toutes les tâches qui ne sont pas expressément attribuées à
 une autre autorité.
-Art. 4
-Laboratoire cantonal et chimiste cantonal
+Art. 4 4
+
+Service de la consommation et affaires vétérinaires
+
 1
-Le Laboratoire cantonal est chargé de diriger, d'organiser et de surveiller le
-contrôle de la vendange et des vins.
+
+Le Service de la consommation et affaires vétérinaires (ci-après: SCAV) est
+chargé de diriger, d’organiser et de surveiller le contrôle de la vendange et des
+vins.4
 2
 Il est chargé d'appliquer et de tenir des statistiques viti-vinicoles au sens du
 chapitre 13 de la présente ordonnance.
@@ -92,7 +98,7 @@ denrées alimentaires.
 Il prend toute mesure appropriée en cas d'irrégularités et tranche
 définitivement toute contestation relative au contrôle de la vendange.
 5
-Le Laboratoire cantonal fixe et applique les règles d'étiquetage.
+Le SCAV fixe et applique les règles d’étiquetage.4
 6
 Il est chargé de toutes les tâches de contrôle qui ne sont pas expressément
 attribuées à une autre autorité.
@@ -139,8 +145,8 @@ Commission viticole communale
 Elle annonce au Service les mutations foncières relatives aux surfaces
 viticoles.
 3
-Elle adapte les secteurs d'encépagement de son vignoble aux exigences
-qualitatives de la catégorie I.
+Elle adapte les secteurs d’encépagement de son vignoble aux exigences
+qualitatives des vins AOC.4
 4
 Elle collabore avec le Service à la mise à jour du registre des vignes et est
 chargée de la surveillance au niveau communal.
@@ -155,19 +161,22 @@ Elle peut prononcer la mise à ban du vignoble sur la base d'une clause
 réglementaire communale.
 
 Chapitre 2: Culture de la vigne
-Art. 8
-Zone vinicole et cadastre viticole
+Art. 8 4
+
+Aire vinicole et cadastre viticole
+
 1
-Par zone vinicole, on entend la zone regroupant l'ensemble des parcelles
-destinées à la production vinicole commerciale.
+
+Par aire vinicole, on entend la zone regroupant l’ensemble des parcelles
+destinées à la production vinicole commerciale.4
 2
 Le cadastre viticole englobe toutes les surfaces plantées en vignes et
-comprend:
-a) les parcelles situées dans la zone vinicole;
-b) les parcelles situées hors de la zone vinicole:
-- non destinées à la production vinicole commerciale (raisin de table);
-- destinées uniquement à satisfaire les besoins privés de l'exploitant selon
-l'article 9 alinéa 4.
+comprend:4
+a) les parcelles situées dans l’aire vinicole;4 4
+b) les parcelles situées hors de l’aire vinicole:
+- non destinées à la production vinicole commerciale (raisin de table);4
+- destinées uniquement à satisfaire les besoins privés de l’exploitant selon
+l’article 9 alinéa 4.4
 3
 Ces parcelles sont inscrites sous la nature «vigne» par le teneur du cadastre
 communal et le conservateur du registre foncier.
@@ -178,7 +187,7 @@ Quiconque plante de nouvelles vignes doit requérir préalablement une
 autorisation cantonale.
 2
 La plantation de vignes destinées à la production vinicole commerciale ne
-peut être autorisée que dans la zone vinicole.
+peut être autorisée que dans l’aire vinicole.4
 3
 Toute plantation de nouvelles vignes destinées à la production vinicole peut
 être interdite temporairement et par région si des mesures destinées à alléger
@@ -209,18 +218,13 @@ Service peut imposer un plan d'alignement.
 Art. 11
 Cépages autorisés
 1
-Seuls sont autorisés dans la zone vinicole les cépages indiqués aux articles 32
-et 33.
+Seuls sont autorisés dans l’aire vinicole les cépages indiqués aux articles 32
+et 33.4
 2
 Certains cépages peuvent être interdits dans les secteurs où leur culture
 n'assure pas régulièrement la production d'un vin de qualité.
 3
-La plantation de Sylvaner pour l'obtention de l'appellation d'origine contrôlée
-(AOC) est strictement réservée à la première zone et à la deuxième zone de
-plaine du Valais romand ainsi qu'aux vignobles de la rive droite du Haut
-Valais jusqu'à l'altitude de 700 mètres et aux vignobles du Vispertal. Les vins
-issus du même cépage dans les autres zones et secteurs perdent le droit à
-l'AOC.
+Abrogé4
 Art. 12 1
 
 Raisin de table
@@ -245,14 +249,15 @@ Le propriétaire remplit le formulaire et l'accompagne d'un plan de situation.
 3
 La commune atteste les données de la requête et transmet le formulaire au
 Service.
-
-916.142
--5Une inspection des lieux est effectuée par le Service qui prend sa décision
+4
+Une inspection des lieux est effectuée par le Service qui prend sa décision
 sur la base notamment des critères du droit fédéral et après consultation du
 Service cantonal des forêts et du paysage.
-4
 
-Art. 14 1
+916.142
+-5Art. 14
+
+1
 
 Secteurs d'encépagement
 
@@ -278,8 +283,7 @@ Les communes doivent en tout temps adapter leurs secteurs d'encépagement
 aux caractéristiques pédoclimatiques locales connues en vue d'assurer la
 meilleure qualité possible.
 4
-Dans les communes disposant de secteurs d'encépagement homologués, le
-Conseil d'Etat peut déclarer caduque la zonification du vignoble.
+Abrogé4
 Art. 14a 1 Avant projet et projet
 1
 
@@ -310,16 +314,17 @@ Art. 14c 1 Traitement des oppositions et adoption
 Le Conseil d'Etat tranche les oppositions.
 Le Conseil municipal adapte, si nécessaire, le plan et les secteurs en fonction
 de l'issue des oppositions.
-2
-
-916.142
--6Le projet définitif est transmis au Conseil d'Etat qui décide de son
+3
+Le projet définitif est transmis au Conseil d'Etat qui décide de son
 homologation et fixe la date d'entrée en vigueur.
 4
 Le Conseil d'Etat peut décider d'une entrée en vigueur partielle.
-3
+2
 
-Art. 15 1
+916.142
+-6Art. 15
+
+1
 
 Registre des vignes
 
@@ -328,7 +333,7 @@ Registre des vignes
 Le registre des vignes décrit l'état de toutes les parcelles constituant le
 cadastre viticole.
 2
-Il comprend au moins les éléments suivants:
+Il comprend au moins les éléments suivants:4
 a) le propriétaire;
 b) la commune de situation;
 c) les indications cadastrales (folio, numéro de parcelle, nom local);
@@ -338,13 +343,15 @@ f) l'année de reconstitution ou de création;
 g) la surface par cépage, le cépage et le porte-greffe;
 h) le secteur d'encépagement;
 i) la déclivité;
-j) l'affectation en zone ou hors zone vinicole, zone agricole ou zone à bâtir.
+j) l’affectation dans l’aire ou hors de l’aire vinicole, en zone agricole ou en
+zone à bâtir.4
 Art. 16
+
 Regroupement de parcelles
-Le regroupement des parcelles et la modification des limites de la zone
-vinicole lors d'un remaniement parcellaire ou d'une rectification de limites
-sont admissibles et doivent faire également l'objet d'une autorisation
-cantonale.
+
+Le regroupement des parcelles et la modification des limites de l’aire vinicole
+lors d’un remaniement parcellaire ou d’une rectification de limites sont
+admissibles et doivent faire également l’objet d’une autorisation cantonale.4
 Art. 17
 Obligations du propriétaire et de l'exploitant
 1
@@ -359,9 +366,8 @@ Chapitre 3: Méthodes de culture et mesures de protection
 Art. 18
 Méthodes de culture
 1
-Les méthodes de culture suivent les recommandations de la Station fédérale
-de recherches agronomiques et des organes chargés de la vulgarisation
-viticole.
+Les méthodes de culture suivent les recommandations de la Station de
+recherche Agroscope et des organes chargés de la vulgarisation viticole.4
 2
 Pour l'obtention de l'appellation d'origine contrôlée, la densité de plantation
 de la vigne doit être au moins de 6'000 pieds par hectare.
@@ -371,19 +377,20 @@ Afin d'éviter tout risque d'extension des maladies du bois (esca et eutypiose),
 les souches mortes et les bois morts de plus de deux ans doivent être retirés
 des parcelles et détruits par le feu sans délai. Les tas de souches de vignes
 existants doivent être entreposés à l'abri de la pluie.
-
-916.142
--7Art. 20
+Art. 20
 Jaunisses et dégénérescence infectieuse
 1
 Tout exploitant est tenu d'inspecter à intervalles réguliers les vignes qu'il
 cultive afin de dépister toute trace de jaunisses (bois noir et flavescence dorée)
 et de dégénérescence infectieuse.
-2
-Les cas de maladie doivent être annoncés immédiatement au Service.
+
+916.142
+-7Les cas de maladie doivent être annoncés immédiatement au Service.
 3
 Il est interdit de mettre en circulation des porte-greffes, boutures ou greffons
 issus de vignes infectées ou suspectes d'infection.
+2
+
 Art. 21
 Vignes non entretenues ou laissées à l'abandon
 Les vignes non entretenues ou laissées à l'abandon doivent être mises en
@@ -401,11 +408,11 @@ l'origine du matériel végétal planté ou entreposé sur leur domaine et de fo
 tout document attestant de l'authenticité du cépage et du porte-greffe, du nom
 du fournisseur, respectivement de l'acheteur, et des quantités concernées.
 3
-Pour toute marchandise importée de l'étranger, le viticulteur est tenu de
-présenter, sur demande du service, les pièces d'accompagnement exigées par
-la Confédération lors de l'entrée en Suisse. Toute plantation avec du matériel
+Pour toute marchandise importée de l’étranger, le viticulteur est tenu de
+présenter, sur demande du Service, les pièces d’accompagnement exigées par
+la Confédération lors de l’entrée en Suisse. Toute plantation avec du matériel
 végétal importé doit être annoncée au Service au plus tard le 30 juin qui suit la
-plantation.
+plantation.4
 
 Chapitre 4: Droits de production (acquits)
 Art. 23
@@ -421,9 +428,11 @@ l'article 25 alinéa 1 et par catégorie.
 3
 La production de raisins de table n'est pas prise en compte dans les acquits.
 4
-Ne donnent pas droit à un acquit:
-a) les surfaces non conformes aux recommandations officielles;
-b) les parcelles en friche ou abandonnées.
+Ne donnent pas droit à un acquit:4
+a) les surfaces non-conformes aux exigences
+légales;4
+b) les parcelles en friche ou abandonnées;4
+c) les vignes dont la plantation a été autorisée en vertu de l’article 9 alinéa 4.4
 5
 Dans les cas de rigueur, le préposé au registre des vignes peut, sur requête
 dûment justifiée, délivrer un duplicata d'acquit.
@@ -432,16 +441,17 @@ Division
 1
 La division des acquits doit être demandée notamment lorsqu'une livraison
 auprès de deux ou plusieurs encaveurs est envisagée ou lorsque la surface
-
-916.142
--8concernée est exploitée par deux ou plusieurs vignerons.
+concernée est exploitée par deux ou plusieurs vignerons.
 2
 Chaque acquit initial peut être échangé auprès du préposé au registre des
 vignes contre deux ou plusieurs acquits partiels dont la surface globale
 équivaut à celle de l'acquit initial.
-3
-La division des acquits est de la compétence des communes de situation des
+
+916.142
+-8La division des acquits est de la compétence des communes de situation des
 parcelles.
+3
+
 Art. 25
 Types
 1
@@ -490,17 +500,18 @@ Dépôt
 1
 Aucune livraison de vendange et aucun encavage ne peuvent s'effectuer sans
 le dépôt auprès de l'encaveur de l'acquit justifiant les apports de vendange.
-
-916.142
--9Les acquits doivent être transmis à l'encaveur au plus tard lors du premier
+2
+Les acquits doivent être transmis à l'encaveur au plus tard lors du premier
 apport de vendange.
 3
 Sur chaque acquit déposé peut être indiqué la catégorie unique à laquelle le
 producteur souhaite affecter la vendange de la surface figurant sur l'acquit
 concerné.
+
+916.142
 4
-Ils doivent être immédiatement datés et signés par l'encaveur.
-2
+
+-9Ils doivent être immédiatement datés et signés par l'encaveur.
 
 Art. 30
 Utilisation
@@ -542,9 +553,10 @@ Chasselas.
 Art. 32
 Cépages autochtones et traditionnels
 1
-Sont considérés comme cépages autochtones les cépages suivants:
-a) Cépages blancs
-Amigne (2 à 3), Petite Arvine (3), Humagne blanc (2), Rèze (2);
+Sont considérés comme
+autochtones les cépages suivants:4
+a) Cépages blancs4
+Amigne (2 à 3), Arvine (3), Humagne blanc (2), Rèze (2);4
 b) Cépage rouge
 Cornalin du Valais (3) (Rouge du Pays).
 2
@@ -553,14 +565,14 @@ a) Cépages blancs
 Chardonnay (1), Chasselas (1), Gouais (Gwäss) (2 à 3), Himbertscha (1 à 2),
 Lafnetscha (1), Marsanne blanche (3) (Ermitage), Muscat (1 à 2), Pinot blanc
 (1), Pinot gris (Malvoisie) (1), Riesling (Petit Rhin) (2), Müller-Thurgau ou
-
-916.142
-- 10 Riesling-Sylvaner (Riesling x Chasselas de Courtiller) (P), Roussanne (2 à 3),
+Riesling-Sylvaner (Riesling x Chasselas de Courtiller) (P), Roussanne (2 à 3),
 Savagnin blanc (Païen ou Heida) (1 à 2), Sylvaner (Gros Rhin) (1 à 2);
 b) Cépages rouges
 Durize (Rouge de Fully) (3), Eyholzer Roter (Rouge de Viège) (2), Gamay
 (1), Humagne rouge (3), Pinot noir (1), Syrah (2 à 3).
-Art. 33
+
+916.142
+- 10 Art. 33
 Autres cépages
 1
 Sont considérés comme autres cépages les cépages suivants :
@@ -587,9 +599,9 @@ Pour l'expérimentation d'autres cépages et porte-greffes, une autorisation doi
 base d'une convention d'expérimentation.
 2
 Ces essais, réservés à des surfaces restreintes, mais adaptés aux exigences de
-la vinification, seront suivis conjointement par la Station fédérale de
-recherches agronomiques et le Service, en collaboration avec l'exploitant et
-l'oenologue concerné.
+la vinification, seront suivis conjointement par la Station de recherche
+Agroscope et le Service, en collaboration avec l’exploitant et l’œnologue
+concerné.4
 3
 Les vins issus de cépages autorisés à titre d'essai n'ont pas droit à la
 désignation AOC ou à une quelconque désignation traditionnelle valaisanne.
@@ -608,9 +620,6 @@ Toute création ou reconstitution de vigne totale ou partielle doit
 obligatoirement être réalisée avec des plants greffés sur des porte-greffes
 présentant une bonne résistance au phylloxéra.
 
-916.142
-- 11 -
-
 Chapitre 6: Classement des lots de vendanges et des vins
 Art. 36 2 Classement des lots de vendanges
 Les lots de vendanges produits en Valais sont classés de la manière suivante:
@@ -618,21 +627,29 @@ a) raisins permettant l'élaboration de vins d'appellation d'origine contrôlée
 (AOC) - anciennement de catégorie I;
 b) raisins permettant l'élaboration de vins de pays (VDP) - anciennement de
 catégorie II;
-c) raisins permettant l'élaboration de vins de table (VDT) - anciennement de
+
+916.142
+- 11 c) raisins permettant l'élaboration de vins de table (VDT) - anciennement de
 catégorie III.
-Art. 37
-Catégorie I (AOC)
+Art. 37 4
+
+Appellation d’origine contrôlée
+
 1
-L'appellation AOC Valais est attribuée uniquement aux vins issus de
-vendanges valaisannes de la catégorie I répondant aux exigences prévues aux
-articles 41 et 43.
+
+L’appellation d’origine contrôlée « AOC Valais » est attribuée uniquement
+aux vins issus de vendanges valaisannes AOC répondant aux exigences
+prévues aux articles 41 et 43.4
 2
 Elle est attribuée à tous les cépages dont la plantation est autorisée en Valais
 selon les articles 32 et 33.
-Art. 38 2 Vins de pays
-L'appellation vins de pays (VDP) est attribuée aux vins issus de vendanges
-valaisannes anciennement de catégorie II répondant, en ce qui concerne les
-dénominations traditionnelles, aux exigences prévues aux articles 41 et 43.
+Art. 38 2
+
+Vins de pays
+
+L’appellation vins de pays (VDP) est attribuée aux vins issus de vendanges
+valaisannes VDP répondant, pour les dénominations traditionnelles, aux
+exigences des articles 41 et 43.4
 Art. 39 2 Vins de table
 Les vendanges valaisannes de raisins permettant l'élaboration de vins de table
 (VDT) correspondent à celles qui ne produisent ni vins d'appellation d'origine
@@ -657,7 +674,7 @@ Teneurs naturelles minimales en sucre
 
 Les degrés minima des cépages blancs et rouges sont fixés comme suit:
 AOC
-VPD avec
+VDP4 avec
 dénomination
 traditionnelle
 0
@@ -671,9 +688,7 @@ Chasselas et autres
 70,6
 17,2
 cépages blancs non
-
-916.142
-- 12 mentionnés ci-dessous
+mentionnés ci-dessous
 Chardonnay, Pinot
 80,3
 19,4
@@ -684,7 +699,9 @@ Amigne, Arvine,
 20,6
 Marsanne blanche,
 Roussanne, Savagnin
-blanc, Pinot gris,
+
+916.142
+- 12 blanc, Pinot gris,
 Sylvaner
 Cépages rouges
 Ensemble des
@@ -694,11 +711,11 @@ Ensemble des
 17,2
 cépages rouges
 2
-Pour les vignobles en aval d'Evionnaz, les degrés minima des cépages blancs,
-respectivement rouges donnant droit aux vins de la catégorie I (AOC), sont
-réduits de 1,0 % Brix, respectivement 1,4 % Brix. Ces vins doivent porter
-obligatoirement la dénomination d'origine de la commune concernée (ex.
-Fendant de Vouvry, Pinot noir de Monthey, etc.).
+Pour les vignobles en aval d’Evionnaz, les degrés minima des cépages
+blancs, respectivement rouges donnant droit aux vins AOC, sont réduits de 1,0
+pourcent Brix, respectivement 1,4 pourcent Brix. Ces vins doivent porter
+obligatoirement la dénomination d’origine de la commune concernée (par
+exemple: Fendant de Vouvry, Pinot noir de Monthey, etc.).4
 3
 Si les conditions climatiques de l'année sont particulières, le chef du
 Département en charge de l'agriculture peut, l'Interprofession entendue, arrêter
@@ -707,12 +724,12 @@ en sucre.
 Art. 42
 Classement
 1
-Lorsqu'un lot de vendange n'atteint pas la teneur naturelle minimale en sucre
-requise pour la catégorie I, respectivement II, il est classé dans la catégorie
-directement inférieure.
+Lorsqu’un lot de vendange n’atteint pas la teneur naturelle minimale en sucre
+requise pour les vins AOC, respectivement VDP, il est classé dans la catégorie
+directement inférieure.4
 2
-Lorsqu'un lot de vendange n'atteint pas la teneur naturelle minimale en sucre
-requise pour la catégorie III, il ne peut être transformé en vin.
+Lorsqu’un lot de vendange n’atteint pas la teneur naturelle minimale en sucre
+requise pour les vins VDT, il ne peut être transformé en vin.4
 Art. 43 2
 
 Limites quantitatives de production (LQP)
@@ -731,37 +748,32 @@ b) VDP avec dénomination traditionnelle
 Tous les cépages:
 1,6 kg/m2 ou 1,28 l/m2 (moût)
 2
-Les limites quantitatives de production des catégories I, respectivement II et
-III, ne peuvent en aucun cas être cumulées.
+Les limites quantitatives de production des vins AOC, respectivement VDP
+et VDT, ne peuvent en aucun cas être cumulées.4
 3
-Pour les vignobles en aval d'Evionnaz, les limites quantitatives de production
-des raisins donnant droit aux vins de la catégorie I (AOC) sont fixées à 1,250
-kg/m2 ou 1 l/m2 (moût) pour le Chasselas et réduites de 0,100 kg/m2 ou 0.08
-l/m2 (moût) pour les cépages rouges.
-
-916.142
-- 13 Art. 44
-
-1,2
-
-Compétence de l'Interprofession en matière de rendement
-
+Pour les vignobles en aval d’Evionnaz, les limites quantitatives de production
+des raisins donnant droit aux vins AOC sont fixées à 1,250 kg/m2 ou 1 l/m2
+(moût) pour le Chasselas et réduites de 0,100 kg/m2 ou 0,08 l/m2 (moût) pour
+les cépages rouges.4
+Art. 44 1,2 Compétence de l'Interprofession en matière de rendement
 1
 
 Par décision prise au plus tard à la fin juin, l'Interprofession peut réduire les
 limites quantitatives de production des vins AOC au maximum de 0,2 kg/m2
 de raisins ou de 0,16 l/m2 de moût.
-1bis
-Pour les VDP avec dénomination traditionnelle, elle peut réduire les limites
+
+916.142
+- 13 Pour les VDP avec dénomination traditionnelle, elle peut réduire les limites
 quantitatives de production au maximum de 0,3 kg/m2 de raisins ou de 0,24
 l/m2 de moût.
 2
-Lorsqu'elle réduit les limites quantitatives de production de la catégorie I
-(AOC), l'Interprofession décide de la catégorie dans laquelle seront classés les
+Lorsqu’elle réduit les limites quantitatives de production des vins AOC,
+l’Interprofession décide de la catégorie dans laquelle seront classés les
 quantités ou les volumes compris entre la limite abaissée et la limite
-maximale.
+maximale.4
 3
 L'Interprofession publie immédiatement sa décision au Bulletin officiel.
+1bis
 
 Chapitre 7: Vinification
 Art. 45 2
@@ -778,25 +790,27 @@ Les récipients vinaires utilisés pour la vinification et le stockage doivent
 porter l'indication de leur contenu et être munis de jauges ou de tout autre
 instrument permettant un contrôle aisé.
 3
-Les procédés de vinification sont réglés par l'ordonnance fédérale du 23
-novembre 2005 sur les denrées alimentaires et les objets usuels (ODAIOUs),
-l'ordonnance du DFI du 23 novembre 2005 sur les boissons alcooliques
-(OBA), le code de bonnes pratiques oenologiques suisses, ainsi que par les
-recommandations des stations fédérales et celles des organes chargés du
-conseil en oenologie.
+Les procédés de vinification sont réglés par l’ordonnance fédérale sur les
+denrées alimentaires et les objets usuels du 23 novembre 2005 (ODAIOUs),
+l’ordonnance du DFI sur les boissons alcooliques du 29 novembre 2013,
+notamment son annexe 2, ainsi que par les recommandations de la Station de
+recherche Agroscope et celles des organes chargés du conseil en œnologie.4
 Art. 46 2
 
 Coupage
 
 1
 
-Le coupage consiste à mélanger entre eux des raisins, des moûts de raisin ou
-des vins d'origines ou de provenances différentes.
+Le coupage consiste à mélanger des raisins, des moûts de raisin ou des vins
+d’origines ou de provenances différentes.4
 2
 Le coupage de vins valaisans AOC, VDP et VDT avec du vin étranger est
 interdit.
 3
 Pour les AOC Valais, tout coupage avec du vin non valaisan est prohibé.
+4
+Il est en outre renvoyé aux prescriptions de l’article 8 de l’ordonnance
+fédérale sur les boissons alcooliques.4
 Art. 47
 Adjonction
 1
@@ -804,27 +818,89 @@ L'adjonction consiste à ajouter à des vendanges, moûts ou vins valaisans un
 pourcentage limité de vendanges, moûts ou vins valaisans de même origine et
 de même catégorie, issus d'autres cépages.
 2
-Pour les vins AOC, l'adjonction est autorisée jusqu'à concurrence de 15 pour
-cent, à l'exception du Fendant pour lequel toute adjonction est exclue.
-
-916.142
-- 14 Art. 48
+Pour les vins AOC, l’adjonction est autorisée jusqu’à concurrence de 15 pour
+cent, à l’exception du Fendant, de la Dôle et de la Dôle blanche pour lesquels
+toute adjonction est exclue.4
+Art. 48
 Assemblage
 1
 L'assemblage consiste à mélanger entre eux des vendanges, moûts ou vins
 valaisans de cépages différents et de même couleur, sans limitation de
 proportions.
-2
-Pour bénéficier de l'appellation AOC, un assemblage ne doit être composé
+
+916.142
+- 14 Pour bénéficier de l'appellation AOC, un assemblage ne doit être composé
 que de vins qui répondent aux exigences AOC.
+2
+
 Art. 48a 1 Morceaux de bois de chêne
 Pour les vins d'appellation d'origine contrôlée Valais, l'usage des morceaux de
 bois de chêne est interdit.
+Art. 48b 4 Edulcoration des vins
+Pour les vins AOC du Valais, l’édulcoration à l’aide de moût de raisins, de
+moût de raisins concentré, de moût de raisins concentré rectifié ou tout autre
+produit similaire est interdite.4
+Art. 48c 4 Enrichissement
+1
+
+Les opérations d’enrichissement pour les vins AOC peuvent porter le titre
+alcoométrique total des raisins frais, du moût de raisins, du moût de raisins
+partiellement fermenté, du vin nouveau encore en
+fermentation ou du vin:4
+a) pour le vin blanc, jusqu’à 14,5 pourcent vol;4
+b) pour le vin rouge et le vin rosé, jusqu’à 15 pourcent vol.4
+2
+L’augmentation du titre alcoométrique volumique naturel ne peut dépasser
+2,5 pourcent vol.4
+3
+Le vin doit présenter, après les éventuelles opérations d’enrichissement
+précitées, un titre alcoométrique volumique acquis non inférieur à 8,5
+pourcent vol.4
+4
+Il est en outre renvoyé aux prescriptions de l’article 4 alinéa 5 de
+l’ordonnance fédérale sur les boissons alcooliques, ainsi que de l’appendice 14
+de son annexe 2.4
+Art. 48d 4 Teneur en anhydride sulfureux
+1
+
+La teneur totale en anhydride sulfureux peut être portée jusqu’à 400 mg/l
+pour les vins AOC de types vins doux ou vins issus de vendanges tardives.4
+2
+On entend par vins doux ou vins issus de vendanges tardives les vins AOC
+du Valais, qui cumulativement:4
+a) proviennent de raisins dont la teneur minimale en sucre est de 28,2
+pourcent Brix;4
+b) et ont une teneur en sucre exprimée par la somme glucose + fructose égale
+ou supérieure à 50 g/l.4
+3
+Les vins doux ou vins issus de vendanges tardives précités doivent, eux et les
+raisins dont ils proviennent, n’avoir subi aucune addition d’alcool, de sucre ou
+de jus de raisin concentré.4
+4
+Il est en outre renvoyé aux prescriptions de l’appendice 9 de l’annexe 2 de
+l’ordonnance fédérale sur les boissons alcooliques.4
+Art. 48e 4 Teneur en acidité volatile
+1
+
+La teneur en acidité volatile des vins AOC qui ont subi une période de
+vieillissement d’au moins deux ans ou qui ont été élaborés selon des méthodes
+
+916.142
+- 15 particulières et pour les vins AOC ayant un titre alcoométrique volumique
+total égal ou supérieur à 13 pourcent vol. ne peut être supérieure à:4
+a) pour les vins blancs et rosés, 30 milliéquivalents par litre ou4 1,8 g/l;4
+b) pour les vins rouges, 30 milliéquivalents par litre ou 1,8 g/l.
+2
+On entend par méthodes particulières les productions de vins définis par
+l’article 48d alinéa 2 et 3.4
+3
+Il est en outre renvoyé aux prescriptions de l’appendice 10 de l’annexe 2 de
+l’ordonnance fédérale sur les boissons alcooliques (OBA).4
 
 Chapitre 8: Dénominations traditionnelles des vins AOC
 Section 1:
 
-vins blancs de la catégorie I
+vins blancs AOC
 
 Art. 49
 Fendant
@@ -835,13 +911,10 @@ Johannisberg
 Le Johannisberg, respectivement le Sylvaner du Valais, est un vin AOC du
 Valais issu du cépage Sylvaner/Rhin.
 Art. 51
-Dôle blanche
 1
-La Dôle blanche est un vin AOC du Valais issu de Pinot noir pur ou d'un
-assemblage de Pinot noir et de Gamay dans lequel le Pinot noir domine.
+Abrogé4
 2
-Elle doit répondre à la définition des vins blancs selon l'article 366 lettre d de
-l'ordonnance fédérale du 1er mars 1995 sur les denrées alimentaires (ODAl).
+Abrogé4
 Art. 52
 Malvoisie
 La Malvoisie, respectivement le Pinot gris du Valais, est un vin AOC du
@@ -857,76 +930,97 @@ Valais issu du cépage Savagnin blanc.
 Art. 54a 1 Petite Arvine
 "Petite Arvine" est la dénomination traditionnelle du vin d'appellation
 d'origine contrôlée Valais issu du cépage Arvine.
-
-916.142
-- 15 Art. 54b
-
-3
-
-Vin des Glaciers
-
+Art. 54b 3 Vin des Glaciers
 1
 
 Le Vin des Glaciers est un vin blanc d'appellation d'origine contrôlée produit
 dans le district de Sierre, élevé dans le val d'Anniviers selon la tradition
 locale; à savoir élevage qui s'opère dans des fûts de mélèze et dans des caves
-situées à une altitude minimum de 1200 mètres. 3
-2
-Il est élaboré avec des vins d'un ou plusieurs cépages, de plusieurs
+situées à une altitude minimum de 1200 mètres.3
+
+916.142
+- 16 Il est élaboré avec des vins d'un ou plusieurs cépages, de plusieurs
 millésimes, présentant une tendance oxydative; la durée minimum d'élevage
-est de quinze ans à partir du premier millésime mis en fût. 3
+est de quinze ans à partir du premier millésime mis en fût.3
+2
 
 Section 2:
 
-vins rouges ou rosés de la catégorie I
+vins rouges ou rosés AOC
 
 Art. 55
 Dôle
 La Dôle est un vin AOC du Valais issu de Pinot noir pur ou d'un assemblage
 de cépages rouges comprenant au moins 85 pour cent de Pinot noir et de
 Gamay, part dans laquelle le Pinot noir domine.
-Art. 56
-Cornalin du Valais
-Le Cornalin du Valais, respectivement le Rouge du Pays, est un vin AOC du
-Valais issu du cépage Cornalin du Valais.
+Art. 56 4
+
+Cornalin
+
+Le Cornalin, respectivement le Rouge du Pays, est un vin AOC du Valais issu
+du cépage Cornalin du Valais.4
 Art. 57
 OEil de Perdrix
-L'OEil de Perdrix du Valais est un vin AOC du Valais issu exclusivement du
-cépage Pinot noir, peu ou pas cuvé, légèrement teinté et répondant en tous
-points aux exigences prévues pour le Pinot noir.
+1
+L’Œil de Perdrix est un vin rosé AOC du Valais issu du cépage Pinot noir.4
+2
+Il peut être coupé uniquement avec du Pinot gris AOC du Valais ou du Pinot
+blanc AOC du Valais jusqu’à concurrence de 10 pourcent.4
+Art. 57bis 4
+
+Dôle blanche
+
+1
+
+La Dôle blanche est un vin rosé AOC du Valais issu de Pinot noir pur ou
+d’un assemblage de cépages rouges comprenant au moins 85 pour cent de
+Pinot noir et de Gamay, part dans laquelle le Pinot noir domine.4
+2
+Elle doit répondre à la définition des vins rosés selon l’article 4 alinéa 2 de
+l’ordonnance fédérale sur les boissons alcooliques.4
+3
+La Dôle blanche peut être coupée avec des vins blancs AOC du Valais à
+concurrence de 10 pourcent.4
 Art. 58
 Rosé du Valais
-Le Rosé du Valais est un vin AOC du Valais issu soit de Pinot noir, soit de
-Gamay, soit d'un assemblage de cépages rouges, peu ou pas cuvé, légèrement
-teinté et répondant en tous points aux exigences prévues pour la Dôle.
+1
+Le Rosé du Valais est un vin rosé AOC du Valais issu des cépages rouges
+répondant aux exigences de l’AOC Valais.4
+2
+Le Rosé du Valais peut être coupé avec des vins blancs AOC du Valais à
+concurrence de 10 pourcent.4
 
 Chapitre 9: Dénominations et étiquetage
 Section 1:
-
-dénominations spécifiques
+Art. 59
 
 2
 
-Art. 59
+dénominations spécifiques
 Dénominations spécifiques
-Les dénominations sont réglées par l'ordonnance fédérale du 23 novembre
-2005 sur les denrées alimentaires et les objets usuels (ODAIOUs), ainsi que
-par l'ordonnance du DFI du 23 novembre 2005 sur les boissons alcooliques
-(OBA), sous réserve de la présente ordonnance.
-Art. 60
-Catégorie I (AOC)
+
+Les dénominations sont réglées par l’ordonnance fédérale sur les denrées
+alimentaires et les objets usuels du 23 novembre 2005 (ODAIOUs), ainsi que
+par l’ordonnance du DFI sur les boissons alcooliques du 29 novembre 2013,
+sous réserve de la présente ordonnance.4
+
+916.142
+- 17 Art. 60
+
+4
+
+Appellation d’origine contrôlée
+
 1
-Les vins issus de vendanges valaisannes de la catégorie I doivent porter une
-dénomination d'origine géographique valaisanne (AOC Valais).
+
+Les vins issus de vendanges valaisannes AOC doivent porter une
+dénomination d’origine géographique valaisanne (AOC Valais).4
 2
 Ils sont commercialisés sous la désignation du cépage ou de la dénomination
 traditionnelle.
-
-916.142
-- 16 Les vins d'assemblage doivent être commercialisés sous une appellation de
-fantaisie avec la dénomination géographique.
 3
-
+Les vins d'assemblage doivent être commercialisés sous une appellation de
+fantaisie avec la dénomination géographique.
 Art. 61 2
 
 Vins de pays
@@ -935,17 +1029,16 @@ Vins de pays
 
 Les vins de pays doivent porter la désignation « VDP ».
 2
-Les vins rouges et rosés issus de vendanges de la catégorie II peuvent être
-commercialisés sous la dénomination traditionnelle «Goron», respectivement
-«Rosé de Goron» réservée aux vins provenant exclusivement du vignoble
-valaisan. Cette désignation ne peut être accompagnée d'aucune référence
-géographique.
+Les vins rouges et rosés issus de vendanges VDP peuvent être
+commercialisés sous la dénomination traditionnelle « Goron », respectivement
+« Rosé de Goron » réservée aux vins provenant exclusivement du vignoble
+valaisan. Cette désignation ne peut être accompagnée d’aucune référence
+géographique.4
 3
 Un vin issu uniquement de Chasselas, de Pinot noir ou de Gamay peut
 également être commercialisé sous la désignation du cépage, liée à une
 indication de provenance géographique (ex. Chasselas romand, Pinot noir
-suisse, Rosé de Gamay suisse) et à la mention «Vin de table» ou «Vin de
-pays».
+suisse, Rosé de Gamay suisse) et à la mention « Vin de pays ».4
 
 Section 2:
 
@@ -981,14 +1074,15 @@ Art. 64
 Dénomination de la région
 1
 Des communes voisines qui présentent une homogénéité du milieu naturel
-peuvent, sur autorisation du Laboratoire cantonal, opter pour une
-dénomination communale unique ou une dénomination régionale.
-2
-Les dénominations telles que «district de Sion», «district de Sierre», «région
-de Sion», etc. sont prohibées
+peuvent, sur autorisation du SCAV, opter pour une dénomination communale
+unique ou une dénomination régionale.4
 
 916.142
-- 17 Art. 65
+- 18 Les dénominations telles que «district de Sion», «district de Sierre», «région
+de Sion», etc. sont prohibées
+2
+
+Art. 65
 Clos
 1
 La dénomination «Clos ...» s'applique à la récolte d'une ou plusieurs parcelles
@@ -1048,7 +1142,7 @@ parcelles contiguës aux vignes considérées pour autant qu'elles bénéficient
 mêmes conditions de sol et d'exposition.
 
 916.142
-- 18 Art. 69
+- 19 Art. 69
 Lieu-dit
 1
 La dénomination d'un lieu-dit s'applique aux récoltes des vignes comprises
@@ -1062,15 +1156,19 @@ limitrophe.
 La dénomination est formée du nom du lieu-dit.
 
 Section 3:
+Art. 70
+
+4
 
 étiquetage
+Etiquetage
 
-Art. 70
 1
-Les personnes inscrites comme encaveur auprès du Laboratoire cantonal et
-faisant vinifier leur vendange par un tiers ne peuvent indiquer sur l'étiquette
-une dénomination telle que «propriétaire encaveur», «vigneron encaveur»,
-«encaveur», etc..., que si leur vendange a été vinifiée séparément.
+
+Les personnes inscrites comme encaveur auprès du SCAV et faisant vinifier
+leur vendange par un tiers ne peuvent indiquer sur l’étiquette une
+dénomination telle que « propriétaire encaveur », « vigneron encaveur », «
+encaveur », etc., que si leur vendange a été vinifiée séparément.4
 2
 La mention «appellation d'origine contrôlée» ou «AOC» est obligatoire et
 doit figurer en toutes lettres sur l'étiquette principale, en relation avec la
@@ -1080,14 +1178,17 @@ dénomination traditionnelle du vin.
 3
 La raison de commerce doit être distincte de cette mention.
 4
-Pour les vins de la catégorie I, la dénomination «Valais» doit dans tous les
-cas figurer sur l'étiquette principale.
+Pour les vins AOC, la dénomination « Valais » doit dans tous les cas figurer
+sur l’étiquette principale.4
 5
 Ces règles s'appliquent également aux vins issus d'un assemblage au sens de
 l'article 48.
 6
 La mention «mise d'origine» ne peut être utilisée que pour les vins dont
 l'embouteillage a été effectué en Valais.
+7
+Pour le surplus, il est renvoyé aux prescriptions des arts. 10 et 11 de
+l’ordonnance fédérale sur les boissons alcooliques.4
 
 Chapitre 10:
 Section 1:
@@ -1106,19 +1207,19 @@ d) le contrôle quantitatif de la vendange;
 e) le contrôle de la cave;
 f) la dégustation;
 g) le contrôle de la commercialisation.
-Art. 72
+
+916.142
+- 20 Art. 72
 Compétences de l'Interprofession
 1
 Le contrôle de la vigne, la dégustation ainsi que le contrôle de la
 commercialisation sont confiés à l'Interprofession.
-
-916.142
-- 19 Les modalités relatives à ces contrôles sont réglées dans un contrat de
+2
+Les modalités relatives à ces contrôles sont réglées dans un contrat de
 prestations conclu entre l'Etat et l'Interprofession.
 3
 L'Interprofession établit un règlement d'application et le soumet pour
 approbation au Conseil d'Etat.
-2
 
 Section 2:
 
@@ -1168,19 +1269,20 @@ le contrôle de la qualité ainsi que celui de l'état sanitaire du raisin.
 Tout ajout de produits aux raisins ou mélange de cépages avant le contrôle
 sont interdits.
 4
-Les contrôleurs officiels formés par le Laboratoire cantonal, nommés par le
-chimiste cantonal et assermentés par le Conseil d'Etat, surveillent le contrôle
-et donnent aux encaveurs et propriétaires de vendanges toutes directives
-nécessaires.
-Art. 77
+Les contrôleurs officiels formés par le SCAV, nommés par le Conseil d’Etat,
+surveillent l’autocontrôle selon l’ordonnance fédérale sur les denrées
+alimentaires et les objets usuels et donnent aux encaveurs et propriétaires de
+vendanges toutes directives nécessaires.4
+
+916.142
+- 21 Art. 77
 Détermination quantitative de la production
 1
 Les encaveurs doivent disposer d'un instrument examiné par les vérificateurs
 des poids et mesures, permettant de déterminer le poids de la vendange.
-
-916.142
-- 20 La quantité de chaque apport est exprimée en kilogrammes; elle figure sur les
-formulaires de contrôle fournis par le Laboratoire cantonal.
+2
+La quantité de chaque apport est exprimée en kilogrammes. Elle figure sur
+les formulaires de contrôle fournis par le SCAV.4
 3
 Les fournisseurs sont seuls responsables du respect des droits de production
 indiqués sur leurs acquits et répondent d'éventuels déclassements.
@@ -1188,14 +1290,11 @@ indiqués sur leurs acquits et répondent d'éventuels déclassements.
 Pour la détermination des limites quantitatives de production estimées en
 litres, il est admis par la pratique un rendement maximum de 80 litres de moût
 pour 100 kilos de raisins.
-2
-
 Art. 78
 Détermination qualitative
 1
 Le contrôle de la teneur naturelle en sucre de chaque apport de vendange est
-effectué au moyen de réfractomètres contrôlés et agréés par le Laboratoire
-cantonal.
+effectué au moyen de réfractomètres contrôlés selon les directives du SCAV.4
 2
 La détermination de la teneur naturelle en sucre (% Brix) doit se faire sur la
 base d'un échantillon représentatif de l'apport.
@@ -1205,19 +1304,19 @@ utilisés.
 Art. 79
 Attestation d'apport de vendange
 1
-L'attestation d'apport de vendange porte les indications suivantes:
+L’attestation d’apport de vendange porte les indications suivantes:4
 a) adresse complète du fournisseur: nom, prénom(s), filiation et domicile;
 b) désignation du cépage et du lieu de production: commune, nom local,
-secteur d'encépagement, zone;
+secteur d’encépagement;4
 c) poids et qualité (% Brix) de la vendange contrôlée;
 d) date et signature de l'encaveur.
 2
 Les contestations entre les intéressés doivent être faites au moment du
 contrôle. Dans ce cas, il est procédé à un deuxième contrôle.
 3
-Si un différend subsiste quant à la qualité de la vendange, l'encaveur prélève
+Si un différend subsiste quant à la qualité de la vendange, l’encaveur prélève
 un échantillon qui sera soumis le plus rapidement possible pour analyse au
-Laboratoire cantonal qui tranche sans appel.
+SCAV qui tranche sans appel.4
 
 Section 4:
 
@@ -1236,28 +1335,27 @@ e) les droits de production exprimés en litres de vin clair, par cépage,
 catégorie et appellation;
 f) les appellations;
 g) les degrés moyens par cépage, appellation et catégorie;
-h) le volume encavé exprimé en litre de vin clair, par cépage, catégorie et
-appellation;
-i) le lieu, la date, le sceau et la signature de l'encaveur.
 
 916.142
-- 21 Art. 81
+- 22 h) le volume encavé exprimé en litre de vin clair, par cépage, catégorie et
+appellation;
+i) le lieu, la date, le sceau et la signature de l'encaveur.
+Art. 81
 Acheminement
 1
-L'original de la déclaration d'encavage ainsi que les originaux des attestations
-d'apport de vendange sont remis au Laboratoire cantonal dès la fin des
-vendanges.
+Les déclarations d’encavage sont remises au SCAV dès la fin des
+vendanges.4
 2
-Le Laboratoire cantonal contrôle l'ensemble des déclarations d'encavage et
-établit le rapport annuel de vendange.
+Le SCAV établit le rapport annuel de vendange sur la base des déclarations
+d’encavage.4
 3
 Les acquits, le double de la déclaration d'encavage et des attestations d'apport
 de vendanges restent chez l'encaveur qui doit les conserver comme pièces de
 comptabilité de cave à l'attention des organes officiels de contrôle fédéraux et
 cantonaux.
 4
-Le Laboratoire cantonal remet à l'Interprofession la liste des entreprises ayant
-encavé, ainsi que les quantités totales encavées par entreprise.
+Le SCAV remet à l’Interprofession la liste des entreprises ayant encavé, ainsi
+que les quantités totales encavées par entreprise.4
 Art. 82
 Contrôle de la cave
 1
@@ -1273,8 +1371,7 @@ dégustation
 
 Art. 83
 1
-L'Interprofession est responsable du contrôle organoleptique des vins de la
-catégorie I.
+L’Interprofession est responsable du contrôle organoleptique des vins AOC.4
 2
 Elle nomme à cet effet une Commission de dégustation et adopte un
 règlement de fonctionnement, lequel devra être approuvé et homologué par le
@@ -1307,10 +1404,11 @@ Définition et conditions générales
 
 On entend par «Grand Cru» (GC) un vin de qualité supérieure qui met en
 évidence la typicité des terroirs et la spécificité des cépages autochtones et
-traditionnels du Valais.
 
 916.142
-- 22 L'appellation Grand Cru désigne des vins AOC qui remplissent les conditions
+- 23 traditionnels du Valais.
+2
+L'appellation Grand Cru désigne des vins AOC qui remplissent les conditions
 minimales prévues par le présent chapitre et qui:
 a) sont issus de vendanges provenant d'une aire limitée à une commune ayant
 décidé d'adopter l'appellation Grand Cru;
@@ -1321,8 +1419,6 @@ les domaines suivants:
 - règles de dénomination et d'étiquetage;
 - dispositions de contrôle;
 - mode de financement.
-2
-
 Art. 86
 Règlement
 1
@@ -1341,23 +1437,25 @@ Cru.
 Des exigences plus restrictives que celles prévues dans la présente
 ordonnance peuvent être prises.
 Art. 87
+
 Dispositions applicables
-Les dispositions relatives à la catégorie I (AOC) sont applicables au Grand
-Cru, sous réserve des dispositions particulières prévues dans le présent
-chapitre.
+
+Les dispositions relatives aux vins AOC sont applicables au Grand Cru, sous
+réserve des dispositions particulières prévues dans le présent chapitre.4
 Art. 88 1
 
 Cépages
 
 1
 
-L'appellation Grand Cru est réservée aux cépages suivants:
-a) Cépages blancs
-Chasselas (Fendant), Sylvaner (Rhin ou gros Rhin), Amigne, Petite Arvine,
-Marsanne blanche (Ermitage) et Roussanne, Savagnin blanc (Païen ou Heida),
-Humagne blanc, Pinot gris (Malvoisie), Rèze;
-b) Cépages rouges
-Pinot noir, Gamay, Cornalin, Humagne rouge, Syrah.
+L’appellation Grand Cru est réservée aux cépages suivants :4
+a) Cépages blancs: 4
+Chasselas (Fendant), Sylvaner (Rhin ou gros Rhin), Amigne, Arvine,
+Marsanne blanche (Ermitage), Roussanne, Savagnin blanc (Païen ou Heida),
+Humagne blanc, Pinot
+gris (Malvoisie), Rèze;4
+b) Cépages rouges:4
+Pinot noir, Gamay, Cornalin du Valais, Humagne rouge, Syrah.4
 2
 Abrogé
 Art. 89 1
@@ -1371,14 +1469,13 @@ vins de grande qualité.
 2
 Les communes ou associations de communes déterminent ces secteurs selon
 la même procédure que les secteurs d'encépagement généraux.
-3
-Les vendanges provenant de deux communes ne peuvent être assemblées,
-sauf si celles-ci sont associées dans le même Grand Cru régional.
 
 916.142
+- 24 Les vendanges provenant de deux communes ne peuvent être assemblées,
+sauf si celles-ci sont associées dans le même Grand Cru régional.
 4
-
-- 23 La vente en vrac est autorisée à l'intérieur d'un même Grand Cru.
+La vente en vrac est autorisée à l'intérieur d'un même Grand Cru.
+3
 
 Art. 90
 Teneur naturelle minimale en sucre
@@ -1388,15 +1485,14 @@ Les degrés minima des cépages blancs et rouges sont fixés comme suit:
 %Brix
 Cépages blancs
 Chasselas
-78,0
+77,64
 18,8
 Humagne blanc, Rèze
 85,6
 20,6
-Amigne, Petite Arvine, Marsanne blanche,
-95,0
+Amigne, Arvine4 , Marsanne blanche, Roussanne, 94,64
 22,6
-Roussanne, Pinot gris, Savagnin blanc, Sylvaner
+Pinot gris, Savagnin blanc, Sylvaner
 Vin surmaturé
 130,0
 30,2
@@ -1404,12 +1500,13 @@ Cépages rouges
 Pinot noir
 91,9
 22,0
-Cornalin, Gamay, Humagne rouge, Syrah
+Cornalin du Valais4 , Gamay, Humagne rouge,
 88,3
 21,2
+Syrah
 2
-Le vin surmaturé est un vin doux issu des cépages suivants: Petite Arvine,
-Amigne, Sylvaner, Pinot gris, Marsanne blanche, Roussanne, Savagnin blanc.
+Le vin surmaturé est un vin doux issu des cépages suivants : Arvine,
+Amigne, Sylvaner, Pinot gris, Marsanne blanche, Roussanne, Savagnin blanc.4
 3
 En dérogation à l'article 41 alinéa 3, toute réduction de la teneur naturelle
 minimale en sucre est exclue.
@@ -1445,7 +1542,7 @@ d'un mètre carré.
 Pour les vins surmaturés, le flétrissement sur souche est obligatoire.
 
 916.142
-- 24 Art. 93
+- 25 Art. 93
 Vinification
 1
 Les vins Grand Cru doivent obligatoirement être vinifiés et mis en bouteille
@@ -1465,7 +1562,7 @@ de l'appellation Grand Cru.
 6
 Tout assemblage de millésimes est interdit.
 7
-Tout coupage et toute adjonction sont interdits.
+Tout coupage, toute adjonction et toute édulcoration sont interdits.4
 8
 Pour les vins surmaturés, toute méthode d'enrichissement des raisins et des
 moûts est prohibée.
@@ -1475,8 +1572,7 @@ Dénomination et étiquetage
 L'appellation Grand Cru ne peut être utilisée qu'en rapport avec le nom de la
 commune ou de la région d'où provient la vendange.
 2
-L'appellation «Grand Cru Valais» est interdite de même que toute appellation
-locale.
+L’appellation « Grand Cru Valais » est interdite.4
 3
 Outre les règles applicables à tous les vins AOC, les mentions «Grand Cru»,
 la commune ou région de provenance ainsi que le millésime doivent figurer
@@ -1487,10 +1583,12 @@ classé», «grand cru valaisan», «grand cru du Valais», etc. est prohibé.
 5
 Pour le surplus, l'Interprofession fixe des règles uniformes d'étiquetage.
 Art. 95
+
 Commercialisation
-La mise en marché des vins issus des cépages Cornalin, Humagne rouge et
-Syrah ne peut s'effectuer avant le 1er avril de la deuxième année qui suit le
-millésime.
+
+La mise sur le marché des vins issus des cépages Cornalin du Valais,
+Humagne rouge et Syrah ne peut s’effectuer avant le 1er avril de la deuxième
+année qui suit le millésime.4
 Art. 96
 Contrôles
 1
@@ -1509,10 +1607,10 @@ l'appellation «Grand Cru».
 5
 L'Interprofession est chargée du contrôle relatif à la traçabilité des lots et à
 l'identification du produit fini par un signe distinctif et uniforme à la
+commercialisation.
 
 916.142
-- 25 commercialisation.
-Art. 97
+- 26 Art. 97
 Règlement de contrôle
 1
 L'Interprofession établit un règlement de contrôle et le soumet pour
@@ -1546,7 +1644,7 @@ Art. 99
 Contrôle cantonal
 1
 Toute personne qui désire commercialiser du vin de sa récolte doit être
-inscrite auprès du Laboratoire cantonal.
+inscrite auprès du SCAV.4
 2
 Les producteurs qui transforment et vendent leurs propres produits, qui
 n'achètent pas plus de 2'000 litres par an en provenance de la même région de
@@ -1566,35 +1664,35 @@ A intervalles réguliers, des informations sont exigées des pouvoirs publics,
 des organisations professionnelles et des encaveurs, lesquelles sont traitées par
 le chimiste cantonal et communiquées sous forme statistique.
 2
-Le Laboratoire cantonal, organe compétent responsable du relevé, est
-autorisé à utiliser une fois par année les données souhaitées relatives aux
-quantités globales encavées pour les buts statistiques fixés dans la présente
-ordonnance.
+Le SCAV, organe compétent responsable du relevé, est autorisé à utiliser une
+fois par année les données souhaitées relatives aux quantités globales
+encavées pour les buts statistiques fixés dans la présente ordonnance.4
+Art. 101 Obligation de fournir des informations
+1
+Tous les encaveurs doivent transmettre au SCAV, au minimum une fois par
+année, les données d’enquête fixées dans la présente ordonnance.4
 
 916.142
-- 26 Art. 101 Obligation de fournir des informations
-1
-Tous les encaveurs doivent transmettre au Laboratoire cantonal, au minimum
-une fois par année, les données d'enquête fixées dans la présente ordonnance.
+- 27 Le Service doit transmettre une fois par année au SCAV les données relatives
+à la surface viticole.4
 2
-Le Service doit transmettre une fois par année au Laboratoire cantonal les
-données relatives à la surface viticole.
+
 Art. 102 Disponibilités et ventes
 1
 Chaque encaveur doit déterminer ses disponibilités de vin au 31 décembre,
-les mentionner sur le document d'enquête et les communiquer au Laboratoire
-cantonal pour le 31 janvier suivant.
+les mentionner sur le document d’enquête et les communiquer au SCAV pour
+le 31 janvier suivant.4
 2
 Chaque encaveur doit déterminer au 31 décembre les données suivantes
-concernant ses ventes et les communiquer au Laboratoire cantonal pour le 31
-janvier suivant:
-a) volumes, répartis selon le contenant (en vrac ou sous verre);
+concernant ses ventes et les communiquer au SCAV pour le 31 janvier
+suivant:4
+a) volumes, répartis selon le contenant4 (en vrac ou sous verre);4
 b) prix moyens selon les appellations.
 3
-Chaque encaveur, désigné par le Laboratoire cantonal, doit établir à des dates
-à déterminer sur proposition de l'Interprofession, le prix moyen des vins
-vendus en vrac pour les principales appellations et le communiquer dans les
-30 jours au Laboratoire cantonal.
+Chaque encaveur, désigné par le SCAV, doit établir à des dates à déterminer
+sur proposition de l’Interprofession, le prix moyen des vins vendus en vrac
+pour les principales appellations et le communiquer dans les 30 jours au
+SCAV.4
 4
 Le document d'enquête relatif aux alinéas 2 et 3 ci-dessus est proposé par
 l'Interprofession qui peut limiter les entreprises devant l'établir et réduire les
@@ -1605,14 +1703,14 @@ Art. 103 Collecte et traitement des données
 Les documents d'enquête sont saisis de manière informatisée et traités
 conformément aux buts statistiques.
 2
-Les données inexactes sont corrigées par le Laboratoire cantonal.
+Les données inexactes sont corrigées par le SCAV.4
 3
 Les frais de recherche et de correction ainsi engendrés sont supportés par la
 personne qui en est la cause.
 4
-Le traitement statistique des documents d'enquête rentrés et la publication
+Le traitement statistique des documents d’enquête rentrés et la publication
 des données statistiques sont effectués dans un délai de deux mois dès leur
-réception par le Laboratoire cantonal.
+réception par le SCAV.4
 Art. 104 Publication
 1
 Les données statistiques qui seront publiées au Bulletin officiel d'entente
@@ -1628,19 +1726,20 @@ tenus de traiter les données collectées de manière confidentielle.
 2
 Ils veillent à ce que les données remises soient conservées en lieu sûr afin
 qu'un traitement non autorisé soit rendu impossible par des mesures
-
-916.142
-- 27 techniques et organisationnelles appropriées.
+techniques et organisationnelles appropriées.
 3
 La communication de données figurant sur les documents d'enquête à
 l'autorité fiscale ou à des tiers est interdite.
-4
-Les résultats des relevés sont publiés de manière à exclure toute
+
+916.142
+- 28 Les résultats des relevés sont publiés de manière à exclure toute
 identification des personnes, des entreprises ou établissements concernés.
 5
-Le Laboratoire cantonal détruit les éléments d'identification des personnes et
-les documents d'enquête dès qu'ils n'en ont plus besoin pour saisir, compléter
-et contrôler les données.
+Le SCAV détruit les éléments d’identification des personnes et les
+documents d’enquête dès qu’il n’en a plus besoin pour saisir, compléter et
+contrôler les données.4
+4
+
 Art. 106 Renseignements
 Le chimiste cantonal est autorisé à demander tous les renseignements
 nécessaires et à consulter les dossiers des personnes obligées de fournir ces
@@ -1676,6 +1775,9 @@ L'arrachage doit être exécuté par le propriétaire de la parcelle ou par celu
 a planté les ceps de vigne, dans un délai de douze mois à compter de la
 décision d'arrachage. Passé ce délai, le Service fait procéder à l'arrachage aux
 frais du contrevenant et prononce une amende.
+4
+Pour les vignes non entretenues ou laissées à l’abandon, c’est le délai imparti
+par l’article 21 qui s’applique.4
 Art. 110 à 112 1
 Abrogés
 
@@ -1691,7 +1793,7 @@ charge par le canton ou la Confédération, l'Interprofession a le droit de
 percevoir un émolument annuel.
 
 916.142
-- 28 Le département chargé du contrôle des denrées alimentaires fixe ces
+- 29 Le département chargé du contrôle des denrées alimentaires fixe ces
 émoluments en tenant compte uniquement du volume d'encavage des vins
 AOC.
 3
@@ -1736,7 +1838,7 @@ Le président du Conseil d'Etat: Jean-Jacques Rey-Bellet
 Le chancelier d'Etat: Henri v. Roten
 
 916.142
-- 29 Intitulé et modifications
+- 30 Intitulé et modifications
 O sur la vigne et le vin du 17 mars 2004
 1
 modification du 20 juin 2007: a.: art. 6, 107,
@@ -1748,6 +1850,8 @@ modification du 23 septembre 2009: n.T.: art.
 3
 Modification du 19.06.2013
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+4
+Modification du 18 juin 2014
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -1767,3 +1871,7 @@ BO No 40/2009
 BO No 26/2013
 
 1.06.2013
+
+BO No 26/2014
+
+01.07.14
