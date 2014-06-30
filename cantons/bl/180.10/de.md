@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "180.10"
 title: "Verordnung über die Rechnungslegung der Einwohnergemeinden"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/11306/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/11311/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2952"
 format: "pdf"
 ---
@@ -16,219 +16,233 @@ format: "pdf"
 Verordnung
 über die Rechnungslegung der Einwohnergemeinden
 (Gemeinderechnungsverordnung)
-Vom 14. Februar 2012
-GS 37.0836
+Vom 14. Februar 2012 (Stand 1. Juli 2014)
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
-Kantonsverfassung vom 17. Mai 1984 1 sowie auf die §§ 100 Absatz 4 und 165
-Absatz 2 Satz 2 des Gesetzes vom 28. Mai 1970 2 über die Organisation und
-Verwaltung der Gemeinden (Gemeindegesetz, GemG), beschliesst:
-A.
+Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2
+der Kantonsverfassung vom 17. Mai 19841) sowie auf die §§ 100 Absatz 4 und
+165 Absatz 2 Satz 2 des Gesetzes vom 28. Mai 19702) über die Organisation
+und Verwaltung der Gemeinden (Gemeindegesetz, GemG), beschliesst:
 
-Allgemeine Bestimmungen
-
-§1
+1 Allgemeine Bestimmungen
+§ 1
 Geltungsbereich
-Diese Verordnung gilt für die Einwohnergemeinden sowie für deren Zweckverbände und Anstalten.
-§2
-Grundsätze der Rechnungslegung
-Für die Rechnungslegung gelten folgende Grundsätze:
-a. Jährlichkeit: Budget und Jahresrechnung werden für ein Kalenderjahr erstellt.
-Zweckverbände können in den Statuten eine andere Jährlichkeit vorsehen,
-sofern dies sachlich gerechtfertigt ist.
-b. Spezifikation: Die Rechnung ist nach dem Kontenrahmen aufgebaut.
-c. Bruttodarstellung: Aufwände und Erträge, Aktiven und Passiven sowie Investitionsausgaben und Investitionseinnahmen werden getrennt voneinander
-und ohne Verrechnung ausgewiesen.
-d. Periodenabgrenzung: Alle Aufwände und Erträge werden in derjenigen
-Periode erfasst, in der sie verursacht werden. Die Bilanz wird als Stichtagsrechnung geführt.
-e. W esentlichkeit: Informationen, die für eine rasche und umfassende Beurteilung der Vermögens-, Finanz- und Ertragslage notwendig sind, werden
-offen gelegt.
-f. Verständlichkeit: Die Informationen werden klar und verständlich vermittelt.
-g. Richtigkeit: Die Informationen werden sachlich richtig dargestellt.
-
 1
-2
+Diese Verordnung gilt für die Einwohnergemeinden sowie für deren Zweckverbände und Anstalten.
+§ 2
+Grundsätze der Rechnungslegung
+1
+Für die Rechnungslegung gelten folgende Grundsätze:
+a.
+Jährlichkeit: Budget und Jahresrechnung werden für ein Kalenderjahr erstellt. Zweckverbände können in den Statuten eine andere Jährlichkeit
+vorsehen, sofern dies sachlich gerechtfertigt ist.
+b.
+Spezifikation: Die Rechnung ist nach dem Kontenrahmen aufgebaut.
+c.
+Bruttodarstellung: Aufwände und Erträge, Aktiven und Passiven sowie Investitionsausgaben und Investitionseinnahmen werden getrennt voneinander und ohne Verrechnung ausgewiesen.
+d.
+Periodenabgrenzung: Alle Aufwände und Erträge werden in derjenigen
+Periode erfasst, in der sie verursacht werden. Die Bilanz wird als Stichtagsrechnung geführt.
+e.
+Wesentlichkeit: Informationen, die für eine rasche und umfassende Beurteilung der Vermögens-, Finanz- und Ertragslage notwendig sind, werden
+offen gelegt.
+f.
+Verständlichkeit: Die Informationen werden klar und verständlich vermittelt.
+g.
+Richtigkeit: Die Informationen werden sachlich richtig dargestellt.
+1) GS 29.276, SGS 100
+2) GS 24.293, SGS 180
 
-GS 29.276, SGS 100
-GS 24.293, SGS 180
+* Änderungstabellen am Schluss des Erlasses
 
-93 - 1.9.2014
+GS 37.0836
 
 2
 
 180.10
 
-h. W irtschaftliche Betrachtungsweise: Die Rechnungslegung wird durch den
+h.
+
+Wirtschaftliche Betrachtungsweise: Die Rechnungslegung wird durch den
 wirtschaftlichen Gehalt bestimmt.
-i. Neutralität: Die Informationen werden wertfrei dargestellt.
-k. Vollständigkeit: Alle wichtigen Informationen werden berücksichtigt.
-l. Rechtzeitigkeit: Die Buchhaltung und der Geldverkehr werden zeitnah geführt. Die Vorgänge werden chronologisch festgehalten.
-m. Nachprüfbarkeit: Die Vorgänge werden klar und verständlich erfasst. Korrekturen werden gekennzeichnet und Buchungen durch Belege nachgewiesen.
-§3
+Neutralität: Die Informationen werden wertfrei dargestellt.
+Vollständigkeit: Alle wichtigen Informationen werden berücksichtigt.
+Rechtzeitigkeit: Die Buchhaltung und der Geldverkehr werden zeitnah geführt. Die Vorgänge werden chronologisch festgehalten.
+Nachprüfbarkeit: Die Vorgänge werden klar und verständlich erfasst. Korrekturen werden gekennzeichnet und Buchungen durch Belege nachgewiesen.
+
+i.
+k.
+l.
+m.
+
+§ 3
 Gliederung der Rechnungslegung
+1
 Es werden die Erfolgsrechnung, die Investitionsrechnung und die Bilanz geführt.
 2
 Der Kontenrahmen umfasst die funktionale Gliederung, die Artengliederung
 sowie die Bilanzkonti.
-1
-
-§4
+§ 4
 Aufbewahrungsfristen
+1
 Die Dokumente der Rechnungslegung sind wie folgt aufzubewahren:
-a. das Budget und die Jahresrechnung dauernd,
-b. die Kontenblätter während 20 Jahren,
-c. die Belege während 10 Jahren.
-§5
+a.
+das Budget und die Jahresrechnung dauernd,
+b.
+die Kontenblätter während 20 Jahren,
+c.
+die Belege während 10 Jahren.
+§ 5
 Kontenrahmen, Finanzhandbuch
 1
-Die Finanz- und Kirchendirektion (kurz: Direktion) legt den Kontenrahmen fest.
+Die Finanz- und Kirchendirektion (kurz: Direktion) legt den Kontenrahmen
+fest.
 2
 Sie erstellt ein Finanzhandbuch.
 
-B.
-
+2 Bilanz
+§ 6
 Bilanz
-
-§6
-Bilanz
+1
 Die Bilanz umfasst die Aktiven und die Passiven.
 2
 Die Aktiven umfassen:
-a. das Finanzvermögen,
-b. das Verwaltungsvermögen.
-
-1
-
+a.
+das Finanzvermögen,
+b.
+das Verwaltungsvermögen.
 3
-
 Die Passiven umfassen:
-a. das Fremdkapital,
-b. das Eigenkapital.
-§7
-Finanzvermögen
-1
-Das Finanzvermögen umfasst diejenigen Sachwerte, die ohne Beeinträchtigung
-der öffentlichen Aufgabenerfüllung veräussert werden können.
+a.
+das Fremdkapital,
+b.
+das Eigenkapital.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0836
 
 3
-2
 
 180.10
-Die Anlage von Vermögenswerten ist nur in risikoarme Anlagen zulässig.
 
-§8
-Bewertung des Finanzvermögens
-Die erstmalige Bewertung von Sachwerten im Finanzvermögen erfolgt in der
-Höhe der Anschaffungskosten. Sind keine Anschaffungskosten entstanden,
-erfolgt sie in der Höhe des Verkehrswerts zum Zeitpunkt des Zugangs.
+§ 7
+Finanzvermögen
+1
+Das Finanzvermögen umfasst diejenigen Sachwerte, die ohne Beeinträchtigung der öffentlichen Aufgabenerfüllung veräussert werden können.
 2
-Die Sachwerte des Finanzvermögens sind bei wesentlicher W ertveränderung,
+Die Anlage von Vermögenswerten ist nur in risikoarme Anlagen zulässig.
+§ 8
+Bewertung des Finanzvermögens
+1
+Die erstmalige Bewertung von Sachwerten im Finanzvermögen erfolgt in der
+Höhe der Anschaffungskosten. Sind keine Anschaffungskosten entstanden, erfolgt sie in der Höhe des Verkehrswerts zum Zeitpunkt des Zugangs.
+2
+Die Sachwerte des Finanzvermögens sind bei wesentlicher Wertveränderung,
 mindestens jedoch alle 5 Jahre neu zu bewerten. Die übrigen Positionen des
 Finanzvermögens sind jährlich neu zu bewerten.
 3
 Neubewertungen erfolgen zum Verkehrswert am Bilanzierungsstichtag.
 4
-Neubewertungen von W ertschriften erfolgen zum Steuerwert.
-
-1
-
-§9
+Neubewertungen von Wertschriften erfolgen zum Steuerwert.
+§ 9
 Neubewertungsreserve, Verrechnung und Entnahme
 1
-Der Saldo der Neubewertungen der Sachwerte des Finanzvermögens ist
-erfolgsneutral mit der Neubewertungsreserve des Finanzvermögens zu verrechnen, sofern solches vorhanden ist oder gebildet werden kann.1
+Der Saldo der Neubewertungen der Sachwerte des Finanzvermögens ist erfolgsneutral mit der Neubewertungsreserve des Finanzvermögens zu verrechnen, sofern solches vorhanden ist oder gebildet werden kann. *
 2
 Zum Ausgleich eines allfälligen Bilanzfehlbetrags sind erfolgswirksame Entnahmen aus der Neubewertungsreserve des Finanzvermögens vorzunehmen.
 3
 Bei der Veräusserung eines Sachwertes des Finanzvermögens ist eine auf
-diesem gebildete Neubewertungsreserve aufzulösen.2
+diesem gebildete Neubewertungsreserve aufzulösen. *
 § 10
 Verwaltungsvermögen
-Das Verwaltungsvermögen umfasst diejenigen Sachwerte, die der öffentlichen
-Aufgabenerfüllung dienen.
+1
+Das Verwaltungsvermögen umfasst diejenigen Sachwerte, die der öffentlichen Aufgabenerfüllung dienen.
 § 11
 Bewertung des Verwaltungsvermögens
 1
-Die erstmalige Bewertung von Sachwerten im Verwaltungsvermögen erfolgt in
-der Höhe der Anschaffungs- oder der Herstellungskosten. Sind keine Kosten
+Die erstmalige Bewertung von Sachwerten im Verwaltungsvermögen erfolgt
+in der Höhe der Anschaffungs- oder der Herstellungskosten. Sind keine Kosten
 entstanden, erfolgt sie in der Höhe des Verkehrswerts zum Zeitpunkt des Zugangs.
 2
-Sachwerte des Verwaltungsvermögens, die durch die Nutzung einem W ertverzehr unterliegen, sind während ihrer kategorisierten Nutzungsdauer gemäss
-Anhang I linear abzuschrei-ben (kurz: planmässige Abschreibung). Darlehen und
-Beteiligungen sind analog dem Finanzvermögen zu bewerten.
+Sachwerte des Verwaltungsvermögens, die durch die Nutzung einem Wertverzehr unterliegen, sind während ihrer kategorisierten Nutzungsdauer gemäss
+Anhang I linear abzuschrei-ben (kurz: planmässige Abschreibung). Darlehen
+und Beteiligungen sind analog dem Finanzvermögen zu bewerten.
 3
 Ergibt sich für einen Sachwert eine kürzere Nutzungsdauer als seine kategorisierte, ist er zusätzlich zur planmässigen Abschreibung ausserplanmässig
 abzuschreiben. Die Abschreibungen erfolgen linear während der verbleibenden
 Nutzungsdauer.
-4
-Die Abschreibung beginnt im Jahr nach der Nutzungszuführung des Sachwertes. Dies gilt in der Regel auch für Anlagen, die gebraucht erworben oder aus
-dem Finanzvermögen übertragen werden.
-1
-2
+* Änderungstabellen am Schluss des Erlasses
 
-Fassung vom 20. Mai 2014 (GS 2014.046), rückwirkend in Kraft seit 1. Januar 2014.
-Ergänzung vom 20. Mai 2014 (GS 2014.046), rückwirkend in Kraft seit 1. Januar 2014.
-
-93 - 1.9.2014
+GS 37.0836
 
 4
 
 180.10
 
+4
+
+Die Abschreibung beginnt im Jahr nach der Nutzungszuführung des Sachwertes. Dies gilt in der Regel auch für Anlagen, die gebraucht erworben oder aus
+dem Finanzvermögen übertragen werden.
 § 12
 Übertragung ins andere Vermögen
 1
 Vermögenswerte, die für die öffentliche Aufgabenerfüllung nicht mehr benötigt
-werden, sind zum Buchwert vom Verwaltungsvermögen ins Finanzvermögen zu
-übertragen und anschlies-send neu zu bewerten.
+werden, sind zum Buchwert vom Verwaltungsvermögen ins Finanzvermögen
+zu übertragen und anschlies-send neu zu bewerten.
 2
-Vermögenswerte des Finanzvermögens, die für die öffentliche Aufgabenerfüllung benötigt werden, sind zum Verkehrswert vom Finanzvermögen ins
-Verwaltungsvermögen zu übertragen.
+Vermögenswerte des Finanzvermögens, die für die öffentliche Aufgabenerfüllung benötigt werden, sind zum Verkehrswert vom Finanzvermögen ins Verwaltungsvermögen zu übertragen.
 § 13
 Fremdkapital
 1
 Das Fremdkapital besteht aus:
-a. den Verbindlichkeiten,
-b. den Fonds mit fremdbestimmter Zweckbindung,
-c. den Rückstellungen,
-d. den passiven Rechnungsabgrenzungen.
+a.
+den Verbindlichkeiten,
+b.
+den Fonds mit fremdbestimmter Zweckbindung,
+c.
+den Rückstellungen,
+d.
+den passiven Rechnungsabgrenzungen.
 2
-
-Rückstellungen werden für Verbindlichkeiten gebildet, deren Bestand gegeben,
-deren Höhe oder deren Fälligkeit jedoch noch unbestimmt ist.
+Rückstellungen werden für Verbindlichkeiten gebildet, deren Bestand gegeben, deren Höhe oder deren Fälligkeit jedoch noch unbestimmt ist.
 § 14
 Eigenkapital
+1
 Das Eigenkapital besteht aus:
-a. den Spezialfinanzierungen,
-b. den Fonds mit gemeindebestimmter Zweckbindung,
-c. dem Bilanzüberschuss bzw. dem Bilanzfehlbetrag,
-d. den Neubewertungsreserven des Finanzvermögens,
-e. den Vorfinanzierungen.
+a.
+den Spezialfinanzierungen,
+b.
+den Fonds mit gemeindebestimmter Zweckbindung,
+c.
+dem Bilanzüberschuss bzw. dem Bilanzfehlbetrag,
+d.
+den Neubewertungsreserven des Finanzvermögens,
+e.
+den Vorfinanzierungen.
 § 15
 Rechnungsabgrenzung
-Aufwände und Erträge sowie Investitionsausgaben und -einnahmen sind in der
-Erfolgs- bzw. in der Investitionsrechnung zum Zeitpunkt des Leistungsbezugs
-bzw. der Leistungserbringung zu erfassen.
+1
+Aufwände und Erträge sowie Investitionsausgaben und -einnahmen sind in
+der Erfolgs- bzw. in der Investitionsrechnung zum Zeitpunkt des Leistungsbezugs bzw. der Leistungserbringung zu erfassen.
 2
 Die Steuererträge sind in ihrer mutmasslichen Höhe zu erfassen (Steuerabgrenzungsprinzip).
-1
 
-C.
+* Änderungstabellen am Schluss des Erlasses
 
-Erfolgsrechnung
-
-§ 16
-Erfolgsrechnung
-Die Erfolgsrechnung enthält den Aufwand und den Ertrag eines Rechnungsjahres.
+GS 37.0836
 
 5
 
 180.10
 
+3 Erfolgsrechnung
+§ 16
+Erfolgsrechnung
+1
+Die Erfolgsrechnung enthält den Aufwand und den Ertrag eines Rechnungsjahres.
 § 17
 Abtragung des Bilanzfehlbetrages
-Ein Bilanzfehlbetrag ist unter Berücksichtigung des Ergebnisses des Folgejahres
-längstens innert vier Jahren zu jährlich mindestens 25% durch Ertragsüberschüsse abzutragen.
+1
+Ein Bilanzfehlbetrag ist unter Berücksichtigung des Ergebnisses des Folgejahres längstens innert vier Jahren zu jährlich mindestens 25% durch Ertragsüberschüsse abzutragen.
 § 18
 Interne Verrechnungen
 1
@@ -238,105 +252,108 @@ wenn sie für oder durch Spezialfinanzierungen erfolgen.
 Übrige verwaltungsinterne Leistungen können als interne Verrechnungen
 ausgewiesen werden.
 3
-Als verrechenbare Leistungen gelten Personal- und Sachaufwendungen sowie
-Kapitaldienste.
+Als verrechenbare Leistungen gelten Personal- und Sachaufwendungen sowie Kapitaldienste.
 
-D.
-
-Investitionsrechnung
-
+4 Investitionsrechnung
 § 19
 Investitionsrechnung
 1
-Die Investitionsrechnung umfasst die Ausgaben und Einnahmen für Sachwerte,
-die der öffentlichen Aufgabenerfüllung dienen und die mehrjährig genutzt werden
-können (kurz: Investitionsausgaben und -einnahmen). Vorbehalten bleibt § 20.
+Die Investitionsrechnung umfasst die Ausgaben und Einnahmen für Sachwerte, die der öffentlichen Aufgabenerfüllung dienen und die mehrjährig genutzt
+werden können (kurz: Investitionsausgaben und -einnahmen). Vorbehalten
+bleibt § 20.
 2
-Die Investitionsausgaben und -einnahmen sind am Ende des Rechnungsjahres
-zu aktivieren bzw. zu passivieren.
+Die Investitionsausgaben und -einnahmen sind am Ende des Rechnungsjahres zu aktivieren bzw. zu passivieren.
 § 20
 Verbuchung in der Erfolgsrechnung
-Investitionsausgaben können bis zu folgenden Obergrenzen in der Erfolgsrechnung verbucht werden:
-a. von Gemeinden mit bis zu 1'000 Einwohnerinnen und Einwohnern bis
-25'000 Fr.,
-b. von Gemeinden mit bis zu 5'000 Einwohnerinnen und Einwohnern bis
-50'000 Fr.,
-c. von Gemeinden mit bis zu 10'000 Einwohnerinnen und Einwohnern bis
-75'000 Fr.,
-d. von Gemeinden mit mehr als 10'000 Einwohnerinnen und Einwohnern bis
-100'000 Fr.
-
-E.
-
-Zweckfinanzierungen
-
-§ 21
-Spezialfinanzierung
 1
-Spezialfinanzierungen sind zweckgebundene, ausschliesslich gebührengetragene Finanzierungen spezifischer Aufgaben.
+Investitionsausgaben können bis zu folgenden Obergrenzen in der Erfolgsrechnung verbucht werden:
+a.
+von Gemeinden mit bis zu 1'000 Einwohnerinnen und Einwohnern bis
+25'000 Fr.,
+b.
+von Gemeinden mit bis zu 5'000 Einwohnerinnen und Einwohnern bis
+50'000 Fr.,
+c.
+von Gemeinden mit bis zu 10'000 Einwohnerinnen und Einwohnern bis
+75'000 Fr.,
 
-93 - 1.9.2014
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0836
 
 6
 
 180.10
 
-2
+d.
 
+von Gemeinden mit mehr als 10'000 Einwohnerinnen und Einwohnern bis
+100'000 Fr.
+
+5 Zweckfinanzierungen
+§ 21
+Spezialfinanzierung
+1
+Spezialfinanzierungen sind zweckgebundene, ausschliesslich gebührengetragene Finanzierungen spezifischer Aufgaben.
+2
 Die Gemeinden führen als Spezialfinanzierung:
-a. die W asserversorgung,
-b. die Abwasserbeseitigung,
-c. die Abfallbeseitigung.
+a.
+die Wasserversorgung,
+b.
+die Abwasserbeseitigung,
+c.
+die Abfallbeseitigung.
 3
 Sie können durch Reglement vorsehen, weitere Aufgaben gemäss den Funktionen des Kontenrahmens als Spezialfinanzierungen zu führen.
 4
-Die Spezialfinanzierungen müssen auf die Dauer ausgeglichen sein. Bilanzfehlbeträge sind gemäss § 17 abzutragen. Die übrigen Bestimmungen dieser Verordnung gelten sinngemäss.
+Die Spezialfinanzierungen müssen auf die Dauer ausgeglichen sein. Bilanzfehlbeträge sind gemäss § 17 abzutragen. Die übrigen Bestimmungen dieser
+Verordnung gelten sinngemäss.
 5
-Der Regierungsrat kann in begründeten Fällen bewilligen, dass eine anders als
-gebührengetragene Einlage in eine Spezialfinanzierung getätigt werden darf
-oder dass eine Entnahme aus einer Spezialfinanzierung für eine andere als die
-spezifische Aufgabe verwendet werden darf.
-
+Der Regierungsrat kann in begründeten Fällen bewilligen, dass eine anders
+als gebührengetragene Einlage in eine Spezialfinanzierung getätigt werden
+darf oder dass eine Entnahme aus einer Spezialfinanzierung für eine andere
+als die spezifische Aufgabe verwendet werden darf.
 § 22
 Fonds
+1
 Fonds sind zweckgebundene Mittel von Dritten und sind gesondert auszuweisen.
 2
 Als Fonds sind zu führen:
-a. die Ersatzabgaben für nicht-erstellte Schutzraumbauten,
-b. die Ersatzabgaben für nicht-erstellte Fahrzeugabstellplätze.
-
-1
-
+a.
+die Ersatzabgaben für nicht-erstellte Schutzraumbauten,
+b.
+die Ersatzabgaben für nicht-erstellte Fahrzeugabstellplätze.
 3
-
-Die Gemeinden können durch Reglement weitere Fonds vorsehen. Deren
-mittel- oder unmittelbare Finanzierung durch Steuern ist unzulässig.
+Die Gemeinden können durch Reglement weitere Fonds vorsehen. Deren mittel- oder unmittelbare Finanzierung durch Steuern ist unzulässig.
 § 23
 Privatrechtliche Zweckbindungen
+1
 Mittel, die aufgrund des Privatrechts zweckgebunden sind und keinem Fonds
 zugewiesen werden können, sind besonders auszuweisen.
 § 24
 Vorfinanzierung
 1
-Vorfinanzierungen sind zweckgebundene Mittel für besonders bezeichnete
-Investitionsvorhaben, die noch nicht beschlossen oder noch nicht abgeschlossen
+Vorfinanzierungen sind zweckgebundene Mittel für besonders bezeichnete Investitionsvorhaben, die noch nicht beschlossen oder noch nicht abgeschlossen
 sind.
-2
-Sie werden in der Jahresrechnung bestimmt und sind nur zulässig, wenn diese
-einen Ertragsüberschuss aufweist.
-3
-W ird das Investitionsvorhaben beschlossen, ist die Vorfinanzierung während
-der Nutzungsdauer der Anlage linear aufzulösen.
-4
-W ird das Investitionsvorhaben nicht innert der folgenden fünf Rechnungsjahre
-seit der letztmaligen Einlage in die Vorfinanzierung beschlossen, ist diese aufzulösen. Die Auflösung erfolgt zugunsten der Erfolgsrechnung.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0836
 
 7
-F.
 
 180.10
-Budget
 
+2
+
+Sie werden in der Jahresrechnung bestimmt und sind nur zulässig, wenn diese einen Ertragsüberschuss aufweist.
+3
+Wird das Investitionsvorhaben beschlossen, ist die Vorfinanzierung während
+der Nutzungsdauer der Anlage linear aufzulösen.
+4
+Wird das Investitionsvorhaben nicht innert der folgenden fünf Rechnungsjahre
+seit der letztmaligen Einlage in die Vorfinanzierung beschlossen, ist diese aufzulösen. Die Auflösung erfolgt zugunsten der Erfolgsrechnung.
+
+6 Budget
 § 25
 Budget (§ 158 GemG)
 1
@@ -352,47 +369,57 @@ nicht vollständig ausgegeben werden konnten, dürfen noch während des folgende
 Umfang
 1
 Das Budget enthält:
-a. die Ergebnisübersicht,
-b. den Zusammenzug der Erfolgsrechnung nach Funktionen,
-c. den Zusammenzug der Erfolgsrechnung nach Arten,
-d. die funktional gegliederte Detailerfolgsrechnung,
-e. den Zusammenzug der Investitionsrechnung nach Funktionen,
-f. den Zusammenzug der Investitionsrechnung nach Arten,
-g. die funktional gegliederte Detailinvestitionsrechnung.
+a.
+die Ergebnisübersicht,
+b.
+den Zusammenzug der Erfolgsrechnung nach Funktionen,
+c.
+den Zusammenzug der Erfolgsrechnung nach Arten,
+d.
+die funktional gegliederte Detailerfolgsrechnung,
+e.
+den Zusammenzug der Investitionsrechnung nach Funktionen,
+f.
+den Zusammenzug der Investitionsrechnung nach Arten,
+g.
+die funktional gegliederte Detailinvestitionsrechnung.
 2
-
 Jeder Betrag gemäss Absatz 1 ist mit den entsprechenden Beträgen des
 Budgets des Vorjahres und der letzten Jahresrechnung zu ergänzen.
 3
 Dem Budget sind beizulegen:
-a. die Auflistung der Investitionen,
-b. die Auflistung der Finanzkennzahlen.
-§ 27
-Ergebnisübersicht
-Die Ergebnisübersicht weist für die Erfolgsrechnung
-a. auf der ersten Stufe das operative Ergebnis aus; dieses umfasst das Ergebnis aus der betrieblichen Tätigkeit sowie dasjenige aus der Finanzierung;
-b. auf der zweiten Stufe das ausserordentliche Ergebnis aus;
-c. auf der dritten Stufe das Gesamtergebnis aus.
+a.
+die Auflistung der Investitionen,
+b.
+die Auflistung der Finanzkennzahlen.
 
-1
+* Änderungstabellen am Schluss des Erlasses
 
-2
-Sie weist für die Investionsrechnung die Investitionsausgaben und die Investionseinnahmen des Verwaltungsvermögens sowie die daraus resultierenden
-Nettoinvestitionen aus.
-
-§ 28
-Detailrechnungen
-1
-Die funktional gegliederte Detailerfolgsrechnung ist hinsichtlich wesentlicher
-Veränderungen gegenüber dem Budget des Vorjahres sowie hinsichtlich wesentlicher, ungebunderer Ausgaben zu erläutern.
-93 - 1.9.2014
+GS 37.0836
 
 8
 
 180.10
 
+§ 27
+Ergebnisübersicht
+1
+Die Ergebnisübersicht weist für die Erfolgsrechnung
+a.
+auf der ersten Stufe das operative Ergebnis aus; dieses umfasst das Ergebnis aus der betrieblichen Tätigkeit sowie dasjenige aus der Finanzierung;
+b.
+auf der zweiten Stufe das ausserordentliche Ergebnis aus;
+c.
+auf der dritten Stufe das Gesamtergebnis aus.
 2
-
+Sie weist für die Investionsrechnung die Investitionsausgaben und die Investionseinnahmen des Verwaltungsvermögens sowie die daraus resultierenden
+Nettoinvestitionen aus.
+§ 28
+Detailrechnungen
+1
+Die funktional gegliederte Detailerfolgsrechnung ist hinsichtlich wesentlicher
+Veränderungen gegenüber dem Budget des Vorjahres sowie hinsichtlich wesentlicher, ungebunderer Ausgaben zu erläutern.
+2
 Die funktional gegliederte Detailinvestitionsrechnung ist hinsichtlich der wesentlichen Beträge zu erläutern.
 § 29
 Auflistung der Investitionen
@@ -400,499 +427,609 @@ Auflistung der Investitionen
 Die Auflistung der Investitionen umfasst die beschlossenen und die beabsichtigen Investitionen.
 2
 Sie enthält für jede beschlossene Investition folgende Angaben:
-a. das Konto, über welches die Ausgabe verbucht wird;
-b. die Bezeichnung der Ausgabe;
-c. das Datum des Ausgabenbeschlusses sowie das Datum eines allfälligen
+a.
+das Konto, über welches die Ausgabe verbucht wird;
+b.
+die Bezeichnung der Ausgabe;
+c.
+das Datum des Ausgabenbeschlusses sowie das Datum eines allfälligen
 Nachtragskreditbeschlusses;
-d. der beschlossene Ausgabenbetrag;
-e. der kumulierte, getätigte Ausgabenbetrag am Ende des letzten abgeschlossenen Rechnungsjahres;
-f. der verbleibende Ausgabenbetrag am Ende des letzten abgeschlossenen
+d.
+der beschlossene Ausgabenbetrag;
+e.
+der kumulierte, getätigte Ausgabenbetrag am Ende des letzten abgeschlossenen Rechnungsjahres;
+f.
+der verbleibende Ausgabenbetrag am Ende des letzten abgeschlossenen
 Rechnungsjahres;
-g. der getätigte und der beabsichtigte Ausgabenbetrag gemäss dem Budget
+g.
+der getätigte und der beabsichtigte Ausgabenbetrag gemäss dem Budget
 des Vorjahres bzw. gemäss dem aktuellen Budget;
-h. der verbleibende Ausgabenbetrag am Ende des Budgetjahres.
+h.
+der verbleibende Ausgabenbetrag am Ende des Budgetjahres.
 3
-
 Sie umfasst für jede beabsichtigte Investition folgende Angaben:
-a. das Konto, über welches die Ausgabe verbucht werden wird;
-b. die Bezeichnung der Ausgabe;
-c. der beabsichtigte Ausgabenbetrag;
-d. der beabsichtigte Ausgabenbetrag im Budgetjahr;
-e. der beabsichtigte, verbleibende Ausgabenbetrag am Ende des Budgetjahres.
-§ 30
-Auflistung der Finanzkennzahlen
-Die Auflistung der Finanzkennzahlen umfasst die vom Statistischen Amt (kurz:
-Amt) berechneten Finanzkennzahlen sowie die kantonalen Richtwerte.
-§ 31
-Erläuterungen des Gemeinderats (§ 158 Absatz 3 GemG)
-Die Erläuterungen des Gemeinderats zum Budget umfassen Erklärungen zum
-Rechnungsmodell sowie Aussagen zur finanzpolitischen Tragbarkeit.
-§ 32
-Passation des Budgets (§ 168a Absatz 1 GemG)
-1
-Das Budget ist spätestens zwei W ochen nach dem Beschluss der Gemeindeversammlung oder des Einwohnerrates in Papier- sowie in elektronischer Form
-dem Amt einzureichen.
-2
-Zusätzlich ist einzureichen:
+a.
+das Konto, über welches die Ausgabe verbucht werden wird;
+b.
+die Bezeichnung der Ausgabe;
+c.
+der beabsichtigte Ausgabenbetrag;
+d.
+der beabsichtigte Ausgabenbetrag im Budgetjahr;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0836
 
 9
 
 180.10
 
-a. der Gemeindeversammlungs- oder Einwohnerratsbeschluss,
-b. eine Aufstellung der im folgenden Jahr geltenden Steuerfüsse und Steuersätze sowie Gebührenhöhen der Spezialfinanzierungen,
-c. der Bericht der Rechnungsprüfungskommission.
-3
+e.
 
+der beabsichtigte, verbleibende Ausgabenbetrag am Ende des Budgetjahres.
+
+§ 30
+Auflistung der Finanzkennzahlen
+1
+Die Auflistung der Finanzkennzahlen umfasst die vom Statistischen Amt
+(kurz: Amt) berechneten Finanzkennzahlen sowie die kantonalen Richtwerte.
+§ 31
+Erläuterungen des Gemeinderats (§ 158 Absatz 3 GemG)
+1
+Die Erläuterungen des Gemeinderats zum Budget umfassen Erklärungen
+zum Rechnungsmodell sowie Aussagen zur finanzpolitischen Tragbarkeit.
+§ 32
+Passation des Budgets (§ 168a Absatz 1 GemG)
+1
+Das Budget ist spätestens zwei Wochen nach dem Beschluss der Gemeindeversammlung oder des Einwohnerrates in Papier- sowie in elektronischer Form
+dem Amt einzureichen.
+2
+Zusätzlich ist einzureichen:
+a.
+der Gemeindeversammlungs- oder Einwohnerratsbeschluss,
+b.
+eine Aufstellung der im folgenden Jahr geltenden Steuerfüsse und Steuersätze sowie Gebührenhöhen der Spezialfinanzierungen,
+c.
+der Bericht der Rechnungsprüfungskommission.
+3
 Fristgerecht eingereichte Budgets, zu denen die Direktion den Gemeinden bis
 zum 31. März keinen Bericht erstattet hat, haben passiert.
 § 33
 Verspäteter Beschluss des Budgets (§ 158 Absatz 1 GemG)
-Unterlässt es die Gemeindeversammlung oder der Einwohnerrat, das Budget bis
-zum 31. Dezember zu beschliessen, so sind die zuständigen Gemeindebehörden ermächtigt, die für ihre Verwaltungstätigkeit unerlässlichen Ausgaben vorzunehmen.
+1
+Unterlässt es die Gemeindeversammlung oder der Einwohnerrat, das Budget
+bis zum 31. Dezember zu beschliessen, so sind die zuständigen Gemeindebehörden ermächtigt, die für ihre Verwaltungstätigkeit unerlässlichen Ausgaben
+vorzunehmen.
 
-G.
-
-Jahresrechnung
-
+7 Jahresrechnung
 § 34
 Jahresrechnung (§ 164 GemG)
+1
 Die Jahresrechnung ist die Zusammenstellung der Beträge, die im vergangenen Jahr ausgegeben oder eingenommen worden sind, sowie die Aktiven und
 die Passiven zu Jahresbeginn und zu Jahresende.
 2
 Sie enthält:
-a. die Ergebnisübersicht,
-b. die Geldflussrechnung,
-c. den Zusammenzug der Erfolgsrechnung nach Funktionen,
-d. den Zusammenzug der Erfolgsrechnung nach Arten,
-e. die funktional gegliederte Detailerfolgsrechnung,
-f. den Zusammenzug der Investitionsrechnung nach Funktionen,
-g. den Zusammenzug der Investitionsrechnung nach Arten,
-h. die funktional gegliederte Detailinvestitionsrechnung,
-i. den Zusammenzug der Bilanz,
-k. die Detaildarstellung der Bilanz.
+a.
+die Ergebnisübersicht,
+b.
+die Geldflussrechnung,
+* Änderungstabellen am Schluss des Erlasses
 
-1
+GS 37.0836
 
+10
+
+180.10
+
+c.
+den Zusammenzug der Erfolgsrechnung nach Funktionen,
+d.
+den Zusammenzug der Erfolgsrechnung nach Arten,
+e.
+die funktional gegliederte Detailerfolgsrechnung,
+f.
+den Zusammenzug der Investitionsrechnung nach Funktionen,
+g.
+den Zusammenzug der Investitionsrechnung nach Arten,
+h.
+die funktional gegliederte Detailinvestitionsrechnung,
+i.
+den Zusammenzug der Bilanz,
+k.
+die Detaildarstellung der Bilanz.
 3
-
 Jeder Betrag gemäss Absatz 2 Buchstaben a und c - h ist mit den entsprechenden Beträgen des Budgets sowie der letzten Jahresrechnung zu ergänzen.
 4
 Der Jahresrechnung sind beizulegen:
-a. der Eigenkapitalnachweis,
-b. der Auszug aus der Anlagenbuchhaltung des Verwaltungsvermögens,
-c. die Auflistung der Anlagen des Finanzvermögens,
-d. die Auflistung der kurz- und langfristigen Finanzverbindlichkeiten,
-e. die Auflistung der Rückstellungen,
-
-93 - 1.9.2014
-
-10
+a.
+der Eigenkapitalnachweis,
+b.
+der Auszug aus der Anlagenbuchhaltung des Verwaltungsvermögens,
+c.
+die Auflistung der Anlagen des Finanzvermögens,
+d.
+die Auflistung der kurz- und langfristigen Finanzverbindlichkeiten,
+e.
+die Auflistung der Rückstellungen,
 f.
-g.
-h.
-i.
-k.
-l.
-
-180.10
 die Auflistung der Eventualverpflichtungen und -guthaben,
+g.
 die Auflistung der privatrechtlichen Zweckbindungen,
+h.
 die Auflistung der Investitionen,
+i.
 die Auflistung der Finanzkennzahlen,
+k.
 die Auflistung der Gemeindebeteiligungen,
+l.
 die Auflistung der interkommunalen Zusammenarbeit.
-
 § 35
 Ergebnisübersicht
-Die Ergebnisübersicht weist für die Erfolgsrechnung
-a. auf der ersten Stufe das operative Ergebnis aus; dieses umfasst das Ergebnis aus der betrieblichen Tätigkeit sowie dasjenige aus der Finanzierung;
-b. auf der zweiten Stufe das ausserordentliche Ergebnis aus;
-c. auf der dritten Stufe das Gesamtergebnis sowie die Veränderung des Bilanzüberschusses bzw. des Bilanzfehlbetrags aus.
-
 1
-
+Die Ergebnisübersicht weist für die Erfolgsrechnung
+a.
+auf der ersten Stufe das operative Ergebnis aus; dieses umfasst das Ergebnis aus der betrieblichen Tätigkeit sowie dasjenige aus der Finanzierung;
+b.
+auf der zweiten Stufe das ausserordentliche Ergebnis aus;
+c.
+auf der dritten Stufe das Gesamtergebnis sowie die Veränderung des Bilanzüberschusses bzw. des Bilanzfehlbetrags aus.
 2
-
 Sie weist für die Investionsrechnung die Investitionsausgaben und die Investionseinnahmen des Verwaltungsvermögens sowie die daraus resultierenden
 Nettoinvestitionen aus.
 § 36
 Geldflussrechnung
 1
 Die Geldflussrechnung weist die Herkunft und die Verwendung der Mittel aus.
-2
-Sie stellt die Geldflüsse aus betrieblicher Tätigkeit, aus Investitionstätigkeit
-sowie aus Finanzierungstätigkeit dar.
-§ 37
-Detailrechnungen
-Die funktional gegliederten Detailerfolgs- und Detailinvestitionsrechnungen sind
-hinsichtlich wesentlicher Veränderungen gegenüber dem Budget zu erläutern.
-§ 38
-Zusammenzug und Detaildarstellung der Bilanz
-Die Bilanz umfasst die Jahresanfangsbestände, die Zugänge, die Abgänge und
-die Jahresendbestände.
-§ 39
-Eigenkapitalnachweis
-Der Eigenkapitalnachweis zeigt die Veränderung des Eigenkapitals detailliert
-auf.
-§ 40
+* Änderungstabellen am Schluss des Erlasses
 
-Auszug aus der Anlagenbuchhaltung des
-Verwaltungsvermögens
-Der Auszug aus der Anlagenbuchhaltung des Verwaltungsvermögens enthält für
-jede Investitionsausgabe, die über die Investitionsrechnung verbucht wird,
-folgende Angaben:
+GS 37.0836
 
 11
 
 180.10
 
-a. das Konto und die Laufnummer,
-b. die Bezeichnung des Objekts sowie bei Grundstücken die Parzellennummer
-und die Fläche,
-c. das Jahr der erstmaligen Abschreibung,
-d. die kategorisierte Nutzungsdauer,
-e. gegebenenfalls den Zeitpunkt des Endes der verkürzten Nutzungsdauer
+2
+
+Sie stellt die Geldflüsse aus betrieblicher Tätigkeit, aus Investitionstätigkeit
+sowie aus Finanzierungstätigkeit dar.
+§ 37
+Detailrechnungen
+1
+Die funktional gegliederten Detailerfolgs- und Detailinvestitionsrechnungen
+sind hinsichtlich wesentlicher Veränderungen gegenüber dem Budget zu erläutern.
+§ 38
+Zusammenzug und Detaildarstellung der Bilanz
+1
+Die Bilanz umfasst die Jahresanfangsbestände, die Zugänge, die Abgänge
+und die Jahresendbestände.
+§ 39
+Eigenkapitalnachweis
+1
+Der Eigenkapitalnachweis zeigt die Veränderung des Eigenkapitals detailliert
+auf.
+§ 40
+
+Auszug aus der Anlagenbuchhaltung des Verwaltungsvermögens
+1
+Der Auszug aus der Anlagenbuchhaltung des Verwaltungsvermögens enthält
+für jede Investitionsausgabe, die über die Investitionsrechnung verbucht wird,
+folgende Angaben:
+a.
+das Konto und die Laufnummer,
+b.
+die Bezeichnung des Objekts sowie bei Grundstücken die Parzellennummer und die Fläche,
+c.
+das Jahr der erstmaligen Abschreibung,
+d.
+die kategorisierte Nutzungsdauer,
+e.
+gegebenenfalls den Zeitpunkt des Endes der verkürzten Nutzungsdauer
 sowie den Grund derselben,
-f. die Höhe der getätigten Investitionsausgabe,
-g. die nach Abzug der Investitionseinnahmen verbleibende Höhe der Investitionsausgabe,
-h. den W ert zu Beginn des laufenden Jahres,
-i. die Höhe der Investionsausgaben im laufenden Jahr,
-k. die Höhe der Investitionseinnahmen im laufenden Jahr,
-l. die planmässigen Abschreibungen im laufenden Jahr,
-m. gegebenenfalls die ausserplanmässigen Abschreibungen im laufenden Jahr,
-n. den W ert am Ende des laufenden Jahres.
+f.
+die Höhe der getätigten Investitionsausgabe,
+g.
+die nach Abzug der Investitionseinnahmen verbleibende Höhe der Investitionsausgabe,
+h.
+den Wert zu Beginn des laufenden Jahres,
+i.
+die Höhe der Investionsausgaben im laufenden Jahr,
+k.
+die Höhe der Investitionseinnahmen im laufenden Jahr,
+l.
+die planmässigen Abschreibungen im laufenden Jahr,
+m. gegebenenfalls die ausserplanmässigen Abschreibungen im laufenden
+Jahr,
+n.
+den Wert am Ende des laufenden Jahres.
 
-§ 41
-Auflistung der Anlagen des Finanzvermögens
-Die Auflistung der Anlagen des Finanzvermögens enthält für jede Anlage folgende Angaben:
-a. das Bilanzkonto;
-b. bei Fahrnis die Bezeichnung des Objekts;
-c. bei Grundstücken die Bezeichnung des Objekts, die Parzellennummer, die
-Fläche und die Zonenzugehörigkeit;
-d. den Anschaffungswert;
-e. den Buchwert zu Jahresbeginn und zu Jahresende sowie dessen Veränderung.
+* Änderungstabellen am Schluss des Erlasses
 
-§ 42
-Auflistung der kurz- und langfristigen Finanzverbindlichkeiten
-Die Auflistung der kurz- und langfristigen Finanzverbindlichkeiten enthält für jede
-Verbindlichkeit folgende Angaben:
-a. das Bilanzkonto;
-b. die Gläubigerschaft;
-c. der Beginn und die Fälligkeit;
-d. den Zinssatz und den Zinsaufwand im Rechnungsjahr;
-e. den Buchwert zu Jahresbeginn und zu Jahresende sowie dessen Veränderung.
-
-93 - 1.9.2014
+GS 37.0836
 
 12
 
 180.10
 
+§ 41
+Auflistung der Anlagen des Finanzvermögens
+1
+Die Auflistung der Anlagen des Finanzvermögens enthält für jede Anlage folgende Angaben:
+a.
+das Bilanzkonto;
+b.
+bei Fahrnis die Bezeichnung des Objekts;
+c.
+bei Grundstücken die Bezeichnung des Objekts, die Parzellennummer,
+die Fläche und die Zonenzugehörigkeit;
+d.
+den Anschaffungswert;
+e.
+den Buchwert zu Jahresbeginn und zu Jahresende sowie dessen Veränderung.
+§ 42
+Auflistung der kurz- und langfristigen Finanzverbindlichkeiten
+1
+Die Auflistung der kurz- und langfristigen Finanzverbindlichkeiten enthält für
+jede Verbindlichkeit folgende Angaben:
+a.
+das Bilanzkonto;
+b.
+die Gläubigerschaft;
+c.
+der Beginn und die Fälligkeit;
+d.
+den Zinssatz und den Zinsaufwand im Rechnungsjahr;
+e.
+den Buchwert zu Jahresbeginn und zu Jahresende sowie dessen Veränderung.
 § 43
 Auflistung der Rückstellungen
-Die Auflistung der Rückstellungen ist nach Konten gegliedert und enthält für jede
-Rückstellung:
-a. den Zweck der Rückstellung,
-b. die Begründung zur Rückstellung sowie zu deren allfälligen Veränderung,
-c. den Buchwert zu Jahresbeginn und zu Jahresende sowie dessen Veränderung.
+1
+Die Auflistung der Rückstellungen ist nach Konten gegliedert und enthält für
+jede Rückstellung:
+a.
+den Zweck der Rückstellung,
+b.
+die Begründung zur Rückstellung sowie zu deren allfälligen Veränderung,
+c.
+den Buchwert zu Jahresbeginn und zu Jahresende sowie dessen Veränderung.
 § 44
 Auflistung der Eventualverpflichtungen und -guthaben
 1
 Die Auflistung der Eventualverpflichtungen enthält die Verpflichtungen, deren
 Bestand nicht gegeben ist, jedoch möglich sein könnte.
 2
-Die Auflistung der Eventualguthaben enthält die Guthaben, deren Bestand nicht
-gegeben ist, jedoch möglich sein könnte.
+Die Auflistung der Eventualguthaben enthält die Guthaben, deren Bestand
+nicht gegeben ist, jedoch möglich sein könnte.
 § 45
 Auflistung der privatrechtlichen Zweckbindungen
-Die Auflistung der privatrechtlichen Zweckbindungen enthält für jeden Betrag die
-Beschreibung des Verwendungszweckes.
-§ 46
-Auflistung der Investitionen
 1
-Die Auflistung der Investitionen umfasst die beschlossenen sowie die im Rechnungsjahr abgeschlossenen Investitionen.
-2
-Sie enthält für jede Investition folgende Angaben:
-a. das Konto, über welches die Ausgabe verbucht wird;
-b. die Bezeichnung der Ausgabe;
-c. das Datum des Ausgabenbeschlusses sowie das Datum eines allfälligen
-Nachtragskreditbeschlusses;
-d. der beschlossene Ausgabenbetrag;
-e. der kumulierte, getätigte Ausgabenbetrag am Ende des letzten abgeschlossenen Rechnungsjahres;
-f. der verbleibende Ausgabenbetrag am Ende des letzten abgeschlossenen
-Rechnungsjahres;
-g. der getätigte Ausgabenbetrag im Rechnungsjahr;
-h. der verbleibende Ausgabenbetrag am Ende des Rechnungsjahres;
-i. bei Investitionen, die im Rechnungsjahr abgeschlossenen worden sind, das
-Datum der Genehmigung der Schlussabrechnung durch den Gemeinderat.
-§ 47
-Auflistung der Finanzkennzahlen
-Die Auflistung der Finanzkennzahlen umfasst die vom Statistischen Amt (kurz:
-Amt) berechneten Finanzkennzahlen sowie die kantonalen Richtwerte.
+Die Auflistung der privatrechtlichen Zweckbindungen enthält für jeden Betrag
+die Beschreibung des Verwendungszweckes.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0836
 
 13
 
 180.10
 
+§ 46
+Auflistung der Investitionen
+1
+Die Auflistung der Investitionen umfasst die beschlossenen sowie die im
+Rechnungsjahr abgeschlossenen Investitionen.
+2
+Sie enthält für jede Investition folgende Angaben:
+a.
+das Konto, über welches die Ausgabe verbucht wird;
+b.
+die Bezeichnung der Ausgabe;
+c.
+das Datum des Ausgabenbeschlusses sowie das Datum eines allfälligen
+Nachtragskreditbeschlusses;
+d.
+der beschlossene Ausgabenbetrag;
+e.
+der kumulierte, getätigte Ausgabenbetrag am Ende des letzten abgeschlossenen Rechnungsjahres;
+f.
+der verbleibende Ausgabenbetrag am Ende des letzten abgeschlossenen
+Rechnungsjahres;
+g.
+der getätigte Ausgabenbetrag im Rechnungsjahr;
+h.
+der verbleibende Ausgabenbetrag am Ende des Rechnungsjahres;
+i.
+bei Investitionen, die im Rechnungsjahr abgeschlossenen worden sind,
+das Datum der Genehmigung der Schlussabrechnung durch den Gemeinderat.
+§ 47
+Auflistung der Finanzkennzahlen
+1
+Die Auflistung der Finanzkennzahlen umfasst die vom Statistischen Amt
+(kurz: Amt) berechneten Finanzkennzahlen sowie die kantonalen Richtwerte.
 § 48
 Auflistung der Gemeindebeteiligungen
 1
 Die Auflistung der Gemeindebeteiligungen umfasst die dem Verwaltungsvermögen zugeordneten Beteiligungen der Gemeinde an:
-a. Aktiengesellschaften,
-b. Kommanditaktiengesellschaften,
-c. Gesellschaften mit beschränkter Haftung,
-d. privatrechtliche und öffentlich-rechtliche Genossenschaften.
+a.
+Aktiengesellschaften,
+b.
+Kommanditaktiengesellschaften,
+c.
+Gesellschaften mit beschränkter Haftung,
+d.
+privatrechtliche und öffentlich-rechtliche Genossenschaften.
 2
-
-Sie umfasst zudem die Mitgliedschaften der Gemeinde in Vereinsvorständen
-und Stiftungsräten sowie ihre Aufsicht über Stiftungen.
+Sie führt zudem die Vertretungen der Gemeinde in Entscheidgremien juristischer Personen auf, bei denen die Gemeinde zur Wahrnehmung öffentlicher
+Aufgaben und Kompetenzen Mitglied ist, sowie ihre Aufsichtsmandate über
+Stiftungen. *
 3
 Sie enthält für jede Position gemäss den Absätzen 1 und 2 folgende Angaben:
-a. Name, Rechtsform, Zweck, Tätigkeit und Kapital der juristischen Person;
-b. Anteil der Gemeinde an der juristischen Person sowie Anschaffungs- und
+a.
+Name, Rechtsform, Zweck, Tätigkeit und Kapital der juristischen Person;
+b.
+Anteil der Gemeinde an der juristischen Person sowie Anschaffungs- und
 Buchwert des Anteils;
-c. Haftungsumfang der Gemeinde;
-d. Namen der Vertreterinnen und Vertreter der Gemeinde in der juristischen
-Person.
-§ 49
-Auflistung der interkommunalen Zusammenarbeit
-Die Auflistung der interkommunalen Zusammenarbeit umfasst die Zusammenarbeit der Gemeinde durch:
-a. interkommunale Verträge,
-b. gemeinsame Amtsstellen,
-c. gemeinsame Kommissionen,
-d. gemeinsame Behörden,
-e. Zweckverbände,
-f. Anstalten,
-g. Stiftungen.
+c.
+Haftungsumfang der Gemeinde;
+* Änderungstabellen am Schluss des Erlasses
 
-1
-
-2
-
-Sie enthält für jede Zusammenarbeit folgende Angaben:
-a. Name, Rechtsform, Zweck, Tätigkeit und Kapital der Institution;
-b. mitwirkende Gemeinden;
-c. Anteil der Gemeinde an der Institution;
-d. Zahlungen des letzten abgeschlossenen Rechnungsjahres zwischen der
-Gemeinde und der Institution;
-e. Haftungsumfang der Gemeinde;
-f. Namen der Vertreterinnen und Vertreter der Gemeinde in der Institution.
-§ 50
-Bemerkungen des Gemeinderats (§ 164 Absatz 2 GemG)
-Die Bemerkungen des Gemeinderats zur Jahresrechnung umfassen Erklärungen
-zum Rechnungsmodell sowie Erläuterungen zum Rechnungsergebnis.
-
-93 - 1.9.2014
+GS 37.0836
 
 14
 
 180.10
 
+d.
+
+Namen der Vertreterinnen und Vertreter der Gemeinde in der juristischen
+Person.
+
+§ 49
+Auflistung der interkommunalen Zusammenarbeit
+1
+Die Auflistung der interkommunalen Zusammenarbeit umfasst die Zusammenarbeit der Gemeinde durch:
+a.
+interkommunale Verträge,
+b.
+gemeinsame Amtsstellen,
+c.
+gemeinsame Kommissionen,
+d.
+gemeinsame Behörden,
+e.
+Zweckverbände,
+f.
+Anstalten,
+g.
+Stiftungen.
+2
+Sie enthält für jede Zusammenarbeit folgende Angaben:
+a.
+Name, Rechtsform, Zweck, Tätigkeit und Kapital der Institution;
+b.
+mitwirkende Gemeinden;
+c.
+Anteil der Gemeinde an der Institution;
+d.
+Zahlungen des letzten abgeschlossenen Rechnungsjahres zwischen der
+Gemeinde und der Institution;
+e.
+Haftungsumfang der Gemeinde;
+f.
+Namen der Vertreterinnen und Vertreter der Gemeinde in der Institution.
+§ 50
+Bemerkungen des Gemeinderats (§ 164 Absatz 2 GemG)
+1
+Die Bemerkungen des Gemeinderats zur Jahresrechnung umfassen Erklärungen zum Rechnungsmodell sowie Erläuterungen zum Rechnungsergebnis.
 § 51
 Passation der Jahresrechnung (§ 168a Absatz 1 GemG)
 1
-Die Jahresrechnung ist mit sämtlichen Beilagen spätestens zwei W ochen nach
-dem Beschluss der Gemeindeversammlung oder des Einwohnerrats dem Amt
-einzureichen. Sie ist zusätzlich in elektronischer Form einzureichen, wenn
+Die Jahresrechnung ist mit sämtlichen Beilagen spätestens zwei Wochen
+nach dem Beschluss der Gemeindeversammlung oder des Einwohnerrats dem
+Amt einzureichen. Sie ist zusätzlich in elektronischer Form einzureichen, wenn
 Änderungen gegenüber dem gemeinderätlichen Entwurf beschlossen worden
 sind.
 2
 Zusätzlich sind einzureichen:
-a. der Gemeindeversammlungs- oder Einwohnerratsbeschluss,
-b. der Bericht der Rechnungsprüfungskommission.
+a.
+der Gemeindeversammlungs- oder Einwohnerratsbeschluss,
+b.
+der Bericht der Rechnungsprüfungskommission.
 3
+Fristgerecht eingereichte Jahresrechnungen, zu denen die Direktion den
+Gemeinden bis zum 30. September keinen Bericht erstattet hat, haben passiert.
 
-Fristgerecht eingereichte Jahresrechnungen, zu denen die Direktion den Gemeinden bis zum 30. September keinen Bericht erstattet hat, haben passiert.
+* Änderungstabellen am Schluss des Erlasses
 
-H.
+GS 37.0836
 
-Globalbudgetierung
+15
 
+180.10
+
+8 Globalbudgetierung
 § 52
 Globalbudgetierung
 1
 Die Gemeinden können durch Reglement die Globalbudgetierung einführen.
 2
 Die Globalbudgetierung beinhaltet:
-a. die Beschreibung aller oder einiger kommunaler Aufgaben als Produkte;
-b. die Zusammenfassung verwandter Produkte zu Produktegruppen, welche
+a.
+die Beschreibung aller oder einiger kommunaler Aufgaben als Produkte;
+b.
+die Zusammenfassung verwandter Produkte zu Produktegruppen, welche
 einem oder mehreren Konten der funktionalen Gliederung der Erfolgsrechnung entsprechen müssen;
-c. die Verbindung der Produktegruppen mit einem Leistungsauftrag sowie mit
-einem Globalbudget;
-d. die Befugnis des Gemeinderates, die Beträge der einzelnen Konten innerhalb
-des Globalbudgets zu verschieben oder auf das neue Rechnungsjahr zu
-übertragen;
-e. die Vornahme von Wirksamkeitsprüfungen.
+c.
+die Verbindung der Produktegruppen mit einem Leistungsauftrag sowie
+mit einem Globalbudget;
+d.
+die Befugnis des Gemeinderates, die Beträge der einzelnen Konten innerhalb des Globalbudgets zu verschieben oder auf das neue Rechnungsjahr zu übertragen;
+e.
+die Vornahme von Wirksamkeitsprüfungen.
 § 53
 Zuständigkeiten
 1
 Der Gemeinderat ist zuständig für:
-a. die Beschreibung der Produkte und deren Zusammenfassung zu Produktegruppen,
-b. den Entwurf der zugehörigen Leistungsaufträge und Globalbudgets,
-c. die Vornahme der W irksamkeitsprüfungen.
+a.
+die Beschreibung der Produkte und deren Zusammenfassung zu Produktegruppen,
+b.
+den Entwurf der zugehörigen Leistungsaufträge und Globalbudgets,
+c.
+die Vornahme der Wirksamkeitsprüfungen.
 2
-
 Die Gemeindeversammlung oder der Einwohnerrat ist zuständig für:
-a. die Genehmigung der Produkte, der Produktegruppen und der Leistungsaufträge;
-b. die Beschlussfassung über die Globalbudgets.
+a.
+die Genehmigung der Produkte, der Produktegruppen und der Leistungsaufträge;
+b.
+die Beschlussfassung über die Globalbudgets.
 3
-
-Durch Reglement können alle oder einzelne gemeinderätlichen Aufgaben
-gemäss Absatz 1 auf die Gemeindeversammlung oder den Einwohnerrat übertragen werden.
-
-15
-
-180.10
-
+Durch Reglement können alle oder einzelne gemeinderätlichen Aufgaben gemäss Absatz 1 auf die Gemeindeversammlung oder den Einwohnerrat übertragen werden.
 § 54
 Budget und Jahresrechnung
 1
-Die Gemeindeversammlung oder der Einwohnerrat beschliesst das Budget und
-die Jahresrechnung in der Form der Globalbudgets. Umfassen diese nicht die
-ganze Erfolgsrechnung, ist der restliche Teil in der konventionellen Form zu
+Die Gemeindeversammlung oder der Einwohnerrat beschliesst das Budget
+und die Jahresrechnung in der Form der Globalbudgets. Umfassen diese nicht
+die ganze Erfolgsrechnung, ist der restliche Teil in der konventionellen Form zu
 beschliessen.
 2
 Die Gemeinde reicht dem Kanton das Budget und die Jahresrechnung in der
 Form gemäss Absatz 1 ein. Zudem reicht sie sie vollständig in der konventionellen Form ein.
 
-I.
+* Änderungstabellen am Schluss des Erlasses
 
-Rechnungsprüfungskommission
+GS 37.0836
 
+16
+
+180.10
+
+9 Rechnungsprüfungskommission
 § 55
 Aufgaben (§ 99, § 158 Absatz 1 und § 164 Absatz 2 GemG)
-Die Rechnungsprüfungskommission prüft die Rechnungslegung, berät gegebenenfalls finanzielle Einzelgeschäfte vor, begutachtet das Budget und prüft die
-Jahresrechnung.
+1
+Die Rechnungsprüfungskommission prüft die Rechnungslegung, berät gegebenenfalls finanzielle Einzelgeschäfte vor, begutachtet das Budget und prüft
+die Jahresrechnung.
 2
 Sie prüft insbesondere die Buchführung, den Rechnungsabschluss sowie die
 Einhaltung der Gesetzes- und Verordnungsvorschriften.
 3
 Die Budgetbegutachtung umfasst namentlich folgende Aufgaben:
-a. Überprüfung des Budgets und seiner Beilagen hinsichtlich Richtigkeit und
+a.
+Überprüfung des Budgets und seiner Beilagen hinsichtlich Richtigkeit und
 Rechtmässigkeit;
-b. finanzpolitische W ürdigung des Budgets sowie des Aufgaben- und Finanzplanes hinsichtlich der Tragbarkeit und der Erreichung eines auf die Dauer
-ausgeglichenen Finanzhaushalts.
-
-1
-
+b.
+finanzpolitische Würdigung des Budgets sowie des Aufgaben- und Finanzplanes hinsichtlich der Tragbarkeit und der Erreichung eines auf die
+Dauer ausgeglichenen Finanzhaushalts.
 4
-
 Die Prüfung der Jahresrechnung umfasst namentlich folgende Aufgaben:
-a. Kontrolle der Jahresrechnung und seiner Beilagen hinsichtlich der Einhaltung
-der Rechnungslegungsgrundsätze sowie der Rechtmässigkeit;
-b. Prüfung der Dokumente, die mit der Rechnungsführung zusammenhängen.
+a.
+Kontrolle der Jahresrechnung und seiner Beilagen hinsichtlich der Einhaltung der Rechnungslegungsgrundsätze sowie der Rechtmässigkeit;
+b.
+Prüfung der Dokumente, die mit der Rechnungsführung zusammenhängen.
 5
-
 Die Direktion erstellt eine Wegleitung für die Rechnungsprüfungskommissionen.
-
 § 56
 Berichterstattung, Anzeige (§ 99 Absatz 2 GemG)
+1
 Vor dem Versand an die Gemeindeversammlung oder an den Einwohnerrat
-unterbreitet die Rechnungsprüfungskommission ihren Bericht dem Gemeinderat
-zur Kenntnis und räumt ihm die Möglichkeit ein, ihr gegenüber dazu Stellung zu
-nehmen.
+unterbreitet die Rechnungsprüfungskommission ihren Bericht dem Gemeinderat zur Kenntnis und räumt ihm die Möglichkeit ein, ihr gegenüber dazu Stellung zu nehmen.
 2
 Stellt die Rechnungsprüfungskommission bei ihrer Tätigkeit eine möglicherweise strafbare Handlung fest, reicht sie Strafanzeige ein.
 
-1
-
-93 - 1.9.2014
-
-16
-K.
-
-180.10
-Schlussbestimmungen
-
+10 Schlussbestimmungen
 § 57
 Umsetzung des neuen Rechts
 1
 Auf den 1. Januar 2014 hin
-a. sind die bisherigen, freiwilligen Spezialfinanzierungen und Fonds, für die
-keine Reglementsgrundlage besteht, aufzulösen und in der Eröffnungsbilanz
-2014 mit dem Bilanzüberschuss resp. dem Bilanzfehlbetrag zu verrechnen;
-b.1 sind die Sach- und Finanzanlagen des Finanzvermögens sowie die Rückstellungen nach den neuen Bewertungsgrundsätzen neu zu bewerten.
-2
+a.
+sind die bisherigen, freiwilligen Spezialfinanzierungen und Fonds, für die
+keine Reglementsgrundlage besteht, aufzulösen und in der Eröffnungsbilanz 2014 mit dem Bilanzüberschuss resp. dem Bilanzfehlbetrag zu verrechnen;
 
-Das bisherige Verwaltungsvermögen ohne der Darlehen und Beteiligungen
-sowie ohne der unbebauten Grundstücke ist pauschal zum Buchwert vom 31.
-Dezember 2013 gemäss den Abschreibungssätzen von Anhang II abzuschreiben.
-3
-Der Regierungsrat kann im Einzelfall und auf Gesuch hin Abschreibungssätze
-auf dem bestehenden Verwaltungsvermögen bewilligen, die von dieser Verordnung abweichen. Das Ge-such ist spätestens bis 30. Juni 2014 dem Amt
-einzureichen.
-4
-In der Jahresrechnung 2014 sind die Bilanzbereinigungen aufgrund der Neubewertung der Sach- und Finanzanlagen des Finanzvermögens sowie der Rückstellungen mittels der Schlussbilanz 2013 nach den alten Bewertungsgrundsätzen und die Eröffnungsbilanz 2014 nach den neuen Bewertungsgrundsätzen im
-Anhang im Detail aufzuführen. Die Eröffnungsbilanz 2014 und die provisorischen
-Auflistungen gemäss den §§ 40, 41 und 43 pro 2014 sind dem Amt bis am 31.
-Oktober 2014 einzureichen.2
-5
-Die Nachführung der Jahresrechnungen 2012 und 2013 für die §§ 26 Absatz 2
-und § 34 Absatz 3 ist fakultativ.
-§ 57a 3
-Ausfinanzierung der BLPK
-Für die Ausfinanzierung der Basellandschaftlichen Pensionskasse sind per 1.
-Januar 2014 Rückstellungen gemäss § 57 Absatz 1 Buchstabe b zu bilden.
-2
-Resultiert dabei ein negativer Neubewertungssaldo, so ist dieser einem separaten Bilanzfehlbetragskonto zuzuweisen.
-3
-Die Gemeindeversammlung oder der Einwohnerrat kann bei der Genehmigung
-der Jahresrechnung 2014 beschliessen, den separaten Bilanzfehlbetrag ganz
-oder teilweise mit dem ordentlichen Bilanzüberschuss zu verrechnen.
-4
-Ab dem 1. Januar 2015 ist der separate Bilanzfehlbetrag gemäss Absatz 2 oder
-3 längstens innert 20 Jahren zu jährlich mindestens 5% erfolgswirksam abzuschreiben. Die Gemeindeversammlung oder der Einwohnerrat kann bei den
-Genehmigungen der Jahresrechnungen einen höheren Abschreibungssatz
-beschliessen.
+* Änderungstabellen am Schluss des Erlasses
 
-1
-
-1
-2
-3
-
-Fassung vom 20. Mai 2014 (GS 2014.046), rückwirkend in Kraft seit 1. Januar 2014.
-Fassung vom 20. Mai 2014 (GS 2014.046), rückwirkend in Kraft seit 1. Januar 2014.
-Ergänzung vom 20. Mai 2014 (GS 2014.046), rückwirkend in Kraft seit 1. Januar 2014.
+GS 37.0836
 
 17
 
 180.10
 
-5
+b. *
 
-Aufwertungsgewinne gemäss § 8 Absatz 2, die nach dem 1. Januar 2014
-eintreten, sind mit dem separaten Bilanzfehlbetrag zu verrechnen.
+sind die Sach- und Finanzanlagen des Finanzvermögens sowie die Rückstellungen nach den neuen Bewertungsgrundsätzen neu zu bewerten.
+2
+Das bisherige Verwaltungsvermögen ohne der Darlehen und Beteiligungen
+sowie ohne der unbebauten Grundstücke ist pauschal zum Buchwert vom
+31. Dezember 2013 gemäss den Abschreibungssätzen von Anhang II
+abzuschreiben.
+3
+Der Regierungsrat kann im Einzelfall und auf Gesuch hin Abschreibungssätze
+auf dem bestehenden Verwaltungsvermögen bewilligen, die von dieser Verordnung abweichen. Das Gesuch ist spätestens bis 30. Juni 2014 dem Amt einzureichen.
+4
+In der Jahresrechnung 2014 sind die Bilanzbereinigungen aufgrund der Neubewertung der Sach- und Finanzanlagen des Finanzvermögens sowie der
+Rückstellungen mittels der Schlussbilanz 2013 nach den alten Bewertungsgrundsätzen und die Eröffnungsbilanz 2014 nach den neuen Bewertungsgrundsätzen im Anhang im Detail aufzuführen. Die Eröffnungsbilanz 2014 und
+die provisorischen Auflistungen gemäss den §§ 40, 41 und 43 pro 2014 sind
+dem Amt bis am 31. Oktober 2014 einzureichen. *
+5
+Die Nachführung der Jahresrechnungen 2012 und 2013 für die §§ 26 Absatz 2 und § 34 Absatz 3 ist fakultativ.
+§ 57a * Ausfinanzierung der BLPK
+1
+Für die Ausfinanzierung der Basellandschaftlichen Pensionskasse sind per
+1.Januar 2014 Rückstellungen gemäss § 57 Absatz 1 Buchstabe b zu bilden.
+2
+Resultiert dabei ein negativer Neubewertungssaldo, so ist dieser einem separaten Bilanzfehlbetragskonto zuzuweisen.
+3
+Die Gemeindeversammlung oder der Einwohnerrat kann bei der Genehmigung der Jahresrechnung 2014 beschliessen, den separaten Bilanzfehlbetrag
+ganz oder teilweise mit dem ordentlichen Bilanzüberschuss zu verrechnen.
+4
+Ab dem 1. Januar 2015 ist der separate Bilanzfehlbetrag gemäss Absatz 2
+oder 3 längstens innert 20 Jahren zu jährlich mindestens 5% erfolgswirksam
+abzuschreiben. Die Gemeindeversammlung oder der Einwohnerrat kann bei
+den Genehmigungen der Jahresrechnungen einen höheren Abschreibungssatz
+beschliessen.
+5
+Aufwertungsgewinne gemäss § 8 Absatz 2, die nach dem 1. Januar 2014 eintreten, sind mit dem separaten Bilanzfehlbetrag zu verrechnen.
 § 58
 Spätere Anwendung des neuen Rechts
 1
-Die Zweckverbände und Anstalten wenden das neue Recht spätestens ab 1.
-Januar 2017 an.
+Die Zweckverbände und Anstalten wenden das neue Recht spätestens ab
+1. Januar 2017 an.
 2
 Auf den Zeitpunkt der Anwendung hin gilt § 57 sinngemäss.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0836
+
+180.10
+
+18
+
 § 59
 Änderung der Finanzausgleichsverordnung
-Die Finanzausgleichsverordnung vom 15. Dezember 2009 1 wird wie folgt geändert: ...2
+1
+Die Finanzausgleichsverordnung vom 15. Dezember 2009 1) wird wie folgt geändert: ...2)
 § 60
 
-Änderung der Verordnung über Sprachentwicklung und
-Kommunikation
-Die Verordnung vom 9. November 2004 3 über den Förderunterricht in Sprachentwicklung und Kommunikation wird wie folgt geändert: ...4
+Änderung der Verordnung über Sprachentwicklung und Kommunikation
+1
+Die Verordnung vom 9. November 20043) über den Förderunterricht in
+Sprachentwicklung und Kommunikation wird wie folgt geändert: ... 4)
 § 61
 Aufhebung bisherigen Rechts
-Die Verordnung vom 24. November 1998 5 über den Finanzhaushalt und das
+1
+Die Verordnung vom 24. November 19985) über den Finanzhaushalt und das
 Rechnungswesen der Gemeinden (Gemeindefinanzverordnung) wird aufgehoben.
 § 62
 Inkrafttreten
-§ 4 Absatz 7 von § 59 sowie § 60 treten rückwirkend auf den 1. Januar 2012 in
-Kraft. Die übrigen Bestimmungen treten am 1. Januar 2014 in Kraft.
-
 1
-2
-3
-4
-5
+§ 4 Absatz 7 von § 59 sowie § 60 treten rückwirkend auf den 1. Januar 2012
+in Kraft. Die übrigen Bestimmungen treten am 1. Januar 2014 in Kraft.
+
+1)
+2)
+3)
+4)
+5)
 
 GS 36.1288, SGS 185.11
 Mit GS 37.836
@@ -900,13 +1037,202 @@ GS 35.267, SGS 640.81
 Mit GS 37.836
 GS 33.414, SGS 180.10
 
-93 - 1.9.2014
+* Änderungstabellen am Schluss des Erlasses
 
-18
+GS 37.0836
 
 180.10
 
+19
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+14.02.2012
+
+01.01.2014
+
+Erlass
+
+Erstfassung
+
+GS 37.0836
+
+20.05.2014
+
+01.01.2014
+
+§ 9 Abs. 1
+
+geändert
+
+GS 2014.046
+
+20.05.2014
+
+01.01.2014
+
+§ 9 Abs. 3
+
+eingefügt
+
+GS 2014.046
+
+20.05.2014
+
+01.01.2014
+
+§ 57 Abs. 1, lit. b.
+
+geändert
+
+GS 2014.046
+
+20.05.2014
+
+01.01.2014
+
+§ 57 Abs. 4
+
+geändert
+
+GS 2014.046
+
+20.05.2014
+
+01.01.2014
+
+§ 57a
+
+eingefügt
+
+GS 2014.046
+
+27.05.2014
+
+01.07.2014
+
+§ 48 Abs. 2
+
+geändert
+
+GS 2014.049
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0836
+
+180.10
+
+20
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+14.02.2012
+
+01.01.2014
+
+Erstfassung
+
+GS 37.0836
+
+§ 9 Abs. 1
+
+20.05.2014
+
+01.01.2014
+
+geändert
+
+GS 2014.046
+
+§ 9 Abs. 3
+
+20.05.2014
+
+01.01.2014
+
+eingefügt
+
+GS 2014.046
+
+§ 48 Abs. 2
+
+27.05.2014
+
+01.07.2014
+
+geändert
+
+GS 2014.049
+
+§ 57 Abs. 1, lit. b.
+
+20.05.2014
+
+01.01.2014
+
+geändert
+
+GS 2014.046
+
+§ 57 Abs. 4
+
+20.05.2014
+
+01.01.2014
+
+geändert
+
+GS 2014.046
+
+§ 57a
+
+20.05.2014
+
+01.01.2014
+
+eingefügt
+
+GS 2014.046
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0836
+
+1
+
+Anhang zu SGS 180.10, Stand 01.09.2014
+
+2
+
+Anhang zu SGS 180.10, Stand 01.09.2014
+
 Anhang I: Kategorisierte Nutzungsdauer
+
+Anhang II: Abschreibung des bisherigen Verwaltungsvermögens
+
+1.
+
 1.
 
 Tabelle
@@ -928,9 +1254,21 @@ Hard- und Software sowie allgemeine immateriel-le
 W erte
 Planwerke
 
+Verwaltungsvermögen vorbehältlich Ziffer 2
+
 Nutzungsdauer
 
 Abschreibungssatz
+
+Jahr
+
+Abschreibungssatz auf dem
+Buchwert 31. Dezember 2013
+
+Jahr
+
+Abschreibungssatz auf dem
+Buchwert 31. Dezember 2013
 
 unbegrenzt
 50 Jahre
@@ -955,38 +1293,6 @@ unbegrenzt
 2%
 6,67 %
 10 %
-
-5 Jahre
-
-20 %
-
-15 Jahre
-
-6,67 %
-
-2.
-Investitionsbeiträge
-Investitionsbeiträge sind nach demjenigen Satz abzuschreiben, der für die
-Anlage gilt, für die sie ausgerichtet werden.
-
-19
-
-180.10
-
-Anhang II: Abschreibung des bisherigen Verwaltungsvermögens
-1.
-
-Verwaltungsvermögen vorbehältlich Ziffer 2
-
-Jahr
-
-Abschreibungssatz auf dem
-Buchwert 31. Dezember 2013
-
-Jahr
-
-Abschreibungssatz auf dem
-Buchwert 31. Dezember 2013
 
 2014
 2015
@@ -1027,6 +1333,19 @@ Buchwert 31. Dezember 2013
 2,0 %
 1,5 %
 1,0 %
+
+5 Jahre
+
+20 %
+
+15 Jahre
+
+6,67 %
+
+2.
+Investitionsbeiträge
+Investitionsbeiträge sind nach demjenigen Satz abzuschreiben, der für die
+Anlage gilt, für die sie ausgerichtet werden.
 
 2.
 
@@ -1092,39 +1411,3 @@ Buchwert 31. Dezember 2013
 1,5%
 1,0%
 1,0%
-
-93 - 1.9.2014
-
-20
-
-180.10
-
-Vademekum
-Erlasstitel
-
-Verordnung
-über die Rechnungslegung der Einwohnergemeinden
-(Gemeinderechnungsverordnung)
-
-SGS-Nr.
-
-180.10
-
-GS-Nr.
-
-37.0836
-
-Erlass-Datum
-
-14. Februar 2012
-
-In Kraft seit
-
-1. Januar 2014
-
-Inkrafttreten der
-letzten Änderung
-
-1. Januar 2014 (rückwirkend)
-
-> Übersicht Systematische Gesetzessammlung BL: http://www.bl.ch/lex
