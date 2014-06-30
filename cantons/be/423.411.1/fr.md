@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.411.1"
 title: "Kantonale Kulturförderungsverordnung"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/117662/fr"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/117668/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21392"
 format: "pdf"
 ---
@@ -730,6 +730,64 @@ Berne, le 13 novembre 2013
 Au nom du Conseil-exécutif,
 le président: Neuhaus
 le chancelier: Auer
+Annexe [Introduite le 14. 5. 2014]
+à l'article 10
+Région Berne-Mittelland
+1. Relèvent de la région Berne-Mittelland les communes listées à l'annexe 1, chiffre 4 de
+l'ordonnance du 24 octobre 2007 sur les conférences régionales (OCR) [RSB 170.211].
+2. Les institutions culturelles suivantes sont soutenues par les communes de la région BerneMittelland:
+a
+
+BeJazz (commune-siège Köniz),
+
+b
+
+Berner Kammerorchester (commune-siège Berne),
+
+c
+
+Musée historique de Berne (commune-siège Berne),
+
+d
+
+Buskers Bern (commune-siège Berne),
+
+e
+
+CAMERATA BERN (commune-siège Berne),
+
+f
+
+DAS Theater an der Effingerstrasse (commune-siège Berne),
+
+g
+
+Konzert Theater Bern (commune-siège Berne),
+
+h
+
+Kornhausbibliothek (commune-siège Berne),
+
+i
+
+Kornhausforum (commune-siège Berne),
+
+k
+
+Kulturhof Schloss Köniz (commune-siège Köniz),
+
+l
+
+La Cappella (commune-siège Berne),
+
+m Mühle Hunziken (commune-siège Rubigen),
+n
+
+Reberhaus Bolligen (commune-siège Bolligen).
+
 Appendice
 13.11.2013 O
 ROB 13–103; en vigueur dès le 1. 1. 2014
+Modification
+14.5.2014 O
+ROB 14–50; en vigueur dès le 1. 7. 2014
