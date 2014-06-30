@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "651.212"
 title: "Ausführungsbestimmungen über die Fischerei im Eugenisee in Engelberg"
 lang: "de"
-version: "2010-04-15"
-source: "https://www.lexfind.ch/tolv/67930/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/67931/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13240"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 651.212
 Ausführungsbestimmungen
 über die Fischerei im Eugenisee in Engelberg
-vom 30. März 1999 (Stand 15. April 2010)
+vom 30. März 1999 (Stand 1. Juli 2014)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 12 der Fischereiverordnung vom 18. Dezember 1997 1)
 sowie in Ausführung der Vereinbarung mit der ewl Kraftwerke AG vom 5.
@@ -25,8 +25,7 @@ Geltungsbereich
 1
 
 Diese Vorschriften regeln das Fischen im Eugenisee in Engelberg. Das
-Fischen im Eugenisee ist patentpflichtig und darf nur mit besonderem
-Patent ausgeübt werden.
+Fischen im Eugenisee ist patentpflichtig und darf nur mit besonderem Pa tent ausgeübt werden.
 Art. 2 *
 
 Anzahl Patente
@@ -58,7 +57,7 @@ bereits am Freitag zuvor gelöst werden. *
 Berechtigt zum Bezug der Patente sind Erwachsene und Jugendliche ab
 dem Kalenderjahr, in welchem sie das 10. Altersjahr erreichen. *
 
-1
+1)
 
 GDB 651.21
 
@@ -67,22 +66,14 @@ OGS 1999, 71
 651.212
 5
 
-Jugendlichen wird ab dem Kalenderjahr, in welchem sie das 10.
-Altersjahr erreichen, bis zum Kalenderjahr, in welchem sie das 16.
-Altersjahr erreichen, ein Jugendpatent erteilt. *
+Jugendlichen wird ab dem Kalenderjahr, in welchem sie das 10. Alters jahr erreichen, bis zum Kalenderjahr, in welchem sie das 16. Altersjahr erreichen, ein Jugendpatent erteilt. *
 6
 
 Kinder unter 10 Jahren erhalten ein ordentliches Patent nach Art. 4,
-wenn sie von einer erwachsenen Person begleitet und beaufsichtigt
-werden. Wenn die erwachsene Begleitperson ein eigenes Patent besitzt,
-dürfen sie auch ohne Patent fischen. Die Fänge sind im Patent der
-erwachsenen Person einzutragen. *
+wenn sie von einer erwachsenen Person begleitet und beaufsichtigt werden. Wenn die erwachsene Begleitperson ein eigenes Patent besitzt, dürfen sie auch ohne Patent fischen. Die Fänge sind im Patent der erwachsenen Person einzutragen. *
 7
 
-Fischereiberechtigte haben das Patent und die persönliche
-Identitätskarte oder einen gleichwertigen amtlichen Ausweis bei der
-Ausübung der Fischerei auf sich zu tragen und den Kontrollorganen
-vorzuweisen. *
+Fischereiberechtigte haben das Patent und die persönliche Identitätskarte oder einen gleichwertigen amtlichen Ausweis bei der Ausübung der Fischerei auf sich zu tragen und den Kontrollorganen vorzuweisen. *
 Art. 3
 
 Fanggeräte
@@ -99,9 +90,7 @@ der Fliege mit einer künstlichen oder natürlichen Mücke, Nymphe
 oder eines Streamers.
 2
 
-Das Verwenden von Angeln mit Widerhaken ist für Anglerinnen und
-Angler, welche über einen Sachkunde-Nachweis nach Art. 2 der
-Ausführungsbestimmungen über die Fischerei2) verfügen, zugelassen. *
+Das Verwenden von Angeln mit Widerhaken ist für Anglerinnen und Angler, welche über einen Sachkunde-Nachweis nach Art. 2 der Ausführungsbestimmungen über die Fischerei2) verfügen, zugelassen. *
 3
 
 Gehakte Fische sind sicher und schonend zu landen und sofort zu töten.
@@ -112,8 +101,7 @@ Tagesfangbeschränkung
 
 1
 
-Mit dem ordentlichen Patent dürfen je Tag fünf Fische, mit einem
-Jugendpatent drei Fische gefangen werden.
+Mit dem ordentlichen Patent dürfen je Tag fünf Fische, mit einem Jugendpatent drei Fische gefangen werden.
 Art. 5 *
 
 Verbotene Zeit
@@ -125,27 +113,25 @@ a.
 ab 1. November bis und mit 14. April;
 b.
 zur Nachtzeit von 22.00 bis 05.00 Uhr.
-
 2
+
+Nach einem Fischbesatz ist das Fischen bis zum darauffolgenden Tag
+verboten.
+2)
 
 2
 
 GDB 651.211
 
 651.212
-2
-
-Nach einem Fischbesatz ist das Fischen bis zum darauffolgenden Tag
-verboten.
 Art. 6 *
 
 Verbotener Ort und Haftung
 
 1
 
-Entlang des Eisengeländers der Kantonsstrasse ist das Fischen
-verboten. Für Schäden, welche die Fischer durch die Werkanlagen
-erleiden, haften der Kanton und die ewl Kraftwerke AG nicht.
+Entlang des Eisengeländers der Kantonsstrasse ist das Fischen verboten. Für Schäden, welche die Fischer durch die Werkanlagen erleiden,
+haften der Kanton und die ewl Kraftwerke AG nicht.
 Art. 7
 1
 
@@ -159,17 +145,27 @@ Zufahrt
 
 1
 
-Die Zufahrt mit Fahrzeugen zum Eugenisee und das Abstellen der
-Fahrzeuge auf dem Grundstück der ewl Kraftwerke AG und am Seeweg
-sind verboten.
+Die Zufahrt mit Fahrzeugen zum Eugenisee und das Abstellen der Fahrzeuge auf dem Grundstück der ewl Kraftwerke AG und am Seeweg sind
+verboten.
 Art. 9 *
 
 Patentgebühren
 
 1
 
-Die Gebühr für ein ordentliches Patent beträgt Fr. 25.–, für ein
-Jugendpatent Fr. 15.–.
+Die Gebühr für ein ordentliches Patent beträgt Fr. 25.–, für ein Jugendpatent Fr. 15.–.
+Art. 9a *
+
+Patente für Gruppen
+
+1
+
+Für geführte Gruppen kann die Fischereiverwaltung ein besonderes Patent ausstellen. Die Patentgebühr beträgt Fr. 10.– und berechtigt zum
+Fang von zwei Fischen.
+2
+
+Die Fischereiverwaltung kann zeitliche Einschränkungen sowie die
+Fanggerätschaften und die maximale Gruppengrösse festlegen.
 Art. 10
 
 Statistik
@@ -179,12 +175,15 @@ Statistik
 Jede patentinhabende Person ist zur wahrheitsgetreuen Führung der
 Statistik verpflichtet. Keine, unwahre oder unvollständige Angaben haben
 den sofortigen Entzug oder die Verweigerung weiterer Patente zur Folge.
-Die behändigten Fische müssen sofort nach dem Fang mit
-Kugelschreiber oder Filzstift in die Statistik übertragen werden.
+Die behändigten Fische müssen sofort nach dem Fang mit Kugelschreiber oder Filzstift in die Statistik übertragen werden.
 2
 
 Die Fangstatistik ist nach dem Fischen bei den Ausgabestellen oder bei
 der örtlichen Rückgabestelle abzugeben (Briefkasten beim See).
+
+3
+
+651.212
 Art. 11
 
 Administrativmassnahmen
@@ -195,18 +194,13 @@ Wer die Vorschriften der Fischereigesetzgebung verletzt, dem kann die
 Fischereiverwaltung das Patent entziehen. In leichten Fällen kann sie
 eine Verwarnung aussprechen, welche auf dem Patent vermerkt wird. Für
 den Patententzug wird eine Entscheidgebühr von Fr. 50.– erhoben.
-
-3
-
-651.212
 Art. 12
 
 Aufhebung bisherigen Rechts
 
 1
 
-Mit dem Inkrafttreten dieser Ausführungsbestimmungen werden die
-Ausführungsbestimmungen über die Fischerei im Eugenisee in Engelberg
+Mit dem Inkrafttreten dieser Ausführungsbestimmungen werden die Ausführungsbestimmungen über die Fischerei im Eugenisee in Engelberg
 vom 10. Februar 19983) aufgehoben.
 Art. 13
 
@@ -214,9 +208,7 @@ Inkrafttreten
 
 1
 
-Diese Ausführungsbestimmungen treten, unter Vorbehalt der
-Genehmigung durch das Eidgenössische Departement für Umwelt,
-Verkehr, Energie und Kommunikation4), am 15. April 1999 in Kraft.
+Diese Ausführungsbestimmungen treten, unter Vorbehalt der Genehmigung durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation4), am 15. April 1999 in Kraft.
 
 Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 1999, 71
@@ -229,23 +221,18 @@ Mai 2009, in Kraft seit 15. April 2009 (OGS 2009, 17)
 - Nachtrag vom 2. März 2010, vom Eidgenössischen Departement für
 Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am 10.
 Juni 2010, in Kraft seit 15. April 2010 (OGS 2010, 12)
+- Nachtrag vom 20. Mai 2014, vom Eidgenössischen Departement für
+Umwelt, Verkehr, Energie und Kommunikation (UVEK) am 18. Juli 2014
+als nicht genehmigungsbedürftig erklärt, in Kraft seit 1. Juli 2014 (OGS
+2014, 22)
 
-3
-4
+3)
+4)
 
 4
 
 OGS 1999, 10
-Vom Eidgenössischen Departement für
-Kommunikation genehmigt am 31. Mai 1999
-
-Umwelt,
-
-Verkehr,
-
-Energie
-
-und
+Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation genehmigt am 31. Mai 1999
 
 651.212
 
@@ -284,6 +271,7 @@ Fundstelle
 02.03.2010
 02.03.2010
 02.03.2010
+20.05.2014
 
 15.04.1999
 01.04.2004
@@ -309,6 +297,7 @@ Fundstelle
 15.04.2010
 15.04.2010
 15.04.2010
+01.07.2014
 
 Erlass
 Ingress
@@ -334,6 +323,7 @@ Art. 2 Abs. 7
 Art. 3 Abs. 3
 Art. 4
 Art. 5
+Art. 9a
 
 Erstfassung
 geändert
@@ -359,6 +349,7 @@ geändert
 eingefügt
 totalrevidiert
 totalrevidiert
+eingefügt
 
 OGS 1999, 71
 OGS 2004, 27
@@ -384,6 +375,7 @@ OGS 2010, 12
 OGS 2010, 12
 OGS 2010, 12
 OGS 2010, 12
+OGS 2014, 22
 
 5
 
@@ -424,6 +416,7 @@ Art. 6
 Art. 8
 Art. 9
 Art. 9
+Art. 9a
 
 30.03.1999
 09.03.2004
@@ -449,6 +442,7 @@ Art. 9
 09.03.2004
 09.03.2004
 28.03.2006
+20.05.2014
 
 15.04.1999
 01.04.2004
@@ -474,6 +468,7 @@ Art. 9
 01.04.2004
 01.04.2004
 01.05.2006
+01.07.2014
 
 Erstfassung
 geändert
@@ -499,6 +494,7 @@ totalrevidiert
 totalrevidiert
 totalrevidiert
 totalrevidiert
+eingefügt
 
 OGS 1999, 71
 OGS 2004, 27
@@ -524,5 +520,6 @@ OGS 2004, 27
 OGS 2004, 27
 OGS 2004, 27
 OGS 2006, 26
+OGS 2014, 22
 
 6
