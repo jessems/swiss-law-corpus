@@ -4,8 +4,8 @@ sr: "784.101.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029"
 title: "Ordinanza della Commissione federale delle comunicazioni del 17 novembre 1997 concernente la legge sulle telecomunicazioni"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20100101-it-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20140701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,18 +15,18 @@ concernente la legge sulle telecomunicazioni
 
 784.101.112
 
-del 17 novembre 1997 (Stato 1° gennaio 2010)
+del 17 novembre 1997 (Stato 1° luglio 2014)
 
-La Commissione federale delle comunicazioni,
+La Commissione federale delle comunicazioni (ComCom),
 visti gli articoli 11a capoverso 4, 24a capoverso 2 e 28 capoverso 4 della legge
 del 30 aprile 19971 sulle telecomunicazioni (LTC),2
 ordina:
 
-Sezione 1: Compiti delegati all’Ufficio federale
+Sezione 1: Compiti delegati all’Ufficio federale delle comunicazioni
 Art. 13
-1 L’Ufficio federale delle comunicazioni (Ufficio federale) rilascia le concessioni di
-radiocomunicazione che:
+1 L’Ufficio federale delle comunicazioni (UFCOM) rilascia le concessioni di radio-
 
+comunicazione che:
 a.
 
 non sono oggetto di una pubblica gara;
@@ -37,10 +37,11 @@ hanno riservato almeno il 50 per cento della capacità trasmissiva disponibile
 alla diffusione di programmi radiotelevisivi con diritto d’accesso e almeno il
 75 per cento alla diffusione di programmi con e senza diritto d’accesso.
 
-2 Per quanto riguarda le altre concessioni di radiocomunicazione, l’Ufficio federale
-prepara le procedure di pubblica gara ed esamina le domande in base alle istruzioni
-della Commissione federale delle comunicazioni, sottoponendo a quest’ultima le
-proposte sul seguito da dare ad esse.
+2 Per quanto riguarda le altre concessioni di radiocomunicazione, l’UFCOM prepara
+
+le procedure di pubblica gara ed esamina le domande in base alle istruzioni della
+Commissione federale delle comunicazioni, sottoponendo a quest’ultima le proposte
+sul seguito da dare ad esse.
 
 Sezione 2: Portabilità dei numeri
 Art. 2
@@ -54,11 +55,11 @@ RU 1997 3029
 1
 RS 784.10
 2
-Nuovo testo giusta il n. I dell’O della Commissione federale delle comunicazioni del
-28 feb. 2007, in vigore dal 1° apr. 2007 (RU 2007 987).
+Nuovo testo giusta il n. I dell’O della ComCom del 28 feb. 2007, in vigore dal
+1° apr. 2007 (RU 2007 987).
 3
-Nuovo testo giusta il n. I dell’O della Commissione federale delle comunicazioni del
-28 feb. 2007, in vigore dal 1° apr. 2007 (RU 2007 987).
+Nuovo testo giusta il n. I dell’O della ComCom del 28 feb. 2007, in vigore dal
+1° apr. 2007 (RU 2007 987).
 4
 Raccomandazione dell’UIT-T. Può essere ottenuta presso l’Unione internazionale delle
 telecomunicazioni, Place des Nations, 1211 Ginevra.
@@ -99,9 +100,9 @@ Art. 4
 
 Indirizzo d’istradamento
 
-1 L’Ufficio federale rilascia ad ogni fornitore di servizi di telecomunicazione che ne
+1 L’UFCOM rilascia ad ogni fornitore di servizi di telecomunicazione che ne fa
 
-fa richiesta un indirizzo d’istradamento valido in tutto il Paese.
+richiesta un indirizzo d’istradamento valido in tutto il Paese.
 2 Esso pubblica la lista degli indirizzi d’istradamento attribuiti.
 
 Art. 5
@@ -132,14 +133,14 @@ del collegamento.7
 
 2
 
-Nuovo testo giusta il n. I dell’O della Commissione federale delle comunicazioni del
-28 feb. 2007, in vigore dal 1° apr. 2007 (RU 2007 987).
-Nuovo testo giusta il n. I dell’O della Commissione federale delle comunicazioni del
-13 dic. 1999 (RU 1999 3588).
-Nuovo testo giusta il n. I dell’O della Commissione federale delle comunicazioni del
-28 feb. 2007, in vigore dal 1° apr. 2007 (RU 2007 987).
+Nuovo testo giusta il n. I dell’O della ComCom del 28 feb. 2007, in vigore dal
+1° apr. 2007 (RU 2007 987).
+Nuovo testo giusta il n. I dell’O della ComCom del 13 dic. 1999, in vigore dal
+1° gen. 2000 (RU 1999 3588).
+Nuovo testo giusta il n. I dell’O della ComCom del 28 feb. 2007, in vigore dal
+1° apr. 2007 (RU 2007 987).
 
-O della Commissione concernente la LTC
+L sulle telecomunicazioni. O della ComCom
 
 784.101.112
 
@@ -185,31 +186,29 @@ chiamata, il loro fornitore di collegamenti nazionali e internazionali.
 
 dei fornitori conformemente ai capoversi 1–3, tenendo conto degli sviluppi del
 mercato, della tecnica e dell’armonizzazione internazionale.
+Art. 10
 
+Codici di selezione
+
+1 L’UFCOM rilascia a tutti i fornitori di collegamenti nazionali e internazionali che
+
+ne fanno richiesta fino a tre numeri brevi di cinque cifre per la loro identificazione
+(codice di selezione).
+2 Esso può attribuire i codici di selezione tramite sorteggio.
 8
-
 9
 
-Abrogato dal n. I dell’O della Commissione federale delle comunicazioni del
-13 dic. 1999 (RU 1999 3588). Nuovo testo giusta il n. I dell’O della Commissione
-federale delle comunicazioni del 26 set. 2000, in vigore dal 1° nov. 2000
-(RU 2000 2489).
-Nuovo testo giusta il n. I dell’O della Commissione federale delle comunicazioni
-dell’11 nov. 2005 (RU 2005 5029).
+Nuovo testo giusta il n. I dell’O della ComCom del 26 set. 2000, in vigore dal
+1° nov. 2000 (RU 2000 2489).
+Nuovo testo giusta il n. I dell’O della ComCom dell’11 nov. 2005, in vigore dal
+1° dic. 2005 (RU 2005 5029).
 
 3
 
 784.101.112
-Art. 10
 
 Telecomunicazioni
 
-Codici di selezione
-
-1 L’Ufficio federale rilascia a tutti i fornitori di collegamenti nazionali e internazio-
-
-nali che ne fanno richiesta fino a tre numeri brevi di cinque cifre per la loro identificazione (codice di selezione).
-2 Esso può attribuire i codici di selezione tramite sorteggio.
 3 Esso pubblica nel Foglio federale i codici di selezione attribuiti.
 4 I fornitori di servizi di telecomunicazione, che hanno l’obbligo di garantire la libe-
 
@@ -240,17 +239,6 @@ Il genere e la forma delle informazioni contabili e finanziarie che i fornitori 
 devono presentare nell’ambito di una procedura di cui all’articolo 11a LTC sono
 definiti nell’appendice 3.
 
-10
-
-4
-
-Introdotta dal n. I dell’O della Commissione federale delle comunicazioni del
-28 feb. 2007, in vigore dal 1° apr. 2007 (RU 2007 987).
-
-O della Commissione concernente la LTC
-
-784.101.112
-
 Sezione 4: Disposizioni finali
 Art. 1411
 Art. 15
@@ -259,31 +247,39 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1998.
 
+10
 11
 
-Abrogato dal dal n. I dell’O della Commissione federale delle comunicazioni del
-28 feb. 2007, con effetto dal 1° apr. 2007 (RU 2007 987).
+4
 
-5
+Introdotta dal n. I dell’O della ComCom del 28 feb. 2007, in vigore dal 1° apr. 2007
+(RU 2007 987).
+Abrogato dal n. I dell’O della ComCom del 28 feb. 2007, con effetto dal 1° apr. 2007
+(RU 2007 987).
+
+L sulle telecomunicazioni. O della ComCom
 
 784.101.112
-
-Telecomunicazioni
-
 Appendici12
+
 Appendice 1: Prescrizioni tecniche e amministrative concernenti la portabilità dei
 numeri tra fornitori di servizi di telecomunicazione (6a edizione)
 Appendice 2: Prescrizioni tecniche e amministrative concernenti la libera scelta
 del fornitore di collegamenti nazionali e internazionali (7a edizione)
 Appendice 3: Esigenze concernenti il genere e la forma delle informazioni
-contabili e finanziarie presentate dai fornitori di servizi di telecomunicazione che detengono una posizione dominante
-(1a edizione)
+contabili e finanziarie presentate dai fornitori di servizi di telecomunicazione che detengono una posizione dominante (2a edizione)
 
 12
 
+Il testo delle appendici della presente O e delle loro mod. non è pubblicato né nella RU
+né nella RS (vedi RU 2003 3244, 2005 5029, 2007 987, 2009 5829, 2014 1115). Può essere scaricato al seguente indirizzo Internet www.ufcom.admin.ch > L’UFCOM > Basi
+legali > Prassi d’esecuzione > Telecomunicazione oppure ottenuto presso l’UFCOM, rue
+de l’Avenir 44, casella postale, 2501 Bienne.
+
+5
+
+784.101.112
+
 6
 
-Le appendici non sono pubblicate nella RU. Possono essere ottenute presso l’Ufficio
-federale delle comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne oppure
-scaricate dal sito Internet www.ufcom.ch (vedi RU 2003 3244, 2005 5029, 2007 987,
-2009 5829).
+Telecomunicazioni

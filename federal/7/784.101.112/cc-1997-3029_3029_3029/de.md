@@ -4,8 +4,8 @@ sr: "784.101.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029"
 title: "Verordnung der Eidgenössischen Kommunikationskommission vom 17. November 1997 betreffend das Fernmeldegesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20100101-de-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20140701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20140701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,16 +13,16 @@ format: "pdf"
 Verordnung
 der Eidgenössischen Kommunikationskommission
 betreffend das Fernmeldegesetz
-vom 17. November 1997 (Stand am 1. Januar 2010)
+vom 17. November 1997 (Stand am 1. Juli 2014)
 
-Die Eidgenössische Kommunikationskommission,
+Die Eidgenössische Kommunikationskommission (ComCom),
 gestützt auf die Artikel 11a Absatz 4, 24a Absatz 2 und 28 Absatz 4
 des Fernmeldegesetzes vom 30. April 19971 (FMG),2
 verordnet:
 
-1. Abschnitt: An das Bundesamt delegierte Aufgaben
+1. Abschnitt: An das BAKOM delegierte Aufgaben
 Art. 13
-1 Das Bundesamt für Kommunikation (Bundesamt) erteilt die Funkkonzessionen:
+1 Das Bundesamt für Kommunikation (BAKOM) erteilt die Funkkonzessionen:
 
 a.
 
@@ -35,7 +35,7 @@ Verbreitung von Radio- und Fernsehprogrammen mit Zugangsrecht und zu
 mindestens 75 Prozent für die Verbreitung von Programmen mit und ohne
 Zugangsrecht vorgesehen ist.
 
-2 Für alle anderen Funkkonzessionen ist das Bundesamt für die Vorbereitung der
+2 Für alle anderen Funkkonzessionen ist das BAKOM für die Vorbereitung der
 
 Ausschreibungsverfahren und die Instruktion aller Gesuche nach den Weisungen der
 Eidgenössischen Kommunikationskommission zuständig und unterbreitet dieser
@@ -52,11 +52,11 @@ AS 1997 3029
 1
 SR 784.10
 2
-Fassung gemäss Ziff. I der V der Eidgenössischen Kommunikationskommission vom
-28. Febr. 2007, in Kraft seit 1. April 2007 (AS 2007 987).
+Fassung gemäss Ziff. I der V der ComCom vom 28. Febr. 2007, in Kraft seit
+1. April 2007 (AS 2007 987).
 3
-Fassung gemäss Ziff. I der V der Eidgenössischen Kommunikationskommission vom
-28. Febr. 2007, in Kraft seit 1. April 2007 (AS 2007 987).
+Fassung gemäss Ziff. I der V der ComCom vom 28. Febr. 2007, in Kraft seit
+1. April 2007 (AS 2007 987).
 4
 Empfehlung der ITU-T. Diese Empfehlung kann bei der Internationalen Fernmeldeunion,
 Place des Nations, 1211 Genève, bezogen werden.
@@ -98,9 +98,11 @@ Art. 4
 
 Verbindungssteuerungsadresse
 
-1 Das Bundesamt teilt jeder Fernmeldedienstanbieterin, die dies verlangt, eine im
+1 Das
 
+BAKOM teilt jeder Fernmeldedienstanbieterin, die dies verlangt, eine im
 ganzen Land gültige Verbindungssteuerungsadresse zu.
+
 2 Es veröffentlicht die Liste der zugeteilten Verbindungssteuerungsadressen.
 
 Art. 5
@@ -133,14 +135,14 @@ Rufnummer zu behalten.7
 
 2
 
-Fassung gemäss Ziff. I der V der Eidgenössischen Kommunikationskommission vom
-28. Febr. 2007, in Kraft seit 1. April 2007 (AS 2007 987).
-Fassung gemäss Ziff. I der V der Eidgenössischen Kommunikationskommission vom
-13. Dez. 1999 (AS 1999 3588).
-Fassung gemäss Ziff. I der V der Eidgenössischen Kommunikationskommission vom
-28. Febr. 2007, in Kraft seit 1. April 2007 (AS 2007 987).
+Fassung gemäss Ziff. I der V der ComCom vom 28. Febr. 2007, in Kraft seit
+1. April 2007 (AS 2007 987).
+Fassung gemäss Ziff. I der V der ComCom vom 28. Febr. 2007, in Kraft seit
+1. April 2007 (AS 2007 987).
+Fassung gemäss Ziff. I der V der ComCom vom 28. Febr. 2007, in Kraft seit
+1. April 2007 (AS 2007 987).
 
-V betreffend das Fernmeldegesetz
+Fernmeldegesetz. V der der ComCom
 
 784.101.112
 
@@ -193,15 +195,12 @@ Entwicklung des Marktes, der Technik und der internationalen Harmonisierung
 regelmässig überprüft.
 
 8
-
 9
 
-Aufgehoben durch Ziff. I der V der Eidgenössischen Kommunikationskommission vom
-13. Dez. 1999 (AS 1999 3588). Fassung gemäss Ziff. I der V der Eidgenössischen
-Kommunikationskommission vom 26. Sept. 2000, in Kraft seit 1. Nov. 2000
+Fassung gemäss Ziff. I der V der ComCom vom 26. Sept. 2000, in Kraft seit 1. Nov. 2000
 (AS 2000 2489).
-Fassung gemäss Ziff. I der V der Eidgenössischen Kommunikationskommission vom
-11. Nov. 2005 (AS 2005 5029).
+Fassung gemäss Ziff. I der V der ComCom vom 11. Nov. 2005, in Kraft seit 1. Dez. 2005
+(AS 2005 5029).
 
 3
 
@@ -212,7 +211,7 @@ Fernmeldeverkehr
 
 Auswahlcodes
 
-1 Das Bundesamt teilt auf Antrag allen Anbieterinnen von nationalen und internatio-
+1 Das BAKOM teilt auf Antrag allen Anbieterinnen von nationalen und internatio-
 
 nalen Verbindungen bis zu drei Kurznummern mit fünf Ziffern zur Identifikation der
 Anbieterin zu (Auswahlcodes).
@@ -253,10 +252,10 @@ FMG vorlegen müssen, sind in Anhang 3 festgelegt.
 
 4
 
-Eingefügt durch Ziff. I der V der Eidgenössischen Kommunikationskommission vom
-28. Febr. 2007, in Kraft seit 1. April 2007 (AS 2007 987).
+Eingefügt durch Ziff. I der V der der ComCom vom 28. Febr. 2007, in Kraft seit
+1. April 2007 (AS 2007 987).
 
-V betreffend das Fernmeldegesetz
+Fernmeldegesetz. V der der ComCom
 
 784.101.112
 
@@ -270,8 +269,8 @@ Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
 11
 
-Aufgehoben durch Ziff. I der V der Eidgenössischen Kommunikationskommission vom
-28. Febr. 2007, mit Wirkung seit 1. April 2007 (AS 2007 987).
+Aufgehoben durch Ziff. I der V der ComCom vom 28. Febr. 2007, mit Wirkung seit
+1. April 2007 (AS 2007 987).
 
 5
 
@@ -293,13 +292,12 @@ der Dienstanbieterin für nationale und internationale Verbindungen
 Anhang 3
 
 Anforderungen an die Art und Form der Rechnungslegungs- und
-Finanzinformationen marktbeherrschender Anbieterinnen von Fernmeldediensten (Ausgabe 1)
+Finanzinformationen marktbeherrschender Anbieterinnen von Fernmeldediensten (Ausgabe 2)
 
 12
 
 6
 
-Der Text der Anhänge und ihrer Änderungen wird in der AS und SR nicht publiziert.
-Er kann bezogen und eingesehen werden beim Bundesamt für Kommunikation,
-Zukunftstrasse 44, Postfach, 2501 Biel (siehe AS 2003 3244, 2005 5029, 2007 987,
-2009 5829).
+Der Text der Anhänge dieser Verordnung und ihrer Änderungen wird in der AS und der
+SR nicht publiziert (siehe AS 2003 3244, 2005 5029, 2007 987, 2009 5829, 2014 1115).
+Er kann im Internet unter www.bakom.admin.ch > Das BAKOM > Rechtliche Grundlagen >Vollzugspraxis > Telekommunikation abgerufen oder beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel bezogen werden.
