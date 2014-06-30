@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/801"
 title: "Übereinkommen vom 30. Oktober 2007 über die gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen (Lugano-Übereinkommen, LugÜ) (mit Prot. und Anhängen)"
 short: "LugÜ"
 lang: "de"
-version: "2011-04-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/801/20110429/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-801-20110429-de-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/801/20140701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-801-20140701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Von der Bundesversammlung genehmigt am 11. Dezember 20091
 Schweizerische Ratifikationsurkunde hinterlegt am 20. Oktober 2010
 In Kraft getreten für die Schweiz am 1. Januar 2011
 
-(Stand am 3. Mai 2011)
+(Stand am 1. Juli 2014)
 
 Präambel
 Die Hohen Vertragsparteien dieses Übereinkommens,
@@ -386,8 +386,7 @@ bestimmt ist; oder
 
 c)
 
-in allen anderen Fällen, wenn der andere Vertragspartner in dem durch dieses Übereinkommen gebundenen Staat, in dessen Hoheitsgebiet der
-Verbraucher seinen Wohnsitz hat, eine berufliche oder gewerbliche Tätigkeit
+in allen anderen Fällen, wenn der andere Vertragspartner in dem durch dieses Übereinkommen gebundenen Staat, in dessen Hoheitsgebiet der Verbraucher seinen Wohnsitz hat, eine berufliche oder gewerbliche Tätigkeit
 ausübt oder eine solche auf irgendeinem Wege auf diesen Staat oder auf
 mehrere Staaten, einschliesslich dieses Staates, ausrichtet und der Vertrag in
 den Bereich dieser Tätigkeit fällt.
@@ -796,7 +795,8 @@ Sobald die in Artikel 53 vorgesehenen Förmlichkeiten erfüllt sind, wird die En
 Artikeln 34 und 35 erfolgt. Der Schuldner erhält in diesem Abschnitt des Verfahrens
 keine Gelegenheit, eine Erklärung abzugeben.
 Art. 42
-1. Die Entscheidung über den Antrag auf Vollstreckbarerklärung wird dem Antragsteller unverzüglich in der Form mitgeteilt, die das Recht des Vollstreckungsstaats vorsieht.
+1. Die Entscheidung über den Antrag auf Vollstreckbarerklärung wird dem Antragsteller unverzüglich in der Form mitgeteilt, die das Recht des Vollstreckungsstaats
+vorsieht.
 2. Die Vollstreckbarerklärung und, soweit dies noch nicht geschehen ist, die Entscheidung werden dem Schuldner zugestellt.
 Art. 43
 1. Gegen die Entscheidung über den Antrag auf Vollstreckbarerklärung kann jede
@@ -1336,6 +1336,7 @@ Vollstreckungsfragen
 
 Die Hohen Vertragsparteien
 sind wie folgt übereingekommen:
+
 Art. I
 1. Gerichtliche und aussergerichtliche Schriftstücke, die in einem durch dieses
 Übereinkommen gebundenen Staat ausgefertigt worden sind und einer Person zugestellt werden sollen, die sich im Hoheitsgebiet eines anderen durch dieses Übereinkommen gebundenen Staates befindet, werden nach den zwischen diesen Staaten
@@ -1358,14 +1359,15 @@ Art. II
 1. Die in Artikel 6 Nummer 2 und Artikel 11 für eine Gewährleistungs- oder Interventionsklage vorgesehene Zuständigkeit kann in den in Anhang IX genannten
 Staaten, die durch dieses Übereinkommen gebunden sind, nicht in vollem Umfang
 geltend gemacht werden. Jede Person, die ihren Wohnsitz in einem anderen durch
-dieses Übereinkommen gebundenen Staat hat, kann vor den Gerichten dieser Staaten
-nach Massgabe der in Anhang IX genannten Vorschriften verklagt werden.
+
 31
 
 0.275.12
 
 Zivilrechtspflege
 
+dieses Übereinkommen gebundenen Staat hat, kann vor den Gerichten dieser Staaten
+nach Massgabe der in Anhang IX genannten Vorschriften verklagt werden.
 2. Die Europäische Gemeinschaft kann zum Zeitpunkt der Ratifizierung erklären,
 dass die in Artikel 6 Nummer 2 und Artikel 11 genannten Verfahren in bestimmten
 anderen Mitgliedstaaten nicht in Anspruch genommen werden können, und Angaben
@@ -1463,6 +1465,7 @@ abweichende Auslegungen zu vermeiden und zu einer möglichst einheitlichen Ausle
 Verordnung (EG) Nr. 44/2001, die in ihrem wesentlichen Gehalt in das vorliegende
 Übereinkommen übernommen worden sind, sowie der anderen in Artikel 64 Absatz 1 dieses Übereinkommens genannten Rechtsinstrumente zu gelangen,
 sind wie folgt übereingekommen:
+
 Art. 1
 1. Jedes Gericht, das dieses Übereinkommen anwendet und auslegt, trägt den
 Grundsätzen gebührend Rechnung, die in massgeblichen Entscheidungen von Gerichten der durch dieses Übereinkommen gebundenen Staaten sowie in Entscheidungen des Gerichtshofs der Europäischen Gemeinschaften zu den Bestimmungen
@@ -1486,7 +1489,6 @@ Artikel 64 Absatz 1 dieses Übereinkommens genannten Rechtsinstrumente ergangen
 sind. Dieses System ist öffentlich zugänglich und enthält Entscheidungen letztinstanzlicher Gerichte sowie des Gerichtshofs der Europäischen Gemeinschaften und
 andere besonders wichtige, rechtskräftig gewordene Entscheidungen, die in Anwendung dieses Übereinkommens, des Lugano-Übereinkommens von 1988 und der in
 Artikel 64 Absatz 1 dieses Übereinkommens genannten Rechtsinstrumente ergangen
-
 35
 
 0.275.12
@@ -1671,7 +1673,7 @@ in Ungarn: Artikel 57 der Gesetzesverordnung Nr. 13 von 1979 über International
 in Malta: Artikel 742, 743 und 744 der Gerichtsverfassungs- und Zivilprozessordnung – Kapitel 12 (Kodiċi ta’ Organizzazzjoni u Proċedura Ċivili –
 Kap. 12) und Artikel 549 des Handelsgesetzbuches – Kapitel 13 (Kodiċi talkummerċ – Kap. 13),
 Bereinigt gemäss den Mitteilungen der EU vom 28. März 2011 und der Schweiz vom
-29. April 2011 (AS 2011 6059).
+29. April 2011 (AS 2011 6059) und der EU vom 7. März 2014 (AS 2014 4703).
 
 39
 
@@ -1693,7 +1695,14 @@ in Österreich: § 99 der Jurisdiktionsnorm,
 
 –
 
-in Polen: Artikel 1103 Absatz 4 der Zivilprozessordnung (Kodeks postępowania cywilnego),
+in Kroatien: Artikel 54 des Gesetzes zur Lösung von Gesetzeskollisionen
+mit den Vorschriften anderer Staaten für bestimmte Verhältnisse;
+
+–
+
+in Polen: Artikel 1103 Nummer 4 und Artikel 1110 der Zivilprozessordnung
+(Kodeks postępowania cywilnego), insofern als letzterer die Zuständigkeit
+ausschließlich nach Folgendem begründet: Der Antragsteller besitzt die polnische Staatsangehörigkeit oder hat seinen gewöhnlichen Aufenthalt, Wohnsitz oder Sitz in Polen;
 
 –
 
@@ -1737,23 +1746,19 @@ in Finnland: Kapitel 10 § 18 Absatz 1 Unterabsätze 1 und 2 der Prozessordnung 
 
 in Schweden: Kapitel 10 § 3 Absatz 1 Satz 1 der Prozessordnung (rättegångsbalken),
 
-–
-
-im Vereinigten Königreich: Vorschriften, nach denen die Zuständigkeit begründet wird durch:
-a) die Zustellung eines verfahrenseinleitenden Schriftstücks an den Beklagten während dessen vorübergehender Anwesenheit im Vereinigten
-Königreich,
-
 SR 291
 
 Lugano-Übereinkommen von 2007
 
-b)
-c)
+–
 
 0.275.12
 
-das Vorhandensein von Vermögenswerten des Beklagten im Vereinigten Königreich oder
-die Beschlagnahme von Vermögenswerten im Vereinigten Königreich
+im Vereinigten Königreich: Vorschriften, nach denen die Zuständigkeit begründet wird durch:
+a) die Zustellung eines verfahrenseinleitenden Schriftstücks an den Beklagten während dessen vorübergehender Anwesenheit im Vereinigten
+Königreich,
+b) das Vorhandensein von Vermögenswerten des Beklagten im Vereinigten Königreich oder
+c) die Beschlagnahme von Vermögenswerten im Vereinigten Königreich
 durch den Kläger.
 
 41
@@ -1851,7 +1856,7 @@ Għawdex fil-ġurisdizzjoni superjuri tagħha, oder für Entscheidungen in Unter
 responsabbli għall-Ġustizzja,
 
 Bereinigt gemäss den Mitteilungen der EU vom 28. März 2011 und der Schweiz vom
-29. April 2011 (AS 2011 6059).
+29. April 2011 (AS 2011 6059) und der EU vom 7. März 2014 (AS 2014 4703).
 
 Lugano-Übereinkommen von 2007
 
@@ -1904,11 +1909,16 @@ in Schweden beim Svea hovrätt,
 
 –
 
+in Kroatien beim općinski sudovi in Zivilsachen, beim Općinski građanski
+sud u Zagrebu und beim trgovački sudovi in Handelssachen;
+
+–
+
 im Vereinigten Königreich:
 a) in England und Wales beim High Court of Justice oder für Entscheidungen in Unterhaltssachen beim Magistrates’ Court über den Secretary of State,
 b) in Schottland beim Court of Session oder für Entscheidungen in Unterhaltssachen beim Sheriff Court über die Scottish Ministers,
 c) in Nordirland beim High Court of Justice oder für Entscheidungen in
-Unterhaltssachen beim Magistrates’ Court über den Secretary of State,
+Unterhaltssachen beim Magistrates’ Court über das Department of Justice,
 d) in Gibraltar beim Supreme Court of Gibraltar oder für Entscheidungen
 in Unterhaltssachen beim Magistrates’ Court über den Attorney General of Gibraltar.
 
@@ -2005,7 +2015,7 @@ dem Budai Központi Kerületi Bíróság, dem zentralen Bezirksgericht von
 Buda); über den Rechtsbehelf entscheidet das Landgericht (in Budapest der
 Fővárosi Bíróság, das Hauptstadtgericht),
 Bereinigt gemäss den Mitteilungen der EU vom 28. März 2011 und der Schweiz vom
-29. April 2011 (AS 2011 6059).
+29. April 2011 (AS 2011 6059) und der EU vom 7. März 2014 (AS 2014 4703).
 
 Lugano-Übereinkommen von 2007
 
@@ -2062,6 +2072,11 @@ in Schweden beim Svea hovrätt,
 
 –
 
+in Kroatien beim županijski sud über das općinski sud in Zivilsachen und
+Visoki trgovački sud Republike Hrvatske über das trgovački sud in Handelssachen;
+
+–
+
 im Vereinigten Königreich:
 a) in England und Wales beim High Court of Justice oder für Entscheidungen in Unterhaltssachen beim Magistrates’ Court,
 b) in Schottland beim Court of Session oder für Entscheidungen in Unterhaltssachen beim Sheriff Court,
@@ -2076,9 +2091,11 @@ in Unterhaltssachen beim Magistrates’ Court.
 
 Zivilrechtspflege
 
-Anhang IV
+Anhang IV9
 Nach Artikel 44 des Übereinkommens können folgende Rechtsbehelfe eingelegt
 werden:
+
+9
 
 46
 
@@ -2122,11 +2139,16 @@ in Zypern: ein Rechtsbehelf beim obersten Gericht,
 
 –
 
-in Lettland: ein Rechtsbehelf beim Augstākās tiesas Senāts über das Apgabaltiesa,
+in Kroatien: ein Rechtsbehelf beim Vrhovni sud Republike Hrvatske;
 
 –
 
-in Litauen: ein Rechtsbehelf beim Lietuvos Aukščiausiasis Teismas,
+in Lettland: eine Kassationsbeschwerde beim Augstākās tiesas Senātā über
+das Apgabaltiesā;
+
+–
+
+in Litauen: eine Kassationsbeschwerde beim Lietuvos Aukščiausiasis Teismas;
 
 –
 
@@ -2170,14 +2192,15 @@ in der Slowakei: dovolanie,
 
 in der Schweiz: Beschwerde beim Bundesgericht/recours devant le Tribunal
 fédéral/ricorso davanti al Tribunale federale,
-
-–
-
-in Finnland: ein Rechtsbehelf beim korkein oikeus/högsta domstolen,
+Bereinigt gemäss den Mitteilungen der EU vom 7. März 2014 (AS 2014 4703).
 
 Lugano-Übereinkommen von 2007
 
 0.275.12
+
+–
+
+in Finnland: ein Rechtsbehelf beim korkein oikeus/högsta domstolen,
 
 –
 
@@ -2275,30 +2298,30 @@ Anhang VII
 Die nachstehenden Übereinkünfte werden gemäss Artikel 65 des Übereinkommens
 durch das Übereinkommen ersetzt:
 
-9
 10
 11
 12
 13
 14
 15
+16
 
 50
 
 –
 
-der am 19. November 18969 in Madrid unterzeichnete spanisch-schweizerische Vertrag über die gegenseitige Vollstreckung gerichtlicher Urteile und
+der am 19. November 189610 in Madrid unterzeichnete spanisch-schweizerische Vertrag über die gegenseitige Vollstreckung gerichtlicher Urteile und
 Entscheidungen in Zivil- und Handelssachen,
 
 –
 
-der am 21. Dezember 192610 in Bern unterzeichnete Vertrag zwischen der
+der am 21. Dezember 192611 in Bern unterzeichnete Vertrag zwischen der
 Schweiz und der Tschechoslowakischen Republik über die Anerkennung
 und Vollstreckung gerichtlicher Entscheidungen mit Zusatzprotokoll,
 
 –
 
-das am 2. November 192911 in Bern unterzeichnete deutsch-schweizerische
+das am 2. November 192912 in Bern unterzeichnete deutsch-schweizerische
 Abkommen über die gegenseitige Anerkennung und Vollstreckung von gerichtlichen Entscheidungen und Schiedssprüchen,
 
 –
@@ -2307,21 +2330,21 @@ das am 16. März 1932 in Kopenhagen unterzeichnete Übereinkommen zwischen Däne
 
 –
 
-das am 3. Januar 193312 in Rom unterzeichnete italienisch-schweizerische
+das am 3. Januar 193313 in Rom unterzeichnete italienisch-schweizerische
 Abkommen über die Anerkennung und Vollstreckung gerichtlicher Entscheidungen,
 
 –
 
-das am 15. Januar 193613 in Stockholm unterzeichnete schwedisch-schweizerische Abkommen über die Anerkennung und Vollstreckung von gerichtlichen Entscheidungen und Schiedssprüchen,
+das am 15. Januar 193614 in Stockholm unterzeichnete schwedisch-schweizerische Abkommen über die Anerkennung und Vollstreckung von gerichtlichen Entscheidungen und Schiedssprüchen,
 
 –
 
-das am 29. April 195914 in Bern unterzeichnete belgisch-schweizerische
+das am 29. April 195915 in Bern unterzeichnete belgisch-schweizerische
 Abkommen über die Anerkennung und Vollstreckung von gerichtlichen Entscheidungen und Schiedssprüchen,
 
 –
 
-der am 16. Dezember 196015 in Bern unterzeichnete österreichisch-schweizerische Vertrag über die Anerkennung und Vollstreckung gerichtlicher Entscheidungen,
+der am 16. Dezember 196016 in Bern unterzeichnete österreichisch-schweizerische Vertrag über die Anerkennung und Vollstreckung gerichtlicher Entscheidungen,
 
 –
 
@@ -2372,11 +2395,11 @@ und Schwedisch.
 Lugano-Übereinkommen von 2007
 
 0.275.12
-Anhang IX16
+Anhang IX17
 
 Die Staaten und Vorschriften im Sinne des Artikels II des Protokolls 1 sind folgende:
 
-16
+17
 
 –
 
@@ -2421,7 +2444,7 @@ Fassung gemäss Beschluss des Ständigen Ausschusses am 3. Mai 2011, in Kraft se
 
 Zivilrechtspflege
 
-Geltungsbereich am 3. März 201117
+Geltungsbereich am 3. März 201118
 Vertragsstaaten
 
 Ratifikation
@@ -2463,13 +2486,11 @@ a
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen Texte können auf der Internetseite des Depositars:
-www.eda.admin.ch/eda/fr/home/topics/intla/intrea/chdep/miscel/cvlug2.html eingesehen
-oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen
-werden.
+www.eda.admin.ch/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Das Übereinkommen gilt nicht für die Färöer-Inseln und Grönland
 
 Vorbehalte und Erklärungen
-Schweiz18
+Schweiz19
 Die Schweizerische Eidgenossenschaft behält sich das in Artikel I Absatz 2 des
 Protokolls 1 vorgesehene Recht vor, für die Zustellung von Schriftstücken zwischen
 gerichtlichen Amtspersonen von und nach der Schweiz die Einhaltung abweichender
@@ -2478,8 +2499,8 @@ Die Schweizerische Eidgenossenschaft erklärt entsprechend Artikel III Absatz 1 
 Protokolls 1, dass sie den folgenden Teilsatz der Bestimmung von Artikel 34 Absatz 2 nicht anwenden wird: «es sei denn, der Beklagte hat gegen die Entscheidung
 keinen Rechtsbehelf eingelegt, obwohl er die Möglichkeit dazu hatte».
 
-17
 18
+19
 
 54
 
