@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253"
 title: "Ordonnance du 30 juin 1993 sur le Registre des entreprises et des établissements (OREE)"
 short: "OREE"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20130101-fr-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20140701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,8 +15,8 @@ sur le Registre des entreprises et des établissements
 
 431.903
 
-(OREE)1
-du 30 juin 1993 (Etat le 1er janvier 2013)
+(OREE1)
+du 30 juin 1993 (Etat le 1er juillet 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 10, al. 3, de la loi fédérale du 9 octobre 1992 sur la statistique fédérale
@@ -59,15 +59,15 @@ d.4 l’office statistique de la Commission européenne (Eurostat) pour la stati
 
 RO 1993 2253
 1
-Abréviation introduite par le ch. I de l’O du 18 août 2010, en vigueur depuis le
-1er oct. 2010 (RO 2010 3945).
+Introduite par le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
+(RO 2010 3945).
 2
 RS 431.01
 3
 Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
 (RO 2010 3945).
 4
-Introduite par le ch. I de l’O du 4 avril 2012, en vigueur depuis le 1er mai 2012
+Introduite par le ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012
 (RO 2012 1779).
 
 1
@@ -165,7 +165,7 @@ RS 817.0
 Introduite par le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
 (RO 2010 3945).
 
-Registre des entreprises et des établissements
+Registre des entreprises et des établissements. O
 
 431.903
 
@@ -242,7 +242,7 @@ m.18 l’indication précisant si l’unité est exportatrice.19
 19
 
 Introduite par le ch. 5 de l’annexe à l’O du 26 janv. 2011 sur le numéro d’identification
-des entreprises, en vigueur depuis le 1er avril 2011 (RO 2011 533).
+des entreprises, en vigueur depuis le 1er avr. 2011 (RO 2011 533).
 Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er sept. 2009
 (RO 2009 4145).
 Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
@@ -351,7 +351,7 @@ Introduite par le ch. I de l’O du 13 juin 2000, en vigueur depuis le 1er août
 Introduite par le ch. I de l’O du 13 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1735).
 
-Registre des entreprises et des établissements
+Registre des entreprises et des établissements. O
 
 431.903
 
@@ -406,13 +406,13 @@ Introduite par le ch. I de l’O du 13 juin 2000, en vigueur depuis le 1er août
 Introduite par le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er août 2004
 (RO 2004 3373).
 Introduite par le ch. 5 de l’annexe à l’O du 26 janv. 2011 sur le numéro d’identification
-des entreprises, en vigueur depuis le 1er avril 2011 (RO 2011 533).
+des entreprises, en vigueur depuis le 1er avr. 2011 (RO 2011 533).
 Nouvelle expression selon le ch. I de l’O du 18 août 2010, en vigueur depuis le
 1er oct. 2010 (RO 2010 3945). Il a été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er sept. 2009
 (RO 2009 4145).
 Abrogé par le ch. I de l’O du 29 juin 1994, avec effet au 1er août 1994 (RO 1994 1585).
-Nouvelle teneur selon le ch. I de l’O du 4 avril 2012, en vigueur depuis le 1er mai 2012
+Nouvelle teneur selon le ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012
 (RO 2012 1779).
 
 5
@@ -480,7 +480,7 @@ numéros d’enregistrement;
 c.
 
 nombre des personnes occupées d’après le sexe et le degré d’occupation;
-Nouvelle teneur selon le ch. 1 de l’O du 4 avril 2012, en vigueur depuis le 1er mai 2012
+Nouvelle teneur selon le ch. 1 de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012
 (RO 2012 1779).
 R (CE) no 177/2008 du Parlement européen et du Conseil du 20 fév. 2008 établissant un
 cadre commun pour le développement de répertoires d’entreprises utilisées à des fins
@@ -497,7 +497,7 @@ développement de répertoires d’entreprises utilisés à des fins statistique
 concerne l’échange de données confidentielles entre la Commission (Eurostat) et les
 Banques centrales, teneur selon JO L 312 du 27.11.2010, p. 1.
 
-Registre des entreprises et des établissements
+Registre des entreprises et des établissements. O
 
 431.903
 
@@ -569,7 +569,7 @@ elles ne sont pas transmises à des tiers;
 c.
 
 les mesures organisationnelles et techniques propres à assurer la protection
-des données ont été prises. 41
+des données ont été prises.41
 
 3 L’utilisation durable des données visées à l’al. 2 ainsi que les modalités d’accès
 
@@ -659,20 +659,20 @@ Nouvelle teneur selon le ch. I de l’O du 25 juin 2003, en vigueur depuis le 1e
 (RO 2003 1989).
 Introduite par le ch. I de l’O du 29 juin 1994, en vigueur depuis le 1er août 1994
 (RO 1994 1585).
-Introduite par le ch. I de l’O du 4 avril 2012, en vigueur depuis le 1er mai 2012
+Introduite par le ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012
 (RO 2012 1779).
-Nouvelle teneur selon le ch. I de l’O du 4 avril 2012, en vigueur depuis le 1er mai 2012
+Nouvelle teneur selon le ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012
 (RO 2012 1779).
 Introduite par le ch. I de l’O du 26 juin 1996 (RO 1996 2274). Nouvelle teneur selon le
-ch. I de l’O du 4 avril 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
+ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
 Introduite par le ch. I de l’O du 26 juin 1996 (RO 1996 2274). Nouvelle teneur selon le
-ch. I de l’O du 4 avril 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
-Introduite par le ch. I de l’O du 4 avril 2012, en vigueur depuis le 1er mai 2012
+ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
+Introduite par le ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012
 (RO 2012 1779).
-Introduite par le ch. I de l’O du 4 avril 2012, en vigueur depuis le 1er mai 2012
+Introduite par le ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012
 (RO 2012 1779).
 
-Registre des entreprises et des établissements
+Registre des entreprises et des établissements. O
 
 431.903
 
@@ -701,13 +701,12 @@ l’Office fédéral pour l’approvisionnement économique du pays (OFAE);
 
 g.59 les OCET;
 h.60 les OET;
-i.61 l’Office vétérinaire fédéral (OVF);
-j.62 l’Institut de virologie et d’immunoprophylaxie (IVI);
-k.63 l’Unité fédérale pour la filière alimentaire (UFAL);
-l.64 les OCA;
-m.65 les offices vétérinaires cantonaux (OVC);
-n.66 la RFA;
-o.67 l’AFD;
+i.61 l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires
+(OSAV)62;
+j.63 l’Institut de virologie et d’immunologie64 (IVI);
+k.65 l’Unité fédérale pour la filière alimentaire (UFAL);
+l.66 les OCA;
+m.67 les offices vétérinaires cantonaux (OVC);
 
 55
 56
@@ -717,8 +716,10 @@ o.67 l’AFD;
 60
 61
 62
+
 63
 64
+
 65
 66
 67
@@ -726,25 +727,27 @@ o.67 l’AFD;
 Introduite par le ch. I de l’O du 13 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1735).
 Introduite par le ch. 5 de l’annexe à l’O du 26 janv. 2011 sur le numéro d’identification
-des entreprises, en vigueur depuis le 1er avril 2011 (RO 2011 533).
+des entreprises, en vigueur depuis le 1er avr. 2011 (RO 2011 533).
 Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er août 2006
 (RO 2006 2851).
-Nouvelle teneur selon le ch. I de l’O du 4 avril 2012, en vigueur depuis le 1er mai 2012
+Nouvelle teneur selon le ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012
 (RO 2012 1779).
-Nouvelle teneur selon le ch. I de l’O du 4 avril 2012, en vigueur depuis le 1er mai 2012
+Nouvelle teneur selon le ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012
 (RO 2012 1779).
-Nouvelle teneur selon le ch. I de l’O du 4 avril 2012, en vigueur depuis le 1er mai 2012
+Nouvelle teneur selon le ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012
 (RO 2012 1779).
 Introduite par le ch. I de l’O du 27 juin 1995, en vigueur depuis le 1er août 1995
 (RO 1995 3502).
-Introduite par le ch. I de l’O du 4 avril 2012, en vigueur depuis le 1er mai 2012
+La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+Introduite par le ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012
 (RO 2012 1779).
+La désignation de l’unité administrative a été adaptée au 1er mai 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 Introduite par le ch. I de l’O du 27 juin 1995 (RO 1995 3502). Nouvelle teneur selon le
-ch. I de l’O du 4 avril 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
-Introduite par le ch. I de l’O du 26 juin 1996, en vigueur depuis le 1er août 1996
-(RO 1996 2274).
-Introduite par le ch. I de l’O du 26 juin 1996, en vigueur depuis le 1er août 1996
-(RO 1996 2274).
+ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
 Introduite par le ch. I de l’O du 26 juin 1996, en vigueur depuis le 1er août 1996
 (RO 1996 2274).
 Introduite par le ch. I de l’O du 26 juin 1996, en vigueur depuis le 1er août 1996
@@ -756,23 +759,20 @@ Introduite par le ch. I de l’O du 26 juin 1996, en vigueur depuis le 1er août
 
 Statistique
 
-p.68 les CCC;
-q.69 les CCP;
-r.70 le Bureau fédéral de l’égalité entre femmes et hommes (BFEG);
-s.71 les chimistes cantonaux;
-t.72 la Commission fédérale de coordination pour la sécurité au travail;
-u.73 les Offices d’assurance-invalidité cantonaux;
-v.74 l’office fédéral de la santé publique (OFSP);
-w.75 les caisses de chômage reconnues (CCh);
-x.76 le Secrétariat d’Etat à la formation, à la recherche et à l’innovation
-(SEFRI)77;
-y.78 les RCCC;
-z.79 l’Office fédéral de l’aviation civile (OFAC);
-zbis.80 l’Office fédéral de la communication (OFCOM);
-zter.81 l’ARE.
-3 Les modalités d’accès et le droit de traiter les données sont réglés en détail dans
-
-l’annexe.
+n.68 la RFA;
+o.69 l’AFD;
+p.70 les CCC;
+q.71 les CCP;
+r.72 le Bureau fédéral de l’égalité entre femmes et hommes (BFEG);
+s.73 les chimistes cantonaux;
+t.74 la Commission fédérale de coordination pour la sécurité au travail;
+u.75 les Offices d’assurance-invalidité cantonaux;
+v.76 l’office fédéral de la santé publique (OFSP);
+w.77 les caisses de chômage reconnues (CCh);
+x.78 le Secrétariat d’Etat à la formation, à la recherche et à l’innovation
+(SEFRI)79;
+y.80 les RCCC;
+z.81 l’Office fédéral de l’aviation civile (OFAC);
 
 68
 69
@@ -784,49 +784,54 @@ l’annexe.
 75
 76
 77
-
 78
 79
+
 80
 81
 
 10
 
+Introduite par le ch. I de l’O du 26 juin 1996, en vigueur depuis le 1er août 1996
+(RO 1996 2274).
+Introduite par le ch. I de l’O du 26 juin 1996, en vigueur depuis le 1er août 1996
+(RO 1996 2274).
 Introduite par le ch. I de l’O du 13 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1735).
 Introduite par le ch. I de l’O du 13 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1735).
 Introduite par le ch. I de l’O du 15 juin 2001 (RO 2001 1703). Nouvelle teneur selon le
-ch. I de l’O du 4 avril 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
+ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
 Introduite par le ch. I de l’O du 25 juin 2003 (RO 2003 1989). Nouvelle teneur selon le
-ch. I de l’O du 4 avril 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
+ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
 Introduite par le ch. I de l’O du 28 juin 2006 (RO 2006 2851). Nouvelle teneur selon le
-ch. I de l’O du 4 avril 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
+ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
 Introduite par le ch. I de l’O du 28 juin 2006 (RO 2006 2851). Nouvelle teneur selon le
-ch. I de l’O du 4 avril 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
+ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
 Introduite par le ch. I de l’O du 2 juillet 2008 (RO 2008 3511). Nouvelle teneur selon le
-ch. I de l’O du 4 avril 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
+ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
 Introduite par le ch. I de l’O du 2 juillet 2008 (RO 2008 3511). Nouvelle teneur selon le
-ch. I de l’O du 4 avril 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
+ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
 Introduite par le ch. I de l’O du 19 août 2009 (RO 2009 4145). Nouvelle teneur selon le
-ch. I de l’O du 4 avril 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
+ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
 l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
 été tenu compte de cette mod. dans tout le texte.
 Introduite par le ch. I de l’O du 19 août 2009 (RO 2009 4145). Nouvelle teneur selon le
-ch. I de l’O du 4 avril 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
+ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
 Introduite par le ch. I de l’O du 19 août 2009 (RO 2009 4145). Nouvelle teneur selon le
-ch. I de l’O du 4 avril 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
-Introduite par le ch. I de l’O du 19 août 2009 (RO 2009 4145). Nouvelle teneur selon le
-ch. I de l’O du 4 avril 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
-Introduite par le ch. I de l’O du 18 août 2010 (RO 2010 3945). Nouvelle teneur selon le
-ch. I de l’O du 4 avril 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
+ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
 
-Registre des entreprises et des établissements
-
-Art. 1282
+Registre des entreprises et des établissements. O
 
 431.903
+
+zbis.82 l’Office fédéral de la communication (OFCOM);
+zter.83 l’ARE.
+3 Les modalités d’accès et le droit de traiter les données sont réglés en détail dans
+
+l’annexe.
+Art. 1284
 
 Publication des données
 
@@ -842,7 +847,7 @@ Emoluments
 services cantonaux ou communaux de statistique, ainsi qu’à d’autres services exécutant des tâches de la Confédération, est gratuite.
 3 Le calcul des émoluments se fonde sur les dispositions de l’ordonnance du 30 juin
 1993 sur les émoluments pour les prestations de services statistiques des unités
-administratives fédérales83.
+administratives fédérales85.
 
 Section 4
 
@@ -855,31 +860,20 @@ Droits des personnes concernées
 1 Les droits des personnes concernées, en particulier le droit d’accès aux données, de
 
 rectification et de destruction de celles-ci, sont réglés par les dispositions de la loi
-fédérale du 19 juin 1992 sur la protection des données84.
+fédérale du 19 juin 1992 sur la protection des données86.
 2 Les données inexactes doivent être rectifiées.
-
-Art. 1585
-
-Sécurité des données
-
-La sécurité des données est régie par l’ordonnance du 14 juin 1993 relative à la loi
-fédérale sur la protection des données86 et l’ordonnance du 26 septembre 2003 sur
-l’informatique dans l’administration fédérale87.
-Art. 16
-
-Dispositions pénales
-
-Les dispositions de la loi concernant la violation de l’obligation de renseigner, la
-violation du secret et la poursuite pénale sont applicables.
 
 82
 83
-
 84
 85
-86
-87
 
+86
+
+Introduite par le ch. I de l’O du 19 août 2009 (RO 2009 4145). Nouvelle teneur selon le
+ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
+Introduite par le ch. I de l’O du 18 août 2010 (RO 2010 3945). Nouvelle teneur selon le
+ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
 Nouvelle teneur selon le ch. I de l’O du 13 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1735).
 [RO 1993 2243, 1995 153 annexe 1 ch. 3, 2000 667 1555 art. 18. RO 2003 2197 art. 23].
@@ -887,16 +881,25 @@ Voir actuellement l’O du 25 juin 2003 sur les émoluments et indemnités perç
 les prestations de services statistiques des unités administratives de la Confédération
 (RS 431.09).
 RS 235.1
-Nouvelle teneur selon le ch. II 4 de l’annexe à l’O du 26 sept. 2003 sur l’informatique
-dans l’administration fédérale, en vigueur depuis le 1er oct. 2003 (RO 2003 3687).
-RS 235.11
-RS 172.010.58
 
 11
 
 431.903
+Art. 1587
 
 Statistique
+
+Sécurité des données
+
+La sécurité des données est régie par l’ordonnance du 14 juin 1993 relative à la loi
+fédérale sur la protection des données88 et l’ordonnance du 26 septembre 2003 sur
+l’informatique dans l’administration fédérale89.
+Art. 16
+
+Dispositions pénales
+
+Les dispositions de la loi concernant la violation de l’obligation de renseigner, la
+violation du secret et la poursuite pénale sont applicables.
 
 Section 5
 
@@ -906,23 +909,33 @@ Art. 17
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 12 décembre 1988 sur la tenue d’un registre des entreprises et établissements88 est abrogée.
+L’ordonnance du 12 décembre 1988 sur la tenue d’un registre des entreprises et établissements90 est abrogée.
 Art. 18
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 1993.
 
+87
 88
+89
+
+90
 
 12
 
+Nouvelle teneur selon le ch. II 4 de l’annexe à l’O du 26 sept. 2003 sur l’informatique
+dans l’administration fédérale, en vigueur depuis le 1er oct. 2003 (RO 2003 3687).
+RS 235.11
+[RO 2003 3687, 2007 3401 art. 22 al. 2, 2010 635 annexe ch. 2, 2011 4491. RO 2011
+6093 art. 29 al. 1]. Voir actuellement l’O du 9 déc. 2011 sur l’informatique dans
+l’administration fédérale (RS 172.010.58).
 [RO 1988 2187, 1990 521]
 
-Registre des entreprises et des établissements
+Registre des entreprises et des établissements. O
 
 431.903
-Annexe89
+Annexe91
 (art. 5, 9 et 10)
 
 Contenu du REE et accès au registre
@@ -953,7 +966,7 @@ Commission fédérale de coordination pour la sécurité au travail
 CNA
 Caisse nationale suisse d’assurance en cas d’accidents
 IVI
-Institut de virologie et d’immunoprophylaxie
+Institut de virologie et d’immunologie
 OCA
 Offices cantonaux de l’agriculture
 OCET
@@ -983,15 +996,13 @@ OFS
 Office fédéral de la statistique
 OFSP
 Office fédéral de la santé publique
-OVC
-Offices vétérinaires cantonaux
-OVF
-Office vétérinaire fédéral
+OSAV
+Office fédéral de la sécurité alimentaire et des affaires vétérinaires
+91
 
-89
-
-Nouvelle teneur selon le ch. II de l’O du 4 avril 2012, en vigueur depuis le 1er mai 2012
-(RO 2012 1779).
+Nouvelle teneur selon le ch. II de l’O du 4 avr. 2012 (RO 2012 1779). Mise à jour selon le
+ch. II 1 de l’annexe 3 à l’O du 6 juin 2014 concernant les systèmes d’information du
+service vétérinaire public, en vigueur depuis le 1er juil. 2014 (RO 2014 1691).
 
 13
 
@@ -999,6 +1010,7 @@ Nouvelle teneur selon le ch. II de l’O du 4 avril 2012, en vigueur depuis le 1
 
 Statistique
 
+OVC
 RCCC
 RFA
 SECO
@@ -1006,6 +1018,7 @@ SEFRI
 SPE
 UFAL
 
+Offices vétérinaires cantonaux
 Registres de la Confédération, des cantons et des communes
 Régie fédérale des alcools
 Secrétariat d’Etat à l’économie
@@ -1015,10 +1028,10 @@ Unité fédérale pour la filière alimentaire
 
 1
 2
-3
 
 SIPA Système d’information de la politique agricole (OFAG)
-SISVET Système d’information du Service vétérinaire public (OVF)
+Système ASAN, système d’information pour les données
+d’exécution du service vétérinaire public (OSAV)
 Système PLASTA Placement et statistique du marché du travail
 (SECO)
 SYMIC Système d’information central sur la migration Registre
@@ -1032,6 +1045,7 @@ Registres CCC et CCP
 Registre IDE
 EuroGroup Register (EGR)
 
+3
 4
 5
 6
@@ -1062,7 +1076,7 @@ Accès durable sous une autre forme (listes, copies et supports
 
 431.903
 
-Registre des entreprises et des établissements
+Registre des entreprises et des établissements. O
 
 REE
 Type d’accès et contenu
@@ -1168,8 +1182,8 @@ BNS
 
 BFEG CC, OFAG,
 OFAE, OCA,
-OVC, OVF,
-OFSP, SPE,
+OVC, OFSP,
+OSAV, SPE,
 UFAL
 
 A,C,D A,C,D
@@ -1394,8 +1408,8 @@ BNS
 
 BFEG CC, OFAG,
 OFAE, OCA,
-OVC, OVF,
-OFSP, SPE,
+OVC, OFSP,
+OSAV, SPE,
 UFAL
 
 A,C,D A,C,D
@@ -1525,7 +1539,7 @@ A,C,D
 
 431.903
 
-Registre des entreprises et des établissements
+Registre des entreprises et des établissements. O
 
 Type d’accès et contenu
 
@@ -1640,8 +1654,8 @@ A,C,D
 
 BFEG CC, OFAG,
 OFAE, OCA,
-OVC, OVF,
-OFSP, SPE,
+OVC, OFSP,
+OSAV, SPE,
 UFAL
 
 A
@@ -1754,6 +1768,6 @@ BNS
 
 BFEG CC, OFAG,
 OFAE, OCA,
-OVC, OVF,
-OFSP, SPE,
+OVC, OFSP,
+OSAV, SPE,
 UFAL
