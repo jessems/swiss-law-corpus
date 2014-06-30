@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "711.1"
 title: "Einführungsgesetz zum Gewässerschutzgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/121198/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/121201/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21919"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ d. Sie überwacht die Erfüllung der den Gemeinden und den Privaten
 gemäss den Gewässerschutzbestimmungen des Bundes und des
 Kantons auferlegten Verpflichtungen.
 
-1. 1. 12 - 75
+1. 7. 14 - 85
 
 1
 
@@ -113,7 +113,7 @@ Kosten von Schadenfällen abhängig machen. Im Übrigen kann der
 Pflichtige auch zu angemessener Sicherheitsleistung verhalten werden,
 wenn für die Durchführung von Ersatzvornahmen mit verhältnismässig hohen Kosten zu rechnen ist.
 
-1. 1. 12 - 75
+1. 7. 14 - 85
 
 3
 
@@ -190,7 +190,7 @@ der Bewilligung der Direktion21.
 das öffentliche Kanalnetz und an zentrale Reinigungsanlagen angeschlossen werden können oder für deren Abwässer die zentrale Reinigung nicht geeignet ist, ordnet die Direktion21 die besondere Art der
 Behandlung an.
 3 Die Direktion21 oder der Gemeinderat kann anordnen, dass private Einzel- oder Gruppenreinigungsanlagen auf Kosten der Eigentümer durch Organe der kantonalen oder Gemeindefachstellen betrieben und kontrolliert werden.
-1. 1. 12 - 75
+1. 7. 14 - 85
 
 5
 
@@ -274,7 +274,7 @@ der Standortgemeinde die Grundwasserschutzzonen für Anlagen einer
 anderen Gemeinde festsetzen. In diesem Falle steht der Standortgemeinde für die Zonenausscheidung das Rückgriffsrecht auf die interessierte Gemeinde oder den betreffenden Anlageeigentümer zu.
 2 Die Pläne der Grundwasserschutzzonen und die Schutzvorschriften sind der Direktion nach deren Festsetzung zur Genehmigung einzureichen.
 
-1. 1. 12 - 75
+1. 7. 14 - 85
 
 7
 
@@ -329,12 +329,9 @@ Einführungsgesetz zum Gewässerschutzgesetz (EG GSchG)
 
 711.1
 
-§ 39.21 1 Die Pläne über die Ausscheidung von Schutzzonen und Rechtsschutz
-Schutzarealen sowie die zugehörigen Schutzvorschriften sind nach
-ihrer Festsetzung öffentlich bekannt zu machen und aufzulegen sowie
-den betroffenen Grundeigentümern mitzuteilen. Der Rechtsschutz
-der Betroffenen richtet sich nach dem Gemeindegesetz vom 6. Juni
-19262 und dem Verwaltungsrechtspflegegesetz vom 24. Mai 19593.
+§ 39. 1 Die Pläne über die Ausscheidung von Schutzzonen und BekanntSchutzarealen sowie die zugehörigen Schutzvorschriften sind nach machung und
+ihrer Festsetzung öffentlich bekannt zu machen und aufzulegen sowie Parteirechte
+den betroffenen Grundeigentümern mitzuteilen.25
 2 Wer durch die Festsetzung der Gewässerschutzbereiche A und
 o
 Au oder der Zuströmbereiche Zo und Zu in seinen Rechten betroffen
@@ -359,7 +356,8 @@ beiträgen nach der kantonalen Gesetzgebung über die Abtretung von
 Privatrechten6 vorgeschriebenen Verfahren erhoben.
 2 Hat der Grundeigentümer für die Ausführung der Anlagen Rechte
 abzutreten, so wird die ihm zu leistende Entschädigung mit dem Mehrwertsbeitrag verrechnet.
-1. 1. 12 - 75
+
+1. 7. 14 - 85
 
 9
 
@@ -421,11 +419,12 @@ liche Unternehmungen erklären, insbesondere wenn sie einem grösseren Personenk
 durch die kantonale Gesetzgebung über die Abtretung von Privatrechten6 eingeräumten Rechte zu.17
 
 VIII. Schlussbestimmungen
-§ 52.21 1 Der Rechtsschutz richtet sich nach dem Gemeindegesetz Rechtsschutz
-vom 6. Juni 19262 und dem Verwaltungsrechtspflegegesetz vom 24. Mai
-19593.
-2 Ergeht die Verfügung im Rahmen eines Baubewilligungsverfahrens, richtet sich der Rechtsschutz nach dem Planungs- und Baugesetz
-vom 7. September 19754.
+§ 52.25 1 Anordnungen, die in Anwendung des Gewässerschutz- Rechtsschutz
+gesetzes vom 24. Januar 19918 und dieses Gesetzes ergehen, können a. Rekursinstanz
+mit Rekurs beim Baurekursgericht angefochten werden.
+2 Ausgenommen sind Akte des Regierungsrates.
+§ 52 a.24 Gegen Rekursentscheide, welche die Anordnung einer b. Behördenkantonalen Instanz ganz oder teilweise aufheben, kann die zuständige beschwerde
+Direktion zur Wahrung öffentlicher Interessen Beschwerde erheben.
 § 53. 1 Wer vorsätzlich gegen dieses Gesetz oder ausführende StrafErlasse und gestützt darauf ergangene Verfügungen verstösst, wird un- bestimmung
 ter Vorbehalt der Anwendung des Strafgesetzbuches7 und der Gewässerschutzgebung9 des Bundes mit Busse bis Fr. 50 000 bestraft. Handelt
 der Täter aus Gewinnsucht, so ist die Höhe der Busse unbeschränkt.
@@ -450,7 +449,7 @@ Rechts
 
 a. Wassergesetz
 
-1. 1. 12 - 75
+1. 7. 14 - 85
 
 11
 
@@ -478,6 +477,13 @@ Inkrafttreten
 (OS 59, 495)
 Für Gesuche, die vor dem Inkrafttreten des geänderten § 46 eingereicht werden, gilt das bisherige Recht.
 
+Übergangsbestimmung zur Änderung vom 28. Oktober 2013
+(OS 69, 262)
+Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hängigen Rechtsmittel bestimmt sich nach bisherigem Recht.
+Die bisherigen Zuständigkeiten gelten auch dann, wenn die Rechtsmittelfrist vor dem Inkrafttreten des neuen Rechts zu laufen begonnen
+hat, aber erst nachher endet. Im Übrigen findet das neue Recht auf
+hängige Verfahren Anwendung.
+
 1
 
 OS 45, 441 und GS V, 318.
@@ -486,14 +492,6 @@ LS 131.1.
 4 LS 700.1.
 5 LS 711.11.
 6 LS 781.
-7 SR 311.0.
-8 SR 814.20.
-9 SR 814.20ff.
-10 In Kraft seit 1. Juli 1975.
-11 Text siehe OS 45, 458.
-12 Vom Bundesrat am 5. Juni 1975 genehmigt.
-13 Fassung gemäss Wasserwirtschaftsgesetz vom 2. Juni 1991 (OS 51, 707). In
-Kraft seit 1. Januar 1993 (OS 52, 255).
 2
 
 12
@@ -502,9 +500,17 @@ Einführungsgesetz zum Gewässerschutzgesetz (EG GSchG)
 
 711.1
 
-14
+7
 
-Aufgehoben durch Abfallgesetz vom 25. September 1994 (OS 52, 950). In
+SR 311.0.
+SR 814.20.
+9 SR 814.20ff.
+10 In Kraft seit 1. Juli 1975.
+11 Text siehe OS 45, 458.
+12 Vom Bundesrat am 5. Juni 1975 genehmigt.
+13 Fassung gemäss Wasserwirtschaftsgesetz vom 2. Juni 1991 (OS 51, 707). In
+Kraft seit 1. Januar 1993 (OS 52, 255).
+14 Aufgehoben durch Abfallgesetz vom 25. September 1994 (OS 52, 950). In
 Kraft seit 1. Januar 1996 (OS 53, 46).
 15 Fassung gemäss Abfallgesetz vom 25. September 1994 (OS 52, 950). In Kraft
 seit 1. Januar 1996 (OS 53, 46).
@@ -525,6 +531,12 @@ Kraft seit 1. Juni 2009.
 2010.
 23 Eingefügt durch Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl
 2009, 172). In Kraft seit 1. Januar 2012.
-1. 1. 12 - 75
+24 Eingefügt durch Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262;
+ABl 2011, 1119). In Kraft seit 1. Juli 2014.
+25 Fassung gemäss Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262;
+ABl 2011, 1119). In Kraft seit 1. Juli 2014.
+8
+
+1. 7. 14 - 85
 
 13
