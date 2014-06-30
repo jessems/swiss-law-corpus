@@ -3,432 +3,255 @@ jurisdiction: "LU"
 number: "681"
 title: "Gebührentarif und Kostenverordnung für die Staatsverwaltung"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/61347/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/61349/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11591"
 format: "pdf"
 ---
 
 Nr. 681
 Gebührentarif und Kostenverordnung
-für die Staatsverwaltung
-vom 28. Mai 1982* (Stand 1. Juni 2013)
+für die Staatsverwaltung *
+vom 28. Mai 1982 (Stand 1. Juli 2014)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993 1 sowie § 194
-Absatz 1 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 2, 3
-auf Antrag des Finanzdepartementes,
+Absatz 1 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 19722,
+auf Antrag des Finanzdepartementes, *
 beschliesst:
 
-I. Regierungsrat und Staatskanzlei 4
-§ 15
+1 Regierungsrat und Staatskanzlei *
+§ 1*
 
 Gebührenansätze
-
 Die Gebühren für Entscheide des Regierungsrates sowie für Verrichtungen der Staatskanzlei betragen:
 1.
-Spruchgebühr für einen Entscheid des
-Regierungsrates
-Fr. 200.–
-bis Fr. 25000.–
-Bei grossen wirtschaftlichen Interessen der
-Parteien kann die Spruchgebühr angemessen erhöht werden, jedoch höchstens auf
-Fr. 50000.–
+Spruchgebühr für einen Entscheid des Regierungsrates: Fr. 200.– bis Fr. 25 000.–.
+Bei grossen wirtschaftlichen Interessen der Parteien kann die Spruchgebühr angemessen erhöht werden, jedoch höchstens auf Fr. 50 000.–.
 2.
-Ausfertigung eines Entscheids des Regierungsrates (inbegriffen Zustellung), für die
-Seite
-Fr.
-23.–
-
-* G 1982 158. Fassung des Titels gemäss Änderung vom 2. Juni 1992, in Kraft seit dem 1. Juli 1992
-(G 1992 187).
-1
-SRL Nr. 680
-2
-SRL Nr. 40
-3
-Fassung des Ingresses gemäss Änderung vom 17. Juni 1994, in Kraft seit dem 1. Juli 1994
-(G 1994 117).
-4
-Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 421).
-5
-Fassung gemäss Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 444).
-
-2
+Ausfertigung eines Entscheids des Regierungsrates (inbegriffen Zustellung), für
+die Seite: Fr. 23.–
 3.
-
+Erstellen einer Kopie
+a.
+für das erstmalige Kopieren des Originals, je Seite: Fr. 2.30
+b.
+für die weitern Kopien, je Seite: Fr. –.35
 4.
+Rechtskraftbescheinigungen: Fr. 35.–
 5.
+Anbringen einer Apostille im Sinn der Artikel 3 ff. des Internationalen Haager
+Übereinkommens zur Befreiung ausländischer öffentlicher Urkunden von der Beglaubigung vom 5. Oktober 19613: Fr. 30.–
+1
+
+1
+2
+3
+
+*
+
+SRL Nr. 680
+SRL Nr. 40
+SR 0.172.030.4
+Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+
+G 1982 158
+
+2
+
+Nr. 681
 
 6.
 7.
 8.
 
+Übrige Legalisationen: Fr. 30.–
+Apostillen und Legalisationen in Adoptions- und Alimentenverfahren: Fr. 10.–
+Schriftliche Auskunftserteilung und Stellungnahmen mit erheblichem Aufwand,
+wenn der Anfrager ein wirtschaftliches Interesse an der Auskunft hat, nach Zeitaufwand, pro Stunde: Fr. 55.– bis Fr. 275.–
+Versenden eines Telefax, je Seite: Fr. 2.30. Dazu kommt die TelekommunikationsÜbertragungsgebühr.
+
 9.
 
-Nr. 681
-Erstellen einer Kopie
-für das erstmalige Kopieren des Originals,
-je Seite
-für die weitern Kopien, je Seite
-Rechtskraftbescheinigungen
-Anbringen einer Apostille im Sinn der
-Artikel 3 ff. des Internationalen Haager
-Übereinkommens zur Befreiung ausländischer öffentlicher Urkunden von der
-Beglaubigung vom 5. Oktober 1961 6
-Übrige Legalisationen
-Apostillen und Legalisationen in Adoptions- und Alimentenverfahren
-Schriftliche Auskunftserteilung und Stellungnahmen mit erheblichem Aufwand,
-wenn der Anfrager ein wirtschaftliches
-Interesse an der Auskunft hat, nach Zeitaufwand, pro Stunde
-Versenden eines Telefax, je Seite
-Dazu kommt die TelekommunikationsÜbertragungsgebühr
-
-Fr. 55.–
-
-bis
-
-Fr.
-Fr.
-Fr.
-
-2.30
-–.35
-35.–
-
-Fr.
-Fr.
-
-30.–
-30.–
-
-Fr.
-
-10.–
-
-Fr.
-Fr.
-
-275.–
-2.30
-
-II. Departemente und Dienststellen
-§ 27
+2 Departemente und Dienststellen
+§ 2*
 
 Gebührenansätze
-
-Die Departemente und die ihnen untergeordneten Dienststellen beziehen folgende
-Gebühren:
+Die Departemente und die ihnen untergeordneten Dienststellen beziehen folgende Gebühren:
 1.
-Spruchgebühr für einen Entscheid
-Fr. 200.–
-bis Fr. 25000.–
-Bei grossen wirtschaftlichen Interessen der
-Parteien kann die Spruchgebühr angemessen erhöht werden, jedoch höchstens auf
-Fr. 50000.–
+Spruchgebühr für einen Entscheid: Fr. 200.– bis Fr. 25 000.–. Bei grossen
+wirtschaftlichen Interessen der Parteien kann die Spruchgebühr angemessen erhöht werden, jedoch höchstens auf Fr. 50 000.–.
 2.
-Ausfertigung eines Entscheids (inbegriffen
-Zustellung), für die Seite
-Fr.
-23.–
+Ausfertigung eines Entscheids (inbegriffen Zustellung), für die Seite: Fr. 23.–
 3.
 Erstellen einer Abschrift oder eines Auszugs
-für das erstmalige Kopieren des Originals,
-je Seite
-Fr.
-2.30
-für die weitern Kopien, je Seite
-Fr.
-–.35
-6
-7
+a.
+für das erstmalige Kopieren des Originals, je Seite: Fr. 2.30
+b.
+für die weitern Kopien, je Seite: Fr. –.35
+4.
+Rechtskraftbescheinigungen: Fr. 35.–
+5.
+Vermittlung von Erbbetreffnissen aus dem Ausland – vom Wert: 1 %, mindestens
+Fr. 50.–, höchstens Fr. 2500.–
+6.
+Schriftliche Auskunftserteilung und Stellungnahmen mit erheblichem Aufwand,
+wenn der Anfrager ein wirtschaftliches Interesse an der Auskunft hat, nach Zeitaufwand, pro Stunde: Fr. 55.– bis Fr. 275.–
+7.
+Versenden eines Telefax, je Seite: Fr. 2.30. Dazu kommt die TelekommunikationsÜbertragungsgebühr.
+1
 
-SR 0.172.030.4
-Fassung gemäss Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 444).
+3 Staatsarchiv
+§ 3*
+
+Gebührenansätze
+Das Staatsarchiv bezieht folgende Gebühren:
+1.
+Nachschlagen in Protokollen oder Akten, nach Zeitaufwand, pro Stunde Fr. 60.–
+bis Fr. 175.–
+2.
+Transkriptionen, Abschriften, Auszüge, nach Zeitaufwand, pro Stunde Fr. 60.– bis
+Fr. 175.–
+3.
+Herstellen einer Scannerkopie, pro Aufnahme: Fr. 2.10
+1
 
 Nr. 681
 4.
-5.
-
-6.
-
-7.
 
 3
 
-Rechtskraftbescheinigungen
-Vermittlung von Erbbetreffnissen aus dem
-Ausland – vom Wert
-Schriftliche Auskunftserteilung und Stellungnahmen mit erheblichem Aufwand,
-wenn der Anfrager ein wirtschaftliches
-Interesse an der Auskunft hat, nach Zeitaufwand, pro Stunde
-Versenden eines Telefax, je Seite
-Dazu kommt die TelekommunikationsÜbertragungsgebühr
-
-Fr.
-
-1%
-Fr.
-50.–
-Fr. 2500.–
-
-mindestens
-höchstens
-
-Fr. 55.–
-
-35.–
-
-bis
-
-Fr.
-Fr.
-
-275.–
-2.30
-
-Fr.
-
-175.–
-
-Fr.
-
-175.–
-
-Fr.
-
-2.10
-
-Fr.
-
-–.60
-
-Fr.
-
-11.–
-
-Fr.
-
-90.–
-
-Fr.
-Fr.
-
-80.–
-10.–
-
-Fr.
-
-2.–
-
-Fr.
-
-10.–
-
-III. Staatsarchiv
-§ 38
-
-Gebührenansätze
-
-Das Staatsarchiv bezieht folgende Gebühren:
-1.
-Nachschlagen in Protokollen oder Akten,
-pro Stunde
-2.
-Transkriptionen, Abschriften, Auszüge,
-pro Stunde
-3.
-Herstellen einer Scannerkopie pro Aufnahme
-4.
-Rückvergrösserung ab Mikrofilm (Fotonegativ):
-bei Herstellung durch Benutzer, pro Kopie
-bei Herstellung durch das Staatsarchiv:
-Zusatzgebühr nach Aufwand, mindestens
-5.
+Rückvergrösserung ab Mikrofilm (Fotonegativ)
+a.
+bei Herstellung durch Benutzer, pro Kopie: Fr. –.60
+b.
+bei Herstellung durch das Staatsarchiv: Zusatzgebühr nach Aufwand, mindestens Fr. 11.–
 Fotoaufnahmen
-pro Aufnahme analog
-pro Aufnahme digital, inkl. Grundbearbeitung
+a.
+pro Aufnahme analog: Fr. 90.–
+b.
+pro Aufnahme digital, inkl. Grundbearbeitung: Fr. 80.–
+Farbausdruck eines Wappens: Fr. 10.–
+a.
+bei Erstellung durch Benutzer, pro Ausdruck: Fr. 2.–
+b.
+bei Erstellung durch Staatsarchiv: Zusatzgebühr nach Aufwand, mindestens
+Fr. 10.–
+
+5.
 6.
-Farbausdruck eines Wappens
-bei Erstellung durch Benutzer, pro Ausdruck
-bei Erstellung durch Staatsarchiv:
-Zusatzgebühr nach Aufwand, mindestens
 
-8
+4…*
+§ 4*
 
-nach Zeitaufwand
-Fr. 60.–
-bis
-nach Zeitaufwand
-Fr. 60.–
-bis
+…
 
-Fassung gemäss Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 444).
+5 Parteientschädigung *
+§ 4a *
+
+Entschädigung für das Erscheinen vor Behörden und Sachverständigen
+Wird einer Partei eine Parteientschädigung zugesprochen, hat sie für jedes notwendige
+Erscheinen vor Behörden oder Sachverständigen Anspruch auf die für Zeugen in der
+Justiz-Kostenverordnung vom 26. März 20134 vorgesehene Entschädigung. *
+1
+
+2
+
+Als notwendig gilt das Erscheinen der Partei
+a.
+wenn sie die Sache selbst vertritt,
+b.
+wenn sie zum persönlichen Erscheinen verhalten ist.
+
+§ 4b *
+
+Entschädigung für Kosten der berufsmässigen Vertretung
+Die Kosten der berufsmässigen Vertretung, für die gemäss § 201 des Gesetzes über die
+Verwaltungsrechtspflege 5 der obsiegenden Partei eine angemessene Entschädigung oder
+Vergütung zuzusprechen ist, umfassen das Honorar und die Auslagen.
+1
+
+2
+
+Das Honorar entschädigt den Parteivertreter für die Verrichtungen, die unmittelbar mit
+der Vertretung oder Verbeiständung der Partei im Verfahren vor der Behörde zusammenhängen, namentlich für die Instruktion, die Eingaben an die Behörde, die Teilnahme
+an den Verhandlungen und die Abschriften von Eingaben oder Belegen für seinen eigenen Bedarf. Für die Rechnungsstellung kann keine Vergütung verlangt werden.
+4
+5
+
+SRL Nr. 265
+SRL Nr. 40
 
 4
 
 Nr. 681
 
-IV. Regierungsstatthalter
-§ 49
+3
 
-Gebührenansätze
+Das Honorar beträgt 100 bis 10 000 Franken. Es ist nach dem Zeit- und Arbeitsaufwand, der Wichtigkeit und Schwierigkeit der Sache sowie nach dem Streitwert oder den
+sonstigen Interessen der Parteien an der Beurteilung der Angelegenheit festzusetzen. In
+ausserordentlichen Fällen setzt die Behörde das Honorar ohne Bindung an die obere Bemessungsgrenze fest.
+4
 
-Die Regierungsstatthalter beziehen folgende Gebühren:
+Der Parteivertreter hat Anspruch auf Ersatz seiner Barauslagen. Reiseauslagen sind zu
+vergüten, soweit die Reise notwendig und die Wahl des Verkehrsmittels zweckmässig
+ist. Bei Benützung des Autos hat der berufsmässige Vertreter Anspruch auf eine Kilometerentschädigung, wie sie den Mitgliedern staatlicher Kommissionen ausgerichtet wird.
+
+§ 4c *
+
+Entschädigung bei unentgeltlicher Rechtspflege
+Dem zur unentgeltlichen Rechtspflege bestellten Anwalt vergütet die zuständige Behörde 85 Prozent des entscheidmässig festgesetzten Honorars und die Auslagen, wenn
+sein Klient die Kosten zu tragen hat oder wenn die Gegenpartei ebenfalls von der
+Kostenpflicht befreit ist oder sonst aus einem Grund nicht mit Erfolg belangt werden
+kann.
+1
+
+6 Besondere Gebührenregelungen
+§ 5
+
+Vorbehalt *
+Besondere Gebührenregelungen für einzelne Bereiche der Staatsverwaltung werden
+vorbehalten.
+1
+
+§ 5a *
+
+Minimal- und Maximalansätze *
+Ist für eine Gebühr in diesem Tarif ein Minimal- und Maximalansatz festgelegt, so bemisst sie sich nach dem Zeit- und Arbeitsaufwand der Behörde, der Wichtigkeit und
+Schwierigkeit der Sache sowie nach dem Streitwert oder den sonstigen Interessen der
+Parteien beziehungsweise Gesuchsteller an der Beurteilung der Angelegenheit.
+1
+
+§ 5b *
+
+Inkassogebühren
+Bei überdurchschnittlichem Aufwand im Mahnungs- und Inkassowesen können folgende Gebühren erhoben werden:
 1.
-Spruchgebühr für einen Entscheid
-Fr. 200.–
-Bei grossen wirtschaftlichen Interessen der
-Parteien kann die Spruchgebühr angemessen erhöht werden, jedoch höchstens auf
+Mahnspesen ab zweiter Mahnung, pro Mahnung
+Fr. 11.–
 2.
-Für die Ausfertigung eines Entscheids, das
-Erstellen von Abschriften, Auszügen,
-Kopien, die Ausstellung von Rechtskraftbescheinigungen und das Versenden von
-Telefaxen gelten die Bestimmungen von
-§2
+Bei Teilzahlungen: Bearbeitungszuschlag pro Ratenzahlung
+Fr. 5.50
 3.
-Für Zustimmungen und Genehmigungen
-Fr. 70.–
-
-bis
-
-Fr. 15 000.–
-Fr. 30 000.–
-
-bis
-
-Fr.
-
-700.–
-
-V. Parteientschädigung 10
-§ 4a 11
-
-Entschädigung für das Erscheinen vor Behörden und Sachverständigen
-
+Betreibungsspesen
+Fr. 10.–
 1
-
-Wird einer Partei eine Parteientschädigung zugesprochen, hat sie für jedes notwendige
-Erscheinen vor Behörden oder Sachverständigen Anspruch auf die für Zeugen in der
-Justiz-Kostenverordnung vom 26. März 2013 12 vorgesehene Entschädigung. 13
-2
-
-Als notwendig gilt das Erscheinen der Partei
-a. wenn sie die Sache selbst vertritt,
-b. wenn sie zum persönlichen Erscheinen verhalten ist.
-
-§ 4b 14
-
-Entschädigung für Kosten der berufsmässigen Vertretung
-Die Kosten der berufsmässigen Vertretung, für die gemäss § 201 des Gesetzes über die
-Verwaltungsrechtspflege 15 der obsiegenden Partei eine angemessene Entschädigung
-oder Vergütung zuzusprechen ist, umfassen das Honorar und die Auslagen.
-1
-
-9
-
-Fassung gemäss Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 444).
-Eingefügt durch Änderung vom 2. Juni 1992, in Kraft seit dem 1. Juli 1992 (G 1992 187). Die bisherigen Zwischentitel V.–VII. wurden neu zu den Zwischentiteln VI.–VIII.
-11
-Eingefügt durch Änderung vom 2. Juni 1992, in Kraft seit dem 1. Juli 1992 (G 1992 187).
-12
-SRL Nr. 265
-13
-Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187).
-14
-Eingefügt durch Änderung vom 2. Juni 1992, in Kraft seit dem 1. Juli 1992 (G 1992 187).
-15
-SRL Nr. 40
-10
 
 Nr. 681
 
 5
 
-2
-Das Honorar entschädigt den Parteivertreter für die Verrichtungen, die unmittelbar mit
-der Vertretung oder Verbeiständung der Partei im Verfahren vor der Behörde zusammenhängen, namentlich für die Instruktion, die Eingaben an die Behörde, die Teilnahme
-an den Verhandlungen und die Abschriften von Eingaben oder Belegen für seinen eigenen Bedarf. Für die Rechnungsstellung kann keine Vergütung verlangt werden.
-3
-
-Das Honorar beträgt 100 bis 10 000 Franken. Es ist nach dem Zeit- und Arbeitsaufwand, der Wichtigkeit und Schwierigkeit der Sache sowie nach dem Streitwert oder den
-sonstigen Interessen der Parteien an der Beurteilung der Angelegenheit festzusetzen. In
-ausserordentlichen Fällen setzt die Behörde das Honorar ohne Bindung an die obere
-Bemessungsgrenze fest.
-
-4
-
-Der Parteivertreter hat Anspruch auf Ersatz seiner Barauslagen. Reiseauslagen sind zu
-vergüten, soweit die Reise notwendig und die Wahl des Verkehrsmittels zweckmässig
-ist. Bei Benützung des Autos hat der berufsmässige Vertreter Anspruch auf eine Kilometerentschädigung, wie sie den Mitgliedern staatlicher Kommissionen ausgerichtet
-wird.
-
-§ 4c 16
-
-Entschädigung bei unentgeltlicher Rechtspflege
-
-Dem zur unentgeltlichen Rechtspflege bestellten Anwalt vergütet die zuständige Behörde 85 Prozent des entscheidmässig festgesetzten Honorars und die Auslagen, wenn sein
-Klient die Kosten zu tragen hat oder wenn die Gegenpartei ebenfalls von der Kostenpflicht befreit ist oder sonst aus einem Grund nicht mit Erfolg belangt werden kann.
-
-VI. Besondere Gebührenregelungen
-§5
-
-Vorbehalt 17
-
-Besondere Gebührenregelungen für einzelne Bereiche der Staatsverwaltung werden
-vorbehalten.
-
-§ 5a 18
-
-Minimal- und Maximalansätze 19
-
-Ist für eine Gebühr in diesem Tarif ein Minimal- und Maximalansatz festgelegt, so
-bemisst sie sich nach dem Zeit- und Arbeitsaufwand der Behörde, der Wichtigkeit und
-Schwierigkeit der Sache sowie nach dem Streitwert oder den sonstigen Interessen der
-Parteien beziehungsweise Gesuchsteller an der Beurteilung der Angelegenheit.
-
-16
-
-Eingefügt durch Änderung vom 2. Juni 1992, in Kraft seit dem 1. Juli 1992 (G 1992 187).
-Eingefügt durch Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 444).
-Eingefügt durch Änderung vom 2. Juni 1992, in Kraft seit dem 1. Juli 1992 (G 1992 187).
-19
-Eingefügt durch Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 444).
-17
-18
-
-6
-
-Nr. 681
-
-§ 5b 20
-
-Inkassogebühren
-
-Bei überdurchschnittlichem Aufwand im Mahnungs- und Inkassowesen können folgende Gebühren erhoben werden:
-1.
-Mahnspesen ab zweiter Mahnung, pro Mahnung
-Fr.
-11.–
-2.
-Bei Teilzahlungen: Bearbeitungszuschlag pro Ratenzahlung
-Fr.
-5.50
-3.
-Betreibungsspesen
-Fr.
-10.–
-
-VII. Verzicht und Erlass
-§6
+7 Verzicht und Erlass
+§ 6
 1
+
 Die entscheidende Behörde kann auf die Spruch- oder Schreibgebühren ganz oder teilweise verzichten, wenn das Verfahren die Ausübung der politischen Rechte betrifft.
 2
 
 Das Staatsarchiv kann auf den Bezug von Benützungsgebühren ganz oder teilweise
 verzichten, wenn die Benützung zu rein wissenschaftlichen Zwecken erfolgt.
-
 3
+
 Die Staatskanzlei kann auf Gebühren für Legalisation ganz oder teilweise verzichten,
 wenn die entsprechenden Urkunden ausschliesslich gemeinnützigen Zwecken dienen.
 4
@@ -436,31 +259,231 @@ wenn die entsprechenden Urkunden ausschliesslich gemeinnützigen Zwecken dienen.
 Die entscheidende Behörde kann Spruchgebühren ganz oder teilweise erlassen, wenn
 keine Vermögensinteressen auf dem Spiele stehen und der Gebührenbezug zu einer Härte führen würde oder sonstwie besondere Gründe dies rechtfertigen.
 
-VIII. Schlussbestimmungen
-§7
+8 Schlussbestimmungen
+§ 7
 
 Aufhebung bisherigen Rechts
-
 Durch diesen Gebührentarif werden alle widersprechenden Bestimmungen aufgehoben,
 insbesondere die Verordnung über die Gebühren der Staatsverwaltung (Gebührentarif)
-vom 23. August 1965 21.
+vom 23. August 19656.
+1
 
-20
-21
+§ 8
+1
 
-Fassung gemäss Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 444).
+6
+
+Inkrafttreten
+Dieser Gebührentarif tritt am 1. Juli 1982 in Kraft. Er ist zu veröffentlichen.
+
 V XVI 1116
+
+6
 
 Nr. 681
 
-§8
+Änderungstabelle - nach Paragraf
+Element
+Erlass
+Erlasstitel
+Ingress
+Titel 1
+§1
+§2
+§3
+Titel 4
+§4
+Titel 5
+§ 4a
+§ 4a Abs. 1
+§ 4b
+§ 4c
+§5
+§ 5a
+§ 5a
+§ 5b
+
+Beschlussdatum
+28.05.1982
+02.06.1992
+17.06.1994
+16.12.2003
+27.11.2009
+27.11.2009
+27.11.2009
+07.04.2014
+07.04.2014
+02.06.1992
+02.06.1992
+30.04.2013
+02.06.1992
+02.06.1992
+27.11.2009
+02.06.1992
+27.11.2009
+27.11.2009
+
+Inkrafttreten
+01.07.1982
+01.07.1992
+01.07.1994
+01.01.2004
+01.01.2010
+01.01.2010
+01.01.2010
+01.07.2014
+01.07.2014
+01.07.1992
+01.07.1992
+01.06.2013
+01.07.1992
+01.07.1992
+01.01.2010
+01.07.1992
+01.01.2010
+01.01.2010
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+Titel geändert
+eingefügt
+Titel geändert
+geändert
+
+Fundstelle G
+G 1982 158
+G 1992 187
+G 1994 117
+G 2003 421
+G 2009 444
+G 2009 444
+G 2009 444
+G 2014 181
+G 2014 181
+G 1992 187
+G 1992 187
+G 2013 187
+G 1992 187
+G 1992 187
+G 2009 444
+G 1992 187
+G 2009 444
+G 2009 444
+
+Nr. 681
 
 7
+
+Änderungstabelle - nach Beschlussdatum
+Beschlussdatum
+28.05.1982
+02.06.1992
+02.06.1992
+02.06.1992
+02.06.1992
+02.06.1992
+02.06.1992
+17.06.1994
+16.12.2003
+27.11.2009
+27.11.2009
+27.11.2009
+27.11.2009
+27.11.2009
+27.11.2009
+30.04.2013
+07.04.2014
+07.04.2014
+
 Inkrafttreten
+01.07.1982
+01.07.1992
+01.07.1992
+01.07.1992
+01.07.1992
+01.07.1992
+01.07.1992
+01.07.1994
+01.01.2004
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.06.2013
+01.07.2014
+01.07.2014
 
-Dieser Gebührentarif tritt am 1. Juli 1982 in Kraft. Er ist zu veröffentlichen.
+Element
+Erlass
+Erlasstitel
+Titel 5
+§ 4a
+§ 4b
+§ 4c
+§ 5a
+Ingress
+Titel 1
+§1
+§2
+§3
+§5
+§ 5a
+§ 5b
+§ 4a Abs. 1
+Titel 4
+§4
 
-Luzern, 28. Mai 1982
-Im Namen des Regierungsrates
-Der Schultheiss: Gut
-Der Staatsschreiber: Schwegler
+Änderung
+Erstfassung
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+
+Fundstelle G
+G 1982 158
+G 1992 187
+G 1992 187
+G 1992 187
+G 1992 187
+G 1992 187
+G 1992 187
+G 1994 117
+G 2003 421
+G 2009 444
+G 2009 444
+G 2009 444
+G 2009 444
+G 2009 444
+G 2009 444
+G 2013 187
+G 2014 181
+G 2014 181
