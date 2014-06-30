@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "822a"
 title: "Personalreglement für die Luzerner Psychiatrie"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/61735/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/61737/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11662"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 822a
 Personalreglement
 für die Luzerner Psychiatrie
-vom 22. November 2007* (Stand 1. Januar 2014)
+vom 22. November 2007* (Stand 1. Juli 2014)
 
 Der Spitalrat der Luzerner Psychiatrie,
 gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006 1,
@@ -113,6 +113,7 @@ Dienstaltersgeschenk
 Die Angestellten erhalten nach 10 und 15 Dienstjahren 5 Arbeitstage, nach 20, 25 und
 35 Dienstjahren 10 Arbeitstage sowie nach 30 und 40 Dienstjahren 20 Arbeitstage besoldeten Urlaub. In Ausnahmefällen kann das Dienstaltersgeschenk im gegenseitigen
 Einvernehmen in Form von Geld ausgerichtet werden.
+
 2
 Die Dienstjahre werden längstens bis zum 65. Altersjahr berücksichtigt. Wurde das
 Arbeitsverhältnis unterbrochen, werden die Dienstjahre vor dem Unterbruch mitgezählt.
@@ -150,7 +151,6 @@ Die Direktorin oder der Direktor wählt auf Amtsdauer eine Fonds-Kommission. Die
 besteht aus je einer Vertretung des Personaldienstes und der Personalkommission sowie
 einer Vertretung des zuständigen Bereichs.
 3
-
 Die Fonds-Kommission begutachtet die Hilfsgesuche und stellt Antrag. Über Gesuche
 um Leistungen bis 10 000 Franken entscheidet die Leitung des Personaldienstes, bis
 50 000 Franken die Direktorin oder der Direktor und über höhere Leistungen der Spitalrat. Die Entscheide werden vom Personaldienst vollzogen.
@@ -224,7 +224,6 @@ Arbeitszeitsaldo
 
 Ein positiver oder negativer Arbeitszeitsaldo errechnet sich aus der Differenz zwischen
 der tatsächlich geleisteten und der täglichen Soll-Arbeitszeit.
-
 2
 
 Der positive Arbeitszeitsaldo darf Ende Jahr 75 Stunden nicht überschreiten. Ein höherer Saldo ist weder vom Dezember auf den Januar übertragbar noch wird er ausbezahlt.
@@ -368,6 +367,7 @@ Die Chefärztinnen und -ärzte können in ihrem Verantwortungsbereich Forschungs
 Beanspruchen sie die betriebliche Infrastruktur und das Personal in grösserem Umfang,
 haben sie die Bewilligung der Direktorin oder des Direktors einzuholen.
 4
+
 Forschungsvorhaben am Menschen unterliegen den Richtlinien der Schweizerischen
 Akademie der Medizinischen Wissenschaften.
 
@@ -486,14 +486,14 @@ Die Chefärztinnen und -ärzte erhalten keine zusätzlichen Vergütungen für ge
 
 2.19 6
 
-2.20 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+2.20 7 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 Für die berufliche Alters-, Hinterlassenen- und Invalidenversicherung der Chefärztinnen
-und -ärzte gelten § 63 des Personalgesetzes und die Verordnung über die Luzerner Pensionskasse vom 11. Mai 1999 7.
+und -ärzte gelten § 63 des Personalgesetzes 8 und das Reglement über die Luzerner Pensionskasse vom 12. Dezember 2013 9.
 
 2.21 Ferien
 1
 
-Die Chefärztinnen und -ärzte haben Anspruch auf 34 Arbeitstage Ferien pro Kalenderjahr. 8
+Die Chefärztinnen und -ärzte haben Anspruch auf 34 Arbeitstage Ferien pro Kalenderjahr. 10
 2
 
 Sie haben den Ferienbezug der Direktorin oder dem Direktor rechtzeitig mitzuteilen.
@@ -502,12 +502,16 @@ Sie haben den Ferienbezug der Direktorin oder dem Direktor rechtzeitig mitzuteil
 Die Luzerner Psychiatrie schliesst für die Tätigkeit der Chefärztinnen und -ärzte und ihrer Mitarbeiterinnen und Mitarbeiter eine Haftpflichtversicherung ab. Darin eingeschlossen ist die Haftpflicht für rechtswidrige Schädigungen aus privatärztlicher Tätigkeit.
 
 6
-7
-8
 
 Aufgehoben durch Änderung vom 21. November 2013, in Kraft seit dem 1. Januar 2014 (G 2013 592).
-SRL Nr. 131
+Fassung gemäss Änderung vom 10. April 2014, in Kraft seit dem 1. Juli 2014 (G 2014 196).
+SRL Nr. 51
+9
+SRL Nr. 135
+10
 Fassung gemäss Änderung vom 21. November 2013, in Kraft seit dem 1. Januar 2014 (G 2013 592).
+7
+8
 
 12
 
@@ -539,7 +543,6 @@ Stellenbeschreibung bleiben vorbehalten.
 Die Co-Chefärztinnen und -ärzte und die Leitenden Ärztinnen und Ärzte sind verantwortlich für die Tätigkeit der ihnen zugeteilten Ärztinnen und Ärzte sowie der Unterassistentinnen und -assistenten.
 
 2
-
 Sie sind verantwortlich für die Tätigkeit des ihnen zugeteilten medizinischen Fachund Hilfspersonals sowie des Pflegepersonals, soweit es sich um medizinische Belange
 handelt.
 
@@ -572,7 +575,6 @@ und der Leitenden Ärztinnen und Ärzte vor der zuständigen Stelle und geben gl
 
 Die Co-Chefärztinnen und -ärzte haben für die Erfüllung ihrer Funktion Anspruch auf
 einen jährlichen festen Grundlohn von 190000 Franken, Indexstand 104,4 Punkte gemäss dem Landesindex der Konsumentenpreise (Mai 2000 = 100).
-
 2
 
 Die Leitenden Ärztinnen und Ärzte haben für die Erfüllung ihrer Funktion Anspruch
@@ -590,7 +592,6 @@ c. die Leistungserwartung.
 
 Die administrativ vorgesetzte Stelle legt mit den Co-Chefärztinnen und -ärzten oder
 den Leitenden Ärztinnen oder Ärzten jährlich die zu erreichenden Ziele schriftlich fest.
-
 3
 
 Ergibt das jährliche Beurteilungs- und Fördergespräch mit der administrativ vorgesetzten Stelle, dass die Co-Chefärztin oder der Co-Chefarzt oder die Leitende Ärztin oder
@@ -614,17 +615,18 @@ wesentlich, kann ihn die Direktorin oder der Direktor anpassen.
 
 3.9 Ferien
 1
-Die Co-Chefärztinnen und -ärzte und die Leitenden Ärztinnen und Ärzte haben Anspruch auf 34 Arbeitstage Ferien pro Kalenderjahr. 9
+
+Die Co-Chefärztinnen und -ärzte und die Leitenden Ärztinnen und Ärzte haben Anspruch auf 34 Arbeitstage Ferien pro Kalenderjahr. 11
 2
 
 Sie haben den Ferienbezug mit der Chefärztin oder dem Chefarzt abzusprechen.
 
-3.10 10 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+3.10 12 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 Die Co-Chefärztinnen und -ärzte und die Leitenden Ärztinnen und Ärzte sind bei der
 Vorsorgestiftung des Verbandes der Schweizerischen Assistenz- und Oberärztinnen und
 -ärzte (VSAO) versichert.
 
-3.11 11 Rechtsverweis
+3.11 13 Rechtsverweis
 Im Übrigen gelten für die Co-Chefärztinnen und -ärzte und die Leitenden Ärztinnen und
 Ärzte die allgemeinen Rechte und Pflichten für Chefärztinnen und -ärzte gemäss den
 Ziffern 2.5, 2.8–2.10, 2.13, 2.17–2.18 und 2.22 des Abschnitts A dieses Anhangs.
@@ -641,14 +643,13 @@ sind Chefärztinnen und -ärzte, Co-Chefärztinnen und -ärzte und Leitende Ärz
 Der Spitalrat erteilt die Bewilligung zur privatärztlichen Tätigkeit. Damit erhalten die
 Bewilligungsinhaberinnen und -inhaber die Befugnis, im Namen und auf Rechnung der
 
-9
+11
+12
+13
 
 Fassung gemäss Änderung vom 21. November 2013, in Kraft seit dem 1. Januar 2014 (G 2013 592).
 Fassung gemäss Änderung vom 15. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 403).
 Fassung gemäss Änderung vom 21. November 2013, in Kraft seit dem 1. Januar 2014 (G 2013 592).
-
-10
-11
 
 Nr. 822a
 
@@ -673,7 +674,6 @@ Räumen, mit den Einrichtungen und dem Personal ihres Zuständigkeitsbereiches a
 Die Gebühren für die medizin-technischen und die ärztlichen Leistungen, die im Zusammenhang mit der privatärztlichen Tätigkeit erbracht werden, stehen dem Betrieb zu.
 Die Bewilligungsinhaberinnen und -inhaber werden für die persönlich erbrachten privatärztlichen Leistungen mit dem variablen Lohn gemäss Abschnitt 2.16 bzw. 3.8 entschädigt. Für die Berechnung der Gebühren gilt das Tarifreglement der Luzerner Psychiatrie.
 6
-
 Die Verwaltung der Luzerner Psychiatrie stellt für alle Leistungen aus der privatärztlichen Tätigkeit Rechnung und besorgt das Inkasso. Die Bewilligungsinhaberinnen und inhaber haben ihr sofort nach Abschluss der Behandlung oder des Gutachtens die erbrachten Leistungen auf dem offiziellen Formular zu melden.
 
 B. Oberärztinnen und -ärzte
@@ -685,10 +685,8 @@ Das Arbeitsverhältnis ist öffentlich-rechtlich im Sinn von § 5 des Personalge
 wird in der Regel durch Wahl und deren Annahme begründet.
 
 2
-
 Das Arbeitsverhältnis ist in der Regel befristet und kann verlängert oder in ein unbefristetes Arbeitsverhältnis umgewandelt werden. Wird das Arbeitsverhältnis nach Ablauf
 von fünf Jahren verlängert, hat es die Wirkung eines unbefristeten Arbeitsverhältnisses.
-
 3
 
 In der Regel gelten die ersten drei Monate des befristeten und des unbefristeten Arbeitsverhältnisses als Probezeit. Die Probezeit entfällt in der Regel bei der Verlängerung
@@ -711,7 +709,7 @@ oder eines Oberarztes beizulegen.
 
 2.2 Besoldung
 Die Besoldung richtet sich nach der Besoldungsordnung für das Staatspersonal vom
-24. Juni 2002 12 sowie der Besoldungsverordnung für das Staatspersonal vom 24. September 2002 13, sofern in diesem Reglement nichts anderes geregelt ist.
+24. Juni 2002 14 sowie der Besoldungsverordnung für das Staatspersonal vom 24. September 2002 15, sofern in diesem Reglement nichts anderes geregelt ist.
 
 2.3 Einreihung und Lohnfestlegung
 1
@@ -729,8 +727,8 @@ können auch in pauschaler Form entrichtet werden.
 Auf den gemäss 2.3 festgelegten Lohn wird aufgrund der längeren Arbeitszeit eine
 Funktionszulage von in der Regel 20 Prozent gewährt.
 
-12
-13
+14
+15
 
 SRL Nr. 73. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
 SRL Nr. 73a. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
@@ -756,7 +754,7 @@ von § 16 Absätze 2 und 3 sowie § 19 Absätze 1–3 nicht zur Anwendung.
 2.7 Arbeitszeit
 1
 
-Die Arbeitszeit und der Pikettdienst richten sich nach den Bestimmungen der Personalverordnung vom 24. September 2002 14 und der Besoldungsverordnung für das
+Die Arbeitszeit und der Pikettdienst richten sich nach den Bestimmungen der Personalverordnung vom 24. September 2002 16 und der Besoldungsverordnung für das
 Staatspersonal, sofern nichts anderes geregelt ist.
 2
 
@@ -765,8 +763,10 @@ Ende Kalenderjahr wird ein Arbeitszeitsaldo in dem Ausmass geschuldet beziehungs
 Woche unterschritten beziehungsweise von 55 Stunden pro Woche übertroffen wird. Die
 Direktorin oder der Direktor kann bezüglich Arbeitszeit Sonderbestimmungen erlassen.
 3
+
 Die allfällige Ausgleichung des positiven oder negativen Arbeitszeitsaldos über die
 Besoldung berechnet sich auf der Basis der allgemeinen wöchentlichen Arbeitszeit.
+
 4
 
 Die individuelle Arbeitszeit richtet sich nach den Dienstplänen.
@@ -783,7 +783,7 @@ der allgemeinen wöchentlichen Arbeitszeit.
 Interne und externe Weiter- und Fortbildungen, die zur Erlangung oder Erhaltung eines
 Facharzttitels notwendig sind, gelten als Arbeitszeit.
 
-14
+16
 
 SRL Nr. 52
 
@@ -856,9 +856,9 @@ Die Lohnveränderung richtet sich nach den Vorgaben des Spitalrates.
 
 2
 
-... 15
+... 17
 
-15
+17
 
 Aufgehoben durch Änderung vom 15. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 403).
 
@@ -891,7 +891,9 @@ Die Direktorin / der Direktor legt die Soll-Arbeitszeit bereichsweise zwischen 4
 Bei Beendigung des Arbeitsverhältnisses ist ein Arbeitszeitsaldo in dem Ausmass geschuldet, um den er die durchschnittliche Jahresarbeitszeit von 42 Stunden pro Woche
 unterschreitet beziehungsweise 50 Stunden pro Woche übertrifft.
 4
+
 Der Wert einer Über- beziehungsweise Minderstunde berechnet sich auf der Basis einer 46-Stunden-Woche.
+
 5
 
 Die individuelle Arbeitszeit richtet sich nach Dienstplänen.
