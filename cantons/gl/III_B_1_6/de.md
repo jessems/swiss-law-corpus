@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III B/1/6"
 title: "Verordnung über die Kindes- und Erwachsenenschutzbehörde"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/1/6/versions/797/show_as_json"
+version: "2014-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/1/6/versions/1404/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7616"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ III B/1/6
 
 Verordnung über die Kindes- und Erwachsenenschutzbehörde
 
-Vom 20.11.2012 (Stand 01.01.2013)
+Vom 20.11.2012 (Stand 01.07.2014)
 
 Der Regierungsrat,
 
@@ -126,49 +126,55 @@ verordnet:
 
 ###### Art. 14 Entschädigung und Spesenersatz
 
-<sup>1</sup> Die KESB legt die Entschädigung und den Spesenersatz der Mandatsträger in der Regel mit der Abnahme des Rechenschaftsberichtes fest.
+<sup>1</sup> Die KESB legt die Entschädigung und den Spesenersatz der Mandatsträger in der Regel mit der Abnahme des Rechenschaftsberichtes fest. \*
 
-<sup>2</sup> Die Entschädigung und der Spesenersatz werden dem verwalteten Vermögen der betreuten Person belastet oder unterstützungspflichtigen Dritten in Rechnung gestellt, soweit dies zumutbar erscheint.
+<sup>1a</sup> Sie kann den Mandatsträgern vor Ablauf der Berichtsperiode Akontozahlungen für die Entschädigung und den Spesenersatz vergüten. \*
 
-<sup>3</sup> Bei Vermögenslosigkeit oder Fehlen von unterstützungspflichtigen Dritten werden die Entschädigung und der Spesenersatz vom Staat getragen. Als vermögenslos gilt eine Person, deren Reinvermögen weniger als 20'000 Franken beträgt.
+<sup>2</sup> Die Entschädigung und der Spesenersatz werden in der Regel dem verwalteten Vermögen der betreuten Person belastet. \*
 
-<sup>4</sup> Bei Schlussberichten zufolge Tod der betreuten Person gilt eine Person als vermögenslos, deren Nachlassvermögen weniger als 10'000 Franken beträgt.
+<sup>3</sup> Liegt das Reinvermögen unter 20'000 Franken oder fehlen unterstützungspflichtige Dritte, trägt der Staat die Entschädigung und den Spesenersatz. \*
+
+<sup>3a</sup> Sind lediglich illiquide Vermögenswerte vorhanden, kann die KESB die Bevorschussung der Entschädigung durch die Staatskasse anordnen. \*
+
+<sup>4</sup> Bei Schlussberichten infolge Todes des Verbeiständeten besteht kein Vermögensfreibetrag. \*
 
 ###### Art. 15 Inhalt der Entschädigung
 
-<sup>1</sup> Die Entschädigung deckt den Aufwand für die den Mandatsträgern zugewiesenen Aufgaben, in der Regel jedoch Folgendes:
+<sup>1</sup> Durch die Entschädigung wird der Aufwand der Mandatsträger für die ihnen zugewiesenen Aufgaben abgegolten. Dies sind in der Regel: \*
 
 - a. die persönliche Betreuung und Kontaktpflege;
 - b. Kontakt zu Dritten (Amtsstellen, Heimen, Schulen, Angehörigen usw.);
 - c. administrative Angelegenheiten, namentlich Anträge für Stipendien, Sozialhilfe und Sozialversicherungen, Ausfüllen der Steuererklärung;
-- d. Mitwirkung bei Inventaraufnahmen;
-- e. Organisation von Haushaltauflösung, Unterkunft usw.;
+- d.–e. \* …
 - f. Rechnungsführung und Berichterstattung.
 
 <sup>2</sup> Werden Teile dieser Aufgaben an Dritte delegiert, kann die KESB entstehende Kosten von der Entschädigung abziehen.
 
-<sup>3</sup> Für Bemühungen, die nicht zu den eigentlichen Aufgaben der Mandatsträger gehören, jedoch notwendig sind, kann separat Rechnung gestellt werden, sofern die Kosten nicht ganz oder anteilsmässig Dritten belastet werden können. Das Entgelt für solche Bemühungen ist vorgängig mit der KESB zu vereinbaren.
+<sup>3</sup> Ausserordentliche Handlungen der Mandatsträger, die nicht zu den ihnen übertragenen Aufgaben gehören, werden nach Aufwand und vorausgegangener Absprache mit der KESB entschädigt (z.B. Haushaltliquidation, Wohnungs- und Arbeitswechsel). \*
 
 ###### Art. 16 Höhe der Entschädigung
 
-<sup>1</sup> Die Mandatsträger erhalten für die Mandatsführung eine Entschädigungspauschale je nach Umfang und Komplexität der Aufgabe, mindestens 100 Franken, höchstens 2250 Franken pro Jahr.
+<sup>1</sup> Die Mandatsträger erhalten für die Mandatsführung folgende jährliche Entschädigungspauschalen: \*
 
-<sup>2</sup> Mandatsträgern, die einen ausgewiesenen und notwendigen Mehraufwand nachweisen, kann die KESB eine zusätzliche Entschädigung ausrichten.
+- a. \* Kategorie A
+- b. \* Kategorie B
+- c. \* Kategorie C
+- d. \* Kategorie D
+- e. \* Kategorie E
+
+<sup>2</sup> … \*
 
 <sup>3</sup> Sind mit der Mandatsführung Aufgaben verbunden, die spezifische Fachkenntnisse erfordern, kann die KESB für diese Tätigkeiten zum Voraus einen Stundenansatz vereinbaren. Die Entschädigung erfolgt in diesen Fällen nach Aufwand und aufgrund einer detaillierten Rechnung.
 
 <sup>4</sup> Die Entschädigungen werden in der Regel pro rata auf ganze Monate berechnet.
 
-<sup>5</sup> Sozialorganisationen, welche Fachpersonen für die Mandatsübernahme zur Verfügung stellen, erhalten zusätzlich zur Entschädigungspauschale:
-
-- a. eine Eröffnungspauschale von 500 Franken/Mandat oder eine Übernahmepauschale von 250 Franken/Mandat;
-- b. Sockelbeitrag zwischen 1000 Franken und 34'000 Franken, der je nach Anzahl Mandate mittels Leistungsvereinbarung vorgängig vereinbart wird.
+<sup>5</sup> Ordnet die KESB bei der Errichtung einer Beistandschaft oder bei einem Mandatsträgerwechsel eine Inventaraufnahme an, spricht sie dem Mandatsträger bei der Genehmigung des Inventars eine Eröffnungspauschale in Höhe von maximal 500 Franken zu. \*
 
 ###### Art. 17 Spesen
 
-<sup>1</sup> Spesen werden in der Regel nach effektivem und belegtem Aufwand entschädigt. Auf Antrag kann auch eine Pauschale vergütet werden.
+<sup>1</sup> Spesen werden nach effektivem und belegtem Aufwand entschädigt. Übersteigen die Spesen 200 Franken pro Jahr, ist dies vorgängig mit der KESB abzusprechen. \*
 
-<sup>2</sup> Für Reisen werden die Fahrspesen für die Bahn 2. Klasse vergütet. Bei Benützung eines privaten Motorfahrzeugs werden 60 Rappen pro Kilometer vergütet.
+<sup>2</sup> Für Reisen werden die Fahrspesen für die Bahn 2. Klasse vergütet. Bei Benützung eines privaten Motorfahrzeugs werden 0.70 Franken pro Kilometer vergütet. \*
 
 # 6. Weitere Regelungen
 
@@ -197,9 +203,53 @@ SBE XII/5
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 20.11.2012 | 01.01.2013 | Erlass | Erstfassung | SBE XII/5 |
+| 22.04.2014 | 01.07.2014 | Art. 14 Abs. 1 | geändert | SBE 2014 13 |
+| 22.04.2014 | 01.07.2014 | Art. 14 Abs. 1a | eingefügt | SBE 2014 13 |
+| 22.04.2014 | 01.07.2014 | Art. 14 Abs. 2 | geändert | SBE 2014 13 |
+| 22.04.2014 | 01.07.2014 | Art. 14 Abs. 3 | geändert | SBE 2014 13 |
+| 22.04.2014 | 01.07.2014 | Art. 14 Abs. 3a | eingefügt | SBE 2014 13 |
+| 22.04.2014 | 01.07.2014 | Art. 14 Abs. 4 | geändert | SBE 2014 13 |
+| 22.04.2014 | 01.07.2014 | Art. 15 Abs. 1 | geändert | SBE 2014 13 |
+| 22.04.2014 | 01.07.2014 | Art. 15 Abs. 1, d. | aufgehoben | SBE 2014 13 |
+| 22.04.2014 | 01.07.2014 | Art. 15 Abs. 1, e. | aufgehoben | SBE 2014 13 |
+| 22.04.2014 | 01.07.2014 | Art. 15 Abs. 3 | geändert | SBE 2014 13 |
+| 22.04.2014 | 01.07.2014 | Art. 16 Abs. 1 | geändert | SBE 2014 13 |
+| 22.04.2014 | 01.07.2014 | Art. 16 Abs. 1, a. | eingefügt | SBE 2014 13 |
+| 22.04.2014 | 01.07.2014 | Art. 16 Abs. 1, b. | eingefügt | SBE 2014 13 |
+| 22.04.2014 | 01.07.2014 | Art. 16 Abs. 1, c. | eingefügt | SBE 2014 13 |
+| 22.04.2014 | 01.07.2014 | Art. 16 Abs. 1, d. | eingefügt | SBE 2014 13 |
+| 22.04.2014 | 01.07.2014 | Art. 16 Abs. 1, e. | eingefügt | SBE 2014 13 |
+| 22.04.2014 | 01.07.2014 | Art. 16 Abs. 2 | aufgehoben | SBE 2014 13 |
+| 22.04.2014 | 01.07.2014 | Art. 16 Abs. 5 | geändert | SBE 2014 13 |
+| 22.04.2014 | 01.07.2014 | Art. 16 Abs. 5, a. | aufgehoben | SBE 2014 13 |
+| 22.04.2014 | 01.07.2014 | Art. 16 Abs. 5, b. | aufgehoben | SBE 2014 13 |
+| 22.04.2014 | 01.07.2014 | Art. 17 Abs. 1 | geändert | SBE 2014 13 |
+| 22.04.2014 | 01.07.2014 | Art. 17 Abs. 2 | geändert | SBE 2014 13 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.11.2012 | 01.01.2013 | Erstfassung | SBE XII/5 |
+| Art. 14 Abs. 1 | 22.04.2014 | 01.07.2014 | geändert | SBE 2014 13 |
+| Art. 14 Abs. 1a | 22.04.2014 | 01.07.2014 | eingefügt | SBE 2014 13 |
+| Art. 14 Abs. 2 | 22.04.2014 | 01.07.2014 | geändert | SBE 2014 13 |
+| Art. 14 Abs. 3 | 22.04.2014 | 01.07.2014 | geändert | SBE 2014 13 |
+| Art. 14 Abs. 3a | 22.04.2014 | 01.07.2014 | eingefügt | SBE 2014 13 |
+| Art. 14 Abs. 4 | 22.04.2014 | 01.07.2014 | geändert | SBE 2014 13 |
+| Art. 15 Abs. 1 | 22.04.2014 | 01.07.2014 | geändert | SBE 2014 13 |
+| Art. 15 Abs. 1, d. | 22.04.2014 | 01.07.2014 | aufgehoben | SBE 2014 13 |
+| Art. 15 Abs. 1, e. | 22.04.2014 | 01.07.2014 | aufgehoben | SBE 2014 13 |
+| Art. 15 Abs. 3 | 22.04.2014 | 01.07.2014 | geändert | SBE 2014 13 |
+| Art. 16 Abs. 1 | 22.04.2014 | 01.07.2014 | geändert | SBE 2014 13 |
+| Art. 16 Abs. 1, a. | 22.04.2014 | 01.07.2014 | eingefügt | SBE 2014 13 |
+| Art. 16 Abs. 1, b. | 22.04.2014 | 01.07.2014 | eingefügt | SBE 2014 13 |
+| Art. 16 Abs. 1, c. | 22.04.2014 | 01.07.2014 | eingefügt | SBE 2014 13 |
+| Art. 16 Abs. 1, d. | 22.04.2014 | 01.07.2014 | eingefügt | SBE 2014 13 |
+| Art. 16 Abs. 1, e. | 22.04.2014 | 01.07.2014 | eingefügt | SBE 2014 13 |
+| Art. 16 Abs. 2 | 22.04.2014 | 01.07.2014 | aufgehoben | SBE 2014 13 |
+| Art. 16 Abs. 5 | 22.04.2014 | 01.07.2014 | geändert | SBE 2014 13 |
+| Art. 16 Abs. 5, a. | 22.04.2014 | 01.07.2014 | aufgehoben | SBE 2014 13 |
+| Art. 16 Abs. 5, b. | 22.04.2014 | 01.07.2014 | aufgehoben | SBE 2014 13 |
+| Art. 17 Abs. 1 | 22.04.2014 | 01.07.2014 | geändert | SBE 2014 13 |
+| Art. 17 Abs. 2 | 22.04.2014 | 01.07.2014 | geändert | SBE 2014 13 |
