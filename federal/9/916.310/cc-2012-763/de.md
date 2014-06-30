@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/763"
 title: "Verordnung vom 31. Oktober 2012 über die Tierzucht (Tierzuchtverordnung, TZV)"
 short: "TZV"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/763/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-763-20140101-de-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/763/20140701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-763-20140701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ Verordnung
 916.310
 
 (Tierzuchtverordnung, TZV)
-vom 31. Oktober 2012 (Stand am 1. Januar 2014)
+vom 31. Oktober 2012 (Stand am 1. Juli 2014)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 144 Absatz 2, 146 und 177 des Landwirtschaftsgesetzes
-vom 29. April 19981,
+gestützt auf die Artikel 144 Absatz 2, 146, 147a Absatz 2 und 177
+des Landwirtschaftsgesetzes vom 29. April 19981,2
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -74,19 +74,22 @@ c.
 Zuchtwertschätzung: ein nach den geltenden Regeln der Tierzucht wissenschaftlich anerkanntes statistisches Verfahren zur Schätzung des genetischen
 Wertes eines Tieres im Vergleich zu Tieren derselben Population;
 
-d.
-
-genetische Bewertung: vereinfachtes Verfahren zur Schätzung des Zuchtwertes eines Tieres im Vergleich zu einer Referenzpopulation;
-
 AS 2012 6407
 1
 SR 910.1
+2
+Fassung gemäss Ziff. I der V vom 21. Mai 2014, in Kraft seit 1. Juli 2014
+(AS 2014 1687).
 
 1
 
 916.310
 
 Landwirtschaftliche Produktion
+
+d.
+
+genetische Bewertung: vereinfachtes Verfahren zur Schätzung des Zuchtwertes eines Tieres im Vergleich zu einer Referenzpopulation;
 
 e.
 
@@ -147,9 +150,14 @@ Fristen, Stichtage und Referenzperioden
 Stichtage und Referenzperioden sind in Anhang 1 festgelegt.
 2 Das Bundesamt für Landwirtschaft (BLW) kann Anhang 1 ändern.
 
+2
+
+Tierzuchtverordnung
+
+916.310
+
 2. Abschnitt:
-Anerkennung von Zuchtorganisationen und
-privaten Zuchtunternehmen
+Anerkennung von Organisationen und Zuchtunternehmen3
 Art. 5
 
 Voraussetzungen
@@ -157,14 +165,11 @@ Voraussetzungen
 1 Als Zuchtorganisation für jede einzelne betreute Rasse oder Zuchtpopulation der
 
 Rindvieh-, Schweine-, Schaf- und Ziegengattung sowie für Equiden, Wasserbüffel,
-2
-
-Tierzuchtverordnung
-
-916.310
-
 Kaninchen, Geflügel, Neuweltkameliden und Honigbienen wird eine Organisation
 anerkannt, die:
+
+3
+
 a.
 
 eine Selbsthilfeorganisation ist und sich aus aktiven Züchterinnen und Züchtern zusammensetzt;
@@ -225,6 +230,15 @@ l.
 
 im Falle der Führung eines Filialherdebuches die Grundsätze der Organisation einhält, die das Herdebuch über den Ursprung der Equidenrasse führt.
 
+Fassung gemäss Ziff. I der V vom 21. Mai 2014, in Kraft seit 1. Juli 2014
+(AS 2014 1687).
+
+3
+
+916.310
+
+Landwirtschaftliche Produktion
+
 2 Eine
 
 Organisation wird nicht als Zuchtorganisation für eine bestimmte Rasse
@@ -234,15 +248,18 @@ Zuchtprogrammes einer bestehenden Organisation gefährden könnte.
 
 3 Als Organisation zur Durchführung von Projekten zur Erhaltung von Schweizer
 
-Rassen wird eine Organisation anerkannt, welche die Voraussetzungen nach
-Absatz 1 Buchstaben b, c und j erfüllt.
+Rassen wird eine Organisation anerkannt, die:
+a.
 
-3
+die Voraussetzungen nach Absatz 1 Buchstaben b, c und j erfüllt; oder
 
-916.310
+b.
+
+die Voraussetzungen nach Absatz 1 Buchstaben b und j erfüllt und in deren
+Statuten oder Stiftungsurkunde die Erhaltung gefährdeter Schweizer Rassen
+festgehalten ist.4
+
 Art. 6
-
-Landwirtschaftliche Produktion
 
 Voraussetzungen für Zuchtorganisationen und private
 Zuchtunternehmen mit Registern für hybride Zuchtschweine
@@ -304,7 +321,19 @@ jeden Zuchtverein und jede Zuchtgenossenschaft, sofern Kollektivmitgliedschaften
 
 eine Zuchtorganisation, die in einem Herdebuch neben reinrassigen auch
 hybride Zuchtschweine führt, gilt Artikel 5.
+
+4
+
+4
+
+Fassung gemäss Ziff. I der V vom 21. Mai 2014, in Kraft seit 1. Juli 2014
+(AS 2014 1687).
+
+Tierzuchtverordnung
+
 Art. 7
+
+916.310
 
 Herdebuchführung
 
@@ -320,13 +349,6 @@ typische Rassenmerkmale aufweisen, eingetragen werden.
 Qualitätsstufen entsprechend ihrer Abstammung, Identifikation und Leistung
 getrennt eingetragen werden.
 4 Erkannte Erbfehlerträger sind als solche zu bezeichnen.
-
-4
-
-Tierzuchtverordnung
-
-916.310
-
 5 Die Zuchtorganisationen haben in einem Reglement festzulegen, wie das Herde-
 
 buch zu führen ist. Das Reglement muss mindestens Bestimmungen enthalten über:
@@ -389,6 +411,12 @@ d.
 
 die Zulassungsbedingungen;
 
+5
+
+916.310
+
+Landwirtschaftliche Produktion
+
 e.
 
 die Prüftermine, die Prüfdauer und die Zeitperiode, in welcher die Leistungsprüfung durchgeführt wird;
@@ -416,13 +444,6 @@ Zuchtwertschätzungen
 1 Die Zuchtwertschätzungen müssen nach den geltenden Regeln der Tierzucht wis-
 
 senschaftlich vertretbar sein.
-
-5
-
-916.310
-
-Landwirtschaftliche Produktion
-
 2 Zuchtorganisationen, Zuchtorganisationen für hybride Zuchtschweine und private
 
 Zuchtunternehmen für hybride Zuchtschweine haben in ihren Reglementen festzulegen:
@@ -464,6 +485,9 @@ Vergleichsdurchschnitt auszudrücken.
 3 Zuchtorganisationen, Zuchtorganisationen für hybride Zuchtschweine und private
 
 Zuchtunternehmen für hybride Zuchtschweine haben in ihren Reglementen festzulegen:
+
+6
+
 a.
 
 die Art und den Umfang der genetischen Bewertung;
@@ -488,7 +512,11 @@ f.
 
 die Publikationsbedingungen und die Bekanntgabe der Ergebnisse der genetischen Bewertung an ihre Mitglieder.
 
+Tierzuchtverordnung
+
 Art. 11
+
+916.310
 
 Verfahren
 
@@ -506,15 +534,7 @@ Art. 12
 Ausdehnung des Tätigkeitsgebiets einer anerkannten
 Zuchtorganisation
 
-Eine schweizerische Zuchtorganisation, die ihr Tätigkeitsgebiet auf einen Mitgliedstaat der Europäischen Union (EU) ausdehnen will, muss dem BLW ein entspre-
-
-6
-
-Tierzuchtverordnung
-
-916.310
-
-chendes Gesuch stellen. Das BLW lädt die zuständige Behörde des Mitgliedstaates
+Eine schweizerische Zuchtorganisation, die ihr Tätigkeitsgebiet auf einen Mitgliedstaat der Europäischen Union (EU) ausdehnen will, muss dem BLW ein entsprechendes Gesuch stellen. Das BLW lädt die zuständige Behörde des Mitgliedstaates
 zur Stellungnahme ein und gibt ihr eine Frist von zwei Monaten.
 Art. 13
 
@@ -551,7 +571,13 @@ der Schweiz tätig sind.
 Art. 14
 1 Im Rahmen der bewilligten Kredite können die anerkannten Zuchtorganisationen
 
-für folgende züchterische Massnahmen bei Tieren der Rindvieh-, Schweine-, Schafund Ziegengattung sowie bei Equiden, Wasserbüffeln, Kaninchen, Geflügel, Neuweltkameliden und Honigbienen mit Beiträgen zugunsten der Züchterinnen und
+für folgende züchterische Massnahmen bei Tieren der Rindvieh-, Schweine-, Schafund Ziegengattung sowie bei Equiden, Wasserbüffeln, Kaninchen, Geflügel, Neu7
+
+916.310
+
+Landwirtschaftliche Produktion
+
+weltkameliden und Honigbienen mit Beiträgen zugunsten der Züchterinnen und
 Züchter unterstützt werden:
 a.
 
@@ -571,12 +597,6 @@ schweine führen oder einrichten, sowie ausländische Zuchtorganisationen.
 3 Das BLW veröffentlicht die ausgerichteten Beiträge je Zuchtorganisation und je
 
 Massnahme.
-
-7
-
-916.310
-
-Landwirtschaftliche Produktion
 
 4. Abschnitt: Beiträge für die Tierzucht
 Art. 15
@@ -600,7 +620,7 @@ Exterieurbeurteilung (lineare Beschreibung und Einstufung)
 
 9.00 Franken
 
-c.
+c.5
 
 Milchprobe nach ICAR-Methode A4
 
@@ -625,6 +645,11 @@ Fleischleistungsprüfung nach ICAR
 
 26.00 Franken
 
+g.6 Erstdiagnose bei der Gesundheitsleistungsprüfung
+nach ICAR
+
+1.00 Franken
+
 3 Beiträge
 
 für die Exterieurbeurteilung werden für eine gemäss internationalem
@@ -633,6 +658,12 @@ Standard durchgeführte Methode der linearen Beschreibung und Einstufung ausgeri
 4 Der halbe Beitrag je Milchprobe wird ausgerichtet für Kühe in Herdebuchbetrie-
 
 ben:
+
+5
+6
+
+8
+
 a.
 
 die Nichtherdebuchtiere sind; oder
@@ -641,12 +672,28 @@ b.
 
 bei denen die Milchleistungsprüfung ohne Erhebung des Gehalts durchgeführt wird.
 
+Fassung gemäss Ziff. I der V vom 21. Mai 2014, in Kraft seit 1. Juli 2014
+(AS 2014 1687).
+Eingefügt durch Ziff. I der V vom 21. Mai 2014, in Kraft seit 1. Juli 2014
+(AS 2014 1687).
+
+916.310
+
+Tierzuchtverordnung
+
 5 Kein Beitrag für Milchproben wird ausgerichtet für Kühe in Herdebuchbetrieben,
 
 für die Absatz 4 Buchstaben a und b zutrifft.
 6 Der Beitrag je Milchprobe im Rahmen der Milchleistungsprüfung wird für jede
 
 Kuh eines Herdebuchbetriebs nach Abschluss der Laktation ausgerichtet.
+7 Der ausgerichtete Beitrag je Milchprobe nach Absatz 2 Buchstabe c berechnet sich
+
+aufgrund der Anzahl der Milchproben, für die ein Gesuch gestellt wurde, multipliziert mit dem Ansatz nach Absatz 2 Buchstabe c, abzüglich der Summe der Beiträge
+für Erstdiagnosen nach Absatz 2 Buchstabe g, dividiert durch die Anzahl Milchproben.7
+8 Es werden für maximal drei Erstdiagnosen bei der Gesundheitsleistungsprüfung je
+Tier und Referenzperiode Beiträge ausgerichtet.8
+
 Art. 16
 
 Beiträge für die Equidenzucht
@@ -675,9 +722,6 @@ Hengstleistungsprüfung im Feld
 3 Für identifizierte und im Herdebuch eingetragene Fohlen wird ein Beitrag ausge-
 
 richtet, sofern sie:
-
-8
-
 a.
 
 höchstens ein Jahr alt und die Eltern und Grosseltern im Herdebuch eingetragen oder vermerkt sind;
@@ -686,11 +730,7 @@ b.
 
 Nachkommen von Hengsten sind, die im Verband als Zuchthengste zugelassen sind; und
 
-Tierzuchtverordnung
-
 c.
-
-916.310
 
 in der Tierverkehrsdatenbank registriert sind.
 
@@ -702,6 +742,9 @@ ausgerichtet.
 
 richtet.
 6 Der Beitrag für Hengstleistungsprüfungen im Feld wird ausgerichtet, wenn:
+
+7
+8
 
 a.
 
@@ -715,7 +758,17 @@ c.
 
 nur einzelne Zuchthengste selektiert werden; und
 
+Eingefügt durch Ziff. I der V vom 21. Mai 2014, in Kraft seit 1. Juli 2014
+(AS 2014 1687).
+Eingefügt durch Ziff. I der V vom 21. Mai 2014, in Kraft seit 1. Juli 2014
+(AS 2014 1687).
+
+9
+
+916.310
 d.
+
+Landwirtschaftliche Produktion
 
 eine Vorselektion und eine abschliessende Leistungsprüfung in einem ununterbrochenen Durchgang durchgeführt werden.
 
@@ -789,13 +842,6 @@ höchstens 500 000 Franken ausgerichtet.
 4 Führt die anerkannte Zuchtorganisation keine Zuchtwertschätzung durch, so wird
 
 die Hälfte des Beitrags je Herdebuchtier ausgerichtet.
-
-9
-
-916.310
-
-Landwirtschaftliche Produktion
-
 5 Der
 
 Beitrag für Stationsprüfungen wird ausgerichtet, sofern die Erhebung der
@@ -821,6 +867,13 @@ freie Prüfgruppen mit definiertem Prüfprogramm für Nichtherdebuchtiere.
 6 Der halbe Beitrag je Stationsprüfung wird ausgerichtet für freie Prüfgruppen mit
 
 einem definierten Prüfprogramm.
+
+10
+
+Tierzuchtverordnung
+
+916.310
+
 7 Die
 
 Feldprüfung für Ebergeruch umfasst mindestens die Bestimmung von
@@ -894,13 +947,6 @@ Aufzuchtleistungsprüfung
 3 Der halbe Beitrag je Milchprobe wird für Ziegen und Milchschafe in Herdebuch-
 
 betrieben ausgerichtet:
-
-10
-
-Tierzuchtverordnung
-
-916.310
-
 a.
 
 die Nichtherdebuchtiere sind; oder
@@ -920,7 +966,13 @@ ausgerichtet.
 
 gewicht praxisüblich erhoben wird und zwischen dem 35. und dem 45. Lebenstag
 mindestens eine Kontrollwägung erfolgt.
+
+11
+
+916.310
 Art. 20
+
+Landwirtschaftliche Produktion
 
 Beiträge für die Neuweltkamelidenzucht
 
@@ -993,13 +1045,6 @@ A-Belegstationen.
 5 Für ein und dieselbe Königin und für ein Vatervolk wird nur einmal ein Beitrag für
 
 die Bestimmung der Rassenreinheit ausgerichtet.
-
-11
-
-916.310
-
-Landwirtschaftliche Produktion
-
 6 Der Beitrag für eine Belegstationen A wird ausgerichtet, wenn im Beitragsjahr je
 
 Drohnenvolk mindestens 20 und höchstens 100 Jungköniginnen auf die Belegstation
@@ -1015,6 +1060,13 @@ Gemeinsame Bestimmungen
 kannte Zuchtorganisation werden nicht ausgerichtet. Ausgenommen sind Beiträge an
 Zuchtorganisationen von Schweizer Rassen. Führen Organisationen oder Unternehmen Zuchtmassnahmen im Auftrag einer oder mehrerer anerkannten Zuchtorganisationen aus, so gilt die Mindestbeitragsgrenze 50 000 Franken für jede einzelne
 anerkannte Zuchtorganisation.
+
+12
+
+Tierzuchtverordnung
+
+916.310
+
 2 Genügt der bewilligte Kredit oder der Höchstbetrag je Tierkategorie nach den
 
 Artikeln 15–21 nicht zur Ausrichtung der einzelnen Beiträge für züchterische Massnahmen, so kürzt das BLW die Beiträge.
@@ -1024,11 +1076,11 @@ dem Beitragsjahr vorangehenden Jahres die geschätzte Anzahl Herdebuchtiere,
 Leistungsprüfungen sowie identifizierte und im Herdebuch eingetragene Fohlen für
 die Beiträge nach den Artikeln 15–21. Das BLW veröffentlicht die gemeldeten
 Zahlen.
-4 Züchterische Massnahmen dürfen nur für Tiere abgerechnet werden, dessen Ei-
+4 Züchterische Massnahmen dürfen nur für Tiere abgerechnet werden, deren Eigen-
 
-gentümerin oder Eigentümer im Beitragsjahr Aktivmitglied (Einzelmitgliedschaft
-oder Kollektivmitgliedschaft) der anerkannten Zuchtorganisation ist und Wohnsitz
-in der Schweiz oder im Fürstentum Liechtenstein hat.
+tümerin oder Eigentümer im Beitragsjahr Aktivmitglied (Einzelmitgliedschaft oder
+Kollektivmitgliedschaft) der anerkannten Zuchtorganisation ist und Wohnsitz in der
+Schweiz oder im Fürstentum Liechtenstein hat.9
 5 Eine züchterische Massnahme darf je Tier und je Jahr nur einmal abgerechnet
 
 werden.
@@ -1044,8 +1096,6 @@ die einen Blutanteil von 87,5 Prozent oder mehr der entsprechenden Rasse
 aufweisen.
 
 7 Zusätzlich zu den Anforderungen nach Absatz 6 müssen:
-
-12
 
 a.
 
@@ -1068,10 +1118,6 @@ e.
 
 Neuweltkameliden mindestens 8 Monate alt sein.
 
-Tierzuchtverordnung
-
-916.310
-
 8 Herdebuchtiere, welche die Anforderungen nach den Absätzen 6 und 7 nicht er-
 
 füllen, erhalten den halben Beitrag:
@@ -1088,6 +1134,17 @@ wenn sie mit unvollständiger Abstammung neu ins Herdebuch aufgenommen werden.
 keine züchterische Tätigkeit, keine Geburt oder keine Belegung oder Besamung
 ausgewiesen ist, so wird kein Beitrag je Herdebuchtier ausgerichtet.
 
+9
+
+Fassung gemäss Ziff. I der V vom 21. Mai 2014, in Kraft seit 1. Juli 2014
+(AS 2014 1687).
+
+13
+
+916.310
+
+Landwirtschaftliche Produktion
+
 5. Abschnitt: Beiträge zur Erhaltung der Schweizer Rassen
 Art. 23
 
@@ -1097,6 +1154,8 @@ Beiträge zur Erhaltung von Schweizer Rassen
 
 Jahr ausgerichtet. Zusätzlich können nicht ausgeschöpfte Mittel nach Artikel 25
 verwendet werden.
+1bis An anerkannte Organisationen nach Artikel 5 Absatz 3 Buchstabe b werden pro
+Jahr höchstens 150 000 Franken ausgerichtet.10
 2 Als Schweizer Rasse gilt eine Rasse:
 
 a.
@@ -1133,33 +1192,39 @@ Beiträge zur Erhaltung der Freibergerrasse
 1 160 000 Franken pro Jahr ausgerichtet.
 2 Der Beitrag beträgt 500 Franken je Stute mit Fohlen bei Fuss. Genügt der Höchst-
 
-beitrag von 1 160 000 Franken pro Jahr nicht, so wird der Beitrag je Stute mit Fohlen bei Fuss vom Schweizerischen Freibergerverband2 entsprechend gekürzt.
-
-2
-
-Ausdruck gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3975). Die Anpassung wurde im ganzen Text vorgenommen.
-
-13
-
-916.310
-
-Landwirtschaftliche Produktion
-
+beitrag von 1 160 000 Franken pro Jahr nicht, so wird der Beitrag je Stute mit Fohlen bei Fuss vom Schweizerischen Freibergerverband11 entsprechend gekürzt.
 3 Zu Beiträgen berechtigen im Herdebuch eingetragene, tierschutzkonform gehaltene
 
 Stuten mit einem im Beitragsjahr identifizierten und im Herdebuch eingetragenen
-sowie in der Tierverkehrsdatenbank registrierten Fohlen, das von einem im Herdebuch der Freibergerrasse eingetragenen Hengst abstammt.3
+sowie in der Tierverkehrsdatenbank registrierten Fohlen, das von einem im Herdebuch der Freibergerrasse eingetragenen Hengst abstammt.12
 4 Züchterinnen und Züchter müssen die Gesuche beim Schweizerischen Freiberger-
 
 verband einreichen.
+
+10
+11
+12
+
+14
+
+Eingefügt durch Ziff. I der V vom 21. Mai 2014, in Kraft seit 1. Juli 2014
+(AS 2014 1687).
+Ausdruck gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3975). Die Anpassung wurde im ganzen Text vorgenommen.
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3975).
+
+Tierzuchtverordnung
+
+916.310
+
 5 Der Schweizerische Freibergerverband entscheidet über die Beitragsberechtigung
 
 und richtet die Beiträge direkt oder über die jeweilige Pferdezuchtgenossenschaft an
 die Züchterin oder den Züchter aus. Die Pferdezuchtgenossenschaft muss die Beiträge innerhalb von 30 Arbeitstagen weiterleiten. Anhand einer Liste der beitragsberechtigten Stuten mit Fohlen bei Fuss stellt der Verband dem BLW die Beiträge in
 Rechnung. Der Verband zieht für die Kontrolle der tierschutzkonformen Haltung die
 Kantone oder die von diesen beigezogenen Organisationen bei; die Kontrolle richtet
-sich nach der Verordnung vom 23. Oktober 20134 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben.5
+sich nach der Verordnung vom 23. Oktober 201313 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben.14
 6 Der Schweizerische Freibergerverband meldet dem BLW bis zum 31. Oktober des
 
 dem Beitragsjahr vorangehenden Jahres die geschätzte Anzahl Stuten, für die Beiträge ausgerichtet werden sollen.
@@ -1182,29 +1247,17 @@ sowie deren Samen, unbefruchtete Eizellen und Embryonen müssen beim Inverkehrbr
 2 Weibliche Zuchttiere sowie unbefruchtete Eizellen und Embryonen müssen beim
 
 Wechsel der Besitzerin oder des Besitzers im Inland nur auf Verlangen der Abnehmerin oder des Abnehmers von einem Abstammungsausweis begleitet sein.
-3
-4
-5
-
-14
-
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3975).
-SR 910.15
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3975).
-
-Tierzuchtverordnung
-
 Art. 27
-
-916.310
 
 Abstammungsausweis für Zuchttiere der Rindvieh-, Schweine-,
 Schaf- und Ziegengattung
 
 Der Abstammungsausweis für Zuchttiere der Rindvieh-, Schweine-, Schaf- und
 Ziegengattung muss folgende Angaben enthalten:
+
+13
+14
+
 a.
 
 Name und Adresse der für die Führung des Herdebuches zuständigen Stelle;
@@ -1212,6 +1265,16 @@ Name und Adresse der für die Führung des Herdebuches zuständigen Stelle;
 b.
 
 Bezeichnung des Herdebuches;
+
+SR 910.15
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3975).
+
+15
+
+916.310
+
+Landwirtschaftliche Produktion
 
 c.
 
@@ -1274,9 +1337,11 @@ Art. 28
 Abstammungsausweis für Zuchttiere von Equiden
 
 Der Abstammungsausweis für Zuchttiere von Equiden ist Teil des Equidenpasses. Er
-muss zusätzlich zu den Angaben im Equidenpass nach Artikel 15d der Tierseuchenverordnung vom 27. Juni 19956 folgende Daten enthalten:
+muss zusätzlich zu den Angaben im Equidenpass nach Artikel 15d der Tierseuchenverordnung vom 27. Juni 199515 folgende Daten enthalten:
 
-6
+15
+
+16
 
 a.
 
@@ -1299,14 +1364,6 @@ e.
 
 Herdebuchkategorie;
 
-SR 916.401
-
-15
-
-916.310
-
-Landwirtschaftliche Produktion
-
 f.
 
 Abstammung: Herdebuchnummern und/oder UELN der Eltern und Grosseltern;
@@ -1323,7 +1380,13 @@ i.
 
 Ergebnisse der Leistungsprüfungen, falls vorhanden.
 
+SR 916.401
+
+Tierzuchtverordnung
+
 Art. 29
+
+916.310
 
 Abstammungsausweis für Samen und unbefruchtete Eizellen von
 Zuchttieren der Rindvieh-, Schweine-, Schaf- und Ziegengattung
@@ -1368,12 +1431,6 @@ ET-Zentrums sowie der Abnehmerin oder des Abnehmers.
 muss dies klar aus der Bescheinigung hervorgehen. Alle Embryonen in einem
 Behälter müssen vom selben Muttertier stammen.
 
-16
-
-Tierzuchtverordnung
-
-916.310
-
 8. Abschnitt:
 Einfuhr von Zucht- und Nutztieren sowie von Samen von Stieren
 im Rahmen der Zollkontingente
@@ -1382,19 +1439,29 @@ Art. 31
 Ausnahmen von der Generaleinfuhrbewilligung
 
 Tiere aus Übersiedlungs-, Ausstattungs- und Erbschaftsgut nach den Artikeln 14–16
-der Zollverordnung vom 1. November 20067 können ohne Generaleinfuhrbewilligung eingeführt werden.
+der Zollverordnung vom 1. November 200616 können ohne Generaleinfuhrbewilligung eingeführt werden.
+
+16
+
+SR 631.01
+
+17
+
+916.310
 Art. 32
+
+Landwirtschaftliche Produktion
 
 Zuteilung der Kontingentsanteile
 
 1 Kontingentsanteile für Tiere der Schweine-, Schaf- und Ziegengattung werden in
 
-der Reihenfolge des Eingangs der Gesuche beim BLW zugeteilt.8
+der Reihenfolge des Eingangs der Gesuche beim BLW zugeteilt.17
 2 Das Zollkontingent für Tiere der Rindviehgattung wird versteigert. 70 Prozent der
 
 Kontingentsanteile werden vor Beginn der Kontingentsperiode und 30 Prozent im
 ersten Halbjahr der Kontingentsperiode versteigert.
-Art. 339
+Art. 3318
 
 Einfuhr von Samen von Stieren
 
@@ -1406,10 +1473,6 @@ der Kontingentsanteile für Tiere der Schweine-, Schaf- und
 Ziegengattung
 
 1 Kontingentsanteile werden nur zugeteilt für:
-
-7
-8
-9
 
 a.
 
@@ -1428,18 +1491,6 @@ Nutztiere, für die im Herkunftsland keine Zuchtorganisation anerkannt ist,
 zur wissenschaftlichen Forschung, zur Erhaltung gefährdeter Rassen oder
 zum Bestandesaufbau von bisher in der Schweiz nicht gehaltenen Rassen.
 
-SR 631.01
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3975).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3975).
-
-17
-
-916.310
-
-Landwirtschaftliche Produktion
-
 2 Gitzi und Lämmer bei Fuss bis zum Alter von 14 Tagen können ohne Anrechnung
 
 an das Zollkontingent zum Kontingentszollansatz eingeführt werden, wenn sie
@@ -1447,6 +1498,12 @@ nachweislich vom importierten Muttertier abstammen.
 3 Mit dem Gesuch um einen Kontingentsanteil müssen beim BLW eingereicht wer-
 
 den:
+
+17
+18
+
+18
+
 a.
 
 eine Kopie des Abstammungsausweises des Zuchttieres;
@@ -1460,6 +1517,15 @@ c.
 
 ein schriftlicher Nachweis für das Alter und die Abstammung der Jungtiere
 nach Absatz 2.
+
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3975).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3975).
+
+Tierzuchtverordnung
+
+916.310
 
 4 Das BLW entscheidet über die Richtigkeit der Ausweise und Nachweise und teilt
 
@@ -1484,7 +1550,7 @@ Rindviehgattung im Zollkontingent zu.
 5 Zucht- und Nutztiere können nur innerhalb des Zollkontingents eingeführt werden,
 
 wenn die anmeldepflichtige Person nach Artikel 26 des Zollgesetzes vom 18. März
-200510 der Zollstelle beim Zollveranlagungsverfahren eine Bestätigung des BLW
+200519 der Zollstelle beim Zollveranlagungsverfahren eine Bestätigung des BLW
 nach Absatz 4 vorweist.
 6 Die Zollstelle kontrolliert die Bestätigung.
 
@@ -1495,18 +1561,7 @@ Vollzug
 
 Das BLW vollzieht diese Verordnung, soweit damit nicht andere Behörden betraut
 sind.
-
-10
-
-18
-
-SR 631.0
-
-Tierzuchtverordnung
-
 Art. 37
-
-916.310
 
 Aufsicht über die Organisationen
 
@@ -1521,10 +1576,21 @@ Art. 38
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Verordnung vom 14. November 200711 über die Tierzucht wird aufgehoben.
+1 Die Verordnung vom 14. November 200720 über die Tierzucht wird aufgehoben.
 2 Die Änderung bisherigen Rechts wird in Anhang 2 geregelt.
+19
+20
 
+SR 631.0
+[AS 2007 6411, 2008 2275 Ziff. II 1 5871, 2009 6365, 2010 2525 Ziff. II, 2011 5297
+Anhang 2 Ziff. 7]
+
+19
+
+916.310
 Art. 39
+
+Landwirtschaftliche Produktion
 
 Übergangsbestimmungen
 
@@ -1547,18 +1613,13 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
-11
-
-[AS 2007 6411, 2008 2275 Ziff. II 1 5871, 2009 6365, 2010 2525 Ziff. II, 2011 5297
-Anhang 2 Ziff. 7]
-
-19
+20
 
 916.310
 
-Landwirtschaftliche Produktion
+Tierzuchtverordnung
 
-Anhang 1
+Anhang 121
 (Art. 4)
 
 Fristen zur Einreichung der Gesuche um Ausrichtung
@@ -1579,6 +1640,7 @@ Abschluss der Laktation
 Abschluss der Laktation
 Abschluss der Laktation
 Fleischleistungsprüfungen
+Gesundheitsleistungsprüfungen
 
 30. November
 
@@ -1593,14 +1655,15 @@ Fleischleistungsprüfungen
 1. Juli bis 30. September
 1. Oktober bis 15. Dezember
 1. Dezember bis 30. November
+1. Dezember bis 30. November
 
 15. April
 15. Juli
 15. Oktober
 20. Dezember
 15. Dezember
+15. Dezember
 
-2. Equidenzucht
 Art. 16
 
 Referenzperiode
@@ -1631,46 +1694,59 @@ Stichtag/Referenzperiode
 
 Gesuchsfrist
 
-Herdebuchtiere
+Herdebuchtier
 
-durchschnittlicher Bestand
-von Herdebuchtieren an
-den Stichtagen: 31. März,
-30. Juni, 30. September und
-31. Dezember
-1. Januar bis 31. Dezember
-1. Januar bis 31. Dezember
-1. Januar bis 31. Dezember
-1. Januar bis 31. Dezember
+durchschnittlicher Bestand von
+Herdebuchtieren an den Stichtagen: 31. Dezember, 31. März,
+30. Juni und 30. September
+1. Dezember bis 30. November
+1. Dezember bis 30. November
 
-9. Januar
+15. Dezember
+
+2. Equidenzucht
 
 3. Schweinezucht
 
 Feldprüfungen
 Stationsprüfungen
-Feldprüfung für Ebergeruch
+
+21
+
+15. Dezember
+15. Dezember
+
+Bereinigt gemäss Ziff. II der V vom 21. Mai 2014, in Kraft seit 1. Juli 2014
+(AS 2014 1687).
+
+21
+
+916.310
+
+Landwirtschaftliche Produktion
+
+Art. 17
+
+Stichtag/Referenzperiode
+
+Gesuchsfrist
+
+Feldprüfungen für Ebergeruch
 Infrastruktur zur Durchführung der
 Stationsprüfungen, für die Erhebung und
 Auswertung von Fruchtbarkeits- und
 Schlachtdaten, für die Typisierung genetischer Marker und für die Publikation
 und Verbreitung der Zuchtergebnisse
 
-20
+1. Dezember bis 30. November
+1. Dezember bis 30. November
 
-9. Januar
-9. Januar
-9. Januar
-9. Januar
+15. Dezember
+15. Dezember
 
-916.310
-
-Tierzuchtverordnung
-
-4. Schafzucht ohne Milchschafzucht
 Art. 18
 
-Stichtag
+Stichtag/Referenzperiode
 
 Gesuchsfrist
 
@@ -1718,7 +1794,7 @@ Herdebuchtiere
 
 Art. 21
 
-Stichtag/Referenzperiode
+Referenzperiode
 
 Gesuchsfrist
 
@@ -1729,23 +1805,31 @@ offener oder verdeckter Ringprüfung und
 Durchführung einer Zuchtwertschätzung
 Belegstation A und B
 
-1. Dezember
 1. Dezember bis 30. November
 1. Dezember bis 30. November
+1. Dezember bis 30. November
 
 15. Dezember
 15. Dezember
 15. Dezember
 
-1. Dezember
+1. Dezember bis 30. November
 
 15. Dezember
+
+4. Schafzucht ohne Milchschafzucht
 
 5. Ziegen- und Milchschafzucht
 
 6. Neuweltkamelidenzucht
 
 7. Honigbienenzucht
+
+22
+
+916.310
+
+Tierzuchtverordnung
 
 8. Massnahmen zur Erhaltung von Schweizer Rassen
 Art. 23 und 24
@@ -1781,13 +1865,6 @@ Erhaltung Freibergerrasse
 
 15. Dezember
 
-21
-
-916.310
-
-Landwirtschaftliche Produktion
-
-9. Forschungsprojekte
 Art. 25
 
 Referenzperiode
@@ -1803,25 +1880,22 @@ Kalenderjahr
 30. Juni
 15. Dezember
 
-22
-
-Tierzuchtverordnung
-
-916.310
-Anhang 2
-(Art. 38)
-
-Änderung bisherigen Rechts
-…12
-
-12
-
-Die Änderungen können unter AS 2012 6407 konsultiert werden.
+9. Forschungsprojekte
 
 23
 
 916.310
 
+Landwirtschaftliche Produktion
+
+Anhang 2
+(Art. 38)
+
+Änderung bisherigen Rechts
+…22
+
+22
+
 24
 
-Landwirtschaftliche Produktion
+Die Änderungen können unter AS 2012 6407 konsultiert werden.
