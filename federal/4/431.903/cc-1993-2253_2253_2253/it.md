@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253"
 title: "Ordinanza del 30 giugno 1993 sul Registro delle imprese e degli stabilimenti (ORIS)"
 short: "ORIS"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20130101-it-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20140701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul Registro delle imprese e degli stabilimenti
 431.903
 
 (ORIS)1
-del 30 giugno 1993 (Stato 1° gennaio 2013)
+del 30 giugno 1993 (Stato 1° luglio 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 10 capoverso 3 della legge del 9 ottobre 19922
@@ -159,7 +159,7 @@ RS 455
 RS 817.0
 Introdotta dal n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945).
 
-Registro delle imprese e degli stabilimenti
+Registro delle imprese e degli stabilimenti. O
 
 431.903
 
@@ -215,11 +215,11 @@ k.25 partecipazioni finanziarie di maggioranza ad altre imprese in percentuale;
 
 Introdotta dal n. 5 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione delle
 imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
-Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1 ° set. 2009
+Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° set. 2009
 (RU 2009 4145).
 Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010
 (RU 2010 3945).
-Nuovo testo giusta il n. I dell’O del 15 giu. 2001 , in vigore dal 1° ago. 2001
+Nuovo testo giusta il n. I dell’O del 15 giu. 2001, in vigore dal 1° ago. 2001
 (RU 2001 1703).
 Originaria lett. b
 Originaria lett. c. Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott.
@@ -309,8 +309,8 @@ g.33 comunicazioni di imprese, di stabilimenti e di associazioni;
 
 4
 
-Introdotta dal n. I dell’O del 19 ago. 2009, in vigore dal 1 ° set. 2009 (RU 2009 4145).
-Introdotta dal n. I dell’O del 19 ago. 2009, in vigore dal 1 ° set. 2009 (RU 2009 4145).
+Introdotta dal n. I dell’O del 19 ago. 2009, in vigore dal 1° set. 2009 (RU 2009 4145).
+Introdotta dal n. I dell’O del 19 ago. 2009, in vigore dal 1° set. 2009 (RU 2009 4145).
 Introdotto dal n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945).
 Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006
 (RU 2006 2851).
@@ -322,7 +322,7 @@ Nuovo testo giusta il n. II 25 dell’O del 1° dic. 1997, in vigore dal 1° gen
 Nuovo testo giusta il n. II 25 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2779).
 
-Registro delle imprese e degli stabilimenti
+Registro delle imprese e degli stabilimenti. O
 
 431.903
 
@@ -385,7 +385,7 @@ Introdotta dal n. 5 dell’all. all’O del 26 gen. 2011 sul numero d’identifi
 imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
 Nuova espr. giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010
 (RU 2010 3945). Di detta mod. è tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1 ° set. 2009
+Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° set. 2009
 (RU 2009 4145).
 Abrogato dal n. I dell’O del 29 giu. 1994, con effetto dal 1° ago. 1994 (RU 1994 1585).
 Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012
@@ -467,7 +467,7 @@ le banche centrali, del regolamento (CE) n. 177/2008 del Parlamento europeo e de
 Consiglio che istituisce un quadro comune per i registri di imprese utilizzati a fini
 statistici, versione della GU L 312 del 27.11.2010, pag. 1.
 
-Registro delle imprese e degli stabilimenti
+Registro delle imprese e degli stabilimenti. O
 
 431.903
 
@@ -554,7 +554,7 @@ accesso sono disciplinate nell’allegato.
 
 Nuovo testo giusta il n. I dell’O del 15 giu. 2001 , in vigore dal 1° ago. 2001
 (RU 2001 1703).
-Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1 ° set. 2009
+Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° set. 2009
 (RU 2009 4145).
 Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010
 (RU 2010 3945).
@@ -650,7 +650,7 @@ Introdotta dal n. I dell’O del 26 giu. 1996 (RU 1996 2274). Nuovo testo giusta
 dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
 Introdotta dal n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
 
-Registro delle imprese e degli stabilimenti
+Registro delle imprese e degli stabilimenti. O
 
 431.903
 
@@ -678,14 +678,11 @@ l’Ufficio federale per l’approvvigionamento economico del Paese (UFAE);
 
 g.72 gli UCEL;
 h.73 gli URCEL;
-i.74 l’Ufficio federale di veterinaria (UFV);
-j.75 l’Istituto di virologia e d’immunoprofilassi (IVI);
-k.76 l’Unità federale per la filiera alimentare (UFAL);
-l.77 gli UCA;
-m.78 gli Uffici cantonali di veterinaria (UCV);
-n.79 la RFA;
-o.80 l’AFD;
-p.81 le CCC;
+i.74 Ufficio federale della sicurezza alimentare e di veterinaria (USAV)75;
+j.76 l’Istituto di virologia e di immunologia77 (IVI);
+k.78 l’Unità federale per la filiera alimentare (UFAL);
+l.79 gli UCA;
+m.80 gli Uffici cantonali di veterinaria (UCV);
 
 66
 67
@@ -697,12 +694,13 @@ p.81 le CCC;
 73
 74
 75
+
 76
 77
+
 78
 79
 80
-81
 
 Introdotta dal n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
 Nuovo testo giusta il n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996
@@ -720,14 +718,17 @@ Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012
 Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012
 (RU 2012 1779).
 Introdotta dal n. I dell’O del 27 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3502).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1°
+gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
 Introdotta dal n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+1° mag. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 Introdotta dal n. I dell’O del 27 giu. 1995 (RU 1995 3502). Nuovo testo giusta il n. I
 dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
 Introdotta dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
 Introdotta dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
-Introdotta dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
-Introdotta dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
-Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
 
 9
 
@@ -735,22 +736,23 @@ Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2
 
 Statistica
 
-q.82 le CCP;
-r.83 l’Ufficio federale per l’uguaglianza fra donna e uomo (UFU);
-s.84 i chimici cantonali;
-t.85 la Commissione federale di coordinamento per la sicurezza sul lavoro;
-u.86 gli Uffici AI cantonali;
-v.87 l’Ufficio federale della sanità pubblica (UFSP);
-w.88 le Casse di disoccupazione riconosciute (CD);
-x.89 la Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI)90
-y.91 i RCCC;
-z.92 l’Ufficio federale dell’aviazione civile (UFAC);
-zbis.93 l’Ufficio federale delle comunicazioni (UFCOM);
-zter.94 l’ARE.
-3 Le modalità d’accesso e il diritto di elaborare i dati sono disciplinati dettagliata-
+n.81 la RFA;
+o.82 l’AFD;
+p.83 le CCC;
+q.84 le CCP;
+r.85 l’Ufficio federale per l’uguaglianza fra donna e uomo (UFU);
+s.86 i chimici cantonali;
+t.87 la Commissione federale di coordinamento per la sicurezza sul lavoro;
+u.88 gli Uffici AI cantonali;
+v.89 l’Ufficio federale della sanità pubblica (UFSP);
+w.90 le Casse di disoccupazione riconosciute (CD);
+x.91 la Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI)92
+y.93 i RCCC;
+z.94 l’Ufficio federale dell’aviazione civile (UFAC);
+zbis.95 l’Ufficio federale delle comunicazioni (UFCOM);
+zter.96 l’ARE.
 
-mente nell’allegato.
-
+81
 82
 83
 84
@@ -760,14 +762,19 @@ mente nell’allegato.
 88
 89
 90
-
 91
 92
+
 93
 94
+95
+96
 
 10
 
+Introdotta dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
+Introdotta dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
+Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
 Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
 Introdotta dal n. I dell’O del 15 giu. 2001 (RU 2001 1703). Nuovo testo giusta il n. I
 dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
@@ -795,11 +802,14 @@ dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
 Introdotta dal n. I dell’O del 18 ago. 2010 (RU 2010 3945). Nuovo testo giusta il n. I
 dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
 
-Registro delle imprese e degli stabilimenti
-
-Art. 1295
+Registro delle imprese e degli stabilimenti. O
 
 431.903
+
+3 Le modalità d’accesso e il diritto di elaborare i dati sono disciplinati dettagliata-
+
+mente nell’allegato.
+Art. 1297
 
 Pubblicazione dei dati
 
@@ -817,7 +827,7 @@ mento.
 
 servizi statistici dei Cantoni e dei Comuni, nonché agli altri servizi che svolgono
 compiti della Confederazione è gratuita.
-3 Il calcolo degli emolumenti è effettuato conformemente all’ordinanza del 30 giugno 199396 sugli emolumenti per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
+3 Il calcolo degli emolumenti è effettuato conformemente all’ordinanza del 30 giugno 199398 sugli emolumenti per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
 
 Sezione 4: Protezione e sicurezza dei dati, disposizioni penali
 Art. 14
@@ -827,52 +837,51 @@ Diritti delle persone interessate
 1 I diritti delle persone interessate, in particolare il diritto di informazione, di rettifi-
 
 cazione e di cancellazione, sono disciplinati dalle disposizioni della legge federale
-del 19 giugno 199297 sulla protezione dei dati.
+del 19 giugno 199299 sulla protezione dei dati.
 2 I dati inesatti devono essere rettificati.
 
-Art. 1598
+Art. 15100
 
 Sicurezza dei dati
 
 La sicurezza dei dati è garantita dalle disposizioni dell’ordinanza del 14 giugno
-199399 relativa alla legge sulla protezione dei dati e da quelle dell’ordinanza del
-26 settembre 2003100 sull’informatica nell’Amministrazione federale.
+1993101 relativa alla legge sulla protezione dei dati e da quelle dell’ordinanza del
+26 settembre 2003102 sull’informatica nell’Amministrazione federale.
+
+97
+
+Nuovo testo giusta il n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000
+(RU 2000 1735).
+98
+[RU 1993 2243, 1995 153 all. 1 n. 3, 2000 667 1555 art. 18. RU 2003 2197 art. 23].
+Ora: O del 25 giu. 2003 sugli emolumenti e le indennità per le prestazioni di servizi
+statistici delle unità amministrative della Confederazione (RS 431.09).
+99
+RS 235.1
+100 Nuovo testo giusta il n. II 4 dell’all. all’O del 26 set. 2003 sull’informatica
+nell’amministrazione federale, in vigore dal 1° ott. 2003 (RU 2003 3687).
+101 RS 235.11
+102 [RU 2003 3687, 2007 3401 art. 22 cpv. 2, 2010 635 all n. 2, 2011 4491. RU 2011 6039
+art. 29 cpv. 1]. Vedi ora l’O del 9 dic. 2011 (RS 172.010.58).
+
+11
+
+431.903
 Art. 16
+
+Statistica
 
 Disposizioni penali
 
 La violazione dell’obbligo d’informare, della protezione dei dati e il perseguimento
 penale sono disciplinati nella legge.
 
-95
-
-Nuovo testo giusta il n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000
-(RU 2000 1735).
-96
-[RU 1993 2243, 1995 153 all. 1 n. 3, 2000 667 1555 art. 18. RU 2003 2197 art. 23].
-Ora: O del 25 giu. 2003 sugli emolumenti e le indennità per le prestazioni di servizi
-statistici delle unità amministrative della Confederazione (RS 431.09).
-97
-RS 235.1
-98
-Nuovo testo giusta il n. II 4 dell’all. all’O del 26 set. 2003 sull’informatica
-nell’amministrazione federale, in vigore dal 1° ott. 2003 (RU 2003 3687).
-99
-RS 235.11
-100 RS 172.010.58
-
-11
-
-431.903
-
-Statistica
-
 Sezione 5: Disposizioni finali
 Art. 17
 
 Abrogazione del diritto vigente
 
-L’ordinanza del 12 dicembre 1988101 sulla tenuta di un registro delle imprese e degli
+L’ordinanza del 12 dicembre 1988103 sulla tenuta di un registro delle imprese e degli
 stabilimenti è abrogata.
 Art. 18
 
@@ -880,17 +889,16 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 1993.
 
-101
+103
 
 12
 
 [RU 1988 2187, 1990 521]
 
+Registro delle imprese e degli stabilimenti. O
+
 431.903
-
-Registro delle imprese e degli stabilimenti
-
-Allegato102
+Allegato104
 (art. 5, 9 e 10)
 
 Contenuto e accesso al RIS
@@ -919,7 +927,7 @@ Commissione federale di coordinamento per la sicurezza sul lavoro
 INSAI
 Istituto nazionale svizzero di assicurazione contro gli infortuni
 IVI
-Istituto di virologia e d’immunoprofilassi
+Istituto di virologia e di immunologia
 RCCC
 Registri della Confederazione, dei Cantoni e dei Comuni
 RFA
@@ -953,13 +961,12 @@ UFAS
 Ufficio federale delle assicurazioni sociali
 UFCOM
 Ufficio federale delle comunicazioni
-UFE
-Ufficio federale dell’energia
 
-102
+104
 
-Nuovo testo giusta il n. II dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012
-(RU 2012 1779).
+Nuovo testo giusta il n. II dell’O del 4 apr. 2012 (RU 2012 1779). Aggiornato dall’all. 3
+n. II 1 all’O del 6 giu. 2014 concernente i sistemi dʼinformazione per il servizio
+veterinario pubblico, in vigore dal 1° lug. 2014 (RU 2014 1691).
 
 13
 
@@ -967,26 +974,28 @@ Nuovo testo giusta il n. II dell’O del 4 apr. 2012, in vigore dal 1° mag. 201
 
 Statistica
 
+UFE
 UFM
 UFSP
 UFU
-UFV
 URCEL
+USAV
 UST
 
+Ufficio federale dell’energia
 Ufficio federale della migrazione
 Ufficio federale della sanità pubblica
 Ufficio federale per l’uguaglianza fra donna e uomo
-Ufficio federale di veterinaria
 Uffici regionali e comunali dell’economia e del lavoro
+Ufficio federale della sicurezza alimentare e di veterinaria
 Ufficio federale di statistica
 
 1
 
 Sistema AGIS – Sistema d’informazione della politica agricola
 (UFAG)
-Sistema SISV – Sistema d’informazione per il Servizio veterinario
-pubblico (UFV)
+Sistema ASAN, sistema dʼinformazione per i dati del servizio
+veterinario pubblico raccolti nell’ambito dellʼesecuzione
 Sistema COLSTA – Mediazione di posti di lavoro e statistica del
 mercato del lavoro (SECO)
 Sistema SIMIC – Registro centrale degli stranieri (UFM)
@@ -1032,7 +1041,7 @@ Accesso sotto altre forme (elenchi, copie e supporti di dati)
 
 431.903
 
-Registro delle imprese e degli stabilimenti
+Registro delle imprese e degli stabilimenti. O
 
 RIS
 Tipo di accesso e contenuto
@@ -1118,7 +1127,7 @@ UCA, UCV,
 UFAE,
 UFAG,
 UFAL,
-UFSP, UFV
+UFSP, USAV
 
 A,C,D A,C,D
 
@@ -1342,7 +1351,7 @@ UCA, UCV,
 UFAE,
 UFAG,
 UFAL,
-UFSP, UFV
+UFSP, USAV
 
 A,C,D A,C,D
 
@@ -1483,7 +1492,7 @@ A,C,D
 
 431.903
 
-Registro delle imprese e degli stabilimenti
+Registro delle imprese e degli stabilimenti. O
 
 Tipo di accesso e contenuto
 
@@ -1582,7 +1591,7 @@ UCA, UCV,
 UFAE,
 UFAG,
 UFAL,
-UFSP, UFV
+UFSP, USAV
 
 A,C,D A,C,D
 
@@ -1726,7 +1735,7 @@ UCA, UCV,
 UFAE,
 UFAG,
 UFAL,
-UFSP, UFV
+UFSP, USAV
 
 A,C,D
 
