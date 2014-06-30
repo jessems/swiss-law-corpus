@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordonnance de l'OFCOM du 9 décembre 1997 sur les services de télécommunication et les ressources d'adressage"
 lang: "fr"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20130501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20130501-fr-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20140701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ et les ressources d’adressage
 
 784.101.113
 
-du 9 décembre 1997 (Etat le 1er mai 2013)
+du 9 décembre 1997 (Etat le 1er juillet 2014)
 
 L’Office fédéral de la communication (OFCOM),
 vu l’art. 28 de la loi du 30 avril 1997 sur les télécommunications1,
@@ -98,15 +98,16 @@ ligne appelante (2e édition)
 
 8.
 
-…
+Prescriptions techniques et administratives concernant l’annonce des perturbations des réseaux (1re édition)
 
 Le texte de ces prescriptions n’est publié ni au RO ni au RS (voir RO 2001 3130, 2002
-2673 4226, 2003 3246 4769, 2005 673 2327 5033, 2007 989, 2009 715 5831, 2012 369 et
-2013 1095). Il peut être obtenu auprès de l’Office fédéral de la communication, rue de
-l’Avenir 44, case postale, 2501 Bienne ou téléchargé à l’adresse www.ofcom.admin.ch >
-L’OFCOM > Bases légales > Pratique en matière d’exécution > Télécommunication.
+2673 4226, 2003 3246 4769, 2005 673 2327 5033, 2007 989, 2009 715 5831, 2012 369,
+2013 1095, 2014 535). Il peut être obtenu auprès de l’Office fédéral de la communication,
+rue de l’Avenir 44, case postale, 2501 Bienne ou téléchargé à l’adresse
+www.ofcom.admin.ch > L’OFCOM > Bases légales > Pratique en matière d’exécution >
+Télécommunication.
 
-Services de télécommunication et ressources d’adressage
+Services de télécommunication et ressources d’adressage. O de l’OFCOM
 
 784.101.113
 Annexe 2
