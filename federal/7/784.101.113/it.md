@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordinanza dell'UFCOM del 9 dicembre 1997 sui servizi di telecomunicazione e gli elementi d'indirizzo"
 lang: "it"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20130501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20130501-it-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20140701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 dell’Ufficio federale delle comunicazioni sui servizi
 di telecomunicazione e gli elementi d’indirizzo
-del 9 dicembre 1997 (Stato 1° maggio 2013)
+del 9 dicembre 1997 (Stato 1° luglio 2014)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 visto l’articolo 28 della legge del 30 aprile 19971 sulle telecomunicazioni;
@@ -93,15 +93,16 @@ chiamante (2a edizione)
 
 8.
 
-…
+Prescrizioni tecniche e amministrative relative alla segnalazione di interferenze sulle reti (1a edizione)
 
 Il testo delle prescrizioni tecniche e amministrative non è pubblicato né nella RU né
 nella RS. È ottenibile presso l’UFCOM, rue de l’Avenir 44, casella postale, 2501 Bienne
 o consultabile all’indirizzo Internet www.ufcom.admin.ch > L’UFCOM > Basi legali >
 Prassi d’esecuzione > Telecomunicazione. (vedi RU 2001 3130, 2002 2673 4226, 2003
-3246 4769, 2005 673 2327 5033, 2007 989, 2009 715 5831, 2012 369 e 2013 1095).
+3246 4769, 2005 673 2327 5033, 2007 989, 2009 715 5831, 2012 369, 2013 1095 e 2014
+535).
 
-Servizi di telecomunicazione e elementi d’indirizzo
+Servizi di telecomunicazione e elementi d’indirizzo. O dell’UFCOM
 
 784.101.113
 Allegato 2

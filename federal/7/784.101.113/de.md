@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Verordnung des BAKOM vom 9. Dezember 1997 über Fernmeldedienste und Adressierungselemente"
 lang: "de"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20130501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20130501-de-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20140701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20140701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 des Bundesamtes für Kommunikation
 über Fernmeldedienste und Adressierungselemente
-vom 9. Dezember 1997 (Stand am 1. Mai 2013)
+vom 9. Dezember 1997 (Stand am 1. Juli 2014)
 
 Das Bundesamt für Kommunikation,
 gestützt auf Artikel 28 des Fernmeldegesetzes vom 30. April 19971,
@@ -93,14 +93,19 @@ von Schnittstellen der Grundversorgung (Ausgabe 5)
 Technische und administrative Vorschriften betreffend die Identifikation des
 anrufenden Anschlusses (Ausgabe 2)
 
+8.
+
+Technische und administrative Vorschriften betreffend die Meldung von
+Netzstörungen (Ausgabe 1)
+
 Der Text der technischen und administrativen Vorschriften wird in der AS und SR nicht
 publiziert. Er kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach,
 2501 Biel, bezogen oder im Internet unter www.bakom.admin.ch > Das BAKOM >
 Rechtliche Grundlagen > Vollzugspraxis > Telekommunikation abgerufen werden
 (siehe AS 2001 3130, 2002 2673 4226, 2003 3246 4769, 2005 673 2327 5033, 2007 989,
-2009 715 5831, 2012 369, 2013 1095).
+2009 715 5831, 2012 369, 2013 1095, 2014 535).
 
-Fernmeldedienste und Adressierungselemente
+Fernmeldedienste und Adressierungselemente. V des BAKOM
 
 784.101.113
 Anhang 2
