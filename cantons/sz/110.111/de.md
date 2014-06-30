@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "110.111"
 title: "Bürgerrechtsverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/82129/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/82134/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16664"
 format: "pdf-layout"
 ---
@@ -15,7 +15,7 @@ format: "pdf-layout"
 
 Der Regierungsrat des Kantons Schwyz,
 
-in Ausführung des Bundesgesetzes über Erwerb und Verlust des Schweizer Bürgerrechts vom 29. September 1952 (BüG)[^2] und gestützt auf § 4 Abs. 3, § 7 Abs. 3 sowie § 22 Abs. 3 des Bürgerrechtsgesetzes vom 20. April 2011 (kBüG),[^3]
+in Ausführung des Bundesgesetzes über Erwerb und Verlust des Schweizer Bürgerrechts vom 29. September 1952 (BüG)[^2] und gestützt auf § 4 Abs. 3, § 7 Abs. 3 sowie § 22 Abs. 3 des Bürgerrechtsgesetzes vom 20. April 2011 (KBüG),[^3]
 
 beschliesst:
 
@@ -42,10 +42,10 @@ Der Regierungsrat ist zuständig:
 <sup>1</sup> Das Departement des Innern ist zuständig:
 
 - a) für Bericht und Antrag zuhanden des Bundes um Erteilung der eidgenössischen Einbürgerungsbewilligung (Art. 13 f. BüG) sowie zur Wiedereinbürgerung (Art. 25 BüG) und erleichterten Einbürgerung (Art. 32 BüG);
-- b) zur Entgegennahme von Erhebungsaufträgen des Bundes (Art. 37 BüG) und deren Weiterleitung an die Einbürgerungsbehörde oder Polizei (§ 15 Abs. 2 kBüG);
+- b) zur Entgegennahme von Erhebungsaufträgen des Bundes (Art. 37 BüG) und deren Weiterleitung an die Einbürgerungsbehörde oder Polizei (§ 15 Abs. 2 KBüG);
 - c) für die Zustimmung zur Nichtigerklärung einer Einbürgerung durch die Bundesinstanz (Art. 41 Abs. 1 BüG);
 - d) für die Zustimmung zum Entzug des Schweizer Bürgerrechts (Art. 48 BüG);
-- e) für die Entlassung aus dem Kantonsbürgerrecht (§ 16 kBüG);
+- e) für die Entlassung aus dem Kantonsbürgerrecht (§ 16 KBüG);
 - f) für den Vollzug der ordentlichen Einbürgerungen und für das Mitteilungsverfahren in Bürgerrechtsfällen.
 
 <sup>2</sup> Es trifft überdies alle anderen Anordnungen, welche zum Vollzug des eidgenössischen und kantonalen Rechts erforderlich sind.
@@ -58,17 +58,16 @@ Die Einbürgerungsbehörden können die Polizei mit dem Erstellen von Erhebungsb
 
 ## A. Materielle Voraussetzungen
 
-###### § 5 Deutschkenntnisse
+###### § 5[^4] Deutschkenntnisse
 
 <sup>1</sup> Der Gesuchsteller muss mindestens über schriftliche Deutschkenntnisse auf Referenzniveau B1 und mündliche Deutschkenntnisse auf Referenzniveau B2 des gemeinsamen europäischen Referenzrahmens für Sprachen des Europarates verfügen.
 
-<sup>2</sup> Der Nachweis über die mündlichen Deutschkenntnisse kann in Standarddeutsch oder Dialekt erbracht werden.
-
-<sup>3</sup> Der auf eigene Kosten zu erbringende Nachweis über ausreichende Deutschkenntnisse ist erfüllt, wenn der Gesuchsteller:
+<sup>2</sup> Der auf eigene Kosten zu erbringende Nachweis über ausreichende Deutschkenntnisse ist erfüllt, wenn der Gesuchsteller:
 
 - a) deutscher Muttersprache ist;
-- b) während mindestens sieben Jahren in der Schweiz den Unterricht auf Volksschulstufe oder Sekundarstufe II in deutscher Sprache besucht hat und eine Bestätigung über den Unterrichtsbesuch vorlegt; oder
-- c) über ein Sprachdiplom einer vom Departement des Innern anerkannten Bildungseinrichtung verfügt, das Deutschkenntnisse auf den geforderten Referenzniveaus ausweist.
+- b) während mindestens sieben Jahren in der Schweiz den Unterricht auf Volksschulstufe oder Sekundarstufe II in deutscher Sprache besucht hat und eine Bestätigung über den Unterrichtsbesuch vorlegt;
+- c) über einen Abschluss einer Mittelschule, Hochschule oder Universität im deutschsprachigen Raum und in deutscher Sprache verfügt oder
+- d) über ein Sprachdiplom verfügt, das die Deutschkenntnisse auf dem geforderten Referenzniveau ausdrücklich bescheinigt.
 
 ###### § 6 Gesellschaftliche und politische Grundkenntnisse
 
@@ -113,11 +112,13 @@ Ich halte mich an die Gesetze von Bund, Kanton und Gemeinde, kenne meine Rechte 
 
 <sup>2</sup> Die Einbürgerungsbehörde bestimmt, ob die Charta zusammen mit dem Gesuch unterzeichnet einzureichen ist oder ob die Unterzeichnung erst an der persönlichen Anhörung erfolgt.
 
-###### § 10 Ausnahmen
+###### § 10[^5] Ausnahmen
 
 <sup>1</sup> Minderjährige und Personen mit einer psychischen oder geistigen Beeinträchtigung haben die Voraussetzungen entsprechend ihren Fähigkeiten zu erfüllen.
 
-<sup>2</sup> Die Einbürgerungsbehörden können in Einzelfällen Ausnahmen vorsehen, insbesondere aus Rücksicht auf das Alter, die Gesundheit oder andere ausserordentliche persönliche Umstände des Gesuchstellers.
+<sup>2</sup> Die Einbürgerungsbehörden können im Einzelfall von den materiellen Voraussetzungen abweichen, wenn ausserordentliche sachliche oder persönliche Umstände vorliegen, insbesondere aus Rücksicht auf das Alter und die Gesundheit des Gesuchstellers.
+
+<sup>3</sup> Bei Personen mit schweizerischem Bürgerrecht, welche die Einbürgerung in einer schwyzerischen Gemeinde beantragen, bestimmt die Einbürgerungsbehörde, auf welche Nachweise verzichtet werden kann.
 
 ## B. Formelle Voraussetzungen
 
@@ -154,13 +155,13 @@ Ich halte mich an die Gesetze von Bund, Kanton und Gemeinde, kenne meine Rechte 
 
 <sup>3</sup> Nach Einreichung des Gesuchs eintretende Änderungen im Personen- und Familienstand, im Namen, im Bürgerrecht und in der Adresse sowie Geburten und Todesfälle in der Familie sind der Einbürgerungsbehörde unverzüglich zu melden.
 
-###### § 13[^4] Publikation
+###### § 13[^6] Publikation
 
 <sup>1</sup> Innert drei Monaten nach Eingang des vollständigen Gesuchs ist dieses im Amtsblatt und in ortsüblicher Weise zu publizieren.
 
-<sup>2</sup> Sind die Voraussetzungen von § 7 Abs. 2 kBüG nicht erfüllt, so ist ohne Publikation auf das Gesuch nicht einzutreten.
+<sup>2</sup> Sind die Voraussetzungen von § 7 Abs. 2 KBüG nicht erfüllt, tritt die Einbürgerungsbehörde oder bei Zuständigkeit der Gemeindeversammlung der Gemeinderat ohne Publikation auf das Gesuch nicht ein.
 
-<sup>3</sup> Ein Nichteintretensbeschluss kann innert 20 Tagen nach dem Verwaltungsrechtspflegegesetz vom 6. Juni 1974[^5] beim Verwaltungsgericht angefochten werden.
+<sup>3</sup> Ein Nichteintretensbeschluss kann innert 20 Tagen nach dem Verwaltungsrechtspflegegesetz vom 6. Juni 1974[^7] beim Verwaltungsgericht angefochten werden.
 
 ###### § 14 Anhörung
 
@@ -206,7 +207,7 @@ Gesuche um Wiedereinbürgerung oder um erleichterte Einbürgerung sind auf amtli
 
 ###### § 20
 
-<sup>1</sup> Soweit für die gebührenpflichtigen Verrichtungen der kantonalen Behörden nicht die Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz vom 20. Januar 1975[^6] massgebend ist, werden je nach Arbeitsaufwand folgende Gebühren erhoben:
+<sup>1</sup> Soweit für die gebührenpflichtigen Verrichtungen der kantonalen Behörden nicht die Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz vom 20. Januar 1975[^8] massgebend ist, werden je nach Arbeitsaufwand folgende Gebühren erhoben:
 
 | a) ordentliche Einbürgerung Einzelpersonen Fr. 100.-- bis 500.-- |
 |---|
@@ -232,23 +233,25 @@ Gesuche um Wiedereinbürgerung oder um erleichterte Einbürgerung sind auf amtli
 
 Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 
-- a) Vollziehungsverordnung zum eidgenössischen und kantonalen Gesetz über Erwerb und Verlust des Bürgerrechts vom 7. Dezember 1970;[^7]
-- b) Regierungsratsbeschluss betreffend den Eid oder das Handgelübde der Neubürger vom 5. Juni 1943;[^8]
-- c) Verordnung über vorläufige Regelungen zur Erteilung des Gemeindebürgerrechts vom 26. August 2003.[^9]
+- a) Vollziehungsverordnung zum eidgenössischen und kantonalen Gesetz über Erwerb und Verlust des Bürgerrechts vom 7. Dezember 1970;[^9]
+- b) Regierungsratsbeschluss betreffend den Eid oder das Handgelübde der Neubürger vom 5. Juni 1943;[^10]
+- c) Verordnung über vorläufige Regelungen zur Erteilung des Gemeindebürgerrechts vom 26. August 2003.[^11]
 
 ###### § 23 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2013 in Kraft.[^10]
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2013 in Kraft.[^12]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 23-36 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: GS 23-36 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 11. Juni 2014 (GS 24-13).
 [^2]: SR 141.0.
 [^3]: SRSZ 110.100.
-[^4]: Abs. 3 in der Fassung vom 17. Dezember 2013.
-[^5]: SRSZ 234.110.
-[^6]: SRSZ 173.111.
-[^7]: GS 15-825; SRSZ 110.111.
-[^8]: GS 12-324; SRSZ 110.112.
-[^9]: GS 20-409; SRSZ 110.113.
-[^10]: Abl 2012 1386; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^4]: Abs. 2 in der Fassung vom und Abs. 3 aufgehoben am 11. Juni 2014.
+[^5]: Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 11. Juni 2014.
+[^6]: Abs. 3 in der Fassung vom 17. Dezember 2013; Abs. 2 in der Fassung vom 11. Juni 2014.
+[^7]: SRSZ 234.110.
+[^8]: SRSZ 173.111.
+[^9]: GS 15-825; SRSZ 110.111.
+[^10]: GS 12-324; SRSZ 110.112.
+[^11]: GS 20-409; SRSZ 110.113.
+[^12]: Abl 2012 1386; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 11. Juni 2014 am 1. Juli 2014 (Abl 2014 1682) in Kraft getreten.
