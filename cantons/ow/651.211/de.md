@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "651.211"
 title: "Ausführungsbestimmungen über die Fischerei"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/66316/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/66317/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12874"
 format: "pdf"
 ---
@@ -12,10 +12,9 @@ format: "pdf"
 651.211
 Ausführungsbestimmungen
 über die Fischerei
-vom 28. Oktober 2008 (Stand 1. Januar 2013)
+vom 28. Oktober 2008 (Stand 1. Juli 2014)
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 1 Absatz 1 der Fischereiverordnung vom 18.
-Dezember 19971),
+gestützt auf Artikel 1 Absatz 1 der Fischereiverordnung vom 18. Dezember 19971),
 beschliesst:
 1. Freiangelfischerei
 Art. 1
@@ -25,11 +24,9 @@ Gerätschaften
 1
 
 Als Freiangelfischerei gilt das Fischen vom Ufer aus mit einer von Hand
-geführten Angelrute mit oder ohne Schwimmer. Dabei darf nur ein
-einfacher Angelhaken ohne Widerhaken mit natürlichem Köder, unter
-Ausschluss lebender und toter Fische verwendet werden. Die
-Verwendung von künstlichen Lockfischen sowie von Löffeln, Spinnern,
-Fangnetzen, Köderflaschen und Ködernetzen ist verboten.
+geführten Angelrute mit oder ohne Schwimmer. Dabei darf nur ein einfacher Angelhaken ohne Widerhaken mit natürlichem Köder, unter Ausschluss lebender und toter Fische verwendet werden. Die Verwendung
+von künstlichen Lockfischen sowie von Löffeln, Spinnern, Fangnetzen,
+Köderflaschen und Ködernetzen ist verboten.
 2. Patentfischerei
 Art. 2 *
 
@@ -39,15 +36,14 @@ Sachkunde-Nachweis
 
 Der Sachkunde-Nachweis nach Art. 5 Abs. 2 der Fischereiverordnung 2)
 ist erforderlich für den Erwerb von Patenten
-a.
-gemäss Art. 6 der Fischereiverordnung und einer Gültigkeitsdauer
-von über einem Monat;
+a. * gemäss Art. 6 der Fischereiverordnung. Bei Tageskarten und Ferienpatenten für Seen mit einer Gültigkeitsdauer von bis zu einem Monat
+ist kein Sachkunde-Nachweis erforderlich;
 b.
 für private Gewässer mit einer Gültigkeitsdauer von mehr als einem
 Monat.
 
-1
-2
+1)
+2)
 
 GDB 651.21
 GDB 651.21
@@ -59,22 +55,18 @@ OGS 2008, 85
 
 Der Sachkunde-Nachweis wird durch das Schweizer Sportfischerbrevet,
 den schweizerischen Sachkunde-Nachweis oder einen gleichwertigen
-Nachweis erbracht. Über die Gleichwertigkeit entscheidet die
-Fischereiverwaltung.
+Nachweis erbracht. Über die Gleichwertigkeit entscheidet die Fischereiverwaltung.
 Art. 3 *
 
 Örtlicher Geltungsbereich
 
 1
 
-Das Patent berechtigt nicht zum Fischen in Gewässern mit
-nachgewiesenen Sonderrechten. Für folgende Seen ist ein besonderes
-Patent des Inhabers des Fischereirechts erforderlich: Melchsee,
-Tannensee, Blausee, Seefeldsee und Eisee.
+Das Patent berechtigt nicht zum Fischen in Gewässern mit nachgewiesenen Sonderrechten. Für folgende Seen ist ein besonderes Patent des
+Inhabers des Fischereirechts erforderlich: Melchsee, Tannensee, Blausee, Seefeldsee und Eisee.
 2
 
-Für den Lungerersee und den Eugenisee ist ein besonderes Patent
-erforderlich.
+Für den Lungerersee und den Eugenisee ist ein besonderes Patent erforderlich.
 3
 
 Der Sewensee gilt fischereirechtlich als Fliessgewässer.
@@ -93,17 +85,18 @@ Das Jahrespatent für Fliessgewässer gilt für die Zeit vom 1. Mai bis
 30. September.
 2
 
-Das Jahrespatent berechtigt zudem vom 1. bis 31. Oktober zum Fischen
-in der Sarneraa von Sarnen bis Alpnach.
+Das Jahrespatent berechtigt zudem, unter Einhaltung der Schonzeiten
+gemäss Art. 1 der Schonvorschriften über die Fischerei 3) zum ganzjährigen Fischen in der Sarneraa von Sarnen bis Alpnach. *
 3
 
 Die Ferienpatente für Fliessgewässer werden nur für die Zeit vom 1. Mai
 bis 30. September abgegeben.
 3. Patentgebühren
 Art. 5
-1
 
 a. Berufsfischerei
+
+1
 
 Für die Ausübung der Berufsfischerei werden je Kalenderjahr folgende
 Patentgebühren erhoben (Beträge in Fr.):
@@ -120,8 +113,11 @@ Stellvertretungspatent
 e.
 Schonzeitbewilligung für Hecht und Felchenfang
 0.–
+3)
 
 2
+
+GDB 651.214
 
 651.211
 Art. 6
@@ -167,9 +163,7 @@ i.
 Fliessgewässer (1 Woche)
 90.–
 k.
-Fliessgewässer (2 Wochen)
-120.– (für jede weitere Woche
-zusätzlich 30.–)
+Fliessgewässer (2 Wochen) 120.– (für jede weitere Woche zusätzlich 30.–)
 l.
 Fliessgewässer und Seen (1 Woche)
 120.–
@@ -203,8 +197,7 @@ Seen oder Fliessgewässer pro Person
 2
 
 Für Personen mit Wohnsitz ausserhalb des Kantons, die nachweisen,
-dass sie während mindestens 15 Jahren im Kanton gewohnt haben,
-werden folgende Patentgebühren erhoben (Beträge in Fr.):
+dass sie während mindestens 15 Jahren im Kanton gewohnt haben, werden folgende Patentgebühren erhoben (Beträge in Fr.):
 1.
 Jahrespatent Erwachsene
 a.
@@ -236,24 +229,15 @@ a. Netzgerätschaften
 1
 
 Die Fanggeräte der Berufsfischerei müssen markiert sein. Massgebend
-für
-Form
-und
-Farben
-sind
-die
-Vorschriften
-der
-Binnenschiffahrtsverordnung3).
+für Form und Farben sind die Vorschriften der Binnenschiffahrtsverordnung4).
 2
 
 Das Aufnehmen fremder Fanggeräte und der Markierungszeichen ist
 Nichtberechtigten untersagt.
 3
 
-Verfangen sich Angelgeräte in Netzen, so ist die Schnur des
-Angelgerätes abzuschneiden. Der Eigentümer oder die Eigentümerin des
-Netzes ist zur Rückgabe der fremden Gerätschaft verpflichtet.
+Verfangen sich Angelgeräte in Netzen, so ist die Schnur des Angelgerätes abzuschneiden. Der Eigentümer oder die Eigentümerin des Netzes ist
+zur Rückgabe der fremden Gerätschaft verpflichtet.
 4
 
 Das Gerät der Berufsfischerei hat grundsätzlich das Platzvorrecht vor
@@ -267,22 +251,18 @@ Die Fische sind mindestens jeden zweiten Tag aus den Netzen zu lösen.
 
 2
 
-Es ist untersagt, Fische mit einem Angelgerät absichtlich an einem
-andern Körperteil als dem Maul zu fangen.
+Es ist untersagt, Fische mit einem Angelgerät absichtlich an einem andern Körperteil als dem Maul zu fangen.
 3
 
 Als überlebensfähig beurteilte Krebse und Fische, die geschützt sind,
-die während der Schonzeit gefangen werden oder die das
-Fangmindestmass nicht erreichen, sind sofort mit nassen Händen
-behutsam in das Gewässer zurückzuversetzen.
+die während der Schonzeit gefangen werden oder die das Fangmindestmass nicht erreichen, sind sofort mit nassen Händen behutsam in das
+Gewässer zurückzuversetzen.
 4
 
-Als nicht mehr überlebensfähig beurteilte Krebse und Fische, die
-geschützt sind, die während der Schonzeit gefangen werden oder die das
-Fangmindestmass nicht erreichen, sind sofort zu töten und in das
-Gewässer zurückzuversetzen.
+Als nicht mehr überlebensfähig beurteilte Krebse und Fische, die geschützt sind, die während der Schonzeit gefangen werden oder die das
+Fangmindestmass nicht erreichen, sind sofort zu töten und in das Gewäs ser zurückzuversetzen.
 
-3
+4)
 
 4
 
@@ -298,28 +278,24 @@ Der Handel mit Fischnährtieren ist verboten.
 
 2
 
-Der Fang von Fischnährtieren ist nur der Berufsfischerei sowie der
-Fischereiverwaltung für die eigene Fischaufzucht gestattet.
+Der Fang von Fischnährtieren ist nur der Berufsfischerei sowie der Fischereiverwaltung für die eigene Fischaufzucht gestattet.
 Art. 10
 
 d. Köderfische
 
 1
 
-Das Fischen mit lebenden Köderfischen ist nur in den nachfolgend
-aufgeführten Seen oder Teilen von Seen erlaubt:
+Das Fischen mit lebenden Köderfischen ist nur in den nachfolgend aufgeführten Seen oder Teilen von Seen erlaubt:
 a. * im Sarnersee in verkrauteten Bereichen sowie an Stellen, wo andere
 natürliche oder künstliche Unterwasserhindernisse dominieren, bis
-zu einer Entfernung von 150 m vom Ufer aus (innere Uferzone
-gemäss Binnenschifffahrtsverordnung4));
+zu einer Entfernung von 150 m vom Ufer aus (innere Uferzone gemäss Binnenschifffahrtsverordnung5));
 b.
 im Sewensee an Stellen, wo Wasserpflanzen dominieren;
 c.
 im Wichelsee.
 2
 
-Das Fischen mit toten Köderfischen ist nur in Seen sowie in der
-Sarneraa von Sarnen bis Alpnach erlaubt.
+Das Fischen mit toten Köderfischen ist nur in Seen sowie in der Sarneraa von Sarnen bis Alpnach erlaubt.
 3
 
 Das Kinderpatent berechtigt nicht zum Fischfang mit dem Ködernetz.
@@ -327,26 +303,22 @@ Das Kinderpatent berechtigt nicht zum Fischfang mit dem Ködernetz.
 4
 
 Wer zur Verwendung von Köderfischen berechtigt ist, darf solche nur für
-die eigenen Gerätschaften mit dem Ködernetz (Senknetz), der
-Köderreuse oder mit der Flasche fangen. Das zum Köderfang ausgelegte
-Gerät muss von der verantwortlichen Person überwacht werden.
+die eigenen Gerätschaften mit dem Ködernetz (Senknetz), der Köderreuse oder mit der Flasche fangen. Das zum Köderfang ausgelegte Gerät
+muss von der verantwortlichen Person überwacht werden.
 5
 
 Es dürfen keine Edelfische (Forellen, Saiblinge, Äschen, Felchen) als
 lebende Köder verwendet werden.
 6
 
-Lebende Köderfische dürfen nur in der Mundregion befestigt werden.
-Erlaubt ist der einfache Angelhaken mit oder ohne Widerhaken. Bei der
+Lebende Köderfische dürfen nur in der Mundregion befestigt werden. Erlaubt ist der einfache Angelhaken mit oder ohne Widerhaken. Bei der
 Schleppfischerei dürfen keine lebenden Köderfische verwendet werden.
 7
 
-Lebende Köderfische müssen aus dem zu fischenden Gewässer
-stammen. Ein Austausch ist nur zwischen dem Lungerer-, Sarner- und
-Wichelsee gestattet. Lebende Köderfische aus dem Alpnachersee dürfen
-auch im Lungerer-, Sarner- und Wichelsee verwendet werden.
+Lebende Köderfische müssen aus dem zu fischenden Gewässer stammen. Ein Austausch ist nur zwischen dem Lungerer-, Sarner- und Wichelsee gestattet. Lebende Köderfische aus dem Alpnachersee dürfen auch
+im Lungerer-, Sarner- und Wichelsee verwendet werden.
 
-4
+5)
 
 SR 747.201.1 (Art. 53 Abs. 1)
 5
@@ -360,18 +332,10 @@ Gerätschaften der Berufsfischerei
 1
 
 Die erlaubten Gerätschaften für die Ausübung der Berufsfischerei im
-Sarnerund
-Alpnachersee
-sind
-im
-Anhang
-zu
-diesen
-Ausführungsbestimmungen geregelt. *
+Sarner- und Alpnachersee sind im Anhang zu diesen Ausführungsbestimmungen geregelt. *
 2
 
-Für wissenschaftliche Untersuchungen und für Sonderfänge kann die
-Fischereiverwaltung andere Maschenweiten und Fanggeräte bewilligen.
+Für wissenschaftliche Untersuchungen und für Sonderfänge kann die Fischereiverwaltung andere Maschenweiten und Fanggeräte bewilligen.
 Art. 12
 
 Angelfischerei
@@ -379,102 +343,68 @@ a. Seefischerei (1. Januar bis 31. Dezember)
 
 1
 
-Die erlaubten Gerätschaften bei der Angelfischerei richten sich
-grundsätzlich nach den Bestimmungen von Art. 20 ff. der kantonalen
-Fischereiverordnung5). Zusätzlich gelten für folgende Gewässer
-besondere Bestimmungen:
+Die erlaubten Gerätschaften bei der Angelfischerei richten sich grundsätzlich nach den Bestimmungen von Art. 20 ff. der kantonalen Fischereiverordnung6). Zusätzlich gelten für folgende Gewässer besondere Bestimmungen:
 a. * Sarnersee:
-1.
-Die Spinn-, Grund- und Zapfenfischerei ist mit natürlichem oder
-künstlichem Köder mit einfachen oder mehrendigen
-Angelhaken ohne Widerhaken erlaubt.
-2.
-Die Flugfischerei ist mit einer Angelrute mit höchstens drei
-künstlichen Ködern am Vorfach mit einfachem oder
-mehrendigem Angelhaken ohne Widerhaken erlaubt.
-3.
-Die Hegene darf höchstens sechs an der Leitschnur
-angebrachte Seitenschnüre mit je einem einfachen
-Angelhaken mit oder ohne Widerhaken aufweisen. An der
-Hegene ist anstelle der Bleibeschwerung der Jucker mit
-einfachem oder mehrendigem Angelhaken ohne Widerhaken
-erlaubt.
+1. * Die Spinn-, Grund- und Zapfenfischerei ist mit natürlichem oder
+künstlichem Köder mit einfachen oder mehrendigen Angelhaken erlaubt.
+2. * Die Flugfischerei ist mit einer Angelrute mit höchstens drei
+künstlichen Ködern am Vorfach mit einfachem oder mehrendigem Angelhaken erlaubt.
+3. * Die Hegene darf höchstens sechs an der Leitschnur angebrachte Seitenschnüre mit je einem einfachen Angelhaken aufweisen. An der Hegene ist anstelle der Bleibeschwerung der
+Jucker mit einfachem oder mehrendigem Angelhaken erlaubt.
 4.
 Das Senknetz ist nur zum Köderfischfang erlaubt. Es darf
 höchstens 1 m² Fläche aufweisen und die Maschenweite darf
 höchstens 6 mm betragen.
 5.
-Die Köderflasche und Köderreuse darf nur während der
-Tageszeit benützt werden.
+Die Köderflasche und Köderreuse darf nur während der Tageszeit benützt werden.
 
-5
+6)
 
 6
 
 GDB 651.21
 
 651.211
-6.
 
 b.
 
 c.
 
-6
-7
-8
+7)
+8)
+9)
 
-Bei der Schleppfischerei mit Ruten, Tiefseeschleike und in der
+6. * Bei der Schleppfischerei mit Ruten, Tiefseeschleike und in der
 Wirkung vergleichbaren Geräten sind je Boot höchstens sechs
-Anbissstellen mit einfachen oder mehrendigen Angelhaken mit
-oder ohne Widerhaken erlaubt. Der Einsatz von Seehunden
-(über und unter Wasser) ist verboten. Als seitliche Ausleger
-sind Sideplaner und Rutenhunde erlaubt, wobei der seitliche
-Abstand zum Boot höchstens 10 Meter betragen darf. Das
-Boot
-ist
-gemäss
-den
-Vorschriften
-der
-Binnenschiffahrtsverordnung6) mit einem weissen Ball zu
-kennzeichnen.
+Anbissstellen mit einfachen oder mehrendigen Angelhaken erlaubt. Der Einsatz von Seehunden (über und unter Wasser) ist
+verboten. Als seitliche Ausleger sind Sideplaner und Rutenhunde erlaubt, wobei der seitliche Abstand zum Boot höchstens 20
+Meter betragen darf. Das Boot ist gemäss den Vorschriften der
+Binnenschiffahrtsverordnung7) mit einem weissen Ball zu kennzeichnen.
+7. * Das Verwenden von Angeln mit Widerhaken ist für Anglerinnen
+und Angler, welche über einen Sachkunde-Nachweis nach Art.
+2 dieser Ausführungsbestimmungen verfügen, zugelassen.
 Wichelsee:
 1.
 Im Wichelsee, von der Einmündung der Sarneraa bis zum
-Stauwehr, dürfen nur Erwachsene mit einem Seepatent
-fischen.
-2.
-Die Spinn-, Grund- und Zapfenfischerei ist mit natürlichem oder
-künstlichem Köder mit einfachen oder mehrendigen
-Angelhaken ohne Widerhaken erlaubt.
-3.
-Die Flugfischerei ist mit einer Angelrute mit höchstens drei
-künstlichen Ködern am Vorfach mit einfachem oder
-mehrendigem Angelhaken ohne Widerhaken erlaubt.
+Stauwehr, dürfen nur Erwachsene mit einem Seepatent fischen.
+2. * Die Spinn-, Grund- und Zapfenfischerei ist mit natürlichem oder
+künstlichem Köder mit einfachen oder mehrendigen Angelhaken erlaubt.
+3. * Die Flugfischerei ist mit einer Angelrute mit höchstens drei
+künstlichen Ködern am Vorfach mit einfachem oder mehrendigem Angelhaken erlaubt.
 4.
-Es ist verboten, Boote oder andere schwimmende
-Gegenstände zu benützen.
+Es ist verboten, Boote oder andere schwimmende Gegenstände zu benützen.
+5. * Das Verwenden von Angeln mit Widerhaken ist für Anglerinnen
+und Angler, welche über einen Sachkunde-Nachweis nach Art.
+2 dieser Ausführungsbestimmungen verfügen, zugelassen.
 Alpnachersee:
 1.
 Im Alpnachersee gelten die Bestimmungen der interkantonalen
 Vereinbarung über die Fischerei im Vierwaldstättersee vom 29.
-September
-19787)
-sowie
-die
-dazugehörenden
-Ausführungsbestimmungen vom 4. Juni 20088).
-2.
-Überdies sind bei der Schleppfischerei mit Ruten,
-Tiefseeschleike und in der Wirkung vergleichbaren Geräten je
-Boot höchstens sechs Anbissstellen mit einfachen oder
-mehrendigen Angelhaken mit oder ohne Widerhaken erlaubt.
-Der Einsatz von Seehunden (über und unter Wasser) ist
-verboten. Als seitliche Ausleger sind Sideplaner und
-Rutenhunde erlaubt, wobei der seitliche Abstand zum Boot
-höchstens 10 Meter betragen darf.
-
+September 19788) sowie die dazugehörenden Ausführungsbestimmungen vom 4. Juni 20089).
+2. * Überdies sind bei der Schleppfischerei mit Ruten, Tiefseeschleike und in der Wirkung vergleichbaren Geräten je Boot
+höchstens sechs Anbissstellen mit einfachen oder mehrendigen Angelhaken erlaubt. Der Einsatz von Seehunden (über
+und unter Wasser) ist verboten. Als seitliche Ausleger sind Sideplaner und Rutenhunde erlaubt, wobei der seitliche Abstand
+zum Boot höchstens 20 Meter betragen darf.
 SR 747.201.1 (Art. 31)
 GDB 651.3
 GDB 651.311
@@ -488,14 +418,11 @@ b. Fliessgewässerfischerei
 1
 
 Bei der Fliessgewässerfischerei (ausgenommen im Sewensee) ist die
-Verwendung von toten und lebenden Köderfischen untersagt. In der
-Sarneraa von Sarnen bis Alpnach dürfen tote Köderfische verwendet
-werden.
+Verwendung von toten und lebenden Köderfischen untersagt. In der Sarneraa von Sarnen bis Alpnach dürfen tote Köderfische verwendet werden.
 2
 
 Das Fischen mit Gamben in jeglicher Ausführung ist untersagt. Oberhalb
-der Beschwerung dürfen keine Seitenschnüre (Paternostersystem)
-angebracht werden.
+der Beschwerung dürfen keine Seitenschnüre (Paternostersystem) angebracht werden.
 3
 
 Die Verwendung von Angeln mit Widerhaken ist verboten.
@@ -503,40 +430,32 @@ Die Verwendung von Angeln mit Widerhaken ist verboten.
 4
 
 Ausgenommen bei der Fliegenfischerei darf nur mit der Angelgrösse Nr.
-2 oder mit einer grösseren Angel gefischt werden (siehe Abbildung im
-Anhang).
+2 oder mit einer grösseren Angel gefischt werden (siehe Abbildung im Anhang).
 5
 
-Das Auswechseln behändigter Fische, die das Fangmindestmass
-erreichen, ist untersagt.
+Das Auswechseln behändigter Fische, die das Fangmindestmass erreichen, ist untersagt.
 6
 
 Für folgende Fliessgewässer gelten besondere Vorschriften:
 a.
 Sarneraa, von Sarnen bis Alpnach:
-1.
-1. Mai bis 30. September: Die Angelgrösse ist nicht
-beschränkt. Die Verwendung eines Spinners/Löffels mit einer
-einfachen Angel und des toten Köderfisches ist erlaubt.
-2.
-1. bis 31. Oktober: Die Angelgrösse ist nicht beschränkt. Die
-Verwendung eines Spinners/Löffels, Streamers, Twisters und
-ähnlichem sowie des toten Köderfisches ist nicht erlaubt.
+1. * 1. Mai bis 30. September: Die Angelgrösse ist nicht beschränkt. Die Verwendung des toten Köderfisches ist erlaubt.
+2. * 1. Oktober bis 30. April: Die Angelgrösse ist nicht beschränkt.
+Die Verwendung eines Spinners/Löffels, Streamers, Twisters
+und ähnlichem sowie des toten Köderfisches ist nicht erlaubt.
 b.
 Sewensee (1. Mai bis 30. September):
-1.
-Die Angelgrösse ist nicht beschränkt. Die Verwendung des
-Widerhakens, des Spinners/Löffels und des toten Köderfisches
-ist erlaubt.
+1. * Die Angelgrösse ist nicht beschränkt. Die Verwendung des toten Köderfisches ist erlaubt.
 2.
 Die Verwendung von lebenden Köderfischen ist nur an Stellen
 erlaubt, wo Wasserpflanzen dominieren.
 3.
-Der Fang von Köderfischen ist nur für das Fischen im
-Sewensee gestattet.
+Der Fang von Köderfischen ist nur für das Fischen im Sewensee gestattet.
 4.
-Es ist verboten, Boote oder andere schwimmende
-Gegenstände zu benützen.
+Es ist verboten, Boote oder andere schwimmende Gegenstände zu benützen.
+5. * Das Verwenden von Angeln mit Widerhaken ist für Anglerinnen
+und Angler, welche über einen Sachkunde-Nachweis nach Art.
+2 dieser Ausführungsbestimmungen verfügen, zugelassen.
 Art. 14
 1
 
@@ -572,35 +491,23 @@ Zahlenmässige Fangbeschränkung
 
 1
 
-Bei der Angelfischerei im Sarnersee und Wichelsee dürfen je Tag und
-fischende Person gesamthaft fünf forellenartige Fische und 15 Felchen
-gefangen werden. *
+Bei der Angelfischerei im Sarnersee und Wichelsee dürfen je Tag und fischende Person gesamthaft fünf forellenartige Fische und 15 Felchen gefangen werden. *
 2
 
 Im Sewensee dürfen pro Tag höchstens drei Forellen gefangen werden.
-In
-den
-übrigen
-Fliessgewässern
-im
-Sinne
-dieser
-Ausführungsbestimmungen ist je Tag der Fang von fünf Edelfischen
-(Forellen, Saiblinge, Äschen, Felchen), wovon höchstens drei Äschen,
-erlaubt.
+In den übrigen Fliessgewässern im Sinne dieser Ausführungsbestimmungen ist je Tag der Fang von fünf Edelfischen (Forellen, Saiblinge, Äschen,
+Felchen), wovon höchstens drei Äschen, erlaubt.
 Art. 16
 
 Örtliche Einschränkungen
 
 1
 
-Das Waten in der Sarneraa vom Ausfluss aus dem Sarnersee bis
-Kägiswil, Brücke A 8, ist verboten.
+Das Waten in der Sarneraa vom Ausfluss aus dem Sarnersee bis Kägiswil, Brücke A 8, ist verboten.
 2
 
 Unterhalb der Bojenlinie im Sarnersee, verlaufend vom Kurhaus am
-See, Wilen, in gerader Richtung zum Seehof, Sachseln, werden die
-Berufsfischer auf Zusehen hin vom 1. April bis 30. September keine Netze
+See, Wilen, in gerader Richtung zum Seehof, Sachseln, werden die Berufsfischer auf Zusehen hin vom 1. April bis 30. September keine Netze
 setzen.
 3
 
@@ -608,15 +515,8 @@ Das Betreten und Befahren von Seerosen, Schilf- und Binsenbeständen
 ist verboten.
 4
 
-Die Vorschriften des Natur- und Gewässerschutzes (Schutz der
-Ufervegetation) sind zu befolgen. Ufer, Lagerplätze und Gewässer sind
-reinzuhalten.
-Es
-dürfen
-insbesondere
-keine
-Fischereiabfälle
-liegengelassen oder ins Wasser geworfen werden.
+Die Vorschriften des Natur- und Gewässerschutzes (Schutz der Ufervegetation) sind zu befolgen. Ufer, Lagerplätze und Gewässer sind reinzuhalten. Es dürfen insbesondere keine Fischereiabfälle liegengelassen
+oder ins Wasser geworfen werden.
 
 9
 
@@ -629,8 +529,7 @@ Zeitliche Einschränkungen
 
 Das gewerbsmässige Fischen ist an Sonn- und Feiertagen verboten. Es
 ist nur das Setzen der Netze ab 09.00 Uhr erlaubt. In Ausnahmefällen,
-wie Sturm, starke Strömung und beim Laichfischfang usw. ist das
-notwendige Heben der Netze auch an Sonn- und Feiertagen gestattet.
+wie Sturm, starke Strömung und beim Laichfischfang usw. ist das notwen dige Heben der Netze auch an Sonn- und Feiertagen gestattet.
 2
 
 Die Fischerei ist zur Nachtzeit allgemein verboten. Als Nachtzeit gilt:
@@ -646,9 +545,7 @@ Die Schleppfischerei ist nur bei Tageslicht gestattet.
 
 4
 
-Die Nachtfischerei auf Aale und Trüschen ist vom Ufer aus erlaubt,
-ausgenommen im Alpnachersee in der Bucht bei der Einmündung der
-Sarneraa.
+Die Nachtfischerei auf Aale und Trüschen ist vom Ufer aus erlaubt, ausgenommen im Alpnachersee in der Bucht bei der Einmündung der Sarne raa.
 Art. 18
 
 Schonrevier
@@ -659,8 +556,9 @@ In folgenden Bächen ist jegliches Fischen untersagt:
 a. * …
 b.
 Fischpass und Entlastungsgerinne am Staudamm Wichelsee;
-c.
-Höllbach in Lungern.
+c. * Höllbach in Lungern;
+d. * Umgehungsgerinne an der Kleinen Schliere unterhalb der Brücke
+A8.
 Art. 19
 
 Einführen und Einsetzen fremder Fische und Krebse
@@ -668,7 +566,7 @@ Einführen und Einsetzen fremder Fische und Krebse
 1
 
 Das Einführen und Einsetzen fremder Fische und Krebse richtet sich
-nach den Bestimmungen der Bundesgesetzgebung über die Fischerei 9).
+nach den Bestimmungen der Bundesgesetzgebung über die Fischerei 10).
 Bewilligungsgesuche sind mit einem begründeten Antrag an die kantonale
 Fischereiverwaltung einzureichen.
 7. Schlussbestimmungen
@@ -678,21 +576,9 @@ Statistik
 
 1
 
-Jede
-patentinhabende
-Person
-ist
-gemäss
-den
-Ausführungsbestimmungen
-über
-die
-Fischfangstatistik 10)
-zur
-wahrheitsgetreuen Führung und Abgabe der Fangstatistik verpflichtet.
-
-9
-10
+Jede patentinhabende Person ist gemäss den Ausführungsbestimmungen über die Fischfangstatistik 11) zur wahrheitsgetreuen Führung und Abgabe der Fangstatistik verpflichtet.
+10)
+11)
 
 10
 
@@ -707,38 +593,33 @@ Aufhebung bisherigen Rechts
 1
 
 Die Ausführungsbestimmungen über die Fischerei vom 3. Februar
-199811) werden aufgehoben.
+199812) werden aufgehoben.
 Art. 22
 
 Inkrafttreten
 
 1
 
-Diese Ausführungsbestimmungen treten, unter Vorbehalt
-Genehmigungdurch den Bund12), am 1. Januar 2009 in Kraft.
-
-der
+Diese Ausführungsbestimmungen treten, unter Vorbehalt der Genehmigung durch den Bund13), am 1. Januar 2009 in Kraft.
 
 Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2008, 85
-geändert durch
+geändert durch:
 - Nachtrag vom 22. Juni 2010, vom Eidgenössischen Departement für
 Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am 28.
 Oktober 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 38)
 - Nachtrag vom 13. November 2012, vom Eidgenössischen Departement
 für Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am
 22. Januar 2013, in Kraft seit 1. Januar 2013 (OGS 2012, 62)
+- Nachtrag vom 20. Mai 2014, vom Eidgenössischen Departement für
+Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am 18.
+Juli 2014, in Kraft seit 1. Juli 2014 (OGS 2014, 21)
 
-11
-12
+12)
+13)
 
 OGS 1999, 9, OGS 2002, 68, OGS 2006, 73
-Vom Eidgenössischen Departement für Umwelt, Verkehr,
-Kommunikation (UVEK) genehmigt am 3. Dezember 2008
-
-Energie
-
-und
+Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am 3. Dezember 2008
 11
 
 651.211
@@ -822,6 +703,86 @@ OGS 2012, 62
 
 01.01.2013
 
+aufgehoben
+
+OGS 2012, 62
+
+20.05.2014
+20.05.2014
+20.05.2014
+
+01.07.2014
+01.07.2014
+01.07.2014
+
+geändert
+geändert
+geändert
+
+OGS 2014, 21
+OGS 2014, 21
+OGS 2014, 21
+
+20.05.2014
+
+01.07.2014
+
+geändert
+
+OGS 2014, 21
+
+20.05.2014
+
+01.07.2014
+
+geändert
+
+OGS 2014, 21
+
+20.05.2014
+
+01.07.2014
+
+geändert
+
+OGS 2014, 21
+
+20.05.2014
+
+01.07.2014
+
+eingefügt
+
+OGS 2014, 21
+
+20.05.2014
+
+01.07.2014
+
+geändert
+
+OGS 2014, 21
+
+20.05.2014
+
+01.07.2014
+
+geändert
+
+OGS 2014, 21
+
+20.05.2014
+
+01.07.2014
+
+eingefügt
+
+OGS 2014, 21
+
+20.05.2014
+
+01.07.2014
+
 Erlass
 Art. 2
 Art. 3
@@ -840,12 +801,107 @@ Art. 14 Abs. 1,
 e.
 Art. 18 Abs. 1,
 a.
+Art. 2 Abs. 1, a.
+Art. 4 Abs. 2
+Art. 12 Abs. 1,
+a., 1.
+Art. 12 Abs. 1,
+a., 2.
+Art. 12 Abs. 1,
+a., 3.
+Art. 12 Abs. 1,
+a., 6.
+Art. 12 Abs. 1,
+a., 7.
+Art. 12 Abs. 1,
+b., 2.
+Art. 12 Abs. 1,
+b., 3.
+Art. 12 Abs. 1,
+b., 5.
+Art. 12 Abs. 1,
+c., 2.
 
-aufgehoben
+geändert
 
-OGS 2012, 62
+OGS 2014, 21
 
 12
+
+651.211
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+20.05.2014
+
+01.07.2014
+
+geändert
+
+OGS 2014, 21
+
+20.05.2014
+
+01.07.2014
+
+geändert
+
+OGS 2014, 21
+
+20.05.2014
+
+01.07.2014
+
+geändert
+
+OGS 2014, 21
+
+20.05.2014
+
+01.07.2014
+
+eingefügt
+
+OGS 2014, 21
+
+20.05.2014
+
+01.07.2014
+
+geändert
+
+OGS 2014, 21
+
+20.05.2014
+
+01.07.2014
+
+Art. 13 Abs. 6,
+a., 1.
+Art. 13 Abs. 6,
+a., 2.
+Art. 13 Abs. 6,
+b., 1.
+Art. 13 Abs. 6,
+b., 5.
+Art. 18 Abs. 1,
+c.
+Art. 18 Abs. 1,
+d.
+
+eingefügt
+
+OGS 2014, 21
+
+13
 
 651.211
 
@@ -862,7 +918,9 @@ Fundstelle
 
 Erlass
 Art. 2
+Art. 2 Abs. 1, a.
 Art. 3
+Art. 4 Abs. 2
 Art. 5 Abs. 1, c.
 Art. 6 Abs. 1,
 1., d.
@@ -873,33 +931,60 @@ a.
 Art. 11 Abs. 1
 Art. 12 Abs. 1,
 a.
-Art. 14 Abs. 1,
-e.
-Art. 15 Abs. 1
-Art. 18 Abs. 1,
-a.
+Art. 12 Abs. 1,
+a., 1.
+Art. 12 Abs. 1,
+a., 2.
+Art. 12 Abs. 1,
+a., 3.
+Art. 12 Abs. 1,
+a., 6.
+Art. 12 Abs. 1,
+a., 7.
+Art. 12 Abs. 1,
+b., 2.
+Art. 12 Abs. 1,
+b., 3.
+Art. 12 Abs. 1,
+b., 5.
+Art. 12 Abs. 1,
+c., 2.
+Art. 13 Abs. 6,
+a., 1.
+Art. 13 Abs. 6,
+a., 2.
+Art. 13 Abs. 6,
+b., 1.
 
 28.10.2008
 22.06.2010
+20.05.2014
 22.06.2010
+20.05.2014
 22.06.2010
 22.06.2010
 
 01.01.2009
 01.01.2011
+01.07.2014
 01.01.2011
+01.07.2014
 01.01.2011
 01.01.2011
 
 Erstfassung
 totalrevidiert
+geändert
 totalrevidiert
+geändert
 aufgehoben
 aufgehoben
 
 OGS 2008, 85
 OGS 2010, 38
+OGS 2014, 21
 OGS 2010, 38
+OGS 2014, 21
 OGS 2010, 38
 OGS 2010, 38
 
@@ -930,6 +1015,136 @@ geändert
 
 OGS 2010, 38
 OGS 2010, 38
+
+20.05.2014
+
+01.07.2014
+
+geändert
+
+OGS 2014, 21
+
+20.05.2014
+
+01.07.2014
+
+geändert
+
+OGS 2014, 21
+
+20.05.2014
+
+01.07.2014
+
+geändert
+
+OGS 2014, 21
+
+20.05.2014
+
+01.07.2014
+
+geändert
+
+OGS 2014, 21
+
+20.05.2014
+
+01.07.2014
+
+eingefügt
+
+OGS 2014, 21
+
+20.05.2014
+
+01.07.2014
+
+geändert
+
+OGS 2014, 21
+
+20.05.2014
+
+01.07.2014
+
+geändert
+
+OGS 2014, 21
+
+20.05.2014
+
+01.07.2014
+
+eingefügt
+
+OGS 2014, 21
+
+20.05.2014
+
+01.07.2014
+
+geändert
+
+OGS 2014, 21
+
+20.05.2014
+
+01.07.2014
+
+geändert
+
+OGS 2014, 21
+
+20.05.2014
+
+01.07.2014
+
+geändert
+
+OGS 2014, 21
+
+20.05.2014
+
+01.07.2014
+
+geändert
+
+OGS 2014, 21
+
+14
+
+651.211
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 13 Abs. 6,
+b., 5.
+Art. 14 Abs. 1,
+e.
+Art. 15 Abs. 1
+Art. 18 Abs. 1,
+a.
+Art. 18 Abs. 1,
+c.
+Art. 18 Abs. 1,
+d.
+
+20.05.2014
+
+01.07.2014
+
+eingefügt
+
+OGS 2014, 21
 
 13.11.2012
 
@@ -951,7 +1166,23 @@ aufgehoben
 OGS 2010, 38
 OGS 2012, 62
 
-13
+20.05.2014
+
+01.07.2014
+
+geändert
+
+OGS 2014, 21
+
+20.05.2014
+
+01.07.2014
+
+eingefügt
+
+OGS 2014, 21
+
+15
 
 651.211
 Anhang zu den Ausführungsbestimmungen über die Fischerei
