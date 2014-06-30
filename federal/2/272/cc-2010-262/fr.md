@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
 title: "Code de procédure civile du 19 décembre 2008 (CPC)"
 short: "CPC"
 lang: "fr"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20130501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-262-20130501-fr-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-262-20140701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Code de procédure civile
 272
 
 (CPC)
-du 19 décembre 2008 (Etat le 1er mai 2013)
+du 19 décembre 2008 (Etat le 1er juillet 2014)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 122, al. 1, de la Constitution1,
@@ -114,7 +114,7 @@ les litiges portant sur l’usage d’une raison de commerce;
 d.
 
 les litiges relevant de la loi fédérale du 19 décembre 1986 contre la concurrence déloyale4 lorsque la valeur litigieuse dépasse 30 000 francs ou que la
-Confédération exerce sont droit d’action;
+Confédération exerce son droit d’action;
 
 e.
 
@@ -5376,24 +5376,16 @@ teur expérimenté dans le domaine de l’assistance et en matière juridique.
 2 Le tribunal examine s’il doit instituer une curatelle, en particulier dans les cas
 
 suivants:
-a.
-
-les parents déposent des conclusions différentes relatives à l’attribution de
-l’autorité parentale ou du droit de garde ou à des questions importantes
-concernant leurs relations personnelles avec l’enfant;
-
-b.84 l’autorité de protection de l’enfant ou le père ou la mère le requièrent;
-c.
+a.84 les parents déposent des conclusions différentes relatives à l’attribution de
+l’autorité parentale ou de la garde ou à des questions importantes concernant
+leurs relations personnelles avec l’enfant;
+b.85 l’autorité de protection de l’enfant ou le père ou la mère le requièrent;
 
 84
+85
 
-le tribunal, sur la base de l’audition des parents ou de l’enfant ou pour
-d’autres raisons:
-1. doute sérieusement du bien-fondé des conclusions communes des
-parents concernant l’attribution de l’autorité parentale ou du droit de
-garde ou la façon dont les relations personnelles sont réglées,
-2. envisage d’ordonner une mesure de protection de l’enfant.
-
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 juin 2013 (Autorité parentale), en
+vigueur depuis le 1er juil. 2014 (RO 2013 357; FF 2011 8315).
 Nouvelle teneur selon le ch. 3 de l’annexe 2, en vigueur depuis le 1er janv. 2013
 (RO 2010 1739; FF 2006 6841; RO 2011 725; FF 2006 6635).
 
@@ -5403,6 +5395,14 @@ Nouvelle teneur selon le ch. 3 de l’annexe 2, en vigueur depuis le 1er janv. 2
 
 Procédure civile
 
+c.
+
+le tribunal, sur la base de l’audition des parents ou de l’enfant ou pour
+d’autres raisons:
+1.86 doute sérieusement du bien-fondé des conclusions communes des parents concernant l’attribution de l’autorité parentale ou de la garde ou la
+façon dont leurs relations personnelles avec l’enfant sont réglées,
+2. envisage d’ordonner une mesure de protection de l’enfant.
+
 3 Sur demande de l’enfant capable de discernement, le tribunal désigne un représen-
 
 tant. L’enfant peut former un recours contre le rejet de sa demande.
@@ -5411,11 +5411,7 @@ Art. 300
 Compétences du représentant
 
 Le représentant de l’enfant peut déposer des conclusions et interjeter recours lorsqu’il s’agit:
-a.
-
-de décisions relatives à l’attribution de l’autorité parentale ou du droit de
-garde;
-
+a.87 de décisions relatives à l’attribution de l’autorité parentale ou de la garde;
 b.
 
 de questions importantes concernant les relations personnelles;
@@ -5437,10 +5433,9 @@ b.
 
 à l’enfant, s’il est âgé de quatorze ans au moins;
 
-c.
-
-le cas échéant, au curateur si la décision concerne l’attribution de l’autorité
-parentale ou du droit de garde, des questions importantes relatives aux relations personnelles ou des mesures de protection de l’enfant.
+c.88 le cas échéant, au curateur si la décision concerne l’attribution de l’autorité
+parentale ou de la garde, des questions importantes relatives aux relations
+personnelles ou des mesures de protection de l’enfant.
 
 Chapitre 3
 
@@ -5454,14 +5449,34 @@ Champ d’application
 
 a.
 
-aux décisions prises en application de la convention de La Haye du 25 octobre 1980 sur les aspects civils de l’enlèvement international d’enfants85 et de
+86
+87
+88
+89
+90
+
+72
+
+aux décisions prises en application de la convention de La Haye du 25 octobre 1980 sur les aspects civils de l’enlèvement international d’enfants89 et de
 la convention européenne du 20 mai 1980 sur la reconnaissance et l’exécution des décisions en matière de garde des enfants et le rétablissement de la
-garde des enfants86;
+garde des enfants90;
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 juin 2013 (Autorité parentale), en
+vigueur depuis le 1er juil. 2014 (RO 2013 357; FF 2011 8315).
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 juin 2013 (Autorité parentale), en
+vigueur depuis le 1er juil. 2014 (RO 2013 357; FF 2011 8315).
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 juin 2013 (Autorité parentale), en
+vigueur depuis le 1er juil. 2014 (RO 2013 357; FF 2011 8315).
+RS 0.211.230.02
+RS 0.211.230.01
+
+CPC
+
+272
 
 b.
 
 au versement à l’enfant d’une contribution extraordinaire nécessaire pour
-couvrir des besoins extraordinaires et imprévus (art. 286, al. 3, CC87);
+couvrir des besoins extraordinaires et imprévus (art. 286, al. 3, CC91);
 
 c.
 
@@ -5470,22 +5485,7 @@ de l’enfant, hors procès relatif à l’obligation alimentaire des père et m
 (art. 291 et 292 CC).
 
 2 Les dispositions de la loi fédérale du 21 décembre 2007 sur l’enlèvement international d’enfants et les Conventions de La Haye sur la protection des enfants et des
-adultes88 sont réservées.
-85
-86
-87
-88
-
-72
-
-RS 0.211.230.02
-RS 0.211.230.01
-RS 210
-RS 211.222.32
-
-272
-
-CPC
+adultes92 sont réservées.
 
 Chapitre 4
 
@@ -5530,13 +5530,24 @@ Art. 305
 Champ d’application
 
 La procédure sommaire s’applique:
-
-89
-
 a.
 
+91
+92
+93
+
 à la fixation des contributions pécuniaires dues pour l’entretien de la communauté et l’injonction aux débiteurs (art. 13, al. 2 et 3, de la loi du 18 juin
-2004 sur le partenariat, LPart89);
+2004 sur le partenariat, LPart93);
+
+RS 210
+RS 211.222.32
+RS 211.231
+
+73
+
+272
+
+Procédure civile
 
 b.
 
@@ -5562,13 +5573,6 @@ f.
 
 à l’obligation des partenaires de collaborer à l’établissement d’un inventaire
 (art. 20, al. 1, LPart);
-RS 211.231
-
-73
-
-272
-
-Procédure civile
 
 g.
 
@@ -5619,46 +5623,35 @@ les décisions de première instance sur les mesures provisionnelles.
 2 Dans les affaires patrimoniales, l’appel est recevable si la valeur litigieuse au
 
 dernier état des conclusions est de 10 000 francs au moins.
+
+74
+
+272
+
+CPC
+
 Art. 309
 
 Exceptions
 
-L’appel n’est pas recevable:90
-
-90
-
-91
-
-74
-
+L’appel n’est pas recevable:94
 a.
 
 contre les décisions du tribunal de l’exécution;
 
 b.
 
-dans les affaires suivantes relevant de la LP91:
+dans les affaires suivantes relevant de la LP95:
 1. la révocation de la suspension (art. 57d LP),
 2. la recevabilité d’une opposition tardive (art. 77 LP),
 3. la mainlevée (art. 80 à 84 LP),
 4. l’annulation ou la suspension de la poursuite (art. 85 LP),
-
-Nouvelle teneur selon l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en
-oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601;
-FF 2009 1497).
-RS 281.1
-
-272
-
-CPC
-
-5.
-
-la recevabilité de l’opposition dans la poursuite pour effet de change
+5. la recevabilité de l’opposition dans la poursuite pour effet de change
 (art. 185 LP),
-6.92 le séquestre (art. 272 et 278 LP),
-7.93 les décisions pour lesquelles le tribunal de la faillite ou du concordat est
+6.96 le séquestre (art. 272 et 278 LP),
+7.97 les décisions pour lesquelles le tribunal de la faillite ou du concordat est
 compétent selon la LP.
+
 Art. 310
 
 Motifs
@@ -5678,7 +5671,7 @@ Appel, réponse et appel joint
 
 Art. 311
 
-Introduction de l’appel94
+Introduction de l’appel98
 
 1 L’appel, écrit et motivé, est introduit auprès de l’instance d’appel dans les 30 jours
 
@@ -5693,32 +5686,19 @@ Réponse
 1 L’instance d’appel notifie l’appel à la partie adverse pour qu’elle se détermine par
 
 écrit, sauf si l’appel est manifestement irrecevable ou infondé.
-2 La réponse doit être déposée dans un délai de 30 jours.
 
-Art. 313
-
-Appel joint
-
-1 La partie adverse peut former un appel joint dans la réponse.
-2 L’appel joint devient caduc dans les cas suivants:
-
-92
-
-93
 94
 
-a.
+95
+96
 
-l’instance de recours déclare l’appel principal irrecevable;
+97
+98
 
-b.
-
-l’appel principal est rejeté parce que manifestement infondé;
-
-c.
-
-l’appel principal est retiré avant le début des délibérations.
-
+Nouvelle teneur selon l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en
+oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601;
+FF 2009 1497).
+RS 281.1
 Nouvelle teneur selon l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en
 oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601;
 FF 2009 1497).
@@ -5731,6 +5711,27 @@ Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LPa
 272
 
 Procédure civile
+
+2 La réponse doit être déposée dans un délai de 30 jours.
+
+Art. 313
+
+Appel joint
+
+1 La partie adverse peut former un appel joint dans la réponse.
+2 L’appel joint devient caduc dans les cas suivants:
+
+a.
+
+l’instance de recours déclare l’appel principal irrecevable;
+
+b.
+
+l’appel principal est rejeté parce que manifestement infondé;
+
+c.
+
+l’appel principal est retiré avant le début des délibérations.
 
 Art. 314
 
@@ -5786,6 +5787,12 @@ Faits et moyens de preuve nouveaux; modification de la demande
 1 Les faits et moyens de preuve nouveaux ne sont pris en compte qu’aux conditions
 
 suivantes:
+76
+
+272
+
+CPC
+
 a.
 
 ils sont invoqués ou produits sans retard;
@@ -5797,8 +5804,6 @@ que la partie qui s’en prévaut ait fait preuve de la diligence requise.
 
 2 La demande ne peut être modifiée que si:
 
-76
-
 a.
 
 les conditions fixées à l’art. 227, al. 1, sont remplies;
@@ -5806,10 +5811,6 @@ les conditions fixées à l’art. 227, al. 1, sont remplies;
 b.
 
 la modification repose sur des faits ou des moyens de preuve nouveaux.
-
-272
-
-CPC
 
 Art. 318
 
@@ -5873,6 +5874,12 @@ b.
 
 constatation manifestement inexacte des faits.
 
+77
+
+272
+
+Procédure civile
+
 Art. 321
 
 Introduction du recours
@@ -5888,12 +5895,6 @@ ordonnances d’instruction, à moins que la loi n’en dispose autrement.
 
 soit en mains du recourant.
 4 Le recours pour retard injustifié peut être formé en tout temps.
-
-77
-
-272
-
-Procédure civile
 
 Art. 322
 
@@ -5939,6 +5940,8 @@ Procédure et décision
 2 Elle peut statuer sur pièces.
 3 Si elle admet le recours, elle:
 
+78
+
 a.
 
 annule la décision ou l’ordonnance d’instruction et renvoie la cause à
@@ -5948,35 +5951,28 @@ b.
 
 rend une nouvelle décision, si la cause est en état d’être jugée.
 
+272
+
+CPC
+
 4 Si l’instance de recours constate un retard injustifié, elle peut impartir à l’instance
 
 précédente un délai pour traiter la cause.
 5 L’instance de recours communique sa décision aux parties avec une motivation
 
 écrite.
-Art. 327a95
+Art. 327a99
 
 Constatation de la force exécutoire selon la Convention de Lugano
 
 1 Lorsque le recours est dirigé contre une décision du tribunal de l’exécution au sens
 
 des art. 38 à 52 de la Convention du 30 octobre 2007 concernant la compétence
-95
-
-78
-
-Introduit par l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la
-conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
-
-272
-
-CPC
-
-judiciaire, la reconnaissance et l’exécution des décisions en matière civile et commerciale (Convention de Lugano)96, l’instance de recours examine avec un plein
+judiciaire, la reconnaissance et l’exécution des décisions en matière civile et commerciale (Convention de Lugano)100, l’instance de recours examine avec un plein
 pouvoir de cognition les motifs de refus prévus par la Convention de Lugano.
 2 Le recours a un effet suspensif. Les mesures conservatoires, en particulier le sé-
 
-questre visé à l’art. 271, al. 1, ch. 6, LP97, sont réservées.
+questre visé à l’art. 271, al. 1, ch. 6, LP101, sont réservées.
 3 En cas de recours contre la déclaration constatant la force exécutoire, le délai est
 
 régi par l’art. 43, par. 5, de la Convention de Lugano.
@@ -6011,7 +6007,7 @@ transaction judiciaire n’est pas valable.
 
 2 La révision pour violation de la convention du 4 novembre 1950 de sauvegarde des
 
-droits de l’homme et des libertés fondamentales (CEDH)98 peut être demandée aux
+droits de l’homme et des libertés fondamentales (CEDH)102 peut être demandée aux
 conditions suivantes:
 a.
 
@@ -6022,7 +6018,20 @@ b.
 
 une indemnité n’est pas de nature à remédier aux effets de la violation;
 
+99
+
+Introduit par l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la
+conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
+100 RS 0.275.12
+101 RS 281.1
+102 RS 0.101
+
+79
+
+272
 c.
+
+Procédure civile
 
 la révision est nécessaire pour remédier aux effets de la violation.
 
@@ -6036,21 +6045,7 @@ de révision est découvert; la demande est écrite et motivée.
 2 Le droit de demander la révision se périme par dix ans à compter de l’entrée en
 
 force de la décision, à l’exception des cas prévus à l’art. 328, al. 1, let. b.
-
-96
-97
-98
-
-RS 0.275.12
-RS 281.1
-RS 0.101
-
-79
-
-272
 Art. 330
-
-Procédure civile
 
 Avis de la partie adverse
 
@@ -6097,6 +6092,12 @@ calcul, le tribunal peut renoncer à demander aux parties de se déterminer.
 3 La décision d’interprétation ou de rectification peut faire l’objet d’un recours.
 4 La décision interprétée ou rectifiée est communiquée aux parties.
 
+80
+
+272
+
+CPC
+
 Titre 10
 Chapitre 1
 
@@ -6108,20 +6109,13 @@ Art. 335
 Champ d’application
 
 1 Les décisions sont exécutées selon les dispositions du présent chapitre.
-
-80
-
-272
-
-CPC
-
 2 Les décisions portant sur le versement d’une somme ou la fourniture de sûretés
 
-sont exécutées selon les dispositions de la LP99.
+sont exécutées selon les dispositions de la LP103.
 3 La reconnaissance, la déclaration de force exécutoire et l’exécution des décisions
 
 étrangères sont régies par le présent chapitre, à moins qu’un traité international ou la
-LDIP100 n’en dispose autrement.
+LDIP104 n’en dispose autrement.
 Art. 336
 
 Caractère exécutoire
@@ -6169,8 +6163,18 @@ Compétence et procédure
 
 res d’exécution ou suspendre l’exécution:
 a.
+103
+104
 
 le tribunal du domicile ou du siège de la partie succombante;
+RS 281.1
+RS 291
+
+81
+
+272
+
+Procédure civile
 
 b.
 
@@ -6182,19 +6186,7 @@ le tribunal du lieu où la décision à exécuter a été rendue.
 
 2 Le tribunal rend sa décision en procédure sommaire.
 
-99
-100
-
-RS 281.1
-RS 291
-
-81
-
-272
-
-Procédure civile
-
-Art. 340101
+Art. 340105
 
 Mesures conservatoires
 
@@ -6228,7 +6220,7 @@ Obligation de faire, de s’abstenir ou de tolérer
 tribunal de l’exécution peut:
 a.
 
-assortir la décision de la menace de la peine prévue à l’art. 292 CP102;
+assortir la décision de la menace de la peine prévue à l’art. 292 CP106;
 
 b.
 
@@ -6249,16 +6241,13 @@ ordonner l’exécution de la décision par un tiers.
 2 La partie succombante et les tiers sont tenus de fournir tous renseignements utiles
 
 et de tolérer les perquisitions nécessaires.
-3 La personne chargée de l’exécution peut requérir l’assistance de l’autorité compé-
 
-tente.
-
-101
+105
 
 Nouvelle teneur selon l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en
 oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601;
 FF 2009 1497).
-102 RS 311.0
+106 RS 311.0
 
 82
 
@@ -6266,6 +6255,9 @@ FF 2009 1497).
 
 CPC
 
+3 La personne chargée de l’exécution peut requérir l’assistance de l’autorité compé-
+
+tente.
 Art. 344
 
 Déclaration de volonté
@@ -6332,33 +6324,29 @@ Exceptions
 
 Ne sont pas directement exécutoires les titres relatifs à des prestations:
 
-103
-
-a.
-
-relevant de la loi du 24 mars 1995 sur l’égalité103;
-
-b.
-
-découlant de contrats de bail à loyer ou à ferme d’habitations et de locaux
-commerciaux et de bail à ferme agricole;
-
-RS 151.1
-
 83
 
 272
 
 Procédure civile
 
+a.
+
+relevant de la loi du 24 mars 1995 sur l’égalité107;
+
+b.
+
+découlant de contrats de bail à loyer ou à ferme d’habitations et de locaux
+commerciaux et de bail à ferme agricole;
+
 c.
 
-relevant de la loi du 17 décembre 1993 sur la participation104;
+relevant de la loi du 17 décembre 1993 sur la participation108;
 
 d.
 
 découlant d’un contrat de travail ou relevant de la loi du 6 octobre 1989 sur
-le service de l’emploi et la location de services105;
+le service de l’emploi et la location de services109;
 
 e.
 
@@ -6368,7 +6356,7 @@ Art. 349
 
 Titre portant sur une prestation en argent
 
-Le titre exécutoire portant sur une prestation en argent vaut titre de mainlevée définitive au sens des art. 80 et 81 LP106.
+Le titre exécutoire portant sur une prestation en argent vaut titre de mainlevée définitive au sens des art. 80 et 81 LP110.
 Art. 350
 
 Titre portant sur une autre prestation
@@ -6400,6 +6388,22 @@ Une décision judiciaire concernant la prestation due est réservée dans tous l
 La partie qui s’est obligée peut en particulier agir en tout temps pour faire constater
 l’inexistence, l’extinction ou la suspension de la prestation.
 
+107
+108
+109
+110
+
+84
+
+RS 151.1
+RS 822.14
+RS 823.11
+RS 281.1
+
+272
+
+CPC
+
 Partie 3
 Titre 1
 
@@ -6413,23 +6417,7 @@ Champ d’application
 1 Les dispositions de la présente partie s’appliquent aux procédures devant les tribu-
 
 naux arbitraux ayant leur siège en Suisse, sauf si les dispositions du chapitre 12 de la
-LDIP107 sont applicables.
-104
-105
-106
-107
-
-84
-
-RS 822.14
-RS 823.11
-RS 281.1
-RS 291
-
-272
-
-CPC
-
+LDIP111 sont applicables.
 2 Les parties peuvent, par une déclaration expresse dans la convention d’arbitrage ou
 
 dans une convention conclue ultérieurement, exclure l’application du présent titre et
@@ -6476,6 +6464,9 @@ recevoir la sentence en dépôt et attester son caractère exécutoire.
 2 Le canton du siège du tribunal arbitral désigne un tribunal différent ou composé
 
 différemment, qui, en instance unique:
+
+111
+
 a.
 
 nomme, récuse, destitue ou remplace des arbitres;
@@ -6487,6 +6478,14 @@ prolonge la mission du tribunal arbitral;
 c.
 
 assiste le tribunal arbitral dans l’accomplissement de tout acte de procédure.
+
+RS 291
+
+85
+
+272
+
+Procédure civile
 
 Titre 2
 
@@ -6502,13 +6501,6 @@ d’un rapport de droit déterminé.
 2 La validité de la convention ne peut pas être contestée pour le motif que le contrat
 
 principal ne serait pas valable.
-
-85
-
-272
-
-Procédure civile
-
 Art. 358
 
 Forme
@@ -6562,11 +6554,14 @@ Nomination par l’autorité judiciaire
 1 Lorsque la convention d’arbitrage ne prévoit pas d’autre organe de nomination ou
 
 si celui-ci ne nomme pas les membres dans un délai raisonnable, l’autorité judiciaire
-compétente en vertu de l’art. 356, al. 2, procède à la nomination, sur requête de l’une
-des parties, dans les cas suivants:
-
 86
 
+272
+
+CPC
+
+compétente en vertu de l’art. 356, al. 2, procède à la nomination, sur requête de l’une
+des parties, dans les cas suivants:
 a.
 
 les parties ne peuvent s’entendre sur la nomination de l’arbitre unique ou du
@@ -6581,10 +6576,6 @@ c.
 
 les arbitres désignés ne peuvent s’entendre sur le choix d’un président dans
 les 30 jours qui suivent leur nomination.
-
-272
-
-CPC
 
 2 En cas d’arbitrage multipartite, l’autorité judiciaire compétente en vertu de l’art.
 356, al. 2, peut nommer tous les arbitres.
@@ -6636,6 +6627,12 @@ b.
 à la demande de l’une d’elles ou du tribunal arbitral, par une décision de
 l’autorité judiciaire compétente en vertu de l’art. 356, al. 2.
 
+87
+
+272
+
+Procédure civile
+
 Titre 4
 
 Récusation, révocation et remplacement des arbitres
@@ -6658,12 +6655,6 @@ adopté par les parties;
 c.
 
 en cas de doutes légitimes sur son indépendance ou son impartialité.
-
-87
-
-272
-
-Procédure civile
 
 2 Une partie ne peut récuser un arbitre qu’elle a désigné ou contribué à désigner que
 
@@ -6708,6 +6699,13 @@ Révocation
 2 Lorsqu’un arbitre n’est pas en mesure de remplir sa mission en temps utile ou ne
 
 s’en acquitte pas avec la diligence requise, il peut être destitué, à la demande d’une
+
+88
+
+272
+
+CPC
+
 partie, par l’organe désigné par les parties ou, à défaut, par l’autorité judiciaire
 compétente en vertu de l’art. 356, al. 2.
 3 L’art. 369, al. 5, s’applique au recours contre la décision de révocation.
@@ -6722,12 +6720,6 @@ applicable, à moins que les parties n’en aient convenu ou n’en conviennent 
 2 Si le remplacement ne peut être effectué selon cette procédure, le nouvel arbitre est
 
 nommé par l’autorité judiciaire compétente en vertu de l’art. 356, al. 2, sauf si la
-88
-
-272
-
-CPC
-
 convention l’exclut ou que le retrait d’un membre du tribunal arbitral la rend caduque.
 3 Le tribunal arbitral reconstitué décide, à défaut d’entente entre les parties, dans
 quelle mesure les actes auxquels a participé l’arbitre remplacé sont réitérés.
@@ -6778,6 +6770,13 @@ soumettre la procédure arbitrale à la loi de procédure de leur choix.
 3 Le président du tribunal arbitral peut trancher lui-même certaines questions de
 
 procédure s’il y est autorisé par les parties ou par les autres membres du tribunal.
+
+89
+
+272
+
+Procédure civile
+
 4 Le tribunal arbitral garantit l’égalité entre les parties et leur droit d’être entendues
 
 en procédure contradictoire.
@@ -6794,13 +6793,6 @@ Mesures provisionnelles, sûretés et dommages-intérêts
 
 peut, à la demande d’une partie, ordonner des mesures provisionnelles, notamment
 aux fins de conserver des moyens de preuve.
-
-89
-
-272
-
-Procédure civile
-
 2 Si la personne visée ne se soumet pas à une mesure ordonnée par le tribunal arbi-
 
 tral, celui-ci ou une partie peut demander à l’autorité judiciaire de rendre les ordonnances nécessaires; si la demande est déposée par une partie, celle-ci doit requérir
@@ -6838,6 +6830,9 @@ Consorité, cumul d’actions et participation de tiers
 1 La procédure d’arbitrage peut être introduite par ou contre des consorts aux condi-
 
 tions suivantes:
+
+90
+
 a.
 
 toutes les parties sont liées entre elles par une ou plusieurs conventions
@@ -6846,6 +6841,10 @@ d’arbitrage concordantes;
 b.
 
 les prétentions élevées par ou contre elles sont identiques ou connexes.
+
+272
+
+CPC
 
 2 Les prétentions connexes entre les mêmes parties peuvent être jointes dans un
 
@@ -6862,13 +6861,6 @@ Compensation et reconvention
 1 Le tribunal arbitral est compétent pour statuer sur l’exception de compensation
 
 même si la créance qui la fonde ne tombe pas sous le coup de la convention
-
-90
-
-272
-
-CPC
-
 d’arbitrage ou fait l’objet d’une autre convention d’arbitrage ou d’une prorogation
 de for.
 2 La reconvention est recevable si elle porte sur une prétention couverte par une
@@ -6921,6 +6913,12 @@ en équité si les parties l’y ont autorisé.
 2 A défaut de choix ou d’autorisation, il statue selon le droit qu’une autorité judi-
 
 ciaire aurait appliqué.
+91
+
+272
+
+Procédure civile
+
 Art. 382
 
 Délibération et sentence
@@ -6934,12 +6932,6 @@ convenu autrement.
 
 convenu autrement.
 4 Si aucune majorité ne se dégage, la sentence est rendue par le président.
-
-91
-
-272
-
-Procédure civile
 
 Art. 383
 
@@ -7001,6 +6993,12 @@ Notification et dépôt de la sentence
 l’autorité judiciaire compétente en vertu de l’art. 356, al. 1.
 3 Ce tribunal certifie, à la requête d’une partie, que la sentence est exécutoire.
 
+92
+
+272
+
+CPC
+
 Art. 387
 
 Effets de la sentence
@@ -7011,8 +7009,6 @@ Art. 388
 Rectification et interprétation de la sentence; sentence additionnelle
 
 1 Toute partie peut demander au tribunal arbitral:
-
-92
 
 a.
 
@@ -7026,10 +7022,6 @@ c.
 
 de rendre une sentence additionnelle sur des chefs de demande exposés au
 cours de la procédure arbitrale, mais omis dans la sentence.
-
-272
-
-CPC
 
 2 La demande est adressée au tribunal arbitral dans les 30 jours qui suivent la décou-
 
@@ -7050,7 +7042,7 @@ Art. 389
 Recours au Tribunal fédéral
 
 1 La sentence arbitrale peut faire l’objet d’un recours devant le Tribunal fédéral.
-2 La procédure est régie par la loi du 17 juin 2005 sur le Tribunal fédéral108 sauf
+2 La procédure est régie par la loi du 17 juin 2005 sur le Tribunal fédéral112 sauf
 disposition contraire du présent chapitre.
 
 Art. 390
@@ -7071,6 +7063,17 @@ Subsidiarité
 
 Le recours n’est recevable qu’après épuisement des voies de recours arbitrales
 prévues dans la convention d’arbitrage.
+
+112
+
+RS 173.110
+
+93
+
+272
+
+Procédure civile
+
 Art. 392
 
 Sentences attaquables
@@ -7089,9 +7092,6 @@ Art. 393
 Motifs de recours
 
 Les motifs suivant sont recevables:
-
-108
-
 a.
 
 l’arbitre unique a été irrégulièrement désigné ou le tribunal arbitral irrégulièrement composé;
@@ -7099,14 +7099,6 @@ l’arbitre unique a été irrégulièrement désigné ou le tribunal arbitral i
 b.
 
 le tribunal arbitral s’est déclaré à tort compétent ou incompétent;
-
-RS 173.110
-
-93
-
-272
-
-Procédure civile
 
 c.
 
@@ -7153,6 +7145,12 @@ autres en dépendent.
 arbitres sont manifestement excessifs, le Tribunal fédéral ou le tribunal cantonal
 peuvent en fixer le montant.
 
+94
+
+272
+
+CPC
+
 Chapitre 2
 
 Révision
@@ -7164,9 +7162,6 @@ Motifs de révision
 1 Une partie peut, pour l’une des raisons suivantes, demander au tribunal compétent
 
 en vertu de l’art. 356, al. 1, la révision d’une sentence entrée en force:
-
-94
-
 a.
 
 elle découvre après coup des faits pertinents ou des moyens de preuve
@@ -7178,16 +7173,12 @@ une procédure pénale établit que la sentence a été influencée au préjudic
 recourant par un crime ou un délit, même si aucune condamnation n’est
 intervenue; si l’action pénale n’est pas possible, la preuve peut être administrée d’une autre manière;
 
-CPC
-
-272
-
 c.
 
 elle fait valoir que le désistement d’action, l’acquiescement ou la transaction
 judiciaire n’est pas valable.
 
-2 La révision pour violation de la CEDH109 peut être demandée aux conditions
+2 La révision pour violation de la CEDH113 peut être demandée aux conditions
 suivantes:
 
 a.
@@ -7229,6 +7220,16 @@ renvoyée au tribunal arbitral pour qu’il statue à nouveau.
 
 applicable.
 
+113
+
+RS 0.101
+
+95
+
+272
+
+Procédure civile
+
 Partie 4
 Titre 1
 
@@ -7247,17 +7248,6 @@ par des personnes n’ayant pas de connaissances juridiques.
 3 Le Conseil fédéral peut déléguer l’édiction de prescriptions techniques et adminis-
 
 tratives à l’Office fédéral de la justice.
-
-109
-
-RS 0.101
-
-95
-
-272
-
-Procédure civile
-
 Art. 401
 
 Projets pilotes
@@ -7291,7 +7281,7 @@ Titre 3
 Chapitre 1
 
 Dispositions transitoires
-Dispositions transitoires du 19 décembre 2008110
+Dispositions transitoires du 19 décembre 2008114
 
 Art. 404
 
@@ -7303,6 +7293,17 @@ l’ancien droit de procédure jusqu’à la clôture de l’instance.
 2 La compétence à raison du lieu est régie par le nouveau droit. Toutefois, la compé-
 
 tence conférée en application de l’ancien droit est maintenue.
+
+114
+
+96
+
+Introduit par le ch. I 1 de la LF du 28 sept. 2012 (Disp. relatives à la rédaction des procèsverbaux), en vigueur depuis le 1er mai 2013 (RO 2013 851; FF 2012 5281 5293).
+
+272
+
+CPC
+
 Art. 405
 
 Recours
@@ -7319,17 +7320,6 @@ Election de for
 
 La validité d’une clause d’élection de for est déterminée selon le droit en vigueur au
 moment de son adoption.
-
-110
-
-96
-
-Introduit par le ch. I 1 de la LF du 28 sept. 2012 (Disp. relatives à la rédaction des procèsverbaux), en vigueur depuis le 1er mai 2013 (RO 2013 851; FF 2012 5281 5293).
-
-272
-
-CPC
-
 Art. 407
 
 Convention d’arbitrage
@@ -7348,7 +7338,7 @@ voies de recours.
 
 vigueur de la présente loi sont régies par l’ancien droit.
 
-Chapitre 2111
+Chapitre 2115
 Disposition transitoire de la modification du 28 septembre 2012
 Art. 407a
 Les actes des procédures en cours accomplis après l’entrée en vigueur de la modification du 28 septembre 2012 sont régis par le nouveau droit.
@@ -7361,14 +7351,11 @@ Art. 408
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 2011112
-L’art. 56 LP113 à l’annexe 1 ch. II 17 n’entre pas en vigueur.
-
-111
+Date de l’entrée en vigueur: 1er janvier 2011116
+L’art. 56 LP117 à l’annexe 1 ch. II 17 n’entre pas en vigueur.
+115
 
 Introduit par le ch. I 1 de la LF du 28 sept. 2012 (Disp. relatives à la rédaction des procèsverbaux), en vigueur depuis le 1er mai 2013 (RO 2013 851; FF 2012 5281 5293).
-112 ACF du 31 mars 2010
-113 RS 281.1
 
 97
 
@@ -7381,16 +7368,20 @@ Annexe 1
 
 Abrogation et modification du droit en vigueur
 I. Abrogation du droit en vigueur
-La loi du 24 mars 2000 sur les fors114 est abrogée.
+La loi du 24 mars 2000 sur les fors118 est abrogée.
 
 II. Modification du droit en vigueur
-...115
+...119
 
-114
+116
+117
+118
 
+ACF du 31 mars 2010
+RS 281.1
 [RO 2000 2355, 2004 2617 annexe ch. 3, 2005 5685 annexe ch. 14, 2006 5379
 annexe ch. II 2]
-115 Les mod. peuvent être consultées au RO 2010 1739.
+119 Les mod. peuvent être consultées au RO 2010 1739.
 
 98
 
@@ -7406,7 +7397,7 @@ Dispositions de coordination
 sur la responsabilité civile en matière nucléaire
 Quel que soit l’ordre dans lequel le code de procédure civile du 19 décembre 2008
 (CPC) et la loi du 13 juin 2008 sur la responsabilité civile en matière nucléaire
-(nouvelle LRCN)116 entrent en vigueur, à l’entrée en vigueur de la seconde de ces
+(nouvelle LRCN)120 entrent en vigueur, à l’entrée en vigueur de la seconde de ces
 lois, ou à leur entrée en vigueur simultanée, le CPC est modifié comme suit:
 Art. 5, al. 1, let. e
 1 Le droit cantonal institue la juridiction compétente pour statuer en instance canto-
@@ -7415,7 +7406,7 @@ nale unique sur:
 e.
 
 les litiges relevant de la loi fédérale du 13 juin 2008 sur la responsabilité
-civile en matière nucléaire117;
+civile en matière nucléaire121;
 
 Art. 38a
 
@@ -7432,13 +7423,13 @@ se situe l’installation nucléaire de l’exploitant responsable est impérati
 étroitement lié à l’accident et le plus affecté par ses conséquences est impérativement compétent.
 
 2. Coordination du ch. 19 de l’annexe 1 avec la nouvelle LRCN
-Quel que soit l’ordre dans lequel le CPC et la nouvelle LRCN118 entrent en vigueur,
+Quel que soit l’ordre dans lequel le CPC et la nouvelle LRCN122 entrent en vigueur,
 à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, le ch. 19 de l’annexe 1 CPC est sans objet et la nouvelle LRCN est modifiée
 selon le ch. 20 de l’annexe 1 CPC.
 
-116
-117
-118
+120
+121
+122
 
 RS 732.44; FF 2008 4845
 RS 732.44; FF 2008 4845
@@ -7454,13 +7445,13 @@ Procédure civile
 du CC du 19 décembre 2008 (Protection de l’adulte,
 droit des personnes et droit de la filiation)
 Quel que soit l’ordre dans lequel le CPC et la modification du CC du 19 décembre
-2008 (Protection de l’adulte, droit des personnes et droit de la filiation)119 entrent
+2008 (Protection de l’adulte, droit des personnes et droit de la filiation)123 entrent
 en vigueur, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en
 vigueur simultanée, le CPC est modifié comme suit:
-...120
+...124
 
-119
-120
+123
+124
 
 100
 
