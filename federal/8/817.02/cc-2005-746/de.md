@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/746"
 title: "Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 2005 (LGV)"
 short: "LGV"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/746/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-746-20140101-de-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/746/20140701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-746-20140701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Gebrauchsgegenständeverordnung
 817.02
 
 (LGV)
-vom 23. November 2005 (Stand am 1. Januar 2014)
+vom 23. November 2005 (Stand am 1. Juli 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Lebensmittelgesetz vom 9. Oktober 19921 (LMG),
@@ -2635,11 +2635,11 @@ o.
 
 Antworten auf Anfragen über die Auslegung der Lebensmittelgesetzgebung.
 
-3 Die Daten werden auf Ersuchen den kantonalen Vollzugsbehörden, dem BLV, dem
+3 Sie geben die Daten regelmässig in das Informationssystem für Vollzugsdaten des
 
-BLW, Swissmedic und der Zollverwaltung zur Verfügung gestellt. Diese Stellen
-können sich ihre Daten gegenseitig im Abrufverfahren zugänglich machen.89
-4 Sämtliche Bearbeitungen unterstehen dem Bundesgesetz vom 19. Juni 199290 über
+öffentlichen Veterinärdienstes (ASAN) nach der Verordnung vom 6. Juni 201489 über
+die Informationssysteme für den öffentlichen Veterinärdienst ein.90
+4 Sämtliche Bearbeitungen unterstehen dem Bundesgesetz vom 19. Juni 199291 über
 den Datenschutz.
 
 10. Kapitel: Schlussbestimmungen
@@ -2662,21 +2662,22 @@ Artikel 49–55 umsetzt. Vorbehalten bleibt Absatz 2.
 
 Kuhmilchprodukte herstellen, verarbeiten, behandeln, lagern oder abgeben, müssen
 das Bewilligungsgesuch bis 30. Juni 2006 einreichen. Verfügen solche Betriebe am
-1. Januar 2006 bereits über eine Betriebszulassung nach Artikel 5 der Milchquali-
-
-89
+1. Januar 2006 bereits über eine Betriebszulassung nach Artikel 5 der Milchquali89
 90
+91
 
 36
 
-Fassung gemäss Ziff. I 7 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
+SR 916.408
+Fassung gemäss Anhang 3 Ziff. II 4 der V vom 6. Juni 2014 über die Informationssysteme
+für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
 SR 235.1
 
 Lebensmittel- und Gebrauchsgegenständeverordnung
 
 817.02
 
-tätsverordnung vom 7. Dezember 1998 91 , so überprüft die zuständige kantonale
+tätsverordnung vom 7. Dezember 1998 92 , so überprüft die zuständige kantonale
 Vollzugsbehörde diese bis zum 30. Juni 2006 von Amtes wegen. Sie kann Anpassungen und zusätzliche Nachweise verlangen.
 3 Die kantonale Vollzugsbehörde prüft das Bewilligungsgesuch nach Absatz 1 oder 2
 
@@ -2696,7 +2697,7 @@ dem 1. Januar 2006 aufgenommen haben, müssen ihre Tätigkeit der zuständigen
 kantonalen Vollzugsbehörde bis zum 30. Juni 2006 melden.
 6 Gegen Einspracheentscheide der Zollämter kann bis zum Inkrafttreten des Ver-
 
-waltungsgerichtsgesetzes vom 17. Juni 200592 beim BLV Beschwerde erhoben werden. Die Beschwerdefrist richtet sich nach Artikel 55 Absatz 2 LMG.
+waltungsgerichtsgesetzes vom 17. Juni 200593 beim BLV Beschwerde erhoben werden. Die Beschwerdefrist richtet sich nach Artikel 55 Absatz 2 LMG.
 7 Ungeachtet der Vorschriften dieser sowie der sich darauf stützenden Verordnungen
 
 können Lebensmittel und Gebrauchsgegenstände noch bis zum 31. Dezember 2007
@@ -2722,15 +2723,15 @@ für alle andern Lebensmittel tierischer Herkunft: eine Übergangsfrist bis zum
 9 Das EDI kann für einzelne Bereiche weitere Ausnahmen von den Übergangsfristen
 
 vorsehen.
-Art. 80a93
+Art. 80a94
 
 Übergangsbestimmung zur Änderung vom 23. Oktober 2013
 
 Die Informationspflicht und die Aufbewahrungspflicht nach Artikel 50 Absätze 2bis
 und 2ter gelten nicht für Lebensmittel tierischer Herkunft sowie für Sprossen und
-91
 92
 93
+94
 
 [AS 1999 1157, 2002 1409. AS 2005 5567 Art. 17]
 SR 173.32
@@ -2757,7 +2758,7 @@ Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
 Lebensmittel- und Gebrauchsgegenständeverordnung
 
-Anhang 194
+Anhang 195
 (Art. 72)
 
 Gebühren der Bundesbehörden
@@ -2789,11 +2790,11 @@ Franken
 1.7
 1.8
 
-94
 95
 96
 97
 98
+99
 
 Lebensmittel
 Lebensmittel nach Artikel 5 Absatz 1
@@ -2801,17 +2802,17 @@ Beurteilung, Festlegung der Sachbezeichnung und Zulassung
 Markttests nach Artikel 7
 Behandlung von Lebensmitteln nach Artikel 20
 Bewilligung neuer Zusätze nach Artikel 20 Absatz 10 der
-Verordnung des EDI vom 23. November 200595 über Speziallebensmittel
+Verordnung des EDI vom 23. November 200596 über Speziallebensmittel
 Prüfung der Zusammensetzung, Bewilligung zum Inverkehrbringen sowie Beurteilung und Bewilligung der Anpreisung
 Bewilligung nach Artikel 22 Absatz 1
 Bewilligungen nach Artikel 6 Absatz 5 der Verordnung
-des EDI vom 23. November 200596 über Trink-, Quell- und
+des EDI vom 23. November 200597 über Trink-, Quell- und
 Mineralwasser
 Bewilligungen nach Artikel 7 der Verordnung des EDI vom
-23. November 200597 über den Zusatz essentieller oder
+23. November 200598 über den Zusatz essentieller oder
 physiologisch nützlicher Stoffe zu Lebensmitteln
 Bewilligungen nach Artikel 7 Absatz 2 der Verordnung des
-EDI vom 23. November 200598 über alkoholische Getränke
+EDI vom 23. November 200599 über alkoholische Getränke
 
 200– 3 500
 200– 2 500
@@ -2859,7 +2860,7 @@ Gebrauchsgegenstände
 Versuchsbewilligung nach Artikel 32 Absatz 1
 Bewilligung von Stoffen oder Erzeugnissen nach den
 Artikeln 8 Absatz 1, 10 Absatz 1, 17 Absatz 1 und 21 Absatz 3
-der Verordnung des EDI vom 23. November 200599 über
+der Verordnung des EDI vom 23. November 2005100 über
 Bedarfsgegenstände
 Bewilligung eines Treibmittels für Aerosolpackungen
 
@@ -2879,14 +2880,14 @@ Franken
 
 3
 
-99
 100
+101
 
 40
 
 Eidgenössisches Lebensmittelchemikerdiplom (LMCD)
 Ausstellung des Diploms nach Artikel 6 der Verordnung
-vom 9. November 2011100 über die Vollzugspersonen im
+vom 9. November 2011101 über die Vollzugspersonen im
 Lebensmittelbereich (VVPLM)
 
 50
@@ -2920,49 +2921,48 @@ I
 Es werden aufgehoben:
 1.
 
-Lebensmittelverordnung vom 1. März 1995101;
+Lebensmittelverordnung vom 1. März 1995102;
 
 2.
 
-Bundesratsbeschluss vom 6. Juli 1937102 betreffend das Schweizerische Lebensmittelbuch;
+Bundesratsbeschluss vom 6. Juli 1937103 betreffend das Schweizerische Lebensmittelbuch;
 
 3.
 
-Bundesratsbeschluss vom 14. Dezember 1964103 betreffend das Schweizerische Lebensmittelbuch;
+Bundesratsbeschluss vom 14. Dezember 1964104 betreffend das Schweizerische Lebensmittelbuch;
 
 4.
 
-Bundesratsbeschluss vom 29. September 1944104 betreffend Ernennung einer
+Bundesratsbeschluss vom 29. September 1944105 betreffend Ernennung einer
 Lebensmittelbuch-Kommission;
 
 5.
 
-Verordnung vom 1. März 1995105 über Gebrauchsgegenstände;
+Verordnung vom 1. März 1995106 über Gebrauchsgegenstände;
 
 6.
 
-Verordnung vom 1. März 1995106 über die Einfuhr, Durchfuhr und Ausfuhr
+Verordnung vom 1. März 1995107 über die Einfuhr, Durchfuhr und Ausfuhr
 von Lebensmitteln und Gebrauchsgegenständen;
 
 7.
 
-Verordnung vom 1. März 1995 107 über die Mindestanforderungen an Lebensmittelkontrolleurinnen und Lebensmittelkontrolleure;
+Verordnung vom 1. März 1995 108 über die Mindestanforderungen an Lebensmittelkontrolleurinnen und Lebensmittelkontrolleure;
 
 8.
 
-Verordnung vom 1. März 1995108 über die Gebühren für die Lebensmittelkontrolle;
+Verordnung vom 1. März 1995109 über die Gebühren für die Lebensmittelkontrolle;
 
 9.
 
-Verordnung vom 17. April 1991109 über das eidgenössische Lebensmittelchemikerdiplom;
+Verordnung vom 17. April 1991110 über das eidgenössische Lebensmittelchemikerdiplom;
 
-10. Verordnung vom 17. April 1991110 über das eidgenössische Lebensmittelinspektordiplom;
-11. Verordnung vom 4. Juni 1984111 über die Probenerhebung von Lebensmitteln
+10. Verordnung vom 17. April 1991111 über das eidgenössische Lebensmittelinspektordiplom;
+11. Verordnung vom 4. Juni 1984112 über die Probenerhebung von Lebensmitteln
 und Gebrauchsgegenständen.
 
-101
-
 102
+
 103
 104
 105
@@ -2972,6 +2972,7 @@ und Gebrauchsgegenständen.
 109
 110
 111
+112
 
 [AS 1995 1491, 1996 1211, 1997 292 1145 1198 Art. 24, 1998 108,
 1999 303 Ziff. I 8 1848, 2002 573, 2003 4915 Ziff. II, 2004 457 3035 3065 Ziff. II 1,
@@ -2995,9 +2996,9 @@ Lebensmittel- und Gebrauchsgegenstände
 
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…112
+…113
 
-112
+113
 
 42
 
