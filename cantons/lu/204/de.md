@@ -3,173 +3,127 @@ jurisdiction: "LU"
 number: "204"
 title: "Verordnung über die Aufnahme von Pflegekindern"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/180913/de"
+version: "2014-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/204/versions/2293/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32109"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 204
-Verordnung
-über die Aufnahme von Pflegekindern
-vom 25. September 2001* (Stand 1. Januar 2014)
+204
+
+Verordnung<br>über die Aufnahme von Pflegekindern
+
+vom 25.09.2001 (Stand 01.07.2014)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 8 Absatz 3, 33 Absatz 3 und 98 Absatz 2d des Einführungsgesetzes
-zum Schweizerischen Zivilgesetzbuch vom 20. November 2000 1, 2
-auf Antrag des Justiz-, Gemeinde- und Kulturdepartementes,
+
+gestützt auf die §§ 8 Absatz 3, 33 Absatz 3 und 98 Absatz 2d des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000[^1],
+
+auf Antrag des Justiz-, Gemeinde- und Kulturdepartementes, \*
+
 beschliesst:
 
-I. Behörden und Zuständigkeiten
-§ 13
+# 1 Behörden und Zuständigkeiten
 
-Gemeinderat
+###### § 1 \* Gemeinderat
 
-1
+<sup>1</sup> Der Gemeinderat ist zuständig für
 
-Der Gemeinderat ist zuständig für
-a. die Erteilung und den Widerruf der Bewilligungen für Pflegekinder in Familienpflege (Art. 316 ZGB 4 und Art. 4 und 11 der Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption vom 19. Oktober 1977, PAVO 5),
-b. die Entgegennahme der Meldungen über die Aufnahme von Pflegekindern in Tagespflege (Art. 12 PAVO),
-c. die Erteilung und den Widerruf der Bewilligungen zur Führung von Kinderkrippen,
-Kinderhorten und dergleichen (Art. 13 Abs. 1b PAVO),
-d. die Bezeichnung der Aufsichtsperson (Art. 10 PAVO),
-e. die Aufsicht über die Familien- und die Tagespflege, die Kinderkrippen, Kinderhorte und dergleichen (Art. 10, 12 Abs. 2 und 19 PAVO).
-* G 2001 448
-1
-SRL Nr. 200
-2
-Fassung des Ingresses gemäss Änderung vom 21. September 2004, in Kraft seit dem 1. Oktober 2004
-(G 2004 428).
-3
-Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 353).
-4
-SR 210
-5
-SR 211.222.338. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+- a. \* die Erteilung und den Widerruf der Bewilligungen für Pflegekinder in Familienpflege (Art. 316 ZGB[^2] und Art. 4 und 11 der Verordnung über die Aufnahme von Pflegekindern vom 19. Oktober 1977, PAVO[^3]),
+- b. die Entgegennahme der Meldungen über die Aufnahme von Pflegekindern in Tagespflege (Art. 12 PAVO),
+- c. die Erteilung und den Widerruf der Bewilligungen zur Führung von Kinderkrippen, Kinderhorten und dergleichen (Art. 13 Abs. 1b PAVO),
+- d. die Bezeichnung der Aufsichtsperson (Art. 10 PAVO),
+- e. die Aufsicht über die Familien- und die Tagespflege, die Kinderkrippen, Kinderhorte und dergleichen (Art. 10, 12 Abs. 2 und 19 PAVO).
 
-2
+<sup>2</sup> Der Gemeinderat kann die Erfüllung seiner Aufgaben im Rahmen von Artikel 2 PAVO einer Dienststelle der Gemeindeverwaltung oder einer geeigneten Stelle ausserhalb der Gemeindeverwaltung übertragen. Deren Entscheide gelten bezüglich des Rechtsschutzes als Entscheide des Gemeinderates (§ 11 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch, EGZGB[^4]). \*
 
-Nr. 204
+<sup>3</sup> … \*
 
-2
-Der Gemeinderat kann die Erfüllung der Aufgaben nach Absatz 1 einer Dienststelle der
-Gemeindeverwaltung übertragen.
-3
+###### § 2 \* Justiz- und Sicherheitsdepartement
 
-Die Entscheide der Dienststelle gelten bezüglich des Rechtsschutzes als Entscheide des
-Gemeinderates (§ 11 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch,
-EGZGB 6).
+<sup>1</sup> Das Justiz- und Sicherheitsdepartement ist zuständig für die Bewilligung der Pflegekinderaufnahme zum Zweck der späteren Adoption.
 
-§ 27
+<sup>2</sup> Es zieht für die Abklärung die Gemeinde, in welcher die gesuchstellende Person Wohnsitz hat, oder geeignete Fachpersonen bei. Die Gemeinde wird für ihre Mitarbeit angemessen entschädigt, sofern die Entschädigung den gesuchstellenden Personen auferlegt werden kann.
 
-Regierungsstatthalterin oder Regierungsstatthalter des Amtes Luzern
+###### § 3 \* Gesundheits- und Sozialdepartement
 
-1
+<sup>1</sup> Das Gesundheits- und Sozialdepartement ist zuständig für
 
-Die Regierungsstatthalterin oder der Regierungsstatthalter des Amtes Luzern ist zuständig für die Bewilligung der Pflegekinderaufnahme zum Zweck der späteren Adoption.
-2
+- a. die Erteilung und den Widerruf der Bewilligungen zum Betrieb von Kinder- und Jugendheimen (Art. 13 Abs. 1a und 20 PAVO),
+- b. die Aufsicht über diese Heime (Art. 19 PAVO),
+- c. die Entgegennahme von Meldungen und die Aufsicht für Dienstleistungsangebote in der Familienpflege (Art. 2 Abs. 1b und 20a ff. PAVO).
 
-Sie oder er zieht für die Abklärung die Gemeinde, in welcher die gesuchstellende Person Wohnsitz hat, oder geeignete Fachpersonen bei. Die Gemeinde wird für ihre Mitarbeit angemessen entschädigt, sofern die Entschädigung den gesuchstellenden Personen
-auferlegt werden kann. 8
+# 2 Familienpflege
 
-§ 39
+###### § 4 Aufgaben der Aufsichtsperson
 
-Gesundheits- und Sozialdepartement
+<sup>1</sup> Die Aufgaben der Aufsichtsperson ergeben sich aus Artikel 10 PAVO.
 
-Das Gesundheits- und Sozialdepartement ist zuständig für
-a. die Erteilung und den Widerruf der Bewilligungen zum Betrieb von Kinder- und Jugendheimen (Art. 13 Abs. 1a und 20 PAVO),
-b. die Aufsicht über diese Heime (Art. 19 PAVO),
-c. die Entgegennahme von Meldungen und die Aufsicht für Dienstleistungsangebote in
-der Familienpflege (Art. 2 Abs. 1b und 20a ff. PAVO).
+<sup>2</sup> Die Aufsichtsperson erstattet der Gemeinde alle zwei Jahre Bericht und wendet sich unverzüglich an diese, wenn besondere Massnahmen erforderlich sind. \*
 
-II. Familienpflege
-§4
-1
+# 3 Heimpflege
 
-Aufgaben der Aufsichtsperson
+###### § 5 Bewilligungspflicht
 
-Die Aufgaben der Aufsichtsperson ergeben sich aus Artikel 10 PAVO.
+<sup>1</sup> Wer mehr als fünf Unmündige zur Erziehung, Betreuung, Ausbildung, Beobachtung oder Behandlung tagsüber und nachts aufnimmt, untersteht den Bestimmungen über die Heimpflege.
 
-2
+<sup>2</sup> Für heil- und sozialpädagogische Pflegefamilien gelten die Vorschriften der entsprechenden Verordnung[^5].
 
-Die Aufsichtsperson erstattet der Gemeinde alle zwei Jahre Bericht und wendet sich
-unverzüglich an diese, wenn besondere Massnahmen erforderlich sind. 10
+<sup>3</sup> Nicht als Heime im Sinn dieser Verordnung gelten Internate und andere Schulen mit Übernachtungsmöglichkeiten.
 
-6
+# 4 Rechtsverweis
 
-SRL Nr. 200
-Fassung gemäss Änderung vom 21. September 2004, in Kraft seit dem 1. Oktober 2004
-(G 2004 428).
-8
-Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 353).
-9
-Fassung gemäss Änderung vom 12. November 2013, in Kraft seit dem Januar 2014 (G 2013 587).
-10
-Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 353).
-7
+###### § 6
 
-Nr. 204
+<sup>1</sup> Im Übrigen gilt für die Aufnahme von Unmündigen ausserhalb des Elternhauses die PAVO.
 
-3
+<sup>2</sup> Für Heime und heimähnliche Institutionen, die Aufgaben des zivilrechtlichen Kindesschutzes, des Strafrechts, der Invalidenversicherung und der Jugendhilfe erfüllen, gelten die Bestimmungen des Heimfinanzierungsgesetzes vom 16. September 1986[^6] und der besonderen öffentlich-rechtlichen Bestimmungen.
 
-III. Heimpflege
-§5
+# 5 Schlussbestimmungen
 
-Bewilligungspflicht
+###### § 7 Aufhebung eines Erlasses
 
-1
+<sup>1</sup> Die Verordnung über die Aufnahme von Pflegekindern (Kantonale Pflegekinderverordnung) vom 12. Juni 1978[^7] wird aufgehoben.
 
-Wer mehr als fünf Unmündige zur Erziehung, Betreuung, Ausbildung, Beobachtung
-oder Behandlung tagsüber und nachts aufnimmt, untersteht den Bestimmungen über die
-Heimpflege.
-2
+###### § 8 Inkrafttreten
 
-Für heil- und sozialpädagogische Pflegefamilien gelten die Vorschriften der entsprechenden Verordnung 11.
-3
-Nicht als Heime im Sinn dieser Verordnung gelten Internate und andere Schulen mit
-Übernachtungsmöglichkeiten.
+<sup>1</sup> Die Verordnung tritt unter Vorbehalt der Genehmigung des Bundes[^8] am 1. Januar 2002 in Kraft. Sie ist zu veröffentlichen.
 
-IV. Rechtsverweis
-§6
-1
-Im Übrigen gilt für die Aufnahme von Unmündigen ausserhalb des Elternhauses die
-PAVO.
-2
+G 2001 448
 
-Für Heime und heimähnliche Institutionen, die Aufgaben des zivilrechtlichen Kindesschutzes, des Strafrechts, der Invalidenversicherung und der Jugendhilfe erfüllen, gelten
-die Bestimmungen des Heimfinanzierungsgesetzes vom 16. September 1986 12 und der
-besonderen öffentlich-rechtlichen Bestimmungen.
+# Änderungstabelle - nach Paragraf
 
-V. Schlussbestimmungen
-§7
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 25.09.2001 | 01.01.2002 | Erstfassung | G 2001 448 |
+| Ingress | 21.09.2004 | 01.10.2004 | geändert | G 2004 428 |
+| § 1 | 04.12.2012 | 01.01.2013 | geändert | G 2012 353 |
+| § 1 Abs. 1, a. | 07.04.2014 | 01.07.2014 | geändert | G 2014 181 |
+| § 1 Abs. 2 | 07.04.2014 | 01.07.2014 | geändert | G 2014 181 |
+| § 1 Abs. 3 | 07.04.2014 | 01.07.2014 | aufgehoben | G 2014 181 |
+| § 2 | 07.04.2014 | 01.07.2014 | geändert | G 2014 181 |
+| § 3 | 12.11.2013 | 01.01.2014 | geändert | G 2013 587 |
+| § 4 Abs. 2 | 04.12.2012 | 01.01.2013 | geändert | G 2012 353 |
 
-Aufhebung eines Erlasses
-Die Verordnung über die Aufnahme von Pflegekindern (Kantonale Pflegekinderverordnung) vom 12. Juni 1978 13 wird aufgehoben.
+# Änderungstabelle - nach Beschlussdatum
 
-11
-12
-13
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 25.09.2001 | 01.01.2002 | Erlass | Erstfassung | G 2001 448 |
+| 21.09.2004 | 01.10.2004 | Ingress | geändert | G 2004 428 |
+| 04.12.2012 | 01.01.2013 | § 1 | geändert | G 2012 353 |
+| 04.12.2012 | 01.01.2013 | § 4 Abs. 2 | geändert | G 2012 353 |
+| 12.11.2013 | 01.01.2014 | § 3 | geändert | G 2013 587 |
+| 07.04.2014 | 01.07.2014 | § 1 Abs. 1, a. | geändert | G 2014 181 |
+| 07.04.2014 | 01.07.2014 | § 1 Abs. 2 | geändert | G 2014 181 |
+| 07.04.2014 | 01.07.2014 | § 1 Abs. 3 | aufgehoben | G 2014 181 |
+| 07.04.2014 | 01.07.2014 | § 2 | geändert | G 2014 181 |
 
-SRL Nr. 895
-SRL Nr. 894
-G 1978 57 (SRL Nr. 206)
-
-4
-
-Nr. 204
-
-§8
-
-Inkrafttreten
-
-Die Verordnung tritt unter Vorbehalt der Genehmigung des Bundes 14 am 1. Januar 2002
-in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 25. September 2001
-Im Namen des Regierungsrates
-Der Schultheiss: Anton Schwingruber
-Der Staatsschreiber: Viktor Baumeler
-
-14
-
-Vom Bund genehmigt am 4. Dezember 2001.
+[^1]: SRL Nr. 200
+[^2]: SR 210
+[^3]: SR 211.222.338. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^4]: SRL Nr. 200
+[^5]: SRL Nr. 895
+[^6]: SRL Nr. 894
+[^7]: G 1978 57 (SRL Nr. 206)
+[^8]: Vom Bund genehmigt am 4. Dezember 2001.
