@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "162.7"
 title: "Loi sur la magistrature de l'ordre judiciaire et la surveillance des autorités judiciaires"
 lang: "fr"
-version: "2013-05-28"
-source: "https://www.lexfind.ch/tolv/63287/fr"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/63289/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12061"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ sur la magistrature de l'ordre judiciaire et la surveillance
 des autorités judiciaires (LMSA)
 
 Etat au
-28 mai 2013
+er
+1 juillet 2014
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 46, 59, 83 et 84 de la Constitution de la République et Canton
@@ -59,11 +60,9 @@ Art. 3 Les Suisses et les Suissesses qui ont l'exercice des droits civils sont
 Art. 42) Les membres de la magistrature de l'ordre judiciaire sont élus par le
 Grand Conseil, conformément à la loi d'organisation du Grand Conseil (OGC),
 du 30 octobre 2012.
-Art. 5 1Les membres de la magistrature de l'ordre judiciaire doivent être
-domiciliés dans le canton.
-2
-
-A défaut, ils perdent le bénéfice de leur élection.
+Art. 53) 1Les membres de la magistrature de l'ordre judiciaire doivent avoir
+leur domicile civil dans le canton pendant toute la durée de leurs fonctions,
+sous peine de destitution.
 
 o
 
@@ -72,10 +71,21 @@ FO 2010 N 5
 RSN 101
 2)
 Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+3)
+Teneur selon L du 29 avril 2014 (FO 2014 N° 20) avec effet au 1er juillet 2014
 
 1
 
 162.7
+2
+
+En cas de contestation sur le domicile d'un membre de la magistrature de
+l'ordre judiciaire, le Conseil de la magistrature instruit le dossier et prononce, le
+cas échéant, la destitution.
+3
+
+La procédure est régie par les articles 70 à 74, applicables par analogie.
+
 Assermentation
 
 Art. 6 1Lors de leur entrée en fonction, les membres de la magistrature de
@@ -83,7 +93,7 @@ l'ordre judiciaire prêtent le serment suivant devant le Grand Conseil:
 "Je promets de respecter les droits et les libertés du peuple et des citoyennes
 et des citoyens, d'observer strictement la Constitution et les lois
 constitutionnelles et de remplir fidèlement et consciencieusement les devoirs
-de ma charge."
+de ma charge".
 2
 
 A l'appel de son nom, chaque membre de la magistrature de l'ordre judiciaire
@@ -97,7 +107,7 @@ commence le 1er septembre.
 
 Démission
 
-Art. 83) 1Le membre de la magistrature de l'ordre judiciaire qui entend
+Art. 84) 1Le membre de la magistrature de l'ordre judiciaire qui entend
 démissionner en informe le Grand Conseil par écrit moyennant un préavis
 donné six mois à l’avance pour la fin d’un mois.
 2
@@ -132,18 +142,19 @@ personne
 Art. 10 1Les époux, les personnes liées par un partenariat enregistré fédéral
 ou cantonal, les personnes qui mènent de fait une vie de couple, les parents et
 alliés jusqu'au troisième degré inclusivement ne peuvent siéger ensemble.
-2
 
-Ils ne peuvent pas non plus faire partie ensemble du même tribunal ou du
-ministère public.
-
-3)
+4)
 
 2
 
 Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
 
 162.7
+2
+
+Ils ne peuvent pas non plus faire partie ensemble du même tribunal ou du
+ministère public.
+
 CHAPITRE 3
 Devoirs
 Indépendance et
@@ -214,18 +225,18 @@ Art. 15 1Les membres de la magistrature de l'ordre judiciaire ont droit à un
 traitement comprenant:
 a) le traitement de base;
 b) l'allocation de renchérissement;
+3
+
+162.7
 c) diverses allocations prévues par la loi.
 2
 
 Le membre de la magistrature de l'ordre judiciaire qui exerce à temps partiel
 reçoit un traitement réduit en proportion.
-3
-
-162.7
 Montant du
 traitement
 
-Art. 164) 1L'échelle des traitements des membres de la magistrature de l'ordre
+Art. 165) 1L'échelle des traitements des membres de la magistrature de l'ordre
 judiciaire est fixée comme suit (traitement annuel de base au 1er janvier 2013,
 en francs, indice des prix à la consommation de référence 99.8 de mai 2012,
 selon base 100 de décembre 2010):
@@ -340,6 +351,16 @@ traitement initial.
 Après consultation du Conseil de la magistrature, elle fixe le traitement initial
 en considération notamment de la formation, de l'expérience et de l'âge de la
 personne concernée.
+
+5)
+
+4
+
+er
+
+Teneur selon L du 4 décembre 2012 (FO 2012 N° 50) avec effet au 1 janvier 2013
+
+162.7
 Évolution du
 traitement
 
@@ -349,15 +370,6 @@ augmenté d'un échelon par année.
 
 L'augmentation intervient à la fin de l'année civile.
 
-4)
-
-4
-
-er
-
-Teneur selon L du 4 décembre 2012 (FO 2012 N° 50) avec effet au 1 janvier 2013
-
-162.7
 3
 
 Si l'élection est intervenue en cours d'année, le droit à l'augmentation n'est
@@ -443,11 +455,11 @@ intervient au cours d'un mois.
 5
 
 L'article 3, alinéa 2, de la loi fédérale sur les allocations familiales (LAFam),
-du 24 mars 2006, est applicable par analogie.
 
 5
 
 162.7
+du 24 mars 2006, est applicable par analogie.
 Prime de fidélité
 
 Art. 23 1Les membres de la magistrature de l'ordre judiciaire ont droit à une
@@ -535,7 +547,7 @@ maladie
 Art. 30 Les membres de la magistrature de l'ordre judiciaire sont assurés
 contre les accidents professionnels et non professionnels et contre les
 maladies professionnelles, conformément aux prescriptions de la loi fédérale
-sur l'assurance-accidents (LAA), du 20 mars 19815).
+sur l'assurance-accidents (LAA), du 20 mars 19816).
 
 Responsabilité
 civile
@@ -585,12 +597,12 @@ Loi sur le statut de
 la fonction
 publique
 
-Art. 34 La loi sur le statut de la fonction publique (LSt), du 28 juin 19956)
+Art. 34 La loi sur le statut de la fonction publique (LSt), du 28 juin 19957)
 et sa réglementation d'exécution sont applicables à titre de droit supplétif pour
 les matières traitées aux chapitres 4 à 6.
 
-5)
 6)
+7)
 
 RS 832.20
 RSN 152.510
@@ -939,7 +951,7 @@ Art. 63 1Le Conseil peut prononcer à l'encontre des membres de la
 magistrature de l'ordre judiciaire les sanctions suivantes:
 a) l'avertissement;
 b) le blâme;
-c) l'amende jusqu'à 5000 francs;
+c) l'amende jusqu'à 5.000 francs;
 d) la suspension, pour 2 mois au maximum avec ou sans privation de
 traitement;
 e) la destitution.
@@ -993,7 +1005,7 @@ de l'ordre judiciaire.
 Suspension
 provisoire
 
-Art. 687) Le Conseil peut prononcer la suspension provisoire, avec ou sans
+Art. 688) Le Conseil peut prononcer la suspension provisoire, avec ou sans
 privation de traitement, d'un membre de la magistrature judiciaire qui se trouve
 dans une situation manifestement incompatible avec la fonction dont il est
 revêtu, notamment en raison d'une procédure d'institution d'une curatelle de
@@ -1074,11 +1086,11 @@ Les décisions du Tribunal de recours sont immédiatement exécutoires.
 
 Procédure
 
-Art. 74 Pour le surplus, la procédure est réglée par la LPJA8).
-
-7)
+Art. 74 Pour le surplus, la procédure est réglée par la LPJA9).
 
 8)
+
+9)
 
 er
 
@@ -1128,13 +1140,13 @@ TITRE VI
 Disposition finale
 Abrogation du droit Art. 79 La loi instituant un Conseil de la magistrature (LCM), du 30 janvier
 en vigueur
-20079), est abrogée.
+200710), est abrogée.
 
-Entrée en vigueur: 1er janvier 201110).
+Entrée en vigueur: 1er janvier 201111).
 Loi promulguée par le Conseil d'Etat le 21 mai 2010.
 
-9)
 10)
+11)
 
 14
 
