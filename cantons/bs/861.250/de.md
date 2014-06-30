@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "861.250"
 title: "Verordnung betreffend den Wohnflächenanteil"
 lang: "de"
-version: "2004-07-11"
-source: "https://www.lexfind.ch/tolv/18761/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/18767/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4373"
 format: "pdf"
 ---
@@ -14,30 +14,26 @@ Wohnflächenanteil: Verordnung
 861.250
 
 Verordnung betreffend den Wohnflächenanteil
-Vom 20. Juni 1995 (Stand 11. Juli 2004)
+Vom 20. Juni 1995 (Stand 1. Juli 2014)
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf § 179 Abs. 1 des Bau- und Planungsgesetzes vom 17.
-November 1999 1), 2)
+gestützt auf § 179 Abs. 1 des Bau- und Planungsgesetzes vom 17. November 1999 1), 2)
 beschliesst:
 
 I. Zweck und Geltungsbereich
-§ 1.
-In den zum Wohnen geeigneten Gebieten der Stadt Basel soll das
-bestehende Verhältnis zwischen Wohn- und Arbeitsflächen nicht zu
-Ungunsten der Wohnflächen verschlechtert werden.
+§ 1
+In den zum Wohnen geeigneten Gebieten der Stadt Basel soll das bestehende Verhältnis zwischen Wohn- und Arbeitsflächen nicht zu Ungunsten der Wohnflächen verschlechtert werden.
 1
 
 II. Definition der Wohnfläche
-§ 2. 3)
+§ 2 3)
 1
 
 Als Wohnfläche gilt die dem Wohnen dienende Geschossfläche.
 
 III. Wohnflächenanteil
-§ 3.
-Bei Vorhaben, die eine Baubewilligung erfordern, ist der im
-Wohnanteilplan Nr. 11962 vom 5. Dezember 1994 des Hochbau- und
-Planungsamtes vorgeschriebene Mindestwohnflächenanteil einzuhalten, wobei die angegebenen Geschosszahlen als Richtzahlen gelten.
+§ 3
+Bei Vorhaben, die eine Baubewilligung erfordern, ist der im Wohnanteilplan Nr. 11962 vom 5. Dezember 1994 des Hochbau- und Planungsamtes vorgeschriebene Mindestwohnflächenanteil einzuhalten, wobei
+die angegebenen Geschosszahlen als Richtzahlen gelten.
 2
 Innerhalb der Richtzahlen ist den bestehenden Verhältnissen, namentlich den Eigenschaften des Grundstücks und dem Charakter des
 Quartiers, Rechnung zu tragen.
@@ -50,14 +46,9 @@ Als massgebend können auch die bestehenden oder anzustrebenden
 Verhältnisse eines von Strassen, Gewässern, Wald oder Nichtbaugebiet umschlossenen Gevierts erklärt werden.
 1
 
-SG 730.100.
-Ingress in der Fassung von § 118 der Bau- und Planungsverordnung vom 19.
-12. 2000 (wirksam seit 1. 1. 2001, SG 730.110).
-3)
-§ 2 geändert durch § 118 der Bau- und Planungsverordnung vom 19. 12. 2000
-(wirksam seit 1. 1. 2001, SG 730.110).
 1)
-2)
+
+SG 730.100.
 
 1
 
@@ -66,7 +57,7 @@ Ingress in der Fassung von § 118 der Bau- und Planungsverordnung vom 19.
 Sozialer Wohnungsbau / Erhaltung von Wohnraum
 
 IV. Ausnahmen
-§ 4.
+§ 4
 Eine Vergrösserung des Anteils an Arbeitsflächen gegenüber dem
 Wohnanteilplan kann ausnahmsweise bewilligt werden, sofern
 a)
@@ -87,51 +78,54 @@ Eine Ausnahmebewilligung wird erteilt, wenn dies die Bestandesgarantie erfordert
 1
 
 V. Vollzug
-§ 5.
-In den im Gesetz über Abbruch und Zweckentfremdung von Wohnhäusern (GAZW) genannten Bewilligungsfällen obliegt es der Staatlichen Schlichtungsstelle für Mietstreitigkeiten, die Vorschriften über
-den Wohnflächenanteil zu berücksichtigen. Sie erlässt ihre Verfügungen unter Vorbehalt der Baubewilligung.
-2
-Bewilligungsbehörde ist im Übrigen das Bauinspektorat 4). Es setzt
-den Wohnflächenanteil im Einzelfall aufgrund des Antrags des
+§ 5
+… 4)
+Bewilligungsbehörde ist das Bau- und Gastgewerbeinspektorat. Es
+setzt den Wohnflächenanteil im Einzelfall aufgrund des Antrags des
 Hochbau- und Planungsamtes fest. 5)
 3
-Bei Zweckänderungen von mehr als einem Geschoss oder bei sonstigen Überschneidungen, namentlich in den Fällen von § 2 lit. c, d und
-e GAZW, wird die Festlegung des Wohnanteils zwischen Staatlicher
-Schlichtungsstelle für Mietstreitigkeiten und Hochbau- und Planungsamt unter Federführung der Staatlichen Schlichtungsstelle für Mietstreitigkeiten koordiniert. Bei Uneinigkeit kann jede der beiden
-Amtsstellen die regierungsrätliche Delegation für Wohnfragen zur
-Vermittlung anrufen.
+… 6)
 4
-Kontrolle und Durchsetzung des im Einzelfall festgesetzten
-Wohnanteils sind Sache der verfügenden Behörde.
+Kontrolle und Durchsetzung des im Einzelfall festgesetzten Wohnanteils sind Sache der verfügenden Behörde.
 1
-
-4)
-5)
-
 2
 
-§ 5 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
-§ 5 Abs. 2 in der Fassung von § 118 der Bau- und Planungsverordnung vom
-19. 12. 2000 (wirksam seit 1. 1. 2001, SG 730.110).
+Ingress in der Fassung von § 118 der Bau- und Planungsverordnung vom 19.
+12. 2000 (wirksam seit 1. 1. 2001, SG 730.110).
+§ 2 geändert durch § 118 der Bau- und Planungsverordnung vom 19. 12. 2000
+(wirksam seit 1. 1. 2001, SG 730.110).
+4)
+§ 5 Abs. 1 aufgehoben duch § 11 Ziff. 2 der Verordnung über den Abbruch
+und die Zweckentfremdung von Wohnraum (VAZW) vom 17. 6. 2014 (wirksam seit 1. 7. 2014, SG 730.400).
+5)
+§ 5 Abs. 2 in der Fassung von § 11 Ziff. 2 der Verordnung über den Abbruch
+und die Zweckentfremdung von Wohnraum (VAZW) vom 17. 6. 2014 (wirksam seit 1. 7. 2014, SG 730.400).
+6)
+§ 5 Abs. 3 aufgehoben durch § 11 Ziff. 2 der Verordnung über den Abbruch
+und die Zweckentfremdung von Wohnraum (VAZW) vom 17. 6. 2014 (wirksam seit 1. 7. 2014, SG 730.400).
+2)
+
+3)
+
+2
 
 Wohnflächenanteil: Verordnung
 
 861.250
 
 VI. Öffentlichkeit des Wohnanteilplans
-§ 6. 6)
-Der Wohnanteilplan Nr. 11962 liegt im Bauinspektorat 7), im
-Hochbau- und Planungsamt sowie bei der Staatlichen Schlichtungsstelle für Mietstreitigkeiten öffentlich auf.
+§ 6 7)
+Der Wohnanteilplan Nr. 11962 liegt im Bau- und Gastgewerbeinspektorat und im Hochbau- und Planungsamt öffentlich auf.
 1
 
 Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 8) Auf
 den gleichen Zeitpunkt wird die Verordnung betreffend den Wohnflächenanteil vom 29. Januar 1985 aufgehoben.
 
-§ 6 in der Fassung des RRB vom 6. 7. 2004 (wirksam seit 11. 7. 2004).
-§ 6: Jetzt: Bau- und Gastgewerbeinspektorat.
+§ 6 in der Fassung von § 11 Ziff. 2 der Verordnung über den Abbruch und die
+Zweckentfremdung von Wohnraum (VAZW) vom 17. 6. 2014 (wirksam seit 1.
+7. 2014, SG 730.400).
 8)
 Wirksam seit 29. 6. 1995.
-6)
 7)
 
 3
