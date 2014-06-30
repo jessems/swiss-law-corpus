@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.155"
 title: "Verordnung über die Pfandleihe"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.155/versions/546/show_as_json"
+version: "2014-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.155/versions/1985/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1402"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Pfandleihe
 
 (PfandleiheVO)
 
-Vom 19.11.2008 (Stand 01.01.2009)
+Vom 19.11.2008 (Stand 01.07.2014)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -89,9 +89,7 @@ beschliesst:
 
 <sup>2</sup> Das zuständige Betreibungsamt erhebt für die Durchführung des amtlichen Verkaufs Gebühren nach der Gebührenverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs (GebV SchKG) vom 23. September 1996[^5].
 
-###### § 11 Wirkungskontrolle
-
-<sup>1</sup> Das AWA berichtet dem Regierungsrat alle fünf Jahre über Stand und Entwicklung des Pfandleihwesens.
+###### § 11 \* …
 
 ###### § 12 Publikation und Inkrafttreten
 
@@ -116,12 +114,14 @@ Dr. Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 19.11.2008 | 01.01.2009 | Erlass | Erstfassung | 2008 S. 535 |
+| 26.03.2014 | 01.07.2014 | § 11 | aufgehoben | 2014/3-12 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.11.2008 | 01.01.2009 | Erstfassung | 2008 S. 535 |
+| § 11 | 26.03.2014 | 01.07.2014 | aufgehoben | 2014/3-12 |
 
 [^1]: SAR 210.100
 [^2]: SAR 153.100
