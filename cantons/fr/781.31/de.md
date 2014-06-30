@@ -3,221 +3,200 @@ jurisdiction: "FR"
 number: "781.31"
 title: "Beschluss über die Benützung von Motorfahrzeugen ausserhalb der Strassen"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/26022/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/26029/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5713"
 format: "pdf"
 ---
 
 781.31
-Beschluss
-vom 16. August 1988
-
-über die Benützung von Motorfahrzeugen ausserhalb der
-Strassen
+Beschluss über die Benützung von Motorfahrzeugen
+ausserhalb der Strassen
+vom 16.08.1988 (Fassung in Kraft getreten am 01.07.2014)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Bundesgesetzgebung über den Strassenverkehr;
-gestützt auf Artikel 2 Bst. d und e des Gesetzes vom 12. November 1981
-zur Ausführung der Bundesgesetzgebung über den Strassenverkehr;
+gestützt auf Artikel 2 Bst. d und e des Gesetzes vom 12. November 1981 zur
+Ausführung der Bundesgesetzgebung über den Strassenverkehr;
 gestützt auf die Bundesgesetzgebung über Fuss- und Wanderwege;
 gestützt auf Artikel 702 des Schweizerischen Zivilgesetzbuches;
 auf Antrag der Justiz-, Polizei- und Militärdirektion,
 
 beschliesst:
-I. Verkehr ausserhalb der öffentlichen Verkehrswege
-Art. 1
-Grundsatz
-Die Benützung von Motorfahrzeugen ist ausserhalb der öffentlichen
-Verkehrswege verboten.
-Art. 2
-
-Ausnahmen
-a) Verkehr für einen öffentlichen Zweck
-1 Das in Artikel 1 vorgesehene Verbot ist nicht anwendbar, wenn die
-Motorfahrzeuge für einen öffentlichen Zweck benutzt werden, insbesondere
-durch die Polizei und andere öffentliche Dienste (Elektrizitäts- und
-Gaswerke, Feuerwehr, Sanitätsdienst, Rettungsdienst usw.).
-2 Vorbehalten bleiben ausserdem die bundesrechtlichen Bestimmungen
-betreffend den Verkehr ausserhalb der öffentlichen Verkehrswege mit
-Fahrzeugen der Armee, des Zivilschutzes und der PTT-Betriebe.
-Art. 3
-
-b) Privatverkehr auf privatem Grund und Boden
-
 1
 
-Das Fahrverbot ausserhalb der öffentlichen Verkehrswege ist nicht
-anwendbar auf den Eigentümer, der auf eigenem Grund und Boden
+Verkehr ausserhalb der öffentlichen Verkehrswege
+
+Art. 1
+Grundsatz
+1
+Die Benützung von Motorfahrzeugen ist ausserhalb der öffentlichen Verkehrswege verboten.
+Art. 2
+Ausnahmen – Verkehr für einen öffentlichen Zweck
+1
+Das in Artikel 1 vorgesehene Verbot ist nicht anwendbar, wenn die
+Motorfahrzeuge für einen öffentlichen Zweck benutzt werden, insbesondere
+durch die Polizei und andere öffentliche Dienste (Elektrizitäts- und Gaswerke, Feuerwehr, Sanitätsdienst, Rettungsdienst usw.).
+2
+Vorbehalten bleiben ausserdem die bundesrechtlichen Bestimmungen
+betreffend den Verkehr ausserhalb der öffentlichen Verkehrswege mit Fahrzeugen der Armee, des Zivilschutzes und der PTT-Betriebe.
+Art. 3
+Ausnahmen – Privatverkehr auf privatem Grund und Boden
+1
+Das Fahrverbot ausserhalb der öffentlichen Verkehrswege ist nicht anwendbar auf den Eigentümer, der auf eigenem Grund und Boden verkehrt,
+insbesondere auf privaten Strassen und Wegen, die nicht für den öffentlichen Verkehr bestimmt sind.
 1
 
 Benützung von Motorfahrzeugen ausserhalb der Strassen – B
 
 781.31
 
-verkehrt, insbesondere auf privaten Strassen und Wegen, die nicht für den
-öffentlichen Verkehr bestimmt sind.
-2 Gleiches gilt für Dritte, denen der Eigentümer den Verkehr auf seinem
+2
+
+Gleiches gilt für Dritte, denen der Eigentümer den Verkehr auf seinem
 Grund gestattet.
 Art. 4
-
-Ausnahmebewilligungen
-a) Im Allgemeinen
+Ausnahmebewilligungen – Im Allgemeinen
+1
 Das Amt für Strassenverkehr und Schifffahrt kann ausnahmsweise einer
 Person den Verkehr ausserhalb der öffentlichen Verkehrswege bewilligen,
 wenn sie ein legitimes Bedürfnis nachweist, keine andere Fortbewegungsart
 in Betracht fällt und kein Naturschutzinteresse dasjenige des Gesuchstellers
 überwiegt.
 Art. 5
-
-b) Motorsporttraining
-
-1 Das Amt für Strassenverkehr und Schifffahrt kann ausnahmsweise das
-
+Ausnahmebewilligungen – Motorsporttraining
+1
+Das Amt für Strassenverkehr und Schifffahrt kann ausnahmsweise das
 nichtöffentliche Motorsporttraining an bestimmten Orten bewilligen.
-2 Die Bewilligung wird nur erteilt, wenn:
-
+2
+Die Bewilligung wird nur erteilt, wenn:
 a) die Fahrer oder gegebenenfalls die Veranstalter des Trainings eine
-Haftpflichtversicherung abgeschlossen haben, deren Minimalbetrag von
-der Behörde festgelegt wird;
+Haftpflichtversicherung abgeschlossen haben, deren Minimalbetrag
+von der Behörde festgelegt wird;
 b) kein Naturschutzinteresse dasjenige des Gesuchstellers überwiegt.
-3 Die Behörde setzt in der Bewilligung den zulässigen Lärmpegel und die
+3
+Die Behörde setzt in der Bewilligung den zulässigen Lärmpegel und die
 allgemeinen Bedingungen des Trainings fest. Der Zugang zum Grundstück
 ist dem Publikum zu verbieten, wenn das Training auf einer Rundstrecke
 stattfindet.
-4 Vorbehalten bleiben die Vorschriften der Raumplanungs- und
-Baugesetzgebung.
+4
+Vorbehalten bleiben die Vorschriften der Raumplanungs- und Baugesetzgebung.
 Art. 6
 Allgemeine Voraussetzungen
+1
 Der Verkehr ausserhalb der öffentlichen Verkehrswege wird nur bewilligt,
 wenn das benützte Fahrzeug die nötigen Sicherheitsvorrichtungen aufweist
 und der Fahrer einen Führerausweis derjenigen Kategorie besitzt, welche
 der Art des benützten Fahrzeuges entspricht.
 Art. 7
-
 Pflichten
-
+1
 Personen, die gestützt auf den vorliegenden Beschluss Motorfahrzeuge
-ausserhalb der öffentlichen Verkehrswege benützen dürfen, haben darauf
-zu achten, dass die Natur und die Umwelt nicht beeinträchtigt und die
-öffentliche Sicherheit und Ruhe gewahrt werden.
-
+ausserhalb der öffentlichen Verkehrswege benützen dürfen, haben darauf zu
+achten, dass die Natur und die Umwelt nicht beeinträchtigt und die öffentli che Sicherheit und Ruhe gewahrt werden.
+Art. 7a
+Verkehr im Wald
+1
+Der Verkehr im Wald und auf Waldwegen wird in der Forstgesetzgebung
+geregelt.
 2
 
 Benützung von Motorfahrzeugen ausserhalb der Strassen – B
 
-Art. 7a
+2
 
 781.31
 
-Verkehr im Wald
+Verkehr auf Fusswegen und Skipisten
 
-Der Verkehr im Wald und auf Waldwegen wird in der Forstgesetzgebung
-geregelt.
-II. Verkehr auf Fusswegen und Skipisten
 Art. 8
-
 Fusswege
-
+1
 Das Amt für Strassenverkehr und Schifffahrt ist die zuständige Behörde,
-um im Rahmen der Bundesgesetzgebung Ausnahmebewilligungen zur
-Benützung der Wege zu erteilen, die sich nicht für den Motorfahrzeug- und
+um im Rahmen der Bundesgesetzgebung Ausnahmebewilligungen zur Benützung der Wege zu erteilen, die sich nicht für den Motorfahrzeug- und
 Fahrradverkehr eignen oder offensichtlich nicht dafür bestimmt sind (Art.
 43 Abs. 1 SVG).
 Art. 9
-
 Skipisten
+1
+Das Benützen von Spezialfahrzeugen, insbesondere von Raupenfahrzeugen auf Skipisten, wird durch die Bundesgesetzgebung geregelt.
+3
 
-Das Benützen von Spezialfahrzeugen, insbesondere von Raupenfahrzeugen
-auf Skipisten, wird durch die Bundesgesetzgebung geregelt.
-III. Verfahren und Rechtsmittel
+Verfahren und Rechtsmittel
+
 Art. 10
-
 Form und Inhalt des Gesuches
-
-1 Das Bewilligungsgesuch muss schriftlich gestellt werden und den Zweck
-
+1
+Das Bewilligungsgesuch muss schriftlich gestellt werden und den Zweck
 der Fahrzeugbenützung angeben.
-Der Gesuchsteller hat, wenn nötig mittels Karten und Plänen, die zu
-befahrende Strecke oder Gegend zu bezeichnen und der Behörde die
-erforderlichen Bescheinigungen zu übergeben.
-
 2
-
+Der Gesuchsteller hat, wenn nötig mittels Karten und Plänen, die zu befah rende Strecke oder Gegend zu bezeichnen und der Behörde die erforderli chen Bescheinigungen zu übergeben.
 Art. 11
-
 Stellungnahmen und Fahrzeugprüfung
-
-1 Bevor die Behörde ihren Entscheid fällt, holt sie die Stellungnahme der
-
+1
+Bevor die Behörde ihren Entscheid fällt, holt sie die Stellungnahme der
 betroffenen Organe und Personen ein, insbesondere der Kantonspolizei, des
-Amtes für Umwelt, des Bau- und Raumplanungsamtes, des Amtes für
-Wald, Wild und Fischerei, der Gemeinde, des Oberamtes und der
-betroffenen Grundeigentümer.
-2 Sie kann das Fahrzeug prüfen lassen.
+Amtes für Umwelt, des Bau- und Raumplanungsamtes, des Amtes für Wald,
+Wild und Fischerei, des Amtes für Natur und Landschaft, der Gemeinde, des
+Oberamtes und der betroffenen Grundeigentümer.
+2
+Sie kann das Fahrzeug prüfen lassen.
 Art. 12
 Auflagen
-Die Behörde kann dem Empfänger der Bewilligung gewisse Auflagen
-erteilen, damit die durch den vorliegenden Beschluss geschützten
-Interessen gewahrt werden.
+1
+Die Behörde kann dem Empfänger der Bewilligung gewisse Auflagen erteilen, damit die durch den vorliegenden Beschluss geschützten Interessen
+gewahrt werden.
+Art. 13
+Dauer der Bewilligungen
+1
+Die Bewilligungen sind zeitlich begrenzt. Sie können auf Gesuch hin erneuert werden.
 
 3
 
 Benützung von Motorfahrzeugen ausserhalb der Strassen – B
 
-Art. 13
-
 781.31
 
-Dauer der Bewilligungen
-
-Die Bewilligungen sind zeitlich begrenzt. Sie können auf Gesuch hin
-erneuert werden.
 Art. 14
-
 Entzug der Bewilligungen
-
+1
 Die Bewilligungen werden entzogen, wenn die Bedingungen, die zu ihrer
 Erteilung geführt haben, nicht mehr erfüllt sind oder wenn die durch den
-vorliegenden Beschluss dem Empfänger auferlegten Pflichten nicht
-beachtet werden.
+vorliegenden Beschluss dem Empfänger auferlegten Pflichten nicht beachtet
+werden.
 Art. 15
 Gebühren
-1 Für die Erteilung und für den Entzug der Bewilligungen wird eine Gebühr
+1
+Für die Erteilung und für den Entzug der Bewilligungen wird eine Gebühr
 zwischen Fr. 20.– und Fr. 500.– erhoben.
-2 Die Gebühren
-für die Fahrzeugprüfung werden gemäss den
-Bestimmungen des Beschlusses über die Festsetzung der Gebühren in
-Strassenverkehrssachen festgelegt, die sinngemäss anwendbar sind.
+2
+Die Gebühren für die Fahrzeugprüfung werden gemäss den Bestimmungen
+des Beschlusses über die Festsetzung der Gebühren in Strassenverkehrssachen festgelegt, die sinngemäss anwendbar sind.
 Art. 16
-
 Beschwerde
+1
+Die Entscheide des Amtes für Strassenverkehr und Schifffahrt sind mit Beschwerde gemäss den Bestimmungen des Gesetzes zur Ausführung der Bundesgesetzgebung über den Strassenverkehr anfechtbar.
+4
 
-Die Entscheide des Amtes für Strassenverkehr und Schifffahrt sind mit
-Beschwerde gemäss den Bestimmungen des Gesetzes zur Ausführung der
-Bundesgesetzgebung über den Strassenverkehr anfechtbar.
-IV. Aufsicht und Strafbestimmungen
+Aufsicht und Strafbestimmungen
+
 Art. 17
 Aufsicht
-Die Beamten der Kantonspolizei, die Oberförster, die Staats- und
-Gemeindeförster, die Wildhüter-Fischereiaufseher sowie die Aufseher in
-den Naturschutzgebieten sind verpflichtet, über die Einhaltung der
-Vorschriften des vorliegenden Beschlusses zu wachen.
-2 Sie sind verpflichtet, alle Zuwiderhandlungen gegen den vorliegenden
-Beschluss der zuständigen Behörde anzuzeigen und sie dem Amt für
-Strassenverkehr und Schifffahrt zu melden.
 1
-
+Die Beamten der Kantonspolizei, die Oberförster, die Staats- und Gemeindeförster, die Wildhüter-Fischereiaufseher sowie die Aufseher in den Naturschutzgebieten sind verpflichtet, über die Einhaltung der Vorschriften des
+vorliegenden Beschlusses zu wachen.
+2
+Sie sind verpflichtet, alle Zuwiderhandlungen gegen den vorliegenden Beschluss der zuständigen Behörde anzuzeigen und sie dem Amt für Strassen verkehr und Schifffahrt zu melden.
 Art. 18
-
 Übertretungen
-
-1 Mit einer Busse zwischen Fr. 20.– und Fr. 1000.– wird bestraft, wer
-
-a) ohne Bewilligung ein Fahrzeug ausserhalb der öffentlichen
-Verkehrswege führt oder dort Motorsport trainiert;
+1
+Mit einer Busse zwischen Fr. 20.– und Fr. 1000.– wird bestraft, wer
+a) ohne Bewilligung ein Fahrzeug ausserhalb der öffentlichen Verkehrswege führt oder dort Motorsport trainiert;
 b) ohne Bewilligung ausserhalb der öffentlichen Verkehrswege ein
 Motorsporttraining organisiert;
+c) die Pflichten, die ihm durch den vorliegenden Beschluss auferlegt
+werden, nicht beachtet;
+d) eine Auflage, die ihm die Behörde auferlegt hat, nicht beachtet.
 
 4
 
@@ -225,48 +204,165 @@ Benützung von Motorfahrzeugen ausserhalb der Strassen – B
 
 781.31
 
-c) die Pflichten, die ihm durch den vorliegenden Beschluss auferlegt
-werden, nicht beachtet;
-d) eine Auflage, die ihm die Behörde auferlegt hat, nicht beachtet.
-2 Die Ahndung der Zuwiderhandlungen gegen die Bundesgesetzgebung
-über den Strassenverkehr, gegen die Bestimmungen über den Natur- und
-Landschaftsschutz sowie gegen die Bestimmungen über den Umweltschutz
-bleibt vorbehalten.
+2
+
+Die Ahndung der Zuwiderhandlungen gegen die Bundesgesetzgebung über
+den Strassenverkehr, gegen die Bestimmungen über den Natur- und Landschaftsschutz sowie gegen die Bestimmungen über den Umweltschutz bleibt
+vorbehalten.
 Art. 19
+
 …
+
 Art. 20
 Mitteilung der Strafentscheide
+1
 Die Entscheide der Strafbehörde sind dem Amt für Strassenverkehr und
 Schifffahrt mitzuteilen.
-V. Schluss- und Übergangsbestimmungen
+5
+
+Schluss- und Übergangsbestimmungen
+
 Art. 21
 Aufhebung
+1
 Es werden aufgehoben:
 a) der Beschluss vom 2. Juni 1967 über das Training für Motorradrennen
 im Gelände (Rasenrennen, Moto-Cross);
-b) der Beschluss vom 15. Oktober 1971 über den Gebrauch von
-Raupenfahrzeugen (Motorschlitten).
+b) der Beschluss vom 15. Oktober 1971 über den Gebrauch von Raupenfahrzeugen (Motorschlitten).
 Art. 22
-
 Änderungen
-
-Der Beschluss vom 5. Juli 1988 zum Vollzug des Jagdgesetzes vom 7.
-Februar 1951 wird wie folgt geändert:
+1
+Der Beschluss vom 5. Juli 1988 zum Vollzug des Jagdgesetzes vom 7. Februar 1951 wird wie folgt geändert:
 ...
 Art. 23
-
 Übergangsbestimmung
-
+1
 Die aufgrund des bisherigen Rechts erteilten Bewilligungen bleiben bis zu
 deren Ablauf in Kraft.
 Art. 24
-
 Inkrafttreten
-
-1 Dieser Beschluss tritt am 1. Oktober 1988 in Kraft.
+1
+Dieser Beschluss tritt am 1. Oktober 1988 in Kraft.
 2
-
-Er ist im Amtsblatt zu veröffentlichen, in die Amtliche
-Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
+Er ist im Amtsblatt zu veröffentlichen, in die Amtliche Gesetzessammlung
+aufzunehmen und im Sonderdruck herauszugeben.
 
 5
+
+Benützung von Motorfahrzeugen ausserhalb der Strassen – B
+
+781.31
+
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+16.08.1988
+03.12.1991
+16.11.1998
+16.11.1998
+11.12.2001
+11.12.2001
+14.11.2002
+16.12.2003
+27.05.2014
+
+Berührtes Element
+Erlass
+Art. 16
+Art. 18
+Art. 19
+Art. 7a
+Art. 11
+Art. 11
+Art. 17
+Art. 11
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+
+Inkrafttreten
+01.10.1988
+01.01.1992
+01.12.1998
+01.12.1998
+01.01.2002
+01.01.2002
+01.01.2003
+01.01.2004
+01.07.2014
+
+Quelle (ASF seit 2002)
+BL/AGS 1988 f 235 / d 241
+BL/AGS 1991 f 753 / d 767
+BL/AGS 1998 f 505 / d 512
+BL/AGS 1998 f 505 / d 512
+2002_008
+2002_008
+2002_120
+2003_188
+2014_052
+
+Inkrafttreten
+01.10.1988
+01.01.2002
+01.01.2002
+01.01.2003
+01.07.2014
+01.01.1992
+01.01.2004
+01.12.1998
+01.12.1998
+
+Quelle (ASF seit 2002)
+BL/AGS 1988 f 235 / d 241
+2002_008
+2002_008
+2002_120
+2014_052
+BL/AGS 1991 f 753 / d 767
+2003_188
+BL/AGS 1998 f 505 / d 512
+BL/AGS 1998 f 505 / d 512
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+Art. 7a
+Art. 11
+Art. 11
+Art. 11
+Art. 16
+Art. 17
+Art. 18
+Art. 19
+
+Änderungstyp
+Grunderlass
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+
+Beschluss
+16.08.1988
+11.12.2001
+11.12.2001
+14.11.2002
+27.05.2014
+03.12.1991
+16.12.2003
+16.11.1998
+16.11.1998
+
+6
