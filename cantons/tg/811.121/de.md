@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "811.121"
 title: "Verordnung des Regierungsrates über Berufe des Gesundheitswesens"
 lang: "de"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/90136/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/90137/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18164"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates über Berufe des
 Gesundheitswesens
-vom 17. August 2004 (Stand 1. April 2013)
+vom 17. August 2004 (Stand 1. Juli 2014)
 
 1. Gemeinsame Bestimmungen
 § 1
@@ -124,7 +124,8 @@ Einrichtungen, einschliesslich Grundrissplan;
 9. * Gesuch zur Führung einer ärztlichen Privatapotheke.
 2 Den Unterlagen, die nicht in der Amtssprache abgefasst sind, ist neben dem Urtext
 eine beglaubigte Übersetzung beizufügen. *
-3 Bei Gesuchen um Erteilung einer Bewilligung zur unselbständigen Berufsausübung ist zusätzlich ein Gesuch der medizinisch verantwortlichen Person erforderlich. *
+3 Bei Gesuchen um Erteilung einer Bewilligung zur unselbständigen Berufsausübung
+ist zusätzlich ein Gesuch der medizinisch verantwortlichen Person erforderlich. *
 4 Gesuche sind in Briefform einzureichen. *
 5 Die zuständigen Stellen können weitere Unterlagen verlangen, die für die Prüfung
 der persönlichen und sachlichen Bewilligungsvoraussetzungen erforderlich sind. *
@@ -154,14 +155,11 @@ verfügt;
 2.
 genügend qualifiziertes Personal in ausreichender Zahl beschäftigt;
 3.
-die gegenüber der Bewilligungsbehörde gesamtverantwortliche Leitungsperson und deren Stellvertretung bezeichnet hat, die über Bewilligungen zur
-selbständigen Berufsausübung als Arzt oder Ärztin verfügen und die für die
-Einhaltung der gesundheitspolizeilichen Vorschriften durch den Betrieb und
-seine Mitarbeiter und Mitarbeiterinnen verantwortlich sind;
+die gegenüber der Bewilligungsbehörde gesamtverantwortliche Leitungsperson und deren Stellvertretung bezeichnet hat, die über Bewilligungen zur selbständigen Berufsausübung als Arzt oder Ärztin verfügen und die für die Einhaltung der gesundheitspolizeilichen Vorschriften durch den Betrieb und seine
+Mitarbeiter und Mitarbeiterinnen verantwortlich sind;
 4.
 über eine geeignete Qualitätssicherung verfügt sowie eine sorgfältige, nach
-anerkannten Grundsätzen des Berufs, der Ethik und der Wirtschaftlichkeit
-ausgerichtete Leistungserbringung gewährleistet;
+anerkannten Grundsätzen des Berufs, der Ethik und der Wirtschaftlichkeit ausgerichtete Leistungserbringung gewährleistet;
 5.
 eine der Art und dem Risiko der Leistungserbringung angemessene Betriebshaftpflichtversicherung abgeschlossen hat.
 3 Die Bewilligung kann natürlichen und juristischen Personen erteilt werden.
@@ -185,11 +183,10 @@ Stellvertretung
 1 Der Bewilligungsinhaber oder die Bewilligungsinhaberin darf nur solche Personen
 des Gesundheitswesens anstellen oder sich von solchen vertreten lassen, welche die
 für die Berufsausübung erforderlichen Fachkenntnisse besitzen oder darin ausgebildet werden.
-2 Diese Personen dürfen nur jene Tätigkeiten verrichten, für die dem Bewilligungsinhaber oder der Bewilligungsinhaberin eine Bewilligung zur selbständigen Berufsausübung erteilt worden ist.
+2 Diese Personen dürfen nur jene Tätigkeiten verrichten, für die dem Bewilligungsin haber oder der Bewilligungsinhaberin eine Bewilligung zur selbständigen Berufsausübung erteilt worden ist.
 § 10
 Meldepflicht
-1 Der Bewilligungsinhaber oder die Bewilligungsinhaberin hat dem zuständigen Departement jede Tatsache, die für die Berufsausübungsbewilligung von Belang ist,
-namentlich die Verlegung, Wiedereröffnung, Schliessung der Praxis oder des Betriebes, zu melden.
+1 Der Bewilligungsinhaber oder die Bewilligungsinhaberin hat dem zuständigen Departement jede Tatsache, die für die Berufsausübungsbewilligung von Belang ist, namentlich die Verlegung, Wiedereröffnung, Schliessung der Praxis oder des Betriebes, zu melden.
 § 11
 Aufzeichnungspflicht
 1 Der Bewilligungsinhaber oder die Bewilligungsinhaberin ist dafür verantwortlich,
@@ -198,9 +195,9 @@ Aufzeichnungen gemacht werden (Datum und Art der Behandlung, Rezepte usw.).
 2 Die Aufzeichnungen sind mindestens zehn Jahre lang aufzubewahren.
 3 Die Übergabe der Aufzeichnungen an Drittpersonen ist nur nach ausdrücklicher
 Zustimmung der behandelten Person zulässig.
-4 Bei Aufgabe der selbständigen Berufsausübung sind die Aufzeichnungen dem
-Kantonsarzt oder der Kantonsärztin zur Aufbewahrung zu übergeben. Wird die Praxis oder der Betrieb übernommen, können die Aufzeichnungen an den Nachfolger
-oder die Nachfolgerin übergeben werden.
+4 Bei Aufgabe der selbständigen Berufsausübung sind die Aufzeichnungen dem Kantonsarzt oder der Kantonsärztin zur Aufbewahrung zu übergeben. Wird die Praxis
+oder der Betrieb übernommen, können die Aufzeichnungen an den Nachfolger oder
+die Nachfolgerin übergeben werden.
 § 12
 Werbung
 1 Der Bewilligungsinhaber oder die Bewilligungsinhaberin darf die Öffentlichkeit
@@ -222,7 +219,8 @@ RRV Berufe des Gesundheitswesens
 
 § 14
 Fortbildung
-1 Personen des Gesundheitswesens haben sich entsprechend den Anforderungen ihrer Tätigkeit fortzubilden. Soweit nötig, kann das zuständige Departement einen entsprechenden Nachweis verlangen.
+1 Personen des Gesundheitswesens haben sich entsprechend den Anforderungen ihrer
+Tätigkeit fortzubilden. Soweit nötig, kann das zuständige Departement einen entsprechenden Nachweis verlangen.
 § 15
 Berufsausübung in besonderen Fällen
 1 Ärzten oder Ärztinnen, Zahnärzten oder Zahnärztinnen und Tierärzten oder
@@ -264,7 +262,7 @@ Fachkenntnisse
 Chiropraktoren und Chiropraktorinnen über den Strahlenschutz auszuweisen.
 § 21
 Besondere Berufsausübungsbestimmungen
-1 Der Chiropraktor oder die Chiropraktorin ist verpflichtet, einen Arzt oder eine Ärz tin beizuziehen oder den Patienten oder die Patientin einem Arzt oder einer Ärztin
+1 Der Chiropraktor oder die Chiropraktorin ist verpflichtet, einen Arzt oder eine Ärztin beizuziehen oder den Patienten oder die Patientin einem Arzt oder einer Ärztin
 zuzuweisen, wenn Gesundheitsstörungen vorliegen, die nicht durch manipulative
 Massnahmen angegangen werden können.
 2 Nicht erlaubt sind folgende Verrichtungen:
@@ -401,7 +399,7 @@ Schwangerschaft und Geburt einzuwirken, soweit die Heilmittel in der dafür notw
 2 Sie ist verpflichtet, bei Komplikationen einen Arzt oder eine Ärztin beizuziehen. In
 Notfällen kann sie die Schwangere in ein Spital einweisen.
 3 Sie meldet aussergewöhnliche Befunde bei Mutter oder Kind unverzüglich dem
-Arzt oder der Ärztin. Bei Totgeburten ist der Amtsarzt oder die Amtsärztin zu benachrichtigen.
+Arzt oder der Ärztin. Bei Totgeburten ist der Amtsarzt oder die Amtsärztin zu be nachrichtigen.
 4 Sie führt Entbindungstabellen.
 5 Andere Tätigkeiten, insbesondere Untersuchungen bei gynäkologischen Krankheiten, sind ihr untersagt.
 
@@ -471,7 +469,7 @@ Masseurin mit Praxisbewilligung nachweist.
 § 44
 Besondere Berufsausübungsbestimmungen
 1 Der medizinische Masseur oder die medizinische Masseurin darf nur Heilmittel der
-Kategorien D und E verwenden, soweit sie für die äussere Anwendung auf der gesunden Haut bestimmt sind.
+Kategorien D und E verwenden, soweit sie für die äussere Anwendung auf der ge sunden Haut bestimmt sind.
 2 Für die physikalische Therapie an Kranken, Schwangeren und Verunfallten bedarf
 es einer ärztlichen Anordnung.
 3 Die Krankheitsdiagnostik ist dem medizinischen Masseur oder der medizinischen
@@ -517,7 +515,7 @@ Besondere Berufsausübungsbestimmungen
 verschreibungspflichtigen oder nicht zulassungspflichtigen Arzneimitteln gestattet,
 die zur Anwendung in ihrem Fachbereich bestimmt sind.
 2 Es ist ihm oder ihr untersagt, Patienten und Patientinnen die Verwendung von verschreibungs- und apothekenpflichtigen Arzneimitteln zu empfehlen. Eine schriftliche Empfehlung von Arzneimitteln der Abgabekategorie D bis E ist als „Arzneimittelempfehlung“ zu kennzeichnen.
-3 Wenn der Zustand des Patienten oder der Patientin eine ärztliche Abklärung erfor dert, ist ein Arzt oder eine Ärztin beizuziehen.
+3 Wenn der Zustand des Patienten oder der Patientin eine ärztliche Abklärung erfordert, ist ein Arzt oder eine Ärztin beizuziehen.
 4 In allen Fällen, in denen Anzeichen einer anzeigepflichtigen übertragbaren Krankheit bestehen, ist unverzüglich der Kantonsarzt zu benachrichtigen.
 5 Verboten sind chirurgische oder geburtshilfliche Verrichtungen, Injektionen,
 Blutentnahmen, Manipulationen an der Wirbelsäule, Elektrotherapien sowie die Behandlung von Geschlechtskrankheiten und anderer übertragbarer Krankheiten.
@@ -549,8 +547,8 @@ Besondere Berufsausübungsbestimmungen
 Arztes oder einer Ärztin ausgeführt werden.
 § 51 *
 Spitexorganisationen
-1 Der Betrieb einer Spitexorganisation ist bewilligungspflichtig. Das Departement
-erlässt die für die Zulassung und die Aufsicht notwendigen Richtlinien.
+1 Der Betrieb einer Spitexorganisation ist bewilligungspflichtig. Der Regierungsrat
+erlässt die für die Zulassung und die Aufsicht notwendigen Weisungen 1). *
 
 2.13. Physiotherapeut, Physiotherapeutin
 § 52
@@ -573,24 +571,26 @@ Besondere Berufsausübungsbestimmungen
 1 Der Physiotherapeut oder die Physiotherapeutin darf nur Heilmittel der Kategorien
 D und E verwenden, soweit sie für die äussere Anwendung auf der gesunden Haut
 bestimmt sind.
-2 Für die physikalische Therapie an Kranken, Schwangeren und Verunfallten bedarf
-es einer ärztlichen Anordnung.
+1)
 
 14
+
+ABl. 23/2014; www.gesundheitsamt.tg.ch
 
 RRV Berufe des Gesundheitswesens
 
 811.121
 
-Die Krankheitsdiagnostik ist dem Physiotherapeuten oder der Physiotherapeutin
+Für die physikalische Therapie an Kranken, Schwangeren und Verunfallten bedarf
+es einer ärztlichen Anordnung.
+3 Die Krankheitsdiagnostik ist dem Physiotherapeuten oder der Physiotherapeutin
 untersagt.
-3
+2
 
 2.14. Podologe, Podologin
 § 55
 Tätigkeitsbereich
-1 Der Podologe oder die Podologin behandelt Hühneraugen, Schwielen, Verhornungen und Warzen an den Füssen sowie verformte oder eingewachsene Zehennägel
-unblutig und gibt Fussstützen und Einlagen ab.
+1 Der Podologe oder die Podologin behandelt Hühneraugen, Schwielen, Verhornungen und Warzen an den Füssen sowie verformte oder eingewachsene Zehennägel unblutig und gibt Fussstützen und Einlagen ab.
 § 56
 Fachkenntnisse
 1 Der Podologe oder die Podologin hat sich über eine dreijährige praktische und
@@ -605,15 +605,11 @@ nach anerkannter wissenschaftlicher Lehre mit psychologischen Methoden behandeln
 § 58
 Fachkenntnisse
 1 Eine Bewilligung als Psychotherapeut oder Psychotherapeutin erhält, wer die in
-den Bestimmungen des Bundesgesetzes über die Psychologieberufe 1) genannten
-Voraussetzungen erfüllt. *
+den Bestimmungen des Bundesgesetzes über die Psychologieberufe 1) genannten Voraussetzungen erfüllt. *
 1. * …
 2. * …
 3. * …
 4. * …
-§ 59
-Besondere Berufsausübungsbestimmungen
-1 Der Psychotherapeut oder die Psychotherapeutin hat sich an die anerkannten Regeln der wissenschaftlichen Lehre zu halten.
 
 1)
 
@@ -625,12 +621,13 @@ SR 935.81
 
 RRV Berufe des Gesundheitswesens
 
-Sie sind verpflichtet, einen Arzt oder eine Ärztin beizuziehen, wenn der Zustand
+§ 59
+Besondere Berufsausübungsbestimmungen
+1 Der Psychotherapeut oder die Psychotherapeutin hat sich an die anerkannten Regeln der wissenschaftlichen Lehre zu halten.
+2 Sie sind verpflichtet, einen Arzt oder eine Ärztin beizuziehen, wenn der Zustand
 des Patienten oder der Patientin ärztliche Abklärung und Behandlung erfordert.
 3 Der Psychotherapeut oder die Psychotherapeutin ist nicht berechtigt, Heilmittel zu
 verordnen oder abzugeben.
-2
-
 § 60 *
 
 …
@@ -648,8 +645,7 @@ Kreuzes verfügt und hauptberuflich als Rettungssanitäter oder Rettungssanität
 tätig ist.
 § 63
 Besondere Berufsausübungsbestimmungen
-1 Rettungssanitäter und Rettungssanitäterinnen dürfen nur unter Aufsicht und Verantwortung eines Arztes oder einer Ärztin Notfallpatienten und Notfallpatientinnen
-beurteilen und die präklinischen nichtärztlichen und ärztlich delegierten Rettungs massnahmen durchführen.
+1 Rettungssanitäter und Rettungssanitäterinnen dürfen nur unter Aufsicht und Verantwortung eines Arztes oder einer Ärztin Notfallpatienten und Notfallpatientinnen beurteilen und die präklinischen nichtärztlichen und ärztlich delegierten Rettungsmassnahmen durchführen.
 § 64 *
 Rettungsdienste
 1 Rettungsdienste benötigen eine Betriebsbewilligung. Sie wird erteilt, wenn der Gesuchsteller über die Anerkennung des Interverbandes für Rettungswesen (IVR) verfügt und der Versorgungsbedarf für den Kanton ausgewiesen ist. *
@@ -699,7 +695,7 @@ Er oder sie ist befugt, osteopathische Diagnosen zu stellen.
 
 RRV Berufe des Gesundheitswesens
 
-Wenn der Zustand des Patienten oder der Patientin eine ärztliche Abklärung erfor dert, ist ein Arzt oder eine Ärztin beizuziehen.
+Wenn der Zustand des Patienten oder der Patientin eine ärztliche Abklärung erfordert, ist ein Arzt oder eine Ärztin beizuziehen.
 3 In allen Fällen, in denen Anzeichen einer anzeigepflichtigen übertragbaren Krankheit bestehen, ist unverzüglich der Kantonsarzt zu benachrichtigen.
 4 Verboten sind chirurgische, radiologische oder geburtshilfliche Verrichtungen, Injektionen, Blutentnahmen, Manipulationen an der Wirbelsäule, Elektrotherapien sowie die Behandlung von Geschlechtskrankheiten und anderer übertragbarer Krankheiten.
 2
@@ -717,7 +713,7 @@ Gewähr für eine fachgerechte Ausübung ihres Berufes bieten, auch wenn sie die
 des Departements, die innert sechs Monaten nach Inkrafttreten dieser Verordnung
 anzubegehren ist.
 2 Bestehende Organisationen, für die bisher keine Bewilligungspflicht bestand, können weiterhin tätig sein, wenn sie die Voraussetzung dieser Verordnung erfüllen. Sie
-haben innert sechs Monaten nach Inkrafttreten dieser Verordnung um eine Bewilli gung nachzusuchen.
+haben innert sechs Monaten nach Inkrafttreten dieser Verordnung um eine Bewilligung nachzusuchen.
 § 69a * Übergangsbestimmung
 1 Bestehende Rettungsdienste ohne Anerkennung des Interverbandes für Rettungswesen haben dem Departement die nachträglich eingeholte Anerkennung innert
 zwölf Monaten nach Inkrafttreten dieser Verordnung einzureichen.
@@ -740,6 +736,7 @@ RRV Berufe des Gesundheitswesens
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 § 6 Abs. 1
 § 6 Abs. 1, 1.
 § 6 Abs. 1, 2.
@@ -775,16 +772,16 @@ Element
 § 49 Abs. 1, 1.
 § 49 Abs. 1, 2.
 § 51
+§ 51 Abs. 1
 § 58 Abs. 1
 § 58 Abs. 1, 1.
 § 58 Abs. 1, 2.
 § 58 Abs. 1, 3.
 § 58 Abs. 1, 4.
 § 60
-§ 64
-§ 64 Abs. 1
 
 Beschluss
+17.08.2004
 11.12.2012
 11.12.2012
 11.12.2012
@@ -820,16 +817,16 @@ Beschluss
 11.12.2012
 11.12.2012
 11.12.2007
+27.05.2014
 23.04.2013
 23.04.2013
 23.04.2013
 23.04.2013
 23.04.2013
 23.04.2013
-15.09.2009
-11.12.2012
 
 Inkrafttreten
+01.09.2004
 01.01.2013
 01.01.2013
 01.01.2013
@@ -865,16 +862,16 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2008
+01.07.2014
 01.04.2013
 01.04.2013
 01.04.2013
 01.04.2013
 01.04.2013
 01.04.2013
-01.10.2009
-01.01.2013
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
@@ -903,6 +900,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -916,10 +914,9 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-geändert
-geändert
 
 Amtsblatt
+ABl. 34/2004
 50/2012
 50/2012
 50/2012
@@ -955,19 +952,20 @@ Amtsblatt
 50/2012
 50/2012
 50/2007
+23/2014
 17/2013
 17/2013
 17/2013
 17/2013
 17/2013
 17/2013
-38/2009
-50/2012
 
 19
 
 811.121
 Element
+§ 64
+§ 64 Abs. 1
 § 64 Abs. 2
 § 64 Abs. 3
 Titel 2.18.
@@ -981,6 +979,8 @@ Titel 2.18.
 RRV Berufe des Gesundheitswesens
 
 Beschluss
+15.09.2009
+11.12.2012
 11.12.2012
 11.12.2012
 30.10.2007
@@ -990,6 +990,8 @@ Beschluss
 15.09.2009
 
 Inkrafttreten
+01.10.2009
+01.01.2013
 01.01.2013
 01.01.2013
 01.01.2008
@@ -1000,6 +1002,8 @@ Inkrafttreten
 
 Änderung
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1008,6 +1012,8 @@ eingefügt
 eingefügt
 
 Amtsblatt
+38/2009
+50/2012
 50/2012
 50/2012
 44/2007
