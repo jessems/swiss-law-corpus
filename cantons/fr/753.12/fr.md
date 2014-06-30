@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "753.12"
 title: "Beschluss über die Benützung der Seeufer durch Privatpersonen"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/24723/fr"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/24725/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5522"
 format: "pdf"
 ---
@@ -59,12 +59,12 @@ Sur la proposition de la Direction des travaux publics,
 Arrête :
 Art. 1
 Le Service des ponts et chaussées, le Service des constructions et de
-l’aménagement, l’Office de la circulation et de la navigation, la
-Commission cantonale pour la protection de la nature et du paysage et les
-conseils communaux des communes riveraines des lacs sont chargés
-d’étudier en commun toutes mesures tendant à supprimer les passerelles et
-les débarcadères privés implantés avec ou sans autorisation sur le domaine
-public et à les remplacer par des ports de petite batellerie.
+l’aménagement, l’Office de la circulation et de la navigation, le Service de
+la nature et du paysage et les conseils communaux des communes
+riveraines des lacs sont chargés d’étudier en commun toutes mesures
+tendant à supprimer les passerelles et les débarcadères privés implantés
+avec ou sans autorisation sur le domaine public et à les remplacer par des
+ports de petite batellerie.
 Art. 2
 Aucune nouvelle autorisation ne sera accordée pour l’implantation de
 passerelles et autres débarcadères privés sur le domaine public.
@@ -82,7 +82,6 @@ des passerelles et autres débarcadères privés au bénéfice d’une autorisat
 dès l’établissement de ports collectifs de remplacement.
 Art. 5
 1 La Direction de l’aménagement, de l’environnement et des constructions
-
 est chargée de l’exécution du présent arrêté qui entre en vigueur
 immédiatement.
 2 Il sera publié dans la Feuille officielle, imprimé en livrets et inséré dans le
