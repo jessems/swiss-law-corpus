@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "52"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/53011/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/53013/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9965"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 52
 Verordnung
 zum Personalgesetz (Personalverordnung)
-vom 24. September 2002* (Stand 1. August 2013)
+vom 24. September 2002* (Stand 1. Juli 2014)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 22 Absatz 4,
@@ -61,6 +61,7 @@ Personalcontrolling
 
 Die Umsetzung der Personalpolitik wird durch das Personalcontrolling unterstützt. Der
 Regierungsrat, die Departemente, die Dienststellen und die Gerichte legen jährlich personalpolitische Ziele fest und überprüfen deren Wirksamkeit.
+
 2
 
 Der Regierungsrat legt insbesondere die personalpolitisch relevanten Kennzahlen fest,
@@ -76,6 +77,7 @@ Die Dienststellen und die Gerichte treffen die notwendigen Massnahmen.
 Die Dienststelle Personal 4 unterstützt die zuständigen Stellen bei der Umsetzung des
 Personalcontrollings. Sie ist für die Weiterentwicklung des PersonalcontrollingKonzeptes nach den Vorgaben des Regierungsrates zuständig.
 5
+
 Die Personalorganisationen sind gemäss § 61 des Personalgesetzes in das Personalcontrolling einzubeziehen.
 
 II. Arbeitsverhältnis
@@ -237,7 +239,8 @@ Arbeitszeit und der arbeitsfreien Tage die jährliche Soll-Arbeitszeit.
 Die Angestellten können im Rahmen der Bestimmungen dieser Verordnung ihre
 Arbeitszeit flexibel gestalten. Sie haben dabei die Erfüllung des Leistungsauftrags und
 die Kundenbedürfnisse zu berücksichtigen. Vorbehalten bleiben die Bestimmungen
-gemäss § 12 sowie Weisungen der vorgesetzten Person zur Gewährleistung des Dienstbetriebs.
+gemäss § 12 sowie Weisungen der vorgesetzten Person zur Gewährleistung des
+Dienstbetriebs.
 3
 
 Zur Arbeitszeit zählt eine Pause von 15 Minuten pro Halbtag.
@@ -283,6 +286,7 @@ Allgemeine tägliche Arbeitszeit
 Die tägliche Arbeit ist von Montag bis Freitag zwischen 6.00 Uhr und 20.00 Uhr zu
 leisten. Aus betrieblichen Gründen können Blockzeiten definiert werden. Vorbehalten
 bleibt eine besondere Regelung der Arbeitszeit gemäss § 12.
+
 1
 
 2
@@ -317,22 +321,20 @@ Ausgleich des Arbeitszeitsaldos
 Ein positiver Arbeitszeitsaldo ist durch Verkürzung der täglichen Soll-Arbeitszeit zu
 kompensieren. Ein ganz- oder halbtägiger Ausgleich ist an insgesamt 20 Arbeitstagen
 pro Jahr möglich. § 36 Absatz 3 findet sinngemäss Anwendung.
+
 2
 
 Die Vergütung eines positiven Arbeitszeitsaldos muss von der zuständigen Behörde
 bewilligt werden; vorbehalten bleiben die Absätze 3–5. Ein negativer Arbeitszeitsaldo
 führt spätestens im Zeitpunkt der Beendigung des Arbeitsverhältnisses zu einer Besoldungsrückforderung. 13
-
 3
 
-Angestellte der Funktionsgruppe I gemäss § 2 der Besoldungsordnung für das Staatspersonal vom 24. Juni 2002 14 haben keinen Anspruch auf Vergütung des positiven
-Arbeitszeitsaldos. 15
-
+Angestellte der Funktionsgruppen Ia und Ib gemäss § 2 der Besoldungsordnung für das
+Staatspersonal vom 12. September 2011 14 und Angestellte gemäss Anhang 2a der Besoldungsverordnung für das Staatspersonal vom 24. September 2002 haben keinen Anspruch auf Vergütung des positiven Arbeitszeitsaldos. 15
 10
 
 Fassung gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 412).
 Fassung gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 412).
-12
 Fassung gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 412).
 13
 Gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 412), wurde
@@ -340,9 +342,9 @@ Absatz 2 neu gefasst und die Absätze 3–5 wurden eingefügt.
 14
 SRL Nr. 73
 15
-Gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 412), wurde
-Absatz 2 neu gefasst und die Absätze 3–5 wurden eingefügt.
+Fassung gemäss Änderung vom 18. Februar 2014, in Kraft seit dem 1. Juli 2014 (G 2014 80)
 11
+12
 
 Nr. 52
 
@@ -360,7 +362,7 @@ c. bei Übernahme von Stellvertretungsaufgaben infolge vorübergehender Vakanzen
 5
 
 Die Vergütung eines positiven Arbeitszeitsaldos gemäss Absatz 4 muss vom zuständigen Departement, von der Staatskanzlei beziehungsweise vom obersten Gericht bewilligt werden, wenn eine einmalige Vergütung den Betrag von 5000 Franken oder die
-Vergütungen pro Kalenderjahr den Betrag von 10 000 Franken übersteigen. 17
+Vergütungen pro Kalenderjahr den Betrag von 10000 Franken übersteigen. 17
 
 § 16
 
@@ -794,6 +796,7 @@ Bei besoldetem Urlaub bleibt der Besoldungsanspruch der Angestellten während de
 Urlaubs bestehen. Er wird für Angestellte mit unregelmässiger Teilzeitarbeit aufgrund
 der durchschnittlichen Besoldung während der letzten zwölf Monate berechnet.
 3
+
 Bei unbesoldetem oder teilweise besoldetem Urlaub entfällt der Besoldungsanspruch
 während des Urlaubs ganz oder teilweise.
 
@@ -938,7 +941,6 @@ Nr. 52
 17
 
 8
-
 Die Angestellte hat Anspruch auf 6 Monate unbesoldeten Urlaub unmittelbar
 anschliessend an den besoldeten Mutterschaftsurlaub gemäss Absatz 1. 22
 
@@ -1061,8 +1063,10 @@ Zuständige Behörde für die Entbindung von der Geheimhaltungspflicht ist das V
 unterstellten Organs delegieren. Vorbehalten bleiben die Bestimmungen des Kantonsratsgesetzes vom 28. Juni 1976 27.
 
 2
+
 Sind in der gleichen Angelegenheit mehrere Angestellte verschiedener Organe von der
 Geheimhaltungspflicht zu entbinden, so ist das oberste betroffene oder bei Gleichrangigkeit das in der Hauptsache betroffene Aufsichtsorgan des Gemeinwesens für alle Entscheide zuständig. Ist die Zuständigkeit streitig, entscheidet die oberste Verwaltungsbehörde des Gemeinwesens.
+
 3
 
 Die Entbindung von der Geheimhaltungspflicht darf nur verweigert werden, wenn
@@ -1112,7 +1116,6 @@ Führung des Personalhilfsfonds
 1
 
 Der Personalhilfsfonds wird durch Einlagen im Rahmen des Staatsvoranschlags geäufnet.
-
 2
 Der Regierungsrat wählt auf Amtsdauer eine Fonds-Kommission. Diese besteht aus je
 einer Vertretung der Dienststelle Personal und der Personalorganisationen sowie einer
@@ -1121,7 +1124,7 @@ ihrer Vertretung ein Vorschlagsrecht.
 3
 
 Die Fonds-Kommission begutachtet die Hilfsgesuche und stellt Antrag. Über Gesuche
-um Leistungen bis 30 000 Franken entscheidet die Dienststelle Personal, bis 100000
+um Leistungen bis 30 000 Franken entscheidet die Dienststelle Personal, bis 100 000
 Franken das Finanzdepartement und über höhere Leistungen der Regierungsrat. Die Entscheide werden von der Dienststelle Personal vollzogen.
 
 § 54
@@ -1155,6 +1158,7 @@ b. den Erlass von Wegleitungen zum Vollzug des Personalrechts, insbesondere von
 Mustern für die Anstellungen gemäss den §§ 4 und 5 ff.,
 c. die Unterstützung der mit der Personalführung betrauten Stellen durch Information
 und Beratung sowie durch Mithilfe beim Erlass und beim Vollzug der personalrechtlichen Entscheide,
+
 1
 
 Nr. 52
@@ -1379,8 +1383,7 @@ Angestellten an die Vorsteherin oder den Vorsteher des Departements wenden.
 
 2
 
-Die Beurteilung kann nicht selbständig angefochten werden. Sie wird von der Rechtsmittelinstanz geprüft, wenn der Entscheid angefochten wird, dem die Beurteilung
-zugrunde liegt.
+Die Beurteilung kann nicht selbständig angefochten werden. Sie wird von der Rechtsmittelinstanz geprüft, wenn der Entscheid angefochten wird, dem die Beurteilung zugrunde liegt.
 
 § 65
 
@@ -1456,10 +1459,8 @@ SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 Nr. 52
 
 2
-
 Personalrechtliche Entscheide sind nach § 110 des Gesetzes über die Verwaltungsrechtspflege auszufertigen. Entscheide über die Beendigung oder die Umgestaltung
 eines Arbeitsverhältnisses von Amtes wegen sind sachlich hinreichend zu begründen.
-
 3
 Die zuständige Behörde kann auf die schriftliche Ausfertigung des personalrechtlichen
 Entscheids verzichten, wenn sie der oder dem Angestellten von Amtes wegen oder auf
@@ -1567,6 +1568,7 @@ notwendig – einen entsprechenden Entscheid.
 
 Kommt keine Einigung zustande, hält die Schlichtungsstelle das Nichtzustandekommen der Einigung im Protokoll fest. Allfällige Rechtsmittelfristen beginnen mit der
 Zustellung des Protokolls neu zu laufen.
+
 3
 
 Bleiben die Vorgeladenen, welche die Schlichtungsstelle angerufen haben, der Schlichtungsverhandlung ohne genügende Entschuldigung fern, gilt das Begehren um Durchführung des Schlichtungsverfahrens als zurückgezogen.
@@ -1609,7 +1611,6 @@ i. § 19 Arbeitszeitkontrolle,
 j. § 34 Ordentlicher Ferienanspruch,
 k. § 35 Anteilsmässiger Ferienanspruch.
 3
-
 Folgende Bestimmungen dieser Verordnung finden für die Lehrpersonen und die
 Fachpersonen der schulischen Dienste sinngemäss Anwendung:
 a. § 36 Ferienbezug,
@@ -1618,7 +1619,6 @@ c. § 38 Nicht bezogene Ferien,
 d. § 41 Absatz 2 Rechtsanspruch auf Urlaub, sofern das Ereignis in die Unterrichtszeit
 fällt,
 e. §§ 62–65 Beurteilungs- und Fördergespräch (wobei die Beurteilung nicht lohnwirksam ist).
-
 4
 
 Für die kommunalen Volksschulen finden die §§ 2 und 68–74 keine Anwendung.
@@ -1710,7 +1710,6 @@ Gemeinwesens vergütet.
 Überstunden
 Als Überstunden gilt die Arbeitszeit, die auf Anordnung der Schulleitung über die persönliche Arbeitsverpflichtung hinaus für eine beschränkte Zeit geleistet wird. Die Lehrperson ist verpflichtet, in besonderen Fällen Überstunden in zumutbarem Ausmass zu
 leisten.
-
 1
 
 2
@@ -1785,6 +1784,7 @@ Lehrpersonen haben Anspruch auf 20 Arbeitstage Ferien pro Schuljahr.
 
 Wenn das Arbeitsverhältnis nicht vollamtlich ist oder nicht das ganze Schuljahr dauert,
 besteht der Ferienanspruch nur im Verhältnis zur tatsächlichen Beschäftigungsdauer.
+
 3
 
 Die Ferien müssen nach Vorgabe der Schulleitung während der ordentlichen Schulferien bezogen werden.
