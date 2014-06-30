@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/218"
 title: "Bundesgesetz vom 17. Juni 2005 über das Bundesgericht (Bundesgerichtsgesetz, BGG)"
 short: "BGG"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-218-20140101-de-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20140701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-218-20140701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 173.110
 
 (Bundesgerichtsgesetz, BGG)
-vom 17. Juni 2005 (Stand am 1. Januar 2014)
+vom 17. Juni 2005 (Stand am 1. Juli 2014)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 188–191c der Bundesverfassung1,
@@ -2208,14 +2208,11 @@ a.
 bei Entscheiden der kantonalen Aufsichtsbehörden in Schuldbetreibungsund Konkurssachen;
 
 b.67 bei Entscheiden auf den Gebieten der internationalen Rechtshilfe in Strafsachen und der internationalen Amtshilfe in Steuersachen;
-c.
-
-bei Entscheiden über die Rückgabe eines Kindes nach dem Übereinkommen
-vom 25. Oktober 198068 über die zivilrechtlichen Aspekte internationaler
-Kindesentführung;
-
-d.69 bei Entscheiden des Bundespatentgerichts über die Erteilung einer Lizenz
-nach Artikel 40d des Patentgesetzes vom 25. Juni 195470.
+c.68 bei Entscheiden über die Rückgabe eines Kindes nach dem Europäischen
+Übereinkommen vom 20. Mai 198069 über die Anerkennung und Vollstreckung von Entscheidungen über das Sorgerecht für Kinder und die Wiederherstellung des Sorgerechts oder nach dem Übereinkommen vom
+25. Oktober 198070 über die zivilrechtlichen Aspekte internationaler Kindesentführung;
+d.71 bei Entscheiden des Bundespatentgerichts über die Erteilung einer Lizenz
+nach Artikel 40d des Patentgesetzes vom 25. Juni 195472.
 3 Die Beschwerdefrist beträgt fünf Tage:
 
 a.
@@ -2234,7 +2231,7 @@ ratswahlen beträgt die Beschwerdefrist drei Tage.
 Beschwerden wegen interkantonaler Kompetenzkonflikte beginnt die Beschwerdefrist spätestens dann zu laufen, wenn in beiden Kantonen Entscheide getroffen worden sind, gegen welche beim Bundesgericht Beschwerde geführt werden
 kann.
 
-6 …71
+6 …73
 7 Gegen
 
 das unrechtmässige Verweigern oder Verzögern eines Entscheids kann
@@ -2245,9 +2242,14 @@ jederzeit Beschwerde geführt werden.
 69
 70
 71
+72
+73
 
 Fassung gemäss Anhang Ziff. 1 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft
 seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
+Fassung gemäss Anhang Ziff. 1 des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft
+seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+SR 0.211.230.01
 SR 0.211.230.02
 Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2009 über das Bundespatentgericht, in Kraft seit 1. Jan. 2012 (AS 2010 513, 2011 2241; BBl 2008 455).
 SR 232.14
@@ -2330,7 +2332,7 @@ im Sinne von Artikel 95 beruht.
 3 Richtet sich die Beschwerde gegen einen Entscheid über die Zusprechung oder
 
 Verweigerung von Geldleistungen der Militär- oder Unfallversicherung, so ist das
-Bundesgericht nicht an die Sachverhaltsfeststellung der Vorinstanz gebunden.72
+Bundesgericht nicht an die Sachverhaltsfeststellung der Vorinstanz gebunden.74
 Art. 106
 
 Rechtsanwendung
@@ -2356,11 +2358,11 @@ unzulässig, so fällt es den Nichteintretensentscheid innert 15 Tagen seit Absc
 eines allfälligen Schriftenwechsels. Auf dem Gebiet der internationalen Rechtshilfe
 in Strafsachen ist es nicht an diese Frist gebunden, wenn das Auslieferungsverfahren
 eine Person betrifft, gegen deren Asylgesuch noch kein rechtskräftiger Endentscheid
-vorliegt.73
+vorliegt.75
 4 Über Beschwerden gegen Entscheide des Bundespatentgerichts über die Erteilung
 
-einer Lizenz nach Artikel 40d des Patentgesetzes vom 25. Juni 195474 entscheidet
-das Bundesgericht innerhalb eines Monats nach Anhebung der Beschwerde.75
+einer Lizenz nach Artikel 40d des Patentgesetzes vom 25. Juni 195476 entscheidet
+das Bundesgericht innerhalb eines Monats nach Anhebung der Beschwerde.77
 
 6. Abschnitt: Vereinfachtes Verfahren
 Art. 108
@@ -2371,10 +2373,10 @@ Einzelrichter oder Einzelrichterin
 
 fahren über:
 a.
-72
-73
 74
 75
+76
+77
 
 Nichteintreten auf offensichtlich unzulässige Beschwerden;
 Fassung gemäss Ziff. IV 1 des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2007
@@ -2449,8 +2451,8 @@ nen die Rechtsmittel des kantonalen Rechts ergreifen und sich vor jeder kantonal
 Instanz am Verfahren beteiligen, wenn sie dies beantragen.
 3 Die unmittelbare Vorinstanz des Bundesgerichts muss mindestens die Rügen nach
 
-den Artikeln 95–98 prüfen können. …76
-76
+den Artikeln 95–98 prüfen können. …78
+78
 
 36
 
@@ -2567,18 +2569,18 @@ einzureichen.
 
 Beschwerdeart.
 
-5a. Kapitel:77
+5a. Kapitel:79
 Revision gegen Entscheide der Strafkammern des Bundesstrafgerichts
 Art. 119a
 1 Das Bundesgericht beurteilt Revisionen gegen Entscheide der Strafkammern des
 
 Bundesstrafgerichts.
-2 Das Revisionsverfahren richtet sich nach der StPO78; Artikel 413 Absatz 2 Buch-
+2 Das Revisionsverfahren richtet sich nach der StPO80; Artikel 413 Absatz 2 Buch-
 
 stabe b StPO ist nicht anwendbar.
 
-77
-78
+79
+80
 
 38
 
@@ -2603,13 +2605,13 @@ b.
 zivilrechtliche und öffentlich-rechtliche Streitigkeiten zwischen Bund und
 Kantonen oder zwischen Kantonen;
 
-c.79 Ansprüche auf Schadenersatz und Genugtuung aus der Amtstätigkeit von
-Personen im Sinne von Artikel 1 Absatz 1 Buchstaben a–cbis des Verantwortlichkeitsgesetzes vom 14. März 195880.
+c.81 Ansprüche auf Schadenersatz und Genugtuung aus der Amtstätigkeit von
+Personen im Sinne von Artikel 1 Absatz 1 Buchstaben a–cbis des Verantwortlichkeitsgesetzes vom 14. März 195882.
 2 Die Klage ist unzulässig, wenn ein anderes Bundesgesetz eine Behörde zum Erlass
 
 einer Verfügung über solche Streitigkeiten ermächtigt. Gegen die Verfügung ist
 letztinstanzlich die Beschwerde an das Bundesgericht zulässig.
-3 Das Klageverfahren richtet sich nach dem BZP81.
+3 Das Klageverfahren richtet sich nach dem BZP83.
 
 7. Kapitel: Revision, Erläuterung und Berichtigung
 1. Abschnitt: Revision
@@ -2642,13 +2644,13 @@ Art. 122
 Verletzung der Europäischen Menschenrechtskonvention
 
 Die Revision wegen Verletzung der Konvention zum Schutz der Menschenrechte
-und Grundfreiheiten vom 4. November 195082 (EMRK) kann verlangt werden,
+und Grundfreiheiten vom 4. November 195084 (EMRK) kann verlangt werden,
 wenn:
 
-79
-80
 81
 82
+83
+84
 
 Fassung gemäss Anhang Ziff. II 5 des Strafbehördenorganisationsgesetzes vom
 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
@@ -2691,7 +2693,7 @@ a.
 in Zivilsachen und öffentlich-rechtlichen Angelegenheiten, wenn die ersuchende Partei nachträglich erhebliche Tatsachen erfährt oder entscheidende
 Beweismittel auffindet, die sie im früheren Verfahren nicht beibringen konnte, unter Ausschluss der Tatsachen und Beweismittel, die erst nach dem Entscheid entstanden sind;
 
-b.83 in Strafsachen, wenn die Voraussetzungen von Artikel 410 Absätze 1 Buchstaben a und b sowie 2 StPO84 erfüllt sind.
+b.85 in Strafsachen, wenn die Voraussetzungen von Artikel 410 Absätze 1 Buchstaben a und b sowie 2 StPO86 erfüllt sind.
 Art. 124
 
 Frist
@@ -2709,7 +2711,7 @@ Eröffnung der vollständigen Ausfertigung des Entscheids;
 
 c.
 
-wegen Verletzung der EMRK85: innert 90 Tagen, nachdem das Urteil des
+wegen Verletzung der EMRK87: innert 90 Tagen, nachdem das Urteil des
 Europäischen Gerichtshofs für Menschenrechte nach Artikel 44 EMRK endgültig geworden ist;
 
 d.
@@ -2722,9 +2724,9 @@ oder nach dem Abschluss des Strafverfahrens.
 
 sion nicht mehr verlangt werden, ausser:
 
-83
-84
 85
+86
+87
 
 40
 
@@ -2775,9 +2777,9 @@ Entscheid auf und entscheidet neu.
 
 die Wirkung dieser Aufhebung auf einen neuen Entscheid der Vorinstanz, falls in
 der Zwischenzeit ein solcher ergangen ist.
-3 Entscheidet das Bundesgericht in einer Strafsache neu, so ist Artikel 415 StPO86
+3 Entscheidet das Bundesgericht in einer Strafsache neu, so ist Artikel 415 StPO88
 
-sinngemäss anwendbar.87
+sinngemäss anwendbar.89
 
 2. Abschnitt: Erläuterung und Berichtigung
 Art. 129
@@ -2786,8 +2788,8 @@ Art. 129
 zweideutig, stehen seine Bestimmungen untereinander oder mit der Begründung im
 Widerspruch oder enthält es Redaktions- oder Rechnungsfehler, so nimmt das Bun-
 
-86
-87
+88
+89
 
 SR 312.0
 Fassung gemäss Anhang 1 Ziff. II 3 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
@@ -2806,7 +2808,7 @@ instanz nicht den neuen Entscheid getroffen hat.
 3 Die Artikel 126 und 127 sind sinngemäss anwendbar.
 
 8. Kapitel: Schlussbestimmungen
-Art. 13088
+Art. 13090
 
 Kantonale Ausführungsbestimmungen
 
@@ -2835,12 +2837,12 @@ Art. 131
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Das Bundesgesetz vom 16. Dezember 194389 über die Organisation der Bundes-
+1 Das Bundesgesetz vom 16. Dezember 194391 über die Organisation der Bundes-
 
 rechtspflege wird aufgehoben.
-88
+90
 
-89
+91
 
 42
 
@@ -2870,17 +2872,17 @@ angefochtene Entscheid nach dem Inkrafttreten dieses Gesetzes ergangen ist.
 2 Gegen Plangenehmigungsentscheide des Eidgenössischen Departements für Um-
 
 welt, Verkehr, Energie und Kommunikation betreffend die zweite Phase der NEAT
-(Art. 10bis Abs. 1 Bst. b des Alpentransit-Beschlusses vom 4. Okt. 199190) kann in
+(Art. 10bis Abs. 1 Bst. b des Alpentransit-Beschlusses vom 4. Okt. 199192) kann in
 Abweichung von Artikel 86 Absatz 1 direkt beim Bundesgericht Beschwerde geführt werden. Das Bundesgericht kann in diesen Fällen den Sachverhalt frei prüfen.
 3 Die Amtsdauer der ordentlichen und nebenamtlichen Bundesrichter und Bundes-
 
 richterinnen, die gestützt auf das Bundesrechtspflegegesetz vom 16. Dezember
-194391 oder den Bundesbeschluss vom 23. März 198492 über die Erhöhung der Zahl
+194393 oder den Bundesbeschluss vom 23. März 198494 über die Erhöhung der Zahl
 der nebenamtlichen Richter des Bundesgerichts gewählt worden sind oder die in den
-Jahren 2007 und 2008 gewählt werden, endet am 31. Dezember 2008.93
+Jahren 2007 und 2008 gewählt werden, endet am 31. Dezember 2008.95
 4 Die zahlenmässige Begrenzung der nebenamtlichen Bundesrichter und Bundes-
 
-richterinnen gemäss Artikel 1 Absatz 4 gilt erst ab 2009.94
+richterinnen gemäss Artikel 1 Absatz 4 gilt erst ab 2009.96
 Art. 133
 
 Referendum und Inkrafttreten
@@ -2888,16 +2890,16 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 200795
+Datum des Inkrafttretens: 1. Januar 200797
 
-90
-91
 92
 93
-
 94
-
 95
+
+96
+
+97
 
 Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665
 Ziff. II, 1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5,
@@ -2931,9 +2933,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…96
+…98
 
-96
+98
 
 44
 
