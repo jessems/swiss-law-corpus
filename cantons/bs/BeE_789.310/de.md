@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BeE 789.310"
 title: "Reglement zur Ordnung über den Natur- und Landschaftsschutz und über Beiträge für ökologische Ausgleichsflächen"
 lang: "de"
-version: "2007-01-07"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20789.310/versions/2526/show_as_json"
+version: "2014-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20789.310/versions/3344/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5097"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ BeE 789.310
 
 Reglement zur Ordnung über den Natur- und Landschaftsschutz und über Beiträge für ökologische Ausgleichsflächen
 
-Vom 21. November 2006 (Stand 7. Januar 2007)
+Vom 21. November 2006 (Stand 1. Juli 2014)
 
 Der Gemeinderat Bettingen
 
@@ -43,14 +43,15 @@ erlässt, gestützt auf die Ordnung über den Natur- und Landschaftsschutz und �
 
 - a) extensiv genutzte Wiesen, wenig intensiv genutzte Wiesen und extensiv genutzte Weiden mit artenreichem und/oder seltenem Pflanzen- oder Tierbestand sowie geeignete Renaturierungsflächen;
 - b) artenreiche Ackerschonstreifen, Bunt- und Rotationsbrachen;
-- c) Spezialstandorte wie Feucht- und Nassbiotope, Kleinbiotope, Rebflora;
+- c) \* Spezialstandorte wie Feucht-, Nass- und Trockenbiotope, Kleinbiotope, Rebflora;
 - d) Hecken aus einheimischen und standortgerechten Sträuchern und Bäumen;
 - e) einheimische und standortgerechte Einzelbäume;
-- f) Hochstammobstbäume.
+- f) Hochstammobstbäume;
+- g) \* abgestorbene Altbäume (Hochstammobst- und einheimische Einzelbäume).
 
 ###### § 4 Beitragsgesuche
 
-<sup>1</sup> Gesuche um Gewährung von Abgeltungsbeiträgen sind bei der Gemeindeverwaltung auf den dafür bestimmten Formularen einzureichen. Der späteste Einreichungstermin für Ausgleichsflächen ist Ende April, für Bäume Ende November.
+<sup>1</sup> Gesuche um Gewährung von Abgeltungsbeiträgen sind bei der Gemeindeverwaltung auf den dafür bestimmten Formularen einzureichen. Der späteste Einreichungstermin für Ausgleichsflächen und Bäume ist der 2. Mai. \*
 
 <sup>2</sup> Den Gesuchen, die bei der Gemeindeverwaltung eingereicht werden, sind allfällige weitere bei Bund oder Kanton gemachte Gesuche um Beitragszahlungen beizulegen. Damit sollen unerlaubte Mehrfachzahlungen durch Bundes-, Kantons- und Gemeindestellen vermieden werden.
 
@@ -73,7 +74,7 @@ erlässt, gestützt auf die Ordnung über den Natur- und Landschaftsschutz und �
 
 <sup>3</sup> Durch periodisches Monitoring wird überprüft, in welchem Umfang die Kriterien für eine Auszahlung erfüllt sind; insofern besteht kein gesetzlich durchsetzbarer Anspruch auf volle Beitragszahlungen.
 
-###### § 7
+###### § 7 Beiträge an Neuanlagen oder Aufwertung von ökologischen Ausgleichsflächen \*
 
 <sup>1</sup> An die Neuanlage oder Aufwertung von ökologischen Ausgleichsflächen können folgende einmalige Beiträge ausgerichtet werden:
 
@@ -85,7 +86,7 @@ erlässt, gestützt auf die Ordnung über den Natur- und Landschaftsschutz und �
 
 <sup>1</sup> Für einheimische und standortgerechte Einzelbäume (wie z.B. Nussbäume, Eichen, Linden) von ökologischem Wert auf Wiesland, Weideland oder Ackerland können Beiträge entrichtet werden, wenn die Bodenfläche der Bäume wie eine extensive Wiese oder Weide genutzt wird. Die Bodenfläche um den Stamm entspricht in der Regel der doppelten Kronenfläche, beträgt jedoch pro Baum maximal 2 Aren im Baumumfeld, bei Jungbäumen minimal 1 Are. Der Abstand der Einzelbäume beträgt im Minimum 10 Meter.
 
-<sup>2</sup> Pro Einzelbaum auf Acker-, Wies- oder Weideland werden jährlich CHF 20 ausgerichtet.
+<sup>2</sup> Pro Einzelbaum auf Acker-, Wies- oder Weideland werden jährlich CHF 20 ausgerichtet. Dies gilt auch für abgestorbene Altbäume. \*
 
 <sup>3</sup> An die Neuanlage von Einzelbäumen auf Wiesland, Weideland oder Ackerland kann ein einmaliger Beitrag von CHF 100 pro Baum ausgerichtet werden.
 
@@ -95,9 +96,11 @@ erlässt, gestützt auf die Ordnung über den Natur- und Landschaftsschutz und �
 
 <sup>1</sup> An die Pflege von bewirtschafteten Hochstammobstbäumen mit einer Stammhöhe von mindestens 1,6 Metern, welche ausserhalb des Baugebietes stehen, können folgende Zuschläge zu den Abgeltungsbeiträgen gemäss der kantonalen Verordnung zur Schaffung und Erhaltung von ökologischen Ausgleichsflächen vom 25. Juni 1995 ausgerichtet werden.
 
-<sup>2</sup> Für Obstbäume beträgt der Beitrag pro Baum und Jahr CHF 40. Der Bewirtschaftende des Bodens stellt in der Regel Antrag auf Erstattung dieses Beitrags. Erfolgt die Bewirtschaftung des Baumes und die Unternutzung durch zwei verschiedene Bewirtschaftende, so hat jede Partei im Prinzip Anrecht auf die Hälfte des Beitrags. Der Bewirtschaftende des Baumes kann in diesem Fall beim Bewirtschaftenden des Bodens die Beitragshälfte für die Obernutzung zurückfordern.
+<sup>2</sup> Für Obstbäume beträgt der Beitrag pro Baum und Jahr CHF 40. Dies gilt auch für abgestorbene Altbäume. Die oder der Bewirtschaftende des Bodens stellt in der Regel Antrag auf Erstattung dieses Beitrags. Erfolgt die Bewirtschaftung des Baumes und die Unternutzung durch zwei verschiedene Bewirtschaftende, so hat jede Partei im Prinzip Anrecht auf die Hälfte des Beitrags. Der Bewirtschaftende des Baumes kann in diesem Fall bei der oder dem Bewirtschaftenden des Bodens die Beitragshälfte für die Obernutzung zurückfordern. \*
 
-<sup>3</sup> Junge Hochstammobstbäume, die auf Bettinger Gebiet gepflanzt werden, können zum Preis von CHF 20 bezogen werden.
+<sup>3</sup> Junge Hochstammobstbäume, die auf Bettinger Gebiet gepflanzt werden, können zum Preis von CHF 20 bei der Gemeindegärtnerei Riehen bezogen werden. \*
+
+<sup>4</sup> Nach vorhergehender Absprache zwischen Gemeindeverwaltung und Grundstückbesitzerin oder -besitzer resp. Pächterin oder Pächter kann auch der Kaufpreis geeigneter Jungbäume teilweise übernommen werden, welche bei externen Anbietern bezogen werden. Der Beitrag der Gemeinde beträgt abzüglich des Selbstbehaltes von CHF 20 maximal CHF 60 gegen Vorlage der Kaufquittung. \*
 
 ###### § 10 Finanzierung
 
@@ -119,6 +122,8 @@ erlässt, gestützt auf die Ordnung über den Natur- und Landschaftsschutz und �
 
 <sup>1</sup> Dieses Reglement ist zu publizieren; es wird per 1. Januar 2007 wirksam.[^3] Auf den gleichen Zeitpunkt wird das Reglement zur Ordnung über Beiträge für ökologische Ausgleichsflächen vom 22. September 1992 aufgehoben.
 
+Diese Änderung wird publiziert. Sie wird per 1. Juli 2014 wirksam.
+
 KB 20.01.2007
 
 # Änderungstabelle - Nach Beschluss
@@ -126,13 +131,29 @@ KB 20.01.2007
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 21.11.2006 | 07.01.2007 | Erlass | Erstfassung | KB 20.01.2007 |
+| 17.03.2014 | 01.07.2014 | § 3 Abs. 1, lit. c) | geändert | - |
+| 17.03.2014 | 01.07.2014 | § 3 Abs. 1, lit. g) | eingefügt | - |
+| 17.03.2014 | 01.07.2014 | § 4 Abs. 1 | geändert | - |
+| 17.03.2014 | 01.07.2014 | § 7 | Titel geändert | - |
+| 17.03.2014 | 01.07.2014 | § 8 Abs. 2 | geändert | - |
+| 17.03.2014 | 01.07.2014 | § 9 Abs. 2 | geändert | - |
+| 17.03.2014 | 01.07.2014 | § 9 Abs. 3 | geändert | - |
+| 17.03.2014 | 01.07.2014 | § 9 Abs. 4 | eingefügt | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.11.2006 | 07.01.2007 | Erstfassung | KB 20.01.2007 |
+| § 3 Abs. 1, lit. c) | 17.03.2014 | 01.07.2014 | geändert | - |
+| § 3 Abs. 1, lit. g) | 17.03.2014 | 01.07.2014 | eingefügt | - |
+| § 4 Abs. 1 | 17.03.2014 | 01.07.2014 | geändert | - |
+| § 7 | 17.03.2014 | 01.07.2014 | Titel geändert | - |
+| § 8 Abs. 2 | 17.03.2014 | 01.07.2014 | geändert | - |
+| § 9 Abs. 2 | 17.03.2014 | 01.07.2014 | geändert | - |
+| § 9 Abs. 3 | 17.03.2014 | 01.07.2014 | geändert | - |
+| § 9 Abs. 4 | 17.03.2014 | 01.07.2014 | eingefügt | - |
 
 [^1]: BeE 789.300.
-[^2]: SG 789.600.
+[^2]: Diese Verordnung ist aufgehoben. Massgebend ist jetzt die Verordnung über die Förderung der Biodiversität und Landschaftsqualität im Landwirtschaftsgebiet vom 24. 3. 2015 (wirksam seit 1. 4. 2015, SG 789.600).
 [^3]: Publiziert am 20. 1. 2007.
