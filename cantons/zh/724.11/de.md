@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "724.11"
 title: "Wasserwirtschaftsgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/724.11-075.html"
+version: "2014-07-01"
+source: "https://zh.odat.ch/cc/724.11-085.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22896"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -161,7 +161,7 @@ Der Kantonsrat bewilligt einen Rahmenkredit, aus dem die zuständige Direktion S
 - a. gegen das Projekt,
 - b. gegen die Enteignung, sofern sie innert der Auflagefrist hätten erhoben werden müssen.
 
-<sup>5</sup> Über die Einsprache wird mit der Festsetzung entschieden. Der Entscheid ist nach den Vorschriften über die Verwaltungsrechtspflege weiterziehbar. Wer eine Einsprache unterlassen hat, kann den Entscheid nicht anfechten.
+<sup>5</sup> Über Einsprachen wird mit der Festsetzung entschieden. Wer es unterlassen hat, Einsprache zu erheben, kann den Entscheid nicht anfechten.[^9]
 
 <sup>6</sup> Bei Bauvorhaben von untergeordneter Bedeutung kann auf das Einspracheverfahren verzichtet werden. In diesen Fällen sind Begehren um Projektänderung im Enteignungsverfahren zulässig.
 
@@ -201,15 +201,7 @@ Der Kantonsrat bewilligt einen Rahmenkredit, aus dem die zuständige Direktion S
 
 <sup>4</sup> Die örtlichen Baubehörden ordnen die im Einzelfall notwendigen Massnahmen im baurechtlichen Verfahren an, welche der Genehmigung durch die Direktion[^1] bedürfen.
 
-###### § 23 Rechtsschutz
-
-Streitigkeiten über die Anwendung von §§ 21 Abs. 1 und 22 Abs. 4 werden in erster Instanz durch das Baurekursgericht[^9] entschieden.
-
-###### § 24[^10] Rechtsmittellegitimation
-
-<sup>1</sup> Die Berechtigung zum Rekurs und zur Beschwerde bestimmt sich nach dem Verwaltungsrechtspflegegesetz[^8].
-
-<sup>2</sup> Rekurs- und beschwerdeberechtigt gegen Massnahmen im Sinne von § 12 und Bewilligungen in Anwendung von § 18 sind sodann Natur-, Heimat-, Umwelt- und Fischereiorganisationen sowie andere Vereinigungen, die sich statutengemäss seit mindestens zehn Jahren gesamtkantonal mit Aufgaben des Gewässerschutzes und der Gewässernutzung befassen.
+§§ 23 und 24.[^10]
 
 # III. Wasserversorgung
 
@@ -462,13 +454,7 @@ Der Konzessionär duldet die Einleitung von Abwasser in die Zu- und Ablaufkanäl
 
 Das Recht der Fischerei in den Wasserkraft- und Speicheranlagen steht dem Staate zu, soweit nicht Privatrechte nachgewiesen werden können. Die Eigentümer der Kanäle und Speicheranlagen dulden die Ausübung der Fischerei durch die Pächter. Sie treffen nach Anweisung der Direktion[^1] die zum Schutz und zum freien Durchgang der Fische nötigen Vorkehrungen.
 
-## 3. Rechtsschutz
-
-###### § 64[^10] Legitimation
-
-<sup>1</sup> Die Berechtigung zum Rekurs und zur Beschwerde bestimmt sich nach dem Verwaltungsrechtspflegegesetz[^8].
-
-<sup>2</sup> Nicht legitimiert sind Personen, die keine Einsprache erhoben haben.[^15]
+###### § 64[^10]
 
 # V. Nutzung der Gewässer im einzelnen
 
@@ -560,7 +546,23 @@ Als Inanspruchnahme der Oberflächengewässer gilt deren räumliche Nutzung. Daz
 
 <sup>2</sup> Die durch Bauten und Anlagen beanspruchten Gewässer bleiben öffentlicher Grund.
 
-# VI. Strafbestimmungen
+# VI. Rechtsschutz[^15]
+
+###### § 78a[^15] Rekursinstanz
+
+<sup>1</sup> Anordnungen, die in Anwendung dieses Gesetzes ergehen, können mit Rekurs beim Baurekursgericht angefochten werden.
+
+<sup>2</sup> Ausgenommen sind Akte des Regierungsrates.
+
+###### § 78b[^15] Rechtsmittellegitimation
+
+<sup>1</sup> Die Legitimation zur Erhebung von Rekurs und Beschwerde bestimmt sich nach dem Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^8].
+
+<sup>2</sup> Rekurs- und beschwerdeberechtigt gegen Massnahmen im Sinne von § 12 und Bewilligungen in Anwendung von § 18 sind sodann Natur-, Heimat-, Umwelt- und Fischereiorganisationen sowie andere Vereinigungen, die sich statutengemäss seit wenigstens zehn Jahren gesamtkantonal mit dem Gewässerschutz und der Gewässernutzung befassen.
+
+<sup>3</sup> Gegen Rekursentscheide, welche die Anordnung einer kantonalen Instanz ganz oder teilweise aufheben, kann die zuständige Direktion zur Wahrung öffentlicher Interessen Beschwerde erheben.
+
+# VII.[^9] Strafbestimmungen
 
 ###### § 79
 
@@ -568,7 +570,7 @@ Als Inanspruchnahme der Oberflächengewässer gilt deren räumliche Nutzung. Daz
 
 <sup>2</sup> Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu Fr. 5000.
 
-# VII. Schluss- und Übergangsbestimmungen
+# VIII.[^9] Schluss- und Übergangsbestimmungen
 
 ###### § 80 Aufhebung bisherigen Rechts
 
@@ -595,11 +597,17 @@ Mit Inkrafttreten dieses Gesetzes sind alle konzessions- oder bewilligungsbedür
 
 Dieses Gesetz findet auf bestehende Konzessionen oder Bewilligungen Anwendung, soweit dadurch nicht wohlerworbene Rechte verletzt werden.
 
-# VIII. Inkrafttreten
+# IX.[^9] Inkrafttreten
 
 ###### § 85 Inkrafttreten
 
 Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^18].
+
+# Übergangsbestimmung zur Änderung vom 28. Oktober 2013
+
+(OS 69, 262)
+
+Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hängigen Rechtsmittel bestimmt sich nach bisherigem Recht. Die bisherigen Zuständigkeiten gelten auch dann, wenn die Rechtsmittelfrist vor dem Inkrafttreten des neuen Rechts zu laufen begonnen hat, aber erst nachher endet. Im Übrigen findet das neue Recht auf hängige Verfahren Anwendung.
 
 [^1]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 [^2]: OS 51, 707.
@@ -609,13 +617,16 @@ Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zei
 [^6]: Fassung gemäss Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl 2009, 172). In Kraft seit 1. Januar 2012.
 [^7]: Eingefügt durch Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
 [^8]: LS 175.2.
-[^9]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
-[^10]: Fassung gemäss Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
+[^9]: Fassung gemäss Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
+[^10]: Aufgehoben durch Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
 [^11]: LS 711.1.
 [^12]: Eingefügt durch Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl 2009, 172). In Kraft seit 1. Januar 2012.
 [^13]: Aufgehoben durch Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl 2009, 172). In Kraft seit 1. Januar 2012.
 [^14]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^15]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^15]: Eingefügt durch Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
 [^16]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
 [^17]: Text siehe OS 51, 719.
 [^18]: In Kraft seit 1. Januar 1993 (OS 52, 255).
+[^19]: Fassung gemäss Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
+[^20]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^21]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
