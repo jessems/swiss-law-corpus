@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/835_835_835"
 title: "Ordonnance du 9 mai 1990 sur le bail à loyer et le bail à ferme d'habitations et de locaux commerciaux (OBLF)"
 short: "OBLF"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/835_835_835/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-835_835_835-20130101-fr-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/835_835_835/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-835_835_835-20140701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’habitations et de locaux commerciaux
 221.213.11
 
 (OBLF)
-du 9 mai 1990 (Etat le 1er janvier 2013)
+du 9 mai 1990 (Etat le 1er juillet 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 253a, al. 3, du code des obligations (CO)1,
@@ -66,7 +66,7 @@ RO 1990 835
 RS 220
 2
 Nouvelle teneur selon le ch. II 4 de l’O du 18 juin 2010 portant adaptation d’ordonnances
-au code de procédure civile, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
+au CPC, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
 
 1
 
@@ -145,7 +145,7 @@ dépenses effectives ou portés en compte jusqu’à concurrence des taux usuels
 Introduit par le ch. I de l’O du 26 juin 1996, en vigueur depuis le 1er août 1996
 (RO 1996 2120).
 
-Bail à loyer et bail à ferme d’habitations et de locaux commerciaux
+Bail à loyer et bail à ferme d’habitations et de locaux commerciaux. O
 
 Art. 6
 
@@ -285,7 +285,7 @@ groupe de bailleurs domine le marché.
 
 4
 
-Bail à loyer et bail à ferme d’habitations et de locaux commerciaux
+Bail à loyer et bail à ferme d’habitations et de locaux commerciaux. O
 
 Art. 12
 
@@ -415,33 +415,38 @@ des appareils à faible consommation.
 
 d’investissement qui excède les coûts de rétablissement ou de maintien de l’état
 initial de la chose louée.
+3bis Les aides octroyées pour des améliorations créant des plus-values doivent être
+déduites du montant de la prestation supplémentaire.11
 4 Les hausses de loyer fondées sur des investissements créant des plus-values et sur
 
 des améliorations énergétiques sont réputées non abusives lorsqu’elles ne servent
 qu’à couvrir équitablement les frais d’intérêts, d’amortissement et d’entretien résultant de l’investissement.
-5 Les hausses de loyer fondées sur des investissements créant des plus-values et sur
 
-des améliorations énergétiques ne peuvent être notifiées qu’une fois les travaux
-achevés et à condition que le bailleur détienne les pièces justificatives correspondantes. Lors de travaux d’envergure, des hausses de loyer échelonnées sont autorisées
-en proportion des paiements déjà effectués par le bailleur.
 10
+11
 
 6
 
 Nouvelle teneur selon le ch. I de l’O du 28 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 7021).
+Introduit par le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 1er juil. 2014
+(RO 2014 417).
 
-Bail à loyer et bail à ferme d’habitations et de locaux commerciaux
-
-Art. 15
+Bail à loyer et bail à ferme d’habitations et de locaux commerciaux. O
 
 221.213.11
+
+5 Les hausses de loyer fondées sur des investissements créant des plus-values et sur
+
+des améliorations énergétiques ne peuvent être notifiées qu’une fois les travaux
+achevés et à condition que le bailleur détienne les pièces justificatives correspondantes. Lors de travaux d’envergure, des hausses de loyer échelonnées sont autorisées
+en proportion des paiements déjà effectués par le bailleur.
+Art. 15
 
 Rendement brut
 (art. 269a, let. c, CO)
 
 1 Le rendement brut au sens de l’art. 269a, let. c, CO est calculé sur la base des frais
-
 d’investissement.
 2 N’entrent pas en ligne de compte le prix du terrain, les frais de construction et
 d’acquisition manifestement exagérés.
@@ -455,21 +460,21 @@ L’augmentation de loyer visant à compenser le renchérissement pour le capita
 de l’indice suisse des prix à la consommation.
 Art. 17
 
-Loyers indexés11
+Loyers indexés12
 (art. 269b CO)
 
 1 Si les parties ont conclu, pour un bail d’habitation, une convention prévoyant
 
 l’indexation du loyer, l’augmentation de ce dernier ne pourra dépasser la hausse de
-l’indice suisse des prix à la consommation.12
+l’indice suisse des prix à la consommation.13
 2 En cas de baisse de l’indice, les loyers doivent être adaptés en proportion.
 
 3 Les hausses de loyer basées sur l’indice suisse des prix à la consommation peuvent
 
-être notifiées pour la fin d’un mois moyennant un préavis minimum de 30 jours.13
+être notifiées pour la fin d’un mois moyennant un préavis minimum de 30 jours.14
 4 Un bail est conclu pour cinq ans au sens de l’art. 269b CO si le bailleur ne peut
 
-donner le congé pour une durée minimale de cinq ans.14
+donner le congé pour une durée minimale de cinq ans.15
 Art. 18
 
 Adaptation partielle
@@ -477,10 +482,10 @@ Adaptation partielle
 Lorsque le bailleur n’adapte que partiellement le loyer, il doit indiquer, en francs ou
 en pour-cent du loyer, le montant de la majoration auquel il renonce.
 
-11
 12
 13
 14
+15
 
 Nouvelle teneur selon le ch. I de l’O du 28 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 7021).
@@ -505,12 +510,14 @@ de loyer et autres prétentions unilatérales
 1 La formule destinée à communiquer au locataire les hausses de loyer et autres
 
 modifications unilatérales du contrat au sens de l’art. 269d CO doit contenir:
-a.15 pour les hausses de loyer:
+a.16 pour les hausses de loyer:
 1. le montant de l’ancien loyer et l’ancien état des charges,
 2. le montant du nouveau loyer et le nouvel état des charges,
 3. la date d’entrée en vigueur de la hausse,
 4. les motifs précis de la hausse. Lorsque la hausse repose sur plusieurs
-motifs, les montants correspondant à chacun d’entre eux sont à détailler;
+motifs, les montants correspondant à chacun d’entre eux sont à détailler,
+5.17 en cas de prestations supplémentaires, l’indication que le bailleur reçoit
+des aides pour des améliorations créant des plus-values;
 b.
 
 pour les autres modifications unilatérales du contrat:
@@ -526,38 +533,38 @@ dans ces deux cas:
 
 1bis Si le motif figure dans une lettre d’accompagnement, le bailleur doit se référer
 
-expressément à cette lettre dans la formule officielle.16
+expressément à cette lettre dans la formule officielle.18
 2 En outre, les al. 1 et 1bis s’appliquent par analogie lorsque le bailleur augmente le
 
 loyer selon un indice ou un échelonnement convenus. Lorsque le loyer est indexé, la
 hausse ne peut être notifiée qu’à partir du moment où le nouvel indice est publié
 officiellement. Lorsque la hausse est fixée selon un échelonnement convenu, chaque
 augmentation sera communiquée au plus tôt quatre mois avant son entrée en vigueur. Les cantons peuvent décréter dans ce cas que la copie de la convention est
-admise comme formule au sens du présent article.17
-3 Les al. 1 et 1bis sont applicables par analogie lorsque les cantons rendent obli-
+admise comme formule au sens du présent article.19
 
-gatoire, au sens de l’art. 270, al. 2, CO, l’utilisation de la formule lors de la conclusion d’un nouveau contrat de bail.18
-
-15
 16
 17
 18
+19
 
 8
 
 Nouvelle teneur selon le ch. I de l’O du 26 juin 1996, en vigueur depuis le 1er août 1996
 (RO 1996 2120).
+Introduit par le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 1er juil. 2014
+(RO 2014 417).
 Introduit par le ch. I de l’O du 26 juin 1996, en vigueur depuis le 1er août 1996
 (RO 1996 2120).
 Nouvelle teneur selon le ch. I de l’O du 26 juin 1996, en vigueur depuis le 1er août 1996
 (RO 1996 2120).
-Nouvelle teneur selon le ch. I de l’O du 26 juin 1996, en vigueur depuis le 1er août 1996
-(RO 1996 2120).
 
-Bail à loyer et bail à ferme d’habitations et de locaux commerciaux
+Bail à loyer et bail à ferme d’habitations et de locaux commerciaux. O
 
 221.213.11
 
+3 Les al. 1 et 1bis sont applicables par analogie lorsque les cantons rendent obli-
+
+gatoire, au sens de l’art. 270, al. 2, CO, l’utilisation de la formule lors de la conclusion d’un nouveau contrat de bail.20
 4 Les cantons veillent à ce qu’un nombre suffisant de formules soit disponible dans
 
 les communes. A cette fin, ils peuvent déposer les formules établies par leurs soins
@@ -578,12 +585,12 @@ des pièces justificatives pour tous les motifs que le bailleur fait valoir.
 Art. 21
 
 Tâches des autorités de conciliation
-(art. 201 et 208 CPC19)20
+(art. 201 et 208 CPC21)22
 
 1 Au cours de la procédure de conciliation, l’autorité de conciliation doit s’efforcer
 
 d’amener les parties à un accord sur l’ensemble des questions réglées dans le bail
-(montant du loyer, durée du contrat, congé, etc.).21
+(montant du loyer, durée du contrat, congé, etc.).23
 2 L’autorité de conciliation a l’obligation de conseiller locataires et bailleurs, même
 
 indépendamment d’une procédure de contestation, en particulier avant la conclusion
@@ -591,27 +598,30 @@ d’un contrat de bail. Elle doit notamment aider locataires et bailleurs à dé
 un loyer est abusif.
 3 Elle peut confier le soin de donner ces conseils à ses membres ou à son secrétariat.
 
-Art. 2222
+Art. 2224
 
 Composition des autorités de conciliation
-(art. 200, al. 1, CPC23)
+(art. 200, al. 1, CPC25)
 
 Les cantons ont l’obligation de rendre publiques, périodiquement, la composition
 des autorités de conciliation et la compétence de ces dernières à raison du lieu.
 
-19
 20
 21
 22
 23
+24
+25
 
-Code de procédure civile du 19 déc. 2008 (RS 272).
+Nouvelle teneur selon le ch. I de l’O du 26 juin 1996, en vigueur depuis le 1er août 1996
+(RO 1996 2120).
+CPC du 19 déc. 2008 (RS 272).
 Nouvelle teneur selon le ch. II 4 de l’O du 18 juin 2010 portant adaptation d’ordonnances
-au code de procédure civile, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
+au CPC, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
 Nouvelle teneur selon le ch. II 4 de l’O du 18 juin 2010 portant adaptation d’ordonnances
-au code de procédure civile, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
+au CPC, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
 Nouvelle teneur selon le ch. II 4 de l’O du 18 juin 2010 portant adaptation d’ordonnances
-au code de procédure civile, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
+au CPC, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
 RS 272
 
 9
@@ -645,7 +655,7 @@ Art. 25
 Abrogation de l’ancien droit
 
 L’ordonnance du 10 juillet 1972 concernant des mesures contre les abus dans le
-secteur locatif24 est abrogée.
+secteur locatif26 est abrogée.
 Art. 26
 
 Dispositions transitoires
@@ -670,22 +680,22 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1990.
 
-24
+26
 
 10
 
 [RO 1972 1590, 1975 173, 1977 2233, 1978 73 1965, 1983 256, 1989 1856]
 
-Bail à loyer et bail à ferme d’habitations et de locaux commerciaux
+Bail à loyer et bail à ferme d’habitations et de locaux commerciaux. O
 
 221.213.11
 
-Disposition finale de la modification du 26 juin 199625
+Disposition finale de la modification du 26 juin 199627
 Il est possible de convenir d’une indexation intégrale au sens de l’art. 17, al. 1, avant
 l’entrée en vigueur de la présente modification dans la mesure où elle ne prend effet
 qu’après la date de l’entrée en vigueur.
 
-Dispositions transitoires de la modification du 28 novembre 200726
+Dispositions transitoires de la modification du 28 novembre 200728
 1 Jusqu’à la première publication du taux d’intérêt de référence, le droit en vigueur
 
 s’applique aux adaptations de loyer basées sur des modifications du taux hypothécaire.
@@ -694,8 +704,8 @@ s’applique aux adaptations de loyer basées sur des modifications du taux hypo
 loyer en raison de modifications du taux hypothécaire intervenues avant la publication du taux de référence au sens de l’al. 1 même après la première publication du
 taux d’intérêt de référence.
 
-25
-26
+27
+28
 
 RO 1996 2120
 RO 2007 7021
