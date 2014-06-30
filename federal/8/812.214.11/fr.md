@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 concernant l'édiction de la pharmacopée et la reconnaissance d'autres pharmacopées"
 lang: "fr"
-version: "2014-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20140401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20140401-fr-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20140701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ la reconnaissance d’autres pharmacopées1
 
 812.214.11
 
-du 9 novembre 2001 (Etat le 1er avril 2014)
+du 9 novembre 2001 (Etat le 1er juillet 2014)
 
 Le Conseil de l’Institut suisse des produits thérapeutiques (Conseil de l’Institut),
 vu l’art. 52, al. 1, de la loi du 15 décembre 2000 sur les produits thérapeutiques
@@ -33,12 +33,13 @@ Pharmacopée
 Sont reconnus au titre de pharmacopée:
 a.
 
-la Pharmacopoea Europaea, 8e édition7 (Ph. Eur. 8), de novembre 2012 et le
-supplément 8.1 à la Pharmacopoea Europaea de mars 2013;
+la Pharmacopoea Europaea, 8e édition7 (Ph. Eur. 8), de novembre 2012, le
+supplément 8.1 à la Pharmacopoea Europaea de mars 2013 et le supplément
+8.2 à la Pharmacopoea Europaea de juin 2013;
 
 b.
 
-la Pharmacopoea Helvetica, 11e édition8 (Ph. Helv. 11), de mars 2012 et
+la Pharmacopoea Helvetica, 11e édition8 (Ph. Helv. 11), de mars 2012 et le
 supplément 11.1 à la Pharmacopoea Helvetica de juin 2013.
 
 RO 2001 3008
@@ -56,15 +57,16 @@ Nouvelle teneur selon le ch. I de l’annexe 7 à l’O du 22 juin 2006 sur les 
 complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006
 (RO 2006 3641).
 6
-Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 6 déc. 2013, en vigueur
-depuis le 1er avril 2014 (RO 2013 4713).
+Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 9 mai 2014, en vigueur
+depuis le 1er juil. 2014 (RO 2014 1359).
 7
 Les versions originales de la Pharmacopoea Europaea sont publiées par le Conseil de
 l’Europe. L’édition originale française peut être obtenue auprès de l’OFCL, Vente des
 publications fédérales, 3003 Berne, www.publicationsfederales.ch, aux conditions fixées
-par l’O du 23 nov. 2005 sur les émoluments des publications (RS 172.041.11). Jusqu’à la
-publication de la version allemande, les épreuves des textes en langue allemande peuvent
-être obtenues auprès de la division Pharmacopée de l’Institut suisse des produits thérapeutiques.
+par l’ordonnance du 23 nov. 2005 sur les émoluments des publications (RS 172.041.11).
+Jusqu’à la publication de la version allemande, les épreuves des textes en langue
+allemande peuvent être obtenues auprès de la division Pharmacopée de l’Institut suisse
+des produits thérapeutiques.
 8
 La Pharmacopoea Helvetica est publiée par l’Institut suisse des produits thérapeutiques;
 elle peut être obtenue auprès de l’OFCL, Vente des publications fédérales, 3003 Berne,
@@ -94,9 +96,11 @@ La présente ordonnance entre en vigueur le 1er janvier 2002.
 
 Introduit par le ch. I de l’annexe 7 à l’O du 22 juin 2006 sur les médicaments complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006 (RO 2006 3641).
 
-Edition de la pharmacopée et reconnaissance d’autres pharmacopées. O
+Ediction de la pharmacopée et reconnaissance d’autres pharmacopées.
+O de l’Institut suisse des produits thérapeutiques
 
 812.214.11
+
 Annexe10
 (art. 1a)
 
