@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904"
 title: "Ordonnance du 17 juin 1996 sur le système suisse d'accréditation et la désignation de laboratoires d'essais et d'organismes d'évaluation de la conformité, d'enregistrement et d'homologation (Ordonnance sur l'accréditation et la désignation, OAccD)"
 short: "OAccD"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1904_1904_1904-20130101-fr-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1904_1904_1904-20140701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le système suisse d’accréditation et la désignation
 de laboratoires d’essais et d’organismes d’évaluation
 de la conformité, d’enregistrement et d’homologation
 (Ordonnance sur l’accréditation et la désignation, OAccD)
-du 17 juin 1996 (Etat le 1er janvier 2013)
+du 17 juin 1996 (Etat le 1er juillet 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 8, 10, 15 et 16 de la loi fédérale du 6 octobre 1995 sur les entraves
@@ -140,7 +140,7 @@ Nouvelle teneur selon le ch. I de l’O du 10 mars 2006, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 10 mars 2006, en vigueur depuis le 1er avril 2006
 (RO 2006 1089).
 
-Accréditation et désignation
+O sur l’accréditation et la désignation
 
 Section 2
 
@@ -265,7 +265,7 @@ Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er
 Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4323).
 
-Accréditation et désignation
+O sur l’accréditation et la désignation
 
 Art. 13
 
@@ -395,7 +395,7 @@ SAS peut adapter les documents d’accréditation sur demande.
 Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4323).
 
-Accréditation et désignation
+O sur l’accréditation et la désignation
 
 Art. 21
 
@@ -520,7 +520,7 @@ Nouvelle teneur selon le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er 
 Introduit par le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012
 (RO 2012 2887).
 
-Accréditation et désignation
+O sur l’accréditation et la désignation
 
 Art. 26a28
 
@@ -652,7 +652,7 @@ le SAS et le SECO.34
 Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4323).
 
-Accréditation et désignation
+O sur l’accréditation et la désignation
 
 946.512
 
@@ -780,7 +780,7 @@ RS 311.0
 Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4323).
 
-Accréditation et désignation
+O sur l’accréditation et la désignation
 
 946.512
 
@@ -881,6 +881,11 @@ régies par la présente ordonnance. Les demandes qui ont été déposées d’i
 en vigueur de la présente ordonnance, sont à compléter en cas de nécessité. Le SAS
 remettra toute information utile et accordera un délai approprié afin de compléter la
 demande et de répondre aux conditions d’accréditation.
+Art.42a47
+
+Disposition transitoire de la modification du 5 mai 2014
+
+Les anciens sigles d’accréditation peuvent être utilisés jusqu’au 31 décembre 2015.
 Art. 43
 
 Entrée en vigueur
@@ -889,32 +894,35 @@ La présente ordonnance entre en vigueur le 1er juillet 1996.
 
 45
 46
+47
 
 14
 
 [RO 1991 2317]
 [RO 1991 2317]
+Introduit par le ch. I de l’O du DEFR du 5 mai 2014, en vigueur depuis le 1er juil. 2014
+(RO 2014 1411).
 
 946.512
 
-Accréditation et désignation
+O sur l’accréditation et la désignation
 
-Annexe 147
+Annexe 148
 (art. 5, al. 2, et art. 9)
 
 Critères internationaux pertinents auxquels doit répondre
-le Service d’accréditation suisse48
-Evaluation de la conformité – Exigences générales pour les organes d’accréditation
-procédant à l’accréditation des organes d’évaluation de la conformité: ISO/CEI
-17011.
+le Service d’accréditation suisse49
+SN EN ISO/CEI 17011, Evaluation de la conformité – Exigences générales pour les
+organes d’accréditation procédant à l’accréditation des organes d’évaluation de la
+conformité.
 
-47
 48
+49
 
-Nouvelle teneur selon le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012
-(RO 2012 2887).
-Les normes mentionnées peuvent être obtenues auprès de l’Association suisse de
-normalisation (SNV), Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
+Nouvelle teneur selon le ch. II de l’O du DEFR du 5 mai 2014, en vigueur depuis le
+1er juil. 2014 (RO 2014 1411).
+La norme mentionnée peut être consultée et obtenue auprès de l’Association Suisse de
+Normalisation (SNV), Bürglistrasse 29, 8400 Winterthour; www.snv.ch
 
 15
 
@@ -922,70 +930,67 @@ normalisation (SNV), Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
 
 Commerce extérieur
 
-Annexe 249
+Annexe 250
 (art. 7, al. 1)
 
-Critères internationaux applicables aux aux organismes
-d’évaluation de la conformité50
+Critères internationaux applicables aux organismes d’évaluation
+de la conformité51
 
-49
 50
+51
 
 16
 
 a.
 
-Prescriptions générales concernant la compétence des laboratoires d’étalonnages et d’essais: ISO/CEI 17025;
+SN EN ISO/CEI 17025, Exigences générales concernant la compétence des
+laboratoires d’étalonnages et d’essais;
 
 b.
 
-Laboratoires d’analyse de biologie médicale – exigences particulières concernant la qualité et la compétence: ISO 15189;
+SN EN ISO 15189, Laboratoires de biologie médicale – Exigences concernant la qualité et la compétence;
 
 c.
 
-Exigences générales pour la compétence des producteurs de matériaux de
-référence (disponible en anglais seulement) Guide ISO 34 en complément à
-ISO/CEI 17025;
+ISO Guide 34, Exigences générales pour la compétence des producteurs de
+matériaux de référence;
 
 d.
 
-Evaluation de la conformité: exigences générales applicables aux organisateurs d’essais d’aptitude (PT Providers): ISO/CEI 17043;
+SN EN ISO/CEI 17043, Evaluation de la conformité – Exigences générales
+concernant les essais d’aptitude;
 
 e.
 
-Critères généraux pour le fonctionnement de différents types d’organismes
-procédant à l’inspection: ISO/CEI 17020;
+SN EN ISO/CEI 17020, Evaluation de la conformité – Exigences pour le
+fonctionnement de différents types d’organismes procédant à l’inspection;
 
 f.
 
-Evaluation de la conformité: exigences applicables aux organismes certifiant
-les produits, les procédés et les services: ISO/IEC 17065;
+SN EN ISO/CEI 17021, Evaluation de la conformité – Exigences pour les
+organismes procédant à l’audit et à la certification des systèmes de management;
 
 g.
 
-Evaluation de la conformité: exigences applicables aux organismes procédant à l’audit et à la certification des systèmes de management: ISO/IEC
-17021;
+SN EN ISO/CEI 17024, Evaluation de la conformité – Exigences générales
+pour les organismes de certification procédant à la certification de personnes;
 
 h.
 
-Abrogée
+SN EN ISO/CEI 17065, Evaluation de la conformité – Exigences pour les
+organismes certifiant les produits, les procédés et les services.
 
-i.
+Nouvelle teneur selon le ch. II de l’O du DEFR du 5 mai 2014, en vigueur depuis le
+1er juil. 2014 (RO 2014 1411).
+Les normes mentionnées peuvent être consultées et obtenues auprès de l’Association
+Suisse de Normalisation (SNV), Bürglistrasse 29, 8400 Winterthour; www.snv.ch
 
-Evaluation de la conformité: exigences générales applicables aux organismes
-de certification procédant à la certification de personnes: ISO/IEC 17024.
-
-Nouvelle teneur selon le ch. II de l’O du 10 mars 2006 (RO 2006 1089). Mise à jour selon
-le ch. II de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012 (RO 2012 2887).
-Les normes mentionnées peuvent être obtenues auprès de l’Association suisse de
-normalisation (SNV), Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
-
-Accréditation et désignation
+O sur l’accréditation et la désignation
 
 946.512
-Annexe 351
+Annexe 352
 
-51
+52
 
 Abrogée par le ch. II al. 2 de l’O du 29 mai 2002, avec effet au 1er juin 2002
 (RO 2002 2140).
@@ -996,16 +1001,68 @@ Abrogée par le ch. II al. 2 de l’O du 29 mai 2002, avec effet au 1er juin 200
 
 Commerce extérieur
 
-Annexe 4
+Annexe 453
 (art. 16)
+
+Sigles d’accréditation
+Les sigles d’accréditation suivants peuvent être utilisés dans leur version rouge ou
+noire.
+
+53
 
 18
 
+a.
+
+Sigle des laboratoires d’essais accrédités («Swiss Testing Service» [STS])
+
+b.
+
+Sigle des laboratoires d’étalonnage accrédités («Swiss Calibration Service»
+[SCS])
+
+c.
+
+Sigle des producteurs de matériaux de référence accrédités («Swiss Reference Material Service» [SRMS])
+
+d.
+
+Sigle des organisateurs d’essais d’aptitude accrédités («Swiss Proficiency
+Testing Service» [SPTS])
+
+Nouvelle teneur selon le ch. II de l’O du DEFR du 5 mai 2014, en vigueur depuis le
+1er juil. 2014 (RO 2014 1411).
+
+O sur l’accréditation et la désignation
+
 946.512
 
-Accréditation et désignation
+e.
 
-Annexe 552
+Sigle des organismes d’inspection accrédités («Swiss Inspection Service»
+[SIS])
+
+f.
+
+Sigle des organismes accrédités de certification de systèmes de management
+(«Swiss Certification Service for Managementsystems» [SCESm])
+
+g.
+
+Sigle des organismes accrédités de certification de personnes («Swiss Certification Service for Persons» [SCESe])
+
+h.
+
+Sigle des organismes accrédités de certification de produits, procédés et services («Swiss Certification Service for Products, Processes and Services»
+[SCESp])
+
+19
+
+946.512
+
+Commerce extérieur
+
+Annexe 554
 (art. 25, al. 3)
 
 Conditions pour la désignation d’organismes d’évaluation
@@ -1051,16 +1108,16 @@ Lorsqu’un organisme désigné confie des travaux spécifiques à un sous-trait
 sectorielle relative aux produits et ces conditions. L’organisme désigné tient
 à la disposition des organes de contrôle compétents les documents relatifs à
 
-52
+54
+
+20
 
 Introduite par le ch. II al. 3 de l’O du 29 mai 2002 (RO 2002 2140). Mise à jour selon le
 ch. II de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012 (RO 2012 2887).
 
-19
+O sur l’accréditation et la désignation
 
 946.512
-
-Commerce extérieur
 
 l’évaluation de la compétence du sous-traitant et aux travaux effectués par ce
 dernier.
@@ -1119,19 +1176,19 @@ des opérations d’évaluation et de vérification pour lesquelles l’organism
 – disposer d’une connaissance satisfaisante des règles relatives aux évaluations et aux contrôles qu’il effectue et d’une pratique suffisante en la
 matière;
 
-20
-
-Accréditation et désignation
-
-–
-–
+21
 
 946.512
+
+Commerce extérieur
+
+–
 
 posséder l’aptitude requise pour rédiger les attestations, procès-verbaux
 et rapports qui constituent la matérialisation des évaluations et des contrôles effectués, et
 posséder des connaissances adéquates des exigences de sécurité fondamentales, ainsi que des normes et prescriptions techniques en vigueur.
 
+–
 5
 
 L’indépendance du personnel chargé du contrôle doit être garantie. La rémunération de chaque agent ne doit être fonction ni du nombre de contrôles
@@ -1149,10 +1206,4 @@ Le personnel de l’organisme désigné chargé des contrôles est lié par le s
 professionnel pour tout ce qu’il apprend dans l’exercice de ses fonctions
 (sauf à l’égard des organes de contrôle compétents) dans le cadre des activités comme organisme désigné.
 
-21
-
-946.512
-
 22
-
-Commerce extérieur

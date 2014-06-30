@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904"
 title: "Ordinanza del 17 giugno 1996 sul sistema svizzero di accreditamento e la designazione di laboratori di prova e di organismi di valutazione della conformità, di registrazione e d'omologazione (Ordinanza sull'accreditamento e sulla designazione, OAccD)"
 short: "OAccD"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1904_1904_1904-20130101-it-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1904_1904_1904-20140701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ di registrazione e d’omologazione
 946.512
 
 (Ordinanza sull’accreditamento e sulla designazione, OAccD)
-del 17 giugno 1996 (Stato 1° gennaio 2013)
+del 17 giugno 1996 (Stato 1° luglio 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8, 10, 15 e 16 della legge federale del 6 ottobre 19951 sugli ostacoli
@@ -103,19 +103,19 @@ commercio svizzero e che hanno il loro domicilio in Svizzera;
 
 b.
 
-ganismi di valutazione della conformità statali in Svizzera.
+organismi di valutazione della conformità statali in Svizzera.
 
 2 Tenuto conto degli interessi della Svizzera nell’ambito dell’economia nazionale e
 
 delle relazioni economiche esterne, possono essere accreditati anche:
 a.
 
-ganismi di valutazione della conformità di imprese registrate all’estero e che
-hanno il loro domicilio in Svizzera;
+organismi di valutazione della conformità di imprese registrate all’estero e
+che hanno il loro domicilio in Svizzera;
 
 b.
 
-ganismi di valutazione della conformità all’estero.9
+organismi di valutazione della conformità all’estero.9
 
 3 Tenuto conto degli interessi della Svizzera nell’ambito dell’economia nazionale e
 
@@ -178,7 +178,7 @@ Le domande di accreditamento devono essere inoltrate al SAS unitamente ai docume
 
 Nuovo testo giusta il n. I dell’O del 10 mar. 2006, in vigore dal 1° apr. 2006
 (RU 2006 1089).
-La designazione dell’unità amministrativa è stata adattata in applicazione dell'art.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art.
 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta
 mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I 6.9 dell’O del 9 nov. 2011 (verifica delle commissioni
@@ -308,7 +308,7 @@ Nuovo testo giusta il n. I dell’O del 5 nov. 2003, in vigore dal 1° gen. 2004
 Nuovo testo giusta il n. I dell’O del 5 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4323).
 Abrogato dal n. I dell’O del 10 mar. 2006, con effetto dal 1° apr. 2006 (RU 2006 1089).
-Nuovo testo giusta il n. II dell'O del 7 nov. 2007, in vigore dal 1° gen. 2007
+Nuovo testo giusta il n. II dell’O del 7 nov. 2007, in vigore dal 1° gen. 2007
 (RU 2007 5757).
 
 5
@@ -814,6 +814,11 @@ di tale ordinanza. Sono fatti salvi gli articoli 18 a 21 della presente ordinanz
 presente ordinanza. Le domande presentate prima dell’entrata in vigore della presente ordinanza devono essere completate in caso di necessità. Il SAS fornisce ogni
 informazione utile e accorda un termine adeguato per completare la domanda e per
 adempiere le condizioni di accreditamento.
+Art.42a50
+
+Disposizione transitoria della modifica del 5 maggio 2014
+
+Le attuali sigle di accreditamento possono essere utilizzate fino al 31 dicembre 2015.
 Art. 43
 
 Entrata in vigore
@@ -826,6 +831,7 @@ La presente ordinanza entra in vigore il 1° luglio 1996.
 
 48
 49
+50
 
 RS 0.632.31
 Nuovo testo giusta il n. I dell’O del 10 mar. 2006, in vigore dal 1° apr. 2006
@@ -835,6 +841,8 @@ dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (R
 con effetto dal 1° gen. 2013.
 [RU 1991 2317]
 [RU 1991 2317]
+Introdotto dal n. I dell’O del DEFR del 5 mag. 2014, in vigore dal 1° lug. 2014
+(RU 2014 1411).
 
 13
 
@@ -842,78 +850,78 @@ con effetto dal 1° gen. 2013.
 
 Commercio con l’estero
 
-Allegato 150
+Allegato 151
 (art. 5 cpv. 2 e art. 9)
 
 Criteri internazionali applicabili al Servizio di accreditamento
-svizzero 51
-Valutazione della conformità – requisiti generali degli organismi di accreditamento
-che accreditano gli organismi di valutazione della conformità: ISO/CEI 17011
+svizzero52
+SN EN ISO/IEC 17011, Valutazione della conformità – Requisiti generali per gli
+organismi di accreditamento che accreditano organismi di valutazione della conformità.
 
-50
 51
+52
 
 14
 
-Nuovo testo giusta il n. II dell’O del 10 mar. 2006, in vigore dal 1° apr. 2006
-(RU 2006 1089).
-Il testo di tali norme può essere ottenuto presso l’Associazione svizzera di normalizzazione (snv); Bürglistrasse 29, 8400 Winterthur; www.snv.ch
+Nuovo testo giusta il n. II dell’O del DEFR del 5 mag. 2014, in vigore dal 1° lug. 2014
+(RU 2014 1411).
+Il testo di tale norma può essere consultato e ottenuto presso l’Associazione Svizzera
+di Normalizzazione (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch
 
 O sull’accreditamento e sulla designazione
 
 946.512
-Allegato 252
+Allegato 253
 (art. 7 cpv. 1)
 
-Criteri internazionali applicabili ai laboratori di prova e agli
-organismi di valutazione della conformità53
+Criteri internazionali applicabili agli organismi di valutazione
+della conformità54
 
-52
 53
+54
 
 a.
 
-Requisiti generali per la competenza dei laboratori di prova e di taratura:
-ISO/IEC 17025;
+SN EN ISO/IEC 17025, Requisiti generali per la competenza dei laboratori
+di prova e di taratura;
 
 b.
 
-Laboratori di analisi di biologia medica – requisiti speciali concernenti la
-qualità e la competenza: ISO 15189;
+SN EN ISO 15189, Laboratori medici – Requisiti riguardanti la qualità e la
+competenza;
 
 c.
 
-Requisiti generali relativi alla competenza dei produttori di materiali di riferimento (disponibile solo in inglese): ISO Guide 34 in combinazione con
-ISO/IEC 17025;
+ISO Guide 34, Requisiti generali riguardanti la competenza dei produttori di
+materiali di riferimento;
 
 d.
 
-Valutazione della conformità: requisiti generali per la competenza degli organismi di prova di attitudine (PT provider): ISO/IEC 17043;
+SN EN ISO/IEC 17043, Valutazione della conformità – Requisiti generali
+per prove valutative interlaboratorio;
 
 e.
 
-Criteri generali per il funzionamento dei vari tipi di organismi che effettuano
-attività di ispezione: ISO/IEC 17020;
+SN EN ISO/IEC 17020, Valutazione della conformità – Requisiti per il funzionamento di vari tipi di organismi che eseguono ispezioni;
 
 f.
 
-Valutazione della conformità: requisiti generali per gli organismi di certificazione di processi e servizi: ISO/IEC 17065;
+SN EN ISO/IEC 17021, Valutazione della conformità – Requisiti per gli
+organismi che forniscono audit e certificazione di sistemi di gestione;
 
 g.
 
-Valutazione della conformità: requisiti generali per gli organismi che forniscono audit e certificazioni di sistemi di gestione: ISO/IEC 17021;
+SN EN ISO/IEC 17024, Valutazione della conformità – Requisiti generali
+per organismi che eseguono la certificazione di persone;
 
 h.
 
-...
+SN EN ISO/IEC 17065, Valutazione della conformità – Requisiti per organismi che certificano prodotti, processi e servizi.
 
-i.
-
-Valutazione della conformità: requisiti generali per gli organismi di certificazione delle persone: ISO/IEC 17024.
-
-Nuovo testo giusta il n. II dell’O del 10 mar. 2006 (RU 2006 1089). Aggiornato dal n. II
-dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012 (RU 2012 2887).
-Il testo di tali norme può essere ottenuto presso l’Associazione svizzera di normalizzazione (snv); Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Nuovo testo giusta il n. II dell’O del DEFR del 5 mag. 2014, in vigore dal 1° lug. 2014
+(RU 2014 1411).
+Il testo di tali norme può essere consultato e ottenuto presso l’Associazione
+Svizzera di Normalizzazione (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch
 
 15
 
@@ -921,9 +929,9 @@ Il testo di tali norme può essere ottenuto presso l’Associazione svizzera di 
 
 Commercio con l’estero
 
-Allegato 354
+Allegato 355
 
-54
+55
 
 16
 
@@ -933,33 +941,68 @@ Abrogato dal n. II cpv. 2 dell’O del 29 mag. 2002, con effetto dal 1° giu. 20
 O sull’accreditamento e sulla designazione
 
 946.512
-Allegato 4
+Allegato 456
 (art. 16)
 
 Sigle di accreditamento
+Le seguenti sigle di accreditamento possono essere utilizzate sia in versione rossa
+che nera.
+
+56
+
 a.
 
-Sigla dei laboratori di prova accreditati (nel senso stretto)
+Sigla dei laboratori di prova accreditati («Swiss Testing Service» [STS])
 
 b.
 
-Sigla dei laboratori di taratura accreditati
+Sigla dei laboratori di taratura accreditati («Swiss Calibration Service»
+[SCS])
 
 c.
 
-Sigla degli organismi di certificazione accreditati
+Sigla dei produttori di materiale di riferimento accreditati («Swiss Reference
+Material Service» [SRMS])
 
 d.
 
-Sigla degli organismi d’ispezione accreditati
+Sigla dei servizi svizzeri di prove valutative interlaboratorio accreditati
+(«Swiss Proficiency Testing Service» [SPTS])
+
+Nuovo testo giusta il n. II dell’O del DEFR del 5 mag. 2014, in vigore dal 1° lug. 2014
+(RU 2014 1411).
 
 17
 
 946.512
 
+18
+
 Commercio con l’estero
 
-Allegato 555
+e.
+
+Sigla degli organismi d’ispezione accreditati («Swiss Inspection Service»
+[SIS])
+
+f.
+
+Sigla degli organismi di certificazione di sistemi di gestione accreditati
+(«Swiss Certification Service for Managementsystems» [SCESm])
+
+g.
+
+Sigla degli organismi di certificazione di persone accreditati («Swiss Certification Service for Persons» [SCESe])
+
+h.
+
+Sigla degli organismi di certificazione di prodotti, processi e servizi accreditati («Swiss Certification Service for Products, Processes and Services»
+[SCESp])
+
+O sull’accreditamento e sulla designazione
+
+946.512
+Allegato 557
 (art. 25 cpv. 3)
 
 Condizioni per la designazione degli organismi di valutazione
@@ -1006,16 +1049,16 @@ disposizione dell’organo di controllo competente i documenti relativi alla
 valutazione della competenza del subappaltatore e dei lavori svolti da
 quest’ultimo.
 
-55
-
-18
+57
 
 Introdotto dal n. II cpv. 3 dell’O del 29 mag. 2002 (RU 2002 2140). Aggiornato dal n. II
 dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012 (RU 2012 2887).
 
-O sull’accreditamento e sulla designazione
+19
 
 946.512
+
+Commercio con l’estero
 
 3
 
@@ -1056,11 +1099,11 @@ che dimostrano l’avvenuto svolgimento delle valutazioni e dei controlli;
 – conoscenze adeguate dei requisiti essenziali di sicurezza, delle norme e
 delle prescrizioni tecniche vigenti.
 
-19
+20
+
+O sull’accreditamento e sulla designazione
 
 946.512
-
-Commercio con l’estero
 
 5
 
@@ -1081,4 +1124,10 @@ segreto professionale per tutte le notizie delle quali esso venga a conoscenza
 nell’esercizio delle proprie funzioni (tranne che nei confronti degli organi di
 controllo competenti) nell’ambito delle attività come organismo designato.
 
-20
+21
+
+946.512
+
+22
+
+Commercio con l’estero
