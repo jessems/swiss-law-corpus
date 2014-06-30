@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "837.111"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2013-11-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/837.111/versions/1869/show_as_json"
+version: "2014-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/837.111/versions/1997/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/971"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>zum Einführungsgesetz zum Bundesgesetz über die Krankenversicher
 
 (V EG KVG)
 
-Vom 20.03.1996 (Stand 01.11.2013)
+Vom 20.03.1996 (Stand 01.07.2014)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf Art. 64a des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^1] und die §§ 6, 8, 15 Abs. 3 und 21 Abs. 3 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung (EG KVG) vom 5. September 1995[^2], \*
+gestützt auf Art. 64a des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^1] und die §§ 6, 8, 15 Abs. 3, 21 Abs. 3, 29c, 29e und 29f des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung (EG KVG) vom 5. September 1995[^2], \*
 
 beschliesst:
 
@@ -180,13 +180,56 @@ beschliesst:
 
 # 4<sup>bis</sup> Nichtbezahlung von Prämien und Kostenbeteiligungen \*
 
-###### § 16a \* Zuständige kantonale Behörde
-
-<sup>1</sup> Als zuständige kantonale Behörde gemäss Art. 64a Abs. 2 und 3 KVG wird die SVA Aargau bezeichnet.
+###### § 16a \* …
 
 ###### § 16b \* Revisionsstelle
 
 <sup>1</sup> Als vom Kanton zu bestimmende Revisionsstelle gemäss Art. 64a Abs. 3 KVG wird die Revisionsstelle des jeweiligen Versicherers nach Art. 86 KVV bezeichnet.
+
+###### § 16c \* Betreibungsmeldung
+
+<sup>1</sup> Die Durchführungsstelle informiert die Schuldnerinnen und Schuldner sowie die volljährigen von der Betreibung betroffenen versicherten Personen schriftlich über den Eingang einer Betreibungsmeldung und weist sie darauf hin, dass bei Nichtbegleichung der ausstehenden Forderung innert 30 Tagen nach Erhalt des Schreibens eine Aufnahme auf die Liste der säumigen Versicherten erfolgt.
+
+<sup>2</sup> Bei Glaubhaftmachung, dass eine Betreibung zu Unrecht erfolgt ist, kann die Durchführungsstelle die Aufnahme auf die Liste der säumigen Versicherten für maximal drei Monate aufschieben.
+
+<sup>3</sup> Die Gemeinden unterstützen die betriebenen Personen gemäss der Sozialhilfegesetzgebung
+
+###### § 16d \* Liste der säumigen Versicherten
+
+<sup>1</sup> Die Liste der säumigen Versicherten wird von der Durchführungsstelle elektronisch geführt. Sie kann die Listenführung Dritten übertragen.
+
+###### § 16e \* Elektronischer Zugriff auf die Liste
+
+<sup>1</sup> Der Zugriff auf die Liste erfolgt elektronisch im Abrufverfahren mit einem Benutzernamen und einem Passwort.
+
+<sup>2</sup> Der elektronische Zugriff wird den Berechtigten gemäss § 29c Abs. 2 EG KVG erteilt, sobald die für die Benutzung der Liste hauptverantwortliche Person unterschriftlich erklärt hat, die gesetzlichen Geheimhaltungsverpflichtungen und die datenschutzrechtlichen Vorgaben einzuhalten.
+
+<sup>3</sup> Die Zugriffsberechtigten müssen die Einsichtnahme auf den Einzelfall und auf diejenigen Informationen beschränken, die für die Aufgabenerfüllung notwendig sind. Leistungserbringer dürfen von vornherein nur Personen abfragen, die Leistungen nach KVG bei ihnen in Anspruch nehmen wollen.
+
+<sup>4</sup> Bei der Einsichtnahme sind Name, Vorname und Geburtsdatum der versicherten Person oder deren AHV-Versichertennummer beziehungsweise deren Versichertenkartennummer anzugeben.
+
+<sup>5</sup> Sämtliche Einsichtnahmen werden automatisch protokolliert, während 10 Jahren gespeichert und periodisch kontrolliert.
+
+<sup>6</sup> Der Zugriff auf die Liste der säumigen Versicherten ist kostenlos.
+
+###### § 16f \* Löschung des Listeneintrags
+
+<sup>1</sup> Meldet der Versicherer die vollständige Bezahlung der ausstehenden Forderungen beziehungsweise die Aufhebung des Leistungsaufschubs, löscht die Durchführungsstelle die versicherte Person ohne Verzug aus der Liste und informiert sie darüber unter Mitteilung an den Versicherer.
+
+<sup>2</sup> Der Meldung des Versicherers über die vollständige Bezahlung der ausstehenden Forderungen gleichgestellt ist die Vorlage eines amtlichen Dokuments, welches belegt, dass die Betreibung eingestellt oder abgeschlossen wurde.
+
+<sup>3</sup> Mit der Löschung des Eintrags infolge Genehmigung eines Gesuchs um Sozialhilfe oder um Ergänzungsleistungen findet keine automatische Übernahme der ausstehenden Forderungen statt. Der zuständigen Gemeinde steht es frei, die Ausstände zu begleichen.
+
+###### § 16g \* Datenaustausch zwischen der Durchführungsstelle und den Gemeinden
+
+<sup>1</sup> Die Daten gemäss 29f Abs. 1 EG KVG sind der Durchführungsstelle von den Gemeinden durch die Anwendung eines Webportals zu übermitteln.
+
+<sup>2</sup> Der Zugriff auf das Webportal erfolgt durch ein mehrstufiges Login gemäss den Vorgaben der Durchführungsstelle.
+
+<sup>3</sup> Für die Meldung der Sozialhilfebeziehenden gemäss § 29f Abs. 1 lit. b EG KVG gilt:
+
+- a) Für die Durchführungsstelle ist erst erkennbar, dass eine betriebene Person Sozialhilfe bezieht, wenn beim Abgleich gemäss § 29d Abs. 2 EG KVG eine Übereinstimmung resultiert,
+- b) für die Gemeinden ist erst ersichtlich, dass ein Sozialhilfebeziehender betrieben wurde, wenn beim Abgleich gemäss § 29d Abs. 2 EG KVG eine Übereinstimmung resultiert.
 
 # 5. Schluss- und Übergangsbestimmungen
 
@@ -262,6 +305,13 @@ Gut
 | 09.11.2011 | 01.01.2012 | § 16b | eingefügt | 2011/6-24 |
 | 26.06.2013 | 01.11.2013 | § 8a | eingefügt | 2013/6-05 |
 | 26.06.2013 | 01.11.2013 | § 8b | eingefügt | 2013/6-05 |
+| 21.05.2014 | 01.07.2014 | Ingress | geändert | 2014/4-02 |
+| 21.05.2014 | 01.07.2014 | § 16a | aufgehoben | 2014/4-02 |
+| 21.05.2014 | 01.07.2014 | § 16c | eingefügt | 2014/4-02 |
+| 21.05.2014 | 01.07.2014 | § 16d | eingefügt | 2014/4-02 |
+| 21.05.2014 | 01.07.2014 | § 16e | eingefügt | 2014/4-02 |
+| 21.05.2014 | 01.07.2014 | § 16f | eingefügt | 2014/4-02 |
+| 21.05.2014 | 01.07.2014 | § 16g | eingefügt | 2014/4-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -269,6 +319,7 @@ Gut
 |---|---|---|---|---|
 | Erlass | 20.03.1996 | 01.05.1996 | Erstfassung | 1996 S. 69 |
 | Ingress | 09.11.2011 | 01.01.2012 | geändert | 2011/6-24 |
+| Ingress | 21.05.2014 | 01.07.2014 | geändert | 2014/4-02 |
 | Titel 2. | 09.03.2011 | 01.04.2011 | aufgehoben | 2011/2-04 |
 | § 2 | 09.03.2011 | 01.04.2011 | aufgehoben | 2011/2-04 |
 | § 3 | 09.03.2011 | 01.04.2011 | aufgehoben | 2011/2-04 |
@@ -288,7 +339,13 @@ Gut
 | § 12 | 11.01.2006 | 01.01.2006 | totalrevidiert | 2006 S. 13 |
 | Titel 4<sup>bis</sup> | 09.11.2011 | 01.01.2012 | eingefügt | 2011/6-24 |
 | § 16a | 09.11.2011 | 01.01.2012 | eingefügt | 2011/6-24 |
+| § 16a | 21.05.2014 | 01.07.2014 | aufgehoben | 2014/4-02 |
 | § 16b | 09.11.2011 | 01.01.2012 | eingefügt | 2011/6-24 |
+| § 16c | 21.05.2014 | 01.07.2014 | eingefügt | 2014/4-02 |
+| § 16d | 21.05.2014 | 01.07.2014 | eingefügt | 2014/4-02 |
+| § 16e | 21.05.2014 | 01.07.2014 | eingefügt | 2014/4-02 |
+| § 16f | 21.05.2014 | 01.07.2014 | eingefügt | 2014/4-02 |
+| § 16g | 21.05.2014 | 01.07.2014 | eingefügt | 2014/4-02 |
 | § 17a | 10.07.1996 | 01.08.1996 | eingefügt | 1996 S. 140 |
 
 [^1]: SR 832.10
