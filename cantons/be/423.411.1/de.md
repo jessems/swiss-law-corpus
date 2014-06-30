@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.411.1"
 title: "Kantonale Kulturförderungsverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/117662/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/117668/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21392"
 format: "pdf"
 ---
@@ -701,6 +701,65 @@ Bern, 13. November 2013
 Im Namen des Regierungsrates
 Der Präsident: Neuhaus
 Der Staatsschreiber: Auer
-Anhang
+Anhang [Eingefügt am 14. 5. 2014]
+zu Artikel 10
+Region Bern-Mittelland
+
+1. Zur Region Bern-Mittelland gehören die Gemeinden nach Anhang 1 Ziffer 4 der Verordnung vom
+24. Oktober 2007 über die Regionalkonferenzen (RKV [BSG 170.211]).
+2. Folgende Kulturinstitutionen werden in der Region Bern-Mittelland unterstützt:
+a
+
+BeJazz (Standortgemeinde Köniz),
+
+b
+
+Berner Kammerorchester (Standortgemeinde Bern),
+
+c
+
+Bernisches Historisches Museum (Standortgemeinde Bern),
+
+d
+
+Buskers Bern (Standortgemeinde Bern),
+
+e
+
+CAMERATA BERN (Standortgemeinde Bern),
+
+f
+
+DAS Theater an der Effingerstrasse (Standortgemeinde Bern),
+
+g
+
+Konzert Theater Bern (Standortgemeinde Bern),
+
+h
+
+Kornhausbibliothek (Standortgemeinde Bern),
+
+i
+
+Kornhausforum (Standortgemeinde Bern),
+
+k
+
+Kulturhof Schloss Köniz (Standortgemeinde Köniz),
+
+l
+
+La Cappella (Standortgemeinde Bern),
+
+m Mühle Hunziken (Standortgemeinde Rubigen),
+n
+
+Reberhaus Bolligen (Standortgemeinde Bolligen).
+
+Anhang 2
 13.11.2013 V
 BAG 13–103, in Kraft am 1. 1. 2014
+Änderungen
+14.5.2014 V
+BAG 14–50, in Kraft am 1. 7. 2014
