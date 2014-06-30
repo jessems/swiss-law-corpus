@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "270.11.5"
 title: "TARIF des frais judiciaires civils"
 lang: "fr"
-version: "2013-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/bb49d6b5-2d59-439b-bc11-fd6ce1bd77a0/html"
+version: "2014-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2c1acf3c-77a2-4ca3-b152-2f1ed9f3211b/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20131"
 format: "portal-html"
 ---
@@ -515,17 +515,21 @@ arrête
 
 <sup>2</sup> Pour un prononcé en matière de protection de l'enfant, y compris l'enquête, (art. 307, 308, 310 al. 1 et 3, 313 et 325 CC) ou en retrait de l'autorité parentale (art. 311 al. 1 CC) : 200 à 1'000 francs.
 
-<sup>3</sup> Pour un prononcé selon les articles 309, 310, alinéa 2, 311, alinéa 2, 312, 318, 320 à 322 et 324 CC, y compris l'enquête : 200 à 1'000 francs.
+<sup>3</sup> Pour un prononcé selon les articles 310, alinéa 2, 311, alinéa 2, 312, 318, 320 à 322 et 324 CC, y compris l'enquête : 200 à 1'000 francs.
 
-<sup>4</sup> Pour la fixation, la modification ou la suppression d'un droit aux relations personnelles, à l'information et aux renseignements, y compris l'enquête, (art. 134 al. 4, 179 al. 1, 274, 274a et 275a CC) : 200 à 1'000 francs.
+<sup>4</sup> Pour la fixation, la modification ou la suppression d'un droit aux relations personnelles, d'un droit à l'information et aux renseignements, de la prise en charge de l'enfant, de sa garde (art. 134 al. 4, 179 al. 1, 274, 274a, 275a et 298d al. 2 CC), ainsi que pour l'attribution des bonifications pour tâches éducatives (art. 52f bis RAVS), y compris l'enquête : 200 à 1'000 francs.
 
-<sup>5</sup> Pour un prononcé relatif à l'approbation d'une convention conférant l'autorité parentale conjointe, y compris le cas échéant la fixation de la contribution d'entretien envers un enfant (art. 134 al. 3, 287 et 298a al. 1 CC), ainsi que pour un prononcé transférant l'autorité parentale (art. 134 al. 3 et 298 al. 2 CC), y compris l'enquête : 200 à 500 francs.
+<sup>4bis</sup> Pour la réception d'une déclaration sur l'autorité parentale conjointe (art. 298a al. 4 CC) : 50 francs.
 
-<sup>6</sup> Pour la désignation d'un représentant de l'enfant (art. 314a bis CC) ou d'un curateur (art. 306 al. 2 et 544 al. 1bis CC ; art. 17 LF-CLaH[^13] ), y compris l'enquête : 300 francs
+<sup>5</sup> Pour un prononcé relatif à l'approbation d'une convention conférant l'autorité parentale conjointe, y compris le cas échéant la fixation de la contribution d'entretien envers un enfant (art. 134 al. 3 et 287 CC), ainsi que pour un prononcé attribuant ou modifiant l'autorité parentale (art. 298b al. 2 et 298d CC) ou transférant l'autorité parentale (art. 134 al. 3, 296 al. 3, 297 al. 2 et 298b al. 4 CC), y compris l'enquête : 200 à 1000 francs.
 
-<sup>7</sup> Pour un prononcé nommant un tuteur lorsque l'enfant n'est pas soumis à l'autorité parentale (art. 327a CC ; art. 18 LF-CLaH), y compris l'enquête : 200 à 500 francs.
+<sup>6</sup> Pour la désignation d'un représentant de l'enfant (art. 314a bis CC) ou d'un curateur (art. 306 al. 2 et 544 al. 1bis CC ; art. 17 LF-CLaH[^13] ), y compris l'enquête : 300 francs.
 
-<sup>8</sup> Pour le consentement à l'adoption d'un mineur sous tutelle (art. 265 al. 3 CC) : 100 à 500 francs.
+<sup>7</sup> Pour un prononcé nommant un tuteur lorsque l'enfant n'est pas soumis à l'autorité parentale (art. 298 al. 3 et 327a CC ; art. 18 LF-CLaH), y compris l'enquête : 300 francs.
+
+<sup>8</sup> Pour le consentement à l'adoption d'un mineur sous tutelle (art. 265 al. 3 CC) : 300 francs.
+
+<sup>9</sup> Pour l'attribution du nom de l'enfant (art. 270a CC), ainsi que pour la fixation du lieu de résidence de l'enfant (art. 301a al. 2 CC) et des modalités régissant sa prise en charge et les relations personnelles (art. 301a al. 5 CC), y compris l'enquête : 200 à 1000 francs.
 
 ###### Art. 50c b) Conventions relatives aux contributions d'entretien[^14]
 
