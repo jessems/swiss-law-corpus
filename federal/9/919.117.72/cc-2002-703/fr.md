@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Ordonnance du 30 octobre 2002 sur l'extension des mesures d'entraide des interprofessions et des organisations de producteurs (Ordonnance sur les interprofessions et les organisations de producteurs, OIOP)"
 short: "OIOP"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20140101-fr-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20140701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’extension des mesures d’entraide
 des interprofessions et des organisations de producteurs
 (Ordonnance sur les interprofessions
 et les organisations de producteurs, OIOP)
-du 30 octobre 2002 (Etat le 1er janvier 2014)
+du 30 octobre 2002 (Etat le 1er juillet 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 9 et 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
@@ -457,6 +457,7 @@ A. Interprofession du Gruyère
 Lors de la fabrication, le numéro d’agrément du site de fabrication et les termes
 «Gruyère» ou «Gruyère d’alpage» doivent être marqués sur le pourtour (talon) de
 chaque meule de fromage.
+
 2. Catalogue des sanctions
 2.1 Les fabricants de Gruyère AOC qui ne sont pas affiliés à l’interprofession du
 Gruyère et qui ne remplissent pas les exigences du cahier des charges du Gruyère
@@ -510,8 +511,9 @@ c.
 
 teneur en sel inférieure à 11 g/kg;
 Mise à jour selon le ch. II de l’O du 14 nov. 2007 (RO 2007 6465), le ch. I des O du
-23 mai 2012 (RO 2012 3471), du 7 juin 2013 (RO 2013 1759) et du 23 oct. 2013, en
-vigueur depuis le 1er janv. 2014 (RO 2013 4025).
+23 mai 2012 (RO 2012 3471), du 7 juin 2013 (RO 2013 1759), du 23 oct. 2013
+(RO 2013 4025) et le ch. I de l’O du DEFR du 21 mai 2014, en vigueur depuis le
+1er juil. 2014 (RO 2014 1713).
 
 7
 
@@ -542,11 +544,13 @@ quatre semestres consécutifs
 
 2.3 L’interprofession du Gruyère encaisse les montants.
 2.4 Les montants sont versés à la Confédération après déduction des frais d’encaissement.
-3. Informations concernant les autres fromages fabriqués dans les fromageries
-produisant du Gruyère AOC
+
+3. Informations concernant les autres fromages fabriqués dans les
+fromageries produisant du Gruyère AOC
 En cas de procédure juridique, les fabricants de Gruyère communiquent sur
 demande à l’interprofession du Gruyère les quantités d’autres fromages produits, le
 nom de l’acheteur et la dénomination sous laquelle le produit est vendu.
+
 4. Transmission de données
 4.1 La TSM Fiduciaire Sàrl transmet sur demande à l’interprofession du Gruyère les
 données suivantes par fabricant produisant du Gruyère AOC ou «d’autres fromages
@@ -576,6 +580,7 @@ poids de meule compris entre 15 et 62 kilos.
 
 4.2 L’interprofession du Gruyère peut transmettre aux services régionaux de conseil
 en matière d’économie laitière et à Agroscope Liebefeld-Posieux les données nécessaires et les résultats d’analyses.
+
 5. Durée de validité
 L’obligation des non-membres de payer des contributions s’applique jusqu’au
 31 décembre 2015.
@@ -596,6 +601,7 @@ utilisateurs de lait non-membres de l’Interprofession du lait (IP Lait).
 1.3 Les dispositions concernant les contrats d’achat de lait et la segmentation du
 marché du lait s’appliquent aux non-membres uniquement dans la mesure où l’IP
 Lait les applique à ses membres.
+
 2. Définitions
 a.
 
@@ -693,16 +699,16 @@ Produits de régulation ou produits de dégagement sans soutien
 4.1 La conclusion d’un contrat d’achat de lait individuel n’est pas nécessaire si les
 exigences visées aux ch. 3.1 ou 3.2 résultent des statuts ou des règlements d’une
 partie contractante.
-
+4.2 Concernant les ch. 3.1 et 3.2, les statuts ou les règlements doivent garantir aussi
+la livraison ou la prise en charge obligatoire pour la durée minimale d’un an en cas
 10
 
 O sur les interprofessions et les organisations de producteurs
 
 919.117.72
 
-4.2 Concernant les ch. 3.1 et 3.2, les statuts ou les règlements doivent garantir aussi
-la livraison ou la prise en charge obligatoire pour la durée minimale d’un an en cas
 de sortie ou d’exclusion d’une organisation, pour autant que leur exécution ne représente pas une charge disproportionnée après la sortie ou l’exclusion.
+
 5. Obligations d’informer
 5.1 L’utilisateur de lait doit, sur demande, informer le vendeur de lait de l’affectation du lait que celui-ci a fourni, par segment de valorisation et par produit fabriqué.
 5.2 Il doit, sur demande, informer ses vendeurs de lait de l’affectation du volume
@@ -710,13 +716,17 @@ total fourni par tous les vendeurs de lait, par segment de valorisation et par p
 fabriqué.
 5.3 Le vendeur de lait doit, sur demande, informer l’acheteur de lait de la quantité
 de lait livrée aux différents acheteurs de lait, par segment de valorisation.
+
 6 Application
 Les dispositions sur les contrats d’achat de lait doivent être appliquées immédiatement dans les contrats nouvellement passés et au prochain délai de résiliation dans
 les contrats en cours.
+
 7. Décompte de la paie du lait
 Les décomptes de la paie du lait doivent faire apparaître les quantités de lait et les
 prix par segment.
-8. Obligation de communiquer les informations relatives à la segmentation
+
+8. Obligation de communiquer les informations relatives à la
+segmentation
 8.1 Les données ci-après doivent être communiquées chaque mois à la TSM Fiduciaire Sàrl (TSM):
 a.
 
@@ -736,6 +746,7 @@ grasse et le bilan de protéines du lait visés au ch. 9.3.
 8.3 A la demande de TSM les justificatifs de vente et d’exportation des produits
 laitiers exportés fabriqués avec le lait des segments B et C doivent lui être transmis à
 des fins de contrôle.
+
 9. Contrôle de la concordance des quantités
 9.1 Sitôt après la période du 1er juillet au 30 juin, TSM vérifie pour chaque marchand de lait et chaque utilisateur de lait si les quantités de lait achetées dans les
 segments B et C correspondent aux quantités vendues dans ces mêmes segments ou
@@ -760,7 +771,9 @@ grasse et des protéines du lait.
 sont constatées au cours de la période du 1er juillet au 30 juin de l’année suivante ou
 lorsque les données annoncées sont manifestement inexactes. Elle transmet à l’IP
 Lait les données en cause.
-10. Contrôle des contrats d’achat de lait et des décomptes de paie du lait
+
+10. Contrôle des contrats d’achat de lait et des décomptes de paie du
+lait
 Les documents suivants doivent être transmis à l’IP Lait, à sa demande, à des fins de
 contrôle:
 a.
@@ -808,6 +821,7 @@ O sur les interprofessions et les organisations de producteurs
 13. Exécution
 L’IP Lait est chargée de l’exécution des dispositions de la présente annexe. Elle
 transmet les montants perçus à la Confédération.
+
 14. Durée de validité
 L’obligation faite aux non-membres de respecter les dispositions est valable jusqu’au 30 juin 2015.
 
@@ -818,6 +832,7 @@ fabricants d’Emmentaler qui ne sont pas membres de l’interprofession «Emmen
 Switzerland» (ES).
 1.2 Les dispositions relatives à la réglementation des quantités ne s’appliquent aux
 non-membres que dans la mesure où ES les applique à ses membres.
+
 2. Quantité de référence
 2.1 Une autorisation valable une année est octroyée à chaque unité de production
 (fromagerie) pour produire une quantité déterminée d’Emmentaler, exprimée en
@@ -829,6 +844,7 @@ d’activité, compte tenu des flux du lait visés au ch. 8.
 transférer de quantité de référence à une autre unité de production est annulée. En
 cas de reprise de l’activité, l’unité de production reçoit une quantité de référence
 conformément aux directives prévues au ch. 3.2.
+
 3. Base de calcul pour la quantité de référence
 3.1 Pour les unités de production qui fabriquent déjà de l’Emmentaler au moment
 de l’entrée en vigueur de la présente annexe, la quantité de référence est calculée
@@ -876,11 +892,13 @@ une quantité de référence déterminée dans le cadre de la «Charte Emmentale
 droit à cette quantité.
 3.4 La quantité de référence concernant leur unité de production est notifiée aux
 fabricants de fromage.
+
 4. Activation de la production
 La part de la quantité de référence activée à des fins de production pour une période
 déterminée (activation de la production) correspond à la part qu’ES active pour la
 production par ses membres. Cette part est obligatoire pour toutes les unités de
 production. L’Emmentaler et l’Emmentaler Bio font chacun l’objet d’une part activée distincte.
+
 5. Quantité activée individuelle à produire
 5.1 Une quantité à produire déterminée est activée au minimum trimestriellement
 pour chaque unité de production (en kilo).
@@ -939,6 +957,7 @@ moins 10 %).
 5.5 Les unités de production qui reprennent la production ou qui n’ont pas été
 taxées durant les six derniers mois, par exemple suite à une interruption de la production, sont classées au niveau 4 pour la durée de six mois.
 5.6 La quantité à produire est notifiée aux fabricants de fromage.
+
 6. Transfert temporaire de quantités à produire
 6.1 Des quantités à produire peuvent être transférées, à titre provisoire et d’un
 commun accord entre toutes les parties concernées, entre des unités de production,
@@ -948,8 +967,9 @@ par écrit à ES pour la période de production en cours.
 6.2 L’unité de production cédante doit transférer au moins 25 % de la quantité
 activée à produire. La quantité de référence reste dans l’unité de production
 d’origine.
-7. Dépassement inférieur ou supérieur de la quantité à produire individuelle
-activée
+
+7. Dépassement inférieur ou supérieur de la quantité à produire
+individuelle activée
 7.1 Un décompte écrit (en kilo) est établi pour chaque quantité à produire individuelle activée aussitôt que les données visées au ch. 11 sont disponibles. Celui qui
 dépasse cette quantité doit acquitter, après déduction du dépassement franc de taxe
 calculé sur la base du ch. 7.3, une taxe de 2 fr. 50 par kg produit en trop.
@@ -973,6 +993,7 @@ droit à une production ultérieure.
 7.4 Lorsqu’une unité de production n’atteint pas la quantité à produire activée, elle
 perd son droit à la quantité non produite. Les dispositions du ch. 7.3 demeurent
 réservées.
+
 8. Transfert de quantités de référence
 8.1 La quantité de référence peut être transférée aux unités de production qui reprennent du lait conforme au cahier des charges d’autres unités de production,
 lorsque:
@@ -999,10 +1020,12 @@ production.
 reprise et conforme au cahier des charges et le facteur de conversion de 8,15.
 8.3 Le lait provenant d’autres sources ne donne pas droit à une quantité de référence
 supplémentaire d’Emmentaler.
+
 9. Cessation de la production
 Les quantités de référence des unités de production qui ont cessé la production
 d’Emmentaler sont annulées si elles n’ont pas été transférées à d’autres fabricants
 d’Emmentaler.
+
 10. Communautés de production
 10.1 S’agissant de l’exécution de la gestion des quantités, les communautés de
 production sont traitées comme une unité de production, pour autant et aussi longtemps
@@ -1028,12 +1051,14 @@ O sur les interprofessions et les organisations de producteurs
 
 10.3 La quantité de référence d’unités de production qui ont cessé ou qui cessent
 leur production après l’année 2010/2011 peut être transférée aux unités de production qui restent dans la communauté.
+
 11. Obligation d’annoncer des fabricants
 Les fabricants annoncent à ES la quantité de fromage Emmentaler (réserve locale
 comprise) pesée à la fin de la première quinzaine du troisième mois suivant le mois
 de production ainsi que la quantité de marchandises déclassées dans les classes de
 taxation 2 et 3, exprimée en kilogrammes ,et le nombre de meules correspondant.
 Ces données doivent être transmises à ES au plus tard le premier jour du mois suivant.
+
 12. Transmission de données
 La TSM Fiduciaire Sàrl (TSM) transmet à ES, sur demande, les données suivantes
 de toutes les unités de production qui fabriquent du fromage Emmentaler ou «autre
@@ -1074,13 +1099,10 @@ fonte» de plus de 70 kg.
 13. Exécution
 13.1 ES fixe les quantités de référence des unités de production.
 13.2 ES est chargé de l’exécution des dispositions de la présente annexe. Elle prélève les taxes visées au ch. 7.1 et les verse à la Confédération.
+
 14. Durée de validité
-14.1 L’obligation pour les non-membres de respecter les dispositions est valable
-jusqu’au 30 juin 2014.
-14.2 Le Département fédéral de l’économie, de la formation et de la recherche peut
-prolonger la durée de validité visée au ch. 14.1 jusqu’au 30 juin 2015, pour autant
-qu’ES apporte d’ici la fin février 2014 la preuve écrite qu’elle œuvre avec succès à
-la stratégie Premium pour l’Emmentaler.
+L’obligation pour les non-membres de respecter les dispositions est valable jusqu’au
+30 juin 2015.
 
 17
 
@@ -1095,6 +1117,7 @@ A. Organisation de producteurs Producteurs Suisses de Lait
 1. Montant des contributions
 Les non-membres doivent verser 0,725 centime/kg de lait commercialisé à la Fédération des Producteurs Suisses de Lait (PSL), en tant qu’organisation de producteurs
 au sens de l’art. 2, al. 2.
+
 2. Utilisation des contributions
 La contribution versée doit être utilisée pour les mesures suivantes visant à promouvoir les ventes en Suisse et à l’étranger indépendamment de la marque:
 a.
@@ -1177,9 +1200,11 @@ Les contributions versées conformément au ch. 1 doivent être utilisées pour 
 mesures de communication liées au marketing de l’agriculture suisse conformément
 à l’art. 1 de l’ordonnance du 7 décembre 1998 sur l’aide à la promotion des ventes
 de produits agricoles13.
+
 3. Transmission de données
 L’office transmet sur demande à l’USP les adresses des détenteurs de bétail et les
 données concernant leurs cheptels.
+
 4. Durée de validité
 L’obligation des non-membres de payer des contributions s’applique jusqu’au
 31 décembre 2015.
@@ -1216,6 +1241,7 @@ Exécution de la loi sur l’agriculture
 Les contributions versées conformément au ch. 1 doivent être utilisées pour des
 mesures de communication liées au marketing pour les œufs conformément à l’art. 1
 de l’ordonnance du 7 décembre 1998 sur l’aide à la promotion des ventes de produits agricoles.
+
 3. Transmission de données
 L’office transmet sur demande à GalloSuisse les données suivantes:
 a.
@@ -1238,6 +1264,7 @@ D. Interprofession Emmentaler Switzerland
 55 centimes/kg d’Emmentaler fabriqué.
 1.2. Lorsque la contribution est calculée sur la base de la quantité de lait transformée en Emmentaler, le facteur de conversion entre le poids mûr et le lait utilisé doit
 être de 8,15.
+
 2. Utilisation des contributions
 La contribution versée conformément au ch. 1 doit être utilisée pour les mesures
 suivantes:
@@ -1308,6 +1335,7 @@ Vacherin Fribourgeois, en tant qu’interprofession au sens de l’art. 2, al. 1
 contribution de 80 centimes/kg de Vacherin Fribourgeois fabriqué
 1.2. Lorsque la contribution est calculée sur la base de la quantité de lait transformée en Vacherin fribourgeois, le facteur de conversion entre le poids mûr et le lait
 utilisé doit être de 11,026.
+
 2. Mesure d’entraide
 La contribution versée conformément au ch. 1 doit être utilisée pour les mesures
 suivantes:
@@ -1359,7 +1387,7 @@ d’un poids de meule compris entre 5 et 12 kilos.
 L’obligation des non-membres de payer des contributions s’applique jusqu’au
 31 décembre 2015.
 
-F. à H…
+F. à H …
 I. Interprofession de la vigne et des vins suisses
 1. Montant des contributions
 1.1 Les producteurs non-membres versent, par mètre carré de surface inscrit au
@@ -1378,10 +1406,12 @@ prend à sa charge la contribution requise des non-membres.
 1.4 L’IVVS peut déléguer la perception de la cotisation aux interprofessions cantonales et supracantonales membres de l’IVVS. Celles-ci peuvent charger une organisation ou une fiduciaire de procéder à l’encaissement.
 1.5 Aucune cotisation n’est perçue auprès des non-membres lorsque le montant total
 des contributions visées aux ch. 1.1 et 1.2 est inférieur à dix francs.
+
 2. Mesure d’entraide
 La contribution visée au ch. 1 ne peut être utilisée que pour la campagne de promotion des vins suisses des années 2012, 2013 et 2014. Les moyens non utilisés au
 terme de chaque année peuvent être reportés sur les comptes de l’année suivante
 pour financer les mêmes mesures.
+
 14
 
 22
@@ -1397,6 +1427,7 @@ O sur les interprofessions et les organisations de producteurs
 supracantonales membres de l’IVVS les données concernant les surfaces et la quantité d’encavage par producteur ou par encaveur.
 3.2 Les organes cantonaux en charge de la vitiviniculture et du contrôle de la vendange transmettent sur demande à l’IVVS ou aux interprofessions cantonales ou
 supracantonales membres de l’IVVS les adresses des producteurs et encaveurs.
+
 4. Durée de validité
 L’obligation des non-membres de payer des contributions s’applique jusqu’au
 31 décembre 2014.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Verordnung vom 30. Oktober 2002 über die Ausdehnung der Selbsthilfemassnahmen von Branchen- und Produzentenorganisationen (Verordnung über die Branchen- und Produzentenorganisationen, VBPO)"
 short: "VBPO"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20140101-de-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20140701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20140701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 von Branchen- und Produzentenorganisationen
 (Verordnung über die Branchen- und
 Produzentenorganisationen, VBPO1)
-vom 30. Oktober 2002 (Stand am 1. Januar 2014)
+vom 30. Oktober 2002 (Stand am 1. Juli 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 9 und 177 Absatz 1 des Landwirtschaftsgesetzes vom
@@ -141,7 +141,7 @@ verarbeitet wird, in der Organisation angemessen vertreten sind;
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6465).
 
-Verordnung über die Branchen- und Produzentenorganisationen
+V über die Branchen- und Produzentenorganisationen
 
 919.117.72
 
@@ -272,7 +272,7 @@ zwei Jahren beziehen. Die Branchen- und Produzentenorganisationen können beim
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6465).
 
-Verordnung über die Branchen- und Produzentenorganisationen
+V über die Branchen- und Produzentenorganisationen
 
 919.117.72
 
@@ -403,7 +403,7 @@ Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft vom 1. Jan. 2012
 (AS 2011 5481)
 
-Verordnung über die Branchen- und Produzentenorganisationen
+V über die Branchen- und Produzentenorganisationen
 
 919.117.72
 
@@ -479,24 +479,22 @@ Taxation
 2.2 Hersteller von Gruyère AOC, die Nichtmitglieder der Interprofession du Gruyère sind und deren Posten die Anforderungen des Pflichtenheftes des Gruyère AOC
 im Durchschnitt eines Halbjahres (gewichteter Durchschnitt) in Bezug auf Wassergehalt, Fettgehalt oder Salzgehalt nicht erfüllen, haben Beträge gemäss der nachfolgenden Tabelle zu bezahlen.
 Kriterien:
-
+a.
 11
 
 8
 
-a.
-
 Wassergehalt unter 345 g/kg
+Bereinigt durch Ziff. II der V vom 14. Nov. 2007 (AS 2007 6465), Ziff. I der V vom
+23. Mai 2012 (AS 2012 3471), vom 7. Juni 2013 (AS 2013 1759), vom 23. Okt. 2013
+(AS 2013 4025) und Ziff. I der V des WBF vom 21. Mai 2014, in Kraft seit 1. Juli 2014
+(AS 2014 1713).
+
+V über die Branchen- und Produzentenorganisationen
 
 b.
 
 Fettgehalt in der Trockenmasse über 530 g/kg
-
-Bereinigt durch Ziff. II der V vom 14. Nov. 2007 (AS 2007 6465), Ziff. I der V vom
-23. Mai 2012 (AS 2012 3471), vom 7. Juni 2013 (AS 2013 1759) und vom 23. Okt. 2013,
-in Kraft seit 1. Jan. 2014 (AS 2013 4025).
-
-Verordnung über die Branchen- und Produzentenorganisationen
 
 c.
 
@@ -629,7 +627,7 @@ erfolgt gemäss der nachfolgenden Tabelle:
 
 SR 910.91
 
-Verordnung über die Branchen- und Produzentenorganisationen
+V über die Branchen- und Produzentenorganisationen
 
 919.117.72
 
@@ -725,7 +723,7 @@ respektive mit den im B- und C-Segment hergestellten und exportierten Milchprodu
 9.2 Über die Periode vom 1. Juli bis zum 30. Juni des Folgejahres darf die Abweichung zwischen eingekaufter und verkaufter respektive verarbeiteter und exportierter B- und C-Milch je Segment maximal 5 Prozent der im jeweiligen Segment eingekauften Milchmenge betragen.
 12
 
-Verordnung über die Branchen- und Produzentenorganisationen
+V über die Branchen- und Produzentenorganisationen
 
 919.117.72
 
@@ -819,7 +817,7 @@ ES nachgeprüften Referenzmenge, die die schliessende Produktionsstätte
 übertragen darf. Die Referenzmenge der schliessenden Produktionsstätten
 wird der übernehmenden Produktionsstätte übertragen, sofern die übernommene Milch in dieser während mindestens einem Jahr verarbeitet wird. Diese Referenzmenge ergibt sich aus der übernommenen pflichtenheftkonfor-
 
-Verordnung über die Branchen- und Produzentenorganisationen
+V über die Branchen- und Produzentenorganisationen
 
 919.117.72
 
@@ -925,7 +923,7 @@ wird in der Regel nach Bekanntwerden ihres Umfangs bei der nächsten einzelbetri
 einem Zwölftel der Referenzmenge gewährt. Diese Überschreitung wird bei jeder
 einzelbetrieblichen Freigabe einer Produktionsmenge rollend und unter Berücksich16
 
-Verordnung über die Branchen- und Produzentenorganisationen
+V über die Branchen- und Produzentenorganisationen
 
 919.117.72
 
@@ -1029,16 +1027,12 @@ mehr als 70 Kilogramm verarbeitete Milchmenge.
 13.2 Sie vollzieht die Bestimmungen dieses Anhangs. Sie erhebt die Abgaben nach
 Ziffer 7.1 und überweist sie dem Bund.
 14. Geltungsdauer
-14.1 Die Pflicht zur Einhaltung der Bestimmungen für Nichtmitglieder gilt bis zum
-30. Juni 2014.
-14.2 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung kann
-die Geltungsdauer nach Ziffer 14.1 bis zum 30. Juni 2015 verlängern, sofern die ES
-bis Ende Februar 2014 den schriftlichen Nachweis erbringt, dass sie erfolgreich an
-der Umsetzung der Premiumstrategie für den Emmentaler gearbeitet hat.
+Die Pflicht zur Einhaltung der Bestimmungen für Nichtmitglieder gilt bis zum 30.
+Juni 2015.
 
 18
 
-Verordnung über die Branchen- und Produzentenorganisationen
+V über die Branchen- und Produzentenorganisationen
 
 919.117.72
 Anhang 213
@@ -1157,7 +1151,7 @@ Schweizer Ei gestützt auf Artikel 1 der Landwirtschaftlichen Absatzförderungsv
 [AS 1998 3205, 2000 187 Art. 22 Abs. 1 Ziff. 23, 2002 4311, 2003 5415. AS 2006 2695
 Art. 19]. Siehe heute: die V vom 9. Juni 2006 (SR 916.010).
 
-Verordnung über die Branchen- und Produzentenorganisationen
+V über die Branchen- und Produzentenorganisationen
 
 919.117.72
 
@@ -1292,7 +1286,7 @@ Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2015.
 
 22
 
-Verordnung über die Branchen- und Produzentenorganisationen
+V über die Branchen- und Produzentenorganisationen
 
 919.117.72
 
