@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/835_835_835"
 title: "Ordinanza del 9 maggio 1990 concernente la locazione e l'affitto di locali d'abitazione o commerciali (OLAL)"
 short: "OLAL"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/835_835_835/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-835_835_835-20130101-it-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/835_835_835/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-835_835_835-20140701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’abitazione o commerciali
 221.213.11
 
 (OLAL)
-del 9 maggio 1990 (Stato 1° gennaio 2013)
+del 9 maggio 1990 (Stato 1° luglio 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 253a capoverso 3 del Codice delle obbligazioni (CO)1,
@@ -150,7 +150,7 @@ il pagamento degli interessi e l’ammortamento degli impianti.
 
 Introdotto dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago 1996 (RU 1996 2120).
 
-Locazione e affitto di locali d'abitazione o commerciali
+Locazione e affitto di locali d'abitazione o commerciali. O
 
 Art. 6a4
 
@@ -296,7 +296,7 @@ Nuovo testo giusta il n. I dell’O del 28 nov. 2007, in vigore dal 1° gen. 200
 (RU 2007 7021).
 Introdotto dal n. I dell’O del 28 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 7021).
 
-Locazione e affitto di locali d'abitazione o commerciali
+Locazione e affitto di locali d'abitazione o commerciali. O
 
 221.213.11
 
@@ -400,6 +400,9 @@ la sostituzione di elettrodomestici ad alto consumo energetico tramite apparecch
 3 Può essere considerata prestazione suppletiva soltanto la parte dei costi eccedente i
 
 costi per il ripristino o il mantenimento dello stato preesistente.
+3bis I contributi accordati per migliorie di valorizzazione vanno detratti dall’importo
+
+della prestazione suppletiva.11
 4 Gli aumenti di pigione per investimenti di valorizzazione e migliorie energetiche
 
 non sono abusivi quando non superino l’adeguata aliquota che permetta la rimunerazione del capitale investito, l’ammortamento e la manutenzione dell’investimento.
@@ -426,37 +429,36 @@ Compensazione del rincaro
 L’aumento di pigione tendente a garantire ai sensi dell’articolo 269a lett. e CO il
 potere d’acquisto del capitale sopportante i rischi, non può superare il 40 per cento
 dell’incremento dell’indice nazionale dei prezzi al consumo.
-Art. 17
-
-Pigioni indicizzate11
-(art. 269b CO)
-
-1 Se le parti hanno pattuito che la pigione dovuta per la locazione di un’abitazione
-
-sia adeguata a un indice, l’aumento di pigione non può superare l’incremento
-dell’indice nazionale dei prezzi al consumo.12
 
 11
 
 6
 
-Nuovo testo giusta il n. I dell’O del 28 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 7021).
+Introdotto dal n. I dell’O del 15 gen. 2014, in vigore dal 1° lug. 2014 (RU 2014 417).
 
-Locazione e affitto di locali d'abitazione o commerciali
+Locazione e affitto di locali d'abitazione o commerciali. O
+
+Art. 17
 
 221.213.11
 
+Pigioni indicizzate12
+(art. 269b CO)
+
+1 Se le parti hanno pattuito che la pigione dovuta per la locazione di un’abitazione
+
+sia adeguata a un indice, l’aumento di pigione non può superare l’incremento
+dell’indice nazionale dei prezzi al consumo.13
 2 In caso di diminuzione dell’indice nazionale dei prezzi al consumo, la pigione deve
 
 essere diminuita in proporzione.
 3 Previo il rispetto di un termine di almeno 30 giorni, gli aumenti di pigione basati
 
 sull’indice nazionale dei prezzi al consumo possono essere notificati per la fine di un
-mese.13
+mese.14
 4 Un contratto di locazione è concluso per cinque anni ai sensi dell’articolo 269b CO
 
-se non può essere disdetto dal locatore per una durata di almeno cinque anni.14
+se non può essere disdetto dal locatore per una durata di almeno cinque anni.15
 Art. 18
 
 Adattamento parziale della pigione
@@ -473,19 +475,41 @@ e di altre modificazioni unilaterali
 
 modulo previsto dall’articolo 269d CO per la notificazione al conduttore di
 aumenti di pigione e di altre modificazioni unilaterali di contratto deve contenere:
-a.15 Per gli aumenti di pigione:
+a.16 Per gli aumenti di pigione:
 1. l’ammontare attuale della pigione e l’onere attuale del conduttore per le
 spese accessorie;
 2. l’ammontare della nuova pigione e il nuovo onere del conduttore per le
 spese accessorie;
 3. la data dell’entrata in vigore dell’aumento;
 4. i motivi precisi dell’aumento. Se invoca più motivi di aumento, il locatore è tenuto a dimostrare separatamente gli importi relativi a ciascuno
-di essi.
+di essi;
+5.17 in caso di prestazioni suppletive, l’indicazione secondo cui il locatore
+riceve contributi per migliorie di valorizzazione.
 
 12
 13
 14
 15
+16
+17
+
+Nuovo testo giusta il n. I dell’O del 28 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 7021).
+Nuovo testo giusta il n. I dell’O del 26 giu. 1996, in vigore dal 1° ago 1996
+(RU 1996 2120). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+Nuovo testo giusta il n. I dell’O del 28 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 7021).
+Nuovo testo giusta il n. I dell’O del 28 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 7021).
+Nuovo testo giusta il n. I dell’O del 26 giu. 1996, in vigore dal 1° ago 1996
+(RU 1996 2120).
+Introdotto dal n. I dell’O del 15 gen. 2014, in vigore dal 1° lug. 2014 (RU 2014 417).
+
+7
+
+221.213.11
+
+Disposizioni di complemento e d'applicazione del CO
 
 b.
 
@@ -500,34 +524,19 @@ In ambedue i casi:
 1. l’indicazione delle condizioni legali per contestare la pretesa;
 2. l’elenco delle autorità di conciliazione e la loro competenza territoriale.
 
-Nuovo testo giusta il n. I dell’O del 26 giu. 1996, in vigore dal 1° ago 1996
-(RU 1996 2120). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-Nuovo testo giusta il n. I dell’O del 28 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 7021).
-Nuovo testo giusta il n. I dell’O del 28 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 7021).
-Nuovo testo giusta il n. I dell’O del 26 giu. 1996, in vigore dal 1° ago 1996
-(RU 1996 2120).
-
-7
-
-221.213.11
-
-Disposizioni di complemento e d'applicazione del CO
-
 1bis Se i motivi sono esposti in uno scritto accompagatorio, il locatore lo indica
 
-espressamente sul modulo.16
+espressamente sul modulo.18
 2 Inoltre, i capoversi 1 e 1bis si applicano per analogia se il locatore adegua la pigione
 
 a un indice pattuito o l’aumenta in base a una scala pattuita. Per le pigioni indicizzate, la notificazione può essere fatta solo dopo la pubblicazione del nuovo valore
 dell’indice. Per le pigioni scalari, la notificazione può essere fatta al più presto
 quattro mesi prima dell’inizio dell’aumento di pigione. In questo caso i Cantoni
 possono dichiarare modulo legalmente sufficiente ai sensi del presente articolo la
-copia delle pattuizioni di pigione.17
+copia delle pattuizioni di pigione.19
 3 I capoversi 1 e 1bis si applica per analogia qualora i Cantoni dichiarino obbligatorio
 
-ai sensi dell’articolo 270 capoverso 2 CO l’uso del modulo ufficiale per la conclusione di un nuovo contratto di locazione.18
+ai sensi dell’articolo 270 capoverso 2 CO l’uso del modulo ufficiale per la conclusione di un nuovo contratto di locazione.20
 4 I Cantoni provvedono affinché nei Comuni vi siano a disposizione moduli in nu-
 
 mero sufficiente. A tal fine, possono depositare presso le cancellerie comunali i propri moduli.
@@ -543,28 +552,10 @@ rimane intatto.
 2 Nella procedura di conciliazione, il conduttore può esigere che ogni motivo addotto
 
 per l’aumento venga documentato.
-Art. 21
 
-Compiti dell’autorità di conciliazione
-(art. 201 e 208 CPC19)20
-
-1 Nella
-
-procedura di conciliazione, l’autorità di conciliazione deve tendere a un
-accordo delle parti che possa estendersi all’intero rapporto di locazione (ammontare
-della pigione, durata del contratto, termine di disdetta, ecc.).21
-
-2 L’autorità di conciliazione è tenuta a prestare consulenza a conduttori e locatori
-indipendentemente da una procedura di consultazione, segnatamente prima della
-conclusione di un contratto di locazione. Essa deve in particolare aiutare conduttori e
-locatori a determinare da sé se una pigione è abusiva.
-
-16
-17
 18
 19
 20
-21
 
 8
 
@@ -573,22 +564,32 @@ Nuovo testo giusta il n. I dell’O del 26 giu. 1996, in vigore dal 1° ago 1996
 (RU 1996 2120).
 Nuovo testo giusta il n. I dell’O del 26 giu. 1996, in vigore dal 1° ago 1996
 (RU 1996 2120).
-RS 272. Codice di diritto processuale civile svizzero del 19 dic. 2008;
-Nuovo testo giusta il n. II 4 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di
-procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
-Nuovo testo giusta il n. II 4 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di
-procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
 
-Locazione e affitto di locali d'abitazione o commerciali
+Locazione e affitto di locali d'abitazione o commerciali. O
+
+Art. 21
 
 221.213.11
 
+Compiti dell’autorità di conciliazione
+(art. 201 e 208 CPC21)22
+
+1 Nella
+
+procedura di conciliazione, l’autorità di conciliazione deve tendere a un
+accordo delle parti che possa estendersi all’intero rapporto di locazione (ammontare
+della pigione, durata del contratto, termine di disdetta, ecc.).23
+
+2 L’autorità di conciliazione è tenuta a prestare consulenza a conduttori e locatori
+indipendentemente da una procedura di consultazione, segnatamente prima della
+conclusione di un contratto di locazione. Essa deve in particolare aiutare conduttori e
+locatori a determinare da sé se una pigione è abusiva.
 3 Essa può affidare questi compiti a singoli membri o alla segreteria.
 
-Art. 2222
+Art. 2224
 
 Composizione dell’autorità di conciliazione
-(art. 200 cpv. 1 CPC23)
+(art. 200 cpv. 1 CPC25)
 
 I Cantoni sono tenuti a pubblicare periodicamente la composizione delle autorità di
 conciliazione e la loro competenza territoriale.
@@ -617,9 +618,32 @@ Art. 25
 
 Abrogazione del diritto previgente
 
-L’Ordinanza del 10 luglio 197224 concernente provvedimenti contro gli abusi in
+L’Ordinanza del 10 luglio 197226 concernente provvedimenti contro gli abusi in
 materia di locazione è abrogata.
+
+21
+22
+23
+24
+25
+26
+
+RS 272. Codice di diritto processuale civile svizzero del 19 dic. 2008;
+Nuovo testo giusta il n. II 4 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di
+procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
+Nuovo testo giusta il n. II 4 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di
+procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
+Nuovo testo giusta il n. II 4 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di
+procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
+RS 272
+[RU 1972 1762, 1975 173, 1977 2233, 1978 73 1965, 1983 256, 1989 1856]
+
+9
+
+221.213.11
 Art. 26
+
+Disposizioni di complemento e d'applicazione del CO
 
 Disposizioni transitorie
 
@@ -637,22 +661,6 @@ ma per la cui entrata in vigore è stata prevista una data successiva, vale il t
 sensi dell’articolo 270 CO.
 3 Contratti di locazione con pigione indicizzata o scalare, che entrano in vigore dopo
 il 1 luglio 1990, sono retti dal nuovo diritto; i contratti di locazione con pigione
-
-22
-23
-24
-
-Nuovo testo giusta il n. II 4 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di
-procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
-RS 272
-[RU 1972 1762, 1975 173, 1977 2233, 1978 73 1965, 1983 256, 1989 1856]
-
-9
-
-221.213.11
-
-Disposizioni di complemento e d'applicazione del CO
-
 indicizzata o scalare, entrati in vigore prima del 1° luglio 1990 ma destinati a aver
 fine dopo questa data, sono retti dal diritto previgente.
 4 Se al 1° luglio 1990 una pigione non risulta ancora calcolata sulla base di un tasso
@@ -666,12 +674,12 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1990.
 
-Disposizioni finali della modifica del 26 giugno 199625
+Disposizioni finali della modifica del 26 giugno 199627
 È possibile pattuire un’indicizzazione integrale ai sensi dell’articolo 17 capoverso 1
 prima dell’entrata in vigore della presente modifica dell’ordinanza, nella misura in
 cui essa produce i suoi effetti soltanto dopo l’entrata in vigore della modifica.
 
-Disposizioni transitorie della modifica del 28 novembre 200726
+Disposizioni transitorie della modifica del 28 novembre 200728
 1 Fino
 
 alla prima pubblicazione del tasso d’interesse di riferimento, per l’adeguamento della pigione in seguito a variazioni del tasso ipotecario vale il diritto
@@ -682,8 +690,8 @@ vigente.
 zioni del tasso ipotecario avvenute prima della pubblicazione del tasso d’interesse di
 riferimento di cui al capoverso 1, possono essere fatte valere anche dopo la pubblicazione.
 
-25
-26
+27
+28
 
 10
 
