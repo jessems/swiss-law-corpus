@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "815.21"
 title: "Vollzugsverordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände"
 lang: "de"
-version: "2012-04-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/815.21/versions/3937/show_as_json"
+version: "2014-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/815.21/versions/4325/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15417"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände
 
 (kantonale Lebensmittelverordnung)
 
-Vom 30.08.1995 (Stand 01.04.2012)
+Vom 30.08.1995 (Stand 01.07.2014)
 
 Der Kantonsrat von Solothurn
 
@@ -44,7 +44,7 @@ beschliesst:
 
 ###### § 4 Kantonale Lebensmittelkontrolle a) Allgemeines
 
-<sup>1</sup> Die Kantonale Lebensmittelkontrolle führt die Lebensmittelkontrolle durch, soweit nicht nach der eidgenössischen Lebensmittelgesetzgebung oder dieser Verordnung andere Organe zuständig sind. Sie führt überdies die Kontrolle der Primärproduktion nach der Verordnung des EVD über die Hygiene bei der Milchproduktion vom 23. November 2005[^3] durch.\*
+<sup>1</sup> Die Kantonale Lebensmittelkontrolle führt die Lebensmittelkontrolle durch, soweit nicht nach der eidgenössischen Lebensmittelgesetzgebung oder dieser Verordnung andere Organe zuständig sind.\*
 
 <sup>2</sup> In ihrem Zuständigkeitsbereich erlässt sie insbesondere die notwendigen Verfügungen und die öffentlichen Warnungen nach Artikel 43 LMG.
 
@@ -78,13 +78,15 @@ beschliesst:
 
 <sup>2</sup> Er ist zusätzlich für die Kontrolle der Fleischverarbeitung zuständig, wenn der fleischverarbeitende Betrieb einer Schlachtanlage angegliedert ist. In diesen Betrieben ist der Kantonale Veterinärdienst ebenfalls für die Kontrolle der Fleischlagerung, -zerlegung und des Fleischtransportes verantwortlich. Im weiteren kontrolliert er die Darmhandlungen und die Fleischlagerung in den Tiefkühllagerhäusern.\*
 
+<sup>2<sup>bis</sup></sup> Er führt die Kontrolle der Primärproduktion nach den Vorschriften über die Hygiene bei der Milchproduktion durch.\*
+
 <sup>3</sup> In seinem Zuständigkeitsbereich erlässt er insbesondere die notwendigen Verfügungen und die öffentlichen Warnungen nach Artikel 43 LMG.
 
 <sup>4</sup> Er sorgt für die Aus- und Weiterbildung der mit der Kontrolle betrauten Personen. Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
 
 <sup>5</sup> Er lässt die zu Kontrollzwecken erhobenen Proben in Laboratorien eigener Wahl untersuchen.
 
-<sup>6</sup> Der Regierungsrat kann bestimmen, dass Schlachtungen von kranken Tieren in den von ihm bezeichneten Schlachtanlagen (Notschlachtanlagen) durchgeführt werden (Art. 12 Abs. 3 der Verordnung über das Schlachten und die Fleischkontrolle vom 23. November 2005[^4]).\*
+<sup>6</sup> Der Regierungsrat kann bestimmen, dass Schlachtungen von kranken Tieren in den von ihm bezeichneten Schlachtanlagen (Notschlachtanlagen) durchgeführt werden (Art. 12 Abs. 3 der Verordnung über das Schlachten und die Fleischkontrolle vom 23. November 2005[^3]).\*
 
 ###### § 9 b) Kantonstierarzt bzw. Kantonstierärztin
 
@@ -116,7 +118,7 @@ beschliesst:
 
 <sup>1</sup> Der rechtliche Vollzug des Lebensmittelgesetzes und seiner Ausführungserlasse erfolgt nach den Vorschriften von Artikel 27 bis 31 sowie 45 des Lebensmittelgesetzes.
 
-<sup>2</sup> Für die Kontrolle der Primärproduktion nach der Verordnung des EVD über die Hygiene bei der Milchproduktion vom 23. November 2005[^5] (§ 4 Abs. 1) gelten grundsätzlich die Vollzugsverfahren des Lebensmittelgesetzes gemäss Absatz 1.
+<sup>2</sup> Für die Kontrolle der Primärproduktion nach der Verordnung des EVD über die Hygiene bei der Milchproduktion vom 23. November 2005[^4] (§ 4 Abs. 1) gelten grundsätzlich die Vollzugsverfahren des Lebensmittelgesetzes gemäss Absatz 1.
 
 ###### § 14\* Gebühren
 
@@ -126,7 +128,7 @@ beschliesst:
 
 <sup>3</sup> Der Regierungsrat setzt die Gebühren für die Schlachttier- und Fleischuntersuchung fest.
 
-<sup>4</sup> Die übrigen Gebühren richten sich nach dem kantonalen Gebührentarif vom 24. Oktober 1979[^6].
+<sup>4</sup> Die übrigen Gebühren richten sich nach dem kantonalen Gebührentarif vom 24. Oktober 1979[^5].
 
 ###### § 14<sup>bis</sup>\* Nicht beanstandete Proben
 
@@ -176,11 +178,11 @@ beschliesst:
 
 <sup>2</sup> Insbesondere sind aufgehoben:
 
-- a) Vollzugsverordnung zur Bundesgesetzgebung über den Verkehr mit Lebensmitteln und Gebrauchsgegenständen vom 9. Dezember 1975[^7];
-- b) Vollziehungs-Verordnung zur eidgenössischen Fleischschau-Verordnung vom 6. Dezember 1963[^8];
-- c) Verordnung über den Fleischmarkt vom 16. Juli 1974[^9];
-- d) Regierungsratsbeschluss zum Verbot des Inverkehrbringens von Schädlingsbekämpfungsmitteln mit chlorierten persistenten Kohlenwasserstoffen vom 10. Januar 1969[^10];
-- e) § 40 der Vollzugsverordnung zum Bundesgesetz betreffend Massnahmen gegen die Tuberkulose vom 15. April 1939[^11].
+- a) Vollzugsverordnung zur Bundesgesetzgebung über den Verkehr mit Lebensmitteln und Gebrauchsgegenständen vom 9. Dezember 1975[^6];
+- b) Vollziehungs-Verordnung zur eidgenössischen Fleischschau-Verordnung vom 6. Dezember 1963[^7];
+- c) Verordnung über den Fleischmarkt vom 16. Juli 1974[^8];
+- d) Regierungsratsbeschluss zum Verbot des Inverkehrbringens von Schädlingsbekämpfungsmitteln mit chlorierten persistenten Kohlenwasserstoffen vom 10. Januar 1969[^9];
+- e) § 40 der Vollzugsverordnung zum Bundesgesetz betreffend Massnahmen gegen die Tuberkulose vom 15. April 1939[^10].
 
 ###### § 23 Inkrafttreten
 
@@ -210,6 +212,8 @@ GS 93, 631
 | 05.12.2007 | 01.01.2009 | § 14<sup>bis</sup> | eingefügt | - |
 | 09.11.2011 | 01.04.2012 | § 18 Abs. 1 | geändert | GS 2011, 32 |
 | 09.11.2011 | 01.04.2012 | § 19 Abs. 1 | geändert | GS 2011, 32 |
+| 07.05.2014 | 01.07.2014 | § 4 Abs. 1 | geändert | GS 2014, 20 |
+| 07.05.2014 | 01.07.2014 | § 8 Abs. 2<sup>bis</sup> | eingefügt | GS 2014, 20 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -218,8 +222,10 @@ GS 93, 631
 | Erlass | 30.08.1995 | 01.01.1996 | Erstfassung | GS 93, 631 |
 | § 3 | 05.12.2007 | 01.01.2009 | totalrevidiert | - |
 | § 4 Abs. 1 | 05.12.2007 | 01.01.2009 | geändert | - |
+| § 4 Abs. 1 | 07.05.2014 | 01.07.2014 | geändert | GS 2014, 20 |
 | § 6 Abs. 2 | 05.12.2007 | 01.01.2009 | geändert | - |
 | § 8 Abs. 2 | 05.12.2007 | 01.01.2009 | geändert | - |
+| § 8 Abs. 2<sup>bis</sup> | 07.05.2014 | 01.07.2014 | eingefügt | GS 2014, 20 |
 | § 8 Abs. 6 | 05.12.2007 | 01.01.2009 | geändert | - |
 | § 10 | 05.12.2007 | 01.01.2009 | totalrevidiert | - |
 | § 13 | 05.12.2007 | 01.01.2009 | totalrevidiert | - |
@@ -230,12 +236,11 @@ GS 93, 631
 
 [^1]: SR 817.0.
 [^2]: SR 817.0.
-[^3]: SR 916.351.021.1.
-[^4]: SR 817.190.
-[^5]: SR 916.351.021.1.
-[^6]: BGS 615.11.
-[^7]: GS 86, 738 (BGS 815.22).
-[^8]: GS 82, 449 (BGS 815.242).
-[^9]: GS 86, 416 (BGS 815.243).
-[^10]: GS 84, 259 (BGS 815.117).
-[^11]: GS 74, 505 (BGS 816.123).
+[^3]: SR 817.190.
+[^4]: SR 916.351.021.1.
+[^5]: BGS 615.11.
+[^6]: GS 86, 738 (BGS 815.22).
+[^7]: GS 82, 449 (BGS 815.242).
+[^8]: GS 86, 416 (BGS 815.243).
+[^9]: GS 84, 259 (BGS 815.117).
+[^10]: GS 74, 505 (BGS 816.123).
