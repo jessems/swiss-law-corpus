@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "711.1"
 title: "Einführungsgesetz zum Gewässerschutzgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/711.1-075.html"
+version: "2014-07-01"
+source: "https://zh.odat.ch/cc/711.1-085.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21919"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -226,9 +226,9 @@ Die Organe des Schadendienstes und der Verursacher sind berechtigt, zur Schadenv
 
 <sup>2</sup> Der Regierungsrat kann für untergeordnete Fälle Ausnahmen von der Bewilligungspflicht vorsehen und Meldepflichten einführen.
 
-###### § 39[^1] Rechtsschutz
+###### § 39 Bekanntmachung und Parteirechte
 
-<sup>1</sup> Die Pläne über die Ausscheidung von Schutzzonen und Schutzarealen sowie die zugehörigen Schutzvorschriften sind nach ihrer Festsetzung öffentlich bekannt zu machen und aufzulegen sowie den betroffenen Grundeigentümern mitzuteilen. Der Rechtsschutz der Betroffenen richtet sich nach dem Gemeindegesetz vom 6. Juni 1926[^11] und dem Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^12].
+<sup>1</sup> Die Pläne über die Ausscheidung von Schutzzonen und Schutzarealen sowie die zugehörigen Schutzvorschriften sind nach ihrer Festsetzung öffentlich bekannt zu machen und aufzulegen sowie den betroffenen Grundeigentümern mitzuteilen.[^11]
 
 <sup>2</sup> Wer durch die Festsetzung der Gewässerschutzbereiche Ao und Au oder der Zuströmbereiche Zo und Zu in seinen Rechten betroffen ist, kann im Bewilligungsverfahren den Beweis erbringen, dass die vorgenommene Abgrenzung der Bereiche den hydrogeologischen Verhältnissen des Einzelfalles nicht gerecht wird.
 
@@ -246,7 +246,7 @@ Die Organe des Schadendienstes und der Verursacher sind berechtigt, zur Schadenv
 
 # VI. Beiträge und Gebühren
 
-###### § 42[^13] Mehrwertsbeiträge – a. Leistungspflicht
+###### § 42[^12] Mehrwertsbeiträge – a. Leistungspflicht
 
 <sup>1</sup> Die Grundeigentümer, deren Liegenschaften durch den Bau öffentlicher Abwasserleitungen eine Wertvermehrung erfahren, haben der Gemeinde Beiträge an die Kosten zu leisten.
 
@@ -272,7 +272,7 @@ Die Organe des Schadendienstes und der Verursacher sind berechtigt, zur Schadenv
 
 <sup>2</sup> Die Gebühren decken die nach Abzug allfälliger Bundes- und Staatsbeiträge verbleibenden Kosten für Bau, Betrieb, Unterhalt, Verzinsung und Abschreibung der Anlagen sowie die übrigen Kosten der Abwasserbeseitigung.
 
-###### § 45a[^14] Kostenbeteiligungen von Gemeinwesen
+###### § 45a[^13] Kostenbeteiligungen von Gemeinwesen
 
 Das kostenpflichtige Gemeinwesen kann von einem anderen Gemeinwesen, das aus einer Gewässerschutzmassnahme einen besonderen Nutzen zieht, angemessene Beiträge an seine Kosten verlangen. Der Beitrag bemisst sich vor allem nach den eingesparten Kosten eigener Schutzmassnahmen.
 
@@ -287,21 +287,25 @@ Das kostenpflichtige Gemeinwesen kann von einem anderen Gemeinwesen, das aus ein
 
 <sup>2</sup> Es können insbesondere auch zinsgünstige Darlehen, Risikogarantien oder Bürgschaften gewährt werden.
 
-§§ 47–50.[^15]
+§§ 47–50.[^14]
 
 ###### § 51 Öffentlicherklärung
 
 <sup>1</sup> Der Regierungsrat kann private Unternehmungen zur Erstellung und zum Betrieb von Anlagen im Sinne von § 46 als öffentliche Unternehmungen erklären, insbesondere wenn sie einem grösseren Personenkreis dienen sollen.
 
-<sup>2</sup> Dem Bauherrn stehen die den öffentlichen Unternehmungen durch die kantonale Gesetzgebung über die Abtretung von Privatrechten[^8] eingeräumten Rechte zu.[^16]
+<sup>2</sup> Dem Bauherrn stehen die den öffentlichen Unternehmungen durch die kantonale Gesetzgebung über die Abtretung von Privatrechten[^8] eingeräumten Rechte zu.[^15]
 
 # VIII. Schlussbestimmungen
 
-###### § 52[^1] Rechtsschutz
+###### § 52[^11] Rechtsschutz – a. Rekursinstanz
 
-<sup>1</sup> Der Rechtsschutz richtet sich nach dem Gemeindegesetz vom 6. Juni 1926[^11] und dem Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^12].
+<sup>1</sup> Anordnungen, die in Anwendung des Gewässerschutzgesetzes vom 24. Januar 1991[^16] und dieses Gesetzes ergehen, können mit Rekurs beim Baurekursgericht angefochten werden.
 
-<sup>2</sup> Ergeht die Verfügung im Rahmen eines Baubewilligungsverfahrens, richtet sich der Rechtsschutz nach dem Planungs- und Baugesetz vom 7. September 1975[^17].
+<sup>2</sup> Ausgenommen sind Akte des Regierungsrates.
+
+###### § 52a[^17] b. Behördenbeschwerde
+
+Gegen Rekursentscheide, welche die Anordnung einer kantonalen Instanz ganz oder teilweise aufheben, kann die zuständige Direktion zur Wahrung öffentlicher Interessen Beschwerde erheben.
 
 ###### § 53 Strafbestimmung
 
@@ -343,6 +347,12 @@ Dieses Gesetz tritt, sofern die Stimmberechtigten es annehmen, nach der amtliche
 
 Für Gesuche, die vor dem Inkrafttreten des geänderten § 46 eingereicht werden, gilt das bisherige Recht.
 
+# Übergangsbestimmung zur Änderung vom 28. Oktober 2013
+
+(OS 69, 262)
+
+Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hängigen Rechtsmittel bestimmt sich nach bisherigem Recht. Die bisherigen Zuständigkeiten gelten auch dann, wenn die Rechtsmittelfrist vor dem Inkrafttreten des neuen Rechts zu laufen begonnen hat, aber erst nachher endet. Im Übrigen findet das neue Recht auf hängige Verfahren Anwendung.
+
 [^1]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 [^2]: OS 45, 441 und GS V, 318.
 [^3]: SR 814.20ff.
@@ -353,16 +363,18 @@ Für Gesuche, die vor dem Inkrafttreten des geänderten § 46 eingereicht werden
 [^8]: LS 781.
 [^9]: Eingefügt durch G vom 15. März 2004 (OS 59, 493). In Kraft seit 1. Januar 2005 (OS 59, 495).
 [^10]: Aufgehoben durch G über die Anpassung des Feuerwehrwesens an das Konzept Feuerwehr 2010 vom 1. Dezember 2008 (OS 64, 181; ABl 2008, 383). In Kraft seit 1. Juni 2009.
-[^11]: LS 131.1.
-[^12]: LS 175.2.
-[^13]: Fassung gemäss Wasserwirtschaftsgesetz vom 2. Juni 1991 (OS 51, 707). In Kraft seit 1. Januar 1993 (OS 52, 255).
-[^14]: Eingefügt durch Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl 2009, 172). In Kraft seit 1. Januar 2012.
-[^15]: Aufgehoben durch G vom 15. März 2004 (OS 59, 493). In Kraft seit 1. Januar 2005 (OS 59, 495).
-[^16]: Fassung gemäss G vom 15. März 2004 (OS 59, 493). In Kraft seit 1. Januar 2005 (OS 59, 495).
-[^17]: LS 700.1.
+[^11]: Fassung gemäss Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
+[^12]: Fassung gemäss Wasserwirtschaftsgesetz vom 2. Juni 1991 (OS 51, 707). In Kraft seit 1. Januar 1993 (OS 52, 255).
+[^13]: Eingefügt durch Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl 2009, 172). In Kraft seit 1. Januar 2012.
+[^14]: Aufgehoben durch G vom 15. März 2004 (OS 59, 493). In Kraft seit 1. Januar 2005 (OS 59, 495).
+[^15]: Fassung gemäss G vom 15. März 2004 (OS 59, 493). In Kraft seit 1. Januar 2005 (OS 59, 495).
+[^16]: SR 814.20.
+[^17]: Eingefügt durch Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
 [^18]: SR 311.0.
 [^19]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
 [^20]: Text siehe OS 45, 458.
 [^21]: Vom Bundesrat am 5. Juni 1975 genehmigt.
 [^22]: In Kraft seit 1. Juli 1975.
-[^23]: SR 814.20.
+[^23]: LS 131.1.
+[^24]: LS 175.2.
+[^25]: LS 700.1.
