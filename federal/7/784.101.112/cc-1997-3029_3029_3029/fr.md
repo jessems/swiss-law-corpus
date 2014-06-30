@@ -4,8 +4,8 @@ sr: "784.101.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029"
 title: "Ordonnance de la Commission fédérale de la communication du 17 novembre 1997 relative à la loi sur les télécommunications"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20100101-fr-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20140701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,19 +15,19 @@ relative à la loi sur les télécommunications
 
 784.101.112
 
-du 17 novembre 1997 (Etat le 1er janvier 2010)
+du 17 novembre 1997 (Etat le 1er juillet 2014)
 
-La Commission fédérale de la communication,
+La Commission fédérale de la communication (ComCom),
 vu les art. 11a, al. 4, 24a, al. 2, et 28, al. 4, de la loi du 30 avril 1997
 sur les télécommunications (LTC)1,2
 arrête:
 
 Section 1
 
-Tâches déléguées à l’office
+Tâches déléguées à l’OFCOM
 
 Art. 13
-1 L’Office fédéral de la communication (office) octroie les concessions de radio-
+1 L’Office fédéral de la communication (OFCOM) octroie les concessions de radio-
 
 communication:
 a.
@@ -40,11 +40,12 @@ dont au moins 50 % de la capacité de transmission disponible sont prévus
 pour la diffusion de programmes de radio et de télévision à accès garanti et
 au moins 75 % pour la diffusion de programmes avec ou sans accès garanti.
 
-2 En ce qui concerne les autres concessions de radiocommunication, l’office prépare
+2 En
 
-les procédures d’appel d’offres et instruit toute demande selon les directives de la
-Commission fédérale de la communication en lui soumettant des propositions quant
-à la suite à leur donner.
+ce qui concerne les autres concessions de radiocommunication, l’OFCOM
+prépare les procédures d’appel d’offres et instruit toute demande selon les directives
+de la Commission fédérale de la communication en lui soumettant des propositions
+quant à la suite à leur donner.
 
 Section 2
 
@@ -61,11 +62,11 @@ RO 1997 3029
 1
 RS 784.10
 2
-Nouvelle teneur selon le ch. I de l'O de la Commission fédérale de la communication du
-28 fév. 2007, en vigueur depuis le 1er avril 2007 (RO 2007 987).
+Nouvelle teneur selon le ch. I de l’O de la ComCom du 28 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 987).
 3
-Nouvelle teneur selon le ch. I de l'O de la Commission fédérale de la communication du
-28 fév. 2007, en vigueur depuis le 1er avril 2007 (RO 2007 987).
+Nouvelle teneur selon le ch. I de l’O de la ComCom du 28 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 987).
 4
 Recommandation de l’UIT-T. Cette recommandation peut être obtenue auprès de l’Union
 internationale des télécommunications, Place des Nations, 1211 Genève 20.
@@ -105,11 +106,9 @@ Art. 4
 
 Adresses d’acheminement
 
-1 L’office
+1 L’OFCOM attribue à tout fournisseur de services de télécommunication qui le
 
-attribue à tout fournisseur de services de télécommunication qui le
 demande une adresse d’acheminement valable dans tout le pays.
-
 2 Il publie la liste des adresses d’acheminement attribuées.
 
 Art. 5
@@ -142,14 +141,14 @@ raccordement.7
 
 2
 
-Nouvelle teneur selon le ch. I de l'O de la Commission fédérale de la communication du
-28 fév. 2007, en vigueur depuis le 1er avril 2007 (RO 2007 987).
-Nouvelle teneur selon le ch. I de l’O de la Commission fédérale de la communication du
-13 déc. 1999 (RO 1999 3588).
-Nouvelle teneur selon le ch. I de l'O de la Commission fédérale de la communication du
-28 fév. 2007, en vigueur depuis le 1er avril 2007 (RO 2007 987).
+Nouvelle teneur selon le ch. I de l’O de la ComCom du 28 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 987).
+Nouvelle teneur selon le ch. I de l’O de la ComCom du 13 déc. 1999, en vigueur depuis le
+1er janv. 2000 (RO 1999 3588).
+Nouvelle teneur selon le ch. I de l’O de la ComCom du 28 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 987).
 
-O relative relative à la LTC
+LF sur les télécommunications. O de la ComCom
 
 784.101.112
 
@@ -196,38 +195,35 @@ doivent donner à leurs abonnés la possibilité de choisir, appel par appel, un
 4 Les obligations selon les al. 1 à 3 sont examinées régulièrement en tenant compte
 
 de l’évolution du marché, de la technique et de l’harmonisation internationale.
+Art. 10
 
+Codes de sélection
+
+1 L’OFCOM attribue à tout fournisseur de liaisons nationales ou internationales qui
+
+le demande jusqu’à trois numéros courts à cinq chiffres permettant de l’identifier
+(codes de sélection).
+2 Il peut attribuer les codes de sélection par tirage au sort.
 8
-
 9
 
-Abrogé par le ch. I de l’O de la Commission fédérale de la communication
-du 13 déc. 1999 (RO 1999 3588). Nouvelle teneur selon le ch. I de l’O de la Commission
-fédérale de la communication du 26 sept. 2000, en vigueur depuis le 1er nov. 2000
-(RO 2000 2489).
-Nouvelle teneur selon le ch. I de l’O de la Commission fédérale de la communication du
-11 nov. 2005 (RO 2005 5029).
+Nouvelle teneur selon le ch. I de l’O de la ComCom du 26 sept. 2000, en vigueur depuis
+le 1er nov. 2000 (RO 2000 2489).
+Nouvelle teneur selon le ch. I de l’O de la ComCom du 11 nov. 2005, en vigueur depuis le
+1er déc. 2005 (RO 2005 5029).
 
 3
 
 784.101.112
-Art. 10
 
 Télécommunications
 
-Codes de sélection
-
-1 L’office attribue à tout fournisseur de liaisons nationales ou internationales qui le
-
-demande jusqu’à trois numéros courts à cinq chiffres permettant de l’identifier
-(codes de sélection).
-2 Il peut attribuer les codes de sélection par tirage au sort.
 3 Il publie dans la Feuille fédérale les codes de sélection qu’il attribue.
 4 Les fournisseurs de services de télécommunication soumis à l’obligation de garan-
 
 tir le libre choix du fournisseur des liaisons nationales et internationales doivent
 mettre en service les codes de sélection au plus tard 90 jours après leur publication
-par l’office.
+par l’OFCOM.
 Art. 11
 
 Sélection par l’usager
@@ -254,18 +250,7 @@ de services de télécommunication occupant une position dominante sur le march�
 doivent produire dans le cadre de la procédure visée à l’art. 11a LTC sont fixées à
 l’annexe 3.
 
-10
-
-4
-
-Introduite par le ch. I de l’O de la Commission fédérale de la communication du
-28 fév. 2007, en vigueur depuis le 1er avril 2007 (RO 2007 987).
-
-O relative relative à la LTC
-
 Section 4
-
-784.101.112
 
 Dispositions finales
 
@@ -276,18 +261,21 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1998.
 
+10
 11
 
-Abrogé par le ch. I de l’O de la Commission fédérale de la communication du
-28 fév. 2007, avec effet au 1er avril 2007 (RO 2007 987).
+4
 
-5
+Introduite par le ch. I de l’O de la ComCom du 28 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 987).
+Abrogé par le ch. I de l’O de la ComCom du 28 fév. 2007, avec effet au 1er avril 2007
+(RO 2007 987).
+
+LF sur les télécommunications. O de la ComCom
 
 784.101.112
-
-Télécommunications
-
 Annexes12
+
 Annexe 1
 
 Prescriptions techniques et administratives concernant la portabilité
@@ -302,14 +290,20 @@ du fournisseur des liaisons nationales et internationales (7e édition)
 Annexe 3
 
 Exigences sur la nature et la forme des informations comptables et
-financières produites par les fournisseurs de services de télécommunication occupant une position dominante sur le marché
-(1re édition)
+financières produites par les fournisseurs de services de télécommunication occupant une position dominante sur le marché (2e édition)
 
 12
 
+Les annexes 1 à 3 et leurs mod. ne sont publiées ni au RO ni au RS (voir RO 2003 3244,
+2005 5029, 2007 987, 2009 5829, 2014 1115).
+Commande: Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501
+Bienne. Téléchargement: www.ofcom.admin.ch > L’OFCOM > Bases légales > Pratique
+en matière d’exécution > Télécommunication.
+
+5
+
+784.101.112
+
 6
 
-Les annexes 1 à 3 et leurs modifications ne sont publiées ni au RO ni au RS.
-Elles peuvent être obtenues auprès de l’Office fédéral de la communication, rue de
-l’Avenir 44, case postale, 2501 Bienne ou téléchargées à l’adresse Internet
-www.ofcom.ch (voir RO 2003 3244, 2005 5029, 2007 987, 2009 5829).
+Télécommunications
