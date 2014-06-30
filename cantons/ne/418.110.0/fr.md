@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "418.110.0"
 title: "Arrêté relatif aux montants déterminants pour l'octroi d'aides à la formation"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/56284/fr"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/56285/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10595"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ formation (ALAF)
 
 Etat au
 er
-1 août 2013
+1 juillet 2014
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur les aides à la formation, du 19 février 20131);
@@ -62,19 +62,11 @@ formation et aux gains accessoires est de:
 Lorsque la personne en formation réalise à la fois un revenu lié à la formation
 et un gain accessoire, la franchise n'est appliquée que sur le revenu lié à la
 formation.
-Logement sur le
-lieu de formation
-(art. 40 RLAF)
+Logement
+Art. 45) Les frais de logement nécessaire sont pris en compte à concurrence
+nécessaire (art. 40 d'un maximum de 6.000 francs annuel, charges comprises.
+RLAF)
 
-Art. 4 Les frais de logement sur le lieu de formation sont pris en compte à
-concurrence d'un maximum de 6.000 francs annuel, charges comprises.
-
-Frais de repas
-(art. 42 RLAF)
-
-Art. 5 La participation aux frais de repas de midi s'élève à 10 francs par jour,
-à concurrence d'un maximum de:
-– 180 jours par an, pour les étudiants en formation en école;
 o
 
 FO 2013 N 27
@@ -86,17 +78,27 @@ RSN 831.4
 RSN 418.110
 4)
 RSN 831.02
+5)
+er
+Teneur selon A du 2 juillet 2014 (FO 2014 N° 27) avec effet au 1 juillet 2014
 
 1
 
 418.110.0
+Frais de repas
+(art. 42 RLAF)
+
+Art. 5 La participation aux frais de repas de midi s'élève à 10 francs par jour,
+à concurrence d'un maximum de:
+– 180 jours par an, pour les étudiants en formation en école;
 – 220 jours par an, pour les personnes suivant une formation en emploi
 (apprentis).
+
 Maximum des frais Art. 6 Le forfait annuel maximal pouvant être retenu par l'Office au titre des
 de formation (art. frais de formation est de 4.000 francs.
 44, al. 2 RLAF)
 
-Art. 75) 1Le présent arrêté entre en vigueur en même temps que le règlement
+Art. 76) 1Le présent arrêté entre en vigueur en même temps que le règlement
 d’application de la loi sur les aides à la formation et du décret sur le fonds pour
 l'encouragement des études et de la formation professionnelle. Il est publié
 dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
@@ -105,7 +107,7 @@ dans la Feuille officielle et inséré au Recueil de la législation neuchâtelo
 Le Département de l'économie et de l'action sociale est chargé de son
 application.
 
-5)
+6)
 
 2
 
