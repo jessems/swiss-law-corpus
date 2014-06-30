@@ -4,8 +4,8 @@ sr: "0.232.141.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/942_941_941"
 title: "Ausführungsordnung vom 19. Juni 1970 zum Vertrag über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/942_941_941/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-942_941_941-20130101-de-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/942_941_941/20140701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-942_941_941-20140701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 14. September 1977
 In Kraft getreten für die Schweiz am 24. Januar 1978
 In der ab 1. Juli 2010 geltenden Fassung3
 
-(Stand am 1. Januar 2013)
+(Stand am 1. Juli 2014)
 
 Teil A
 Einleitende Regeln
@@ -67,13 +67,13 @@ festgestellt hat, sind die Unterschiede rein redaktioneller Natur.
 Art. 1 Ziff. 2 des BB vom 29. Nov. 1976 (AS 1977 1709)
 3
 Mit den von der Versammlung des Verbands für die internationale Zusammenarbeit auf
-dem Gebiet des Patentwesens (PCT-Versammlung) am 14. April 1978, 3. Okt. 1978,
-1. Mai 1979, 16. Juni 1980, 26. Sept. 1980, 3. Juli 1981, 10. Sept. 1982, 4. Okt. 1983,
-3. Febr. 1984, 28. Sept. 1984, 1. Okt. 1985, 12. Juli 1991, 2. Okt. 1991, 29. Sept. 1992,
-29. Sept. 1993, 3. Okt. 1995, 1. Okt. 1997, 15. Sept. 1998, 29. Sept. 1999, 17. März 2000,
-3. Okt. 2000, 3. Okt. 2001, 1. Okt. 2002, 1. Okt. 2003, 5. Okt. 2004, 5. Okt. 2005,
-3. Okt. 2006, 12. Nov. 2007, 15. Mai 2008, 29. Sept. 2008, 1. Okt. 2009 und 9. Okt. 2012
-beschlossenen Änderungen (AS 2013 823).
+dem Gebiet des Patentwesens (PCT-Versammlung) beschlossenen Änderungen vom
+14. April 1978, 3. Okt. 1978, 1. Mai 1979, 16. Juni 1980, 26. Sept. 1980, 3. Juli 1981,
+10. Sept. 1982, 4. Okt. 1983, 3. Febr. 1984, 28. Sept. 1984, 1. Okt. 1985, 12. Juli 1991,
+2. Okt. 1991, 29. Sept. 1992, 29. Sept. 1993, 3. Okt. 1995, 1. Okt. 1997, 15. Sept. 1998,
+29. Sept. 1999, 17. März 2000, 3. Okt. 2000, 3. Okt. 2001, 1. Okt. 2002, 1. Okt. 2003,
+5. Okt. 2004, 5. Okt. 2005, 3. Okt. 2006, 12. Nov. 2007, 15. Mai 2008, 29. Sept. 2008 und
+1. Okt. 2009 (AS 2011 4129).
 
 1
 
@@ -136,8 +136,8 @@ gestellt.
 
 2
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 3.3
 
@@ -256,8 +256,8 @@ eine schnelle Kommunikation mit dem Anmelder zu ermöglichen, wird
 empfohlen, eine Fernschreibanschrift, die Telefon- und Telefaxnummern
 oder entsprechende Angaben zu ähnlichen Einrichtungen zur Nachrichtenübermittlung des Anmelders oder gegebenenfalls des Anwalts oder gemeinsamen Vertreters anzugeben.
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 d)
 
@@ -382,8 +382,8 @@ wurden. Jeder Prioritätsanspruch muss im Antrag abgegeben werden; er be-
 Anmerkung des Herausgebers: Diese Information wird auch auf der Internetseite der
 WIPO unter www.wipo.int/pct/de/texts/reservations/res_incomp.html veröffentlicht.
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
@@ -497,8 +497,8 @@ Werden Namen oder Anschriften in anderen Buchstaben als denen des lateinischen A
 Fassung gemäss der von der PCT-Versammlung am 9. Okt. 2012 angenommenen Änd.,
 in Kraft seit 1. Jan. 2013 (AS 2013 823).
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
@@ -603,8 +603,8 @@ Die im Absatz a festgelegte Form und Reihenfolge sind einzuhalten, ausser
 wenn wegen der Art der Erfindung eine abweichende Form oder Reihenfolge zu einem besseren Verständnis oder zu einer knapperen Darstellung
 führen würde.
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 c)
 
@@ -736,8 +736,8 @@ dem Anmelder eine Frist von mindestens zwei Monaten nach Ablauf der nach
 Artikel 22 massgeblichen Frist gewährt wird, damit er seine Anmeldung den genannten Bestimmungen des nationalen Rechts anpassen kann.
 12
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 Regel 7
 
@@ -855,8 +855,8 @@ Der Ausdruck «herabsetzende Äusserungen» in Artikel 21 Absatz 6 hat die in Re
 
 14
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 Regel 10
 
@@ -1009,15 +1009,21 @@ Auf Blättern, die Zeichnungen enthalten, darf die benutzte Fläche 26,2 cm x
 17 cm nicht überschreiten. Die benutzbare oder benutzte Fläche der Blätter
 darf nicht umrandet sein. Als Mindestränder sind folgende Abstände einzuhalten:
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
+
+–
+–
+–
+–
 
 0.232.141.11
 
-– Oben: 2,5 cm
-– Links: 2,5 cm
-– Rechts: 1,5 cm
-– Unten: 1 cm
+Oben: 2,5 cm
+Links: 2,5 cm
+Rechts: 1,5 cm
+Unten: 1 cm
+
 d)
 
 Die in den Absätzen a–c genannten Ränder beziehen sich auf Blätter vom
@@ -1167,8 +1173,8 @@ c)
 Der Massstab der Zeichnungen und die Klarheit der zeichnerischen Ausführung müssen gewährleisten, dass eine fotografische Wiedergabe auch bei
 Verkleinerungen auf 2/3 alle Einzelheiten noch ohne Schwierigkeiten erkennen lässt.
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
@@ -1296,8 +1302,8 @@ Regel 12.3 Absatz a oder 12.4 Absatz a eine Übersetzung der internationalen Anm
 
 20
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 12.2
 
@@ -1410,8 +1416,8 @@ in diesem Absatz genannten Frist eingereicht, fordert ihn das Anmeldeamt
 auf, die erforderliche Übersetzung innerhalb von 16 Monaten nach dem Prioritätsdatum einzureichen und gegebenenfalls die Gebühr für verspätete Einreichung nach Absatz e zu entrichten. Geht die Übersetzung beim Anmeldeamt ein, bevor dieses Amt die Aufforderung nach dem vorangehenden
 Satz abgesandt hat, gilt sie als vor Ablauf der Frist nach Absatz a eingegangen.
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
@@ -1524,8 +1530,8 @@ jeder beanspruchten Erfindung als Ganzes zum Stand der Technik bestimmen.
 
 24
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 13.3
 
@@ -1646,8 +1652,8 @@ internationale Veröffentlichung bei ihm eingegangen ist;
 ii) teilt dieses Datum und die in der Angabe enthaltenen massgeblichen
 Daten den Bestimmungsämtern mit, wenn die Angabe nach Abschluss
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
@@ -1755,8 +1761,8 @@ festgesetzten Frist das erforderliche Sequenzprotokoll nicht eingereicht und
 die gegebenenfalls zu entrichtende Gebühr für verspätete Einreichung nicht
 entrichtet, so ist die Internationale Recherchenbehörde nur insoweit ver-
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
@@ -1871,8 +1877,8 @@ Zeitpunkt des Eingangs geltende Betrag.
 
 30
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 15.4
 
@@ -2000,8 +2006,8 @@ entrichtet, so verfährt es, vorbehaltlich des Absatzes e, wie folgt:
 i) es gibt die entsprechende Erklärung nach Artikel 14 Absatz 3 ab und
 ii) verfährt nach Regel 29.
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
@@ -2116,8 +2122,8 @@ nach Regel 26bis.2 Absatz b als nicht erhoben galt.
 Fassung gemäss der von der PCT-Versammlung am 5. Okt. 2011 angenommenen Änd.,
 in Kraft seit 1. Juli 2012 (AS 2012 3541).
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 Regel 18
 
@@ -2244,8 +2250,8 @@ Jedes Übereinkommen gemäss Regel 19.1 Absatz b ist dem Internationalen
 Büro unverzüglich durch den Vertragsstaat mitzuteilen, der die Aufgaben
 des Anmeldeamts dem nationalen Amt eines anderen Vertragsstaats oder
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
@@ -2366,8 +2372,8 @@ ii) wenn die betreffenden Erfordernisse sich auf einen in Artikel 11 Absatz
 Anmerkung des Herausgebers: Diese Information wird auch auf der Internetseite der
 WIPO unter www.wipo.int/pct/de/texts/reservations/res_incomp.html veröffentlicht.
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
@@ -2464,8 +2470,8 @@ ein in Absatz a genannter Teil nach Regel 20.6 Absatz b als in der vorgeblichen 
 Absatz 1 Ziffer iii genannte Bestandteile erstmals beim Anmeldeamt eingegangen sind, enthalten, so erkennt das Anmeldeamt das Datum, an dem alle
 Erfordernisse des Artikels 11 Absatz 1 erfüllt sind, als internationales Anmeldedatum zu und verfährt nach Regel 20.2 Absätze b und c.
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 e)
 
@@ -2571,8 +2577,8 @@ in Kraft seit 1. Juli 2012 (AS 2012 3541).
 Anmerkung des Herausgebers: Diese Information wird auch auf der Internetseite der
 WIPO unter www.wipo.int/pct/de/texts/reservations/res_incomp.html veröffentlicht.
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
@@ -2690,8 +2696,8 @@ Ist die internationale Anmeldung in der Sprache einer nach Regel 12.3 oder
 Aktenexemplar nach Absatz a oder, wenn das Anmeldeamt das Aktenexemplar dem Internationalen Büro nach diesem Absatz bereits übermittelt hat,
 unverzüglich nach Eingang der Übersetzung.
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 22.2
 
@@ -2825,8 +2831,8 @@ iii verlangten Angaben für einen von ihnen gemacht werden, der nach Regel
 
 46
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 26.3
 
@@ -2947,8 +2953,8 @@ nach dem Prioritätsdatum oder, wenn sich durch die Berichtigung oder Hinzufügu
 Anmerkung des Herausgebers: Diese Information wird auch auf der Internetseite der
 WIPO unter www.wipo.int/pct/de/texts/reservations/res_incomp.html veröffentlicht.
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
@@ -3047,8 +3053,8 @@ kann beide anwenden.
 
 50
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
@@ -3180,8 +3186,8 @@ Zahlung (Regel 16bis.2).
 Anmerkung des Herausgebers: Diese Information wird auch auf der Internetseite der
 WIPO unter www.wipo.int/pct/de/texts/reservations/res_incomp.html veröffentlicht.
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 b)
 
@@ -3317,8 +3323,8 @@ internationale Anmeldungen oder bestimmte Arten hiervon beziehen, in denen das a
 30. November des vorausgehenden Jahres an das Internationale Büro zu
 richten ist, erneuert werden.
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 b)
 
@@ -3443,8 +3449,8 @@ nur im Hinblick auf die Einzelfunktionen, die in der internationalen Anmeldung a
 
 56
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 d)
 
@@ -3555,8 +3561,8 @@ Für die Zwecke dieser Regel gelten Anmeldungen, die lediglich zur öffentlichen
 Fassung gemäss der von der PCT-Versammlung am 5. Okt. 2011 angenommenen Änd.,
 in Kraft seit 1. Juli 2012 (AS 2012 3541).
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
@@ -3669,8 +3675,8 @@ und die Internationale Recherchenbehörde dies wünscht, in der Sprache der Übe
 
 60
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 Regel 38
 
@@ -3807,8 +3813,8 @@ d)
 Die Person, die die Entscheidung, die Gegenstand des Widerspruchs ist, getroffen hat, darf dem Überprüfungsgremium nach Absatz c angehören, aber
 das Überprüfungsgremium darf nicht nur aus dieser Person bestehen.
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 e)
 
@@ -3940,8 +3946,8 @@ besonders einschlägig, so werden sie näher, z.B. durch Angabe der Seite, der
 Spalte oder der Zeilen gekennzeichnet. Wenn eine Unterlage insgesamt einschlägig ist, aber einige Abschnitte davon besonders, so sind diese, soweit
 möglich, zu kennzeichnen.
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 43.6
 
@@ -4062,8 +4068,8 @@ Absatz a anzusehen ist, und der Anmelder in diesem Fall aufgefordert wird,
 bei dieser Behörde vor Ablauf der Frist nach Regel 54bis.1 Absatz a eine
 schriftliche Stellungnahme und, wo dies angebracht ist, Änderungen einzureichen.
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
@@ -4195,41 +4201,17 @@ Stellungnahme zu der Übersetzung
 Der Anmelder kann schriftlich zur Richtigkeit der in Regel 44bis.3 Absatz b oder d
 genannten Übersetzung Stellung nehmen; er hat eine Abschrift dieser Stellungnahme
 jedem interessierten Bestimmungsamt und dem Internationalen Büro zu übermitteln.
-Regel 44ter
+Regel 44ter15
 
-Vertraulichkeit des schriftlichen Bescheids, des Berichts,
-der Übersetzung und der Stellungnahme
-
-44ter.1
-
-Vertraulichkeit
-
-a)
+15
 
 68
 
-Das Internationale Büro und die Internationale Recherchenbehörde dürfen
-ausser auf Antrag des Anmelders oder mit seiner Einwilligung vor Ablauf
+Aufgehoben gemäss der von der PCT-Versammlung am 2. Okt. 2013 angenommenen
+Änd., mit Wirkung seit 1. Juli 2014 (AS 2014 2387).
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
-
-0.232.141.11
-
-von 30 Monaten nach dem Prioritätsdatum keiner Person oder Behörde Einsicht gewähren
-i) in den nach Regel 43bis.1 erstellten schriftlichen Bescheid, in eine nach
-Regel 44bis.3 Absatz d angefertigte Übersetzung des Bescheids oder in
-eine nach Regel 44bis.4 übermittelte schriftlichen Stellungnahme des
-Anmelders zu der Übersetzung,
-ii) in den gegebenenfalls nach Regel 44bis.1 erstellten Bericht, dessen nach
-Regel 44bis.3 Absatz b angefertigte Übersetzung oder eine schriftliche
-Stellungnahme zu dieser Übersetzung, die der Anmelder nach Regel
-44bis.4 übermittelt hat.
-b)
-
-Für die Zwecke des Absatzes a umfasst der Begriff «Einsichtnahme» alle
-Möglichkeiten für Dritte, Kenntnis zu erlangen, einschliesslich persönlicher
-Mitteilungen und allgemeiner Veröffentlichungen.
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 Regel 45
 
@@ -4238,6 +4220,8 @@ Regel 45
 45.1
 
 Sprachen
+
+0.232.141.11
 
 Internationale Recherchenberichte und Erklärungen nach Artikel 17 Absatz 2 Buchstabe a sind, wenn sie nicht in englischer Sprache abgefasst sind, in die englische
 Sprache zu übersetzen.
@@ -4267,9 +4251,6 @@ die von dieser Behörde nicht zugelassen ist, die Angabe, ob eine beim
 Anmeldeamt nach Regel 12.3 oder 12.4 eingereichte Übersetzung die
 Grundlage für die ergänzende internationale Recherche bilden soll.
 
-69
-
-0.232.141.11
 c)
 
 Dem Antrag auf eine ergänzende Recherche ist gegebenenfalls Folgendes
@@ -4285,22 +4266,17 @@ d)
 
 Ist die Internationale Recherchenbehörde zu der Auffassung gelangt, dass
 die internationale Anmeldung das Erfordernis der Einheitlichkeit der Erfindung nicht erfüllt, so kann der Antrag auf eine ergänzende Recherche eine
-Angabe des Wunsches des Anmelders enthalten, die ergänzende internationale Recherche auf eine der Erfindungen zu beschränken, die von der Internationalen Recherchenbehörde festgestellt wurden und bei denen es sich
-nicht um die Haupterfindung nach Artikel 17 Absatz 3 Buchstabe a handelt.
+Angabe des Wunsches des Anmelders enthalten, die ergänzende internationale Recherche auf eine der Erfindungen zu beschränken, die von der Inter69
 
-e)
-
-Der Antrag auf eine ergänzende Recherche gilt als nicht gestellt und wird
-vom Internationalen Büro als nicht gestellt erklärt, wenn
-i) er nach Ablauf der Frist nach Absatz a eingeht oder
-ii) die für die ergänzende Recherche bestimmte Behörde in der anwendbaren Vereinbarung nach Artikel 16 Absatz 3 Buchstabe b ihre Bereitschaft, derartige Recherchen durchzuführen, nicht erklärt hat oder nach
-Regel 45bis.9 Absatz b hierfür nicht zuständig ist.
-
-45bis.2
-
-70
+0.232.141.11
 
 Gewerblicher Rechtsschutz
+
+nationalen Recherchenbehörde festgestellt wurden und bei denen es sich
+nicht um die Haupterfindung nach Artikel 17 Absatz 3 Buchstabe a handelt.
+e)
+
+45bis.2
 
 Bearbeitungsgebühr für die ergänzende Recherche
 
@@ -4325,16 +4301,18 @@ d)
 
 Das Internationale Büro erstattet dem Anmelder die Bearbeitungsgebühr für
 die ergänzende Recherche zurück, wenn die internationale Anmeldung vor
-Übermittlung der in Regel 45bis.4 Absatz e Ziffern i–iv genannten Unterlagen an die für die ergänzende Recherche bestimmte Behörde zurückgenom-
-
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
-
-0.232.141.11
-
-men wird oder als zurückgenommen gilt oder wenn der Antrag auf eine ergänzende Recherche vor dieser Übermittlung zurückgenommen wird oder
+Übermittlung der in Regel 45bis.4 Absatz e Ziffern i–iv genannten Unterlagen an die für die ergänzende Recherche bestimmte Behörde zurückgenommen wird oder als zurückgenommen gilt oder wenn der Antrag auf eine ergänzende Recherche vor dieser Übermittlung zurückgenommen wird oder
 nach Regel 45bis.1 Absatz e als nicht gestellt gilt.
+
 45bis.3
+
+70
+
+Der Antrag auf eine ergänzende Recherche gilt als nicht gestellt und wird
+vom Internationalen Büro als nicht gestellt erklärt, wenn
+i) er nach Ablauf der Frist nach Absatz a eingeht oder
+ii) die für die ergänzende Recherche bestimmte Behörde in der anwendbaren Vereinbarung nach Artikel 16 Absatz 3 Buchstabe b ihre Bereitschaft, derartige Recherchen durchzuführen, nicht erklärt hat oder nach
+Regel 45bis.9 Absatz b hierfür nicht zuständig ist.
 
 Gebühr für die ergänzende Recherche
 
@@ -4354,12 +4332,18 @@ den zu zahlenden Betrag ist Regel 45bis.2 Absatz c entsprechend anzuwenden.
 
 d)
 
-Das Internationale Büro erstattet dem Anmelder die Gebühr für die ergänzende Recherche zurück, wenn die internationale Anmeldung vor Übermittlung der in Regel 45bis.4 Absatz e Ziffern i–iv genannten Unterlagen an die
+Das Internationale Büro erstattet dem Anmelder die Gebühr für die ergänzende Recherche zurück, wenn die internationale Anmeldung vor Übermitt-
+
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
+
+0.232.141.11
+
+lung der in Regel 45bis.4 Absatz e Ziffern i–iv genannten Unterlagen an die
 für die ergänzende Recherche bestimmte Behörde zurückgenommen wird
 oder als zurückgenommen gilt oder wenn der Antrag auf eine ergänzende
 Recherche vor dieser Übermittlung zurückgenommen wird oder nach Regel
 45bis.1 Absatz e oder 45bis.4 Absatz d als nicht gestellt gilt.
-
 e)
 
 Die für die ergänzende Recherche bestimmte Behörde erstattet die Gebühr
@@ -4390,11 +4374,6 @@ Stellt das Internationale Büro im Zeitpunkt der Fälligkeit nach den Regeln
 die ergänzende Recherche und die Gebühr für die ergänzende Recherche
 nicht in voller Höhe entrichtet worden sind, so fordert es den Anmelder auf,
 ihm innerhalb einer Frist von einem Monat nach dem Datum der Aufforderung den zur Deckung dieser Gebühren erforderlichen Betrag und die Gebühr für verspätete Zahlung nach Absatz c zu entrichten.
-71
-
-0.232.141.11
-
-Gewerblicher Rechtsschutz
 
 c)
 
@@ -4414,6 +4393,12 @@ e)
 
 Wird festgestellt, dass die Erfordernisse der Regeln 45bis.1 Absatz b und Absatz c Ziffer i, 45bis.2 Absatz c und 45bis.3 Absatz c erfüllt sind, so übermittelt das Internationale Büro unverzüglich, jedoch nicht vor Eingang des internationalen Recherchenberichts bei ihm oder vor Ablauf von 17 Monaten
 nach dem Prioritätsdatum, je nachdem, was zuerst eintritt, der für die ergänzende Recherche bestimmten Behörde eine Kopie folgender Unterlagen:
+71
+
+0.232.141.11
+
+Gewerblicher Rechtsschutz
+
 i) des Antrags auf eine ergänzende Recherche,
 ii) der internationalen Anmeldung,
 iii) gegebenenfalls eines nach Regel 45bis.1 Absatz c Ziffer ii eingereichten
@@ -4425,8 +4410,9 @@ v) des internationalen Recherchenberichts und des nach Regel 43bis.1 erstellten 
 vi) gegebenenfalls einer Aufforderung der Internationalen Recherchenbehörde zur Entrichtung der in Artikel 17 Absatz 3 Buchstabe a genannten zusätzlichen Gebühren und
 vii) gegebenenfalls eines Widerspruchs des Anmelders nach Regel 40.2
 Absatz c und der Entscheidung des im Rahmen der Internationalen Recherchenbehörde gebildeten Überprüfungsgremiums hierüber.
-
 f)
+
+45bis.5
 
 72
 
@@ -4436,14 +4422,6 @@ oder unter dessen Verantwortung in die englische Sprache zu übersetzen,
 wenn er nicht in englischer Sprache oder in einer von dieser Behörde zugelassenen Sprache abgefasst ist. Das Internationale Büro übermittelt dieser
 Behörde innerhalb von zwei Monaten nach dem Eingangsdatum des Übersetzungsantrags eine Kopie der Übersetzung; gleichzeitig übermittelt es dem
 Anmelder eine Kopie.
-
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
-
-45bis.5
-
-0.232.141.11
-
 Beginn, Grundlage und Umfang der ergänzenden internationalen
 Recherche
 
@@ -4462,9 +4440,14 @@ Regel 43bis.1 erstellten schriftlichen Bescheids durchgeführt, sofern diese
 der für die ergänzende Recherche bestimmten Behörde vor Beginn der Recherche vorliegen. Enthält der Antrag auf eine ergänzende Recherche eine
 Angabe nach Regel 45bis.1 Absatz d, so kann die ergänzende internationale
 Recherche auf die nach Regel 45bis.1 Absatz d vom Anmelder angegebene
+
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
+
+0.232.141.11
+
 Erfindung und diejenigen Teile der internationalen Anmeldung, die sich auf
 diese Erfindung beziehen, beschränkt werden.
-
 c)
 
 Für die ergänzende internationale Recherche sind Artikel 17 Absatz 2 und
@@ -4494,22 +4477,16 @@ Durchführung der Recherche durch eine in Regel 45bis.9 Absatz a genannte
 Beschränkung oder Bedingung, die über eine nach Regel 45bis.5 Absatz c
 geltende Beschränkung nach Artikel 17 Absatz 2 hinausgeht, voll und ganz
 ausgeschlossen ist, so gilt der Antrag auf eine ergänzende Recherche als
-nicht gestellt; die Behörde gibt eine diesbezügliche Erklärung ab und unter-
+nicht gestellt; die Behörde gibt eine diesbezügliche Erklärung ab und unterrichtet unverzüglich den Anmelder und das Internationale Büro entsprechend.
 
-73
-
-0.232.141.11
-
-Gewerblicher Rechtsschutz
-
-richtet unverzüglich den Anmelder und das Internationale Büro entsprechend.
 h)
-
-45bis.6
 
 Die für die ergänzende Recherche bestimmte Behörde kann entsprechend
 einer Beschränkung oder Bedingung nach Regel 45bis.9 Absatz a beschliessen, die Recherche auf bestimmte Ansprüche zu beschränken; in diesem Fall
 wird im ergänzenden internationalen Recherchenbericht hierauf hingewiesen.
+
+45bis.6
+
 Einheitlichkeit der Erfindung
 
 a)
@@ -4524,6 +4501,12 @@ so erstellt sie den ergänzenden internationalen Recherchenbericht über diejeni
 ii)
 
 so benachrichtigt sie den Anmelder von ihrer Auffassung, dass die internationale Anmeldung das Erfordernis der Einheitlichkeit der Erfindung nicht erfüllt, und gibt die Gründe für diese Auffassung an und
+
+73
+
+0.232.141.11
+
+Gewerblicher Rechtsschutz
 
 iii) so unterrichtet sie den Anmelder über die Möglichkeit, innerhalb der in Absatz c genannten Frist eine Überprüfung der Auffassung zu beantragen.
 
@@ -4553,15 +4536,10 @@ den Anmelder entsprechend;
 ii) die Auffassung teilweise unbegründet war, und ist sie jedoch noch immer der Ansicht, dass die internationale Anmeldung das Erfordernis der
 Einheitlichkeit der Erfindung nicht erfüllt, so benachrichtigt sie den
 Anmelder entsprechend und verfährt gegebenenfalls nach Absatz a Ziffer i;
-
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
-
-0.232.141.11
-
 iii) die Auffassung in vollem Umfang unbegründet war, so benachrichtigt
 sie den Anmelder entsprechend, erstellt den ergänzenden internationalen Recherchenbericht über alle Teile der internationalen Anmeldung
 und erstattet dem Anmelder die Überprüfungsgebühr zurück.
+
 e)
 
 Auf Antrag des Anmelders wird der Wortlaut des Antrags auf Überprüfung
@@ -4577,7 +4555,12 @@ h zu beschränken, mit der Massgabe, dass jede Bezugnahme in den Absätzen
 a–e auf die «internationale Anmeldung» als Bezugnahme auf diejenigen Teile der internationalen Anmeldung zu verstehen ist, die sich auf die vom Anmelder nach Regel 45bis.1 Absatz d angegebene Erfindung bzw. auf die Ansprüche und die Teile der internationalen Anmeldung beziehen, für welche
 die Behörde eine ergänzende internationale Recherche durchführen wird.
 
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
+
 45bis.7
+
+0.232.141.11
 
 Ergänzender internationaler Recherchenbericht
 
@@ -4612,11 +4595,6 @@ e)
 Der ergänzende internationale Recherchenbericht kann Erläuterungen enthalten
 i) zu den Angaben der als wesentlich angesehenen Unterlagen,
 ii) zum Umfang der ergänzenden internationalen Recherche.
-75
-
-0.232.141.11
-
-Gewerblicher Rechtsschutz
 
 45bis.8
 
@@ -4639,6 +4617,12 @@ Ein ergänzender internationaler Recherchenbericht muss von der mit der internat
 eines schriftlichen Bescheids oder des internationalen vorläufigen Prüfungsberichts nicht berücksichtigt werden, wenn er bei dieser Behörde eingeht,
 nachdem sie mit der Erstellung des Bescheids oder des Berichts begonnen
 hat.
+
+75
+
+0.232.141.11
+
+Gewerblicher Rechtsschutz
 
 45bis.9
 
@@ -4673,13 +4657,6 @@ Frist
 Die Frist nach Artikel 19 beträgt zwei Monate seit der Übermittlung des internationalen Recherchenberichts durch die Internationale Recherchenbehörde an das Internationale Büro und an den Anmelder oder 16 Monate seit dem Prioritätsdatum, je
 nachdem welche Frist später abläuft; eine nach Artikel 19 vorgenommene Änderung, die dem Internationalen Büro nach Ablauf der massgebenden Frist zugeht, gilt
 jedoch als am letzten Tag dieser Frist beim Internationalen Büro eingegangen, wenn
-76
-
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
-
-0.232.141.11
-
 sie dem Internationalen Büro vor Abschluss der technischen Vorbereitungen für die
 internationale Veröffentlichung zugeht.
 46.2
@@ -4694,16 +4671,21 @@ Sprache der Änderungen
 Ist die internationale Anmeldung in einer anderen Sprache eingereicht worden als in
 der Sprache, in der sie veröffentlicht wird, so ist jede gemäss Artikel 19 vorgenommene Änderung in der Sprache der Veröffentlichung einzureichen.
 46.4
-
-Erklärung
-
 a)
 
+76
+
+Erklärung
 Die in Artikel 19 Absatz 1 genannte Erklärung ist in der Sprache abzufassen,
 in der die internationale Anmeldung veröffentlicht wird, und darf, falls in
 englischer Sprache abgefasst oder in die englische Sprache übersetzt, nicht
-mehr als 500 Wörter enthalten. Die Erklärung ist in der Überschrift als solche zu kennzeichnen, vorzugsweise mit den Worten «Erklärung nach Artikel 19 Absatz 1» oder einer entsprechenden Angabe in der Sprache der Erklärung.
 
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
+
+0.232.141.11
+
+mehr als 500 Wörter enthalten. Die Erklärung ist in der Überschrift als solche zu kennzeichnen, vorzugsweise mit den Worten «Erklärung nach Artikel 19 Absatz 1» oder einer entsprechenden Angabe in der Sprache der Erklärung.
 b)
 
 Die Erklärung darf keine herabsetzende Äusserung über den internationalen
@@ -4729,12 +4711,6 @@ ii) angibt, welche ursprünglich eingereichten Ansprüche aufgrund der Änderung
 iii) die Grundlage für die Änderungen in der ursprünglich eingereichten
 Anmeldung angibt.
 
-77
-
-0.232.141.11
-
-Gewerblicher Rechtsschutz
-
 Regel 47
 
 Übermittlung an die Bestimmungsämter
@@ -4756,7 +4732,13 @@ b)
 Das Internationale Büro teilt den Bestimmungsämtern unverzüglich alle Änderungen mit, die bei ihm innerhalb der Frist nach Regel 46.1 eingegangen
 sind und in der Übermittlung nach Artikel 20 nicht enthalten waren, und unterrichtet den Anmelder hiervon.
 
-c)15 Das Internationale Büro lässt dem Anmelder unverzüglich nach Ablauf von
+77
+
+0.232.141.11
+
+Gewerblicher Rechtsschutz
+
+c)16 Das Internationale Büro lässt dem Anmelder unverzüglich nach Ablauf von
 28 Monaten nach dem Prioritätsdatum eine Mitteilung zugehen, aus der hervorgeht,
 i) welche Bestimmungsämter verlangt haben, dass die in Artikel 20 vorgesehene Übermittlung gemäss Regel 93bis.1 durchgeführt wird, und zu
 welchem Zeitpunkt die Übermittlung an diese Ämter erfolgt ist;
@@ -4767,8 +4749,24 @@ i) sofern es sich um ein Bestimmungsamt gemäss Absatz c Ziffer i handelt, als N
 ii) sofern es sich um ein Bestimmungsamt gemäss Absatz c Ziffer ii handelt, als Nachweis dafür zu betrachten, dass der Vertragsstaat, für den
 das Amt als Bestimmungsamt handelt, nicht verlangt, dass der Anmelder nach Artikel 22 ein Exemplar der internationalen Anmeldung
 übermittelt.
+d)
 
-15
+Jedes Bestimmungsamt erhält auf Anforderung die internationalen Recherchenberichte und die in Artikel 17 Absatz 2 Buchstabe a genannten Erklärungen zusätzlich auch in der Übersetzung nach Regel 45.1.
+
+e)17 Hat ein Bestimmungsamt vor Ablauf von 28 Monaten nach dem Prioritätsdatum nicht verlangt, dass das Internationale Büro die in Artikel 20 vorgesehene Übermittlung gemäss Regel 93bis.1 durchführt, so wird davon ausgegangen, dass der Vertragsstaat, für den das Amt als Bestimmungsamt
+handelt, dem Internationalen Büro gemäss Regel 49.1 Absatz abis mitgeteilt
+hat, dass er nicht verlangt, dass der Anmelder nach Artikel 22 ein Exemplar
+der internationalen Anmeldung übermittelt.
+47.2
+
+Kopien
+
+Die für die Übermittlung notwendigen Kopien werden vom Internationalen Büro
+hergestellt. Nähere Einzelheiten im Zusammenhang mit den für die Übermittlung
+notwendigen Kopien können in den Verwaltungsvorschriften geregelt werden.
+16
+
+17
 
 78
 
@@ -4782,28 +4780,14 @@ Mitteilungen nach Regel 47.1 Absatz c verschickt werden.
 Beim Internationalen Büro eingegangene Mitteilungen über solche Unvereinbarkeiten
 werden im Blatt und auf der Internetseite der WIPO unter:
 www.wipo.int/pct/de/texts/reservations/res_incomp.html veröffentlicht.
+Anmerkung des Herausgebers: Siehe Fussnote 6.
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
-d)
+47.3
 
 0.232.141.11
-
-Jedes Bestimmungsamt erhält auf Anforderung die internationalen Recherchenberichte und die in Artikel 17 Absatz 2 Buchstabe a genannten Erklärungen zusätzlich auch in der Übersetzung nach Regel 45.1.
-
-e)16 Hat ein Bestimmungsamt vor Ablauf von 28 Monaten nach dem Prioritätsdatum nicht verlangt, dass das Internationale Büro die in Artikel 20 vorgesehene Übermittlung gemäss Regel 93bis.1 durchführt, so wird davon ausgegangen, dass der Vertragsstaat, für den das Amt als Bestimmungsamt
-handelt, dem Internationalen Büro gemäss Regel 49.1 Absatz abis mitgeteilt
-hat, dass er nicht verlangt, dass der Anmelder nach Artikel 22 ein Exemplar
-der internationalen Anmeldung übermittelt.
-47.2
-
-Kopien
-
-Die für die Übermittlung notwendigen Kopien werden vom Internationalen Büro
-hergestellt. Nähere Einzelheiten im Zusammenhang mit den für die Übermittlung
-notwendigen Kopien können in den Verwaltungsvorschriften geregelt werden.
-47.3
 
 Sprachen
 
@@ -4817,11 +4801,10 @@ b)
 Wird die internationale Anmeldung in einer anderen Sprache veröffentlicht
 als derjenigen, in der sie eingereicht wurde, so übermittelt das Internationale
 Büro jedem Bestimmungsamt auf dessen Antrag eine Kopie dieser Anmeldung in der Sprache, in der sie eingereicht wurde.
-
-47.4
-
 Ausdrücklicher Antrag nach Artikel 23 Absatz 2
 vor der internationalen Veröffentlichung
+
+47.4
 
 Stellt der Anmelder vor der internationalen Veröffentlichung der internationalen
 Anmeldung einen ausdrücklichen Antrag nach Artikel 23 Absatz 2 bei einem
@@ -4838,26 +4821,14 @@ Form und Art und Weise
 
 Die Form und die Art und Weise der Veröffentlichung internationaler Anmeldungen
 werden in den Verwaltungsvorschriften festgelegt.
-Inhalt
-
 48.2
 a)
 
-16
-
+Inhalt
 Die Veröffentlichung der internationalen Anmeldung enthält:
 i) eine normierte Titelseite,
 ii) die Beschreibung,
 iii) die Ansprüche,
-
-Anmerkung des Herausgebers: Siehe Fussnote 6.
-
-79
-
-0.232.141.11
-
-Gewerblicher Rechtsschutz
-
 iv) die Zeichnungen falls vorhanden,
 v) vorbehaltlich des Absatzes g den internationalen Recherchenbericht
 oder die Erklärung nach Artikel 17 Absatz 2 Buchstabe a,
@@ -4867,15 +4838,23 @@ Regel 46.4 nicht erfüllt,
 vii) jeden Antrag auf Berichtigung eines offensichtlichen Fehlers, jede Begründung und jede Stellungnahme nach Regel 91.3 Absatz d, sofern der
 Antrag auf Veröffentlichung nach Regel 91.3 Absatz d beim Internationalen Büro vor Abschluss der technischen Vorbereitungen für die internationale Veröffentlichung eingegangen ist,
 viii) die Angaben über hinterlegtes biologisches Material, die nicht nach Regel 13bis zusammen mit der Beschreibung eingereicht worden sind, sowie die Angabe des Datums, an dem diese Angaben beim Internationalen Büro eingegangen sind,
+
+79
+
+0.232.141.11
+
+Gewerblicher Rechtsschutz
+
 ix) jede Angabe betreffend einen Prioritätsanspruch nach Regel 26bis.2 Absatz d,
 x) jede Erklärung nach Regel 4.17 und jede Berichtigung einer solchen
 Erklärung nach Regel 26ter.1, welche vor Ablauf der Frist nach Regel 26ter.1 beim Internationalen Büro eingegangen ist,
 xi) jede Angabe betreffend einen Antrag nach Regel 26bis.3 auf Wiederherstellung des Prioritätsrechts und die Entscheidung des Anmeldeamts
 darüber, einschliesslich Angaben zum Wiederherstellungskriterium, das
 der Entscheidung zugrunde lag.
-b)
 
 80
+
+b)
 
 Die Titelseite enthält vorbehaltlich des Absatzes c:
 i) dem Antragsblatt entnommene und alle anderen in den Verwaltungsvorschriften vorgeschriebenen Angaben,
@@ -4891,18 +4870,13 @@ durch Verweis eines Bestandteils oder Teils nach den Regeln 4.18 und
 Angabe, ob der Anmelder sich für die Zwecke der Regel 20.6 Absatz a
 Ziffer ii auf die Erfüllung der Erfordernisse der Regel 17.1 Absatz a, b
 oder bbis hinsichtlich des Prioritätsbelegs oder auf eine gesondert eingereichte Kopie der betreffenden früheren Anmeldung gestützt hat,
-
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
-
-0.232.141.11
-
 vi) gegebenenfalls eine Angabe, dass die veröffentlichte internationale
 Anmeldung Angaben nach Regel 26bis.2 Absatz d enthält,
 vii) gegebenenfalls eine Angabe, dass die veröffentlichte internationale
 Anmeldung Angaben betreffend einen Antrag nach Regel 26bis.3 auf
 Wiederherstellung des Prioritätsrechts und die Entscheidung des Anmeldeamts darüber enthält,
 viii) gegebenenfalls eine Angabe, dass der Anmelder nach Regel 26bis.3 Absatz f Kopien einer Erklärung oder anderer Nachweise beim Internationalen Büro eingereicht hat.
+
 c)
 
 Ist eine Erklärung nach Artikel 17 Absatz 2 Buchstabe a abgegeben worden,
@@ -4913,6 +4887,11 @@ d)
 Die Abbildung oder Abbildungen, die in Absatz b Ziffer ii erwähnt sind,
 sind gemäss Regel 8.2 auszuwählen. Ihre Wiedergabe auf der Titelseite kann
 in verkleinerter Form erfolgen.
+
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
+
+0.232.141.11
 
 e)
 
@@ -4946,13 +4925,7 @@ gegebenenfalls nach Artikel 19 Absatz 1 abgegebene Erklärung ist ebenfalls
 zu veröffentlichen, sofern das Internationale Büro nicht zu dem Ergebnis
 kommt, dass die Erklärung den Vorschriften der Regel 46.4 nicht entspricht.
 
-81
-
-0.232.141.11
-
-Gewerblicher Rechtsschutz
-
-i)17 Ist die vom Anmeldeamt, der Internationalen Recherchenbehörde oder dem
+i)18 Ist die vom Anmeldeamt, der Internationalen Recherchenbehörde oder dem
 Internationalen Büro erteilte Zustimmung zur Berichtigung eines offensichtlichen Fehlers in der internationalen Anmeldung nach Regel 91.1 beim Internationalen Büro nach Abschluss der technischen Vorbereitungen für die
 internationale Veröffentlichung eingegangen oder wurde gegebenenfalls die
 Zustimmung vom Internationalen Büro nach Abschluss der technischen
@@ -4961,23 +4934,28 @@ Erklärung hinsichtlich aller Berichtigungen zusammen mit den die Berichtigungen
 veröffentlicht.
 j)
 
+18
+
 Ist zum Zeitpunkt des Abschlusses der technischen Vorbereitungen für die
 internationale Veröffentlichung ein Antrag nach Regel 26bis.3 auf Wiederherstellung des Prioritätsrechts anhängig, so muss die veröffentlichte internationale Anmeldung anstatt der Entscheidung des Anmeldeamts über den
+Fassung gemäss der von der PCT-Versammlung am 29. Sept. 2010 angenommenen Änd.,
+in Kraft seit 1. Juli 2011 (AS 2011 4311).
+
+81
+
+0.232.141.11
+
+Gewerblicher Rechtsschutz
+
 Antrag eine Angabe des Inhalts enthalten, dass diese Entscheidung nicht verfügbar war und dass sie, sobald sie verfügbar ist, gesondert veröffentlicht
 wird.
-
 k)
+
+48.3
 
 Ist ein Antrag auf Veröffentlichung nach Regel 91.3 Absatz d beim Internationalen Büro nach Abschluss der technischen Vorbereitungen für die internationale Veröffentlichung eingegangen, so wird der Berichtigungsantrag
 und jede in dieser Regel genannte Begründung oder Stellungnahme unverzüglich nach Erhalt eines solchen Veröffentlichungsantrags veröffentlicht
 und die Titelseite wird neu veröffentlicht.
-
-48.3
-
-17
-
-82
-
 Veröffentlichungssprachen
 
 a)
@@ -5001,15 +4979,7 @@ die mit der Zusammenfassung veröffentlicht werden, sowohl in dieser als
 auch in englischer Sprache veröffentlicht. Die Übersetzungen werden, sofern
 sie nicht vom Anmelder nach Regel 12.3 eingereicht wurden, unter der Verantwortung des Internationalen Büros angefertigt.
 
-Fassung gemäss der von der PCT-Versammlung am 29. Sept. 2010 angenommenen Änd.,
-in Kraft seit 1. Juli 2011 (AS 2011 4311).
-
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
-
 48.4
-
-0.232.141.11
 
 Vorzeitige Veröffentlichung auf Antrag des Anmelders
 
@@ -5033,6 +5003,13 @@ Unterrichtung über die nationale Veröffentlichung
 
 Richtet sich die Veröffentlichung der internationalen Anmeldung durch das Internationale Büro nach Artikel 64 Absatz 3 Buchstabe c Ziffer ii, so hat das betreffende
 nationale Amt das Internationale Büro unverzüglich nach Vornahme der in jener
+82
+
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
+
+0.232.141.11
+
 Vorschrift genannten nationalen Veröffentlichung über die Tatsache der Veröffentlichung zu unterrichten.
 48.6
 
@@ -5070,12 +5047,6 @@ Internationale Büro über
 i) die Sprachen, aus denen, und die Sprache, in die eine Übersetzung verlangt wird,
 ii) die Höhe der nationalen Gebühr.
 
-83
-
-0.232.141.11
-
-Gewerblicher Rechtsschutz
-
 abis) Jeder Vertragsstaat, der vom Anmelder die Übermittlung eines Exemplars
 der internationalen Anmeldung nach Artikel 22 nicht verlangt, auch wenn
 das Internationale Büro bis zum Ablauf der gemäss Artikel 22 massgebenden Frist ein Exemplar der internationalen Anmeldung nicht nach Regel 47
@@ -5095,9 +5066,16 @@ c)
 unverzüglich im Blatt veröffentlicht. Hat die Änderung zum Inhalt, dass eine
 Übersetzung in eine vor der Änderung nicht geforderte Sprache erforderlich
 wird, so wird die Änderung nur für solche internationale Anmeldungen
-wirksam, die später als zwei Monate nach der Veröffentlichung der Mitteilung im Blatt eingereicht worden sind. Für die übrigen Fälle bestimmt der
-Vertragsstaat den Zeitpunkt, in dem die Änderung wirksam wird.
+wirksam, die später als zwei Monate nach der Veröffentlichung der Mittei-
 
+83
+
+0.232.141.11
+
+Gewerblicher Rechtsschutz
+
+lung im Blatt eingereicht worden sind. Für die übrigen Fälle bestimmt der
+Vertragsstaat den Zeitpunkt, in dem die Änderung wirksam wird.
 49.2
 
 Sprachen
@@ -5121,35 +5099,41 @@ Verwendung eines nationalen Formblatts
 Vom Anmelder kann nicht verlangt werden, für die Vornahme der in Artikel 22
 vorgesehenen Handlungen ein nationales Formblatt zu verwenden.
 49.5
-a)
-
-84
 
 Inhalt und äussere Form der Übersetzung
+
+a)
+
 Für die Zwecke des Artikels 22 hat die Übersetzung der internationalen Anmeldung die Beschreibung (vorbehaltlich des Absatzes abis), die Patentansprüche, gegebenenfalls Textbestandteile der Zeichnungen und die Zusammenfassung zu umfassen. Auf Verlangen des Bestimmungsamts muss die
 Übersetzung vorbehaltlich der Absätze b, cbis und e ferner
-
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
-
-0.232.141.11
-
 i) den Antrag,
-ii)18 falls die Ansprüche nach Artikel 19 geändert worden sind, die Ansprüche in der ursprünglich eingereichten und der geänderten Fassung (die
+ii)19 falls die Ansprüche nach Artikel 19 geändert worden sind, die Ansprüche in der ursprünglich eingereichten und der geänderten Fassung (die
 geänderten Ansprüche sind in Form einer Übersetzung des vollständigen, nach Regel 46.5 Absatz a eingereichten Satzes der Ansprüche vorzulegen, die alle ursprünglich eingereichten Ansprüche ersetzen) und
 iii) als Anlage eine Kopie der Zeichnungen enthalten.
+
 abis) Kein Bestimmungsamt darf vom Anmelder die Einreichung einer Übersetzung von im Sequenzprotokollteil der Beschreibung enthaltenen Textbestandteilen verlangen, wenn dieser Sequenzprotokollteil der Regel 12.1 Absatz d und die Beschreibung der Regel 5.2 Absatz b entspricht.
 b)
+
+19
+
+84
 
 Jedes Bestimmungsamt, das eine Übersetzung des Antrags verlangt, stellt
 den Anmeldern kostenlos Exemplare des Antragsformblatts in der Sprache
 der Übersetzung zur Verfügung. Form und Inhalt des Antragsformblatts in
 der Sprache der Übersetzung dürfen sich von denen des Antrags nach den
+
+Fassung gemäss Änd. vom 29. Sept. 2010, von der Versammlung des Verbands angenommenen und in Kraft seit 1. Juli 2011 (AS 2011 4311).
+
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
+
+0.232.141.11
+
 Regeln 3 und 4 nicht unterscheiden; so darf das Antragsformblatt in der
 Sprache der Übersetzung insbesondere keine Angaben verlangen, die nicht
 im Antrag in der eingereichten Fassung enthalten sind. Die Verwendung des
 Antragsformblatts in der Sprache der Übersetzung ist fakultativ.
-
 c)
 
 Hat der Anmelder keine Übersetzung der Erklärung nach Artikel 19 Absatz 1 eingereicht, so kann das Bestimmungsamt die Erklärung ausser Betracht lassen.
@@ -5162,22 +5146,8 @@ Frist eingereicht, so kann das Bestimmungsamt Ansprüche, für die keine
 Übersetzung vorliegt, unberücksichtigt lassen oder die internationale Anmeldung als zurückgenommen betrachten.
 d)
 
-18
-
 Enthält eine Zeichnung Textbestandteile, so ist die Übersetzung dieses Textes entweder in Form einer Kopie der Originalzeichnung, in der die Übersetzung über den Originaltext geklebt ist, oder in Form einer neu ausgeführten
 Zeichnung einzureichen.
-
-Fassung gemäss Änd. vom 29. Sept. 2010, von der Versammlung des Verbands angenommenen und in Kraft seit 1. Juli 2011 (AS 2011 4311).
-
-85
-
-0.232.141.11
-
-19
-
-86
-
-Gewerblicher Rechtsschutz
 
 e)
 
@@ -5204,6 +5174,12 @@ i)
 
 Das Internationale Büro veröffentlicht im Blatt Auskünfte über die Anforderungen und die Praxis der Bestimmungsämter nach Absatz a Satz 2.
 
+85
+
+0.232.141.11
+
+Gewerblicher Rechtsschutz
+
 j)
 
 Kein Bestimmungsamt darf verlangen, dass die Übersetzung der internationalen Anmeldung anderen als den für die internationale Anmeldung in der
@@ -5217,20 +5193,12 @@ Bezeichnung zu enthalten.
 l)
 
 Ist Absatz cbis oder Absatz k am 12. Juli 1991 nicht mit dem vom Bestimmungsamt anzuwendenden nationalen Recht vereinbar, so gilt der betreffende Absatz für das Bestimmungsamt nicht, solange diese Unvereinbarkeit besteht, sofern dieses Amt das Internationale Büro bis zum 31. Dezember 1991
-davon unterrichtet. Diese Mitteilung wird vom Internationalen Büro unverzüglich im Blatt veröffentlicht.19
-
-Anmerkung des Herausgebers: Diese Information wird auch auf der Internetseite der
-WIPO unter www.wipo.int/pct/de/texts/reservations/res_incomp.html veröffentlicht.
-
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
-
-0.232.141.11
+davon unterrichtet. Diese Mitteilung wird vom Internationalen Büro unverzüglich im Blatt veröffentlicht.20
 
 49.6
 
 Wiedereinsetzung nach Versäumung der Vornahme der Handlungen
-nach Artikel 2220
+nach Artikel 2221
 
 a)
 
@@ -5246,12 +5214,43 @@ b)
 
 Innerhalb der zuerst endenden der nachfolgend genannten Fristen ist der Antrag nach Absatz a beim Bestimmungsamt zu stellen und sind die in Artikel
 22 genannten Handlungen vorzunehmen:
-i) zwei Monate nach dem Zeitpunkt, zu dem der Grund für die Versäumung der nach Artikel 22 anwendbaren Frist weggefallen ist, oder
-ii) 12 Monate nach dem Zeitpunkt des Ablaufs der nach Artikel 22 anwendbaren Frist,
-jedoch mit der Massgabe, dass der Anmelder den Antrag bis zu einem späteren Zeitpunkt stellen kann, soweit dies nach dem vom Bestimmungsamt anzuwendenden nationalen Recht zugelassen ist.
 
 20
+21
 
+86
+
+Anmerkung des Herausgebers: Diese Information wird auch auf der Internetseite der
+WIPO unter www.wipo.int/pct/de/texts/reservations/res_incomp.html veröffentlicht.
+Anmerkung des Herausgebers: Regel 49.6 Absätze a–e finden keine Anwendung auf
+internationale Anmeldungen, deren internationales Anmeldedatum vor dem 1. Jan. 2003
+liegt, mit folgender Massgabe:
+i)
+diese Absätze finden, vorbehaltlich der Ziffer iii, Anwendung auf internationale
+Anmeldungen, deren internationales Anmeldedatum vor dem 1. Jan. 2003 liegt und für
+welche die Frist nach Art. 22 am 1. Jan. 2003 oder später abläuft;
+ii) soweit diese Absätze aufgrund von Regel 76.5 Anwendung finden, findet die letztere Regel, vorbehaltlich der Ziffer iii, auf internationale Anmeldungen, deren internationales Anmeldedatum vor dem 1. Jan. 2003 liegt und für welche die Frist nach Art. 39 Abs. 1
+am oder nach dem 1. Jan. 2003 abläuft, Anwendung;
+iii) hat ein Bestimmungsamt dem Internationalen Büro nach Regel 49.6 Absatz f mitgeteilt, dass Absätze a–e dieser Regel mit dem von diesem Amt anzuwendenden nationalen
+Recht nicht vereinbar sind, so finden die Ziffern i und ii dieses Absatzes hinsichtlich dieses Amts Anwendung, jedoch ist jede Bezugnahme auf das Datum vom 1. Jan. 2003 in
+diesen Ziffern als Bezugnahme auf das Datum des Inkrafttretens von Regel 49.6 Absatz
+a–e hinsichtlich dieses Amts zu verstehen.
+Beim Internationalen Büro eingegangene Mitteilungen über solche Unvereinbarkeiten
+werden im Blatt und auf der Internetseite der WIPO unter
+www.wipo.int/pct/de/texts/reservations/res_incomp.html veröffentlicht.
+
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
+
+i)
+ii)
+
+0.232.141.11
+
+zwei Monate nach dem Zeitpunkt, zu dem der Grund für die Versäumung der nach Artikel 22 anwendbaren Frist weggefallen ist, oder
+12 Monate nach dem Zeitpunkt des Ablaufs der nach Artikel 22 anwendbaren Frist,
+
+jedoch mit der Massgabe, dass der Anmelder den Antrag bis zu einem späteren Zeitpunkt stellen kann, soweit dies nach dem vom Bestimmungsamt anzuwendenden nationalen Recht zugelassen ist.
 c)
 
 Der Antrag nach Absatz a muss die Gründe für die Versäumung der der nach
@@ -5261,32 +5260,7 @@ d)
 
 Das von dem Bestimmungsamt anzuwendende nationale Recht kann verlangen,
 i) dass für den Antrag nach Absatz a eine Gebühr entrichtet wird;
-
-Anmerkung des Herausgebers: Regel 49.6 Absätze a–e finden keine Anwendung auf
-internationale Anmeldungen, deren internationales Anmeldedatum vor dem 1. Jan. 2003
-liegt, mit folgender Massgabe:
-i) diese Absätze finden, vorbehaltlich der Ziffer iii, Anwendung auf internationale
-Anmeldungen, deren internationales Anmeldedatum vor dem 1. Jan. 2003 liegt und
-für welche die Frist nach Art. 22 am 1. Jan. 2003 oder später abläuft;
-ii) soweit diese Absätze aufgrund von Regel 76.5 Anwendung finden, findet die letztere
-Regel, vorbehaltlich der Ziffer iii, auf internationale Anmeldungen, deren internationales Anmeldedatum vor dem 1. Jan. 2003 liegt und für welche die Frist nach Art. 39
-Abs. 1 am oder nach dem 1. Jan. 2003 abläuft, Anwendung;
-iii) hat ein Bestimmungsamt dem Internationalen Büro nach Regel 49.6 Absatz f mitgeteilt, dass Absätze a–e dieser Regel mit dem von diesem Amt anzuwendenden nationalen Recht nicht vereinbar sind, so finden die Ziffern i und ii dieses Absatzes
-hinsichtlich dieses Amts Anwendung, jedoch ist jede Bezugnahme auf das Datum
-vom 1. Jan. 2003 in diesen Ziffern als Bezugnahme auf das Datum des Inkrafttretens
-von Regel 49.6 Absatz a–e hinsichtlich dieses Amts zu verstehen.
-Beim Internationalen Büro eingegangene Mitteilungen über solche Unvereinbarkeiten
-werden im Blatt und auf der Internetseite der WIPO unter
-www.wipo.int/pct/de/texts/reservations/res_incomp.html veröffentlicht.
-
-87
-
-0.232.141.11
-ii)
-
-Gewerblicher Rechtsschutz
-
-dass eine Erklärung oder andere Nachweise zum Beleg der in Absatz c
+ii) dass eine Erklärung oder andere Nachweise zum Beleg der in Absatz c
 genannten Gründe eingereicht werden.
 
 e)
@@ -5300,7 +5274,7 @@ f)
 
 Sind die Absätze a–e am 1. Oktober 2002 nicht mit dem vom Bestimmungsamt anzuwendenden nationalen Recht vereinbar, so gelten diese Absätze
 für dieses Bestimmungsamt nicht, solange diese Unvereinbarkeit besteht, sofern dieses Amt das Internationale Büro bis zum 1. Januar 2003 davon unterrichtet. Die Mitteilung wird vom Internationalen Büro unverzüglich im Blatt
-veröffentlicht.21
+veröffentlicht.22
 
 Regel 49bis
 
@@ -5311,9 +5285,7 @@ für die Zwecke des nationalen Verfahrens
 
 Wahl bestimmter Schutzrechtsarten
 
-21
-
-88
+22
 
 a)
 
@@ -5327,9 +5299,18 @@ Wünscht der Anmelder, dass die internationale Anmeldung in einem Bestimmungssta
 mehrerer in Artikel 43 genannter Schutzrechtsarten behandelt wird, so hat er
 dies, wenn er die in Artikel 22 genannten Handlungen vornimmt, dem
 Bestimmungsamt anzugeben, gegebenenfalls mit der Angabe, um welche
+
+Anmerkung des Herausgebers: Diese Information wird auch auf der Internetseite der
+WIPO unter www.wipo.int/pct/de/texts/reservations/res_incomp.html veröffentlicht.
+
+87
+
+0.232.141.11
+
+Gewerblicher Rechtsschutz
+
 Schutzrechtsart in erster Linie und um welche Schutzrechtsart hilfsweise
 nachgesucht wird.
-
 c)
 
 Wünscht der Anmelder in den in den Absätzen a und b genannten Fällen,
@@ -5342,15 +5323,7 @@ d)
 Wünscht der Anmelder, dass die internationale Anmeldung in einem Bestimmungsstaat als eine Fortsetzung oder Teilfortsetzung einer früheren
 Anmeldung behandelt wird, so hat er dies, wenn er die in Artikel 22 genannten Handlungen vornimmt, dem Bestimmungsamt mitzuteilen und die einschlägige Hauptanmeldung anzugeben.
 
-Anmerkung des Herausgebers: Diese Information wird auch auf der Internetseite der
-WIPO unter www.wipo.int/pct/de/texts/reservations/res_incomp.html veröffentlicht.
-
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
-
 e)
-
-0.232.141.11
 
 Macht der Anmelder, wenn er die in Artikel 22 genannten Handlungen vornimmt, keine ausdrückliche Angabe nach Absatz a, entspricht jedoch die in
 Artikel 22 genannte und vom Anmelder gezahlte nationale Gebühr der nationalen Gebühr für eine bestimmte Schutzrechtsart, so gilt die Zahlung dieser
@@ -5389,6 +5362,11 @@ Hat das Anmeldeamt ein Prioritätsrecht nach Regel 26bis.3 wiederhergestellt
 aufgrund seiner Feststellung, dass das Versäumnis, die internationale Anmeldung innerhalb der Prioritätsfrist einzureichen, trotz Beachtung der nach
 den gegebenen Umständen gebotenen Sorgfalt erfolgt ist, so hat diese Wiederherstellung vorbehaltlich des Absatzes c Wirkung in jedem Bestimmungsstaat.
 
+88
+
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
+
 b)
 
 Hat das Anmeldeamt ein Prioritätsrecht nach Regel 26bis.3 wiederhergestellt
@@ -5402,14 +5380,9 @@ Eine Entscheidung des Anmeldeamts über die Wiederherstellung eines Prioritätsr
 Organ dieses Bestimmungsstaats oder ein anderes für diesen Bestimmungsstaat handelndes Organ feststellt, dass ein Erfordernis nach Regel 26bis.3
 Absatz a, b Ziffer i oder c nicht erfüllt war, wobei die im beim Anmeldeamt
 nach Regel 26bis.3 Absatz a eingereichten Antrag angegebenen Gründe und
-89
-
-0.232.141.11
-
-Gewerblicher Rechtsschutz
-
 jede Erklärung oder andere Nachweise, die beim Anmeldeamt nach Regel
 26bis.3 Absatz b Ziffer iii eingereicht worden sind zu berücksichtigen sind.
+
 d)
 
 Ein Bestimmungsamt darf die Entscheidung des Anmeldeamts nur überprüfen, wenn es berechtigte Zweifel daran hat, dass ein in Absatz c genanntes
@@ -5435,15 +5408,29 @@ g)
 Sind die Absätze a–d am 5. Oktober 2005 nicht mit dem vom Bestimmungsamt anzuwendenden nationalen Recht vereinbar, so gelten diese Absätze
 für dieses Amt nicht, solange diese Unvereinbarkeit besteht, sofern dieses
 Amt das Internationale Büro bis zum 5. April 2006 davon unterrichtet. Diese
-Mitteilung wird vom Internationalen Büro unverzüglich im Blatt veröffentlicht.22
+Mitteilung wird vom Internationalen Büro unverzüglich im Blatt veröffentlicht.23
 
 49ter.2
 a)
+
+23
+
+0.232.141.11
 
 Wiederherstellung des Prioritätsrechts durch das Bestimmungsamt
 Beansprucht die internationale Anmeldung die Priorität einer früheren Anmeldung und liegt das internationale Anmeldedatum nach dem Datum, an
 dem die Prioritätsfrist abgelaufen ist, aber innerhalb einer Frist von zwei
 Monaten seit diesem Datum, so stellt das Bestimmungsamt auf Antrag des
+
+Anmerkung des Herausgebers: Diese Information wird auch auf der Internetseite der
+WIPO unter www.wipo.int/pct/de/texts/reservations/res_incomp.html veröffentlicht.
+
+89
+
+0.232.141.11
+
+Gewerblicher Rechtsschutz
+
 Anmelders nach Absatz b das Prioritätsrecht wieder her, sofern das Amt
 feststellt, dass ein von ihm angewendetes Kriterium («Wiederherstellungskriterium») erfüllt ist, nämlich, dass das Versäumnis, die internationale Anmeldung innerhalb der Prioritätsfrist einzureichen,
 i) trotz Beachtung der nach den gegebenen Umständen gebotenen Sorgfalt
@@ -5452,30 +5439,15 @@ ii) unbeabsichtigt war.
 Jedes Bestimmungsamt hat mindestens eines dieser Kriterien anzuwenden
 und kann beide anwenden.
 
-b)
-
-22
-
 90
+
+b)
 
 Ein Antrag nach Absatz a muss:
 i) innerhalb einer Frist von einem Monat ab der nach Artikel 22 anwendbaren Frist beim Bestimmungsamt eingereicht werden,
-
-Anmerkung des Herausgebers: Diese Information wird auch auf der Internetseite der
-WIPO unter www.wipo.int/pct/de/texts/reservations/res_incomp.html veröffentlicht.
-
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
-
-0.232.141.11
-
-ii)
-
-die Gründe für das Versäumnis, die internationale Anmeldung innerhalb der Prioritätsfrist einzureichen, darlegen und vorzugsweise eine
+ii) die Gründe für das Versäumnis, die internationale Anmeldung innerhalb der Prioritätsfrist einzureichen, darlegen und vorzugsweise eine
 Erklärung oder andere Nachweise nach Absatz c enthalten,
 iii) gegebenenfalls zusammen mit der nach Absatz d erforderlichen Gebühr für den Antrag auf Wiederherstellung eingereicht werden.
-
-23
 
 c)
 
@@ -5508,20 +5480,16 @@ Jedes Bestimmungsamt unterrichtet das Internationale Büro über die von
 ihm angewandten Wiederherstellungskriterien und gegebenenfalls über das
 von ihm nach Absatz f anzuwendende nationale Recht sowie über jede diesbezügliche nachträgliche Änderung. Diese Mitteilung wird vom Internationalen Büro unverzüglich im Blatt veröffentlicht.
 
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
+
 h)
-
-Sind die Absätze a–g am 5. Oktober 2005 nicht mit dem vom Bestimmungsamt anzuwendenden nationalen Recht vereinbar, so gelten diese Absätze
-für dieses Amt nicht, solange sie nicht mit diesem Recht vereinbar sind, sofern dieses Amt das Internationale Büro bis zum 5. April 2006 davon unterrichtet. Diese Mitteilung wird vom Internationalen Büro unverzüglich im
-Blatt veröffentlicht.23
-
-Anmerkung des Herausgebers: Diese Information wird auch auf der Internetseite der
-WIPO unter www.wipo.int/pct/de/texts/reservations/res_incomp.html veröffentlicht.
-
-91
 
 0.232.141.11
 
-Gewerblicher Rechtsschutz
+Sind die Absätze a–g am 5. Oktober 2005 nicht mit dem vom Bestimmungsamt anzuwendenden nationalen Recht vereinbar, so gelten diese Absätze
+für dieses Amt nicht, solange sie nicht mit diesem Recht vereinbar sind, sofern dieses Amt das Internationale Büro bis zum 5. April 2006 davon unterrichtet. Diese Mitteilung wird vom Internationalen Büro unverzüglich im
+Blatt veröffentlicht.24
 
 Regel 50
 
@@ -5563,16 +5531,28 @@ Frist zur Stellung des Antrags auf Übersendung von Kopien
 
 Die Frist nach Artikel 25 Absatz 1 Buchstabe c beträgt zwei Monate und beginnt mit
 dem Zeitpunkt der Mitteilung an den Anmelder nach Regel 20.4 Ziffer i, 24.2 Absatz c oder 29.1 Ziffer ii.
-Kopie der Mitteilung
-
 51.2
+
+Kopie der Mitteilung
 
 Beantragt der Anmelder, der eine negative Feststellung nach Artikel 11 Absatz 1
 erhalten hat, beim Internationalen Büro nach Artikel 25 Absatz 1 Kopien aus den
 Akten der vorgeblichen internationalen Anmeldung einem der Ämter zuzuschicken,
 die er versucht hat, als Bestimmungsämter zu benennen, so hat er mit dem Antrag
 eine Kopie der Nachricht nach Regel 20.4 Ziffer i zu übersenden.
+
+24
+
+Anmerkung des Herausgebers: Diese Information wird auch auf der Internetseite der
+WIPO unter www.wipo.int/pct/de/texts/reservations/res_incomp.html veröffentlicht.
+
+91
+
+0.232.141.11
+
 51.3
+
+Gewerblicher Rechtsschutz
 
 Frist zur Zahlung der nationalen Gebühr und zur Vorlegung einer
 Übersetzung
@@ -5587,27 +5567,21 @@ Nach Artikel 27 zulässige nationale Erfordernisse
 
 Zulässige nationale Erfordernisse
 
-a)
+25
 
 92
+
+a)
 
 Vorbehaltlich der Regel 51bis.2 kann das für das Bestimmungsamt geltende
 nationale Recht gemäss Artikel 27 vom Anmelder verlangen, insbesondere
 Folgendes zu übermitteln:
 i) Unterlagen über die Identität des Erfinders,
-
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
-
-0.232.141.11
-
-ii)
-
-Unterlagen über die Berechtigung des Anmelders, ein Patent zu beantragen oder zu erhalten,
+ii) Unterlagen über die Berechtigung des Anmelders, ein Patent zu beantragen oder zu erhalten,
 iii) Unterlagen zum Nachweis der Berechtigung des Anmelders, die Priorität einer früheren Anmeldung zu beanspruchen, wenn der Anmelder
 nicht die frühere Anmeldung eingereicht hat, oder sich der Name des
 Anmelders nach Einreichung der früheren Anmeldung geändert hat,
-iv)24 wenn die internationale Anmeldung einen Staat bestimmt, dessen nationales Recht am 9. Oktober 2012 die Übermittlung einer eidesstattlichen Versicherung oder einer Erfindererklärung verlangt, Unterlagen,
+iv)25 wenn die internationale Anmeldung einen Staat bestimmt, dessen nationales Recht am 9. Oktober 2012 die Übermittlung einer eidesstattlichen Versicherung oder einer Erfindererklärung verlangt, Unterlagen,
 die eine eidesstattliche Versicherung oder eine Erfindererklärung enthalten,
 v) Nachweise über unschädliche Offenbarungen oder Ausnahmen von der
 Neuheitsschädlichkeit, wie zum Beispiel Offenbarungen, die auf einen
@@ -5616,8 +5590,6 @@ vi) die Bestätigung der internationalen Anmeldung durch die Unterschrift
 eines für den Bestimmungsstaat angegebenen Anmelders, der den Antrag nicht unterzeichnet hat,
 vii) fehlende, nach Regel 4.5 Absatz a Ziffern ii und iii erforderliche Angaben in bezug auf einen Anmelder für den Bestimmungsstaat.
 
-24
-
 b)
 
 Das für das Bestimmungsamt geltende nationale Recht kann gemäss Artikel 27 Absatz 7 vorschreiben, dass
@@ -5625,6 +5597,16 @@ i) der Anmelder durch einen zur Vertretung vor diesem Amt befugten
 Anwalt vertreten ist oder für den Empfang von Mitteilungen eine Anschrift in dem Bestimmungsstaat angibt,
 ii) der Anwalt, der den Anmelder gegebenenfalls vertritt, vom Anmelder
 ordnungsgemäss bestellt ist.
+
+Fassung gemäss der von der PCT-Versammlung am 9. Okt. 2012 angenommenen Änd.,
+in Kraft seit 1. Jan. 2013 (AS 2013 823).
+
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
+
+26
+
+0.232.141.11
 
 c)
 
@@ -5637,15 +5619,6 @@ Das für ein Bestimmungsamt geltende nationale Recht kann gemäss Artikel 27 Abs
 i) vom Anmelder oder Übersetzer der internationalen Anmeldung dahingehend bestätigt wird, dass die Übersetzung nach seinem besten Wissen
 vollständig und richtig ist,
 ii) durch eine amtlich befugte Einrichtung oder einen vereidigten Übersetzer beglaubigt wird, jedoch nur, sofern das Bestimmungsamt berechtigte Zweifel an der Richtigkeit der Übersetzung hat.
-
-Fassung gemäss der von der PCT-Versammlung am 9. Okt. 2012 angenommenen Änd.,
-in Kraft seit 1. Jan. 2013 (AS 2013 823).
-
-93
-
-0.232.141.11
-
-Gewerblicher Rechtsschutz
 
 e)
 
@@ -5666,9 +5639,18 @@ f)
 Ist der Vorbehalt des Absatzes e am 17. März 2000 nicht mit dem vom
 Bestimmungsamt anzuwendenden nationalen Recht vereinbar, so gilt dieser
 Vorbehalt für das Bestimmungsamt nicht, solange diese Unvereinbarkeit besteht, sofern dieses Amt das Internationale Büro bis zum 30. November 2000
-davon unterrichtet. Diese Mitteilung wird vom Internationalen Büro unverzüglich im Blatt veröffentlicht.25
+davon unterrichtet. Diese Mitteilung wird vom Internationalen Büro unverzüglich im Blatt veröffentlicht.26
 
-51bis.226
+Anmerkung des Herausgebers: Diese Information wird auch auf der Internetseite der
+WIPO unter www.wipo.int/pct/de/texts/reservations/res_incomp.html veröffentlicht.
+
+93
+
+0.232.141.11
+
+51bis.227
+
+Gewerblicher Rechtsschutz
 
 Umstände, unter denen Unterlagen oder Nachweise nicht verlangt
 werden dürfen
@@ -5687,27 +5669,17 @@ ii)
 der Berechtigung des Anmelders, zum Zeitpunkt des Anmeldedatums, ein
 Patent zu beantragen und zu erhalten (Regel 51bis.1 Absatz a Ziffer ii), sofern eine entsprechende Erklärung nach Regel 4.17 Ziffer ii im Antrag enthalten ist oder unmittelbar beim Bestimmungsamt eingereicht wird
 
-iii) der Berechtigung des Anmelders, zum Zeitpunkt des internationalen Anmeldedatums, die Priorität einer früheren Anmeldung zu beanspruchen (Regel 51bis.1 Bst. a Ziff. iii), sofern eine solche Erklärung nach Regel 4.17 Zif25
-26
-
-94
-
-Anmerkung des Herausgebers: Diese Information wird auch auf der Internetseite der
-WIPO unter www.wipo.int/pct/de/texts/reservations/res_incomp.html veröffentlicht.
-Fassung gemäss der von der PCT-Versammlung am 9. Okt. 2012 angenommenen Änd.,
-in Kraft seit 1. Jan. 2013 (AS 2013 823).
-
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
-
-0.232.141.11
-
-fer iii im Antrag enthalten ist oder unmittelbar beim Bestimmungsamt eingereicht wird;
+iii) der Berechtigung des Anmelders, zum Zeitpunkt des internationalen Anmeldedatums, die Priorität einer früheren Anmeldung zu beanspruchen (Regel 51bis.1 Bst. a Ziff. iii), sofern eine solche Erklärung nach Regel 4.17 Ziffer iii im Antrag enthalten ist oder unmittelbar beim Bestimmungsamt
+eingereicht wird;
 iv) der eidesstattlichen Versicherung oder der Erfindererklärung (Regel 51bis.1
 Bst. a Ziff. iv), sofern gemäss Regel 4.17 Ziffer iv eine Erfindererklärung im
 Antrag enthalten ist oder unmittelbar beim Bestimmungsamt eingereicht
 wird.
 51bis.3
+
+27
+
+94
 
 Gelegenheit, nationale Erfordernisse zu erfüllen
 
@@ -5726,13 +5698,21 @@ Ist ein Erfordernis des für das Bestimmungsamt geltenden nationalen
 Rechts, das das Bestimmungsamt gemäss Artikel 27 Absatz 6 oder 7 anwenden kann, nicht bereits innerhalb der für die Erfüllung der Erfordernisse
 nach Artikel 22 geltenden Frist erfüllt, so muss dem Anmelder die Möglichkeit eingeräumt werden, dies nach Ablauf dieser Frist nachzuholen.
 
+Fassung gemäss der von der PCT-Versammlung am 9. Okt. 2012 angenommenen Änd.,
+in Kraft seit 1. Jan. 2013 (AS 2013 823).
+
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
+
 c)
+
+0.232.141.11
 
 Ist Absatz a am 17. März 2000 hinsichtlich der in diesem Absatz bestimmten
 Frist nicht mit dem vom Bestimmungsamt anzuwendenden nationalen Recht
 vereinbar, so gilt dieser Absatz hinsichtlich dieser Frist für dieses Bestimmungsamt nicht, solange diese Unvereinbarkeit besteht, sofern dieses Amt
 das Internationale Büro bis zum 30. November 2000 davon unterrichtet.
-Diese Mitteilung wird vom Internationalen Büro unverzüglich im Blatt veröffentlicht.27
+Diese Mitteilung wird vom Internationalen Büro unverzüglich im Blatt veröffentlicht.28
 
 Regel 52
 
@@ -5745,22 +5725,11 @@ Frist
 
 a)
 
-27
-
 In einem Bestimmungsstaat, in dem die Bearbeitung oder die Prüfung ohne
 besonderen Antrag beginnt, kann der Anmelder das Recht aus Artikel 28 innerhalb eines Monats, nachdem die Erfordernisse nach Artikel 22 erfüllt
 sind, ausüben; ist die Übermittlung nach Regel 47.1 bei Ablauf der nach Artikel 22 anwendbaren Frist noch nicht erfolgt, so darf er das Recht nicht später als vier Monate nach Ablauf der Frist ausüben. In jedem Fall kann der
-
-Anmerkung des Herausgebers: Diese Information wird auch auf der Internetseite der
-WIPO unter www.wipo.int/pct/de/texts/reservations/res_incomp.html veröffentlicht.
-
-95
-
-0.232.141.11
-
-Gewerblicher Rechtsschutz
-
 Anmelder das Recht zu einem späteren Zeitpunkt ausüben, wenn das nationale Recht des Staates dies zulässt.
+
 b)
 
 In einem Bestimmungsstaat, in dem die Prüfung nach dem nationalen Recht
@@ -5781,19 +5750,27 @@ Formblatt
 
 a)
 
+28
+
 Der Antrag ist auf einem gedruckten Formblatt zu stellen oder als Computerausdruck einzureichen. Die Gestaltung des vorgedruckten Formblatts und
 eines als Computerausdruck eingereichten Antrags wird durch die Verwaltungsvorschriften vorgeschrieben.
 
+Anmerkung des Herausgebers: Diese Information wird auch auf der Internetseite der
+WIPO unter www.wipo.int/pct/de/texts/reservations/res_incomp.html veröffentlicht.
+
+95
+
+0.232.141.11
 b)
+
+Gewerblicher Rechtsschutz
 
 Vorgedruckte Antragsformblätter werden vom Anmeldeamt oder von der
 mit der internationalen vorläufigen Prüfung beauftragten Behörde kostenlos
 zur Verfügung gestellt.
-
-53.2
-
 Inhalt
 
+53.2
 a)
 
 Der Antrag muss enthalten:
@@ -5816,29 +5793,21 @@ Zusammenarbeit auf dem Gebiet des Patentwesens: Der Unterzeichnete beantragt,
 dass für die unten näher bezeichnete internationale Anmeldung die internationale
 vorläufige Prüfung nach dem Vertrag über die internationale Zusammenarbeit auf
 dem Gebiet des Patentwesens durchgeführt wird.»
-
-96
-
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
-
 53.4
-
-0.232.141.11
 
 Anmelder
 
 Für die Angaben über den Anmelder sind die Regeln 4.4 und 4.16 anzuwenden;
 Regel 4.5 ist entsprechend anzuwenden.
-Anwalt oder gemeinsamer Vertreter
-
 53.5
+
+Anwalt oder gemeinsamer Vertreter
 
 Ist ein Anwalt oder gemeinsamer Vertreter bestellt, so ist dies im Antrag anzugeben.
 Die Regeln 4.4 und 4.16 sind anzuwenden; Regel 4.7 ist entsprechend anzuwenden.
-53.6
-
 Kennzeichnung der internationalen Anmeldung
+
+53.6
 
 Die internationale Anmeldung soll durch den Namen und die Anschrift des Anmelders, die Bezeichnung der Erfindung, das internationale Anmeldedatum (falls dem
 Anmelder bekannt) und das internationale Aktenzeichen oder, sofern dieses dem
@@ -5849,22 +5818,31 @@ Benennung von Staaten als ausgewählte Staaten
 
 Mit der Einreichung eines Antrags werden alle Vertragsstaaten, die bestimmt sind
 und für die Kapitel II des Vertrags verbindlich ist, als ausgewählte Staaten benannt.
-53.828
+53.829
 
 Unterschrift
 
 Der Antrag ist vom Anmelder oder, bei mehreren Anmeldern, von allen antragstellenden Anmeldern zu unterzeichnen.
+29
+
+96
+
+Fassung gemäss der von der PCT-Versammlung am 9. Okt. 2012 angenommenen Änd.,
+in Kraft seit 1. Jan. 2013 (AS 2013 823).
+
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
+
 53.9
 
-28
-29
+0.232.141.11
 
 Erklärung betreffend Änderungen
 
 a)
 
 Sind Änderungen nach Artikel 19 vorgenommen worden, so hat der Anmelder in der Erklärung betreffend Änderungen anzugeben, ob diese Änderungen für die Zwecke der internationalen vorläufigen Prüfung:
-i)29 berücksichtigt werden sollen, in diesem Fall ist eine Kopie der Änderungen und des nach Regel 46.5 Absatz b erforderlichen Begleitschreibens vorzugsweise zusammen mit dem Antrag einzureichen; oder
+i)30 berücksichtigt werden sollen, in diesem Fall ist eine Kopie der Änderungen und des nach Regel 46.5 Absatz b erforderlichen Begleitschreibens vorzugsweise zusammen mit dem Antrag einzureichen; oder
 ii) aufgrund einer Änderung nach Artikel 34 als überholt gelten sollen.
 
 b)
@@ -5877,17 +5855,6 @@ soll, falls die mit der internationalen vorläufigen Prüfung beauftragte Behör
 c)
 
 Werden Änderungen nach Artikel 34 zusammen mit dem Antrag eingereicht, so ist dies in der Erklärung anzugeben.
-
-Fassung gemäss der von der PCT-Versammlung am 9. Okt. 2012 angenommenen Änd.,
-in Kraft seit 1. Jan. 2013 (AS 2013 823).
-Fassung gemäss der von der PCT-Versammlung am 29. Sept. 2010 angenommenen Änd.,
-in Kraft seit 1. Juli 2011 (AS 2011 4311).
-
-97
-
-0.232.141.11
-
-Gewerblicher Rechtsschutz
 
 Regel 54
 
@@ -5922,6 +5889,17 @@ Berechtigung zur Antragstellung
 
 Die Berechtigung zur Stellung eines Antrags nach Artikel 31 Absatz 2 ist gegeben,
 wenn der antragstellende Anmelder oder, bei zwei oder mehr Anmeldern, wenigstens einer von ihnen, seinen Sitz oder Wohnsitz in einem Vertragsstaat hat, für den
+30
+
+Fassung gemäss der von der PCT-Versammlung am 29. Sept. 2010 angenommenen Änd.,
+in Kraft seit 1. Juli 2011 (AS 2011 4311).
+
+97
+
+0.232.141.11
+
+Gewerblicher Rechtsschutz
+
 Kapitel II des Vertrags verbindlich ist, oder Staatsangehöriger eines solchen Staats
 ist und die internationale Anmeldung bei einem Anmeldeamt eines Vertragsstaats,
 für den Kapitel II verbindlich ist, oder einem für einen solchen Staat handelnden
@@ -5952,25 +5930,14 @@ Frist für die Antragstellung
 
 a)
 
-98
-
 Ein Antrag kann jederzeit vor Ablauf derjenigen der folgenden Fristen gestellt werden, die später abläuft:
-
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
-
-i)
-
-ii)
-b)
-
-0.232.141.11
-
-drei Monate ab dem Tag, an dem der internationale Recherchenbericht
+i) drei Monate ab dem Tag, an dem der internationale Recherchenbericht
 oder die Erklärung nach Artikel 17 Absatz 2 Buchstabe a, und der
 schriftliche Bescheid nach Regel 43bis.1 dem Anmelder übermittelt
 werden, oder
-22 Monate ab dem Prioritätsdatum.
+ii) 22 Monate ab dem Prioritätsdatum.
+
+b)
 
 Ein Antrag, der nach Ablauf der nach Absatz a massgebenden Frist gestellt
 wird, gilt als nicht gestellt und wird von der mit der internationalen vorläufigen Prüfung beauftragten Behörde für nicht gestellt erklärt.
@@ -5991,14 +5958,22 @@ Sprache der Übersetzung zu stellen.
 55.2
 a)
 
+98
+
 Übersetzung der internationalen Anmeldung
 Ist weder die Sprache, in der die internationale Anmeldung eingereicht worden ist, noch die Sprache, in der die internationale Anmeldung veröffentlicht
-wird, von der mit der internationalen vorläufigen Prüfung beauftragten Behörde, die die internationale vorläufige Prüfung durchführen soll, zugelassen, so hat der Anmelder, vorbehaltlich des Absatzes b, zusammen mit dem
+wird, von der mit der internationalen vorläufigen Prüfung beauftragten Behörde, die die internationale vorläufige Prüfung durchführen soll, zugelas-
+
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
+
+0.232.141.11
+
+sen, so hat der Anmelder, vorbehaltlich des Absatzes b, zusammen mit dem
 Antrag eine Übersetzung der internationalen Anmeldung in einer Sprache
 einzureichen, die sowohl
 i) von dieser Behörde zugelassen ist als auch
 ii) eine Veröffentlichungssprache ist.
-
 abis) Eine Übersetzung der internationalen Anmeldung in eine in Absatz a genannte Sprache muss jeden vom Anmelder nach Regel 20.3 Absatz b oder
 20.6 Absatz a eingereichten in Artikel 11 Absatz 1 Ziffer iii Buchstabe d
 oder e genannten Bestandteil und jeden nach Regel 20.5 Absatz b oder 20.6
@@ -6012,15 +5987,10 @@ Ist der Internationalen Recherchenbehörde eine Übersetzung der internationalen
 Absatz b übermittelt worden und ist die mit der internationalen vorläufigen
 Prüfung beauftragte Behörde Teil desselben nationalen Amts oder derselben
 zwischenstaatlichen Organisation wie die Internationale Recherchenbehörde,
-99
-
-0.232.141.11
-
-Gewerblicher Rechtsschutz
-
 so muss der Anmelder keine Übersetzung nach Absatz a einreichen. In diesem Fall wird die internationale vorläufige Prüfung auf der Grundlage der
 nach Regel 23.1 Absatz b übermittelten Übersetzung durchgeführt, es sei
 denn, der Anmelder reicht eine Übersetzung nach Absatz a ein.
+
 c)
 
 Ist ein in Absätzen a, abis und ater genanntes Erfordernis nicht erfüllt und Absatz b nicht anwendbar, so fordert die mit der internationalen vorläufigen
@@ -6035,15 +6005,25 @@ Kommt der Anmelder der Aufforderung innerhalb der Frist nach Absatz c
 nach, so gilt das Erfordernis als erfüllt. Andernfalls gilt der Antrag als nicht
 gestellt und wird von der mit der internationalen vorläufigen Prüfung beauftragten Behörde für nicht gestellt erklärt.
 
-55.330
-
-Übersetzung von Änderungen
-
+55.331
 a)
 
-Ist die internationale Anmeldung in einer anderen Sprache als der Veröffentlichungssprache eingereicht worden, so sind alle Änderungen nach Artikel 34 und alle Schreiben nach Regel 66.8 Absatz a, Regel 66.8 Absatz b
-und Regel 46.5 Absatz b in Anwendung von Regel 66.8 Absatz c vorbehaltlich von Absatz b, in der Veröffentlichungssprache einzureichen.
+31
 
+Übersetzung von Änderungen
+Ist die internationale Anmeldung in einer anderen Sprache als der Veröffentlichungssprache eingereicht worden, so sind alle Änderungen nach Arti-
+
+Fassung gemäss der von der PCT-Versammlung am 29. Sept. 2010 angenommenen Änd.,
+in Kraft seit 1. Juli 2011 (AS 2011 4311).
+
+99
+
+0.232.141.11
+
+Gewerblicher Rechtsschutz
+
+kel 34 und alle Schreiben nach Regel 66.8 Absatz a, Regel 66.8 Absatz b
+und Regel 46.5 Absatz b in Anwendung von Regel 66.8 Absatz c vorbehaltlich von Absatz b, in der Veröffentlichungssprache einzureichen.
 b)
 
 Ist eine Übersetzung der internationalen Anmeldung nach Regel 55.2 erforderlich:
@@ -6056,25 +6036,13 @@ eine Übersetzung vorzulegen.
 
 c)
 
-30
-
-100
-
 Wird eine Änderung oder ein Begleitschreiben nicht in der in Absatz a oder
 b vorgeschriebenen Sprache eingereicht, so fordert die mit der internationalen vorläufigen Prüfung beauftragte Behörde den Anmelder auf, die Änderung oder das Begleitschreiben innerhalb einer den Umständen nach angemessenen Frist in der erforderlichen Sprache einzureichen. Diese Frist darf
 nicht früher als einen Monat nach dem Zeitpunkt der Aufforderung ablaufen.
 Sie kann von der mit der internationalen vorläufigen Prüfung beauftragten
 Behörde jederzeit verlängert werden, solange noch keine Entscheidung getroffen ist.
 
-Fassung gemäss der von der PCT-Versammlung am 29. Sept. 2010 angenommenen Änd.,
-in Kraft seit 1. Juli 2011 (AS 2011 4311).
-
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
-
 d)
-
-0.232.141.11
 
 Kommt der Anmelder der Aufforderung zur Einreichung einer Änderung in
 der erforderlichen Sprache nicht innerhalb der Frist nach Absatz c nach, so
@@ -6101,12 +6069,17 @@ des Internationalen Büros («Bearbeitungsgebühr») zu zahlen, die von der mit 
 internationalen vorläufigen Prüfung beauftragten Behörde, bei welcher der Antrag
 eingereicht wird, einzuziehen ist.
 57.2
-
-Betrag
-
 a)
 
+100
+
+Betrag
 Die Höhe der Bearbeitungsgebühr ergibt sich aus dem Gebührenverzeichnis.
+
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
+
+0.232.141.11
 
 b)
 
@@ -6130,15 +6103,8 @@ ii) die nicht frei in Schweizer Franken umwechselbar ist, so ist die Behörde f�
 im Gebührenverzeichnis angegebenen Betrag dieser Gebühr in Schweizer Franken unverzüglich an das Internationale Büro. Die Behörde kann
 die Bearbeitungsgebühr auch von der vorgeschriebenen Währung in
 Euro oder US-Dollar umwechseln und den vom Generaldirektor nach
-Ziffer i gemäss den Weisungen der Versammlung festgesetzten Ge-
+Ziffer i gemäss den Weisungen der Versammlung festgesetzten Gegenwert dieser Gebühr in Euro oder US-Dollar unverzüglich an das Internationale Büro überweisen.
 
-101
-
-0.232.141.11
-
-Gewerblicher Rechtsschutz
-
-genwert dieser Gebühr in Euro oder US-Dollar unverzüglich an das Internationale Büro überweisen.
 57.3
 
 Zahlungsfrist; zu zahlender Betrag
@@ -6166,7 +6132,13 @@ d)
 Als Bearbeitungsgebühr ist der zum Zeitpunkt der Zahlung geltende Betrag
 zu zahlen.
 
+101
+
+0.232.141.11
+
 57.4
+
+Gewerblicher Rechtsschutz
 
 Rückerstattung
 
@@ -6201,14 +6173,7 @@ Gebühr erhoben wird, von der mit der internationalen vorläufigen Prüfung
 beauftragten Behörde festgesetzt. Auf die Frist für die Zahlung der Gebühr
 für die vorläufige Prüfung und den zu zahlenden Betrag sind die Bestimmungen der Regel 57.3 über die Bearbeitungsgebühr entsprechend anzuwenden.
 
-102
-
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
-
 c)
-
-0.232.141.11
 
 Die Gebühr für die vorläufige Prüfung ist unmittelbar an die mit der internationalen vorläufigen Prüfung beauftragte Behörde zu entrichten. Ist diese
 Behörde ein nationales Amt, so ist die Gebühr in der von dem Amt vorgeschriebenen Währung zu zahlen; ist die Behörde eine zwischenstaatliche Organisation, so ist sie in der Währung des Sitzstaats zu zahlen oder in einer
@@ -6240,12 +6205,23 @@ a)
 
 Stellt die mit der internationalen vorläufigen Prüfung beauftragte Behörde
 fest,
-i) dass der gezahlte Betrag zur Deckung der Bearbeitungsgebühr und der
+
+102
+
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
+
+i)
+ii)
+
+0.232.141.11
+
+dass der gezahlte Betrag zur Deckung der Bearbeitungsgebühr und der
 Gebühr für die vorläufige Prüfung nicht ausreicht oder
-ii) dass zum Zeitpunkt der Fälligkeit nach den Regeln 57.3 und 58.1 Absatz b keine Gebühren entrichtet worden sind,
+dass zum Zeitpunkt der Fälligkeit nach den Regeln 57.3 und 58.1 Absatz b keine Gebühren entrichtet worden sind,
+
 so fordert sie den Anmelder auf, innerhalb einer Frist von einem Monat nach
 dem Datum der Aufforderung den zur Deckung dieser Gebühren erforderlichen Betrag und gegebenenfalls die Gebühr für verspätete Zahlung nach Regel 58bis.2 zu entrichten.
-
 b)
 
 Hat die mit der internationalen vorläufigen Prüfung beauftragte Behörde
@@ -6266,13 +6242,7 @@ d)
 Jede Zahlung, die bei der mit der internationalen vorläufigen Prüfung beauftragten Behörde eingeht, bevor diese Behörde nach Absatz b verfährt, gilt als
 vor Ablauf der Frist nach Absatz a eingegangen.
 
-103
-
-0.232.141.11
-
 58bis.2
-
-Gewerblicher Rechtsschutz
 
 Gebühr für verspätete Zahlung
 
@@ -6306,17 +6276,21 @@ eines Vertragsstaats, für den Kapitel II verbindlich ist, oder jedes für diese
 Staat handelnde Anmeldeamt in Übereinstimmung mit der anwendbaren
 Vereinbarung nach Artikel 32 Absätze 2 und 3 dem Internationalen Büro
 mit, welche mit der internationalen vorläufigen Prüfung beauftragte Behörde
+103
+
+0.232.141.11
+
+Gewerblicher Rechtsschutz
+
 oder Behörden für die internationale vorläufige Prüfung der bei ihm eingereichten internationalen Anmeldungen zuständig sind. Das Internationale
 Büro veröffentlicht diese Mitteilung unverzüglich. Sind mehrere mit der internationalen vorläufigen Prüfung beauftragte Behörden zuständig, so ist
 Regel 35.2 entsprechend anzuwenden.
-
 b)
-
-Ist die internationale Anmeldung beim Internationalen Büro als Anmeldeamt
-nach Regel 19.1 Absatz a Ziffer iii eingereicht worden, so ist Regel 35.3 Absätze a und b entsprechend anzuwenden. Absatz a gilt nicht für das Internationale Büro als Anmeldeamt nach Regel 19.1 Absatz a Ziffer iii.
 
 59.2
 
+Ist die internationale Anmeldung beim Internationalen Büro als Anmeldeamt
+nach Regel 19.1 Absatz a Ziffer iii eingereicht worden, so ist Regel 35.3 Absätze a und b entsprechend anzuwenden. Absatz a gilt nicht für das Internationale Büro als Anmeldeamt nach Regel 19.1 Absatz a Ziffer iii.
 Anträge nach Artikel 31 Absatz 2 Buchstabe b
 
 Bestimmt die Versammlung für internationale Anmeldungen, die bei einem nationalen Amt, das gleichzeitig eine mit der internationalen vorläufigen Prüfung beauftragte Behörde ist, eingereicht worden sind, die für Anträge nach Artikel 31 Absatz 2
@@ -6325,14 +6299,6 @@ Behörde, so hat sie diesem Amt den Vorzug zu geben; ist das nationale Amt nicht
 eine mit der internationalen vorläufigen Prüfung beauftragte Behörde, so hat sie der
 mit der internationalen vorläufigen Prüfung beauftragten Behörde den Vorzug zu
 geben, die dieses Amt empfiehlt.
-
-104
-
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
-
-0.232.141.11
-
 59.3
 
 Übermittlung des Antrags an die zuständige mit der internationalen
@@ -6363,8 +6329,16 @@ Behörde anzugeben, an die der Antrag weitergeleitet werden soll.
 d)
 
 Wird die nach Absatz c Ziffer ii geforderte Angabe gemacht, so leitet das
-Internationale Büro den Antrag unverzüglich an die vom Anmelder angegebene mit der internationalen vorläufigen Prüfung beauftragte Behörde weiter. Andernfalls gilt der Antrag als nicht gestellt und wird vom Internationalen Büro für nicht gestellt erklärt.
+Internationale Büro den Antrag unverzüglich an die vom Anmelder angege-
 
+104
+
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
+
+0.232.141.11
+
+bene mit der internationalen vorläufigen Prüfung beauftragte Behörde weiter. Andernfalls gilt der Antrag als nicht gestellt und wird vom Internationalen Büro für nicht gestellt erklärt.
 e)
 
 Wird der Antrag nach Absatz c an eine zuständige mit der internationalen
@@ -6376,12 +6350,6 @@ f)
 Beschliesst ein Amt oder eine Behörde, bei dem oder bei der der Antrag
 nach Absatz a gestellt worden ist, den Antrag unmittelbar an die zuständige
 mit der internationalen vorläufigen Prüfung beauftragte Behörde weiterzuleiten, so sind die Absätze c–e entsprechend anzuwenden.
-
-105
-
-0.232.141.11
-
-Gewerblicher Rechtsschutz
 
 Regel 60
 
@@ -6418,6 +6386,12 @@ d)
 
 [Gestrichen]
 
+105
+
+0.232.141.11
+
+Gewerblicher Rechtsschutz
+
 e)
 
 Wird der Mangel durch das Internationale Büro festgestellt, so unterrichtet
@@ -6436,13 +6410,6 @@ Enthält die Erklärung betreffend Änderungen einen Hinweis, dass zusammen mit 
 53.9 Absatz c), werden diese jedoch nicht eingereicht, so fordert die mit der
 internationalen vorläufigen Prüfung beauftragte Behörde den Anmelder auf,
 die Änderungen innerhalb einer in der Aufforderung festgesetzten Frist einzureichen, und verfährt nach Regel 69.1 Absatz e.
-
-106
-
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
-
-0.232.141.11
 
 Regel 61
 
@@ -6489,9 +6456,16 @@ d)
 
 Stellt der Anmelder vor der internationalen Veröffentlichung der internationalen Anmeldung einen ausdrücklichen Antrag nach Artikel 40 Absatz 2 bei
 einem ausgewählten Amt, so nimmt das Internationale Büro auf Antrag des
+
+106
+
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
+
+0.232.141.11
+
 Anmelders oder des ausgewählten Amts die in Artikel 20 vorgesehene
 Übermittlung an dieses Amt unverzüglich vor.
-
 61.3
 
 Unterrichtung des Anmelders
@@ -6506,13 +6480,7 @@ Veröffentlichung im Blatt
 Das Internationale Büro veröffentlicht entsprechend den Verwaltungsvorschriften
 unverzüglich nach der Antragstellung, jedoch nicht vor der internationalen Veröffentlichung der internationalen Anmeldung, Angaben über den Antrag und die
 ausgewählten Staaten im Blatt.
-107
-
-0.232.141.11
-
-Gewerblicher Rechtsschutz
-
-Regel 6231
+Regel 6232
 
 Kopie des schriftlichen Bescheids der Internationalen
 Recherchenbehörde und der Änderungen nach Artikel 19 für die
@@ -6546,6 +6514,18 @@ Begleitschreibens bei der mit der internationalen vorläufigen Prüfung beauftra
 Behörde einreichen. Das Internationale Büro leitet in jedem Fall eine Kopie dieser
 Änderungen, der Erklärung und des fraglichen Begleitschreibens unverzüglich an
 diese Behörde weiter.
+
+32
+
+Fassung gemäss der von der PCT-Versammlung am 29. Sept. 2010 angenommenen Änd.,
+in Kraft seit 1. Juli 2011 (AS 2011 4311).
+
+107
+
+0.232.141.11
+
+Gewerblicher Rechtsschutz
+
 Regel 62bis
 
 Übersetzung des schriftlichen Bescheids der Internationalen
@@ -6567,19 +6547,7 @@ b)
 Das Internationale Büro übermittelt der mit der internationalen vorläufigen
 Prüfung beauftragten Behörde innerhalb von zwei Monaten nach dem Eingangsdatum des Übersetzungsantrags eine Kopie der Übersetzung; gleichzeitig übermittelt es dem Anmelder eine Kopie.
 
-31
-
-108
-
-Fassung gemäss der von der PCT-Versammlung am 29. Sept. 2010 angenommenen Änd.,
-in Kraft seit 1. Juli 2011 (AS 2011 4311).
-
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
-
 c)
-
-0.232.141.11
 
 Der Anmelder kann schriftlich zur Richtigkeit der Übersetzung Stellung
 nehmen und hat eine Abschrift dieser Stellungnahme der mit der internationalen vorläufigen Prüfung beauftragten Behörde und dem Internationalen
@@ -6610,8 +6578,15 @@ mit internen Revisionsvorkehrungen entsprechend den gemeinsamen Regeln
 für die Durchführung der internationalen vorläufigen Prüfung verfügen;
 v)
 
+108
+
 das Amt oder die Organisation muss als Internationale Recherchenbehörde
 eingesetzt sein.
+
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
+
+0.232.141.11
 
 Regel 64
 
@@ -6633,13 +6608,6 @@ vorläufig zu prüfenden internationalen Anmeldung,
 ii) wenn die vorläufig zu prüfende internationale Anmeldung die Priorität
 einer früheren Anmeldung beansprucht und ein internationales Anmeldedatum hat, das innerhalb der Prioritätsfrist liegt, das Anmeldedatum
 der früheren Anmeldung, es sei denn, die mit der internationalen vorläufigen Prüfung beauftragte Behörde ist der Auffassung, dass der Prioritätsanspruch nicht gültig ist,
-
-109
-
-0.232.141.11
-
-Gewerblicher Rechtsschutz
-
 iii) wenn die vorläufig zu prüfende internationale Anmeldung die Priorität
 einer früheren Anmeldung beansprucht und ein internationales Anmeldedatum hat, das nach dem Datum, an dem die Prioritätsfrist abgelaufen
 ist, aber innerhalb eines Zeitraums von zwei Monaten seit diesem Datum liegt, das Anmeldedatum dieser früheren Anmeldung, es sei denn,
@@ -6647,6 +6615,7 @@ die mit der internationalen vorläufigen Prüfung beauftragte Behörde ist
 der Auffassung, dass der Prioritätsanspruch aus anderen Gründen als
 der Tatsache, dass die internationale Anmeldung ein internationales
 Anmeldedatum hat, das nach dem Datum, an dem die Prioritätsfrist abgelaufen ist, nicht gültig ist.
+
 64.2
 
 Nicht-schriftliche Offenbarungen
@@ -6665,7 +6634,13 @@ Technik zu rechnen wären, hätte ihre Veröffentlichung vor dem in Regel 64.1 g
 massgeblichen oder zu einem späteren Zeitpunkt veröffentlicht, jedoch vor dem
 massgeblichen Zeitpunkt eingereicht worden sind oder die Priorität einer vor diesem
 Zeitpunkt eingereichten früheren Anmeldung beanspruchen, gelten nicht als Stand
-der Technik nach Artikel 33 Absätze 2 und 3. Im internationalen vorläufigen Prüfungsbericht wird jedoch auf solche Anmeldungen oder Patente nach Regel 70.10
+der Technik nach Artikel 33 Absätze 2 und 3. Im internationalen vorläufigen Prü109
+
+0.232.141.11
+
+Gewerblicher Rechtsschutz
+
+fungsbericht wird jedoch auf solche Anmeldungen oder Patente nach Regel 70.10
 hingewiesen.
 Regel 65
 
@@ -6686,13 +6661,6 @@ Massgeblicher Zeitpunkt
 Für die Anwendung von Artikel 33 Absatz 3 ist massgeblicher Zeitpunkt für die
 Beurteilung des Beruhens auf erfinderischer Tätigkeit (der Nichtoffensichtlichkeit)
 der in Regel 64.1 vorgeschriebene Zeitpunkt.
-110
-
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
-
-0.232.141.11
-
 Regel 66
 
 Verfahren vor der mit der internationalen vorläufigen Prüfung
@@ -6730,7 +6698,14 @@ bei der internationalen vorläufigen Prüfung zu berücksichtigen.
 dbis) Eine Berichtigung eines offensichtlichen Fehlers, der nach Regel 91.1 zugestimmt wurde, ist vorbehaltlich der Regel 66.4bis von der mit der internationalen vorläufigen Prüfung beauftragten Behörde bei der internationalen vorläufigen Prüfung zu berücksichtigen.
 e)
 
+110
+
 Auf Ansprüche, die sich auf Erfindungen beziehen, für die kein internationaler Recherchenbericht erstellt worden ist, muss sich die internationale vorläufige Prüfung nicht erstrecken.
+
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
+
+0.232.141.11
 
 66.1bis
 
@@ -6750,18 +6725,7 @@ für schriftliche Bescheide gilt, die nach Regel 43bis.1 von einer oder mehreren
 angewandt wird, in denen das nationale Amt oder die zwischenstaatliche
 Organisation, das beziehungsweise die als Internationale Recherchenbehörde
 tätig war, auch als mit der internationalen vorläufigen Prüfung beauftragte
-Behörde handelt. Das Internationale Büro veröffentlicht derartige Mitteilungen unverzüglich im Blatt.32
-
-32
-
-Anmerkung des Herausgebers: Diese Information wird auch auf der Internetseite der
-WIPO unter www.wipo.int/pct/de/texts/reservations/res_incomp.html veröffentlicht.
-
-111
-
-0.232.141.11
-
-Gewerblicher Rechtsschutz
+Behörde handelt. Das Internationale Büro veröffentlicht derartige Mitteilungen unverzüglich im Blatt.33
 
 c)
 
@@ -6778,7 +6742,32 @@ Zwecke der Regel 66.2 Absatz a nicht als schriftlicher Bescheid der mit der
 internationalen vorläufigen Prüfung beauftragten Behörde gilt, wird von der
 mit der internationalen vorläufigen Prüfung beauftragten Behörde im Verfahren nach Regel 66.2 Absatz a dennoch berücksichtigt.
 
+66.1ter34
+
+Abschliessende Recherche
+
+Die mit der internationalen vorläufigen Prüfung beauftragte Behörde führt eine
+Recherche («abschliessende Recherche») durch, um in Regel 64 angeführte Unterlagen aufzufinden, die nach dem Datum, an dem der internationale Recherchenbericht
+erstellt wurde, veröffentlicht oder der genannten Behörde zum Zwecke der Recherche zugänglich gemacht wurden, es sei denn, sie ist der Auffassung, dass eine solche
+Recherche nicht sinnvoll ist. Stellt die Behörde fest, dass einer der in Artikel 34
+Absatz 3 oder 4 oder Regel 66.1 Buchstabe e genannten Fälle vorliegt, bezieht sich
+die abschliessende Recherche nur auf diejenigen Teile der internationalen Anmeldung, die Gegenstand einer internationalen vorläufigen Prüfung sind.
+
+33
+34
+
+Anmerkung des Herausgebers: Diese Information wird auch auf der Internetseite der
+WIPO unter www.wipo.int/pct/de/texts/reservations/res_incomp.html veröffentlicht.
+Eingefügt gemäss der von der PCT-Versammlung am 2. Okt. 2013 angenommenen Änd.,
+in Kraft seit 1. Juli 2014 (AS 2014 2387).
+
+111
+
+0.232.141.11
+
 66.2
+
+Gewerblicher Rechtsschutz
 
 Schriftlicher Bescheid der mit der internationalen vorläufigen
 Prüfung beauftragten Behörde
@@ -6803,13 +6792,6 @@ vorläufige Prüfung ermöglicht,
 so teilt die Behörde dies dem Anmelder schriftlich mit. Gestattet es das nationale Recht des als mit der internationalen vorläufigen Prüfung beauftragten
 Behörde handelnden nationalen Amts nicht, dass mehrfach abhängige Ansprüche anders als nach Regel 6.4 Buchstabe a Satz 2 und 3 abgefasst werden, so kann die Behörde Artikel 34 Absatz 4 Buchstabe b anwenden, wenn
 die Ansprüche nicht so abgefasst sind. In diesem Fall teilt sie dies dem Anmelder schriftlich mit.
-112
-
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
-
-0.232.141.11
-
 b)
 
 Die Auffassung der mit der internationalen vorläufigen Prüfung beauftragten
@@ -6824,6 +6806,13 @@ d)
 In dem Bescheid ist eine für die Stellungnahme den Umständen nach angemessene Frist zu setzen, die normalerweise zwei Monate ab dem Datum der
 Mitteilung beträgt. Sie darf nicht kürzer sein als ein Monat und beträgt wenigstens zwei Monate, wenn der internationale Recherchenbericht gleichzeitig mit der Mitteilung zugesandt wird. Sie darf vorbehaltlich des Absatzes e
 nicht länger sein als drei Monate.
+
+112
+
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
+
+0.232.141.11
 
 e)
 
@@ -6877,13 +6866,7 @@ Behörde bereits mit der Erstellung des Bescheids oder Berichts begonnen hat.
 Jede Abänderung der Ansprüche, der Beschreibung oder der Zeichnungen einschliesslich einer Streichung von Ansprüchen, von Teilen der Beschreibung oder
 von einzelnen Zeichnungen, mit Ausnahme der Berichtigung eines offensichtlichen
 Fehlers, gilt als Änderung.
-113
-
-0.232.141.11
-
 66.6
-
-Gewerblicher Rechtsschutz
 
 Formlose Erörterungen mit dem Anmelder
 
@@ -6891,7 +6874,14 @@ Die mit der internationalen vorläufigen Prüfung beauftragte Behörde kann jede
 formlos telefonisch, schriftlich oder in einer Anhörung mit dem Anmelder in Verbindung treten. Die Behörde hat nach eigenem Ermessen zu entscheiden, ob sie
 mehr als eine Anhörung gewähren soll, falls dies vom Anmelder beantragt wird,
 oder ob sie auf formlose schriftliche Mitteilungen des Anmelders antworten will.
+
+113
+
+0.232.141.11
+
 66.7
+
+Gewerblicher Rechtsschutz
 
 Kopie und Übersetzung der früheren Anmeldung, deren Priorität
 beansprucht wird
@@ -6932,23 +6922,25 @@ b)
 Besteht die Änderung in der Streichung von Abschnitten oder in geringfügigen Änderungen oder Hinzufügungen, so kann als Ersatzblatt nach Absatz a
 eine Kopie des betreffenden Blatts der internationalen Anmeldung verwendet werden, auf der die Änderungen oder Hinzufügungen eingetragen sind,
 sofern dies die Klarheit und unmittelbare Reproduzierbarkeit dieses Blatts
-
-114
-
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
-
-0.232.141.11
-
 nicht beeinträchtigt. Führt die Änderung zum Fortfall eines ganzen Blatts, so
 ist dies in einem Schreiben mitzuteilen, in welchem möglichst auch die
 Gründe für die Änderung erläutert werden sollten.
+
 c)
 
+Werden die Ansprüche geändert, so ist Regel 46.5 entsprechend anzuwenden. Der Satz von Ansprüchen, welcher nach der gemäss diesem Absatz an-
+
+114
+
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
+
+0.232.141.11
+
+wendbaren Regel 46.5 eingereicht wurde, ersetzt alle ursprünglich eingereichten oder früher nach Artikel 19 oder 34 geänderten Ansprüche.
 66.9
 
-Werden die Ansprüche geändert, so ist Regel 46.5 entsprechend anzuwenden. Der Satz von Ansprüchen, welcher nach der gemäss diesem Absatz anwendbaren Regel 46.5 eingereicht wurde, ersetzt alle ursprünglich eingereichten oder früher nach Artikel 19 oder 34 geänderten Ansprüche.
-…33
+…35
 
 Regel 67
 
@@ -6994,21 +6986,22 @@ das Erfordernis der Einheitlichkeit der Erfindung nicht erfüllt ist, und beschl
 den Anmelder nicht zur Einschränkung der Ansprüche oder zur Zahlung zusätzlicher
 Gebühren aufzufordern, so fährt sie mit der internationalen vorläufigen Prüfung –
 vorbehaltlich Artikel 34 Absatz 4 Buchstabe b und Regel 66.1 Absatz e – für die
-gesamte internationale Anmeldung fort, weist jedoch in allen schriftlichen Beschei33
+gesamte internationale Anmeldung fort, weist jedoch in allen schriftlichen Bescheiden und im internationalen vorläufigen Prüfungsbericht darauf hin, dass nach ihrer
+Auffassung das Erfordernis der Einheitlichkeit der Erfindung nicht erfüllt ist, und
+gibt die Gründe hierfür an.
 
-Aufgehoben durch die von der PCT-Versammlung am 29. Sept. 2010 angenommenen
+35
+
+Aufgehoben gemäss der von der PCT-Versammlung am 29. Sept. 2010 angenommenen
 Änd., mit Wirkung seit 1. Juli 2011 (AS 2011 4311).
 
 115
 
 0.232.141.11
 
-Gewerblicher Rechtsschutz
-
-den und im internationalen vorläufigen Prüfungsbericht darauf hin, dass nach ihrer
-Auffassung das Erfordernis der Einheitlichkeit der Erfindung nicht erfüllt ist, und
-gibt die Gründe hierfür an.
 68.2
+
+Gewerblicher Rechtsschutz
 
 Aufforderung zur Einschränkung oder Zahlung
 
@@ -7058,13 +7051,6 @@ geprüft; kommt das Überprüfungsgremium zu dem Ergebnis, dass der Widerspruch 
 Anmelders wird der Wortlaut des Widerspruchs und der Entscheidung hierüber den ausgewählten Ämtern als Anhang zum internationalen vorläufigen
 Prüfungsbericht mitgeteilt.
 
-116
-
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
-
-0.232.141.11
-
 d)
 
 Die Person, die die Entscheidung, die Gegenstand des Widerspruchs ist, getroffen hat, darf dem Überprüfungsgremium nach Absatz c angehören, aber
@@ -7074,12 +7060,19 @@ e)
 
 Die mit der internationalen vorläufigen Prüfung beauftragte Behörde kann
 die Prüfung eines Widerspruchs nach Absatz c davon abhängig machen, dass
+
+116
+
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
+
+0.232.141.11
+
 zu ihren Gunsten eine Widerspruchsgebühr an sie entrichtet wird. Hat der
 Anmelder eine gegebenenfalls zu entrichtende Widerspruchsgebühr nicht
 innerhalb der Frist nach Regel 68.2 Ziffer v entrichtet, so gilt der Widerspruch als nicht erhoben und die mit der internationalen vorläufigen Prüfung
 beauftragte Behörde erklärt ihn als nicht erhoben. Die Widerspruchsgebühr
 ist an den Anmelder zurückzuzahlen, wenn das in Absatz c genannte Überprüfungsgremium den Widerspruch für in vollem Umfang begründet befindet.
-
 68.4
 
 Verfahren im Fall der nicht ausreichenden Einschränkung der
@@ -7118,18 +7111,18 @@ wobei die mit der internationalen vorläufigen Prüfung beauftragte Behörde
 nicht vor Ablauf der nach Regel 54bis.1 Absatz a massgeblichen Frist mit der
 internationalen vorläufigen Prüfung beginnt, es sei denn, der Anmelder beantragt ausdrücklich einen früheren Beginn.
 
-117
-
-0.232.141.11
 b)
-
-Gewerblicher Rechtsschutz
 
 Wird das nationale Amt oder die zwischenstaatliche Organisation, das beziehungsweise die als Internationale Recherchenbehörde handelt, auch als
 mit der internationalen vorläufigen Prüfung beauftragte Behörde tätig, so
 kann die internationale vorläufige Prüfung, falls das nationale Amt oder die
 zwischenstaatliche Organisation dies wünscht, vorbehaltlich der Absätze d
 und e gleichzeitig mit der internationalen Recherche beginnen.
+117
+
+0.232.141.11
+
+Gewerblicher Rechtsschutz
 
 bbis) Falls das nationale Amt oder die zwischenstaatliche Organisation, das beziehungsweise die sowohl als Internationale Recherchenbehörde als auch als
 mit der internationalen vorläufigen Prüfung beauftragte Behörde tätig wird,
@@ -7176,14 +7169,15 @@ ii)
 sechs Monate ab dem in Regel 69.1 vorgesehenen Zeitpunkt für den Beginn
 der internationalen vorläufigen Prüfung oder
 
+iii) sechs Monate ab dem Datum des Eingangs der nach Regel 55.2 eingereichten Übersetzung bei der mit der internationalen vorläufigen Prüfung beauftragten Behörde.
+
 118
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
-iii) sechs Monate ab dem Datum des Eingangs der nach Regel 55.2 eingereichten Übersetzung bei der mit der internationalen vorläufigen Prüfung beauftragten Behörde.
 Regel 70
 
 Der internationale vorläufige Bericht zur Patentfähigkeit seitens der
@@ -7216,13 +7210,10 @@ Auffassung, dass eine Änderung über den Offenbarungsgehalt der internationalen
 Bericht ohne Berücksichtigung der Änderung erstellt und hierauf im Bericht
 hingewiesen. Die Behörde gibt ausserdem die Gründe an, aus denen nach ihrer Auffassung die Änderung über den Offenbarungsgehalt hinausgeht.
 
-cbis)34 Sind die Ansprüche, die Beschreibung oder die Zeichnungen geändert worden und war dem Ersatzblatt oder den Ersatzblättern kein Begleitschreiben
+cbis)36 Sind die Ansprüche, die Beschreibung oder die Zeichnungen geändert worden und war dem Ersatzblatt oder den Ersatzblättern kein Begleitschreiben
 beigefügt, in dem die Grundlage für die Änderung in der ursprünglich eingereichten Anmeldung gemäss der nach Regel 66.8 Absatz c bzw. Regel 66.8
 Absatz a geltenden Regel 46.5 Absatz b Ziffer iii angegeben war, so kann
 der Bericht so erstellt werden, als wären die Änderungen nicht vorgenommen worden; in diesem Fall ist hierauf in dem Bericht hinzuweisen.
-
-34
-
 d)
 
 Beziehen sich Ansprüche auf Erfindungen, für die kein internationaler Recherchenbericht erstellt und daher auch keine internationale vorläufige Prüfung durchgeführt worden ist, so wird im internationalen vorläufigen Prüfungsbericht hierauf hingewiesen.
@@ -7234,8 +7225,15 @@ dies, wenn möglich, im Bericht angegeben; andernfalls hat die mit der internati
 davon zu unterrichten, und das Internationale Büro verfährt nach Massgabe
 der Verwaltungsvorschriften.
 
+f)37 In dem Bericht ist entweder anzugeben, an welchem Datum eine abschliessende Recherche gemäss Regel 66.1ter durchgeführt wurde, oder dass keine
+abschliessende Recherche durchgeführt wurde.
+36
+37
+
 Fassung gemäss der von der PCT-Versammlung am 29. Sept. 2010 angenommenen Änd.,
 in Kraft seit 1. Juli 2011 (AS 2011 4311).
+Eingefügt gemäss der von der PCT-Versammlung am 2. Okt. 2013 angenommenen Änd.,
+in Kraft seit 1. Juli 2014 (AS 2014 2387).
 
 119
 
@@ -7313,8 +7311,8 @@ Regel 43.5 Absätze b und e findet auch auf den Bericht Anwendung.
 
 120
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 70.8
 
@@ -7420,10 +7418,10 @@ dem Gebiet des Patentwesens)» und enthält eine Angabe, dass es sich um
 den internationalen vorläufigen Prüfungsbericht der mit der internationalen
 vorläufigen Prüfung beauftragten Behörde handelt.
 
-70.1635
+70.1638
 a)
 
-35
+38
 
 122
 
@@ -7442,8 +7440,8 @@ nach Regel 91.1 Absatz b Ziffer iii zugestimmt wurde, und jedes Begleitschreiben
 Fassung gemäss der von der PCT-Versammlung am 29. Sept. 2010 angenommenen Änd.,
 in Kraft seit 1. Juli 2011 (AS 2011 4311).
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
@@ -7554,20 +7552,19 @@ In dem in Regel 73.2 Absatz b Ziffer ii genannten Fall ist der nach Regel 43bis.
 der Internationalen Recherchenbehörde erstellte schriftliche Bescheid auf Antrag des
 betreffenden ausgewählten Amts vom Internationalen Büro oder unter dessen Verantwortung in die englische Sprache zu übersetzen. Das Internationale Büro übermittelt innerhalb von zwei Monaten nach Eingang des Übersetzungsantrags dem
 betreffenden ausgewählten Amt eine Kopie der Übersetzung; gleichzeitig übermittelt es dem Anmelder eine Kopie.
-
-124
-
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
-
 72.3
-
-0.232.141.11
 
 Stellungnahme zu der Übersetzung
 
 Der Anmelder kann schriftlich zur Richtigkeit der Übersetzung des internationalen
 vorläufigen Prüfungsberichts oder des nach Regel 43bis.1 von der Internationalen
+124
+
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
+
+0.232.141.11
+
 Recherchenbehörde erstellten schriftlichen Bescheids Stellung nehmen; er hat eine
 Abschrift dieser Stellungnahme jedem interessierten ausgewählten Amt und dem
 Internationalen Büro zu übermitteln.
@@ -7622,15 +7619,15 @@ a)
 Verlangt das ausgewählte Amt nach Artikel 39 Absatz 1 die Übermittlung
 einer Übersetzung der internationalen Anmeldung, so hat der Anmelder innerhalb der nach Artikel 39 Absatz 1 massgebenden Frist diesem Amt eine
 Übersetzung der in Regel 70.16 genannten, dem internationalen vorläufigen
-125
+Prüfungsbericht als Anlage beigefügten Ersatzblätter zuzuleiten, es sei denn,
+diese Blätter sind in der Sprache der erforderlichen Übersetzung der internationalen Anmeldung abgefasst. Dieselbe Frist ist massgebend, wenn eine
+Übersetzung der internationalen Anmeldung beim ausgewählten Amt auf125
 
 0.232.141.11
 
 Gewerblicher Rechtsschutz
 
-Prüfungsbericht als Anlage beigefügten Ersatzblätter zuzuleiten, es sei denn,
-diese Blätter sind in der Sprache der erforderlichen Übersetzung der internationalen Anmeldung abgefasst. Dieselbe Frist ist massgebend, wenn eine
-Übersetzung der internationalen Anmeldung beim ausgewählten Amt aufgrund einer Erklärung nach Artikel 64 Absatz 2 Buchstabe a Ziffer i innerhalb der nach Artikel 22 massgebenden Frist einzureichen ist.
+grund einer Erklärung nach Artikel 64 Absatz 2 Buchstabe a Ziffer i innerhalb der nach Artikel 22 massgebenden Frist einzureichen ist.
 b)
 
 Verlangt das ausgewählte Amt keine Übersetzung der internationalen Anmeldung nach Artikel 39 Absatz 1, so kann es verlangen, dass der Anmelder,
@@ -7679,8 +7676,8 @@ v)
 die Bezugnahme in Regel 47.1 Absatz a auf Regel 47.4 als Bezugnahme auf
 Regel 61.2 Absatz d zu verstehen ist.
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 Regel 77
 
@@ -7810,8 +7807,8 @@ a)
 Örtliche Daten
 Das Datum, das als das Anfangsdatum für die Berechnung einer Frist in Betracht kommt, ist das Datum, welches zur Zeit des Eintritts des massgeblichen Ereignisses an diesem Ort galt.
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 b)
 
@@ -7958,8 +7955,8 @@ Beweis kann nur angeboten werden, wenn die Beförderung durch Luftpost
 erfolgte, wobei Fälle ausgenommen sind, in denen die normale Post in der
 Regel innerhalb von zwei Tagen Beförderungszeit am Bestimmungsort ein-
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
@@ -8006,12 +8003,12 @@ ii) das Amt oder die Organisation dem Internationalen Büro keine Mitteilung nac
 
 82.2
 
-36
+39
 
-…36
+…39
 
-Aufgehoben durch die von der PCT-Versammlung am 5. Okt. 2011 angenommenen Änd.,
-in Kraft seit 1. Juli 2012 (AS 2012 3541).
+Aufgehoben gemäss der von der PCT-Versammlung am 5. Okt. 2011 angenommenen
+Änd., in Kraft seit 1. Juli 2012 (AS 2012 3541).
 
 131
 
@@ -8081,8 +8078,8 @@ dass
 
 132
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
@@ -8116,11 +8113,11 @@ dass der betreffende fehlende Teil für das nationale Verfahren vor diesem
 Amt nicht berücksichtigt wird; in diesem Fall gilt dieser Teil als nicht eingereicht, und das Amt wird die internationale Anmeldung nicht so behandeln,
 als ob das internationale Anmeldedatum berichtigt worden wäre.
 
-Regel 82quater37
+Regel 82quater40
 82quater.1
 a)
 
-37
+40
 
 Entschuldigung einer Fristüberschreitung
 
@@ -8133,8 +8130,8 @@ Ordnung, eines Streiks, einer Naturkatastrophe oder ähnlicher Ursachen an
 seinem Sitz, Wohnsitz, dem Ort der Geschäftstätigkeit oder dem gewöhnlichen Aufenthaltsort nicht eingehalten wurde, und dass die notwendigen
 Massnahmen getroffen wurden, sobald dies vernünftigerweise möglich war.
 
-Eingefügt durch die von der PCT-Versammlung am 5. Okt. 2011 angenommenen Änd., in
-Kraft seit 1. Juli 2012 (AS 2012 3541).
+Eingefügt gemäss der von der PCT-Versammlung am 5. Okt. 2011 angenommenen Änd.,
+in Kraft seit 1. Juli 2012 (AS 2012 3541).
 
 133
 
@@ -8203,8 +8200,8 @@ Recherchenbehörde oder die mit der internationalen vorläufigen Prüfung beauft
 
 134
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
@@ -8332,8 +8329,8 @@ von Veröffentlichungen werden in den Verwaltungsvorschriften geregelt.
 
 136
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 Regel 88
 
@@ -8469,8 +8466,8 @@ a)
 Internationale Anmeldungen können vorbehaltlich der Absätze b–e in elektronischer Form oder mit elektronischen Mitteln gemäss den Verwaltungsvorschriften eingereicht und bearbeitet werden mit der Massgabe, dass jedes
 Anmeldeamt die Einreichung internationaler Anmeldungen auf Papier gestatten muss.
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
@@ -8581,8 +8578,8 @@ ii) speziell vor der Internationalen Recherchenbehörde, einer für die ergänze
 
 140
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
@@ -8702,8 +8699,8 @@ Vollmacht vorzulegen.
 
 142
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 90.6
 
@@ -8850,8 +8847,8 @@ Wenn die Erklärung nicht rechtzeitig bei der für die ergänzende Recherche
 
 144
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
@@ -8877,7 +8874,7 @@ c)
 Reicht der Anmelder die Zurücknahmeerklärung bei der mit der internationalen vorläufigen Prüfung beauftragten Behörde ein, so vermerkt diese das
 Eingangsdatum auf der Erklärung und leitet sie unverzüglich an das Internationale Büro weiter. Die Erklärung gilt als an dem so vermerkten Eingangsdatum beim Internationalen Büro eingereicht.
 
-90bis.538
+90bis.541
 
 Unterschrift
 
@@ -8904,7 +8901,7 @@ bbis) Wird ein Antrag auf eine ergänzende Recherche nach Regel 90bis.3bis zurü
 betreffenden Behörde eingestellt.
 c)
 
-38
+41
 
 Werden der Antrag auf internationale vorläufige Prüfung oder alle Auswahlerklärungen nach Regel 90bis.4 zurückgenommen, so wird die Bearbeitung
 der internationalen Anmeldung durch die mit der internationalen vorläufigen
@@ -8976,8 +8973,8 @@ wird.
 
 146
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
@@ -9079,8 +9076,8 @@ weitere durch den Anmelder eingereichte kurze Stellungnahme, sofern möglich, zu
 
 148
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
@@ -9140,7 +9137,7 @@ Gewerblicher Rechtsschutz
 
 Sprachen
 
-a)39 Vorbehaltlich der Regeln 55.1 und 55.3 sowie Absatz b ist ein vom Anmelder bei der Internationalen Recherchenbehörde oder der mit der internationalen vorläufigen Prüfung beauftragten Behörde eingereichtes Schreiben
+a)42 Vorbehaltlich der Regeln 55.1 und 55.3 sowie Absatz b ist ein vom Anmelder bei der Internationalen Recherchenbehörde oder der mit der internationalen vorläufigen Prüfung beauftragten Behörde eingereichtes Schreiben
 oder Schriftstück in derselben Sprache abzufassen wie die zugehörige internationale Anmeldung. Ist jedoch eine Übersetzung der internationalen Anmeldung nach Regel 23.1 Absatz b übermittelt oder nach Regel 55.2 eingereicht worden, so ist die Sprache der Übersetzung zu verwenden.
 b)
 
@@ -9187,15 +9184,15 @@ b)
 Eine Unterschrift auf einem durch Telefax übermittelten Schriftstück wird
 für die Zwecke des Vertrags und dieser Ausführungsordnung als ordnungsgemässe Unterschrift anerkannt.
 
-39
+42
 
 150
 
 Fassung gemäss der von der PCT-Versammlung am 29. Sept. 2010 angenommenen Änd.,
 in Kraft seit 1. Juli 2011 (AS 2011 4311).
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
@@ -9313,8 +9310,8 @@ Für die Zwecke dieser Regel können Vorgänge, Exemplare und Akten als fotograf
 
 152
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
@@ -9342,7 +9339,7 @@ betreffende Bestimmungsamt oder das betreffende ausgewählte Amt dies
 miteinander vereinbart haben, als zu dem Zeitpunkt erfolgt, zu dem das Internationale Büro dem Amt die Unterlage in elektronischer Form nach
 Massgabe der Verwaltungsvorschriften in einer digitalen Bibliothek zur Verfügung stellt, aus der dieses Amt berechtigt ist, die Unterlage abzurufen.
 
-Regel 9440
+Regel 9443
 
 Akteneinsicht
 
@@ -9352,9 +9349,13 @@ Akteneinsicht beim Internationalen Büro
 
 a)
 
-40
-
 Auf Antrag des Anmelders oder einer von ihm bevollmächtigten Person erteilt das Internationale Büro, gegen Erstattung der entstehenden Kosten, Kopien von allen in seiner Akte befindlichen Schriftstücken.
+
+b)44 Vorbehaltlich des Artikels 38, erteilt das Internationale Büro nach der internationalen Veröffentlichung der internationalen Anmeldung jedermann auf
+
+43
+
+44
 
 Anmerkung des Herausgebers: Regel 94 in der ab dem 1. Juli 1998 geltenden Fassung
 findet nur Anwendung auf internationale Anmeldungen, die an diesem Datum oder später
@@ -9362,33 +9363,30 @@ eingereicht werden. Regel 94 in der bis zum 30. Juni 1998 geltenden Fassung find
 diesem Datum weiterhin Anwendung auf internationale Anmeldungen, die vor diesem
 Datum eingereicht worden sind. Regel 94 in der bis zum 30. Juni 1998 geltenden Fassung
 lautet wie folgt:
-«Regel 94 Erteilung von Kopien durch das Internationale Büro und
+«Regel 94
+Erteilung von Kopien durch das Internationale Büro und
 die mit der internationalen vorläufigen Prüfung beauftragte Behörde
 94.1
 Verpflichtung zur Erteilung
-Auf Antrag des Anmelders oder einer von ihm bevollmächtigten Person erteilen das
-Internationale Büro und die mit der internationalen vorläufigen Prüfung beauftragte
-Behörde gegen Erstattung der entstehenden Auslagen Kopien eines jeden Schriftstücks,
-das sich in den Akten der internationalen Anmeldung oder vorgeblichen internationalen
-Anmeldung des Anmelders befindet.»
+Auf Antrag des Anmelders oder einer von ihm bevollmächtigten Person erteilen das Internationale Büro und die mit der internationalen vorläufigen Prüfung beauftragte Behörde gegen Erstattung der entstehenden Auslagen Kopien eines jeden Schriftstücks, das sich
+in den Akten der internationalen Anmeldung oder vorgeblichen internationalen Anmeldung des Anmelders befindet.»
+Fassung gemäss der von der PCT-Versammlung am 2. Okt. 2013 angenommenen Änd, in
+Kraft seit 1. Juli 2014 (AS 2014 2387).
 
 153
 
 0.232.141.11
-b)
 
 Gewerblicher Rechtsschutz
 
-Vorbehaltlich des Artikels 38 und der Regel 44ter.1 erteilt das Internationale
-Büro nach der internationalen Veröffentlichung der internationalen Anmeldung jedermann auf Antrag, gegen Erstattung der entstehenden Kosten, Kopien von allen in seiner Akte befindlichen Schriftstücken.
-
-c)41 Auf Antrag eines ausgewählten Amts stellt das Internationale Büro im Namen dieses Amtes Kopien des internationalen vorläufigen Prüfungsberichts
+Antrag, gegen Erstattung der entstehenden Kosten, Kopien von allen in seiner Akte befindlichen Schriftstücken.
+c)45 Auf Antrag eines ausgewählten Amts stellt das Internationale Büro im Namen dieses Amtes Kopien des internationalen vorläufigen Prüfungsberichts
 nach Absatz b zur Verfügung. Das Internationale Büro veröffentlicht die
-Einzelheiten eines solchen Antrags unverzüglich im Blatt.42
+Einzelheiten eines solchen Antrags unverzüglich im Blatt.46
+94.2
+
 Akteneinsicht bei der mit der internationalen vorläufigen Prüfung
 beauftragten Behörde
-
-94.2
 
 Auf Antrag des Anmelders, jeder von ihm bevollmächtigten Person oder – nach
 Erstellung des internationalen vorläufigen Prüfungsberichts – jeden ausgewählten
@@ -9419,9 +9417,9 @@ b)
 Auf Antrag und gegen Kostenerstattung übersendet das Internationale Büro
 Kopien der nach Absatz a erhaltenen Übersetzungen an jedermann.
 
-41
+45
 
-42
+46
 
 154
 
@@ -9436,8 +9434,8 @@ Internationale Büro mit der Übermittlung von Kopien des internationalen vorlä
 Prüfungsberichts beauftragt haben, werden auf der Internetseite der WIPO unter
 www.wipo.int/pct/en/texts/access_iper.html (auf Englisch) veröffentlicht.
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
@@ -9486,9 +9484,9 @@ Recherche:
 
 Ermässigungen
 
-4. Die internationale Anmeldegebühr ermässigt
-sich um folgenden Betrag, wenn die internationale Anmeldung in einer der in den Verwaltungsvorschriften vorgesehenen Formen
-eingereicht wird:
+4. Die internationale Anmeldegebühr ermässigt sich um folgenden Betrag, wenn die internationale Anmeldung in einer der in den
+Verwaltungsvorschriften vorgesehenen
+Formen eingereicht wird:
 a) in Papierform zusammen mit einer Kopie
 in elektronischer Form des Antrags und
 der Zusammenfassung im zeichenkodiertem Format:
@@ -9506,8 +9504,8 @@ Beschreibung, Ansprüche und Zusammenfassung zeichen-kodiert sind:
 200 Schweizer Franken
 300 Schweizer Franken
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
@@ -9520,8 +9518,8 @@ Staat seinen Wohnsitz hat, dessen nationales Pro-Kopf-Einkommen unter
 Festlegung ihrer Beitragsskala für die in den Jahren 1995, 1996 und 1997 zu
 zahlenden Beiträge verwendeten durchschnittlichen nationalen Pro-KopfEinkommen), oder, bis zu einer Entscheidung der PCT-Versammlung über die
 in diesem Unterabsatz erwähnten Berechtigungskriterien, eines der folgenden
-Staaten: Antigua und Barbuda, Bahrain, Barbados, Libysch-Arabische Dschamahirija, Oman, Seychellen, Singapur, Trinidad und Tobago und Vereinigte
-Arabische Emirate, oder
+Staaten: Antigua und Barbuda, Bahrain, Barbados, Libysch-Arabische
+Dschamahirija, Oman, Seychellen, Singapur, Trinidad und Tobago und Vereinigte Arabische Emirate, oder
 b) unabhängig davon, ob es sich um eine natürliche Person handelt oder nicht,
 Staatsangehöriger eines Staates ist und seinen Wohnsitz oder Sitz in einem
 Staat hat, der von den Vereinten Nationen als eines der am wenigsten entwickelten Länder eingestuft wird;
@@ -9532,9 +9530,17 @@ Kriterien erfüllen muss.
 
 0.232.141.11
 
+158
+
 Gewerblicher Rechtsschutz
 
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
+
+0.232.141.11
+
 Inhaltsverzeichnis
+
 Teil A: Einleitende Regeln
 Regel 1 Abkürzungen
 1.1 Bedeutung der Abkürzungen
@@ -9567,15 +9573,14 @@ Hauptanmeldung oder Hauptpatent
 4.12 Berücksichtigung der Ergebnisse einer früheren Recherche
 4.13 [Gestrichen]
 4.14 [Gestrichen]
-4.14bis Wahl der Internationalen Recherchenbehörde
-4.15 Unterschrift
-158
-
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+159
 
 0.232.141.11
 
+Gewerblicher Rechtsschutz
+
+4.14bis Wahl der Internationalen Recherchenbehörde
+4.15 Unterschrift
 4.16 Transkription oder Übersetzung bestimmter Wörter
 4.17 Erklärungen im Hinblick auf nationale Erfordernisse nach Regel 51bis.1 Absatz a Ziffern i bis v
 4.18 Erklärung über die Einbeziehung durch Verweis
@@ -9611,13 +9616,14 @@ Regel 11 Bestimmungen über die äussere Form der internationalen Anmeldung
 11.5 Blattformat
 11.6 Ränder
 11.7 Numerierung der Blätter
-11.8 Numerierung von Zeilen
-159
+160
+
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
-Gewerblicher Rechtsschutz
-
+11.8 Numerierung von Zeilen
 11.9 Schreibweise von Texten
 11.10 Zeichnungen, Formeln und Tabellen innerhalb des Textes
 11.11 Erläuterungen in Zeichnungen
@@ -9650,14 +9656,13 @@ Regel 13bis Erfindungen, die sich auf biologisches Material beziehen
 13bis.4 Bezugnahmen: Frist zur Einreichung von Angaben
 13bis.5 Bezugnahmen und Angaben für die Zwecke eines oder mehrerer Bestimmungsstaaten; verschiedene Hinterlegungen für verschiedene Bestimmungsstaaten; bei anderen als den mitgeteilten Hinterlegungsstellen vorgenommene Hinterlegungen
 13bis.6 Abgabe von Proben
-13bis.7 Nationale Erfordernisse: Mitteilung und Veröffentlichung
-160
-
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+161
 
 0.232.141.11
 
+Gewerblicher Rechtsschutz
+
+13bis.7 Nationale Erfordernisse: Mitteilung und Veröffentlichung
 Regel 13ter Protokoll der Nucleotid- und/oder Aminosäuresequenzen
 13ter.1 Verfahren vor der Internationalen Recherchenbehörde
 13ter.2 Verfahren vor der mit der internationalen vorläufigen Prüfung
@@ -9692,14 +9697,14 @@ Regel 19 Zuständigkeit des Anmeldeamts
 19.4 Übermittlung an das Internationale Büro als Anmeldeamt
 Regel 20 Internationales Anmeldedatum
 20.1 Feststellung nach Artikel 11 Absatz 1
-20.2 Positive Feststellung nach Artikel 11 Absatz 1
+162
 
-161
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
-Gewerblicher Rechtsschutz
-
+20.2 Positive Feststellung nach Artikel 11 Absatz 1
 20.3 Mängel nach Artikel 11 Absatz 1
 20.4 Negative Feststellung nach Artikel 11 Absatz 1
 20.5 Fehlende Teile
@@ -9733,15 +9738,14 @@ Buchstabe b
 Ziffer i
 26.4 Verfahren
 26.5 Entscheidung des Anmeldeamts
-Regel 26bis Berichtigung oder Hinzufügung eines Prioritätsanspruchs
-26bis.1 Berichtigung oder Hinzufügung eines Prioritätsanspruchs
-162
-
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+163
 
 0.232.141.11
 
+Gewerblicher Rechtsschutz
+
+Regel 26bis Berichtigung oder Hinzufügung eines Prioritätsanspruchs
+26bis.1 Berichtigung oder Hinzufügung eines Prioritätsanspruchs
 26bis.2 Mängel in Prioritätsansprüchen
 26bis.3 Wiederherstellung des Prioritätsrechts durch das Anmeldeamt
 Regel 26ter Berichtigung oder Hinzufügung von Erklärungen nach Regel 4.17
@@ -9775,14 +9779,14 @@ Regel 34 Mindestprüfstoff
 Regel 35 Zuständige Internationale Recherchenbehörde
 35.1 Zuständigkeit nur einer Internationalen Recherchenbehörde
 35.2 Zuständigkeit mehrerer Internationaler Recherchenbehörden
-35.3 Zuständigkeit, wenn das Internationale Büro nach Regel19.1 Absatz a Ziffer iii Anmeldeamt ist
+164
 
-163
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
-Gewerblicher Rechtsschutz
-
+35.3 Zuständigkeit, wenn das Internationale Büro nach Regel19.1 Absatz a Ziffer iii Anmeldeamt ist
 Regel 36 Mindestanforderungen an die Internationale Recherchenbehörde
 36.1 Aufzählung der Mindestanforderungen
 Regel 37 Fehlende oder mangelhafte Bezeichnung
@@ -9818,24 +9822,22 @@ Regel 43bis Schriftlicher Bescheid der Internationalen Recherchenbehörde
 43bis.1 Schriftlicher Bescheid
 Regel 44 Übermittlung des internationalen Recherchenberichts, des
 schriftlichen Bescheids und so weiter
-44.1 Kopien des Berichts oder der Erklärung und des schriftlichen Bescheids
-44.2 Bezeichnung oder Zusammenfassung
-164
 
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+165
 
 0.232.141.11
 
+Gewerblicher Rechtsschutz
+
+44.1 Kopien des Berichts oder der Erklärung und des schriftlichen Bescheids
+44.2 Bezeichnung oder Zusammenfassung
 44.3 Kopien angegebener Unterlagen
 Regel 44bis Internationaler vorläufiger Bericht der Internationalen Recherchenbehörde zur Patentfähigkeit
 44bis.1 Erstellung des Berichts; Übermittlung an den Anmelder
 44bis.2 Übermittlung an die Bestimmungsämter
 44bis.3 Übersetzung für die Bestimmungsämter
 44bis.4 Stellungnahme zu der Übersetzung
-Regel 44ter Vertraulichkeit des schriftlichen Bescheids, des Berichts, der
-Übersetzung und der Stellungnahme
-44ter.1 Vertraulichkeit
+Regel 44ter [Gestrichen]
 Regel 45 Übersetzung des internationalen Recherchenberichts
 45.1 Sprachen
 Regel 45bis Ergänzende internationale Recherchen
@@ -9861,11 +9863,12 @@ Regel 47 Übermittlung an die Bestimmungsämter
 47.2 Kopien
 47.3 Sprachen
 47.4 Ausdrücklicher Antrag nach Artikel 23 Absatz 2 vor der internationalen Veröffentlichung
-165
+166
+
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
-
-Gewerblicher Rechtsschutz
 
 Regel 48 Internationale Veröffentlichung
 48.1 Form und Art und Weise
@@ -9901,13 +9904,11 @@ Regel 51bis Nach Artikel 27 zulässige nationale Erfordernisse
 51bis.1 Zulässige nationale Erfordernisse
 51bis.2 Umstände, unter denen Unterlagen oder Nachweise nicht verlangt werden dürfen
 51bis.3 Gelegenheit, nationale Erfordernisse zu erfüllen
-
-166
-
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+167
 
 0.232.141.11
+
+Gewerblicher Rechtsschutz
 
 Regel 52 Änderung der Ansprüche, der Beschreibung und der Zeichnungen vor den Bestimmungsämtern
 52.1 Frist
@@ -9943,13 +9944,15 @@ Regel 57 Bearbeitungsgebühr
 Regel 58 Gebühr für die vorläufige Prüfung
 58.1 Befugnis zur Erhebung einer Gebühr
 58.2 [Gestrichen]
-58.3 Rückerstattung
-167
+
+168
+
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
-Gewerblicher Rechtsschutz
-
+58.3 Rückerstattung
 Regel 58bis Verlängerung der Fristen für die Zahlung von Gebühren
 58bis.1 Aufforderung durch die mit der internationalen vorläufigen
 Prüfung beauftragte Behörde
@@ -9978,21 +9981,21 @@ Regel 64 Stand der Technik für die internationale vorläufige Prüfung
 64.1 Stand der Technik
 64.2 Nicht-schriftliche Offenbarungen
 64.3 Bestimmte veröffentlichte Unterlagen
+
 Regel 65 Erfinderische Tätigkeit oder Nichtoffensichtlichkeit
 65.1 Bewertung des Standes der Technik
-65.2 Massgeblicher Zeitpunkt
-
-168
-
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
+169
 
 0.232.141.11
 
+Gewerblicher Rechtsschutz
+
+65.2 Massgeblicher Zeitpunkt
 Regel 66 Verfahren vor der mit der internationalen vorläufigen Prüfung
 beauftragten Behörde
 66.1 Grundlagen der internationalen vorläufigen Prüfung
 66.1bis Schriftlicher Bescheid der Internationalen Recherchenbehörde
+66.1ter Abschliessende Recherche
 66.2 Schriftlicher Bescheid der mit der internationalen vorläufigen
 Prüfung beauftragten Behörde
 66.3 Förmliche Stellungnahme gegenüber der mit der internationalen
@@ -10020,18 +10023,21 @@ Ansprüche
 Regel 69 Beginn der internationalen vorläufigen Prüfung und Prüfungsfrist
 69.1 Beginn der internationalen vorläufigen Prüfung
 69.2 Frist für die internationale vorläufige Prüfung
+
 Regel 70 Der internationale vorläufige Bericht zur Patentfähigkeit seitens
 der mit der internationalen vorläufigen Prüfung beauftragten Behörde (Internationaler vorläufiger Prüfungsbericht)
+
+170
+
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
+
+0.232.141.11
+
 70.1 Begriffsbestimmung
 70.2 Grundlage für den Bericht
 70.3 Angaben
 70.4 Daten
-169
-
-0.232.141.11
-
-Gewerblicher Rechtsschutz
-
 70.5 Klassifikation
 70.6 Feststellung nach Artikel 35 Absatz 2
 70.7 Angabe der Unterlagen nach Artikel 35 Absatz 2
@@ -10062,19 +10068,17 @@ Regel 74 Übersetzung der Anlagen des internationalen vorläufigen Prüfungsberi
 74.1 Inhalt der Übersetzung und Frist für ihre Übermittlung
 Regel 75 [Gestrichen]
 Regel 76 Übersetzung des Prioritätsbelegs; Anwendung bestimmter Regeln auf Verfahren vor den ausgewählten Ämtern
+171
+
+0.232.141.11
+
+Gewerblicher Rechtsschutz
+
 76.1 [Gestrichen]
 76.2 [Gestrichen]
 76.3 [Gestrichen]
 76.4 Frist für die Übersetzung des Prioritätsbelegs
 76.5 Anwendung bestimmter Regeln auf das Verfahren vor den ausgewählten Ämtern
-
-170
-
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
-
-0.232.141.11
-
 Regel 77 Befugnis nach Artikel 39 Absatz 1 Buchstabe b
 77.1 Ausübung der Befugnis
 Regel 78 Änderung der Ansprüche, der Beschreibung und der Zeichnungen vor den ausgewählten Ämtern
@@ -10101,8 +10105,16 @@ Regel 81 Änderung von im Vertrag festgesetzten Fristen
 Regel 82 Störungen im Postdienst
 82.1 Verzögerung oder Verlust bei der Postzustellung
 82.2 [Gestrichen]
+
 Regel 82bis Vom Bestimmungsstaat oder ausgewählten Staat zu entschuldigende Fristüberschreitungen
 82bis.1 Bedeutung von «Frist» in Artikel 48 Absatz 2
+172
+
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
+
+0.232.141.11
+
 82bis.2 Wiedereinsetzung in den vorigen Stand und
 andere Vorschriften, auf die Artikel 48 Absatz 2 anzuwenden ist
 Regel 82ter Berichtigung von Fehlern des Anmeldeamts oder des Internationalen Büros
@@ -10110,12 +10122,6 @@ Regel 82ter Berichtigung von Fehlern des Anmeldeamts oder des Internationalen B�
 Prioritätsanspruchs
 Regel 82quater Entschuldigung einer Fristüberschreitung
 82quater.1 Zu entschuldigende Fristüberschreitung
-171
-
-0.232.141.11
-
-Gewerblicher Rechtsschutz
-
 Regel 83 Das Recht zum Auftreten vor internationalen Behörden
 83.1 Nachweis des Rechts
 83.1bis Das Internationale Büro als Anmeldeamt
@@ -10140,8 +10146,16 @@ Regel 88 Änderung der Ausführungsordnung
 88.2 [Gestrichen]
 88.3 Erfordernis, dass bestimmte Staaten nicht widersprechen
 88.4 Verfahren
+
 Regel 89 Verwaltungsvorschriften
 89.1 Umfang
+
+173
+
+0.232.141.11
+
+Gewerblicher Rechtsschutz
+
 89.2 Entstehung
 89.3 Erlass und Inkrafttreten
 
@@ -10152,13 +10166,6 @@ elektronischen Mitteln
 89bis.1 Internationale Anmeldungen
 89bis.2 Andere Schriftstücke
 89bis.3 Übermittlung zwischen Ämtern
-172
-
-Zusammenarbeit auf dem Gebiet des Patentwesens.
-Ausführungsverordnung
-
-0.232.141.11
-
 Regel 89ter Kopien in elektronischer Form von auf Papier eingereichten
 Schriftstücken
 89ter.1 Kopien in elektronischer Form von auf Papier eingereichten
@@ -10186,6 +10193,14 @@ Regel 91 Berichtigung offensichtlicher Fehler in der internationalen Anmeldung u
 91.3 Zustimmung zu und Wirkung von Berichtigungen
 Regel 92 Schriftverkehr
 92.1 Erfordernis von Begleitschreiben und Unterschriften
+
+174
+
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
+
+0.232.141.11
+
 92.2 Sprachen
 92.3 Postversand durch nationale Ämter oder zwischenstaatliche Organisationen
 92.4 Benutzung des Telegrafen, Fernschreibers, Telefaxgeräts usw.
@@ -10195,13 +10210,6 @@ oder im Antrag auf internationale vorläufige Prüfung
 Regel 93 Aufbewahrung von Vorgängen und Akten
 93.1 Das Anmeldeamt
 93.2 Das Internationale Büro
-
-173
-
-0.232.141.11
-
-Gewerblicher Rechtsschutz
-
 93.3 Die Internationalen Recherchenbehörden und die mit der internationalen vorläufigen Prüfung beauftragten Behörden
 93.4 Vervielfältigungen
 Regel 93bis Art der Übermittlung von Unterlagen
@@ -10218,4 +10226,4 @@ Regel 96 Gebührenverzeichnis
 Anhang
 Gebührenverzeichnis
 
-174
+175
