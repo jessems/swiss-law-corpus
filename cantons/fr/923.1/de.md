@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "923.1"
 title: "Gesetz über die Fischerei"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/21249/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/21251/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4846"
 format: "pdf"
 ---
@@ -14,6 +14,7 @@ Gesetz
 vom 15. Mai 1979
 
 über die Fischerei
+
 Der Grosse Rat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 14. Februar 1973 über die Fischerei;
 gestützt auf die Vollziehungsverordnung des Bundesrates vom 8. Dezember
@@ -26,11 +27,8 @@ beschliesst:
 I. KAPITEL
 Allgemeine Bestimmungen
 Art. 1
-
 Gesetzgebung
-
 1 Die Fischerei in den kantonalen Gewässern wird geregelt:
-
 a) durch die Bundesgesetzgebung;
 b) durch das vorliegende Gesetz und seine Ausführungsbestimmungen;
 c) durch die interkantonalen Konkordate.
@@ -52,14 +50,13 @@ interkantonalen Konkordate geregelt ist.
 923.1
 
 Fischerei – G
+2
 
 Die Fischerei in den privaten Gewässern unterliegt den polizeilichen
 Vorschriften gemäss Kapitel IV.
 3 Die Artikel 32 Abs. 1, 37 und 45 gelten auch für die Fischzuchtanstalten
 sowie für die künstlich angelegten privaten Gewässer, in welche Fische und
 Krebse aus offenen Gewässern natürlicherweise nicht gelangen können.
-2
-
 Art. 3
 Fischereirecht
 1 Unter Fischereirecht versteht man das Recht, Fische, Krebse und
@@ -71,8 +68,11 @@ Rechtstiteln abgeleitet werden.
 3 Der Staat kann das Fischereirecht mit dem Patent- oder dem Pachtsystem
 verleihen.
 Art. 4
+
 Ausübung des Fischereirechts
+
 1 Niemand darf in den dem Regalrecht unterstellten Gewässern fischen,
+
 ohne im Besitze eines gemäss Artikel 3 Abs. 3 verliehenen Rechtes für eine
 der beiden Konzessionsarten zu sein.
 2 Ohne Bewilligung des Eigentümers darf niemand in den dem Regalrecht
@@ -120,18 +120,12 @@ Amt
 1 Das Amt für Wald, Wild und Fischerei (das Amt) ist mit den direkten
 
 Vollzugs- und den fischereitechnischen Aufgaben beauftragt.
-Es erfüllt die Sonderaufgaben, namentlich auch in administrativer
+2 Es erfüllt die Sonderaufgaben, namentlich auch in administrativer
 Hinsicht, die ihm von der Direktion übertragen werden.
-
-2
-
 Art. 8
 Konsultativkommission
-Die Konsultativkommission für die Fischerei setzt sich aus zwölf bis
+1 Die Konsultativkommission für die Fischerei setzt sich aus zwölf bis
 fünfzehn Mitgliedern zusammen, welche
-
-1
-
 a) den Freiburgischen Verband der Fischereivereine,
 b) das Amt für Umwelt,
 c) die Kommission für Umwelt-, Natur- und Landschaftsschutz,
@@ -141,16 +135,12 @@ d) die Ufereigentümer vertreten.
 Konkordate, der Ausführungsreglemente zu den Konkordaten, der Verträge
 und Beschlüsse über die Fischerei und ganz allgemein alle Fragen, welche
 ihr von den obgenannten Ausführungsorganen unterbreitet werden.
-
 III. KAPITEL
 Regal
 Art. 9
-1
-
 a) Verteilung der Gewässer
-
+1
 Der Staatsrat bezeichnet:
-
 a) die Pachtgewässer;
 3
 
@@ -248,12 +238,13 @@ Art. 14
 
 Natur des Patentes
 
+1
+
 Das Patent ist persönlich und unübertragbar. Seine Gültigkeit ist
 beschränkt auf das ganze Kalenderjahr, für das es ausgestellt wurde, oder
 auf einen Teil desselben.
 2 Niemand kann Inhaber mehrerer Patente der gleichen Kategorie für die
 gleiche Periode sein.
-1
 
 5
 
@@ -262,8 +253,12 @@ gleiche Periode sein.
 Fischerei – G
 
 Art. 15
+
 Form und Tragen des Patentes
-1 Das Fischereipatent ist von seinem Inhaber zu unterzeichnen. Das
+
+1
+
+Das Fischereipatent ist von seinem Inhaber zu unterzeichnen. Das
 allgemeine Patent ist mit einer neueren Fotografie des Inhabers zu
 versehen.
 2 Jeder Fischer muss das Patent bei sich tragen; er hat es auf Verlangen
@@ -278,14 +273,12 @@ Patententzug / Zurückbehaltung
 1 Das Patent wird vom Amt sofort entzogen, wenn ein Tatbestand eintritt
 
 oder nachträglich offenbar wird, der seine Erteilung verhindert hätte.
-Das Amt behält das Patent bis zum Urteilsspruch zurück, wenn der
+2 Das Amt behält das Patent bis zum Urteilsspruch zurück, wenn der
 Inhaber Gegenstand einer Strafuntersuchung wegen absichtlicher
 Übertretung der Fischereigesetzgebung oder wegen einer in Artikel 10
 Abs. 1 Bst. c, d oder e genannten Übertretung ist.
 3 Das von einer schweizerischen Gerichtsbehörde als Zusatzstrafe
 ausgesprochene Fischereiverbot bleibt vorbehalten.
-2
-
 Art. 17
 Verhinderung zum Fischen
 Wenn ein Patent entzogen oder zurückbehalten wird oder wenn aus
@@ -300,8 +293,11 @@ Pächter von Fischereilosen anwendbar.
 2 Personen, die nicht im Genuss ihrer bürgerlichen Rechte stehen, können
 nicht Pächter eines Fischereiloses sein.
 Art. 19
+
 Dauer und besondere Bedingungen
+
 1 Der Staatsrat setzt die Pachtdauer und die allgemeinen Bedingungen für
+
 die Verpachtung der Fischereilose fest.
 2 Die Direktion setzt die Sonderbestimmungen für jeden Pachtvertrag fest.
 
@@ -314,9 +310,7 @@ Fischerei – G
 IV. KAPITEL
 Ausübung der Fischerei
 Art. 20
-
 Fischereizeiten
-
 Der Staatsrat setzt die Perioden, die Tage und die Stunden fest, während
 denen die Fischerei gestattet ist.
 Art. 21
@@ -327,8 +321,12 @@ Die Fischerei ist verboten:
 a) in den vom Staatsrat als Schongebiete bezeichneten Gewässern;
 b) in den Fischzuchtanlagen.
 Art. 22
+
 Uferbegehungsrecht
-1 Die Fischer sind berechtigt, die Ufer der dem kantonalen Regal
+
+1
+
+Die Fischer sind berechtigt, die Ufer der dem kantonalen Regal
 unterstehenden Gewässer zur Ausübung der Fischerei zu begehen und sich
 dort aufzuhalten.
 2 Die Ausübung dieses Rechtes darf nicht durch Einzäunungen oder private
@@ -344,12 +342,12 @@ Art. 23
 
 Erlaubte Geräte
 
+1
+
 In den Regalgewässern sind ausschliesslich folgende Fischereigeräte
 zugelassen:
 a) für den Fischfang, die Ruten und ihr Zubehör; in den Pachtgewässern
 ist auch der Bären gestattet;
-1
-
 b) für den Krebsfang, die Kleinsetzbären oder Waagen.
 2 Um die gefangenen Fische aus dem Wasser zu ziehen, kann sich der
 Fischer eines Keschers oder eines Gaffs bedienen.
@@ -379,14 +377,13 @@ Art. 25
 
 Schutz der Fische
 a) Fangmindestmasse
-
 1 Der Staatsrat beschliesst die Fangmindestmasse der Fische.
 2 Jeder gefangene Fisch, der nicht das vorgeschriebene Mass erreicht, muss
-
 sofort, ob tot oder lebendig, ins Gewässer zurückversetzt werden.
-
 Art. 26
+
 b) Schonzeiten
+
 Fische, die zufällig ausserhalb der vom Staatsrat festgesetzten Zeiten
 gefangen werden, müssen, ob tot oder lebend, sofort wieder ins Gewässer
 zurückversetzt werden.
@@ -417,13 +414,17 @@ Fischereigeräte.
 Fischerei – G
 
 Art. 29
+
 Fischereiwettbewerb
+
 Das Amt kann anlässlich der Durchführung von Fischereiwettbewerben im
 Rahmen des Bundesgesetzes Ausnahmen von den gesetzlichen und
 reglementarischen Bestimmungen gestatten.
 Art. 30
 
 Fischhandel
+
+1
 
 Nach Ablauf der drei ersten Tage der vom Staatsrat festgesetzten
 allgemeinen und besonderen Schonzeiten dürfen Fische, die im Kanton
@@ -433,13 +434,13 @@ gleiche gilt jederzeit für Fische, die nicht das vorgeschriebene Mindestmass
 aufweisen.
 2 Ausnahmen bilden Fische, die erlaubterweise gefangen wurden und deren
 Herkunft nachgewiesen werden kann.
-1
-
 V. KAPITEL
 Schutz der Fischereiinteressen
 Art. 31
 
 Aufzucht und Wiederbevölkerung
+
+1
 
 Das Amt besorgt die Wiederbevölkerung der dem Regal unterstellten
 Gewässer. Zu diesem Zwecke betreibt es Fischzuchtanstalten oder -anlagen
@@ -450,8 +451,6 @@ Rahmen des Bundesgesetzes Massnahmen ergreifen oder Bewilligungen
 erteilen, die von den gesetzlichen Bestimmungen abweichen.
 3 Mindestens 30 % des Ertrages der Angelfischereipatente sind für die
 Wiederbevölkerung der Regalgewässer bestimmt.
-1
-
 Art. 32
 Einsätze, Fang und Verwendung von Wassertieren
 1 Die Einsätze von Fischen oder Fischnährtieren in Fischereigewässer
@@ -459,7 +458,9 @@ unterliegen der Bewilligung des Amtes.
 2 Der Fang und die Verwendung von Fischnährtieren und Köderfischen
 sind nur den Inhabern von Fischereipatenten gestattet.
 Art. 33
+
 Schifffahrt
+
 Der Staatsrat kann die Schifffahrt einschränken oder verbieten, soweit sie
 den allgemeinen Fischereiinteressen schädlich ist.
 
@@ -470,12 +471,15 @@ den allgemeinen Fischereiinteressen schädlich ist.
 Fischerei – G
 
 Art. 34
+
 Motorfahrzeuge
-1 Ohne besondere Bewilligung dürfen Motorfahrzeuge im Sinne des
+
+1
+
+Ohne besondere Bewilligung dürfen Motorfahrzeuge im Sinne des
 Bundesgesetzes über den Strassenverkehr nicht in den Regalgewässern
 verkehren oder sich aufhalten.
 2 Als Motorfahrzeuge gelten insbesondere auch Motorfahrräder.
-
 Art. 35
 
 Haustiere
@@ -490,18 +494,45 @@ nach einer ersten Warnung an den Eigentümer beschlagnahmt und
 zugunsten des Staates verkauft.
 3 Pferde und andere Reittiere dürfen Flussläufe nur auf dem kürzesten Weg
 überqueren.
+Art. 35a
+
+Kosten von Sicherungs- und Behebungsmassnahmen
+a) Nachteilige Einwirkung auf Regalgewässer
+1 Liegt eine nachteilige Einwirkung auf Regalgewässer mit Schäden am
+Fischbestand vor, so werden die Kosten für diesen Schaden gemäss Artikel
+59 des Bundesgesetzes vom 7. Oktober 1983 über den Umweltschutz dem
+Verursacher oder den Verursachern auferlegt.
+2 Bei der Berechnung der Kosten eines Fischschadens werden insbesondere
+berücksichtigt:
+a) gegebenenfalls die Kosten der vorbeugenden Massnahmen, welche die
+Behörden zur Vermeidung von schädlichen Auswirkungen getroffen
+haben;
+b) die Verminderung des Ertragsvermögens der geschädigten
+Fischgewässer;
+c) die Aufwendungen für die Behebungsmassnahmen (Kosten für die
+Wiederbevölkerung und Nebenausgaben);
+d) die übrigen Nachteile, die sich aus dem Schaden am Fischbestand
+ergeben.
+3 Das Amt macht den Anspruch des Staates gegenüber den Verursachern
+anhand einer Verfügung geltend; gegebenenfalls entscheidet es über die
+Aufteilung der Kosten entsprechend ihren Verursacheranteilen.
 Art. 36
 
-Verunreinigung der Gewässer
+b) Inhaber eines Fischereirechts
 
-1 In Fällen von Verunreinigung der Regalgewässer ist der Staat Zivilpartei
+1…
 
-in Fragen der ihm geschuldeten Entschädigungen für die Kosten der
-Wiederbevölkerung, für den Ausfall des Fischereiertrages, für Schätzungen
-und Taxationen.
-2 In bezug auf den Fischereipächter besorgt der Staat lediglich die
-Wiederbevölkerung der verunreinigten Gewässer. Der Pächter kann gegen
-den Verantwortlichen für zusätzlich erlittenen Schaden Zivilklage führen.
+10
+
+923.1
+
+Fischerei – G
+2
+
+In bezug auf den Fischereipächter besorgt der Staat lediglich die
+Wiederbevölkerung der Gewässer im Falle einer nachteiligen Einwirkung.
+Der Pächter kann gegen den Verantwortlichen für zusätzlich erlittenen
+Schaden Zivilklage führen.
 3 Jeder Inhaber eines Fischereirechtes kann Klage auf Einstellung von
 Störungen führen gegenüber demjenigen, der ihn rechtswidrig in der
 Ausübung seines Rechtes beeinträchtigt, indem er Wasser verunreinigt,
@@ -513,33 +544,28 @@ Art. 37
 
 Mindestwassermenge
 
+1
+
 Die - auch nur zeitweilige - Trockenlegung eines Wasserlaufs, eines
 Kanals oder eines Sees ist untersagt.
 2 Die im Bundesgesetz vorgesehenen technischen Eingriffe unterliegen
 einer vorherigen schriftlichen Bewilligung der Direktion.
-1
-
 3…
 4 In Wasserläufen, deren niedrigster Wasserstand unter 50 Sekundenlitern
 liegt, darf Wasser weder entnommen noch abgeleitet oder gestaut werden.
-
-10
-
-923.1
-
-Fischerei – G
-
-Der Staatsrat kann jedoch Abweichungen von den im vorstehenden
+5 Der Staatsrat kann jedoch Abweichungen von den im vorstehenden
 Absatz 4 vorgesehenen Vorschriften bewilligen:
 a) wenn die Entnahme bezweckt, die Trinkwasserbedürfnisse der
 ständigen Bevölkerung einer Ortschaft sicherzustellen;
 b) wenn ein Wasserlauf für die Fischerei, die Biologie oder den
 Naturschutz ohne Bedeutung ist.
-5
-
 Art. 38
+
 Maschinelle Reinigungsarbeiten und Materialgewinnung
-1 In den Regalgewässern dürfen während der Laichzeit der dort
+
+1
+
+In den Regalgewässern dürfen während der Laichzeit der dort
 vorkommenden Edelfische (Forellen vom 1. Oktober bis 1. März; Äschen
 vom 1. Dezember bis 15. Mai) keine maschinellen Reinigungsarbeiten oder
 Materialgewinnungen bewilligt werden.
@@ -551,24 +577,33 @@ welche einen Wasserlauf berühren.
 Bei Ausnahmebewilligungen wird die Wiedergutmachung der
 Fischereischäden vorbehalten. Bei Wasserbauarbeiten beschränkt sich aber
 die Wiedergutmachung auf die Massnahmen zum Schutz der Fische.
+11
+
+923.1
+
+Fischerei – G
+
 Art. 39
+
 Verschiedene Einrichtungen
-1 Die Pumpanlagen, die Schleusen und Wannen von Teichen,
+
+1
+
+Die Pumpanlagen, die Schleusen und Wannen von Teichen,
 Schwimmbecken und Bewässerungsanlagen, welche das Wasser eines Sees,
-eines Kanals oder eines Wasserlaufs benützen, sind
-mit
+eines Kanals oder eines Wasserlaufs benützen, sind mit
 Schutzvorrichtungen gegen das Eindringen von Fischen zu versehen.
 2 Die Direktion kann jederzeit die Inspektion von Werkanlagen oder
 hydraulischen Einrichtungen, welche Regalgewässer benützen, anordnen.
 Art. 40
+
 Vollzug der Massnahmen
+
 Wenn eine Person, die durch die Gesetzgebung des Bundes oder des
 Kantons, durch eine Konzession oder eine Bewilligung zu gewissen
 Massnahmen zum Schutze der Fische verpflichtet ist, ihren
-Verpflichtungen nicht
-nachkommt,
-kann die
-Direktion die
+Verpflichtungen nicht nachkommt, kann
+die Direktion die
 vorgeschriebenen Massnahmen auf Kosten der fehlbaren Person ausführen
 lassen.
 Art. 41
@@ -577,37 +612,23 @@ Andere Schutzmassnahmen
 
 Der Staatsrat kann alle weiteren technischen oder finanziellen Massnahmen
 ergreifen:
-
-11
-
-923.1
-
-Fischerei – G
-
 a) zur Förderung der Forschung auf den Gebieten der Hydrologie und der
 Fischereiwissenschaft, insbesondere der Erfassung und Bekämpfung
 von Fischkrankheiten, der Bewirtschaftung der Fischgewässer und der
 Fischereiwirtschaft;
 b) zum Kampf gegen das Überhandnehmen unerwünschter Fische;
-c) für die Ausbildung der mit der Bewirtschaftung und
+c) für die Ausbildung der mit der Bewirtschaftung und der
 Fischereiaufsicht betrauten Beamten sowie der Berufsfischer;
-
-der
-
 d) zur Förderung des Absatzes inländischer Fische;
-e) zur Wiederherstellung und
-Verbesserung der öffentlichen
+e) zur Wiederherstellung und Verbesserung der öffentlichen
 Fischgewässer;
 f) zur Förderung einer der Kenntnis der Pflanzen- und Tierwelt des
 Wassers dienenden Aufklärung.
 VI. KAPITEL
 Fischereiaufsicht
 Art. 42
-
 Beamte
-
 1 Mit der Fischereiaufsicht sind beauftragt:
-
 a) die
 Wildhüter-Fischereiaufseher
 Verwaltungspersonal des Amtes;
@@ -617,6 +638,11 @@ und
 das
 
 vereidigte
+12
+
+Fischerei – G
+
+923.1
 
 b) die Polizeibeamten;
 c) das Forstpersonal;
@@ -630,19 +656,11 @@ Art. 43
 Rechte und Pflichten der Beamten
 a) im Allgemeinen
 1 Die mit der Fischereiaufsicht beauftragten Beamten sind verpflichtet, alle
-Widerhandlungen gegen die Gesetze über die Fischerei, über den
-Wasserbau und über den Gewässerschutz, von denen sie Kenntnis erhalten,
-der zuständigen Behörde zu melden; sie haben alle nötigen Massnahmen zu
-ergreifen, um den Tatbestand festzustellen, die Schuldigen ausfindig zu
-machen und weitere Übertretungen zu verhindern.
+Widerhandlungen gegen die Fischerei- und die Gewässergesetzgebung, von
+denen sie Kenntnis erhalten, der zuständigen Behörde zu melden; sie haben
+alle nötigen Massnahmen zu ergreifen, um den Tatbestand festzustellen, die
+Schuldigen ausfindig zu machen und weitere Übertretungen zu verhindern.
 2 Sie haben namentlich das Recht, jederzeit
-
-12
-
-Fischerei – G
-
-923.1
-
 a) Fischer ohne Fischereirechtsausweis aufzufordern, ihnen zwecks
 Feststellung ihrer Identität auf den nächsten Polizeiposten zu folgen;
 b) die Fischer aufzufordern, ihre Geräte und Fangprodukte vorzuweisen;
@@ -664,8 +682,16 @@ sowie widerrechtlich gefangene Fische zu beschlagnahmen.
 Widerstand leistet.
 4 Die Unverletzlichkeit des Hausfriedens bleibt gewahrt.
 
+13
+
+923.1
+
+Fischerei – G
+
 Art. 44
+
 b) Interkantonale Zusammenarbeit
+
 Der Staatsrat schliesst die notwendigen Vereinbarungen ab, um die
 Bedingungen festzulegen, unter denen die mit der Fischereiaufsicht
 betrauten Beamten
@@ -674,13 +700,6 @@ b) zur Ausübung ihres Amtes sich auf das Gebiet eines andern Kantons
 begeben dürfen.
 Art. 44bis Rechtsschutz
 ...
-
-13
-
-Fischerei – G
-
-923.1
-
 VIbis. KAPITEL
 Rechtsmittel
 Art. 44ter
@@ -695,8 +714,11 @@ Alle Widerhandlungen gegen das vorliegende Gesetz oder seine
 Ausführungsbestimmungen werden gemäss den Bestimmungen der
 Bundesgesetzgebung bestraft.
 Art. 46
+
 Entzug des Fischereirechtes
+
 1 Der im Bundesgesetz vorgesehene Entzug des Fischereirechtes zieht den
+
 sofortigen Entzug des Fischereipatentes oder der Fischereikarte nach sich.
 2 Der gegenüber dem Pächter eines Fischereiloses verhängte Entzug zieht
 die Auflösung des Pachtvertrages nach sich.
@@ -704,39 +726,38 @@ die Auflösung des Pachtvertrages nach sich.
 Staates.
 Art. 47
 Zurückbehalt der Bewilligung
-Die Fischereibewilligung wird vom Beamten, der die Übertretung
+1 Die Fischereibewilligung wird vom Beamten, der die Übertretung
 festgestellt hat, sofort zurückbehalten.
-2 Sie wird erst nach Bezahlung der Busse und der Verfahrenskosten
-zurückerstattet.
-1
-
-Art. 48
-Beschlagnahme
-1 Auch wenn keine bestimmte Person verfolgt oder verurteilt werden kann,
-werden verbotene oder auf widerrechtliche Weise verwendete
-Fischereigeräte sowie die widerrechtlich gefangenen Fische oder der Ertrag
-aus deren Verkauf zugunsten des Staates eingezogen.
-2 Erlaubte Fischereigeräte werden dem Eigentümer nach Bezahlung der
-Busse und der Verfahrenskosten zurückerstattet.
 
 14
 
 923.1
 
 Fischerei – G
+2
 
+Sie wird erst nach Bezahlung der Busse und der Verfahrenskosten
+zurückerstattet.
+Art. 48
+
+Beschlagnahme
+
+1 Auch wenn keine bestimmte Person verfolgt oder verurteilt werden kann,
+
+werden verbotene oder auf widerrechtliche Weise verwendete
+Fischereigeräte sowie die widerrechtlich gefangenen Fische oder der Ertrag
+aus deren Verkauf zugunsten des Staates eingezogen.
+2 Erlaubte Fischereigeräte werden dem Eigentümer nach Bezahlung der
+Busse und der Verfahrenskosten zurückerstattet.
 Art. 49
 
 Verfolgung und Beurteilung
 
 Widerhandlungen werden nach dem Justizgesetz verfolgt und beurteilt.
 Art. 50
-
 Bekanntgabe der Urteile
-
-1 Jedes Strafurteil betreffend die Fischerei muss, sobald es rechtskräftig ist,
-
-durch die Gerichtsschreiberei dem Amt mitgeteilt werden.
+1 Jeder Entscheid, den eine Strafbehörde in Anwendung dieses Gesetzes
+gefällt hat, wird dem Amt mitgeteilt, sobald er rechtskräftig ist.
 2 Der Entzug eines Fischereirechtes ist durch das Amt dem Eidgenössischen
 Amt für Umweltschutz, Abteilung Fischerei, mitzuteilen.
 VIII. KAPITEL
