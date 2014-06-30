@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Verordnung vom 24. Oktober 2007 über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE)"
 short: "VZAE"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20140101-de-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20140701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20140701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Erwerbstätigkeit
 142.201
 
 (VZAE)
-vom 24. Oktober 2007 (Stand am 1. Januar 2014)
+vom 24. Oktober 2007 (Stand am 1. Juli 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 16. Dezember 20051 über die Ausländerinnen
@@ -3024,6 +3024,26 @@ Verordnung vom 19. Januar 196586 über die Zusicherung der Aufenthaltsbewilligun
 Verordnung vom 6. Oktober 198687 über die Begrenzung der Zahl der Ausländer.
 
 Art. 91a88
+
+Übergangsbestimmung zu den autonomen Vorauskontingenten
+für Staatsangehörige von Kroatien
+
+1 Bis zum Inkrafttreten des Protokolls zur Ausdehnung des Freizügigkeitsabkom-
+
+mens auf Kroatien werden für die Erteilung von Kurzaufenthaltsbewilligungen nach
+Artikel 19 und Aufenthaltsbewilligungen nach Artikel 20 an Staatsangehörige von
+Kroatien zusätzliche jährliche Kontingente für den Bund reserviert.
+2 Für die in Absatz 1 genannten Staatsangehörigen gelten pro rata temporis folgende
+
+jährliche Höchstzahlen für den Bund:
+a.
+
+Aufenthaltsbewilligungen (Art. 20): 50;
+
+b.
+
+Kurzaufenthaltsbewilligungen (Art. 19): 450.
+
 Art. 92
 
 Inkrafttreten
@@ -3044,8 +3064,8 @@ Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 1993 1460 2944, 1994 2310, 1995 4869 5243, 1997 2410, 1998 860 2726,
 2002 1769 1778 3571 4167 Ziff. II , 2004 4389 5397, 2005 4841, 2006 1945 Anhang 3
 Ziff. 12 4225 4705 Ziff. II 87 4739 Ziff. I 4 4869 Ziff. I 6, 2007 4967]
-Eingefügt durch Ziff. I der V vom 18. Juni 2008 (AS 2008 2737). Aufgehoben durch
-Ziff. I der V vom 4. Dez. 2009, mit Wirkung seit 1. Jan. 2010 (AS 2009 6413).
+Eingefügt durch Ziff. I der V vom 18. Juni 2008 (AS 2008 2737). Fassung gemäss Ziff. I
+der V vom 29. Nov. 2013, in Kraft seit 1. Juli 2014 (AS 2013 4371, 2014 997).
 
 142.201
 
