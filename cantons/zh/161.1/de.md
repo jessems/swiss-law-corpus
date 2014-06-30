@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "161.1"
 title: "Verordnung über die politischen Rechte"
 lang: "de"
-version: "2013-05-01"
-source: "https://zh.odat.ch/cc/161.1-080.html"
+version: "2014-07-01"
+source: "https://zh.odat.ch/cc/161.1-085.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22254"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -699,6 +699,16 @@ Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 
 ###### § 71[^12]
 
+# Übergangsbestimmungen zur Änderung vom 16. April 2014
+
+(OS 69, 273)[^14]
+
+<sup>1</sup> Die Gemeinden übergeben der Stadt Zürich die Daten und Akten, die zur Führung des zentralen Stimmregisters für Auslandschweizerinnen und Auslandschweizer notwendig sind, gemäss Anweisungen des Statistischen Amtes.
+
+<sup>2</sup> Die Gemeinden leiten Meldungen und andere Eingaben zum Stimmrecht von Auslandschweizerinnen und Auslandschweizern, die nach der Einführung des zentralen Stimmregisters bei ihnen eintreffen, unverzüglich an die Stadt Zürich weiter.
+
+<sup>3</sup> Für die Teilnahme der Auslandschweizerinnen und Auslandschweizer am Urnengang vom 28. September 2014 gelten die bisherigen Regelungen und Zuständigkeiten.
+
 [^1]: OS 59, 313. Vom Bund genehmigt am 24. November 2004.
 [^2]: LS 161.
 [^3]: SR 161.1.
@@ -712,6 +722,7 @@ Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 [^11]: LS 101.
 [^12]: Aufgehoben durch RRB vom 9. Dezember 2009 (OS 64, 883; ABl 2009, 2463). In Kraft seit 1. Januar 2010.
 [^13]: Fassung gemäss RRB vom 30. Januar 2013 (OS 68, 136; ABl 2013-02-08). In Kraft seit 1. Mai 2013.
-[^14]: SR 210.
-[^15]: SR 311.0.
-[^16]: Eingefügt durch RRB vom 15. August 2007 (OS 62, 344; ABl 2007, 1469). In Kraft seit 1. Oktober 2007.
+[^14]: Eingefügt durch RRB vom 16. April 2014 (OS 69, 273; ABl 2014-04-25). In Kraft seit 1. Juli 2014.
+[^15]: SR 210.
+[^16]: SR 311.0.
+[^17]: Eingefügt durch RRB vom 15. August 2007 (OS 62, 344; ABl 2007, 1469). In Kraft seit 1. Oktober 2007.
