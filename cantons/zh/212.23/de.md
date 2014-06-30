@@ -1,29 +1,28 @@
 ---
 jurisdiction: "ZH"
 number: "212.23"
-title: "Beschluss des Kantonsrates über die Anzahl der Beisitzenden der Arbeitsgerichte"
+title: "Beschluss des Kantonsrates über die Zahl der Beisitzenden der Arbeitsgerichte für die Amtsdauer 2014–2020"
 lang: "de"
-version: "2011-05-30"
-source: "https://www.lexfind.ch/tolv/133560/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/133562/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23814"
 format: "pdf"
 ---
 
 212.23
 Beschluss des Kantonsrates
-über die Anzahl der Beisitzenden
-der Arbeitsgerichte
-(vom 30. Mai 2011)1
+über die Zahl der Beisitzenden der Arbeitsgerichte
+für die Amtsdauer 2014–2020
+(vom 21. Oktober 2013)1
 Der Kantonsrat,
-nach Einsichtnahme in den Antrag des Obergerichts vom 17. November 20102 und den geänderten Antrag der Justizkommission vom
-1. März 20113,
-beschliesst4:
-I. Die Zahl der Beisitzenden der Arbeitsgerichte für den Rest
-der Amtsdauer 2008–2014 wird wie folgt festgesetzt:
+nach Einsichtnahme in den Antrag des Obergerichts vom 19. Juni 20132
+und in den Antrag der Justizkommission vom 10. September 20133,
+beschliesst:
+I. Die Zahl der Beisitzenden der Arbeitsgerichte wird für die
+Amtsdauer 2014–2020 wie folgt festgesetzt:
 Bezirksgericht
 
-Zahl der
-Beisitzenden
+Zahl der Beisitzenden
 
 Affoltern
 Andelfingen
@@ -36,6 +35,7 @@ Meilen
 Pfäffikon
 Uster
 Winterthur
+Zürich
 
 12
 12
@@ -47,18 +47,20 @@ Winterthur
 22
 24
 24
-40
+30
+120
 
-II. Dieser Beschluss tritt sofort in Kraft4.
+II. Dieser Beschluss tritt per 1. Juli 2014 in Kraft. Gleichzeitig
+wird der Beschluss des Kantonsrates über die Anzahl der Beisitzenden
+der Arbeitsgerichte vom 30. Mai 2011 aufgehoben.
 
 1
 
-OS 66, 404.
-ABl 2010, 2737.
-3 ABl 2011, 647.
-4 ABl 2011, 1720.
+OS 69, 107.
+ABl 2013-07-12.
+3 ABl 2013-09-20.
 2
 
-1. 7. 11 - 73
+1. 7. 14 - 85
 
 1
