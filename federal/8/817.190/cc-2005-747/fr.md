@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/747"
 title: "Ordonnance du 23 novembre 2005 concernant l'abattage d'animaux et le contrôle des viandes (OAbCV)"
 short: "OAbCV"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/747/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-747-20140101-fr-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/747/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-747-20140701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et le contrôle des viandes
 817.190
 
 (OAbCV)
-du 23 novembre 2005 (Etat le 1er janvier 2014)
+du 23 novembre 2005 (Etat le 1er juillet 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 37 et 46 de la loi du 9 octobre 1992 sur les denrées alimentaires1,
@@ -817,7 +817,7 @@ Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1e
 
 Denrées alimentaires et objets usuels
 
-d. et e34 …;
+d. et e34 …
 f.
 
 les déclarations sanitaires obligatoires.
@@ -2169,8 +2169,7 @@ les déclarations sanitaires.
 
 4 Le vétérinaire dirigeant transmet ces données à l’office vétérinaire cantonal pour
 
-saisie dans le système d’information central au sens de l’art. 65a de l’ordonnance du
-27 juin 1995 sur les épizooties88.89
+saisie dans le système d’information pour les données d’exécution du service vétérinaire public (ASAN) visé dans l’ordonnance du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public88.89
 
 Chapitre 8
 
@@ -2187,17 +2186,30 @@ le contrôle des viandes. Les émoluments sont calculés en fonction du travail 
 2 Par animal de boucherie, les émoluments pour le contrôle à l’abattoir se montent
 
 à:90
+
+86
+87
+88
+89
+
+90
+91
+92
+
 Francs
 au minimum
 
 Francs
 au maximum
 
+a.91 animaux de l’espèce bovine âgés
+de plus de 6 semaines
+
 7.50
 
 12.—
 
-animaux de l’espèce bovine âgés
+b.92 animaux de l’espèce bovine âgés
 de moins de 6 semaines
 
 3.—
@@ -2206,39 +2218,21 @@ de moins de 6 semaines
 
 c.
 
+0.30
+
+8.—
+
 mouton
 
-0.30
-
-8.—
-
-d.
-
-chèvre
-
-0.30
-
-8.—
-
-a.91 animaux de l’espèce bovine âgés
-de plus de 6 semaines
-b.92
-
-86
-87
-88
-89
-90
-91
-92
-
 Nouvelle teneur selon le ch. II 1 de l’O du 16 mai 2007, en vigueur depuis le
 1er juil. 2007 (RO 2007 2711).
 Nouvelle teneur selon le ch. II 1 de l’O du 16 mai 2007, en vigueur depuis le
 1er juil. 2007 (RO 2007 2711).
-RS 916.401
-Introduit par le ch. 4 de l’annexe à l’O du 15 nov. 2006, en vigueur depuis le
-1er janv. 2009 (RO 2006 5217, 2008 5587 al. 1 let. b).
+RS 916.408
+Introduit par le ch. 4 de l’annexe à l’O du 15 nov. 2006 (RO 2006 5217, 2008 5587 al. 1
+let. b). Nouvelle teneur selon le ch. II 6 de l’annexe 3 à l’O du 6 juin 2014 concernant les
+systèmes d’information du service vétérinaire public, en vigueur depuis le 1er juil. 2014
+(RO 2014 1691).
 Nouvelle teneur selon le ch. I de l’O du 29 oct. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5169).
 Nouvelle teneur selon le ch. I de l’O du 29 oct. 2008, en vigueur depuis le 1er janv. 2009
@@ -2251,6 +2245,20 @@ Nouvelle teneur selon le ch. I de l’O du 29 oct. 2008, en vigueur depuis le 1e
 817.190
 
 Denrées alimentaires et objets usuels
+
+Francs
+au minimum
+
+Francs
+au maximum
+
+d.
+
+chèvre
+
+0.30
+
+8.—
 
 e.
 
@@ -2284,9 +2292,7 @@ volaille domestique, lapin domestique
 
 0.20
 
-i.93
-
-gibier d’élevage
+i.93 gibier d’élevage
 
 0.75
 
@@ -2378,7 +2384,7 @@ et 56, al. 2, seront mis en vigueur ultérieurement.96
 
 [RO 1995 1666, 1998 1575 annexe ch. 1, 1999 1523 annexe ch. 1, 2003 4955 art. 5,
 2004 3079 art. 43 al. 2 ch. 1 4057 annexe 3 ch. 2]
-Ils entrent en vigueur le 1er janv. 2007 selon l’O du 15 nov. 2006 (RO 2006 4809).
+En vigueur depuis le 1er janv. 2007 selon l’O du 15 nov. 2006 (RO 2006 4809).
 
 31
 
