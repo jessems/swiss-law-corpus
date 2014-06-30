@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "173.1"
 title: "Bezirksverwaltungsgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/127987/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/127999/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22831"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ Verfügung.
 § 8. Die Bezirksbehörden erstatten den vorgesetzten Behörden Berichterstattung
 jährlich Bericht über ihre Tätigkeit.
 
-1. 1. 14 - 83
+1. 1. 16 - 91
 
 1
 
@@ -77,8 +77,8 @@ mit Genehmigung des Regierungsrates einen oder mehrere Stellvertreter. Sie oder 
 b. Aufgaben
 
 § 12. 1 Dem Statthalteramt obliegen vor allem die Aufsicht über
-die Ortspolizei, das Strassenwesen der Gemeinden und das Feuerwehrwesen, der Entscheid über Rechtsmittel aus diesen Gebieten und
-die Handhabung des Übertretungsstrafrechts; besondere Bestimmungen sind vorbehalten.12
+die Ortspolizei, das Strassenwesen der Gemeinden und das Feuerwehrwesen sowie die Handhabung des Übertretungsstrafrechts; besondere
+Bestimmungen sind vorbehalten.15
 2 Das Statthalteramt kann sich der Hilfe der Polizei und der Gemeindebehörden bedienen.
 3 Die Statthalterin oder der Statthalter vollzieht besondere Aufträge
 des Regierungsrates.9
@@ -92,6 +92,7 @@ Wahlkreise und politische Gemeinden vom 28. April 1878,
 b. das Gesetz über die Bezirkshauptorte vom 6. Dezember 1931,
 c. das Gesetz betreffend die Organisation der Bezirksbehörden vom
 24. März 1901.
+
 2
 
 Bezirksverwaltungsgesetz (BezVG)
@@ -130,9 +131,14 @@ vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar
 13 Fassung gemäss Kinder- und Jugendhilfegesetz vom 14. März 2011 (OS 66,
 991; ABl 2010, 17). In Kraft seit 1. Januar 2012.
 14 Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
+15 Fassung gemäss Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262;
+ABl 2011, 1119). In Kraft seit 1. Juli 2014.
+16 Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
+17 Die Gemeinde Kyburg wurde nach dem Zusammenschluss mit der Gemeinde
+Illnau-Effretikon auf 1. Januar 2016 aus der Liste entfernt.
 2
 
-1. 1. 14 - 83
+1. 1. 16 - 91
 
 3
 
@@ -159,8 +165,8 @@ Bubikon, Dürnten, Fischenthal, Gossau, Grüningen, Hinwil, Rüti,
 Seegräben, Wald und Wetzikon.
 Bezirk Uster: Hauptort Uster. Zugehörige Gemeinden: Dübendorf,
 Egg, Fällanden, Greifensee, Maur, Mönchaltorf, Schwerzenbach, Uster, Volketswil und Wangen-Brüttisellen.
-Bezirk Pfäffikon: Hauptort Pfäffikon. Zugehörige Gemeinden: Bauma,
-Fehraltorf, Hittnau, Illnau-Effretikon, Kyburg, Lindau, Pfäffikon, Russikon, Sternenberg, Weisslingen, Wila und Wildberg.
+Bezirk Pfäffikon:16, 17 Hauptort Pfäffikon. Zugehörige Gemeinden:
+Bauma, Fehraltorf, Hittnau, Illnau-Effretikon, Lindau, Pfäffikon, Russikon, Weisslingen, Wila und Wildberg.
 Bezirk Winterthur:14 Hauptort Winterthur. Zugehörige Gemeinden:
 Altikon, Brütten, Dägerlen, Dättlikon, Dinhard, Elgg, Ellikon a. d. Th.,
 Elsau, Hagenbuch, Hettlingen, Hofstetten, Neftenbach, Pfungen,
@@ -189,6 +195,6 @@ Bezirk Dietikon: Hauptort Dietikon. Zugehörige Gemeinden: Aesch,
 Birmensdorf, Dietikon, Geroldswil, Oberengstringen, Oetwil a. d. L.,
 Schlieren, Uitikon, Unterengstringen, Urdorf und Weiningen.
 
-1. 1. 14 - 83
+1. 1. 16 - 91
 
 5
