@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/21/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/35093/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/35095/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7063"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ VIII D/21/1
 Einführungsgesetz zum Bundesgesetz über die
 Krankenversicherung
 (EG KVG)
-Vom 7. Mai 2006 (Stand 1. Januar 2013)
+Vom 7. Mai 2006 (Stand 1. Juli 2014)
 
 (Erlassen von der Landsgemeinde am 7. Mai 2006)
 
@@ -34,7 +34,7 @@ Regierungsrat
 
 1
 
-Der Regierungsrat vollzieht das Bundesgesetz über die Krankenversicherung. Er ist für die gemäss Bundesgesetz den Kantonen obliegenden Aufga ben zuständig, sofern das vorliegende Einführungsgesetz und seine Ausführungsvorschriften nichts anderes vorsehen.
+Der Regierungsrat vollzieht das Bundesgesetz über die Krankenversicherung. Er ist für die gemäss Bundesgesetz den Kantonen obliegenden Aufgaben zuständig, sofern das vorliegende Einführungsgesetz und seine Ausführungsvorschriften nichts anderes vorsehen.
 2
 Der Regierungsrat ist insbesondere zuständig für:
 a.
@@ -119,7 +119,6 @@ Versicherungspflicht
 
 Die Gemeinden sorgen für die Einhaltung der Versicherungspflicht gemäss
 den Bestimmungen des Krankenversicherungsgesetzes (Art. 3 und 6 KVG). *
-
 2
 
 VIII D/21/1
@@ -140,8 +139,9 @@ Die Kontrollstelle (Art. 7 Abs. 2) fordert eine versicherungspflichtige Person, 
 Sie weist eine versicherungspflichtige Person, die nicht innert eines Monats dieser Aufforderung nachgekommen ist, einem Versicherer zur Aufnahme zu.
 3
 Die gesetzlichen Vertreter von Neugeborenen sowie alle Personen, die neu
-im Kanton Glarus Wohnsitz nehmen, haben innert dreier Monate der Kontrollstelle einen Versicherungsnachweis einzureichen. Andernfalls geht die
-Kontrollstelle gemäss den Absätzen 1 und 2 vor.
+im Kanton Glarus Wohnsitz nehmen, haben innert dreier Monate der
+Kontrollstelle einen Versicherungsnachweis einzureichen. Andernfalls geht
+die Kontrollstelle gemäss den Absätzen 1 und 2 vor.
 Art. 9
 
 Auskunfts- und Meldepflicht
@@ -297,8 +297,7 @@ Junge Erwachsene in Ausbildung ohne selbstständigen Anspruch
 Junge Erwachsene in Ausbildung, deren Unterhalt zur Hauptsache von den
 Eltern in Erfüllung der gesetzlichen Unterstützungspflicht bestritten wird, haben keinen
 selbstständigen
-Anspruch
-auf
+Anspruch auf
 Prämienverbilligung
 (Art. 13 Abs. 2 Bst. b). Als junge Erwachsene gelten volljährige Personen, die
 das 25. Altersjahr noch nicht erreicht haben.
@@ -357,7 +356,9 @@ Personen mit Wohnsitz in einem Staat der EU
 
 1
 
-Für die Berechnung und die Ausrichtung der Prämienverbilligung von versicherten Personen mit Wohnsitz in einem Mitgliedstaat der EU regelt der Regierungsrat das Verfahren. Insbesondere kann er das Bundesverfahren sowie die vom Bund festgelegten Durchschnittsprämien als massgeblich erklären.
+Für die Berechnung und die Ausrichtung der Prämienverbilligung von versicherten Personen mit Wohnsitz in einem Mitgliedstaat der EU regelt der
+Regierungsrat das Verfahren. Insbesondere kann er das Bundesverfahren
+sowie die vom Bund festgelegten Durchschnittsprämien als massgeblich erklären.
 Art. 25
 
 Asylsuchende
@@ -532,20 +533,27 @@ abgeschlossen hat, gelten die Bestimmungen von Absatz 1 sinngemäss.
 
 4.2. Pflegeleistungen der Akut- und Übergangspflege gemäss
 Artikel 25a Absatz 2 KVG *
-Art. 33d * Kostenanteil Kanton, Verfahren und Kostenermittlung
+Art. 33d * Kostenanteil Kanton, Leistungserbringer *
 1
 
 Der Anteil des Kantons an die anrechenbaren Kosten der Pflegeleistungen
 der Akut- und Übergangspflege gemäss Artikel 25a Absatz 2 KVG beträgt
 55 Prozent.
 2
-Der Regierungsrat regelt die Einzelheiten des Verfahrens der Vergütung,
-der Ermittlung von Kosten und Leistungen und erteilt gestützt auf Artikel 2
-Absatz 2 Buchstabe b Leistungsaufträge an ambulante und stationäre Leistungserbringer, die er von einem nachgewiesenen Bedarf abhängig macht.
+Der Regierungsrat erteilt Leistungsaufträge für die Akut- und Übergangspflege an ambulante oder stationäre Leistungserbringer, die er von einem
+nachgewiesenen Bedarf abhängig macht. Beauftragte Organisationen des
+Privatrechts haften wie das Gemeinwesen. Für jeden Leistungserbringer ist
+eine Haftung aus rechtmässigem Verhalten (Art. 7 Staatshaftungsgesetz) bei
+der medizinischen Untersuchung, Behandlung und Pflege ausgeschlossen. *
 
 10
 
 VIII D/21/1
+3
+
+Der Regierungsrat regelt die Einzelheiten, namentlich die Ermittlung von
+Kosten und Leistungen, das Vergütungsverfahren und das Verfahren betreffend Haftung von beauftragten Organisationen des Privatrechts. *
+
 5. Spitalplanung und -finanzierung *
 Art. 33e * Spitalplanung
 1
@@ -581,20 +589,20 @@ Die Untervergabe von medizinischen Supportleistungen an Dritte ist zulässig, so
 3
 Bei schweren oder wiederholten Verstössen gegen den Leistungsauftrag
 kann der Regierungsrat diesen ohne Kompensation ganz oder teilweise entziehen und einem anderen Spital erteilen sowie geleistete Abgeltungen zurückfordern.
+11
+
+VIII D/21/1
 Art. 33h * Tarifverträge
 1
 
 Der Regierungsrat genehmigt die Tarifverträge gemäss Artikel 46 KVG.
-11
-
-VIII D/21/1
-2
-
 Die Tarifverträge haben geeignete Massnahmen vorzusehen, um einen
 Kostenanstieg aufgrund einer medizinisch und demografisch nicht gerechtfertigten Mengenausweitung zu verhindern.
 3
 Die Verhandlungspartner informieren das Departement angemessen über
 die Tarifverhandlungen.
+2
+
 Art. 33i *
 
 Daten
@@ -630,7 +638,6 @@ Im Allgemeinen
 
 Der Rechtsschutz gegen Verfügungen gestützt auf dieses Gesetz richtet
 sich unter Vorbehalt der nachfolgenden Ausnahmen nach dem Verwaltungsrechtspflegegesetz1).
-
 1)
 
 12
@@ -1283,6 +1290,36 @@ geändert
 
 SBE XII/4 289
 
+04.05.2014
+
+01.07.2014
+
+Art. 33d
+
+Sachüberschrift geänd.
+
+SBE 2014 29
+
+04.05.2014
+
+01.07.2014
+
+Art. 33d Abs. 2
+
+geändert
+
+SBE 2014 29
+
+04.05.2014
+
+01.07.2014
+
+Art. 33d Abs. 3
+
+eingefügt
+
+SBE 2014 29
+
 16
 
 VIII D/21/1
@@ -1680,6 +1717,36 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 33d
+
+04.05.2014
+
+01.07.2014
+
+Sachüberschrift geänd.
+
+SBE 2014 29
+
+Art. 33d Abs. 2
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 29
+
+Art. 33d Abs. 3
+
+04.05.2014
+
+01.07.2014
+
+eingefügt
+
+SBE 2014 29
 
 Titel 5.
 
