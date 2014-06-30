@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II F/2"
 title: "Gesetz über die Haftung der Gemeinwesen und ihrer Amtsträger"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/34270/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/34271/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6933"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ II F/2
 Gesetz über die Haftung der Gemeinwesen und ihrer
 Amtsträger
 (Staatshaftungsgesetz)
-Vom 5. Mai 1991 (Stand 1. Januar 2009)
+Vom 5. Mai 1991 (Stand 1. Juli 2014)
 
 Die Landsgemeinde,
 gestützt auf Artikel 18 der Kantonsverfassung1),
@@ -44,20 +44,17 @@ Gemeinwesen
 Unter Gemeinwesen im Sinne dieses Gesetzes sind zu verstehen:
 a.
 der Kanton;
-b.
-die Gemeinden;
-c.
-die anderen öffentlich-rechtlichen Körperschaften sowie
-d.
-die selbstständigen, rechtsfähigen Anstalten von Kanton und Gemeinden.
+b. * die Gemeinden sowie
+c. * die weiteren juristischen Personen des kantonalen und des kommunalen öffentlichen Rechts.
+d. * ……
 Art. 3
 
 Amtsträger
 
 1
 
-Als Amtsträger gelten alle Behördenmitglieder, Angestellten und Lehrpersonen eines Gemeinwesens sowie alle anderen Personen, die in dessen
-Auftrag eine öffentliche Aufgabe wahrnehmen. *
+Als Amtsträger gelten alle Behördenmitglieder, Angestellten und Lehrpersonen eines Gemeinwesens sowie alle anderen natürlichen Personen, die in
+dessen Auftrag eine öffentliche Aufgabe wahrnehmen. *
 2
 Unmassgeblich ist, ob die Amtsträger voll-, haupt- oder nebenamtlich,
 ständig oder nur vorübergehend, aufgrund einer öffentlich-rechtlichen oder
@@ -96,18 +93,21 @@ Gesetz ausschliesst.
 2
 Die Bestimmungen anderer kantonaler Gesetze bleiben vorbehalten, wenn
 sie die Anwendung dieses Gesetzes teilweise oder vollständig ausschliessen.
+2bis
+Vorbehalten bleiben im Weiteren andere Gesetze, die bei Erfüllung öffentlicher Aufgaben durch beauftragte Organisationen des Privatrechts vorsehen, dass diese oder das beauftragende Gemeinwesen nach dem Staatshaftungsgesetz haften. *
 3
-Der Landrat kann in interkantonalen Vereinbarungen die Haftung der Gemeinwesen und ihrer Amtsträger für Schäden aus amtlichen Tätigkeiten im
-Rahmen der Grundsätze von Artikel 18 Kantonsverfassung abweichend regeln.
+Der Landrat kann in interkantonalen Vereinbarungen die Haftung der
+Gemeinwesen und ihrer Amtsträger für Schäden aus amtlichen Tätigkeiten
+im Rahmen der Grundsätze von Artikel 18 Kantonsverfassung abweichend
+regeln.
 
 2. Haftung des Gemeinwesens gegenüber einem geschädigten
 Dritten
 2.1. Voraussetzungen
 Art. 6
+1
 
 Haftung aus widerrechtlichem Verhalten
-
-1
 
 Das Gemeinwesen haftet für den Schaden, den seine Amtsträger in amtlicher Tätigkeit einem Dritten rechtswidrig zufügen, und dies ohne Rücksicht
 auf ein Verschulden der Amtsträger.
@@ -116,19 +116,19 @@ Ist eine Verfügung, ein Urteil oder ein anderer Entscheid des Gemeinwesens in e
 3
 Gegenüber den fehlbaren Amtsträgern steht dem geschädigten Dritten
 kein Anspruch zu.
-Art. 7
-1
-
-Haftung aus rechtmässigem Verhalten
-
-Wird einem Dritten durch ein rechtmässiges amtliches Verhalten Schaden
-zugefügt, so haftet das Gemeinwesen nur, soweit dies ein Gesetz vorsieht.
 
 2
 
 II F/2
-2
+Art. 7
 
+Haftung aus rechtmässigem Verhalten
+
+1
+
+Wird einem Dritten durch ein rechtmässiges amtliches Verhalten Schaden
+zugefügt, so haftet das Gemeinwesen nur, soweit dies ein Gesetz vorsieht.
+2
 Erleidet jedoch eine einzelne Person oder ein bestimmter, abgrenzbarer
 Kreis von Personen durch eine rechtmässige amtliche Massnahme einen unzumutbaren, schweren Schaden, so leistet das Gemeinwesen nach Billigkeit
 Ersatz.
@@ -173,6 +173,9 @@ oder haben Umstände, für die er einstehen muss, den Schaden bewirkt oder
 verschlimmert, so kann die Ersatzpflicht ausgeschlossen oder herabgesetzt
 werden.
 
+3
+
+II F/2
 2.2. Verfahren
 Art. 11
 
@@ -185,9 +188,7 @@ schriftlich innert der Fristen von Artikel 15 bei den folgenden Behörden gelten
 a.
 beim Regierungsrat, wenn es um Ansprüche gegen den Kanton geht,
 mit Vorbehalt der Ansprüche nach Buchstabe b;
-3
-
-II F/2
+b.
 bei der Verwaltungskommission der Gerichte, wenn es um Ansprüche
 gegen den Kanton wegen des Verhaltens eines Mitgliedes einer richterlichen Behörde oder eines Mitarbeiters der Gerichtsverwaltung
 geht;
@@ -195,14 +196,12 @@ c.
 bei der zuständigen Vorsteherschaft, wenn es um Ansprüche gegen
 eine Gemeinde, einen Zweckverband von Gemeinden oder eine andere
 öffentlich-rechtliche Körperschaft geht;
-d.
-beim leitenden Organ einer selbstständigen öffentlich-rechtlichen Anstalt, wenn es um Ansprüche gegen diese geht.
+d. * beim leitenden Organ einer juristischen Person des öffentlichen
+Rechts, wenn es um Ansprüche gegen diese geht.
 2
 Die angegangene Behörde muss binnen sechs Monaten durch Verfügung
 über die Begehren des Geschädigten entscheiden. Diese Frist kann durch
 eine schriftliche Vereinbarung zwischen der Behörde und dem Geschädigten verlängert oder verkürzt werden.
-b.
-
 Art. 12
 
 Beschwerde an das Verwaltungsgericht und an das Bundesgericht
@@ -216,10 +215,9 @@ Der Geschädigte kann innert 30 Tagen beim Verwaltungsgericht Beschwerde führen
 Beschwerden betreffend Verfügungen über Ansprüche, die sich gegen den
 Kanton wegen des Verhaltens von Mitgliedern des Verwaltungsgerichts richten, sind beim Obergericht zu erheben. *
 Art. 13
+1
 
 Benachrichtigung und Beiladung von Amtsträgern
-
-1
 
 Sobald ein geschädigter Dritter einen Anspruch gegen das Gemeinwesen
 geltend gemacht hat, benachrichtigt die zuständige Behörde die Amtsträger, gegen die ein Rückgriff in Frage kommen kann (Art. 17). Dasselbe gilt,
@@ -227,6 +225,10 @@ wenn der Geschädigte Verwaltungsgerichtsbeschwerde erhoben hat.
 2
 Die Amtsträger sind zum Verfahren des geschädigten Dritten gegen das
 Gemeinwesen beizuladen.
+
+4
+
+II F/2
 Art. 14
 
 Begrenzte Überprüfung der Rechtmässigkeit von Entscheiden
@@ -235,23 +237,21 @@ Begrenzte Überprüfung der Rechtmässigkeit von Entscheiden
 
 Die Rechtmässigkeit einer rechtskräftigen Verfügung, eines Urteils oder eines anderen Entscheides kann in einem Verfahren über die vermögensrechtliche Haftung des Gemeinwesens nicht mehr überprüft werden.
 Art. 15
-1
 
 Verwirkung des Anspruchs
+
+1
 
 Der geschädigte Dritte verwirkt seinen Anspruch gegen das Gemeinwesen,
 wenn er ihn nicht nach Artikel 11 innert der folgenden Fristen geltend macht:
 a.
 innert einem Jahr seit dem Tag, an dem er Kenntnis vom Schaden und
 vom entschädigungspflichtigen Gemeinwesen erlangt hat;
-4
-
-II F/2
+b.
 spätestens aber innert zehn Jahren seit dem Tag des schädigenden
 Ereignisses.
 2
 Diese Fristen über die Verwirkung des Anspruchs des Geschädigten stehen während der Dauer eines Straf-, Disziplinar- oder Administrativverfahrens, das aufgrund desselben Sachverhaltes gegen die Amtsträger durchgeführt wird, still. *
-b.
 
 3. Haftung der Amtsträger gegenüber dem Gemeinwesen
 3.1. Voraussetzungen
@@ -282,6 +282,10 @@ Haftung mehrerer Amtsträger
 1
 
 Haben mehrere Amtsträger einen Schaden gemeinsam verursacht, so haften sie dem Gemeinwesen bei Vorsatz solidarisch und bei grober Fahrlässigkeit anteilsmässig nach der Höhe des einzelnen Verschuldens.
+
+5
+
+II F/2
 Art. 19
 
 Haftung ausscheidender Amtsträger
@@ -302,31 +306,26 @@ Der Entscheid über eine Schadenersatz- oder Rückgriffforderung obliegt:
 a.
 dem Landrat, wenn es um Forderungen gegen Mitglieder des Landrates, des Regierungsrates oder des Kantonsgerichts, des Obergerichts
 oder des Verwaltungsgerichts geht;
-
-5
-
-II F/2
+b.
 dem Regierungsrat bei Forderungen gegen die unter seiner Leitung
 oder Aufsicht stehenden Amtsträger des Kantons oder einer kantonalen öffentlich-rechtlichen Körperschaft oder Anstalt;
 c.
 der Verwaltungskommission der Gerichte bei Forderungen gegen die
 den Gerichten unterstellten Amtsträger;
 d.
-der Vorsteherschaft einer Gemeinde, eines Zweckverbandes von Gemeinden oder einer anderen öffentlich-rechtlichen kommunalen Körperschaft, wenn es um Forderungen gegen die Mitglieder der Vorsteherschaft oder gegen die unter ihrer Leitung oder Aufsicht stehenden
-Amtsträger geht;
-e.
-dem leitenden Organ einer selbstständigen öffentlich-rechtlichen Anstalt bei Forderungen gegen Amtsträger dieser Anstalt.
+der Vorsteherschaft einer Gemeinde, eines Zweckverbandes von
+Gemeinden oder einer anderen öffentlich-rechtlichen kommunalen
+Körperschaft, wenn es um Forderungen gegen die Mitglieder der Vorsteherschaft oder gegen die unter ihrer Leitung oder Aufsicht stehenden Amtsträger geht;
+e. * dem leitenden Organ einer juristischen Person des öffentlichen Rechts
+bei Forderungen gegen Amtsträger dieser juristischen Person.
 2
 Obliegt der Entscheid dem Landrat, so klärt eine Kommission vorgängig
 die Angelegenheit ab und erstattet über das Ergebnis Bericht. Der Landrat
 entscheidet über die Forderung in geheimer Abstimmung.
-b.
-
 Art. 21
+1
 
 Beschwerde an das Verwaltungs- oder an das Bundesgericht
-
-1
 
 Den Entscheid über eine Schadenersatz- oder Rückgriffforderung können
 die betroffenen Amtsträger innert 30 Tagen nach den Artikeln 105ff. des Verwaltungsrechtspflegegesetzes 1) beim Verwaltungsgericht anfechten.
@@ -337,13 +336,21 @@ nach Artikel 121 des Bundesgesetzes über die Organisation der Bundesrechtspfleg
 3
 Mit der Verwaltungsgerichtsbeschwerde können alle Mängel des Verfahrens und des strittigen Entscheides einschliesslich der Unangemessenheit
 gerügt werden. Die Beschwerdeinstanz darf weder zugunsten noch zu ungunsten einer Partei über deren Begehren hinausgehen.
+1)
+
+6
+
+GS III G/1
+
+II F/2
 Art. 22
-1
 
 Verwirkung der Schadenersatz- und Rückgriffforderung
 
+1
+
 Der Anspruch des Gemeinwesens auf Ersatz des direkten Schadens
-(Art. 16) erlischt mit Ablauf eines Jahres seit dem Tag, an dem das zuständige Organ vom Schaden und von dessen Verursacher Kenntnis erlangt hat,
+(Art. 16) erlischt mit Ablauf eines Jahres seit dem Tag, an dem das zuständi ge Organ vom Schaden und von dessen Verursacher Kenntnis erlangt hat,
 spätestens aber mit Ablauf von zehn Jahren seit dem Tag des schädigenden
 Verhaltens der Amtsträger.
 2
@@ -352,15 +359,7 @@ Entschädigungspflicht dem Dritten gegenüber anerkannt oder an dem es
 rechtskräftig zur Entschädigung verurteilt worden ist, spätestens aber mit
 Ablauf von zehn Jahren seit dem Tag des schädigenden Verhaltens der
 Amtsträger.
-1)
-
-6
-
-GS III G/1
-
-II F/2
 3
-
 Diese Fristen über die Verwirkung der Forderung des Gemeinwesens stehen während der Dauer eines Straf- oder eines Disziplinarverfahrens, das
 aufgrund desselben Sachverhalts durchgeführt wird, still.
 
@@ -389,6 +388,9 @@ Behörde geltend gemacht wird.
 Gegen den Entscheid der zuständigen Behörde kann der Amtsträger innert
 30 Tagen beim Verwaltungsgericht Beschwerde führen.
 
+7
+
+II F/2
 5. Ergänzendes Recht *
 Art. 23
 1
@@ -399,9 +401,6 @@ Soweit dieses Gesetz keine besonderen Verfahrensregelungen enthält, gelten die 
 bezüglich der Verfahrenskosten und des Anspruchs auf unentgeltliche
 Rechtspflege.
 
-7
-
-II F/2
 6. Schluss- und Übergangsbestimmungen *
 Art. 24
 
@@ -429,6 +428,14 @@ Art. 25a * Übergangsbestimmung zum vierten Kapitel
 
 Der Anspruch auf Schadloshaltung gemäss Artikel 22a kann auch für vor
 dessen Inkrafttreten verursachte Haftungen von Amtsträgern geltend gemacht werden, jedoch nur, soweit die Anerkennung oder gerichtliche Feststellung der Schadenersatzpflicht nicht mehr als ein Jahr vor dem Inkrafttreten des vierten Kapitels erfolgt ist. Für die Geltendmachung gelangt Artikel 25 Absatz 2 sinngemäss zur Anwendung.
+
+1)
+
+8
+
+Die Änderungen wurden in den betroffenen Erlassen eingefügt.
+
+II F/2
 Art. 26
 
 Vollzug
@@ -451,14 +458,13 @@ Inkrafttreten
 Das Gesetz tritt auf den 1. Januar 1992 in Kraft.
 2
 Artikel 12 Absatz 3 und Artikel 21 Absätze 2 und 3 treten jedoch erst nach
-ihrer Genehmigung durch die Bundesversammlung in Kraft. 2)
+ihrer Genehmigung durch die Bundesversammlung in Kraft. 1)
+
 1)
-2)
 
-8
-
-Die Änderungen wurden in den betroffenen Erlassen eingefügt.
 Bundesbeschluss über die Genehmigung: 17. Dezember 1992
+
+9
 
 II F/2
 
@@ -593,7 +599,77 @@ geändert
 
 SBE X/7 513
 
-9
+04.05.2014
+
+01.07.2014
+
+Art. 2 Abs. 1, b.
+
+geändert
+
+SBE 2014 29
+
+04.05.2014
+
+01.07.2014
+
+Art. 2 Abs. 1, c.
+
+geändert
+
+SBE 2014 29
+
+04.05.2014
+
+01.07.2014
+
+Art. 2 Abs. 1, d.
+
+aufgehoben
+
+SBE 2014 29
+
+04.05.2014
+
+01.07.2014
+
+Art. 3 Abs. 1
+
+geändert
+
+SBE 2014 29
+
+04.05.2014
+
+01.07.2014
+
+Art. 5 Abs. 2bis
+
+eingefügt
+
+SBE 2014 29
+
+04.05.2014
+
+01.07.2014
+
+Art. 11 Abs. 1, d.
+
+geändert
+
+SBE 2014 29
+
+04.05.2014
+
+01.07.2014
+
+Art. 20 Abs. 1, e.
+
+geändert
+
+SBE 2014 29
+
+10
 
 II F/2
 
@@ -618,6 +694,36 @@ eingefügt
 
 SBE IX/4 215
 
+Art. 2 Abs. 1, b.
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 29
+
+Art. 2 Abs. 1, c.
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 29
+
+Art. 2 Abs. 1, d.
+
+04.05.2014
+
+01.07.2014
+
+aufgehoben
+
+SBE 2014 29
+
 Art. 3 Abs. 1
 
 05.05.2002
@@ -628,6 +734,16 @@ geändert
 
 SBE VIII/4 253
 
+Art. 3 Abs. 1
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 29
+
 Art. 3 Abs. 3
 
 06.05.2007
@@ -637,6 +753,26 @@ Art. 3 Abs. 3
 eingefügt
 
 SBE X/5 275
+
+Art. 5 Abs. 2bis
+
+04.05.2014
+
+01.07.2014
+
+eingefügt
+
+SBE 2014 29
+
+Art. 11 Abs. 1, d.
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 29
 
 Art. 12 Abs. 2
 
@@ -667,6 +803,16 @@ Art. 15 Abs. 2
 geändert
 
 SBE VIII/4 253
+
+Art. 20 Abs. 1, e.
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 29
 
 Titel 4.
 
@@ -728,4 +874,4 @@ eingefügt
 
 SBE IX/4 215
 
-10
+11
