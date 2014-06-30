@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/746"
 title: "Ordinanza del 23 novembre 2005 sulle derrate alimentari e gli oggetti d'uso (ODerr)"
 short: "ODerr"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/746/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-746-20140101-it-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/746/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-746-20140701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle derrate alimentari e gli oggetti d’uso
 817.02
 
 (ODerr)
-del 23 novembre 2005 (Stato 1° gennaio 2014)
+del 23 novembre 2005 (Stato 1° luglio 2014)
 
 Il Consiglio federale svizzero,
 vista la legge del 9 ottobre 19921 sulle derrate alimentari (LDerr);
@@ -160,9 +160,9 @@ Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. I dell’O del 26 nov. 2008, in vigore dal 1° gen. 2009
 (RU 2008 6025).
 
-817.02
+derrate alimentari e gli oggetti d’uso. O
 
-O
+817.02
 
 g.
 
@@ -304,11 +304,11 @@ sicurezza dei giocattoli, GU L 170 del 30.6.2009, pag. 1; modificata da ultimo d
 direttiva 2012/7/UE, GU L 64 del 3.3.2012, pag. 7.
 Introdotto dal n. I dell’O del 22 ago. 2012, in vigore dal 1° ott. 2012 (RU 2012 4713).
 
-817.02
-
-O
+derrate alimentari e gli oggetti d’uso. O
 
 Art. 3
+
+817.02
 
 Responsabile
 
@@ -475,9 +475,9 @@ Nuova espr. giusta n. I 7 dell’O del 4 set. 2013 (Riorganizzazione del settore
 sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 3041). Di
 detta mod. é tenuto conto in tutto il presente testo.
 
-817.02
+derrate alimentari e gli oggetti d’uso. O
 
-O
+817.02
 
 3 Nell’autorizzazione esso stabilisce la denominazione specifica e assegna alla
 derrata alimentare un numero di autorizzazione. Il numero deve essere indicato
@@ -601,9 +601,9 @@ RS 910.12
 Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6809).
 
-817.02
+derrate alimentari e gli oggetti d’uso. O
 
-O
+817.02
 
 gnare bevande alcoliche a bambini e giovani. Vi si deve menzionare l’età minima
 per la consegna prescritta dal capoverso 1 e dalla legislazione sull’alcool.
@@ -741,9 +741,9 @@ Nuovo testo giusta il n. I dell’O del 7 mar. 2008, in vigore dal 1° apr. 2012
 Nuovo testo giusta il n. I dell’O del 7 mar. 2008, in vigore dal 1° apr. 2012
 (RU 2008 789).
 
-817.02
+derrate alimentari e gli oggetti d’uso. O
 
-O
+817.02
 
 7 Se un’azienda autorizzata intraprende ristrutturazioni che potrebbero ripercuotersi
 
@@ -894,11 +894,11 @@ la dose assorbita non supera:
 Introdotta dal n. I dell’O del 13 ott. 2010, in vigore dal 1° nov. 2010 (RU 2010 4611).
 Introdotto dal n. I dell’O del 7 mar. 2008, in vigore dal 1° apr. 2012 (RU 2008 789).
 
-817.02
-
-O
+derrate alimentari e gli oggetti d’uso. O
 
 b.
+
+817.02
 
 l’energia massima della radiazione non supera:
 1. 10 MeV nel caso di raggi X,
@@ -1030,9 +1030,9 @@ sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 
 Nuovo testo giusta il n. 8 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
 nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
 
-817.02
+derrate alimentari e gli oggetti d’uso. O
 
-O
+817.02
 
 3 Si può rinunciare alla documentazione se:
 
@@ -1185,9 +1185,9 @@ può prescrivere indicazioni sul valore nutritivo per determinate derrate alimen
 
 Introdotto dal n. I dell’O del 7 mar. 2008, in vigore dal 1° apr. 2012 (RU 2008 789).
 
-817.02
+derrate alimentari e gli oggetti d’uso. O
 
-O
+817.02
 
 Capitolo 3: Oggetti d’uso
 Sezione 1: Disposizioni generali
@@ -1338,11 +1338,11 @@ Nuovo testo giusta il n. I dell’O dell’8 apr. 2009, in vigore dal 1° mag. 2
 (RU 2009 1611).
 Abrogati dal n. I dell’O dell’8 apr. 2009, con effetto dal 1° mag. 2009 (RU 2009 1611).
 
-817.02
-
-O
+derrate alimentari e gli oggetti d’uso. O
 
 Art. 36
+
+817.02
 
 Imballaggi per cosmetici
 
@@ -1476,9 +1476,9 @@ sui rischi connessi al loro uso e sul modo di evitare tali rischi e pericoli.
 Nuovo testo giusta il n. I dell’O del 22 ago. 2012, in vigore dal 1° ott. 2012
 (RU 2012 4713).
 
-817.02
+derrate alimentari e gli oggetti d’uso. O
 
-O
+817.02
 
 a.
 
@@ -1629,9 +1629,9 @@ Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 200
 (RU 2006 4909).
 Introdotto dal n. I dell’O del 26 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 6025).
 
-817.02
+derrate alimentari e gli oggetti d’uso. O
 
-O
+817.02
 
 2 Può emanare disposizioni speciali per la fabbricazione di derrate alimentari:
 
@@ -1801,9 +1801,9 @@ stabilire correttivi per il caso in cui la sorveglianza indichi che un punto cri
 Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3669).
 Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3669).
 
-817.02
+derrate alimentari e gli oggetti d’uso. O
 
-O
+817.02
 
 f.
 
@@ -1947,9 +1947,9 @@ Introdotto dal n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2
 Originario cpv. 2.
 Introdotto dal n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4909).
 
-817.02
+derrate alimentari e gli oggetti d’uso. O
 
-O
+817.02
 
 Sezione 2: Controlli ufficiali
 Art. 56
@@ -2105,11 +2105,11 @@ Il testo di questa norma può essere richiesto presso l’Associazione svizzera 
 Il testo di questa norma può essere richiesto presso l’Associazione svizzera di normalizzazione (SNV), Bürglistrasse 29,8400 Winterthur; www.snv.ch.
 RS 946.512
 
-817.02
-
-O
+derrate alimentari e gli oggetti d’uso. O
 
 Art. 63
+
+817.02
 
 Requisiti posti alle persone incaricate di svolgere i controlli ufficiali
 
@@ -2254,9 +2254,9 @@ Abrogate dall’art. 37 dell’O del 9 nov. 2011 concernente la formazione e l�
 persone preposte all’esecuzione della legislazione sulle derrate alimentari, con effetto
 dal 1° gen. 2012 (RU 2011 5273).
 
-817.02
+derrate alimentari e gli oggetti d’uso. O
 
-O
+817.02
 
 Capitolo 6:
 Importazione, transito ed esportazione di derrate alimentari e
@@ -2399,11 +2399,11 @@ Nuovo testo giusta il n. 47 dell’all. 4 all’O del 1° nov. 2006 sulle dogane
 1° mag. 2007 (RU 2007 1469).
 RS 172.041.1
 
-817.02
-
-O
+derrate alimentari e gli oggetti d’uso. O
 
 Art. 72
+
+817.02
 
 Calcolo degli emolumenti
 
@@ -2530,9 +2530,9 @@ test di mercato autorizzati (art. 7 e 32);
 
 Introdotto dal n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5167).
 
-817.02
+derrate alimentari e gli oggetti d’uso. O
 
-O
+817.02
 
 c.
 
@@ -2586,10 +2586,11 @@ o.
 
 risposte a domande sull’interpretazione della legislazione sulle derrate alimentari.
 
-3 Su domanda, i dati sono messi a disposizione di tutte le autorità cantonali dʼesecuzione, dellʼUSAV, dellʼUFAG, di Swissmedic e dellʼAmministrazione federale delle
-dogane. Tali servizi possono concedersi reciprocamente lʼaccesso ai dati mediante
-procedure di richiamo.87
-4 Tutti i trattamenti di dati soggiacciono alla legge federale del 19 giugno 199288
+3 Esse inseriscono regolarmente i dati nel sistema dʼinformazione per i dati del
+
+servizio veterinario pubblico raccolti nell’ambito dellʼesecuzione (ASAN) di cui
+allʼordinanza del 6 giugno 201487 concernente i sistemi dʼinformazione per il servizio veterinario pubblico.88
+4 Tutti i trattamenti di dati soggiacciono alla legge federale del 19 giugno 199289
 
 sulla protezione dei dati.
 
@@ -2607,13 +2608,16 @@ Disposizioni transitorie
 
 iniziato la loro attività prima del 1° gennaio 2006, devono presentare una domanda
 di autorizzazione all’autorità cantonale competente entro il 31 dicembre 2006. In
-tale domanda, il richiedente deve documentare le modalità di applicazione degli
-articoli 49–55. È fatto salvo il capoverso 2.
+
 87
 88
 
-Nuovo testo giusta il n. I 7 dell’O del 4 set. 2013 (Riorganizzazione del settore della
-sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 3041).
+89
+
+RS 916.408
+Nuovo testo giusta l’all. 3 n. II 4 all’O del 6 giu. 2014 concernente i sistemi
+dʼinformazione per il servizio veterinario pubblico, in vigore dal 1° lug. 2014
+(RU 2014 1691).
 RS 235.1
 
 35
@@ -2622,10 +2626,12 @@ RS 235.1
 
 Derrate alimentari e oggetti d’uso
 
+tale domanda, il richiedente deve documentare le modalità di applicazione degli
+articoli 49–55. È fatto salvo il capoverso 2.
 2 Le aziende che secondo l’articolo 13 necessitano di un’autorizzazione e che fabbricano, trasformano, trattano, depositano o consegnano latte vaccino o prodotti di latte
 vaccino devono presentare la domanda di autorizzazione entro il 30 giugno 2006.
 Se, il 1° gennaio 2006, queste aziende dispongono già di un’ammissione secondo
-l’articolo 5 dell’ordinanza del 7 dicembre 199889 sulla qualità del latte, la competente autorità cantonale di esecuzione la esamina d’ufficio entro il 30 giugno 2006. Essa
+l’articolo 5 dell’ordinanza del 7 dicembre 199890 sulla qualità del latte, la competente autorità cantonale di esecuzione la esamina d’ufficio entro il 30 giugno 2006. Essa
 può esigere adeguamenti e prove supplementari.
 3 L’autorità cantonale di esecuzione esamina la completezza e l’esattezza formale
 
@@ -2648,7 +2654,7 @@ attività alla competente autorità cantonale d’esecuzione entro il 30 giugno 
 
 decisioni su opposizione degli uffici doganali sono impugnabili mediante
 ricorso presso l’USAV sino all’entrata in vigore della legge federale del 17 giugno
-200590 sul Tribunale amministrativo federale. Il termine di ricorso è disciplinato
+200591 sul Tribunale amministrativo federale. Il termine di ricorso è disciplinato
 dall’articolo 55 capoverso 2 LDerr.
 
 7 Nonostante le prescrizioni della presente ordinanza e delle ordinanze emanate in
@@ -2675,19 +2681,19 @@ per tutte le altre derrate alimentari di origine animale: un termine di transizi
 
 9 Per singoli settori, il DFI può prevedere altre deroghe ai termini di transizione.
 
-89
 90
+91
 
 36
 
 [RU 1999 1157, 2002 1409. RU 2005 5567 art. 17]
 RS 173.32
 
+derrate alimentari e gli oggetti d’uso. O
+
+Art. 80a92
+
 817.02
-
-O
-
-Art. 80a91
 
 Diposizione transitoria della modifica del 23 ottobre 2013
 
@@ -2701,7 +2707,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-91
+92
 
 Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3669).
 
@@ -2711,7 +2717,7 @@ Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2
 
 Derrate alimentari e oggetti d’uso
 
-Allegato 192
+Allegato 193
 (art. 72)
 
 Emolumenti delle autorità federali
@@ -2740,26 +2746,26 @@ e ammissione
 1.2 Test di mercato secondo l’articolo 7
 1.3 Trattamento di derrate alimentari secondo l’articolo 20
 1.4 Autorizzazione di nuovi additivi secondo l’articolo 20
-capoverso 10 dell’ordinanza del DFI del 23 novembre 200593
+capoverso 10 dell’ordinanza del DFI del 23 novembre 200594
 sugli alimenti speciali
 Esame della composizione, autorizzazione d’immissione in
 commercio, nonché apprezzamento e autorizzazione della
 pubblicità
 1.5 Autorizzazione secondo l’articolo 22 capoverso 1
 1.6 Autorizzazioni secondo l’articolo 6 capoverso 5 dell’ordinanza
-del DFI del 23 novembre 200594 concernente l’acqua potabile,
+del DFI del 23 novembre 200595 concernente l’acqua potabile,
 l’acqua sorgiva e l’acqua minerale
 1.7 Autorizzazioni secondo l’articolo 7 dell’ordinanza del DFI
-del 23 novembre 200595 sull’aggiunta di sostanze essenziali o
+del 23 novembre 200596 sull’aggiunta di sostanze essenziali o
 fisiologicamente utili a derrate alimentari
 1.8 Autorizzazioni secondo l’articolo 7 capoverso 2 dell’ordinanza
-del DFI del 23 novembre 200596 sulle bevande alcoliche
+del DFI del 23 novembre 200597 sulle bevande alcoliche
 
-92
 93
 94
 95
 96
+97
 
 38
 
@@ -2782,7 +2788,7 @@ RS 817.022.110
 
 817.02
 
-O
+derrate alimentari e gli oggetti d’uso. O
 
 franchi
 
@@ -2809,7 +2815,7 @@ capoverso 1
 3.2 Autorizzazione di sostanze o prodotti secondo gli articoli 8
 300– 2 500
 capoverso 1, 10 capoverso 1, 17 capoverso 1 e 21 capoverso 3
-dell’ordinanza del DFI del 23 novembre 200597 sui materiali e
+dell’ordinanza del DFI del 23 novembre 200598 sui materiali e
 gli oggetti
 3.3 Autorizzazione per l’impiego di un gas propulsore per generatori 300– 3 000
 aerosol
@@ -2823,13 +2829,13 @@ franchi
 
 3
 
-97
 98
+99
 
 Diploma federale di chimico delle derrate alimentari
 (DChDerr)
 Rilascio del diploma giusta l’articolo 6 dell’ordinanza del
-9 novembre 201198 concernente la formazione e l’esame delle
+9 novembre 201199 concernente la formazione e l’esame delle
 persone preposte all’esecuzione della legislazione sulle derrate
 alimentari (OFEDerr)
 Diploma federale di ispettore delle derrate alimentari
@@ -2867,51 +2873,50 @@ I
 Sono abrogati:
 1.
 
-l’ordinanza del 1° marzo 199599 sulle derrate alimentari;
+l’ordinanza del 1° marzo 1995100 sulle derrate alimentari;
 
 2.
 
-il decreto del Consiglio federale del 6 luglio 1937100 concernente il Manuale
+il decreto del Consiglio federale del 6 luglio 1937101 concernente il Manuale
 svizzero delle derrate alimentari;
 
 3.
 
-il decreto del Consiglio federale del 14 dicembre 1964101 concernente il
+il decreto del Consiglio federale del 14 dicembre 1964102 concernente il
 Manuale svizzero delle derrate alimentari;
 
 4.
 
-il decreto del Consiglio federale del 29 settembre 1944102 che istituisce una
+il decreto del Consiglio federale del 29 settembre 1944103 che istituisce una
 commissione del Manuale svizzero delle derrate alimentari;
 
 5.
 
-l’ordinanza del 1° marzo 1995103 sugli oggetti d’uso;
+l’ordinanza del 1° marzo 1995104 sugli oggetti d’uso;
 
 6.
 
-l’ordinanza del 1° marzo 1995104 sull’importazione, il transito e l’esportazione di derrate alimentari e oggetti d’uso;
+l’ordinanza del 1° marzo 1995105 sull’importazione, il transito e l’esportazione di derrate alimentari e oggetti d’uso;
 
 7.
 
-l’ordinanza del 1° marzo 1995105 sui requisiti minimi dei controlli delle derrate alimentari;
+l’ordinanza del 1° marzo 1995106 sui requisiti minimi dei controlli delle derrate alimentari;
 
 8.
 
-l’ordinanza del 1° marzo 1995106 concernente gli emolumenti per il controllo
+l’ordinanza del 1° marzo 1995107 concernente gli emolumenti per il controllo
 delle derrate alimentari;
 
 9.
 
-l’ordinanza del 17 aprile 1991107 sul diploma federale di chimico delle derrate alimentari;
+l’ordinanza del 17 aprile 1991108 sul diploma federale di chimico delle derrate alimentari;
 
-10. l’ordinanza del 17 aprile 1991108 sul diploma federale di ispettore delle derrate alimentari;
-11. l’ordinanza del 4 giugno 1984109 sul prelevamento di campioni di derrate
+10. l’ordinanza del 17 aprile 1991109 sul diploma federale di ispettore delle derrate alimentari;
+11. l’ordinanza del 4 giugno 1984110 sul prelevamento di campioni di derrate
 alimentari e di oggetti d’uso e consumo.
 
-99
-
 100
+
 101
 102
 103
@@ -2921,6 +2926,7 @@ alimentari e di oggetti d’uso e consumo.
 107
 108
 109
+110
 
 40
 
@@ -2938,15 +2944,15 @@ alimentari e di oggetti d’uso e consumo.
 [RU 1991 1104, 1995 1766]
 [RU 1984 679, 1995 1768]
 
-817.02
+derrate alimentari e gli oggetti d’uso. O
 
-O
+817.02
 
 II
 Le seguenti ordinanze sono modificate come segue:
-…110
+…111
 
-110
+111
 
 Le mod. possono essere consultate alla RU 2005 5451.
 
