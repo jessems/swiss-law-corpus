@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "770"
 title: "Wassernutzungs- und Wasserversorgungsgesetz"
 lang: "de"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/59530/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/59532/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11266"
 format: "pdf"
 ---
 
 Nr. 770
 Wassernutzungs- und Wasserversorgungsgesetz
-vom 20. Januar 2003* (Stand 1. Juli 2013)
+vom 20. Januar 2003* (Stand 1. Juli 2014)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 18. Juni 2002 1,
@@ -149,8 +149,8 @@ festlegen.
 5
 
 Vorbehalten bleiben
-a. die Nutzung von Quellwasser nach dem Schweizerischen Zivilgesetzbuch vom 10.
-Dezember 1907 3,
+a. die Nutzung von Quellwasser nach dem Schweizerischen Zivilgesetzbuch vom
+10. Dezember 1907 3,
 b. die Nutzungen nach den §§ 55 ff.
 
 3
@@ -197,8 +197,8 @@ Das Departement prüft, ob die Gesuchsunterlagen für die Beurteilung genügen. 
 Regierungsrat regelt das Nähere.
 3
 
-Das Konzessionsverfahren ist mit den übrigen Verfahren, namentlich dem Bewilligungsverfahren für Bauten und Anlagen nach dem Planungs- und Baugesetz vom 7.
-März 1989 4, zu koordinieren.
+Das Konzessionsverfahren ist mit den übrigen Verfahren, namentlich dem Bewilligungsverfahren für Bauten und Anlagen nach dem Planungs- und Baugesetz vom
+7. März 1989 4, zu koordinieren.
 
 § 11
 
@@ -547,7 +547,9 @@ Bezugspflicht
 
 1
 
-Wo keine abweichende Regelung besteht, sind die Grundeigentümer und eigentümerinnen verpflichtet, Trinkwasser aus den Wasserversorgungsanlagen der Gemeinde oder ihres Versorgungsträgers zu beziehen.
+Wo keine abweichende Regelung besteht, sind die Grundeigentümer und
+-eigentümerinnen verpflichtet, Trinkwasser aus den Wasserversorgungsanlagen der
+Gemeinde oder ihres Versorgungsträgers zu beziehen.
 2
 
 Vorbehalten bleibt die Versorgung mit Wasser aus bestehenden Anlagen und aus eigener Quelle.
@@ -584,7 +586,8 @@ Nr. 770
 
 2
 
-Der kommunale Erschliessungsrichtplan nach dem Planungs- und Baugesetz bezeichnet die Wasserversorgungsanlagen, die schon bestehen oder zur Erschliessung der Bauzonen erforderlich sind, und den Erschliessungsträger für diese Versorgungsanlagen.
+Der kommunale Erschliessungsrichtplan nach dem Planungs- und Baugesetz bezeichnet die Wasserversorgungsanlagen, die schon bestehen oder zur Erschliessung der
+Bauzonen erforderlich sind, und den Erschliessungsträger für diese Versorgungsanlagen.
 
 3
 Die Gemeinden stimmen ihre Planungen aufeinander und auf die übergeordneten Planungen ab. Sie sorgen für eine regionale Wasserversorgungsplanung, wenn eine regionale Koordination notwendig und zweckmässig ist.
@@ -671,7 +674,7 @@ Die Aufsicht verbleibt bei der Gemeinde. Sie hat, falls nötig, Massnahmen zur S
 Bestehen in einer Gemeinde mehrere Versorgungsträger, obliegt ihr die Koordination.
 Wo es das öffentliche Interesse erfordert, sorgt sie dafür, dass gemeinsame Anlagen erstellt und betrieben werden. Der Regierungsrat kann das Enteignungsrecht erteilen. 15
 6
-Vorbehalten bleiben besondere Bestimmungen über die Zusammenarbeit der Gemeinden nach dem Gemeindegesetz vom 4. Mai 2004 16 und dem Gesetz über die Korporationsgemeinden vom 9. Oktober 1962 17 . 18
+Vorbehalten bleiben besondere Bestimmungen über die Zusammenarbeit der Gemeinden nach dem Gemeindegesetz vom 4. Mai 2004 16 und dem Gesetz über die Korporationen vom 9. Dezember 2013 17 . 18
 
 3. Aufgaben des Kantons
 § 41
@@ -696,7 +699,7 @@ Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (
 16
 G 2004 381 (SRL Nr. 150)
 17
-G XVI 273 (SRL Nr. 150 bzw. 177)
+G 2014 53 (SRL Nr. 170)
 18
 Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).
 14
@@ -780,6 +783,7 @@ Inhaber und Inhaberinnen von Anlagen sowie Nutzungs- und Quellenberechtigte sind
 verpflichtet, der zuständigen Behörde die erforderlichen Daten über den Wasserstand,
 die entnommene Wassermenge und die Wasserqualität sowie die übrigen Angaben, die
 sie für die Erfüllung ihrer Aufgabe benötigt, zur Verfügung zu stellen.
+
 2
 
 Sie können verpflichtet werden, die erforderlichen Messeinrichtungen zu dulden.
@@ -951,6 +955,7 @@ b. die Nutzungsanlage in wesentlichen Teilen nicht mehr besteht,
 c. die Anlage verlegt wird,
 d. der Nutzungszweck ändert,
 e. der oder die Berechtigte ausdrücklich auf sie verzichtet.
+
 1
 
 25
@@ -976,8 +981,10 @@ Verwaltungsgebühr
 Die Inhaber und Inhaberinnen von anerkannten Wassernutzungen gemäss § 55 unterliegen der Nutzungsgebühr und dem Wasserzins (§ 26) nicht. Sie haben eine jährliche
 Verwaltungsgebühr zu entrichten.
 2
+
 Die Verwaltungsgebühr für anerkannte Grundwasserfassungen und -nutzungen gemäss
 § 55 Absatz 1a beträgt 4 Franken pro Minutenliter der anerkannten Leistung der Entnahmevorrichtung, mindestens jedoch 100 Franken.
+
 3
 
 Die Verwaltungsgebühr für anerkannte Wasserkraftnutzungen gemäss § 55 Absatz 1b
@@ -1010,11 +1017,13 @@ Das Gesetz gilt auch für bestehende Wassernutzungen, soweit dessen Anwendung
 nicht anders lautende Konzessionsbestimmungen sowie die Besonderheit anerkannter
 Wassernutzungen entgegenstehen.
 2
+
 Die zuständige Behörde stellt die Nutzungsgebühren und den Wasserzins (§§ 26 ff.)
 sowie die Verwaltungsgebühren (§ 57) ab dem Inkrafttreten des Gesetzes in Rechnung.
 Die gebührenpflichtige Person kann innert 30 Tagen seit Zustellung der Rechnung einen
 beschwerdefähigen Entscheid verlangen. Gegen den Entscheid kann innert 30 Tagen
 Einsprache erhoben werden.
+
 3
 
 Im Übrigen gilt das kantonale Gebührengesetz 28.
