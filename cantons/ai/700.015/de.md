@@ -3,54 +3,152 @@ jurisdiction: "AI"
 number: "700.015"
 title: "Standeskommissionsbeschluss über die Baubewilligungspflicht von Solaranlagen"
 lang: "de"
-version: "2014-06-10"
-source: "https://www.lexfind.ch/tolv/6169/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/6174/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1631"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2014
-1
+Kanton Appenzell Innerrhoden
 
 700.015
 
-Standeskommissionsbeschluss
-über die Baubewilligungspflicht von Solaranlagen
-vom 10. Juni 2014
-
+Standeskommissionsbeschluss über die
+Baubewilligungspflicht von Solaranlagen
+vom 1. Juli 2014 (Stand 1. Juli 2014)
 Die Standeskommission des Kantons Appenzell I. Rh.,
-gestützt auf Art. 18a Abs. 2 lit. b und Abs. 3 des Bundesgesetzes über die Raumplanung vom 22. Juni 1979 (Raumplanungsgesetz, RPG) sowie auf Art. 52a Abs. 6
-der Raumplanungsverordnung vom 28. Juni 2000 (RPV),
+gestützt auf Art. 18a Abs. 2 lit. b und Abs. 3 des Bundesgesetzes über die
+Raumplanung vom 22. Juni 1979 (Raumplanungsgesetz, RPG) sowie auf
+Art. 52a Abs. 6 der Raumplanungsverordnung vom 28. Juni 2000 (RPV),
 beschliesst:
 Art. 1
-Solaranlagen auf Dächern bedürfen einer Baubewilligung:
-a) bei geschützten Objekten gemäss Anhang;
-b) bei Gebäuden in Ortsbildschutzzonen;
-c) bei Gebäuden in Mooren und Moorlandschaften von besonderer Schönheit
-und nationaler Bedeutung;
-d) bei Gebäuden im Bundesinventar der Landschaften und Naturdenkmäler von
-nationaler Bedeutung (BLN).
 
 Bewilligungspflicht
 
-Art. 2
-Dieser Beschluss tritt sofort in Kraft.
+Solaranlagen, die nicht auf einem Dach angebracht werden, sind bewilligungspflichtig.
+1
 
-Inkrafttreten
+Solaranlage auf Dächern bedürfen einer Baubewilligung, wenn sie nicht
+genügend angepasst sind. Als genügend angepasst gelten sie, wenn sie:
+2
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2014
+a)
+b)
+c)
+d)
+
+die Dachfläche im rechten Winkel um höchstens 20 cm überragen;
+von vorne und von oben gesehen nicht über die Dachfläche hinausragen;
+nach dem Stand der Technik reflexionsarm ausgeführt werden und
+als kompakte Fläche zusammenhängen.
+
+Solaranlagen auf Dächern sind in folgenden Fällen stets bewilligungspflichtig:
+3
+
+a)
+b)
+c)
+d)
+
+bei geschützten Gebäuden gemäss Anhang;
+bei Gebäuden in Ortsbildschutzzonen;
+bei Gebäuden in Mooren und Moorlandschaften von besonderer
+Schönheit und nationaler Bedeutung;
+bei Gebäuden im Bundesinventar der Landschaften und Naturdenkmäler von nationaler Bedeutung (BLN).
+
+Für genügend angepasste Solaranlagen auf Dächern anderer Gebäude
+besteht keine Bewilligungspflicht, sondern nur eine Meldepflicht.
+4
+
+1
+* vgl. Änderungstabelle am Schluss des Erlasses
 
 700.015
+Art. 2
+
+Kanton Appenzell Innerrhoden
+Meldepflicht
+
+Die Meldung für Solaranlagen nach Art. 1 Abs. 4 ist gegenüber der Baubewilligungsbehörde bis 4 Wochen vor Beginn des Einbaus schriftlich und unter Beilage der erforderlichen Unterlagen vorzunehmen.
+1
+
+Das Bau- und Umweltdepartement stellt ein Formular zur Verfügung, welches für die Meldung zu verwenden ist und verbindliche Vorgaben für die
+einzureichenden Unterlagen enthält.
+2
+
+Art. 3
+1
 
 2
 
-Anhang
-Geschützte Objekte
+Inkrafttreten
+
+Dieser Beschluss tritt sofort in Kraft.
+
+700.015
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+01.07.2014
+
+01.07.2014
+
+Erlass
+
+Erstfassung
+
+-
+
+3
+
+700.015
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Erlass
+
+01.07.2014
+
+01.07.2014
+
+Erstfassung
+
+-
+
+4
+
+700.015-A1
+
+Kanton Appenzell Innerrhoden
+
+Anhang 1: Geschützte Objekte
+(Stand 1. Juli 2014)
+
 Bezirk
 
-Gebäude-Nr.
-
-Objekt-Nr.
+Gebäude-Nr. Objekt-Nr.
 
 Appenzell (Feuerschaugemeinde)
 
@@ -171,6 +269,15 @@ Appenzell
 156
 
 KGS 7
+1
+
+700.015-A1
+
+Kanton Appenzell Innerrhoden
+
+Bezirk
+
+Gebäude-Nr. Objekt-Nr.
 
 Appenzell (Feuerschaugemeinde)
 
@@ -274,18 +381,6 @@ Appenzell (Feuerschaugemeinde)
 
 7639
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2014
-
-700.015
-
-3
-
-Bezirk
-
-Gebäude-Nr.
-
-Objekt-Nr.
-
 Appenzell (Feuerschaugemeinde)
 
 169
@@ -327,6 +422,16 @@ Appenzell (Feuerschaugemeinde)
 182
 
 7643
+
+2
+
+700.015-A1
+
+Kanton Appenzell Innerrhoden
+
+Bezirk
+
+Gebäude-Nr. Objekt-Nr.
 
 Appenzell (Feuerschaugemeinde)
 
@@ -471,6 +576,15 @@ Appenzell (Feuerschaugemeinde)
 248
 
 7866
+3
+
+700.015-A1
+
+Kanton Appenzell Innerrhoden
+
+Bezirk
+
+Gebäude-Nr. Objekt-Nr.
 
 Appenzell (Feuerschaugemeinde)
 
@@ -531,18 +645,6 @@ Appenzell (Feuerschaugemeinde)
 259
 
 7755
-
-Gesetzessammlung Appenzell I. Rh. – Juni 2014
-
-700.015
-
-Bezirk
-
-4
-
-Gebäude-Nr.
-
-Objekt-Nr.
 
 Appenzell (Feuerschaugemeinde)
 
@@ -627,6 +729,16 @@ Appenzell (Feuerschaugemeinde)
 308
 
 7759
+
+4
+
+700.015-A1
+
+Kanton Appenzell Innerrhoden
+
+Bezirk
+
+Gebäude-Nr. Objekt-Nr.
 
 Appenzell (Feuerschaugemeinde)
 
@@ -771,6 +883,15 @@ Appenzell (Feuerschaugemeinde)
 354
 
 7719
+5
+
+700.015-A1
+
+Kanton Appenzell Innerrhoden
+
+Bezirk
+
+Gebäude-Nr. Objekt-Nr.
 
 Appenzell (Feuerschaugemeinde)
 
@@ -789,18 +910,6 @@ Appenzell (Feuerschaugemeinde)
 359
 
 7659
-
-Gesetzessammlung Appenzell I. Rh. – Juni 2014
-
-700.015
-
-5
-
-Bezirk
-
-Gebäude-Nr.
-
-Objekt-Nr.
 
 Appenzell (Feuerschaugemeinde)
 
@@ -928,6 +1037,16 @@ Appenzell
 
 KGS 30
 
+6
+
+700.015-A1
+
+Kanton Appenzell Innerrhoden
+
+Bezirk
+
+Gebäude-Nr. Objekt-Nr.
+
 Appenzell (Feuerschaugemeinde)
 
 729
@@ -1048,18 +1167,6 @@ Appenzell (Feuerschaugemeinde)
 
 7632
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2014
-
-700.015
-
-6
-
-Bezirk
-
-Gebäude-Nr.
-
-Objekt-Nr.
-
 Gonten
 
 9
@@ -1083,6 +1190,15 @@ Gonten
 23
 
 KGS 52
+7
+
+700.015-A1
+
+Kanton Appenzell Innerrhoden
+
+Bezirk
+
+Gebäude-Nr. Objekt-Nr.
 
 Gonten
 
@@ -1228,6 +1344,16 @@ Rüte (Feuerschaugemeinde)
 
 9684
 
+8
+
+700.015-A1
+
+Kanton Appenzell Innerrhoden
+
+Bezirk
+
+Gebäude-Nr. Objekt-Nr.
+
 Rüte
 
 66
@@ -1306,18 +1432,6 @@ Rüte
 
 KGS 61
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2014
-
-700.015
-
-7
-
-Bezirk
-
-Gebäude-Nr.
-
-Objekt-Nr.
-
 Rüte
 
 927
@@ -1383,6 +1497,15 @@ Schlatt-Haslen
 442
 
 KGS 71
+9
+
+700.015-A1
+
+Kanton Appenzell Innerrhoden
+
+Bezirk
+
+Gebäude-Nr. Objekt-Nr.
 
 Schlatt-Haslen
 
@@ -1528,6 +1651,16 @@ Schwende
 
 2605
 
+10
+
+700.015-A1
+
+Kanton Appenzell Innerrhoden
+
+Bezirk
+
+Gebäude-Nr. Objekt-Nr.
+
 Schwende
 
 300
@@ -1563,18 +1696,6 @@ Schwende
 760
 
 2615
-
-Gesetzessammlung Appenzell I. Rh. – Juni 2014
-
-700.015
-
-Bezirk
-
-8
-
-Gebäude-Nr.
-
-Objekt-Nr.
 
 Schwende
 
@@ -1683,6 +1804,15 @@ Oberegg
 549
 
 6603
+11
+
+700.015-A1
+
+Kanton Appenzell Innerrhoden
+
+Bezirk
+
+Gebäude-Nr. Objekt-Nr.
 
 Oberegg
 
@@ -1713,3 +1843,5 @@ Oberegg
 1190
 
 BB NHG
+
+12
