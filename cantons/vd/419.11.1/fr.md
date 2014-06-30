@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "419.11.1"
 title: "RÈGLEMENT d’application de la loi du 12 décembre 2007 sur la Haute école pédagogique"
 lang: "fr"
-version: "2010-09-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e71d331e-57d2-4187-a831-d289fec481ca/html"
+version: "2014-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/3504934c-e121-41cc-a0b9-36f336a0e9eb/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24217"
 format: "portal-html"
 ---
@@ -304,9 +304,9 @@ arrête
 
 ###### Art. 40 Suppléances[^23]
 
-<sup>1</sup> Les fonctions de professeur HEP, de professeur formateur et de chargé d'enseignement peuvent être temporairement assurées par des suppléants.
+<sup>1</sup> Les fonctions de professeur HEP, de professeur formateur et de chargé d'enseignement peuvent être temporairement assurées par des suppléants et suppléants invités.
 
-<sup>2</sup> Les suppléants sont engagés par le Comité de direction sur proposition de l'UER concernée.
+<sup>2</sup> Les suppléants et suppléants invités sont engagés par le Comité de direction sur proposition de l'UER concernée.
 
 <sup>3</sup> Le barème de rétribution est fixé par le Conseil d'Etat.
 
@@ -413,13 +413,16 @@ arrête
 
 ###### Art. 55 Diplôme d'enseignement pour le degré secondaire II[^27]
 
-<sup>1</sup> L'accès à la procédure d'admission est ouvert aux candidats en possession d'un Master délivré par une haute école suisse, d'un titre jugé équivalent ou qui le seront au plus tard au 31 juillet de l'année où se déroule la procédure d'admission.
+<sup>1</sup> L'accès à la procédure d'admission est ouvert aux candidats :
+
+- a. en possession d'un Master délivré par une haute école suisse, d'un titre jugé équivalent ou qui le seront au plus tard au 31 juillet de l'année où se déroule la procédure d'admission ;
+- b. inscrits dans un programme menant à un Master organisé et/ou délivré conjointement par une autre haute école suisse et par la HEP.
 
 <sup>2</sup> Pour être admis, le candidat doit en outre répondre aux exigences spécifiques à chaque discipline fixées par le règlement d'études, après consultation de la Commission interinstitutionnelle.
 
 <sup>3</sup> La liste des disciplines d'enseignement est fixée en fonction de la réglementation intercantonale sur la reconnaissance des titres.
 
-###### Art. 56 Diplôme d'enseignement spécialisé, orientation enseignement spécialisé[^28]
+###### Art. 56 Diplôme dans le domaine de la pédagogie spécialisée[^28]
 
 <sup>1</sup> L'accès à la procédure d'admission est ouvert aux candidats en possession d'un diplôme pour l'enseignement reconnu ou qui le seront au plus tard au 31 juillet de l'année où se déroule la procédure d'admission.
 
@@ -439,7 +442,7 @@ arrête
 
 <sup>1</sup> Le Conseil de direction admet à la HEP les candidats qui remplissent les conditions décrites aux articles 53 à 58.
 
-<sup>2</sup> Les candidats à l'admission ne doivent en outre pas avoir subi d'échec définitif au cours d'études précédentes menant au diplôme visé.
+<sup>2</sup> Les candidats à l'admission ne doivent en outre pas avoir subi d'échec définitif au cours d'études précédentes menant au diplôme visé dans les huit ans qui précèdent.
 
 <sup>3</sup> Les articles 61 à 71 du présent règlement sont réservés.
 
@@ -506,12 +509,13 @@ arrête
 <sup>2</sup> Sont retenus, par ordre de priorité, les candidats :
 
 - a. dont la discipline concernée constitue la première discipline des études de Master ;
-- b. qui ont déposé un dossier dans le cadre de la procédure de l'année précédente et qui n'ont pas été retenus lors l'application des mesures de limitation des admissions ;
+- b. qui ont déposé un dossier dans le cadre de la procédure de l'année précédente et qui n'ont pas été retenus lors de l'application des mesures de limitation des admissions ;
 - c. qui disposent d'un doctorat dans la discipline concernée au délai fixé conformément à l'article 60 du présent règlement ;
-- d. qui disposent de l'un des titres requis à l'article 55 du présent règlement au délai fixé à l'article 60 du présent règlement ;
-- e. qui ont accompli le plus d'heures de remplacement attestées dans l'enseignement.
+- d. qui sont inscrits dans un programme menant à un Master portant sur la discipline concernée, délivré conjointement par une autre haute école suisse et par la HEP ;
+- e. qui disposent de l'un des titres requis à l'article 55 du présent règlement au délai fixé à l'article 60 du présent règlement ;
+- f. qui ont accompli le plus d'heures de remplacement attestées dans l'enseignement.
 
-###### Art. 68 d) Diplômes d'enseignement spécialisé[^36]
+###### Art. 68 d) Diplômes dans le domaine de la pédagogie spécialisée[^36]
 
 <sup>1</sup> Lorsque le nombre de places de formation pratique disponibles est inférieur au nombre de candidats remplissant les conditions d'admission, une limitation des admissions est instaurée.
 
@@ -519,7 +523,7 @@ arrête
 
 - a. qui ont déposé un dossier dans le cadre de la procédure de l'année précédente et qui n'ont pas été retenus lors de l'application des mesures de limitation des admissions ;
 - b. qui disposent de l'un des titres requis à l'article 56 du présent règlement au délai fixé à l'article 60 du présent règlement ;
-- c. qui ont accompli le plus d'heures de remplacement attestées dans l'enseignement spécialisé.
+- c. qui ont accompli le plus d'heures de remplacement attestées dans le domaine de la pédagogie spécialisée.
 
 ###### Art. 69 Epreuves de concours
 
@@ -527,9 +531,11 @@ arrête
 
 <sup>2</sup> Sont retenus les candidats qui obtiennent le plus de points.
 
-###### Art. 70 Admission sur dossier[^37]
+###### Art. 70 Admission sur dossier et admission avec validation des acquis de l'expérience[^37]
 
-<sup>1</sup> Pour autant que les exigences de la reconnaissance intercantonale des titres le permettent, les règlements d'études des différentes filières peuvent prévoir une admission sur dossier.
+<sup>1</sup> Pour autant que les exigences de la reconnaissance intercantonale des titres le permettent, les règlements d'études des différentes filières peuvent prévoir une admission sur dossier ou une admission avec validation des acquis de l'expérience (VAE).
+
+<sup>2</sup> Dans ces cas, une finance de Fr. 1'000.- , destinée à couvrir une partie des frais de constitution du dossier et d'évaluation d'entretien, est perçue par la HEP, en sus de la finance d'inscription prévue à l'article 64 du présent règlement.
 
 ###### Art. 71 Changement de filière
 
