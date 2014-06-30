@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "261.10"
 title: "Arrêté concernant l'organisation de l'office des poursuites et de l'office des faillites"
 lang: "fr"
-version: "2013-05-22"
-source: "https://www.lexfind.ch/tolv/62289/fr"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/62290/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11770"
 format: "pdf"
 ---
@@ -15,11 +15,12 @@ octobre
 2005
 
 Arrêté
-concernant l'organisation de l'office des poursuites
-et de l'office des faillites1)
+concernant l'organisation de l'office des poursuites et de
+l'office des faillites1)
 
 Etat au
-22 mai 2013
+er
+1 juillet 2014
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 18892);
@@ -34,8 +35,8 @@ Article premier4) 1L'office des poursuites a son siège à La Chaux-de-Fonds
 et une agence à Neuchâtel.
 2
 
-Il dispose d’antennes à Val-de-Travers (Fleurier), au Locle et à Val-de-Ruz
-(Cernier).
+Il dispose d'antennes à Val-de-Travers (Fleurier) et à Val-de-Ruz (Cernier).
+
 3
 
 L'office des faillites a son siège à Cernier.
@@ -57,17 +58,20 @@ des administrations spéciales.
 
 Il gère le budget et le personnel des offices en veillant à une équitable
 répartition.
+
 1)
 
 Teneur selon A du 28 janvier 2008 (FO 2008 N° 9)
-FO 2005 No 85
+o
+FO 2005 N 85
 2)
 RS 281.1
 3)
 RSN 261.1
 4)
-Teneur selon A du 28 janvier 2008 (FO 2008 N° 9), A du 22 décembre 2008 (FO 2008 N° 58)
-et A du 22 mai 2013 (FO 2013 N° 21) avec effet immédiat
+Teneur selon A du 22 décembre 2008 (FO 2008 N° 58), A du 22 mai 2013 (FO 2013 N° 21)
+er
+avec effet immédiat et A du 11 juin 2014 (FO 2014 N° 24) avec effet au 1 juillet 2014
 5)
 Abrogé par A du 28 septembre 2009 (FO 2009 N° 39)
 6)
@@ -116,7 +120,7 @@ Art. 6
 
 1
 
-Le présent arrêté entre en vigueur le 1 er janvier 2006.
+Le présent arrêté entre en vigueur le 1er janvier 2006.
 
 2
 
