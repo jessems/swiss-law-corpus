@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "892a"
 title: "Sozialhilfeverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/57907/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/57909/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10955"
 format: "pdf"
 ---
 
 Nr. 892a
 Sozialhilfeverordnung
-vom 13. Juli 1990* (Stand 1. Januar 2013)
+vom 13. Juli 1990* (Stand 1. Juli 2014)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 30 Absatz 3, 46 Unterabsatz d, 56 Absatz 2 und 70 des Sozialhilfegesetzes vom 24. Oktober 1989 1, 2
@@ -303,6 +303,7 @@ Meldung an die kostenersatzpflichtige Gemeinde
 Ist die Gemeinde des Wohnsitzes oder des Aufenthaltsorts des Hilfebedürftigen nicht
 kostenpflichtig (§§ 34 und 35 des Sozialhilfegesetzes), meldet das Sozialamt innert 20
 Tagen seit der Gewährung der wirtschaftlichen Sozialhilfe den Entscheid an das Sozialamt der kostenersatzpflichtigen Gemeinde (§ 74 Sozialhilfegesetz). 20
+
 2
 
 Bestehen Zweifel über die Kostenersatzpflicht einer Gemeinde, meldet das Sozialamt
@@ -321,7 +322,6 @@ Nichtanerkennung
 
 Anerkennt das Sozialamt den Entscheid des meldenden Sozialamtes über die wirtschaftliche Sozialhilfe oder das Begehren auf Kostenersatzpflicht nicht, hat es beim
 meldenden Sozialamt innert 20 Tagen begründet Widerspruch zu erheben.
-
 2
 Wird die Frist nicht eingehalten, kann das meldende Sozialamt die von ihm geleistete
 wirtschaftliche Sozialhilfe bis zum Eingang des Widerspruchs in Rechnung stellen.
@@ -573,6 +573,7 @@ Kinderzulagen, die der unterhaltspflichtige Elternteil zusätzlich zu den Unterh
 Dauer der Bevorschussung
 Die Unterhaltsbeiträge werden jeweils während längstens eines Jahres bevorschusst.
 Nachher hat das Sozialamt zu prüfen, ob eine Anpassung im Sinn von § 13 des Sozialhilfegesetzes notwendig ist.
+
 1
 
 2
@@ -908,8 +909,12 @@ VIII. Alters- und Pflegeheime sowie Pflegewohnungen 74
 § 58 75
 1
 
-Die Regierungsstatthalter besuchen periodisch mindestens alle vier Jahre die Altersund Pflegeheime der Gemeinden und der Gemeindeverbände. Das Gesundheits- und Sozialdepartement kann die Regierungsstatthalter zusätzlich mit der Aufsicht über die übrigen Alters- und Pflegeheime sowie die Pflegewohnungen beauftragen.
+Das Gesundheits- und Sozialdepartement übt die Aufsicht über die Alters- und Pflegeheime sowie die Pflegewohnungen aus. Diese Einrichtungen sind periodisch, mindestens
+alle vier Jahre, zu besuchen.
 
+2
+
+Das Gesundheits- und Sozialdepartement prüft, ob die Heime und die Pflegewohnungen über eine Qualitätssicherung verfügen und sie wirksam anwenden. Es überprüft insbesondere die Anwendung von Zwangsmassnahmen und den Umgang mit vollständig
 71
 
 Gemäss Änderung vom 13. Mai 2008, in Kraft seit dem 1. Juni 2008 (G 2008 210), wurde der Absatz 2d neu gefasst und die Absätze 3c und 4 wurden eingefügt.
@@ -920,16 +925,15 @@ Gemäss Änderung vom 13. Mai 2008, in Kraft seit dem 1. Juni 2008 (G 2008 210),
 74
 Fassung gemäss Änderung vom 13. Mai 2008, in Kraft seit dem 1. Juni 2008 (G 2008 210).
 75
-Fassung gemäss Änderung vom 13. Mai 2008, in Kraft seit dem 1. Juni 2008 (G 2008 210).
+Fassung gemäss Verordnung über die Gemeindeaufsicht vom 7. April 2014, in Kraft seit dem
+1. Juli 2014 (G 2014 181).
 
 Nr. 892a
 
 17
 
-2
-Die Regierungsstatthalter prüfen, ob die Heime und die Pflegewohnungen über eine
-Qualitätssicherung verfügen und sie wirksam anwenden. Sie überprüfen insbesondere
-die Anwendung von Zwangsmassnahmen und den Umgang mit vollständig oder teilweise urteilsunfähigen Personen. Die §§ 54 Absätze 1 und 2 sowie 57 Absätze 2–4 der Verordnung gelten sinngemäss.
+oder teilweise urteilsunfähigen Personen. Die §§ 54 Absätze 1–3 und 57 Absätze 2–4
+der Verordnung gelten sinngemäss.
 
 ... 76
 §§ 58a–58c 77
@@ -939,6 +943,7 @@ X. Übergangs- und Schlussbestimmungen
 § 60
 
 Weisungen und Formulare
+
 Das Gesundheits- und Sozialdepartement erlässt die für den Vollzug dieser Verordnung
 notwendigen Weisungen und Formulare.
 
@@ -947,6 +952,7 @@ notwendigen Weisungen und Formulare.
 § 62
 
 Aufhebung eines Erlasses
+
 Die Vollzugsverordnung zum Armengesetz vom 11. Dezember 1978 81 wird aufgehoben.
 
 76
