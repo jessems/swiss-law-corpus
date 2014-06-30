@@ -1,80 +1,60 @@
 ---
 jurisdiction: "LU"
 number: "203"
-title: "Verordnung über die Adoption"
+title: "Kantonale Verordnung über die Adoption"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/56101/de"
+version: "2014-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/203/versions/2292/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10564"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 203
-Verordnung
-über die Adoption
-vom 25. September 2001* (Stand 1. Januar 2013)
+203
+
+Kantonale Verordnung<br>über die Adoption
+
+vom 18.03.2014 (Stand 01.07.2014)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 8 Absatz 3 und 98 Absatz 2c des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000 1,
-auf Antrag des Justiz-, Gemeinde- und Kulturdepartementes,
+
+gestützt auf die §§ 5 Unterabsatz d und 98 Absatz 2c des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000[^1],
+
+auf Antrag des Justiz- und Sicherheitsdepartementes,
+
 beschliesst:
 
-I. Adoption
-§ 12
+###### § 1 Zuständigkeit
 
-Örtliche Zuständigkeit
+<sup>1</sup> Das Justiz- und Sicherheitsdepartement ist zuständig für Entscheide über Adoptionen und für Auskünfte über die Personalien der leiblichen Eltern gemäss Artikel 268c des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^2].
 
-Die Regierungsstatthalterin oder der Regierungsstatthalter am Wohnsitz der gesuchstellenden Personen ist zuständig für Entscheide über Adoptionen und für Auskünfte über
-die Personalien der leiblichen Eltern gemäss Artikel 268c des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 3.
+###### § 2 Abklärung des Sachverhalts
 
-§ 24
+<sup>1</sup> Das Justiz- und Sicherheitsdepartement zieht für die Abklärungen die Gemeinde, in welcher die gesuchstellenden Personen Wohnsitz haben, oder geeignete Fachpersonen bei.
 
-Abklärung des Sachverhalts
+<sup>2</sup> Die Gemeinde erstattet über das Ergebnis der Abklärungen Bericht und stellt einen Antrag zuhanden des Departementes. Sie wird für ihre Mitarbeit angemessen entschädigt, sofern die Entschädigung den gesuchstellenden Personen auferlegt werden kann.
 
-1
+###### § 3 Aufhebung eines Erlasses
 
-Die Regierungsstatthalterin oder der Regierungsstatthalter zieht für die Abklärungen
-die Gemeinde, in welcher die gesuchstellenden Personen Wohnsitz haben, oder geeignete Fachpersonen bei.
+<sup>1</sup> Die Verordnung über die Adoption vom 25. September 2001[^3] wird aufgehoben.
 
-* G 2001 446
-1
-SRL Nr. 200
-2
-Fassung gemäss Änderung vom 2. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 377).
-3
-SR 210
-4
-Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 353).
+###### § 4 Inkrafttreten
 
-2
+<sup>1</sup> Die Verordnung tritt am 1. Juli 2014 in Kraft. Sie ist zu veröffentlichen.
 
-Nr. 203
+G 2014 176
 
-2
+# Änderungstabelle - nach Paragraf
 
-Die Gemeinde erstattet über das Ergebnis der Abklärungen Bericht und stellt einen Antrag zuhanden der Regierungsstatthalterin oder des Regierungsstatthalters. Sie wird für
-ihre Mitarbeit angemessen entschädigt, sofern die Entschädigung den gesuchstellenden
-Personen auferlegt werden kann.
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 18.03.2014 | 01.07.2014 | Erstfassung | G 2014 176 |
 
-II. Schlussbestimmungen
-§3
+# Änderungstabelle - nach Beschlussdatum
 
-Aufhebung eines Erlasses
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 18.03.2014 | 01.07.2014 | Erlass | Erstfassung | G 2014 176 |
 
-Die Verordnung über die Adoption vom 15. Januar 1973 5 wird aufgehoben.
-
-§4
-Inkrafttreten
-Die Verordnung tritt unter Vorbehalt der Genehmigung durch den Bund 6 am 1. Januar
-2002 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 25. September 2001
-Im Namen des Regierungsrates
-Der Schultheiss: Anton Schwingruber
-Der Staatsschreiber: Viktor Baumeler
-
-5
-6
-
-V XVIII 599 (SRL Nr. 201)
-Vom Bund genehmigt am 4. Dezember 2001.
+[^1]: SRL Nr. 200
+[^2]: SR 210
+[^3]: G 2001 446 (SRL Nr. 203)
