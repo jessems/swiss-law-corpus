@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "152.11"
 title: "Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2009-05-01"
-source: "https://www.lexfind.ch/tolv/181296/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/181298/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32138"
 format: "pdf"
 ---
 
-152.11 Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates
-und der Verwaltung (Regierungsratsverordnung)
+152.11 Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der
+Verwaltung (Regierungsratsverordnung)
 vom 07. Juli 1998 1
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 26, 36 und 39 des Gesetzes vom 4. Februar 1998
@@ -71,15 +71,16 @@ der Sozialhilfe, der Sozialversicherung, der Asylbewerber und Flüchtlinge, des 
 Lebensmittelkontrolle.
 § 8
 
-7. Volkswirtschaftsdirektion
+7. Volkswirtschaftsdirektion 10
 
-Die Volkswirtschaftsdirektion erfüllt die Aufgaben auf dem Gebiete der Wirtschaftsförderung, des Arbeitsmarktes, des
-öffentlichen Verkehrs, der Investitionshilfe und der Wohnbauförderung, des Konkurs- und Betreibungswesens und des
-Handelsregisters.
+Die Volkswirtschaftsdirektion erfüllt die Aufgaben auf dem Gebiete der Wirtschaftsförderung, des Arbeitsmarktes, der
+Neuen Regionalpolitik und der Wohnbauförderung, des Konkurs- und Betreibungswesens sowie des Handelsregisters.
 B.
-§ 9
 
 Organisation
+
+§ 9
+
 Sitzungsort und Sitzungstag
 
 1 Die Sitzungen finden in der Regel am Dienstag im Regierungsgebäude in Stans statt.
@@ -90,8 +91,8 @@ Sitzungsort und Sitzungstag
 Teilnahme
 
 Die Sitzung des Regierungsrates hat Vorrang vor allen anderen Verpflichtungen. Über Ausnahmen entscheidet der
-
 Landammann.
+
 C.
 
 Geschäfte
@@ -170,8 +171,8 @@ vorliegt.
 2 Mitberichte sind schriftlich abzufassen und den Akten beizulegen.
 3 Sie sind in der Regel innerhalb eines Monats bei der federführenden Direktion einzureichen und können auf einem
 Formular abgefasst werden; die mitberichtende Direktion kann aber auch durch ihre Unterschrift bekunden, dass sie mit
-
 dem vorliegenden Antrag einverstanden ist.
+
 4 Mitberichte sind bis nach der Beschlussfassung durch den Regierungsrat weder Dritten noch der Öffentlichkeit
 zugänglich.
 
@@ -277,7 +278,6 @@ Aktenauflage als beschlossen, sofern an der Sitzung von keinem Mitglied Einspruc
 Verschiebung eines Geschäftes
 
 Die Beratung eines Geschäftes wird verschoben, wenn:
-
 1.
 
 das Mitglied, das für das Geschäft zuständig ist, dies verlangt;
@@ -360,12 +360,12 @@ Die Beschlüsse werden durch Protokollauszug, ausnahmsweise durch besondere Mitt
 § 32
 
 Protokoll
-
 1. Inhalt
+
 1 Das Protokoll enthält die ausgefertigten Beschlüsse; in Briefform gehaltene Stellungnahmen des Regierungsrates
 sind ins Protokoll aufzunehmen.
-2 Über Diskussionen von grundsätzlicher Bedeutung, die zu keinen eigentlichen Beschlüssen führen, ist
-unter «Orientierungen» eine Aktennotiz ins Protokoll aufzunehmen.
+2 Über Diskussionen von grundsätzlicher Bedeutung, die zu keinen eigentlichen Beschlüssen führen, ist unter
+«Orientierungen» eine Aktennotiz ins Protokoll aufzunehmen.
 3 Am Anfang jedes Sitzungsprotokolls sind die Namen der Verhandlungsleiterin oder des Verhandlungsleiters, der
 Protokollführerin oder des Protokollführers und der abwesenden Mitglieder des Regierungsrates sowie Angaben über
 den Sitzungsort, das Datum und die zeitliche Dauer der Sitzung festzuhalten.
@@ -456,7 +456,6 @@ Rechtsdienst
 
 1 Der Staatskanzlei ist der Rechtsdienst angegliedert, dessen Vorsteherin oder Vorsteher ständiger Rechtskonsulent
 des Regierungsrates ist.
-
 2 Der Rechtsdienst:
 
 1.
@@ -570,7 +569,7 @@ der Aufsicht;
 
 dem Controlling.
 
-2 ... 8
+2… 8
 
 § 43
 
@@ -642,7 +641,6 @@ Unterschriftsberechtigung
 
 1 Die Befugnis, im Verkehr nach aussen für Direktionen oder Ämter mit Rechtswirkung zu unterzeichnen, steht nur den
 Zeichnungsberechtigten zu.
-
 2 Zeichnungsberechtigt sind:
 
 1.
@@ -725,3 +723,7 @@ Fassung gemäss Regierungsratsbeschluss vom 18. Mai 2004, A 2004, 919; in Kraft 
 9
 
 Fassung gemäss Regierungsratsbeschluss vom 7. April 2009, A 2009, 563; in Kraft seit 1. Mai 2009
+
+10
+
+Fassung gemäss Regierungsratsbeschluss vom 1. Juli 2014, A 2014, 1283; in Kraft seit 1. Juli 2014
