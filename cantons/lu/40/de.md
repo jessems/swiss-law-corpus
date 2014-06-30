@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "40"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/54085/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/54087/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10164"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 40
 Gesetz
 über die Verwaltungsrechtspflege
-vom 3. Juli 1972* (Stand 1. Juni 2013)
+vom 3. Juli 1972* (Stand 1. Juli 2014)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 15. März 1971 1, 2
@@ -93,17 +93,18 @@ Rechtsvorkehren im Sinne dieses Gesetzes sind Gesuche, die durch Entscheid zu er
 1
 
 Diesem Gesetz sind folgende Behörden unterstellt:
-a. der Regierungsrat und die unteren Instanzen der kantonalen Verwaltung wie Departemente, Dienststellen, Verwaltungen der unselbständigen Anstalten und Regierungsstatthalter; 6
+a. der Regierungsrat und die unteren Instanzen der kantonalen Verwaltung wie Departemente, Dienststellen und Verwaltungen der unselbständigen Anstalten; 6
 b. die Gemeindebehörden (Gemeinderäte, Kirchenräte unter Vorbehalt von § 10, Korporationsräte) und die andern Instanzen der Gemeindeverwaltungen; 7
 c. die Verwaltungs- und Rechtspflegeinstanzen der vermögensfähigen Verwaltungseinheiten des Kantons und der Gemeinden;
 
 5
-6
-7
 
 Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
-Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
+Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014
+(G 2014 41).
+7
 Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
+6
 
 Nr. 40
 
@@ -240,9 +241,10 @@ Die Entscheide von Verwaltungsbehörden der Landeskirchen und ihrer nachgeordnet
 Gemeinwesen sind nach Ausschöpfung des verwaltungsinternen Instanzenzugs beim
 Kantonsgericht 21 anfechtbar, soweit nicht ein Zivil- oder ein Strafgericht zuständig ist.
 3
-Das landeskirchliche Recht kann die Beurteilung von öffentlich-rechtlichen Streitsachen einer eigenen Gerichtsinstanz übertragen, die erstinstanzlich mit Weiterzugsmöglichkeit an das Kantonsgericht oder kantonal letztinstanzlich entscheidet.
-4
 
+Das landeskirchliche Recht kann die Beurteilung von öffentlich-rechtlichen Streitsachen einer eigenen Gerichtsinstanz übertragen, die erstinstanzlich mit Weiterzugsmöglichkeit an das Kantonsgericht oder kantonal letztinstanzlich entscheidet.
+
+4
 Für Klagefälle, an denen der Staat oder eine andere aussenstehende Partei beteiligt ist,
 bleibt das Kantonsgericht ausschliesslich zuständig.
 
@@ -383,19 +385,25 @@ Die Behörde entscheidet auch, ob Amtshandlungen des Ausstandspflichtigen zu wie
 
 3
 
-Sollten so viele Mitglieder und Ersatzleute in Ausstand kommen, dass die Kollegialbehörde nicht mehr beschlussfähig ist, so entscheidet über den streitigen Ausstand:
-a. an Stelle von Gemeindebehörden der Regierungsstatthalter;
-b. an Stelle des Regierungsrates das Kantonsgericht; 26
+Sollten sich so viele Mitglieder und Ersatzleute im Ausstand befinden, dass die Kollegialbehörde nicht mehr beschlussfähig ist, so entscheidet über den streitigen Ausstand: 26
+a. an Stelle von Gemeindebehörden das Justiz- und Sicherheitsdepartement; 27
+b. an Stelle des Regierungsrates das Kantonsgericht; 28
 
 24
 
 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007
 (G 2006 316).
+25
 Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 26
+Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014
+(G 2014 41).
+27
+Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014
+(G 2014 41).
+28
 Fassung gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem
 1. Juni 2013 (G 2012 189).
-25
 
 8
 
@@ -403,7 +411,7 @@ Nr. 40
 
 c. an Stelle des Kantonsgerichtes die von dessen Präsidenten durch das Los aus den
 Abteilungspräsidenten der erstinstanzlichen Gerichte bestellten ausserordentlichen
-Richter; 27
+Richter; 29
 d. im übrigen die vorgesetzte Behörde.
 
 II. Parteien
@@ -457,7 +465,7 @@ Der Beigeladene ist von der Beiladung an Partei, soweit seine Rechtsverhältniss
 Verfahren einbezogen sind.
 1
 
-27
+29
 
 Fassung gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem
 1. Juni 2013 (G 2012 189).
@@ -470,7 +478,7 @@ Nr. 40
 Die Behörde gibt den bisherigen Parteien die Beiladung bekannt und räumt ihnen,
 wenn der Beigeladene rechtserhebliche Anbringen macht, eine Frist zur Vernehmlassung ein.
 
-§ 21a 28
+§ 21a 30
 
 5. Parteiwechsel
 a. Gesamtnachfolge
@@ -478,7 +486,7 @@ a. Gesamtnachfolge
 Wer alle Rechte und Pflichten einer Partei übernimmt oder ihr kraft Gesetzes in diese
 nachfolgt, tritt an ihrer Stelle in das Verfahren ein.
 
-§ 21b 29
+§ 21b 31
 
 b. Einzelnachfolge
 
@@ -516,24 +524,24 @@ Der Parteivertreter muss unbeschränkte Handlungsfähigkeit besitzen.
 
 Zur berufsmässigen Parteivertretung vor dem Kantonsgericht sind nur die nach dem
 Gesetz über das Anwaltspatent und die Parteivertretung (Anwaltsgesetz) vom 4. März
-2002 30 zur Parteivertretung zugelassenen Anwälte berechtigt, ausgenommen in Streitsachen, welche öffentlich-rechtliche Abgaben, Schatzungen oder die Sozialversicherung
-betreffen. 31
+2002 32 zur Parteivertretung zugelassenen Anwälte berechtigt, ausgenommen in Streitsachen, welche öffentlich-rechtliche Abgaben, Schatzungen oder die Sozialversicherung
+betreffen. 33
 3
 
 Die Gemeinwesen können sich auch durch ihre Behördenmitglieder oder Angestellten
-vertreten lassen. 32
+vertreten lassen. 34
 
-28
+30
 
 Eingefügt durch Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 Eingefügt durch Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 SRL Nr. 280. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-31
+33
 Fassung gemäss Anwaltsgesetz vom 4. März 2002, in Kraft seit dem 1. Juni 2002 (G 2002 129).
-32
+34
 Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
-29
-30
+31
+32
 
 10
 
@@ -568,10 +576,8 @@ Die Verfahrenssprache ist Deutsch.
 Die Behörden sind jedoch berechtigt, von natürlichen Personen sowie von juristischen,
 die ihren Sitz nicht im deutschen Sprachgebiet haben, Eingaben in fremder Sprache entgegenzunehmen.
 3
-
 Auf Verlangen der Behörde oder einer Partei haben die Parteien ihre fremdsprachigen
 Eingaben und Beweisurkunden übersetzen zu lassen.
-
 4
 
 Wenn nötig, wird zu den Verhandlungen ein Übersetzer zugezogen. Die Vorschriften
@@ -600,13 +606,13 @@ Nr. 40
 11
 
 3
-Die Vorladung ist durch die vorladende Behörde oder einen dazu ermächtigten Angestellten zu unterzeichnen. 33
+Die Vorladung ist durch die vorladende Behörde oder einen dazu ermächtigten Angestellten zu unterzeichnen. 35
 
 § 28
 
 4. Zustellungen
 Die Behörde lässt ihre Vorladungen, Entscheide und andern Mitteilungen in der Regel
-durch die Post zustellen, ausnahmsweise durch die Polizei. 34
+durch die Post zustellen, ausnahmsweise durch die Polizei. 36
 1
 
 2
@@ -641,16 +647,16 @@ b. gegenüber einer Partei, die sich im Ausland aufhält und keinen erreichbaren
 Partei entgegen § 28 Absatz 2 kein Zustellungsdomizil im Kanton Luzern bezeichnet hat;
 c. in einer Streitsache mit zahlreichen Parteien;
 d. in einer Streitsache, in der sich die Parteien ohne unverhältnismässigen Aufwand
-nicht vollzählig bestimmen lassen. 35
+nicht vollzählig bestimmen lassen. 37
 1
 
 2
 
 Die Mitteilung gilt mit dem Erscheinen des Kantonsblattes als eröffnet.
 
-33
-34
 35
+36
+37
 
 Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).
@@ -664,8 +670,7 @@ B. Fristen und Termine
 § 31
 
 1. Fristberechnung
-Fristen, die durch eine behördliche Mitteilung ausgelöst werden, beginnen mit der
-massgebenden Eröffnung zu laufen (§§ 28, 30, 112, 113).
+Fristen, die durch eine behördliche Mitteilung ausgelöst werden, beginnen mit der massgebenden Eröffnung zu laufen (§§ 28, 30, 112, 113).
 1
 
 2
@@ -674,7 +679,7 @@ Ist eine Frist nach Tagen bestimmt, so wird der Tag der Eröffnung nicht mitgez�
 
 3
 
-Im übrigen werden Fristen nach Artikeln 76 und 77 des Obligationenrechts 36 berechnet.
+Im übrigen werden Fristen nach Artikeln 76 und 77 des Obligationenrechts 38 berechnet.
 
 § 32
 
@@ -703,25 +708,25 @@ Frist als eingehalten.
 
 § 34
 
-b. Öffentliche Ruhetage 37
+b. Öffentliche Ruhetage 39
 
 1
 
 Fällt der letzte Tag einer Frist auf einen öffentlichen Ruhetag, ausgenommen Patroziniumsfest und Josefstag, kann die zur Wahrung der Frist notwendige Handlung noch am
-nächstfolgenden Werktag vorgenommen werden. Die Samstage, der Berchtoldstag sowie der Oster- und Pfingstmontag werden den öffentlichen Ruhetagen gleichgestellt. 38
+nächstfolgenden Werktag vorgenommen werden. Die Samstage, der Berchtoldstag sowie der Oster- und Pfingstmontag werden den öffentlichen Ruhetagen gleichgestellt. 40
 2
 
 Fristen, die nach rückwärts zu zählen sind, werden bei Anwendung von Absatz 1 verkürzt.
 
-36
+38
 
 SR 220
 Fassung der Sachüberschrift sowie von Absatz 1 gemäss Ruhetags- und Ladenschlussgesetz vom
 23. November 1987, in Kraft seit dem 12. Juni 1988 (G 1988 93).
-38
+40
 Fassung der Sachüberschrift sowie von Absatz 1 gemäss Ruhetags- und Ladenschlussgesetz vom
 23. November 1987, in Kraft seit dem 12. Juni 1988 (G 1988 93).
-37
+39
 
 Nr. 40
 
@@ -783,13 +788,13 @@ sie die Behörde aus besondern Gründen zulässt.
 2
 
 Zu den Parteiverhandlungen vor dem Kantonsgericht haben Dritte Zutritt, ausgenommen in abgabe- und personalrechtlichen Streitsachen oder wenn das Kantonsgericht die
-Öffentlichkeit aus wichtigen Gründen ausschliesst. 39
+Öffentlichkeit aus wichtigen Gründen ausschliesst. 41
 3
 
 Im übrigen verhandeln und beraten die Behörden unter Ausschluss der Parteien und der
 Öffentlichkeit.
 
-39
+41
 
 Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 
@@ -807,7 +812,7 @@ dieser nicht aus besondern Gründen eine andere Instruktionsinstanz bestimmt.
 2
 
 Andere Kollegialbehörden können ihre Entscheide durch den Vorsitzenden oder ein
-Mitglied instruieren lassen, Verwaltungsbehörden überdies durch eine unterstellte Amtsstelle oder einen Angestellten. 40
+Mitglied instruieren lassen, Verwaltungsbehörden überdies durch eine unterstellte Amtsstelle oder einen Angestellten. 42
 
 § 40
 
@@ -826,11 +831,11 @@ Behörde selbst ausgehen.
 § 41
 
 4. Aussetzen des Verfahrens
-a. Grundsatz 41
+a. Grundsatz 43
 Die Behörde kann aus Gründen der Zweckmässigkeit das Verfahren aussetzen, namentlich wenn ihr Entscheid von einem andern abhängt oder wesentlich beeinflusst werden
 könnte.
 
-§ 41a 42
+§ 41a 44
 
 b. Gütliche Einigung
 Die Behörde kann das Verfahren im Einverständnis mit den Parteien aussetzen, damit
@@ -851,9 +856,9 @@ Misslingt die Einigung, gelten die Bestimmungen der §§ 198 ff.
 Eine Partei kann jederzeit verlangen, dass die Aussetzung des Verfahrens aufgehoben
 wird.
 
-40
-41
 42
+43
+44
 
 Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
@@ -861,7 +866,7 @@ Eingefügt durch Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (
 
 Nr. 40
 
-§ 41b 43
+§ 41b 45
 
 15
 c. Mediation
@@ -874,7 +879,8 @@ sind Sache der Parteien.
 
 5. Vereinigung von Verfahren
 
-Wenn getrennt eingereichte Gesuche, Rechtsmittel oder Klagen den gleichen Gegenstand betreffen, kann die Behörde im Interesse einer zweckmässigen Erledigung die Verfahren vereinigen.
+Wenn getrennt eingereichte Gesuche, Rechtsmittel oder Klagen den gleichen Gegenstand betreffen, kann die Behörde im Interesse einer zweckmässigen Erledigung die
+Verfahren vereinigen.
 
 § 43
 
@@ -895,7 +901,7 @@ Pflichten festzustellen.
 
 Feststellungsentscheide können auch von Amtes wegen ergehen.
 
-§ 44a 44
+§ 44a 46
 
 8. Verfügung über Realakte
 
@@ -905,6 +911,7 @@ Wer ein schutzwürdiges Interesse hat, kann von der Behörde, die für Handlunge
 a. widerrechtliche Handlungen unterlässt, einstellt oder widerruft;
 b. die Folgen widerrechtlicher Handlungen beseitigt;
 c. die Widerrechtlichkeit von Handlungen feststellt.
+
 2
 
 Die Behörde entscheidet durch Verfügung.
@@ -917,8 +924,8 @@ Das instruierende Departement, die entscheidende Behörde und in dringenden Fäl
 Vorsitzender können vorsorgliche Verfügungen treffen, um den bestehenden Zustand zu
 erhalten oder bedrohte rechtliche Interessen einstweilen zu schützen.
 
-43
-44
+45
+46
 
 Eingefügt durch Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 Eingefügt durch Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
@@ -932,7 +939,7 @@ D. Rechte und Pflichten der Parteien
 
 1. Rechtliches Gehör
 Die Behörde gibt den Parteien Gelegenheit, sich vor einem Entscheid schriftlich oder
-mündlich zur Sache zu äussern. 45
+mündlich zur Sache zu äussern. 47
 1
 
 2
@@ -944,7 +951,7 @@ c. wenn der Entscheid die Partei nicht beschwert oder wenn er ihrem Antrag voll 
 d. im erstinstanzlichen Verfahren, wenn Gefahr im Verzuge und ein Weiterzug möglich ist;
 e. vor Vollstreckungsverfügungen;
 f. vor vorsorglichen Verfügungen, wenn Gefahr im Verzug ist oder eine vorgängige
-Anhörung den Zweck der behördlichen Anordnung vereiteln würde 46.
+Anhörung den Zweck der behördlichen Anordnung vereiteln würde 48.
 
 § 47
 
@@ -980,8 +987,8 @@ b. Ausnahme
 
 Die Behörde darf den Parteien die Akteneinsicht verweigern, soweit die Geheimhaltung bestimmter Aktenstücke geboten ist:
 a. zur Wahrung überwiegender öffentlicher Interessen;
-45
-46
+47
+48
 
 Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
@@ -1028,30 +1035,29 @@ Die durch schuldhafte Säumnis entstandenen Mehrkosten gehen zu Lasten der säum
 
 1
 
-Die Behörde kann eine Partei durch die Luzerner Polizei 47 zuführen lassen, wenn die
+Die Behörde kann eine Partei durch die Luzerner Polizei 49 zuführen lassen, wenn die
 persönliche Anwesenheit der Partei notwendig ist und diese trotz gehöriger Vorladung
 und Androhung der polizeilichen Zuführung ohne genügende Entschuldigung nicht zur
-Verhandlung erscheint. 48
-
+Verhandlung erscheint. 50
 2
 
-... 49
+... 51
 
 3
 
-... 50
+... 52
 
-47
+49
 
 Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde
 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-48
-Gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333), wurde Absatz
-1 neu gefasst und Absatz 2 aufgehoben.
-49
-Gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333), wurde Absatz
-1 neu gefasst und Absatz 2 aufgehoben.
 50
+Gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333), wurde Absatz
+1 neu gefasst und Absatz 2 aufgehoben.
+51
+Gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333), wurde Absatz
+1 neu gefasst und Absatz 2 aufgehoben.
+52
 Aufgehoben durch Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129).
 
 18
@@ -1098,17 +1104,15 @@ Die Behörde berücksichtigt Beweisanträge der Parteien, soweit die beantragte 
 4. Zugeständnisse
 Die Behörde entscheidet nach pflichtgemässem Ermessen, ob und wieweit eine Tatsache, die von einer Partei zugestanden wurde, noch beweisbedürftig ist.
 
-§ 57
+§ 57 53
 
-5. Rechtshilfe des Regierungsstatthalters
-Die Departemente können im Rahmen ihrer Instruktionsaufgaben dem Regierungsstatthalter bestimmte Abklärungen übertragen.
+5. Rechtshilfe
+Das sachlich zuständige Departement besorgt Abklärungen auf Ersuchen von ausserkantonalen und ausländischen Verwaltungs- und Verwaltungsgerichtsbehörden. Vorbehalten bleiben besondere prozessuale Bestimmungen über die Rechtshilfe.
 
-1
+53
 
-2
-Der Regierungsstatthalter besorgt Abklärungen auf Ersuchen von ausserkantonalen und
-ausländischen Verwaltungs- und Verwaltungsgerichtsbehörden. § 209 ist sinngemäss
-anwendbar.
+Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014
+(G 2014 41).
 
 Nr. 40
 
@@ -1123,8 +1127,7 @@ Die Behörde trifft nach Einleitung des Verfahrens von Amtes wegen oder auf Bege
 
 2
 
-Für ein künftiges Verfahren kann die hiefür zuständige Behörde von Amtes wegen
-oder auf Begehren einer Partei vorsorglich Beweise erheben oder sichern, soweit diese
+Für ein künftiges Verfahren kann die hiefür zuständige Behörde von Amtes wegen oder auf Begehren einer Partei vorsorglich Beweise erheben oder sichern, soweit diese
 bei längerem Zuwarten als gefährdet erscheinen.
 
 § 59
@@ -1150,7 +1153,7 @@ Urkunden sind Schriften, bildliche Darstellungen und Pläne, die dazu bestimmt o
 
 b. Öffentliche Urkunden
 Als öffentliche Urkunden gelten Urkunden, die von Behörden kraft ihres Amtes oder
-von Urkundspersonen im gesetzlichen Verfahren zum Nachweis einer Tatsache ausgestellt worden sind. 51
+von Urkundspersonen im gesetzlichen Verfahren zum Nachweis einer Tatsache ausgestellt worden sind. 54
 1
 
 2
@@ -1173,7 +1176,7 @@ Eingaben beizulegen.
 
 Parteien und Dritte sind, unter Vorbehalt von § 64, verpflichtet, in ihrem Besitz befindliche Urkunden der Behörde auf ihr Verlangen als Beweismittel einzureichen.
 
-51
+54
 
 Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 
@@ -1247,8 +1250,7 @@ C. Amtsberichte und Beweisauskünfte
 
 1. Amtsberichte
 Die Behörde kann von andern Behörden und Personen, die amtliche Funktionen ausüben, schriftliche oder mündliche Amtsberichte zum Nachweis von Tatsachen einholen,
-über die sie auf Grund ihrer amtlichen Tätigkeit Auskunft erteilen können. 52
-
+über die sie auf Grund ihrer amtlichen Tätigkeit Auskunft erteilen können. 55
 1
 
 2
@@ -1269,8 +1271,8 @@ Mündlich erteilte Beweisauskünfte sind in einem Protokoll festzuhalten.
 
 3
 
-Für unrichtige Beweisauskünfte kann die Behörde die Straffolgen nach dem Übertretungsstrafgesetz 53 androhen. In diesem Falle sind die Vorschriften über das Recht zur
-Verweigerung der Zeugenaussage sinngemäss anwendbar (§§ 77–79). 54
+Für unrichtige Beweisauskünfte kann die Behörde die Straffolgen nach dem Übertretungsstrafgesetz 56 androhen. In diesem Falle sind die Vorschriften über das Recht zur
+Verweigerung der Zeugenaussage sinngemäss anwendbar (§§ 77–79). 57
 
 § 72
 
@@ -1286,22 +1288,21 @@ D. Zeugeneinvernahmen
 
 1
 
-Die Behörde kann Zeugen einvernehmen. Sie kann diese Befugnis an Personen delegieren, welche über die notwendigen rechtlichen Kenntnisse verfügen. 55
-
+Die Behörde kann Zeugen einvernehmen. Sie kann diese Befugnis an Personen delegieren, welche über die notwendigen rechtlichen Kenntnisse verfügen. 58
 2
 
 Der Regierungsrat kann Personen ausserhalb der Verwaltung, die er mit Instruktionsaufgaben beauftragt, zu Zeugeneinvernahmen ermächtigen.
 
-52
+55
 
 Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 SRL Nr. 300. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 Fassung gemäss Übertretungsstrafgesetz vom 14. September 1976, in Kraft seit dem 1. Januar 1977
 (G 1976 223).
-55
+58
 Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
-53
-54
+56
+57
 
 22
 
@@ -1328,7 +1329,7 @@ Unter Vorbehalt der §§ 77–79 hat der Zeuge zur Einvernahme vor der Behörde 
 
 4. Straffolgen falscher Aussagen
 
-Auf Zeugeneinvernahmen sind die Artikel 307–309 des Schweizerischen Strafgesetzbuches 56 anwendbar.
+Auf Zeugeneinvernahmen sind die Artikel 307–309 des Schweizerischen Strafgesetzbuches 59 anwendbar.
 
 § 77
 
@@ -1339,29 +1340,28 @@ Zeugen können die Aussagen verweigern, soweit sie glaubhaft machen, dass die Be
 a. sie selber oder einen Angehörigen im Sinne von § 14 Absatz 1b der Gefahr strafrechtlicher Verfolgung aussetzen oder in der Ehre schwerwiegend blossstellen würde;
 b. sie unmittelbar am Vermögen schädigen würde.
 
-§ 78 57
+§ 78 60
 
 b. Amts- und Berufsgeheimnis
 
 1
 
 Behördenmitglieder, Beamte, Geistliche, Anwälte, Urkundspersonen, nach Obligationenrecht zur Verschwiegenheit verpflichtete Revisoren, Ärzte, Zahnärzte, Apotheker,
-Hebammen und ihre Hilfspersonen sind als Zeugen von der Aussagepflicht befreit, soweit sie nach dem Personalgesetz 58, nach den Artikeln 320 und 321 des Schweizerischen Strafgesetzbuches oder nach andern Gesetzen durch ihr Amts- oder Berufsgeheimnis gebunden sind.
-
+Hebammen und ihre Hilfspersonen sind als Zeugen von der Aussagepflicht befreit, soweit sie nach dem Personalgesetz 61, nach den Artikeln 320 und 321 des Schweizerischen Strafgesetzbuches oder nach andern Gesetzen durch ihr Amts- oder Berufsgeheimnis gebunden sind.
 2
 
 Mediatoren sind berechtigt, über Tatsachen, die sie bei ihrer Tätigkeit nach § 41b
-wahrgenommen haben, das Zeugnis zu verweigern. 59
+wahrgenommen haben, das Zeugnis zu verweigern. 62
 
-56
+59
 
 SR 311.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 Fassung gemäss Personalgesetz vom 26. Juni 2001, in Kraft seit dem 1. Januar 2003 (G 2002 305).
 SRL Nr. 51
-59
+62
 Eingefügt durch Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
-57
-58
+60
+61
 
 Nr. 40
 
@@ -1378,8 +1378,7 @@ als Zeuge die Aussage über Inhalt und Quelle seiner Informationen verweigern.
 2
 
 Das Recht zur Aussageverweigerung entfällt, wenn die Geheimhaltung die innere oder
-äussere Sicherheit des Landes oder andere wichtige öffentliche Interessen gefährden
-oder beeinträchtigen würde.
+äussere Sicherheit des Landes oder andere wichtige öffentliche Interessen gefährden oder beeinträchtigen würde.
 
 § 80
 
@@ -1562,7 +1561,7 @@ ihn auch in anderer Weise bei der Abklärung des Sachverhalts mitwirken lassen.
 Der Sachverständige hat seine Aufgabe nach bestem Wissen und Gewissen zu erfüllen
 und strenge Unparteilichkeit zu wahren.
 
-§ 95 60
+§ 95 63
 
 3. Ermahnung
 
@@ -1601,7 +1600,7 @@ für solche Anträge und ihre allfällige Begründung eine angemessene Frist.
 1
 
 Soweit der körperliche oder geistige Zustand einer Partei für den Entscheid erheblich
-ist, hat sich diese nach behördlicher Anordnung durch einen medizinischen Sachverständigen oder durch medizinisch ausgebildete Behördenmitglieder oder Angestellte begutachten zu lassen. 61
+ist, hat sich diese nach behördlicher Anordnung durch einen medizinischen Sachverständigen oder durch medizinisch ausgebildete Behördenmitglieder oder Angestellte begutachten zu lassen. 64
 2
 
 Die Partei hat den Sachverständigen sachdienliche Fragen zu beantworten, soweit sie
@@ -1610,13 +1609,13 @@ nicht bei der Parteieinvernahme die Aussage verweigern dürfte.
 
 Wenn die Partei unberechtigt sich der Begutachtung widersetzt oder Auskünfte verweigert, kann die Behörde nach § 86 vorgehen.
 
-60
+63
 
 Fassung gemäss Übertretungsstrafgesetz vom 14. September 1976, in Kraft seit dem 1. Januar 1977
 (G 1976 223).
 Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 
-61
+64
 
 Nr. 40
 
@@ -1641,6 +1640,7 @@ G. Augenschein
 Parteien und Dritte sind, unter Vorbehalt von § 101, verpflichtet, an den in ihrem Gewahrsam befindlichen Sachen einen Augenschein zu dulden.
 
 2
+
 Wenn sich die Sache vor die Behörde bringen lässt, ist sie auf behördliche Anordnung
 wie eine Urkunde vorzulegen.
 
@@ -1676,13 +1676,13 @@ kann sie den Augenschein durch Sachverständige allein durchführen lassen.
 1
 
 Die Parteien sind, unter Vorbehalt von Absatz 2, berechtigt, am Augenschein teilzunehmen und Erläuterungen abzugeben. Die Behörde gibt ihnen Ort und Zeit rechtzeitig
-bekannt. 62
+bekannt. 65
 2
 
 Die Behörde kann die Parteien von der Teilnahme ausschliessen, soweit die Wahrung
 berechtigter Interessen von Gegenparteien und Dritten oder die Art des Augenscheins es
 erfordert.
-62
+65
 
 Gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333), wurde Absatz
 1 neu gefasst und Absatz 3 aufgehoben.
@@ -1692,7 +1692,7 @@ Gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 33
 
 Nr. 40
 
-... 63
+... 66
 
 § 104
 
@@ -1711,14 +1711,14 @@ Ordnungsbussen bis Fr. 500.– verhängen (§ 51), Strafe wegen Ungehorsams nach
 durchführen.
 2
 
-Die Verwaltungsinstanzen der Gemeinden und anderer nichtkantonaler Gemeinwesen
-haben die polizeiliche Hilfe beim Regierungsstatthalter anzufordern.
+… 67
 
 V. Entscheid
 § 106
 1
 
 1. Prüfung der Parteianbringen
+
 Die Behörde prüft vor ihrem Entscheid alle rechtzeitigen Anbringen der Parteien.
 
 2
@@ -1734,7 +1734,9 @@ vorgebracht wurden.
 
 Die Behörde prüft von Amtes wegen, ob die Voraussetzungen für einen Sachentscheid
 erfüllt sind. Sie kann das Verfahren und den Entscheid vorerst auf diese Fragen beschränken.
+
 2
+
 Ein Sachentscheid setzt namentlich voraus:
 a. Zuständigkeit der angerufenen Behörde;
 b. Partei- und Verfahrensfähigkeit der Parteien;
@@ -1743,11 +1745,14 @@ d. Befugnis zur Rechtsvorkehr;
 e. frist- und formgerechte Rechtsvorkehr;
 f. dass in der gleichen Sache kein anderes Verfahren hängig ist;
 g. dass in der gleichen Sache kein rechtskräftiger Entscheid ergangen ist, dessen Änderung oder Aufhebung der angerufenen Behörde nicht zusteht.
-
-63
+66
 
 Gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333), wurde Absatz
 1 neu gefasst und Absatz 3 aufgehoben.
+Aufgehoben durch Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli
+2014 (G 2014 41).
+
+67
 
 Nr. 40
 
@@ -1789,7 +1794,7 @@ c. Begründung (kurz gefasste Darstellung des Sachverhalts, Anträge der Parteie
 d. Rechtsspruch mit Verlegung der Kosten;
 e. Rechtsmittelbelehrung (ordentliches Rechtsmittel, Frist, Instanz);
 f. Datum des Entscheides und des Versandes;
-g. Unterschrift; bei Massenverfügungen kann darauf verzichtet werden 64.
+g. Unterschrift; bei Massenverfügungen kann darauf verzichtet werden 68.
 2
 
 Für besondere Fälle kann der Regierungsrat durch Verordnung die Ausfertigung von
@@ -1808,10 +1813,10 @@ Die Verwaltungsbehörden können, unter Vorbehalt abweichender Vorschriften des
 kantonalen oder eidgenössischen Rechts, ihre Entscheide ohne Begründung eröffnen:
 a. wenn den Anträgen der Parteien voll entsprochen wird;
 b. wenn gegen den Entscheid die Einsprache zulässig ist;
-c. in klaren Fällen 65.
+c. in klaren Fällen 69.
 
-64
-65
+68
+69
 
 Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 Eingefügt durch Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
@@ -1821,16 +1826,18 @@ Eingefügt durch Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (
 Nr. 40
 
 2
+
 In klaren Fällen ist den Parteien mitzuteilen, dass sie innert 10 Tagen seit Zustellung
-des Rechtsspruchs schriftlich einen begründeten Entscheid verlangen können. 66
+des Rechtsspruchs schriftlich einen begründeten Entscheid verlangen können. 70
+
 3
 
 Das Kantonsgericht kann seine Entscheide ohne Begründung eröffnen. Den Parteien,
 den Vorinstanzen und den beschwerdeberechtigten Behörden ist mitzuteilen, dass sie innert 30 Tagen seit Zustellung des Rechtsspruchs einen begründeten Entscheid verlangen
-können. 67
+können. 71
 4
 Wird innert Frist keine Begründung verlangt, erwächst der Entscheid in Rechtskraft.
-Wird eine Begründung verlangt, beginnt die Rechtsmittelfrist mit der Zustellung des begründeten Entscheids zu laufen. 68
+Wird eine Begründung verlangt, beginnt die Rechtsmittelfrist mit der Zustellung des begründeten Entscheids zu laufen. 72
 
 § 112
 
@@ -1849,7 +1856,7 @@ Wenn es eine Partei bis zum Schluss der Verhandlung verlangt, bestätigt ihr die
 eine allfällige Rechtsmittelfrist mit der Zustellung zu laufen.
 4
 
-Das Kantonsgericht stellt seine Entscheide der Vorinstanz und, soweit ihm die Fachaufsicht zukommt, auch dem Regierungsrat zu. 69
+Das Kantonsgericht stellt seine Entscheide der Vorinstanz und, soweit ihm die Fachaufsicht zukommt, auch dem Regierungsrat zu. 73
 
 § 113
 
@@ -1860,7 +1867,6 @@ b. durch öffentliche Mitteilung
 Ist die Zustellung an eine Partei wegen unbekannten Aufenthaltes oder aus einem andern Grunde nicht möglich, so kann die Behörde im Kantonsblatt bekanntgeben, dass
 die Partei während einer bestimmten Frist den Entscheid bei einer Amtsstelle einsehen
 und eine Ausfertigung beziehen kann.
-
 2
 
 Die Mitteilung im Kantonsblatt enthält folgende Angaben:
@@ -1869,18 +1875,18 @@ b. Empfänger und Gegenstand des Verfahrens;
 c. Ort, Frist und Wirkung der Auflage;
 d. Rechtsmittelbelehrung.
 
-66
+70
 
 Fassung gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem
 1. Juni 2013 (G 2012 189).
 Eingefügt durch Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem
 1. Juni 2013 (G 2012 189).
-68
+72
 Eingefügt durch Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem
 1. Juni 2013 (G 2012 189).
-69
+73
 Eingefügt durch Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
-67
+71
 
 Nr. 40
 
@@ -1917,6 +1923,7 @@ Unter den gleichen Voraussetzungen kann die vorgesetzte Verwaltungsbehörde auss
 Gesuch hin verhalten, einen Entscheid aufzuheben oder abzuändern. Im Weigerungsfall
 trifft die vorgesetzte Behörde die nötigen Anordnungen.
 3
+
 Begehren um Aufhebung oder Änderung von Verwaltungsentscheiden, die nicht durch
 Rechtsmittel gestellt werden, braucht die angerufene Behörde nicht durch Entscheid zu
 erledigen.
@@ -2026,7 +2033,6 @@ Die Behörde erledigt das Erläuterungs- oder Ergänzungsgesuch durch einen Ents
 
 Wird ein Entscheid erläutert oder ergänzt, beginnt eine allfällige Rechtsmittelfrist neu
 zu laufen.
-
 2
 
 Im übrigen ist gegen die Erledigung solcher Gesuche nur die Aufsichtsbeschwerde zulässig.
@@ -2047,7 +2053,7 @@ c. die Revision (§§ 174–179).
 
 1
 
-Das Rechtsmittel ist, unter Vorbehalt der Absätze 2–4, erst gegen den Endentscheid zulässig. 70
+Das Rechtsmittel ist, unter Vorbehalt der Absätze 2–4, erst gegen den Endentscheid zulässig. 74
 
 2
 Verfahrensleitende Verfügungen und andere Zwischenentscheide können mit dem gegen den Endentscheid zulässigen Rechtsmittel selbständig angefochten werden, wenn
@@ -2062,7 +2068,7 @@ d. Aussetzen, Trennung oder Vereinigung von Verfahren (§§ 41–43);
 e. vorsorgliche Verfügungen (§ 45);
 f. Pflicht zur Edition von Urkunden, Aussagepflicht bei Zeugen- und Parteieinvernahmen, Pflicht zur medizinischen Begutachtung (§§ 63, 64, 75, 77–79, 91, 98);
 g. Verweigerung der Akteneinsicht (§ 49);
-70
+74
 
 Gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333), wurde Absatz
 1 neu gefasst und Absatz 4 eingefügt.
@@ -2075,15 +2081,15 @@ h. Verweigerung der unentgeltlichen Rechtspflege (§ 204).
 4
 
 Gegen das unrechtmässige Verweigern oder Verzögern eines anfechtbaren Entscheides
-kann das gegen den Endentscheid zulässige Rechtsmittel ergriffen werden. 71
+kann das gegen den Endentscheid zulässige Rechtsmittel ergriffen werden. 75
 
-§ 128a 72 3. Teilentscheide
+§ 128a 76 3. Teilentscheide
 Das Rechtsmittel ist zulässig gegen einen Entscheid, welcher
 a. nur einen Teil der gestellten Begehren behandelt, wenn diese Begehren unabhängig
 von den anderen beurteilt werden können;
 b. das Verfahren nur für einen Teil der Beschwerdeführer abschliesst.
 
-§ 129 73
+§ 129 77
 
 4. Rechtsmittelbefugnis
 Zur Einreichung eines Rechtsmittels ist befugt, wer:
@@ -2091,7 +2097,6 @@ a. vor der Vorinstanz am Verfahren teilgenommen hat oder keine Möglichkeit zur
 Teilnahme erhalten hat;
 b. durch den angefochtenen Entscheid oder Erlass besonders berührt ist und
 c. ein schutzwürdiges Interesse an dessen Aufhebung oder Änderung hat.
-
 1
 
 2
@@ -2099,7 +2104,7 @@ c. ein schutzwürdiges Interesse an dessen Aufhebung oder Änderung hat.
 Zur Einreichung eines Rechtsmittels sind auch andere Personen, Organisationen und
 Behörden befugt, welche die Rechtsordnung dazu ermächtigt.
 
-§ 130 74
+§ 130 78
 
 5. Rechtsmittelfrist
 
@@ -2123,15 +2128,16 @@ In einem Entscheid, der keine Geldleistung betrifft, kann die Vorinstanz die auf
 Die Rechtsmittelinstanz kann von Amtes wegen oder auf Gesuch einer Partei die aufschiebende Wirkung wiederherstellen oder sie aufheben. Über ein solches Gesuch entscheidet sie nach Anhören der Gegenpartei; nötigenfalls trifft sie sofort vorsorgliche
 Massnahmen.
 
-71
+75
+
 Gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333), wurde Absatz
 1 neu gefasst und Absatz 4 eingefügt.
-72
 Eingefügt durch Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
-73
+77
 Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
-74
+78
 Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
+76
 
 Nr. 40
 
@@ -2226,7 +2232,7 @@ bestimmte Punkte beschränken.
 1
 
 Die Vorinstanz kann den angefochtenen Entscheid bis zum Rechtsmittelentscheid ändern oder aufheben. Sie stellt ihren neuen Entscheid unverzüglich den Parteien und der
-Rechtsmittelinstanz zu. 75
+Rechtsmittelinstanz zu. 79
 2
 
 Die Rechtsmittelinstanz setzt die Behandlung des Rechtsmittels fort, soweit es durch
@@ -2252,6 +2258,7 @@ Wenn neue Beweisergebnisse vorliegen, die erheblich erscheinen, gibt die Rechtsm
 
 Wenn die Rechtsmittelinstanz einen vorinstanzlichen Entscheid aufhebt, entscheidet sie
 in der Regel selber über die Sache.
+
 2
 
 Wenn besondere Gründe es erfordern, weist die Rechtsmittelinstanz die Sache mit verbindlichen Weisungen zum neuen Entscheid an die Vorinstanz zurück.
@@ -2262,7 +2269,7 @@ Wenn besondere Gründe es erfordern, weist die Rechtsmittelinstanz die Sache mit
 
 Die Behörde legt für jedes Rechtsmittelverfahren ein Aktenheft an, in das alle Rechtsschriften, Protokolle, Beweisurkunden und andere Akten zu legen sind.
 
-75
+79
 
 Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
 
@@ -2271,17 +2278,17 @@ Nr. 40
 37
 
 II. Verwaltungsbeschwerde
-§ 142 76
+§ 142 80
 
 1. Anfechtbare Entscheide, Beschwerdeinstanzen
 
 1
 
 Mit Verwaltungsbeschwerde können angefochten werden:
-a. ... 77
+a. ... 81
 b. Entscheide von Verwaltungsinstanzen von Gemeinden und andern dem Kanton
 nachgeordneten Gemeinwesen (§ 6 Abs. 1b–d) sowie von unteren Instanzen der kantonalen Verwaltung, ausgenommen die Departemente (§ 6 Abs. 1a): beim sachlich
-zuständigen Departement; 78
+zuständigen Departement; 82
 c. Einsprachentscheide und erstinstanzliche Entscheide der Departemente: beim Regierungsrat.
 2
 
@@ -2291,12 +2298,12 @@ Vorbehalten bleiben Vorschriften, die eine andere Behörde als Beschwerdeinstanz
 
 2. Unzulässigkeit
 
-Die Verwaltungsbeschwerde ist unzulässig: 79
+Die Verwaltungsbeschwerde ist unzulässig: 83
 a. wenn der Entscheid nach besonderer Vorschrift endgültig ist;
 b. wenn gegen den Entscheid die Einsprache zulässig ist;
 c. wenn gemäss § 148 Unterabsatz a die Verwaltungsgerichtsbeschwerde zulässig ist
 oder sich der Entscheid nach besonderer Vorschrift beim Kantonsgericht oder bei
-einer Bundesbehörde anfechten lässt. 80
+einer Bundesbehörde anfechten lässt. 84
 
 § 144
 
@@ -2308,21 +2315,22 @@ Der Beschwerdeführer kann mit der Verwaltungsbeschwerde alle Mängel des angefo
 a. unrichtige oder unvollständige Feststellung des rechtserheblichen Sachverhalts;
 b. unrichtige Rechtsanwendung;
 c. unrichtige Handhabung des Ermessens.
+
 2
 In Sachen aus dem eigenen Wirkungskreis der Gemeinde oder eines andern dem Kanton nachgeordneten Gemeinwesens (§ 1 Abs. 1d) kann der Beschwerdeführer vor der
 kantonalen Beschwerdeinstanz die Handhabung des Ermessens nicht rügen, ausgenommen Überschreitungen oder Missbrauch des Ermessens.
 
-76
+80
 
 Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
 Gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108), wurde Unterabsatz a aufgehoben und Unterabsatz b neu gefasst.
-78
+82
 Gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108), wurde Unterabsatz a aufgehoben und Unterabsatz b neu gefasst.
-79
+83
 Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
-80
+84
 Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
-77
+81
 
 38
 
@@ -2348,17 +2356,17 @@ Die Beschwerdeinstanz ist an die Anträge der Parteien nicht gebunden. Sie kann 
 
 III. Verwaltungsgerichtsbeschwerde
 A. Beschwerdefälle
-§ 148 81
+§ 148 85
 
 1. Anfechtbare Entscheide
 Mit Verwaltungsgerichtsbeschwerde können beim Kantonsgericht angefochten werden:
 a. Entscheide, die mit Beschwerde in öffentlich-rechtlichen Angelegenheiten an das
-Bundesgericht weitergezogen werden können und Bundesrecht anwenden; 82
+Bundesgericht weitergezogen werden können und Bundesrecht anwenden; 86
 b. Entscheide des Regierungsrates, soweit die Rechtsordnung die Verwaltungsgerichtsbeschwerde nicht ausschliesst;
 c. Entscheide der Departemente, soweit nicht die Verwaltungsbeschwerde an den Regierungsrat zulässig ist oder soweit nicht die Rechtsordnung die Verwaltungsgerichtsbeschwerde ausschliesst;
 d. Entscheide anderer Behörden in den von der Rechtsordnung vorgesehenen Fällen.
 
-§ 149 83
+§ 149 87
 
 2. Unzulässigkeit
 a. wegen eidgenössischer Rechtsmittel
@@ -2367,9 +2375,9 @@ Die Verwaltungsgerichtsbeschwerde ist unzulässig, wenn sich der Entscheid bei e
 Bundesbehörde durch ein anderes Rechtsmittel als die Beschwerde in öffentlichrechtlichen Angelegenheiten oder die subsidiäre Verfassungsbeschwerde anfechten
 lässt.
 
-81
-82
-83
+85
+86
+87
 
 Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
 Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
@@ -2386,12 +2394,12 @@ b. nach dem Inhalt des Entscheides
 
 Die Verwaltungsgerichtsbeschwerde ist unzulässig gegen Entscheide folgenden Inhalts:
 a. Genehmigung von Erlassen, Volksabstimmungen und behördlichen Beschlüssen;
-b. Erledigung von Aufsichtsbeschwerden. 84
+b. Erledigung von Aufsichtsbeschwerden. 88
 
 2
 Vorbehalten bleiben weitere Gesetzesvorschriften, welche die Verwaltungsgerichtsbeschwerde ausschliessen.
 
-§ 151 85
+§ 151 89
 
 B. Beschränkte Überprüfung
 § 152
@@ -2421,7 +2429,6 @@ Zeitpunkt des angefochtenen Entscheides massgebend.
 
 Die Parteien können die im vorinstanzlichen Verfahren zur Sache gestellten Anträge
 nicht ausdehnen oder inhaltlich ändern.
-
 2
 
 Neue Tatsachen können die Parteien vorbringen, soweit der angefochtene Entscheid
@@ -2433,8 +2440,8 @@ dazu Anlass gibt.
 
 Über die zur Sache gestellten Parteianträge darf das Kantonsgericht nicht hinausgehen.
 
-84
-85
+88
+89
 
 Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 Aufgehoben durch Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
@@ -2462,7 +2469,7 @@ In Beschwerdefällen mit Ermessenskontrolle gelten an Stelle der §§ 152–155 
 In Streitsachen wegen Veranlagung oder Rückerstattung öffentlich-rechtlicher Abgaben
 steht dem Kantonsgericht auch die Ermessenskontrolle zu.
 
-§§ 158 und 159 86
+§§ 158 und 159 90
 § 160
 
 4. Pensionsstreitsachen
@@ -2488,21 +2495,21 @@ des Bundesrechts, nach diesem Gesetz wie Verwaltungsgerichtsbeschwerden erledigt
 Das Kantonsgericht prüft auch die Handhabung des Ermessens.
 3
 
-... 87
+... 91
 
-86
+90
 
 Aufgehoben durch Personalgesetz vom 13. September 1988, in Kraft seit dem 1. Januar 1990
 (G 1988 163).
 Aufgehoben durch Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 
-87
+91
 
 Nr. 40
 
 41
 
-§ 161a 88 6. Einzige Rechtsmittelinstanz
+§ 161a 92 6. Einzige Rechtsmittelinstanz
 Das Kantonsgericht prüft auch das Ermessen, wenn es einzige kantonale Rechtsmittelinstanz ist.
 
 IV. Verwaltungsgerichtliche Klage
@@ -2512,15 +2519,15 @@ IV. Verwaltungsgerichtliche Klage
 
 1
 
-Das Kantonsgericht beurteilt unter Vorbehalt von § 163 als Klageinstanz öffentlichrechtliche Streitsachen: 89
+Das Kantonsgericht beurteilt unter Vorbehalt von § 163 als Klageinstanz öffentlichrechtliche Streitsachen: 93
 a. aus öffentlich-rechtlichen Verträgen;
 b. zwischen Gemeinwesen (§ 1);
 c. aus Konzessionen zwischen einem Gemeinwesen und dem Konzessionär oder zwischen Konzessionären unter sich;
-d. wegen vermögensrechtlicher Ansprüche aus öffentlich-rechtlichen Dienstverhältnissen der Behördenmitglieder, Ersatzmänner und Angestellten im Sinn von § 2 Unterabsatz a des Personalgesetzes 90; 91
+d. wegen vermögensrechtlicher Ansprüche aus öffentlich-rechtlichen Dienstverhältnissen der Behördenmitglieder, Ersatzmänner und Angestellten im Sinn von § 2 Unterabsatz a des Personalgesetzes 94; 95
 e. für welche andere Erlasse die verwaltungsgerichtliche Klage zulassen.
 2
 
-... 92
+... 96
 
 § 163
 2. Unzulässigkeit
@@ -2537,19 +2544,19 @@ Gründe mitteilen und ihm eine angemessene Frist zur Stellungnahme einräumen.
 4. Rechtshängigkeit
 Mit der Einreichung der Klage beim Kantonsgericht wird die Sache rechtshängig.
 
-88
+92
 
 Eingefügt durch Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
 Fassung gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem
 1. Juni 2013 (G 2012 189).
-90
+94
 SRL Nr. 51
-91
+95
 Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
-92
+96
 Aufgehoben durch Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit
 dem 1. Juni 2013 (G 2012 189).
-89
+93
 
 42
 
@@ -2568,7 +2575,6 @@ d. eine kurz gefasste Darstellung des Sachverhalts;
 e. die Angabe der Beweismittel für die einzelnen Tatsachen;
 f. das Datum und die Unterschrift des Verfassers.
 2
-
 Der Klageschrift hat der Kläger, soweit in seinem Besitz, folgende Urkunden beizulegen:
 a. Beweisurkunden (§ 62);
 b. Kopie der Anzeige des Klägers an den Beklagten (§ 164);
@@ -2626,7 +2632,6 @@ Nr. 40
 
 Das Kantonsgericht ordnet auf Antrag einer Partei oder von Amtes wegen eine
 Schlussverhandlung an, wenn eine solche zweckmässig erscheint.
-
 2
 
 An der Schlussverhandlung hat jede Partei Anrecht auf einen Vortrag. Das Kantonsgericht kann den Parteien einen zweiten gestatten.
@@ -2657,7 +2662,7 @@ Das Kantonsgericht beurteilt als einzige kantonale Instanz (Versicherungsgericht
 
 2
 
-... 93
+... 97
 
 V. Revision
 § 174
@@ -2673,7 +2678,7 @@ Die Verurteilung des Täters ist zum Nachweis des Revisionsgrundes nicht erforde
 Ist ein Strafverfahren nicht möglich, so kann der Revisionsgrund auch anderweitig
 nachgewiesen werden.
 
-93
+97
 
 Aufgehoben durch Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 
@@ -2722,6 +2727,7 @@ aufschieben.
 5. Revisionsentscheid
 Wenn die Voraussetzungen für eine Revision erfüllt sind, hebt die Revisionsinstanz
 den angefochtenen Entscheid auf und entscheidet neu über die Sache.
+
 1
 
 2
@@ -2734,7 +2740,7 @@ Nr. 40
 45
 
 VI. Aufsichtsbeschwerde und aufsichtsrechtliche
-Anzeige 94
+Anzeige 98
 § 180
 
 1. Anfechtbares Verhalten
@@ -2743,7 +2749,7 @@ Anzeige 94
 
 Die Aufsichtsbeschwerde ist zulässig gegen diesem Gesetz unterstellte Angestellte,
 Behördenmitglieder und Behörden, ausgenommen Regierungsrat und Kantonsgericht als
-Gesamtbehörden. 95
+Gesamtbehörden. 99
 2
 
 Mit der Aufsichtsbeschwerde können gerügt werden:
@@ -2763,6 +2769,7 @@ Vorbehalten bleiben ergänzende Vorschriften über das Beschwerderecht in Anstal
 1
 
 Gegen Entscheide, die sich durch ein Rechtsmittel anfechten lassen, ist die Aufsichtsbeschwerde unzulässig.
+
 2
 
 Wenn gegen den Endentscheid ein Rechtsmittel gegeben ist, kann die Ablehnung eines
@@ -2778,29 +2785,36 @@ persönlichen, schützenswerten Interessen beeinträchtigt.
 
 4. Beschwerdeinstanzen
 Beschwerdeinstanzen sind:
-a. der Regierungsstatthalter bei Aufsichtsbeschwerden gegen die Gemeindebehörden
-und ihre Mitglieder;
-b. die Kollegialbehörden, unter Vorbehalt von a, bei Aufsichtsbeschwerden gegen ihre
-Mitglieder;
+a. das Departement, dessen Aufgabenbereich die Sache zugeordnet ist, bei Aufsichtsbeschwerden gegen die Gemeindebehörden, unter Vorbehalt von Unterabsatz b; 100
+b. die Kollegialbehörden bei Aufsichtsbeschwerden gegen ihre Mitglieder; 101
 c. die entscheidende Behörde bei Aufsichtsbeschwerden gegen ihre instruierende Instanz;
 d. in den übrigen Fällen die vorgesetzte Behörde.
 1
 
-2
-Vorbehalten bleiben Vorschriften, die eine andere Behörde als Beschwerdeinstanz bezeichnen. 96
-94
-95
+98
 
 Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
+Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014
+(G 2014 41).
+101
+Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014
+(G 2014 41).
+99
+
+100
 
 46
 
+Nr. 40
+
+2
+
+Vorbehalten bleiben Vorschriften, die eine andere Behörde als Beschwerdeinstanz bezeichnen. 102
+
 § 184
 
-Nr. 40
 5. Beschwerdefrist
-
 Die Aufsichtsbeschwerde ist einzureichen:
 a. wegen ungebührlicher Behandlung in einem Verfahren innert 20 Tagen seit Kenntnis des Sachverhalts (§ 180 Abs. 2a);
 b. in den andern Fällen innert nützlicher Frist (§ 180 Abs. 2b–d).
@@ -2808,17 +2822,17 @@ b. in den andern Fällen innert nützlicher Frist (§ 180 Abs. 2b–d).
 § 185
 
 6. Beschwerdeschrift
+
 Die Aufsichtsbeschwerde ist schriftlich einzureichen. Die Vorschriften über die
 Rechtsmittelschrift (§§ 133–135) sind sinngemäss anwendbar.
 
 § 186
 
 7. Erledigung
-
-1
-
 Die Beschwerdeinstanz erledigt die Aufsichtsbeschwerde in einem raschen Verfahren
 durch Entscheid.
+1
+
 2
 Wenn sich die Aufsichtsbeschwerde nicht sofort als unzulässig oder unbegründet erweist, holt die Beschwerdeinstanz die Vernehmlassung des Beschwerdebeklagten ein
 und klärt den Sachverhalt ab.
@@ -2827,36 +2841,34 @@ Die Beschwerdeinstanz trifft die erforderlichen Massnahmen. Sie kann angefochten
 Amtshandlungen ändern oder aufheben.
 4
 
-Wird mutwillig eine unzulässige oder offensichtlich unbegründete Aufsichtsbeschwerde erhoben, können der beschwerdeführenden Person die Kosten des Verfahrens auferlegt werden. 97
+Wird mutwillig eine unzulässige oder offensichtlich unbegründete Aufsichtsbeschwerde erhoben, können der beschwerdeführenden Person die Kosten des Verfahrens auferlegt werden. 103
 
 § 187
 
 8. Sanktionen
-Wenn dem Beschwerdebeklagten ein grobes Verschulden zur Last fällt, kann ihm die
-Beschwerdeinstanz die Verfahrenskosten und eine Ordnungsbusse bis zu Fr. 500.– auferlegen.
+
 1
 
+Wenn dem Beschwerdebeklagten ein grobes Verschulden zur Last fällt, kann ihm die
+Beschwerdeinstanz die Verfahrenskosten und eine Ordnungsbusse bis zu Fr. 500.– auferlegen.
 2
 
-... 98
+... 104
 
-§ 187a 99 9. Aufsichtsrechtliche Anzeige
-Eine aufsichtsrechtliche Anzeige, welche die Voraussetzungen der §§ 180 ff. nicht erfüllt, kann formlos erledigt werden.
-
-96
-
+102
 Eingefügt durch Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in
 Kraft seit dem 1. Januar 2002 (G 2001 1).
+103
 Eingefügt durch Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
-98
+104
 Aufgehoben durch Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
-99
-Eingefügt durch Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
-97
 
 Nr. 40
 
 47
+
+§ 187a 105 9. Aufsichtsrechtliche Anzeige
+Eine aufsichtsrechtliche Anzeige, welche die Voraussetzungen der §§ 180 ff. nicht erfüllt, kann formlos erledigt werden.
 
 VII. Verwaltungsgerichtliche Prüfung von Erlassen
 § 188
@@ -2865,12 +2877,11 @@ VII. Verwaltungsgerichtliche Prüfung von Erlassen
 
 1
 
-Das Kantonsgericht prüft auf Antrag, ob bestimmte Rechtssätze verwaltungsrechtlichen Inhalts in Erlassen der Gemeinwesen (§ 1) verfassungs- oder gesetzwidrig sind
-oder sonstwie einem übergeordneten Rechtssatz widersprechen.
+Das Kantonsgericht prüft auf Antrag, ob bestimmte Rechtssätze verwaltungsrechtlichen Inhalts in Erlassen der Gemeinwesen (§ 1) verfassungs- oder gesetzwidrig sind oder sonstwie einem übergeordneten Rechtssatz widersprechen.
 2
 
 Ausgenommen von dieser Prüfung sind:
-a. die Kantonsverfassung, die kantonalen Gesetze und die Dekrete, 100
+a. die Kantonsverfassung, die kantonalen Gesetze und die Dekrete, 106
 b. Erlasse der Landeskirchen und ihrer nachgeordneten Gemeinwesen, wenn der
 Streitgegenstand ausschliesslich das eigene Recht der Landeskirchen oder ihrer
 nachgeordneten Gemeinwesen betrifft.
@@ -2895,8 +2906,17 @@ werden.
 4. Verfahren
 Die Vorschriften über das Rechtsmittelverfahren (§§ 132–141) sind sinngemäss anwendbar.
 
+105
+106
+
+Eingefügt durch Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
+Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 266).
+
+48
+
 § 192
 
+Nr. 40
 5. Urteil
 
 1
@@ -2905,16 +2925,9 @@ Wenn ein angefochtener Rechtssatz verfassungs- oder gesetzwidrig ist oder sonstw
 einem übergeordneten Rechtssatz widerspricht, hebt ihn das Kantonsgericht auf; es veröffentlicht die Aufhebung im Kantonsblatt.
 
 2
+
 Die Aufhebung eines Rechtssatzes wird mit der Veröffentlichung des Urteils allgemein
 verbindlich.
-
-100
-
-Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 266).
-
-48
-
-Nr. 40
 
 Vierter Abschnitt: Verfahrenskosten
 § 193
@@ -2925,64 +2938,69 @@ Vierter Abschnitt: Verfahrenskosten
 
 Die Verfahrenskosten bestehen aus den amtlichen Kosten und den Parteientschädigungen.
 2
+
 Die amtlichen Kosten bestehen aus den Gebühren für die behördliche Tätigkeit
 (Spruchgebühren, Schreibgebühren usw.), den Beweiskosten und andern Barauslagen
 der Behörde.
 3
+
 Die Parteientschädigung ist eine Vergütung für die Kosten der berufsmässigen Parteivertretung und das notwendige Erscheinen der Parteien vor Behörden und Sachverständigen.
 
 § 194
 
 2. Kostenverordnungen
-Der Regierungsrat regelt durch Verordnung die Verfahrenskosten für das Verfahren
-vor Verwaltungsbehörden.
+
 1
 
-2
+Der Regierungsrat regelt durch Verordnung die Verfahrenskosten für das Verfahren
+vor Verwaltungsbehörden.
 
+2
 Das Kantonsgericht regelt durch Verordnung die Verfahrenskosten für gerichtliche
-Verfahren in Anwendung dieses Gesetzes. 101
+Verfahren in Anwendung dieses Gesetzes. 107
 
 § 195
 
 3. Kostenvorschüsse
 a. für amtliche Kosten
+
 1
+
 Die Behörde kann von der Partei, die ein Verfahren einleitet und kostenpflichtig werden kann, einen angemessenen Vorschuss zur Sicherstellung der amtlichen Kosten verlangen.
 2
+
 Wenn die Partei den Vorschuss trotz Androhung der Folgen innert eingeräumter Frist
 nicht leistet und das Verfahren nicht von Amtes wegen durchzuführen ist, braucht die
 Behörde auf die Rechtsvorkehr nicht einzutreten.
 
+107
+Fassung gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit
+dem 1. Juni 2013 (G 2012 189).
+
+Nr. 40
+
 § 196
 
+49
 b. für Beweiskosten
 
 1
 
 Die Behörde kann von der interessierten Partei, die im Falle eines ihr ungünstigen Entscheides voraussichtlich kostenpflichtig würde, für kostspielige Beweisvorkehren, namentlich Gutachten, einen angemessenen Kostenvorschuss verlangen.
 2
+
 Wenn die Partei den Vorschuss trotz Androhung der Folgen innert eingeräumter Frist
 nicht leistet, ist die Beweisvorkehr nur durchzuführen, soweit das öffentliche Interesse
 es erfordert.
 
-101
-Fassung gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit
-dem 1. Juni 2013 (G 2012 189).
-
-Nr. 40
-
 § 197
 
-49
 4. Kostenentscheid
-
-1
-
 Die Behörde setzt im Rechtsspruch ihres Entscheides zu Lasten der pflichtigen Parteien
 oder Gemeinwesen die Verfahrenskosten fest.
-2
+1
 
+2
 Wenn die Rechtsmittelinstanz den angefochtenen Entscheid aufhebt oder ändert, kann
 sie die Kosten der vorinstanzlichen Verfahren neu festsetzen und verlegen.
 
@@ -2990,9 +3008,7 @@ sie die Kosten der vorinstanzlichen Verfahren neu festsetzen und verlegen.
 
 5. Amtliche Kosten
 a. Grundsätze der Verlegung
-
 1
-
 Die Partei hat, unter Vorbehalt der §§ 199 und 200, die amtlichen Kosten zu tragen:
 a. im erstinstanzlichen Verwaltungsverfahren, wenn sie den Entscheid in ihrem eigenen Interesse oder durch ihr Verhalten veranlasst hat;
 b. im Einspracheverfahren, wenn sie mutwillig eine unzulässige oder offensichtlich
@@ -3011,10 +3027,9 @@ wenn sie obsiegt.
 § 199
 
 b. Kostenpflicht der Gemeinwesen
+Die kantonalen Instanzen belasten den Kanton und seine Behörden mit keinen amtlichen Kosten.
 
 1
-
-Die kantonalen Instanzen belasten den Kanton und seine Behörden mit keinen amtlichen Kosten.
 
 2
 Den Gemeinden und andern dem Kanton nachgeordneten Gemeinwesen werden von
@@ -3022,12 +3037,14 @@ kantonalen Instanzen nach § 198 amtliche Kosten auferlegt, wenn sie unter eigen
 Namen oder durch eine Behörde in einem Rechtsmittelverfahren als Partei beteiligt und
 am Rechtsstreit wirtschaftlich interessiert sind.
 3
-
 Im übrigen können die kantonalen Rechtsmittelinstanzen den Gemeinden und andern
 dem Kanton nachgeordneten Gemeinwesen amtliche Kosten auferlegen, wenn ihren Behörden grobe Verfahrensmängel oder offenbare Rechtsverletzungen zur Last fallen.
 
+50
+
 § 200
 
+Nr. 40
 c. Kostenfreiheit und -ermässigung
 
 1
@@ -3035,22 +3052,18 @@ c. Kostenfreiheit und -ermässigung
 Die Behörde kann, abweichend von den §§ 198 und 199, die amtlichen Kosten ermässigen oder auf die Kostenauflage verzichten, wenn die Parteien an der Streitsache nicht
 wirtschaftlich interessiert sind oder wenn besondere Gründe, insbesondere das öffentliche Interesse an einer Abklärung der Streitfrage, dies rechtfertigen.
 2
-
 Wenn eine kostenpflichtige Partei nur teilweise unterliegt, werden die amtlichen Kosten angemessen herabgesetzt.
-
-50
 
 § 201
 
-Nr. 40
 6. Parteientschädigung
-
-1
-
 Wenn an Rechtsmittelverfahren Parteien mit gegensätzlichen Interessen beteiligt sind,
 wird der obsiegenden Partei zu Lasten jener, die unterliegt oder Rückzug erklärt oder
-auf deren Begehren nicht eingetreten wird, eine angemessene Parteientschädigung zugesprochen. 102
+auf deren Begehren nicht eingetreten wird, eine angemessene Parteientschädigung zugesprochen. 108
+1
+
 2
+
 Wenn der Vorinstanz grobe Verfahrensfehler oder offenbare Rechtsverletzungen zur
 Last fallen, wird der obsiegenden Partei zu Lasten des Gemeinwesens, dem die Vorinstanz angehört, eine angemessene Vergütung für ihre Vertretungskosten zugesprochen.
 
@@ -3071,44 +3084,35 @@ Im übrigen werden die Verfahrenskosten wie im Rechtsmittelverfahren verlegt.
 § 203
 
 8. Solidarhaft
-
 Mehrere Parteien tragen die ihnen gemeinsam auferlegten Verfahrenskosten, sofern der
 Entscheid nichts anderes bestimmt, zu gleichen Teilen unter Solidarhaft.
 
 § 204
 
 9. Unentgeltliche Rechtspflege
-
+Die Behörde befreit eine bedürftige Partei auf ihr begründetes Gesuch ganz oder teilweise von der Kosten- und Vorschusspflicht.
 1
 
-Die Behörde befreit eine bedürftige Partei auf ihr begründetes Gesuch ganz oder teilweise von der Kosten- und Vorschusspflicht.
-
 2
-
 Wenn die Art der Streitsache es rechtfertigt, weist die Behörde einer bedürftigen Partei
-auf begründetes Gesuch hin einen nach dem Anwaltsgesetz zur Parteivertretung zugelassenen Anwalt zu. 103
-3
-
-Die Anwaltskosten gehen, soweit keine Gegenpartei dafür aufkommt, zulasten der Gerichtskasse. Wenn die Partei später dazu imstande ist, hat sie der Gerichtskasse dafür Ersatz zu leisten. Ausgenommen sind das Opfer und seine Angehörigen gemäss Artikel 30
-Absatz 3 des Bundesgesetzes über die Hilfe an Opfer von Straftaten (Opferhilfegesetz)
-vom 23. März 2007 104. 105
-
-102
+auf begründetes Gesuch hin einen nach dem Anwaltsgesetz zur Parteivertretung zugelassenen Anwalt zu. 109
+108
+109
 
 Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 Fassung gemäss Anwaltsgesetz vom 4. März 2002, in Kraft seit dem 1. Juni 2002 (G 2002 129).
-SR 312.5
-105
-Fassung gemäss EG zum Opferhilfegesetz des Bundes vom 14. September 2009, in Kraft seit dem
-1. Januar 2010 (G 2009 362).
-103
-104
 
 Nr. 40
 
+51
+
+3
+Die Anwaltskosten gehen, soweit keine Gegenpartei dafür aufkommt, zulasten der Gerichtskasse. Wenn die Partei später dazu imstande ist, hat sie der Gerichtskasse dafür Ersatz zu leisten. Ausgenommen sind das Opfer und seine Angehörigen gemäss Artikel 30
+Absatz 3 des Bundesgesetzes über die Hilfe an Opfer von Straftaten (Opferhilfegesetz)
+vom 23. März 2007 110. 111
+
 § 205
 
-51
 10. Kostenerlass
 
 1
@@ -3119,7 +3123,7 @@ Kosten auf begründetes Gesuch ganz oder teilweise erlassen.
 
 Die Behörde kann diese Befugnis an eine andere Instanz übertragen.
 
-§ 205a 106 11. Prozessführung des Kantons
+§ 205a 112 11. Prozessführung des Kantons
 1
 
 Die Inkassostelle kann mit Ermächtigung des Kantonsgerichtes oder des zuständigen
@@ -3143,68 +3147,80 @@ b. wenn die eingereichte Einsprache oder das eingereichte Rechtsmittel ohne Sach
 2
 
 Entscheide, gegen die kein Rechtsmittel mit aufschiebender Wirkung zulässig ist, werden mit der Eröffnung rechtskräftig und vollstreckbar.
+
 3
 
 Vorbehalten bleiben Entscheide, welche die aufschiebende Wirkung eines Rechtsmittels ausschliessen oder ihm diese erteilen.
 
-§ 207
+110
 
-2. Schuldbetreibung
-Die berechtigten Gemeinwesen und Privaten lassen Entscheide, die den Pflichtigen zu
-Zahlungen oder Sicherheitsleistungen verpflichten, durch Schuldbetreibung vollstrecken.
-1
-
-106
-
+SR 312.5
+Fassung gemäss EG zum Opferhilfegesetz des Bundes vom 14. September 2009, in Kraft seit dem
+1. Januar 2010 (G 2009 362).
+112
 Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
+111
 
 52
 
+§ 207
+
 Nr. 40
-
-2
-Rechtskräftige Entscheide nach den Vorschriften dieses Gesetzes sind vollstreckbaren
-gerichtlichen Urteilen nach Artikel 80 Absatz 2 des Bundesgesetzes über Schuldbetreibung und Konkurs 107 gleichgestellt.
-
-II. Vollstreckungsverfahren
-§ 208
-
-1. Geltungsbereich
-
-Im Vollstreckungsverfahren nach den §§ 209–218 werden Entscheide vollstreckt, die zu
-einem bestimmten Verhalten (Handeln, Unterlassen, Dulden), ausgenommen Zahlungen
-und Sicherheitsleistungen, verpflichten.
-
-§ 209
-
-2. Zuständigkeit
+2. Schuldbetreibung
 
 1
 
+Die berechtigten Gemeinwesen und Privaten lassen Entscheide, die den Pflichtigen zu
+Zahlungen oder Sicherheitsleistungen verpflichten, durch Schuldbetreibung vollstrecken.
+2
+
+Rechtskräftige Entscheide nach den Vorschriften dieses Gesetzes sind vollstreckbaren
+gerichtlichen Urteilen nach Artikel 80 Absatz 2 des Bundesgesetzes über Schuldbetreibung und Konkurs 113 gleichgestellt.
+
+II. Vollstreckungsverfahren
+§ 208
+1. Geltungsbereich
+Im Vollstreckungsverfahren nach den §§ 209–218 werden Entscheide vollstreckt, die zu
+einem bestimmten Verhalten (Handeln, Unterlassen, Dulden), ausgenommen Zahlungen
+und Sicherheitsleistungen, verpflichten.
+§ 209
+
+2. Zuständigkeit
 Für die Vollstreckung der Entscheide sorgt, unter Vorbehalt abweichender Vorschriften und Anordnungen, die erstinstanzliche Verwaltungsbehörde.
+
+1
 
 2
 
 Die vorgesetzte Verwaltungsbehörde kann ihre Rechtsmittelentscheide selber vollstrecken oder eine untergeordnete Verwaltungsbehörde damit beauftragen.
 3
 
-Der Regierungsstatthalter vollstreckt auf Ersuchen des Berechtigten verwaltungsgerichtliche Urteile in Klagefällen, soweit keine andere Verwaltungsinstanz dafür zuständig ist.
+Das sachlich zuständige Departement vollstreckt auf Ersuchen des Berechtigten verwaltungsgerichtliche Urteile in Klagefällen, soweit keine andere Verwaltungsinstanz dafür zuständig ist. 114
 
 § 210
 
 3. Verhältnismässigkeit
-
 Die Behörde verwendet die gesetzlichen Zwangsmittel, die den Umständen angemessen
 sind.
 
 § 211
 
 4. Strafverfolgung
-
-1
-
 Wird jemand durch einen Entscheid zu einem bestimmten Verhalten (Handeln, Dulden,
-Unterlassen) verpflichtet, so kann ihm die entscheidende Behörde für den Fall des Ungehorsams nach Artikel 292 des Schweizerischen Strafgesetzbuches Busse 108 androhen.
+Unterlassen) verpflichtet, so kann ihm die entscheidende Behörde für den Fall des Un1
+
+113
+
+SR 281.1
+Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014
+(G 2014 41).
+114
+
+Nr. 40
+
+53
+
+gehorsams nach Artikel 292 des Schweizerischen Strafgesetzbuches Busse 115 androhen.
 Die gleiche Befugnis steht der Vollstreckungsbehörde zu.
 2
 
@@ -3214,89 +3230,81 @@ Entscheid mit Strafe bedrohen.
 
 Die Vollstreckungsbehörde stellt nötigenfalls Strafanzeige oder Strafklage.
 
-107
+§ 212 116 5. Ersatzvornahme, unmittelbarer Zwang
 
-SR 281.1
+a. Einleitung
+Die in § 209 bezeichnete Behörde leitet die Ersatzvornahme oder den unmittelbaren
+Zwang ein und besorgt, auch auf Ersuchen einer anderen Behörde oder eines berechtigten Privaten, die Vollstreckung.
+
+§ 213 117 b. Vorgehen
+1
+
+Die Behörde prüft, ob der Entscheid richtig eröffnet wurde und vollstreckbar ist.
+
+2
+
+Bevor die Behörde eine Ersatzvornahme oder unmittelbaren Zwang anordnet, droht sie
+dem Pflichtigen die Zwangsmassnahme an und setzt ihm eine angemessene Frist zur Erfüllung; sie kann damit die Strafandrohung nach Artikel 292 des Schweizerischen Strafgesetzbuches verbinden.
+3
+
+Die Behörde kann ohne Androhung die Ersatzvornahme oder unmittelbaren Zwang anordnen, wenn die Umstände es erfordern oder wenn der Entscheid das Zwangsmittel
+selbst androht und die eingeräumte Erfüllungsfrist abgelaufen ist.
+
+§ 214 118 c. Polizeiliche Hilfe
+Die Behörde kann beim Polizeikommando die erforderliche polizeiliche Hilfe anfordern.
+
+§ 215 119 d. Kosten
+1
+
+Die Behörde setzt die vom Pflichtigen für die Vollstreckung zu vergütenden amtlichen
+Kosten (§ 193 Abs. 2) fest.
+2
+Gegen den Kostenentscheid kann der Pflichtige beim Kantonsgericht Beschwerde führen.
+115
 Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit
 dem 1. Januar 2007 (G 2006 277), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt.
-108
-
-Nr. 40
-
-53
-
-§ 212
-
-5. Ersatzvornahme, unmittelbarer Zwang
-a. Zuständigkeit
-Soweit Ersatzvornahme oder unmittelbarer Zwang in Frage kommt, besorgt der Regierungsstatthalter auf Ersuchen der in § 209 bezeichneten Behörde oder eines berechtigten
-Privaten die Vollstreckung. Vorbehalten bleibt § 216.
-
-§ 213
-
-b. Vorgehen
-Der Regierungsstatthalter prüft, ob der Entscheid richtig eröffnet wurde und vollstreckbar ist.
-1
-
-2
-
-Bevor der Regierungsstatthalter eine Ersatzvornahme oder unmittelbaren Zwang anordnet, droht er dem Pflichtigen die Zwangsmassnahme an und setzt ihm eine angemessene Frist zur Erfüllung; er kann damit die Strafandrohung nach Artikel 292 des
-Schweizerischen Strafgesetzbuches verbinden.
-3
-
-Der Regierungsstatthalter kann ohne Androhung die Ersatzvornahme oder unmittelbaren Zwang anordnen, wenn die Umstände es erfordern oder wenn der Entscheid das
-Zwangsmittel selbst androht und die eingeräumte Erfüllungsfrist abgelaufen ist.
-
-§ 214
-
-c. Polizeiliche Hilfe
-
-Der Regierungsstatthalter kann beim kantonalen Polizeikommando die erforderliche polizeiliche Hilfe anfordern.
-
-§ 215
-
-d. Kosten
-
-1
-
-Der Regierungsstatthalter setzt die vom Pflichtigen für die Vollstreckung zu vergütenden amtlichen Kosten (§ 193 Abs. 2) fest.
-
-2
-
-Gegen den Kostenentscheid kann der Pflichtige beim Kantonsgericht Beschwerde führen.
-3
-
-Gemeinden, andere Gemeinwesen und Private haben dem Staat die Vollstreckungskosten zu vergüten unter Vorbehalt des Rückgriffs auf den Pflichtigen.
-
-4
-
-Von Privaten kann der Regierungsstatthalter einen Kostenvorschuss verlangen.
-
-§ 216 109 e. Andere Instanzen
-Die Instanzen der kantonalen Verwaltung können die Vollstreckung durch Ersatzvornahme und unmittelbaren Zwang selbst vornehmen. Die §§ 213–215 sind sinngemäss
-anwendbar.
-
-109
-Fassung gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren
-vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129).
+116
+Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014
+(G 2014 41).
+117
+Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014
+(G 2014 41).
+118
+Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014
+(G 2014 41).
+119
+Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014
+(G 2014 41).
 
 54
 
+Nr. 40
+
+3
+Mit Ausnahme von Kanton und Gemeinden haben die Gemeinwesen sowie Private die
+Vollstreckungskosten zu vergüten unter Vorbehalt des Rückgriffs auf den Pflichtigen.
+4
+
+Von Privaten kann die Behörde einen Kostenvorschuss verlangen.
+
+§ 216 120 e. Befugnis der kantonalen Aufsichtsbehörden
+Die in den Spezialgesetzen vorgesehene kantonale Aufsichtsbehörde kann bei der zuständigen Verwaltungsbehörde der Gemeinde die Einleitung des Vollstreckungsverfahrens verlangen und, falls erforderlich, die notwendigen Massnahmen selbst treffen.
+
 § 217
 
-Nr. 40
 6. Interkantonale und internationale Rechtshilfe
 
 1
 
 Soweit Staatsverträge oder Konkordate nichts anderes vorsehen, erfordert die Vollstreckung von Entscheiden ausserkantonaler Verwaltungsbehörden und Verwaltungsgerichte, die zu einem Verhalten verpflichten, eine Bewilligung des zuständigen Departements.
 2
+
 Das Departement kann die Vollstreckung von einer Gegenrechtserklärung abhängig
 machen und einen angemessenen Kostenvorschuss verlangen.
+
 3
 
-Mit der Vollstreckung beauftragt das Departement den Regierungsstatthalter oder eine
-andere kantonale Verwaltungsinstanz.
+Mit der Vollstreckung beauftragt das Departement die zuständige Verwaltungsinstanz. 121
 
 § 218
 
@@ -3308,24 +3316,14 @@ Sechster Abschnitt: Schlussbestimmungen
 
 1. Gesetzesänderungen, Anhang
 
-Geltende Gesetze werden gemäss Anhang 110, der Bestandteil dieses Gesetzes bildet, abgeändert.
-
-§ 220
-
-2. Übergangsrecht
-a. Hängige Verfahren
-
-1
-
-Verfahren, die am 1. Juni 1973 bei einer Behörde hängig sind, die aufgehoben und
-durch das Verwaltungsgericht ersetzt werden, sind vom Verwaltungsgericht nach den
-Vorschriften dieses Gesetzes zu beenden.
-2
-
-Im übrigen beenden die Behörden die Verfahren, die am 1. Januar 1973 bei ihnen hängig sind, nach den bisher geltenden Vorschriften. Die Vorschriften dieses Gesetzes über
-die Ausfertigung und die Eröffnung (§§ 110–114) gelten jedoch auch für diese Entscheide.
-
-110
+Geltende Gesetze werden gemäss Anhang 122, der Bestandteil dieses Gesetzes bildet, abgeändert.
+120
+Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014
+(G 2014 41).
+121
+Fassung gemäss Änderung des Gemeindegesetzes vom 17. Juni 2013, in Kraft seit dem 1. Juli 2014
+(G 2014 41).
+122
 Die Gesetzesänderungen, die der Grosse Rat am 3. Juli 1972 zusammen mit dem Gesetz über die
 Verwaltungsrechtspflege beschlossen hat, bilden gemäss § 219 einen Bestandteil dieses Gesetzes. Sie
 wurden in einem Anhang wiedergegeben, der am 22. Juli 1972 im Luzerner Kantonsblatt (S. 1173–
@@ -3335,9 +3333,23 @@ verzichtet.
 
 Nr. 40
 
+55
+
+§ 220
+
+2. Übergangsrecht
+a. Hängige Verfahren
+1
+Verfahren, die am 1. Juni 1973 bei einer Behörde hängig sind, die aufgehoben und
+durch das Verwaltungsgericht ersetzt werden, sind vom Verwaltungsgericht nach den
+Vorschriften dieses Gesetzes zu beenden.
+2
+
+Im übrigen beenden die Behörden die Verfahren, die am 1. Januar 1973 bei ihnen hängig sind, nach den bisher geltenden Vorschriften. Die Vorschriften dieses Gesetzes über
+die Ausfertigung und die Eröffnung (§§ 110–114) gelten jedoch auch für diese Entscheide.
+
 § 221
 
-55
 b. Frühere Entscheide
 
 Die Vorschriften dieses Gesetzes über die Revision gelten auch für Entscheide, die vor
@@ -3348,7 +3360,7 @@ Entscheide nach den zur Zeit ihrer Eröffnung geltenden Vorschriften.
 
 Inkrafttreten
 
-Die Bestimmungen des Gesetzes, die ein Verfahren vor dem Verwaltungsgericht betreffen oder voraussetzen, treten am 1. Juni 1973 in Kraft 111, die übrigen Bestimmungen am
+Die Bestimmungen des Gesetzes, die ein Verfahren vor dem Verwaltungsgericht betreffen oder voraussetzen, treten am 1. Juni 1973 in Kraft 123, die übrigen Bestimmungen am
 1. Januar 1973.
 
 Luzern, 3. Juli 1972
@@ -3356,5 +3368,5 @@ Im Namen des Grossen Rates
 Der Präsident: Dr. Hans Frei
 Die Sekretäre: Peter Emmenegger, Kurt Stalder
 
-111
+123
 Das Gesetz wurde am 22. Juli 1972 im Kantonsblatt veröffentlicht (K 1972 1115). Die Referendumsfrist lief am 20. September 1972 unbenützt ab (K 1972 1110, 1592 und 1656).
