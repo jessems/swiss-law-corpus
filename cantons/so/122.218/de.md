@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.218"
 title: "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen"
 lang: "de"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/76976/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/76978/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15438"
 format: "pdf"
 ---
@@ -13,12 +13,12 @@ format: "pdf"
 Verordnung über die Delegation der
 Unterschriftsberechtigung in den
 Departementen
-Vom 25. Mai 2004 (Stand 1. April 2014)
+Vom 25. Mai 2004 (Stand 1. Juli 2014)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf Artikel 81 Absatz 1 der Kantonsverfassung vom 8. Juni 1986 1)
+gestützt auf Artikel 81 Absatz 1 der Kantonsverfassung vom 8. Juni 19861)
 und §§ 12 Absatz 1, 14 und 17 Absatz 3 des Gesetzes über die Organisation
-des Regierungsrates und der Verwaltung vom 7. Februar 1999 2)
+des Regierungsrates und der Verwaltung vom 7. Februar 19992)
 beschliesst:
 
 1. Regierungsrat
@@ -29,16 +29,16 @@ Stellungnahmen des Regierungsrates an Gerichte oder in Beschwerdeverfahren an de
 2. Departemente
 2.1. Unterschriftsberechtigung in allen Departementen
 § 2
-1
 Namens der Departemente werden unterzeichnet:
 a)
 vom Departementssekretär oder von der Departementssekretärin
 1.
-Personelles mit Aussenwirkung wie Bewilligungen zur Aussage vor Gericht und Umwandlungen von Dienstalterszulagen
-in Urlaub;
+Personelles mit Aussenwirkung wie Bewilligungen zur Aussage vor Gericht und Umwandlungen von Dienstalterszulagen in
+Urlaub;
 2.
 Verfügungen der Departemente über die Genehmigung von
 Reglementen, Statuten, Verträgen und Formularen.
+1
 
 1)
 2)
@@ -77,7 +77,6 @@ Vorbehalten sind die Bestimmungen in Abschnitt 2.2.
 Departementen
 2.2.1. Geschäftskreis des Bau- und Justizdepartementes
 § 3
-1
 Namens des Departementes werden unterzeichnet:
 a)
 vom Departementssekretär oder von der Departementssekretärin,
@@ -102,6 +101,7 @@ Verordnung über den Strassenverkehr;
 8.*
 Verfügungen in Anwendung von § 5 Verordnung über die
 Schifffahrt1);
+1
 
 1)
 
@@ -111,9 +111,11 @@ BGS 736.12.
 
 122.218
 9.*
+
 b)*
 
 c)
+
 d)*
 e)*
 
@@ -141,8 +143,7 @@ entscheidet der Regierungsrat;
 2.*
 Verfügungen nach der Verordnung über den Bevölkerungsschutz und den Zivilschutz2) im Bereich des Kulturgüterschutzes.
 vom Leiter oder von der Leiterin, vom stellvertretenden Leiter oder
-von der stellvertretenden Leiterin oder vom Verwaltungsjuristen
-oder von der Verwaltungsjuristin der Administrativmassnahmen im
+von der stellvertretenden Leiterin oder vom Verwaltungsjuristen oder von der Verwaltungsjuristin der Administrativmassnahmen im
 Strassenverkehr:
 1.
 Verfügungen in Anwendung von § 8 Verordnung über den
@@ -157,7 +158,7 @@ a)
 vom Chef oder von der Chefin des Gesundheitsamtes:
 1.*
 Betriebs- und Berufsausübungsbewilligungen;
-1bis.* Massnahmen gegen Bewilligungsinhaber und Bewilli-gungsinhaberinnen;
+1bis.* Massnahmen gegen Bewilligungsinhaber und Bewilligungsinhaberinnen;
 2.
 Verfügungen über die Zulassung bzw. Nicht-Zulassung von
 Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung;
@@ -199,7 +200,8 @@ Bewilligungen für Fumoirs.
 vom Leiter oder von der Leiterin der Abteilung Pharmazeutischer
 Dienst:
 1.
-Verfügungen nach der Gesetzgebung über Heilmittel- und Betäubungsmittel.
+Verfügungen nach der Gesetzgebung über Heilmittel- und
+Betäubungsmittel.
 vom Leiter oder von der Leiterin der Abteilung Kantonsärztlicher
 Dienst:
 1.
@@ -352,36 +354,43 @@ n)*
 o)*
 p)*
 
-q)*
-
-r)*
-
-s)*
-
 …
 …
 vom Chef oder von der Chefin Amt für Justizvollzug
 1.
 die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
-2.
-Verfügungen in Anwendung von § 3 Buchstabe a Gesetz über
-den Vollzug von Freiheitsstrafen;
+2.*
+Verfügungen und Entscheide in Anwendung von § 6 Absatz 1
+und Absatz 2 Buchstabe b - d des Justizvollzugsgesetzes1);
 3.*
 die den einzelnen Leitern oder Leiterinnen der Abteilungen
 des Amtes zugewiesenen Verrichtungen.
-vom Direktor oder von der Direktorin der Justizvollzugsanstalt Solothurn, vom Verwalter oder von der Verwalterin der Untersuchungsgefängnisse oder vom Abteilungleiter oder von der Abteilungsleiterin Bewährungshilfe
+q)*
+von der Leitung der Justizvollzugsanstalt Solothurn, von der Leitung
+der Untersuchungsgefängnisse oder vom Abteilungleiter oder von
+der Abteilungsleiterin Bewährungshilfe:
 1.
 Strafanträge wegen Sachbeschädigung.
+r)*
 vom Kommandanten oder von der Kommandantin, vom Leiter oder
 von der Leiterin der Sicherheitsabteilung, vom Leiter oder von der
 Leiterin der Kriminalabteilung oder vom Leiter oder von der Leiterin
 der Kommandoabteilung der Polizei Kanton Solothurn
 1.
 Strafanträge wegen Sachbeschädigung.
-vom Leiter oder von der Leiterin Rechtsdienst der Polizei Kanton Solothurn
+s)*
+vom Leiter oder von der Leiterin Rechtsdienst der Polizei Kanton
+Solothurn
 1.
 Bewilligungen für private Sicherheitsdienstleistungen.
-
+2
+Namens des Departementes werden unterzeichnet:*
+a
+vom Departementssekretär oder von der Departementssekretärin
+oder vom Leiter oder von der Leiterin Rechtsdienst:
+1.
+Entscheide in Anwendung von § 6 Absatz 2 Buchstabe a des
+Justizvollzugsgesetzes2).
 2.2.3. Geschäftskreis des Departementes für Bildung und Kultur
 § 5
 1
@@ -406,19 +415,19 @@ Bewilligung des Schulbesuchs in einer anderen Gemeinde (§§
 5.
 Beurlaubungen von Lehrpersonen an der Volksschule (§ 63
 VSG);
-6.*
-…
-7.
-Einsetzung von Arbeitsgruppen im Aufgabenbereich des Amtes für Volksschule und Kindergarten;
-8.*
-Beschwerdeentscheide, die das Departement ihm oder ihr zur
-Erledigung zuweist;
-9.*
-Genehmigungen von Statutenänderungen bestehender
-Zweckverbände;
+1)
+2)
+
 6
 
+BGS 331.11.
+BGS 331.12.
+
 122.218
+6.*
+7.
+8.*
+9.*
 10.*
 11.*
 12.*
@@ -429,14 +438,20 @@ Zweckverbände;
 c)*
 d)*
 
+…
+Einsetzung von Arbeitsgruppen im Aufgabenbereich des Amtes für Volksschule und Kindergarten;
+Beschwerdeentscheide, die das Departement ihm oder ihr zur
+Erledigung zuweist;
+Genehmigungen von Statutenänderungen bestehender
+Zweckverbände;
 Genehmigungen von Schulordnungen;
 Genehmigungen von Musikschul- und Kindergartenreglementen;
 Einsatz von Stellvertretungen für Kursleiter oder Kursleiterinnen und Teilnehmer oder Teilnehmerinnen von Weiterbildungen;
 Entlastung und Beurlaubung von Kursleitern oder Kursleiterinnen;
-Ausnahmen von der Gestaltung der Blockzeiten (§ 10 bis Abs. 3
+Ausnahmen von der Gestaltung der Blockzeiten (§ 10bis Abs. 3
 VSG);
 Sonderschulmassnahmen (§ 37ter Abs. 2 VSG);
-pädagogisch-therapeutische Massnahmen (§ 37 octies Abs. 2
+pädagogisch-therapeutische Massnahmen (§ 37octies Abs. 2
 VSG).
 
 …
@@ -444,7 +459,6 @@ VSG).
 
 2.2.4. Geschäftskreis des Finanzdepartementes
 § 6
-1
 Namens des Departementes werden unterzeichnet:
 a)
 vom Departementssekretär oder von der Departementssekretärin
@@ -456,35 +470,35 @@ Fahrzeugen;
 Beschwerdeentscheide betreffend Gebührenforderungen;
 3.*
 Zulassung zur Prüfung von Fachpersonen der Amtschreibereien.
-b)* …
+b)*
+…
 c)*
 vom Leiter oder von der Leiterin Rechtsdienst des Steueramtes:
 1.
 Genehmigung von Steuerreglementen der Gemeinden.
-d)* vom Leiter oder von der Leiterin der Erlassabteilung oder vom Departementsekretär oder von der Departementssekretärin:
+d)*
+vom Leiter oder von der Leiterin der Erlassabteilung oder vom Departementsekretär oder von der Departementssekretärin:
 1.
 Erlass von Steuern und Gebühren.
 e)*
 vom Chef oder von der Chefin des Amtes für Finanzen
 1.
 Verfügungen zur Rückforderung der unentgeltlichen Rechtspflege.
-f)*
-vom Amtsschreiberei-Inspektor oder der Amtsschreiberei-Inspektorin
-1.
-die Verzichtserklärung, gegen die Erteilung von Bewilligungen der kantonalen Bewilligungsbehörde gemäss Artikel 83
-Absatz 3 Bundesgesetz über das bäuerliche Bodenrecht 1) beim
-Verwaltungsgericht Beschwerde zu erheben.
-
-1)
-
-SR 211.412.11.
+1
 
 7
 
 122.218
+f)*
+
+vom Amtsschreiberei-Inspektor oder der Amtsschreiberei-Inspektorin
+1.
+die Verzichtserklärung, gegen die Erteilung von Bewilligungen der kantonalen Bewilligungsbehörde gemäss Artikel 83
+Absatz 3 Bundesgesetz über das bäuerliche Bodenrecht1) beim
+Verwaltungsgericht Beschwerde zu erheben.
+
 2.2.5. Geschäftskreis des Volkswirtschaftsdepartementes
 § 7
-1
 Namens des Departementes werden unterzeichnet:
 a)
 vom Departementssekretär oder von der Departementssekretärin
@@ -504,9 +518,9 @@ Verfügungen nach der Gesetzgebung über das Militär und
 den Bevölkerungsschutz mit Ausnahme des Bereichs Kulturgüterschutz;
 6.*
 Verfügungen in Anwendung von § 4 Absatz 7 der Verordnung
-über den Ladenschluss1);
+über den Ladenschluss2);
 7.*
-Verfügungen nach der Einführungsverordnung zum Bundesgesetz über den Konsumkredit2).
+Verfügungen nach der Einführungsverordnung zum Bundesgesetz über den Konsumkredit3).
 b)*
 vom Departementssekretär oder von der Departementssekretärin
 oder vom Chef oder von der Chefin Amt für Wald, Jagd und Fischerei:
@@ -517,7 +531,8 @@ vom Chef oder von der Chefin Amt für Wald, Jagd und Fischerei
 oder vom Kantonsoberförster oder von der Kantonsoberförsterin
 oder vom Kreisförster oder von der Kreisförsterin:
 1.
-Verfügungen nach § 16 Absatz 3 der Verordnung über die Abfälle.
+Verfügungen nach § 16 Absatz 3 der Verordnung über die
+Abfälle.
 d)*
 vom Departementssekretär oder von der Departementssekretärin,
 vom Amtsvorsteher oder von der Amtsvorsteherin:
@@ -529,29 +544,33 @@ e)*
 vom Kantonstierarzt oder von der Kantonstierärztin:
 1.
 Erteilung der Viehhandelspatente;
+1
+
+1)
+2)
+3)
+
+8
+
+SR 211.412.11.
+BGS 513.431.
+BGS 944.11.
+
+122.218
 2.*
-…
 3.
+
+f)
+
+g)
+
+…
 Erteilung der Fähigkeitsausweise für Bieneninspektoren und
 Bieneninspektorinnen;
 4.
 Wahl der Schätzungsexperten und Schätzungsexpertinnen;
 5.
 Wahl der Bieneninspektoren und Bieneninspektorinnen.
-
-1)
-2)
-
-8
-
-BGS 513.431.
-BGS 944.11.
-
-122.218
-f)
-
-g)
-
 vom Chef oder von der Chefin des Amtes für Berufliche Vorsorge
 und Stiftungsaufsicht:
 1.
@@ -571,7 +590,6 @@ können auch vom Leiter oder von der Leiterin Zivilstand unterzeichnet werden.
 
 2.2.6. Geschäftskreis der Staatskanzlei*
 § 7bis*
-1
 Namens der Staatskanzlei werden vom Chef oder von der Chefin Legistik
 und Justiz unterzeichnet:
 a)
@@ -583,7 +601,8 @@ Empfehlungen zum Rückzug eines Gesuches;
 2.
 Entscheide über die aufschiebende Wirkung eines Gesuches;
 3.
-verfahrensleitende Verfügungen sowie verfahrensabschliessende Verfügungen, wenn kein Sachentscheid und kein Nichteintretensentscheid zu fällen ist.
+verfahrensleitende Verfügungen sowie verfahrensabschliessende Verfügungen, wenn kein Sachentscheid und kein
+Nichteintretensentscheid zu fällen ist.
 c)
 In Rechtsanwalts- und Notariatssachen
 1.
@@ -598,16 +617,19 @@ Schweigepflicht.
 d)
 Verfügungen nach der Verordnung über die juristische Grundausbildung;
 e)*
-Verfügungen über Schadenersatzbegehren aus medizinischer Staatshaftung nach § 19ter Absatz 2 des Spitalgesetzes.
+Verfügungen über Schadenersatzbegehren aus medizinischer
+Staatshaftung nach § 19ter Absatz 2 des Spitalgesetzes.
+
+1
 
 9
 
 122.218
 3. Schlussbestimmungen
 § 8
+Diese Verordnung tritt am 1. August 2004 in Kraft und ersetzt die Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen vom 18. Dezember 19951). Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
 1
-Diese Verordnung tritt am 1. August 2004 in Kraft und ersetzt die Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen vom 18. Dezember 19951). Vorbehalten bleibt das Einspruchsrecht
-des Kantonsrates.
+
 Die Einspruchsfrist ist am 12. August 2004 unbenutzt abgelaufen.
 Publiziert im Amtsblatt vom 20. August 2004.
 
@@ -1682,13 +1704,25 @@ Inkrafttreten
 01.04.2014
 
 14.01.2014
+24.03.2014
 
 01.04.2014
+01.07.2014
+
+24.03.2014
+24.03.2014
+
+01.07.2014
+01.07.2014
 
 Element
 § 7 Abs. 1, e),
 2.
 § 7bis Abs. 1, e)
+§ 4 Abs. 1, p),
+2.
+§ 4 Abs. 1, q)
+§ 4 Abs. 2
 
 Änderung
 aufgehoben
@@ -1697,8 +1731,16 @@ GS Fundstelle
 GS 2014, 1
 
 geändert
+geändert
 
 GS 2014, 1
+GS 2014, 8
+
+geändert
+eingefügt
+
+GS 2014, 8
+GS 2014, 8
 
 15
 
@@ -2256,10 +2298,14 @@ Element
 2.
 § 4 Abs. 1, p)
 § 4 Abs. 1, p),
+2.
+§ 4 Abs. 1, p),
 3.
+§ 4 Abs. 1, q)
 § 4 Abs. 1, q)
 § 4 Abs. 1, r)
 § 4 Abs. 1, s)
+§ 4 Abs. 2
 § 5 Abs. 1, a)
 § 5 Abs. 1, abis)
 § 5 Abs. 1, b)
@@ -2278,10 +2324,6 @@ Element
 8.
 § 5 Abs. 1, b),
 9.
-§ 5 Abs. 1, b),
-10.
-§ 5 Abs. 1, b),
-11.
 
 18
 
@@ -2384,19 +2426,29 @@ geändert
 GS 2012, 1
 
 21.09.2010
-21.03.2011
+24.03.2014
 
 01.01.2011
-01.07.2011
+01.07.2014
 
 eingefügt
+geändert
+
+GS 2014, 8
+
+21.03.2011
+
+01.07.2011
+
 eingefügt
 
 GS 2011,6
 
 21.03.2011
+24.03.2014
 21.03.2011
 14.01.2014
+24.03.2014
 01.04.2008
 18.12.2012
 06.06.2006
@@ -2404,8 +2456,10 @@ GS 2011,6
 21.03.2011
 
 01.07.2011
+01.07.2014
 01.07.2011
 01.04.2014
+01.07.2014
 01.08.2008
 01.04.2013
 01.08.2006
@@ -2413,6 +2467,8 @@ GS 2011,6
 01.07.2011
 
 eingefügt
+geändert
+eingefügt
 eingefügt
 eingefügt
 aufgehoben
@@ -2422,8 +2478,10 @@ geändert
 geändert
 
 GS 2011,6
+GS 2014, 8
 GS 2011,6
 GS 2014, 1
+GS 2014, 8
 GS 2012, 87
 GS 2012, 87
 GS 2011,6
@@ -2459,22 +2517,6 @@ geändert
 aufgehoben
 
 GS 2011,6
-
-01.04.2008
-
-01.08.2008
-
-eingefügt
-
--
-
-01.04.2008
-
-01.08.2008
-
-eingefügt
-
--
 
 01.04.2008
 
@@ -2494,6 +2536,10 @@ eingefügt
 
 122.218
 Element
+§ 5 Abs. 1, b),
+10.
+§ 5 Abs. 1, b),
+11.
 § 5 Abs. 1, b),
 12.
 § 5 Abs. 1, b),
@@ -2544,10 +2590,6 @@ Element
 2.
 § 7 Abs. 1, g),
 2.
-§ 7 Abs. 1, g),
-3.
-Titel 2.2.6.
-§ 7bis
 
 Beschluss
 01.04.2008
@@ -2559,6 +2601,22 @@ Inkrafttreten
 eingefügt
 
 GS Fundstelle
+-
+
+01.04.2008
+
+01.08.2008
+
+eingefügt
+
+-
+
+01.04.2008
+
+01.08.2008
+
+eingefügt
+
 -
 
 01.04.2008
@@ -2747,46 +2805,45 @@ geändert
 
 -
 
-06.06.2006
-
-01.08.2006
-
-eingefügt
-
--
-
-28.09.2010
-28.09.2010
-
-01.01.2011
-01.01.2011
-
-eingefügt
-eingefügt
-
--
-
 19
 
 122.218
 Element
+§ 7 Abs. 1, g),
+3.
+Titel 2.2.6.
+§ 7bis
 § 7bis Abs. 1, e)
 § 7bis Abs. 1, e)
 
 20
 
 Beschluss
-21.03.2011
-14.01.2014
+06.06.2006
 
 Inkrafttreten
-01.01.2011
-01.04.2014
+01.08.2006
 
 Änderung
 eingefügt
-geändert
 
 GS Fundstelle
+-
+
+28.09.2010
+28.09.2010
+21.03.2011
+14.01.2014
+
+01.01.2011
+01.01.2011
+01.01.2011
+01.04.2014
+
+eingefügt
+eingefügt
+eingefügt
+geändert
+
 GS 2011,11
 GS 2014, 1
