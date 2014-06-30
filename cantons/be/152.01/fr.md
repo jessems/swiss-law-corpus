@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "fr"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/128466/fr"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/128475/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -116,7 +116,7 @@ réunir les voix de trois membres au moins. L'abstention n'est pas admise.
 4 En cas de catastrophe ou en situation d'urgence [Teneur du 24. 6. 2004] , les décisions sont arrêtées
 
 conformément à la loi sur les secours en cas de catastrophe et la défense générale [Abrogée; actuellement
-L cantonale du 24. 6. 2004 sur la protection de la population et sur la protection civile ((LCPPCi); RSB 521.1].
+L cantonale du 19. 3. 2014 sur la protection de la population et sur la protection civile ((LCPPCi); RSB 521.1].
 Art. 6
 Récusation
 1 Les dispositions de la loi sur le personnel [Abrogée par L du 16. 9. 2004 sur le personnel (LPers); RSB
@@ -398,14 +398,14 @@ La Direction de la santé publique et de la prévoyance sociale accomplit les t�
 dans les domaines de la santé et de l'aide sociale, de l'aide aux victimes d'infractions, ainsi que celles
 relevant de la législation sur les médicaments, les stupéfiants, les denrées alimentaires et les toxiques, de
 même que celles relevant du domaine de la protection de l'environnement.
-Art. 29 [Teneur du 1. 2. 2012]
+Art. 29 [Teneur du 18. 11. 2013]
 Direction de la justice, des affaires communales et des affaires ecclésiastiques
 La Direction de la justice, des affaires communales et des affaires ecclésiastiques accomplit les tâches
-qui lui sont attribuées dans les domaines de la Constitution, de l'organisation judiciaire, de la coordination
-législative, des affaires ecclésiastiques, des affaires communales, de l'aménagement du territoire, de la
-police des constructions, de la protection de l'enfant et de l'adulte, de l'aide à la jeunesse et à la famille, de
-la justice administrative, de la prévoyance professionnelle, du notariat et du barreau, de la surveillance des
-fondations et des assurances sociales.
+qui lui sont attribuées dans les domaines de la Constitution, de l'organisation judiciaire, des affaires
+ecclésiastiques, des affaires communales, de l'aménagement du territoire, de la police des constructions,
+de la protection de l'enfant et de l'adulte, de l'aide à la jeunesse et à la famille, de la justice administrative,
+de la prévoyance professionnelle, du notariat et du barreau, de la surveillance des fondations et des
+assurances sociales.
 Art. 30 [Teneur du 14. 4. 2003]
 Direction de la police et des affaires militaires
 La Direction de la police et des affaires militaires accomplit les tâches qui lui sont attribuées dans les
@@ -435,8 +435,8 @@ Chancellerie d'Etat
 1 La Chancellerie d'Etat remplit les fonctions d'état-major qui sont les siennes et accomplit les tâches qui
 
 lui sont attribuées dans les domaines de la planification politique, des droits politiques, de la publication
-officielle des actes législatifs, de l'information du public, des langues, des affaires du Jura bernois, de
-l'égalité entre la femme et l'homme et des archives.
+officielle des actes législatifs, de l'information du public, des langues, de l'accompagnement législatif, des
+affaires du Jura bernois, de l'égalité entre la femme et l'homme, et des archives. [Teneur du 18. 11. 2013]
 2 Au sein de l'administration cantonale, la Chancellerie d'Etat a le statut d'une Direction.
 
 2.3 Planification, coordination et recours à des spécialistes
@@ -2073,3 +2073,5 @@ ROB 13–97; en vigueur dès le 1. 1. 2014
 ROB 13–100 (II.); L sur les droits politiques (LDP); en vigueur dès le 1. 1. 2014
 4.6.2013 L
 ROB 13–86 (art. 108); L sur le Grand Conseil (LGC); en vigueur dès le 1. 6. 2014
+18.11.2013 L
+ROB 14–44 (II.); L sur les publications officielles (LPO); en vigueur dès le 1. 7. 2014

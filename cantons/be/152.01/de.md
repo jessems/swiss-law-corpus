@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/128466/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/128475/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -395,11 +395,10 @@ Giftgesetzgebung sowie in Umweltbereichen.
 Art. 29
 Justiz-, Gemeinde- und Kirchendirektion
 Die Justiz-, Gemeinde- und Kirchendirektion erfüllt die ihr zugewiesenen Aufgaben auf dem Gebiet der
-Verfassungsgebung, der Gerichtsorganisation, der Gesetzgebungskoordination, der kirchlichen
-Angelegenheiten, des Gemeindewesens, der Raumplanung, der Baupolizei, des Kindes- und
-Erwachsenenschutzes, der Jugend- und Familienhilfe, der Verwaltungsrechtspflege, der beruflichen
-Vorsorge, des Notariats- und Anwaltswesens, der Stiftungsaufsicht und der kantonalen
-Sozialversicherung. [Fassung vom 1. 2. 2012]
+Verfassungsgebung, der Gerichtsorganisation, der kirchlichen Angelegenheiten, des Gemeindewesens,
+der Raumplanung, der Baupolizei, des Kindes- und Erwachsenenschutzes, der Jugend- und Familienhilfe,
+der Verwaltungsrechtspflege, der beruflichen Vorsorge, des Notariats- und Anwaltswesens, der
+Stiftungsaufsicht und der kantonalen Sozialversicherung. [Fassung vom 18. 11. 2013]
 Art. 30
 Polizei- und Militärdirektion
 Die Polizei- und Militärdirektion erfüllt die ihr zugewiesenen Aufgaben auf dem Gebiet der polizeilichen
@@ -417,8 +416,8 @@ Die Erziehungsdirektion erfüllt die ihr zugewiesenen Aufgaben auf dem Gebiet de
 [Fassung vom 14. 4. 2003]
 
 Art. 33 [Fassung vom 19. 4. 2004]
-
 Bau-, Verkehrs- und Energiedirektion
+
 Die Bau-, Verkehrs- und Energiedirektion erfüllt die ihr zugewiesenen Aufgaben auf dem Gebiet des Bauund Liegenschaftswesens, der amtlichen Vermessung, des Strassen- und Wasserbaus, der
 Wassernutzung, des öffentlichen Verkehrs, der Energie, des Gewässerschutzes, des Abfalls, weiterer
 Umweltbereiche und der Umweltschutzkoordination.
@@ -427,8 +426,8 @@ Staatskanzlei
 1 Die Staatskanzlei erfüllt die ihr zugewiesenen Stabsfunktionen sowie Aufgaben auf dem Gebiet der
 
 politischen Planung, der politischen Rechte, der amtlichen Veröffentlichung von Erlassen, der Information
-der Öffentlichkeit, der Sprachen, der Betreuung des Berner Jura, der Gleichstellung von Frau und Mann
-und der Archivierung.
+der Öffentlichkeit, der Sprachen, der begleitenden Rechtsetzung, der Betreuung bernjurassischer
+Angelegenheiten, der Gleichstellung von Frau und Mann und der Archivierung. [Fassung vom 18. 11. 2013]
 2 Innerhalb der kantonalen Verwaltung hat die Staatskanzlei die gleiche Stellung wie eine Direktion.
 
 2.3 Planung, Koordination und externes Fachwissen
@@ -479,8 +478,8 @@ Signau, Thun, Trachselwald, Wangen.
 4 Der Regierungsrat nimmt die infolge der Bildung, der Aufhebung oder des Zusammenschlusses von
 
 Gemeinden nötigen Anpassungen im Anhang vor. Er passt den Anhang an, wenn er die Änderung eines
-
 Gemeindenamens genehmigt. [Fassung vom 23. 9. 2012]
+
 5 ... [Aufgehoben am 23. 9. 2012]
 
 Art. 39
@@ -559,8 +558,8 @@ in Strafsachen die Sprache der oder des Angeschuldigten.
 IIa. Finanzkontrolle [Titel eingefügt am 1. 12. 1999]
 Art. 40a [Eingefügt am 1. 12. 1999]
 Die Finanzkontrolle ist ein selbstständiges Amt gemäss der besonderen Gesetzgebung über die
-
 Finanzkontrolle.
+
 III. Verschiedene Bestimmungen
 1. Vernehmlassungsverfahren und Rechtsetzung
 Art. 41
@@ -649,7 +648,6 @@ die Geltungsdauer.
 
 Verfassungsrechts, interkantonaler Vereinbarungen und des Bundesrechts von kantonalen Gesetzen
 abweichen. Die für den Versuch ausser Kraft gesetzten Gesetzesbestimmungen sind in der Verordnung
-
 einzeln aufzuführen.
 4 Der Regierungsrat informiert und dokumentiert den Grossen Rat umgehend über den Erlass von
 
@@ -721,10 +719,10 @@ Grundsatz
 1 Die Direktionen stellen die Qualität der Verwaltungstätigkeit der ihnen unterstellten
 
 Organisationseinheiten sicher.
-
 2 Sie können Qualitätssicherungssysteme einrichten und in begründeten Fällen einzelne
 
 Organisationseinheiten oder Abläufe durch anerkannte Institutionen zertifizieren lassen.
+
 3 Der Regierungsrat kann das Nähere durch Verordnung regeln.
 
 Art. 48b [Eingefügt am 26. 3. 2002]
@@ -796,9 +794,9 @@ Verordnungen und anderen Erlassen mit diesem Gesetz und seinen Ausführungsbesti
 Art. 52
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
-
 1. Gesetz vom 5. November 1992 über das öffentliche Dienstrecht [Aufgehoben durch
 Personalgesetz vom 16. 9. 2004; BSG 153.01] (Personalgesetz)
+
 2. Gesetz vom 7. Februar 1990 über die Stellenschaffung, -plafonierung und -bewirtschaftung [BSG
 153.02]
 
@@ -987,7 +985,6 @@ Einwohnergemeinde Péry,
 16. Einwohnergemeinde Tramelan,
 17. … [Aufgehoben am 6. 11. 2013]
 18. Einwohnergemeinde Villeret.
-
 8. Deutschsprachiger Amtsbezirk Erlach mit Hauptort Erlach:
 1. Einwohnergemeinde Brüttelen,
 2. Einwohnergemeinde Erlach,
@@ -1175,6 +1172,7 @@ Einwohnergemeinde Grosshöchstetten,
 4. Gemischte Gemeinde Nods,
 5. … [Aufgehoben am 6. 11. 2013]
 5a. Gemischte Gemeinde Plateau de Diesse [Eingefügt am 6. 11. 2013]
+
 16. Deutschsprachiger Amtsbezirk Nidau mit Hauptort Nidau:
 1. Einwohnergemeinde Aegerten,
 2. Einwohnergemeinde Bellmund,
@@ -2022,3 +2020,5 @@ BAG 13–97, in Kraft am 1. 1. 2014
 über die politischen Rechte, BAG 13–100 (II.), in Kraft am 1. 1. 2014
 4.6.2013 G
 über den Grossen Rat, BAG 13–86 (Art. 108), in Kraft am 1. 6. 2014
+18.11.2013 G
+Publikationsgesetz, BAG 14–44 (II.), in Kraft am 1. 7. 2014
