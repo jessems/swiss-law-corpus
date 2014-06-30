@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "111.11"
 title: "Anmeldungs- und Registerverordnung"
 lang: "de"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/13340/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/13341/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3244"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Vom 13. Mai 2014
 GS 2014.043
 
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
-1.
+1
 
 Allgemeine Bestimmungen
 
@@ -97,7 +97,7 @@ c. Eltern und Kindern,
 d. Pflegeeltern und Pflegekindern,
 e. Inhabenden der elterlichen Sorge und Kindern.
 
-2.
+2
 
 Meldungen
 
@@ -129,7 +129,7 @@ auf.
 2
 Sie gibt den Heimatschein der betroffenen Person auf Verlangen heraus.
 
-3.
+3
 
 Kantonales Personenregister
 
@@ -219,7 +219,7 @@ c nach Eingang der Meldung.
 3
 Die Daten einer verstorbenen Person werden nicht gelöscht.
 
-4.
+4
 
 Abfragen
 
@@ -231,10 +231,7 @@ Das Recht zur Abfrage aus dem Kantonalen Personenregister ist ein Dauerabfragere
 
 111.11
 
-4.1.
-
-Dauerabfragerecht
-
+4.1 Dauerabfragerecht
 § 17
 Berechtigungen
 1
@@ -250,9 +247,9 @@ c. die dieser oder diesem zugänglichen Daten nach Merkmalen (kurz: zugängliche
 d. ob ihr der kantonale Personenidentifikator bekanntgegeben wird,
 e. ob ihre Abfragen vollständig oder ohne die abgefragte Person protokolliert
 werden.
-
 § 18
 Antrag auf Erteilung von Abfragerechten
+1
 Die für die Stelle zuständige Direktion stellt dem Regierungsrat Antrag auf
 Erteilung von Abfragerechten. Die Zuständigkeit richtet sich nach § 19a.
 2
@@ -260,22 +257,20 @@ Der Antrag umfasst formell die Ergänzung des Anhangs II, in der pro abfragebere
 a. die zur Abfrage zugänglichen Datenbestände,
 b. die zur Abfrage zugänglichen Datenstände,
 c. die zur Abfrage zugänglichen Daten der einzelnen Merkmale, zitiert nach
-eidgenössischem Registerharmo nis ierungsgesetz und kantonalem
+eidgenössischem Registerharmonisierungsges etz und kantonalem
 Anmeldungs- und Registergesetz,
 d. gegebenenfalls die Bekanntgabe des kantonalen Personenidentifikators,
 e. gegebenenfalls die Protokollierung der Abfragen ohne diejenige der abgefragten Person.
-1
-
 § 19
 Zuständige Direktionen für die Antragstellung
 1
 Diejenige Direktion ist für die Antragstellung gemäss § 19 zuständig, der die
-Stelle gemäss der Verordnung vom 6. April 1999 1 über die Zuordnung der
+Stelle gemäss der Verordnung vom 6. April 19991 über die Zuordnung der
 Dienststellen zugeordnet ist.
 2
 Zudem sind für die Antragstellung zuständig:
-
-1
+a. die Finanz- und Kirchendirektion für die Sozialversicherungsanstalt BaselLandschaft, die Basellandschaftliche Pensionskasse, die Basellandschaftliche Gebäudeversicherung, die Verwaltungen und die Zweckverbände der
+Einwohnergemeinden und der Bürgergemeinden, die gemeinsamen Sozial1
 
 GS 33.641, SGS 140.11
 
@@ -283,15 +278,19 @@ GS 33.641, SGS 140.11
 
 6
 
-111.11
+b.
+c.
+d.
+e.
 
-a. die Finanz- und Kirchendirektion für die Sozialversicherungsanstalt BaselLandschaft, die Basellandschaftliche Pensionskasse, die Basellandschaftliche Gebäudeversicherung, die Verwaltungen und die Zweckverbände der
-Einwohnergemeinden und der Bürgergemeinden, die gemeinsamen Sozialhilfebehörden sowie für die Verwaltungen der Kirchgemeinden der Landeskirchen;
-b. die Volkswirtschafts- und Gesundheitsdirektion für das Krebsregister beider
+111.11
+hilfebehörden sowie für die Verwaltungen der Kirchgemeinden der Landeskirchen;
+die Volkswirtschafts- und Gesundheitsdirektion für das Krebsregister beider
 Basel;
-c. die Bau- und Umweltschutzdirektion für die Geschäftsleitung des Tarifverbunds Nordwestschweiz;
-d. die Sicherheitsdirektion für die Landeskanzlei, das Staatsarchiv, die Kindesund Erwachsenenschutzbehörden sowie für die Gerichte;
-e. die Bildungs-, Kultur- und Sportdirektion für die Schulen in kantonaler Trägerschaft.
+die Bau- und Umweltschutzdirektion für die Geschäftsleitung des Tarifverbunds Nordwestschweiz;
+die Sicherheitsdirektion für die Landeskanzlei, das Staatsarchiv, die Kindesund Erwachsenenschutzbehörden sowie für die Gerichte;
+die Bildungs-, Kultur- und Sportdirektion für die Schulen in kantonaler Trägerschaft.
+
 3
 
 Für Stellen, die nicht von den Absätzen 1 oder 2 erfasst sind, ist diejenige
@@ -319,7 +318,6 @@ Generalsekretärin bei, worin dieser oder diese die rechtliche Richtigkeit best�
 
 § 21
 Besprechung, Mitbericht
-1
 Vor der Einleitung des Mitberichtsverfahrens führt die Fachstelle arbo mit der
 anschlusswilligen Stelle eine Besprechung über die Details der Antragstellung
 durch.
@@ -328,15 +326,17 @@ Die Direktionen begrüssen im Mitberichtsverfahren mindestens das Statistische
 Amt, den Rechtsdienst des Regierungsrats sowie die Landeskanzlei.
 3
 Die drei Stellen nehmen im Mitbericht folgende Prüfung vor:
+a. Statistisches Amt: insbesondere technische und zeitliche Machbarkeit des
+Anschlusses an das Personenregister;
+b. Rechtsdienst des Regierungsrats: Plausibilität der Richtigkeit der angegebenen gesetzlichen Grundlage;
+c. Landeskanzlei: gesetzestechnische Stimmigkeit.
+
+1
 
 7
 
 111.11
 
-a. Statistisches Amt: insbesondere technische und zeitliche Machbarkeit des
-Anschlusses an das Personenregister;
-b. Rechtsdienst des Regierungsrats: Plausibilität der Richtigkeit der angegebenen gesetzlichen Grundlage;
-c. Landeskanzlei: gesetzestechnische Stimmigkeit.
 § 22
 Anschluss ans Personenregister
 1
@@ -354,7 +354,6 @@ Der Regierungsrat legt die Reihenfolge des Anschlusses anschlusswilliger
 Stellen fest.
 § 23
 Abfragebetrieb
-1
 Die abfrageberechtigte Stelle trägt die Kosten des Abfragebetriebs. Diese
 umfassen insbesondere technische Anpassungen für die Übermittlung abgefragter Daten sowie technische Anpassungen auf ihrer Seite.
 2
@@ -367,6 +366,9 @@ c. beaufsichtigt die Abfragen der abfrageberechtigten Personen;
 d. kann von der Fachstelle arbo die Protokolle der Abfragen verlangen, die von
 einer abfragenden Person vorgenommen worden sind;
 e. entzieht bei Abfragemissbrauch der fehlbaren Person die Abfrageberechtigung und nimmt die Meldung gemäss Buchstabe b vor.
+
+1
+
 § 24
 Kollektivstellen (§ 14 Abs. 2 Bst. h, h bis , i und j ARG)
 1
@@ -376,29 +378,24 @@ Kollektivstellen sind die Verwaltungen der Einwohnergemeinden, der gemeinsamen S
 Bürgergemeinden sowie der Kirchgemeinden.
 3
 Für die Kollektivstellen gelten die §§ 18 - 22 analog.
+§ 25
+Abfragebetrieb bei Kollektivstellen
+1
+Der Abfragebetrieb der Verwaltungen der Einwohnergemeinden richtet sich
+nach § 23. Die Leiterin oder der Leiter gemäss § 23 Absatz 2 ist die Gemeindeverwalterin oder der Gemeindeverwalter.
+2
+Die Abfragebetriebe der übrigen Kollektivstellen werden bei deren Anschluss
 93 - 1.9.2014
 
 8
 
 111.11
 
-§ 25
-Abfragebetrieb bei Kollektivstellen
-Der Abfragebetrieb der Verwaltungen der Einwohnergemeinden richtet sich
-nach § 23. Die Leiterin oder der Leiter gemäss § 23 Absatz 2 ist die Gemeindeverwalterin oder der Gemeindeverwalter.
-2
-Die Abfragebetriebe der übrigen Kollektivstellen werden bei deren Anschluss
 an das kantonale Personenregister durch Anpassung dieser Verordnung geregelt.
 
-1
-
-4.2.
-
-Einmalabfragerecht
-
+4.2 Einmalabfragerecht
 § 26
 Bewilligung
-1
 Ein Einmalabfragerecht bedarf der Bewilligung des Regierungsrats. Es wird in
 Anhang II nicht eingetragen.
 2
@@ -406,10 +403,9 @@ Für die Bewilligung gelten die §§ 18 - 20 sinngemäss.
 3
 Vor dem Bewilligungsantrag ist der Mitbericht des Statistischen Amts einzuholen.
 
-4.3.
+1
 
-Besondere Bestimmungen
-
+4.3 Besondere Bestimmungen
 § 27
 Protokollierung der Abfragen
 Jede Abfrage von Daten aus dem kantonalen Personenregister wird elektronisch protokolliert.
@@ -427,28 +423,26 @@ Die Fachstelle arbo führt die Protokollierung der Abfragen. Sie löscht die
 Protokollierung zwei Jahre nach der Abfrage.
 § 28
 Zweck der Protokollierung
+1
 Die Protokollierung der Abfragen dient der Leiterin oder dem Leiter der abfrageberechtigten Stelle, die Aufsicht gemäss § 23 Absatz 2 Buchstaben c und d
 wahrzunehmen.
 2
 Sie dient in anonymisierter Form der Fachstelle arbo, betriebstechnische
 Informationen über das kantonale Personenregister zu erhalten.
-
-1
-
 § 29
 Datenschutz- und -sicherheitskonzept (§ 16 Abs. 2 ARG)
 1
 Das Datenschutz- und sicherheitskonzept zeigt die konkreten rechtlichen,
-
-9
-
-111.11
-
 technischen und organisatorischen Schutz- und Sicherheitsaspekte und -massnahmen auf und ist permanent auf dem aktuellen Stand zu halten.
 2
 Es zeigt insbesondere auf,
 a. alle massgebenden Rechtsgrundlagen für die Datenbearbeitung und für das
 Abrufverfahren;
+
+9
+
+111.11
+
 b. wie technisch und organisatorisch sichergestellt ist, dass die Rechte der
 betroffenen Personen, insbesondere das Recht auf Auskunft und Einsicht,
 der Anspruch auf Berichtigung sowie das Recht auf Sperrung der Datenbekanntgabe gewährleistet sind;
@@ -536,7 +530,7 @@ u. Todesdatum.
 
 111.11
 
-Anhang II: Abfragerechte
+Anhang II:1 Abfragerechte
 A.
 
 Direktionen und ihre Dienststellen
@@ -607,9 +601,27 @@ A.3
 
 Bau- und Umweltschutzdirektion
 
+1
+
+Stand 24. Juni 2014 (wg. GS 2014.064), in Kraft seit 1. Juli 2014.
+
+13
+
+111.11
+
 A.4
+A.4.10
 
 Sicherheitsdirektion
+Staatsanwaltschaft
+Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle
+Religionsgemeinschaften, alle Gemeinden
+Zugängliche Datenstände: der aktuelle sowie alle früheren Datenstände
+Zugängliche Daten: Merkmale gemäss Artikel 6 Buchstaben a, b, c,
+d, e, f, g, h, i, j, k, l, m, n, o, p, q, r, s und u RHG, Artikel 7 RHG, § 2
+Absätze 3 und 4 ARG
+Kantonaler Personenidentifikator: keine Bekanntgabe
+Protokollierung: ohne Identifikation der abgefragten Person
 
 A.5
 
@@ -622,10 +634,6 @@ Generalsekretariat
 A.5.2
 
 Amt für Berufsbildung und Berufsberatung
-
-13
-
-111.11
 
 A.5.3
 
@@ -666,7 +674,7 @@ Ressort Jugend- und Erwachsenensport
 Zugängliche Datenbestände: Niedergelassene, alle Religionsgemeinschaften, alle Gemeinden
 Zugänglicher Datenstand: der aktuelle
 Zugängliche Daten: Merkmale gemäss Artikel 6 Buchstaben b, e (nur
-amtlicher Name), f, g (nur W ohnadresse), h (nur Geburtsdatum), j, o
+amtlicher Name), f, g (nur Wohnadresse), h (nur Geburtsdatum), j, o
 und u RHG sowie § 2 Absatz 3 Buchstabe a ARG
 Kantonaler Personenidentifikator: keine Bekanntgabe
 Protokollierung: vollständig
@@ -675,20 +683,45 @@ B.
 
 Landeskanzlei
 
-C.
+93 - 1.9.2014
 
+14
+C.
+C.1
+C.1.1
+
+C.1.2
+
+111.11
 Gerichte
+Kantonale Gerichtsverwaltung
+Internationale Rechtshilfe
+Zugängliche Datenbestände: Niedergelassene und Aufenthalter, alle
+Religionsgemeinschaften, alle Gemeinden
+Zugänglicher Datenstand: der aktuelle
+Zugängliche Daten: Merkmale gemäss Artikel 6 Buchstaben b, e
+(ohne Aliasname und anderer Name), f, g, h (ohne Geburtsort), j, o, p,
+q, r, s und u RHG
+Kantonaler Personenidentifikator: keine Bekanntgabe
+Protokollierung: vollständig
+Kosteneinzug / Rückforderung unentgeltliche Rechtspflege
+Zugängliche Datenbestände: Niedergelassene und Aufenthalter, alle
+Religionsgemeinschaften, alle Gemeinden
+Zugängliche Datenstände: der aktuelle und die vorangegangenen
+Zugängliche Daten: Merkmale gemäss Artikel 6 Buchstaben b, e
+(ohne Aliasname und anderer Name), f, g, h (ohne Geburtsort), j, o, p,
+q, r, s und u RHG
+Kantonaler Personenidentifikator: keine Bekanntgabe
+Protokollierung: vollständig
 
 D.
 
 Basellandschaftliche Gebäudeversicherung
 
 E.
-
-Sozialversicherungsanstalt Basel-Landschaft
-
 E.1
 
+Sozialversicherungsanstalt Basel-Landschaft
 Bereich kantonale Ausgleichskasse
 Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle
 Religionsgemeinschaften, alle Gemeinden
@@ -696,18 +729,18 @@ Zugängliche Datenstände: der aktuelle und die vorangegangenen
 Zugängliche Daten: Merkmale gemäss Artikel 6 Buchstaben a, b, e
 (ohne Allianzname, Aliasname und anderer Name), f, g (nur W ohnadresse), h (nur Geburtsdatum), j, k, m, n, o, p, q, r, s, und u RHG,
 Artikel 7 RHG (nur Datum der letzten Zivilstandsänderung, Datum der
-Trennung und Haushaltsnummer) sowie § 2 Absatz 3 Buchstaben a
-und b ARG
+Trennung und Haushaltsnummer) sowie § 2 Absatz 3 Buchstaben b
+und c ARG
 Kantonaler Personenidentifikator: keine Bekanntgabe
-
-93 - 1.9.2014
-
-14
-
-111.11
 Protokollierung: vollständig
 
+15
+
+111.11
+
 E.2
+
+E.3
 
 Team kantonale Familienausgleichskasse
 Zugängliche Datenbestände: Niedergelassene, alle Religionsgemeinschaften, alle Gemeinden
@@ -716,16 +749,13 @@ Zugängliche Daten: Merkmale gemäss Artikel 6 Buchstaben a, b, e
 (ohne Allianzname, Aliasname und anderer Name), f, g (nur W ohnadresse), h (nur Geburtsdatum), j, r (nur W egzugsdatum) und u RHG
 Kantonaler Personenidentifikator: keine Bekanntgabe
 Protokollierung: vollständig
-
-E.3
-
 Bereich IV-Stelle Basel-Landschaft
 Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle
 Religionsgemeinschaften, alle Gemeinden
 Zugänglicher Datenstand: der aktuelle
 Zugängliche Daten: Merkmale gemäss Artikel 6 Buchstaben a, b, e
 (ohne Allianzname, Aliasname und anderer Name), f, g (nur W ohnadresse), h (nur Geburtsdatum), j, m, n, o, p, q, r, s, und u RHG sowie
-§ 2 Absatz 3 Buchstabe a ARG
+§ 2 Absatz 3 Buchstabe c ARG
 Kantonaler Personenidentifikator: keine Bekanntgabe
 Protokollierung: vollständig
 
@@ -745,9 +775,7 @@ H.
 
 Verwaltungen der Einwohnergemeinden
 
-bis
-
-H .
+H bis .
 
 Vewaltungen der gemeinsamen Behörden, der Kindes- und Erwachsenenschutzbehörden sowie der Zweckgemeinden der
 Einwohnergemeinden
@@ -756,9 +784,7 @@ I.
 
 Verwaltungen der Bürgergemeinden
 
-bis
-
-I .
+Ibis .
 
 Vewaltungen der Zweckverbände der Bürgergemeinden
 
@@ -766,7 +792,9 @@ J.
 
 Verwaltungen der Kirchgemeinden der Landeskirchen
 
-15
+93 - 1.9.2014
+
+16
 
 111.11
 
@@ -781,7 +809,7 @@ SGS-Nr.
 
 GS-Nr.
 
-2014.043
+2014.04
 
 Erlass-Datum
 
@@ -794,8 +822,6 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
---
+1. Juli 2014
 
 > Übersicht Systematische Gesetzessammlung BL: http://www.bl.ch/lex
-
-93 - 1.9.2014
