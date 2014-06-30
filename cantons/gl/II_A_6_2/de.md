@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "II A/6/2"
 title: "Personalverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/38182/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/38183/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7508"
 format: "pdf"
 ---
 
 II A/6/2
 Personalverordnung
-Vom 12. Dezember 2006 (Stand 1. Januar 2014)
+Vom 12. Dezember 2006 (Stand 1. Juli 2014)
 
 Der Regierungsrat,
 gestützt auf die Artikel 10, 19, 20, 24, 29 und 56 des Personalgesetzes vom
@@ -140,7 +140,8 @@ Stellenbesetzung
 
 1
 
-Bei Wiederbesetzung von Stellen ist die Notwendigkeit der Aufgaben sowie die Zweckmässigkeit der Organisation zu prüfen.
+Bei Wiederbesetzung von Stellen ist die Notwendigkeit der Aufgaben sowie
+die Zweckmässigkeit der Organisation zu prüfen.
 2
 Die Ziele und Aufgaben sowie die Befugnisse, die mit der Stelle verbunden
 sind, werden durch Gesetzgebung, Leistungsaufträge, Arbeitsprogramme
@@ -164,7 +165,7 @@ Die Ausschreibungen werden durch den Personaldienst vorgenommen.
 Die Stellenanforderungen werden so umschrieben, dass sich Frauen und
 Männer mit gleichwertigen Fähigkeiten gleichermassen angesprochen fühlen.
 4
-Die Bewerbungen gehen beim Personaldienst ein und werden an die zuständigen Stellen weitergeleitet.
+Die Bewerbungen gehen beim Personaldienst ein und werden an die zu ständigen Stellen weitergeleitet.
 2
 
 Art. 9
@@ -301,9 +302,64 @@ Geleistete Mehrstunden sind mit Freizeit von gleicher Dauer zu kompensieren. Ist
 oder nachträglich bewilligte Mehrstunden jeweils auf Jahresende eine Entschädigung beantragt werden.
 4
 Eine allfällige Entschädigung entspricht dem Stundenansatz der Einreihung
-gemäss Besoldungsverordnung1) (ohne Zuschlag); es kann auch eine Pauschalvergütung beschlossen werden.
+gemäss Besoldungsverordnung 1) (ohne Zuschlag); es kann auch eine Pauschalvergütung beschlossen werden.
 5
 Soweit die Vorschriften des Arbeitszeitreglements zu beachten sind, werden geleistete Mehrstunden dem Gleitzeitsaldo angerechnet.
+
+3a. Nebenberuf, Nebenbeschäftigung und öffentliches Amt *
+Art. 15a * Nebenberuf von Teilzeitangestellten
+1
+
+Die Mitarbeiterinnen und Mitarbeiter mit Teilzeitanstellung dürfen einen anderen Beruf oder ein Gewerbe im Rahmen des Pensums ausüben, welches
+nicht durch die Tätigkeit in der Anstellung beansprucht wird. Solche Betätigungen dürfen die Aufgabenerfüllung der Anstellung nicht beeinträchtigen.
+2
+Betätigungen gemäss Absatz 1 sind vorgängig dem oder der Vorgesetzten
+zu melden.
+
+1)
+
+GS II C/2/1, ab 1. Januar 2008 Lohnverordnung, GS II C/1/1
+
+5
+
+II A/6/2
+Art. 15b * Bezahlte Nebenbeschäftigung und öffentliches Amt
+1
+
+Nebenbeschäftigungen sind mit einer gewissen Beanspruchung verbundene Betätigungen, die auf die Ausübung in der Freizeit ausgelegt sind. Sie unterliegen als bezahlte Nebenbeschäftigung der Bewilligungspflicht gemäss
+Artikel 27 Absatz 2 des Personalgesetzes, wenn die Entschädigung dafür
+mehr als 5000 Franken pro Jahr beträgt.
+2
+Bewilligungsgesuche für eine bezahlte Nebenbeschäftigung oder die Ausübung eines öffentlichen Amtes sind vorgängig dem oder der Vorgesetzten
+zu Handen der für die personalrechtlichen Entscheide zuständigen Behörde
+einzureichen.
+3
+Die Bewilligung kann verweigert oder nur unter Auflagen erteilt werden,
+wenn eine Beeinträchtigung der Aufgabenerfüllung als möglich erscheint,
+namentlich wenn im Zusammenhang mit der fraglichen Betätigung
+a.
+die Gefahr eines Interessenkonfliktes besteht;
+b.
+bei der Ausübung der Dienstpflicht der Anschein der Befangenheit
+entstehen kann;
+c.
+Kenntnisse verwertet werden können, die der Geheimhaltungspflicht
+gemäss Artikel 26 des Personalgesetzes unterliegen;
+d.
+die Vertrauenswürdigkeit der Mitarbeiterin oder des Mitarbeiters hinsichtlich der dienstlichen Tätigkeit in Frage gestellt werden kann;
+e.
+die Leistungsfähigkeit der Mitarbeiterin oder des Mitarbeiters für die
+Anstellung beeinträchtigt werden kann.
+Art. 15c * Unbezahlte Nebenbeschäftigung
+1
+
+Nebenbeschäftigungen, die nicht der Bewilligungspflicht gemäss Artikel 27
+Absatz 2 des Personalgesetzes unterstehen, dürfen die Aufgabenerfüllung
+der Anstellung nicht beeinträchtigen.
+2
+Über solche Nebenbeschäftigungen haben die Mitarbeiterinnen und Mitarbeiter dem oder der Vorgesetzten auf Nachfrage aus begründetem Anlass
+insoweit Auskunft zu geben, als es um eine mögliche Beeinträchtigung der
+Aufgabenerfüllung geht.
 
 4. Zusätzliche Entschädigungen, Spesen
 Art. 16 *
@@ -322,6 +378,9 @@ Art. 19 *
 
 ……
 
+6
+
+II A/6/2
 Art. 20 *
 
 ……
@@ -330,13 +389,6 @@ Art. 21 *
 
 ……
 
-1)
-
-GS II C/2/1, ab 1. Januar 2008 Lohnverordnung, GS II C/1/1
-
-5
-
-II A/6/2
 5. Arbeitsverhinderung, Lohnfortzahlung
 Art. 22
 
@@ -373,9 +425,10 @@ Monats ausgerichtet.
 Bei wechselndem Beschäftigungsgrad ist für die Berechnung der in den
 letzten sechs Monaten bezogene Lohn massgebend.
 Art. 24
-1
 
 Lohnfortzahlung bei Mutterschaft
+
+1
 
 Bei Mutterschaft wird, sofern das Arbeitsverhältnis bei der Niederkunft
 noch besteht und solange es andauert, ab der Niederkunft folgender bezahlter Urlaub gewährt:
@@ -383,12 +436,12 @@ a.
 vom ersten bis zum Ende des zwölften Dienstmonats zehn Wochen;
 b.
 ab dem zweiten Dienstjahr 14 Wochen.
-2
-Für die restliche Anspruchsdauer einer Entschädigung gemäss Erwerbsersatzgesetz gelangt 80 Prozent des Gehalts zur Auszahlung.
-
-6
+7
 
 II A/6/2
+2
+
+Für die restliche Anspruchsdauer einer Entschädigung gemäss Erwerbsersatzgesetz gelangt 80 Prozent des Gehalts zur Auszahlung.
 Art. 25
 
 Lohnfortzahlung bei Militärdienst und anderweitigen Dienstpflichten
@@ -409,8 +462,7 @@ bei Beförderungsdiensten,
 2.
 bei zivilem Ersatzdienst,
 3.
-bei gleichwertigen Einsätzen im Dienste der Allgemeinheit, insbesondere bei Rettungs- und Hilfsdiensten (auch im Ausland),
-während längstens vier Wochen pro Jahr.
+bei gleichwertigen Einsätzen im Dienste der Allgemeinheit, insbesondere bei Rettungs- und Hilfsdiensten (auch im Ausland), während längstens vier Wochen pro Jahr.
 3
 Für die restliche Anspruchsdauer einer Entschädigung gemäss Erwerbsersatzgesetz gelangt 80 Prozent des Gehalts zur Auszahlung.
 
@@ -425,34 +477,37 @@ Der Ferienanspruch pro Kalenderjahr beträgt:
 a.
 bis und mit dem Kalenderjahr, in dem das 20. Lebensjahr erfüllt wird,
 25 Arbeitstage;
-b. * ab dem Kalenderjahr, in dem das 21. Lebensjahr erfüllt wird, 23 Arbeitstage1);
-c. * ab dem Kalenderjahr, in dem das 50. Lebensjahr erfüllt wird, 27 Arbeitstage;
+b. * ab dem Kalenderjahr, in dem das 21. Lebensjahr erfüllt wird, 23
+Arbeitstage1);
+c. * ab dem Kalenderjahr, in dem das 50. Lebensjahr erfüllt wird, 27
+Arbeitstage;
 d.
-ab dem Kalenderjahr, in dem das 60. Lebensjahr erfüllt wird, 30 Arbeitstage.
+ab dem Kalenderjahr, in dem das 60. Lebensjahr erfüllt wird, 30
+Arbeitstage.
 Art. 27
 
 Bezug der Ferien
 
 1
 
-Der Bezug der Ferien ist mit der vorgesetzten Stelle abzusprechen. Die Ferien sind derart anzusetzen, dass die Arbeit bzw. der Betrieb nicht beeinträchtigt wird, wobei auf die Wünsche der Mitarbeitenden nach Möglichkeit
+Der Bezug der Ferien ist mit der vorgesetzten Stelle abzusprechen. Die Fe rien sind derart anzusetzen, dass die Arbeit bzw. der Betrieb nicht beeinträchtigt wird, wobei auf die Wünsche der Mitarbeitenden nach Möglichkeit
 Rücksicht zu nehmen ist.
 2
 Die Ferien sollen vorab der Erholung dienen. Sie sind grundsätzlich in ganzen Wochen zu beziehen.
+1)
+
+8
+
+Ab 2014: 25 Arbeitstage, vgl. SBE XII/5
+
+II A/6/2
 3
+
 Die Ferien sollen im Kalenderjahr, in dem sie anfallen, bezogen werden. Ist
 dies aus zwingenden Gründen nicht möglich, können sie im Einverständnis
 mit der vorgesetzten Stelle in den ersten drei Monaten des folgenden Jahres
 nachbezogen werden.
-1)
-
-Ab 2014: 25 Arbeitstage, vgl. SBE XII/5
-
-7
-
-II A/6/2
 4
-
 Ein späterer Nachbezug ist nur ausnahmsweise und mit Einwilligung der
 folgenden Instanzen möglich:
 a.
@@ -486,11 +541,13 @@ Eine finanzielle Abgeltung der Ferien maximal im Umfang eines Jahresanspruches i
 wegen Krankheit oder Unfalls bis zum Zeitpunkt des Austritts aus dem
 Staatsdienst nicht mehr bezogen werden können. Endet das Arbeitsverhältnis infolge Todesfalles werden die Ferien nicht abgegolten.
 2
-Der Ferienanspruch ist mit der Lohnzahlung bei Krankheit oder Unfall vollumfänglich abgegolten, wenn im Anschluss an die Lohnfortzahlung das Arbeitsverhältnis aus diesen Gründen endet.
+Der Ferienanspruch ist mit der Lohnzahlung bei Krankheit oder Unfall vollumfänglich abgegolten, wenn im Anschluss an die Lohnfortzahlung das
+Arbeitsverhältnis aus diesen Gründen endet.
 Art. 30
-1
 
 Bezahlter Urlaub
+
+1
 
 Den Mitarbeiterinnen und Mitarbeitern wird in den folgenden Fällen bezahlter Urlaub gewährt:
 a.
@@ -507,18 +564,15 @@ Todesfall des Ehegatten, eines Kindes oder der Eltern:
 3 Tage
 e.
 Todesfall in der Verwandtschaft oder nahestehender Person: bis 1 Tag
-f.
-Wohnungswechsel in ungekündigtem Arbeitsverhältnis:
-1 Tag
-g.
-Ausübung öffentlicher Ämter:
-bis 10 Tage pro Jahr
-h.
-anerkannte Leiterkurse im Rahmen von «Jugend und Sport»: bis 5 Tage
-pro Jahr
-8
+9
 
 II A/6/2
+Wohnungswechsel in ungekündigtem Arbeitsverhältnis:
+1 Tag
+Ausübung öffentlicher Ämter:
+bis 10 Tage pro Jahr
+anerkannte Leiterkurse im Rahmen von «Jugend und Sport»: bis 5 Tage
+pro Jahr
 i.
 militärische Rekrutierung:
 bis 3 Tage
@@ -529,8 +583,12 @@ bis 1 Tag
 In begründeten Ausnahmefällen kann die für personalrechtliche Entscheide
 zuständige Behörde die Gewährung eines weitergehenden bezahlten Urlaubs bewilligen.
 3
-Die Gewährung eines weitergehenden bezahlten Urlaubs kann mit der Vereinbarung einer Verpflichtungsdauer gemäss Artikel 39 dieser Verordnung
+Die Gewährung eines weitergehenden bezahlten Urlaubs kann mit der Ver einbarung einer Verpflichtungsdauer gemäss Artikel 39 dieser Verordnung
 verbunden werden.
+f.
+g.
+h.
+
 Art. 31
 
 Feiertage
@@ -565,22 +623,20 @@ Personalführung
 Die Vorgesetzten nehmen ihre Führungsaufgaben im Rahmen der Personalführung wahr. Sie besitzen das dienstliche und fachliche Weisungsrecht
 gegenüber ihren Mitarbeiterinnen und Mitarbeitern.
 Art. 34
+1
 
 Mitarbeitergespräch
 
-1
-
 Das Mitarbeitergespräch dient der Standortbestimmung, der Aufgabenerfüllung, der Vereinbarung der Ziele, der Förderung der Zusammenarbeit und
 der beruflichen Entwicklung sowie der Beurteilung von Leistung und Verhalten. Bei Führungskräften ist zusätzlich die Führungsfähigkeit zu beurteilen.
-2
-Ein Mitarbeitergespräch ist vor Beendigung der Probezeit und anschliessend vor jeder individuellen Lohnänderung oder mindestens ein Mal im Jahr
-zu führen.
-
-9
+10
 
 II A/6/2
-3
+2
 
+Ein Mitarbeitergespräch ist vor Beendigung der Probezeit und anschliessend vor jeder individuellen Lohnänderung oder mindestens ein Mal im Jahr
+zu führen.
+3
 Sind Mitarbeiterinnen und Mitarbeiter mit dem Gespräch oder mit einzelnen Aussagen zu den in Absatz 1 aufgeführten Punkten nicht einverstanden,
 können sie ein Gespräch mit der nächsthöheren vorgesetzten Stelle verlangen. Für ein Vermittlungsgespräch kann der Personaldienst beigezogen werden.
 Art. 35
@@ -605,12 +661,12 @@ Bewährungsfrist
 1
 
 Die Bewährungsfrist beträgt in der Regel drei bis sechs Monate.
+2
 Bewährungsfrist, Zielsetzung und zu treffende Massnahmen sind der
 betroffenen Person schriftlich mitzuteilen.
 3
 Nach Ablauf der Bewährungsfrist ist in einem neuerlichen Mitarbeitergespräch festzuhalten, ob der Arbeitsvertrag fortgesetzt oder eine Beendigung
 beantragt wird.
-2
 
 7a. Konflikte am Arbeitsplatz und Missstände in der Verwaltung *
 Art. 36a * Anlauf- und Meldestelle
@@ -626,17 +682,18 @@ dem Departement Finanzen und Gesundheit zugeordnet.
 Sie erfüllt ihre Funktionen namentlich durch Beratung und Abgabe von
 Empfehlungen. Nicht in ihren Zuständigkeitsbereich fällt die Vornahme von
 tatsächlichen Abklärungen in der Verwaltung.
+
+11
+
+II A/6/2
 4
+
 Die Aufgaben werden auf der Grundlage einer Leistungsvereinbarung von
 einer durch den Regierungsrat bezeichneten Person wahrgenommen, die
 nicht in einem Anstellungsverhältnis zum Kanton steht. Sie führt die Mandate persönlich; vorbehalten bleibt die vom Regierungsrat bezeichnete Stellvertretung. Sie untersteht dem Amtsgeheimnis gemäss Artikel 320 des
 Schweizerischen Strafgesetzbuches.
-10
-
-II A/6/2
 5
-
-Die Anlauf- und Meldestelle erstattet dem Regierungsrat unter Berücksich tigung der Vertraulichkeit jährlich Bericht über ihre Tätigkeit.
+Die Anlauf- und Meldestelle erstattet dem Regierungsrat unter Berücksichtigung der Vertraulichkeit jährlich Bericht über ihre Tätigkeit.
 Art. 36b * Unterbreitung von Konflikten am Arbeitsplatz (Anlaufstelle)
 1
 
@@ -669,15 +726,15 @@ auf entsprechende Meldungen nicht angemessen reagiert haben.
 2
 Ein Missstand liegt namentlich vor, wenn im Rahmen der Amtsausübung
 gesetzliche Vorgaben systematisch missachtet, in unberechtigter Weise private Interessen verfolgt oder vorgeschriebene Sicherheits- oder Kontrollmechanismen nicht eingehalten werden.
-3
-Die Meldestelle behandelt die Meldungen vertraulich. Sie gibt den Namen
-der meldenden Person ohne deren Einverständnis nicht bekannt. Vorbehalten bleibt die Bekanntgabe zuhanden der vorgesetzten Stelle bei offensichtlich missbräuchlichen Meldungen.
 
-11
+12
 
 II A/6/2
-4
+3
 
+Die Meldestelle behandelt die Meldungen vertraulich. Sie gibt den Namen
+der meldenden Person ohne deren Einverständnis nicht bekannt. Vorbehalten bleibt die Bekanntgabe zuhanden der vorgesetzten Stelle bei offensichtlich missbräuchlichen Meldungen.
+4
 Die Meldestelle würdigt die Meldung zuhanden der zuständigen Stellen,
 wenn ihr eine Abklärung als nötig erscheint. Auf Wunsch der zuständigen
 Stellen begleitet sie die weiteren Abklärungen beratend. Sie informiert Mitarbeitende, welche eine namentlich bezeichnete Meldung erstattet haben,
@@ -714,9 +771,11 @@ Kostenübernahme
 Die Höhe der Kostenbeteiligung (Kurskosten, Kosten für Reise, Verpflegung und Unterkunft) richtet sich nach dem Interesse des Arbeitgebers an
 der Weiterbildung der Mitarbeiterin oder des Mitarbeiters. Folgende Interessengrade sind zu unterscheiden:
 a.
-Interessengrad 1: Weiterbildung im überwiegenden Interesse des Arbeitgebers;
+Interessengrad 1: Weiterbildung im überwiegenden Interesse des
+Arbeitgebers;
 b.
-Interessengrad 2: Weiterbildung im beiderseitigen Interesse von Arbeitgeber und Mitarbeiterin oder Mitarbeiter;
+Interessengrad 2: Weiterbildung im beiderseitigen Interesse von
+Arbeitgeber und Mitarbeiterin oder Mitarbeiter;
 c.
 Interessengrad 3: Weiterbildung im vorwiegenden oder ausschliesslich
 privaten Interesse der Mitarbeiterin oder des Mitarbeiters.
@@ -724,6 +783,20 @@ privaten Interesse der Mitarbeiterin oder des Mitarbeiters.
 Die Übernahme der Kosten wird nach folgendem Schema berechnet:
 Kosten
 Kurskosten
+
+Interessengrad 1
+bis zu 100%
+
+Interessengrad 2
+bis zu 50%
+
+Interessengrad 3
+-
+
+13
+
+II A/6/2
+Kosten
 Kosten für Reise,
 Verpflegung und
 Unterkunft
@@ -732,10 +805,8 @@ Lohnzahlung
 
 Interessengrad 1
 bis zu 100%
-bis zu 100%
 
 Interessengrad 2
-bis zu 50%
 bis zu 50%
 
 Interessengrad 3
@@ -748,12 +819,7 @@ bis zu 50%
 unbezahlter Urlaub
 
 Es können nur effektiv angefallene Kosten verrechnet werden.
-
-12
-
-II A/6/2
 4
-
 Allfällige Kosten für Reise, Verpflegung und Unterkunft sind der Linie, die
 Kurskosten dem Personaldienst in Rechnung zu stellen.
 Art. 39
@@ -762,7 +828,8 @@ Verpflichtungsdauer
 
 1
 
-Bei einem Kostenbeitrag des Arbeitgebers (für Kurskosten, Kosten für Reise, Verpflegung und Unterkunft sowie Lohnanteil für die entgangene Arbeitszeit) von mehr als 5000 Franken beträgt die Verpflichtungsdauer nach
+Bei einem Kostenbeitrag des Arbeitgebers (für Kurskosten, Kosten für Reise, Verpflegung und Unterkunft sowie Lohnanteil für die entgangene
+Arbeitszeit) von mehr als 5000 Franken beträgt die Verpflichtungsdauer nach
 Abschluss der Ausbildung zwei Jahre. Bei einem Kostenbeitrag des Arbeitgebers von mehr als 30 000 Franken beträgt die Verpflichtungsdauer drei
 Jahre. *
 2
@@ -797,12 +864,15 @@ Die Rückzahlung kann mit Lohnguthaben verrechnet werden.
 
 9. Beendigung der Arbeitsverhältnisse
 Art. 42
+1
 
 Beendigung
 
-1
-
 Wird die Beendigung eines Arbeitsverhältnisses verfügt, ist der Mitarbeiterin oder dem Mitarbeiter vorgängig das rechtliche Gehör zu gewähren.
+
+14
+
+II A/6/2
 Art. 43
 
 Kündigungsfristen und -termine
@@ -812,12 +882,7 @@ Kündigungsfristen und -termine
 Ein befristetes Arbeitsverhältnis kann vorzeitig auf jedes Monatsende, unter Einhaltung einer einmonatigen Kündigungsfrist, beendet werden, soweit
 im Arbeitsvertrag nicht vereinbart worden ist, dass es vor Ablauf der Dauer
 nur aus wichtigen Gründen fristlos gekündigt werden kann.
-
-13
-
-II A/6/2
 2
-
 Bei Invalidität endet das Arbeitsverhältnis ohne Kündigung im Ausmass in
 dem die Voraussetzungen für eine Invalidenrente (Rentenverfügung) erfüllt
 sind.
@@ -862,7 +927,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
-14
+15
 
 II A/6/2
 
@@ -1057,7 +1122,47 @@ eingefügt
 
 SBE 2013 34
 
-15
+20.05.2014
+
+01.07.2014
+
+Titel 3a.
+
+eingefügt
+
+SBE 2014 19
+
+20.05.2014
+
+01.07.2014
+
+Art. 15a
+
+eingefügt
+
+SBE 2014 19
+
+20.05.2014
+
+01.07.2014
+
+Art. 15b
+
+eingefügt
+
+SBE 2014 19
+
+20.05.2014
+
+01.07.2014
+
+Art. 15c
+
+eingefügt
+
+SBE 2014 19
+
+16
 
 II A/6/2
 
@@ -1091,6 +1196,46 @@ Art. 9 Abs. 2
 geändert
 
 SBE XI/8 516
+
+Titel 3a.
+
+20.05.2014
+
+01.07.2014
+
+eingefügt
+
+SBE 2014 19
+
+Art. 15a
+
+20.05.2014
+
+01.07.2014
+
+eingefügt
+
+SBE 2014 19
+
+Art. 15b
+
+20.05.2014
+
+01.07.2014
+
+eingefügt
+
+SBE 2014 19
+
+Art. 15c
+
+20.05.2014
+
+01.07.2014
+
+eingefügt
+
+SBE 2014 19
 
 Art. 16
 
@@ -1252,4 +1397,4 @@ geändert
 
 SBE XII/5
 
-16
+17
