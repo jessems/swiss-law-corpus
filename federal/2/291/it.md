@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
 title: "Legge federale del 18 dicembre 1987 sul diritto internazionale privato (LDIP)"
 short: "LDIP"
 lang: "it"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1776_1776_1776-20130701-it-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1776_1776_1776-20140701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul diritto internazionale privato
 291
 
 (LDIP)
-del 18 dicembre 1987 (Stato 1° luglio 2013)
+del 18 dicembre 1987 (Stato 1° luglio 2014)
 
 L’Assemblea federale della Confederazione Svizzera,
 data la competenza della Confederazione in materia di politica estera1,
@@ -126,9 +126,9 @@ Nelle controversie patrimoniali, l’incondizionata costituzione in giudizio del
 sempreché quest’ultimo non possa declinare la propria competenza
 giusta l’articolo 5 capoverso 3.
 
-291
+Diritto internazionale privato. LF
 
-LF
+291
 
 Art. 7
 VI. Patto
@@ -274,9 +274,9 @@ della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435)
 Introdotto dal n. II 18 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore
 dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
-291
+Diritto internazionale privato. LF
 
-LF
+291
 
 3 I tribunali e le autorità svizzeri possono stilare documenti secondo le
 
@@ -410,9 +410,9 @@ persone fisiche
 
 6
 
-291
+Diritto internazionale privato. LF
 
-LF
+291
 
 b.
 
@@ -555,9 +555,9 @@ RS 0.142.40
 2876, 1995 146 n. II 1 4356, 1997 2372 2394, 1998 1582. RU 1999 2262 art. 120 lett. a].
 Vedi ora la L del 26 giu. 1998 (RS 142.31).
 
-291
+Diritto internazionale privato. LF
 
-LF
+291
 
 Art. 27
 3. Motivi di
@@ -690,9 +690,9 @@ agire
 La capacità di agire è regolata dal diritto del domicilio. Il cambiamento
 di domicilio non tange, acquisita che sia, la capacità di agire.
 
-291
+Diritto internazionale privato. LF
 
-LF
+291
 
 Art. 36
 2. Protezione del
@@ -831,9 +831,9 @@ Nuovo testo giusta il n. 3 dell’all. della LF del 26 giu. 1998, in vigore dal 
 Introdotto dal n. 17 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
 in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 
-291
+Diritto internazionale privato. LF
 
-LF
+291
 
 Art. 45a26
 IV. Nullità del
@@ -970,9 +970,9 @@ riore alla celebrazione del matrimonio, è retroattivamente efficace,
 
 RS 0.211.213.01
 
-291
+Diritto internazionale privato. LF
 
-LF
+291
 
 salvo diversa pattuizione delle parti, dal momento della celebrazione
 del matrimonio.
@@ -1115,9 +1115,9 @@ loro è domiciliato in Svizzera, si applica il loro diritto nazionale comune.
 
 16
 
-291
+Diritto internazionale privato. LF
 
-LF
+291
 
 3 Ove il diritto nazionale straniero comune non ammetta il divorzio o
 
@@ -1148,7 +1148,9 @@ accessori
 
 1 I tribunali svizzeri competenti per le azioni di divorzio o separazione
 
-sono competenti anche a regolare gli effetti accessori.
+sono competenti anche a regolare gli effetti accessori. Sono fatte salve
+le disposizioni della presente legge concernenti la protezione dei
+minori (art. 85).28
 2 Gli effetti accessori del divorzio o della separazione sono regolati dal
 
 diritto applicabile al divorzio o alla separazione. Sono fatte salve le
@@ -1170,8 +1172,11 @@ presente legge concernenti la protezione dei minori (art. 85).
 2 Il completamento o la modificazione di una sentenza di divorzio o
 
 separazione è regolato dal diritto applicabile al divorzio o alla separazione. Sono fatte salve le disposizioni della presente legge concernenti il nome (art. 37 a 40), l’obbligo di mantenimento dei coniugi
-(art. 49), il regime dei beni (art. 52 a 57), gli effetti della filiazione
-(art. 82 e 83) e la protezione dei minori (art. 85).
+
+28
+
+Nuovo testo giusta il n. 3 dell’all. alla LF del 21 giu. 2013 (Autorità parentale), in vigore
+dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
 
 17
 
@@ -1179,6 +1184,8 @@ separazione è regolato dal diritto applicabile al divorzio o alla separazione. 
 
 Diritto internazionale privato
 
+(art. 49), il regime dei beni (art. 52 a 57), gli effetti della filiazione
+(art. 82 e 83) e la protezione dei minori (art. 85).
 Art. 65
 VI. Decisioni
 straniere
@@ -1209,8 +1216,8 @@ c.
 il coniuge convenuto è d’accordo con il riconoscimento della
 decisione in Svizzera.
 
-Capitolo 3a:28 Unione domestica registrata
-Art. 65a29
+Capitolo 3a:29 Unione domestica registrata
+Art. 65a30
 I. Applicazione
 del capitolo 3
 
@@ -1231,28 +1238,28 @@ Art. 65c
 III. Diritto
 applicabile
 
+29
+30
+
+18
+
 1 Se il diritto applicabile in virtù delle disposizioni del capitolo 3 non
 
 prevede norme concernenti l’unione domestica registrata, si applica il
 diritto svizzero; è fatto salvo l’articolo 49.
-2 Oltre ai diritti richiamati nell’articolo 52 capoverso 2, i partner possono
-
-scegliere il diritto dello Stato in cui è stata registrata l’unione domestica.
-
-28
-29
-
-18
 
 Introdotto dal n. 17 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
 in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 Nuovo testo giusta il n. I 5 della LF del 15 giu. 2012 sulle misure contro i matrimoni
 forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
 
+Diritto internazionale privato. LF
+
 291
 
-LF
+2 Oltre ai diritti richiamati nell’articolo 52 capoverso 2, i partner possono
 
+scegliere il diritto dello Stato in cui è stata registrata l’unione domestica.
 Art. 65d
 IV. Decisioni o
 provvedimenti
@@ -1313,10 +1320,6 @@ determinante
 1 Il momento della nascita del figlio determina il diritto applicabile al
 
 sorgere, all’accertamento e alla contestazione della filiazione.
-2 Per l’accertamento o la contestazione giudiziale della filiazione, il
-
-momento determinante è tuttavia quello in cui l’azione è proposta,
-sempreché un interesse preponderante del figlio lo richieda.
 
 19
 
@@ -1324,6 +1327,10 @@ sempreché un interesse preponderante del figlio lo richieda.
 
 Diritto internazionale privato
 
+2 Per l’accertamento o la contestazione giudiziale della filiazione, il
+
+momento determinante è tuttavia quello in cui l’azione è proposta,
+sempreché un interesse preponderante del figlio lo richieda.
 Art. 70
 III. Decisioni
 straniere
@@ -1375,16 +1382,17 @@ giusta il diritto del domicilio o il diritto nazionale di un genitore.
 
 sono riconosciute in Svizzera se pronunciate in uno Stato di cui al
 capoverso 1.
-Art. 74
-IV. Legittimazione
 
 20
 
-L’articolo 73 si applica per analogia al riconoscimento di una legittimazione avvenuta all’estero.
+Diritto internazionale privato. LF
 
 291
 
-LF
+Art. 74
+IV. Legittimazione
+
+L’articolo 73 si applica per analogia al riconoscimento di una legittimazione avvenuta all’estero.
 
 Sezione 3: Adozione
 Art. 75
@@ -1433,14 +1441,15 @@ nello Stato di domicilio o di origine dell’adottante o dei coniugi adottanti.
 2 Le adozioni straniere o atti analoghi esteri che hanno effetti essen-
 
 zialmente divergenti dal rapporto di filiazione nel senso del diritto
-svizzero sono riconosciuti in Svizzera soltanto con gli effetti conferiti
-loro nello Stato in cui sono avvenuti.
 
 21
 
 291
 
 Diritto internazionale privato
+
+svizzero sono riconosciuti in Svizzera soltanto con gli effetti conferiti
+loro nello Stato in cui sono avvenuti.
 
 Sezione 4: Effetti della filiazione
 Art. 79
@@ -1497,21 +1506,16 @@ Art. 83
 2. Obbligo di
 mantenimento
 
-30
-
 22
 
-1 L’obbligo di mantenimento tra genitori e figlio è regolato dalla con-
-
-venzione dell’Aia del 2 ottobre 197330 sulla legge applicabile alle
-obbligazioni alimentari.
-
-RS 0.211.213.01
+Diritto internazionale privato. LF
 
 291
 
-LF
+1 L’obbligo di mantenimento tra genitori e figlio è regolato dalla con-
 
+venzione dell’Aia del 2 ottobre 197331 sulla legge applicabile alle
+obbligazioni alimentari.
 2 In quanto non disciplini le pretese della madre per il mantenimento e
 
 per il rimborso delle spese insorte con il parto, la convenzione si
@@ -1532,33 +1536,31 @@ nome (art. 39), la protezione dei minori (art. 85) e il diritto successorio
 
 Capitolo 5:
 Tutela, protezione degli adulti e altri provvedimenti
-protettivi31
-Art. 8532
+protettivi32
+Art. 8533
 1 In materia di protezione dei minori, la competenza dei tribunali o
 
 delle autorità svizzeri, il diritto applicabile, il riconoscimento e
 l’esecuzione di decisioni o provvedimenti stranieri sono regolati dalla
-Convenzione dell’Aia del 19 ottobre 199633 sulla competenza, la legge
+Convenzione dell’Aia del 19 ottobre 199634 sulla competenza, la legge
 applicabile, il riconoscimento, l’esecuzione e la cooperazione in materia di responsabilità genitoriale e di misure di protezione dei minori.
 2 In materia di protezione degli adulti, la competenza dei tribunali o
 
 delle autorità svizzeri, il diritto applicabile, il riconoscimento e
 l’esecuzione di decisioni o provvedimenti stranieri sono regolati dalla
-Convenzione dell’Aia del 13 gennaio 200034 sulla protezione internazionale degli adulti.
+Convenzione dell’Aia del 13 gennaio 200035 sulla protezione internazionale degli adulti.
 3 I tribunali o le autorità svizzeri sono inoltre competenti se lo esige la
 
 protezione di una persona o dei suoi beni.
-4 I provvedimenti adottati in uno Stato che non è parte alle Convenzio-
-
-ni menzionate nei capoversi 1 e 2 sono riconosciuti se sono stati adottati o riconosciuti nello Stato di dimora abituale del minore o
-dell’adulto.
 31
-
 32
 
 33
-34
 
+34
+35
+
+RS 0.211.213.01
 Nuovo testo giusta il n. 13 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti,
 diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
 FF 2006 6391).
@@ -1573,6 +1575,11 @@ RS 0.211.232.1
 291
 
 Diritto internazionale privato
+
+4 I provvedimenti adottati in uno Stato che non è parte alle Convenzio-
+
+ni menzionate nei capoversi 1 e 2 sono riconosciuti se sono stati adottati o sono riconosciuti nello Stato di dimora abituale del minore o
+dell’adulto.36
 
 Capitolo 6: Diritto successorio
 Art. 86
@@ -1617,9 +1624,21 @@ Art. 89
 4. Provvedimenti
 conservativi
 
+36
+
+24
+
 Se l’ereditando con ultimo domicilio all’estero lascia beni in Svizzera,
 le autorità svizzere del luogo di situazione ordinano i necessari provvedimenti d’urgenza a loro tutela.
 
+Nuovo testo giusta il n. 3 dell’all. alla LF del 21 giu. 2013 (Autorità parentale), in vigore
+dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+
+Diritto internazionale privato. LF
+
+291
+
+Art. 90
 II. Diritto
 applicabile
 1. Ultimo
@@ -1628,27 +1647,18 @@ Svizzera
 
 1 La successione di una persona con ultimo domicilio in Svizzera è
 
-Art. 90
-
-24
-
-regolata dal diritto svizzero.
-2 Tuttavia, lo straniero può, per testamento o contratto successorio,
-
-sottoporre la successione ad uno dei suoi diritti nazionali. Tale sua
-disposizione è inefficace se, al momento della morte, non era più cittadino di quello Stato o se è divenuto cittadino svizzero.
-
-291
-
-LF
-
-Art. 91
 2. Ultimo
 domicilio
 all’estero
 
 1 La successione di una persona con ultimo domicilio all’estero è rego-
 
+regolata dal diritto svizzero.
+2 Tuttavia, lo straniero può, per testamento o contratto successorio,
+
+sottoporre la successione ad uno dei suoi diritti nazionali. Tale sua
+disposizione è inefficace se, al momento della morte, non era più cittadino di quello Stato o se è divenuto cittadino svizzero.
+Art. 91
 lata dal diritto richiamato dalle norme di diritto internazionale privato
 dello Stato di domicilio.
 2 In quanto i tribunali o le autorità svizzeri del luogo di origine siano
@@ -1681,7 +1691,7 @@ Art. 93
 
 1 La forma del testamento è regolata dalla convenzione dell’Aia del
 
-5 ottobre 196135 sui conflitti di leggi relativi alla forma delle disposizioni testamentarie.
+5 ottobre 196137 sui conflitti di leggi relativi alla forma delle disposizioni testamentarie.
 2 La convenzione si applica per analogia anche alla forma di altre
 
 disposizioni a causa di morte.
@@ -1689,27 +1699,10 @@ Art. 94
 5. Capacità di
 disporre
 
+37
+
 Una persona può disporre a causa di morte se, al momento della disposizione, ne ha la capacità giusta il diritto del domicilio o della dimora
 abituale o giusta un suo diritto nazionale.
-
-6. Contratti
-successori e
-disposizioni
-reciproche
-a causa di morte
-
-1 Il contratto successorio è regolato dal diritto del domicilio del dispo-
-
-Art. 95
-nente al momento della stipulazione.
-2 Se il disponente sottopone contrattualmente l’intera successione al
-
-suo diritto nazionale, quest’ultimo surroga quello domiciliare.
-3 Le disposizioni reciproche a causa di morte devono corrispondere al
-
-diritto del domicilio di ciascun disponente ovvero al diritto nazionale
-comune da loro scelto.
-35
 
 RS 0.211.312.1
 
@@ -1719,6 +1712,23 @@ RS 0.211.312.1
 
 Diritto internazionale privato
 
+Art. 95
+6. Contratti
+successori e
+disposizioni
+reciproche
+a causa di morte
+
+1 Il contratto successorio è regolato dal diritto del domicilio del dispo-
+
+nente al momento della stipulazione.
+2 Se il disponente sottopone contrattualmente l’intera successione al
+
+suo diritto nazionale, quest’ultimo surroga quello domiciliare.
+3 Le disposizioni reciproche a causa di morte devono corrispondere al
+
+diritto del domicilio di ciascun disponente ovvero al diritto nazionale
+comune da loro scelto.
 4 Sono fatte salve le disposizioni della presente legge sulla forma e
 
 sulla capacità di disporre (art. 93 e 94).
@@ -1765,39 +1775,30 @@ Art. 98
 
 tribunali svizzeri del domicilio o, in mancanza di domicilio, della
 dimora abituale del convenuto.
-2 Sono inoltre competenti i tribunali svizzeri del luogo di situazione
-
-della cosa.36
-Art. 98a37
-3. Beni culturali
-
-36
-37
-38
 
 26
 
-Per le azioni di rimpatrio di beni culturali secondo l’articolo 9 della
-legge del 20 giugno 200338 sul trasferimento dei beni culturali è com-
-
-Nuovo testo giusta l’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione
-della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
-Introdotto dall’art. 32 n. 3 della L del 20 giu. 2003 sul trasferimento dei beni culturali,
-in vigore dal 1° giu. 2005 (RU 2005 1869; FF 2002 457).
-RS 444.1
+Diritto internazionale privato. LF
 
 291
 
-LF
+2 Sono inoltre competenti i tribunali svizzeri del luogo di situazione
 
-petente il giudice del domicilio o della sede del convenuto o il giudice
+della cosa.38
+Art. 98a39
+3. Beni culturali
+
+Per le azioni di rimpatrio di beni culturali secondo l’articolo 9 della
+legge del 20 giugno 200340 sul trasferimento dei beni culturali è competente il giudice del domicilio o della sede del convenuto o il giudice
 del luogo di situazione dei beni.
-Art. 99
+
 II. Diritto
 applicabile
 1. Fondi
 
 1 I diritti reali su fondi sono regolati dal diritto del luogo di situazione.
+
+Art. 99
 2 Per le pretese derivanti da immissioni da un fondo si applicano le
 
 disposizioni della presente legge sugli atti illeciti (art. 138).
@@ -1833,6 +1834,23 @@ conforme alle esigenze del diritto svizzero.
 3 L’esistenza di una siffatta riserva non è opponibile al terzo di buona
 
 fede.
+
+38
+39
+40
+
+Nuovo testo giusta l’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione
+della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
+Introdotto dall’art. 32 n. 3 della L del 20 giu. 2003 sul trasferimento dei beni culturali,
+in vigore dal 1° giu. 2005 (RU 2005 1869; FF 2002 457).
+RS 444.1
+
+27
+
+291
+
+Diritto internazionale privato
+
 Art. 103
 d. Riserva della
 proprietà su cose
@@ -1840,6 +1858,7 @@ esportate
 
 La riserva della proprietà su una cosa mobile destinata all’esportazione
 è regolata dal diritto dello Stato di destinazione.
+Art. 104
 
 e. Scelta del
 diritto
@@ -1847,15 +1866,8 @@ applicabile
 
 1 Le parti possono sottoporre l’acquisto e la perdita di diritti reali su
 
-Art. 104
 cose mobili al diritto dello Stato di partenza o dello Stato di destinazione ovvero al diritto regolatore del negozio giuridico di base.
 2 La scelta del diritto applicabile non è opponibile ai terzi.
-
-27
-
-291
-
-Diritto internazionale privato
 
 Art. 105
 3. Norme
@@ -1911,6 +1923,12 @@ nello Stato di situazione dei fondi.
 2 Le decisioni straniere concernenti diritti reali su cose mobili sono
 
 riconosciute in Svizzera se pronunciate:
+28
+
+Diritto internazionale privato. LF
+
+291
+
 a.
 
 nello Stato di domicilio del convenuto;
@@ -1920,28 +1938,16 @@ b.
 nello Stato di situazione della cosa, sempreché il convenuto vi
 dimori abitualmente.
 
-c.39 …
+c.41 …
 
-39
-
-28
-
-Abrogata dall’art. 2 del DF del 3 ott. 2008 che approva e traspone nel diritto svizzero la
-Conv. dell’Aia sulla L applicabile ad alcuni diritti su strumenti finanziari detenuti presso
-un intermediario, con effetto dal 1° gen. 2010 (RU 2009 6579; FF 2006 8533).
-
-291
-
-LF
-
-Capitolo 7a:40
+Capitolo 7a:42
 Strumenti finanziari detenuti presso un intermediario
 Art. 108a
 I. Definizione
 
 Per strumenti finanziari detenuti presso un intermediario finanziario si
 intendono quelli ai sensi della Convenzione dell’Aia del 5 luglio
-200641 sulla legge applicabile ad alcuni diritti su strumenti finanziari
+200643 sulla legge applicabile ad alcuni diritti su strumenti finanziari
 detenuti presso un intermediario.
 Art. 108b
 
@@ -1960,7 +1966,7 @@ III. Diritto
 applicabile
 
 Agli strumenti finanziari detenuti presso un intermediario finanziario
-si applica la Convenzione dell’Aia del 5 luglio 200642 sulla legge
+si applica la Convenzione dell’Aia del 5 luglio 200644 sulla legge
 applicabile ad alcuni diritti su strumenti finanziari detenuti presso un
 intermediario.
 Art. 108d
@@ -1968,23 +1974,19 @@ Art. 108d
 IV. Decisioni
 straniere
 
-40
-
 41
+
 42
+
+43
+44
 
 Le decisioni straniere in materia di strumenti finanziari detenuti presso
 un intermediario finanziario sono riconosciute in Svizzera se pronunciate:
-a.
 
-nello Stato in cui il convenuto era domiciliato o dimorava abitualmente; o
-
-b.
-
-nello Stato in cui il convenuto aveva la stabile organizzazione,
-qualora concernano le pretese derivanti dalla gestione di tale
-organizzazione.
-
+Abrogata dall’art. 2 del DF del 3 ott. 2008 che approva e traspone nel diritto svizzero la
+Conv. dell’Aia sulla L applicabile ad alcuni diritti su strumenti finanziari detenuti presso
+un intermediario, con effetto dal 1° gen. 2010 (RU 2009 6579; FF 2006 8533).
 Introdotto dall’art. 2 del DF del 3 ott. 2008 che approva e traspone nel diritto svizzero la
 Conv. dell’Aia sulla L applicabile ad alcuni diritti su strumenti finanziari detenuti presso
 un intermediario, in vigore dal 1° gen. 2010 (RU 2009 6579; FF 2006 8533).
@@ -1997,8 +1999,18 @@ All. 2 qui appresso
 
 Diritto internazionale privato
 
+a.
+
+nello Stato in cui il convenuto era domiciliato o dimorava abitualmente; o
+
+b.
+
+nello Stato in cui il convenuto aveva la stabile organizzazione,
+qualora concernano le pretese derivanti dalla gestione di tale
+organizzazione.
+
 Capitolo 8: Diritti immateriali
-Art. 10943
+Art. 10945
 I. Competenza
 
 1 Per le azioni concernenti la validità o l’iscrizione di diritti immateria-
@@ -2012,7 +2024,7 @@ sede dell’autorità svizzera del registro.
 competenti i tribunali svizzeri del domicilio del convenuto o, in mancanza di domicilio, quelli del luogo di dimora abituale del convenuto.
 Inoltre sono competenti i tribunali svizzeri del luogo dell’atto o
 dell’evento e, per le azioni concernenti l’attività di una stabile organizzazione in Svizzera, i tribunali della sede di tale organizzazione.
-3 …44
+3 …46
 
 Art. 110
 II. Diritto
@@ -2037,48 +2049,45 @@ straniere
 sciute in Svizzera se pronunciate:
 a.
 
+45
+46
+
+30
+
 nello Stato di domicilio del convenuto; o
+
+Nuovo testo giusta il n. 5 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2551; FF 2006 1).
+Abrogato dall’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della
+Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
+
+Diritto internazionale privato. LF
 
 b.
 
+291
+
 nel luogo dell’atto o dell’evento, sempre che il convenuto non
-fosse domiciliato in Svizzera.45
+fosse domiciliato in Svizzera.47
 
 2 Le decisioni straniere concernenti la validità o l’iscrizione di diritti
 
 immateriali sono riconosciute soltanto se sono state pronunciate o
 vengano riconosciute nello Stato per il quale è chiesta la protezione.
 
-43
-44
-45
-
-30
-
-Nuovo testo giusta il n. 5 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551; FF 2006 1).
-Abrogato dall’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della
-Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
-Nuovo testo giusta il n. 5 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551; FF 2006 1).
-
-291
-
-LF
-
 Capitolo 9: Diritto delle obbligazioni
 Sezione 1: Contratti
 Art. 112
 I. Competenza
 1. Domicilio e
-stabile organizzazione46
+stabile organizzazione48
 
 1 Per le azioni derivanti da contratto sono competenti i tribunali svizzeri del domicilio o, in mancanza di domicilio, della dimora abituale
 del convenuto.
 2 Per le azioni fondate sull’attività di una stabile organizzazione in
 
 Svizzera sono inoltre competenti i tribunali del luogo dell’organizzazione medesima.
-Art. 11347
+Art. 11349
 2. Luogo di
 adempimento
 
@@ -2105,6 +2114,24 @@ del domicilio o, in mancanza di domicilio, della dimora abituale del fornitore.
 2 Il consumatore non può rinunciare a priori al foro del suo domicilio o
 
 della sua dimora abituale.
+
+47
+48
+49
+
+Nuovo testo giusta il n. 5 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2551; FF 2006 1).
+Nuovo testo giusta l’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione
+della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
+Nuovo testo giusta l’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione
+della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
+
+31
+
+291
+
+Diritto internazionale privato
+
 Art. 115
 4. Contratti di
 lavoro
@@ -2117,23 +2144,8 @@ bunali svizzeri del domicilio del convenuto o del luogo in cui il lavoratore com
 
 bili alla prestazione lavorativa sono inoltre competenti i tribunali
 svizzeri del luogo in cui il lavoratore è stato distaccato per un periodo
-
-46
-47
-
-Nuovo testo giusta l’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione
-della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
-Nuovo testo giusta l’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione
-della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
-
-31
-
-291
-
-Diritto internazionale privato
-
 di tempo limitato e per svolgere tutta o una parte del suo lavoro
-all’estero.48
+all’estero.50
 Art. 116
 II. Diritto
 applicabile
@@ -2164,6 +2176,10 @@ cui la parte che deve eseguire la prestazione caratteristica ha la dimora
 abituale o, se ha concluso il contratto in base a un’attività professionale o commerciale, in cui ha la stabile organizzazione.
 3 È segnatamente prestazione caratteristica:
 
+50
+
+32
+
 a.
 
 nei contratti di alienazione, la prestazione dell’alienante;
@@ -2186,6 +2202,13 @@ e.
 
 nei contratti di garanzia o fideiussione, la prestazione del garante o fideiussore.
 
+Introdotto dal n. 1 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera,
+in vigore dal 1° giu. 2004 (RU 2003 1370; FF 1999 5092).
+
+Diritto internazionale privato. LF
+
+291
+
 Art. 118
 2. In particolare
 a. Compravendita di cose
@@ -2193,23 +2216,10 @@ mobili corporee
 
 1 La compravendita di cose mobili corporee è regolata dalla conven-
 
-zione dell’Aia del 15 giugno 195549 concernente la legge applicabile ai
+zione dell’Aia del 15 giugno 195551 concernente la legge applicabile ai
 contratti di compravendita a carattere internazionale di cose mobili
 corporee.
 2 È fatto salvo l’articolo 120.
-
-48
-49
-
-32
-
-Introdotto dal n. 1 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera,
-in vigore dal 1° giu. 2004 (RU 2003 1370; FF 1999 5092).
-RS 0.221.211.4
-
-291
-
-LF
 
 Art. 119
 b. Fondi
@@ -2262,6 +2272,17 @@ o, in subordine, di domicilio o di dimora abituale del datore di lavoro.
 
 di dimora abituale del lavoratore ovvero della stabile organizzazione,
 di domicilio o di dimora abituale del datore di lavoro.
+
+51
+
+RS 0.221.211.4
+
+33
+
+291
+
+Diritto internazionale privato
+
 Art. 122
 e. Contratti
 concernenti
@@ -2276,13 +2297,6 @@ dello Stato di dimora abituale di colui che trasferisce il diritto immateriale o
 
 immateriali creati dal lavoratore nell’ambito stipulato nel contratto di
 lavoro sono regolati dal diritto applicabile al contratto di lavoro.
-
-33
-
-291
-
-Diritto internazionale privato
-
 Art. 123
 3. Disposizioni
 comuni
@@ -2292,12 +2306,12 @@ una proposta
 La parte che non risponde a una proposta di concludere un contratto
 può, per gli effetti del suo silenzio, appellarsi al diritto dello Stato dove
 dimora abitualmente.
-Art. 124
 
 b. Forma
 
 1 Il contratto è formalmente valido se conforme al diritto che gli è
 
+Art. 124
 applicabile o al diritto del luogo di stipulazione.
 2 Se, al momento della stipulazione, le parti si trovano in diversi Stati,
 
@@ -2332,29 +2346,23 @@ stabile organizzazione è quello di sede del rappresentato.
 4 Il diritto applicabile secondo il capoverso 2 regola anche il rapporto
 
 tra il rappresentante non autorizzato ed il terzo.
-
-Sezione 2: Indebito arricchimento
-Art. 12750
-I. Competenza
-
-50
-
 34
 
-Per le azioni derivanti da indebito arricchimento sono competenti i
-tribunali svizzeri del domicilio o, in mancanza di domicilio, della
-
-Nuovo testo giusta il n. 5 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551; FF 2006 1).
+Diritto internazionale privato. LF
 
 291
 
-LF
+Sezione 2: Indebito arricchimento
+Art. 12752
+I. Competenza
 
+Per le azioni derivanti da indebito arricchimento sono competenti i
+tribunali svizzeri del domicilio o, in mancanza di domicilio, della
 dimora abituale del convenuto. Inoltre, per le azioni concernenti
 l’attività di una stabile organizzazione in Svizzera, sono competenti i
 tribunali della sede di tale organizzazione.
 Art. 128
+
 II. Diritto
 applicabile
 
@@ -2377,8 +2385,8 @@ I. Competenza
 svizzeri del domicilio o, in mancanza di domicilio, della dimora abituale del convenuto. Inoltre sono competenti i tribunali svizzeri del
 luogo dell’atto o dell’evento e, per le azioni concernenti l’attività di
 una stabile organizzazione in Svizzera, i tribunali della sede di tale
-organizzazione.51
-2 …52
+organizzazione.53
+2 …54
 
 Art. 130
 2. In particolare
@@ -2387,6 +2395,24 @@ Art. 130
 
 riale nucleare sono competenti i tribunali svizzeri del luogo in cui si è
 prodotto l’evento dannoso.
+
+52
+53
+54
+
+Nuovo testo giusta il n. 5 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2551; FF 2006 1).
+Nuovo testo giusta il n. 5 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2551; FF 2006 1).
+Abrogato dall’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv.
+di Lugano), con effetto dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
+
+35
+
+291
+
+Diritto internazionale privato
+
 2 Se questo luogo non può essere determinato, sono competenti:
 
 a.
@@ -2402,22 +2428,7 @@ tribunali svizzeri del domicilio, anche elettivo, di costui.
 3 Per le azioni intese a dare esecuzione al diritto d’accesso contro il
 
 titolare di una collezione di dati sono competenti i tribunali menzionati
-
-51
-52
-
-Nuovo testo giusta il n. 5 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551; FF 2006 1).
-Abrogato dall’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv.
-di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
-
-35
-
-291
-
-Diritto internazionale privato
-
-nell’articolo 129 oppure i tribunali svizzeri del luogo nel quale la collezione di dati è gestita o utilizzata.53
+nell’articolo 129 oppure i tribunali svizzeri del luogo nel quale la collezione di dati è gestita o utilizzata.55
 Art. 131
 3. Diritto di
 credito diretto
@@ -2455,35 +2466,33 @@ prodotto in questo Stato.
 
 porto giuridico esistente tra danneggiatore e danneggiato, le pretese
 che ne derivano sottostanno al diritto regolatore di tale rapporto.
+
+55
+
+36
+
+Introdotto dal n. 3 dell’all. della LF del 19 giu. 1992 sulla protezione dei dati, in vigore dal
+1° lug. 1993 (RU 1993 1945; FF 1988 II 353).
+
+Diritto internazionale privato. LF
+
+291
+
 Art. 134
 2. In particolare
 a. Incidenti della
 circolazione
 stradale
 
-Le pretese derivanti da incidenti della circolazione stradale sono regolate dalla convenzione dell’Aia del 4 maggio 197154 sulla legge applicabile in materia di incidenti della circolazione stradale.
+Le pretese derivanti da incidenti della circolazione stradale sono regolate dalla convenzione dell’Aia del 4 maggio 197156 sulla legge applicabile in materia di incidenti della circolazione stradale.
 Art. 135
 
 b. Vizi di un
 prodotto
 
-53
-54
-
-36
-
 1 Le pretese derivanti da vizi o da una descrizione viziata di un prodot-
 
 to sono regolate, a scelta del danneggiato:
-
-Introdotto dal n. 3 dell’all. della LF del 19 giu. 1992 sulla protezione dei dati, in vigore dal
-1° lug. 1993 (RU 1993 1945; FF 1988 II 353).
-RS 0.741.31
-
-291
-
-LF
-
 a.
 
 dal diritto dello Stato della stabile organizzazione o, in mancanza di stabile organizzazione, della dimora abituale del danneggiatore o
@@ -2523,16 +2532,26 @@ misura prevista in simili casi dal diritto svizzero.
 Art. 138
 e. Immissioni
 
+56
+
 Le pretese derivanti da immissioni nocive da un fondo sono regolate, a
 scelta del danneggiato, dal diritto dello Stato di situazione del fondo o
 dello Stato in cui si produce l’effetto.
 
+RS 0.741.31
+
+37
+
+291
+
+Diritto internazionale privato
+
+Art. 139
 f. Lesione della
 personalità
 
 1 Le pretese derivanti da una lesione arrecata alla personalità tramite i
 
-Art. 139
 mezzi di comunicazione sociale, segnatamente tramite la stampa, la
 radio, la televisione o altri mezzi di pubblica informazione, sono
 regolate, a scelta del danneggiato:
@@ -2540,12 +2559,6 @@ a.
 
 dal diritto dello Stato di dimora abituale del danneggiato, sempreché l’autore della lesione dovesse presumere che l’effetto si
 sarebbe prodotto in questo Stato;
-
-37
-
-291
-
-Diritto internazionale privato
 
 b.
 
@@ -2562,7 +2575,7 @@ apparsa la pubblicazione o è stata diffusa l’emissione radiofonica o
 televisiva.
 3 Il capoverso 1 si applica anche alle pretese per lesione della persona-
 
-lità risultante da un trattamento di dati personali come pure per pregiudizio arrecato al diritto d’accesso ai dati personali.55
+lità risultante da un trattamento di dati personali come pure per pregiudizio arrecato al diritto d’accesso ai dati personali.57
 Art. 140
 3. Disposizioni
 speciali
@@ -2592,6 +2605,17 @@ come anche la persona civilmente responsabile.
 
 commissione dell’atto.
 
+57
+
+38
+
+Introdotto dal n. 3 dell’all. della LF del 19 giu. 1992 sulla protezione dei dati, in vigore dal
+1° lug. 1993 (RU 1993 1945; FF 1988 II 353).
+
+Diritto internazionale privato. LF
+
+291
+
 Sezione 4: Disposizioni comuni
 Art. 143
 I. Pluralità di
@@ -2599,22 +2623,11 @@ debitori
 1. Pretese contro
 più debitori
 
-55
-
-38
-
 Se il creditore ha pretese contro più debitori, le conseguenze giuridiche
 sottostanno al diritto regolatore del rapporto giuridico esistente tra il
 creditore e il debitore escusso.
-
-Introdotto dal n. 3 dell’all. della LF del 19 giu. 1992 sulla protezione dei dati, in vigore dal
-1° lug. 1993 (RU 1993 1945; FF 1988 II 353).
-
-291
-
-LF
-
 Art. 144
+
 2. Regresso tra
 debitori
 
@@ -2663,6 +2676,13 @@ del rapporto giuridico di base esistente tra il vecchio e il nuovo creditore o, 
 2 Sono fatte salve le disposizioni del diritto regolatore del credito a
 
 tutela del debitore.
+
+39
+
+291
+
+Diritto internazionale privato
+
 Art. 147
 III. Moneta
 
@@ -2673,13 +2693,6 @@ determinati giusta il diritto applicabile a quest’ultimo.
 3 Il pagamento è fatto nella moneta determinata dal diritto dello Stato
 
 in cui deve avvenire.
-
-39
-
-291
-
-Diritto internazionale privato
-
 Art. 148
 IV. Prescrizione
 e estinzione di
@@ -2711,10 +2724,10 @@ nello Stato in cui il convenuto dimorava abitualmente, sempreché le pretese sia
 
 2 La decisione straniera è inoltre riconosciuta se:
 
-a.56 concerne una prestazione contrattuale, è stata pronunciata nello
+a.58 concerne una prestazione contrattuale, è stata pronunciata nello
 Stato di adempimento della prestazione caratteristica e il convenuto non era domiciliato in Svizzera;
 
-56
+58
 
 40
 
@@ -2728,6 +2741,13 @@ c.
 concerne pretese derivanti da un contratto di lavoro, è stata
 pronunciata nel luogo di lavoro o dell’azienda e il lavoratore
 non era domiciliato in Svizzera;
+
+Nuovo testo giusta l’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione
+della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
+
+Diritto internazionale privato. LF
+
+291
 
 d.
 
@@ -2745,19 +2765,12 @@ concerne pretese derivanti da atto illecito, è stata pronunciata
 nel luogo di commissione o di effetto dell’atto e il convenuto
 non era domiciliato in Svizzera.
 
-Nuovo testo giusta l’art. 3 n. 3 del DF dell’11 dic. 2009 (approvazione ed esecuzione
-della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
-
-291
-
-LF
-
-Capitolo 9a:57 Trust
+Capitolo 9a:59 Trust
 Art. 149a
 I. Definizione
 
 Per trust s’intendono i trust istituiti con atto giuridico ai sensi della
-Convenzione dell’Aia del 1° luglio 198558 relativa alla legge applicabile ai trust e al loro riconoscimento, indipendentemente dal fatto che
+Convenzione dell’Aia del 1° luglio 198560 relativa alla legge applicabile ai trust e al loro riconoscimento, indipendentemente dal fatto che
 siano stati provati per scritto conformemente all’articolo 3 della Convenzione.
 Art. 149b
 
@@ -2782,6 +2795,11 @@ una parte rilevante dei beni posti in trust si trova in Svizzera.
 
 tribunale pattuito non spetta la competenza esclusiva, sono competenti
 i tribunali svizzeri:
+
+59
+
+60
+
 a.
 
 del domicilio o, in mancanza di domicilio, della dimora abituale del convenuto;
@@ -2789,21 +2807,6 @@ del domicilio o, in mancanza di domicilio, della dimora abituale del convenuto;
 b.
 
 della sede del trust; o
-
-c.
-
-del luogo della stabile organizzazione, per le azioni fondate
-sull’attività di una stabile organizzazione in Svizzera.
-
-4 In caso di controversie inerenti alla responsabilità in seguito ad emis-
-
-sione pubblica di titoli di partecipazione e di prestiti è inoltre possibile
-proporre azione presso i tribunali svizzeri del luogo di emissione.
-Questa competenza non può essere esclusa mediante proroga di foro.
-
-57
-
-58
 
 Introdotto dall’art. 2 del DF del 20 dic. 2006 che approva e traspone nel diritto svizzero
 la Conv. dell’Aia relativa alla L applicabile ai trust ed al loro riconoscimento, in vigore
@@ -2816,13 +2819,23 @@ RS 0.221.371
 
 Diritto internazionale privato
 
+c.
+
+del luogo della stabile organizzazione, per le azioni fondate
+sull’attività di una stabile organizzazione in Svizzera.
+
+4 In caso di controversie inerenti alla responsabilità in seguito ad emis-
+
+sione pubblica di titoli di partecipazione e di prestiti è inoltre possibile
+proporre azione presso i tribunali svizzeri del luogo di emissione.
+Questa competenza non può essere esclusa mediante proroga di foro.
 Art. 149c
 III. Diritto
 applicabile
 
 1 Il diritto applicabile ai trust è regolato dalla Convenzione dell’Aia del
 
-1° luglio 198559 relativa alla legge applicabile ai trust ed al loro riconoscimento.
+1° luglio 198561 relativa alla legge applicabile ai trust ed al loro riconoscimento.
 2 Il
 
 diritto applicabile designato dalla Convenzione è determinante
@@ -2877,18 +2890,18 @@ non era domiciliato in Svizzera.
 2 L’articolo 165 capoverso 2 si applica per analogia alle decisioni stra-
 
 niere concernenti pretese derivanti dall’emissione pubblica di titoli di
-partecipazione e di prestiti per mezzo di prospetti, circolari o analoghe
-pubblicazioni.
-
-59
+61
 
 42
 
 RS 0.221.371
 
+Diritto internazionale privato. LF
+
 291
 
-LF
+partecipazione e di prestiti per mezzo di prospetti, circolari o analoghe
+pubblicazioni.
 
 Capitolo 10: Società
 Art. 150
@@ -2920,11 +2933,13 @@ convenuto.
 titoli di partecipazione e di prestiti sono inoltre competenti i tribunali
 svizzeri del luogo di emissione. Questa competenza non può essere
 esclusa con una proroga di foro.
-4 ...60
+4 ...62
 
 Art. 152
 2. Responsabilità
 per società estere
+
+62
 
 Per le azioni contro le persone responsabili giusta l’articolo 159, come
 anche contro la società estera per la quale esse agiscono, sono competenti:
@@ -2937,16 +2952,6 @@ b.
 i tribunali svizzeri del luogo in cui la società è amministrata
 effettivamente.
 
-Art. 153
-3. Misure
-protettive
-
-60
-
-Per misure a tutela di beni situati in Svizzera di società con sede
-all’estero sono competenti i tribunali o le autorità svizzeri del luogo di
-situazione.
-
 Introdotto dal n. II 18 dell’all. 1 al Codice di procedura civile del 19 dic. 2008
 (RU 2010 1739; FF 2006 6593). Abrogato dal n. II 2 della LF del 28 set. 2012,
 con effetto dal 1° mag. 2013 (RU 2013 1103; FF 2011 6109).
@@ -2957,7 +2962,15 @@ con effetto dal 1° mag. 2013 (RU 2013 1103; FF 2011 6109).
 
 Diritto internazionale privato
 
+Art. 153
+3. Misure
+protettive
+
+Per misure a tutela di beni situati in Svizzera di società con sede
+all’estero sono competenti i tribunali o le autorità svizzeri del luogo di
+situazione.
 Art. 154
+
 III. Diritto
 applicabile
 1. Principio
@@ -3022,10 +3035,16 @@ pubblica di titoli
 di partecipazione
 e di prestiti
 
+44
+
 Le pretese derivanti dall’emissione pubblica di titoli di partecipazione
 e di prestiti per mezzo di prospetti, circolari od analoghe pubblicazioni
 possono essere fatte valere giusta il diritto applicabile alla società
 ovvero giusta il diritto dello Stato di emissione.
+
+Diritto internazionale privato. LF
+
+291
 
 Art. 157
 2. Protezione
@@ -3040,13 +3059,6 @@ stro svizzero di commercio è regolata dal diritto svizzero se il pregiudizio è
 protezione del nome o della ditta è regolata dal diritto applicabile alla
 concorrenza sleale (art. 136) o alla lesione della personalità (art. 132,
 133 e 139).
-
-44
-
-291
-
-LF
-
 Art. 158
 3. Limitazione
 del potere di
@@ -3093,14 +3105,11 @@ di patrimonio
 della società
 dall’estero in
 Svizzera
-a. Principio61
+a. Principio63
+
+63
 
 1 La società straniera può, senza liquidazione né nuova costituzione,
-
-b. Momento
-determinante62
-
-1 La società tenuta a farsi iscrivere nel registro di commercio giusta il
 
 sottoporsi al diritto svizzero se il diritto straniero lo consente, se essa
 medesima adempie le condizioni poste dal diritto straniero e se l’adattamento a una forma prevista dal diritto svizzero è possibile.
@@ -3108,16 +3117,7 @@ medesima adempie le condizioni poste dal diritto straniero e se l’adattamento 
 
 zero anche senza tener conto del diritto straniero, segnatamente se
 interessi svizzeri rilevanti lo richiedano.
-Art. 162
 
-61
-62
-
-diritto svizzero è regolata da quest’ultimo appena provi che il suo centro di attività è stato trasferito in Svizzera e ch’essa si è adattata al
-diritto svizzero.
-
-Nuovo testo giusta il n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore
-dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
 Nuovo testo giusta il n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore
 dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
 
@@ -3127,15 +3127,23 @@ dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
 
 Diritto internazionale privato
 
+Art. 162
+b. Momento
+determinante64
+
+1 La società tenuta a farsi iscrivere nel registro di commercio giusta il
+
+diritto svizzero è regolata da quest’ultimo appena provi che il suo centro di attività è stato trasferito in Svizzera e ch’essa si è adattata al
+diritto svizzero.
 2 La società non tenuta a farsi iscrivere nel registro di commercio giu-
 
 sta il diritto svizzero è regolata da quest’ultimo appena sia chiaramente
 riconoscibile ch’essa intende sottoporvisi, sussista una sufficiente connessione con la Svizzera ed essa si sia adattata al diritto svizzero.
 3 Prima di farsi iscrivere nel registro di commercio, la società di capitali deve provare, mediante una relazione di un perito revisore abilitato
-ai sensi della legge del 16 dicembre 200563 sui revisori, che il capitale
-sociale è coperto secondo il diritto svizzero.64
+ai sensi della legge del 16 dicembre 200565 sui revisori, che il capitale
+sociale è coperto secondo il diritto svizzero.66
 
-Art. 16365
+Art. 16367
 2. Trasferimento
 della società
 dalla Svizzera
@@ -3148,35 +3156,37 @@ diritto svizzero e se continua a sussistere giusta il diritto straniero.
 2 I creditori devono essere pubblicamente diffidati a far valere i loro
 
 crediti, facendo loro presente l’imminente modifica dello statuto
-societario. L’articolo 46 della legge del 3 ottobre 200366 sulla fusione
+societario. L’articolo 46 della legge del 3 ottobre 200368 sulla fusione
 si applica per analogia.
 3 Sono fatte salve le disposizioni sulle misure preventive di protezione
 
 in caso di conflitti internazionali ai sensi dell’articolo 61 della legge
-federale dell’8 ottobre 198267 sull’approvvigionamento economico del
+federale dell’8 ottobre 198269 sull’approvvigionamento economico del
 Paese.
-Art. 163a 68
+Art. 163a 70
 3. Fusione
 a. Fusione con
 una società
 svizzera
 
-1 Se il diritto applicabile alla società straniera lo permette e le condi-
-
-zioni poste da tale diritto sono adempiute, una società svizzera può
-assumere una società straniera (incorporazione mediante immigrazione) o unirsi a essa in una nuova società svizzera (combinazione mediante immigrazione).
-2 Per il rimanente la fusione soggiace al diritto svizzero.
-
-63
 64
-
 65
 66
+
 67
 68
+69
+70
 
 46
 
+1 Se il diritto applicabile alla società straniera lo permette e le condi-
+
+zioni poste da tale diritto sono adempiute, una società svizzera può
+assumere una società straniera (incorporazione mediante immigrazio-
+
+Nuovo testo giusta il n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore
+dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
 RS 221.302
 Nuovo testo giusta il n. 4 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia
 limitata; adeguamento del diritto della società anonima, della società cooperativa, del
@@ -3189,11 +3199,14 @@ RS 531
 Introdotto dal n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004
 (RU 2004 2617; FF 2000 3765).
 
+Diritto internazionale privato. LF
+
 291
 
-LF
+ne) o unirsi a essa in una nuova società svizzera (combinazione mediante immigrazione).
+2 Per il rimanente la fusione soggiace al diritto svizzero.
 
-Art. 163b 69
+Art. 163b 71
 b. Fusione con
 una società
 straniera
@@ -3218,13 +3231,13 @@ svizzero applicabili alla società trasferente.
 
 Svizzera, i creditori devono essere pubblicamente diffidati a
 notificare i loro crediti, facendo loro presente l’imminente fusione.
-L’articolo 46 della legge del 3 ottobre 200370 sulla fusione si applica
+L’articolo 46 della legge del 3 ottobre 200372 sulla fusione si applica
 per analogia.
 
 4 Per il rimanente la fusione soggiace al diritto della società assuntrice
 
 straniera.
-Art. 163c71
+Art. 163c73
 c. Contratto di
 fusione
 
@@ -3238,23 +3251,19 @@ parti. In caso di omessa scelta del diritto applicabile, il contratto di
 fusione è regolato dal diritto dello Stato con il quale è più strettamente
 connesso. Si presume che la connessione più stretta sia quella con lo
 Stato il cui ordinamento giuridico disciplina la società assuntrice.
-Art. 163d72
+Art. 163d74
 4. Scissione e
 trasferimento
 di patrimonio
 
-1 Le disposizioni della presente legge relative alla fusione si applicano
-
-per analogia alla scissione e al trasferimento di patrimonio a cui partecipano una società svizzera e una società straniera. L’articolo 163b
-capoverso 3 non si applica al trasferimento di patrimonio.
-2 Per il rimanente, la scissione e il trasferimento di patrimonio sono
-
-regolati dal diritto applicabile alla società che opera la scissione o che
-trasferisce il suo patrimonio a un altro soggetto giuridico.
-69
-70
 71
 72
+73
+74
+
+1 Le disposizioni della presente legge relative alla fusione si applicano
+
+per analogia alla scissione e al trasferimento di patrimonio a cui parte-
 
 Introdotto dal n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004
 (RU 2004 2617; FF 2000 3765).
@@ -3270,12 +3279,18 @@ Introdotto dal n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore
 
 Diritto internazionale privato
 
+cipano una società svizzera e una società straniera. L’articolo 163b
+capoverso 3 non si applica al trasferimento di patrimonio.
+2 Per il rimanente, la scissione e il trasferimento di patrimonio sono
+
+regolati dal diritto applicabile alla società che opera la scissione o che
+trasferisce il suo patrimonio a un altro soggetto giuridico.
 3 Per quanto concerne il contratto di scissione, se le condizioni di cui
 
 all’articolo 163c capoverso 2 sono soddisfatte, si presume che esso sia
 disciplinato dal diritto applicabile alla società che opera la scissione.
 Tali norme si applicano per analogia al contratto di trasferimento.
-Art. 16473
+Art. 16475
 5. Disposizioni
 comuni
 a. Cancellazione
@@ -3285,8 +3300,8 @@ commercio
 1 Una società iscritta nel registro di commercio svizzero può essere
 
 cancellata soltanto se la relazione di un perito revisore abilitato attesta
-che i creditori hanno ottenuto garanzie, sono stati soddisfatti conformemente all’articolo 46 della legge del 3 ottobre 200374 sulla fusione
-o consentono alla cancellazione.75
+che i creditori hanno ottenuto garanzie, sono stati soddisfatti conformemente all’articolo 46 della legge del 3 ottobre 200376 sulla fusione
+o consentono alla cancellazione.77
 2 Se una società straniera assume una società svizzera, se si unisce a
 
 quest’ultima in una nuova società straniera o se una società svizzera
@@ -3295,36 +3310,30 @@ a.
 
 provare che la fusione o la scissione ha acquisito validità giuridica secondo il diritto applicabile alla società straniera; e
 
-b.76 che un perito revisore abilitato attesti che la società straniera
+b.78 che un perito revisore abilitato attesti che la società straniera
 ha attribuito ai soci della società svizzera le quote sociali o i
 diritti societari cui hanno diritto oppure ha versato o garantito
 un conguaglio o un’indennità eventuali.
-Art. 164a77
+Art. 164a79
 b. Luogo
 dell’esecuzione
 e foro
+
+75
+76
+77
+
+78
+
+79
+
+48
 
 1 Se una società straniera assume una società svizzera, se si unisce a
 
 quest’ultima in una nuova società straniera o se una società svizzera
 opera una scissione in società straniere, l’azione tendente al controllo
 delle quote sociali e dei diritti societari di cui all’articolo 105 della
-legge del 3 ottobre 200378 sulla fusione può essere promossa anche
-presso la sede svizzera del soggetto giuridico trasferente.
-2 Il luogo dell’esecuzione e il foro svizzeri sussistono dopo la cancel-
-
-lazione fino a quando i creditori o i titolari di quote siano stati soddisfatti o i loro crediti garantiti.
-
-73
-74
-75
-
-76
-
-77
-78
-
-48
 
 Nuovo testo giusta il n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal
 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
@@ -3339,13 +3348,17 @@ registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008
 (RU 2007 4791; FF 2002 2841, 2004 3545).
 Introdotto dal n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004
 (RU 2004 2617; FF 2000 3765).
-RS 221.301
+
+Diritto internazionale privato. LF
 
 291
 
-LF
+legge del 3 ottobre 200380 sulla fusione può essere promossa anche
+presso la sede svizzera del soggetto giuridico trasferente.
+2 Il luogo dell’esecuzione e il foro svizzeri sussistono dopo la cancel-
 
-Art. 164b79
+lazione fino a quando i creditori o i titolari di quote siano stati soddisfatti o i loro crediti garantiti.
+Art. 164b81
 c. Trasferimento,
 fusione,
 scissione
@@ -3360,7 +3373,7 @@ riconosciuta in Svizzera se tali operazioni sono valide secondo i rispettivi ord
 Art. 165
 
 VII. Decisioni
-straniere80
+straniere82
 
 1 Le decisioni straniere concernenti pretese inerenti al diritto societario
 
@@ -3385,6 +3398,10 @@ Capitolo 11: Fallimento e concordato
 Art. 166
 I. Riconoscimento
 
+80
+81
+82
+
 1 Il decreto straniero di fallimento pronunciato nello Stato di domicilio
 
 del debitore è riconosciuto in Svizzera ad istanza dell’amministrazione
@@ -3401,20 +3418,11 @@ c.
 
 lo Stato in cui è stato pronunciato concede la reciprocità.
 
-2 Se il debitore ha una succursale in Svizzera, sono ammissibili, fino
-
-all’efficacia giuridica della graduatoria di cui all’articolo 172, i procedimenti previsti dall’articolo 50 capoverso 1 della legge federale
-dell’11 aprile 188981 sull’esecuzione e sul fallimento.
-
-79
-80
-81
-
+RS 221.301
 Introdotto dal n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004
 (RU 2004 2617; FF 2000 3765).
 Nuovo testo giusta il n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal
 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
-RS 281.1
 
 49
 
@@ -3422,6 +3430,10 @@ RS 281.1
 
 Diritto internazionale privato
 
+2 Se il debitore ha una succursale in Svizzera, sono ammissibili, fino
+
+all’efficacia giuridica della graduatoria di cui all’articolo 172, i procedimenti previsti dall’articolo 50 capoverso 1 della legge federale
+dell’11 aprile 188983 sull’esecuzione e sul fallimento.
 Art. 167
 II. Procedura
 1. Competenza
@@ -3442,7 +3454,7 @@ Art. 168
 2. Provvedimenti
 conservativi
 
-Proposta l’istanza di riconoscimento del decreto straniero di fallimento, il tribunale può, su richiesta dell’instante, ordinare i provvedimenti conservativi di cui agli articoli 162 a 165 e 170 della legge federale dell’11 aprile 188982 sull’esecuzione e sul fallimento.
+Proposta l’istanza di riconoscimento del decreto straniero di fallimento, il tribunale può, su richiesta dell’instante, ordinare i provvedimenti conservativi di cui agli articoli 162 a 165 e 170 della legge federale dell’11 aprile 188984 sull’esecuzione e sul fallimento.
 
 3. Pubblicazione
 
@@ -3454,7 +3466,7 @@ pubblicata.
 
 all’ufficio del registro fondiario e al registro di commercio del luogo di
 situazione dei beni, come anche, se è il caso, all’Istituto federale della
-proprietà intellettuale83. La stessa norma vale per la chiusura e la
+proprietà intellettuale85. La stessa norma vale per la chiusura e la
 sospensione della procedura fallimentare e per la revoca del fallimento.
 Art. 170
 III. Conseguenze
@@ -3471,39 +3483,39 @@ diritto svizzero.
 decisione di riconoscimento.
 3 Non vengono costituite né adunanze né delegazioni dei creditori.
 
+83
+84
+85
+
+50
+
+RS 281.1
+RS 281.1
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+
+Diritto internazionale privato. LF
+
+291
+
 Art. 171
 2. Azione
 revocatoria
 
-82
-83
-84
-
-50
-
 L’azione revocatoria è regolata dagli articoli 285 a 292 della legge
-federale dell’11 aprile 188984 sull’esecuzione e sul fallimento. Può
-
-RS 281.1
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-RS 281.1
-
-291
-
-LF
-
+federale dell’11 aprile 188986 sull’esecuzione e sul fallimento. Può
 essere proposta anche dall’amministrazione straniera del fallimento o
 da un creditore del fallito legittimato a tal fine.
 Art. 172
+
 3. Graduatoria
 
 1 Nella graduatoria sono menzionati soltanto:
 
 a.
 
-i crediti garantiti da pegno giusta l’articolo 219 della legge federale dell’11 aprile 188985 sull’esecuzione e sul fallimento; e
+i crediti garantiti da pegno giusta l’articolo 219 della legge federale dell’11 aprile 188987 sull’esecuzione e sul fallimento; e
 
-b.86 i crediti non garantiti da pegno, ma privilegiati, di creditori
+b.88 i crediti non garantiti da pegno, ma privilegiati, di creditori
 domiciliati in Svizzera.
 2 L’azione
 
@@ -3535,23 +3547,15 @@ b. Negato riconoscimento della
 graduatoria
 straniera
 
-1 Se la graduatoria straniera non viene riconosciuta, il saldo è ripartito
-
-fra i creditori della terza classe giusta l’articolo 219 capoverso 4 della
-legge federale dell’11 aprile 188987 sull’esecuzione e sul fallimento,
-domiciliati in Svizzera.88
-2 La stessa norma vale se la graduatoria non è esibita per la delibazione
-
-entro il termine fissato dal giudice.
-
-85
 86
 87
 88
 
+1 Se la graduatoria straniera non viene riconosciuta, il saldo è ripartito
+
+fra i creditori della terza classe giusta l’articolo 219 capoverso 4 della
+
 RS 281.1
-Nuovo testo giusta il n. 22 dall’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
 RS 281.1
 Nuovo testo giusta il n. 22 dall’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
@@ -3562,6 +3566,11 @@ Nuovo testo giusta il n. 22 dall’all. della LF del 16 dic. 1994, in vigore dal
 
 Diritto internazionale privato
 
+legge federale dell’11 aprile 188989 sull’esecuzione e sul fallimento,
+domiciliati in Svizzera.90
+2 La stessa norma vale se la graduatoria non è esibita per la delibazione
+
+entro il termine fissato dal giudice.
 Art. 175
 IV. Riconoscimento di concordati e di analoghi
 procedimenti
@@ -3585,7 +3594,7 @@ abitualmente in Svizzera.
 2 Le parti possono escludere l’applicabilità del presente capitolo me-
 
 diante una dichiarazione esplicita nel patto d’arbitrato o in un accordo
-successivo e convenire di applicare la parte terza del CPC89.90
+successivo e convenire di applicare la parte terza del CPC91.92
 3 La sede del tribunale arbitrale è designata dalle parti o dall’istitu-
 
 zione arbitrale da loro indicata, altrimenti dagli arbitri medesimi.
@@ -3598,6 +3607,25 @@ II. Compromettibilità
 controllata da uno Stato non può, in quanto parte, invocare il proprio
 diritto per contestare la compromettibilità della causa oggetto del patto
 di arbitrato o la propria capacità di essere parte nel procedimento arbitrale.
+
+89
+90
+91
+92
+
+52
+
+RS 281.1
+Nuovo testo giusta il n. 22 dall’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+RS 272
+Nuovo testo giusta il n. II 18 dell’all. 1 al Codice di procedura civile del 19 dic. 2008,
+in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+
+Diritto internazionale privato. LF
+
+291
+
 Art. 178
 III. Patto di
 arbitrato
@@ -3614,20 +3642,6 @@ applicabile al contratto principale, o al diritto svizzero.
 
 tratto principale od il fatto ch’esso si riferisca a una lite non ancora
 sorta.
-
-89
-90
-
-52
-
-RS 272
-Nuovo testo giusta il n. II 18 dell’all. 1 al Codice di procedura civile del 19 dic. 2008,
-in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-
-291
-
-LF
-
 Art. 179
 IV. Arbitri
 1. Costituzione
@@ -3640,8 +3654,8 @@ fra le parti.
 2 Se tale pattuizione manca, può essere adito il giudice del luogo di
 
 sede del tribunale arbitrale; questi applica per analogia le disposizioni
-del CPC91 concernenti la designazione, la destituzione o la sostituzione
-degli arbitri.92
+del CPC93 concernenti la designazione, la destituzione o la sostituzione
+degli arbitri.94
 3 Il giudice cui è stata affidata la nomina di un arbitro soddisfa tale
 richiesta eccetto che, da un esame sommario, risulti che le parti non
 sono legate da un patto d’arbitrato.
@@ -3672,23 +3686,9 @@ nomina. La causa di ricusa dev’essere comunicata senza indugio al tribunale ar
 
 controversi sono decisi definitivamente dal giudice del luogo di sede
 del tribunale arbitrale.
-Art. 181
-V. Litispendenza
 
-Il procedimento arbitrale è pendente appena una parte adisca l’arbitro
-o gli arbitri designati nel patto d’arbitrato o, in mancanza di tale designazione, appena una parte avvii la procedura di costituzione del tribunale arbitrale.
-
-VI. Procedura
-1. Principio
-
-1 Le parti possono regolare la procedura arbitrale direttamente o me-
-
-Art. 182
-
-91
-92
-
-diante richiamo di un ordinamento procedurale arbitrale; possono anche dichiarare applicabile un diritto procedurale di loro scelta.
+93
+94
 
 RS 272
 Nuovo testo giusta il n. II 18 dell’all. 1 al Codice di procedura civile del 19 dic. 2008,
@@ -3700,6 +3700,19 @@ in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
 Diritto internazionale privato
 
+Art. 181
+V. Litispendenza
+
+Il procedimento arbitrale è pendente appena una parte adisca l’arbitro
+o gli arbitri designati nel patto d’arbitrato o, in mancanza di tale designazione, appena una parte avvii la procedura di costituzione del tribunale arbitrale.
+Art. 182
+
+VI. Procedura
+1. Principio
+
+1 Le parti possono regolare la procedura arbitrale direttamente o me-
+
+diante richiamo di un ordinamento procedurale arbitrale; possono anche dichiarare applicabile un diritto procedurale di loro scelta.
 2 Se non regolata dalle parti medesime, la procedura, per quanto neces-
 
 sario, è stabilita dal tribunale arbitrale, sia direttamente sia con riferimento a una legge o a un ordinamento procedurale arbitrale.
@@ -3736,31 +3749,26 @@ Art. 185
 collaborazione
 del giudice
 
-Se è necessaria un’ulteriore collaborazione giudiziale, il giudice competente è quello del luogo di sede del tribunale arbitrale.
-Art. 186
+54
 
+Se è necessaria un’ulteriore collaborazione giudiziale, il giudice competente è quello del luogo di sede del tribunale arbitrale.
+
+Diritto internazionale privato. LF
+
+291
+
+Art. 186
 VII. Competenza 1 Il tribunale arbitrale decide da sé sulla propria competenza.
 1bis Il tribunale arbitrale decide sulla propria competenza anche quando
 un’azione concernente lo stesso oggetto è già pendente tra le stesse
 parti dinanzi a un tribunale statale o a un altro tribunale arbitrale, salvo
-che seri motivi richiedano una sospensione della procedura.93
+che seri motivi richiedano una sospensione della procedura.95
 2 L’eccezione d’incompetenza dev’essere proposta prima di qualsiasi
 
 atto difensivo nel merito.
 3 Sulla propria competenza il tribunale arbitrale decide di regola in via
 
 pregiudiziale.
-93
-
-54
-
-Introdotto dal n. I della LF del 6 ott. 2006 (Arbitrato. Competenza), in vigore dal
-1° mar. 2007 (RU 2007 387; FF 2006 4295 4309).
-
-291
-
-LF
-
 Art. 187
 VIII. Decisione
 nel merito
@@ -3796,6 +3804,8 @@ definitivo.
 Impugnazione
 1. Principio
 
+95
+
 1 Notificato che sia, il lodo è definitivo.
 2 Il lodo può essere impugnato soltanto se:
 
@@ -3807,6 +3817,15 @@ arbitrale è stato costituito irregolarmente;
 b.
 
 il tribunale arbitrale si è dichiarato, a torto, competente o incompetente;
+
+Introdotto dal n. I della LF del 6 ott. 2006 (Arbitrato. Competenza), in vigore dal
+1° mar. 2007 (RU 2007 387; FF 2006 4295 4309).
+
+55
+
+291
+
+Diritto internazionale privato
 
 c.
 
@@ -3825,19 +3844,12 @@ e.
 3 Le decisioni pregiudiziali possono essere impugnate soltanto in virtù
 
 del capoverso 2 lettere a e b; il termine di ricorso decorre dalla notificazione della decisione.
-
-55
-
-291
-
-Diritto internazionale privato
-
-Art. 19194
+Art. 19196
 2. Autorità
 di ricorso
 
 L’unica autorità di ricorso è il Tribunale federale. La procedura è retta
-dall’articolo 77 della legge del 17 giugno 200595 sul Tribunale federale.
+dall’articolo 77 della legge del 17 giugno 200597 sul Tribunale federale.
 Art. 192
 
 X. Rinuncia
@@ -3853,7 +3865,7 @@ capoverso 2.
 
 le parti hanno escluso completamente l’impugnabilità di una
 decisione e questa dev’essere eseguita in Svizzera, si applica per
-analogia la convenzione di Nuova York del 10 giugno 195896 concernente il riconoscimento e l’esecuzione delle sentenze arbitrali estere.
+analogia la convenzione di Nuova York del 10 giugno 195898 concernente il riconoscimento e l’esecuzione delle sentenze arbitrali estere.
 Art. 193
 XI. Deposito e
 attestazione
@@ -3866,30 +3878,29 @@ il tribunale svizzero del luogo di sede del tribunale arbitrale.
 3 Ad istanza di una parte, il tribunale arbitrale attesta che il lodo è stato
 
 pronunciato secondo le disposizioni della presente legge; siffatta attestazione equivale a deposito giudiziale.
-Art. 194
-XII. Lodi
-stranieri
 
-94
-95
 96
 97
+98
 
 56
-
-Il riconoscimento e l’esecuzione di lodi stranieri sono regolati dalla
-convenzione di Nuova York del 10 giugno 195897 concernente il
-riconoscimento e l’esecuzione delle sentenze arbitrali estere.
 
 Nuovo testo giusta il n. 8 dell’all. alla L del 17 giu. 2005 sul Tribunale federale,
 in vigore dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
 RS 173.110
 RS 0.277.12
-RS 0.277.12
+
+Diritto internazionale privato. LF
 
 291
 
-LF
+Art. 194
+XII. Lodi
+stranieri
+
+Il riconoscimento e l’esecuzione di lodi stranieri sono regolati dalla
+convenzione di Nuova York del 10 giugno 195899 concernente il
+riconoscimento e l’esecuzione delle sentenze arbitrali estere.
 
 Capitolo 13: Disposizioni finali
 Sezione 1: Abrogazioni e modificazioni
@@ -3927,11 +3938,21 @@ Art. 198
 2. Diritto
 applicabile
 
+99
+
 Il diritto applicabile alle azioni od istanze pendenti in prima istanza al
 momento dell’entrata in vigore della presente legge è determinato da
 quest’ultima.
-Art. 199
 
+RS 0.277.12
+
+57
+
+291
+
+Diritto internazionale privato
+
+Art. 199
 3. Riconoscimento e
 esecuzione di
 decisioni
@@ -3942,29 +3963,22 @@ Se l’istanza di riconoscimento o esecuzione di una decisione straniera
 presupposti per il riconoscimento o l’esecuzione sono regolati dalla
 presente legge.
 
-57
-
-291
-
-Diritto internazionale privato
-
 Sezione 3: Referendum ed entrata in vigore
 Art. 200
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 198998
+Data dell’entrata in vigore: 1° gennaio 1989100
 
-98
+100
 
 58
 
 DCF del 27 ott. 1988.
 
+Diritto internazionale privato. LF
+
 291
-
-LF
-
 Allegato 1
 
 Abrogazione e modifica di atti legislativi
@@ -3972,11 +3986,11 @@ I. Abrogazioni
 Sono abrogati:
 a.
 
-la legge federale del 25 giugno 189199 sui rapporti di diritto civile dei domiciliati e dei dimoranti;
+la legge federale del 25 giugno 1891101 sui rapporti di diritto civile dei domiciliati e dei dimoranti;
 
 b.
 
-l’articolo 418b capoverso 2 del Codice delle obbligazioni100;
+l’articolo 418b capoverso 2 del Codice delle obbligazioni102;
 
 c.
 
@@ -3985,32 +3999,32 @@ del Codice delle obbligazioni;
 
 d.
 
-l’articolo 85 della legge federale del 19 dicembre 1958101 sulla circolazione
+l’articolo 85 della legge federale del 19 dicembre 1958103 sulla circolazione
 stradale;
 
 e.
 
-l’articolo 30 della legge federale 26 settembre 1890102 sulla protezione delle
+l’articolo 30 della legge federale 26 settembre 1890104 sulla protezione delle
 marche di fabbrica e di commercio, delle indicazioni di provenienza di merci
 e delle distinzioni industriali;
 
 f.
 
-l’articolo 14 capoverso 3 della legge federale del 30 marzo 1900103 sui disegni e modelli industriali;
+l’articolo 14 capoverso 3 della legge federale del 30 marzo 1900105 sui disegni e modelli industriali;
 
 g.
 
-l’articolo 41 capoverso 2 della legge federale del 20 marzo 1975104 sulla
+l’articolo 41 capoverso 2 della legge federale del 20 marzo 1975106 sulla
 protezione delle nuove piante.
 
 II. Modifiche
-…105
+…107
 
-99
-100
 101
 102
 103
+104
+105
 
 [CS 2 723; RU 1972 2653 n. II 1, 1977 237 n. II 1, 1986 122 n. II 1]
 RS 220
@@ -4018,8 +4032,8 @@ RS 741.01
 [CS 2 829; RU 1951 931 art. 1, 1971 1617, 1992 288 all. n. 8. RS 232.11 art. 74]
 [CS 2 857; RU 1962 479, 1988 1776 all. n. I lett. f, 1992 288 all. n. 9, 1995 1784 5050
 all. n. 3. RU 2002 1456 all. n. 1].
-104 RS 232.16
-105 Le mod. possono essere consultate alla RU 1988 1776.
+106 RS 232.16
+107 Le mod. possono essere consultate alla RU 1988 1776.
 
 59
 
@@ -4027,15 +4041,15 @@ all. n. 3. RU 2002 1456 all. n. 1].
 
 Diritto internazionale privato
 
-Allegato 2106
+Allegato 2108
 (108a‒108d)
-Traduzione107
+Traduzione109
 
 Convenzione
 dell’Aia sulla legge applicabile ad alcuni diritti su strumenti
 finanziari detenuti presso un intermediario
 Conclusa all’Aia il 5 luglio 2006
-Approvata dall’Assemblea federale il 3 ottobre 2008108
+Approvata dall’Assemblea federale il 3 ottobre 2008110
 Ratificata con strumenti depositati dalla Svizzera il 14 settembre 2009
 Applicata unilateralmente dalla Svizzera dal 1° gennaio 2010
 
@@ -4055,19 +4069,19 @@ certezza e prevedibilità del diritto,
 hanno deciso di stipulare una convenzione a tal fine e hanno convenuto
 le disposizioni seguenti:
 
-106
-107
+108
+109
 
 RU 2011 1771; FF 2006 8655
 Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
 Raccolta.
-108 Art. 1 cpv. 1 del DF del 3 ott. 2008 (RU 2009 6579)
+110 Art. 1 cpv. 1 del DF del 3 ott. 2008 (RU 2009 6579).
 
 60
 
-291
+Diritto internazionale privato. LF
 
-LF
+291
 
 Capo I: Definizioni e campo di applicazione
 Art. 1
@@ -4225,9 +4239,9 @@ d)
 
 se il diritto di una persona su strumenti finanziari detenuti presso un intermediario pone nel nulla o prevale sul diritto di un’altra persona;
 
-291
+Diritto internazionale privato. LF
 
-LF
+291
 
 e)
 
@@ -4370,9 +4384,9 @@ considerazione gli elementi seguenti:
 
 64
 
-291
+Diritto internazionale privato. LF
 
-LF
+291
 
 a)
 
@@ -4510,9 +4524,9 @@ procedurali sull’insolvenza, incluse quelle relative:
 
 66
 
-291
+Diritto internazionale privato. LF
 
-LF
+291
 
 a)
 
@@ -4635,11 +4649,11 @@ dell’entrata in vigore della presente convenzione per tale Stato.
 
 68
 
-291
-
-LF
+Diritto internazionale privato. LF
 
 Art. 16
+
+291
 
 Accordi sui conti conclusi e conti titoli aperti prima dell’entrata
 in vigore della convenzione
@@ -4740,13 +4754,13 @@ a)
 per ciascuno Stato o organizzazione regionale di integrazione economica ai
 sensi dell’articolo 18 che ratifica, accetta, approva o aderisce successivamente, il primo giorno del quarto mese successivo al deposito del suo strumento di ratifica, di accettazione, di approvazione o di adesione;
 
-291
-
-LF
+Diritto internazionale privato. LF
 
 b)
 
 Art. 20
+
+291
 
 per le unità territoriali alle quali la presente convenzione è stata estesa conformemente all’articolo 20 paragrafo 1, il primo giorno del quarto mese successivo alla notifica della dichiarazione di cui al predetto articolo.
 Stati a più unità
