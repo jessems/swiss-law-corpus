@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2014-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20140601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20140601-fr-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20140701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er juin 2014)
+du 4 avril 2007 (Etat le 1er juillet 2014)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -774,7 +774,8 @@ du 26 sept. 2012 (RO 2012 5419), du 28 nov. 2012 (RO 2012 6799), du DFF du
 (RO 2013 3169), de la DGD du 27 sept. 2013 (RO 2013 3259), du 28 oct. 2013
 (RO 2013 3547), du 21 nov. 2013 (RO 2013 4127), du 24 déc. 2013 (RO 2014 65), du
 28 janv. 2014 (RO 2014 367), du 26 fév. 2014 (RO 2014 563), du 23 avril 2014
-(RO 2014 985) et du 23 mai 2014, en vigueur depuis le 1er juin 2014 (RO 2014 1331).
+(RO 2014 985), du 23 mai 2014 (RO 2014 1331) et du 23 juin 2014, en vigueur depuis le
+1er juil. 2014 (RO 2014 2071).
 RS 632.10 annexe
 
 11
@@ -1418,13 +1419,13 @@ Taux du droit
 Fr. par 100 kg
 brut
 
-5.––
+5.50
 
-5.––
+5.50
 
-5.––
+5.50
 
-5.––
+5.50
 
 20.—
 20.—
@@ -1671,7 +1672,7 @@ humaine sans résidus
 pour l’affouragement
 
 10.—
-10.80
+11.40
 
 10.—
 10.—
@@ -4304,9 +4305,6 @@ linge de lit du numéro
 du tarif 6302
 pour utilisation dans les
 hôpitaux et cliniques
-
-––.10
-
 pour utilisation dans les
 hôpitaux et cliniques
 
@@ -4394,6 +4392,8 @@ Platine, sous formes brutes ou en
 29 00
 
 Palladium
+
+––.10
 
 40.––
 

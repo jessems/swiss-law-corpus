@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2014-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20140601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20140601-it-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20140701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° giugno 2014)
+del 4 aprile 2007 (Stato 1° luglio 2014)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -750,15 +750,16 @@ nov. 2011 (RU 2011 5917), delle O della DGD dei 28 nov. 2011 (RU 2011 5921), 21 
 2012 (RU 2012 1603), 25 apr. 2012 (RU 2012 2395), dell’O del DFF del 27 apr. 2012
 (RU 2012 2581), delle O della DGD dei 29 mag. 2012 (RU 2012 3135), 26 giu. 2012 (RU
 2012 3779), 27 lug. 2012 (RU 2012 4171), 27 ago. 2012 (RU 2012 4581), dell’O del DFF
-del 21 set. 2012 (RU 2012 5273), delle O della DGD dei 26 set. 2012 (RU 2012 5419), 28
-nov. 2012 (RU 2012 6799), dell’O del DFF del 9 nov. 2012 (RU 2012 6289), delle O della DGD dei 19 nov. 2012 (RU 2013 25), del 25 gen. 2013 (RU 2013 393), del 25 mar.
+del 21 set. 2012 (RU 2012 5273), delle O della DGD dei 26 set. 2012 (RU 2012 5419),
+28 nov. 2012 (RU 2012 6799), dell’O del DFF del 9 nov. 2012 (RU 2012 6289), delle O
+della DGD dei 19 nov. 2012 (RU 2013 25), del 25 gen. 2013 (RU 2013 393), del 25 mar.
 2013 (RU 2013 941), del 24 apr. 2013 (RU 2013 1251), del 24 mag. 2013 (RU 2013
 1539), del 24 giu. 2013 (RU 2013 2063), del 30 lug. 2013 (RU 2013 2471), del 27 ago.
 2013 (RU 2013 2801), dell’O del DFF dell’11 set. 2013 (RU 2013 3169), della DGD del
 27 set. 2013 (RU 2013 3259), del 28 ott. 2013 (RU 2013 3547), del 21 nov. 2013 (RU
 2013 4127), del 24 dic. 2013 (RU 2014 65), del 28 gen. 2014 (RU 2014 367), del
-26 feb. 2014 (RU 2014 563), del 23 apr. 2014 (RU 2014 985) e del 23 mag. in vigore dal
-1° giu. 2014 (RU 2014 1331).
+26 feb. 2014 (RU 2014 563), del 23 apr. 2014 (RU 2014 985), del 23 mag. 2014 (RU
+2014 1331) e del 23 giu. 2014, in vigore dal 1° lug. 2014 (RU 2014 2071).
 RS 632.10 all.
 
 11
@@ -1317,11 +1318,11 @@ per il foraggiamento
 
 1008
 
-1008
+1008.
 
-1008
+1008.
 
-1008
+1008.
 
 1008.
 
@@ -1393,13 +1394,13 @@ esente
 
 1.50
 
-5.––
+5.50
 
-5.––
+5.50
 
-5.––
+5.50
 
-5.––
+5.50
 
 20.—
 20.—
@@ -1633,7 +1634,7 @@ sgrassatura parziale
 ––.20
 
 10.—
-10.80
+11.40
 
 10.—
 10.—
