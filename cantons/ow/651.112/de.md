@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "651.112"
 title: "Ausführungsbestimmungen über die Jagdbann-, Wildschutz- und Sondergebiete"
 lang: "de"
-version: "2011-07-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/651.112/versions/135/show_as_json"
+version: "2014-07-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/651.112/versions/866/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13000"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Jagdbann-, Wildschutz- und Sondergebiete
 
-vom 21.05.1991 (Stand 01.07.2011)
+vom 21.05.1991 (Stand 01.07.2014)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -27,6 +27,7 @@ beschliesst:
 
 - a. \* Banngebiet Hutstock (Obwalden und Nidwalden): Grenzen: Von der Storegg (P. 1742) den Fussweg hinunter bis an den Luterseebach und diesem entlang zur Engelberger-Aa; der Engelberger- Aa entlang aufwärts bis zur Einmündung des Trüebenbaches, weiter der Kantonsgrenze folgend über Bitzistock (P. 1895), den Laubergrat (P. 2449.9), Rotstöckli bis zum Jochstock (P. 2563.5) und hinunter zum Jochpass (P. 2209.2). In nordwestlicher Richtung zum Graustock (P. 2661.8), dem Grat folgend zum Fikenloch (P. 2406), dann dem markierten Fussweg entlang gegen Follenseeli, Hengliboden, zum Henglibach. Von der Henglibachbrücke in nördlicher Richtung zum Fuss des Tannenstockes (rote Markierung), dann weiter nördlich zum Fuss der Barglenkante (P. 2515). Von hier in südwestlicher Richtung am Fuss des Felsens folgend bis zu den Türmli (rote Markierung), am südlichen Ende des Tannenbandes in westlicher Richtung hinauf über den Grat (P. 2305) und hinunter zur Bettenalpschrote (rote Markierung und Hinweistafeln), dem Fuss des Felsens folgend über Heumatt zum Bettenalpbach, diesem abwärts folgend bis Hugschwendistrasse und dieser entlang bis zur Waldmattbrücke. Von hier in östlicher Richtung dem Bächlein aufwärts bis zur Unterbodenstrasse (Einmündung Fomattweg), auf der Strasse nördlich nach Rütigraben-Turrenbach und weiter der Rütistrasse folgend bis zur Bergstation der Rütialpbahn. Dann den Weg aufwärts über Ober Stafel und Gruebi bis an die Kantonsgrenze (P. 2204) und dieser in nördlicher Richtung folgend bis Storegg (P. 1742).
 - b. Banngebiet Hahnen (Obwalden): Grenzen: Vom Restaurant Ende der Welt an dem Bärenbach aufwärts bis zum Teufelsstein und von da in gerader Richtung bis Sättelistock (P. 2636.9), der Kantonsgrenze entlang über Planggengrat, Laucherenstock, Ruchstock, Rot-Grätli, Engelberger-Rotstock, Wissigstock, Stotziberggrat bis Wissberg (P. 2627.2). Von da in westlicher Richtung über die Felskante, übers Leiterli und über die Felskante zum Chalberdössli und hinunter zum Tätschbach (rote Markierung). Den Bach abwärts bis oberhalb Wasserfassung (rote Markierung) und von hier zur Dagenstalhütte. Dann dem markierten Wanderweg nach abwärts bis zum Kiessammelbecken am Chüelauibach, dem Spazierweg nach Wegscheid-Rütelihöhe-Holzgass-Tellenstein-Matter, Berg-Winkelstein- Waldrand Schwändi, weiter den roten Markierungen bis zum Stall Vorderist Rüti, Vorderhorbis, dem Waldrand entlang bis hinter das Restaurant Ende der Welt, im linken Winkel den roten Markierungen folgend bis zum Bärenbach.
+- c. \* Banngebiet Bannalp-Walenstöcke (Obwalden): Grenzen: Von Rigidalstock (P. 2593) in westlicher Richtung entlang dem Leiterligraben bis Höhenkurve 2140. Von hier in nordwestlicher Richtung entlang den Felsbändern bis Planggenegg und von da dem oberen Weg folgend über Spissegg bis Walenkreuz. Von da der Kantonsgrenze entlang über Walegg bis Rigidalstock.
 
 ###### Art. 2 Kantonale Wildschutzgebiete
 
@@ -54,7 +55,7 @@ beschliesst:
 
 ###### Art. 5 Inkrafttreten
 
-<sup>1</sup> Diese Ausführungsbestimmungen treten auf den 1. Juni 1991 in Kraft.
+<sup>1</sup> Diese Ausführungsbestimmungen treten auf den 1. Juni 1991[^5] in Kraft.
 
 **Informationen zum Erlass**
 
@@ -71,7 +72,8 @@ geändert durch
 - Nachtrag vom 31. Mai 2005, in Kraft seit 1. Juli 2005 (OGS 2005, 38),
 - Nachtrag vom 29. Mai 2007, in Kraft seit 1. Juli 2007 (OGS 2007, 30),
 - Nachtrag vom 2. Juni 2009, in Kraft seit 1. Juli 2009 (OGS 2009, 30),
-- Nachtrag vom 7. Juni 2011, in Kraft seit 1. Juli 2011 (OGS 2011, 34)
+- Nachtrag vom 7. Juni 2011, in Kraft seit 1. Juli 2011 (OGS 2011, 34),
+- Nachtrag vom 26. Mai 2014, in Kraft seit 1. Juli 2014 (OGS 2014, 26)
 
 OGS 1991, 62 / ABl 1991, 582
 
@@ -92,6 +94,7 @@ OGS 1991, 62 / ABl 1991, 582
 | 29.05.2007 | 01.07.2007 | Art. 4 Abs. 1, b. | aufgehoben | OGS 2007, 30 |
 | 02.06.2009 | 01.07.2009 | Art. 4 Abs. 1, a. | geändert | OGS 2009, 30 |
 | 07.06.2011 | 01.07.2011 | Art. 2 Abs. 1, h. | eingefügt | OGS 2011, 34 |
+| 26.05.2014 | 01.07.2014 | Art. 1 Abs. 1, c. | eingefügt | OGS 2014, 26 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -99,6 +102,7 @@ OGS 1991, 62 / ABl 1991, 582
 |---|---|---|---|---|
 | Erlass | 21.05.1991 | 01.06.1991 | Erstfassung | OGS 1991, 62 / ABl 1991, 582 |
 | Art. 1 Abs. 1, a. | 25.06.1991 | 25.06.1991 | geändert | ABl 1991, 689 |
+| Art. 1 Abs. 1, c. | 26.05.2014 | 01.07.2014 | eingefügt | OGS 2014, 26 |
 | Art. 2 Abs. 1, a. | 27.05.2002 | 01.07.2002 | geändert | OGS 2002, 22 |
 | Art. 2 Abs. 1, d. | 09.06.1992 | 01.07.1992 | geändert | OGS 1993, 35 |
 | Art. 2 Abs. 1, d. | 27.05.2002 | 01.07.2002 | geändert | OGS 2002, 22 |
@@ -115,3 +119,4 @@ OGS 1991, 62 / ABl 1991, 582
 [^2]: GDB 651.11
 [^3]: SR 922.31
 [^4]: SR 922.31
+[^5]: Ursprüngliches Inkrafttretensdatum gestützt auf Art. 11c Abs. 1 des Publikationsgesetzes wiederhergestellt (vgl. OGS 2014, 26)
