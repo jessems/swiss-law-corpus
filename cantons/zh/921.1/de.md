@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "921.1"
 title: "Kantonales Waldgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/128762/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/128765/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22941"
 format: "pdf"
 ---
@@ -31,16 +31,15 @@ II. Schutz des Waldes vor Eingriffen
 den Wald vom 4. Oktober 1991 (WaG)3 fliessen in den kantonalen Waldfonds
 Waldfonds. Die Mittel des Fonds dienen zur Finanzierung der aus
 diesem Gesetz entstehenden Verpflichtungen.
-§ 4. Die Einzäunung von Wald oder Teilen davon ist unzulässig. Betreten
-Befahren
-Der Forstdienst kann aus öffentlichen Interessen die Zugänglich- und
+§ 4. 1 Die Einzäunung von Wald oder Teilen davon ist unzulässig. Betreten
+2 Der Forstdienst kann aus öffentlichen Interessen die Zugänglich- und Befahren
 des Waldes
 keit für bestimmte Waldgebiete einschränken, namentlich zum Schutz a. Zugänglichkeit
 a. der Waldverjüngung,
 b. von Pflanzen und wildlebenden Tieren,
 c. öffentlicher Anlagen.
-§ 5. 1 Veranstaltungen, die zu einer erheblichen Beanspruchung b. Verandes Waldes führen können, sind bewilligungspflichtig. Der Regie- staltungen
-rungsrat regelt die Einzelheiten.
+§ 5. 1 Veranstaltungen, die zu einer erheblichen Beanspruchung b. Verandes Waldes führen können, sind bewilligungspflichtig. Der Regierungs- staltungen
+rat regelt die Einzelheiten.
 2 Zuständig für die Erteilung der Bewilligung ist die Gemeinde.
 Der kantonale Forstdienst wird vor dem Entscheid angehört.
 § 6. 1 Reiten und Radfahren im Wald sind nur auf Strassen und c. Reiten und
@@ -48,7 +47,7 @@ Radfahren
 Wegen erlaubt.
 2 Ausnahmen regelt die Gemeinde.
 
-1. 1. 07 - 55
+1. 7. 14 - 85
 
 1
 
@@ -62,8 +61,7 @@ d. Motorfahrzeugverkehr
 der Jagd und der Landwirtschaft sowie für den Unterhalt von Gewässern und Versorgungsanlagen befahren werden. Die Gemeinde kann
 aus andern wichtigen Gründen Ausnahmebewilligungen im Einzelfall
 erteilen.
-2 Für die Signalisation und Kontrolle der Fahrverbote ist die
-Gemeinde zuständig. Der kantonale Forstdienst wird vor der Signalisation angehört.
+2 Für die Signalisation und Kontrolle der Fahrverbote ist die Gemeinde zuständig. Der kantonale Forstdienst wird vor der Signalisation angehört.
 
 Forstliche
 Bauten
@@ -96,9 +94,7 @@ III. Pflege und Nutzung des Waldes
 1. Forstliche Planung
 Waldentwicklungsplanung
 
-§ 12.5 1 Die Waldentwicklungsplanung stellt für das gesamte
-Waldgebiet sicher, dass der Wald seine Funktionen nachhaltig erfüllen
-kann.
+§ 12.5 1 Die Waldentwicklungsplanung stellt für das gesamte Waldgebiet sicher, dass der Wald seine Funktionen nachhaltig erfüllen kann.
 2 Sie wird unter der Leitung des kantonalen Forstdienstes durchgeführt. Die Gemeinden, Waldeigentümerinnen und Waldeigentümer
 sowie berechtigte Interessierte sind zur Mitarbeit beizuziehen.
 3 Die Waldentwicklungspläne sind vor der Festsetzung öffentlich
@@ -106,14 +102,15 @@ aufzulegen. Innert 60 Tagen nach der Bekanntmachung kann sich jede
 Person zum Planinhalt äussern.
 4 Die Waldentwicklungspläne sind genehmigungspflichtig und für
 die Behörden verbindlich.
+
 2
 
 Kantonales Waldgesetz
 
 921.1
 
-§ 13.5 1 Eine Ausführungsplanung wird erstellt für Wälder, in Ausführungsdenen öffentliche Interessen durchzusetzen sind oder für welche planung
-Bundes- oder Staatsbeiträge ausbezahlt werden.
+§ 13.5 1 Eine Ausführungsplanung wird erstellt für Wälder, in de- Ausführungsnen öffentliche Interessen durchzusetzen sind oder für welche Bundes- planung
+oder Staatsbeiträge ausbezahlt werden.
 2 Die Ausführungsplanung erfolgt durch:
 a. Betriebspläne,
 b. Verordnungen und Verfügungen,
@@ -144,10 +141,9 @@ Holz ohne Anzeichnung genutzt werden.
 § 18. Die Waldeigentümerinnen und Waldeigentümer sind ver- Pflichten der
 pflichtet, Waldschäden dem Forstdienst sofort zu melden und zu behe- Waldeigenund
 ben. Sie haben die vom Forstdienst angeordneten Massnahmen um- tümerinnen
-Waldeigentümer
-gehend auszuführen.
-
-1. 1. 07 - 55
+Waldeigentügehend auszuführen.
+mer
+1. 7. 14 - 85
 
 3
 
@@ -157,8 +153,8 @@ Wildbestandes
 
 Kantonales Waldgesetz
 
-§ 19. Wo die natürliche Verjüngung mit standortgerechten Baumarten ohne Schutzmassnahmen nicht gesichert ist, werden die Wildschäden erhoben sowie waldbauliche und jagdliche Massnahmen
-festgelegt. Der Regierungsrat regelt die Kostenaufteilung und das Verfahren.
+§ 19. Wo die natürliche Verjüngung mit standortgerechten Baumarten ohne Schutzmassnahmen nicht gesichert ist, werden die Wildschäden erhoben sowie waldbauliche und jagdliche Massnahmen festgelegt. Der Regierungsrat regelt die Kostenaufteilung und das
+Verfahren.
 
 IV. Förderungsmassnahmen
 1. Aus- und Fortbildung
@@ -184,7 +180,7 @@ d. durch die eine dauerhafte, für die Walderhaltung günstige Regelung von Konf
 Kostenanteile
 
 § 23. 1 Der Staat leistet Kostenanteile bis zu 50% an die beitragsberechtigten Kosten für die Jungwaldpflege und für Massnahmen
-gemäss Art. 36, 37 und 38 Abs.1 WaG3.
+gemäss Art. 36, 37 und 38 Abs. 1 WaG3.
 2 Bei Massnahmen zum Schutz vor Naturereignissen und zur Erhaltung der Schutzfunktion des Waldes sind die nach Abzug des Bundesund Staatsbeitrags verbleibenden Restkosten durch die Gemeinde zu
 tragen.
 
@@ -194,14 +190,15 @@ Subventionen
 a. bis zu 50% an die beitragsberechtigten Kosten für Massnahmen
 gemäss Art. 38 Abs. 2 und 3 sowie Art. 39 WaG3,
 b. bis zu 100% für Leistungen im Interesse des Naturschutzes.
-2 Der Regierungsrat kann weitere Massnahmen zur Förderung der
-Waldfunktionen mit Subventionen unterstützen, insbesondere:
+
 4
 
 Kantonales Waldgesetz
 
 921.1
 
+2 Der Regierungsrat kann weitere Massnahmen zur Förderung der
+Waldfunktionen mit Subventionen unterstützen, insbesondere:
 a. die Erstellung von Betriebsplänen,
 b. die Förderung der Holzverwendung,
 c. die forstliche Aus- und Weiterbildung der Waldarbeiterinnen und
@@ -228,15 +225,16 @@ försterinnen oder Revierförster an. Sie arbeiten dabei mit den Waldbesitzerinn
 Reglement fest.
 2 Die Gemeinde kann die Aufgaben des kommunalen Forstdienstes durch Försterinnen oder Förster ausführen lassen, die im Dienste
 von forstlichen Organisationen wie Holzkorporationen oder Waldverbänden stehen.
-3 Soweit der Staatswald durch Staatsförsterinnen oder Staatsförster
-betreut wird, nehmen diese die Aufgaben des kommunalen Forstdienstes wahr.
-1. 1. 07 - 55
+1. 7. 14 - 85
 
 5
 
 921.1
 
 Kantonales Waldgesetz
+
+3 Soweit der Staatswald durch Staatsförsterinnen oder Staatsförster
+betreut wird, nehmen diese die Aufgaben des kommunalen Forstdienstes wahr.
 
 Technische
 Forstverwaltungen
@@ -248,10 +246,9 @@ Aufgaben
 § 28. Die Aufgaben des kommunalen Forstdienstes sind:
 a. unmittelbare forstpolizeiliche Aufsicht,
 b. Anzeichnen der Holzschläge,
-c. Information über die Bedeutung und den Zustand des Waldes
-sowie über die Wald- und Holzwirtschaft in der Gemeinde,
-d. Beratung der Waldbesitzerinnen und Waldbesitzer sowie der
-Waldbenützerinnen und Waldbenützer,
+c. Information über die Bedeutung und den Zustand des Waldes sowie
+über die Wald- und Holzwirtschaft in der Gemeinde,
+d. Beratung der Waldbesitzerinnen und Waldbesitzer sowie der Waldbenützerinnen und Waldbenützer,
 e. Mitwirkung bei der Durchführung staatlicher Massnahmen.
 
 Aufsicht
@@ -275,21 +272,20 @@ Teilrechten gebildet werden.
 
 Waldverbände
 
-§ 32. 1 Alle Waldeigentümerinnen und Waldeigentümer innerhalb
-eines vom Gemeinderat festgelegten Gebiets bilden zum Zweck der
-gemeinsamen Waldpflege und -bewirtschaftung eine Körperschaft des
-kantonalen Zivilrechts mit eigener Rechtspersönlichkeit, wenn die
+§ 32. 1 Alle Waldeigentümerinnen und Waldeigentümer innerhalb eines vom Gemeinderat festgelegten Gebiets bilden zum Zweck
+der gemeinsamen Waldpflege und -bewirtschaftung eine Körperschaft
+des kantonalen Zivilrechts mit eigener Rechtspersönlichkeit, wenn die
 Mehrheit der Stimmenden, denen mindestens die Hälfte des Waldes
 gehört, der Gründung zustimmt. Für gemeindeübergreifende Zusammenschlüsse legt der kantonale Forstdienst den Perimeter fest.
-2 Der Gemeinderat, bei gemeindeübergreifenden Zusammenschlüssen der Bezirksrat, leitet die Gründungsversammlung.
-3 Die Statuten regeln Zweck, Organisation und Finanzen. Sie
-bedürfen der Genehmigung.
 
 6
 
 Kantonales Waldgesetz
 
 921.1
+
+2 Der Gemeinderat, bei gemeindeübergreifenden Zusammenschlüssen der Bezirksrat, leitet die Gründungsversammlung.
+3 Die Statuten regeln Zweck, Organisation und Finanzen. Sie bedürfen der Genehmigung.
 
 4. Meliorationen
 § 33. Für Waldzusammenlegungen und andere Verbesserungs- Waldzusammassnahmen gelten die Bestimmungen der Landwirtschaftsgesetz- menlegungen
@@ -298,7 +294,15 @@ gebung2 betreffend Bodenverbesserungen und weitere Massnahmen und
 Verbesserungszur Verbesserung der Betriebsverhältnisse.
 massnahmen
 
-VI. Strafbestimmungen
+VI. Rechtsschutz10
+§ 33 a.10 1 Anordnungen, die in Anwendung des Bundesgesetzes Rekursinstanz
+vom 4. Oktober 1991 über den Wald3 und dieses Gesetzes ergehen,
+können mit Rekurs beim Baurekursgericht angefochten werden.
+2 Ausgenommen sind Akte des Regierungsrates.
+§ 33 b.10 Gegen Rekursentscheide, welche die Anordnung einer Behördenkantonalen Instanz ganz oder teilweise aufheben, kann die zuständige beschwerde
+Direktion zur Wahrung öffentlicher Interessen Beschwerde erheben.
+
+VII.11 Strafbestimmungen
 § 34.8 1 Mit Busse bis zu Fr. 10 000 wird bestraft, wer vorsätzlich Übertretungen
 und ohne Berechtigung:
 a. nichtforstliche Kleinbauten und -anlagen im Wald erstellt, erweitert oder ihrem Zweck entfremdet,
@@ -311,24 +315,30 @@ f. im Wald ohne die erforderliche Ausbildung Arbeiten im Sinne von
 § 21 ausführt oder ausführen lässt.
 2 Gehilfenschaft ist strafbar.
 3 . . .9
-§ 35. 1 Die Angehörigen des Forstdienstes sind zur Anzeige von Strafverfahren
-Widerhandlungen gegen dieses Gesetz verpflichtet.
-2 Die Untersuchung und Beurteilung von Widerhandlungen ist
-Sache der Statthalterämter.
-
-VII. Schlussbestimmungen
-1. Aufhebung und Änderung bisherigen Rechts
-§ 36. Das Gesetz betreffend das Forstwesen vom 28. Juli 1907 Aufhebung
-wird aufgehoben.
-§ 37. Die nachstehenden Gesetze werden wie folgt geändert: . . .4 Änderung
-
-1. 1. 07 - 55
+1. 7. 14 - 85
 
 7
 
 921.1
+Strafverfahren
 
 Kantonales Waldgesetz
+
+§ 35. 1 Die Angehörigen des Forstdienstes sind zur Anzeige von
+Widerhandlungen gegen dieses Gesetz verpflichtet.
+2 Die Untersuchung und Beurteilung von Widerhandlungen ist
+Sache der Statthalterämter.
+
+VIII.11 Schlussbestimmungen
+1. Aufhebung und Änderung bisherigen Rechts
+Aufhebung
+
+§ 36. Das Gesetz betreffend das Forstwesen vom 28. Juli 1907
+wird aufgehoben.
+
+Änderung
+
+§ 37. Die nachstehenden Gesetze werden wie folgt geändert: . . .4
 
 2. Übergangsbestimmungen
 Hängige
@@ -341,8 +351,7 @@ erledigt die hängigen Verfahren.
 Genossenschaften
 
 § 39. Die nach § 19 b Abs. 2 des Forstgesetzes vom 28. Juli 1907
-gegründeten öffentlichrechtlichen Genossenschaften bleiben bestehen.
-Es gelten die §§ 19 g bis q des bisherigen Rechts. Auf Antrag der
+gegründeten öffentlichrechtlichen Genossenschaften bleiben bestehen. Es gelten die §§ 19 g bis q des bisherigen Rechts. Auf Antrag der
 Mehrheit der betroffenen Gemeinden kann die zuständige Direktion
 die Genossenschaft auflösen.
 
@@ -358,10 +367,22 @@ Verordnung
 § 41. Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes
 notwendige Verordnung, die vom Kantonsrat zu genehmigen ist.
 
-4. Inkraftsetzung
-Inkraftsetzung
+8
 
-§ 42. Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens6.
+Kantonales Waldgesetz
+
+921.1
+
+4. Inkraftsetzung
+§ 42. Dieses Gesetz untersteht der Volksabstimmung. Der Regie- Inkraftsetzung
+rungsrat bestimmt den Zeitpunkt des Inkrafttretens6.
+
+Übergangsbestimmung zur Änderung vom 28. Oktober 2013
+(OS 69, 262)
+Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hängigen Rechtsmittel bestimmt sich nach bisherigem Recht.
+Die bisherigen Zuständigkeiten gelten auch dann, wenn die Rechtsmittelfrist vor dem Inkrafttreten des neuen Rechts zu laufen begonnen
+hat, aber erst nachher endet. Im Übrigen findet das neue Recht auf
+hängige Verfahren Anwendung.
 
 1
 
@@ -379,6 +400,12 @@ des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006
 9 Aufgehoben durch G über die Anpassung an den geänderten allgemeinen Teil
 des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006
 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+10 Eingefügt durch Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262;
+ABl 2011, 1119). In Kraft seit 1. Juli 2014.
+11 Fassung gemäss Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262;
+ABl 2011, 1119). In Kraft seit 1. Juli 2014.
 2
 
-8
+1. 7. 14 - 85
+
+9
