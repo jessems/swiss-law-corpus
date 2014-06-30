@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "175.2"
 title: "Verwaltungsrechtspflegegesetz"
 lang: "de"
-version: "2013-05-06"
-source: "https://www.lexfind.ch/tolv/122638/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/122641/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22111"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Erledigung.
 § 5. 1 Bevor eine Verwaltungsbehörde auf die Behandlung einer Prüfung der
 Sache eintritt, hat sie von Amtes wegen ihre Zuständigkeit zu prüfen. Zuständigkeit34
 
-1. 7. 13 - 81
+1. 7. 14 - 85
 
 1
 
@@ -131,7 +131,7 @@ net.
 2 Erlasse, ausgenommen die Kantonsverfassung3 und kantonale
 Gesetze, werden mit einer Rechtsmittelbelehrung veröffentlicht.
 
-1. 7. 13 - 81
+1. 7. 14 - 85
 
 3
 
@@ -217,7 +217,7 @@ a. VerfahrensGebühren in einer Verordnung19.
 kosten und
 Kostenauflage
 
-1. 7. 13 - 81
+1. 7. 14 - 85
 
 5
 
@@ -306,7 +306,7 @@ d. Erlasse, ausgenommen die Kantonsverfassung und kantonale Gesetze.
 a. des Regierungsrates,
 b. des Kantonsrates, seiner Geschäftsleitung und der Verwaltungskommission der Geschäftsleitung.
 
-1. 7. 13 - 81
+1. 7. 14 - 85
 
 7
 
@@ -337,36 +337,42 @@ obere Behörde weitergezogen werden.
 2 Rekursinstanz ist
 a. der Regierungsrat bei Anordnungen
 1. einer Direktion,
-2. einer von einem Mitglied des Regierungsrates geleiteten Kommission,
+2. einer von einem Mitglied des Regierungsrates geleiteten
+Kommission,
 3. der Bezirksräte und Statthalter,
 b. die Direktion bei Anordnungen
 1. einer Verwaltungseinheit der Direktion,
-2. einer Gemeinde oder einer Kreiswahlvorsteherschaft in Stimmrechtssachen des Kantons,
+2. einer Gemeinde oder einer Kreiswahlvorsteherschaft in
+Stimmrechtssachen des Kantons,
 c. der Bezirksrat bei Anordnungen der politischen Gemeinden und
 der Schulgemeinden,
-d. das Statthalteramt bei Anordnungen der politischen Gemeinden
-im Bereich der Ortspolizei, des Strassenwesens und des Feuerwehrwesens,
+d.57 das Statthalteramt bei Anordnungen der politischen Gemeinden
+im Bereich der Ortspolizei und des Feuerwehrwesens,
 e. der Kantonsrat hinsichtlich des Ergebnisses einer Kantonsratswahl; er entscheidet auf Antrag des Regierungsrates,
-f. die Geschäftsleitung des Kantonsrates bei Anordnungen seiner
+f.
+die Geschäftsleitung des Kantonsrates bei Anordnungen seiner
 Kommissionen,
-g. die Verwaltungskommission der Geschäftsleitung des Kantonsrates
-bei Anordnungen in personalrechtlichen und administrativen Belangen
+g. die Verwaltungskommission der Geschäftsleitung des Kantonsrates bei Anordnungen in personalrechtlichen und administrativen
+Belangen
 1. des Beauftragten für den Datenschutz,
 2. des Leiters der Finanzkontrolle,
-
+3. der Ombudsperson,
+4. des Chefs der Parlamentsdienste.
 8
 
 Verwaltungsrechtspflegegesetz (VRG)
 
 175.2
 
-3. der Ombudsperson,
-4. des Chefs der Parlamentsdienste.
-3 Abweichende gesetzliche Regelungen bleiben vorbehalten.
-4 Hat eine Rekursinstanz im Einzelfall Rat oder Weisung erteilt,
+3
+
+Abweichende gesetzliche Regelungen bleiben vorbehalten.
+Hat eine Rekursinstanz im Einzelfall Rat oder Weisung erteilt,
 dass oder wie eine Vorinstanz entscheiden soll, ist die der Rekursinstanz übergeordnete Verwaltungsbehörde für die Behandlung des
 Rekurses zuständig. In der Rechtsmittelbelehrung ist diese Behörde
 als Rekursinstanz anzugeben.
+4
+
 § 19 c.51
 § 20.50 1 Mit Rekurs können gerügt werden:
 Rekursgründe
@@ -395,7 +401,8 @@ b. In Stimma. die Stimmberechtigten des betreffenden Wahl- oder Abstimmungs- rec
 kreises und die Kandidierenden,
 b. politische Parteien und Gruppierungen, die im betreffenden Wahloder Abstimmungskreis tätig sind,
 c. betroffene Gemeindebehörden.
-1. 7. 13 - 81
+
+1. 7. 14 - 85
 
 9
 
@@ -490,7 +497,7 @@ vorbehalten.
 mung wird nur dann angeordnet, wenn Gründe für die Annahme be- und -abstimstehen, dass die Unregelmässigkeit den Ausgang der Wahl oder Ab- mungen
 stimmung mit einer gewissen Wahrscheinlichkeit beeinflusst hat.
 
-1. 7. 13 - 81
+1. 7. 14 - 85
 
 11
 
@@ -579,7 +586,7 @@ der. Mit der Wahl der teilamtlichen Mitglieder legt er deren Beschäfti- Verwalt
 Gericht ein Vorschlagsrecht zu.50
 2 Die Amtsdauer beträgt sechs Jahre.
 
-1. 7. 13 - 81
+1. 7. 14 - 85
 
 13
 
@@ -682,7 +689,7 @@ Kantonsrates.
 § 40 a.40 Soweit gesetzlich nichts anderes vorgesehen ist, richtet Wahl- und
 sich das Verfahren für Wahlen und Abstimmungen bei Geschäften der AbstimmungsJustizverwaltung nach den entsprechenden Bestimmungen für die verfahren
 Gemeindebehörden.
-1. 7. 13 - 81
+1. 7. 14 - 85
 
 15
 
@@ -778,7 +785,7 @@ lit. a und b sowie Abs. 2 erhoben werden.
 2 Die Rüge der Unangemessenheit ist nur zulässig, wenn ein Gesetz
 dies vorsieht.
 
-1. 7. 13 - 81
+1. 7. 14 - 85
 
 17
 
@@ -883,7 +890,7 @@ Bei offensichtlich unzulässigen, gegenstandslos gewordenen, offen- Mitteilung d
 sichtlich unbegründeten oder offensichtlich begründeten Rechtsmitteln Entscheids
 kann der Entscheid summarisch begründet werden.
 
-1. 7. 13 - 81
+1. 7. 14 - 85
 
 19
 
@@ -984,7 +991,7 @@ träge in tatsächlicher und rechtlicher Hinsicht frei.
 Vorschriften
 verfahren vor Verwaltungsgericht sinngemäss anwendbar.
 
-1. 7. 13 - 81
+1. 7. 14 - 85
 
 21
 
@@ -1074,7 +1081,7 @@ b. die Behörden mit richterlicher Unabhängigkeit, soweit sie nicht
 im Bereich der Justizverwaltung tätig sind;
 48
 
-1. 7. 13 - 81
+1. 7. 14 - 85
 
 23
 
@@ -1170,7 +1177,7 @@ Gesetz über die Erbschafts- und Schenkungssteuer vom 26. April 1936
 sowie das Gesetz über die Billettsteuer vom 16. Dezember 1934 werden dahin abgeändert, dass anstelle der Oberrekurskommission das
 Verwaltungsgericht tritt.
 
-1. 7. 13 - 81
+1. 7. 14 - 85
 
 25
 
@@ -1259,7 +1266,7 @@ Inkrafttreten: 1. Mai 1960 (OS 40, 593).
 30 Text siehe OS 40, 566 ff.
 2
 
-1. 7. 13 - 81
+1. 7. 14 - 85
 
 27
 
@@ -1332,7 +1339,9 @@ vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 26. September
 2012.
 56 Eingefügt durch Kantonsratsgesetz vom 17. Dezember 2012 (OS 68, 149; ABl
 2012, 189). In Kraft seit 6. Mai 2013.
+57 Fassung gemäss Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262;
+ABl 2011, 1119). In Kraft seit 1. Juli 2014.
 
-1. 7. 13 - 81
+1. 7. 14 - 85
 
 29
