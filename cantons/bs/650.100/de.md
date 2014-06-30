@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "650.100"
 title: "Gesetz über die Handänderungssteuer"
 lang: "de"
-version: "2010-10-24"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/650.100/versions/2048/show_as_json"
+version: "2014-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/650.100/versions/2985/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2870"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Handänderungssteuer
 
 (Handänderungssteuergesetz)
 
-Vom 26. Juni 1996 (Stand 24. Oktober 2010)
+Vom 26. Juni 1996 (Stand 1. Juli 2014)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -74,7 +74,9 @@ gestützt auf § 39 Abs. 1 lit. d der Kantonsverfassung vom 2. Dezember 1889[^1]
 <sup>2</sup> Die Handänderungssteuer wird zum Satze von 1,5 Prozent erhoben bei
 
 - a) Erwerb eines ausschliesslich und während mindestens 6 Jahren dauernd selbstbewohnten Grundstücks;
-- b) Veräusserung eines ausschliesslich und während mindestens sechs Jahren dauernd selbstbewohnten Grundstücks, soweit der Veräusserungserlös grundsätzlich innert einjähriger Frist zum Erwerb eines gleichgenutzten Ersatzgrundstücks innerhalb des Kantons verwendet wird.
+- b) Veräusserung eines ausschliesslich und während mindestens sechs Jahren dauernd selbstbewohnten Grundstücks, soweit der Veräusserungserlös grundsätzlich innert einjähriger Frist zum Erwerb eines gleichgenutzten Ersatzgrundstücks innerhalb des Kantons verwendet wird;
+- c) \* Erwerb eines Grundstücks durch eine Organisation des gemeinnützigen Wohnungsbaus im Sinne des Wohnraumfördergesetzes; veräussert eine Organisation des gemeinnützigen Wohnungsbaus eine Wohnliegenschaft zwecks Erwerbs eines gleichgenutzten Ersatzgrundstücks, gilt lit. b sinngemäss;
+- d) \* Erwerb eines Grundstücks durch eine Wohngenossenschaft, die nicht bereits unter die Privilegierung gemäss lit. c fällt, wenn ihre Mieterinnen und Mieter mehrheitlich zugleich auch Genossenschaftsmitglieder sind, das Genossenschaftskapital zur Hauptsache von ihnen eingebracht und maximal bis zu einem um 1 Prozent unter dem Zinssatz der Basler Kantonalbank für variable erste Hypotheken liegenden Satz verzinst und das Grundstück während mindestens sechs Jahren mehrheitlich von Genossenschaftsmitgliedern selbst bewohnt wird; veräussert eine Wohngenossenschaft eine Wohnliegenschaft zwecks Erwerbs eines gleichgenutzten Ersatzgrundstücks, gilt lit. b sinngemäss.
 
 ###### § 5 Steuersubjekt
 
@@ -86,7 +88,7 @@ gestützt auf § 39 Abs. 1 lit. d der Kantonsverfassung vom 2. Dezember 1889[^1]
 - d) wer später in die Rechte der Erwerber oder Erwerberinnen aus einem steuerbaren Erwerbsgeschäft eintritt;
 - e) \* wer Anteilsrechte an einer Immobiliengesellschaft erwirbt, soweit er dadurch alleine, gemeinsam mit dem Ehepartner, dem eingetragenen Partner oder mit ihm gesellschaftsrechtlich verbundenen Personen über 50 Prozent des nominellen oder des stimmberechtigten Aktienkapitals, Stammkapitals oder Genossenschaftskapitals erlangt oder schon innegehabt hat.
 
-<sup>2</sup> Bei Erwerb eines Grundstücks im Sinne von § 4 Abs. 2 lit. a ist der Veräusserer oder die Veräussererin steuerpflichtig.
+<sup>2</sup> Bei Erwerb eines Grundstücks im Sinne von § 4 Abs. 2 lit. a, c oder d ist die Veräussererin bzw. der Veräusserer steuerpflichtig. \*
 
 ###### § 6 Steuerbefreite Personen
 
@@ -197,6 +199,9 @@ KB 29.06.1996
 | 18.10.2006 | 01.01.2007 | § 4 Abs. 1, lit. c) | geändert | - |
 | 18.10.2006 | 01.01.2007 | § 5 Abs. 1, lit. e) | geändert | - |
 | 08.09.2010 | 24.10.2010 | § 14 Abs. 2 | geändert | - |
+| 05.06.2013 | 01.07.2014 | § 4 Abs. 2, lit. c) | eingefügt | - |
+| 05.06.2013 | 01.07.2014 | § 4 Abs. 2, lit. d) | eingefügt | - |
+| 05.06.2013 | 01.07.2014 | § 5 Abs. 2 | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -208,7 +213,10 @@ KB 29.06.1996
 | § 4 Abs. 1, lit. g) | 21.10.2004 | 09.12.2004 | aufgehoben | - |
 | § 4 Abs. 1, lit. h) | 21.10.2004 | 09.12.2004 | aufgehoben | - |
 | § 4 Abs. 1, lit. i) | 21.10.2004 | 09.12.2004 | aufgehoben | - |
+| § 4 Abs. 2, lit. c) | 05.06.2013 | 01.07.2014 | eingefügt | - |
+| § 4 Abs. 2, lit. d) | 05.06.2013 | 01.07.2014 | eingefügt | - |
 | § 5 Abs. 1, lit. e) | 18.10.2006 | 01.01.2007 | geändert | - |
+| § 5 Abs. 2 | 05.06.2013 | 01.07.2014 | geändert | - |
 | § 6 Abs. 1, lit. b) | 12.04.2000 | 01.01.2001 | geändert | - |
 | § 7 Abs. 1 | 12.04.2000 | 01.01.2001 | geändert | - |
 | § 7 Abs. 3 | 12.04.2000 | 01.01.2001 | geändert | - |
