@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Verordnung vom 16. März 2007 über die Präferenz-Zollansätze zugunsten der Entwicklungsländer (Zollpräferenzenverordnung)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20130101-de-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20140701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20140701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zugunsten der Entwicklungsländer
 632.911
 
 (Zollpräferenzenverordnung)
-vom 16. März 2007 (Stand am 1. Januar 2013)
+vom 16. März 2007 (Stand am 1. Juli 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 1 Absatz 1 des Zollpräferenzengesetzes vom 9. Oktober 19811,
@@ -72,7 +72,7 @@ Fassung gemäss Ziff. I der V vom 25. März 2009, in Kraft seit 1. April 2009
 
 632.911
 
-Zollbehandlung zugunsten der Entwicklungsländer
+Zolltarife
 
 2 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)6
 
@@ -195,7 +195,7 @@ SR 946.201
 632.911
 Art. 9
 
-Zollbehandlung zugunsten der Entwicklungsländer
+Zolltarife
 
 Aufhebung bisherigen Rechts
 
@@ -261,7 +261,6 @@ AZ
 BA
 BD
 BF
-BH
 BI
 BJ
 BO
@@ -277,7 +276,6 @@ Aserbaidschan
 Bosnien und Herzegowina
 Bangladesch
 Burkina Faso
-Bahrain
 Burundi
 Benin
 Bolivien
@@ -316,14 +314,15 @@ nicht anwendbar.
 X
 X
 
-Fassung gemäss Ziff. I der V vom 15. Aug. 2012, in Kraft seit 1. Sept. 2012
-(AS 2012 4331).
+Fassung gemäss Ziff. I der V vom 15. Aug. 2012 (AS 2012 4331). Bereinigt gemäss
+Ziff. I der V vom 17. Sept. 2010 (AS 2010 4097, 2014 1463) und Ziff. I Abs. 1 der V
+vom 6. Juni 2014, in Kraft seit 1. Juli 2014 (AS 2014 1573).
 
 5
 
 632.911
 
-Zollbehandlung zugunsten der Entwicklungsländer
+Zolltarife
 
 A
 
@@ -333,41 +332,12 @@ C
 
 CF
 
-X
-
-CG
-CI
-CK
-CM
-CN
-
 Zentralafrikanische
 Republik
 Republik Kongo
 Côte d’Ivoire
 Cookinseln
 Kamerun
-China
-
-CR
-CU
-CV
-DJ
-DM
-DO
-DZ
-EC
-ER
-ET
-FJ
-FM
-GA
-GD
-GE
-GH
-GM
-GN
-
 Costa Rica
 Kuba
 Kap Verde
@@ -386,74 +356,6 @@ Georgien
 Ghana
 Gambia
 Guinea
-
-6
-
-D E
-
-X
-Die Präferenzansätze der
-Kapitel 50–64 des schweizerischen
-Zolltarifs (Spinnstoffe, Waren daraus
-und Schuhe) sowie der Nrn. 9405.9912
-(Lampenschirme) und ex 9619.0000
-(hygienische Binden und Tampons,
-Windeln für Kleinkinder und ähnliche
-Waren aus Spinnstoffen) sind auf
-Waren mit Ursprung in diesem Land
-nicht anwendbar, ausgenommen:
-Waren der Nrn. ex 5007.2010
-(Pongée-, Habutai-, Honan-, Shantung
-oder Corahgewebe und ähnliche ostasiatische Gewebe, ganz aus Seide,
-nicht mit Schappeseide Bourretteseide
-oder anderen Spinnstoffen gemischt),
-5101.1100/1900, 5307.2000,
-5310.1000/9000, 5607.9020,
-ex 5608.9000 (Jute und Kokosprodukte), 5701.1000/5703.9000,
-5705.0000, 5805.0000, 6305.1000,
-ex 6305.9000 (Kokosprodukte).
-
-X
-
-X
-X
-
-X
-X
-
-X
-
-X
-
-632.911
-
-Zollpräferenzenverordnung
-
-A
-
-B
-
-C
-
-GQ
-GT
-GW
-GY
-HN
-HT
-ID
-IN
-IQ
-IR
-JM
-KE
-KG
-KH
-KI
-KM
-KN
-KP
-
 Äquatorialguinea
 Guatemala
 Guinea-Bissau
@@ -475,23 +377,65 @@ Demokratische Volksrepublik Korea
 
 X
 
-KZ
-LA
-LC
-LK
-LR
-LY
-MD
+CG
+CI
+CK
+CM
+CR
+CU
+CV
+DJ
+DM
+DO
+DZ
+EC
+ER
+ET
+FJ
+FM
+GA
+GD
+GE
+GH
+GM
+GN
+GQ
+GT
+GW
+GY
+HN
+HT
+ID
+IN
+IQ
+IR
+JM
+KE
+KG
+KH
+KI
+KM
+KN
+KP
 
-Kasachstan
-Laos
-St. Lucia
-Sri Lanka
-Liberia
-Libyen
-Moldau
+6
 
 D E
+
+X
+
+X
+
+X
+X
+
+X
+X
+X
+
+X
+
+X
 
 X
 X
@@ -506,6 +450,19 @@ Kapitel 50–64 des schweizerischen
 Zolltarifs (Spinnstoffe, Waren daraus
 und Schuhe) sowie der Nrn. 9405.9912
 (Lampenschirme) und ex 9619.0000
+
+632.911
+
+Zollpräferenzenverordnung
+
+A
+
+B
+
+C
+
+D E
+
 (hygienische Binden und Tampons,
 Windeln für Kleinkinder und ähnliche
 Waren aus Spinnstoffen) sind auf
@@ -521,22 +478,13 @@ oder anderen Spinnstoffen gemischt),
 ex 5608.9000 (Jute und Kokosprodukte), 5701.1000/5703.9000,
 5705.0000, 5805.0000, 6305.1000,
 ex 6305.9000 (Kokosprodukte).
-
-X
-X
-
-7
-
-632.911
-
-Zollbehandlung zugunsten der Entwicklungsländer
-
-A
-
-B
-
-C
-
+KZ
+LA
+LC
+LK
+LR
+LY
+MD
 MG
 MH
 ML
@@ -555,15 +503,64 @@ NI
 NP
 NR
 NU
-OM
 PA
 PG
 PH
 PK
+
+Kasachstan
+Laos
+St. Lucia
+Sri Lanka
+Liberia
+Libyen
+Moldau
+Madagaskar
+Marshallinseln
+Mali
+Myanmar
+Mongolei
+Mauretanien
+Montserrat
+Mauritius
+Malediven
+Malawi
+Malaysia
+Mosambik
+Niger
+Nigeria
+Nicaragua
+Nepal
+Nauru
+Niue
+Panama
+Papua-Neuguinea
+Philippinen
+Pakistan
+
+X
+X
+X
+X
+X
+X
+
+X
+X
+X
+X
+
+7
+
+632.911
+
+A
+
+B
+
 PW
 PY
 RW
-SA
 SB
 SC
 SD
@@ -583,34 +580,17 @@ TJ
 TK
 TL
 TM
+TO
+TV
+TZ
+UG
+UY
+UZ
+VC
 
-Madagaskar
-Marshallinseln
-Mali
-Myanmar
-Mongolei
-Mauretanien
-Montserrat
-Mauritius
-Malediven
-Malawi
-Malaysia
-Mosambik
-Niger
-Nigeria
-Nicaragua
-Nepal
-Nauru
-Niue
-Oman
-Panama
-Papua-Neuguinea
-Philippinen
-Pakistan
 Palau
 Paraguay
 Ruanda
-Saudi-Arabien
 Salomoninseln
 Seychellen
 Sudan
@@ -630,58 +610,6 @@ Tadschikistan
 Tokelau
 Timor-Leste
 Turkmenistan
-
-X
-
-8
-
-D E
-
-X
-X
-X
-
-X
-X
-X
-X
-
-X
-X
-X
-
-X
-
-X
-X
-X
-
-X
-
-X
-X
-X
-
-X
-
-X
-
-632.911
-
-Zollpräferenzenverordnung
-
-A
-
-B
-
-TO
-TV
-TZ
-UG
-UY
-UZ
-VC
-
 Tonga
 Tuvalu
 Tansania
@@ -710,6 +638,10 @@ YE
 ZM
 ZW
 
+8
+
+Zolltarife
+
 C
 
 D E
@@ -719,15 +651,32 @@ X
 X
 
 X
+
 X
 X
 X
 
-9
+X
+
+X
+X
+X
+
+X
+X
+X
+X
+
+X
+X
+X
+X
+
+X
 
 632.911
 
-Zollbehandlung zugunsten der Entwicklungsländer
+Zollpräferenzenverordnung
 
 Anhang 214
 (Art. 3 und 4)
@@ -804,8 +753,6 @@ Fr./100 kg brutto Fr./100 kg brutto
 
 15
 
-10
-
 frei
 9.—
 9.—
@@ -828,16 +775,19 @@ frei
 10.—
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 25. März 2009 (AS 2009 1149). Bereinigt
-gemäss Ziff. I Abs. 2 der V vom 10. Juni 2011 (AS 2011 2541) und Anhang 3 Ziff. 11 der
-V vom 22. Juni 2011 über die Änderung des Zolltarifs, in Kraft seit 1. Jan. 2012
-(AS 2011 3331).
+gemäss Ziff. I Abs. 2 der V vom 10. Juni 2011 (AS 2011 2541), Anhang 3 Ziff. 11 der V
+vom 22. Juni 2011 über die Änderung des Zolltarifs (AS 2011 3331) und Ziff. I Abs. 2
+der V vom 6. Juni 2014, in Kraft seit 1. Juli 2014 (AS 2014 1573). Das Inkrafttreten der
+Änd. betreffend Bosnien und Herzegowina wird zu einem späteren Zeitpunkt festgelegt.
 SR 632.10 Anhang
+
+9
 
 632.911
 
-Zollpräferenzenverordnung
-
 Tarif-Nr.
+
+Zolltarife
 
 Präferenz-Zollansatz
 anwendbar
@@ -894,6 +844,8 @@ frei
 0303. 19 00/29 00
 89 10, 90 00
 
+10
+
 Zollkontingente; besondere Bestimmungen
 
 Normalansatz
@@ -918,6 +870,14 @@ frei
 
 frei
 frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
 
 10.—
 30.—
@@ -945,22 +905,11 @@ frei
 75.—
 75.—
 
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-
-11
-
 632.911
 
-Tarif-Nr.
+Zollpräferenzenverordnung
 
-Zollbehandlung zugunsten der Entwicklungsländer
+Tarif-Nr.
 
 Präferenz-Zollansatz
 anwendbar
@@ -1012,10 +961,6 @@ anwendbar
 
 16
 
-12
-
-beweglicher Teilbetrag
-
 Zollkontingente; besondere Bestimmungen
 
 Normalansatz
@@ -1054,6 +999,10 @@ bT
 8.—
 30.—
 19.—
+
+Akazienhonig
+anderer
+
 frei
 frei
 frei
@@ -1068,14 +1017,15 @@ frei
 17.—
 20.—
 
-Akazienhonig
-anderer
+beweglicher Teilbetrag
+
+11
 
 632.911
 
-Zollpräferenzenverordnung
-
 Tarif-Nr.
+
+Zolltarife
 
 Präferenz-Zollansatz
 anwendbar
@@ -1133,6 +1083,8 @@ anwendbar
 90 30/90 31
 90 40/90 41
 
+12
+
 20.—
 frei
 frei
@@ -1152,6 +1104,37 @@ frei
 frei
 5.—
 5.—
+frei
+frei
+frei
+5.—
+frei
+frei
+frei
+frei
+frei
+5.—
+5.—
+5.—
+5.—
+5.—
+3.50
+3.50
+5.—
+5.—
+5.—
+5.—
+5.—
+5.—
+5.—
+3.50
+2.—
+2.—
+2.—
+2.—
+3.50
+5.—
+5.—
 
 Zollkontingente; besondere Bestimmungen
 
@@ -1162,45 +1145,11 @@ minus
 
 5.—
 
-frei
-frei
-frei
-5.—
-frei
-frei
-frei
-frei
-frei
-5.—
-5.—
-5.—
-5.—
-5.—
-3.50
-3.50
-5.—
-5.—
-5.—
-5.—
-5.—
-5.—
-5.—
-3.50
-2.—
-2.—
-2.—
-2.—
-3.50
-5.—
-5.—
-
-13
-
 632.911
 
-Tarif-Nr.
+Zollpräferenzenverordnung
 
-Zollbehandlung zugunsten der Entwicklungsländer
+Tarif-Nr.
 
 Präferenz-Zollansatz
 anwendbar
@@ -1238,53 +1187,10 @@ anwendbar
 99 80
 99 99
 0710. 40 00
-0711. 90 10
+0711 90 10
 0712. 20 00
 90 21
 90 81/90 89
-
-5.—
-5.—
-5.—
-5.—
-5.—
-frei
-5.—
-frei
-5.—
-frei
-frei
-frei
-frei
-frei
-5.—
-frei
-frei
-5.—
-5.—
-5.—
-5.—
-frei
-5.—
-frei
-5.—
-5.—
-5.—
-
-14
-
-3.50
-
-5.—
-5.—
-5.—
-5.—
-
-frei
-frei
-frei
-
-frei
 0713. 10 19
 10 99
 20 99
@@ -1295,12 +1201,47 @@ frei
 34 99, 35 99
 39 99, 50 99
 60 99, 90 89
+0714. 10 90, 20 90
+30 90, 40 90
+50 90, 90 80
+0801. 11 00/19 00
 
 Zollkontingente; besondere Bestimmungen
 
 Normalansatz
 minus
 
+5.—
+5.—
+5.—
+5.—
+5.—
+frei
+5.—
+frei
+5.—
+frei
+frei
+frei
+frei
+frei
+5.—
+frei
+frei
+5.—
+5.—
+5.—
+5.—
+frei
+5.—
+frei
+5.—
+5.—
+5.—
+frei
+frei
+frei
+frei
 frei
 frei
 frei
@@ -1312,30 +1253,33 @@ frei
 frei
 frei
 
-50 %
+3.50
+
+5.—
+5.—
+5.—
+5.—
+
 10.—
-50 %
 
-CN
-andere Länder als CN
-Knoblauch und Tomaten, unvermischt:
-CN
-Knoblauch und Tomaten, unvermischt:
-andere Länder als CN
+Knoblauch und Tomaten, unvermischt
+
+–.75
+–.75
+–.75
+frei
+
+13
 
 632.911
 
-Zollpräferenzenverordnung
-
 Tarif-Nr.
+
+Zolltarife
 
 Präferenz-Zollansatz
 anwendbar
 
-0714. 10 90, 20 90
-30 90, 40 90
-50 90, 90 80
-0801. 11 00/19 00
 0802. 21 90, 22 90
 31 90, 32 90
 61 00/90 90
@@ -1381,16 +1325,17 @@ anwendbar
 0906. 20 00
 0908. 12 00, 22 00
 32 00
+0909. 21 00/
+0910. 99 00
+1001. 19 90
+
+14
 
 Zollkontingente; besondere Bestimmungen
 
 Normalansatz
 minus
 
-–.75
-–.75
-–.75
-frei
 frei
 frei
 frei
@@ -1420,6 +1365,8 @@ frei
 frei
 frei
 
+frei
+frei
 frei
 frei
 frei
@@ -1441,28 +1388,21 @@ frei
 5.—
 15.50
 
-15
-
 632.911
 
-Tarif-Nr.
+Zollpräferenzenverordnung
 
-Zollbehandlung zugunsten der Entwicklungsländer
+Tarif-Nr.
 
 Präferenz-Zollansatz
 anwendbar
 
-0909. 21 00/
-0910. 99 00
-1001. 19 90
 1006. 30 90
 40 90
 1007. 10 00, 90 90
 1008. 50 29
 90 27
 
-frei
-frei
 frei
 frei
 frei
@@ -1505,6 +1445,11 @@ frei
 1208. 10 90
 90 90
 1404. 20 90
+1501. 10 91/10 99
+20 91/20 99
+90 91/90 99
+1502. 10 91/10 99
+90 91/90 99
 
 frei
 frei
@@ -1542,8 +1487,11 @@ frei
 frei
 frei
 frei
-
-16
+frei
+frei
+frei
+frei
+frei
 
 Zollkontingente; besondere Bestimmungen
 
@@ -1553,31 +1501,29 @@ minus
 Amaranth (Amaranthus L.) und Kañiwa
 (Chenopodium pallidicaule)
 
+zu technischen Zwecken
+zu technischen Zwecken
+zu technischen Zwecken
+zu technischen Zwecken
+zu technischen Zwecken
+
+15
+
 632.911
 
-Zollpräferenzenverordnung
-
 Tarif-Nr.
+
+Zolltarife
 
 Präferenz-Zollansatz
 anwendbar
 
-1501. 10 91/10 99
-20 91/20 99
-90 91/90 99
-1502. 10 91/10 99
-90 91/90 99
 1504. 10 98/10 99
 20 91/20 99
 30 91/30 99
 1505. 00 99
 1506. 00 91/00 99
 
-frei
-frei
-frei
-frei
-frei
 frei
 frei
 frei
@@ -1622,6 +1568,11 @@ frei
 10 72, 10 77
 10 82, 10 87
 10 92, 10 97
+90 20
+90 62, 90 67
+1518. 00 19
+00 89/00 92
+00 97
 
 frei
 frei
@@ -1661,17 +1612,19 @@ bT
 bT
 bT
 bT
+frei
+bT
+frei
+frei
+frei
+
+16
 
 Zollkontingente; besondere Bestimmungen
 
 Normalansatz
 minus
 
-zu technischen Zwecken
-zu technischen Zwecken
-zu technischen Zwecken
-zu technischen Zwecken
-zu technischen Zwecken
 zu technischen Zwecken
 zu technischen Zwecken
 zu technischen Zwecken
@@ -1712,22 +1665,17 @@ zu technischen Zwecken
 zu technischen Zwecken
 zu technischen Zwecken
 
-17
+zu technischen Zwecken
 
 632.911
 
-Tarif-Nr.
+Zollpräferenzenverordnung
 
-Zollbehandlung zugunsten der Entwicklungsländer
+Tarif-Nr.
 
 Präferenz-Zollansatz
 anwendbar
 
-90 20
-90 62, 90 67
-1518. 00 19
-00 89/00 92
-00 97
 1520. 00 00
 1521. 90 20
 1601. 00 21, 00 31
@@ -1750,16 +1698,9 @@ Normalansatz
 minus
 
 frei
-bT
-frei
-frei
-frei
-frei
 frei
 
 frei
-
-zu technischen Zwecken
 
 15.—
 15.—
@@ -1803,26 +1744,29 @@ frei
 90 71/90 89
 2001. 90 11
 90 20
+90 92
 
-18
+frei
+bT
+bT
+frei
+bT
+frei
+bT
+bT
+bT
+bT
+bT
+frei
+frei
+frei
+
+90 98
 
 frei
-frei
-bT
-frei
-bT
-frei
-bT
-bT
-frei
-bT
-frei
-bT
-bT
-bT
-bT
-bT
-frei
+
+2002. 90 10
+
 frei
 
 jährliches Zollkontingent von 7000 t
@@ -1831,24 +1775,28 @@ Raffination
 jährliches Zollkontingent von
 10 000 t netto
 
+frei
+frei
+bT
+frei
+bT
+
+Palmherzen; Yamswurzeln, Süsskartoffeln und ähnliche geniessbare Pflanzenteile mit einem Gehalt an Stärke von
+5 Gewichtsprozent oder mehr
+Früchte der Gattungen Capsicum oder
+Pimenta, Pilze, Kapern und Oliven
+
+17
+
 632.911
 
-Zollpräferenzenverordnung
-
 Tarif-Nr.
+
+Zolltarife
 
 Präferenz-Zollansatz
 anwendbar
 
-90 92
-
-frei
-
-90 98
-
-frei
-
-2002. 90 10
 2004. 10 12
 10 14, 10 92
 10 94
@@ -1858,12 +1806,6 @@ frei
 2005. 60 90
 2006. 00 10/00 20
 00 80
-
-frei
-bT
-bT
-bT
-frei
 
 frei
 frei
@@ -1922,21 +1864,29 @@ frei
 90 98/90 99
 2101. 11 00
 12 11
+12 19
+12 91
+12 99
+20 11
+20 19
+20 91
+20 99/30 00
 
 frei
 frei
 
+18
+
+bT
+bT
+bT
+frei
 frei
 
 Zollkontingente; besondere Bestimmungen
 
 Normalansatz
 minus
-
-Palmherzen; Yamswurzeln, Süsskartoffeln und ähnliche geniessbare Pflanzenteile mit einem Gehalt an Stärke von
-5 Gewichtsprozent oder mehr
-Früchte der Gattungen Capsicum oder
-Pimenta, Pilze, Kapern und Oliven
 
 5.10
 4.20
@@ -1953,6 +1903,13 @@ frei
 frei
 Frei
 bT
+frei
+bT
+frei
+bT
+frei
+bT
+frei
 
 nicht auf der Grundlage von Kernobst,
 Kirschen oder Zwetschgen
@@ -1972,24 +1929,15 @@ Kirschen oder Zwetschgen
 14.—
 14.—
 
-19
-
 632.911
 
-Tarif-Nr.
+Zollpräferenzenverordnung
 
-Zollbehandlung zugunsten der Entwicklungsländer
+Tarif-Nr.
 
 Präferenz-Zollansatz
 anwendbar
 
-12 19
-12 91
-12 99
-20 11
-20 19
-20 91
-20 99/30 00
 2102. 10 99
 20 19
 20 29/30 00
@@ -2030,21 +1978,18 @@ anwendbar
 2708. 1000
 2712. 1000/
 2853. 0000
-
-20
+2903. 1100/
+2904.9090
+2905. 11 90, 12 90
+13 00, 14 90
+16 90, 17 00
+19 80, 22 99
 
 Zollkontingente; besondere Bestimmungen
 
 Normalansatz
 minus
 
-frei
-bT
-frei
-bT
-frei
-bT
-frei
 frei
 frei
 frei
@@ -2086,27 +2031,29 @@ nicht auf der Grundlage von Kernobst
 5.50
 frei
 frei
-frei
-frei
-frei
 
 Beedies
 
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+
+19
+
 632.911
 
-Zollpräferenzenverordnung
-
 Tarif-Nr.
+
+Zolltarife
 
 Präferenz-Zollansatz
 anwendbar
 
-2903. 1100/
-2904.9090
-2905. 11 90, 12 90
-13 00, 14 90
-16 90, 17 00
-19 80, 22 99
 29 99/42 00
 43 00
 44 00/59 90
@@ -2147,17 +2094,21 @@ anwendbar
 10 90/90 19
 90 91
 90 98
+3825. 10 00/69 00
+90 90
+3826. 00 90
+3901. 10 00/
+4911. 99 00
+5004. 00 10/
+5007. 90 30
+
+20
 
 Zollkontingente; besondere Bestimmungen
 
 Normalansatz
 minus
 
-frei
-frei
-frei
-frei
-frei
 frei
 bT
 frei
@@ -2178,12 +2129,9 @@ frei
 
 frei
 frei
-
-30 %
-
-CN
-andere Länder als CN
-
+frei
+frei
+frei
 frei
 frei
 frei
@@ -2198,24 +2146,18 @@ frei
 1.50
 2.—
 
-21
+frei
+50 %
 
 632.911
 
-Tarif-Nr.
+Zollpräferenzenverordnung
 
-Zollbehandlung zugunsten der Entwicklungsländer
+Tarif-Nr.
 
 Präferenz-Zollansatz
 anwendbar
 
-3825. 10 00/69 00
-90 90
-3826. 00 90
-3901. 10 00/
-4911. 99 00
-5004. 00 10/
-5007. 90 30
 5104. 00 00/
 5109. 90 00
 5110. 00 10/00 90
@@ -2251,18 +2193,11 @@ anwendbar
 6602. 00 00/
 9706. 00 00
 
-22
-
 Zollkontingente; besondere Bestimmungen
 
 Normalansatz
 minus
 
-frei
-frei
-frei
-frei
-50 %
 50 %
 frei
 50 %
@@ -2284,28 +2219,29 @@ frei
 50 %
 frei
 50 %
-
 frei
 frei
 frei
 
-Zollpräferenzenverordnung
+21
 
 632.911
+
+Zolltarife
+
 Anhang 2a17
 
 17
+
+22
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 7. Dez. 2007 (AS 2007 7053). Aufgehoben
 durch Ziff. II Abs. 2 der V vom 25. März 2009, in Kraft seit 1. April 2009
 (AS 2009 1149).
 
-23
+Zollpräferenzenverordnung
 
 632.911
-
-Zollbehandlung zugunsten der Entwicklungsländer
-
 Anhang 3
 (Art. 10)
 
@@ -2324,4 +2260,10 @@ Saccharose, fest):
 1. Juli 2008 – Abbau Normaltarif um 80 %
 1. Juli 2009 – vollständiger Abbau
 
+23
+
+632.911
+
 24
+
+Zolltarife
