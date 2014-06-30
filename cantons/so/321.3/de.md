@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "321.3"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/321.3/versions/4074/show_as_json"
+version: "2014-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/321.3/versions/4291/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16434"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerisch
 
 (EG StPO)
 
-Vom 10.03.2010 (Stand 01.01.2013)
+Vom 10.03.2010 (Stand 01.07.2014)
 
 Der Kantonsrat von Solothurn
 
@@ -153,7 +153,7 @@ beschliesst:
 
 ###### § 17 Rechte und Pflichten der Inhaftierten (Art. 235 StPO)
 
-<sup>1</sup> Soweit der Vollzug der Untersuchungs- und Sicherheitshaft nicht in Artikel 234 und 235 StPO geregelt ist, richten sich die Rechte und Pflichten der Inhaftierten nach dem Gesetz über den Vollzug von Freiheitsstrafen, Ersatzfreiheitsstrafen, gemeinnütziger Arbeit, therapeutischen Massnahmen und Verwahrung[^9].
+<sup>1</sup> Soweit der Vollzug der Untersuchungs- und Sicherheitshaft nicht in Artikel 234 und 235 StPO[^9] geregelt ist, richten sich die Rechte und Pflichten der Gefangenen nach dem Gesetz über den Justizvollzug (Justizvollzugsgesetz) vom 13. November 2013[^10].\*
 
 ###### § 18 Aussonderung zum Schutz von Berufsgeheimnissen (Art. 271 Abs. 1 StPO)
 
@@ -175,7 +175,7 @@ beschliesst:
 
 ###### § 21 Antragsrecht der Sozialhilfebehörden und weiterer Behörden bei Vernachlässigung von Unterhaltspflichten (Art. 217 StGB)
 
-<sup>1</sup> Bei Vernachlässigung von Unterhaltspflichten können im Sinne von Artikel 217 Absatz 2 StGB[^10] das Departement des Innern, die Vorstehenden der Oberämter, die Sozialkommissionen der Sozialregionen sowie die Kindes- und Erwachsenenschutzbehörden Strafantrag stellen.\*
+<sup>1</sup> Bei Vernachlässigung von Unterhaltspflichten können im Sinne von Artikel 217 Absatz 2 StGB[^11] das Departement des Innern, die Vorstehenden der Oberämter, die Sozialkommissionen der Sozialregionen sowie die Kindes- und Erwachsenenschutzbehörden Strafantrag stellen.\*
 
 ###### § 22 Genehmigung von Nichtanhandnahme-, Sistierungs und Einstellungsverfügungen; Rechtsmittel (Art. 310, 314 und 322 StPO)
 
@@ -201,7 +201,7 @@ beschliesst:
 
 ###### § 25 Gebührentarif, Kosten (Art. 424 StPO)
 
-<sup>1</sup> Die Erhebung der Verfahrenskosten richtet sich nach dem Gebührentarif[^11], soweit die Schweizerische Strafprozessordnung keine Regelung enthält.
+<sup>1</sup> Die Erhebung der Verfahrenskosten richtet sich nach dem Gebührentarif[^12], soweit die Schweizerische Strafprozessordnung keine Regelung enthält.
 
 ###### § 26 Entschädigung von Privatpersonen
 
@@ -213,7 +213,7 @@ beschliesst:
 
 <sup>1</sup> Für den Vollzug von Freiheitsstrafen, von gemeinnütziger Arbeit und von Massnahmen ist bei Erwachsenen das Departement des Innern zuständig.
 
-<sup>2</sup> Der Vollzug richtet sich nach dem Gesetz über den Vollzug von Freiheitsstrafen, Ersatzfreiheitsstrafen, gemeinnütziger Arbeit, therapeutischen Massnahmen und Verwahrung[^12].
+<sup>2</sup> Der Vollzug richtet sich nach dem Justizvollzugsgesetz[^13].\*
 
 <sup>3</sup> Die zuständige Stelle des Departements trifft die in diesem Bereich notwendigen nachträglichen Anordnungen, soweit diese nicht durch das Bundesrecht oder das kantonale Recht ausdrücklich einer anderen Behörde vorbehalten werden.
 
@@ -327,12 +327,12 @@ beschliesst:
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-- a) Strafprozessordnung (StPO) vom 7. Juni 1970[^13];
-- b) Kantonsratsbeschluss vom 12. Juni 1994 betreffend den Beitritt des Kantons Solothurn zum Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen vom 5. November 1992[^14].
+- a) Strafprozessordnung (StPO) vom 7. Juni 1970[^14];
+- b) Kantonsratsbeschluss vom 12. Juni 1994 betreffend den Beitritt des Kantons Solothurn zum Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen vom 5. November 1992[^15].
 
 <sup>2</sup> Folgender Erlass wird aus der Gesetzessammlung entfernt:
 
-- a) Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen vom 5. November 1992[^15].
+- a) Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen vom 5. November 1992[^16].
 
 ###### § 43 Inkrafttreten
 
@@ -360,6 +360,8 @@ GS 105, 51
 | 25.01.2012 | 01.01.2013 | § 31 Abs. 2 | geändert | GS 2012, 8 |
 | 11.03.2012 | 01.07.2012 | § 9<sup>bis</sup> | eingefügt | GS 2012, 16 |
 | 11.03.2012 | 01.07.2012 | § 9<sup>ter</sup> | eingefügt | GS 2012, 16 |
+| 13.11.2013 | 01.07.2014 | § 17 Abs. 1 | geändert | GS 2013, 49 |
+| 13.11.2013 | 01.07.2014 | § 27 Abs. 2 | geändert | GS 2013, 49 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -371,7 +373,9 @@ GS 105, 51
 | § 9 Abs. 1<sup>quater</sup> | 09.11.2011 | 01.03.2012 | eingefügt | GS 2011, 28 |
 | § 9<sup>bis</sup> | 11.03.2012 | 01.07.2012 | eingefügt | GS 2012, 16 |
 | § 9<sup>ter</sup> | 11.03.2012 | 01.07.2012 | eingefügt | GS 2012, 16 |
+| § 17 Abs. 1 | 13.11.2013 | 01.07.2014 | geändert | GS 2013, 49 |
 | § 21 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 27 Abs. 2 | 13.11.2013 | 01.07.2014 | geändert | GS 2013, 49 |
 | § 31 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 
 [^1]: SR 312.0.
@@ -382,10 +386,11 @@ GS 105, 51
 [^6]: BGS 511.515.
 [^7]: SR 312.0.
 [^8]: BGS 511.515.
-[^9]: BGS 331.11.
-[^10]: SR 311.0.
-[^11]: BGS 615.11.
-[^12]: BGS 331.11.
-[^13]: GS 85, 73 (BGS 321.1).
-[^14]: GS 93, 120 (BGS 329.21).
-[^15]: GS 93, 122 (BGS 329.22).
+[^9]: SR 312.0.
+[^10]: BGS 331.11.
+[^11]: SR 311.0.
+[^12]: BGS 615.11.
+[^13]: BGS 331.11.
+[^14]: GS 85, 73 (BGS 321.1).
+[^15]: GS 93, 120 (BGS 329.21).
+[^16]: GS 93, 122 (BGS 329.22).
