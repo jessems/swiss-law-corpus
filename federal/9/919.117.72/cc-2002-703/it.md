@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Ordinanza del 30 ottobre 2002 concernente l'estensione delle misure di solidarietà delle organizzazioni di categoria e delle organizzazioni di produttori (Ordinanza sulle organizzazioni di categoria e sulle organizzazioni di produttori, OOCOP)"
 short: "OOCOP"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20140101-it-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20140701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle organizzazioni di categoria e delle organizzazioni
 di produttori
 (Ordinanza sulle organizzazioni di categoria e sulle organizzazioni
 di produttori, OOCOP)
-del 30 ottobre 2002 (Stato 1° gennaio 2014)
+del 30 ottobre 2002 (Stato 1° luglio 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 9 e 177 capoverso 1 della legge del 29 aprile 19981 sull’agricoltura
@@ -71,7 +71,7 @@ RS 910.1
 
 919.117.72
 
-Esecuzione della legge sull’'agricoltura
+Esecuzione della L sull’agricoltura
 
 b.
 
@@ -213,7 +213,7 @@ terzi.
 
 919.117.72
 
-Esecuzione della legge sull’'agricoltura
+Esecuzione della L sull’agricoltura
 
 3 Un’organizzazione di categoria deve prendere decisioni a maggioranza dei due
 
@@ -361,7 +361,7 @@ Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 200
 
 919.117.72
 
-Esecuzione della legge sull’'agricoltura
+Esecuzione della L sull’agricoltura
 
 3 Essi non devono in alcun caso essere destinati al finanziamento di misure i cui
 
@@ -440,7 +440,7 @@ La presente ordinanza entra in vigore il 1º gennaio 2003.
 
 919.117.72
 
-Esecuzione della legge sull’'agricoltura
+Esecuzione della L sull’agricoltura
 
 Allegato 110
 (art. 10)
@@ -495,8 +495,9 @@ seguenti importi.
 8
 
 Aggiornato dal n. II dell’O del 14 nov. 2007 (RU 2007 6465), dai n. I delle O del
-23 mag. 2012 (RU 2012 3471), del 7 giu. 2013 (RU 2013 1759) e del 23 ott. 2013,
-in vigore dal 1° gen. 2014 (RU 2013 4025).
+23 mag. 2012 (RU 2012 3471), del 7 giu. 2013 (RU 2013 1759), del 23 ott. 2013
+(RU 2013 4025) e dal n. I dell’O del DEFR del 21 mag. 2014, in vigre dal 1° lug. 2014
+(RU 2014 1713).
 
 919.117.72
 
@@ -574,7 +575,7 @@ le cui forme hanno un peso di 15‒62 chilogrammi.
 
 919.117.72
 
-Esecuzione della legge sull’'agricoltura
+Esecuzione della L sull’agricoltura
 
 4.2 L’organizzazione di categoria del Gruyère può trasmettere ai servizi regionali di
 consulenza in materia di economia lattiera nonché alla Stazione di ricerca Agroscope
@@ -697,7 +698,7 @@ prodotti di regolazione e di sgombero senza aiuto
 
 919.117.72
 
-Esecuzione della legge sull’'agricoltura
+Esecuzione della L sull’agricoltura
 
 4. Statuti o regolamenti
 4.1 Non occorre concludere un contratto scritto se le altre esigenze di cui ai
@@ -798,7 +799,7 @@ d’acquisto e il prezzo indicativo dell’IP Latte per il segmento A, maggiorat
 
 919.117.72
 
-Esecuzione della legge sull’'agricoltura
+Esecuzione della L sull’agricoltura
 
 13. Esecuzione
 L’IP Latte esegue le disposizioni del presente allegato. Versa gli importi riscossi alla
@@ -890,7 +891,7 @@ unità di produzione vengono ricalcolati per ogni quantitativo di produzione del
 
 919.117.72
 
-Esecuzione della legge sull’'agricoltura
+Esecuzione della L sull’agricoltura
 
 rato. In base alla qualità nel periodo di riferimento, le unità di produzione vengono
 classificate nei seguenti sette livelli:
@@ -1010,7 +1011,7 @@ altre unità di produzione della comunità di produzione.
 
 919.117.72
 
-Esecuzione della legge sull’'agricoltura
+Esecuzione della L sull’agricoltura
 
 11. Obbligo di notifica del produttore
 I produttori notificano all’ES il quantitativo di Emmentaler pesato a metà del terzo
@@ -1060,12 +1061,8 @@ per formaggio fuso, grasso» le cui forme pesano più di 70 chilogrammi.
 13.2 Esegue le disposizioni del presente allegato. Riscuote le tasse di cui al
 numero 7.1 e le versa alla Confederazione.
 14. Validità
-14.1 L’obbligo per i non membri di rispettare le disposizioni è applicabile fino al
-30 giugno 2014.
-14.2 Il Dipartimento federale dell’economia, della formazione e della ricerca può
-prorogare la durata di validità di cui al numero 14.1 fino al 30 giugno 2015, se entro
-fine febbraio 2014 l’ES prova per scritto l’efficacia del suo lavoro nell’applicazione
-della strategia nel segmento premium per l’Emmentaler.
+L’obbligo per i non membri di rispettare le disposizioni è applicabile fino al
+30 giugno 2015.
 
 18
 
@@ -1133,7 +1130,7 @@ in vigore dal 1° gen. 2014 (RU 2013 4025).
 
 919.117.72
 
-Esecuzione della legge sull’'agricoltura
+Esecuzione della L sull’agricoltura
 
 B. Organizzazione di produttori Unione svizzera dei contadini
 1. Importo dei contributi
@@ -1249,7 +1246,7 @@ di forme;
 
 919.117.72
 
-Esecuzione della legge sull’'agricoltura
+Esecuzione della L sull’agricoltura
 
 c.
 
@@ -1367,7 +1364,7 @@ RS 916.140
 
 919.117.72
 
-Esecuzione della legge sull’'agricoltura
+Esecuzione della L sull’agricoltura
 
 1.5 Il contributo per i non membri non è riscosso qualora l’importo dovuto secondo
 i numeri 1.1 e 1.2 sia inferiore a dieci franchi.
