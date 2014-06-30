@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "815.21"
 title: "Vollzugsverordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände"
 lang: "de"
-version: "2012-04-01"
-source: "https://www.lexfind.ch/tolv/76875/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/76877/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15417"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Vollzugsverordnung zum Bundesgesetz
 über Lebensmittel und
 Gebrauchsgegenstände (kantonale
 Lebensmittelverordnung)
-Vom 30. August 1995 (Stand 1. April 2012)
+Vom 30. August 1995 (Stand 1. Juli 2014)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 71 Absatz 2 der Kantonsverfassung vom 8. Juni 1986
@@ -42,7 +42,14 @@ a)
 von der Kantonalen Lebensmittelkontrolle;
 b)
 vom Kantonalen Veterinärdienst.
+§ 4
 
+Kantonale Lebensmittelkontrolle
+a) Allgemeines
+1
+Die Kantonale Lebensmittelkontrolle führt die Lebensmittelkontrolle
+durch, soweit nicht nach der eidgenössischen Lebensmittelgesetzgebung
+oder dieser Verordnung andere Organe zuständig sind.*
 1)
 2)
 
@@ -54,17 +61,8 @@ GS 93, 631
 1
 
 815.21
-§ 4
-
-Kantonale Lebensmittelkontrolle
-a) Allgemeines
-1
-Die Kantonale Lebensmittelkontrolle führt die Lebensmittelkontrolle
-durch, soweit nicht nach der eidgenössischen Lebensmittelgesetzgebung
-oder dieser Verordnung andere Organe zuständig sind. Sie führt überdies
-die Kontrolle der Primärproduktion nach der Verordnung des EVD über die
-Hygiene bei der Milchproduktion vom 23. November 2005 3) durch.*
 2
+
 In ihrem Zuständigkeitsbereich erlässt sie insbesondere die notwendigen
 Verfügungen und die öffentlichen Warnungen nach Artikel 43 LMG.
 3
@@ -81,7 +79,8 @@ c) Labor
 1
 Zur Untersuchung der Lebensmittelproben ist in der Kantonalen Lebensmittelkontrolle ein Labor integriert.
 2
-Die Untersuchungen werden in der Regel im Labor der Kantonalen Lebensmittelkontrolle durchgeführt. Der Kantonschemiker oder die Kantonschemikerin kann daneben andere akkreditierte Laboratorien mit einzelnen Untersuchungen beauftragen.*
+Die Untersuchungen werden in der Regel im Labor der Kantonalen
+Lebensmittelkontrolle durchgeführt. Der Kantonschemiker oder die Kantonschemikerin kann daneben andere akkreditierte Laboratorien mit einzelnen Untersuchungen beauftragen.*
 3
 Es können dem Labor auch Untersuchungen gerichtlicher, polizeilicher
 oder administrativer Natur übertragen werden.
@@ -106,21 +105,22 @@ a) Allgemeines
 1
 Der Kantonale Veterinärdienst führt die Lebensmittelkontrolle im Bereich
 der Tierhaltung und der Schlachtung durch.
-
-3)
-
 2
-
-SR 916.351.021.1.
-
-815.21
 Er ist zusätzlich für die Kontrolle der Fleischverarbeitung zuständig, wenn
 der fleischverarbeitende Betrieb einer Schlachtanlage angegliedert ist. In
-diesen Betrieben ist der Kantonale Veterinärdienst ebenfalls für die Kontrolle der Fleischlagerung, -zerlegung und des Fleischtransportes verantwortlich. Im weiteren kontrolliert er die Darmhandlungen und die Fleischlagerung in den Tiefkühllagerhäusern.*
+diesen Betrieben ist der Kantonale Veterinärdienst ebenfalls für die
+Kontrolle der Fleischlagerung, -zerlegung und des Fleischtransportes verantwortlich. Im weiteren kontrolliert er die Darmhandlungen und die Fleischlagerung in den Tiefkühllagerhäusern.*
+2bis
+Er führt die Kontrolle der Primärproduktion nach den Vorschriften über
+die Hygiene bei der Milchproduktion durch.*
 3
 In seinem Zuständigkeitsbereich erlässt er insbesondere die notwendigen
 Verfügungen und die öffentlichen Warnungen nach Artikel 43 LMG.
+2
+
+815.21
 4
+
 Er sorgt für die Aus- und Weiterbildung der mit der Kontrolle betrauten
 Personen. Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
 5
@@ -129,8 +129,6 @@ Er lässt die zu Kontrollzwecken erhobenen Proben in Laboratorien eigener Wahl u
 Der Regierungsrat kann bestimmen, dass Schlachtungen von kranken Tieren in den von ihm bezeichneten Schlachtanlagen (Notschlachtanlagen)
 durchgeführt werden (Art. 12 Abs. 3 der Verordnung über das Schlachten
 und die Fleischkontrolle vom 23. November 2005 1)).*
-2
-
 § 9
 b) Kantonstierarzt bzw. Kantonstierärztin
 1
@@ -158,21 +156,24 @@ Die eingesetzten Kontrollpersonen sind der Kantonalen Lebensmittelkontrolle zu m
 3
 Für diese Kontrollpersonen veranstaltet die Kantonale Lebensmittelkontrolle Ergänzungskurse. Sie kann die Durchführung dieser Kurse auch Fachorganisationen übertragen.
 
+3. Vollzugsbestimmungen
+§ 13* Vollzugsgrundsätze
+1
+Der rechtliche Vollzug des Lebensmittelgesetzes und seiner Ausführungserlasse erfolgt nach den Vorschriften von Artikel 27 bis 31 sowie 45 des
+Lebensmittelgesetzes.
+2
+Für die Kontrolle der Primärproduktion nach der Verordnung des EVD
+über die Hygiene bei der Milchproduktion vom 23. November 2005 2) (§ 4
+Abs. 1) gelten grundsätzlich die Vollzugsverfahren des Lebensmittelgesetzes gemäss Absatz 1.
 1)
+2)
 
 SR 817.190.
+SR 916.351.021.1.
 
 3
 
 815.21
-3. Vollzugsbestimmungen
-§ 13* Vollzugsgrundsätze
-1
-Der rechtliche Vollzug des Lebensmittelgesetzes und seiner Ausführungserlasse erfolgt nach den Vorschriften von Artikel 27 bis 31 sowie 45 des Lebensmittelgesetzes.
-2
-Für die Kontrolle der Primärproduktion nach der Verordnung des EVD
-über die Hygiene bei der Milchproduktion vom 23. November 2005 1) (§ 4
-Abs. 1) gelten grundsätzlich die Vollzugsverfahren des Lebensmittelgesetzes gemäss Absatz 1.
 § 14* Gebühren
 1
 Werden keine Beanstandungen ausgesprochen, sind die Kontrollen nach
@@ -183,7 +184,7 @@ Gebühren werden erhoben für Kontrollen, die zu Beanstandungen geführt haben, 
 Der Regierungsrat setzt die Gebühren für die Schlachttier- und Fleischuntersuchung fest.
 4
 Die übrigen Gebühren richten sich nach dem kantonalen Gebührentarif
-vom 24. Oktober 19792).
+vom 24. Oktober 19791).
 § 14bis* Nicht beanstandete Proben
 1
 Die Vollzugsorgane vergüten auf Verlangen nicht beanstandete Proben
@@ -205,22 +206,13 @@ Strafurteile
 1
 Die Gerichte haben Urteile über Widerhandlungen gegen die Lebensmittelgesetzgebung der zuständigen Kontrollbehörde zuzustellen.
 
-1)
-2)
-
-4
-
-SR 916.351.021.1.
-BGS 615.11.
-
 4. Rechtsschutz
-
-815.21
-
 § 18
 Einsprache
 1
-Gegen die gestützt auf die Lebensmittelgesetzgebung ergangenen Verfügungen kann innert 5 Tagen je nach Zuständigkeit bei der Kantonalen Lebensmittelkontrolle oder beim Kantonalen Veterinärdienst Einsprache erhoben werden.*
+Gegen die gestützt auf die Lebensmittelgesetzgebung ergangenen Verfügungen kann innert 5 Tagen je nach Zuständigkeit bei der Kantonalen
+Lebensmittelkontrolle oder beim Kantonalen Veterinärdienst Einsprache
+erhoben werden.*
 § 19
 Beschwerde
 1
@@ -232,8 +224,16 @@ Für Beschwerden gegen Verfügungen im Rahmen der Lebensmittelkontrolle (Art. 24
 Für Beschwerden gegen Verfügungen im Rahmen der Schlachttier- und
 Fleischuntersuchung (Art. 26, 28 und 30 LMG) beträgt die Beschwerdefrist
 5 Tage.
+1)
+
+4
+
+BGS 615.11.
 
 5. Schlussbestimmungen
+
+815.21
+
 § 20
 Ausführungsbestimmungen
 1
@@ -260,11 +260,16 @@ d)
 Regierungsratsbeschluss zum Verbot des Inverkehrbringens von
 Schädlingsbekämpfungsmitteln mit chlorierten persistenten Kohlenwasserstoffen vom 10. Januar 19694);
 e)
-§ 40 der Vollzugsverordnung zum Bundesgesetz betreffend Massnahmen gegen die Tuberkulose vom 15. April 19395).
+§ 40 der Vollzugsverordnung zum Bundesgesetz betreffend Massnahmen gegen die Tuberkulose vom 15. April 1939 5).
 § 23
 Inkrafttreten
 1
 Diese Vollzugsverordnung untersteht dem fakultativen Referendum.
+2
+Sie tritt auf den 1. Januar 1996 in Kraft.
+Die Referendumsfrist ist am 14. Dezember 1995 unbenutzt abgelaufen.
+Publiziert im Amtsblatt vom 22. Dezember 1995.
+
 1)
 2)
 3)
@@ -280,16 +285,6 @@ GS 74, 505 (BGS 816.123).
 5
 
 815.21
-2
-
-Sie tritt auf den 1. Januar 1996 in Kraft.
-
-Die Referendumsfrist ist am 14. Dezember 1995 unbenutzt abgelaufen.
-Publiziert im Amtsblatt vom 22. Dezember 1995.
-
-6
-
-815.21
 * Änderungstabelle - Nach Beschluss
 Beschluss
 05.12.2007
@@ -303,6 +298,10 @@ Beschluss
 05.12.2007
 09.11.2011
 09.11.2011
+07.05.2014
+07.05.2014
+
+6
 
 Inkrafttreten
 01.01.2009
@@ -316,6 +315,8 @@ Inkrafttreten
 01.01.2009
 01.04.2012
 01.04.2012
+01.07.2014
+01.07.2014
 
 Element
 §3
@@ -329,6 +330,8 @@ Element
 § 14bis
 § 18 Abs. 1
 § 19 Abs. 1
+§ 4 Abs. 1
+§ 8 Abs. 2bis
 
 Änderung
 totalrevidiert
@@ -342,20 +345,24 @@ totalrevidiert
 eingefügt
 geändert
 geändert
+geändert
+eingefügt
 
 GS Fundstelle
 GS 2011, 32
 GS 2011, 32
-
-7
+GS 2014, 20
+GS 2014, 20
 
 815.21
 * Änderungstabelle - Nach Artikel
 Element
 §3
 § 4 Abs. 1
+§ 4 Abs. 1
 § 6 Abs. 2
 § 8 Abs. 2
+§ 8 Abs. 2bis
 § 8 Abs. 6
 § 10
 § 13
@@ -364,13 +371,13 @@ Element
 § 18 Abs. 1
 § 19 Abs. 1
 
-8
-
 Beschluss
 05.12.2007
 05.12.2007
+07.05.2014
 05.12.2007
 05.12.2007
+07.05.2014
 05.12.2007
 05.12.2007
 05.12.2007
@@ -382,8 +389,10 @@ Beschluss
 Inkrafttreten
 01.01.2009
 01.01.2009
+01.07.2014
 01.01.2009
 01.01.2009
+01.07.2014
 01.01.2009
 01.01.2009
 01.01.2009
@@ -398,6 +407,8 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
 totalrevidiert
 totalrevidiert
 totalrevidiert
@@ -406,5 +417,9 @@ geändert
 geändert
 
 GS Fundstelle
+GS 2014, 20
+GS 2014, 20
 GS 2011, 32
 GS 2011, 32
+
+7
