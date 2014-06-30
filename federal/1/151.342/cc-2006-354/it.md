@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/354"
 title: "Ordinanza del DATEC del 22 maggio 2006 concernente i requisiti tecnici per una rete di trasporti pubblici conforme alle esigenze dei disabili (ORTDis)"
 short: "ORTDis"
 lang: "it"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/354/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-354-20120701-it-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/354/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-354-20140701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DATEC
 concernente i requisiti tecnici per una rete di trasporti
 pubblici conforme alle esigenze dei disabili
 (ORTDis)
-del 22 maggio 2006 (Stato 1° luglio 2012)
+del 22 maggio 2006 (Stato 1° luglio 2014)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
 comunicazioni (DATEC),
@@ -63,14 +63,14 @@ RS 151.3
 Questa norma è disponibile in tedesco e in francese presso l’Associazione svizzera
 di normazione, Bürglistrasse 29, 8400 Winterthur (www.snv.ch).
 4
-Nuovo testo giusta il n. I dell'O del DATEC del 26 gen. 2010, in vigore dal 1° lug. 2010
+Nuovo testo giusta il n. I dell’O del DATEC del 26 gen. 2010, in vigore dal 1° lug. 2010
 (RU 2010 1263).
 
 1
 
 151.342
 
-Diritti fondamentali
+Uguaglianza giuridica
 
 2 Requisiti ulteriori e derogatori relativi ai trasporti ferroviari, tranviari e su vie
 
@@ -152,7 +152,7 @@ RS 747.201.7
 RS 741.21
 
 Requisiti tecnici per una rete di trasporti pubblici
-conforme alle esigenze dei disabili
+conforme alle esigenze dei disabili. O del DATEC
 
 151.342
 
@@ -202,20 +202,20 @@ dimensioni delle maiuscole delle informazioni principali devono essere di almeno
 10
 11
 
-Introdotto dal n. I dell'O del DATEC del 23 mar. 2012, in vigore dal 1° lug. 2012
+Introdotto dal n. I dell’O del DATEC del 23 mar. 2012, in vigore dal 1° lug. 2012
 (RU 2012 3411).
-Nuovo testo giusta il n. I dell'O del DATEC del 26 gen. 2010, in vigore dal 1° lug. 2010
+Nuovo testo giusta il n. I dell’O del DATEC del 26 gen. 2010, in vigore dal 1° lug. 2010
 (RU 2010 1263).
-Nuovo testo giusta il n. I dell'O del DATEC del 26 gen. 2010, in vigore dal 1° lug. 2010
+Nuovo testo giusta il n. I dell’O del DATEC del 26 gen. 2010, in vigore dal 1° lug. 2010
 (RU 2010 1263).
-Nuovo testo giusta il n. I dell'O del DATEC del 26 gen. 2010, in vigore dal 1° lug. 2010
+Nuovo testo giusta il n. I dell’O del DATEC del 26 gen. 2010, in vigore dal 1° lug. 2010
 (RU 2010 1263).
 
 3
 
 151.342
 
-Diritti fondamentali
+Uguaglianza giuridica
 
 scole delle informazioni principali devono essere di almeno 25 mm per ogni metro
 di distanza di lettura in caso di proiezione verticale all’asse visivo; in caso di proiezione non verticale, la grandezza delle maiuscole aumenta di conseguenza. Per
@@ -268,17 +268,17 @@ bolo, bianco su sfondo blu, grande almeno 60 mm raffigurante una sedia a rotelle
 
 4
 
-Nuovo testo giusta il n. I dell'O del DATEC del 26 gen. 2010, in vigore dal 1° lug. 2010
+Nuovo testo giusta il n. I dell’O del DATEC del 26 gen. 2010, in vigore dal 1° lug. 2010
 (RU 2010 1263).
-Nuovo testo giusta il n. I dell'O del DATEC del 26 gen. 2010, in vigore dal 1° lug. 2010
+Nuovo testo giusta il n. I dell’O del DATEC del 26 gen. 2010, in vigore dal 1° lug. 2010
 (RU 2010 1263).
-Introdotto dal n. I dell'O del DATEC del 26 gen. 2010, in vigore dal 1° lug. 2010
+Introdotto dal n. I dell’O del DATEC del 26 gen. 2010, in vigore dal 1° lug. 2010
 (RU 2010 1263).
-Introdotto dal n. I dell'O del DATEC del 23 mar. 2012, in vigore dal 1° lug. 2012
+Introdotto dal n. I dell’O del DATEC del 23 mar. 2012, in vigore dal 1° lug. 2012
 (RU 2012 3411).
 
 Requisiti tecnici per una rete di trasporti pubblici
-conforme alle esigenze dei disabili
+conforme alle esigenze dei disabili. O del DATEC
 
 Art. 9
 
@@ -305,48 +305,54 @@ Pulsanti per l’apertura delle porte dei veicoli
 
 1 I pulsanti per l’apertura delle porte destinati a tutti i passeggeri devono trovarsi a
 
-un’altezza minima di 80 cm e massima di 120 cm al di sopra della piattaforma per
-gli utenti. Tali pulsanti devono poter essere attivati con uno sforzo minimo di 5 N e
-massimo di 15 N anche da persone che hanno subito amputazioni della mano o del
-braccio o che portano una protesi e devono essere facilmente riconoscibili, con un
-grado di contrasto rispetto allo sfondo di 0,6. I pulsanti devono avere un bordo
-giallo, verde, grigio o nero.18
+un’altezza minima di 800 mm e massima di 1200 mm al di sopra della piattaforma
+per gli utenti. Tali pulsanti devono poter essere attivati con uno sforzo massimo di
+15 N anche da persone che hanno subito amputazioni della mano o del braccio o che
+portano una protesi, e devono essere facilmente riconoscibili, con un grado di contrasto rispetto allo sfondo di 0,3.18
 1bis La funzione dei pulsanti per l’apertura delle porte deve essere identificabile per
 gli ipovedenti e i non vedenti mediante segnalazioni tattili. La segnalazione consiste
-di due simboli angolari di almeno 14 mm di altezza, collocati a una distanza di
-4‒6 mm l’uno dall’altro, dello spessore di 1‒3 mm e sporgenti con un rilievo di
-1‒1,5 mm. Non è necessario apporre segnalazioni tattili sui pulsanti collocati sulle
-barre di sostegno se tali barre non dispongono di pulsanti per l’apertura destinati alle
-persone in sedia a rotelle secondo il capoverso 5.19
-2 I pulsanti installati su pareti lisce devono sporgere con un rilievo di almeno 5 mm.
-3 Nel caso in cui alle fermate i conducenti non possano controllare visivamente tutte
+di due simboli angolari. Non è necessario apporre segnalazioni tattili sui pulsanti
+collocati sulle barre di sostegno se tali barre non dispongono di pulsanti per
+l’apertura destinati alle persone in sedia a rotelle secondo il capoverso 5.19
+2 I pulsanti installati su pareti lisce devono sporgere con un rilievo di almeno 5
 
-le porte dei veicoli, quando le porte sono sbloccate i non vedenti devono poter
-reperire, mediante un segnale acustico discreto, un numero adeguato di pulsanti
-situati sui fianchi del veicolo oppure poter aprire le porte mediante un telecomando.
+mm.20
+3 Nel caso in cui il conducente del mezzo o l’accompagnatore del treno non possa
+
+controllare visivamente tutte le porte dei veicoli a ogni fermata, quando le porte
+sono sbloccate per i non vedenti deve essere possibile reperire, mediante un segnale
+acustico discreto, un numero adeguato di pulsanti situati sui fianchi del veicolo.21
 4 I pulsanti per l’apertura delle porte posti all’interno dei veicoli devono:
 
-a.
 16
 17
 18
 19
+20
+21
 
-segnalare e azionare l’apertura delle porte alla fermata successiva;
-Nuovo testo giusta il n. I dell'O del DATEC del 26 gen. 2010, in vigore dal 1° lug. 2010
+Nuovo testo giusta il n. I dell’O del DATEC del 26 gen. 2010, in vigore dal 1° lug. 2010
 (RU 2010 1263).
-Introdotto dal n. I dell'O del DATEC del 26 gen. 2010, in vigore dal 1° lug. 2010
+Introdotto dal n. I dell’O del DATEC del 26 gen. 2010, in vigore dal 1° lug. 2010
 (RU 2010 1263).
-Nuovo testo giusta il n. I dell'O del DATEC del 23 mar. 2012, in vigore dal 1° lug. 2012
-(RU 2012 3411).
-Introdotto dal n. I dell'O del DATEC del 23 mar. 2012, in vigore dal 1° lug. 2012
-(RU 2012 3411).
+Nuovo testo giusta il n. I dell’O del DATEC del 2 dic. 2013, in vigore dal 1° lug. 2014
+(RU 2014 559).
+Introdotto dal n. I dell’O del DATEC del 23 mar. 2012 (RU 2012 3411). Nuovo testo
+giusta il n. I dell’O del DATEC del 2 dic. 2013, in vigore dal 1° lug. 2014 (RU 2014 559).
+Nuovo testo giusta il n. I dell’O del DATEC del 2 dic. 2013, in vigore dal 1° lug. 2014
+(RU 2014 559).
+Nuovo testo giusta il n. I dell’O del DATEC del 2 dic. 2013, in vigore dal 1° lug. 2014
+(RU 2014 559).
 
 5
 
 151.342
 
-Diritti fondamentali
+Uguaglianza giuridica
+
+a.
+
+segnalare e azionare l’apertura delle porte alla fermata successiva;
 
 b.
 
@@ -371,7 +377,7 @@ essere apposti in punti adatti all’interno e all’esterno del veicolo, a un�
 pulsanti devono essere segnalati dal pittogramma «sedia a rotelle» ed essere distinti
 cromaticamente in blu dagli altri pulsanti per l’apertura delle porte. Se necessario,
 devono attivare una durata maggiore di apertura delle porte. Se è richiesto l’ausilio
-del personale viaggiante, i pulsanti devono attivare un apposito segnale di avvertimento acustico e ottico per il personale e, se del caso, nei pressi della porta.20
+del personale viaggiante, i pulsanti devono attivare un apposito segnale di avvertimento acustico e ottico per il personale e, se del caso, nei pressi della porta.22
 
 Sezione 3: Requisiti specifici per i trasporti con autobus e filobus
 Art. 11
@@ -399,24 +405,21 @@ Superficie d’imbarco per sedie a rotelle
 1 La superficie d’imbarco per sedie a rotelle comprende l’area di cui le persone in
 
 sedia a rotelle hanno bisogno per salire sul veicolo. Tale area è adiacente al bordo
-esterno della rampa mobile o vincolata al veicolo, della rampa amovibile in metallo
-o dell’ausilio mobile per la salita.21
 
-20
-21
+22
 
 6
 
-Nuovo testo giusta il n. I dell'O del DATEC del 26 gen. 2010, in vigore dal 1° lug. 2010
-(RU 2010 1263).
-Nuovo testo giusta il n. I dell'O del DATEC del 26 gen. 2010, in vigore dal 1° lug. 2010
+Nuovo testo giusta il n. I dell’O del DATEC del 26 gen. 2010, in vigore dal 1° lug. 2010
 (RU 2010 1263).
 
 Requisiti tecnici per una rete di trasporti pubblici
-conforme alle esigenze dei disabili
+conforme alle esigenze dei disabili. O del DATEC
 
 151.342
 
+esterno della rampa mobile o vincolata al veicolo, della rampa amovibile in metallo
+o dell’ausilio mobile per la salita.23
 2 La superficie d’imbarco per sedie a rotelle non deve presentare ostacoli di sorta.
 
 Deve misurare almeno 200 cm in lunghezza e almeno 140 cm in larghezza, se lo
@@ -435,92 +438,115 @@ ipovedenti e i non vedenti segnalazioni tattili e ottiche con lunghezza di almen
 90 cm e larghezza adeguata alla norma SN 640 852 concernente le segnalazioni
 tattili e ottiche per non vedenti e ipovedenti («Taktil-visuelle Markierungen für
 blinde und sehbehinderte Fussgänger», Unione dei professionisti svizzeri della
-strada VSS, maggio 2005)22.
-Art. 1423
+strada VSS, maggio 2005)24.
+Art. 1425
 
 Salita e discesa di persone in sedia a rotelle o con deambulatore
 
 Occorre garantire la salita e la discesa:
 a.
 
-alle persone in sedia a rotelle mediante una rampa mobile o vincolata al veicolo, un elevatore o un’altra soluzione tecnica;
+alle persone in sedia a rotelle o con deambulatore, prevedendo tra il marciapiede e l’area d’imbarco del veicolo:
+1. un dislivello e uno spazio, ognuno, di 50 mm al massimo, oppure
+2. un dislivello di 30 mm al massimo e uno spazio di 70 mm al massimo;
 
 b.
 
-alle persone in sedia a rotelle o con deambulatore, prevedendo che tra il
-marciapiede e l’area d’imbarco del veicolo siano raggiungibili:
-1. un dislivello e un divario ognuno di 5 cm al massimo, oppure
-2. un dislivello di 3 cm al massimo e un divario di 7 cm al massimo.
+alle persone in sedia a rotelle, prevedendo una rampa mobile o vincolata al
+veicolo, un elevatore o un’altra soluzione tecnica.
 
-Art. 15
+Art. 1526
 
 Veicoli e attrezzatura dei veicoli
 
 1 Occorre impiegare veicoli a pianale ribassato. Qualora ciò non sia possibile, in
 
 particolare per motivi topografici, in casi motivati è consentito l’impiego di veicoli a
-pianale rialzato.24
-2 I veicoli devono soddisfare i requisiti dell’allegato VII della Direttiva 2001/85/CE
+pianale rialzato.
+2 I veicoli di tutte le categorie devono soddisfare i requisiti di cui all’allegato 8 del
+Regolamento n. 107 della UNECE – Disposizioni uniformi di omologazione dei
 
-del Parlamento europeo e del Consiglio, del 20 novembre 200125 relativa alle disposizioni speciali da applicare ai veicoli adibiti al trasporto passeggeri aventi più di
-otto posti a sedere oltre al sedile del conducente e recante modifica delle direttive
-70/156/CEE e 97/27/CE. Sono salve le seguenti deroghe (i numeri dell’allegato VII
-sono riportati in parentesi):
-22
 23
 24
 25
+26
 
-Disponibile presso l’Associazione svizzera di normazione, Bürglistrasse 29,
-8400 Winterthur.
-Nuovo testo giusta il n. I dell'O del DATEC del 26 gen. 2010, in vigore dal 1° lug. 2010
+Nuovo testo giusta il n. I dell’O del DATEC del 26 gen. 2010, in vigore dal 1° lug. 2010
 (RU 2010 1263).
-Nuovo testo giusta il n. I dell'O del DATEC del 26 gen. 2010, in vigore dal 1° lug. 2010
-(RU 2010 1263).
-GU n. L 042 del 13.2.2002, pag. 1
+Questa norma è disponibile in tedesco e in francese presso l’Associazione svizzera
+di normazione, Bürglistrasse 29, 8400 Winterthur (www.snv.ch).
+Nuovo testo giusta il n. I dell’O del DATEC del 2 dic. 2013, in vigore dal 1° lug. 2014
+(RU 2014 559).
+Nuovo testo giusta il n. I dell’O del DATEC del 2 dic. 2013, in vigore dal 1° lug. 2014
+(RU 2014 559).
 
 7
 
 151.342
+
+Uguaglianza giuridica
+
+veicoli di categoria M2 o M3 con riguardo alla loro costruzione generale27. Sono
+fatte salve le seguenti deroghe (i numeri dell’allegato 8 sono riportati tra parentesi):
 a.
 
-Diritti fondamentali
-
-La pendenza di rampe mobili o vincolate al veicolo per sedie a rotelle può
+la pendenza di rampe mobili o vincolate al veicolo per sedie a rotelle può
 raggiungere il 18 per cento se il personale di servizio presta assistenza per la
-salita e la discesa dai veicoli (3.11.4.1.3).
+salita e la discesa dai veicoli (3.11.4.1.3);
 
-abis. I sedili riservati ai disabili devono poter essere utilizzati anche da persone
-con ridotta capacità motoria per motivi di età; questi sedili vanno adeguatamente segnalati (3.2.1).26
+abis. i sedili riservati ai disabili devono poter essere utilizzati anche da persone
+con ridotta capacità motoria per motivi di età; questi sedili vanno adeguatamente segnalati (3.2);
 b.
 
-Nei veicoli delle classi M1 e M2:
-1. i sedili riservati ai disabili sono facoltativi (3.2.1),
+nei veicoli di categoria M1 o M2:
+1. i sedili riservati ai disabili sono facoltativi (3.2),
 2. i dispositivi di comunicazione sono facoltativi (3.3),
 3. è consentito impiegare una rampa alla porta posteriore se il personale di
 servizio presta assistenza per la salita e la discesa dal veicolo (3.6.2),
 4. l’assistenza da parte del personale è consentita anche per l’accesso alla
 zona riservata alle sedie a rotelle (3.6.4),
-5. i comandi alle porte sono facoltativi (3.9).
+5. i comandi alle porte sono facoltativi (3.9);
 
 c.
 
-Nei veicoli della classe M3 è sufficiente un sedile riservato ai disabili
-(3.2.1).
+nei veicoli della categoria M3 è sufficiente un sedile riservato ai disabili
+(3.2);
 
-cbis. Le sedie a rotelle vanno assicurate mediante una cintura di sicurezza agganciata a un punto adatto della sedia a rotelle.27
+cbis. le sedie a rotelle vanno assicurate mediante una cintura di sicurezza agganciata a un punto adatto della sedia a rotelle;
 d.
 
-Nei veicoli della classe M3 con lunghezza con superiore a 12 m, impiegati
-soprattutto negli agglomerati, devono essere disponibili due posti riservati a
-sedie a rotelle.
+nei veicoli della categoria M3 con lunghezza superiore a 12 m, impiegati soprattutto negli agglomerati, devono essere disponibili due posti riservati a
+sedie a rotelle e due sedili riservati ai disabili;
 
+e.
+
+ai pulsanti per l’apertura delle porte all’interno del veicolo destinati alle persone in sedia a rotelle si applica l’articolo 10 capoverso 5 (3.9.1.2).
+
+3 Ai semplici pulsanti di richiesta di fermata e ai pulsanti per l’apertura delle porte
+
+all’interno del veicolo si applica il numero 7.7.9.1 dell’allegato 3 del Regolamento
+n. 107 della Commissione economica per l’Europa delle Nazioni Unite (UNECE) Disposizioni uniformi di omologazione dei veicoli di categoria M2 o M3 con riguardo alla loro costruzione generale. Deve inoltre essere assicurata la segnalazione
+acustica ai sensi dell’articolo 10 capoverso 4 lettera b.
 Art. 1628
 
 Visibilità delle porte
 
 Le porte sui fianchi dei veicoli azionate dai passeggeri devono avere all’esterno una
 forma facilmente individuabile dagli ipovedenti.
+
+27
+28
+
+8
+
+GU L 255/1 del 29.9.2010, pag. 1
+Nuovo testo giusta il n. I dell’O del DATEC del 23 mar. 2012, in vigore dal 1° lug. 2012
+(RU 2012 3411).
+
+Requisiti tecnici per una rete di trasporti pubblici
+conforme alle esigenze dei disabili. O del DATEC
+
+151.342
 
 Sezione 4: Requisiti specifici per i trasporti con funivie
 Art. 17
@@ -536,25 +562,7 @@ rampe riscaldate o coperte il 12 per cento.
 3 Le griglie nel settore destinato ai passeggeri devono presentare un’ampiezza mas-
 
 sima delle maglie di 10 x 20 mm.
-26
-27
-28
-
-8
-
-Introdotta dal n. I dell'O del DATEC del 26 gen. 2010, in vigore dal 1° lug. 2010
-(RU 2010 1263).
-Introdotta dal n. I dell'O del DATEC del 26 gen. 2010, in vigore dal 1° lug. 2010
-(RU 2010 1263).
-Nuovo testo giusta il n. I dell'O del DATEC del 23 mar. 2012, in vigore dal 1° lug. 2012
-(RU 2012 3411).
-
-Requisiti tecnici per una rete di trasporti pubblici
-conforme alle esigenze dei disabili
-
 Art. 18
-
-151.342
 
 Veicoli
 
@@ -569,26 +577,26 @@ Art. 1929
 
 Salita e discesa di persone in sedia a rotelle o con deambulatore
 
-1 Se previsto, il servizio di assistenza del personale per la salita e la discesa di per-
+1 La salita e la discesa di persone in sedia a rotelle o con deambulatore vanno assicu-
 
-sone in sedia a rotelle va assicurato mediante rampe mobili o vincolate al veicolo,
-rampe amovibili in metallo o ausili mobili per la salita. La pendenza delle rampe non
-deve superare il 18 per cento.
-2 Se non è previsto un servizio di assistenza da parte del personale, occorre garantire
-
-la salita e la discesa dai veicoli di persone in sedia a rotelle o con deambulatore:
+rate in via prioritaria senza l’assistenza del personale:
 a.
 
 mediante una rampa mobile o vincolata al veicolo con una pendenza:
-1. del 18 per cento al massimo, se il dislivello è di 5 cm al massimo,
-2. del 6 per cento al massimo, se il dislivello è superiore a 5 cm;
+1. del 18 per cento al massimo, se il dislivello è di 50 mm al massimo,
+2. del 6 per cento al massimo, se il dislivello è superiore a 50 mm;
 
 b.
 
-prevedendo che tra il marciapiede e la zona d’imbarco del veicolo siano raggiungibili:
-1. un dislivello e un divario ognuno di 5 cm al massimo, oppure
-2. un dislivello di 3 cm al massimo e un divario di 7 cm al massimo.
+prevedendo tra il marciapiede e l’area d’imbarco del veicolo:
+1. un dislivello e uno spazio, ognuno, di 50 mm al massimo, oppure
+2. un dislivello di 30 mm al massimo e uno spazio di 70 mm al massimo.
 
+2 Il personale può prestare assistenza per la salita e la discesa a titolo sussidiario. In
+
+questo caso, la salita e la discesa di persone in sedia a rotelle vanno assicurate
+mediante rampe mobili o vincolate al veicolo, rampe amovibili in metallo o ausili
+mobili per la salita. La pendenza delle rampe non deve superare il 18 per cento
 Art. 20
 
 Sistemi d’informazione e comunicazione per gli utenti, sistemi
@@ -597,13 +605,23 @@ di chiamata d’emergenza
 L’articolo 4 si applica solo nei casi seguenti:
 a.
 
+29
+
 in caso di esercizio non scortato, per i sistemi di chiamata d’emergenza;
 
+Nuovo testo giusta il n. I dell’O del DATEC del 2 dic. 2013, in vigore dal 1° lug. 2014
+(RU 2014 559).
+
+9
+
+151.342
 b.
+
+Uguaglianza giuridica
 
 in caso di esercizio non scortato in funicolari e funivie a va e vieni con stazioni intermedie, per gli impianti d’informazione e comunicazione agli utenti e per i sistemi di chiamata d’emergenza.
 
-Capitolo 5: Disposizioni finali
+Sezione 5: Disposizioni finali
 Art. 21
 
 Valutazione
@@ -611,17 +629,7 @@ Valutazione
 L’Ufficio federale dei trasporti verifica periodicamente se è necessario adeguare i
 requisiti alle più recenti conoscenze tecniche e propone al DATEC l’adozione di
 adeguati provvedimenti.
-29
-
-Nuovo testo giusta il n. I dell'O del DATEC del 26 gen. 2010, in vigore dal 1° lug. 2010
-(RU 2010 1263).
-
-9
-
-151.342
 Art. 22
-
-Diritti fondamentali
 
 Entrata in vigore
 
