@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Ordonnance du DEFR du 22 septembre 1997 sur l'agriculture biologique"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20140101-fr-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20140701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur l’agriculture biologique
 
 910.181
 
-du 22 septembre 1997 (Etat le 1er janvier 2014)
+du 22 septembre 1997 (Etat le 1er juillet 2014)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)1,
 vu les art. 11, al. 2, 12, al. 2, 13, al. 3bis, 15, al. 2, 16a, al. 1 et 2, 16h, 16k, al. 1,
@@ -58,14 +58,14 @@ Nouvelle teneur selon le ch. I de l’O du DEFR du 25 nov. 2002, en vigueur depu
 1er janv. 2003 (RO 2002 4292).
 6
 Nouvelle expression selon le ch. I de l’O du DEFR du 13 mars 2001, en vigueur depuis le
-1er avril 2001 (RO 2001 1322). Il a été tenu compte de cette mod. dans tout le texte.
+1er avr. 2001 (RO 2001 1322). Il a été tenu compte de cette mod. dans tout le texte.
 
 1
 
 910.181
 Art. 37
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
 Utilisation des produits et substances visés à l’art. 16j, al. 2,
 let. b et c, de l’ordonnance sur l’agriculture biologique
@@ -80,13 +80,9 @@ b.
 les préparations à base de microorganismes et d’enzymes habituellement utilisées dans la fabrication des denrées alimentaires; les enzymes qu’il est prévu d’utiliser comme additifs alimentaires doivent être mentionnées à
 l’annexe 3, partie A;
 
-c.
-
-les produits et substances visés à l’annexe 3, ch. 24, let. a et d, de l’ordonnance
-du DFI du 23 novembre 2005 sur l’étiquetage et la publicité des denrées
-alimentaires (OEDAl)10, et appelés «arômes naturels» ou «extraits d’arômes
-naturels» conformément à l’art. 6, al. 8, let. a, OEDAl;
-
+c.10 les produits et substances visés à l’annexe 3, ch. 27, let. b et c, de
+l’ordonnance du DFI du 23 novembre 2005 sur l’étiquetage et la publicité
+des denrées alimentaires (OEDAl)11, et appelés «arômes naturels» ou extraits d’arômes naturels conformément à l’art. 6, al. 8bis, OEDAl;
 d.
 
 l’eau potable et les sels (avant tout à base de chlorure de sodium ou de chlorure de potassium) utilisés en général dans la transformation de denrées alimentaires;
@@ -117,6 +113,7 @@ d’origine agricole.
 8
 9
 10
+11
 
 2
 
@@ -126,11 +123,13 @@ Nouvelle teneur selon le ch. I de l’O du DEFR du 31 oct. 2012, en vigueur depu
 1er janv. 2013 (RO 2012 6357).
 Nouvelle teneur selon le ch. I de l’O du DEFR du 31 oct. 2012, en vigueur depuis le
 1er janv. 2013 (RO 2012 6357).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 21 mai 2014, en vigueur depuis le
+1er juil. 2014 (RO 2014 1589).
 RS 817.022.21
 
 Agriculture biologique. O du DEFR
 
-Art. 3a11
+Art. 3a12
 
 910.181
 
@@ -140,8 +139,8 @@ la transformation de levures
 
 1 Peuvent être utilisées pour la production, la fabrication et l’élaboration de levures
 
-biologiques:12
-a.13 les substances visées à l’annexe 3a;
+biologiques:13
+a.14 les substances visées à l’annexe 3a;
 b.
 
 produits et substances visés à l’art. 3, al. 1, let. b et d.
@@ -151,7 +150,7 @@ produits et substances visés à l’art. 3, al. 1, let. b et d.
 non biologique à concurrence de 5 % est autorisée pour la production de levures
 biologiques, lorsqu’il est prouvé que l’extrait ou l’autolysat de levure issu de la
 production biologique n’est pas disponible.
-Art. 3b14
+Art. 3b15
 
 Utilisation des produits et substances visés à l’art. 16j, al. 2,
 let. b et c, de l’ordonnance sur l’agriculture biologique pour
@@ -159,13 +158,13 @@ l’élaboration de vin
 
 Les produits et substances visés à l’annexe 3b, partie A, peuvent être utilisés pour
 l’élaboration de vin biologique.
-Art. 3c15
+Art. 3c16
 
 Pratiques et traitements œnologiques
 
 1 Sous réserve des al. 2 à 4, sont autorisés les pratiques et traitements œnologiques
 
-admis selon l’annexe 1 de l’ordonnance du DFI du 23 novembre 2005 sur les boissons alcooliques16 (OBAlc)17.
+admis selon l’annexe 1 de l’ordonnance du DFI du 23 novembre 2005 sur les boissons alcooliques17 (OBAlc)18.
 2 Les pratiques et traitements œnologiques suivants ne sont autorisés qu’aux condi-
 
 tions suivantes:
@@ -183,13 +182,13 @@ doit pas être inférieure à 0,2 micromètre.
 3 Les pratiques et traitements œnologiques suivants sont interdits:
 
 a.
-11
 12
 13
 14
 15
 16
 17
+18
 
 concentration partielle par le froid visée à l’annexe 1, ch. 24, OBAlc;
 Introduit par le ch. I de l’O du DEFR du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
@@ -209,7 +208,7 @@ OBAlc n’est pas une abréviation officielle, elle n’est utilisée que dans l
 
 910.181
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
 b.
 
@@ -231,7 +230,7 @@ Liste de pays
 
 Les produits biologiques provenant des pays énumérés dans l’annexe 4 avec les spécifications nécessaires peuvent être commercialisés avec la désignation prévue pour
 l’agriculture biologique.
-Art. 4a18
+Art. 4a19
 
 Exigences propres au genre en matière de garde biologique
 d’animaux de rente
@@ -243,7 +242,7 @@ propres au genre en matière de garde biologique des animaux de rente.
 
 d’autres caractéristiques relatives à l’hébergement des diverses espèces d’animaux,
 sont fixées dans l’annexe 6.
-Art. 4abis 19
+Art. 4abis 20
 
 Additifs pour l’alimentation animale, auxiliaires
 technologiques et méthodes de transformation interdits
@@ -281,8 +280,8 @@ sur la véritable nature du produit.
 bles à une composition des rations conforme aux besoins, des produits chimiques de
 synthèse peuvent exceptionnellement être utilisés.
 
-18
 19
+20
 
 4
 
@@ -298,7 +297,7 @@ Agriculture biologique. O du DEFR
 3 L’extraction par des solvants organiques (à l’exception de l’éthanol), la solidifica-
 
 tion des graisses et le raffinage au moyen d’un traitement chimique sont interdits.
-Art. 4b20
+Art. 4b21
 
 Utilisation de matières premières d’aliments pour animaux
 et d’additifs pour l’alimentation animale
@@ -352,11 +351,11 @@ sel sous forme de sel marin ou de sel gemme brut de mine.
 
 2 Les dispositions de l’ordonnance du 26 octobre 2011 sur les aliments pour ani-
 
-maux21 sont réservées.
-
-20
+maux22 sont réservées.
 
 21
+
+22
 
 Introduit par le ch. I de l’O du DEFR du 23 août 2000 (RO 2000 2508). Nouvelle teneur
 selon le ch. I de l’O du DEFR du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
@@ -366,17 +365,17 @@ RS 916.307
 5
 
 910.181
-Art. 4c22
+Art. 4c23
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
 Produits de nettoyage et de désinfection
 
 Les produits de nettoyage et de désinfection selon l’annexe 8 sont autorisés dans la
 garde biologique des animaux de rente.
-Art. 4d23
+Art. 4d24
 
-Section 224
+Section 225
 
 Exigences concernant l’apiculture et les produits apicoles
 
@@ -419,9 +418,9 @@ Origine des abeilles
 animaux aux conditions du milieu, de leur vitalité et de leur résistance aux maladies.
 La préférence sera donnée aux espèces européennes d’Apis mellifera et à leurs écotypes locaux.
 
-22
 23
 24
+25
 
 6
 
@@ -443,24 +442,24 @@ l’unité biologique, à condition d’être placés dans des ruches dont les r
 cires gaufrées proviennent d’unités biologiques. Dans ce cas, il n’y a pas de période
 de reconversion.
 2bis Aux fins des épreuves de performance visées à l’art. 4 de l’ordonnance du
-14 novembre 2007 sur l’élevage25, des abeilles qui ne proviennent pas d’exploitations biologiques peuvent être détenues dans l’exploitation biologique, à condition
+14 novembre 2007 sur l’élevage26, des abeilles qui ne proviennent pas d’exploitations biologiques peuvent être détenues dans l’exploitation biologique, à condition
 d’être placées dans des ruches dont les rayons ou les cires gaufrées proviennent
-d’unités biologiques. Dans ce cas, il n’y a pas de période de reconversion.26
+d’unités biologiques. Dans ce cas, il n’y a pas de période de reconversion.27
 3 En cas de mortalité élevée causée par des maladies ou par des catastrophes, il est
 
 possible, après approbation écrite de l’organisme de certification, de reconstituer
 l’effectif par l’achat de colonies traditionnelles, lorsque des colonies conformes aux
 prescriptions de la présente ordonnance ne sont pas disponibles; la période de
-reconversion d’un an est requise en l’espèce.27
+reconversion d’un an est requise en l’espèce.28
 Art. 9
 
 Emplacement des ruches
 
 L’emplacement de la ruche doit:
 
-25
 26
 27
+28
 
 a.
 
@@ -493,7 +492,7 @@ Nouvelle teneur selon le ch. I de l’O du DEFR du 10 nov. 2004, en vigueur depu
 910.181
 Art. 10
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
 Registre des emplacements
 
@@ -504,7 +503,7 @@ miellée, le nombre de colonies, les entrepôts pour la production et éventuell
 les lieux où sont effectuées certaines opérations de transformation et/ou d’emballage. Si le DEFR n’a pas désigné de zone ou de région visée à l’art. 16h, al. 3, de
 l’ordonnance sur l’agriculture biologique, l’exploitant fournit à l’organisme de
 certification la documentation et les justificatifs appropriés, y compris les analyses
-appropriées, si nécessaire, prouvant que les zones accessibles à ses colonies répondent aux conditions prévues dans la présente ordonnance.28
+appropriées, si nécessaire, prouvant que les zones accessibles à ses colonies répondent aux conditions prévues dans la présente ordonnance.29
 2 L’organisme de certification doit être informé des déplacements des ruches dans un
 
 délai convenu avec lui (p. ex. registre des migrations).
@@ -519,7 +518,7 @@ l’emplacement de la ruche;
 
 b.
 
-l’identification des colonies (en vertu de l’O du 27 juin 1995 sur les épizooties29: contrôle d’effectif des colonies d’abeilles);
+l’identification des colonies (en vertu de l’O du 27 juin 1995 sur les épizooties30: contrôle d’effectif des colonies d’abeilles);
 
 c.
 
@@ -546,14 +545,14 @@ même unité biologique.
 nisme de certification, du sirop de sucre ou des pâtes à sucre produits biologiquement
 au lieu de miel issu de l’agriculture biologique, en particulier lorsque des conditions
 climatiques provoquant la cristallisation du miel l’exigent (p. ex. formation de miel à
-mélicitose).30
+mélicitose).31
 4 La colonie ne peut être alimentée artificiellement qu’entre la dernière récolte de
 
 miel et les quinze jours précédant le début de la miellée suivante.
 
-28
 29
 30
+31
 
 8
 
@@ -601,7 +600,7 @@ Traitement vétérinaire
 
 1 Les colonies d’abeilles malades et contaminées doivent être traitées immédiate-
 
-ment conformément à l’ordonnance du 27 juin 1995 sur les épizooties31. Elles doivent, s’il y a lieu, être transférées dans des ruches d’isolement.
+ment conformément à l’ordonnance du 27 juin 1995 sur les épizooties32. Elles doivent, s’il y a lieu, être transférées dans des ruches d’isolement.
 2 Ne peuvent être administrés que les médicaments vétérinaires homologués par
 
 l’Institut suisse des produits thérapeutiques. Font exception les acides formique, lactique, acétique et oxalique ainsi que le menthol, le thymol, l’eucalyptol et le camphre, utilisés dans la lutte contre la varroase.
@@ -619,7 +618,7 @@ s’applique à ces colonies. Ne sont pas visés par cette disposition les trait
 acides formique, lactique, acétique et oxalique ni le menthol, le thymol, l’eucalyptol
 et le camphre utilisés contre la varroase.
 
-31
+32
 
 RS 916.401
 
@@ -627,7 +626,7 @@ RS 916.401
 
 910.181
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
 5 Lorsque des médicaments vétérinaires doivent être utilisés, il y a lieu de noter clai-
 
@@ -652,12 +651,12 @@ interdite.
 2 Toute mutilation telle que le rognage des ailes des reines est interdite. Est excepté
 
 le rognage des ailes des reines aux fins des épreuves de performance visées à l’art. 4
-de l’ordonnance du 14 novembre 2007 sur l’élevage32.33
+de l’ordonnance du 14 novembre 2007 sur l’élevage33.34
 3 L’élimination des anciennes reines aux fins de remplacement est autorisée. Seront
 
 utilisés de préférence des procédés de sélection et de multiplication naturels. Il sera
 tenu compte, en l’occurrence, de la fièvre d’essaimage. L’utilisation d’abeilles
-génétiquement modifiées est interdite.34
+génétiquement modifiées est interdite.35
 4 L’élimination du couvain de faux-bourdons n’est autorisée que pour endiguer la
 
 varroase.
@@ -680,9 +679,9 @@ Caractéristiques des ruches et des matériaux utilisés dans l’apiculture
 sentant aucun risque de contamination pour l’environnement ou pour les produits
 apicoles.
 
-32
 33
 34
+35
 
 10
 
@@ -719,7 +718,7 @@ matériel (cadres, ruches, rayons) notamment contre les organismes nuisibles.
 nettoyage et la désinfection du matériel, des bâtiments, des équipements et des
 ustensiles ou des produits utilisés en apiculture.
 
-Section 2a35 Certificats de contrôle pour les importations
+Section 2a36 Certificats de contrôle pour les importations
 Art. 16a
 
 Délivrance du certificat de contrôle
@@ -730,7 +729,7 @@ a.
 
 l’autorité ou l’organisme de certification visé à l’annexe 4 pour les importations effectuées selon l’art. 23 de l’ordonnance sur l’agriculture biologique;
 
-b.36 l’autorité ou l’organisme de certification de l’exportateur dans le pays
+b.37 l’autorité ou l’organisme de certification de l’exportateur dans le pays
 d’origine pour les importations effectuées selon les art. 23a et 24 de l’ordonnance sur l’agriculture biologique.
 2 L’autorité ou l’organisme de certification visé à l’al. 1 doit, avant de délivrer le
 
@@ -739,12 +738,12 @@ a.
 
 avoir vérifié tous les documents de contrôle pertinents ainsi que les documents de transport et papiers commerciaux relatifs au produit considéré;
 
-b.37 avoir examiné des marchandises faisant partie de l’envoi concerné ou avoir
+b.38 avoir examiné des marchandises faisant partie de l’envoi concerné ou avoir
 reçu de l’exportateur une déclaration explicite selon laquelle l’envoi concerné a été produit et préparé conformément aux dispositions de l’ordonnance sur l’agriculture biologique ou du règlement (CE) no 834/2007 du
 
-35
 36
 37
+38
 
 Introduite par le ch. I de l’O du DEFR du 25 nov. 2002, en vigueur depuis le
 1er janv. 2003 (RO 2002 4292).
@@ -757,14 +756,14 @@ Nouvelle teneur selon le ch. I de l’O du DEFR du 1er mai 2009, en vigueur depu
 
 910.181
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
 Conseil du 28 juin 2007 relatif à la production biologique et à l’étiquetage
-des produits biologiques38 et abrogeant le règlement (CEE) no 2092/91.
+des produits biologiques39 et abrogeant le règlement (CEE) no 2092/91.
 3 L’autorité ou l’organisme confirme par la déclaration faite sous la rubrique 15 du
 
-certificat de contrôle que le produit concerné a été produit conformément aux dispositions de l’ordonnance sur l’agriculture biologique ou du règlement CE.39
-4 …40
+certificat de contrôle que le produit concerné a été produit conformément aux dispositions de l’ordonnance sur l’agriculture biologique ou du règlement CE.40
+4 …41
 
 Art. 16b
 
@@ -773,7 +772,7 @@ Confirmation de l’autorisation individuelle
 1 Pour les importations effectuées selon l’art. 24 de l’ordonnance sur l’agriculture
 
 biologique, la rubrique 16 doit être remplie par l’organisme de certification de
-l’importateur.41
+l’importateur.42
 2 Il n’est pas nécessaire de remplir la rubrique 16 lorsque:
 
 a.
@@ -815,13 +814,13 @@ Exigences relatives au certificat de contrôle
 
 selon le modèle à l’annexe V du règlement (CE) no 1235/2008 de la Commission du
 8 décembre 2008 portant modalités d’application du règlement (CE) no 834/2007 du
-Conseil42 en rapport avec la réglementation sur l’ importation de produits biologi-
+Conseil43 en rapport avec la réglementation sur l’ importation de produits biologi-
 
-38
 39
 40
 41
 42
+43
 
 12
 
@@ -840,7 +839,7 @@ Agriculture biologique. O du DEFR
 910.181
 
 ques en provenance de pays tiers. Il doit être rédigé en allemand, en français, en
-italien ou en anglais.43
+italien ou en anglais.44
 2 Les modifications apportées après coup doivent être authentifiées par l’autorité ou
 
 l’organisme de certification ayant délivré le certificat.
@@ -855,15 +854,16 @@ Vérification du certificat de contrôle et de l’envoi
 
 1 Pour chaque envoi, l’importateur doit présenter le certificat de contrôle à son
 
-organisme de certification. Celui-ci examine l’envoi et remplit la rubrique 17 du
-certificat de contrôle.44
+organisme de certification. Celui-ci ne peut commercialiser et préparer l’envoi que
+lorsque l’organisme de certification a examiné ledit envoi et rempli la rubrique 17 du
+certificat de contrôle.45
 2 Après la réception de l’envoi, le premier titulaire confirme par la déclaration faite
 
 sous la rubrique 18 du certificat de contrôle que l’envoi a été reçu conformément à
 l’annexe 1, ch. 8.5, de l’ordonnance sur l’agriculture biologique. Il transmet ensuite
 l’original à l’importateur mentionné sous la rubrique 11 du certificat de contrôle.
 L’importateur est tenu de conserver le certificat de contrôle durant au moins deux
-ans.45
+ans.46
 Art. 16e
 
 Préparation d’un envoi avant le dédouanement
@@ -889,14 +889,14 @@ l’annexe 9, partie B.
 sous la rubrique 14, que le certificat de contrôle partiel se rapporte au certificat de
 contrôle mentionné sous la rubrique 3.
 
-43
 44
 45
+46
 
 Nouvelle teneur selon le ch. I de l’O du DEFR du 1er mai 2009, en vigueur depuis le
 1er juil. 2009 (RO 2009 2577).
-Nouvelle teneur selon l’art. 6 ch. 1 de l’O du DEFR du 16 mai 2007 sur les contrôles
-OITE, en vigueur depuis le 1er juil. 2007 (RO 2007 2717).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 21 mai 2014, en vigueur depuis le
+1er juil. 2014 (RO 2014 1589).
 Nouvelle teneur selon le ch. I de l’O du DEFR du 25 mai 2011, en vigueur depuis le
 1er juil. 2011 (RO 2011 2369).
 
@@ -904,7 +904,7 @@ Nouvelle teneur selon le ch. I de l’O du DEFR du 25 mai 2011, en vigueur depui
 
 910.181
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
 5 Une
 
@@ -919,9 +919,9 @@ gnent les lots concernés et sont présentés à l’organisme de certification 
 
 rubrique 15 du certificat de contrôle partiel que l’envoi a été reçu conformément à
 l’annexe 1, ch. 8.5, de l’ordonnance sur l’agriculture biologique. Il doit conserver le
-certificat de contrôle partiel durant deux ans au moins.46
+certificat de contrôle partiel durant deux ans au moins.47
 
-Section 2b47
+Section 2b48
 Système d’information sur les semences et le matériel de multiplication
 végétatif issus de la culture biologique
 Art. 16g
@@ -963,8 +963,8 @@ Informations enregistrées
 
 Chaque enregistrement doit contenir au moins les indications suivantes:
 a.
-46
 47
+48
 
 14
 
@@ -1050,26 +1050,26 @@ biologique.
 
 910.181
 
-Section 348
+Section 349
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
 Dispositions finales
 
-Art. 1749
-Art. 1850
+Art. 1750
+Art. 1851
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1998.
 
-Disposition transitoire de la modification du 2 novembre 200651
+Disposition transitoire de la modification du 2 novembre 200652
 Les produits biologiques peuvent encore être produits et remis selon les dispositions
 actuelles de l’annexe 3, parties A et B, jusqu’au 31 décembre 2007. Les stocks
 existants au 31 décembre 2007 peuvent être écoulés jusqu’à leur épuisement.
 
-Disposition transitoire de la modification du 1er décembre 201152
-Dispositions transitoires de la modification du 31 octobre 201253
+Disposition transitoire de la modification du 1er décembre 201153
+Dispositions transitoires de la modification du 31 octobre 201254
 1 Lorsque des aliments pour animaux doivent être achetés pour compléter la base
 
 fourragère de l’exploitation destinée à des non ruminants et que des aliments biologiques ne sont pas disponibles en quantité suffisante, l’achat de matières premières
@@ -1086,12 +1086,12 @@ biologiques pour animaux.
 droit actuel peuvent être mis en circulation jusqu’à épuisement des stocks et utilisés
 pour l’alimentation des animaux jusqu’à la date limite de consommation.
 
-48
 49
 50
 51
 52
 53
+54
 
 16
 
@@ -1108,7 +1108,7 @@ RO 2012 6357
 Agriculture biologique. O du DEFR
 
 910.181
-Annexe 154
+Annexe 155
 (art. 1)
 
 Produits phytosanitaires autorisés
@@ -1146,7 +1146,7 @@ organismes non génétiquement modifiés): spinosad
 
 2. Préparations contre les maladies fongiques (fongicides)
 
-54
+55
 
 –
 
@@ -1176,6 +1176,9 @@ Lécithine (non issue d’organismes génétiquement modifiés)
 Huiles végétales, p. ex. de menthe, de pin, de carvi et de fenouil (aussi pour
 l’inhibition de la germination)
 
+–
+
+Préparations à base de soufre
 Nouvelle teneur selon le ch. II al. 1 de l’O du DEFR du 25 nov. 2002 (RO 2002 4292).
 Mise à jour selon le ch. II al. 1 de l’O du DEFR du 9 nov. 2005 (RO 2005 5531), le ch. I
 des O du DEFR du 2 nov. 2006 (RO 2006 5165), du 26 mai 2008 (RO 2008 2907), le
@@ -1189,10 +1192,6 @@ du 27 oct. 2010 (RO 2010 5863), le ch. III al. 1 de l’O du DEFR du 31 oct. 201
 910.181
 –
 
-Préparations à base de soufre
-
-–
-
 Préparations à base de savon
 
 –
@@ -1203,9 +1202,10 @@ Farine de moutarde
 
 Préparations à base d’argile
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
-3. Préparations contre les ravageurs (insecticides, acaricides, molluscicides)
+3. Préparations contre les ravageurs (insecticides, acaricides,
+molluscicides)
 –
 
 Azadirachtine extraite de neem
@@ -1309,12 +1309,12 @@ plantes utiles.
 
 910.181
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
-Annexe 255
+Annexe 256
 (art. 2)
 
-Engrais autorisés56, préparations et substrats
+Engrais autorisés57, préparations et substrats
 Les engrais et les préparations peuvent être désignés comme biodynamiques lorsqu’ils ont été produits selon les directives de l’agriculture biodynamique.
 Dénomination
 
@@ -1351,9 +1351,9 @@ Carbonate de calcium d’origine naturelle
 moulue, maërl [lithotamne, calcaire
 d’algues marines], craie phosphatée)
 
-55
-
 56
+
+57
 
 20
 
@@ -1430,7 +1430,7 @@ chrome (au total): 70; chrome (VI):
 
 910.181
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
 Dénomination
 
@@ -1592,7 +1592,7 @@ Eau, terre
 **
 ***
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
 Description; exigences concernant la composition;
 règles d’utilisation
@@ -1629,7 +1629,7 @@ Seulement les produits autorisés selon l’art. 11 de l’O du 10 janv. 2001 su
 
 Agriculture biologique. O du DEFR
 
-Annexe 357
+Annexe 358
 (art. 3)
 
 Produits et substances destinés à la fabrication
@@ -1637,7 +1637,7 @@ de denrées alimentaires transformées
 Partie A:
 Additifs alimentaires autorisés, y compris les supports
 L’utilisation de tous les additifs est soumise aux restrictions selon l’ordonnance du
-22 juin 2007 sur les additifs58.
+22 juin 2007 sur les additifs59.
 Code
 
 Dénomination
@@ -1704,9 +1704,9 @@ Admis
 
 E 153
 
-57
-
 58
+
+59
 
 Disulfite de potassium
 
@@ -1727,7 +1727,7 @@ RS 817.022.31
 
 Code
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
 Dénomination
 
@@ -2029,7 +2029,7 @@ agricole.
 
 910.181
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
 Partie B:
 Auxiliaires de fabrication et autres produits pouvant être utilisés
@@ -2060,7 +2060,7 @@ Eau potable au sens de
 l’ordonnance du DFI du
 23 novembre 2005 sur l’eau
 potable, l’eau de source et
-l’eau minérale59
+l’eau minérale60
 Admis uniquement comme
 agent de coagulation
 Admis
@@ -2101,7 +2101,7 @@ Non admis
 Acide sulfurique
 Acide chlorhydrique
 
-59
+60
 
 28
 
@@ -2266,7 +2266,7 @@ Non admis
 
 910.181
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
 2. Auxiliaires utilisés indirectement et autres produits autorisés dans la
 transformation d’ingrédients d’origine agricole produits biologiquement
@@ -2282,7 +2282,7 @@ Etiquetage de meules de fromage
 Colorants naturels selon l’art. 75 de
 l’ordonnance du DFI du 23 novembre
 2005 sur les denrées alimentaires
-d’origine animale60
+d’origine animale61
 
 Coloration de coquilles d’œufs
 
@@ -2329,7 +2329,7 @@ Cresson de fontaine (Nasturtium officinale)
 1.3. Divers
 Algues, y compris les algues marines, dont l’utilisation est admise dans les méthodes
 traditionnelles d’élaboration des denrées alimentaires.
-60
+61
 
 30
 
@@ -2371,9 +2371,9 @@ Boyaux naturels
 
 910.181
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
-Annexe 3a61
+Annexe 3a62
 (art. 3a)
 
 Substances pouvant être utilisées pour l’élaboration de levures
@@ -2393,7 +2393,7 @@ de terre
 Carbonates de sodium
 Huiles végétales
 
-61
+62
 
 32
 
@@ -2438,14 +2438,14 @@ Introduite par le ch. III al. 3 de l’O du DEFR du 31 oct. 2012, en vigueur dep
 
 Agriculture biologique. O du DEFR
 
-Annexe 3b62
+Annexe 3b63
 (art. 3b)
 
 Produits et substances ainsi que pratiques et traitements
 pour l’élaboration de vin
 Partie A:
 Produits et substances admis
-1. Produits et substances admis selon l’annexe 1 de l’OBAlc63
+1. Produits et substances admis selon l’annexe 1 de l’OBAlc64
 Type de traitement
 selon l’annexe 1
 de l’OBAlc
@@ -2460,8 +2460,8 @@ Ch. 1:
 – Levures*
 Admis uniquement comme
 – Perlite
-adjuvant de filtration inerte
 – Cellulose
+adjuvant de filtration inerte
 – Terre à diatomées
 – Bactéries lactiques
 – Phosphate diammonique
@@ -2505,8 +2505,9 @@ Ch. 27:
 Conditions d’utilisation
 
 * Provenant de matières premières biologiques si elles sont disponibles.
-62
+
 63
+64
 
 Introduite par le ch. III al. 3 de l’O du DEFR du 31 oct. 2012, en vigueur depuis le
 1er janv. 2013 (RO 2012 6357).
@@ -2516,10 +2517,10 @@ RS 817.022.110
 
 910.181
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
 2. Produits et substances admis selon l’annexe 7, partie D,
-ch. 35 de l’ordonnance du 22 juin 2007 sur les additifs64
+ch. 35 de l’ordonnance du 22 juin 2007 sur les additifs65
 Code
 
 Nom des produits
@@ -2563,7 +2564,7 @@ Conditions d’utilisation
 Partie B:
 Pratiques et traitements œnologiques admis
 
-64
+65
 
 34
 
@@ -2573,7 +2574,7 @@ RS 817.022.31
 
 Agriculture biologique. O du DEFR
 
-Annexe 465
+Annexe 466
 (art. 4 et 16a, al. 1, let. a)
 
 Liste de pays
@@ -2660,7 +2661,7 @@ www.foodsafety.com.ar
 www.argencert.com
 
 AR-BIO-003
-65
+66
 
 www.letis.com.ar
 
@@ -2673,7 +2674,7 @@ Nouvelle teneur selon le ch. I al. 2 de l’O du DEFR du 23 oct. 2013, en vigueu
 
 AR-BIO-004
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
 Organización Internacional Agropecuaria
 (OIA)
@@ -2840,7 +2841,7 @@ www.ecocertcanada.com
 
 Numéro de code
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
 Nom
 
@@ -3006,7 +3007,7 @@ E
 910.181
 2.
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
 Provenance:
 
@@ -3019,8 +3020,8 @@ de Suisse;
 
 b.
 
-d’un pays tiers reconnu en vertu des art. 33, al. 2, 38, let. d, et 40 du règlement (CE) no 834/200766, en relation avec l’annexe III du règlement (CE)
-no 1235/200867, dans la mesure où cette reconnaissance est applicable au
+d’un pays tiers reconnu en vertu des art. 33, al. 2, 38, let. d, et 40 du règlement (CE) no 834/200767, en relation avec l’annexe III du règlement (CE)
+no 1235/200868, dans la mesure où cette reconnaissance est applicable au
 produit concerné;
 
 c.
@@ -3045,9 +3046,9 @@ Services ou autorités de contrôle prévus à l’art. 27 du règlement (CE) no
 6. Certificat de contrôle: aucun certificat de contrôle n’est requis.
 7. Admission valable jusqu’au 31 décembre 2018.
 
-66
-
 67
+
+68
 
 40
 
@@ -3160,7 +3161,7 @@ Adresse Internet
 
 910.181
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
 Numéro de code
 
@@ -3337,7 +3338,7 @@ www.afasseq.com
 
 910.181
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
 Numéro de code
 
@@ -3552,7 +3553,7 @@ New Zealand Ministry for Primary Industries (MPI), www.mpi.govt.nz
 
 910.181
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
 5. Organismes de certification:
 Numéro de code
@@ -3675,15 +3676,15 @@ www.suoloesalute.it
 
 910.181
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
-Annexe 568
+Annexe 569
 (art. 4a, al. 1)
 
 Exigences propres au genre en matière de garde d’animaux
 de rente
 Les exigences prévues pour le programme SRPA dans l’ordonnance du 25 juin 2008
-sur les programmes éthologiques69 doivent être respectées. Pour les caprins et les
+sur les programmes éthologiques70 doivent être respectées. Pour les caprins et les
 ovins ne relevant pas de l’art. 2, let c et d, de l’ordonnance du 25 juin 2008 sur les
 programmes éthologiques, ces exigences s’appliquent par analogie.
 
@@ -3727,9 +3728,9 @@ Les animaux de l’espèce porcine doivent être gardés en groupes, à l’exce
 permettre aux animaux de satisfaire leurs besoins naturels et de fouir. Pour
 cette dernière activité, différents substrats peuvent être utilisés.
 
-68
-
 69
+
+70
 
 48
 
@@ -3816,7 +3817,7 @@ au moins, pour autant que les conditions météorologiques le permettent.
 
 2
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
 Alimentation
 
@@ -3867,15 +3868,16 @@ modifiés ou de leurs dérivés ou contenir de tels produits.
 
 Agriculture biologique. O du DEFR
 
-Annexe 670
+Annexe 671
 (art. 4a, al. 2)
 
 Exigences en matière de parcours et d’aire à climat extérieur
 1. Parcours (ou aire d’exercice) pour les bovins, les ovins et les caprins
 (production de lait et de viande)
 Les exigences fixées à l’annexe 5, ch. 3, 4 et 5, de l’ordonnance du 25 juin 2008 sur
-les programmes éthologiques71 doivent être respectées. Pour les caprins et les ovins
+les programmes éthologiques72 doivent être respectées. Pour les caprins et les ovins
 ne relevant pas de l’art. 2, let c et d, de l’ordonnance du 25 juin 2008 sur les programmes éthologiques, ces exigences s’appliquent par analogie.
+
 2. Surface totale pour les porcins
 Les exigences visées à l’annexe 5, ch. 6, de l’ordonnance du 25 juin 2008 sur les
 programmes éthologiques doivent être respectées.
@@ -3908,9 +3910,9 @@ Porcelets sevrés
 3. Aire à climat extérieur pour la volaille de rente
 Les exigences fixées à l’annexe 2 de l’ordonnance du 25 juin 2008 sur les programmes éthologiques doivent être respectées.
 
-70
-
 71
+
+72
 
 Introduite par le ch. II de l’O du DEFR du 23 août 2000 (RO 2000 2508). Nouvelle teneur
 selon le ch. I 2 de l’O du DEFR du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
@@ -3921,9 +3923,9 @@ RS 910.132.4
 
 910.181
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
-Annexe 772
+Annexe 773
 (art. 4b)
 
 Matières premières d’aliments pour animaux et additifs
@@ -3932,7 +3934,7 @@ Partie A
 Matières premières d’aliments pour animaux
 1. Matières premières d’aliments pour animaux, d’origine minérale
 
-72
+73
 
 52
 
@@ -4034,9 +4036,10 @@ Saccharomyces carlsbergiensis
 Partie B
 Additifs pour l’alimentation animale
 Tous les additifs doivent satisfaire aux exigences de l’ordonnance du 26 octobre
-2011 sur les aliments pour animaux73. Les catégories et les groupes fonctionnels
+2011 sur les aliments pour animaux74. Les catégories et les groupes fonctionnels
 sont repris des annexes 2 et 6.1 de l’ordonnance 26 octobre 2011 sur le Livre des
-aliments pour animaux OLALA74.
+aliments pour animaux OLALA75.
+
 Catégorie 1: Additifs technologiques
 Groupe fonctionnel: a) Agents conservateurs:
 Code
@@ -4090,8 +4093,8 @@ E 306
 extraits d’origine naturelle riches en
 tocophérols
 
-73
 74
+75
 
 Description, conditions d’utilisation
 
@@ -4102,7 +4105,7 @@ RS 916.307.1
 
 910.181
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
 Groupes fonctionnels: g) Liants et i) antiagglomérants:
 Code
@@ -4307,7 +4310,7 @@ Description, conditions d’utilisation
 
 910.181
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
 Catégorie 4: Additifs zootechniques
 Code
@@ -4327,7 +4330,7 @@ Description, conditions d’utilisation
 Agriculture biologique. O du DEFR
 
 910.181
-Annexe 875
+Annexe 876
 (art. 4c)
 
 Produits purs pour le nettoyage et la désinfection des bâtiments
@@ -4400,9 +4403,9 @@ chaux
 
 2. En outre, sont autorisés
 
-75
-
 76
+
+77
 
 –
 
@@ -4411,7 +4414,7 @@ les produits à base de iode pour la désinfection des trayons
 –
 
 les produits détergents et désinfectants destinés aux installations de traite
-mentionnés dans la liste des produits biocides pour machines à traire76.
+mentionnés dans la liste des produits biocides pour machines à traire77.
 
 Introduite par le ch. II de l’O du DEFR du 23 août 2000 (RO 2000 2508). Mise à jour
 selon le ch. II al. 1 de l’O du DEFR du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
@@ -4424,9 +4427,9 @@ gratuitement à l’adresse Internet www.cheminfo.ch.
 
 910.181
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
-Annexe 977
+Annexe 978
 (art. 16c et 16f)
 
 Partie A:
@@ -4482,7 +4485,7 @@ la marchandise est vendue
 13. Numéro du tarif
 douanier
 
-77
+78
 
 58
 
@@ -4506,7 +4509,7 @@ Agriculture biologique. O du DEFR
 15. Déclaration de l’autorité ou de l’organisme mentionnés sous la rubrique 1
 Il est confirmé que les produits mentionnés sous la rubrique 12 ont été obtenus dans le
 respect des dispositions de l’ordonnance sur l’agriculture biologique ou du règlement (CE)
-no 834/200778.
+no 834/200779.
 Date:
 Nom et signature de la personne autorisée
 Timbre de l’autorité ou du service chargé de délivrer le certificat
@@ -4534,7 +4537,7 @@ Date
 
 Nom et signature de la personne autorisée
 
-78
+79
 
 R (CE) no 834/2007 du Conseil du 28 juin 2007 relatif à la production biologique et à
 l’étiquetage des produits biologiques et abrogeant le R (CEE) no 2092/91, JO L 189 du
@@ -4545,7 +4548,7 @@ l’étiquetage des produits biologiques et abrogeant le R (CEE) no 2092/91, JO 
 
 910.181
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
 Partie B: Certificat de contrôle partiel
 Confédération suisse
@@ -4622,15 +4625,15 @@ Nom et signature de la personne autorisée
 
 910.181
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
 
-Annexe 1079
+Annexe 1080
 (art. 16i)
 
 Liste des semences disponibles en quantité suffisante
 Pas d’enregistrement pour le moment
 
-79
+80
 
 62
 
@@ -4640,9 +4643,9 @@ Introduite par le ch. II al. 3 de l’O du DEFR du 26 nov. 2003, en vigueur depu
 Agriculture biologique. O du DEFR
 
 910.181
-Annexe 1180
+Annexe 1181
 
-80
+81
 
 Introduite par le ch. II al. 3 de l’O du DEFR du 18 nov. 2009 (RO 2009 6337). Abrogée
 par le ch. II al. 2 de l’O du DEFR du 27 oct. 2010, avec effet au 1er janv. 2011
@@ -4654,4 +4657,4 @@ par le ch. II al. 2 de l’O du DEFR du 27 oct. 2010, avec effet au 1er janv. 20
 
 64
 
-Amélioration de l’agriculture en général
+Promotion de l’agriculture en général
