@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "811.121"
 title: "Verordnung des Regierungsrates über Berufe des Gesundheitswesens"
 lang: "de"
-version: "2013-04-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/811.121/versions/648/show_as_json"
+version: "2014-07-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/811.121/versions/1014/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18164"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates über Berufe des Gesundheitswesens
 
-vom 17.08.2004 (Stand 01.04.2013)
+vom 17.08.2004 (Stand 01.07.2014)
 
 # 1. Gemeinsame Bestimmungen
 
@@ -395,7 +395,7 @@ vom 17.08.2004 (Stand 01.04.2013)
 
 ###### § 51 \* Spitexorganisationen
 
-<sup>1</sup> Der Betrieb einer Spitexorganisation ist bewilligungspflichtig. Das Departement erlässt die für die Zulassung und die Aufsicht notwendigen Richtlinien.
+<sup>1</sup> Der Betrieb einer Spitexorganisation ist bewilligungspflichtig. Der Regierungsrat erlässt die für die Zulassung und die Aufsicht notwendigen Weisungen[^7]. \*
 
 ## 2.13. Physiotherapeut, Physiotherapeutin
 
@@ -436,7 +436,7 @@ vom 17.08.2004 (Stand 01.04.2013)
 
 ###### § 58 Fachkenntnisse
 
-<sup>1</sup> Eine Bewilligung als Psychotherapeut oder Psychotherapeutin erhält, wer die in den Bestimmungen des Bundesgesetzes über die Psychologieberufe[^7] genannten Voraussetzungen erfüllt. \*
+<sup>1</sup> Eine Bewilligung als Psychotherapeut oder Psychotherapeutin erhält, wer die in den Bestimmungen des Bundesgesetzes über die Psychologieberufe[^8] genannten Voraussetzungen erfüllt. \*
 
 ###### § 59 Besondere Berufsausübungsbestimmungen
 
@@ -524,7 +524,7 @@ vom 17.08.2004 (Stand 01.04.2013)
 
 <sup>1</sup> Bestehende Rettungsdienste ohne Anerkennung des Interverbandes für Rettungswesen haben dem Departement die nachträglich eingeholte Anerkennung innert zwölf Monaten nach Inkrafttreten dieser Verordnung einzureichen.
 
-###### § 70 ...[^8]
+###### § 70 ...[^9]
 
 ###### § 71 Inkrafttreten
 
@@ -572,6 +572,7 @@ ABl. 34/2004
 | § 49 Abs. 1, 1. | 11.12.2012 | 01.01.2013 | geändert | 50/2012 |
 | § 49 Abs. 1, 2. | 11.12.2012 | 01.01.2013 | geändert | 50/2012 |
 | § 51 | 11.12.2007 | 01.01.2008 | geändert | 50/2007 |
+| § 51 Abs. 1 | 27.05.2014 | 01.07.2014 | geändert | 23/2014 |
 | § 58 Abs. 1 | 23.04.2013 | 01.04.2013 | geändert | 17/2013 |
 | § 58 Abs. 1, 1. | 23.04.2013 | 01.04.2013 | aufgehoben | 17/2013 |
 | § 58 Abs. 1, 2. | 23.04.2013 | 01.04.2013 | aufgehoben | 17/2013 |
@@ -594,5 +595,6 @@ ABl. 34/2004
 [^4]: SR 832.112.31
 [^5]: SR 832.102
 [^6]: SR 832.102
-[^7]: SR 935.81
-[^8]: Aufhebung bisherigen Rechtes, ABl. 2004, Seite 1972 und ABl. 2007, Seite 2395.
+[^7]: ABl. 23/2014; www.gesundheitsamt.tg.ch
+[^8]: SR 935.81
+[^9]: Aufhebung bisherigen Rechtes, ABl. 2004, Seite 1972 und ABl. 2007, Seite 2395.
