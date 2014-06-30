@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über den Erlass der Pharmakopöe und die Anerkennung von Arzneibüchern"
 lang: "de"
-version: "2014-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20140401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20140401-de-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20140701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20140701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 des Schweizerischen Heilmittelinstituts
 über den Erlass der Pharmakopöe und die Anerkennung
 von Arzneibüchern1
-vom 9. November 2001 (Stand am 1. April 2014)
+vom 9. November 2001 (Stand am 1. Juli 2014)
 
 Der Institutsrat des Schweizerischen Heilmittelinstituts (Institutsrat),
 gestützt auf Artikel 52 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 20002
@@ -31,8 +31,9 @@ Pharmakopöe
 Als Pharmakopöe gelten:
 a.
 
-Pharmacopoea Europaea, 8. Ausgabe7 (Ph. Eur. 8), vom November 2012
-und Nachtrag 8.1 zur Pharmacopoea Europaea vom März 2013;
+Pharmacopoea Europaea, 8. Ausgabe7 (Ph. Eur. 8), vom November 2012,
+Nachtrag 8.1 zur Pharmacopoea Europaea vom März 2013 und Nachtrag
+8.2 zur Pharmacopoea Europaea vom Juni 2013;
 
 b.
 
@@ -53,8 +54,8 @@ SR 812.216
 Fassung gemäss Anhang 7 Ziff. I der Komplementär- und Phytoarzneimittelverordnung
 vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3641).
 6
-Fassung gemäss Ziff. I der V des Institutsrats vom 6. Dez. 2013, in Kraft seit
-1. April 2014 (AS 2013 4713).
+Fassung gemäss Ziff. I der V des Institutsrats vom 9. Mai 2014, in Kraft seit
+1. Juli 2014 (AS 2014 1359).
 7
 Die Pharmacopoea Europaea wird im Original vom Europarat herausgegeben.
 Die französische Originalausgabe kann beim BBL, Verkauf Bundespublikationen,
