@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "651.212"
 title: "Ausführungsbestimmungen über die Fischerei im Eugenisee in Engelberg"
 lang: "de"
-version: "2010-04-15"
-source: "https://gdb.ow.ch/api/de/texts_of_law/651.212/versions/537/show_as_json"
+version: "2014-07-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/651.212/versions/874/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13240"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Fischerei im Eugenisee in Engelberg
 
-vom 30.03.1999 (Stand 15.04.2010)
+vom 30.03.1999 (Stand 01.07.2014)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -86,6 +86,12 @@ beschliesst:
 
 <sup>1</sup> Die Gebühr für ein ordentliches Patent beträgt Fr. 25.–, für ein Jugendpatent Fr. 15.–.
 
+###### Art. 9a \* Patente für Gruppen
+
+<sup>1</sup> Für geführte Gruppen kann die Fischereiverwaltung ein besonderes Patent ausstellen. Die Patentgebühr beträgt Fr. 10.– und berechtigt zum Fang von zwei Fischen.
+
+<sup>2</sup> Die Fischereiverwaltung kann zeitliche Einschränkungen sowie die Fanggerätschaften und die maximale Gruppengrösse festlegen.
+
 ###### Art. 10 Statistik
 
 <sup>1</sup> Jede patentinhabende Person ist zur wahrheitsgetreuen Führung der Statistik verpflichtet. Keine, unwahre oder unvollständige Angaben haben den sofortigen Entzug oder die Verweigerung weiterer Patente zur Folge. Die behändigten Fische müssen sofort nach dem Fang mit Kugelschreiber oder Filzstift in die Statistik übertragen werden.
@@ -114,6 +120,7 @@ geändert durch
 - Nachtrag vom 28. März 2006, in Kraft seit 1. Mai 2006 (OGS 2006, 26),
 - Nachtrag vom 31. März 2009, vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am 28. Mai 2009, in Kraft seit 15. April 2009 (OGS 2009, 17)
 - Nachtrag vom 2. März 2010, vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am 10. Juni 2010, in Kraft seit 15. April 2010 (OGS 2010, 12)
+- Nachtrag vom 20. Mai 2014, vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) am 18. Juli 2014 als nicht genehmigungsbedürftig erklärt, in Kraft seit 1. Juli 2014 (OGS 2014, 22)
 
 OGS 1999, 71
 
@@ -145,6 +152,7 @@ OGS 1999, 71
 | 02.03.2010 | 15.04.2010 | Art. 3 Abs. 3 | eingefügt | OGS 2010, 12 |
 | 02.03.2010 | 15.04.2010 | Art. 4 | totalrevidiert | OGS 2010, 12 |
 | 02.03.2010 | 15.04.2010 | Art. 5 | totalrevidiert | OGS 2010, 12 |
+| 20.05.2014 | 01.07.2014 | Art. 9a | eingefügt | OGS 2014, 22 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -174,6 +182,7 @@ OGS 1999, 71
 | Art. 8 | 09.03.2004 | 01.04.2004 | totalrevidiert | OGS 2004, 27 |
 | Art. 9 | 09.03.2004 | 01.04.2004 | totalrevidiert | OGS 2004, 27 |
 | Art. 9 | 28.03.2006 | 01.05.2006 | totalrevidiert | OGS 2006, 26 |
+| Art. 9a | 20.05.2014 | 01.07.2014 | eingefügt | OGS 2014, 22 |
 
 [^1]: GDB 651.21
 [^2]: GDB 651.211
