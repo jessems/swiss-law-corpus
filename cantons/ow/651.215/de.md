@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "651.215"
 title: "Ausführungsbestimmungen über die Fischerei im Lungerersee"
 lang: "de"
-version: "2013-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/651.215/versions/561/show_as_json"
+version: "2014-07-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/651.215/versions/873/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13840"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Fischerei im Lungerersee
 
-vom 22.06.2010 (Stand 01.01.2013)
+vom 22.06.2010 (Stand 01.07.2014)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -75,12 +75,13 @@ beschliesst:
 
 <sup>1</sup> Die erlaubten Geräte und Methoden richten sich grundsätzlich nach den Bestimmungen von Art. 20 ff. der Fischereiverordnung[^5]. Zusätzlich gelten folgende Bestimmungen:
 
-- a. Die Spinn-, Grund- und Zapfenfischerei ist mit natürlichem oder künstlichem Köder mit einfachen oder mehrendigen Angelhaken ohne Widerhaken erlaubt;
-- b. Die Flugfischerei ist mit einer Angelrute mit höchstens drei künstlichen Ködern am Vorfach mit einfachem oder mehrendigem Angelhaken ohne Widerhaken erlaubt;
-- c. Die Hegene darf höchstens sechs an der Leitschnur angebrachte Seitenschnüre mit je einem einfachen Angelhaken mit oder ohne Widerhaken aufweisen. An der Hegene ist anstelle der Bleibeschwerung der Jucker mit einfachem oder mehrendigem Angelhaken ohne Widerhaken erlaubt;
+- a. \* Die Spinn-, Grund- und Zapfenfischerei ist mit natürlichem oder künstlichem Köder mit einfachen oder mehrendigen Angelhaken erlaubt;
+- b. \* Die Flugfischerei ist mit einer Angelrute mit höchstens drei künstlichen Ködern am Vorfach mit einfachem oder mehrendigem Angelhaken erlaubt;
+- c. \* Die Hegene darf höchstens sechs an der Leitschnur angebrachte Seitenschnüre mit je einem einfachen Angelhaken aufweisen. An der Hegene ist anstelle der Bleibeschwerung der Jucker mit einfachem oder mehrendigem Angelhaken erlaubt;
 - d. Das Senknetz ist nur zum Köderfischfang erlaubt. Es darf höchstens 1 m² Fläche aufweisen und die Maschenweite darf höchstens 6 mm betragen;
 - e. Die Köderflasche und Köderreuse darf nur während der Tageszeit benützt werden.
-- f. Bei der Schleppfischerei mit Ruten, Tiefseeschleike und in der Wirkung vergleichbaren Geräten sind je Boot höchstens sechs Anbissstellen mit einfachen oder mehrendigen Angelhaken mit oder ohne Widerhaken erlaubt. Der Einsatz von Seehunden (über und unter Wasser) ist verboten. Als seitliche Ausleger sind Sideplaner und Rutenhunde erlaubt, wobei der seitliche Abstand zum Boot höchstens 10 Meter betragen darf. Das Boot ist gemäss den Vorschriften der Binnenschifffahrtsverordnung[^6] mit einem weissen Ball zu kennzeichnen.
+- f. \* Bei der Schleppfischerei mit Ruten, Tiefseeschleike und in der Wirkung vergleichbaren Geräten sind je Boot höchstens sechs Anbissstellen mit einfachen oder mehrendigen Angelhaken erlaubt. Der Einsatz von Seehunden (über und unter Wasser) ist verboten. Als seitliche Ausleger sind Sideplaner und Rutenhunde erlaubt, wobei der seitliche Abstand zum Boot höchstens 10 Meter betragen darf. Das Boot ist gemäss den Vorschriften der Binnenschifffahrtsverordnung[^6] mit einem weissen Ball zu kennzeichnen.
+- g. \* Die Verwendung von Angeln mit Widerhaken ist für Anglerinnen und Angler, welche über einen Sachkunde-Nachweis nach Art. 3 dieser Ausführungsbestimmungen verfügen, zugelassen.
 
 <sup>2</sup> Das Auswechseln behändigter Fische, die das Fangmindestmass erreichen, ist untersagt.
 
@@ -108,6 +109,8 @@ beschliesst:
 <sup>1</sup> Die Vorschriften des Natur- und Gewässerschutzes (Schutz der Ufervegetation) sind zu befolgen. Ufer, Lagerplätze und Gewässer sind rein zu halten. Es dürfen insbesondere keine Fischereiabfälle liegengelassen oder ins Wasser geworfen werden.
 
 <sup>2</sup> Das Betreten und Befahren von Seerosen, Schilf- und Binsenbeständen ist verboten.
+
+<sup>2a</sup> Vom 1. bis 25. Dezember ist jegliche Fischerei verboten. \*
 
 <sup>3</sup> Die Fischerei ist zur Nachtzeit allgemein verboten. Als Nachtzeit gilt:
 
@@ -140,9 +143,10 @@ beschliesst:
 
 Ursprüngliche Fundstelle: OGS 2010, 39
 
-Geändert durch
+Geändert durch:
 
 - Nachtrag vom 13. November 2012, vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am 22. Januar 2013, in Kraft seit 1. Januar 2013 (OGS 2012, 63)
+- Nachtrag vom 20. Mai 2014, vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am 18. Juli 2014, in Kraft seit 1. Juli 2014 (OGS 2014, 23)
 
 OGS 2010, 39
 
@@ -153,13 +157,25 @@ OGS 2010, 39
 | 22.06.2010 | 01.01.2011 | Erlass | Erstfassung | OGS 2010, 39 |
 | 13.11.2012 | 01.01.2013 | Art. 9 Abs. 1, e. | aufgehoben | OGS 2012, 63 |
 | 13.11.2012 | 01.01.2013 | Art. 13a | eingefügt | OGS 2012, 63 |
+| 20.05.2014 | 01.07.2014 | Art. 8 Abs. 1, a. | geändert | OGS 2014, 23 |
+| 20.05.2014 | 01.07.2014 | Art. 8 Abs. 1, b. | geändert | OGS 2014, 23 |
+| 20.05.2014 | 01.07.2014 | Art. 8 Abs. 1, c. | geändert | OGS 2014, 23 |
+| 20.05.2014 | 01.07.2014 | Art. 8 Abs. 1, f. | geändert | OGS 2014, 23 |
+| 20.05.2014 | 01.07.2014 | Art. 8 Abs. 1, g. | eingefügt | OGS 2014, 23 |
+| 20.05.2014 | 01.07.2014 | Art. 11 Abs. 2a | eingefügt | OGS 2014, 23 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 22.06.2010 | 01.01.2011 | Erstfassung | OGS 2010, 39 |
+| Art. 8 Abs. 1, a. | 20.05.2014 | 01.07.2014 | geändert | OGS 2014, 23 |
+| Art. 8 Abs. 1, b. | 20.05.2014 | 01.07.2014 | geändert | OGS 2014, 23 |
+| Art. 8 Abs. 1, c. | 20.05.2014 | 01.07.2014 | geändert | OGS 2014, 23 |
+| Art. 8 Abs. 1, f. | 20.05.2014 | 01.07.2014 | geändert | OGS 2014, 23 |
+| Art. 8 Abs. 1, g. | 20.05.2014 | 01.07.2014 | eingefügt | OGS 2014, 23 |
 | Art. 9 Abs. 1, e. | 13.11.2012 | 01.01.2013 | aufgehoben | OGS 2012, 63 |
+| Art. 11 Abs. 2a | 20.05.2014 | 01.07.2014 | eingefügt | OGS 2014, 23 |
 | Art. 13a | 13.11.2012 | 01.01.2013 | eingefügt | OGS 2012, 63 |
 
 [^1]: GDB 651.21
