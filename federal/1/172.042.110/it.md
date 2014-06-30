@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/490"
 title: "Ordinanza del 27 ottobre 1999 sugli emolumenti in materia di stato civile (OESC)"
 short: "OESC"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20140101-it-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20140701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli emolumenti in materia di stato civile
 172.042.110
 
 (OESC)
-del 27 ottobre 1999 (Stato 1° gennaio 2014)
+del 27 ottobre 1999 (Stato 1° luglio 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 48 capoverso 4 del Codice civile1 (CC);2
@@ -92,7 +92,7 @@ Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
 
 172.042.110
 
-Tasse e spese riscosse dall'Amministrazione federale
+Assemblea federale
 
 non sia fornita nel diretto interesse di un privato. Sono fatti salvi altri casi
 d’esenzione previsti dal diritto federale.
@@ -171,7 +171,7 @@ Introdotto dal n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 20
 Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
 (RU 2010 3037).
 
-In materia di stato civile
+Emolumenti in materia di stato civile. O
 
 b.
 
@@ -250,7 +250,7 @@ Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 20
 
 172.042.110
 
-Tasse e spese riscosse dall'Amministrazione federale
+Assemblea federale
 
 Art. 816
 Art. 9
@@ -322,7 +322,7 @@ Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 20
 Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
 (RU 2010 3037).
 
-In materia di stato civile
+Emolumenti in materia di stato civile. O
 
 172.042.110
 
@@ -393,7 +393,7 @@ Le mod. possono essere consultate alla RU 1999 3480.
 
 172.042.110
 
-Tasse e spese riscosse dall'Amministrazione federale
+Assemblea federale
 
 Allegato 125
 (art. 4 lett. a)
@@ -463,37 +463,38 @@ dei dati concernenti il titolare e i suoi genitori
 40
 10
 
-Allestimento di una copia o di una fotocopia compresa
-l’autenticazione (art. 47 cpv. 2 lett. b OSC):
-– di un foglio nel registro delle famiglie, se non va allestito
-un atto di famiglia
-
-50
-
 2.2
 
 2.3
 
 25
+
 26
 
 6
 
+Allestimento di una copia o di una fotocopia compresa
+l’autenticazione (art. 47 cpv. 2 lett. b OSC):
+
 Nuovo testo giusta il n. II dell’O del 4 giu. 2010 (RU 2010 3037). Aggiornato dal
-n. II dell’O del 7 nov. 2012, in vigore dal 1° gen. 2014 (RU 2012 6451).
+n. II dell’O del 7 nov. 2012 (RU 2012 6451) e dal n. I dell’O del 14 mag. 2014, in vigore
+dal 1° lug. 2014 (RU 2014 1325).
 RS 211.112.2
 
-In materia di stato civile
+Emolumenti in materia di stato civile. O
 
 172.042.110
 
 Fr.
 
+– di un foglio nel registro delle famiglie, se non va allestito
+un atto di famiglia
 – di un’iscrizione nel registro delle nascite, delle morti o dei
 matrimoni, se non va allestito un atto di nascita, di morte o di
 matrimonio
 – di un’iscrizione nel registro delle legittimazioni o dei riconoscimenti
 
+50
 40
 30
 
@@ -568,29 +569,27 @@ cpv. 1 OSC)
 
 75
 
-Dichiarazione concernente il cognome prima della registrazione
-dell’unione domestica (art. 12a OSC), fatta al di fuori della
-procedura preliminare:
-– se la dichiarazione è fatta congiuntamente
-– se la dichiarazione è fatta singolarmente, per dichiarante
-
-75
-60
-
 4.2
 4.3
 
 4.4
 
+Dichiarazione concernente il cognome prima della registrazione
+dell’unione domestica (art. 12a OSC), fatta al di fuori della
+procedura preliminare:
 7
 
 172.042.110
 
-Tasse e spese riscosse dall'Amministrazione federale
+Assemblea federale
 
 Fr.
 
-4.5
+– se la dichiarazione è fatta congiuntamente
+– se la dichiarazione è fatta singolarmente, per dichiarante
+
+75
+60
 
 Dichiarazione concernente il cognome dopo lo scioglimento
 dell’unione domestica registrata (art. 13a OSC)
@@ -625,6 +624,18 @@ Consenso del rappresentante legale (art. 11 cpv. 4 OSC)
 
 30
 
+5.3
+
+Dichiarazione concernente l’autorità parentale congiunta (art. 11b
+OSC)
+
+30
+
+4.5
+4.6
+
+Per la consulenza è competente l’autorità di protezione dei
+minori (art. 298a cpv. 3 CC)
 6.
 
 Dichiarazione concernente l’adempimento delle condizioni per la
@@ -649,8 +660,6 @@ Dichiarazione concernente i dati non controversi sullo stato civile
 
 75
 
-4.6
-
 III.
 
 Matrimonio e unione domestica registrata
@@ -671,24 +680,22 @@ cognome (art. 12 oppure 14 cpv. 1 OSC), nonché comunicazione
 concernente la chiusura della procedura (art. 67 cpv. 2 OSC):
 – se l’ufficio dello stato civile a cui è stata presentata la domanda, riceve ambedue le dichiarazioni concernenti l’adempimento
 delle condizioni
-– se è stata presentata una soltanto delle due dichiarazioni concernenti l’adempimento delle condizioni (art. 69 cpv. 1 o 2
-OSC)
-– se ambedue le dichiarazioni concernenti l’adempimento delle
-condizioni sono presentate assieme ad una domanda scritta
-(art. 69 cpv. 2 OSC)
 
 8
 
 150
-125
-100
 
-In materia di stato civile
+Emolumenti in materia di stato civile. O
 
 172.042.110
 
 Fr.
 
+– se è stata presentata una soltanto delle due dichiarazioni concernenti l’adempimento delle condizioni (art. 69 cpv. 1 o 2
+OSC)
+– se ambedue le dichiarazioni concernenti l’adempimento delle
+condizioni sono presentate assieme ad una domanda scritta
+(art. 69 cpv. 2 OSC)
 9.2
 
 Esame della domanda per l’esecuzione della procedura preliminare alla costituzione dell’unione domestica registrata (art. 75b
@@ -703,6 +710,9 @@ OSC)
 – se ambedue le dichiarazioni concernenti l’adempimento delle
 condizioni sono presentate assieme ad una domanda scritta
 (art. 75h cpv. 2 OSC)
+
+125
+100
 
 150
 125
@@ -753,32 +763,29 @@ della data convenuta
 
 100
 
+Celebrazione del matrimonio o costituzione dell’unione domestica registrata (art. 70 cpv. 1 e art. 75i cpv. 1 OSC):
+– emolumento di base
+
+75
+
 10.4
 
 11.
 
-Celebrazione del matrimonio o costituzione dell’unione domestica registrata (art. 70 cpv. 1 e art. 75i cpv. 1 OSC):
-– emolumento di base
+9
+
+172.042.110
+
+Assemblea federale
+
+Fr.
+
 – supplemento per l’esecuzione basato sull’autorizzazione
 dell’ufficio dello stato civile che ha eseguito la procedura preparatoria (art. 70 cpv. 3 OSC) oppure la procedura preliminare
 (art. 75i cpv. 3 OSC)
 – supplemento per l’esecuzione in una lingua diversa dalla
 lingua ufficiale del circondario dello stato civile senza ricorrere
 a un interprete (art. 3 cpv. 1 OSC)
-
-75
-
-50
-50
-
-9
-
-172.042.110
-
-Tasse e spese riscosse dall'Amministrazione federale
-
-Fr.
-
 – supplemento in caso di celebrazione del matrimonio o di
 costituzione dell’unione domestica registrata in un locale
 diverso da quello ufficiale
@@ -798,6 +805,8 @@ dell’interessato, per mezz’ora
 
 50
 50
+50
+50
 
 75
 
@@ -812,10 +821,14 @@ un emolumento, per mezz’ora
 
 50
 
+14.
+
 Esame di casi in cui il cognome è o potrebbe essere retto dal
 diritto estero, per mezz’ora e per dossier
 
 75
+
+15.
 
 Esame di documenti esteri, se l’onere di lavoro è superiore a un
 quarto d’ora, per mezz’ora e per dossier
@@ -835,14 +848,10 @@ ufficiale della Svizzera (art. 3 cpv. 4 OSC)
 
 20
 
-18.
-
 Messa a disposizione di un’interprete comprese le istruzioni
 e il conferimento del mandato
 
 20
-
-19.
 
 Audizione di una persona o della coppia al fine di accertare fatti
 che indicano che l’interessato manifestamente non intende costituire l’unione coniugale o una comunione di vita, bensì eludere le
@@ -859,37 +868,38 @@ all’emolumento e ai disborsi per l’allestimento e per la trasmissione del do
 
 20
 
-Allestimento di una copia di un documento su richiesta:
-– per pagina
-– autenticazione (art. 18a cpv. 2 OSC)
-
-2
-30
-
-14.
-15.
-
 21.
 
-22.
+Allestimento di una copia di un documento su richiesta:
+– per pagina
+
+2
+
+18.
+19.
 
 10
+
+Emolumenti in materia di stato civile. O
+
+172.042.110
+
+Fr.
+
+– autenticazione (art. 18a cpv. 2 OSC)
+22.
+
+23.
+
+VI.
+
+30
 
 Allestimento di una copia di un documento di identità ad uso
 amministrativo (p.es. passaporto, carta d’identità, libretto per
 stranieri)
 
 gratuito
-
-In materia di stato civile
-
-172.042.110
-
-Fr.
-
-23.
-
-VI.
 
 Mandato precauzionale (art. 23a OSC):
 – Iscrizione della costituzione di un mandato precauzionale
@@ -911,7 +921,7 @@ materia di stato civile sono retti dall’allegato 2
 
 172.042.110
 
-Tasse e spese riscosse dall'Amministrazione federale
+Assemblea federale
 
 Allegato 227
 (art. 4 lett. b)
@@ -1004,7 +1014,7 @@ Nuovo testo giusta il n. II dell’O del 4 giu. 2010, in vigore dal 1° gen. 201
 RS 291
 RS 211.112.2
 
-In materia di stato civile
+Emolumenti in materia di stato civile. O
 
 172.042.110
 
@@ -1020,7 +1030,7 @@ Gli emolumenti riscossi per le prestazioni fornite in rappresentanza di un uffic
 
 172.042.110
 
-Tasse e spese riscosse dall'Amministrazione federale
+Assemblea federale
 
 Allegato 330
 (art. 4 lett. c)
@@ -1103,7 +1113,7 @@ Nuovo testo giusta il n. II dell’O del 4 giu. 2010 (RU 2010 3037). Aggiornato 
 n. II dell’O del 7 nov. 2012, in vigore dal 1° gen. 2014 (RU 2012 6451).
 RS 211.112.2
 
-In materia di stato civile
+Emolumenti in materia di stato civile. O
 
 172.042.110
 
@@ -1194,7 +1204,7 @@ cpv. 2 OSC)
 
 172.042.110
 
-Tasse e spese riscosse dall'Amministrazione federale
+Assemblea federale
 
 Fr.
 
@@ -1262,7 +1272,7 @@ accertamenti necessari, per mezz’ora
 
 16
 
-In materia di stato civile
+Emolumenti in materia di stato civile. O
 
 172.042.110
 Allegato 432
@@ -1372,4 +1382,4 @@ RS 810.11
 
 18
 
-Tasse e spese riscosse dall'Amministrazione federale
+Assemblea federale
