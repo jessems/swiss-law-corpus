@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.218"
 title: "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen"
 lang: "de"
-version: "2014-04-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/4292/show_as_json"
+version: "2014-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/4303/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15438"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen
 
-Vom 25.05.2004 (Stand 01.04.2014)
+Vom 25.05.2004 (Stand 01.07.2014)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -165,14 +165,19 @@ beschliesst:
 - o)\* …
 - p)\* vom Chef oder von der Chefin Amt für Justizvollzug
   -  die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
-  -  Verfügungen in Anwendung von § 3 Buchstabe a Gesetz über den Vollzug von Freiheitsstrafen;
+  -  Verfügungen und Entscheide in Anwendung von § 6 Absatz 1 und Absatz 2 Buchstabe b - d des Justizvollzugsgesetzes[^7];
   -  die den einzelnen Leitern oder Leiterinnen der Abteilungen des Amtes zugewiesenen Verrichtungen.
-- q)\* vom Direktor oder von der Direktorin der Justizvollzugsanstalt Solothurn, vom Verwalter oder von der Verwalterin der Untersuchungsgefängnisse oder vom Abteilungleiter oder von der Abteilungsleiterin Bewährungshilfe
+- q)\* von der Leitung der Justizvollzugsanstalt Solothurn, von der Leitung der Untersuchungsgefängnisse oder vom Abteilungleiter oder von der Abteilungsleiterin Bewährungshilfe:
   -  Strafanträge wegen Sachbeschädigung.
 - r)\* vom Kommandanten oder von der Kommandantin, vom Leiter oder von der Leiterin der Sicherheitsabteilung, vom Leiter oder von der Leiterin der Kriminalabteilung oder vom Leiter oder von der Leiterin der Kommandoabteilung der Polizei Kanton Solothurn
   -  Strafanträge wegen Sachbeschädigung.
 - s)\* vom Leiter oder von der Leiterin Rechtsdienst der Polizei Kanton Solothurn
   -  Bewilligungen für private Sicherheitsdienstleistungen.
+
+<sup>2</sup> Namens des Departementes werden unterzeichnet:\*
+
+- a vom Departementssekretär oder von der Departementssekretärin oder vom Leiter oder von der Leiterin Rechtsdienst:
+  -  Entscheide in Anwendung von § 6 Absatz 2 Buchstabe a des Justizvollzugsgesetzes[^8].
 
 ### 2.2.3. Geschäftskreis des Departementes für Bildung und Kultur
 
@@ -221,7 +226,7 @@ beschliesst:
 - e)\* vom Chef oder von der Chefin des Amtes für Finanzen
   -  Verfügungen zur Rückforderung der unentgeltlichen Rechtspflege.
 - f)\* vom Amtsschreiberei-Inspektor oder der Amtsschreiberei-Inspektorin
-  -  die Verzichtserklärung, gegen die Erteilung von Bewilligungen der kantonalen Bewilligungsbehörde gemäss Artikel 83 Absatz 3 Bundesgesetz über das bäuerliche Bodenrecht[^7] beim Verwaltungsgericht Beschwerde zu erheben.
+  -  die Verzichtserklärung, gegen die Erteilung von Bewilligungen der kantonalen Bewilligungsbehörde gemäss Artikel 83 Absatz 3 Bundesgesetz über das bäuerliche Bodenrecht[^9] beim Verwaltungsgericht Beschwerde zu erheben.
 
 ### 2.2.5. Geschäftskreis des Volkswirtschaftsdepartementes
 
@@ -235,8 +240,8 @@ beschliesst:
   -  Verfügungen nach der Bundesgesetzgebung über die Energie;
   -  …
   -  Verfügungen nach der Gesetzgebung über das Militär und den Bevölkerungsschutz mit Ausnahme des Bereichs Kulturgüterschutz;
-  -  Verfügungen in Anwendung von § 4 Absatz 7 der Verordnung über den Ladenschluss[^8];
-  -  Verfügungen nach der Einführungsverordnung zum Bundesgesetz über den Konsumkredit[^9].
+  -  Verfügungen in Anwendung von § 4 Absatz 7 der Verordnung über den Ladenschluss[^10];
+  -  Verfügungen nach der Einführungsverordnung zum Bundesgesetz über den Konsumkredit[^11].
 - b)\* vom Departementssekretär oder von der Departementssekretärin oder vom Chef oder von der Chefin Amt für Wald, Jagd und Fischerei:
   -  Verfügungen nach der Wald-, Jagd- und Fischereigesetzgebung. Verfügungen nach der Jagd- und Fischereigesetzgebung können auch vom Leiter oder von der Leiterin der Abteilung Jagd und Fischerei unterzeichnet werden.
 - c)\* vom Chef oder von der Chefin Amt für Wald, Jagd und Fischerei oder vom Kantonsoberförster oder von der Kantonsoberförsterin oder vom Kreisförster oder von der Kreisförsterin:
@@ -281,7 +286,7 @@ beschliesst:
 
 ###### § 8
 
-<sup>1</sup> Diese Verordnung tritt am 1. August 2004 in Kraft und ersetzt die Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen vom 18. Dezember 1995[^10]. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
+<sup>1</sup> Diese Verordnung tritt am 1. August 2004 in Kraft und ersetzt die Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen vom 18. Dezember 1995[^12]. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
 
 Die Einspruchsfrist ist am 12. August 2004 unbenutzt abgelaufen.
 
@@ -436,6 +441,9 @@ GS 99, 156
 | 14.01.2014 | 01.04.2014 | § 7 Abs. 1, b), 1. | geändert | GS 2014, 1 |
 | 14.01.2014 | 01.04.2014 | § 7 Abs. 1, e), 2. | aufgehoben | GS 2014, 1 |
 | 14.01.2014 | 01.04.2014 | § 7<sup>bis</sup> Abs. 1, e) | geändert | GS 2014, 1 |
+| 24.03.2014 | 01.07.2014 | § 4 Abs. 1, p), 2. | geändert | GS 2014, 8 |
+| 24.03.2014 | 01.07.2014 | § 4 Abs. 1, q) | geändert | GS 2014, 8 |
+| 24.03.2014 | 01.07.2014 | § 4 Abs. 2 | eingefügt | GS 2014, 8 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -530,10 +538,13 @@ GS 99, 156
 | § 4 Abs. 1, o), 1. | 17.01.2012 | 01.04.2012 | geändert | GS 2012, 1 |
 | § 4 Abs. 1, o), 2. | 17.01.2012 | 01.04.2012 | geändert | GS 2012, 1 |
 | § 4 Abs. 1, p) | 21.09.2010 | 01.01.2011 | eingefügt | - |
+| § 4 Abs. 1, p), 2. | 24.03.2014 | 01.07.2014 | geändert | GS 2014, 8 |
 | § 4 Abs. 1, p), 3. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 4 Abs. 1, q) | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
+| § 4 Abs. 1, q) | 24.03.2014 | 01.07.2014 | geändert | GS 2014, 8 |
 | § 4 Abs. 1, r) | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 4 Abs. 1, s) | 14.01.2014 | 01.04.2014 | eingefügt | GS 2014, 1 |
+| § 4 Abs. 2 | 24.03.2014 | 01.07.2014 | eingefügt | GS 2014, 8 |
 | § 5 Abs. 1, a) | 01.04.2008 | 01.08.2008 | aufgehoben | - |
 | § 5 Abs. 1, a<sup>bis</sup>) | 18.12.2012 | 01.04.2013 | eingefügt | GS 2012, 87 |
 | § 5 Abs. 1, b) | 06.06.2006 | 01.08.2006 | geändert | - |
@@ -591,7 +602,9 @@ GS 99, 156
 [^4]: BGS 733.11.
 [^5]: BGS 531.2.
 [^6]: BGS 733.11.
-[^7]: SR 211.412.11.
-[^8]: BGS 513.431.
-[^9]: BGS 944.11.
-[^10]: GS 93, 734 (BGS 122.218).
+[^7]: BGS 331.11.
+[^8]: BGS 331.12.
+[^9]: SR 211.412.11.
+[^10]: BGS 513.431.
+[^11]: BGS 944.11.
+[^12]: GS 93, 734 (BGS 122.218).
