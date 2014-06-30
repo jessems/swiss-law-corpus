@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
 title: "Loi fédérale du 19 décembre 1986 contre la concurrence déloyale (LCD)"
 short: "LCD"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20130101-fr-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20140701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ contre la concurrence déloyale
 241
 
 (LCD)
-du 19 décembre 1986 (Etat le 1er janvier 2013)
+du 19 décembre 1986 (Etat le 1er juillet 2014)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 95, al. 1, 96, 97, al. 1 et 2, et 122, al. 1, de la Constitution1,2
@@ -137,15 +137,15 @@ consommation, en vigueur depuis le 1er janv. 2003 (RO 2002 3846; FF 1999 2879).
 Nouvelle teneur selon le ch. II 2 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la
 consommation, en vigueur depuis le 1er janv. 2003 (RO 2002 3846; FF 1999 2879).
 
-LF
+Concurrence déloyale. LF
 
 241
+
 m.7 offre ou conclut, dans le cadre d’une activité professionnelle, un contrat de
-crédit à la consommation ou une vente avec paiements préalables en utilisant
-des formules de contrat qui contiennent des indications incomplètes ou
-inexactes sur l’objet du contrat, le prix, les conditions de paiement, la durée
-du contrat, le droit de révocation ou de dénonciation du client ou sur le droit
-qu’a celui-ci de payer le solde par anticipation;
+crédit à la consommation en utilisant des formules de contrat qui contiennent
+des indications incomplètes ou inexactes sur l’objet du contrat, le prix, les
+conditions de paiement, la durée du contrat, le droit de révocation ou de
+dénonciation du client ou le droit qu’a celui-ci de payer le solde par anticipation;
 n.8 omet dans des annonces publiques en matière de crédit à la consommation
 (let. k) ou en matière de crédit à la consommation portant sur des marchandises ou des services (let. l) de signaler que l’octroi d’un crédit est interdit
 s’il occasionne le surendettement du consommateur;
@@ -168,13 +168,15 @@ q.11 envoie des factures pour une inscription dans des répertoires de toute nat
 ou la publication d’annonces sans en avoir reçu le mandat;
 
 7
+
 8
 9
 10
 11
 
-Nouvelle teneur selon le ch. II 2 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la
-consommation, en vigueur depuis le 1er janv. 2003 (RO 2002 3846; FF 1999 2879).
+Nouvelle teneur selon le ch. II de la LF du 13 déc. 2013 (Abrogation des dispositions sur
+la vente avec paiements préalables), en vigueur depuis le 1er juil. 2014 (RO 2014 869;
+FF 2013 4139 5221).
 Introduite par le ch. II 2 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la
 consommation, en vigueur depuis le 1er janv. 2003 (RO 2002 3846; FF 1999 2879).
 Introduite par le ch. 1 de l’annexe à la loi du 24 mars 2006, en vigueur depuis le
@@ -233,9 +235,9 @@ a.
 
 incite un client à rompre un contrat en vue d’en conclure un autre avec lui;
 
-b.
+b.17
 
-…17
+…
 
 Introduite par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avril 2012
 (RO 2011 4909; FF 2009 5539).
@@ -251,18 +253,17 @@ Abrogée l’art. 2 ch. 1 de l’AF du 7 oct. 2005 portant approbation et mise e
 Conv. pénale du Conseil de l’Europe sur la corruption et de son Prot. add., avec effet au
 1er juil. 2006 (RO 2006 2371; FF 2004 6549).
 
-241
-
-LF
+Concurrence déloyale. LF
 
 c.
+
+241
 
 incite des travailleurs, mandataires ou auxiliaires à trahir ou à surprendre des
 secrets de fabrication ou d’affaires de leur employeur ou mandant;
 
-d.18 incite un acheteur ou un preneur qui a conclu une vente avec paiements préalables ou un contrat de crédit à la consommation à révoquer ce contrat, ou
-un acheteur qui a conclu une vente avec paiements préalables à dénoncer
-celle-ci, pour conclure de son côté un tel contrat avec lui.
+d.18 incite un consommateur qui a conclu un contrat de crédit à la consommation
+à révoquer ce contrat pour conclure lui-même un tel contrat avec lui.
 Art. 4a19
 
 Corruption active et passive
@@ -291,10 +292,6 @@ Art. 5
 Exploitation d’une prestation d’autrui
 
 Agit de façon déloyale celui qui, notamment:
-
-18
-19
-
 a.
 
 exploite de façon indue le résultat d’un travail qui lui a été confié, par exemple des offres, des calculs ou des plans;
@@ -310,8 +307,20 @@ reprend grâce à des procédés techniques de reproduction et sans sacrifice
 correspondant le résultat de travail d’un tiers prêt à être mis sur le marché et
 l’exploite comme tel.
 
-Nouvelle teneur selon le ch. II 2 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la
-consommation, en vigueur depuis le 1er janv. 2003 (RO 2002 3846; FF 1999 2879).
+Art. 6
+
+Violation des secrets de fabrication ou d’affaires
+
+Agit de façon déloyale celui qui, notamment, exploite ou divulgue des secrets de
+fabrication ou d’affaires qu’il a surpris ou dont il a eu indûment connaissance d’une
+autre manière.
+18
+
+19
+
+Nouvelle teneur selon le ch. II de la LF du 13 déc. 2013 (Abrogation des dispositions sur
+la vente avec paiements préalables), en vigueur depuis le 1er juil. 2014 (RO 2014 869;
+FF 2013 4139 5221).
 Introduit par l’art. 2 ch. 1 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de
 la Conv. pénale du Conseil de l’Europe sur la corruption et de son Prot. add., en vigueur
 depuis le 1er juil. 2006 (RO 2006 2371; FF 2004 6549).
@@ -322,13 +331,6 @@ depuis le 1er juil. 2006 (RO 2006 2371; FF 2004 6549).
 
 Concurrence déloyale
 
-Art. 6
-
-Violation des secrets de fabrication ou d’affaires
-
-Agit de façon déloyale celui qui, notamment, exploite ou divulgue des secrets de
-fabrication ou d’affaires qu’il a surpris ou dont il a eu indûment connaissance d’une
-autre manière.
 Art. 7
 
 Inobservation des conditions de travail
@@ -352,9 +354,9 @@ Art. 9
 Qualité pour agir22
 
 1 Celui qui, par un acte de concurrence déloyale, subit une atteinte dans sa clientèle,
+
 son crédit ou sa réputation professionnelle, ses affaires ou ses intérêts économiques
 en général ou celui qui en est menacé, peut demander au juge:
-
 a.
 
 de l’interdire, si elle est imminente;
@@ -374,26 +376,6 @@ muniqué à des tiers ou publié.
 
 dommages-intérêts et en réparation du tort moral, ainsi qu’exiger la remise du gain
 selon les dispositions sur la gestion d’affaires.
-
-20
-21
-22
-23
-
-6
-
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er juil. 2012
-(RO 2011 4909; FF 2009 5539).
-Nouvelle teneur selon le ch. II 15 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur
-depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-Nouvelle teneur selon le ch. II 15 de l’annexe 1 CPC du 19 déc. 2008, en vigueur depuis
-le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-RS 220
-
-241
-
-LF
-
 Art. 10
 
 Qualité pour agir des clients, des organisations
@@ -404,6 +386,28 @@ et de la Confédération24
 intérêts économiques sont menacés ou lésés par un acte de concurrence déloyale.
 2 Les actions prévues à l’art. 9, al. 1 et 2, peuvent en outre être intentées par:
 
+20
+21
+22
+23
+24
+
+6
+
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er juil. 2012
+(RO 2011 4909; FF 2009 5539).
+Nouvelle teneur selon le ch. II 15 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur
+depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+Nouvelle teneur selon le ch. II 15 de l’annexe 1 CPC du 19 déc. 2008, en vigueur depuis
+le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+RS 220
+Nouvelle teneur selon le ch. II 15 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur
+depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+
+Concurrence déloyale. LF
+
+241
+
 a.
 
 les associations professionnelles et les associations économiques que leurs
@@ -413,10 +417,7 @@ b.
 
 les organisations d’importance nationale ou régionale qui se consacrent statutairement à la protection des consommateurs;
 
-c.
-
-...25.
-
+c.25 …
 3 Les actions prévues à l’art. 9, al. 1 et 2, peuvent également être intentées par la
 
 Confédération si elle le juge nécessaire à la protection de l’intérêt public, notamment
@@ -448,7 +449,6 @@ Lorsque l’acte de concurrence déloyale a été commis par un travailleur ou p
 autre auxiliaire dans l’accomplissement de son travail, les actions prévues à l’art. 9,
 al. 1 et 2, peuvent également être intentées contre l’employeur.
 
-24
 25
 
 26
@@ -456,8 +456,6 @@ al. 1 et 2, peuvent également être intentées contre l’employeur.
 28
 29
 
-Nouvelle teneur selon le ch. II 15 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur
-depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 Introduite par le ch. I de la LF du 20 mars 1992 (RO 1992 1514; FF 1992 I 339).
 Abrogée par le ch. I de la LF du 17 juin 2011, avec effet au 1er avril 2012
 (RO 2011 4909; FF 2009 5539).
@@ -542,11 +540,11 @@ Abrogé par l’art. 26 de la LF du 17 juin 2011 sur la métrologie, avec effet 
 Introduit par l’art. 26 de la LF du 17 juin 2011 sur la métrologie, en vigueur depuis le
 1er janv. 2013 (RO 2012 6235; FF 2010 7305).
 
-241
-
-LF
+Concurrence déloyale. LF
 
 Art. 17
+
+241
 
 Indication des prix dans la publicité
 
@@ -693,9 +691,7 @@ Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
 1er avril 2012 (RO 2011 4909; FF 2009 5539).
 RS 235.1
 
-241
-
-LF
+Concurrence déloyale. LF
 
 Chapitre 4
 
@@ -704,6 +700,8 @@ Dispositions pénales
 Art. 2345
 
 Concurrence déloyale
+
+241
 
 1 Quiconque, intentionnellement, se rend coupable de concurrence déloyale au sens
 

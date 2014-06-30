@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
 title: "Bundesgesetz vom 19. Dezember 1986 gegen den unlauteren Wettbewerb (UWG)"
 short: "UWG"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20130101-de-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20140701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20140701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ gegen den unlauteren Wettbewerb
 241
 
 (UWG)
-vom 19. Dezember 1986 (Stand am 1. Januar 2013)
+vom 19. Dezember 1986 (Stand am 1. Juli 2014)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 95 Absatz 1, 96, 97 Absätze 1 und 2 und 122 Absatz 1
@@ -122,14 +122,13 @@ in Kraft seit 1. Jan. 2003 (AS 2002 3846; BBl 1999 3155).
 Fassung gemäss Anhang 2 Ziff. II 2 des BG vom 23. März 2001 über den Konsumkredit,
 in Kraft seit 1. Jan. 2003 (AS 2002 3846; BBl 1999 3155).
 
-UWG
+Gegen den unlauteren Wettbewerb. BG
 
 241
 
-m.7 im Rahmen einer geschäftlichen Tätigkeit einen Konsumkreditvertrag oder
-einen Vorauszahlungskauf anbietet oder abschliesst und dabei Vertragsformulare verwendet, die unvollständige oder unrichtige Angaben über den
-Gegenstand des Vertrags, den Preis, die Zahlungsbedingungen, die Vertragsdauer, das Widerrufs- oder Kündigungsrecht des Kunden oder über sein
-Recht zu vorzeitiger Bezahlung der Restschuld enthalten;
+m.7 im Rahmen einer geschäftlichen Tätigkeit einen Konsumkreditvertrag anbietet oder abschliesst und dabei Vertragsformulare verwendet, die unvollständige oder unrichtige Angaben über den Gegenstand des Vertrags, den Preis,
+die Zahlungsbedingungen, die Vertragsdauer, das Widerrufs- oder Kündigungsrecht des Kunden oder über sein Recht zu vorzeitiger Bezahlung der
+Restschuld enthalten;
 n.8 es bei öffentlichen Auskündigungen über einen Konsumkredit (Bst. k) oder
 über einen Konsumkredit zur Finanzierung von Waren oder Dienstleistungen
 (Bst. l) unterlässt, darauf hinzuweisen, dass die Kreditvergabe verboten ist,
@@ -149,21 +148,19 @@ Folgendes hinzuweisen:
 spätesten Zeitpunkt der Publikation;
 q.11 für Eintragungen in Verzeichnisse jeglicher Art oder für Anzeigenaufträge
 Rechnungen verschickt, ohne vorgängig einen entsprechenden Auftrag erhalten zu haben;
-r.12 jemandem die Lieferung von Waren, die Ausrichtung von Prämien oder andere Leistungen zu Bedingungen in Aussicht stellt, die für diesen hauptsäch7
+
+7
 8
 9
 10
 11
-12
 
-Fassung gemäss Anhang 2 Ziff. II 2 des BG vom 23. März 2001 über den Konsumkredit,
-in Kraft seit 1. Jan. 2003 (AS 2002 3846; BBl 1999 3155).
+Fassung gemäss Ziff. II des BG vom 13. Dez. 2013 (Aufhebung der Bestimmungen zum
+Vorauszahlungsvertrag), in Kraft seit 1. Juli 2014 (AS 2014 869; BBl 2013 4631 5793).
 Eingefügt durch Anhang 2 Ziff. II 2 des BG vom 23. März 2001 über den Konsumkredit,
 in Kraft seit 1. Jan. 2003 (AS 2002 3846; BBl 1999 3155).
 Eingefügt durch Anhang Ziff. 1 des BG vom 24. März 2006, in Kraft seit 1. April 2007
 (AS 2007 921; BBl 2003 7951).
-Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
-(AS 2011 4909; BBl 2009 6151).
 Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
 (AS 2011 4909; BBl 2009 6151).
 Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
@@ -175,7 +172,7 @@ Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
 
 Unlauterer Wettbewerb
 
-lich durch die Anwerbung weiterer Personen einen Vorteil bedeuten und
+r.12 jemandem die Lieferung von Waren, die Ausrichtung von Prämien oder andere Leistungen zu Bedingungen in Aussicht stellt, die für diesen hauptsächlich durch die Anwerbung weiterer Personen einen Vorteil bedeuten und
 weniger durch den Verkauf oder Verbrauch von Waren oder Leistungen
 (Schneeball-, Lawinen- oder Pyramidensystem);
 s.13 Waren, Werke oder Leistungen im elektronischen Geschäftsverkehr anbietet
@@ -202,23 +199,20 @@ Art. 4
 Verleitung zu Vertragsverletzung oder -auflösung
 
 Unlauter handelt insbesondere, wer:
-
-13
-14
-15
-16
-17
-
-4
-
 a.
 
 Abnehmer zum Vertragsbruch verleitet, um selber mit ihnen einen Vertrag
 abschliessen zu können;
 
-b.
+b.17 …
 
-…17
+12
+13
+14
+15
+16
+
+4
 
 Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
 (AS 2011 4909; BBl 2009 6151).
@@ -228,22 +222,19 @@ Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
 (AS 2011 4909; BBl 2009 6151).
 Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
 (AS 2011 4909; BBl 2009 6151).
-Aufgehoben durch Art. 2 Ziff. 1 des BB vom 7. Okt. 2005 über die Genehmigung und die
-Umsetzung des Strafrechtsübereink. und des Zusatzprot. des Europarates über
-Korruption, mit Wirkung seit 1. Juli 2006 (AS 2006 2371; BBl 2004 6983).
+Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
+(AS 2011 4909; BBl 2009 6151).
 
-UWG
-
-241
+Gegen den unlauteren Wettbewerb. BG
 
 c.
+
+241
 
 Arbeitnehmer, Beauftragte oder andere Hilfspersonen zum Verrat oder zur
 Auskundschaftung von Fabrikations- oder Geschäftsgeheimnissen ihres Arbeitgebers oder Auftraggebers verleitet;
 
-d.18 einen Käufer oder Kreditnehmer, der einen Vorauszahlungskauf oder einen
-Konsumkreditvertrag abgeschlossen hat, veranlasst, den Vertrag zu widerrufen, oder wer einen Käufer, der einen Vorauszahlungskauf abgeschlossen
-hat, veranlasst, diesen zu kündigen, um selber mit ihm einen solchen Vertrag
+d.18 einen Konsumenten, der einen Konsumkreditvertrag abgeschlossen hat, veranlasst, den Vertrag zu widerrufen, um selber mit ihm einen solchen Vertrag
 abzuschliessen.
 Art. 4a19
 
@@ -273,6 +264,8 @@ Verwertung fremder Leistung
 
 Unlauter handelt insbesondere, wer:
 
+17
+
 18
 19
 
@@ -293,8 +286,11 @@ das marktreife Arbeitsergebnis eines andern ohne angemessenen eigenen
 Aufwand durch technische Reproduktionsverfahren als solches übernimmt
 und verwertet.
 
-Fassung gemäss Anhang 2 Ziff. II 2 des BG vom 23. März 2001 über den Konsumkredit,
-in Kraft seit 1. Jan. 2003 (AS 2002 3846; BBl 1999 3155).
+Aufgehoben durch Art. 2 Ziff. 1 des BB vom 7. Okt. 2005 über die Genehmigung und die
+Umsetzung des Strafrechtsübereink. und des Zusatzprot. des Europarates über
+Korruption, mit Wirkung seit 1. Juli 2006 (AS 2006 2371; BBl 2004 6983).
+Fassung gemäss Ziff. II des BG vom 13. Dez. 2013 (Aufhebung der Bestimmungen zum
+Vorauszahlungsvertrag), in Kraft seit 1. Juli 2014 (AS 2014 869; BBl 2013 4631 5793).
 Eingefügt durch Art. 2 Ziff. 1 des BB vom 7. Okt. 2005 über die Genehmigung und die
 Umsetzung des Strafrechtsübereink. und des Zusatzprot. des Europarates über Korruption,
 in Kraft seit 1. Juli 2006 (AS 2006 2371; BBl 2004 6983).
@@ -370,11 +366,11 @@ Fassung gemäss Anhang 1 Ziff. II 15 der Zivilprozessordnung vom 19. Dez. 2008, 
 Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 SR 220
 
-241
-
-UWG
+Gegen den unlauteren Wettbewerb. BG
 
 Art. 10
+
+241
 
 Klageberechtigung von Kunden und Organisationen sowie
 des Bundes24
@@ -394,10 +390,7 @@ b.
 Organisationen von gesamtschweizerischer oder regionaler Bedeutung, die
 sich statutengemäss dem Konsumentenschutz widmen;
 
-c.
-
-…25
-
+c.25 …
 3 Nach Artikel 9 Absätze 1 und 2 kann auch der Bund klagen, wenn er es zum
 
 Schutz des öffentlichen Interesses als nötig erachtet, namentlich wenn:
@@ -518,11 +511,11 @@ Aufgehoben durch Art. 26 des Messgesetzes vom 17. Juni 2011, mit Wirkung seit
 Eingefügt durch Art. 26 des Messgesetzes vom 17. Juni 2011, in Kraft seit 1. Jan. 2013
 (AS 2012 6235; BBl 2010 8013).
 
-241
-
-UWG
+Gegen den unlauteren Wettbewerb. BG
 
 Art. 17
+
+241
 
 Preisbekanntgabe in der Werbung
 
@@ -665,9 +658,9 @@ Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
 (AS 2011 4909; BBl 2009 6151).
 SR 235.1
 
-241
+Gegen den unlauteren Wettbewerb. BG
 
-UWG
+241
 
 4. Kapitel: Strafbestimmungen
 Art. 2342
