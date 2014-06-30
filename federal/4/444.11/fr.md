@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/318"
 title: "Ordonnance du 13 avril 2005 sur le transfert international des biens culturels (Ordonnance sur le transfert des biens culturels, OTBC)"
 short: "OTBC"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/318/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-318-20070501-fr-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/318/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-318-20140701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le transfert international des biens culturels
 444.11
 
 (Ordonnance sur le transfert des biens culturels, OTBC)
-du 13 avril 2005 (Etat le 1er mai 2007)
+du 13 avril 2005 (Etat le 1er juillet 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 31 de la loi du 20 juin 2003 sur le transfert des biens culturels (LTBC)1,
@@ -45,28 +45,35 @@ origine ou provenance d’un bien culturel: provenance du bien culturel et lieu
 de sa fabrication ou, s’il s’agit du produit de fouilles ou de découvertes
 archéologiques ou paléontologiques, de sa découverte;
 
-c.
-
-institutions de la Confédération:
-1. le Musée national suisse, son siège romand et ses dépendances extérieures,
-2. la Bibliothèque nationale suisse, les Archives littéraires suisses et le
-Centre Dürrenmatt,
-3. la collection Oskar Reinhart «Am Römerholz» à Winterthour,
+c.2 institutions de la Confédération:
+1. le Musée national suisse, composé du Musée national de Zurich, du
+Château de Prangins, du Forum de l’histoire suisse à Schwyz et du
+Centre des collections d’Affoltern am Albis,
+2. la Bibliothèque nationale suisse, à laquelle sont rattachés les Archives
+littéraires suisses, le Cabinet des estampes et le Centre Dürrenmatt
+Neuchâtel,
+3. le Musée de la collection Oskar Reinhart «Am Römerholz» à Winterthour,
 4. le Museo Vela à Ligornetto,
-5. le cabinet des estampes de l’Ecole polytechnique fédérale de Zurich,
-6. la collection d’art et de biens culturels de la fondation fédérale Gottfried Keller,
-7. la collection d’art de la Confédération (art et design),
-8. les fonds des Archives fédérales des monuments historiques;
-
+5. le Musée des automates à musique à Seewen,
+6. l’Ecole polytechnique fédérale de Zurich et ses collections,
 RO 2005 1883
 1
 RS 444.1
+2
+Nouvelle teneur selon l’art. 10 de l’O du 21 mai 2014 sur l’inventaire fédéral des biens
+culturels, en vigueur depuis le 1er juil. 2014 (RO 2014 1451).
 
 1
 
 444.11
 
-Langues. Arts. Culture
+Transfert des biens culturels
+
+7.
+8.
+
+la collection d’art et de biens culturels de la Fondation Gottfried Keller,
+la collection d’art de la Confédération;
 
 d.
 
@@ -105,7 +112,7 @@ i.
 
 événements extraordinaires:
 1. conflits armés au sens de l’art. 3 de la loi fédérale du 6 octobre 1966 sur
-la protection des biens culturels en cas de conflit armé2,
+la protection des biens culturels en cas de conflit armé3,
 2. catastrophes naturelles,
 3. autres événements extraordinaires mettant en péril le patrimoine culturel d’un Etat.
 
@@ -121,13 +128,13 @@ Toutefois, les inventaires cantonaux peuvent être reliés à l’inventaire fé
 lien électronique. L’Office fédéral de la culture (OFC) règle les modalités en accord
 avec les cantons.
 
-2
+3
 
 2
 
 RS 520.3
 
-Ordonnance sur le transfert des biens culturels
+O sur le transfert des biens culturels
 
 444.11
 
@@ -207,7 +214,7 @@ demander une autorisation ou d’annoncer.
 
 444.11
 
-Langues. Arts. Culture
+Transfert des biens culturels
 
 Section 4
 
@@ -275,7 +282,7 @@ Etats sont présentées au service spécialisé avant l’exécution des projets
 
 4
 
-Ordonnance sur le transfert des biens culturels
+O sur le transfert des biens culturels
 
 Art. 9
 
@@ -318,8 +325,8 @@ exercent une activité importante et reconnue dans la spécialité concernée, e
 b.
 
 respectent les règles déontologiques de la branche, telles que celles du code
-de déontologie de l’ICOM3 pour les musées du 4 novembre 1986 (modifié le
-6 juillet 2001 et révisé en oct. 2004)4, en particulier en ce qui concerne leur
+de déontologie de l’ICOM4 pour les musées du 4 novembre 1986 (modifié le
+6 juillet 2001 et révisé en oct. 2004)5, en particulier en ce qui concerne leur
 politique d’acquisition et d’exposition.
 
 Art. 12
@@ -336,8 +343,8 @@ maximum à 100 000 francs par projet. Ce montant peut être versé par tranches.
 
 fédéral de l’intérieur, allouer un montant pouvant aller jusqu’à un million de francs.
 
-3
 4
+5
 
 Conseil international des musées
 Disponible auprès de l’OFC, Service «Transfert des biens culturels», Hallwylstrasse 15,
@@ -347,7 +354,7 @@ Disponible auprès de l’OFC, Service «Transfert des biens culturels», Hallwy
 
 444.11
 
-Langues. Arts. Culture
+Transfert des biens culturels
 
 Art. 13
 
@@ -429,7 +436,7 @@ turels dont le prix d’achat ou, dans le cas de transactions pour le compte de 
 prix d’estimation est inférieur à 5000 francs.
 6
 
-Ordonnance sur le transfert des biens culturels
+O sur le transfert des biens culturels
 
 444.11
 
@@ -513,7 +520,7 @@ la date du transfert concerné;
 444.11
 f.
 
-Langues. Arts. Culture
+Transfert des biens culturels
 
 le prix d’achat du bien culturel ou, dans le cas de transactions pour le compte
 de tiers, le prix d’estimation.
@@ -534,7 +541,7 @@ sauf lorsque le bien culturel ou la documentation y afférente risquent d’êtr
 documents visés à l’art. 19.
 3 Pour le reste, les contrôles sur place sont régis par la loi fédérale du 20 décembre
 
-1968 sur la procédure administrative5.
+1968 sur la procédure administrative6.
 Art. 21
 
 Protection des données
@@ -561,21 +568,21 @@ Section 8
 
 Procédure douanière
 
-Art. 236
+Art. 237
 
 Placement sous régime douanier
 
 Le placement sous régime douanier est régi par la législation douanière.
-5
 6
+7
 
 8
 
 RS 172.021
 Nouvelle teneur selon le ch. 7 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 
-Ordonnance sur le transfert des biens culturels
+O sur le transfert des biens culturels
 
 Art. 24
 
@@ -587,9 +594,10 @@ Autorisations
 1 Quiconque entend exporter hors de Suisse un bien culturel inscrit dans l’inventaire
 
 fédéral visé à l’art. 3, al. 1, LTBC doit obtenir l’autorisation du service spécialisé.
-2 Quiconque entend exporter hors de Suisse un bien culturel inscrit dans un inven-
+2 Quiconque entend exporter hors de Suisse un bien culturel inscrit dans un inventai-
 
-taire cantonal au sens de l’art. 4, al. 1, LTBC doit obtenir une autorisation des autorités cantonales compétentes, pour autant qu’une telle autorisation soit exigée par la
+re cantonal au sens de l’art. 4, al. 1, LTBC doit obtenir une autorisation des autorités
+cantonales compétentes, pour autant qu’une telle autorisation soit exigée par la
 législation du canton concerné.
 3 Quiconque importe en Suisse ou fait transiter par la Suisse des biens culturels
 
@@ -600,12 +608,12 @@ l’exportation de tels biens culturels à autorisation, celle-ci doit être pr�
 autorités douanières.
 Art. 25
 
-Déclaration en douane7
+Déclaration en douane8
 (art. 19 LTBC)
 
 1 Quiconque importe, fait transiter ou exporte un bien culturel est tenu, dans la
 
-déclaration en douane:8
+déclaration en douane:9
 a.
 
 d’indiquer le type d’objet;
@@ -618,37 +626,42 @@ fabrication ou, s’il s’agit du produit de fouilles ou de découvertes arché
 2 Quiconque importe ou fait transiter un bien culturel est tenu d’indiquer dans la
 
 déclaration en douane si l’exportation du bien culturel hors d’un Etat partie est
-soumise à autorisation selon la législation de cet Etat.9
+soumise à autorisation selon la législation de cet Etat.10
 3 Si l’importation, le transit ou l’exportation d’un bien culturel sont soumis à autori-
 
 sation conformément à l’art. 24, celle-ci doit être présentée aux autorités douanières.
-
-7
-8
-9
-
-Nouvelle teneur selon le ch. 7 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
-Nouvelle teneur selon le ch. 7 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
-Nouvelle teneur selon le ch. 7 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
-
-9
-
-444.11
-
-Langues. Arts. Culture
-
 Art. 26
 
-Entrepôts douaniers et dépôts francs sous douane10
+Entrepôts douaniers et dépôts francs sous douane11
 
 1 La personne assujettie à l’obligation de déclarer annonce par écrit au bureau de
 
 douane l’entreposage de biens culturels dans un entrepôt douanier ouvert, dans un
 entrepôt de marchandises de grande consommation ou dans un dépôt franc sous
-douane.11
+douane.12
+8
+9
+10
+11
+12
+
+Nouvelle teneur selon le ch. 7 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+Nouvelle teneur selon le ch. 7 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+Nouvelle teneur selon le ch. 7 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+Nouvelle teneur selon le ch. 7 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+Nouvelle teneur selon le ch. 7 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+
+9
+
+444.11
+
+Transfert des biens culturels
+
 2 L’annonce contient les documents et les informations requis à l’art. 25.
 
 Section 9
@@ -683,23 +696,18 @@ Art. 28
 
 Modification du droit en vigueur
 
-L’ordonnance du 28 juin 2000 sur l’organisation du Département fédéral de l’intérieur12 est modifiée comme suit:
-Art. 6, al. 3, let. d
-...
+L’ordonnance du 28 juin 2000 sur l’organisation du Département fédéral de l’intérieur13 est modifiée comme suit:
+…14
 Art. 29
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juin 2005.
 
-10
-11
-12
+13
+14
 
 10
 
-Nouvelle teneur selon le ch. 7 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
-Nouvelle teneur selon le ch. 7 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
-RS 172.212.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+RS 172.212.1.
+La mod. peut être consultée au RO 2005 1883.
