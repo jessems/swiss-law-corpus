@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/592"
 title: "Ordinanza del 18 agosto 2004 sui medicamenti per uso veterinario (Ordinanza sui medicamenti veterinari, OMVet)"
 short: "OMvet"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20140101-it-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20140701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui medicamenti per uso veterinario
 812.212.27
 
 (Ordinanza sui medicamenti veterinari, OMVet)
-del 18 agosto 2004 (Stato 1° gennaio 2014)
+del 18 agosto 2004 (Stato 1° luglio 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 5 capoverso 2 lettera b, 42 capoverso 3, 44 e 82 capoverso 2
@@ -1123,11 +1123,9 @@ anni, gli studi per soli animali domestici almeno ogni dieci anni.
 sono retti dall’ordinanza del 23 ottobre 201345 sul coordinamento dei controlli delle
 aziende agricole.46
 3bis Le competenti autorità cantonali provvedono affinché i dati relativi ai controlli
-vengano registrati o trasferiti nel sistema d’informazione centrale ai sensi dell’articolo 54a della legge del 1° luglio 196647 sulle epizoozie.48
-4 Per
-
-i controlli i Cantoni possono avvalersi di organi di controllo accreditati
-secondo la norma europea ISO/IEC 1702049 «Criteri generali per il funzionamento
+vengano registrati o trasferiti nel sistema dʼinformazione per i dati del servizio
+veterinario pubblico raccolti nell’ambito dellʼesecuzione (ASAN) di cui allʼordinanza del 6 giugno 201447 concernente i sistemi dʼinformazione per il servizio
+veterinario pubblico.48
 
 42
 43
@@ -1136,7 +1134,6 @@ secondo la norma europea ISO/IEC 1702049 «Criteri generali per il funzionamento
 46
 47
 48
-49
 
 Nuovo testo giusta il n. I dell’O dell’8 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1455).
@@ -1146,11 +1143,11 @@ controlli, in vigore dal 1° gen. 2012 (RU 2011 5297).
 RS 910.15
 Nuovo testo giusta il n. 2 dell’all. 3 all’O del 23 ott. 2013 sul coordinamento dei controlli
 delle aziende agricole, in vigore dal 1° gen. 2014 (RU 2013 3867).
-RS 916.40
+RS 916.408
 Introdotto dal n. 2 dell’all. 3 all’O del 23 ott. 2013 sul coordinamento dei controlli delle
-aziende agricole, in vigore dal 1° gen. 2014 (RU 2013 3867).
-Il testo di questa norma può essere visionata o ottenuta presso l’Associazione svizzera di
-normalizzazione (SNV), Bürglistrasse 29, 8400 Winterthur (www.snv.ch).
+aziende agricole (RU 2013 3867). Nuovo testo giusta l’all. 3 n. II 3 all’O del 6 giu. 2014
+concernente i sistemi dʼinformazione per il servizio veterinario pubblico, in vigore dal
+1° lug. 2014 (RU 2014 1691).
 
 15
 
@@ -1158,8 +1155,13 @@ normalizzazione (SNV), Bürglistrasse 29, 8400 Winterthur (www.snv.ch).
 
 Sostanze terapeutiche
 
+4 Per
+
+i controlli i Cantoni possono avvalersi di organi di controllo accreditati
+secondo la norma europea ISO/IEC 1702049 «Criteri generali per il funzionamento
 dei vari tipi di organismi che effettuano attività di ispezione» e secondo l’ordinanza
 del 17 giugno 199650 sull’accreditamento e sulla designazione.
+
 Art. 32
 
 Obbligo di collaborazione
@@ -1186,62 +1188,58 @@ la collaborazione nel prelievo di campioni.
 
 2 La collaborazione durante i controlli non è indennizzata.
 
-Art. 33
+Art. 3351
 
-Rapporto periodico51
+Rapporto
 
-1 Gli organi di controllo fanno periodicamente rapporto all’USAV: 52
+1 Gli organi di controllo inseriscono regolarmente nel sistema dʼinformazione per i
 
+dati del servizio veterinario pubblico raccolti nell’ambito dellʼesecuzione (ASAN) di
+cui allʼordinanza 6 giugno 201452 concernente i sistemi dʼinformazione per il servizio veterinario pubblico i seguenti dati:
 a.
 
-sul numero delle aziende controllate;
+il numero delle aziende controllate;
 
 b.
 
-sul numero e sul tipo di contestazioni;
+il numero e il tipo di contestazioni;
 
 c.
 
-sulle misure amministrative ordinate;
+le misure amministrative ordinate;
 
 d.
 
-sulle denunce penali depositate.
+le denunce penali depositate.
 
-2 L’USAV valuta i rapporti e li pubblica in forma adeguata.53
-3 Gli organi di controllo possono inoltrare i rapporti all’ufficio cantonale di veterina-
+2 LʼUSAV valuta i dati e li pubblica in forma adeguata.
 
-ria ai fini della registrazione nel sistema informatico centrale di cui all’articolo 54a
-della legge del 1° luglio 196654 sulle epizoozie.55
-Art. 3456
+Art. 3453
 
 Requisiti posti agli organi di controllo
 
 1 Gli organi di controllo incaricati di eseguire controlli in virtù della presente ordi-
 
 nanza devono disporre di un sistema di gestione della qualità secondo norme internazionali riconosciute ed essere accreditati conformemente all’ordinanza del
-17 giugno 199657 sull’accreditamento e sulla designazione.
+17 giugno 199654 sull’accreditamento e sulla designazione.
+
+49
 50
 51
+
 52
 53
 54
-55
-56
-57
 
 16
 
+Il testo di questa norma può essere visionata o ottenuta presso l’Associazione svizzera di
+normalizzazione (SNV), Bürglistrasse 29, 8400 Winterthur (www.snv.ch).
 RS 946.512
-Nuovo testo giusta il n. I dell’O dell’8 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1455).
-Nuovo testo giusta il n. I dell’O dell’8 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1455).
-Nuovo testo giusta il n. I dell’O dell’8 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1455).
-RS 916.40
-Introdotto dal n. 3 dell’all. all’O del 15 nov. 2006 (RU 2006 5217). Nuovo testo giusta il
-n. I dell’O dell’8 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1455).
+Nuovo testo giusta l’all. 3 n. II 3 all’O del 6 giu. 2014 concernente i sistemi
+dʼinformazione per il servizio veterinario pubblico, in vigore dal 1° lug. 2014
+(RU 2014 1691).
+RS 916.408
 Nuovo testo giusta il n. 2 dell’all. 2 dall’O del 26 ott. 2011 sul coordinamento dei
 controlli, in vigore dal 1° gen. 2012 (RU 2011 5297).
 RS 946.512
@@ -1255,7 +1253,7 @@ O sui medicamenti veterinari
 sufficiente e di esperienza; devono inoltre perfezionarsi costantemente.
 3 I controllori devono essere indipendenti dalle aziende che controllano. Nei casi di
 
-cui all’articolo 10 della legge federale del 20 dicembre 196858 sulla procedura
+cui all’articolo 10 della legge federale del 20 dicembre 196855 sulla procedura
 amministrativa devono ricusarsi.
 
 Sezione 2:
@@ -1265,7 +1263,7 @@ Art. 35
 
 Obbligo di comunicazione
 
-1 Su richiesta dell’USAV:59
+1 Su richiesta dell’USAV:56
 
 a.
 
@@ -1282,7 +1280,7 @@ le competenti autorità e organizzazioni devono mettere a disposizione i dati
 necessari all’esecuzione della presente ordinanza.
 
 2 L’Istituto trasmette periodicamente i dati relativi alla vendita di antibiotici
-all’USAV.60
+all’USAV.57
 
 Art. 36
 
@@ -1291,20 +1289,20 @@ Collezione di dati
 1 L’USAV tratta i dati personali che gli sono messi a disposizione conformemente
 
 agli articoli 33 e 35. Allestisce in particolare una statistica del consumo di medicamenti veterinari allo scopo di sorvegliare la situazione relativa alla resistenza agli
-antibiotici.61
+antibiotici.58
 2 Gli organi di controllo competenti secondo la presente ordinanza possono trattare
 
 autonomamente dati personali.
 3 L’USAV e l’Istituto possono scambiarsi e mettere a disposizione dell’UFSP e
 
-dell’UFAG i dati rilevati.62
+dell’UFAG i dati rilevati.59
 4 I dati possono essere pubblicati in forma anonima.
 
+55
+56
+57
 58
 59
-60
-61
-62
 
 RS 172.021
 Nuovo testo giusta il n. I dell’O dell’8 mag. 2013, in vigore dal 1° lug. 2013
@@ -1321,7 +1319,7 @@ Nuovo testo giusta il n. I dell’O dell’8 mag. 2013, in vigore dal 1° lug. 2
 
 Sostanze terapeutiche
 
-5 Tutti i trattamenti sottostanno alla legge federale del 19 giugno 199263 sulla protezione dei dati.
+5 Tutti i trattamenti sottostanno alla legge federale del 19 giugno 199260 sulla protezione dei dati.
 
 Capitolo 6: Disposizioni finali
 Art. 37
@@ -1339,10 +1337,10 @@ Art. 39
 
 Disposizione transitoria
 
-1 …64
+1 …61
 2 Gli organi di controllo devono soddisfare i requisiti di cui all’articolo 34 al più
 tardi entro cinque anni dall’entrata in vigore della presente ordinanza.
-3 …65
+3 …62
 4 Le premiscele di medicamenti, la cui informazione sul medicamento non contiene
 
 indicazioni sull’idoneità della miscela nel processo di lavorazione previsto (art. 19
@@ -1364,9 +1362,9 @@ Entrata in vigore
 
 2006.
 
-63
-64
-65
+60
+61
+62
 
 18
 
@@ -1446,7 +1444,7 @@ di cui all’articolo 27 capoverso 2. Vanno pure iscritte ulteriori visite dell�
 
 Sostanze terapeutiche
 
-Allegato 266
+Allegato 263
 (art. 12–14)
 
 Liste delle sostanze attive della medicina veterinaria
@@ -1475,7 +1473,7 @@ K
 Tr
 V
 
-66
+63
 
 20
 
@@ -2681,9 +2679,9 @@ Allegato 3
 
 Modifica del diritto vigente
 Le seguenti ordinanze sono modificate come segue:
-...67
+...64
 
-67
+64
 
 Le mod. possono essere consultate alla RU 2004 4057.
 
@@ -2693,7 +2691,7 @@ Le mod. possono essere consultate alla RU 2004 4057.
 
 Sostanze terapeutiche
 
-Allegato 468
+Allegato 465
 (art. 10a)
 
 Sostanze e preparati che non possono essere somministrati ad
@@ -2701,7 +2699,7 @@ animali da reddito
 Le sostanze e i preparati seguenti non possono essere somministrati ad animali da
 reddito:
 
-68
+65
 
 32
 
