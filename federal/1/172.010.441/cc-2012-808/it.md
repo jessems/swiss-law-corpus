@@ -4,8 +4,8 @@ sr: "172.010.441"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/808"
 title: "Ordinanza del 30 novembre 2012 sulla gestione elettronica degli affari nell'Amministrazione federale (Ordinanza GEVER)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/808/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-808-20130101-it-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/808/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-808-20140701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ nell’Amministrazione federale
 172.010.441
 
 (Ordinanza GEVER)
-del 30 novembre 2012 (Stato 1° gennaio 2013)
+del 30 novembre 2012 (Stato 1° luglio 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 57h capoverso 3 della legge del 21 marzo 19971 sull’organizzazione
@@ -65,6 +65,7 @@ RS 172.010.1
 1
 
 172.010.441
+
 Art. 3
 
 Consiglio federale e Amministrazione federale
@@ -119,21 +120,19 @@ Scelta del prodotto
 1 Le unità amministrative assoggettate alla presente ordinanza scelgono un sistema
 
 GEVER omologato come standard.
-2 Su proposta del Comitato direttivo (art. 18), l’Organo direzione informatica della
-
-Confederazione, dopo aver consultato la Conferenza dei segretari generali, può
-autorizzare un’unità amministrativa a scegliere un altro sistema che le permetta di
-svolgere meglio i propri compiti.
+2 ...4
 
 3
+4
 
 2
 
 RS 172.010.1
-
-Ordinanza GEVER
+Abrogato dal n. I dell’O del 14 mar. 2014, con effetto dal 1° lug. 2014 (RU 2014 723).
 
 172.010.441
+
+GEVER. O
 
 Sezione 2: Trattamento e protezione dei dati
 Art. 6
@@ -147,20 +146,20 @@ la Cancelleria federale per GEVER PSD;
 
 b.
 
-le unità amministrative interessate secondo gli articoli 7−8 OLOGA4 per gli
+le unità amministrative interessate secondo gli articoli 7−8 OLOGA5 per gli
 altri sistemi GEVER.
 
 Art. 7
 
 Regolamento sul trattamento dei dati
 
-Ciascuna unità amministrativa che gestisce un sistema GEVER emana un regolamento sul trattamento dei dati del sistema conformemente all’articolo 21 dell’ordinanza del 14 giugno 19935 relativa alla legge federale sulla protezione dei dati.
+Ciascuna unità amministrativa che gestisce un sistema GEVER emana un regolamento sul trattamento dei dati del sistema conformemente all’articolo 21 dell’ordinanza del 14 giugno 19936 relativa alla legge federale sulla protezione dei dati.
 Art. 8
 
 Notifica dei sistemi GEVER
 
 Le unità amministrative notificano i loro sistemi GEVER all’Incaricato federale
-della protezione dei dati e della trasparenza come collezioni di dati secondo l’articolo 11a capoverso 2 della legge federale del 19 giugno 19926 sulla protezione dei
+della protezione dei dati e della trasparenza come collezioni di dati secondo l’articolo 11a capoverso 2 della legge federale del 19 giugno 19927 sulla protezione dei
 dati.
 Art. 9
 
@@ -191,9 +190,9 @@ considerati originali.
 
 elettronicamente. Non sono distrutti i documenti che:
 
-4
 5
 6
+7
 
 a.
 
@@ -270,19 +269,19 @@ stampa e l’invio di documenti, come pure le modifiche della protezione degli a
 2I
 
 protocolli sono conservati per due anni conformemente all’ordinanza del
-24 aprile 20027 sui libri di commercio.
+24 aprile 20028 sui libri di commercio.
 
-7
+8
 
 4
 
 RS 221.431
 
-Ordinanza GEVER
+172.010.441
+
+GEVER. O
 
 Art. 16
-
-172.010.441
 
 Piano per la sicurezza dell’informazione
 
@@ -452,17 +451,17 @@ per la sicurezza dei dati.
 
 6
 
-Ordinanza GEVER
+172.010.441
+
+GEVER. O
 
 Art. 22
-
-172.010.441
 
 Scelta del fornitore di prestazioni
 
 Le unità amministrative assoggettate alla presente ordinanza sono autonome nella
 scelta del fornitore di prestazioni per i loro sistemi GEVER, sempre che il Consiglio
-federale non abbia limitato la scelta a uno o più servizi standard in base all’articolo 14 lettera b dell’ordinanza del 9 dicembre 20118 sull’informatica nell’Amministrazione federale.
+federale non abbia limitato la scelta a uno o più servizi standard in base all’articolo 14 lettera b dell’ordinanza del 9 dicembre 20119 sull’informatica nell’Amministrazione federale.
 
 Sezione 5: Finanziamento
 Art. 23
@@ -484,23 +483,32 @@ Modifica del diritto previgente
 
 Le ordinanze qui appresso sono modificate come segue:
 
-…9
-Art. 26
+…10
+Art. 2611
 
-Disposizione transitoria
+Disposizioni transitorie
 
-I sistemi GEVER che non sono conformi alla presente ordinanza devono essere adeguati entro il 1° gennaio 2016.
+1 Le unità amministrative adeguano i loro sistemi GEVER non conformi alla presen-
+
+te ordinanza entro il 30 giugno 2018.
+2 Qualora ciò sia impossibile a causa di eventi imprevedibili e non influenzabili, il
+
+dipartimento competente può chiedere al Consiglio federale, per il tramite della
+Cancelleria federale, una proroga del termine sino al massimo al 31 dicembre 2019.
 Art. 27
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2013.
 
-8
 9
+10
+11
 
 RS 172.010.58
 Le mod. possono essere consultate alla RU 2012 6669.
+Nuovo testo giusta il n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014
+(RU 2014 723).
 
 7
 
