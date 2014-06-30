@@ -5,18 +5,16 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/318"
 title: "Verordnung vom 13. April 2005 über den internationalen Kulturgütertransfer (Kulturgütertransferverordnung, KGTV)"
 short: "KGTV"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/318/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-318-20070501-de-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/318/20140701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-318-20140701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
+444.11
 Verordnung
 über den internationalen Kulturgütertransfer
-
-444.11
-
 (Kulturgütertransferverordnung, KGTV)
-vom 13. April 2005 (Stand am 1. Mai 2007)
+vom 13. April 2005 (Stand am 1. Juli 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 31 des Kulturgütertransfergesetzes (KGTG) vom 20. Juni 20031,
@@ -43,36 +41,41 @@ b.
 Ursprung beziehungsweise Herkunft eines Kulturguts: Herkunft eines Kulturguts sowie Herstellungsort oder, wenn es sich um ein Ergebnis archäologischer oder paläontologischer Ausgrabungen oder Entdeckungen handelt,
 Fundort eines Kulturguts;
 
-c.
-
-Institutionen des Bundes:
-1. das Schweizerische Landesmuseum mit seiner Zweigstelle und den
-Aussenstellen,
-2. die Schweizerische Nationalbibliothek2 sowie das Schweizerische Literaturarchiv und das Centre Dürrenmatt,
-3. die Sammlung Oskar Reinhart «Am Römerholz» in Winterthur,
-4. das Museo Vela in Ligornetto,
-5. die Graphische Sammlung der Eidgenössischen Technischen Hochschule in Zürich,
-6. die Kunst- und Kulturgütersammlung der Eidgenössischen Gottfried
-Keller-Stiftung,
-
+c.2 Institutionen des Bundes:
+1. Schweizerisches Nationalmuseum mit dem Landesmuseum Zürich,
+dem Schloss Prangins, dem Forum der Schweizer Geschichte Schwyz
+und dem Sammlungszentrum Affoltern am Albis,
+2. Schweizerische Nationalbibliothek mit dem Schweizerischen Literaturarchiv, der Graphischen Sammlung und dem Centre Dürrenmatt in
+Neuenburg,
+3. Museum der Sammlung Oskar Reinhart «Am Römerholz» in Winterthur,
 AS 2005 1883
 1
 SR 444.1
 2
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Fassung gemäss Art. 10 der V vom 21. Mai 2014 über das Kulturgüterverzeichnis des
+Bundes, in Kraft seit 1. Juli 2014 (AS 2014 1451).
 
 1
 
 444.11
 
-Sprache. Kunst. Kultur
+Kulturgütertransfer
 
+4.
+5.
+6.
 7.
 8.
 
-die Bundeskunstsammlung (Kunst und Design),
-die Bestände des Eidgenössischen Archivs für Denkmalpflege;
+3
+
+2
+
+Museo Vela in Ligornetto,
+Museum für Musikautomaten in Seewen,
+Eidgenössische Technische Hochschule in Zürich und ihre Sammlungen,
+Kunst- und Kulturgütersammlung der Gottfried-Keller-Stiftung,
+Bundeskunstsammlung;
 
 d.
 
@@ -108,6 +111,12 @@ ausserordentliche Ereignisse:
 2. Naturkatastrophen,
 3. andere ausserordentliche Ereignisse, die das kulturelle Erbe eines Staates gefährden.
 
+SR 520.3
+
+Kulturgütertransferverordnung
+
+444.11
+
 2. Abschnitt: Kulturgüterverzeichnisse der Kantone
 (Art. 4 KGTG)
 
@@ -117,16 +126,6 @@ Art. 2
 Inhalt der kantonalen Verzeichnisse wird nicht in das Bundesverzeichnis
 integriert. Die Verbindung mit dem Bundesverzeichnis erfolgt durch einen Link.
 Das Bundesamt für Kultur (BAK) regelt die Modalitäten der Verbindung im Einvernehmen mit den Kantonen.
-
-3
-
-2
-
-SR 520.3
-
-Kulturgütertransferverordnung
-
-444.11
 
 2 Der Bund stellt sicher, dass die kantonalen Verzeichnisse den Behörden und der
 Öffentlichkeit mittels elektronischem Abrufverfahren (Internet) uneingeschränkt und
@@ -186,18 +185,17 @@ gemäss Artikel 6 KGTG.
 
 fuhr geschützt sind, leitet sie im Einvernehmen mit den zuständigen kantonalen
 Behörden ein.
+3
+
+444.11
 Art. 6
+
+Kulturgütertransfer
 
 Befristete Massnahmen
 (Art. 8 KGTG)
 
 Befristete Massnahmen können auch Bewilligungs- und Meldepflichten umfassen.
-
-3
-
-444.11
-
-Sprache. Kunst. Kultur
 
 4. Abschnitt: Rückgabegarantie
 Art. 7
@@ -251,6 +249,12 @@ zur Verbesserung ein. Sie verbindet diese Frist mit der Androhung, den Antrag
 abzuweisen, ohne ihn zu veröffentlichen (Art. 11 Abs. 2 KGTG), sofern die Angaben im Antrag nicht innert Frist vervollständigt werden oder der Auszug aus dem
 Leihvertrag nicht nachgereicht wird.
 
+4
+
+Kulturgütertransferverordnung
+
+444.11
+
 5. Abschnitt:
 Finanzhilfen zu Gunsten der Erhaltung des kulturellen Erbes
 Art. 8
@@ -261,14 +265,7 @@ Gesuche um Finanzhilfen
 Gesuche um Finanzhilfen zu Gunsten der Erhaltung des kulturellen Erbes anderer
 Staaten sind vor der Durchführung der beabsichtigten Vorhaben bei der Fachstelle
 einzureichen.
-
-4
-
-Kulturgütertransferverordnung
-
 Art. 9
-
-444.11
 
 Kompetenz zur Gewährung von Finanzhilfen
 (Art. 14 KGTG)
@@ -303,6 +300,9 @@ Betreuung betragen maximal 100 000 Franken pro Jahr.
 
 2 Finanzhilfen werden nur Museen oder ähnlichen Institutionen gewährt, die:
 
+4
+5
+
 a.
 
 in bedeutender und anerkannter Weise im entsprechenden Fachgebiet tätig
@@ -315,7 +315,15 @@ zum Beispiel dem ICOM4-Kodex der ethischen Richtlinien für Museen vom
 4. November 1986 (ergänzt am 6. Juli 2001 und überarbeitet im Okt. 2004)5
 richten, insbesondere was ihre Ankaufs- und Ausstellungspolitik betrifft.
 
+Internationaler Museumsrat
+Zu beziehen beim BAK, Fachstelle Kulturgütertransfer, Hallwylstrasse 15, 3003 Bern.
+
+5
+
+444.11
 Art. 12
+
+Kulturgütertransfer
 
 Finanzhilfen an Projekte zur Erhaltung des kulturellen Erbes
 (Art. 14 Abs. 1 Bst. b KGTG)
@@ -327,19 +335,7 @@ unterstützt. Der Beitrag kann in Raten ausbezahlt werden.
 2 In Ausnahmefällen kann der Bundesrat auf Antrag des Eidgenössischen Departe-
 
 ments des Innern einen Betrag von maximal einer Million Franken sprechen.
-
-4
-5
-
-Internationaler Museumsrat
-Zu beziehen beim BAK, Fachstelle Kulturgütertransfer, Hallwylstrasse 15, 3003 Bern.
-
-5
-
-444.11
 Art. 13
-
-Sprache. Kunst. Kultur
 
 Finanzhilfen zur Erleichterung der Wiedererlangung des
 kulturellen Erbes
@@ -397,14 +393,18 @@ Prioritätenordnung
 Eidgenössische Departement des Innern in Zusammenarbeit mit dem Eidgenössischen Departement für auswärtige Angelegenheiten eine Prioritätenordnung, nach
 der die Gesuche beurteilt werden.
 
+6
+
+Kulturgütertransferverordnung
+
+444.11
+
 6. Abschnitt: Übertragung von Kulturgut
 Art. 16
 
 Geltungsbereich der Artikel 15–17 KGTG
 
 1 Die Artikel 15–17 KGTG finden Anwendung auf:
-
-6
 
 a.
 
@@ -413,10 +413,6 @@ die Institutionen des Bundes;
 b.
 
 die im Kunsthandel und im Auktionswesen tätigen Personen, soweit sie Kulturgüter in der Schweiz übertragen.
-
-Kulturgütertransferverordnung
-
-444.11
 
 2 Liegt der Ankaufspreis oder, bei Geschäften für fremde Rechnung, der Schätzwert
 
@@ -471,6 +467,12 @@ Verfügungsberechtigung
 Der Verkäufer oder die Verkäuferin und gegebenenfalls die einliefernde Person
 haben eine Erklärung zu unterzeichnen, die ihre Verfügungsberechtigung über das
 Kulturgut bestätigt.
+7
+
+444.11
+
+Kulturgütertransfer
+
 Art. 19
 
 Buchführung
@@ -480,13 +482,6 @@ Buchführung
 
 tätigen Personen haben folgende Angaben aufzuzeichnen und die entsprechenden
 Dokumente aufzubewahren:
-
-7
-
-444.11
-
-Sprache. Kunst. Kultur
-
 a.
 
 die Beschreibung des Kulturguts;
@@ -543,11 +538,6 @@ der Bundesgesetzgebung über den Datenschutz.
 
 bleibt die Weitergabe der Daten im Rahmen der Amts- und Rechtshilfe nach Artikel 21 und 22 KGTG und im Rahmen von Strafanzeigen.
 
-7. Abschnitt: Fachstelle
-Art. 22
-1 Das BAK führt die Fachstelle.
-2 Die Fachstelle nimmt auch die Aufgaben der Anlaufstelle Raubkunst wahr.
-
 6
 
 8
@@ -557,6 +547,11 @@ SR 172.021
 Kulturgütertransferverordnung
 
 444.11
+
+7. Abschnitt: Fachstelle
+Art. 22
+1 Das BAK führt die Fachstelle.
+2 Die Fachstelle nimmt auch die Aufgaben der Anlaufstelle Raubkunst wahr.
 
 8. Abschnitt: Zollveranlagungsverfahren7
 Art. 238
@@ -587,6 +582,11 @@ Zollanmeldung9
 
 1 Wer Kulturgüter ein-, durch- oder ausführt, hat in der Zollanmeldung anzugeben:10
 
+7
+8
+9
+10
+
 a.
 
 den Objekttyp des Kulturguts;
@@ -596,6 +596,21 @@ b.
 möglichst genaue Angaben zum Herstellungsort oder, wenn es sich um ein
 Ergebnis archäologischer oder paläontologischer Ausgrabungen oder Entdeckungen handelt, zum Fundort des Kulturguts.
 
+Fassung gemäss Anhang 4 Ziff. 7 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (AS 2007 1469).
+Fassung gemäss Anhang 4 Ziff. 7 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (AS 2007 1469).
+Fassung gemäss Anhang 4 Ziff. 7 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (AS 2007 1469).
+Fassung gemäss Anhang 4 Ziff. 7 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (AS 2007 1469).
+
+9
+
+444.11
+
+Kulturgütertransfer
+
 2 Wer Kulturgüter ein- oder durchführt, hat in der Zollanmeldung anzugeben, ob die
 
 Ausfuhr des Kulturguts aus einem Vertragsstaat gemäss der Gesetzgebung dieses
@@ -603,30 +618,6 @@ Staates einer Bewilligung unterliegt.11
 3 Falls für die Ein-, Durch- oder Ausfuhr eines Kulturguts eine Bewilligung nach
 
 Artikel 24 erforderlich ist, so ist diese den Zollbehörden vorzulegen.
-
-7
-8
-9
-10
-11
-
-Fassung gemäss Anhang 4 Ziff. 7 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Fassung gemäss Anhang 4 Ziff. 7 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Fassung gemäss Anhang 4 Ziff. 7 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Fassung gemäss Anhang 4 Ziff. 7 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Fassung gemäss Anhang 4 Ziff. 7 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-
-9
-
-444.11
-
-Sprache. Kunst. Kultur
-
 Art. 26
 
 Zolllager und Zollfreilager12
@@ -669,21 +660,40 @@ Art. 28
 
 Die Organisationsverordnung für das Eidgenössische Departement des Innern vom
 28. Juni 200014 wird wie folgt geändert:
-Art. 6 Abs. 3 Bst. d
-...
+11
+12
+13
+
+10
+
+Fassung gemäss Anhang 4 Ziff. 7 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (AS 2007 1469).
+Fassung gemäss Anhang 4 Ziff. 7 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (AS 2007 1469).
+Fassung gemäss Anhang 4 Ziff. 7 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (AS 2007 1469).
+
+Kulturgütertransferverordnung
+
+444.11
+
+…15
 Art. 29
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juni 2005 in Kraft.
-12
-13
+
 14
+15
 
-10
-
-Fassung gemäss Anhang 4 Ziff. 7 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Fassung gemäss Anhang 4 Ziff. 7 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
 SR 172.212.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+Die Änderungen können unter AS 2005 1883 konsultiert werden.
+
+11
+
+444.11
+
+12
+
+Kulturgütertransfer

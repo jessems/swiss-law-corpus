@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/318"
 title: "Ordinanza del 13 aprile 2005 sul trasferimento internazionale dei beni culturali (Ordinanza sul trasferimento dei beni culturali, OTBC)"
 short: "OTBC"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/318/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-318-20070501-it-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/318/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-318-20140701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul trasferimento internazionale dei beni culturali
 444.11
 
 (Ordinanza sul trasferimento dei beni culturali, OTBC)
-del 13 aprile 2005 (Stato 1° maggio 2007)
+del 13 aprile 2005 (Stato 1° luglio 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 31 della legge del 20 giugno 20031 sul trasferimento dei beni
@@ -34,42 +34,48 @@ a.
 descrizione di un bene culturale:
 1. tipo di oggetto, materiale, dimensione o peso, soggetto, iscrizione, contrassegno e caratteristiche particolari (segnatamente danni e restauri) di
 un bene culturale,
-2. epoca o data di creazione, autore e titolo, per quanto questi dati siano noti
-o possano essere accertati con un dispendio di mezzi ragionevole;
+2. epoca o data di creazione, autore e titolo, per quanto questi dati siano
+noti o possano essere accertati con un dispendio di mezzi ragionevole;
 
 b.
 
-origine o provenienza di un bene culturale: provenienza di un bene culturale e
-luogo di produzione o, nel caso di risultati di scavi o scoperte archeologici o
-paleontologici, luogo di ritrovamento;
+origine o provenienza di un bene culturale: provenienza di un bene culturale
+e luogo di produzione o, nel caso di risultati di scavi o scoperte archeologici
+o paleontologici, luogo di ritrovamento;
 
-c.
-
-istituzioni della Confederazione:
-1. il Museo nazionale svizzero con le sue filiali e succursali,
-2. la Biblioteca nazionale svizzera, l’Archivio svizzero di letteratura e il
-Centro Dürrenmatt,
-3. la collezione Oskar Reinhart «Am Römerholz» di Winterthur,
+c.2 istituzioni della Confederazione:
+1. il Museo nazionale svizzero costituito dal Museo nazionale di Zurigo,
+dal Castello di Prangins, dal Forum della storia svizzera di Svitto e dal
+Centro delle collezioni di Affoltern am Albis,
+2. la Biblioteca nazionale svizzera con l’Archivio svizzero di letteratura, il
+Gabinetto delle stampe e il Centro Dürrenmatt di Neuchâtel,
+3. il museo della collezione Oskar Reinhart «Am Römerholz» di Winterthur,
 4. il Museo Vela di Ligornetto,
-5. la Collezione grafica del Politecnico federale di Zurigo,
-6. la collezione d’arte e di beni culturali della Fondazione federale Gottfried Keller,
-7. la Collezione d’arte della Confederazione (arte e design),
-8. il fondo dell’Archivio federale dei monumenti storici;
-
-d.
-
-istituzione che dà in prestito un bene culturale: istituzione pubblica o privata e
-persone private che prestano beni culturali;
+5. il Museo degli automi musicali di Seewen,
+6. il Politecnico federale di Zurigo con le sue collezioni,
 
 RU 2005 1883
 1
 RS 444.1
+2
+Nuovo testo giusta l’art. 10 dell’O del 21 mag. 2014 sull’Elenco federale dei beni culturali, in vigore dal 1° lug. 2014 (RU 2014 1451).
 
 1
 
 444.11
 
-Lingue. Arti. Cultura
+Trasferimento dei beni culturali
+
+7.
+8.
+
+la collezione d’arte e di beni culturali della Fondazione federale Gottfried Keller,
+la Collezione d’arte della Confederazione;
+
+d.
+
+istituzione che dà in prestito un bene culturale: istituzione pubblica o privata
+e persone private che prestano beni culturali;
 
 e.
 
@@ -101,7 +107,7 @@ i.
 
 eventi straordinari:
 1. conflitti armati ai sensi dell’articolo 3 della legge federale del 6 ottobre
-19662 per la protezione dei beni culturali in caso di conflitto armato,
+19663 per la protezione dei beni culturali in caso di conflitto armato,
 2. catastrofi naturali,
 3. altri eventi straordinari che minacciano il patrimonio culturale di uno
 Stato.
@@ -117,11 +123,6 @@ L’allacciamento all’Elenco federale è assicurato mediante collegamento iper
 L’Ufficio federale della cultura (UFC) disciplina le modalità dell’allacciamento
 d’intesa con i Cantoni.
 
-2 La Confederazione garantisce alle autorità e al pubblico l’accesso illimitato e
-
-gratuito agli elenchi cantonali mediante procedure elettroniche di richiamo (Internet).
-3 I Cantoni sono responsabili del contenuto degli elenchi.
-
 2
 
 2
@@ -132,6 +133,12 @@ Ordinanza sul trasferimento dei beni culturali
 
 444.11
 
+2 La Confederazione garantisce alle autorità e al pubblico l’accesso illimitato e
+
+gratuito agli elenchi cantonali mediante procedure elettroniche di richiamo
+(Internet).
+3 I Cantoni sono responsabili del contenuto degli elenchi.
+
 Sezione 3: Importazione ed esportazione
 Art. 3
 
@@ -139,8 +146,8 @@ Domanda di autorizzazione per l’esportazione temporanea
 (art. 5 LTBC)
 
 1 La domanda di autorizzazione per l’esportazione di un bene culturale iscritto
-nell’Elenco federale deve essere presentata al Servizio specializzato almeno 30 giorni
-prima della prevista esportazione dalla Svizzera.
+nell’Elenco federale deve essere presentata al Servizio specializzato almeno 30
+giorni prima della prevista esportazione dalla Svizzera.
 2 La domanda deve indicare:
 
 a.
@@ -191,18 +198,18 @@ Provvedimenti limitati nel tempo
 
 I provvedimenti limitati nel tempo possono comprendere anche obblighi di autorizzazione e di notifica.
 
+3
+
+444.11
+
+Trasferimento dei beni culturali
+
 Sezione 4: Garanzia di restituzione
 Art. 7
 1 L’istituzione che riceve
 
 in prestito beni culturali deve presentare al Servizio specializzato una richiesta di rilascio di una garanzia di restituzione per uno o più beni
 culturali almeno tre mesi prima della prevista importazione in Svizzera.
-
-3
-
-444.11
-
-Lingue. Arti. Cultura
 
 2 La richiesta deve indicare:
 
@@ -259,7 +266,14 @@ Domande di aiuti finanziari
 Le domande di aiuti finanziari a favore del mantenimento del patrimonio culturale di
 un altro Stato devono essere presentate al Servizio specializzato prima di attuare i
 progetti previsti.
+
+4
+
+Ordinanza sul trasferimento dei beni culturali
+
 Art. 9
+
+444.11
 
 Competenza di concedere aiuti finanziari
 (art. 14 LTBC)
@@ -272,13 +286,6 @@ LTBC decide l’UFC.
 
 verso 1 lettera b LTBC e per facilitare il rimpatrio del patrimonio culturale ai sensi
 dell’articolo 14 capoverso 1 lettera c LTBC, l’UFC decide d’intesa con la Direzione
-
-4
-
-Ordinanza sul trasferimento dei beni culturali
-
-444.11
-
 dello sviluppo e della cooperazione e della Direzione politica del Dipartimento
 federale degli affari esteri.
 Art. 10
@@ -308,8 +315,8 @@ svolgono un’attività importante e riconosciuta nel settore corrispondente; e
 b.
 
 seguono le regole deontologiche degli ambienti museali, come il codice di
-deontologia dell’ICOM3 per musei del 4 novembre 1986 (completato il 6 lug.
-2001 e riveduto nell’ott. 2004) 4 , in particolare riguardo alla politica di
+deontologia dell’ICOM4 per musei del 4 novembre 1986 (completato il
+6 lug. 2001 e riveduto nell’ott. 2004)5, in particolare riguardo alla politica di
 acquisizione ed esposizione.
 
 Art. 12
@@ -318,14 +325,27 @@ Aiuti finanziari per progetti destinati al mantenimento
 del patrimonio culturale
 (art. 14 cpv. 1 lett. b LTBC)
 
-1 Gli aiuti finanziari per progetti destinati al mantenimento del patrimonio culturale in
+1 Gli aiuti finanziari per progetti destinati al mantenimento del patrimonio culturale
 
-altri Stati contraenti sono concessi mediante un importo forfettario unico di 100 000
-franchi al massimo per progetto. Tale importo può essere versato a rate.
+in altri Stati contraenti sono concessi mediante un importo forfettario unico di
+100 000 franchi al massimo per progetto. Tale importo può essere versato a rate.
 2 In casi eccezionali, su richiesta del Dipartimento federale dell’interno il Consiglio
 
 federale può accordare un importo massimo di un milione di franchi.
+
+4
+5
+
+Consiglio internazionale dei musei.
+Disponibile presso l’UFC, Servizio trasferimento dei beni culturali, Hallwylstrasse 15,
+3003 Berna.
+
+5
+
+444.11
 Art. 13
+
+Trasferimento dei beni culturali
 
 Aiuti finanziari per facilitare il rimpatrio del patrimonio culturale
 (art. 14 cpv. 1 lett. c LTBC)
@@ -337,26 +357,11 @@ contraente sono concessi esclusivamente ad autorità statali e a organizzazioni 
 3 Sono versati solo se lo Stato contraente fornisce una prestazione propria propor-
 
 zionale alla sua capacità finanziaria.
-
-3
-4
-
-Consiglio internazionale dei musei.
-Disponibile presso l’UFC, Servizio trasferimento dei beni culturali, Hallwylstrasse 15,
-3003 Berna.
-
-5
-
-444.11
-
-Lingue. Arti. Cultura
-
 4 Essi servono a coprire:
 
 a.
 
-le spese giudiziali, legali, assicurative, di restauro e di trasporto, a condizione
-che siano necessarie al rimpatrio del bene culturale e debbano essere realmente sostenute;
+le spese giudiziali, legali, assicurative, di restauro e di trasporto, a condizione che siano necessarie al rimpatrio del bene culturale e debbano essere realmente sostenute;
 
 b.
 
@@ -391,8 +396,8 @@ Art. 15
 Ordine di priorità
 
 Se gli aiuti finanziari richiesti superano i mezzi a disposizione, il Dipartimento
-federale dell’interno, in collaborazione con il Dipartimento federale degli affari esteri,
-stabilisce un ordine di priorità per la valutazione delle domande.
+federale dell’interno, in collaborazione con il Dipartimento federale degli affari
+esteri, stabilisce un ordine di priorità per la valutazione delle domande.
 
 Sezione 6: Trasferimento di beni culturali
 Art. 16
@@ -411,14 +416,17 @@ alle persone operanti nel commercio d’arte e nelle aste pubbliche, se trasferi
 
 2 Se il prezzo d’acquisto o, in caso di transazioni per conto di terzi, il prezzo di
 
-stima di un bene culturale non oltrepassa i 5000 franchi, gli obblighi di cui agli articoli
-15–17 LTBC decadono.
-3 L’eccezione di cui al capoverso 2 non si applica al commercio di beni culturali delle
-
-categorie seguenti:
-
+stima di un bene culturale non oltrepassa i 5000 franchi, gli obblighi di cui agli
+articoli 15–17 LTBC decadono.
 6
 
+Ordinanza sul trasferimento dei beni culturali
+
+444.11
+
+3 L’eccezione di cui al capoverso 2 non si applica al commercio di beni culturali
+
+delle categorie seguenti:
 a.
 
 prodotti di scavi o scoperte archeologici o paleontologici;
@@ -432,11 +440,7 @@ c.
 
 oggetti di natura etnologica, in particolare connessi con riti sacri o profani.
 
-Ordinanza sul trasferimento dei beni culturali
-
 Art. 17
-
-444.11
 
 Identificazione
 (art. 15 cpv. 1 e 16 cpv. 2 lett. c LTBC)
@@ -454,10 +458,10 @@ b.
 
 per le persone giuridiche e le società di persone: ditta e indirizzo della sede.
 
-2 Qualora vi siano indizi che facciano sorgere dubbi sulla correttezza delle indicazioni
+2 Qualora vi siano indizi che facciano sorgere dubbi sulla correttezza delle indica-
 
-fornite o che mettano in discussione il rapporto di fiducia instauratosi nel corso di
-precedenti transazioni, i dati devono essere verificati sulla base di un documento
+zioni fornite o che mettano in discussione il rapporto di fiducia instauratosi nel corso
+di precedenti transazioni, i dati devono essere verificati sulla base di un documento
 comprovante l’identità.
 3 Non è necessario procedere all’accertamento dell’identità se essa è già stata verifi-
 
@@ -491,8 +495,7 @@ indicazioni sull’identità secondo l’articolo 17;
 
 d.
 
-la dichiarazione che conferma il diritto di disporre del bene culturale secondo
-l’articolo 18;
+la dichiarazione che conferma il diritto di disporre del bene culturale secondo l’articolo 18;
 
 e.
 
@@ -502,18 +505,17 @@ f.
 
 il prezzo d’acquisto o, in caso di transazioni per conto di terzi, il prezzo di
 stima del bene culturale.
+7
+
+444.11
+
+Trasferimento dei beni culturali
 
 2 I documenti sono conservati in modo tale da potere essere presentati entro un
 
 termine ragionevole in caso di richiesta d’informazioni o di domanda di sequestro
 presentata dalle autorità.
-
-7
-
-444.11
 Art. 20
-
-Lingue. Arti. Cultura
 
 Controlli in loco
 (art. 17 LTBC)
@@ -521,12 +523,12 @@ Controlli in loco
 1 Il Servizio specializzato annuncia in anticipo i controlli in loco, a meno che il bene
 
 culturale o la relativa documentazione non rischino di essere sottratti al controllo.
-2 Durante i controlli in loco, il Servizio specializzato può consultare i documenti di cui
+2 Durante i controlli in loco, il Servizio specializzato può consultare i documenti di
 
-all’articolo 19 capoverso 1.
+cui all’articolo 19 capoverso 1.
 3 Per il rimanente, ai controlli in loco si applica la legge federale del 20 dicembre
 
-19685 sulla procedura amministrativa.
+19686 sulla procedura amministrativa.
 Art. 21
 
 Protezione dei dati
@@ -535,12 +537,12 @@ Protezione dei dati
 1 Al fine di svolgere le mansioni di cui all’articolo 18 lettera i LTBC, il Servizio
 
 specializzato può trattare dati concernenti le istituzioni della Confederazione e le
-persone operanti nel commercio d’arte e nelle aste pubbliche. Il trattamento dei dati è
-retto dalla legislazione federale sulla protezione dei dati.
+persone operanti nel commercio d’arte e nelle aste pubbliche. Il trattamento dei dati
+è retto dalla legislazione federale sulla protezione dei dati.
 2 Il Servizio specializzato non comunica a terzi i dati di cui al capoverso 1. È fatta
 
-salva la trasmissione di dati nell’ambito dell’assistenza amministrativa e giudiziaria ai
-sensi degli articoli 21 e 22 LTBC e nel quadro di denunce penali.
+salva la trasmissione di dati nell’ambito dell’assistenza amministrativa e giudiziaria
+ai sensi degli articoli 21 e 22 LTBC e nel quadro di denunce penali.
 
 Sezione 7: Servizio specializzato
 Art. 22
@@ -548,24 +550,23 @@ Art. 22
 2 Il Servizio specializzato assume anche le mansioni dell’Ente opere d’arte frutto di
 spoliazioni.
 
-Sezione 8: Procedura d’imposizione doganale6
-Art. 237
+Sezione 8: Procedura d’imposizione doganale7
+Art. 238
 
 Imposizione doganale
 
 L’imposizione doganale si svolge secondo le disposizioni della legislazione doganale.
-
-5
 6
 7
+8
 
 8
 
 RS 172.021
-Nuovo testo giusta il n. 7 dell’all. 9 all'O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
-Nuovo testo giusta il n. 7 dell’all. 9 all'O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
+Nuovo testo giusta il n. 7 dell’all. 9 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1469).
+Nuovo testo giusta il n. 7 dell’all. 9 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1469).
 
 Ordinanza sul trasferimento dei beni culturali
 
@@ -581,12 +582,11 @@ Obbligo di autorizzazione
 sensi dell’articolo 3 capoverso 1 LTBC deve ottenere l’autorizzazione del Servizio
 specializzato.
 2 Chi intende esportare dalla Svizzera beni culturali iscritti negli elenchi cantonali ai
-sensi dell’articolo 4 capoverso 1 LTBC deve ottenere un’autorizzazione delle autorità
-cantonali competenti, se le pertinenti disposizioni cantonali lo richiedono.
-3 Chi intende importare o fare transitare in Svizzera beni culturali che sono oggetto di
+sensi dell’articolo 4 capoverso 1 LTBC deve ottenere un’autorizzazione delle autorità cantonali competenti, se le pertinenti disposizioni cantonali lo richiedono.
+3 Chi intende importare o fare transitare in Svizzera beni culturali che sono oggetto
 
-una convenzione ai sensi dell’articolo 7 LTBC deve provare alle autorità doganali che
-le disposizioni di esportazione dello Stato estero contraente sono rispettate. Se lo
+di una convenzione ai sensi dell’articolo 7 LTBC deve provare alle autorità doganali
+che le disposizioni di esportazione dello Stato estero contraente sono rispettate. Se lo
 Stato estero contraente richiede un’autorizzazione per esportare simili beni culturali,
 essa deve essere presentata alle autorità doganali.
 Art. 25
@@ -607,10 +607,10 @@ dati il più possibile precisi sul luogo di produzione o, nel caso di risultati 
 scavi o scoperte archeologici o paleontologici, sul luogo di ritrovamento del
 bene culturale.
 
-2 Chi intende importare o fare transitare un bene culturale deve indicare nella di-
+2 Chi intende importare o fare transitare un bene culturale deve indicare nella dichia-
 
-chiarazione doganale se l’esportazione del bene culturale da uno Stato contraente è
-soggetta ad autorizzazione secondo la legislazione di tale Stato.8
+razione doganale se l’esportazione del bene culturale da uno Stato contraente è
+soggetta ad autorizzazione secondo la legislazione di tale Stato.9
 3 Alle
 
 autorità doganali deve essere presentata l’autorizzazione eventualmente
@@ -618,30 +618,30 @@ necessaria ai sensi dell’articolo 24 per l’importazione, il transito o l’e
 un bene culturale.
 Art. 26
 
-Depositi doganali e depositi franchi doganali9
+Depositi doganali e depositi franchi doganali10
 
 1 La persona soggetta all’obbligo di dichiarazione notifica per scritto all’ufficio
 
 doganale l’immagazzinamento di beni culturali in un deposito doganale aperto, in un
-deposito di merci di gran consumo o in un deposito franco doganale.10
+deposito di merci di gran consumo o in un deposito franco doganale.11
 2 La notifica deve comprendere i documenti e le indicazioni di cui all’articolo 25.
 
-8
 9
 10
+11
 
-Nuovo testo giusta il n. 7 dell’all. 9 all'O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
-Nuovo testo giusta il n. 7 dell’all. 9 all'O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
-Nuovo testo giusta il n. 7 dell’all. 9 all'O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
+Nuovo testo giusta il n. 7 dell’all. 9 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1469).
+Nuovo testo giusta il n. 7 dell’all. 9 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1469).
+Nuovo testo giusta il n. 7 dell’all. 9 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1469).
 
 9
 
 444.11
 
-Lingue. Arti. Cultura
+Trasferimento dei beni culturali
 
 Sezione 9: Confisca di beni culturali e valori patrimoniali
 (art. 28 LTBC)
@@ -671,18 +671,15 @@ Art. 28
 
 Modifica del diritto vigente
 
-L’ordinanza del 28 giugno 2000 11 sull’organizzazione del Dipartimento federale
-dell’interno è modificata come segue:
-Art. 6 cpv. 3 lett. d
-...
+...12
 Art. 29
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° giugno 2005.
 
-11
+12
 
 10
 
-RS 172.212.1. La modifica qui appresso é inserita nell’O menzionata.
+La mod. può essere consultata alla RU 2005 1883.
