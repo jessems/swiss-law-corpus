@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "419.11.1"
 title: "RÈGLEMENT d’application de la loi du 12 décembre 2007 sur la Haute école pédagogique"
 lang: "fr"
-version: "2010-09-01"
-source: "https://www.lexfind.ch/tolv/135481/fr"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/135484/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24217"
 format: "pdf"
 ---
 
-Adopté le 03.06.2009, entrée en vigueur le 01.08.2009 - Etat au 01.09.2010 (en vigueur)
+Adopté le 03.06.2009, entrée en vigueur le 01.08.2009 - Etat au 01.07.2014 (en vigueur)
 
 RÈGLEMENT
 d’application de la loi du 12 décembre 2007 sur la Haute école pédagogique
@@ -93,6 +93,11 @@ Collaborations
 1
 Le Comité de direction peut conclure, au nom de la HEP, des accords, à titre onéreux ou non, dans le but de fournir des
 prestations de formation, de recherche ou de développement.
+
+419.11.1
+
+R. applic. LHEP
+
 2
 
 Il s’assure de disposer au préalable des ressources nécessaires.
@@ -100,10 +105,6 @@ Il s’assure de disposer au préalable des ressources nécessaires.
 3
 
 Ces accords sont portés à la connaissance du département.
-
-419.11.1
-
-R. applic. LHEP
 
 Art. 9
 Associations
@@ -117,8 +118,11 @@ l’association est régulièrement constituée ;
 l’association comprend majoritairement des membres de la communauté de la HEP ;
 l’association a des buts ou des activités compatibles avec les missions de la HEP et les principes que celle-ci
 doit respecter.
+
 2
+
 La demande de reconnaissance est présentée au Comité de direction, accompagnée des statuts.
+
 3
 
 Toute modification des statuts est communiquée au Comité de direction.
@@ -134,11 +138,9 @@ Les conditions d’utilisation des locaux, des infrastructures et des équipemen
 communauté de la HEP que par des tiers, sont définies par le Comité de direction.
 
 Chapitre II
-
-Structure et organes
-
 SECTION I
 
+Structure et organes
 COMITÉ DE DIRECTION
 
 Art. 11
@@ -200,25 +202,27 @@ Attributions
 Dans son domaine de compétence, l’UER exerce les attributions suivantes :
 a.
 b.
+
+assurer l’enseignement et toutes les tâches découlant de celui-ci dans le respect des plans d’études et dans le
+cadre des filières ;
+réaliser les activités de recherche, de développement et d’expertise ;
+
+419.11.1
+
+Haute école pédagogique
+
 c.
 d.
 e.
 f.
 g.
 
-assurer l’enseignement et toutes les tâches découlant de celui-ci dans le respect des plans d’études et dans le
-cadre des filières ;
-réaliser les activités de recherche, de développement et d’expertise ;
 participer à la formation doctorale ;
 fournir des prestations de formation continue et de service ;
 garantir la qualité scientifique et la pertinence professionnelle de ces activités ;
 définir ses objectifs à l’intention du Comité de direction qui les approuve ;
 rendre compte de l’atteinte de ses objectifs dans un rapport annuel à l’intention du Comité de direction
 comprenant, le cas échéant, des mesures d’adaptation.
-
-419.11.1
-
-Haute école pédagogique
 
 Art. 17
 Ressources
@@ -271,11 +275,9 @@ dans la filière concernée, désignés par le Comité de direction sur proposit
 La commission des études a pour mission d’appuyer le responsable de filière dans la conduite de celle-ci.
 
 Chapitre III
-
-Personnel
-
 SECTION I
 
+Personnel
 DISPOSITIONS GÉNÉRALES
 
 Art. 23
@@ -301,7 +303,10 @@ Commission du personnel
 La commission du personnel exerce les attributions prévues par la loi du 12 décembre 2001 sur le personnel de l’Etat de
 Vaud (ci-après : LPers) Aet son règlement général d’application B.
 
+419.11.1
 SECTION II
+
+R. applic. LHEP
 
 ENGAGEMENT DU CORPS PROFESSORAL
 
@@ -319,11 +324,6 @@ Art. 27
 Commission de présentation
 1
 Le Comité de direction constitue une commission de présentation, dont il définit la composition.
-
-419.11.1
-
-R. applic. LHEP
-
 2
 
 La commission de présentation est chargée d’examiner les candidatures et de proposer l’engagement des membres du
@@ -405,6 +405,11 @@ l’article 47 al. 2 LHEP A.
 
 Lorsqu’ils font eux-mêmes l’objet d’une procédure d’évaluation, les responsables d’UER transmettent leur rapport au
 recteur.
+
+419.11.1
+
+Haute école pédagogique
+
 Art. 35
 Evaluation lors du renouvellement des fonctions
 1
@@ -423,11 +428,6 @@ Démission
 1
 La démission est en principe donnée pour la fin d'une année académique. La lettre de démission est adressée au Comité de
 direction par la voie de service, six mois au plus tard avant la fin de l'activité.
-
-419.11.1
-
-Haute école pédagogique
-
 Art. 37
 Examens qui suivent la fin de l’enseignement
 1
@@ -435,32 +435,44 @@ L'enseignant est tenu d'administrer les examens de la session qui suit la fin de
 due de ce chef.
 
 SECTION V
-
-DISPOSITIONS DIVERSES
-
 Art. 38
 
+DISPOSITIONS DIVERSES
 Congé scientifique
 a) Principe
+
 1
+
 Le professeur HEP et le professeur formateur peuvent solliciter un congé scientifique après chaque période
 d’enseignement de six ans.
 2
 
 La durée du congé ne peut excéder douze mois. Le traitement est versé intégralement si le congé n’excède pas six mois ; à
 partir du septième mois, il est versé à 60%.
-b) Conditions
 Art. 39
+
+b) Conditions
+
 1
+
 Le congé fait l’objet d’une demande motivée dans laquelle l’enseignant indique les activités prévues en relation avec les
 objectifs suivants :
-a. approfondir ses connaissances ;
-b. développer de nouvelles compétences ;
-c. formuler de nouveaux projets de recherche ;
-d. publier les résultats de recherches ;
-e. établir des collaborations avec d’autres hautes écoles.
+a.
+b.
+c.
+d.
+e.
+
+approfondir ses connaissances ;
+développer de nouvelles compétences ;
+formuler de nouveaux projets de recherche ;
+publier les résultats de recherches ;
+établir des collaborations avec d’autres hautes écoles.
+
 2
+
 La demande est adressée au responsable de l’UER qui la transmet, avec son préavis, au Comité de direction pour décision.
+
 3
 
 Lorsque la requête émane d’un responsable d’UER, elle est adressée directement au recteur.
@@ -470,13 +482,13 @@ Lorsque la requête émane d’un responsable d’UER, elle est adressée direct
 L’UER organise les suppléances nécessaires à la bonne marche de l’enseignement durant le congé.
 
 Art. 40
-Suppléances
+Suppléances2
 1
 Les fonctions de professeur HEP, de professeur formateur et de chargé d’enseignement peuvent être temporairement
-assurées par des suppléants.
+assurées par des suppléants et suppléants invités.
 2
 
-Les suppléants sont engagés par le Comité de direction sur proposition de l’UER concernée.
+Les suppléants et suppléants invités sont engagés par le Comité de direction sur proposition de l’UER concernée.
 
 3
 
@@ -505,6 +517,10 @@ notamment la transposition des acquis académiques vers l’enseignement.
 
 Le praticien formateur accompagne le processus de formation et de certification des étudiants sur le lieu de stage.
 
+419.11.1
+
+R. applic. LHEP
+
 3
 
 Les établissements partenaires de formation sont des établissements relevant de l’école obligatoire, du degré secondaire II
@@ -529,11 +545,6 @@ Conditions d'accès à la formation
 1
 En principe, l’accès à la formation certifiée de praticien formateur requiert une expérience professionnelle reconnue dans
 l’enseignement d’au moins dix ans.
-
-419.11.1
-
-R. applic. LHEP
-
 Art. 45
 Reconnaissance comme praticien formateur
 1
@@ -592,12 +603,14 @@ Conditions statutaires
 1
 Les conditions statutaires de l’activité du praticien formateur sont de la compétence du département.
 
+419.11.1
+
+Haute école pédagogique
+
 Chapitre V
-
-Etudiants et auditeurs
-
 SECTION I
 
+Etudiants et auditeurs
 DÉFINITION
 
 Art. 50
@@ -635,10 +648,6 @@ un titre d'une haute école universitaire ou spécialisée ;
 une maturité spécialisée, orientation pédagogie ;
 une maturité professionnelle.
 
-419.11.1
-
-Haute école pédagogique
-
 2
 
 Les candidats porteurs d'une maturité professionnelle doivent en outre avoir réussi l’examen complémentaire défini dans
@@ -663,10 +672,17 @@ d’études, après consultation de la Commission interinstitutionnelle.
 La liste des disciplines d’enseignement est fixée en fonction de la réglementation intercantonale sur la reconnaissance des
 titres.
 Art. 55
-Diplôme d’enseignement pour le degré secondaire II
+Diplôme d’enseignement pour le degré secondaire II2
 1
-L’accès à la procédure d’admission est ouvert aux candidats en possession d’un Master délivré par une haute école suisse,
-d’un titre jugé équivalent ou qui le seront au plus tard au 31 juillet de l’année où se déroule la procédure d’admission.
+L’accès à la procédure d’admission est ouvert aux candidats :
+a.
+b.
+
+en possession d’un Master délivré par une haute école suisse, d’un titre jugé équivalent ou qui le seront au plus
+tard au 31 juillet de l’année où se déroule la procédure d’admission ;
+inscrits dans un programme menant à un Master organisé et/ou délivré conjointement par une autre haute école
+suisse et par la HEP.
+
 2
 
 Pour être admis, le candidat doit en outre répondre aux exigences spécifiques à chaque discipline fixées par le règlement
@@ -676,7 +692,7 @@ d’études, après consultation de la Commission interinstitutionnelle.
 La liste des disciplines d’enseignement est fixée en fonction de la réglementation intercantonale sur la reconnaissance des
 titres.
 Art. 56
-Diplôme d’enseignement spécialisé, orientation enseignement spécialisé 1
+Diplôme dans le domaine de la pédagogie spécialisée 1, 2
 1
 L'accès à la procédure d'admission est ouvert aux candidats en possession d'un diplôme pour l'enseignement reconnu ou
 qui le seront au plus tard au 31 juillet de l'année où se déroule la procédure d'admission.
@@ -684,6 +700,11 @@ qui le seront au plus tard au 31 juillet de l'année où se déroule la procédu
 
 Le règlement d’études fixe les modalités d’admission des porteurs d’un titre délivré par une haute école suisse dans un
 domaine d’études voisin, conformément à la réglementation intercantonale sur la reconnaissance des titres.
+
+419.11.1
+
+R. applic. LHEP
+
 Art. 57
 Masters
 1
@@ -699,13 +720,13 @@ Master of Advanced Studies, Diplomas of Advanced Studies et Certificates of Adva
 1
 Les règlements d’études de ces formations fixent les conditions et modalités d’admission.
 Art. 59
-Décision d’admission
+Décision d’admission2
 1
 Le Conseil de direction admet à la HEP les candidats qui remplissent les conditions décrites aux articles 53 à 58.
 2
 
 Les candidats à l’admission ne doivent en outre pas avoir subi d’échec définitif au cours d’études précédentes menant au
-diplôme visé.
+diplôme visé dans les huit ans qui précèdent.
 3
 
 Les articles 61 à 71 du présent règlement sont réservés.
@@ -731,21 +752,21 @@ b.
 c.
 d.
 e.
+f.
 
 les copies des titres obtenus ;
 un curriculum vitae complet ;
 une déclaration de santé sous pli fermé ;
 un extrait du casier judiciaire ne remontant pas à plus de trois mois ;
 le récépissé du paiement de la taxe d’inscription ;
+les attestations de séjours linguistiques.
 
-419.11.1
 2
+
+Si le dossier de candidature est incomplet, la HEP impartit un délai au candidat pour produire les pièces manquantes.
+
 3
 
-R. applic. LHEP
-
-f. les attestations de séjours linguistiques.
-Si le dossier de candidature est incomplet, la HEP impartit un délai au candidat pour produire les pièces manquantes.
 Si le candidat ne donne pas suite à cette requête dans le délai fixé, il est statué en l’état du dossier.
 
 Art. 62
@@ -767,7 +788,9 @@ Art. 65
 
 Limitation des admissions
 a) Diplôme d'enseignement pour les degrés préscolaire et primaire
+
 1
+
 Lorsque le nombre de places de formation pratique disponibles est inférieur au nombre de candidats remplissant les
 conditions d’admission, une limitation des admissions est instaurée.
 2
@@ -783,9 +806,16 @@ qui disposent de l’un des titres requis à l’article 53 du présent règleme
 règlement ;
 qui ont accompli le plus d’heures de remplacement attestées dans l’enseignement.
 
-b) Diplômes d’enseignement pour le degré secondaire I
+Haute école pédagogique
+
 Art. 66
+
+419.11.1
+
+b) Diplômes d’enseignement pour le degré secondaire I
+
 1
+
 Lorsque le nombre de places de formation pratique disponibles par discipline d’enseignement est inférieur au nombre de
 candidats remplissant les conditions d’admission, une limitation des admissions est instaurée.
 2
@@ -796,16 +826,18 @@ b.
 c.
 d.
 
+Art. 67
+
 dont la discipline concernée constitue une première discipline des études de Bachelor ;
 qui ont déposé un dossier dans le cadre de la procédure de l’année précédente et qui n’ont pas été retenus lors
 de l’application des mesures de limitation des admissions ;
 qui disposent de l’un des titres requis à l’article 54 du présent règlement au délai fixé à l’article 60 du présent
 règlement ;
 qui ont accompli le plus d’heures de remplacement attestées dans l’enseignement.
+c) Diplômes d’enseignement pour le degré secondaire II2
 
-c) Diplômes d’enseignement pour le degré secondaire II
-Art. 67
 1
+
 Lorsque le nombre de places de formation pratique disponibles par discipline d’enseignement est inférieur au nombre de
 candidats remplissant les conditions d’admission, une limitation des admissions est instaurée.
 2
@@ -816,19 +848,24 @@ b.
 c.
 d.
 e.
+f.
+
+Art. 68
 
 dont la discipline concernée constitue la première discipline des études de Master ;
 qui ont déposé un dossier dans le cadre de la procédure de l’année précédente et qui n’ont pas été retenus lors
-l’application des mesures de limitation des admissions ;
+de l’application des mesures de limitation des admissions ;
 qui disposent d’un doctorat dans la discipline concernée au délai fixé conformément à l’article 60 du présent
 règlement ;
+qui sont inscrits dans un programme menant à un Master portant sur la discipline concernée, délivré
+conjointement par une autre haute école suisse et par la HEP ;
 qui disposent de l’un des titres requis à l’article 55 du présent règlement au délai fixé à l’article 60 du présent
 règlement ;
 qui ont accompli le plus d’heures de remplacement attestées dans l’enseignement.
+d) Diplômes dans le domaine de la pédagogie spécialisée2
 
-d) Diplômes d’enseignement spécialisé
-Art. 68
 1
+
 Lorsque le nombre de places de formation pratique disponibles est inférieur au nombre de candidats remplissant les
 conditions d’admission, une limitation des admissions est instaurée.
 2
@@ -842,11 +879,7 @@ qui ont déposé un dossier dans le cadre de la procédure de l’année précé
 de l’application des mesures de limitation des admissions ;
 qui disposent de l’un des titres requis à l’article 56 du présent règlement au délai fixé à l’article 60 du présent
 règlement ;
-qui ont accompli le plus d’heures de remplacement attestées dans l’enseignement spécialisé.
-
-419.11.1
-
-Haute école pédagogique
+qui ont accompli le plus d’heures de remplacement attestées dans le domaine de la pédagogie spécialisée.
 
 Art. 69
 Epreuves de concours
@@ -859,25 +892,32 @@ précisé dans les règlements d'études.
 Sont retenus les candidats qui obtiennent le plus de points.
 
 Art. 70
-Admission sur dossier
+Admission sur dossier et admission avec validation des acquis de l’expérience2
 1
 Pour autant que les exigences de la reconnaissance intercantonale des titres le permettent, les règlements d’études des
-différentes filières peuvent prévoir une admission sur dossier.
+différentes filières peuvent prévoir une admission sur dossier ou une admission avec validation des acquis de l’expérience
+(VAE).
+2
+
+Dans ces cas, une finance de Fr. 1'000.- , destinée à couvrir une partie des frais de constitution du dossier et d’évaluation
+d’entretien, est perçue par la HEP, en sus de la finance d’inscription prévue à l’article 64 du présent règlement.
 Art. 71
 Changement de filière
 1
 L'étudiant qui désire changer de filière d’études au sein de la HEP doit remplir les conditions d'admission de sa nouvelle
 filière.
 2
+3
 
 Les règlements de filière précisent le délai pendant lequel le changement est autorisé.
-
-3
 
 Le changement de filière n’est pas autorisé lorsque l’étudiant a été exclu pour des motifs correspondant aux lettres a à d
 de l’article 75 du présent règlement.
 
+419.11.1
 SECTION IV
+
+R. applic. LHEP
 
 ARRÊT DES ÉTUDES
 
@@ -928,7 +968,9 @@ ne se conforme pas aux règles et consignes en vigueur dans les lieux de stages 
 manifeste un comportement incompatible avec l’exercice de la profession d’enseignant ;
 après un rappel, ne s’acquitte pas de tout ou partie des droits d’inscription ou de la taxe semestrielle dans le
 délai prescrit.
+
 2
+
 En règle générale, la suspension et l’exclusion ne peuvent être prononcées qu’après un avertissement. Toutefois, en cas de
 violation grave de ses devoirs, l’étudiant peut être suspendu ou exclu sans avertissement préalable.
 Art. 76
@@ -953,11 +995,6 @@ Dispense
 1
 Sauf cas de force majeure, le congé, l’arrêt définitif des études ou l’exclusion en cours de semestre ne dispense pas du
 paiement des droits d’inscription relatifs au semestre courant.
-
-419.11.1
-
-R. applic. LHEP
-
 Art. 79
 Dégrèvement
 1
@@ -977,6 +1014,11 @@ après consultation de cette dernière.
 
 Sauf cas de force majeure, le congé, l’arrêt définitif des études ou l’exclusion en cours de semestre ne dispense pas du
 paiement de la taxe semestrielle relative au semestre courant.
+
+419.11.1
+
+Haute école pédagogique
+
 Art. 81
 Délais
 1
@@ -1052,11 +1094,6 @@ Instance pour la promotion de l'égalité
 1
 Le Comité de direction institue une instance indépendante chargée de la promotion de l’égalité, notamment entre
 femmes et hommes.
-
-419.11.1
-
-Haute école pédagogique
-
 Art. 90
 Médiation
 1
@@ -1073,10 +1110,14 @@ Décisions sujettes à recours
 1
 La Commission de recours (ci-après : la Commission) connaît des recours contre les décisions du Comité de direction qui
 concernent notamment :
+
+419.11.1
 a.
 b.
 c.
 d.
+
+R. applic. LHEP
 
 les équivalences de titres à l’admission ;
 les admissions ;
@@ -1128,12 +1169,12 @@ Mise en vigueur
 Le Département de la formation, de la jeunesse et de la culture est chargé de l’exécution du présent règlement qui entre en
 vigueur le 1er août 2009.
 
+en vigueur
+Etat au 01.07.2014
+
 Tableau des modifications ( RLHEP )
 
 419.11.1
-
-en vigueur
-Etat au 01.09.2010
 
 Règlement d’application de la loi du 12 décembre 2007 sur la Haute
 école pédagogique (RLHEP)
@@ -1164,12 +1205,83 @@ Art.
 Alinéa(s)
 1
 
+419.11.1-02
+
 En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 04.07.2014)
+
+historique
+
+ev le 01.07.2014
+
+(RA/FAO 04.07.2014)
+
+bloc le 25.06.2014
+Actes liés
+Art.
+40
+
+Alinéa(s)
+1-2
+
+55
 
 Etat
 Modification
 
 historique
+
+1
+
+Modification
+
+historique
+
+56
+
+t
+
+Modification
+
+historique
+
+59
+
+2
+
+Modification
+
+historique
+
+67
+
+2 b,d-f
+
+Modification
+
+historique
+
+68
+
+t,2 c
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+70
+
+En vigueur le
 
 419.11.1
 
@@ -1182,6 +1294,7 @@ lien vers acte en vigueur
 Règlement d’application de la loi du 12 décembre 2007 sur la Haute école
 pédagogique (RLHEP)
 du 03.06.2009
+
 Préambule
 Comm. A : Loi du 12.12.2007 sur la Haute école pédagogique ( RSV 419.11)
 
