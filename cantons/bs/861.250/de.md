@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "861.250"
 title: "Verordnung betreffend den Wohnflächenanteil"
 lang: "de"
-version: "2004-07-11"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/861.250/versions/2468/show_as_json"
+version: "2014-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/861.250/versions/2990/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4373"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung betreffend den Wohnflächenanteil
 
-Vom 20. Juni 1995 (Stand 11. Juli 2004)
+Vom 20. Juni 1995 (Stand 1. Juli 2014)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -63,11 +63,11 @@ beschliesst:
 
 ###### § 5
 
-<sup>1</sup> In den im Gesetz über Abbruch und Zweckentfremdung von Wohnhäusern (GAZW) genannten Bewilligungsfällen obliegt es der Staatlichen Schlichtungsstelle für Mietstreitigkeiten, die Vorschriften über den Wohnflächenanteil zu berücksichtigen. Sie erlässt ihre Verfügungen unter Vorbehalt der Baubewilligung.
+<sup>1</sup> … \*
 
-<sup>2</sup> Bewilligungsbehörde ist im Übrigen das Bauinspektorat[^2]. Es setzt den Wohnflächenanteil im Einzelfall aufgrund des Antrags des Hochbau- und Planungsamtes fest. \*
+<sup>2</sup> Bewilligungsbehörde ist das Bau- und Gastgewerbeinspektorat. Es setzt den Wohnflächenanteil im Einzelfall aufgrund des Antrags des Hochbau- und Planungsamtes fest. \*
 
-<sup>3</sup> Bei Zweckänderungen von mehr als einem Geschoss oder bei sonstigen Überschneidungen, namentlich in den Fällen von § 2 lit. c, d und e GAZW, wird die Festlegung des Wohnanteils zwischen Staatlicher Schlichtungsstelle für Mietstreitigkeiten und Hochbau- und Planungsamt unter Federführung der Staatlichen Schlichtungsstelle für Mietstreitigkeiten koordiniert. Bei Uneinigkeit kann jede der beiden Amtsstellen die regierungsrätliche Delegation für Wohnfragen zur Vermittlung anrufen.
+<sup>3</sup> … \*
 
 <sup>4</sup> Kontrolle und Durchsetzung des im Einzelfall festgesetzten Wohnanteils sind Sache der verfügenden Behörde.
 
@@ -75,9 +75,9 @@ beschliesst:
 
 ###### § 6 \*
 
-<sup>1</sup> Der Wohnanteilplan Nr. 11962 liegt im Bauinspektorat[^3], im Hochbau- und Planungsamt sowie bei der Staatlichen Schlichtungsstelle für Mietstreitigkeiten öffentlich auf.
+<sup>1</sup> Der Wohnanteilplan Nr. 11962 liegt im Bau- und Gastgewerbeinspektorat und im Hochbau- und Planungsamt öffentlich auf.
 
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^4] Auf den gleichen Zeitpunkt wird die Verordnung betreffend den Wohnflächenanteil vom 29. Januar 1985 aufgehoben.
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^2] Auf den gleichen Zeitpunkt wird die Verordnung betreffend den Wohnflächenanteil vom 29. Januar 1985 aufgehoben.
 
 KB 28.06.1995
 
@@ -88,8 +88,10 @@ KB 28.06.1995
 | 20.06.1995 | 29.06.1995 | Erlass | Erstfassung | KB 28.06.1995 |
 | 19.12.2000 | 01.01.2001 | Ingress | geändert | - |
 | 19.12.2000 | 01.01.2001 | § 2 | totalrevidiert | - |
-| 19.12.2000 | 01.01.2001 | § 5 Abs. 2 | geändert | - |
-| 06.07.2004 | 11.07.2004 | § 6 | totalrevidiert | - |
+| 17.06.2014 | 01.07.2014 | § 5 Abs. 1 | aufgehoben | - |
+| 17.06.2014 | 01.07.2014 | § 5 Abs. 2 | geändert | - |
+| 17.06.2014 | 01.07.2014 | § 5 Abs. 3 | aufgehoben | - |
+| 17.06.2014 | 01.07.2014 | § 6 | totalrevidiert | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -98,10 +100,10 @@ KB 28.06.1995
 | Erlass | 20.06.1995 | 29.06.1995 | Erstfassung | KB 28.06.1995 |
 | Ingress | 19.12.2000 | 01.01.2001 | geändert | - |
 | § 2 | 19.12.2000 | 01.01.2001 | totalrevidiert | - |
-| § 5 Abs. 2 | 19.12.2000 | 01.01.2001 | geändert | - |
-| § 6 | 06.07.2004 | 11.07.2004 | totalrevidiert | - |
+| § 5 Abs. 1 | 17.06.2014 | 01.07.2014 | aufgehoben | - |
+| § 5 Abs. 2 | 17.06.2014 | 01.07.2014 | geändert | - |
+| § 5 Abs. 3 | 17.06.2014 | 01.07.2014 | aufgehoben | - |
+| § 6 | 17.06.2014 | 01.07.2014 | totalrevidiert | - |
 
 [^1]: SG 730.100.
-[^2]: § 5 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^3]: § 6: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^4]: Wirksam seit 29. 6. 1995.
+[^2]: Wirksam seit 29. 6. 1995.
