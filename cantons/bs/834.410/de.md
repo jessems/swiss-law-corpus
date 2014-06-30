@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "834.410"
 title: "Verordnung über die Krankenversicherung im Kanton Basel-Stadt"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/11607/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/11613/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2997"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Krankenversicherung: Verordnung
 834.410
 
 Verordnung über die Krankenversicherung im Kanton BaselStadt (KVO)
-Vom 25. November 2008 (Stand 1. Januar 2014)
+Vom 25. November 2008 (Stand 1. Juli 2014)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz über die Krankenversicherung im Kanton
 Basel-Stadt (GKV) vom 15. November 1989 1), auf § 8 des Spitalgesetzes vom 26. März 1981 2), auf das Gesetz über die Harmonisierung und
@@ -79,8 +79,8 @@ die Kostenübernahme bei medizinisch bedingter ausserkantonaler Hospitalisation;
 h)
 die Regelung bei Ausstand von Leistungserbringenden;
 i)
-Vorbereitung der Sicherung der medizinischen Versorgung
-zu Handen des Regierungsrates;
+Vorbereitung der Sicherung der medizinischen Versorgung zu
+Handen des Regierungsrates;
 j) 6)
 …
 k) 7) Vollzug der Restfinanzierung der Pflegekosten gemäss Art.
@@ -99,8 +99,8 @@ Kanton Basel-Stadt (GKV) vom 15. November 1989;
 d)
 die Anwendung der §§ 5 und 6 der Verordnung zum Gesetz
 betreffend die öffentliche Zahnpflege (Zahnpflegeverordnung) vom 30. Oktober 2001.
-e) 9) die Ausrichtung undKontrolle der kantonalen Beiträge an
-die Spital- und Pflegeheimtaxen gemäss § 8a;
+e) 9) die Ausrichtung undKontrolle der kantonalen Beiträge an die
+Spital- und Pflegeheimtaxen gemäss § 8a;
 f) 10) die Ausrichtung und Kontrolle der kantonalen Beiträge an
 die Kosten der ambulanten Pflege gemäss § 8c.
 4
@@ -177,9 +177,8 @@ Bundesrat angeordneten Betriebsvergleiche durch.
 Statistiken
 
 Das Gesundheitsdepartement koordiniert, in Abstimmung mit dem
-statistischen Amt, die Erstellung der Statistiken und die Erfassung
-der Daten durch die nach Bundesrecht zur Mitwirkung verpflichteten
-Personen und Organisationen. Es kann diese Aufgaben Dritten übertragen.
+statistischen Amt, die Erstellung der Statistiken und die Erfassung der
+Daten durch die nach Bundesrecht zur Mitwirkung verpflichteten Personen und Organisationen. Es kann diese Aufgaben Dritten übertragen.
 1
 
 § 7.
@@ -211,16 +210,14 @@ Kantonale Beiträge an die Spital- und Pflegeheimtaxen
 
 a) Spital
 Reduziert ein Krankenversicherer seine Leistungen pro Spitaltag in
-Anwendung von Art. 49 Abs. 4 KVG und bezieht die versicherte Person weder eine Rente der AHV oder IV noch ein Taggeld der IV
-oder Sozialhilfe, richtet der Kanton bis zum 360. Pflegetag an den
-Aufenthalt der versicherten Person in den Spitälern, welche auf der
-Spitalliste des Kantons aufgeführt sind, auf Gesuch hin Beiträge aus.
+Anwendung von Art. 49 Abs. 4 KVG und bezieht die versicherte Person weder eine Rente der AHV oder IV noch ein Taggeld der IV oder
+Sozialhilfe, richtet der Kanton bis zum 360. Pflegetag an den Aufenthalt der versicherten Person in den Spitälern, welche auf der Spitalliste des Kantons aufgeführt sind, auf Gesuch hin Beiträge aus.
 2
 b) Pflegeheim
 Bei Aufenthalt der versicherten Person, welche weder eine Rente der
-AHV oder IV noch ein Taggeld der IV oder Sozialhilfe bezieht, in einem Pflegeheim oder in einer Pflegeabteilung eines Spitals, welche
-auf der Pflegeheimliste des Kantons aufgeführt ist, richtet der Kanton
-bis zum 360. Pflegetag auf Gesuch hin Beiträge aus.
+AHV oder IV noch ein Taggeld der IV oder Sozialhilfe bezieht, in einem Pflegeheim oder in einer Pflegeabteilung eines Spitals, welche auf
+der Pflegeheimliste des Kantons aufgeführt ist, richtet der Kanton bis
+zum 360. Pflegetag auf Gesuch hin Beiträge aus.
 3
 c) Beitragshöhe
 1. Die Höhe der Beiträge richtet sich nach den für die individuelle
@@ -335,8 +332,8 @@ keine IPV-Anspruch
 2. Die Beiträge sind zu Leistungen Dritter subsidiär.
 3. Die Beiträge werden nur an Personen mit Wohnsitz im Kanton ausgerichtet.
 4. Keinen Anspruch auf Beiträge gemäss § 8 lit. a und b haben Personen mit einem steuerbaren Vermögen von mehr als CHF 1'000'000.
-5. Das Gesundheitsdepartement kann die Beitragsgewährung über
-die genannten 360 Pflegetage hinaus verlängern.
+5. Das Gesundheitsdepartement kann die Beitragsgewährung über die
+genannten 360 Pflegetage hinaus verlängern.
 6. Der Kanton kann die Beiträge auch bei Aufenthalten der versicherten Person in ausserkantonalen Spitälern und Pflegeheimen ausrichten.
 § 8b. 14)
 
@@ -353,7 +350,7 @@ anrechenbare Eigenbeitrag anteilmässig (pro rata temporis).
 
 14)
 
-§ 8b in der Fassung des RRB vom 24. 1. 2012 (wirksam seit 1. 1. 2012, publi ziert am 28. 1. 2012).
+§ 8b in der Fassung des RRB vom 24. 1. 2012 (wirksam seit 1. 1. 2012, publiziert am 28. 1. 2012).
 
 5
 
@@ -492,9 +489,9 @@ ab 221
 184
 
 2. Die Höhe der Restfinanzierung entspricht der Differenz zwischen
-den anerkannten Pflegekosten und den Leistungen der Krankenversicherer gemäss Art. 7a der Krankenpflege-Leistungsverordnung
-(KLV) sowie dem maximalen Eigenbeitrag der versicherten Person
-gemäss § 8.
+den anerkannten Pflegekosten und den Leistungen der Krankenversicherer gemäss Art. 7a der Krankenpflege-Leistungsverordnung (KLV)
+sowie dem maximalen Eigenbeitrag der versicherten Person gemäss §
+8.
 3. Bei Übernahme vertraglicher Verpflichtungen durch die Pflegeheime, insbesondere bei erhöhten Anforderungen an die Qualifikation
 des Personals, an die Qualitätssicherung, an die Ausbildungstätigkeit
 und für Spezialleistungen kann der Regierungsrat höhere Kosten anerkennen. Der Regierungsrat kann entsprechende Verträge abschliessen.
@@ -532,7 +529,10 @@ Grundpflege
 2. Die Höhe der Restfinanzierung entspricht der Differenz zwischen
 den anerkannten Pflegekosten und den Leistungen der Krankenversicherer gemäss Art. 7a KLV sowie dem maximalen Eigenbeitrag der
 versicherten Person gemäss § 8b.
-3. Bei Übernahme vertraglicher Verpflichtungen durch die Spitexanbieter, insbesondere bei erhöhten Anforderungen an die Qualifikation des Personals, an die Qualitätssicherung, an die Ausbildungstätigkeit, für Spezialleistungen und zur Gewährleistung der Versorgungssicherheit erkennt der Regierungsrat die dadurch entstehenden höheren Kosten an. Der Regierungsrat kann entsprechende Verträge abschliessen.
+3. Bei Übernahme vertraglicher Verpflichtungen durch die Spitexanbieter, insbesondere bei erhöhten Anforderungen an die Qualifikation
+des Personals, an die Qualitätssicherung, an die Ausbildungstätigkeit,
+für Spezialleistungen und zur Gewährleistung der Versorgungssicherheit erkennt der Regierungsrat die dadurch entstehenden höheren
+Kosten an. Der Regierungsrat kann entsprechende Verträge abschliessen.
 
 18)
 
@@ -556,8 +556,9 @@ welcher die versicherte Person ihren Wohnsitz hat.
 Bei Aufenthalt in einem Pflegeheim ist derjenige Kanton oder diejenige ausserkantonale Gemeinde zuständig, in welchem oder welcher
 die versicherte Person vor Eintritt ins Pflegeheim ihren letzten Wohnsitz hatte.
 3
-Die innerkantonale Zuständigkeit für die Ausrichtung der Restfinanzierung, der Beiträge an die Spital- und Pflegeheimtaxen, der Beiträge an die Kosten der ambulanten Pflege und der Akut- und Übergangspflege wird in einem Vertrag zwischen dem Kanton Basel-Stadt
-und den Gemeinden Bettingen und Riehen geregelt. 20)
+Die innerkantonale Zuständigkeit für die Ausrichtung der Restfinanzierung, der Beiträge an die Spital- und Pflegeheimtaxen, der Beiträge
+an die Kosten der ambulanten Pflege und der Akut- und Übergangspflege wird in einem Vertrag zwischen dem Kanton Basel-Stadt und
+den Gemeinden Bettingen und Riehen geregelt. 20)
 1
 
 IV. Tarifschutz
@@ -615,8 +616,8 @@ Krankenversicherern unter Berücksichtigung des massgeblichen Bundesrechts treff
 
 § 11a. 23)
 
-Revision der Abrechnungen der Krankenversicherer
-nach Art. 64a KVG
+Revision der Abrechnungen der Krankenversicherer nach
+Art. 64a KVG
 
 Als Revisionsstelle gemäss Art. 64a Abs. 3 KVG bestimmt der
 Kanton die Kontrollstelle der Krankenversicherer nach Art. 86 der
@@ -627,7 +628,8 @@ jährlichen Bericht nach Art. 64a Abs. 3 KVG,
 a)
 dass der Versicherer über ein von der Revisionsstelle geprüftes betriebliches Inkassokonzept verfügt,
 b)
-dass bei Nichtbezahlung von Prämien und Kostenbeteiligungen die Mahn- und Betreibungsvorschriften des Bundesrechts eingehalten werden,
+dass bei Nichtbezahlung von Prämien und Kostenbeteiligungen die Mahn- und Betreibungsvorschriften des Bundesrechts
+eingehalten werden,
 c)
 dass der Versicherer die Verlustscheine und gleichwertigen
 Rechtstitel aktiv bewirtschaftet oder bewirtschaften lässt.
@@ -646,41 +648,51 @@ entscheidet über die Gleichwertigkeit von Rechtstiteln in den mit der
 Abrechnung der Krankenversicherer eingereichten Unterlagen.
 1
 
-§ 11 Abs. 2 in der Fassung des RRB vom 20. 12. 2011 (wirksam seit 1. 1.
-2012).
-§ 11 Abs. 3 aufgehoben durch RRB vom 20. 12. 2011 (wirksam seit 1. 1.
-2012).
-23)
+§ 11 Abs. 2 in der Fassung des RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
+§ 11 Abs. 3 aufgehoben durch RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
 § 11a eingefügt durch RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
 24)
 § 11b eingefügt durch RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
 21)
-
 22)
+23)
 
 9
 
 834.410
-§ 12.
+§ 12. 25)
 
 Kranken- und Unfallversicherung
 
 Sicherstellung des Versicherungsobligatoriums gemäss
 KVG
 
-Das Amt für Sozialbeiträge informiert über die obligatorische Krankenversicherung gemäss KVG und weist Personen, die ihrer Versicherungspflicht gemäss Art. 3 KVG nicht rechtzeitig nachkommen,
-einem zugelassenen Krankenversicherer zu. Eine entsprechende Zuweisung erfolgt proportional zum Marktanteil (Versichertenbestand),
-welchen im Kanton Basel-Stadt tätige Krankenversicherer gemäss
-Vorjahreszahlen ausweisen.
+Das Amt für Sozialbeiträge vollzieht das Versicherungsobligatorium
+gemäss KVG. Es
+a)
+informiert über die obligatorische Krankenversicherung gemäss KVG,
+b)
+überprüft regelmässig die Einhaltung der Versicherungspflicht gemäss KVG,
+c)
+entscheidet über Ausnahmen von der Versicherungspflicht
+und
+d)
+weist Personen, die ihrer Versicherungspflicht gemäss Art. 3
+KVG nicht rechtzeitig nachkommen, einem zugelassenen
+Krankenversicherer zu. Eine entsprechende Zuweisung erfolgt proportional zum Marktanteil (Versichertenbestand),
+welchen im Kanton Basel-Stadt tätige Krankenversicherer
+gemäss Vorjahreszahlen ausweisen.
 2
-Das Amt für Sozialbeiträge stellt, zusammen mit den Einwohnerdiensten, dem Zivilstandsamt und dem Amt für Wirtschaft und
-Arbeit sicher, dass die in Art. 3 und Art. 6a Abs. 1 KVG genannten
-Personen über die Versicherungspflicht informiert werden.
+Das Amt für Sozialbeiträge stellt, zusammen mit dem Einwohneramt, dem Zivilstandsamt und dem Amt für Wirtschaft und Arbeit sicher, dass die in Art. 3 und Art. 6a Abs. 1 KVG genannten Personen
+über die Versicherungspflicht informiert werden. Die genannten Behörden stellen ihm laufend die dazu erforderlichen Personendaten
+elektronisch zur Verfügung).
 3
-Über Ausnahmen von der Versicherungspflicht gemäss Abs. 1 entscheidet das Amt für Sozialbeiträge.
+Zur Überprüfung der Einhaltung der Versicherungspflicht gemäss
+KVG aller Einwohnerinnen und Einwohner des Kantons Basel-Stadt
+ist das Amt für Sozialbeiträge befugt, die erforderlichen Personendaten des Einwohneramtes elektronisch zu beziehen und mit den Versichertendaten der Krankenversicherer gemäss KVG abzugleichen.
 1
 
-§ 13. 25)
+§ 13. 26)
 
 Versicherte Personen mit Leistungsaufschub
 
@@ -696,40 +708,44 @@ regelmässig über die Möglichkeit zur Beantragung von Beiträgen an
 die Krankenversicherungsprämien (Art. 65 ff. KVG) zu informieren.
 1
 
-1. Anspruchsentstehung und -berechnung
-§ 15.
-
-Anspruchsvoraussetzungen
-
-Der Kanton entrichtet auf Antrag von wirtschaftlich schwächer gestellten Personen mit Wohnsitz im Kanton Basel-Stadt sowie von Personen gemäss Art. 65a KVG, welche im Kanton Basel-Stadt versichert sind, Beiträge an deren Krankenversicherungsprämien, sofern
-die rechtlichen Voraussetzungen erfüllt sind.
-1
-
 25)
+26)
 
+§ 12 in der Fassung des RRB vom 29. 4. 2014 (wirksam seit 1. 7. 2014).
 § 13 aufgehoben durch RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
-Abschn. II dieses RRB enthält folgende Übergangsbestimmung: Die Übernahme von ausstehenden Prämien und Kostenbeteiligungen der obligatorischen Krankenpflegeversicherung sowie von Verzugszinsen und Betreibungskosten, welche bis zum 31. Dezember 2011 fällig geworden sind und zu
-einem Leistungsaufschub führten, richtet sich nach bisherigem Recht.
+Abschn. II dieses RRB enthält folgende Übergangsbestimmung: Die Übernahme von ausstehenden Prämien und Kostenbeteiligungen der obligatorischen Krankenpflegeversicherung sowie von Verzugszinsen und Betreibungskosten, welche bis zum 31. Dezember 2011 fällig geworden sind und zu einem
+Leistungsaufschub führten, richtet sich nach bisherigem Recht.
 
 10
 
 Krankenversicherung: Verordnung
 
-§ 16.
-
 834.410
+
+1. Anspruchsentstehung und -berechnung
+§ 15.
+
+Anspruchsvoraussetzungen
+
+Der Kanton entrichtet auf Antrag von wirtschaftlich schwächer gestellten Personen mit Wohnsitz im Kanton Basel-Stadt sowie von Personen gemäss Art. 65a KVG, welche im Kanton Basel-Stadt versichert
+sind, Beiträge an deren Krankenversicherungsprämien, sofern die
+rechtlichen Voraussetzungen erfüllt sind.
+1
+
+§ 16.
 
 Anspruchsentstehung bei Zuzug aus einem anderen
 Kanton oder aus dem Ausland sowie bei Personen gemäss Art. 65a lit. a bis c KVG
 
 Bei Zuzug in den Kanton Basel-Stadt aus einem anderen Kanton,
 richtet sich ein allfälliger Anspruch auf Beiträge an die Krankenversicherungsprämien bis zum Ende des entsprechenden Kalenderjahres
-nach dem Recht des Kantons, in dem die versicherte Person am 1. Ja nuar Wohnsitz hatte.
+nach dem Recht des Kantons, in dem die versicherte Person am 1. Januar Wohnsitz hatte.
 2
 Bei Zuzug in den Kanton Basel-Stadt aus dem Ausland entsteht der
 Anspruch auf Beiträge an die Krankenversicherungsprämien ab dem
 Monat der Versicherungsdeckung gemäss KVG, sofern der Beitritt zu
-einem gemäss KVG zugelassenen Krankenversicherer und die Anmeldung zum Bezug von Beiträgen an die Krankenversicherungsprämien innert 3 Monaten seit dem Zuzug erfolgte.
+einem gemäss KVG zugelassenen Krankenversicherer und die Anmeldung zum Bezug von Beiträgen an die Krankenversicherungsprämien
+innert 3 Monaten seit dem Zuzug erfolgte.
 3
 Bei Personen gemäss Art. 65a lit. a bis c KVG entsteht der Anspruch
 auf Beiträge an die Krankenversicherungsprämien ab dem Monat des
@@ -743,15 +759,20 @@ Anspruchsprüfung
 
 Sind die zur Anspruchsprüfung eingereichten Unterlagen unvollständig, fordert das Amt für Sozialbeiträge die fehlenden Unterlagen
 nach. Die fehlenden Unterlagen sind innerhalb von zwei Monaten ab
-Zugang des Nachforderungsschreibens einzureichen. Bleibt diese
-Frist ungenutzt, ist ein neuer Antrag zu stellen.
+Zugang des Nachforderungsschreibens einzureichen. Bleibt diese Frist
+ungenutzt, ist ein neuer Antrag zu stellen.
 2
 Zur Prüfung der Anspruchsberechtigung kann das Amt für Sozialbeiträge Vorladungen aussprechen sowie schriftliche Auskunftserteilungen und/oder die Einsendung von bestimmten Unterlagen verlangen. Arbeitgebende von Arbeitnehmenden, die einen Antrag auf Beiträge an die Krankenversicherungsprämien gestellt haben, haben auf
 Aufforderung des Amtes für Sozialbeiträge, Lohnbescheinigungen
 auszustellen und diesem zuzusenden.
 1
 
+11
+
+834.410
 § 18.
+
+Kranken- und Unfallversicherung
 
 Grundlage für die Anspruchsermittlung und -berechnung
 
@@ -760,49 +781,55 @@ Beiträge an die Krankenversicherungsprämien bilden das Harmonisierungsgesetz S
 Verordnung über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen (SoHaV) vom 25. November 2008.
 2
 Bei versicherten Personen, die Anspruch auf Ergänzungsleistungen
-haben, richtet sich der Anspruch auf Prämienbeiträge abweichend
-von Abs. 1 nach dem ELG, wobei für jede Person, die in der Berechnung der Ergänzungsleistung einbezogen ist, mindestens der Beitrag
-der Prämiengruppe 01 gemäss § 22 Abs. 2 Tabellen 2 und 3 dieser
-Verordnung ausgerichtet wird. 26)
+haben, richtet sich der Anspruch auf Prämienbeiträge abweichend von
+Abs. 1 nach dem ELG, wobei für jede Person, die in der Berechnung
+der Ergänzungsleistung einbezogen ist, mindestens der Beitrag der
+Prämiengruppe 01 gemäss § 22 Abs. 2 Tabellen 2 und 3 dieser Verordnung ausgerichtet wird. 27)
 1
 
-26)
-
-§ 18 Abs. 2 eingefügt durch RRB vom 23. 11. 2010 (wirksam seit 1. 1. 2011).
-
-11
-
-834.410
 § 19.
-
-Kranken- und Unfallversicherung
 
 Kaufkraftbereinigung des anrechenbaren Einkommens
 von Personen mit Wohnsitz in der Europäischen Union,
 Island oder Norwegen
 
-Das anrechenbare Einkommen gemäss § 7 SoHaG von in Art. 65a
-lit. a bis c KVG genannten Personen wird entsprechend dem Kaufkraftindex des jeweiligen Wohnsitzstaates umgerechnet. Diese Regelung findet keine Anwendung auf ein allfällig anzurechnendes hypothetisches Erwerbseinkommen (§§ 19 ff. SoHaV).
+Das anrechenbare Einkommen gemäss § 7 SoHaG von in Art. 65a lit.
+a bis c KVG genannten Personen wird entsprechend dem Kaufkraftindex des jeweiligen Wohnsitzstaates umgerechnet. Diese Regelung findet keine Anwendung auf ein allfällig anzurechnendes hypothetisches
+Erwerbseinkommen (§§ 19 ff. SoHaV).
 2
 Der in Abs. 1 genannte Kaufkraftindex bestimmt sich nach der Verordnung des EDI über die Preisniveauindizes und die Minimalprämien für den Anspruch auf Prämienverbilligung in der Europäischen
 Gemeinschaft, in Island und in Norwegen vom 22. November 2007.
 3
 Das kaufkraftbereinigte anrechenbare Einkommen gemäss Abs. 1
-und 2 wird gemäss den von der Verwaltungskommission der Europäischen Gemeinschaften für die soziale Sicherheit der Wanderarbeitnehmer zur Durchführung der Verordnung (EWG) Nr. 574/72 bekannt gegebenen Währungsumrechnungskursen in Schweizer Franken umgerechnet.
+und 2 wird gemäss den von der Verwaltungskommission der Europäischen Gemeinschaften für die soziale Sicherheit der Wanderarbeitnehmer zur Durchführung der Verordnung (EWG) Nr. 574/72 bekannt gegebenen Währungsumrechnungskursen in Schweizer Franken
+umgerechnet.
 1
 
 § 20.
 
-Rechtsmittel 2 gegen Gebühr wegen Meldepflichtverletzung (§ 39 SoHaV)
+Rechtsmittel gegen Gebühr wegen Meldepflichtverletzung
+(§ 39 SoHaV)
 
 Werden im Fall der Erhebung einer Gebühr wegen Meldepflichtverletzung sowohl die Gebühr als auch die Rückforderung bestritten, ist
 innerhalb von 30 Tagen nach Eröffnung der Verfügung bei der verfügenden Stelle Einsprache zu erheben.
 2
 Wird ausschliesslich die Gebühr beanstandet, ist innerhalb von 10
 Tagen nach Eröffnung der Verfügung Rekurs beim Departement für
-Wirtschaft, Soziales und Umwelt anzumelden. Die Rekursbegründung ist innerhalb von 30 Tagen, vom gleichen Zeitpunkt an gerechnet, nachzureichen. Sie muss die Anträge der rekurrierenden Person
-sowie eine Begründung mit Angabe der Beweismittel 2 enthalten.
+Wirtschaft, Soziales und Umwelt anzumelden. Die Rekursbegründung
+ist innerhalb von 30 Tagen, vom gleichen Zeitpunkt an gerechnet,
+nachzureichen. Sie muss die Anträge der rekurrierenden Person sowie
+eine Begründung mit Angabe der Beweismittel 2 enthalten.
 1
+
+27)
+
+§ 18 Abs. 2 eingefügt durch RRB vom 23. 11. 2010 (wirksam seit 1. 1. 2011).
+
+12
+
+Krankenversicherung: Verordnung
+
+834.410
 
 2. Massgebende Prämien / Leistungsgrenzen
 § 21.
@@ -811,27 +838,20 @@ Massgebende Prämien
 
 Bei der Festsetzung der Höhe der Beiträge an die Krankenversicherungsprämien für die drei von Art. 61 Abs. 3 KVG vorgesehenen Personenkategorien «Erwachsene», «junge Erwachsene» und «Kinder»
 orientiert sich der Regierungsrat an der Höhe der jeweiligen Prämien
-für die Krankenversicherung unter Einbezug der Prämien für besondere Versicherungsformen gemäss Art. 62 KVG sowie unter Einbezug von weiteren zulässigen Prämienreduktionen.
+für die Krankenversicherung unter Einbezug der Prämien für besondere Versicherungsformen gemäss Art. 62 KVG sowie unter Einbezug
+von weiteren zulässigen Prämienreduktionen.
 2
-Für die Umsetzung von Art. 65 Abs. 1bis KVG orientiert sich der
-Regierungsrat an einer Richtprämie. Diese liegt für die jeweilige Personenkategorie gemäss Abs. 1 bei 90 Prozent der erwarteten kantonalen Durchschnittsprämie.
-1
-
-12
-
-Krankenversicherung: Verordnung
-
-834.410
-
+Für die Umsetzung von Art. 65 Abs. 1bis KVG orientiert sich der Regierungsrat an einer Richtprämie. Diese liegt für die jeweilige Personenkategorie gemäss Abs. 1 bei 90 Prozent der erwarteten kantonalen
+Durchschnittsprämie.
+3
 Für die Umsetzung von Art. 65a KVG orientiert sich der Regierungsrat an den in den entsprechenden Staaten geltenden Durchschnittsprämien, welche sich aus der Verordnung des EDI über die
 Preisniveauindizes und die Minimalprämien für den Anspruch auf
 Prämienverbilligung in der Europäischen Gemeinschaft, in Island und
-in Norwegen vom 22. November 2007 ergeben. Liegen diese Durchschnittsprämien nicht mehr als 10 Prozent unter der Durchschnittsprämie des Kantons Basel-Stadt, gelten für Personen gemäss
-Art. 65a lit. a bis c KVG die selben Bestimmungen wie für Personen
-mit Wohnsitz im Kanton Basel-Stadt. Bei Abweichungen von mehr
-als 10 Prozent kann der Regierungsrat angemessene Abstufungen
-vornehmen.
-3
+in Norwegen vom 22. November 2007 ergeben. Liegen diese Durchschnittsprämien nicht mehr als 10 Prozent unter der Durchschnittsprämie des Kantons Basel-Stadt, gelten für Personen gemäss Art. 65a lit.
+a bis c KVG die selben Bestimmungen wie für Personen mit Wohnsitz
+im Kanton Basel-Stadt. Bei Abweichungen von mehr als 10 Prozent
+kann der Regierungsrat angemessene Abstufungen vornehmen.
+1
 
 § 22.
 
@@ -841,22 +861,35 @@ Beiträge an die Krankenversicherungsprämien werden nur gewährt,
 wenn das massgebliche Einkommen der Haushaltseinheit gemäss § 6
 Abs. 2 lit. d SoHaG die gemäss § 11 Abs. 2 SoHaV berechnete Leistungsgrenze nicht übersteigt. Bis zu einer Haushaltseinheit von acht
 Personen können die Leistungsgrenzen der unten stehenden Tabelle
-T 1 27) entnommen werden. Für Haushaltseinheiten von neun und
-mehr Personen erhöhen sich die Leistungsgrenzen, ausgehend von
-der Leistungsgrenze der jeweils vorangehenden Haushaltseinheit, gemäss dem Berechnungsmodus von § 11 Abs. 2 SoHaV, um CHF 4'000
-pro Person.
+T 1 28) entnommen werden. Für Haushaltseinheiten von neun und
+mehr Personen erhöhen sich die Leistungsgrenzen, ausgehend von der
+Leistungsgrenze der jeweils vorangehenden Haushaltseinheit, gemäss
+dem Berechnungsmodus von § 11 Abs. 2 SoHaV, um CHF 4'000 pro
+Person.
 2
 Die Prämiengruppe sowie die Höhe der jeweiligen Beiträge an die
 Krankenversicherungsprämien ergeben sich, ausgehend vom jeweils
 massgeblichen Einkommen gemäss § 6 Abs. 2 lit. d SoHaG und unter
-Anwendung von § 21 dieser Verordnung, aus den unten stehenden
-Tabellen T 2 und T 3. 28) Die maximale Höhe der Beiträge an die
-Krankenversicherungsprämien entspricht höchstens der im konkreten
-Fall tatsächlich geschuldeten Prämie für die obligatorische Krankenversicherung.
+Anwendung von § 21 dieser Verordnung, aus den unten stehenden Tabellen T 2 und T 3 29). Die maximale Höhe der Beiträge an die Krankenversicherungsprämien entspricht höchstens der im konkreten Fall
+tatsächlich geschuldeten Prämie für die obligatorische Krankenversicherung.
 1
 
-3. Finanzierung der Beiträge an die
-Krankenversicherungsprämien / Subrogation
+28)
+
+29)
+
+§ 22 Abs. 1: Die Tabelle findet sich aus technischen Gründen am Schluss dieser Verordnung (Anhang zu § 22 Abs. 1).
+§ 22 Abs. 2: Die Tabellen finden sich auch technischen Gründen am Schluss
+dieser Verordnung (Anhang zu § 22 Abs. 2).
+
+13
+
+834.410
+
+Kranken- und Unfallversicherung
+
+3. Finanzierung der Beiträge an die Krankenversicherungsprämien
+/ Subrogation
 § 23.
 
 Finanzierung durch Bund und Kanton
@@ -868,20 +901,7 @@ Es obliegt dem Amt für Sozialbeiträge, die Bundesgelder geltend zu
 machen.
 1
 
-27)
-
-28)
-
-§ 22 Abs. 1: Die Tabelle findet sich aus technischen Gründen am Schluss dieser Verordnung (Anhang zu § 22 Abs. 1).
-§ 22 Abs. 2: Die Tabellen finden sich auch technischen Gründen am Schluss
-dieser Verordnung (Anhang zu § 22 Abs. 2).
-
-13
-
-834.410
 § 24.
-
-Kranken- und Unfallversicherung
 
 Subrogation
 
@@ -890,7 +910,7 @@ Beiträge an die Krankenversicherungsprämien auf die sozialhilfeleistenden Beh�
 1
 
 4. Auszahlung der Beiträge an die
-Krankenversicherungsprämien 29)
+Krankenversicherungsprämien 30)
 § 25.
 
 Auszahlung der Beiträge an die Krankenversicherungsprämien
@@ -898,7 +918,7 @@ Auszahlung der Beiträge an die Krankenversicherungsprämien
 Die Auszahlung der Beiträge an die Krankenversicherungsprämien
 erfolgt an die Krankenversicherer.
 2
-… 30)
+… 31)
 1
 
 § 26.
@@ -908,47 +928,52 @@ versicherten Personen
 
 Das Amt für Sozialbeiträge meldet den Krankenversicherern regelmässig, gemäss einheitlichem Datenaustausch nach Bundesrecht, welche ihrer Versicherten Anspruch auf Krankenversicherungsbeiträge
 des Kantons Basel-Stadt haben, und informiert sie gleichzeitig über
-die Höhe desselben. 31)
+die Höhe desselben. 32)
 2
 Im Anschluss orientieren die Krankenversicherer die bei ihnen versicherten anspruchsberechtigten Personen über den gemäss Abs. 1 gemeldeten Anspruch und reduzieren die Krankenversicherungsprämien entsprechend.
-1
-
-§ 26a. 32)
-
-Meldungen der Krankenversicherer
-
-Einmal jährlich, jeweils per 31. März, melden die Krankenversicherer dem Amt für Sozialbeiträge die Personendaten nach Art. 105g
-KVV aller ihrer im Kanton Basel-Stadt versicherten Personen. Die
-Meldungen haben gemäss dem einheitlichen Datenaustausch nach
-Bundesrecht zu erfolgen.
+3
+Das Amt für Sozialbeiträge meldet einem im Kanton Basel-Stadt tätigen Krankenversicherer auf Anfrage den gesamten Verfügungsbestand der bei diesem Krankenversicherer nach KVG versicherten
+Personen für den Abgleich der Datenbestände. 33)
 1
 
 Titel 4. in der Fassung des RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
-§ 25 Abs. 2 aufgehoben durch RRB vom 20. 12. 2011 (wirksam seit 1. 1.
-2012).
-31)
-§ 26 Abs. 1 in der Fassung des RRB vom 20. 12. 2011 (wirksam seit 1. 1.
-2012).
-32)
-§ 26a eingefügt durch RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
-29)
+§ 25 Abs. 2 aufgehoben durch RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
+§ 26 Abs. 1 in der Fassung des RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
+33)
+§ 26 Abs. 3 beigefügt durch RRB vom 29. 4. 2014 (wirksam seit 1. 7. 2014).
 30)
+31)
+32)
 
 14
 
 Krankenversicherung: Verordnung
 
-§ 27.
+§ 26a. 34)
 
 834.410
+
+Meldungen der Krankenversicherer
+
+Die im Kanton Basel-Stadt tätigen Krankenversicherer erteilen dem
+Amt für Sozialbeiträge auf Anfrage Auskunft über das Versicherungsverhältnis nach KVG einzelner Personen zwecks Kontrolle der Krankenversicherungsbeiträge und Nachweis des Versicherungsverhältnisses.
+2
+Einmal jährlich, jeweils per 31. März melden die Krankenversicherer
+dem Amt für Sozialbeiträge auf Anfrage die Personendaten nach
+Art. 105g KVV aller ihrer im Kanton Basel-Stadt versicherten Personen. Die Meldungen dienen dem Abgleich der Datenbestände und
+der Überprüfung der Einhaltung der Versicherungspflicht.
+3
+Die Meldungen gemäss Abs. 1 und Abs. 2 erfolgen mittels einheitlichem Datenaustausch gemäss Verordnung des EDI über den Datenaustausch für die Prämienverbilligung (VDPV-EDI).
+1
+
+§ 27.
 
 Auszahlungsmodus
 
 Im jeweils laufenden Kalenderjahr leistet das Amt für Sozialbeiträge
 an Krankenversicherer mit Versicherten, die Anspruch auf Beiträge
 an ihre Krankenversicherungsprämien haben, bis Ende Juni für das
-laufende Kalenderjahr eine Akontozahlung. Die Höhe dieser Akontozahlung bestimmt sich nach einer Hochrechnung gestützt auf die
-Zahlen des laufenden Jahres.
+laufende Kalenderjahr eine Akontozahlung. Die Höhe dieser Akontozahlung bestimmt sich nach einer Hochrechnung gestützt auf die Zahlen des laufenden Jahres.
 2
 Nach Ablauf des Kalenderjahres stellen Krankenversicherer gemäss
 Abs. 1 dem Amt für Sozialbeiträge die Differenz zwischen der reduzierten Krankenversicherungsprämie und der für die obligatorische
@@ -964,10 +989,21 @@ von entsprechenden Beiträgen verfügen, wenn die betroffenen Krankenversicherer
 Ungerechtfertigt ausbezahlte Beiträge können vom Amt für Sozialbeiträge jederzeit zurückgefordert werden.
 1
 
+34)
+
+§ 26a in der Fassung des RRB vom 29. 4. 2014 (wirksam seit 1. 7. 2014).
+
+15
+
+834.410
+
+Kranken- und Unfallversicherung
+
 VII. Vollzug
 § 28.
 Das Gesundheitsdepartement und das Departement für Wirtschaft,
-Soziales und Umwelt (Amt für Sozialbeiträge) werden mit dem Vollzug beauftragt.
+Soziales und Umwelt (Amt für Sozialbeiträge) werden mit dem
+Vollzug beauftragt.
 1
 
 VIII. Übergangs- und Schlussbestimmungen
@@ -975,7 +1011,7 @@ VIII. Übergangs- und Schlussbestimmungen
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung über die Krankenversicherung im Kanton BaselStadt (KVO) vom 7. November 1995 wird aufgehoben.
+Die Verordnung über die Krankenversicherung im Kanton Basel-Stadt (KVO) vom 7. November 1995 wird aufgehoben.
 1
 
 § 30.
@@ -983,27 +1019,22 @@ Die Verordnung über die Krankenversicherung im Kanton BaselStadt (KVO) vom 7. N
 Änderung bisherigen Rechts
 
 Die Verordnung zum Gesetz betreffend die öffentliche Zahnpflege
-(Zahnpflegeverordnung) vom 30. Oktober 2001 33) wird wie folgt geändert: 34)
+(Zahnpflegeverordnung) vom 30. Oktober 2001 35) wird wie folgt geändert: 36)
 1
 
-33)
-34)
-
-SG 328.210.
-Die Änderungen werden hier nicht abgedruckt.
-
-15
-
-834.410
 § 31.
-
-Kranken- und Unfallversicherung
 
 Wirksamkeit
 
 Diese Verordnung ist zu publizieren. Sie wird auf den 1. Januar 2009
 wirksam.
 1
+
+35)
+36)
+
+SG 328.210.
+Die Änderungen werden hier nicht abgedruckt.
 
 16
 
