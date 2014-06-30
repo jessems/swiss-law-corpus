@@ -1,80 +1,112 @@
 ---
 jurisdiction: "LU"
 number: "203"
-title: "Verordnung über die Adoption"
+title: "Kantonale Verordnung über die Adoption"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/56101/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/56105/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10564"
 format: "pdf"
 ---
 
 Nr. 203
-Verordnung
+Kantonale Verordnung
 über die Adoption
-vom 25. September 2001* (Stand 1. Januar 2013)
+vom 18. März 2014 (Stand 1. Juli 2014)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 8 Absatz 3 und 98 Absatz 2c des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000 1,
-auf Antrag des Justiz-, Gemeinde- und Kulturdepartementes,
+gestützt auf die §§ 5 Unterabsatz d und 98 Absatz 2c des Einführungsgesetzes zum
+Schweizerischen Zivilgesetzbuch vom 20. November 20001,
+auf Antrag des Justiz- und Sicherheitsdepartementes,
 beschliesst:
 
-I. Adoption
-§ 12
+§ 1
 
-Örtliche Zuständigkeit
+Zuständigkeit
+Das Justiz- und Sicherheitsdepartement ist zuständig für Entscheide über Adoptionen
+und für Auskünfte über die Personalien der leiblichen Eltern gemäss Artikel 268c des
+Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 2.
+1
 
-Die Regierungsstatthalterin oder der Regierungsstatthalter am Wohnsitz der gesuchstellenden Personen ist zuständig für Entscheide über Adoptionen und für Auskünfte über
-die Personalien der leiblichen Eltern gemäss Artikel 268c des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 3.
-
-§ 24
+§ 2
 
 Abklärung des Sachverhalts
-
+Das Justiz- und Sicherheitsdepartement zieht für die Abklärungen die Gemeinde, in
+welcher die gesuchstellenden Personen Wohnsitz haben, oder geeignete Fachpersonen
+bei.
 1
 
-Die Regierungsstatthalterin oder der Regierungsstatthalter zieht für die Abklärungen
-die Gemeinde, in welcher die gesuchstellenden Personen Wohnsitz haben, oder geeignete Fachpersonen bei.
-
-* G 2001 446
-1
-SRL Nr. 200
 2
-Fassung gemäss Änderung vom 2. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 377).
+
+Die Gemeinde erstattet über das Ergebnis der Abklärungen Bericht und stellt einen Antrag zuhanden des Departementes. Sie wird für ihre Mitarbeit angemessen entschädigt,
+sofern die Entschädigung den gesuchstellenden Personen auferlegt werden kann.
+
+§ 3
+1
+
+1
+2
 3
+
+*
+
+Aufhebung eines Erlasses
+
+Die Verordnung über die Adoption vom 25. September 20013 wird aufgehoben.
+
+SRL Nr. 200
 SR 210
-4
-Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 353).
+G 2001 446 (SRL Nr. 203)
+Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+
+G 2014 176
 
 2
 
 Nr. 203
 
-2
+§ 4
+1
 
-Die Gemeinde erstattet über das Ergebnis der Abklärungen Bericht und stellt einen Antrag zuhanden der Regierungsstatthalterin oder des Regierungsstatthalters. Sie wird für
-ihre Mitarbeit angemessen entschädigt, sofern die Entschädigung den gesuchstellenden
-Personen auferlegt werden kann.
-
-II. Schlussbestimmungen
-§3
-
-Aufhebung eines Erlasses
-
-Die Verordnung über die Adoption vom 15. Januar 1973 5 wird aufgehoben.
-
-§4
 Inkrafttreten
-Die Verordnung tritt unter Vorbehalt der Genehmigung durch den Bund 6 am 1. Januar
-2002 in Kraft. Sie ist zu veröffentlichen.
+Die Verordnung tritt am 1. Juli 2014 in Kraft. Sie ist zu veröffentlichen.
 
-Luzern, 25. September 2001
-Im Namen des Regierungsrates
-Der Schultheiss: Anton Schwingruber
-Der Staatsschreiber: Viktor Baumeler
+Nr. 203
 
-5
-6
+3
 
-V XVIII 599 (SRL Nr. 201)
-Vom Bund genehmigt am 4. Dezember 2001.
+Änderungstabelle - nach Paragraf
+Element
+Erlass
+
+Beschlussdatum
+18.03.2014
+
+Inkrafttreten
+01.07.2014
+
+Änderung
+Erstfassung
+
+Fundstelle G
+G 2014 176
+
+4
+
+Nr. 203
+
+Änderungstabelle - nach Beschlussdatum
+Beschlussdatum
+18.03.2014
+
+Inkrafttreten
+01.07.2014
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+Fundstelle G
+G 2014 176
