@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "161.1"
 title: "Verordnung über die politischen Rechte"
 lang: "de"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/123714/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/123718/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22254"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ c. weitere Personen mit politischem Wohnsitz in der Gemeinde, die
 gemäss dem Recht der anerkannten kirchlichen Körperschaften
 stimm- und wahlberechtigt sind.
 
-1. 4. 13 - 80
+1. 7. 14 - 85
 
 1
 
@@ -132,7 +132,7 @@ Stimmabgabe
 den Bestimmungen dieser Verordnung abgewichen werden.
 2 Der Regierungsrat regelt das Erforderliche.
 
-1. 4. 13 - 80
+1. 7. 14 - 85
 
 3
 
@@ -223,7 +223,7 @@ gemäss § 15 Abs. 3 GPR täglich im Urnenrapport fest, wie viele Stimmrechtsaus
 2 Die Stimmrechtsausweise werden sicher verwahrt und zusammen
 mit dem Urnenrapport dem Wahlbüro übergeben.
 
-1. 4. 13 - 80
+1. 7. 14 - 85
 
 5
 
@@ -351,7 +351,7 @@ a. die Vorgeschlagenen wahlfähig sind und die Angaben gemäss § 24
 Abs. 1 lit. a, b, d und e mit jenen im Stimmregister übereinstimmen,
 b. die Unterzeichnenden stimmberechtigt sind.
 
-1. 4. 13 - 80
+1. 7. 14 - 85
 
 7
 
@@ -442,7 +442,7 @@ Wahl- oder Abstimmungstag einen neuen Stimmrechtsausweis zu.
 2 Der Stimmrechtsausweis enthält folgende Angaben:
 a. Name, Vorname, Geschlecht, Geburtsjahr, Adresse,
 b. Stimmkreis,
-1. 4. 13 - 80
+1. 7. 14 - 85
 
 9
 
@@ -522,7 +522,7 @@ es in die Urne.
 unterschriebenen Stimmrechtsausweise sowie der in die Urne gelegten
 Antwortkuverts fest.
 
-1. 4. 13 - 80
+1. 7. 14 - 85
 
 11
 
@@ -626,7 +626,7 @@ a. die Zahl der Stimmberechtigten; Auslandschweizerinnen und
 Auslandschweizer werden separat ausgewiesen,
 12
 
-1. 4. 13 - 80
+1. 7. 14 - 85
 
 13
 
@@ -705,7 +705,7 @@ Mehrs.
 § 47 dieser Verordnung und die Ergebnisse der Wahl oder Abstimmung (§ 80 GPR) in einem einzigen Protokoll festgehalten werden.
 2 Es gelten die Formvorschriften von § 74 Abs. 2 GPR.
 
-1. 4. 13 - 80
+1. 7. 14 - 85
 
 15
 
@@ -803,7 +803,7 @@ d. die Namen der gewählten Mitglieder des Kantonsrates.
 10. Weitere Wahlen
 § 59.14
 
-1. 4. 13 - 80
+1. 7. 14 - 85
 
 17
 
@@ -895,7 +895,7 @@ tion teilt der Staatskanzlei mit, welche Form die Initiative aufweist
 (Art. 25 Abs. 1 KV2).
 2 Die Direktion der Justiz und des Innern teilt der Staatskanzlei die
 Einreichung der Unterschriftenlisten für eine Volksinitiative mit.
-1. 4. 13 - 80
+1. 7. 14 - 85
 
 19
 
@@ -955,6 +955,17 @@ Inkrafttreten
 
 § 71.13
 
+Übergangsbestimmungen zur Änderung vom 16. April 2014
+(OS 69, 273)17
+1
+
+Die Gemeinden übergeben der Stadt Zürich die Daten und Akten, die zur Führung des zentralen Stimmregisters für Auslandschweizerinnen und Auslandschweizer notwendig sind, gemäss Anweisungen
+des Statistischen Amtes.
+2 Die Gemeinden leiten Meldungen und andere Eingaben zum
+Stimmrecht von Auslandschweizerinnen und Auslandschweizern, die
+nach der Einführung des zentralen Stimmregisters bei ihnen eintreffen, unverzüglich an die Stadt Zürich weiter.
+3 Für die Teilnahme der Auslandschweizerinnen und Auslandschweizer am Urnengang vom 28. September 2014 gelten die bisherigen Regelungen und Zuständigkeiten.
+
 1
 
 OS 59, 313. Vom Bund genehmigt am 24. November 2004.
@@ -966,7 +977,19 @@ LS 101.
 7 SR 161.51.
 8 SR 210.
 9 SR 311.0.
-10 Eingefügt durch RRB vom 15. August 2007 (OS 62, 344; ABl 2007, 1469). In
+2
+
+1. 7. 14 - 85
+
+21
+
+161.1
+
+10
+
+Verordnung über die politischen Rechte (VPR)
+
+Eingefügt durch RRB vom 15. August 2007 (OS 62, 344; ABl 2007, 1469). In
 Kraft seit 1. Oktober 2007.
 11 Eingefügt durch RRB vom 9. Dezember 2009 (OS 64, 883; ABl 2009, 2463).
 In Kraft seit 1. Januar 2010.
@@ -980,8 +1003,7 @@ In Kraft seit 1. Januar 2011.
 In Kraft seit 1. Januar 2013.
 16 Fassung gemäss RRB vom 30. Januar 2013 (OS 68, 136; ABl 2013-02-08). In
 Kraft seit 1. Mai 2013.
-2
+17 Eingefügt durch RRB vom 16. April 2014 (OS 69, 273; ABl 2014-04-25). In
+Kraft seit 1. Juli 2014.
 
-1. 4. 13 - 80
-
-21
+22
