@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/490"
 title: "Verordnung vom 27. Oktober 1999 über die Gebühren im Zivilstandswesen (ZStGV)"
 short: "ZStGV"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20140101-de-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20140701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20140701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 172.042.110
 
 (ZStGV)
-vom 27. Oktober 1999 (Stand am 1. Januar 2014)
+vom 27. Oktober 1999 (Stand am 1. Juli 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 48 Absatz 4 des Zivilgesetzbuches1 (ZGB),2
@@ -108,8 +108,7 @@ Anwendbare Gebührensätze
 
 a.
 
-im Anhang 1 für Leistungen, die hauptsächlich in der Zuständigkeit der
-Zivilstandsbeamtinnen und -beamten liegen;
+im Anhang 1 für Leistungen, die hauptsächlich in der Zuständigkeit der Zivilstandsbeamtinnen und -beamten liegen;
 
 b.
 
@@ -170,7 +169,7 @@ Eingefügt durch Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6451).
 Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3037).
 
-Gebühren im Zivilstandswesen
+Gebühren im Zivilstandswesen. V
 
 1.
 2.
@@ -178,8 +177,7 @@ Gebühren im Zivilstandswesen
 
 172.042.110
 
-die Dienstleistung zwischen 18 Uhr und 7 Uhr, am Sonntag oder an
-einem allgemeinen Feiertag erbracht werden muss,
+die Dienstleistung zwischen 18 Uhr und 7 Uhr, am Sonntag oder an einem allgemeinen Feiertag erbracht werden muss,
 die Dienstleistung einen ausserordentlichen Arbeitsaufwand erfordert,
 oder
 die Trauung oder die Begründung der eingetragenen Partnerschaft am
@@ -205,8 +203,7 @@ b.
 
 Reise- und Transportkosten;
 
-c.11 Kosten anderer Behörden oder Dritter, insbesondere für Bewilligungen,
-Abklärungen, Gutachten, Auskünfte, Übersetzungen und das Dolmetschen;
+c.11 Kosten anderer Behörden oder Dritter, insbesondere für Bewilligungen, Abklärungen, Gutachten, Auskünfte, Übersetzungen und das Dolmetschen;
 d.
 
 Kosten für die Beschaffung von notwendigen Informationen und Dokumenten;
@@ -319,7 +316,7 @@ Kraft seit 1.Jan. 2001 (AS 2000 3068).
 Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3037).
 Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3037).
 
-Gebühren im Zivilstandswesen
+Gebühren im Zivilstandswesen. V
 
 172.042.110
 
@@ -331,13 +328,9 @@ c.
 
 für einfache Auskünfte, kleinere Verrichtungen und Ombudsbriefe.
 
-2 Auslagen,
+2 Auslagen, die im Zusammenhang mit einer Dienstleistung oder Tätigkeit im öf-
 
-die im Zusammenhang mit einer Dienstleistung oder Tätigkeit im
-öffentlichen Interesse entstehen, trägt das Zivilstandsamt, wenn sie keiner nach
-Artikel 2 Absatz 1 gebührenpflichtigen Person angelastet werden können oder
-uneinbringlich sind.
-
+fentlichen Interesse entstehen, trägt das Zivilstandsamt, wenn sie keiner nach Artikel 2 Absatz 1 gebührenpflichtigen Person angelastet werden können oder uneinbringlich sind.
 3 Können die Auslagen für die Nachführung des Personenstandsregisters niemandem
 
 angelastet werden, so trägt sie das für die Beurkundung zuständige Zivilstandsamt.
@@ -457,15 +450,17 @@ Familienschein:
 10
 
 26
+
 27
 
 6
 
-Fassung gemäss Ziff. II der V vom 4. Juni 2010 (AS 2010 3037). Bereinigt gemäss Ziff.
-II der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2014 (AS 2012 6451).
+Fassung gemäss Ziff. II der V vom 4. Juni 2010 (AS 2010 3037). Bereinigt gemäss
+Ziff. II der V vom 7. Nov. 2012 (AS 2012 6451) und Ziff. I der V vom 14. Mai 2014, in
+Kraft seit 1. Juli 2014 (AS 2014 1325).
 SR 211.112.2
 
-Gebühren im Zivilstandswesen
+Gebühren im Zivilstandswesen. V
 
 172.042.110
 
@@ -607,6 +602,15 @@ Vertreters (Art. 11 Abs. 4 ZStV)
 
 30
 
+Erklärung über die gemeinsame elterliche Sorge (Art. 11b ZStV)
+
+30
+
+5.2
+5.3
+
+Für die Beratung ist die Kindesschutzbehörde zuständig
+(Art. 298a Abs. 3 ZGB)
 6.
 
 Erklärung über die Erfüllung der Voraussetzungen für die
@@ -625,8 +629,6 @@ bei einem mitwirkenden Zivilstandsamt (Art. 75h Abs. 1 ZStV)
 Erklärung betreffend nicht streitige Angaben über den Personenstand (Art. 41 ZGB; Art. 17 Abs. 1 ZStV), pro halbe Stunde
 
 75
-
-5.2
 
 8.
 III.
@@ -647,19 +649,17 @@ Erfüllung der Voraussetzungen (Art. 98 Abs. 3 ZGB; Art. 65
 Abs. 1 ZStV) sowie der Erklärung über die Namensführung
 (Art. 12 oder 14 Abs. 1 ZStV) und Mitteilung über den Abschluss
 (Art. 67 Abs. 2 ZStV) des Verfahrens:
-– wenn beide Erklärungen über die Erfüllung der Voraussetzungen vom Zivilstandsamt entgegengenommen werden, bei dem
-das Gesuch eingereicht wird
 
 8
 
-150
-
-Gebühren im Zivilstandswesen
+Gebühren im Zivilstandswesen. V
 
 172.042.110
 
 Fr.
 
+– wenn beide Erklärungen über die Erfüllung der Voraussetzungen vom Zivilstandsamt entgegengenommen werden, bei dem
+das Gesuch eingereicht wird
 – wenn eine der beiden Erklärungen über die Erfüllung der
 Voraussetzungen eingereicht wird (Art. 69 Abs. 1 oder 2
 ZStV)
@@ -667,6 +667,11 @@ ZStV)
 werden (Art. 69 Abs. 2 ZStV)
 9.2
 
+9.3
+
+9.4
+
+150
 125
 100
 
@@ -687,19 +692,18 @@ werden (Art. 75h Abs. 2 ZStV)
 
 100
 
-9.3
-
 Prüfung des Gesuches um Abkürzung der nach Artikel 100
 Absatz 2 ZGB vorgesehenen Frist und unverzügliche Durchführung der Trauung (Nottrauung)
 
 75
 
-9.4
-
 Zustimmung der gesetzlichen Vertreterin oder des gesetzlichen
 Vertreters (Art. 64 Abs. 2 und 75c Abs. 2 ZStV)
 
 30
+
+150
+125
 
 10.
 
@@ -724,15 +728,11 @@ Ermächtigung zur Begründung der eingetragenen Partnerschaft
 
 30
 
-10.4
-
 Annullierung der Trauung oder der Beurkundung der eingetragenen Partnerschaft oder Verschiebung des Datums durch die
 Verlobten oder die Partnerinnen oder Partner weniger als zwei
 Arbeitstage vor dem vereinbarten Termin
 
 100
-
-11.
 
 Trauung oder Begründung der eingetragenen Partnerschaft
 (Art. 70 Abs. 1 und 75i Abs. 1 ZStV):
@@ -740,8 +740,9 @@ Trauung oder Begründung der eingetragenen Partnerschaft
 
 75
 
-150
-125
+10.4
+
+11.
 
 9
 
@@ -835,7 +836,7 @@ wenn das Gesuch des betroffenen Paares wegen Rechtsmissbrauchs abgewiesen wird, 
 
 10
 
-Gebühren im Zivilstandswesen
+Gebühren im Zivilstandswesen. V
 
 172.042.110
 
@@ -895,12 +896,11 @@ Anhang 228
 
 Dienstleistungen der kantonalen Aufsichtsbehörden im
 Zivilstandswesen
-Die Verfügung über die Anerkennung einer ausländischen Entscheidung oder
-Urkunde über den Zivilstand gemäss Artikel 32 Absatz 1 des Bundesgesetzes vom
-18. Dezember 198729 über das Internationale Privatrecht (IPRG; Art. 45 Abs. 2
-Ziff. 4 ZGB; Art. 23 Abs. 1–2 ZStV30) und die Gutheissung der Beschwerde gegen
-die Verfügung einer Zivilstandsbeamtin oder eines Zivilstandsbeamten (Art. 90
-Abs. 1 ZStV) sind gebührenfrei.
+Die Verfügung über die Anerkennung einer ausländischen Entscheidung oder Urkunde über den Zivilstand gemäss Artikel 32 Absatz 1 des Bundesgesetzes vom 18.
+Dezember 198729 über das Internationale Privatrecht (IPRG; Art. 45 Abs. 2 Ziff. 4
+ZGB; Art. 23 Abs. 1–2 ZStV30) und die Gutheissung der Beschwerde gegen die
+Verfügung einer Zivilstandsbeamtin oder eines Zivilstandsbeamten (Art. 90 Abs. 1
+ZStV) sind gebührenfrei.
 Fr.
 
 I.
@@ -975,7 +975,7 @@ Fassung gemäss Ziff. II der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
 SR 291
 SR 211.112.2
 
-Gebühren im Zivilstandswesen
+Gebühren im Zivilstandswesen. V
 
 172.042.110
 
@@ -1082,7 +1082,7 @@ SR 211.112.2
 
 75
 
-Gebühren im Zivilstandswesen
+Gebühren im Zivilstandswesen. V
 
 172.042.110
 
@@ -1245,7 +1245,7 @@ den nötigen Abklärungen, pro halbe Stunde
 
 172.042.110
 
-Gebühren im Zivilstandswesen
+Gebühren im Zivilstandswesen. V
 
 Anhang 433
 (Art. 4 Bst. d)
