@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "730.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/126979/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/126982/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22687"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ tersteht der Genehmigung durch den Kantonsrat.
 
 a. Zuständigkeit
 
-1. 7. 13 - 81
+1. 7. 14 - 85
 
 1
 
@@ -143,7 +143,7 @@ tigkeiten betreffend das Anschlussrecht gemäss § 8 c Abs. 1 und 3.
 2 Der Regierungsrat entscheidet über Rekurse betreffend diejenigen Anteile im Elektrizitätstarif, die Abgaben und Leistungen an das
 Gemeinwesen darstellen.
 
-1. 7. 13 - 81
+1. 7. 14 - 85
 
 3
 
@@ -223,7 +223,7 @@ kann.
 Leistungsgrösse kann mit der Auflage zur Erstellung einer Wärme- Wärmekraftkopplungskraftkopplungsanlage verbunden werden.
 anlagen
 
-1. 7. 13 - 81
+1. 7. 14 - 85
 
 5
 
@@ -254,9 +254,9 @@ der Kantone
 
 Rechtsschutz
 
-§ 14. Streitigkeiten über die Anwendung der §§ 9, 11, 12 und 13
-werden gemäss § 329 des Planungs- und Baugesetzes2 in erster Instanz
-durch das Baurekursgericht18, in zweiter Instanz durch das Verwaltungsgericht entschieden.
+§ 14.25 1 Streitigkeiten über die Anwendung der §§ 9–13 a werden
+in erster Instanz durch das Baurekursgericht entschieden.
+2 Ausgenommen sind Akte des Regierungsrates.
 
 2. Förderung7
 Gemeinden9
@@ -307,7 +307,7 @@ sowie Inhaberinnen und Inhaber von Einzelfirmen haften solidarisch
 für Bussen und Kosten, die ihren Organen oder Hilfspersonen auferlegt werden. Im Verfahren stehen ihnen die gleichen Rechte wie den
 Beschuldigten zu.
 
-1. 7. 13 - 81
+1. 7. 14 - 85
 
 7
 
@@ -335,6 +335,13 @@ Energiegesetzes keine Anwendung.
 3. Bestehende lüftungstechnische Anlagen sind spätestens fünf Jahre
 nach Inkrafttreten dieser Gesetzesänderung mit Wärmerückgewinnungseinrichtungen auszurüsten, soweit dies im Einzelfall wirtschaftlich ist.
 
+Übergangsbestimmung zur Änderung vom 28. Oktober 2013
+(OS 69, 262)
+Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hängigen Rechtsmittel bestimmt sich nach bisherigem Recht.
+Die bisherigen Zuständigkeiten gelten auch dann, wenn die Rechtsmittelfrist vor dem Inkrafttreten des neuen Rechts zu laufen begonnen
+hat, aber erst nachher endet. Im Übrigen findet das neue Recht auf
+hängige Verfahren Anwendung.
+
 1
 
 OS 48, 757.
@@ -343,7 +350,17 @@ LS 700.1.
 4 Aufgehoben per 1. Januar 1999.
 5 Text siehe OS 48, 757.
 6 In Kraft gesetzt auf 1. Juli 1986 (OS 49, 589).
-7 Eingefügt durch G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Januar 1996
+2
+
+8
+
+Energiegesetz (EnerG)
+
+730.1
+
+7
+
+Eingefügt durch G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Januar 1996
 (OS 53, 302).
 8 Fassung gemäss G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Januar 1996
 (OS 53, 302).
@@ -355,17 +372,7 @@ LS 700.1.
 1997 (OS 54, 120).
 12 Aufgehoben durch G vom 2. Juli 2001 (OS 57, 51). In Kraft seit 1. Mai 2002
 (OS 57, 157).
-2
-
-8
-
-Energiegesetz (EnerG)
-
-730.1
-
-13
-
-Fassung gemäss G vom 26. August 2002 (OS 57, 350). In Kraft seit 1. Juni 2003
+13 Fassung gemäss G vom 26. August 2002 (OS 57, 350). In Kraft seit 1. Juni 2003
 (OS 58, 115).
 14 Fassung gemäss G über selbstständige Gemeindeanstalten vom 25. Oktober
 2004 (OS 60, 71). In Kraft seit 1. April 2005 (OS 60, 73).
@@ -390,6 +397,8 @@ Kraft seit 1. März 2011.
 1. Juni 2013.
 24 Aufgehoben durch G vom 11. Juli 2011 (OS 68, 178; ABl 2010, 371). In Kraft
 seit 1. Juni 2013.
-1. 7. 13 - 81
+25 Fassung gemäss Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262;
+ABl 2011, 1119). In Kraft seit 1. Juli 2014.
+1. 7. 14 - 85
 
 9
