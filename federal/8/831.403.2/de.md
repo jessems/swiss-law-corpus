@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/459"
 title: "Verordnung vom 22. Juni 2011 über die Anlagestiftungen (ASV)"
 short: "ASV"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/459/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-459-20120101-de-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/459/20140701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-459-20140701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 831.403.2
 
 (ASV)
-vom 10. und 22. Juni 2011 (Stand am 1. Januar 2012)
+vom 10. und 22. Juni 2011 (Stand am 1. Juli 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 53k des Bundesgesetzes vom 25. Juni 19821 über
@@ -255,7 +255,9 @@ Schweiz als Schätzungsexperten oder -expertinnen.
 
 anlagen im Ausland müssen durch eine Person nach Absatz 1 auf die korrekte Anwendung der im Reglement vorgeschriebenen Bewertungsgrundsätze hin geprüft
 werden, und das Ergebnis des ausländischen Gutachtens muss ihr plausibel erscheinen.
+3 Sämtliche Experten und Expertinnen müssen die erforderliche Qualifikation auf-
 
+weisen und unabhängig sein.
 5
 6
 
@@ -267,10 +269,6 @@ SR 951.311
 831.403.2
 
 Anlagestiftungen
-
-3 Sämtliche Experten und Expertinnen müssen die erforderliche Qualifikation auf-
-
-weisen und unabhängig sein.
 
 6. Abschnitt: Depotbank
 (Art. 53k Bst. c und d BVG)
@@ -300,8 +298,6 @@ Aufsichtsbehörde kann unberücksichtigte Sachbereiche regelungspflichtig
 erklären und festlegen, dass sie zwingend in den Statuten oder im Stiftungsreglement zu regeln sind. Sie kann Stiftungen anhalten, zur Rechtssicherheit oder Transparenz Korrekturen ihrer Regelung vorzunehmen.
 
 3 Die Statuten können die Regelung folgender Bereiche dem Stiftungsrat übertragen:
-
-7
 
 a.
 
@@ -336,18 +332,20 @@ h.
 
 Bildung und Aufhebung von Anlagegruppen (Art. 43).
 
+4 Der Stiftungsrat hält seine Regelung in einem Spezialreglement fest. Er kann die
+
+Regelungsbefugnis nicht weiter delegieren.
+
+7
+
 SR 952.0
 
 5
 
 831.403.2
+Art. 14
 
 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
-
-4 Der Stiftungsrat hält seine Regelung in einem Spezialreglement fest. Er kann die
-
-Regelungsbefugnis nicht weiter delegieren.
-Art. 14
 
 Anlage des Anlagevermögens
 (Art. 53k Bst. c und d BVG)
@@ -407,6 +405,7 @@ auf eine Vorprüfung verzichtet.
 4 Anlagegruppen nach Absatz 1 Buchstabe c dürfen erst nach Abschluss des Vorprü-
 
 fungsverfahrens gebildet werden.
+
 6
 
 831.403.2
@@ -687,10 +686,29 @@ erstellt worden sind, sowie aneinandergrenzende Parzellen gelten als ein einzige
 Grundstück.
 5 Die Belehnung von Grundstücken ist zulässig. Die Belehnungsquote darf jedoch
 
-im Durchschnitt aller Grundstücke, die von einer Anlagegruppe direkt, über Tochtergesellschaften nach Artikel 33 oder in kollektiven Anlagen gehalten werden,
-50 Prozent des Verkehrswerts der Grundstücke nicht überschreiten. Der Wert der
-kollektiven Anlagen, die eine Belehnungsquote von 50 Prozent überschreiten, darf
-höchstens 20 Prozent des Vermögens der Anlagegruppe betragen.
+im Durchschnitt aller Grundstücke, die von einer Anlagegruppe direkt, über Tochtergesellschaften nach Artikel 33 oder in kollektiven Anlagen gehalten werden, ein
+Drittel des Verkehrswerts der Grundstücke nicht überschreiten.11
+6 Die
+
+Belehnungsquote kann ausnahmsweise und vorübergehend auf 50 Prozent
+erhöht werden, wenn dies:
+a.
+
+im Reglement oder in publizierten Spezialreglementen vorgesehen ist;
+
+b.
+
+zur Wahrung der Liquidität erforderlich ist; und
+
+c.
+
+im Interesse der Anlegerinnen und Anleger liegt.12
+
+7 Der
+
+Wert der kollektiven Anlagen, die eine Belehnungsquote von 50 Prozent
+überschreiten, darf höchstens 20 Prozent des Vermögens der Anlagegruppe betragen.13
+
 Art. 28
 
 Anlagegruppen im Bereich alternativer Anlagen
@@ -722,6 +740,24 @@ namentlich Managed Accounts.
 
 zeit verteilt, sind nur zulässig, sofern sie auf eine bestimmte Zeitdauer angelegt und
 geschlossen sind.
+
+11
+12
+13
+
+Fassung gemäss Ziff. II der V vom 6. Juni 2014, in Kraft seit 1. Juli 2014
+(AS 2014 1585).
+Eingefügt durch Ziff. II der V vom 6. Juni 2014, in Kraft seit 1. Juli 2014
+(AS 2014 1585).
+Eingefügt durch Ziff. II der V vom 6. Juni 2014, in Kraft seit 1. Juli 2014
+(AS 2014 1585).
+
+11
+
+831.403.2
+
+Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+
 4 Zielfonds
 
 einer Anlagegruppe im Hedge-Funds-Bereich oder im InfrastrukturBereich können Fremdkapital aufnehmen, sofern sie keine Dachfonds sind. Bei
@@ -745,12 +781,7 @@ b.
 
 Aktien sind angemessen nach Branchen und Regionen zu verteilen;
 
-11
-
-831.403.2
 c.
-
-Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
 Immobilienanlagen sind angemessen nach Regionen und Nutzungsarten zu
 verteilen; sie können sich auf die Schweiz und Wohnliegenschaften beschränken.
@@ -780,7 +811,7 @@ Kollektive Anlagen
 
 1 Anlagevermögen darf nur in angemessen diversifizierten kollektiven Anlagen nach
 
-Artikel 56 Absatz 2 BVV 211 mit ausreichender Informations- und Auskunftspflicht
+Artikel 56 Absatz 2 BVV 214 mit ausreichender Informations- und Auskunftspflicht
 angelegt werden. Die Aufsichtsbehörde kann in begründeten Einzelfällen bei Anlagegruppen im Bereich alternativer Anlagen oder von Auslandimmobilien Abweichungen nach Artikel 26 Absatz 9 zulassen.
 2 Unzulässig sind kollektive Anlagen, die für die Anleger Nachschuss- oder Sicher-
 
@@ -788,6 +819,11 @@ stellungspflichten bedingen.
 3 Der Anteil einer kollektiven Anlage ist auf höchstens 20 Prozent des Vermögens
 
 der Anlagegruppe zu beschränken, sofern die kollektive Anlage nicht:
+
+14
+
+12
+
 a.
 
 der Aufsicht der FINMA untersteht oder von ihr in der Schweiz zum Vertrieb zugelassen ist;
@@ -795,6 +831,12 @@ der Aufsicht der FINMA untersteht oder von ihr in der Schweiz zum Vertrieb zugel
 b.
 
 von schweizerischen Anlagestiftungen aufgelegt wurde.
+
+SR 831.441.1
+
+831.403.2
+
+Anlagestiftungen
 
 4 Die Anlage in kollektiven Anlagen darf die Einhaltung der Anlagerichtlinien und
 
@@ -806,21 +848,9 @@ Effektenleihe und Pensionsgeschäfte
 
 1 Für die Effektenleihe und Pensionsgeschäfte gelten das Kollektivanlagengesetz
 
-vom 23. Juni 200612 und seine Ausführungsbestimmungen sinngemäss. Die Beschränkung nach Artikel 26 Absatz 4 ist nicht anwendbar.
+vom 23. Juni 200615 und seine Ausführungsbestimmungen sinngemäss. Die Beschränkung nach Artikel 26 Absatz 4 ist nicht anwendbar.
 2 Pensionsgeschäfte, bei denen eine Anlagestiftung als Pensionsgeberin handelt, sind
 unzulässig.
-
-11
-12
-
-12
-
-SR 831.441.1
-SR 951.31
-
-831.403.2
-
-Anlagestiftungen
 
 Art. 32
 
@@ -866,6 +896,17 @@ Regel höchstens 50 Prozent des Vermögens der Anlagegruppe betragen.
 4 Die Anlagegruppe oder ihre Holdinggesellschaften können ihren Tochtergesell-
 
 schaften Darlehen gewähren.
+
+15
+
+SR 951.31
+
+13
+
+831.403.2
+
+Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+
 5 Sie können für ihre Tochtergesellschaften Garantien abgeben oder Bürgschaften
 
 eingehen. Die Garantien und Bürgschaften dürfen gesamthaft entweder die Höhe der
@@ -881,12 +922,6 @@ Kapitalzusagen der Stiftung
 
 Kapitalzusagen der Stiftung müssen jederzeit durch verbindliche Kapitalzusagen
 von Anlegern oder durch liquide Mittel gedeckt sein.
-
-13
-
-831.403.2
-
-Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
 11. Abschnitt: Information und Auskunft
 Art. 35
@@ -941,6 +976,13 @@ gen.
 4 Ausser bei Immobilien-Anlagegruppen sind zusätzlich mindestens vierteljährlich
 
 die Kennzahlen nach Artikel 38 Absatz 7 zu veröffentlichen.
+
+14
+
+831.403.2
+
+Anlagestiftungen
+
 Art. 36
 
 Auskunft
@@ -961,13 +1003,6 @@ Publikationen und Prospektpflicht
 1 Publikationen müssen in geeigneter Form veröffentlicht werden. Die Aufsichts-
 
 behörde kann Auflagen machen.
-
-14
-
-831.403.2
-
-Anlagestiftungen
-
 2 Vor der Bildung von Anlagegruppen mit Immobilien, alternativen Anlagen oder
 
 hochverzinslichen Obligationen sowie in Fällen nach Artikel 21 Absatz 2 muss die
@@ -992,7 +1027,7 @@ Art. 38
 Allgemeine Bestimmungen
 (Art. 65a Abs. 5, 53k Bst. d und 71 Abs. 1 BVG)
 
-1 Für die Anlagestiftungen gilt Artikel 47 BVV 213 über die Ordnungsmässigkeit der
+1 Für die Anlagestiftungen gilt Artikel 47 BVV 216 über die Ordnungsmässigkeit der
 
 Buchführung und Rechnungslegung.
 2 Für das Stammvermögen und für die einzelnen Anlagegruppen ist gesondert Buch
@@ -1001,6 +1036,17 @@ zu führen.
 3 Die Aufsichtsbehörde kann zur Gliederung der Jahresrechnung weitere Vorgaben
 
 machen. In der Jahresrechnung sind die Vermögensrechnung und die Erfolgsrechnung sowie der Anhang als solche zu bezeichnen.
+
+16
+
+SR 831.441.1
+
+15
+
+831.403.2
+
+Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+
 4 Bei
 
 den Anlagegruppen sind die Veränderungen des Netto-Anlagevermögens
@@ -1018,16 +1064,6 @@ Vermögens am Stammvermögen oder an der Anlagegruppe im Anhang zu nennen.
 
 zu den Kosten, den Renditen und den Risiken aus. Die Aufsichtsbehörde gibt die
 massgeblichen Kennzahlen vor. Sie kann in begründeten Fällen von der Publikationspflicht absehen.
-13
-
-SR 831.441.1
-
-15
-
-831.403.2
-
-Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
-
 8 Die Aufsichtsbehörde kann einer Anlagestiftung im Interesse der Anleger, unab-
 
 hängig von den Vorgaben nach Artikel 47 BVV 2, zusätzliche Publikationsauflagen
@@ -1065,30 +1101,22 @@ Bewertung
 
 zuzüglich allfälliger Marchzinsen, vermindert um allfällige Verbindlichkeiten. Bei
 Immobilienanlagen werden die bei der Veräusserung der Grundstücke wahrscheinlich anfallenden Steuern abgezogen.
-2 Für die Bewertung von Aktiven und Passiven der Stiftungen ist Artikel 48 erster
-
-Satz BVV 214 anwendbar. Für die Bewertung der Anlagen kann die Aufsichtsbehörde Kriterien vorgeben sowie die Artikel 57 und 58 der KollektivanlagenverordnungFINMA vom 21. Dezember 200615 als massgeblich erklären.
-3 Bei Direktanlagen in Immobilien ist in den Stiftungssatzungen die Schätzungsme-
-
-thode vorzuschreiben. Bewertungen von Auslandimmobilien sind nach anerkannten
-internationalen Standards vorzunehmen. Die Stiftung lässt den Verkehrswert von
-Grundstücken einmal jährlich durch die Experten und Expertinnen nach Artikel 11
-schätzen. Ohne sichtbare wesentliche Änderungen kann dieser Wert für die Stichtage nach Absatz 6 übernommen werden. Artikel 93 Absätze 2 und 4 KKV16 gilt
-sinngemäss.
-14
-15
 16
-
-16
-
-SR 831.441.1
-SR 951.312
-SR 951.311
 
 831.403.2
 
 Anlagestiftungen
 
+2 Für die Bewertung von Aktiven und Passiven der Stiftungen ist Artikel 48 erster
+
+Satz BVV 217 anwendbar. Für die Bewertung der Anlagen kann die Aufsichtsbehörde Kriterien vorgeben sowie die Artikel 57 und 58 der KollektivanlagenverordnungFINMA vom 21. Dezember 200618 als massgeblich erklären.
+3 Bei Direktanlagen in Immobilien ist in den Stiftungssatzungen die Schätzungsme-
+
+thode vorzuschreiben. Bewertungen von Auslandimmobilien sind nach anerkannten
+internationalen Standards vorzunehmen. Die Stiftung lässt den Verkehrswert von
+Grundstücken einmal jährlich durch die Experten und Expertinnen nach Artikel 11
+schätzen. Ohne sichtbare wesentliche Änderungen kann dieser Wert für die Stichtage nach Absatz 6 übernommen werden. Artikel 93 Absätze 2 und 4 KKV19 gilt
+sinngemäss.
 4 Bei Sacheinlagen muss der Preis der Immobilie durch eine Person nach Artikel 11
 
 Absatz 1 nach der in den Satzungen vorgeschriebenen Schätzungsmethode bewertet
@@ -1111,7 +1139,7 @@ Aufhebung der Stiftung
 
 1 Die Aufhebung der Stiftung richtet sich nach den Artikeln 88 und 89 des Zivilge-
 
-setzbuchs17. Sie wird durch die Aufsichtsbehörde verfügt.
+setzbuchs20. Sie wird durch die Aufsichtsbehörde verfügt.
 2 Das Anlagevermögen wird bei der Liquidation den Anlegern entsprechend ihren
 
 Ansprüchen verteilt.
@@ -1120,7 +1148,23 @@ Ansprüchen verteilt.
 nach Abzug aller Verbindlichkeiten verbleibende Liquidationserlös des
 Stammvermögens wird an den im Zeitpunkt der letzten Anlegerversammlung bestehenden Anlegerkreis entsprechend dem Anteil der einzelnen Anleger am Anlagevermögen ausgeschüttet. Die Aufsichtsbehörde kann bei geringfügigen Beträgen
 eine anderweitige Verwendung zulassen.
+
+17
+18
+19
+20
+
+SR 831.441.1
+SR 951.312
+SR 951.311
+SR 210
+
+17
+
+831.403.2
 Art. 43
+
+Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
 Aufhebung von Anlagegruppen
 (Art. 53k Bst. c und d BVG)
@@ -1139,20 +1183,26 @@ Art. 44
 
 Bestehende Anlagestiftungen müssen ihre Stiftungssatzungen bis zum 31. Dezember
 2013 an diese Verordnung anpassen.
+Art. 44a21
 
-17
+Übergangsbestimmungen zur Änderung vom 6. Juni 2014
 
-SR 210
+1 Bestehende Anlagestiftungen müssen die Anlage des Vermögens sowie ihre Stif-
 
-17
+tungssatzungen bis zum 31. Dezember 2014 der Änderung vom 6. Juni 2014 dieser
+Verordnung anpassen.
+2 Die erstmalige Prüfung nach den neuen Bestimmungen erfolgt für das Rechnungs-
 
-831.403.2
+jahr 2015.
 Art. 45
-
-Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
+21
+
 18
+
+Eingefügt durch Ziff. II der V vom 6. Juni 2014, in Kraft seit 1. Juli 2014
+(AS 2014 1585).
