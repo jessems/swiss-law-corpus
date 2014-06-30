@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/747"
 title: "Ordinanza del 23 novembre 2005 concernente la macellazione e il controllo delle carni (OMCC)"
 short: "OMCC"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/747/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-747-20140101-it-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/747/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-747-20140701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la macellazione e il controllo delle carni
 817.190
 
 (OMCC)
-del 23 novembre 2005 (Stato 1° gennaio 2014)
+del 23 novembre 2005 (Stato 1° luglio 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 37 e 46 della legge del 9 ottobre 19921 sulle derrate alimentari,
@@ -144,7 +144,7 @@ RS 817.02
 Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 2009
 (RU 2008 5169).
 
-Macellazione e controllo delle carni
+Macellazione e controllo delle carni. O
 
 817.190
 
@@ -268,7 +268,7 @@ Nuovo testo giusta il n. II 1 dell’O del 16 mag. 2007, in vigore dal 1° lug. 
 (RU 2007 2711).
 Abrogati dal n. II 1 dell’O del 16 mag. 2007, con effetto dal 1° lug. 2007
 (RU 2007 2711).
-Abrogata dal n. II 1 dell’O del 16 mag. 2007, con effetto dal 1° lug. 2007
+Abrogato dal n. II 1 dell’O del 16 mag. 2007, con effetto dal 1° lug. 2007
 (RU 2007 2711).
 RS 817.02
 RS 916.401
@@ -278,7 +278,7 @@ Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente l
 il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
 pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
 
-Macellazione e controllo delle carni
+Macellazione e controllo delle carni. O
 
 817.190
 
@@ -433,7 +433,7 @@ il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio vete
 pubblico, in vigore dal 1° apr. 2007 (RU 2007 561). Di detta mod. é tenuto conto in tutto
 il presente testo.
 
-Macellazione e controllo delle carni
+Macellazione e controllo delle carni. O
 
 817.190
 
@@ -558,7 +558,7 @@ Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 200
 [RU 2004 3079, 2005 4199 all. 3 n. II 9, 2006 5217 all. n. 6, 2007 2711 n. II 2, 2008
 1189. RU 2011 2699 all. 8 n. I]. Vedi ora l’O del 25 mag. 2011 (RS 916.441.22).
 
-Macellazione e controllo delle carni
+Macellazione e controllo delle carni. O
 
 817.190
 
@@ -713,7 +713,7 @@ uso veterinario e gli altri trattamenti
 
 RS 817.02
 
-Macellazione e controllo delle carni
+Macellazione e controllo delle carni. O
 
 817.190
 
@@ -761,7 +761,7 @@ c.
 
 il numero di animali che si prevede di far macellare;
 
-d. ed e. …34
+d. ed e.34 …
 f.
 
 le dichiarazioni sanitarie obbligatorie.
@@ -875,7 +875,7 @@ RS 916.404.1
 Nuovo testo giusta il n. II 2 dell’all. 2 dell’O BDTA del 26 ott. 2011, in vigore dal
 1° gen. 2011 (RU 2011 5453).
 
-Macellazione e controllo delle carni
+Macellazione e controllo delle carni. O
 
 817.190
 
@@ -1017,7 +1017,7 @@ Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 2009
 (RU 2008 5169).
 
-Macellazione e controllo delle carni
+Macellazione e controllo delle carni. O
 
 Art. 30
 
@@ -1195,7 +1195,7 @@ macello.
 Introdotto dal n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4807).
 Introdotto dal n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4807).
 
-Macellazione e controllo delle carni
+Macellazione e controllo delle carni. O
 
 817.190
 
@@ -1337,7 +1337,7 @@ RS 916.401
 Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4807).
 
-Macellazione e controllo delle carni
+Macellazione e controllo delle carni. O
 
 i.
 
@@ -1462,7 +1462,7 @@ Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente l
 il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
 pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
 
-Macellazione e controllo delle carni
+Macellazione e controllo delle carni. O
 
 Art. 47
 
@@ -1629,7 +1629,7 @@ pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
 RS 817.0
 Abrogata dal n. I dell’O del 29 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 5169).
 
-Macellazione e controllo delle carni
+Macellazione e controllo delle carni. O
 
 817.190
 
@@ -1776,7 +1776,7 @@ Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente l
 il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
 pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
 
-Macellazione e controllo delle carni
+Macellazione e controllo delle carni. O
 
 Art. 57
 
@@ -1952,7 +1952,7 @@ Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente l
 il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
 pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
 
-Macellazione e controllo delle carni
+Macellazione e controllo delle carni. O
 
 Art. 60
 
@@ -2066,10 +2066,11 @@ e.
 
 le dichiarazioni sanitarie.
 
-4 Il veterinario dirigente presenta i dati all’Ufficio cantonale di veterinaria ai fini
+4 Il veterinario dirigente presenta i dati allʼUfficio veterinario cantonale ai fini della
 
-della registrazione nel sistema d’informazione centrale di cui all’articolo 65a
-dell’ordinanza del 27 giugno 199587 sulle epizoozie.88
+registrazione nel sistema dʼinformazione per i dati del servizio veterinario pubblico
+raccolti nell’ambito dellʼesecuzione (ASAN) di cui allʼordinanza 6 giugno 201487
+concernente i sistemi dʼinformazione per il servizio veterinario pubblico.88
 
 Capitolo 8: Emolumenti
 Art. 63
@@ -2079,10 +2080,6 @@ Emolumenti per il controllo degli animali da macello e delle carni
 1 I Cantoni stabiliscono gli emolumenti per il controllo degli animali da macello e
 
 delle carni. Questi sono calcolati in funzione del lavoro necessario per il controllo.
-2 Per il controllo nel macello l’emolumento per ogni animale da macello ammonta89
-
-a.90 Animali della specie bovina di almeno sei
-settimane
 
 84
 
@@ -2091,20 +2088,8 @@ settimane
 86
 87
 88
-89
-90
 
 28
-
-Franchi
-minimo
-
-Franchi
-massimo
-
-7.50
-
-12.—
 
 Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
 il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
@@ -2114,26 +2099,32 @@ il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio vete
 pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
 Nuovo testo giusta il n. II 1 dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007
 (RU 2007 2711).
-RS 916.401
-Introdotto dal n. 4 dell’all. all’O del 15 nov. 2006, in vigore dal 1° gen. 2009
-(RU 2006 5217, 2008 5587 cpv. 1 lett. b).
-Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 5169).
-Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 5169).
+RS 916.408
+Introdotto dal n. 4 dell’all. all’O del 15 nov. 2006 (RU 2006 5217). Nuovo testo giusta
+l’all. 3 n. II 6 all’O del 6 giu. 2014 concernente i sistemi dʼinformazione per il servizio
+veterinario pubblico, in vigore dal 1° lug. 2014 (RU 2014 1691).
 
 817.190
 
-Macellazione e controllo delle carni
+Macellazione e controllo delle carni. O
 
-b.91 Animali della specie bovina di età inferiore
-a sei settimane
-
+2 Per il controllo nel macello l’emolumento per ogni animale da macello ammonta
+a:89
 Franchi
 minimo
 
 Franchi
 massimo
+
+a.90 Animali della specie bovina di almeno sei
+settimane
+
+7.50
+
+12.—
+
+b.91 Animali della specie bovina di età inferiore
+a sei settimane
 
 3.—
 
@@ -2225,20 +2216,17 @@ essere prelevati emolumenti. Resta salvo l’articolo 45 capoverso 2 della legge
 5 I costi per l’esame trichinoscopico sono fatturati in aggiunta agli emolumenti per il
 
 controllo degli animali da macello e delle carni.
-Art. 64
 
-Altri emolumenti
-
-1 Gli emolumenti per i controlli, le prestazioni e le autorizzazioni giusta l’articolo 45
-
-capoverso 2 lettere b–e della legge del 9 ottobre 1992 sulle derrate alimentari sono
-calcolati in funzione del tempo impiegato. Le spese sono fatturate separatamente.
-2 I Cantoni stabiliscono la tariffa oraria.
-
+89
+90
 91
 92
 93
 
+Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5169).
+Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5169).
 Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 2009
 (RU 2008 5169).
 Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 2009
@@ -2248,8 +2236,17 @@ Introdotto dal n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 2009 (RU 2
 29
 
 817.190
+Art. 64
 
 Alimenti e oggetti d'uso e consumo
+
+Altri emolumenti
+
+1 Gli emolumenti per i controlli, le prestazioni e le autorizzazioni giusta l’articolo 45
+
+capoverso 2 lettere b–e della legge del 9 ottobre 1992 sulle derrate alimentari sono
+calcolati in funzione del tempo impiegato. Le spese sono fatturate separatamente.
+2 I Cantoni stabiliscono la tariffa oraria.
 
 Capitolo 9: Disposizioni finali
 Art. 65
@@ -2284,7 +2281,7 @@ capoverso 2 lettere a e b, 49 e 56 capoverso 2 entrano in vigore in un secondo t
 2004 3079 art. 43 cpv. 2 n.1 4057 all. 3 n. 2]
 Entrata in vigore: 1° gen. 2007 giusta l’O del 15 nov. 2006 (RU 2006 4809).
 
-Macellazione e controllo delle carni
+Macellazione e controllo delle carni. O
 
 817.190
 Allegato96
