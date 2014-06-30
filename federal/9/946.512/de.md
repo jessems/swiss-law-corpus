@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904"
 title: "Verordnung vom 17. Juni 1996 über das schweizerische Akkreditierungssystem und die Bezeichnung von Prüf-, Konformitätsbewertungs-, Anmelde- und Zulassungsstellen (Akkreditierungs- und Bezeichnungsverordnung, AkkBV)"
 short: "AkkBV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1904_1904_1904-20130101-de-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904/20140701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1904_1904_1904-20140701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 und die Bezeichnung von Prüf-, Konformitätsbewertungs-,
 Anmelde- und Zulassungsstellen
 (Akkreditierungs- und Bezeichnungsverordnung, AkkBV)
-vom 17. Juni 1996 (Stand am 1. Januar 2013)
+vom 17. Juni 1996 (Stand am 1. Juli 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8, 10, 15 und 16 des Bundesgesetzes vom 6. Oktober 19951
@@ -832,6 +832,11 @@ sich nach der vorliegenden Verordnung. Gesuche, die vor deren Inkrafttreten eing
 Informationen und räumt eine angemessene Nachfrist zur Ergänzung des Gesuchs
 und zur Erfüllung der Akkreditierungsvoraussetzungen ein.
 
+Art. 42a51
+
+Übergangsbestimmung zur Änderung vom 5. Mai 2014
+
+Die bisherigen Akkreditierungszeichen dürfen bis zum 31. Dezember 2015 verwendet werden.
 Art. 43
 
 Inkrafttreten
@@ -839,27 +844,32 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Juli 1996 in Kraft.
 
 50
+51
 
 14
 
 [AS 1991 2317]
+Eingefügt durch Ziff. I der V des WBF vom 5. Mai 2014, in Kraft seit 1. Juli 2014
+(AS 2014 1411).
 
 Akkreditierungs- und Bezeichnungsverordnung
 
 946.512
-Anhang 151
+Anhang 152
 (Art. 5 Abs. 2 und Art. 9)
 
 International massgebende Anforderungen,
-welche die Schweizerische Akkreditierungsstelle zu erfüllen hat52
-Konformitätsbewertung – Allgemeine Anforderungen an Akkreditierungsstellen, die
-Konformitätsbewertungsstellen akkreditieren: ISO/IEC 17011.
+welche die Schweizerische Akkreditierungsstelle zu erfüllen hat53
+SN EN ISO/IEC 17011, Konformitätsbewertung – Allgemeine Anforderungen an
+Akkreditierungsstellen, die Konformitätsbewertungsstellen akkreditieren.
 
-51
 52
+53
 
-Fassung gemäss Ziff. II der V vom 10. März 2006 (AS 2006 1089).
-Die in diesem Anhang aufgeführten Normen können bezogen werden bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur; www.snv.ch
+Fassung gemäss Ziff. II der V des WBF vom 5. Mai 2014, in Kraft seit 1. Juli 2014
+(AS 2014 1411).
+Die aufgeführte Norm kann eingesehen und bezogen werden bei der Schweizerischen
+Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch
 
 15
 
@@ -867,69 +877,61 @@ Die in diesem Anhang aufgeführten Normen können bezogen werden bei der Schweiz
 
 Aussenhandel
 
-Anhang 253
+Anhang 254
 (Art. 7 Abs. 1)
 
-International massgebende Anforderungen an
-Konformitätsbewertungsstellen54
+International massgebende Anforderungen
+an Konformitätsbewertungsstellen55
 
-53
 54
+55
 
 16
 
 a.
 
-Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien: ISO/IEC 17025;
+SN EN ISO/IEC 17025, Allgemeine Anforderungen an die Kompetenz von
+Prüf- und Kalibrierlaboratorien;
 
 b.
 
-medizinische Laboratorien – Spezielle Anforderungen hinsichtlich Qualität
-und Kompetenz: ISO 15189;
+SN EN ISO 15189, Medizinische Laboratorien – Anforderungen an die Qualität und Kompetenz;
 
 c.
 
-allgemeine Anforderungen für die Kompetenz von Herstellern von Referenzmaterialien (nur auf Englisch erhältlich): ISO Guide 34 in Kombination mit
-ISO/IEC 17025;
+ISO Guide 34, Allgemeine Anforderungen an die Kompetenz von Referenzmaterial-Herstellern;
 
 d.
 
-Konformitätsbewertung: allgemeine Anforderungen an die Kompetenz von
-Anbietern von Eignungsprüfungen (PT Providers): ISO/IEC 17043;
+SN EN ISO/IEC 17043, Konformitätsbewertung – Allgemeine Anforderungen an Eignungsprüfungen;
 
 e.
 
-allgemeine Kriterien für den Betrieb verschiedener Typen von Stellen, die
-Inspektionen durchführen: ISO/IEC 17020;
+SN EN ISO/IEC 17020, Konformitätsbewertung – Anforderungen an den
+Betrieb verschiedener Typen von Stellen, die Inspektionen durchführen;
 
 f.
 
-Konformitätsbewertung: allgemeine Anforderungen an Stellen, die Prozesse
-und Dienstleistungen zertifizieren: ISO/IEC 17065
+SN EN ISO/IEC 17021, Konformitätsbewertung – Anforderungen an Stellen, die Managementsysteme auditieren und zertifizieren;
 
 g.
 
-Konformitätsbewertung: allgemeine Anforderungen an Stellen, die Managementsysteme auditieren und zertifizieren: ISO/IEC 17021;
+SN EN ISO/IEC 17024, Konformitätsbewertung – Allgemeine Anforderungen an Stellen, die Personen zertifizieren;
 
 h.
 
-Aufgehoben
+SN EN ISO/IEC 17065, Konformitätsbewertung – Anforderungen an Stellen, die Produkte, Prozesse und Dienstleistungen zertifizieren.
 
-i.
-
-Konformitätsbewertung: allgemeine Anforderungen an Stellen, die Personen
-zertifizieren: ISO/IEC 17024.
-
-Fassung gemäss Ziff. II der V vom 10. März 2006 (AS 2006 1089). Bereinigt gemäss
-Ziff. II der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2887).
-Die in diesem Anhang aufgeführten Normen können bezogen werden bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur; www.snv.ch
+Fassung gemäss Ziff. II der V des WBF vom 5. Mai 2014, in Kraft seit 1. Juli 2014
+(AS 2014 1411).
+Die aufgeführten Normen können eingesehen und bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch
 
 Akkreditierungs- und Bezeichnungsverordnung
 
 946.512
-Anhang 355
+Anhang 356
 
-55
+56
 
 Aufgehoben durch Ziff. II Abs. 2 der V vom 29. Mai 2002, mit Wirkung seit 1. Juni 2002
 (AS 2002 2140).
@@ -940,24 +942,68 @@ Aufgehoben durch Ziff. II Abs. 2 der V vom 29. Mai 2002, mit Wirkung seit 1. Jun
 
 Aussenhandel
 
-Anhang 4
+Anhang 457
 (Art. 16)
 
 Akkreditierungszeichen
-a. Zeichen der akkreditierten Prüfstelle (im engeren Sinne)
+Folgende Akkreditierungszeichen können in roter oder in schwarzer Ausführung
+verwendet werden:
 
-b. Zeichen der akkreditierten Kalibrierstelle
-
-c. Zeichen der akkreditierten Zertifizierungsstelle
-
-d. Zeichen der akkreditierten Inspektionsstelle
+57
 
 18
+
+a.
+
+Zeichen der akkreditierten Prüfstellen («Swiss Testing Service» [STS])
+
+b.
+
+Zeichen der akkreditierten Kalibrierstellen («Swiss Calibration Service»
+[SCS])
+
+c.
+
+Zeichen der akkreditierten Hersteller von Referenzmaterialien («Swiss Reference Material Service» [SRMS])
+
+d.
+
+Zeichen der akkreditierten Anbieter von Eignungsprüfungen («Swiss Proficiency Testing Service» [SPTS])
+
+Fassung gemäss Ziff. II der V des WBF vom 5. Mai 2014, in Kraft seit 1. Juli 2014
+(AS 2014 1411).
 
 Akkreditierungs- und Bezeichnungsverordnung
 
 946.512
-Anhang 556
+
+e.
+
+Zeichen der akkreditierten Inspektionsstellen («Swiss Inspection Service»
+[SIS])
+
+f.
+
+Zeichen der akkreditierten Zertifizierungsstellen für Managementsysteme
+(«Swiss Certification Service for Managementsystems» [SCESm])
+
+g.
+
+Zeichen der akkreditierten Zertifizierungsstellen für Personen («Swiss Certification Service for Persons» [SCESe])
+
+h.
+
+Zeichen der akkreditierten Zertifizierungsstellen für Produkte, Prozesse und
+Dienstleistungen («Swiss Certification Service for Products, Processes and
+Services» [SCESp])
+
+19
+
+946.512
+
+Aussenhandel
+
+Anhang 558
 (Art. 25 Abs. 3)
 
 Voraussetzungen für die Bezeichnung
@@ -1003,16 +1049,16 @@ Wenn eine bezeichnete Stelle spezielle Arbeiten im Zusammenhang mit der
 Feststellung und Verifizierung von Sachverhalten einem Unterauftragnehmer überträgt, muss sie zuvor sicherstellen, dass die Anforderungen des
 betreffenden Produkterechts und diese Voraussetzungen von dem Unterauftragnehmer eingehalten werden. Die bezeichnete Stelle hält die einschlägigen Dokumente zur Bewertung der Sachkompetenz des Unterauftragneh-
 
-56
+58
+
+20
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 29. Mai 2002 (AS 2002 2140). Bereinigt
 gemäss Ziff. II der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2887).
 
-19
+Akkreditierungs- und Bezeichnungsverordnung
 
 946.512
-
-Aussenhandel
 
 mers und zu den von diesem ausgeführten Arbeiten zur Einsichtnahme durch
 die Aufsichtsbehörden bereit.
@@ -1071,21 +1117,21 @@ Das mit den Bewertungen und Prüfungen beauftragte Personal muss:
 Prüfungen haben, für die die Stelle bezeichnet worden ist;
 – über ausreichende Kenntnisse der Vorschriften für die von ihm durchgeführten Bewertungen und Prüfungen und über eine ausreichende
 praktische Erfahrung auf diesem Gebiet verfügen;
-
-20
-
-Akkreditierungs- und Bezeichnungsverordnung
-
-–
-–
+21
 
 946.512
+
+Aussenhandel
+
+–
 
 die erforderliche Eignung zur Abfassung der Bescheinigungen, Protokolle und Berichte haben, in denen die durchgeführten Bewertungen
 und Prüfungen niedergelegt werden; und
 angemessene Kenntnisse der grundlegenden Sicherheitsanforderungen,
 der geltenden technischen Normen und der technischen Vorschriften
 besitzen.
+
+–
 
 5
 
@@ -1104,10 +1150,4 @@ werden.
 Das Personal der Stelle ist (ausser gegenüber den zuständigen Aufsichtsbehörden) durch das Berufsgeheimnis in Bezug auf alle Informationen gebunden, von denen es bei der Durchführung seiner Aufgaben als bezeichnete
 Stelle Kenntnis erhält.
 
-21
-
-946.512
-
 22
-
-Aussenhandel
