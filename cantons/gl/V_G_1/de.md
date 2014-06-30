@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V G/1"
 title: "Gesetz über den Bevölkerungsschutz"
 lang: "de"
-version: "2013-09-01"
-source: "https://www.lexfind.ch/tolv/38932/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/38933/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7636"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 V G/1
 Gesetz über den Bevölkerungsschutz
 (Bevölkerungsschutzgesetz, BevG GL)
-Vom 6. Mai 2012 (Stand 1. September 2013)
+Vom 6. Mai 2012 (Stand 1. Juli 2014)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2012)
 
@@ -34,10 +34,9 @@ Begriffe
 
 1
 
-Katastrophen sind natur- und zivilisationsbedingte Schadenereignisse
-bzw. schwere Unglücksfälle, die so viele Schäden und Ausfälle verursachen,
-dass die personellen und materiellen Mittel der betroffenen Gemeinschaft
-überfordert sind.
+Katastrophen sind natur- und zivilisationsbedingte Schadenereignisse bzw.
+schwere Unglücksfälle, die so viele Schäden und Ausfälle verursachen, dass
+die personellen und materiellen Mittel der betroffenen Gemeinschaft überfordert sind.
 2
 Notlagen sind Situationen, die aus einer gesellschaftlichen Entwicklung
 oder einem technischen Ereignis entstehen und mit den ordentlichen Abläufen nicht wirkungsvoll bewältigt werden können, weil sie die personellen und
@@ -148,8 +147,9 @@ Die Kantonspolizei ist insbesondere für die Aufrechterhaltung von Sicherheit un
 Die Feuerwehr ist für die Rettung und die allgemeine Schadenwehr inkl.
 Brandbekämpfung und Elementarschadenbewältigung zuständig.
 3
-Das Gesundheitswesen inkl. des Rettungswesens ist insbesondere für die
-medizinische und psychologische Versorgung der Bevölkerung zuständig.
+Das Gesundheitswesen inkl. des Rettungswesens und des Koordinierten
+Sanitätsdienstes ist insbesondere für die medizinische und psychologische
+Versorgung der Bevölkerung zuständig. *
 4
 Die technischen Betriebe bzw. technischen Dienste sind zuständig für das
 Funktionieren der Infrastruktur, insbesondere der Elektrizitäts-, Wasser- und
@@ -163,26 +163,21 @@ zur Unterstützung der Führungsorgane und der anderen Partnerorganisationen sow
 Die Aufgabenerfüllung der Partnerorganisationen richtet sich im Einzelnen
 grundsätzlich nach der jeweiligen Spezialgesetzgebung; der Regierungsrat
 bzw. der Gemeinderat kann soweit erforderlich für seinen Bereich zusätzliche Regelungen treffen.
-Art. 9
+Art. 9 *
 
-Koordinierter Sanitätsdienst
+……
+
+Art. 10
+
+Unterstützungspflicht
 
 1
 
-Im Bereich des Gesundheitswesens sorgt das hierfür zuständige Departement für einen koordinierten Sanitätsdienst.
-2
-Dieser überprüft die Vorbereitungen im Gesundheitswesen für den Ereignisfall, erstellt ein Einsatzkonzept und koordiniert bzw. ordnet die notwendigen Massnahmen an.
+Die Partnerorganisationen unterstützen sich gegenseitig.
 
 3
 
 V G/1
-Art. 10
-1
-
-Unterstützungspflicht
-
-Die Partnerorganisationen unterstützen sich gegenseitig.
-
 5. Besondere Aufgaben und Zuständigkeiten
 Art. 11
 
@@ -234,13 +229,13 @@ Requisition, Anordnungen
 
 Reichen die öffentlichen Mittel nicht mehr aus, können durch Requisition
 bei natürlichen und juristischen Personen des Privatrechts sowie bei öffentlich-rechtlichen Körperschaften und Anstalten alle erforderlichen Mittel beschafft bzw. diese zu Hilfeleistungen und Einsätzen verpflichtet werden.
+2
+Ebenso verbindlich sind andere Eingriffe in die persönliche Freiheit und in
+Besitz und Eigentum, insbesondere die Evakuation.
+
 4
 
 V G/1
-2
-
-Ebenso verbindlich sind andere Eingriffe in die persönliche Freiheit und in
-Besitz und Eigentum, insbesondere die Evakuation.
 Art. 16
 
 Ersatzmassnahmen, Vollstreckbarkeit
@@ -294,9 +289,6 @@ Haftung
 Die Kosten für die Bewältigung einer Katastrophe, einer Notlage, von
 Gewalt unterhalb der Kriegsschwelle oder eines bewaffneten Konfliktes können den Verursachern auferlegt werden.
 
-5
-
-V G/1
 8. Rechtspflege
 Art. 21
 
@@ -306,7 +298,11 @@ Beschwerde
 
 Gegen Entscheide der Gemeinderäte kann innert 30 Tagen Beschwerde
 beim Regierungsrat erhoben werden.
+5
+
+V G/1
 2
+
 Im Übrigen gelten die Bestimmungen des Verwaltungsrechtspflegegesetzes.
 Art. 22
 
@@ -357,3 +353,73 @@ Datum des Inkrafttretens: 1. September 2013. 1)
 6
 
 B RR vom 27. August 2013
+
+V G/1
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+04.05.2014
+
+01.07.2014
+
+Art. 8 Abs. 3
+
+geändert
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 9
+
+aufgehoben
+
+SBE 2014 28
+
+7
+
+V G/1
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 8 Abs. 3
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 28
+
+Art. 9
+
+04.05.2014
+
+01.07.2014
+
+aufgehoben
+
+SBE 2014 28
+
+8
