@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "173.1"
 title: "Bezirksverwaltungsgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/173.1-083.html"
+version: "2014-07-01"
+source: "https://zh.odat.ch/cc/173.1-091.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22831"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -76,7 +76,7 @@ Die Statthalterin oder der Statthalter[^1] leitet das Statthalteramt und übt de
 
 ###### § 12 b. Aufgaben
 
-<sup>1</sup> Dem Statthalteramt obliegen vor allem die Aufsicht über die Ortspolizei, das Strassenwesen der Gemeinden und das Feuerwehrwesen, der Entscheid über Rechtsmittel aus diesen Gebieten und die Handhabung des Übertretungsstrafrechts; besondere Bestimmungen sind vorbehalten.[^8]
+<sup>1</sup> Dem Statthalteramt obliegen vor allem die Aufsicht über die Ortspolizei, das Strassenwesen der Gemeinden und das Feuerwehrwesen sowie die Handhabung des Übertretungsstrafrechts; besondere Bestimmungen sind vorbehalten.[^8]
 
 <sup>2</sup> Das Statthalteramt kann sich der Hilfe der Polizei und der Gemeindebehörden bedienen.
 
@@ -130,11 +130,11 @@ Hauptort Hinwil. Zugehörige Gemeinden: Bäretswil, Bubikon, Dürnten, Fischenth
 
 Hauptort Uster. Zugehörige Gemeinden: Dübendorf, Egg, Fällanden, Greifensee, Maur, Mönchaltorf, Schwerzenbach, Uster, Volketswil und Wangen-Brüttisellen.
 
-## Bezirk Pfäffikon:
+## Bezirk Pfäffikon:[^13][^14]
 
-Hauptort Pfäffikon. Zugehörige Gemeinden: Bauma, Fehraltorf, Hittnau, Illnau-Effretikon, Kyburg, Lindau, Pfäffikon, Russikon, Sternenberg, Weisslingen, Wila und Wildberg.
+Hauptort Pfäffikon. Zugehörige Gemeinden: Bauma, Fehraltorf, Hittnau, Illnau-Effretikon, Lindau, Pfäffikon, Russikon, Weisslingen, Wila und Wildberg.
 
-## Bezirk Winterthur:[^13]
+## Bezirk Winterthur:[^15]
 
 Hauptort Winterthur. Zugehörige Gemeinden: Altikon, Brütten, Dägerlen, Dättlikon, Dinhard, Elgg, Ellikon a. d. Th., Elsau, Hagenbuch, Hettlingen, Hofstetten, Neftenbach, Pfungen, Rickenbach, Schlatt, Seuzach, Turbenthal, Wiesendangen, Winterthur und Zell.
 
@@ -161,10 +161,13 @@ Hauptort Dietikon. Zugehörige Gemeinden: Aesch, Birmensdorf, Dietikon, Geroldsw
 [^5]: LS 131.1.
 [^6]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
 [^7]: Aufgehoben durch G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
-[^8]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^8]: Fassung gemäss Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
 [^9]: Eingefügt durch G über die politischen Rechte vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
 [^10]: Text siehe OS 49, 363.
 [^11]: In Kraft seit 1. Juli 1985 (OS 49, 369).
 [^12]: Fassung gemäss G Bildung Bezirk Dietikon vom 10. März 1985 (OS 49, 406). In Kraft seit 1. Juli 1989 (OS 50, 455).
-[^13]: Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
-[^14]: Streichung der Marginalnummerierung gemäss G über die politischen Rechte vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
+[^13]: Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
+[^14]: Die Gemeinde Kyburg wurde nach dem Zusammenschluss mit der Gemeinde Illnau-Effretikon auf 1. Januar 2016 aus der Liste entfernt.
+[^15]: Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
+[^16]: Streichung der Marginalnummerierung gemäss G über die politischen Rechte vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
+[^17]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
