@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "921.1"
 title: "Kantonales Waldgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://zh.odat.ch/cc/921.1-055.html"
+version: "2014-07-01"
+source: "https://zh.odat.ch/cc/921.1-085.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22941"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -36,7 +36,9 @@ Ersatzabgaben im Sinne von Art. 8 des Bundesgesetzes über den Wald vom 4. Oktob
 
 ###### § 4 Betreten und Befahren des Waldes – a. Zugänglichkeit
 
-Die Einzäunung von Wald oder Teilen davon ist unzulässig. Der Forstdienst kann aus öffentlichen Interessen die Zugänglichkeit für bestimmte Waldgebiete einschränken, namentlich zum Schutz
+<sup>1</sup> Die Einzäunung von Wald oder Teilen davon ist unzulässig.
+
+<sup>2</sup> Der Forstdienst kann aus öffentlichen Interessen die Zugänglichkeit für bestimmte Waldgebiete einschränken, namentlich zum Schutz
 
 - a. der Waldverjüngung,
 - b. von Pflanzen und wildlebenden Tieren,
@@ -259,9 +261,21 @@ Es können Korporationen des kantonalen Zivilrechts mit Teilrechten gebildet wer
 
 Für Waldzusammenlegungen und andere Verbesserungsmassnahmen gelten die Bestimmungen der Landwirtschaftsgesetzgebung[^5] betreffend Bodenverbesserungen und weitere Massnahmen zur Verbesserung der Betriebsverhältnisse.
 
-# VI. Strafbestimmungen
+# VI. Rechtsschutz[^6]
 
-###### § 34[^6] Übertretungen
+###### § 33a[^6] Rekursinstanz
+
+<sup>1</sup> Anordnungen, die in Anwendung des Bundesgesetzes vom 4. Oktober 1991 über den Wald[^2] und dieses Gesetzes ergehen, können mit Rekurs beim Baurekursgericht angefochten werden.
+
+<sup>2</sup> Ausgenommen sind Akte des Regierungsrates.
+
+###### § 33b[^6] Behördenbeschwerde
+
+Gegen Rekursentscheide, welche die Anordnung einer kantonalen Instanz ganz oder teilweise aufheben, kann die zuständige Direktion zur Wahrung öffentlicher Interessen Beschwerde erheben.
+
+# VII.[^7] Strafbestimmungen
+
+###### § 34[^8] Übertretungen
 
 <sup>1</sup> Mit Busse bis zu Fr. 10 000 wird bestraft, wer vorsätzlich und ohne Berechtigung:
 
@@ -274,7 +288,7 @@ Für Waldzusammenlegungen und andere Verbesserungsmassnahmen gelten die Bestimmu
 
 <sup>2</sup> Gehilfenschaft ist strafbar.
 
-<sup>3</sup> ...[^7]
+<sup>3</sup> ...[^9]
 
 ###### § 35 Strafverfahren
 
@@ -282,7 +296,7 @@ Für Waldzusammenlegungen und andere Verbesserungsmassnahmen gelten die Bestimmu
 
 <sup>2</sup> Die Untersuchung und Beurteilung von Widerhandlungen ist Sache der Statthalterämter.
 
-# VII. Schlussbestimmungen
+# VIII.[^7] Schlussbestimmungen
 
 ## 1. Aufhebung und Änderung bisherigen Rechts
 
@@ -292,7 +306,7 @@ Das Gesetz betreffend das Forstwesen vom 28. Juli 1907 wird aufgehoben.
 
 ###### § 37 Änderung
 
-Die nachstehenden Gesetze werden wie folgt geändert: . . .[^8]
+Die nachstehenden Gesetze werden wie folgt geändert: . . .[^10]
 
 ## 2. Übergangsbestimmungen
 
@@ -318,14 +332,22 @@ Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes notwendige Verordnung
 
 ###### § 42 Inkraftsetzung
 
-Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^9].
+Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^11].
+
+## Übergangsbestimmung zur Änderung vom 28. Oktober 2013
+
+(OS 69, 262)
+
+Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hängigen Rechtsmittel bestimmt sich nach bisherigem Recht. Die bisherigen Zuständigkeiten gelten auch dann, wenn die Rechtsmittelfrist vor dem Inkrafttreten des neuen Rechts zu laufen begonnen hat, aber erst nachher endet. Im Übrigen findet das neue Recht auf hängige Verfahren Anwendung.
 
 [^1]: OS 54, 658.
 [^2]: SR 921.0.
 [^3]: Genehmigt vom UVEK am 22. Januar 1999.
 [^4]: Fassung gemäss G vom 15. März 2004 (OS 59, 504). In Kraft seit 1. Januar 2005 (OS 59, 505).
 [^5]: LS 910.1.
-[^6]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
-[^7]: Aufgehoben durch G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
-[^8]: Text siehe OS 54, 665.
-[^9]: In Kraft seit 1. April 1999 (OS 55, 160).
+[^6]: Eingefügt durch Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
+[^7]: Fassung gemäss Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
+[^8]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+[^9]: Aufgehoben durch G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+[^10]: Text siehe OS 54, 665.
+[^11]: In Kraft seit 1. April 1999 (OS 55, 160).
