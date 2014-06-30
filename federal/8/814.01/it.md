@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122"
 title: "Legge federale del 7 ottobre 1983 sulla protezione dell'ambiente (Legge sulla protezione dell'ambiente, LPAmb)"
 short: "LPAmb"
 lang: "it"
-version: "2014-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20140601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20140601-it-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20140701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione dell’ambiente
 814.01
 
 (Legge sulla protezione dell’ambiente, LPAmb1)
-del 7 ottobre 1983 (Stato 1° giugno 2014)
+del 7 ottobre 1983 (Stato 1° luglio 2014)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 74 capoverso 1 della Costituzione federale2;3
@@ -129,7 +129,7 @@ Nuovo testo giusta il n. I della LF del 21 dic. 1995, in vigore dal 1° lug. 199
 Nuovo testo giusta il n. 4 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica,
 in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145).
 Abrogato dall’art. 2 n. 1 del DF del 27 set. 2013 (Convenzione di Aarhus), con effetto dal
-1° giu. 2014 (RU 2014 1021; FF 2012 3841).
+1° giu. 2014 (RU 2014 1021; FF 2012 3841
 Nuovo testo giusta il n. 4 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica,
 in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145).
 Nuovo testo giusta il n. I della LF del 21 dic. 1995, in vigore dal 1° lug. 1997
@@ -1431,13 +1431,41 @@ da un sito inquinato sono prevedibili effetti dannosi o molesti.
 2 L’ammontare della garanzia è fissato tenendo conto in particolare dell’estensione,
 
 del tipo e della gravità dell’inquinamento. Esso viene adeguato quando il miglioramento dello stato delle conoscenze lo giustifica.
+3 L’alienazione o la divisione di un fondo sul quale si trova un sito iscritto nel cata-
+
+sto dei siti inquinati necessita dell’autorizzazione dell’autorità. L’autorizzazione è
+accordata se:
+a.
+
+non sono prevedibili effetti dannosi o molesti dal sito;
+
+b.
+
+la copertura dei costi dei provvedimenti previsti è garantita; o
+
+c.
+
+sussiste un interesse pubblico preponderante all’alienazione o alla divisione.
+
+4 L’autorità cantonale può far menzionare nel Registro fondiario che il sito in que-
+
+stione è iscritto nel catasto.
+52
+
+Introdotto dal n. I della LF del 22 mar. 2013, in vigore dal 1° nov. 2013, i cpv. 3 e 4
+entrano in vigore il 1° lug. 2016 (RU 2013 3241; FF 2012 8255 8267).
+
+21
+
+814.01
+
+Protezione dell’equilibrio ecologico
+
 Art. 32e
 
 Tasse per il finanziamento dei provvedimenti
 
 1 Il Consiglio federale può prescrivere che:
-
-52
 
 a.
 
@@ -1446,15 +1474,6 @@ il detentore di una discarica versi alla Confederazione una tassa per il deposit
 b.
 
 colui che esporta rifiuti in vista del deposito definitivo versi alla Confederazione una tassa d’esportazione.
-
-Introdotto dal n. I della LF del 22 mar. 2013, in vigore dal 1° nov. 2013 (RU 2013 3241;
-FF 2012 8255 8267).
-
-21
-
-814.01
-
-Protezione dell’equilibrio ecologico
 
 2 Il Consiglio federale stabilisce le aliquote delle tasse tenendo conto in particolare
 dei costi prevedibili e dei diversi tipi di discarica. L’aliquota massima corrisponde al
@@ -1504,10 +1523,6 @@ al 40 per cento dei costi computabili per gli altri siti.55
 5 Il Consiglio federale emana prescrizioni sulla procedura di prelievo della tassa,
 
 sulle indennità nonché sui costi computabili.
-6 Il diritto cantonale può prevedere tasse cantonali per finanziare l’esame, la sorve-
-
-glianza e il risanamento dei siti inquinati.
-
 53
 54
 55
@@ -1523,6 +1538,10 @@ impianti di tiro), in vigore dal 1° ott. 2009 (RU 2009 4739; FF 2008 7931 7941)
 Protezione dell’ambiente. L
 
 814.01
+
+6 Il diritto cantonale può prevedere tasse cantonali per finanziare l’esame, la sorve-
+
+glianza e il risanamento dei siti inquinati.
 
 Capitolo 5:56 Deterioramento del suolo
 Art. 33
@@ -1563,9 +1582,6 @@ deteriorati
 1 Per valutare il deterioramento del suolo, il Consiglio federale può fissare valori
 
 indicativi e valori di risanamento.
-2 I valori indicativi definiscono il grado di deterioramento oltre il quale, in base alle
-
-attuali conoscenze scientifiche o all’esperienza, la fertilità del suolo non è più garantita a lungo termine.
 
 56
 57
@@ -1583,6 +1599,9 @@ in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145).
 
 Protezione dell’equilibrio ecologico
 
+2 I valori indicativi definiscono il grado di deterioramento oltre il quale, in base alle
+
+attuali conoscenze scientifiche o all’esperienza, la fertilità del suolo non è più garantita a lungo termine.
 3 I valori di risanamento definiscono il grado di deterioramento oltre il quale, in base
 
 alle attuali conoscenze scientifiche o all’esperienza, determinate utilizzazioni non
@@ -1648,11 +1667,6 @@ del loro prezzo e del prezzo delle sostanze di sostituzione meno inquinanti.
 8 Il Consiglio federale introduce la tassa in modo graduale e fissa le date e la per-
 
 centuale di ciascuna tappa.
-9 Il provento della tassa, compresi gli interessi e dopo deduzione delle spese d’esecu-
-
-zione, viene ripartito equamente tra la popolazione. Il Consiglio federale disciplina
-le modalità della ripartizione. Può incaricare della ripartizione i Cantoni, enti di
-diritto pubblico o privati.
 59
 
 24
@@ -1662,9 +1676,14 @@ FF 1993 II 1213).
 
 Protezione dell’ambiente. L
 
-Art. 35b
-
 814.01
+
+9 Il provento della tassa, compresi gli interessi e dopo deduzione delle spese d’esecu-
+
+zione, viene ripartito equamente tra la popolazione. Il Consiglio federale disciplina
+le modalità della ripartizione. Può incaricare della ripartizione i Cantoni, enti di
+diritto pubblico o privati.
+Art. 35b
 
 Tenore di zolfo nell’olio da riscaldamento «extra leggero»
 
@@ -1699,7 +1718,10 @@ dei bisogni relativi all’approvvigionamento del Paese.
 zione, viene ripartito equamente tra la popolazione. Il Consiglio federale disciplina
 le modalità della ripartizione. Può incaricare della ripartizione i Cantoni, enti di
 diritto pubblico o privati.
-Art. 35bbis 61 Tenore di zolfo nella benzina e nel gasolio
+Art. 35bbis 61
+
+Tenore di zolfo nella benzina e nel gasolio
+
 1 Chi importa, fabbrica o estrae in territorio svizzero benzina o gasolio con un tenore
 
 di zolfo superiore allo 0,001 per cento (% massa) deve versare alla Confederazione
@@ -1714,13 +1736,21 @@ dall’entrata in vigore della presente disposizione.
 5 Il Consiglio federale fissa altresì l’importo della tassa in base agli obiettivi di
 
 protezione dell’aria; in particolare tiene conto:
-
+a.
 60
 61
 
-a.
-
 del carico che gli inquinamenti atmosferici costituiscono per l’ambiente;
+Nuovo testo giusta il n. 6 dell’all. 2 alla LF del 21 giu. 1996 sull’imposizione degli oli
+minerali, in vigore dal 1° gen. 1997 (RU 1996 3371; FF 1995 III 137).
+Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4215;
+FF 2002 5762).
+
+25
+
+814.01
+
+Protezione dell’equilibrio ecologico
 
 b.
 
@@ -1734,17 +1764,6 @@ gasolio con un tenore di zolfo dello 0,001 per cento (% massa);
 d.
 
 dei bisogni relativi all’approvvigionamento del Paese.
-
-Nuovo testo giusta il n. 6 dell’all. 2 alla LF del 21 giu. 1996 sull’imposizione degli oli
-minerali, in vigore dal 1° gen. 1997 (RU 1996 3371; FF 1995 III 137).
-Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4215;
-FF 2002 5762).
-
-25
-
-814.01
-
-Protezione dell’equilibrio ecologico
 
 6 Il provento della tassa, compresi gli interessi e dopo deduzione delle spese d’ese-
 
@@ -1798,9 +1817,9 @@ Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 200
 RS 641.61
 Nuovo testo giusta il n. 6 dell’all. 2 alla LF del 21 giu. 1996 sull’imposizione degli oli
 minerali, in vigore dal 1° gen. 1997 (RU 1996 3371; FF 1995 III 137).
-Introdotto dal n. 6 dell’all. 2 alla LF del 21 giu. 1996 sull’imposizione degli oli minerali,
-in vigore dal 1° gen. 1997 (RU 1996 3371; FF 1995 III 137). Nuovo testo giusta il n. I
-della LF del 20 giu. 2003 (RU 2003 4215; FF 2002 5762).
+Introdotto dal n. 6 dell’all. 2 alla LF del 21 giu. 1996 sull’imposizione degli oli minerali
+(RU 1996 3371; FF 1995 III 137). Nuovo testo giusta il n. I della LF del 20 giu. 2003, in
+vigore dal 1° gen. 2004 (RU 2003 4215; FF 2002 5762).
 
 Protezione dell’ambiente. L
 
@@ -2099,7 +2118,7 @@ Art. 47
 
 Segreto d’ufficio87
 
-1 e 2 …88
+1 e 2 ...88
 3 Tutte le persone incaricate dell’esecuzione della presente legge, gli esperti e i
 membri di commissioni e di comitati tecnici sono tenuti al segreto d’ufficio.
 4 Le informazioni riservate ottenute nell’ambito dell’esecuzione della presente legge
@@ -2272,8 +2291,7 @@ Nuovo testo giusta il n. I della LF del 21 dic. 1995, in vigore dal 1° lug. 199
 Introdotto dal n. 18 dell’all. alla L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991
 (RU 1996 1725; FF 1995 II 393).
 98
-Abrogato dal n. 18 dell’all. alla L del 5 ott. 1990 sui sussidi (RU 1996 1725; FF 1995 II
-393). Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
+Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4061; FF 2002 7042).
 99
 Introdotta dal n. I della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701;
@@ -2555,8 +2573,8 @@ Nuovo testo giusta il n. I della LF del 21 dic. 1995, in vigore dal 1° lug. 199
 (RU 1997 1155; FF 1993 II 1213).
 Nuovo testo giusta il n. I della LF del 21 dic. 1995, in vigore dal 1° lug. 1997
 (RU 1997 1155; FF 1993 II 1213).
-Introdotto dal n. I della LF del 21 dic. 1995, in vigore dal 1° lug. 1997
-(RU 1997 1155; FF 1993 II 1213).
+Introdotto dal n. I della LF del 21 dic. 1995, in vigore dal 1° lug. 1997 (RU 1997 1155;
+FF 1993 II 1213).
 Nuovo testo giusta il n. 4 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica,
 in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145).
 Nuovo testo giusta il n. 4 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica,
@@ -3047,12 +3065,7 @@ Art. 66
 
 Modificazione di leggi federali
 
-…162
-Art. 67
-
-Referendum e entrata in vigore
-
-1 La presente legge sottostà al referendum facoltativo.
+...162
 
 157
 158
@@ -3075,8 +3088,13 @@ Le mod. possono essere consultate alla RU 1984 1122.
 
 Protezione dell’ambiente. L
 
+Art. 67
+
 814.01
 
+Referendum e entrata in vigore
+
+1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
 Data dell’entrata in vigore: 1° gennaio 1985163

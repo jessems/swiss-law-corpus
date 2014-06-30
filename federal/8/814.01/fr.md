@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122"
 title: "Loi fédérale du 7 octobre 1983 sur la protection de l'environnement (Loi sur la protection de l'environnement, LPE)"
 short: "LPE"
 lang: "fr"
-version: "2014-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20140601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20140601-fr-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20140701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection de l’environnement
 814.01
 
 (Loi sur la protection de l’environnement, LPE)
-du 7 octobre 1983 (Etat le 1er juin 2014)
+du 7 octobre 1983 (Etat le 1er juillet 2014)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 74, al. 1, de la Constitution1,2
@@ -93,8 +93,7 @@ Art. 5
 
 Exceptions pour la défense nationale
 
-Si les intérêts de la défense nationale l’exigent, le Conseil fédéral règle par voie
-d’ordonnance les exceptions aux dispositions de la présente loi.
+Si les intérêts de la défense nationale l’exigent, le Conseil fédéral règle par voie d’ordonnance les exceptions aux dispositions de la présente loi.
 Art. 68
 
 Chapitre 2
@@ -915,7 +914,7 @@ public. Il peut prévoir une autorisation simplifiée ou une dérogation au rég
 l’autorisation pour certains organismes pathogènes si, compte tenu de l’expérience
 acquise ou des connaissances scientifiques les plus récentes, il est avéré que toute
 violation des principes définis à l’art. 29a est exclue.
-Art. 29dbis 40
+Art. 29dbis40
 
 Procédure d’opposition
 
@@ -1529,19 +1528,37 @@ d’engendrer des atteintes nuisibles ou incommodantes.
 
 de l’intensité de la pollution. Il est adapté lorsque l’amélioration de l’état des
 connaissances le justifie.
+3 La cession ou le partage d’un immeuble sur lequel se trouve un site inscrit au
 
+cadastre des sites pollués requiert une autorisation de l’autorité. L’autorisation est
+accordée à l’une des conditions suivantes:
 54
 
 22
 
-Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er nov. 2013
-(RO 2013 3241; FF 2012 8671 8683).
+Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er nov. 2013 pour les
+al. 1 et 2 et depuis le 1er juil. 2014 pour les al. 3 et 4 (RO 2013 3241; FF 2012 8671 8683).
 
 Protection de l’environnement. LF
 
-Art. 32e
-
 814.01
+
+a.
+
+le site n’est pas susceptible d’engendrer des atteintes nuisibles ou incommodantes;
+
+b.
+
+la couverture des frais des mesures à prévoir est garantie;
+
+c.
+
+la cession ou le partage sert un intérêt public prépondérant.
+
+4 L’autorité cantonale peut faire mentionner au registre foncier que le site concerné
+
+est inscrit au cadastre.
+Art. 32e
 
 Taxe destinée au financement des mesures
 
@@ -1589,10 +1606,17 @@ al. 5).
 
 compte de l’évolution technologique bénéficient de ce financement. Les montants
 sont versés aux cantons en fonction de leurs dépenses et s’élèvent:
-
 55
 
-56
+Nouvelle teneur selon le ch. I de la LF du 20 mars 2009 (Indemnisation pour
+l’assainissement de stands de tir), en vigueur depuis le 1er oct. 2009 (RO 2009 4739;
+FF 2008 8253 8263).
+
+23
+
+814.01
+
+Protection de l’équilibre écologique
 
 a.
 
@@ -1607,20 +1631,8 @@ c.
 
 à 40 % des coûts imputables dans le cas des autres sites.56
 
-Nouvelle teneur selon le ch. I de la LF du 20 mars 2009 (Indemnisation pour
-l’assainissement de stands de tir), en vigueur depuis le 1er oct. 2009 (RO 2009 4739;
-FF 2008 8253 8263).
-Nouvelle teneur selon le ch. I de la LF du 20 mars 2009 (Indemnisation pour
-l’assainissement de stands de tir), en vigueur depuis le 1er oct. 2009 (RO 2009 4739;
-FF 2008 8253 8263).
-
-23
-
-814.01
-
-Protection de l’équilibre écologique
-
 5 Le Conseil fédéral édicte des dispositions sur la procédure de perception de la taxe,
+
 ainsi que sur le financement des mesures et les coûts imputables.
 6 Le droit cantonal peut également prévoir des taxes destinées au financement de
 
@@ -1651,34 +1663,35 @@ tons, en accord avec la Confédération, renforcent autant que nécessaire les p
 2 Si les atteintes constituent une menace pour l’homme, pour les animaux ou pour les
 
 plantes, les cantons restreignent autant que nécessaire l’utilisation du sol.
-3 S’il est prévu d’utiliser le sol à des fins horticoles, agricoles ou forestières60 et s’il
 
-est impossible de l’exploiter d’une manière conforme à la pratique courante sans
-menacer l’homme, les animaux ou les plantes, les cantons prennent des mesures
-propres à réduire les atteintes portées au sol de manière à permettre au moins une
-exploitation inoffensive.
+56
 
 57
 58
 59
-60
 
 24
 
+Nouvelle teneur selon le ch. I de la LF du 20 mars 2009 (Indemnisation pour
+l’assainissement de stands de tir), en vigueur depuis le 1er oct. 2009 (RO 2009 4739;
+FF 2008 8253 8263).
 Anciennement chap. 4. Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995,
 en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
 RS 814.20
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 21 mars 2003 sur le génie génétique,
 en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
-Nouvelle expression selon le ch. II 1 de la LF du 19 mars 2010, en vigueur depuis le
-1er août 2010 (RO 2010 3233; FF 2009 4887). Il a été tenu compte de cette mod. dans tout
-le texte.
 
 Protection de l’environnement. LF
 
-Art. 35
-
 814.01
+
+3 S’il est prévu d’utiliser le sol à des fins horticoles, agricoles ou forestières60 et s’il
+est impossible de l’exploiter d’une manière conforme à la pratique courante sans
+menacer l’homme, les animaux ou les plantes, les cantons prennent des mesures
+propres à réduire les atteintes portées au sol de manière à permettre au moins une
+exploitation inoffensive.
+
+Art. 35
 
 Valeurs indicatives et valeurs d’assainissement applicables
 aux atteintes aux sols
@@ -1726,14 +1739,13 @@ l’environnement.
 4 En ce qui concerne les composés organiques volatils qui sont utilisés ou traités
 
 d’une façon telle que leurs émissions sont réduites très au-delà des exigences légales,
-le Conseil fédéral peut les exonérer de la taxe à concurrence des frais supplémentaires engagés.
-5 Le Conseil fédéral peut exonérer de la taxe les composés organiques volatils qui ne
-sont pas dangereux pour l’environnement.
-6 Le taux de taxation se monte au maximum à cinq francs par kilogramme de composés organiques volatils, auquel s’ajoute le renchérissement à partir de l’entrée en
-vigueur de la présente disposition.
+60
 
 61
 
+Nouvelle expression selon le ch. II 1 de la LF du 19 mars 2010, en vigueur depuis le
+1er août 2010 (RO 2010 3233; FF 2009 4887). Il a été tenu compte de cette mod. dans tout
+le texte.
 Introduit par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
 (RO 1997 1155; FF 1993 II 1337).
 
@@ -1743,6 +1755,11 @@ Introduit par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil.
 
 Protection de l’équilibre écologique
 
+le Conseil fédéral peut les exonérer de la taxe à concurrence des frais supplémentaires engagés.
+5 Le Conseil fédéral peut exonérer de la taxe les composés organiques volatils qui ne
+sont pas dangereux pour l’environnement.
+6 Le taux de taxation se monte au maximum à cinq francs par kilogramme de composés organiques volatils, auquel s’ajoute le renchérissement à partir de l’entrée en
+vigueur de la présente disposition.
 7 Le Conseil fédéral fixe le taux de taxation d’après les objectifs de protection de
 
 l’air; à cet effet, il tiendra compte en particulier:
@@ -1790,6 +1807,11 @@ disposition.
 4 Le Conseil fédéral fixe le taux de taxation d’après les objectifs de protection de
 
 l’air; à cet effet, il tiendra compte en particulier:
+
+62
+
+26
+
 a.
 
 des atteintes que l’anhydride sulfureux porte à l’environnement;
@@ -1799,7 +1821,14 @@ b.
 du surcoût par la production d’huile de chauffage «extra-légère» dont la
 teneur en soufre est de 0,1 %;
 
+Nouvelle teneur selon le ch. 6 de l’annexe 2 à la LF du 21 juin 1996 sur l’imposition des
+huiles minérales, en vigueur depuis le 1er janv. 1997 (RO 1996 3371; FF 1995 III 133).
+
+Protection de l’environnement. LF
+
 c.
+
+814.01
 
 des besoins en matière d’approvisionnement du pays.
 
@@ -1808,19 +1837,7 @@ des besoins en matière d’approvisionnement du pays.
 tion, est réparti de manière égale entre la population. Le Conseil fédéral fixe les
 modalités de la répartition. Il peut charger les cantons, des corporations de droit
 public ou des particuliers d’assurer celle-ci.
-
-62
-
-26
-
-Nouvelle teneur selon le ch. 6 de l’annexe 2 à la LF du 21 juin 1996 sur l’imposition des
-huiles minérales, en vigueur depuis le 1er janv. 1997 (RO 1996 3371; FF 1995 III 133).
-
-Protection de l’environnement. LF
-
 Art. 35bbis 63
-
-814.01
 
 Teneur en soufre de l’essence et de l’huile diesel
 
@@ -1870,20 +1887,12 @@ Assujettissement à la taxe et procédure
 
 a.
 
-sur les composés organiques volatils, ceux qui, selon la loi fédérale du
-1er octobre 1925 sur les douanes64, sont assujettis pour les opérations
-d’importation, ainsi que les fabricants et producteurs sur le territoire suisse;
-
-b.65 sur l’huile de chauffage «extra-légère», sur l’essence et sur l’huile diesel,
-ceux qui, selon la loi du 21 juin 1996 sur l’imposition des huiles minérales
-(Limpmin)66, sont soumis à l’impôt.67
 63
 64
 
-65
-66
-67
-
+sur les composés organiques volatils, ceux qui, selon la loi fédérale du
+1er octobre 1925 sur les douanes64, sont assujettis pour les opérations
+d’importation, ainsi que les fabricants et producteurs sur le territoire suisse;
 Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4215; FF 2002 6004).
 [RS 6 469; RO 1956 635, 1959 1397 art. 11 ch. III, 1973 644, 1974 1857 annexe ch. 7,
@@ -1891,11 +1900,6 @@ Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 
 ch. 2, 1997 2465 appendice ch. 13, 2000 1300 art. 92 1891 ch. VI 6, 2002 248 ch. I 1
 art. 41, 2004 4763 annexe ch. II 1, 2006 2197 annexe ch. 50. RO 2007 1411 art. 131 al. 1].
 Voir actuellement la LF du 18 mars 2005 sur les douanes (RS 631.0).
-Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4215; FF 2002 6004).
-RS 641.61
-Nouvelle teneur selon le ch. 6 de l’annexe 2 à la LF du 21 juin 1996 sur l’imposition des
-huiles minérales, en vigueur depuis le 1er janv. 1997 (RO 1996 3371; FF 1995 III 133).
 
 27
 
@@ -1903,6 +1907,9 @@ huiles minérales, en vigueur depuis le 1er janv. 1997 (RO 1996 3371; FF 1995 II
 
 Protection de l’équilibre écologique
 
+b.65 sur l’huile de chauffage «extra-légère», sur l’essence et sur l’huile diesel,
+ceux qui, selon la loi du 21 juin 1996 sur l’imposition des huiles minérales
+(Limpmin)66, sont soumis à l’impôt.67
 2 Si la légitimité d’une exonération de la taxe ne peut être prouvée qu’après que
 
 celle-ci a été perçue, la taxe est remboursée. Le Conseil fédéral peut définir les
@@ -1939,16 +1946,9 @@ Dispositions d’exécution des cantons
 Les dispositions d’exécution des cantons régissant la protection contre les catastrophes (art. 10), l’étude de l’impact sur l’environnement (art. 10a à 10d), l’assainissement (art. 16 à 18), l’isolation acoustique des immeubles (art. 20 et 21) et les
 déchets (art. 30 à 32, 32abis à 32e), doivent être approuvées par la Confédération.
 
-Section 2
-
-Exécution par la Confédération
-
-Art. 38
-
-Surveillance et coordination
-
-1 La Confédération surveille l’application de la présente loi.
-
+65
+66
+67
 68
 69
 
@@ -1956,6 +1956,11 @@ Surveillance et coordination
 
 28
 
+Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4215; FF 2002 6004).
+RS 641.61
+Nouvelle teneur selon le ch. 6 de l’annexe 2 à la LF du 21 juin 1996 sur l’imposition des
+huiles minérales, en vigueur depuis le 1er janv. 1997 (RO 1996 3371; FF 1995 III 133).
 Nouvelle teneur selon le ch. 6 de l’annexe 2 à la LF du 21 juin 1996 sur l’imposition des
 huiles minérales, en vigueur depuis le 1er janv. 1997 (RO 1996 3371; FF 1995 III 133).
 Introduit par le ch. 6 de l’annexe 2 à la LF du 21 juin 1996 sur l’imposition des huiles
@@ -1966,8 +1971,17 @@ Nouvelle teneur selon le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1
 
 Protection de l’environnement. LF
 
+Section 2
+
+Exécution par la Confédération
+
+Art. 38
+
+Surveillance et coordination
+
 814.01
 
+1 La Confédération surveille l’application de la présente loi.
 2 Elle coordonne les mesures d’exécution des cantons ainsi que celles de ses propres
 
 établissements et exploitations.
@@ -2021,14 +2035,7 @@ Mise sur le marché d’installations fabriquées en série
 
 1 En fonction des atteintes qu’elles portent à l’environnement, le Conseil fédéral peut
 
-subordonner la mise sur le marché d’installations fabriquées en série à une évaluation de la conformité, à l’application d’une marque d’épreuve à un enregistrement ou
-à une homologation.
-2 Il
-
-peut reconnaître des essais, des évaluations de la conformité, des marques
-d’épreuve des enregistrements et des homologations étrangers.
-
-71
+subordonner la mise sur le marché d’installations fabriquées en série à une évalua71
 72
 73
 74
@@ -2049,9 +2056,16 @@ techniques au commerce, en vigueur depuis le 1er juil. 1996 (RO 1996 1725; FF 19
 29
 
 814.01
-Art. 41
 
 Protection de l’équilibre écologique
+
+tion de la conformité, à l’application d’une marque d’épreuve à un enregistrement ou
+à une homologation.
+2 Il
+
+peut reconnaître des essais, des évaluations de la conformité, des marques
+d’épreuve des enregistrements et des homologations étrangers.
+Art. 41
 
 Compétence exécutive de la Confédération
 
@@ -2081,12 +2095,7 @@ Section 2a81 Collaboration avec l’économie
 Art. 41a
 1 La Confédération et, dans le cadre de leurs compétences, les cantons, collaborent
 avec les organisations économiques pour exécuter la présente loi.
-2 Ils peuvent favoriser la conclusion d’accords sectoriels en indiquant des objectifs et
 
-des délais.
-3 Avant d’édicter des prescriptions d’exécution, ils examinent les mesures que l’éco-
-
-nomie a prises de son plein gré. Si possible et si nécessaire, ils reprennent, partiellement ou totalement, des accords sectoriels dans le droit d’exécution.
 76
 77
 78
@@ -2113,6 +2122,15 @@ Introduite par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil
 
 Protection de l’environnement. LF
 
+814.01
+
+2 Ils peuvent favoriser la conclusion d’accords sectoriels en indiquant des objectifs et
+
+des délais.
+3 Avant d’édicter des prescriptions d’exécution, ils examinent les mesures que l’éco-
+
+nomie a prises de son plein gré. Si possible et si nécessaire, ils reprennent, partiellement ou totalement, des accords sectoriels dans le droit d’exécution.
+
 Section 3
 
 Dispositions particulières d’exécution
@@ -2120,8 +2138,6 @@ Dispositions particulières d’exécution
 Art. 42
 
 Services spécialisés de la protection de l’environnement
-
-814.01
 
 1 Pour assurer l’examen des questions relatives à la protection de l’environnement,
 
@@ -2164,16 +2180,9 @@ loi.
 2 Le Conseil fédéral coordonne les enquêtes et les banques de données sur le plan
 
 fédéral et cantonal.
-3 Il décide quelles données concernant les substances et les organismes et recueillies
-
-en vertu de la législation sur le génie génétique, les denrées alimentaires, les produits
-thérapeutiques, les produits chimiques et l’agriculture ainsi que sur les épidémies et
-les épizooties sont communiquées à l’Office.85
-
 82
 83
 84
-85
 
 Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
 (RO 1997 1155; FF 1993 II 1337).
@@ -2181,15 +2190,19 @@ Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1
 (RO 1997 1155; FF 1993 II 1337).
 Introduit par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
 (RO 1997 1155; FF 1993 II 1337).
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 21 mars 2003 sur le génie génétique,
-en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
 
 31
 
 814.01
-Art. 44a86
 
 Protection de l’équilibre écologique
+
+3 Il décide quelles données concernant les substances et les organismes et recueillies
+
+en vertu de la législation sur le génie génétique, les denrées alimentaires, les produits
+thérapeutiques, les produits chimiques et l’agriculture ainsi que sur les épidémies et
+les épizooties sont communiquées à l’Office.85
+Art. 44a86
 
 Plans de mesures relatifs aux pollutions atmosphériques
 
@@ -2225,6 +2238,7 @@ organismes, que ces relevés soient conservés et qu’ils soient communiqués a
 
 substances ou des organismes qui peuvent constituer une menace pour l’environnement ou qui sont mis dans le commerce pour la première fois.89
 
+85
 86
 87
 88
@@ -2232,6 +2246,8 @@ substances ou des organismes qui peuvent constituer une menace pour l’environn
 
 32
 
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 21 mars 2003 sur le génie génétique,
+en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
 Introduit par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
 (RO 1997 1155; FF 1993 II 1337).
 Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
@@ -2249,9 +2265,8 @@ Art. 47
 
 Secret de fonction90
 
-1 et 2 … 91
+1 et 2 …91
 3 Toutes les personnes chargées de l’application de la présente loi, de même que les
-
 experts ou les membres de commissions et groupes de travail, sont tenus de respecter
 le secret de fonction.
 4 La communication à une autorité étrangère et à des organisations internationales
