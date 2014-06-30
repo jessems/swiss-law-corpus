@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/250"
 title: "Ordinanza del 1° novembre 2006 sulle dogane (OD)"
 short: "OD"
 lang: "it"
-version: "2013-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/250/20131001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-250-20131001-it-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/250/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-250-20140701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza sulle dogane
 631.01
 
 (OD)
-del 1° novembre 2006 (Stato 1° ottobre 2013)
+del 1° novembre 2006 (Stato 1° luglio 2014)
 
 Il Consiglio federale svizzero,
 vista la legge del 18 marzo 20051 sulle dogane (LD);
@@ -78,7 +78,7 @@ Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 201
 631.01
 d.
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 perseguire infrazioni in ambito doganale.
 
@@ -146,7 +146,7 @@ da Stati che non concedono la reciprocità.
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 Art. 6
 
@@ -224,7 +224,7 @@ dal 1° gen. 2008 (RU 2007 6657).
 631.01
 Art. 9
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Trasferimento dell’esercizio di imprese estere
 (art. 8 cpv. 2 lett. a LD)
@@ -314,7 +314,7 @@ scorte i pezzi di ricambio per battelli e i relativi equipaggiamenti.
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 Art. 12
 
@@ -388,7 +388,7 @@ Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° giu. 200
 
 631.01
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 mente per uso proprio, sono considerate masserizie di trasloco, se le altre condizioni
 di cui al capoverso 3 lettera a sono adempiute e l’importazione avviene in relazione
@@ -461,7 +461,7 @@ Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 Art. 16
 
@@ -541,7 +541,7 @@ Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° giu. 200
 631.01
 Art. 18
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Veicoli per invalidi
 (art. 8 cpv. 2 lett. e LD)
@@ -614,7 +614,7 @@ Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° giu. 200
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 2 Simili oggetti sono pure esenti da dazio, se sono esposti in:
 
@@ -689,7 +689,7 @@ Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° giu. 200
 631.01
 c.
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 sotto forma di collaborazione con altri artisti o istituzioni allo scopo di
 apprendere o approfondire tecniche e competenze artistiche.
@@ -770,7 +770,7 @@ Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° giu. 200
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 2 È soggetta a dazio l’importazione di uva e vino che eccede i quantitativi stabiliti
 
@@ -851,7 +851,7 @@ modelli e campioni di merci che non sono destinati alla vendita né al consumo;
 631.01
 b.
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 modelli di merci per la raccolta di ordinazioni nelle seguenti quantità:
 1. merci utilizzabili sino a un valore della merce di 100 franchi per modello;
@@ -919,7 +919,7 @@ Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 201
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 merci in libera pratica secondo il diritto doganale, ma al massimo sino a concorrenza
 di tale importo.
@@ -986,7 +986,7 @@ se in tal modo le condizioni di concorrenza sono notevolmente pregiudicate.
 
 631.01
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Art. 3421
 
@@ -1066,7 +1066,7 @@ Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 201
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 b.
 
@@ -1139,7 +1139,7 @@ RS 0.631.250.112
 
 631.01
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 2 L’identità della merce dev’essere comprovata.
 
@@ -1217,7 +1217,7 @@ attivo.
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 Art. 42
 
@@ -1290,7 +1290,7 @@ dal 1° gen. 2013.
 
 631.01
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 casi l’Amministrazione delle dogane accorda una riduzione doganale. Nella domanda dev’essere comprovato l’impiego della merce.
 4 La domanda di restituzione o riduzione dei tributi doganali o per la concessione
@@ -1352,7 +1352,7 @@ di un’autorizzazione per il perfezionamento passivo alla condizione che il man
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 Art. 48
 
@@ -1418,7 +1418,7 @@ territorio nazionale è eccessivo rispetto al prodotto finito.
 631.01
 Art. 51
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Impegno d’impiego
 (art. 14 cpv. 1 LD)
@@ -1484,7 +1484,7 @@ cui all’articolo 14 capoversi 4 e 5 LD.
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 Sezione 7: Prodotti agricoli
 Art. 55
@@ -1557,7 +1557,7 @@ RS 916.121.10
 
 631.01
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 c.
 
@@ -1619,7 +1619,7 @@ Nuovo testo giusta il n. II dell’ O del 14 nov. 2007, in vigore dal 1° gen. 2
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 Sezione 8: Traffico turistico
 Art. 63
@@ -1654,114 +1654,133 @@ Provviste da viaggio
 (art. 16 cpv. 1 LD)
 
 La quantità di derrate alimentari e di bevande analcoliche pronte per l’uso che corrisponde al consumo giornaliero di una persona è esente da dazio.
-Art. 65
+Art. 6533
 
-Quantità di bevande alcoliche e di manufatti di tabacco
-ammesse in franchigia
+Quantità ammesse in franchigia
 (art. 16 cpv. 1 LD)
 
-1 Bevande alcoliche e manufatti di tabacco sono esenti da dazio nelle seguenti quan-
+1 Oltre alle merci ammesse in franchigia di cui agli articoli 63 e 64, sono esenti da
 
-tità massime:
+dazio le merci del traffico turistico.
+2 Per le seguenti merci le quantità massime esenti da dazio sono fissate come segue:
+
 a.
+
+33
+
+carne e preparazioni di carne, ad eccezione della
+selvaggina:
+
+1 kg
 
 b.
 
+burro e crema di latte:
+
+1 l/kg
+
+c.
+
+oli, grassi e margarina per l’alimentazione umana:
+
+5 l/kg
+
+d.
+
 bevande alcoliche:
-1. con un tenore di alcole sino a 15 % vol.
-2. con un tenore di alcole di più di 15 % vol.
+1. con tenore alcolico fino a 18 % vol.
+2. con tenore alcolico superiore a 18 % vol.
 
-2 litri e
-1 litro;
+5 l, e
+1l
 
-manufatti di tabacco:
-1. sigarette
-200 pezzi
-2. sigari
-50 pezzi
-3. tabacco trinciato
-250 grammi o
-4. una scelta di questi prodotti in quantità proporzionale.
-
-2 La franchigia doganale è esclusa per persone al di sotto dei 17 anni.
+Nuovo testo giusta il n. I dell’O del 2 apr. 2014, in vigore dal 1° lug. 2014
+(RU 2014 979).
 
 23
 
 631.01
-Art. 66
 
-Ordinamento generale
+e.
 
-Limite di franchigia secondo il valore
+Ordinamento generale delle dogane
+
+tabacchi manufatti:
+1. sigarette/sigari
+2. altri tabacchi manufatti
+3. una scelta di questi prodotti in quantità proporzionale
+
+f.
+
+250 pezzi, o
+250 grammi, o
+
+carburanti importati nei bidoni di scorta di un veicolo
+conformemente all’articolo 34 capoverso 2 dell’ordinanza
+del 20 novembre 199634 sull’imposizione degli oli minerali 25 l
+
+Art. 6635
+
+Concessione delle quantità ammesse in franchigia
 (art. 16 cpv. 1 LD)
 
-1 Merci del traffico turistico sono esenti da dazio sino a un valore complessivo di
+1 Le quantità ammesse in franchigia di cui all’articolo 65 capoverso 2 lettere a–e
 
-300 franchi per persona, se il viaggiatore le importa per uso privato o come regali.
-Le merci esenti da dazio di cui agli articoli 63–65, nonché le bevande alcoliche e i
-manufatti di tabacco soggetti a dazio non sono considerati ai fini del calcolo del
-valore complessivo.
-2 Sono eccettuati dal limite di franchigia secondo il valore le bevande alcoliche e i
-manufatti di tabacco, nonché i prodotti agricoli nelle quantità soggette a dazio secondo l’aliquota di dazio fuori contingente conformemente all’articolo 47 dell’ordinanza del 26 ottobre 201133 sulle importazioni agricole.34
-3 Il DEFR può fissare quantitativi massimi per altri prodotti agricoli, se vi sono da
+sono concesse solo per le merci del traffico turistico importate per uso privato o
+come regali.
+2 Le quantità ammesse in franchigia di cui agli articoli 64 e 65 capoverso 2 lettere a–
 
-prevedere pregiudizi per le condizioni di concorrenza.
-4 Se il valore complessivo delle merci supera 300 franchi, tutto il quantitativo impor-
+e sono concesse alla stessa persona una sola volta al giorno.
+3 Le quantità ammesse in franchigia di cui all’articolo 65 capoverso 2 lettere d ed e
 
-tato è soggetto a dazio. I limiti di franchigia secondo il valore per più persone non
-possono essere cumulati.
-Art. 67
+sono concesse alle persone che hanno almeno 17 anni.
+4 La quantità ammessa in franchigia di cui all’articolo 65 capoverso 2 lettera f è
 
-Frequenza del diritto alla franchigia
-(art. 16 cpv. 1 LD)
-
-Alla stessa persona sono concessi una sola volta al giorno:
-a.
-
-le quantità ammesse in franchigia e il limite di franchigia secondo il valore
-di cui agli articoli 64, 65 e 66 capoverso 1;
-
-b.
-
-i quantitativi esenti da dazio per prodotti agricoli secondo l’articolo 66 capoverso 2.
-
+concessa per veicolo.
+Art. 6736
 Art. 68
 
 Aliquote forfetarie
 (art. 16 cpv. 1 LD)
 
-1 I dazi d’importazione su merci del traffico turistico soggette a dazio sono calcolati
+1 Se le condizioni per la concessione delle quantità ammesse in franchigia non sono
 
-secondo aliquote forfetarie.
+adempiute, le merci di cui agli articoli 63–65 sono soggette a dazio secondo le
+aliquote forfetarie.37
 2 Le aliquote forfetarie comprendono tutti i dazi calcolati sulla stessa base applicata
 
 ai dazi doganali.
 3 Il DEFR fissa le aliquote di dazio forfetarie.
 
-33
 34
+35
+36
+37
 
 24
 
-RS 916.01
-Nuovo testo giusta il n. 1 dell’all. 7 all’O del 26 ott. 2011 sulle importazioni agricole,
-in vigore dal 1° gen. 2012 (RU 2011 5325).
+RS 641.611
+Nuovo testo giusta il n. I dell’O del 2 apr. 2014, in vigore dal 1° lug. 2014
+(RU 2014 979).
+Abrogato dal n. I dell’O del 2 apr. 2014, con effetto dal 1° lug. 2014 (RU 2014 979).
+Nuovo testo giusta il n. I dell’O del 2 apr. 2014, in vigore dal 1° lug. 2014
+(RU 2014 979).
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 Sezione 9: Negozi in zona franca di tasse e ristoranti di bordo
 Art. 69
 
 Negozi in zona franca di tasse nel traffico aereo
 
-(art. 17 cpv. 1 e 1bis LD)35
+(art. 17 cpv. 1 e 1bis LD)38
 
 1 Nei negozi in zona franca di tasse le seguenti merci possono essere vendute in
 
 esenzione di dazio a viaggiatori in volo verso il territorio doganale estero o in arrivo
-da quest’ultimo:36
+da quest’ultimo:39
 a.
 
 bevande spiritose;
@@ -1776,7 +1795,7 @@ prodotti di bellezza e per la cura del corpo;
 
 d.
 
-manufatti di tabacco.
+tabacchi manufatti40.
 
 2 L’immagazzinamento è retto dalle disposizioni sul deposito doganale aperto.
 
@@ -1808,21 +1827,24 @@ Classificazione tariffale
 1 Base
 
 della classificazione nella tariffa doganale è l’allegato 1 della legge del
-9 ottobre 198637 sulla tariffa delle dogane.
+9 ottobre 198641 sulla tariffa delle dogane.
 
 2 Per l’interpretazione dell’allegato 1 della legge 9 ottobre 1986 sulla tariffa delle
 
 dogane ci si riferisce alle spiegazioni relative alla tariffa doganale e alle decisioni
 sulla tariffazione delle merci pubblicate dall’Amministrazione delle dogane.
 
-35
-36
-37
+38
+39
+40
+41
 
 Nuovo testo giusta il n. I dell’O del 20 apr. 2011, in vigore dal 1° giu. 2011
 (RU 2011 1747).
 Nuovo testo giusta il n. I dell’O del 20 apr. 2011, in vigore dal 1° giu. 2011
 (RU 2011 1747).
+Nuova espr. giusta il n. I dell’O del 2 apr. 2014, in vigore dal 1° lug. 2014
+(RU 2014 979).
 RS 632.10
 
 25
@@ -1830,16 +1852,16 @@ RS 632.10
 631.01
 Art. 72
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Origine preferenziale
 (art. 20 cpv. 1 LD)
 
 Base per la determinazione dell’origine preferenziale sono le disposizioni:
-a.38 degli accordi internazionali elencati nell’allegato 1 dell’ordinanza del
-18 giugno 200839 sul libero scambio 1 e nell’allegato 1 dell’ordinanza del
-27 giugno 199540 sul libero scambio 2;
-b.41 dell’ordinanza del 30 marzo 201142 sulle regole d’origine.
+a.42 degli accordi internazionali elencati nell’allegato 1 dell’ordinanza del
+18 giugno 200843 sul libero scambio 1 e nell’allegato 1 dell’ordinanza del
+27 giugno 199544 sul libero scambio 2;
+b.45 dell’ordinanza del 30 marzo 201146 sulle regole d’origine.
 Art. 73
 
 Requisiti per informazioni in materia di tariffa e di origine
@@ -1889,11 +1911,11 @@ può rinunciare a rilasciare l’informazione in materia di tariffa e di origine
 
 5 Essa può trattenere la documentazione inoltrata senza obbligo d’indennità.
 
-38
-39
-40
-41
 42
+43
+44
+45
+46
 
 26
 
@@ -1907,7 +1929,7 @@ RS 946.39
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 Art. 74
 
@@ -1984,7 +2006,7 @@ relativi al trasporto o per proteggere la merce.
 
 631.01
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Art. 78
 
@@ -2035,7 +2057,7 @@ doganale procede all’imposizione definitiva delle merci, per le quali è chies
 riduzione dei tributi, la franchigia doganale o l’agevolazione doganale all’aliquota di
 dazio massima applicabile in funzione della loro natura.
 
-Art. 80a43
+Art. 80a47
 
 Rinuncia alla presentazione di una prova dell’origine
 
@@ -2043,11 +2065,11 @@ Rinuncia alla presentazione di una prova dell’origine
 
 prodotti originari, l’Amministrazione delle dogane concede l’imposizione
 all’aliquota preferenziale, conformemente a uno degli accordi di libero scambio di
-cui all’allegato 1 dell’ordinanza del 18 giugno 200844 sul libero scambio 1 o all’allegato 1 dell’ordinanza del 27 giugno 199545 sul libero scambio 2, senza la presentazione di una prova dell’origine se:
+cui all’allegato 1 dell’ordinanza del 18 giugno 200848 sul libero scambio 1 o all’allegato 1 dell’ordinanza del 27 giugno 199549 sul libero scambio 2, senza la presentazione di una prova dell’origine se:
 
-43
-44
-45
+47
+48
+49
 
 28
 
@@ -2066,7 +2088,7 @@ RS 632.319
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 c.
 
@@ -2083,8 +2105,8 @@ il relativo accordo di libero scambio non prevede altrimenti.
 
 2 La rinuncia alla presentazione di prove dell’origine per prodotti originari di un
 
-Paese o territorio di cui all’allegato 1 dell’ordinanza del 16 marzo 200746 sulle
-preferenze tariffali si fonda sull’ordinanza del 30 marzo 201147 sulle regole
+Paese o territorio di cui all’allegato 1 dell’ordinanza del 16 marzo 200750 sulle
+preferenze tariffali si fonda sull’ordinanza del 30 marzo 201151 sulle regole
 d’origine.
 Art. 81
 
@@ -2134,8 +2156,8 @@ rizzazione dell’Amministrazione delle dogane.
 risultano dall’abbandono delle merci, devono essere assunti dalla persona soggetta
 all’obbligo di dichiarazione.
 
-46
-47
+50
+51
 
 RS 632.911
 RS 946.39
@@ -2144,7 +2166,7 @@ RS 946.39
 
 631.01
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 3 Invece
 
@@ -2214,7 +2236,7 @@ tale errore avrebbe potuto essere riconosciuto al momento della dichiarazione do
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 b.
 
@@ -2298,7 +2320,7 @@ decisione d’imposizione in forma cartacea o per via elettronica.
 
 631.01
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Art. 93
 
@@ -2344,7 +2366,7 @@ l’impegno d’impiego di cui all’articolo 51;
 c.
 
 la base di computo dei dazi ai sensi dell’articolo 2 della legge del 9 ottobre
-198648 sulla tariffa delle dogane è sconosciuta o non è stata determinata
+198652 sulla tariffa delle dogane è sconosciuta o non è stata determinata
 definitivamente;
 
 d.
@@ -2376,7 +2398,7 @@ Dati e documenti soggetti all’obbligo di conservazione
 
 I seguenti dati e documenti devono essere conservati:
 
-48
+52
 
 32
 
@@ -2404,7 +2426,7 @@ RS 632.10
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 f.
 
@@ -2462,9 +2484,9 @@ b.
 i dati e documenti in relazione a merci del traffico turistico: durante almeno
 un anno;
 
-c.49 i documenti giustificativi relativi alle prove dell’origine: durante almeno tre
+c.53 i documenti giustificativi relativi alle prove dell’origine: durante almeno tre
 anni;
-d.50 i dati e documenti negli altri casi, segnatamente la contabilità delle merci e i
+d.54 i dati e documenti negli altri casi, segnatamente la contabilità delle merci e i
 documenti di fabbricazione concernenti il traffico di perfezionamento e le
 merci con agevolazioni doganali in funzione dello scopo d’impiego: durante
 almeno cinque anni.
@@ -2480,8 +2502,8 @@ supporto elettronico.
 2 La concordanza fra i dati e documenti e il caso specifico sul quale si fondano
 
 dev’essere garantita.
-49
-50
+53
+54
 
 Nuovo testo giusta il n. 1 dell’all. all’O del 23 mag. 2012 sul rilascio di prove
 dell’origine, in vigore dal 1° lug. 2012 (RU 2012 3477).
@@ -2492,7 +2514,7 @@ vigore dal 1° lug. 2012 (RU 2012 3477).
 
 631.01
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 3 I dati e documenti possono essere modificati solo se la modifica è riconoscibile.
 4 Gli originali delle prove e dei certificati d’origine devono essere conservati con-
@@ -2522,7 +2544,7 @@ esaminare regolarmente i supporti di dati quanto alla loro integrità e leggibil
 2 L’accesso, la leggibilità e la valutazione dei dati e documenti nel territorio doga-
 
 nale o nell’enclave doganale svizzera devono essere garantiti in ogni momento.
-3 Gli articoli 9 e 10 dell’ordinanza del 24 aprile 200251 sui libri di commercio sono
+3 Gli articoli 9 e 10 dell’ordinanza del 24 aprile 200255 sui libri di commercio sono
 
 applicabili per analogia.
 Art. 99
@@ -2533,7 +2555,7 @@ Correzione di decisioni d’imposizione
 Se, durante il periodo di conservazione (art. 96), l’Amministrazione delle dogane
 esegue un controllo, essa può correggere la decisione d’imposizione in base all’aliquota doganale massima adottata al momento della precedente imposizione applicabile secondo il genere di merce, e riscuotere posticipatamente i tributi doganali se:
 
-51
+55
 
 34
 
@@ -2552,7 +2574,7 @@ RS 221.431
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 Capitolo 3: Disposizioni procedurali speciali
 Sezione 1:
@@ -2630,7 +2652,7 @@ zione (ufficio doganale di controllo).
 
 631.01
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 4 Il titolare dell’autorizzazione deve comunicare all’Amministrazione delle dogane
 
@@ -2671,7 +2693,7 @@ Forma della dichiarazione doganale
 (art. 42 cpv. 1 lett. a e d LD)
 
 La dichiarazione doganale è effettuata elettronicamente.
-Art. 105a52
+Art. 105a56
 
 Dichiarazione doganale semplificata
 (art. 42 cpv. 1 lett. a e d LD)
@@ -2680,7 +2702,7 @@ Dichiarazione doganale semplificata
 
 dichiarazione doganale semplificata per un invio di merci:
 
-52
+56
 
 36
 
@@ -2718,7 +2740,7 @@ Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 2 Per un invio di cui al capoverso 1 non assoggettato all’imposta sul valore aggiunto
 
@@ -2738,7 +2760,7 @@ non siano elusi disposti di natura non doganale.
 
 della dichiarazione doganale semplificata qualora vengano pregiudicati la riscossione dei tributi o l’osservanza di disposti di natura non doganale oppure non siano
 rispettate le condizioni e gli oneri fissati nell’autorizzazione di cui all’articolo 103.
-Art. 105b53
+Art. 105b57
 
 Obbligo di ricorrere alla dichiarazione doganale semplificata
 (art. 42 cpv. 1 lett. a e d LD)
@@ -2754,7 +2776,7 @@ b.
 
 presenta una relativa domanda all’Amministrazione delle dogane.
 
-Art. 105c54
+Art. 105c58
 
 Rinuncia alla decisione d’imposizione
 (art. 38 e 42 LD)
@@ -2779,8 +2801,8 @@ Campo d’applicazione
 La procedura della spedizione autorizzata è applicabile a:
 a.
 
-53
-54
+57
+58
 
 merci in libera pratica secondo il diritto doganale che sono destinate
 all’esportazione e per le quali lo speditore autorizzato è una persona soggetta
@@ -2793,7 +2815,7 @@ Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2
 631.01
 b.
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 merci che sottostanno alla vigilanza doganale.
 
@@ -2855,7 +2877,7 @@ scambi o danni. L’ufficio doganale di controllo decide sul seguito della proce
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 Art. 112
 
@@ -2875,7 +2897,7 @@ sua esecuzione non sia possibile prima della scadenza del periodo d’intervento
 
 zato, le merci sono considerate liberate.
 
-Sezione 3a:55
+Sezione 3a:59
 Disposizioni concernenti gli operatori economici autorizzati
 Art. 112a
 
@@ -2918,7 +2940,7 @@ Condizioni materiali
 La qualifica di AEO è concessa alle persone che soddisfano i criteri di cui agli
 articoli 1–5 dell’allegato II dell’Accordo sulla facilitazione e la sicurezza doganali.
 Tali criteri comprendono:
-55
+59
 
 Introdotta dal n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6233).
 
@@ -2926,7 +2948,7 @@ Introdotta dal n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2
 
 631.01
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 a.
 
@@ -2965,8 +2987,8 @@ Il sistema di tenuta dei libri contabili e, se del caso, dei documenti relativi 
 a.
 
 tiene i libri contabili secondo i principi ammessi dalla pratica commerciale ai
-sensi degli articoli 662–670 e 957–963 del Codice delle obbligazioni56 o
-dell’ordinanza del 24 aprile 200257 sui libri di commercio;
+sensi degli articoli 662–670 e 957–963 del Codice delle obbligazioni60 o
+dell’ordinanza del 24 aprile 200261 sui libri di commercio;
 
 b.
 
@@ -2987,8 +3009,8 @@ Solvibilità finanziaria
 La solvibilità finanziaria è considerata comprovata se il richiedente:
 a.
 
-56
-57
+60
+61
 
 40
 
@@ -3000,13 +3022,13 @@ RS 221.431
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 b.
 
 nei tre anni precedenti la presentazione della domanda non ha inoltrato
 alcuna domanda di concordato ai sensi dell’articolo 293 della legge federale
-dell’11 aprile 188958 sulla esecuzione e sul fallimento (LEF) e se contro di
+dell’11 aprile 188962 sulla esecuzione e sul fallimento (LEF) e se contro di
 lui non è stata avanzata alcuna domanda di fallimento ai sensi degli articoli
 166 e 190–193 LEF.
 
@@ -3065,7 +3087,7 @@ informa con una decisione di non entrata nel merito.
 
 amministrativo conformemente all’articolo 116 LD.
 
-58
+62
 
 RS 281.1
 
@@ -3073,7 +3095,7 @@ RS 281.1
 
 631.01
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Art. 112k
 
@@ -3145,7 +3167,7 @@ passa in giudicato.
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 Art. 112n
 
@@ -3205,9 +3227,9 @@ previsti agli articoli 7 e 8 dell’allegato II dell’Accordo sulla facilitazio
 
 631.01
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
-Sezione 3b:59
+Sezione 3b:63
 Dichiarazione sommaria di entrata e di uscita ai fini della sicurezza
 (art. 2 cpv. 2 LD)
 
@@ -3259,7 +3281,7 @@ Decisione d’imposizione
 Nel traffico turistico, l’ufficio doganale emette la decisione d’imposizione solo per
 merci soggette a tributi.
 
-59
+63
 
 44
 
@@ -3267,7 +3289,7 @@ Introdotta dal n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 Sezione 5: Dichiarazione collettiva periodica
 (art. 42 cpv. 1 lett. c LD)
@@ -3349,14 +3371,14 @@ il quale hanno luogo le importazioni.
 
 631.01
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 3 Il certificato di reddito è valido solo per l’anno corrente e per i prodotti e i quanti-
 
 tativi ivi indicati.
 4 Il gestore deve dichiarare ogni importazione di merci secondo la forma prescritta
 
-dall’Amministrazione delle dogane.60
+dall’Amministrazione delle dogane.64
 Art. 119
 
 Mezzi di produzione agricoli
@@ -3408,7 +3430,7 @@ dogane l’orario prevedibile del traffico merci transfrontaliero.
 2 Esso deve annunciare anticipatamente all’Amministrazione delle dogane i viaggi
 
 effettivi del traffico merci e passeggeri transfrontaliero.
-60
+64
 
 46
 
@@ -3416,7 +3438,7 @@ Introdotto dal n. I dell’O del 22 apr. 2009, in vigore dal 1° giu. 2009 (RU 2
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 3 L’Amministrazione
 
@@ -3480,7 +3502,7 @@ Le imprese di tram e di autobus devono trasportare gratuitamente il personale de
 631.01
 Art. 129
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Notifica di viaggi non regolari nel traffico delle persone
 (art. 44 cpv. 1 LD)
@@ -3546,7 +3568,7 @@ dell’ufficio doganale.
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 3 Se, a causa di un pericolo incombente, occorre procedere subito allo scarico della
 
@@ -3616,7 +3638,7 @@ doganali che si trovano tra il confine doganale e Rheinfelden o in direzione opp
 
 631.01
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Sezione 10: Traffico aereo
 Art. 138
@@ -3683,7 +3705,7 @@ doganale, la direzione dell’aerodromo o, in sua assenza, il comandante deve in
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 3 Qualora, in caso di pericolo incombente o forza maggiore, un aeromobile debba
 
@@ -3709,7 +3731,7 @@ circolano senza atterraggio nel territorio doganale estero da un aerodromo
 nazionale verso lo stesso di ritorno o verso un altro aerodromo nazionale.
 
 2 Le merci trasportate in aeromobili devono essere presentate ma non dichiarate se,
-dopo un unico atterraggio, lasciano nuovamente il territorio doganale intatte.61
+dopo un unico atterraggio, lasciano nuovamente il territorio doganale intatte.65
 
 Art. 144
 
@@ -3718,10 +3740,10 @@ Regime di transito
 
 Nel traffico aereo di linea, la dichiarazione per il regime di transito nel territorio
 doganale può aver luogo sulla base del manifesto conformemente all’articolo 111
-della Convenzione del 20 maggio 198762 relativa ad un regime comune di transito.
-Art. 145 a 15063
+della Convenzione del 20 maggio 198766 relativa ad un regime comune di transito.
+Art. 145 a 15067
 
-Sezione 11: Liste di passeggeri e merci64
+Sezione 11: Liste di passeggeri e merci68
 (art. 44 cpv. 2 LD)
 
 Art. 151
@@ -3729,13 +3751,13 @@ Art. 151
 attraverso il confine doganale, ai fini della lotta e del perseguimento di infrazioni
 doganali come pure ai fini dell’esecuzione di disposti federali di natura non doganale, su richiesta dell’Amministrazione delle dogane:
 
-a.65 le imprese che trasportano persone o merci nel traffico transfrontaliero per
+a.69 le imprese che trasportano persone o merci nel traffico transfrontaliero per
 ferrovia, autobus, battello e per via aerea; e
-61
-62
-63
-64
 65
+66
+67
+68
+69
 
 Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012
 (RU 2012 3837).
@@ -3751,7 +3773,7 @@ Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 201
 631.01
 b.
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 gli esercenti di aerodromi
 
@@ -3816,7 +3838,7 @@ validità.
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 Art. 155
 
@@ -3887,7 +3909,7 @@ merce durante il suo deposito, nonché l’ispezione, l’esame, il cambio d’i
 
 631.01
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 la suddivisione, la cernita, l’eliminazione dell’imballaggio esterno e il prelievo di
 modelli e campioni.
@@ -3956,7 +3978,7 @@ all’Amministrazione delle dogane.
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 3 L’Amministrazione delle dogane può rinnovare le autorizzazioni conformemente
 
@@ -4040,7 +4062,7 @@ di controllo e procedura, nonché prescrizioni procedurali formali.
 
 631.01
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Art. 167
 
@@ -4111,7 +4133,7 @@ cabili le disposizioni degli articoli 165–168.
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 Sezione 5: Regime del perfezionamento passivo
 Art. 171
@@ -4197,7 +4219,7 @@ provare secondo la forma prescritta che le merci esportate per il perfezionament
 
 631.01
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 state nuovamente trasportate in territorio doganale entro il termine prescritto
 quali prodotti perfezionati; e
@@ -4260,7 +4282,7 @@ non rispetta le condizioni e gli oneri fissati nell’autorizzazione; o
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 c.
 
@@ -4329,7 +4351,7 @@ elencate nell’allegato 2.
 
 631.01
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Art. 183
 
@@ -4405,10 +4427,10 @@ l.
 
 precedente prova dell’origine;
 
-m. eventualmente carattere comune T-2 ai sensi della Convenzione del 20 maggio 198766 relativa ad un regime comune di transito;
+m. eventualmente carattere comune T-2 ai sensi della Convenzione del 20 maggio 198770 relativa ad un regime comune di transito;
 n.
 
-66
+70
 
 60
 
@@ -4426,7 +4448,7 @@ RS 0.631.242.04
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 2 L’inventario deve essere tenuto mediante l’elaborazione elettronica dei dati (EED).
 
@@ -4489,7 +4511,7 @@ ricorso e in caso di pagamenti rateali.
 
 631.01
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Art. 187
 
@@ -4542,9 +4564,9 @@ Art. 189
 
 Diritto determinante
 
-Per quanto le disposizioni seguenti non contengano prescrizioni deroganti, è applicabile l’articolo 49 dell’ordinanza del 5 aprile 200667 sulle finanze della Confederazione.
+Per quanto le disposizioni seguenti non contengano prescrizioni deroganti, è applicabile l’articolo 49 dell’ordinanza del 5 aprile 200671 sulle finanze della Confederazione.
 
-67
+71
 
 62
 
@@ -4552,7 +4574,7 @@ RS 611.01
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 Art. 190
 
@@ -4637,7 +4659,7 @@ negli altri casi: al 25 per cento almeno dei tributi doganali.
 
 631.01
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 2 Per transiti internazionali, l’ammontare della garanzia è determinato conforme-
 
@@ -4649,7 +4671,7 @@ Rinuncia alla garanzia
 
 1 Non è necessaria una garanzia nel regime dell’ammissione temporanea secondo
 
-l’articolo 34 capoverso 2bis, nella procedura di non riscossione nel regime del perfezionamento attivo e nel regime del perfezionamento passivo.68
+l’articolo 34 capoverso 2bis, nella procedura di non riscossione nel regime del perfezionamento attivo e nel regime del perfezionamento passivo.72
 2 L’Amministrazione delle dogane decide se, in altri casi, si può rinunciare alla
 
 garanzia.
@@ -4679,7 +4701,7 @@ Garanzia generale e garanzia singola
 
 a.
 
-una banca con sede in Svizzera, sottoposta alla vigilanza dell’Autorità di vigilanza dei mercati finanziari69; o
+una banca con sede in Svizzera, sottoposta alla vigilanza dell’Autorità di vigilanza dei mercati finanziari73; o
 
 b.
 
@@ -4692,8 +4714,8 @@ domicilio in Svizzera, che prova di essere in grado di rispondere per un singolo
 credito doganale.
 3 Essa può esigere che la fideiussione doganale sia prestata da più persone.
 
-68
-69
+72
+73
 
 64
 
@@ -4704,7 +4726,7 @@ cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 Art. 198
 
@@ -4784,7 +4806,7 @@ pagamento.
 
 631.01
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Art. 203
 
@@ -4870,7 +4892,7 @@ tamente se:
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 a.
 
@@ -4958,12 +4980,12 @@ ufficio competente di ricezione della garanzia;
 
 631.01
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 i.
 
 indicazione che le condizioni dell’obbligo di risarcimento dell’Amministrazione delle dogane sono rette dalle disposizioni della legge del 14 marzo
-195870 sulla responsabilità;
+195874 sulla responsabilità;
 
 j.
 
@@ -4989,8 +5011,8 @@ nel luogo di sequestro.
 3 L’Amministrazione delle dogane presenta entro dieci giorni dalla consegna del
 
 verbale di sequestro una domanda di esecuzione all’ufficio d’esecuzione competente
-nel luogo di sequestro.71
-4 Sono applicabili le corrispondenti disposizioni della LEF72.
+nel luogo di sequestro.75
+4 Sono applicabili le corrispondenti disposizioni della LEF76.
 5 In casi particolari si può rinunciare al sequestro di valori patrimoniali. I capoversi 1
 
 lettera b, 3 e 4 nonché l’articolo 209 lettere f e i non sono applicabili in questi casi.
@@ -5018,9 +5040,9 @@ Scopo
 
 mento penale o amministrativo.
 
-70
-71
-72
+74
+75
+76
 
 68
 
@@ -5031,7 +5053,7 @@ RS 281.1
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 Art. 213
 
@@ -5104,7 +5126,7 @@ persona autorizzata, se il valore della merce non supera 1000 franchi.
 
 631.01
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Art. 218
 
@@ -5173,12 +5195,12 @@ una persona od organizzazione incaricata di compiti di diritto pubblico.
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 Capitolo 4: Realizzazione del pegno doganale e vendita di titoli
-…73
+…77
 
-Art. 22174
+Art. 22178
 
 Realizzazione immediata
 (art. 87 cpv. 2 LD)
@@ -5196,7 +5218,7 @@ vengono messe agli atti.
 4 La merce o la cosa è consegnata al maggior offerente dietro pagamento immediato
 
 dell’intero prezzo d’acquisto.
-Art. 221a75
+Art. 221a79
 
 Vendita a trattativa privata
 (art. 87 cpv. 4 LD)
@@ -5232,9 +5254,9 @@ dell’intero prezzo d’acquisto.
 
 vata.
 
-73
-74
-75
+77
+78
+79
 
 Rimando abrogato dal n. I dell’O del 27 giu. 2012, con effetto dal 1° ago. 2012
 (RU 2012 3837).
@@ -5246,9 +5268,9 @@ Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2
 
 631.01
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
-Art. 221b76
+Art. 221b80
 
 Impiego del ricavato
 (art. 82 cpv. 2 e 87 LD)
@@ -5277,7 +5299,7 @@ conosciuta.
 4 L’Amministrazione delle dogane allestisce un conto finale scritto circa l’impiego
 
 del ricavato.
-Art. 221c77
+Art. 221c81
 
 Rinuncia alla realizzazione del pegno doganale
 (art. 87 LD)
@@ -5293,7 +5315,7 @@ b.
 
 il suo proprietario non è conosciuto.
 
-Art. 221d78
+Art. 221d82
 
 Incanto e vendita di titoli
 (art. 87 cpv. 3 e 5 LD)
@@ -5301,9 +5323,9 @@ Incanto e vendita di titoli
 Il DEFR disciplina la procedura dell’incanto di pegni doganali e della vendita di
 titoli.
 
-76
-77
-78
+80
+81
+82
 
 72
 
@@ -5313,10 +5335,10 @@ Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 Titolo 4: Amministrazione delle dogane
-Art. 221e79
+Art. 221e83
 
 Circondari doganali, regioni guardie di confine, nonché funzioni e
 gradi del Corpo delle guardie di confine
@@ -5353,7 +5375,7 @@ c.
 
 sono stati utilizzati per reati o si presume lo saranno.
 
-Art. 223a80
+Art. 223a84
 
 Presa in consegna di mezzi di prova da parte dell’autorità
 competente
@@ -5362,9 +5384,9 @@ competente
 Se l’autorità competente rifiuta di prendere in consegna oggetti, valori patrimoniali o
 altri mezzi di prova:
 
-79
+83
 
-80
+84
 
 a.
 
@@ -5384,7 +5406,7 @@ Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2
 
 631.01
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Art. 224
 
@@ -5468,16 +5490,16 @@ impronte digitali e del palmo della mano: il trattamento dei dati è discipli-
 
 631.01
 
-O sulle dogane
+Dogane. O
 
-nato dall’ordinanza del 21 novembre 200181 sul trattamento dei dati segnaletici;
+nato dall’ordinanza del 21 novembre 200185 sul trattamento dei dati segnaletici;
 b.
 
 nei casi previsti dall’articolo 103 capoverso 1 lettera a LD mediante:
 1. un profilo del DNA: il trattamento dei dati è disciplinato dalla legge del
-20 giugno 200382 sui profili del DNA,
-2.83 le immagini del viso: il trattamento è disciplinato dall’ordinanza del
-4 aprile 200784 sul trattamento dei dati AFD.
+20 giugno 200386 sui profili del DNA,
+2.87 le immagini del viso: il trattamento è disciplinato dall’ordinanza del
+4 aprile 200788 sul trattamento dei dati AFD.
 
 4 Essa deve cancellare i dati rilevati non appena:
 
@@ -5515,7 +5537,7 @@ c.
 
 armi da fuoco;
 
-d.85
+d.89
 
 dispositivi inabilitanti non letali.
 
@@ -5544,11 +5566,11 @@ cani di servizio.
 3 Il DEFR disciplina l’impiego di altri mezzi di autodifesa e coattivi equivalenti.
 2bis Le guardie di sicurezza adottano i provvedimenti necessari quando è minacciata
 la sicurezza dei passeggeri, dell’equipaggio o dell’aeromobile. Possono ricorrere alla
-81
-82
-83
-84
 85
+86
+87
+88
+89
 
 RS 361.3
 RS 363
@@ -5562,10 +5584,10 @@ dell’esercito, in vigore dal 1° gen. 2009 (RU 2008 5475).
 
 631.01
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 coercizione e a misure di polizia conformemente alla legge federale del 20 marzo
-200886 sulla coercizione e alle sue disposizioni esecutive.87
+200890 sulla coercizione e alle sue disposizioni esecutive.91
 Art. 228
 
 Personale dell’Amministrazione delle dogane al di fuori
@@ -5574,7 +5596,7 @@ del Corpo delle guardie di confine
 
 Il seguente personale dell’Amministrazione delle dogane al di fuori del Corpo delle
 guardie di confine può impiegare armi e altri mezzi di autodifesa e coattivi:
-a.88 il personale della Sezione antifrode doganale delle direzioni di circondario;
+a.92 il personale della Sezione antifrode doganale delle direzioni di circondario;
 b.
 
 il personale impiegato nel traffico turistico;
@@ -5620,9 +5642,9 @@ Il Corpo delle guardie di confine e il personale di cui all’articolo 228 posso
 impiegare la coercizione per adempiere i loro compiti e mantenere o ripristinare una
 situazione di legalità, segnatamente:
 
-86
-87
-88
+90
+91
+92
 
 76
 
@@ -5642,7 +5664,7 @@ Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 201
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 c.
 
@@ -5739,7 +5761,7 @@ minorenne ad allestire dichiarazioni doganali.
 631.01
 Art. 234
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Assistenza amministrativa internazionale
 (art. 115 cpv. 2 LD)
@@ -5756,7 +5778,7 @@ Formazione professionale superiore
 
 superiore del personale dell’Amministrazione delle dogane quale organizzazione del
 mondo del lavoro ai sensi dell’articolo 28 capoverso 2 della legge del 13 dicembre
-200289 sulla formazione professionale.
+200293 sulla formazione professionale.
 2 Essa è competente per l’emanazione di corrispondenti disposizioni e disciplina,
 
 segnatamente per quanto riguarda gli esami federali di professione e gli esami professionali federali superiori per il personale dell’Amministrazione delle dogane, le
@@ -5787,11 +5809,11 @@ Decisione circa l’obbligo di pagamento
 
 (art. 90 LD) e oggetto di un’infrazione non sono già stati determinati in occasione di
 un’imposizione doganale, è deciso l’obbligo di pagamento secondo gli articoli 12
-capoversi 1 e 2 e 63 della legge federale del 22 marzo 197490 sul diritto penale
+capoversi 1 e 2 e 63 della legge federale del 22 marzo 197494 sul diritto penale
 amministrativo (DPA).
 
-89
-90
+93
+94
 
 78
 
@@ -5800,7 +5822,7 @@ RS 313.0
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 2 La decisione circa l’obbligo di pagamento è intimata di regola all’imputato con-
 
@@ -5812,7 +5834,7 @@ Decisione di constatazione
 
 1 Se l’imputato non è stato dichiarato soggetto all’obbligo di pagamento conforme-
 
-mente all’articolo 12 capoversi 1 e 2 DPA91 o, in caso di semplice infrazione dei
+mente all’articolo 12 capoversi 1 e 2 DPA95 o, in caso di semplice infrazione dei
 divieti o di semplice inosservanza di prescrizioni d’ordine, non riconosce la classificazione tariffale, la quantità o il valore indicati nel processo verbale finale, egli può
 chiedere entro il termine determinante ai sensi dell’articolo 61 capoverso 3 DPA una
 decisione di constatazione.
@@ -5827,7 +5849,7 @@ Scoperta dell’infrazione dei divieti dopo l’imposizione doganale
 
 Se l’infrazione dei divieti è scoperta dopo l’imposizione doganale della merce e
 quest’ultima è ritirata o distrutta in seguito a un ordine delle autorità, i tributi doganali già pagati sono restituiti.
-Art. 240a92
+Art. 240a96
 
 Inosservanza di prescrizioni d’ordine
 (art. 127 cpv. 1 lett. a LD)
@@ -5835,9 +5857,9 @@ Inosservanza di prescrizioni d’ordine
 Sempre che non sia adempiuta la fattispecie legale di un’infrazione doganale, è
 punito ai sensi dell’articolo 127 capoverso 1 lettera a LD chiunque:
 
-91
-92
-93
+95
+96
+97
 
 a.
 
@@ -5865,7 +5887,7 @@ doganale autorizzata per tale corsa dall’Amministrazione delle dogane;
 e.
 
 non osserva le prescrizioni di cui agli articoli 5–12 dell’ordinanza del
-12 ottobre 201193 sulla statistica del commercio esterno;
+12 ottobre 201197 sulla statistica del commercio esterno;
 
 f.
 
@@ -5878,7 +5900,7 @@ RS 632.14
 
 631.01
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 g.
 
@@ -5902,65 +5924,65 @@ Titolo 6: Disposizioni finali
 Art. 241
 
 Modifica di allegati e appendici di trattati internazionali
-(art. 48a cpv. 1 LOGA94)
+(art. 48a cpv. 1 LOGA98)
 
 Il DEFR è autorizzato ad approvare le modifiche di allegati e appendici dei seguenti
 trattati internazionali:
 
-94
-95
-96
-97
 98
 99
 100
 101
 102
 103
+104
+105
+106
+107
 
 80
 
 1.
 
-Convenzione internazionale del 21 ottobre 198295 sull’armonizzazione dei
+Convenzione internazionale del 21 ottobre 198299 sull’armonizzazione dei
 controlli delle merci alle frontiere;
 
 2.
 
-Convenzione internazionale del 18 maggio 197396 per la semplificazione e
+Convenzione internazionale del 18 maggio 1973100 per la semplificazione e
 l’armonizzazione dei sistemi doganali;
 
 3.
 
-Convenzione del 26 giugno 199097 relativa all’ammissione temporanea;
+Convenzione del 26 giugno 1990101 relativa all’ammissione temporanea;
 
 4.
 
-Convenzione doganale del 6 dicembre 196198 concernente libretti A.T.A.
+Convenzione doganale del 6 dicembre 1961102 concernente libretti A.T.A.
 per l’ammissione temporanea delle merci;
 
 5.
 
-Convenzione doganale del 2 dicembre 197299 concernente i contenitori;
+Convenzione doganale del 2 dicembre 1972103 concernente i contenitori;
 
 6.
 
-Convenzione doganale del 4 giugno 1954100 concernente l’importazione
+Convenzione doganale del 4 giugno 1954104 concernente l’importazione
 temporanea dei veicoli stradali privati;
 
 7.
 
-Convenzione doganale del 18 maggio 1956101 concernente l’importazione
+Convenzione doganale del 18 maggio 1956105 concernente l’importazione
 temporanea, per uso privato, di imbarcazioni da diporto e di aeromobili;
 
 8.
 
-Convenzione doganale del 14 novembre 1975102 concernente il trasporto
+Convenzione doganale del 14 novembre 1975106 concernente il trasporto
 internazionale di merci con libretti TIR;
 
 9.
 
-Convenzione doganale del 18 maggio 1956103 concernente l’importazione
+Convenzione doganale del 18 maggio 1956107 concernente l’importazione
 temporanea di veicoli stradali commerciali;
 
 L del 21 mar. 1997 sull’organizzazione del Governo e dell’Amministrazione
@@ -5977,40 +5999,40 @@ RS 0.631.252.52
 
 631.01
 
-O sulle dogane
+Dogane. O
 
-10. Protocollo d’emendamento del 26 giugno 1999104 della Convenzione internazionale del 18 maggio 1973 per la semplificazione e l’armonizzazione dei
+10. Protocollo d’emendamento del 26 giugno 1999108 della Convenzione internazionale del 18 maggio 1973 per la semplificazione e l’armonizzazione dei
 sistemi doganali.
 Art. 242
 
 Approvazione di convenzioni su uffici a controlli nazionali abbinati
-(art. 48a cpv. 1 LOGA105)
+(art. 48a cpv. 1 LOGA109)
 
 Il DEFR è autorizzato ad approvare convenzioni riguardanti uffici a controlli nazionali abbinati conformemente ai seguenti accordi internazionali:
 1.
 
-Convenzione del 1° giugno 1961106 tra la Confederazione Svizzera e la
+Convenzione del 1° giugno 1961110 tra la Confederazione Svizzera e la
 Repubblica federale di Germania relativa agli uffici a controlli nazionali
 abbinati e al controllo in corso di viaggio;
 
 2.
 
-Convenzione del 2 settembre 1963107 tra la Confederazione Svizzera e la
+Convenzione del 2 settembre 1963111 tra la Confederazione Svizzera e la
 Repubblica d’Austria relativa agli uffici a controlli nazionali abbinati e al
 controllo in corso di viaggio;
 
 3.
 
-Convenzione del 28 settembre 1960108 tra la Confederazione Svizzera e la
+Convenzione del 28 settembre 1960112 tra la Confederazione Svizzera e la
 Francia concernente gli uffici a controlli nazionali abbinati e i controlli in
 corso di viaggio;
 
 4.
 
-Convenzione dell’11 marzo 1961109 tra la Confederazione Svizzera e la
+Convenzione dell’11 marzo 1961113 tra la Confederazione Svizzera e la
 Repubblica Italiana relativa agli uffici a controlli nazionali abbinati e al controllo in corso di viaggio.
 
-Art. 242a110
+Art. 242a114
 
 Disposizioni d’esecuzione
 (art. 130 LD)
@@ -6031,13 +6053,13 @@ Diritto previgente: abrogazione e modifica
 
 1 L’abrogazione del diritto previgente è disciplinata nell’allegato 3.
 2 La modifica del diritto vigente è disciplinata nell’allegato 4.
-104
-105
-106
-107
 108
 109
 110
+111
+112
+113
+114
 
 RS 0.631.21
 RS 172.010
@@ -6052,7 +6074,7 @@ Introdotto dal n. I dell’O del 22 apr. 2009, in vigore dal 1° giu. 2009 (RU 2
 631.01
 Art. 245
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Disposizioni transitorie relative al perfezionamento passivo
 di prodotti agricoli e prodotti di base
@@ -6062,19 +6084,19 @@ di prodotti agricoli e prodotti di base
 
 s’intendono prodotti valorizzabili della produzione vegetale e della detenzione di
 animali da reddito nel territorio doganale ai sensi dell’articolo 3 capoverso 1 lettera a
-della legge del 29 aprile 1998111 sull’agricoltura.
+della legge del 29 aprile 1998115 sull’agricoltura.
 2 La Direzione generale delle dogane presenta, per parere, una domanda per il rila-
 
 scio di un’autorizzazione alle organizzazioni e agli uffici federali interessati, se ciò è
 necessario per valutare le condizioni conformemente all’articolo 132 capoverso 7
 LD o all’articolo 46 capoverso 2 della presente ordinanza.
-Art. 246112
+Art. 246116
 
 Disposizione transitoria per la Posta Svizzera e i concessionari
 concernente la modifica del 27 giugno 2012
 
 Gli invii della postalettere e i pacchi che sono trasportati dalla Posta Svizzera nel
-quadro del servizio universale (art. 3 e 4 della legge del 30 apr. 1997113 sulle poste)
+quadro del servizio universale (art. 3 e 4 della legge del 30 apr. 1997117 sulle poste)
 o da operatori privati nell’ambito della loro concessione possono essere dichiarati in
 base al diritto previgente fino al 30 giugno 2013.
 Art. 247
@@ -6082,23 +6104,23 @@ Art. 247
 Entrata in vigore
 
 La presente ordinanza entra in vigore simultaneamente alla legge del 18 marzo
-2005114 sulle dogane.
+2005118 sulle dogane.
 
-111
-112
+115
+116
 
 RS 910.1
 Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012
 (RU 2012 3837).
-113 [RU 1997 2452, 2000 2355 all. n. 23, 2003 4297, 2006 2197 all. n. 85, 2007 5645.
+117 [RU 1997 2452, 2000 2355 all. n. 23, 2003 4297, 2006 2197 all. n. 85, 2007 5645.
 RU 2012 4993 all. n. I]. Vedi ora la LF del 17 dic. 2010 (RS 783.0).
-114 Entra in vigore il 1° mag. 2007.
+118 Entra in vigore il 1° mag. 2007.
 
 82
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 Allegato 1
 (art. 63 cpv. 1)
@@ -6163,7 +6185,7 @@ dalle rispettive squadre)
 
 631.01
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 21. gli equipaggiamenti da campeggio di ogni genere, come: tende, ombrelloni,
 cucine, frigoriferi, stoviglie, tavoli, sedie, biancheria da letto, bombole del
@@ -6174,48 +6196,48 @@ rispettive munizioni
 
 84
 
-O sulle dogane
+Dogane. O
 
 631.01
-Allegato 2115
+Allegato 2119
 (art. 182 cpv. 2)
 
 Merci sensibili
 Per merci sensibili s’intendono:
 
-115
-116
-117
-118
 119
 120
 121
+122
+123
+124
+125
 
 1.
 
 merci, indipendentemente dalla quantità, che presentano ingenti rischi di
 frode conformemente all’allegato I della Convenzione del 20 maggio
-1987116 relativa ad un regime comune di transito;
+1987120 relativa ad un regime comune di transito;
 
 2.
 
 animali e piante, parti di tali animali o piante, nonché loro derivati ai sensi
-dell’articolo 1 dell’ordinanza del 4 settembre 2013117 sulla circolazione delle
+dell’articolo 1 dell’ordinanza del 4 settembre 2013121 sulla circolazione delle
 specie di fauna e di flora protette;
 
 3.
 
 materiale bellico conformemente all’articolo 5 della legge federale del
-13 dicembre 1996118 sul materiale bellico;
+13 dicembre 1996122 sul materiale bellico;
 
 4.
 
 armi, accessori di armi e munizione conformemente all’articolo 4 della legge
-del 20 giugno 1997119 sulle armi;
+del 20 giugno 1997123 sulle armi;
 
 5.
 
-le seguenti merci conformemente alla legge del 9 ottobre 1986120 sulla tariffa delle dogane:
+le seguenti merci conformemente alla legge del 9 ottobre 1986124 sulla tariffa delle dogane:
 – biglietti di banca e titoli della voce di tariffa 4907,
 – monete della voce di tariffa 7118,
 – perle, diamanti, pietre preziose, pietre sintetiche, metalli preziosi e
@@ -6236,7 +6258,7 @@ LD;
 7.
 
 materiali nucleari e scorie radioattive conformemente all’articolo 3 lettere h
-e i della legge federale del 21 marzo 2003121 sull’energia nucleare;
+e i della legge federale del 21 marzo 2003125 sull’energia nucleare;
 
 Aggiornato dal n. II 1 dell’all. all’O del 4 set. 2013 sulla circolazione delle specie di fauna
 e di flora protette, in vigore dal 1° ott. 2013 (RU 2013 3111).
@@ -6251,36 +6273,36 @@ RS 732.1
 
 631.01
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 8.
 
-stupefacenti conformemente all’articolo 1 della legge del 3 ottobre 1951122
+stupefacenti conformemente all’articolo 1 della legge del 3 ottobre 1951126
 sugli stupefacenti;
 
 9.
 
-precursori e altre sostanze chimiche conformemente agli articoli 1 e 2 dell’ordinanza Swissmedic dell’8 novembre 1996123 sui precursori;
+precursori e altre sostanze chimiche conformemente agli articoli 1 e 2 dell’ordinanza Swissmedic dell’8 novembre 1996127 sui precursori;
 
 10. medicamenti conformemente all’articolo 4 capoverso 1 lettera a della legge
-del 15 dicembre 2000124 sugli agenti terapeutici;
+del 15 dicembre 2000128 sugli agenti terapeutici;
 11. materie esplosive, mezzi d’innesco, pezzi pirotecnici e polvere da fuoco conformemente agli articoli 5, 6, 7 e 7a della legge federale del 25 marzo
-1977125 sugli esplosivi;
-12. beni conformemente all’articolo 3 dell’ordinanza del 25 giugno 1997126 sul
+1977129 sugli esplosivi;
+12. beni conformemente all’articolo 3 dell’ordinanza del 25 giugno 1997130 sul
 controllo dei beni a duplice impiego;
-13. merci per le quali il Consiglio federale ha emanato misure coercitive conformemente all’articolo 184 capoverso 3 della Costituzione federale127 e
-all’articolo 2 della legge del 22 marzo 2002128 sugli embarghi;
+13. merci per le quali il Consiglio federale ha emanato misure coercitive conformemente all’articolo 184 capoverso 3 della Costituzione federale131 e
+all’articolo 2 della legge del 22 marzo 2002132 sugli embarghi;
 14. beni culturali conformemente all’articolo 2 capoverso 1 della legge del
-20 giugno 2003129 sul trasferimento dei beni culturali.
+20 giugno 2003133 sul trasferimento dei beni culturali.
 
-122
-123
-124
-125
 126
 127
 128
 129
+130
+131
+132
+133
 
 86
 
@@ -6296,7 +6318,7 @@ RS 444.1
 
 631.01
 
-O sulle dogane
+Dogane. O
 
 Allegato 3
 (art. 244 cpv. 1)
@@ -6305,54 +6327,50 @@ Diritto previgente: abrogazione
 I seguenti atti sono abrogati:
 1.
 
-Ordinanza del 10 luglio 1926130 della legge sulle dogane
+Ordinanza del 10 luglio 1926134 della legge sulle dogane
 
 2.
 
-Ordinanza del 3 febbraio 1999131 concernente lo sdoganamento con trasmissione elettronica di dati
+Ordinanza del 3 febbraio 1999135 concernente lo sdoganamento con trasmissione elettronica di dati
 
 3.
 
-Decreti del Consiglio federale del 29 aprile 1892132, del 15 giugno 1892133 e
-del 3 marzo 1911134 concernenti l’esclusione di Samnaun e di Sampuoir dalla linea doganale
+Decreti del Consiglio federale del 29 aprile 1892136, del 15 giugno 1892137 e
+del 3 marzo 1911138 concernenti l’esclusione di Samnaun e di Sampuoir dalla linea doganale
 
 4.
 
-Decreto del Consiglio federale del 21 luglio 1942135 che delega al Dipartimento federale delle finanze e delle dogane il diritto di istituire per certe
+Decreto del Consiglio federale del 21 luglio 1942139 che delega al Dipartimento federale delle finanze e delle dogane il diritto di istituire per certe
 merci dei dazi differenziali
 
 5.
 
-Ordinanza del 13 gennaio 1993136 concernente la procedura doganale applicabile agli speditori e ai destinatari autorizzati
+Ordinanza del 13 gennaio 1993140 concernente la procedura doganale applicabile agli speditori e ai destinatari autorizzati
 
 6.
 
-Ordinanza del 17 maggio 1995137 concernente la procedura doganale applicabile ai depositi doganali aperti
+Ordinanza del 17 maggio 1995141 concernente la procedura doganale applicabile ai depositi doganali aperti
 
 7.
 
-Ordinanza del 30 gennaio 2002138 concernente le agevolazioni tributarie nel
+Ordinanza del 30 gennaio 2002142 concernente le agevolazioni tributarie nel
 traffico viaggiatori
 
 8.
 
-Ordinanza del 19 luglio 1960139 concernente lo sdoganamento intermedio di
+Ordinanza del 19 luglio 1960143 concernente lo sdoganamento intermedio di
 veicoli stradali
 
 9.
 
-Ordinanza del 6 dicembre 1926140 sullo sdoganamento degli invii per ferrovia
+Ordinanza del 6 dicembre 1926144 sullo sdoganamento degli invii per ferrovia
 
-10. Ordinanza del 1° novembre 1940141 sul trattamento doganale degli invii per
+10. Ordinanza del 1° novembre 1940145 sul trattamento doganale degli invii per
 via d’acqua
-11. Ordinanza doganale del 7 luglio 1950142 sulla navigazione aerea
+11. Ordinanza doganale del 7 luglio 1950146 sulla navigazione aerea
 
-130
-
-131
-132
-133
 134
+
 135
 136
 137
@@ -6361,6 +6379,10 @@ via d’acqua
 140
 141
 142
+143
+144
+145
+146
 
 [CS 6 523; RU 1957 1040, 1960 267, 1961 1226, 1965 917, 1972 160, 1973 651, 1974
 1949, 1975 1209, 1993 1054, 1995 1818, 1997 1630 2779 n. II 35, 1999 704 n. II 15,
@@ -6382,27 +6404,27 @@ Non pubblicato nella RU.
 
 631.01
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
-12. Ordinanza del 2 febbraio 1972143 concernente lo sdoganamento degli invii
+12. Ordinanza del 2 febbraio 1972147 concernente lo sdoganamento degli invii
 postali
-13. Decreto del Consiglio federale del 28 settembre 1962144 che istituisce delle
+13. Decreto del Consiglio federale del 28 settembre 1962148 che istituisce delle
 agevolezze doganali a favore del latte fresco proveniente dalla zona economica estera
-14. Decreto del Consiglio federale del 26 agosto 1958145 concernente l’importazione di gas illuminante nella zona economica svizzera
-15. Decreto del Consiglio federale del 21 febbraio 1968146 concernente il deposito in transito di merci, esente da interesse, nei porti renani
-16. Ordinanza del 9 maggio 1990147 sulle semplificazioni nelle operazioni
+14. Decreto del Consiglio federale del 26 agosto 1958149 concernente l’importazione di gas illuminante nella zona economica svizzera
+15. Decreto del Consiglio federale del 21 febbraio 1968150 concernente il deposito in transito di merci, esente da interesse, nei porti renani
+16. Ordinanza del 9 maggio 1990151 sulle semplificazioni nelle operazioni
 doganali
-17. Ordinanza del 18 maggio 2005148 concernente la competenza della Direzione generale delle dogane nel campo della formazione professionale superiore per il personale dell’amministrazione delle dogane
-18. Decreto del Consiglio federale del 31 maggio 1966149 concernente
+17. Ordinanza del 18 maggio 2005152 concernente la competenza della Direzione generale delle dogane nel campo della formazione professionale superiore per il personale dell’amministrazione delle dogane
+18. Decreto del Consiglio federale del 31 maggio 1966153 concernente
 l’esenzione dal dazio sui carburanti impiegati per compiere voli non professionali a destinazione dell’estero.
 
-143
-144
-145
-146
 147
 148
 149
+150
+151
+152
+153
 
 88
 
@@ -6414,7 +6436,7 @@ l’esenzione dal dazio sui carburanti impiegati per compiere voli non professio
 [RU 2005 2205]
 [RU 1966 773, 1987 2367]
 
-O sulle dogane
+Dogane. O
 
 631.01
 Allegato 4
@@ -6422,9 +6444,9 @@ Allegato 4
 
 Modifica del diritto vigente
 Le seguenti ordinanze sono modificate come segue:
-…150
+…154
 
-150
+154
 
 Le mod. possono essere consultate alla RU 2007 1469.
 
@@ -6432,9 +6454,9 @@ Le mod. possono essere consultate alla RU 2007 1469.
 
 631.01
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
-Allegato 5151
+Allegato 5155
 (art. 112h cpv. 2)
 
 Equivalenze tra le disposizioni del diritto svizzero e quello del
@@ -6444,35 +6466,35 @@ Diritto svizzero
 Diritto del Principato del Liechtenstein
 
 Art. 662–670 Codice delle
-obbligazioni152
+obbligazioni156
 Art. 957–963 Codice delle
 obbligazioni
-Ordinanza del 24 aprile 2002154
+Ordinanza del 24 aprile 2002158
 sui libri di commercio
-Art. 166 e 190–193 LEF156
+Art. 166 e 190–193 LEF160
 Art. 293 LEF
 Art. 96–98 OD
 
 Art. 1048–1121 Personen- und
-Gesellschaftsrecht153
+Gesellschaftsrecht157
 Art. 1045–1062a Personen- und
 Gesellschaftsrecht
 Art. 5–15 Verordnung zum Personen- und
-Gesellschaftsrecht155
-Art. 6–9 Konkursordnung157
-Art. 1–3 Nachlassvertragsgesetz158
-Art. 2a Kundmachungsgesetz159 i. V. m.
+Gesellschaftsrecht159
+Art. 6–9 Konkursordnung161
+Art. 1–3 Nachlassvertragsgesetz162
+Art. 2a Kundmachungsgesetz163 i. V. m.
 Art. 96–98 ZV
 
-151
-152
-153
-154
 155
 156
 157
 158
 159
+160
+161
+162
+163
 
 90
 
