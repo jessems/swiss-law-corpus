@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/679_705_685"
 title: "Legge federale del 19 dicembre 1958 sulla circolazione stradale (LCStr)"
 short: "LCStr"
 lang: "it"
-version: "2014-06-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20140611/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20140611-it-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20140701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla circolazione stradale
 741.01
 
 (LCStr)
-del 19 dicembre 1958 (Stato 11 giugno 2014)
+del 19 dicembre 1958 (Stato 1° luglio 2014)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 82 capoversi 1 e 2, 110 capoverso 1 lettera a, 122 capoverso 1 e
@@ -747,7 +747,9 @@ condurre
 tima è sottoposta a un esame di verifica, segnatamente in caso di:
 a.
 
-…
+guida in stato di ebrietà con una concentrazione di alcol nel
+sangue pari o superiore all’1,6 per mille o con una concentrazione di alcol nell’alito pari o superiore a 0,8 milligrammi per
+litro di aria espirata;
 
 b.
 
@@ -778,19 +780,15 @@ essere controllata a scadenze più ravvicinate.
 
 comunicazioni di cui al capoverso 1 lettera e. Possono effettuare la
 comunicazione direttamente all’autorità cantonale competente in
-materia di circolazione stradale oppure all’autorità di sorveglianza dei
-medici.
-4 Su richiesta dell’Ufficio AI, l’autorità cantonale gli comunica se una
 
-determinata persona è titolare di una licenza di condurre.
 46
 47
 48
 
 Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291;
 FF 2010 7455).
-Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291;
-FF 2010 7455). Il cpv. 1 lett. a non è ancora in vigore.
+Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013, la lett. a del cpv. 1
+entra in vigore il 1° lug. 2014 (RU 2012 6291, 2013 4669; FF 2010 7455, 2012 5259).
 RS 831.20
 
 11
@@ -799,6 +797,11 @@ RS 831.20
 
 Circolazione stradale
 
+materia di circolazione stradale oppure all’autorità di sorveglianza dei
+medici.
+4 Su richiesta dell’Ufficio AI, l’autorità cantonale gli comunica se una
+
+determinata persona è titolare di una licenza di condurre.
 5 Se
 
 vi sono dubbi sulla capacità di condurre di una persona,
@@ -844,19 +847,12 @@ del singolo caso, segnatamente il pericolo per la circolazione, la colpa,
 la reputazione del conducente del veicolo a motore come anche la
 necessità professionale di condurre un veicolo a motore. La durata
 minima della revoca non può tuttavia essere ridotta.52
-4 La licenza di circolazione può essere revocata per una durata ade-
-
-guata se:
-a.
-
 49
 50
 51
 52
 
 12
-
-vi è stato abuso della licenza o delle targhe di controllo;
 
 Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291;
 FF 2010 7455).
@@ -868,9 +864,16 @@ Nuovo testo giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° gen. 200
 
 Circolazione stradale. LF
 
-b.
-
 741.01
+
+4 La licenza di circolazione può essere revocata per una durata ade-
+
+guata se:
+a.
+
+vi è stato abuso della licenza o delle targhe di controllo;
+
+b.
 
 finché non sono state pagate le imposte o le tasse di circolazione per veicoli del medesimo detentore.53
 
@@ -1482,7 +1485,7 @@ la pubblicità per mezzo di veicoli a motore;
 
 h.81
 
-…
+...
 
 i.
 
@@ -2270,7 +2273,7 @@ dell’alito, vi si sottrae o elude lo scopo di questo provvedimento.
 
 senza il consenso della persona indiziata. Sono riservati altri mezzi di
 prova dell’inattitudine alla guida.
-5 …110
+5 ...110
 109
 
 Nuovo testo giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° gen. 2005
@@ -2664,6 +2667,9 @@ del convenuto.
 3 Più detentori responsabili rispondono in solido del danno subìto da
 
 un altro detentore.134
+Art. 62
+Risarcimento e
+riparazione
 
 130
 131
@@ -2687,10 +2693,6 @@ Introdotto dal n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1
 Circolazione stradale. LF
 
 741.01
-
-Art. 62
-Risarcimento e
-riparazione
 
 1 Il modo e la misura del risarcimento e l’attribuzione di una ripara-
 
@@ -3025,7 +3027,7 @@ responsabilità civile, ma non a quelle sull’obbligo dell’assicurazione.
 Non sono inoltre assoggettati all’obbligo dell’assicurazione i veicoli a
 motore per i quali la Confederazione garantisce come un assicuratore il
 risarcimento dei danni da essi cagionati.
-2 …152
+2 ...152
 3 La Confederazione e i Cantoni liquidano conformemente alle dispo-
 
 sizioni valide per le assicurazioni di responsabilità civile i sinistri
@@ -3639,7 +3641,7 @@ un veicolo, di un’impresa o di una manifestazione sportiva alle disposizioni d
 generali sull’amministrazione della giustizia federale.188
 
 Titolo quarto a:189 Sistemi d’informazione
-Capo primo: …
+Capo primo: ...
 Art. 89a a 89h
 
 Capo secondo:
@@ -4522,7 +4524,7 @@ FF 2010 7455).
 
 Circolazione stradale
 
-4. 211 …
+4. 211 ...
 5.212 Chiunque imita gli effetti degli speciali segnalatori dei veicoli
 del servizio antincendio, del servizio sanitario, della polizia, delle
 dogane o di quelli dei veicoli postali di montagna,
@@ -5203,7 +5205,7 @@ cui il veicolo è provvisto o avrebbe dovuto essere provvisto della
 licenza di circolazione e delle targhe del nuovo Cantone di stanza. Il
 Cantone di precedente stanza rimborsa le imposte che ha riscosso dopo
 detto giorno.240
-3 … 241
+3 ... 241
 4 I Cantoni possono riscuotere imposte sui veicoli a motore della Con-
 
 federazione per l’uso fuori servizio. I velocipedi della Confederazione
@@ -5260,7 +5262,7 @@ progressi tecnici nel settore della circolazione stradale e dall’esecuzione di
 Consiglio federale può disciplinare diversamente la competenza delle
 autorità e prevedere le altre eccezioni alla presente legge derivanti
 dagli usi internazionali.
-7 …244
+7 ...244
 8 Il
 
 Consiglio federale può vietare, contingentare, sottomettere ad
@@ -5269,7 +5271,7 @@ Stato estero ordina tali provvedimenti nei confronti dei veicoli svizzeri
 e dei loro conducenti, oppure applica loro prescrizioni di circolazione
 più severe rispetto a quelle applicate ai propri veicoli e loro conducenti.245
 
-9 …246
+9 ...246
 10 Il Consiglio federale può sottoporre ad autorizzazione determinati
 lavori ai veicoli, nella misura in cui lo esigano la sicurezza della circolazione o la protezione dell’ambiente. Esso fissa le esigenze poste al
 rilascio dell’autorizzazione e disciplina la sorveglianza.247
