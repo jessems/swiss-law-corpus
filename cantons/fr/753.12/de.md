@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "753.12"
 title: "Beschluss über die Benützung der Seeufer durch Privatpersonen"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/24723/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/24725/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5522"
 format: "pdf"
 ---
@@ -60,11 +60,11 @@ Auf den Antrag der Baudirektion,
 beschliesst:
 Art. 1
 Das Tiefbauamt, das Bau- und Raumplanungsamt, das Amt für
-Strassenverkehr und Schifffahrt, die kantonale Kommission für Natur- und
-Landschaftsschutz und der Gemeinderat der Ufergemeinden sind
-beauftragt, gemeinsam alle Massnahmen zur Beseitigung der mit oder ohne
-Bewilligung auf öffentlichem Grund stehenden privaten Brücken- und
-Schiffsstege zu studieren, und sie durch Kleinschiffhäfen zu ersetzen.
+Strassenverkehr und Schifffahrt, das Amt für Natur und Landschaft und der
+Gemeinderat der Ufergemeinden sind beauftragt, gemeinsam alle
+Massnahmen zur Beseitigung der mit oder ohne Bewilligung auf
+öffentlichem Grund stehenden privaten Brücken- und Schiffsstege zu
+studieren, und sie durch Kleinschiffhäfen zu ersetzen.
 Art. 2
 Es werden keine neuen Bewilligungen zum Bau von privaten Brückenoder anderen Schiffsstegen auf öffentlichem Grund erteilt.
 Art. 3
@@ -82,7 +82,6 @@ Art. 5
 
 dieses Beschlusses beauftragt, der sofort in Kraft tritt.
 2 Dieser Beschluss ist im Amtsblatt zu veröffentlichen, in die Amtliche
-
 Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
 
 2
