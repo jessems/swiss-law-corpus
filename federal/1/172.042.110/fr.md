@@ -5,18 +5,16 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/490"
 title: "Ordonnance du 27 octobre 1999 sur les émoluments en matière d'état civil (OEEC)"
 short: "OEEC"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20140101-fr-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20140701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
+172.042.110
 Ordonnance
 sur les émoluments en matière d’état civil
-
-172.042.110
-
 (OEEC)
-du 27 octobre 1999 (Etat le 1er janvier 2014)
+du 27 octobre 1999 (Etat le 1er juillet 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 48, al. 4 du code civil (CC)1,2
@@ -90,7 +88,7 @@ Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er
 172.042.110
 Art. 3
 
-Conseil fédéral & administration fédérale
+Conseil fédéral et administration fédérale
 
 Exemption d’émolument
 
@@ -165,7 +163,7 @@ Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2
 Introduit par le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6451).
 
-Emoluements en matière d’état civil
+Emoluments en matière d’état civil. O
 
 Art. 68
 
@@ -247,7 +245,7 @@ ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3037
 
 172.042.110
 
-Conseil fédéral & administration fédérale
+Conseil fédéral et administration fédérale
 
 3 Les débours découlant de l’application de la loi fédérale du 13 décembre 2002 sur
 
@@ -316,7 +314,7 @@ Introduit par l’art. 27 de l’O du 4 déc. 2000 sur la procréation médicale
 Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3037).
 
-Emoluements en matière d’état civil
+Emoluments en matière d’état civil. O
 
 Art. 1322
 
@@ -392,7 +390,7 @@ Les mod. peuvent être consultées au RO 1999 3480.
 172.042.110
 Art. 18
 
-Conseil fédéral & administration fédérale
+Conseil fédéral et administration fédérale
 
 Entrée en vigueur
 
@@ -402,7 +400,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2000.
 
 172.042.110
 
-Emoluements en matière d’état civil
+Emoluments en matière d’état civil. O
 
 Annexe 125
 (art. 4, let. a)
@@ -475,35 +473,36 @@ données du titulaire et celles de ses parents
 40
 10
 
-Etablissement d’une copie ou d’une photocopie, y compris le
-certificat de conformité à l’original (art. 47, al. 2, let. b, OEC)
-– d’un feuillet du registre des familles sans établissement
-d’un acte de famille
-
-50
-
 2.3
 
 25
+
 26
 
+Etablissement d’une copie ou d’une photocopie, y compris le
+certificat de conformité à l’original (art. 47, al. 2, let. b, OEC)
+
 Nouvelle teneur selon le ch. II de l’O du 4 juin 2010 (RO 2010 3037). Mise à jour selon le
-ch. II de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2014 (RO 2012 6451).
+ch. II de l’O du 7 nov. 2012 (RO 2012 6451) et le ch. I de l’O du 14 mai 2014, en vigueur
+depuis le 1er juil. 2014 (RO 2014 1325).
 RS 211.112.2
 
 7
 
 172.042.110
 
-Conseil fédéral & administration fédérale
+Conseil fédéral et administration fédérale
 
 Fr.
 
+– d’un feuillet du registre des familles sans établissement
+d’un acte de famille
 – d’une inscription figurant dans le registre des naissances,
 des décès ou des mariages sans établissement de l’acte correspondant
 – d’une inscription figurant dans le registre des légitimations ou
 des reconnaissances
 
+50
 40
 30
 
@@ -581,27 +580,25 @@ Déclaration concernant le nom avant l’enregistrement du partenariat (art. 12a
 75
 60
 
-Déclaration concernant le nom après la dissolution du partenariat
-enregistré (art. 13a OEC)
-
-75
-
 4.2
 4.3
 
 4.4
 
-4.5
-
 8
 
-Emoluements en matière d’état civil
+Emoluments en matière d’état civil. O
 
 172.042.110
 
 Fr.
 
-4.6
+4.5
+
+Déclaration concernant le nom après la dissolution du partenariat
+enregistré (art. 13a OEC)
+
+75
 
 Déclaration concernant le nom de l’enfant faite indépendamment
 de l’annonce de la naissance (art. 37, 37a OEC)
@@ -618,6 +615,8 @@ Déclaration concernant le nom au sens de l’art. 14a OEC
 
 Reconnaissance d’un enfant
 
+4.6
+
 5.1
 
 Déclaration de reconnaissance d’un enfant (art. 11, al. 5, OEC)
@@ -630,6 +629,15 @@ Consentement du représentant légal (art. 11, al. 4, OEC)
 
 30
 
+5.3
+
+Déclaration concernant l’autorité parentale conjointe
+(art. 11b OEC)
+
+30
+
+Les conseils relèvent de la compétence de l’autorité de protection
+de l’enfant (art. 298a, al. 3, CC)
 6.
 
 Déclaration relative aux conditions de célébration du mariage
@@ -677,7 +685,24 @@ remise (art. 69, al. 1 ou 2, OEC)
 avec une demande d’exécution en la forme écrite
 (art. 69, al. 2, OEC)
 
+150
+125
+100
+
+9
+
+172.042.110
+
+Conseil fédéral et administration fédérale
+
+Fr.
+
 9.2
+
+9.3
+
+9.4
+10.
 
 Examen de la demande d’exécution de la procédure préliminaire
 du partenariat (art. 75b, al. 1, OEC), réception des déclarations
@@ -686,30 +711,13 @@ de la déclaration concernant le nom (art 12a, ou 14, al. 1, OEC) et
 communication de la clôture de la procédure (art. 75f, al. 2, OEC)
 – si les deux déclarations relatives aux conditions sont reçues
 par l’office de l’état civil auprès duquel la demande a été déposée
-
-150
-125
-100
-
-150
-9
-
-172.042.110
-
-Conseil fédéral & administration fédérale
-
-Fr.
-
 – si seule une des deux déclarations relatives aux conditions est
 remise (art. 75h, al. 1 ou 2, OEC)
 – si les deux déclarations relatives aux conditions sont remises
 avec une demande d’exécution en la forme écrite (art. 75h,
 al. 2, OEC)
-9.3
 
-9.4
-10.
-
+150
 125
 100
 
@@ -771,6 +779,21 @@ du partenariat dans un autre local que la salle ordinaire
 – supplément en l’absence de témoins amenés par les fiancés,
 par témoin mis à leur disposition
 
+10
+
+75
+
+50
+50
+50
+50
+
+Emoluments en matière d’état civil. O
+
+172.042.110
+
+Fr.
+
 IV.
 
 Mise à jour des données enregistrées
@@ -783,22 +806,7 @@ propre responsabilité de l’officier de l’état civil ou sur ordre de
 l’autorité de surveillance ou du juge, si la faute incombe à
 l’assujetti, par demi-heure
 
-10
-
 75
-
-50
-50
-50
-50
-
-75
-
-Emoluements en matière d’état civil
-
-172.042.110
-
-Fr.
 
 V.
 
@@ -881,25 +889,34 @@ Etablissement d’une copie d’une pièce d’identité à des fins administrat
 Mandat pour cause d’inaptitude (art. 23a OEC):
 – Inscription de la constitution d’un mandat pour cause d’inaptitude et inscription du lieu de dépôt
 – Modification de l’inscription
-– Radiation de l’inscription
-
-VI.
 
 gratuit
 75
 75
 75
-75
+11
+
+172.042.110
+
+Conseil fédéral et administration fédérale
+
+Fr.
+
+– Radiation de l’inscription
+VI.
 
 Prestations effectuées sur la base d’une délégation de compétence de l’autorité cantonale de surveillance de l’état civil
 Les émoluments perçus pour des prestations effectuées sur
 la base d’une délégation de compétence de l’autorité cantonale
 de surveillance de l’état civil sont régis par l’annexe 2.
-11
+
+12
+
+75
 
 172.042.110
 
-Conseil fédéral & administration fédérale
+Emoluments en matière d’état civil. O
 
 Annexe 227
 (art. 4, let. b)
@@ -990,16 +1007,16 @@ Les émoluments perçus pour des prestations effectuées en suppléance d’un o
 28
 29
 
-12
-
 Nouvelle teneur selon le ch. II de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3037).
 RS 291
 RS 211.112.2
 
+13
+
 172.042.110
 
-Emoluements en matière d’état civil
+Conseil fédéral et administration fédérale
 
 Annexe 330
 (art. 4, let. c)
@@ -1035,11 +1052,11 @@ Documents d’état civil suisses
 
 2.1
 
-Obtention de documents d’état civil en Suisse
-
 75
 
+Obtention de documents d’état civil en Suisse
 Aucun émolument n’est perçu pour la commande
+
 II.
 
 Réception de déclarations
@@ -1080,16 +1097,16 @@ civil étrangers (art. 14, al. 2, OEC)
 
 31
 
+14
+
 Nouvelle teneur selon le ch. II de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3037). Mise à jour selon le ch. II de l’O du 7 nov. 2012, en vigueur depuis le
 1er janv. 2014 (RO 2012 6451).
 RS 211.112.2
 
-13
+Emoluments en matière d’état civil. O
 
 172.042.110
-
-Conseil fédéral & administration fédérale
 
 Fr.
 
@@ -1189,11 +1206,11 @@ conformité des traductions effectuées par des tiers qui doivent
 
 6.2
 
-14
-
-Emoluements en matière d’état civil
+15
 
 172.042.110
+
+Conseil fédéral et administration fédérale
 
 Fr.
 
@@ -1233,12 +1250,11 @@ investigations nécessaires, par demi-heure
 
 75
 
-15
+16
+
+Emoluments en matière d’état civil. O
 
 172.042.110
-
-Conseil fédéral & administration fédérale
-
 Annexe 432
 (art. 4, let. d)
 
@@ -1336,10 +1352,16 @@ Mise en demeure écrite de l’assujetti au terme du délai de paiement (au plus
 32
 33
 
-16
-
 100
 
 Nouvelle teneur selon le ch. II de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3037).
 RS 810.11
+
+17
+
+172.042.110
+
+18
+
+Conseil fédéral et administration fédérale
