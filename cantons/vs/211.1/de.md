@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/96217/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/96222/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18982"
 format: "pdf"
 ---
@@ -65,16 +65,19 @@ Verwaltungsbehörden (Kapitel 2 des 1. Titels) oder den Gerichtsbehörden
 Entscheide nicht den Verwaltungsbehörden, so sind, unter Vorbehalt
 gegenteiliger Bestimmungen des Bundesrechts, die Gerichtsbehörden
 zuständig.
+3
+Fehlen im vorliegenden Gesetz Bestimmungen, die das von den
+Justizbehörden anzuwendende Verfahren regeln, wenden diese die
+Schweizerische Zivilprozessordnung als kantonales Recht an.14
 Art. 3 9
 Aufgehoben
-Art. 4
+
+211.1
+-2Art. 4
 Revision des Bundesrechts
 Soweit eine Anpassung an neue Bestimmungen des Bundesrechts notwendig
 ist, wird das vorliegende Gesetz durch ein Einführungsgesetz im Sinne der
 Kantonsverfassung vom Grossen Rat aufgehoben oder abgeändert.
-
-211.1
--2-
 
 2. Kapitel:
 
@@ -129,15 +132,15 @@ ausschliesslich vom zuständigen Departement zu treffen sind;
 Artikeln 259, Absatz 2 und 260a, Absatz 1 ZGB oder jene zur Anfechtung
 der Adoption (Art. 269a ZGB) sowie die Verteidigung gegen die
 Vaterschaftsklage im Sinne von Artikel 261, Absatz 2 ZGB;
-4. das Verbot des Betretens von Wald und Weide im Interesse der Kulturen
+
+211.1
+-34. das Verbot des Betretens von Wald und Weide im Interesse der Kulturen
 (Art. 699 Abs. 1 ZGB), ohne Beeinträchtigung der durch die Forstdienste
 in Anwendung der Forstgesetzgebung des Bundes und des Kantons
 getroffenen Entscheide;
 5. die Durchsetzung der Vollziehung von Auflagen, welche in
 unentgeltlichen Zuwendungen unter Lebenden oder von Todes wegen
-
-211.1
--3enthalten sind, wenn die Vollziehung dieser Auflagen im Interesse der
+enthalten sind, wenn die Vollziehung dieser Auflagen im Interesse der
 Gemeinde liegt (Art. 482 ZGB, 246 Abs. 2 OR).
 Art. 9
 Regierungsstatthalter
@@ -181,9 +184,10 @@ kantonalen Behörde (Art. 85, 86, 86a und 88 Abs. 1 ZGB);
 der Entscheid, eine Klage auf Eheungültigkeit einzureichen (Art. 106
 Abs. 1, 1. Satz ZGB);
 6.
-die Bewilligung zur Adoption (Art. 268 ZGB);
+die Bewilligung
+zur Adoption (Art. 268 ZGB);
 7.
-aufgehoben 10
+aufgehoben10
 8.
 die Durchsetzung der Vollziehung von Auflagen, welche in
 unentgeltlichen Zuwendungen unter Lebenden oder von Todes wegen
@@ -194,16 +198,14 @@ die Ermächtigung an Geldinstitute und Genossenschaften zur Annahme
 der Viehverpfändung (Art. 885 ZGB);
 10. das Erstellen von Normalarbeitsverträgen (Art. 359 bis 360 OR) und
 die Ausdehnung eines Gesamtarbeitsvertrages (Art. 7 Abs. 2 des
-Bundesgesetzes vom 28. September 1956, welcher die Ausdehnung des
+
+211.1
+-4Bundesgesetzes vom 28. September 1956, welcher die Ausdehnung des
 Anwendungsbereiches des Gesamtarbeitsvertrages erlaubt);
 10bis die Entscheide und die Aufsicht betreffend die berufliche Ehe- oder
 Partnerschaftsvermittlung, sofern diese Tätigkeit Personen betrifft,
 welche aus den Ausland stammen (Art. 406c Abs. 1 OR);
-
-211.1
--411.
-
-die Bewilligung an Lagerhalter zur Ausgabe von Wertpapieren für die
+11. die Bewilligung an Lagerhalter zur Ausgabe von Wertpapieren für die
 gelagerten Waren (Art. 482 OR);
 12. die Anerkennung der Pfrundanstalten und Genehmigung der
 Aufnahmebedingungen und der Hausordnung (Art. 522 und 524 OR);
@@ -253,7 +255,14 @@ der Verwaltung unabhängige kommunale Behörde.
 Die Gemeinden können vereinbaren, gemeinsam eine interkommunale
 Schutzbehörde in einer vom Gemeindegesetz vorgesehenen Form zu
 ernennen.
-Art. 14 10 Zusammensetzung der Schutzbehörde
+
+211.1
+-5Art. 14
+
+10
+
+Zusammensetzung der Schutzbehörde
+
 1
 
 Die Schutzbehörde setzt sich aus einem Präsidenten, zwei Mitgliedern und
@@ -261,9 +270,7 @@ zwei Stellvertretern zusammen. Diese werden vom Gemeinderat oder vom
 ausführenden Organ der Gemeindevereinigung für vier Jahre ernannt. Die
 Ernennungsbehörde stellt die interdisziplinäre Zusammensetzung sicher (Art.
 440 ZGB). Es können auch Personen ohne Wohnsitz in der Gemeinde oder im
-
-211.1
--5interkommunalen Gebiet Mitglied sein.
+interkommunalen Gebiet Mitglied sein.
 2
 Der Gemeinderichter oder einer der Gemeinderichter der Vereinigung,
 welcher gemäss den Grundsätzen der Gemeindevereinigungen bezeichnet
@@ -314,15 +321,15 @@ aufgenommen wird.
 Der Schreiber nimmt mit beratender Stimme an der Sitzung teil.
 6
 Die Schutzbehörde berät unter Ausschluss der Öffentlichkeit.
-7
-Alle Entscheide werden vom Präsidenten oder seinem Stellvertreter und dem
+
+211.1
+-6Alle Entscheide werden vom Präsidenten oder seinem Stellvertreter und dem
 Schreiber oder seinem Stellvertreter unterschrieben.
+7
+
 Art. 16 10 Aufsicht
 Der Staatsrat beaufsichtigt die Organisation der Schutzbehörde gemäss den
 durch die Verordnung festgelegten Auflagen.
-
-211.1
--6-
 
 cbis) Berufsbeistandschaft
 Art. 17 10 Grundsätze
@@ -362,10 +369,9 @@ Berufsbeistandschaft zu gewährleisten, kann vom Staatsrat angewiesen
 werden, in einer der nach Artikel 18 Absatz 2 Buchstaben b und c
 vorgesehenen Form zusammenzuarbeiten.
 Art. 19a 10
+1
 
 Interne Organisation
-
-1
 
 Die Berufsbeistandschaft verfügt über einen oder mehrere vollamtliche oder
 teilamtliche Berufsbeistände.
@@ -379,10 +385,15 @@ Die Berufsbeistandschaft hat:
 a) sicherzustellen, dass die Berufsbeistände die Instruktion, Beratung und
 Unterstützung erhalten, die sie für die Erfüllung ihrer Aufgaben benötigen;
 b) die Vertraulichkeit der bearbeiteten Daten zu garantieren.
-Art. 19b 10
-1
+
+211.1
+-7Art. 19b
+
+10
 
 Zivilrechtliche Verantwortlichkeit
+
+1
 
 Der Kanton haftet direkt für Schaden, der durch widerrechtliches Handeln
 oder Unterlassen von Organen des Kindes- und Erwachsenenschutzes entsteht
@@ -391,9 +402,7 @@ oder Unterlassen von Organen des Kindes- und Erwachsenenschutzes entsteht
 Der Kanton hat ein doppeltes Rückgriffsrecht:
 a) gegenüber der Gemeinde oder dem Gemeindeverband, die bzw. der für die
 betroffene Berufsbeistandschaft verantwortlich ist;
-
-211.1
--7b) gegenüber dem Mandatsträger.
+b) gegenüber dem Mandatsträger.
 3
 Artikel 14 ff. des Gesetzes über die Verantwortlichkeit der öffentlichen
 Gemeinwesen und ihrer Amtsträger regelt das Verfahren über den Rückgriff
@@ -444,12 +453,11 @@ Ernennung und die Abberufung der Zivilstandsbeamten, die Aufsicht, die
 Gehälter und Gebühren, das Führen der Register und die Leistungen der
 Gemeinden und des Staates im Zivilstandswesen bilden Gegenstand einer
 Verordnung des Staatsrates.
-2
-Zusätzlich enthält die Verordnung die Ausführungsbestimmungen zum
-Bundesrecht betreffend das Vorbereitungsverfahren und die Trauung.
 
 211.1
--8-
+-8Zusätzlich enthält die Verordnung die Ausführungsbestimmungen zum
+Bundesrecht betreffend das Vorbereitungsverfahren und die Trauung.
+2
 
 b) Stiftungen
 Art. 23 10 Stiftungsaufsicht
@@ -1191,16 +1199,15 @@ c) Siegelung
 Art. 102 Anwendungsfälle der Siegelung
 1
 Der Gemeinderichter, verbeiständet durch einen Notar, ist in folgenden
-Fällen für die Versiegelung zuständig: 10
+Fällen für die Versiegelung zuständig:10
 1.
-
 wenn ein minderjähriger Erbe unter Vormundschaft steht oder zu
-bevormunden ist (Art. 553 Abs. 1 Ziff. 1 ZGB); 10
+bevormunden ist (Art. 553 Abs. 1 Ziff. 1 ZGB);10
 2.
 wenn ein Erbe dauernd und ohne Vertretung abwesend ist (Art. 553
 Abs. 1 Ziff. 2 ZGB);
 2bis. wenn ein volljähriger Erbe unter umfassender Beistandschaft steht oder
-zu bevormunden ist (Art. 553 Abs. 1 Ziff. 4 ZGB); 10
+zu bevormunden ist (Art. 553 Abs. 1 Ziff. 4 ZGB);10
 3.
 wenn nicht sicher ist ob der Verstorbene Erben hinterlassen hat oder
 nicht alle Erben des Verstorbenen bekannt sind;
@@ -1209,12 +1216,12 @@ wenn ein Erbe oder Vermächtnisnehmer dies verlangt; im letzteren Fall
 wird nur der Gegenstand des Vermächtnisses unter Siegelung gestellt.
 5.
 wenn diese durch den Bezirksrichter oder durch die Kindes- und
-Erwachsenenschutzbehörde verlangt wird. 10
+Erwachsenenschutzbehörde verlangt wird.10
 2
 Die Erben und die Verwandten des Verstorbenen sind bei persönlicher
 Verantwortlichkeit verpflichtet, den Gemeinderichter über das Vorliegen der
 in den vorgenannten Ziffern 1, 2, 2bis und 3 vorgesehenen Fälle zu
-benachrichtigen. 10
+benachrichtigen.10
 Art. 103 Anbringen der Siegel
 1
 Der Richter versiegelt, gegebenenfalls in Gegenwart der Hausgenossen des
@@ -1233,15 +1240,15 @@ Hand des Richters.
 Art. 104 Entsiegelung
 1
 Die Siegel werden anlässlich der Aufnahme des Erbschaftsinventars entfernt.
+2
+Wenn kein Inventar aufgenommen wird, findet die Entsiegelung sobald es
+die Umstände erlauben, von Amtes wegen oder auf Gesuch hin, statt.
 
 211.1
-- 21 Wenn kein Inventar aufgenommen wird, findet die Entsiegelung sobald es
-die Umstände erlauben, von Amtes wegen oder auf Gesuch hin, statt.
-3
-Stellt der Richter anlässlich der Entsiegelung Anzeichen von Betrug oder
+- 21 Stellt der Richter anlässlich der Entsiegelung Anzeichen von Betrug oder
 Siegelbruch fest, erstellt er darüber ein Protokoll und informiert die
 Strafgerichtsbehörde.
-2
+3
 
 d) Öffentliches Inventar und amtliche Liquidation
 Art. 105 Grundsätze und sichernde Massnahmen
@@ -1363,19 +1370,20 @@ Beratungen und interne Kompetenzaufteilung
 Unter Vorbehalt der in den Absätzen 3 und 4 aufgezählten Fälle, trifft die
 Schutzbehörde ihre Entscheide als Kollegialbehörde (Art. 440 Abs. 2 ZGB).
 Dies namentlich in folgenden Fällen:
-a)
-Anordnung, Änderung und Aufhebung von Massnahmen nach Art. 306 ff.
-und 324 ff. ZGB für Minderjährige, 390 ff. und 426 ff. ZGB für Erwachsene;
+a) Anordnung, Änderung und Aufhebung von Massnahmen nach Art. 306 ff.
+und 324 ff. ZGB für Minderjährige, 390 ff. und 426 ff. ZGB für
+Erwachsene;
 b) Erteilung der Zustimmung zur Adoption des Kindes unter Vormundschaft
 (Art. 265 Abs. 3 ZGB) und Entscheid über das Gesuch, von der
 Zustimmung eines Elternteils zur Adoption eines Kindes abzusehen (Art.
 265d Abs. 1 ZGB);
-c) Anordnungen über den persönlichen Verkehr (Art. 275 Abs. 1 und 134
-Abs. 4 ZGB);
+c) Anordnungen über den persönlichen Verkehr (Art. 275 Abs. 1, 134 Abs. 4,
+298d Abs. 2 und 301a Abs. 2 und 5 ZGB);14
 d) Entscheide betreffend das Recht von Eltern ohne elterliche Sorge auf
 Auskunft und Information (Art. 275a Abs. 3 ZGB);
-e) Entscheid über die elterliche Sorge in den Fällen von Artikel 298 Absätze
-2 und 3 und 298a Absatz 2 ZGB;
+e) Entscheid über die elterliche Sorge in den Fällen der Artikel 134 Absatz 3,
+296 Absatz 3, 297 Absatz 2, 298b, 298d Absatz 1, 301a Absatz 5 und 311
+Absatz 1 Ziffer 1 ZGB;14
 f) Anordnung oder Änderung der Kindesschutzmassnahmen in den Fällen
 von Artikel 315a Absatz 3 und 315b Absatz 2 ZGB;
 g) Beschränkung oder Entzug der Vertretungsbefugnisse im Rahmen der
@@ -1400,13 +1408,13 @@ seines Stellvertreters fallen:
 a) die Meldung eines Findelkindes an das Zivilstandsamt (Art. 7 Abs. 2 Bst.
 b und 10 ZStV);
 b) die Genehmigung von Unterhaltsverträgen (Art. 287 Abs. 1 und 2, 288
-Abs. 2 Ziff. 1 und 134 Abs. 3 ZGB) oder Vereinbarungen über die
-elterliche Sorge (Art. 298 Abs. 1 und 134 Abs. 3 ZGB);
-c) das Gesuch an den Richter um Neuregelung der elterlichen Sorge (Art.
-134 Abs. 1 ZGB);
+Abs. 2 Ziff. 1 und 134 Abs. 3 ZGB) oder der Empfang der gemeinsamen
+Erklärung der Eltern (Art. 298a Abs. 4 ZGB);14
 
 211.1
-- 24 d) der Antrag an das zuständige Gericht, dem Kind in einem eherechtlichen
+- 24 c) das Gesuch an den Richter um Neuregelung der elterlichen Sorge (Art.
+134 Abs. 1 ZGB);
+d) der Antrag an das zuständige Gericht, dem Kind in einem eherechtlichen
 Verfahren einen Beistand zu ernennen (Art. 299 ff. ZPO);
 e) die Entgegennahme und Registrierung der Zustimmung der Eltern zur
 Adoption ihres Kindes (Art. 265a Abs. 2 ZGB);
@@ -1454,12 +1462,12 @@ g) die Verantwortung für die Mitwirkung der Schutzbehörde bei der
 Errichtung eines Eingangsinventars und die Anordnung eines öffentlichen
 Inventars, wenn die Umstände es rechtfertigen (Art. 405 Abs. 2 und 3
 ZGB);
-h) die Mitteilung an die Schuldner über das Bestehen einer Beistandschaft,
-welche die Handlungsfähigkeit einer Person einschränkt (Art. 452 Abs. 2
-ZGB);
 
 211.1
-- 25 i) die Mitteilung an das Zivilstandsamt über das Bestehen einer umfassenden
+- 25 h) die Mitteilung an die Schuldner über das Bestehen einer Beistandschaft,
+welche die Handlungsfähigkeit einer Person einschränkt (Art. 452 Abs. 2
+ZGB);
+i) die Mitteilung an das Zivilstandsamt über das Bestehen einer umfassenden
 Beistandschaft oder eines Vorsorgeauftrags (Art. 449c ZGB);
 j) die vorgängige Überprüfung von Rechnungen, die der Schutzbehörde zur
 Genehmigung unterbreitet werden und die Prüfung der Berichte an die
@@ -1488,10 +1496,9 @@ Unter Vorbehalt einer neuen anders lautenden Entscheidung der
 Schutzbehörde verfügt die Einrichtung in diesen Fällen über die Entlassung
 (Art. 429 Abs. 3 ZGB).
 Art. 114 10
+1
 
 Rechtsmittelinstanzen
-
-1
 
 Die zuständige Rechtsmittelinstanz ist:
 a) die Schutzbehörde für Beschwerden gegen Handlungen und
@@ -1514,20 +1521,23 @@ beurteilt werden.
 Diese Rechtsmittelwege gelten in analoger Weise für den Kindesschutz.
 Art. 115 10
 Aufgehoben
-Art. 116 10
+
+211.1
+- 26 Art. 116
+
+10
 
 Gerichtsstand: a) Im Allgemeinen
 
-211.1
-- 26 Die örtliche Zuständigkeit richtet sich nach:
+1
+
+Die örtliche Zuständigkeit richtet sich nach:
 a) Artikel 315 ZGB für die Kindesschutzmassnahmen;
 b) Artikel 442 ZGB für die Erwachsenenschutzmassnahmen.
 2
 Zuständig für die Ernennung des Vormunds (Art. 327a ZGB) oder des
 Beistands (Art. 400 und 327c Abs. 2 ZGB) ist die Schutzbehörde am
 Wohnsitz des betroffenen Kindes oder Erwachsenen.
-1
-
 Art. 116a 10
 
 b) Anrufung des Gerichts
@@ -1580,17 +1590,20 @@ Die Bestimmungen der eidgenössischen Zivilprozessordnung finden analog
 Anwendung unter dem Vorbehalt von:
 a) Verfahrensbestimmungen des Zivilgesetzbuchs (Art. 117);
 b) Verfahrensbestimmungen des kantonalen Rechts (Art. 118a ff.).
-Art. 118a 10
-1
+
+211.1
+- 27 Art. 118a
+
+10
 
 Verfahrensregeln nach kantonalem Recht: a) Rechtshängigkeit
+
+1
 
 Das Verfahren vor der Schutzbehörde wird eingeleitet durch:
 a) die Einreichung eines Gesuches;
 b) eine Meldung, die nicht offensichtlich unbegründet ist;
-
-211.1
-- 27 c) die Anrufung der Schutzbehörde in den vom Zivilgesetzbuch
+c) die Anrufung der Schutzbehörde in den vom Zivilgesetzbuch
 vorgesehenen Fällen;
 d) die Eröffnung von Amtes wegen.
 2
@@ -1650,16 +1663,17 @@ vorsorglichen Massnahmen (Art. 445 Abs. 1 ZGB).
 2
 Der Präsident oder sein Stellvertreter trifft die dringlichen vorsorglichen
 Massnahmen (Art. 445 Abs. 2 ZGB).
-3
-Ausser wenn Gefahr im Verzug ist, muss die Eröffnung des Entscheids
+
+211.1
+- 28 Ausser wenn Gefahr im Verzug ist, muss die Eröffnung des Entscheids
 schriftlich begründet werden.
 4
 Gegen den Entscheid kann innert zehn Tagen nach dessen Zustellung
 Beschwerde erhoben werden (Art. 445 Abs. 3 ZGB). Doch fällt das rechtlich
 geschützte Interesse an einer solchen Beschwerde dahin, wenn der dringliche
+Entscheid aufgehoben wird.
+3
 
-211.1
-- 28 Entscheid aufgehoben wird.
 Art. 118e 10
 
 e) Recht auf Anhörung
@@ -1710,19 +1724,21 @@ Arztzeugnis.
 
 g) Aufgehoben
 h) Anerkennung der Vaterschaft
-Art. 119 Anerkennung der Vaterschaft
-1
-Die Anerkennung der Vaterschaft erfolgt durch persönliche Erklärung vor
+Art. 119
+
+Anerkennung der Vaterschaft
+
+211.1
+- 29 Die Anerkennung der Vaterschaft erfolgt durch persönliche Erklärung vor
 dem mit der Vaterschaftsklage befassten Richter. Sie wird nebst den im
 Bundesrecht vorgesehenen Zivilstandsbehörden, der Mutter, dem Kind oder,
 wenn es gestorben ist, dessen Nachkommen sowie den Heimatgemeinden und
 derjenigen des Wohnsitzes des Kindes übermittelt.
-
-211.1
-- 29 Dieselben Mitteilungen sind durch den Gemeinderichter vorzunehmen,
+2
+Dieselben Mitteilungen sind durch den Gemeinderichter vorzunehmen,
 anlässlich der Eröffnung einer Verfügung von Todes wegen, welche eine
 Vaterschaftsanerkennung enthält.
-2
+1
 
 i) Gerichtliche Hinterlegung
 Art. 120 9 Grundsatz
@@ -3379,6 +3395,8 @@ die zweite Etappe der Neugestaltung des
 Finanzausgleichs und der Aufgabenteilung
 zwischen Bund, Kanton und Gemeinden vom
 15.09.2011
+14
+Änderung vom 8. Mai 2014
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -3422,3 +3440,8 @@ Abl. Nr. 25/2011
 Abl. Nr. 38/2011
 
 1.01.2012
+
+Abl. Nr. 22/2014,
+Abl. Nr. 23/2014
+
+01.07.14
