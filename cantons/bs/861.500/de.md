@@ -1,202 +1,387 @@
 ---
 jurisdiction: "BS"
 number: "861.500"
-title: "Gesetz über Abbruch und Zweckentfremdung von Wohnhäusern"
+title: "Gesetz über die Wohnraumförderung"
 lang: "de"
-version: "2001-07-01"
-source: "https://www.lexfind.ch/tolv/17178/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/187308/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3956"
 format: "pdf"
 ---
 
-Abbruch und Zweckentfremdung von Wohnhäusern: G
+Wohnraumfördergesetz
 
 861.500
 
-Gesetz über Abbruch und Zweckentfremdung
-von Wohnhäusern
-Vom 20. November 1975
-Zur Erhaltung preisgünstiger Wohnungen sowie zur Verhinderung
-der Zweckentfremdung von Wohnungen erlässt der Grosse Rat des
-Kantons Basel-Stadt, auf Antrag seiner Kommission, folgendes Gesetz:
-Grundsatz
-§ 1. Der vollständige oder teilweise Abbruch von Häusern, die vorwiegend Wohnzwecken dienen, und die Benützung von Wohnungen zu
-anderen als Wohnzwecken bedürfen der Bewilligung.
-2
-Als teilweiser Abbruch gilt jeder erhebliche Eingriff in die bestehende Bausubstanz.1)
+Gesetz über die Wohnraumförderung
+(Wohnraumfördergesetz, WRFG)
+Vom 5. Juni 2013 (Stand 1. Juli 2014)
+Der Grosse Rat des Kantons Basel-Stadt,
+im Sinne eines Gegenvorschlages zur formulierten Volksinitiative «Bezahlbares und sicheres Wohnen für alle!» und nach Einsichtnahme in den Ratschlag und Bericht des Regierungsrates
+Nr. 12.1202.01 vom 20. August 2012 sowie in den Bericht der Wirtschafts- und Abgabekommission
+Nr. 12.1202.02 vom 28. Januar 2013 und den Mitbericht der Bau- und Raumplanungskommission
+Nr. 12.1202.02 vom 30. April 2013,
+beschliesst:
 
-i. abbruch von wohnungen
-Erteilung der Bewilligung
-§ 2.2) Eine Bewilligung zum Abbruch von Wohnungen ist zu erteilen,
-a) wenn der Abbruch von der zuständigen Behörde aus Sicherheitsgründen verfügt wird;
-b) wenn Wohnungen von der zuständigen Behörde aus hygienischen
-Gründen abgesprochen werden;
-c) wenn der Abbruch zur Durchführung einer rechtsgültigen Korrektion oder zur Verwirklichung eines Gebäudes oder einer Anlage
-zu öffentlichen Zwecken erforderlich ist;
-d) wenn es sich um den Abbruch eines als Eigenheim bewohnten Einfamilienhauses handelt;
-e) wenn ein Wohnhaus durch ein Geschäftshaus ersetzt werden soll
-und die Voraussetzung gegeben wäre, eine Zweckänderung der
-Wohnungen zu bewilligen.
+A. Allgemeine Bestimmungen
+§ 1
+
+Zweck
+
+Dieses Gesetz bezweckt den Erhalt und die Schaffung von vielfältigem, unterschiedlichen Ansprüchen genügendem, insbesondere familiengerechtem Wohnraum.
+1
+
+§ 2
+1
+
+Fördergrundsätze
+
+Im Rahmen der Wohnraumförderung sollen insbesondere
+a)
+die Nachhaltigkeit bezüglich Zahl der Einwohnerinnen und Einwohner und eine ausgewogene Gesellschaftsstruktur begünstigt werden,
+b) das verdichtete Bauen gefördert werden,
+c)
+eine hohe Flexibilität für mittelfristige Entwicklungen des Wohnraums bewahrt werden und
+d) Ressourcen und Umwelt geschont werden.
+
+Der Kanton sorgt primär für gute Rahmenbedingungen, damit der Zweck und die Grundsätze dieses
+Gesetzes durch private Initiativen verwirklicht werden. Daneben fördert er die Wohnraumentwicklung
+mit eigenen Mitteln.
+2
+
+§ 3
+
+Geltungsbereich
+
+Das Gesetz gilt für alle Arten von Wohnraum im Kanton Basel-Stadt, namentlich für Miet-, Genossenschafts- und Eigentumswohnungen sowie Einfamilienhäuser.
+2
+Es ergänzt die in diesem Bereich bestehenden Massnahmen des Bundes.
+1
+
+§ 4
+
+Begriffe
+
+Als Wohnraum gelten alle ständig dem Wohnen dienenden Räume.
+Als Organisationen des gemeinnützigen Wohnungsbaus gelten die Träger des gemeinnützigen Wohnungsbaus, ihre Dachorganisationen und andere nicht gewinnstrebige Institutionen, die sich der Förderung von und der Deckung des Bedarfs an preisgünstigem Wohnraum widmen.
+3
+Als Zweckentfremdung gilt die Verwendung von Wohnraum als Verwaltungsräume oder zu gewerblichen Zwecken.
+1
+2
+
+1
+
+Wohnraumfördergesetz
+
+861.500
+
+B. Erhalt, Schaffung und Aufwertung von Wohnraum
+I. Grundzüge der Wohnraumförderung
+§ 5
+
+Grundsatz
+
+Der Kanton fördert durch gute Rahmenbedingungen und mit geeigneten Massnahmen die Investitionen in den Neu-, Um- und Ausbau sowie die Sanierung von Wohnraum.
+2
+Die Förderung erfolgt insbesondere durch Massnahmen zur Förderung des gemeinnützigen
+Wohnraumangebots und von Wohneigentum, durch Information und Beratung sowie eine gezielte
+Aufwertung des Wohnumfeldes.
+3
+Der Kanton kann zu Gunsten von besonders benachteiligten Personen kostengünstigen Mietwohnraum bereitstellen.
+1
+
+§ 6
+
+Richt- und Nutzungsplanung
+
+Der Kanton trägt im Rahmen der Richt- und Nutzungsplanung dem Zweck und den Grundsätzen dieses Gesetzes Rechnung.
+1
+
+II. Schutz bestehenden Wohnraums
+§ 7
+
+Abbruch von Wohnraum
+
+Jeder Abbruch von Gebäuden, die vorwiegend Wohnzwecken dienen, bedarf einer Bewilligung.
+Keiner Bewilligung gemäss diesem Gesetz bedarf der Abbruch, der aufgrund einer rechtskräftigen
+behördlichen Verfügung oder im Interesse von öffentlichen Bauten und Anlagen oder des gemeinnützigen Wohnungsbaus erforderlich ist.
+3
+Vorbehältlich der Einhaltung der nutzungsplanerischen Vorschriften zum Wohnanteil wird die Abbruchbewilligung erteilt, wenn in der Folge
+a)
+mindestens gleich viel Wohnraum entsteht oder
+b) das zulässige Mass der baulichen Nutzung in einem städtebaulich sinnvollen Rahmen ausgeschöpft wird und der Anteil der Wohnnutzung gleich bleibt.
+1
+2
+
+Die Abbruchbewilligung kann erteilt werden, wenn es die Umstände rechtfertigen, insbesondere
+wenn:
+a)
+die Mehrzahl der Wohnungen dem zeitgemässen Wohnstandard nicht mehr entspricht;
+b) der zum Abbruch vorgesehene Wohnraum mit angemessenem Aufwand nicht erhalten werden kann;
+c)
+mit der Ersatzbaute mehrheitlich gewerblichen Zwecken dienende Räume oder Verwaltungsräume geschaffen werden sollen und die Voraussetzungen erfüllt sind, eine Zweckentfrem dung der betroffenen Wohnräume zu bewilligen.
+4
+
+Die Erteilung einer Bewilligung für den Abbruch kann vom Nachweis der gesicherten Finanzierung
+des geplanten Projektes abhängig gemacht werden.
+5
+
+§ 8
+1
+2
+
+Zweckentfremdung von Wohnraum
+
+Jede Zweckentfremdung von bestehendem Wohnraum bedarf einer Bewilligung.
+Keiner Bewilligung gemäss diesem Gesetz bedarf
+a)
+die Nutzung von Wohnraum für wohnverwandte Nutzungen, insbesondere betreutes Wohnen
+und Kindertagesstätten;
+b) die Nutzung eines Teils des Wohnraums durch Bewohnerinnen bzw. Bewohner zur Berufsausübung;
+c)
+die Zweckentfremdung von Wohnraum, wenn dieser in der Vergangenheit bereits rechtmäs sig als Verwaltungsraum oder zu gewerblichen Zwecken genutzt worden ist.
+2
+
+Wohnraumfördergesetz
+3
+
+861.500
+
+Die Bewilligung kann erteilt werden, wenn es die Umstände rechtfertigen, insbesondere wenn:
+a)
+die betreffenden Wohnräume nicht mehr zum Wohnen geeignet sind;
+b) die Zweckänderung einem Bedürfnis der Wohnbevölkerung des Quartiers entspricht;
+c)
+die Zweckänderung einem Bedürfnis an der Erweiterung oder Verlegung eines im Kanton bestehenden Betriebs entspricht;
+d) die Zweckänderung der richt- und nutzungsplanerisch angestrebten Entwicklung des Quartiers entspricht.
+
+Die Bewilligungsbehörde berücksichtigt bei ihrem Entscheid das im betroffenen Quartier verträgli che Mass gewerblicher Nutzung.
+5
+Bewilligungen können befristet, auf Widerruf, unter Bedingungen oder mit Auflagen erteilt werden.
+Befristungen und Widerrufsvorbehalte können im Grundbuch angemerkt werden.
+4
+
+III. Förderung des gemeinnützigen Wohnraumangebots
+§ 9
+
+Grundsatz
+
+Zur Deckung des Bedarfs an preisgünstigem Mietwohnraum fördert der Kanton die Tätigkeit von Organisationen des gemeinnützigen Wohnungsbaus.
+2
+Der Regierungsrat legt fest, welche Mindestanforderungen die geförderten Organisationen insbesondere hinsichtlich Zweckbestimmung, Zwecksicherung, Geschäftsführung, Rechnungslegung und Statuten erfüllen müssen.
+1
+
+§ 10
+
+Beratung
+
+Der Kanton kann Organisationen des gemeinnützigen Wohnungsbaus im Hinblick auf die Projektierung des Neu-, Um- und Ausbaus sowie der Sanierung von Mietwohnraum beraten.
+2
+Der Kanton kann Organisationen des gemeinnützigen Wohnungsbaus hinsichtlich der Entwicklung
+ihrer Organisation und der Sicherstellung einer nachhaltigen Finanzstruktur beraten.
+3
+Die zuständige Behörde kann eine geeignete Institution mit diesen Beratungsaufgaben betrauen.
+1
+
+§ 11
+
+Darlehen für Projektentwicklungen
+
+Zwecks Förderung der Entwicklung von Projekten für den Neu-, Um- und Ausbau sowie die Sanierung von Mietwohnraum kann der Kanton zu Gunsten von Organisationen des gemeinnützigen Wohnungsbaus aus dem Verwaltungsvermögen zinsvergünstigte Darlehen gewähren, verbunden mit Auflagen zur Sicherstellung der Nachhaltigkeit und Qualität der Bauvorhaben sowie wohnpolitischen Auflagen.
+2
+Der Regierungsrat regelt die maximale Höhe und die Konditionen der Darlehen sowie die mit der
+Darlehensgewährung verbundenen Auflagen.
+1
+
+§ 12
+
+Bürgschaften
+
+Für die Schaffung von neuem und die Sanierung sowie den Um- und Ausbau von bestehendem Mietwohnraum kann der Regierungsrat Organisationen des gemeinnützigen Wohnungsbaus unter Auflagen
+Bürgschaften bis höchstens 94% der anerkannten Anlagekosten gewähren.
+2
+Der Regierungsrat kann eine geeignete Institution mit der Prüfung entsprechender Gesuche betrauen.
+3
+Bürgschaften werden jeweils für die Dauer von maximal 30 Jahren ab Baubeginn gewährt.
+4
+Der Regierungsrat regelt die mit der Bürgschaftsgewährung verbundenen Auflagen. Er legt insbesondere Auflagen zur Sicherstellung der Nachhaltigkeit und Qualität der Bauvorhaben sowie wohnpolitische Auflagen fest.
+1
+
+3
+
+Wohnraumfördergesetz
+
+§ 13
+
+861.500
+
+Abgabe von Grundstücken im Baurecht
+
+Um die Schaffung von neuem und die Sanierung sowie den Um- und Ausbau von bestehendem Mietwohnraum zu fördern, kann der Kanton Organisationen des gemeinnützigen Wohnungsbaus für staatliche Grundstücke unter Auflagen ein Baurecht einräumen.
+2
+Er kann den Erwerb der hierfür erforderlichen Grundstücke im Finanzvermögen durch Mittel aus
+dem Verwaltungsvermögen fördern, damit diese an Organisationen des gemeinnützigen Wohnungsbaus zu einem angemessenen Baurechtszins im Baurecht abgegeben werden können.
+3
+Der Regierungsrat regelt die mit der Baurechtsgewährung verbundenen Auflagen. Er legt insbesondere Auflagen zur Sicherstellung der Nachhaltigkeit und Qualität der Bauvorhaben sowie wohnpolitische Auflagen fest.
+4
+Baurechte, die in Anwendung dieses Gesetzes gewährt werden, dürfen nur mit Zustimmung des Bau rechtgebers in Stockwerkeigentum sowie andere Formen des Mit- oder Gesamteigentums überführt
+werden.
+1
+
+IV. Weitere Fördermassnahmen
+§ 14
+
+Information und Beratung
+
+Zwecks Förderung der Schaffung von neuem und der Sanierung sowie des Um- und Ausbaus von bestehendem Wohnraum, insbesondere im Rahmen privater Investitionen, kann der Kanton für ein ent sprechendes Informations- und Beratungsangebot sorgen.
+2
+Die zuständige Behörde kann eine geeignete Institution mit den entsprechenden Beratungsaufgaben
+betrauen.
+1
+
+§ 15
+
+Förderung von Wohneigentum
+
+Der Kanton kann Wohneigentum fördern, indem er beispielsweise Baugemeinschaften oder alternati ve Wohneigentumsmodelle mit geeigneten Massnahmen unterstützt.
+2
+Die Förderung kann unter anderem durch Beratung, Darlehen oder finanzielle Beiträge erfolgen.
+3
+Der Regierungsrat bestimmt die Förderobjekte sowie die Adressatinnen und Adressaten der Förderleistungen, regelt die Art und den Umfang der einzelnen Leistungen, die Bedingungen für deren
+Gewährung und die damit verbundenen Auflagen.
+1
+
+§ 16
+
+Bereitstellung von günstigem Mietwohnraum für besonders benachteiligte Personen
+
+Der Kanton kann zu Gunsten von besonders benachteiligten Personen kostengünstigen Wohnraum
+mit vergleichsweise geringen Grundflächen, einfachem und nachhaltigem Ausbaustandard sowie geringen Lebenszykluskosten bereitstellen und kostendeckend an diese vermieten. Der Regierungsrat
+kann eine geeignete Institution mit diesen Aufgaben betrauen.
+2
+Als besonders benachteiligt gelten insbesondere Personen, die Anspruch auf Ausrichtung von Familienmietzinsbeiträgen, Sozialhilfe oder Ergänzungsleistungen zur AHV/IV haben und trotz dieser Sozi alleistungen aufgrund ihres soziokulturellen Hintergrunds, der Familiengrösse oder zufolge eingeschränkter bzw. fehlender Wohnkompetenz keine ihren Bedürfnissen entsprechende Wohnung finden.
+3
+Es besteht kein Rechtsanspruch auf Abschluss eines entsprechenden Mietvertrages.
+1
+
+C. Koordination und Steuerung
+§ 17
+
+Beobachtung der Entwicklung
+
+Der Kanton beobachtet die Wohnraum- und Wohnumfeldentwicklung, insbesondere die Zusammensetzung des Wohnungs- und Leerwohnungsbestands sowie die Entwicklung der Mietzinsen und er
+analysiert die entsprechenden Daten.
+1
+
+4
+
+Wohnraumfördergesetz
+
+§ 18
+
+861.500
+
+Fachstelle Wohnraumentwicklung
+
+Die vom Regierungsrat bezeichnete kantonale Fachstelle ist verantwortlich für die Koordination der
+verschiedenen Massnahmen zur Wohnraumförderung, sodass diese mit den Grundsätzen des vorliegenden Gesetzes im Einklang stehen.
+2
+Sie informiert über die Ziele, Strategie und Massnahmen des Kantons im Bereich der Wohnraumförderung. Sie ist zudem zentrale Anlaufstelle für Anfragen zu allen das Wohnen betreffenden Themen
+und koordiniert deren Behandlung gegebenenfalls mit den Fachdepartementen.
+3
+Sie sorgt für einen regelmässigen Austausch des Kantons mit Verbänden, Organisationen des
+gemeinnützigen Wohnungsbaus sowie Investoren.
+4
+In Zusammenarbeit mit den Fachdepartementen prüft sie periodisch die Strategie zur Wohnraumentwicklung und schlägt dem Regierungsrat die erforderlichen Anpassungen vor.
+1
+
+D. Vollzug
+§ 19
+
+Rückforderung von Leistungen und Kündigung von Bürgschaften
+
+Beiträge und Darlehen werden zurückgefordert und Bürgschaften gekündigt, wenn sie zu Unrecht erwirkt worden sind.
+2
+Werden Beiträge oder Darlehen nicht zweckgemäss verwendet oder werden Bedingungen oder Auflagen nicht eingehalten, so können die erbrachten Leistungen ganz oder teilweise zurückgefordert und
+Bürgschaften gekündigt werden.
+1
+
+§ 20
+1
+
+Strafbestimmung
+
+Mit Busse bis zu CHF 10'000 wird bestraft, wer vorsätzlich
+a)
+durch unwahre oder unvollständige Angaben oder in anderer Weise zu Unrecht eine Bewilligung bzw. staatliche Leistungen nach diesem Gesetz erwirkt oder
+b) Bedingungen oder Auflagen missachtet, die mit einer Bewilligung bzw. staatlichen Leistung
+verbunden sind.
+
+§ 21
+
+Besondere Bestimmungen zum Abbruch und zur Zweckentfremdung von Wohnraum
+
+Für Abbrüche und Zweckentfremdungen, welche ohne Bewilligung oder in wesentlicher Abweichung von einer Bewilligung vorgenommen wurden, gelten die Abwehrmassnahmen des Bau- und
+Planungsgesetzes vom 17. November 1999.
+2
+Das Verwaltungsgericht prüft auch die Angemessenheit von Entscheiden der Baurekurskommission
+betreffend Abbruch und Zweckentfremdung von Wohnraum.
+3
+Zur Rekurserhebung gegen Entscheide betreffend Abbruch und Zweckentfremdung von Wohnraum
+ist die betroffene Mieterin bzw. der betroffene Mieter, unabhängig vom Fortbestand des Mietverhältnisses, befugt, wenn das Mietverhältnis beim Einreichen des Rekurses noch bestand.
+4
+Private Organisationen im Kanton, die seit mindestens zehn Jahren statutengemäss die Interessen der
+Mieterinnen und Mieter wahren, sind im Verfahren betreffend die Bewilligung eines Abbruchs rekursberechtigt. Sie haben sich im Einspracheverfahren vor der Bewilligungsbehörde als Partei zu beteiligen.
+1
+
+§ 22
+1
+
+Ausführungsbestimmungen
+
+Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
+
+5
+
+Wohnraumfördergesetz
+
+861.500
+
+E. Schlussbestimmungen
+§ 23
+
+Aufhebung bisherigen Rechts
+
+Das Gesetz über Abbruch und Zweckentfremdung von Wohnhäusern vom 20. November 1975 wird
+aufgehoben.
+1
+
+§ 24
+1
+
+Änderung bisherigen Rechts
+
+Die nachstehenden Erlasse werden wie folgt geändert: 1)
+1.
+Das Gesetz über die direkten Steuern (Steuergesetz) vom 12. April 2000 2)
+2.
+Das Gesetz über die Handänderungssteuer (Handänderungssteuergesetz) vom 26. Juni 1996 3)
+3.
+Das Übertretungsstrafgesetz vom 15. Juni 1978 4)
+
+Publikation und Wirksamkeit
+Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Nach Eintritt der Rechtskraft be stimmt der Regierungsrat den Zeitpunkt der Wirksamkeit 5).
 
 1)
 2)
-
-§ 1 Abs. 2 eingefügt durch GRB vom 5. 6. 1991 (wirksam seit 25. 8. 1991).
-§ 2: Lit. a und b in der Fassung des GRB vom 5. 6. 1991 (wirksam seit 25. 8.
-1991).
-
-1
-1. 10. 2001 59
-
-861.500
-
-Sozialer Wohnungsbau / Erhaltung von Wohnraum
-
-§ 3.3) Eine Bewilligung kann erteilt werden, wenn die Umstände es
-rechtfertigen, insbesondere:
-a) wenn durch Errichtung eines Neubaus wesentlich mehr Wohnraum vorwiegend für Familien entsteht und das Interesse an der
-Erhaltung des bestehenden Wohnraums geringer einzustufen ist;
-b) wenn die Mehrzahl der Wohnungen eines abzubrechenden Hauses zufolge ihrer räumlichen oder hygienischen Beschaffenheit
-auch bescheidenen Ansprüchen nicht mehr zu genügen vermag;
-c) wenn die notwendige Renovation unzumutbare Kosten verursachen würde, es sei denn, diese Kosten sind auf eine offensichtliche
-Vernachlässigung des Gebäudeunterhalts zurückzuführen;
-d) wenn sich ein Abbruch aus städtebaulichen Gründen aufdrängt;
-e) wenn es sich um den Abbruch eines vermieteten Einfamilienhauses handelt.
-§ 4.4) Voraussetzung zur Erteilung einer Bewilligung gemäss § 2 lit. e
-und § 3 ist der Nachweis der gesicherten Finanzierung des Projektes.
-2
-Es kann ein Vorentscheid der zuständigen Behörde erwirkt werden.
-
-ii. zweckentfremdung von wohnungen
-§ 5. Bewilligungspflichtig ist die Verwendung von Wohnungen als
-Geschäfts- oder Verwaltungsräume.
-2
-Als Wohnungen gelten alle Räume, die bei Erlass dieses Gesetzes
-oder später zum Wohnen benutzt werden, ohne dass eine Zweckänderung bewilligt wurde.
-3
-Bewilligungspflichtig sind auch Zweckänderungen von Räumen, die
-gemäss § 3 lit. a des Gesetzes als Wohnungen zu erstellen sind.
-4
-Keiner Bewilligung bedarf die Benutzung eines Teils der Wohnung
-durch deren Inhaber oder einen seiner Angehörigen zur Berufsausübung.
-5
-Keiner Bewilligung bedarf die Zweckentfremdung von als Wohnraum genutzten Geschäfts- und Verwaltungsräumen, sofern die Wohnnutzung mindestens fünf Jahre gedauert hat und der zuständigen Behörde vorgängig gemeldet worden ist.5)
-
 3)
-
-§ 3: Lit. a und c in der Fassung des GRB vom 5. 6. 1991 (wirksam seit 25. 8.
-1991).
-§§ 4 und 7 samt Titel in der Fassung von § 7 Ziff. 6 des G betr. die Baurekurskommission vom 7. 6. 2000 (wirksam seit 1. 7. 2001, SG 790.100).
-5)
-§ 5 Abs. 5 beigefügt durch GRB vom 8. 5. 1996 (wirksam seit 23. 6. 1996).
 4)
+5)
 
-2
+Diese Änderungen werden hier nicht abgedruckt.
+SG 640.100.
+SG 650.100.
+SG 253.100.
+Wirksam seit 1. 7. 2014.
 
-Abbruch und Zweckentfremdung von Wohnhäusern: G
-
-861.500
-
-Erteilung der Bewilligung
-§ 6. Die Bewilligung zu einer Zweckänderung kann erteilt werden,
-wenn die Umstände es rechtfertigen, insbesondere:
-a) wenn das Wohnen in der betreffenden Wohnung wegen Immissionen unzumutbar ist;
-b) wenn die Zweckänderung einem dringenden Bedürfnis der Wohnbevölkerung nach Dienstleistungen oder Warenversorgung entspricht;
-c) wenn der Eigentümer, Käufer oder der Hauptmieter (mit Zustimmung des Eigentümers) nachweisen kann, dass die Zweckänderung durch ein glaubhaft gemachtes Bedürfnis an der Erweiterung
-oder Verlegung eines im Kanton bestehenden Betriebes gerechtfertigt ist;
-d) wenn es sich um die Zweckentfremdung eines Einfamilienhauses
-handelt.
-2
-Die Bewilligung für eine Zweckänderung kann in den Fällen der lit. b
-und c nur erteilt werden für die geltend gemachte Benützungsart. Die
-Bewilligung fällt dahin, wenn die Nutzung geändert wird.
-
-iii. allgemeine bestimmungen
-Verfahren6)
-§ 7.6) Gesuche für Abbruch oder Zweckentfremdung sind der Baubewilligungsbehörde einzureichen.
-2
-Soweit das Vorhaben einer Baubewilligung bedarf, ist das Baubewilligungsverfahren massgeblich. Die Stellungnahme der zuständigen Behörde ist für die Baubewilligungsbehörde verbindlich.
-3
-Bedarf das Vorhaben keiner Baubewilligung, leitet die Baubewilligungsbehörde das Gesuch der zuständigen Behörde zum Entscheid
-weiter. Der Entscheid der zuständigen Behörde wird dem Gesuchsteller sowie den betroffenen Mietern eröffnet.
-Widerhandlungen
-§ 8.7) Wer diesem Gesetz oder seinen Ausführungsvorschriften zuwiderhandelt, indem er:
-a) einen bewilligungspflichtigen Abbruch ohne Bewilligung beginnt
-oder duldet;
-b) eine Zweckentfremdung veranlasst, vornimmt oder duldet;
-c) eine Bewilligung zum Abbruch oder zur Zweckänderung mit falschen Angaben erwirkt;
-d) Auflagen missachtet, die mit einer Bewilligung verbunden sind,
-wird mit einer Busse bis zu Fr. 100 000.– oder mit Haft bestraft.
-2
-Im übrigen gilt das Kantonale Übertretungsstrafgesetz.
-
-6)
-7)
-
-§ 7 samt Titel: Siehe Fussnote 4.
-§ 8: Abs. 1 lit. d und Abs. 2 in der Fassung des GRB vom 5. 6. 1991 (wirksam seit
-25. 8. 1991).
-
-3
-1. 10. 2001 59
-
-861.500
-
-Sozialer Wohnungsbau / Erhaltung von Wohnraum
-
-§ 9. Wer ohne Bewilligung Abbrucharbeiten oder eine Zweckänderung von Wohnungen vornimmt, kann von der zuständigen Behörde
-dazu verhalten werden, innert einer zu setzenden Frist den ursprünglichen Zustand wieder herzustellen oder den Gebrauch einer Wohnung
-zu andern Zwecken einzustellen.
-2
-Wird diese Aufforderung nicht befolgt, so kann der Regierungsrat
-anordnen, dass die Wiederherstellung durch die Behörde auf Kosten
-des Eigentümers auszuführen sei. Für diese Ersatzvornahme gilt § 199
-des Hochbautengesetzes vom 11. Mai 19398). Mit der Aufforderung zu
-gesetzmässiger Verwendung von Wohnungen sind die möglichen Strafsanktionen bekanntzugeben.
-Rekursrecht
-§ 10.9) Gegen Entscheide der zuständigen Behörde kann nach den allgemeinen Bestimmungen an das Verwaltungsgericht rekurriert werden. Entscheide der Baubewilligungsbehörde unterliegen dem Rekurs
-an die Baurekurskommission.
-2
-Das Verwaltungsgericht hat bei Anwendung dieses Gesetzes auch
-den Gebrauch des freien Ermessens zu überprüfen.
-3
-Der Mieter bleibt unabhängig vom Fortbestand des Mietverhältnisses rekurslegitimiert, wenn das Mietverhältnis bei Einreichen des Rekurses noch bestand.
-4
-Private Organisationen im Kanton, die statutengemäss mindestens
-zehn Jahre die Interessen der Mieter wahren, sind im Verfahren um die
-Bewilligung eines vollständigen Abbruchs rekursberechtigt. Sie haben
-sich im Einspracheverfahren vor der Baubewilligungsbehörde als Partei zu beteiligen.
-5
-Die rekursberechtigten Organisationen werden vom Regierungsrat
-in der Verordnung bezeichnet.
-Ausführungsbestimmungen
-§ 11. Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes notwendigen Ausführungsbestimmungen auf dem Verordnungswege.
-
-8)
-
-9)
-
-4
-
-§ 9 Abs. 2: Dieses G ist aufgehoben. Massgebend ist jetzt das Bau- und Planungsgesetz vom 17. 11. 1999 (SG 730.100).
-§ 10: Abs. 1, 2 und 4 in der Fassung von § 7 Ziff. 6 des G betr. die Baurekurskommission vom 7. 6. 2000 (wirksam seit 1. 7. 2001, SG 790.100); Abs. 3 und 5 in
-der Fassung des GRB vom 5. 6. 1991 (wirksam seit 25. 8. 1991).
-
-Abbruch und Zweckentfremdung von Wohnhäusern: G
-
-861.500
-
-iv. schlussbestimmungen10)
-§ 12.10)
-§ 13. Das Gesetz über Abbruch von Wohnhäusern vom 25. April
-1968 / 11. November 1971 wird aufgehoben.
-Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und
-erwächst mit Eintritt der Rechtskraft in Wirksamkeit.
-
-10)
-
-Überschrift IV in der Fassung des GRB vom 5. 6. 1991 (wirksam seit 25. 8.
-1991). Durch den gleichen GRB wurde § 12 aufgehoben.
-
-5
-1. 10. 2001 59
+6
