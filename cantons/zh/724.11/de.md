@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "724.11"
 title: "Wasserwirtschaftsgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/128455/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/128458/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22896"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ dauernd oder regelmässig von Wasser überdeckten Landoberfläche.
 zur Quelle im Sinne von Art. 704 ZGB5, sobald es auf natürliche Weise
 an die Oberfläche tritt.
 
-1. 1. 12 - 75
+1. 7. 14 - 85
 
 1
 
@@ -130,7 +130,7 @@ Ersatzvornahme auf Kosten der Pflichtigen an.
 4 Die Direktion koordiniert die Hochwasserschutz- und Sanierungsmassnahmen aufgrund eines Gesamtkonzeptes, das auf die Gegebenheiten der einzelnen Gewässer, ihrer Zuflüsse und Vorfluter Rücksicht
 nimmt.13
 
-1. 1. 12 - 75
+1. 7. 14 - 85
 
 3
 
@@ -216,22 +216,21 @@ Projektunterlagen sind mit aufzulegen.
 a. gegen das Projekt,
 b. gegen die Enteignung, sofern sie innert der Auflagefrist hätten
 erhoben werden müssen.
-5 Über die Einsprache wird mit der Festsetzung entschieden. Der
-Entscheid ist nach den Vorschriften über die Verwaltungsrechtspflege
-weiterziehbar. Wer eine Einsprache unterlassen hat, kann den Entscheid nicht anfechten.
+5 Über Einsprachen wird mit der Festsetzung entschieden. Wer es
+unterlassen hat, Einsprache zu erheben, kann den Entscheid nicht
+anfechten.20
 6 Bei Bauvorhaben von untergeordneter Bedeutung kann auf das
 Einspracheverfahren verzichtet werden. In diesen Fällen sind Begehren um Projektänderung im Enteignungsverfahren zulässig.
+7 Der Regierungsrat kann die Einzelheiten des Verfahrens durch
+Verordnung regeln.
 
-1. 1. 12 - 75
+1. 7. 14 - 85
 
 5
 
 724.11
 
 Wasserwirtschaftsgesetz (WWG)
-
-7 Der Regierungsrat kann die Einzelheiten des Verfahrens durch
-Verordnung regeln.
 
 b. Übertragung
 der Unterhaltspflicht
@@ -265,15 +264,14 @@ obliegt den kommunalen Baubehörden.
 wasserbauliche Bedürfnisse dies erfordern, oder eine Ausnahme zur
 Unterschreitung des Mindestabstandes gewähren, wenn besondere
 Verhältnisse dies rechtfertigen.
+3 Ausnahmebewilligungen dürfen nicht gegen Sinn und Zweck von
+Abs. 1 verstossen und auch sonst keine öffentlichen Interessen verletzen, es sei denn, es würde die Erfüllung einer dem Gemeinwesen gesetzlich obliegenden Aufgabe verunmöglicht oder übermässig erschwert.
 
 6
 
 Wasserwirtschaftsgesetz (WWG)
 
 724.11
-
-3 Ausnahmebewilligungen dürfen nicht gegen Sinn und Zweck von
-Abs. 1 verstossen und auch sonst keine öffentlichen Interessen verletzen, es sei denn, es würde die Erfüllung einer dem Gemeinwesen gesetzlich obliegenden Aufgabe verunmöglicht oder übermässig erschwert.
 
 § 22. 1 Gefahrenbereiche sind jene Gebiete, in welchen mit häufi- Bauvorhaben
 gen oder stark schädigenden Hochwassern zu rechnen ist und die im GefahrenHochwassersicherheit im Sinne von § 12 kurzfristig nicht mit verhält- bereich
@@ -284,15 +282,7 @@ nismässigen Mitteln hergestellt werden kann.
 berücksichtigt.
 4 Die örtlichen Baubehörden ordnen die im Einzelfall notwendigen
 Massnahmen im baurechtlichen Verfahren an, welche der Genehmigung durch die Direktion13 bedürfen.
-§ 23. Streitigkeiten über die Anwendung von §§ 21 Abs. 1 und 22 Rechtsschutz
-Abs. 4 werden in erster Instanz durch das Baurekursgericht15 entschieden.
-§ 24.10 1 Die Berechtigung zum Rekurs und zur Beschwerde Rechtsmittellegitimation
-bestimmt sich nach dem Verwaltungsrechtspflegegesetz2.
-2 Rekurs- und beschwerdeberechtigt gegen Massnahmen im Sinne
-von § 12 und Bewilligungen in Anwendung von § 18 sind sodann
-Natur-, Heimat-, Umwelt- und Fischereiorganisationen sowie andere
-Vereinigungen, die sich statutengemäss seit mindestens zehn Jahren
-gesamtkantonal mit Aufgaben des Gewässerschutzes und der Gewässernutzung befassen.
+§§ 23 und 24.21
 
 III. Wasserversorgung
 § 25. Zweck der öffentlichen Wasserversorgung ist die Bereitstel- Zweck
@@ -303,15 +293,6 @@ Regel nur über Messeinrichtungen abzugeben.
 § 27. 1 Die Gemeinden stellen die Wasserversorgung innerhalb Aufgaben der
 ihres Gemeindegebietes sicher. Sie decken ausserordentliche Bedürf- Gemeinden
 nisse, soweit dies ihnen zumutbar ist.
-
-1. 1. 12 - 75
-
-7
-
-724.11
-
-Wasserwirtschaftsgesetz (WWG)
-
 2 Sie bauen die Wasserversorgung nach Massgabe des generellen
 Wasserversorgungsprojektes und der Erschliessungsplanung aus. Das
 generelle Wasserversorgungsprojekt bedarf der Genehmigung durch
@@ -319,12 +300,17 @@ die Direktion13.
 3 Sie üben die Aufsicht über die privaten Wasserversorgungsunternehmen aus.
 4 Sie treffen die notwendigen Massnahmen für die Trinkwasserversorgung in Notlagen.
 5 Sie erlassen ein Reglement über die Wasserversorgung.
-
-Private Wasserversorgungsunternehmen
-
-§ 28. 1 Die Aufgaben der Gemeinden gemäss § 27 Abs. 1 und 2
-können von privaten Wasserversorgungsunternehmen wahrgenommen
+§ 28. 1 Die Aufgaben der Gemeinden gemäss § 27 Abs. 1 und 2 Private Wasserkönnen von privaten Wasserversorgungsunternehmen wahrgenommen versorgungsunternehmen
 werden.
+
+1. 7. 14 - 85
+
+7
+
+724.11
+
+Wasserwirtschaftsgesetz (WWG)
+
 2 Die privaten Wasserversorgungsunternehmen können vom Regierungsrat öffentlich erklärt werden. Öffentlich erklärte Wasserversorgungsunternehmen handeln hoheitlich. Die Gemeinden werden vor der
 Öffentlicherklärung angehört.
 
@@ -352,6 +338,14 @@ des Staates
 § 30. Dem Staat kommen folgende Aufgaben zu:
 a. Oberaufsicht über die Wasserversorgung und Koordination derselben,
 b. Grundlagenbeschaffung, Planung und Durchführung von Untersuchungen über die Wasserbeschaffung,
+c. Beratung der Gemeinden und der Wasserversorgungsunternehmen,
+d. Förderung von Wasserversorgungsanlagen von regionaler und überregionaler Bedeutung,
+e. Erlass von Richtlinien über den Bau und Betrieb von Wasserversorgungsanlagen sowie über die Trinkwasserversorgung in Notlagen.
+
+Wassermangel
+
+§ 31. Bei drohendem Wassermangel kann die Direktion13 über
+die Verteilung des Wassers aus den Wasserversorgungsanlagen einschliesslich der Kostenregelung die notwendigen Massnahmen anordnen.
 
 8
 
@@ -359,11 +353,6 @@ Wasserwirtschaftsgesetz (WWG)
 
 724.11
 
-c. Beratung der Gemeinden und der Wasserversorgungsunternehmen,
-d. Förderung von Wasserversorgungsanlagen von regionaler und überregionaler Bedeutung,
-e. Erlass von Richtlinien über den Bau und Betrieb von Wasserversorgungsanlagen sowie über die Trinkwasserversorgung in Notlagen.
-§ 31. Bei drohendem Wassermangel kann die Direktion13 über Wassermangel
-die Verteilung des Wassers aus den Wasserversorgungsanlagen einschliesslich der Kostenregelung die notwendigen Massnahmen anordnen.
 § 32. Die Direktion13 kann Wasserversorgungsunternehmen auf Grabungen und
 privatem Grund Grabungen und Sondierungen nach Grundwasser Sondierungen
 sowie Beobachtungen und Untersuchungen, die im öffentlichen Interesse liegen, bewilligen oder selbst vornehmen.
@@ -383,8 +372,16 @@ IV. Nutzung der Gewässer im allgemeinen
 1. Konzession und Bewilligung
 § 36. 1 Den Gemeingebrauch beschränkende oder übersteigende KonzessionsNutzungen der öffentlichen Gewässer, die dazu erforderlichen Bauten und Bewilliund Anlagen sowie deren Änderungen bedürfen je nach Art der Nut- gungspflicht
 zung einer Konzession oder einer Bewilligung.
+2 Über den Gemeingebrauch hinausreichende Nutzungen privater
+Gewässer bedürfen einer Bewilligung. Diese ist zu erteilen, sofern
+keine öffentlichen, insbesondere polizeilichen Interessen entgegenstehen.
+§ 37. 1 Über Fragen der Nutzung der öffentlichen Gewässer, die Vorentscheid
+für die spätere Bewilligungsfähigkeit eines Vorhabens grundlegend
+sind, können Vorentscheide eingeholt werden. Mit dem Gesuch sind
+die Unterlagen einzureichen, die zur Beurteilung der gestellten Fragen
+nötig sind.
 
-1. 1. 12 - 75
+1. 7. 14 - 85
 
 9
 
@@ -392,17 +389,6 @@ zung einer Konzession oder einer Bewilligung.
 
 Wasserwirtschaftsgesetz (WWG)
 
-2 Über den Gemeingebrauch hinausreichende Nutzungen privater
-Gewässer bedürfen einer Bewilligung. Diese ist zu erteilen, sofern
-keine öffentlichen, insbesondere polizeilichen Interessen entgegenstehen.
-
-Vorentscheid
-
-§ 37. 1 Über Fragen der Nutzung der öffentlichen Gewässer, die
-für die spätere Bewilligungsfähigkeit eines Vorhabens grundlegend
-sind, können Vorentscheide eingeholt werden. Mit dem Gesuch sind
-die Unterlagen einzureichen, die zur Beurteilung der gestellten Fragen
-nötig sind.
 2 Der Vorentscheid ist hinsichtlich der behandelten Fragen in gleicher Weise verbindlich, gültig oder öffentlich-rechtlich anfechtbar wie
 wasserrechtliche Konzessionen und Bewilligungen. Die Gültigkeitsdauer eines Vorentscheids beträgt zwei Jahre.
 
@@ -440,28 +426,34 @@ d. Lokalverhandlung
 2 Unentschuldigtes Nichterscheinen gilt als Rückzug des Gesuchs
 oder der Einsprache. Diese Rechtsfolgen sind in der Vorladung anzukündigen.
 
+e. Entscheid
+über
+Einsprachen
+
+§ 42.13 1 Über streitig gebliebene Einsprachen entscheidet die Behörde zusammen mit dem Entscheid über die Konzession oder Bewilligung.
+2 Soweit der Einsprecher nicht zum Rekurs legitimiert ist, ist der
+Entscheid endgültig.
+
+Erteilung von
+Konzessionen
+und
+Bewilligungen
+a. Öffentliche
+Interessen
+
+§ 43. 1 Konzessionen und Bewilligungen zur Nutzung öffentlicher
+Gewässer dürfen nur erteilt werden, wenn sie weder öffentliche Interessen erheblich beeinträchtigen noch die Rechte anderer Wassernutzungsberechtigter erheblich schmälern.
+2 Der Versorgung der Bevölkerung mit Trinkwasser kommt Vorrang zu.
+
 10
 
 Wasserwirtschaftsgesetz (WWG)
 
 724.11
 
-§ 42.13 1 Über streitig gebliebene Einsprachen entscheidet die Be- e. Entscheid
-hörde zusammen mit dem Entscheid über die Konzession oder Bewil- über
-Einsprachen
-ligung.
-2 Soweit der Einsprecher nicht zum Rekurs legitimiert ist, ist der
-Entscheid endgültig.
-§ 43. 1 Konzessionen und Bewilligungen zur Nutzung öffentlicher Erteilung von
-Gewässer dürfen nur erteilt werden, wenn sie weder öffentliche Inte- Konzessionen
-ressen erheblich beeinträchtigen noch die Rechte anderer Wasser- und
-Bewilligungen
-nutzungsberechtigter erheblich schmälern.
-a. Öffentliche
-2 Der Versorgung der Bevölkerung mit Trinkwasser kommt Vor- Interessen
-rang zu.
 3 Unter mehreren Gesuchen gebührt jenem Projekt der Vorrang,
 das die öffentlichen Interessen besser wahrt.
+
 § 44. Konzessionen und Bewilligungen werden mit den gebote- b. Nebenbestimmungen
 nen Nebenbestimmungen verknüpft und in der Regel befristet.
 § 45. Die Erteilung von Konzessionen und Bewilligungen kann c. Sicherheit
@@ -482,15 +474,6 @@ und Dauer der Konzession oder der Bewilligung, der für die Öffentlichkeit ents
 des beanspruchten Wassers sowie – bei der Inanspruchnahme der
 Gewässer – des Wertes angrenzender Grundstücke. Gebühren für die
 Wasserkraftnutzung werden nach § 66 bemessen.
-
-1. 1. 12 - 75
-
-11
-
-724.11
-
-Wasserwirtschaftsgesetz (WWG)
-
 3 Nutzungsgebühren können einmalig oder periodisch bezogen
 werden.
 4 Sie sollen regelmässig der Teuerung angepasst werden.
@@ -498,6 +481,14 @@ werden.
 Anlage während der Konzessionsdauer ist die einmalige Verleihungsgebühr nur für die Nutzungssteigerung zu entrichten.
 6 Bei erheblichen öffentlichen Interessen können Gebühren reduziert oder es kann ganz darauf verzichtet werden.
 7 Gebühren verjähren innert fünf Jahren seit ihrer Fälligkeit.
+
+1. 7. 14 - 85
+
+11
+
+724.11
+
+Wasserwirtschaftsgesetz (WWG)
 
 Eigenmächtige
 Nutzung
@@ -541,6 +532,17 @@ b. Verwirkung
 erklärt werden,
 a. wenn der Inhaber von seinen Rechten innert angemessener Frist
 keinen Gebrauch macht,
+b. wenn der Inhaber den Betrieb zwei Jahre unterbricht und ihn
+innert angemessener Frist nicht wieder aufnimmt,
+c. wenn der Inhaber wichtige Pflichten trotz Mahnung verletzt,
+d. nach unbenütztem Ablauf der Frist für die Bauvollendung, sofern
+die Verzögerung dem Inhaber angelastet werden kann.
+
+c. Rückkauf
+
+§ 54. Der Staat ist berechtigt, das eingeräumte Recht einschliesslich der Anlagen nach den Konzessionsbestimmungen während der
+Konzessionsdauer zurückzukaufen. Die Konzessionsbehörde macht das
+Rückkaufsrecht mindestens zwei Jahre zum voraus geltend.
 
 12
 
@@ -548,15 +550,6 @@ Wasserwirtschaftsgesetz (WWG)
 
 724.11
 
-b. wenn der Inhaber den Betrieb zwei Jahre unterbricht und ihn
-innert angemessener Frist nicht wieder aufnimmt,
-c. wenn der Inhaber wichtige Pflichten trotz Mahnung verletzt,
-d. nach unbenütztem Ablauf der Frist für die Bauvollendung, sofern
-die Verzögerung dem Inhaber angelastet werden kann.
-§ 54. Der Staat ist berechtigt, das eingeräumte Recht einschliess- c. Rückkauf
-lich der Anlagen nach den Konzessionsbestimmungen während der
-Konzessionsdauer zurückzukaufen. Die Konzessionsbehörde macht das
-Rückkaufsrecht mindestens zwei Jahre zum voraus geltend.
 § 55. 1 Bei Ablauf der Konzessionsdauer ist der Staat berechtigt, d. Heimfall
 die Anlagen und Einrichtungen nach den Konzessionsbestimmungen
 unentgeltlich an sich zu ziehen. Die Konzessionsbehörde macht den
@@ -580,27 +573,25 @@ Recht verloren, kann die Direktion13 dessen Aufhebung verfügen.
 2 Der Verlust des Interesses wird vermutet, wenn das Recht während zehn Jahren nicht mehr ausgeübt worden ist.
 3 Ist ein Interesse des Berechtigten im Vergleich zu den öffentlichen Interessen von geringer Bedeutung, kann das ehehafte Recht
 auf dem Weg der Enteignung aufgehoben werden.
+4 Wird eine Anlage, die aufgrund eines ehehaften Rechts erstellt
+worden ist, derart verändert, dass eine erhebliche Mehrnutzung entsteht,
+wird eine neue Konzession erteilt, wobei das ehehafte Recht erlischt.
 
-1. 1. 12 - 75
+2. Schranken der Nutzung
+§ 59. Nutzungsrechte können zur Wahrung wichtiger öffentlicher Nachträgliche
+Einschränkung
+Interessen eingeschränkt werden.
+
+von Nutzungsrechten
+a. Im öffentlichen Interesse
+
+1. 7. 14 - 85
 
 13
 
 724.11
 
 Wasserwirtschaftsgesetz (WWG)
-
-4 Wird eine Anlage, die aufgrund eines ehehaften Rechts erstellt
-worden ist, derart verändert, dass eine erhebliche Mehrnutzung entsteht,
-wird eine neue Konzession erteilt, wobei das ehehafte Recht erlischt.
-
-2. Schranken der Nutzung
-Nachträgliche
-Einschränkung
-von Nutzungsrechten
-a. Im öffentlichen Interesse
-
-§ 59. Nutzungsrechte können zur Wahrung wichtiger öffentlicher
-Interessen eingeschränkt werden.
 
 b. Im Interesse
 anderer
@@ -629,13 +620,26 @@ Fischerei
 werden können. Die Eigentümer der Kanäle und Speicheranlagen dulden die Ausübung der Fischerei durch die Pächter. Sie treffen nach
 Anweisung der Direktion13 die zum Schutz und zum freien Durchgang
 der Fische nötigen Vorkehrungen.
+§ 64.21
 
-3. Rechtsschutz
-Legitimation
+V. Nutzung der Gewässer im einzelnen
+1. Wasserkraftnutzung
+Zuständigkeit
 
-§ 64.10 1 Die Berechtigung zum Rekurs und zur Beschwerde bestimmt sich nach dem Verwaltungsrechtspflegegesetz2.
-2 Nicht legitimiert sind Personen, die keine Einsprache erhoben
-haben.12
+§ 65. Der Regierungsrat entscheidet über Konzessionen für Anlagen von mehr als 300 kW Bruttoleistung, die Direktion13 über die
+anderen Anlagen.
+
+Wasserzins
+
+§ 66. 1 Für die Nutzung der Wasserkraft wird ein jährlicher Wasserzins in der Höhe des bundesrechtlichen Höchstansatzes erhoben.
+2 Für Anlagen unter 1000 kW Bruttoleistung kann der Regierungsrat den Wasserzins abgestuft ermässigen.
+3 Bei Veränderungen am Gewässer oder am Wasserhaushalt, die zu
+einer erheblichen Änderung der Bruttoleistung führen, ist der Wasserzins neu zu berechnen.
+
+Berechnung der
+Bruttoleistung
+
+§ 67. Die Bruttoleistung berechnet sich nach der Bundesgesetzgebung über die Nutzung der Gewässer und der Wasserkraft.
 
 14
 
@@ -643,19 +647,6 @@ Wasserwirtschaftsgesetz (WWG)
 
 724.11
 
-V. Nutzung der Gewässer im einzelnen
-1. Wasserkraftnutzung
-§ 65. Der Regierungsrat entscheidet über Konzessionen für An- Zuständigkeit
-lagen von mehr als 300 kW Bruttoleistung, die Direktion13 über die
-anderen Anlagen.
-§ 66. 1 Für die Nutzung der Wasserkraft wird ein jährlicher Was- Wasserzins
-serzins in der Höhe des bundesrechtlichen Höchstansatzes erhoben.
-2 Für Anlagen unter 1000 kW Bruttoleistung kann der Regierungsrat den Wasserzins abgestuft ermässigen.
-3 Bei Veränderungen am Gewässer oder am Wasserhaushalt, die zu
-einer erheblichen Änderung der Bruttoleistung führen, ist der Wasserzins neu zu berechnen.
-§ 67. Die Bruttoleistung berechnet sich nach der Bundesgesetz- Berechnung der
-Bruttoleistung
-gebung über die Nutzung der Gewässer und der Wasserkraft.
 § 68. Rechte, für die seit 1816 kein Zins bezahlt worden ist oder Zinsfreie
 Wasserrechte
 der Zins seither losgekauft worden ist, bleiben zinsfrei.
@@ -674,21 +665,9 @@ erwarten lassen, bedürfen einer Bewilligung der Direktion.
 § 71. 1 Bei baulichen Veränderungen im Grundwasserleiter muss Grundwasserein genügender Durchfluss gewährleistet werden. Ist dies nicht mög- durchfluss
 lich oder nicht zweckmässig, so hat der Verursacher, der den Durchfluss beeinträchtigt, eine Ersatzabgabe zu leisten. Die Höhe der Abgabe richtet sich nach den Kosten, die der Verursacher aufgrund eines
 angemessenen Ersatzprojektes für die Wiederherstellung des Durchflusses zu leisten hätte.
-1. 1. 12 - 75
-
-15
-
-724.11
-
-Wasserwirtschaftsgesetz (WWG)
-
 2 Streitigkeiten über solche Abgaben werden im Verfahren gemäss
 dem kantonalen Enteignungsrecht entschieden.
-
-Grundwasseranreicherung
-
-§ 72. 1 Der Staat kann Anlagen zur Anreicherung des nutzbaren
-Grundwassers erstellen, wenn dieses nach Menge oder Güte nicht
+§ 72. 1 Der Staat kann Anlagen zur Anreicherung des nutzbaren GrundwasserGrundwassers erstellen, wenn dieses nach Menge oder Güte nicht anreicherung
 genügt. Die Errichtung solcher Anlagen durch Dritte bedarf einer
 staatlichen Bewilligung.
 2 Für die Nutzung angereicherter Grundwasservorkommen können
@@ -696,14 +675,16 @@ die Gebühren nach § 47 bis auf das Doppelte erhöht werden. Davon
 ausgenommen sind Nutzungen für die Wasserversorgung.
 
 3. Übrige Nutzungen
-Konzessionsund Bewilligungspflicht
-
-§ 73. Die Nutzung von Wasser zu Wärme- oder Kühlzwecken, zur
-Wasserversorgung, für Bewässerungen, zur Speisung von Weihern und
-weiteren Nutzungen bedarf je nach Art einer Konzession oder einer
+§ 73. Die Nutzung von Wasser zu Wärme- oder Kühlzwecken, zur KonzessionsWasserversorgung, für Bewässerungen, zur Speisung von Weihern und und Bewilliweiteren Nutzungen bedarf je nach Art einer Konzession oder einer gungspflicht
 Bewilligung der Direktion13.
+1. 7. 14 - 85
 
+15
+
+724.11
 Wassermangel
+
+Wasserwirtschaftsgesetz (WWG)
 
 § 74. 1 Bei akutem Wassermangel kann die Direktion13 die Gemeinden ermächtigen, vorübergehende Wasserentnahmen zu Bewässerungszwecken befristet zu bewilligen.
 2 Sie verfügt die erforderlichen Auflagen zugunsten der Wasserlebewesen.
@@ -730,76 +711,99 @@ Materialentnahme
 
 § 77. 1 Das Recht, Sand, Kies und Steine aus den öffentlichen
 Oberflächengewässern zu entnehmen, steht dem Staat zu.
+2 Neue Entnahmen sind nur zulässig, wenn es der Geschiebehaushalt gestattet.
+
+Landanlagen
+und öffentlicher
+Grund
+
+§ 78. 1 Neue Landanlagen bleiben in der Regel im Eigentum des
+Staates.
+2 Die durch Bauten und Anlagen beanspruchten Gewässer bleiben
+öffentlicher Grund.
+
+VI. Rechtsschutz19
+Rekursinstanz
+
+§ 78 a.19 1 Anordnungen, die in Anwendung dieses Gesetzes ergehen, können mit Rekurs beim Baurekursgericht angefochten werden.
+2 Ausgenommen sind Akte des Regierungsrates.
+
+Rechtsmittellegitimation
+
+§ 78 b.19 1 Die Legitimation zur Erhebung von Rekurs und Beschwerde bestimmt sich nach dem Verwaltungsrechtspflegegesetz vom
+24. Mai 19592.
 16
 
 Wasserwirtschaftsgesetz (WWG)
 
 724.11
 
-2 Neue Entnahmen sind nur zulässig, wenn es der Geschiebehaushalt gestattet.
+2 Rekurs- und beschwerdeberechtigt gegen Massnahmen im Sinne
+von § 12 und Bewilligungen in Anwendung von § 18 sind sodann
+Natur-, Heimat-, Umwelt- und Fischereiorganisationen sowie andere
+Vereinigungen, die sich statutengemäss seit wenigstens zehn Jahren
+gesamtkantonal mit dem Gewässerschutz und der Gewässernutzung
+befassen.
+3 Gegen Rekursentscheide, welche die Anordnung einer kantonalen Instanz ganz oder teilweise aufheben, kann die zuständige Direktion zur Wahrung öffentlicher Interessen Beschwerde erheben.
 
-§ 78. 1 Neue Landanlagen bleiben in der Regel im Eigentum des Landanlagen
-und öffentlicher
-Staates.
-Grund
-2 Die durch Bauten und Anlagen beanspruchten Gewässer bleiben
-öffentlicher Grund.
-
-VI. Strafbestimmungen
+VII.20 Strafbestimmungen
 § 79. 1 Wer die Pflicht zur Einholung einer Konzession oder Bewilligung oder Nebenbestimmungen von Konzessionen und Bewilligungen verletzt, wird mit Busse bis Fr. 50 000, bei Gewinnsucht mit Busse
 in unbeschränkter Höhe, bestraft.11
 2 Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu Fr. 5000.
 
-VII. Schluss- und Übergangsbestimmungen
+VIII.20 Schluss- und Übergangsbestimmungen
 § 80. Das Gesetz über die Gewässer (Wassergesetz) vom 15. De- Aufhebung
 bisherigen
 zember 1901 wird aufgehoben.
 Rechts
 
-a.
-b.
-c.
-d.
-
 § 81. Die nachstehenden Gesetze werden wie folgt geändert:
 Änderungen
 bisherigen
-8
-Das Planungs- und Baugesetz vom 7. September 1975: . . .
+a. Das Planungs- und Baugesetz vom 7. September 1975: . . .8
 Rechts
-Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .8
-Das Einführungsgesetz zum Gewässerschutzgesetz vom 8. Dezember 1974: . . .8
-Das Einführungsgesetz zum Zivilgesetzbuch (EG zum ZGB) vom
+b. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .8
+c. Das Einführungsgesetz zum Gewässerschutzgesetz vom 8. Dezember 1974: . . .8
+d. Das Einführungsgesetz zum Zivilgesetzbuch (EG zum ZGB) vom
 2. April 1911: . . .8
-
 § 82. Die aufgrund bisherigen Rechts erlassenen kantonalen Ver- Übergangsordnungen bleiben, soweit sie nicht unmittelbar anwendbaren Bestim- bestimmungen
 mungen dieses Gesetzes widersprechen, so lange in Kraft, bis sie durch a. Verordnungen
 neue Verordnungen ersetzt oder aufgehoben werden.
-§ 83. Mit Inkrafttreten dieses Gesetzes sind alle konzessions- b. Anwendbaroder bewilligungsbedürftigen Vorhaben, über welche die Konzessions- keit auf noch
-erteilte
-oder Bewilligungsbehörde noch nicht entschieden hat, nach den neuen nicht
-Konzessionen
-Bestimmungen zu beurteilen.
-oder Bewilligungen
 
-1. 1. 12 - 75
+1. 7. 14 - 85
 
 17
 
 724.11
+
+Wasserwirtschaftsgesetz (WWG)
+
+b. Anwendbarkeit auf noch
+nicht erteilte
+Konzessionen
+oder Bewilligungen
+
+§ 83. Mit Inkrafttreten dieses Gesetzes sind alle konzessionsoder bewilligungsbedürftigen Vorhaben, über welche die Konzessionsoder Bewilligungsbehörde noch nicht entschieden hat, nach den neuen
+Bestimmungen zu beurteilen.
+
 c. Anwendbarkeit auf erteilte
 Konzessionen
 oder Bewilligungen
 
-Wasserwirtschaftsgesetz (WWG)
-
 § 84. Dieses Gesetz findet auf bestehende Konzessionen oder Bewilligungen Anwendung, soweit dadurch nicht wohlerworbene Rechte
 verletzt werden.
 
-VIII. Inkrafttreten
+IX.20 Inkrafttreten
 Inkrafttreten
 
 § 85. Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens7.
+
+Übergangsbestimmung zur Änderung vom 28. Oktober 2013
+(OS 69, 262)
+Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hängigen Rechtsmittel bestimmt sich nach bisherigem Recht.
+Die bisherigen Zuständigkeiten gelten auch dann, wenn die Rechtsmittelfrist vor dem Inkrafttreten des neuen Rechts zu laufen begonnen
+hat, aber erst nachher endet. Im Übrigen findet das neue Recht auf
+hängige Verfahren Anwendung.
 
 1
 
@@ -813,7 +817,17 @@ LS 175.2.
 8 Text siehe OS 51, 719.
 9 Eingefügt durch Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54,
 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
-10 Fassung gemäss Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268).
+2
+
+18
+
+Wasserwirtschaftsgesetz (WWG)
+
+724.11
+
+10
+
+Fassung gemäss Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268).
 In Kraft seit 1. Januar 1998 (OS 54, 290).
 11 Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil
 des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006
@@ -832,6 +846,12 @@ der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (O
 2009, 172). In Kraft seit 1. Januar 2012.
 18 Aufgehoben durch Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl
 2009, 172). In Kraft seit 1. Januar 2012.
-2
+19 Eingefügt durch Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262;
+ABl 2011, 1119). In Kraft seit 1. Juli 2014.
+20 Fassung gemäss Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262;
+ABl 2011, 1119). In Kraft seit 1. Juli 2014.
+21 Aufgehoben durch Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69,
+262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
+1. 7. 14 - 85
 
-18
+19
