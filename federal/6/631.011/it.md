@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/251"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle dogane (OD-DFF)"
 short: "OD-DFF"
 lang: "it"
-version: "2013-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20130401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20130401-it-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20140701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle dogane
 631.011
 
 (OD-DFF)
-del 4 aprile 2007 (Stato 1° aprile 2013)
+del 4 aprile 2007 (Stato 1° luglio 2014)
 
 Il Dipartimento federale delle finanze (DFF),
 visti gli articoli 3 capoverso 5, 8 capoverso 1 lettera b, 73 capoverso 2,
@@ -38,22 +38,10 @@ territorio doganale estero a privati domiciliati in territorio doganale svizzero
 esenti da dazio.
 2 Il limite di franchigia di cui al capoverso 1 non si applica a:
 
-a.
-
-i manufatti di tabacco;
-
+a.4 i tabacchi manufatti;
 b.
 
 le bevande alcoliche.
-
-Sezione 2: Traffico turistico
-Art. 2
-
-Prodotti agricoli
-(art. 16 LD; art. 66 cpv. 3 OD)
-
-Nell’allegato 1 figurano i prodotti agricoli di cui all’articolo 66 capoverso 3 OD
-nonché i quantitativi massimi entro i quali essi possono essere importati in franchigia di dazio.
 
 RU 2007 1617
 1
@@ -63,19 +51,24 @@ RS 631.01
 3
 [RU 2001 267, 2003 1801 art. 19 2122 3687 all. n. II 1, 2007 1409, 2008 2181 n. II 1
 5363 all. n. 2. RU 2010 635 art. 28]. Vedi ora l’O del 17 feb. 2010 (RS 172.215.1).
+4
+Nuovo testo giusta il n. I dell’O del DFF del 2 apr. 2014, in vigore dal 1° lug. 2014
+(RU 2014 983).
 
 1
 
 631.011
+
+Ordinamento generale delle dogane
+
+Sezione 2: Traffico turistico
+Art. 25
 Art. 3
 
-Ordinamento generale
-
-Aliquote forfetarie
+...6
 (art. 16 LD; art. 68 cpv. 3 OD)
 
 1 Per le merci del traffico turistico soggette a dazio fanno stato le aliquote forfetarie
-
 secondo l’allegato 1.
 2 Le aliquote forfetarie comprendono i tributi doganali, le imposte sulla birra, sul
 
@@ -124,7 +117,21 @@ Competenza
 
 La Direzione generale delle dogane designa gli uffici doganali competenti per
 l’imposizione del passaggio transfrontaliero di animali per il pascolo.
+5
+6
+
+2
+
+Abrogato dal n. I dell’O del DFF del 2 apr. 2014, con effetto dal 1° lug. 2014
+(RU 2014 983).
+Abrogata dal n. I dell’O del DFF del 2 apr. 2014, con effetto dal 1° lug. 2014
+(RU 2014 983).
+
+Dogane. O del DFF
+
 Art. 7
+
+631.011
 
 Annuncio del passaggio transfrontaliero di animali per il pascolo
 (art. 43 cpv. 1 lett. a LD; art. 119 cpv. 2 OD)
@@ -134,13 +141,7 @@ Annuncio del passaggio transfrontaliero di animali per il pascolo
 mandria con due giorni di anticipo.
 2 L’ufficio doganale decide l’orario e il luogo dell’imposizione.
 
-2
-
-O del DFF sulle dogane
-
 Art. 8
-
-631.011
 
 Condizioni per il passaggio transfrontaliero di animali per il pascolo
 (art. 43 cpv. 1 lett. a LD; art. 119 cpv. 2 OD)
@@ -198,7 +199,13 @@ decessi o le vendite, vanno iscritte indicandone la data.
 2 Al momento del ritorno degli animali nel paese di provenienza il detentore deve
 
 presentare il registro all’ufficio doganale.
+
+3
+
+631.011
 Art. 11
+
+Ordinamento generale delle dogane
 
 Animali nati
 (art. 43 cpv. 1 lett. a LD; art. 119 cpv. 2 OD)
@@ -210,13 +217,7 @@ provenienza al più tardi con la mandria. Essi vanno dichiarati nel regime d’e
 
 immissione in libera pratica. Essi sono ammessi in franchigia di dazio se sono annotati nel registro del bestiame e se sono importati in territorio doganale svizzero al più
 tardi con la mandria.
-
-3
-
-631.011
 Art. 12
-
-Ordinamento generale
 
 Latte e latticini
 (art. 43 cpv. 1 lett. a LD; art. 119 cpv. 2 OD)
@@ -258,6 +259,8 @@ Modalità di pagamento
 
 1 L’obbligazione doganale può essere pagata come segue:
 
+4
+
 a.
 
 nell’ambito della procedura accentrata di conteggio dell’Amministrazione
@@ -268,7 +271,11 @@ b.
 nell’ambito del traffico turistico: in contanti e in franchi svizzeri o mediante
 carta di addebito o credito accettata dall’Amministrazione delle dogane;
 
+Dogane. O del DFF
+
 c.
+
+631.011
 
 negli altri casi: in contanti e in franchi svizzeri o mediante assegni accettati
 dall’Amministrazione delle dogane.
@@ -282,32 +289,25 @@ Agevolazioni di pagamento
 (art. 73 cpv. 2 LD)
 
 1 Nell’ambito della PCD il termine di pagamento è di 60 giorni al massimo, a condizione che venga effettuato un deposito in contanti.
-
-4
-
-O del DFF sulle dogane
-
-631.011
-
 2 L’Amministrazione delle dogane può, su richiesta, autorizzare pagamenti rateali
 
 se, a causa della situazione del debitore, il pagamento dell’intera obbligazione doganale comporterebbe per esso notevoli difficoltà economiche o sociali.
-Art. 174
+Art. 177
 
 Interesse di mora e rimunerativo
 (art. 74 cpv. 2 e 4 LD; art. 187 cpv. 1 e 188 cpv. 2 OD)
 
 L’importo dell’interesse di mora e di quello rimunerativo nonché la deroga
 all’obbligo di pagamento dell’interesse sono disciplinati nell’ordinanza del DFF
-dell’11 dicembre 20095 concernente l’interesse moratorio e rimuneratorio.
+dell’11 dicembre 20098 concernente l’interesse moratorio e rimuneratorio.
 
 Sezione 5: Realizzazione del pegno doganale e vendita di titoli
-Art. 186
+Art. 189
 Art. 19
 
 Avviso d’incanto
 
-(art. 87 cpv. 3 LD; art. 221d OD)7
+(art. 87 cpv. 3 LD; art. 221d OD)10
 
 1 L’Amministrazione delle dogane annuncia l’incanto di un pegno doganale con
 
@@ -315,7 +315,14 @@ bando pubblico.
 2 Essa informa le seguenti persone per lettera raccomandata in merito alla realizza-
 
 zione, sempre che esse risultino note all’Amministrazione delle dogane e siano
-domiciliate o abbiano un recapito in Svizzera:8
+domiciliate o abbiano un recapito in Svizzera:11
+
+7
+8
+9
+10
+11
+
 a.
 
 il debitore doganale o il fideiussore;
@@ -327,32 +334,6 @@ il proprietario del pegno doganale;
 c.
 
 le persone che possiedono o custodiscono la merce o la cosa.
-
-Art. 20
-
-Condizioni dell’incanto
-
-(art. 87 cpv. 3 LD; art. 221d OD)9
-
-1 Prima di procedere all’incanto, l’Amministrazione delle dogane stabilisce le condi-
-
-zioni dello stesso. Esse comprendono:
-
-4
-5
-6
-7
-8
-9
-
-a.
-
-il modo di chiamata delle merci all’asta (isolatamente o a lotti);
-
-b.
-
-il prezzo minimo di aggiudicazione;
-
 Nuovo testo giusta il n. I dell’O del DFF del 25 feb. 2011, in vigore dal 1° apr. 2011
 (RU 2011 1073).
 RS 641.207.1
@@ -362,14 +343,28 @@ Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vig
 1° ago. 2012 (RU 2012 3845).
 Nuovo testo giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal 1° ago. 2012
 (RU 2012 3845).
-Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal
-1° ago. 2012 (RU 2012 3845).
 
 5
 
 631.011
+Art. 20
 
-Ordinamento generale
+Ordinamento generale delle dogane
+
+Condizioni dell’incanto
+
+(art. 87 cpv. 3 LD; art. 221d OD)12
+
+1 Prima di procedere all’incanto, l’Amministrazione delle dogane stabilisce le condi-
+
+zioni dello stesso. Esse comprendono:
+a.
+
+il modo di chiamata delle merci all’asta (isolatamente o a lotti);
+
+b.
+
+il prezzo minimo di aggiudicazione;
 
 c.
 
@@ -377,7 +372,7 @@ il modo di pagamento; e
 
 d.
 
-l’indicazione che l’incanto ha luogo senza garanzia (art. 234 cpv. 3 del Codice delle obbligazioni, CO10).
+l’indicazione che l’incanto ha luogo senza garanzia (art. 234 cpv. 3 del Codice delle obbligazioni, CO13).
 
 2 L’Amministrazione delle dogane stabilisce il prezzo minimo di aggiudicazione in
 
@@ -386,7 +381,7 @@ Art. 21
 
 Modo di procedere
 
-(art. 87 cpv. 3 LD; art. 221d OD)11
+(art. 87 cpv. 3 LD; art. 221d OD)14
 
 1 Gli uffici d’esecuzione oppure le autorità o le organizzazioni competenti secondo il
 
@@ -403,50 +398,52 @@ secondo incanto dia miglior risultato.
 ufficio deve redigere un verbale dell’incanto e trasmetterne una copia
 all’Amministrazione delle dogane.
 
-5 L’incanto può essere impugnato conformemente all’articolo 230 CO12.
+5 L’incanto può essere impugnato conformemente all’articolo 230 CO15.
 
 Art. 22
 
 Pagamento del prezzo della delibera
-(art. 87 cpv. 3 LD; art. 221d OD)13
+(art. 87 cpv. 3 LD; art. 221d OD)16
 
 1 La persona alla quale è fatta la delibera è vincolata dalla propria offerta (art. 231
 
-CO14).
+CO17).
 2 La merce o la cosa aggiudicata non è consegnata se non dopo il pagamento o la
 
 prestazione d’una garanzia. La conservazione avviene per conto e a rischio del
 deliberatario.
+12
+13
+14
+15
+16
+17
+
+6
+
+Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal
+1° ago. 2012 (RU 2012 3845).
+RS 220
+Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal
+1° ago. 2012 (RU 2012 3845).
+RS 220
+Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal
+1° ago. 2012 (RU 2012 3845).
+RS 220
+
+Dogane. O del DFF
+
+631.011
+
 3 Se il deliberatario non osserva i propri impegni, l’Amministrazione delle dogane
 
 può sia rescindere il contratto di vendita sia esigere il prezzo ricorrendo alla garanzia
 in sue mani.
-
-10
-11
-12
-13
-14
-
-6
-
-RS 220
-Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal
-1° ago. 2012 (RU 2012 3845).
-RS 220
-Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal
-1° ago. 2012 (RU 2012 3845).
-RS 220
-
-O del DFF sulle dogane
-
 Art. 23
-
-631.011
 
 Secondo incanto
 
-(art. 87 cpv. 3 LD; art. 221d OD)15
+(art. 87 cpv. 3 LD; art. 221d OD)18
 
 1 Se non vi fu aggiudicazione o se il contratto di vendita fu rescisso, viene ordinato
 
@@ -456,23 +453,12 @@ un secondo incanto.
 4 Se il pegno doganale rimane invenduto anche dopo il secondo incanto, si procede a
 una vendita a trattativa privata.
 
-Art. 24 e 2516
-Art. 25
-
-Uso del ricavo
-(art. 82 cpv. 2 e 87 LD; art. 221 cpv. 3 OD)
-
-1 L’Amministrazione delle dogane fissa un congruo termine affinché il debitore
-
-doganale possa dichiarare quali sono i debiti da estinguere.
-2 L’Amministrazione delle dogane allestisce un conto finale scritto circa l’impiego
-
-del ricavo della vendita.
+Art. 24 e 2519
 Art. 26
 
 Vendita di titoli
 
-(art. 87 cpv. 3 LD; art. 221d OD)17
+(art. 87 cpv. 3 LD; art. 221d OD)20
 
 1 Prima di procedere alla vendita dei titoli depositati, l’Amministrazione delle dogane fissa un termine per il pagamento del debito doganale.
 2 La vendita di titoli è ammessa soltanto se:
@@ -492,9 +478,19 @@ dell’Amministrazione delle dogane.
 
 4 Per il rimanente si applica per analogia l’articolo 25.
 
-15
-16
-17
+Sezione 6: Amministrazione delle dogane
+Art. 27
+
+Funzioni e gradi nel Corpo delle guardie di confine
+(art. 91 cpv. 1 LD; art. 221a cpv. 3 OD)21
+
+1 Le funzioni dei membri del Corpo delle guardie di confine e i gradi ad esse asse-
+
+gnati figurano nell’allegato 2.
+18
+19
+20
+21
 
 Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal
 1° ago. 2012 (RU 2012 3845).
@@ -502,22 +498,15 @@ Abrogati dal n. I dell’O del DFF del 27 giu. 2012, con effetto dal 1° ago. 20
 (RU 2012 3845).
 Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal
 1° ago. 2012 (RU 2012 3845).
+Nuovo testo del rimando giusta il n. I dell’O del DFF del 25 feb. 2011, in vigore dal
+1° apr. 2011 (RU 2011 1073).
 
 7
 
 631.011
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
-Sezione 6: Amministrazione delle dogane
-Art. 27
-
-Funzioni e gradi nel Corpo delle guardie di confine
-(art. 91 cpv. 1 LD; art. 221a cpv. 3 OD)18
-
-1 Le funzioni dei membri del Corpo delle guardie di confine e i gradi ad esse asse-
-
-gnati figurano nell’allegato 2.
 2 Se a una funzione sono assegnati più gradi, il capo del Corpo delle guardie di
 
 confine stabilisce il grado nel singolo caso.
@@ -527,7 +516,7 @@ Corpo delle guardie di confine decide se il grado attuale può essere mantenuto.
 4 Il capo del Corpo delle guardie di confine può assegnare temporaneamente un
 
 grado superiore ai membri del Corpo delle guardie di confine che, nell’esercizio
-della loro funzione, espletano compiti particolarmente impegnativi.19
+della loro funzione, espletano compiti particolarmente impegnativi.22
 Art. 28
 
 Accordi concernenti l’adempimento di compiti di polizia
@@ -539,16 +528,9 @@ confine accordi concernenti l’adempimento dei compiti di polizia nell’area d
 Art. 29
 
 Circondari doganali
-(art. 91 cpv. 1 LD; art. 221a cpv. 2 OD)20
+(art. 91 cpv. 1 LD; art. 221a cpv. 2 OD)23
 
 Il territorio della Confederazione è suddiviso nei seguenti circondari doganali:
-
-18
-19
-20
-
-8
-
 a.
 
 primo circondario doganale, con sede a Basilea: comprende i Cantoni di
@@ -568,18 +550,7 @@ d.
 
 quarto circondario doganale, con sede a Lugano: comprende il Cantone Ticino e il distretto grigionese di Moesa.
 
-Nuovo testo del rimando giusta il n. I dell’O del DFF del 25 feb. 2011, in vigore dal
-1° apr. 2011 (RU 2011 1073).
-Introdotto dal n. I dell’O del DFF del 25 feb. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1073).
-Nuovo testo del rimando giusta il n. I dell’O del DFF del 25 feb. 2011, in vigore dal
-1° apr. 2011 (RU 2011 1073).
-
-O del DFF sulle dogane
-
-Art. 29a21
-
-631.011
+Art. 29a24
 
 Regioni guardie di confine
 (art. 91 cpv. 2 LD; art. 221a cpv. 2 OD)
@@ -588,8 +559,24 @@ Il territorio della Confederazione è costituito dalle sette regioni guardie di 
 indicate di seguito:
 a.
 
+22
+23
+24
+
+8
+
 regione guardie di confine I con sede del comando a Basilea: comprende i
 Cantoni di Berna, Lucerna, Obvaldo, Nidvaldo, Soletta, Basilea Città, Basilea Campagna e Argovia;
+Introdotto dal n. I dell’O del DFF del 25 feb. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1073).
+Nuovo testo del rimando giusta il n. I dell’O del DFF del 25 feb. 2011, in vigore dal
+1° apr. 2011 (RU 2011 1073).
+Introdotto dal n. I dell’O del DFF del 25 feb. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1073).
+
+Dogane. O del DFF
+
+631.011
 
 b.
 
@@ -633,19 +620,14 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2007.
 
-21
-
-Introdotto dal n. I dell’O del DFF del 25 feb. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1073).
-
 9
 
 631.011
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
-Allegato 122
-(art. 2)
+Allegato 125
+(art. 3)
 
 Tariffa doganale per il traffico turistico
 Gruppo
@@ -655,241 +637,68 @@ Designazione della merce
 
 1
 
-Carni e frattaglie commestibili di animali delle
-specie bovina, suina, ovina, caprina, equina, asinina
-o mulesca, fresche, refrigerate o congelate:
-– sino a 0,5 kg per persona
-– quantità eccedente 0,5 kg
+Carne e preparazioni di carne, ad eccezione della
+selvaggina
+
+17.– il kg
 
 2
 
-Aliquota forfetaria
-(franchi)
+Burro, crema di latte
 
-esenti
-20.— il kg
-
-Carni e frattaglie commestibili di animali del gruppo
-tariffale 1, salate, secche o affumicate;
-carni e frattaglie commestibili di pollame di tutti i
-generi, fresche, refrigerate, congelate, salate, secche
-o affumicate;
-salsicce e prodotti simili, di carne, frattaglie commestibili o sangue di animali del gruppo tariffale 1 e di
-pollame;
+16.– il kg/l
 
 3
 
+Oli, grassi, margarina per l’alimentazione umana
+
+2.– il kg/l
+
 4
 
-5
+Bevande alcoliche:
+– con tenore alcolico fino a 18 % vol.
+– con tenore alcolico superiore a 18 % vol.
+
+2.– il l
+15.– il l
+
+Tabacchi manufatti:
+– sigarette/sigari
+– altri tabacchi manufatti
+
+0.25 il pezzo
+0.10 il g
 
 6
 
-22
-
-10
-
-preparazioni e conserve di carne di animali
-del gruppo tariffale 1 e di pollame:
-– sino a 3,5 kg per persona
-– quantità eccedente 3,5 kg
-
-esenti
-13.— il kg
-
-Burro e crema di latte:
-– sino a 1 kg/l per persona
-– quantità eccedente 1 kg/l
-
-esenti
-16.— il kg/l
-
-Latte e altri prodotti a base di latte
-(senza formaggi e quark):
-– sino a 5 kg/l per persona
-– quantità eccedente 5 kg/l
-
-esenti
-3.— il kg/l
-
-Uova di volatili, in guscio:
-– sino a 2,5 kg per persona
-– quantità eccedente 2,5 kg
-
-esenti
-3.70 il kg
-
-Fiori recisi:
-– sino a 20 kg per persona
-– quantità eccedente 20 kg
-
-esenti
-35.— il kg
-
-Aggiornato dal n. III dell’O del DFF del 3 mar. 2008 (RU 2008 693), dal n. II dell’O del
-DFF del 25 feb. 2011 (RU 2011 1073) e dal n. I dell’O del DFF del 4 mar. 2013, in vigore
-dal 1° apr. 2013 (RU 2013 811).
-
-631.011
-
-O del DFF sulle dogane
-
-Gruppo
-tariffale
-
-Designazione della merce
-
-7
-
-Ortaggi, freschi o congelati:
-– per sorta, sino a 20 kg per persona
-– quantità eccedente 20 kg
-
-Aliquota forfetaria
-(franchi)
-
-esenti
-3.70 il kg
-
-8
-
-Mele, pere, cotogne, prugne, prugnole, prugne
-claudie, prugne mirabelle, albicocche, ciliege, fragole,
-lamponi, ribes a grappoli, more e cassis, freschi:
-– per sorta, sino a 20 kg per persona
-esenti
-– quantità eccedente 20 kg
-3.50 il kg
-
-9
-
-Prodotti a base di patate come farina di patate,
-fiocchi di patate, patatine chips, patate fritte:
-– sino a 2,5 kg per persona
-– quantità eccedente 2,5 kg
-
-esenti
-7.50 il kg
-
-Cereali, ad eccezione del riso; prodotti
-della macinazione:
-– per sorta, sino a 20 kg per persona
-– quantità eccedente 20 kg
-
-esenti
-1.50 il kg
-
-Oli, grassi e margarina per l’alimentazione umana:
-– sino a 4 kg/l per persona
-– quantità eccedente 4 kg/l
-
-esenti
-2.10 il kg/l
-
-Succhi di mele, di pere e d’uva, non fermentati,
-senza aggiunta di alcole; sidro di mele o di pere:
-– sino a 3 l per persona
-– quantità eccedente 3 l
-
-esenti
-–. 90 il l
-
-10
-
-11
-
-12
-
-13
-
-Vini di uve fresche:
-– vini spumanti
-– vini naturali rossi e bianchi
-– sino a 20 l per persona
-– quantità eccedente 20 l
-
-–.60 il l
-3.— il l
-
-14
-
-Altre bevande fermentate
-
-–.25 il l
-
-15
-
-Vini dolci e vermut nonché altri vini di uve fresche
-aromatizzati con piante o con sostanze aromatiche:
-– sino a 22 % vol.
-– di più di 22 % vol.
-
-16
-
-Acquaviti, liquori ed altre bevande contenenti alcole
-di distillazione:
-– sino a 20 % vol.
-– di più di 20 % vol. sino a 40 % vol.
-– di più di 40 % vol. sino a 60 % vol.
-– di più di 60 % vol.
-
-1.30 il l
-
-3.50 il l
-vedi gruppo
-tariffale 16
-
-6.— il l
-12.— il l
-18.— il l
-23.— il l
-
-11
-
-631.011
-
-Ordinamento generale
-
-Gruppo
-tariffale
-
-Designazione della merce
-
-17
-
-Manufatti di tabacco:
-– sigari
-– sigarette
-– tabacco trinciato fine (tabacco per sigarette)
-– tabacco trinciato (tabacco da pipa)
-
-18.— il kg
-165.— il kg
-77.— il kg
-16.— il kg
-
-18
-
 Carburanti
 
-–.75 il l
+0.75 il l
 
-19
+7
 
 Altre merci
 
 esenti
 
-12
+5
+
+25
+
+10
 
 Aliquota forfetaria
 (franchi)
 
+Nuovo testo giusta il n. II dell’O del DFF del 2 apr. 2014, in vigore dal 1° lug. 2014
+(RU 2014 983).
+
 631.011
 
-O del DFF sulle dogane
+Dogane. O del DFF
 
-Allegato 223
+Allegato 226
 (art. 27)
 
 Funzioni e gradi nel Corpo delle guardie di confine
@@ -955,16 +764,16 @@ nel Cgcf,
 aiutante nel Cgcf o
 sergente maggiore nel Cgcf
 
-23
+26
 
 Aggiornato dal n. II dell’O del DFF del 25 feb. 2011, in vigore dal 1° apr. 2011
 (RU 2011 1073).
 
-13
+11
 
 631.011
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Funzioni
 
@@ -999,12 +808,12 @@ Collaboratore specialista con compiti particolari
 Guardia di confine
 Collaboratore specialista
 
-14
+12
 
 Caporale nel Cgcf, appuntato
 nel Cgcf o guardia di confine
 
-O del DFF sulle dogane
+Dogane. O del DFF
 
 631.011
 Allegato 3
@@ -1013,50 +822,50 @@ Allegato 3
 Diritto previgente: abrogazione
 I seguenti atti normativi sono abrogati:
 
-24
-25
-26
 27
 28
 29
 30
 31
+32
+33
+34
 
 1.
 
-Ordinanza del DFF del 5 ottobre 195924 concernente la regione di Samnaun
+Ordinanza del DFF del 5 ottobre 195927 concernente la regione di Samnaun
 e di Sampuoir esclusa dal territorio doganale svizzero;
 
 2.
 
-Ordinanza del 24 agosto 197325 concernente la riduzione del dazio sui veicoli a motore importati come masserizie di trasloco;
+Ordinanza del 24 agosto 197328 concernente la riduzione del dazio sui veicoli a motore importati come masserizie di trasloco;
 
 3.
 
-Ordinanza del DFF del 1° marzo 196826 concernente il deposito in transito
+Ordinanza del DFF del 1° marzo 196829 concernente il deposito in transito
 nei porti renani;
 
 4.
 
-Ordinanza del DFF del 31 dicembre 196427 concernente il deposito in transito di cereali e di simili merci di gran consumo nei porti renani;
+Ordinanza del DFF del 31 dicembre 196430 concernente il deposito in transito di cereali e di simili merci di gran consumo nei porti renani;
 
 5.
 
-Ordinanza del 4 aprile 197228 concernente il trattamento doganale del bestiame destinato all’alpeggio e allo svernamento;
+Ordinanza del 4 aprile 197231 concernente il trattamento doganale del bestiame destinato all’alpeggio e allo svernamento;
 
 6.
 
-Ordinanza del DFF del 1° febbraio 200229 concernente la tariffa doganale
+Ordinanza del DFF del 1° febbraio 200232 concernente la tariffa doganale
 per il traffico viaggiatori;
 
 7.
 
-Ordinanza del DFF del 10 dicembre 200230 sulle competenze penali
+Ordinanza del DFF del 10 dicembre 200233 sulle competenze penali
 dell’Amministrazione delle dogane;
 
 8.
 
-Regolamento del 2 dicembre 197131 concernente l’importazione in franchigia di materiale da guerra della Confederazione.
+Regolamento del 2 dicembre 197134 concernente l’importazione in franchigia di materiale da guerra della Confederazione.
 
 [RU 1959 895]
 [RU 1973 1389]
@@ -1067,10 +876,10 @@ Regolamento del 2 dicembre 197131 concernente l’importazione in franchigia di 
 ]RU 2002 4206]
 Raccolta del Foglio ufficiale militare (RFM) 88 921
 
-15
+13
 
 631.011
 
-16
+14
 
-Ordinamento generale
+Ordinamento generale delle dogane
