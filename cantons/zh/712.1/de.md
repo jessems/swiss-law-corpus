@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "712.1"
 title: "Abfallgesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/712.1-069.html"
+version: "2014-07-01"
+source: "https://zh.odat.ch/cc/712.1-085.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21950"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -234,9 +234,9 @@ Inhaber oder Betreiber von Abfallanlagen können durch die Direktion[^1] verpfli
 
 §§ 31–33.[^6]
 
-###### § 34 Altlastenfonds
+###### § 34[^9] Altlastenfonds
 
-<sup>1</sup> Für die Altlastensanierung durch den Staat wird ein Fonds geschaffen, der durch pauschale Abgaben gespeist wird, die von den Abgebern von Sonderabfällen gemäss Verordnung über den Verkehr mit Sonderabfällen[^9] vom Kanton erhoben werden. Die Fondsgelder werden vom Staat für jene Sanierungsmassnahmen verwendet, die er selbst durchzuführen oder deren Kosten er zu tragen hat.
+<sup>1</sup> Für die Altlastensanierung durch den Staat wird ein Fonds geschaffen, der durch pauschale Abgaben gespeist wird, die von den Abgebern von Sonderabfällen gemäss Verordnung über den Verkehr mit Sonderabfällen[^10] vom Kanton erhoben werden. Die Fondsgelder werden vom Staat für jene Sanierungsmassnahmen verwendet, die er selbst durchzuführen oder deren Kosten er zu tragen hat.
 
 <sup>2</sup> Der Regierungsrat bestimmt die Höhe der Abgaben nach Massgabe der bestehenden und zu erwartenden Verpflichtungen zuzüglich einer Pauschale für unvorhersehbare Massnahmen sowie die weiteren Einzelheiten durch Verordnung[^7].
 
@@ -272,13 +272,21 @@ Inhaber oder Betreiber von Abfallanlagen können durch die Direktion[^1] verpfli
 
 <sup>4</sup> Zweckverbände, welche eine Deponie betreiben, können erst aufgelöst werden, wenn sie ihre Abschluss- und Nachsorgeaufgaben erfüllt haben. Austretende Gemeinden haften für die Kosten wie eine Verbandsgemeinde.
 
-# IV. Strafbestimmungen[^1]
+# IV. Rechtsschutz und Strafbestimmungen[^11]
 
-###### § 38[^4]
+###### § 38[^4][^12] Rechtsschutz – a. Rekursinstanz
+
+<sup>1</sup> Anordnungen, die in Anwendung dieses Gesetzes ergehen, können mit Rekurs beim Baurekursgericht angefochten werden.
+
+<sup>2</sup> Ausgenommen sind Akte des Regierungsrates.
+
+###### § 38a[^12] b. Behördenbeschwerde
+
+Gegen Rekursentscheide, welche die Anordnung einer kantonalen Instanz ganz oder teilweise aufheben, kann die zuständige Direktion zur Wahrung öffentlicher Interessen Beschwerde erheben.
 
 ###### § 39 Strafbestimmungen
 
-<sup>1</sup> Mit Busse bis Fr. 50 000, bei Gewinnsucht mit Busse in unbeschränkter Höhe, wird bestraft, wer[^10]
+<sup>1</sup> Mit Busse bis Fr. 50 000, bei Gewinnsucht mit Busse in unbeschränkter Höhe, wird bestraft, wer[^13]
 
 - a. Kontrollen der Behörden erschwert oder verunmöglicht,
 - b. Verordnungen und Einzelverfügungen, die gestützt auf dieses Gesetz erlassen wurden, nicht befolgt,
@@ -288,13 +296,13 @@ Inhaber oder Betreiber von Abfallanlagen können durch die Direktion[^1] verpfli
 - f. Abfälle ausserhalb von bewilligten Anlagen stehen lässt oder ablagert,
 - g. Abfälle nicht pflanzlicher Art ausserhalb von bewilligten Anlagen verbrennt.
 
-<sup>2</sup> Entscheide in Strafsachen in Anwendung des Bundesgesetzes über den Umweltschutz[^11] sowie dieses Gesetzes sind der Direktion[^1] mitzuteilen.
+<sup>2</sup> Entscheide in Strafsachen in Anwendung des Bundesgesetzes über den Umweltschutz[^14] sowie dieses Gesetzes sind der Direktion[^1] mitzuteilen.
 
 <sup>3</sup> Die Untersuchung und Beurteilung von Widerhandlungen obliegt den Statthalterämtern.
 
 # V. Übergangs- und Schlussbestimmungen[^3]
 
-###### § 39a[^6] Kataster der belasteten Standorte, Einführung
+###### § 39a[^3] Kataster der belasteten Standorte, Einführung
 
 <sup>1</sup> Die Direktion[^1] erstellt schrittweise den Kataster der belasteten Standorte nach Massgabe der vorhandenen Mittel sowie der Bundesvorschriften. Die Inhaber der im Kataster der Altlasten und Verdachtsflächen aufgeführten Parzellen können von der Direktion[^1] jederzeit eine Verfügung über die Eintragung im Kataster der belasteten Standorte verlangen, sofern sie ein aktuelles Interesse glaubhaft machen können.
 
@@ -306,13 +314,19 @@ Das Gesetz über die Beseitigung von ausgedienten Fahrzeugen und von Schrott vom
 
 ###### § 41
 
-Die nachstehenden Gesetze werden wie folgt geändert: . . .[^12]
+Die nachstehenden Gesetze werden wie folgt geändert: . . .[^15]
 
 # VI. Inkrafttreten
 
 ###### § 42 Inkrafttreten
 
-Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^13] nach der Genehmigung durch den Bund.
+Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^16] nach der Genehmigung durch den Bund.
+
+# Übergangsbestimmung zur Änderung vom 28. Oktober 2013
+
+(OS 69, 262)
+
+Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hängigen Rechtsmittel bestimmt sich nach bisherigem Recht. Die bisherigen Zuständigkeiten gelten auch dann, wenn die Rechtsmittelfrist vor dem Inkrafttreten des neuen Rechts zu laufen begonnen hat, aber erst nachher endet. Im Übrigen findet das neue Recht auf hängige Verfahren Anwendung.
 
 [^1]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 [^2]: OS 52, 950.
@@ -322,8 +336,11 @@ Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zei
 [^6]: Aufgehoben durch G vom 26. August 2002 (OS 57, 347). In Kraft seit 1. Mai 2004 (OS 59, 66).
 [^7]: LS 712.11, LS 712.12.
 [^8]: LS 781.
-[^9]: SR 814.014; LS 712.444.
-[^10]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
-[^11]: SR 814.01.
-[^12]: Text siehe OS 52, 950.
-[^13]: §§ 1–3; 5–17; 22–26; 30–33; 35–42 in Kraft seit 1. Januar 1996 (OS 53, 46). §§ 4; 18–21; 27–29 in Kraft seit 1. Januar 2001 (OS 56, 350).
+[^9]: Noch nicht in Kraft.
+[^10]: SR 814.014; LS 712.444.
+[^11]: Fassung gemäss Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
+[^12]: Eingefügt durch Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
+[^13]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+[^14]: SR 814.01.
+[^15]: Text siehe OS 52, 950.
+[^16]: §§ 1–3; 5–17; 22–26; 30–33; 35–42 in Kraft seit 1. Januar 1996 (OS 53, 46). §§ 4; 18–21; 27–29 in Kraft seit 1. Januar 2001 (OS 56, 350).
