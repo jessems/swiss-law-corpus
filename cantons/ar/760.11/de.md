@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "760.11"
 title: "Verordnung zum Gesetz über die Förderung des öffentlichen Verkehrs"
 lang: "de"
-version: "1992-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/760.11/versions/353/show_as_json"
+version: "2014-07-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/760.11/versions/854/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1971"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die Förderung des öffentlichen Verkehrs
 
 (V GöV)
 
-vom 12.12.1991 (Stand 01.01.1992)
+vom 12.12.1991 (Stand 01.07.2014)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 
@@ -88,11 +88,41 @@ verordnet:
 
 <sup>4</sup> Die Kosten für die Erarbeitung, Aktualisierung und Revision des Leitbildes trägt der Kanton.
 
-###### Art. 10 Verteilung des Gemeindebeitrages (Art. 16 Abs. 2 GöV)
+###### Art. 10 Verteilung des Gemeindebeitrages a) Grundsatz \*
 
-<sup>1</sup> Bei Leistungen, die von konzessionierten Bahnen erbracht werden, sind die Zahl und Verkehrsbedeutung der Stationen sowie die Streckenlänge auf dem jeweiligen Gemeindegebiet massgebend.[^2]
+<sup>1</sup> Für die Berechnung der Gemeindebeiträge werden gewichtet: \*
 
-<sup>2</sup> Bei den übrigen Leistungen sind in erster Linie die folgenden Kriterien anwendbar: Einwohnerzahlen und Zahl der Haltestellen-Abfahrten auf dem Gemeindegebiet.
+- a) \* die Frequenzzahlen der durch die Linie direkt erschlossenen Haltestellen
+- b) \* die Bevölkerungszahl
+
+<sup>2</sup> Die Gemeindeanteile werden für ein Fahrplanjahr berechnet. \*
+
+<sup>3</sup> Das zuständige Departement legt die Gemeindebeiträge fest. \*
+
+###### Art. 10a \* b) Frequenzzahlen der durch die Linie direkt erschlossenen Haltestellen
+
+<sup>1</sup> Die Frequenzzahlen der durch die Linie direkt erschlossenen Haltestellen werden nach der Anzahl aller gewichteten, fahrplanmässigen Abfahrten auf den Linien des öffentlichen Verkehrs bemessen.
+
+<sup>2</sup> Gezählt werden die Abfahrten auf dem Gemeindegebiet je Fahrplanjahr. Massgebend ist das offizielle Kursbuch, allenfalls die Fahrpläne der Transportunternehmen.
+
+<sup>3</sup> Die Anzahl der gewichteten, fahrplanmässigen Abfahrten wird für eine einjährige Fahrplanperiode erhoben und jährlich aktualisiert.
+
+<sup>4</sup> Die Abfahrten der Verkehrsmittel werden wie folgt gewichtet:
+
+- a) IR/Voralpen-Express
+- b) Regionalzüge (SOB, Thurbo)
+- c) Regionalzüge (AB)
+- d) Regionalbusse
+
+<sup>5</sup> Das zuständige Departement kann eine Haltestelle mehreren Gemeinden oder einer anderen Gemeinde als der Standortgemeinde zuordnen. Die betroffenen Gemeinden werden vorab angehört.
+
+<sup>6</sup> Das zuständige Departement kann für linienverkehrsähnliche Fahrten, insbesondere Fahrten auf Verlangen (Publicar), die Abfahrten nach dem Nutzen der erschlossenen Gemeinden festlegen. Die betroffenen Gemeinden werden vorab angehört.
+
+###### Art. 10b \* c) Bevölkerungszahl
+
+<sup>1</sup> Die Bevölkerungszahl einer Gemeinde wird nach der ständigen Wohnbevölkerung am 31. Dezember des Vorjahrs des Fahrplanjahrs bemessen.
+
+<sup>2</sup> Grundlage ist die eidgenössische Statistik der Bevölkerung und der Haushalte (STATPOP).
 
 ###### Art. 11 Inkrafttreten
 
@@ -105,12 +135,27 @@ Lf. Nr. / Abl. 382
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 12.12.1991 | 01.01.1992 | Erlass | Erstfassung | 382 |
+| 24.03.2014 | 01.07.2014 | Art. 10 | Titel geändert | 1270 / 2014, S. 349 |
+| 24.03.2014 | 01.07.2014 | Art. 10 Abs. 1 | geändert | 1270 / 2014, S. 349 |
+| 24.03.2014 | 01.07.2014 | Art. 10 Abs. 1, a) | eingefügt | 1270 / 2014, S. 349 |
+| 24.03.2014 | 01.07.2014 | Art. 10 Abs. 1, b) | eingefügt | 1270 / 2014, S. 349 |
+| 24.03.2014 | 01.07.2014 | Art. 10 Abs. 2 | geändert | 1270 / 2014, S. 349 |
+| 24.03.2014 | 01.07.2014 | Art. 10 Abs. 3 | eingefügt | 1270 / 2014, S. 349 |
+| 24.03.2014 | 01.07.2014 | Art. 10a | eingefügt | 1270 / 2014, S. 349 |
+| 24.03.2014 | 01.07.2014 | Art. 10b | eingefügt | 1270 / 2014, S. 349 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 12.12.1991 | 01.01.1992 | Erstfassung | 382 |
+| Art. 10 | 24.03.2014 | 01.07.2014 | Titel geändert | 1270 / 2014, S. 349 |
+| Art. 10 Abs. 1 | 24.03.2014 | 01.07.2014 | geändert | 1270 / 2014, S. 349 |
+| Art. 10 Abs. 1, a) | 24.03.2014 | 01.07.2014 | eingefügt | 1270 / 2014, S. 349 |
+| Art. 10 Abs. 1, b) | 24.03.2014 | 01.07.2014 | eingefügt | 1270 / 2014, S. 349 |
+| Art. 10 Abs. 2 | 24.03.2014 | 01.07.2014 | geändert | 1270 / 2014, S. 349 |
+| Art. 10 Abs. 3 | 24.03.2014 | 01.07.2014 | eingefügt | 1270 / 2014, S. 349 |
+| Art. 10a | 24.03.2014 | 01.07.2014 | eingefügt | 1270 / 2014, S. 349 |
+| Art. 10b | 24.03.2014 | 01.07.2014 | eingefügt | 1270 / 2014, S. 349 |
 
 [^1]: bGS 760.1
-[^2]: vgl. Art. 60 Abs. 7 des Eisenbahngesetzes vom 20. Dezember 1957 (SR 742.101)
