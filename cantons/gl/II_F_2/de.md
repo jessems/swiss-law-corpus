@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II F/2"
 title: "Gesetz über die Haftung der Gemeinwesen und ihrer Amtsträger"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20F/2/versions/777/show_as_json"
+version: "2014-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20F/2/versions/1595/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6933"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Haftung der Gemeinwesen und ihrer Amtsträger
 
 (Staatshaftungsgesetz)
 
-Vom 05.05.1991 (Stand 01.01.2009)
+Vom 05.05.1991 (Stand 01.07.2014)
 
 Die Landsgemeinde,
 
@@ -40,13 +40,13 @@ beschliesst:
 <sup>1</sup> Unter Gemeinwesen im Sinne dieses Gesetzes sind zu verstehen:
 
 - a. der Kanton;
-- b. die Gemeinden;
-- c. die anderen öffentlich-rechtlichen Körperschaften sowie
-- d. die selbstständigen, rechtsfähigen Anstalten von Kanton und Gemeinden.
+- b. \* die Gemeinden sowie
+- c. \* die weiteren juristischen Personen des kantonalen und des kommunalen öffentlichen Rechts.
+- d. \* …
 
 ###### Art. 3 Amtsträger
 
-<sup>1</sup> Als Amtsträger gelten alle Behördenmitglieder, Angestellten und Lehrpersonen eines Gemeinwesens sowie alle anderen Personen, die in dessen Auftrag eine öffentliche Aufgabe wahrnehmen. \*
+<sup>1</sup> Als Amtsträger gelten alle Behördenmitglieder, Angestellten und Lehrpersonen eines Gemeinwesens sowie alle anderen natürlichen Personen, die in dessen Auftrag eine öffentliche Aufgabe wahrnehmen. \*
 
 <sup>2</sup> Unmassgeblich ist, ob die Amtsträger voll-, haupt- oder nebenamtlich, ständig oder nur vorübergehend, aufgrund einer öffentlich-rechtlichen oder einer privatrechtlichen Verpflichtung tätig sind.
 
@@ -61,6 +61,8 @@ beschliesst:
 <sup>1</sup> Dieses Gesetz findet keine Anwendung auf Ansprüche eines geschädigten Dritten, soweit die Haftung des Gemeinwesens oder seiner Amtsträger durch das Bundesrecht geregelt ist und dieses die Haftung nach diesem Gesetz ausschliesst.
 
 <sup>2</sup> Die Bestimmungen anderer kantonaler Gesetze bleiben vorbehalten, wenn sie die Anwendung dieses Gesetzes teilweise oder vollständig ausschliessen.
+
+<sup>2<sup>bis</sup></sup> Vorbehalten bleiben im Weiteren andere Gesetze, die bei Erfüllung öffentlicher Aufgaben durch beauftragte Organisationen des Privatrechts vorsehen, dass diese oder das beauftragende Gemeinwesen nach dem Staatshaftungsgesetz haften. \*
 
 <sup>3</sup> Der Landrat kann in interkantonalen Vereinbarungen die Haftung der Gemeinwesen und ihrer Amtsträger für Schäden aus amtlichen Tätigkeiten im Rahmen der Grundsätze von Artikel 18 Kantonsverfassung abweichend regeln.
 
@@ -111,7 +113,7 @@ beschliesst:
 - a. beim Regierungsrat, wenn es um Ansprüche gegen den Kanton geht, mit Vorbehalt der Ansprüche nach Buchstabe b;
 - b. bei der Verwaltungskommission der Gerichte, wenn es um Ansprüche gegen den Kanton wegen des Verhaltens eines Mitgliedes einer richterlichen Behörde oder eines Mitarbeiters der Gerichtsverwaltung geht;
 - c. bei der zuständigen Vorsteherschaft, wenn es um Ansprüche gegen eine Gemeinde, einen Zweckverband von Gemeinden oder eine andere öffentlich-rechtliche Körperschaft geht;
-- d. beim leitenden Organ einer selbstständigen öffentlich-rechtlichen Anstalt, wenn es um Ansprüche gegen diese geht.
+- d. \* beim leitenden Organ einer juristischen Person des öffentlichen Rechts, wenn es um Ansprüche gegen diese geht.
 
 <sup>2</sup> Die angegangene Behörde muss binnen sechs Monaten durch Verfügung über die Begehren des Geschädigten entscheiden. Diese Frist kann durch eine schriftliche Vereinbarung zwischen der Behörde und dem Geschädigten verlängert oder verkürzt werden.
 
@@ -172,7 +174,7 @@ beschliesst:
 - b. dem Regierungsrat bei Forderungen gegen die unter seiner Leitung oder Aufsicht stehenden Amtsträger des Kantons oder einer kantonalen öffentlich-rechtlichen Körperschaft oder Anstalt;
 - c. der Verwaltungskommission der Gerichte bei Forderungen gegen die den Gerichten unterstellten Amtsträger;
 - d. der Vorsteherschaft einer Gemeinde, eines Zweckverbandes von Gemeinden oder einer anderen öffentlich-rechtlichen kommunalen Körperschaft, wenn es um Forderungen gegen die Mitglieder der Vorsteherschaft oder gegen die unter ihrer Leitung oder Aufsicht stehenden Amtsträger geht;
-- e. dem leitenden Organ einer selbstständigen öffentlich-rechtlichen Anstalt bei Forderungen gegen Amtsträger dieser Anstalt.
+- e. \* dem leitenden Organ einer juristischen Person des öffentlichen Rechts bei Forderungen gegen Amtsträger dieser juristischen Person.
 
 <sup>2</sup> Obliegt der Entscheid dem Landrat, so klärt eine Kommission vorgängig die Angelegenheit ab und erstattet über das Ergebnis Bericht. Der Landrat entscheidet über die Forderung in geheimer Abstimmung.
 
@@ -265,6 +267,13 @@ SBE V/1 1
 | 06.05.2007 | 01.01.2008 | Art. 3 Abs. 3 | eingefügt | SBE X/5 275 |
 | 04.05.2008 | 01.01.2009 | Art. 12 Abs. 2 | aufgehoben | SBE X/7 513 |
 | 04.05.2008 | 01.01.2009 | Art. 12 Abs. 3 | geändert | SBE X/7 513 |
+| 04.05.2014 | 01.07.2014 | Art. 2 Abs. 1, b. | geändert | SBE 2014 29 |
+| 04.05.2014 | 01.07.2014 | Art. 2 Abs. 1, c. | geändert | SBE 2014 29 |
+| 04.05.2014 | 01.07.2014 | Art. 2 Abs. 1, d. | aufgehoben | SBE 2014 29 |
+| 04.05.2014 | 01.07.2014 | Art. 3 Abs. 1 | geändert | SBE 2014 29 |
+| 04.05.2014 | 01.07.2014 | Art. 5 Abs. 2<sup>bis</sup> | eingefügt | SBE 2014 29 |
+| 04.05.2014 | 01.07.2014 | Art. 11 Abs. 1, d. | geändert | SBE 2014 29 |
+| 04.05.2014 | 01.07.2014 | Art. 20 Abs. 1, e. | geändert | SBE 2014 29 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -272,11 +281,18 @@ SBE V/1 1
 |---|---|---|---|---|
 | Erlass | 05.05.1991 | 01.01.1992 | Erstfassung | SBE V/1 1 |
 | Art. 1 Abs. 1, c. | 01.05.2005 | 01.05.2005 | eingefügt | SBE IX/4 215 |
+| Art. 2 Abs. 1, b. | 04.05.2014 | 01.07.2014 | geändert | SBE 2014 29 |
+| Art. 2 Abs. 1, c. | 04.05.2014 | 01.07.2014 | geändert | SBE 2014 29 |
+| Art. 2 Abs. 1, d. | 04.05.2014 | 01.07.2014 | aufgehoben | SBE 2014 29 |
 | Art. 3 Abs. 1 | 05.05.2002 | 01.07.2002 | geändert | SBE VIII/4 253 |
+| Art. 3 Abs. 1 | 04.05.2014 | 01.07.2014 | geändert | SBE 2014 29 |
 | Art. 3 Abs. 3 | 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 275 |
+| Art. 5 Abs. 2<sup>bis</sup> | 04.05.2014 | 01.07.2014 | eingefügt | SBE 2014 29 |
+| Art. 11 Abs. 1, d. | 04.05.2014 | 01.07.2014 | geändert | SBE 2014 29 |
 | Art. 12 Abs. 2 | 04.05.2008 | 01.01.2009 | aufgehoben | SBE X/7 513 |
 | Art. 12 Abs. 3 | 04.05.2008 | 01.01.2009 | geändert | SBE X/7 513 |
 | Art. 15 Abs. 2 | 05.05.2002 | 01.07.2002 | geändert | SBE VIII/4 253 |
+| Art. 20 Abs. 1, e. | 04.05.2014 | 01.07.2014 | geändert | SBE 2014 29 |
 | Titel 4. | 01.05.2005 | 01.05.2005 | geändert | SBE IX/4 215 |
 | Art. 22a | 01.05.2005 | 01.05.2005 | eingefügt | SBE IX/4 215 |
 | Art. 22b | 01.05.2005 | 01.05.2005 | eingefügt | SBE IX/4 215 |
