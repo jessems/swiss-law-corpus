@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/54343/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/54345/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10210"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 über die Aufgaben der Departemente
 und der Staatskanzlei sowie die Gliederung
 der Departemente in Dienststellen
-vom 6. Mai 2003* (Stand 1. Januar 2014)
+vom 6. Mai 2003* (Stand 1. Juli 2014)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 24 Absatz 1, 27 und 33 Absatz 2 des Organisationsgesetzes vom
@@ -78,9 +78,9 @@ h. Kultuswesen,
 i. Kulturpflege und Kulturförderung,
 j. … 6
 3
-
 Gemäss Änderung vom 5. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 177), wurde der
 Unterabsatz h neu gefasst und der Unterabsatz m aufgehoben.
+4
 Gemäss Änderung vom 5. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 177), wurde der
 Unterabsatz h neu gefasst und der Unterabsatz m aufgehoben.
 5
@@ -88,7 +88,6 @@ Aufgehoben durch Änderung vom 30. August 2011, in Kraft seit dem 1. September 2
 (G 2011 235).
 6
 Aufgehoben durch Änderung vom 5. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 177).
-4
 
 Nr. 37
 
@@ -318,15 +317,15 @@ Nr. 37
 
 Dienstaufsicht:
 12. … 35
-13. Regierungsstatthalter und -statthalterinnen
-14. ... 36
-15. Staatsanwaltschaft 37
+13. … 36
+14. … 37
+15. Staatsanwaltschaft 38
 f.
 
 Staatskanzlei
 administrativ zugeordnet:
 – Finanzkontrolle
-– kantonaler Datenschutzbeauftragter oder kantonale Datenschutzbeauftragte 38
+– kantonaler Datenschutzbeauftragter oder kantonale Datenschutzbeauftragte 39
 
 IV. Schlussbestimmungen
 §9
@@ -334,7 +333,7 @@ IV. Schlussbestimmungen
 Aufhebung eines Erlasses
 
 Die Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
-Gliederung der Departemente in Dienststellen vom 14. August 2000 39 wird aufgehoben.
+Gliederung der Departemente in Dienststellen vom 14. August 2000 40 wird aufgehoben.
 
 § 10
 Inkrafttreten
@@ -348,12 +347,15 @@ Staatsschreiber: Viktor Baumeler
 35
 
 Aufgehoben durch Änderung vom 25. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 286).
+Aufgehoben durch Verordnung über die Gemeindeaufsicht vom 7. April 2014, in Kraft seit dem
+1. Juli 2014 (G 2014 181).
+37
 Aufgehoben durch Änderung vom 9. Dezember 2011, in Kraft seit dem 1. Januar 2012
 (G 2011 395).
-37
-Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 38
-Fassung gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324).
+Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 39
+Fassung gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324).
+40
 G 2000 280 (SRL Nr. 37)
 36
