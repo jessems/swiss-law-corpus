@@ -1,435 +1,409 @@
 ---
 jurisdiction: "SO"
 number: "331.11"
-title: "Gesetz über den Vollzug von Freiheitsstrafen, Ersatzfreiheitsstrafen, gemeinnütziger Arbeit, therapeutischen Massnahmen und Verwahrung"
+title: "Gesetz über den Justizvollzug"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/331.11/versions/4072/show_as_json"
+version: "2014-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/331.11/versions/4320/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15424"
 format: "lexwork"
 ---
 
 331.11
 
-Gesetz über den Vollzug von Freiheitsstrafen, Ersatzfreiheitsstrafen, gemeinnütziger Arbeit, therapeutischen Massnahmen und Verwahrung\*
+Gesetz über den Justizvollzug
 
-Vom 03.03.1991 (Stand 01.01.2013)
+(JUVG)
+
+Vom 13.11.2013 (Stand 01.07.2014)
 
 Der Kantonsrat von Solothurn
 
-gestützt auf Artikel 21, 72 Absatz 1 und 97 der Kantonsverfassung vom 8. Juni 1986, Artikel 37 Ziffer 3, 374, 376, 379 und 382 bis 391 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^1], Artikel 4 und 6 der Verordnung (1) zum Schweizerischen Strafgesetzbuch vom 13. November 1973[^2] und Artikel 1 der Verordnung 3 zum Schweizerischen Strafgesetzbuch vom 16. Dezember 1985[^3]
-
-nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom 27. März 1990
+gestützt auf Artikel 123 Absatz 2 der Bundesverfassung der Schweizerischen Eidgenossenschaft (BV) vom 18. April 1999[^1], Artikel 91 Absatz 3 sowie Artikel 372 Absatz 1, 377, 379 und 380 Absatz 3 des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937[^2], Artikel 439 Absatz 1 der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^3] und Artikel 97 der Verfassung des Kantons Solothurn (KV) vom 6. Juni 1986[^4]nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom 18. Juni 2013 (RRB Nr. 2013/1129)
 
 beschliesst:
 
 # 1. Allgemeines
 
-###### § 1 1. Geltungsbereich
+###### § 1 Geltungsbereich
 
-<sup>1</sup> Dieses Gesetz regelt den Vollzug von Freiheitsstrafen, Ersatzfreiheitsstrafen, gemeinnütziger Arbeit, therapeutischen Massnahmen und Verwahrung nach dem Schweizerischen Strafgesetzbuch (StGB) vom 21. Dezember 1937[^4].\*
+<sup>1</sup> Dieses Gesetz regelt den Vollzug von Strafen und Massnahmen gemäss Strafgesetzbuch[^5] sowie von weiteren freiheitsentziehenden Strafen und Massnahmen (Justizvollzug), soweit der Vollzug dem Kanton obliegt.
 
-<sup>2</sup> Andere Bestimmungen, insbesondere diejenigen der Schweizerischen Strafprozessordnung[^5] über den Vollzug der Untersuchungs- und Sicherheitshaft und diejenigen des Sozialgesetzes[^6] sowie des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches[^7] über die fürsorgerische Unterbringung bleiben vorbehalten.\*
+###### § 2 Übergeordnetes Recht
 
-###### § 2 2. Konkordat
+<sup>1</sup> Die Bestimmungen des Bundesrechts sowie des Konkordats der Kantone der Nordwest- und Innerschweiz über den Vollzug von Strafen und Massnahmen (Konkordat) vom 5. Mai 2006[^6] bleiben vorbehalten.
 
-<sup>1</sup> Die Bestimmungen des Konkordates über den Vollzug von Strafen und Massnahmen nach dem Schweizerischen Strafgesetzbuch und dem Recht der Kantone der Nordwest- und Innerschweiz vom 4. März 1959[^8] (nachfolgend Konkordat genannt) bleiben vorbehalten.
+###### § 3 Zusammenarbeit
 
-<sup>2</sup> Der Kanton Solothurn kann mit Kantonen der andern Strafvollzugskonkordate zusammenarbeiten.
+<sup>1</sup> Der Kanton Solothurn kann mit anderen Kantonen und weiteren Partnern zusammenarbeiten.
 
-<sup>3</sup> Der Regierungsrat ist zum Abschluss von Konkordaten ermächtigt.
+<sup>2</sup> Der Regierungsrat ist zum Abschluss von Konkordaten ermächtigt.
 
-###### § 2<sup>bis</sup>\* Ausbildung des Personals
+# 2. Zuständigkeiten
 
-<sup>1</sup> Die Ausbildung des Personals für die Vollzugsinstitutionen nach diesem Gesetz erfolgt am Schweizerischen Ausbildungszentrum für das Strafvollzugspersonal/SAZ in Fribourg.
+###### § 4 Behörden des Justizvollzugs
 
-<sup>2</sup> Der Regierungsrat ist ermächtigt, entsprechende Vereinbarungen abzuschliessen.
+<sup>1</sup> Der Vollzug von Strafen und Massnahmen obliegt folgenden Behörden:
 
-<sup>3</sup> Die Konferenz der Kantonalen Justiz- und Polizeidirektorinnen und -direktoren/KKJPD legt den interkantonalen Verteilschlüssel der Ausbildungskosten am SAZ und damit den auf den Kanton Solothurn entfallenden Anteil fest. Der Kantonsbeitrag unterliegt der Genehmigung durch den Regierungsrat.
-
-###### § 3\* 3. Organe
-
-<sup>1</sup> Der Vollzug von Freiheitsstrafen, Ersatzfreiheitsstrafen, gemeinnütziger Arbeit, therapeutischen Massnahmen und Verwahrung obliegt folgenden Instanzen:
-
-- a) dem Departement;
-- b) dem Amt für öffentliche Sicherheit (Abteilung Straf- und Massnahmenvollzug/Strafregister);
-- c) den Verwaltungen der Anstalten des Straf- und Massnahmenvollzuges und der Untersuchungs- und Bezirksgefängnisse;
+- a) dem Regierungsrat;
+- b) dem Departement;
+- c) dem Amt für Justizvollzug;
 - d) der Jugendanwaltschaft.
 
-# 2. Vollzugseinrichtungen
+###### § 5 Regierungsrat
 
-###### § 4 1. Kantonale Anstalten a) Bestand
+<sup>1</sup> Der Regierungsrat
 
-<sup>1</sup> Die Strafanstalt Oberschöngrün dient zum Vollzug von Freiheitsstrafen im Rahmen des Konkordats.
+- a) übt die Aufsicht über den Justizvollzug aus;
+- b) wählt Kommissionen im Bereich des Justizvollzugs.
 
-<sup>2</sup> Die Untersuchungs- und Bezirksgefängnisse dienen dem Vollzug von Ersatzfreiheitsstrafen und kurzen Freiheitsstrafen.\*
+###### § 6 Departement
 
-<sup>3</sup> Massnahmen nach Artikel 59 und 64 StGB können in der Anstalt Schachen oder in der kantonalen psychiatrischen Klinik vollzogen werden.\*
+<sup>1</sup> Das Departement nimmt alle Aufgaben des Justizvollzugs wahr, für die nach Bundesrecht der Kanton zuständig ist und die nach kantonalem Recht keiner anderen Behörde zugewiesen werden.
 
-<sup>4</sup> Massnahmen nach Artikel 60 StGB können in der Anstalt Schachen oder in der kantonalen psychiatrischen Klinik vollzogen werden.\*
+<sup>2</sup> Dem Departement obliegen insbesondere folgende Aufgaben:
 
-<sup>5</sup> Während des Arbeits- und Wohnexternats gemäss Artikel 77a StGB kann die Strafe in privaten Institutionen vollzogen werden.\*
+- a) Entscheid über Beschwerden gegen erstinstanzliche Verfügungen;
+- b) Entscheid über die bedingte oder definitive Entlassung und die Aufhebung von Massnahmen;
+- c) Erteilung der nach diesem Gesetz erforderlichen Bewilligungen;
+- d) Anordnung von Zwangsbehandlungen gemäss §§ 26 bis 29;
+- e) Abschluss von Vereinbarungen mit Privaten über besondere Leistungen, die für den Justizvollzug erforderlich sind.
 
-<sup>6</sup> Die Halbgefangenschaft kann in privaten Institutionen vollzogen werden.\*
+###### § 7 Amt für Justizvollzug
 
-###### § 5 b) Anforderungen
+<sup>1</sup> Das Amt für Justizvollzug (AJUV) ist Vollzugsbehörde im Sinne der Strafprozessordnung.
 
-<sup>1</sup> Die Vollzugseinrichtungen sind baulich, betrieblich und personell so auszugestalten, dass sie die ihnen zugewiesenen Aufgaben erfüllen können.
+<sup>2</sup> Das AJUV trifft die zum Vollzug erforderlichen Anordnungen. Dem AJUV obliegen insbesondere folgende Aufgaben:
 
-###### § 6 c) Leitung
+- a) Entscheid über den Antritt der Strafe oder Massnahme, die Vollzugsform und die geeignete Vollzugseinrichtung;
+- b) Koordination des Vollzugs;
+- c) Anordnung von Disziplinarsanktionen.
 
-<sup>1</sup> Die Strafanstalt Oberschöngrün und die Anstalt Schachen werden von einem Direktor, die Untersuchungsgefängnisse Olten und Solothurn von einem Verwalter geleitet.\*
+###### § 8 Jugendanwaltschaft
 
-<sup>2</sup> Ihnen stehen alle Entscheidbefugnisse zu, soweit sie nicht andern Organen übertragen sind.
+<sup>1</sup> Die Jugendanwaltschaft vollzieht das Jugendstrafrecht.
 
-###### § 7 2. Ausserkantonale Anstalten
+<sup>2</sup> Bei Strafen und Massnahmen gegenüber Kindern und Jugendlichen nimmt die Jugendanwaltschaft die Aufgaben des Departements wahr.
 
-<sup>1</sup> Die verurteilten Personen werden grundsätzlich in eine Anstalt des Konkordates eingewiesen.
+###### § 9 Datenbearbeitung
 
-<sup>2</sup> Unter besonderen Umständen erfolgt eine Einweisung in eine Anstalt ausserhalb des Konkordats.
+<sup>1</sup> Die Behörden des Justizvollzugs können Personendaten, einschliesslich besonders schützenswerte Daten und Persönlichkeitsprofile, bearbeiten oder bearbeiten lassen, sofern sie diese Daten zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.
 
-<sup>3</sup> Die Versetzung aus wichtigen Gründen bleibt vorbehalten.
+<sup>2</sup> Die Behörden des Justizvollzugs können durch ein Abrufverfahren Einsicht in alle Daten des kantonalen Einwohnerregisters nehmen, die sie für die Erfüllung ihrer Aufgaben benötigen.
 
-# 3. Anordnung des Vollzugs
+# 3. Vollzugseinrichtungen
 
-###### § 8 1. Verfahren
+###### § 10 Vollzugseinrichtungen
 
-<sup>1</sup> Das Amt für öffentliche Sicherheit[^9] verfügt gestützt auf das Strafurteil den Antritt der Strafe oder der Massnahme.
+<sup>1</sup> Der Kanton betreibt eigene Einrichtungen für den Vollzug von Strafen und Massnahmen (Vollzugseinrichtungen).
 
-<sup>2</sup> Es bestimmt die Vollzugsform und die geeignete Anstalt, in welche die verurteilte Person eingewiesen wird.
+<sup>2</sup> Als Vollzugseinrichtungen stehen Konkordatsanstalten, Gefängnisse und weitere Vollzugseinrichtungen zur Verfügung. Der Regierungsrat legt im Rahmen des übergeordneten Rechts und in Übereinstimmung mit den konkordatlichen Verpflichtungen fest, welche Strafen und Massnahmen in welchen Vollzugseinrichtungen vollzogen werden.
 
-<sup>3</sup> Der vorzeitige Straf- und Massnahmenvollzug richtet sich nach Artikel 236 der Schweizerischen Strafprozessordnung[^10]. Der vorzeitige Massnahmenvollzug erfordert die Zustimmung des Amtes.\*
+<sup>3</sup> Die Vollzugseinrichtungen sind baulich, betrieblich und personell so ausgestaltet, dass sie die ihnen zugewiesenen Aufgaben erfüllen können.
 
-<sup>4</sup> Bei Nichtantritt zum Vollzug oder bei Entweichung veranlasst das Amt die polizeiliche Anhaltung, und bei Personen mit unbekanntem Aufenthalt die Ausschreibung gemäss Verordnung über das automatisierte Fahndungssystem vom 19. Juni 1995/RIPOL[^11].\*
+###### § 11 Private Vollzugseinrichtungen
 
-###### § 9 2. Zuständigkeit des Jugendanwalts
+<sup>1</sup> Der Kanton kann privat geführten Einrichtungen die Bewilligung zum Vollzug von Strafen und Massnahmen erteilen, sofern ein entsprechender Bedarf ausgewiesen ist.
 
-<sup>1</sup> Bei Strafen und Massnahmen an Kindern und Jugendlichen, ausgenommen Bussen, ist der Jugendanwalt im Sinne von § 8 zuständig.
+<sup>2</sup> Eine Bewilligung kann erteilt werden, wenn
 
-###### § 9<sup>bis</sup>\* Mitteilungspflichten
+- a) die Leitung und das Personal der Einrichtung über die erforderlichen fachlichen Fähigkeiten verfügen;
+- b) eine einwandfreie Betriebsführung sichergestellt ist;
+- c) die Einrichtung über die erforderliche Infrastruktur verfügt.
 
-<sup>1</sup> Die Behörden gemäss §§ 8 und 9 teilen der Kantonspolizei schriftlich das Eintrittsdatum in den Straf- und Massnahmenvollzug sowie das Austrittsdatum mit. Ebenso ist der Kantonspolizei zu melden, wenn Betroffene zum Vollzug nicht angetreten oder aus einer Anstalt entwichen sind.
+<sup>3</sup> Den privat geführten Einrichtungen stehen dieselben Befugnisse und Verpflichtungen zu wie den vom Kanton betriebenen Vollzugseinrichtungen.
 
-<sup>2</sup> Absatz 1 gilt sinngemäss für den vorzeitigen Straf- und Massnahmenvollzug.
+<sup>4</sup> Die privat geführten Einrichtungen unterstehen der Aufsicht des Kantons.
 
-###### § 10 3. Besondere Vollzugsformen
+# 4. Rechtsstellung der Gefangenen
 
-<sup>1</sup> Freiheitsstrafen, die tageweise oder in der Form der Halbgefangenschaft verbüsst werden, sind in den Untersuchungs- oder Bezirksgefängnissen zu vollziehen.
+## 4.1. Allgemeines
 
-<sup>2</sup> Der Regierungsrat regelt die Einzelheiten.
+###### § 12 Menschenwürde und Einschränkung von Grundrechten
 
-###### § 11 4. Verschiebung und Unterbruch des Vollzugs
+<sup>1</sup> Die Menschenwürde der Gefangenen ist zu wahren.
 
-<sup>1</sup> Das Amt für öffentliche Sicherheit verschiebt oder unterbricht den Vollzug, wenn er wegen Krankheit der verurteilten Person für sie mit einer Gefahr verbunden wäre.
+<sup>2</sup> Die Rechte der Gefangenen dürfen nur soweit beschränkt werden, als der Freiheitsentzug und das Zusammenleben in der Vollzugseinrichtung es erfordern.
 
-<sup>2</sup> Das Amt für öffentliche Sicherheit kann den Vollzug auch aus andern wichtigen Gründen verschieben oder unterbrechen.
+###### § 13 Pflichten Gefangener
 
-# 4. Zielsetzung des Vollzugs
+<sup>1</sup> Die Gefangenen haben die Anordnungen der Justizvollzugsbehörden zu befolgen und alles zu unterlassen, was das geordnete Zusammenleben und den reibungslosen Betrieb der Vollzugseinrichtung stört.
 
-###### § 12 1. Vollzugsziel
+###### § 14 Unterkunft und Verpflegung
 
-<sup>1</sup> Der Vollzug der Strafen und Massnahmen soll dem Verurteilten helfen, zu einem eigenverantwortlichen Leben in der Gesellschaft zu finden.
+<sup>1</sup> Die Gefangenen verfügen im Vollzug in der Regel über eine Einzelzelle. Die Hausordnung regelt, in welchem Umfang persönliche Gegenstände in die Unterkunft mitgenommen werden dürfen.
 
-<sup>2</sup> Der Vollzug soll die Einsicht der verurteilten Person in die Folgen strafbaren Verhaltens wecken.
+<sup>2</sup> Die Verpflegung ist für alle Gefangenen einer Vollzugseinrichtung gleich. Besondere Verpflegung erhält, wer auf ärztliche Anordnung solche benötigt. Auf Speisevorschriften aufgrund der Religionszugehörigkeit wird nach Möglichkeit Rücksicht genommen.
 
-<sup>3</sup> Der Vollzug dient dem Schutz der Allgemeinheit vor weiteren Straftaten der Verurteilten.
+###### § 15 Betreuung und Beratung
 
-###### § 13 2. Gestaltung des Vollzugs allgemein
+<sup>1</sup> Bei der Lösung der persönlichen Probleme werden die Gefangenen betreut und beraten. Die Vollzugseinrichtungen können aussenstehende Personen beiziehen.
 
-<sup>1</sup> Das Leben im Straf- und Massnahmenvollzug ist, soweit möglich, den allgemeinen Lebensverhältnissen anzupassen. Der Vollzug ist freiheitlich zu gestalten, soweit dadurch nicht die Sicherheit beeinträchtigt oder das Zusammenleben in der Anstalt gestört wird.
+<sup>2</sup> Die medizinische Betreuung in den Vollzugseinrichtungen ist sichergestellt.
 
-<sup>2</sup> Beschränkungen müssen in einem angemessenen Verhältnis zu ihrem Zweck stehen.
+<sup>3</sup> Die Vollzugseinrichtungen ermöglichen den Gefangenen die Teilnahme an Gottesdiensten und ähnlichen Veranstaltungen und sorgen für die seelsorgerische Betreuung.
 
-<sup>3</sup> Schädlichen Folgen des Freiheitsentzuges ist entgegenzuwirken.
+###### § 16 Visuelle Überwachung
 
-###### § 14 3. Stufenweiser Vollzug
+<sup>1</sup> Die Vollzugseinrichtungen können mit Anlagen zur visuellen Überwachung ausgerüstet werden. Die Anlagen dienen:
 
-<sup>1</sup> Den Verurteilten können bei längeren Freiheitsstrafen stufenweise Erleichterungen gewährt und mehr Verantwortung übertragen werden.
+- a) der Überwachung und Gewährleistung der Ordnung und Sicherheit der Vollzugseinrichtungen;
+- b) der Gewährleistung der Sicherheit des Personals, der Gefangenen und Dritter;
+- c) der Durchsetzung der Hausordnung;
+- d) der Überwachung des Gesundheitszustandes von Gefangenen.
 
-<sup>2</sup> Der Regierungsrat regelt die Einzelheiten.
+<sup>2</sup> Visuell überwacht werden:
 
-# 5. Rechte und Pflichten der Insassen
+- a) alle Räume und Flächen, in und auf denen sich die Gefangenen aufhalten können;
+- b) die ordentlichen Zellen, sofern besondere Umstände wie der Gesundheitszustand des Gefangenen eine visuelle Überwachung erfordern.
 
-###### § 15 1. Allgemein
+<sup>3</sup> Aufgezeichnete Personendaten müssen spätestens 90 Tage nach der Aufzeichnung vernichtet oder überschrieben werden. Vorbehalten bleibt die Weitergabe der Daten gemäss § 16<sup>ter</sup> des Informations- und Datenschutzgesetzes (InfoDG) vom 21. Februar 2001[^7].
 
-<sup>1</sup> Die Menschenwürde und die Persönlichkeit der Insassen sind zu achten.
+###### § 17 Arbeit, Aus- und Weiterbildung
 
-<sup>2</sup> Den Insassen stehen die verfassungsmässigen Rechte zu, soweit sie nicht durch den Freiheitsentzug als solchen eingeschränkt oder aufgehoben sind.
+<sup>1</sup> Die Gefangenen sind verpflichtet, die ihnen zugewiesene Arbeit zu verrichten. Die Arbeitszuweisung richtet sich nach den Fähigkeiten und Neigungen der Gefangenen und den Möglichkeiten der Vollzugseinrichtung. Auf den Gesundheitszustand der Gefangenen wird Rücksicht genommen.
 
-<sup>3</sup> Die Insassen gestalten den Vollzug mit und tragen dazu bei, das Vollzugsziel zu erreichen.
+<sup>2</sup> Bei besonderen Vollzugsformen kann die Arbeit teilweise ausserhalb der Vollzugseinrichtungen verrichtet werden.
 
-<sup>4</sup> Die Insassen haben die Anordnungen des Personals zu befolgen und alles zu unterlassen, was einen geordneten Vollzug gefährden könnte.
+<sup>3</sup> Die Vollzugseinrichtungen fördern die Aus- und Weiterbildung der Gefangenen.
 
-<sup>5</sup> Sie müssen die ihnen zugewiesene Arbeit verrichten.
+###### § 18 Arbeitsentgelt
 
-<sup>6</sup> Für Insassen, die sich voraussichtlich länger als ein Jahr in der Strafanstalt Oberschöngrün aufhalten, erstellt die Verwaltung einen Vollzugsplan.
+<sup>1</sup> Die Höhe, die Grundsätze der Bemessung, die Verwaltung und die Verwendung des Arbeitsentgelts richten sich nach den Bestimmungen des Konkordats[^8].
 
-###### § 16 2. Hausordnungen
+###### § 19 Freizeit
 
-<sup>1</sup> Das Departement[^12] erlässt die Hausordnungen, soweit es sich nicht um Privatanstalten handelt.
+<sup>1</sup> Die Gefangenen haben ihre Freizeit sinnvoll und nutzbringend zu gestalten.
 
-###### § 17 3. Einzelne Rechte a) Fürsorge
+## 4.2. Beziehungen zur Aussenwelt
 
-<sup>1</sup> Der Betreuungs- und Sozialdienst hilft den Insassen, persönliche Probleme zu lösen und das Vollzugsziel zu erreichen.
+###### § 20 Kontakte zur Aussenwelt
 
-<sup>2</sup> Die Strafanstalt Oberschöngrün ermöglicht die Betreuung durch aussenstehende Personen.
+<sup>1</sup> Die Gefangenen haben das Recht, im Rahmen der Hausordnung mit Personen ausserhalb der Vollzugseinrichtung Kontakte zu pflegen.
 
-<sup>3</sup> Den Insassen wird eine Heilbehandlung ermöglicht, soweit sie gerichtlich angeordnet ist oder sich sonstwie als notwendig erweist.
+<sup>2</sup> Die Kontakte werden kontrolliert und zum Schutz der Ordnung und Sicherheit der Vollzugseinrichtung und der Gefangenen selbst beschränkt oder untersagt.
 
-###### § 18 b) medizinische Betreuung
+###### § 21 Mittel der Kontaktpflege
 
-<sup>1</sup> Der Gesundheitsdienst sorgt für die medizinische Betreuung der Insassen.
+<sup>1</sup> Die Kontakte zur Aussenwelt erfolgen insbesondere durch
 
-###### § 19 c) seelsorgerische Betreuung
+- a) Versand und Empfang von Postsendungen;
+- b) Telefongespräche;
+- c) Zeitungen, Zeitschriften und Bücher;
+- d) Empfang von Besuchen;
+- e) Gewährung von Urlaub und Ausgang.
 
-<sup>1</sup> Die Insassen haben im Rahmen der Hausordnung das Recht, am Gottesdienst oder an andern ähnlichen Veranstaltungen teilzunehmen.
+<sup>2</sup> Der Regierungsrat regelt, in welchem Umfang die Benutzung elektronischer Geräte zulässig ist.
 
-<sup>2</sup> Sie haben das Recht, mit dem Seelsorger zu sprechen.
+## 4.3. Sicherheit und Ordnung
 
-###### § 20 d) Unterkunft
+###### § 22 Allgemeine Sicherheitsvorkehrungen
 
-<sup>1</sup> Insassen der Strafanstalt Oberschöngrün verbringen die Ruhezeit in Einzelzellen.
+<sup>1</sup> Ein Sicherheitsdienst sorgt für die Sicherheit der Vollzugseinrichungen sowie für die Sicherheit bei Transporten, begleiteten Ausgängen und ähnlichen Vorgängen ausserhalb der Vollzugseinrichtungen. Bei Bedarf können Angehörige der Polizei beigezogen werden.
 
-<sup>2</sup> Insassen der Untersuchungs- und Bezirksgefängnisse halten sich in der Regel in einer Einzelzelle auf. Die Hausordnung regelt die Ausnahmen.
+<sup>2</sup> Der Dienst der Sicherheitskräfte erfolgt ohne Schusswaffe.
 
-<sup>3</sup> Die Hausordnung bestimmt, in welchem Umfang die Insassen ihre Unterkunft selbst einrichten und welche persönlichen Gegenstände sie bei sich behalten dürfen.
+<sup>3</sup> Kommen Angehörige der Polizei zum Einsatz, gelten die Bestimmungen des Gesetzes über die Kantonspolizei vom 23. September 1990[^9].
 
-###### § 21 e) Arbeitsplatz
+###### § 23 Erkennungsdienstliche Massnahmen
 
-<sup>1</sup> Die Arbeitszuteilung richtet sich nach den Fähigkeiten und Neigungen der Insassen und nach den Möglichkeiten der Anstalt.
+<sup>1</sup> Zur Sicherung des Vollzugs sind folgende erkennungsdienstliche Massnahmen zulässig:
 
-<sup>2</sup> Beim stufenweisen Vollzug können die Insassen teilweise extern beschäftigt werden.
+- a) Abnahme von Fingerabdrücken;
+- b) Erstellen von Fotografien;
+- c) Durchführung von Messungen;
+- d) Feststellung körperlicher Merkmale.
 
-###### § 22 f) Verdienstanteil
+<sup>2</sup> Die erkennungsdienstlichen Unterlagen dürfen der Polizei zur Erfüllung polizeilicher Aufgaben, insbesondere zu Fahndungszwecken, zugestellt werden.
 
-<sup>1</sup> Die arbeitenden Insassen haben Anspruch auf einen Verdienstanteil.
+###### § 24 Kontrollen und Durchsuchungen
 
-<sup>2</sup> Voraussetzungen, Mindest- und Höchstansätze sowie die Verwendung richten sich nach Bundes- und Konkordatsrecht.
+<sup>1</sup> Zum Schutz der Ordnung und Sicherheit der Vollzugseinrichtungen können die persönlichen Effekten und die Unterkunft der Gefangenen durchsucht werden.
 
-<sup>3</sup> Freizeitarbeit und Arbeit der Insassen von Untersuchungsgefängnissen werden angemessen entlöhnt.
+<sup>2</sup> Bei Gefangenen, die verdächtigt werden, auf sich oder in ihrem Körper unerlaubte Gegenstände zu verbergen, kann eine Leibesvisitation durchgeführt werden.
 
-###### § 23 g) Aus- und Weiterbildung
+<sup>3</sup> Bei Gefangenen können Atemluftkontrollen, Blutentnahmen, Urinproben, Kontrollen von Körperöffnungen und Ähnliches angeordnet werden.
 
-<sup>1</sup> Die Strafanstalt Oberschöngrün fördert die Aus- und Weiterbildung der Insassen.
+<sup>4</sup> Zur Sicherstellung der für die Gesundheit der Gefangenen und des Personals der Vollzugseinrichtungen erforderlichen Präventionsmassnahmen können bei Gefangenen medizinische Abklärungen vorgenommen werden.
 
-###### § 24 h) Verpflegung
+###### § 25 Besondere Sicherungsmassnahmen
 
-<sup>1</sup> Die Verpflegung ist für alle Insassen einer Anstalt gleich.
+<sup>1</sup> Bestehen bei einer gefangenen Person in erhöhtem Masse Fluchtgefahr oder die Gefahr von Gewaltanwendung gegenüber Dritten, sich selbst oder Sachen, können besondere Sicherungsmassnahmen angeordnet werden.
 
-<sup>2</sup> Besondere Verpflegung erhält, wem sie ärztlich verordnet ist. Auf Speisevorschriften nach der Religion der Insassen ist angemessen Rücksicht zu nehmen.
+<sup>2</sup> Als besondere Sicherungsmassnahmen fallen insbesondere in Betracht:
 
-###### § 25 i) Rechtsberatung
+- a) Entzug von persönlichen Gegenständen;
+- b) Einschluss in eine Zelle;
+- c) Unterbringung in einem Sicherheitsraum;
+- d) Fesselung.
 
-<sup>1</sup> Die Strafanstalt Oberschöngrün bietet den Insassen eine Rechtsberatung an.
+## 4.4. Zwangsbehandlungen
 
-###### § 26 k) Versicherung
+###### § 26 Zwangsbehandlung
 
-<sup>1</sup> Die Insassen sind gegen Unfall und Invalidität versichert.
+<sup>1</sup> Die Durchführung einer Behandlung gegen den Willen von Gefangenen (Zwangsbehandlung) ist zulässig,
 
-<sup>2</sup> Die Kosten zahnärztlicher Behandlung tragen in der Regel die Insassen.
+- a) um eine unmittelbare Gefahr für Leib und Leben oder die Gesundheit der gefangenen Person oder Dritter abzuwenden;
+- b) um eine schwerwiegende Störung des Zusammenlebens zu beseitigen oder den geordneten Betrieb der Vollzugseinrichtung sicherzustellen, sofern die gefangene Person massive soziale Auffälligkeiten oder ein erheblich destruktives Potenzial aufweist.
 
-###### § 27 l) Freizeit
+<sup>2</sup> Eine Zwangsbehandlung ist nur zulässig, wenn freiwillige Massnahmen versagt haben oder nicht zur Verfügung stehen.
 
-<sup>1</sup> Die Strafanstalt Oberschöngrün ermöglicht den Insassen eine sinnvolle Freizeitgestaltung.
+###### § 27 Zwangsernährung
 
-###### § 28 4. Kontakte mit der Aussenwelt a) Grundsatz
+<sup>1</sup> Im Falle eines Hungerstreiks kann eine unter fachärztlicher Leitung durchzuführende Zwangsernährung angeordnet werden, sofern Lebensgefahr oder eine schwerwiegende Gefahr für Leib und Leben der gefangenen Person bestehen.
 
-<sup>1</sup> Die Beziehungen der Insassen zur Aussenwelt sind zu fördern, soweit es sich um aufbauende Kontakte handelt.
+<sup>2</sup> Solange von einer freien Willensbestimmung der gefangenen Person, auf die Nahrungsaufnahme zu verzichten, ausgegangen werden kann, erfolgt von Seiten der Vollzugsbehörden keine Intervention.
 
-<sup>2</sup> Die Kontakte können beschränkt werden, wenn sie den Anstaltsbetrieb stören, die Insassen negativ beeinflussen oder wenn sie missbraucht werden.
+###### § 28 Massnahmen-indizierte Zwangsmedikation
 
-###### § 29 b) Urlaub, Ausgang
+<sup>1</sup> Gegenüber Gefangenen, an denen eine therapeutische Massnahme zu vollziehen ist, kann eine dem Zweck der Massnahme entsprechende Zwangsmedikation angeordnet werden, soweit dies zur Erfolg versprechenden Durchführung der Massnahme unter forensisch-psychiatrischen Gesichtspunkten unumgänglich erscheint.
 
-<sup>1</sup> Die Strafanstalt Oberschöngrün bewilligt im Rahmen der Richtlinien des Konkordats Urlaub und Ausgang.
+<sup>2</sup> Die massnahmen-indizierte Zwangsmedikation ist nur zulässig, wenn sie durch einen Facharzt oder eine Fachärztin empfohlen wird.
 
-###### § 30 c) Besuche
+<sup>3</sup> Die massnahmen-indizierte Zwangsmedikation ist unter fachärztlicher Leitung durchzuführen.
 
-<sup>1</sup> Im Rahmen der Hausordnung dürfen die Insassen Besuche empfangen.
+<sup>4</sup> Wird die massnahmen-indizierte Zwangsmedikation für längere Zeit angeordnet, muss diese regelmässig überprüft und neu angeordnet werden.
 
-###### § 31 d) Telefongespräche
+###### § 29 Medizinisch indizierte Zwangsmedikation
 
-<sup>1</sup> Die Insassen können im Rahmen der Hausordnung das Telefon benützen.
+<sup>1</sup> Gegenüber einer gefangenen Person kann eine medizinisch indizierte Zwangsmedikation angeordnet werden,
 
-###### § 32 e) Postsendungen, Geschenke
+- a) um eine unmittelbare Gefahr für Leib und Leben oder die Gesundheit Dritter abzuwenden (Fremdgefährdung);
+- b) um eine unmittelbare Gefahr für Leib und Leben oder die Gesundheit der gefangenen Person abzuwenden (Selbstgefährdung).
 
-<sup>1</sup> Die Insassen können unbeschränkt Briefe absenden und empfangen.
+<sup>2</sup> Die medizinisch indizierte Zwangsmedikation ist nur zulässig, wenn sie durch einen Facharzt oder eine Fachärztin empfohlen wird.
 
-<sup>2</sup> Die Insassen können Pakete und Geschenke empfangen. Sie können sie behalten, soweit dies die Hausordnung zulässt.
+<sup>3</sup> Die medizinisch indizierte Zwangsmedikation ist unter fachärztlicher Leitung durchzuführen.
 
-<sup>3</sup> Die Verwaltung kann Kontrollen vornehmen und bei Missbräuchen Einschränkungen anordnen.
+<sup>4</sup> Solange bei Selbstgefährdung von einer freien Willensbestimmung der gefangenen Person, auf die Medikation zu verzichten, ausgegangen werden kann, erfolgt von Seiten der Vollzugsbehörden keine Intervention.
+
+# 5. Melderechte und Meldepflichten
+
+###### § 30 Informationsrechte von Privaten
+
+<sup>1</sup> Opfer im Sinne der Strafprozessordnung[^10] können mit schriftlichem Gesuch verlangen, dass sie über Folgendes informiert werden:
+
+- a) im Voraus über den Zeitpunkt und die Dauer von Vollzugslockerungen, den Zeitpunkt einer Vollzugsunterbrechung sowie die bedingte oder definitive Entlassung;
+- b) über eine Flucht von Gefangenen und deren Beendigung.
+
+<sup>2</sup> Anspruch auf Information im Sinne von Absatz 1 haben auch der Ehegatte oder die Ehegattin des Opfers, dessen Kinder und Eltern sowie andere Personen, die dem Opfer in ähnlicher Weise nahestehen (Angehörige).
+
+<sup>3</sup> Anspruch auf Information im Sinne von Absatz 1 haben weitere Personen, sofern sie von Gefangenen während des Vollzugs bedroht oder belästigt worden sind oder ein anderes berechtigtes Interesse an der Information glaubhaft machen können.
+
+<sup>4</sup> Die Information wird verweigert, wenn berechtigte Geheimhaltungsinteressen des Gefangenen überwiegen.
+
+<sup>5</sup> Die Behörde macht die informationsberechtigten Personen auf die Vertraulichkeit der bekannt gegebenen Informationen gemäss Artikel 12 des Bundesgesetzes über den Datenschutz vom 19. Juni 1992[^11] aufmerksam.
+
+###### § 31 Datenaustausch unter Behörden
+
+<sup>1</sup> Die Behörden des Justizvollzugs können bei den Strafverfolgungs- und Gerichtsbehörden die für die Durchführung des Vollzugs erforderlichen Verfahrensakten, einschliesslich besonders schützenswerter Personendaten und Persönlichkeitsprofile, mittels Gesuch einfordern.
+
+<sup>2</sup> Weist eine Behörde nach, dass sie von verhängten Strafen oder Massnahmen Kenntnis hat, dürfen ihr die zu ihrer Aufgabenerfüllung erforderlichen Auskünfte über Gefangene erteilt werden.
+
+<sup>3</sup> Die Behörden des Justizvollzugs teilen der Kantonspolizei mit:
+
+- a) das Eintrittsdatum in den Justizvollzug und das Austrittsdatum aus der Vollzugseinrichtung;
+- b) wenn eine Person nicht zum Vollzug angetreten ist;
+- c) wenn ein Gefangener aus einer Vollzugseinrichtung entwichen ist.
+
+Die Mitteilungspflicht gilt sinngemäss auch für den vorzeitigen Justizvollzug.
+
+<sup>4</sup> Besondere Melderechte aufgrund der Spezialgesetzgebung bleiben vorbehalten.
+
+###### § 32 Datenübermittlung an Gutachter und Gutachterinnen und Ärzteschaft
+
+<sup>1</sup> Fachpersonen, die mit einer Begutachtung betraut sind, dürfen in die Vollzugsakten, einschliesslich besonders schützenswerter Personendaten und Persönlichkeitsprofile, Einsicht nehmen, soweit die Aktenkenntnis für die Begutachtung erforderlich ist.
+
+<sup>2</sup> Die behandelnden Ärzte und Ärztinnen dürfen in die Vollzugsakten, einschliesslich besonders schützenswerter Personendaten und Persönlichkeitsprofile, Einsicht nehmen, soweit die Aktenkenntnis für die medizinische Betreuung erforderlich ist.
 
 # 6. Disziplinarwesen
 
-###### § 33 1. Grundsatz
+###### § 33 Disziplinarsanktionen
 
-<sup>1</sup> Verstösse gegen die Hausordnung oder gegen Anordnungen des Personals können vom Direktor oder Verwalter disziplinarisch bestraft werden.
+<sup>1</sup> Bei schuldhaften Verstössen gegen die Vorschriften dieses Gesetzes, der darauf gestützten Ausführungsbestimmungen, der Hausordnungen, des Vollzugsplans sowie bei Verstössen gegen die Anordnungen der Leitung und des Personals der Vollzugseinrichtungen können gegen Gefangene Disziplinarsanktionen gemäss Artikel 91 des Strafgesetzbuches[^12] angeordnet werden. Der Arrest beträgt maximal 14 Tage.
 
-###### § 34 2. Tatbestände
+<sup>2</sup> Gehilfenschaft, Anstiftung und Versuch zu Disziplinarvergehen können ebenfalls disziplinarisch geahndet werden.
 
-<sup>1</sup> Disziplinarvergehen sind insbesondere:
+<sup>3</sup> Bei der Bemessung der Disziplinarsanktionen werden insbesondere die Schwere des Verschuldens, die Schwere der Verletzung oder Gefährdung von Ordnung und Sicherheit, das bisherige Verhalten im Vollzug, die Beweggründe und die persönlichen Umstände des Gefangenen berücksichtigt.
 
-- a) Flucht und Fluchtversuch sowie verspätete Rückkehr aus dem Urlaub;
-- b) Störung des Anstaltsbetriebs;
-- c) Arbeitsverweigerung;
-- d) vorsätzliche Beschädigung von Einrichtungen oder Sachen der Anstalt;
-- e) Drohungen, Beschimpfungen und Tätlichkeiten gegen Personal oder Mitinsassen;
-- f) Missbrauch von Kontakten mit der Aussenwelt;
-- g) Einführen von oder Handeln mit Suchtmitteln sowie Suchtmittelmissbrauch.
+<sup>4</sup> Die disziplinarische Verfolgung verjährt sechs Monate nach der Begehung des Disziplinarvergehens. Der Vollzug einer Disziplinarsanktion verjährt sechs Monate nach der Anordnung.
 
-<sup>2</sup> Gehilfenschaft und Anstiftung zu Disziplinarvergehen können ebenfalls disziplinarisch bestraft werden.
+<sup>5</sup> Die strafrechtliche Verfolgung bleibt vorbehalten.
 
-<sup>3</sup> Die strafrechtliche Verfolgung bleibt vorbehalten.
+###### § 34 Kontrollen und Durchsuchungen
 
-###### § 35 3. Verfahren
+<sup>1</sup> Bei Verdacht auf Disziplinarvergehen oder strafbare Handlungen können Kontrollen und Durchsuchungen gemäss § 24 angeordnet werden.
 
-<sup>1</sup> Der Sachverhalt ist abzuklären und schriftlich festzuhalten.
+###### § 35 Einziehung und Vernichtung
 
-<sup>2</sup> Der Insasse ist anzuhören.
+<sup>1</sup> Gegenstände und Vermögenswerte, die durch Disziplinarvergehen erlangt oder mit welchen Disziplinarvergehen begangen worden sind oder die zur Begehung von Disziplinarvergehen bestimmt waren, können eingezogen werden.
 
-<sup>3</sup> Der Disziplinarentscheid wird dem Insassen schriftlich und mit einer Rechtsmittelbelehrung eröffnet.
+<sup>2</sup> Sie können zugusten des Kantons verwendet, unbrauchbar gemacht oder vernichtet werden.
 
-###### § 36 4. Disziplinarstrafen
+# 7. Rechtsschutz
 
-<sup>1</sup> Die Disziplinarstrafen richten sich nach Artikel 91 StGB. Unter Vorbehalt einer konkordatlichen Regelung beträgt der Arrest höchstens zehn Tage.\*
+###### § 36 Rechtsschutz
 
-<sup>2</sup> Disziplinarstrafen nach Artikel 91 Absatz 2 Buchstabe d StGB können bedingt auf eine Probezeit von höchstens sechs Monaten oder unbedingt ausgesprochen werden.\*
+<sup>1</sup> Gegen erstinstanzliche Verfügungen kann innert 10 Tagen beim Departement Beschwerde geführt werden.
 
-<sup>3</sup> Von einer Disziplinarstrafe kann abgesehen werden, wenn eine Rüge oder eine intensivere Betreuung des Insassen genügt.
+<sup>2</sup> Gegen erstinstanzliche Verfügungen des Departements und gegen Beschwerdeentscheide des Departements kann innert 10 Tagen beim Verwaltungsgericht Beschwerde geführt werden.
 
-<sup>4</sup> Halbgefangene können disziplinarisch in den Normalvollzug[^13] versetzt werden.
+<sup>3</sup> Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über den Rechtsschutz in Verwaltungssachen (VRG) vom 15. November 1970[^13] und des Gesetzes über die Gerichtsorganisation (GOG) vom 13. März 1977[^14].
 
-###### § 37 5. Kontrollen
+# 8. Kosten des Justizvollzugs
 
-<sup>1</sup> Bei Verdacht auf strafbares Verhalten oder Disziplinarvergehen kann die Verwaltung Kontrollen, Durchsuchungen oder Urinproben anordnen.
+###### § 37 Kostenübernahme
 
-# 7. Aufsicht
+<sup>1</sup> Der Kanton trägt die Kosten des Justizvollzugs.
 
-###### § 38 1. Allgemein
+<sup>2</sup> Die Übernahme der Kosten im interkantonalen Bereich richtet sich nach dem Konkordat[^15].
 
-<sup>1</sup> Der Regierungsrat beaufsichtigt den Straf- und Massnahmenvollzug.
+<sup>3</sup> Die Gefangenen haben sich im Rahmen ihrer finanziellen Möglichkeiten angemessen an den Vollzugskosten zu beteiligen.
 
-###### § 39\* Kommissionen
+<sup>4</sup> Für besondere Vollzugsformen und weitere besondere Auslagen, die im Interesse der Gefangenen getätigt werden, kann ein angemessener Vorschuss verlangt werden.
 
-<sup>1</sup> Der Regierungsrat wählt eine Aufsichtskommission für die Anstalten des Straf- und Massnahmenvollzuges und eine Kommission zur Beurteilung der Gemeingefährlichkeit nach Artikel 62 d Absatz 2, Artikel 64 b Absatz 2 und Artikel 75 a Absatz 1 StGB.
+# 9. Schlussbestimmungen
 
-# 8. Schlussbestimmungen
+###### § 38 Ausführungsbestimmungen
 
-###### § 40 1. Rechtsmittel
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Ausführungsbestimmungen.
 
-<sup>1</sup> Gegen Verfügungen einer Anstaltsverwaltung und gegen Verfügungen des Amtes für öffentliche Sicherheit kann innert 10 Tagen beim Departement Beschwerde eingereicht werden.
+KRB Nr. RG 113/2013 vom 13. November 2013.
 
-<sup>2</sup> Gegen Verfügungen des Jugendanwalts kann innert 10 Tagen bei der Beschwerdekammer[^14] des Obergerichts Beschwerde eingereicht werden.
+Dieser Beschluss unterliegt dem fakultativen Referendum.
 
-###### § 41 2. Kosten
+Die Referendumsfrist ist am 28. Februar 2014 unbenutzt abgelaufen.
 
-<sup>1</sup> Die Übernahme der Kosten des Straf- und Massnahmenvollzugs richtet sich nach dem Konkordat.
+Inkrafttreten am 1. Juli 2014.
 
-<sup>2</sup> Der Regierungsrat regelt die innerkantonale Übernahme der Kosten des Vollzugs.
+Publiziert im Amtsblatt vom 21. März 2014.
 
-###### § 42 3. Förderung
-
-<sup>1</sup> Der Regierungsrat fördert die Weiterentwicklung des Straf- und Massnahmenvollzugs.
-
-<sup>2</sup> Er kann mit Privatanstalten Vereinbarungen treffen.
-
-<sup>3</sup> …\*
-
-###### § 43 4. Vollzugsrecht
-
-<sup>1</sup> Der Regierungsrat erlässt die Vollzugsbestimmungen.
-
-<sup>2</sup> …\*
-
-###### § 44 5. Änderung der Strafprozessordnung
-
-<sup>1</sup> Die Änderungen wurden im entsprechenden Erlass nachgeführt.
-
-###### § 45 6. Aufhebung bisherigen Rechts
-
-<sup>1</sup> Alle mit diesem Gesetz in Widerspruch stehenden Bestimmungen sind aufgehoben.
-
-<sup>2</sup> Insbesondere sind aufgehoben:
-
-- a) § 39 Ziffern 1, 3, 4, 6, 8, 9, 10 und 11, § 40 Absatz 4 und § 43 des Gesetzes über das kantonale Strafrecht und die Einführung des Schweizerischen Strafgesetzbuches vom 14. September 1941[^15];
-- b) § 164 der Strafprozessordnung vom 7. Juni 1970[^16].
-
-###### § 46 7. Inkrafttreten
-
-<sup>1</sup> Dieses Gesetz unterliegt dem obligatorischen Referendum.
-
-<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten.
-
-Inkrafttreten am 1. März 1992.
-
-Publiziert im Amtsblatt vom 6. Februar 1992.
-
-GS 92, 49
+GS 2013, 49
 
 # \* Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| 03.03.1991 | 01.03.1992 | Erlass | Erstfassung | GS 92, 49 |
-| 13.12.2006 | 01.01.2007 | Erlasstitel | geändert | - |
-| 13.12.2006 | 01.01.2007 | § 1 Abs. 1 | geändert | - |
-| 13.12.2006 | 01.01.2007 | § 2<sup>bis</sup> | eingefügt | - |
-| 13.12.2006 | 01.01.2007 | § 3 | totalrevidiert | - |
-| 13.12.2006 | 01.01.2007 | § 4 Abs. 2 | geändert | - |
-| 13.12.2006 | 01.01.2007 | § 4 Abs. 3 | geändert | - |
-| 13.12.2006 | 01.01.2007 | § 4 Abs. 4 | geändert | - |
-| 13.12.2006 | 01.01.2007 | § 4 Abs. 5 | geändert | - |
-| 13.12.2006 | 01.01.2007 | § 4 Abs. 6 | eingefügt | - |
-| 13.12.2006 | 01.01.2007 | § 6 Abs. 1 | geändert | - |
-| 13.12.2006 | 01.01.2007 | § 8 Abs. 4 | geändert | - |
-| 13.12.2006 | 01.01.2007 | § 36 Abs. 1 | geändert | - |
-| 13.12.2006 | 01.01.2007 | § 36 Abs. 2 | geändert | - |
-| 13.12.2006 | 01.01.2007 | § 39 | totalrevidiert | - |
-| 13.12.2006 | 01.01.2007 | § 42 Abs. 3 | aufgehoben | - |
-| 13.12.2006 | 01.01.2007 | § 43 Abs. 2 | aufgehoben | - |
-| 03.11.2009 | 01.05.2010 | § 9<sup>bis</sup> | eingefügt | - |
-| 10.03.2010 | 01.01.2011 | § 1 Abs. 2 | geändert | - |
-| 10.03.2010 | 01.01.2011 | § 8 Abs. 3 | geändert | - |
-| 25.01.2012 | 01.01.2013 | § 1 Abs. 2 | geändert | GS 2012, 8 |
+| 13.11.2013 | 01.07.2014 | Erlass | Erstfassung | GS 2013, 49 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| Erlass | 03.03.1991 | 01.03.1992 | Erstfassung | GS 92, 49 |
-| Erlasstitel | 13.12.2006 | 01.01.2007 | geändert | - |
-| § 1 Abs. 1 | 13.12.2006 | 01.01.2007 | geändert | - |
-| § 1 Abs. 2 | 10.03.2010 | 01.01.2011 | geändert | - |
-| § 1 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
-| § 2<sup>bis</sup> | 13.12.2006 | 01.01.2007 | eingefügt | - |
-| § 3 | 13.12.2006 | 01.01.2007 | totalrevidiert | - |
-| § 4 Abs. 2 | 13.12.2006 | 01.01.2007 | geändert | - |
-| § 4 Abs. 3 | 13.12.2006 | 01.01.2007 | geändert | - |
-| § 4 Abs. 4 | 13.12.2006 | 01.01.2007 | geändert | - |
-| § 4 Abs. 5 | 13.12.2006 | 01.01.2007 | geändert | - |
-| § 4 Abs. 6 | 13.12.2006 | 01.01.2007 | eingefügt | - |
-| § 6 Abs. 1 | 13.12.2006 | 01.01.2007 | geändert | - |
-| § 8 Abs. 3 | 10.03.2010 | 01.01.2011 | geändert | - |
-| § 8 Abs. 4 | 13.12.2006 | 01.01.2007 | geändert | - |
-| § 9<sup>bis</sup> | 03.11.2009 | 01.05.2010 | eingefügt | - |
-| § 36 Abs. 1 | 13.12.2006 | 01.01.2007 | geändert | - |
-| § 36 Abs. 2 | 13.12.2006 | 01.01.2007 | geändert | - |
-| § 39 | 13.12.2006 | 01.01.2007 | totalrevidiert | - |
-| § 42 Abs. 3 | 13.12.2006 | 01.01.2007 | aufgehoben | - |
-| § 43 Abs. 2 | 13.12.2006 | 01.01.2007 | aufgehoben | - |
+| Erlass | 13.11.2013 | 01.07.2014 | Erstfassung | GS 2013, 49 |
 
-[^1]: SR 311.01.
-[^2]: SR 311.01.
-[^3]: SR 311.03.
-[^4]: SR 311.0 (in der Fassung vom 13. Dezember 2002, BBl 2002, 8240).
-[^5]: SR 312.0.
-[^6]: BGS 831.1.
-[^7]: BGS 211.1.
+[^1]: SR 101.
+[^2]: SR 311.0.
+[^3]: SR 312.0.
+[^4]: BGS 111.1.
+[^5]: SR 311.0.
+[^6]: BGS 333.111.
+[^7]: BGS 114.1.
 [^8]: BGS 333.111.
-[^9]: Bezeichnung im ganzen Erlass Fassung vom 13. Dezember 2006.
+[^9]: BGS 511.11.
 [^10]: SR 312.0.
-[^11]: SR 172.213.61.
-[^12]: Bezeichnung im ganzen Erlass Fassung vom 13. Dezember 2006.
-[^13]: Bezeichnung Fassung vom 13. Dezember 2006.
-[^14]: Bezeichnung Fassung vom 13. Dezember 2006.
-[^15]: GS 75, 300 (BGS 311.1).
-[^16]: GS 85, 73 (BGS 321.1).
+[^11]: SR 235.1.
+[^12]: SR 311.0.
+[^13]: BGS 124.11.
+[^14]: BGS 125.12.
+[^15]: BGS 333.111.
