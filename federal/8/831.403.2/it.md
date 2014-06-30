@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/459"
 title: "Ordinanza del 22 giugno 2011 sulle fondazioni d'investimento (OFond)"
 short: "OFond"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/459/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-459-20120101-it-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/459/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-459-20140701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle fondazioni d’investimento
 831.403.2
 
 (OFond)
-del 10 e 22 giugno 2011 (Stato 1° gennaio 2012)
+del 10 e 22 giugno 2011 (Stato 1° luglio 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 53k della legge federale del 25 giugno 19821
@@ -64,7 +64,7 @@ RS 831.40
 
 831.403.2
 
-Previdenza professionale per la vecchiaia, i superstiti e l'invalidità
+Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
 Sezione 2: Assemblea degli investitori
 Art. 3
@@ -142,7 +142,7 @@ dei membri del consiglio di fondazione.
 
 RS 220
 
-Fondazioni d’investimento
+Fondazioni d’investimento. O
 
 Art. 6
 
@@ -219,7 +219,7 @@ RS 831.441.1
 
 831.403.2
 
-Previdenza professionale per la vecchiaia, i superstiti e l'invalidità
+Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
 Sezione 4: Ufficio di revisione
 Art. 9
@@ -274,7 +274,7 @@ quale perito incaricato delle stime.
 RS 221.302
 RS 951.311
 
-Fondazioni d’investimento
+Fondazioni d’investimento. O
 
 831.403.2
 
@@ -340,13 +340,14 @@ la gestione e l’organizzazione dettagliata (art. 15);
 f.
 
 gli emolumenti e le spese (art. 16);
+
 RS 952.0
 
 5
 
 831.403.2
 
-Previdenza professionale per la vecchiaia, i superstiti e l'invalidità
+Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
 g.
 
@@ -420,7 +421,7 @@ l’eventuale rinuncia all’esame preliminare.
 
 6
 
-Fondazioni d’investimento
+Fondazioni d’investimento. O
 
 831.403.2
 
@@ -481,7 +482,7 @@ nell’interesse degli investitori di un gruppo d’investimento.
 
 831.403.2
 
-Previdenza professionale per la vecchiaia, i superstiti e l'invalidità
+Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
 2 Gli statuti o il regolamento possono prevedere che, al momento della loro costitu-
 
@@ -541,7 +542,7 @@ capoverso 1 della legge dell’8 novembre 19349 sulle banche.
 RS 831.441.1
 RS 952.0
 
-Fondazioni d’investimento
+Fondazioni d’investimento. O
 
 Art. 24
 
@@ -623,7 +624,7 @@ RS 831.441.1
 
 831.403.2
 
-Previdenza professionale per la vecchiaia, i superstiti e l'invalidità
+Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
 2 Il principio dell’adeguata ripartizione dei rischi si applica a tutti i gruppi d’investi-
 
@@ -690,7 +691,7 @@ d.
 i beni fondiari siti all’estero in una forma analoga al diritto di superficie,
 sempre che possano essere trasferiti e registrati.
 
-Fondazioni d’investimento
+Fondazioni d’investimento. O
 
 831.403.2
 
@@ -708,8 +709,25 @@ principi edilizi e le particelle adiacenti sono considerati un unico bene fondia
 
 i beni fondiari detenuti da un gruppo d’investimento direttamente, mediante filiali
 secondo l’articolo 33 o mediante investimenti collettivi, l’onere non può nondimeno
-eccedere il 50 per cento del valore venale dei beni fondiari. Il valore degli investimenti collettivi la cui quota di costituzione in pegno supera il 50 per cento non può
-eccedere il 20 per cento del patrimonio del gruppo d’investimento.
+eccedere un terzo del valore venale dei beni fondiari.11
+6 La quota di costituzione in pegno può essere aumentata al 50 per cento, in via
+
+eccezionale e temporaneamente, se questo:
+a.
+
+è previsto dal regolamento o da regolamenti speciali pubblicati;
+
+b.
+
+è necessario per preservare la liquidità; e
+
+c.
+
+è nell’interesse degli investitori.12
+
+7 Il valore degli investimenti collettivi la cui quota di costituzione in pegno supera il
+
+50 per cento non può eccedere il 20 per cento del patrimonio del gruppo d’investimento.13
 Art. 28
 
 Gruppi d’investimento alternativo
@@ -741,6 +759,22 @@ per i managed accounts.
 
 di un periodo determinato sono ammessi soltanto se hanno una durata determinata e
 sono chiusi.
+
+11
+12
+13
+
+Nuovo testo giusta il n. II dell’O del 6 giu. 2014, in vigore dal 1° lug. 2014
+(RU 2014 1585).
+Introdotto dal n. II dell’O del 6 giu. 2014, in vigore dal 1° lug. 2014 (RU 2014 1585).
+Introdotto dal n. II dell’O del 6 giu. 2014, in vigore dal 1° lug. 2014 (RU 2014 1585).
+
+11
+
+831.403.2
+
+Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+
 4 I fondi strategici di un gruppo d’investimento che opera nel settore degli investi-
 
 menti speculativi (hedge funds) o in quello delle infrastrutture possono raccogliere
@@ -760,11 +794,6 @@ a.
 
 le obbligazioni sono ripartite in modo adeguato secondo le branche, le
 regioni e le scadenze;
-11
-
-831.403.2
-
-Previdenza professionale per la vecchiaia, i superstiti e l'invalidità
 
 b.
 
@@ -801,7 +830,7 @@ Investimenti collettivi
 
 1 Il patrimonio d’investimento può essere collocato soltanto in investimenti collettivi
 
-diversificati in modo appropriato secondo l’articolo 56 capoverso 2 OPP 211 e
+diversificati in modo appropriato secondo l’articolo 56 capoverso 2 OPP 214 e
 assoggettati ad adeguati obblighi d’informazione. In singoli casi motivati l’autorità
 di vigilanza può, in virtù dell’articolo 26 capoverso 9, concedere deroghe a gruppi
 d’investimento che operano nel settore degli investimenti alternativi o degli immobili all’estero.
@@ -812,10 +841,19 @@ obblighi di effettuare versamenti suppletivi o di fornire garanzie.
 monio del gruppo d’investimento, salvo se l’investimento collettivo:
 a.
 
+14
+
+12
+
 è assoggettato alla vigilanza della FINMA o è stato autorizzato da
 quest’ultima alla distribuzione in Svizzera;
+RS 831.441.1
+
+Fondazioni d’investimento. O
 
 b.
+
+831.403.2
 
 è stato lanciato da fondazioni d’investimento svizzere.
 
@@ -827,7 +865,7 @@ Art. 31
 Prestiti di valori mobiliari e operazioni di pensione
 (art. 53k lett. d LPP)
 
-1 La legge del 23 giugno 200612 sugli investimenti collettivi e le relative disposizioni
+1 La legge del 23 giugno 200615 sugli investimenti collettivi e le relative disposizioni
 
 d’esecuzione si applicano per analogia ai prestiti di valori mobiliari e alle operazioni
 di pensione. Il limite di cui all’articolo 26 capoverso 4 non è applicabile.
@@ -835,20 +873,7 @@ di pensione. Il limite di cui all’articolo 26 capoverso 4 non è applicabile.
 
 operazioni di pensione in cui una fondazione d’investimento agisce quale
 cedente non sono autorizzate.
-
-11
-12
-
-12
-
-RS 831.441.1
-RS 951.31
-
-Fondazioni d’investimento
-
 Art. 32
-
-831.403.2
 
 Filiali nel patrimonio d’investimento
 (art. 53k lett. c e d LPP)
@@ -896,6 +921,16 @@ non può di norma eccedere il 50 per cento del patrimonio del gruppo d’investi
 4 Il gruppo d’investimento o le sue società holding possono concedere mutui alle
 
 proprie filiali.
+15
+
+RS 951.31
+
+13
+
+831.403.2
+
+Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+
 5 Il gruppo d’investimento o le sue società holding possono prestare garanzie o
 
 contrarre fideiussioni a favore delle proprie filiali. Tali garanzie e fideiussioni non
@@ -913,12 +948,6 @@ Impegni all’investimento della fondazione
 
 Gli impegni all’investimento della fondazione devono essere coperti in ogni tempo
 da impegni vincolanti all’investimento degli investitori o da liquidità.
-
-13
-
-831.403.2
-
-Previdenza professionale per la vecchiaia, i superstiti e l'invalidità
 
 Sezione 11: Informazione e richiesta d’informazioni
 Art. 35
@@ -976,12 +1005,20 @@ nell’interesse degli investitori.
 4 Salvo nel caso dei gruppi d’investimento immobiliare, vanno inoltre pubblicati,
 
 con cadenza quantomeno trimestrale, gli indicatori di cui all’articolo 38 capoverso 7.
+
+14
+
+Fondazioni d’investimento. O
+
 Art. 36
+
+831.403.2
 
 Richiesta di informazioni
 (art. 53k lett. e, nonché 62 cpv. 1 lett. b LPP)
 
 1 L’investitore può chiedere in qualsiasi momento che la fondazione gli fornisca
+
 informazioni sulla gestione e gli consenta di consultare la contabilità.
 2 Le informazioni o la consultazione della contabilità possono essere negate, con il
 
@@ -999,12 +1036,6 @@ vigilanza può porre condizioni al riguardo.
 
 obbligazioni ad alto rendimento, nonché nei casi di cui all’articolo 21 capoverso 2,
 la fondazione deve pubblicare un prospetto prima dell’apertura della fase di sottoscrizione. Le modifiche del prospetto devono parimenti essere pubblicate.
-14
-
-Fondazioni d’investimento
-
-831.403.2
-
 3 L’autorità di vigilanza può porre condizioni riguardo al prospetto ed esigere la
 
 pubblicazione dello stesso per altri gruppi d’investimento che comportano rischi
@@ -1029,13 +1060,21 @@ Disposizioni generali
 
 1 Alle fondazioni d’investimento si applicano le norme sulla contabilità e sul rendi-
 
-conto di cui all’articolo 47 OPP 213.
-2 Per il patrimonio di base e per ciascun gruppo d’investimento va tenuta una conta-
-
-bilità separata.
+conto di cui all’articolo 47 OPP 216.
+2 Per il patrimonio di base e per ciascun gruppo d’investimento va tenuta una contabilità separata.
 3 L’autorità di vigilanza può porre ulteriori condizioni circa l’articolazione del conto
 
 annuale. In quest’ultimo il conto patrimoniale, il conto economico e l’allegato devono essere designati come tali.
+16
+
+RS 831.441.1
+
+15
+
+831.403.2
+
+Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+
 4 Nel caso dei gruppi d’investimento, le variazioni del patrimonio netto d’investi-
 
 mento durante l’esercizio e l’utilizzo del risultato devono essere esposti in modo
@@ -1053,17 +1092,6 @@ gruppo d’investimento amministrato da terzi.
 d’investimento indicatori inerenti ai costi, ai rendimenti e ai rischi. L’autorità di
 vigilanza prescrive gli indicatori determinanti. In casi motivati, può esentare la
 fondazione dall’obbligo di pubblicazione.
-
-13
-
-RS 831.441.1
-
-15
-
-831.403.2
-
-Previdenza professionale per la vecchiaia, i superstiti e l'invalidità
-
 8 Nell’interesse degli investitori, l’autorità di vigilanza può porre alla fondazione
 
 d’investimento condizioni supplementari, indipendentemente dalle prescrizioni di
@@ -1104,32 +1132,25 @@ Valutazione
 1 Il patrimonio netto di un gruppo d’investimento si compone del valore dei singoli
 
 attivi e degli eventuali interessi decorsi, al netto degli eventuali impegni. Nel caso
+
+16
+
+Fondazioni d’investimento. O
+
+831.403.2
+
 degli investimenti immobiliari, sono dedotte le imposte che dovranno verosimilmente essere pagate al momento dell’alienazione dei beni fondiari.
-2 L’articolo 48 primo periodo OPP 214 è applicabile alla valutazione di attivi e
+2 L’articolo 48 primo periodo OPP 217 è applicabile alla valutazione di attivi e
 passivi delle fondazioni. In materia di valutazione degli investimenti, l’autorità di
 vigilanza può prescrivere criteri e dichiarare determinanti gli articoli 57 e 58
-dell’ordinanza FINMA del 21 dicembre 200615 sugli investimenti collettivi.
+dell’ordinanza FINMA del 21 dicembre 200618 sugli investimenti collettivi.
 3 Se si operano investimenti diretti in immobili, gli statuti devono indicarne il meto-
 
 do di valutazione. La valutazione degli immobili all’estero deve conformarsi a
 standard internazionali riconosciuti. Una volta all’anno la fondazione fa stimare il
 valore venale dei beni fondiari dai periti di cui all’articolo 11. In assenza di palesi
 variazioni sostanziali, tale valore può essere ripreso per le date di riferimento di cui
-al capoverso 6. L’articolo 93 capoversi 2 e 4 OICol16 si applica per analogia.
-14
-15
-16
-
-16
-
-RS 831.441.1
-RS 951.312
-RS 951.311
-
-Fondazioni d’investimento
-
-831.403.2
-
+al capoverso 6. L’articolo 93 capoversi 2 e 4 OICol19 si applica per analogia.
 4 In caso di conferimenti in natura, una delle persone di cui all’articolo 11 capo-
 
 verso 1 deve stimare il prezzo degli immobili secondo il metodo di valutazione
@@ -1148,7 +1169,7 @@ Art. 42
 Scioglimento della fondazione
 (art. 53k lett. c LPP)
 
-1 Lo scioglimento della fondazione è retto dagli articoli 88 e 89 del Codice civile17.
+1 Lo scioglimento della fondazione è retto dagli articoli 88 e 89 del Codice civile20.
 Esso è disposto dall’autorità di vigilanza.
 2 Alla liquidazione, il patrimonio d’investimento è ripartito tra gli investitori in
 
@@ -1157,7 +1178,23 @@ ragione dei diritti da essi detenuti.
 
 ripartito tra gli investitori esistenti in occasione dell’ultima assemblea degli investitori in ragione della quota del patrimonio d’investimento detenuta da ciascun investitore. Se il ricavato della liquidazione è di modesta entità, l’autorità di vigilanza può
 autorizzarne altre forme di utilizzo.
+
+17
+18
+19
+20
+
+RS 831.441.1
+RS 951.312
+RS 951.311
+RS 210
+
+17
+
+831.403.2
 Art. 43
+
+Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
 Scioglimento di gruppi d’investimento
 (art. 53k lett. c e d LPP)
@@ -1176,20 +1213,25 @@ Disposizione transitoria
 
 Le fondazioni d’investimento esistenti devono adeguare i loro statuti alla presente
 ordinanza entro il 31 dicembre 2013.
+Art. 44a21
 
-17
+Disposizioni transitorie della modifica del 6 giugno 2014
 
-RS 210
+1 Le fondazioni d’investimento esistenti devono adeguare l’investimento del patri-
 
-17
+monio e i loro statuti alla modifica della presente ordinanza del 6 giugno 2014 entro
+il 31 dicembre 2014.
+2 La prima verifica secondo le nuove disposizioni è effettuata per l’esercizio 2015.
 
-831.403.2
 Art. 45
-
-Previdenza professionale per la vecchiaia, i superstiti e l'invalidità
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2012.
 
+21
+
 18
+
+Introdotto dal n. II dell’O del 6 giu. 2014 sulla previdenza professionale per la vecchiaia,
+i superstiti e l’invalidità, in vigore dal 1° lug. 2014 (RU 2014 1585).

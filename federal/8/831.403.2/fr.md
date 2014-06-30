@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/459"
 title: "Ordonnance du 22 juin 2011 sur les fondations de placement (OFP)"
 short: "OFP"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/459/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-459-20120101-fr-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/459/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-459-20140701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les fondations de placement
 831.403.2
 
 (OFP)
-des 10 et 22 juin 2011 (Etat le 1er janvier 2012)
+des 10 et 22 juin 2011 (Etat le 1er juillet 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 53k de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle
@@ -147,7 +147,7 @@ membres du conseil de fondation.
 
 RS 220
 
-Fondations de placement
+Fondations de placement. O
 
 Art. 6
 
@@ -263,7 +263,6 @@ faire elle-même un examen.
 Section 5
 
 Experts chargés des estimations
-
 (art. 53k, let. c et d, LPP)
 
 Art. 11
@@ -285,14 +284,13 @@ placements immobiliers à l’étranger et que le résultat de leur expertise es
 RS 221.302
 RS 951.311
 
-Fondations de placement
+Fondations de placement. O
 
 Section 6
 
 831.403.2
 
 Banque dépositaire
-
 (art. 53k, let. c et d, LPP)
 
 Art. 12
@@ -437,7 +435,7 @@ lorsque la procédure d’examen est terminée.
 
 6
 
-Fondations de placement
+Fondations de placement. O
 
 Section 8
 Art. 18
@@ -553,6 +551,15 @@ Placement de la fortune de base
 2 Le dépôt illimité auprès d’une banque au sens de l’art. 1, al. 1, LB9 est aussi auto-
 
 risé.
+Art. 24
+
+Filiales dans la fortune de base
+(art. 53k, let. b à d, LPP)
+
+1 Les filiales dans la fortune de base sont des entreprises que la fondation contrôle en
+
+tant qu’unique propriétaire.
+2 Toute filiale dans la fortune de base répond aux conditions suivantes:
 
 8
 9
@@ -562,19 +569,9 @@ risé.
 RS 831.441.1
 RS 952.0
 
-Fondations de placement
-
-Art. 24
+Fondations de placement. O
 
 831.403.2
-
-Filiales dans la fortune de base
-(art. 53k, let. b à d, LPP)
-
-1 Les filiales dans la fortune de base sont des entreprises que la fondation contrôle en
-
-tant qu’unique propriétaire.
-2 Toute filiale dans la fortune de base répond aux conditions suivantes:
 
 a.
 
@@ -637,6 +634,12 @@ dispose autrement.
 2 Le principe de la répartition appropriée des risques s’applique à tous les groupes de
 
 placements dans le cadre de leur focalisation.
+3 Les limites par débiteur et par société fixées aux art. 54 et 54a OPP 2 peuvent être
+
+dépassées dans les groupes de placements ayant une stratégie axée sur un indice
+usuel, sauf dans les groupes de placements mixtes. Les directives mentionnent un
+indice et indiquent l’écart en pour-cent maximal par rapport à cet indice. L’autorité
+de surveillance peut fixer des exigences en la matière.
 10
 
 RS 831.441.1
@@ -647,11 +650,6 @@ RS 831.441.1
 
 Prévoyance professionnelle vieillesse, survivants et invalidité
 
-3 Les limites par débiteur et par société fixées aux art. 54 et 54a OPP 2 peuvent être
-dépassées dans les groupes de placements ayant une stratégie axée sur un indice
-usuel, sauf dans les groupes de placements mixtes. Les directives mentionnent un
-indice et indiquent l’écart en pour-cent maximal par rapport à cet indice. L’autorité
-de surveillance peut fixer des exigences en la matière.
 4 Le risque de contrepartie pour les créances d’un groupe de placements est limité à
 10 % de la fortune par débiteur, sauf dans les cas visés à l’al. 3. Des écarts sont
 possibles pour les créances envers la Confédération et les établissements suisses
@@ -705,18 +703,18 @@ s’ils peuvent être transférés et enregistrés.
 2 Les placements sont répartis de manière appropriée selon les régions, les empla-
 
 cements et les affectations, pour autant que l’axe de placement du groupe de placements le permet.
-
-10
-
-Fondations de placement
-
-831.403.2
-
 3 Les terrains à bâtir, les constructions en chantier et les objets immobiliers nécessi-
 
 tant un assainissement ne doivent pas dépasser ensemble 30 % de la fortune du
 groupe de placements, sauf pour les groupes de placements qui ne sont investis que
 dans des projets de construction.
+
+10
+
+Fondations de placement. O
+
+831.403.2
+
 4 La valeur marchande d’un bien-fonds constitue au maximum 15 % de la fortune du
 
 groupe de placements. Les groupes d’habitations bâties selon les mêmes principes
@@ -724,16 +722,33 @@ de construction ainsi que les parcelles contiguës constituent un même bien-fon
 5 L’avance de biens-fonds est autorisée. Sur la moyenne de tous les biens-fonds
 
 détenus par un groupe de placements, directement ou par l’intermédiaire de filiales
-au sens de l’art. 33 ou de placements collectifs, le taux d’avance ne peut pas dépasser 50 % de la valeur marchande des biens-fonds. La valeur des placements collectifs dans lesquels le taux d’avance dépasse les 50 % ne peut pas dépasser 20 % de la
-fortune des groupes de placements.
+au sens de l’art. 33 ou de placements collectifs, le taux d’avance ne peut pas dépasser le tiers de la valeur marchande des biens-fonds.11
+6 Le taux d’avance peut temporairement et à titre exceptionnel être porté à 50 % de
+
+la valeur marchande, si:
+a.
+
+le règlement ou des règlements spéciaux publiés le prévoient;
+
+b.
+
+qu’il est nécessaire afin de garantir les liquidités; et
+
+c.
+
+qu’il en va de l’intérêt des investisseurs.12
+
+7 La valeur des placements collectifs dans lesquels le taux d’avance dépasse les
+
+50 % ne peut pas dépasser 20 % de la fortune des groupes de placements.13
 Art. 28
 
 Groupes de placements dans le domaine des placements alternatifs
 (art. 53k, let. d, LPP)
 
 1 Les groupes de placements dans le domaine des placements alternatifs investissent
-au moyen de placements collectifs. Des exceptions sont autorisées pour les placements:
 
+au moyen de placements collectifs. Des exceptions sont autorisées pour les placements:
 a.
 
 en private equity,
@@ -764,7 +779,23 @@ part grevée de fonds de tiers du capital détenu au moyen de fonds cibles ne pe
 être supérieure à 40 % de la fortune du groupe de placements, et la part de fonds de
 tiers à 60 % par fonds cible.
 
+11
+12
+13
+
+Nouvelle teneur selon le ch. II de l’O du 6 juin 2014, en vigueur depuis le 1er juil. 2014
+(RO 2014 1585).
+Introduit par le ch. II de l’O du 6 juin 2014, en vigueur depuis le 1er juil. 2014
+(RO 2014 1585).
+Introduit par le ch. II de l’O du 6 juin 2014, en vigueur depuis le 1er juil. 2014
+(RO 2014 1585).
+
+11
+
+831.403.2
 Art. 29
+
+Prévoyance professionnelle vieillesse, survivants et invalidité
 
 Groupes de placements mixtes
 (art. 53k, let. d, LPP)
@@ -780,12 +811,8 @@ durées;
 b.
 
 les actions sont réparties de manière appropriée par branches et régions;
-11
 
-831.403.2
 c.
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
 
 les placements immobiliers sont répartis de manière appropriée par régions
 et affectations; ils peuvent se limiter à la Suisse et à des immeubles
@@ -815,7 +842,7 @@ Placements collectifs
 
 1 La fortune de placement ne peut être placée que dans des placements collectifs
 
-selon l’art. 56, al. 2, OPP 211 soumis à un devoir suffisamment étendu d’information
+selon l’art. 56, al. 2, OPP 214 soumis à un devoir suffisamment étendu d’information
 et de renseignement. Dans des cas fondés, l’autorité de surveillance peut, en vertu de
 l’art. 26, al. 9, autoriser des dérogations pour les groupes de placements dans les
 domaines des placements alternatifs ou des biens-fonds à l’étranger.
@@ -837,33 +864,31 @@ n’a pas été lancé par des fondations de placement suisses.
 4 Le placement dans des placements collectifs ne peut pas porter atteinte au respect
 
 des directives de placement et de la responsabilité de direction.
+
+14
+
+12
+
+RS 831.441.1
+
+Fondations de placement. O
+
 Art. 31
+
+831.403.2
 
 Prêt de valeurs mobilières et opérations de prise
 ou de mise en pension
 (art. 53k, let. d, LPP)
 
-1 La loi fédérale du 23 juin 2006 sur les placements collectifs12 et ses dispositions
+1 La loi fédérale du 23 juin 2006 sur les placements collectifs15 et ses dispositions
 
 d’exécution s’appliquent par analogie au prêt de valeurs mobilières et aux opérations
 de prise ou de mise en pension. La limite de l’art. 26, al. 4, ne s’applique pas.
 2 Les opérations de mise en pension dans lesquelles une fondation de placement agit
 
 comme cédante ne sont pas autorisées.
-
-11
-12
-
-12
-
-RS 831.441.1
-RS 951.31
-
-Fondations de placement
-
 Art. 32
-
-831.403.2
 
 Filiales dans la fortune de placement
 (art. 53k, let. c et d, LPP)
@@ -909,6 +934,17 @@ de placements.
 4 Le groupe de placements ou ses sociétés holding peuvent octroyer des prêts à leurs
 
 filiales.
+
+15
+
+RS 951.31
+
+13
+
+831.403.2
+
+Prévoyance professionnelle vieillesse, survivants et invalidité
+
 5 Ils peuvent octroyer des garanties pour leurs filiales ou les cautionner. Les garan-
 
 ties et les cautions ne peuvent pas être supérieures, au total, aux liquidités du groupe
@@ -925,12 +961,6 @@ Engagements de capital de la fondation
 
 Les engagements de capital de la fondation doivent être couverts en tout temps par
 des engagements de capital d’investisseurs ou par des liquidités.
-
-13
-
-831.403.2
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
 
 Section 11
 
@@ -988,7 +1018,14 @@ tions complémentaires.
 4 Les chiffres-clés au sens de l’art. 38, al. 7, sont publiés au moins tous les trimes-
 
 tres, sauf pour les groupes de placements immobiliers.
+
+14
+
+Fondations de placement. O
+
 Art. 36
+
+831.403.2
 
 Renseignement
 (art. 53k, let. e, et 62, al. 1, let. b, LPP)
@@ -1014,12 +1051,6 @@ peut fixer des conditions à ce sujet.
 placements alternatifs ou des obligations à taux élevés, ainsi que dans les cas visés à
 l’art. 21, al. 2, la fondation publie un prospectus avant l’ouverture de la période de
 souscription. Elle en publie aussi les modifications ultérieures.
-14
-
-Fondations de placement
-
-831.403.2
-
 3 L’autorité de surveillance peut fixer des conditions pour l'établissement du pros-
 
 pectus et exiger la publication d’un prospectus pour d’autres groupes de placements
@@ -1042,7 +1073,7 @@ Comptabilité et établissement des comptes
 Dispositions générales
 (art. 65a, al. 5, 53k, let. d, et 71, al. 1, LPP)
 
-1 L’art. 47 OPP 213 sur la tenue régulière de la comptabilité s’applique aux fonda-
+1 L’art. 47 OPP 216 sur la tenue régulière de la comptabilité s’applique aux fonda-
 
 tions de placement.
 2 Une comptabilité séparée est tenue pour la fortune de base et pour chaque groupe
@@ -1052,6 +1083,17 @@ de placements.
 
 nant la structure des comptes annuels. Dans ceux-ci, le compte de fortune, le compte
 de résultat et l’annexe sont désignés comme tels.
+
+16
+
+RS 831.441.1
+
+15
+
+831.403.2
+
+Prévoyance professionnelle vieillesse, survivants et invalidité
+
 4 S’agissant des groupes de placements, les variations de la fortune de placement
 nette au cours de l’exercice annuel et l’affectation du résultat sont présentées suffisamment clairement. Cet alinéa s’applique par analogie à la fortune de base.
 5 Les frais d’administration sont intégralement présentés dans les comptes annuels.
@@ -1070,16 +1112,7 @@ exempter la fondation de l’obligation de publication dans des cas fondés.
 8 L’autorité de surveillance peut ordonner à la fondation de placement de publier des
 
 informations supplémentaires dans l’annexe, dans l’intérêt des investisseurs, indépendamment des prescriptions de l’art. 47 OPP 2.
-13
-
-RS 831.441.1
-
-15
-
-831.403.2
 Art. 39
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
 
 Filiales et participations
 (art. 53k, let. d, 65a, al. 5, et 71, al. 1, LPP)
@@ -1115,34 +1148,25 @@ Evaluation
 différents actifs augmentée des éventuels intérêts courus, et après soustraction des
 éventuels engagements. Dans le cas des placements immobiliers, les impôts qui
 devront probablement être payés lors de la cession des biens-fonds sont déduits.
-2 L’art. 48, 1re phrase, OPP 214 s’applique à l’évaluation des actifs et des passifs des
+16
+
+Fondations de placement. O
+
+831.403.2
+
+2 L’art. 48, 1re phrase, OPP 217 s’applique à l’évaluation des actifs et des passifs des
 
 fondations. S’agissant de l’évaluation des placements, l’autorité de surveillance peut
 imposer des critères et déclarer déterminants les art. 57 et 58 de l’ordonnance de
 l’Autorité fédérale de surveillance des marchés financiers du 21 décembre 2006 sur
-les placements collectifs de capitaux (OPC-FINMA)15.
+les placements collectifs de capitaux (OPC-FINMA)18.
 3 S’il existe des placements directs dans l’immobilier, la méthode d’évaluation est
 
 prescrite dans les statuts de la fondation. L’évaluation des biens-fonds à l’étranger se
 conforme à des normes internationales reconnues. La fondation demande une fois
 par année aux experts au sens de l’art. 11 d’estimer la valeur marchande des biensfonds. En l’absence de changement notoire, cette valeur peut être reprise pour les
-dates de références mentionnées à l’al. 6. L’art. 93, al. 2 et 4, OPCC16 s’applique par
+dates de références mentionnées à l’al. 6. L’art. 93, al. 2 et 4, OPCC19 s’applique par
 analogie.
-
-14
-15
-16
-
-16
-
-RS 831.441.1
-RS 951.312
-RS 951.311
-
-Fondations de placement
-
-831.403.2
-
 4 En cas d’apports en nature, une des personnes mentionnées à l’art. 11, al. 1, estime
 
 le prix de l’objet selon la méthode prescrite dans les statuts. Une deuxième personne
@@ -1161,7 +1185,7 @@ Dissolution
 Dissolution de la fondation
 (art. 53k, let. c, LPP)
 
-1 La dissolution de la fondation est régie par les art. 88 et 89 du code civil17. Elle est
+1 La dissolution de la fondation est régie par les art. 88 et 89 du code civil20. Elle est
 
 prononcée par l’autorité de surveillance.
 2 Lors de la liquidation, la fortune de placement est répartie entre les investisseurs à
@@ -1173,7 +1197,23 @@ engagements est réparti entre les investisseurs existants lors de la dernière 
 des investisseurs en fonction de la part de la fortune de placement détenue par
 chacun. L’autorité de surveillance peut autoriser une autre affectation si les montants
 sont minimes.
+
+17
+18
+19
+20
+
+RS 831.441.1
+RS 951.312
+RS 951.311
+RS 210
+
+17
+
+831.403.2
 Art. 43
+
+Prévoyance professionnelle vieillesse, survivants et invalidité
 
 Suppression de groupes de placements
 (art. 53k, let. c et d, LPP)
@@ -1194,20 +1234,26 @@ Art. 44
 Disposition transitoire
 
 Les fondations de placement existantes adaptent leurs statuts à la présente ordonnance d’ici au 31 décembre 2013.
+Art. 44a21
 
-17
+Dispositions transitoires de la modification du 6 juin 2014
 
-RS 210
+1 Les fondations de placement existantes adaptent le placement de leur fortune et
 
-17
+leurs statuts à la modification du 6 juin 2014 de la présente ordonnance d’ici au
+31 décembre 2014.
+2 Le premier contrôle selon les nouvelles dispositions porte sur l’exercice comptable
 
-831.403.2
+2015.
 Art. 45
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2012.
 
+21
+
 18
+
+Introduit par le ch. II de l’O du 6 juin 2014, en vigueur depuis le 1er juil. 2014
+(RO 2014 1585).
