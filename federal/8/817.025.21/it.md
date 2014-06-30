@@ -4,8 +4,8 @@ sr: "817.025.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/814"
 title: "Ordinanza del DFI del 23 novembre 2005 concernente l'esecuzione della legislazione sulle derrate alimentari"
 lang: "it"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/814/20121001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-814-20121001-it-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/814/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-814-20140701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,21 +13,18 @@ format: "pdf"
 Ordinanza del DFI
 concernente l’esecuzione della legislazione sulle derrate
 alimentari
-del 23 novembre 2005 (Stato 1° ottobre 2012)
+del 23 novembre 2005 (Stato 1° luglio 2014)
 
-Il Dipartimento federale dell’interno,
+Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 59 capoverso 2, 66 e 70 dell’ordinanza del 23 novembre 20051 sulle
 derrate alimentari e gli oggetti d’uso (ODerr),
 ordina:
 
-Titolo primo: Oggetto e campo d’applicazione
+Titolo 1: Oggetto e campo d’applicazione
 Art. 1
 1 La presente ordinanza disciplina:
 
-a.
-
-...2
-
+a.2 ...
 b.
 
 il controllo ufficiale delle derrate alimentari e degli oggetti d’uso in Svizzera
@@ -54,7 +51,7 @@ RU 2005 6555
 1
 RS 817.02
 2
-Abrogato dal n. I dell’O del DFI del 22 nov. 2011, con effetto dal 1° gen. 2012
+Abrogata dal n. I dell’O del DFI del 22 nov. 2011, con effetto dal 1° gen. 2012
 (RU 2011 5657).
 3
 Abrogato dal n. I dell’O del DFI del 15 nov. 2006, con effetto dal 1° gen. 2007
@@ -81,11 +78,11 @@ Derrate alimentari e oggetti d’uso
 ordinanza del 1° marzo 19957 sulla formazione degli organi di controllo
 dell’igiene delle carni.
 
-Titolo secondo: ...
+Titolo 2: ...
 Art. 2 a 418
 Art. 42 a 519
 
-Titolo terzo: Controlli ufficiali
+Titolo 3: Controlli ufficiali
 Capitolo 1: Disposizioni generali
 Art. 52
 
@@ -152,7 +149,7 @@ Abrogati dal n. I dell’O del DFI del 22 nov. 2011, con effetto dal 1° gen. 20
 Abrogati dal n. I dell’O del DFI del 13 ott. 2010, con effetto dal 1° nov. 2010
 (RU 2010 4783).
 
-Esecuzione della legislazione
+Esecuzione della legislazione sulle derrate alimentari. O del DFI
 
 Art. 53
 
@@ -194,14 +191,14 @@ Art. 55
 
 Notifica
 
-Le autorità di esecuzione notificano immediatamente all’UFSP le contestazioni da
-esse intimate e i casi che sono loro comunicati conformemente all’articolo 54 ODerr
-se:10
+Le autorità di esecuzione notificano immediatamente all’Ufficio federale della
+sicurezza alimentare e di veterinaria (USAV)10 le contestazioni da esse intimate e i
+casi che sono loro comunicati conformemente all’articolo 54 ODerr se:11
 a.
 
 esiste un pericolo acuto per la salute; oppure
 
-b.11 le derrate alimentari o gli oggetti d’uso interessati sono stati distribuiti a un
+b.12 le derrate alimentari o gli oggetti d’uso interessati sono stati distribuiti a un
 numero indeterminato di consumatori e la popolazione di parecchi Cantoni o
 all’estero è stata messa in pericolo o potrebbe esserlo.
 Art. 56
@@ -212,8 +209,13 @@ Valutazione
 2 All’occorrenza, devono essere adottate misure correttive.
 
 10
-11
 
+11
+12
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
 (RU 2010 4783).
 Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008, in vigore dal 1° apr. 2008
@@ -230,7 +232,7 @@ Sezione 1: Attività di controllo in generale
 Art. 57
 1 Il controllo ufficiale in Svizzera include segnatamente le attività seguenti:
 
-12
+13
 
 4
 
@@ -244,7 +246,7 @@ b.
 l’ispezione:
 1. delle aziende alimentari inclusi l’ambiente circostante, i locali, gli uffici, le installazioni, gli impianti, il loro parco macchine e il loro sistema
 di trasporti,
-2.12 dei prodotti di base, degli ingredienti, dei coadiuvanti tecnologici e
+2.13 dei prodotti di base, degli ingredienti, dei coadiuvanti tecnologici e
 degli altri prodotti impiegati per la preparazione e la produzione di derrate alimentari,
 3. delle materie prime, dei prodotti intermedi, dei prodotti semilavorati e
 dei prodotti finiti,
@@ -293,7 +295,7 @@ l’esame:
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5151).
 
-Esecuzione della legislazione
+Esecuzione della legislazione sulle derrate alimentari. O del DFI
 
 2.
 3.
@@ -319,8 +321,8 @@ osservazione accurata di un’azienda alimentare (sorveglianza).
 
 Sezione 1a:
 Indagini in caso di focolai di malattie determinati
-dalle derrate alimentari13
-Art 57a14
+dalle derrate alimentari14
+Art 57a15
 
 Focolai di malattie determinati dalle derrate alimentari
 
@@ -336,7 +338,7 @@ b.
 una situazione in cui i casi di malattia o di infezione riscontrati si sommano
 con frequenza maggiore a quella prevista.
 
-Art 57b15
+Art 57b16
 
 Misure
 
@@ -354,9 +356,9 @@ co cantonale svolge tutte le indagini necessarie per ripristinare la sicurezza a
 5 Se sono necessarie indagini che rientrano nella sfera di competenza del veterinario
 
 cantonale, esse vanno coordinate con quest’ultimo.
-13
 14
 15
+16
 
 Introdotta dal n. I dell’O del DFI del 15 nov. 2006 (RU 2006 5151). Nuovo testo gisuta il
 n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010 (RU 2010 4783).
@@ -373,7 +375,7 @@ Derrate alimentari e oggetti d’uso
 
 6 I dati rilevati dalle autorità nell’ambito delle indagini sui focolai di malattie devono
 
-essere immediatamente comunicati all’UFSP.
+essere immediatamente comunicati all’USAV.
 7 I ceppi degli agenti patogeni isolati nell’ambito delle indagini su focolai di malattie
 
 devono essere conservati per ulteriori esami.
@@ -399,7 +401,7 @@ rilasciare l’autorizzazione a condizione di colmare le lacune entro sei mesi. 
 non avviene entro il termine stabilito, l’autorizzazione viene a cadere.
 4 A ogni azienda titolare di un’autorizzazione è attribuito un numero. L’attribuzione
 
-del numero avviene secondo le disposizioni dell’UFSP.
+del numero avviene secondo le disposizioni dell’USAV.
 Art. 59
 
 Controlli in un’azienda soggetta all’obbligo di autorizzazione
@@ -441,7 +443,7 @@ e.
 
 le istruzioni per l’igiene e i procedimenti di lavoro;
 
-Esecuzione della legislazione
+Esecuzione della legislazione sulle derrate alimentari. O del DFI
 
 817.025.21
 
@@ -483,14 +485,14 @@ c.
 
 non contengano fonti di pericolo fisiche, ad esempio corpi estranei.
 
-Sezione 3:16 Controlli supplementari sui giocattoli
+Sezione 3:17 Controlli supplementari sui giocattoli
 Art. 61a
 
 Istruzioni agli organismi di valutazione della conformità
 
 1 Le autorità di esecuzione cantonali possono chiedere a un organismo di valutazione
 
-della conformità ai sensi dell’articolo 17 dell’ordinanza del 15 agosto 201217 sui
+della conformità ai sensi dell’articolo 17 dell’ordinanza del 15 agosto 201218 sui
 giocattoli (OSG) di fornire informazioni riguardo a ciascun certificato di esame del
 tipo che ha rilasciato, revocato o rifiutato secondo l’articolo 13 OSG, compresi i
 rapporti delle prove e la documentazione tecnica.
@@ -505,8 +507,8 @@ di valutazione della conformità a revocare il certificato di esame del tipo del
 
 10
 11
-16
 17
+18
 
 RS 817.024.1
 RS 817.021.23
@@ -528,10 +530,10 @@ Le autorità di esecuzione cantonali comunicano all’organismo di valutazione d
 conformità competente le misure ordinate nei confronti del fabbricante, del rappresentante autorizzato, dell’importatore o del distributore in caso di mancata conformità di un giocattolo.
 Art. 61c
 
-Obbligo di notifica nei confronti dell’UFSP
+Obbligo di notifica nei confronti dell’USAV
 
-In caso di contestazione, le autorità di esecuzione cantonali comunicano all’UFSP in
-particolare quanto segue:
+In caso di contestazione, le autorità di esecuzione cantonali comunicano all’USAV
+in particolare quanto segue:
 a.
 
 i dati per l’identificazione del giocattolo;
@@ -554,7 +556,7 @@ gli argomenti del fabbricante, del rappresentante autorizzato, dell’importator
 
 f.
 
-se considerano lacunose le norme tecniche sul cui rispetto poggia la presunzione di conformità secondo l’articolo 8 OSG18;
+se considerano lacunose le norme tecniche sul cui rispetto poggia la presunzione di conformità secondo l’articolo 8 OSG19;
 
 g.
 
@@ -589,13 +591,13 @@ Notifica
 
 Gli uffici doganali possono notificare l’importazione e l’esportazione di merci ai
 competenti organi cantonali.
-18
+19
 
 8
 
 RS 817.023.11
 
-Esecuzione della legislazione
+Esecuzione della legislazione sulle derrate alimentari. O del DFI
 
 Art. 64
 
@@ -604,7 +606,7 @@ Art. 64
 Informazioni
 
 Su richiesta, in correlazione con lo sdoganamento, l’Amministrazione federale delle
-dogane comunica all’UFSP i dati necessari all’esecuzione della presente ordinanza.
+dogane comunica all’USAV i dati necessari all’esecuzione della presente ordinanza.
 
 Sezione 2: Importazione
 Art. 65
@@ -640,7 +642,7 @@ Art. 67
 Campionatura
 
 1 Gli uffici doganali possono prelevare dei campioni.
-2 D’intesa con la Direzione generale delle dogane, l’UFSP può esigere il prelievo di
+2 D’intesa con la Direzione generale delle dogane, l’USAV può esigere il prelievo di
 
 campioni di determinate merci.
 3 Il prelievo di campioni è retto dagli articoli 75–87.
@@ -650,7 +652,7 @@ prelievo» (RDA). La campionatura è attestata in un documento ufficiale.
 5 Gli uffici doganali trasmettono i campioni alle competenti autorità di esecuzione
 
 del Cantone di destinazione della merce.
-6 L’UFSP può chiedere agli uffici doganali di inviare i campioni di determinate
+6 L’USAV può chiedere agli uffici doganali di inviare i campioni di determinate
 
 merci a un laboratorio appositamente designato. La designazione di tale laboratorio
 avviene d’intesa con la competente autorità di esecuzione cantonale.
@@ -730,7 +732,7 @@ Gli uffici doganali eseguono i divieti d’importazione emanati dal DFI.
 RS 817.0
 RS 817.0
 
-Esecuzione della legislazione
+Esecuzione della legislazione sulle derrate alimentari. O del DFI
 
 817.025.21
 
@@ -767,9 +769,9 @@ i requisiti posti dal Paese di destinazione siano osservati;
 
 b.
 
-le merci destinate all’esportazione siano idonee al consumo e all’impiego;19
+le merci destinate all’esportazione siano idonee al consumo e all’impiego;20
 
-c.20 un’azienda alimentare è assoggettata al suo controllo.
+c.21 un’azienda alimentare è assoggettata al suo controllo.
 2 Essa può subordinare il rilascio dell’attestazione di cui al capoverso 1 lettere a o b
 
 alla presentazione:
@@ -780,7 +782,7 @@ merci in questione; o
 
 b.
 
-di una perizia o di un rapporto d’analisi rilasciato da un servizio accreditato.21
+di una perizia o di un rapporto d’analisi rilasciato da un servizio accreditato.22
 
 Art. 74
 
@@ -789,9 +791,9 @@ Controllo all’esportazione
 Gli articoli 67 e 69 capoversi 1 lettera a e 2 si applicano per analogia al controllo
 all’esportazione.
 
-19
 20
 21
+22
 
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5151).
@@ -806,7 +808,7 @@ Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008, in vigore dal 1° a
 
 Derrate alimentari e oggetti d’uso
 
-Titolo quarto: Campionatura e metodi di analisi
+Titolo 4: Campionatura e metodi di analisi
 Capitolo 1: Campionatura
 Art. 75
 
@@ -833,7 +835,7 @@ Procedimento
 scopo del controllo.
 2 L’organo di controllo procede secondo il Manuale svizzero delle derrate alimenta-
 
-ri22 o secondo le direttive del competente Ufficio federale.
+ri23 o secondo le direttive del competente Ufficio federale.
 3 Se mancano disposizioni o direttive che precisano le modalità da applicare per
 
 conseguire un determinato scopo del controllo, l’organo di controllo applica un
@@ -860,14 +862,14 @@ campioni parziali in punti diversi. Il rimescolamento e il prelievo di campioni 
 5 I campioni devono essere manipolati e caratterizzati in maniera tale da garantirne
 
 la validità giuridica e analitica.
-22
+23
 
 12
 
 Non pubblicato nella RU. Ottenibile presso l’UFCL, Vendita delle pubblicazioni federali,
 3003 Berna, www.bundespublikationen.admin.ch
 
-Esecuzione della legislazione
+Esecuzione della legislazione sulle derrate alimentari. O del DFI
 
 Art. 79
 
@@ -882,7 +884,7 @@ a.
 vi è il sospetto che la partita di merce non soddisfi in tutto o in parte i
 requisiti della legislazione sulle derrate alimentari;
 
-b.23 lo scopo del controllo non può essere raggiunto con un campione singolo.
+b.24 lo scopo del controllo non può essere raggiunto con un campione singolo.
 Art. 80
 
 Riempimento e confezionamento
@@ -897,9 +899,9 @@ Caratterizzazione
 Ogni campione deve essere caratterizzato subito dopo il suo prelievo in modo univoco e inconfondibile.
 Art. 82
 
-Rapporto sul prelievo dei campioni24
+Rapporto sul prelievo dei campioni25
 
-1 Per ogni prelievo è allestito un rapporto sul prelievo dei campioni che indichi:25
+1 Per ogni prelievo è allestito un rapporto sul prelievo dei campioni che indichi:26
 
 a.
 
@@ -935,9 +937,9 @@ il motivo del prelievo.
 
 2 Devono inoltre essere annotate, se disponibili:
 
-23
 24
 25
+26
 
 a.
 
@@ -975,19 +977,19 @@ eventuali indicazioni pubblicitarie riguardanti la merce.
 3 Per prelievi particolari, come per esempio per i campioni d’acqua, possono essere
 
 allestiti rapporti sul prelievo dei campioni semplificati. Per il prelievo di più campioni nello stesso luogo (p. es. posti di raccolta, depositi, distributori grossisti)
-possono essere allestiti rapporti collettivi.26
+possono essere allestiti rapporti collettivi.27
 4 L’organo di controllo e, qualora sia presente, il proprietario della merce o il suo
 
-rappresentante firmano il rapporto sul prelievo dei campioni.27
+rappresentante firmano il rapporto sul prelievo dei campioni.28
 5 L’organo di controllo attesta con la sua firma che il campione è stato prelevato in
 
 conformità alle prescrizioni, che non vi è stata alcuna confusione e che il rapporto
-sul prelievo dei campioni corrisponde ai fatti.28
+sul prelievo dei campioni corrisponde ai fatti.29
 6 Il proprietario della merce o il suo rappresentante conferma con la sua firma
 
 l’esattezza del rapporto sul prelievo dei campioni. Se egli rifiuta di firmare, l’organo
 di controllo annota nel rapporto sul prelievo dei campioni il rifiuto e le sue eventuali
-giustificazioni.29
+giustificazioni.30
 Art. 83
 
 Sigillatura e piombatura
@@ -1005,17 +1007,17 @@ Ricevuta
 1 L’organo di controllo consegna al proprietario della merce o al suo rappresentante
 
 una ricevuta per i campioni prelevati, nella quale sono designati i campioni e il loro
-valore. Quale ricevuta vale anche una copia del rapporto sul prelievo dei campioni.30
+valore. Quale ricevuta vale anche una copia del rapporto sul prelievo dei campioni.31
 2 Nell’ambito del prelievo in serie di campioni di latte nel posto di raccolta è affissa
 
 in un luogo ben visibile una copia del rapporto collettivo; tale affisso vale come
 ricevuta.
 
-26
 27
 28
 29
 30
+31
 
 14
 
@@ -1030,7 +1032,7 @@ Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° 
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5151).
 
-Esecuzione della legislazione
+Esecuzione della legislazione sulle derrate alimentari. O del DFI
 
 Art. 85
 
@@ -1040,7 +1042,7 @@ Trasporto
 
 1 I campioni prelevati e il rapporto sul prelievo dei campioni vengono spediti imme-
 
-diatamente al laboratorio.31
+diatamente al laboratorio.32
 2 I campioni sono trasportati e conservati in modo da impedire ogni alterazione del
 risultato dell’analisi.
 
@@ -1064,7 +1066,7 @@ Capitolo 2: Metodi di analisi
 Art. 88
 1 Nell’ambito dei controlli ufficiali sono applicati nella misura del possibile i metodi
 
-di analisi contenuti nel Manuale svizzero delle derrate alimentari32 (art. 61 ODerr) o
+di analisi contenuti nel Manuale svizzero delle derrate alimentari33 (art. 61 ODerr) o
 nelle norme e nei protocolli riconosciuti a livello internazionale (quali ISO, CEN o
 Codex Alimentarius).
 2 Se sono applicati altri metodi di analisi, sono da preferire quelli la cui affidabilità
@@ -1074,15 +1076,15 @@ adempie i criteri formulati nell’allegato.
 
 applicabili soltanto a prodotti singoli.
 
-Titolo quinto:
+Titolo 5:
 Elenchi delle aziende alimentari notificate e di quelle autorizzate
 Art. 89
 1 Le autorità di esecuzione cantonali allestiscono elenchi delle aziende alimentari
 
 notificate secondo l’articolo 12 ODerr e delle aziende alimentari autorizzate secondo
 l’articolo 13 ODerr.
-31
 32
+33
 
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5151).
@@ -1104,17 +1106,17 @@ codici che designano il tipo dei prodotti di origine animale.
 
 sottovoci che designano unità aziendali o gruppi di unità aziendali che vendono o
 producono prodotti di origine animale.
-4 La competente autorità di esecuzione cantonale notifica il numero di autorizzazio-
+4 La competente autorità di esecuzione cantonale inserisce il numero di autorizzazione nel sistema dʼinformazione per i dati del servizio veterinario pubblico (USAV)
+raccolti nell’ambito dellʼesecuzione (ASAN) di cui allʼordinanza del 6 giugno
+201434 concernente i sistemi dʼinformazione per il servizio veterinario pubblico.35
 
-ne all’Ufficio federale di veterinaria.
-
-Titolo sesto: Adeguamento dell’allegato
+Titolo 6: Adeguamento dell’allegato
 Art. 90
-L’UFSP adegua periodicamente l’allegato della presente ordinanza allo stato della
+L’USAV adegua periodicamente l’allegato della presente ordinanza allo stato della
 scienza e della tecnica, nonché al diritto dei più importanti partner commerciali della
 Svizzera.
 
-Titolo settimo: Disposizioni finali
+Titolo 7: Disposizioni finali
 Art. 91
 
 Applicazione dell’articolo 62 capoverso 2 ODerr
@@ -1127,28 +1129,35 @@ Formazioni secondo il diritto anteriore
 1 Chi ha iniziato la formazione quale chimico delle derrate alimentari prima del
 
 1° maggio 2002 può proseguirla secondo il diritto in vigore fino alla modifica del
-27 marzo 200233 dell’ordinanza del 17 aprile 199134 sul diploma federale di chimico
+27 marzo 200236 dell’ordinanza del 17 aprile 199137 sul diploma federale di chimico
 delle derrate alimentari.
 2 I Cantoni possono riconoscere come controllori delle derrate alimentari gli esperti
 
 locali che sono stati formati secondo il diritto anteriore, prima dell’entrata in vigore
-dell’ordinanza del 1° marzo 199535 sui requisiti minimi dei controlli delle derrate
+dell’ordinanza del 1° marzo 199538 sui requisiti minimi dei controlli delle derrate
 alimentari, se gli stessi hanno seguito una formazione sulla nuova legislazione sulle
 derrate alimentari e hanno superato l’esame corrispondente.
 
-33
 34
 35
 
+36
+37
+38
+
 16
 
+RS 916.408
+Nuovo testo giusta l’all. 3 n. II 5 all’O del 6 giu. 2014 concernente i sistemi
+dʼinformazione per il servizio veterinario pubblico, in vigore dal 1° lug. 2014
+(RU 2014 1691).
 [RU 2002 681]
 [RU 1991 1096, 1995 1765]
 [RU 1995 1756]
 
-Esecuzione della legislazione
+Esecuzione della legislazione sulle derrate alimentari. O del DFI
 
-Art. 92a36
+Art. 92a39
 
 817.025.21
 
@@ -1175,7 +1184,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1º gennaio 2006.
 
-36
+39
 
 Introdotto dal n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
 (RU 2010 4783).
@@ -1186,7 +1195,7 @@ Introdotto dal n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 20
 
 Derrate alimentari e oggetti d’uso
 
-Allegato37
+Allegato40
 (art. 88 cpv. 2)
 
 Criteri per la verifica dell’affidabilità dei metodi di analisi
@@ -1239,8 +1248,8 @@ altri criteri selezionati secondo il fabbisogno.
 2. I dati di convalida di cui al numero 1 lettera a devono essere determinati:
 a.
 
-secondo il Manuale svizzero delle derrate alimentari38 o secondo un protocollo riconosciuto a livello internazionale (p. es. ISO 5725: 1994 oppure
-IUPAC39 - International Harmonised Protocol); oppure
+secondo il Manuale svizzero delle derrate alimentari41 o secondo un protocollo riconosciuto a livello internazionale (p. es. ISO 5725: 1994 oppure
+IUPAC42 - International Harmonised Protocol); oppure
 
 b.
 
@@ -1249,9 +1258,9 @@ mediante test volti ad appurare l’osservanza di tali criteri.
 
 3. I risultati delle prove dell’idoneità e degli studi comparativi devono essere pubblicati o messi liberamente a disposizione.
 
-37
-38
-39
+40
+41
+42
 
 18
 
