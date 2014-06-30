@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/763"
 title: "Ordinanza del 31 ottobre 2012 sull'allevamento di animali (OAlle)"
 short: "OAlle"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/763/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-763-20140101-it-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/763/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-763-20140701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sull’allevamento di animali
 916.310
 
 (OAlle)
-del 31 ottobre 2012 (Stato 1° gennaio 2014)
+del 31 ottobre 2012 (Stato 1° luglio 2014)
 
 Il Consiglio federale svizzero,
-visti gli articoli 144 capoverso 2, 146 e 177 della legge del 29 aprile 19981
-sull’agricoltura,
+visti gli articoli 144 capoverso 2, 146, 147a capoverso 2 e 177 della legge
+del 29 aprile 19981 sull’agricoltura,2
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -71,20 +71,23 @@ b.
 esame funzionale: procedura per determinare la prestazione e lo stato di
 salute di un animale, inclusa la qualità dei suoi prodotti;
 
-c.
-
-stima dei valori genetici: procedura statistica riconosciuta scientificamente
-secondo i vigenti principi zootecnici per stimare i valori genetici di un animale in rapporto agli animali della stessa popolazione;
-
 RU 2012 6407
 1
 RS 910.1
+2
+Nuovo testo giusta il n. I dell’O del 21 mag. 2014, in vigore dal 1° lug. 2014
+(RU 2014 1687).
 
 1
 
 916.310
 
 Produzione agricola
+
+c.
+
+stima dei valori genetici: procedura statistica riconosciuta scientificamente
+secondo i vigenti principi zootecnici per stimare i valori genetici di un animale in rapporto agli animali della stessa popolazione;
 
 d.
 
@@ -156,9 +159,7 @@ Allevamento di animali. O
 
 916.310
 
-Sezione 2:
-Riconoscimento delle organizzazioni di allevamento e delle imprese di
-allevamento private
+Sezione 2: Riconoscimento di organizzazioni e imprese di allevamento3
 Art. 5
 
 Condizioni
@@ -230,7 +231,10 @@ degli equini.
 2 Un’organizzazione non è riconosciuta come organizzazione di allevamento per una
 
 determinata razza se per la razza in questione vi sono già una o più organizzazioni
-riconosciute e il riconoscimento di un’ulteriore organizzazione potrebbe compromet-
+riconosciute e il riconoscimento di un’ulteriore organizzazione potrebbe compromet3
+
+Nuovo testo giusta il n. I dell’O del 21 mag. 2014, in vigore dal 1° lug. 2014
+(RU 2014 1687).
 
 3
 
@@ -241,7 +245,17 @@ Produzione agricola
 tere la conservazione di tale razza o il buon funzionamento del programma di allevamento di un’organizzazione esistente.
 3 Un’organizzazione per la realizzazione di progetti per la conservazione delle razze
 
-svizzere è riconosciuta se soddisfa i requisiti di cui al capoverso 1 lettere b, c e j.
+svizzere è riconosciuta se:
+a.
+
+soddisfa i requisiti di cui al capoverso 1 lettere b, c e j; o
+
+b.
+
+soddisfa i requisiti di cui al capoverso 1 lettere b e j e nei suoi statuti o
+nell’atto costitutivo è esplicitamente sancita la conservazione delle razze
+svizzere minacciate.4
+
 Art. 6
 
 Condizioni relative alle organizzazioni di allevamento e alle imprese
@@ -306,7 +320,18 @@ ogni associazione di allevamento o consorzio di allevamento, se sono previsti me
 3 Alle organizzazioni di allevamento che tengono un libro genealogico per suini da
 allevamento ibridi e per suini di razza pura si applica l’articolo 5.
 
+4
+
+4
+
+Nuovo testo giusta il n. I dell’O del 21 mag. 2014, in vigore dal 1° lug. 2014
+(RU 2014 1687).
+
+Allevamento di animali. O
+
 Art. 7
+
+916.310
 
 Tenuta del libro genealogico
 
@@ -318,13 +343,6 @@ da allevamento.
 
 possono essere iscritti anche incroci e animali di ascendenza sconosciuta, purché
 presentino le caratteristiche tipiche della razza.
-
-4
-
-Allevamento di animali. O
-
-916.310
-
 3 All’interno di una rubrica o di una sezione del libro genealogico gli animali posso-
 
 no essere iscritti separatamente in base a classi qualitative, determinate dalla loro
@@ -393,6 +411,11 @@ la procedura dell’esame;
 c.
 
 le caratteristiche sottoposte a esame e il metodo d’esame utilizzato;
+5
+
+916.310
+
+Produzione agricola
 
 d.
 
@@ -409,12 +432,6 @@ il metodo per valutare i risultati delle caratteristiche esaminate;
 g.
 
 il metodo per l’esame di prodotti in caso di programmi di incrocio;
-
-5
-
-916.310
-
-Produzione agricola
 
 h.
 
@@ -474,6 +491,9 @@ come scarto da una media comparativa.
 
 allevamento ibridi e le imprese di allevamento private per suini da allevamento
 ibridi devono stabilire in un regolamento:
+
+6
+
 a.
 
 il genere e la portata della valutazione genetica;
@@ -499,7 +519,11 @@ f.
 le condizioni di pubblicazione e la comunicazione della valutazione genetica
 ai membri.
 
+Allevamento di animali. O
+
 Art. 11
+
+916.310
 
 Procedura
 
@@ -507,13 +531,6 @@ Procedura
 
 necessaria.
 2 Il riconoscimento ha una durata massima di dieci anni.
-
-6
-
-Allevamento di animali. O
-
-916.310
-
 3 Qualsiasi cambiamento che abbia un’incidenza sull’adempimento dei requisiti per
 
 il riconoscimento va notificato all’UFAG nell’arco di tre mesi.
@@ -561,9 +578,15 @@ Art. 14
 1 Nel quadro dei crediti autorizzati, le organizzazioni di allevamento riconosciute
 possono essere sostenute per le seguenti misure zootecniche concernenti gli animali
 delle specie bovina, suina, ovina, caprina ed equina, nonché i conigli, i volatili, le
+
+7
+
+916.310
+
+Produzione agricola
+
 api mellifere e i camelidi del Nuovo Mondo, mediante contributi a favore degli
 allevatori:
-
 a.
 
 tenuta del libro genealogico;
@@ -575,11 +598,6 @@ esami funzionali;
 c.
 
 realizzazione di progetti per la conservazione delle razze svizzere.
-7
-
-916.310
-
-Produzione agricola
 
 2 Non sono assegnati contributi alle imprese di allevamento private che tengono o
 
@@ -611,7 +629,7 @@ b.
 per ogni apprezzamento della conformazione (descrizione
 lineare e classificazione);
 
-c.
+c.5
 
 5 franchi
 
@@ -632,7 +650,14 @@ f.
 
 26 franchi
 
-per ogni esame della produzione di carne secondo ICAR
+per ogni esame della produzione di carne secondo ICAR;
+
+g.6
+
+1 franco
+
+per ogni prima diagnosi nel quadro dell’esame dello stato
+di salute con il metodo ICAR.
 
 3I
 
@@ -643,10 +668,22 @@ metodo conforme alla norma internazionale della descrizione lineare e classifica
 
 vacche appartenenti a un’azienda che tiene il libro genealogico:
 a.
+5
+6
+
+8
 
 se gli animali non sono iscritti nel libro genealogico; o
+Nuovo testo giusta il n. I dell’O del 21 mag. 2014, in vigore dal 1° lug. 2014
+(RU 2014 1687).
+Introdotta dal n. I dell’O del 21 mag. 2014, in vigore dal 1° lug. 2014
+(RU 2014 1687).
+
+Allevamento di animali. O
 
 b.
+
+916.310
 
 se l’esame dell’attitudine lattifera è svolto senza rilevazione della composizione.
 
@@ -657,14 +694,16 @@ un’azienda che tiene il libro genealogico se entrambe le condizioni di cui al 
 
 assegnato per ogni vacca appartenente a un’azienda che tiene il libro genealogico al
 termine del periodo di lattazione.
+7 Il contributo versato per ogni campione di latte di cui al capoverso 2 lettera c è
 
-8
+calcolato in base al numero di campioni di latte per il quale è stata presentata una
+domanda moltiplicato per l’aliquota di cui al capoverso 2 lettera c, meno la somma
+dei contributi per prime diagnosi secondo il capoverso 2 lettera g diviso per il
+numero di campioni di latte.7
+8 Per animale e periodo di riferimento sono assegnati contributi per un massimo di
 
-Allevamento di animali. O
-
+tre prime diagnosi nel quadro dell’esame dello stato di salute.8
 Art. 16
-
-916.310
 
 Contributi per l’allevamento di equini
 
@@ -716,6 +755,21 @@ e iscritto nel libro genealogico.
 5 Il contributo per l’esame della prestazione dello stallone è assegnato un’unica volta
 
 nella vita di uno stallone.
+
+7
+8
+
+Introdotto dal n. I dell’O del 21 mag. 2014, in vigore dal 1° lug. 2014
+(RU 2014 1687).
+Introdotto dal n. I dell’O del 21 mag. 2014, in vigore dal 1° lug. 2014
+(RU 2014 1687).
+
+9
+
+916.310
+
+Produzione agricola
+
 6 Il contributo per l’esame della prestazione dello stallone nell’azienda è assegnato
 
 se:
@@ -763,13 +817,6 @@ Contributi per l’allevamento di suini
 1 L’importo annuo massimo destinato all’allevamento di suini ammonta a 3 400 000
 
 franchi.
-
-9
-
-916.310
-
-Produzione agricola
-
 2 I contributi sono i seguenti:
 
 per ogni animale iscritto nel libro genealogico;
@@ -822,6 +869,10 @@ metà del contributo.
 mento dell’aumento di peso, l’indice di consumo, la carnosità e almeno tre criteri di
 qualità della carne e del grasso durante un periodo d’ingrassamento conforme alla
 prassi. I seguenti esami danno diritto a un contributo:
+10
+
+Allevamento di animali. O
+
 a.
 
 esame dei fratelli e delle sorelle;
@@ -829,6 +880,8 @@ esame dei fratelli e delle sorelle;
 b.
 
 esame funzionale dei verri;
+
+916.310
 
 c.
 
@@ -856,7 +909,7 @@ latte, ammonta a 2 300 000 franchi.
 
 a.
 
-22.50 franchi per ogni animale iscritto nel libro genealogico
+22.50 franchi per ogni animale iscritto nel libro genealogico;
 
 b.
 
@@ -865,13 +918,6 @@ b.
 per ogni esame della capacità di sviluppo.
 
 3 Per gli esami della capacità di sviluppo sono assegnati al massimo 200 000 franchi.
-
-10
-
-Allevamento di animali. O
-
-916.310
-
 4 Il contributo per gli esami della capacità di sviluppo è assegnato se il peso alla
 
 nascita è rilevato conformemente alla prassi e almeno una pesatura di controllo è
@@ -924,6 +970,11 @@ per gli animali non iscritti nel libro genealogico; o
 b.
 
 se l’esame dell’attitudine lattifera è svolto senza rilevazione della composizione.
+11
+
+916.310
+
+Produzione agricola
 
 4 Non è assegnato alcun contributo per campione di latte per i caprini e le pecore da
 
@@ -952,13 +1003,6 @@ Contributi per l’allevamento di api mellifere
 1 L’importo annuo massimo destinato all’allevamento di api mellifere ammonta a
 
 250 000 franchi.
-
-11
-
-916.310
-
-Produzione agricola
-
 2 I contributi sono i seguenti:
 
 a.
@@ -991,7 +1035,7 @@ f.
 
 g.
 
-500 franchi per ogni stazione di fecondazione B
+500 franchi per ogni stazione di fecondazione B.
 
 3 Il contributo per regina è assegnato al termine dell’esame funzionale nell’apiario
 
@@ -1007,6 +1051,13 @@ determinazione della purezza della razza.
 6 Il contributo per una stazione di fecondazione A è assegnato se nell’anno di contri-
 
 buzione vi sono collocate al minimo 20 e al massimo 100 giovani regine per colonia
+
+12
+
+Allevamento di animali. O
+
+916.310
+
 di fuchi. Il contributo per una stazione di fecondazione B è assegnato se nell’anno di
 contribuzione vi sono collocate almeno 100 giovani regine.
 Art. 22
@@ -1027,18 +1078,11 @@ zootecniche, l’UFAG riduce i contributi.
 vamento riconosciute comunicano all’UFAG, entro il 31 ottobre dell’anno che
 precede quello di contribuzione, il numero stimato di animali iscritti nel libro genealogico e di esami funzionali come anche di puledri identificati e iscritti. L’UFAG
 pubblica le cifre comunicate.
-
-12
-
-Allevamento di animali. O
-
-916.310
-
 4 Le misure zootecniche possono essere computate soltanto per gli animali il cui
 
-proprietario è domiciliato in Svizzera o nel Principato del Liechtenstein e, durante
-l’anno di contribuzione, è membro attivo (membro individuale o collettivo)
-dell’organizzazione di allevamento riconosciuta.
+proprietario durante l’anno di contribuzione è membro attivo (membro individuale o
+collettivo) dell’organizzazione di allevamento riconosciuta ed è domiciliato in
+Svizzera o nel Principato del Liechtenstein.9
 5 Una misura zootecnica dà diritto a un unico contributo per animale e per anno.
 6 I contributi per animale iscritto nel libro genealogico di cui agli articoli 15 e 17–20
 
@@ -1079,10 +1123,18 @@ i camelidi del Nuovo Mondo devono avere almeno otto mesi d’età.
 
 non soddisfano le esigenze di cui agli articoli 6 e 7:
 a.
+9
 
 durante il periodo di creazione; o
+Nuovo testo giusta il n. I dell’O del 21 mag. 2014, in vigore dal 1° lug. 2014
+(RU 2014 1687).
 
+13
+
+916.310
 b.
+
+Produzione agricola
 
 se sono iscritti per la prima volta nel libro genealogico con un’ascendenza
 incompleta.
@@ -1101,6 +1153,8 @@ Contributi per la conservazione di razze svizzere
 annuo massimo destinato alla conservazione delle razze svizzere
 ammonta a 900 000 franchi. A tale importo possono aggiungersi i fondi non utilizzati di cui all’articolo 25.
 
+1bis Alle organizzazioni riconosciute ai sensi dell’articolo 5 capoverso 3 lettera b
+sono assegnati al massimo 150 000 franchi l’anno.10
 2 Per razza svizzera si intende una razza:
 
 a.
@@ -1115,12 +1169,6 @@ per la quale è tenuto un libro genealogico in Svizzera almeno dal 1949.
 
 riconosciute possono ricevere contributi limitati nel tempo per realizzare progetti
 volti alla conservazione di:
-13
-
-916.310
-
-Produzione agricola
-
 a.
 
 razze svizzere;
@@ -1145,11 +1193,25 @@ Montagnes, a complemento dell’articolo 23, ammonta a 1 160 000 franchi.
 2 Il contributo ammonta a 500 franchi per giumenta accompagnata dal puledro. Se
 
 l’importo annuo massimo di 1 160 000 franchi non è sufficiente, la Federazione
-svizzera della razza delle Franches Montagnes2 riduce proporzionalmente il contributo per ogni giumenta accompagnata dal puledro.
+svizzera della razza delle Franches Montagnes11 riduce proporzionalmente il contributo per ogni giumenta accompagnata dal puledro.
+10
+11
+
+14
+
+Introdotto dal n. I dell’O del 21 mag. 2014, in vigore dal 1° lug. 2014
+(RU 2014 1687).
+Nuova espr. giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3975). Di detta mod. é tenuto conto in tutto il presente testo.
+
+Allevamento di animali. O
+
+916.310
+
 3 Danno diritto ai contributi le giumente iscritte nel libro genealogico, detenute con-
 
 formemente alla protezione degli animali, accompagnate da un puledro identificato e
-iscritto nel libro genealogico, nonché registrato nella banca dati sul traffico di animali nell’anno di contribuzione che discende da uno stallone iscritto nel libro genealogico della razza delle Franches Montagnes.3
+iscritto nel libro genealogico, nonché registrato nella banca dati sul traffico di animali nell’anno di contribuzione che discende da uno stallone iscritto nel libro genealogico della razza delle Franches Montagnes.12
 4 Gli allevatori devono depositare le loro domande presso la Federazione svizzera
 
 della razza delle Franches Montagnes.
@@ -1160,31 +1222,12 @@ tramite della rispettiva cooperativa di allevamento equino. La cooperativa di al
 delle giumente accompagnate dal puledro che danno diritto a contributi la Federazione fattura i contributi all’UFAG. Per i controlli concernenti la detenzione
 conforme alla protezione degli animali, la Federazione può far capo ai Cantoni o alle
 organizzazioni cui ricorrono i Cantoni; il controllo è retto dall’ordinanza del
-23 ottobre 20134 sul coordinamento dei controlli.5
+23 ottobre 201313 sul coordinamento dei controlli.14
 6 La
 
 Federazione svizzera della razza delle Franches Montagnes comunica
 all’UFAG, entro il 31 ottobre dell’anno che precede quello di contribuzione, il
 numero stimato di giumente che danno diritto ai contributi.
-
-2
-3
-4
-5
-
-14
-
-Nuova espr. giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3975). Di detta mod. é tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3975).
-RS 910.15
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3975).
-
-Allevamento di animali. O
-
-916.310
 
 Sezione 6: Contribuiti per progetti di ricerca
 Art. 25
@@ -1202,6 +1245,23 @@ Esigenza del certificato di ascendenza
 
 come anche il loro sperma, gli ovuli non fecondati e gli embrioni, devono essere
 accompagnati al momento dell’immissione in commercio da un certificato di ascendenza.
+
+12
+13
+14
+
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3975).
+RS 910.15
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3975).
+
+15
+
+916.310
+
+Produzione agricola
+
 2 In
 
 caso di cambiamento di proprietario in Svizzera gli animali d’allevamento
@@ -1264,12 +1324,6 @@ ascendenza: numeri del libro genealogico dei genitori e dei nonni;
 m. risultati degli esami funzionali con indicazione dell’organo che ha effettuato
 l’esame, nonché i valori zootecnici o le valutazioni genetiche dell’animale,
 dei genitori e dei nonni, se disponibili;
-15
-
-916.310
-
-Produzione agricola
-
 n.
 
 nel caso di animali gravidi, data dell’inseminazione o della monta, oltre ai
@@ -1290,8 +1344,12 @@ specie equina
 
 Il certificato di ascendenza per animali da allevamento della specie equina fa parte
 del passaporto per equide. A titolo complementare ai dati contenuti nel passaporto
-per equide di cui all’articolo 15d dell’ordinanza del 27 giugno 19956 sulle epizoozie,
-esso deve contenere i seguenti dati:
+per equide di cui all’articolo 15d dell’ordinanza del 27 giugno 199515 sulle epizoozie, esso deve contenere i seguenti dati:
+
+15
+
+16
+
 a.
 
 nome e indirizzo dell’organo competente per la tenuta del libro genealogico
@@ -1300,6 +1358,12 @@ al momento del rilascio del passaporto;
 b.
 
 nome e indirizzo dell’allevatore;
+
+RS 916.401
+
+Allevamento di animali. O
+
+916.310
 
 c.
 
@@ -1339,11 +1403,6 @@ ovina, caprina ed equina
 Il certificato di ascendenza per lo sperma, gli ovuli non fecondati e gli embrioni
 degli animali da allevamento delle specie bovina, suina, ovina, caprina ed equina
 deve contenere i seguenti dati:
-
-6
-
-16
-
 a.
 
 i dati secondo gli articoli 27 e 28, aggiornati, relativi ai donatori di sperma e
@@ -1356,13 +1415,7 @@ se del caso la designazione del recipiente, il numero di dosi o di squamette,
 la data del prelievo, il nome e l’indirizzo della stazione di inseminazione o
 del centro di trasferimento degli embrioni, nonché dell’acquirente.
 
-RS 916.401
-
-Allevamento di animali. O
-
 Art. 30
-
-916.310
 
 Certificato di ascendenza per gli embrioni degli animali da
 allevamento delle specie bovina, suina, ovina, caprina ed equina
@@ -1385,6 +1438,12 @@ certificato deve risultare chiaramente se in uno stesso contenitore (unità
 minima di stoccaggio) si trovano più embrioni. Tutti gli embrioni di uno stesso
 contenitore devono provenire dalla stessa madre.
 
+17
+
+916.310
+
+Produzione agricola
+
 Sezione 8:
 Importazione di animali da allevamento e da reddito e di sperma di
 toro nell’ambito dei contingenti doganali
@@ -1393,7 +1452,7 @@ Art. 31
 Eccezioni al permesso generale d’importazione
 
 Per l’importazione di animali considerati masserizie in trasloco, corredi nuziali o
-oggetto ereditario secondo gli articoli 14–16 dell’ordinanza del 1° novembre 20067
+oggetto ereditario secondo gli articoli 14–16 dell’ordinanza del 1° novembre 200616
 sulle dogane non è necessario un permesso generale d’importazione.
 Art. 32
 
@@ -1401,11 +1460,11 @@ Attribuzione di quote del contingente doganale
 
 1 Le quote del contingente doganale di animali delle specie suina, ovina e caprina
 
-sono attribuite in base all’ordine d’arrivo delle domande presso l’UFAG.8
+sono attribuite in base all’ordine d’arrivo delle domande presso l’UFAG.17
 2 Il contingente doganale per animali della specie bovina è messo all’asta. Il 70 per
 
 cento del contingente doganale è messo all’asta prima del periodo di contingentamento, il rimanente 30 per cento durante il primo semestre di tale periodo.
-Art. 339
+Art. 3318
 
 Importazione di sperma di toro
 
@@ -1417,21 +1476,12 @@ doganale degli animali da allevamento delle specie bovina, suina,
 ovina e caprina
 
 1 Sono attribuite quote del contingente doganale soltanto per:
-7
-8
-9
 
-RS 631.01
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3975).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3975).
-
+16
 17
+18
 
-916.310
-
-Produzione agricola
+18
 
 a.
 
@@ -1452,6 +1502,16 @@ c.
 gli animali da reddito per i quali non esiste nel Paese d’origine un’organizzazione di allevamento riconosciuta, ai fini della ricerca scientifica, della
 preservazione di razze minacciate e della creazione di effettivi di razze
 finora non detenute in Svizzera.
+
+RS 631.01
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3975).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3975).
+
+Allevamento di animali. O
+
+916.310
 
 2I
 
@@ -1501,14 +1561,7 @@ l’importazione di animali della specie bovina nel quadro del contingente dogan
 5 Gli animali da allevamento e gli animali da reddito possono essere importati nel
 
 quadro del contingente doganale soltanto se la persona soggetta all’obbligo di
-
-18
-
-Allevamento di animali. O
-
-916.310
-
-dichiarazione secondo l’articolo 26 della legge del 18 marzo 200510 sulle dogane
+dichiarazione secondo l’articolo 26 della legge del 18 marzo 200519 sulle dogane
 esibisce all’ufficio doganale un certificato dell’UFAG nell’ambito della procedura
 d’imposizione doganale.
 6 L’ufficio doganale controlla il certificato.
@@ -1519,7 +1572,17 @@ Art. 36
 Esecuzione
 
 L’UFAG è incaricato dell’esecuzione, sempre che non ne siano investite altre autorità.
+
+19
+
+RS 631.0
+
+19
+
+916.310
 Art. 37
+
+Produzione agricola
 
 Vigilanza sulle organizzazioni
 
@@ -1534,7 +1597,7 @@ Art. 38
 
 Abrogazione e modifica del diritto vigente
 
-1 L’ordinanza del 14 novembre 200711 sull’allevamento di animali è abrogata.
+1 L’ordinanza del 14 novembre 200720 sull’allevamento di animali è abrogata.
 2 La modifica del diritto vigente è disciplinata nell’allegato 2.
 
 Art. 39
@@ -1558,19 +1621,17 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2013.
 
-10
-11
+20
 
-RS 631.0
+20
+
 [RU 2007 6411, 2008 2275 II 1 5871, 2009 6365, 2010 2525 II, 2011 5297 all. 2 n. 7]
-
-19
 
 916.310
 
-Produzione agricola
+Allevamento di animali. O
 
-Allegato 1
+Allegato 121
 (art. 4)
 
 Termini per la presentazione delle domande per i contributi e
@@ -1595,6 +1656,7 @@ Fine della lattazione
 Fine della lattazione
 Fine della lattazione
 Esami della produzione di carne
+Esami dello stato di salute
 
 30 novembre
 
@@ -1609,11 +1671,13 @@ Esami della produzione di carne
 1° luglio–30 settembre
 1° ottobre–15 dicembre
 1° dicembre–30 novembre
+1° dicembre–30 novembre
 
 15 aprile
 15 luglio
 15 ottobre
 20 dicembre
+15 dicembre
 15 dicembre
 
 Art. 16
@@ -1644,68 +1708,60 @@ nell’azienda
 
 30 novembre
 
-Art. 17
-
-Giorno di riferimento/
-periodo di riferimento
-
-Termine per la
-presentazione
-della domanda
-
-Animali iscritti nel libro genealogico
-
-Effettivo medio di animali iscritti
-nel libro genealogico nei giorni di
-riferimento: 31 marzo, 30 giugno,
-30 settembre e 31 dicembre
-1° gennaio–31 dicembre
-1° gennaio–31 dicembre
-1° gennaio–31 dicembre
-
-9 gennaio
-
 2. Allevamento di equini
 
-3. Allevamento di suini
+21
 
-Esami nell’azienda
-Esami in una stazione
-Esami in una stazione concernente
-l’odore del verro
+Aggiornato dal n. II dell’O del 21 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1687).
 
-20
-
-9 gennaio
-9 gennaio
-9 gennaio
+21
 
 916.310
 
-Allevamento di animali. O
+Produzione agricola
 
+3. Allevamento di suini
 Art. 17
 
 Giorno di riferimento/
 periodo di riferimento
 
-Infrastruttura necessaria alla realizzazione 1° gennaio–31 dicembre
+Animali iscritti nel libro genealogico
+
+Effettivo medio di animali iscritti 15 dicembre
+nel libro genealogico nei giorni di
+riferimento: 31 dicembre, 31 marzo,
+30 giugno e 30 settembre
+1° dicembre–30 novembre
+15 dicembre
+1° dicembre–30 novembre
+15 dicembre
+1° dicembre–30 novembre
+15 dicembre
+
+Esami nell’azienda
+Esami in una stazione
+Esami nell’azienda concernenti
+l’odore di verro
+Infrastruttura necessaria alla realizzazione 1° dicembre–30 novembre
 degli esami in una stazione, al rilevamento
 e alla valutazione dei dati relativi alla
-fecondità e alla macellazione, alla determinazione dei caratteri-traccia genotipici e
-alla pubblicazione e divulgazione dei
-risultati zootecnici
+fecondità e alla macellazione, alla
+determinazione dei caratteri-traccia
+genotipici e alla pubblicazione e
+divulgazione dei risultati zootecnici
 
 Termine per la
 presentazione
 della domanda
 
-9 gennaio
+15 dicembre
 
 4. Allevamento di ovini escluse le pecore da latte
 Art. 18
 
-Giorno di riferimento
+Giorno di riferimento/
+periodo di riferimento
 
 Termine per la
 presentazione
@@ -1761,10 +1817,16 @@ Animali iscritti nel libro genealogico
 
 15 dicembre
 
+22
+
+916.310
+
+Allevamento di animali. O
+
+7. Allevamento di api mellifere
 Art. 21
 
-Giorno di riferimento/
-periodo di riferimento
+Periodo di riferimento
 
 Termine per la
 presentazione
@@ -1773,39 +1835,24 @@ della domanda
 Animali iscritti nel libro genealogico
 (regina)
 Determinazione della purezza
-
-1° dicembre
-
-15 dicembre
+Esame funzionale nell’apiario
+sperimentale con campione conosciuto
+e con campione reso anonimo e stima
+dei valori genetici
+Stazione di fecondazione A e B
 
 1° dicembre–30 novembre
 
 15 dicembre
 
-7. Allevamento di api mellifere
-
-21
-
-916.310
-
-Art. 21
-
-Produzione agricola
-
-Giorno di riferimento/
-periodo di riferimento
-
-Esame funzionale nell’apiario sperimentale 1° dicembre–30 novembre
-con campione conosciuto e con campione
-reso anonimo e stima dei valori genetici
-Stazione di fecondazione A e B
-1° dicembre
-
-Termine per la
-presentazione
-della domanda
+1° dicembre–30 novembre
+1° dicembre–30 novembre
 
 15 dicembre
+15 dicembre
+
+1° dicembre–30 novembre
+
 15 dicembre
 
 8. Misure di conservazione delle razze svizzere
@@ -1830,13 +1877,13 @@ Anno civile
 
 15 dicembre
 
-1° dicembre–30 novembre
 Preservazione della razza delle Franches
+1° dicembre–30 novembre
 Montagnes (presentazione della domanda
 alla Federazione svizzera della razza delle
 Franches Montagnes)
-Preservazione della razza delle Franches
 1° dicembre–30 novembre
+Preservazione della razza delle Franches
 Montagnes (presentazione della domanda
 all’UFAG)
 
@@ -1862,25 +1909,20 @@ Anno civile
 30 giugno
 15 dicembre
 
-22
-
-Allevamento di animali. O
-
-916.310
-Allegato 2
-(art. 38)
-
-Modifica del diritto vigente
-…12
-
-12
-
-Le mod. possono essere consultate alla RU 2012 6407.
-
 23
 
 916.310
 
+Produzione agricola
+
+Allegato 2
+(art. 38)
+
+Modifica del diritto vigente
+…22
+
+22
+
 24
 
-Produzione agricola
+Le mod. possono essere consultate alla RU 2012 6407.
