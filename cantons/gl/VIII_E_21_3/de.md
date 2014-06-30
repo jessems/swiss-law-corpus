@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII E/21/3"
 title: "Gesetz über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/36720/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/36722/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7309"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 VIII E/21/3
 Gesetz über die öffentliche Sozialhilfe
 (Sozialhilfegesetz)
-Vom 7. Mai 1995 (Stand 1. August 2013)
+Vom 7. Mai 1995 (Stand 1. Juli 2014)
 
 Die Landsgemeinde,
 gestützt auf Artikel 29 der Kantonsverfassung1),
@@ -104,10 +104,10 @@ Vorschrift geheim zu halten sind. *
 Keine Schweigepflicht im Einzelfall besteht gegenüber den Sozialhilfestellen des Bundes im Rahmen des gegenseitigen Geschäftsverkehrs. Im Weiteren bleiben die Vorschriften über Amts- und Rechtshilfe sowie über Auskünfte von Behörden gemäss den Artikeln 24, 25 und 50 des Verwaltungsrechtspflegegesetzes1) vorbehalten. In jedem Fall dürfen aber nur jene Daten
 und Tatbestände weitergegeben werden, deren Kenntnis für die Aufgabenerfüllung der anderen Verwaltungsstelle erforderlich ist. *
 2a
-Der Vorbehalt in Absatz 2 über Auskünfte von Behörden gilt auch für Gemeindebehörden, die gemäss Artikel 29 Absatz 1 der Kantonsverfassung die
-zuständigen Behörden des Kantons in der Wahrnehmung der öffentlichen
-Sozialhilfe zu unterstützen haben sowie für die kantonalen Steuerbehörden
-in Bezug auf die zentral verwalteten, von den Gemeindebehörden bezogenen Personendaten. *
+Der Vorbehalt in Absatz 2 über Auskünfte von Behörden gilt auch für
+Gemeindebehörden, die gemäss Artikel 29 Absatz 1 der Kantonsverfassung
+die zuständigen Behörden des Kantons in der Wahrnehmung der öffentlichen Sozialhilfe zu unterstützen haben sowie für die kantonalen Steuerbehörden in Bezug auf die zentral verwalteten, von den Gemeindebehörden
+bezogenen Personendaten. *
 3
 Das zuständige Departement ist in den übrigen Fällen befugt, gegenüber
 in- und ausländischen Gerichts- und Verwaltungsbehörden Auskünfte aus
@@ -336,7 +336,7 @@ Grundsatz
 
 1
 
-Wer für den Lebensunterhalt für sich und für seine Angehörigen mit gleichem Wohnsitz nicht oder nicht mehr hinreichend und rechtzeitig aufkommen kann, hat Anspruch auf wirtschaftliche Hilfe.
+Wer für den Lebensunterhalt für sich und für seine Angehörigen mit glei chem Wohnsitz nicht oder nicht mehr hinreichend und rechtzeitig aufkommen kann, hat Anspruch auf wirtschaftliche Hilfe.
 2
 Sie ist individuell nach den Bedürfnissen des Einzelfalls zu bemessen.
 Art. 23
@@ -602,7 +602,8 @@ Leistungen, Zusammenarbeit *
 Die zuständigen Sozialhilfestellen beraten, begleiten und unterstützen in
 Fragen der Jugend- und Familienhilfe, namentlich auch im Bereich Schulsozialarbeit. *
 2
-Sie arbeiten mit den öffentlichen und privaten Institutionen der Jugendund Familienhilfe und den Schulen zusammen. Der Kanton kann solche gemeinnützigen Organisationen unterstützen. *
+Sie arbeiten mit den öffentlichen und privaten Institutionen der Jugendund Familienhilfe und den Schulen zusammen. Der Kanton kann solche
+gemeinnützigen Organisationen unterstützen. *
 3
 Die zuständigen Sozialhilfestellen sind berechtigt und verpflichtet, bei
 Feststellung von Gefährdungen des Kindswohles bei der zuständigen Amtsstelle Anzeige zu erstatten. *
@@ -700,22 +701,27 @@ Der Regierungsrat wird ermächtigt Leistungsvereinbarungen abzuschliessen.
 2
 Er kann die Voraussetzungen für den Abschluss solcher Verträge regeln
 und namentlich Vorschriften über die Rechnungslegung erlassen.
-
-4.3. Suchthilfe
-Art. 40 *
+Art. 39d * Haftung
 1
 
+Von Kanton oder Gemeinde mit stationärer Betagten- oder Behindertenhilfe beauftragte Organisationen des Privatrechts haften wie das Gemeinwesen. Für jeden Leistungserbringer ist eine Haftung aus rechtmässigem Verhalten (Art. 7 Staatshaftungsgesetz) bei der medizinischen Untersuchung,
+Behandlung und Pflege ausgeschlossen.
+2
+Der Regierungsrat regelt das Verfahren betreffend Haftung von beauftragten Organisationen des Privatrechts.
+12
+
+VIII E/21/3
+4.3. Suchthilfe
+Art. 40 *
+
 Wirtschaftliche Hilfe
+
+1
 
 Der Kanton sorgt für rasche und genügende Sozialhilfe für suchtgefährdete
 und suchtkranke Hilfesuchende und ihre Angehörigen. Er kann mit aussen
 stehenden Beratungsstellen zusammenarbeiten.
-
-12
-
-VIII E/21/3
 2
-
 Der Kanton trägt die Kosten für anerkannte ambulante und stationäre Entzugsbehandlungen, Entzugstherapien und Nachbehandlungen, soweit sie
 von den Suchterkrankten nicht selber getragen werden können.
 Art. 41
@@ -755,8 +761,11 @@ Grundsatz
 Der Kanton ist für die Aufsicht über Alters- und Pflegeheime, über anerkannte Behinderteneinrichtungen, über Heime für Kinder und Jugendliche
 und weitere stationäre Einrichtungen für Erwachsene zuständig.
 2
-Die Aufsicht über Kinder- und Jugendheime richtet sich nach der eidge nössischen Verordnung über die Aufnahme von Kindern zur Pflege und zur
+Die Aufsicht über Kinder- und Jugendheime richtet sich nach der eidgenössischen Verordnung über die Aufnahme von Kindern zur Pflege und zur
 Adoption, der kantonalen Gesundheitsgesetzgebung und Artikel 45.
+13
+
+VIII E/21/3
 Art. 44
 
 Betriebsbewilligung
@@ -770,11 +779,7 @@ Der Regierungsrat regelt das Bewilligungsverfahren.
 3
 Das Departement erteilt und entzieht Betriebsbewilligungen und übt die
 Aufsicht aus, sofern keine andere Stelle dafür zuständig ist.
-13
-
-VIII E/21/3
 4
-
 Die Erteilung der Bewilligung kann mit Auflagen und Weisungen verbunden
 werden.
 Art. 45
@@ -820,8 +825,11 @@ Staatsangehörigen ohne Niederlassungsbewilligung. Vorbehalten bleiben
 die speziellen Bestimmungen des Bundes für die Unterstützung von Asylsuchenden und Flüchtlingen.
 Art. 50 *
 
+14
+
 ……
 
+VIII E/21/3
 Art. 51
 
 Verträge mit stationären Einrichtungen
@@ -834,9 +842,6 @@ Kanton Glarus Wohnsitz haben, abschliessen. Ausserdem kann er Vereinbarungen üb
 Der Regierungsrat kann diese Beitragsgewährungen von Bedingungen und
 Auflagen, wie insbesondere der Einräumung eines angemessenen Mitspracherechts, abhängig machen.
 
-14
-
-VIII E/21/3
 8. Verfahren und Rechtsschutz *
 Art. 52
 
@@ -878,6 +883,9 @@ Inkrafttreten
 
 Dieses Gesetz tritt am 1. Januar 1996 in Kraft.
 
+15
+
+VIII E/21/3
 Art. 56
 
 Aufhebung bisherigen Rechts
@@ -897,13 +905,6 @@ Art. 58 *
 
 ……
 
-1)
-
-GS III B/1/1
-
-15
-
-VIII E/21/3
 Art. 59
 
 Übergangsrecht
@@ -934,13 +935,23 @@ Art. 60 *
 1
 
 Auf den 1. Januar 2008 fallen die Fürsorgevermögen der Fürsorgegemeinden nach Massgabe von Artikel 151 Kantonsverfassung im Sinne einer Universalrechtsnachfolge an den Kanton. Für die Überschreibung von Grundstücken im Grundbuch werden lediglich Schreibgebühren erhoben. Der Regierungsrat regelt die Einzelheiten.
+
+1)
+
+16
+
+GS III B/1/1
+
+VIII E/21/3
 2
+
 Der Kanton tritt auf den 1. Januar 2008 anstelle der Fürsorgegemeinden in
 alle Rechte und Pflichten ein, soweit diese nicht einem Dritten zustehen
 oder von einem Dritten zu erfüllen sind. Insbesondere bleiben die Verpflichtungen der Orts- und Schulgemeinden aus der gegenseitigen Unterstützungspflicht und aus der Pflicht zur teilweisen Übernahme eines Defizits der
 Fürsorgegemeinde für das Amtsjahr 2007 vorbehalten.
 3
-Die Bestimmungen des Gemeindegesetzes 1) über die Vereinigung von Gemeinden sind sinngemäss anwendbar.
+Die Bestimmungen des Gemeindegesetzes 1) über die Vereinigung von
+Gemeinden sind sinngemäss anwendbar.
 Art. 61 *
 
 ……
@@ -957,13 +968,6 @@ Art. 64 *
 
 ……
 
-1)
-
-16
-
-GS II E/2
-
-VIII E/21/3
 Art. 65 *
 
 Aufgaben und Zuständigkeiten der Ortsgemeinden
@@ -986,6 +990,10 @@ Art. 66 *
 Art. 67 *
 
 ……
+
+1)
+
+GS II E/2
 
 17
 
@@ -2088,6 +2096,16 @@ aufgehoben
 
 SBE XII/4 287
 
+04.05.2014
+
+01.07.2014
+
+Art. 39d
+
+eingefügt
+
+SBE 2014 29
+
 20
 
 VIII E/21/3
@@ -2816,6 +2834,16 @@ eingefügt
 
 SBE XI/5 326
 
+Art. 39d
+
+04.05.2014
+
+01.07.2014
+
+eingefügt
+
+SBE 2014 29
+
 Art. 40
 
 06.05.2007
@@ -2886,16 +2914,6 @@ aufgehoben
 
 SBE X/5 294
 
-Art. 48
-
-06.05.2007
-
-01.01.2008
-
-aufgehoben
-
-SBE X/5 294
-
 22
 
 VIII E/21/3
@@ -2908,6 +2926,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 48
+
+06.05.2007
+
+01.01.2008
+
+aufgehoben
+
+SBE X/5 294
 
 Art. 48 Abs. 2
 
