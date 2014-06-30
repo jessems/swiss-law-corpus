@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Ordinanza del DEFR del 22 settembre 1997 sull'agricoltura biologica"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20140101-it-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20140701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sull’agricoltura biologica
 
 910.181
 
-del 22 settembre 1997 (Stato 1° gennaio 2014)
+del 22 settembre 1997 (Stato 1° luglio 2014)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)1,
 visti gli articoli 11 capoverso 2, 12 capoverso 2, 13 capoverso 3bis, 15 capoverso 2,
@@ -79,13 +79,9 @@ preparati costituiti da microrganismi ed enzimi, utilizzati normalmente nella
 fabbricazione di derrate alimentari; gli enzimi destinati ad essere utilizzati
 come additivi alimentari devono essere inclusi nell’allegato 3 parte A;
 
-c.
-
-prodotti e sostanze di cui all’allegato 3 numero 24 lettere a e d dell’ordinanza del DFI del 23 novembre 200510 sulla caratterizzazione e la pubblicità
-delle derrate alimentari (OCDerr), che all’articolo 6 capoverso 8 lettera a
-OCDerr vengono definiti «aromi naturali», «sostanze aromatiche naturali» o
-«estratti di aromi»;
-
+c.10 prodotti e sostanze di cui all’allegato 3 numero 27 lettere b e c dell’ordinanza del DFI del 23 novembre 200511 sulla caratterizzazione e la pubblicità
+delle derrate alimentari (OCDerr), che all’articolo 6 capoverso 8bis OCDerr
+vengono definiti «sostanze aromatiche naturali» o «preparazioni aromatiche»;
 d.
 
 acqua potabile e sali (con cloruro di sodio o cloruro di potassio come componenti di base), generalmente utilizzati nella trasformazione delle derrate
@@ -117,6 +113,7 @@ un asterisco, non sono considerati ingredienti di origine agricola.
 8
 9
 10
+11
 
 2
 
@@ -126,11 +123,13 @@ Nuovo testo giusta il n. I dell’O del DEFR del 31 ott. 2012, in vigore dal 1°
 (RU 2012 6357).
 Nuovo testo giusta il n. I dell’O del DEFR del 31 ott. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6357).
+Nuovo testo giusta il n. I dell’O del DEFR del 21 mag. 2014, in vigore dal 1° lug. 2014
+(RU 2014 1589).
 RS 817.022.21
 
 Agricoltura biologica. O del DEFR
 
-Art. 3a11
+Art. 3a12
 
 910.181
 
@@ -140,8 +139,8 @@ per la trasformazione di lievito
 
 1 Per la produzione, la preparazione e la formulazione di lievito biologico possono
 
-essere utilizzati:12
-a.13 sostanze di cui all’allegato 3a;
+essere utilizzati:13
+a.14 sostanze di cui all’allegato 3a;
 b.
 
 prodotti e sostanze di cui all’articolo 3 capoverso 1 lettere b e d.
@@ -151,18 +150,18 @@ prodotti e sostanze di cui all’articolo 3 capoverso 1 lettere b e d.
 sato di lievito non biologico nella misura massima del 5 per cento, calcolato in
 sostanza secca, se è provato che l’estratto o l’autolisato di lievito di produzione
 biologica non è disponibile.
-Art. 3b14 Utilizzazione di prodotti e sostanze di cui all’articolo 16j
+Art. 3b15 Utilizzazione di prodotti e sostanze di cui all’articolo 16j
 capoverso 2 lettere b e c dell’ordinanza sull’agricoltura biologica per la
 produzione di vino
 Per la produzione di vino possono essere utilizzati prodotti e sostanze di cui all’allegato 3b parte A.
-Art. 3c15
+Art. 3c16
 
 Pratiche e trattamenti enologici
 
 1 Fatti salvi i capoversi 2–4, pratiche e trattamenti enologici sono ammessi se con-
 
-sentiti secondo l’allegato 1 dell’ordinanza del DFI del 23 novembre 200516 sulle
-bevande alcoliche (OBAlc)17.
+sentiti secondo l’allegato 1 dell’ordinanza del DFI del 23 novembre 200517 sulle
+bevande alcoliche (OBAlc)18.
 2 Il ricorso alle pratiche e ai trattamenti enologici seguenti è permesso soltanto alle
 
 condizioni indicate:
@@ -179,13 +178,13 @@ non può superare 0,2 micrometri.
 3 Il ricorso alle pratiche e ai trattamenti enologici seguenti è vietato:
 
 a.
-11
 12
 13
 14
 15
 16
 17
+18
 
 la concentrazione parziale a freddo di cui all’allegato 1 numero 24 OBAlc;
 Introdotto dal n. I dell’O del DEFR del 18 nov. 2009, in vigore dal 1° gen. 2010
@@ -227,7 +226,7 @@ Elenco di Paesi
 
 I prodotti biologici provenienti dai Paesi elencati nell’allegato 4 con le specificazioni
 necessarie possono essere commercializzati con la designazione prevista per l’agricoltura biologica.
-Art. 4a18
+Art. 4a19
 
 Esigenze specie-specifiche poste alla detenzione biologica
 di animali da reddito
@@ -238,7 +237,7 @@ gica di animali da reddito sono applicabili le disposizioni secondo l’allegato
 2 Le esigenze poste alla corte e all’area con clima esterno nonché altre caratteristiche
 
 relative al ricovero delle varie specie di animali sono contemplate nell’allegato 6.
-Art. 4abis 19
+Art. 4abis 20
 
 Additivi per alimenti per animali, sostanze ausiliarie per la
 trasformazione e metodi di trasformazione vietati
@@ -278,8 +277,8 @@ indispensabili affinché la razione alimentare sia adeguata ai bisogni.
 mediante solventi organici eccettuato l’etanolo, l’indurimento dei
 grassi e la raffinazione mediante trattamento chimico sono vietati.
 
-18
 19
+20
 
 4
 
@@ -290,7 +289,7 @@ Introdotto dal n. I dell’O del DEFR del 31 ott. 2012, in vigore dal 1° gen. 2
 
 Agricoltura biologica. O del DEFR
 
-Art. 4b20
+Art. 4b21
 
 910.181
 
@@ -340,21 +339,21 @@ g.
 
 sale sotto forma di sale marino o salgemma grezzo.
 
-2 Sono fatte salve le disposizioni dell’ordinanza del 26 ottobre 201121 sugli alimenti
+2 Sono fatte salve le disposizioni dell’ordinanza del 26 ottobre 201122 sugli alimenti
 
 per animali.
-Art. 4c22
+Art. 4c23
 
 Prodotti per la pulizia e la disinfezione
 
 I prodotti per la pulizia e la disinfezione secondo l’allegato 8 sono autorizzati nella
 detenzione biologica degli animali da reddito.
-Art. 4d23
+Art. 4d24
 
-20
 21
 22
 23
+24
 
 Introdotto dal n. I dell’O del DEFR del 23 ago. 2000 (RU 2000 2508 ). Nuovo testo giusta
 il n. I dell’O del DEFR del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6357).
@@ -370,7 +369,7 @@ n. I dell’O del DEFR del 27 ott. 2010, con effetto dal 1° gen. 2011 (RU 2010 
 
 Promovimento dell’agricoltura in generale
 
-Sezione 2:24 Esigenze riguardanti l’apicoltura e i prodotti
+Sezione 2:25 Esigenze riguardanti l’apicoltura e i prodotti
 dell’apicoltura
 Art. 5
 
@@ -416,14 +415,14 @@ della presente ordinanza, a condizione che le api regine e gli sciami siano coll
 in alveari con favi o fogli cerei provenienti da unità di produzione biologica. In tal
 caso non si applica il periodo di conversione.
 2bis Per gli esami funzionali di cui all’articolo 4 dell’ordinanza del 14 novembre
-200725 sull’allevamento di animali, le api che non provengono da aziende biologiche
+200726 sull’allevamento di animali, le api che non provengono da aziende biologiche
 possono essere tenute nell’azienda biologica, a condizione che siano collocate in
 alveari con favi o fogli cerei provenienti da unità di produzione biologica. In questo
-caso non vi è un periodo di conversione.26
+caso non vi è un periodo di conversione.27
 
-24
 25
 26
+27
 
 6
 
@@ -441,7 +440,7 @@ Agricoltura biologica. O del DEFR
 
 dopo avere ottenuto a titolo preliminare l’autorizzazione scritta dell’ente di certificazione, ricostituire gli apiari attraverso l’acquisto di colonie provenienti da allevamenti convenzionali, se non sono disponibili colonie che soddisfano le esigenze
 della presente ordinanza; in questo caso va rispettato un periodo di conversione di un
-anno.27
+anno.28
 Art. 9
 
 Ubicazione degli apiari
@@ -476,12 +475,12 @@ dei prodotti ed eventualmente luoghi nei quali si svolgono determinati processi 
 trasformazione e d’imballaggio. Se il DEFR non ha designato alcuna zona o regione
 di cui all’articolo 16h capoverso 3 dell’ordinanza sull’agricoltura biologica,
 l’apicoltore è tenuto a fornire all’ente di certificazione adeguate prove documentali,
-incluse eventuali analisi appropriate, per dimostrare che le aree di bottinaggio accessibili alle sue colonie rispondono ai criteri previsti dalla presente ordinanza.28
+incluse eventuali analisi appropriate, per dimostrare che le aree di bottinaggio accessibili alle sue colonie rispondono ai criteri previsti dalla presente ordinanza.29
 2 L’ente di certificazione deve essere informato degli spostamenti degli apiari entro
 un termine con esso convenuto (p. es., registro delle migrazioni).
 
-27
 28
+29
 
 Nuovo testo giusta il n. I dell’O del DEFR del 10 nov. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4895).
@@ -504,7 +503,7 @@ l’ubicazione degli alveari;
 
 b.
 
-i dati sull’identificazione delle colonie (secondo l’O del 27 giu. 199529 sulle
+i dati sull’identificazione delle colonie (secondo l’O del 27 giu. 199530 sulle
 epizoozie - controllo degli effettivi delle colonie d’api);
 
 c.
@@ -533,7 +532,7 @@ miele biologico, preferibilmente della stessa unità biologica.
 
 certificazione, sciroppo o canditi ottenuti con metodo di produzione biologica in
 luogo del miele biologico, segnatamente quando ciò sia richiesto dalle condizioni
-climatiche che provocano la cristallizzazione del miele (p. es. a seguito della formazione di miele di melicitosio).30
+climatiche che provocano la cristallizzazione del miele (p. es. a seguito della formazione di miele di melicitosio).31
 4 La nutrizione artificiale è autorizzata soltanto tra l’ultima raccolta di miele e i
 
 15 giorni prima dell’inizio del successivo periodo di flusso del nettare o della mielata.
@@ -546,8 +545,8 @@ Profilassi
 
 1 La profilassi nel settore apicolo si basa sui seguenti principi:
 
-29
 30
+31
 
 8
 
@@ -580,7 +579,7 @@ Trattamenti veterinari
 
 1 Colonie ammalate o infestate devono essere trattate immediatamente secondo l’or-
 
-dinanza del 27 giugno 199531 sulle epizoozie. Se necessario, vanno isolate in un
+dinanza del 27 giugno 199532 sulle epizoozie. Se necessario, vanno isolate in un
 apposito apiario.
 2 I medicinali veterinari possono essere utilizzati soltanto se sono stati omologati
 
@@ -620,7 +619,7 @@ dell’apicoltura è vietata.
 
 eccezione la spuntatura delle ali delle api regine per eseguire esami funzionali con-
 
-31
+32
 
 RS 916.401
 
@@ -630,13 +629,13 @@ RS 916.401
 
 Promovimento dell’agricoltura in generale
 
-formemente all’articolo 4 dell’ordinanza del 14 novembre 200732 sull’allevamento
-di animali.33
+formemente all’articolo 4 dell’ordinanza del 14 novembre 200733 sull’allevamento
+di animali.34
 3 La sostituzione della regina attraverso la soppressione della vecchia regina è con-
 
 sentita. La preferenza va data a procedimenti di selezione e di riproduzione naturali.
 Al riguardo, occorre tenere conto dell’istinto sciamatorio. L’uso di api modificate
-geneticamente non è consentito.34
+geneticamente non è consentito.35
 4 La pratica della soppressione della covata maschile è ammessa solo per contenere
 
 l’infestazione da Varroa jacobsoni.
@@ -671,9 +670,9 @@ consentiti soltanto i prodotti elencati nell’allegato 1.
 
 nell’apicoltura sono permesse soltanto le sostanze appropriate elencate nell’allegato 8.
 
-32
 33
 34
+35
 
 10
 
@@ -687,7 +686,7 @@ Agricoltura biologica. O del DEFR
 
 910.181
 
-Sezione 2a:35 Certificato di controllo per le importazioni
+Sezione 2a:36 Certificato di controllo per le importazioni
 Art. 16a
 
 Rilascio del certificato di controllo
@@ -698,7 +697,7 @@ a.
 
 dall’autorità o dall’ente di certificazione di cui all’allegato 4 per importazioni giusta l’articolo 23 dell’ordinanza sull’agricoltura biologica;
 
-b.36 dall’autorità o dall’ente di certificazione dell’esportatore nel Paese d’origine
+b.37 dall’autorità o dall’ente di certificazione dell’esportatore nel Paese d’origine
 per importazioni di cui agli articoli 23a e 24 dell’ordinanza sull’agricoltura
 biologica.
 2 Prima di rilasciare il certificato di controllo l’autorità o l’ente di certificazione
@@ -708,10 +707,10 @@ a.
 
 controlla tutti i documenti di controllo, di trasporto e commerciali del prodotto in questione;
 
-b.37 effettua un controllo fisico dell’invio in questione o deve aver ricevuto una
+b.38 effettua un controllo fisico dell’invio in questione o deve aver ricevuto una
 dichiarazione esplicita dell’esportatore in cui si certifica che l’invio in questione è stato prodotto e preparato conformemente alle disposizioni
 dell’ordinanza sull’agricoltura biologica o del regolamento (CE) n. 834/2007
-del Consiglio del 28 giugno 200738 relativo alla produzione biologica e
+del Consiglio del 28 giugno 200739 relativo alla produzione biologica e
 all’etichettatura dei prodotti biologici e che abroga il regolamento (CEE)
 n. 2092/91.
 3 L’autorità
@@ -719,9 +718,9 @@ n. 2092/91.
 o l’ente di certificazione conferma, mediante la dichiarazione nella
 casella 15 del certificato di controllo, che il prodotto in questione è stato ottenuto
 conformemente alle disposizioni dell’ordinanza sull’agricoltura biologica o del
-regolamento (CE) n. 834/2007.39
+regolamento (CE) n. 834/2007.40
 
-4 ...40
+4 ...41
 
 Art. 16b
 
@@ -729,15 +728,15 @@ Attestazione dell’autorizzazione particolare
 
 1 Per importazioni giusta l’articolo 24 dell’ordinanza sull’agricoltura biologica, la
 
-casella 16 deve essere compilata dall’ente di certificazione dell’importatore.41
+casella 16 deve essere compilata dall’ente di certificazione dell’importatore.42
 
-35
 36
 37
 38
 39
 40
 41
+42
 
 Introdotta dal n. I dell’O del DEFR del 25 nov. 2002, in vigore dal 1° gen. 2003
 (RU 2002 4292).
@@ -802,9 +801,9 @@ Esigenze poste al certificato di controllo
 1 Il certificato di controllo deve corrispondere all’allegato 9 parte A della presente
 
 ordinanza o al modello di cui all’allegato V del regolamento (CE) n. 1235/2008 della
-Commissione dell’8 dicembre 200842 recante modalità di applicazione del regolamento (CE) n. 834/2007 del Consiglio per quanto riguarda il regime di importazione
+Commissione dell’8 dicembre 200843 recante modalità di applicazione del regolamento (CE) n. 834/2007 del Consiglio per quanto riguarda il regime di importazione
 di prodotti biologici dai paesi terzi. Deve essere redatto in tedesco, francese, italiano
-o inglese.43
+o inglese.44
 2 Modifiche successive devono essere certificate dall’autorità o dall’ente di certifica-
 
 zione emittente.
@@ -819,23 +818,23 @@ Esame del certificato di controllo e dell’invio
 
 1 Per ogni invio l’importatore deve presentare il certificato di controllo al suo ente di
 
-certificazione. Quest’ultimo esamina l’invio e compila la casella 17 del certificato di
-controllo.44
+certificazione. L’importatore può commercializzare o preparare l’invio soltanto se
+l’ente di certificazione ha esaminato l’invio e compilato la casella 17 del certificato
+di controllo.45
 2 Al ricevimento dell’invio, il primo destinatario compila la casella 18 del certificato
 
 di controllo per certificare che il ricevimento dell’invio è stato effettuato in conformità dell’allegato 1 numero 8.5 dell’ordinanza sull’agricoltura biologica. Esso
-42
 43
 44
+45
 
 12
 
 GU L 334 del 12.12.2008, pag. 25.
 Nuovo testo giusta il n. I dell’O del DEFR del 1° mag. 2009, in vigore dal 1° lug. 2009
 (RU 2009 2577).
-Nuovo testo giusta l’art. 6 n. 1 dell’O del DEFR del 16 mag. 2007 sul controllo
-dell’importazione e del transito di animali e prodotti animali, in vigore dal
-1° lug. 2007 (RU 2007 2717).
+Nuovo testo giusta il n. I dell’O del DEFR del 21 mag. 2014, in vigore dal 1° lug. 2014
+(RU 2014 1589).
 
 Agricoltura biologica. O del DEFR
 
@@ -843,7 +842,7 @@ Agricoltura biologica. O del DEFR
 
 trasmette quindi l’originale all’importatore che figura nella casella 11 del certificato
 di controllo. L’importatore deve conservare il certificato di controllo per almeno due
-anni.45
+anni.46
 Art. 16e
 
 Preparazione di un invio prima dello sdoganamento
@@ -878,10 +877,10 @@ i rispettivi lotti e sono presentati all’ente di certificazione del destinatar
 
 ficato di controllo per certificare che il ricevimento del lotto è stato effettuato in
 conformità dell’allegato 1 numero 8.5 dell’ordinanza sull’agricoltura biologica. Esso
-deve conservare l’estratto del certificato di controllo per almeno due anni.46
+deve conservare l’estratto del certificato di controllo per almeno due anni.47
 
-45
 46
+47
 
 Nuovo testo giusta il n. I dell’O del DEFR del 25 mag. 2011, in vigore dal 1° lug. 2011
 (RU 2011 2369).
@@ -894,7 +893,7 @@ Nuovo testo giusta il n. I dell’O del DEFR del 25 mag. 2011, in vigore dal 1°
 
 Promovimento dell’agricoltura in generale
 
-Sezione 2b:47
+Sezione 2b:48
 Sistema d’informazione sulle sementi e sul materiale vegetativo di
 moltiplicazione
 Art. 16g
@@ -938,7 +937,7 @@ Informazioni registrate
 
 Ogni registrazione deve contenere almeno le indicazioni seguenti:
 
-47
+48
 
 14
 
@@ -1022,17 +1021,17 @@ d.
 i trattamenti chimici per ragioni di ordine fitosanitario ai sensi dell’articolo 13a capoverso 6 dell’ordinanza del 22 settembre 1997 sull’agricoltura
 biologica.
 
-Sezione 3:48 Disposizioni finali
-Art. 1749
-Art. 1850
+Sezione 3:49 Disposizioni finali
+Art. 1750
+Art. 1851
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1998.
 
-48
 49
 50
+51
 
 Introdotta dal n. I dell’O del DEFR del 7 nov. 2001, in vigore dal 1° gen. 2002
 (RU 2002 228).
@@ -1046,13 +1045,13 @@ Originario art. 5.
 
 Promovimento dell’agricoltura in generale
 
-Disposizioni transitorie della modifica del 2 novembre 200651
+Disposizioni transitorie della modifica del 2 novembre 200652
 I prodotti biologici possono ancora essere prodotti e forniti sino al 31 dicembre 2007
 secondo le vigenti disposizioni dell’allegato 3 parti A e B. Le riserve ancora esistenti
 a tale data possono essere fornite sino al loro esaurimento.
 
-Disposizione transitoria della modifica del 1° dicembre 201152
-Disposizioni transitorie della modifica del 31 ottobre 201253
+Disposizione transitoria della modifica del 1° dicembre 201153
+Disposizioni transitorie della modifica del 31 ottobre 201254
 1 Se per i non ruminanti si devono acquistare alimenti per animali a complemento
 
 della base foraggera dell’azienda e gli alimenti biologici non sono disponibili in
@@ -1069,9 +1068,9 @@ memente al diritto anteriore.
 diritto anteriore possono essere vendute fino ad esaurimento oppure somministrate
 agli animali fino alla scadenza della data di conservazione.
 
-51
 52
 53
+54
 
 16
 
@@ -1084,7 +1083,7 @@ RU 2012 6357
 
 Agricoltura biologica. O del DEFR
 
-Allegato 154
+Allegato 155
 (art. 1 e 16 cpv. 5)
 
 Prodotti fitosanitari autorizzati
@@ -1118,7 +1117,7 @@ modificati): spinosad
 
 2. Preparati contro le malattie fungine (fungicidi)
 
-54
+55
 
 –
 
@@ -1281,10 +1280,10 @@ Laminarina: per attivare le difese naturali delle piante utili.
 
 Promovimento dell’agricoltura in generale
 
-Allegato 255
+Allegato 256
 (art. 2)
 
-Concimi56, preparati e substrati autorizzati
+Concimi57, preparati e substrati autorizzati
 Concimi e preparati possono essere designati come bio-dinamici se sono stati fabbricati secondo le direttive dell’agricoltura bio-dinamica.
 Designazione
 
@@ -1323,9 +1322,9 @@ Carbonato di calcio di origine naturale
 (p. es. creta, marna, calcare macinato,
 alghe calcaree, creta fosfatica ecc.)
 
-55
-
 56
+
+57
 
 20
 
@@ -1579,14 +1578,14 @@ acqua
 
 Agricoltura biologica. O del DEFR
 
-Allegato 357
+Allegato 358
 (art. 3)
 
 Prodotti e sostanze utilizzati per la produzione
 di derrate alimentari trasformate
 Parte A:
 Additivi alimentari ammessi, compresi i supporti
-Tutti gli additivi sottostanno alle limitazioni d’uso secondo l’ordinanza del 22 giugno 200758 sugli additivi.
+Tutti gli additivi sottostanno alle limitazioni d’uso secondo l’ordinanza del 22 giugno 200759 sugli additivi.
 Codice
 
 Denominazione
@@ -1651,9 +1650,9 @@ Ammesso
 
 E 153
 
-57
-
 58
+
+59
 
 Metabisolfito di potassio
 
@@ -2006,7 +2005,7 @@ di origine animale
 
 Acqua potabile ai sensi
 dell’ordinanza del DFI del
-23 novembre 200559
+23 novembre 200560
 concernente l’acqua potabile, l’acqua sorgiva e l’acqua
 minerale
 Ammesso soltanto come
@@ -2049,7 +2048,7 @@ Non ammesso
 Acido solforico
 Acido cloridrico
 
-59
+60
 
 28
 
@@ -2238,7 +2237,7 @@ Etichettatura delle forme di formaggio
 
 Coloranti naturali secondo l’articolo 75
 dell’ordinanza del DFI del 23 novembre
-200560 sulle derrate alimentari di origine animale
+200561 sulle derrate alimentari di origine animale
 
 Colorazione dei gusci delle uova
 
@@ -2273,7 +2272,7 @@ Ribes rosso essiccato (Ribes rubrum L.)
 1.2. Spezie ed erbe aromatiche commestibili
 Pepe del Perù (Schinus molle L.)
 Semi di rafano (Armoracia rusticana)
-60
+61
 
 30
 
@@ -2322,7 +2321,7 @@ Budella
 
 Promovimento dell’agricoltura in generale
 
-Allegato 3a61
+Allegato 3a62
 (art. 3a)
 
 Sostanze utilizzabili per la produzione di lievito e
@@ -2339,7 +2338,7 @@ Fecola di patate
 Carbonati di sodio
 Oli vegetali
 
-61
+62
 
 32
 
@@ -2383,14 +2382,14 @@ Introdotto dal n. III cpv. 3 dell’O del DEFR del 31 ott. 2012, in vigore dal 1
 
 Agricoltura biologica. O del DEFR
 
-Allegato 3b62
+Allegato 3b63
 (art. 3b)
 
 Prodotti e sostanze nonché pratiche e trattamenti
 per la produzione di vino
 Parte A:
 Prodotti e sostanze ammessi
-1. Prodotti e sostanze consentiti secondo l’allegato 1 OBAlc63
+1. Prodotti e sostanze consentiti secondo l’allegato 1 OBAlc64
 Tipo di trattamento ai
 sensi dell’allegato 1
 OBAlc
@@ -2452,8 +2451,8 @@ N. 27:
 Condizioni per l’uso
 
 * Ottenuto da materie prime biologiche, se disponibili
-62
 63
+64
 
 Introdotto dal n. III cpv. 3 dell’O del DEFR del 31 ott. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6357).
@@ -2466,7 +2465,7 @@ RS 817.022.110
 Promovimento dell’agricoltura in generale
 
 2. Additivi ammessi ai sensi dell’allegato 7 parte D numero 35 dell’ordinanza
-del 22 giugno 200764 sugli additivi
+del 22 giugno 200765 sugli additivi
 Codice
 
 Denominazione
@@ -2509,7 +2508,7 @@ dal 1° gennaio 2013 è ridotto di 30 mg/l.
 Parte B:
 Pratiche e trattamenti ammessi
 
-64
+65
 
 34
 
@@ -2519,7 +2518,7 @@ RS 817.022.31
 
 Agricoltura biologica. O del DEFR
 
-Allegato 465
+Allegato 466
 (art. 4 e 16a cpv. 1 lett. a)
 
 Elenco dei Paesi
@@ -2605,7 +2604,7 @@ www.foodsafety.com.ar
 www.argencert.com
 
 AR-BIO-003
-65
+66
 
 www.letis.com.ar
 
@@ -3476,8 +3475,8 @@ dalla Svizzera;
 
 b.
 
-da un Paese terzo riconosciuto in virtù degli articoli 33 paragrafo 2, 38 lettera d e 40 del regolamento (CE) n. 834/200766 in combinato disposto con
-l’allegato III del regolamento (CE) n. 1235/200867, a condizione che il riconoscimento valga per il pertinente prodotto;
+da un Paese terzo riconosciuto in virtù degli articoli 33 paragrafo 2, 38 lettera d e 40 del regolamento (CE) n. 834/200767 in combinato disposto con
+l’allegato III del regolamento (CE) n. 1235/200868, a condizione che il riconoscimento valga per il pertinente prodotto;
 
 c.
 
@@ -3493,13 +3492,13 @@ da un Paese terzo, se un Paese membro dell’UE ha autorizzato la commercializza
 
 3. Norme di produzione:
 Regolamento (CE) n. 834/2007 del Consiglio del 28 giugno 2007
-66
+67
 
 Regolamento (CE) n. 834/2007 del Consiglio del 28 giu. 2007 relativo alla produzione
 biologica e all’etichettatura dei prodotti biologici e che abroga il regolamento (CEE)
 n. 2092/91, GU L 189 del 20 lug. 2007 pag. 1; modificato da ultimo dal regolamento (CE)
 n. 967/2008 del Consiglio del 29 set. 2008, GU L 264 del 3 ott. 2008, pag. 1.
-67 Regolamento (CE) n.1235/2008 della Commissione dell’8 dic. 2008 recante modalità di
+68 Regolamento (CE) n.1235/2008 della Commissione dell’8 dic. 2008 recante modalità di
 applicazione del regolamento n. 834/2007 del Consiglio per quanto riguarda il regime di
 importazione di prodotti biologici dai paesi terzi, GU L 334 del 12 dic. 2008, pag. 25.
 
@@ -3617,13 +3616,13 @@ www.suoloesalute.it
 
 Promovimento dell’agricoltura in generale
 
-Allegato 568
+Allegato 569
 (art. 4a cpv. 1)
 
 Esigenze specie-specifiche poste alla detenzione degli animali
 da reddito
 Devono essere soddisfatte le esigenze previste dal programma URA dell’ordinanza
-del 25 giugno 200869 sui programmi etologici. Per i caprini e gli ovini che non
+del 25 giugno 200870 sui programmi etologici. Per i caprini e gli ovini che non
 rientrano nella definizione dell’articolo 2 lettere c e d dell’ordinanza del 25 giugno
 2008 sui programmi etologici, le esigenze si applicano per analogia.
 
@@ -3668,7 +3667,7 @@ batterie «flat decks» o in gabbie apposite. Gli spazi riservati al movimento
 devono permettere le deiezioni per consentire agli animali di grufolare. Per
 grufolare possono essere usati diversi materiali.
 
-68
+69
 
 Introdotto dal n. II dell’O del DEFR del 23 ago. 2000 (RU 2000 2508). Aggiornato dal
 n. II cpv. 1 dell’O del DEFR del 9 nov. 2005 (RU 2005 5531), dal n. I dell’O del DEFR
@@ -3677,7 +3676,7 @@ del 26 mag. 2008 (RU 2008 2907) e dal n. I cpv. 1 dell’O del DEFR del 12 nov. 
 2013 (RU 2012 6357).
 RS 910.132.4
 
-69
+70
 
 48
 
@@ -3808,13 +3807,13 @@ o di prodotti da essi derivati né contenere siffatti prodotti.
 
 Agricoltura biologica. O del DEFR
 
-Allegato 670
+Allegato 671
 (art. 4a cpv. 2)
 
 Esigenze poste alla corte e all’area con clima esterno
 1. Corte per animali delle specie bovina, ovina e caprina
 (produzione di latte e di carne)
-Devono essere soddisfatte le esigenze di cui all’allegato 5 numeri 3, 4 e 5 dell’ordinanza del 25 giugno 200871 sui programmi etologici. Per i caprini e gli ovini che non
+Devono essere soddisfatte le esigenze di cui all’allegato 5 numeri 3, 4 e 5 dell’ordinanza del 25 giugno 200872 sui programmi etologici. Per i caprini e gli ovini che non
 rientrano nella definizione dell’articolo 2 lettere c e d dell’ordinanza del 25 giugno
 2008 sui programmi etologici, le esigenze si applicano per analogia.
 2. Superficie totale per animali della specie suina
@@ -3849,9 +3848,9 @@ Suinetti svezzati
 Devono essere soddisfatte le esigenze di cui all’allegato 2 dell’ordinanza del
 25 giugno 2008 sui programmi etologici.
 
-70
-
 71
+
+72
 
 Introdotto dal n. II dell’O del DEFR del 23 ago. 2000 (RU 2000 2508). Nuovo testo
 giusta n. I 2 dell’O del DEFR del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008
@@ -3864,7 +3863,7 @@ RS 910.132.4
 
 Promovimento dell’agricoltura in generale
 
-Allegato 772
+Allegato 773
 (art. 4b)
 
 Materie prime e additivi per alimenti per animali
@@ -3951,7 +3950,7 @@ Cloruro di potassio
 Prodotti e sottoprodotti della fermentazione di microorganismi le cui cellule sono
 state inattivate o uccise:
 
-72
+73
 
 52
 
@@ -3972,9 +3971,9 @@ Agricoltura biologica. O del DEFR
 
 Parte B
 Additivi per alimenti per animali
-Tutti gli additivi sottostanno ai requisiti posti dall’ordinanza del 26 ottobre 201173
+Tutti gli additivi sottostanno ai requisiti posti dall’ordinanza del 26 ottobre 201174
 sugli alimenti per animali. Le categorie e i gruppi funzionali corrispondono a quelli
-di cui agli allegati 2 e 6.1 dell’ordinanza del 26 ottobre 201174 sul libro dei prodotti
+di cui agli allegati 2 e 6.1 dell’ordinanza del 26 ottobre 201175 sul libro dei prodotti
 destinati all’alimentazione animale.
 Categoria 1: Additivi tecnologici
 Gruppo funzionale: a) conservanti
@@ -4070,8 +4069,8 @@ Bentonite-montmorillonite
 Argille caolinitiche esenti da
 amianto
 
-73
 74
+75
 
 RS 916.307
 RS 916.307.1
@@ -4298,7 +4297,7 @@ Descrizione e condizioni per l’uso
 Agricoltura biologica. O del DEFR
 
 910.181
-Allegato 875
+Allegato 876
 (art. 4c)
 
 Prodotti per la pulizia e la disinfezione dei locali di stabulazione e
@@ -4372,8 +4371,8 @@ calce.
 
 2. Sono autorizzati inoltre
 
-75
 76
+77
 
 –
 
@@ -4381,7 +4380,7 @@ prodotti a base di iodio per la disinfezione dei capezzoli;
 
 –
 
-prodotti per la pulizia e la disinfezione di utensili per la mungitura autorizzati in base all’elenco dei prodotti biocidi per pulire e disinfettare le mungitrici meccaniche76.
+prodotti per la pulizia e la disinfezione di utensili per la mungitura autorizzati in base all’elenco dei prodotti biocidi per pulire e disinfettare le mungitrici meccaniche77.
 Introdotto dal n. II dell’O del DEFR del 23 ago. 2000 (RU 2000 2508). Aggiornato dal
 n. II cpv. 1 dell’O del DEFR del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5863).
 L’elenco dei principi attivi notificati è ottenibile contro pagamento presso l’Organo di
@@ -4394,7 +4393,7 @@ all’indirizzo Internet www.cheminfo.ch
 
 Promovimento dell’agricoltura in generale
 
-Allegato 977
+Allegato 978
 (art. 16b cpv. 1 e 16e)
 
 Parte A: Certificato di controllo per l’importazione di prodotti
@@ -4442,7 +4441,7 @@ commerciale del prodotto
 
 13. Voce di tariffa
 
-77
+78
 
 58
 
@@ -4464,7 +4463,7 @@ Agricoltura biologica. O del DEFR
 
 15. Dichiarazione dell’ente o dell’autorità di cui alla casella 1
 Si certifica che i prodotti indicati nella casella 12 sono stati ottenuti conformemente alle
-disposizioni dell’ordinanza sull’agricoltura biologica o del regolamento (CE) n. 834/200778.
+disposizioni dell’ordinanza sull’agricoltura biologica o del regolamento (CE) n. 834/200779.
 Data:
 Nome e firma del responsabile
 Timbro dell’ente o dell’autorità emittente
@@ -4493,7 +4492,7 @@ Data
 
 Nome e firma del responsabile
 
-78
+79
 
 R (CE) n. 834/2007 del Consiglio del 28 giu. 2007 relativo alla produzione biologica e
 all’etichettatura dei prodotti biologici e che abroga il regolamento (CEE) n. 2092/91,
@@ -4587,13 +4586,13 @@ Nome e firma del responsabile
 
 Promovimento dell’agricoltura in generale
 
-Allegato 1079
+Allegato 1080
 (art. 16i)
 
 Elenco delle sementi disponibili in quantità sufficiente
 Nessuna registrazione per il momento
 
-79
+80
 
 62
 
@@ -4603,10 +4602,10 @@ Introdotto dal n. II cpv. 3 dell’O del DEFR del 26 nov. 2003, in vigore dal 1�
 Agricoltura biologica. O del DEFR
 
 910.181
-Allegato 1180
+Allegato 1181
 (art. 4d)
 
-80
+81
 
 Introdotto dal n. II cpv. 3 dell’O del DEFR del 18 nov. 2009 (RU 2009 6337). Abrogato
 dal n. II cpv. 2 dell’O del 27 ott. 2010, con effetto dal 1° gen. 2011 (RU 2010 5863).
