@@ -1,386 +1,411 @@
 ---
 jurisdiction: "BL"
 number: "170.111"
-title: "Reglement über die Justizverwaltung"
+title: "Reglement über die Gerichtsverwaltung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/11531/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/188780/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2988"
 format: "pdf"
 ---
 
-Erlasstitel
-
-Reglement
-über die Justizverwaltung
-
 1
 
-SGS-Nr.
-
 170.111
 
-GS-Nr.
+Reglement über die Gerichtsverwaltung
+Vom 26. Mai 2014 (Stand 1. Juli 2014)
 
-37.0542
+Die Gerichtskonferenz,
+gestützt auf § 11 Abs. 2 Bst. a des Gesetzes über die Gerichtsorganisation
+(Gerichtsorganisationsgesetz, GOG) vom 22. Februar 20011),
+beschliesst:
 
-Reglement
-über die Justizverwaltung
-
-Erlass-Datum
-
-2. Mai 2011
-
-In Kraft seit
-
-1. Januar 2011 (rw)
-
-Inkrafttreten der
-letzten Änderung
-
---
-
-170.111
-
-Vom 2. Mai 2011
-
-GS 37.0542
-> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
-Die Geschäftsleitung des Kantonsgerichts, gestützt auf § 12 Absatz 3 Buchstabe
-h des Gerichtsorganisationsgesetzes vom 22. Februar 2001 1 , beschliesst:
-A.
-
-Allgemeines
-
-§1
+1 Allgemeines
+§ 1
 Grundsatz
-Die Verwaltung der Justiz wird von der Geschäftsleitung des Kantonsgerichts
-(kurz Geschäftsleitung), der Justizverwaltung sowie von den einzelnen Gerichten
-bzw. Abteilungen wahrgenommen.
-§2
+1
+Die Justizverwaltung wird von der Gerichtskonferenz, der Geschäftsleitung
+der Gerichte (kurz Geschäftsleitung), der zentralen Gerichtsverwaltung sowie
+den einzelnen Gerichten bzw. Abteilungen wahrgenommen.
+§ 2
 Inhalt
-Dieses Reglement regelt die Zuständigkeiten und Aufgaben der mit der Justizverwaltung betrauten Organe.
-§3
+1
+Dieses Reglement regelt die Zuständigkeiten und Aufgaben der mit der Justizverwaltung und der Gerichtsleitung betrauten Organe.
+§ 3
 Richterliche Unabhängigkeit
-Die mit der Justizverwaltung betrauten Organe beachten bei ihrer Tätigkeit den
-Grundsatz der richterlichen Unabhängigkeit.
-§4
+1
+Die mit der Justizverwaltung und der Gerichtsleitung betrauten Organe beachten bei ihrer Tätigkeit den Grundsatz der richterlichen Unabhängigkeit.
+§ 4
 Abgrenzung und Definitionen
-Die Geschäftsleitung und die Leitung Justizverwaltung besorgen die zentrale
-Justizverwaltung; die einzelnen Gerichte bzw. Abteilungen nehmen die in ihrem
-Bereich anfallende dezentrale Justizverwaltung gemäss diesem Reglement wahr.
-2
-In diesem Reglement ist mit dem Begriff "Justizverwaltung" die zentrale Justizverwaltung als Organisationseinheit gemeint.
-3
-Mit "Gericht" sind die einzelnen betroffenen Gerichte bzw. Abteilungen gemeint.
-Zeichnungsberechtigt ist das jeweilige für die administrativen Belange zuständige
-Jahres-, Abteilungs- oder geschäftsführende Präsidium.
-
 1
+Die Geschäftsleitung und die Gerichtsverwaltung besorgen die zentrale Justizverwaltung; die einzelnen Gerichte bzw. Abteilungen nehmen die in ihrem
+Bereich anfallende dezentrale Justizverwaltung gemäss diesem Reglement
+wahr.
+2
+Mit «Gericht» sind die einzelnen betroffenen Gerichte bzw. Abteilungen
+gemeint. Zeichnungsberechtigt ist das jeweilige für die administrativen Belange
+zuständige Jahres-, Abteilungs- oder geschäftsführende Präsidium.
+3
+Zeichnungsberechtigt für die administrativen Belange der Gerichtsverwaltung
+ist die Gerichtsverwalterin oder der Gerichtsverwalter.
+1) SGS 170
 
-1
+* Änderungstabellen am Schluss des Erlasses
 
-GS 34.161, SGS 170
-
-87 - 1.9.2011
+GS 2014.061
 
 2
-B.
-
-170.111
-Personalwesen
-
-3
 
 170.111
 
-5
+4
 
-Ein unterschriebenes Originalexemplar wird der Justizverwaltung zugestellt.
-Volontariatsverträge unterschreibt die Leitung Justizverwaltung bzw. die Leitende Gerichtsschreiberin oder der Leitende Gerichtsschreiber des Kantonsgerichts.
+Die Gerichtsverwalterin bzw. der Gerichtsverwalter und die Erste Gerichtsschreiberin bzw. der Erste Gerichtsschreiber vertreten sich gegenseitig.
 
-6
+2 Gerichtskonferenz
+§ 5
 
-§5
+Wahl der Vertretung der nebenamtlichen Mitglieder der Gerichte
+1
+Die Vertretung der nebenamtlichen Mitglieder der Gerichte wird auf dem Zirkulationsweg jeweils mit dem relativen Mehr gewählt. Für die Durchführung der
+Wahlen, die Feststellung des Ergebnisses und den Erlass der entsprechenden
+Verfügungen ist die Gerichtsverwaltung zuständig. Rechtsmittelinstanz ist die
+Abteilung Verfassungs- und Verwaltungsrecht des Kantonsgerichts.
+§ 6
+Wahl der Vertretung der Erstinstanzpräsidien
+1
+Die erstinstanzlichen Gerichtspräsidien entscheiden, wie ihre Delegation in
+die Gerichtskonferenz gewählt wird. Es gilt das relative Mehr.
+
+3 Personalwesen
+§ 7
 Anstellungsbehörde
-Die Geschäftsleitung ist Anstellungsbehörde der Mitarbeitenden des Kantonsgerichts und der erstinstanzlichen Gerichte.
+1
+Die Geschäftsleitung ist Anstellungsbehörde der Mitarbeitenden aller Gerichte.
 2
-Die Geschäftsleitung delegiert in diesem Reglement einzelne Kompetenzen an
-die Gerichte.
+Für die Gerichtspräsidien sowie die nebenamtlichen Gerichtsmitglieder übernimmt die Geschäftsleitung die administrativen Funktionen, welche das Personalrecht den Anstellungsbehörden überträgt (vgl. § 2 Abs. 5 der Verordnung
+zum Personalgesetz1)).
 3
+Einzelne Kompetenzen der Anstellungsbehörde werden mit diesem Reglement an die Gerichte delegiert.
+4
 Vorbehalten bleibt eine weitergehende Delegation von Kompetenzen durch
 Beschluss der Geschäftsleitung.
-
-1
-
-§6
+§ 8
 Bewilligung und Freigabe einer Stelle
-Die Bewilligung und Freigabe einer Stelle erfolgt durch die Geschäftsleitung auf
-Antrag des Gerichts.
-
-§ 10
-Stellenbeschrieb
-Der Stellenbeschrieb wird vom Gericht erstellt.
-§ 11
-Personalakten
 1
-Die Personaldossiers werden durch die Justizverwaltung geführt.
-2
-Sämtliche Personalakten werden dem Gericht in Kopie zugestellt.
+Die Bewilligung und Freigabe einer Stelle erfolgt durch die Geschäftsleitung
+auf Antrag des Gerichts.
+
+1) SGS 150.11
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2014.061
+
 3
-Nach Austritt der Mitarbeitenden sind diese Kopien zu vernichten.
-§ 12
-Auflösung von Arbeitsverhältnissen
-Für die Auflösung des Arbeitsverhältnisses ist die Geschäftsleitung auf Antrag
-des Gerichts zuständig.
-2
-Für die Freistellung während der Kündigungsfrist ist das Gericht zuständig.
 
-1
+170.111
 
-§7
+§ 9
 Stellenausschreibung
-Die Justizverwaltung ist nach Genehmigung durch das jeweilige Gericht zuständig für die Stellenausschreibung.
-§8
+1
+Die Gerichtsverwaltung ist nach Genehmigung durch das jeweilige Gericht
+zuständig für die Stellenausschreibung.
+§ 10
 Anstellungsbedingungen
 1
 Die Geschäftsleitung entscheidet auf Antrag des Gerichts über die Anstellungsbedingungen:
-a. Einreihung in die Lohnklasse und Erfahrungsstufe
-b. Persönliche Zulage
-c. Funktionszulage
-d. Erfahrungsstufen-Beschleunigung bzw. -Verlangsamung
-e. Beförderung
+a.
+Einreihung in die Lohnklasse und Erfahrungsstufe;
+b.
+persönliche Zulage;
+c.
+Funktionszulage;
+d.
+Erfahrungsstufenbeschleunigung bzw. -verlangsamung;
+e.
+Beförderung.
 2
-
-Vom Antrag wird nur in zwingenden Fällen (beispielsweise bei Verstössen
-gegen das Einreihungskonzept oder gegen W eisungen) und nach Rücksprache
-mit dem antragstellenden Gericht abgewichen.
-
-§9
+Vom Antrag wird nur in zwingenden Fällen (beispielsweise bei Verstössen gegen das Einreihungskonzept oder gegen Weisungen) und nach Rücksprache
+mit dem antragstellenden Gericht abgewichen. Eine Abweichung ist zu begründen.
+§ 11
 Anstellungsentscheid
-Das Gericht führt die Anstellungsgespräche durch.
+1
+Das Gericht führt die Anstellungsgespräche durch. Es kann den HR-Berater
+oder die HR-Beraterin der Gerichte beiziehen.
 2
 Die Geschäftsleitung stellt auf Antrag des Gerichts die Mitarbeiterin oder den
 Mitarbeiter an.
 3
-Vom Antrag des Gerichts wird nur in zwingenden Fällen und nach Rücksprache
-mit dem Gericht abgewichen.
+Vom Antrag des Gerichts wird nur in zwingenden Fällen und nach Rücksprache mit dem Gericht abgewichen. Eine Abweichung ist zu begründen.
 4
-Die Justizverwaltung erstellt den Arbeitsvertrag in drei Exemplaren und leitet,
-nachdem das Kantonsgerichtspräsidium alle Exemplare unterzeichnet hat, diese
-an das zuständige Gericht zur Unterschrift und zur Einholung der Unterschrift der
-anzustellenden Person weiter.
+Die Gerichtsverwaltung erstellt in Zusammenarbeit mit dem Dienstleistungszentrum (DLZ) Personal den Arbeitsvertrag und leitet die vom Kantonsgerichtspräsidium unterzeichneten Exemplare an das zuständige Gericht zur Unterschrift und zur Einholung der Unterschrift der anzustellenden Person weiter.
+5
+Ein unterschriebenes Originalexemplar wird der Gerichtsverwaltung zugestellt.
+6
+Volontariatsverträge unterschreibt die Leitung Gerichtsverwaltung bzw. die
+Erste Gerichtsschreiberin oder der Erste Gerichtsschreiber.
+§ 12
+Stellenbeschrieb
 1
-
+Der Stellenbeschrieb wird vom Gericht erstellt.
 § 13
-Arbeitszeugnisse
-Arbeitszeugnisse werden vom Gericht erstellt und der Justizverwaltung zur
-Komplettierung des Personaldossiers in Kopie zugestellt.
+Personalakten
+1
+Die Personaldossiers werden durch das DLZ geführt.
+2
+Die Präsidien melden der Gerichtsverwaltung die Vorgesetzten, welche Zugriff auf das elektronische Personaldossier ihrer Mitarbeitenden haben.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2014.061
+
+4
+
+170.111
+
+3
+
+Nach Austritt der Mitarbeitenden sind dezentral vorhandene Ausdrucke und
+Kopien zu vernichten.
 § 14
-Verlängerung der Probezeit
-Zuständig für die Verlängerung der Probezeit ist das Gericht.
+Auflösung von Arbeitsverhältnissen
+1
+Für die Auflösung des Arbeitsverhältnisses ist die Geschäftsleitung auf Antrag
+des Gerichts zuständig. Vom Antrag des Gerichts wird nur in zwingenden Fällen und nach Rücksprache mit dem Gericht abgewichen. Eine Abweichung ist
+zu begründen.
+2
+Für die Freistellung während der Kündigungsfrist ist das Gericht zuständig.
 § 15
-Ansetzung einer Bewährungsfrist
-Das Gericht setzt eine Bewährungsfrist fest.
+Arbeitszeugnisse
+1
+Arbeitszeugnisse werden vom Gericht erstellt und der Gerichtsverwaltung zur
+Komplettierung des Personaldossiers in Kopie zugestellt.
 § 16
-Abmahnung bei einer Pflichtwidrigkeit
-Für die Ansetzung einer Bewährungsfrist ohne vorangegangenes Mitarbeitendengespräch (MAG) gemäss § 13 der Personalverordnung ist das Gericht zuständig.
+Verlängerung der Probezeit
+1
+Für die Verlängerung der Probezeit ist das Gericht zuständig.
 § 17
+Schriftliche Verwarnung
+1
+Für schriftliche Verwarnungen ist das Gericht zuständig.
+§ 18
 Bewilligungen
+1
 Die Geschäftsleitung ist zuständig für die Bewilligung einer Nebenbeschäftigung und der Ausübung eines öffentlichen Amtes bei Präsidien.
 2
-Das Gericht ist zuständig für die Bewilligung einer Nebenbeschäftigung, der
-Ausübung eines öffentlichen Amtes und der Umwandlung des 13. Monatslohnes
-der übrigen Mitarbeitenden.
+Die Umwandlung des 13. Monatslohnes von Präsidien in Urlaub ist der Gerichtsverwaltung mitzuteilen.
 3
-Es meldet die erteilten Bewilligungen der Justizverwaltung.
-
-1
-
-87 - 1.9.2011
-
+Das Gericht ist zuständig für die Bewilligung einer Nebenbeschäftigung, der
+Ausübung eines öffentlichen Amtes und der Umwandlung des 13. Monatslohnes in Urlaub der übrigen Mitarbeitenden.
 4
-
-170.111
-
-5
-
-170.111
-
-§ 18
-Arbeitszeitmodell
-Das Gericht ist zuständig für die W ahl und Ausgestaltung des Arbeitszeitmodells.
-2
-Die Kompetenzen gemäss §§ 12 Absatz 2, 25 Absatz 2 und 32 der Verordnung
-zur Arbeitszeit1 werden an das Gericht delegiert.
-
-§ 23
-Übertrag von Ferien
-1
-Das Gericht entscheidet über die Übertragung von Ferientagen seiner Mitarbeitenden über das erste Quartal des Folgejahres hinaus.
-2
-Die Bewilligung des Ferienübertrags der Mitarbeitenden und der Ferienübertrag
-der Präsidien sind der Justizverwaltung mitzuteilen.
-
+Es meldet die erteilten Bewilligungen der Gerichtsverwaltung.
 § 19
+Arbeitszeitmodell
+1
+Für die Gerichte gilt das Gleitzeitmodell gemäss § 5 der Verordnung zur
+Arbeitszeit.1)
+§ 20
 Zeiterfassung und Absenzenkontrolle
 1
 Alle führen eine Zeiterfassung.
 2
-Die Zeiterfassung der Mitarbeitenden wird nach technischer Vorgabe der
-Justizverwaltung durchgeführt.
+Die Zeiterfassung der Mitarbeitenden wird nach technischer Vorgabe der Gerichtsverwaltung durchgeführt.
+1) SGS 153.11
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2014.061
+
+5
+
+170.111
+
 3
+
 Die Kontrolle der Zeiterfassung erfolgt durch die Vorgesetzten.
-4
 Die Kontrolle der Zeiterfassung der Präsidien erfolgt im Rahmen der Aufsichtstätigkeit durch die Geschäftsleitung.
 5
-Das Gericht ist zuständig für die Führung der Kontrolle der Abwesenheit (Ferien, Fort- und W eiterbildung, Öffentlichkeitsdienst, Krankheit usw.). Stellt die
-Justizverwaltung Unstimmigkeiten fest, so meldet sie diese dem Gericht.
+Das Gericht ist zuständig für die Führung der Kontrolle der Abwesenheit (Ferien, Fort- und Weiterbildung, Öffentlichkeitsdienst, Krankheit usw.). Stellt die
+Gerichtsverwaltung Unstimmigkeiten fest, so meldet sie diese dem Gericht.
 6
-Über Ausnahmen betreffend Absenzen bei höherer Gewalt gemäss § 20 der
-Verordnung zur Arbeitszeit entscheidet das Gericht.
+Über Ausnahmen betreffend Absenzen bei höherer Gewalt gemäss
+§ 20 Abs. 4 der Verordnung zur Arbeitszeit2) entscheidet das Gericht.
+4
 
+§ 21
+Versetzung in den Ruhestand
+1
+Für die Versetzung einer Mitarbeiterin oder eines Mitarbeiters in den Ruhestand ist das Gericht zuständig.
+§ 22
+Verlängerung des Arbeitsverhältnisses
+1
+Für die Verlängerung des Arbeitsverhältnisses bis Ende Kalenderjahr bei Erreichen der Altersgrenze ist das Gericht zuständig.
+§ 23
+Abgangsentschädigung
+1
+Über Abgangsentschädigungen gemäss § 25 des Personalgesetzes 3) entscheidet die Geschäftsleitung auf Antrag des Gerichts. In begründeten Fällen
+kann die Geschäftsleitung vom Antrag abweichen.
 § 24
+Zuteilung der Volontärinnen und Volontäre
+1
+Die Gerichtsverwaltung teilt unter Berücksichtigung der fachspezifischen Bedürfnisse die Volontärinnen und Volontäre den Gerichten zu.
+2
+Diese können Volontärinnen oder Volontäre in begründeten Fällen ablehnen.
+§ 25
+Übertrag von Ferien
+1
+Das Gericht entscheidet über die Übertragung von Ferientagen seiner Mitarbeitenden über das erste Quartal des Folgejahres hinaus.
+2
+Die Bewilligung des Ferienübertrags der Mitarbeitenden und der Ferienübertrag der Präsidien sind der Gerichtsverwaltung mitzuteilen.
+§ 26
 Personalführung
+1
 Für die Personalführung der Mitarbeitenden ist das Gericht zuständig.
 
-1
+2) SGS 153.11
+3) SGS 150
 
-§ 25
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2014.061
+
+6
+
+170.111
+
+§ 27
 Urlaubsbewilligung
+1
 Für die Bewilligung von bezahltem Urlaub gelten die Zuständigkeiten gemäss
-§ 50 Absatz 2 der Personalverordnung1 . Gesuche sind auf dem Dienstweg
-einzureichen.
+§ 50 Abs. 2 der Verordnung zum Personalgesetz 1). Gesuche sind auf dem
+Dienstweg einzureichen.
 2
 Für die Bewilligung von unbezahltem Urlaub ist das Gericht zuständig, soweit
 der unbezahlte Urlaub keine Mehrkosten verursacht.
 3
-Die Bewilligung von unbezahltem Urlaub ist der Justizverwaltung zu melden.
-1
-
-§ 26
+Die Bewilligung von unbezahltem Urlaub ist der Gerichtsverwaltung zu melden.
+§ 28
 Spesen
-Für die Bewilligung von Spesen für die Mitarbeitenden und die nebenamtlichen
-Richterinnen und Richter ist das Gericht zuständig. Stellt die Justizverwaltung
-Unstimmigkeiten fest, so korrigiert sie diese nach Rücksprache mit dem Gericht.
-2
-Für die Zweitunterschrift auf dem Spesenformular ist bei Präsidien ein anderes
-Präsidium bzw. die Leitung Justizverwaltung zuständig.
-
 1
-
-§ 20
-Versetzung in den Ruhestand
-Für die Versetzung einer Mitarbeiterin oder eines Mitarbeiters in den Ruhestand
-ist das Gericht zuständig.
-§ 21
-Verlängerung des Arbeitsverhältnisses
-Für die Verlängerung des Arbeitsverhältnisses bis Ende Kalenderjahr bei Erreichen der Altersgrenze ist das Gericht zuständig.
-§ 21a
-Abgangsentschädigung
-Über Abgangsentschädigungen gemäss § 25 des Personalgesetzes 2 entscheidet die Geschäftsleitung auf Antrag des Gerichts. In begründeten Fällen kann die
-Geschäftsleitung vom Antrag abweichen.
-§ 22
-Zuteilung der Volontärinnen und Volontäre
-1
-Die Justizverwaltung teilt unter Berücksichtigung der fachspezifischen Bedürfnisse die Volontärinnen und Volontäre den Gerichten zu.
+Für die Genehmigung von Spesen ist die bzw. der Vorgesetzte gemäss Spesenworkflow zuständig. Die Präsidien melden der Gerichtsverwaltung die entsprechenden Personen.
 2
-Diese können Volontärinnen oder Volontäre in begründeten Fällen ablehnen.
-
-1
-2
-
-GS 33.1033, SGS 153.11
-GS 32.1008, SGS 150
-
-§ 27
+Für die Genehmigung der Spesen der geschäftsführenden Präsidien und der
+Gerichtsverwalterin bzw. des Gerichtsverwalters ist das Kantonsgerichtspräsidium zuständig.
+§ 29
 Arbeitsunfähigkeit infolge von Krankheit und Unfall
 1
 Die Arztzeugnisse sind beim Gericht einzureichen und von diesem umgehend
-an die Justizverwaltung weiterzuleiten.
+an die Gerichtsverwaltung weiterzuleiten.
 2
 Die Arztzeugnisse werden im Personaldossier abgelegt.
 3
-Das Gericht ist für die Meldung der Arbeitsunfähigkeit an die Justizverwaltung
-verantwortlich.
+Das Gericht ist für die Meldung der Arbeitsunfähigkeit an die Gerichtsverwaltung verantwortlich.
 4
-Für den Einbezug des Vertrauensarztes oder der Vertrauensärztin gemäss § 16
-der Verordnung über die Lohnansprüche der Mitarbeiterinnen und Mitarbeiter bei
-Arbeitsunfähigkeit infolge Krankheit oder Unfalls 2 ist das Gericht zuständig.
-§ 27a
+Für den Einbezug des Vertrauensarztes oder der Vertrauensärztin gemäss
+§ 16 der Verordnung über die Lohnansprüche der Mitarbeiterinnen und Mitarbeiter bei Arbeitsunfähigkeit infolge Krankheit oder Unfalls 2) ist in Zusammenarbeit mit dem HR-Berater oder der HR-Beraterin der Gerichte das Gericht zuständig.
+§ 30
 Militärdienst
-Die EO-Karten sind beim Gericht einzureichen und von diesem umgehend an
-die Justizverwaltung weiterzuleiten.
-2
-Das Gericht ist für die Meldung der Absenz an die Justizverwaltung verantwortlich.
-
 1
-
-1
+Die EO-Formulare sind beim Gericht einzureichen und von diesem umgehend
+an die Gerichtsverwaltung weiterzuleiten.
 2
+Das Gericht ist für die Meldung der Absenz an die Gerichtsverwaltung verantwortlich.
+§ 31
+Kürzung der Lohnzahlung bei Krankheit
+1
+Für die Kürzung der Lohnzahlung bei Krankheit ist die Geschäftsleitung nach
+Rücksprache mit dem Gericht zuständig.
+1) SGS 150.11
+2) SGS 153.12
 
-GS 33.1471, SGS 150.11
-GS 33.1289, SGS 153.12
+* Änderungstabellen am Schluss des Erlasses
 
-87 - 1.9.2011
-
-6
+GS 2014.061
 
 170.111
 
-§ 28
-Kürzung der Lohnzahlung bei Krankheit
-Für die Kürzung der Lohnzahlung bei Krankheit ist die Geschäftsleitung nach
-Rücksprache mit dem Gericht zuständig.
-§ 29
+7
+
+§ 32
 Mitarbeiterinnen- und Mitarbeitergespräche
 1
 Das Gericht ist dafür verantwortlich, dass Mitarbeiterinnen- und Mitarbeitergespräche durchgeführt werden.
 2
-Die ausgefüllten Formulare sind an die Justizverwaltung zur Ablage im Personaldossier weiterzuleiten.
-§ 30
-Leistungsprämie
-Das Gericht kann im Rahmen der bewilligten Tranche Leistungsprämien zusprechen
-§ 31
+Die ausgefüllten Formulare sind an die Gerichtsverwaltung zur Ablage im
+Personaldossier weiterzuleiten.
+§ 33
+Leistungshonorierung
+1
+Die Geschäftsleitung genehmigt einmal jährlich Leistungsprämien auf Antrag
+eines Gerichts.
+2
+Die Mittel für die Spontanprämien werden von der Geschäftsleitung gemäss
+einem Schlüssel transparent zugeteilt.
+§ 34
 Fort- und Weiterbildung
-Es gilt das von der Geschäftsleitung beschlossene Fort- und W eiterbildungskonzept.
-§ 32
+1
+Die Gerichtskonferenz erlässt ein Fort- und Weiterbildungskonzept.
+§ 35
 Beschwerdeweg
-Für Beschwerden gegen Verfügungen der Gerichte und der Geschäftsleitung ist
-gemäss § 71 Absatz 1 Buchstabe b des Personalgesetzes 1 der Ausschuss des
+1
+Für Beschwerden gegen personalrechtliche Verfügungen der Gerichte, der
+Geschäftsleitung und der Gerichtsverwaltung ist gemäss § 71 Abs. 1 Bst. b des
+Personalgesetzes2) die Abteilung Verfassungs- und Verwaltungsrecht des
 Kantonsgerichts zuständig.
 
-C.
+4 Aufsicht
+§ 36
+Zuständigkeit
+1
+Die Geschäftsleitung übt die Aufsicht über die Gerichte aus.
+§ 37
+Ausübung der Aufsichtstätigkeit
+1
+Der Geschäftsleitung stehen insbesondere folgende Instrumente zur Ausübung der Aufsichtstätigkeit zur Verfügung:
+a.
+Inspektion;
+b.
+Behandlung von Aufsichtsbeschwerden;
+c.
+Weisungen über die administrative Geschäftsführung;
+d.
+Amtsbericht mit Statistik.
+§ 38
+Entbindung vom Amtsgeheimnis
+1
+Die Geschäftsleitung ist für die Entbindung vom Amtsgeheimnis zuständig.
+2) SGS 150
 
-Aufsichtstätigkeit der Geschäftsleitung
+* Änderungstabellen am Schluss des Erlasses
 
-7
+GS 2014.061
+
+8
 
 170.111
 
-§ 35
-Entbindung vom Amtsgeheimnis
-1
-Die Geschäftsleitung ist in Anwendung von § 8 Absatz 2 GOG 1 i.V.m. § 12 GOG
-und Artikel 320 Ziffer 2 StGB für die Entbindung vom Amtsgeheimnis zuständig.
 2
-Die Geschäftsleitung ist die vorgesetzte Behörde im Sinne von Artikel 170
-Absätze 2 und 3 der Schweizerischen Strafprozessordnung (StPO).
 
-D.
+Die Geschäftsleitung ist die vorgesetzte Behörde im Sinne von
+Art. 170 Abs. 2 und 3 der Schweizerischen Strafprozessordnung (StPO1)).
 
-Kommunikation
-
-§ 36
+5 Kommunikation
+§ 39
 Justizinterne Kommunikation
 1
-Die Geschäftsleitung informiert die Gerichte regelmässig insbesondere über:
-– Daten der Geschäftsleitungssitzungen
-– Entscheide der Geschäftsleitung mit einer kurzen Begründung
-– Zuständigkeiten innerhalb der Geschäftsleitung
-– geplante Vorhaben
+Die Geschäftsleitung informiert die Gerichte unter anderem mittels Zustellung
+der Auszüge aus den Protokollen der Geschäftsleitungssitzungen regelmässig
+insbesondere über:
+a.
+Daten der Geschäftsleitungssitzungen;
+b.
+Entscheide der Geschäftsleitung mit einer kurzen Begründung;
+c.
+Zuständigkeiten innerhalb der Geschäftsleitung;
+d.
+geplante Vorhaben.
 2
-
 Die Geschäftsleitung begründet Entscheide, die ein Gericht betreffen, diesem
 gegenüber mündlich oder schriftlich. Auf Antrag hin wird ein ablehnender Entscheid schriftlich begründet.
 3
@@ -390,358 +415,377 @@ betreffen, Vernehmlassungen durch.
 Mitteilungen, Anfragen usw. an die Mitarbeitenden sowie an die Richterinnen
 und Richter erfolgen über den Dienstweg bzw. unter Mitteilung an das Gericht.
 5
-Das Gericht ist für die W eiterleitung der Informationen verantwortlich.
-§ 37
+Das Gericht ist für die Weiterleitung der Informationen verantwortlich.
+§ 40
 Externe Kommunikation
+1
 Die Geschäftsleitung vertritt die Gerichte nach aussen.
 2
 Das betroffene Gericht ist vorgängig anzuhören und in geeigneter Form einzubeziehen.
 3
-Soweit ausschliesslich die Rechtsprechung betroffen ist, tritt das Gericht selber
-auf.
-
-1
-
-§ 33
-Zuständigkeit
-Die Geschäftsleitung übt die Aufsicht über die Gerichte aus.
-§ 34
-Ausübung der Aufsichtstätigkeit
-Der Geschäftsleitung stehen insbesondere folgende Instrumente zur Ausübung
-der Aufsichtstätigkeit zur Verfügung:
-a. Inspektion
-b. Behandlung von Aufsichtsbeschwerden
-c. W eisungen über die administrative Geschäftsführung
-d. Amtsbericht mit Statistik
-
-§ 38
+Soweit ausschliesslich die Rechtsprechung betroffen ist, tritt das Gericht selber auf.
+§ 41
 Konferenzen
+1
 Es bestehen folgende Konferenzen:
-a. Justizkonferenz
-b. Konferenz der Erstinstanzpräsidien (KEP)
-§ 39
+a.
+Gerichtskonferenz (gemäss § 10 GOG2));
+b.
+Justizkonferenz (Konferenz aller Gerichtspräsidien);
+c.
+Konferenz der Erstinstanzpräsidien (KEP).
+§ 42
 Justizkonferenz
+1
 Zur Justizkonferenz lädt die Geschäftsleitung alle Präsidien ein.
+1) SR 312.0
+2) SGS 170
 
-1
+* Änderungstabellen am Schluss des Erlasses
 
-1
-
-GS 32.1008, SGS 150
-
-1
-
-GS 34.161, SGS 170
-
-87 - 1.9.2011
-
-8
+GS 2014.061
 
 170.111
 
+9
 2
 
 Die Justizkonferenz dient vor allem der gegenseitigen Information und dem
 Meinungsaustausch.
-§ 40
+§ 43
 Konferenz der Erstinstanzpräsidien (KEP)
 1
 Die KEP konstituiert sich selbst.
 2
-Sie dient vor allem der gegenseitigen Absprache im Interesse der erstinstanzlichen Gerichte.
+Sie dient vor allem der gegenseitigen Absprache im Interesse der erstinstanzlichen Gerichte und nimmt die Wahl der Vertretung der Erstinstanzpräsidien in
+die Gerichtskonferenz und in die Geschäftsleitung vor.
 
-E.
-I.
+6 Finanzwesen
 
-9
+6.1 Budgetierungsprozess
+§ 44
+Budgetrichtlinien
+1
+Die Gerichtsverwaltung erlässt Budgetrichtlinien.
+§ 45
+Budgeteingabe
+1
+Das Gericht reicht sein Budget entsprechend den Budgetrichtlinien ein.
+§ 46
+Budgetbereinigung
+1
+Die Gerichtsverwaltung legt das Budget der Geschäftsleitung und der Gerichtskonferenz vor. Die Gerichtskonferenz verabschiedet das Budget zuhanden des Landrats.
+2
+Budgetkürzungen durch die Geschäftsleitung werden nur nach Rücksprache
+mit dem Gericht durchgeführt.
+§ 47
+Transparenz bezüglich Gesamtbudget
+1
+Das bereinigte Gesamtbudget geht an alle Gerichte zur Kenntnis.
+§ 48
+Kreditzuteilung
+1
+Die Kredite für Spesen, Büromaterial / Literatur, Weiterbildung und Spontanprämien werden gemäss einem von der Geschäftsleitung festgelegten Schlüssel transparent den Gerichten und Abteilungen zugeteilt.
+§ 49
+Nachtragskreditverfahren
+1
+Das Nachtragskreditverfahren wird gemäss den Vorgaben der Finanz- und
+Kirchendirektion durchgeführt.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2014.061
 
 170.111
 
-§ 47
+10
+
+§ 50
 Periodische Überprüfung der Einhaltung des Budgets
 1
-Den Präsidien wird periodisch oder auf W unsch ein Auszug über den aktuellen
-Stand der Konti zugestellt, damit sie die Einhaltung des Budgets bezüglich ihres
-Gerichts bzw. ihrer Abteilung überprüfen können. Alle Präsidien haben zudem im
-zentralen Buchhaltungsprogramm (Infocockpit) das Leserecht auf die ihr Gericht
-betreffenden Daten.
+Den Präsidien wird periodisch oder auf Wunsch ein Auszug über den aktuellen Stand der Konti zugestellt, damit sie die Einhaltung des Budgets bezüglich
+ihres Gerichts bzw. ihrer Abteilung überprüfen können. Alle Präsidien haben
+zudem im zentralen Buchhaltungsprogramm (Infocockpit) das Leserecht auf
+die ihr Gericht betreffenden Daten.
 2
 Sie können weiteren Mitarbeitenden dieses Leserecht erteilen.
 3
-Das Gericht liefert seine Quartalsabschlüsse in der Regel innert 10 Arbeitstagen der Justizverwaltung.
+Das Gericht liefert seine Quartalsabschlüsse in der Regel innert 10 Arbeitstagen der Gerichtsverwaltung.
 
-Finanzwesen
-Budgetierungsprozess
-
-§ 41
-Budgetrichtlinien
-Die Justizverwaltung erlässt Budgetrichtlinien.
-§ 42
-Budgeteingabe
-Das Gericht reicht sein Budget entsprechend den Budgetrichtlinien ein.
-§ 43
-Budgetbereinigung
-1
-Die Justizverwaltung legt das Budget der Geschäftsleitung vor.
-2
-Budgetkürzungen werden nur nach Rücksprache mit dem Gericht durchgeführt.
-§ 44
-Transparenz bezüglich Gesamtbudget
-Das bereinigte Gesamtbudget geht an alle Gerichte zur Kenntnis.
-§ 45
-Tranchenzuteilung
-1
-Bei zentral bei der Justizverwaltung eingestellten Konten (Spesen, Büromaterial
-/ Literatur, W eiterbildung, Spontan- und Leistungsprämien) werden die Tranchen
-transparent den Gerichten und Abteilungen zugeteilt.
-2
-Das Gericht kann Anträge auf Zuteilung einer bestimmten Tranche stellen.
-Tranchenkürzungen werden nur nach Rücksprache mit dem betroffenen Gericht
-vorgenommen.
-3
-Innerhalb der zugeteilten Tranche entscheidet das Gericht selbständig.
-§ 46
-Nachtragskreditverfahren
-Das Nachtragskreditverfahren wird gemäss den Vorgaben der Finanz- und
-Kirchendirektion durchgeführt.
-
-II.
-
-Richtlinien betreffend Kontrollen / Controlling und betreffend
+6.2 Richtlinien betreffend Kontrollen / Controlling und betreffend
 Abschreibungen
-
-§ 48
+§ 51
 Richtlinien betreffend Kontrolle im Finanzbereich
-Die Justizverwaltung erlässt Richtlinien über die periodische Kontrolle der Buchhaltung.
-§ 49
+1
+Die Gerichtsverwaltung erlässt Richtlinien über die periodische Kontrolle der
+Buchhaltung.
+§ 52
 Fachliche Überprüfung und Beratung
-Die Justizverwaltung kann nach Anmeldung jederzeit fachliche Überprüfungen
-der Buchhaltungen durchführen und die Rechnungsführerinnen und -führer
+1
+Die Gerichtsverwaltung kann nach Anmeldung jederzeit fachliche Überprüfungen der Buchhaltungen durchführen und die Rechnungsführerinnen und -führer
 beraten.
-§ 50
+§ 53
 Jahresabschluss und Abschreibungen
-Die Justizverwaltung erlässt W eisungen betreffend Jahresabschluss.
+1
+Die Gerichtsverwaltung erlässt Weisungen betreffend Jahresabschluss.
 2
 Für Abschreibungen von Gebühren usw. gelten die Richtlinien der Finanzkontrolle.
-1
-
-§ 51
+§ 54
 Runder Tisch der Rechnungsführerinnen und -führer
-Die Justizverwaltung kann bei Bedarf die Rechnungsführerinnen und -führer auf
-dem Dienstweg an einen runden Tisch zum Erfahrungsaustausch einladen.
+1
+Die Gerichtsverwaltung kann bei Bedarf die Rechnungsführerinnen und -führer auf dem Dienstweg an einen runden Tisch zum Erfahrungsaustausch einla den.
 2
 Dieses Gremium hat keine Entscheidkompetenz.
 
-1
-
-III.
-
-Berechtigungen / Finanzielle Kompetenzen
-
-§ 52
+6.3 Berechtigungen / Finanzielle Kompetenzen
+§ 55
 Unterschriftenregelung
 1
-Jede Zahlungsanweisung ist von zwei Mitarbeitenden zu unterschreiben.
-2
-Bei Ausgaben ab 2'000 Fr. muss das Präsidium oder dessen Stellvertretung
-unterschreiben.
-87 - 1.9.2011
+Jede Zahlungsanweisung ist von 2 Mitarbeitenden zu unterschreiben.
+* Änderungstabellen am Schluss des Erlasses
 
-10
-3
-
-170.111
-
-Das Gericht kann strengere Regelungen festlegen.
+GS 2014.061
 
 11
 
 170.111
 
-§ 59
-Dolmetscherentschädigung
-Die Geschäftsleitung erlässt eine Weisung über die Rechte und Pflichten von
-Übersetzerinnen und Übersetzer sowie über deren Einsatz.
 2
-Die Entschädigung für die Übersetzerinnen und Übersetzer beträgt in der Regel
-70 Fr. pro Stunde, bei langjähriger Berufserfahrung, abgeschlossenem Hochschulabschluss oder gleichwertiger Ausbildung oder gleichwertiger Qualifikation
-90 Fr. pro Stunde. Die Einzelheiten der Entschädigung regelt die W eisung.
+
+Bei Ausgaben ab CHF 2'000.– muss das Präsidium oder dessen Stellvertretung unterschreiben.
 3
-Die Justizverwaltung erlässt nach Absprache mit den Gerichten Richtlinien
-betreffend Abwicklung der Auszahlung.
-
-1
-
-§ 53
+Das Gericht kann strengere Regelungen festlegen.
+§ 56
 Eröffnung von Bank- oder PC-Konti
 1
-Die Eröffnung von speziellen Konti ist nach Rücksprache mit der Finanzverwaltung über die Justizverwaltung möglich.
+Die Eröffnung von speziellen Konti ist nach Rücksprache mit der Finanzverwaltung über die Gerichtsverwaltung möglich.
 2
 Treuhänderische Konti werden auf Antrag des Gerichts durch das Kantonsgerichtspräsidium eröffnet.
 3
 Diese sind in einem Anhang zur Bilanz aufzuführen.
-§ 54
+§ 57
 Bargeld / Kassen
-Geldbeträge über 20'000 Fr. auf betrieblichen Konti sind vorbehältlich anderer
-Regelungen mit der Finanzverwaltung dieser abzuliefern.
+1
+Geldbeträge über CHF 20'000.– auf betrieblichen Konti sind vorbehältlich
+anderer Regelungen mit der Finanzverwaltung dieser abzuliefern.
 2
-Auszahlungen können durch die Justizverwaltung vorgenommen werden.
+Auszahlungen können durch die Gerichtsverwaltung vorgenommen werden.
 3
 Beschlagnahmtes Bargeld, das aus Beweiszwecken nicht auf ein Konto eingezahlt werden kann, wird in einem Safe aufbewahrt.
-
-1
-
-§ 55
+§ 58
 Verhältnis zur Finanz- und Kirchendirektion
-Die Geschäftsleitung bzw. die Justizverwaltung vertritt die Gerichte gegenüber
-der Finanz- und Kirchendirektion.
+1
+Die Geschäftsleitung bzw. die Gerichtsverwaltung vertritt die Gerichte gegenüber der Finanz- und Kirchendirektion.
 
+6.4 Kontenplan
+§ 59
+Kontenplan
+1
+Es gilt der Kontenplan der Finanzdirektorenkonferenz.
 § 60
-Kosteneinzug
-Die Justizverwaltung führt den Kosteneinzug für das Straf-, Zwangsmassnahmen- und Jugendgericht sowie für die Abteilungen Straf- und Zivilrecht
-des Kantonsgerichts nach Absprache durch.
+Kontenführung
+1
+Es gelten die Fachweisungen der Finanzverwaltung.
 2
-Die Justizverwaltung kann für weitere Gerichte den Kosteneinzug nach Absprache durchführen.
+Die Gerichtsverwaltung bestimmt die Kontenführung nach Anhörung der Gerichte.
+
+6.5 Zahlungsverkehr
+§ 61
+Lohn
+1
+Die Auszahlung des Lohns für die Mitarbeitenden sowie der Vergütungen für
+die Richterinnen und Richter wird durch die Gerichtsverwaltung ausgelöst.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2014.061
+
+12
+
+170.111
+
+2
+
+Die Gerichtsverwaltung erlässt nach Absprache mit den Gerichten und dem
+Personalamt Weisungen betreffend Abwicklung der Auszahlungen an die Richterinnen und Richter.
+§ 62
+Dolmetscherentschädigung
+1
+Es gelten die Verordnung über das Übersetzungswesen 1) und die Verordnung
+über die Vergütung von Mandaten an unselbständig Erwerbende 2) sowie das
+von der Fachgruppe erlassene Reglement zum Übersetzungswesen.
+§ 63
+Kosteneinzug / Rechnungsführung
+1
+Die Gerichtsverwaltung führt den Kosteneinzug für das Straf-, Zwangsmassnahmen- und Jugendgericht sowie für die Abteilungen Straf- und Zivilrecht des
+Kantonsgerichts nach Absprache durch.
+2
+Die Gerichtsverwaltung kann für weitere Gerichte den Kosteneinzug nach Absprache durchführen.
 3
 Sie kann nach Absprache mit den Gerichten die Kreditorenrechnungen verbuchen und auszahlen.
-1
 
-F.
-IV.
-
-Kontenplan
-
-§ 56
-Kontenplan
-Es gilt der Kontenplan der Finanzdirektorenkonferenz.
-
-Kanzleien
-
-§ 61
+7 Kanzleien
+§ 64
 Vereinheitlichung der Dokumente
+1
 Die Geschäftsleitung vereinheitlicht das Erscheinungsbild der Dokumente.
-§ 62
+§ 65
 Runder Tisch der Kanzleichefinnen und -chefs
-Die Justizverwaltung kann bei Bedarf die Kanzleichefinnen und -chefs auf dem
-Dienstweg an einen runden Tisch zum Erfahrungsaustausch einladen.
+1
+Die Gerichtsverwaltung kann bei Bedarf die Kanzleichefinnen und -chefs auf
+dem Dienstweg an einen runden Tisch zum Erfahrungsaustausch einladen.
 2
 Dieses Gremium hat keine Entscheidkompetenz.
 
+8 EDV / Informatik
+§ 66
+Grundsatz und Begriffe
 1
+Die Informatik der Gerichte basiert grundsätzlich auf der IT-Organisation und
+-infrastruktur der kantonalen Verwaltung.
 
-§ 57
-Kontenführung
-Es gelten die Fachweisungen der Finanzverwaltung.
-2
-Die Justizverwaltung bestimmt die Kontenführung nach Anhörung der Gerichte.
+1) SGS 140.61
+2) SGS 153.18
 
-1
+* Änderungstabellen am Schluss des Erlasses
 
-G.
-V.
-
-Zahlungsverkehr
-
-§ 58
-Lohn
-Die Auszahlung des Lohns für die Mitarbeitenden sowie der Vergütungen für
-die Richterinnen und Richter wird durch die Justizverwaltung ausgelöst.
-2
-Die Justizverwaltung erlässt nach Absprache mit den Gerichten Weisungen
-betreffend Abwicklung der Auszahlungen an die Richterinnen und Richter.
-
-1
-
-EDV / Informatik
-
-§ 63
-Amtsinformatik
-Jedes Gericht bestimmt eine Amtsinformatikerin oder einen Amtsinformatiker und
-deren Stellvertretung.
-§ 64
-EDV-Budget
-Das EDV-Budget wird von der Justizverwaltung in Zusammenarbeit mit den
-Amtsinformatikerinnen und Amtsinformatikern erstellt.
-
-1
-
-87 - 1.9.2011
-
-12
-2
-
-170.111
+GS 2014.061
 
 13
 
 170.111
 
-Das Gericht kann direkt Anträge stellen.
+2
 
-I.
-
-§ 65
-EDV-Support
-Der EDV-Support erfolgt immer über die Amtsinformatikerinnen und Amtsinformatiker.
-
-§ 71
-Aufhebung bisherigen Rechts
-Das Reglement vom 29. März 20041 über die Justizverwaltung wird aufgehoben.
-
-§ 66
-Ersatz von defekten EDV-Geräten
-Der Ersatz von defekten EDV-Geräten wird von den Amtsinformatikerinnen und
--informatikern direkt beim Information Center der Sicherheitsdirektion (IC-SID)
-angefordert.
-
-Schlussbestimmungen
-
-§ 72
-Inkrafttreten
-Dieses Reglement tritt rückwirkend per 1. Januar 2011 in Kraft.
-
+Für die Koordination der Kundenanforderungen und deren Vertretung gegenüber den Zentralen Informatikdiensten (ZID) ist die Gerichtsverwaltung unter
+Einbezug der Gerichte verantwortlich (Rolle des Kundenvertreters). Sie ist zuständig für das IT-Budget nach Absprache mit dem jeweils betroffenen Gericht.
+3
+Der IT-Ausschuss der Gerichte unterstützt die Geschäftsleitung und die Gerichtsverwaltung bei der Wahrnehmung ihrer Aufgaben.
 § 67
-EDV-Neuanschaffungen
-Neuanschaffungen sind bei der Justizverwaltung zu beantragen.
+IT-Koordination (Amtsinformatik)
+1
+Jedes Gericht bestimmt eine IT-Koordinatorin oder einen IT-Koordinator (vormals Amtsinformatikerin bzw. Amtsinformatiker) und deren Stellvertretung.
 § 68
+EDV-Budget
+1
+Das EDV-Budget wird von der Gerichtsverwaltung in Zusammenarbeit mit
+den IT-Koordinatorinnen und -Koordinatoren erstellt.
+2
+Das Gericht kann direkt Anträge stellen.
+§ 69
+EDV-Support
+1
+Der EDV-Support erfolgt immer über die IT-Koordinatorin oder den IT-Koordinator.
+§ 70
+Ersatz von defekten EDV-Geräten
+1
+Der Ersatz von defekten EDV-Geräten wird von den IT-Koordinatorinnen und
+-Koordinatoren direkt beim Service Desk der Zentralen Informatikdienste (ZID)
+angefordert.
+§ 71
+EDV-Neuanschaffungen
+1
+Neuanschaffungen sind durch die IT-Koordinatorin oder den IT-Koordinator
+über den zentralen Servicedesk bei der Gerichtsverwaltung zu beantragen.
+§ 72
 Kostenpflichtige juristische Datenbanken
 1
-Kostenpflichtige juristische Datenbanken gehen zu Lasten des Literaturkredits.
-Sie sind der Justizverwaltung zu melden.
+Kostenpflichtige juristische Datenbanken gehen zulasten des Literaturkredits.
+Sie sind der Gerichtsverwaltung zu melden.
 2
-Ihr obliegt die Koordination und Überwachung der verschiedenen Abonnements
-der juristischen Datenbanken.
+Ihr obliegt die Koordination und Überwachung der verschiedenen Abonnements der juristischen Datenbanken.
 
-H.
+* Änderungstabellen am Schluss des Erlasses
 
-Infrastruktur
+GS 2014.061
 
-§ 69
+14
+
+170.111
+
+9 Infrastruktur
+§ 73
 Raum- und Mobiliarbedarf
-Die Geschäftsleitung ist für die mittel- und langfristige Planung der Infrastruktur
-der Justiz zuständig. Die Justizverwaltung erstellt jährlich einen diesbezüglichen
-Bericht.
+1
+Die Geschäftsleitung ist für die mittel- und langfristige Planung der Infrastruktur der Gerichte zuständig. Die Gerichtsverwaltung erstellt jährlich einen diesbezüglichen Bericht.
 2
 Das Gericht meldet seinen Raum- und Mobiliarbedarf mittels Formular des
-Hochbauamtes der Justizverwaltung.
+Hochbauamts der Gerichtsverwaltung.
 3
-Die Justizverwaltung leitet den Antrag an das Hochbauamt weiter.
+Die Gerichtsverwaltung leitet den Antrag an das Hochbauamt weiter.
 4
-Überlasst die Justizverwaltung ein Raum- oder Mobiliargeschäft dem Gericht
-zur direkten Abwicklung, so ist sie über den Abschluss des Geschäfts zu informieren.
-1
-
-§ 70
+Überlasst die Gerichtsverwaltung ein Raum- oder Mobiliargeschäft dem Gericht zur direkten Abwicklung, so ist sie über den Abschluss des Geschäfts zu
+informieren.
+§ 74
 Büromaterial
-Das Gericht entscheidet über die Beschaffung des Büromaterials innerhalb der
-bewilligten Tranchen.
+1
+Das Gericht entscheidet über die Beschaffung des Büromaterials innerhalb
+des bewilligten Kredits.
 2
 Es bezieht das Büromaterial wenn möglich bei der Schul- und Büromaterialverwaltung.
 
+10 Schluss- und Übergangsbestimmungen
+§ 75
+Aufgaben Dienstleistungszentrum (DLZ) Personal
 1
+Bis zur vollständigen Inbetriebnahme des DLZ Personal übernimmt die Gerichtsverwaltung die Aufgaben des DLZ.
 
-1
+* Änderungstabellen am Schluss des Erlasses
 
-GS 35.75, SGS 170.111
+GS 2014.061
 
-87 - 1.9.2011
+170.111
+
+15
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+26.05.2014
+
+01.07.2014
+
+Erlass
+
+Erstfassung
+
+GS 2014.061
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2014.061
+
+170.111
+
+16
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+26.05.2014
+
+01.07.2014
+
+Erstfassung
+
+GS 2014.061
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2014.061
