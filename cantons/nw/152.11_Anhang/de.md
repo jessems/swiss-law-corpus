@@ -3,17 +3,16 @@ jurisdiction: "NW"
 number: "152.11_Anhang"
 title: "Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der Verwaltung (Anhang: Aufgaben und Gliederung der Direktionen)"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/68049/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/68051/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13265"
 format: "pdf"
 ---
 
-152.11_Anhang Aufgaben und gliederung der Direktionen 1
+152.11_Anhang Aufgaben und Gliederung der Direktionen 1
 I.
 
 Staatskanzlei
-
 1 Die Staatskanzlei (STK) ist für folgende Aufgabenbereiche zuständig:
 
 a.
@@ -93,7 +92,7 @@ Datenschutz
 II.
 
 Finanzdirektion
-1 Die Finanzdirektion (FD) ist für folgende Aufgabenbereiche zuständig:
+3 Die Finanzdirektion (FD) ist für folgende Aufgabenbereiche zuständig:
 
 a.
 
@@ -129,9 +128,9 @@ Finanzverwaltung
 
 Finanz- und Rechnungswesen
 
-2.
+2. 10
 
-Voranschlag, Staatsrechnung, Finanzplanung
+Budget, Staatsrechnung, Finanzplanung
 
 3.
 
@@ -215,7 +214,7 @@ Auszubildende
 
 Verwaltungsorganisation mit Führungsstruktur und –instrumenten sowie Organisationsentwicklung
 
-2 Der Finanzdirektion sind zugewiesen:
+4 Der Finanzdirektion sind zugewiesen:
 
 a.
 
@@ -233,27 +232,27 @@ d.
 
 Informatik-Leistungszentrum Obwalden/Nidwalden (ILZ)
 
-e.
+e. 10
 
-Zentralbahn (zb)
+zb Zentralbahn AG (Verwaltungsrat)
 
-f.
-
-Schifffahrtsgesellschaft des Vierwaldstättersees (SGV)
-
-g.
-
-Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA)
-
-h.
+f. 10
 
 Swisslos
+
+g. 10
+
+Vertretung des Kantons in allen übrigen Beteiligungen, soweit diese nicht direkt einer Direktion zugewiesen sind
+
+h. 10
+
+…
 
 III.
 
 Baudirektion
 
-1 Die Baudirektion (BD) ist für folgende Aufgabenbereiche zuständig:
+5 Die Baudirektion (BD) ist für folgende Aufgabenbereiche zuständig:
 
 a.
 
@@ -358,11 +357,11 @@ Natur- und Landschaftsschutz
 Geoinformation
 Fusswege
 
-2 Der Baudirektion sind zugewiesen:
+6 Der Baudirektion sind zugewiesen:
 
-a.
+a. 10
 
-LIS Nidwalden AG
+GIS Daten AG
 
 b.
 
@@ -372,7 +371,7 @@ IV.
 
 Justiz- und Sicherheitsdirektion
 
-1 Die Justiz- und Sicherheitsdirektion (JSD) ist für folgende Aufgabenbereiche zuständig:
+7 Die Justiz- und Sicherheitsdirektion (JSD) ist für folgende Aufgabenbereiche zuständig:
 
 a.
 
@@ -397,9 +396,9 @@ Kommunikation und Öffentlichkeitsarbeit
 
 Controlling
 
-6.
+6. 10
 
-Aussenbeziehungen
+…
 
 7.
 
@@ -428,6 +427,14 @@ Staatshaftung
 13. 7
 
 b.
+
+c.
+
+d.
+
+e.
+
+…
 
 14.
 
@@ -464,19 +471,11 @@ Migration
 
 7. 8
 
-c.
-
-d.
-
-e.
-
-…
-
 Zuständigkeit im Bereich des EG ZGB (mit Ausnahme des Kindes- und Erwachsenenschutzes)
 
-8.
+8. 10
 
-Vollstreckung von Zivilurteilen
+…
 
 9.
 
@@ -573,7 +572,7 @@ Notorganisation, Führungsstab
 
 Nationale Sicherheitskooperation
 
-2 Der Justiz- und Sicherheitsdirektion sind zugewiesen:
+8 Der Justiz- und Sicherheitsdirektion sind zugewiesen:
 
 a.
 
@@ -614,9 +613,9 @@ d.
 
 Staatsanwaltschaft
 
-e.
+e. 10
 
-Verhöramt
+…
 
 f.
 
@@ -626,7 +625,7 @@ V.
 
 Bildungsdirektion
 
-1 Die Bildungsdirektion (BiD) ist für folgende Aufgabenbereiche zuständig:
+9 Die Bildungsdirektion (BiD) ist für folgende Aufgabenbereiche zuständig:
 
 a.
 
@@ -757,7 +756,7 @@ Denkmalpflege
 
 Kulturgüterschutz (ohne Archivbereich)
 
-2 Der Bildungsdirektion sind zugewiesen:
+10 Der Bildungsdirektion sind zugewiesen:
 
 a.
 
@@ -779,7 +778,7 @@ VI.
 
 Landwirtschafts- und Umweltdirektion
 
-1 Die Landwirtschafts- und Umweltdirektion (LUD) ist für folgende Aufgabenbereiche zuständig:
+11 Die Landwirtschafts- und Umweltdirektion (LUD) ist für folgende Aufgabenbereiche zuständig:
 
 a.
 
@@ -957,7 +956,7 @@ Bergregal, Nutzung des Untergrundes
 
 Kantonsgeologie
 
-2 Der Landwirtschafts- und Umweltdirektion sind zugewiesen:
+12 Der Landwirtschafts- und Umweltdirektion sind zugewiesen:
 
 a.
 
@@ -967,7 +966,7 @@ VII.
 
 Gesundheits- und Sozialdirektion
 
-1 Die Gesundheits- und Sozialdirektion (GSD) ist für folgende Aufgabenbereiche zuständig:
+13 Die Gesundheits- und Sozialdirektion (GSD) ist für folgende Aufgabenbereiche zuständig:
 
 a.
 
@@ -1117,7 +1116,7 @@ aufgenommene Personen sowie für anerkannte Flüchtlinge
 
 Rückkehrberatung
 
-2 Der Gesundheits- und Sozialdirektion sind zugewiesen:
+14 Der Gesundheits- und Sozialdirektion sind zugewiesen:
 
 a.
 
@@ -1155,7 +1154,7 @@ VIII.
 
 Volkswirtschaftsdirektion
 
-1 Die Volkswirtschaftsdirektion (VD) ist für folgende Aufgabenbereiche zuständig:
+15 Die Volkswirtschaftsdirektion (VD) ist für folgende Aufgabenbereiche zuständig:
 
 a.
 
@@ -1187,6 +1186,10 @@ Wohnbauförderung
 7. 5
 
 Statistik
+
+8. 10
+
+Aussenbeziehungen
 
 b. 5
 
@@ -1297,7 +1300,7 @@ Regionalpolitik
 
 Tourismus
 
-2 Der Volkswirtschaftsdirektion sind zugewiesen:
+16 Der Volkswirtschaftsdirektion sind zugewiesen:
 
 a.
 
@@ -1306,6 +1309,10 @@ Regionales Arbeitsvermittlungszentrum Obwalden/Nidwalden RAV
 b.
 
 Arbeitslosenkasse Obwalden/Nidwalden
+
+c.
+
+Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA)
 
 Endnoten
 1
@@ -1343,3 +1350,7 @@ Fassung gemäss Regierungsratsbeschluss vom 4. Dezember 2012, A 2012, 1851; in K
 9
 
 Fassung gemäss Regierungsratsbeschluss vom 25. Juni 2013, A 2013, 1122; in Kraft seit 1. Januar 2014
+
+10
+
+Fassung gemäss Regierungsratsbeschluss vom 1. Juli 2014, A 2014, 1283; in Kraft seit 1. Juli 2014
