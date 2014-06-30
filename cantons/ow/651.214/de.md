@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "651.214"
 title: "Schonvorschriften über die Fischerei"
 lang: "de"
-version: "2013-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/651.214/versions/559/show_as_json"
+version: "2014-07-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/651.214/versions/1312/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13334"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Schonvorschriften über die Fischerei
 
-vom 26.11.2012 (Stand 01.01.2013)
+vom 26.11.2012 (Stand 01.07.2014)
 
 Das Volkswirtschaftsdepartement des Kantons Obwalden,
 
@@ -32,8 +32,7 @@ beschliesst:
 - 3. Rötel (Seesaibling, Salvelinus alpinus)
 - 4. Felchen (Coregonus spp.)
 - 5. Zander (Sander lucioperca)
-- 6. Regenbogenforelle (Oncorhynchus mykiss)
-  -  im Lungerersee
+- 6. \* …
 
 <sup>2</sup> Für die einheimischen Krebse (Decapoda) gilt ein uneingeschränktes ganzjähriges Fangverbot.
 
@@ -46,10 +45,9 @@ beschliesst:
 - 1. Forellen (Salmo trutta)
   -  im Sarnersee
   -  im Lungerersee
-  -  in der Sarneraa (Sarnen bis Alpnach, inkl. Wichelsee)
-  -  in der Engelbergeraa (Eugenisee bis Kantonsgrenze NW)
-  -  im Arnibach, Engelberg (Grenzgewässer OW/NW)
-  -  in allen übrigen Gewässern
+  -  im Wichelsee
+  -  in Fliessgewässern
+  -  …
 - 2. Äsche (Thymallus thymallus)
 - 3. Rötel (Seesaibling, Salvelinus alpinus)
 - 4. Felchen (Coregonus spp.)
@@ -67,6 +65,16 @@ beschliesst:
 
 <sup>1</sup> Diese Schonvorschriften treten unter dem Vorbehalt der Genehmigung durch den Bund[^5] am 1. Januar 2013 in Kraft.
 
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2012, 64
+
+Ursprüngliches Inkrafttreten: 1. Januar 2013
+
+geändert durch:
+
+- Nachtrag vom 26. Mai 2014, vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK genehmigt am 18. Juli 2014, in Kraft seit 1. Juli 2014 (OGS 2014, 24)
+
 OGS 2012, 64
 
 # Änderungstabelle - Nach Beschluss
@@ -74,15 +82,27 @@ OGS 2012, 64
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 26.11.2012 | 01.01.2013 | Erlass | Erstfassung | OGS 2012, 64 |
+| 26.05.2014 | 01.07.2014 | Art. 1 Abs. 1, 6. | aufgehoben | OGS 2014, 24 |
+| 26.05.2014 | 01.07.2014 | Art. 2 Abs. 1, 1., b1. | eingefügt | OGS 2014, 24 |
+| 26.05.2014 | 01.07.2014 | Art. 2 Abs. 1, 1., c. | geändert | OGS 2014, 24 |
+| 26.05.2014 | 01.07.2014 | Art. 2 Abs. 1, 1., d. | aufgehoben | OGS 2014, 24 |
+| 26.05.2014 | 01.07.2014 | Art. 2 Abs. 1, 1., e. | aufgehoben | OGS 2014, 24 |
+| 26.05.2014 | 01.07.2014 | Art. 2 Abs. 1, 1., f. | aufgehoben | OGS 2014, 24 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.11.2012 | 01.01.2013 | Erstfassung | OGS 2012, 64 |
+| Art. 1 Abs. 1, 6. | 26.05.2014 | 01.07.2014 | aufgehoben | OGS 2014, 24 |
+| Art. 2 Abs. 1, 1., b1. | 26.05.2014 | 01.07.2014 | eingefügt | OGS 2014, 24 |
+| Art. 2 Abs. 1, 1., c. | 26.05.2014 | 01.07.2014 | geändert | OGS 2014, 24 |
+| Art. 2 Abs. 1, 1., d. | 26.05.2014 | 01.07.2014 | aufgehoben | OGS 2014, 24 |
+| Art. 2 Abs. 1, 1., e. | 26.05.2014 | 01.07.2014 | aufgehoben | OGS 2014, 24 |
+| Art. 2 Abs. 1, 1., f. | 26.05.2014 | 01.07.2014 | aufgehoben | OGS 2014, 24 |
 
 [^1]: GDB 651.21
 [^2]: GDB 651.311; Absatznummer 4 formlos geändert in Absatznummer 3
-[^3]: GDB 651.31
+[^3]: GDB 651.311
 [^4]: OGS 2010, 40
 [^5]: Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK genehmigt am 22. Januar 2013
