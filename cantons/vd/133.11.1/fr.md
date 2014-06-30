@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "133.11.1"
 title: "RÈGLEMENT d'application de la loi du 17 novembre 1975 sur la police cantonale"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/96121/fr"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/96125/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18970"
 format: "pdf"
 ---
 
-Adopté le 30.06.1976, entrée en vigueur le 01.07.1976 - Etat au 01.01.2012 (en vigueur)
+Adopté le 30.06.1976, entrée en vigueur le 01.07.1976 - Etat au 01.07.2014 (en vigueur)
 
 RÈGLEMENT
 d'application de la loi du 17 novembre 1975 sur la police cantonale
@@ -332,7 +332,7 @@ TITRE IV
 USAGE DES ARMES
 
 Art. 23
-Cas de recours aux armes
+Cas de recours aux armes15
 1
 Un recours aux armes proportionné aux circonstances est autorisé comme ultime moyen de contrainte :
 1.
@@ -341,16 +341,25 @@ Un recours aux armes proportionné aux circonstances est autorisé comme ultime 
 
 lorsque la police est attaquée ou menacée d'une attaque imminente ;
 lorsqu'en sa présence un tiers est attaqué ou menacé d'une attaque imminente ;
-pour permettre à la police de s'acquitter de sa mission, notamment:
-a. lorsqu'une personne, ayant commis ou étant fortement soupçonnée d'avoir commis un crime ou un délit
-grave, tente de se soustraire par la fuite à l'arrestation ou à une détention en cours d'exécution ;
+pour permettre à la police de s'acquitter de sa mission, notamment :
+a. lorsqu'une personne, ayant commis ou étant fortement soupçonnée d'avoir commis une infraction grave ou
+ayant agi en étant armée, tente de se soustraire par la fuite à l'arrestation ou à une détention en cours
+d'exécution ;
 b. lorsque la police peut ou doit déduire de renseignements communiqués, ou de ses propres constatations,
-qu'une personne, faisant courir à autrui un danger grave et imminent pour sa vie ou sa santé, tente de se
-soustraire par la fuite à une arrestation ou à une détention en cours d'exécution ;
+qu'une personne, faisant courir un danger grave et imminent pour la vie, l'intégrité corporelle ou la santé
+d'autrui, tente de se soustraire par la fuite à une arrestation ou à une détention en cours d'exécution ;
 c. pour libérer un otage ;
-d. pour empêcher une atteinte criminelle grave et imminente à des installations servant à la collectivité et
-dont la destruction lui causerait un important préjudice.
+d. pour empêcher une atteinte grave et imminente à des installations servant à la collectivité et dont la
+destruction lui causerait un important préjudice.
 
+2
+
+Les aspirants de police ayant satisfait à l'instruction et aux examens de contrôle peuvent, durant leurs stages, faire usage
+de l'arme dans les conditions mentionnées aux chiffres 1 et 2 ci-dessus.
+Art. 23a
+Arme personnelle ou collective15
+1
+L'arme est personnelle ou collective.
 Art. 24
 Sommation préalable; coup de semonce
 1
@@ -372,7 +381,12 @@ Ordre public; devoir de renseigner les supérieurs
 1
 Les fonctionnaires de police sont tenus de renseigner leurs supérieurs sur tout ce qui peut intéresser l'ordre public et de les
 prévenir immédiatement dans les cas graves ou s'il y a urgence.
+
+Police
+
 2
+
+133.11.1
 
 Le même devoir incombe aux autres membres du personnel de la police cantonale.
 
@@ -381,11 +395,6 @@ Fonctionnaire de police victime ou auteur d'une infraction
 1
 Le commandant de la police cantonale est avisé dès que possible lorsqu'un fonctionnaire de police est victime, dans
 l'exercice de ses fonctions, de violences ou d'une autre infraction.
-
-Police
-
-133.11.1
-
 2
 
 Il en est de même lorsqu'un fonctionnaire de police commet un acte pouvant donner lieu à enquête pénale, que ce soit à
@@ -469,6 +478,10 @@ Les programmes des tirs sont soumis par les chefs de corps à l'approbation du c
 
 L'article 34 alinéas 4 et 5 est applicable.
 
+133.11.1
+
+R. d'applic. LPol
+
 Art. 36
 Evaluations 11
 1
@@ -477,11 +490,6 @@ Les fonctionnaires de police sont soumis à des évaluations personnelles pério
 
 La procédure de l'entretien d'appréciation est réglée par l'article 36 de la loi sur le personnel de l'Etat de Vaud Aainsi que
 par les dispositions réglementaires prévues.
-
-133.11.1
-
-R. d'applic. LPol
-
 3
 
 …
@@ -574,16 +582,16 @@ Caporal
 10 ans de service
 Sergent
 15 ans de service
-Art. 42
-Heures supplémentaires 3, 11
-1
-Les heures supplémentaires sont limitées. En cas de dépassements chroniques, des engagements sont effectués,
-notamment si une diminution des heures supplémentaires ne peut intervenir dans le délai d'une année.
 
 133.11.1
 
 Police
 
+Art. 42
+Heures supplémentaires 3, 11
+1
+Les heures supplémentaires sont limitées. En cas de dépassements chroniques, des engagements sont effectués,
+notamment si une diminution des heures supplémentaires ne peut intervenir dans le délai d'une année.
 Art. 43
 Obligation de s'assurer 5, 10, 11
 1
@@ -597,11 +605,11 @@ Art. 45 5
 
 …
 
-5
+Art. 46 5
 
 …
 
-Art. 47 5
+5
 
 …
 
@@ -609,19 +617,17 @@ Art. 48 5
 
 …
 
-Art. 49
+Art. 49 5
+
+…
 
 5
 
 …
+
+Art. 47
 
 Art. 50
-
-5
-
-…
-
-Art. 46
 
 Art. 51
 Frais funéraires
@@ -678,6 +684,10 @@ officiers dans l'armée.
 
 En cas de nécessité, le chef du département peut décider d'engager un deuxième officier choisi en dehors du corps.
 
+133.11.1
+
+R. d'applic. LPol
+
 Art. 64
 Affectation et mutations
 1
@@ -685,10 +695,6 @@ Le commandant de la gendarmerie décide de l'affectation des nouveaux gendarmes 
 2
 
 Il décide de même des mutations.
-
-133.11.1
-
-R. d'applic. LPol
 
 3
 
@@ -869,7 +875,7 @@ entrera en vigueur le 1er juillet 1976.
 A la même date que le présent règlement entrera en vigueur la loi du 17 novembre 1975 sur la police cantonale.
 
 en vigueur
-Etat au 01.01.2012
+Etat au 01.07.2014
 
 Tableau des modifications ( RLPol )
 
