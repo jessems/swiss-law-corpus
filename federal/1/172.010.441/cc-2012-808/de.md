@@ -4,8 +4,8 @@ sr: "172.010.441"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/808"
 title: "Verordnung vom 30. November 2012 über die elektronische Geschäftsverwaltung in der Bundesverwaltung (GEVER-Verordnung)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/808/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-808-20130101-de-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/808/20140701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-808-20140701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ in der Bundesverwaltung
 172.010.441
 
 (GEVER-Verordnung)
-vom 30. November 2012 (Stand am 1. Januar 2013)
+vom 30. November 2012 (Stand am 1. Juli 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 57h Absatz 3 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19971 (RVOG),
@@ -121,21 +121,7 @@ Produktwahl
 1 Verwaltungseinheiten, die dieser Verordnung unterstehen, wählen ein GEVER-
 
 System, das als Standard zugelassen ist.
-2 Das
-
-Informatiksteuerungsorgan des Bundes genehmigt, nach Konsultation der
-Generalsekretärenkonferenz, Ausnahmen auf Antrag des Steuerungsausschusses
-(Art. 18), wenn die betreffende Verwaltungseinheit ihre Aufgaben mit einem anderen System besser erfüllen kann.
-
-3
-
-2
-
-SR 172.010.1
-
-GEVER-Verordnung
-
-172.010.441
+2 …4
 
 2. Abschnitt: Datenbearbeitung und Datenschutz
 Art. 6
@@ -144,26 +130,37 @@ Für die Datenbearbeitung verantwortliches Organ
 
 Für die Datenbearbeitung verantwortliches Organ ist:
 a.
+3
+4
+
+2
 
 für GEVER-ÜDP: die Bundeskanzlei;
+SR 172.010.1
+Aufgehoben durch Ziff. I der V vom 14. März 2014, mit Wirkung seit 1. Juli 2014
+(AS 2014 723).
+
+GEVER-Verordnung
 
 b.
 
+172.010.441
+
 für die andern GEVER-Systeme: die jeweilige Verwaltungseinheit nach den
-Artikeln 7–8 RVOV4.
+Artikeln 7–8 RVOV5.
 
 Art. 7
 
 Bearbeitungsreglemente
 
-Jede Verwaltungseinheit, die ein GEVER-System führt, erlässt für dieses ein Bearbeitungsreglement nach Artikel 21 der Verordnung vom 14. Juni 19935 zum Bundesgesetz über den Datenschutz.
+Jede Verwaltungseinheit, die ein GEVER-System führt, erlässt für dieses ein Bearbeitungsreglement nach Artikel 21 der Verordnung vom 14. Juni 19936 zum Bundesgesetz über den Datenschutz.
 Art. 8
 
 Anmeldung der GEVER-Systeme
 
 Die Verwaltungseinheiten melden ihre GEVER-Systeme beim Eidgenössischen
 Datenschutz- und Öffentlichkeitsbeauftragten als Datensammlung im Sinne von
-Artikel 11a Absatz 2 des Bundesgesetzes vom 19. Juni 19926 über den Datenschutz
+Artikel 11a Absatz 2 des Bundesgesetzes vom 19. Juni 19927 über den Datenschutz
 an.
 Art. 9
 
@@ -195,9 +192,9 @@ nal.
 Originaldokumente werden drei Monate nach ihrer elektronischen
 Erfassung vernichtet. Nicht vernichtet werden dürfen Dokumente, die:
 
-4
 5
 6
+7
 
 a.
 
@@ -207,6 +204,15 @@ b.
 
 für die Erledigung der Geschäfte noch benötigt werden;
 
+c.
+
+voraussichtlich benötigt werden, um rechtserhebliche Sachverhalte zu beweisen;
+
+d.
+
+aufgrund ihrer historischen oder kulturellen Bedeutung aufbewahrt werden
+sollen.
+
 SR 172.010.1
 SR 235.11
 SR 235.1
@@ -214,20 +220,9 @@ SR 235.1
 3
 
 172.010.441
+Art. 11
 
 Bundesrat und Bundesverwaltung
-
-c.
-
-voraussichtlich benötigt werden, um rechtserhebliche Sachverhalte zu
-beweisen;
-
-d.
-
-aufgrund ihrer historischen oder kulturellen Bedeutung aufbewahrt werden
-sollen.
-
-Art. 11
 
 Signatur
 
@@ -276,17 +271,21 @@ Protokollierung
 
 Zugriffsschutz, insbesondere an der Verschlüsselung, sind von GEVER-Systemen in
 einem Protokoll festzuhalten.
+2 Die Protokolle werden zwei Jahre lang gemäss der Geschäftsbücherverordnung
+
+vom 24. April 20028 aufbewahrt.
+
+8
 
 4
 
+SR 221.431
+
 GEVER-Verordnung
 
-172.010.441
-
-2 Die Protokolle werden zwei Jahre lang gemäss der Geschäftsbücherverordnung
-
-vom 24. April 20027 aufbewahrt.
 Art. 16
+
+172.010.441
 
 Informationssicherheitskonzept
 
@@ -358,16 +357,6 @@ der GEVER-Leistungserbringer.
 3 Die Departemente und die Bundeskanzlei verfügen im Steuerungsausschuss über je
 
 eine Stimme.
-7
-
-SR 221.431
-
-5
-
-172.010.441
-
-Bundesrat und Bundesverwaltung
-
 4 Der Steuerungsausschuss:
 
 a.
@@ -377,6 +366,11 @@ stellt die kontinuierliche Umsetzung der GEVER-Strategie der Bundesverwaltung si
 b.
 
 sorgt für die langfristige Planung im Rahmen der GEVER-Strategie;
+5
+
+172.010.441
+
+Bundesrat und Bundesverwaltung
 
 c.
 
@@ -454,6 +448,7 @@ Informatiksteuerungsorgan des Bundes
 
 Das Informatiksteuerungsorgan des Bundes bestimmt die technischen Standards zur
 Gewährleistung der Datensicherheit.
+
 6
 
 GEVER-Verordnung
@@ -465,7 +460,7 @@ Art. 22
 Wahl des Leistungserbringers
 
 Die Verwaltungseinheiten, die dieser Verordnung unterstehen, wählen die Leistungserbringer für ihre GEVER-Systeme selber, soweit nicht der Bundesrat nach
-Artikel 14 Buchstabe b der Bundesinformatikverordnung vom 9. Dezember 20118
+Artikel 14 Buchstabe b der Bundesinformatikverordnung vom 9. Dezember 20119
 die Wahl auf einen oder mehrere Standarddienste eingeschränkt hat.
 
 5. Abschnitt: Finanzierung
@@ -488,24 +483,33 @@ Art. 25
 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…9
-Art. 26
+…10
+Art. 2611
 
-Übergangsbestimmung
+Übergangsbestimmungen
 
-GEVER-Systeme, die dieser Verordnung nicht entsprechen, sind spätestens auf den
-1. Januar 2016 anzupassen.
+1 Die Verwaltungseinheiten passen ihre GEVER-Systeme, die dieser Verordnung
+
+nicht entsprechen, spätestens auf den 30. Juni 2018 an.
+2 Ist ihnen dies aufgrund von unvorhersehbaren und unbeeinflussbaren Ereignissen
+
+nicht möglich, so kann das zuständige Departement der Bundeskanzlei zuhanden des
+Bundesrates eine Verlängerung der Frist bis längstens zum 31. Dezember 2019
+beantragen.
 Art. 27
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
-8
 9
+10
+11
 
 SR 172.010.58
 Die Änderungen können unter AS 2012 6669 konsultiert werden.
+Fassung gemäss Ziff. I der V vom 14. März 2014, in Kraft seit 1. Juli 2014
+(AS 2014 723).
 
 7
 

@@ -4,8 +4,8 @@ sr: "172.010.441"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/808"
 title: "Ordonnance du 30 novembre 2012 sur la gestion électronique des affaires dans l'administration fédérale (Ordonnance GEVER)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/808/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-808-20130101-fr-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/808/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-808-20140701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ dans l’administration fédérale
 172.010.441
 
 (Ordonnance GEVER)
-du 30 novembre 2012 (Etat le 1er janvier 2013)
+du 30 novembre 2012 (Etat le 1er juillet 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 57h, al. 3, de la loi du 21 mars 1997 sur l’organisation du gouvernement et
@@ -118,8 +118,7 @@ document: fichier et ses métadonnées;
 c.
 
 système de classement: structure représentant les diverses tâches d’une unité
-administrative et garantissant que les documents sont classés dans leur
-contexte.
+administrative et garantissant que les documents sont classés dans leur contexte.
 
 Art. 5
 
@@ -128,19 +127,7 @@ Choix du produit
 1 Les unités administratives soumises à la présente ordonnance choisissent un sys-
 
 tème GEVER correspondant aux standards autorisés.
-2 Sur proposition du comité de pilotage (art. 18) et après consultation de la Confé-
-
-rence des secrétaires généraux, l’Unité de pilotage informatique de la Confédération
-peut autoriser une unité administrative à choisir un autre système, pour autant qu’il
-lui permette de mieux remplir ses tâches.
-
-3
-
-2
-
-RS 172.010.1
-
-Ordonnance GEVER
+2 …4
 
 Section 2
 
@@ -150,17 +137,28 @@ Art. 6
 
 Organes responsables du traitement des données
 
-172.010.441
-
 Sont responsables du traitement des données:
+
+3
+4
+
+2
+
 a.
 
 la Chancellerie fédérale, pour le système GEVER INTERDEP;
 
 b.
 
-l’unité administrative concernée au sens des art. 7 à 8 OLOGA4, pour les
+l’unité administrative concernée au sens des art. 7 à 8 OLOGA5, pour les
 autres systèmes GEVER.
+
+RS 172.010.1
+Abrogé par le ch. I de l’O du 14 mars 2014, avec effet au 1er juil. 2014 (RO 2014 723).
+
+172.010.441
+
+O GEVER
 
 Art. 7
 
@@ -168,14 +166,14 @@ Règlements de traitement
 
 Les unités administratives qui gèrent un système GEVER édictent pour ce dernier un
 règlement de traitement au sens de l’art. 21 de l’ordonnance du 14 juin 1993 relative
-à la loi fédérale sur la protection des données5.
+à la loi fédérale sur la protection des données6.
 Art. 8
 
 Déclaration des systèmes GEVER
 
 Les unités administratives déclarent leurs systèmes GEVER en tant que fichiers au
 Préposé fédéral à la protection des données et à la transparence, conformément à
-l’art. 11a, al. 2, de la loi fédérale du 19 juin 1992 sur la protection des données6.
+l’art. 11a, al. 2, de la loi fédérale du 19 juin 1992 sur la protection des données7.
 Art. 9
 
 Systèmes de classement
@@ -202,11 +200,6 @@ la signature électronique à utiliser et le format.
 3 Les documents originaux sur papier sont détruits trois mois après leur numérisa-
 
 tion. Il est interdit de détruire les documents:
-
-4
-5
-6
-
 a.
 
 qui doivent être conservés en vertu de normes légales;
@@ -223,6 +216,18 @@ d.
 
 qui doivent être conservés en raison de leur valeur historique ou culturelle.
 
+Art. 11
+
+Signature
+
+La Chancellerie fédérale définit la signature électronique à utiliser et, en accord avec
+les Archives fédérales, le format de fichier des documents qui sont traités dans les
+systèmes GEVER et qui doivent être signés.
+
+5
+6
+7
+
 RS 172.010.1
 RS 235.11
 RS 235.1
@@ -230,15 +235,8 @@ RS 235.1
 3
 
 172.010.441
-Art. 11
 
 Conseil fédéral et administration fédérale
-
-Signature
-
-La Chancellerie fédérale définit la signature électronique à utiliser et, en accord avec
-les Archives fédérales, le format de fichier des documents qui sont traités dans les
-systèmes GEVER et qui doivent être signés.
 
 Section 3
 
@@ -289,19 +287,8 @@ sion et le transfert de documents, de même que les modifications apportées aux
 règles protégeant l’accès aux documents, et notamment au chiffrage.
 2 Les journaux sont conservés pendant deux ans, conformément à l’ordonnance du
 
-24 avril 2002 concernant la tenue et la conservation des livres de comptes7.
-
-7
-
-4
-
-RS 221.431
-
-Ordonnance GEVER
-
+24 avril 2002 concernant la tenue et la conservation des livres de comptes8.
 Art. 16
-
-172.010.441
 
 Programme de sûreté de l’information
 
@@ -311,6 +298,15 @@ les mesures destinées à assurer la sûreté des informations. Ce programme est
 2 Si des risques subsistent malgré la mise en œuvre des mesures prévues, ils sont
 
 identifiés avec leurs conséquences potentielles et communiqués par écrit aux responsables.
+8
+
+4
+
+RS 221.431
+
+172.010.441
+
+O GEVER
 
 Section 4
 
@@ -386,11 +382,6 @@ planifie à long terme les étapes de la stratégie GEVER;
 c.
 
 formule à l’adresse de la Conférence des secrétaires généraux des propositions de modification de la stratégie GEVER;
-5
-
-172.010.441
-
-Conseil fédéral et administration fédérale
 
 d.
 
@@ -409,6 +400,11 @@ La Chancellerie fédérale:
 a.
 
 assure la coordination globale;
+5
+
+172.010.441
+
+Conseil fédéral et administration fédérale
 
 b.
 
@@ -471,15 +467,8 @@ Choix du fournisseur de prestations
 
 Les unités administratives soumises à la présente ordonnance choisissent ellesmêmes les fournisseurs de prestations pour leurs systèmes GEVER, à moins que le
 Conseil fédéral n’ait restreint ce choix à un seul ou à plusieurs services standard, en
-
-6
-
-Ordonnance GEVER
-
-172.010.441
-
 vertu de l’art. 14, let. b, de l’ordonnance du 9 décembre 2011 sur l’informatique
-dans l’administration fédérale8.
+dans l’administration fédérale9.
 
 Section 5
 
@@ -488,6 +477,15 @@ Financement
 Art. 23
 L’acquisition, l’exploitation, l’entretien et le développement des systèmes GEVER
 sont financés par les budgets des unités administratives concernées.
+9
+
+6
+
+RS 172.010.58
+
+172.010.441
+
+O GEVER
 
 Section 6
 
@@ -507,24 +505,30 @@ Art. 25
 Modification du droit en vigueur
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…9
-Art. 26
+…10
+Art. 2611
 
-Disposition transitoire
+Dispositions transitoires
 
-Les systèmes GEVER qui ne sont pas conformes à la présente ordonnance sont
-adaptés jusqu’au 1er janvier 2016 au plus tard.
+1 Les unités administratives de la Confédération dont les systèmes GEVER ne sont
+
+pas conformes à la présente ordonnance procèdent aux adaptations requises pour le
+30 juin 2018 au plus tard.
+2 Si des circonstances impérieuses et imprévisibles les en empêchent, le département
+
+responsable peut proposer à la Chancellerie fédérale, à l’intention du Conseil fédéral, que le délai soit prolongé jusqu’au 31 décembre 2019 au plus tard.
 Art. 27
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2013.
 
-8
-9
+10
+11
 
-RS 172.010.58
 Les mod. peuvent être consultées au RO 2012 6669.
+Nouvelle teneur selon le ch. I de l’O du 14 mars 2014, en vigueur depuis le 1er juil. 2014
+(RO 2014 723).
 
 7
 
