@@ -3,608 +3,182 @@ jurisdiction: "FR"
 number: "721.1.11"
 title: "Beschluss betreffend den Schutz der freiburgischen Tier- und Pflanzenwelt"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/22719/fr"
+version: "2014-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.1.11/versions/5347/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5173"
-format: "pdf"
+format: "lexwork"
 ---
 
 721.1.11
-Arrêté
-du 12 mars 1973
 
-concernant la protection de la faune et de la flore
-fribourgeoises
-Le Conseil d’Etat du canton de Fribourg
-Vu la loi fédérale du 10 juin 1925 sur la chasse et la protection des oiseaux,
-révisée le 23 mars 1962 ;
-Vu la loi cantonale du 7 février 1951 sur la chasse, modifiée le 4 février
-1959 ;
-Vu l’arrêté bisannuel d’exécution de dite loi ;
-Vu la loi fédérale du 1er juillet 1966 sur la protection de la nature et du
-paysage et son ordonnance d’exécution du 27 décembre 1966 ;
-Vu l’arrêté cantonal du 2 juillet 1968 concernant l’exécution de dite loi
-fédérale ;
-Vu les articles 281 et 282 de la loi d’application du code civil ;
-Vu le préavis de la Commission cantonale pour la protection de la nature et
-du paysage ;
-Sur la proposition de la Direction de l’agriculture, de la police et des
-affaires militaires,
-
-Arrête :
-Art. 1
-
-Animaux protégés
-
-Les espèces suivantes sont protégées :
-a) en vertu de la législation fédérale sur la chasse :
-–
-–
-
-le bouquetin ;
-les faons du cerf, du chevreuil et du chamois, les marcassins (aussi
-longtemps qu’ils sont allaités) et les mères qui les accompagnent ;
-
-–
-
-les marmottes de l’année ;
-
-–
-
-le grand tétras (coq de bruyère) ;
-
-–
-
-l’ours, le lynx, le chat sauvage, la loutre, le castor et le hérisson ;
-1
-
-721.1.11
-
-Protection de la faune et de la flore – A
-
-–
-
-toutes les espèces d’oiseaux qu’on rencontre en Suisse à l’état
-sauvage et dont la chasse n’est pas permise,
-b) en vertu de la législation fédérale sur la protection de la nature et du
-paysage :
-–
-
-toutes les chauves-souris ;
-
-–
-
-tous les reptiles (serpents, lézards, orvets, cistudes d’Europe) ;
-
-–
-
-tous les batraciens (grenouilles, crapauds, salamandres, tritons) ;
-
-–
-
-le groupe des fourmis rousses,
-
-c) en vertu de la législation cantonale sur la chasse :
-–
-–
-
-le cerf ;
-le lagopède, la bartavelle, la gélinotte, la poule du petit tétras, le
-tétras hybride, le râle des genêts ;
-
-–
-–
-
-l’escargot (selon l’arrêté du Conseil d’Etat du 21 mars 1972) ;
-certains animaux protégés dans tout le canton, ou dans des régions
-déterminées, par l’arrêté bisannuel sur l’exercice de la chasse.
-
-Art. 2
-Plantes intégralement protégées
-Il est interdit d’arracher ou de cueillir les plantes suivantes (y compris leurs
-boutons, fleurs, fruits ou graines) :
-Anémone vernale
-
-Pulsatilla vernalis
-
-* Androsaces (toutes les espèces)
-
-* Androsace
-
-* Armoise lâche (Génépi blanc)
-
-* Artemisia Mutellina
-
-Clématite des Alpes
-
-Clematis alpina
-
-Cyclamen
-
-Cyclamen purpurascens
-
-* Daphné des Alpes
-
-* Daphne alpina
-
-* Dracocéphale de Ruysch
-* Dracocephalum ruyschiana
-Edelweiss (cueillette d’un seul exemplaire Leontopodium alpinum
-autorisée)
-Jonquille
-
-Narcissus pseudonarcissus
-
-* Langue de cerf
-
-* Phyllitis scolopendrium
-
-* Lis martagon
-
-* Lilium martagon
-
-Massette (toutes les espèces)
-
-Typha
-* Nuphar luteum et Nuphar
-pumilum
-
-* Nénuphar (les 2 espèces)
-
-2
-
-721.1.11
-
-Protection de la faune et de la flore – A
-
-* Nymphéa
-* Nymphaea alba
-* Orchidée y.c. Sabot de Vénus et Orchis * Orchidaceae y.c. Cypripedium
-vanillé
-et Nigritella
-mais excepté
-Gymnadénia moucheron
-
-Gymnadenia conopea
-
-Orchis à larges feuilles
-
-Orchis latifolia
-
-Orchis mâle
-
-Orchis mascula
-
-Orchis tacheté
-
-Orchis maculata
-
-* Panicaut des Alpes (chardon bleu)
-
-* Eryngium alpinum
-
-* Pavot des Alpes
-
-* Papaver alpinum
-
-Pensée des Alpes
-
-Viola calcarata
-
-Pensée du Mont Cenis
-
-Viola cenisia
-
-* Pied d’alouette
-
-* Delphinium elatum
-
-Primevère auricule
-
-Primula auricula
-
-Renoncule à feuilles de Parnassie
-
-Ranunculus parnassifolius
-
-Séneçon orangé
-Senicio capitatus
-* Les plantes marquées d’un astérisque sont protégées par la législation
-fédérale sur tout le territoire de la Confédération (voir annexe).
-Art. 3
-Arbres protégés
-Il est interdit d’exploiter les Aroles (Pinus cembra) et les Pins de montagne
-(Pinus mugo). L’arrachage est également interdit.
-Art. 4
-Réserves naturelles
-La destruction, l’arrachage et la cueillette des plantes sauvages sont
-totalement interdits dans les réserves naturelles.
-Art. 5
-Plantes partiellement protégées
-Il est interdit de déraciner les plantes sauvages énumérées ci-dessous ; leur
-cueillette est limitée à 10 exemplaires :
-Aconits (toutes les espèces)
-
-Aconitum
-
-Anémone alpine
-
-Pulsatilla alpina
-
-Anémone à fleurs de narcisse
-
-Anemone narcissiflora
-
-Anthéric à fleurs de Lis
-
-Anthericum liliago
-
-Arnica
-
-Arnica montana
-
-3
-
-721.1.11
-
-Protection de la faune et de la flore – A
-
-Aster des Alpes
-
-Aster alpinus
-
-Bois-gentil
-
-Daphne mezereum
-
-Doronic à grandes fleurs
-
-Doronicum grandiflorum
-
-Gentianes (toutes les espèces)
-
-Gentiana
-
-Oeillet sylvestre
-Orchidées (les espèces qui ne
-jouissent pas d’une protection totale :
-voir art. 2)
-
-Dianthus silvester
-
-Grassettes (toutes les espèces)
-
-Pinguicula
-
-Joubarbes (toutes les espèces)
-
-Sempervivum
-
-Nivéole
-
-Leucojum vernum
-
-Paradisie faux-lis
-
-Paradisia liliastrum
-
-Primevère farineuse
-
-Primula farinosa
-
-Rossolis (toutes les espèces)
-
-Drosera
-
-Saxifrages (toutes les espèces)
-
-Saxifraga
-
-Séneçon doronic
-
-Senecio doronicum
-
-Soldanelle
-
-Soldanella alpina
-
-Swertie
-
-Swertia perennis
-
-Trèfle des marais
-Toutes les plantes alpines en
-coussinets
-
-Menyanthes trifoliata
-
-Chatons de saules (toutes les espèces)
-
-Salix
-
-Chatons de noisetier
-
-Corylus avellana
-
-Art. 6
-
-Orchidaceae
-
-Silene, Draba et Petrocallis
-
-Autres plantes sauvages
-
-1 L’arrachage et la cueillette de toute plante non protégée en vertu des
-
-articles précédents et croissant à l’état sauvage sont limités à la quantité
-qu’on peut tenir dans la main. La vente de ces plantes est interdite.
-2 Cette disposition n’est pas applicable à la récolte des champignons et des
-baies.
-Art. 7
-Conservation des biotopes
-1 Pour prévenir la disparition d’espèces animales et végétales indigènes, il
-faut conserver les biotopes tels que rives des lacs et des cours d’eau, mares,
-marécages, marais, étangs, bosquets, haies, arbres isolés, en particulier
-4
-
-Protection de la faune et de la flore – A
-
-721.1.11
-
-chênes, tilleuls, érables, foyards, qui servent de source d’alimentation et de
-refuge aux oiseaux, offrent des endroits pour la nidification et la couvaison
-et sont de plus un élément intéressant du paysage. La coupe périodique des
-haies reste autorisée.
-2 Sauf autorisation exceptionnelle, il est interdit de mettre le feu à la
-végétation, notamment aux talus des voies de chemin de fer, des routes et
-autres.
-3 L’introduction d’espèces végétales étrangères à la région est interdite,
-sauf dans les jardins, les parcs, les entreprises agricoles et forestières non
-situées dans des réserves naturelles.
-4 Le fauchage des roselières est autorisé sous réserve de l’article 21 de la
-loi fédérale sur la protection de la nature et du paysage, interdisant leur
-destruction.
-5 Les travaux d’exploitation forestière ou agricole, de génie civil,
-d’améliorations foncières, de remaniements parcellaires et de destruction de
-plantes nuisibles doivent être entrepris en respectant les dispositions du
-présent arrêté et en tenant compte des intérêts dignes de protection de
-l’agriculture et de la sylviculture. L’utilisation de produits antiparasitaires
-et d’engrais chimiques est interdite dans les réserves naturelles.
-Art. 8
-
-Exceptions autorisées
-
-...
-Art. 9
-
-Surveillance
-
-1 Le personnel forestier et les gardes-faune sont chargés, en vertu de leurs
-
-fonctions, de dénoncer au préfet toute infraction aux prescriptions du
-présent arrêté.
-2 La Direction de l’aménagement, de l’environnement et des constructions
-peut conférer ce droit à des personnes spécialement qualifiées (membres de
-sociétés pour la protection de la nature, clubs alpins, etc.) et leur délivrer
-une carte de légitimation.
-3 Les prescriptions spéciales de la législation sur la chasse et la pêche sont
-réservées.
-Art. 10
-
-Dispositions pénales
-
-1 La personne qui contrevient à l’une des interdictions énoncées dans les
-
-articles 2 à 7 est passible d’une amende. La poursuite et le jugement de
-cette infraction ont lieu conformément à la loi sur la justice.
-2 L’application des dispositions pénales de la loi fédérale sur la protection
-de la nature et du paysage est réservée.
-5
-
-721.1.11
-
-Protection de la faune et de la flore – A
-
-Art. 11
-Entrée en vigueur
-1 Le présent arrêté entre immédiatement en vigueur et abroge les arrêtés des
-1er juillet 1938 et 9 avril 1946 concernant la protection de la flore
-fribourgeoise.
-2 Il sera publié dans la Feuille officielle, inséré dans le Bulletin des lois et
-imprimé en livrets, ainsi qu’en affiches, accompagné de la liste des plantes
-protégées par la législation fédérale. Les communes font afficher le présent
-arrêté dans les principaux lieux publics (bâtiments scolaires, salles d’attente
-de gares, bureaux de poste, hôtels, auberges etc.).
-
-Annexe
-Liste des plantes protégées sur tout le territoire de la Confédération :
-Adiantum cheveu de Vénus
-Adiantum Capillus-Veneris
-Adonis du printemps
-
-Adonis vernalis
-
-Ancolie des Alpes
-
-Aquilegia alpina
-
-Androsaces (toutes les espèces)
-
-Androsace
-
-Anémone sylvestre
-
-Anemone silvestris
-
-Arméria (toutes les espèces)
-Armoises (toutes les petites
-espèces alpines)
-
-Armeria
-
-Asphodèle blanc
-
-Asphodelus albus
-
-Calla des marais
-
-Calla palustris
-
-Carex du Mont Baldo
-
-Carex baldensis
-
-Daphné camélée
-
-Daphne Cneorum
-
-Daphné des Alpes
-
-Daphne alpina
-
-Dictame blanc
-
-Dictamnus albus
-
-Dracocéphale (les deux espèces)
-
-Dracocephalum
-
-Ephèdre de Suisse
-
-Ephedra helvetica
-
-Eritrichium nain
-
-Eritrichium nanum
-
-Erythrone dent de chien
-
-Erythronium Dens-canis
-
-Fritillaire pintade
-
-Fritillaria Meleagris
-
-Glaïeul (toutes les espèces)
-
-Gladiolus
-
-Artemisia
-
-6
-
-721.1.11
-
-Protection de la faune et de la flore – A
-
-Iris de Sibérie
-
-Iris sibirica
-
-Joubarbe à grandes fleurs
-
-Sempervivum grandiflorum
-
-Joubarbe de Wulfen
-
-Sempervivum Wulfeni
-
-Langue de Cerf
-
-Phyllitis Scolopendrium
-
-Lis martagon
-
-Lilium Martagon
-
-Lis orangé (les deux sous-espèces)
-
-Lilium bulbiferum
-
-Lychnis coronaire
-
-Lychnis Coronaria
-
-Matteucie Struthioptéris
-
-Matteucia Struthiopteris
-
-Nénuphar (toutes les espèces)
-
-Nuphar
-
-Nivéole d’été
-
-Leuconium aestivum
-
-Nymphéa
-
-Nymphaea alba
-
-Oeillet des glaciers
-
-Dianthus glaciali
-
-Oeillet de Grenoble
-
-Dianthus gratianopolitanum
-Orchidaceae y.c. Cypripedium
-calceolus
-
-Orchidée y.c. Sabot de Vénus
-mais excepté :
-Orchis vanillé
-Gymnadénia moucheron
-Orchis à larges feuilles
-Orchis mâle
-Orchis tacheté
-
-Nigritella nigra
-Gymnadenia conopea
-Orchis latifolia
-Orchis mascula
-Orchis maculata
-
-Panicaut des Alpes (chardon bleu)
-
-Eryngium alpinum
-
-Pavot des Alpes
-
-Papaver alpinum
-
-Pavot orangé
-
-Papaver aurantiacum
-
-Pied d’alouette
-
-Delphinium elatum
-
-Pivoine officinale
-
-Paeonia officinalis
-
-Polystic à dents sétacées
-
-Polystichum setiferum
-
-Polystic de Braun
-
-Polystichum Braunii
-
-Pulsatille vulgaire
-Tulipes sauvages (toutes les
-espèces)
-
-Pulsatilla vulgaris
-Tulipa
-
-7
-
-Protection de la faune et de la flore – A
-
-721.1.11
-
-8
+Arrêté concernant la protection de la faune et de la flore fribourgeoise
+
+du 12.03.1973 (version entrée en vigueur le 01.07.2014)
+
+Le Conseil d'Etat du canton de Fribourg
+
+Vu la loi fédérale du 10 juin 1925 sur la chasse et la protection des oiseaux, révisée le 23 mars 1962;
+
+Vu la loi cantonale du 7 février 1951 sur la chasse, modifiée le 4 février 1959;
+
+Vu l'arrêté bisannuel d'exécution de dite loi;
+
+Vu la loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage et son ordonnance d'exécution du 27 décembre 1966;
+
+Vu l'arrêté cantonal du 2 juillet 1968 concernant l'exécution de dite loi fédérale;
+
+Vu les articles 281 et 282 de la loi d'application du code civil;
+
+Vu le préavis de la Commission cantonale pour la protection de la nature et du paysage;
+
+Sur la proposition de la Direction de l'agriculture, de la police et des affaires militaires,
+
+Arrête:
+
+###### Art. 1 Animaux protégés
+
+<sup>1</sup> Les espèces suivantes sont protégées:
+
+- a) en vertu de la législation fédérale sur la chasse:
+  -  le bouquetin;
+  -  les faons du cerf, du chevreuil et du chamois, les marcassins (aussi longtemps qu'ils sont allaités) et les mères qui les accompagnent;
+  -  les marmottes de l'année;
+  -  le grand tétras (coq de bruyère);
+  -  l'ours, le lynx, le chat sauvage, la loutre, le castor et le hérisson;
+  -  toutes les espèces d'oiseaux qu'on rencontre en Suisse à l'état sauvage et dont la chasse n'est pas permise,
+- b) en vertu de la législation fédérale sur la protection de la nature et du paysage:
+  -  toutes les chauves-souris;
+  -  tous les reptiles (serpents, lézards, orvets, cistudes d'Europe);
+  -  tous les batraciens (grenouilles, crapauds, salamandres, tritons);
+  -  le groupe des fourmis rousses,
+- c) en vertu de la législation cantonale sur la chasse:
+  -  le cerf;
+  -  le lagopède, la bartavelle, la gélinotte, la poule du petit tétras, le tétras hybride, le râle des genêts;
+  -  l'escargot (selon l'arrêté du Conseil d'Etat du 21 mars 1972);
+  -  certains animaux protégés dans tout le canton, ou dans des régions déterminées, par l'arrêté bisannuel sur l'exercice de la chasse.
+
+###### Art. 2 Plantes intégralement protégées
+
+<sup>1</sup> Il est interdit d'arracher ou de cueillir les plantes suivantes (y compris leurs boutons, fleurs, fruits ou graines):
+
+- 1. Androsace – Androsaces (toutes les espèces)
+- 2. Artemisia Mutellina – Armoise lâche (Génépi blanc)
+- 3. Clematis alpina – Clématite des Alpes
+- 4. Cyclamen purpurascens – Cyclamen
+- 5. Daphne alpina – Daphné des Alpes
+- 6. Delphinium elatum – Pied d'alouette
+- 7. Dracocephalum ruyschiana – Dracocéphale de Ruysch
+- 8. Eryngium alpinum – Panicaut des Alpes (chardon bleu)
+- 9. Leontopodium alpinum – Edelweiss (cueillette d'un seul exemplaire autorisée)
+- 10 Lilium martagon – Lis martagon
+- 11. Narcissus pseudonarcissus – Jonquille
+- 12. Nuphar luteum et Nuphar pumilum – Nénuphar (les 2 espèces)
+- 13. Nymphaea alba – Nymphéa
+- 14. Orchidaceae y.c. Cypripedium et Nigritella – Orchidée y.c. Sabot de Vénus et Orchis vanillé, mais excepté:
+  -  Gymnadenia conopea – Gymnadénia moucheron
+  -  Orchis latifolia – Orchis à larges feuilles
+  -  Orchis maculata – Orchis tacheté
+  -  Orchis mascula – Orchis mâle
+- 15. Papaver alpinum – Pavot des Alpes
+- 16. Phyllitis scolopendrium – Langue de cerf
+- 17. Primula auricula – Primevère auricule
+- 18. Pulsatilla vernalis – Anémone vernale
+- 19. Ranunculus parnassifolius – Renoncule à feuilles de Parnassie
+- 20. Senicio capitatus – Séneçon orangé
+- 21. Typha – Massette (toutes les espèces)
+- 22. Viola calcarata – Pensée des Alpes
+- 23. Viola cenisia – Pensée du Mont Cenis
+
+###### Art. 3 Arbres protégés
+
+<sup>1</sup> Il est interdit d'exploiter les Aroles (Pinus cembra) et les Pins de montagne (Pinus mugo). L'arrachage est également interdit.
+
+###### Art. 4 Réserves naturelles
+
+<sup>1</sup> La destruction, l'arrachage et la cueillette des plantes sauvages sont totalement interdits dans les réserves naturelles.
+
+###### Art. 5 Plantes partiellement protégées
+
+<sup>1</sup> Il est interdit de déraciner les plantes sauvages énumérées ci-dessous; leur cueillette est limitée à 10 exemplaires:
+
+- 1. Aconitum – Aconits (toutes les espèces)
+- 2. Anemone narcissiflora – Anémone à fleurs de narcisse
+- 3. Anthericum liliago – Anthéric à fleurs de Lis
+- 4. Arnica montana – Arnica
+- 5. Aster alpinus – Aster des Alpes
+- 6. Corylus avellana – Chatons de noisetier
+- 7. Daphne mezereum – Bois-gentil
+- 8. Dianthus silvester – Oeillet sylvestre
+- 9. Doronicum grandiflorum – Doronic à grandes fleurs
+- 10. Drosera – Rossolis (toutes les espèces)
+- 11. Gentiana – Gentianes (toutes les espèces)
+- 12. Leucojum vernum – Nivéole
+- 13. Menyanthes trifoliata – Trèfle des marais
+- 14. Orchidaceae – Orchidées (les espèces qui ne jouissent pas d'une protection totale: voir art. 2)
+- 15. Paradisia liliastrum – Paradisie faux-lis
+- 16. Pinguicula – Grassettes (toutes les espèces)
+- 17. Primula farinosa – Primevère farineuse
+- 18. Pulsatilla alpina – Anémone alpine
+- 19. Salix – Chatons de saules (toutes les espèces)
+- 20. Saxifraga – Saxifrages (toutes les espèces)
+- 21. Sempervivum – Joubarbes (toutes les espèces)
+- 22. Senecio doronicum – Séneçon doronic
+- 23. Silene, Draba et Petrocallis – Toutes les plantes alpines en coussinets
+- 24. Soldanella alpina – Soldanelle
+- 25. Swertia perennis – Swertie
+
+###### Art. 6 …
+
+###### Art. 7 …
+
+###### Art. 8 …
+
+###### Art. 9 …
+
+###### Art. 10 …
+
+###### Art. 11 Entrée en vigueur
+
+<sup>1</sup> Le présent arrêté entre immédiatement en vigueur et abroge les arrêtés des 1<sup>er</sup> juillet 1938 et 9 avril 1946 concernant la protection de la flore fribourgeoise.
+
+<sup>2</sup> Il sera publié dans la Feuille officielle, inséré dans le Bulletin des lois et imprimé en livrets, ainsi qu'en affiches, accompagné de la liste des plantes protégées par la législation fédérale. Les communes font afficher le présent arrêté dans les principaux lieux publics (bâtiments scolaires, salles d'attente de gares, bureaux de poste, hôtels, auberges etc.).
+
+BL/AGS 1973 f 50 / d 51
+
+# Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 12.03.1973 | Acte | acte de base | 12.03.1973 | BL/AGS 1973 f 50 / d 51 |
+| 28.06.1994 | Art. 8 | abrogé | 01.07.1994 | BL/AGS 1994 f 389 / d 393 |
+| 28.06.1994 | Art. 9 | modifié | 01.07.1994 | BL/AGS 1994 f 389 / d 393 |
+| 16.11.1998 | Art. 9 | modifié | 01.12.1998 | BL/AGS 1998 f 505 / d 512 |
+| 16.11.1998 | Art. 10 | modifié | 01.12.1998 | BL/AGS 1998 f 505 / d 512 |
+| 14.11.2002 | Art. 9 | modifié | 01.01.2003 | 2002_120 |
+| 16.12.2003 | Art. 9 | modifié | 01.01.2004 | 2003_188 |
+| 20.06.2005 | Art. 10 | modifié | 01.07.2005 | 2005_059 |
+| 30.11.2010 | Art. 10 | modifié | 01.01.2011 | 2010_153 |
+| 11.12.2012 | Art. 10 | modifié | 01.01.2013 | 2012_122 |
+| 27.05.2014 | Art. 6 | abrogé | 01.07.2014 | 2014_052 |
+| 27.05.2014 | Art. 7 | abrogé | 01.07.2014 | 2014_052 |
+| 27.05.2014 | Art. 9 | abrogé | 01.07.2014 | 2014_052 |
+| 27.05.2014 | Art. 10 | abrogé | 01.07.2014 | 2014_052 |
+
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 12.03.1973 | 12.03.1973 | BL/AGS 1973 f 50 / d 51 |
+| Art. 6 | abrogé | 27.05.2014 | 01.07.2014 | 2014_052 |
+| Art. 7 | abrogé | 27.05.2014 | 01.07.2014 | 2014_052 |
+| Art. 8 | abrogé | 28.06.1994 | 01.07.1994 | BL/AGS 1994 f 389 / d 393 |
+| Art. 9 | modifié | 28.06.1994 | 01.07.1994 | BL/AGS 1994 f 389 / d 393 |
+| Art. 9 | modifié | 16.11.1998 | 01.12.1998 | BL/AGS 1998 f 505 / d 512 |
+| Art. 9 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 9 | modifié | 16.12.2003 | 01.01.2004 | 2003_188 |
+| Art. 9 | abrogé | 27.05.2014 | 01.07.2014 | 2014_052 |
+| Art. 10 | modifié | 16.11.1998 | 01.12.1998 | BL/AGS 1998 f 505 / d 512 |
+| Art. 10 | modifié | 20.06.2005 | 01.07.2005 | 2005_059 |
+| Art. 10 | modifié | 30.11.2010 | 01.01.2011 | 2010_153 |
+| Art. 10 | modifié | 11.12.2012 | 01.01.2013 | 2012_122 |
+| Art. 10 | abrogé | 27.05.2014 | 01.07.2014 | 2014_052 |
