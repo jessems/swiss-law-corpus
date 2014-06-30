@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/21/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/21/1/versions/625/show_as_json"
+version: "2014-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/21/1/versions/1597/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7063"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über die Krankenversicherung
 
 (EG KVG)
 
-Vom 07.05.2006 (Stand 01.01.2013)
+Vom 07.05.2006 (Stand 01.07.2014)
 
 (Erlassen von der Landsgemeinde am 7. Mai 2006)
 
@@ -295,11 +295,13 @@ Vom 07.05.2006 (Stand 01.01.2013)
 
 ## 4.2. Pflegeleistungen der Akut- und Übergangspflege gemäss Artikel 25a Absatz 2 KVG \*
 
-###### Art. 33d \* Kostenanteil Kanton, Verfahren und Kostenermittlung
+###### Art. 33d \* Kostenanteil Kanton, Leistungserbringer \*
 
 <sup>1</sup> Der Anteil des Kantons an die anrechenbaren Kosten der Pflegeleistungen der Akut- und Übergangspflege gemäss Artikel 25a Absatz 2 KVG beträgt 55 Prozent.
 
-<sup>2</sup> Der Regierungsrat regelt die Einzelheiten des Verfahrens der Vergütung, der Ermittlung von Kosten und Leistungen und erteilt gestützt auf Artikel 2 Absatz 2 Buchstabe b Leistungsaufträge an ambulante und stationäre Leistungserbringer, die er von einem nachgewiesenen Bedarf abhängig macht.
+<sup>2</sup> Der Regierungsrat erteilt Leistungsaufträge für die Akut- und Übergangspflege an ambulante oder stationäre Leistungserbringer, die er von einem nachgewiesenen Bedarf abhängig macht. Beauftragte Organisationen des Privatrechts haften wie das Gemeinwesen. Für jeden Leistungserbringer ist eine Haftung aus rechtmässigem Verhalten (Art. 7 Staatshaftungsgesetz) bei der medizinischen Untersuchung, Behandlung und Pflege ausgeschlossen. \*
+
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten, namentlich die Ermittlung von Kosten und Leistungen, das Vergütungsverfahren und das Verfahren betreffend Haftung von beauftragten Organisationen des Privatrechts. \*
 
 # 5. Spitalplanung und -finanzierung \*
 
@@ -460,6 +462,9 @@ SBE X/1 8
 | 06.05.2012 | 01.01.2013 | Art. 13 Abs. 2, a. | geändert | SBE XII/4 282 |
 | 06.05.2012 | 01.01.2013 | Art. 29 Abs. 1 | geändert | SBE XII/4 289 |
 | 06.05.2012 | 01.01.2013 | Art. 30 Abs. 2 | geändert | SBE XII/4 289 |
+| 04.05.2014 | 01.07.2014 | Art. 33d | Sachüberschrift geänd. | SBE 2014 29 |
+| 04.05.2014 | 01.07.2014 | Art. 33d Abs. 2 | geändert | SBE 2014 29 |
+| 04.05.2014 | 01.07.2014 | Art. 33d Abs. 3 | eingefügt | SBE 2014 29 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -503,6 +508,9 @@ SBE X/1 8
 | Art. 33c | 02.05.2010 | 01.01.2011 | eingefügt | SBE XI/5 350 |
 | Titel 4.2. | 02.05.2010 | 01.01.2011 | eingefügt | SBE XI/5 350 |
 | Art. 33d | 02.05.2010 | 01.01.2011 | eingefügt | SBE XI/5 350 |
+| Art. 33d | 04.05.2014 | 01.07.2014 | Sachüberschrift geänd. | SBE 2014 29 |
+| Art. 33d Abs. 2 | 04.05.2014 | 01.07.2014 | geändert | SBE 2014 29 |
+| Art. 33d Abs. 3 | 04.05.2014 | 01.07.2014 | eingefügt | SBE 2014 29 |
 | Titel 5. | 02.05.2010 | 01.01.2011 | geändert | SBE XI/5 350 |
 | Titel 5. | 01.05.2011 | 01.01.2012 | geändert | SBE XII/2 104 |
 | Art. 33e | 01.05.2011 | 01.01.2012 | eingefügt | SBE XII/2 104 |
