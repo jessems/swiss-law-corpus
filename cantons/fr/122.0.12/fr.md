@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2012-04-01"
-source: "https://www.lexfind.ch/tolv/18755/fr"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/18757/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
@@ -15,6 +15,7 @@ du 12 mars 2002
 
 fixant les attributions des Directions du Conseil d’Etat et
 de la Chancellerie d’Etat (OADir)
+
 Le Conseil d’Etat du canton de Fribourg
 Vu les articles 46 et 48 al. 2 de la loi du 16 octobre 2001 sur l’organisation
 du Conseil d’Etat et de l’administration (LOCEA) ;
@@ -33,9 +34,7 @@ g) la Direction de l’aménagement, de l’environnement et des constructions
 (DAEC).
 2. Attributions des Directions et de la Chancellerie d’Etat
 Art. 2
-
 Direction de l’instruction publique, de la culture et du sport
-
 La Direction de l’instruction publique, de la culture et du sport a dans ses
 attributions :
 a) l’enseignement obligatoire ;
@@ -56,7 +55,8 @@ h) la formation des adultes ;
 i) l’octroi de subsides de formation ;
 j) la promotion des activités culturelles ;
 k) les institutions culturelles de l’Etat ;
-l) la conservation des sites archéologiques et des biens culturels ;
+l) la conservation des sites archéologiques et des biens culturels ainsi que
+la protection des curiosités naturelles mobilières ;
 m) l’éducation physique et la promotion du sport,
 et les autres tâches placées dans sa compétence.
 Art. 3
@@ -80,7 +80,6 @@ kbis)la médiation en matière civile et pénale ;
 l) l’application et l’exécution des sanctions pénales ;
 lbis) la probation ;
 m) le barreau et le notariat ;
-
 2
 
 Attributions des Directions et de la Chancellerie – O
@@ -93,7 +92,9 @@ o) l’intégration des migrants et des migrantes et la prévention du racisme ;
 p) la coopération au développement,
 et les autres tâches placées dans sa compétence.
 Art. 4
+
 Direction des institutions, de l’agriculture et des forêts
+
 La Direction des institutions, de l’agriculture et des forêts a dans ses
 attributions :
 a) la Constitution et les institutions ;
@@ -130,12 +131,19 @@ Attributions des Directions et de la Chancellerie – O
 
 122.0.12
 
-b) la politique de l’emploi et la lutte contre le chômage ;
-c) les relations du travail ;
-d) la protection des travailleurs ;
-e) le registre du commerce ;
-f) la formation professionnelle ;
-g) l’enseignement professionnel initial dans les domaines de l’artisanat, de
+b)
+c)
+d)
+e)
+f)
+g)
+
+la politique de l’emploi et la lutte contre le chômage ;
+les relations du travail ;
+la protection des travailleurs ;
+le registre du commerce ;
+la formation professionnelle ;
+l’enseignement professionnel initial dans les domaines de l’artisanat, de
 l’industrie, du commerce, de la technique, de la santé, du social et des
 arts visuels, ainsi que le perfectionnement professionnel ;
 h) la formation supérieure et postgrade en technique et gestion ;
@@ -149,9 +157,7 @@ o) les relations politiques et économiques avec les entreprises de transport
 du courrier et de télécommunications,
 et les autres tâches placées dans sa compétence.
 Art. 6
-
 Direction de la santé et des affaires sociales
-
 La Direction de la santé et des affaires sociales a dans ses attributions :
 a) la promotion de la santé et la prévention ;
 b) la planification sanitaire ;
@@ -220,19 +226,14 @@ dans ses attributions :
 a) l’aménagement du territoire ;
 abis) le développement durable ;
 ater) la mise en œuvre de la politique fédérale des agglomérations ;
-b)
-
-la protection de l’environnement ;
-
+b) la protection de l’environnement ;
 c) la protection des eaux ;
-d) la protection de la nature et du paysage ;
+d) la protection de la nature et du paysage et l’accompagnement des parcs
+naturels ;
 e) la coordination en matière de protection contre les dangers naturels ;
 f) l’aménagement des cours d’eau ;
 g) le domaine public cantonal ;
-gbis)
-
-la gestion de la mobilité ;
-
+gbis) la gestion de la mobilité ;
 h) les routes ;
 i) la signalisation routière et les réclames ;
 j) les bâtiments et le mobilier de l’Etat ;
@@ -243,9 +244,7 @@ m) la police des constructions ;
 n) les relations d’actionnariat avec les compagnies de transports publics,
 et les autres tâches placées dans sa compétence.
 Art. 9
-
 Chancellerie d’Etat
-
 La Chancellerie d’Etat a dans ses attributions :
 a) le secrétariat du Conseil d’Etat ;
 b) les relations entre le Conseil d’Etat et le Grand Conseil, en
@@ -253,13 +252,14 @@ collaboration avec le Secrétariat du Grand Conseil ;
 c) l’information et le droit d’accès aux documents ;
 cbis)la protection des données ;
 d) les publications officielles ;
-e) le service des langues ;
+
 6
 
 Attributions des Directions et de la Chancellerie – O
 
 122.0.12
 
+e) le service des langues ;
 f) la coordination des relations extérieures ;
 g) les achats de matériel et les imprimés ;
 h) les élections et votations ;
@@ -278,15 +278,7 @@ Exécution
 La Direction des finances, en collaboration avec la Conférence des
 secrétaires généraux, est chargée de l’exécution de la présente ordonnance.
 Art. 12
-
 Entrée en vigueur
-
 Cette ordonnance entre en vigueur le 1er janvier 2003.
 
 7
-
-Attributions des Directions et de la Chancellerie – O
-
-122.0.12
-
-8
