@@ -3,87 +3,83 @@ jurisdiction: "FR"
 number: "721.3.14"
 title: "Verordnung über das Waldreservat En Biffé auf dem Gebiet der Gemeinden Botterens, Châtel-sur-Montsalvens und Villarbeney"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/30978/de"
+version: "2014-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.14/versions/5355/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6408"
-format: "pdf"
+format: "lexwork"
 ---
 
 721.3.14
-Verordnung
-vom 14. Mai 2002
 
-über das Waldreservat En Biffé auf dem Gebiet der
-Gemeinden Botterens, Châtel-sur-Montsalvens und
-Villarbeney 1)
-1) Erlass bis 14.9.2010 unter 721.2.94 eingeordnet.
+Verordnung über das Waldreservat En Biffé auf dem Gebiet der Gemeinden Botterens, Châtel-sur-Montsalvens und Villarbeney
 
-Der Staatsrat des Kantons Freiburg
-gestützt auf das Bundesgesetz vom 1. Juli 1966 über den Natur- und
-Heimatschutz;
+vom 14.05.2002 (Fassung in Kraft getreten am 01.07.2014)
+
+Der Staatsrat des Kantons Freiburg[^1]
+
+gestützt auf das Bundesgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz;
+
 gestützt auf das Bundesgesetz vom 4. Oktober 1991 über den Wald;
-gestützt auf das Gesetz vom 2. März 1999 über den Wald und den Schutz
-vor Naturereignissen;
-gestützt auf den Dienstbarkeitsvertrag vom 7. März 2002 über das
-Waldreservat En Biffé;
+
+gestützt auf das Gesetz vom 2. März 1999 über den Wald und den Schutz vor Naturereignissen;
+
+gestützt auf den Dienstbarkeitsvertrag vom 7. März 2002 über das Waldreservat En Biffé;
+
 in Erwägung:
-Die Wälder im Gebiet En Biffé in den Gemeinden Botterens, Châtel-surMontsalvens und Villarbeney sind aufgrund der Vielfalt und der Seltenheit
-der dort vorkommenden Pflanzenarten in ökologischer Hinsicht sehr
-wertvoll.
-Zwischen den betroffenen Waldeigentümern und der Direktion des Innern
-und der Landwirtschaft wurde ein Dienstbarkeitsvertrag über 50 Jahre
-abgeschlossen.
+
+Die Wälder im Gebiet En Biffé in den Gemeinden Botterens, Châtel-sur-Montsalvens und Villarbeney sind aufgrund der Vielfalt und der Seltenheit der dort vorkommenden Pflanzenarten in ökologischer Hinsicht sehr wertvoll.
+
+Zwischen den betroffenen Waldeigentümern und der Direktion des Innern und der Landwirtschaft wurde ein Dienstbarkeitsvertrag über 50 Jahre abgeschlossen.
+
 Auf Antrag der Direktion des Innern und der Landwirtschaft,
 
 beschliesst:
-Art. 1
-1 Das Gebiet der Gemeinden Botterens, Châtel-sur-Montsalvens und
-Villarbeney, das innerhalb des Perimeters des am 23. Januar 2002 vom Amt
-für Wald, Wild und Fischerei erstellten Plans im Massstab 1:7000 liegt,
-wird zum Totalreservat En Biffé erklärt.
 
-1
+###### Art. 1
 
-721.3.14
-2 Der Plan des Perimeters ist integrierender Bestandteil dieser Verordnung
+<sup>1</sup> Das Gebiet der Gemeinden Botterens, Châtel-sur-Montsalvens und Villarbeney, das innerhalb des Perimeters des am 23. Januar 2002 vom Amt für Wald, Wild und Fischerei erstellten Plans im Massstab 1:7000 liegt, wird zum Totalreservat En Biffé erklärt.
 
-und kann beim Amt für Wald, Wild und Fischerei eingesehen werden.
-3 Der am 7. März 2002 zwischen den betroffenen Waldeigentümern und der
+<sup>2</sup> Der Plan des Perimeters ist integrierender Bestandteil dieser Verordnung und kann beim Amt für Wald, Wild und Fischerei eingesehen werden.
 
-Direktion des Innern und der
-Dienstbarkeitsvertrag wird genehmigt.
+<sup>3</sup> Der am 7. März 2002 zwischen den betroffenen Waldeigentümern und der Direktion des Innern und der Landwirtschaft[^2] abgeschlossene Dienstbarkeitsvertrag wird genehmigt.
 
-Landwirtschaft 1)
+###### Art. 2
 
-abgeschlossene
+<sup>1</sup> Innerhalb des Reservats sind sämtliche waldbaulichen Eingriffe und die Erstellung von jeglichen Bauten und Anlagen verboten.
 
-1) Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
+<sup>2</sup> Folgende Eingriffe und Tätigkeiten sind jedoch weiterhin möglich:
 
-Art. 2
-1 Innerhalb des Reservats sind sämtliche waldbaulichen Eingriffe und die
+- a) Eingriffe zum Schutz der Bevölkerung und der unterhalb des Waldes gelegenen Häuser und Einrichtungen gegen Steinschlag, Felssturz und Rutschungen;
+- b) Eingriffe im Rutschgebiet von Villarbeney zur Sanierung oder Stabilisierung der Rutschung;
+- c) waldbauliche Eingriffe im Hinblick auf die Umwandlung der standortfremden Bestände (Pflanzungen) in einen standortgerechten Wald;
+- d) waldbauliche Eingriffe entlang den Wanderwegen zur Gewährleistung ihrer Sicherheit;
+- e) Pflegemassnahmen in artenreichen Bestandeslücken, die im Einverständnis mit dem Amt für Natur und Landschaft festgelegt werden;
+- f) das Schlagen von Brennholz für den Bedarf der Hütten auf den Artikeln 24 und 56a des Grundbuchs von Villarbeney;
+- g) die Ausübung der Jagd, das Sammeln von Pilzen und das Wandern unter Vorbehalt der einschlägigen Gesetzgebung.
 
-Erstellung von jeglichen Bauten und Anlagen verboten.
-2 Folgende Eingriffe und Tätigkeiten sind jedoch weiterhin möglich:
+###### Art. 3
 
-a) Eingriffe zum Schutz der Bevölkerung und der unterhalb des Waldes
-gelegenen Häuser und Einrichtungen gegen Steinschlag, Felssturz und
-Rutschungen;
-b) Eingriffe im Rutschgebiet von Villarbeney zur Sanierung oder
-Stabilisierung der Rutschung;
-c) waldbauliche Eingriffe im Hinblick auf die Umwandlung der
-standortfremden Bestände (Pflanzungen) in einen standortgerechten
-Wald;
-d) waldbauliche Eingriffe entlang den Wanderwegen zur Gewährleistung
-ihrer Sicherheit;
-e) Pflegemassnahmen in artenreichen Bestandeslücken, die im
-Einverständnis mit dem Büro für Natur- und Landschaftsschutz
-festgelegt werden;
-f) das Schlagen von Brennholz für den Bedarf der Hütten auf den Artikeln
-24 und 56a des Grundbuchs von Villarbeney;
-g) die Ausübung der Jagd, das Sammeln von Pilzen und das Wandern
-unter Vorbehalt der einschlägigen Gesetzgebung.
-Art. 3
-Das Amt für Wald, Wild und Fischerei wird mit dem Vollzug dieser
-Verordnung beauftragt, die am 1. Juni 2002 in Kraft tritt.
+<sup>1</sup> Das Amt für Wald, Wild und Fischerei wird mit dem Vollzug dieser Verordnung beauftragt, die am 1. Juni 2002 in Kraft tritt.
 
-2
+2002_041
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 14.05.2002 | Erlass | Grunderlass | 01.06.2002 | 2002_041 |
+| 14.11.2002 | Art. 1 | geändert | 01.01.2003 | 2002_120 (d) |
+| 14.11.2002 | Art. 3 | geändert | 01.01.2003 | 2002_120 (d) |
+| 27.05.2014 | Art. 2 | geändert | 01.07.2014 | 2014_052 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 14.05.2002 | 01.06.2002 | 2002_041 |
+| Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 2 | geändert | 27.05.2014 | 01.07.2014 | 2014_052 |
+| Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+
+[^1]: Erlass bis 14.09.2010 unter 721.2.94 eingeordnet.
+[^2]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
