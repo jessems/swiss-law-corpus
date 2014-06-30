@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/372"
 title: "Ordonnance du 25 mai 2011 concernant les sous-produits animaux (OSPA)"
 short: "OSPA"
 lang: "fr"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/372/20120601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-372-20120601-fr-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/372/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-372-20140701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 concernant l’élimination des sous-produits animaux
 (OESPA)
-du 25 mai 2011 (Etat le 1er juin 2012)
+du 25 mai 2011 (Etat le 1er juillet 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 10, al. 1, 10a, 22 et 53, al. 1, de la loi du 1er juillet 1966 sur les épizooties
@@ -78,7 +78,7 @@ RS 814.01
 
 916.441.22
 
-Agriculture
+Production agricole
 
 d.
 
@@ -158,9 +158,10 @@ destinés à être utilisés dans l’alimentation humaine ou qui ont été excl
 
 RS 814.610
 RS 814.912
-Nouvelle teneur selon le ch. 14 de l’annexe 5 à l’O du 9 mai 2012 sur l’utilisation confinée, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
+Nouvelle teneur selon le ch. 14 de l’annexe 5 à l’O du 9 mai 2012 sur l’utilisation
+confinée, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
 
-Elimination des sous-produits animaux
+Elimination des sous-produits animaux. O
 
 916.441.22
 
@@ -242,7 +243,7 @@ composants d’origine animale destinées à la consommation immédiate, tels
 
 916.441.22
 
-Agriculture
+Production agricole
 
 que les ménages privés, les restaurants, les services de restauration à bord
 des moyens de transport et les cuisines, y compris les cuisines centrales et
@@ -318,7 +319,7 @@ l’homme ou aux animaux;
 RS 916.401
 RS 812.212.27
 
-Elimination des sous-produits animaux
+Elimination des sous-produits animaux. O
 
 916.441.22
 
@@ -402,7 +403,7 @@ RS 817.021.23
 916.441.22
 b.
 
-Agriculture
+Production agricole
 
 le sang, le placenta, les peaux, les pieds, y compris les os du métacarpe et du
 métatarse, les cornes, les soies, les plumes, les fourrures et les poils d’animaux qui ne présentent pas de signes d’une maladie transmissible à l’homme
@@ -472,7 +473,7 @@ c.
 les sous-produits animaux n’entrent en contact direct ou indirect qu’avec des
 conteneurs, des locaux, des véhicules et des appareils en bon état;
 
-Elimination des sous-produits animaux
+Elimination des sous-produits animaux. O
 
 d.
 
@@ -553,7 +554,7 @@ réservées.
 916.441.22
 Art. 12
 
-Agriculture
+Production agricole
 
 Contenu de l’autorisation
 
@@ -569,14 +570,14 @@ d’entreposage et de transformation.
 
 les exigences relatives à la construction et à l’exploitation formulées dans la présente
 ordonnance sont remplies.
-Art. 13
+Art. 139
 
-Communication des établissements à l’Office vétérinaire fédéral
+Communication des établissements à l’OSAV
 
-Le vétérinaire cantonal communique l’autorisation d’exploitation, y compris son
-numéro, le nom et l’adresse de l’établissement et les activités autorisées, à l’Office
-vétérinaire fédéral (OVF) en utilisant le système informatique central visé à
-l’art. 54a LFE.
+Pour chaque autorisation délivrée, le vétérinaire cantonal saisit le numéro de
+l’autorisation, le nom et l’adresse de l’établissement et les activités autorisées dans
+le système d’information pour les données d’exécution du service vétérinaire public
+(ASAN) visé dans l’ordonnance du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public10.
 Art. 14
 
 Retrait de l’autorisation d’exploitation et interdiction d’exploitation
@@ -603,15 +604,28 @@ permanence et documenter une procédure d’autocontrôle conformément aux prin
 
 bilité de consulter la documentation. Les documents doivent être conservés pendant
 trois ans.
+
+9
+
+10
+
+8
+
+Nouvelle teneur selon le ch. II 9 de l’annexe 3 à l’O du 6 juin 2014 concernant les
+systèmes d’information du service vétérinaire public, en vigueur depuis le 1er juil. 2014
+(RO 2014 1691).
+RS 916.408
+
+Elimination des sous-produits animaux. O
+
+916.441.22
+
 3 Lorsque les résultats des contrôles ne correspondent pas aux exigences légales, les
 
 mesures correctrices nécessaires devront être prises sans tarder. Les cas graves,
 comme la livraison à l’entreprise de sous-produits animaux d’une catégorie autre
 que celle pour laquelle l’établissement a une autorisation ou des non-conformités
 importantes dans le processus de stérilisation, devront être communiqués au vétérinaire officiel.
-8
-
-Elimination des sous-produits animaux
 
 Section 2
 
@@ -620,8 +634,6 @@ Usines ou installations
 Art. 16
 
 Exigences
-
-916.441.22
 
 1 Les usines ou installations doivent être construites et équipées de telle manière que
 
@@ -654,26 +666,23 @@ Installations de transformation de faible capacité
 1 Les installations de transformation de faible capacité fabriquées en série ne peu-
 
 vent faire l’objet de publicité ou être mises en vente que si elles ont été autorisées
-par l’OVF.
+par l’OSAV.
 2 Le
 
 fabricant indigène ou l’importateur adresse la demande d’évaluation de
-l’installation à l’OVF munie des documents requis.
+l’installation à l’OSAV munie des documents requis.
 
-3 L’OVF
+3 L’OSAV délivre l’autorisation si le type d’installation remplit les exigences de
 
-délivre l’autorisation si le type d’installation remplit les exigences de
 sécurité pour prévenir le risque d’épizootie.
-
 4 Une autorisation d’exploitation visée à l’art. 12 est requise pour exploiter une telle
 
 installation.
-
 9
 
 916.441.22
 
-Agriculture
+Production agricole
 
 Section 3
 
@@ -740,7 +749,7 @@ fixées à l’annexe 4, ch. 1 et 3.
 
 10
 
-Elimination des sous-produits animaux
+Elimination des sous-produits animaux. O
 
 Section 4
 
@@ -758,9 +767,11 @@ transformation des sous-produits animaux doit entraîner la destruction des
 éventuels agents pathogènes. Les méthodes de transformation admises sont définies
 à l’annexe 5.
 
-2 L’OVF peut autoriser d’autres méthodes de transformation si leur efficacité équi-
+2 L’OSAV
 
-vaut au moins à celle des méthodes décrites à l’annexe 5.
+peut autoriser d’autres méthodes de transformation si leur efficacité
+équivaut au moins à celle des méthodes décrites à l’annexe 5.
+
 3 Les produits dérivés qui ont atteint le point final ne sont plus soumis à la présente
 
 ordonnance. Ces produits dérivés sont mentionnés à l’annexe 6.
@@ -800,8 +811,9 @@ d’animaux de compagnie;
 d.
 
 d’animaux auxquels ont été administrées des substances ou des préparations
-interdites visées à l’annexe 4 de l’ordonnance du 18 août 2004 sur les médicaments vétérinaires9, ou chez qui ont été constatés des dépassements de valeurs limites fixées dans l’ordonnance du 26 juin 1995 sur les substances
-étrangères et les composants10;
+interdites visées à l’annexe 4 de l’ordonnance du 18 août 2004 sur les médicaments vétérinaires11, ou chez qui ont été constatés des dépassements de
+valeurs limites fixées dans l’ordonnance du 26 juin 1995 sur les substances
+étrangères et les composants12;
 
 e.
 
@@ -814,8 +826,8 @@ catégorie 1 pour des activités artistiques ou à des fins de diagnostic, d’e
 et de recherche, de taxidermie ou de fabrication de trophées, à condition qu’il n’y ait
 pas de risque pour la santé humaine ou animale.
 
-9
-10
+11
+12
 
 RS 812.212.27
 RS 817.021.23
@@ -825,7 +837,7 @@ RS 817.021.23
 916.441.22
 Art. 23
 
-Agriculture
+Production agricole
 
 Elimination des sous-produits animaux de catégorie 2
 
@@ -884,7 +896,7 @@ cette disposition au lieu de la première transformation des poissons après le 
 
 12
 
-Elimination des sous-produits animaux
+Elimination des sous-produits animaux. O
 
 Art. 25
 
@@ -929,8 +941,8 @@ Elimination des résidus de l’incinération et de la fermentation
 L’élimination ou la valorisation des résidus produits par les usines d’incinération et
 par les usines de production de biogaz ou de compostage sont régies par la législation sur la protection de l’environnement et par la législation sur l’agriculture,
 notamment par l’ordonnance du 10 décembre 1990 sur le traitement des déchets
-(OTD)11, par l’ordonnance du 22 juin 2005 sur les mouvements de déchets12, par
-l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques13 et par l’ordonnance du 10 janvier 2001 sur les engrais14.
+(OTD)13, par l’ordonnance du 22 juin 2005 sur les mouvements de déchets14, par
+l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques15 et par l’ordonnance du 10 janvier 2001 sur les engrais16.
 
 Chapitre 4
 Utilisation de sous-produits animaux dans l’alimentation
@@ -948,10 +960,10 @@ même espèce. Cette règle ne s’applique pas aux animaux aquatiques.
 
 d’élevage de la même espèce.
 
-11
-12
 13
 14
+15
+16
 
 RS 814.600
 RS 814.610
@@ -962,7 +974,7 @@ RS 916.171
 
 916.441.22
 
-Agriculture
+Production agricole
 
 3 Il est interdit d’affourrager les produits suivants aux animaux de rente:
 
@@ -982,9 +994,9 @@ d.
 
 des aliments pour animaux contenant des composants visés aux let. a à c.
 
-4 Pour l’exécution des al. 1 à 3, l’OVF peut, après consultation de l’Office fédéral de
+4 Pour l’exécution des al. 1 à 3, l’OSAV peut, après consultation de l’Office fédéral
 
-l’agriculture, définir des méthodes et des seuils de détection.
+de l’agriculture, définir des méthodes et des seuils de détection.
 Art. 28
 
 Exceptions
@@ -1003,7 +1015,7 @@ c.
 les protéines hydrolysées de non-ruminants et celles obtenues à partir de
 peaux de ruminants;
 
-d.15 les graisses de catégorie 3 après les avoir soumises à un des traitements visés
+d.17 les graisses de catégorie 3 après les avoir soumises à un des traitements visés
 à l’annexe 5, ch. 31.
 
 Section 2
@@ -1020,7 +1032,7 @@ En dérogation à l’art. 27, il est permis d’utiliser des sous-produits de c
 d’animaux aquatiques comme composant dans la fabrication d’aliments pour les
 porcs et la volaille ainsi que les farines de poisson comme composant dans la fabrication d’aliments succédanés du lait en poudre pour les veaux, à condition:
 
-15
+17
 
 14
 
@@ -1044,7 +1056,7 @@ recherche Agroscope Liebefeld-Posieux;
 
 RO 2011 3253
 
-Elimination des sous-produits animaux
+Elimination des sous-produits animaux. O
 
 916.441.22
 
@@ -1123,7 +1135,7 @@ l’annexe 5;
 
 916.441.22
 
-Agriculture
+Production agricole
 
 b.
 
@@ -1189,7 +1201,7 @@ c.
 les cadavres d’animaux ou parties de cadavres d’animaux autorisés visés à
 l’art. 22, al. 2.
 
-Elimination des sous-produits animaux
+Elimination des sous-produits animaux. O
 
 Section 4
 
@@ -1258,7 +1270,7 @@ en passant une convention avec une entreprise d’élimination.
 916.441.22
 Art. 38
 
-Agriculture
+Production agricole
 
 Infrastructure cantonale
 
@@ -1298,11 +1310,11 @@ sous-produits animaux qui ont été soumis à une stérilisation sous pression, 
 quantité totale exportée est inférieure à 1000 kg par année.
 4 Les quantités de sous-produits animaux exportées doivent être communiquées tous
 
-les mois à l’OVF.
+les mois à l’OSAV.
 5 Pour le reste, l’exportation des sous-produits animaux est régie par les art. 25 et 32
 
 de l’ordonnance du 18 avril 2007 concernant l’importation, le transit et l’exportation
-d’animaux et de produits animaux16.
+d’animaux et de produits animaux18.
 Art. 40
 
 Prise en charge des coûts d’élimination
@@ -1315,13 +1327,13 @@ d’élimination mis à sa charge.
 
 l’intérêt général ou qu’il en résulterait des charges administratives disproportionnées.
 
-16
+18
 
 18
 
 RS 916.443.10
 
-Elimination des sous-produits animaux
+Elimination des sous-produits animaux. O
 
 916.441.22
 
@@ -1394,15 +1406,15 @@ les installations prévues à cet effet n’est plus possible en raison de l’�
 
 916.441.22
 
-Agriculture
+Production agricole
 
 d’une épizootie ou de circonstances inhabituelles imprévisibles, le vétérinaire cantonal peut autoriser l’élimination dans une usine ou une installation autorisée à éliminer des sous-produits de catégorie 3. Si cette usine ou installation élimine de nouveau exclusivement des sous-produits animaux de catégorie 3, elle doit demander
 une nouvelle autorisation d’exploitation visée à l’art. 12.
 Art. 44
 
-Mesures ordonnées par l’OVF
+Mesures ordonnées par l’OSAV
 
-En cas d’épizootie hautement contagieuse, l’OVF peut ordonner:
+En cas d’épizootie hautement contagieuse, l’OSAV peut ordonner:
 a.
 
 l’élimination de tous les sous-produits animaux à l’intérieur de la zone touchée par l’épizootie ou l’élimination des sous-produits animaux contaminés
@@ -1435,7 +1447,7 @@ autorisés ou enregistrés périodiquement, en fonction du type et de l’ampleu
 activité.
 2 Le contrôle de la production et de la mise sur le marché des aliments pour animaux
 
-est régi, en outre, par l’ordonnance du 26 mai 1999 sur les aliments pour animaux17.
+est régi, en outre, par l’ordonnance du 26 mai 1999 sur les aliments pour animaux19.
 
 Chapitre 8
 
@@ -1447,13 +1459,13 @@ Abrogation et modification du droit en vigueur
 
 L’abrogation et la modification du droit en vigueur sont réglées à l’annexe 8.
 
-17
+19
 
 20
 
 RS 916.307
 
-Elimination des sous-produits animaux
+Elimination des sous-produits animaux. O
 
 Art. 48
 
@@ -1469,7 +1481,7 @@ droit s’applique si la demande d’autorisation de construction a été dépos
 
 soumettent des restes de repas, sans les hygiéniser préalablement, à une fermentation
 thermophile selon un autre procédé prévu à l’annexe 5, ch. 46, devront requérir et
-présenter l’autorisation de l’OVF nécessaire à cette fin d’ici au 1er juillet 2013 au
+présenter l’autorisation de l’OSAV nécessaire à cette fin d’ici au 1er juillet 2013 au
 plus tard.
 Art. 49
 
@@ -1481,7 +1493,7 @@ La présente ordonnance entre en vigueur le 1er juillet 2011.
 
 916.441.22
 
-Agriculture
+Production agricole
 
 Annexe 1
 (art. 11, al. 1)
@@ -1531,16 +1543,16 @@ sous-produits animaux ou qui dépouillent des animaux ou retirent le matériel
 Etablissements qui stockent ou transportent des produits dérivés qui:
 a. seront éliminés par incinération;
 b. seront utilisés comme aliments pour animaux, à l’exception des établissements qui sont enregistrés ou autorisés en application des art. 20 et
-20a de l’ordonnance du 26 mai 1999 sur les aliments pour animaux18;
+20a de l’ordonnance du 26 mai 1999 sur les aliments pour animaux20;
 c. seront destinés à la fabrication d’engrais organiques ou d’amendements.
 
-18
+20
 
 22
 
 RS 916.307
 
-Elimination des sous-produits animaux
+Elimination des sous-produits animaux. O
 
 916.441.22
 Annexe 2
@@ -1580,7 +1592,7 @@ fera appliquer ces règles et en contrôlera l’application.
 
 916.441.22
 
-Agriculture
+Production agricole
 
 Annexe 3
 (art. 16, al. 4 et 5)
@@ -1648,7 +1660,7 @@ les règles fixées dans la présente ordonnance.
 
 24
 
-Elimination des sous-produits animaux
+Elimination des sous-produits animaux. O
 
 13
 
@@ -1719,11 +1731,12 @@ désinfectés régulièrement.
 Une procédure de nettoyage doit être définie et documentée pour tous les
 secteurs de l’usine ou de l’installation. L’établissement doit disposer des
 appareils et des produits de nettoyage adéquats.
+
 25
 
 916.441.22
 
-Agriculture
+Production agricole
 
 145
 
@@ -1774,8 +1787,8 @@ Les sous-produits animaux doivent être entreposés dans des récipients fermés
 222
 
 Les usines ou installations doivent être construites, équipées et exploitées de
-façon à ce qu’il n’y ait pas de propagation d’agents pathogènes; pour le reste, les art. 38 à 42 de l’OTD19 et l’ordonnance du 16 décembre 1985 sur la
-protection de l’air20 sont applicables.
+façon à ce qu’il n’y ait pas de propagation d’agents pathogènes; pour le reste, les art. 38 à 42 de l’OTD21 et l’ordonnance du 16 décembre 1985 sur la
+protection de l’air22 sont applicables.
 
 223
 
@@ -1793,15 +1806,15 @@ Le montage et le fonctionnement corrects des appareils de surveillance
 automatiques doivent être contrôlés, et un test de surveillance doit être effectué tous les ans. Le calibrage doit être effectué au moins tous les trois ans
 selon les méthodes de référence à l’aide de mesures parallèles.
 
-19
-20
+21
+22
 
 26
 
 RS 814.600
 RS 814.318.142.1
 
-Elimination des sous-produits animaux
+Elimination des sous-produits animaux. O
 
 23
 
@@ -1814,7 +1827,7 @@ de production de biogaz et de compostage
 
 Les exigences visées aux art. 43 à 45 de l’OTD et à l’annexe 2.6 de
 l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits
-chimiques21 doivent être satisfaites.
+chimiques23 doivent être satisfaites.
 
 232
 
@@ -1840,7 +1853,8 @@ installations doivent empêcher la contamination du produit fini.
 
 236
 
-L’OVF peut exiger que les usines ou installations aient des capacités minimales ou traitent des quantités minimales.
+L’OSAV peut exiger que les usines ou installations aient des capacités
+minimales ou traitent des quantités minimales.
 
 24
 
@@ -1868,7 +1882,7 @@ d’accès à l’usine ou à l’installation et la voie utilisée pour quitter
 l’installation. Les distances doivent être fixées de manière à ce qu’aucun risque inacceptable de propagation d’une maladie transmissible à l’homme ou
 aux animaux n’émane de l’usine ou de l’installation.
 
-21
+23
 
 RS 814.81
 
@@ -1876,7 +1890,7 @@ RS 814.81
 
 916.441.22
 
-Agriculture
+Production agricole
 
 Annexe 4
 (art. 19, al. 2, et 20, al. 2 et 6)
@@ -1924,7 +1938,7 @@ Véhicules et récipients
 Les sous-produits animaux doivent être transportés dans des emballages
 étanches ou dans des conteneurs et des véhicules à fermeture étanche, résistant à la corrosion et faciles à nettoyer.
 
-Elimination des sous-produits animaux
+Elimination des sous-produits animaux. O
 
 916.441.22
 
@@ -1995,7 +2009,7 @@ c. le type de matière;
 
 916.441.22
 
-Agriculture
+Production agricole
 
 d.
 e.
@@ -2068,7 +2082,7 @@ eaux résiduaires irréprochable sous l’aspect de l’hygiène.
 
 30
 
-Elimination des sous-produits animaux
+Elimination des sous-produits animaux. O
 
 916.441.22
 
@@ -2131,18 +2145,18 @@ Les graisses fondues de ruminants doivent être purifiées de manière à ce que
 les niveaux maximaux des quantités totales d’impuretés non solubles
 n’excèdent pas 0,15 % du poids.
 
-31
-
-916.441.22
 313
-
-32
-
-Agriculture
 
 La graisse d’animaux autres que celle de mammifères doit être soumise à un
 traitement thermique qui garantit une dénaturation complète de toutes les
 protéines.
+31
+
+916.441.22
+
+32
+
+Production agricole
 
 Fabrication du collagène
 Si le collagène n’est pas produit selon les règles fixées dans le droit sur les
@@ -2191,34 +2205,37 @@ b. d’une exposition des matières concernées à un pH de 1 ou 2, puis à un
 pH supérieur à 11, suivie d’un traitement thermique à 140 °C pendant
 30 minutes à une pression de 3 bars.
 
-32
-
-Elimination des sous-produits animaux
-
 35
-
-916.441.22
-
-Transformation en phosphate dicalcique
-
 351
 
+32
+
+Transformation en phosphate dicalcique
 Le phosphate dicalcique doit être produit selon un procédé garantissant:
-a. que tous les os sont finement broyés, dégraissés à l’eau chaude et traités
-à l’acide chlorhydrique dilué (à une concentration minimale de 4 % et à
-un pH inférieur à 1,5) pendant une période d’au moins 2 jours;
-b. que la liqueur d’acide phosphorique obtenue par la procédure visée à la
-let. a est ensuite traitée à la chaux pour obtenir un précipité de phosphate dicalcique dont le pH est compris entre 4 et 7, et
-c. qu’enfin ce précipité de phosphate dicalcique est séché à l’air à une
-température d’entrée de 65 °C à 325 °C et à une température de sortie
-de 30 °C à 65 °C.
+
+Elimination des sous-produits animaux. O
+
+a.
+b.
+c.
 
 352
 
+36
+
+916.441.22
+
+que tous les os sont finement broyés, dégraissés à l’eau chaude et traités
+à l’acide chlorhydrique dilué (à une concentration minimale de 4 % et à
+un pH inférieur à 1,5) pendant une période d’au moins 2 jours;
+que la liqueur d’acide phosphorique obtenue par la procédure visée à la
+let. a est ensuite traitée à la chaux pour obtenir un précipité de phosphate dicalcique dont le pH est compris entre 4 et 7, et
+qu’enfin ce précipité de phosphate dicalcique est séché à l’air à une
+température d’entrée de 65 °C à 325 °C et à une température de sortie
+de 30 °C à 65 °C.
+
 Le phosphate dicalcique dérivé d’os dégraissés doit provenir d’os déclarés
 propres à la consommation humaine par le contrôle des viandes.
-
-36
 
 Transformation en phosphate tricalcique
 Le phosphate tricalcique doit être produit selon un procédé garantissant:
@@ -2257,7 +2274,7 @@ traitement suffisant pour détruire les agents pathogènes.
 
 38
 
-Agriculture
+Production agricole
 
 Critères microbiologiques applicables aux produits
 dérivés utilisés dans la production d’aliments pour
@@ -2306,7 +2323,7 @@ station d’épuration des eaux suivie d’un transfert à l’installation d’
 
 34
 
-Elimination des sous-produits animaux
+Elimination des sous-produits animaux. O
 
 916.441.22
 
@@ -2329,7 +2346,7 @@ Pour les plumes, un chaulage avec de la chaux éteinte à une concentration de
 
 46
 
-L’OVF peut autoriser d’autres procédés de transformation s’il est prouvé
+L’OSAV peut autoriser d’autres procédés de transformation s’il est prouvé
 qu’ils ont un effet comparable sur l’hygiène. Cette preuve doit comporter
 une analyse des risques, y compris l’incidence des matières premières, une
 définition des conditions de transformation et une validation du procédé.
@@ -2353,7 +2370,7 @@ nombre de micro-organismes.
 
 916.441.22
 
-Agriculture
+Production agricole
 
 Annexe 6
 (art. 21, al. 3)
@@ -2368,7 +2385,7 @@ obtenus à partir de produits dérivés.
 
 Aliments pour animaux de compagnie et articles à mâcher en confectionnement fini, prêts à l’emploi, dans des récipients ou emballages étiquetés
 conformément à l’art. 22 de l’ordonnance du 26 mai 1999 sur les aliments
-pour animaux22.
+pour animaux24.
 
 3
 
@@ -2388,7 +2405,7 @@ a. de gibier ongulé ou à plumes qui ont été soumis à un traitement taxiderm
 b. d’autres espèces que le gibier ongulé ou à plumes provenant de régions
 qui ne sont soumises à aucune restriction pour des raisons sanitaires.
 
-523
+525
 
 Laine qui a subi un lavage en usine.
 
@@ -2398,15 +2415,15 @@ Plumes, parties de plumes et duvets qui ont subi un lavage en usine ou un
 traitement thermique pendant au moins 30 minutes à la vapeur chaude à une
 température de 100 °C.
 
-22
-23
+24
+25
 
 36
 
 RS 916.307
 RO 2011 3253
 
-Elimination des sous-produits animaux
+Elimination des sous-produits animaux. O
 
 916.441.22
 Annexe 7
@@ -2426,7 +2443,7 @@ S 2, S 3), ni dans les périmètres de protection des eaux souterraines. En cas
 d’enfouissement de grandes quantités de cadavres d’animaux, le site
 d’enfouissement ne doit pas se situer dans les secteurs particulièrement
 menacés visés à l’art. 29, al. 1, de l’ordonnance du 28 octobre 1998 sur la
-protection des eaux24.
+protection des eaux26.
 
 12
 
@@ -2459,7 +2476,7 @@ animale.
 Les cimetières pour animaux doivent être clôturés ou séparés d’une autre
 manière des alentours.
 
-24
+26
 
 RS 814.201
 
@@ -2467,21 +2484,21 @@ RS 814.201
 
 916.441.22
 
-Agriculture
+Production agricole
 
 Annexe 8
 (art. 47)
 
 Abrogation et modification du droit en vigueur
 I
-L’ordonnance du 23 juin 2004 concernant l’élimination des sous-produits animaux25
+L’ordonnance du 23 juin 2004 concernant l’élimination des sous-produits animaux27
 est abrogée.
 II
 Les ordonnances suivantes sont modifiées comme il suit:
-... 26
+... 28
 
-25
-26
+27
+28
 
 38
 
