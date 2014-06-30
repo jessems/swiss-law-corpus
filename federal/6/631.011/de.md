@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/251"
 title: "Zollverordnung des EFD vom 4. April 2007 (ZV-EFD)"
 short: "ZV-EFD"
 lang: "de"
-version: "2013-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20130401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20130401-de-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20140701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20140701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Zollverordnung des EFD
 631.011
 
 (ZV-EFD)
-vom 4. April 2007 (Stand am 1. April 2013)
+vom 4. April 2007 (Stand am 1. Juli 2014)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 3 Absatz 5, 8 Absatz 1 Buchstabe b, 73 Absatz 2,
@@ -44,15 +44,6 @@ b.
 
 alkoholische Getränke.
 
-2. Abschnitt: Reiseverkehr
-Art. 2
-
-Landwirtschaftliche Erzeugnisse
-(Art. 16 ZG; Art. 66 Abs. 3 ZV)
-
-Anhang 1 legt die landwirtschaftlichen Erzeugnisse nach Artikel 66 Absatz 3 ZV
-sowie die Höchstmenge, bis zu der diese zollfrei eingeführt werden können, fest.
-
 AS 2007 1617
 1
 SR 631.0
@@ -65,18 +56,19 @@ Ziff. II 1 5363 Anhang Ziff. 2. AS 2010 635 Art. 28]. Siehe heute: die Organisat
 1
 
 631.011
-Art. 3
 
 Zollordnung im Allgemeinen
 
-Pauschalansätze
+2. Abschnitt: Reiseverkehr
+Art. 24
+Art. 3
+
+... 5
 (Art. 16 ZG; Art. 68 Abs. 3 ZV)
 
-1 Für
+1 Für zollpflichtige Waren des Reiseverkehrs gelten die Pauschalansätze nach An-
 
-zollpflichtige Waren des Reiseverkehrs gelten die Pauschalansätze nach
-Anhang 1.
-
+hang 1.
 2 In den Pauschalansätzen inbegriffen sind die Zollabgaben, die Bier-, Tabak- und
 
 Mineralölsteuer sowie die Monopolgebühr.
@@ -124,7 +116,22 @@ Zuständigkeit
 (Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
 
 Die Oberzolldirektion bestimmt die Zollstellen, die für die Veranlagung des Grenzweidegangs zuständig sind.
+
+4
+5
+
+2
+
+Aufgehoben durch Ziff. I der V des EFD vom 2. April 2014, mit Wirkung seit 1. Juli
+2014 (AS 2014 983).
+Aufgehoben durch Ziff. I der V des EFD vom 2. April 2014, mit Wirkung seit 1. Juli
+2014 (AS 2014 983).
+
+Zollverordnung des EFD
+
 Art. 7
+
+631.011
 
 Anmeldung des Grenzweidegangs
 (Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
@@ -134,13 +141,7 @@ Anmeldung des Grenzweidegangs
 zwei Tage im Voraus melden.
 2 Die Zollstelle entscheidet über Zeit und Ort der Veranlagung.
 
-2
-
-Zollverordnung des EFD
-
 Art. 8
-
-631.011
 
 Voraussetzungen für den Grenzweidegang
 (Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
@@ -166,8 +167,7 @@ Anzahl, Gattung, Rasse, Geschlecht, Alter, Herkunftsort und Identitätsmerkmale 
 
 b.
 
-Anzahl der trächtigen Tiere mit Angabe des ungefähren Zeitpunktes der
-Geburt;
+Anzahl der trächtigen Tiere mit Angabe des ungefähren Zeitpunktes der Geburt;
 
 c.
 
@@ -203,17 +203,17 @@ Jungtiere
 1 Im Zollgebiet geborene Tiere müssen spätestens mit der Herde ins Herkunftsland
 
 ausgeführt werden. Sie sind zum Ausfuhrverfahren anzumelden.
+3
+
+631.011
+
+Zollordnung im Allgemeinen
+
 2 Im Zollausland geborene Tiere sind zum Verfahren der Überführung in den zoll-
 
 rechtlich freien Verkehr anzumelden. Sie sind zollfrei, wenn sie im Viehregister
 vermerkt sind und spätestens mit der Herde ins Zollgebiet verbracht werden.
-
-3
-
-631.011
 Art. 12
-
-Zollordnung im Allgemeinen
 
 Milch und Milchprodukte
 (Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
@@ -291,33 +291,33 @@ entsprechende Barhinterlage geleistet wird.
 
 Zahlung der gesamten Zollschuld aufgrund der Verhältnisse der Zollschuldnerin
 oder des Zollschuldners zu erheblichen wirtschaftlichen oder sozialen Schwierigkeiten führen würde.
-Art. 174
+Art. 176
 
 Verzugs- und Vergütungszins
 (Art. 74 Abs. 2 und 4 ZG; Art. 187 Abs. 1 und 188 Abs. 2 ZV)
 
 Für die Höhe des Verzugs- und des Vergütungszinses sowie für die Ausnahme von
-der Zinspflicht gilt die Verordnung des EFD vom 11. Dezember 20095 über die
+der Zinspflicht gilt die Verordnung des EFD vom 11. Dezember 20097 über die
 Verzugs- und die Vergütungszinssätze.
 
 5. Abschnitt: Zollpfandverwertung und Verwertung von Wertpapieren
-Art. 186
+Art. 188
 Art. 19
 
 Bekanntmachung der Versteigerung
-(Art. 87 Abs. 3 ZG; Art. 221d ZV)7
+(Art. 87 Abs. 3 ZG; Art. 221d ZV)9
 
 1 Die Zollverwaltung macht die Versteigerung eines Zollpfands öffentlich bekannt.
 2 Sie informiert mit eingeschriebenem Brief folgende Personen über die Verwertung,
 
 sofern diese der Zollverwaltung bekannt sind und Wohnsitz oder ein Zustelldomizil
-in der Schweiz haben:8
+in der Schweiz haben:10
 
-4
-5
 6
 7
 8
+9
+10
 
 a.
 
@@ -329,8 +329,7 @@ die Eigentümerin oder den Eigentümer des Zollpfands;
 
 c.
 
-die Personen, in deren Besitz oder Gewahrsam sich die Ware oder Sache
-befindet.
+die Personen, in deren Besitz oder Gewahrsam sich die Ware oder Sache befindet.
 
 Fassung gemäss Ziff. I der V des EFD vom 25. Febr. 2011, in Kraft seit 1. April 2011
 (AS 2011 1073).
@@ -350,7 +349,7 @@ Art. 20
 Zollordnung im Allgemeinen
 
 Steigerungsbedingungen
-(Art. 87 Abs. 3 ZG; Art. 221d ZV)9
+(Art. 87 Abs. 3 ZG; Art. 221d ZV)11
 
 1 Die Zollverwaltung stellt vor der Versteigerung die Steigerungsbedingungen auf.
 
@@ -370,7 +369,7 @@ die Zahlungsweise; und
 d.
 
 den Hinweis, dass keine Gewährleistung für die versteigerten Waren erfolgt
-(Art. 234 Abs. 3 des Obligationenrechts, OR10).
+(Art. 234 Abs. 3 des Obligationenrechts, OR12).
 
 2 Die Zollverwaltung legt den Mindestzuschlagspreis so fest, dass er dem Betrag der
 
@@ -378,7 +377,7 @@ Forderung entspricht, für die das Zollpfand haftet.
 Art. 21
 
 Verfahren
-(Art. 87 Abs. 3 ZG; Art. 221d ZV)11
+(Art. 87 Abs. 3 ZG; Art. 221d ZV)13
 
 1 Die
 
@@ -395,23 +394,23 @@ höheres Angebot zu erwarten ist.
 4 Sie muss über die Versteigerung ein Protokoll führen und eine Kopie davon der
 
 Zollverwaltung zustellen.
-5 Eine Anfechtung der Versteigerung nach Artikel 230 OR12 ist zulässig.
+5 Eine Anfechtung der Versteigerung nach Artikel 230 OR14 ist zulässig.
 
 Art. 22
 
 Bezahlung des Steigerungspreises
-(Art. 87 Abs. 3 ZG; Art. 221d ZV)13
+(Art. 87 Abs. 3 ZG; Art. 221d ZV)15
 
 1 Die Person, die den Zuschlag erhalten hat, ist an ihr Angebot gebunden (Art. 231
 
-OR14).
+OR16).
 
-9
-10
 11
 12
 13
 14
+15
+16
 
 6
 
@@ -429,12 +428,10 @@ Zollverordnung des EFD
 
 631.011
 
-2 Die
+2 Die versteigerte Ware oder Sache wird erst nach Bezahlung oder geleisteter Si-
 
-versteigerte Ware oder Sache wird erst nach Bezahlung oder geleisteter
-Sicherheit ausgehändigt. Die Aufbewahrung erfolgt auf Rechnung und Gefahr der
+cherheit ausgehändigt. Die Aufbewahrung erfolgt auf Rechnung und Gefahr der
 Steigerin oder des Steigerers.
-
 3 Kommt die Steigerin oder der Steigerer den Verpflichtungen nicht nach, so kann
 
 die Zollverwaltung entweder den Rücktritt vom Kaufvertrag erklären oder die Vollstreckung der Kaufpreisforderung unter Inanspruchnahme der geleisteten Sicherheit
@@ -442,7 +439,7 @@ einleiten.
 Art. 23
 
 Zweite Versteigerung
-(Art. 87 Abs. 3 ZG; Art. 221d ZV)15
+(Art. 87 Abs. 3 ZG; Art. 221d ZV)17
 
 1 Wurde kein Zuschlag erteilt oder der Rücktritt vom Kaufvertrag erklärt, so wird
 
@@ -452,11 +449,11 @@ eine zweite Versteigerung angeordnet.
 4 Wird das Zollpfand auch nach der zweiten Versteigerung nicht verkauft, so erfolgt
 
 ein Freihandverkauf.
-Art. 24 und 2516
+Art. 24 und 2518
 Art. 26
 
 Verkauf von Wertpapieren
-(Art. 87 Abs. 3 ZG; Art. 221d ZV)17
+(Art. 87 Abs. 3 ZG; Art. 221d ZV)19
 
 1 Die Zollverwaltung setzt vor dem Verkauf hinterlegter Wertpapiere eine Frist zur
 
@@ -476,9 +473,9 @@ die gesetzte Frist zur Bezahlung der Zollschuld nach Artikel 196 ZV unbenützt v
 Schweizerische Nationalbank.
 4 Im Übrigen gilt Artikel 25 sinngemäss.
 
-15
-16
 17
+18
+19
 
 Fassung des Verweises gemäss Ziff. I der V des EFD vom 27. Juni 2012, in Kraft seit
 1. Aug. 2012 (AS 2012 3845).
@@ -497,7 +494,7 @@ Zollordnung im Allgemeinen
 Art. 27
 
 Funktionen und Grade im Grenzwachtkorps
-(Art. 91 Abs. 1 ZG; Art. 221a Abs. 3 ZV)18
+(Art. 91 Abs. 1 ZG; Art. 221a Abs. 3 ZV)20
 
 1 Die Funktionen der Angehörigen des Grenzwachtkorps und die den Funktionen
 
@@ -511,7 +508,7 @@ det die Chefin oder der Chef des Grenzwachtkorps, ob der bisherige Grad beibehal
 4 Die Chefin oder der Chef des Grenzwachtkorps kann Angehörigen des Grenz-
 
 wachtkorps, die in Ausübung ihrer Funktion eine Aufgabe erfüllen, die besondere
-Ansprüche stellt, vorübergehend einen höheren Grad verleihen.19
+Ansprüche stellt, vorübergehend einen höheren Grad verleihen.21
 Art. 28
 
 Vereinbarungen über die Erfüllung polizeilicher Aufgaben
@@ -523,13 +520,13 @@ die Erfüllung polizeilicher Aufgaben im Grenzraum abzuschliessen.
 Art. 29
 
 Zollkreise
-(Art. 91 Abs. 1 ZG; Art. 221a Abs. 2 ZV)20
+(Art. 91 Abs. 1 ZG; Art. 221a Abs. 2 ZV)22
 
 Das Gebiet der Eidgenossenschaft besteht aus den folgenden vier Zollkreisen:
 
-18
-19
 20
+21
+22
 
 8
 
@@ -562,7 +559,7 @@ Fassung des Verweises gemäss Ziff. I der V des EFD vom 25. Febr. 2011, in Kraft
 
 Zollverordnung des EFD
 
-Art. 29a21
+Art. 29a23
 
 631.011
 
@@ -616,7 +613,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2007 in Kraft.
 
-21
+23
 
 Eingefügt durch Ziff. I der V des EFD vom 25. Febr. 2011, in Kraft seit 1. April 2011
 (AS 2011 1073).
@@ -627,8 +624,8 @@ Eingefügt durch Ziff. I der V des EFD vom 25. Febr. 2011, in Kraft seit 1. Apri
 
 Zollordnung im Allgemeinen
 
-Anhang 122
-(Art. 2)
+Anhang 124
+(Art. 3)
 
 Zolltarif für den Reiseverkehr
 Zolltarifgruppe
@@ -637,240 +634,68 @@ Warenbezeichnung
 
 1
 
-Fleisch und geniessbare Schlachtnebenprodukte
-von Tieren der Rindvieh-, Schweine-, Schaf- oder
-Ziegengattung, von Pferden, Eseln, Maultieren oder
-Mauleseln, frisch, gekühlt oder gefroren:
-– bis 0,5 kg pro Person
-– 0,5 kg übersteigende Menge
+Fleisch und Fleischzubereitungen, mit Ausnahme von
+Wild
+
+17.– je kg
 
 2
 
-Pauschalansatz
-Franken
+Butter, Rahm
 
-zollfrei
-20.— je kg
-
-Fleisch und geniessbare Schlachtnebenprodukte von
-Tieren der Zolltarifgruppe 1, gesalzen, getrocknet
-oder geräuchert;
-Fleisch und geniessbare Schlachtnebenprodukte von
-Hausgeflügel aller Art, frisch, gekühlt, gefroren,
-gesalzen, getrocknet oder geräuchert;
-Würste und ähnliche Erzeugnisse aus Fleisch,
-geniessbaren Schlachtnebenprodukten oder Blut von
-Tieren der Zolltarifgruppe 1 und Hausgeflügel;
+16.– je kg/l
 
 3
 
+Öle, Fette, Margarine zu Speisezwecken
+
+2.– je kg/l
+
 4
 
-5
+Alkoholische Getränke:
+– mit einem Alkoholgehalt bis 18 % Vol.
+– mit einem Alkoholgehalt von über 18 % Vol.
+
+2.– je l
+15.– je l
+
+Tabakfabrikate:
+– Zigaretten/Zigarren
+– andere Tabakfabrikate
+
+–.25 je Stück
+–.10 je Gramm
 
 6
 
-22
+Treibstoffe
 
-10
-
-Fleischzubereitungen und Fleischkonserven von
-Tieren der Zolltarifgruppe 1 und Hausgeflügel:
-– bis 3,5 kg pro Person
-– 3,5 kg übersteigende Menge
-
-zollfrei
-13.— je kg
-
-Butter und Rahm:
-– bis 1 kg/l pro Person
-– 1 kg/l übersteigende Menge
-
-zollfrei
-16.— je kg/l
-
-Milch und andere Milchprodukte
-(ohne Käse und Quark):
-– bis 5 kg/l pro Person
-– 5 kg/l übersteigende Menge
-
-zollfrei
-3.— je kg/l
-
-Vogeleier in der Schale:
-– bis 2,5 kg pro Person
-– 2,5 kg übersteigende Menge
-
-zollfrei
-3.70 je kg
-
-Schnittblumen:
-– bis 20 kg pro Person
-– 20 kg übersteigende Menge
-
-zollfrei
-35.— je kg
-
-Bereinigt gemäss Ziff. III der V des EFD vom 3. März 2008 (AS 2008 693), Ziff. II der V
-des EFD vom 25. Febr. 2011 (AS 2011 1073) und Ziff. I der V des EFD vom 4. März
-2013, in Kraft seit 1. April 2013 (AS 2013 811).
-
-631.011
-
-Zollverordnung des EFD
-
-Zolltarifgruppe
-
-Warenbezeichnung
+–.75 je l
 
 7
 
-Gemüse, frisch oder gefroren:
-– je Sorte bis 20 kg pro Person
-– 20 kg übersteigende Menge
+Andere Waren
 
 zollfrei
-3.70 je kg
 
-Äpfel, Birnen, Quitten, Pflaumen, Zwetschgen,
-Reineclauden, Mirabellen, Aprikosen, Kirschen,
-Erdbeeren, Himbeeren, Johannisbeeren, Brombeeren
-und Cassis, frisch:
-– je Sorte bis 20 kg pro Person
-– 20 kg übersteigende Menge
+5
 
-zollfrei
-3.50 je kg
-
-Kartoffelerzeugnisse, wie Kartoffelmehl, -flocken,
-Pommes-Chips, Pommes frites:
-– bis 2,5 kg pro Person
-– 2,5 kg übersteigende Menge
-
-zollfrei
-7.50 je kg
-
-Getreide, ausgenommen Reis; Müllereierzeugnisse:
-– je Sorte bis 20 kg pro Person
-– 20 kg übersteigende Menge
-
-zollfrei
-1.50 je kg
-
-Öle, Fette und Margarine zu Speisezwecken:
-– bis 4 kg/l pro Person
-– 4 kg/l übersteigende Menge
-
-zollfrei
-2.10 je kg/l
-
-Apfel-, Birnen- und Traubensaft, unvergoren,
-ohne Alkohol; Apfel- und Birnenwein:
-– bis 3 l pro Person
-– 3 l übersteigende Menge
-
-zollfrei
-–. 90 je l
-
-8
-
-9
+24
 
 10
 
-11
-
-12
-
-13
-
 Pauschalansatz
-Franken
+in Franken
 
-Wein aus frischen Weintrauben:
-– Schaumwein
-– Naturwein roter und weisser
-– bis 20 l pro Person
-– 20 l übersteigende Menge
-
-–.60 je l
-3.— je l
-
-14
-
-Andere gegorene Getränke
-
-–.25 je l
-
-15
-
-Süss- und Wermutweine sowie andere Weine aus
-frischen Weintrauben, mit Pflanzen oder anderen
-Stoffen aromatisiert:
-– bis 22 % Vol.
-– über 22 % Vol.
-
-16
-
-Branntwein, Likör und andere Spirituosen:
-– bis 20 % Vol.
-– über 20 bis 40 % Vol.
-– über 40 bis 60 % Vol.
-– über 60 % Vol.
-
-1.30 je l
-
-3.50 je l
-gemäss
-Zolltarifgruppe 16
-6.— je l
-12.— je l
-18.— je l
-23.— je l
-
-11
-
-631.011
-
-Zollordnung im Allgemeinen
-
-Zolltarifgruppe
-
-Warenbezeichnung
-
-17
-
-Tabakwaren:
-– Zigarren
-– Zigaretten
-– Feinschnitttabak (Zigarettentabak)
-– Schnitttabak (Pfeifentabak)
-
-18
-
-Treibstoffe
-
-19
-
-Andere Waren
-
-12
-
-Pauschalansatz
-Franken
-
-18.— je kg
-165.— je kg
-77.— je kg
-16.— je kg
-–.75 je l
-zollfrei
+Fassung gemäss Ziff. I der V des EFD vom 2. April 2014, in Kraft seit 1. Juli 2014
+(AS 2014 983).
 
 631.011
 
 Zollverordnung des EFD
 
-Anhang 223
+Anhang 225
 (Art. 27 Abs. 1)
 
 Funktionen und Grade im Grenzwachtkorps
@@ -936,12 +761,12 @@ Teamchef/in Sonderformation (SOFO)
 
 Adjutant im GWK
 
-23
+25
 
 Bereinigt gemäss Ziff. II der V des EFD vom 25. Febr. 2011, in Kraft seit
 1. April 2011 (AS 2011 1073).
 
-13
+11
 
 631.011
 
@@ -973,7 +798,7 @@ Sachbearbeiter/in mit besonderen Aufgaben
 Grenzwächter/in
 Sachbearbeiter/in
 
-14
+12
 
 Korporal im GWK, Gefreiter im
 GWK oder Grenzwächter
@@ -987,49 +812,49 @@ Anhang 3
 Aufhebung bisherigen Rechts
 Folgende Erlasse werden aufgehoben:
 
-24
-25
 26
 27
 28
 29
 30
 31
+32
+33
 
 1.
 
-Verfügung des EFZD vom 5. Oktober 195924 betreffend das Zollausschlussgebiet Samnaun und Sampuoir
+Verfügung des EFZD vom 5. Oktober 195926 betreffend das Zollausschlussgebiet Samnaun und Sampuoir
 
 2.
 
-Verordnung vom 24. August 197325 über Zollermässigung auf Übersiedlungsgut-Motorfahrzeugen
+Verordnung vom 24. August 197327 über Zollermässigung auf Übersiedlungsgut-Motorfahrzeugen
 
 3.
 
-Verfügung des EFZD vom 1. März 196826 über die Transitlagerung in den
+Verfügung des EFZD vom 1. März 196828 über die Transitlagerung in den
 Rheinhäfen
 
 4.
 
-Verfügung des EFZD vom 31. Dezember 196427 über die Transitlagerung
+Verfügung des EFZD vom 31. Dezember 196429 über die Transitlagerung
 von Getreide und ähnlichen Massengütern in den Rheinhäfen
 
 5.
 
-Verordnung vom 4. April 197228 über die Zollbehandlung von Sömmerungs- und Winterungsvieh
+Verordnung vom 4. April 197230 über die Zollbehandlung von Sömmerungs- und Winterungsvieh
 
 6.
 
-Verordnung des EFD vom 1. Februar 200229 über den Zolltarif für den Reisendenverkehr
+Verordnung des EFD vom 1. Februar 200231 über den Zolltarif für den Reisendenverkehr
 
 7.
 
-Verordnung des EFD vom 10. Dezember 200230 über die Strafkompetenzen
+Verordnung des EFD vom 10. Dezember 200232 über die Strafkompetenzen
 der Zollverwaltung
 
 8.
 
-Reglement vom 2. Dezember 197131 über die zollfreie Einfuhr von Kriegsmaterial das Bundes
+Reglement vom 2. Dezember 197133 über die zollfreie Einfuhr von Kriegsmaterial das Bundes
 
 [AS 1959 877]
 [AS 1973 1389]
@@ -1040,10 +865,10 @@ Reglement vom 2. Dezember 197131 über die zollfreie Einfuhr von Kriegsmaterial 
 [AS 2002 4206]
 Sammelband des Militäramtsblatts (SMA) 88 970
 
-15
+13
 
 631.011
 
-16
+14
 
 Zollordnung im Allgemeinen
