@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.1"
 title: "Gesetz über das Staatspersonal"
 lang: "de"
-version: "2014-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/126.1/versions/4221/show_as_json"
+version: "2014-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/126.1/versions/4316/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15992"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über das Staatspersonal
 
-Vom 27.09.1992 (Stand 01.01.2014)
+Vom 27.09.1992 (Stand 01.07.2014)
 
 Der Kantonsrat von Solothurn
 
@@ -382,7 +382,7 @@ Einzelheiten regelt der Regierungsrat in der Verordnung.
 
 ###### § 43\* Rückerstattung von Entschädigungen
 
-<sup>1</sup> Mitglieder des Regierungsrates und Staatsbedienstete, welche in Vertretung des Kantons in Unternehmen des öffentlichen oder privaten Rechts tätig sind, haben mit Ausnahme der Sitzungsgelder und der Spesenvergütungen alle Entschädigungen an die Staatskasse abzugeben.
+<sup>1</sup> Mitglieder des Regierungsrates und Staatsbedienstete, welche in Vertretung des Kantons in Unternehmen des öffentlichen oder privaten Rechts tätig sind, haben mit Ausnahme der Spesenvergütungen alle Entschädigungen an die Staatskasse abzugeben.\*
 
 ### 2.3.2. Rechte
 
@@ -703,6 +703,7 @@ GS 92, 594
 | 22.03.2011 | 01.09.2011 | § 27 Abs. 2 | aufgehoben | GS 9, 2011 |
 | 24.01.2012 | 01.08.2012 | § 3 Abs. 1 | geändert | GS 2012, 5 |
 | 03.07.2013 | 01.01.2014 | § 47 Abs. 3 | geändert | GS 2013, 29 |
+| 18.03.2014 | 01.07.2014 | § 43 Abs. 1 | geändert | GS 2014, 12 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -763,6 +764,7 @@ GS 92, 594
 | § 39 Abs. 4 | 31.01.2007 | 25.05.2007 | geändert | - |
 | § 42 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
 | § 43 | 31.01.2007 | 25.05.2007 | totalrevidiert | - |
+| § 43 Abs. 1 | 18.03.2014 | 01.07.2014 | geändert | GS 2014, 12 |
 | § 44 | 31.01.2007 | 25.05.2007 | totalrevidiert | - |
 | § 45 | 21.02.2001 | 01.01.2003 | totalrevidiert | - |
 | § 45 Abs. 4 | 31.01.2007 | 25.05.2007 | geändert | - |
