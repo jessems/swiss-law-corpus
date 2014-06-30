@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/747"
 title: "Verordnung vom 23. November 2005 über das Schlachten und die Fleischkontrolle (VSFK)"
 short: "VSFK"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/747/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-747-20140101-de-pdf-a.pdf"
+version: "2014-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/747/20140701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-747-20140701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 817.190
 
 (VSFK)
-vom 23. November 2005 (Stand am 1. Januar 2014)
+vom 23. November 2005 (Stand am 1. Juli 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 37 und 46 des Lebensmittelgesetzes vom 9. Oktober 19921,
@@ -154,7 +154,7 @@ tierischen Nebenprodukten, in Kraft seit 1. Juli 2011 (AS 2011 2699).
 SR 916.441.22
 SR 916.401
 
-Schlachten und Fleischkontrolle
+Schlachten und Fleischkontrolle. V
 
 l.
 
@@ -283,12 +283,11 @@ Fortbildung der Personen im öffentlichen Veterinärdienst, in Kraft seit 1. Apr
 Aufgehoben durch Ziff. I der V vom 29. Okt. 2008, mit Wirkung seit 1. Jan. 2009
 (AS 2008 5169).
 
-Schlachten und Fleischkontrolle
+Schlachten und Fleischkontrolle. V
 
-a.
+817.190
 
-…19
-
+a.19 …
 b.
 
 Auflagen der Betriebsbewilligung nicht erfüllt werden;
@@ -300,8 +299,6 @@ die Schlachthygiene wiederholt beanstandet worden ist;
 d.
 
 Mängel nicht innert der festgesetzten Frist behoben werden.
-
-817.190
 
 3. Kapitel: Schlachten und Schlachthygiene
 1. Abschnitt: Anforderungen an Tiere
@@ -438,7 +435,7 @@ Die Bezeichnung gemäss Anhang 2 Ziff. 2 der V vom 24. Jan. 2007 über die Aus-,
 (AS 2007 561). Die Anpassung wurde im ganzen Text vorgenommen.
 Fassung gemäss Ziff. I der V vom 29. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5169).
 
-Schlachten und Fleischkontrolle
+Schlachten und Fleischkontrolle. V
 
 817.190
 
@@ -570,7 +567,7 @@ Ziff. II 2, 2008 1189. AS 2011 2699 Anhang 8 Ziff. I]. Siehe heute: die V vom
 25. Mai 2011 (SR 916.441.22).
 Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4807).
 
-Schlachten und Fleischkontrolle
+Schlachten und Fleischkontrolle. V
 
 817.190
 
@@ -726,7 +723,7 @@ Tierhaltern Auskünfte zu den Informationen nach Absatz 1 verlangen.
 
 SR 812.212.27
 
-Schlachten und Fleischkontrolle
+Schlachten und Fleischkontrolle. V
 
 Art. 23
 
@@ -752,7 +749,7 @@ c.
 
 die voraussichtliche Anzahl der zur Schlachtung angemeldeten Tiere;
 
-d.e. …34
+d. und e.34 …
 f.
 
 die obligatorischen Gesundheitsmeldungen.
@@ -880,7 +877,7 @@ Fassung gemäss Anhang 2 Ziff. 2 der V vom 24. Jan. 2007 über die Aus-, Weiter-
 Fortbildung der Personen im öffentlichen Veterinärdienst, in Kraft seit 1. April 2007
 (AS 2007 561).
 
-Schlachten und Fleischkontrolle
+Schlachten und Fleischkontrolle. V
 
 817.190
 
@@ -1044,7 +1041,7 @@ Laboruntersuchungen
 Fassung gemäss Ziff. I der V vom 29. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5169).
 Fassung gemäss Ziff. I der V vom 29. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5169).
 
-Schlachten und Fleischkontrolle
+Schlachten und Fleischkontrolle. V
 
 817.190
 
@@ -1207,7 +1204,7 @@ oder des Eigentümers des Schlachttierkörpers mitzuteilen.
 
 16
 
-Schlachten und Fleischkontrolle
+Schlachten und Fleischkontrolle. V
 
 817.190
 
@@ -1351,7 +1348,7 @@ Vorschriften entsprechen.
 SR 916.401
 Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4807).
 
-Schlachten und Fleischkontrolle
+Schlachten und Fleischkontrolle. V
 
 Art. 40
 
@@ -1489,7 +1486,7 @@ Fassung gemäss Anhang 2 Ziff. 2 der V vom 24. Jan. 2007 über die Aus-, Weiter-
 Fortbildung der Personen im öffentlichen Veterinärdienst, in Kraft seit 1. April 2007
 (AS 2007 561).
 
-Schlachten und Fleischkontrolle
+Schlachten und Fleischkontrolle. V
 
 Art. 49
 
@@ -1615,10 +1612,7 @@ b.
 
 die Anlagen und Einrichtungen einwandfrei unterhalten.
 
-c.
-
-…66
-
+c.66 …
 3 Art und Umfang der Überprüfung der einzelnen Schlachtanlagen richten sich nach
 
 den Ergebnissen der Risikobewertung. Bei der Risikobewertung werden berücksichtigt:
@@ -1649,7 +1643,7 @@ SR 817.0
 Aufgehoben durch Ziff. I der V vom 29. Okt. 2008, mit Wirkung seit 1. Jan. 2009
 (AS 2008 5169).
 
-Schlachten und Fleischkontrolle
+Schlachten und Fleischkontrolle. V
 
 817.190
 
@@ -1816,7 +1810,7 @@ Fassung gemäss Anhang 2 Ziff. 2 der V vom 24. Jan. 2007 über die Aus-, Weiter-
 Fortbildung der Personen im öffentlichen Veterinärdienst, in Kraft seit 1. April 2007
 (AS 2007 561).
 
-Schlachten und Fleischkontrolle
+Schlachten und Fleischkontrolle. V
 
 817.190
 
@@ -1984,7 +1978,7 @@ Fassung gemäss Anhang 2 Ziff. 2 der V vom 24. Jan. 2007 über die Aus-, Weiter-
 Fortbildung der Personen im öffentlichen Veterinärdienst, in Kraft seit 1. April 2007
 (AS 2007 561).
 
-Schlachten und Fleischkontrolle
+Schlachten und Fleischkontrolle. V
 
 817.190
 
@@ -2098,10 +2092,11 @@ e.
 
 die Gesundheitsmeldungen.
 
-4 Die leitende Tierärztin oder der leitende Tierarzt übermittelt die Daten dem kanto-
+4 Die leitende Tierärztin oder der leitende Tierarzt übermittelt die Daten dem kan-
 
-nalen Veterinäramt zur Eingabe in das zentrale Informationssystem nach Artikel 65a
-der Tierseuchenverordnung vom 27. Juni 199588.89
+tonalen Veterinäramt zur Eingabe in das Informationssystem für Vollzugsdaten des
+öffentlichen Veterinärdienstes (ASAN) nach der Verordnung vom 6. Juni 201488 über
+die Informationssysteme für den öffentlichen Veterinärdienst.89
 
 8. Kapitel: Gebühren
 Art. 63
@@ -2119,14 +2114,12 @@ b.92 Tiere der Rindergattung, die jünger
 sind als 6 Wochen
 c. Schaf
 d. Ziege
-e. Schwein
-f. Pferd
-g. anderes Schlachtvieh
 86
 
 87
 88
 89
+
 90
 91
 92
@@ -2146,15 +2139,9 @@ höchstens
 3.—
 0.30
 0.30
-1.50
-4.50
-4.50
 
 8.—
 8.—
-8.—
-8.—
-12.—
 8.—
 
 Fassung gemäss Anhang 2 Ziff. 2 der V vom 24. Jan. 2007 über die Aus-, Weiter- und
@@ -2162,22 +2149,30 @@ Fortbildung der Personen im öffentlichen Veterinärdienst, in Kraft seit 1. Apr
 (AS 2007 561).
 Fassung gemäss Ziff. II 1 der V vom 16. Mai 2007, in Kraft seit 1. Juli 2007
 (AS 2007 2711).
-SR 916.401
-Eingefügt durch Anhang Ziff. 4 der Tierseuchenverordnung vom 15. Nov. 2006, in Kraft
-seit 1. Jan. 2009 (AS 2006 5217, 2008 5587 Abs. 1 Bst. b).
+SR 916.408
+Eingefügt durch Anhang Ziff. 4 der Tierseuchenverordnung vom 15. Nov. 2006
+(AS 2006 5217). Fassung gemäss Anhang 3 Ziff. II 6 der V vom 6. Juni 2014 über die
+Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014
+(AS 2014 1691).
 Fassung gemäss Ziff. I der V vom 29. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5169).
 Fassung gemäss Ziff. I der V vom 29. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5169).
 Fassung gemäss Ziff. I der V vom 29. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5169).
 
 817.190
 
-Schlachten und Fleischkontrolle
+Schlachten und Fleischkontrolle. V
 
+e.
+f.
+g.
 h.
 i.93
 j.
 k.
 
+Schwein
+Pferd
+anderes Schlachtvieh
 Hausgeflügel, Hauskaninchen
 Gehegewild
 Federwild, Hasen
@@ -2185,6 +2180,9 @@ anderes Wild
 
 Franken
 mindestens
+1.50
+4.50
+4.50
 0.01
 0.75
 0.01
@@ -2192,6 +2190,9 @@ mindestens
 
 Franken
 höchstens
+8.—
+12.—
+8.—
 0.20
 8.—
 0.20
@@ -2264,7 +2265,7 @@ Zeitpunkt in Kraft gesetzt.96
 
 Inkrafttreten am 1. Jan. 2007 gemäss V vom 15. Nov. 2006 (AS 2006 4809).
 
-Schlachten und Fleischkontrolle
+Schlachten und Fleischkontrolle. V
 
 817.190
 Anhang97
@@ -2294,17 +2295,5 @@ Die Änderungen können unter AS 2005 5493 konsultiert werden.
 817.190
 
 32
-
-Lebensmittel und Gebrauchsgegenstände
-
-Schlachten und Fleischkontrolle
-
-817.190
-
-33
-
-817.190
-
-34
 
 Lebensmittel und Gebrauchsgegenstände
