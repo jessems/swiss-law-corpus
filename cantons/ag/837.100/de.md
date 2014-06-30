@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "837.100"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/837.100/versions/1390/show_as_json"
+version: "2014-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/837.100/versions/2001/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/726"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Einführungsgesetz zum Bundesgesetz über die Krankenversicherung
 
 (EG KVG)
 
-Vom 05.09.1995 (Stand 01.01.2011)
+Vom 05.09.1995 (Stand 01.07.2014)
 
 Der Grosse Rat des Kantons Aargau,
 
-gestützt auf Art. 6, 19, 23, 43–50, 55, 65, 66, 82, 97 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^1], auf Art. 47 des Versicherungsaufsichtsgesetzes vom 23. Juni 1978[^2] sowie auf § 39 der Kantonsverfassung vom 25. Juni 1980,
+gestützt auf die Art. 6, 19, 23, 43–50, 55, 64a, 65, 66, 82 und 97 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^1], Art. 85 des Versicherungsaufsichtsgesetzes vom 17. Dezember 2004[^2] sowie § 39 der Kantonsverfassung vom 25. Juni 1980, \*
 
 beschliesst:
 
@@ -227,6 +227,80 @@ bei der SVA Aargau die Drittauszahlung des Anspruchs beantragen.
 
 <sup>3</sup> Der Kanton richtet der SVA Aargau und den Versicherern vierteljährlich Akontozahlungen aus. \*
 
+# 7<sup>bis</sup> Nichtbezahlung von Prämien und Kostenbeteiligungen \*
+
+###### § 29a \* Durchführungsstelle
+
+<sup>1</sup> Die SVA Aargau, als zuständige kantonale Behörde für den Bereich «Nichtbezahlung von Prämien und Kostenbeteiligungen», führt eine Durchführungsstelle.
+
+<sup>2</sup> Die Durchführungsstelle hat insbesondere den Datenaustausch mit den Versicherern und den Gemeinden zu gewährleisten, die Zahlungen abzuwickeln und die Liste der säumigen Versicherten gemäss Art. 64a Abs. 7 KVG zu führen.
+
+###### § 29b \* Meldung über ausstehende Prämien und Kostenbeteiligungen
+
+<sup>1</sup> Die Versicherer melden der Durchführungsstelle die Schuldnerinnen und Schuldner, die wegen ausstehender Prämien und Kostenbeteiligungen betrieben wurden sowie alle versicherten Personen, die von der Betreibung betroffen sind.
+
+<sup>2</sup> Zusammen mit der Betreibungsmeldung gibt der Versicherer folgende Daten der Schuldnerinnen und Schuldner sowie der versicherten Personen, die von der Betreibung betroffen sind, bekannt:
+
+- a) Namen und Vornamen,
+- b) Geschlecht,
+- c) Geburtsdatum,
+- d) Wohnsitz,
+- e) AHV-Versichertennummer.
+
+###### § 29c \* Liste der säumigen Versicherten
+
+<sup>1</sup> Die Durchführungsstelle setzt die Personen gemäss § 29b auf die Liste der säumigen Versicherten, wenn
+
+- a) sie nicht nur Schuldnerin oder Schuldner sind,
+- b) kein Ausschlusskriterium gemäss § 29d vorliegt,
+- c) innert 30 Tagen nach Information der Schuldnerinnen und Schuldner sowie der volljährigen von der Betreibung betroffenen versicherten Personen über den Eingang einer Betreibungsmeldung weder die vollständige Bezahlung der ausstehenden Forderungen noch die Einstellung des Betreibungsverfahrens zu verzeichnen ist.
+
+<sup>2</sup> Zugang zur Liste haben
+
+- a) die Durchführungsstelle,
+- b) die Aargauer Gemeinden für ihre Einwohnerinnen und Einwohner,
+- c) die nach KVG zugelassenen Leistungserbringer im konkreten Leistungsfall.
+
+<sup>3</sup> Der Regierungsrat regelt die Modalitäten des Zugriffsrechts durch Verordnung.
+
+###### § 29d \* Ausschlusskriterien
+
+<sup>1</sup> Nicht in die Liste der säumigen Versicherten aufgenommen werden
+
+- a) Kinder bis zum vollendeten 18. Altersjahr,
+- b) Versicherte, die Ergänzungsleistungen zur AHV/IV oder Sozialhilfe beziehen.
+
+<sup>2</sup> Zur Bestimmung der Personen gemäss Absatz 1 lit. b kann die Durchführungsstelle anhand der AHV-Versichertennummer einen Abgleich zwischen den volljährigen von der Betreibung betroffenen versicherten Personen und den im System der SVA Aargau erfassten Personen, die Ergänzungsleistungen oder Sozialhilfe beziehen, vornehmen.
+
+###### § 29e \* Löschung des Listeneintrags
+
+<sup>1</sup> Der Eintrag in die Liste der säumigen Versicherten wird gelöscht
+
+- a) mit der Mitteilung des Versicherers, dass die ausstehenden Forderungen vollständig bezahlt sind,
+- b) mit der Genehmigung eines Gesuchs um Ergänzungsleistungen oder Sozialhilfe,
+- c) bei Verlegung des zivilrechtlichen Wohnsitzes in einen anderen Kanton.
+
+<sup>2</sup> Die Durchführungsstelle informiert die betroffene Person umgehend über die Löschung.
+
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten durch Verordnung.
+
+###### § 29f \* Datenaustausch zwischen der Durchführungsstelle und den Gemeinden
+
+<sup>1</sup> Die Kommunikation zwischen der Durchführungsstelle und den Gemeinden erfolgt elektronisch gemäss den Vorgaben der Durchführungsstelle. Namentlich haben die Gemeinden
+
+- a) der Durchführungsstelle zu melden, wenn eine auf der Liste der säumigen Versicherten stehende Person ihren zivilrechtlichen Wohnsitz in einen anderen Kanton verlegt,
+- b) alle Personen zu erfassen, die Sozialhilfe beziehen, und die entsprechenden Daten aktuell zu halten.
+
+<sup>2</sup> Der Regierungsrat kann ergänzende Vorschriften zum Datenaustausch durch Verordnung erlassen.
+
+###### § 29g \* Organisation
+
+<sup>1</sup> Der Vollzug des Bereichs «Nichtbezahlung von Prämien und Kostenbeteiligungen» und der Betrieb der Durchführungsstelle wird im Rahmen eines Leistungsauftrags des Regierungsrats der SVA Aargau übertragen.
+
+<sup>2</sup> Das zuständige Departement schliesst mit der SVA einen Vertrag über die Einzelheiten des Leistungsauftrags ab und überwacht den Vollzug.
+
+<sup>3</sup> Der Kanton richtet der SVA eine kostendeckende Verwaltungsentschädigung aus. Diese wird vom Regierungsrat jeweils mit der Jahresschlussabrechnung nach Anhörung der SVA festgesetzt.
+
 # 8. Rechtspflege
 
 ###### § 30 Verfügung
@@ -238,6 +312,8 @@ bei der SVA Aargau die Drittauszahlung des Anspruchs beantragen.
 - c) zu Unrecht ausgerichtete Leistungen zurückgefordert werden;
 - d) dies von der anspruchsberechtigten Person verlangt wird.
 
+<sup>2</sup> Die Durchführungsstelle gemäss § 29a erlässt eine begründete Verfügung über die Aufnahme in die Liste der säumigen Versicherten, wenn dies von der betroffenen Person verlangt wird. \*
+
 ###### § 31 Rechtsmittel
 
 <sup>1</sup> Gegen Verfügungen und Entscheide nach § 1 kann innert 30 Tagen seit Zustellung beim zuständigen Departement Beschwerde erhoben werden. \*
@@ -245,6 +321,8 @@ bei der SVA Aargau die Drittauszahlung des Anspruchs beantragen.
 <sup>2</sup> Gegen Entscheide des zuständigen Departements kann innert 30 Tagen seit Zustellung beim Verwaltungsgericht Beschwerde erhoben werden. \*
 
 <sup>3</sup> Gegen Verfügungen der SVA Aargau kann innert 30 Tagen bei der SVA Aargau Einsprache erhoben werden. Gegen Einspracheentscheide der SVA Aargau kann innert 30 Tagen beim Versicherungsgericht des Kantons Aargau Beschwerde erhoben werden. \*
+
+<sup>3<sup>bis</sup></sup> Gegen Verfügungen der Durchführungsstelle gemäss § 29a kann innert 30 Tagen bei der Durchführungsstelle Einsprache erhoben werden. Gegen Einspracheentscheide der Durchführungsstelle kann innert 30 Tagen beim Versicherungsgericht des Kantons Aargau Beschwerde erhoben werden. \*
 
 <sup>4</sup> Für das Verfahren gilt das Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^4]; das Beschwerdeverfahren ist kostenpflichtig. \*
 
@@ -288,6 +366,10 @@ bei der SVA Aargau die Drittauszahlung des Anspruchs beantragen.
 ###### § 34 Auszahlung im Jahr 1996
 
 <sup>1</sup> Für das Jahr 1996 wird den Versicherten die Prämienverbilligung auf Grund der Gesuche für das Jahr 1997 ausbezahlt. Sie entspricht der Prämienverbilligung für das Jahr 1997.
+
+###### § 34a \* Übergangsrecht Liste der säumigen Versicherten
+
+<sup>1</sup> Die Aufnahme für Personen in die Liste der säumigen Versicherten hat erstmals wegen ausstehender Forderungen zu erfolgen, die ab Inkrafttreten des teilrevidierten EG KVG in Betreibung gesetzt werden. Entscheidend ist das Datum der Betreibung.
 
 ###### § 35 Änderung und Aufhebung bisherigen Rechts
 
@@ -370,12 +452,25 @@ Gut
 | 23.03.2010 | 01.01.2011 | § 23 Abs. 1 | geändert | 2010/5-07 |
 | 23.03.2010 | 01.01.2011 | § 23 Abs. 2 | geändert | 2010/5-07 |
 | 23.03.2010 | 01.01.2011 | § 32 Abs. 2 | geändert | 2010/5-07 |
+| 24.06.2014 | 01.07.2014 | Ingress | geändert | 2014/4-06 |
+| 24.06.2014 | 01.07.2014 | Titel 7<sup>bis</sup> | eingefügt | 2014/4-06 |
+| 24.06.2014 | 01.07.2014 | § 29a | eingefügt | 2014/4-06 |
+| 24.06.2014 | 01.07.2014 | § 29b | eingefügt | 2014/4-06 |
+| 24.06.2014 | 01.07.2014 | § 29c | eingefügt | 2014/4-06 |
+| 24.06.2014 | 01.07.2014 | § 29d | eingefügt | 2014/4-06 |
+| 24.06.2014 | 01.07.2014 | § 29e | eingefügt | 2014/4-06 |
+| 24.06.2014 | 01.07.2014 | § 29f | eingefügt | 2014/4-06 |
+| 24.06.2014 | 01.07.2014 | § 29g | eingefügt | 2014/4-06 |
+| 24.06.2014 | 01.07.2014 | § 30 Abs. 2 | eingefügt | 2014/4-06 |
+| 24.06.2014 | 01.07.2014 | § 31 Abs. 3<sup>bis</sup> | eingefügt | 2014/4-06 |
+| 24.06.2014 | 01.07.2014 | § 34a | eingefügt | 2014/4-06 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 05.09.1995 | 01.02.1996 | Erstfassung | 1996 S. 36 |
+| Ingress | 24.06.2014 | 01.07.2014 | geändert | 2014/4-06 |
 | § 2 | 30.10.2007 | 01.01.2008 | totalrevidiert | 2008 S. 30 |
 | § 5 | 25.02.2003 | 01.01.2004 | aufgehoben | 2003 S. 284 |
 | § 6 | 25.02.2003 | 01.01.2004 | aufgehoben | 2003 S. 284 |
@@ -409,10 +504,20 @@ Gut
 | § 27 Abs. 2 | 30.10.2007 | 01.01.2008 | aufgehoben | 2008 S. 30 |
 | § 29 Abs. 1 | 30.10.2007 | 01.01.2008 | geändert | 2008 S. 30 |
 | § 29 Abs. 3 | 30.10.2007 | 01.01.2008 | geändert | 2008 S. 30 |
+| Titel 7<sup>bis</sup> | 24.06.2014 | 01.07.2014 | eingefügt | 2014/4-06 |
+| § 29a | 24.06.2014 | 01.07.2014 | eingefügt | 2014/4-06 |
+| § 29b | 24.06.2014 | 01.07.2014 | eingefügt | 2014/4-06 |
+| § 29c | 24.06.2014 | 01.07.2014 | eingefügt | 2014/4-06 |
+| § 29d | 24.06.2014 | 01.07.2014 | eingefügt | 2014/4-06 |
+| § 29e | 24.06.2014 | 01.07.2014 | eingefügt | 2014/4-06 |
+| § 29f | 24.06.2014 | 01.07.2014 | eingefügt | 2014/4-06 |
+| § 29g | 24.06.2014 | 01.07.2014 | eingefügt | 2014/4-06 |
 | § 30 Abs. 1 | 30.10.2007 | 01.01.2008 | geändert | 2008 S. 30 |
+| § 30 Abs. 2 | 24.06.2014 | 01.07.2014 | eingefügt | 2014/4-06 |
 | § 31 Abs. 1 | 30.10.2007 | 01.01.2008 | geändert | 2008 S. 30 |
 | § 31 Abs. 2 | 30.10.2007 | 01.01.2008 | geändert | 2008 S. 30 |
 | § 31 Abs. 3 | 30.10.2007 | 01.01.2008 | geändert | 2008 S. 30 |
+| § 31 Abs. 3<sup>bis</sup> | 24.06.2014 | 01.07.2014 | eingefügt | 2014/4-06 |
 | § 31 Abs. 4 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 372 |
 | § 32 Abs. 2 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 | § 32 Abs. 3 | 04.12.2007 | 01.01.2009 | aufgehoben | 2008 S. 372 |
@@ -420,6 +525,7 @@ Gut
 | § 32a | 04.12.2007 | 01.01.2009 | eingefügt | 2008 S. 372 |
 | § 32b | 04.12.2007 | 01.01.2009 | eingefügt | 2008 S. 372 |
 | § 33 Abs. 1 | 18.03.2008 | 01.01.2009 | geändert | 2008 S. 419 |
+| § 34a | 24.06.2014 | 01.07.2014 | eingefügt | 2014/4-06 |
 
 [^1]: SR 832.10
 [^2]: SR 961.01
