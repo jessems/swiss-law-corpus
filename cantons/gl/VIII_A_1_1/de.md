@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/1/1"
 title: "Gesetz über das Gesundheitswesen"
 lang: "de"
-version: "2013-09-01"
-source: "https://www.lexfind.ch/tolv/38126/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/38127/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7504"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 VIII A/1/1
 Gesetz über das Gesundheitswesen
 (Gesundheitsgesetz)
-Vom 6. Mai 2007 (Stand 1. September 2013)
+Vom 6. Mai 2007 (Stand 1. Juli 2014)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -63,11 +63,10 @@ Aufgaben Kanton
 1
 
 Der Kanton nimmt folgende Aufgaben wahr:
-a.
-die Gesundheitspolizei, namentlich die Verhütung und Bekämpfung
-übertragbarer Krankheiten, die Lebensmittel- und Giftkontrolle sowie
-die Badewasserkontrolle;
-b. * die Sicherstellung der ambulanten und stationären Gesundheitsversorgung einschliesslich der Rettungsdienste, soweit dafür nicht die Gemeinden oder Dritte zuständig sind;
+a. * die Gesundheitspolizei, namentlich die Verhütung und Bekämpfung
+übertragbarer Krankheiten, die Lebensmittel- und Chemikalienkontrolle sowie die Badewasserkontrolle;
+b. * die Sicherstellung der ambulanten und stationären Gesundheitsversorgung einschliesslich der Rettungsdienste, soweit dafür nicht die
+Gemeinden oder Dritte zuständig sind;
 SBE X/4 212
 
 1
@@ -81,8 +80,8 @@ die Überwachung des Heil- und Betäubungsmittelwesens;
 e.
 die Förderung der Weiter- und Fortbildung in Berufen des Gesundheitswesens;
 f. * die Gesundheitsförderung und Prävention;
-g. * die sanitätsdienstliche Versorgung bei ausserordentlichen und besonderen Ereignissen nach Massgabe der Bestimmungen des Gesetzes
-über den Bevölkerungsschutz.
+g. * die sanitätsdienstliche Versorgung bei Ereignissen der besonderen
+und ausserordentlichen Lage nach Massgabe der Bestimmungen dieses und des Gesetzes über den Bevölkerungsschutz 1).
 c.
 
 Art. 5
@@ -96,11 +95,21 @@ a.
 das Bestattungswesen,
 b.
 die Sicherstellung der stationären Langzeitpflege,
-c.
-die Sicherstellung der öffentlichen spitalexternen Krankenpflege.
+c. * die Sicherstellung der ambulanten Langzeitpflege.
 Art. 6 *
 
 ……
+
+Art. 6a *
+
+Zusammenarbeit
+
+1
+
+Der Kanton und die Gemeinden pflegen die Zusammenarbeit untereinander
+sowie mit den Leistungserbringern.
+2
+Der Kanton pflegt die Zusammenarbeit mit anderen Kantonen.
 
 2.2. Zuständigkeiten der Verwaltungsbehörden
 Art. 7
@@ -109,12 +118,10 @@ Regierungsrat
 
 1
 
-Dem Regierungsrat obliegen namentlich:
-a.
-die Sicherstellung der Gesundheitsversorgung, soweit nicht andere
-Organe zuständig sind;
-b.
-der Erlass von Vollzugsbestimmungen und die Bezeichnung der Vollzugsorgane zu diesem Gesetz, soweit nichts anderes bestimmt ist.
+Dem Regierungsrat obliegt die Sicherstellung der Gesundheitsversorgung,
+soweit nicht andere Organe zuständig sind. *
+a. * ……
+b. * ……
 Art. 8
 1
 
@@ -126,7 +133,16 @@ Es vollzieht die eidgenössischen, interkantonalen und kantonalen Erlasse
 sowie die Staatsverträge auf dem Gebiet des Gesundheitswesens, sofern
 die betreffenden Aufgaben nicht ausdrücklich anderen Organen übertragen
 sind.
+
+1)
+
+2
+
+GS V G/1
+
+VIII A/1/1
 3
+
 Insbesondere obliegen ihm:
 a.
 die Anordnung von gesundheitspolizeilichen Massnahmen;
@@ -134,19 +150,33 @@ b.
 die Erteilung von gesundheitspolizeilichen Bewilligungen;
 c.
 Anordnungen im Rahmen der Aufsicht über Einrichtungen der Gesundheitsversorgung und über Berufstätigkeiten im Gesundheitswesen;
-d.
-die Koordination des Sanitätsdienstes in besonderen und ausserordentlichen Lagen;
-2
-
-VIII A/1/1
-die Aufsicht über den zivilen Notfalldienst;
+d. * die Betreuung des Koordinierten Sanitätsdienstes;
+e. * ……
+f.
 die Bezeichnung von Praxen, Einrichtungen und Spitälern, welche die
 Voraussetzungen für eine eingehende Beratung und für eine fachgerechte Durchführung von Schwangerschaftsabbrüchen erfüllen;
 g. * die Koordination von Massnahmen der Gesundheitsförderung und
 Prävention.
-e.
-f.
+Art. 8a *
 
+Koordinierter Sanitätsdienst
+
+1
+
+Das Departement bestellt den Koordinierten Sanitätsdienst, der aus Fachleuten des Gesundheitswesens besteht.
+2
+Der Koordinierte Sanitätsdienst trifft, soweit nötig in Zusammenarbeit mit
+der Kantonalen Führungsorganisation, Vorbereitungen zur Bewältigung von
+Ereignissen sowohl der besonderen als auch der ausserordentlichen Lage,
+die im Anwendungsbereich des Gesetzes über den Bevölkerungsschutz liegen, namentlich bei schweren Unfällen mit vielen Verletzten, Katastrophen,
+flächendeckenden Gesundheitsgefährdungen von Mensch und Tier und dergleichen.
+3
+Zu diesem Zweck erstellt er ein Einsatzkonzept. Dieses stellt sicher, dass
+das notwendige Personal und die erforderlichen Mittel zur Verfügung stehen, um die betroffene Bevölkerung oder Personengruppen medizinisch und
+psychologisch zu versorgen.
+4
+Der Regierungsrat genehmigt das Konzept gemäss Absatz 3 und stellt die
+Finanzierung sicher. Er kann mit anderen Kantonen und Dritten Vereinbarungen abschliessen.
 Art. 9
 
 Weitere kantonale Verwaltungsbehörden
@@ -166,6 +196,9 @@ Ausführungsbestimmungen den Gemeinden zugewiesenen Vollzugsaufgaben.
 2
 Sie können ihre Zuständigkeiten an Ausschüsse, Kommissionen oder beauftragte Personen delegieren.
 
+3
+
+VIII A/1/1
 3. Gesundheitsförderung und Prävention, Gesundheitspolizei
 Art. 11 *
 
@@ -176,11 +209,10 @@ Gesundheitsförderung und Prävention
 Die Gesundheitsförderung bezweckt die Verbesserung des Gesundheitszustandes der Bevölkerung. Die Prävention dient der Verhütung und der Früherkennung von Krankheiten und Gesundheitsgefährdungen.
 2
 Der Regierungsrat erlässt ein Konzept über Gesundheitsförderung und
-Prävention.
+Prävention. Er kann Massnahmen zur Gesundheitsförderung und Prävention
+treffen, Dritte mit solchen Massnahmen beauftragen oder Massnahmen Dritter unterstützen. *
 3
-Er regelt die Gesundheitsförderung und Prävention im Schulwesen. Er
-kann Massnahmen zur Gesundheitsförderung und Prävention treffen, Dritte
-mit solchen Massnahmen beauftragen oder Massnahmen Dritter unterstützen.
+Er regelt die Gesundheitsförderung und Prävention im Schulwesen. *
 Art. 12
 
 Gesundheitspolizeiliche Massnahmen
@@ -188,26 +220,20 @@ Gesundheitspolizeiliche Massnahmen
 1
 
 Gesundheitspolizeiliche Massnahmen bezwecken die Verhütung, Beseitigung oder Minderung von Gesundheitsgefährdungen, welche die Allgemeinheit betreffen, wie Epidemien, Umlauf von gesundheitsgefährdenden
-Lebensmitteln oder Gefährdung durch Gifte.
+Lebensmitteln oder Gefährdung durch Chemikalien. *
 2
-Die Vollzugsbehörden der Ortsgemeinden sind verpflichtet, in ihrem Gebiet
-auftretende Gesundheitsgefährdungen der zuständigen kantonalen Verwaltungsbehörde zu melden.
-
+Die Vollzugsbehörden der Gemeinden sind verpflichtet, in ihrem Gebiet
+auftretende Gesundheitsgefährdungen der zuständigen kantonalen Verwaltungsbehörde zu melden. *
 3
-
-VIII A/1/1
-3
-
 Die zuständige kantonale Verwaltungsbehörde ordnet nötigenfalls die in
 der Bundesgesetzgebung oder im kantonalen Recht vorgesehenen Massnahmen an. Sie kann mit der Durchführung die zuständigen Gemeindeorgane, Fachorganisationen oder Fachpersonen beauftragen. Die Kosten trägt in
 erster Linie der Verursacher und in zweiter Linie der Kanton.
 4
 Der Regierungsrat regelt die Einzelheiten, soweit diese nicht durch übergeordnetes Recht bestimmt sind. Er kann Vereinbarungen mit anderen Kantonen über den gemeinsamen Vollzug oder dessen Übertragung auf ausserkantonale Organe abschliessen.
 Art. 13
+1
 
 Beschlagnahme
-
-1
 
 Die zuständige kantonale Verwaltungsbehörde kann bei Gefahr für die öffentliche Gesundheit Arzneimittel, Einrichtungen, Geräte und Stoffe einziehen.
 2
@@ -216,15 +242,19 @@ Sie verfügt die Rückgabe, sobald keine Gefahr mehr besteht.
 Ist mit einer dauernden Gefahr zu rechnen, so verfügt sie die Verwertung
 oder Vernichtung. Ein Verwertungserlös steht nach Abzug der Kosten dem
 Eigentümer zu. Die Kosten der Vernichtung trägt der Eigentümer.
+
+4
+
+VIII A/1/1
 Art. 14
 
-Lebensmittel und Verkehr mit Giften
+Lebensmittel und Chemikalien *
 
 1
 
-Der Landrat regelt den Vollzug des Bundesgesetzes über Lebensmittel und
-Gebrauchsgegenstände und des Bundesgesetzes über den Verkehr mit Giften.1) Er kann Vereinbarungen mit anderen Kantonen über den gemeinsamen
-Vollzug oder dessen Übertragung auf ausserkantonale Organe abschliessen.
+Der Regierungsrat regelt den Vollzug des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände und des Bundesgesetzes über
+den Schutz vor gefährlichen Stoffen und Zubereitungen. Er kann Vereinbarungen mit anderen Kantonen über den gemeinsamen Vollzug oder dessen
+Übertragung auf ausserkantonale Organe abschliessen. *
 Art. 15
 
 Badewasser
@@ -235,7 +265,8 @@ Die zuständige Verwaltungsbehörde prüft periodisch das Wasser in Badeanstalte
 2
 Sie ordnet geeignete Massnahmen an, wenn die erforderliche Badewasserqualität nicht eingehalten wird oder wenn die öffentliche Gesundheit auf andere Weise gefährdet ist.
 3
-Der Regierungsrat regelt die Einzelheiten.
+Der Regierungsrat regelt die Einzelheiten. Er kann Vereinbarungen mit anderen Kantonen über den gemeinsamen Vollzug oder dessen Übertragung
+auf ausserkantonale Organe beschliessen. *
 
 4. Einrichtungen der Gesundheitsversorgung
 4.1. Leistungen von Kanton und Gemeinden
@@ -247,15 +278,7 @@ Bestand und Aufgabe des Kantonsspitals; Befugnisse
 
 Der Kanton gewährleistet den Betrieb eines Spitals mit Standort im Kanton
 Glarus (Kantonsspital).
-1)
-
-4
-
-GS VIII A/51/1
-
-VIII A/1/1
 2
-
 Das Kantonsspital gewährleistet die Grundversorgung und den Betrieb einer Notfallstation im Kanton. Zur Grundversorgung zählen ärztliche Behandlungen, welche von den Einwohnern des Kantons in bedeutendem Umfang
 benötigt werden und die einer Spitalinfrastruktur bedürfen.
 3
@@ -276,17 +299,23 @@ des Spitalbetriebs und dessen Finanzierung.
 Er kann die Trägerschaft durch eine andere juristische Person als den
 Kanton vorsehen; bei einer privatrechtlichen Trägerschaft muss der Kanton
 die kapital- und stimmenmässige Mehrheit halten.
+5
+
+VIII A/1/1
 3
+
 Er kann die Führung des Spitalbetriebs auf juristische Personen des öffentlichen oder privaten Rechts übertragen.
 4
 Die Rechtsbeziehungen zwischen Kantonsspital und Patienten unterstehen
-dem öffentlichen Recht.
+dem öffentlichen Recht. Die Haftung richtet sich nach dem Staatshaftungsgesetz; dies gilt auch bei Leistungen ausserhalb der Grundversorgung (Art.
+16 Abs. 4) und bei zugelassener ärztlicher Tätigkeit ausserhalb eines Anstellungsverhältnisses zum Kantonsspital. Wird das Kantonsspital oder die Führung des Betriebs auf eine Organisation des Privatrechts übertragen, so haftet dieselbe wie das Gemeinwesen. *
 Art. 16b * Spitalverordnung
 1
 
 Der Landrat regelt die weiteren Belange des Kantonsspitals, namentlich
 die Steuerung der Aufgabenerfüllung durch den Kanton, die Rechtsstellung
-des Spitalpersonals, den Zugang zu den Leistungen und die Tariffestlegung.1)
+des Spitalpersonals, den Zugang zu den Leistungen und das Verfahren
+betreffend Haftung des Kantonsspitals. *
 Art. 17
 
 Rettungsdienste
@@ -305,43 +334,37 @@ Beratungsdienste
 
 Der Kanton sorgt für die vom Bundesrecht verlangten Beratungsdienste.
 Das Departement kann diese Aufgaben Dritten übertragen.
+Art. 19
+1
 
-1)
+Ambulante Langzeitpflege *
 
-GS VIII A/211/1
+Die Gemeinden sorgen für die spitalexterne Grundversorgung, bestehend
+aus der Hilfe und Pflege zu Hause sowie Leistungen der Hauswirtschaft. Sie
+können diese Aufgabe auf Dritte übertragen. Beauftragte Organisationen
+des Privatrechts haften wie das Gemeinwesen nach dem Staatshaftungsgesetz. *
+2
+Der Kanton kann Beiträge an die ergänzenden Dienstleistungen der ambulanten spitalexternen Kranken- und Gesundheitspflege leisten. *
+3
+Der Landrat regelt die Angebote der spitalexternen Grundversorgung im
+Einzelnen, die Finanzierung, die Beitragsleistungen von Kanton und Gemeinden an ergänzende Dienstleistungen, den Zugang zu den Leistungen, die
+Abgeltung durch die Leistungsempfänger und das Verfahren betreffend Haftung von beauftragten Organisationen des Privatrechts. *
 
-5
+6
 
 VIII A/1/1
-Art. 19
-
-Öffentliche spitalexterne Krankenpflege
-
-1
-
-Die Gemeinden sorgen für die öffentliche spitalexterne Grundversorgung,
-bestehend aus der Hilfe und Pflege zu Hause sowie Leistungen der Hauswirtschaft. Sie können die öffentliche spitalexterne Grundversorgung auf Organisationen und Personen übertragen.
-2
-Der Kanton kann Beiträge an die spitalexterne Grundversorgung und an
-die ergänzenden Dienstleistungen der öffentlichen spitalexternen Krankenpflege leisten. Er kann für ergänzende Dienstleistungen entsprechenden Anbietern Leistungsaufträge erteilen.
-3
-Der Landrat erlässt eine Verordnung über die öffentliche spitalexterne
-Krankenpflege1). Er regelt die Angebote der spitalexternen Grundversorgung
-im Einzelnen, die Finanzierung, die Beitragsleistungen von Kanton und Gemeinden an ergänzende Dienstleistungen, den Zugang zu den Leistungen
-der spitalexternen Krankenpflege, die Zuständigkeit für Tarifverhandlungen
-und die Abgeltung durch die Leistungsempfänger.
 Art. 20
 
-Haftung
+Ausschluss der Haftung für rechtmässiges Verhalten *
 
 1
 
-Die Haftung des Gemeinwesens und seiner Amtsträger für Schaden, der
-durch kantonale oder kommunale Einrichtungen der Gesundheitsversorgung
-zugefügt wird, richtet sich nach dem Staatshaftungsgesetz 2). Eine Haftung
-aus rechtmässigem Verhalten (Art. 7 Staatshaftungsgesetz) ist für die medizinische Untersuchung, Behandlung und Betreuung ausgeschlossen.
+Eine Haftung aus rechtmässigem Verhalten (Art. 7 Staatshaftungsgesetz),
+ist bei der medizinischen Untersuchung, Behandlung und Pflege auch dann
+ausgeschlossen, wenn Einrichtungen der Gesundheitsversorgung dem
+Staatshaftungsgesetz unterstehen. *
 2
-Die Staatshaftung besteht auch, wenn Ärzte am Kantonsspital eine zugelassene privatärztliche Tätigkeit ausüben.
+…… *
 Art. 21
 
 Kantonsbeiträge
@@ -351,22 +374,17 @@ Kantonsbeiträge
 Der Kanton kann nach Massgabe der verfügbaren Mittel Beiträge an weitere Einrichtungen der Gesundheitsversorgung leisten, die im öffentlichen Interesse liegen.
 Art. 22 *
 
-Auswärtige Angebote
+……
 
+Art. 22a * Wohnortnahe oder innovative Angebote und Versorgungsmodelle
 1
 
-Der Regierungsrat kann Vereinbarungen abschliessen, die den Zugang seiner Einwohner zu medizinischen Leistungen sicherstellen, die im Kanton
-nicht erbracht werden.
+Um den Zugang der Bevölkerung zu versorgungspolitisch sinnvollen medizinischen Leistungen sicherzustellen, kann der Regierungsrat für innovative
+oder wohnortnahe ambulante Angebote beziehungsweise Versorgungsmodelle mit anderen Kantonen oder Dritten Vereinbarungen abschliessen.
+2
+Der Regierungsrat kann Beiträge an die ungedeckten Kosten für Leistungen gemäss Absatz 1 gewähren, sofern die Tarife die Kosten einer wirtschaftlichen Leistungserbringung nicht decken und die ungedeckten Kosten
+nicht durch Gewinne aus Zusatzleistungen gedeckt werden.
 
-1)
-2)
-
-6
-
-GS VIII A/1/3
-GS II F/2
-
-VIII A/1/1
 4.2. Gesundheitspolizeiliche Aufsicht
 Art. 23
 
@@ -391,12 +409,16 @@ f.
 Forschungseinrichtungen.
 2
 Von der Bewilligung ausgenommen sind eigene Angebote des Kantons sowie vom Kanton beauftragte Einrichtungen.
+
+7
+
+VIII A/1/1
 3
-Die Bewilligung wird erteilt, wenn eine ausreichende ärztliche, medizinische, therapeutische und pflegerische Betreuung sichergestellt ist, die
-Räumlichkeiten und Einrichtungen zweckmässig sind und eine einwandfreie
-Betriebsführung gewährleistet ist.
+
+Die Bewilligung wird erteilt, wenn die medizinische Betreuung sichergestellt ist, die Räumlichkeiten und Einrichtungen zweckmässig sind und eine
+einwandfreie Betriebsführung gewährleistet ist. *
 4
-Mit der Bewilligung kann die Auflage verbunden werden, dass sich die Einrichtung im Rahmen ihrer Möglichkeiten für die beruflichen Aus-, Fort- und
+Mit der Bewilligung kann die Auflage verbunden werden, dass sich die Ein richtung im Rahmen ihrer Möglichkeiten für die beruflichen Aus-, Fort- und
 Weiterbildungen zur Verfügung stellt.
 5
 Die Betriebsbewilligung wird entzogen, wenn eine der Bedingungen gemäss Absatz 3 nicht mehr erfüllt ist.
@@ -415,16 +437,9 @@ Betriebsführung
 Einrichtungen, welche nach diesem Gesetz oder der Ausführungsverordnung einer Bewilligung bedürfen, unterstehen sinngemäss den gleichen
 Pflichten wie die Inhaber einer Berufsausübungsbewilligung gemäss den Artikeln 31ff.
 2
-Der Regierungsrat kann Organisations- und Qualitätsvorschriften für sämtliche bewilligungspflichtigen Einrichtungen erlassen; er kann Vorschriften
+Der Regierungsrat kann Organisations- und Qualitätsvorschriften für sämt liche bewilligungspflichtigen Einrichtungen erlassen; er kann Vorschriften
 von Fachorganisationen für verbindlich erklären.
 
-1)
-
-GS VIII A/3/1
-
-7
-
-VIII A/1/1
 5. Berufe im Gesundheitswesen
 5.1. Berufsausübungsbewilligung
 Art. 25
@@ -449,7 +464,13 @@ f.
 Eingriffe zur Veränderung der Empfängnis und Zeugungsfähigkeit vornimmt;
 g.
 Geburtshilfe ausübt;
-h.
+1)
+
+8
+
+GS VIII A/3/1
+
+VIII A/1/1
 übertragbare, die Allgemeinheit gefährdende Krankheiten feststellt
 oder behandelt.
 2
@@ -465,6 +486,8 @@ die unselbstständige Tätigkeit nicht in einer Einrichtung gemäss Artikel 23 e
 3
 Unselbstständige Tätigkeiten gemäss Absatz 2 von weniger als einem Jahr
 sind vorgängig der zuständigen kantonalen Verwaltungsbehörde zu melden.
+h.
+
 Art. 26
 
 Bewilligungspflichtige Gesundheitsberufe
@@ -478,13 +501,6 @@ Er kann Regelungen schweizerischer oder kantonaler Behörden und Fachorganisatio
 3
 Er legt bei Neuunterstellungen unter die Bewilligungspflicht eine angemessene Übergangsordnung fest, welche namentlich die berufliche Erfahrung
 berücksichtigt.
-1)
-
-8
-
-GS VIII A/3/1
-
-VIII A/1/1
 Art. 27
 
 Bewilligungsvoraussetzungen im Allgemeinen
@@ -508,15 +524,24 @@ Namentlich kann sie zeitlich, örtlich oder fachlich beschränkt werden.
 3
 Berufsausübungsbewilligungen gemäss dieser Bestimmung und deren
 Entzüge gemäss Artikel 39 werden im Amtsblatt veröffentlicht.
+
+1)
+
+GS VIII A/3/1
+
+9
+
+VIII A/1/1
 Art. 28
 
-Bewilligungsvoraussetzungen bei universitären Medizinalberufen *
+Bewilligungsvoraussetzungen bei universitären Medizinalberufen und beim Psychotherapieberuf *
 
 1
 
-Die Bewilligung zur Ausübung eines universitären Medizinalberufes wird
-unter den Voraussetzungen des eidgenössischen Medizinalberufegesetzes
-erteilt, sofern die gesuchstellende Person im Besitze des Schweizer Bürgerrechts oder des Niederlassungsrechts in der Schweiz ist. *
+Die Bewilligung zur Ausübung eines universitären Medizinalberufes oder
+des Psychotherapieberufes wird unter den Voraussetzungen des eidgenössischen Medizinalberufegesetzes respektive des eidgenössischen Psychologieberufegesetzes erteilt, sofern die gesuchstellende Person im Besitze
+des Schweizer Bürgerrechts oder des Niederlassungsrechts in der Schweiz
+ist. *
 2
 Ausländern ohne Niederlassungsrecht in der Schweiz kann unter den gleichen fachlichen Voraussetzungen die Berufsausübungsbewilligung erteilt
 werden, wenn die Gesundheitsversorgung nicht durch Inhaber von Bewilligungen gemäss Absatz 1 sichergestellt werden kann. Vorbehalten bleiben
@@ -537,15 +562,10 @@ grundsätzlich unmittelbar am Patienten auszuüben. Er darf nur solche Tätigkei
 2
 Bei Abwesenheit, Krankheit, Unfall oder Tod ist vorübergehend eine Stellvertretung zulässig, sofern der Schutz der Patienten gewährleistet ist. Die
 Stellvertretung ist vorgängig der zuständigen kantonalen Verwaltungsbehörde zu melden.
-
-9
-
-VIII A/1/1
 Art. 30
+1
 
 Selbstständige und unselbstständige Tätigkeit
-
-1
 
 Selbstständig übt den Beruf aus, wer für Leistungen einer Praxis, einer
 Apotheke oder eines ähnlichen Betriebes Verantwortung trägt. Ausgenommen sind Einrichtungen gemäss Artikel 23.
@@ -555,6 +575,10 @@ einer Person gemäss Absatz 1 arbeitet. Die unselbstständig Tätigen müssen
 über eine ihrem Aufgabenkreis entsprechende fachliche Ausbildung verfügen.
 3
 Selbstständig Tätige dürfen nur Verrichtungen übertragen, zu deren Ausführung sie selbst berechtigt sind und die nicht ihre persönliche Berufsausübung erfordern.
+
+10
+
+VIII A/1/1
 Art. 31
 
 Pflichten im Allgemeinen
@@ -572,22 +596,19 @@ d.
 nach Massgabe der Artikel 40 ff. die Rechte der Patienten zu achten;
 e.
 sich an die Grenzen ihrer Kompetenzen zu halten.
-Art. 31a * Berufspflichten gemäss Medizinalberufegesetz; Anwendung auf
-Unselbstständige
+Art. 31a * Berufspflichten gemäss Medizinal- und Psychologieberufegesetz; Anwendung auf die Berufsausübung gemäss Artikel 25 Absatz 2 *
 1
 
-Die Bestimmungen des eidgenössischen Medizinalberufegesetzes über die
-Berufspflichten (Art. 40 MedBG) bleiben vorbehalten. Sie gelangen sinngemäss auch für jene Personen zur Anwendung, die einen universitären Medizinalberuf in unselbstständiger Stellung ausüben (Art. 30 Abs. 2).
+Die Bestimmungen der eidgenössischen Gesetzgebung über die Berufspflichten bleiben vorbehalten. Sie gelangen sinngemäss auch für jene Personen zur Anwendung, die ihren Beruf gemäss Artikel 25 Absatz 2 ausüben. *
 Art. 32
-1
 
 Aufzeichnungspflicht
 
-Die Inhaber von Berufsausübungsbewilligungen mit eigener Praxis sind
-verpflichtet, über jeden Patienten eine Patientendokumentation anzulegen.
-In dieser sind insbesondere die Anamnese, die Diagnose, die vorgeschlagenen und die tatsächlich durchgeführten Massnahmen zu vermerken.
+1
+
+Bewilligungsinhaber gemäss Artikel 25 Absatz 1 sind verpflichtet, über jeden Patienten eine Patientendokumentation anzulegen. In dieser sind insbesondere die Anamnese, die Diagnose, die vorgeschlagenen und die tatsächlich durchgeführten Massnahmen zu vermerken. *
 2
-Das Dossier kann elektronisch geführt werden, wenn Gewähr für die Einhaltung des Datenschutzes besteht und jede Änderung sowie ihr Urheber
+Das Dossier kann elektronisch geführt werden, wenn Gewähr für die Ein haltung des Datenschutzes besteht und jede Änderung sowie ihr Urheber
 identifizierbar bleibt.
 3
 Die Dossiers sind so lange aufzubewahren, als es die Interessen der
@@ -597,13 +618,11 @@ Jahre.
 Wer seine Tätigkeit vorübergehend oder endgültig einstellt, teilt dies den
 Patienten auf geeignete Weise mit. Auf Verlangen werden ihnen die Dossiers
 ausgehändigt oder an eine von ihnen bezeichnete Person mit einer Berufsausübungsbewilligung weitergeleitet.
-10
-
-VIII A/1/1
 5
-
 Stirbt eine Person mit einer Berufsausübungsbewilligung, so gelangen die
 von ihr geführten Dossiers unter die Verantwortung des Kantonsarztes.
+6
+Die Absätze 1–4 gelten für Einrichtungen gemäss Artikel 23 Absatz 1 sinngemäss. *
 Art. 33
 
 Beistandspflicht
@@ -613,9 +632,15 @@ Beistandspflicht
 Ärzte haben in dringenden Fällen Beistand zu leisten, sofern damit Leben
 gerettet oder schwere körperliche Leiden gelindert werden können. Darüber
 hinaus besteht keine Verpflichtung zur Annahme von Patienten.
+
+11
+
+VIII A/1/1
 2
-Wer ambulante ärztliche Versorgung anbietet, ist zu Hausbesuchen verpflichtet, soweit den Patienten das Aufsuchen der Praxis aus medizinischen
-Gründen nicht zumutbar ist.
+
+Bewilligungsinhaber gemäss Artikel 25 Absatz 1, die ambulante ärztliche
+Versorgung anbieten, sind zu Hausbesuchen verpflichtet, soweit den Patienten das Aufsuchen der Praxis aus medizinischen Gründen nicht zumutbar
+ist. *
 3
 Bei besonderen Vorkommnissen, wie Katastrophen und Notlagen, kann
 das Departement oder die den Ersteinsatz leitende Stelle die Angehörigen
@@ -627,13 +652,50 @@ Notfalldienst
 
 1
 
-Die im Kanton tätigen Ärzte und Zahnärzte sind grundsätzlich zum Notfalldienst verpflichtet. *
+Die im Kanton tätigen Ärztinnen und Ärzte sowie Zahnärztinnen und Zahnärzte gemäss Artikel 25 Absatz 1 sind grundsätzlich zum Notfalldienst verpflichtet. Ausgenommen davon sind Ärztinnen und Ärzte, die in einer Einrichtung gemäss Artikel 23 Absatz 1 Buchstabe a tätig sind. *
 2
 Die Pflichtigen sorgen gemeinsam für eine zweckmässige Organisation des
 Notfalldienstes; sie können Ausnahmen von der Notfalldienstpflicht vorsehen.
 3
-Nötigenfalls trifft das Departement Massnahmen zur Sicherstellung des
-Notfalldienstes.
+Die Ärztinnen und Ärzte koordinieren den Notfalldienst mit dem Kantonsspital. *
+4
+Das Departement regelt den Notfalldienst, wenn dieser nicht anderweitig
+sichergestellt ist. *
+Art. 34a * Ersatzabgabe
+1
+
+Personen gemäss Artikel 34 können gegen die Auferlegung einer Ersatzabgabe von der Notfalldienstpflicht generell oder im Einzelfall befreit werden.
+2
+Die Höhe der Ersatzabgabe richtet sich nach dem voraussichtlichen Umfang des nicht geleisteten Notfalldienstes, dem Beschäftigungsgrad der Person und deren Spezialisierung.
+3
+Die Ersatzabgabe beträgt bei einer generellen Befreiung maximal 15'000
+Franken pro Jahr und bei einer Befreiung im Einzelfall maximal 500 Franken
+pro 24 Stunden.
+4
+Erfolgt die Befreiung wegen Krankheit, Invalidität, Schwangerschaft oder
+anderen triftigen Gründen, kann eine reduzierte Ersatzabgabe verlangt werden.
+5
+Die Ersatzabgaben sind zweckgebunden für die Organisation und Durchführung des Notfalldienstes zu verwenden.
+Art. 34b * Ärztliche Notfalldienstorganisation
+1
+
+Die kantonale Standesorganisation organisiert den Notfalldienst für sämtliche Ärztinnen und Ärzte. Sie regelt insbesondere
+a.
+die Zusammenarbeit mit dem Kantonsspital und
+
+12
+
+VIII A/1/1
+die Rechte und Pflichten der Notfalldienstpflichtigen in Übereinstimmung mit diesem Gesetz und den übrigen anwendbaren Normen.
+2
+Sie entscheidet über die Befreiung der Notfalldienstpflicht sowie die Höhe
+und Verwendung der Ersatzabgabe. Sie regelt die Einzelheiten.
+3
+Ärztinnen und Ärzte, die nicht Mitglied der Standesorganisation sind, steht
+in Fragen des Notfalldienstes ein gleiches Stimmrecht wie den Mitgliedern
+zu.
+b.
+
 Art. 35
 
 Anzeigepflicht und Anzeigerecht
@@ -650,12 +712,10 @@ Sie sind im Weiteren befugt, ohne Rücksicht auf das Berufsgeheimnis, der
 Polizei Wahrnehmungen zu melden, die auf einen Gesetzesverstoss zum
 Nachteil von Menschen und Tieren schliessen lassen. Namentlich betrifft
 dies Verbrechen oder Vergehen gegen Leib und Leben, gegen die öffentliche Gesundheit oder gegen die Sittlichkeit.
+3bis
+Sie sind ferner vom Berufsgeheimnis befreit, soweit es um die Durchsetzung von Forderungen aus dem Behandlungsverhältnis geht. *
 4
 Vorbehalten bleiben die spezialrechtlichen Meldepflichten.
-
-11
-
-VIII A/1/1
 Art. 36
 
 Weitere Bestimmungen
@@ -676,6 +736,9 @@ Der Regierungsrat kann Vorschriften über die hygienischen Anforderungen
 an gewerbsmässige Körper- und Schönheitspflege, an die Ausübung nicht
 bewilligungspflichtiger Berufe des Gesundheitswesens und ähnliche Tätigkeiten erlassen.
 
+13
+
+VIII A/1/1
 5.3. Erlöschen der Bewilligung, Bewilligungsentzug und
 Berufsausübungsverbot
 Art. 38
@@ -690,9 +753,10 @@ Bei vorübergehender Einstellung der Tätigkeit erlischt sie nach fünf Jahren.
 Stellt ein Bewilligungsinhaber seine Tätigkeit ganz oder vorübergehend ein,
 hat er dies dem Departement zu melden.
 Art. 39
-1
 
 Voraussetzungen des Bewilligungsentzugs und des Berufsausübungsverbots
+
+1
 
 Das Departement kann eine Berufsausübungsbewilligung entziehen oder
 jemandem eine nicht bewilligungspflichtige Heiltätigkeit untersagen, wenn
@@ -714,9 +778,6 @@ wiederholte missbräuchliche Rechnungsstellung vorliegt.
 2
 Der Regierungsrat regelt die Einzelheiten.
 
-12
-
-VIII A/1/1
 6. Rechtsstellung der Patienten
 Art. 40 *
 
@@ -727,7 +788,7 @@ Geltungsbereich
 Die in diesem Gesetz aufgeführten Patientenrechte und -pflichten gelten
 für die Untersuchung und Behandlung von Patienten in Einrichtungen der
 Gesundheitspflege gemäss Artikel 23 und in Heimen im Sinne des Sozialhilfegesetzes1), sowie für die Untersuchung und Behandlung durch Personen,
-welche eine selbstständige oder unselbstständige Tätigkeit gemäss Artikel 25 Absatz 1 Buchstaben b–h ausüben.
+welche eine Tätigkeit gemäss Artikel 25 ausüben. *
 Art. 41
 
 Grundsatz
@@ -738,6 +799,13 @@ Die Patienten haben Anrecht auf Information, Selbstbestimmung sowie auf
 persönliche Freiheit und Würde.
 2
 Vorbehalten bleiben die Zwangsmassnahmen, die dieses Gesetz oder andere Gesetze ausdrücklich vorsehen.
+1)
+
+14
+
+GS VIII E/21/3
+
+VIII A/1/1
 Art. 42
 
 Aufklärung
@@ -770,16 +838,7 @@ Die Patienten, beziehungsweise ihre Vertreter, können ihre Patientendokumentati
 Sie können im Weiteren verlangen, dass die Patientendokumentation an
 eine andere Person mit einer Berufsausübungsbewilligung im Sinne dieses
 Gesetzes weitergeleitet wird. Sie können die Weitergabe auch untersagen.
-
-1)
-
-GS VIII E/21/3
-
-13
-
-VIII A/1/1
 3
-
 Das Einsichtsrecht besteht nicht für
 a.
 persönliche Notizen der behandelnden Personen für den Eigengebrauch, soweit sie nicht unmittelbare diagnostische oder therapeutische Massnahmen betreffen und nicht von anderen Personen eingesehen werden können;
@@ -805,10 +864,14 @@ b.
 medizinisch notwendige Auskünfte an Personen, die zuweisen, mitbehandeln, nachbehandeln oder an der Therapie beteiligt sind.
 3
 Die Auskunftserteilung ist zulässig, wenn die vorgesetzte Verwaltungsbehörde einer Einrichtung der Gesundheitsversorgung oder das Departement
-als Aufsichtsbehörde über die bewilligungspflichtigen Berufe die schriftliche
-Einwilligung erteilt.
+die schriftliche Einwilligung erteilt. *
+15
+
+VIII A/1/1
 4
-Vorbehalten bleiben gesetzliche Bestimmungen betreffend Anzeige-, Melde- und Zeugnispflichten oder -rechte.
+
+Vorbehalten bleiben gesetzliche Bestimmungen betreffend Anzeige-,
+Melde- und Zeugnispflichten oder -rechte.
 Art. 45
 
 Zustimmung zur Behandlung im Allgemeinen
@@ -823,19 +886,15 @@ Auf die Zustimmung kann verzichtet werden, wenn Gefahr droht, eine solche nicht 
 Ein in urteilsfähigem Zustand zum Voraus geäusserter Wille des Patienten
 ist zu berücksichtigen, wenn er klar dokumentiert ist und keine Anhaltspunkte dafür bestehen, dass er sich seit seiner Äusserung geändert hat.
 Art. 46
-1
 
 Zustimmung zur Behandlung bei nicht urteilsfähigen Patienten
 
-Ist der Patient nicht urteilsfähig, so bedarf es für Massnahmen gemäss Artikel 45 Absatz 1 der Zustimmung des gesetzlichen Vertreters. Verweigert
+1
+
+Ist der Patient nicht urteilsfähig, so bedarf es für Massnahmen gemäss Ar tikel 45 Absatz 1 der Zustimmung des gesetzlichen Vertreters. Verweigert
 dieser die Zustimmung, so kann die behandelnde Person an die KESB gelangen, die über die Zustimmung entscheidet. *
-
-14
-
-VIII A/1/1
 2
-
-Haben nicht urteilsfähige Patienten keine gesetzliche Vertretung, entscheiden die behandelnden Ärzte in deren Interesse und entsprechend deren
+Haben nicht urteilsfähige Patienten keine gesetzliche Vertretung, entschei den die behandelnden Ärzte in deren Interesse und entsprechend deren
 mutmasslichem Willen. Wenn möglich werden die nächsten Bezugspersonen angehört. In Notfällen wird die Einwilligung vermutet.
 Art. 47
 
@@ -843,7 +902,7 @@ Ablehnung von medizinischen Massnahmen; Patientenverfügung
 
 1
 
-Lehnen Patienten, die gesetzliche Vertretung oder die KESB eine medizinische Massnahme ab, so haben sie dies auf Verlangen der behandelnden
+Lehnen Patienten, die gesetzliche Vertretung oder die KESB eine medizini sche Massnahme ab, so haben sie dies auf Verlangen der behandelnden
 Person schriftlich zu bestätigen. *
 2
 Eine vom Patienten verfasste Verfügung, mit welcher lebensverlängernde
@@ -851,13 +910,16 @@ Massnahmen abgelehnt werden, ist grundsätzlich verbindlich.
 3
 Die Patientenverfügung ist unbeachtlich, soweit Anordnungen mit geltendem Recht unvereinbar sind oder soweit konkrete Anhaltspunkte dafür bestehen, dass Anordnungen nicht mehr dem Willen des Patienten entsprechen.
 Art. 48
+1
 
 Eintritt in eine psychiatrische Klinik
 
-1
-
 Der freiwillige Eintritt in eine Klinik für psychisch Kranke bedarf eines ärztlichen Zeugnisses und der Zustimmung des Patienten, oder, wenn dieser zur
 Erteilung nicht in der Lage ist, des gesetzlichen Vertreters.
+
+16
+
+VIII A/1/1
 Art. 49
 
 Fürsorgerische Unterbringung und Zwangsbehandlung *
@@ -891,10 +953,6 @@ Zwangsmassnahmen sind umgehend zu dokumentieren. *
 …… *
 7
 …… *
-
-15
-
-VIII A/1/1
 Art. 50
 
 Sterben
@@ -902,15 +960,14 @@ Sterben
 1
 
 Sterbende haben Anrecht auf angemessene Behandlung und Begleitung.
+2
 Den nächsten Bezugspersonen werden eine würdevolle Sterbebegleitung
 und ein würdevolles Abschiednehmen von Verstorbenen ermöglicht.
 3
 Die bewilligungspflichtigen Einrichtungen der Gesundheitsversorgung
-(Art. 23), welche Sterbende beherbergen, schaffen die Bedingungen für ein
-Sterben in Ruhe und für die Begleitung von Sterbenden. Sie sind verpflichtet, eine Behandlung, Pflege und Umsorgung anzubieten, die nicht Heilung,
-sondern umfassende Linderung nach dem jeweiligen Stand der Erkenntnis se zum Ziel haben.
-2
-
+(Art. 23), welche Sterbende betreuen, schaffen die Bedingungen für ein Sterben in Ruhe und für die Begleitung von Sterbenden. Sie sind verpflichtet,
+eine Behandlung, Pflege und Betreuung anzubieten, die nicht Heilung,
+sondern umfassende Linderung nach dem jeweiligen Stand der Erkenntnisse zum Ziel haben. *
 Art. 51
 
 Obduktion
@@ -924,9 +981,20 @@ zustimmen.
 Das Departement kann die Obduktion zur Sicherung der Diagnose auch
 ohne Zustimmung anordnen, insbesondere wenn Verdacht auf eine übertragbare Krankheit besteht.
 3
-Vorbehalten bleibt die Obduktion nach den Vorschriften der Strafprozessordnung.
+…… *
 4
 Die gesetzliche Vertretung und die nächsten Bezugspersonen können Einsicht in den Obduktionsbefund verlangen.
+
+17
+
+VIII A/1/1
+Art. 51a * Transplantationen von Organen, Gewebe und Zellen
+1
+
+Das Departement ernennt einen lokalen Koordinator am Kantonsspital gemäss Artikel 56 Absatz 3 des eidgenössischen Transplantationsgesetzes.
+2
+Der Regierungsrat bezeichnet die unabhängige Instanz, die zuständig ist,
+ausnahmsweise der Entnahme von regenerierbarem Gewebe oder regenerierbaren Zellen von minderjährigen oder urteilsunfähigen Personen zuzustimmen. Er regelt das Verfahren.
 Art. 52
 
 Kommissionen
@@ -942,22 +1010,14 @@ Bundesrecht zulässt.
 7. Heil- und Betäubungsmittel
 Art. 53
 
-Vollzug Heilmittelgesetz
+Heil- und Betäubungsmittel *
 
 1
 
-Der Regierungsrat erlässt eine Verordnung zum eidgenössischen Heilmittelgesetz1).
+Der Regierungsrat regelt den Vollzug des eidgenössischen Heilmittelgesetzes und des eidgenössischen Betäubungsmittelgesetzes 1). *
 2
 Er kann Vereinbarungen mit anderen Kantonen über den gemeinsamen
 Vollzug oder dessen Übertragung auf ausserkantonale Organe abschliessen.
-
-1)
-
-16
-
-GS VIII A/4/1
-
-VIII A/1/1
 Art. 54
 
 Abgabe von Arzneimitteln durch Medizinalpersonen
@@ -967,70 +1027,46 @@ Abgabe von Arzneimitteln durch Medizinalpersonen
 Medizinalpersonen dürfen im Rahmen ihrer Tätigkeit Arzneimittel abgeben.
 Sie sind bei medizinischem Bedarf verpflichtet, auf Verlangen des Patienten
 Rezepte auszustellen.
-Art. 55
+Art. 55 *
 
-Abgabe von Arzneimitteln im Detailhandel
+……
 
-1
+Art. 56 *
 
-Die Bewilligung zur Abgabe von Arzneimitteln in Apotheken, Drogerien und
-anderen Detailhandelsgeschäften setzt insbesondere voraus, dass der Gesuchsteller über eine bedarfsgerechte Infrastruktur verfügt, eine Überwachung der Lagerbestände sicherstellt und für eine fachgerechte Abgabe
-sorgt.
-Art. 56
+……
 
-Ergänzende Bestimmungen
+Art. 57 *
 
-1
+……
 
-Der Regierungsrat kann in der Verordnung nach Massgabe des eidgenössischen Heilmittelgesetzes
-a.
-Personen, die über eine angemessene Ausbildung verfügen, die Anwendung bestimmter verschreibungspflichtiger Arzneimittel bewilligen;
-b.
-eidgenössisch diplomierte Drogisten zur Abgabe von nicht verschreibungspflichtigen Arzneimitteln berechtigen;
-c.
-Personen mit kantonal anerkannter Ausbildung zur Abgabe von bestimmten Arzneimittelgruppen zulassen.
-Art. 57
+1)
 
-Vollzug Betäubungsmittelgesetz
+18
 
-1
+GS VIII A/4/1
 
-Der Regierungsrat erlässt eine Vollzugsverordnung zum eidgenössischen
-Betäubungsmittelgesetz1).
-
+VIII A/1/1
 8. Bestattungswesen
 Art. 58
 
-Bereitstellung von Friedhöfen
+Bestattungswesen *
 
 1
 
 Die Gemeinden stellen Friedhöfe zur Bestattung der im Gemeindegebiet
 wohnhaft gewesenen Personen bereit. Sie können Friedhöfe gemeinsam
 führen oder andere Formen der Zusammenarbeit vereinbaren.
-Art. 59
+2
+Die Benutzung der Friedhöfe steht den Angehörigen aller Glaubensrichtungen offen. *
+3
+Die Bestattungskosten gehen zulasten der Gemeinde, falls die Nachlassenschaft nachweislich nicht in der Lage ist, für die Kosten aufzukommen. *
+Art. 59 *
 
-Benutzung der Friedhöfe
+……
 
-1
+Art. 60 *
 
-Die Benutzung der Friedhöfe steht den Angehörigen aller Glaubensrichtungen offen.
-
-1)
-
-GS VIII A/4/1
-
-17
-
-VIII A/1/1
-Art. 60
-
-Bestimmungen über das Bestattungswesen
-
-1
-
-Der Landrat erlässt eine Verordnung über das Bestattungswesen 1). Er regelt namentlich die Anforderungen an die Friedhöfe und Gräber, den Bestattungsvorgang, die Vorgaben der Gemeinden für die Grabmalgestaltung und
-die Verrechnung der Bestattungskosten.
+……
 
 9. Straf-, Rechtsschutz- und Schlussbestimmungen
 Art. 61
@@ -1065,25 +1101,24 @@ Rechtsschutz
 1
 
 Der Rechtsschutz richtet sich unter Vorbehalt der nachfolgenden Absätze
-nach dem Verwaltungsrechtspflegegesetz 2).
-2
-Wird der Spitalbetrieb durch eine öffentlich-rechtliche Organisation geführt, kann gegen Rechnungsstellungen des Kantonsspitals beim zuständigen Spitalorgan Einsprache erhoben werden. *
-3
-Wird der Spitalbetrieb durch eine juristische Person des Privatrechts geführt, entscheidet das zuständige Departement über Streitigkeiten zwischen
-Spitalbetreiberin und Patienten. Der Entscheid des zuständigen Departements unterliegt unmittelbar der Beschwerde an das Verwaltungsgericht.
-Das Beschwerderecht steht auch der Spitalbetreiberin zu. *
-
+nach dem Verwaltungsrechtspflegegesetz 1).
 1)
-2)
 
-18
-
-GS VIII A/7/1
 GS III G/1
 
-VIII A/1/1
-4
+19
 
+VIII A/1/1
+2
+
+Wird der Spitalbetrieb durch eine öffentlich-rechtliche Organisation geführt, kann gegen Rechnungsstellungen des Kantonsspitals beim zuständigen Spitalorgan Einsprache erhoben werden. *
+3
+Wird der Spitalbetrieb durch eine juristische Person des Privatrechts geführt, entscheidet das Departement über Streitigkeiten zwischen Spitalbetreiberin und Patienten. Der Entscheid des Departements unterliegt unmittelbar der Beschwerde an das Verwaltungsgericht. Das Beschwerderecht
+steht auch der Spitalbetreiberin zu. *
+3bis
+Gegen Entscheide der Standesorganisation über die Befreiung von der
+Notfalldienstpflicht und die Leistung von Ersatzabgaben kann beim Departement Beschwerde erhoben werden. *
+4
 Gegen die Anordnung von Zwangsmassnahmen gemäss Artikel 49 kann
 unmittelbar Beschwerde beim Verwaltungsgericht erhoben werden. Bei notfallmässig durchgeführten Zwangsmassnahmen kann mittels Beschwerde
 die nachträgliche Überprüfung durch das Verwaltungsgericht verlangt werden; die Beschwerdefrist beginnt nach Wegfall der Zwangsmassnahme zu
@@ -1115,14 +1150,16 @@ Die übrigen Erlasse betreffend das Gesundheitswesen gelten bis zu ihrer
 formellen Aufhebung oder ihrer Anpassung weiter, soweit sie mit diesem
 Gesetz nicht in Widerspruch stehen.
 Art. 65
+1
 
 Inkrafttreten
-
-1
 
 Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes. Er kann es
 gestaffelt in Kraft setzen.
 
+20
+
+VIII A/1/1
 Datum des Inkrafttretens:1) 1. Juli 2008; bereits per 1. Januar 2008 die Bestimmungen über die Patientenrechte (Art. 40–52); erst per 1. Januar 2011
 die Bestimmungen über die Spitex (Art. 5 Bst. c, 19), bis zu diesem Datum
 bleiben die Artikel 31a–31c bisher in Kraft.
@@ -1131,7 +1168,7 @@ bleiben die Artikel 31a–31c bisher in Kraft.
 
 B des RR vom 18. Dezember 2007
 
-19
+21
 
 VIII A/1/1
 
@@ -1476,7 +1513,623 @@ geändert
 
 SBE XII/4 300
 
-20
+04.05.2014
+
+01.07.2014
+
+Art. 4 Abs. 1, a.
+
+geändert
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 4 Abs. 1, g.
+
+geändert
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 5 Abs. 1, c.
+
+geändert
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 6a
+
+eingefügt
+
+SBE 2014 28
+
+22
+
+VIII A/1/1
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+04.05.2014
+
+01.07.2014
+
+Art. 7 Abs. 1
+
+geändert
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 7 Abs. 1, a.
+
+aufgehoben
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 7 Abs. 1, b.
+
+aufgehoben
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 8 Abs. 3, d.
+
+geändert
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 8 Abs. 3, e.
+
+aufgehoben
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 8a
+
+eingefügt
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 11 Abs. 2
+
+geändert
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 11 Abs. 3
+
+geändert
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 12 Abs. 1
+
+geändert
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 12 Abs. 2
+
+geändert
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 14
+
+Sachüberschrift geänd.
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 14 Abs. 1
+
+geändert
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 15 Abs. 3
+
+geändert
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 16b Abs. 1
+
+geändert
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 19
+
+Sachüberschrift geänd.
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 19 Abs. 1
+
+geändert
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 19 Abs. 2
+
+geändert
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 19 Abs. 3
+
+geändert
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 22
+
+aufgehoben
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 22a
+
+eingefügt
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 23 Abs. 3
+
+geändert
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 28
+
+Sachüberschrift geänd.
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 28 Abs. 1
+
+geändert
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 31a
+
+Sachüberschrift geänd.
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 31a Abs. 1
+
+geändert
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 32 Abs. 1
+
+geändert
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 32 Abs. 6
+
+eingefügt
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 33 Abs. 2
+
+geändert
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 34 Abs. 1
+
+geändert
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 34 Abs. 3
+
+geändert
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 34 Abs. 4
+
+eingefügt
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 34a
+
+eingefügt
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 34b
+
+eingefügt
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 35 Abs. 3bis
+
+eingefügt
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 40 Abs. 1
+
+geändert
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 44 Abs. 3
+
+geändert
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 50 Abs. 3
+
+geändert
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 51 Abs. 3
+
+aufgehoben
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 51a
+
+eingefügt
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 53
+
+Sachüberschrift geänd.
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 53 Abs. 1
+
+geändert
+
+SBE 2014 28
+
+23
+
+VIII A/1/1
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+04.05.2014
+
+01.07.2014
+
+Art. 55
+
+aufgehoben
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 56
+
+aufgehoben
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 57
+
+aufgehoben
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 58
+
+Sachüberschrift geänd.
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 58 Abs. 2
+
+eingefügt
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 58 Abs. 3
+
+eingefügt
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 59
+
+aufgehoben
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 60
+
+aufgehoben
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 63 Abs. 3
+
+geändert
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 63 Abs. 3bis
+
+eingefügt
+
+SBE 2014 28
+
+04.05.2014
+
+01.07.2014
+
+Art. 16a Abs. 4
+
+geändert
+
+SBE 2014 29
+
+04.05.2014
+
+01.07.2014
+
+Art. 20
+
+Sachüberschrift geänd.
+
+SBE 2014 29
+
+04.05.2014
+
+01.07.2014
+
+Art. 20 Abs. 1
+
+geändert
+
+SBE 2014 29
+
+04.05.2014
+
+01.07.2014
+
+Art. 20 Abs. 2
+
+aufgehoben
+
+SBE 2014 29
+
+24
 
 VIII A/1/1
 
@@ -1500,6 +2153,16 @@ Art. 3a
 eingefügt
 
 SBE XI/3 185
+
+Art. 4 Abs. 1, a.
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 28
 
 Art. 4 Abs. 1, b.
 
@@ -1531,6 +2194,26 @@ eingefügt
 
 SBE XII/4 281
 
+Art. 4 Abs. 1, g.
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 28
+
+Art. 5 Abs. 1, c.
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 28
+
 Art. 6
 
 03.05.2009
@@ -1551,6 +2234,66 @@ aufgehoben
 
 SBE XII/4 281
 
+Art. 6a
+
+04.05.2014
+
+01.07.2014
+
+eingefügt
+
+SBE 2014 28
+
+Art. 7 Abs. 1
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 28
+
+Art. 7 Abs. 1, a.
+
+04.05.2014
+
+01.07.2014
+
+aufgehoben
+
+SBE 2014 28
+
+Art. 7 Abs. 1, b.
+
+04.05.2014
+
+01.07.2014
+
+aufgehoben
+
+SBE 2014 28
+
+Art. 8 Abs. 3, d.
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 28
+
+Art. 8 Abs. 3, e.
+
+04.05.2014
+
+01.07.2014
+
+aufgehoben
+
+SBE 2014 28
+
 Art. 8 Abs. 3, g.
 
 03.05.2009
@@ -1561,6 +2304,16 @@ eingefügt
 
 SBE XI/3 185
 
+Art. 8a
+
+04.05.2014
+
+01.07.2014
+
+eingefügt
+
+SBE 2014 28
+
 Art. 11
 
 03.05.2009
@@ -1570,6 +2323,76 @@ Art. 11
 totalrevidiert
 
 SBE XI/3 185
+
+Art. 11 Abs. 2
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 28
+
+Art. 11 Abs. 3
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 28
+
+Art. 12 Abs. 1
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 28
+
+Art. 12 Abs. 2
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 28
+
+Art. 14
+
+04.05.2014
+
+01.07.2014
+
+Sachüberschrift geänd.
+
+SBE 2014 28
+
+Art. 14 Abs. 1
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 28
+
+Art. 15 Abs. 3
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 28
 
 Art. 16
 
@@ -1591,6 +2414,16 @@ eingefügt
 
 SBE XI/3 185
 
+Art. 16a Abs. 4
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 29
+
 Art. 16b
 
 03.05.2009
@@ -1600,6 +2433,99 @@ Art. 16b
 eingefügt
 
 SBE XI/3 185
+
+Art. 16b Abs. 1
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 28
+
+Art. 19
+
+04.05.2014
+
+01.07.2014
+
+Sachüberschrift geänd.
+
+SBE 2014 28
+
+Art. 19 Abs. 1
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 28
+
+Art. 19 Abs. 2
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 28
+
+Art. 19 Abs. 3
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 28
+
+Art. 20
+
+04.05.2014
+
+01.07.2014
+
+Sachüberschrift geänd.
+
+SBE 2014 29
+
+Art. 20 Abs. 1
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 29
+
+Art. 20 Abs. 2
+
+04.05.2014
+
+01.07.2014
+
+aufgehoben
+
+SBE 2014 29
+
+25
+
+VIII A/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
 
 Art. 22
 
@@ -1611,6 +2537,36 @@ totalrevidiert
 
 SBE XI/3 185
 
+Art. 22
+
+04.05.2014
+
+01.07.2014
+
+aufgehoben
+
+SBE 2014 28
+
+Art. 22a
+
+04.05.2014
+
+01.07.2014
+
+eingefügt
+
+SBE 2014 28
+
+Art. 23 Abs. 3
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 28
+
 Art. 28
 
 03.05.2009
@@ -1620,6 +2576,16 @@ Art. 28
 Sachüberschrift geänd.
 
 SBE XI/3 185
+
+Art. 28
+
+04.05.2014
+
+01.07.2014
+
+Sachüberschrift geänd.
+
+SBE 2014 28
 
 Art. 28 Abs. 1
 
@@ -1631,6 +2597,16 @@ geändert
 
 SBE XI/3 185
 
+Art. 28 Abs. 1
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 28
+
 Art. 31a
 
 03.05.2009
@@ -1640,6 +2616,56 @@ Art. 31a
 eingefügt
 
 SBE XI/3 185
+
+Art. 31a
+
+04.05.2014
+
+01.07.2014
+
+Sachüberschrift geänd.
+
+SBE 2014 28
+
+Art. 31a Abs. 1
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 28
+
+Art. 32 Abs. 1
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 28
+
+Art. 32 Abs. 6
+
+04.05.2014
+
+01.07.2014
+
+eingefügt
+
+SBE 2014 28
+
+Art. 33 Abs. 2
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 28
 
 Art. 34 Abs. 1
 
@@ -1651,6 +2677,56 @@ geändert
 
 SBE XII/4 300
 
+Art. 34 Abs. 1
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 28
+
+Art. 34 Abs. 3
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 28
+
+Art. 34 Abs. 4
+
+04.05.2014
+
+01.07.2014
+
+eingefügt
+
+SBE 2014 28
+
+Art. 34a
+
+04.05.2014
+
+01.07.2014
+
+eingefügt
+
+SBE 2014 28
+
+Art. 34b
+
+04.05.2014
+
+01.07.2014
+
+eingefügt
+
+SBE 2014 28
+
 Art. 35 Abs. 2
 
 06.05.2012
@@ -1661,6 +2737,16 @@ geändert
 
 SBE XII/4 282
 
+Art. 35 Abs. 3bis
+
+04.05.2014
+
+01.07.2014
+
+eingefügt
+
+SBE 2014 28
+
 Art. 40
 
 03.05.2009
@@ -1670,6 +2756,26 @@ Art. 40
 totalrevidiert
 
 SBE XI/3 185
+
+Art. 40 Abs. 1
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 28
+
+Art. 44 Abs. 3
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 28
 
 Art. 46 Abs. 1
 
@@ -1761,6 +2867,149 @@ aufgehoben
 
 SBE XII/4 281
 
+Art. 50 Abs. 3
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 28
+
+Art. 51 Abs. 3
+
+04.05.2014
+
+01.07.2014
+
+aufgehoben
+
+SBE 2014 28
+
+Art. 51a
+
+04.05.2014
+
+01.07.2014
+
+eingefügt
+
+SBE 2014 28
+
+Art. 53
+
+04.05.2014
+
+01.07.2014
+
+Sachüberschrift geänd.
+
+SBE 2014 28
+
+Art. 53 Abs. 1
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 28
+
+Art. 55
+
+04.05.2014
+
+01.07.2014
+
+aufgehoben
+
+SBE 2014 28
+
+Art. 56
+
+04.05.2014
+
+01.07.2014
+
+aufgehoben
+
+SBE 2014 28
+
+26
+
+VIII A/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 57
+
+04.05.2014
+
+01.07.2014
+
+aufgehoben
+
+SBE 2014 28
+
+Art. 58
+
+04.05.2014
+
+01.07.2014
+
+Sachüberschrift geänd.
+
+SBE 2014 28
+
+Art. 58 Abs. 2
+
+04.05.2014
+
+01.07.2014
+
+eingefügt
+
+SBE 2014 28
+
+Art. 58 Abs. 3
+
+04.05.2014
+
+01.07.2014
+
+eingefügt
+
+SBE 2014 28
+
+Art. 59
+
+04.05.2014
+
+01.07.2014
+
+aufgehoben
+
+SBE 2014 28
+
+Art. 60
+
+04.05.2014
+
+01.07.2014
+
+aufgehoben
+
+SBE 2014 28
+
 Art. 63 Abs. 2
 
 03.05.2009
@@ -1780,6 +3029,26 @@ Art. 63 Abs. 3
 geändert
 
 SBE XI/3 185
+
+Art. 63 Abs. 3
+
+04.05.2014
+
+01.07.2014
+
+geändert
+
+SBE 2014 28
+
+Art. 63 Abs. 3bis
+
+04.05.2014
+
+01.07.2014
+
+eingefügt
+
+SBE 2014 28
 
 Art. 63 Abs. 4
 
@@ -1821,4 +3090,4 @@ geändert
 
 SBE XI/3 185
 
-21
+27
