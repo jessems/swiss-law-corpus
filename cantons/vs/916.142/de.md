@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "916.142"
 title: "Verordnung über den Rebbau und den Wein"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/97955/de"
+version: "2014-07-01"
+source: "https://www.lexfind.ch/tolv/97956/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19214"
 format: "pdf"
 ---
@@ -64,8 +64,13 @@ Er übt unter Vorbehalt des Bundesrechtes die Oberaufsicht aus.
 
 916.142
 -2Art. 3
-Dienststelle
+
+4
+
+Dienststelle für Landwirtschaft
+
 1
+
 Die Dienststelle für Landwirtschaft (nachfolgend: die Dienststelle) ist
 zuständig für:
 a) die Bewilligung zum Anpflanzen von Reben;
@@ -84,14 +89,18 @@ i) die Ausübung der Oberaufsicht über die Kontrolle.
 2
 Sie ist mit allen Aufgaben betraut, welche nicht ausdrücklich einer anderen
 Behörde zugewiesen sind.
-Art. 4
-Kantonslaboratorium und Kantonschemiker
+Art. 4 4
+
+Dienststelle für Verbraucherschutz und Veterinärwesen
+
 1
-Das Kantonslaboratorium ist mit der Führung, der Organisation und der
-Überwachung der Kontrolle der Weinernte und der Weinen beauftragt.
+
+Die Dienststelle für Verbraucherschutz und Veterinärwesen (nachfolgend:
+DVSV) ist mit der Führung, der Organisation und der Überwachung der
+Kontrolle der Weinernte und der Weine beauftragt.4
 2
-Er ist mit der Anwendung und der Führung von weinwirtschaftlichen
-Statistiken im Sinne des Kapitels 13 dieser Verordnung beauftragt.
+Sie ist mit der Anwendung und der Führung von weinwirtschaftlichen
+Statistiken im Sinne des Kapitels 13 dieser Verordnung beauftragt.4
 3
 Der Kantonschemiker ernennt offizielle Kontrolleure für jede Weinregion.
 Diese sind den Lebensmittelkontrolleuren gleichgestellt.
@@ -100,11 +109,11 @@ Bei Unregelmässigkeiten ergreift er alle notwendigen Massnahmen und
 entscheidet definitiv über alle Streitigkeiten bezüglich der Kontrolle der
 Weinernte.
 5
-Das Kantonslaboratorium beschliesst und wendet die Vorschriften über die
-Etikettierung an.
+Die DVSV beschliesst und wendet die Vorschriften über die Etikettierung
+an.4
 6
-Es ist mit allen Kontrollaufgaben beauftragt, welche nicht ausdrücklich einer
-anderen Behörde zugewiesen sind.
+Sie ist mit allen Kontrollaufgaben beauftragt, welche nicht ausdrücklich einer
+anderen Behörde zugewiesen sind.4
 Art. 5
 Branchenorganisation der Weinwirtschaft
 1
@@ -119,16 +128,16 @@ b) die Richtpreise der Trauben vor der Ernte festzulegen;
 c) die Kontrollen und die verschiedenen Aufgaben, die ihr durch das Kapitel
 10 dieser Verordnung anvertraut sind, vorzunehmen;
 d) die Qualitätskontrollen durch Degustation zu organisieren;
-e) die
+
+916.142
+-3e) die
 festgestellten
 Unregelmässigkeiten
 anlässlich
 der
 Degustationskontrollen dem Kantonschemiker zu melden;
 f) die Zahlen des Walliser Weinmarktes zusammenzuführen;
-
-916.142
--3g) die Strategie zur Förderung der Walliser Weine zu definieren;
+g) die Strategie zur Förderung der Walliser Weine zu definieren;
 h) die gesetzlichen Änderungen auf dem Gebiet der Qualität von Walliser
 Weinen vorzuschlagen.
 3
@@ -150,7 +159,7 @@ Sie meldet der Dienststelle die Eigentumsänderungen betreffend der
 Rebflächen.
 3
 Sie passt die Rebbausektoren ihres Rebberges den qualitativen
-Anforderungen der Kategorie I an.
+Anforderungen der AOC Weine an.4
 4
 In Zusammenarbeit mit der Dienststelle aktualisiert sie das Rebbergregister
 und ist mit der Kontrolle auf Gemeindeebene beauftragt.
@@ -165,36 +174,40 @@ Auf der Grundlage einer Gemeindeklausel kann sie den Rebberg unter Bann
 stellen.
 
 2. Kapitel:
+Art. 8
+1
+
+4
 
 Rebbau
 
-Art. 8
-Rebbauzone und Rebbaukataster
-1
-Unter Rebbauzone versteht man die Zone, die die Gesamtheit der Parzellen
-die zur kommerziellen Weinproduktion bestimmt sind umfasst.
+Weingebiet und Rebbaukataster
+
+Unter Weingebiet versteht man die Zone, die die Gesamtheit der Parzellen,
+die zur kommerziellen Weinproduktion bestimmt sind, umfasst.4
 2
 Der Rebbaukataster schliesst alle mit Reben bepflanzten Flächen ein und
-umfasst:
-a) die Parzellen die sich in der Rebbauzone befinden;
-b) die Parzellen die sich ausserhalb der Rebbauzone befinden und:
-- nicht zur kommerziellen Weinerzeugung bestimmt sind (Tafeltrauben);
+umfasst:4
+a) die Parzellen, die sich im Weingebiet befinden;4
+b) die Parzellen, die sich ausserhalb des Weingebiets befinden und:4
+- nicht zur kommerziellen Weinerzeugung bestimmt sind (Tafeltrauben);4
 - nur für den Eigenbedarf eines Bewirtschafters gemäss Artikel 9 Absatz
-4 bestimmt sind.
+4 bestimmt sind.4
 3
 Diese Parzellen werden unter der Bezeichnung «Rebe» durch den
 kommunalen Registerhalter und den Grundbuchhalter eingetragen.
-Art. 9
+
+916.142
+-4Art. 9
 Anpflanzungsrecht
 1
 Wer neue Reben anpflanzen will, muss vorgängig eine kantonale
 Bewilligung zur Anpflanzung einfordern.
 2
-Die Anpflanzung von Reben zur kommerziellen Weinproduktion kann nur in
-der Rebbauzone bewilligt werden.
-
-916.142
--4Jede Neuanpflanzung von Reben für die Weinerzeugung kann
+Die Anpflanzung von Reben zur kommerziellen Weinproduktion kann nur
+im Weingebiet bewilligt werden.4
+3
+Jede Neuanpflanzung von Reben für die Weinerzeugung kann
 vorübergehend und regionenweise verboten werden, wenn Massnahmen zur
 Marktentlastung oder zur Umstellung der Rebflächen finanziert werden oder
 wenn es die Marktlage erfordert.
@@ -204,8 +217,6 @@ Produkte ausschliesslich dem Eigengebrauch der Bewirtschafterin oder des
 Bewirtschafters dienen, können ausserhalb der Rebzone erteilt werden, sofern
 die Bewirtschafterin oder der Bewirtschafter keine anderen Reben besitzt oder
 bewirtschaftet.
-3
-
 Art. 10
 Kriterien und Anpflanzungsregeln
 1
@@ -224,18 +235,13 @@ Dienststelle einen Ausrichtungsplan vorschreiben.
 Art. 11
 Erlaubte Rebsorten
 1
-In der Rebbauzone sind nur die Rebsorten erlaubt, die in Artikel 32 und 33
-aufgeführt sind.
+Im Weingebiet sind nur die Rebsorten erlaubt, die in Artikel 32 und 33
+aufgeführt sind.4
 2
 Einige Rebsorten können in Sektoren, in denen ihr Anbau keine regelmässige
 Produktion von Qualitätswein ergibt, verboten werden.
 3
-Die Anpflanzung von Sylvaner (Gros Rhin) zur Erlangung der kontrollierten
-Ursprungsbezeichnung (AOC) ist ausschliesslich der ersten Zone und der
-zweiten Zone der Ebenen des Unterwallis sowie den Rebbergen des rechten
-Rhoneufers des Oberwallis bis zur Höhe von 700 Meter über Meer und den
-Rebbergen des Vispertal, reserviert. Die Weine dieser Rebsorte aus den
-anderen Zonen und Sektoren verlieren ihren Anspruch auf die AOC.
+Aufgehoben4
 Art. 12 1
 
 Tafeltrauben
@@ -256,10 +262,11 @@ Bewilligung
 1
 Das Gesuchsformular für Anpflanzungen wird durch die Dienststelle erstellt
 und an die Gemeinden weitergeleitet. Diese stellen es den Antragsstellern zur
-Verfügung.
 
 916.142
--5Der Eigentümer füllt das Formular aus und legt einen Situationsplan bei.
+-5Verfügung.
+2
+Der Eigentümer füllt das Formular aus und legt einen Situationsplan bei.
 3
 Die Gemeinde bestätigt die Gesuchsangaben und übermittelt das Formular an
 die Dienststelle.
@@ -267,8 +274,6 @@ die Dienststelle.
 Eine Kontrolle an Ort wird durch die Dienststelle durchgeführt, welche die
 Vormeinung der Dienststelle für Wald und Landschaft einfordert und
 namentlich in Anwendung der Kriterien des Bundesrechts beschliesst.
-2
-
 Art. 14 1
 
 Rebbausektoren
@@ -297,8 +302,7 @@ Die Gemeinden müssen jederzeit ihre Rebbausektoren den bekannten lokalen
 Boden und klimatischen Gegebenheiten anpassen, um die bestmögliche
 Qualität zu garantieren.
 4
-In Gemeinden mit homologierten Rebbausektoren kann der Staatsrat die
-Zoneneinteilung als hinfällig erklären.
+Aufgehoben4
 Art. 14a 1 Vorprojekt und Projekt
 1
 
@@ -350,7 +354,7 @@ Rebbergregister
 Das Rebbergregister beschreibt den Zustand aller Parzellen die der
 Rebbergkataster umfasst.
 2
-Es enthält mindestens nachfolgende Angaben:
+Es enthält mindestens nachfolgende Angaben:4
 a) der Eigentümer;
 b) die Gemeinde, in der sich die Parzelle befindet;
 c) die Katasterangaben (Folio, Nummer der Parzelle, Lokalname);
@@ -360,19 +364,21 @@ f) das Jahr des Wiederaufbaus oder der Neuanpflanzung;
 g) die Fläche pro Rebsorte, die Rebsorte und das Unterlagenholz;
 h) der Rebbausektor;
 i) die Hangneigung;
-j) die Zugehörigkeit zu den Zonen, auch ausserhalb der Rebbauzone,
-Landwirtschaftszone oder Bauzone.
+j) die Zugehörigkeit zum Weingebiet oder ausserhalb des Weingebiets in der
+Landwirtschaftszone oder Bauzone.4
 Art. 16
+
 Zusammenlegen der Parzellen
-Das Zusammenlegen von Parzellen oder die Änderung der Grenzen der
-Rebbauzone
+
+Das Zusammenlegen von Parzellen und die Änderung der Grenzen des
+Weingebiets
 anlässlich
 einer
 Güterzusammenlegung
 oder
 einer
-Grenzbereinigung einer Gemeinde ist zulässig und unterliegt ebenfalls der
-Bewilligung des Kantons.
+Grenzbereinigung sind zulässig und unterliegen ebenfalls der Bewilligung des
+Kantons.4
 Art. 17
 Pflichten des Eigentümers und des Bewirtschafters
 1
@@ -392,8 +398,8 @@ Art. 18
 Anbaumethoden
 1
 Die Anbaumethoden richten sich nach den Empfehlungen der
-eidgenössischen Forschungsanstalt für Pflanzengut und den Organen, welche
-mit der Beratung im Rebbau beauftragt sind.
+Forschungsanstalt Agroscope und den Organen, welche mit der Beratung im
+Rebbau beauftragt sind.4
 
 916.142
 -7Zum Erhalt der kontrollierten Ursprungsbezeichnung
@@ -423,10 +429,12 @@ Krankheitsfälle müssen sofort der Dienststelle gemeldet werden.
 3
 Es ist verboten Schnitthölzer, Unterlagen oder Pfropfen aus infektiösen oder
 verdächtigen Reben in Umlauf zu bringen.
-Art. 21
-Nicht unterhaltene oder aufgegebene Reben
-Nicht unterhaltene oder aufgegebene Reben müssen im darauf folgenden Jahr
-vor der Vegetation vermietet oder ausgerissen werden.
+Art. 21 4
+
+Nicht bewirtschaftete oder aufgegebene Reben
+
+Nicht bewirtschaftete oder aufgegebene Reben müssen im darauf folgenden
+Jahr vor dem Vegetationsbeginn vermietet oder ausgerissen werden.4
 Art. 22
 Identitätsnachweis des Pflanzenmaterials
 1
@@ -443,7 +451,7 @@ Auf Anfrage der Dienststelle ist der Weinbauer gehalten, für alles
 eingeführte Pflanzengut die vom Bund geforderten Begleitdokumente bei der
 Einfuhr vorzuweisen. Jede Anpflanzung mit importiertem Pflanzengut muss
 der Dienststelle bis spätestens am 30. Juni nach der Pflanzung gemeldet
-werden.
+werden.4
 
 4. Kapitel:
 
@@ -459,19 +467,19 @@ Produktionsrechte pro Rebfläche festlegt.
 Die Bescheinigung ist auf den Eigentümer ausgestellt und wird nach
 Gemeinden gestützt auf die Gesamtheit seiner Parzellen, nach Massgabe der
 Rebsorte oder Rebsortengruppe laut Artikel 25 Absatz 1 und nach Kategorie
-zugeteilt.
 
 916.142
--8Die Produktion von Tafeltrauben ist nicht in der Bescheinigung enthalten.
+-8zugeteilt.
+3
+Die Produktion von Tafeltrauben ist nicht in der Bescheinigung enthalten.
 4
-Geben kein Anrecht auf eine Bescheinigung:
-a) die der amtlichen Empfehlungen nicht entsprechenden Produktionen;
-b) die brachliegenden Parzellen.
+Geben kein Anrecht auf eine Bescheinigung:4
+a) die den gesetzlichen Anforderungen nicht entsprechenden4 Rebflächen;4
+b) die brachliegenden oder nicht bewirtschafteten Parzellen;
+c) Rebberge, deren Anpflanzung gemäss Artikel 9 Absatz 4 bewilligt wurde.4
 5
 In speziellen Fällen kann der Rebbergregisterhalter für ein begründetes
 Gesuch ein Doppel der Bescheinigung ausstellen.
-3
-
 Art. 24
 Aufteilung
 1
@@ -520,10 +528,10 @@ Zustellung
 1
 Jährlich übermittelt die Dienststelle jedem Eigentümer, aufgeteilt nach der
 Gemeinde, in der sich die Parzellen befinden, folgende Angaben:
-a) eine Kopie seines Rebbergregisters;
 
 916.142
--9b) eine Bescheinigung pro Fläche für den Chasselas, den Pinot noir und den
+-9a) eine Kopie seines Rebbergregisters;
+b) eine Bescheinigung pro Fläche für den Chasselas, den Pinot noir und den
 Gamay;
 c) eine Gesamtbescheinigung pro Fläche für die anderen weissen Rebsorten
 und eine für die anderen roten Rebsorten.
@@ -581,13 +589,13 @@ dem Chasselas;
 - Frühreif (F):
 bei der Reife mehr als fünf Tage vor
 dem Chasselas;
-- Erste Epoche (1):
-bei der Reife fünf Tage vor oder nach
 
 916.142
-- 10 - Zweite Epoche (2):
+- 10 - Erste Epoche (1):
+- Zweite Epoche (2):
 - Dritte Epoche (3):
 
+bei der Reife fünf Tage vor oder nach
 dem Chasselas;
 bei der Reife fünf bis 15 Tage nach
 dem Chasselas;
@@ -597,9 +605,10 @@ Chasselas.
 Art. 32
 Einheimische und traditionelle Rebsorten
 1
-Als einheimische Rebsorten werden folgende Rebsorten betrachtet:
-a) Weisse Rebsorten
-Amigne (2 à 3), Petite Arvine (3), Humagne blanc (2), Resi (2);
+Als einheimische Rebsorten
+werden folgende Rebsorten betrachtet:4
+a) Weisse Rebsorten4
+Amigne (2 bis 3), Arvine (3), Humagne blanc (2), Resi (2);4
 b) Rote Rebsorten
 Cornalin du Valais (3) (Landroter).
 2
@@ -640,20 +649,21 @@ Grund eines Vertrages über Versuche ausgestellt.
 2
 Diese Versuche sind beschränkten Flächen vorbehalten, die aber den
 Anforderungen der Vinifizierung entsprechen müssen. Sie werden gemeinsam
-durch die eidgenössische Forschungsanstalt für Pflanzengut und der
-Dienststelle in Zusammenarbeit mit dem Bewirtschafter und dem betroffen
-Oenolgen begleitet.
+durch die Forschungsanstalt Agroscope und die Dienststelle in
+Zusammenarbeit mit dem Bewirtschafter und dem betroffenen Önologen
 
 916.142
-- 11 Weine, welche von Rebsorten abstammen, welche zu Versuchszwecken
+- 11 4
+
+begleitet.
+3
+Weine, welche von Rebsorten abstammen, welche zu Versuchszwecken
 bewilligt worden sind, haben kein Recht auf die Bezeichnung AOC oder auf
 irgendeine traditionelle Walliser Bezeichnung.
 4
 Sie können nicht mit anderen AOC-Weinen zusammengemischt werden.
 5
 Die Hauptetiquette muss die Bezeichnung «Landwein» aufweisen.
-3
-
 Art. 35
 Unterlagenhölzer
 1
@@ -669,7 +679,10 @@ erfolgen, welches eine gute Widerstandskraft gegen die Reblaus aufweist.
 
 Klassierung der Traubenposten und des Weins
 
-Art. 36 2 Klassierung der Traubenposten
+2
+
+Art. 36
+Klassierung der Traubenposten
 Die im Wallis hergestellten Traubenposten werden wie folgt eingeteilt:
 a) Trauben, die zur Herstellung von Weinen mit kontrollierter
 Ursprungsbezeichnung dienen (AOC) - vormals Kategorie I;
@@ -677,20 +690,25 @@ b) Trauben, die zur Herstellung von Landweinen (LW) dienen- vormals
 Kategorie II;
 c) Trauben, die zur Herstellung von Tafelweinen (TW) dienen - vormals
 Kategorie III.
-Art. 37
-Kategorie I (AOC)
+Art. 37 4
+
+Kontrollierte Ursprungsbezeichnung
+
 1
-Die Bezeichnung AOC Wallis wird nur Weinen zugeteilt, die aus Walliser
-Weinernten der Kategorie I stammen und den Anforderungen, die in den
-Artikeln 41 und 43 vorgesehen sind, entsprechen.
+
+Die kontrollierte Ursprungsbezeichnung «AOC Wallis» wird nur Weinen
+zugeteilt, die aus Walliser AOC-Weinernten stammen und den
+Anforderungen, die in den Artikeln 41 und 43 vorgesehen sind, entsprechen.4
 2
 Sie wird für alle Rebsorten bei denen die Anpflanzung in den Artikeln 32
 und 33 erlaubt ist, erteilt.
-Art. 38 2 Landweine
-Die Bezeichnung Landweine wird Weinen zugeteilt, die aus Walliser
-Weinernten der ehemaligen Kategorie II stammen und für diese mit
-traditioneller Bezeichnung die Anforderungen, die in den Artikeln 41 und 43
-vorgesehen sind, entsprechen.
+Art. 38 2
+
+Landweine
+
+Die Bezeichnung Landweine (LW) wird Weinen zugeteilt, die aus Walliser
+LW-Weinernten stammen und für diese mit traditioneller Bezeichnung den
+Anforderungen, die in den Artikeln 41 und 43 vorgesehen sind, entsprechen.4
 Art. 39 2 Tafelweine
 Walliser Traubengut das der Herstellung von Tafelweinen entspricht, ist
 Traubengut, das weder die AOC- noch die Landwein-Anforderungen erfüllt.
@@ -701,14 +719,13 @@ Herkunft der Weinernte
 
 Die Weine mit kontrollierter Ursprungsbezeichnung (AOC) Wallis, ''Goron''
 und ''Rosé de Goron'', müssen aus Trauben stammen, welche im Wallis
-geerntet, gewogen, sondiert und vinifiziert worden sind.
 
 916.142
-- 12 Der Kantonschemiker kann ausnahmsweise eine Bewilligung an
+- 12 geerntet, gewogen, sondiert und vinifiziert worden sind.
+2
+Der Kantonschemiker kann ausnahmsweise eine Bewilligung an
 Unternehmen gewähren, welche traditionellerweise die Walliser Weinernte
 ausserhalb des Kantons einkellern. Er legt die Bedingungen fest.
-2
-
 Art. 41 2
 
 Natürlicher Mindestzuckergehalt
@@ -730,33 +747,44 @@ Weisse Rebsorten
 Chasselas und andere
 70,6
 17,2
-hier nicht erwähnten
-Rebsorten
+nachfolgendnicht
+erwähnte weisse
+Rebsorten. 4
 Chardonnay, Pinot
-80,3
-19,4
 blanc, Humagne blanc,
 Resi
 Amigne, Arvine,
-85,6
-20,6
 Marsanne blanche,
 Roussanne, Savagnin
 blanc, Pinot gris,
 Sylvaner
 Rote Rebsorten
-Alle Rebsorten
+Alle roten Rebsorten. 4
+
+80,3
+
+19,4
+
+85,6
+
+20,6
+
 83,0
+
 20,0
+
 70,6
+
 17,2
+
 2
-Für die Rebberge unterhalb von Evionnaz werden der Mindestgehalt an
+
+Für die Rebberge unterhalb von Evionnaz wird der Mindestgehalt an
 natürlichem Zucker der weissen beziehungsweise roten Rebsorten, welche
-Anrecht auf die Kategorie I (AOC) haben, um 1.0 % Brix, beziehungsweise
-1.4 % Brix, herabgesetzt. Diese Weine müssen obligatorisch die
+Anrecht auf AOC-Weine haben, um 1,0 Prozent Brix beziehungsweise 1,4
+Prozent Brix herabgesetzt. Diese Weine müssen obligatorisch die
 Herkunftsbezeichnung der betreffenden Gemeinde benutzen (z.B. Fendant
-von Vouvry, Pinot noir von Monthey usw.).
+von Vouvry, Pinot noir von Monthey usw.).4
 3
 In Jahren mit aussergewöhnlich ungünstigen klimatischen Bedingungen kann
 der Vorsteher des mit der Landwirtschaft beauftragten Departements, nach
@@ -766,37 +794,40 @@ Art. 42
 Klassierung
 1
 Wenn eine Traubenlieferung nicht den natürlichen Mindestzuckergehalt für
-die Kategorie I beziehungsweise II aufweist, wird sie direkt in der niedrigere
-Kategorie klassiert.
+AOC-Weine beziehungsweise LW aufweist, wird sie direkt in der niedrigeren
+Kategorie klassiert.4
 2
 Wenn eine Traubenlieferung nicht den natürlichen Mindestzuckergehalt für
-die Kategorie I, beziehungsweise II aufweist, kann sie nur zu Traubensaft oder
-industriellen Wein verwendet werden.
-Art. 43 2
-1
+TW aufweist, kann sie nicht zu Wein weiterverarbeitet werden.4
+
+916.142
+- 13 Art. 43
+
+2
 
 Quantitative Ertragsgrenzen (QEG)
 
-Die Ertragsgrenzen (QEG) pro Flächeneinheit werden wie folgt festgelegt:
+1
 
-916.142
-- 13 a) AOC-Weine
+Die Ertragsgrenzen (QEG) pro Flächeneinheit werden wie folgt festgelegt:
+a) AOC-Weine
 Chasselas:
 1,4 kg/m2 oder 1,12 l/m2 (Most)
 Andere weisse Rebsorten: 1,2 kg/m2 oder 0,96 l/m2 (Most)
 Rote Rebsorten:
 1,2 kg/m2 oder 0,96 l/m2 (Most)
+
 b) Landweine mit traditioneller Bezeichnung
 Alle Rebsorten :
 1,6 kg/m2 oder 1,28 l/m2 (Most)
 2
-Die quantitativen Ertragsgrenzen der Kategorie I, beziehungsweise II und III,
-können in keinem Fall kumuliert werden.
+Die quantitativen Ertragsgrenzen der AOC-Weine, beziehungsweise der LW
+und TW können in keinem Fall kumuliert werden.4
 3
 Für die Rebberge unterhalb von Evionnaz werden die quantitativen
-Ertragsgrenzen, welche Anrecht auf die Kategorie I (AOC) haben, auf 1.250
-kg/m2 oder 1 l/m2 (Most) für den Chasselas und um 0.100 kg/m2 oder 0.08
-l/m2 für die roten Rebsorten herabgesetzt.
+Ertragsgrenzen, welche Anrecht auf AOC-Weine haben, um 1,250 kg/m2 oder
+1 l/m2 (Most) für den Chasselas und um 0,100 kg/m2 oder 0,08 l/m2 (Most)
+für die roten Rebsorten herabgesetzt.4
 Art. 44 1,2 Zuständigkeit der Branchenorganisation in Bezug auf den Ertrag
 1
 
@@ -807,10 +838,10 @@ maximal um 0.2 kg/m2 Trauben oder 0.16 l/m2 Most herabsetzen.
 Bei der Kategorie Landweine mit traditioneller Bezeichnung kann sie
 maximal um 0.3 kg/m2 Trauben oder 0.24 l/m2 Most herabsetzen.
 2
-Wenn sie die Ertragsgrenze der Kategorie I herabsetzt, entscheidet die
-Branchenorganisation, in welche Kategorie die Mengen oder die Volumen
-zwischen der herabgesetzten und der maximalen Ertragsgrenze klassiert
-werden.
+Wenn sie die quantitative Ertragsgrenze der AOC-Weine herabsetzt,
+entscheidet die Branchenorganisation, in welcher Kategorie die Mengen oder
+die Volumen zwischen der herabgesetzten und der maximalen Ertragsgrenze
+klassiert werden.4
 3
 Sie veröffentlicht ihren Entscheid vor Ende Juni im Amtsblatt.
 
@@ -833,12 +864,12 @@ Die Weinbehälter, die zur Vinifizierung und Lagerung gebraucht werden,
 müssen mit ihrem Inhalt beschriftet und mit einer Messvorrichtung
 eingerichtet sein, damit sie leicht kontrolliert werden können.
 3
-Die Verfahren zur Vinifizierung sind durch die Bundesverordnung vom 23.
-November 2005 über Lebensmittel und Gebrauchsgegenstände (LGV), die
-Bundesverordnung des EDI vom 23. November 2005 über alkoholische
-Getränke, den Kodex der guten önologischen Praxis und die Empfehlungen
-der Eidgenössischen Forschungsanstalten für Pflanzengut und den
-önologischen Beratungsstellen geregelt.
+Die Verfahren zur Vinifizierung sind durch die Bundesverordnung über
+Lebensmittel und Gebrauchsgegenstände vom 23. November 2005 (LGV), die
+Bundesverordnung des EDI über alkoholische Getränke vom 29. November
+2013, namentlich ihren Anhang 2, sowie die Empfehlungen der
+Forschungsanstalt Agroscope und der önologischen Beratungsstellen geregelt.
+4
 
 916.142
 - 14 Art. 46
@@ -857,6 +888,9 @@ ausländischem Wein ist verboten.
 3
 Der Verschnitt von AOC-Walliser Wein mit Nicht-Walliser-Wein ist
 verboten.
+4
+Darüber hinaus wird auf die Vorgaben nach Artikel 8 der Bundesverordnung
+über alkoholische Getränke (VaG) verwiesen.4
 Art. 47
 Zugabe
 1
@@ -866,7 +900,8 @@ oder Wein aus anderen Rebsorten des gleichen Ursprungs und der gleichen
 Kategorie.
 2
 Die Zugabe bei AOC-Weinen ist bis zur Höhe von 15 Prozent erlaubt, ausser
-beim Fendant bei dem jede Zugabe verboten ist.
+beim Fendant, beim Dôle und beim weissen Dôle bei denen jede Zugabe
+verboten ist.4
 Art. 48
 Weinmischung
 1
@@ -879,12 +914,85 @@ nur unter Weinen die den Ansprüchen des AOC genügen durchgeführt werden
 und diese Weinmischung ergibt unter sich wiederum einen AOC-Wein.
 Art. 48a 1 Eichenspäne
 Für Walliser AOC-Weine ist der Gebrauch von Eichenspänen verboten.
+Art. 48b 4 Süssung der Weine
+Für Walliser AOC-Weine ist die Süssung mit Traubenmost, konzentriertem
+Traubenmost, rektifiziertem Traubenmostkonzentrat oder ähnlichen
+Erzeugnissen ist verboten.4
+Art. 48c 4 Anreicherung
+1
+
+Die
+Anreicherungsprozesse
+für
+AOC-Weine
+können
+das
+Gesamtvolumenprozent der frischen Trauben, des Traubenmosts, des
+teilweise gegärten Traubenmosts, des neuen, noch gärenden Weins oder des
+Weins vorweisen:4
+a) für Weissweine bis zu 14,5 Prozent Vol.;4
+b) für Rot- und Roséweine bis zu 15 Prozent Vol.4
+2
+Das natürliche Volumenprozent darf höchstens um 2,5 Prozent Vol. erhöht
+werden.4
+
+916.142
+- 15 Der
+Wein
+muss
+nach
+eventuellen,
+oben
+aufgeführten
+Anreicherungsprozessen ein Volumenprozent von mindestens 8,5 Prozent
+Vol. aufweisen.4
+4
+Darüber hinaus wird auf die Vorgaben nach Artikel 4 Absatz 5 der
+Bundesverordnung über alkoholische Getränke sowie nach Appendix 14 ihres
+Anhangs 2 verwiesen.4
+3
+
+Art. 48d 4 Schwefeldioxidgehalt
+1
+
+Der Gesamtgehalt an Schwefeldioxid kann für AOC-Süssweine oder Weine
+aus Spätlese bis zu 400mg/l betragen.4
+a) aus Trauben mit einem natürlichen Mindestzuckergehalt vom 28,2 Prozent
+Brix stammen4
+b) und einen aus der Summe von Glucose und Fructose berechneten
+Zuckergehalt von 50 g/l oder mehr aufweisen.4
+2
+Süssweine und Weine aus Spätlese sind Walliser AOC-Weine, welche
+kumulativ:4
+3
+Den obgenannten Süssweinen und Weinen aus Spätlese sowie den Trauben,
+aus welchen sie stammen, dürfen weder Alkohol, Zucker noch
+Traubensaftkonzentrat zugesetzt werden.4
+4
+Darüber hinaus wird auf die Vorgaben nach Anlage 9 des Anhangs 2 der
+Bundesverordnung über alkoholische Getränke (VaG) verwiesen.4
+Art. 48e 4 Gehalt an flüchtiger Säure
+1
+
+Der Gehalt an flüchtiger Säure für AOC-Weine, die einen Alterungsprozess
+von mindestens zwei Jahren durchgemacht haben oder nach besonderen
+Verfahren hergestellt wurden, sowie für AOC-Weine mit einem
+Gesamtalkoholgehalt von 13 Prozent Vol. oder mehr darf nicht höher sein
+als:4
+a) für Weiss- und Roséweine 30 Milliäquivalent pro Liter4 oder 1,8 g/l;4
+b) für Rotweine 30 Milliäquivalent pro Liter oder 1,8 g/l.
+2
+Als besondere Verfahren gelten die Produktionsarten der Weine, die in
+Artikel 48d Absatz 2 und 3 beschrieben sind.4
+3
+Darüber hinaus wird auf die Vorgaben nach Anlage 10 des Anhangs 2 der
+Bundesverordnung über alkoholische Getränke (VaG) verwiesen.4
 
 8. Kapitel:
 1. Abschnitt:
 
 Traditionelle Bezeichnungen der AOC-Weine
-Weissweine der Kategorie I
+AOC-Weissweine
 
 Art. 49
 Fendant
@@ -894,18 +1002,14 @@ Art. 50
 Johannisberg
 Der Johannisberg, beziehungsweise der Sylvaner des Wallis, ist ein Walliser
 AOC-Wein, der aus der Rebsorte Sylvaner/Rhin stammt.
-Art. 51
-Weisser Dôle
-1
-Der weisse Dôle ist ein AOC-Wein des Wallis, der aus reinem Pinot noir
-oder einer Mischung von Pinot noir und Gamay, mit einer Dominanz des
-Pinot noir, stammt.
-2
-Er muss der Definition der Weissweine gemäss Artikel 366 Buchstabe d der
-Lebensmittelverordnung vom 1. März 1995 (LMV) entsprechen.
 
 916.142
-- 15 Art. 52
+- 16 Art. 51
+1
+Aufgehoben4
+2
+Aufgehoben4
+Art. 52
 Malvoisie
 Der Malvoisie, beziehungsweise der Pinot gris des Wallis, ist ein Walliser
 AOC-Wein, der aus der Rebsorte Pinot gris stammt.
@@ -932,15 +1036,15 @@ mit
 kontrollierter
 Ursprungsbezeichnung, hergestellt im Bezirk von Siders, ausgebaut im Val
 d'Anniviers nach lokaler Tradition, d.h. der Ausbau erfolgt in Lärchenfässern
-und in Kellern, die in einer Höhe von mindestens 1200 m.ü.M. gelegen sind. 3
+und in Kellern, die in einer Höhe von mindestens 1200 m.ü.M. gelegen sind.3
 2
 Er wird aus Weinen einer oder mehrerer Rebsorten und verschiedener
 Jahrgänge herstellt, die eine oxidative Tendenz aufweisen; die Ausbaudauer
-beträgt mindestens 15 Jahre ab dem ersten Jahrgang im Fass. 3
+beträgt mindestens 15 Jahre ab dem ersten Jahrgang im Fass.3
 
 2. Abschnitt:
 
-Rot- oder Roséweine der Kategorie I
+AOC-Rot- oder Roséweine
 
 Art. 55
 Dôle
@@ -948,41 +1052,74 @@ Der Dôle ist ein Walliser AOC-Wein, der aus reinem Pinot noir oder einer
 Mischung von roten Rebsorten stammt. Diese Mischung muss mindestens 85
 Prozent Pinot noir und Gamay enthalten. In diesen 85 Prozent muss der Pinot
 noir überwiegen.
-Art. 56
-Walliser Cornalin
-Der Walliser Cornalin, beziehungsweise der Landrote, ist ein Walliser
-AOC-Wein, der aus der Rebsorte Cornalin des Wallis stammt.
+Art. 56 4
+
+Cornalin
+
+Der Cornalin, beziehungsweise der Landrote, ist ein Walliser AOC-Wein, der
+aus der Rebsorte Cornalin des Wallis stammt.4
 Art. 57
 OEil de Perdrix
-Der Walliser OEil de Perdrix ist ein Walliser AOC-Wein, der ausschliesslich
-von der Rebsorte Pinot noir stammt, nicht oder nur kurze Zeit an der Maische
-gegärt hat, leicht gefärbt ist und in allen Punkten den Anforderungen des Pinot
-noir entspricht.
-Art. 58
-Walliser Rosé
-Der Walliser Rosé ist ein Walliser AOC-Wein, der aus Pinot noir, Gamay
-oder einer Mischung von roten Rebsorten stammt, der nicht oder nur kurze
-Zeit an der Maische gegärt hat, leicht gefärbt ist und in allen Punkten den
+1
+Der Œil de Perdrix ist ein Walliser AOC-Roséwein, der aus der Rebsorte
+Pinot noir stammt.4
+2
+Er darf ausschliesslich mit bis zu 10 Prozent Walliser AOC-Grau- oder
+Weissburgunder verschnitten werden.4
 
 916.142
-- 16 Anforderungen des Dôle entspricht.
+- 17 Art. 57bis
+
+4
+
+Weisser Dôle
+
+1
+
+Der weisse Dôle ist ein Walliser AOC-Roséwein, der aus reinem Pinot noir
+oder einer Mischung von roten Rebsorten stammt. Diese Mischung muss
+mindestens 85 Prozent Pinot noir und Gamay enthalten. In diesen 85 Prozent
+muss der Pinot noir überwiegen.4
+2
+Er muss der Definition der Roséweine gemäss Artikel 4 Absatz 2 der
+Bundesverordnung über alkoholische Getränke (VaG) entsprechen.4
+3
+Der weisse Dôle kann bis zu 10 Prozent mit Walliser AOC-Weissweinen
+verschnitten werden.4
+Art. 58
+Walliser Rosé
+1
+Der Walliser Rosé ist ein Walliser AOC-Roséwein, der aus roten Rebsorten
+stammt, welche den Walliser AOC-Anforderungen entsprechen.4
+2
+Der Walliser Rosé kann bis zu 10 Prozent mit Walliser AOC-Weissweinen
+verschnitten werden.4
 
 9. Kapitel:
-1. Abschnitt:
 
 Bezeichnungen und Ettiketierung
+
+1. Abschnitt:
+Art. 59
+
+2
+
 spezifische Bezeichnungen
 
-Art. 59 2 Spezifische Bezeichnungen
+Spezifische Bezeichnungen
+
 Die Bezeichnungen sind unter Vorbehalt dieser Verordnung in der
-Bundesverordnung vom 23. November 2005 über Lebensmittel und
-Gebrauchsgegenstände (LGV) und der Bundesverordnung des EDI vom 23.
-November 2005 über alkoholische Getränke geregelt.
-Art. 60
-Kategorie I (AOC)
+Bundesverordnung über Lebensmittel und Gebrauchsgegenstände vom 23.
+November 2005 (LGV) und der Bundesverordnung des EDI über alkoholische
+Getränke vom 29. November 2013 geregelt.4
+Art. 60 4
+
+Kontrollierte Ursprungsbezeichnung
+
 1
-Nur Weine, die aus Walliser Traubenernten der Kategorie I stammen, dürfen
-eine geographische Ursprungsbezeichnung des Wallis führen (AOC-Wallis).
+
+Weine aus Walliser AOC-Traubenernten müssen eine geographische
+Ursprungsbezeichnung des Wallis führen (AOC-Wallis).4
 2
 Sie werden unter der Bezeichnung der Rebsorte oder ihrer traditionellen
 Bezeichnung in den Handel gebracht.
@@ -990,30 +1127,30 @@ Bezeichnung in den Handel gebracht.
 Diese Weinmischungen müssen unter einem Phantasienamen mit
 geographischer Bezeichnung im Zusammenhang mit der AOC-Angabe
 kommerzialisiert werden.
-Art. 61 2
-
-Landwein (LW)
-
+Art. 61 2,4 Landwein
 1
 
 Landweine müssen die Bezeichnung « LW » tragen.
 Unter der traditionellen Bezeichnung «Goron», beziehungsweise «Rosé de
-Goron», können nur Weine aus Walliser Traubenernten der Kategorie II in
-den Handel gebracht werden. Diese Bezeichnung darf nicht mit einer
-geographischen Referenz begleitet sein.
+Goron» können nur Weine aus Walliser LW-Traubenernten in den Handel
+gebracht werden. Diese Bezeichnung darf nicht mit einer geographischen
+Referenz begleitet sein.4
 3
 Stammt ein Wein nur aus der Rebsorte Chasselas, Pinot noir oder Gamay, so
 kann er ebenfalls als Rebsortenbezeichnung verbunden mit einer
-geographischen Herkunftsbezeichnung in den Handel gebracht werden (z.B.
-Chasselas romand, Schweizer Pinot noir, Schweizer Rosé de Gamay usw.).
+geographischen Herkunftsbezeichnung (z.B. Chasselas romand, Schweizer
 2
+
+916.142
+- 18 Pinot noir, Schweizer Rosé de Gamay usw.) und dem Vermerk «Landwein» in
+den Handel gebracht werden.4
 
 2. Abschnitt:
 Art. 62
 
-2
-
 Ursprungsbezeichnungen
+
+2
 
 AOC-Weine die nur eine geographische Bezeichnung tragen mit
 entsprechender Kategorienbezeichnung, der sie angehören
@@ -1026,9 +1163,7 @@ b) für Roséweine:
 Oeil de Perdrix;
 c) für Rotweine:
 Dôle.
-
-916.142
-- 17 Art. 63
+Art. 63
 Gemeindebezeichnung
 1
 Der AOC-Wein, der zu mindestens 85 Prozent der Trauben aus dem
@@ -1044,9 +1179,9 @@ Gemeinde ab.
 Art. 64
 Bezeichnungen der Region
 1
-Nachbargemeinden, die eine homogene natürliche und agronomische Einheit
-bilden, können, auf Genehmigung des Kantonschemikers, zwischen einer
-kommunalen und einer regionalen Bezeichnung auswählen.
+Nachbargemeinden, die einen homogenen natürlichen Lebensraum bilden,
+können auf Genehmigung der DVSV zwischen einer kommunalen und einer
+regionalen Bezeichnung auswählen.4
 2
 Die Bezeichnung wie «Bezirk Sitten», «Bezirk Siders», «Region von Sitten»
 usw. sind verboten.
@@ -1065,7 +1200,9 @@ sind.
 2
 Die Bezeichnung wird aus dem Katasternamen in Verbindung mit dem Wort
 «Weingut» gebildet.
-Art. 66
+
+916.142
+- 19 Art. 66
 Schloss
 1
 Die Bezeichnung «Schloss ...» wird für die Ernte aus einer oder mehreren
@@ -1084,9 +1221,7 @@ gebildet.
 Die oben angeführten Bestimmungen werden sinngemäss für Bezeichnungen
 anderer historischer Gebäude als Schlösser, wie Turm, Landsitz, Abtei,
 verwendet.
-
-916.142
-- 18 Art. 67
+Art. 67
 Domäne
 1
 Die Bezeichnung «Domäne...» wird für die Ernte aus einer oder mehreren
@@ -1127,40 +1262,48 @@ Der AOC-Wein, der zu 85 Prozent aus Trauben hergestellt wird, welche aus
 Parzellen der Lokalität der Gemeinde stammt, haben Anspruch auf die
 Bezeichnung dieses Lokalnamens. Die übrigen 15 Prozent müssen aus der
 gleichen Gemeinde oder einem angrenzenden Rebberg stammen.
+
+916.142
 3
-Die Bezeichnung wird aus dem Lokalnamen gebildet.
+
+- 20 Die Bezeichnung wird aus dem Lokalnamen gebildet.
 
 3. Abschnitt:
+Art. 70
+
+4
 
 Etiquettierung
 
-Art. 70
+Etikettierung
+
 1
-Die Personen, welche als Einkellerer beim Kantonslaboratorium eingetragen
-sind und die Weinernte durch eine Drittperson vinifizieren lassen, dürfen nur
-dann auf der Etikette eine Bezeichnung wie «Selbsteinkellerer»,
-«Weinbauer-Einkellerer», «Einkellerer» usw. angeben, wenn ihre Weinernte
-separat vinifiziert wurde.
+
+Die Personen, welche als Einkellerer bei der DVSV eingetragen sind und die
+Weinernte durch eine Drittperson vinifizieren lassen, dürfen nur dann auf der
+Etikette eine Bezeichnung wie «Selbsteinkellerer», «Weinbauer-Einkellerer»,
+«Einkellerer» usw. angeben, wenn ihre Weinernte separat vinifiziert wurde.4
 2
 Die Angabe «kontrollierte Ursprungsbezeichnung» oder «AOC» ist
 obligatorisch und muss in ausgeschriebener Form auf der Hauptetikette im
 Zusammenhang mit der Bezeichnung «Wallis», einer Gemeinde, einer Region,
 eines Weingutes, eines Schlosses, einer Domäne oder einer
 Katasterbezeichnung, einem Lokalnamen oder mit der traditionellen
-
-916.142
-- 19 Bezeichnung des Weines stehen.
+Bezeichnung des Weines stehen.
 3
 Die Geschäftsfirma muss getrennt von dieser Angabe aufgeführt sein.
 4
-Für Weine der Kategorie I muss die Bezeichnung «Wallis» in allen Fällen auf
-der Hauptetikette angebracht sein.
+Für AOC-Weine muss die Bezeichnung «Wallis» in allen Fällen auf der
+Hauptetikette angebracht sein.4
 5
 Diese Vorschriften gelten ebenfalls für Weine aus einer Mischung im Sinne
 von Artikel 48.
 6
 Die Bezeichnung «Mise d'origine» oder «Originalabfüllung» darf nur bei
 Weinen, welche im Wallis abgefüllt worden sind, verwendet werden.
+7
+Darüber hinaus wird auf die Vorgaben nach Artikel 10 und 11 der
+Bundesverordnung über alkoholische Getränke verwiesen.4
 
 10. Kapitel: Kontrolle
 1. Abschnitt:
@@ -1190,6 +1333,9 @@ zwischen dem Staat und der Branchenorganisation geregelt.
 Die Branchenorganisation erstellt ein Anwendungsreglement und unterbreitet
 dies dem Staatsrat zur Genehmigung.
 
+916.142
+- 21 -
+
 2. Abschnitt:
 
 Kontrolle im Rebberg und des Reifungsgrades
@@ -1207,9 +1353,7 @@ Die Branchenorganisation führt eine Kontrolle in den Rebbergen durch,
 welche sich namentlich auf die Traubenlast und die Bewirtschaftung bezieht.
 3
 Die Dienststelle überwacht die Anwendung der Kontrollanforderungen.
-
-916.142
-- 20 Art. 74
+Art. 74
 
 Ernteschätzung und Kontrolle der Entwicklung bei der
 Traubenreife
@@ -1244,18 +1388,20 @@ angeliefert werden.
 Jede Zuführung von Produkten bei den Trauben oder die Vermischung von
 Rebsorten vor der Kontrolle sind verboten.
 4
-Die offiziellen Kontrolleure, die durch das Kantonslaboratorium ausgebildet,
-durch den Kantonschemiker ernannt und durch den Staatsrat vereidigt worden
-sind, überwachen die Kontrolle und geben den Einkellerern und den
-Eigentümern der Weinernte alle notwendigen Weisungen.
+Die offiziellen Kontrolleure, die durch die DVSV ausgebildet und durch den
+Staatsrat ernannt worden sind, überwachen die Selbstkontrolle gemäss der
+Bundesverordnung über Lebensmittel und Gebrauchsgegenstände und geben
+den Einkellerern und den Eigentümern der Weinernte alle notwendigen
+Weisungen.4
 Art. 77
 Quantitative Festlegung der Produktion
 1
 Die Einkellerer müssen über ein Instrument verfügen, welches durch den
 Eichmeister geprüft ist und erlaubt das Gewicht der Traubenernte zu messen.
-2
-Die Quantität jeder Lieferung wird in Kilogramm festgehalten; diese figuriert
-auf dem vom Kantonslaboratorium zu Verfügung gestellten Kontrollformular.
+
+916.142
+- 22 Die Quantität jeder Lieferung wird in Kilogramm festgehalten; diese figuriert
+auf dem von der DVSV zu Verfügung gestellten Kontrollformular.4
 3
 Die Traubenlieferanten sind selber für die Einhaltung der Produktionsrechte
 gemäss ihren Bescheinigungen und für eine eventuelle Deklassierung
@@ -1264,29 +1410,28 @@ verantwortlich.
 Für die quantitative Festlegung der Produktion in Liter geschätzt, wird nach
 praktischen Erkenntnissen ein Maximalertrag von 80 Liter Most für 100 kg
 Trauben zugelassen
+2
+
 Art. 78
 Qualitative Festlegung
 1
-Die Kontrolle des natürlichen Zuckergehaltes von jeder Traubenlieferung
-wird mittels Refraktometer vorgenommen, deren Modelle durch das
-Kantonslaboratorium zugelassen sein müssen.
-
-916.142
-- 21 Die Bestimmung des natürlichen Zuckergehaltes (% Brix) hat auf Grund
+Die Kontrolle des natürlichen Zuckergehalts von jeder Traubenlieferung wird
+mittels Refraktometer vorgenommen, die gemäss den Weisungen der DVSV
+kontrolliert wurden.4
+2
+Die Bestimmung des natürlichen Zuckergehaltes (% Brix) hat auf Grund
 einer repräsentativen Auswahl von der Gesamteinlieferung zu erfolgen.
 3
 Die Einkellerer sind verantwortlich für das gute Funktionieren der
 verwendeten Refraktometer.
-2
-
 Art. 79
 Bestätigung der Ernteeinlieferung
 1
-Die Bestätigung der Ernteeinlieferung enthält folgende Angaben:
+Die Bestätigung der Ernteeinlieferung enthält folgende Angaben:4
 a) die vollständige Adresse des Lieferanten: Name, Vorname (n), Vatername
 und Wohnort;
 b) die Benennung der Rebsorte und des Produktionsortes: Gemeinde,
-Lokalname, Rebbausektor, Zone;
+Lokalname, Rebbausektor;4
 c) das Gewicht und die Qualität (% Brix) der kontrollierten Traubenernte;
 d) das Datum und die Unterschrift des Einkellerers.
 2
@@ -1294,10 +1439,10 @@ Beanstandungen zwischen den Interessierten müssen im Moment der
 Kontrolle eingebracht werden. In diesem Falle wird eine zweite Kontrolle
 durchgeführt.
 3
-Wird in Bezug auf die Qualität eine Differenz festgestellt, entnimmt der
-Einkellerer eine Probe, die so schnell als möglich dem Kantonslaboratorium
-zur Kontrolle unterbreitet wird. Das Kantonslaboratorium entscheidet ohne
-Widerruf.
+Besteht eine Meinungsverschiedenheit in Bezug auf die Qualität der
+Traubenlieferung, entnimmt der Einkellerer eine Probe, die so schnell als
+möglich der DVSV zur Analyse unterbreitet wird. Die DVSV entscheidet
+ohne Widerruf.4
 
 4. Abschnitt:
 
@@ -1316,29 +1461,28 @@ e) die in Liter klarem Wein ausgedrückten Produktionsrechte, nach
 Rebsorten, Kategorie und Bezeichnung;
 f) die Bezeichnungen;
 g) die Durchschnittsgrade nach Rebsorte, Bezeichnung und Kategorie;
-h) die Einkellerungsmenge ausgedrückt in Liter klarem Wein nach Rebsorte,
+
+916.142
+- 23 h) die Einkellerungsmenge ausgedrückt in Liter klarem Wein nach Rebsorte,
 Kategorie und Bezeichnung;
 i) der Ort, das Datum, der Stempel und die Unterschrift des Einkellerers.
 Art. 81
 Weiterleitung
 1
-Das Original der Einkellerungsdeklaration sowie auch die Originale der
-Bestätigungen der Ernteeinlieferungen werden dem Kantonslaboratorium nach
-Ende der Weinernte übergeben.
+Die Einkellerungsdeklarationen werden ab Ende der Weinernte der DVSV
+übergeben.4
 2
-Das Kantonslaboratorium kontrolliert die Gesamtheit der Deklarationen und
-erstellt einen jährlichen Weinerntebericht.
+Die DVSV erstellt anhand der Einkellerungsdeklarationen einen jährlichen
+Weinerntebericht.4
 3
 Die Bescheinigungen, die Doppel der Einkellerungsdeklaration und der
 Bestätigungen der Ernteeinlieferungen bleiben beim Einkellerer, welcher
 diese als Buchhaltungsdokumente der Kellerei zuhanden der offiziellen
-
-916.142
-- 22 Kontrollorgane des Bundes und des Kantons aufbewahren muss.
+Kontrollorgane des Bundes und des Kantons aufbewahren muss.
 4
-Der Kantonschemiker übergibt der Branchenorganisation die Liste der
-Unternehmen, welche eingekellert haben, sowie die gesamten
-Einkellerungsmengen pro Unternehmen.
+Die DVSV übergibt der Branchenorganisation die Liste der Unternehmen,
+welche eingekellert haben, sowie die gesamten Einkellerungsmengen pro
+Unternehmen.4
 Art. 82
 Kellerkontrolle
 1
@@ -1350,13 +1494,18 @@ Buchhaltungsbelege zur Verfügung halten.
 Diese Dokumente müssen während zehn Jahren aufbewahrt werden.
 
 5. Abschnitt:
+Art. 83
+
+4
 
 Degustation
 
-Art. 83
+Degustation
+
 1
+
 Die Branchenorganisation ist verantwortlich für die organoleptische
-Kontrolle des Weines der Kategorie I.
+Kontrolle der AOC Weine.4
 2
 Sie ernennt zu diesem Zweck eine Degustationskommission und erstellt ein
 Anwendungsreglement und unterbreitet dies dem Staatsrat zur Genehmigung.
@@ -1377,11 +1526,15 @@ Möglichkeit einer Vermarktungskontrolle bei den Weinen durch das
 Anbringen einer Gegenetikette zu prüfen und einen Rapport dieser Studie zu
 erstellen.
 
+916.142
+- 24 -
+
 11. Kapitel: Grand Cru
 Art. 85 1
-1
 
 Definition und allgemeine Bedingungen
+
+1
 
 Unter «Grand Cru» (GC) versteht man einen Wein von höherer Qualität, der
 die Typizität des Terroirs und die Eigenart der einheimischen und
@@ -1396,9 +1549,7 @@ folgenden Gebieten definiert werden:
 - Rebsorte(n) nach dem spezifischen Gebiet;
 - Abgegrenzte Produktionsgebiete;
 - Bezeichnungs und Etikettierungsvorschriften;
-
-916.142
-- 23 - Kontrollvorschriften;
+- Kontrollvorschriften;
 - Finanzierungsart.
 Art. 86
 Reglement
@@ -1418,26 +1569,32 @@ Es darf nur ein Reglement pro Grand Cru Gemeinde oder Region geben.
 Restriktivere Anforderungen als die in dieser Verordnung dürfen angewandt
 werden.
 Art. 87
+
 Anzuwendende Bestimmungen
-Die Bestimmungen in Bezug auf die Kategorie I (AOC) sind für den Grand
-Cru unter Vorbehalt der besonderen in diesem Kapital vorgesehen
-Bestimmungen anzuwenden.
+
+Die Bestimmungen in Bezug auf die AOC-Weine sind für den Grand Cru
+unter Vorbehalt der besonderen in diesem Kapital vorgesehen Bestimmungen
+anzuwenden.4
 Art. 88 1
+1
 
 Rebsorten
 
-1
-
-Die Bezeichnung Grand Cru ist nachfolgenden Rebsorten vorbehalten:
-a) Weisse Rebsorten
-Chasselas (Fendant), Sylvaner (Rhin oder gros Rhin), Amigne, Petite Arvine,
-Marsanne blanche (Ermitage) und Roussanne, Savagnin blanc (Heida oder
-Païen), Humagne blanc, Pinot gris (Malvoisie), Resi;
-b) Rote Rebsorten
-Pinot noir, Gamay, Cornalin, Humagne rouge, Syrah.
+Die Bezeichnung Grand Cru ist nachfolgenden Rebsorten vorbehalten:4
+a) Weisse Rebsorten4
+Chasselas (Fendant), Sylvaner (Rhin oder gros Rhin), Amigne, Arvine,
+Marsanne blanche (Ermitage), Roussanne, Savagnin blanc (Païen oder Heida),
+Humagne blanc, Pinot
+gris (Malvoisie), Resi;4
+b) Rote Rebsorten4
+Pinot noir, Gamay, Cornalin du Valais, Humagne rouge, Syrah.4
 2
 Aufgehoben.
-Art. 89 1
+
+916.142
+- 25 Art. 89
+
+1
 
 Produktionszonen
 
@@ -1458,36 +1615,43 @@ Art. 90
 Natürlicher Mindestzuckergehalt
 1
 Die Mindestgradationen für weisse und rote Rebsorten werden wie folgt
-festgelegt:
+festgelegt:4
 °Oe
 %Brix
 Weisse Rebsorten
-
-916.142
-- 24 Chasselas
-78,0
+Chasselas
+77,6 4
 18,8
 Humagne blanc, Resi
-85,6
-20,6
-Amigne, Petite Arvine, Marsanne blanche,
-95,0
-22,6
-Roussanne, Pinot gris, Savagnin blanc, Sylvaner
+Amigne, Arvine, Marsanne blanche, Roussanne,
+Pinot gris, Savagnin blanc, Sylvaner. 4
 Spätlese
-130,0
-30,2
 Rote Rebsorten
 Pinotnoir
+Cornalin du Valais, Gamay, Humagne rouge,
+Syrah. 4
+
+85,6
+94,6 4
+
+20,6
+22,6
+
+130,0
+
+30,2
+
 91,9
-22,0
-Cornalin, Gamay, Humagne rouge, Syrah
 88,3
+
+22,0
 21,2
+
 2
+
 Die Spätlese ist ein süsser Wein, der aus nachfolgenden Rebsorten stammt:
-Petit Arvine, Amigne, Sylvaner, Pinot gris, Marsanne blanche, Rousanne,
-Savagnin blanc.
+Arvine, Amigne, Sylvaner, Pinot gris, Marsanne blanche, Roussanne,
+Savagnin blanc.4
 3
 In Abweichung von Artikel 41 Absatz 3 ist jede Verminderung des
 natürlichen Mindestzuckergehalts verboten.
@@ -1508,7 +1672,9 @@ werden.
 3
 Die Globalisierung unter gleichen Rebsorten kann nur innerhalb eines
 gleichen Grand Cru erfolgen.
-Art. 92
+
+916.142
+- 26 Art. 92
 Anbaumethoden
 1
 Die Anbauanforderungen für die Bezeichnung Grand Cru sind folgende:
@@ -1534,9 +1700,8 @@ Vorbehalt nachfolgender Absätze 3 und 4 verboten.
 3
 Weine aus Spätlese können vermischt werden, wenn die vermischten
 Rebsorten in der Rebsortenliste des Grand Cru enthalten sind.
-
-916.142
-- 25 Alle Rebsorten die für die Zusammensetzung des Dôle Grand Cru in Frage
+4
+Alle Rebsorten die für die Zusammensetzung des Dôle Grand Cru in Frage
 kommen, müssen den Anforderungen der Rotweine der Kategorie des Grand
 Cru entsprechen.
 5
@@ -1545,20 +1710,17 @@ Anrecht auf die Bezeichnung Grand Cru.
 6
 Alle Jahrgangsmischungen sind verboten.
 7
-Jeder Verschnitt und jede Zugabe ist verboten.
+Jeder Verschnitt, jede Zugabe und jede Süssung ist verboten.4
 8
 Für die Spätlese ist jede Methode zur Anreicherung der Trauben und des
 Mostes verboten.
-4
-
 Art. 94
 Bezeichnung und Etikettierung
 1
 Die Bezeichnung Grand Cru darf nur im Zusammenhang mit dem Namen der
 Gemeinde oder der Region aus der die Ernte stammt verwendet werden.
 2
-Die Bezeichnung «Grand Cru Wallis» ist verboten ebenso wie jede lokale
-Bezeichnung.
+Die Bezeichnung «Grand Cru Wallis» ist verboten.4
 3
 Ausserhalb der angewanden Regeln der AOC Weinen, muss die
 Bezeichnung «Grand Cru», die Ursprungsgemeinde sowie auch der Jahrgang
@@ -1570,11 +1732,15 @@ cru classe», «Grand cru valaisan», «Grand Cru du Valais» usw. sind verboten
 Für den Überschuss fixiert die Branchenorganisation einheitliche Regeln der
 Etikettierung.
 Art. 95
+
 Vermarktung
-Weine die aus den Rebsorten Cornalin, Humagne rouge und Syrah stammen,
-dürfen nicht vor dem 1. April des zweiten auf die Ernte folgenden Jahres in
-den Handel gebracht werden.
-Art. 96
+
+Weine, die aus den Rebsorten Cornalin du Valais, Humagne rouge und Syrah
+stammen, dürfen nicht vor dem 1. April des zweiten auf die Ernte folgenden
+Jahres in den Handel gebracht werden.4
+
+916.142
+- 27 Art. 96
 Kontrollen
 1
 Die Branchenorganisation ist mit der Harmonisierung der Kontrollen und der
@@ -1600,9 +1766,7 @@ Die Branchenorganisation erstellt ein Kontrollreglement und unterbreitet dies
 dem Departement zur Genehmigung.
 2
 Dieses Reglement enthält namentlich folgende Elemente:
-
-916.142
-- 26 a) die Bestimmungen bezüglich der fortlaufenden Arbeiten und der
+a) die Bestimmungen bezüglich der fortlaufenden Arbeiten und der
 Kontrollen der Grand Cru Parzellen;
 b) die Zusammensetzung der Degustationskommission und der
 Rekursmöglichkeiten;
@@ -1624,8 +1788,8 @@ melden und sich ins Handelsregister eintragen.
 Art. 99
 Kantonale Kontrolle
 1
-Jede Person, welche Wein aus seiner eigenen Ernte kommerzialisieren will
-muss sich beim Kantonslaboratorium eintragen.
+Jede Person, welche Wein aus ihrer eigenen Ernte kommerzialisieren will,
+muss sich bei der DVSV eintragen.4
 2
 Produzenten, die nur ihre eigenen Produkte verarbeiten und verkaufen und
 jährlich höchstens 2000 Liter dem gleichen Produktionsgebiet zukaufen, sind
@@ -1635,6 +1799,9 @@ Das mit der Lebensmittelkontrolle beauftragte Departement fixiert die
 Regeln dieser Kontrolle und wendet die Erkenntnisse der gleichnamigen
 Bundesbehörde an.
 
+916.142
+- 28 -
+
 13. Kapitel: Weinstatistik
 Art. 100 Gegenstand
 1
@@ -1642,36 +1809,32 @@ In regelmässigen Zeitabständen werden von Behörden, Berufsorganisationen
 und Einkellerern Informationen einverlangt, welche vom Kantonschemiker
 ausgewertet und in statistischer Form bekannt gegeben werden.
 2
-Das Kantonslaboratorium, welches das zuständige Erhebungsorgan ist, wird
-ermächtigt einmal jährlich die gewünschten Angaben über die eingekellerte
-Gesamtmenge zu der in dieser Verordnung festgelegten statistischen Zwecken
-zu verwenden.
+Die DVSV, welche das zuständige Erhebungsorgan ist, wird ermächtigt,
+einmal jährlich die gewünschten Angaben über die eingekellerte
+Gesamtmenge zu den in dieser Verordnung festgelegten statistischen Zwecken
+zu verwenden.4
 Art. 101 Informationspflicht
 1
-Alle Einkellerer müssen mindestens einmal jährlich die in dieser Verordnung
-festgelegten Erhebungsdaten dem Kantonslaboratorium übermitteln.
+Alle Einkellerer müssen der DVSV mindestens einmal jährlich die in dieser
+Verordnung festgelegten Erhebungsdaten übermitteln.4
 2
 Die Dienststelle muss einmal jährlich die gewünschten Angaben über die
 Rebbauflächen dem Kantonschemiker übermitteln.
-
-916.142
-- 27 Art. 102 Verkaufverfügbarkeiten
+Art. 102 Verkaufverfügbarkeiten
 1
 Jeder Einkellerer hat seine vorhandene Weinlagermenge am 31. Dezember
-festzuhalten, diese auf dem Erhebungspapier festzuhalten und dieses bis zum
-folgenden 31. Januar dem Kantonslaboratorium zuzustellen.
+festzuhalten, diese auf dem Erhebungspapier einzutragen und dieses bis zum
+folgenden 31. Januar der DVSV zuzustellen.4
 2
 Jeder Einkellerer hat am 31. Dezember die folgenden Verkaufsdaten
-festzuhalten und bis zum folgenden 31. Januar dem Kantonslaboratorium
-zuzustellen:
+festzuhalten und bis zum folgenden 31. Januar der DVSV zuzustellen:44
 a) Volumen, aufgeschlüsselt nach Behältnis (offen oder in Flaschen);
-b) Durchschnittliche Preise, aufgeschlüsselt nach Bezeichnung.
+b) Durchschnittliche Preise, aufgeschlüsselt nach Bezeichnung.4
 3
-Jeder Einkellerer, welcher durch das Kantonslaboratorium dazu bestimmt
-wurde, hat auf Vorschlag der Branchenorganisation auf einen zu
-bestimmenden Zeitpunkt den durchschnittlichen Preis der offen verkauften
-Weine für die wichtigsten Bezeichnungen zu erstellen und diese Angaben
-innert 30 Tagen dem Kantonschemiker zu übermitteln.
+Jeder von der DVSV bestimmte Einkellerer hat auf einen auf Vorschlag der
+Branchenorganisation zu bestimmenden Zeitpunkt den durchschnittlichen
+Preis der offen verkauften Weine für die wichtigsten Bezeichnungen zu
+erstellen und diese Angaben innert 30 Tagen der DVSV zu übermitteln.4
 4
 Das Dokument bezüglich der Erfassung der Daten gemäss Absätze 2 und 3
 wird durch die Branchenorganisation vorgeschlagen, welches die
@@ -1683,15 +1846,17 @@ Art. 103 Erfassung und Verarbeitung der Daten
 Die ausgefüllten Erhebungspapiere werden Datenmässig erfasst und zu
 statistischen Zwecken weiterverarbeitet.
 2
-Unrichtige Angaben sind durch das Kantonslaboratorium zu berichtigen.
+Ungenaue Angaben sind durch die DVSV zu berichtigen.4
 3
-Die durch unrichtige Angaben verursachten Untersuchungs- und
-Berichtigungskosten werden dem Verursacher in Rechnung gestellt.
+Die dadurch verursachten Untersuchungs- und Berichtigungskosten werden
+dem Verursacher in Rechnung gestellt.4
 4
 Die statistische Verarbeitung der eingegangenen Erhebungspapiere und
 Publikation der statistischen Angaben erfolgt innert zweier Monate nach
-ihrem Eingang durch das Kantonslaboratorium.
-Art. 104 Veröffentlichung
+ihrem Eingang durch die DVSV.4
+
+916.142
+- 29 Art. 104 Veröffentlichung
 1
 Die im Amtsblatt in Absprache mit der Branchenorganisation zu
 publizierenden statistischen Angaben geben Aufschluss über die
@@ -1711,17 +1876,14 @@ Massnahmen eine unbefugte Bearbeitung dieser Daten verunmöglicht wird.
 3
 Die Weitergabe von Angaben der Erhebungspapiere an die Steuerbehörde
 oder an Dritte ist untersagt.
-
-916.142
-- 28 Die Ergebnisse der Erhebungen werden in einer Form veröffentlicht, die jede
+4
+Die Ergebnisse der Erhebungen werden in einer Form veröffentlicht, die jede
 Identifizierung der betreffenden Personen, Unternehmen oder Betriebe
 ausschliesst.
 5
-Das Kantonslaboratorium vernichtet die Personenbezeichnungen und die
-Erhebungspapiere, sobald sie für die Erfassung, Vervollständigung und
-Kontrolle der Daten nicht mehr benötigt werden.
-4
-
+Die DVSV vernichtet die Personenbezeichnungen und die Erhebungspapiere,
+sobald sie für die Erfassung, Vervollständigung und Kontrolle der Daten nicht
+mehr benötigt werden.4
 Art. 106 Auskünfte
 Der Kantonschemiker ist berechtigt, alle erforderlichen Auskünfte einzuholen
 und in Akten der auskunftspflichtigen Personen Einsicht zu nehmen.
@@ -1748,12 +1910,18 @@ unberechtigterweise in einem Rebberg gepflanzt worden sind.
 2
 Dies wird angeordnet, wenn die Anpflanzung auch nicht rückwirkend durch
 einen Regularisierungsentscheid bewilligt werden kann.
-3
-Das Ausreissen muss innert zwölf Monaten ab Ausreissverfügung durch den
+
+916.142
+- 30 Das Ausreissen muss innert zwölf Monaten ab Ausreissverfügung durch den
 Eigentümer der Parzellen vorgenommen werden oder durch denjenigen,
 welcher die Anpflanzung vorgenommen hat. Verstreicht diese Frist ungenützt,
 ordnet die Dienststelle die Entfernung auf Kosten des Widerhandelnden an
 und spricht eine Busse aus.
+4
+Für nicht bewirtschaftete oder aufgegebene Rebberge kommt die in Artikel
+21 festgelegte Frist zur Anwendung.4
+3
+
 Art. 110 bis 112 1
 Aufgehoben
 
@@ -1764,16 +1932,13 @@ Soweit die Kosten die durch die Delegierung von Aufgaben an die
 Branchenorganisation der vorliegenden Verordnung verursacht wird, weder
 vom Bund noch vom Kanton übernommen wird, hat die Branchenorganisation
 das Recht eine jährliche Gebühr zu verlangen.
-
-916.142
-- 29 Das mit der Lebensmittekontrolle beauftragte Departement bestimmt die
+2
+Das mit der Lebensmittekontrolle beauftragte Departement bestimmt die
 Höhe der Gebühren wobei ausschliesslich der eingekellerten Menge
 AOC-Weine Rechnung getragen wird.
 3
 Die Gebühren werden durch die Branchenorganisation direkt bei den
 Einkellerern und Selbsteinkellerern erhoben.
-2
-
 Art. 114 Übergangsbestimmungen
 1
 Alle laufenden Verfahren im Zeitpunkte des Inkrafttretens dieser Verordnung
@@ -1799,7 +1964,9 @@ e) das Reglement von 6. Mai 1998 über die Erhebung und Verarbeitung von
 Daten der Weinproduktion und des Weinhandels (Weinstatistik);
 f) der Beschluss vom 7. Juli 1993 über die Ursprungsbezeichnung der
 Walliser Weine (AOC-Verordnung);
-g) der Beschluss vom 8. Juli 1992 betreffend die Vollziehung der
+
+916.142
+- 31 g) der Beschluss vom 8. Juli 1992 betreffend die Vollziehung der
 Verordnung des Bundesrates über den Handel mit Wein;
 h) das Reglement von 17. November 1999 über den Rebbergkataster und das
 Rebbergregister.
@@ -1808,14 +1975,7 @@ Diese Verordnung tritt am 1. Mai 2004 in Kraft.
 So beschlossen im Staatsrat zu Sitten, den 17. März 2004.
 Der Präsident des Staatsrates: Jean-Jacques Rey-Bellet
 Der Staatskanzler: Henri v. Roten
-
-916.142
-- 30 Titel und Änderungen
-
-Veröffentlichung
-
-Inkrafftreten
-
+Titel und Änderungen
 V über den Rebbau und den Wein vom 17.
 März 2004
 1
@@ -1827,9 +1987,16 @@ März 2004
 Art. 36, 38-41, 43-46, 59, 61, 62
 3
 Änderung vom 19.06.2013
+a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+4
+Änderung vom 18. Juni 2014
 
+Powered by TCPDF (www.tcpdf.org)
+
+Veröffentlichung
 GS/VS 2004, 193
 
+Inkrafftreten
 1.5.2004
 
 GS/VS 2007, 253
@@ -1844,6 +2011,6 @@ BO No 26/2013
 
 1.06.2013
 
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+Abl. Nr. 26/2014
 
-Powered by TCPDF (www.tcpdf.org)
+01.07.14
