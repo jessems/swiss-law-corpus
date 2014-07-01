@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 21.02"
 title: "Règlement d’application de l’ordonnance fédérale sur l’activité à titre professionnel de mandataire visant à la conclusion d’un mariage ou à l’établissement d’un partenariat stable entre des personnes venant de l’étranger ou s’y rendant"
 lang: "fr"
-version: "2011-04-14"
-source: "https://www.lexfind.ch/tolv/178520/fr"
+version: "2014-07-02"
+source: "https://www.lexfind.ch/tolv/178521/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31713"
 format: "pdf"
 ---
@@ -26,10 +26,10 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’ordonnance fédérale sur l’activité à titre professionnel de mandataire visant à la conclusion d’un mariage ou à l’établissement d’un partenariat stable entre des personnes venant de
 l’étranger ou s’y rendant, du 10 novembre 1999 (ci-après : l’ordonnance fédérale),
 arrête :
-Art. 1 (2) Autorité compétente
-Le département des affaires régionales, de l'économie et de la santé (3), soit pour lui le service du commerce (ci-après : service), est chargé, en collaboration avec les services de
-police, de l'application de l'ordonnance fédérale et de la surveillance de l'activité à titre professionnel de mandataire visant à la conclusion d'un mariage ou à l'établissement d'un
-partenariat stable entre des personnes venant de l'étranger ou s'y rendant.
+Art. 1 (5) Autorité compétente
+Le département de la sécurité et de l’économie, soit pour lui le service du commerce (ci-après : service), est chargé, en collaboration avec les services de police, de l'application de
+l'ordonnance fédérale et de la surveillance de l'activité à titre professionnel de mandataire visant à la conclusion d'un mariage ou à l'établissement d'un partenariat stable entre des
+personnes venant de l'étranger ou s'y rendant.
 Art. 2 (2) Procédure
 Les requêtes doivent être présentées au moins 2 mois à l'avance au moyen de la formule adéquate édictée par le service.
 Art. 3 (2) Sûretés
@@ -70,8 +70,10 @@ Modifications :
 2. n.t. : 1, 2, 3, 4, 5/1, 6, 7
 3. n.t. : rectification selon 7C/1, B 2 05 (1)
 4. n.t. : 7/2
+5. n.t. : 1
 
 30.05.2006 30.05.2006
 17.10.2007 01.12.2007
 18.05.2010 18.05.2010
 06.04.2011 14.04.2011
+25.06.2014 02.07.2014
