@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 2 05.01"
 title: "Règlement d’application de la loi sur la navigation dans les eaux genevoises"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/170411/fr"
+version: "2014-07-02"
+source: "https://www.lexfind.ch/tolv/170412/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30939"
 format: "pdf"
 ---
@@ -28,22 +28,22 @@ Chapitre I Dispositions générales
 Art. 1 Champ d'application
 Le présent règlement a pour but de déterminer les conditions applicables à la navigation, à l'amarrage, au stationnement des bateaux, ainsi qu’à l’usage des ports, des quais et des
 installations portuaires.
-Art. 2 Compétences du département de la sécurité (8)
-Le département de la sécurité (8) est compétent pour :
+Art. 2 Compétences du département de la sécurité et de l’économie (12)
+Le département de la sécurité et de l’économie est compétent pour : (12)
 a) assurer la police et la sécurité de la navigation;
-b) délivrer les permis de conduire et de navigation;
-c) prendre toutes les décisions liées aux conducteurs de bateaux et aux bateaux qui ne sont pas attribuées à une autre autorité;
-d) autoriser les manifestations nautiques;
-e) prendre les mesures qui s'imposent, d'entente avec les autorités compétentes, lorsqu'une voie d'eau touche le territoire d'autres cantons.
-Art. 3 Compétences du département de l’intérieur, de la mobilité et de l’environnement (8)
-1 Le département de l’intérieur, de la mobilité et de l’environnement (8) (ci‑après : département) est compétent pour :
+b) autoriser les manifestations nautiques;(12)
+c) prendre les mesures qui s'imposent, d'entente avec les autorités compétentes, lorsqu'une voie d'eau touche le territoire d'autres cantons. (12)
+Art. 3 Compétences du département de l’environnement, des transports et de l’agriculture (12)
+1 Le département de l’environnement, des transports et de l’agriculture (ci‑après : département) est compétent pour :
 a) émettre des préavis en matière de construction, d'exploitation et de surveillance d'installations portuaires;
 b) prendre toutes mesures relatives à la protection des eaux;
 c) désigner les membres de la commission des ports;
 d) émettre des préavis relatifs aux installations destinées aux bateaux de la Confédération ou des entreprises publiques de navigation;
 e) prendre toutes décisions relatives à l'usage privatif et accru du lac et des cours d'eau publics;
 f) délivrer les autorisations à bien plaire pour l'amarrage et le dépôt des bateaux dans les eaux publiques et sur le domaine public;
-g) autoriser le louage des bateaux.
+g) autoriser le louage des bateaux;
+h) délivrer les permis de conduire et de navigation;
+i) prendre toutes les décisions liées aux conducteurs de bateaux et aux bateaux qui ne sont pas attribuées à une autre autorité. (12)
 2 Le département agit notamment par l'intermédiaire de la direction générale de la nature et du paysage à laquelle est rattaché le service de la capitainerie (ci-après : service). (7)
 Art. 4 Ports
 1 Un port est une portion du territoire affectée à l'amarrage des bateaux, y compris les constructions et installations nécessaires à cet effet, ainsi que les dépendances telles que terrepleins, emplacements pour le stationnement d'embarcations hors eau et des planches à voile, les accès, les aires d'hivernage et d'estivage.
@@ -91,8 +91,8 @@ Art. 12 Conditions de délivrance des autorisations
 a) le détenteur doit être domicilié dans le canton de Genève. Le service peut accorder des dérogations, en particulier en cas de déménagement en dehors du canton; le service
 édicte une directive en la matière, accessible au public;(7)
 b) il doit fournir au service les caractéristiques du bateau (longueur, largeur, tirant d'eau, tirant d'air et poids); (2)
-c) le bateau doit être immatriculé dans le canton de Genève;
 
+c) le bateau doit être immatriculé dans le canton de Genève;
 d) la place octroyée doit être occupée par le bateau bénéficiant de l'autorisation;
 e) la place octroyée doit être occupée au plus tard le 1 er juin de chaque année, sauf autorisation spéciale du service (1);
 f) d'entente avec le service (1), le détenteur peut mettre sa place à disposition d'un tiers pour une durée déterminée. L'embarcation du tiers doit être immatriculée et correspondre
@@ -160,14 +160,16 @@ c) place d'amarrage sur corps-morts, par m 2 (longueur x largeur du bateau) et p
 26 F
 
 1° Lorsque les chaînes et les corps-morts sont fournis, placés et entretenus par un particulier ou un professionnel, la redevance est réduite de 50%.
-2° Lorsque le corps-mort est utilisé par plusieurs bateaux, le particulier a l'obligation d'annoncer au service les dimensions et l'immatriculation de tous
-les bateaux, la redevance étant alors calculée sur la base des dimensions du bateau le plus gros.
-3° Pour les professionnels utilisant ou mettant à disposition une place d'amarrage sur un corps-mort, le service définit les dimensions d'un bateau
-standard pour ce corps-mort, la redevance étant alors calculée sur la base des dimensions de ce bateau. (11)
+2° Lorsque le corps-mort est utilisé par plusieurs bateaux, le particulier a l'obligation d'annoncer au service les dimensions et l'immatriculation de tous les bateaux, la
+redevance étant alors calculée sur la base des dimensions du bateau le plus gros.
+3° Pour les professionnels utilisant ou mettant à disposition une place d'amarrage sur un corps-mort, le service définit les dimensions d'un bateau standard pour ce
+corps-mort, la redevance étant alors calculée sur la base des dimensions de ce bateau.(11)
 d) tout autre point d'amarrage, fourni et placé par un particulier, par an
-e) place à terre
 
 190 F (11)
+
+e) place à terre
+
 254 F
 
 f) râtelier planche à voile, par an
@@ -182,7 +184,8 @@ h) râtelier youyou, par an
 
 103 F
 
-i) place de travail (dépôt provisoire), durée limitée à 3 semaines, par semaine (du lundi au dimanche)
+i) place de travail (dépôt provisoire), durée limitée à 3 semaines,
+par semaine (du lundi au dimanche)
 
 70 F
 
@@ -191,6 +194,9 @@ j) place pour annexe à l'eau, par an
 127 F
 
 k) place d'amarrage sur le lac, à usage des professionnels, par m 2 (longueur x largeur de la place) et par an
+
+43 F(10)
+
 3 Le montant fixé à l'alinéa 2, lettre e, est majoré de 50% pour les bateaux ayant plusieurs coques, dont la largeur excède 2,50 m. (9)
 
 Chapitre V Conducteurs et bateaux
@@ -199,9 +205,6 @@ Art. 20 Navigateurs de passage
 2 Ils doivent s’annoncer immédiatement au service (1) ou à toute autre personne désignée par l’autorité.
 3 Un navigateur de passage ne peut séjourner plus de 3 nuitées par mois dans les ports disposant de places pour les visiteurs.
 Art. 21 Interdiction de monter sur les bateaux
-
-43 F(10)
-
 1 Il est interdit à toute personne non autorisée par le propriétaire ou le détenteur de monter à bord du bateau d’autrui, de le déplacer ou de le détacher, si ce n’est pour porter secours.
 2 Les services officiels peuvent cependant monter à bord ou déplacer une embarcation dans le cadre de leurs fonctions.
 Art. 22 Entretien des bateaux
@@ -240,18 +243,18 @@ Des installations particulières, telles que, notamment, rampes, passerelles ou 
 conformément aux directives.
 Art. 30 Emplacements à laisser libres
 Les épuisoirs, les abords des grues, ainsi que les accès aux installations portuaires, doivent rester libres en tout temps.
-Art. 31 Manifestations nautiques
-Les requêtes pour les manifestations nautiques doivent être présentées au département de la sécurité (8) 30 jours au moins avant la date de la manifestation.
+Art. 31(12) Manifestations nautiques
+Les requêtes pour les manifestations nautiques doivent être présentées au département de la sécurité et de l’économie 30 jours au moins avant la date de la manifestation.
 
 Chapitre VII Signalisation
 Art. 32 Signalisation de la voie navigable
-1 Le département de la sécurité (8) fixe le lieu et le genre de signaux à installer ou à enlever.
+1 Le département de la sécurité et de l’économie fixe le lieu et le genre de signaux à installer ou à enlever. (12)
 2 Le département assure la mise en place et l'entretien de la signalisation.
 Art. 33 Signalisation des bateaux de pêche
 La signalisation des bateaux de pêche prévue par l'ordonnance sur la navigation dans les eaux suisses, du 8 novembre 1978, doit être enlevée lorsque l'activité relative à la
 signalisation n'est plus exercée.
 Art. 34 Pose de bouées
-1 La pose de bouées, en particulier pour des régates ou pour délimiter l’emplacement de travaux, est soumise à l’autorisation du département de la sécurité (8).
+1 La pose de bouées, en particulier pour des régates ou pour délimiter l’emplacement de travaux, est soumise à l’autorisation du département de la sécurité et de l’économie. (12)
 2 Les bouées doivent être conformes aux prescriptions fédérales.
 
 Chapitre VIII Mesures et sanctions
@@ -266,6 +269,7 @@ Art. 37 Destruction du bateau
 Si les frais engendrés par la remise en état sont supérieurs à la valeur vénale estimée par un expert, le bateau peut être détruit.
 Art. 38 Débiteur
 Les frais de remorquage, les émoluments de mise en fourrière, de garde, d'abandon du bateau, et les frais de destruction sont à la charge :
+
 a) du détenteur pour les bateaux dont le détenteur est connu;
 b) du dernier détenteur connu, pour les bateaux sans immatriculation.
 Art. 38A(2) Poursuites
@@ -278,7 +282,6 @@ Art. 39 Clause abrogatoire
 Sont abrogés :
 a) le règlement d’application de la loi sur la navigation dans les eaux genevoises, du 14 juin 1993;
 b) le règlement instituant une commission des ports, du 3 mars 1964.
-
 Art. 40 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
@@ -313,6 +316,7 @@ Entrée en vigueur
 05.09.2012
 10.04.2013
 04.12.2013
+25.06.2014
 
 29.01.2009
 01.06.2010
@@ -323,6 +327,7 @@ Entrée en vigueur
 01.01.2013
 01.01.2013
 01.01.2014
+02.07.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/2, 11/2, 12/1b, 12/1e, 12/1f, 12/2, 13/2, 13/4, 14/2, 17/1, 20/2, 25/2, 29)
@@ -339,3 +344,5 @@ n.t. : 11/4, 12/1a, 12/1b, 12/1g, 12/1h, 16 (note), 16/2, 18, 19/a
 9. n. : 19/2j, 19/2k, 19/3; n.t. : 6/2, 19/2a
 10. n.t. : 19/1, 19/2
 11. n.t. : 19/2c, 19/2d
+12. n.t. : 2 (note), 2 phr. 1, 3 (note), 3/1, 31, 32/1, 34/1;
+a. : 2/b, 2/c (d. : 2/d-e >> 2/b-c)
