@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 10.12"
 title: "Règlement concernant l’utilisation du domaine public"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/173570/fr"
+version: "2014-07-02"
+source: "https://www.lexfind.ch/tolv/173572/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31249"
 format: "pdf"
 ---
@@ -29,7 +29,7 @@ Chapitre I Dispositions générales
 Art. 1 (2) Octroi des permissions
 1 Toute utilisation du domaine public excédant l’usage commun, au sens des articles 13 de la loi sur le domaine public, du 24 juin 1961, et 56 de la loi sur les routes, du 28 avril 1967,
 doit faire l’objet d’une permission octroyée, sous réserve de celles qui sont de la compétence du Conseil d’Etat, par :
-a) le département de l’urbanisme(10) pour les voies publiques au sens de l’article 4 de la loi sur les routes;
+a) le département des finances pour les voies publiques au sens de l’article 4 de la loi sur les routes; (13)
 b) l’autorité communale pour les voies publiques communales au sens de l’article 4 de la loi sur les routes;
 c) le département de l’environnement, des transports et de l’agriculture (12) au sens de l’article 2 du présent règlement. (11)
 2 Dans les limites de la loi et le respect des conditions liées à l’octroi de la permission, les particuliers disposent d’un droit à l’utilisation du domaine public excédant l’usage commun
@@ -249,7 +249,7 @@ Art. 50(4) Coordination
 souterraines, publiques ou privées.
 2 Ils se réunissent en un collège des partenaires dénommé l’OGETA (Eau, Gaz, Electricité, Télécommunications, Assainissement), dont la présidence est assurée alternativement par
 le directeur de l’office de l’urbanisme du département de l’aménagement, du logement et de l’énergie(12) et par l’ingénieur cantonal du département de l’environnement, des transports
-et de l’agriculture(12).(11)
+et de l’agriculture(12).
 3 L’OGETA peut s’adjoindre la collaboration de toute autre entité de droit public ou privé dont les activités, de par leur nature et leur importance, rejoignent celles des partenaires.
 4 L’OGETA crée et organise une commission exécutive de coordination placée sous son contrôle, la commission de coordination des travaux en sous-sols (CCTSS), qui regroupe les
 principaux utilisateurs, publics ou privés, du sous-sol incorporé au domaine public. Cette commission délivre les attestations de demande de coordination.
@@ -331,6 +331,7 @@ R concernant l’utilisation du domaine public
 03.09.2012
 24.07.2013
 15.05.2014
+25.06.2014
 
 15.11.2001
 15.09.2005
@@ -341,6 +342,7 @@ R concernant l’utilisation du domaine public
 03.09.2012
 31.07.2013
 15.05.2014
+02.07.2014
 
 Modifications :
 1. n.t. : dénomination du département (1/1a, 7/1-2, 7/5, 11/2, 40, 48/2, 49/2-3, 50/1, 56/2, 57)
@@ -359,3 +361,4 @@ a. : 2, 12-17
 10. n.t. : rectification selon 7C/1, B 2 05 (1/1a, 7/1, 7/2, 7/5, 9A, 32/1, 40, 48/2, 49/2, 49/3, 56/2, 57)
 11. n. : 1/1c, 2; n.t. : 50/2
 12. n.t. : rectification selon 7C/1, B 2 05 (1/1c, 2 (note), 2/1 phr. 1, 2/2, 7/1, 7/2, 7/5, 9A, 32/1, 40, 48/2, 49/2, 49/3, 49B/1, 49C/1, 49C/2, 49/3, 50/2, 56/2, 57)
+13. n.t. : 1/1a
