@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 20.01"
 title: "Règlement d’application de la loi sur les démolitions, transformations et rénovations de maisons d’habitation"
 lang: "fr"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/172557/fr"
+version: "2014-07-02"
+source: "https://www.lexfind.ch/tolv/172558/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31153"
 format: "pdf"
 ---
@@ -94,8 +94,7 @@ Chapitre II Bonus conjoncturel à la rénovation
 
 Section 1 Commission d’attribution
 Art. 8 Composition de la commission
-1 La commission d’attribution est composée de 6 membres, 2 représentants de l'Etat (l'un pour le département et l'autre pour le département chargé de l'énergie) et 4 représentant
-chacune des autres entités énoncées à l'article 19, alinéa 2, de la loi.(6)
+1 La commission d’attribution est composée de 6 membres, 2 représentants de l'Etat et 4 représentant chacune des autres entités énoncées à l'article 19, alinéa 2, de la loi. (11)
 2 Après consultation des milieux intéressés, le Conseil d'Etat nomme les 6 membres titulaires de la commission. (9)
 3 La commission est présidée par le représentant du département. Elle dispose d'un secrétariat permanent mis à disposition par le département. (6)
 Frais
@@ -179,7 +178,6 @@ Le département perçoit un émolument de 220 F à 1 100 F pour toute décision 
 
 Chapitre IV Dispositions finales et transitoires
 Art. 19 Clause abrogatoire
-
 Le règlement d’application de la loi sur les démolitions, transformations et rénovations de maisons d’habitation, du 27 juillet 1983, est abrogé.
 
 RSG
@@ -219,11 +217,13 @@ Entrée en vigueur
 29.05.2013
 30.04.2014
 15.05.2014
+25.06.2014
 
 03.09.2012
 05.06.2013
 01.06.2014
 15.05.2014
+02.07.2014
 
 Modifications :
 1. n. : 10/4 phr. 2; n.t. : 8/4
@@ -239,3 +239,4 @@ n.t. : 5/1, 8/1, 8/2, 8/3
 8. n.t. : 17
 9. n.t. : 8/2
 10. n.t. : rectification selon 7C/1, B 2 05 (5/1, 17/1, 17/2)
+11. n.t. : 8/1
