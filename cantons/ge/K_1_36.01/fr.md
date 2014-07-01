@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 36.01"
 title: "Règlement d’application de la loi sur l’intégration des personnes handicapées"
 lang: "fr"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/176668/fr"
+version: "2014-07-02"
+source: "https://www.lexfind.ch/tolv/176669/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31533"
 format: "pdf"
 ---
@@ -35,9 +35,9 @@ d) les conditions relatives au projet institutionnel et à l'aménagement des lo
 e) la procédure d'octroi de subventions d'exploitation;
 f) la procédure d'octroi de subventions d'investissement;
 g) le fonctionnement de la commission d'indication.
-Art. 2 Autorité compétente
-Le département de la solidarité et de l’emploi (1) (ci-après : département), soit pour lui la direction générale de l’action sociale est chargé de l’exécution de la loi, sous réserve des
-compétences que la loi ou le présent règlement attribue à une autre instance.
+Art. 2 (6) Autorité compétente
+Le département de l’emploi, des affaires sociales et de la santé (ci-après : département), soit pour lui la direction générale de l’action sociale, est chargé de l’exécution de la loi, sous
+réserve des compétences que la loi ou le présent règlement attribue à une autre instance.
 
 Chapitre II Financement des mesures d’intégration
 Art. 3 Création d’un fonds
@@ -131,8 +131,9 @@ travail, d'occupation, de loisirs, aux relations entre les personnes accueillies
 4 Le département élabore les directives d'exécution.
 Art. 20(2) Projet architectural
 1 La conception architecturale de l'établissement doit répondre aux capacités des personnes accueillies.
-2 Le département de l’urbanisme (4) et le département (4) élaborent conjointement les directives d'exécution relatives à l'aménagement des établissements qui portent notamment sur
-l'implantation et l'organisation de l'établissement, les chambres des personnes accueillies, la délimitation et la circulation entre les espaces dévolus aux différentes activités.
+2 Le département élabore, conjointement avec le département auquel est rattaché l’office des bâtiments, les directives d'exécution relatives à l'aménagement des établissements qui
+portent notamment sur l'implantation et l'organisation de l'établissement, les chambres des personnes accueillies, la délimitation et la circulation entre les espaces dévolus aux
+différentes activités.(6)
 
 Chapitre V Subventions d’exploitation
 Art. 21(2) Procédure
@@ -167,23 +168,23 @@ c) le résumé des travaux envisagés;
 d) le devis général détaillé;
 e) le plan de financement des travaux envisagés, avec la répercussion sur les budgets annuels d'exploitation;
 f) le calendrier de réalisation des travaux.
-2 Les directives d'exécution sont élaborées conjointement par le département de l’urbanisme (4) et le département (4).
+2 Les directives d'exécution sont élaborées par le département conjointement avec le département auquel est rattaché l’office des bâtiments. (6)
 Art. 26(2) Modalités, examen et décision pour les demandes de subventions d'investissement
 1 L'enveloppe pluriannuelle prévue à l'article 23, alinéa 1, lettres a et b, de la loi est destinée prioritairement aux dépenses d'investissement pour les ateliers.
 2 Le département (4) statue sur les dépenses mentionnées à l'alinéa 1. Le détail est présenté dans les comptes de l'Etat.
-3 Les demandes portant sur des subventions au sens de l'article 23, alinéa 1, lettre c, de la loi, sont examinées conjointement par le département (4) et par le département de
-l’urbanisme(4), en particulier sous l'angle de la conformité à la planification des besoins, de la qualité et du coût de la construction.
+3 Les demandes portant sur des subventions au sens de l'article 23, alinéa 1, lettre c, de la loi, sont examinées conjointement par le département et par le département auquel est
+rattaché l’office des bâtiments, en particulier sous l'angle de la conformité à la planification des besoins, de la qualité et du coût de la construction.(6)
 4 Le coût pris en compte est déterminé selon les standards reconnus dans le canton de Genève. Ces standards sont spécifiés dans les directives.
 5 Sur la base du rapport conjoint des deux départements, le Conseil d'Etat peut proposer au Grand Conseil d'accorder, par une loi, une subvention d'investissement.
 Art. 27(2)
 Art. 28(2) Versement
+
 1 Lorsque le Grand Conseil a approuvé le montant de la subvention d'investissement, celle-ci est versée au titulaire de l'autorisation à l'achèvement des travaux, sur présentation des
 devis, factures et, le cas échéant, des comptes.
-
 2 Pour les subventions destinées à la construction, la rénovation, l'agrandissement ou l'aménagement, les pièces suivantes sont présentées à cet effet :
 a) déclarations formelles et sans réserve des artisans et entrepreneurs reconnaissant avoir été payés et n'avoir pas lieu de requérir l'inscription d'une hypothèque légale, au sens
 de l'article 837, alinéa 1, chiffre 3, du code civil;
-b) autorisation délivrée par le département de l’urbanisme (4) avant la mise en exploitation;
+b) autorisation délivrée par le département auquel est rattaché l’office des bâtiments avant la mise en exploitation; (6)
 c) attestation prouvant le paiement des taxes d'équipement, d'épuration des eaux usées et d'écoulement des eaux.
 3 L'Etat peut consentir des versements par acomptes, échelonnés au gré de l'avancement des travaux. Les modalités de versement sont définies par les directives d'exécution.
 4 Durant les travaux, les agents et les mandataires de l'Etat ont libre accès aux chantiers et aux installations. Ils vérifient, en particulier, que les travaux exécutés sont conformes aux
@@ -250,10 +251,12 @@ Entrée en vigueur
 10.03.2010
 03.09.2012
 28.05.2014
+25.06.2014
 
 01.06.2010
 03.09.2012
 01.06.2014
+02.07.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2, 26/1, 27/1, 28/2b)
@@ -264,3 +267,4 @@ a. : 11, 27
 3. a. : 30/3, 32, 33
 4. n.t. : rectification selon 7C/1, B 2 05 (20/2, 25/2, 26/2, 26/3, 28/2b)
 5. n.t. : 4/2
+6. n.t. : 2, 20/2, 25/2, 26/3, 28/2b
