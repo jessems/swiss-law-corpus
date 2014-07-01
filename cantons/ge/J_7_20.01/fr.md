@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 20.01"
 title: "Règlement d'application de la loi sur la gestion des établissements pour personnes âgées"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/177563/fr"
+version: "2014-07-02"
+source: "https://www.lexfind.ch/tolv/177564/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31616"
 format: "pdf"
 ---
@@ -88,8 +88,8 @@ loyer et donc du prix de pension.
 Art. 9 Standards de construction
 1 La conception fonctionnelle du bâtiment tient compte de la situation des personnes âgées dépendantes.
 2 Les standards de construction au sens de l'article 30, alinéa 1, lettre b, de la loi sont définis dans la directive relative au programme des locaux des établissements médico-sociaux,
-établie en collaboration avec le département de l’urbanisme(1). Les standards de construction portent notamment sur l'organisation spatiale de l'établissement, les chambres des
-résidants ainsi que la délimitation et la circulation entre les espaces dévolus aux différentes activités.
+établie en collaboration avec le département auquel est rattaché l’office des bâtiments. Les standards de construction portent notamment sur l'organisation spatiale de l'établissement,
+les chambres des résidants ainsi que la délimitation et la circulation entre les espaces dévolus aux différentes activités.(3)
 Art. 10 Autorisation d'exploitation
 1 La demande d'autorisation d'exploitation est adressée par écrit à la direction générale de l'action sociale.
 2 La demande est accompagnée des informations ou des documents suivants :
@@ -137,7 +137,7 @@ de 6 mois pour la fin d'un mois.
 a) les actions à mener pour transmettre les informations aux résidants et à leurs familles ainsi que les informations et les démarches légales concernant le personnel;
 b) la mise en place, si nécessaire, d'un groupe d'accompagnement;
 c) les mesures prévues à l'article 10, alinéa 3, de la loi;
-d) les modalités de contrôle des démarches de l'établissement par le département chargé de l'application de la loi sur la santé, du 7 avril 2006.
+d) les modalités de contrôle des démarches de l'établissement par la direction générale de la santé, en application de la loi sur la santé, du 7 avril 2006. (3)
 3 Le retrait de l'autorisation d'exploitation fait l'objet d'une décision du département.
 
 Section 4 Gouvernance et organisation
@@ -149,8 +149,7 @@ Art. 17 Directeur
 1 Le cahier des charges type, établi par l'organisation représentative désignée par les établissements, est soumis à la validation du département.
 2 L'organisation précitée a la compétence de délivrer l'attestation mentionnée à l'article 10, alinéa 2, lettre f, chiffre 1.
 Art. 18 Médecin-répondant
-1 Le cahier des charges type, établi par l'organisation représentative désignée par les médecins-répondants, est soumis à la validation du département après préavis du département
-chargé de la surveillance des professions de la santé.
+1 Le cahier des charges type, établi par l'organisation représentative désignée par les médecins-répondants, est soumis à la validation du département. (3)
 2 L'organisation prévue à l'alinéa 1 atteste que les exigences de formation définies par la loi sont remplies.
 Art. 19 Rémunération du personnel
 1 La classification des fonctions dans les établissements pour l'application de l'échelle de traitement au sens de l'article 17, alinéa 2, de la loi est déterminée par le service compétent
@@ -165,8 +164,8 @@ b) le nom du pharmacien responsable, son taux d'activité et son cahier des char
 c) les plans des locaux et les aménagements envisagés.
 2 L'autorisation d'exploiter une pharmacie d'assistance pharmaceutique est en outre subordonnée aux conditions de l'article 81 du règlement sur les institutions de santé, du 22 août
 2006.
-3 Le département chargé de la santé délivre l'autorisation d'exploitation sur préavis de la direction générale de l'action sociale concernant les éléments financiers qui justifieraient la
-mise en place d'une assistance pharmaceutique.
+3 Le département délivre l'autorisation d'exploitation sur préavis de la direction générale de l'action sociale concernant les éléments financiers qui justifieraient la mise en place d'une
+assistance pharmaceutique.(3)
 4 Le changement de pharmacien responsable et/ou de tout autre élément relatif à l'autorisation d'assistance pharmaceutique doit être annoncé au pharmacien cantonal. Le cas échéant,
 l'autorisation est modifiée ou retirée par le département.
 5 Les conditions concernant la conformité des locaux et des installations contenues dans les législations fédérales et cantonales relatives au travail, à la sécurité et à la salubrité des
@@ -182,8 +181,8 @@ concernant l'utilisation de médicaments. Son nom doit être communiqué au phar
 Art. 22 Directives et contrôles
 1 Le pharmacien cantonal peut émettre des directives concernant l'application des articles précédents.
 2 Des inspections peuvent être effectuées. Une copie du rapport d'inspection est transmise à la direction générale de l'action sociale.
-
 Art. 23 Appui administratif aux résidants
+
 Dans le cadre de l'appui administratif prévu par l'article 7, lettre d, de la loi, les établissements transmettent aux organes compétents les demandes et justificatifs permettant l'octroi de
 prestations sociales et le remboursement des frais de maladie et d'invalidité prévus par la législation fédérale et cantonale en matière de prestations complémentaires, ainsi que par la
 loi et les directives en matière de prestations d'aide sociale.
@@ -260,8 +259,8 @@ l'article 28, alinéa 1, de la loi.
 
 Section 6 Surveillance de la qualité de l'encadrement
 Art. 35 Surveillance de l'encadrement médico-social
-1 Les visites de surveillance sont effectuées par le département chargé de l'application des articles 105 et suivants de la loi sur la santé, du 7 avril 2006, et de son règlement
-d'application.
+1 Les visites de surveillance sont effectuées par la direction générale de la santé, en application des articles 105 et suivants de la loi sur la santé, du 7 avril 2006, et de son règlement
+d'application.(3)
 2 Il veille à ce que des visites de contrôles soient effectuées aussi souvent que nécessaire, mais en principe au moins une fois par an et par établissement, afin de s'assurer que les
 conditions dont dépend l'autorisation d'exploitation sont remplies.
 3 Cette surveillance porte sur l'organisation et le fonctionnement de l'encadrement nécessaires à la prise en charge des résidants.
@@ -269,7 +268,6 @@ conditions dont dépend l'autorisation d'exploitation sont remplies.
 5 Les constatations et les injonctions documentées, y compris le calendrier des mesures à prendre, sont transmises à la direction de l'établissement, au médecin-répondant ainsi qu'à la
 direction générale de l'action sociale.
 Art. 36 Instruction des réclamations
-
 La procédure de réclamation au sens des articles 32, alinéa 1, et 35 de la loi est précisée par une directive.
 
 Section 7 Surveillance de la gestion financière
@@ -316,10 +314,13 @@ Entrée en vigueur
 
 03.09.2012
 15.05.2014
+25.06.2014
 
 03.09.2012
 15.05.2014
+02.07.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (9/2)
 2. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+3. n.t. : 9/2, 15/2d, 18/1, 20/3, 35/1
