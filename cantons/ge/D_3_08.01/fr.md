@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 08.01"
 title: "Règlement d'application de la loi sur l'imposition des personnes physiques"
 lang: "fr"
-version: "2013-11-06"
-source: "https://www.lexfind.ch/tolv/179651/fr"
+version: "2014-07-02"
+source: "https://www.lexfind.ch/tolv/179652/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31843"
 format: "pdf"
 ---
@@ -668,7 +668,7 @@ Principes(2)
 le marché immobilier entre le 1er janvier de l’année précédant l’année fiscale et le 30 juin de l’année fiscale. Une période d'observation plus longue peut être prise en considération
 notamment lorsque le nombre de transactions constatées durant la période est très faible ou que certaines d'entre elles présentent un caractère exceptionnel.(4)
 2 Demeure réservée la catégorie des immeubles HBM, HLM, HCM et HM, soumis au régime institué par la loi générale sur le logement et la protection des locataires, du 4 décembre
-1977, pour lesquels le taux de capitalisation est fondé sur le taux de rendement moyen admis, durant l’année fiscale, par l’office financier du logement.
+1977, pour lesquels le taux de capitalisation est fondé sur le taux de rendement moyen admis, durant l’année fiscale, par l’office cantonal du logement et de la planification foncière. (6)
 Année fiscale 2013
 
 3 Pour l'année fiscale 2013, les taux de capitalisation des immeubles locatifs sont les suivants :
@@ -712,12 +712,14 @@ Entrée en vigueur
 02.11.2011
 31.10.2012
 30.10.2013
+25.06.2014
 
 11.11.2010
 11.11.2010
 10.11.2011
 07.11.2012
 06.11.2013
+02.07.2014
 
 Modifications :
 1. n.t. : 20/2
@@ -725,3 +727,4 @@ Modifications :
 3. n.t. : 25/3
 4. n. : 25/1 phr. 2; n.t. : 25/3
 5. n.t. : 25/3
+6. n.t. : 25/2
