@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 2 05.06"
 title: "Règlement sur les institutions de santé"
 lang: "fr"
-version: "2014-05-10"
-source: "https://www.lexfind.ch/tolv/178753/fr"
+version: "2014-07-02"
+source: "https://www.lexfind.ch/tolv/178754/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31735"
 format: "pdf"
 ---
@@ -51,13 +51,13 @@ b) les plans des locaux et les aménagements envisagés;
 c) les documents spécifiques requis pour chacune des institutions concernées.
 3 Chaque lieu d’exploitation fait l’objet d’une demande et d’une autorisation séparées.
 Art. 3 Autorisation
-1 L’autorisation d’exploitation est délivrée contre émolument par le département des affaires régionales, de l'économie et de la santé (7) (ci-après : département).
+1 L’autorisation d’exploitation est délivrée contre émolument par le département de l’emploi, des affaires sociales et de la santé (ci-après : département). (13)
 2 La conformité des locaux et des installations aux législations fédérales et cantonales, relatives au travail, à la sécurité et à la salubrité des constructions, ainsi qu’à la lutte contre
 l’incendie, est réservée.
 Art. 4 Création, transformation
 1 Toute demande de création, d'extension ou de transformation d’une institution doit être transmise, avec les plans, à l'autorité compétente, soit au pharmacien cantonal ou au médecin
 cantonal, avant le début des travaux.
-2 L’autorité compétente préavise les plans à l’attention du département de l’urbanisme (10).
+2 L’autorité compétente préavise les plans à l’attention du département de l’aménagement, du logement et de l’énergie. (13)
 3 Dès l’achèvement des travaux, l’autorité compétente contrôle que les conditions de l’autorisation et les règles en vigueur sont respectées. Elle délivre son préavis à l’attention du
 département.
 Art. 5 Reprise
@@ -730,6 +730,8 @@ a. : 105/2 (d. : 105/3 >> 105/2)
 n.t. : 1, 10, chap. IV du titre II, 25 (note), 25/1, 25/3, 48A, 64/2;
 a. : section 4 du chap. IV du titre II
 (d. : section 5 du chap. IV du titre II >> section 4 du chap. IV du titre II), 36
+13. n.t. : 3/1, 4/2
+25.06.2014
 
 01.07.2007
 05.07.2007
@@ -747,3 +749,5 @@ Modifications :
 03.09.2012
 01.01.2013
 10.05.2014
+
+02.07.2014
