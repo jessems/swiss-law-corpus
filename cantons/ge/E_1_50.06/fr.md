@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 50.06"
 title: "Règlement sur le tarif des émoluments du registre foncier et de la mensuration officielle"
 lang: "fr"
-version: "2013-06-05"
-source: "https://www.lexfind.ch/tolv/179955/fr"
+version: "2014-07-02"
+source: "https://www.lexfind.ch/tolv/179956/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31886"
 format: "pdf"
 ---
@@ -25,8 +25,8 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Champ d'application et perception
-1 Les prestations publiques accomplies par les services de la mensuration officielle et du registre foncier font l'objet d'émoluments perçus, pour le compte de l'Etat, par l'office du
-registre foncier.
+1 Les prestations publiques accomplies par la direction de la mensuration officielle et par le registre foncier font l'objet d'émoluments perçus, pour le compte de l'Etat, par l'office du
+registre foncier et de la mensuration officielle.(3)
 2 Les émoluments et prix prévus pour la vente du plan de ville et autres produits cartographiques sont exclus du champ d'application du présent règlement.
 3 L'émolument est dû par le requérant.
 4 L'émolument peut être exigé avant l'exécution de l'opération.
@@ -68,14 +68,14 @@ b) pour la modification d'une servitude ou d'une charge foncière, à l'exclusio
 Art. 6 Annotations et mentions
 Pour l'inscription ou la modification d'une annotation ou d'une mention, radiation totale comprise, l'émolument est fixé à 300 F
 
-Art. 7 Consultation
-Pour la consultation du registre foncier ou de la documentation cadastrale, nécessitant le concours d’un collaborateur de l'office du registre foncier ou du service de la
-mensuration officielle, ou pour toute recherche spécifique, effectuée pour un requérant privé, l'émolument est fixé, par heure, à
+Art. 7 (3) Consultation
+Pour la consultation du registre foncier ou de la documentation cadastrale, nécessitant le concours d’un collaborateur du registre foncier ou de la direction de la mensuration
+officielle, ou pour toute recherche spécifique, effectuée pour un requérant privé, l'émolument est fixé, par heure, à
 
 200 F
 
-Art. 8 Attestation et extrait
-Pour chaque attestation ou extrait certifié conforme par l'office du registre foncier ou par le service de la mensuration officielle sur un support papier, l'émolument est fixé à
+Art. 8 (3) Attestation et extrait
+Pour chaque attestation ou extrait certifié conforme par le registre foncier ou par la direction de la mensuration officielle sur un support papier, l'émolument est fixé à
 
 50 F
 
@@ -90,8 +90,8 @@ e) l'opération est déterminée par des améliorations du sol au sens de la loi
 2 Pour les opérations qui, compte tenu de leur but d'utilité publique ou cultuel, ont fait l'objet d'une exonération fiscale partielle, le registre foncier applique une exonération partielle au
 même prorata.(1)
 3 La justification de l'exonération doit figurer dans l'acte ou y être annexée. (1)
-Art. 10 Rapports
-Pour le terme de chaque législature, les départements compétents adressent au Conseil d'Etat un rapport sur l'application du présent règlement, mettant notamment en évidence leurs
+Art. 10(3) Rapports
+Pour le terme de chaque législature, le département compétent adresse au Conseil d'Etat un rapport sur l'application du présent règlement, mettant notamment en évidence ses
 observations en matière de couverture des coûts, d'équivalence et d'efficience administrative.
 
 Chapitre III Dispositions finales et transitoires
@@ -102,6 +102,7 @@ b) le règlement fixant le tarif des émoluments du service de la mensuration of
 Art. 12 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er juillet 2011.
 Art. 13(1) Disposition transitoire
+
 Modification du 9 novembre 2011
 
 1 Demeurent réservées les conventions suivantes, venant à échéance au 31 décembre 2014 :
@@ -132,10 +133,13 @@ Entrée en vigueur
 
 09.11.2011
 29.05.2013
+25.06.2014
 
 17.11.2011
 05.06.2013
+02.07.2014
 
 Modifications :
 1. n. : (d. : 9/2 >> 9/3) 9/2, 13; n.t. : 9/1d
 2. n.t. : cons.
+3. n.t. : 1/1, 7, 8, 10
