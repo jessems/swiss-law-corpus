@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.10"
 title: "Règlement relatif à la protection de la personnalité à l'Etat de Genève"
 lang: "fr"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/179412/fr"
+version: "2014-07-02"
+source: "https://www.lexfind.ch/tolv/179413/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31811"
 format: "pdf"
 ---
@@ -67,8 +67,8 @@ Art. 6 Organisation
 3 Il est mis au bénéfice d'une supervision régulière par un spécialiste de la protection de la personnalité.
 4 Les ressources humaines et financières nécessaires à son bon fonctionnement lui sont allouées. Il est garant de leur bonne utilisation.
 5 Chaque fin d'année civile, son responsable remet son rapport d'activité à la présidence du Conseil d'Etat.
-Art. 7 Indépendance
-Le groupe de confiance travaille en toute indépendance. Fonctionnellement, il est rattaché à la présidence du Conseil d'Etat. Administrativement, il est rattaché à la chancellerie d'Etat.
+Art. 7 (1) Indépendance
+Le groupe de confiance travaille en toute indépendance. Il est rattaché administrativement au département présidentiel.
 
 Chapitre III Principes
 Art. 8 Confidentialité
@@ -225,10 +225,17 @@ B 5 05.10
 
 R relatif à la protection de la personnalité à l’Etat de Genève
 
-Modification : néant
-
 Date d'adoption
-12.12.2012
 
 Entrée en vigueur
+
+12.12.2012
+
 01.04.2013
+
+25.06.2014
+
+02.07.2014
+
+Modification :
+1. n.t. : 7
