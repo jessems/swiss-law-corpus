@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04.04"
 title: "Règlement instituant une commission consultative de la politique d'asile"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/179733/fr"
+version: "2014-07-02"
+source: "https://www.lexfind.ch/tolv/179734/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31855"
 format: "pdf"
 ---
@@ -33,7 +33,7 @@ Art. 3 Composition et nomination
 a) 1 représentant du département de l'emploi, des affaires sociales et de la santé (2);
 b) 1 représentant du département de la sécurité et de l’économie (2);
 c) 1 représentant du département de l'instruction publique, de la culture et du sport;
-d) 1 représentant du département de l’urbanisme (1);
+d) 1 représentant du département auquel est rattaché l’office des bâtiments; (3)
 e) 1 représentant de l'Hospice général;
 f) 1 représentant du département de médecine communautaire et de premier recours des Hôpitaux universitaires de Genève;
 g) 2 représentants des communes dont 1 de la Ville de Genève;
@@ -79,10 +79,13 @@ Entrée en vigueur
 
 03.09.2012
 15.05.2014
+25.06.2014
 
 03.09.2012
 15.05.2014
+02.07.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/1b, 3/1d)
 2. n.t. : rectification selon 7C/1, B 2 05 (3/1a, 3/1b, 4/1, 6/2, 8)
+3. n.t. : 3/1d
