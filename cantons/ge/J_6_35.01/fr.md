@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 35.01"
 title: "Règlement d’application de la loi sur la coordination, le contrôle et l’octroi de subventions aux institutions genevoises d’éducation spécialisée pour mineurs et jeunes adultes"
 lang: "fr"
-version: "2013-09-09"
-source: "https://www.lexfind.ch/tolv/177486/fr"
+version: "2014-07-02"
+source: "https://www.lexfind.ch/tolv/177487/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31609"
 format: "pdf"
 ---
@@ -86,25 +86,24 @@ Toute demande de subvention doit être formulée avant l’achat ou le début de
 Art. 9 Subvention à l’acquisition d’un immeuble
 1 L’institution qui sollicite une subvention en vue de l’acquisition d’un immeuble doit, avant l’achat :
 a) requérir le préavis du département;
-b) soumettre au département et au département de l’urbanisme (5) la proposition d’achat, les plans détaillés de l’immeuble, ainsi que le plan de financement et les budgets
-d’équipement et d’exploitation.
+b) soumettre au département et au département des finances la proposition d’achat, les plans détaillés de l’immeuble, ainsi que le plan de financement et les budgets
+d’équipement et d’exploitation.(8)
 2 Sur rapport des départements visés à l’alinéa 1, le Conseil d’Etat décide s’il entend présenter au Grand Conseil un projet de loi portant sur une demande de crédit.
-3 En cas de décision favorable du Conseil d’Etat, le département de l’urbanisme (5) prépare, d’entente avec le département, le projet de loi à l’intention du Conseil d’Etat en vue de son
-dépôt devant le Grand Conseil.
+3 En cas de décision favorable du Conseil d’Etat, le département des finances prépare, d’entente avec le département, le projet de loi à l’intention du Conseil d’Etat en vue de son
+dépôt devant le Grand Conseil. (8)
 Art. 10 Demande de subvention à la construction
 1 A l’appui d’une demande de subvention à la construction, à l’agrandissement ou à la transformation d’un bâtiment, l’institution doit, avant le début des travaux :
 a) requérir le préavis du département;
-b) adresser le programme des travaux envisagés au département et au département de l’urbanisme (5);
+b) adresser le programme des travaux envisagés au département et au département des finances; (8)
 
 c) être propriétaire du terrain sur lequel le projet est envisagé ou être au bénéfice soit d’un droit de superficie, soit d’un bail de longue durée ;
 d) s’engager à ne pas céder et à ne pas distraire de leur destination les locaux subventionnés.
 2 Sur rapport des départements visés à l’alinéa 1, le Conseil d’Etat décide s’il entend présenter au Grand Conseil un projet de loi portant sur une demande de crédit.
-3 En cas de décision favorable du Conseil d’Etat, l’institution soumet au département de l’urbanisme (5) les plans détaillés du projet, avec un devis estimatif du coût des travaux et le
-plan de financement y compris l’équipement et l’exploitation. Le département de l’urbanisme (5) prépare, d’entente avec le département, le projet de loi à l’intention du Conseil d’Etat en
-vue de son dépôt devant le Grand Conseil.
-4 Une fois le crédit voté par le Grand Conseil, la mise au point des plans et l’exécution des travaux se font en collaboration avec le département de l’urbanisme (5). La soumission et
-l’adjudication des travaux ont lieu conformément au règlement concernant la mise en soumission et l’adjudication des travaux publics, des travaux en bâtiment et des fournitures qui s’y
-rapportent par l’Etat de Genève et les corporations et établissements publics cantonaux, du 9 janvier 1985.
+3 En cas de décision favorable du Conseil d’Etat, l’institution soumet au département des finances les plans détaillés du projet, avec un devis estimatif du coût des travaux et le plan de
+financement y compris l’équipement et l’exploitation. Le département des finances prépare, d’entente avec le département, le projet de loi à l’intention du Conseil d’Etat en vue de son
+dépôt devant le Grand Conseil. (8)
+4 Une fois le crédit voté par le Grand Conseil, la mise au point des plans et l’exécution des travaux se font en collaboration avec le département des finances. La soumission et
+l’adjudication des travaux ont lieu conformément au règlement sur la passation des marchés publics, du 17 décembre 2007.(8)
 5 L’octroi de l’autorisation de construire est réservé.
 Art. 11 Versement des subventions
 1 La subvention à la construction, à l’agrandissement ou à la transformation d’un bâtiment est versée, une fois votée par le Grand Conseil, au fur et à mesure de l’avancement des
@@ -188,6 +187,7 @@ Modifications :
 6. n.t. : Remplacement de « office de la jeunesse », « secrétariat aux institutions » et « secrétariat » par « office de l’enfance et de la jeunesse », « service d'autorisation et
 de surveillance des lieux de placement » et « service » : 3 (note), 3/1, 3/2, 3/3, 3/4, 5/2, 7/1, 21/5
 7. n.t. : rectification selon 7C/1, B 2 05 (14)
+8. n.t. : 9/1b, 9/3, 10/1b, 10/3, 10/4
 
 28.02.2006 28.02.2006
 10.03.2010 01.06.2010
@@ -196,3 +196,4 @@ de surveillance des lieux de placement » et « service » : 3 (note), 3/1, 3/2,
 03.09.2012 03.09.2012
 24.04.2013 01.05.2013
 09.09.2013 09.09.2013
+25.06.2014 02.07.2014
