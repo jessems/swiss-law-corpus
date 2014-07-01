@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 53.01"
 title: "Règlement d’application de la loi sur l’aide à la propriété individuelle"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/176867/fr"
+version: "2014-07-02"
+source: "https://www.lexfind.ch/tolv/176868/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31548"
 format: "pdf"
 ---
@@ -111,8 +111,8 @@ La restriction de droit public et les gages immobiliers susvisés sont radiés s
 prestations de l’Etat ont été remboursées ou supprimées.
 
 Chapitre V Procédure
-Art. 20 Compétence
-L’office financier du logement est l’autorité compétente chargée d’appliquer la loi et le présent règlement.
+Art. 20(7) Compétence
+L’office cantonal du logement et de la planification foncière est l’autorité compétente chargée d’appliquer la loi et le présent règlement.
 Art. 21 Demande préliminaire
 1 Toute personne désirant être mise au bénéfice de la loi et du présent règlement doit présenter une demande écrite à l’autorité compétente avant l’achat du logement. Les prestations
 sollicitées doivent être indiquées dans les conclusions de la demande.
@@ -197,6 +197,7 @@ Entrée en vigueur
 03.09.2012
 29.05.2013
 15.05.2014
+25.06.2014
 
 28.02.2006
 01.09.2010
@@ -204,6 +205,7 @@ Entrée en vigueur
 03.09.2012
 05.06.2013
 15.05.2014
+02.07.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (21/2c, 25/2g)
@@ -212,3 +214,4 @@ Modifications :
 4. n.t. : rectification selon 7C/1, B 2 05 (21/2c)
 5. n.t. : 10/1, 25/2h
 6. n.t. : rectification selon 7C/1, B 2 05 (10/1, 21/2c, 25/2h)
+7. n.t. : 20
