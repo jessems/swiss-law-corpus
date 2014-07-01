@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 20.04"
 title: "Règlement relatif au remboursement des frais de maladie et des frais résultant de l'invalidité en matière de prestations complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité"
 lang: "fr"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/180071/fr"
+version: "2014-07-02"
+source: "https://www.lexfind.ch/tolv/180072/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31907"
 format: "pdf"
 ---
@@ -36,8 +36,7 @@ Art. 1 Champ d’application et principes
 1 Le présent règlement s’applique au remboursement des frais de maladie et d’invalidité, dûment établis, énumérés à l’article 14, alinéa 1, de la loi fédérale sur les prestations
 complémentaires, aux bénéficiaires de prestations fédérales et cantonales complémentaires à l’AVS et à l’AI.
 2 Le service des prestations complémentaires (ci-après : service) peut faire examiner le caractère économique et adéquat des prestations.
-3 Le département de la solidarité et de l’emploi (ci-après : département) édicte les directives d’application, en collaboration avec le département des affaires régionales, de l'économie
-et de la santé.
+3 Le département de l’emploi, des affaires sociales et de la santé (ci-après : département) édicte les directives d’application. (2)
 Art. 2 Autres prestations remboursées
 Sont en outre considérés comme frais de maladie et d’invalidité :
 a) les frais de lunettes médicales, une fois par année, à concurrence de 150 F pour la monture et du coût effectif des verres simples et adéquats;
@@ -140,7 +139,7 @@ Art. 17 Frais d’aide, de soins et de tâches d’assistance afférents à des 
 mai 2003, ou de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008, sont remboursés :
 a) à la demi-journée, pour des séjours de 2 à 5 heures par jour;
 b) à la journée, pour des séjours de plus de 5 heures par jour.
-2 Les tarifs sont fixés par le département, respectivement le département des affaires régionales, de l'économie et de la santé.
+2 Les tarifs sont fixés par le département. (2)
 3 La part de revenu en nature pour les repas servis dans la structure de jour est déduite des frais facturés.
 4 Aucun frais n’est remboursé en cas de séjour dans un home avec calcul de la prestation complémentaire au sens de l’article 10, alinéa 2, de la loi fédérale sur les prestations
 complémentaires.
@@ -200,10 +199,13 @@ vigueur
 
 27.06.2012
 01.11.2012
+25.06.2014
 
 01.11.2012
 01.11.2012
+02.07.2014
 
-Modification et commentaire :
+Modifications et commentaire :
 1. n.t. : 5°cons.
 a. changement de la référence du règlement (anc. J 7 10.05)
+2. n.t. : 1/3, 17/2
