@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 18.01"
 title: "Règlement d'application relatif à la loi sur l'interdiction de fumer dans les lieux publics"
 lang: "fr"
-version: "2012-11-14"
-source: "https://www.lexfind.ch/tolv/179297/fr"
+version: "2014-07-02"
+source: "https://www.lexfind.ch/tolv/179298/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31795"
 format: "pdf"
 ---
@@ -24,17 +24,16 @@ vu l'article 178B de la constitution de la République et canton de Genève, du 
 vu la loi sur l'interdiction de fumer dans les lieux publics, du 22 janvier 2009, (ci-après : la loi),
 arrête :
 Art. 1 Autorités compétentes
-1 Le département chargé de l'économie, soit pour lui la direction générale des affaires économiques (ci-après : la direction générale), est chargé de l'application de la loi et du présent
-règlement. La direction générale peut déléguer cette compétence au service du commerce. (2)
-2 Afin de procéder aux inspections et contrôles nécessaires, la direction générale peut requérir la collaboration de la police et des agents de la police municipale, ainsi que des agents
-publics du service de la consommation et des affaires vétérinaires, du service du commerce et du service de l’air, du bruit et des rayonnements non ionisants(3).
+1 Le département chargé de l'économie (ci-après : département) est chargé de l'application de la loi et du présent règlement. (4)
+2 Afin de procéder aux inspections et contrôles nécessaires, le département peut requérir la collaboration de la police et des agents de la police municipale, ainsi que des agents
+publics du service de la consommation et des affaires vétérinaires, du service du commerce et du service de l’air, du bruit et des rayonnements non ionisants.(4)
 3 Les autorités compétentes collaborent entre elles et se concertent pour assurer une bonne exécution de la loi.
 Art. 2 Approbation des modalités d'application des exceptions à l'interdiction de fumer
-1 L'exploitant ou le responsable des lieux décrits à l'article 4, alinéa 1, de la loi soumet au préalable et par écrit à la direction générale la demande d'approbation des modalités
-d'aménagement du lieu à caractère privatif fumeur prévue par l'article 4, alinéa 2, de la loi.
+1 L'exploitant ou le responsable des lieux décrits à l'article 4, alinéa 1, de la loi soumet au préalable et par écrit au département la demande d'approbation des modalités
+d'aménagement du lieu à caractère privatif fumeur prévue par l'article 4, alinéa 2, de la loi. (4)
 2 Cette demande doit être accompagnée des plans d'aménagement, du descriptif du système de ventilation et de toutes les pièces permettant le contrôle du respect des prescriptions
 de la loi et du présent règlement.
-3 La direction générale statue sur l'approbation de ces modalités d'aménagement.
+3 Le département statue sur l'approbation de ces modalités d'aménagement. (4)
 4 Les dispositions en matière de construction, de sécurité, de santé, d'environnement et de protection des travailleurs prévues par d'autres lois et règlements sont réservées. Leur
 application ressortit aux départements compétents et conditionne l'ouverture de toute procédure d'approbation visée à l'article 4, alinéa 2, de la loi. (2)
 Art. 3 Conception des locaux fumeurs
@@ -56,7 +55,7 @@ Art. 6 Dispositions transitoires
 Annonce préalable
 
 1 Durant la période transitoire de 12 mois prévue à l'article 11 de la loi, l'exploitant ou le responsable qui souhaite aménager un lieu à caractère privatif fumeur, au sens de l'article 4,
-alinéa 1, de la loi doit s'annoncer au préalable auprès de la direction générale.
+alinéa 1, de la loi doit s'annoncer au préalable auprès de la direction générale des affaires économiques (ci-après : la direction générale).(4)
 Exploitation provisoire des fumoirs
 
 2 Dès l'annonce préalable prévue à l'alinéa 1, les locaux fumeurs au sens de l'article 4, alinéa 1, lettre a, de la loi peuvent être exploités à titre provisoire, dans l'attente de leur
@@ -93,12 +92,15 @@ Entrée en vigueur
 01.01.2011
 25.04.2012
 07.11.2012
+25.06.2014
 
 01.01.2011
 01.05.2012
 14.11.2012
+02.07.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4)
 2. n.t. : 1/1, 2/4
 3. n.t. : Remplacement de « service de protection de l’air » par « service de l’air, du bruit et des rayonnements non ionisants » : 1/2
+4. n.t. : 1/1, 1/2, 2/1, 2/3, 6/1
