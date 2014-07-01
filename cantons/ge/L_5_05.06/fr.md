@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.06"
 title: "Règlement concernant les mesures en faveur des personnes handicapées dans le domaine de la construction"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/176489/fr"
+version: "2014-07-02"
+source: "https://www.lexfind.ch/tolv/176490/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31518"
 format: "pdf"
 ---
@@ -109,7 +109,8 @@ publics ou situés en zone de développement
 Art. 12 Appartements pour personnes handicapées
 1 Dans tous les cas où une requête en autorisation de construire porte sur la construction de logements subventionnés par les pouvoirs publics ou mis au bénéfice des normes de la
 zone de développement, tout en s’inscrivant dans le cadre d’un ensemble de constructions qui comporte plus de 50 logements, le requérant est tenu de prendre contact préalablement
-avec l’office financier du logement afin d’examiner l’opportunité de créer un certain nombre de logements adaptés ou du moins adaptables aux besoins des personnes handicapées.
+avec l’office cantonal du logement et de la planification foncière afin d’examiner l’opportunité de créer un certain nombre de logements adaptés ou du moins adaptables aux besoins des
+personnes handicapées.(5)
 2 L’octroi d’une subvention ou la mise au bénéfice des normes de la zone de développement peut être subordonnée à la création d’un certain nombre de logements adaptés ou du
 moins facilement adaptables aux besoins des personnes handicapées.
 3 Le nombre et la grandeur de ces logements sont déterminés de cas en cas selon les besoins.
@@ -157,14 +158,17 @@ Entrée en vigueur
 28.02.2006
 03.09.2012
 15.05.2014
+25.06.2014
 
 01.01.1994
 28.02.2006
 03.09.2012
 15.05.2014
+02.07.2014
 
 Modifications :
 1. n.t. : dénomination du département (1/3, 2/3)
 2. n.t. : rectification selon 7C/1, B 2 05 (1/3, 2/3)
 3. n.t. : rectification selon 7C/1, B 2 05 (1/3)
 4. n.t. : rectification selon 7C/1, B 2 05 (1/3, 2/3)
+5. n.t. : 12/1
