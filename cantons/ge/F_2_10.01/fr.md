@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 10.01"
 title: "Règlement d'application de la loi fédérale sur les étrangers"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/179453/fr"
+version: "2014-07-02"
+source: "https://www.lexfind.ch/tolv/179454/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31816"
 format: "pdf"
 ---
@@ -31,15 +31,15 @@ Le présent règlement est applicable aux demandes d'autorisation prévues par l
 a) de l'accord entre la Confédération suisse, d’une part, et la Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation des personnes, du 21 juin 1999,
 ou
 b) de l'accord amendant la convention du 4 janvier 1960 instituant l’Association européenne de libre-échange, du 21 juin 2001.
-Art. 2 Départements compétents
-1 Le département de la sécurité (4) et le département de la solidarité et de l'emploi sont chargés conjointement de l'application du présent règlement.
-2 Ils peuvent déléguer tout ou partie de leurs attributions aux offices qui leur sont subordonnés, soit en particulier l'office cantonal de la population et l'office cantonal de l'inspection et
-des relations du travail.
+Art. 2 (5) Département compétent
+1 Le département de la sécurité et de l'économie (ci-après : département) est chargé de l'application du présent règlement.
+2 Il peut déléguer tout ou partie de ses attributions aux offices qui lui sont subordonnés, soit en particulier l'office cantonal de la population et des migrations et l'office cantonal de
+l'inspection et des relations du travail.
 
 Chapitre II Admission en vue de l'exercice d'une activité lucrative
 Art. 3 Conseil de surveillance du marché de l'emploi
-1 Le département de la solidarité et de l'emploi prend l'avis du conseil de surveillance du marché de l'emploi, institué par la loi sur le service de l'emploi et la location de services, du 18
-septembre 1992, pour toutes les questions relatives à l'application du présent règlement.
+1 Le département prend l'avis du conseil de surveillance du marché de l'emploi, institué par la loi sur le service de l'emploi et la location de services, du 18 septembre 1992, pour toutes
+les questions relatives à l'application du présent règlement.(5)
 2 Le conseil de surveillance du marché de l'emploi peut nommer des groupes de travail chargés de traiter des problèmes de main-d'œuvre étrangère dans des secteurs particuliers de
 l'économie.
 Art. 4 Commission tripartite pour l'économie
@@ -57,16 +57,17 @@ Art. 5 Organisation de la commission
 2 L'office cantonal de l'inspection et des relations du travail assure le secrétariat de la commission. (2)
 3 Les membres de la commission reçoivent une indemnité dont le montant est fixé par le Conseil d'Etat.
 Art. 6 Décision préalable en matière de marché du travail
-1 Toute demande d'autorisation doit parvenir à l'office cantonal de la population au moyen du formulaire officiel.
-2 L'office cantonal de la population détermine si les demandes d'autorisation peuvent être admises sans imputation sur les nombres maximums cantonaux.
-3 Dans les cas prévus par la loi fédérale et l'ordonnance, l'office cantonal de la population requiert la décision préalable de l'office cantonal de l'inspection et des relations du travail.
+1 Toute demande d'autorisation doit parvenir à l'office cantonal de la population et des migrations au moyen du formulaire officiel. (5)
+2 L'office cantonal de la population et des migrations détermine si les demandes d'autorisation peuvent être admises sans imputation sur les nombres maximums cantonaux. (5)
+3 Dans les cas prévus par la loi fédérale et l'ordonnance, l'office cantonal de la population et des migrations requiert la décision préalable de l'office cantonal de l'inspection et des
+relations du travail.(5)
 4 L'office cantonal de l'inspection et des relations du travail rend la décision préalable en matière de marché du travail, après consultation de la commission. La commission peut
 toutefois renoncer à examiner certaines catégories de demandes.
 5 L'office cantonal de l'inspection et des relations du travail peut demander à l'employeur de signer un engagement de respecter les conditions de travail en usage à Genève dans la
 profession et faire dépendre sa décision préalable de la signature dudit engagement.
-6 La décision préalable lie l'office cantonal de la population, qui peut néanmoins refuser l'autorisation si des considérations autres que celles qui ont trait à la situation de l'économie ou
-du marché du travail l'exigent. Il fait connaître à l'office cantonal de l'inspection et des relations du travail les décisions qu'il prend contrairement à sa décision préalable et lui indique les
-motifs qui l'y ont amené.
+6 La décision préalable lie l'office cantonal de la population et des migrations, qui peut néanmoins refuser l'autorisation si des considérations autres que celles qui ont trait à la situation
+de l'économie ou du marché du travail l'exigent. Il fait connaître à l'office cantonal de l'inspection et des relations du travail les décisions qu'il prend contrairement à sa décision préalable
+et lui indique les motifs qui l'y ont amené. (5)
 7 Conformément à l'article 4 de l'ordonnance, l'office cantonal de l'inspection et des relations du travail décide si l'activité d'un étranger est réputée lucrative.
 Art. 7 Début de l'activité lucrative
 1 Durant la procédure d'examen et jusqu'à la délivrance de l'autorisation définitive, l'employeur ne peut pas occuper le travailleur concerné.
@@ -74,17 +75,19 @@ Art. 7 Début de l'activité lucrative
 3 Demeurent réservées les dispositions légales instituant une autorisation professionnelle particulière, notamment en matière de santé et d'enseignement.
 
 Chapitre III Admission pour d'autres motifs
-Art. 8 Admission pour d’autres motifs
-L'office cantonal de la population reçoit et traite les demandes d'autorisation d'admission pour d'autres motifs conformément à la loi fédérale et à l'ordonnance.
+Art. 8 (5) Admission pour d’autres motifs
+L'office cantonal de la population et des migrations reçoit et traite les demandes d'autorisation d'admission pour d'autres motifs conformément à la loi fédérale et à l'ordonnance.
 
 Chapitre IV Dispositions communes
 Art. 9 Devoir de collaborer
 L'employeur ainsi que le ressortissant étranger concerné sont tenus de collaborer avec les autorités compétentes et de fournir des indications exactes et complètes sur les éléments
 déterminants pour l'examen de la demande.
 Art. 10 Logement
-1 Lorsque l'existence d'un logement approprié est une condition à l'admission des ressortissants étrangers, l'office cantonal de la population peut demander au département de
-l’urbanisme(4) de vérifier si les logements respectent toutes les exigences légales et réglementaires en matière de salubrité et de sécurité.
-2 Pour ce faire, le département de l’urbanisme (4) ainsi que l'office cantonal de la population ont accès en tout temps auxdits logements.
+1 Lorsque l'existence d'un logement approprié est une condition à l'admission des ressortissants étrangers, l'office cantonal de la population et des migrations peut demander au
+département de l’aménagement, du logement et de l’énergie de vérifier si les logements respectent toutes les exigences légales et réglementaires en matière de salubrité et de
+sécurité.(5)
+2 Pour ce faire, le département de l’aménagement, du logement et de l’énergie ainsi que l'office cantonal de la population et des migrations ont accès en tout temps auxdits
+logements.(5)
 3 Par logement approprié, on entend un logement dont les caractéristiques permettent de loger convenablement le nombre de personnes appelées à l'occuper, et qui répond à toutes
 les exigences légales et réglementaires en matière de salubrité et de sécurité.
 4 Les propriétaires des logements sont tenus de répondre aux demandes d'information des autorités compétentes.
@@ -92,9 +95,9 @@ les exigences légales et réglementaires en matière de salubrité et de sécur
 mars 2004.
 
 Chapitre V Emoluments
-Art. 11 Office cantonal de la population
-L'office cantonal de la population perçoit un émolument conformément à l'ordonnance sur les émoluments perçus en application de la loi sur les étrangers, du 24 octobre 2007.
-
+Art. 11(5) Office cantonal de la population et des migrations
+L'office cantonal de la population et des migrations perçoit un émolument conformément à l'ordonnance sur les émoluments perçus en application de la loi sur les étrangers, du 24
+octobre 2007.
 Art. 12 Office cantonal de l'inspection et des relations du travail
 1 Un émolument est perçu auprès des employeurs et indépendants pour chaque demande instruite par l'office cantonal de l'inspection et des relations du travail en vertu de l'article 83
 de l'ordonnance.
@@ -108,10 +111,7 @@ b) demandes d'autorisation pour l'exercice d'une première activité des requér
 
 50 F
 
-c) demandes d'autorisation pour frontalier, séjour de courte durée et exercice d'une première activité dans le cadre du regroupement familial
-
-200 F
-
+c) demandes d'autorisation pour frontalier, séjour de courte durée et exercice d'une première activité dans le cadre du regroupement familial 200 F
 d) demande de passage d'une activité salariée à une activité indépendante
 
 200 F
@@ -145,8 +145,8 @@ k) décision fixant ou modifiant le nombre maximal d'artistes de cabaret par ét
 200 F
 
 4 Les demandes en reconsidération sont soumises aux mêmes émoluments que ceux applicables aux demandes initiales.
-5 L'office cantonal de l'inspection et des relations du travail facture l'émolument dès réception du dossier de l'office cantonal de la population. Il peut en exiger le paiement préalable
-avant d'entrer en matière sur la demande.
+5 L'office cantonal de l'inspection et des relations du travail facture l'émolument dès réception du dossier de l'office cantonal de la population et des migrations. Il peut en exiger le
+paiement préalable avant d'entrer en matière sur la demande. (5)
 6 L'émolument est dû pour chaque demande soumise à l'office cantonal de l'inspection et des relations du travail, quelle que soit son issue. La facture de l'office cantonal de l'inspection
 et des relations du travail fait l'objet d'une notification séparée et vaut jugement exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril
 1889.
@@ -158,11 +158,11 @@ Chapitre VI Recours
 Art. 14 Recours contre les décisions de l'office cantonal de l'inspection et des relations du travail
 1 Les décisions de l'office cantonal de l'inspection et des relations du travail en matière de marché du travail peuvent faire l'objet d'un recours dans un délai de 30 jours dès la notification
 de la décision, conformément à la loi d'application de la loi fédérale sur les étrangers, du 16 juin 1988.
-2 Durant la procédure de recours, l'office cantonal de la population ne peut délivrer d'autorisation provisoire en faveur du ressortissant étranger faisant l'objet de la décision contre
-laquelle le recours est interjeté.
-Art. 15 Recours contre les décisions de l'office cantonal de la population
-Reste réservé le recours contre les décisions de l'office cantonal de la population fondées sur d'autres motifs, conformément à la loi d'application de la loi fédérale sur les étrangers, du
-16 juin 1988.
+2 Durant la procédure de recours, l'office cantonal de la population et des migrations ne peut délivrer d'autorisation provisoire en faveur du ressortissant étranger faisant l'objet de la
+décision contre laquelle le recours est interjeté.(5)
+Art. 15(5) Recours contre les décisions de l'office cantonal de la population et des migrations
+Reste réservé le recours contre les décisions de l'office cantonal de la population et des migrations fondées sur d'autres motifs, conformément à la loi d'application de la loi fédérale sur
+les étrangers, du 16 juin 1988.
 
 Chapitre VII Sanctions
 Art. 16 Sanctions
@@ -203,14 +203,17 @@ Entrée en vigueur
 10.03.2010
 18.05.2010
 03.09.2012
+25.06.2014
 
 03.09.2009
 01.06.2010
 18.05.2010
 03.09.2012
+02.07.2014
 
 Modifications :
 1. n.t. : 4/3
 2. n.t. : 5/2
 3. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 4. n.t. : rectification selon 7C/1, B 2 05 (2/1, 10/1, 10/2)
+5. n.t. : 2, 3/1, 6/1, 6/2, 6/3, 6/6, 8, 10/1, 10/2, 11, 12/5, 14/2, 15
