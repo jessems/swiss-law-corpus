@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 3 05.02"
 title: "Règlement concernant l’exécution de la loi fédérale sur l’aviation"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/171047/fr"
+version: "2014-07-02"
+source: "https://www.lexfind.ch/tolv/171048/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31002"
 format: "pdf"
 ---
@@ -60,20 +60,20 @@ captifs. Le préavis des autorités communales concernées est requis dans tous 
 Art. 5 (1)
 1 La direction de l’aéroport et la police sont chargées de la surveillance en ce qui concerne la réclame et la propagande à l’aide d’aéronefs : réclame lumineuse, panneaux réclame
 remorqués, écriture céleste, réclame par un haut-parleur installé dans un aéronef, jet de feuilles volantes (art. 83, OSAv(7)).
-2 Le département de la solidarité et de l’emploi (7) est chargé d’arrêter, à l’intention de l’Office fédéral de l’aviation civile, en accord avec les départements de la sécurité (7) et de
-l’urbanisme(7), la décision cantonale prévue, en matière de réclame et de propagande à l’aide d’aéronefs, par l’article 82, OSAv (7).(3)
-Art. 6 (3)
-Le département de la solidarité et de l’emploi (7) est chargé d’arrêter, à l’intention de l’Office fédéral de l’aviation civile et en accord avec les départements de la sécurité (7) et de
-l’urbanisme(7), la décision cantonale prévue, en matière de manifestations publiques d’aviation, par l’article 87, alinéa 3, OSAv (7).
+2 Le département de la sécurité et de l'économie est chargé d’arrêter, à l’intention de l’Office fédéral de l’aviation civile, en accord avec le département de l’aménagement, du logement
+et de l’énergie, la décision cantonale prévue, en matière de réclame et de propagande à l’aide d’aéronefs, par l’article 82, OSAv.(8)
+Art. 6 (8)
+Le département de la sécurité et de l’économie est chargé d’arrêter, à l’intention de l’Office fédéral de l’aviation civile et en accord avec le département de l’aménagement, du logement
+et de l’énergie, la décision cantonale prévue, en matière de manifestations publiques d’aviation, par l’article 87, alinéa 3, OSAv.
 Art. 7
 La direction de l’aéroport est seule compétente pour donner, par voie de signaux, à un aéronef, l’ordre d’atterrir (art. 18, LA (7)).
-Art. 8 (1)
-1 Le département de la solidarité et de l’emploi (7) est chargé de faire rapport au Conseil d’Etat sur toutes les affaires au sujet desquelles ce dernier est appelé à exprimer son avis en
+Art. 8 (8)
+1 Le département de la sécurité et de l’économie est chargé de faire rapport au Conseil d’Etat sur toutes les affaires au sujet desquelles ce dernier est appelé à exprimer son avis en
 application de la législation fédérale en matière de navigation aérienne, à l’exception, cependant, des questions relatives aux restrictions de la propriété foncière, à la restriction du droit
-de bâtir et à l’expropriation ressortissant à la compétence du département de l’urbanisme(7). Dans ces derniers cas, et avant de faire rapport au Conseil d’Etat, le département de
-l’urbanisme(7) consulte le département de la solidarité et de l’emploi (7).
-2 Le département de la solidarité et de l’emploi (7) est chargé de faire rapport à l’Office fédéral de l’aviation civile sur toutes les questions se rapportant aux obstacles à la navigation
-aérienne, conformément aux articles 69 à 76, OSAv(7).(3)
+de bâtir et à l’expropriation ressortissant à la compétence du département de l’aménagement, du logement et de l’énergie. Dans ces derniers cas, et avant de faire rapport au Conseil
+d’Etat, le département de l’aménagement, du logement et de l’énergie consulte le département de la sécurité et de l’économie.
+2 Le département de la sécurité et de l’économie est chargé de faire rapport à l’Office fédéral de l’aviation civile sur toutes les questions se rapportant aux obstacles à la navigation
+aérienne, conformément aux articles 69 à 76, OSAv.
 
 Chapitre II Accidents
 Art. 9
@@ -110,11 +110,13 @@ Entrée en vigueur
 24.08.1988
 22.12.1993
 03.09.2012
+25.06.2014
 
 18.06.1988
 08.09.1988
 01.01.1994
 03.09.2012
+02.07.2014
 
 Modifications :
 1. n. : 2°-3°cons.; n.t. : 1°cons., 3/1c-f, 4-6, 8
@@ -125,3 +127,4 @@ Modifications :
 5. n. : 5°cons.; n.t. : 4°cons., 3/1d-f
 6. n.t. : dénomination du département (5/2, 6, 8/1)
 7. n.t. : rectification selon 7C/1, B 2 05 (intitulé de la loi, 1°cons., 2°cons., 5/1, 5/2, 6, 7, 8/1, 8/2)
+8. n.t. : 5/2, 6, 8
