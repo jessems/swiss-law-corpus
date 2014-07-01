@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/169793/fr"
+version: "2014-07-02"
+source: "https://www.lexfind.ch/tolv/169794/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -118,20 +118,19 @@ Art. 4 Instruction publique, culture et sport (DIP)
 1 Le département de l’instruction publique, de la culture et du sport comprend :
 a) le secrétariat général, qui comprend :
 1° l'unité des Hautes écoles,
-2° l’unité de l’harmonisation scolaire,
-3° la direction des finances,
-4° la direction des ressources humaines,
-5° la direction du contrôle interne et de la gestion des risques,
-6° la direction de la logistique,
-7° la direction de l'organisation et de la sécurité de l'information,
-8° la direction des affaires juridiques,
-9° le service de médiation scolaire,
-10° le service de l'enseignement privé;
-b) le service de la recherche en éducation;
-c) le service écoles-médias;
-d) le service cantonal de la culture;
-e) le service cantonal du sport;
-f) la direction générale de l'office de l'enfance et de la jeunesse, qui comprend :
+2° la direction des finances, (7)
+3° la direction des ressources humaines, (7)
+4° la direction du contrôle interne et de la gestion des risques, (7)
+5° la direction de la logistique, (7)
+6° la direction de l'organisation et de la sécurité de l'information, (7)
+7° la direction des affaires juridiques; (7)
+b) le service de médiation scolaire; (7)
+c) le service de l’enseignement privé; (7)
+d) le service de la recherche en éducation; (7)
+e) le service écoles-médias;(7)
+f) le service cantonal de la culture; (7)
+g) le service cantonal du sport; (7)
+h) la direction générale de l'office de l'enfance et de la jeunesse, qui comprend :
 1° la direction de la promotion de la santé et de la prévention pour l'enfance et la jeunesse, qui comprend :
 – le service de santé de l'enfance et de la jeunesse,
 – le service dentaire scolaire,
@@ -141,28 +140,28 @@ f) la direction générale de l'office de l'enfance et de la jeunesse, qui compr
 3° la direction de la coordination des prestations déléguées et de la surveillance, qui comprend :
 – le secrétariat à la pédagogie spécialisée,
 – le service d'autorisation et de surveillance de l'accueil de jour,
-– le service d'autorisation et de surveillance des lieux de placement;
-g) la direction générale de l'office médico-pédagogique,
+– le service d'autorisation et de surveillance des lieux de placement; (7)
+i) la direction générale de l'office médico-pédagogique,
 1° qui comprend :
 – l'enseignement spécialisé,
 – la consultation médico-psychologique,
 2° dont dépend :
-– l'unité d'enseignement et de recherche;
-h) la direction générale de l'enseignement obligatoire, qui comprend :
+– l'unité d'enseignement et de recherche;(7)
+j) la direction générale de l'enseignement obligatoire, qui comprend :
 1° les 79 établissements scolaires primaires,
-2° les 20 établissements scolaires du cycle d’orientation;
-i) la direction générale de l'enseignement postobligatoire, qui comprend :
+2° les 20 établissements scolaires du cycle d’orientation; (7)
+k) la direction générale de l'enseignement secondaire II, qui comprend :
 1° les 11 établissements du collège de Genève y compris le collège pour adultes,
 2° les 3 établissements de l'école de culture générale y compris l'école de culture générale pour adultes,
-3° le service d'accueil du postobligatoire,
+3° le service d'accueil de l’enseignements secondaire II,
 4° le centre de transition professionnelle,
-5° les 7 centres de formation professionnelle;
-j) la direction générale de l'office pour l'orientation, la formation professionnelle et continue, qui comprend :
+5° les 7 centres de formation professionnelle; (7)
+l) la direction générale de l'office pour l'orientation, la formation professionnelle et continue, qui comprend :
 1° le service d'information scolaire et professionnelle,
 2° le service d'orientation scolaire et professionnelle,
 3° le service de la formation professionnelle,
 4° le service de la formation continue,
-5° le service des bourses et prêts d'études.
+5° le service des bourses et prêts d'études. (7)
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) l'Université de Genève;
 b) la Haute école spécialisée HES-SO Genève;
@@ -201,19 +200,19 @@ c) l'office cantonal de la détention, qui comprend :
 4° l'établissement fermé de La Brenaz,
 5° l'établissement fermé de Favra,
 6° l'établissement fermé de Curabilis, (2)
-7° l'établissement de Riant-Parc, (2)
+7° (6)
 8° l'établissement de Villars, (2)
 9° l'établissement ouvert Le Vallon, (2)
 10° l'établissement ouvert de Montfleury, (2)
 11° le centre éducatif de détention et d'observation de la Clairière; (2)
 d) l'office cantonal de la population et des migrations, qui comprend :
 1° le bureau de l’intégration des étrangers,
+
 2° le service Suisses,
 3° le service étrangers,
 4° le service asile et départs,
 5° le service de l’état civil;
 e) l'office cantonal de la protection de la population et des affaires militaires, qui comprend :
-
 1° le service de la protection de la population et de l’obligation de servir,
 2° le centre d’instruction feu et protection civile,
 3° le service de la sécurité incendie et technique,
@@ -313,11 +312,11 @@ g) la direction générale de la nature et du paysage, qui comprend :
 2° la direction des espaces naturels,
 3° la direction du paysage;
 h) la direction générale de l’agriculture, qui comprend :
+
 1° le service de l’espace rural,
 2° le service de la production et du développement agricoles,
 3° le service des contributions et des structures.
 2 Les organismes suivants sont placés sous la surveillance du département :
-
 a) les Transports publics genevois (TPG);
 b) la Fondation des parkings (FP);
 c) l’Office de promotion des produits agricoles de Genève (OPAGE);
@@ -412,10 +411,14 @@ Entrée en vigueur
 16.04.2014
 30.04.2014
 28.05.2014
+25.06.2014
+25.06.2014
 
 23.04.2014
 07.05.2014
 01.06.2014
+18.06.2014
+02.07.2014
 
 Modifications :
 1. n.t. : 7/1e 1°;
@@ -425,3 +428,7 @@ a. : 7/1e 5° (d. : 7/1e 6° >> 7/1e 5°)
 3. n.t. : 7/1d
 4. n. : 5/1a 9°, 5/1a 10°, 5/1f 4°; a. : 5/1g
 5. n.t. : 3/1e, 3/1f 4°, 3/2; a. : 3/1b 5°
+6. a. : 5/1c 7°
+7. n. : (d. : 4/1b-j >> 4/1d-l) 4/1b, 4/1c;
+n.t. : 4/1k;
+a. : 4/1a 2°, 4/1a 9°, 4/1a 10° (d. : 4/1a 3°‑8° >> 4/1a 2°-7°)
