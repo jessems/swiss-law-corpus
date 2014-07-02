@@ -4,8 +4,8 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Convenzione del 28 maggio 1999 per l'unificazione di alcune norme sul trasporto aereo internazionale"
 lang: "it"
-version: "2011-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20110901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20110901-it-pdf-a.pdf"
+version: "2014-07-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20140703/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20140703-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 17 dicembre 20042
 Ratificata tramite strumenti depositati dalla Svizzera il 7 luglio 2005
 Entrata in vigore per la Svizzera il 5 settembre 2005
 
-(Stato 1° settembre 2011)
+(Stato 3 luglio 2014)
 
 Gli Stati parte alla presente Convenzione,
 riconoscendo il significativo contributo che la Convenzione per l’unificazione di
@@ -1196,7 +1196,7 @@ Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
 
 0.748.411
 
-Campo d’applicazione il 1° settembre 201113
+Campo d’applicazione il 3 luglio 201413
 Stati partecipanti
 
 Ratifica
@@ -1217,6 +1217,7 @@ Bosnia e Erzegovina
 Botswana
 Brasile
 Bulgaria
+Burkina Faso
 Camerun
 Canada*
 Capo Verde
@@ -1226,6 +1227,7 @@ Cinaa
 Macao
 Cipro
 Colombia
+Congo (Brazzaville)
 Corea (Sud)
 Costa Rica
 Croazia
@@ -1237,11 +1239,7 @@ Egitto
 El Salvador
 Emirati Arabi Uniti
 Estonia
-Finlandia*
-Francia
-Gambia
-Georgia
-Germania*
+Etiopia
 
 20 ottobre
 15 ottobre
@@ -1258,6 +1256,7 @@ Germania*
 28 marzo
 19 maggio
 10 novembre
+25 giugno
 5 settembre
 19 novembre
 23 agosto
@@ -1267,6 +1266,7 @@ Germania*
 1° giugno
 20 novembre
 28 marzo
+19 dicembre
 30 ottobre
 9 giugno
 23 gennaio
@@ -1278,11 +1278,7 @@ Germania*
 7 novembre
 7 luglio
 10 aprile
-29 aprile
-29 aprile
-10 marzo
-20 dicembre
-29 aprile
+23 aprile
 
 13
 
@@ -1303,6 +1299,7 @@ Entrata in vigore
 2001 A
 2006
 2003 A
+2013
 2003
 2002
 2004 A
@@ -1312,6 +1309,7 @@ Entrata in vigore
 2005
 2002 A
 2003
+2011 A
 2007 A
 2011
 2008 A
@@ -1323,11 +1321,7 @@ Entrata in vigore
 2007 A
 2000 A
 2003
-2004
-2004
-2004 A
-2010 A
-2004
+2014 A
 
 19 dicembre
 14 dicembre
@@ -1344,6 +1338,7 @@ Entrata in vigore
 4 novembre
 18 luglio
 9 gennaio
+24 agosto
 4 novembre
 4 novembre
 22 ottobre
@@ -1353,6 +1348,7 @@ Entrata in vigore
 31 luglio
 4 novembre
 4 novembre
+17 febbraio
 29 dicembre
 8 agosto
 23 marzo
@@ -1364,11 +1360,7 @@ Entrata in vigore
 6 gennaio
 4 novembre
 4 novembre
-28 giugno
-28 giugno
-9 maggio
-18 febbraio
-28 giugno
+22 giugno
 
 2004
 2003
@@ -1385,6 +1377,7 @@ Entrata in vigore
 2003
 2006
 2004
+2013
 2003
 2003
 2004
@@ -1394,6 +1387,7 @@ Entrata in vigore
 2005
 2003
 2003
+2012
 2007
 2011
 2008
@@ -1405,15 +1399,12 @@ Entrata in vigore
 2008
 2003
 2003
-2004
-2004
-2004
-2011
-2004
+2014
 
-RU 2005 4416, 2006 3357, 2007 5431, 2008 1649, 2009 3717, 2010 63 e 2011 4321.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
+RU 2005 4395, 2006 3357, 2007 5431, 2008 1649, 2009 3717, 2010 63, 2011 4321 e 2014
+2389.
+Una versione aggiornata del campo d’applicazione è pubblicata sul Sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 21
 
@@ -1426,6 +1417,12 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Finlandia*
+Francia
+Gabon
+Gambia
+Georgia
+Germania*
 Giamaica
 Giappone*
 Giordania
@@ -1454,6 +1451,7 @@ Moldova
 Monaco
 Mongolia
 Montenegro
+Mozambico
 Namibia
 Nigeria
 Norvegia
@@ -1464,14 +1462,13 @@ Paesi Bassi*
 Pakistan
 Panama
 Paraguay
-Perù
-Polonia
-Portogallo
-Qatar*
-Regno Unito
-Romania
-Saint Vincent e Grenadine
 
+29 aprile
+29 aprile
+4 febbraio
+10 marzo
+20 dicembre
+29 aprile
 7 luglio
 20 giugno
 12 aprile
@@ -1500,6 +1497,7 @@ Saint Vincent e Grenadine
 18 agosto
 5 ottobre
 15 gennaio
+27 gennaio
 27 settembre
 10 maggio
 29 aprile
@@ -1510,18 +1508,17 @@ Saint Vincent e Grenadine
 19 dicembre
 13 settembre
 29 marzo
-11 aprile
-17 gennaio
-28 febbraio
-15 novembre
-29 aprile
-20 marzo
-29 marzo
 
 22
 
 Entrata in vigore
 
+2004
+2004
+2014
+2004 A
+2010 A
+2004
 2009
 2000 A
 2002
@@ -1550,6 +1547,7 @@ Entrata in vigore
 2004
 2004 A
 2010 A
+2014
 2001
 2002
 2004 A
@@ -1560,14 +1558,13 @@ Entrata in vigore
 2006
 2002
 2001
-2002
-2006
-2003
-2004 A
-2004
-2001
-2004 A
 
+28 giugno
+28 giugno
+5 aprile
+9 maggio
+18 febbraio
+28 giugno
 5 settembre
 4 novembre
 4 novembre
@@ -1596,6 +1593,7 @@ Entrata in vigore
 17 ottobre
 4 dicembre
 16 marzo
+27 marzo
 4 novembre
 4 novembre
 28 giugno
@@ -1606,14 +1604,13 @@ Entrata in vigore
 17 febbraio
 4 novembre
 4 novembre
-4 novembre
-18 marzo
-4 novembre
-14 gennaio
-28 giugno
-4 novembre
-28 maggio
 
+2004
+2004
+2014
+2004
+2011
+2004
 2009
 2003
 2003
@@ -1642,6 +1639,7 @@ Entrata in vigore
 2004
 2004
 2010
+2014
 2003
 2003
 2004
@@ -1652,13 +1650,6 @@ Entrata in vigore
 2007
 2003
 2003
-2003
-2006
-2003
-2005
-2004
-2003
-2004
 
 Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
 
@@ -1667,6 +1658,13 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Perù
+Polonia
+Portogallo
+Qatar*
+Regno Unito
+Romania
+Saint Vincent e Grenadine
 Seicelle
 Serbia
 Singapore*
@@ -1687,6 +1685,13 @@ Unione europea*
 Uruguay
 Vanuatu
 
+11 aprile
+17 gennaio
+28 febbraio
+15 novembre
+29 aprile
+20 marzo
+29 marzo
 13 settembre
 3 febbraio
 17 settembre
@@ -1711,6 +1716,13 @@ Vanuatu
 
 Entrata in vigore
 
+2002
+2006
+2003
+2004 A
+2004
+2001
+2004 A
 2010 A
 2010 A
 2007 A
@@ -1731,6 +1743,13 @@ Entrata in vigore
 2008
 2005 A
 
+4 novembre
+18 marzo
+4 novembre
+14 gennaio
+28 giugno
+4 novembre
+28 maggio
 12 novembre
 4 aprile
 16 novembre
@@ -1751,6 +1770,13 @@ Entrata in vigore
 4 aprile
 8 gennaio
 
+2003
+2006
+2003
+2005
+2004
+2003
+2004
 2010
 2010
 2007

@@ -4,8 +4,8 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Übereinkommen vom 28. Mai 1999 zur Vereinheitlichung bestimmter Vorschriften über die Beförderung im internationalen Luftverkehr"
 lang: "de"
-version: "2011-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20110901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20110901-de-pdf-a.pdf"
+version: "2014-07-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20140703/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20140703-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 17. Dezember 20042
 Schweizerische Ratifikationsurkunde hinterlegt am 7. Juli 2005
 Inkrafttreten für die Schweiz am 5. September 2005
 
-(Stand am 1. September 2011)
+(Stand am 3. Juli 2014)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Anerkennung des bedeutenden Beitrags, den das am 12. Oktober 19293 in Warschau unterzeichnete Abkommen zur Vereinheitlichung von Regeln über die Beförderung im internationalen Luftverkehr (im Folgenden als «Warschauer Abkommen»
@@ -1185,7 +1185,7 @@ des Protokolls von Guatemala-Stadt und der Protokolle von Montreal übermittelt.
 
 Luftfahrt
 
-Geltungsbereich am 1. September 201113
+Geltungsbereich am 3. Juli 201413
 Vertragsstaaten
 
 Ratifikation
@@ -1197,6 +1197,7 @@ Inkrafttreten
 Albanien
 Argentinien*
 Armenien
+Äthiopien
 Australien
 Bahrain
 Barbados
@@ -1207,6 +1208,7 @@ Bosnien und Herzegowina
 Botsuana
 Brasilien
 Bulgarien
+Burkina Faso
 Chile*
 Chinaa
 Macau
@@ -1221,6 +1223,7 @@ Estland
 Europäische Union*
 Finnland*
 Frankreich
+Gabun
 Gambia
 Georgien
 Griechenland
@@ -1228,10 +1231,6 @@ Indien
 Irland
 Island
 Israel
-Italien
-Jamaika
-Japan*
-Jordanien
 
 24. Februar
 2005 B
@@ -1240,6 +1239,8 @@ Jordanien
 16. Dezember 2009 B
 16. April
 2010
+23. April
+2014 B
 25. November 2008
 2. Februar
 2001 B
@@ -1258,6 +1259,8 @@ Jordanien
 19. Mai
 2006
 10. November 2003 B
+25. Juni
+2013
 19. März
 2009
 1. Juni
@@ -1284,6 +1287,8 @@ Jordanien
 2004
 29. April
 2004
+4. Februar
+2014
 10. März
 2004 B
 20. Dezember 2010 B
@@ -1297,14 +1302,6 @@ Jordanien
 2004
 19. Januar
 2011 B
-29. April
-2004
-7. Juli
-2009
-20. Juni
-2000 B
-12. April
-2002
 
 25. April
 2005
@@ -1313,6 +1310,8 @@ Jordanien
 2010
 15. Juni
 2010
+22. Juni
+2014
 24. Januar
 2009
 4. November 2003
@@ -1329,6 +1328,8 @@ Jordanien
 2006
 9. Januar
 2004
+24. August
+2013
 19. Mai
 2009
 31. Juli
@@ -1355,6 +1356,8 @@ Jordanien
 2004
 28. Juni
 2004
+5. April
+2014
 9. Mai
 2004
 18. Februar
@@ -1368,19 +1371,15 @@ Jordanien
 2004
 20. März
 2011
-28. Juni
-2004
-5. September 2009
-4. November 2003
-4. November 2003
 
 13
 
 22
 
-AS 2005 4416, 2006 3357, 2007 5431, 2008 1649, 2009 3717, 2010 63 und 2011 4321.
+AS 2005 4395, 2006 3357, 2007 5431, 2008 1649, 2009 3717, 2010 63, 2011 4321 und
+2014 2389.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 0.748.411
 
@@ -1394,12 +1393,17 @@ Beitritt (B)
 
 Inkrafttreten
 
+Italien
+Jamaika
+Japan*
+Jordanien
 Kamerun
 Kanada*
 Kap Verde
 Katar*
 Kenia
 Kolumbien
+Kongo (Brazzaville)
 Korea (Süd-)
 Kroatien
 Kuba
@@ -1420,6 +1424,7 @@ Moldau
 Monaco
 Mongolei
 Montenegro
+Mosambik
 Namibia
 Neuseeland
 Tokelau
@@ -1432,13 +1437,15 @@ Pakistan
 Panama
 Paraguay
 Peru
-Polen
-Portugal
-Rumänien
-Saudi-Arabien
-Schweden
-Schweiz
 
+29. April
+2004
+7. Juli
+2009
+20. Juni
+2000 B
+12. April
+2002
 5. September 2003
 19. November 2002
 23. August
@@ -1448,6 +1455,7 @@ Schweiz
 2002
 28. März
 2003
+19. Dezember 2011 B
 30. Oktober
 2007 B
 23. Januar
@@ -1483,6 +1491,8 @@ Schweiz
 2004 B
 15. Januar
 2010 B
+27. Januar
+2014
 27. September 2001
 18. November 2002
 18. November 2002
@@ -1502,19 +1512,12 @@ Schweiz
 2001
 11. April
 2002
-17. Januar
-2006
-28. Februar
-2003
-20. März
-2001
-15. Oktober
-2003
-29. April
-2004
-7. Juli
-2005
 
+28. Juni
+2004
+5. September 2009
+4. November 2003
+4. November 2003
 4. November 2003
 4. November 2003
 22. Oktober
@@ -1523,6 +1526,8 @@ Schweiz
 2005
 4. November 2003
 4. November 2003
+17. Februar
+2012
 29. Dezember 2007
 23. März
 2008
@@ -1556,6 +1561,8 @@ Schweiz
 4. Dezember 2004
 16. März
 2010
+27. März
+2014
 4. November 2003
 4. November 2003
 4. November 2003
@@ -1573,14 +1580,6 @@ Schweiz
 4. November 2003
 4. November 2003
 4. November 2003
-18. März
-2006
-4. November 2003
-4. November 2003
-14. Dezember 2003
-28. Juni
-2004
-5. September 2005
 23
 
 0.748.411
@@ -1594,6 +1593,12 @@ Beitritt (B)
 
 Inkrafttreten
 
+Polen
+Portugal
+Rumänien
+Saudi-Arabien
+Schweden
+Schweiz
 Serbien
 Seychellen
 Singapur*
@@ -1616,6 +1621,18 @@ Vereinigte Staaten*
 Vereinigtes Königreich
 Zypern
 
+17. Januar
+2006
+28. Februar
+2003
+20. März
+2001
+15. Oktober
+2003
+29. April
+2004
+7. Juli
+2005
 3. Februar
 2010 B
 13. September 2010 B
@@ -1650,6 +1667,14 @@ Zypern
 2004
 20. November 2002 B
 
+18. März
+2006
+4. November 2003
+4. November 2003
+14. Dezember 2003
+28. Juni
+2004
+5. September 2005
 4. April
 2010
 12. November 2010
