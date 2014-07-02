@@ -4,8 +4,8 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Convention du 28 mai 1999 pour l'unification de certaines règles relatives au transport aérien international"
 lang: "fr"
-version: "2011-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20110901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20110901-fr-pdf-a.pdf"
+version: "2014-07-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20140703/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20140703-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 17 décembre 20041
 Instrument de ratification déposé par la Suisse le 7 juillet 2005
 Entrée en vigueur pour la Suisse le 5 septembre 2005
 
-(Etat le 1er septembre 2011)
+(Etat le 3 juillet 2014)
 
 Les Etats parties à la présente Convention,
 reconnaissant l’importante contribution de la Convention pour l’unification de
@@ -105,7 +105,7 @@ s’appliquent pas au transport des envois postaux.
 
 2
 
-Unification de certaines règles relatives au transport aérien international - Conv.
+Unification de certaines règles relatives au transport aérien international. Conv.
 
 0.748.411
 
@@ -241,7 +241,7 @@ s’appliquent aussi au cas où la personne agissant au nom de l’expéditeur e
 
 4
 
-Unification de certaines règles relatives au transport aérien international - Conv.
+Unification de certaines règles relatives au transport aérien international. Conv.
 
 0.748.411
 
@@ -355,7 +355,7 @@ exacts ou suffisants.
 
 6
 
-Unification de certaines règles relatives au transport aérien international - Conv.
+Unification de certaines règles relatives au transport aérien international. Conv.
 
 0.748.411
 
@@ -482,7 +482,7 @@ Nouvelle limite de responsabilité selon la mod. du 4 nov. 2009, en vigueur depu
 Nouvelle limite de responsabilité selon la mod. du 4 nov. 2009, en vigueur depuis le
 30 déc. 2009 (RO 2010 63).
 
-Unification de certaines règles relatives au transport aérien international - Conv.
+Unification de certaines règles relatives au transport aérien international. Conv.
 
 0.748.411
 
@@ -597,7 +597,7 @@ qu’un changement se produit dans cette méthode de calcul ou dans ces résulta
 
 10
 
-Unification de certaines règles relatives au transport aérien international - Conv.
+Unification de certaines règles relatives au transport aérien international. Conv.
 
 Art. 24
 
@@ -713,7 +713,7 @@ marchandises ont été livrés en bon état et conformément au titre de transpo
 
 12
 
-Unification de certaines règles relatives au transport aérien international - Conv.
+Unification de certaines règles relatives au transport aérien international. Conv.
 
 0.748.411
 
@@ -836,7 +836,7 @@ contre toute autre personne.
 
 14
 
-Unification de certaines règles relatives au transport aérien international - Conv.
+Unification de certaines règles relatives au transport aérien international. Conv.
 
 0.748.411
 
@@ -943,7 +943,7 @@ loi de ce tribunal.
 
 16
 
-Unification de certaines règles relatives au transport aérien international - Conv.
+Unification de certaines règles relatives au transport aérien international. Conv.
 
 Art. 46
 
@@ -1055,7 +1055,7 @@ d’un instrument de ratification, d’acceptation, d’approbation ou d’adhé
 
 18
 
-Unification de certaines règles relatives au transport aérien international - Conv.
+Unification de certaines règles relatives au transport aérien international. Conv.
 
 0.748.411
 
@@ -1190,7 +1190,7 @@ En foi de quoi, les plénipotentiaires soussignés, dûment autorisés, ont sign
 
 RS 0.748.410.3, 0.748.410.4, 0.748.410.6
 
-Unification de certaines règles relatives au transport aérien international - Conv.
+Unification de certaines règles relatives au transport aérien international. Conv.
 
 0.748.411
 
@@ -1202,7 +1202,13 @@ Protocole de La Haye, à la Convention de Guadalajara, au Protocole de Guatemala
 et aux Protocoles de Montréal.
 (Suivent les signatures)
 
-Champ d’application le 1er septembre 201112
+21
+
+0.748.411
+
+Aviation
+
+Champ d’application le 3 juillet 201412
 Etats parties
 
 Ratification
@@ -1225,6 +1231,7 @@ Bosnie et Herzégovine
 Botswana
 Brésil
 Bulgarie
+Burkina Faso
 Cameroun
 Canada*
 Cap-Vert
@@ -1233,7 +1240,18 @@ Chinea
 Macao
 Chypre
 Colombie
+Congo (Brazzaville)
 Corée (Sud)
+Costa Rica
+Croatie
+Cuba
+Danemarkb
+Egypte
+El Salvador
+Emirats arabes unis
+Equateur
+Espagne*
+Estonie
 
 22 novembre
 20 octobre
@@ -1252,6 +1270,7 @@ Corée (Sud)
 28 mars
 19 mai
 10 novembre
+25 juin
 5 septembre
 19 novembre
 23 août
@@ -1260,9 +1279,22 @@ Corée (Sud)
 1er juin
 20 novembre
 28 mars
+19 décembre
 30 octobre
+9 juin
+23 janvier
+14 octobre
+29 avril
+24 février
+7 novembre
+7 juillet
+27 juin
+29 avril
+10 avril
 
 12
+
+22
 
 Entrée en vigueur
 
@@ -1283,6 +1315,7 @@ Entrée en vigueur
 2001 A
 2006
 2003 A
+2013
 2003
 2002
 2004 A
@@ -1291,7 +1324,18 @@ Entrée en vigueur
 2005
 2002 A
 2003
+2011 A
 2007 A
+2011
+2008 A
+2005
+2004
+2005 A
+2007 A
+2000 A
+2006 A
+2004
+2003
 
 21 janvier
 19 décembre
@@ -1310,6 +1354,7 @@ Entrée en vigueur
 4 novembre
 18 juillet
 9 janvier
+24 août
 4 novembre
 4 novembre
 22 octobre
@@ -1318,7 +1363,18 @@ Entrée en vigueur
 31 juillet
 4 novembre
 4 novembre
+17 février
 29 décembre
+8 août
+23 mars
+13 décembre
+28 juin
+25 avril
+6 janvier
+4 novembre
+26 août
+28 juin
+4 novembre
 
 2007
 2004
@@ -1337,6 +1393,7 @@ Entrée en vigueur
 2003
 2006
 2004
+2013
 2003
 2003
 2004
@@ -1345,36 +1402,36 @@ Entrée en vigueur
 2005
 2003
 2003
+2012
 2007
+2011
+2008
+2005
+2004
+2005
+2008
+2003
+2006
+2004
+2003
 
-RO 2005 4415, 2006 3357, 2007 5431, 2008 1649, 2009 3717, 2010 63 et 2011 4321.
+RO 2005 4415, 2006 3357, 2007 5431, 2008 1649, 2009 3717, 2010 63, 2011 4321,
+2014 2389.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-21
-
-0.748.411
-
-Aviation
+Unification de certaines règles relatives au transport aérien international. Conv.
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Costa Rica
-Croatie
-Cuba
-Danemarkb
-Egypte
-El Salvador
-Emirats arabes unis
-Equateur
-Espagne*
-Estonie
 Etats-Unis*
+Ethiopie
 Finlande*
 France
+Gabon
 Gambie
 Géorgie
 Grèce
@@ -1406,21 +1463,21 @@ Moldova
 Monaco
 Mongolie
 Monténégro
+Mozambique
 Namibie
+Nigéria
+Norvège
+Nouvelle-Zélande
+Tokelau
+Oman
+Pakistan
+Panama
 
-9 juin
-23 janvier
-14 octobre
-29 avril
-24 février
-7 novembre
-7 juillet
-27 juin
-29 avril
-10 avril
 5 septembre
+23 avril
 29 avril
 29 avril
+4 février
 10 mars
 20 décembre
 22 juillet
@@ -1452,25 +1509,25 @@ Namibie
 18 août
 5 octobre
 15 janvier
+27 janvier
 27 septembre
+10 mai
+29 avril
+18 novembre
+18 novembre
+28 mai
+19 décembre
+13 septembre
 
-22
+0.748.411
 
 Entrée en vigueur
 
-2011
-2008 A
-2005
-2004
-2005 A
-2007 A
-2000 A
-2006 A
-2004
 2003
-2003
+2014 A
 2004
 2004
+2014
 2004 A
 2010 A
 2002
@@ -1502,21 +1559,21 @@ Entrée en vigueur
 2004
 2004 A
 2010 A
+2014
 2001
+2002
+2004 A
+2002
+2002
+2007 A
+2006
+2002
 
-8 août
-23 mars
-13 décembre
-28 juin
-25 avril
-6 janvier
 4 novembre
-26 août
-28 juin
-4 novembre
-4 novembre
+22 juin
 28 juin
 28 juin
+5 avril
 9 mai
 18 février
 4 novembre
@@ -1548,21 +1605,21 @@ Entrée en vigueur
 17 octobre
 4 décembre
 16 mars
+27 mars
+4 novembre
+4 novembre
+28 juin
+4 novembre
+4 novembre
+27 juillet
+17 février
 4 novembre
 
-2011
-2008
-2005
-2004
-2005
-2008
 2003
-2006
-2004
-2003
-2003
+2014
 2004
 2004
+2014
 2004
 2011
 2003
@@ -1594,22 +1651,26 @@ Entrée en vigueur
 2004
 2004
 2010
+2014
 2003
+2003
+2004
+2003
+2003
+2007
+2007
+2003
+23
 
-Unification de certaines règles relatives au transport aérien international - Conv.
+0.748.411
+
+Aviation
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Nigéria
-Norvège
-Nouvelle-Zélande
-Tokelau
-Oman
-Pakistan
-Panama
 Paraguay
 Pays-Bas*
 Pérou
@@ -1637,13 +1698,6 @@ Union européenne*
 Uruguay
 Vanuatu
 
-10 mai
-29 avril
-18 novembre
-18 novembre
-28 mai
-19 décembre
-13 septembre
 29 mars
 29 avril
 11 avril
@@ -1676,17 +1730,10 @@ Vanuatu
 a
 b
 
-0.748.411
+24
 
 Entrée en vigueur
 
-2002
-2004 A
-2002
-2002
-2007 A
-2006
-2002
 2001
 2004
 2002
@@ -1717,13 +1764,6 @@ Entrée en vigueur
 4 novembre
 28 juin
 4 novembre
-4 novembre
-27 juillet
-17 février
-4 novembre
-4 novembre
-28 juin
-4 novembre
 18 mars
 4 novembre
 14 janvier
@@ -1748,13 +1788,6 @@ Entrée en vigueur
 4 avril
 8 janvier
 
-2003
-2004
-2003
-2003
-2007
-2007
-2003
 2003
 2004
 2003
@@ -1783,16 +1816,9 @@ Entrée en vigueur
 2006
 
 Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront
-être consultés à l’adresse du site Internet de l’Organisation de l’aviation civile internationale (OACI): www2.icao.int ou obtenus à la Direction du droit international public
-(DDIP), Section des traités internationaux, 3003 Berne.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être
+consultés à l’adresse du site Internet de l’Organisation de l’aviation civile internationale
+(OACI): www.icao.int ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
 La convention ne s’applique pas à la Région administrative spéciale (RAS) Hong Kong.
 La convention ne s’applique pas aux Iles Féroé.
-
-23
-
-0.748.411
-
-24
-
-Aviation
