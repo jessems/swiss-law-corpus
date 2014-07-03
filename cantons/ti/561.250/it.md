@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "561.250"
 title: "Decreto esecutivo concernente le tasse per prestazioni della polizia cantonale"
 lang: "it"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/111716/it"
+version: "2014-07-04"
+source: "https://www.lexfind.ch/tolv/111719/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20761"
 format: "pdf"
 ---
@@ -18,9 +18,10 @@ DELLA REPUBBLICA E CANTONE TICINO
 visti l’art. 10 della legge sulla polizia del 12 dicembre 1989 e l’art. 4 del regolamento sulla polizia
 del 6 marzo 1990;
 decreta:
-1Le tasse che la polizia cantonale è tenuta ad applicare per le sue prestazioni sono
+1Le tasse che la polizia cantonale applica per le sue prestazioni sono stabilite come
 Art. 1
-stabilite come segue:
+1
+segue:
 a) Costi del personale, dei veicoli e del materiale
 – di un agente o funzionario per un’ora
 fr. 100.–
@@ -84,10 +85,9 @@ manifestazioni private, sportive, commerciali o altro
 – tassa base
 fr. 60.–
 – costi del personale, dei veicoli e del materiale
-come alla lett. a)
-Intervento di polizia per accompagnamento di
-
 1
+
+Frase modificata dal DE 1.7.2014; in vigore dal 4.7.2014 - BU 2014, 336.
 
 d)
 
@@ -97,6 +97,8 @@ f)
 
 g)
 
+come alla lett. a)
+Intervento di polizia per accompagnamento di
 minori, in stato alterato, al domicilio.
 Altri interventi di polizia straordinari e ingiustificati
 possono essere fatturati secondo gli stessi criteri
@@ -185,11 +187,15 @@ fr. 20.–
 fr. 30.–
 leggenda
 /20.–
+
+h)
+
+i)
+
+k)
+
 - per formati straordinari: supplemento secondo le
 maggiori
-
-2
-
 spese effettive
 – diapositive a colori, per copia
 fr.
@@ -216,7 +222,7 @@ fr. 50.–
 Diversi
 – rilegatura fascicolo
 fr. 20.–
-h) Prestazioni varie
+Prestazioni varie
 Assistenza procedure esecutive
 – sequestro targhe e licenza di circolazione di
 veicoli a motore ordinate da autorità
@@ -233,7 +239,7 @@ Ricerche d’archivio e ricerche statistiche
 fr. 30.–
 – supplemento per costi del personale come alla lett
 a)
-i) Gestione reperti
+Gestione reperti
 Deposito nei magazzini del Servizio reperti
 – spese di deposito degli oggetti
 - collo fino a 0.25 mc
@@ -276,6 +282,26 @@ Costo rimborso
 Costi effettivi
 – costi di trasporto
 Costi effettivi
+prestazioni varie dipendenti da libero impegno contrattuale
+Prestazioni di selezione
+– organizzazione e gestione delle procedure di
+Costi effettivi
+selezione
+Prestazioni di formazione
+
+– organizzazione e gestione della formazione per
+Costi effettivi
+aspiranti agenti di polizia, assistenti e ausiliari di
+polizia
+– organizzazione e gestione di corsi di
+Costi effettivi
+perfezionamento e specializzazione per agenti di
+polizia
+– organizzazione e gestione di ogni altro corso a
+Costi effettivi
+favore di terzi, o per partecipazione, da parte di
+2
+terzi, a corsi organizzati dalla polizia
 2Le prestazioni previste al cpv. 1 sono assoggettate all’Imposta sul valore aggiunto (IVA)
 conformemente alla legge sull’IVA del 12 giugno 2009.
 1Il conteggio delle tasse dovute è allestito dalla polizia cantonale conformemente all’art.
@@ -283,11 +309,9 @@ Art. 2
 5 cpv. 1 del regolamento sulla polizia.
 2Gli importi elencati all’art. 1 cpv. 1 lett. b) – i) sono da intendersi come forfettari. Si procede ad un
 adeguamento secondo l’art. 1 cpv. 1 lett. a) di questo decreto soltanto nei casi per i quali è fatta
-
-3
-
 esplicita menzione, oppure nei casi che comportano un particolare dispendio di lavoro e/o
 materiale.
+
 Art. 3
 Le tasse e spese per prestazioni della polizia cantonale, nell’ambito di procedure dirette
 da altri servizi dello Stato, sono di regola conteggiate e riscosse nelle procedure applicate da
@@ -302,4 +326,6 @@ esecutivi ed entra in vigore con effetto al 1° gennaio 2012.
 
 Pubblicato nel BU 2011, 607.
 
-4
+2
+
+Lett. introdotta dal DE 1.7.2014; in vigore dal 4.7.2014 - BU 2014, 336.
