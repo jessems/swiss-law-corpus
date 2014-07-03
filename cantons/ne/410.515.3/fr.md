@@ -1,30 +1,30 @@
 ---
 jurisdiction: "NE"
 number: "410.515.3"
-title: "Arrêté concernant le programme d'aide socio - pédagogique aux élèves en difficulté des années 9 et 10 de la scolarité obligatoire (ASPEDI)"
+title: "Arrêté concernant le programme d'aide socio-pédagogique à l'élève en difficulté des années 9 et 10 de la scolarité obligatoire"
 lang: "fr"
-version: "2013-09-18"
-source: "https://www.lexfind.ch/tolv/63970/fr"
+version: "2014-07-04"
+source: "https://www.lexfind.ch/tolv/63973/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12226"
 format: "pdf"
 ---
 
 410.515.3
-18
-septembre
-2013
+2
+juillet
+2014
 
 Arrêté
-concernant le programme d'aide socio-pédagogique aux
-élèves en difficulté des années 9 et 10 de la scolarité
+concernant le programme d'aide socio-pédagogique à
+l'élève en difficulté des années 9 et 10 de la scolarité
 obligatoire (ASPEDI)
+
+Etat au
+4 juillet 2014
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation scolaire (LOS), du 28 mars 19841);
 vu la loi concernant les autorités scolaires (LAS), du 18 octobre 19832);
-vu le règlement concernant les conditions d'admission, d'orientation, de
-promotion et de passage dans les années 8 à 11 de la scolarité, du 9 février
-20013);
 sur la proposition de la conseillère d'Etat, cheffe du Département de
 l'éducation et de la famille,
 arrête:
@@ -33,8 +33,8 @@ TITRE PREMIER
 Principes généraux
 Objet
 
-Article premier 1Le présent arrêté régit le programme d'aide sociopédagogique aux élèves en difficulté (ci-après: le programme ASPEDI) visant
-à réduire les cas de non-promotion.
+Article premier 1Le présent arrêté régit le programme d'aide sociopédagogique à l'élève en difficulté (ci-après: le programme ASPEDI) visant à
+réduire les cas de non-promotion.
 2
 
 Il permet de déroger aux conditions de promotion fixées dans la législation
@@ -46,40 +46,50 @@ Art. 2 Le programme ASPEDI est applicable au système des filières et
 s'applique aux sections de maturités, moderne et préprofessionnelle des
 années 9 et 10 de la scolarité obligatoire.
 
-But du
-programme
+But du programme Art. 3
 
-Art. 3 1Le programme ASPEDI a pour but de permettre aux élèves nonpromus en fin d'année scolaire pour un seul des critères de promotion de
-remédier à cet échec.
+1
+
+Le programme ASPEDI a pour but de permettre à l'élève non-promu
+en fin d'année scolaire pour un seul des critères de promotion de remédier à
+cet échec.
 2
 
-Il offre la possibilité aux élèves concernés d'obtenir leur promotion, au terme
-du premier semestre de l'année scolaire qui suit, après une période de soutien
-intensif et de suivi scolaire.
-Compétences
+Il lui offre la possibilité d'obtenir sa promotion au terme du premier semestre
+de l'année scolaire qui suit.
+Mesures prévues
+dans le cadre du
+programme
 
-Art. 4 Il appartient à la direction de l'école d'organiser et d'administrer les
-cours de soutien intensif et le suivi scolaire qui sont proposés dans le cadre du
-programme ASPEDI selon les modalités définies par le service de
-l’enseignement obligatoire.
+Art. 4 Le programme ASPEDI permet à l’élève concerné de bénéficier des
+mesures suivantes durant le 1er semestre de l’année scolaire qui suit sa
+promotion par dérogation:
+- des cours de soutien pédagogique;
+- un programme de révision;
+- et des cours de suivi scolaire.
 
 o
 
-FO 2013 N 38
+FO 2014 N 27
 1)
 RSN 410.10
 2)
 RSN 410.23
-3)
-RSN 410.515.1
 
 1
 
 410.515.3
+Compétences
+
+Art. 5 Il appartient à la direction de l'école d'organiser et d'administrer les
+cours de soutien, de révision et le suivi scolaire qui sont proposés dans le
+cadre du programme ASPEDI selon les modalités définies par le service de
+l’enseignement obligatoire.
+
 Organisation des
 cours
 
-Art. 5 1Les cours de soutien intensif et de suivi scolaire du programme
+Art. 6 1Les cours de soutien, de révision et de suivi scolaire du programme
 ASPEDI se déroulent en dehors de l'horaire scolaire ordinaire.
 2Ces
 
@@ -90,12 +100,13 @@ corps enseignant
 et répartition des
 coûts
 
-Art. 6 1Les périodes consacrées au programme ASPEDI sont rémunérées
+Art. 7 1Les périodes consacrées au programme ASPEDI sont rémunérées
 selon les tarifs en vigueur dans la scolarité obligatoire.
 2
 
 Les coûts y relatifs sont répartis entre l'Etat et les communes selon la clef de
-répartition en vigueur.
+répartition définie dans la loi sur l’organisation scolaire (LOS), du 28 mars
+1984.
 
 TITRE 2
 Mise en œuvre
@@ -103,68 +114,52 @@ Conditions
 d'admission dans
 le programme
 
-Art. 7 1Seuls les élèves dont la non-promotion est due à un seul des critères
-de promotion peuvent accéder au programme ASPEDI; les élèves qui
-échouent pour deux critères, voire davantage, ainsi que ceux qui refont l'année
-en sont exclus.
-2La participation des élèves est volontaire et se concrétise par un formulaire
+Art. 8 1Seul l'élève dont la non-promotion est due à un seul des critères de
+promotion peut accéder au programme ASPEDI; l'élève qui échoue pour deux
+critères, voire davantage, ainsi que celui qui refait l'année en est exclu.
+2La
 
-d'inscription signé par le détenteur de l'autorité parentale.
+participation de l'élève est volontaire et se concrétise par un formulaire
+d'inscription signé par le ou les détenteur-s de l'autorité parentale.
 Promotion
 provisoire
 
-Art. 8 Les élèves qui s'inscrivent au programme ASPEDI sont provisoirement
-promus dans l'année de scolarité qui suit.
-
-Travail de révision
-durant les
-vacances d'été
-
-Art. 9 Durant les vacances précédant le début de l'année scolaire, un travail
-de révision en lien notamment avec les ressources disponibles sur le réseau
-pédagogique neuchâtelois est demandé aux élèves inscrits.
+Art. 9 L'élève qui s'inscrit au programme ASPEDI est provisoirement promu
+dans l'année de scolarité qui suit.
 
 Promotion et non
 promotion
 
-Art. 10 1Si au terme du premier semestre les élèves répondent aux exigences
-fixées pour leur année et leur section, ils sont déclarés définitivement promus
-et poursuivent leur scolarité dans l'année fréquentée.
+Art. 10 1Au terme du premier semestre, si l’élève a suivi les mesures prévues
+dans le cadre du programme ASPEDI et qu’il répond aux exigences fixées
+pour son année et sa section, il est déclaré définitivement promu et poursuit sa
+scolarité dans l'année fréquentée.
 2
 
-En revanche, si au terme du premier semestre, les élèves ne répondent pas
-aux conditions de promotion fixées pour leur année et leur section, la nonpromotion est validée et les élèves continuent leur scolarité dans l'année
-scolaire inférieure ou dans une autre section. Les dispositions concernant le
-retard scolaire sont réservées.
+En revanche, si au terme du premier semestre, l’élève ne répond pas aux
+conditions de promotion fixées à l’alinéa 1, la non-promotion est validée et
+l’élève continue sa scolarité dans l'année scolaire inférieure ou dans une autre
+section. Les dispositions concernant le retard scolaire sont réservées.
 3La direction de l'école statue sur la base de l'évaluation de fin de semestre et
 
-confirme par écrit aux détenteurs de l'autorité parentale la décision de
-promotion ou de non-promotion.
+informe par écrit les parents de la décision de promotion ou de non-promotion.
 
 TITRE 3
 Dispositions finales
 Fin du programme
 
-Art. 11 1Le programme ASPEDI prend fin, dans les années de scolarité
+2
+
+Art. 11 Le programme ASPEDI prend fin, dans les années de scolarité
 concernées, au fur et à mesure de l'introduction de la rénovation du cycle 3 et
 de la mise en place des niveaux qui l'accompagnent.
-2
-
-En vertu de l'alinéa premier, le présent arrêté cesse, en principe, de produire
-ses effets à la rentrée d'août 2015 pour la 9e année et à la rentrée d'août 2016
-pour la 10e année.
-2
 
 410.515.3
-Abrogations
+Abrogation
 
-Art. 12 L'arrêté concernant un projet pilote permettant de remédier à une
-non-promotion au niveau secondaire 1, du 28 octobre 20094), l'arrêté
-concernant une généralisation au niveau cantonal du projet pilote de remédier
-à une non-promotion au niveau secondaire 1, du 6 avril 20115) et l’arrêté
-concernant une troisième année d'expérimentation généralisée au niveau
-cantonal du projet pilote ASPEDI permettant de remédier à une non-promotion
-au niveau des années 9 et 10, du 22 août 20126) sont abrogés.
+Art. 12 L'arrêté concernant le programme d'aide socio-pédagogique aux
+élèves en difficulté des années 9 et 10 de la scolarité obligatoire (ASPEDI), du
+18 septembre 20133), est abrogé.
 
 Publication et
 entrée en vigueur
@@ -173,12 +168,8 @@ Art. 13 1Le présent arrêté fera l'objet d'une publication dans la Feuille
 officielle et sera inséré au Recueil systématique de la législation neuchâteloise.
 2Il entre en vigueur à la date de sa publication dans la feuille officielle.
 
-4)
-5)
-6)
+3)
 
-FO 2009 N° 43
-FO 2011 N° 14
-FO 2012 N° 34
+FO 2013 N° 38
 
 3
