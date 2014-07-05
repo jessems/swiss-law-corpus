@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "122.200"
 title: "Gesetz über das Aufenthaltswesen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/122.200/versions/2361/show_as_json"
+version: "2014-07-06"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/122.200/versions/3001/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3820"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über das Aufenthaltswesen
 
 (Aufenthaltsgesetz)
 
-Vom 16. September 1998 (Stand 1. Januar 2013)
+Vom 16. September 1998 (Stand 6. Juli 2014)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -262,7 +262,7 @@ beschliesst:
 
 <sup>1</sup> Die Herausgabe von Personendaten durch die Einwohnerkontrollbehörde richtet sich nach den Vorschriften des Informations- und Datenschutzgesetzes. \*
 
-<sup>2</sup> Die Einwohnerkontrollbehörde ist befugt, die nötigen Datenangaben zur Herausgabe des Basler Adressbuches sowie zur Erstellung der Bevölkerungsstatistik zu machen. \*
+<sup>2</sup> Die Einwohnerkontrollbehörde ist befugt, die nötigen Datenangaben zur Herausgabe des Basler Adressbuches sowie zur Erstellung der Bevölkerungsstatistik zu machen.[ \*
 
 <sup>3</sup> Sie tauscht die Daten bei Zu- und Wegzügen sowie beim Wohnungswechsel innerhalb einer Liegenschaft von Einwohnerinnen und Einwohnern mit den registerführenden Stellen anderer Gemeinden, Kantone und beim Bund gemäss den Vorgaben des Bundes in elektronischer Form aus. \*
 
@@ -273,6 +273,21 @@ beschliesst:
 <sup>6</sup> Die Einwohnerkontrolle kann Privaten, nach bestimmten Kriterien geordnet, Familiennamen, Vornamen, Geburtsdatum und Adresse bekannt geben von Personen, die in der Gemeinde wohnen, wenn die Daten ausschliesslich für schützenswerte ideelle Zwecke verwendet werden. Zulässige Kriterien sind Alter, Geschlecht, Adresse, Stimmberechtigung und Zuzug. \*
 
 <sup>7</sup> Die Bekanntgabe von Personendaten an Private steht unter dem Vorbehalt des Rechts auf Sperrung nach dem Informations- und Datenschutzgesetz. \*
+
+###### § 30a \* Datenbekanntgabe für Forschungs- und Präventionsprojekte und Umfragen
+
+<sup>1</sup> Die Einwohnerkontrolle kann die zur Kontaktaufnahme für ein bestimmtes Forschungs- oder Präventionsprojekt notwendigen Adressdaten ausgewählter Einwohnerinnen und Einwohner bekannt geben an:
+
+- a) öffentliche und private Stellen und Organisationen, die vom Bund, vom Kanton oder einer Gemeinde mit der Durchführung eines bestimmten Forschungs- oder Präventionsprojektes beauftragt worden sind oder
+- b) öffentlich-rechtliche Forschungseinrichtungen für ihre Forschungsprojekte.
+
+<sup>2</sup> Die Empfängerin oder der Empfänger hat sich vor der Datenbekanntgabe zu verpflichten,
+
+- a) die Adressdaten ausschliesslich zur Kontaktaufnahme für das bestimmte Forschungsprojekt beziehungsweise für die bestimmte Präventionsmassnahme zu verwenden;
+- b) die Adressdaten nicht an Dritte weiterzugeben und
+- c) für die Informationssicherheit zu sorgen.
+
+<sup>3</sup> Die Einwohnerkontrolle kann öffentlichen Organen im Sinne von § 3 Abs. 1 des Gesetzes über die Information und den Datenschutz (Informations- und Datenschutzgesetz, IDG) vom 9. Juni 2010 die für die Durchführung von Umfragen im Rahmen ihrer gesetzlichen Aufgaben notwendigen Adressdaten ausgewählter Einwohnerinnen und Einwohner bekannt geben.
 
 ###### § 31 Rechtsmittel
 
@@ -322,6 +337,7 @@ KB 19.09.1998
 | 09.06.2010 | 01.01.2012 | § 30 Abs. 1 | geändert | - |
 | 09.06.2010 | 01.01.2012 | § 30 Abs. 7 | geändert | - |
 | 12.09.2012 | 01.01.2013 | § 9 Abs. 3 | geändert | - |
+| 21.05.2014 | 06.07.2014 | § 30a | eingefügt | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -357,6 +373,7 @@ KB 19.09.1998
 | § 30 Abs. 5 | 14.04.2010 | 30.05.2010 | geändert | - |
 | § 30 Abs. 6 | 14.04.2010 | 30.05.2010 | geändert | - |
 | § 30 Abs. 7 | 09.06.2010 | 01.01.2012 | geändert | - |
+| § 30a | 21.05.2014 | 06.07.2014 | eingefügt | - |
 
 [^1]: Die Bundesverfassung von 1874 ist aufgehoben. Massgebend ist jetzt die Bundesverfassung vom 18. 4. 1999, Art. 24 (SR 101).
 [^2]: SR 142.20.
