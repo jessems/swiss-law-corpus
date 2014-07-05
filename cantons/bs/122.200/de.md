@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "122.200"
 title: "Gesetz über das Aufenthaltswesen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/16472/de"
+version: "2014-07-06"
+source: "https://www.lexfind.ch/tolv/16474/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3820"
 format: "pdf"
 ---
@@ -14,12 +14,12 @@ Aufenthaltsgesetz
 122.200
 
 Gesetz über das Aufenthaltswesen (Aufenthaltsgesetz)
-Vom 16. September 1998 (Stand 1. Januar 2013)
+Vom 16. September 1998 (Stand 6. Juli 2014)
 Der Grosse Rat des Kantons Basel-Stadt,
 gestützt auf Art. 45 der Schweizerischen Bundesverfassung vom 29.
 Juni 1874 1) und Art. 25 Abs. 3 des Bundesgesetzes über Aufenthalt
-und Niederlassung der Ausländer vom 26. März 1931 2), auf Antrag
-des Regierungsrates,
+und Niederlassung der Ausländer vom 26. März 1931 2), auf Antrag des
+Regierungsrates,
 beschliesst:
 
 I. Allgemeine Bestimmungen
@@ -52,8 +52,7 @@ eingetragen sind, ist ausschliesslich die Einwohnerkontrollbehörde
 Basel-Stadt zuständig.
 3
 Die kantonale Migrationsbehörde ist die im Sinne von Art. 88 Abs. 1
-der Verordnung des Bundes über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE) für den Vollzug des Bundesgesetzes über die
-Ausländerinnen und Ausländer (AuG) sowie deren Ausführungsbestimmungen zuständige Behörde.
+der Verordnung des Bundes über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE) für den Vollzug des Bundesgesetzes über die Ausländerinnen und Ausländer (AuG) sowie deren Ausführungsbestimmungen zuständige Behörde.
 4
 Der Regierungsrat regelt die Zuständigkeiten in einer Verordnung.
 1
@@ -113,8 +112,8 @@ Wer sich vorübergehend ausserhalb der Niederlassungsgemeinde
 aufhalten will, hat Anspruch auf einen Heimatausweis. Mit dem Heimatausweis bestätigt diese Gemeinde das bei ihr geregelte Niederlassungsverhältnis.
 2
 Der Heimatausweis wird durch die Einwohnerkontrollbehörde der
-zuständigen Wohngemeinde ausgestellt; er ist in der Regel auf ein
-Jahr befristet.
+zuständigen Wohngemeinde ausgestellt; er ist in der Regel auf ein Jahr
+befristet.
 1
 
 § 3 Abs. 3 in der Fassung des GRB vom 14. 4. 2010 (wirksam seit 30. 5. 2010;
@@ -139,7 +138,8 @@ II. Anmeldepflicht für Schweizerinnen und Schweizer
 
 Niederlassung
 
-Wer den Mittelpunkt seiner Lebensbeziehungen in eine neue Gemeinde verlegt und beabsichtigt, für länger als drei Monate dort zu
+Wer den Mittelpunkt seiner Lebensbeziehungen in eine neue
+Gemeinde verlegt und beabsichtigt, für länger als drei Monate dort zu
 verbleiben, hat sich bei der betreffenden Gemeinde zur Niederlassung
 anzumelden.
 1
@@ -165,11 +165,10 @@ Anmeldung
 Wer zwecks Niederlassung oder Aufenthalt in eine Gemeinde zuzieht, hat sich innerhalb von 14 Tagen bei der zuständigen Behörde
 anzumelden.
 2
-Die Anmeldung kann persönlich, schriftlich oder in begründeten
-Fällen durch eine bevollmächtigte Drittperson erfolgen. Die Meldepflichtigen können zu Abklärungen oder zur weiteren Auskunftserteilung persönlich vorgeladen werden. Vorbehalten bleiben strengere
-Bestimmungen über die Anmeldung von Drittstaatsangehörigen im
-Sinne der Schengener Assoziierungsabkommen und der Übernahme
-der Weiterentwicklungen des Schengen-Besitzstandes. 8)
+Die Anmeldung kann persönlich, schriftlich oder in begründeten Fällen durch eine bevollmächtigte Drittperson erfolgen. Die Meldepflichtigen können zu Abklärungen oder zur weiteren Auskunftserteilung
+persönlich vorgeladen werden. Vorbehalten bleiben strengere Bestimmungen über die Anmeldung von Drittstaatsangehörigen im Sinne
+der Schengener Assoziierungsabkommen und der Übernahme der
+Weiterentwicklungen des Schengen-Besitzstandes. 8)
 3
 Für die rechtzeitige Anmeldung Minderjähriger oder Personen unter
 umfassender Beistandschaft sind die gesetzlichen Vertreterinnen und
@@ -193,7 +192,8 @@ Geschäftsnr. 09.0298).
 § 9 Abs. 2 in der Fassung des GRB vom 14. 4. 2010 (wirksam seit 30. 5. 2010;
 Geschäftsnr. 09.0298).
 9)
-§ 9 Abs. 3 in der Fassung von § 27 Abs. 2 lit. b des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400; Ge schäftsnr. 11.8011).
+§ 9 Abs. 3 in der Fassung von § 27 Abs. 2 lit. b des Kindes- und Er wachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG
+212.400; Geschäftsnr. 11.8011).
 10)
 § 10 in der Fassung des GRB vom 14. 4. 2010 (wirksam seit 30. 5. 2010;
 Geschäftsnr. 09.0298).
@@ -256,8 +256,8 @@ Familienregister neue Schriften bei der zuständigen Behörde zu hinterlegen.
 Mitteilungspflicht Dritter
 
 Wer einer anmeldepflichtigen Person entgeltlich Unterkunft
-gewährt, insbesondere eine Wohnung oder ein Geschäftslokal vermietet, hat der Einwohnerkontrollbehörde innerhalb von 14 Tagen
-nach Eintritt der Anmelde-bzw. Abmeldepflicht über Zu- und Wegzug sowie Wohnungswechsel Mitteilung zu machen.
+gewährt, insbesondere eine Wohnung oder ein Geschäftslokal vermietet, hat der Einwohnerkontrollbehörde innerhalb von 14 Tagen nach
+Eintritt der Anmelde-bzw. Abmeldepflicht über Zu- und Wegzug sowie Wohnungswechsel Mitteilung zu machen.
 2
 Die Mitteilungspflicht ersetzt die Pflicht zur Anmeldung gemäss § 9
 nicht.
@@ -278,8 +278,10 @@ Aufenthaltsgesetz
 
 122.200
 
-Wird der Anmeldepflicht nach § 9 nicht nachgekommen, haben Arbeitgeberinnen und Arbeitgeber der Einwohnerkontrollbehörde auf
-Anfrage über die bei ihnen beschäftigten Personen unentgeltlich entsprechende Auskunft zu erteilen.
+Wird der Anmeldepflicht nach § 9 nicht nachgekommen, haben
+Arbeitgeberinnen und Arbeitgeber der Einwohnerkontrollbehörde
+auf Anfrage über die bei ihnen beschäftigten Personen unentgeltlich
+entsprechende Auskunft zu erteilen.
 4
 Die Industriellen Werke Basel und andere registerführende Stellen
 sowie Vermieterinnen oder Vermieter, Liegenschaftsverwaltungen
@@ -288,8 +290,10 @@ zur Bestimmung und Nachführung der Wohnungsnummer einer Person erforderlich sin
 3
 
 § 15a. 13)
-Kollektivhaushalte gemäss Art. 2 lit. a der Registerharmonisierungsverordnung (RHV) melden der Einwohnerkontrollbehörde BaselStadt mit Stichtag 31. Dezember eines jeden Jahres jeweils bis 15. Januar des Folgejahres alle Bewohnerinnen und Bewohner, die sich am
-Stichtag seit mindestens drei Monaten in ihrem Kollektivhaushalt aufhalten.
+Kollektivhaushalte gemäss Art. 2 lit. a der Registerharmonisierungsverordnung (RHV) melden der Einwohnerkontrollbehörde Basel-Stadt mit Stichtag 31. Dezember eines jeden Jahres jeweils bis 15.
+Januar des Folgejahres alle Bewohnerinnen und Bewohner, die sich
+am Stichtag seit mindestens drei Monaten in ihrem Kollektivhaushalt
+aufhalten.
 2
 Die von Kollektivhaushalten zu meldenden Bewohnerdaten werden
 in einem separaten Register geführt und umfassen die folgenden Angaben:
@@ -339,9 +343,8 @@ Wohngemeinde besitzen.
 Schweizerinnen und Schweizer, die sich zum Aufenthalt angemeldet
 haben, erhalten einen Aufenthaltsausweis.
 3
-Jeder mündigen Person wird ein eigener Ausweis ausgestellt. Ausweise für Inhaberinnen und Inhaber elterlicher Sorge 14) gelten auch
-für die mit ihnen im gemeinsamen Haushalt lebenden Kinder, welche
-dieser elterlichen Sorge 15) unterstehen.
+Jeder mündigen Person wird ein eigener Ausweis ausgestellt. Ausweise für Inhaberinnen und Inhaber elterlicher Sorge 14) gelten auch für
+die mit ihnen im gemeinsamen Haushalt lebenden Kinder, welche dieser elterlichen Sorge 15) unterstehen.
 1
 
 § 18.
@@ -380,16 +383,15 @@ Das Niederlassungs- und Aufenthaltsverhältnis erlischt nach erfolgter Abmeldung
 Streichung von Amtes wegen
 
 Hier angemeldete Personen, die ohne Abmeldung aus dem Kanton
-wegziehen, werden auf den Zeitpunkt ihres tatsächlichen Wegzugs
-aus der Kontrolle gestrichen. Ist dieser Zeitpunkt nicht feststellbar, so
-erfolgt die Abmeldung auf den mutmasslichen Zeitpunkt ihres Wegzugs.
+wegziehen, werden auf den Zeitpunkt ihres tatsächlichen Wegzugs aus
+der Kontrolle gestrichen. Ist dieser Zeitpunkt nicht feststellbar, so erfolgt die Abmeldung auf den mutmasslichen Zeitpunkt ihres Wegzugs.
 1
 
 § 17 Abs. 3: Begriff «elterliche Gewalt» ersetzt durch «elterliche Sorge» anlässlich der Änderung des ZGB vom 26. 6. 1998 (neues Scheidungsrecht).
 § 17 Abs. 3: Begriff «elterliche Gewalt» ersetzt durch «elterliche Sorge» anlässlich der Änderung des ZGB vom 26. 6. 1998 (neues Scheidungsrecht).
 16)
-§ 19 Abs. 2 aufgehoben durch GRB vom 14. 4. 2010 (wirksam seit 30. 5.
-2010; Geschäftsnr. 09.0298).
+§ 19 Abs. 2 aufgehoben durch GRB vom 14. 4. 2010 (wirksam seit 30. 5. 2010;
+Geschäftsnr. 09.0298).
 17)
 § 21 in der Fassung des GRB vom 14. 4. 2010 (wirksam seit 30. 5. 2010;
 Geschäftsnr. 09.0298).
@@ -421,8 +423,7 @@ Betriebsstätten bei der Einwohnerkontrollbehörde Basel-Stadt anzumelden. § 10
 2
 Die Frist zur Anmeldung beträgt ab Betriebsaufnahme 14 Tage.
 3
-Bei Aufgabe der Tätigkeit hat eine Abmeldung innert 14 Tagen zu
-erfolgen.
+Bei Aufgabe der Tätigkeit hat eine Abmeldung innert 14 Tagen zu erfolgen.
 1
 
 IV. Ergänzende Bestimmungen zum Bundesgesetz über
@@ -438,7 +439,8 @@ Personen, die sich auf das Abkommen zwischen der Schweizerischen
 Eidgenossenschaft einerseits und der Europäischen Gemeinschaft
 und ihren Mitgliedstaaten andererseits über die Freizügigkeit berufen
 können, werden bezüglich der einwohnerrechtlichen Meldepflichten
-den Inländern gleichgestellt. Vorbehalten bleiben Übergangsbestimmungen für Staatsangehörige von neu der Europäischen Gemeinschaft beigetretenen Mitgliedstaaten.
+den Inländern gleichgestellt. Vorbehalten bleiben Übergangsbestimmungen für Staatsangehörige von neu der Europäischen
+Gemeinschaft beigetretenen Mitgliedstaaten.
 1
 
 § 24. 22)
@@ -452,8 +454,8 @@ Personen richtet sich nach den Vorschriften der Verordnung des Bundes über Zula
 Titel III. in der Fassung des GRB vom 14. 4. 2010 (wirksam seit 30. 5. 2010;
 Geschäftsnr. 09.0298).
 19)
-§ 22 Abs. 1 in der Fassung des GRB vom 14. 4. 2010 (wirksam seit 30. 5.
-2010; Geschäftsnr. 09.0298).
+§ 22 Abs. 1 in der Fassung des GRB vom 14. 4. 2010 (wirksam seit 30. 5. 2010;
+Geschäftsnr. 09.0298).
 20)
 Titel IV. in der Fassung des GRB vom 14. 4. 2010 (wirksam seit 30. 5. 2010;
 Geschäftsnr. 09.0298).
@@ -513,9 +515,8 @@ VI. Schlussbestimmungen
 Vollzug und Gebühren
 
 Wird eine sich auf dieses Gesetz beziehende Verwaltungshandlung
-abgelehnt, so erlässt die Einwohnerkontrollbehörde auf Verlangen
-der Antragstellerin oder des Antragstellers eine gebührenpflichtige
-Verfügung.
+abgelehnt, so erlässt die Einwohnerkontrollbehörde auf Verlangen der
+Antragstellerin oder des Antragstellers eine gebührenpflichtige Verfügung.
 2
 Der Regierungsrat kann zum Vollzug dieses Gesetzes Ausführungsbestimmungen sowie eine Gebührenverordnung erlassen.
 3
@@ -548,8 +549,8 @@ Datenbekanntgabe
 
 Die Herausgabe von Personendaten durch die Einwohnerkontrollbehörde richtet sich nach den Vorschriften des Informations- und Datenschutzgesetzes. 27)
 2
-Die Einwohnerkontrollbehörde ist befugt, die nötigen Datenangaben zur Herausgabe des Basler Adressbuches sowie zur Erstellung
-der Bevölkerungsstatistik zu machen. 28)
+Die Einwohnerkontrollbehörde ist befugt, die nötigen Datenangaben zur Herausgabe des Basler Adressbuches sowie zur Erstellung der
+Bevölkerungsstatistik zu machen.[ 28)
 3
 Sie tauscht die Daten bei Zu- und Wegzügen sowie beim Wohnungswechsel innerhalb einer Liegenschaft von Einwohnerinnen und Einwohnern mit den registerführenden Stellen anderer Gemeinden,
 Kantone und beim Bund gemäss den Vorgaben des Bundes in elektronischer Form aus. 29)
@@ -561,8 +562,7 @@ Sie kann weitere Daten, ausgenommen besondere Personendaten,
 über einzelne Personen bekannt geben, soweit ein berechtigtes Interesse glaubhaft gemacht wird. 31)
 6
 Die Einwohnerkontrolle kann Privaten, nach bestimmten Kriterien
-geordnet, Familiennamen, Vornamen, Geburtsdatum und Adresse
-bekannt geben von Personen, die in der Gemeinde wohnen, wenn die
+geordnet, Familiennamen, Vornamen, Geburtsdatum und Adresse bekannt geben von Personen, die in der Gemeinde wohnen, wenn die
 Daten ausschliesslich für schützenswerte ideelle Zwecke verwendet
 werden. Zulässige Kriterien sind Alter, Geschlecht, Adresse, Stimmberechtigung und Zuzug. 32)
 7
@@ -573,41 +573,68 @@ Vorbehalt des Rechts auf Sperrung nach dem Informations- und Datenschutzgesetz. 
 § 30 Titel in der Fassung des GRB vom 14. 4. 2010 (wirksam seit 30. 5. 2010;
 Geschäftsnr. 09.0298).
 27)
-§ 30 Abs. 1 in der Fassung von § 52 Ziff. 1 des Informations- und Daten schutzgesetzes (IDG) vom 9. 6. 2010 (wirksam seit 1. 1. 2012;
+§ 30 Abs. 1 in der Fassung von § 52 Ziff. 1 des Informations- und Datenschutzgesetzes (IDG) vom 9. 6. 2010 (wirksam seit 1. 1. 2012;
 Geschäftsnr. 08.0637).
 28)
-§ 30 Abs. 2 in der Fassung des GRB vom 14. 4. 2010 (wirksam seit 30. 5.
-2010; Geschäftsnr. 09.0298).
+§ 30 Abs. 2 in der Fassung des GRB vom 14. 4. 2010 (wirksam seit 30. 5. 2010;
+Geschäftsnr. 09.0298).
 29)
-§ 30 Abs. 3 in der Fassung des GRB vom 14. 4. 2010 (wirksam seit 30. 5.
-2010; Geschäftsnr. 09.0298).
+§ 30 Abs. 3 in der Fassung des GRB vom 14. 4. 2010 (wirksam seit 30. 5. 2010;
+Geschäftsnr. 09.0298).
 30)
-§ 30 Abs. 4 in der Fassung des GRB vom 14. 4. 2010 (wirksam seit 30. 5.
-2010; Geschäftsnr. 09.0298).
+§ 30 Abs. 4 in der Fassung des GRB vom 14. 4. 2010 (wirksam seit 30. 5. 2010;
+Geschäftsnr. 09.0298).
 31)
-§ 30 Abs. 5 in der Fassung des GRB vom 14. 4. 2010 (wirksam seit 30. 5.
-2010; Geschäftsnr. 09.0298).
+§ 30 Abs. 5 in der Fassung des GRB vom 14. 4. 2010 (wirksam seit 30. 5. 2010;
+Geschäftsnr. 09.0298).
 32)
-§ 30 Abs. 6 in der Fassung des GRB vom 14. 4. 2010 (wirksam seit 30. 5.
-2010; Geschäftsnr. 09.0298).
+§ 30 Abs. 6 in der Fassung des GRB vom 14. 4. 2010 (wirksam seit 30. 5. 2010;
+Geschäftsnr. 09.0298).
 33)
-§ 30 Abs. 7 in der Fassung von § 52 Ziff. 1 des Informations- und Daten schutzgesetzes (IDG) vom 9. 6. 2010 (wirksam seit 1. 1. 2012;
+§ 30 Abs. 7 in der Fassung von § 52 Ziff. 1 des Informations- und Datenschutzgesetzes (IDG) vom 9. 6. 2010 (wirksam seit 1. 1. 2012;
 Geschäftsnr. 08.0637).
 26)
 
 9
 
 122.200
-§ 31.
+§ 30a. 34)
 
 Aufenthalt und Niederlassung
+
+Datenbekanntgabe für Forschungs- und Präventionsprojekte und Umfragen
+
+Die Einwohnerkontrolle kann die zur Kontaktaufnahme für ein bestimmtes Forschungs- oder Präventionsprojekt notwendigen Adressdaten ausgewählter Einwohnerinnen und Einwohner bekannt geben
+an:
+a)
+öffentliche und private Stellen und Organisationen, die vom
+Bund, vom Kanton oder einer Gemeinde mit der Durchführung eines bestimmten Forschungs- oder Präventionsprojektes beauftragt worden sind oder
+b)
+öffentlich-rechtliche Forschungseinrichtungen für ihre Forschungsprojekte.
+2
+Die Empfängerin oder der Empfänger hat sich vor der Datenbekanntgabe zu verpflichten,
+a)
+die Adressdaten ausschliesslich zur Kontaktaufnahme für das
+bestimmte Forschungsprojekt beziehungsweise für die bestimmte Präventionsmassnahme zu verwenden;
+b)
+die Adressdaten nicht an Dritte weiterzugeben und
+c)
+für die Informationssicherheit zu sorgen.
+3
+Die Einwohnerkontrolle kann öffentlichen Organen im Sinne von
+§ 3 Abs. 1 des Gesetzes über die Information und den Datenschutz
+(Informations- und Datenschutzgesetz, IDG) vom 9. Juni 2010 die für
+die Durchführung von Umfragen im Rahmen ihrer gesetzlichen Aufgaben notwendigen Adressdaten ausgewählter Einwohnerinnen und
+Einwohner bekannt geben.
+1
+
+§ 31.
 
 Rechtsmittel
 
 Gegen auf dieses Gesetz gestützte Verfügungen kann gemäss §§ 41ff.
-des Gesetzes betreffend die Organisation des Regierungsrates und
-der Verwaltung des Kantons Basel-Stadt vom 22. April 1976 an das
-zuständige Departement rekurriert werden.
+des Gesetzes betreffend die Organisation des Regierungsrates und der
+Verwaltung des Kantons Basel-Stadt vom 22. April 1976 an das zuständige Departement rekurriert werden.
 1
 
 § 32.
@@ -622,14 +649,16 @@ Aufenthaltswesen vom 22. Oktober 1936 aufgehoben.
 
 Inkrafttreten
 
-Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum sowie der Genehmigung durch den Bundesrat 34) und wird mit Eintritt
-seiner Rechtskraft wirksam. 35)
+Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum sowie der Genehmigung durch den Bundesrat 35) und wird mit Eintritt
+seiner Rechtskraft wirksam. 36)
 1
 
-34)
+§ 30a eingefügt durch § 19 Ziff. 1 des Gesetzes über die öffentliche Statistik
+(StatG) vom 21. 5. 2014 (§ 19 Ziff. 1 wirksam erklärt auf den 6. 7. 2014; Geschäftsnr. 13.0634).
 35)
-
 § 33: Das Aufenthaltsgesetz bedarf keiner Genehmigung durch den Bund.
+36)
 Wirksam seit 1. 11. 1998.
+34)
 
 10
