@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "742.110"
 title: "Regolamento della legge cantonale di applicazione della legge federale sull’approvvigionamento elettrico del 23 marzo 2007"
 lang: "it"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/130212/it"
+version: "2014-07-11"
+source: "https://www.lexfind.ch/tolv/130214/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23150"
 format: "pdf"
 ---
@@ -64,12 +64,11 @@ sono specificati nell’allegato.
 2008 ed è pure indicato nell’allegato.
 3I comprensori di distribuzione sono aggiornati in funzione dei cambiamenti approvati nei rapporti
 di gestione delle reti.
-
+b) Eccezioni
 1
 
 Art. modificato dal R 18.12.2013; in vigore dal 1.1.2014 - BU 2013, 587.
 
-b) Eccezioni
 Art. 6
 Sul territorio dei Comuni, delle frazioni o del comprensorio speciale di AET indicati
 nell’allegato, l’obbligo di garantire l’allacciamento per il relativo gestore di rete non sussiste per:
@@ -101,7 +100,7 @@ Art. 9
 Tassa metrica
 4
 Art. 10
-La tassa metrica annuale è decisa dal Consiglio di Stato entro il 31 luglio di ogni anno
+La tassa metrica annuale è decisa dal Consiglio di Stato entro il 31 agosto di ogni anno
 per l’anno successivo ed è notificata agli interessati.
 Determinazione superfici stradali
 5
@@ -114,9 +113,10 @@ dal proprio geometra revisore.
 3Le modifiche presentate entro il 30 giugno di ogni anno vengono prese in considerazione per il
 computo dell’anno successivo.
 Tassa
-6
-Art. 10b La tassa è stabilita sulla base della superficie stradale di cui all’art. 10a moltiplicata per
-la tassa annuale metrica di cui all’art. 10 ed è notificata agli interessati entro il 31 luglio.
+
+Art. 10b6 La tassa è stabilita sulla base della superficie stradale di cui all’art. 10a
+moltiplicata per la tassa annuale metrica di cui all’art. 10 ed è notificata agli interessati
+entro il 31 agosto.
 Dati per il computo della tassa ai consumatori finali
 7
 Art. 10c 1I gestori di rete inoltrano all’UEn entro il 30 giugno di ogni anno i dati che riguardano
@@ -130,48 +130,50 @@ energia elettrica loro fatturata eccedente gli 8 GWh/annui.
 2Il quantitativo di energia elettrica fatturata ai fini del calcolo del fattore di addossamento relativo
 all’anno successivo di fatturazione è determinato sulla base dei dati dell’anno di riferimento del
 cpv. 1, sottraendo al quantitativo globale di elettricità fatturata le eccedenze superiori a 8 GWh.
-Computo della tassa ai consumatori finali
 2
 
 Art. abrogato dal R 18.12.2013; in vigore dal 1.1.2014 - BU 2013, 587.
 Nota marginale modificata dal R 18.12.2013; in vigore dal 1.1.2014 - BU 2013, 587.
 4
-Art. modificato dal R 18.12.2013; in vigore dal 1.1.2014 - BU 2013, 587.
+Art. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 389; precedente modifica: BU 2013,
+587.
 5
 Art. introdotto dal R 18.12.2013; in vigore dal 1.1.2014 - BU 2013, 587.
 6
-Art. introdotto dal R 18.12.2013; in vigore dal 1.1.2014 - BU 2013, 587.
+Art. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 389; precedente modifica: BU 2013,
+587.
 7
 Art. introdotto dal R 18.12.2013; in vigore dal 1.1.2014 - BU 2013, 587.
 3
 
+Computo della tassa ai consumatori finali
 8
-
 Art. 10d 1Il fattore di addossamento è calcolato dividendo l’importo totale della tassa di cui all’art.
 10b per il quantitativo di energia elettrica fatturata secondo l’art. 10c cpv. 2, tenuto debitamente conto
 di un fattore di correzione in funzione delle fluttuazioni annuali quantitative.
-2Il fattore di addossamento viene stabilito entro il 31 luglio per l’anno successivo sulla base dei
+2Il fattore di addossamento viene stabilito entro il 31 agosto per l’anno successivo sulla base dei
+9
 dati dell’anno precedente e viene notificato agli interessati.
 3L’addossamento al consumatore finale deve essere indicato separatamente dai gestori di rete
 nella fattura al cliente finale, secondo le disposizioni della legislazione federale vigente in materia,
 e deve essere computato fino a un quantitativo globale di elettricità fatturata di 8 GWh.
 Riscossione
-9
+10
 Art. 10e 1La tassa d’uso per le strade di proprietà cantonale e comunale prevista dall’art. 22
 cpv. 5 LA-LAEl è riscossa dal Cantone mediante decisione del Consiglio di Stato, che riversa ai
 singoli Comuni la tassa di loro pertinenza in base alla superficie di strada di loro proprietà.
 2I gestori di rete possono riscuotere dai consumatori finali la tassa loro computata ai sensi dell’art.
 14 cpv. 2-4 LA-LAEl.
-3Il Dipartimento trasmette ai gestori di rete entro la fine del mese di febbraio le richieste di acconto
-per la riscossione della tassa in tre rate quadrimestrali (pagamento per fine marzo, fine luglio e
-fine novembre) calcolate sulla base del 98% del quantitativo di energia elettrica fatturata ai sensi
-dell’art. 10c cpv. 2.
+3Il Dipartimento trasmette ai gestori di rete le richieste di acconto per la riscossione della tassa in
+tre rate con pagamento per fine aprile, fine agosto e fine dicembre, calcolate sulla base del 98%
+11
+del quantitativo di energia elettrica fatturata ai sensi dell’art. 10c cpv. 2.
 4In seguito il Dipartimento allestisce i relativi conguagli all’attenzione dei gestori di rete entro il 31
 agosto dell’anno successivo.
 Versamento
-10
-Art. 10f I riversamenti ai Comuni vengono effettuati in due rate semestrali, la prima ad inizio
-giugno e la seconda ad inizio dicembre, tramite il conto corrente Stato-Comuni.
+12
+Art. 10f I riversamenti ai Comuni vengono effettuati in due rate semestrali tramite il conto
+corrente Stato-Comuni nel mese di giugno e di dicembre.
 Controversie e contestazioni
 Art. 11
 Le controversie e le contestazioni sono decise dal Consiglio di Stato, riservate le
@@ -179,118 +181,125 @@ competenze attribuite alla Commissione dell’energia elettrica (ElCom).
 Entrata in vigore
 Art. 12
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-11
+13
 esecutivi ed entra immediatamente in vigore.
 
 Pubblicato nel BU 2010, 497.
 
 Allegato
 
-12
+14
 
 Conformemente all’articolo 5 del Regolamento di applicazione della LA-LAEl, i gestori di rete ed i
 relativi comprensori sono i seguenti:
 Gestore di rete
-AGE SA Chiasso
+AGE sa Chiasso
+
+Comune / frazione
+Balerna, Chiasso, Morbio Inferiore,
+Vacallo
+Azienda Elettrica Comunale Airolo Airolo
+(AECA)
 Azienda Elettrica Comunale
-Airolo (AECA)
-Azienda Elettrica Comunale
+Ascona
 Ascona
 Azienda Elettrica Comunale di
 Bedretto
-Azienda Elettrica Comunale
-Ponte Tresa
-Azienda Elettrica Massagno
-(AEM) SA
-
-Aziende Industriali Lugano Ail
-SA
 8
 
-Comune / frazione
-Balerna, Chiasso, Morbio Inferiore, Vacallo
-Airolo
-Ascona
-Bedretto
-Ponte Tresa
-Capriasca, Isone, Massagno, Monteceneri (solo
-frazione di Medeglia), Sonvico (escluse frazioni di
-Madonna d’Arla e Rosone), Valcolla (solo frazione
-di Curtina)
-Agno, Alto Malcantone, Aranno, Arogno, Astano,
-Bedano, Bedigliora, Besazio, Bioggio, Bissone,
-
 Art. introdotto dal R 18.12.2013; in vigore dal 1.1.2014 - BU 2013, 587.
-Art. introdotto dal R 18.12.2013; in vigore dal 1.1.2014 - BU 2013, 587.
+Cpv. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 389.
 10
 Art. introdotto dal R 18.12.2013; in vigore dal 1.1.2014 - BU 2013, 587.
 11
-Entrata in vigore: 30 novembre 2010; BU 2010, 499.
+Cpv. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 389.
 12
-Allegato modificato dal R 18.12.2013; in vigore dal 1.1.2014 - BU 2013, 587.
+Art. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 389; precedente modifica: BU 2013,
+587.
+13
+Entrata in vigore: 30 novembre 2010; BU 2010, 499.
+14
+Allegato modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 389; precedente modifica: BU
+2013, 587.
 9
 
-Aziende Industriali Mendrisio
-AIM SA
+Bedretto
+Azienda Elettrica Comunale Ponte Ponte Tresa
+Tresa
+Azienda Elettrica Massagno
+Capriasca, Isone, Massagno, Sonvico
+(AEM) SA
+(escluse frazioni di Madonna d’Arla e
+Rosone), Valcolla (solo frazione di
+Curtina)
+Aziende Industriali Lugano Ail SA Agno, Alto Malcantone, Aranno, Arogno,
+Astano, Bedano, Bedigliora, Besazio,
+Bioggio, Bissone, Bogno, Breggia, Brusino
+Arsizio, Cademario, Cadempino, Cadro,
+Canobbio, Carabbia, Carabietta, Carona,
+Caslano, Castel San Pietro, Certara,
+Cimadera, Coldrerio, Collina d’Oro,
+Comano, Croglio, Cureglia, Curio,
+Grancia, Gravesano, Lamone, Lugano,
+Magliaso, Manno, Maroggia, Melano,
+Melide, Mendrisio (solo frazioni di
+Capolago e Tremona), Meride,
+Mezzovico, Miglieglia, Monteceneri,
+Monteggio, Morcote, Muzzano, Neggio,
+Novaggio, Novazzano, Origlio, Paradiso,
+Ponte Capriasca, Porza, Pura, Riva San
+Vitale, Rovio, Savosa, Sessa, Sonvico
+(solo frazioni di Rosone e Madonna
+d’Arla), Sorengo, Torricella-Taverne,
+Valcolla, Vernate, Vezia, Vico Morcote
+Aziende Industriali Mendrisio AIM Mendrisio (escluse frazioni di Capolago e
+Tremona), Ligornetto
 Aziende Municipalizzate di
+Arbedo-Castione, Bellinzona, Cadenazzo,
 Bellinzona (AMB)
-
+Camorino, Gambarogno (solo frazione di
+Contone), Giubiasco, Gorduno, Gnosca,
+Lumino, Monte Carasso, Pianezzo, San
+Antonio, San Antonino, Sementina
 Aziende Municipalizzate Stabio
+Stabio
 AMS
 Cooperativa Elettrica di Faido
+Faido, Mairengo, Anzonico, Calpiogna,
 CEF
+Campello, Cavagnago, Chironico e Osco
 Società Elettrica Sopracenerina
+Acquarossa, Avegno-Gordevio, Biasca,
 SA (SES)
-
+Blenio, Bodio, Bosco Gurin, Brione
+s/Minusio, Brione Verzasca, Brissago,
+Campo V.M., Cavigliano, Centovalli,
+Cerentino, Cevio, Claro, Corippo,
+Cresciano, Cugnasco – Gerra, Dalpe,
+Frasco, Gambarogno (esclusa frazione di
+Contone), Giornico, Gordola, Gresso,
+Gudo, Iragna, Isorno, Lavertezzo,
+Lavizzara, Linescio, Locarno, Lodrino,
+Losone, Ludiano, Maggia, Malvaglia,
+Mergoscia, Minusio, Moleno, Mosogno,
+Muralto, Onsernone, Orselina, Osogna,
+Personico, Pollegio, Prato Leventina,
+Preonzo, Quinto, Ronco s/Ascona,
+Semione, Sobrio, Sonogno, Tegna,
+Tenero-Contra, Vergeletto, Verscio,
+Vogorno
 Azienda Elettrica Ticinese AET
-
-Bogno, Breggia, Brusino Arsizio, Cademario,
-Cadempino, Cadro, Canobbio, Carabbia,
-Carabietta, Carona, Caslano, Castel San Pietro,
-Certara, Cimadera, Coldrerio, Collina d’Oro,
-Comano, Croglio, Cureglia, Curio, Grancia,
-Gravesano, Lamone, Lugano, Magliaso, Manno,
-Maroggia, Melano, Melide, Mendrisio (solo frazioni
-di Capolago e Tremona), Meride, Mezzovico,
-Miglieglia, Monteceneri (esclusa frazione di
-Medeglia), Monteggio, Morcote, Muzzano, Neggio,
-Novaggio, Novazzano, Origlio, Paradiso, Ponte
-Capriasca, Porza, Pura, Riva San Vitale, Rovio,
-Savosa, Sessa, Sonvico (solo frazioni di Rosone e
-Madonna d’Arla), Sorengo, Torricella-Taverne,
-Valcolla, Vernate, Vezia, Vico Morcote
-Mendrisio (escluse frazioni di Capolago e
-Tremona), Ligornetto
-Arbedo-Castione, Bellinzona, Cadenazzo,
-Camorino, Gambarogno (solo frazione di
-Contone), Giubiasco, Gorduno, Gnosca, Lumino,
-Monte Carasso, Pianezzo, San Antonio, San
-Antonino, Sementina
-Stabio
-Faido, Mairengo, Anzonico, Calpiogna, Campello,
-Cavagnago, Chironico e Osco.
-Acquarossa, Avegno-Gordevio, Biasca, Blenio,
-Bodio, Bosco Gurin, Brione s/Minusio, Brione
-Verzasca, Brissago, Campo V.M., Cavigliano,
-Centovalli, Cerentino, Cevio, Claro, Corippo,
-Cresciano, Cugnasco – Gerra, Dalpe, Frasco,
-Gambarogno (esclusa frazione di Contone),
-Giornico, Gordola, Gresso, Gudo, Iragna, Isorno,
-Lavertezzo, Lavizzara, Linescio, Locarno, Lodrino,
-Losone, Ludiano, Maggia, Malvaglia, Mergoscia,
-Minusio, Moleno, Mosogno, Muralto, Onsernone,
-Orselina, Osogna, Personico, Pollegio, Prato
-Leventina, Preonzo, Quinto, Ronco s/Ascona,
-Semione, Sobrio, Sonogno, Tegna, TeneroContra, Vergeletto, Verscio, Vogorno
-Il comprensorio speciale di AET è quello stabilito
-dall’art. 4 cpv. 2 e 3 della legge e comprende in
-particolare:
+Il comprensorio speciale di AET è quello
+stabilito dall’art. 4 cpv. 2 e 3 della legge e
+comprende in particolare:
 • ex rete USTRA (Strade nazionali)
-• rete Dipartimento del territorio per i cantieri e le
-opere proprie del Cantone
+• rete Dipartimento del territorio per i
+cantieri e le opere proprie del Cantone
+
 • rete PTL (Piano Trasporti Luganese)
 • rete Alptransit
-• rete impianto zona industriale a Bodio gestita da
-AET al 31.12.2008
-• rete impianto di termovalorizzazione ACR
+• rete impianto zona industriale a Bodio
+gestita da AET al 31.12.2008
+• rete impianto di termovalorizzazione
+ACR
 • impianti propri e sistemi ausiliari AET
