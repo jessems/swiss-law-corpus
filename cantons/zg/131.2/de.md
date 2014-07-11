@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "131.2"
 title: "Verordnung zum Wahl- und Abstimmungsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/131.2/versions/1094/show_as_json"
+version: "2014-07-12"
+source: "https://bgs.zg.ch/api/de/texts_of_law/131.2/versions/1350/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21161"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Wahl- und Abstimmungsgesetz
 
 (Wahl- und Abstimmungsverordnung, WAV)
 
-Vom 29. April 2008 (Stand 1. Januar 2013)
+Vom 29. April 2008 (Stand 12. Juli 2014)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -65,15 +65,7 @@ beschliesst:
 
 <sup>2</sup> Die Stimmregisterführerinnen und -führer melden Personen, die vom Stimmrecht ausgeschlossen sind und aus der Gemeinde ausziehen, der zuständigen Behörde.
 
-###### § 6 Auszüge
-
-<sup>1</sup> Parteien und andere politische Gruppierungen erhalten auf Gesuch hin Auszüge aus dem Stimmregister; einzelne Stimmberechtigte nur, wenn sie ein berechtigtes Interesse nachweisen.
-
-<sup>2</sup> Auszüge dürfen keine anderen Angaben enthalten als Name, Vorname und Wohnadresse der eingetragenen Personen.
-
-<sup>3</sup> Die Verwendung dieser Daten zu kommerziellen Zwecken ist nicht zulässig.
-
-<sup>4</sup> Die Gemeinden können für Auszüge eine kostendeckende Gebühr erheben.
+###### § 6 \* …
 
 ###### § 7 Beschwerden
 
@@ -247,6 +239,20 @@ beschliesst:
 
 <sup>2</sup> Besteht die Vermutung, dass ein Gemeindeergebnis unrichtig ist, nimmt die Staatskanzlei eine Nachzählung vor oder lässt eine solche durch das Stimmbüro der Gemeinde durchführen.
 
+###### § 32<sup>bis</sup> \* Nachzählung bei knappem Ausgang einer Abstimmung oder einer Majorzwahl
+
+<sup>1</sup> Bei kantonalen und gemeindlichen Abstimmungen und Majorzwahlen ordnet die Staatskanzlei eine Nachzählung an.
+
+<sup>2</sup> Eine Nachzählung findet statt, sofern beim Gesamtergebnis
+
+- a) einer Majorzwahl die Differenz der Stimmen zwischen der letzten gewählten und der ersten nicht gewählten Person weniger als 0.3 % der Kandidatenstimmen beträgt;
+- b) einer Majorzwahl im ersten Wahlgang keine Person das absolute Mehr erreicht und die Differenz zwischen den Kandidatenstimmen der bestplatzierten Person einerseits und dem absoluten Mehr andererseits weniger als 0.3 % des absoluten Mehr beträgt;
+- c) einer Abstimmung die Differenz zwischen den Ja- und Nein-Stimmen weniger als 0.3 % beträgt.
+
+<sup>3</sup> Ergibt die Nachzählung wiederum ein knappes Resultat gemäss Abs. 2, so wird keine weitere Nachzählung durchgeführt.
+
+<sup>4</sup> Die Nachzählung wird durch die Stimmbüros der Gemeinden durchgeführt.
+
 # 7. Gültigkeit der Stimmabgabe
 
 ###### § 33 Zweifelsfälle
@@ -413,6 +419,8 @@ GS 29, 707
 | 27.11.2012 | 01.01.2013 | § 1 Abs. 1, a) | geändert | GS 31, 687 |
 | 27.11.2012 | 01.01.2013 | § 1 Abs. 1, b) | geändert | GS 31, 687 |
 | 27.11.2012 | 01.01.2013 | § 5 Abs. 1 | geändert | GS 31, 687 |
+| 01.07.2014 | 12.07.2014 | § 6 | aufgehoben | GS 2014/037 |
+| 01.07.2014 | 12.07.2014 | § 32<sup>bis</sup> | eingefügt | GS 2014/037 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -422,6 +430,8 @@ GS 29, 707
 | § 1 Abs. 1, a) | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
 | § 1 Abs. 1, b) | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
 | § 5 Abs. 1 | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
+| § 6 | 01.07.2014 | 12.07.2014 | aufgehoben | GS 2014/037 |
+| § 32<sup>bis</sup> | 01.07.2014 | 12.07.2014 | eingefügt | GS 2014/037 |
 | § 41 Abs. 2 | 29.06.2010 | 03.07.2010 | geändert | GS 30, 519 |
 
 [^1]: BGS 131.1
