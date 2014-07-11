@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "131.2"
 title: "Verordnung zum Wahl- und Abstimmungsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/115575/de"
+version: "2014-07-12"
+source: "https://www.lexfind.ch/tolv/115578/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21161"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Verordnung
 zum Wahl- und Abstimmungsgesetz
 (Wahl- und Abstimmungsverordnung, WAV)
-Vom 29. April 2008 (Stand 1. Januar 2013)
+Vom 29. April 2008 (Stand 12. Juli 2014)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 72 des Wahl- und Abstimmungsgesetzes (WAG) vom 28. September 20061),
@@ -88,23 +88,13 @@ Gemeinde. *
 2
 Die Stimmregisterführerinnen und -führer melden Personen, die vom
 Stimmrecht ausgeschlossen sind und aus der Gemeinde ausziehen, der zuständigen Behörde.
-§ 6
-Auszüge
-1
-Parteien und andere politische Gruppierungen erhalten auf Gesuch hin
-Auszüge aus dem Stimmregister; einzelne Stimmberechtigte nur, wenn sie
-ein berechtigtes Interesse nachweisen.
+§ 6*
+
 2
+
+…
 
 131.2
-2
-
-Auszüge dürfen keine anderen Angaben enthalten als Name, Vorname und
-Wohnadresse der eingetragenen Personen.
-3
-Die Verwendung dieser Daten zu kommerziellen Zwecken ist nicht zulässig.
-4
-Die Gemeinden können für Auszüge eine kostendeckende Gebühr erheben.
 § 7
 Beschwerden
 1
@@ -138,10 +128,6 @@ Möglichkeit unterschiedlichen Parteien angehören sollen.
 2
 Für die Überwachung der vorzeitigen Stimmabgabe können Mitarbeitende
 der Gemeindeverwaltung eingesetzt werden.
-
-3
-
-131.2
 § 11
 Aufgaben
 1
@@ -151,7 +137,13 @@ zählen,
 b) die Einlegung der Stimm- und Wahlzettel zu überwachen,
 c) die Stimm- und Wahlzettel vor dem Einlegen mit dem amtlichen
 Stempel oder einer anderen amtlichen Kennzeichnung zu versehen,
-d) die Stimm- und Wahlzettel zu zählen und über deren Gültigkeit zu entscheiden,
+
+3
+
+131.2
+d)
+
+die Stimm- und Wahlzettel zu zählen und über deren Gültigkeit zu entscheiden,
 e) über die Wahl oder Abstimmung ein Protokoll zu erstellen.
 2
 Das mit der Abstempelung der Zettel betraute Mitglied des Stimmbüros
@@ -184,14 +176,14 @@ Stimmabgabe
 1
 Die Gemeinden sorgen für geeignete Lokale und genügende Aufsicht für
 die vorzeitige und briefliche Stimmabgabe.
-4
-
-131.2
 2
-
 Vorzeitig und brieflich eingegangene Rücksendekuverts sind zu zählen
 und umgehend unter Wahrung des Stimmgeheimnisses in einem sicheren
 Behältnis (versiegelte Urne, Tresor usw.) zu verschliessen. Die Zahl der eingegangenen Rücksendekuverts ist täglich schriftlich festzuhalten.
+
+4
+
+131.2
 § 15
 Mitteilung, Veröffentlichung
 1
@@ -228,14 +220,14 @@ Kontrolle der Urnen
 1
 Vor der ersten Stimmabgabe stellen die anwesenden Mitglieder des
 Stimmbüros sicher, dass die Urnen leer sind.
-
-5
-
-131.2
 § 19
 Urnenschluss
 1
 Nach Ablauf der Urnenöffnungszeit dürfen nur noch jene Stimmberechtigten die Stimme abgeben, die sich rechtzeitig im Abstimmungslokal eingefunden haben.
+
+5
+
+131.2
 § 20
 Schliessung der Nebenurnen
 1
@@ -267,16 +259,16 @@ Die Stimm- und Wahlzettel haben den Wahl- oder Abstimmungskreis, den
 Gegenstand der Wahl oder Abstimmung und das Datum des Hauptabstimmungstages zu bezeichnen.
 2
 Im übrigen sind sie so zu gestalten, dass die sachgerechte Willensäusserung gewährleistet ist.
-
-6
-
-131.2
 § 23
 Gestaltung der Stimmzettel
 1
 Wird am gleichen Tag über mehrere voneinander unabhängige Vorlagen
 abgestimmt, so sind für jede Vorlage besondere Stimmzettel zu drucken, die
 zu Stimmzettelbogen zusammengefasst werden können.
+
+6
+
+131.2
 § 24
 Rücksendekuvert
 1
@@ -307,16 +299,7 @@ Amtliche Abstimmungserläuterungen
 1
 Die Richtlinien des Regierungsrates über die Ausgestaltung von amtlichen
 Abstimmungserläuterungen1) gelten sinngemäss auch für die Gemeinden.
-
-1)
-
-BGS 131.7
-
-7
-
-131.2
 2
-
 Bei besonders umfangreichen oder komplizierten Vorlagen können die
 Stimmberechtigten in den Abstimmungserläuterungen auf ergänzende Unterlagen verwiesen werden, die auf der zuständigen Verwaltungsstelle oder
 im Internet eingesehen werden können.
@@ -324,7 +307,13 @@ im Internet eingesehen werden können.
 Herstellung des Stimmmaterials bei Gemeindeabstimmungen
 1
 Bei Gemeindewahlen und -abstimmungen ist die Herstellung des Wahlund Stimmmaterials Sache der Gemeinden.
+1)
 
+BGS 131.7
+
+7
+
+131.2
 5. Stimmabgabe behinderter Menschen
 § 29
 Stellvertretung
@@ -358,10 +347,6 @@ Zum Auszählen der Stimmen können technische Hilfsmittel eingesetzt
 werden, welche die Zählarbeit erleichtern.
 2
 Die Staatskanzlei kann einheitliche elektronische Programme festlegen.
-
-8
-
-131.2
 § 32
 Überprüfung der Ergebnisse; Nachzählung
 1
@@ -370,6 +355,30 @@ Die Staatskanzlei überprüft die Protokolle und Ergebnisse, bereinigt Unstimmig
 Besteht die Vermutung, dass ein Gemeindeergebnis unrichtig ist, nimmt
 die Staatskanzlei eine Nachzählung vor oder lässt eine solche durch das
 Stimmbüro der Gemeinde durchführen.
+
+8
+
+131.2
+§ 32bis *
+
+Nachzählung bei knappem Ausgang einer Abstimmung oder
+einer Majorzwahl
+1
+Bei kantonalen und gemeindlichen Abstimmungen und Majorzwahlen ordnet die Staatskanzlei eine Nachzählung an.
+2
+Eine Nachzählung findet statt, sofern beim Gesamtergebnis
+a) einer Majorzwahl die Differenz der Stimmen zwischen der letzten
+gewählten und der ersten nicht gewählten Person weniger als 0.3 %
+der Kandidatenstimmen beträgt;
+b) einer Majorzwahl im ersten Wahlgang keine Person das absolute Mehr
+erreicht und die Differenz zwischen den Kandidatenstimmen der bestplatzierten Person einerseits und dem absoluten Mehr andererseits weniger als 0.3 % des absoluten Mehr beträgt;
+c) einer Abstimmung die Differenz zwischen den Ja- und Nein-Stimmen
+weniger als 0.3 % beträgt.
+3
+Ergibt die Nachzählung wiederum ein knappes Resultat gemäss Abs. 2, so
+wird keine weitere Nachzählung durchgeführt.
+4
+Die Nachzählung wird durch die Stimmbüros der Gemeinden durchgeführt.
 
 7. Gültigkeit der Stimmabgabe
 § 33
@@ -389,6 +398,9 @@ Leere Stimmen
 1
 In Ergänzung zu § 19 Abs. 2 WAG ist bei Abstimmungen die Stimme leer,
 wenn die Abstimmungsfrage nicht beantwortet ist.
+9
+
+131.2
 § 36
 Gültige und ungültige briefliche Stimmabgabe
 1
@@ -401,12 +413,7 @@ Rücksendekuverts
 1
 Bei ungültig erklärten Stimm- und Wahlzetteln ist der Grund der Ungültigkeit auf dem Zettel anzugeben und mit dem Kürzel eines Mitglieds des
 Stimmbüros zu versehen.
-
-9
-
-131.2
 2
-
 Bei Rücksendekuverts ist der Grund, weshalb sie im Sinne von § 15 Abs. 2
 des Gesetzes für den Urnengang ausser Betracht fallen, in gleicher Weise zu
 vermerken.
@@ -435,10 +442,6 @@ Auslandschweizerinnen
 und
 Auslandschweizer
 (Art. 14 Abs. 1 BPR1)).
-3
-Eine Ausfertigung des Protokolls bleibt auf der Gemeindekanzlei, die andere ist am Montag nach dem Urnengang der Direktion des Innern zuzustellen.
-4
-Allfällige Einsprachen oder Bemerkungen von Mitgliedern des Stimmbüros sind vor Unterzeichnung des Protokolls anzubringen.
 
 1)
 
@@ -447,6 +450,11 @@ Allfällige Einsprachen oder Bemerkungen von Mitgliedern des Stimmbüros sind vo
 SR 161.1
 
 131.2
+3
+
+Eine Ausfertigung des Protokolls bleibt auf der Gemeindekanzlei, die andere ist am Montag nach dem Urnengang der Direktion des Innern zuzustellen.
+4
+Allfällige Einsprachen oder Bemerkungen von Mitgliedern des Stimmbüros sind vor Unterzeichnung des Protokolls anzubringen.
 § 39
 Sicherung des Stimmmaterials
 1
@@ -479,15 +487,14 @@ verstossende Bezeichnung auf, so setzt die Staatskanzlei bzw. die Gemeindeschrei
 2
 Wird ein Mangel nicht fristgemäss behoben, so erklärt die Behörde den
 Wahlvorschlag als ungültig.
+11
+
+131.2
 § 43
 Annahme des Wahlvorschlages
 1
 Die Bestätigung, den Wahlvorschlag anzunehmen, ist zusammen mit dem
 Wahlvorschlag einzureichen; sie kann nicht widerrufen werden.
-
-11
-
-131.2
 § 44
 Ungültiger Wahlvorschlag; Zuständigkeit
 1
@@ -525,16 +532,16 @@ Streichungen sind vom Stimmbüro so vorzunehmen, dass sie als solche erkennbar s
 2
 Ergänzungen am Text der Zettel wie die Verbesserung von Namen sind
 nicht zulässig.
+
+12
+
+131.2
 § 49
 Unzulässige Wiederholung von Kandidatennamen
 1
 Wiederholungszeichen oder Ausdrücke, die eine Wiederholung andeuten
 (Gänsefüsschen, «dito» usw.) zum Zwecke der doppelten Eintragung eines
 Kandidatennamens sind ungültig. Die Linien, die solche Zeichen oder Ausdrücke enthalten, gelten als leere Linien.
-
-12
-
-131.2
 § 50
 Nachrücken; Anfechtbarkeit
 1
@@ -562,6 +569,10 @@ Amtsführung bis zur Wahl des Präsidiums
 1
 Bis zur Wahl der Präsidentin oder des Präsidenten führt, sofern das Vizepräsidium noch nicht besetzt ist, das amtsälteste, bei gleicher Amtsdauer das
 ältere Mitglied der Behörde den Vorsitz.
+
+13
+
+131.2
 § 53
 Weiterführung der Amtsgeschäfte bei Beschwerden
 1
@@ -575,9 +586,6 @@ Der Regierungsrat ordnet nach Bedarf statistische Auswertungen der
 Wahl- und Abstimmungsergebnisse an.
 2
 Das Stimmgeheimnis ist zu wahren.
-13
-
-131.2
 § 55
 Behebung von Mängeln
 1
@@ -605,6 +613,8 @@ Beschluss
 27.11.2012
 27.11.2012
 27.11.2012
+01.07.2014
+01.07.2014
 
 Inkrafttreten
 01.07.2008
@@ -612,6 +622,8 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+12.07.2014
+12.07.2014
 
 Element
 Erlass
@@ -619,6 +631,8 @@ Erlass
 § 1 Abs. 1, a)
 § 1 Abs. 1, b)
 § 5 Abs. 1
+§6
+§ 32bis
 
 Änderung
 Erstfassung
@@ -626,6 +640,8 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+eingefügt
 
 GS Fundstelle
 GS 29, 707
@@ -633,6 +649,8 @@ GS 30, 519
 GS 31, 687
 GS 31, 687
 GS 31, 687
+GS 2014/037
+GS 2014/037
 
 15
 
@@ -644,6 +662,8 @@ Erlass
 § 1 Abs. 1, a)
 § 1 Abs. 1, b)
 § 5 Abs. 1
+§6
+§ 32bis
 § 41 Abs. 2
 
 16
@@ -653,6 +673,8 @@ Beschluss
 27.11.2012
 27.11.2012
 27.11.2012
+01.07.2014
+01.07.2014
 29.06.2010
 
 Inkrafttreten
@@ -660,6 +682,8 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+12.07.2014
+12.07.2014
 03.07.2010
 
 Änderung
@@ -667,6 +691,8 @@ Erstfassung
 geändert
 geändert
 geändert
+aufgehoben
+eingefügt
 geändert
 
 GS Fundstelle
@@ -674,4 +700,6 @@ GS 29, 707
 GS 31, 687
 GS 31, 687
 GS 31, 687
+GS 2014/037
+GS 2014/037
 GS 30, 519
