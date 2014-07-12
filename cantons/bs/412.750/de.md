@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "412.750"
 title: "Verordnung über die Schulung und Förderung von Schülerinnen und Schülern mit besonderem Bildungsbedarf"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/412.750/versions/2641/show_as_json"
+version: "2014-07-13"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/412.750/versions/3937/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4671"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Schulung und Förderung von Schülerinnen und Schülern mit
 
 (Sonderpädagogikverordnung; SPV)
 
-Vom 21. Dezember 2010 (Stand 1. Januar 2014)
+Vom 21. Dezember 2010 (Stand 13. Juli 2014)
 
 Der Regierungsrat,
 
@@ -134,7 +134,7 @@ beschliesst:
 
 <sup>3</sup> Die Schulleitung meldet die Schülerin oder den Schüler beim schulpsychologischen Dienst zur Abklärung an und informiert die Erziehungsberechtigten über die Anmeldung.
 
-<sup>4</sup> Der schulpsychologische Dienst stellt auf der Grundlage des Antrags der Schulleitung und des standardisierten Abklärungsverfahrens (SAV) den Förderbedarf der Schülerin oder des Schülers fest. Er holt die Stellungnahme der Erziehungsberechtigten zu seiner Abklärung und den möglichen Massnahmen ein. Der Abklärungsbericht wird mit der Stellungnahme der Erziehungsberechtigten und dem Antrag der Schulleitung der Stabsstelle Zusätzliche Unterstützung zur Vorbereitung des Entscheids zuhanden der zuständigen Schulkreisleitung oder der zuständigen Stelle der Gemeinden bzw. der zuständigen Stelle der Gemeinden zugestellt. \*
+<sup>4</sup> Der schulpsychologische Dienst stellt auf der Grundlage des Antrags der Schulleitung und des standardisierten Abklärungsverfahrens (SAV) den Förderbedarf der Schülerin oder des Schülers fest. Er holt die Stellungnahme der Erziehungsberechtigten zu seiner Abklärung und den möglichen Massnahmen ein. Der Abklärungsbericht wird mit der Stellungnahme der Erziehungsberechtigten und dem Antrag der Schulleitung der Stabsstelle Zusätzliche Unterstützung zur Vorbereitung des Entscheids zuhanden der Leiterin oder des Leiters Volksschule bzw. der zuständigen Stelle der Gemeinden zugestellt. \*
 
 <sup>5</sup> Wenn die Grundlagen für die Entscheidung nicht eindeutig oder die Beteiligten sich uneinig sind, wird der Entscheid durch die Stabsstelle Zusätzliche Unterstützung gemeinsam mit der Leiterin oder dem Leiter der zuständigen Abklärungsstelle und der zuständigen Schulkreisleitung oder der zuständigen Stelle der Gemeinden vorbereitet. \*
 
@@ -267,15 +267,7 @@ beschliesst:
 
 # VI<sup>bis</sup>. Individuelle Lernziele \*
 
-###### § 21a \*
-
-<sup>1</sup> Für Schülerinnen und Schüler mit besonderem Bildungsbedarf, die Förderangebote oder verstärkte Massnahmen erhalten und die Lehrplanziele markant und über eine längere Zeit nicht erreichen oder übertreffen, können in einem Fach oder in mehreren Fächern ganz oder teilweise individuelle Lernziele festgelegt werden.
-
-<sup>2</sup> Das zuständige pädagogische Team prüft, ob individuelle Lernziele festgelegt werden sollen und formuliert Anträge zuhanden der Schulleitung. Es berücksichtigt dabei die Ergebnisse von Gesprächen mit den Erziehungsberechtigten und der Schülerin oder dem Schüler.
-
-<sup>3</sup> Die Schulleitung entscheidet aufgrund der Anträge über die Festlegung von individuellen Lernzielen. Im letzten Schuljahr vor einem Stufenwechsel sollen in der Regel nicht neu individuelle Lernziele festgelegt werden.
-
-<sup>4</sup> Das zuständige pädagogische Team überprüft mindestens jährlich, ob die individuellen Lernziele angepasst oder aufgehoben werden sollen.
+###### § 21a \* …
 
 # VII. Übertragung von Aufgaben an Private
 
@@ -373,7 +365,6 @@ KB 29.12.2010
 | 21.12.2010 | 01.01.2011 | Erlass | Erstfassung | KB 29.12.2010 |
 | 24.05.2011 | 15.08.2011 | § 20 Abs. 1 | geändert | - |
 | 24.05.2011 | 15.08.2011 | Titel VI<sup>bis</sup>. | eingefügt | - |
-| 24.05.2011 | 15.08.2011 | § 21a | eingefügt | - |
 | 18.06.2013 | 23.06.2013 | § 3 Abs. 3 | geändert | - |
 | 18.06.2013 | 23.06.2013 | § 4 Abs. 1 | geändert | - |
 | 18.06.2013 | 23.06.2013 | § 4 Abs. 2 | geändert | - |
@@ -405,6 +396,7 @@ KB 29.12.2010
 | 18.06.2013 | 23.06.2013 | § 27 | Titel geändert | - |
 | 18.06.2013 | 23.06.2013 | § 27 Abs. 1 | geändert | - |
 | 18.06.2013 | 23.06.2013 | § 29 Abs. 2 | geändert | - |
+| 08.07.2014 | 13.07.2014 | § 21a | aufgehoben | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -436,7 +428,7 @@ KB 29.12.2010
 | § 20 Abs. 1 | 24.05.2011 | 15.08.2011 | geändert | - |
 | § 21 Abs. 1 | 18.06.2013 | 01.01.2014 | geändert | - |
 | Titel VI<sup>bis</sup>. | 24.05.2011 | 15.08.2011 | eingefügt | - |
-| § 21a | 24.05.2011 | 15.08.2011 | eingefügt | - |
+| § 21a | 08.07.2014 | 13.07.2014 | aufgehoben | - |
 | § 22 Abs. 2 | 18.06.2013 | 23.06.2013 | geändert | - |
 | § 24 Abs. 1 | 18.06.2013 | 23.06.2013 | geändert | - |
 | § 24 Abs. 2, lit. c) | 18.06.2013 | 23.06.2013 | geändert | - |
