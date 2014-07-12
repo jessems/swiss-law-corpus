@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "410.700"
 title: "Verordnung über die Beurteilung und die Schullaufbahnentscheide der Schülerinnen und Schüler der Volksschule und der weiterführenden Schulen"
 lang: "de"
-version: "2013-08-12"
-source: "https://www.lexfind.ch/tolv/22701/de"
+version: "2014-07-13"
+source: "https://www.lexfind.ch/tolv/22703/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5172"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung über die Beurteilung und die
 Schullaufbahnentscheide der Schülerinnen und Schüler der
 Volksschule und der weiterführenden Schulen
 (Schullaufbahnverordung; SLV)
-Vom 11. September 2012 (Stand 12. August 2013)
+Vom 11. September 2012 (Stand 13. Juli 2014)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 74 Abs. 2 lit. a und b des Schulgesetzes vom 4. April
 1929 1), auf Antrag des Erziehungsrates,
@@ -95,15 +95,16 @@ Die schulpflichtigen Kinder werden in den vom Kanton geführten
 Schulen durch die Volksschulleitung, in den von den Gemeinden geführten Schulen durch die zuständige Stelle der Gemeinden erfasst.
 2
 Die Volksschulleitung oder die zuständige Stelle der Gemeinden
-trifft die organisatorischen Anordnungen für die Zuweisung der Schülerinnen und Schüler in die Schulen.
+trifft die organisatorischen Anordnungen für die Zuweisung der Schülerinnen und Schüler in die Schulen. Sie berücksichtigt dabei die Vorgaben für die Klassengrössen und die Schulraumkapazitäten. 2)
 3
 Im Kindergarten und in der Primarschule werden der Aufenthaltsort
-der Schülerinnen und Schüler und der Wunsch der Erziehungsberechtigten nach Tagesstrukturen nach Möglichkeit berücksichtigt. Bei einem Wechsel des Aufenthaltsortes während des Schuljahres werden
+der Schülerinnen und Schüler und die Präferenz der Erziehungsberechtigten für Tagesstrukturen nach Möglichkeit berücksichtigt. Bei
+einem Wechsel des Aufenthaltsortes während des Schuljahres werden
 die Schülerinnen und Schüler nach Möglichkeit in die nächstgelegene
 Schule versetzt; auf Gesuch der Erziehungsberechtigten kann ihnen
-das Verbleiben in der bisherigen Schule gestattet werden.
+das Verbleiben in der bisherigen Schule gestattet werden. 3)
 4
-In der Sekundarschule werden die Wünsche der Erziehungsberechtigten in Bezug auf den Schulungsort nach Möglichkeit berücksichtigt.
+In der Sekundarschule werden die Präferenzen der Erziehungsberechtigten in Bezug auf den Schulungsort nach Möglichkeit berücksichtigt. 4)
 1
 
 § 4.
@@ -120,7 +121,20 @@ Schulgesetzes.
 Beim Entscheid über die Aufnahme kann die Schulleitung besonderen Umständen Rechnung tragen.
 1
 
+§ 3 Abs. 2 geändert durch RRB vom 8. 7. 2014 (wirksam seit 13. 7. 2014).
+§ 3 Abs. 3 geändert durch RRB vom 8. 7. 2014 (wirksam seit 13. 7. 2014).
+4)
+§ 3 Abs. 4 geändert durch RRB vom 8. 7. 2014 (wirksam seit 13. 7. 2014).
+2)
+3)
+
+2
+
+Schullaufbahnverordnung
+
 § 5.
+
+410.700
 
 Dispens und Austritt sowie Abmeldung von der Volksschule
 
@@ -128,14 +142,7 @@ Schulpflichtige Schülerinnen und Schüler sind im Sinne von § 59 des
 Schulgesetzes vom Besuch der staatlichen Schule dispensiert, wenn sie
 eine nach § 130 ff. des Schulgesetzes bewilligte Privatschule besuchen
 oder mit einer Erlaubnis nach § 135 des Schulgesetzes zuhause unterrichtet werden.
-1
-
 2
-
-Schullaufbahnverordnung
-
-410.700
-
 Aus der Schule treten schulpflichtige Schülerinnen und Schüler aus,
 wenn sie die Schulpflicht anderweitig erfüllen oder die Erziehungsberechtigten wegziehen. Treten sie innerhalb von acht Kalendertagen
 vor der Zeugnisklassenkonferenz aus, so erhalten sie ein vollständiges
@@ -148,14 +155,15 @@ Einrichtung geschult werden.
 Bei einem Dispens oder Austritt sind die Erziehungsberechtigten
 verpflichtet, die Schülerinnen und Schüler bei der Volksschulleitung
 oder der zuständigen Stelle der Gemeinden abzumelden.
-2
+1
 
 2. Aufnahme in die weiterführenden Schulen und Austritt
 § 6.
 
 Anmeldung für die weiterführenden Schulen
 
-Die Schülerinnen und Schüler sind durch ihre Erziehungsberechtigten für die Aufnahme in das Gymnasium bei der Leitung der weiterführenden Schulen, für die FMS, IMS, WMS und BMS bei der Schulleitung der betreffenden Schule anzumelden.
+Die Schülerinnen und Schüler sind durch ihre Erziehungsberechtigten für die Aufnahme in das Gymnasium bei der Leitung Mittelschulen und Berufsbildung, für die FMS, IMS, WMS und BMS bei der
+Schulleitung der betreffenden Schule anzumelden. 5)
 2
 Für die Anmeldung zur lehrbegleitenden Ausbildung der BMS
 (BM 1) bedarf es der Zustimmung des zuständigen Lehrbetriebs.
@@ -163,8 +171,9 @@ Für die Anmeldung zur lehrbegleitenden Ausbildung der BMS
 Die Schülerinnen und Schüler, die keine Schule nach Abs. 1 besuchen und keine berufliche Grundbildung beginnen, müssen sich bei
 der Triagestelle des Kantons Basel-Stadt anmelden.
 4
-Die Leitung der weiterführenden Schulen setzt die Termine für die
-Anmeldung fest. Schülerinnen und Schüler, die während des Schuljahres zuziehen, haben sich unverzüglich anzumelden.
+Die Leitung Mittelschulen und Berufsbildung setzt die Termine für
+die Anmeldung fest. Schülerinnen und Schüler, die während des
+Schuljahres zuziehen, haben sich unverzüglich anzumelden. 6)
 1
 
 § 7.
@@ -180,21 +189,13 @@ für die Schule, für die sie nachträglich angemeldet werden:
 ba)
 infolge des Zeugnisses am Ende des Schuljahres die
 Aufnahmeberechtigung erreichen; oder
-bb)
-die Aufnahmeprüfung bestanden haben.
-2
-In den übrigen Fällen können Schülerinnen und Schüler bei verspäteter Anmeldung nur aufgenommen werden, wenn einer Aufnahme
-nicht schulorganisatorische Gründe entgegenstehen.
 1
 
-§ 8.
+5)
+6)
 
-Zuweisung in ein Gymnasium
-
-Die Leitung der weiterführenden Schulen trifft die organisatorische
-Anordnung für die Zuweisung der Schülerinnen und Schüler in ein
-Gymnasium.
-1
+§ 6 Abs. 1 geändert durch RRB vom 8. 7. 2014 (wirksam seit 13. 7. 2014).
+§ 6 Abs. 4 geändert durch RRB vom 8. 7. 2014 (wirksam seit 13. 7. 2014).
 
 3
 
@@ -202,8 +203,23 @@ Gymnasium.
 
 Schulen
 
-Die Wünsche der Erziehungsberechtigten in Bezug auf den Schulungsort werden nach Möglichkeit berücksichtigt.
+bb)
+die Aufnahmeprüfung bestanden haben.
+In den übrigen Fällen können Schülerinnen und Schüler bei verspäteter Anmeldung nur aufgenommen werden, wenn einer Aufnahme
+nicht schulorganisatorische Gründe entgegenstehen.
 2
+
+§ 8.
+
+Zuweisung in ein Gymnasium
+
+Die Leitung Mittelschulen und Berufsbildung trifft die organisatorische Anordnung für die Zuweisung der Schülerinnen und Schüler in
+ein Gymnasium. 7)
+2
+Sie berücksichtigt dabei die Vorgaben für die Klassengrössen und die
+Schulraumkapazitäten. Die Präferenzen der Erziehungsberechtigten
+in Bezug auf den Schulungsort werden nach Möglichkeit berücksichtigt. 8)
+1
 
 § 9.
 
@@ -218,10 +234,10 @@ In allen Fällen, die durch diese Verordnung nicht geregelt sind, entscheidet di
 3
 Beim Entscheid über die Aufnahme kann die Schulleitung besonderen Umständen Rechnung tragen.
 4
-Die Leitung der weiterführenden Schulen und die Schulleitungen
-der weiterführenden Schulen können gemeinsam mit Schulleitungen
+Die Leitung Mittelschulen und Berufsbildung kann in Absprache mit
+den Schulleitungen der weiterführenden Schulen mit Schulleitungen
 von Privatschulen Übertrittsvereinbarungen abschliessen, welche die
-Übertrittsvoraussetzungen dieser Verordnung ergänzen sowie Modalitäten des Übertritts regeln.
+Übertrittsvoraussetzungen dieser Verordnung ergänzen sowie Modalitäten des Übertritts regeln. 9)
 1
 
 § 10.
@@ -239,7 +255,20 @@ Schülerinnen und Schüler mit Aufenthalt in den Kantonen des Bildungsraums Nord
 wenn einer Aufnahme nicht schulorganisatorische Gründe entgegenstehen.
 1
 
+§ 8 Abs. 1 geändert durch RRB vom 8. 7. 2014 (wirksam seit 13. 7. 2014).
+§ 8 Abs. 2 in der Fassung des RRB vom 8. 7. 2014 (wirksam seit 13. 7. 2014).
+9)
+§ 9 Abs. 4 in der Fassung des RRB vom 8. 7. 2014 (wirksam seit 13. 7. 2014).
+7)
+8)
+
+4
+
+Schullaufbahnverordnung
+
 § 11.
+
+410.700
 
 Übertritt von der FMS, IMS und WMS ins Gymnasium
 
@@ -260,20 +289,14 @@ sie im Zeugnis am Ende des Schuljahres der 3. Klasse in den
 Fächern Deutsch, Mathematik, Französisch und Englisch
 einen Durchschnitt von 5,0 erreicht haben, wobei Deutsch
 und Mathematik doppelt gezählt werden;
+b)
+das Lehrpersonenteam der FMS, IMS oder WMS den Übertritt empfiehlt; und
+c)
+sie die Eignungsabklärung im Schwerpunktfach bestehen.
 1
 
-4
-
-Schullaufbahnverordnung
-
-b)
-c)
 § 12.
 
-410.700
-
-das Lehrpersonenteam der FMS, IMS oder WMS den Übertritt empfiehlt; und
-sie die Eignungsabklärung im Schwerpunktfach bestehen.
 Aufnahme in die FMS, IMS und WMS
 
 In eine 1. Klasse der FMS, IMS und WMS werden Schülerinnen und
@@ -308,7 +331,14 @@ b)
 es liegt eine Berechtigung nach den §§ 69–70 vor;
 c)
 es liegt ein Abschluss der FMS vor.
-3
+1
+
+5
+
+410.700
+
+Schulen
+
 Für eine Berufsmaturität in gestalterischer Richtung muss zusätzlich
 eine gestalterische Prüfung abgelegt werden, sofern keine entsprechende gestalterische Vorbildung nachgewiesen werden kann.
 4
@@ -319,14 +349,9 @@ durchlaufen haben.
 5
 Für Schülerinnen und Schüler der BMS, welche die Ausbildung nach
 der beruflichen Grundbildung absolvieren (BM 2) und nach dem ersten Semester aus der Schule austreten mussten (§ 50), ist ein Wiedereintritt in die BMS ein Mal möglich.
-1
+3
 
-5
-
-410.700
 § 14.
-
-Schulen
 
 Zuweisung und Aufnahme in die Brückenangebote
 
@@ -369,12 +394,6 @@ der BMS bedarf zusätzlich der Zustimmung des Lehrbetriebs. Treten
 die Schülerinnen und Schüler innerhalb von acht Kalendertagen vor
 der Zeugnisklassenkonferenz aus, so erhalten sie ein vollständiges
 Zeugnis.
-2
-Schülerinnen und Schüler einer weiterführenden Schule müssen aus
-der Schule austreten, wenn sie nicht befördert werden und das Unterrichtsjahr nicht wiederholen können.
-3
-Für die Brückenangebote gelten zusätzlich die Bestimmungen des
-Anhangs Ziff. II.
 1
 
 6
@@ -382,6 +401,13 @@ Anhangs Ziff. II.
 Schullaufbahnverordnung
 
 410.700
+
+Schülerinnen und Schüler einer weiterführenden Schule müssen aus
+der Schule austreten, wenn sie nicht befördert werden und das Unterrichtsjahr nicht wiederholen können.
+3
+Für die Brückenangebote gelten zusätzlich die Bestimmungen des
+Anhangs Ziff. II.
+2
 
 3. Aufnahme in Profilklassen und Rückversetzung
 § 18.
@@ -431,20 +457,22 @@ werden.
 Die Lehrperson informiert die Schülerinnen und Schüler rechtzeitig
 über die Lernziele, die Form der Leistungserhebung und die Kriterien
 der Beurteilung.
-4
-Die Leistungserhebungen werden datiert und in Worten, mit Prädikaten, Noten (ab dem 7. Schuljahr) oder einer anderen Bewertungsform beurteilt. Die in dieser Form dokumentierten Leistungserhebungen gelten als Belege für die Beurteilung der Sachkompetenz nach
-§ 30.
-5
-Die datierten und beurteilten Leistungserhebungen werden den
-Schülerinnen und Schülern abgegeben.
 1
 
 7
 
 410.700
-§ 22.
 
 Schulen
+
+Die Leistungserhebungen werden datiert und in Worten, mit Prädikaten, Noten (ab dem 7. Schuljahr) oder einer anderen Bewertungsform beurteilt. Die in dieser Form dokumentierten Leistungserhebungen gelten als Belege für die Beurteilung der Sachkompetenz nach
+§ 30.
+5
+Die datierten und beurteilten Leistungserhebungen werden den
+Schülerinnen und Schülern abgegeben.
+4
+
+§ 22.
 
 Fernbleiben von Leistungserhebungen
 
@@ -484,6 +512,12 @@ Lehrpersonenteams (§ 92), in der BMS auf Antrag der Lernberatung,
 die Massnahmen zum Nachteilsausgleich fest.
 1
 
+8
+
+Schullaufbahnverordnung
+
+410.700
+
 6. Zeugnis
 § 25.
 
@@ -498,17 +532,10 @@ im 8. und 11. Schuljahr sowie in der FMS, WMS, IMS und
 BMS ein Zeugnis;
 b)
 im 9. und 10. Schuljahr sowie den Brückenangeboten ein Zwischenzeugnis.
-1
-
-8
-
-Schullaufbahnverordnung
-
-410.700
-
+3
 Im Brückenangebot Basis erhalten die Schülerinnen und Schüler am
 Ende des ersten und zweiten Trimesters ein Zwischenzeugnis.
-3
+1
 
 § 26.
 
@@ -532,7 +559,7 @@ und die Regelmässigkeit des Schulbesuchs.
 Sachkompetenz im Zeugnis
 
 Die Sachkompetenz wird für alle Pflichtfächer und Wahlpflichtfächer
-beurteilt. Für die Wahlfächer legt die Volksschulleitung oder die Leitung der weiterführenden Schulen fest, ob die Sachkompetenz beurteilt wird.
+beurteilt. Für die Wahlfächer legt die Volksschulleitung oder die Leitung Mittelschulen und Berufsbildung fest, ob die Sachkompetenz beurteilt wird. 10)
 2
 In der BMS wird die Sachkompetenz für alle unterrichteten Fächer
 beurteilt.
@@ -544,12 +571,23 @@ Einschätzung mit Prädikaten abgegeben.
 4
 Im 7.–11. Schuljahr werden die Leistungen in den Fachbereichen oder
 Fächern mit Noten beurteilt und für die Leistungen in den Kompe tenzbereichen der Fächer Deutsch und Mathematik eine Einschätzung mit Prädikaten abgegeben.
-5
-Im 12.–15. Schuljahr werden die Leistungen in den Fächern mit
-Noten beurteilt. Die Leitung der weiterführenden Schulen legt fest,
-ob die Beurteilung mit einer Einschätzung der Leistungen in den
-Kompetenzbereichen der Fächer Deutsch und Mathematik mit Prädikaten ergänzt wird.
 1
+
+10)
+
+§ 27 Abs. 1 geändert durch RRB vom 8. 7. 2014 (wirksam seit 13. 7. 2014).
+
+9
+
+410.700
+
+Schulen
+
+Im 12.–15. Schuljahr werden die Leistungen in den Fächern mit
+Noten beurteilt. Die Leitung Mittelschulen und Berufsbildung legt
+fest, ob die Beurteilung mit einer Einschätzung der Leistungen in den
+Kompetenzbereichen der Fächer Deutsch und Mathematik mit Prädikaten ergänzt wird. 11)
+5
 
 § 28.
 
@@ -563,14 +601,9 @@ bestimmte Auswahl besucht werden muss.
 Wahlfächer sind Fächer, die freiwillig besucht werden können.
 1
 
-9
-
-410.700
 § 29.
 
-Schulen
-
-Individuelle Lernziele im Zeugnis
+Individuelle Lernziele im Zeugnis der Volksschule 12)
 
 Wenn für ein Fachbereich oder ein Fach individuelle Lernziele festgelegt wurden, werden die Leistungen für diesen Fachbereich oder
 dieses Fach mit einem gesonderten Bericht in Worten beurteilt. Die
@@ -606,7 +639,19 @@ Schulleitung ab dem 7. Schuljahr auf Antrag der zuständigen Lehrperson eine Sem
 Note 1 gesetzt.
 1
 
+11)
+12)
+
+§ 27 Abs. 5 geändert durch RRB vom 8. 7. 2014 (wirksam seit 13. 7. 2014).
+§ 29 Titel geändert durch RRB vom 8. 7. 2014 (wirksam seit 13. 7. 2014).
+
+10
+
+Schullaufbahnverordnung
+
 § 31.
+
+410.700
 
 Einschätzung der Sachkompetenz in den Kompetenzbereichen der Fächer Deutsch und Mathematik
 
@@ -627,13 +672,7 @@ und «Grundanforderungen nicht erreicht».
 Für Wahlfächer und die Teilnahme an zusätzlichen Angeboten können andere Prädikate verwendet werden.
 1
 
-10
-
-Schullaufbahnverordnung
-
 § 33.
-
-410.700
 
 Noten für die Beurteilung der Sachkompetenz
 
@@ -681,7 +720,15 @@ a)
 die Einschätzung der Selbst- und Sozialkompetenz;
 b)
 die Festlegung von einem oder zwei Förderzielen.
+1
+
+11
+
+410.700
 3
+
+Schulen
+
 Vom 12.–14. Schuljahr enthält der Lernbericht mindestens:
 a)
 die Rückmeldung der Schülerinnen und Schüler zu Lernen
@@ -689,7 +736,6 @@ und Unterricht;
 b)
 wenn nur ein Zeugnis im Schuljahr ausgestellt wird: den Zwischenstand zur Sachkompetenz in den Fachbereichen oder
 Fächern.
-1
 
 § 36.
 
@@ -702,12 +748,7 @@ Beurteilungsperiode ein.
 Die Lehrpersonen informieren die Schülerinnen und Schüler zu Beginn des Schuljahres, auf welche Kompetenzen sie achten werden.
 1
 
-11
-
-410.700
 § 37.
-
-Schulen
 
 Standortgespräch
 
@@ -743,10 +784,17 @@ Berufsbildnerinnen und -bildner.
 § 38.
 Bei einem markanten Leistungsanstieg oder Leistungsabfall informiert die zuständige Lehrperson die Erziehungsberechtigten, in der
 BMS für die lehrbegleitende Ausbildung (BM 1) die Berufsbildnerinnen und -bildner, über die Leistungsveränderung.
-2
+1
+
+12
+
+Schullaufbahnverordnung
+
+410.700
+
 Auf Wunsch der Erziehungsberechtigten, der Berufsbildnerinnen
 und -bildner und der Schülerinnen und Schüler werden in einem Gespräch die Gründe für die Leistungsveränderung besprochen und gegebenenfalls Massnahmen formuliert.
-1
+2
 
 9. Leistungstests
 § 39.
@@ -756,12 +804,6 @@ Die Leistungstests nach § 57c des Schulgesetzes finden zu Beginn des
 Die Ergebnisse der Leistungstests werden den Schülerinnen und
 Schülern abgegeben.
 1
-
-12
-
-Schullaufbahnverordnung
-
-410.700
 
 IV. Beförderung und Nichtbeförderung, Wiederholen und
 Überspringen
@@ -794,7 +836,14 @@ c)
 verzögerter Entwicklungsstand der Schülerinnen und Schüler;
 d)
 in der Sekundarschule: Wechsel in einen Leistungszug mit höheren Anforderungen.
-2
+1
+
+13
+
+410.700
+
+Schulen
+
 Eine ausserordentliche Wiederholung eines Schuljahres kann auf
 Wunsch des Lehrpersonenteams oder auf Wunsch der Erziehungsberechtigten geprüft werden. Die Erziehungsberechtigten haben die zuständige Lehrperson spätestens 14 Kalendertage vor dem Entscheid
 über die Beförderung oder den Übertritt über ihren Wunsch zu informieren und sie über einen der in Abs. 1 genannten Gründe in Kenntnis zu setzen.
@@ -804,16 +853,15 @@ Schülerinnen und Schülern, die im Auftrag des Staates in einer nichtstaatliche
 Volksschulleitung oder die zuständige Stelle der Gemeinden.
 4
 Im Zeugnis wird «Wiederholung des Schuljahres nach § 41 SLV» eingetragen.
+4bis
+In begründeten Fällen, insbesondere wenn ein weiteres Zuwarten
+die Entwicklungsperspektive verschlechtert, können Schülerinnen
+und Schüler während des Schuljahres in das vorangehende Schuljahr
+wechseln. Für das Verfahren gilt Abs. 3. 13)
 5
 Eine ausserordentliche Wiederholung eines Schuljahres kann in der
 Volksschule in der Regel nur ein Mal stattfinden.
-1
-
-13
-
-410.700
-
-Schulen
+2
 
 11. Beförderung, Nichtbeförderung und Wiederholung in den
 weiterführenden Schulen
@@ -845,7 +893,17 @@ nicht mehr als drei Noten liegen unter 4,0.
 Im Zeugnis wird «befördert» eingetragen.
 1
 
+13)
+
+§ 41 Abs. 4bis eingefügt durch RRB vom 8. 7. 2014 (wirksam seit 13. 7. 2014).
+
+14
+
+Schullaufbahnverordnung
+
 § 44.
+
+410.700
 
 Nichtbeförderung im und Austritt aus dem Gymnasium
 von provisorisch übergetretenen Schülerinnen und Schülern am Ende des 12. Schuljahres
@@ -874,13 +932,7 @@ Sind die Voraussetzungen nach § 43 nicht erfüllt, werden die Schülerinnen und
 In das Zeugnis wird «nicht befördert» eingetragen.
 1
 
-14
-
-Schullaufbahnverordnung
-
 § 46.
-
-410.700
 
 Beförderung in der FMS, IMS, WMS und BMS
 
@@ -906,7 +958,12 @@ Grundbildung absolvieren (BM 2) (§ 50).
 Im Zeugnis wird «befördert» oder «provisorisch befördert» eingetragen.
 1
 
+15
+
+410.700
 § 47.
+
+Schulen
 
 Aufnahme in eine Fachrichtung an der FMS nach der
 1. Klasse
@@ -936,21 +993,14 @@ Nichtbeförderung in der FMS, IMS, WMS und BMS (BM
 
 Schülerinnen und Schüler der FMS, IMS und WMS, die nach einer
 provisorischen Beförderung im vorhergehenden Semester die Voraussetzungen nach § 46 Abs. 1 nicht erfüllen, werden nicht befördert. Vorbehalten bleibt eine ausserordentliche Wiederholung eines Unterrichtsjahres oder eine ausserordentliche Beförderung nach § 52.
-1
-
-15
-
-410.700
-
-Schulen
-
+2
 Schülerinnen und Schüler der BMS für die lehrbegleitende Ausbildung (BM 1), die nach einer provisorischen Beförderung in der BMS
 die Voraussetzungen nach § 46 Abs. 1 nicht erfüllen, werden nicht befördert und müssen aus der Schule austreten. Vorbehalten bleibt eine
 ausserordentliche Wiederholung eines Unterrichtsjahres oder eine
 ausserordentliche Beförderung nach § 52.
 3
 In das Zeugnis wird «nicht befördert» eingetragen.
-2
+1
 
 § 50.
 
@@ -970,7 +1020,14 @@ Wiederholung eines Unterrichtsjahres in den weiterführenden Schulen
 Schülerinnen und Schüler des Gymnasiums und der FMS, IMS und
 WMS, die nicht befördert werden, können das vorausgehende Unterrichtsjahr wiederholen, wenn im Zeugnis die Summe aller Notenabweichungen von 4 nach unten um höchstens den Wert 2 grösser ist als
 die Summe aller Notenabweichungen von 4 nach oben.
-2
+1
+
+16
+
+Schullaufbahnverordnung
+
+410.700
+
 Schülerinnen und Schüler der BMS, welche die Ausbildung nach der
 beruflichen Grundbildung in zwei Jahren absolvieren (BM 2 Teilzeit),
 können das vorausgehende Unterrichtsjahr wiederholen, wenn sie im
@@ -978,7 +1035,7 @@ zweiten oder dritten Semester nicht befördert werden.
 3
 Eine Wiederholung ist in der gleichen weiterführenden Schulart nur
 ein Mal möglich.
-1
+2
 
 § 52.
 
@@ -993,14 +1050,7 @@ unregelmässiger Bildungsgang, insbesondere aufgrund einer
 längeren Krankheit oder eines häufigen Wechsels des Schulsystems;
 b)
 einschneidende persönliche Umstände, die bei den Schülerinnen und Schülern zu einem Leistungsabfall geführt haben.
-1
-
-16
-
-Schullaufbahnverordnung
-
-410.700
-
+2
 Eine ausserordentliche Wiederholung eines Unterrichtsjahres oder
 eine ausserordentliche Beförderung kann auf Wunsch des Lehrpersonenteams oder auf Wunsch der betroffenen Schülerinnen und Schüler
 und ihrer Erziehungsberechtigten oder in der BMS für die lehrbegleitende Ausbildung (BM 1) ihrer Berufsbildnerinnen und -bildnern geprüft werden. Die betroffenen Schülerinnen und Schüler und ihre Erziehungsberechtigten oder ihre Berufsbildnerinnen und -bildner haben die zuständige Lehrperson spätestens 14 Kalendertage vor dem
@@ -1022,7 +1072,13 @@ SLV» oder «befördert nach § 52 SLV» eingetragen.
 6
 Eine ausserordentliche Wiederholung eines Unterrichtsjahres oder
 eine ausserordentliche Beförderung kann in der gleichen weiterführenden Schulart in der Regel nur ein Mal stattfinden.
-2
+1
+
+17
+
+410.700
+
+Schulen
 
 12. Überspringen in den allgemeinbildenden Schulen
 § 53.
@@ -1050,12 +1106,7 @@ Die Schülerinnen und Schüler der Primarschule treten nach dem
 8. Schuljahr in die Sekundarschule über.
 1
 
-17
-
-410.700
 § 55.
-
-Schulen
 
 Verfahren für den Übertritt in einen der drei Leistungszüge
 
@@ -1086,7 +1137,13 @@ E mit erweiterten Anforderungen (E-Zug) oder den Leistungszug P
 mit hohen Anforderungen (P-Zug) übertreten.
 1
 
+18
+
+Schullaufbahnverordnung
+
 § 57.
+
+410.700
 
 Berechtigung für den Übertritt in den E-Zug
 
@@ -1112,17 +1169,10 @@ Die Summe der dreifach gezählten Zeugnisnoten in den Fächern
 Deutsch, Mathematik und Natur/Mensch/Gesellschaft und der eineinhalbfach gezählten Zeugnisnoten in den Fächern Französisch und
 Englisch und der einfach gezählten Zeugnisnoten in den Fächern Gestalten, Musik und Sport ergibt mindestens den Wert 78,75
 (3*D+3*M+3*NMG+1,5*F+1,5*E+G+Mu+Sp≥78,75).
-1
-
-18
-
-Schullaufbahnverordnung
-
-410.700
-
+2
 In das Zeugnis wird «Berechtigung für den Übertritt in den P-, den
 E- und den A-Zug» eingetragen.
-2
+1
 
 VI. Wechsel der Leistungszüge und individuelle Intensivförderung
 in der Sekundarschule
@@ -1146,7 +1196,14 @@ wechseln, wenn im Zwischenzeugnis oder Zeugnis des 9. Schuljahres
 oder im Zwischenzeugnis des 10. Schuljahres die folgende Voraussetzung erfüllt ist:
 Der Durchschnitt der Zeugnis- bzw. Zwischenzeugnisnoten aller
 Pflicht- und Wahlpflichtfächer ergibt mindestens 5,25.
-2
+1
+
+19
+
+410.700
+
+Schulen
+
 In das Zeugnis oder Zwischenzeugnis wird «Wechsel in E-Zug möglich» oder «Wechsel in P-Zug möglich» eingetragen.
 3
 Die Erziehungsberechtigten haben der Schulleitung innert acht Kalendertagen seit Zustellung des Zeugnisses oder Zwischenzeugnisses
@@ -1155,7 +1212,7 @@ höheren Anforderungen wechseln oder nicht.
 4
 Wechseln die Schülerinnen und Schüler in einen Leistungszug mit
 höheren Anforderungen, haben sie während den beiden folgenden Semestern Anspruch auf zusätzliche individuelle Förderung.
-1
+2
 
 § 61.
 
@@ -1171,16 +1228,9 @@ Der Durchschnitt der Zeugnisnoten aller Pflicht- und Wahlpflichtfächer ergibt m
 Im Zeugnis wird «Anspruch auf individuelle Intensivförderung im
 11. Schuljahr» oder «Anspruch auf individuelle Intensivförderung im
 zweiten Semester des 11. Schuljahres» eingetragen.
-1
-
-19
-
-410.700
-
-Schulen
-
-Die Schülerinnen und Schüler können auf die individuelle Intensivförderung im 11. Schuljahr verzichten und stattdessen in einen Leistungszug mit höheren Anforderungen wechseln. Die Erziehungsberechtigten haben die Schulleitung innert acht Kalendertagen seit Zustellung des Zeugnisses über den Verzicht auf die individuelle Intensivförderung und den Wechsel in einen Leistungszug mit höheren Anforderungen zu informieren.
 3
+Die Schülerinnen und Schüler können auf die individuelle Intensivförderung im 11. Schuljahr verzichten und stattdessen in einen Leistungszug mit höheren Anforderungen wechseln. Die Erziehungsberechtigten haben die Schulleitung innert acht Kalendertagen seit Zustellung des Zeugnisses über den Verzicht auf die individuelle Intensivförderung und den Wechsel in einen Leistungszug mit höheren Anforderungen zu informieren.
+1
 
 § 62.
 
@@ -1203,12 +1253,18 @@ Wechsel in einen Leistungszug mit tieferen Anforderungen auf Beginn des 10. oder
 Auf Beginn des 10. oder 11. Schuljahres wechseln Schülerinnen und
 Schüler in einen Leistungszug mit tieferen Anforderungen, wenn sie
 das 9. oder 10. Schuljahr wie folgt abgeschlossen haben:
+1
+
+20
+
+Schullaufbahnverordnung
+
+410.700
+
 Der Durchschnitt der Zeugnisnoten aller Pflicht- und Wahlpflichtfächer liegt unter 4,0.
 2
 In das Zeugnis wird «Wechsel in E-Zug» oder «Wechsel in A-Zug»
 eingetragen.
-1
-
 § 64.
 
 Freiwilliger Wechsel in einen Leistungszug mit tieferen
@@ -1219,12 +1275,6 @@ wechseln.
 2
 Die Erziehungsberechtigten müssen innerhalb von acht Kalendertagen seit Erhalt des Zeugnisses die Schulleitung über den Leistungszugwechsel informieren.
 1
-
-20
-
-Schullaufbahnverordnung
-
-410.700
 
 VII. Übertritt von der Sekundarschule in die weiterführenden
 Schulen
@@ -1263,7 +1313,12 @@ nach § 57 Abs. 2 des Schulgesetzes bestanden haben, können definitiv
 in die entsprechende weiterführende Schule übertreten.
 1
 
+21
+
+410.700
 § 68.
+
+Schulen
 
 Verfahren im 11. Schuljahr für den Übertritt in die BMS
 
@@ -1288,16 +1343,7 @@ für Schülerinnen und Schüler des P-Zugs mindestens
 ab)
 für Schülerinnen und Schüler des E-Zugs mindestens
 5,0; und
-1
-
-21
-
-410.700
-
-Schulen
-
 b)
-
 die Summe der doppelt gezählten Zeugnisnoten in den Fächern Deutsch, Mathematik und Natur/Mensch/Gesellschaft
 und der einfach gezählten Zeugnisnoten in den Fächern Französisch und Englisch ergibt:
 ba)
@@ -1308,6 +1354,8 @@ für Schülerinnen und Schüler des E-Zugs mindestens
 den Wert 40 (2*D+2*M+2*NMG+F+E≥40).
 2
 In das Zeugnis wird «Berechtigung für den Übertritt in das Gymnasium, die FMS, IMS, WMS und BMS» eingetragen.
+1
+
 § 70.
 
 Berechtigung für den Übertritt in die FMS, IMS, WMS
@@ -1332,7 +1380,16 @@ und der einfach gezählten Zeugnisnoten in den Fächern Französisch und Englisc
 ba)
 für Schülerinnen und Schüler des P-Zugs mindestens
 den Wert 32 (2*D+2*M+2*NMG+F+E≥32);
+1
+
+22
+
+Schullaufbahnverordnung
+
+410.700
+
 bb)
+
 für Schülerinnen und Schüler des E-Zugs mindestens
 den Wert 36 (2*D+2*M+2*NMG+F+E≥36);
 bc)
@@ -1341,9 +1398,36 @@ den Wert 42 (2*D+2*M+2*NMG+F+E≥42).
 2
 In das Zeugnis wird «Berechtigung für den Übertritt in die FMS,
 IMS, WMS und BMS» eingetragen.
+
+VIII. Schülerinnen und Schüler mit individuellen Lernzielen in
+der Volksschule 14)
+§ 70a. 15)
+
+Festlegung von individuellen Lernzielen in der Volksschule
+
+In der Volksschule können für Schülerinnen und Schüler mit besonderem Bildungsbedarf in einem Fach oder in mehreren Fächern ganz
+oder teilweise individuelle Lernziele festgelegt werden, wenn:
+a)
+sie Förderangebote oder verstärkte Massnahmen erhalten
+und die Lehrplanziele markant und über eine längere Zeit
+nicht erreichen oder übertreffen; oder
+b)
+sie Unterricht in Deutsch als Zweitsprache erhalten und sie
+aufgrund der fehlenden Sprachkenntnisse die Lehrplanziele
+nicht erreichen können.
+2
+Das zuständige pädagogische Team prüft, ob individuelle Lernziele
+festgelegt werden sollen und formuliert Anträge zuhanden der Schulleitung. Es berücksichtigt dabei die Ergebnisse von Gesprächen mit
+den Erziehungsberechtigten und der Schülerin oder dem Schüler.
+3
+Die Schulleitung entscheidet aufgrund der Anträge über die Festlegung von individuellen Lernzielen. Im letzten Schuljahr vor einem
+Stufenwechsel sollen in der Regel nicht neu individuelle Lernziele
+festgelegt werden; davon ausgenommen sind Schülerinnen und Schüler mit Unterricht in Deutsch als Zweitsprache.
+4
+Das zuständige pädagogische Team überprüft mindestens jährlich, ob
+die individuellen Lernziele angepasst oder aufgehoben werden sollen.
 1
 
-VIII. Schülerinnen und Schüler mit individuellen Lernzielen
 § 71.
 
 Leistungserhebungen und Leistungstests
@@ -1355,28 +1439,30 @@ wie in den Fachbereichen oder Fächern, für die individuelle
 Lernziele festgelegt wurden, die Leistungserhebungen an die
 Leistungsfähigkeit der Schülerinnen und Schüler angepasst
 werden;
-1
-
-22
-
-Schullaufbahnverordnung
-
-410.700
-
 b)
-
 ob die Schülerinnen und Schüler in den Fachbereichen oder
 Fächern, für die individuelle Lernziele festgelegt wurden, an
 den Leistungstests teilnehmen oder nicht.
+1
 
+14)
+15)
+
+Titel VIII geändert durch RRB vom 8. 7. 2014 (wirksam seit 13. 7. 2014).
+§ 70a eingefügt durch RRB vom 8. 7. 2014 (wirksam seit 13. 7. 2014).
+
+23
+
+410.700
 § 72.
 
-Übertritt, Leistungszugwechsel, Anspruch auf individuelle Intensivförderung und Beförderung oder Nichtbeförderung
+Schulen
+
+Übertritt, Leistungszugwechsel, Anspruch auf individuelle Intensivförderung 16)
 
 Bei Schülerinnen und Schülern mit individuellen Lernzielen erfolgt
-der Übertritt, ein Leistungszugwechsel oder der Anspruch auf individuelle Intensivförderung in der Volksschule und die Beförderung oder
-Nichtbeförderung in den weiterführenden Schulen aufgrund einer Gesamtbeurteilung in persönlicher und leistungsmässiger Hinsicht und
-unter besonderer Berücksichtigung der Entwicklungsperspektive.
+der Übertritt, ein Leistungszugwechsel oder der Anspruch auf individuelle Intensivförderung in der Volksschule aufgrund einer Gesamtbeurteilung in persönlicher und leistungsmässiger Hinsicht und unter
+besonderer Berücksichtigung der Entwicklungsperspektive. 17)
 2
 Bei besonders leistungsfähigen Schülerinnen und Schülern gelten die
 regulären Verfahren für den Übertritt, den Leistungszugwechsel, den
@@ -1397,6 +1483,11 @@ der Zeugnismappe Sekundarschule und dem darin enthaltenen Abschlusszertifikat be
 § 74.
 1
 
+§ 75.
+1
+
+Zeugnismappe Sekundarschule
+
 Die Zeugnismappe Sekundarschule enthält:
 a)
 die Zeugnisse und Zwischenzeugnisse des 9.–11. Schuljahres;
@@ -1405,12 +1496,6 @@ die Berechtigung für den Übertritt an die weiterführenden
 Schulen, enthalten im Zeugnis am Ende des 11. Schuljahres;
 c)
 das Abschlusszertifikat.
-
-§ 75.
-1
-
-Zeugnismappe Sekundarschule
-
 Abschlusszertifikat
 
 Das Abschlusszertifikat enthält:
@@ -1425,11 +1510,17 @@ das Ergebnis der Projektarbeit des zweiten Semesters des
 d)
 das Ergebnis des Leistungstests am Ende des 11. Schuljahres.
 
-23
+16)
+17)
+
+§ 72 Titel geändert durch RRB vom 8. 7. 2014 (wirksam seit 13. 7. 2014).
+§ 72 Abs. 1 geändert durch RRB vom 8. 7. 2014 (wirksam seit 13. 7. 2014).
+
+24
+
+Schullaufbahnverordnung
 
 410.700
-
-Schulen
 
 14. Weiterführende Schulen
 § 76.
@@ -1498,11 +1589,11 @@ Ergänzende Abschlusszertifikate
 Es können, sofern sie von der Schule angeboten werden und die Voraussetzungen erfüllt werden, zusätzliche Abschlusszertifikate erworben werden.
 1
 
-24
-
-Schullaufbahnverordnung
+25
 
 410.700
+
+Schulen
 
 X. Verfahren und Zuständigkeiten
 15. Zeugnisklassenkonferenz
@@ -1551,11 +1642,11 @@ setzen die Fachlehrpersonen die Zeugnisfachnoten für die
 Beurteilung nach § 30 und bei einer Einschätzung die Zeugnisprädikate nach § 31 fest;
 1
 
-25
+26
+
+Schullaufbahnverordnung
 
 410.700
-
-Schulen
 
 b)
 
@@ -1596,13 +1687,12 @@ Die Zeugnisse der BMS für die lehrbegleitende Ausbildung (BM 1)
 werden zusätzlich den Lehrbetrieben zugestellt.
 1
 
-26
-
-Schullaufbahnverordnung
-
-§ 86.
+27
 
 410.700
+§ 86.
+
+Schulen
 
 Kenntnisnahme der Zeugnisse und Zwischenzeugnisse in
 den allgemeinbildenden Schulen
@@ -1655,13 +1745,14 @@ die zu verwendenden Formulare für die Zeugnismappe
 Volksschule;
 1
 
-27
+28
 
-410.700
+Schullaufbahnverordnung
+
 c)
 d)
 
-Schulen
+410.700
 
 die vom 1.–11. Schuljahr zu verwendenden Formulare für die
 Lernberichte;
@@ -1672,9 +1763,7 @@ für das 12.–14. Schuljahr: die Mindestvorgaben für die Gestaltung der Lernbe
 
 Durchführung der Aufnahmeprüfungen
 
-Die Volksschulleitung und die Leitung der weiterführenden Schulen
-legen in Richtlinien 2) die Prüfungsinhalte für die Aufnahmeprüfungen
-fest.
+Die Volksschulleitung und die Leitung Mittelschulen und Berufsbildung legen in Richtlinien 18) die Prüfungsinhalte für die Aufnahmeprüfungen fest. 19)
 2
 Sie sorgen für die Durchführung der Aufnahmeprüfungen durch eine
 Stelle des Erziehungsdepartements oder durch eine Schulleitung der
@@ -1707,17 +1796,18 @@ nehmen die Pflichten und Rechte, die nach dieser Verordnung den Erziehungsberech
 Vertrauens beiziehen.
 1
 
-2)
-
 § 90 Abs. 1: Diese Richtlinien können beim Erziehungsdepartement, Bereich
 Bildung, oder auf der Webseite des Erziehungsdepartements eingesehen
 werden.
+19)
+§ 90 Abs. 1 geändert durch RRB vom 8. 7. 2014 (wirksam seit 13. 7. 2014).
+18)
 
-28
-
-Schullaufbahnverordnung
+29
 
 410.700
+
+Schulen
 
 21. Information der Schulleitungen anderer Schulstufen
 § 94.
@@ -1744,8 +1834,8 @@ XII. Ausführungsbestimmungen
 Ausführungsbestimmungen zu dieser Verordnung können erlassen:
 a)
 für die Volksschule: die Volksschulleitung;
-b)
-für die weiterführenden Schulen: die Leitung der weiterführenden Schulen.
+b) 20) für die weiterführenden Schulen: die Leitung Mittelschulen
+und Berufsbildung.
 
 XIII. Übergangs- und Schlussbestimmungen
 § 97.
@@ -1757,35 +1847,32 @@ lit. a und b der Übergangsverordnung Schulharmonisierung vom 31.
 Januar 2012 gelten weiterhin die bisherigen Erlasse.
 1
 
+20)
+
+§ 96 lit. b geändert durch RRB vom 8. 7. 2014 (wirksam seit 13. 7. 2014).
+
+30
+
+Schullaufbahnverordnung
+
 § 98.
-
-Änderung anderer Erlasse
-
-Folgende Erlasse werden geändert: 3)
-1.
-Die Prüfungsverordnung WMS vom 20. Dezember 2011 4)
-wird wie folgt geändert:
-Diese Änderung wird sofort wirksam. 5)
-1
-
-Die Änderungen werden hier nicht abgedruckt.
-SG 424.200.
-5)
-Wirksam seit 16. 9. 2012.
-3)
-4)
-
-29
 
 410.700
 
-Schulen
+Änderung anderer Erlasse
+
+Folgende Erlasse werden geändert: 21)
+1.
+Die Prüfungsverordnung WMS vom 20. Dezember 2011 22)
+wird wie folgt geändert:
+Diese Änderung wird sofort wirksam. 23)
+1
 
 2
 
 2.
 
-Die Verordnung über die Berufsmaturität (Berufsmaturitätsverordnung) vom 1. Februar 2011 6) wird wie folgt geändert:
+Die Verordnung über die Berufsmaturität (Berufsmaturitätsverordnung) vom 1. Februar 2011 24) wird wie folgt geändert:
 Die Änderung wird auf Beginn des Schuljahres 2018/19 am 13. August
 2018 wirksam.
 § 99.
@@ -1797,146 +1884,155 @@ Folgende Erlasse werden aufgehoben:
 1.
 per 11. August 2013:
 a)
-Verordnung über die Anmeldefristen bei Schüleraufnahmen vom 10. April 1985; 7)
+Verordnung über die Anmeldefristen bei Schüleraufnahmen vom 10. April 1985; 25)
 b)
 Verordnung über die Lernbeurteilung und die Klassenwiederholung an der Primarschule vom 24. März
-1998; 8)
+1998; 26)
 c)
 Verordnung über die Abschlussprüfungen an der
-Kaufmännischen Vorbereitungsschule (Prüfungsverordnung KVS) vom 9. Mai 2000. 9)
+Kaufmännischen Vorbereitungsschule (Prüfungsverordnung KVS) vom 9. Mai 2000. 27)
 2.
 per 16. August 2015:
 a)
 Verordnung betreffend die Beurteilung des Lernens
 der Orientierungsschülerinnen und -schüler sowie
 den Übertritt von der Orientierungsschule an die
-Weiterbildungsschule oder an ein Gymnasium (Lernbeurteilungsverordnung OS) vom 10. Juni 2003. 10)
+Weiterbildungsschule oder an ein Gymnasium (Lernbeurteilungsverordnung OS) vom 10. Juni 2003. 28)
 3.
 per 31. Dezember 2015:
 a)
 Verordnung über die Aufnahmebedingungen der
 Weiterbildungsschule (Aufnahmeverordnung WBS)
-vom 2. Dezember 2003. 11)
+vom 2. Dezember 2003. 29)
 4.
 per 13. August 2017:
 a)
 Verordnung betreffend die Promotion und Leistungsbeurteilung an der Weiterbildungsschule (Lernbeurteilungsverordnung WBS) vom 2. Dezember
-2003. 12)
-5.
-per 31. Dezember 2017:
-a)
-Verordnung über die Aufnahme in die Brückenangebote (Aufnahmeverordnung Brückenangebote) vom
-19. September 2000; 13)
-b)
-Verordnung über die Aufnahmebedingungen der
-Gymnasien (Aufnahmeverordnung Gymnasien) vom
-9. Dezember 2003; 14)
+2003. 30)
 
+Die Änderungen werden hier nicht abgedruckt.
+SG 424.200.
+23)
+Wirksam seit 16. 9. 2012.
+24)
 SG 424.100.
+25)
 SG 410.400.
-8)
+26)
 SG 412.500.
-9)
+27)
 SG 413.770.
-10)
+28)
 SG 413.100.
-11)
+29)
 SG 413.300.
-12)
+30)
 SG 413.310.
-13)
-SG 413.400.
-14)
-SG 413.800.
-6)
-7)
+21)
+22)
 
-30
-
-Schullaufbahnverordnung
+31
 
 410.700
-
-c)
+5.
 
 6.
 
 7.
 
+Schulen
+
+per 31. Dezember 2017:
+a)
+Verordnung über die Aufnahme in die Brückenangebote (Aufnahmeverordnung Brückenangebote) vom
+19. September 2000; 31)
+b)
+Verordnung über die Aufnahmebedingungen der
+Gymnasien (Aufnahmeverordnung Gymnasien) vom
+9. Dezember 2003; 32)
+c)
 Verordnung über die Aufnahmebedingungen der
 Fachmaturitätsschule (Aufnahmeverordnung FMS)
-vom 7. Dezember 2004; 15)
+vom 7. Dezember 2004; 33)
 d)
 Verordnung über die Aufnahmebedingungen der Informatikmittelschule (Aufnahmeverordnung IMS)
-vom 18. März 2003; 16)
+vom 18. März 2003; 34)
 e)
 Verordnung über die Aufnahmebedingungen der
 Wirtschaftsmittellschule
 (Aufnahmeverordnung
-WMS) vom 18. Januar 2011. 17)
+WMS) vom 18. Januar 2011. 35)
 per 12. August 2018:
 a)
 Verordnung über die Lernbeurteilung und die Berichte über das Lern-, Arbeits- und Sozialverhalten
-der Schule für Brückenangebote (Lernbeurteilungsverordnung SBA) vom 22. August 2000; 18)
+der Schule für Brückenangebote (Lernbeurteilungsverordnung SBA) vom 22. August 2000; 36)
 b)
 Verordnung über die Zeugnisse, die Promotionen
 und Remotionen an der Kaufmännischen Vorbereitungsschule (Promotionsverordnung KVS) vom 14.
-Dezember 1999. 19)
+Dezember 1999. 37)
 per 15. August 2021:
 a)
 Verordnung über die Zeugnisse, die Promotionen
 und Remotionen an der Fachmaturitätsschule BaselStadt (Promotionsverordnung FMS) vom 10. Mai
-2005; 20)
+2005; 38)
 b)
 Verordnung über die Zeugnisse, die Promotionen
 und Remotionen sowie die Lernberichte an den
-Gymnasien Basel-Stadt (Lernbeurteilungsverordnung Gymnasien) vom 23. Januar 1996; 21)
+Gymnasien Basel-Stadt (Lernbeurteilungsverordnung Gymnasien) vom 23. Januar 1996; 39)
 c)
 Verordnung über die Zeugnisse, die Promotionen
 und Remotionen an der Wirtschaftsmittelschule
 (Promotionsverordnung WMS) vom 14. Dezember
-1999; 22)
+1999; 40)
 d)
 Verordnung über die Zeugnisse, die Promotionen
-und Remotionen an der Informatikmittelschule (Promotionsverordnung IMS) vom 17. Dezember 2002. 23)
+und Remotionen an der Informatikmittelschule (Promotionsverordnung IMS) vom 17. Dezember 2002. 41)
+
+SG 413.400.
+SG 413.800.
+33)
+SG 413.630.
+34)
+SG 413.730.
+35)
+SG 413.700.
+36)
+SG 413.410.
+37)
+SG 413.760.
+38)
+SG 413.620.
+39)
+SG 413.810.
+40)
+SG 413.715.
+41)
+SG 413.740.
+31)
+32)
+
+32
+
+Schullaufbahnverordnung
+
+410.700
 
 Schlussbestimmung
 Diese Verordnung ist zu publizieren. Sie wird, abgesehen von § 4 Abs.
 2, wirksam
-
-SG 413.630.
-SG 413.730.
-17)
-SG 413.700.
-18)
-SG 413.410.
-19)
-SG 413.760.
-20)
-SG 413.620.
-21)
-SG 413.810.
-22)
-SG 413.715.
-23)
-SG 413.740.
-15)
-16)
-
-31
-
-410.700
-
-Schulen
-
-a) für die Primarstufe auf Beginn des Schuljahres 2013/14 am 12. August 2013. Die Leistungen in den Kompetenzbereichen der Fachbereiche oder Fächer (§ 27) werden ab dem Schuljahr 2015/16 eingeschätzt;
+a) für die Primarstufe auf Beginn des Schuljahres 2013/14 am 12. August 2013; 42)
 b) für die Sekundarschule auf Beginn des Schuljahres 2015/16 am 17.
 August 2015;
 c) für die weiterführenden Schulen auf Beginn des Schuljahres
 2018/19 am 13. August 2018.
 § 4 Abs. 2 wird am 1. Januar 2016 wirksam. Den Zeitpunkt der Wirksamkeit der Änderungen und Aufhebungen anderer Erlasse bestimmen §§ 98 und 99.
 
-32
+42)
+
+Schlussbestimmung lit. a geändert durch RRB vom 8. 7. 2014 (wirksam seit
+13. 7. 2014.
+
+33
 
 Schullaufbahnverordnung
 
