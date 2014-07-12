@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "412.750"
 title: "Verordnung über die Schulung und Förderung von Schülerinnen und Schülern mit besonderem Bildungsbedarf"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/20322/de"
+version: "2014-07-13"
+source: "https://www.lexfind.ch/tolv/20328/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4671"
 format: "pdf"
 ---
@@ -16,16 +16,15 @@ Sonderpädagogik: V
 Verordnung über die Schulung und Förderung von
 Schülerinnen und Schülern mit besonderem Bildungsbedarf
 (Sonderpädagogikverordnung; SPV)
-Vom 21. Dezember 2010 (Stand 1. Januar 2014)
+Vom 21. Dezember 2010 (Stand 13. Juli 2014)
 Der Regierungsrat,
-gestützt auf §§ 74 Abs. 2 lit. g und 130 Abs. 3 des Schulgesetzes
-vom 4. April 1929 1), in Ausführung der Interkantonalen Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik vom
-25. Oktober 2007 2) und der Interkantonalen Vereinbarung für Soziale
-Einrichtungen (IVSE) vom 13. Dezember 2002 3), auf Antrag des Erziehungsrates,
+gestützt auf §§ 74 Abs. 2 lit. g und 130 Abs. 3 des Schulgesetzes vom
+4. April 1929 1), in Ausführung der Interkantonalen Vereinbarung über
+die Zusammenarbeit im Bereich der Sonderpädagogik vom 25. Oktober 2007 2) und der Interkantonalen Vereinbarung für Soziale Einrichtungen (IVSE) vom 13. Dezember 2002 3), auf Antrag des Erziehungsrates,
 beschliesst:
 
 I. Allgemeine Bestimmungen
-§ 1.
+§ 1
 
 Gegenstand
 
@@ -36,7 +35,7 @@ nicht Gegenstand dieser Verordnung; sie richtet sich nach § 64a des
 Schulgesetzes oder nach dem Gesetz betreffend die kantonale Jugendhilfe vom 17. Oktober 1984.
 1
 
-§ 2.
+§ 2
 
 Schülerinnen und Schüler mit besonderem Bildungsbedarf
 
@@ -44,7 +43,9 @@ Schülerinnen und Schüler haben einen besonderen Bildungsbedarf,
 wenn sie mit dem Grundangebot der Schule nicht ausreichend gefördert werden können.
 2
 Ein besonderer Bildungsbedarf kann sich ergeben aufgrund von
-Leistungsschwäche, Behinderungen, mangelnden Deutschkenntnissen, auffälligen Verhaltensweisen, besonderen Biografien oder besonderer Leistungsfähigkeit.
+Leistungsschwäche, Behinderungen, mangelnden Deutschkenntnissen,
+auffälligen Verhaltensweisen, besonderen Biografien oder besonderer
+Leistungsfähigkeit.
 1
 
 SG 410.100.
@@ -60,13 +61,12 @@ SG 869.100.
 
 Kindergärten / Primraschulen / Schulen für Behinderte
 
-§ 3.
+§ 3
 
 Ziele der sonderpädagogischen Schulung und Förderung
 
-Die sonderpädagogische Schulung und Förderung soll die Schülerinnen und Schüler mit besonderem Bildungsbedarf so unterstützen,
-dass sie eine ihren Begabungen und Fähigkeiten entsprechende Bildung erhalten, die sie mindestens in die Lage versetzt, soweit und so
-selbstständig wie möglich am gesellschaftlichen Leben teilzunehmen.
+Die sonderpädagogische Schulung und Förderung soll die Schülerinnen und Schüler mit besonderem Bildungsbedarf so unterstützen, dass
+sie eine ihren Begabungen und Fähigkeiten entsprechende Bildung erhalten, die sie mindestens in die Lage versetzt, soweit und so selbstständig wie möglich am gesellschaftlichen Leben teilzunehmen.
 2
 Die sonderpädagogische Schulung und Förderung soll angemessen
 und ausreichend sein. Die Schülerinnen und Schüler, welche der Förderung am dringendsten bedürfen, sind vorrangig zu berücksichtigen.
@@ -76,7 +76,7 @@ möglich, integrativ im Rahmen der Regelschulen erfolgen. 4)
 1
 
 II. Förderangebote
-§ 4.
+§ 4
 
 Förderangebote
 
@@ -109,15 +109,15 @@ Konzepten für die Lernorganisation für Schülerinnen und Schüler mit
 besonderem Bildungsbedarf fest, wie die Förderangebote an ihrer
 Schule organisiert werden.
 6
-Die Förderangebote werden durch die der Schule zugeteilten kollektiven Ressourcen finanziert.
+Die Förderangebote werden durch die der Schule zugeteilten
+kollektiven Ressourcen finanziert.
 1
 
-§ 5.
+§ 5
 
 Pädagogische Teams
 
-Das zuständige pädagogische Team nach § 63b Abs. 2 des Schulgesetzes besteht aus den Lehrpersonen und Fachpersonen, die für den
-Unterricht und die Förderung einer oder mehrerer Klassen zuständig
+Das zuständige pädagogische Team nach § 63b Abs. 2 des Schulgesetzes besteht aus den Lehrpersonen und Fachpersonen, die für den Unterricht und die Förderung einer oder mehrerer Klassen zuständig
 sind.
 1
 
@@ -132,23 +132,21 @@ sind.
 
 Sonderpädagogik: V
 
-§ 6. 7)
+§ 6 7)
 
 412.750
 
 Entscheid über Förderangebote und Verteilung der Förderressourcen
 
-Das zuständige pädagogische Team stellt den Förderbedarf der
-Schülerinnen und Schüler fest.
+Das zuständige pädagogische Team stellt den Förderbedarf der Schülerinnen und Schüler fest.
 2
 Es formuliert zuhanden der Schulleitung mögliche Massnahmen, um
-den festgestellten Förderbedarf zu decken. Es berücksichtigt dabei
-die Ergebnisse von Gesprächen mit den Erziehungsberechtigten, den
+den festgestellten Förderbedarf zu decken. Es berücksichtigt dabei die
+Ergebnisse von Gesprächen mit den Erziehungsberechtigten, den
 Schülerinnen und Schülern und allfällige Stellungnahmen von Fachpersonen.
 3
 Die Schulleitung entscheidet, mit welchen Förderangeboten die
-Schülerinnen und Schüler unterstützt werden und verteilt die Förderressourcen wenn immer möglich auf die einzelnen Klassen, Gruppen und wo nötig einzelne Schülerinnen und Schüler. Sie kann Förderressourcen auch an die pädagogischen Teams verteilen, die die
-Förderressourcen eigenständig einsetzen können.
+Schülerinnen und Schüler unterstützt werden und verteilt die Förderressourcen wenn immer möglich auf die einzelnen Klassen, Gruppen und wo nötig einzelne Schülerinnen und Schüler. Sie kann Förderressourcen auch an die pädagogischen Teams verteilen, die die Förderressourcen eigenständig einsetzen können.
 4
 Beim Entscheid über die Förderangebote und bei der Verteilung der
 Förderressourcen werden vorrangig die Schülerinnen und Schüler berücksichtigt, die den dringendsten Förderbedarf haben.
@@ -159,23 +157,22 @@ oder die zeitliche Dringlichkeit verändert, so verlagert die Schulleitung die F
 Schülerinnen und Schüler, die keine Förderangebote erhalten, werden im Rahmen des Grundangebots der Regelschulen gefördert.
 1
 
-§ 6a. 8)
+§ 6a 8)
 
 Förderform und Förderpersonen
 
-Die Schülerinnen und Schüler können durch die Förderung der gesamten Klasse, innerhalb einer Gruppe oder wo nötig auch einzeln
-gefördert werden.
+Die Schülerinnen und Schüler können durch die Förderung der gesamten Klasse, innerhalb einer Gruppe oder wo nötig auch einzeln gefördert werden.
 2
 Die Förderung übernehmen Fach- oder Lehrpersonen. Sie können
 von Assistenzpersonen mit Qualifikation oder von Praktikantinnen
 und Praktikanten unterstützt werden.
 3
 Bei der Wahl der Förderform und der für die Förderung zuständigen
-Personen berücksichtigt die Schulleitung die Vorschläge der
-pädagogischen Teams und die der Schule insgesamt für Förderangebote zur Verfügung stehenden Ressourcen.
+Personen berücksichtigt die Schulleitung die Vorschläge der pädagogischen Teams und die der Schule insgesamt für Förderangebote zur
+Verfügung stehenden Ressourcen.
 1
 
-§ 7. 9)
+§ 7 9)
 
 Umsetzung und periodische Überprüfung der Förderangebote
 
@@ -197,7 +194,7 @@ nach einem Jahr, die Angemessenheit und Wirksamkeit der Förderangebote.
 3
 
 412.750
-§ 8.
+§ 8
 
 Kindergärten / Primraschulen / Schulen für Behinderte
 
@@ -205,15 +202,15 @@ Gemeinsame Förderangebote mehrerer Schulen
 
 Mehrere Schulen können einzelne Förderangebote gemeinsam bereitstellen; ausgenommen ist die schulische Heilpädagogik.
 2
-Die Gestaltung des Förderangebots sowie die Verteilung der entsprechenden Förderressourcen auf die Klassen, Gruppen oder wo nötig einzelnen Schülerinnen und Schüler erfolgt gemeinsam durch die
-beteiligten Schulleitungen. 10)
+Die Gestaltung des Förderangebots sowie die Verteilung der entsprechenden Förderressourcen auf die Klassen, Gruppen oder wo nötig
+einzelnen Schülerinnen und Schüler erfolgt gemeinsam durch die beteiligten Schulleitungen. 10)
 3
 Für alle anderen Aufgaben, insbesondere für die Anstellung der
 Fachpersonen, ist die Schulleitung zuständig, an deren Standort das
 Förderangebot bereitgestellt wird.
 1
 
-§ 8a. 11)
+§ 8a 11)
 
 Förderangebote für Schülerinnen und Schüler einer Privatschule
 
@@ -225,12 +222,12 @@ Der Staat übernimmt keine Kosten, die für Förderangebote von Privatschulen an
 
 III. Verstärkte Massnahmen während der obligatorischen
 Schulzeit
-§ 9.
+§ 9
 
 Verstärkte Massnahmen
 
-Verstärkte Massnahmen sind Unterstützungsangebote, die sich
-durch eines oder mehrere der folgenden Merkmale auszeichnen:
+Verstärkte Massnahmen sind Unterstützungsangebote, die sich durch
+eines oder mehrere der folgenden Merkmale auszeichnen:
 a)
 lange Dauer;
 b)
@@ -243,13 +240,14 @@ oder den Lebenslauf der Schülerin oder des Schülers.
 Sie werden durch die den Schülerinnen und Schülern individuell zugeteilten Ressourcen finanziert. 13)
 1
 
-§ 10.
+§ 10
 
 Zuteilung von verstärkten Massnahmen
 
 Erweisen sich die festgelegten Förderangebote als nicht ausreichend,
 prüft die Schulleitung mit dem zuständigen pädagogischen Team am
-runden Tisch, ob die Möglichkeiten der Schule im Rahmen des Grundangebotes und des Förderangebotes ausgeschöpft sind.
+runden Tisch, ob die Möglichkeiten der Schule im Rahmen des
+Grundangebotes und des Förderangebotes ausgeschöpft sind.
 1
 
 § 8 Abs. 2 in der Fassung des RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
@@ -271,8 +269,8 @@ Sonderpädagogik: V
 Stehen keine weiteren wirksamen Massnahmen im Rahmen des
 Grundangebotes und des Förderangebotes zur Verfügung, so beantragt die Schulleitung bei der Leiterin oder dem Leiter Volksschule
 bzw. der zuständigen Stelle der Gemeinden eine verstärkte Massnahme. Im letzten Schuljahr vor einem Stufenwechsel sollen in der Regel
-keine neuen Anträge mehr gestellt werden, ausgenommen im Jahr
-vor dem Übertritt vom Kindergarten in die Primarschule.
+keine neuen Anträge mehr gestellt werden, ausgenommen im Jahr vor
+dem Übertritt vom Kindergarten in die Primarschule.
 3
 Die Schulleitung meldet die Schülerin oder den Schüler beim schulpsychologischen Dienst zur Abklärung an und informiert die Erziehungsberechtigten über die Anmeldung.
 4
@@ -282,9 +280,7 @@ der Schulleitung und des standardisierten Abklärungsverfahrens
 die Stellungnahme der Erziehungsberechtigten zu seiner Abklärung
 und den möglichen Massnahmen ein. Der Abklärungsbericht wird mit
 der Stellungnahme der Erziehungsberechtigten und dem Antrag der
-Schulleitung der Stabsstelle Zusätzliche Unterstützung zur Vorbereitung des Entscheids zuhanden der zuständigen Schulkreisleitung oder
-der zuständigen Stelle der Gemeinden bzw. der zuständigen Stelle der
-Gemeinden zugestellt. 14)
+Schulleitung der Stabsstelle Zusätzliche Unterstützung zur Vorbereitung des Entscheids zuhanden der Leiterin oder des Leiters Volksschule bzw. der zuständigen Stelle der Gemeinden zugestellt. 14)
 5
 Wenn die Grundlagen für die Entscheidung nicht eindeutig oder die
 Beteiligten sich uneinig sind, wird der Entscheid durch die Stabsstelle
@@ -320,7 +316,7 @@ Schülerinnen und Schüler, die keine verstärkten Massnahmen erhalten, werden i
 5
 
 412.750
-§ 10a. 18)
+§ 10a 18)
 
 Kindergärten / Primraschulen / Schulen für Behinderte
 
@@ -336,7 +332,7 @@ Für das Verfahren auf Zuteilung einer verstärkten Massnahme gelten die Bestimm
 Schülerinnen und Schüler, die keine verstärkte Massnahmen erhalten, müssen im Rahmen des Grund- und Förderangebots der Privatschule gefördert werden.
 1
 
-§ 11. 19)
+§ 11 19)
 
 Schulungsform
 
@@ -351,7 +347,7 @@ Lern- und Verhaltensstörungen der Schülerin oder des Schülers –
 überfordert ist.
 1
 
-§ 12.
+§ 12
 
 Integrative Schulung
 
@@ -382,14 +378,14 @@ Lektionen, über die Lernziele und die Beurteilung ab.
 
 Sonderpädagogik: V
 
-§ 12a. 21)
+§ 12a 21)
 
 412.750
 
 Integrative Schulung von Schülerinnen und Schülern einer Privatschule
 
-Schülerinnen und Schüler einer Privatschule können integrativ in
-der Privatschule geschult werden, wenn:
+Schülerinnen und Schüler einer Privatschule können integrativ in der
+Privatschule geschult werden, wenn:
 a)
 sie in einer Regelklasse mit regulären Lernzielen, regulären
 Lehrpersonen und einer adäquaten Klassengrösse unterrichtet werden;
@@ -412,7 +408,7 @@ Kind ohne Behinderung den Weg selbstständig zu Fuss oder mit den
 öffentlichen Verkehrsmitteln bewältigen könnte.
 1
 
-§ 13.
+§ 13
 
 Separative Schulung
 
@@ -427,7 +423,7 @@ in Privatschulen, sofern kein ausreichendes Angebot an staatlichen Schulen oder 
 d) 22) …
 1
 
-§ 14.
+§ 14
 
 Beginn und Dauer
 
@@ -448,22 +444,21 @@ zum Ende der Schulstufe.
 7
 
 412.750
-§ 15. 23)
+§ 15 23)
 
 Kindergärten / Primraschulen / Schulen für Behinderte
 
 Änderung der Schulungsform, der Leistungsanbieterin
 oder des Leistungsanbieters
 
-Eine Änderung der Schulungsform, der Leistungsanbieterin oder
-des Leistungsanbieters muss nach dem in § 10 festgelegten Verfahren
-beantragt und entschieden werden.
+Eine Änderung der Schulungsform, der Leistungsanbieterin oder des
+Leistungsanbieters muss nach dem in § 10 festgelegten Verfahren beantragt und entschieden werden.
 2
 Die Änderung der Schulungsform, der Leistungsanbieterin oder des
 Leistungsanbieters beginnt in der Regel mit dem neuen Schuljahr.
 1
 
-§ 16.
+§ 16
 
 Fahrten
 
@@ -482,14 +477,14 @@ Schulleitung. Sie oder er kann die Notwendigkeit einer Fahrt zur
 Schule zuvor durch den Kinder- und Jugendgesundheitsdienst oder
 den schulpsychologischen Dienst abklären lassen. 24)
 4
-Bei den Entscheiden werden die Ergebnisse von Gesprächen mit
-den Erziehungsberechtigten berücksichtigt.
+Bei den Entscheiden werden die Ergebnisse von Gesprächen mit den
+Erziehungsberechtigten berücksichtigt.
 5
 Für die Organisation der Fahrten ist die zuständige Schulleitung verantwortlich.
 1
 
 IV. Verstärkte Massnahmen nach der obligatorischen Schulzeit
-§ 17. 25)
+§ 17 25)
 Nach der obligatorischen Schulzeit können ausnahmsweise verstärkte Massnahmen verlängert werden.
 2
 Eine Verlängerung ist möglich, wenn die folgenden beiden Voraussetzungen vorliegen:
@@ -531,7 +526,7 @@ Sie ist bis längstens zum vollendeten 20. Altersjahr möglich.
 3
 
 V. Einschulung und Stufenwechsel
-§ 18.
+§ 18
 
 Verfahren bei der Einschulung
 
@@ -545,7 +540,7 @@ Die Schulleitung entscheidet über die Zuteilung von Förderangeboten oder stell
 16 gelten analog.
 1
 
-§ 19.
+§ 19
 
 Verfahren beim Stufenwechsel
 
@@ -572,7 +567,7 @@ eine verstärkte Massnahme. Es gelten die §§ 4–16.
 Kindergärten / Primraschulen / Schulen für Behinderte
 
 VI. Förderplanung, Verpflichtungen und Dispensation
-§ 20.
+§ 20
 
 Förderplanung
 
@@ -588,39 +583,34 @@ die Schülerin oder der Schüler auch in der neuen Schulstufe mit einer
 verstärkten Massnahme oder einem Förderangebot unterstützt werden wird.
 1
 
-§ 21.
+§ 21
 
 Verpflichtungen und Dispensationen
 
 Die Schulleitung kann nach § 66 des Schulgesetzes Schülerinnen und
-Schüler zu zusätzlichem Unterricht und zu Förderangeboten verpflichten, wenn es für das schulische Fortkommen notwendig ist, oder
-im Rahmen der Absenzen- und Disziplinarverordnung vom Unterricht oder von einzelnen Unterrichtsfächern oder -stunden dispensieren. 27)
+Schüler zu zusätzlichem Unterricht und zu Förderangeboten verpflichten, wenn es für das schulische Fortkommen notwendig ist, oder im
+Rahmen der Absenzen- und Disziplinarverordnung vom Unterricht
+oder von einzelnen Unterrichtsfächern oder -stunden dispensieren. 27)
 1
 
 VIbis. Individuelle Lernziele 28)
-§ 21a. 29)
-Für Schülerinnen und Schüler mit besonderem Bildungsbedarf, die
-Förderangebote oder verstärkte Massnahmen erhalten und die Lehrplanziele markant und über eine längere Zeit nicht erreichen oder
-übertreffen, können in einem Fach oder in mehreren Fächern ganz
-oder teilweise individuelle Lernziele festgelegt werden.
-2
-Das zuständige pädagogische Team prüft, ob individuelle Lernziele
-festgelegt werden sollen und formuliert Anträge zuhanden der Schulleitung. Es berücksichtigt dabei die Ergebnisse von Gesprächen mit
-den Erziehungsberechtigten und der Schülerin oder dem Schüler.
-3
-Die Schulleitung entscheidet aufgrund der Anträge über die Festlegung von individuellen Lernzielen. Im letzten Schuljahr vor einem
-Stufenwechsel sollen in der Regel nicht neu individuelle Lernziele
-festgelegt werden.
-4
-Das zuständige pädagogische Team überprüft mindestens jährlich,
-ob die individuellen Lernziele angepasst oder aufgehoben werden sollen.
+§ 21a 29)
+
+VII. Übertragung von Aufgaben an Private
+§ 22
+
+Schulung durch anerkannte nichtstaatliche Sonderschulen und durch anerkannte nichtstaatliche Fachzentren
+
+Zur Sicherstellung eines ausreichenden Angebots kann das Erziehungsdepartement anerkannte nichtstaatliche Sonderschulen und anerkannte nichtstaatliche Fachzentren mit Aufgaben im Bereich der
+verstärkten Massnahmen, insbesondere der Sonderschulung, beauftragen.
 1
 
 § 20 Abs. 1 geändert durch RRB vom 24. 5. 2011 (wirksam seit 15. 8. 2011).
 § 21 geändert durch RRB vom 18. 6. 2013 (wirksam seit 1. 1. 2014).
 Titel VIbis eingefügt durch RRB vom 24. 5. 2011 (wirksam seit 15. 8. 2011).
 29)
-§ 21a eingefügt durch RRB vom 24. 5. 2011 (wirksam seit 15. 8. 2011).
+§ 21a (eingefügt durch RRB vom 24. 5. 2011) aufgehoben durch Ziff. II des
+RRB vom 8. 7. 2014 (wirksam seit 13. 7. 2014).
 26)
 27)
 28)
@@ -631,14 +621,6 @@ Sonderpädagogik: V
 
 412.750
 
-VII. Übertragung von Aufgaben an Private
-§ 22.
-
-Schulung durch anerkannte nichtstaatliche Sonderschulen und durch anerkannte nichtstaatliche Fachzentren
-
-Zur Sicherstellung eines ausreichenden Angebots kann das Erziehungsdepartement anerkannte nichtstaatliche Sonderschulen und anerkannte nichtstaatliche Fachzentren mit Aufgaben im Bereich der
-verstärkten Massnahmen, insbesondere der Sonderschulung, beauftragen.
-2
 Zu diesem Zweck schliesst die Leiterin oder der Leiter der Volksschulen mit der Leistungsanbieterin oder dem Leistungsanbieter eine
 Leistungsvereinbarung ab. In der Vereinbarung werden insbesondere
 festgelegt: 30)
@@ -650,9 +632,9 @@ c)
 die Berichterstattung, das Controlling, das Finanz- und Rechnungswesen;
 d)
 die Geltungsdauer und Auflösung der Vereinbarung.
-1
+2
 
-§ 23.
+§ 23
 
 Schulung durch eine nicht anerkannte Privatschule im
 Einzelfall
@@ -665,7 +647,7 @@ Leiter Volksschule eine nicht als Leistungsanbieterin anerkannte Privatschule mi
 
 VIII. Anerkennung und Liste gemäss der interkantonalen
 Vereinbarung für soziale Einrichtungen (IVSE)
-§ 24.
+§ 24
 
 Anerkennung von nichtstaatlichen Leistungsanbieterinnen und Leistungsanbietern
 
@@ -678,31 +660,31 @@ a)
 die Qualitätsstandards der Kantone zur Anerkennung von
 Leistungsanbietern im Bereich der Sonderpädagogik der
 Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) erfüllt;
-1
-
-30)
-31)
-
-§ 22 Abs. 2 geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
-§ 24 Abs. 1 geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
-
-11
-
-412.750
-
-Kindergärten / Primraschulen / Schulen für Behinderte
-
 b)
-c) 32)
-
 sich an den Lehrplänen der staatlichen Schulen orientiert;
-den Unterricht so gestaltet, dass ein Übertritt einer Schülerin
+c) 32) den Unterricht so gestaltet, dass ein Übertritt einer Schülerin
 oder eines Schülers in ein dem Bildungsbedarf angemessenes
 Angebot der staatlichen Schulen möglich ist.
 3
 Die Anerkennung kann befristet, an Bedingungen geknüpft oder mit
 Auflagen verbunden werden. Sie wird widerrufen, wenn die Anerkennungsvoraussetzungen nicht mehr gegeben sind.
-§ 25.
+1
+
+30)
+31)
+32)
+
+§ 22 Abs. 2 geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
+§ 24 Abs. 1 geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
+§ 24 Abs. 2 lit. c geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6.
+2013).
+
+11
+
+412.750
+§ 25
+
+Kindergärten / Primraschulen / Schulen für Behinderte
 
 Aufsicht
 
@@ -711,9 +693,10 @@ anerkannten nichtstaatlichen Leistungsanbieterinnen und -anbieter
 aus. 33)
 1
 
-§ 26.
+§ 26
 
-Liste gemäss der Interkantonalen Vereinbarung für Soziale Einrichtungen (IVSE)
+Liste gemäss der Interkantonalen Vereinbarung für
+Soziale Einrichtungen (IVSE)
 
 Die Stabsstelle Zusätzliche Unterstützung kann dem Sekretariat der
 Konferenz der kantonalen Sozialdirektoren (SODK) Leistungsanbieterinnen und Leistungsanbieter im Bereich der Sonderschulung melden, die auf die Liste gemäss der Interkantonalen Vereinbarung für
@@ -736,38 +719,18 @@ Leistungsanbieterin oder des nichtstaatlichen Leistungsanbieters sind personell 
 1
 
 IX. Zuständigkeiten
-§ 27.
+§ 27
 
 Stabsstelle Zusätzliche Unterstützung 35)
 
 Die Stabsstelle Zusätzliche Unterstützung ist zuständig für die
 kantonale Planung, Entwicklung, Beaufsichtigung und übergeordnete
 Finanzplanung der verstärkten Massnahmen. 36)
+2
+Sie ist die Kontaktstelle zur Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) für den Bereich der Sonderpädagogik.
 1
 
-§ 24 Abs. 2 lit. c geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6.
-2013).
-§ 25 geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
-34)
-§ 26 Abs. 1 geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
-35)
-§ 27 Titel geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
-36)
-§ 27 Abs. 1 geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
-32)
-
-33)
-
-12
-
-Sonderpädagogik: V
-
-412.750
-
-Sie ist die Kontaktstelle zur Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) für den Bereich der Sonderpädagogik.
-2
-
-§ 28.
+§ 28
 
 Datenbearbeitung
 
@@ -779,12 +742,26 @@ Sie können lnformationen und Daten austauschen, sofern keine besonders schütze
 Es gelten die Bestimmungen des kantonalen Datenschutzgesetzes.
 1
 
+§ 25 geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
+§ 26 Abs. 1 geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
+§ 27 Titel geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
+36)
+§ 27 Abs. 1 geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
+33)
+34)
+35)
+
+12
+
+Sonderpädagogik: V
+
+412.750
+
 X. Rechtsmittel
-§ 29.
+§ 29
 Entscheide der Schulleitungen können in den vom Kanton geführten
 Schulen nach den Bestimmungen des Organisationsgesetzes bei der
-zuständigen Departementsvorsteherin bzw. dem zuständigen Departementsvorsteher angefochten werden, in den von den Gemeinden
-geführten Schulen bei der zuständigen Stelle der Gemeinden.
+zuständigen Departementsvorsteherin bzw. dem zuständigen Departementsvorsteher angefochten werden, in den von den Gemeinden geführten Schulen bei der zuständigen Stelle der Gemeinden.
 2
 Entscheide der Leiterin oder des Leiters Volksschule und der Stabsstelle Zusätzliche Unterstützung können nach den Bestimmungen des
 Organisationsgesetzes bei der zuständigen Departementsvorsteherin
@@ -794,7 +771,7 @@ Stelle der Gemeinden. 37)
 1
 
 XI. Übergangs- und Schlussbestimmungen
-§ 30.
+§ 30
 
 Gültigkeit der bisherigen Verfügungen
 
@@ -803,11 +780,10 @@ Psychomotorik kann die zuständige Schulleitung einen Wechsel der
 Therapeutin oder des Therapeuten verlangen, wenn die Schule die
 Therapie selber anbietet.
 2
-Die ergangenen Verfügungen für die Privatschulung im Einzelfall
-behalten ihre Gültigkeit.
+Die ergangenen Verfügungen für die Privatschulung im Einzelfall behalten ihre Gültigkeit.
 1
 
-§ 31.
+§ 31
 
 Anerkannte Sonderschulen
 
@@ -815,17 +791,11 @@ Die nach § 23 der Sonderschulverordnung anerkannten Sonderschulen gelten als an
 Leistungsanbieter nach § 24 dieser Verordnung.
 1
 
+Schlussbestimmung
+Diese Verordnung ist zu publizieren. Sie wird am 1. Januar 2011 wirksam. Auf den gleichen Zeitpunkt wird die Verordnung für die Schulung und Förderung von Kindern und Jugendlichen mit Behinderungen (Sonderschulverordnung) vom 17. Juni 2008 aufgehoben.
+
 37)
 
 § 29 Abs. 2 geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
 
 13
-
-412.750
-
-Kindergärten / Primraschulen / Schulen für Behinderte
-
-Schlussbestimmung
-Diese Verordnung ist zu publizieren. Sie wird am 1. Januar 2011 wirksam. Auf den gleichen Zeitpunkt wird die Verordnung für die Schulung und Förderung von Kindern und Jugendlichen mit Behinderungen (Sonderschulverordnung) vom 17. Juni 2008 aufgehoben.
-
-14
