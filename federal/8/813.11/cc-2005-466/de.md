@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/466"
 title: "Verordnung vom 18. Mai 2005 über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung, ChemV)"
 short: "ChemV"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/466/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-466-20140101-de-pdf-a.pdf"
+version: "2014-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/466/20140715/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-466-20140715-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Zubereitungen
 813.11
 
 (Chemikalienverordnung, ChemV)
-vom 18. Mai 2005 (Stand am 1. Januar 2014)
+vom 18. Mai 2005 (Stand am 15. Juli 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Chemikaliengesetz vom 15. Dezember 20001 (ChemG),
@@ -4001,10 +4001,7 @@ Art. 110b222
 3 Die Herstellerin muss der Verpflichtung aus Artikel 50a in Bezug auf die Erarbei-
 
 tung von Expositionsszenarien nachkommen bis:
-a.
-
-…224
-
+a. 224…
 b.
 
 1. Juni 2013 für Stoffe, die jährlich in Mengen von 100 Tonnen oder mehr in
@@ -4033,31 +4030,27 @@ bis zum 30. November 2014 an Endverbraucherinnen abgegeben werden.
 2 Zubereitungen, die nach den Artikeln 35–50 vor dem 1. Juni 2015 verpackt und
 
 gekennzeichnet worden sind, dürfen:
-a.
-
-von der Herstellerin bis zum 31. Mai 2016 in Verkehr gebracht werden;
-
+a.226 …
 b.
 
 bis zum 31. Mai 2017 an Endverbraucherinnen abgegeben werden.
 
-3 …226
+3 …227
 
-Art. 110d227
+Art. 110d228
 
 Übergangsbestimmungen zur Änderung vom 7. November 2012
 
 1 Erfordert die Änderung vom 7. November 2012 eine Anpassung der Verpackung
 
-oder der Kennzeichnung, so dürfen Stoffe, die nach den Bestimmungen der EU-
-
-221
+oder der Kennzeichnung, so dürfen Stoffe, die nach den Bestimmungen der EU221
 222
 223
 224
 225
 226
 227
+228
 
 Eingefügt durch Ziff. I der V vom 28. Febr. 2007 (AS 2007 821). Aufgehoben durch
 Ziff. I der V vom 10. Nov. 2010, mit Wirkung seit 1. Dez. 2010 (AS 2010 5223).
@@ -4069,6 +4062,8 @@ Aufgehoben durch Ziff. I der V vom 7. Nov. 2012, mit Wirkung seit 1. Dez. 2012
 (AS 2012 6103).
 Eingefügt durch Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
 (AS 2010 5223).
+Aufgehoben durch Anhang 11 Ziff. 1 der V vom 20. Juni 2014, mit Wirkung seit
+15. Juli 2014 (AS 2014 2073).
 Aufgehoben durch Ziff. I der V vom 7. Nov. 2012, mit Wirkung seit 1. Dez. 2012
 (AS 2012 6103).
 Eingefügt durch Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Dez. 2012
@@ -4081,7 +4076,7 @@ Eingefügt durch Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Dez. 2012
 Chemikalien
 
 CLP-Verordnung in der durch Verordnung (EG) Nr. 790/2009 zuletzt geänderten
-Fassung228 verpackt und gekennzeichnet worden sind:
+Fassung229 verpackt und gekennzeichnet worden sind:
 a.
 
 von der Herstellerin bis zum 30. November 2013 in Verkehr gebracht werden;
@@ -4096,10 +4091,7 @@ Bestimmungen der EU-CLP-Verordnung nach Absatz 1 eingestuft werden.
 3 Zubereitungen, die nach den Bestimmungen der EU-CLP-Verordnung nach Ab-
 
 satz 1 verpackt und gekennzeichnet worden sind, dürfen:
-a.
-
-von der Herstellerin bis zum 31. Mai 2016 in Verkehr gebracht werden;
-
+a.230 …
 b.
 
 bis zum 31. Mai 2017 an Endverbraucherinnen abgegeben werden.
@@ -4107,7 +4099,7 @@ bis zum 31. Mai 2017 an Endverbraucherinnen abgegeben werden.
 4 Das Gesuch um Verwendung einer alternativen chemischen Bezeichnung nach
 
 Artikel 43 kann bis zum 31. Mai 2015 nach Massgabe von Artikel 15 der Richtlinie
-1999/45/EG229 eingereicht werden.
+1999/45/EG231 eingereicht werden.
 5 Für Stoffe und Zubereitungen, für die ein Sicherheitsdatenblatt nach bisherigem
 
 Recht erstellt wurde, muss die Herstellerin ihren Verpflichtungen nach Artikel 53
@@ -4132,8 +4124,7 @@ R29, R31 oder R32 nach Anhang 6 Ziffer 2.2 Buchstabe f.
 2. Kapitel: Inkrafttreten
 Art. 111
 Diese Verordnung tritt am 1. August 2005 in Kraft.
-
-228
+229
 
 Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom
 16. Dez. 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und
@@ -4141,7 +4132,9 @@ Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG
 und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008,
 S. 1; zuletzt geändert durch Verordnung (EG) Nr. 790/2009, ABl. L 235 vom 5.9.2009,
 S. 1.
-229 Vgl. dazu die Fussnote zu Art. 12 Abs. 1.
+230 Aufgehoben durch Anhang 11 Ziff. 1 der V vom 20. Juni 2014, mit Wirkung seit
+15. Juli 2014 (AS 2014 2073).
+231 Vgl. dazu die Fussnote zu Art. 12 Abs. 1.
 
 58
 
@@ -4149,7 +4142,7 @@ S. 1.
 
 Chemikalienverordnung
 
-Anhang 1230
+Anhang 1232
 (Art. 39, 40, 46, 47 Abs. 2, 100 Abs. 2 Bst. c)
 
 Kennzeichnung von Zubereitungen
@@ -4199,7 +4192,7 @@ Gesundheitsschädlich
 
 Ätzend
 
-230
+232
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 28. Febr. 2007 (AS 2007 821). Bereinigt
 gemäss Ziff. II Abs. 1 der V vom 14. Jan. 2009 (AS 2009 401), vom 10. Nov. 2010
@@ -5143,9 +5136,9 @@ Verunfallter bei Bewusstsein ist).
 
 Chemikalienverordnung
 
-813.11
-
 3.2
+
+813.11
 
 Kombinierte S-Sätze
 
@@ -5246,16 +5239,16 @@ Nur im Originalbehälter bei einer Temperatur von nicht über … °C
 
 813.11
 
-Chemikalien
-
 3.3
+
+Chemikalien
 
 Zuordnung der S-Sätze
 
 1 Gefährliche Zubereitungen müssen entsprechend ihrer Einstufung mit den zutref-
 
 fenden S-Sätzen gekennzeichnet werden. Die Auswahl der S-Sätze richtet sich nach
-Anhang VI Ziffer 6 der Richtlinie 67/548/EWG231.
+Anhang VI Ziffer 6 der Richtlinie 67/548/EWG233.
 2 Grundsätzlich
 
 sind nicht mehr als sechs S-Sätze anzugeben. Ein kombinierter
@@ -5303,7 +5296,7 @@ Ausnahmen
 die in Verpackungen von nicht mehr als 125 ml Inhalt in Verkehr gebracht werden
 und die eingestuft sind:
 
-231
+233
 
 70
 
@@ -5398,13 +5391,13 @@ den Grenzwert Xn, der bei der offiziellen Einstufung festgelegt worden ist;
 b.
 
 sofern eine Festlegung nach Buchstabe a nicht vorhanden ist: den Grenzwert
-Xn nach Anhang II Teil B der Richtlinie 1999/45/EG des Europäischen Parlaments und des Rates vom 31. Mai 1999232 zur Angleichung der Rechtsund Verwaltungsvorschriften der Mitgliedstaaten für die Einstufung, Verpackung und Kennzeichnung gefährlicher Zubereitungen (Richtlinie
+Xn nach Anhang II Teil B der Richtlinie 1999/45/EG des Europäischen Parlaments und des Rates vom 31. Mai 1999234 zur Angleichung der Rechtsund Verwaltungsvorschriften der Mitgliedstaaten für die Einstufung, Verpackung und Kennzeichnung gefährlicher Zubereitungen (Richtlinie
 1999/45/EG).
 
 5 Für Zubereitungen mit dem Gefahrensymbol C müssen nur diejenigen Stoffe mit
 
 dem Gefahrensymbol C berücksichtigt und unter Vorbehalt von Absatz 3 angegeben
-232
+234
 
 ABl. L 200 vom 30.7.1999, S. 1, zuletzt geändert durch die Richtlinie 2006/8/EG
 (ABl. L 19 vom 24.01.2006, S. 12).
@@ -5448,9 +5441,10 @@ solche oder als Gemische), müssen mit folgendem Hinweis gekennzeichnet sein:
 «Enthält Isocyanate. Hinweise des Herstellers beachten.»
 
 5.3
-
 Zubereitungen, die epoxidhaltige Verbindungen mit
-einem mittleren Molekulargewicht von  700 enthalten
+mittleren Molekulargewicht von  700 enthalten
+
+einem
 
 Zubereitungen, die epoxidhaltige Verbindungen mit einem mittleren Molekulargewicht von  700 enthalten, müssen mit folgendem Hinweis gekennzeichnet sein:
 «Enthält epoxidhaltige Verbindungen. Hinweise des Herstellers beachten.»
@@ -5487,14 +5481,14 @@ Zubereitungen in Aerosolform
 
 1 Für Aerosolpackungen, die nicht in den Geltungsbereich des Lebensmittelgesetzes
 
-vom 9. Oktober 1992233 fallen, gelten zusätzlich zu den Bestimmungen dieser Verordnung die Artikel 1, 2, 8 Absatz 1a, die einleitende Bestimmung der Ziffer 2
-sowie die Ziffer 2.2 und 2.3 des Anhangs der Richtlinie 75/324/EWG234.
+vom 9. Oktober 1992235 fallen, gelten zusätzlich zu den Bestimmungen dieser Verordnung die Artikel 1, 2, 8 Absatz 1a, die einleitende Bestimmung der Ziffer 2
+sowie die Ziffer 2.2 und 2.3 des Anhangs der Richtlinie 75/324/EWG236.
 2 Bei nicht gefährlichen Aerosolpackungen im Sinne von Artikel 3 dieser Verord-
 
 nung müssen der Name und die Adresse der Herstellerin angegeben werden. Bei
 Einfuhr der Druckgaspackung aus einem EWR-Mitgliedsstaat kann der Name der
 Herstellerin durch den Namen der für das Inverkehrbringen im EWR zuständigen
-Person gemäss Artikel 10 Ziffer 2.2 der Richtlinie 1999/45/EG235 ersetzt werden.
+Person gemäss Artikel 10 Ziffer 2.2 der Richtlinie 1999/45/EG237 ersetzt werden.
 
 5.7
 
@@ -5520,9 +5514,9 @@ oder leichtentzündliche Stoffe enthalten, müssen, falls zutreffend, mit folgen
 Hinweis gekennzeichnet sein: «Kann bei der Verwendung entzündlich werden.»
 oder «Kann bei Gebrauch leichtentzündlich werden.»
 
-233
-234
 235
+236
+237
 
 SR 817.0
 Vgl. dazu die Fussnote zu Art. 37 Abs. 4.
@@ -5748,10 +5742,10 @@ empfohlene Beseitigung ersichtlich sein.
 
 Chemikalien
 
-Anhang 2236
+Anhang 2238
 (Art. 53)
 
-236
+238
 
 78
 
@@ -5762,10 +5756,11 @@ Aufgehoben durch Ziff. II Abs. 2 der V vom 7. Nov. 2012, mit Wirkung seit 1. Dez
 
 Chemikalienverordnung
 
-Anhang 3237
+Anhang 3239
 (Art. 16a, 17 Abs. 2, 18 Abs. 2 Bst. b und 60 Abs. 1)
 
 Technisches Dossier
+
 Allgemeine Bestimmungen
 1 Die Angaben im technischen Dossier können in einer von der Europäischen Che-
 
@@ -5824,27 +5819,26 @@ Identifizierung des Stoffes
 Es sind folgende Angaben zum Stoff zu liefern:
 a.
 
-Daten nach Anhang VI Abschnitt 2 der EU-REACH-Verordnung238;
+Daten nach Anhang VI Abschnitt 2 der EU-REACH-Verordnung240;
 
-b.
-
-bei Nanomaterialien: Angaben über die Zusammensetzung sowie, soweit
-vorhanden, die Oberflächenbeschichtung und die Oberflächenfunktionalisierung.
-
-237
+239
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 14. Jan. 2009 (AS 2009 401 1135). Bereinigt
 gemäss Ziff. II Abs. 1 der V vom 10. Nov. 2010 (AS 2010 5223) und vom 7. Nov. 2012,
 in Kraft seit 1. Dez. 2012 (AS 2012 6103).
-238 Vgl. dazu die Fussnote zu Art. 2 Abs. 4.
+240 Vgl. dazu die Fussnote zu Art. 2 Abs. 4.
 
 79
 
 813.11
+b.
 
 3
 
 Chemikalien
+
+bei Nanomaterialien: Angaben über die Zusammensetzung sowie, soweit
+vorhanden, die Oberflächenbeschichtung und die Oberflächenfunktionalisierung.
 
 Angaben zu Herstellung und Verwendung
 
@@ -5884,7 +5878,7 @@ Anzugeben sind:
 a.
 
 die Einstufung des Stoffes nach Artikel 8 Absatz 1 dieser Verordnung für
-alle Gefahrenklassen und -kategorien der EU-CLP-Verordnung239; wurde
+alle Gefahrenklassen und -kategorien der EU-CLP-Verordnung241; wurde
 für eine Gefahrenklasse oder eine Differenzierung einer Gefahrenklasse keine Einstufung vorgenommen, so ist dies zu begründen;
 
 b.
@@ -5901,7 +5895,7 @@ Leitlinien für die sichere Verwendung
 
 Es sind folgende Angaben zu liefern, die mit denen im Sicherheitsdatenblatt übereinstimmen müssen, falls dieses gemäss Artikel 52 erforderlich ist:
 
-239
+241
 
 80
 
@@ -5917,6 +5911,12 @@ c.
 
 Massnahmen bei unbeabsichtigter Freisetzung (Ziff. 6 des Sicherheitsdatenblatts);
 
+Vgl. dazu die Fussnote zu Art. 2 Abs. 4.
+
+Chemikalienverordnung
+
+813.11
+
 d.
 
 Lagerung und Handhabung (Ziff. 7 des Sicherheitsdatenblatts);
@@ -5928,11 +5928,6 @@ Angaben zum Transport (Ziff. 14 des Sicherheitsdatenblatts);
 f.
 
 Expositionsbegrenzung und persönliche Schutzausrüstung (Ziff. 8 des Sicherheitsdatenblatts);
-Vgl. dazu die Fussnote zu Art. 2 Abs. 4.
-
-Chemikalienverordnung
-
-813.11
 
 g.
 
@@ -5976,22 +5971,13 @@ häufig.
 Angaben zu den physikalisch-chemischen Eigenschaften
 
 Es sind folgende Daten einzureichen:
-
-240
-
 a.
+
+242
 
 bei massgebenden Mengen nach Artikel 16a von 1 Tonne oder mehr pro
 Jahr:
-1. qualifizierte Prüfungszusammenfassungen zu den Angaben nach Anhang VII Abschnitt 7 der EU-REACH-Verordnung240,
-2. bei Nanomaterialien: die Teilchenform und die mittlere Korngrösse sowie, soweit vorhanden, die Anzahlgrössenverteilung, das spezifische
-Oberflächen-Volumen-Verhältnis und der Aggregationsstatus;
-
-b.
-
-bei massgebenden Mengen nach Artikel 16a von 100 Tonnen oder mehr pro
-Jahr: zusätzlich zu den Angaben nach Buchstabe a die qualifizierten Prüfungszusammenfassungen zu den Angaben nach Anhang IX Abschnitt 7 der
-EU-REACH-Verordnung.
+1. qualifizierte Prüfungszusammenfassungen zu den Angaben nach Anhang VII Abschnitt 7 der EU-REACH-Verordnung242,
 
 Vgl. dazu die Fussnote zu Art. 2 Abs. 4.
 
@@ -5999,9 +5985,20 @@ Vgl. dazu die Fussnote zu Art. 2 Abs. 4.
 
 813.11
 
+Chemikalien
+
+2.
+
+b.
+
 8
 
-Chemikalien
+bei Nanomaterialien: die Teilchenform und die mittlere Korngrösse sowie, soweit vorhanden, die Anzahlgrössenverteilung, das spezifische
+Oberflächen-Volumen-Verhältnis und der Aggregationsstatus;
+
+bei massgebenden Mengen nach Artikel 16a von 100 Tonnen oder mehr pro
+Jahr: zusätzlich zu den Angaben nach Buchstabe a die qualifizierten Prüfungszusammenfassungen zu den Angaben nach Anhang IX Abschnitt 7 der
+EU-REACH-Verordnung.
 
 Toxikologische Angaben
 
@@ -6009,7 +6006,7 @@ Es sind qualifizierte Prüfungszusammenfassungen einzureichen:
 a.
 
 bei Mengen von 1 Tonne oder mehr pro Jahr: zu den Angaben nach Anhang
-VII Ziffer 8 der EU-REACH-Verordnung241;
+VII Ziffer 8 der EU-REACH-Verordnung243;
 
 b.
 
@@ -6033,15 +6030,15 @@ EU-REACH-Verordnung.
 
 Es sind qualifizierte Prüfungszusammenfassungen einzureichen:
 
-241
-242
+243
+244
 
 82
 
 a.
 
 bei Mengen von 1 Tonne oder mehr pro Jahr: zu den Angaben nach Anhang
-VII Ziffer 9 der EU-REACH-Verordnung242;
+VII Ziffer 9 der EU-REACH-Verordnung244;
 
 b.
 
@@ -6070,9 +6067,9 @@ Chemikalienverordnung
 
 Verzicht auf gewisse Prüfungen
 
-Es ist möglich, auf gewisse unter den Ziffern 7–9 aufgeführte Versuche zu verzichten, wenn nach Anwendung der Kriterien nach Anhang XI der EU-REACH-Verordnung243:
+Es ist möglich, auf gewisse unter den Ziffern 7–9 aufgeführte Versuche zu verzichten, wenn nach Anwendung der Kriterien nach Anhang XI der EU-REACH-Verordnung245:
 
-243
+245
 
 a.
 
@@ -6094,9 +6091,9 @@ Vgl. dazu die Fussnote zu Art. 2 Abs. 4.
 
 Chemikalien
 
-Anhang 4244
+Anhang 4246
 
-244
+246
 
 84
 
@@ -6108,12 +6105,12 @@ durch Ziff. II Abs. 2 der V vom 7. Nov. 2012, mit Wirkung seit 1. Dez. 2012
 
 Chemikalienverordnung
 
-Anhang 5245
+Anhang 5247
 (Art. 2 Abs. 4)
 
 Entsprechungen von Ausdrücken, Erlassen und
 einzelnen Bestimmungen
-Für die korrekte Auslegung der EU-REACH-Verordnung246 und der EU-CLPVerordnung247, auf die in dieser Verordnung verwiesen wird, gelten die folgenden
+Für die korrekte Auslegung der EU-REACH-Verordnung248 und der EU-CLPVerordnung249, auf die in dieser Verordnung verwiesen wird, gelten die folgenden
 Entsprechungen von Ausdrücken, Erlassen und einzelnen Bestimmungen:
 
 1
@@ -6172,15 +6169,15 @@ Recht
 Richtlinie 86/609/EWG
 
 Tierschutzgesetz vom 16. Dezember
-2005248
+2005250
 
-245
+247
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 7. Nov. 2012, in Kraft seit 1. Dez. 2012
 (AS 2012 6103).
-246 Vgl. dazu die Fussnote zu Art. 2 Abs. 4.
-247 Vgl. dazu die Fussnote zu Art. 2 Abs. 4.
-248 SR 455
+248 Vgl. dazu die Fussnote zu Art. 2 Abs. 4.
+249 Vgl. dazu die Fussnote zu Art. 2 Abs. 4.
+250 SR 455
 
 85
 
@@ -6196,12 +6193,12 @@ Recht
 Richtlinie 98/8/EG
 
 Biozidprodukteverordnung vom 18. Mai
-2005249
+2005251
 
 Richtlinie 91/414/EWG
 
 Pflanzenschutzmittelverordnung vom
-12. Mai 2010250
+12. Mai 2010252
 
 Vorschriften für die Beförderung
 gefährlicher Güter
@@ -6213,7 +6210,7 @@ Rohrleitung
 Beschluss 95/320/EG
 
 Art. 50 Abs. 3 der Verordnung vom
-19. Dezember 1983251 über die Unfallverhütung
+19. Dezember 1983253 über die Unfallverhütung
 
 Richtlinie 98/24/EG
 
@@ -6226,23 +6223,23 @@ Arbeitnehmerschutzgesetzgebung
 nationale Grenzwerte für die berufsbedingte Exposition
 
 Liste der Grenzwerte am Arbeitsplatz
-der SUVA252
+der SUVA254
 
 Richtlinie 89/686/EWG
 
-Verordnung vom 19. Mai 2010253 über
+Verordnung vom 19. Mai 2010255 über
 die Produktesicherheit
 
 Richtlinie 2008/98/EG
 
 Technische Verordnung vom 10. Dezember
-1990254 über Abfälle sowie Verordnung
-vom 22. Juni 2005255 über den Verkehr mit
+1990256 über Abfälle sowie Verordnung
+vom 22. Juni 2005257 über den Verkehr mit
 Abfällen
 
 Verordnung (EG) Nr. 2037/2000
 
-Anhang 1.4 ChemRRV256
+Anhang 1.4 ChemRRV258
 
 Verordnung (EG) Nr. 850/2004
 
@@ -6251,27 +6248,27 @@ Anhänge 1.1, 1.9 und 1.16 ChemRRV
 Verordnung (EG) Nr. 689/2008
 
 PIC-Verordnung vom 10. November
-2004257
+2004259
 
 Richtlinie 96/82/EG
 
 Störfallverordnung vom 27. Februar
-1991258
+1991260
 
-Art. 13 der EU-REACH-Verordnung259 Art. 34 Abs. 2
+Art. 13 der EU-REACH-Verordnung261 Art. 34 Abs. 2
 Art. 31 der EU-REACH-Verordnung
-249
-250
 251
 252
-
 253
 254
+
 255
 256
 257
 258
 259
+260
+261
 
 86
 
@@ -6303,11 +6300,11 @@ Art. 59 der EU-REACH-Verordnung
 
 Anhang 7
 
-Art. 24 der EU-CLP-Verordnung260
+Art. 24 der EU-CLP-Verordnung262
 
 Art. 43
 
-260
+262
 
 Vgl. dazu die Fussnote zu Art. 2 Abs. 4.
 
@@ -6317,20 +6314,21 @@ Vgl. dazu die Fussnote zu Art. 2 Abs. 4.
 
 Chemikalien
 
-Anhang 6261
+Anhang 6263
 (Art. 76)
 
 Stoffe und Zubereitungen der Gruppen 1 und 2
+
 1
 1.1
 
 Stoffe und Zubereitungen, die nach der
-EU-CLP-Verordnung262 gekennzeichnet sind
+EU-CLP-Verordnung264 gekennzeichnet sind
 Gruppe 1
 
 a.
 
-(H300)263: Lebensgefahr bei Verschlucken, oder
+(H300)265: Lebensgefahr bei Verschlucken, oder
 H310: Lebensgefahr bei Hautkontakt, oder
 H330: Lebensgefahr bei Einatmen, oder
 in Verbindung mit
@@ -6360,14 +6358,15 @@ H311: Giftig bei Hautkontakt, oder
 H331: Giftig bei Einatmen, oder
 in Verbindung mit
 
-261
+263
 
 Kombinationen der obgenannten Gefahrenhinweise
 
-Eingefügt durch Ziff. II Abs. 3 der V vom 7. Nov. 2012, in Kraft seit 1. Dez. 2012
-(AS 2012 6103).
-262 Vgl. dazu die Fussnote zu Art. 2 Abs. 4.
-263 Muss nicht in der Kennzeichnung erscheinen (dies gilt für die Kodifizierungen der
+Eingefügt durch Ziff. II Abs. 3 der V vom 7. Nov. 2012 (AS 2012 6103). Bereinigt
+gemäss Anhang 11 Ziff. 1 der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+(AS 2014 2073).
+264 Vgl. dazu die Fussnote zu Art. 2 Abs. 4.
+265 Muss nicht in der Kennzeichnung erscheinen (dies gilt für die Kodifizierungen der
 genannten Gefahrenhinweise).
 
 88
@@ -6409,28 +6408,31 @@ EUH019: Kann explosionsfähige Peroxide bilden,
 oder
 EUH029: Entwickelt bei Berührung mit Wasser
 giftige Gase, oder
-EUH031: Entwickelt bei Berührung mit Säure giftige
-Gase, oder
 EUH032: Entwickelt bei Berührung mit Säure sehr
 giftige Gase
+
+g.
+
+Stoffe und Zubereitungen, die Chlorgas freisetzen können, gekennzeichnet mit:
+EUH031: Entwickelt bei Berührung mit Säure giftige
+Gase
 
 89
 
 813.11
 
 2
+2.1
 
 Chemikalien
 
-2.1
-
 Stoffe und Zubereitungen, die noch nicht nach
-der EU-CLP-Verordnung264 gekennzeichnet sind
+der EU-CLP-Verordnung266 gekennzeichnet sind
 Gruppe 1
+R28: Sehr giftig beim Verschlucken, oder
 
 a.
 
-R28: Sehr giftig beim Verschlucken, oder
 R27: Sehr giftig bei Berührung mit der Haut, oder
 in Verbindung mit
 
@@ -6476,7 +6478,7 @@ c.
 R34: Verursacht Verätzungen
 in Verbindung mit
 
-264
+266
 
 90
 
@@ -6504,9 +6506,13 @@ R6: Mit und ohne Luft explosionsfähig, oder
 R19: Kann explosionsfähige Peroxide bilden, oder
 R29: Entwickelt bei Berührung mit Wasser giftige
 Gase, oder
-R31: Entwickelt bei Berührung mit Säure giftige
-Gase, oder
 R32: Entwickelt bei Berührung mit Säure sehr giftige
+Gase
+
+g.
+
+Stoffe und Zubereitungen, die Chlorgas freisetzen können, gekennzeichnet mit:
+R31: Entwickelt bei Berührung mit Säure giftige
 Gase
 
 91
@@ -6515,7 +6521,7 @@ Gase
 
 Chemikalien
 
-Anhang 7265
+Anhang 7267
 (Art. 83b Abs. 1 und 97a)
 
 Liste der besonders besorgniserregenden Stoffe (Kandidatenliste)
@@ -6536,8 +6542,7 @@ triglyme)
 ether (EGDME)
 1,3,5-Tris(oxiran-2-ylmethyl)-1,3,5-triazinane2,4,6-trione (TGIC)
 1,3,5-tris[(2S and 2R)-2,3-epoxypropyl]-1,3,5triazine-2,4,6-(1H,3H,5H)-trione (β-TGIC)
-
-265
+267
 
 92
 
