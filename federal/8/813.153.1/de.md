@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/469"
 title: "Verordnung vom 18. Mai 2005 über Gebühren für den Bundesvollzug der Chemikaliengesetzgebung (Chemikaliengebührenverordnung, ChemGebV)"
 short: "ChemGebV"
 lang: "de"
-version: "2013-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20130301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-469-20130301-de-pdf-a.pdf"
+version: "2014-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20140715/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-469-20140715-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,13 +17,14 @@ der Chemikaliengesetzgebung
 813.153.1
 
 (Chemikaliengebührenverordnung, ChemGebV)
-vom 18. Mai 2005 (Stand am 1. März 2013)
+vom 18. Mai 2005 (Stand am 15. Juli 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 47 des Chemikaliengesetzes vom 15. Dezember 20001 (ChemG)
 und auf Artikel 48 Absatz 2 des Umweltschutzgesetzes vom 7. Oktober 19832
 (USG),
 verordnet:
+
 Art. 1
 
 Gegenstand und Geltungsbereich
@@ -228,8 +229,9 @@ Bearbeitung eines Antrages zur Ausnahme von den Kennzeichnungs- und Verpackungsv
 
 Bereinigt gemäss Ziff. I der V vom 28. Feb. 2007 (AS 2007 857), Ziff. III der V vom
 22. April 2009 (AS 2009 1759), Anhang Ziff. 3 der V vom 7. Nov. 2012 (AS 2012 6103),
-Ziff. III der V vom 7. Nov. 2012 (AS 2012 6161) und Ziff. I der V vom 13. Febr. 2013, in
-Kraft seit 1. März 2013 (AS 2013 571).
+Ziff. III der V vom 7. Nov. 2012 (AS 2012 6161), Ziff. I der V vom 13. Febr. 2013
+(AS 2013 571) und Anhang 11 Ziff. 2 der V vom 14. Juni 2014, in Kraft seit 15. Juli 2014
+(AS 2014 2073).
 SR 813.11
 
 3
@@ -240,126 +242,95 @@ Chemikalien
 
 II. Gebühren nach der Biozidprodukteverordnung vom 18. Mai 20058
 (VBP)
-Die Gebührenrahmen in den Ziffern 1.1, 1.2.1 und 1.2.3 sind auf Biozidprodukte mit
-einem Wirkstoff ausgerichtet. Pro weiteren Wirkstoff werden zusätzliche 3500
-Franken verrechnet.
+1 Die Gebühren in den Ziffern 1–5 gelten für ein einziges Biozidprodukt. Für eine
+
+Biozidproduktefamilie werden die Gebühren um 80 % erhöht.
+2 Die Gebühren in den Ziffern 1.1, 1.2 und 5.1 gelten für Biozidprodukte mit einem
+
+Wirkstoff, einer Produktart und einer Verwenderkategorie. Pro weiterem Wirkstoff,
+weiterer Produktart oder weiterer Verwenderkategorie werden die Gebühren um 8 %
+erhöht.
+3 Für eine vergleichende Bewertung nach Artikel 11g werden die Gebühren in den
+
+Ziffern 1.1, 1.2 und 5.1 um 20 % erhöht.
+4 Pro Nachforderung wegen fehlender oder mangelhafter Unterlagen werden die
+
+Gebühren in den Ziffern 1–5 um 5 % erhöht.
 Franken
 
 1
 
-Bearbeitung von Gesuchen um Zulassung, Registrierung
-und Anerkennung
+Bearbeitung von Zulassungsgesuchen
 
 1.1
 
-Zulassung ZL nach Artikel 7 Buchstabe a Ziffer 1 VBP
+Zulassung ZL nach Artikel 7 Absatz 1 Buchstabe a
+
+15 000–60 000
 
 1.2
 
-Zulassung ZnL nach Artikel 7 Buchstabe a Ziffer 2 VBP
+Zulassung ZnL nach Artikel 7 Absatz 1 Buchstabe b
 
 1.2.1
 
-mit Empfehlung einer Behörde eines EU- oder EFTAMitgliedstaates (Art. 17 Abs. 3 VBP)
+mit Empfehlung einer Behörde eines EU- oder
+EFTA-Mitgliedstaates (Art. 17 Abs. 2)
 
-7 200– 28 800
-
-ohne Empfehlung einer Behörde eines EU- oder EFTAMitgliedstaates (Vollprüfung)
-
-35 800–143 300
-
-wenn der neue Wirkstoff in einem anderen Biozidprodukt
-bereits zugelassen wurde
-
-2 500– 10 000
+15 000–60 000
 
 1.2.2
-1.2.3
 
-15 000– 60 000
+ohne Empfehlung einer Behörde eines EU- oder
+EFTA-Mitgliedstaates (Vollprüfung)
+
+30 000–120 000
 
 1.3
 
-Zulassung ZN nach Artikel 7 Buchstabe a Ziffer 3 VBP
+Zulassung ZN nach Artikel 7 Absatz 1 Buchstabe c
 
-1.4
+600–2300
 
-Zulassung ZA nach Artikel 7 Buchstabe a Ziffer 5 VBP
+1.3.1
 
-1 300– 32 000
+zusätzlich für die Beurteilung der Unterlagen nach
+Anhang 8 Ziffer 1.2 Absatz 1 Buchstabe b
 
-600–
+5000–20 000
 
-2 300
+Zulassung für Ausnahmesituationen nach Artikel 7
+Absatz 1 Buchstabe e
 
-1.5
+1300–32 000
 
-Registrierung nach Artikel 7 Buchstabe b VBP
+vereinfachte Zulassung nach Artikel 7 Absatz 1
+Buchstabe f
 
-2 300–
+2300–4800
 
 1.6
 
-Anerkennung nach Artikel 7 Buchstabe c VBP
+Anerkennung nach Artikel 7 Absatz 1 Buchstabe g
 
-4 800
-
-1.6.1
-
-Zulassung in einem EU- oder EFTA-Mitgliedstaat
-
-1.6.2
-
-Registrierung in einem EU- oder EFTA-Mitgliedstaat
-
-2 200
+5000–10 000
 
 1.7
 
-Zulassung oder Registrierung auf Grund oder Festlegung
-einer Rahmenformulierung nach Artikel 15 VBP
+Zulassung eines gleichen Biozidprodukts nach Artikel 7
+Absatz 1 Buchstabe i
 
 500
 
-Bewilligung eines Versuches im Bereich Forschung und
-Entwicklung nach Artikel 32 VBP
+Zulassung für den Parallelhandel nach Artikel 7 Absatz 1
+Buchstabe j
 
-1 300– 32 000
+2500
+
+1.4
+1.5
 
 2
-
-5 000– 10 000
-
-3
-
-Bearbeitung von Erneuerungsgesuchen nach Artikel 26
-VBP
-
-3.1
-
-Zulassung ZL, ZnL, ZA
-
-500– 10 000
-
-3.2
-
-Registrierung
-
-500–
-
-5 000
-
-3.3
-
-Anerkennung
-
-500–
-
-1 300
-
-3.4
-
-Rahmenformulierung
 
 8
 
@@ -367,55 +338,119 @@ Rahmenformulierung
 
 SR 813.12
 
-500
-
 Chemikaliengebührenverordnung
 
 813.153.1
 
 Franken
 
+3
+
+Bearbeitung von Gesuchen von nicht zulassungspflichtigen
+Biozidprodukten nach Artikel 3 Absatz 3 VBP, nämlich für:
+
+3.1
+
+ein Biozidprodukt einer Biozidproduktefamilie
+(Art. 19 Abs. 2 Bst. b)
+
+3.2
 4
 
-Änderung
+die Freisetzung von Biozidprodukten für Forschung und
+Entwicklung (Art. 19 Abs. 2 Bst. c)
+Antrag auf Vertraulichkeit nach Artikel 33 Absatz 1;
+pro Stoff
 
-4.1
-
-auf Grund neuer Informationen nach Artikel 21
-Buchstaben a–d VBP
-
-4.2
+500
+1300–32 000
+500
 
 5
 
-bei Aufnahme der Wirkstoffe in die Listen I oder IA, mit
-Anpassung der bestehenden Verfügung (Art. 22 Abs. 2
-VBP)
-Widerruf nach Artikel 25 VBP
+Bearbeitung von Verlängerungsgesuchen nach Artikel 26
+
+5.1
+
+Zulassung ZL, ZnL:
+
+5.1.1
+
+ohne umfassende Bewertung
+
+5.1.2
+
+mit umfassender Bewertung (Art. 26 Bst. 5)
+
+5.2
+
+Vereinfachte Zulassung
+
+500–5000
+
+5.3
+
+Anerkennung
+
+500–1300
+
+5.4
+
+Zulassung für Ausnahmesituationen
+
+500–10 000
+11 000–45 000
+
+500–10 000
 
 6
 
-Übergangsregelung
+Änderung
 
 6.1
 
-Zulassung ZB nach Artikel 62 Absatz 2 und nach Anhang 9
-VBP
+aufgrund neuer Informationen nach Artikel 24:
 
-6.2
+6.1.1
 
-Zulassung ZnL nach Artikel 62 Absätze 2 und 3 VBP
+verwaltungstechnische Änderung
 
-500– 10 000
+6.1.2
 
-1 600–
+geringfügige Änderung
 
-6 400
+1 000–3600
 
-500– 10 000
+6.1.3
 
-200
-17 900– 71 600
+wesentliche Änderung
+
+4 000–10 000
+
+7
+
+Übergangsregelung
+
+7.1
+
+Bearbeitung eines Gesuches um Änderung nach
+Artikel 62a Absatz 3
+
+7.2
+
+Prüfung eines neuen Dossiers nach Artikel 62d Absatz 1
+Buchstabe c
+
+500
+
+250
+5000–20 000
+
+5
+
+813.153.1
+
+Chemikalien
 
 III. Gebühren nach der Chemikalien-Risikoreduktions-Verordnung
 vom 18. Mai 20059 (ChemRRV)
@@ -449,28 +484,9 @@ Zusatzgebühr für eine zusätzliche Verwendung
 
 1 000 – 10 000
 
-9
-10
-
 500
 
 10 000 – 40 000
-
-SR 814.81
-Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom
-18. Dez. 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer
-Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur
-Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG)
-Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie
-76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und
-2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch
-Verordnung (EU) Nr. 412/2012. ABl. L 128 vom 16.5.2012, S. 1.
-
-5
-
-813.153.1
-
-Chemikalien
 
 IV. Gebühren nach der Verordnung über die Gute Laborpraxis
 vom 18. Mai 200511 (GLPV)
@@ -488,11 +504,23 @@ Für die Gebührenerhebung durch das Schweizerische Heilmittelinstitut gilt Ziff
 Absatz 3 des Anhangs der Verordnung vom 9. November 200112 über die Gebühren
 des Schweizerischen Heilmittelinstituts.
 
+9
+10
+
 11
 12
 
 6
 
+SR 814.81
+Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom
+18. Dez. 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer
+Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur
+Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG)
+Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie
+76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und
+2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch
+Verordnung (EU) Nr. 412/2012. ABl. L 128 vom 16.5.2012, S. 1.
 SR 813.112.1
 [AS 2001 3525, 2002 3321, 2004 1367, 2005 2129. AS 2006 3681 Art. 14]. Siehe heute:
 die V über die Gebühren des Schweizerischen Heilmittelinstituts vom 2. Dez. 2011
