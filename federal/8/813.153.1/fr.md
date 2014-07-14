@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/469"
 title: "Ordonnance du 18 mai 2005 sur les émoluments perçus en application de la législation sur les produits chimiques (Ordonnance sur les émoluments relatifs aux produits chimiques, OEChim)"
 short: "OEChim"
 lang: "fr"
-version: "2013-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20130301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-469-20130301-fr-pdf-a.pdf"
+version: "2014-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20140715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-469-20140715-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,13 +18,14 @@ de la législation sur les produits chimiques
 
 (Ordonnance sur les émoluments relatifs aux produits chimiques,
 OEChim)
-du 18 mai 2005 (Etat le 1er mars 2013)
+du 18 mai 2005 (Etat le 15 juillet 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 47 de la loi du 15 décembre 2000 sur les produits chimiques (LChim)1,
 et vu l’art. 48, al. 2, de la loi du 7 octobre 1983 sur la protection de l’environnement
 (LPE)2,
 arrête:
+
 Art. 1
 
 Objet et champ d’application
@@ -62,9 +63,7 @@ Régime des émoluments
 1 Toute personne qui sollicite un acte administratif au sens de l’art. 1, al. 1, est tenue
 
 d’acquitter un émolument.
-2 Le régime des émoluments ne s’applique pas aux contrôles par échantillonnage sur
 
-le marché qui ne donnent pas lieu à contestation.
 RO 2005 2869
 1
 RS 813.1
@@ -76,9 +75,13 @@ RS 172.041.1
 1
 
 813.153.1
-Art. 4
 
 Produits chimiques
+
+2 Le régime des émoluments ne s’applique pas aux contrôles par échantillonnage sur
+
+le marché qui ne donnent pas lieu à contestation.
+Art. 4
 
 Calcul des émoluments
 
@@ -141,7 +144,7 @@ La présente ordonnance entre en vigueur le 1er août 2005.
 RS 172.041.1
 RS 172.041.1
 
-Emoluments
+O sur les émoluments relatifs aux produits chimiques
 
 813.153.1
 Annexe6
@@ -235,8 +238,9 @@ d’étiquetage et d’emballage (art. 48a OChim)
 
 Mise à jour selon le ch. I de l’O du 28 fév. 2007 (RO 2007 857), le ch. III de l’O du
 22 avril 2009 (RO 2009 1759), le ch. 3 de l’annexe à l’O du 7 nov. 2012 (RO 2012 6103),
-le ch. III de l’O du 7 nov. 2012 (RO 2012 6161) et le ch. I de l’O du 13 fév. 2013,
-en vigueur depuis le 1er mars 2013 (RO 2013 571).
+le ch. III de l’O du 7 nov. 2012 (RO 2012 6161), le ch. I de l’O du 13 fév. 2013
+(RO 2013 571) et le ch. 2 de l’annexe 11 à l’O du 20 juin 2014, en vigueur depuis le
+15 juil. 2014 (RO 2014 2073).
 RS 813.11
 
 3
@@ -247,117 +251,100 @@ Produits chimiques
 
 II. Emoluments perçus en application de l’ordonnance du 18 mai 2005
 sur les produits biocides (OPBio)8
-Les fourchettes d’émolument fixées aux ch. 1.1, 1.2.1 et 1.2.3 s’entendent pour des
-produits biocides contenant une seule substance active. Chaque substance active
-supplémentaire donne lieu à un supplément d’émolument de 3500 francs.
+1 Les émoluments figurant aux ch. 1 à 5 s’appliquent aux produits biocides uniques.
+
+Les émoluments sont majorés de 80 % pour une famille de produits biocides.
+2 Les émoluments figurant aux ch. 1.1, 1.2 et 5.1 s’appliquent aux produits biocides
+
+avec une substance active, un type de produit et une catégorie d’utilisateurs. Les
+émoluments sont majorés de 8 % pour chaque substance active, type de produit ou
+catégorie d’utilisateurs supplémentaires.
+3 Les émoluments figurant aux ch. 1.1, 1.2 et 5.1 sont majorés de 20 % pour une
+
+évaluation comparative selon l’art. 11g.
+4 Les émoluments figurant aux ch. 1 à 5 sont majorés de 5 % pour chaque rappel
+
+pour cause de document manquant ou incomplet.
 Francs
 
 1
 
-Traitement des demandes d’autorisation, d’enregistrement
-ou de reconnaissance
+Traitement des demandes d’autorisation
 
 1.1
 
-Autorisation AL selon art. 7, let. a, ch. 1, OPBio
+Autorisation AL conformément à l’art. 7, al. 1, let. a,
 
 1.2
 
-Autorisation AnL selon art. 7, let. a, ch. 2, OPBio:
+Autorisation AnL conformément à l’art. 7, al. 1, let. b,:
 
 1.2.1
 
-avec recommandation émanant d’un Etat membre de l’UE
-ou de l’AELE (art. 17, al. 3, OPBio)
-
-7 200–28 800
-
-sans recommandation émanant d’un Etat membre de l’UE
-ou de l’AELE (examen complet)
-
-35 800–143 300
-
-lorsque la nouvelle substance active a déjà été autorisée
-dans un autre produit biocide
-
-2 500–10 000
-
-1.2.2
-1.2.3
+avec la recommandation d’une autorité d’un Etat membre
+de l’UE ou de l’AELE (art. 17, al. 2)
 
 15 000–60 000
 
+1.2.2
+
+sans la recommandation d’une autorité d’un Etat membre
+de l’UE ou de l’AELE (examen complet)
+
+30 000–120 000
+
 1.3
 
-Autorisation AN selon art. 7, let. a, ch. 3, OPBio
+Autorisation AN conformément à l’art. 7, al. 1, let. c:
 
-600–2 300
+1.3.1
+
+en plus, pour l’évaluation des documents conformément à
+l’annexe 8, ch. 1.2, al. 1, let. b
+
+5000–20 000
+
+Autorisation pour situations exceptionnelles conformément
+à l’art. 7, al. 1, let. e
+
+1300–32 000
 
 1.4
 
-Autorisation AE selon art. 7, let. a, ch. 5, OPBio
+15 000–60 000
 
-1 300–32 000
+600–2300
 
 1.5
 
-Enregistrement selon art. 7, let. b, OPBio
-
-2 300–4 800
+Autorisation simplifiée conformément à l’art. 7, al. 1, let. f
 
 1.6
 
-Reconnaissance selon art. 7, let. c, OPBio:
+Reconnaissance conformément à l’art. 7, al. 1, let. g
 
-1.6.1
-
-d’une autorisation émanant d’un Etat membre de l’UE ou
-de l’AELE
-
-1.6.2
 1.7
 
-2
-
-d’un enregistrement émanant d’un Etat membre de l’UE ou
-de l’AELE
-Autorisation ou enregistrement sur la base d’une
-formulation-cadre ou établissement d’une formulationcadre selon art. 15 OPBio
-Autorisation d’un essai à des fins de recherche et de
-développement selon art. 32 OPBio
-
-5 000–10 000
-2 200
+Autorisation pour un produit biocide identique conformément à l’art. 7, al. 1, let. i
 
 500
-1 300–32 000
 
+Autorisation de commerce parallèle conformément
+à l’art. 7, al. 1, let. j
+
+2500
+
+2
 3
 
-Traitement des demandes de renouvellement selon art. 26
-OPBio
+Traitement des demandes relatives à des produits biocides
+non soumis à autorisation conformément à l’art. 3, al. 3,
+à savoir pour:
 
 3.1
 
-Autorisation AL, AnL, AE
-
-500–10 000
-
-3.2
-
-Enregistrement
-
-500– 5 000
-
-3.3
-
-Reconnaissance
-
-500–1 300
-
-3.4
-
-Formulation-cadre
+un produit biocide d’une famille de produits biocides
+(art. 19, al. 2, let. b)
 
 8
 
@@ -365,52 +352,111 @@ Formulation-cadre
 
 RS 813.12
 
+2300–4800
+5000–10 000
+
 500
 
-Emoluments
+O sur les émoluments relatifs aux produits chimiques
 
 813.153.1
 
 Francs
 
+3.2
+
+la dissémination de produits biocides pour la recherche
+et le développement (art. 19, al. 2, let. c)
+
 4
+
+Demande de confidentialité conformément à l’art. 33, al. 1;
+par substance
+
+5
+
+Traitement de demandes de prolongation conformément à
+l’art. 26 OPBio
+
+5.1
+
+Autorisation AL, AnL:
+
+5.1.1
+
+sans évaluation complète
+
+5.1.2
+
+avec une évaluation complète (art. 26, let. 5)
+
+1300–32 000
+500
+
+500–10 000
+11 000–45 000
+
+5.2
+
+Autorisation simplifiée
+
+500–5000
+
+5.3
+
+Reconnaissance
+
+500–1300
+
+5.4
+
+Autorisation pour situations exceptionnelles
+
+6
 
 Modification
 
-4.1
-
-sur la base de nouvelles informations selon art. 21,
-let. a à d, OPBio
-
-500–10 000
-
-en cas d’inscription de la substance active dans la liste I
-ou IA, avec adaptation de la décision correspondante
-(art. 22, al. 2, OPBio)
-
-1 600–6 400
-
-Révocation selon art. 25 OPBio
-
-500–10 000
-
-4.2
-
-5
-6
-
-Dispositions transitoires
-
 6.1
 
-Autorisation AC selon art. 62, al. 2, et annexe 9 OPBio
+en raison de nouvelles informations conformément
+à l’art. 24:
 
-6.2
+6.1.1
 
-Autorisation AnL selon art. 62, al. 2 et 3, OPBio
+modification administrative
 
-200
-17 900–71 600
+6.1.2
+
+modification mineure
+
+1 000–3600
+
+6.1.3
+
+modification majeure
+
+4000–10 000
+
+7
+
+Réglementation transitoire
+
+7.1
+
+Traitement d’une demande de modification conformément
+à l’art. 62a, al. 3
+
+7.2
+
+examen d’un nouveau dossier conformément à l’art. 62d,
+al. 1, let. c
+
+500–10 000
+
+500
+
+250
+5000–20 000
 
 III. Emoluments perçus en application de l’ordonnance du 18 mai 2005
 sur la réduction des risques liés aux produits biocides (ORRChim)9
@@ -421,8 +467,6 @@ Francs
 Autorisation des opérations de pulvérisation aérienne
 selon art. 4, let. b, ORRChim
 
-500
-
 2
 
 Examen d’une demande de dérogation selon
@@ -432,39 +476,34 @@ l’annexe 1.17, ch. 2, al. 4
 
 Emolument de base pour une substance et un emploi
 
+9
+
+500
+
 10 000–40 000
 
-2.2
-
-Emolument supplémentaire pour une substance supplémentaire d’un groupe de substances selon l’annexe XI,
-section 1.5, du règlement (CE) no 1907/200610
-
-1 000–10 000
-
-2.3
-
-Emolument supplémentaire pour un emploi supplémentaire
-
-1 000–10 000
-
-9
-10
-
 RS 814.81
-R (CE) no1907/2006 du Parlement européen et du Conseil du 18 déc. 2006 concernant
-l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les
-restrictions applicables à ces substances (REACH), instituant une agence européenne des
-produits chimiques, modifiant la directive 1999/45/CE et abrogeant le R (CEE) no 793/93
-du Conseil et le R (CE) no 1488/94 de la Commission ainsi que la directive 76/769/CEE
-du Conseil et les directives 91/155/CEE, 93/67/CEE, 93/105/CE et 2000/21/CE de la
-Commission, JO L 396 du 30.12.2006, p. 1; modifié en dernier lieu par le R (CE) no
-412/2012, JO L 128 du 16.5.2012, p. 1.
 
 5
 
 813.153.1
 
 Produits chimiques
+
+Francs
+
+2.2
+
+2.3
+
+Emolument supplémentaire pour une substance supplémentaire d’un groupe de substances selon l’annexe XI,
+section 1.5, du règlement (CE) no 1907/200610
+
+1 000–10 000
+
+Emolument supplémentaire pour un emploi supplémentaire
+
+1 000–10 000
 
 IV. Emoluments perçus en application de l’ordonnance du 18 mai 2005
 sur les bonnes pratiques de laboratoire (OBPL)11
@@ -480,11 +519,21 @@ Les émoluments perçus par l’Institut suisse des produits thérapeutiques son
 ch. IV, al. 3, de l’annexe de l’ordonnance du 9 novembre 2001 sur les émoluments
 de l’Institut suisse des produits thérapeutiques12.
 
+10
+
 11
 12
 
 6
 
+R (CE) no1907/2006 du Parlement européen et du Conseil du 18 déc. 2006 concernant
+l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les
+restrictions applicables à ces substances (REACH), instituant une agence européenne des
+produits chimiques, modifiant la directive 1999/45/CE et abrogeant le R (CEE) no 793/93
+du Conseil et le R (CE) no 1488/94 de la Commission ainsi que la directive 76/769/CEE
+du Conseil et les directives 91/155/CEE, 93/67/CEE, 93/105/CE et 2000/21/CE de la
+Commission, JO L 396 du 30.12.2006, p. 1; modifié en dernier lieu par le R (CE) no
+412/2012, JO L 128 du 16.5.2012, p. 1.
 RS 813.112.1
 [RO 2001 3525, 2002 3321, 2004 1367, 2005 2129 ch II. RO 2006 3681 art. 14].
 Voir actuellement l’O du 2 déc. 2011 (RS 812.214.5).
