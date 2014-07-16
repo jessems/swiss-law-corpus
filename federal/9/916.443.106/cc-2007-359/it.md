@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2014-06-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140621/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140621-it-pdf-a.pdf"
+version: "2014-07-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140717/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140717-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 21 giugno 2014)
+del 16 maggio 2007 (Stato 17 luglio 2014)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -30,6 +30,7 @@ animali provenienti da Paesi terzi (OITPA);
 visto l’articolo 5 dell’ordinanza del 18 aprile 20075 concernente l’importazione di
 animali da compagnia,6
 ordina:
+
 Art. 1
 
 Oggetto
@@ -46,11 +47,7 @@ quali animali e prodotti animali sono soggetti al controllo veterinario di confi
 
 c.7 quali condizioni di importazione per prodotti animali provenienti da Paesi
 terzi valgono nel traffico turistico.
-Art. 2
 
-Definizioni
-
-I termini utilizzati nella presente ordinanza sono definiti nell’OITE.
 RU 2007 2717
 1
 La designazione dell’unità amministrativa è stata adattata in applicazione
@@ -74,9 +71,14 @@ Introdotta dal n. I dell’O del DFI dell’8 apr. 2009, in vigore dal 1° mag. 
 1
 
 916.443.106
-Art. 38
+Art. 2
 
 Produzione agricola
+
+Definizioni
+
+I termini utilizzati nella presente ordinanza sono definiti nell’OITE.
+Art. 38
 
 Condizioni di importazione e transito
 
@@ -123,8 +125,6 @@ Controllo da parte del servizio veterinario di confine
 
 L’obbligo di controllo da parte del servizio veterinario di confine per le partite
 provenienti da Paesi terzi e importate per via aerea è disciplinato dalla decisione
-2007/275/CE della Commissione, del 17 aprile 200715, relativa agli elenchi di animali e prodotti da sottoporre a controlli presso i posti d’ispezione frontalieri a norma
-delle direttive del Consiglio 91/496/CEE e 97/78/CE.
 8
 9
 10
@@ -132,7 +132,6 @@ delle direttive del Consiglio 91/496/CEE e 97/78/CE.
 12
 13
 14
-15
 
 2
 
@@ -148,14 +147,14 @@ Nuovo testo giusta il n. I 2 dell’O del DFI dell’11 nov. 2013 (Riorganizzazi
 della sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 4139).
 Nuovo testo giusta il n. I dell’O del DFI del 13 feb. 2012, in vigore dal 1° mar. 2012
 (RU 2012 807).
-GU L 116 del 4.5.2007, pag. 9; modificata in ultimo dalla decisione di esecuzione
-2012/31/UE, GU L 21 del 24.1.2012, pag. 1.
 
 O sui controlli OITE
 
-Art. 5a16
-
 916.443.106
+
+2007/275/CE della Commissione, del 17 aprile 200715, relativa agli elenchi di animali e prodotti da sottoporre a controlli presso i posti d’ispezione frontalieri a norma
+delle direttive del Consiglio 91/496/CEE e 97/78/CE.
+Art. 5a16
 
 Importazione e transito soggetti a oneri particolari
 
@@ -184,11 +183,14 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2007.
 
+15
 16
 17
 18
 19
 
+GU L 116 del 4.5.2007, pag. 9; modificata in ultimo dalla decisione di esecuzione
+2012/31/UE, GU L 21 del 24.1.2012, pag. 1.
 Introdotto dal n. I dell’O del DFI del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4443).
 Introdotto dal n. I dell’O del DFI dell’8 apr. 2009, in vigore dal 1° mag. 2009
@@ -260,16 +262,17 @@ umano e abroga la decisione 2005/432/CE, GU L 312 del
 Nuovo testo giusta il n. I cpv. 1 dell’O dell’USAV del 9 nov. 2010 (RU 2010 5097).
 Aggiornato dai n. I delle O dell’USAV del 29 dic. 2011 (RU 2012 375), del 16 gen. 2012
 (RU 2012 461), dal n. II dell’O del DFI del 13 feb. 2012 (RU 2012 807), dai n. I delle O
-dell’USAV del 29 mar. 2012 (RU 2012 1607), del 16 mag. 2012 (RU 2012 2857), dell’11
-giu. 2012 (RU 2012 3469), del 16 nov. 2012 (RU 2012 6439), del 28 feb. 2013 (RU 2013
-801), del 26 mar. 2013 (RU 2013 1061), del 26 giu. 2013 (RU 2013 2129), del 6 ago.
-2013 (RU 2013 2487), del 14 ago. 2013 (RU 2013 2697), del 30 set. 2013 (RU 2013
-3265), del 6 nov. 2013 (RU 2013 4005), dell’11 nov. 2013 (RU 2013 4089), del 13 nov.
-2013 (RU 2013 4093), dell’11 dic. 2013 (RU 2013 5345), del 7 gen. 2014 (RU 2014 203),
-del 24 gen. 2014 (RU 2014 391), del 18 feb. 2014 (RU 2014 509), del 4 mar. 2014
-(RU 2014 567), del 13 mar. 2014 (RU 2014 705), del 2 apr. 2014 (RU 2014 873),
-del 15 mag. 2014 (RU 2014 1209), del 26 mag. 2014 (RU 2014 1265), del 12 giu. 2014
-(RU 2014 1711) e del 19 giu. 2014, in vigore dal 21 giu. 2014 (RU 2014 1887).
+dell’USAV del 29 mar. 2012 (RU 2012 1607), dell’11 giu. 2012 (RU 2012 3469), del
+16 nov. 2012 (RU 2012 6439), del 28 feb. 2013 (RU 2013 801), del 26 mar. 2013
+(RU 2013 1061), del 26 giu. 2013 (RU 2013 2129), del 6 ago. 2013 (RU 2013 2487), del
+14 ago. 2013 (RU 2013 2697), del 30 set. 2013 (RU 2013 3265), del 6 nov. 2013
+(RU 2013 4005), dell’11 nov. 2013 (RU 2013 4089), del 13 nov. 2013 (RU 2013 4093),
+dell’11 dic. 2013 (RU 2013 5345), del 7 gen. 2014 (RU 2014 203), del 24 gen. 2014
+(RU 2014 391), del 18 feb. 2014 (RU 2014 509), del 4 mar. 2014 (RU 2014 567), del
+13 mar. 2014 (RU 2014 705), del 2 apr. 2014 (RU 2014 873), del 15 mag. 2014
+(RU 2014 1209), del 26 mag. 2014 (RU 2014 1265), del 12 giu. 2014 (RU 2014 1711),
+del 19 giu. 2014 (RU 2014 1887), del 15 lug. 2014 (RU 2014 2377) e del 16 lug. 2014,
+in vigore dal 17 lug. 2014 (RU 2014 2379).
 
 916.443.106
 
@@ -304,6 +307,12 @@ embrioni della specie equina e che modifica le decisioni
 93/195/CEE e 94/63/CE, GU L 73 dell’11.3.2004, pag. 1;
 modificata in ultimo dalla decisione di esecuzione
 2014/332/UE, GU L 167 del 4.6.2014, pag. 52.
+Decisione di esecuzione 2014/440/UE della Commissione,
+del 7 luglio 2014, che deroga alle decisioni 92/260/CEE e
+2004/211/CE per quanto riguarda lʼammissione temporanea
+di determinati cavalli maschi registrati partecipanti ai Giochi
+equestri mondiali 2014 in Francia, versione della GU L 200
+del 9.7.2014, pag. 15.
 
 4. pollame; pulcini di un
 giorno; uova da cova; uova
@@ -632,6 +641,8 @@ Decisione 2010/472/UE della Commissione, del
 26 agosto 2010, relativa all’importazione di sperma, ovuli ed
 embrioni di animali delle specie ovina e caprina nell’Unione,
 GU L 228 del 31.8.2010, pag. 74;
+modificata in ultimo dalla decisione di esecuzione
+2013/470/UE, GU L 252 del 24.9.2013, pag. 32.
 
 9
 
@@ -643,8 +654,6 @@ Produzione agricola
 
 Testo normativo dell’UE
 
-modificata in ultimo dalla decisione di esecuzione
-2013/470/UE, GU L 252 del 24.9.2013, pag. 32.
 Direttiva 92/65/CEE del Consiglio, del 13 luglio 1992, che
 stabilisce norme sanitarie per gli scambi e le importazioni nella
 Comunità di animali, sperma, ovuli e embrioni non soggetti,
@@ -705,8 +714,6 @@ modifica le direttive 90/426/CEE e 92/65/CEE e che abroga
 la direttiva 72/462/CEE, GU L 139 del 30.4.2004, pag. 321;
 modificata in ultimo dalla decisione di esecuzione
 2012/253/UE, GU L 125 del 12.5.2012, pag. 51.
-Regolamento (UE) n. 206/2010 della Commissione, del
-12 marzo 2010, che istituisce elenchi di paesi terzi, territori
 
 10
 
@@ -718,6 +725,8 @@ Categoria
 
 Testo normativo dell’UE
 
+Regolamento (UE) n. 206/2010 della Commissione, del
+12 marzo 2010, che istituisce elenchi di paesi terzi, territori
 o loro parti autorizzati a introdurre nell’Unione europea
 determinati animali e carni fresche e che definisce le
 condizioni di certificazione veterinaria, GU L 73 del 20.3.2010,
@@ -757,6 +766,12 @@ Decisione 2008/698/CE della Commissione,
 dell’8 agosto 2008, relativa all’ammissione temporanea e alle
 importazioni nella Comunità di cavalli registrati in provenienza
 dal Sudafrica, versione della GU L 235 del 2.9.2008, pag. 16.
+Decisione di esecuzione 2014/440/UE della Commissione,
+del 7 luglio 2014, che deroga alle decisioni 92/260/CEE e
+2004/211/CE per quanto riguarda lʼammissione temporanea
+di determinati cavalli maschi registrati partecipanti ai Giochi
+equestri mondiali 2014 in Francia, versione della GU L 200
+del 9.7.2014, pag. 15.
 
 4. cavalli registrati
 per corse, competizioni e
@@ -769,24 +784,24 @@ alla certificazione veterinaria cui è subordinata la reintroduzione di cavalli 
 modificata in ultimo dalla decisione di esecuzione 2014/86/UE,
 GU L 45 del 15.2.2014, pag. 24.
 
+11
+
+916.443.106
+
+Produzione agricola
+
+Categoria
+
+Testo normativo dell’UE
+
 5. equidi da macello
 
 Decisione 93/196/CEE della Commissione, del
 5 febbraio 1993, relativa alle condizioni di polizia sanitaria e
 alla certificazione veterinaria cui sono subordinate le importazioni di equidi da macello, GU L 86 del 6.4.1993, pag. 7;
-
-11
-
-916.443.106
-
-Categoria
-
-Produzione agricola
-
-Testo normativo dell’UE
-
 modificata in ultimo dalla decisione di esecuzione
 2013/718/UE, GU L 326 del 6.12.2013, pag. 49.
+
 6. equidi registrati
 ed equidi da riproduzione
 e produzione
@@ -1135,9 +1150,8 @@ modificato in ultimo dal regolamento di esecuzione (UE)
 n. 1012/2012, GU L 306 del 6.11.2012, pag. 1.
 
 27. derrate alimentari
-contenenti prodotti trasformati sia di origine
-animale sia di origine
-vegetale
+contenenti prodotti trasformati sia di origine animale
+sia di origine vegetale
 
 Regolamento (UE) n. 28/2012 della Commissione,
 dell’11 gennaio 2012, che fissa requisiti per importare
@@ -1192,25 +1206,15 @@ speciali per l’importazione di alimenti per animali e prodotti
 alimentari originari del Giappone o da esso provenienti, a
 seguito dell’incidente alla centrale nucleare di Fukushima,
 GU L 95 del 29.3.2014, pag. 1.
-.
 
-2. carni fresche di pollame,
-ratiti, selvaggina da penna
-selvatica e d’allevamento;
-preparazioni e prodotti a
-base di tali carni; alimenti
-greggi per animali da
-compagnia e materie prime
-non trasformate per mangimi
-derivati da tali carni;
-uova per il consumo umano;
-trofei di caccia non trattati di
-qualsiasi tipo di uccelli
+2. suini domestici vivi
 
-Decisione 2005/692/CE della Commissione, del
-6 ottobre 2005, recante alcune misure di protezione contro
-l’influenza aviaria in diversi paesi terzi, GU L 263
-dell’8.10.2005, pag. 20;
+Regolamento di esecuzione (UE) n. 750/2014 della
+Commissione, del 10 luglio 2014, recante misure di protezione
+in relazione alla diarrea epidemica del suino per quanto
+riguarda le prescrizioni di polizia sanitaria per lʼintroduzione
+nellʼUnione di animali della specie suina, versione della
+GU L 203 dellʼ11.7.2014, pag. 91.
 
 3. molluschi bivalvi vivi
 
@@ -1221,28 +1225,23 @@ bivalvi destinati al consumo umano, GU L 307 del 18.11.2008,
 pag. 9;
 modificata in ultimo dalla decisione di esecuzione
 2013/636/UE, GU L 293 del 5.11.2013, pag. 42.
-
-modificata in ultimo dalla decisione di esecuzione
-2012/248/UE, GU L 123 del 9.5.2012, pag. 42.
+Regolamento di esecuzione (UE) n. 743/2013 della Commissione, del 31 luglio 2013, recante misure di protezione
+sulle importazioni di molluschi bivalvi originari della Turchia
+destinati al consumo umano, versione della GU L 205
+dell’1.8.2013, pag. 1.
 
 17
 
 916.443.106
 
-Categoria
-
 Produzione agricola
+
+Categoria
 
 Testo normativo dell’UE
 
-Regolamento di esecuzione (UE) n. 743/2013 della Commissione, del 31 luglio 2013, recante misure di protezione
-sulle importazioni di molluschi bivalvi originari della Turchia
-destinati al consumo umano, versione della GU L 205
-dell’1.8.2013, pag. 1.
 4. prodotti della pesca e
 dell’acquacoltura
-
-18
 
 Decisione 2002/249/CE della Commissione, del
 27 marzo 2002, recante misure di protezione nei confronti
@@ -1287,14 +1286,6 @@ importazioni di molluschi bivalvi originari della Turchia
 destinati al consumo umano, versione della GU L 205
 dell’1.8.2013, pag. 1.
 
-916.443.106
-
-O sui controlli OITE
-
-Categoria
-
-Testo normativo dell’UE
-
 5. pesci vivi e prodotti
 dell’acquacoltura
 
@@ -1303,6 +1294,16 @@ Regolamento (CE) n. 1252/2008 della Commissione del
 n. 1251/2008 e sospende le importazioni dalla Malaysia nella
 Comunità delle partite di alcuni animali d’acquacoltura,
 versione della GU L 337 del 16.12.2008, pag. 76.
+
+18
+
+916.443.106
+
+O sui controlli OITE
+
+Categoria
+
+Testo normativo dell’UE
 
 6. derrate alimentari o
 mangimi contenenti latte o
@@ -1750,60 +1751,54 @@ Prodotto
 
 Provenienza
 
-Condizioni
-
-a. Latte in polvere per neonati, alimenti
+a. Latte in polvere per neonati, alimenti Isole Faeröer,
+Groenlandia,
 per la prima infanzia e alimenti
+Islanda
 destinati a fini medici speciali per
 l’uomo e gli animali, se:
 1. i prodotti sono conservabili a
+Altri Paesi terzi
 temperatura ambiente;
 2. si tratta di prodotti di marca confezionati destinati alla vendita
 diretta al consumatore finale; e
 3. la confezione è integra, a meno
 che non venga già utilizzata.
 b. Pesci freschi, sventrati, e prodotti a
+Tutti i Paesi terzi,
 base di pesce.
-
+ad eccezione delle
+Isole Faeröer e
+dell’Islanda
+c. Derrate alimentari non elencate al
 Isole Faeröer,
+numero I, II o III lettere a e b,
 Groenlandia,
+come uova e miele.
 Islanda
+Altri Paesi terzi
+d. Derrate alimentari elencate al
+Isole Faeröer,
+numero I lettera b e sottoprodotti
+Groenlandia,
+di origine animale destinati
+Islanda
+all’alimentazione degli animali
+da compagnia.
+
+Condizioni
 
 al massimo 10 kg per persona
 risp. per animale preso con sé
 
-Altri Paesi terzi
-
 al massimo 2 kg per persona
 risp. per animale preso con sé
-
-Tutti i Paesi terzi,
-ad eccezione delle
-Isole Faeröer e
-dell’Islanda
-Isole Faeröer,
-Groenlandia,
-Islanda
-Altri Paesi terzi
-Isole Faeröer,
-Groenlandia,
-Islanda
 
 al massimo 20 kg per persona
 o un pesce intero, sventrato,
 senza limitazione di peso per
 persona
 al massimo 10 kg per persona
-
-c. Derrate alimentari non elencate al
-numero I, II o III lettere a e b,
-come uova e miele.
-d. Derrate alimentari elencate al
-numero I lettera b e sottoprodotti
-di origine animale destinati
-all’alimentazione degli animali
-da compagnia.
-
 al massimo 2 kg per persona
 al massimo 10 kg per persona
 
