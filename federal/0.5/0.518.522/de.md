@@ -4,8 +4,8 @@ sr: "0.518.522"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432"
 title: "Zusatzprotokoll vom 8. Juni 1977 zu den Genfer Abkommen vom 12. August 1949 über den Schutz der Opfer nicht internationaler bewaffneter Konflikte (Protokoll II)"
 lang: "de"
-version: "2011-11-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432/20111102/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1432_1432_1432-20111102-de-pdf-a.pdf"
+version: "2014-07-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432/20140718/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1432_1432_1432-20140718-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 9. Oktober 19812
 Schweizerische Ratifikationsurkunde hinterlegt am 17. Februar 1982
 In Kraft getreten für die Schweiz am 17. August 1982
 
-(Stand am 2. November 2011)
+(Stand am 18. Juli 2014)
 
 Präambel
 Die Hohen Vertragsparteien,
@@ -561,7 +561,7 @@ SR 0.120
 
 Schutz der Opfer nicht internationaler bewaffneter Konflikte. Prot. II
 
-Geltungsbereich am 2. November 20118
+Geltungsbereich am 18. Juli 20148
 Vertragsstaaten
 
 Ratifikation
@@ -735,8 +735,8 @@ Dominica
 
 8
 
-AS 1982 1442, 1983 610, 1984 569, 1985 604, 1986 1444, 1987 1037, 1989 785,
-1991 228 2066, 2005 1211, 2006 4695, 2009 3957 und 2012 115.
+AS 1982 1432, 1983 610, 1984 569, 1985 604, 1986 1444, 1987 1037, 1989 785,
+1991 228 2066, 2005 1211, 2006 4695, 2009 3957, 2012 115 und 2014 2413.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -1199,6 +1199,7 @@ St. Lucia
 St. Vincent und die Grenadinen
 Südafrika
 Sudan
+Südsudan
 Suriname
 Swasiland
 Tadschikistan
@@ -1263,6 +1264,8 @@ Usbekistan
 21. November 1995 B
 13. Juli
 2006 B
+25. Januar
+2013 B
 16. Dezember 1985 B
 2. November 1995 B
 13. Januar
@@ -1343,6 +1346,8 @@ Usbekistan
 1996
 13. Januar
 2007
+25. Januar
+2013
 16. Juni
 1986
 2. Mai
@@ -1400,6 +1405,7 @@ Indischen Ozean
 Falklandinseln
 Guernsey
 Insel Man
+Jersey
 Kaimaninseln
 Montserrat
 Pitcairn-Inseln (Ducie, Oeno,
@@ -1455,6 +1461,7 @@ Zypern
 2. Juli
 15. Juni
 15. Juni
+7. Januar
 2. Juli
 2. Juli
 
@@ -1462,6 +1469,7 @@ Zypern
 2002
 2011
 2011
+2013
 2002
 2002
 
@@ -1471,6 +1479,8 @@ Zypern
 2003
 15. Dezember 2011
 15. Dezember 2011
+7. Juli
+2013
 2. Januar
 2003
 2. Januar
