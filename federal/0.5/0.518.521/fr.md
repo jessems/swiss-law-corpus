@@ -4,8 +4,8 @@ sr: "0.518.521"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1362_1362_1362"
 title: "Protocole additionnel du 8 juin 1977 aux Conventions de Genève du 12 août 1949 relatif à la protection des victimes des conflits armés internationaux (Protocole I) (avec annexes)"
 lang: "fr"
-version: "2011-11-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1362_1362_1362/20111102/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1362_1362_1362-20111102-fr-pdf-a.pdf"
+version: "2014-07-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1362_1362_1362/20140718/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1362_1362_1362-20140718-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,23 +23,23 @@ Approuvé par l’Assemblée fédérale le 9 octobre 19811
 Instrument de ratification déposé par la Suisse le 17 février 1982
 Entré en vigueur pour la Suisse le 17 août 1982
 
-(Etat le 2
+(Etat le 18
 
-novembre 2011)
+juillet 2014)
 
 Préambule
 Les Hautes Parties contractantes,
-Proclamant leur désir ardent de voir la paix régner entre les peuples,
-Rappelant que tout Etat a le devoir, conformément à la Charte des Nations Unies2,
-de s’abstenir dans ses relations internationales de recourir à la menace ou à l’emploi
-de la force, soit contre la souveraineté, l’intégrité territoriale ou l’indépendance politique de tout Etat, soit de toute autre manière incompatible avec les buts des Nations
+proclamant leur désir ardent de voir la paix régner entre les peuples,
+rappelant que tout Etat a le devoir, conformément à la Charte des Nations Unies2, de
+s’abstenir dans ses relations internationales de recourir à la menace ou à l’emploi de
+la force, soit contre la souveraineté, l’intégrité territoriale ou l’indépendance politique de tout Etat, soit de toute autre manière incompatible avec les buts des Nations
 Unies,
-Jugeant toutefois nécessaire de réaffirmer et de développer les dispositions qui protègent les victimes des conflits armés et de compléter les mesures propres à en renforcer l’application,
-Exprimant leur conviction qu’aucune disposition du présent Protocole ou des
+jugeant toutefois nécessaire de réaffirmer et de développer les dispositions qui protègent les victimes des conflits armés et de compléter les mesures propres à en renforcer l’application,
+exprimant leur conviction qu’aucune disposition du présent Protocole ou des
 Conventions de Genève du 12 août 19493 ne peut être interprétée comme légitimant
 ou autorisant tout acte d’agression ou tout autre emploi de la force incompatible
 avec la Charte des Nations Unies,
-Réaffirmant, en outre, que les dispositions des Conventions de Genève du 12 août
+réaffirmant, en outre, que les dispositions des Conventions de Genève du 12 août
 1949 et du présent Protocole doivent être pleinement appliquées en toutes circonstances à toutes les personnes protégées par ces instruments, sans aucune distinction
 défavorable fondée sur la nature ou l’origine du conflit armé ou sur les causes soutenues par les Parties au conflit, ou attribuées à celles-ci,
 sont convenues de ce qui suit:
@@ -3071,7 +3071,7 @@ fera parvenir des copies certifiées conformes à toutes les Parties aux Convent
 
 Protection des victimes de la guerre
 
-Champ d’application le 2 novembre 20119
+Champ d’application le 18 juillet 20149
 Etats parties
 
 Ratification
@@ -3237,11 +3237,6 @@ Entrée en vigueur
 20 décembre
 1er décembre
 
-RO 1982 1417, 1983 608, 1984 568, 1985 602, 1986 1442, 1987 1032, 1989 781,
-1991 223 2060, 2004 3957, 2006 2119, 2009 3955 et RO 2012 113. Une version du
-champ d’application mise à jour est publiée sur le site web du DFAE
-(www.dfae.admin.ch/traites).
-
 2010
 1996
 1994
@@ -3279,6 +3274,11 @@ champ d’application mise à jour est publiée sur le site web du DFAE
 1997
 1999
 1979
+
+RO 1982 1417, 1983 608, 1984 568, 1985 602, 1986 1442, 1987 1032, 1989 781,
+1991 223 2060, 2004 3957, 2006 2119, 2009 3955, 2012 113, 2014 2411.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 Protection des victimes des conflits armés internationaux. Prot. I
 
@@ -3534,7 +3534,7 @@ Jordanie
 Kazakhstan
 Kenya
 Kirghizistan
-Koweït
+Koweït a
 Laos a
 Lesotho a
 Lettonie
@@ -3546,7 +3546,7 @@ Lituanie a
 Luxembourg a
 Macédoine* a
 Madagascar a
-Malawi
+Malawi a
 Maldives
 Mali a
 Malte*
@@ -3571,6 +3571,7 @@ Oman
 Ouganda
 Ouzbékistan
 Palaos
+Palestine
 Panama a
 Paraguay a
 
@@ -3615,6 +3616,7 @@ Paraguay a
 13 mars
 8 octobre
 25 juin
+2 avril
 18 septembre
 30 novembre
 
@@ -3663,6 +3665,7 @@ Entrée en vigueur
 1991 A
 1993 A
 1996 A
+2014 A
 1995
 1990 A
 
@@ -3707,6 +3710,7 @@ Entrée en vigueur
 13 septembre
 8 avril
 25 décembre
+2 avril
 18 mars
 30 mai
 
@@ -3751,6 +3755,7 @@ Entrée en vigueur
 1991
 1994
 1996
+2014
 1996
 1991
 
@@ -3774,6 +3779,7 @@ Partie caraïbe (Bonaire,
 Sint Eustatius et Saba)
 Sint Maarten
 Pérou
+Philippines*
 Pologne a
 Portugal a
 Qatar a
@@ -3795,6 +3801,7 @@ Iles Pitcairn (Ducie, Oeno,
 Henderson et Pitcairn)* a
 Iles Turques et Caïques* a
 Iles Vierges britanniques* a
+Jersey
 Montserrat* a
 Sainte-Hélène et dépendances
 (Ascension et Tristan da
@@ -3805,12 +3812,10 @@ Territoire britannique de
 l’Océan Indien* a
 Russie*
 Rwanda a
-Saint-Kitts-et-Nevis
+Saint-Kitts-et-Nevis a
 Sainte-Lucie
 Saint-Marin
 Saint-Siège
-Saint-Vincent-et-les Grenadines
-Salomon, Iles
 
 26 juin
 26 juin
@@ -3831,6 +3836,7 @@ Salomon, Iles
 26 juin
 26 juin
 14 juillet
+30 mars
 23 octobre
 27 mai
 5 avril
@@ -3846,6 +3852,7 @@ Salomon, Iles
 1987
 1987
 1989
+2012
 1991
 1992
 1988 A
@@ -3861,6 +3868,7 @@ Salomon, Iles
 26 décembre
 26 décembre
 14 janvier
+30 septembre
 23 avril
 27 novembre
 5 octobre
@@ -3876,6 +3884,7 @@ Salomon, Iles
 1987
 1987
 1990
+2012
 1992
 1992
 1988
@@ -3915,21 +3924,25 @@ Salomon, Iles
 2 juillet
 2 juillet
 2 juillet
+7 janvier
 2 juillet
 
 2002
 2002
 2002
+2013
 2002
 
 2 janvier
 2 janvier
 2 janvier
+7 juillet
 2 janvier
 
 2003
 2003
 2003
+2013
 2003
 
 2 juillet
@@ -3955,8 +3968,6 @@ Salomon, Iles
 7 octobre
 5 avril
 21 novembre
-8 avril
-19 septembre
 
 2002
 1989
@@ -3965,8 +3976,6 @@ Salomon, Iles
 1982 A
 1994
 1985
-1983 A
-1988 A
 
 2 janvier
 29 mars
@@ -3975,8 +3984,6 @@ Salomon, Iles
 7 avril
 5 octobre
 21 mai
-8 octobre
-19 mars
 
 2003
 1990
@@ -3985,8 +3992,6 @@ Salomon, Iles
 1983
 1994
 1986
-1983
-1989
 59
 
 0.518.521
@@ -4000,6 +4005,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Saint-Vincent-et-les Grenadines a
+Salomon, Iles
 Samoa
 Sao Tomé-et-Principe
 Sénégal
@@ -4009,6 +4016,7 @@ Sierra Leone
 Slovaquie a
 Slovénie a
 Soudan
+Soudan du Sud
 Suède*
 Suisse a
 Suriname
@@ -4032,6 +4040,8 @@ Yémen
 Zambie
 Zimbabwe
 
+8 avril
+19 septembre
 23 août
 5 juillet
 7 mai
@@ -4041,6 +4051,7 @@ Zimbabwe
 2 avril
 26 mars
 7 mars
+25 janvier
 31 août
 17 février
 16 décembre
@@ -4075,6 +4086,8 @@ c
 
 Entrée en vigueur
 
+1983 A
+1988 A
 1984 A
 1996 A
 1985
@@ -4084,6 +4097,7 @@ Entrée en vigueur
 1993 S
 1992 S
 2006 A
+2013 A
 1979
 1982
 1985 A
@@ -4107,6 +4121,8 @@ Entrée en vigueur
 1995 A
 1992 A
 
+8 octobre
+19 mars
 23 février
 5 janvier
 7 novembre
@@ -4116,6 +4132,7 @@ Entrée en vigueur
 1er janvier
 25 juin
 7 septembre
+25 janvier
 29 février
 17 août
 16 juin
@@ -4139,6 +4156,8 @@ Entrée en vigueur
 4 novembre
 19 avril
 
+1983
+1989
 1985
 1997
 1985
@@ -4148,6 +4167,7 @@ Entrée en vigueur
 1993
 1991
 2006
+2013
 1980
 1982
 1986
@@ -4172,10 +4192,10 @@ Entrée en vigueur
 1993
 
 Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet du Comité international de la
-Croix Rouge (www.icrc.org) ou obtenus à la Direction du droit international public
-(DDIP), Section des traités internationaux, 3003 Berne.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français peuvent
+être consultés à l’adresse du site web du DFAE: www.dfae.admin.ch/depositaire ou
+obtenus à la Direction du droit international public (DDIP), Section des traités
+internationaux, 3003 Berne.
 Cet Etat partie reconnaît la compétence de la Commission Internationale d’Etablissement
 des faits selon l’art. 90 du protocole.
 En vertu d’une déclaration de la République populaire de Chine du 31 mai 1999,
@@ -4244,10 +4264,6 @@ e)
 indiquer en quelle qualité le titulaire a droit à la protection des Conventions
 et du Protocole;
 
-f)
-
-porter la photographie du titulaire, ainsi que sa signature ou l’empreinte de
-son pouce, ou les deux;
 Nouvelle teneur en vigueur depuis le 1er mars 1994 (RO 1994 786).
 
 61
@@ -4255,6 +4271,11 @@ Nouvelle teneur en vigueur depuis le 1er mars 1994 (RO 1994 786).
 0.518.521
 
 Protection des victimes de la guerre
+
+f)
+
+porter la photographie du titulaire, ainsi que sa signature ou l’empreinte de
+son pouce, ou les deux;
 
 g)
 
@@ -4398,7 +4419,6 @@ Utilisation
 les unités et moyens de transport sanitaires.
 2. Ces signaux, qui sont à la disposition exclusive des unités et moyens de transport
 sanitaires, ne doivent pas être utilisés à d’autres fins, sous réserve du signal lumineux (voir par. 3 ci-dessous).
-
 11
 
 64

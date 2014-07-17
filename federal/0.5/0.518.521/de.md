@@ -4,8 +4,8 @@ sr: "0.518.521"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1362_1362_1362"
 title: "Zusatzprotokoll vom 8. Juni 1977 zu den Genfer Abkommen vom 12. August 1949 über den Schutz der Opfer internationaler bewaffneter Konflikte (Protokoll I) (mit Anhängen)"
 lang: "de"
-version: "2011-11-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1362_1362_1362/20111102/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1362_1362_1362-20111102-de-pdf-a.pdf"
+version: "2014-07-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1362_1362_1362/20140718/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1362_1362_1362-20140718-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 9. Oktober 19812
 Schweizerische Ratifikationsurkunde hinterlegt am 17. Februar 1982
 In Kraft getreten für die Schweiz am 17. August 1982
 
-(Stand am 2. November 2011)
+(Stand am 18. Juli 2014)
 
 Präambel
 Die Hohen Vertragsparteien,
@@ -3024,7 +3024,7 @@ Depositar hinterlegt; dieser übermittelt allen Vertragsparteien der Abkommen be
 
 Schutz der Kriegsopfer
 
-Geltungsbereich am 2. November 201110
+Geltungsbereich am 18. Juli 201410
 Vertragsstaaten
 
 Ratifikation
@@ -3204,8 +3204,8 @@ Dominica
 
 58
 
-AS 1982 1419, 1983 608, 1984 568, 1985 602, 1986 1442, 1987 1032, 1989 781,
-1991 223 2060, 2004 3957, 2006 2119, 2009 3955 und 2012 113.
+AS 1982 1362, 1983 608, 1984 568, 1985 602, 1986 1442, 1987 1032, 1989 781,
+1991 223 2060, 2004 3957, 2005 2619, 2006 2119, 2009 3955, 2012 113 und 2014 2411.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -3437,7 +3437,7 @@ Nachfolgeerklärung (N)
 Inkrafttreten
 
 Kuba
-Kuwait
+Kuwaita
 Laosa
 Lesothoa
 Lettland
@@ -3448,7 +3448,7 @@ Liechtenstein* a
 Litauena
 Luxemburga
 Madagaskara
-Malawi
+Malawia
 Malediven
 Malia
 Malta* a
@@ -3478,8 +3478,8 @@ Nigeria
 Norwegena
 Oman
 Österreich* a
+Palästina
 Palau
-Panamaa
 
 25. November 1982 B
 17. Januar
@@ -3610,9 +3610,10 @@ Panamaa
 1984 B
 13. August
 1982
+2. April
+2014 B
 25. Juni
 1996 B
-18. September 1995
 
 26. Dezember 1987
 26. Dezember 1987
@@ -3624,9 +3625,9 @@ Panamaa
 29. September 1984
 13. Februar
 1983
+2. April
+2014
 25. Dezember 1996
-18. März
-1996
 
 60
 
@@ -3642,8 +3643,10 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Panamaa
 Paraguaya
 Peru
+Philippinen*
 Polena
 Portugala
 Ruandaa
@@ -3665,11 +3668,12 @@ Simbabwe
 Slowakeia
 Sloweniena
 Spanien* a
-St. Kitts und Nevis
+St. Kitts und Nevisa
 St. Lucia
-St. Vincent und die Grenadinen
+St. Vincent und die Grenadinena
 Südafrika
 Sudan
+Südsudan
 Suriname
 Swasiland
 Syrien
@@ -3683,13 +3687,13 @@ Tschad
 Tschechische Republika
 Tunesien
 Turkmenistan
-Uganda
-Ukrainea
-Ungarna
 
+18. September 1995
 30. November 1990 B
 14. Juli
 1989
+30. März
+2012
 23. Oktober
 1991
 27. Mai
@@ -3737,6 +3741,8 @@ Ungarna
 21. November 1995 B
 7. März
 2006 B
+25. Januar
+2013 B
 16. Dezember 1985 B
 2. November 1995 B
 14. November 1983 B
@@ -3760,17 +3766,14 @@ Ungarna
 1979
 10. April
 1992 N
-13. März
-1991 B
-25. Januar
-1990
-12. April
-1989
 
+18. März
+1996
 30. Mai
 1991
 14. Januar
 1990
+30. September 2012
 23. April
 1992
 27. November 1992
@@ -3818,6 +3821,8 @@ Ungarna
 21. Mai
 1996
 7. September 2006
+25. Januar
+2013
 16. Juni
 1986
 2. Mai
@@ -3841,11 +3846,6 @@ Ungarna
 9. Februar
 1980
 26. Dezember 1991
-13. September 1991
-25. Juli
-1990
-12. Oktober
-1989
 61
 
 0.518.521
@@ -3860,6 +3860,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Uganda
+Ukrainea
+Ungarna
 Uruguaya
 Usbekistan
 Vanuatu
@@ -3876,6 +3879,7 @@ Indischen Ozean* a
 Falklandinseln* a
 Guernsey
 Insel Man
+Jersey
 Kaimaninseln* a
 Montserrat* a
 Pitcairn-Inseln (Ducie, Oeno,
@@ -3890,6 +3894,12 @@ Vietnam
 Zentralafrikanische Republik
 Zyperna
 
+13. März
+1991 B
+25. Januar
+1990
+12. April
+1989
 13. Dezember 1985 B
 8. Oktober
 1993 B
@@ -3910,6 +3920,11 @@ Zyperna
 2. Juli
 2002
 
+13. September 1991
+25. Juli
+1990
+12. Oktober
+1989
 13. Juni
 1986
 8. April
@@ -3940,6 +3955,7 @@ Zyperna
 2. Juli
 15. Juni
 15. Juni
+7. Januar
 2. Juli
 2. Juli
 
@@ -3947,6 +3963,7 @@ Zyperna
 2002
 2011
 2011
+2013
 2002
 2002
 
@@ -3956,6 +3973,8 @@ Zyperna
 2003
 15. Dezember 2011
 15. Dezember 2011
+7. Juli
+2013
 2. Januar
 2003
 2. Januar
@@ -4075,10 +4094,6 @@ e)
 angeben, in welcher Eigenschaft der Inhaber Anspruch auf den Schutz der
 Abkommen und des Protokolls hat;
 
-f)
-
-mit dem Lichtbild des Inhabers sowie mit seiner Unterschrift oder seinem
-Daumenabdruck oder mit beidem versehen sein;
 Geändert am 30. Nov. 1993, in Kraft getreten für die Schweiz am 1. März 1994
 (AS 1994 786).
 
@@ -4087,6 +4102,11 @@ Geändert am 30. Nov. 1993, in Kraft getreten für die Schweiz am 1. März 1994
 0.518.521
 
 Schutz der Kriegsopfer
+
+f)
+
+mit dem Lichtbild des Inhabers sowie mit seiner Unterschrift oder seinem
+Daumenabdruck oder mit beidem versehen sein;
 
 g)
 
@@ -4126,9 +4146,15 @@ mit seiner Unterschrift oder seinem Daumenabdruck oder mit beidem versehen sein.
 
 64
 
+Schutz der Opfer internationaler bewaffneter Konflikte. Prot. I
+
 0.518.521
 
-Schutz der Opfer internationaler bewaffneter Konflikte. Prot. I
+65
+
+0.518.521
+
+Schutz der Kriegsopfer
 
 Muster eines Ausweises (Format: 74  105 mm)
 
@@ -4139,8 +4165,8 @@ VORDERSEITE
 die diesen Ausweis ausstellen)
 
 AUSWEIS
-ziviles Sanitäts- Personal
 für STÄNDIGES
+ziviles Sanitäts- Personal
 NICHTSTÄNDIGES
 SeelsorgeName ..................................................................................................
 
@@ -4177,7 +4203,7 @@ ausstellenden Behörde
 
 Verfalldatum .......................................................................................
 
-65
+66
 
 Stempel
 
@@ -4185,9 +4211,9 @@ Unterschrift und/
 oder Daumenabdruck
 des Inhabers
 
-0.518.521
+Schutz der Opfer internationaler bewaffneter Konflikte. Prot. I
 
-Schutz der Kriegsopfer
+0.518.521
 
 Kapitel II
 Das Schutzzeichen
@@ -4227,13 +4253,13 @@ Verwendung
 
 12
 
-66
-
 Seit 1980 verwendet kein Staat mehr das Emblem des Löwen mit Sonne.
 
-Schutz der Opfer internationaler bewaffneter Konflikte. Prot. I
+67
 
 0.518.521
+
+Schutz der Kriegsopfer
 
 2. Diese Signale, die ausschliesslich den Sanitätseinheiten und -transportmitteln zur
 Verfügung stehen, dürfen nicht zu anderen Zwecken, unter Vorbehalt des Lichtsignals, verwendet werden (siehe Absatz 3 unten).
@@ -4278,11 +4304,11 @@ beschrieben sind.
 2. Der Funkspruch, dem die in Absatz 1 erwähnten Not- und Erkennungssignale
 vorangehen, ist in englischer Sprache in angemessenen Zeitabständen auf einer oder
 mehreren der zu diesem Zweck in den Vollzugsordnungen für den Funkdienst vorgesehenen Frequenzen durchzugeben und umfasst folgende Angaben zu den Sanitätstransporten:
-67
+68
+
+Schutz der Opfer internationaler bewaffneter Konflikte. Prot. I
 
 0.518.521
-
-Schutz der Kriegsopfer
 
 a)
 
@@ -4338,15 +4364,15 @@ notifiziert werden.
 13
 14
 
-68
-
 SR 0.784.16. Sowie die Konstitution und die Konvention der Internationalen
 Fernmeldeunion vom 22. Dez. 1992 (SR 0.784.01/.02).
 SR 0.748.0
 
-Schutz der Opfer internationaler bewaffneter Konflikte. Prot. I
+69
 
 0.518.521
+
+Schutz der Kriegsopfer
 
 3. Die Sanitätstransporte können von den Unterseebooten dank dem Senden angemessener akustischer Unterwassersignale festgestellt werden.
 Das akustische Unterwassersignal muss vom Rufzeichen des Schiffs (oder jedem
@@ -4389,11 +4415,11 @@ Andere Nachrichtenmittel
 
 Ist kein zweiseitiger Funkverkehr möglich, so können die Signale verwendet werden, die in dem von der Internationalen Seeschifffahrts-Organisation angenommenen Internationalen Signalbuch oder in der jeweils gültigen einschlägigen Anlage
 
-69
+70
+
+Schutz der Opfer internationaler bewaffneter Konflikte. Prot. I
 
 0.518.521
-
-Schutz der Kriegsopfer
 
 des am 7. Dezember 194415 in Chicago geschlossenen Abkommens über die Internationale Zivilluftfahrt vorgesehen sind.
 Art. 13
@@ -4426,14 +4452,14 @@ dies auf dem Ausweis vermerkt werden.
 15
 16
 
-70
+SR 0.748.0
+SR 0.748.0
 
-SR 0.748.0
-SR 0.748.0
+71
 
 0.518.521
 
-Schutz der Opfer internationaler bewaffneter Konflikte. Prot. I
+Schutz der Kriegsopfer
 
 Muster eines Ausweises für das Zivilschutzpersonal (Format: 74  105 mm)
 
@@ -4478,20 +4504,21 @@ Karte Nr. .............................
 Unterschrift der
 ausstellenden Behörde
 
+Verfalldatum .......................................................................................
+
+72
+
 Stempel
 
 Unterschrift und/
 oder Daumenabdruck
 des Inhabers
 
-Verfalldatum .......................................................................................
+Schutz der Opfer internationaler bewaffneter Konflikte. Prot. I
 
-71
-
-0.518.521
 Art. 16
 
-Schutz der Kriegsopfer
+0.518.521
 
 Internationales Schutzzeichen
 
@@ -4537,11 +4564,11 @@ Kreisen dem Radius entspricht.
 2. Das Kennzeichen muss eine den Umständen angemessene Grösse besitzen. Wird
 das Kennzeichen auf einer grossen Fläche angebracht, so kann es so oft wiederholt
 werden, wie es den Umständen angemessen ist. Es wird nach Möglichkeit auf einer
-72
-
-Schutz der Opfer internationaler bewaffneter Konflikte. Prot. I
+73
 
 0.518.521
+
+Schutz der Kriegsopfer
 
 glatten Fläche oder auf Fahnen angebracht, um nach möglichst allen Seiten und
 möglichst weithin sichtbar zu sein.
@@ -4554,11 +4581,11 @@ Abbildung 5
 Internationales besonderes Kennzeichen für Anlagen und Einrichtungen,
 die gefährliche Kräfte enthalten
 
-73
+74
 
 0.518.521
 
-Schutz der Kriegsopfer
+Schutz der Opfer internationaler bewaffneter Konflikte. Prot. I
 
 Anhang II
 
@@ -4591,17 +4618,17 @@ Grösse ..................
 
 Augen .......................
 
-Gewicht ................
+Gewicht ...............
 
 Haare ........................
 
 Ort ...............................
 
-Blutgruppe ............
+Blutgruppe ...........
 
-Rhesusfaktor ............
+Rhesusfaktor .............
 
-Datum .........................
+Datum ..........................
 
 Religion (freigestellt) ..................................
 
@@ -4617,13 +4644,20 @@ Zeigefinger
 Zeigefinger
 
 ......................................................................
-Name ...........................................................
+Name ............................................................
+
+Besondere Kennzeichen ..............................
+
 Vornamen ....................................................
-Geburtsort und -datum ................................
-Berichterstatter für ......................................
+Geburtsort und -datum .................................
+Berichterstatter für .......................................
 Berufsgruppe ...............................................
 gültig bis ......................................................
 
-74
+75
 
-Besondere Kennzeichen ..............................
+0.518.521
+
+76
+
+Schutz der Kriegsopfer
