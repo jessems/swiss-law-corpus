@@ -4,8 +4,8 @@ sr: "0.518.523"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/38"
 title: "Protocole additionnel du 8 décembre 2005 aux Conventions de Genève du 12 août 1949 relatif à l'adoption d'un signe distinctif additionnel (Protocole III) (avec annexe)"
 lang: "fr"
-version: "2013-05-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20130514/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20130514-fr-pdf-a.pdf"
+version: "2014-07-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20140718/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20140718-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 24 mars 20061
 Instrument de ratification déposé par la Suisse le 14 juillet 2006
 Entré en vigueur pour la Suisse le 14 janvier 2007
 
-(Etat le 14 mai 2013)
+(Etat le 18 juillet 2014)
 
 Préambule
 Les Hautes Parties contractantes,
@@ -45,8 +45,7 @@ religieuse, ethnique, raciale, régionale ou politique;
 (PP6) insistant sur la nécessité de garantir le plein respect des obligations liées aux
 signes distinctifs reconnus dans les Conventions de Genève et, le cas échéant, dans
 leurs Protocoles additionnels;
-(PP7) rappelant que l’art. 44 de la 1re Convention de Genève établit la distinction
-entre l’usage protecteur et l’usage indicatif des signes distinctifs;
+
 RO 2007 189; FF 2006 1889
 1
 Art. 1 al. 1 de l’AF du 24 mars 2006 (RO 2007 185)
@@ -67,6 +66,8 @@ RS 0.518.522
 
 Protection des victimes de la guerre
 
+(PP7) rappelant que l’art. 44 de la 1re Convention de Genève établit la distinction
+entre l’usage protecteur et l’usage indicatif des signes distinctifs;
 (PP8) rappelant en outre que les Sociétés nationales qui entreprennent des activités
 sur le territoire d’un autre Etat doivent s’assurer que les emblèmes qu’elles prévoient
 d’utiliser dans le cadre de ces activités peuvent être utilisés dans le pays où se déroulent ces activités ainsi que dans le ou les pays de transit;
@@ -77,6 +78,7 @@ Fédération internationale des Sociétés de la Croix-Rouge et du Croissant-Rou
 du Mouvement international de la Croix-Rouge et du Croissant-Rouge de conserver
 leurs noms et leurs signes distinctifs actuels;
 sont convenues de ce qui suit:
+
 Art. 1
 
 Respect et champ d’application du présent Protocole
@@ -108,7 +110,7 @@ cette utilisation est susceptible de renforcer leur protection.
 
 2
 
-Adoption d'un signe distinctif additionnel. Prot. III
+Adoption d’un signe distinctif additionnel. Prot. III
 
 Art. 3
 
@@ -221,7 +223,7 @@ cette Partie de son instrument de ratification ou d’adhésion.
 
 4
 
-Adoption d'un signe distinctif additionnel. Prot. III
+Adoption d’un signe distinctif additionnel. Prot. III
 
 Art. 12
 
@@ -315,7 +317,7 @@ Genève.
 
 RS 0.120
 
-Adoption d'un signe distinctif additionnel. Prot. III
+Adoption d’un signe distinctif additionnel. Prot. III
 
 0.518.523
 Annexe
@@ -338,7 +340,7 @@ Incorporation selon l’art. 3
 
 Protection des victimes de la guerre
 
-Champ d’application le 14 mai 20138
+Champ d’application le 18 juillet 20148
 Etats parties
 
 Ratification
@@ -378,10 +380,10 @@ Islande
 Israël*
 Italie
 Kazakhstan
+Kenya
 Lettonie
 Liechtenstein
 Lituanie
-Macédoine
 
 6 février
 17 juin
@@ -417,10 +419,10 @@ Macédoine
 22 novembre
 29 janvier
 24 juin
+28 octobre
 2 avril
 24 août
 28 novembre
-14 octobre
 
 8
 
@@ -462,10 +464,10 @@ Entrée en vigueur
 2007
 2009
 2009 A
+2013
 2007
 2006
 2007
-2008
 
 6 août
 17 décembre
@@ -501,10 +503,10 @@ Entrée en vigueur
 22 mai
 29 juillet
 24 décembre
+28 avril
 2 octobre
 24 février
 28 mai
-14 avril
 
 2008
 2009
@@ -540,25 +542,27 @@ Entrée en vigueur
 2008
 2009
 2009
+2014
 2007
 2007
 2008
-2009
 
 RO 2007 196 3929, 2008 665, 2009 2547, 2010 29 3529, 2011 3681, 2012 3811,
-2013 2095.
+2013 2095, 2014 2415.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
 0.518.523
 
-Adoption d'un signe distinctif additionnel. Prot. III
+Adoption d’un signe distinctif additionnel. Prot. III
 
 Etats parties
 
 Ratification
 Adhésions (A)
 
+Macédoine
+14 octobre
 Mexique
 7 juillet
 Moldova*
@@ -571,6 +575,8 @@ Nicaragua
 2 avril
 Norvège
 13 juin
+Nouvelle-Zélande
+23 octobre
 Ouganda
 21 mai
 Panama
@@ -592,6 +598,8 @@ Philippines
 22 août
 Pologne
 26 octobre
+Portugal
+22 avril
 République dominicaine
 1er avril
 République tchèque
@@ -636,21 +644,17 @@ Indien
 15 juin
 Saint-Marin
 22 juin
-Serbie
-18 août
-Singapour
-7 juillet
-Slovaquie
-30 mai
 
 Entrée en vigueur
 
+2008
 2008
 2008
 2007
 2012
 2009
 2006
+2013
 2008 A
 2012
 2008
@@ -658,12 +662,14 @@ Entrée en vigueur
 2006
 2006
 
+14 avril
 7 janvier
 19 février
 12 septembre
 4 juin
 2 octobre
 14 janvier
+23 avril
 21 novembre
 30 octobre
 13 avril
@@ -673,10 +679,12 @@ Entrée en vigueur
 
 2009
 2009
+2009
 2007
 2013
 2009
 2007
+2014
 2008
 2012
 2009
@@ -688,6 +696,7 @@ Entrée en vigueur
 2006
 2006
 2009
+2014
 2009
 2007
 2009
@@ -700,6 +709,7 @@ Entrée en vigueur
 13 juin
 22 février
 26 avril
+22 octobre
 1er octobre
 23 novembre
 23 avril
@@ -712,6 +722,7 @@ Entrée en vigueur
 2007
 2007
 2010
+2014
 2009
 2007
 2010
@@ -764,20 +775,11 @@ Entrée en vigueur
 
 2011
 2007
-2010
-2008
-2007
 
 15 décembre
 22 décembre
-18 février
-7 janvier
-30 novembre
 
 2011
-2007
-2011
-2009
 2007
 9
 
@@ -790,16 +792,24 @@ Etats parties
 Ratification
 Adhésions (A)
 
+Serbie
+Singapour
+Slovaquie
 Slovénie
 Soudan du Sud
 Suisse
+Suriname
 Timor-Leste
 Ukraine
 Uruguay
 
+18 août
+7 juillet
+30 mai
 10 mars
 25 janvier
 14 juillet
+25 juin
 29 juillet
 19 janvier
 19 octobre
@@ -812,23 +822,35 @@ a
 
 Entrée en vigueur
 
+2010
+2008
+2007
 2008
 2013 A
 2006
+2013 A
 2011
 2010
 2012
 
+18 février
+7 janvier
+30 novembre
 10 septembre
 25 janvier
 14 janvier
+25 décembre
 29 janvier
 19 juillet
 19 avril
 
+2011
+2009
+2007
 2008
 2013
 2007
+2013
 2012
 2010
 2013
