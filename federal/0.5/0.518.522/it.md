@@ -4,13 +4,14 @@ sr: "0.518.522"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432"
 title: "Protocollo aggiuntivo dell'8 giugno 1977 alle Convenzioni di Ginevra del 12 agosto 1949 relativo alla protezione delle vittime dei conflitti armati non internazionali (Protocollo II) (con All.)"
 lang: "it"
-version: "2011-11-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432/20111102/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1432_1432_1432-20111102-it-pdf-a.pdf"
+version: "2014-07-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432/20140718/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1432_1432_1432-20140718-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.518.522
 Traduzione1
+
+0.518.522
 
 Protocollo aggiuntivo
 alle Convenzioni di Ginevra del 12 agosto 1949
@@ -22,7 +23,7 @@ Approvato dall’Assemblea federale il 9 ottobre 19812
 Istrumento di ratificazione depositato dalla Svizzera il 17 febbraio 1982
 Entrato in vigore per la Svizzera il 17 agosto 1982
 
-(Stato 2 novembre 2011)
+(Stato 18 luglio 2014)
 
 Preambolo
 Le Alte Parti contraenti,
@@ -37,13 +38,6 @@ sotto la salvaguardia dei principi di umanità e delle esigenze della pubblica
 coscienza,
 Hanno convenuto quanto segue:
 
-Titolo I
-Campo d’applicazione
-Art. 1
-
-Campo di applicazione materiale
-
-1. Il presente Protocollo, che sviluppa e completa l’articolo 3 comune alle Convenzioni di Ginevra del 12 agosto 19494 senza modificarne le condizioni attuali di
 RU 1982 1432; FF 1981 I 901
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc.
@@ -52,8 +46,6 @@ della presente Raccolta.
 Art. 1 cpv. 1 lett. b del DF del 9 ott. 1981 (RS 518.52).
 3
 RS 0.518.12, 0.518.23, 0.518.42, 0.518.51
-4
-RS 0.518.12, 0.518.23, 0.518.42, 0.518.51
 
 1
 
@@ -61,6 +53,13 @@ RS 0.518.12, 0.518.23, 0.518.42, 0.518.51
 
 Protezione delle vittime della guerra
 
+Titolo I
+Campo d’applicazione
+Art. 1
+
+Campo di applicazione materiale
+
+1. Il presente Protocollo, che sviluppa e completa l’articolo 3 comune alle Convenzioni di Ginevra del 12 agosto 19494 senza modificarne le condizioni attuali di
 applicazione, si applicherà a tutti i conflitti armati che non rientrano nell’articolo 1
 del Protocollo aggiuntivo alle Convenzioni di Ginevra del 12 agosto 1949 relativo
 alla protezione delle vittime dei conflitti armati internazionali (Protocollo I)5, e che
@@ -94,6 +93,18 @@ alla sovranità di uno Stato o alla responsabilità del governo di mantenere o d
 armato o negli affari interni o esterni dell’Alta Parte contraente sul cui territorio
 avviene detto conflitto.
 
+4
+5
+
+2
+
+RS 0.518.12, 0.518.23, 0.518.42, 0.518.51
+RS 0.518.521
+
+Protezione delle vittime dei conflitti armati non internazionali. Prot. II
+
+0.518.522
+
 Titolo Il
 Trattamento umano
 Art. 4
@@ -102,16 +113,6 @@ Garanzie fondamentali
 
 1. Tutte le persone che non partecipano direttamente o non partecipano più alle
 ostilità, siano esse private o no della libertà, hanno diritto al rispetto della persona,
-5
-
-2
-
-RS 0.518.521
-
-Protezione delle vittime dei conflitti armati non internazionali. Prot. II
-
-0.518.522
-
 dell’onore, delle convinzioni e delle pratiche religiose. Esse saranno trattate in ogni
 circostanza con umanità e senza alcuna distinzione di carattere sfavorevole. È vietato
 di ordinare che non ci siano sopravvissuti.
@@ -174,14 +175,6 @@ e)
 
 saranno prese misure, se necessario e, sempre che sia possibile, con il consenso dei genitori o delle persone che, in virtù della legge o della consuetudine, ne hanno la custodia a titolo principale, per trasferire temporaneamente
 i fanciulli dalla zona in cui sono in corso le ostilità verso una zona più sicura
-del paese, e per farli accompagnare da persone responsabili della loro sicurezza e del loro benessere.
-
-Art. 5
-
-Persone private della libertà
-
-1. Oltre a quelle contenute nell’articolo 4, saranno, come minimo, osservate le
-seguenti disposizioni nei confronti delle persone private della libertà per motivi connessi con il conflitto armato, siano esse internate o detenute:
 
 3
 
@@ -189,6 +182,13 @@ seguenti disposizioni nei confronti delle persone private della libertà per mot
 
 Protezione delle vittime della guerra
 
+del paese, e per farli accompagnare da persone responsabili della loro sicurezza e del loro benessere.
+Art. 5
+
+Persone private della libertà
+
+1. Oltre a quelle contenute nell’articolo 4, saranno, come minimo, osservate le
+seguenti disposizioni nei confronti delle persone private della libertà per motivi connessi con il conflitto armato, siano esse internate o detenute:
 a)
 
 i feriti e i malati saranno trattati conformemente all’articolo 7;
@@ -249,17 +249,17 @@ persone che godono della libertà.
 
 3. Le persone che non rientrano nel paragrafo 1, ma la cui libertà sia limitata in un
 modo qualsiasi per motivi connessi con il conflitto armato, saranno trattate con
-umanità conformemente all’articolo 4 e ai paragrafi 1 a, e, d e 2 b del presente articolo.
-4. Se viene deciso di rimettere in libertà persone che ne erano state private, gli
-autori della decisione prenderanno i provvedimenti necessari per garantire la sicurezza delle persone stesse.
 
 4
 
 Protezione delle vittime dei conflitti armati non internazionali. Prot. II
 
-Art. 6
-
 0.518.522
+
+umanità conformemente all’articolo 4 e ai paragrafi 1 a, e, d e 2 b del presente articolo.
+4. Se viene deciso di rimettere in libertà persone che ne erano state private, gli
+autori della decisione prenderanno i provvedimenti necessari per garantire la sicurezza delle persone stesse.
+Art. 6
 
 Azione penale
 
@@ -570,7 +570,7 @@ Protezione delle vittime dei conflitti armati non internazionali. Prot. II
 
 0.518.522
 
-Campo d'applicazione 2 novembre 20118
+Campo d’applicazione il 18 luglio 20148
 Stati partecipanti
 
 Ratifica
@@ -773,7 +773,7 @@ Entrata in vigore
 1996
 
 RU 1982 1441, 1983 610, 1984 569, 1985 604, 1986 1444, 1987 1037, 1989 785, 1991
-228 2066, 2005 1211, 2006 4695, 2009 3957 e 2012 115.
+228 2066, 2005 1211, 2006 4695, 2009 3957, 2012 115 e 2014 2413.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1273,8 +1273,7 @@ Anguilla
 2 luglio
 Bermuda
 2 luglio
-Georgia del Sud e Isole Sandwich
-del Sud
+Georgia del Sud e Isole Sandwich del Sud
 2 luglio
 gruppo Pitcairn (Ducie, Oeno,
 Henderson e Pitcairn)
@@ -1289,11 +1288,13 @@ Isole Turche e Caicos
 2 luglio
 Isole Vergini britanniche
 2 luglio
+Jersey
+7 gennaio
 Man, Isola di
 15 giugno
 Montserrat
 2 luglio
-Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
+Sant’Elena e dipendenze (Ascension e Tristan da Cunha)
 2 luglio
 Terra antartica britannica
 2 luglio
@@ -1340,8 +1341,6 @@ Spagna
 21 aprile
 Sudafrica
 21 novembre
-Sudan
-13 luglio
 14
 
 Entrata in vigore
@@ -1382,6 +1381,7 @@ Entrata in vigore
 2002
 2002
 2002
+2013
 2011
 2002
 
@@ -1391,6 +1391,7 @@ Entrata in vigore
 2 gennaio
 2 gennaio
 2 gennaio
+7 luglio
 15 dicembre
 2 gennaio
 
@@ -1400,6 +1401,7 @@ Entrata in vigore
 2003
 2003
 2003
+2013
 2011
 2003
 
@@ -1433,7 +1435,6 @@ Entrata in vigore
 1992 S
 1989
 1995 A
-2006 A
 
 2 gennaio
 17 gennaio
@@ -1456,7 +1457,6 @@ Entrata in vigore
 25 giugno
 21 ottobre
 21 maggio
-13 gennaio
 
 2003
 1985
@@ -1479,7 +1479,6 @@ Entrata in vigore
 1991
 1989
 1996
-2007
 
 Protezione delle vittime dei conflitti armati non internazionali. Prot. II
 
@@ -1490,6 +1489,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Sudan
+Sudan del Sud
 Suriname
 Svezia
 Svizzera
@@ -1513,6 +1514,8 @@ Yemen
 Zambia
 Zimbabwe
 
+13 luglio
+25 gennaio
 16 dicembre
 31 agosto
 17 febbraio
@@ -1547,6 +1550,8 @@ c
 
 Entrata in vigore
 
+2006 A
+2013 A
 1985 A
 1979
 1982
@@ -1570,6 +1575,8 @@ Entrata in vigore
 1995 A
 1992 A
 
+13 gennaio
+25 gennaio
 16 giugno
 29 febbraio
 17 agosto
@@ -1593,6 +1600,8 @@ Entrata in vigore
 4 novembre
 19 aprile
 
+2007
+2013
 1986
 1980
 1982

@@ -4,8 +4,8 @@ sr: "0.518.522"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432"
 title: "Protocole additionnel du 8 juin 1977 aux Conventions de Genève du 12 août 1949 relatif à la protection des victimes des conflits armés non internationaux (Protocole II)"
 lang: "fr"
-version: "2011-11-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432/20111102/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1432_1432_1432-20111102-fr-pdf-a.pdf"
+version: "2014-07-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432/20140718/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1432_1432_1432-20140718-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,22 +23,22 @@ Approuvé par l’Assemblée fédérale le 9 octobre 19811
 Instrument de ratification déposé par la Suisse le 17 février 1982
 Entré en vigueur pour la Suisse le 17 août 1982
 
-(Etat le 2
+(Etat le 18
 
-novembre 2011)
+juillet 2014)
 
 Préambule
 Les Hautes Parties contractantes,
-Rappelant que les principes humanitaires consacrés par l’article 3 commun aux
+rappelant que les principes humanitaires consacrés par l’article 3 commun aux
 Conventions de Genève du 12 août 19492 constituent le fondement du respect de la
 personne humaine en cas de conflit armé ne présentant pas un caractère international,
-Rappelant également que les instruments internationaux relatifs aux droits de
+rappelant également que les instruments internationaux relatifs aux droits de
 l’homme offrent à la personne humaine une protection fondamentale,
-Soulignant la nécessité d’assurer une meilleure protection aux victimes de ces
+soulignant la nécessité d’assurer une meilleure protection aux victimes de ces
 conflits armés,
-Rappelant que, pour les cas non prévus par le droit en vigueur, la personne humaine
+rappelant que, pour les cas non prévus par le droit en vigueur, la personne humaine
 reste sous la sauvegarde des principes de l’humanité et des exigences de la conscience publique,
-Sont convenues de ce qui suit:
+sont convenues de ce qui suit:
 
 Titre I
 Portée du présent Protocole
@@ -98,8 +98,7 @@ contractante sur le territoire de laquelle ce conflit se produit.
 
 RS 0.518.521
 
-Protection des victimes des conflits armés
-non internationaux. Prot. II
+Protection des victimes des conflits armés non internationaux. Prot. II
 
 0.518.522
 
@@ -178,16 +177,14 @@ des mesures seront prises, si nécessaires et, chaque fois que ce sera possible,
 avec le consentement des parents ou des personnes qui en ont la garde à titre
 principal en vertu de la loi ou de la coutume, pour évacuer temporairement
 les enfants du secteur où des hostilités ont lieu vers un secteur plus sûr du
-
+pays, et pour les faire accompagner par des personnes responsables de leur
+sécurité et de leur bien-être.
 3
 
 0.518.522
+Art. 5
 
 Protection des victimes de la guerre
-
-pays, et pour les faire accompagner par des personnes responsables de leur
-sécurité et de leur bien-être.
-Art. 5
 
 Personnes privées de liberté
 
@@ -223,9 +220,6 @@ de garanties semblables à celles dont jouit la population civile locale.
 2. Ceux qui sont responsables de l’internement ou de la détention des personnes
 visées au par. 1 respecteront dans toute la mesure de leurs moyens les dispositions
 suivantes à l’égard de ces personnes:
-
-4
-
 a)
 
 sauf lorsque les hommes et les femmes d’une même famille sont logés
@@ -257,15 +251,17 @@ serait pas motivé par leur état de santé et ne serait pas conforme aux normes
 médicales généralement reconnues et appliquées dans des circonstances
 médicales analogues aux personnes jouissant de leur liberté.
 
-Protection des victimes des conflits armés
-non internationaux. Prot. II
-
-0.518.522
-
 3. Les personnes qui ne sont pas couvertes par le paragraphe 1 mais dont la liberté
 est limitée de quelque façon que ce soit, pour des motifs en relation avec le conflit
 armé, seront traitées avec humanité conformément à l’art. 4 et aux par. 1 a, c, d et
 2 b du présent article.
+
+4
+
+Protection des victimes des conflits armés non internationaux. Prot. II
+
+0.518.522
+
 4. S’il est décidé de libérer des personnes privées de liberté, les mesures nécessaires
 pour assurer la sécurité de ces personnes seront prises par ceux qui décideront de les
 libérer.
@@ -317,17 +313,16 @@ droits de recours judiciaires et autres, ainsi que des délais dans lesquels ils
 4. La peine de mort ne sera pas prononcée contre les personnes âgées de moins de
 dix-huit ans au moment de l’infraction et elle ne sera pas exécutée contre les femmes
 enceintes et les mères d’enfants en bas âge.
+5. A la cessation des hostilités, les autorités au pouvoir s’efforceront d’accorder la
+plus large amnistie possible aux personnes qui auront pris part au conflit armé ou qui
+auront été privées de liberté pour des motifs en relation avec le conflit armé, qu’elles
+soient internées ou détenues.
 
 5
 
 0.518.522
 
 Protection des victimes de la guerre
-
-5. A la cessation des hostilités, les autorités au pouvoir s’efforceront d’accorder la
-plus large amnistie possible aux personnes qui auront pris part au conflit armé ou qui
-auront été privées de liberté pour des motifs en relation avec le conflit armé, qu’elles
-soient internées ou détenues.
 
 Titre III
 Blessés, malades et naufragés
@@ -368,14 +363,6 @@ activité.
 contraintes ni d’accomplir des actes ou d’effectuer des travaux contraires à la déontologie ou à d’autres règles médicales qui protègent les blessés et les malades, ou
 aux dispositions du présent Protocole, ni de s’abstenir d’accomplir des actes exigés
 par ces règles ou dispositions.
-
-6
-
-Protection des victimes des conflits armés
-non internationaux. Prot. II
-
-0.518.522
-
 3. Les obligations professionnelles des personnes exerçant des activités de caractère
 médical quant aux renseignements qu’elles pourraient obtenir sur les blessés et les
 malades soignés par elles devront être respectées sous réserve de la législation
@@ -384,7 +371,13 @@ nationale.
 caractère médical ne pourra être sanctionnée de quelque manière que ce soit pour
 avoir refusé ou s’être abstenue de donner des renseignements concernant les blessés
 et les malades qu’elle soigne ou qu’elle a soignés.
+6
+
+Protection des victimes des conflits armés non internationaux. Prot. II
+
 Art. 11
+
+0.518.522
 
 Protection des unités et moyens de transport sanitaires
 
@@ -415,13 +408,7 @@ effective, les règles suivantes seront observées en toutes circonstances.
 l’objet d’attaques. Sont interdits les actes ou menaces de violence dont le but principal est de répandre la terreur parmi la population civile.
 3. Les personnes civiles jouissent de la protection accordée par le présent Titre, sauf
 si elles participent directement aux hostilités et pendant la durée de cette participation.
-
-7
-
-0.518.522
 Art. 14
-
-Protection des victimes de la guerre
 
 Protection des biens indispensables à la survie de la population
 civile
@@ -438,6 +425,13 @@ dangereuses
 Les ouvrages d’art ou les installations contenant des forces dangereuses, à savoir les
 barrages, les digues et les centrales nucléaires de production d’énergie électrique, ne
 seront pas l’objet d’attaques, même s’ils constituent des objectifs militaires, lorsque
+
+7
+
+0.518.522
+
+Protection des victimes de la guerre
+
 ces attaques peuvent entraîner la libération de ces forces et causer, en conséquence,
 des pertes sévères dans la population civile.
 Art. 16
@@ -470,6 +464,10 @@ telles que les organisations de la Croix-Rouge (Croissant-Rouge, Lionet-Soleil-R
 traditionnelles à l’égard des victimes du conflit armé. La population civile peut,
 même de son propre chef, offrir de recueillir et soigner les blessés, les malades et les
 naufragés.
+2. Lorsque la population civile souffre de privations excessives par manque des
+approvisionnements essentiels à sa survie, tels que vivres et ravitaillements sanitaires, des actions de secours en faveur de la population civile, de caractère exclusivement humanitaire et impartial et conduites sans aucune distinction de caractère
+défavorable, seront entreprises avec le consentement de la Haute Partie contractante
+concernée.
 
 5
 
@@ -477,15 +475,9 @@ naufragés.
 
 RS 0.520.3
 
-Protection des victimes des conflits armés
-non internationaux. Prot. II
+Protection des victimes des conflits armés non internationaux. Prot. II
 
 0.518.522
-
-2. Lorsque la population civile souffre de privations excessives par manque des
-approvisionnements essentiels à sa survie, tels que vivres et ravitaillements sanitaires, des actions de secours en faveur de la population civile, de caractère exclusivement humanitaire et impartial et conduites sans aucune distinction de caractère
-défavorable, seront entreprises avec le consentement de la Haute Partie contractante
-concernée.
 
 Titre V
 Dispositions finales
@@ -529,13 +521,6 @@ Protocole. Le texte de tout projet d’amendement sera communiqué au dépositai
 qui, après consultation de l’ensemble des Hautes Parties contractantes et du Comité
 international de la Croix-Rouge, décidera s’il convient de convoquer une conférence
 pour examiner le ou les amendements proposés.
-
-9
-
-0.518.522
-
-Protection des victimes de la guerre
-
 2. Le dépositaire invitera à cette conférence les Hautes Parties contractantes ainsi
 que les Parties aux Conventions, signataires ou non du présent Protocole.
 Art. 25
@@ -546,7 +531,13 @@ Dénonciation
 dénonciation ne produira ses effets que six mois après réception de l’instrument de
 dénonciation. Si toutefois, à l’expiration des six mois, la Partie dénonçante se trouve
 dans la situation visée à l’article premier, la dénonciation ne prendra effet qu’à la fin
-du conflit armé. Les personnes qui auront été l’objet d’une privation ou d’une restriction de liberté pour des motifs en relation avec ce conflit continueront néanmoins
+du conflit armé. Les personnes qui auront été l’objet d’une privation ou d’une res9
+
+0.518.522
+
+Protection des victimes de la guerre
+
+triction de liberté pour des motifs en relation avec ce conflit continueront néanmoins
 à bénéficier des dispositions du présent Protocole jusqu’à leur libération définitive.
 2. La dénonciation sera notifiée par écrit au dépositaire qui informera toutes les
 Hautes Parties contractantes de cette notification.
@@ -593,12 +584,11 @@ fera parvenir des copies certifiées conformes à toutes les Parties aux Convent
 
 RS 0.120
 
+Protection des victimes des conflits armés non internationaux. Prot. II
+
 0.518.522
 
-Protection des victimes des conflits armés
-non internationaux. Prot. II
-
-Champ d’application le 2 novembre 20117
+Champ d’application le 18 juillet 20147
 Etats parties
 
 Ratification
@@ -642,6 +632,7 @@ Chine
 Hong Konga
 Macaob
 Chypre
+Colombie
 
 10 novembre
 21 novembre
@@ -679,6 +670,7 @@ Chypre
 14 avril
 31 mai
 18 mars
+14 août
 
 7
 
@@ -720,6 +712,7 @@ Entrée en vigueur
 1999
 1999
 1996 A
+1995 A
 
 10 mai
 21 mai
@@ -757,6 +750,7 @@ Entrée en vigueur
 1er juillet
 20 décembre
 18 septembre
+14 février
 
 2010
 1996
@@ -794,10 +788,11 @@ Entrée en vigueur
 1997
 1999
 1996
+1996
 
 RO 1982 1441, 1983 610, 1984 569, 1985 604, 1986 1444, 1987 1037, 1989 785, 1991
-228 2066, 2005 1211, 2006 4695, 2009 3957 et 2012 115. Une version du champ
-d’application mise à jour est publiée sur le site web du DFAE
+228 2066, 2005 1211, 2006 4695, 2009 3957, 2012 115, 2014 2413. Une version du
+champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
 11
@@ -813,7 +808,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Colombie
 Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
@@ -857,8 +851,8 @@ Jamaïque
 Japon
 Jordanie
 Kazakhstan
+Kenya
 
-14 août
 21 novembre
 10 novembre
 12 décembre
@@ -902,12 +896,12 @@ Kazakhstan
 31 août
 1er mai
 5 mai
+23 février
 
 12
 
 Entrée en vigueur
 
-1995 A
 1985 A
 1983 A
 2002 A
@@ -951,8 +945,8 @@ Entrée en vigueur
 2004 A
 1979
 1992 S
+1999 A
 
-14 février
 21 mai
 10 mai
 12 juin
@@ -996,8 +990,8 @@ Entrée en vigueur
 28 février
 1er novembre
 21 décembre
+23 août
 
-1996
 1986
 1984
 2003
@@ -1041,11 +1035,11 @@ Entrée en vigueur
 2005
 1979
 1991
+1999
+
+Protection des victimes des conflits armés non internationaux. Prot. II
 
 0.518.522
-
-Protection des victimes des conflits armés
-non internationaux. Prot. II
 
 Etats parties
 
@@ -1054,7 +1048,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Kenya
+Entrée en vigueur
+
 Kirghizistan
 Koweït
 Laos
@@ -1096,8 +1091,10 @@ Paraguay
 Pays-Bas
 Aruba
 Curaçao
+Partie caraïbe (Bonaire, Sint
+Eustatius et Saba)
+Sint Maarten
 
-23 février
 18 septembre
 17 janvier
 18 novembre
@@ -1140,9 +1137,6 @@ Curaçao
 26 juin
 26 juin
 
-Entrée en vigueur
-
-1999 A
 1992 S
 1985 A
 1980
@@ -1185,7 +1179,6 @@ Entrée en vigueur
 1987
 1987
 
-23 août
 21 décembre
 17 juillet
 18 mai
@@ -1228,7 +1221,6 @@ Entrée en vigueur
 26 décembre
 26 décembre
 
-1999
 1991
 1985
 1981
@@ -1271,6 +1263,17 @@ Entrée en vigueur
 1987
 1987
 
+26 juin
+26 juin
+
+1987
+1987
+
+26 décembre
+26 décembre
+
+1987
+1987
 13
 
 0.518.522
@@ -1284,11 +1287,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Partie caraïbe (Bonaire, Sint
-Eustatius et Saba)
-26 juin
-Sint Maarten
-26 juin
 Pérou
 14 juillet
 Philippines
@@ -1333,6 +1331,8 @@ Iles Turques et Caïques
 2 juillet
 Iles Vierges britanniques
 2 juillet
+Jersey
+7 janvier
 Montserrat
 2 juillet
 Sainte-Hélène et dépendances
@@ -1365,12 +1365,14 @@ Sao Tomé-et-Principe
 5 juillet
 Sénégal
 7 mai
+Serbie
+16 octobre
+Seychelles
+8 novembre
 14
 
 Entrée en vigueur
 
-1987
-1987
 1989
 1986 A
 1991
@@ -1385,8 +1387,6 @@ Entrée en vigueur
 2002
 2002
 
-26 décembre
-26 décembre
 14 janvier
 11 juin
 23 avril
@@ -1401,8 +1401,6 @@ Entrée en vigueur
 2 janvier
 2 janvier
 
-1987
-1987
 1990
 1987
 1992
@@ -1438,16 +1436,19 @@ Entrée en vigueur
 2002
 2002
 2002
+2013
 2002
 
 2 janvier
 2 janvier
 2 janvier
+7 juillet
 2 janvier
 
 2003
 2003
 2003
+2013
 2003
 
 2002
@@ -1471,6 +1472,8 @@ Entrée en vigueur
 1984 A
 1996 A
 1985
+2001 S
+1984 A
 
 2 janvier
 29 mars
@@ -1484,6 +1487,8 @@ Entrée en vigueur
 23 février
 5 janvier
 7 novembre
+27 avril
+8 mai
 
 2003
 1990
@@ -1497,11 +1502,10 @@ Entrée en vigueur
 1985
 1997
 1985
+1992
+1985
 
-0.518.522
-
-Protection des victimes des conflits armés
-non internationaux. Prot. II
+Protection des victimes des conflits armés non internationaux. Prot. II
 
 Etats parties
 
@@ -1510,12 +1514,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Serbie
-Seychelles
 Sierra Leone
 Slovaquie
 Slovénie
 Soudan
+Soudan du Sud
 Suède
 Suisse
 Suriname
@@ -1537,12 +1540,11 @@ Yémen
 Zambie
 Zimbabwe
 
-16 octobre
-8 novembre
 21 octobre
 2 avril
 26 mars
 13 juillet
+25 janvier
 31 août
 17 février
 16 décembre
@@ -1573,14 +1575,15 @@ b
 
 c
 
+0.518.522
+
 Entrée en vigueur
 
-2001 S
-1984 A
 1986 A
 1993 S
 1992 S
 2006 A
+2013 A
 1979
 1982
 1985 A
@@ -1602,12 +1605,11 @@ Entrée en vigueur
 1995 A
 1992 A
 
-27 avril
-8 mai
 21 avril
 1er janvier
 25 juin
 13 janvier
+25 janvier
 29 février
 17 août
 16 juin
@@ -1629,12 +1631,11 @@ Entrée en vigueur
 4 novembre
 19 avril
 
-1992
-1985
 1987
 1993
 1991
 2007
+2013
 1980
 1982
 1986
