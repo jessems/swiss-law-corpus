@@ -4,8 +4,8 @@ sr: "0.518.523"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/38"
 title: "Zusatzprotokoll vom 8. Dezember 2005 zu den Genfer Abkommen vom 12. August 1949 über die Annahme eines zusätzlichen Schutzzeichens (Protokoll III)"
 lang: "de"
-version: "2013-05-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20130514/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20130514-de-pdf-a.pdf"
+version: "2014-07-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20140718/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20140718-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 24. März 20062
 Ratifikationsurkunde von der Schweiz hinterlegt am 14. Juli 2006
 In Kraft getreten für die Schweiz am 14. Januar 2007
 
-(Stand am 14. Mai 2013)
+(Stand am 18. Juli 2014)
 
 Präambel
 Die Hohen Vertragsparteien,
@@ -78,6 +78,7 @@ Kreuz, der Internationalen Föderation der Rotkreuz- und Rothalbmondgesellschaft
 sowie der Internationalen Rotkreuz- und Rothalbmondbewegung, ihre gegenwärtigen
 Namen und Zeichen beizubehalten,
 sind wie folgt übereingekommen:
+
 Art. 1
 
 Einhaltung und Anwendungsbereich dieses Protokolls
@@ -100,7 +101,6 @@ im Anhang zu diesem Protokoll. In diesem Protokoll wird dieses Schutzzeichen als
 «Zeichen des III. Protokolls» bezeichnet.
 3. Die Bedingungen für die Verwendung und Achtung des Zeichens des III. Protokolls sind die gleichen wie die durch die Genfer Abkommen und, soweit anwendbar,
 die Zusatzprotokolle von 1977 für die Schutzzeichen festgelegten Bedingungen.
-
 2
 
 Annahme eines zusätzlichen Schutzzeichens. Prot. III
@@ -338,7 +338,7 @@ Einfügung in Übereinstimmung mit Art. 3
 
 Schutz der Kriegsopfer
 
-Geltungsbereich am 14. Mai 20139
+Geltungsbereich am 18. Juli 20149
 Vertragsstaaten
 
 Ratifikation
@@ -375,6 +375,7 @@ Israel*
 Italien
 Kanada*
 Kasachstan
+Kenia
 Kroatien
 Lettland
 Liechtenstein
@@ -435,6 +436,8 @@ Monaco
 26. November 2007
 24. Juni
 2009 B
+28. Oktober
+2013
 13. Juni
 2007
 2. April
@@ -501,6 +504,8 @@ Monaco
 26. Mai
 2008
 24. Dezember 2009
+28. April
+2014
 13. Dezember 2007
 2. Oktober
 2007
@@ -520,9 +525,9 @@ Monaco
 
 8
 
-AS 2007 189 3929, 2008 665, 2009 2547, 2010 29 3529, 2011 3681, 2012 3811 und 2013
-2095. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2007 189 3929, 2008 665, 2009 2547, 2010 29 3529, 2011 3681, 2012 3811,
+2013 2095 und 2014 2415. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
+der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.518.523
 
@@ -536,6 +541,7 @@ Beitritt (B)
 Inkrafttreten
 
 Nauru
+Neuseeland
 Nicaragua
 Niederlandea
 Aruba
@@ -549,6 +555,7 @@ Panama
 Paraguay
 Philippinen
 Polen
+Portugal
 San Marino
 Schweiz
 Serbien
@@ -557,6 +564,7 @@ Singapur
 Slowakei
 Slowenien
 Südsudan
+Suriname
 Timor-Leste
 Tschechische Republik
 Uganda
@@ -577,9 +585,10 @@ Guernsey
 Insel Man
 Jersey
 Kaimaninseln
-Montserrat
 
 4. Dezember 2012
+23. Oktober
+2013
 2. April
 2009
 13. Dezember 2006
@@ -588,6 +597,7 @@ Montserrat
 13. Dezember 2006
 
 4. Juni
+23. April
 2. Oktober
 13. Juni
 13. Juni
@@ -607,6 +617,8 @@ Montserrat
 2006
 26. Oktober
 2009
+22. April
+2014
 22. Juni
 2007
 14. Juli
@@ -621,6 +633,8 @@ Montserrat
 10. März
 2008
 25. Januar
+2013 B
+25. Juni
 2013 B
 29. Juli
 2011
@@ -649,6 +663,8 @@ Montserrat
 2007
 26. April
 2010
+22. Oktober
+2014
 22. Dezember 2007
 14. Januar
 2007
@@ -662,6 +678,7 @@ Montserrat
 10. September 2008
 25. Januar
 2013
+25. Dezember 2013
 29. Januar
 2012
 23. November 2007
@@ -698,14 +715,12 @@ Montserrat
 15. Juni
 7. Januar
 15. Juni
-15. Juni
 
 2011
 2011
 2011
 2011
 2013
-2011
 2011
 
 15. Dezember 2011
@@ -715,9 +730,9 @@ Montserrat
 7. Juli
 2013
 15. Dezember 2011
-15. Dezember 2011
 
 2013
+2014
 2009
 2007
 2007
@@ -728,8 +743,14 @@ Montserrat
 
 0.518.523
 
+Schutz der Kriegsopfer
+
 Vertragsstaaten
 
+Ratifikation
+Beitritt (B)
+
+Montserrat
 Pitcairn-Inseln (Ducie, Oeno,
 Henderson und Pitcairn)
 St. Helena und Nebengebiete
@@ -739,18 +760,12 @@ Südgeorgien und Südliche
 Sandwichinseln
 Turks- und Caicosinseln
 Zypern
-*
 
-a
+15. Juni
 
-10
+2011
 
-Schutz der Kriegsopfer
-
-Ratifikation
-Beitritt (B)
-
-Inkrafttreten
+15. Dezember 2011
 
 15. Juni
 
@@ -774,6 +789,14 @@ Inkrafttreten
 15. Dezember 2011
 27. Mai
 2008
+
+*
+
+a
+
+10
+
+Inkrafttreten
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die Texte können
