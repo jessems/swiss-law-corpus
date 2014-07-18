@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/202"
 title: "Ordinanza dell&#700;USAV del 9 aprile 2014 che istituisce provvedimenti per prevenire l&#700;introduzione della peste suina africana da taluni Stati membri dell'Unione europea"
 lang: "it"
-version: "2014-04-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/202/20140410/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-202-20140410-it-pdf-a.pdf"
+version: "2014-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/202/20140719/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-202-20140719-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dellʼUSAV
 che istituisce provvedimenti per prevenire lʼintroduzione
 della peste suina africana da taluni Stati membri
 dell’Unione europea
-del 9 aprile 2014 (Stato 10 aprile 2014)
+del 9 aprile 2014 (Stato 19 luglio 2014)
 
 LʼUfficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto lʼarticolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -22,6 +22,7 @@ sulle epizoozie;
 visto lʼarticolo 33 capoverso 2 lettere a e c dellʼordinanza del 18 aprile 20072
 concernente lʼimportazione, il transito e lʼesportazione di animali e prodotti animali,
 ordina:
+
 Art. 1
 
 Scopo e oggetto
@@ -53,7 +54,6 @@ Importazione di sperma, ovuli ed embrioni di suini
 
 L’importazione di sperma, ovuli ed embrioni di suini provenienti dalle zone elencate
 nei numeri 2 e 3 dell’allegato è vietata.
-
 RU 2014 927
 1
 RS 916.40
@@ -187,17 +187,18 @@ Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2.
 
 Produzione agricola
 
-Allegato
+Allegato10
 (art. 2 cpv. 1, 3, 4 cpv. 1 e 2, 5 cpv. 1, 6 cpv. 1, 7 cpv. 1 e 2)
 
 Stati membri e zone interessate
 1
-1.1
 
 Rischio riconducibile a un’eventuale prossimità
-alla popolazione di suini selvatici infetta dalla peste
-suina africana
+alla popolazione di suini selvatici infetta dalla peste suina
+africana
 Lituania
+
+1.1
 
 Le seguenti zone in Lituania:
 a)
@@ -224,6 +225,8 @@ Polonia
 
 Le seguenti zone in Polonia:
 Nel voivodato della Podlachia:
+
+10
 
 4
 
@@ -265,22 +268,60 @@ Tykocin, Zabłudów e Dobrzyniewo Duże nel distretto di Białystok;
 
 i comuni di Bielsk Podlaski, con la città di Bielsk Podlaski, Orla e Wyszki
 nel distretto di Bielsk;
-
-–
-
-i comuni di Narew, Narewka, Białowieża, Czyże, Dubicze Cerkiewne e
-Hajnówka, con la città di Hajnówka, nel distretto di Hajnówka.
+Aggiornato dal n. I dell’O dellʼUSAV del 17 lug. 2014, in vigore dal 19 lug. 2014
+(RU 2014 2381).
 
 Provvedimenti per prevenire lʼintroduzione della peste suina africana
 da taluni Stati membri dell’UE. O dellʼUSAV
 
-2
-2.1
+–
+
+1.3
 
 916.443.107
 
-Rischio riconducibile alla presenza del virus della peste
-suina africana nella popolazione di suini selvatici
+i comuni di Narew, Narewka, Białowieża, Czyże, Dubicze Cerkiewne e
+Hajnówka, con la città di Hajnówka, nel distretto di Hajnówka.
+
+Lettonia
+
+Le seguenti zone in Lettonia:
+–
+
+Nel novads di Rēzeknes i pagasti di Stoļerovas, Griškānu, Čornajas, Lūznavas, Maltas, Feimaņu, Silmalas e Ozolaines;
+
+–
+
+Nel novads di Riebiņi i pagasti di Riebiņu, Rušonas e Silajāņu;
+
+–
+
+Nel novads di Preiļi i pagasti di Pelēču, Preiļu è Aizkalnes;
+
+–
+
+Nel novads di Ludza i pagasti of Cirmas, Pureņu, Ņukšu, Isnaudas, Pildas,
+Nirzas e Briģu;
+
+–
+
+Nel novads di Zilupe i pagasti di Lauderu e Zaļesjes;
+
+–
+
+Nel novads di Daugavpils i pagasti di Dubnas, Višķu, Ambeļu, Biķernieku,
+Naujenes, Salienas, Vecsalienas, Skrudalienas, Demenes, Laucesas, Tabores
+e Maļinovas;
+
+–
+
+L’insieme dei novadi di Ciblas.
+
+2
+2.1
+
+Rischio riconducibile alla presenza del virus della peste suina
+africana nella popolazione di suini selvatici
 Lituania
 
 Le seguenti zone in Lituania:
@@ -320,6 +361,41 @@ nel distretto di Białystok;
 i comuni di Dąbrowa Białostocka, Janów, Krynki, Kuźnica, Nowy Dwór,
 Sidra, Sokółka e Szudziałowo nel distretto di Sokółka.
 
+5
+
+916.443.107
+
+2.3
+
+Produzione agricola
+
+Lettonia
+
+Le seguenti zone in Lettonia:
+–
+
+Nel novads di Rēzeknes i pagasti di Pušas, Mākoņkalna e Kaunatas;
+
+–
+
+L’insieme dei novadi di Dagdas;
+
+–
+
+Nel novads di Aglonas i pagasti di Šķeltovas, Grāveru e Kastuļinas;
+
+–
+
+L’insieme dei novadi di Krāslavas;
+
+–
+
+Nel novads di Ludza i pagasti di Rundēnu e Istras;
+
+–
+
+Nel novads di Zilupe il pagasti di Pasienas.
+
 3
 3.1
 
@@ -331,10 +407,4 @@ Italia
 Le seguenti zone in Italia:
 tutto il territorio della Sardegna.
 
-5
-
-916.443.107
-
 6
-
-Produzione agricola

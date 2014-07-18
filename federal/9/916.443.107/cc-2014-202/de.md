@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/202"
 title: "Verordnung des BLV vom 9. April 2014 über Massnahmen zur Verhinderung der Einschleppung der Afrikanischen Schweinepest aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2014-04-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/202/20140410/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-202-20140410-de-pdf-a.pdf"
+version: "2014-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/202/20140719/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-202-20140719-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Afrikanischen Schweinepest aus bestimmten
 Mitgliedstaaten der Europäischen Union
-vom 9. April 2014 (Stand am 10. April 2014)
+vom 9. April 2014 (Stand am 19. Juli 2014)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -22,6 +22,7 @@ vom 1. Juli 19661 und
 Artikel 33 Absatz 2 Buchstaben a und c der Verordnung vom 18. April 20072 über
 die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten,
 verordnet:
+
 Art. 1
 
 Zweck und Gegenstand
@@ -199,17 +200,18 @@ Vgl. Fussn. zu Art. 2 Abs. 2.
 
 Landwirtschaftliche Produktion
 
-Anhang
+Anhang10
 (Art. 2 Abs. 1, 3, 4 Abs. 1 und 2, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 2)
 
 Betroffene Mitgliedstaaten und Gebiete
 1
-1.1
 
 Risiko hervorgerufen durch eine gewisse Nähe
 zu der mit der Afrikanischen Schweinepest infizierten
 Wildschweinpopulation
 Litauen
+
+1.1
 
 Die folgenden Gebiete in Litauen:
 a)
@@ -236,6 +238,8 @@ Polen
 
 Die folgenden Gebiete in Polen:
 In der Wojwodschaft Podlaskie:
+
+10
 
 4
 
@@ -274,6 +278,14 @@ die Gemeinden Suchowola und Korycin im Bezirk Sokólski;
 die Gemeinden Choroszcz, Juchnowiec Kościelny, Suraż, Turośń Kościelna,
 Tykocin, Zabłudów und Dobrzyniewo Duże im Bezirk Białostocki;
 
+Bereinigt gemäss Ziff. I der V des BLV vom 17. Juli 2014, in Kraft seit 19. Juli 2014
+(AS 2014 2381).
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+
+916.443.107
+
 –
 
 die Gemeinden Bielsk Podlaski mit der Stadt Bielsk Podlaski, Orla und
@@ -284,13 +296,44 @@ Wyszki im Bezirk Bielski;
 die Gemeinden Narew, Narewka, Białowieża, Czyże, Dubicze Cerkiewne
 und Hajnówka mit der Stadt Hajnówka im Bezirk Hajnowski.
 
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+1.3
+
+Lettland
+
+Die folgenden Gebiete in Lettland:
+–
+
+Im Bezirk Rēzeknes die Gemeinden Stoļerovas, Griškānu, Čornajas, Lūznavas, Maltas, Feimaņu, Silmalas und Ozolaines;
+
+–
+
+Im Bezirk Riebiņi die Gemeinden Riebiņu, Rušonas und Silajāņu;
+
+–
+
+Im Bezirk Preiļi die Gemeinden Pelēču, Preiļu und Aizkalnes;
+
+–
+
+Im Bezirk Ludza die Gemeinden Cirmas, Pureņu, Ņukšu, Isnaudas, Pildas,
+Nirzas und Briģu;
+
+–
+
+Im Bezirk Zilupe die Gemeinden Lauderu und Zaļesjes;
+
+–
+
+Im Bezirk Daugavpils die Gemeinden Dubnas, Višķu, Ambeļu, Biķernieku,
+Naujenes, Salienas, Vecsalienas, Skrudalienas, Demenes, Laucesas, Tabores
+und Maļinovas;
+
+–
+
+Der gesamte Bezirk Ciblas.
 
 2
 2.1
-
-916.443.107
 
 Risiko hervorgerufen durch das Vorhandensein des Virus
 der Afrikanischen Schweinepest in der
@@ -323,6 +366,12 @@ die Gemeinden Giby und Sejny mit der Stadt Sejny im Bezirk Sejneński;
 
 die Gemeinden Lipsk und Płaska im Bezirk Augustowski;
 
+5
+
+916.443.107
+
+Landwirtschaftliche Produktion
+
 –
 
 die Gemeinden Czarna Białostocka, Gródek, Supraśl, Wasilków und
@@ -333,21 +382,44 @@ Michałowo im Bezirk Białostocki;
 die Gemeinden Dąbrowa Białostocka, Janów, Krynki, Kuźnica, Nowy
 Dwór, Sidra, Sokółka und Szudziałowo im Bezirk Sokólski.
 
+2.3
+
+Lettland
+
+Die folgenden Gebiete in Lettland:
+–
+
+Im Bezirk Rēzeknes die Gemeinden Pušas, Mākoņkalna und Kaunatas;
+
+–
+
+Der gesamte Bezirk Dagdas;
+
+–
+
+Im Bezirk Aglonas die Gemeinden Šķeltovas, Grāveru und Kastuļinas;
+
+–
+
+Der gesamte Bezirk Krāslavas;
+
+–
+
+Im Bezirk Ludza die Gemeinden Rundēnu und Istras;
+
+–
+
+Im Bezirk Zilupe die Gemeinde Pasienas.
+
 3
 3.1
 
 Risiko hervorgerufen durch das Vorhandensein des Virus
-der Afrikanischen Schweinepest in Schweinebetrieben
-und in der Wildschweinpopulation
+der Afrikanischen Schweinepest in Schweinebetrieben und in
+der Wildschweinpopulation
 Italien
 
 Die folgenden Gebiete in Italien:
 Alle Gebiete Sardiniens.
 
-5
-
-916.443.107
-
 6
-
-Landwirtschaftliche Produktion
