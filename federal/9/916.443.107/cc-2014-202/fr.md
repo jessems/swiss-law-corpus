@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/202"
 title: "Ordonnance de l'OSAV du 9 avril 2014 instituant des mesures destinées à prévenir l'introduction de la peste porcine africaine présente dans certains Etats membres de l'Union européenne"
 lang: "fr"
-version: "2014-04-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/202/20140410/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-202-20140410-fr-pdf-a.pdf"
+version: "2014-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/202/20140719/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-202-20140719-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,14 @@ Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 de la peste porcine africaine présente dans certains
 Etats membres de l’Union européenne
-du 9 avril 2014 (Etat le 10 avril 2014)
+du 9 avril 2014 (Etat le 19 juillet 2014)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties1,
 vu l’art. 33, al. 2, let. a et c, de l’ordonnance du 18 avril 2007 concernant
 l’importation, le transit et l’exportation d’animaux et de produits animaux2,
 arrête:
+
 Art. 1
 
 But et objet
@@ -197,17 +198,18 @@ RS 170.512).
 
 Production agricole
 
-Annexe
+Annexe11
 (art. 2, al. 1, 3, 4, al. 1 et 2, 5, al. 1, 6, al. 1, 7, al. 1 et 2)
 
 Etats membres et zones concernés
 1
-1.1
 
 Risque découlant d’une proximité relative de
 la population de porcs sauvages contaminés par
 la peste porcine africaine
 Lituanie
+
+1.1
 
 Les zones suivantes en Lituanie:
 a)
@@ -233,6 +235,8 @@ Pologne
 
 Les zones suivantes en Pologne:
 Dans la voïvodie de Podlachie:
+
+11
 
 4
 
@@ -273,23 +277,63 @@ dans le district de Białystok, les communes de Choroszcz, de Juchnowiec
 Kościelny, de Suraż, de Turośń Kościelna, de Tykocin, de Zabłudów et de
 Dobrzyniewo Duże;
 
+Mise à jour selon le ch. I de l’O de l’OSAV du 17 juil. 2014, en vigueur depuis le
+19 juil. 2014 (RO 2014 2381).
+
+Mesures destinées à prévenir l’introduction de la peste porcine africaine
+présente dans certains Etats membre de l’UE. O de l’OSAV
+
+916.443.107
+
 –
 
 dans le district de Bielsk Podlaski, les communes de Bielsk Podlaski, avec la
 ville de Bielsk Podlaski, ainsi que d’Orla et de Wyszki;
 
-Mesures destinées à prévenir l’introduction de la peste porcine africaine
-présente dans certains Etats membre de l’UE. O de l’OSAV
-
 –
-
-2
-2.1
-
-916.443.107
 
 dans le district de Hajnówka, les communes de Narew, de Narewka, de Białowieża, de Czyże, de Dubicze Cerkiewne et de Hajnówka, avec la ville de
 Hajnówka.
+
+1.3
+
+Lettonie
+
+Les zones suivantes en Lettonie:
+–
+
+dans l’arrondissement de Rēzeknes, les communes de Stoļerovas, Griškānu,
+Čornajas, Lūznavas, Maltas, Feimaņu, Silmalas et Ozolaines;
+
+–
+
+dans l’arrondissement de Riebiņi, les communes de Riebiņu, Rušonas et
+Silajāņu;
+
+–
+
+dans l’arrondissement de Preiļi, les communes de Pelēču, Preiļu et Aizkalnes;
+
+–
+
+dans l’arrondissement de Ludza, les communes de Cirmas, Pureņu, Ņukšu,
+Isnaudas, Pildas, Nirzas et Briģu;
+
+–
+
+dans l’arrondissement de Zilupe, les communes de Lauderu et Zaļesjes;
+
+–
+
+dans l’arrondissement de Daugavpils, les communes de Dubnas, Višķu,
+Ambeļu, Biķernieku, Naujenes, Salienas, Vecsalienas, Skrudalienas, Demenes, Laucesas, Tabores et Maļinovas;
+
+–
+
+tout l’arrondissement de Ciblas.
+
+2
+2.1
 
 Risque découlant de la présence du virus de la peste
 porcine africaine dans la population de porcs sauvages
@@ -313,7 +357,13 @@ Pologne
 
 Les zones suivantes en Pologne:
 Dans la voïvodie de Podlachie:
+
+5
+
+916.443.107
 –
+
+Production agricole
 
 dans le district de Sejny, les communes de Giby et de Sejny, avec la ville de
 Sejny;
@@ -331,21 +381,46 @@ dans le district de Białystok, les communes de Czarna Białostocka, de Gródek,
 dans le district de Sokółka, les communes de Dąbrowa Białostocka, de Janów, de Krynki, de Kuźnica, de Nowy Dwór, de Sidra, de Sokółka et de
 Szudziałowo.
 
+2.3
+
+Lettonie
+
+Les zones suivantes en Lettonie:
+–
+
+dans l’arrondissement de Rēzeknes, les communes de Pušas, Mākoņkalna et
+Kaunatas;
+
+–
+
+tout l’arrondissement de Dagdas;
+
+–
+
+dans l’arrondissement d’Aglonas, les communes de Šķeltovas, Grāveru et
+Kastuļinas;
+
+–
+
+tout l’arrondissement de Krāslavas;
+
+–
+
+dans l’arrondissement de Ludza, les communes de Rundēnu et Istras;
+
+–
+
+dans l’arrondissement de Zilupe, la commune de Pasienas.
+
 3
 3.1
 
 Risque découlant de la présence du virus de la peste
-porcine africaine à la fois dans les exploitations porcines
-et dans la population de porcs sauvages
+porcine africaine à la fois dans les exploitations porcines et dans
+la population de porcs sauvages
 Italie
 
 Les zones suivantes en Italie:
 Toutes les zones de la Sardaigne.
 
-5
-
-916.443.107
-
 6
-
-Production agricole
