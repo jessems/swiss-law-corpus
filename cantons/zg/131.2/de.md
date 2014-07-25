@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "131.2"
 title: "Verordnung zum Wahl- und Abstimmungsgesetz"
 lang: "de"
-version: "2014-07-12"
-source: "https://www.lexfind.ch/tolv/115578/de"
+version: "2014-07-26"
+source: "https://www.lexfind.ch/tolv/115582/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21161"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Verordnung
 zum Wahl- und Abstimmungsgesetz
 (Wahl- und Abstimmungsverordnung, WAV)
-Vom 29. April 2008 (Stand 12. Juli 2014)
+Vom 29. April 2008 (Stand 26. Juli 2014)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 72 des Wahl- und Abstimmungsgesetzes (WAG) vom 28. September 20061),
@@ -478,7 +478,8 @@ Wahlvorschläge
 Die Wahlvorschläge müssen mindestens enthalten: Name und Vornamen,
 Jahrgang und Wohnadresse sowohl der Unterzeichnenden als auch der Vorgeschlagenen. Der Zusatz «bisher» oder «neu» ist zulässig.
 2
-Die Unterzeichnenden der Wahlvorschläge und die Vorgeschlagenen müssen am Tag, an dem die Wahlvorschläge eingereicht werden, im Stimmregister eingetragen sein. *
+Die Unterzeichnenden der Wahlvorschläge müssen am Tag, an dem die
+Wahlvorschläge eingereicht werden, im Stimmregister eingetragen sein. *
 § 42
 Unzulässige Bezeichnung des Wahlvorschlages
 1
@@ -487,6 +488,7 @@ verstossende Bezeichnung auf, so setzt die Staatskanzlei bzw. die Gemeindeschrei
 2
 Wird ein Mangel nicht fristgemäss behoben, so erklärt die Behörde den
 Wahlvorschlag als ungültig.
+
 11
 
 131.2
@@ -545,8 +547,7 @@ Kandidatennamens sind ungültig. Die Linien, die solche Zeichen oder Ausdrücke 
 § 50
 Nachrücken; Anfechtbarkeit
 1
-Paragraph 51 des WAG über das Nachrücken gilt sinngemäss auch für die
-Gemeinderatswahlen.
+…*
 2
 Die Gewählterklärung beim Nachrücken ist mit Stimmrechtsbeschwerde
 anfechtbar.
@@ -569,16 +570,15 @@ Amtsführung bis zur Wahl des Präsidiums
 1
 Bis zur Wahl der Präsidentin oder des Präsidenten führt, sofern das Vizepräsidium noch nicht besetzt ist, das amtsälteste, bei gleicher Amtsdauer das
 ältere Mitglied der Behörde den Vorsitz.
-
-13
-
-131.2
 § 53
 Weiterführung der Amtsgeschäfte bei Beschwerden
 1
 Wird eine Wahl kassiert, haben die bisherigen Mitglieder der Behörde die
 Amtsgeschäfte so lange weiterzuführen, bis eine gültige Neuwahl zustande
 gekommen ist.
+13
+
+131.2
 § 54
 Statistische Auswertung der Wahl- und Abstimmungsergebnisse
 1
@@ -615,6 +615,8 @@ Beschluss
 27.11.2012
 01.07.2014
 01.07.2014
+18.07.2014
+18.07.2014
 
 Inkrafttreten
 01.07.2008
@@ -624,6 +626,8 @@ Inkrafttreten
 01.01.2013
 12.07.2014
 12.07.2014
+26.07.2014
+26.07.2014
 
 Element
 Erlass
@@ -633,6 +637,8 @@ Erlass
 § 5 Abs. 1
 §6
 § 32bis
+§ 41 Abs. 2
+§ 50 Abs. 1
 
 Änderung
 Erstfassung
@@ -642,6 +648,8 @@ geändert
 geändert
 aufgehoben
 eingefügt
+geändert
+aufgehoben
 
 GS Fundstelle
 GS 29, 707
@@ -651,6 +659,8 @@ GS 31, 687
 GS 31, 687
 GS 2014/037
 GS 2014/037
+GS 2014/040
+GS 2014/040
 
 15
 
@@ -665,6 +675,8 @@ Erlass
 §6
 § 32bis
 § 41 Abs. 2
+§ 41 Abs. 2
+§ 50 Abs. 1
 
 16
 
@@ -676,6 +688,8 @@ Beschluss
 01.07.2014
 01.07.2014
 29.06.2010
+18.07.2014
+18.07.2014
 
 Inkrafttreten
 01.07.2008
@@ -685,6 +699,8 @@ Inkrafttreten
 12.07.2014
 12.07.2014
 03.07.2010
+26.07.2014
+26.07.2014
 
 Änderung
 Erstfassung
@@ -694,6 +710,8 @@ geändert
 aufgehoben
 eingefügt
 geändert
+geändert
+aufgehoben
 
 GS Fundstelle
 GS 29, 707
@@ -703,3 +721,5 @@ GS 31, 687
 GS 2014/037
 GS 2014/037
 GS 30, 519
+GS 2014/040
+GS 2014/040
