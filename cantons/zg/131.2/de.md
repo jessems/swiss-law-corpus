@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "131.2"
 title: "Verordnung zum Wahl- und Abstimmungsgesetz"
 lang: "de"
-version: "2014-07-12"
-source: "https://bgs.zg.ch/api/de/texts_of_law/131.2/versions/1350/show_as_json"
+version: "2014-07-26"
+source: "https://bgs.zg.ch/api/de/texts_of_law/131.2/versions/1357/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21161"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Wahl- und Abstimmungsgesetz
 
 (Wahl- und Abstimmungsverordnung, WAV)
 
-Vom 29. April 2008 (Stand 12. Juli 2014)
+Vom 29. April 2008 (Stand 26. Juli 2014)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -318,7 +318,7 @@ beschliesst:
 
 <sup>1</sup> Die Wahlvorschläge müssen mindestens enthalten: Name und Vornamen, Jahrgang und Wohnadresse sowohl der Unterzeichnenden als auch der Vorgeschlagenen. Der Zusatz «bisher» oder «neu» ist zulässig.
 
-<sup>2</sup> Die Unterzeichnenden der Wahlvorschläge und die Vorgeschlagenen müssen am Tag, an dem die Wahlvorschläge eingereicht werden, im Stimmregister eingetragen sein. \*
+<sup>2</sup> Die Unterzeichnenden der Wahlvorschläge müssen am Tag, an dem die Wahlvorschläge eingereicht werden, im Stimmregister eingetragen sein. \*
 
 ###### § 42 Unzulässige Bezeichnung des Wahlvorschlages
 
@@ -366,7 +366,7 @@ beschliesst:
 
 ###### § 50 Nachrücken; Anfechtbarkeit
 
-<sup>1</sup> Paragraph 51 des WAG über das Nachrücken gilt sinngemäss auch für die Gemeinderatswahlen.
+<sup>1</sup> … \*
 
 <sup>2</sup> Die Gewählterklärung beim Nachrücken ist mit Stimmrechtsbeschwerde anfechtbar.
 
@@ -421,6 +421,8 @@ GS 29, 707
 | 27.11.2012 | 01.01.2013 | § 5 Abs. 1 | geändert | GS 31, 687 |
 | 01.07.2014 | 12.07.2014 | § 6 | aufgehoben | GS 2014/037 |
 | 01.07.2014 | 12.07.2014 | § 32<sup>bis</sup> | eingefügt | GS 2014/037 |
+| 18.07.2014 | 26.07.2014 | § 41 Abs. 2 | geändert | GS 2014/040 |
+| 18.07.2014 | 26.07.2014 | § 50 Abs. 1 | aufgehoben | GS 2014/040 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -433,6 +435,8 @@ GS 29, 707
 | § 6 | 01.07.2014 | 12.07.2014 | aufgehoben | GS 2014/037 |
 | § 32<sup>bis</sup> | 01.07.2014 | 12.07.2014 | eingefügt | GS 2014/037 |
 | § 41 Abs. 2 | 29.06.2010 | 03.07.2010 | geändert | GS 30, 519 |
+| § 41 Abs. 2 | 18.07.2014 | 26.07.2014 | geändert | GS 2014/040 |
+| § 50 Abs. 1 | 18.07.2014 | 26.07.2014 | aufgehoben | GS 2014/040 |
 
 [^1]: BGS 131.1
 [^2]: SR 161.5
