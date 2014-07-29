@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.04"
 title: "Règlement sur le régime intérieur de la prison et le statut des personnes incarcérées"
 lang: "fr"
-version: "2014-03-26"
-source: "https://www.lexfind.ch/tolv/170195/fr"
+version: "2014-07-30"
+source: "https://www.lexfind.ch/tolv/170196/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30920"
 format: "pdf"
 ---
@@ -227,22 +227,26 @@ b) suppression des promenades collectives;
 c) suppression d’achat pour 15 jours au plus;
 d) suppression de l’usage des moyens audiovisuels pour 15 jours au plus;
 e) privation de travail;
-f) placement en cellule forte pour 5 jours au plus.
+f) placement en cellule forte pour 10 jours au plus. (11)
 4 Les sanctions prévues à l’alinéa 3, lettres a à f, peuvent être cumulées. (4)
-5 Le directeur général de l'office cantonal de la détention peut ordonner, sur proposition du directeur de la prison, le placement en cellule forte pour 10 jours au plus. Le détenu placé
-en cellule forte peut en tout temps faire appel au service médical.(8)
-6 La direction tient un registre des placements en cellule forte.
-7 Demeure réservée l’application des lois pénales en cas de crime, délit ou contravention.
+5 Le directeur peut déléguer la compétence de prononcer les sanctions prévues à l'alinéa 3 à d'autres fonctionnaires gradés de la prison jusqu'au grade de sous-chef. Les modalités de
+la délégation sont prévues dans un ordre de service.(11)
+6 Le placement d'un détenu en cellule forte pour une durée supérieure à 5 jours est impérativement prononcé par le directeur ou, en son absence, par le directeur adjoint. (11)
+7 L'article 15 de la loi sur la procédure administrative, du 12 septembre 1985, est réservé s'agissant des cas de récusation lors du prononcé de sanctions. Les modalités de récusation
+sont prévues dans un ordre de service. (11)
+8 Le détenu placé en cellule forte peut en tout temps faire appel au service médical. (11)
+9 La direction tient un registre des placements en cellule forte, lequel doit être consultable en tout temps par la direction générale de l'office cantonal de la détention. (11)
+10 Demeure réservée l'application des lois pénales en cas de crime, délit ou contravention. (11)
 
 Titre III Règles particulières
 Chapitre I Prévenus
 Art. 48(7) Isolement
 Tant que le prévenu n’a pas été entendu par le Ministère public, et sauf ordre contraire de ce dernier, il reste isolé en cellule.
 Art. 49(7) Régime normal
+
 Après avoir été entendu par le Ministère public, et sauf ordre contraire de ce dernier, le prévenu est soumis au régime normal de la détention.
 Art. 50(1) Sécurité renforcée
 1 Le procureur général, le directeur général de l'office cantonal de la détention et le directeur de la prison sont compétents pour interdire la détention en commun si elle présente des
-
 inconvénients ou des risques, notamment pour ce qui concerne la sauvegarde de la sécurité collective.(8)
 2 La décision de placement en régime de sécurité renforcée peut être ordonnée pour une durée de 6 mois au maximum; elle peut être renouvelée aux mêmes conditions.
 Art. 51 Travail et rémunération
@@ -339,6 +343,7 @@ Entrée en vigueur
 19.12.2012
 25.09.2013
 19.03.2014
+23.07.2014
 
 27.04.2000
 09.05.2002
@@ -349,6 +354,7 @@ Entrée en vigueur
 01.01.2013
 01.10.2013
 26.03.2014
+30.07.2014
 
 Modifications :
 1. n.t. : 8/1, 10/1, 12/1, 26/4, 28, 30/2, 50, 52;
@@ -362,3 +368,5 @@ a. : 27/2
 8. n.t. : 6/1, 14/1, 40/3, 42, 47/5, 50/1, 52/2, 59, 60, 63
 9. a. : 5°cons.
 10. n.t. : 30/2
+11. n. : 47/8, 47/9, 47/10;
+n.t. : 47/3f, 47/5, 47/6, 47/7
