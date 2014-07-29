@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 22.05"
 title: "Règlement d’application de l’article 23 de la loi instituant la Caisse de prévoyance de l’Etat de Genève"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/180213/fr"
+version: "2014-07-30"
+source: "https://www.lexfind.ch/tolv/180214/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31943"
 format: "pdf"
 ---
@@ -39,10 +39,10 @@ c) fréquence.
 Art. 4 Liste des fonctions concernées
 1 La liste exhaustive des fonctions présentant un caractère de pénibilité physique est annexée au présent règlement.
 2 Toute modification du périmètre des fonctions énumérées dans l’annexe suit la procédure décrite aux articles 6 et 7.
-Art. 5 Commission technique
-Une commission technique composée de 8 membres, dont 4 représentants de l’office du personnel de l’Etat et 4 représentants des organisations représentatives du personnel, se réunit
-une fois par année aux fins de proposer, le cas échéant, les modifications jugées utiles à la liste des fonctions présentant un caractère de pénibilité physique, compte tenu notamment
-de l’évolution des métiers.
+Art. 5 (2) Commission technique
+Une commission technique composée de 10 membres, dont 5 représentants de l’office du personnel de l’Etat et 5 représentants des organisations représentatives du personnel, se
+réunit une fois par année aux fins de proposer, le cas échéant, les modifications jugées utiles à la liste des fonctions présentant un caractère de pénibilité physique, compte tenu
+notamment de l’évolution des métiers.
 Art. 6 Réexamen de la liste
 L’évaluation des fonctions présentant un caractère de pénibilité physique est révisée périodiquement à l’initiative de l’office du personnel de l’Etat, des autres employeurs affiliés ou de
 la commission technique.
@@ -114,8 +114,11 @@ Entrée en vigueur
 01.01.2014
 
 18.12.2013
+23.07.2014
 
 01.01.2014
+30.07.2014
 
-Modification :
+Modifications :
 1. n.t. : annexe
+2. n.t. : 5
