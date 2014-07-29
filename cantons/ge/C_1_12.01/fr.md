@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 12.01"
 title: "Règlement sur l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/180024/fr"
+version: "2014-07-30"
+source: "https://www.lexfind.ch/tolv/180025/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31895"
 format: "pdf"
 ---
@@ -476,9 +476,9 @@ Il est perçu auprès des parents une contribution financière aux frais de pris
 conformément au règlement fixant les frais de pension de mineurs placés hors du foyer familial, du 27 juillet 2011.
 
 Section 3 Participation financière du canton
-Art. 38 Compétence
+Art. 38(4) Compétence
 Sur proposition du département, l'Etat octroie des subventions d'exploitation aux institutions accréditées, conformément à la loi sur les indemnités et les aides financières, du 15
-décembre 2005, et des subventions d’investissement conformément au règlement sur les investissements, du 22 novembre 2006.
+décembre 2005, et des subventions d’investissement conformément au règlement sur la planification et la gestion financière des investissements, du 23 juillet 2014.
 Art. 39 Subventions aux institutions accréditées
 Subventions d'exploitation
 
@@ -1176,6 +1176,7 @@ R sur l'intégration des enfants et des jeunes à besoins éducatifs particulier
 2. n.t. : Remplacement de « office de la jeunesse » et « service de santé de la jeunesse » par « office de l’enfance et de la jeunesse » et « service de santé de l'enfance
 et de la jeunesse » : 4, 5/3, 7/3, 28/3, 28/4, 29/2, 30, 31/2, 32, 41
 3. n.t. : rectification selon 7C/1, B 2 05 (40/2)
+4. n.t. : 38
 
 09.11.2011 17.11.2011
 24.04.2013 01.05.2013
@@ -1183,3 +1184,4 @@ et de la jeunesse » : 4, 5/3, 7/3, 28/3, 28/4, 29/2, 30, 31/2, 32, 41
 Modifications :
 
 15.05.2014 15.05.2014
+23.07.2014 30.07.2014
