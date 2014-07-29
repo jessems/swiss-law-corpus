@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.08"
 title: "Règlement relatif aux établissements ouverts ou fermés d’exécution des peines et des sanctions disciplinaires"
 lang: "fr"
-version: "2014-06-18"
-source: "https://www.lexfind.ch/tolv/172367/fr"
+version: "2014-07-30"
+source: "https://www.lexfind.ch/tolv/172369/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31138"
 format: "pdf"
 ---
@@ -36,7 +36,7 @@ arrête :
 Titre I Dispositions générales
 Art. 1 Champ d'application
 Le présent règlement définit l'affectation, les formes d'exécution, les règles et les régimes applicables dans les établissements suivants (ci-après : établissements) :
-a) (6);
+a) (6)
 b) Villars;
 c) Le Vallon;
 d) Montfleury;
@@ -298,12 +298,14 @@ a) un avertissement écrit;
 b) la suppression, complète ou partielle, pour une durée maximum de 3 mois, des autorisations de sortie, des loisirs, des visites et de la possibilité de disposer des ressources
 financières;
 c) l'amende jusqu'à 1 000 F;
-d) les arrêts pour 5 jours au plus. (4)
-4 Le directeur général de l'office cantonal de la détention est compétent pour prononcer les arrêts jusqu'à 10 jours. (4)
-5 Les sanctions prévues à l’alinéa 3, lettres a, b, c et d, peuvent être cumulées. (4)
-6 Les arrêts peuvent être exécutés dans un autre établissement. (4)
-7 Le directeur de l'établissement, sous sa responsabilité, fait tenir à jour un registre des sanctions infligées. (4)
-8 Est réservée l'application des dispositions pénales en cas de crime, délit ou contravention. (4)
+d) les arrêts pour 10 jours au plus. (7)
+4 Les sanctions prévues à l'alinéa 3 peuvent être cumulées. (7)
+5 Lorsqu'il existe un cas de récusation du directeur de l'établissement au sens de l'article 15 de la loi sur la procédure administrative, du 12 septembre 1985, le directeur général de
+l'office cantonal de la détention est compétent.(7)
+6 Il est possible de faire exécuter les arrêts dans un autre établissement. (7)
+7 Le directeur de l'établissement, sous sa responsabilité, tient à jour un registre des sanctions infligées, lequel doit être consultable en tout temps par la direction générale de l'office
+cantonal de la détention. (7)
+8 Demeure réservée l'application des lois pénales en cas de crime, délit ou contravention. (7)
 
 Titre III Droit de plainte et recours
 Art. 47 Observations
@@ -343,9 +345,9 @@ Art. 54 Clause abrogatoire
 Les règlements suivants sont abrogés :
 a) le règlement relatif aux établissements d'exécution de peines de courte durée, de fin de peine et de semi-détention, du 29 mai 1996;
 b) le règlement de la maison d'arrêt de Favra, du 15 octobre 1986.
+
 Art. 55 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
-
 Art. 56 Dispositions transitoires
 Les dispositions du code pénal suisse modifiées les 13 décembre 2002 et 24 mars 2006 relatives au régime d'exécution des peines et aux droits et obligations du détenu s'appliquent
 aussi aux personnes condamnées en vertu de l'ancien droit.
@@ -385,6 +387,10 @@ Entrée en vigueur
 15.05.2014
 18.06.2014
 
+23.07.2014
+
+30.07.2014
+
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (26/1)
 2. n.t. : 6°cons., 8°cons., 10/1, 49/1, 49/5;
@@ -395,3 +401,4 @@ a. : 46/6 (d. : 46/7-9 >> 46/6-8)
 5. n.t. : rectification selon 7C/1, B 2 05 (26/1)
 6. n.t. : 2 (note), 2/1 phr. 1, 2/2 phr. 1, 2/3, 2/4 phr. 1, 21/1, 30/1;
 a. : 1/a
+7. n.t. : 46/3d, 46/4, 46/5, 46/6, 46/7, 46/8
