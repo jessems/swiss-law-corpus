@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.811.1"
 title: "Statut der Berner Fachhochschule"
 lang: "de"
-version: "2013-02-01"
-source: "https://www.lexfind.ch/tolv/113867/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/113868/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20985"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ nur noch in der Form eines Verweises veröffentlicht. Der volle Wortlaut des Sta
 Bernischen Systematischen Gesetzessammlung entfernt.
 Der Erlass kann bei folgender Stelle bezogen werden:
 Berner Fachhochschule
-Rektorat
+Schulrat
 Falkenplatz 24
 3012 Bern
 Anhang
@@ -32,3 +32,5 @@ BAG 11–88, in Kraft am 1. 8. 2011
 BAG 12–1, in Kraft am 1. 1. 2012
 29.1.2013 St
 BAG 13–33, in Kraft am 1. 2. 2013
+3.6.2014 St
+BAG 14–56, in Kraft am 1. 8. 2014

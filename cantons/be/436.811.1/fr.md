@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.811.1"
 title: "Statut der Berner Fachhochschule"
 lang: "fr"
-version: "2013-02-01"
-source: "https://www.lexfind.ch/tolv/113867/fr"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/113868/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20985"
 format: "pdf"
 ---
@@ -33,3 +33,5 @@ Modifications
 ROB 12–1; en vigueur dès le 1. 1. 2012
 29.1.2013 St
 ROB 13–33; en vigueur dès le 1. 2. 2013
+3.6.2014 St
+ROB 14–56; en vigueur dès le 1. 8. 2014
