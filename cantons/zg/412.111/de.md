@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.111"
 title: "Verordnung zum Schulgesetz"
 lang: "de"
-version: "2014-02-08"
-source: "https://www.lexfind.ch/tolv/112131/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/112134/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20798"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verordnung
 zum Schulgesetz *
-Vom 7. Juli 1992 (Stand 8. Februar 2014)
+Vom 7. Juli 1992 (Stand 1. August 2014)
 
 Der Regierungsrat des Kantons Zug,
 in Vollziehung des Schulgesetzes vom 27. September 19901),
@@ -452,7 +452,7 @@ Es unterstützt und koordiniert zudem die Aktivitäten bei der Berufswahlvorbere
 Schule und der Wirtschaft. *
 3
 Das Amt für Berufsberatung ist zudem zuständig für die Studienberatung
-der Schüler des Gymnasiums der Kantonsschule und des kantonalen Gymnasiums Menzingen. *
+der Schüler des Gymnasiums der Kantonsschule Zug und der Kantonsschule Menzingen. *
 4
 …*
 § 20 *
@@ -1409,6 +1409,7 @@ Beschluss
 09.07.2013
 09.07.2013
 28.01.2014
+24.06.2014
 
 22
 
@@ -1442,6 +1443,7 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 08.02.2014
+01.08.2014
 
 Element
 § 18 Abs. 2, b)
@@ -1473,6 +1475,7 @@ Titel 7.
 § 36 Abs. 2, h)
 § 37 Abs. 2, e1)
 § 27 Abs. 3
+§ 19 Abs. 3
 
 Änderung
 geändert
@@ -1504,6 +1507,7 @@ aufgehoben
 geändert
 eingefügt
 aufgehoben
+geändert
 
 GS Fundstelle
 GS 2013/038
@@ -1535,6 +1539,7 @@ GS 2013/038
 GS 2013/038
 GS 2013/038
 GS 2014/005
+GS 2014/031
 
 412.111
 
@@ -1957,6 +1962,7 @@ Element
 § 19 Abs. 2
 § 19 Abs. 2
 § 19 Abs. 3
+§ 19 Abs. 3
 § 19 Abs. 4
 § 19 Abs. 4
 § 20
@@ -1979,7 +1985,6 @@ Titel 4a
 Titel 5.
 § 24
 § 24 Abs. 1
-§ 25
 
 Beschluss
 12.07.2011
@@ -1998,6 +2003,7 @@ Beschluss
 21.08.2007
 09.07.2013
 21.08.2007
+24.06.2014
 21.08.2007
 09.07.2013
 21.08.2007
@@ -2020,7 +2026,6 @@ Beschluss
 09.07.2013
 15.01.2008
 09.07.2013
-21.08.2007
 
 Inkrafttreten
 01.08.2011
@@ -2039,6 +2044,7 @@ Inkrafttreten
 01.08.2007
 01.08.2013
 01.08.2007
+01.08.2014
 01.08.2007
 01.08.2013
 01.08.2007
@@ -2061,7 +2067,6 @@ Inkrafttreten
 01.08.2013
 01.01.2008
 01.08.2013
-01.08.2007
 
 Änderung
 geändert
@@ -2081,6 +2086,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -2102,7 +2108,6 @@ geändert
 aufgehoben
 totalrevidiert
 geändert
-aufgehoben
 
 GS Fundstelle
 GS 31, 197
@@ -2121,6 +2126,7 @@ GS 29, 309
 GS 29, 309
 GS 2013/038
 GS 29, 309
+GS 2014/031
 GS 29, 309
 GS 2013/038
 GS 29, 309
@@ -2143,12 +2149,12 @@ GS 2013/038
 GS 2013/038
 GS 29, 623
 GS 2013/038
-GS 29, 309
 
 25
 
 412.111
 Element
+§ 25
 § 25
 § 25
 § 26
@@ -2182,6 +2188,7 @@ Titel 10.
 26
 
 Beschluss
+21.08.2007
 15.01.2008
 09.07.2013
 15.01.2008
@@ -2213,6 +2220,7 @@ Beschluss
 08.04.1997
 
 Inkrafttreten
+01.08.2007
 01.01.2008
 01.08.2013
 01.01.2008
@@ -2244,6 +2252,7 @@ Inkrafttreten
 01.01.1998
 
 Änderung
+aufgehoben
 wieder in Kraft
 aufgehoben
 totalrevidiert
@@ -2275,6 +2284,7 @@ eingefügt
 totalrevidiert
 
 GS Fundstelle
+GS 29, 309
 GS 29, 623
 GS 2013/038
 GS 29, 623
