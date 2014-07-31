@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.101.1"
 title: "Arrêté concernant le montant de la finance d'inscription perçue par l'Université de Neuchâtel"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/54484/fr"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/54486/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10239"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ par l'Université de Neuchâtel
 
 Etat au
 er
-1 août 2013
+1 août 2014
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 65, alinéa 6, de la loi sur l'Université, du 5 novembre 20021);
@@ -92,10 +92,22 @@ Taxe d'examens
 Art. 5 Les taxes d'examens se montent annuellement à 30 francs. Elles sont
 dues même si l'étudiant ne se présente pas à des examens.
 
+Emolument de
+traitement des
+dossiers
+d'admission
+
+Art. 5bis4) 1Un émolument de traitement de 100 francs est perçu pour le
+traitement des demandes d'admission des personnes titulaires d'un titre
+d'accès obtenu à l'étranger.
+2
+
+L'émolument est déduit de la première taxe de cours et de laboratoires pour
+les personnes admises qui débutent effectivement leurs études à l'Université.
 Abrogation
 
 Art. 6 Le présent arrêté annule et remplace l'arrêté du Conseil d'Etat, du 16
-septembre 19984).
+septembre 19985).
 
 Entrée en vigueur
 et publication
@@ -112,7 +124,11 @@ Il sera publié dans la Feuille officielle et inséré au Recueil de la législa
 neuchâteloise.
 
 4)
+5)
 
 2
 
+er
+
+Introduit par A du 27 novembre 2013 (FO 2013 N° 48) avec effet au 1 août 2014
 FO 1998 N° 72
