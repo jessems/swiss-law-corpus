@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.31"
 title: "Lehrpersonalgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/130368/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/130372/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23168"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ höchstens 16,4 Schülerinnen und Schüler beträgt, auf der Sekundarstufe höch
 kann besondere Verhältnisse einer Schulgemeinde berücksichtigen.
 Die Verordnung regelt die Zuteilungsberechnung.
 
-1. 1. 14 - 83
+1. 7. 14 - 85
 
 1
 
@@ -76,9 +76,9 @@ Monate vor Beginn des Schuljahres mitzuteilen.
 Anstellung
 
 § 7.12 1 Die Schulpflege stellt die Lehrpersonen und die Schulleitung an.
-2 Die Anstellung setzt insbesondere die Zulassung zum Schuldienst
-gemäss den gesetzlichen Bestimmungen über die Lehrerbildung und
-für die Schulleitungen eine entsprechende Zusatzausbildung voraus.
+2 Die Anstellung als Lehrperson setzt insbesondere die Zulassung
+zum Schuldienst gemäss den gesetzlichen Bestimmungen über die
+Lehrerbildung und jene als Schulleiterin oder als Schulleiter eine entsprechende Ausbildung voraus.23
 3 Eine Probezeit ist ausgeschlossen.
 
 Kündigung
@@ -89,7 +89,6 @@ von vier Monaten erfolgen:21
 a. für das Anstellungsverhältnis einer Lehrperson auf das Ende eines
 anstellungsrechtlichen Schuljahres,
 b. für das Anstellungsverhältnis einer Schulleiterin oder eines Schulleiters auf das Ende eines Monats.
-
 2
 
 Lehrpersonalgesetz (LPG)
@@ -126,7 +125,7 @@ Schulleiterin oder des Schulleiters nicht ausgeschlossen werden kann.
 sonalgesetzes3 erteilt, ist innert Jahresfrist eine Mitarbeiterbeurteilung
 oder ein gleichwertiges Verfahren durchzuführen.
 
-1. 1. 14 - 83
+1. 7. 14 - 85
 
 3
 
@@ -230,7 +229,7 @@ plans
 einer einzelnen Lehrperson bedarf der Erlaubnis durch die Schulleitung, die Unterrichtseinstellung ganzer Schulen der Erlaubnis durch
 die Schulpflege. Vorbehalten bleiben die gesetzlich vorgesehenen Unterrichtseinstellungen.
 
-1. 1. 14 - 83
+1. 7. 14 - 85
 
 5
 
@@ -313,7 +312,7 @@ Vikare.
 2 Die für das Bildungswesen zuständige Direktion kann die Kosten
 für ein Vikariat ausnahmsweise Dritten auferlegen.21
 
-1. 1. 14 - 83
+1. 7. 14 - 85
 
 7
 
@@ -408,6 +407,9 @@ an der Volksschule vom 6. Februar 2012 (OS 68, 517; ABl 2011, 665). In Kraft
 seit 1. Januar 2014.
 22 Aufgehoben durch G über die Anpassung des Personalrechts bei Lehrpersonen an der Volksschule vom 6. Februar 2012 (OS 68, 517; ABl 2011, 665). In
 Kraft seit 1. Januar 2014.
-1. 1. 14 - 83
+23 Fassung gemäss G über die Anpassung des Personalrechts bei Lehrpersonen
+an der Volksschule vom 6. Februar 2012 (OS 68, 517; ABl 2011, 665). In Kraft
+seit 1. August 2014.
+1. 7. 14 - 85
 
 9
