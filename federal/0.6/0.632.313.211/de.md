@@ -4,1007 +4,528 @@ sr: "0.632.313.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/645"
 title: "Freihandelsabkommen vom 27. Januar 2007 zwischen den EFTA-Staaten und der Arabischen Republik Ägypten (mit Anhängen und Prot.)"
 lang: "de"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/645/20130501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-645-20130501-de-pdf-a.pdf"
-format: "pdf"
+version: "2014-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/645/20140801/de/xml/fedlex-data-admin-ch-eli-cc-2007-645-20140801-de-xml-2.xml"
+format: "akn"
 ---
 
-Übersetzung1
-
 0.632.313.211
 
-Freihandelsabkommen
-zwischen den EFTA-Staaten und
-der Arabischen Republik Ägypten
-Abgeschlossen in Davos am 27. Januar 2007
-Schweizerische Erklärung über die provisorische Anwendung hinterlegt am 25. Juni 2007
-Von der Schweiz provisorisch angewendet ab 1. August 2007
-Von der Bundesversammlung genehmigt am 29. Mai 20082
-In Kraft getreten am 1. September 20083
+AS **2007**4579; BBl **2008** 951
 
-(Stand am 1. Mai 2013)
+Übersetzung*[^1]*
+
+Freihandelsabkommen <br>zwischen den EFTA-Staaten und <br>der Arabischen Republik Ägypten
+
+Abgeschlossen in Davos am 27. Januar 2007 <br>Schweizerische Erklärung über die provisorische Anwendung hinterlegt am 25. Juni 2007 <br>Von der Schweiz provisorisch angewendet ab 1. August 2007 <br>Von der Bundesversammlung genehmigt am 29. Mai 2008[^2] <br>In Kraft getreten am 1. September 2008[^3]
+
+(Stand am 1. August 2014)
 
 Präambel
-Die Republik Island, das Fürstentum Liechtenstein, das Königreich Norwegen und
-die Schweizerische Eidgenossenschaft
+
+Die Republik Island, das Fürstentum Liechtenstein, das Königreich Norwegen und die Schweizerische Eidgenossenschaft
+
 (im Folgenden gemeinsam die EFTA-Staaten genannt),
+
 einerseits,
+
 und
+
 die Arabische Republik Ägypten
+
 (im Folgenden Ägypten genannt),
+
 andererseits,
+
 im Folgenden «die Parteien» genannt:
-in Erwägung der Bedeutung der zwischen Ägypten und den EFTA-Staaten bestehenden Bande, insbesondere der im Dezember 1995 in Zermatt unterzeichneten
-Zusammenarbeitserklärung, und des gemeinsamen Wunsches, diese Bande zu festigen und enge und dauerhafte Beziehungen herzustellen,
-eingedenk der Mitgliedschaft Ägyptens und der EFTA-Staaten in der Welthandelsorganisation4 (im Folgenden «WTO» genannt) sowie ihrem Bekenntnis, die Rechte
-und Pflichten zu befolgen, welche sich aus dem Abkommen von Marrakesch zur
-Errichtung der WTO ergeben, einschliesslich der Prinzipien der Meistbegünstigung
-und der Inländerbehandlung,
-eingedenk ihrer Absicht, sich am Prozess der wirtschaftlichen Integration innerhalb
-der Region Europa-Mittelmeer aktiv zu beteiligen, und ihre Bereitschaft ausdrückend, bei der Suche nach Mitteln und Wegen zur Festigung dieses Prozesses zusammenzuarbeiten,
-unter Bekräftigung ihrer Verpflichtungen hinsichtlich der Ziele und Prinzipien der
-Charta der Vereinten Nationen5 und der Allgemeinen Erklärung der Menschenrechte,
-AS 2007 4579; BBl 2008 951
-1
-Übersetzung des englischen Originaltexts.
-2
-Art. 1 Abs. 1 Bst. a des BB vom 29. Mai 2008 (AS 2008 5255)
-3
-AS 2008 5257
-4
-SR 0.632.20
-5
-SR 0.120
 
-1
+in Erwägung der Bedeutung der zwischen Ägypten und den EFTA-Staaten bestehenden Bande, insbesondere der im Dezember 1995 in Zermatt unterzeichneten Zusammenarbeitserklärung, und des gemeinsamen Wunsches, diese Bande zu festigen und enge und dauerhafte Beziehungen herzustellen,
 
-0.632.313.211
+eingedenk der Mitgliedschaft Ägyptens und der EFTA-Staaten in der Welthandelsorganisation[^4] (im Folgenden «WTO» genannt) sowie ihrem Bekenntnis, die Rechte und Pflichten zu befolgen, welche sich aus dem Abkommen von Marrakesch zur Errichtung der WTO ergeben, einschliesslich der Prinzipien der Meistbegünstigung und der Inländerbehandlung,
 
-Zollbehandlung EFTA
+eingedenk ihrer Absicht, sich am Prozess der wirtschaftlichen Integration innerhalb der Region Europa-Mittelmeer aktiv zu beteiligen, und ihre Bereitschaft ausdrückend, bei der Suche nach Mitteln und Wegen zur Festigung dieses Prozesses zusammenzuarbeiten,
 
-in der Absicht, günstige Voraussetzungen zur Ausweitung und Diversifizierung des
-gegenseitigen Handels zu schaffen sowie die handels- und wirtschaftspolitische
-Zusammenarbeit in Bereichen von gemeinsamem Interesse auf der Grundlage der
-Gleichberechtigung, des beiderseitigen Nutzens, der Nichtdiskriminierung und des
-Völkerrechts zu fördern,
-entschlossen, zur Stärkung des multilateralen Handelssystems beizutragen und ihre
-Beziehungen in Richtung freien Handels gemäss der WTO-Regeln zu entwickeln,
-in Erwägung, dass keine Bestimmung dieses Abkommens dahingehend ausgelegt
-werden kann, dass sie die Vertragsparteien von ihren Verpflichtungen auf Grund
-anderer internationaler Verträge, insbesondere der WTO, entbindet,
+unter Bekräftigung ihrer Verpflichtungen hinsichtlich der Ziele und Prinzipien der Charta der Vereinten Nationen[^5] und der Allgemeinen Erklärung der Menschenrechte,
+
+in der Absicht, günstige Voraussetzungen zur Ausweitung und Diversifizierung des gegenseitigen Handels zu schaffen sowie die handels- und wirtschaftspolitische Zusammenarbeit in Bereichen von gemeinsamem Interesse auf der Grundlage der Gleichberechtigung, des beiderseitigen Nutzens, der Nichtdiskriminierung und des Völkerrechts zu fördern,
+
+entschlossen, zur Stärkung des multilateralen Handelssystems beizutragen und ihre Beziehungen in Richtung freien Handels gemäss der WTO-Regeln zu entwickeln,
+
+in Erwägung, dass keine Bestimmung dieses Abkommens dahingehend ausgelegt werden kann, dass sie die Vertragsparteien von ihren Verpflichtungen auf Grund anderer internationaler Verträge, insbesondere der WTO, entbindet,
+
 in der Absicht, neue Beschäftigungsmöglichkeiten zu schaffen indem die nachhaltige Entwicklung gefördert wird,
-ihre Bereitschaft bekundend, die Möglichkeiten zur Entwicklung und Vertiefung der
-wirtschaftlichen Beziehungen zu prüfen, um sie auf Bereiche auszudehnen, die nicht
-unter dieses Abkommen fallen,
+
+ihre Bereitschaft bekundend, die Möglichkeiten zur Entwicklung und Vertiefung der wirtschaftlichen Beziehungen zu prüfen, um sie auf Bereiche auszudehnen, die nicht unter dieses Abkommen fallen,
+
 überzeugt, dass dieses Abkommen einen geeigneten Rahmen bildet für den Informations- und Meinungsaustausch über wirtschaftliche Entwicklungen und Handel,
-überzeugt, dass dieses Abkommen die Voraussetzungen für die Förderung der
-gegenseitigen Beziehungen in den Bereichen Wirtschaft, Handel und Investitionen
-schaffen wird,
-haben zur Erreichung dieser Ziele folgendes Freihandelsabkommen (im Folgenden
-«Abkommen» genannt) abgeschlossen:
 
-I Allgemeine Bestimmungen
-Art. 1
+überzeugt, dass dieses Abkommen die Voraussetzungen für die Förderung der gegenseitigen Beziehungen in den Bereichen Wirtschaft, Handel und Investitionen schaffen wird,
 
-Zielsetzungen
+haben zur Erreichung dieser Ziele folgendes Freihandelsabkommen (im Folgenden «Abkommen» genannt) abgeschlossen:
 
-1. Ägypten und die EFTA-Staaten errichten eine Freihandelszone im Einklang mit
-den Bestimmungen dieses Abkommens, um den Wohlstand und die wirtschaftliche
-Entwicklung in ihren Hoheitsgebieten zu fördern.
-2. Die Ziele dieses Abkommens, das auf den Handelsbeziehungen zwischen marktwirtschaftlich orientierten Ländern fusst, sind:
-(a) den Warenhandel in Übereinstimmung mit Artikel XXIV des Allgemeinen
-Zoll- und Handelsabkommens6 (im Folgenden «GATT 1994» genannt) zu liberalisieren;
+# I Allgemeine Bestimmungen
+
+###### Art. 1 Zielsetzungen
+
+<sup>1.</sup> Ägypten und die EFTA-Staaten errichten eine Freihandelszone im Einklang mit den Bestimmungen dieses Abkommens, um den Wohlstand und die wirtschaftliche Entwicklung in ihren Hoheitsgebieten zu fördern.
+
+<sup>2.</sup> Die Ziele dieses Abkommens, das auf den Handelsbeziehungen zwischen marktwirtschaftlich orientierten Ländern fusst, sind:
+
+(a) den Warenhandel in Übereinstimmung mit Artikel XXIV des Allgemeinen Zoll- und Handelsabkommens[^6] (im Folgenden «GATT 1994» genannt) zu liberalisieren;
+
 (b) schrittweise einen für die Zunahme von Investitionen und Handel mit Dienstleistungen förderlichen Rahmen zu schaffen;
 
-6
-
-2
-
-SR 0.632.20 Anhang 1C
-
-Freihandelsabkommen zwischen den EFTA-Staaten und Ägypten
-
-0.632.313.211
-
 (c) einen angemessenen und wirksamen Schutz der Rechte an geistigem Eigentum sicherzustellen; und
+
 (d) die harmonische Entwicklung der Wirtschaftsbeziehungen zwischen den Parteien durch technische und finanzielle Unterstützung zu fördern.
-Art. 2
 
-Diesem Abkommen unterliegende Handelsbeziehungen
+###### Art. 2 Diesem Abkommen unterliegende Handelsbeziehungen
 
-Dieses Abkommen ist auf Handelsbeziehungen zwischen Ägypten einerseits und
-den einzelnen EFTA-Staaten andererseits anwendbar.
-Art. 3
+Dieses Abkommen ist auf Handelsbeziehungen zwischen Ägypten einerseits und den einzelnen EFTA-Staaten andererseits anwendbar.
 
-Räumlicher Anwendungsbereich
+###### Art. 3 Räumlicher Anwendungsbereich
 
-Dieses Abkommen findet, unter Vorbehalt von Protokoll C, im Hoheitsgebiet der
-Parteien Anwendung.
+Dieses Abkommen findet, unter Vorbehalt von Protokoll C, im Hoheitsgebiet der Parteien Anwendung.
 
-II Warenverkehr
-Art. 4
+# II Warenverkehr
 
-Geltungsbereich
+###### Art. 4 Geltungsbereich
 
-Dieses Kapitel gilt für die folgenden Erzeugnisse mit Ursprung in Ägypten oder in
-einem EFTA-Staat:
-(a) für alle Erzeugnisse, die unter die Kapitel 2597 des Harmonisierten Systems zur Bezeichnung und Codierung der Waren7 (im Folgenden «HS» genannt) fallen, mit Ausnahme der in Anhang I aufgezählten Erzeugnisse;
-(b) für im Protokoll A aufgeführte verarbeitete landwirtschaftliche Erzeugnisse,
-unter gebührender Beachtung der in diesem Protokoll erhaltenen Bestimmungen;
+Dieses Kapitel gilt für die folgenden Erzeugnisse mit Ursprung in Ägypten oder in einem EFTA-Staat:
+
+(a) für alle Erzeugnisse, die unter die Kapitel 25−97 des Harmonisierten Systems zur Bezeichnung und Codierung der Waren[^7] (im Folgenden «HS» genannt) fallen, mit Ausnahme der in Anhang I aufgezählten Erzeugnisse;
+
+(b) für im Protokoll A aufgeführte verarbeitete landwirtschaftliche Erzeugnisse, unter gebührender Beachtung der in diesem Protokoll erhaltenen Bestimmungen;
+
 (c) für Fische und andere Meeresprodukte, die in Anhang II aufgeführt sind; und
-(d) für landwirtschaftliche Erzeugnisse, die unter die HS-Kapitel 124 fallen,
-gemäss den Angaben in Anhang III.
-Art. 5
 
-Ursprungsregeln und Zusammenarbeit im Bereich
-der Zollverwaltung
+(d) für landwirtschaftliche Erzeugnisse, die unter die HS-Kapitel 1−24 fallen, gemäss den Angaben in Anhang III.
+
+###### Art. 5 Ursprungsregeln und Zusammenarbeit im Bereich <br>der Zollverwaltung
 
 Protokoll B legt die Ursprungsregeln und die Verfahren für die administrative Zusammenarbeit fest.
-Art. 6
 
-Einfuhrzölle und Abgaben gleicher Wirkung
+###### Art. 6 Einfuhrzölle und Abgaben gleicher Wirkung
 
-1. Ab dem Inkrafttreten dieses Abkommens werden im Handel zwischen Ägypten
-und den EFTA-Staaten keine neuen Einfuhrzölle oder Abgaben gleicher Wirkung
-eingeführt.
+<sup>1.</sup> Ab dem Inkrafttreten dieses Abkommens werden im Handel zwischen Ägypten und den EFTA-Staaten keine neuen Einfuhrzölle oder Abgaben gleicher Wirkung eingeführt.
 
-7
+<sup>2.</sup> Ägypten beseitigt schrittweise seine Einfuhrzölle und Abgaben gleicher Wirkung auf Ursprungserzeugnissen aus den EFTA-Staaten gemäss Anhang IV.
 
-SR 0.632.11
+<sup>3.</sup> Mit dem Inkrafttreten dieses Abkommens beseitigen die EFTA-Staaten alle Einfuhrzölle und Abgaben gleicher Wirkung auf Ursprungserzeugnissen aus Ägypten.
 
-3
+###### Art. 7 Ausgangszollsätze
 
-0.632.313.211
+<sup>1.</sup> Die zwischen den Parteien anwendbaren Zollsätze, auf welchen die in diesem Abkommen vorgesehenen schrittweisen Reduktionen angewandt werden, entsprechen den WTO-gebundenen Zöllen oder, wenn diese tiefer sind, den zum Zeitpunkt des Inkrafttretens dieses Abkommens geltenden Zöllen. Wenn nach dem Inkrafttreten dieses Abkommens eine Zollreduktion *erga omnes* vorgenommen wird, gilt dieser reduzierte Zollsatz.
 
-Zollbehandlung EFTA
+<sup>2.</sup> Die Parteien unterrichten sich gegenseitig über die Zollsätze, die am Tage des Inkrafttretens dieses Abkommens zur Anwendung kommen.
 
-2. Ägypten beseitigt schrittweise seine Einfuhrzölle und Abgaben gleicher Wirkung
-auf Ursprungserzeugnissen aus den EFTA-Staaten gemäss Anhang IV.
-3. Mit dem Inkrafttreten dieses Abkommens beseitigen die EFTA-Staaten alle
-Einfuhrzölle und Abgaben gleicher Wirkung auf Ursprungserzeugnissen aus Ägypten.
-Art. 7
-
-Ausgangszollsätze
-
-1. Die zwischen den Parteien anwendbaren Zollsätze, auf welchen die in diesem
-Abkommen vorgesehenen schrittweisen Reduktionen angewandt werden, entsprechen den WTO-gebundenen Zöllen oder, wenn diese tiefer sind, den zum Zeitpunkt
-des Inkrafttretens dieses Abkommens geltenden Zöllen. Wenn nach dem Inkrafttreten dieses Abkommens eine Zollreduktion erga omnes vorgenommen wird, gilt
-dieser reduzierte Zollsatz.
-2. Die Parteien unterrichten sich gegenseitig über die Zollsätze, die am Tage des
-Inkrafttretens dieses Abkommens zur Anwendung kommen.
-Art. 8
-
-Fiskalzölle
+###### Art. 8 Fiskalzölle
 
 Artikel 6 gilt auch für Fiskalzölle.
-Art. 9
 
-Mengenmässige Einfuhrbeschränkungen und Massnahmen gleicher
-Wirkung
+###### Art. 9 Mengenmässige Einfuhrbeschränkungen und Massnahmen gleicher Wirkung
 
-1. Mit Inkrafttreten dieses Abkommens werden die mengenmässigen Einfuhrbeschränkungen sowie jegliche Massnahmen gleicher Wirkung im Handel zwischen
-Ägypten und den EFTA-Staaten beseitigt.
-2. Im Handel zwischen Ägypten und den EFTA-Staaten werden keine neuen mengenmässigen Einfuhrbeschränkungen oder Massnahmen gleicher Wirkung eingeführt.
-Art. 10
+<sup>1.</sup> Mit Inkrafttreten dieses Abkommens werden die mengenmässigen Einfuhrbeschränkungen sowie jegliche Massnahmen gleicher Wirkung im Handel zwischen Ägypten und den EFTA-Staaten beseitigt.
 
-Ausfuhrzölle und mengenmässige Ausfuhrbeschränkungen
+<sup>2.</sup> Im Handel zwischen Ägypten und den EFTA-Staaten werden keine neuen mengenmässigen Einfuhrbeschränkungen oder Massnahmen gleicher Wirkung eingeführt.
 
-Im Handel zwischen Ägypten und den EFTA-Staaten werden weder Ausfuhrzölle
-oder Abgaben gleicher Wirkung noch mengenmässige Ausfuhrbeschränkungen oder
-Massnahmen gleicher Wirkung angewandt.
-Art. 11
+###### Art. 10 Ausfuhrzölle und mengenmässige Ausfuhrbeschränkungen
 
-Interne Steuern
+Im Handel zwischen Ägypten und den EFTA-Staaten werden weder Ausfuhrzölle oder Abgaben gleicher Wirkung noch mengenmässige Ausfuhrbeschränkungen oder Massnahmen gleicher Wirkung angewandt.
 
-1. Die Parteien verzichten auf Massnahmen oder Praktiken mit internem Steuercharakter, durch welche direkt oder indirekt zwischen den Produkten einer Partei
-und gleichen Produkten mit Ursprung im Hoheitsgebiet einer anderen Partei diskriminiert wird.
-2. Für Erzeugnisse, die in das Gebiet einer der Parteien ausgeführt werden, darf
-keine Erstattung für indirekte interne Steuern gewährt werden, die höher ist als die
-auf diesen Erzeugnissen unmittelbar oder mittelbar erhobenen Steuern.
+###### Art. 11 Interne Steuern
 
-4
+<sup>1.</sup> Die Parteien verzichten auf Massnahmen oder Praktiken mit internem Steuercharakter, durch welche direkt oder indirekt zwischen den Produkten einer Partei und gleichen Produkten mit Ursprung im Hoheitsgebiet einer anderen Partei diskriminiert wird.
 
-Freihandelsabkommen zwischen den EFTA-Staaten und Ägypten
+<sup>2.</sup> Für Erzeugnisse, die in das Gebiet einer der Parteien ausgeführt werden, darf keine Erstattung für indirekte interne Steuern gewährt werden, die höher ist als die auf diesen Erzeugnissen unmittelbar oder mittelbar erhobenen Steuern.
 
-Art. 12
+###### Art. 12 Zahlungen und Überweisungen
 
-0.632.313.211
+<sup>1.</sup> Die mit dem Warenverkehr zwischen Ägypten und einem EFTA-Staat verbundenen Zahlungen und die Überweisung dieser Beträge in das Gebiet jener Vertragspartei, in welcher der Gläubiger seinen Wohnsitz hat, sind keinen Beschränkungen unterworfen.
 
-Zahlungen und Überweisungen
+<sup>2.</sup> Die Vertragsparteien verwenden keine Devisenbeschränkungen oder administrativen Einschränkungen betreffend die Gewährung, Rückzahlung oder Annahme von kurz- und mittelfristigen Krediten in Verbindung mit Handelsgeschäften, an welchen ein Gebietsansässiger beteiligt ist.
 
-1. Die mit dem Warenverkehr zwischen Ägypten und einem EFTA-Staat verbundenen Zahlungen und die Überweisung dieser Beträge in das Gebiet jener Vertragspartei, in welcher der Gläubiger seinen Wohnsitz hat, sind keinen Beschränkungen
-unterworfen.
-2. Die Vertragsparteien verwenden keine Devisenbeschränkungen oder administrativen Einschränkungen betreffend die Gewährung, Rückzahlung oder Annahme von
-kurz- und mittelfristigen Krediten in Verbindung mit Handelsgeschäften, an welchen
-ein Gebietsansässiger beteiligt ist.
-Art. 13
+###### Art. 13 Technische Vorschriften
 
-Technische Vorschriften
+<sup>1.</sup> Die Rechte und Pflichten der Vertragsparteien in Bezug auf technische Vorschriften, Normen und Konformitätsbewertung richten sich nach dem WTO-Übereinkommen über die technischen Handelshemmnisse[^8] (im Folgenden «WTO-TBT-Übereinkommen» genannt).
 
-1. Die Rechte und Pflichten der Vertragsparteien in Bezug auf technische Vorschriften, Normen und Konformitätsbewertung richten sich nach dem WTO-Übereinkommen über die technischen Handelshemmnisse8 (im Folgenden «WTO-TBTÜbereinkommen» genannt).
-2. Die Parteien verstärken ihre Zusammenarbeit in den Bereichen der technischen
-Vorschriften, der Normen und der Konformitätsbewertung mit dem Ziel, das gegenseitige Verständnis der jeweiligen Systeme zu vertiefen und den Zugang zu ihren
-jeweiligen Märkten zu erleichtern und somit eine Grundlage für mögliche Abkommen über die gegenseitige Anerkennung vorzubereiten.
-3. Unbeschadet von Absatz 1 stimmen die Parteien überein, im Rahmen des Gemischten Ausschusses Konsultationen durchzuführen, wenn Ägypten oder ein
-EFTA-Staat der Meinung sind, ein oder mehrere EFTA-Staaten oder Ägypten hätten
-Massnahmen ergriffen, die ein Handelshemmnis bilden oder zu bilden drohen, um in
-Übereinstimmung mit dem WTO-TBT-Übereinkommen eine angemessene Lösung
-zu finden.
-Art. 14
+<sup>2.</sup> Die Parteien verstärken ihre Zusammenarbeit in den Bereichen der technischen Vorschriften, der Normen und der Konformitätsbewertung mit dem Ziel, das gegenseitige Verständnis der jeweiligen Systeme zu vertiefen und den Zugang zu ihren jeweiligen Märkten zu erleichtern und somit eine Grundlage für mögliche Abkommen über die gegenseitige Anerkennung vorzubereiten.
 
-Gesundheitspolizeiliche und pflanzenschutzrechtliche Massnahmen
+<sup>3.</sup> Unbeschadet von Absatz 1 stimmen die Parteien überein, im Rahmen des Gemischten Ausschusses Konsultationen durchzuführen, wenn Ägypten oder ein EFTA-Staat der Meinung sind, ein oder mehrere EFTA-Staaten oder Ägypten hätten Massnahmen ergriffen, die ein Handelshemmnis bilden oder zu bilden drohen, um in Übereinstimmung mit dem WTO-TBT-Übereinkommen eine angemessene Lösung zu finden.
 
-1. In den Bereichen des Pflanzen- und Gesundheitsschutzes wenden die Parteien
-ihre Vorschriften in nicht diskriminierender Weise an und treffen keine neuen Massnahmen, die eine unangemessene Beeinträchtigung des Handels zur Folge haben.
-2. Die Anwendung der in Absatz 1 genannten Grundsätze erfolgt in Übereinstimmung mit dem WTO-Übereinkommen über die Anwendung gesundheitspolizeilicher
-und pflanzenschutzrechtlicher Massnahmen9, welches hiermit zum Bestandteil
-dieses Abkommens erklärt wird.
-Art. 15
+###### Art. 14 Gesundheitspolizeiliche und pflanzenschutzrechtliche Massnahmen
 
-Staatliche Handelsunternehmen
+<sup>1.</sup> In den Bereichen des Pflanzen- und Gesundheitsschutzes wenden die Parteien ihre Vorschriften in nicht diskriminierender Weise an und treffen keine neuen Massnahmen, die eine unangemessene Beeinträchtigung des Handels zur Folge haben.
 
-Die Rechte und Pflichten der Parteien in Bezug auf die staatlichen Handelsunternehmen richten sich nach Artikel XVII des GATT 1994 sowie nach der Verein-
+<sup>2.</sup> Die Anwendung der in Absatz 1 genannten Grundsätze erfolgt in Übereinstimmung mit dem WTO-Übereinkommen über die Anwendung gesundheitspolizeilicher und pflanzenschutzrechtlicher Massnahmen[^9], welches hiermit zum Bestandteil dieses Abkommens erklärt wird.
 
-8
-9
+###### Art. 15 Staatliche Handelsunternehmen
 
-SR 0.632.20 Anhang 1A.6
-SR 0.632.20 Anhang 1A.4
+Die Rechte und Pflichten der Parteien in Bezug auf die staatlichen Handelsunternehmen richten sich nach Artikel XVII des GATT 1994 sowie nach der Vereinbarung über die Auslegung von Artikel XVII des GATT 1994, die hiermit zum Bestandteil dieses Abkommens erklärt werden.
 
-5
+###### Art. 16 Subventionen und Ausgleichsmassnahmen
 
-0.632.313.211
+<sup>1.</sup> Die Rechte und Pflichten der Parteien in Bezug auf Subventionen und Ausgleichsmassnahmen richten sich nach den Artikeln VI und XVI des GATT 1994, dem WTO-Übereinkommen über Subventionen und Ausgleichsmassnahmen[^10] sowie dem WTO-Übereinkommen über die Landwirtschaft[^11].
 
-Zollbehandlung EFTA
+<sup>2.</sup> Ist eine Partei der Auffassung, dass sich gewährte Subventionen auf den Handel mit einer anderen Partei auswirken, so kann die betroffene Partei in Übereinstimmung mit den oben genannten Übereinkommen und mit den relevanten internen Gesetzen und Umsetzungsbestimmungen angemessene Massnahmen ergreifen.
 
-barung über die Auslegung von Artikel XVII des GATT 1994, die hiermit zum
-Bestandteil dieses Abkommens erklärt werden.
-Art. 16
+###### Art. 17 Antidumping
 
-Subventionen und Ausgleichsmassnahmen
+<sup>1.</sup> Die Rechte und Pflichten der Parteien bezüglich der Anwendung von Antidumpingmassnahmen werden durch Artikel VI des GATT 1994 und durch das Abkommen über die Durchführung von Artikel VI des GATT 1994[^12] geregelt.
 
-1. Die Rechte und Pflichten der Parteien in Bezug auf Subventionen und Ausgleichsmassnahmen richten sich nach den Artikeln VI und XVI des GATT 1994,
-dem WTO-Übereinkommen über Subventionen und Ausgleichsmassnahmen10 sowie
-dem WTO-Übereinkommen über die Landwirtschaft11.
-2. Ist eine Partei der Auffassung, dass sich gewährte Subventionen auf den Handel
-mit einer anderen Partei auswirken, so kann die betroffene Partei in Übereinstimmung mit den oben genannten Übereinkommen und mit den relevanten internen
-Gesetzen und Umsetzungsbestimmungen angemessene Massnahmen ergreifen.
-Art. 17
+<sup>2.</sup> Stellt eine Partei im Warenverkehr mit einer anderen Partei Dumping-Praktiken fest, kann die betroffene Partei in Übereinstimmung mit den oben genannten Übereinkommen und mit den relevanten internen Umsetzungsbestimmungen angemessene Massnahmen ergreifen.
 
-Antidumping
+###### Art. 18 Schutzmassnahmen
 
-1. Die Rechte und Pflichten der Parteien bezüglich der Anwendung von Antidumpingmassnahmen werden durch Artikel VI des GATT 1994 und durch das Abkommen über die Durchführung von Artikel VI des GATT 199412 geregelt.
-2. Stellt eine Partei im Warenverkehr mit einer anderen Partei Dumping-Praktiken
-fest, kann die betroffene Partei in Übereinstimmung mit den oben genannten Übereinkommen und mit den relevanten internen Umsetzungsbestimmungen angemessene Massnahmen ergreifen.
-Art. 18
+1. Die Bestimmungen des Artikels XIX des GATT 1994 und des WTO-Übereinkommens über Schutzmassnahmen[^13] sind zwischen den Parteien anwendbar.
 
-Schutzmassnahmen
+2. Bevor Schutzmassnahmen gemäss den Bestimmungen des Artikels XIX des GATT 1994 und des WTO-Übereinkommens über Schutzmassnahmen angewendet werden, lässt die Partei, die Schutzmassnahmen zu ergreifen beabsichtigt, dem Gemischten Ausschuss alle relevanten Informationen zukommen, die für eine eingehende Prüfung im Hinblick auf eine für die Parteien akzeptable Lösung notwendig sind. Um eine solche Lösung zu finden, halten die Parteien unverzüglich Konsultationen im Gemischten Ausschuss ab. Gelangen die Parteien, als Ergebnis dieser Konsultationen, innerhalb von 30 Tagen nach deren Beginn zu keiner Einigung zur Vermeidung der Anwendung von Schutzmassnahmen, so kann die Partei, die Schutzmassnahmen zu ergreifen beabsichtigt, solche in Übereinstimmung mit Artikel XIX des GATT 1994 und dem WTO-Übereinkommen über Schutzmassnahmen erlassen.
 
-1. Die Bestimmungen des Artikels XIX des GATT 1994 und des WTOÜbereinkommens über Schutzmassnahmen13 sind zwischen den Parteien anwendbar.
-2. Bevor Schutzmassnahmen gemäss den Bestimmungen des Artikels XIX des
-GATT 1994 und des WTO-Übereinkommens über Schutzmassnahmen angewendet
-werden, lässt die Partei, die Schutzmassnahmen zu ergreifen beabsichtigt, dem
-Gemischten Ausschuss alle relevanten Informationen zukommen, die für eine eingehende Prüfung im Hinblick auf eine für die Parteien akzeptable Lösung notwendig
-sind. Um eine solche Lösung zu finden, halten die Parteien unverzüglich Konsultationen im Gemischten Ausschuss ab. Gelangen die Parteien, als Ergebnis dieser
-Konsultationen, innerhalb von 30 Tagen nach deren Beginn zu keiner Einigung zur
-Vermeidung der Anwendung von Schutzmassnahmen, so kann die Partei, die
-Schutzmassnahmen zu ergreifen beabsichtigt, solche in Übereinstimmung mit Artikel XIX des GATT 1994 und dem WTO-Übereinkommen über Schutzmassnahmen
-erlassen.
+3. Bei der Wahl der Schutzmassnahmen nach diesem Artikel ist jenen Massnahmen Vorrang einzuräumen, die das Erreichen der Ziele dieses Abkommens am wenigsten behindern.
 
-10
-11
-12
-13
+4. Schutzmassnahmen sind unverzüglich dem Gemischten Ausschuss zu notifizieren und sind Gegenstand regelmässiger Konsultationen im Ausschuss, insbesondere im Hinblick auf ihre Aufhebung, sobald es die Umstände zulassen.
 
-6
+###### Art. 19 Strukturelle Anpassungen
 
-SR 0.632.20 Anhang 1A.13
-SR 0.632.20 Anhang 1A.3
-SR 0.632.20 Anhang 1A.8
-SR 0.632.20 Anhang 1A.14
+<sup>1.</sup> In Abweichung von Artikel 6 Absatz 2 kann Ägypten befristete Ausnahmemassnahmen in Form einer Erhöhung oder Wiedereinführung von Zöllen ergreifen.
 
-Freihandelsabkommen zwischen den EFTA-Staaten und Ägypten
+<sup>2.</sup> Diese Massnahmen können nur neue und in Entstehung begriffene Industrien oder Wirtschaftszweige betreffen, in denen Restrukturierungen vorgenommen werden oder die mit ernsthaften Schwierigkeiten kämpfen, insbesondere, wenn diese zu erheblichen sozialen Problemen führen.
 
-0.632.313.211
+<sup>3.</sup> Die von Ägypten auf Ursprungserzeugnisse aus den EFTA-Staaten angewendeten Zollansätze, die durch solche Ausnahmemassnahmen eingeführt werden, dürfen 25 % *ad valorem* nicht übersteigen und müssen eine Präferenzmarge für Ursprungserzeugnisse aus den EFTA-Staaten beibehalten. Der Gesamtwert der eingeführten Waren, die diesen Massnahmen unterliegen, darf nicht mehr als 20 % des Gesamtwerts der Industrieprodukten aus den EFTA-Staaten betragen, die innerhalb des letzten Jahres, für das statistische Angaben vorliegen, eingeführt wurden.
 
-3. Bei der Wahl der Schutzmassnahmen nach diesem Artikel ist jenen Massnahmen
-Vorrang einzuräumen, die das Erreichen der Ziele dieses Abkommens am wenigsten
-behindern.
-4. Schutzmassnahmen sind unverzüglich dem Gemischten Ausschuss zu notifizieren und sind Gegenstand regelmässiger Konsultationen im Ausschuss, insbesondere
-im Hinblick auf ihre Aufhebung, sobald es die Umstände zulassen.
-Art. 19
+<sup>4.</sup> Diese Massnahmen dürfen höchstens während fünf Jahren angewandt werden, ausser der Gemischte Ausschuss genehmigt eine Verlängerung. Sie können höchstens bis zum Ablauf der maximalen Übergangszeit aufrechterhalten werden.
 
-Strukturelle Anpassungen
+<sup>5.</sup> Es kann keine derartigen Massnahmen für eine bestimmte Ware ergriffen werden, für die seit der Beseitigung sämtlicher Zölle und mengenmässigen Beschränkungen oder anderer Abgaben und Massnahmen gleicher Wirkung mehr als drei Jahre vergangen sind.
 
-1. In Abweichung von Artikel 6 Absatz 2 kann Ägypten befristete Ausnahmemassnahmen in Form einer Erhöhung oder Wiedereinführung von Zöllen ergreifen.
-2. Diese Massnahmen können nur neue und in Entstehung begriffene Industrien
-oder Wirtschaftszweige betreffen, in denen Restrukturierungen vorgenommen
-werden oder die mit ernsthaften Schwierigkeiten kämpfen, insbesondere, wenn diese
-zu erheblichen sozialen Problemen führen.
-3. Die von Ägypten auf Ursprungserzeugnisse aus den EFTA-Staaten angewendeten
-Zollansätze, die durch solche Ausnahmemassnahmen eingeführt werden, dürfen
-25 % ad valorem nicht übersteigen und müssen eine Präferenzmarge für Ursprungserzeugnisse aus den EFTA-Staaten beibehalten. Der Gesamtwert der eingeführten
-Waren, die diesen Massnahmen unterliegen, darf nicht mehr als 20 % des Gesamtwerts der Industrieprodukten aus den EFTA-Staaten betragen, die innerhalb des
-letzten Jahres, für das statistische Angaben vorliegen, eingeführt wurden.
-4. Diese Massnahmen dürfen höchstens während fünf Jahren angewandt werden,
-ausser der Gemischte Ausschuss genehmigt eine Verlängerung. Sie können höchstens bis zum Ablauf der maximalen Übergangszeit aufrechterhalten werden.
-5. Es kann keine derartigen Massnahmen für eine bestimmte Ware ergriffen werden, für die seit der Beseitigung sämtlicher Zölle und mengenmässigen Beschränkungen oder anderer Abgaben und Massnahmen gleicher Wirkung mehr als drei
-Jahre vergangen sind.
-6. Ägypten unterrichtet den Gemischten Ausschuss über jegliche Ausnahmemassnahmen, die es zu ergreifen beabsichtigt, und vor deren Umsetzung werden auf
-Gesuch eines EFTA-Staates Konsultationen über solche Massnahmen und die betroffenen Wirtschaftszweige abgehalten. Bei der Einführung solcher Massnahmen
-unterbreitet Ägypten dem Gemischten Ausschuss einen Zeitplan für die Aufhebung
-der gestützt auf diesen Artikel eingeführten oder erhöhten Zölle. Dieser Zeitplan
-gewährleistet einen schrittweisen Abbau dieser Zölle in gleichen jährlichen Raten,
-der nicht später als zwei Jahre nach der Einführung der Massnahmen beginnt. Der
-Gemischte Ausschuss kann einen anderen Zeitplan festlegen.
-7. Um Problemen beim Aufbau neuer Wirtschaftszweige Rechnung zu tragen, kann
-der Gemischte Ausschuss, in Abweichung von den Vorschriften in Absatz 4, Ägypten ausnahmsweise gestatten, die bereits getroffenen Massnahmen nach Absatz 1 für
-einen Zeitraum von maximal vier Jahren über die zwölfjährigen Übergangszeit
-hinaus aufrecht zu erhalten.
+<sup>6.</sup> Ägypten unterrichtet den Gemischten Ausschuss über jegliche Ausnahmemassnahmen, die es zu ergreifen beabsichtigt, und vor deren Umsetzung werden auf Gesuch eines EFTA-Staates Konsultationen über solche Massnahmen und die betroffenen Wirtschaftszweige abgehalten. Bei der Einführung solcher Massnahmen unterbreitet Ägypten dem Gemischten Ausschuss einen Zeitplan für die Aufhebung der gestützt auf diesen Artikel eingeführten oder erhöhten Zölle. Dieser Zeitplan gewährleistet einen schrittweisen Abbau dieser Zölle in gleichen jährlichen Raten, der nicht später als zwei Jahre nach der Einführung der Massnahmen beginnt. Der Gemischte Ausschuss kann einen anderen Zeitplan festlegen.
 
-7
+<sup>7.</sup> Um Problemen beim Aufbau neuer Wirtschaftszweige Rechnung zu tragen, kann der Gemischte Ausschuss, in Abweichung von den Vorschriften in Absatz 4, Ägypten ausnahmsweise gestatten, die bereits getroffenen Massnahmen nach Absatz 1 für einen Zeitraum von maximal vier Jahren über die zwölfjährigen Übergangszeit hinaus aufrecht zu erhalten.
 
-0.632.313.211
-Art. 20
+###### Art. 20 Wiederausfuhr und ernster Versorgungsengpass
 
-Zollbehandlung EFTA
+<sup>1.</sup> Wenn auf Grund der Anwendung von Artikel 10:
 
-Wiederausfuhr und ernster Versorgungsengpass
+(a) eine Wiederausfuhr in ein Drittland erfolgt, dem gegenüber die ausführende Partei für das jeweilige Erzeugnis mengenmässige Ausfuhrbeschränkungen, Ausfuhrzölle oder Massnahmen und Abgaben gleicher Wirkung aufrechterhält; oder
 
-1. Wenn auf Grund der Anwendung von Artikel 10:
-(a) eine Wiederausfuhr in ein Drittland erfolgt, dem gegenüber die ausführende
-Partei für das jeweilige Erzeugnis mengenmässige Ausfuhrbeschränkungen,
-Ausfuhrzölle oder Massnahmen und Abgaben gleicher Wirkung aufrechterhält; oder
 (b im Zusammenhang mit einem für die ausführende Partei wichtigen Erzeugnis ein ernster Versorgungsengpass entsteht oder zu entstehen droht;
+
 und wenn der ausführenden Partei in den vorgenannten Situationen ernste Schwierigkeiten entstehen oder zu entstehen drohen, kann diese Partei geeignete Massnahmen gemäss Absatz 2 ergreifen.
-2. Die aus den in Absatz 1 erwähnten Situationen entstehenden Schwierigkeiten
-sind dem Gemischten Ausschuss zur Prüfung zu unterbreiten. Der Ausschuss kann
-jegliche zur Beendigung der Schwierigkeiten notwendigen Entscheidungen treffen.
-Trifft der Gemischte Ausschuss innerhalb von 30 Tagen nach dem ihm die Angelegenheit vorgelegt worden ist keinen Entscheid, kann die betroffene Partei geeignete
-Massnahmen im Hinblick auf die Ausfuhr des betroffenen Produktes treffen. Die
-Massnahmen erfolgen nicht diskriminierend und werden aufgehoben, sobald die
-Lage ihre Aufrechterhaltung nicht mehr rechtfertigt.
-3. Bei der Auswahl von Massnahmen ist denjenigen Vorrang einzuräumen, welche
-das Funktionieren dieses Abkommens am wenigsten beeinträchtigen.
-4. Die getroffenen Massnahmen sind Gegenstand regelmässiger Konsultationen im
-Gemischten Ausschuss, im Hinblick auf ihre Aufhebung, sobald es die Umstände
-zulassen.
-Art. 21
 
-Allgemeine Ausnahmen
+<sup>2.</sup> Die aus den in Absatz 1 erwähnten Situationen entstehenden Schwierigkeiten sind dem Gemischten Ausschuss zur Prüfung zu unterbreiten. Der Ausschuss kann jegliche zur Beendigung der Schwierigkeiten notwendigen Entscheidungen treffen. Trifft der Gemischte Ausschuss innerhalb von 30 Tagen nach dem ihm die Angelegenheit vorgelegt worden ist keinen Entscheid, kann die betroffene Partei geeignete Massnahmen im Hinblick auf die Ausfuhr des betroffenen Produktes treffen. Die Massnahmen erfolgen nicht diskriminierend und werden aufgehoben, sobald die Lage ihre Aufrechterhaltung nicht mehr rechtfertigt.
 
-Dieses Abkommen steht Verboten oder Beschränkungen der Einfuhr, Ausfuhr oder
-Durchfuhr von Waren nicht entgegen, welche aus Gründen der öffentlichen Sittlichkeit, der öffentlichen Ordnung oder Sicherheit, zum Schutz der Gesundheit und des
-Lebens von Menschen, Tieren oder Pflanzen, zum Schutz des nationalen Kulturgutes von künstlerischem, geschichtlichem oder archäologischem Wert oder zum
-Schutz des geistigen Eigentums gerechtfertigt sind. Ebenso wenig steht es Regelungen betreffend Gold und Silber oder Massnahmen zur Bewahrung nicht erneuerbarer natürlicher Ressourcen entgegen. Diese Verbote oder Beschränkungen dürfen
-jedoch weder ein Mittel zur willkürlichen Diskriminierung noch eine verschleierte
-Beschränkung des Handels zwischen den Parteien darstellen.
-Art. 22
+<sup>3.</sup> Bei der Auswahl von Massnahmen ist denjenigen Vorrang einzuräumen, welche das Funktionieren dieses Abkommens am wenigsten beeinträchtigen.
 
-Ausnahmen aus Gründen der Sicherheit
+<sup>4.</sup> Die getroffenen Massnahmen sind Gegenstand regelmässiger Konsultationen im Gemischten Ausschuss, im Hinblick auf ihre Aufhebung, sobald es die Umstände zulassen.
 
-Keine Bestimmung dieses Abkommens hindert eine Partei daran, Massnahmen zu
-treffen, die:
-(a) sie als erforderlich erachtet, um Auskünfte zu verweigern, deren Preisgabe
-ihren wesentlichen Sicherheitsinteressen zuwiderläuft;
+###### Art. 21 Allgemeine Ausnahmen
 
-8
+Dieses Abkommen steht Verboten oder Beschränkungen der Einfuhr, Ausfuhr oder Durchfuhr von Waren nicht entgegen, welche aus Gründen der öffentlichen Sittlichkeit, der öffentlichen Ordnung oder Sicherheit, zum Schutz der Gesundheit und des Lebens von Menschen, Tieren oder Pflanzen, zum Schutz des nationalen Kulturgutes von künstlerischem, geschichtlichem oder archäologischem Wert oder zum Schutz des geistigen Eigentums gerechtfertigt sind. Ebenso wenig steht es Regelungen betreffend Gold und Silber oder Massnahmen zur Bewahrung nicht erneuerbarer natürlicher Ressourcen entgegen. Diese Verbote oder Beschränkungen dürfen jedoch weder ein Mittel zur willkürlichen Diskriminierung noch eine verschleierte Beschränkung des Handels zwischen den Parteien darstellen.
 
-Freihandelsabkommen zwischen den EFTA-Staaten und Ägypten
+###### Art. 22 Ausnahmen aus Gründen der Sicherheit
 
-0.632.313.211
+Keine Bestimmung dieses Abkommens hindert eine Partei daran, Massnahmen zu treffen, die:
 
-(b) im Zusammenhang mit der Herstellung von oder dem Handel mit Waffen,
-Munition und Kriegsmaterial stehen, oder mit Forschung, Entwicklungen
-oder Produktionen, die für Verteidigungszwecke notwendig sind, sofern derartige Massnahmen die Wettbewerbsbedingungen für nicht für spezifisch
-militärische Zwecke bestimmte Erzeugnisse nicht verfälschen; oder
-(c) sie für ihre eigene Sicherheit im Fall ernsthafter interner Unruhen, welche
-die Aufrechterhaltung von Recht und Ordnung gefährden, in Kriegszeiten
-oder in Zeiten internationaler Spannungen die eine Kriegsgefahr darstellen,
-oder zur Erfüllung von Verpflichtungen für den Erhalt des Friedens oder der
-internationalen Sicherheit als notwendig erachtet.
+- (a) sie als erforderlich erachtet, um Auskünfte zu verweigern, deren Preisgabe ihren wesentlichen Sicherheitsinteressen zuwiderläuft;
+- (b) im Zusammenhang mit der Herstellung von oder dem Handel mit Waffen, Munition und Kriegsmaterial stehen, oder mit Forschung, Entwicklungen oder Produktionen, die für Verteidigungszwecke notwendig sind, sofern derartige Massnahmen die Wettbewerbsbedingungen für nicht für spezifisch militärische Zwecke bestimmte Erzeugnisse nicht verfälschen; oder
+- (c) sie für ihre eigene Sicherheit im Fall ernsthafter interner Unruhen, welche die Aufrechterhaltung von Recht und Ordnung gefährden, in Kriegszeiten oder in Zeiten internationaler Spannungen die eine Kriegsgefahr darstellen, oder zur Erfüllung von Verpflichtungen für den Erhalt des Friedens oder der internationalen Sicherheit als notwendig erachtet.
 
-III Schutz des geistigen Eigentums
-Art. 23
+III
 
 Schutz des geistigen Eigentums
 
-1. Die Parteien gewähren und garantieren einen angemessenen, wirksamen und
-nicht diskriminierenden Schutz der Rechte an geistigem Eigentum und treffen in
-Übereinstimmung mit den Vorschriften dieses Artikels, des Anhangs V dieses
-Abkommens und des WTO-Abkommens über handelsbezogene Aspekte der Rechte
-an geistigem Eigentum14 (im Folgenden «TRIPS-Abkommen» genannt) Massnahmen zum Schutz solcher Rechte vor Verletzung, Fälschung und Nachahmung.
-2. Die Parteien gewähren den Staatsangehörigen der anderen Parteien eine Behandlung, die nicht ungünstiger ist als diejenige, die sie ihren eigenen Staatsangehörigen
-gewähren. Ausnahmen von dieser Verpflichtung müssen in Übereinstimmung stehen
-mit den materiellen Bestimmungen von Artikel 3 des TRIPS-Abkommens.
-3. Die Parteien gewähren den Staatsangehörigen der anderen Parteien eine Behandlung, die nicht ungünstiger ist als diejenige, die sie den Angehörigen eines jeden
-anderen Staates gewähren. Ausnahmen von dieser Verpflichtung müssen in Übereinstimmung mit den materiellen Bestimmungen des TRIPS-Abkommens, insbesondere mit dessen Artikeln 4 und 5 stehen.
-4. Die Parteien werden diesen Artikel sowie Anhang V dieses Abkommens im
-Hinblick auf ihre effektive Umsetzung und ihre zukünftige Entwicklung regelmässig
-überprüfen. Falls Probleme im Bereich der Rechte an geistigem Eigentum auftreten
-sollten, welche die Handelsbedingungen beeinträchtigen, werden dringende Konsultationen abgehalten, um eine für alle Parteien befriedigende Lösung zu finden.
-5. Um die Umsetzung dieses Artikels und des Anhangs V zu diesem Abkommen zu
-erleichtern, gewähren die EFTA-Staaten Ägypten technische und finanzielle Unterstützung in Übereinstimmung mit Kapitel VII.
+###### Art. 23 Schutz des geistigen Eigentums
 
-14
+<sup>1.</sup> Die Parteien gewähren und garantieren einen angemessenen, wirksamen und nicht diskriminierenden Schutz der Rechte an geistigem Eigentum und treffen in Übereinstimmung mit den Vorschriften dieses Artikels, des Anhangs V dieses Abkommens und des WTO-Abkommens über handelsbezogene Aspekte der Rechte an geistigem Eigentum[^14] (im Folgenden «TRIPS-Abkommen» genannt) Massnahmen zum Schutz solcher Rechte vor Verletzung, Fälschung und Nachahmung.
 
-SR 0.632.20 Anhang 1C
+<sup>2.</sup> Die Parteien gewähren den Staatsangehörigen der anderen Parteien eine Behandlung, die nicht ungünstiger ist als diejenige, die sie ihren eigenen Staatsangehörigen gewähren. Ausnahmen von dieser Verpflichtung müssen in Übereinstimmung stehen mit den materiellen Bestimmungen von Artikel 3 des TRIPS-Abkommens.
 
-9
+<sup>3.</sup> Die Parteien gewähren den Staatsangehörigen der anderen Parteien eine Behandlung, die nicht ungünstiger ist als diejenige, die sie den Angehörigen eines jeden anderen Staates gewähren. Ausnahmen von dieser Verpflichtung müssen in Übereinstimmung mit den materiellen Bestimmungen des TRIPS-Abkommens, insbesondere mit dessen Artikeln 4 und 5 stehen.
 
-0.632.313.211
+<sup>4.</sup> Die Parteien werden diesen Artikel sowie Anhang V dieses Abkommens im Hinblick auf ihre effektive Umsetzung und ihre zukünftige Entwicklung regelmässig überprüfen. Falls Probleme im Bereich der Rechte an geistigem Eigentum auftreten sollten, welche die Handelsbedingungen beeinträchtigen, werden dringende Konsultationen abgehalten, um eine für alle Parteien befriedigende Lösung zu finden.
 
-Zollbehandlung EFTA
+<sup>5.</sup> Um die Umsetzung dieses Artikels und des Anhangs V zu diesem Abkommen zu erleichtern, gewähren die EFTA-Staaten Ägypten technische und finanzielle Unterstützung in Übereinstimmung mit Kapitel VII.
 
-IV Investitionen und Dienstleistungen
-Art. 24
+IV
 
-Investitionsbedingungen
+Investitionen und Dienstleistungen
 
-1. Die Parteien schaffen beständige, günstige und transparente Bedingungen für
-Investoren der anderen Parteien, die in ihrem jeweiligen Hoheitsgebiet Investitionen
-tätigen oder zu tätigen beabsichtigen.
-2. In Übereinstimmung mit dem Völkerrecht wird den Investitionen von Investoren
-einer Partei im Hoheitsgebiet der anderen Partei jederzeit eine gerechte und billige
-Behandlung sowie Schutz und Sicherheit gewährt.
-3. Die Parteien erwägen die Ausweitung des Geltungsbereichs dieses Abkommens
-auf das Niederlassungsrecht von Unternehmen einer Partei im Hoheitsgebiet der
-anderen Partei. Der Gemischte Ausschuss gibt Empfehlungen zum Erreichen dieses
-Ziels ab.
-Art. 25
+###### Art. 24 Investitionsbedingungen
 
-Investitionsförderung
+<sup>1.</sup> Die Parteien schaffen beständige, günstige und transparente Bedingungen für Investoren der anderen Parteien, die in ihrem jeweiligen Hoheitsgebiet Investitionen tätigen oder zu tätigen beabsichtigen.
 
-1. Die Parteien anerkennen die Wichtigkeit der Förderung von grenzüberschreitenden Investitionen und Technologieflüssen als ein Mittel, um Wirtschaftswachstum
-und Entwicklung zu erreichen. In dieser Hinsicht kann die Zusammenarbeit Folgendes beinhalten:
+<sup>2.</sup> In Übereinstimmung mit dem Völkerrecht wird den Investitionen von Investoren einer Partei im Hoheitsgebiet der anderen Partei jederzeit eine gerechte und billige Behandlung sowie Schutz und Sicherheit gewährt.
+
+<sup>3.</sup> Die Parteien erwägen die Ausweitung des Geltungsbereichs dieses Abkommens auf das Niederlassungsrecht von Unternehmen einer Partei im Hoheitsgebiet der anderen Partei. Der Gemischte Ausschuss gibt Empfehlungen zum Erreichen dieses Ziels ab.
+
+###### Art. 25 Investitionsförderung
+
+<sup>1.</sup> Die Parteien anerkennen die Wichtigkeit der Förderung von grenzüberschreitenden Investitionen und Technologieflüssen als ein Mittel, um Wirtschaftswachstum und Entwicklung zu erreichen. In dieser Hinsicht kann die Zusammenarbeit Folgendes beinhalten:
+
 (a) angemessene Massnahmen für die Identifizierung von Investitionsmöglichkeiten sowie Informationskanäle bezüglich investitionsrelevanter Regelungen;
+
 (b) die Bereitstellung von Informationen über Massnahmen der Parteien bezüglich der Förderung von Auslandinvestitionen (technische Unterstützung, finanzieller Beistand, Investitionsversicherung usw.);
-(c) die Förderung eines rechtlichen Umfelds, das vermehrten Investitionsflüssen
-förderlich ist, einschliesslich des Abschlusses bilateraler Abkommen; und
+
+(c) die Förderung eines rechtlichen Umfelds, das vermehrten Investitionsflüssen förderlich ist, einschliesslich des Abschlusses bilateraler Abkommen; und
+
 (d) die Entwicklung von Mechanismen für gemeinsame Investitionen, insbesondere im Bereich kleiner und mittlerer Unternehmen.
-2. Die Parteien anerkennen, dass es unangebracht ist, Investitionen durch eine
-Lockerung von Gesundheits-, Sicherheits- oder Umweltstandards zu fördern.
-Art. 26
 
-Dienstleistungshandel
+<sup>2.</sup> Die Parteien anerkennen, dass es unangebracht ist, Investitionen durch eine Lockerung von Gesundheits-, Sicherheits- oder Umweltstandards zu fördern.
 
-1. Die Parteien bekräftigen ihre jeweiligen Verpflichtungen im Rahmen des Allgemeinen Übereinkommens über den Handel mit Dienstleistungen15 (im Folgenden
-«GATS» genannt) und insbesondere die Verpflichtung, einander im Handel in den
-von diesen Verpflichtungen abgedeckten Dienstleistungssektoren die Meistbegünstigung zu gewähren.
+###### Art. 26 Dienstleistungshandel
 
-15
+<sup>1.</sup> Die Parteien bekräftigen ihre jeweiligen Verpflichtungen im Rahmen des Allgemeinen Übereinkommens über den Handel mit Dienstleistungen[^15] (im Folgenden «GATS» genannt) und insbesondere die Verpflichtung, einander im Handel in den von diesen Verpflichtungen abgedeckten Dienstleistungssektoren die Meistbegünstigung zu gewähren.
 
-10
+<sup>2.</sup> In Übereinstimmung mit dem GATS gilt diese Behandlung nicht für:
 
-SR 0.632.20 Anhang 1B
+(a) Vorteile, die von einer Partei im Rahmen der Bestimmungen einer Übereinkunft gemäss Artikel V des GATS oder im Rahmen von auf der Grundlage einer solchen Übereinkunft getroffenen Massnahmen gewährt werden;
 
-Freihandelsabkommen zwischen den EFTA-Staaten und Ägypten
+(b) andere Vorteile, die von einer Partei gemäss der von ihr dem GATS angehängten Liste von Ausnahmen von der Meistbegünstigungsklausel gewährt werden.
 
-0.632.313.211
+###### Art. 27 Niederlassungsrecht und Liberalisierung der Dienstleistungen
 
-2. In Übereinstimmung mit dem GATS gilt diese Behandlung nicht für:
-(a) Vorteile, die von einer Partei im Rahmen der Bestimmungen einer Übereinkunft gemäss Artikel V des GATS oder im Rahmen von auf der Grundlage
-einer solchen Übereinkunft getroffenen Massnahmen gewährt werden;
-(b) andere Vorteile, die von einer Partei gemäss der von ihr dem GATS angehängten Liste von Ausnahmen von der Meistbegünstigungsklausel gewährt
-werden.
-Art. 27
+<sup>1.</sup> Die Parteien erwägen die Ausweitung des Geltungsbereichs dieses Abkommens auf das Niederlassungsrecht von Unternehmen einer Partei im Hoheitsgebiet der anderen Partei und die Liberalisierung der Erbringung von Dienstleistungen durch Unternehmen einer Partei für Konsumenten in der anderen Partei.
 
-Niederlassungsrecht und Liberalisierung der Dienstleistungen
+<sup>2.</sup> Der Gemischte Ausschuss wird die notwendigen Empfehlungen zur Umsetzung der in Absatz 1 aufgeführten Ziele abgeben. Bei der Formulierung dieser Empfehlungen wird der Gemischte Ausschuss die Erfahrungen berücksichtigen, welche die Parteien bei der Anwendung der Meistbegünstigung gemacht haben, die sie einander in Übereinstimmung mit ihren jeweiligen Verpflichtungen im Rahmen des GATS und insbesondere mit Artikel V davon gewähren.
 
-1. Die Parteien erwägen die Ausweitung des Geltungsbereichs dieses Abkommens
-auf das Niederlassungsrecht von Unternehmen einer Partei im Hoheitsgebiet der
-anderen Partei und die Liberalisierung der Erbringung von Dienstleistungen durch
-Unternehmen einer Partei für Konsumenten in der anderen Partei.
-2. Der Gemischte Ausschuss wird die notwendigen Empfehlungen zur Umsetzung
-der in Absatz 1 aufgeführten Ziele abgeben. Bei der Formulierung dieser Empfehlungen wird der Gemischte Ausschuss die Erfahrungen berücksichtigen, welche die
-Parteien bei der Anwendung der Meistbegünstigung gemacht haben, die sie einander
-in Übereinstimmung mit ihren jeweiligen Verpflichtungen im Rahmen des GATS
-und insbesondere mit Artikel V davon gewähren.
-3. Das in Absatz 1 dieses Artikels aufgeführte Ziel wird spätestens fünf Jahre nach
-Inkrafttreten dieses Abkommens einer ersten Prüfung durch den Gemischten Ausschuss unterzogen.
+<sup>3.</sup> Das in Absatz 1 dieses Artikels aufgeführte Ziel wird spätestens fünf Jahre nach Inkrafttreten dieses Abkommens einer ersten Prüfung durch den Gemischten Ausschuss unterzogen.
 
-V Zahlungen und Kapitalverkehr
-Art. 28
+# V Zahlungen und Kapitalverkehr
 
-Zahlungen für laufende Transaktionen
+###### Art. 28 Zahlungen für laufende Transaktionen
 
 Vorbehaltlich der Bestimmungen von Artikel 30 lassen die Parteien jegliche Zahlung für laufende Transaktionen in einer frei konvertierbaren Währung zu.
-Art. 29
 
-Kapitalverkehr
+###### Art. 29 Kapitalverkehr
 
-1. Die Parteien sorgen dafür, dass Kapital für Investitionen in gemäss ihrem Recht
-gebildeten Unternehmen, daraus erzielte Erträge sowie Beträge, welche aus der
-Liquidation von Investitionen stammen, frei transferiert werden können.
-2. Die Parteien halten Konsultationen im Hinblick auf die Erleichterung des Kapitalverkehrs zwischen Ägypten und den EFTA-Staaten ab und liberalisieren diesen
-vollständig, sobald die Voraussetzungen dafür erfüllt sind.
-Art. 30
+<sup>1.</sup> Die Parteien sorgen dafür, dass Kapital für Investitionen in gemäss ihrem Recht gebildeten Unternehmen, daraus erzielte Erträge sowie Beträge, welche aus der Liquidation von Investitionen stammen, frei transferiert werden können.
 
-Zahlungsbilanzschwierigkeiten
+<sup>2.</sup> Die Parteien halten Konsultationen im Hinblick auf die Erleichterung des Kapitalverkehrs zwischen Ägypten und den EFTA-Staaten ab und liberalisieren diesen vollständig, sobald die Voraussetzungen dafür erfüllt sind.
 
-Befindet sich ein EFTA-Staat oder Ägypten in ernsthaften Zahlungsbilanzschwierigkeiten, oder drohen dem betreffenden Staat solche Schwierigkeiten, so kann der
-EFTA-Staat oder Ägypten, je nach Fall, in Übereinstimmung mit den Bestimmun11
+###### Art. 30 Zahlungsbilanzschwierigkeiten
 
-0.632.313.211
+Befindet sich ein EFTA-Staat oder Ägypten in ernsthaften Zahlungsbilanzschwierigkeiten, oder drohen dem betreffenden Staat solche Schwierigkeiten, so kann der EFTA-Staat oder Ägypten, je nach Fall, in Übereinstimmung mit den Bestimmungen des GATT 1994 sowie den Artikeln VIII und XIV der Statuten des Internationalen Währungsfonds Beschränkungen für laufende Zahlungen erlassen, sofern solche Massnahmen unbedingt notwendig sind. Der betreffende EFTA-Staat oder Ägypten unterrichtet die anderen Parteien unverzüglich hiervon und unterbreitet ihnen so schnell wie möglich einen Zeitplan für die Beseitigung dieser Massnahmen.
 
-Zollbehandlung EFTA
+# VI Wettbewerb und andere Wirtschaftsfragen
 
-gen des GATT 1994 sowie den Artikeln VIII und XIV der Statuten des Internationalen Währungsfonds Beschränkungen für laufende Zahlungen erlassen, sofern solche
-Massnahmen unbedingt notwendig sind. Der betreffende EFTA-Staat oder Ägypten
-unterrichtet die anderen Parteien unverzüglich hiervon und unterbreitet ihnen so
-schnell wie möglich einen Zeitplan für die Beseitigung dieser Massnahmen.
+###### Art. 31 Wettbewerbsregeln betreffend Unternehmen
 
-VI Wettbewerb und andere Wirtschaftsfragen
-Art. 31
+<sup>1.</sup> Mit dem guten Funktionieren dieses Abkommens sind unvereinbar, soweit sie geeignet sind, den Handel zwischen Ägypten und einem EFTA-Staat zu beeinträchtigen:
 
-Wettbewerbsregeln betreffend Unternehmen
+(a) jegliche Vereinbarungen zwischen Unternehmen, Beschlüsse von Unternehmensvereinigungen und aufeinander abgestimmte Verhaltensweisen zwischen Unternehmen, die eine Verhinderung, Einschränkung oder Verzerrung des Wettbewerbs bezwecken oder bewirken;
 
-1. Mit dem guten Funktionieren dieses Abkommens sind unvereinbar, soweit sie
-geeignet sind, den Handel zwischen Ägypten und einem EFTA-Staat zu beeinträchtigen:
-(a) jegliche Vereinbarungen zwischen Unternehmen, Beschlüsse von Unternehmensvereinigungen und aufeinander abgestimmte Verhaltensweisen zwischen Unternehmen, die eine Verhinderung, Einschränkung oder Verzerrung
-des Wettbewerbs bezwecken oder bewirken;
-(b) der Missbrauch einer beherrschenden Stellung auf dem Hoheitsgebiet der
-Parteien oder auf einem wesentlichen Teil davon durch ein oder mehrere Unternehmen.
-2. Der Gemischte Ausschuss beschliesst innerhalb von fünf Jahren nach Inkrafttreten dieses Abkommens die notwendigen Regeln für die Umsetzung von Absatz 1.
-3. Ist eine Partei, solange die in Absatz 2 erwähnten Regeln noch nicht in Kraft
-sind, der Auffassung, dass eine bestimmte Verhaltensweise eines oder mehrerer
-Unternehmen einer anderen Partei mit den Bestimmungen von Absatz 1 unvereinbar
-ist, und falls diese Verhaltensweise eine gravierende Beeinträchtigung ihrer Interessen oder eine massgebliche Schädigung ihrer inländischen Industrie, inklusive
-Dienstleistungssektor, bewirkt oder zu bewirken droht, kann sie nach Konsultationen
-im Gemischten Ausschuss oder 30 Arbeitstage, nachdem um diese Konsultationen
-nachgesucht wurde, geeignete Massnahmen treffen.
-4. Ungeachtet allfälliger anderslautender in Übereinstimmung mit Absatz 2 verabschiedeter gegenteiliger Bestimmungen werden die Parteien Informationen austauschen, wobei die Beschränkungen durch nationale Geheimhaltungsgesetze, wie
-insbesondere Regeln betreffend des Berufs- und Geschäftsgeheimnisses, zu berücksichtigen sind.
-Art. 32
+(b) der Missbrauch einer beherrschenden Stellung auf dem Hoheitsgebiet der Parteien oder auf einem wesentlichen Teil davon durch ein oder mehrere Unternehmen.
 
-Öffentliche Unternehmen
+<sup>2.</sup> Der Gemischte Ausschuss beschliesst innerhalb von fünf Jahren nach Inkrafttreten dieses Abkommens die notwendigen Regeln für die Umsetzung von Absatz 1.
 
-Bezüglich öffentlicher Unternehmen und Unternehmen mit speziellen oder exklusiven Rechten, stellt der Gemischte Ausschuss sicher, dass vom fünften Jahr nach
-Inkrafttreten dieses Abkommens keine Massnahme eingeführt oder beibehalten
-wird, die den Handel zwischen den Parteien in einer Weise verzerrt, dass die Interessen der Parteien verletzt werden. Diese Bestimmung soll nicht de jure oder de facto
-die Erfüllung der diesen Unternehmen zugewiesenen besonderen Aufgaben vereiteln.
-12
+<sup>3.</sup> Ist eine Partei, solange die in Absatz 2 erwähnten Regeln noch nicht in Kraft sind, der Auffassung, dass eine bestimmte Verhaltensweise eines oder mehrerer Unternehmen einer anderen Partei mit den Bestimmungen von Absatz 1 unvereinbar ist, und falls diese Verhaltensweise eine gravierende Beeinträchtigung ihrer Interessen oder eine massgebliche Schädigung ihrer inländischen Industrie, inklusive Dienstleistungssektor, bewirkt oder zu bewirken droht, kann sie nach Konsultationen im Gemischten Ausschuss oder 30 Arbeitstage, nachdem um diese Konsultationen nachgesucht wurde, geeignete Massnahmen treffen.
 
-Freihandelsabkommen zwischen den EFTA-Staaten und Ägypten
+<sup>4.</sup> Ungeachtet allfälliger anderslautender in Übereinstimmung mit Absatz 2 verabschiedeter gegenteiliger Bestimmungen werden die Parteien Informationen austauschen, wobei die Beschränkungen durch nationale Geheimhaltungsgesetze, wie insbesondere Regeln betreffend des Berufs- und Geschäftsgeheimnisses, zu berücksichtigen sind.
 
-Art. 33
+###### Art. 32 Öffentliche Unternehmen
 
-0.632.313.211
+Bezüglich öffentlicher Unternehmen und Unternehmen mit speziellen oder exklusiven Rechten, stellt der Gemischte Ausschuss sicher, dass vom fünften Jahr nach Inkrafttreten dieses Abkommens keine Massnahme eingeführt oder beibehalten wird, die den Handel zwischen den Parteien in einer Weise verzerrt, dass die Interessen der Parteien verletzt werden. Diese Bestimmung soll nicht *de jure* oder *de facto* die Erfüllung der diesen Unternehmen zugewiesenen besonderen Aufgaben vereiteln.
 
-Öffentliches Beschaffungswesen
+###### Art. 33 Öffentliches Beschaffungswesen
 
-Die Parteien vereinbaren eine schrittweise Liberalisierung des öffentlichen Beschaffungswesens. Der Gemischte Ausschuss wird Konsultationen zur Umsetzung dieses
-Ziels abhalten.
+Die Parteien vereinbaren eine schrittweise Liberalisierung des öffentlichen Beschaffungswesens. Der Gemischte Ausschuss wird Konsultationen zur Umsetzung dieses Ziels abhalten.
 
-VII Technische und finanzielle Unterstützung
-Art. 34
+# VII Technische und finanzielle Unterstützung
 
-Ziele und Anwendungsbereich
+###### Art. 34 Ziele und Anwendungsbereich
 
-1. Die EFTA-Staaten erklären sich bereit, Ägypten im Einklang mit den Zielen ihrer
-jeweiligen Politik technische und finanzielle Unterstützung zu gewähren im Hinblick auf:
-(a) die Erleichterung der Umsetzung der allgemeinen Ziele dieses Abkommens,
-insbesondere hinsichtlich der Förderung der Handels- und Investitionsmöglichkeiten, die aus diesem Abkommen erwachsen;
+<sup>1.</sup> Die EFTA-Staaten erklären sich bereit, Ägypten im Einklang mit den Zielen ihrer jeweiligen Politik technische und finanzielle Unterstützung zu gewähren im Hinblick auf:
+
+(a) die Erleichterung der Umsetzung der allgemeinen Ziele dieses Abkommens, insbesondere hinsichtlich der Förderung der Handels- und Investitionsmöglichkeiten, die aus diesem Abkommen erwachsen;
+
 (b) die Unterstützung der Bemühungen Ägyptens, eine nachhaltige wirtschaftliche und soziale Entwicklung zu erreichen.
-2. Die Unterstützung konzentriert sich auf Sektoren, die vom Liberalisierungs- und
-Restrukturierungsprozess der ägyptischen Wirtschaft betroffen sind sowie auf Sektoren, welche die jeweilige Wirtschaft der EFTA-Staaten und Ägypten näher zusammenführen, insbesondere solche, die Wachstum und Arbeitsplätze schaffen.
-Art. 35
 
-Methoden und Instrumente
+<sup>2.</sup> Die Unterstützung konzentriert sich auf Sektoren, die vom Liberalisierungs- und Restrukturierungsprozess der ägyptischen Wirtschaft betroffen sind sowie auf Sektoren, welche die jeweilige Wirtschaft der EFTA-Staaten und Ägypten näher zusammenführen, insbesondere solche, die Wachstum und Arbeitsplätze schaffen.
 
-1. Die Unterstützung für Ägypten wird bilateral, mittels EFTA-Programmen oder
-mittels einer Kombination beider Varianten geleistet.
-2. Die Parteien arbeiten mit dem Ziel zusammen, die wirksamsten Methoden und
-Instrumente zur Umsetzung dieses Kapitels zu bestimmen und anzuwenden und
-berücksichtigen dabei auch die Anstrengungen der massgeblichen internationalen
-Organisationen.
-3. Im Hinblick auf die Förderung der Anstrengungen für eine nachhaltige Entwicklung arbeiten die Parteien bei der Umsetzung dieses Kapitels über die Methoden und
-Unterstützungsinstrumente zusammen und einigen sich auf die Umweltaspekte, die
-dabei berücksichtigt werden könnten.
-4. Die Unterstützung kann folgende Instrumente umfassen:
+###### Art. 35 Methoden und Instrumente
+
+<sup>1.</sup> Die Unterstützung für Ägypten wird bilateral, mittels EFTA-Programmen oder mittels einer Kombination beider Varianten geleistet.
+
+<sup>2.</sup> Die Parteien arbeiten mit dem Ziel zusammen, die wirksamsten Methoden und Instrumente zur Umsetzung dieses Kapitels zu bestimmen und anzuwenden und berücksichtigen dabei auch die Anstrengungen der massgeblichen internationalen Organisationen.
+
+<sup>3.</sup> Im Hinblick auf die Förderung der Anstrengungen für eine nachhaltige Entwicklung arbeiten die Parteien bei der Umsetzung dieses Kapitels über die Methoden und Unterstützungsinstrumente zusammen und einigen sich auf die Umweltaspekte, die dabei berücksichtigt werden könnten.
+
+<sup>4.</sup> Die Unterstützung kann folgende Instrumente umfassen:
+
 (a) Informationsaustausch, Wissenstransfer und Ausbildung;
+
 (b) Zuschüsse, Vorzugsdarlehen, Entwicklungsfonds und andere finanzielle Instrumente;
+
 (c) die Durchführung gemeinsamer Tätigkeiten wie Seminare und Workshops;
+
 (d) die technische und administrative Unterstützung.
 
-13
+###### Art. 36 Bereiche der Zusammenarbeit
 
-0.632.313.211
-Art. 36
+Die Unterstützung kann alle von den Parteien gemeinsam identifizierten Bereiche betreffen, welche die Fähigkeit Ägyptens, aus verstärktem internationalem Handel und Investitionen Nutzen zu ziehen, erhöhen, insbesondere:
 
-Zollbehandlung EFTA
+(a) die Förderung und Erleichterung des Handels sowie die Entwicklung der Märkte;
 
-Bereiche der Zusammenarbeit
-
-Die Unterstützung kann alle von den Parteien gemeinsam identifizierten Bereiche
-betreffen, welche die Fähigkeit Ägyptens, aus verstärktem internationalem Handel
-und Investitionen Nutzen zu ziehen, erhöhen, insbesondere:
-(a) die Förderung und Erleichterung des Handels sowie die Entwicklung der
-Märkte;
 (b) Zoll- und Ursprungsfragen;
+
 (c) Fischfang und Fischzucht;
+
 (d) technische Vorschriften sowie gesundheitspolizeiliche und pflanzenschutzrechtliche Massnahmen, einschliesslich der Standardisierung und Zertifizierung;
+
 (e) Handels- und Investitionsstatistiken;
+
 (f) regulatorische Unterstützung und Unterstützung bei der Umsetzung von Gesetzen in Bereichen wie geistiges Eigentum und öffentliches Beschaffungswesen;
+
 (g) Entwicklung lokaler Unternehmen.
 
-VIII Institutionelle und verfahrensrechtliche Bestimmungen
-Art. 37
+# VIII Institutionelle und verfahrensrechtliche Bestimmungen
 
-Der Gemischte Ausschuss
+###### Art. 37 Der Gemischte Ausschuss
 
-1. Die Durchführung dieses Abkommens wird von einem Gemischten Ausschuss
-überwacht und verwaltet, der hiermit eingesetzt ist. Jede Partei ist im Gemischten
-Ausschuss durch ihre zuständige Behörde vertreten.
-2. Zur ordnungsgemässen Durchführung dieses Abkommens tauschen die Parteien
-Informationen aus und halten auf Antrag einer jeden Partei im Gemischten Ausschuss Konsultationen ab. Der Gemischte Ausschuss prüft laufend die Möglichkeit
-eines weiteren Abbaus der Handelsschranken zwischen den EFTA-Staaten und
-Ägypten.
-3. Der Gemischte Ausschuss kann in den in diesem Abkommen vorgesehenen
-Fällen Beschlüsse fassen. In den übrigen Fällen kann er Empfehlungen aussprechen.
-4. Der Gemischte Ausschuss tritt auf Antrag einer Partei so oft als erforderlich
-zusammen, zumindest aber alle zwei Jahre.
-Art. 38
+<sup>1.</sup> Die Durchführung dieses Abkommens wird von einem Gemischten Ausschuss überwacht und verwaltet, der hiermit eingesetzt ist. Jede Partei ist im Gemischten Ausschuss durch ihre zuständige Behörde vertreten.
 
-Verfahren des Gemischten Ausschusses
+<sup>2.</sup> Zur ordnungsgemässen Durchführung dieses Abkommens tauschen die Parteien Informationen aus und halten auf Antrag einer jeden Partei im Gemischten Ausschuss Konsultationen ab. Der Gemischte Ausschuss prüft laufend die Möglichkeit eines weiteren Abbaus der Handelsschranken zwischen den EFTA-Staaten und Ägypten.
 
-1. Der Gemischte Ausschuss handelt im gegenseitigen Einvernehmen.
-2. Hat ein Vertreter einer Partei im Gemischten Ausschuss einen Beschluss unter
-Vorbehalt der Erfüllung verfassungsrechtlicher Vorschriften angenommen, so tritt
-der Beschluss, sofern er keinen späteren Zeitpunkt vorsieht, an dem Tag in Kraft, an
-dem die Aufhebung des Vorbehaltes notifiziert worden ist.
+<sup>3.</sup> Der Gemischte Ausschuss kann in den in diesem Abkommen vorgesehenen Fällen Beschlüsse fassen. In den übrigen Fällen kann er Empfehlungen aussprechen.
 
-14
+<sup>4.</sup> Der Gemischte Ausschuss tritt auf Antrag einer Partei so oft als erforderlich zusammen, zumindest aber alle zwei Jahre.
 
-Freihandelsabkommen zwischen den EFTA-Staaten und Ägypten
+###### Art. 38 Verfahren des Gemischten Ausschusses
 
-0.632.313.211
+<sup>1.</sup> Der Gemischte Ausschuss handelt im gegenseitigen Einvernehmen.
 
-3. Der Gemischte Ausschuss gibt sich für die Zwecke dieses Abkommens eine
-Geschäftsordnung.
-4. Der Gemischte Ausschuss kann bei Bedarf die Einsetzung von Unterausschüssen
-und Arbeitsgruppen beschliessen, die ihm bei der Erfüllung seiner Aufgaben zur
-Seite stehen.
-Art. 39
+<sup>2.</sup> Hat ein Vertreter einer Partei im Gemischten Ausschuss einen Beschluss unter Vorbehalt der Erfüllung verfassungsrechtlicher Vorschriften angenommen, so tritt der Beschluss, sofern er keinen späteren Zeitpunkt vorsieht, an dem Tag in Kraft, an dem die Aufhebung des Vorbehaltes notifiziert worden ist.
 
-Erfüllung von Verpflichtungen und Konsultationen
+<sup>3.</sup> Der Gemischte Ausschuss gibt sich für die Zwecke dieses Abkommens eine Geschäftsordnung.
 
-1. Die Parteien ergreifen alle erforderlichen Massnahmen, um das Erreichen der
-Ziele und die Erfüllung ihrer Verpflichtungen aus diesem Abkommen sicherzustellen. In Streitfällen über Auslegung und Anwendung dieses Abkommens tun die
-Parteien ihr Möglichstes, um durch Zusammenarbeit und Konsultationen zu beiderseits annehmbaren Lösungen zu gelangen.
-2. Jede Partei kann schriftlich Konsultationen mit jeder anderen Partei bezüglich
-einer bestehenden oder vorgesehenen Massnahme oder jeder anderen Angelegenheit
-verlangen, die ihrer Einschätzung nach die Durchführung dieses Abkommens beeinträchtigen könnte. Die Partei, welche die Konsultation verlangt, benachrichtigt
-gleichzeitig schriftlich die anderen Parteien, unter Angabe aller massgeblichen
-Informationen.
-3. Auf Antrag einer Partei innerhalb von zehn Tagen nach dem Eingang der
-in Absatz 2 erwähnten Notifikation finden die Konsultationen im Rahmen des
-Gemischten Ausschusses statt, um eine gegenseitig annehmbare Lösung zu finden.
-Art. 40
+<sup>4.</sup> Der Gemischte Ausschuss kann bei Bedarf die Einsetzung von Unterausschüssen und Arbeitsgruppen beschliessen, die ihm bei der Erfüllung seiner Aufgaben zur Seite stehen.
 
-Vorläufige Ausgleichsmassnahmen
+###### Art. 39 Erfüllung von Verpflichtungen und Konsultationen
 
-1. Ist eine Partei dieses Abkommens der Auffassung, dass eine andere Partei ihren
-Verpflichtungen nach diesem Abkommen nicht nachgekommen ist, und hat der
-Gemischte Ausschuss innerhalb von drei Monaten keine einvernehmliche Lösung
-gefunden, so kann die betroffene Partei diejenigen vorläufigen Ausgleichsmassnahmen ergreifen, die zur Wiederherstellung des Gleichgewichts angemessen und
-unbedingt erforderlich sind. Es ist denjenigen Massnahmen Vorrang zu geben, die
-das Funktionieren dieses Abkommens am wenigsten beeinträchtigen. Die ergriffenen Massnahmen sind den Parteien und dem Gemischten Ausschuss unverzüglich
-mitzuteilen. Dieser hält im Hinblick auf deren Aufhebung regelmässige Konsultationen ab. Die Massnahmen sind aufzuheben, sobald die Umstände deren Aufrechterhaltung nicht mehr rechtfertigen oder, falls die Streitigkeit dem Schiedsverfahren
-zugeleitet worden ist, sobald ein Schiedsgerichtsentscheid vorliegt und diesem
-nachgekommen wurde.
-2. Im Fall einer wesentlichen Verletzung dieses Abkommens durch eine andere
-Partei können die Massnahmen gemäss Absatz 1 ohne vorherige Konsultationen im
-Gemischten Ausschuss ergriffen werden. Unter einer wesentlichen Verletzung ist
-die Nichtanerkennung dieses Abkommens entgegen den allgemeinen Regeln des
-internationalen Rechts oder eine gravierende Verletzung eines bedeutenden Elements dieses Abkommens zu verstehen, die zu einem ungünstigen Umfeld für Verhandlungen oder zu den Zielen dieses Abkommens zuwiderlaufenden Verzögerungen führen würden.
-15
+<sup>1.</sup> Die Parteien ergreifen alle erforderlichen Massnahmen, um das Erreichen der Ziele und die Erfüllung ihrer Verpflichtungen aus diesem Abkommen sicherzustellen. In Streitfällen über Auslegung und Anwendung dieses Abkommens tun die Parteien ihr Möglichstes, um durch Zusammenarbeit und Konsultationen zu beiderseits annehmbaren Lösungen zu gelangen.
 
-0.632.313.211
-Art. 41
+<sup>2.</sup> Jede Partei kann schriftlich Konsultationen mit jeder anderen Partei bezüglich einer bestehenden oder vorgesehenen Massnahme oder jeder anderen Angelegenheit verlangen, die ihrer Einschätzung nach die Durchführung dieses Abkommens beeinträchtigen könnte. Die Partei, welche die Konsultation verlangt, benachrichtigt gleichzeitig schriftlich die anderen Parteien, unter Angabe aller massgeblichen Informationen.
 
-Zollbehandlung EFTA
+<sup>3.</sup> Auf Antrag einer Partei innerhalb von zehn Tagen nach dem Eingang der in Absatz 2 erwähnten Notifikation finden die Konsultationen im Rahmen des Gemischten Ausschusses statt, um eine gegenseitig annehmbare Lösung zu finden.
 
-Schiedsgerichtsverfahren
+###### Art. 40 Vorläufige Ausgleichsmassnahmen
 
-1. Hinsichtlich Streitigkeiten zwischen den Parteien über die Auslegung der Rechte
-und Pflichten der Parteien nach diesem Abkommen, die nicht innerhalb von
-90 Tagen nach Eingang des schriftlichen Gesuchs um Konsultationen durch direkte
-Konsultationen oder im Gemischten Ausschuss gelöst werden konnten, kann durch
-jede Streitpartei mittels schriftlicher Notifikation an die andere Streitpartei das
-Schiedsgerichtsverfahren eröffnet werden. Eine Kopie dieser Notifikation ist je nach
-Fall Ägypten oder dem EFTA-Sekretariat zuzustellen. Verlangen mehrere Parteien,
-dass eine Streitsache, die dieselbe Partei und Streitfrage betrifft, einem Schiedsgericht vorgelegt wird, so soll nach Möglichkeit ein einziges Schiedsgericht eingesetzt werden.
-2. Die Zusammensetzung und die Arbeitsweise des Schiedsgerichts werden in
-Anhang VI geregelt. Der Schiedsspruch des Gerichts ist endgültig und für die Streitparteien bindend.
+<sup>1.</sup> Ist eine Partei dieses Abkommens der Auffassung, dass eine andere Partei ihren Verpflichtungen nach diesem Abkommen nicht nachgekommen ist, und hat der Gemischte Ausschuss innerhalb von drei Monaten keine einvernehmliche Lösung gefunden, so kann die betroffene Partei diejenigen vorläufigen Ausgleichsmassnahmen ergreifen, die zur Wiederherstellung des Gleichgewichts angemessen und unbedingt erforderlich sind. Es ist denjenigen Massnahmen Vorrang zu geben, die das Funktionieren dieses Abkommens am wenigsten beeinträchtigen. Die ergriffenen Massnahmen sind den Parteien und dem Gemischten Ausschuss unverzüglich mitzuteilen. Dieser hält im Hinblick auf deren Aufhebung regelmässige Konsultationen ab. Die Massnahmen sind aufzuheben, sobald die Umstände deren Aufrechterhaltung nicht mehr rechtfertigen oder, falls die Streitigkeit dem Schiedsverfahren zugeleitet worden ist, sobald ein Schiedsgerichtsentscheid vorliegt und diesem nachgekommen wurde.
 
-IX Schlussbestimmungen
-Art. 42
+<sup>2.</sup> Im Fall einer wesentlichen Verletzung dieses Abkommens durch eine andere Partei können die Massnahmen gemäss Absatz 1 ohne vorherige Konsultationen im Gemischten Ausschuss ergriffen werden. Unter einer wesentlichen Verletzung ist die Nichtanerkennung dieses Abkommens entgegen den allgemeinen Regeln des internationalen Rechts oder eine gravierende Verletzung eines bedeutenden Elements dieses Abkommens zu verstehen, die zu einem ungünstigen Umfeld für Verhandlungen oder zu den Zielen dieses Abkommens zuwiderlaufenden Verzögerungen führen würden.
 
-Evolutivklausel
+###### Art. 41 Schiedsgerichtsverfahren
 
-1. Die Parteien überprüfen das vorliegende Abkommen im Lichte der internationalen Wirtschaftsentwicklung, u.a. im Rahmen der WTO, und untersuchen in diesem
-Zusammenhang und im Lichte jeglicher massgeblicher Faktoren, die Möglichkeit,
-die durch dieses Abkommen geschaffene Zusammenarbeit weiter auszubauen, zu
-vertiefen und sie auf durch dieses Abkommen nicht abgedeckte Bereiche auszudehnen. Die Parteien können den Gemischten Ausschuss mit der Prüfung dieser Möglichkeit und, wo angemessen, mit der Ausarbeitung von Empfehlungen beauftragen,
-insbesondere im Hinblick auf die Aufnahme von Verhandlungen.
-2. Vereinbarungen, die aus dem in Absatz 1 genannten Verfahren hervorgehen,
-bedürfen der Ratifizierung oder Genehmigung durch die Parteien nach deren eigenen Verfahren.
-Art. 43
+<sup>1.</sup> Hinsichtlich Streitigkeiten zwischen den Parteien über die Auslegung der Rechte und Pflichten der Parteien nach diesem Abkommen, die nicht innerhalb von 90 Tagen nach Eingang des schriftlichen Gesuchs um Konsultationen durch direkte Konsultationen oder im Gemischten Ausschuss gelöst werden konnten, kann durch jede Streitpartei mittels schriftlicher Notifikation an die andere Streitpartei das Schiedsgerichtsverfahren eröffnet werden. Eine Kopie dieser Notifikation ist je nach Fall Ägypten oder dem EFTA-Sekretariat zuzustellen. Verlangen mehrere Parteien, dass eine Streitsache, die dieselbe Partei und Streitfrage betrifft, einem Schiedsgericht vorgelegt wird, so soll nach Möglichkeit ein einziges Schiedsgericht eingesetzt werden.
 
-Anhänge und Protokolle
+<sup>2.</sup> Die Zusammensetzung und die Arbeitsweise des Schiedsgerichts werden in Anhang VI geregelt. Der Schiedsspruch des Gerichts ist endgültig und für die Streitparteien bindend.
 
-Die Anhänge und Protokolle zu diesem Abkommen sind integrale Bestandteile
-davon. Der Gemischte Ausschuss kann Änderungen der Anhänge und Protokolle
-beschliessen.
-Art. 44
+# IX Schlussbestimmungen
 
-Änderungen
+###### Art. 42 Evolutivklausel
 
-Sofern es sich nicht um Änderungen im Sinne von Artikel 43 handelt, werden Änderungen dieses Abkommens nach Gutheissung durch den Gemischten Ausschuss den
-Parteien zur Ratifizierung oder Annahme unterbreitet und treten am ersten Tag des
-dritten Monats nach Hinterlegung der letzten Ratifikations- oder Annahmeurkunde
-in Kraft.
+<sup>1.</sup> Die Parteien überprüfen das vorliegende Abkommen im Lichte der internationalen Wirtschaftsentwicklung, u.a. im Rahmen der WTO, und untersuchen in diesem Zusammenhang und im Lichte jeglicher massgeblicher Faktoren, die Möglichkeit, die durch dieses Abkommen geschaffene Zusammenarbeit weiter auszubauen, zu vertiefen und sie auf durch dieses Abkommen nicht abgedeckte Bereiche auszudehnen. Die Parteien können den Gemischten Ausschuss mit der Prüfung dieser Möglichkeit und, wo angemessen, mit der Ausarbeitung von Empfehlungen beauftragen, insbesondere im Hinblick auf die Aufnahme von Verhandlungen.
 
-16
+<sup>2.</sup> Vereinbarungen, die aus dem in Absatz 1 genannten Verfahren hervorgehen, bedürfen der Ratifizierung oder Genehmigung durch die Parteien nach deren eigenen Verfahren.
 
-Freihandelsabkommen zwischen den EFTA-Staaten und Ägypten
+###### Art. 43 Anhänge und Protokolle
 
-Art. 45
+Die Anhänge und Protokolle zu diesem Abkommen sind integrale Bestandteile davon. Der Gemischte Ausschuss kann Änderungen der Anhänge und Protokolle beschliessen.
 
-0.632.313.211
+###### Art. 44 Änderungen
 
-Zollunionen, Freihandelszonen, Grenzverkehrsregelungen und
-andere präferenzielle Abkommen
+Sofern es sich nicht um Änderungen im Sinne von Artikel 43 handelt, werden Änderungen dieses Abkommens nach Gutheissung durch den Gemischten Ausschuss den Parteien zur Ratifizierung oder Annahme unterbreitet und treten am ersten Tag des dritten Monats nach Hinterlegung der letzten Ratifikations- oder Annahmeurkunde in Kraft.
 
-Diese Abkommen steht der Beibehaltung oder dem Abschluss von Zollunionen,
-Freihandelszonen, Grenzverkehrsregelungen und anderen präferenziellen Abkommen nicht entgegen, soweit sie das in diesem Abkommen vorgesehene Handelsregime nicht modifizieren.
-Art. 46
+###### Art. 45 Zollunionen, Freihandelszonen, Grenzverkehrsregelungen und andere präferenzielle Abkommen
 
-Beitritt
+Diese Abkommen steht der Beibehaltung oder dem Abschluss von Zollunionen, Freihandelszonen, Grenzverkehrsregelungen und anderen präferenziellen Abkommen nicht entgegen, soweit sie das in diesem Abkommen vorgesehene Handelsregime nicht modifizieren.
 
-1. Jeder neue Mitgliedstaat der Europäischen Freihandelsassoziation kann auf
-Beschluss des Gemischten Ausschusses diesem Abkommen beitreten. Die Bedingungen für den Beitritt sind zwischen dem beitretenden Staat und den Parteien
-dieses Abkommens auszuhandeln.
-2. Für einen beitretenden Staat tritt dieses Abkommen am ersten Tag des dritten
-Monats nach dem Austausch der Beitrittsurkunden in Kraft.
-Art. 47
+###### Art. 46 Beitritt
 
-Rücktritt und Beendigung
+<sup>1.</sup> Jeder neue Mitgliedstaat der Europäischen Freihandelsassoziation kann auf Beschluss des Gemischten Ausschusses diesem Abkommen beitreten. Die Bedingungen für den Beitritt sind zwischen dem beitretenden Staat und den Parteien dieses Abkommens auszuhandeln.
 
-1. Jede Partei kann mittels einer schriftlichen Notifikation von diesem Abkommen
-zurücktreten. Der Rücktritt wird sechs Monate nach dem Datum, an dem die anderen
-Parteien die Notifikation erhalten haben, wirksam.
-2. Tritt Ägypten zurück, erlischt das Abkommen nach Ablauf der Kündigungsfrist,
-und treten alle EFTA-Staaten zurück, erlischt es nach Ablauf der letzten Kündigungsfrist.
-3. Jeder EFTA-Staat, der vom Übereinkommen über die Errichtung der Europäischen Freihandelsassoziation zurücktritt, hört am Tag, an dem der Rücktritt Wirkung
-erlangt, ipso facto auf, Partei dieses Abkommens zu sein.
-4. Falls ein EFTA-Staat vom Übereinkommen über die Errichtung der Europäischen
-Freihandelsassoziation oder von diesem Abkommen zurücktritt, wird ein Treffen der
-verbleibenden Parteien einberufen, um das weitere Bestehen dieses Abkommens zu
-erörtern.
-Art. 48
+<sup>2.</sup> Für einen beitretenden Staat tritt dieses Abkommen am ersten Tag des dritten Monats nach dem Austausch der Beitrittsurkunden in Kraft.
 
-Beziehung zu den bilateralen Vereinbarungen über den Handel mit
-landwirtschaftlichen Erzeugnissen
+###### Art. 47 Rücktritt und Beendigung
 
-1. Die in Anhang III aufgeführten bilateralen Vereinbarungen über den Handel mit
-landwirtschaftlichen Erzeugnissen zwischen den EFTA-Staaten und Ägypten treten
-am gleichen Tag in Kraft, wie dieses Abkommen zwischen dem betreffenden EFTAStaat und Ägypten in Kraft tritt. Die bilateralen Vereinbarungen über den Handel
-mit landwirtschaftlichen Erzeugnissen bleiben so lange gültig, wie dessen Parteien
-auch Vertragsparteien dieses Abkommens sind.
-2. Falls ein EFTA-Staat oder Ägypten von der bilateralen Vereinbarung über den
-Handel mit landwirtschaftlichen Erzeugnissen zwischen ihnen zurücktritt, endet
-auch dieses Abkommen zwischen dem betreffenden EFTA-Staat und Ägypten an
-dem Tag, an welchem der Rücktritt von der Vereinbarung Wirkung erlangt.
+<sup>1.</sup> Jede Partei kann mittels einer schriftlichen Notifikation von diesem Abkommen zurücktreten. Der Rücktritt wird sechs Monate nach dem Datum, an dem die anderen Parteien die Notifikation erhalten haben, wirksam.
 
-17
+<sup>2.</sup> Tritt Ägypten zurück, erlischt das Abkommen nach Ablauf der Kündigungsfrist, und treten alle EFTA-Staaten zurück, erlischt es nach Ablauf der letzten Kündigungsfrist.
 
-0.632.313.211
-Art. 49
+<sup>3.</sup> Jeder EFTA-Staat, der vom Übereinkommen über die Errichtung der Europäischen Freihandelsassoziation zurücktritt, hört am Tag, an dem der Rücktritt Wirkung erlangt, *ipso facto* auf, Partei dieses Abkommens zu sein.
 
-Zollbehandlung EFTA
+<sup>4.</sup> Falls ein EFTA-Staat vom Übereinkommen über die Errichtung der Europäischen Freihandelsassoziation oder von diesem Abkommen zurücktritt, wird ein Treffen der verbleibenden Parteien einberufen, um das weitere Bestehen dieses Abkommens zu erörtern.
 
-Inkrafttreten
+###### Art. 48 Beziehung zu den bilateralen Vereinbarungen über den Handel mit landwirtschaftlichen Erzeugnissen
 
-1. Dieses Abkommen tritt für diejenigen Unterzeichnerstaaten in Kraft, welche das
-Abkommen am ersten Tag des zweiten Monats nach dem Austausch ihrer Ratifikations- oder Annahmeurkunden ratifiziert haben, vorausgesetzt, Ägypten gehöre zu
-den Staaten, welche die Ratifikations- oder Annahmeurkunde hinterlegt haben.
-2. Falls seine verfassungsmässigen Bestimmungen dies erlauben, kann jeder Unterzeichnerstaat dieses Abkommen in einer ersten Phase vorläufig anwenden, vorausgesetzt, Ägypten habe das Abkommen ratifiziert. Die vorläufige Anwendung des
-Abkommens wird den anderen Unterzeichnerstaaten notifiziert.
-Art. 50
+<sup>1.</sup> Die in Anhang III aufgeführten bilateralen Vereinbarungen über den Handel mit landwirtschaftlichen Erzeugnissen zwischen den EFTA-Staaten und Ägypten treten am gleichen Tag in Kraft, wie dieses Abkommen zwischen dem betreffenden EFTA-Staat und Ägypten in Kraft tritt. Die bilateralen Vereinbarungen über den Handel mit landwirtschaftlichen Erzeugnissen bleiben so lange gültig, wie dessen Parteien auch Vertragsparteien dieses Abkommens sind.
 
-Depositar
+<sup>2.</sup> Falls ein EFTA-Staat oder Ägypten von der bilateralen Vereinbarung über den Handel mit landwirtschaftlichen Erzeugnissen zwischen ihnen zurücktritt, endet auch dieses Abkommen zwischen dem betreffenden EFTA-Staat und Ägypten an dem Tag, an welchem der Rücktritt von der Vereinbarung Wirkung erlangt.
+
+###### Art. 49 Inkrafttreten
+
+<sup>1.</sup> Dieses Abkommen tritt für diejenigen Unterzeichnerstaaten in Kraft, welche das Abkommen am ersten Tag des zweiten Monats nach dem Austausch ihrer Ratifikations- oder Annahmeurkunden ratifiziert haben, vorausgesetzt, Ägypten gehöre zu den Staaten, welche die Ratifikations- oder Annahmeurkunde hinterlegt haben.
+
+<sup>2.</sup> Falls seine verfassungsmässigen Bestimmungen dies erlauben, kann jeder Unterzeichnerstaat dieses Abkommen in einer ersten Phase vorläufig anwenden, vorausgesetzt, Ägypten habe das Abkommen ratifiziert. Die vorläufige Anwendung des Abkommens wird den anderen Unterzeichnerstaaten notifiziert.
+
+###### Art. 50 Depositar
 
 Die Regierung Norwegens handelt als Depositar für die EFTA-Staaten.
-Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses
-Abkommen unterschrieben.
-Geschehen zu Davos, am 27. Januar 2007, in zwei Urschriften in arabischer und
-englischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist. Bei unterschiedlicher Auslegung dieses Abkommens ist der englische Wortlaut massgebend.
+
+*Zu Urkund* *dessen*haben die hierzu gehörig befugten Unterzeichneten dieses Abkommen unterschrieben.
+
+Geschehen zu Davos, am 27. Januar 2007, in zwei Urschriften in arabischer und englischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist. Bei unterschiedlicher Auslegung dieses Abkommens ist der englische Wortlaut massgebend.
+
 (Es folgen die Unterschriften)
 
-18
+## Liste der Anhänge[^16]
 
-Freihandelsabkommen zwischen den EFTA-Staaten und Ägypten
+| **Annex I** | Referred to in Paragraph (a) of Article 4 – List of products |
+|---|---|
+| **Annex II** | Referred to in Paragraph (c) of Article 4 – Fish and other marine products |
+| **Annex III** | Referred to in Paragraph (d) of Article 4 – Bilateral arrangements on trade in agricultural products |
+| **Annex IV** | Referred to in Paragraph 2 of Article 6 – Abolition of customs duties and charges having equivalent effect on imports between Egypt and the EFTA States |
+|  | Appendix to Annex IV – Customs duties on imports and charges having equivalent effect |
+| **Annex V** | Referred to in Article 23 – Protection of intellectual property rights |
+| **Annex VI** | Referred to in Article 41 – Establishment and functioning of the arbitral tribunal |
+| **Protocol A** | Referred to in Paragraph (b) of Article 4 – Processed agricultural products |
+| **Protocol B** | Referred to in Article 5 – Concerning the definition of the concept of <br>«originating products» and methods of administrative co-operation |
+|  | Annex I to Protocol B – Introductory notes to the list in Appendix II |
+|  | Annex II to Protocol B – List of working or processing required to be carried out on non-originating materials in order that the product manufactured can obtain originating status |
+|  | Annex III A to Protocol B – Movement certificate EUR. 1 – Specimens of movement certificate EUR. 1 and application for a movement certificate EUR. 1 |
+|  | Annex III B to Protocol B – Movement certificate EUR-MED – Specimens of movement certificate EUR-MED and application for a movement certificate EUR-MED |
+|  | Annex IV A to Protocol B – Text of the invoice declaration |
+|  | Annex IV B to Protocol B – Text of the invoice declaration EUR-MED |
+|  | Annex V to Protocol B – List of countries or territories participating in the Euro-Mediterranean partnership based on the Barcelona Declaration |
+| ***Joint Commi******t******tee Decisions*** |  |
+| No 1-2014 | Amendments to Protocol A concerning processed agricultural products |
+| No 2-2012 | Amendments to Protocol B concerning the definition of the Concept of «Originating Products» and methods of administrative cooperation |
+| No 1-2012 | Amendments to Protocol A concerning processed agricultural products |
+| No 2-2008 | Amendments to the Appendix to Annex IV – Abolition of Customs Duties and Charges having equivalent Effect on Imports between Egypt and the EFTA States |
+| No 1-2008 | Rules of Procedure of the Joint Egypt-EFTA Committee |
 
-0.632.313.211
+## Geltungsbereich am 1. September 2008
 
-Inhaltsverzeichnis
-I Allgemeine Bestimmungen
-Zielsetzungen ..................................................................................Art. 1
-Diesem Abkommen unterliegende Handelsbeziehungen ...............Art. 2
-Räumlicher Anwendungsbereich....................................................Art. 3
+| Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
+|---|---|---|---|---|
+| Ägypten | 29. Juni | 2007 | 1. August | 2007 |
+| Island | 7. Juni | 2007 | 1. August | 2007 |
+| Norwegen | 15. Juni | 2007 | 1. August | 2007 |
+| Schweiz | 21. Juli | 2008 | 1. September | 2008 |
+| Liechtenstein | 24. September | 2008 | 1. November | 2008 |
 
-II Warenverkehr
-Geltungsbereich ..............................................................................Art. 4
-Ursprungsregeln und Zusammenarbeit im Bereich der
-Zollverwaltung ...............................................................................Art. 5
-Einfuhrzölle und Abgaben gleicher Wirkung.................................Art. 6
-Ausgangszollsätze ..........................................................................Art. 7
-Fiskalzölle.......................................................................................Art. 8
-Mengenmässige Einfuhrbeschränkungen und Massnahmen
-gleicher Wirkung ............................................................................Art. 9
-Ausfuhrzölle und mengenmässige Ausfuhrbeschränkungen ............................................................................Art. 10
-Interne Steuern..............................................................................Art. 11
-Zahlungen und Überweisungen ....................................................Art. 12
-Technische Vorschriften ...............................................................Art. 13
-Gesundheitspolizeiliche und pflanzenschutzrechtliche
-Massnahmen .................................................................................Art. 14
-Staatliche Handelsunternehmen ...................................................Art. 15
-Subventionen und Ausgleichsmassnahmen ..................................Art. 16
-Antidumping .................................................................................Art. 17
-Schutzmassnahmen.......................................................................Art. 18
-Strukturelle Anpassungen .............................................................Art. 19
-Wiederausfuhr und ernster Versorgungsengpass .........................Art. 20
-Allgemeine Ausnahmen ...............................................................Art. 21
-Ausnahmen aus Gründen der Sicherheit ......................................Art. 22
-Schutz des geistigen Eigentums ...................................................Art. 23
-
-IV Investitionen und Dienstleistungen
-Investitionsbedingungen ...............................................................Art. 24
-Investitionsförderung ....................................................................Art. 25
-Dienstleistungshandel ...................................................................Art. 26
-Niederlassungsrecht und Liberalisierung der
-Dienstleistungen ...........................................................................Art. 27
-
-19
-
-0.632.313.211
-
-Zollbehandlung EFTA
-
-V Zahlungen und Kapitalverkehr
-Zahlungen für laufende Transaktionen ........................................ Art. 28
-Kapitalverkehr ............................................................................. Art. 29
-Zahlungsbilanzschwierigkeiten ................................................... Art. 30
-
-VI Wettbewerb und andere Wirtschaftsfragen
-Wettbewerbsregeln betreffend Unternehmen .............................. Art. 31
-Öffentliche Unternehmen ............................................................ Art. 32
-Öffentliches Beschaffungswesen ................................................. Art. 33
-
-VII Technische und finanzielle Unterstützung
-Ziele und Anwendungsbereich .................................................... Art. 34
-Methoden und Instrumente .......................................................... Art. 35
-Bereiche der Zusammenarbeit ..................................................... Art. 36
-
-VIII Institutionelle und verfahrensrechtliche
-Bestimmungen
-Der Gemischte Ausschuss ........................................................... Art. 37
-Verfahren des Gemischten Ausschusses ..................................... Art. 38
-Erfüllung von Verpflichtungen und Konsultationen ................... Art. 39
-Vorläufige Ausgleichsmassnahmen............................................. Art. 40
-Schiedsgerichtsverfahren ............................................................. Art. 41
-
-IX Schlussbestimmungen
-Evolutivklausel ............................................................................ Art. 42
-Anhänge und Protokolle .............................................................. Art. 43
-Änderungen.................................................................................. Art. 44
-Zollunionen, Freihandelszonen, Grenzverkehrsregelungen
-und andere präferenzielle Abkommen ......................................... Art. 45
-Beitritt .......................................................................................... Art. 46
-Rücktritt und Beendigung ............................................................ Art. 47
-Beziehung zu den bilateralen Vereinbarungen über den
-Handel mit landwirtschaftlichen Erzeugnissen ........................... Art. 48
-Inkrafttreten ................................................................................. Art. 49
-Depositar ...................................................................................... Art. 50
-
-20
-
-Freihandelsabkommen zwischen den EFTA-Staaten und Ägypten
-
-0.632.313.211
-
-Liste der Anhänge16
-Annex I
-Annex II
-Annex III
-Annex IV
-
-Annex V
-Annex VI
-Protocol A
-Protocol B
-
-Referred to in Paragraph (a) of Article 4 – List of products
-Referred to in Paragraph (c) of Article 4 – Fish and other marine products
-Referred to in Paragraph (d) of Article 4 – Bilateral arrangements on trade in
-agricultural products
-Referred to in Paragraph 2 of Article 6 – Abolition of customs duties and
-charges having equivalent effect on imports between Egypt and the EFTA
-States
-Appendix to Annex IV – Customs duties on imports and charges having
-equivalent effect
-Referred to in Article 23 – Protection of intellectual property rights
-Referred to in Article 41 – Establishment and functioning of the arbitral
-tribunal
-Referred to in Paragraph (b) of Article 4 – Processed agricultural products
-Referred to in Article 5 – Concerning the definition of the concept of
-«originating products» and methods of administrative co-operation
-Annex I to Protocol B – Introductory notes to the list in Appendix II
-Annex II to Protocol B – List of working or processing required to be carried
-out on non-originating materials in order that the product manufactured can
-obtain originating status
-Annex III A to Protocol B – Movement certificate EUR. 1 – Specimens of
-movement certificate EUR. 1 and application for a movement certificate
-EUR. 1
-Annex III B to Protocol B – Movement certificate EUR-MED – Specimens
-of movement certificate EUR-MED and application for a movement certificate EUR-MED
-Annex IV A to Protocol B – Text of the invoice declaration
-Annex IV B to Protocol B – Text of the invoice declaration EUR-MED
-Annex V to Protocol B – List of countries or territories participating in the
-Euro-Mediterranean partnership based on the Barcelona Declaration
-
-Joint Committee
-Decisions
-No 2-2008
-Amendments to the Appendix to Annex IV – Abolition of Customs Duties
-and Charges having equivalent Effect on Imports between Egypt and the
-EFTA States
-No 1-2008
-Rules of Procedure of the Joint Egypt-EFTA Committee
-
-16
-
-Diese Dokumente und ihre Änderungen werden weder in der AS noch der SR veröffentlicht (AS 2012 4099 4481, 2013 1329). Sie sind nur in englischer Originalsprache verfügbar und können eingesehen werden auf folgender Internetseite der EFTA:
-www.efta.int/free-trade/free-trade-agreements/egypt/annexes-protocols.aspx
-
-21
-
-0.632.313.211
-
-Zollbehandlung EFTA
-
-Geltungsbereich am 1. September 2008
-Vertragsstaaten
-
-Ratifikation
-
-Inkrafttreten
-
-Ägypten
-Island
-Norwegen
-Schweiz
-Liechtenstein
-
-29. Juni
-2007
-7. Juni
-2007
-15. Juni
-2007
-21. Juli
-2008
-24. September 2008
-
-1. August
-2007
-1. August
-2007
-1. August
-2007
-1. September 2008
-1. November 2008
-
-22
+[^1]: Übersetzung des englischen Originaltexts.
+[^2]: Art. 1 Abs. 1 Bst. a des BB vom 29. Mai 2008 (AS 2008 5255)
+[^3]: AS 2008 5257
+[^4]: SR 0.632.20
+[^5]: SR 0.120
+[^6]: SR 0.632.20 Anhang 1C
+[^7]: SR 0.632.11
+[^8]: SR 0.632.20 Anhang 1A.6
+[^9]: SR 0.632.20 Anhang 1A.4
+[^10]: SR 0.632.20 Anhang 1A.13
+[^11]: SR 0.632.20 Anhang 1A.3
+[^12]: SR 0.632.20 Anhang 1A.8
+[^13]: SR 0.632.20 Anhang 1A.14
+[^14]: SR 0.632.20 Anhang 1C
+[^15]: SR 0.632.20 Anhang 1B
+[^16]: Diese Dokumente und ihre Änderungen werden weder in der AS noch der SR veröffentlicht (AS 2012 4099 4481, 2013 1329, 2014 3579). Sie sind nur in englischer Originalsprache verfügbar und können eingesehen werden auf folgender Internetseite der EFTA: www.efta.int/free-trade/free-trade-agreements/egypt
