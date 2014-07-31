@@ -3,17 +3,17 @@ jurisdiction: "ZG"
 number: "414.112"
 title: "Verordnung über die Kantonsschule Menzingen"
 lang: "de"
-version: "2012-11-17"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.112/versions/1065/show_as_json"
+version: "2014-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.112/versions/1343/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20275"
 format: "lexwork"
 ---
 
 414.112
 
-Verordnung<br>über das Kantonale Gymnasium Menzingen
+Verordnung<br>über die Kantonsschule Menzingen \*
 
-Vom 4. Dezember 2007 (Stand 17. November 2012)
+Vom 4. Dezember 2007 (Stand 1. August 2014)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### § 1 Eintritt
 
-<sup>1</sup> Der Eintritt ins Kantonale Gymnasium Menzingen richtet sich nach dem Reglement über die Promotion an den öffentlichen Schulen[^3].
+<sup>1</sup> Der Eintritt in die Kantonsschule Menzingen richtet sich nach dem Reglement über die Promotion an den öffentlichen Schulen[^3]. \*
 
 ###### § 2 Rechte und Pflichten
 
@@ -300,12 +300,16 @@ GS 29, 499
 | 13.11.2012 | 17.11.2012 | § 15 Abs. 2 | geändert | GS 31, 671 |
 | 13.11.2012 | 17.11.2012 | § 16 Abs. 1 | geändert | GS 31, 671 |
 | 13.11.2012 | 17.11.2012 | § 16 Abs. 2, a) | geändert | GS 31, 671 |
+| 24.06.2014 | 01.08.2014 | Erlasstitel | geändert | GS 2014/031 |
+| 24.06.2014 | 01.08.2014 | § 1 Abs. 1 | geändert | GS 2014/031 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.12.2007 | 01.12.2007 | Erstfassung | GS 29, 499 |
+| Erlasstitel | 24.06.2014 | 01.08.2014 | geändert | GS 2014/031 |
+| § 1 Abs. 1 | 24.06.2014 | 01.08.2014 | geändert | GS 2014/031 |
 | § 15 Abs. 2 | 13.11.2012 | 17.11.2012 | geändert | GS 31, 671 |
 | § 15 Abs. 3 | 26.10.2010 | 30.10.2010 | geändert | GS 30, 615 |
 | § 15 Abs. 4 | 18.08.2009 | 22.08.2009 | geändert | GS 30, 249 |
