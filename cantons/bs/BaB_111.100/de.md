@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 111.100"
 title: "Gemeindeordnung der Bürgergemeinde der Stadt Basel"
 lang: "de"
-version: "2012-09-22"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20111.100/versions/2297/show_as_json"
+version: "2014-08-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20111.100/versions/2957/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5028"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ BaB 111.100
 
 Gemeindeordnung der Bürgergemeinde der Stadt Basel[^1]
 
-Vom 22. Oktober 1985 (Stand 22. September 2012)
+Vom 22. Oktober 1985 (Stand 1. August 2014)
 
 Der Weitere Bürgerrat der Stadt Basel erlässt
 
@@ -372,11 +372,13 @@ folgende Gemeindeordnung:
 
 ###### § 17 \* …
 
-###### § 18 \* Zusammensetzung
+###### § 18 Zusammensetzung
 
-<sup>1</sup> Die Einbürgerungskommission besteht aus dem Präsidenten/der Präsidentin, dem Statthalter/der Statthalterin und den entsprechenden Mitgliedern.
+<sup>1</sup> Die Einbürgerungskommission besteht aus der Präsidentin oder dem Präsidenten, der Statthalterin oder dem Statthalter sowie weiteren 10 Mitgliedern. \*
 
-<sup>2</sup> Die Anzahl der Mitglieder beträgt 9.
+<sup>2</sup> Die Einbürgerungskommission tagt in der Regel in getrennten Kammern, die durch die Präsidentin oder den Präsidenten beziehungsweise durch die Statthalterin oder den Statthalter geleitet werden. \*
+
+<sup>3</sup> Ausnahmsweise kann die Leitung einer Kammer durch die Präsidentin oder den Präsidenten beziehungsweise durch die Statthalterin oder den Statthalter auf ein Mitglied übertragen werden. \*
 
 ###### § 19 \* Wahl
 
@@ -670,7 +672,6 @@ KB 23.11.1985
 | 02.11.2004 | 06.09.2005 | Titel (III.) 4. | geändert | - |
 | 02.11.2004 | 06.09.2005 | § 16 | totalrevidiert | - |
 | 02.11.2004 | 06.09.2005 | § 17 | aufgehoben | - |
-| 02.11.2004 | 06.09.2005 | § 18 | totalrevidiert | - |
 | 02.11.2004 | 06.09.2005 | § 19 | totalrevidiert | - |
 | 02.11.2004 | 06.09.2005 | § 20 | totalrevidiert | - |
 | 02.11.2004 | 06.09.2005 | § 21 | aufgehoben | - |
@@ -702,6 +703,9 @@ KB 23.11.1985
 | 06.02.2007 | 05.09.2007 | § 4 Abs. 6 | eingefügt | - |
 | 06.02.2007 | 05.09.2007 | § 4 Abs. 7 | eingefügt | - |
 | 19.06.2012 | 22.09.2012 | § 11 Abs. 1, lit. 12. | geändert | - |
+| 10.12.2013 | 01.08.2014 | § 18 Abs. 1 | geändert | - |
+| 10.12.2013 | 01.08.2014 | § 18 Abs. 2 | geändert | - |
+| 10.12.2013 | 01.08.2014 | § 18 Abs. 3 | eingefügt | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -772,7 +776,9 @@ KB 23.11.1985
 | Titel (III.) 4. | 02.11.2004 | 06.09.2005 | geändert | - |
 | § 16 | 02.11.2004 | 06.09.2005 | totalrevidiert | - |
 | § 17 | 02.11.2004 | 06.09.2005 | aufgehoben | - |
-| § 18 | 02.11.2004 | 06.09.2005 | totalrevidiert | - |
+| § 18 Abs. 1 | 10.12.2013 | 01.08.2014 | geändert | - |
+| § 18 Abs. 2 | 10.12.2013 | 01.08.2014 | geändert | - |
+| § 18 Abs. 3 | 10.12.2013 | 01.08.2014 | eingefügt | - |
 | § 19 | 02.11.2004 | 06.09.2005 | totalrevidiert | - |
 | § 20 | 02.11.2004 | 06.09.2005 | totalrevidiert | - |
 | § 21 | 02.11.2004 | 06.09.2005 | aufgehoben | - |
