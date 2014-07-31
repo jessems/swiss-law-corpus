@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 111.100"
 title: "Gemeindeordnung der Bürgergemeinde der Stadt Basel"
 lang: "de"
-version: "2012-09-22"
-source: "https://www.lexfind.ch/tolv/22034/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/22037/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5028"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gemeindeordnung
 BaB 111.100
 
 Gemeindeordnung der Bürgergemeinde der Stadt Basel 1)
-Vom 22. Oktober 1985 (Stand 22. September 2012)
+Vom 22. Oktober 1985 (Stand 1. August 2014)
 Der Weitere Bürgerrat der Stadt Basel erlässt
 gemäss den §§ 9 und 10 des Gemeindegesetzes vom 17. Oktober
 1984 2) für die Bürgergemeinde der Stadt Basel
@@ -22,8 +22,8 @@ folgende Gemeindeordnung:
 
 I. Bestand
 § 1.
-Auf dem Gebiet der Einwohnergemeinde der Stadt Basel besteht
-die Bürgergemeinde der Stadt Basel.
+Auf dem Gebiet der Einwohnergemeinde der Stadt Basel besteht die
+Bürgergemeinde der Stadt Basel.
 1
 
 II. Aufgaben und Führungsinstrumente 3)
@@ -100,7 +100,7 @@ Globalkredite
 
 Globalkredite enthalten alle Aufwendungen und Erträge, die zur Erreichung der Ziele und zur Umsetzung der Vorgaben nötig sind.
 2
-Sowohl Aufwendungen als auch Erträge sind darzustellen. Beschlossen wird die Differenz zwischen Aufwand und Ertrag (Nettokredit).
+Sowohl Aufwendungen als auch Erträge sind darzustellen. Beschlos-sen wird die Differenz zwischen Aufwand und Ertrag (Nettokredit).
 1
 
 § 2d. 10)
@@ -284,17 +284,15 @@ Gemeindeordnung
 BaB 111.100
 
 Mitglieder des Bürgergemeinderates dürfen nicht als persönliche
-Mitarbeitende des Gesamtbürgerrates oder eines einzelnen Bürgerrates regelmässig und massgeblich den Bürgerrat bei seinen Beschlüssen und Entscheiden beraten und bei deren Vorbereitung mitwirken.
-Mitglieder des Bürgergemeinderates oder des Bürgerrates der Stadt
-Basel dürfen insbesondere nicht gleichzeitig Mitarbeitende der Zentralen Dienste der Bürgergemeinde der Stadt Basel sein oder als
-leitende Angestellte in einem Arbeitsverhältnis mit einer Institution
-der Bürgergemeinde oder mit der Christoph Merian Stiftung stehen.
-Im Einzelfall entscheidet der Bürgerrat abschliessend. 22)
+Mitarbeitende des Gesamtbürgerrates oder eines einzelnen Bürgerrates regelmässig und massgeblich den Bürgerrat bei seinen Beschlüssen
+und Entscheiden beraten und bei deren Vorbereitung mitwirken. Mitglieder des Bürgergemeinderates oder des Bürgerrates der Stadt Basel dürfen insbesondere nicht gleichzeitig Mitarbeitende der Zentralen Dienste der Bürgergemeinde der Stadt Basel sein oder als leitende
+Angestellte in einem Arbeitsverhältnis mit einer Institution der Bürgergemeinde oder mit der Christoph Merian Stiftung stehen. Im Einzelfall entscheidet der Bürgerrat abschliessend. 22)
 6
 Niemand kann gleichzeitig Mitglied der Aufsichtskommission und
 der Kommission der Christoph Merian Stiftung sein. 23)
 7
-Niemand kann gleichzeitig Mitglied des Verwaltungsrates der Sozialhilfe und Mitglied der Aufsichtskommission oder der Sachkommission Sozialhilfe sein. 24)
+Niemand kann gleichzeitig Mitglied des Verwaltungsrates der Sozialhilfe und Mitglied der Aufsichtskommission oder der Sachkommission
+Sozialhilfe sein. 24)
 5
 
 § 5.
@@ -453,7 +451,8 @@ Bürgerratsschreiberin;
 Bewilligung von Ausgaben, soweit sie die Kompetenz des
 Bürgerrates übersteigen;
 14.
-Beschlussfassung über die Aufnahme von Darlehen und Gemeindeanleihen;
+Beschlussfassung über die Aufnahme von Darlehen und
+Gemeindeanleihen;
 15.
 Bewilligung von Grundstückgeschäften, soweit sie die Kompetenz des Bürgerrates übersteigen;
 16.
@@ -462,7 +461,8 @@ die Kompetenz des Bürgerrates übersteigen;
 17.
 Oberaufsicht über die der Bürgergemeinde zugeordneten
 Stiftungen und Korporationen;
-
+18. 40) Verwendung des der Bürgergemeinde zustehenden Anteils
+am Ertrag der Christoph Merian Stiftung im Rahmen des Beschlusses über den Leistungsauftrag.
 § 11 Ziff. 3b eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
 § 11 Ziff. 3c eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
 § 11 Ziff. 3d eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
@@ -479,8 +479,9 @@ Stiftungen und Korporationen;
 § 11 Ziff. 12 aufgehoben durch BGB vom 19. 6. 2012 (wirksam seit 22. 9.
 2012).
 39)
-§ 11 Ziff. 12a eingefügt durch BGB vom 17. 12. 1991 (wirksam seit 11. 3.
-1992).
+§ 11 Ziff. 12a eingefügt durch BGB vom 17. 12. 1991 (wirksam seit 11. 3. 1992).
+40)
+§ 11 Ziff. 18 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
 31)
 32)
 33)
@@ -488,12 +489,9 @@ Stiftungen und Korporationen;
 7
 
 BaB 111.100
+§ 12.
 
 Basel: Bürgergemeinde
-
-18. 40) Verwendung des der Bürgergemeinde zustehenden Anteils
-am Ertrag der Christoph Merian Stiftung im Rahmen des Beschlusses über den Leistungsauftrag.
-§ 12.
 
 Fakultatives Referendum und Genehmigungsvorbehalt
 
@@ -540,26 +538,7 @@ Der Bürgergemeinderat wählt aus seiner Mitte die 7 Mitglieder der
 Aufsichtskommission.
 1
 
-§ 11 Ziff. 18 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9.
-2005).
-§ 12 Abs. 1 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-42)
-§ 12a eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-43)
-§ 12b eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-44)
-§ 12c eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-40)
-
-41)
-
-8
-
-Gemeindeordnung
-
 § 12d. 45)
-
-BaB 111.100
 
 Zuständigkeiten
 
@@ -567,7 +546,27 @@ Die Aufsichtskommission prüft die folgenden Geschäfte zuhanden
 des Bürgergemeinderats:
 1.
 Grundsätzliche Personal- und Finanzfragen;
+1
+
+§ 12 Abs. 1 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
+§ 12a eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
+§ 12b eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
+44)
+§ 12c eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
+45)
+§ 12d eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
+41)
+42)
+43)
+
+8
+
+Gemeindeordnung
+
+BaB 111.100
+
 2.
+
 Leistungsaufträge, soweit nicht eine Sachkommission zuständig ist;
 3.
 Produktesummenbudgets, Produktesummenrechnungen und
@@ -583,7 +582,6 @@ weitere Geschäfte, die ihr vom Bürgergemeinderat zugewiesen werden.
 Die Aufsichtskommission erstattet dem Bürgergemeinderat mindestens einmal jährlich Bericht über ihre Feststellungen und stellt Antrag.
 3
 Sie kann ausnahmsweise Sachverständige beiziehen.
-1
 
 (III.2a) b) Die Sachkommissionen
 § 12e. 46)
@@ -613,23 +611,24 @@ die Vorberatung der Leistungsaufträge;
 die Prüfung der Leistungsaufträge (Ergebnisprüfung).
 3
 Die Sachkommissionen können innerhalb ihres Aufgabenbereichs
-von sich aus Probleme aufgreifen und parlamentarische Vorstösse
-einreichen.
+von sich aus Probleme aufgreifen und parlamentarische Vorstösse einreichen.
 1
 
 § 12g. 48)
-1
 
 Arbeitsweise
 
 Die Sachkommissionen pflegen den Kontakt zu den Institutionen.
+Die Sachkommissionen laden in der Regel den entsprechenden Leitungsausschuss an ihre Sitzungen ein.
+3
+Sie können ausnahmsweise Sachverständige beiziehen.
+1
+2
 
-§ 12d eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
 § 12e eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
 § 12f eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
 48)
 § 12g eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-45)
 46)
 47)
 
@@ -638,11 +637,6 @@ Die Sachkommissionen pflegen den Kontakt zu den Institutionen.
 BaB 111.100
 
 Basel: Bürgergemeinde
-
-Die Sachkommissionen laden in der Regel den entsprechenden Leitungsausschuss an ihre Sitzungen ein.
-3
-Sie können ausnahmsweise Sachverständige beiziehen.
-2
 
 (III.) 3. Der Bürgerrat
 § 13.
@@ -684,14 +678,19 @@ Leitung der Gemeindeverwaltung;
 Verwaltung des Bürgergutes im Rahmen seiner Ausgabenbefugnisse;
 6.
 Vorbereitung und Vollzug der Beschlüsse des Bürgergemeinderates;
+7. 53) …
 1
 
 § 13 Abs. 3 in der Fassung des BGB vom 5. 11. 1991 (wirksam seit 1. 9. 1993).
 § 13 Abs. 4 aufgehoben durch BGB vom 5. 11. 1991 (wirksam seit 1. 9. 1993).
-§ 14 Abs. 2, Einleitungssatz, in der Fassung des BGB vom 3. 4. 2001 (wirksam seit 1. 7. 2001).
+§ 14 Abs. 2, Einleitungssatz, in der Fassung des BGB vom 3. 4. 2001 (wirksam
+seit 1. 7. 2001).
 52)
 § 14 Abs. 2 Ziff. 4 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9.
 2005).
+53)
+§ 14 Abs. 2 Ziff. 7 aufgehoben durch den BGB vom 2. 11. 2004 (wirksam seit
+6. 9. 2005).
 49)
 50)
 51)
@@ -702,7 +701,6 @@ Gemeindeordnung
 
 BaB 111.100
 
-7. 53) …
 7a. 54) Beschluss der Produkte mit den entsprechenden Produktekrediten und Abschluss der Leistungsvereinbarungen;
 7b. 55) Beschluss über die Ergebnisse der Finanzbuchhaltung (Rechnungswesen);
 8.
@@ -723,17 +721,16 @@ Information der Bevölkerung.
 Finanz- und Verwaltungsvermögen
 
 Der Bürgerrat verwaltet das Finanz- und Verwaltungsvermögen.
-2
 Für die Zuteilung der Vermögenswerte der Bürgergemeinde zum Finanz- oder Verwaltungsvermögen sind die kantonalen Bestimmungen
 massgebend.
 1
+2
 
 § 14b. 58)
 
 Finanzvermögen
 
-Als Finanzvermögen gelten Vermögenswerte, die nicht direkt der
-Erfüllung einer bestimmten Aufgabe der Bürgergemeinde dienen und
+Als Finanzvermögen gelten Vermögenswerte, die nicht direkt der Erfüllung einer bestimmten Aufgabe der Bürgergemeinde dienen und
 ohne Beeinträchtigung einer der Bürgergemeinde übertragenen Aufgabe erworben, veräussert oder umgelagert werden können, sowie
 von Dritten geäufnete Fonds.
 2
@@ -746,18 +743,19 @@ im Jahresbericht über sämtliche abgewickelten Liegenschaftsgeschäfte einzeln,
 b)
 mit der Rechnungsablage über sämtliche Anlagen und übrigen Transaktionen im Bereich der Finanzanlagen einzeln und
 über die Finanzmitteldispositionen zusammenfassend.
+4
+Der Bürgerrat verfügt abschliessend über die Verwendung des der
+Bürgergemeinde zustehenden Anteils am Ertrag der Christoph Merian Stiftung bis höchstens CHF 100'000 im Jahr.
 1
 
-§ 14 Abs. 2 Ziff. 7 aufgehoben durch den BGB vom 2. 11. 2004 (wirksam seit
-6. 9. 2005).
-§ 14 Abs. 2 Ziff. 7a beigefügt durch den BGB vom 2. 11. 2004 (wirksam seit
-6. 9. 2005).
+§ 14 Abs. 2 Ziff. 7a beigefügt durch den BGB vom 2. 11. 2004 (wirksam seit 6.
+9. 2005).
 55)
-§ 14 Abs. 2 Ziff. 7b beigefügt durch den BGB vom 2. 11. 2004 (wirksam seit
-6. 9. 2005).
+§ 14 Abs. 2 Ziff. 7b beigefügt durch den BGB vom 2. 11. 2004 (wirksam seit 6.
+9. 2005).
 56)
-§ 14 Abs. 2 Ziff. 8a beigefügt durch den BGB vom 2. 11. 2004 (wirksam seit
-6. 9. 2005).
+§ 14 Abs. 2 Ziff. 8a beigefügt durch den BGB vom 2. 11. 2004 (wirksam seit 6.
+9. 2005).
 57)
 § 14a eingefügt durch BGB vom 17. 12. 1991 (wirksam seit 11. 3. 1992).
 58)
@@ -765,36 +763,26 @@ mit der Rechnungsablage über sämtliche Anlagen und übrigen Transaktionen im B
 59)
 § 14b Abs. 3 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9.
 2005).
-53)
-
 54)
 
 11
 
 BaB 111.100
+§ 15.
 
 Basel: Bürgergemeinde
 
-Der Bürgerrat verfügt abschliessend über die Verwendung des der
-Bürgergemeinde zustehenden Anteils am Ertrag der Christoph Merian Stiftung bis höchstens CHF 100'000 im Jahr.
-4
-
-§ 15.
-
 Verwaltungsvermögen 60)
 
-Als Verwaltungsvermögen gelten Vermögenswerte, welche direkt
-der Erfüllung einer bestimmten Aufgabe der Bürgergemeinde dienen. 61)
+Als Verwaltungsvermögen gelten Vermögenswerte, welche direkt der
+Erfüllung einer bestimmten Aufgabe der Bürgergemeinde dienen. 61)
 2
 Der Bürgerrat beschliesst Investitionen bis CHF 1'000'000 im Einzelfall. 62)
 3
 Über gebundene Ausgaben verfügt der Bürgerrat abschliessend. 63)
 4
 Der Bürgerrat kann abschliessend bis zum Betrage von
-CHF 1'500'000 Liegenschaften erwerben, verkaufen und mit Baurechten belasten. Diese Kompetenzsumme erhöht sich auf den doppelten
-Betrag, wenn die Aufsichtskommission des Bürgergemeinderates zustimmt. Als Kompetenzsumme gilt beim Erwerb von Immobiliengesellschaften der Verkehrswert der Liegenschaft, bei Tauschgeschäften
-die Differenz der Verkehrswerte der zu tauschenden Liegenschaften.
-Für Gantkäufe in der Stadt Basel ist der Bürgerrat abschliessend zuständig. 64)
+CHF 1'500'000 Liegenschaften erwerben, verkaufen und mit Baurechten belasten. Diese Kompetenzsumme erhöht sich auf den doppelten Betrag, wenn die Aufsichtskommission des Bürgergemeinderates zustimmt. Als Kompetenzsumme gilt beim Erwerb von Immobiliengesellschaften der Verkehrswert der Liegenschaft, bei Tauschgeschäften die Differenz der Verkehrswerte der zu tauschenden Liegenschaften. Für Gantkäufe in der Stadt Basel ist der Bürgerrat abschliessend zuständig. 64)
 1
 
 (III.) 4. Einbürgerungskommission 65)
@@ -806,18 +794,21 @@ Dem Bürgerrat steht eine Einbürgerungskommission zur Seite, welcher er einen T
 
 Bestand
 
-§ 18. 68)
+§ 18.
 
 Zusammensetzung
 
-Die Einbürgerungskommission besteht aus dem Präsidenten/der
-Präsidentin, dem Statthalter/der Statthalterin und den entsprechenden Mitgliedern.
+Die Einbürgerungskommission besteht aus der Präsidentin oder dem
+Präsidenten, der Statthalterin oder dem Statthalter sowie weiteren 10
+Mitgliedern. 68)
 2
-Die Anzahl der Mitglieder beträgt 9.
+Die Einbürgerungskommission tagt in der Regel in getrennten Kammern, die durch die Präsidentin oder den Präsidenten beziehungsweise durch die Statthalterin oder den Statthalter geleitet werden. 69)
+3
+Ausnahmsweise kann die Leitung einer Kammer durch die Präsidentin oder den Präsidenten beziehungsweise durch die Statthalterin oder
+den Statthalter auf ein Mitglied übertragen werden. 70)
 1
 
-§ 15 Titel in der Fassung des BGB vom 17. 12. 1991 (wirksam seit 11. 3.
-1992).
+§ 15 Titel in der Fassung des BGB vom 17. 12. 1991 (wirksam seit 11. 3. 1992).
 § 15 Abs. 1 in der Fassung des BGB vom 17. 12. 1991 (wirksam seit 11. 3.
 1992).
 62)
@@ -834,16 +825,19 @@ Titel in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
 67)
 § 17 aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
 68)
-§ 18 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
+§ 18 Abs. 1 in der Fassung des BGB vom 10. 12. 2013 (wirksam seit 1. 8. 2014).
+69)
+§ 18 Abs. 2 in der Fassung des BGB vom 10. 12. 2013 (wirksam seit 1. 8. 2014).
+70)
+§ 18 Abs. 3 beigefügt durch BGB vom 10. 12. 2013 (wirksam seit 1. 8. 2014).
 60)
-
 61)
 
 12
 
 Gemeindeordnung
 
-§ 19. 69)
+§ 19. 71)
 
 BaB 111.100
 
@@ -855,7 +849,7 @@ Alle übrigen Mitglieder der Einbürgerungskommission werden
 durch den Bürgergemeinderat aus den in der Bürgergemeinde Stimmberechtigten gewählt.
 1
 
-§ 20. 70)
+§ 20. 72)
 
 Aufgaben und Befugnisse
 
@@ -863,12 +857,12 @@ Die Einbürgerungskommission begutachtet alle Begehren um Aufnahme in das Bürge
 Durchführung von Bürgerkundekursen.
 1
 
-§ 21. 71)
+§ 21. 73)
 
 Ausgabenbefugnis
 
-(III.) 5. Die Departemente 72)
-§ 21a. 73)
+(III.) 5. Die Departemente 74)
+§ 21a. 75)
 
 Bestand
 
@@ -897,20 +891,20 @@ Mitte des Bürgerrats zudem eine Statthalterin oder ein Statthalter zugeordnet.
 § 19 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
 § 20 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
 § 21 aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-72)
+74)
 5. Abschnitt (beigefügt durch BGB vom 27. 4. 1999) in der Fassung des BGB
 vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-73)
+75)
 § 21a (beigefügt durch BGB vom 27. 4. 1999) in der Fassung des BGB vom 2.
 11. 2004 (wirksam seit 6. 9. 2005).
-69)
-70)
 71)
+72)
+73)
 
 13
 
 BaB 111.100
-§ 21b. 74)
+§ 21b. 76)
 
 Basel: Bürgergemeinde
 
@@ -924,8 +918,8 @@ beziehungsweise der Christoph Merian Stiftung.
 Der Bürgerrat bestimmt die weiteren Zuständigkeiten mittels Reglement.
 1
 
-(III.)5A. Die Kommission der Christoph Merian Stiftung 75)
-§ 21c. 76)
+(III.)5A. Die Kommission der Christoph Merian Stiftung 77)
+§ 21c. 78)
 
 Zuständigkeiten
 
@@ -939,8 +933,8 @@ Vorbereitung der Leistungsaufträge zuhanden des Bürgergemeinderats;
 3.
 Vollzug der Leistungsvereinbarungen;
 4.
-Beschluss der Rechnung und des Jahresberichts zuhanden
-der zuständigen Organe der Bürgergemeinde;
+Beschluss der Rechnung und des Jahresberichts zuhanden der
+zuständigen Organe der Bürgergemeinde;
 5.
 Bewirtschaftung des Finanzvermögens und der ihr zugeordneten unselbständigen Stiftungen und Fonds;
 6.
@@ -953,8 +947,8 @@ Genehmigung der Bestimmungen über die Organisation der
 Direktion.
 1
 
-(III.)5B. Die Leitungsausschüsse 77)
-§ 21d. 78)
+(III.)5B. Die Leitungsausschüsse 79)
+§ 21d. 80)
 
 Bestand
 
@@ -964,21 +958,21 @@ Der Leitungsausschuss besteht aus der Departementsvorsteherin
 oder dem Departementsvorsteher, der Statthalterin oder dem Statthalter und der Direktorin oder dem Direktor.
 1
 
-§ 21b (beigefügt durch BGB vom 27. 4. 1999) in der Fassung des BGB vom
-2. 11. 2004 (wirksam seit 6. 9. 2005).
-75)
-Abschnittstitel 5A. eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9.
-2005).
-76)
-§ 21c (beigefügt durch BGB vom 27. 4. 1999) in der Fassung des BGB vom 2.
+§ 21b (beigefügt durch BGB vom 27. 4. 1999) in der Fassung des BGB vom 2.
 11. 2004 (wirksam seit 6. 9. 2005).
 77)
-Abschnittstitel 5B. eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9.
+Abschnittstitel 5A. eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9.
 2005).
 78)
-§ 21d (beigefügt durch BGB vom 27. 4. 1999) in der Fassung des BGB vom
-2. 11. 2004 (wirksam seit 6. 9. 2005).
-74)
+§ 21c (beigefügt durch BGB vom 27. 4. 1999) in der Fassung des BGB vom 2.
+11. 2004 (wirksam seit 6. 9. 2005).
+79)
+Abschnittstitel 5B. eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9.
+2005).
+80)
+§ 21d (beigefügt durch BGB vom 27. 4. 1999) in der Fassung des BGB vom 2.
+11. 2004 (wirksam seit 6. 9. 2005).
+76)
 
 14
 
@@ -994,7 +988,7 @@ Die Zuständigkeiten des Leitungsausschusses werden bei der Christoph Merian Sti
 Für die Sozialhilfe der Stadt Basel besteht zusätzlich ein Verwaltungsrat i.S. der §§ 21h bis 21k.
 3
 
-§ 21e. 79)
+§ 21e. 81)
 
 Zuständigkeiten
 
@@ -1010,23 +1004,23 @@ wahr, welche nicht gemäss §§ 21j und 21k dem Verwaltungsrat übertragen sind.
 Der Bürgerrat bestimmt die weiteren Zuständigkeiten der Leitungsausschüsse mittels Reglement.
 1
 
-(III.)5C. Die Direktionen 80)
-§ 21f. 81)
+(III.)5C. Die Direktionen 82)
+§ 21f. 83)
 
 Bestand
 
 Die Institutionen, die Christoph Merian Stiftung und die Zentralen
 Dienste werden von Direktorinnen und Direktoren geführt.
 2
-Diese vollziehen die Beschlüsse der Organe der Bürgergemeinde
-Basel.
+Diese vollziehen die Beschlüsse der Organe der Bürgergemeinde Basel.
 1
 
-§ 21g. 82)
+§ 21g. 84)
 
 Zuständigkeiten
 
-Die Direktionen stellen sicher, dass die ihnen zustehenden Aufgaben im Rahmen der Vorgaben erfüllt werden.
+Die Direktionen stellen sicher, dass die ihnen zustehenden Aufgaben
+im Rahmen der Vorgaben erfüllt werden.
 2
 Sie setzen die erforderlichen Führungsinstrumente ein und erfassen
 alle zur betrieblichen Steuerung notwendigen Daten, bereiten diese
@@ -1041,15 +1035,15 @@ Stiftung selber bestimmen.
 11. 2004 (wirksam seit 6. 9. 2005).
 Abschnittstitel 5C. eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9.
 2005).
-81)
+83)
 § 21f (beigefügt durch BGB vom 27. 4. 1999) in der Fassung des BGB vom 2.
 11. 2004 (wirksam seit 6. 9. 2005).
-82)
+84)
 § 21g (beigefügt durch BGB vom 27. 4. 1999) in der Fassung des BGB vom 2.
 11. 2004 (wirksam seit 6. 9. 2005).
-79)
+81)
 
-80)
+82)
 
 15
 
@@ -1057,20 +1051,21 @@ BaB 111.100
 
 Basel: Bürgergemeinde
 
-(III.)6. Partnerschaftssystem 83)
-§ 21h. 84)
+(III.)6. Partnerschaftssystem 85)
+§ 21h. 86)
 
 Grundsatz
 
 Die Sozialhilfe der Stadt Basel wird von einem Verwaltungsrat geleitet.
 2
-Der Verwaltungsrat setzt sich aus drei Vertreterinnen oder Vertretern der Bürgergemeinde, darunter die Präsidentin oder der Präsident, und drei Vertreterinnen oder Vertretern des Kantons, darunter
-die Statthalterin oder der Statthalter, zusammen.
+Der Verwaltungsrat setzt sich aus drei Vertreterinnen oder Vertretern der Bürgergemeinde, darunter die Präsidentin oder der Präsident,
+und drei Vertreterinnen oder Vertretern des Kantons, darunter die
+Statthalterin oder der Statthalter, zusammen.
 3
-… 85)
+… 87)
 1
 
-§ 21i. 86)
+§ 21i. 88)
 
 Wahl
 
@@ -1078,14 +1073,12 @@ Der Bürgerrat bestimmt auf die Dauer seiner eigenen Amtszeit aus
 dem Kreis seiner Mitglieder zwei Vertreterinnen oder Vertreter, darunter die Präsidentin oder der Präsident des Verwaltungsrates, in den
 Verwaltungsrat der Sozialhilfe der Stadt Basel.
 2
-Eine Vertreterin oder ein Vertreter in den Verwaltungsrat der Sozialhilfe der Stadt Basel wird durch den Bürgergemeinderat auf die
-Dauer seiner eigenen Amtszeit aus dem Kreis seiner Mitglieder
-gewählt.
+Eine Vertreterin oder ein Vertreter in den Verwaltungsrat der Sozialhilfe der Stadt Basel wird durch den Bürgergemeinderat auf die Dauer seiner eigenen Amtszeit aus dem Kreis seiner Mitglieder gewählt.
 3
-… 87)
+… 89)
 1
 
-§ 21j. 88)
+§ 21j. 90)
 
 Aufgaben und Befugnisse des Verwaltungsrates
 
@@ -1094,10 +1087,10 @@ Kanton und der Bürgergemeinde die Geschäfte der Sozialhilfe der
 Stadt Basel. Die erlassenen Ordnungen und Reglemente der Bürgergemeinde gelten sinngemäss, soweit die Leistungsvereinbarung nichts
 anderes bestimmt.
 2
-… 89)
+… 91)
 1
 
-§ 21k. 90)
+§ 21k. 92)
 
 Ausgabenbefugnis des Verwaltungsrates
 
@@ -1109,23 +1102,21 @@ Bürgergemeinde.
 
 6. Abschn. beigefügt durch BGB vom 3. 4. 2001 (wirksam seit 1. 7. 2001).
 § 21h beigefügt durch BGB vom 3. 4. 2001 (wirksam seit 1. 7. 2001).
-85)
+87)
 § 21h Abs. 3 aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9.
 2005).
-86)
-§ 21i beigefügt durch BGB vom 3. 4. 2001 (wirksam seit 1. 7. 2001).
-87)
-§ 21i Abs. 3 aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9.
-2005).
 88)
-§ 21j beigefügt durch BGB vom 3. 4. 2001 (wirksam seit 1. 7. 2001).
+§ 21i beigefügt durch BGB vom 3. 4. 2001 (wirksam seit 1. 7. 2001).
 89)
-§ 21j Abs. 2 aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9.
-2005).
+§ 21i Abs. 3 aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
 90)
+§ 21j beigefügt durch BGB vom 3. 4. 2001 (wirksam seit 1. 7. 2001).
+91)
+§ 21j Abs. 2 aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
+92)
 § 21k beigefügt durch BGB vom 3. 4. 2001 (wirksam seit 1. 7. 2001).
-83)
-84)
+85)
+86)
 
 16
 
@@ -1137,38 +1128,37 @@ Die Verwaltungsratsmitglieder der Bürgergemeinde bilden den Stiftungsrat. Sie g
 mit Einschluss des Ertrages im Rahmen der Bestimmungen des Stifters abschliessend.
 3
 
-§ 21l. 91)
+§ 21l. 93)
 
 Kompetenzen des Beratungsausschusses
 
-IV. Gemeindeverwaltung 92)
+IV. Gemeindeverwaltung 94)
 (IV.)1. Zentralverwaltung
-§ 22. 93)
+§ 22. 95)
 
 (IV.)2. Bürgerspital
-§ 23. 94)
+§ 23. 96)
 
 (IV.)3. Sozialhilfe der Stadt Basel
-§ 24. 95)
+§ 24. 97)
 
 (IV.)4. Bürgerliches Waisenhaus
-§ 25. 96)
+§ 25. 98)
 
 § 21l (beigefügt durch BGB vom 3. 4. 2001) aufgehoben durch BGB vom 2.
 11. 2004 (wirksam seit 6. 9. 2005).
-Abschn. IV aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9.
-2005).
-93)
-§ 22 aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-94)
-§ 23 aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
+Abschn. IV aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
 95)
-§ 24 aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
+§ 22 aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
 96)
+§ 23 aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
+97)
+§ 24 aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
+98)
 § 25 aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-91)
+93)
 
-92)
+94)
 
 17
 
@@ -1182,14 +1172,11 @@ V. Stiftungen
 
 Aufsicht und Kommission
 
-Gemäss testamentarischer Bestimmung und § 4 des Ausscheidungsvertrages vom 6. Juni 1876 in Verbindung mit § 21 lit. c des Gemeindegesetzes vom 17. Oktober 1984 steht die Christoph Merian
-Stiftung unter der Aufsicht der Bürgergemeinde und ist von einer
-vom Bürgerrat zu wählenden Kommission zu leiten.
+Gemäss testamentarischer Bestimmung und § 4 des Ausscheidungsvertrages vom 6. Juni 1876 in Verbindung mit § 21 lit. c des Gemeindegesetzes vom 17. Oktober 1984 steht die Christoph Merian Stiftung unter der Aufsicht der Bürgergemeinde und ist von einer vom
+Bürgerrat zu wählenden Kommission zu leiten.
 2
 Die Kommission besteht aus dem Präsidenten/der Präsidentin, dem
-Statthalter/der Statthalterin und fünf Mitgliedern, die unter Berücksichtigung der Bestimmungen und Wünsche der Ehegatten Merian
-gewählt werden. Präsident/Präsidentin und Statthalter/Statthalterin
-werden vom Bürgerrat aus seiner Mitte bestimmt.
+Statthalter/der Statthalterin und fünf Mitgliedern, die unter Berücksichtigung der Bestimmungen und Wünsche der Ehegatten Merian gewählt werden. Präsident/Präsidentin und Statthalter/Statthalterin werden vom Bürgerrat aus seiner Mitte bestimmt.
 1
 
 § 27.
@@ -1208,10 +1195,10 @@ Die Kommission der Christoph Merian Stiftung leitet die Geschäfte
 der Stiftung und verwaltet deren Vermögen nach den Bestimmungen
 des Merianschen Testaments und nach einem vom Bürgerrat zu genehmigenden Reglement.
 2
-… 97)
+… 99)
 1
 
-§ 29. 98)
+§ 29. 100)
 
 Ausgabenbefugnis
 
@@ -1224,8 +1211,8 @@ hat.
 Im Übrigen gelten die Bestimmungen der §§ 27 bis 29 sinngemäss.
 1
 
-97)
-98)
+99)
+100)
 
 § 28 Abs. 2 aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
 § 29 aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
@@ -1242,12 +1229,11 @@ VI. Korporationen
 Bestand und Aufsicht
 
 Die E. Zünfte, die Ehrengesellschaften Kleinbasels, die Vorstadtgesellschaften und die Bürgerkorporation Kleinhüningen sind
-der Aufsicht der Bürgergemeinde unterstellt gemäss § 5 des Ausscheidungsvertrages vom 6. Juni 1876, § 12 des Gesetzes betreffend die
-Verschmelzung der Gemeinde Kleinhüningen mit der Stadt Basel
-vom 10. Oktober 1907 und Ziff. 2 der diesbezüglichen Vereinbarung
-zwischen dem Bürgerrat Basel und dem Bürgerrat von Kleinhüningen
-vom 11. Oktober 1906 sowie § 21 lit. c des Gemeindegesetzes vom 17.
-Oktober 1984.
+der Aufsicht der Bürgergemeinde unterstellt gemäss § 5 des Ausscheidungsvertrages vom 6. Juni 1876, § 12 des Gesetzes betreffend die Verschmelzung der Gemeinde Kleinhüningen mit der Stadt Basel vom 10.
+Oktober 1907 und Ziff. 2 der diesbezüglichen Vereinbarung zwischen
+dem Bürgerrat Basel und dem Bürgerrat von Kleinhüningen vom 11.
+Oktober 1906 sowie § 21 lit. c des Gemeindegesetzes vom 17. Oktober
+1984.
 1
 
 § 32.
@@ -1261,8 +1247,8 @@ bei den Ehrengesellschaften Kleinbasels auch den Statthalter.
 2
 Bei den Vorstadtgesellschaften legt der Bürgerrat die Vorstadtbezirke fest und regelt die Wahl des Vorstandes.
 3
-Der Bürgerrat regelt die Wählbarkeit der Vorstandsmitglieder; deren Amtsdauer beträgt sechs Jahre, wobei alle drei Jahre die Hälfte
-erneuert wird.
+Der Bürgerrat regelt die Wählbarkeit der Vorstandsmitglieder; deren
+Amtsdauer beträgt sechs Jahre, wobei alle drei Jahre die Hälfte erneuert wird.
 4
 Der Vorstand leitet die Geschäfte, nimmt Neuaufnahmen vor und
 verwaltet das Vermögen.
@@ -1278,8 +1264,7 @@ erhalten.
 Erwerb und Verkauf von Liegenschaften, deren Verpfändung und
 Belastung mit Baurechten, Verwendung von Vermögenswerten für
 Neubauten und grössere Umbauten oder für andere Unternehmungen sowie Verkauf und Verpfändung von Altertümern, Dokumenten,
-Kunst- und Wertgegenständen unterliegen der Genehmigung des
-Bürgerrates.
+Kunst- und Wertgegenständen unterliegen der Genehmigung des Bürgerrates.
 3
 Die Korporationen haben ihre Jahresrechnung dem Bürgerrat jährlich zur Genehmigung vorzulegen.
 1
@@ -1324,26 +1309,24 @@ Beschluss des Weitern Bürgerrates betreffend Organisation
 der drei E. Gesellschaften Kleinbasels vom 2. Dezember
 1897;
 3.
-Beschluss des Weitern Bürgerrates betreffend die Organisation der Vorstadt-Gesellschaften Gross-Basels vom 3. Juli
-1883;
+Beschluss des Weitern Bürgerrates betreffend die Organisation der Vorstadt-Gesellschaften Gross-Basels vom 3. Juli 1883;
 4.
 Beschluss des Weitern Bürger-Rates betreffend Organisation
 der Bürger-Korporation Kleinhüningen vom 18. Juni 1908.
 1
 
-§ 36a. 99)
+§ 36a. 101)
 
 Diese Gemeindeordnung ist nach erfolgter Genehmigung durch den
 Regierungsrat zu publizieren. Sie unterliegt dem Referendum und
-wird gleichzeitig mit dem Gemeindegesetz vom 17. Oktober 1984
-wirksam. 100)
+wird gleichzeitig mit dem Gemeindegesetz vom 17. Oktober 1984 wirksam. 102)
 
-99)
+101)
 
-100)
+102)
 
-§ 36a (eingefügt durch BGB vom 8. 11. 1994) aufgehoben durch BGB vom
-27. 4. 1999 (wirksam seit 1. 1. 1999, publiziert am 12. 6. 1999).
+§ 36a (eingefügt durch BGB vom 8. 11. 1994) aufgehoben durch BGB vom 27.
+4. 1999 (wirksam seit 1. 1. 1999, publiziert am 12. 6. 1999).
 Vom RR genehmigt am 12. 11. 1985. Diese Gemeindeordnung ist nicht wie
 das Gemeindegesetz am 1. 1. 1986, sondern erst am 18. 6. 1986 wirksam
 geworden, nachdem sie in der Volksabstimmung vom 6./8. 6. 1986 angenommen worden war (KtBl 1986 I 883).
