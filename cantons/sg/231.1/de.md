@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "231.1"
 title: "Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung"
 lang: "de"
-version: "2012-01-31"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/231.1/versions/1375/show_as_json"
+version: "2014-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/231.1/versions/1592/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15661"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zur Bundesgesetzgebung über die Berufsbildung
 
 (EG-BB)
 
-vom 23.09.2007 (Stand 31.01.2012)
+vom 23.09.2007 (Stand 01.08.2014)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -34,7 +34,8 @@ als Gesetz:[^3]
 <sup>1</sup> Dieser Erlass regelt:
 
 - a) den Vollzug der eidgenössischen Gesetzgebung über die Berufsbildung einschliesslich die höhere Berufsbildung und die berufsorientierte Weiterbildung;
-- b) die allgemeine Weiterbildung.
+- b) die allgemeine Weiterbildung;
+- c)\* den Gestalterischen Vorkurs für Erwachsene.
 
 # (2.) II. Berufliche Grundbildung
 
@@ -106,7 +107,7 @@ als Gesetz:[^3]
 
 <sup>1</sup> Der Kanton führt Berufsfachschulen. Die Regierung bestimmt die Standorte.
 
-<sup>2</sup> Die Berufsfachschule kann höhere Berufsbildung und Weiterbildung anbieten.
+<sup>2</sup> Die Berufsfachschule kann höhere Berufsbildung und Weiterbildung anbieten. Die zuständige Stelle des Kantons kann die Durchführung des Gestalterischen Vorkurses für Erwachsene einer Berufsfachschule übertragen.\*
 
 <sup>3</sup> Die Regierung kann den Berufsfachschulunterricht Dritten übertragen, wenn diese alle Lernenden im Kanton unterrichten und die Kosten in einem angemessenen Umfang mittragen.
 
@@ -243,6 +244,20 @@ als Gesetz:[^3]
 <sup>1</sup> Berufsinformation, Beratung von Personen bis zum 25. Altersjahr und Beratung von Personen ohne anerkannten Abschluss auf der Sekundarstufe II sind unentgeltlich.
 
 <sup>2</sup> Für weitere Angebote können Gebühren erhoben werden.
+
+## (4.1) IVbis. Gestalterischer Vorkurs für Erwachsene\*
+
+###### Art. 27a\* Angebot, Zweck und Voraussetzungen
+
+<sup>1</sup> Der Gestalterische Vorkurs für Erwachsene vermittelt gestalterische Grundlagen, fördert das selbständige, projektbezogene Arbeiten und begleitet durch gestalterisch-künstlerische Prozesse.
+
+<sup>2</sup> Er dient der Erlangung der Fachhochschulreife oder der allgemeinen Weiterbildung oder Laufbahnentwicklung.
+
+<sup>3</sup> Voraussetzungen für die Aufnahme sind ein bestandener Berufs- oder Mittelschulabschluss und das bestandene Aufnahmeverfahren.
+
+###### Art. 27b\* Schulgeld
+
+<sup>1</sup> Wer den Gestalterischen Vorkurs für Erwachsene absolviert, entrichtet ein Schulgeld von Fr. 6500.– (Vollzeit) und Fr. 9750.– (berufsbegleitend).
 
 # (5.) V. Finanzierung
 
@@ -395,14 +410,6 @@ als Gesetz:[^3]
 
 <sup>1</sup> Dieser Beschluss untersteht dem obligatorischen Finanzreferendum.[^25]
 
-Die Regierung des Kantons St.Gallen
-
-erklärt:[^26]
-
-Das Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung[^27] ist in der Volksabstimmung vom 23. September 2007 mit 54 845 Ja- gegen 8714 Nein-Stimmen angenommen worden[^28] und demnach am 23. September 2007 rechtsgültig geworden.
-
-Der Erlass wird ab 1. Januar 2008 angewendet.
-
 nGS 42-115
 
 # \* Änderungstabelle - Nach Bestimmung
@@ -410,7 +417,12 @@ nGS 42-115
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 42-115 | 23.09.2007 | 01.01.2008 |
+| Art. 1, Abs. 1, c) | eingefügt | 2014–051 | 29.04.2014 | 01.08.2014 |
+| Art. 9, Abs. 2 | geändert | 2014–051 | 29.04.2014 | 01.08.2014 |
 | Art. 18 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
+| Gliederungstitel 4.1 | eingefügt | 2014–051 | 29.04.2014 | 01.08.2014 |
+| Art. 27a | eingefügt | 2014–051 | 29.04.2014 | 01.08.2014 |
+| Art. 27b | eingefügt | 2014–051 | 29.04.2014 | 01.08.2014 |
 | Art. 36 | geändert | 47–43 | 31.01.2012 | *keine Angabe* |
 | Art. 36a | eingefügt | 47–43 | 31.01.2012 | *keine Angabe* |
 
@@ -422,6 +434,11 @@ nGS 42-115
 | 25.01.2011 | *keine Angabe* | Art. 18 | geändert | 47–31 |
 | 31.01.2012 | *keine Angabe* | Art. 36 | geändert | 47–43 |
 | 31.01.2012 | *keine Angabe* | Art. 36a | eingefügt | 47–43 |
+| 29.04.2014 | 01.08.2014 | Art. 1, Abs. 1, c) | eingefügt | 2014–051 |
+| 29.04.2014 | 01.08.2014 | Art. 9, Abs. 2 | geändert | 2014–051 |
+| 29.04.2014 | 01.08.2014 | Gliederungstitel 4.1 | eingefügt | 2014–051 |
+| 29.04.2014 | 01.08.2014 | Art. 27a | eingefügt | 2014–051 |
+| 29.04.2014 | 01.08.2014 | Art. 27b | eingefügt | 2014–051 |
 
 [^1]: ABl 2006, 2733 ff.
 [^2]: Bundesgesetz über die Berufsbildung vom 13. Dezember 2002 (SR 412.10; abgekürzt BBG); eidgenössische Verordnung über die Berufsbildung vom 19. November 2003 (SR 412.101; abgekürzt BBV).
@@ -447,7 +464,4 @@ nGS 42-115
 [^22]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^23]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^24]: nGS 36–76 (sGS 231.1)
-[^25]: Art. 6RIG, sGS 125.1.
-[^26]: Siehe ABl 2007, 3052.
-[^27]: Abstimmungsvorlage siehe ABl 2007, 2454 ff.
-[^28]: Abstimmungsergebnis siehe ABl 2007, 2796 ff.
+[^25]: Art. 6 RIG, sGS 125.1.
