@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.27"
 title: "Convention collective de travail pour le métier d’installateur en chauffage, ventilation et climatisation ainsi que pour le métier d’isoleur dans le canton de Genève"
 lang: "fr"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/171670/fr"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/171671/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31056"
 format: "pdf"
 ---
@@ -238,12 +238,12 @@ Art.
 
 Salaires
 
-3.01(1)
+3.01(3)
 Le salaire est payé à l’heure. Il est fixé, au plus tard, après un mois d’essai. Si un accord n’intervient pas, les salaires minimaux indiqués ci-après sont obligatoirement applicables.
 Les salaires minimaux sont fixés comme suit :
 A Monteur
 
-28,85 F
+29,25 F
 
 B Monteur
 
@@ -265,7 +265,7 @@ C Aide-monteur
 
 24,68 F
 
-Les salaires réels sont augmentés de 57 F par mois (pour un travail à temps complet) ou de 0,33 F de l’heure.
+Les salaires réels sont augmentés de 70 F par mois (pour un travail à temps complet) ou de 0,40 F de l’heure.
 Si pour une raison valable un monteur ne pouvait exécuter un travail suffisant, le salaire serait établi par la Commission paritaire en accord avec l’employeur et le travailleur prévue à
 l’article 6.01.
 Le travail à la tâche est interdit. Des dérogations à ce principe peuvent être admises par la Commission paritaire.
@@ -1386,7 +1386,7 @@ Apprentis
 Les apprentis sont soumis à la présente CCT, à l’exception des dispositions suivantes :
 1.
 
-2.(1)
+2.(3)
 
 Texte de la CCT
 Art. 2.05
@@ -1423,7 +1423,7 @@ Retraite anticipée
 
 Rémunération des apprentis
 
-Les salaires d’apprentissage sont augmentés de 2,55% soit :
+Les apprentis sont rémunérés de la manière suivante :
 Apprentis monteurs en chauffage, monteurs frigoristes, constructeurs d’installations de ventilation
 1 re année
 
@@ -1431,7 +1431,7 @@ Apprentis monteurs en chauffage, monteurs frigoristes, constructeurs d’install
 
 2 e année
 
-1 135 F / mois
+1 150 F / mois
 
 3 e année
 
@@ -1439,12 +1439,12 @@ Apprentis monteurs en chauffage, monteurs frigoristes, constructeurs d’install
 
 4 e année
 
-1 815 F / mois
+1 850 F / mois
 
 Apprentis projeteurs en technique du bâtiment chauffage, ventilation, réfrigération
 1 re année
 
-650 F / mois
+840 F / mois
 
 2 e année
 
@@ -1452,12 +1452,12 @@ Apprentis projeteurs en technique du bâtiment chauffage, ventilation, réfrigé
 
 3 e année
 
-1 480 F / mois
+1 500 F / mois
 
 4 e année
 3.
 
-1 830 F / mois
+1 850 F / mois
 Vacances des apprentis
 
 Les apprentis de moins de vingt ans bénéficient de six semaines de vacances par année en 1 re et 2 e années d’apprentissage, et de cinq semaines en 3 e et 4 e années.
@@ -1489,12 +1489,15 @@ vigueur
 
 18.05.2011
 24.04.2013
+18.06.2014
 
 01.08.2011
 01.07.2013
+01.08.2014
 
 a. ad 2.04, 4.01d, 4.02 : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de
 fête légale et les jours fériés du 10.05.1844)
 Modifications :
 1. n.t. : 3.01, annexe I/2.
 2. n.t. : 4.06/c; a. : 4.06/b
+3. n.t. : 3.01, annexe I/2.
