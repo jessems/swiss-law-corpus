@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.211"
 title: "Reglement über die Notengebung an den basellandschaftlichen Gymnasien"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/15925/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/15930/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3717"
 format: "pdf"
 ---
@@ -13,29 +13,29 @@ format: "pdf"
 
 643.211
 
-Reglement
-über die Notengebung an den basellandschaftlichen
-Gymnasien
-Vom 10. August 2005
-GS 35.0628
+Reglement über die Notengebung an den
+basellandschaftlichen Gymnasien
+Vom 10. August 2005 (Stand 1. August 2014)
 
-Die Bildungs-, Kultur- und Sportdirektion, gestützt auf § 14 der Verordnung vom
-9. November 20041 über Beurteilung, Beförderung, Zeugnis und Übertritt (VO
-BBZ), beschliesst auf Antrag der Schulleitungskonferenz der Gymnasien:
-§1
+Die Bildungs-, Kultur- und Sportdirektion, gestützt auf § 14 der Verordnung
+vom 9. November 20041) über Beurteilung, Beförderung, Zeugnis und Übertritt
+(VO BBZ), beschliesst auf Antrag der Schulleitungskonferenz der Gymnasien:
+§ 1
 Gegenstand
-Dieses Reglement regelt die Notengebung an den Basellandschaftlichen Gymnasien.
-§2
+1
+Dieses Reglement regelt die Notengebung an den Basellandschaftlichen
+Gymnasien.
+§ 2
 Grundsätze
 1
 Die Leistungsbeurteilung der Schülerinnen und Schüler ist Teil des Berufsauftrags der Lehrerinnen und Lehrer.
 2
-Die Lehrerinnen und Lehrer haben ihre Noten zu verantworten und müssen sie
-belegen können. Im Rekursfall hat die Schülerin oder der Schüler die entsprechenden Originale beizubringen.
+Die Lehrerinnen und Lehrer haben ihre Noten zu verantworten und müssen
+sie belegen können. Im Rekursfall hat die Schülerin oder der Schüler die entsprechenden Originale beizubringen.
 3
-Die Lehrerinnen und Lehrer haben bei Prüfungen eine repräsentative Auswahl
-des behandelten Stoffes zu berücksichtigen und deren Schwierigkeitsgrad gemäss den vorbereitenden Übungen in der Klasse und im Kurs entsprechend zu
-gestalten.
+Die Lehrerinnen und Lehrer haben bei Prüfungen eine repräsentative Auswahl des behandelten Stoffes zu berücksichtigen und deren Schwierigkeitsgrad
+gemäss den vorbereitenden Übungen in der Klasse und im Kurs entsprechend
+zu gestalten.
 4
 Sie verständigen sich in ihren Fachschaften im Rahmen der Lehrpläne über
 Lernziele, Leistungsanforderungen und die damit verbundenen Aspekte der
@@ -44,111 +44,113 @@ der Schülerinnen und Schüler wahr, indem sie die Anforderungen so gestalten,
 dass eine deutliche Notenstreuung entstehen kann.
 5
 Sie geben die Rahmenbedingungen für die Notengebung rechtzeitig bekannt.
-§3
+§ 3
 Noten
 1
-Noten bewerten überprüfbare Leistungen, insbesondere Wissen, Erkenntnisse,
-Fähigkeiten und Fertigkeiten.
+Noten bewerten überprüfbare Leistungen, insbesondere Wissen, Erkenntnisse, Fähigkeiten und Fertigkeiten.
 2
 Einsatz und Arbeitshaltung werden nicht benotet.
-1
+3
+Der Klassendurchschnitt der Zeugnisnoten soll in einem Fach in der Regel
+nicht über der Note 5 und nicht unter der Note 4 liegen. Ausnahmen sind an
+der Notenkonferenz zu begründen. Desgleichen ist zu begründen, wenn die
+Noten bei einem Drittel oder mehr in einer Klasse nicht genügend sind.
+1) GS 35.273, SGS 640.21
 
-GS 35.273, SGS 640.21
+* Änderungstabellen am Schluss des Erlasses
 
-83 - 1.9.2009
+GS 35.0628
 
 2
 
 643.211
 
-3
-
-Der Klassendurchschnitt der Zeugnisnoten soll in einem Fach in der Regel nicht
-über der Note 5 und nicht unter der Note 4 liegen. Ausnahmen sind an der
-Notenkonferenz zu begründen. Desgleichen ist zu begründen, wenn die Noten
-bei einem Drittel oder mehr in einer Klasse nicht genügend sind.
 4
-Die Prüfungen während des Semesters werden mit ganzen, halben, Viertelsoder Zehntelsnoten bewertet.
+
+Die Prüfungen während einer Beurteilungsperiode werden mit ganzen, halben, Viertels- oder Zehntelsnoten bewertet. *
 5
 Der Durchschnitt aller Noten von Prüfungen wird für die Zeugnisnote auf die
-nächste halbe Note gerundet; ergibt sich eine Viertelsnote, so ist die Zeugnisnote
-aufzurunden.
-§4
+nächste halbe Note gerundet; ergibt sich eine Viertelsnote, so ist die Zeugnisnote aufzurunden.
+§ 4
 Prüfungsarten
+1
 Folgende Prüfungsarten bestehen:
-a. schriftliche Arbeiten,
-b. praktische und gestalterische Arbeiten,
-c. mündliche Leistungen und Referate,
-d. Semesterarbeiten,
-e. Ergebnisse der Hausaufgaben,
-f. Gruppenarbeiten.
-g.1 kantonale Orientierungsarbeiten
-§5
+a.
+schriftliche Arbeiten,
+b.
+praktische und gestalterische Arbeiten,
+c. * mündliche Prüfungen und Leistungen sowie Referate,
+d. * ...
+e.
+Ergebnisse der Hausaufgaben,
+f.
+Gruppenarbeiten.
+g. * Vergleichsarbeiten
+§ 5
 Gewichtung der Prüfungen und Streichung von Noten
 1
-Die Arbeiten gemäss § 4 werden benotet und können unterschiedlich gewichtet
-werden.
+Die Prüfungen gemäss § 4 werden benotet und können unterschiedlich
+gewichtet werden. *
 2
 Vor Ansetzung der Prüfung sind der Umfang des Prüfungsstoffes und die
 Gewichtung der Note bekannt zu geben.
 3
-Eine einzelne Prüfung darf nicht mehr als 50% der Semesternote ausmachen.
+Das Gewicht einer einzelnen Prüfung darf nicht mehr als ein Drittel der Zeugnisnote ausmachen. *
 4
-Die Noten aus den Orientierungsarbeiten entsprechen 25% der Semesternote
-des betreffenden Faches.2
+... *
 5
-Die Streichung von Noten ist zulässig, wenn sie auf die ganze Klasse oder den
-ganzen Kurs angewandt wird. Ausgenommen von dieser Regelung sind die unter
-Absatz 4 erwähnten Orientierungsarbeiten.3
+Die Streichung von Noten ist zulässig, wenn sie auf die ganze Klasse oder
+den ganzen Kurs angewandt wird und die Mindestzahl an Noten gemäss
+§ 6 Absatz 1 trotzdem erreicht wird. *
 6
 Zusatzarbeiten, die zu zählenden Noten führen, müssen der ganzen Klasse
-angeboten werden.4
-§6
+angeboten werden. *
+§ 6
 Rahmenbedingungen der Prüfungen und der Notengebung
 1
-Pro Semester und Fach sind in der Regel so viele Noten zu setzen, wie das
-Fach in Wochenstunden unterrichtet wird, mindestens jedoch drei Noten.
+Pro Beurteilungsperiode und Fach sind mindestens fünf Noten zu setzen.
+Ausnahmen beschliesst die Schulleitung. *
+1bis
+Bis zum Standortgespräch in der Mitte der Beurteilungsperiode muss das
+Gewicht der gesetzten Noten zwischen 40% und 60% des Gewichts aller
+Noten der Beurteilungsperiode liegen. *
 2
 In einer Klasse dürfen pro Tag nicht mehr als zwei, pro Woche nicht mehr als
-1
-2
-3
-4
+vier angekündigte Prüfungen durchgeführt werden. *
+2bis
+Finden Prüfungen auf Anordnung der Schulleitung im Rahmen von Prüfungswochen statt, so gelten die Einschränkungen von § 6 Absatz 2 nicht. *
+* Änderungstabellen am Schluss des Erlasses
 
-Ergänzung vom 8. Mai 2009 (GS 36.1099), in Kraft seit 1. August 2009.
-Fassung vom 8. Mai 2009 (GS 36.1099), in Kraft seit 1. August 2009.
-Fassung vom 8. Mai 2009 (GS 36.1099), in Kraft seit 1. August 2009.
-Ergänzung vom 8. Mai 2009 (GS 36.1099), in Kraft seit 1. August 2009.
+GS 35.0628
 
 3
 
 643.211
 
-fünf angekündigte Prüfungen durchgeführt werden.
 3
-Die Ankündigung von Prüfungen, ausgenommen Zusatzarbeiten, hat in der
-Regel spätestens zwei Wochen vor dem Termin der Prüfung zu erfolgen.
+
+Die Ankündigung von Prüfungen hat spätestens zwei Wochen vor dem Termin der Prüfung zu erfolgen. Ausgenommen sind Zusatzarbeiten. *
 4
 Es können auch nicht angekündigte Prüfungen stattfinden.
 5
-Die Rückgabe der Prüfungen erfolgt nach spätestens zwei Wochen. Eine
-ausnahmsweise spätere Rückgabe ist rechtzeitig bekannt zu geben und zu
-begründen.
+Die Rückgabe der Prüfungen erfolgt nach spätestens zwei Wochen. Eine ausnahmsweise spätere Rückgabe ist rechtzeitig bekannt zu geben und zu begründen.
 6
-Die nächste schriftliche Prüfung darf erst stattfinden, wenn die vorherige im
-üblichen Verfahren korrigiert und die Note eröffnet worden ist.
+Die nächste Prüfung der gleichen Art gemäss § 4 darf im selben Fach erst
+stattfinden, wenn die vorherige im üblichen Verfahren korrigiert und die Note
+eröffnet worden ist. *
 7
 Die Beurteilung von mündlichen Leistungen ist in den modernen Sprachen
-obligatorisch, für die anderen Fächer freiwillig. Die Beurteilungen der Leistungen
-im mündlichen Bereich sind den Schülerinnen und Schülern nach der Notensetzung bekannt zu geben.
+obligatorisch, für die anderen Fächer freiwillig. Die Dauer des Beobachtungszeitraums, die Beurteilungskriterien und Form und Zeitpunkt der Rückmeldung
+und Beurteilung sind den Schülerinnen und Schülern zu Beginn der Beurteilungsperiode bekannt zu geben. *
 8
 Die Lehrerin oder der Lehrer entscheidet im Rahmen der Prüfungsanordnung
 über die Zulassung der Hilfsmittel.
-§7
+§ 7*
 Notenschluss
-Nach Notenschluss können Prüfungen angesetzt werden, die für das Zeugnis des
-folgenden Semesters zählen. Ausgenommen sind Nachholprüfungen.
-§8
+1
+Nach Notenschluss können Nachholprüfungen oder Prüfungen, die für das
+Zeugnis der folgenden Beurteilungsperiode zählen, angesetzt werden.
+§ 8
 
 Fernbleiben von angekündigten Prüfungen und unredliches
 Verhalten anlässlich einer Prüfung
@@ -156,24 +158,614 @@ Verhalten anlässlich einer Prüfung
 Das Fernbleiben von angekündigten Prüfungen ist umgehend bei der Lehrerin
 oder dem Lehrer zu begründen.
 2
-Das Fernbleiben hat in der Regel die Ansetzung eines Termins für eine neue
-Prüfung zur Folge.
+Das Fernbleiben hat in der Regel die Ansetzung eines Termins für eine Nachholprüfung zur Folge. *
+2bis
+Die Schulleitung kann auf Antrag der Lehrperson eine oder mehrere Nachholprüfungen durch eine schriftliche Gesamtprüfung in der Mitte oder am Ende
+einer Beurteilungsperiode ersetzen. Das Gewicht der Gesamtprüfung entspricht der Summe der Gewichte der verpassten Prüfungen, allenfalls in Abweichung von § 5 Absatz 3. *
 3
-Bei verpassten Orientierungsarbeiten schreiben die Schülerinnen und Schüler
-eine Nachholprüfung mit vergleichbaren Anforderungen. Das Erstellen und die
-Organisation solcher Nachholprüfungen obliegt den betreffenden Fachschaften
-der einzelnen Schulen.1
+... *
 4
-Unredliches Verhalten in einer Prüfung wird mit einem Abzug in der Bewertung
-oder mit dem Einziehen und der Annullierung der Prüfung geahndet. Die Lehrperson entscheidet über die Höhe des Abzugs je nach Schwere des Falles.2
-§9
-Inkrafttreten
-Dieses Reglement tritt am 15. August 2005 in Kraft.
-
+Unredliches Verhalten in einer Prüfung wird mit einem Abzug in der Bewertung oder mit dem Einziehen und der Wiederholung der Prüfung geahndet. Die
+Lehrperson entscheidet über die Höhe des Abzugs je nach Schwere des Falles. *
+§ 8a *
+Übergangsbestimmung
 1
+Für Schülerinnen und Schüler, die vor dem Schuljahr 2014 in das Gymnasium
+eingetreten sind, gilt das Reglement in der Version vom 10. August 2005.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0628
+
+4
+
+643.211
+
 2
 
-Fassung vom 8. Mai 2009 (GS 36.1099), in Kraft seit 1. August 2009.
-Ergänzung vom 8. Mai 2009 (GS 36.1099), in Kraft seit 1. August 2009.
+Bei Remotionen oder anderen Verzögerungen der schulischen Laufbahn sowie bei Beschleunigungen derselben kommen die Bestimmungen für die entsprechende Jahrgangsstufe zur Anwendung.
+§ 9
+Inkrafttreten
+1
+Dieses Reglement tritt am 15. August 2005 in Kraft.
 
-83 - 1.9.2009
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0628
+
+643.211
+
+5
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+10.08.2005
+
+15.08.2005
+
+Erlass
+
+Erstfassung
+
+GS 35.0628
+
+08.05.2009
+
+01.08.2009
+
+§ 5 Abs. 4
+
+geändert
+
+GS 36.1099
+
+08.05.2009
+
+01.08.2009
+
+§ 5 Abs. 5
+
+geändert
+
+GS 36.1099
+
+08.05.2009
+
+01.08.2009
+
+§ 5 Abs. 6
+
+eingefügt
+
+GS 36.1099
+
+08.05.2009
+
+01.08.2009
+
+§ 8 Abs. 3
+
+geändert
+
+GS 36.1099
+
+08.05.2009
+
+01.08.2009
+
+§ 8 Abs. 4
+
+eingefügt
+
+GS 36.1099
+
+12.06.2014
+
+01.08.2014
+
+§ 3 Abs. 4
+
+geändert
+
+GS 2014.083
+
+12.06.2014
+
+01.08.2014
+
+§ 4 Abs. 1, lit. c.
+
+geändert
+
+GS 2014.083
+
+12.06.2014
+
+01.08.2014
+
+§ 4 Abs. 1, lit. d.
+
+aufgehoben
+
+GS 2014.083
+
+12.06.2014
+
+01.08.2014
+
+§ 4 Abs. 1, lit. g.
+
+geändert
+
+GS 2014.083
+
+12.06.2014
+
+01.08.2014
+
+§ 5 Abs. 1
+
+geändert
+
+GS 2014.083
+
+12.06.2014
+
+01.08.2014
+
+§ 5 Abs. 3
+
+geändert
+
+GS 2014.083
+
+12.06.2014
+
+01.08.2014
+
+§ 5 Abs. 4
+
+aufgehoben
+
+GS 2014.083
+
+12.06.2014
+
+01.08.2014
+
+§ 5 Abs. 5
+
+geändert
+
+GS 2014.083
+
+12.06.2014
+
+01.08.2014
+
+§ 6 Abs. 1
+
+geändert
+
+GS 2014.083
+
+12.06.2014
+
+01.08.2014
+
+§ 6 Abs. 1bis
+
+eingefügt
+
+GS 2014.083
+
+12.06.2014
+
+01.08.2014
+
+§ 6 Abs. 2
+
+geändert
+
+GS 2014.083
+
+12.06.2014
+
+01.08.2014
+
+§ 6 Abs. 2bis
+
+eingefügt
+
+GS 2014.083
+
+12.06.2014
+
+01.08.2014
+
+§ 6 Abs. 3
+
+geändert
+
+GS 2014.083
+
+12.06.2014
+
+01.08.2014
+
+§ 6 Abs. 6
+
+geändert
+
+GS 2014.083
+
+12.06.2014
+
+01.08.2014
+
+§ 6 Abs. 7
+
+geändert
+
+GS 2014.083
+
+12.06.2014
+
+01.08.2014
+
+§7
+
+totalrevidiert
+
+GS 2014.083
+
+12.06.2014
+
+01.08.2014
+
+§ 8 Abs. 2
+
+geändert
+
+GS 2014.083
+
+12.06.2014
+
+01.08.2014
+
+§ 8 Abs. 2bis
+
+eingefügt
+
+GS 2014.083
+
+12.06.2014
+
+01.08.2014
+
+§ 8 Abs. 3
+
+aufgehoben
+
+GS 2014.083
+
+12.06.2014
+
+01.08.2014
+
+§ 8 Abs. 4
+
+geändert
+
+GS 2014.083
+
+12.06.2014
+
+01.08.2014
+
+§ 8a
+
+eingefügt
+
+GS 2014.083
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0628
+
+643.211
+
+6
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+10.08.2005
+
+15.08.2005
+
+Erstfassung
+
+GS 35.0628
+
+§ 3 Abs. 4
+
+12.06.2014
+
+01.08.2014
+
+geändert
+
+GS 2014.083
+
+§ 4 Abs. 1, lit. c.
+
+12.06.2014
+
+01.08.2014
+
+geändert
+
+GS 2014.083
+
+§ 4 Abs. 1, lit. d.
+
+12.06.2014
+
+01.08.2014
+
+aufgehoben
+
+GS 2014.083
+
+§ 4 Abs. 1, lit. g.
+
+12.06.2014
+
+01.08.2014
+
+geändert
+
+GS 2014.083
+
+§ 5 Abs. 1
+
+12.06.2014
+
+01.08.2014
+
+geändert
+
+GS 2014.083
+
+§ 5 Abs. 3
+
+12.06.2014
+
+01.08.2014
+
+geändert
+
+GS 2014.083
+
+§ 5 Abs. 4
+
+08.05.2009
+
+01.08.2009
+
+geändert
+
+GS 36.1099
+
+§ 5 Abs. 4
+
+12.06.2014
+
+01.08.2014
+
+aufgehoben
+
+GS 2014.083
+
+§ 5 Abs. 5
+
+08.05.2009
+
+01.08.2009
+
+geändert
+
+GS 36.1099
+
+§ 5 Abs. 5
+
+12.06.2014
+
+01.08.2014
+
+geändert
+
+GS 2014.083
+
+§ 5 Abs. 6
+
+08.05.2009
+
+01.08.2009
+
+eingefügt
+
+GS 36.1099
+
+§ 6 Abs. 1
+
+12.06.2014
+
+01.08.2014
+
+geändert
+
+GS 2014.083
+
+§ 6 Abs. 1bis
+
+12.06.2014
+
+01.08.2014
+
+eingefügt
+
+GS 2014.083
+
+§ 6 Abs. 2
+
+12.06.2014
+
+01.08.2014
+
+geändert
+
+GS 2014.083
+
+§ 6 Abs. 2bis
+
+12.06.2014
+
+01.08.2014
+
+eingefügt
+
+GS 2014.083
+
+§ 6 Abs. 3
+
+12.06.2014
+
+01.08.2014
+
+geändert
+
+GS 2014.083
+
+§ 6 Abs. 6
+
+12.06.2014
+
+01.08.2014
+
+geändert
+
+GS 2014.083
+
+§ 6 Abs. 7
+
+12.06.2014
+
+01.08.2014
+
+geändert
+
+GS 2014.083
+
+§7
+
+12.06.2014
+
+01.08.2014
+
+totalrevidiert
+
+GS 2014.083
+
+§ 8 Abs. 2
+
+12.06.2014
+
+01.08.2014
+
+geändert
+
+GS 2014.083
+
+§ 8 Abs. 2bis
+
+12.06.2014
+
+01.08.2014
+
+eingefügt
+
+GS 2014.083
+
+§ 8 Abs. 3
+
+08.05.2009
+
+01.08.2009
+
+geändert
+
+GS 36.1099
+
+§ 8 Abs. 3
+
+12.06.2014
+
+01.08.2014
+
+aufgehoben
+
+GS 2014.083
+
+§ 8 Abs. 4
+
+08.05.2009
+
+01.08.2009
+
+eingefügt
+
+GS 36.1099
+
+§ 8 Abs. 4
+
+12.06.2014
+
+01.08.2014
+
+geändert
+
+GS 2014.083
+
+§ 8a
+
+12.06.2014
+
+01.08.2014
+
+eingefügt
+
+GS 2014.083
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0628
