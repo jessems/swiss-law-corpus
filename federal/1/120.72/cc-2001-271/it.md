@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/271"
 title: "Ordinanza del 27 giugno 2001 sui Servizi di sicurezza di competenza federale (OSF)"
 short: "OSF"
 lang: "it"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/271/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-271-20081001-it-pdf-a.pdf"
+version: "2014-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/271/20140801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-271-20140801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui Servizi di sicurezza di competenza federale
 120.72
 
 (OSF)
-del 27 giugno 2001 (Stato 1° ottobre 2008)
+del 27 giugno 2001 (Stato 1° agosto 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 23 capoverso 1, 29 e 30 della legge federale del 21 marzo 19971
@@ -128,47 +128,79 @@ Protezione delle persone in Svizzera
 
 1 Il Servizio provvede alla protezione delle seguenti persone:
 
+2
+
+2
+
 a.
 
-parlamentari federali nell’esercizio del loro mandato;
+i parlamentari federali;
 
 b.
 
-magistrati della Confederazione;
+i membri del Consiglio federale, nonché il cancelliere della Confederazione;
 
 c.
 
-agenti della Confederazione particolarmente esposti al pericolo;
+i giudici ordinari del Tribunale federale;
 
-d.3 persone che godono dello statuto diplomatico o consolare, nonché le altre
-persone protette in virtù del diritto internazionale.
-2
-3
+d.
 
-2
+gli altri membri delle autorità federali e i magistrati eletti dall’Assemblea
+federale particolarmente minacciati;
 
 Abrogato dall’art. 17 dell’O del 31 ott. 2007 sull’impiego di società di sicurezza private
-da parte della Confederazione, con effetto dal 1° dic. 2007 (RS 124).
-Nuovo testo giusta il n. 1 dell’all. all’O del 7 dic. 2007 sullo Stato ospite (RS 192.121).
+da parte della Confederazione, con effetto dal 1° dic. 2007 (RU 2007 5225).
 
-Servizi di sicurezza di competenza federale
+Servizi di sicurezza di competenza federale. O
 
 120.72
 
-2 Esso giudica la minaccia e prepara le misure di sicurezza. Dispone le misure e le
-esegue negli edifici della Confederazione, purché vi abbia ingaggiato il proprio personale. Se il proprio personale non è in grado di offrire sufficiente protezione, esso
-ne dà incarico al comando di polizia responsabile oppure a servizi di protezione privati e coordina le misure di sicurezza quando più servizi devono essere incaricati.
+e.
+
+gli agenti della Confederazione particolarmente minacciati;
+
+f.
+
+le persone che godono dello statuto diplomatico o consolare, nonché le altre
+persone protette in virtù del diritto internazionale.3
+
+1bis La protezione delle persone di cui al capoverso 1 è garantita come segue:
+
+a.
+
+per le persone di cui alle lettere a nonché c–f: dall’assunzione della funzione
+fino alla cessazione della medesima, qualora il suo esercizio comporti dei
+pericoli;
+
+b.
+
+per le persone di cui alla lettera b: dall’elezione fino a un anno dopo la fine
+del mandato.4
+
+1ter Il Dipartimento federale di giustizia e polizia (DFGP) nel singolo caso può
+
+ordinare, d’intesa con l’unità organizzativa competente e il Dipartimento federale
+delle finanze (DFF), una proroga delle misure di sicurezza se, a causa della funzione
+esercitata in passato, il pericolo persiste anche dopo la fine della durata di protezione
+di cui al capoverso 1bis.5
+2 Il Servizio valuta la minaccia e prepara le misure di sicurezza. Ordina le misure e
+
+le esegue sempre che disponga di proprio personale negli edifici della Confederazione. Se il proprio personale non è in grado di offrire sufficiente protezione, esso ne
+dà incarico al comando di polizia responsabile oppure a servizi di protezione privati
+e coordina le misure di sicurezza quando più servizi devono essere incaricati.6
 3 Al di fuori degli edifici della Confederazione esso collabora con i comandi di poli-
 
 zia responsabili oppure incarica servizi di protezione privati. Se devono essere incaricati più uffici, il Servizio coordina le misure di sicurezza e vigila affinché l’esecuzione di queste misure corrisponda al suo mandato.
-4 Se per la protezione delle persone secondo il capoverso 1 lettere b-d sono necessa-
+4 Se per la protezione delle persone secondo il capoverso 1 lettere b–f sono necessa-
 
-rie misure di sicurezza architettoniche e tecniche, il Servizio fornisce consulenza alle
-persone minacciate. La Confederazione può assumere i costi in parte o completamente.
+rie misure di sicurezza architettoniche o tecniche, il Servizio fornisce consulenza
+alle persone minacciate. La Confederazione può assumere i relativi costi in parte o
+integralmente.7
 5 I privati devono assumere da soli i costi delle misure di protezione nell’ambito di
 
 manifestazioni alle quali invitano persone minacciate; è fatto salvo l’articolo 4
-capoverso 1 dell’ordinanza del 1° dicembre 19994 sulle prestazioni finanziarie ai
+capoverso 1 dell’ordinanza del 1° dicembre 19998 sulle prestazioni finanziarie ai
 Cantoni per la salvaguardia della sicurezza interna (ordinanza LMSI sulle indennità).
 Art. 7
 
@@ -176,26 +208,22 @@ Protezione delle persone all’estero
 
 1 Il Servizio si occupa della protezione delle persone secondo l’articolo 6 capo-
 
-verso 1 lettere a-c anche all’estero, ove lo consideri necessario. A questo scopo può
-impiegare personale federale o cantonale. L’organizzazione della protezione di
-agenti particolarmente minacciati del Dipartimento federale degli affari esteri
-(DFAE) e del DDPS che si trovano all’estero è di competenza del rispettivo dipartimento.
-2 Il personale messo a disposizione dai Cantoni per la protezione delle persone
-
-all’estero rimane sottoposto al diritto disciplinare del proprio Cantone durante l’impiego per conto della Confederazione. Operativamente i funzionari di polizia sono
-sottoposti durante il loro impiego all’autorità della Confederazione.
-3 L’indennità ai Cantoni da parte della Confederazione è retta dall’articolo 3 dell’or-
-
-dinanza LMSI sulle indennità5. Se non si raggiunge la soglia secondo l’articolo 3
-capoverso 1 dell’ordinanza LMSI sulle indennità, la Confederazione rimborsa ai
-Cantoni per la durata dell’impiego i costi salariali, inclusi i contributi del datore di
-lavoro e i premi dell’assicurazione obbligatoria per gli infortuni professionali. La
-Confederazione assume anche le spese e gli oneri ordinari risultanti dall’impiego.
-
+verso 1 lettere a–e anche all’estero, sempre che lo consideri necessario. A questo
+3
 4
 5
+6
+7
+8
 
-RS 120.6
+Nuovo testo giusta il n. I dell’O del 2 lug. 2014, in vigore dal 1° ago. 2014
+(RU 2014 2291).
+Introdotto dal n. I dell’O del 2 lug. 2014, in vigore dal 1° ago. 2014 (RU 2014 2291).
+Introdotto dal n. I dell’O del 2 lug. 2014, in vigore dal 1° ago. 2014 (RU 2014 2291).
+Nuovo testo giusta il n. I dell’O del 2 lug. 2014, in vigore dal 1° ago. 2014
+(RU 2014 2291).
+Nuovo testo giusta il n. I dell’O del 2 lug. 2014, in vigore dal 1° ago. 2014
+(RU 2014 2291).
 RS 120.6
 
 3
@@ -204,15 +232,34 @@ RS 120.6
 
 Sicurezza della Confederazione
 
+scopo può impiegare personale federale o cantonale. L’organizzazione della protezione di agenti particolarmente minacciati del Dipartimento federale degli affari
+esteri (DFAE) e del DDPS che si trovano all’estero è di competenza del rispettivo
+dipartimento.9
+1bis D’intesa con l’unità organizzativa competente e il DFF, il DFGP può ordinare,
+
+nel singolo caso, una proroga delle misure di sicurezza se, a causa della funzione
+esercitata in passato, il pericolo persiste anche dopo la fine della durata di protezione
+di cui all’articolo 6 capoverso 1bis.10
+2 Il personale messo a disposizione dai Cantoni per la protezione delle persone
+
+all’estero rimane sottoposto al diritto disciplinare del proprio Cantone durante l’impiego per conto della Confederazione. Operativamente i funzionari di polizia sono
+sottoposti durante il loro impiego all’autorità della Confederazione.
+3 L’indennità ai Cantoni da parte della Confederazione è retta dall’articolo 3 dell’or-
+
+dinanza LMSI sulle indennità11. Se non si raggiunge la soglia secondo l’articolo 3
+capoverso 1 dell’ordinanza LMSI sulle indennità, la Confederazione rimborsa ai
+Cantoni per la durata dell’impiego i costi salariali, inclusi i contributi del datore di
+lavoro e i premi dell’assicurazione obbligatoria per gli infortuni professionali. La
+Confederazione assume anche le spese e gli oneri ordinari risultanti dall’impiego.
 Art. 8
 
-Responsabilità della Confederazione per il personale impiegato nella
-la protezione di persone all’estero
+Responsabilità della Confederazione per il personale impiegato
+nella la protezione di persone all’estero
 
 1 La Confederazione risponde dei danni cagionati a terzi dal personale dei Cantoni
 
 nell’esercizio di attività a suo favore conformemente alla legge federale del
-14 marzo 19586 sulla responsabilità della Confederazione, dei membri delle autorità
+14 marzo 195812 sulla responsabilità della Confederazione, dei membri delle autorità
 federali e dei funzionari federali (legge sulla responsabilità).
 2 I rischi personali direttamente riconducibili all’attività di servizio all’estero sono
 
@@ -229,6 +276,24 @@ zione degli edifici e stabilisce per i diversi rischi i livelli di minaccia e gl
 da proteggere. Per gli immobili all’estero del DFAE tale valutazione è effettuata
 d’intesa con il DFAE e l’Ufficio federale delle costruzioni e della logistica. Il Servizio controlla le misure architettoniche, tecniche e organizzative attuate e ordinate dai
 dipartimenti e dagli uffici.
+
+9
+10
+11
+12
+
+4
+
+Nuovo testo giusta il n. I dell’O del 2 lug. 2014, in vigore dal 1° ago. 2014
+(RU 2014 2291).
+Introdotto dal n. I dell’O del 2 lug. 2014, in vigore dal 1° ago. 2014 (RU 2014 2291).
+RS 120.6
+RS 170.32
+
+Servizi di sicurezza di competenza federale. O
+
+120.72
+
 2 Esso fornisce consulenza a dipartimenti e uffici nonché ad autorità federali prepo-
 
 ste alla costruzione su tutte le questioni relative alla protezione degli edifici.
@@ -264,18 +329,7 @@ compito al Servizio.
 
 allarmi pervenuti a un apposito ufficio d’intervento, coordina i primi interventi e
 assicura il contatto con responsabili importanti.
-
-6
-
-4
-
-RS 170.32
-
-Servizi di sicurezza di competenza federale
-
 Art. 11
-
-120.72
 
 Documenti di legittimazione
 
@@ -300,7 +354,12 @@ momento dello scioglimento del rapporto di servizio. Essi effettuano un controll
 dei documenti rilasciati.
 5 Il DDPS disciplina la gestione dei documenti militari di legittimazione.
 
+5
+
+120.72
 Art. 12
+
+Sicurezza della Confederazione
 
 Formazione
 
@@ -338,20 +397,12 @@ d.
 dati di vari organi di sicurezza necessari per l’elaborazione di valutazioni di
 minaccia.
 
-5
-
-120.72
-
-Sicurezza della Confederazione
-
-2 Il Servizio tiene una documentazione relativa agli eventi nonché una raccolta di
+2 Il Servizio tiene una documentazione relativa agli eventi, nonché una raccolta di
 
 dati sulle persone minacciate, nella misura in cui siano utili per l’adempimento dei
 suoi compiti di protezione. I dati provenienti da fonti accessibili pubblicamente sono
-distrutti appena divengono inutili per l’adempimento dei compiti di protezione. I dati
-relativi alle persone minacciate sono distrutti due anni dopo la fine del bisogno di
-protezione. Il Dipartimento federale di giustizia e polizia disciplina singolarmente
-l’uso della raccolta di dati.
+distrutti non appena non sono più necessari all’adempimento dei compiti di protezione. I dati relativi alle persone minacciate sono distrutti due anni dopo la fine del
+bisogno di protezione. Il DFGP disciplina in dettaglio l’uso della raccolta di dati.13
 3 Il Servizio può trasmettere dati personali alle autorità che adempiono compiti di
 
 protezione di persone e di edifici nonché a servizi di protezione privati nella misura
@@ -362,9 +413,23 @@ Convenzione di tutela del segreto
 
 Persone fisiche e giuridiche che, in quanto titolari di segreti o nell’ambito di un
 mandato, vengono a contatto con informazioni ai sensi dell’articolo 2 capoverso 1
-dell’ordinanza del 10 dicembre 19907 sulla classificazione e il trattamento delle
+dell’ordinanza del 10 dicembre 199014 sulla classificazione e il trattamento delle
 informazioni nel settore civile dell’amministrazione, possono essere obbligate a firmare una convenzione di tutela del segreto.
-Art. 158
+
+13
+14
+
+6
+
+Nuovo testo giusta il n. I dell’O del 2 lug. 2014, in vigore dal 1° ago. 2014
+(RU 2014 2291).
+[RU 1991 44, 1999 2424 art. 27 n. 1. RU 2007 3401 art. 22 cpv. 1 lett. a]
+
+Servizi di sicurezza di competenza federale. O
+
+Art. 1515
+
+120.72
 
 Sorveglianza e registrazione video
 
@@ -381,30 +446,12 @@ edifici e dei loro utenti.
 
 adeguate misure tecniche e organizzative per evitare il trattamento non autorizzato.
 Per garantire la sicurezza dei dati sono applicabili l’articolo 20 dell’ordinanza del
-14 giugno 19939 relativa alla legge federale sulla protezione dei dati e l’ordinanza
-del 26 settembre 200310 concernente l’informatica e la telecomunicazione
+14 giugno 199316 relativa alla legge federale sulla protezione dei dati e l’ordinanza
+del 26 settembre 200317 concernente l’informatica e la telecomunicazione
 nell’Amministrazione federale.
 4 I segnali di immagine registrati vanno messi al sicuro su richiesta delle autorità di
 
-perseguimento penale, civili o di quelle amministrative. Se contengono dati personali, possono essere messi a disposizione solo in virtù di un’autorizzazione giudiziaria
-nell’ambito di un procedimento penale, civile e amministrativo.
-7
-8
-9
-10
-
-6
-
-[RU 1991 44, 1999 2424 art. 27 n. 1. RU 2007 3401 art. 22 cpv. 1 lett. a]
-Nuovo testo giusta il n. I dell'O del 10 set. 2008, in vigore dal 1° ott. 2008
-(RU 2008 4295).
-RS 235.11
-RS 172.010.58
-
-Servizi di sicurezza di competenza federale
-
-120.72
-
+perseguimento penale, civili o di quelle amministrative. Se contengono dati personali, possono essere messi a disposizione solo in virtù di un’autorizzazione giudiziaria nell’ambito di un procedimento penale, civile e amministrativo.
 5 I segnali di immagine registrati che contengono dati personali, sono da distruggere
 
 presso il Servizio entro 14 giorni dalla loro registrazione, anche se sono stati messi
@@ -419,21 +466,29 @@ Archiviazione
 1 Indipendentemente da altre prescrizioni di distruzione, i dati non più necessari
 
 sono proposti per archiviazione all’Archivio federale secondo la legge federale del
-26 giugno 199811 sull’archiviazione.
+26 giugno 199818 sull’archiviazione.
 2 I documenti che l’Archivio federale non reputa degni di archiviazione sono
 distrutti.
 
-Sezione 5: Entrata in vigore
-Art. 17
-La presente ordinanza entra in vigore il 1° agosto 2001.
+15
+16
+17
+18
 
-11
-
+Nuovo testo giusta il n. I dell’O del 10 set. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4295).
+RS 235.11
+[RU 2003 3687, 2007 3401 art. 22 cpv. 2, 2010 635 all. n. 2, 2011 4491. RU 2011 6093
+art. 29 cpv. 1]. Vedi ora l’O del 9 dic. 2011 (RS 172.010.58).
 RS 152.1
 
 7
 
 120.72
+
+Sezione 5: Entrata in vigore
+Art. 17
+La presente ordinanza entra in vigore il 1° agosto 2001.
 
 8
 
