@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.1115"
 title: "VERORDNUNG zum Schulgesetz"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/88810/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/88812/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17957"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 10.1115
 VERORDNUNG
 zum Schulgesetz (Schulverordnung)
-(vom 22. April 1998 1 ; Stand am 1. August 2013)
+(vom 22. April 1998 1 ; Stand am 1. August 2014)
 
 Der Landrat des Kantons Uri,
 gestützt auf Artikel 72 des Schulgesetzes vom 2. März 1997 2 und Artikel 90
@@ -133,7 +133,18 @@ Mittelstufe II
 3 Die Klassen der Primarstufe können in ein- bzw. mehrklassigen Abteilun-
 
 gen geführt werden.
-Artikel 7 5
+Artikel 6a 5
+
+Integration von Kindergarten und Primarstufe
+
+1 Der Kindergarten und die ersten ein bis zwei Jahre der Primarstufe kön-
+
+nen, wenn dies zum Erhalt eines dezentralen Schulangebots notwendig erscheint, zusammen in einer Abteilung geführt werden.
+2 Das entsprechende Schulmodell und Konzept müssen vom Erziehungsrat
+genehmigt werden.
+3 Der Erziehungsrat erlässt Richtlinien zur Integration von Kindergarten und
+Primarstufe.
+Artikel 7 6
 
 Sekundarstufe I (Art. 10 f. SchG)
 
@@ -149,7 +160,21 @@ und Niveau B) in einzelnen Fächern.
 2 Der Erziehungsrat erlässt Richtlinien zur Ausgestaltung der Modelle. Er
 kann altersgemischte Klassen zulassen.
 3 Die Heilpädagogische Förderung kann sowohl in Werkklassen als auch integrativ erfolgen.
-4 Die ersten zwei Klassen des Gymnasiums werden in der Mittelschulverordnung 6 geregelt.
+4 Die ersten zwei Klassen des Gymnasiums werden in der Mittelschulverordnung 7 geregelt.
+___________
+5
+
+Eingefügt durch LRB vom 20. November 2013, in Kraft gesetzt auf den 1. August 2014
+(AB vom 29. November 2013).
+6
+Fassung gemäss LRB vom 26. Oktober 2011, in Kraft gesetzt auf den 1. August 2012
+(AB vom 4. November 2011).
+7
+RB 10.2401
+
+3
+
+10.1115
 Artikel 8
 
 Förderungsmassnahmen und Sonderschulung
@@ -161,19 +186,7 @@ alle Schülerinnen und Schüler der Volksschule entsprechend ihren
 Begabungen und körperlichen Eigenheiten zu fördern, treffen die Gemeinden mit Unterstützung des Kantons geeignete Massnahmen.
 2 Als geeignete Massnahmen gelten namentlich heilpädagogische und therapeutische Dienste und Schulungsformen, Prävention, Förderungsunterricht, Zusatzunterricht, Kleinklassen, Werkklassen, integrative Förderungsklassen und Einführungsklassen.
 3 Die Massnahmen sind zu koordinieren.
-___________
-5
-
-Fassung gemäss LRB vom 26. Oktober 2011, in Kraft gesetzt auf den 1. August 2012
-(AB vom 4. November 2011).
-6
-RB 10.2401
-
-3
-
-10.1115
 4 Der Erziehungsrat erlässt Richtlinien zu den Förderungsmassnahmen und
-
 zur Sonderschulung.
 Artikel 9
 
@@ -199,7 +212,17 @@ schulbereit sind, können zur Einschulung der Einführungsklasse zugewiesen werd
 Schuljahre verteilt. Der Besuch der beiden Schuljahre gilt als ein Pflichtjahr.
 3 Der Schulrat weist Schülerinnen und Schüler auf Antrag der Kindergartenlehrperson oder gestützt auf ein Gutachten des Schulpsychologischen
 Dienstes sowie im Einverständnis mit den Eltern der Einführungsklasse zu.
-4 Der Erziehungsrat regelt die Aufnahme, den Übertritt und die Schulorganisation. 7
+4 Der Erziehungsrat regelt die Aufnahme, den Übertritt und die Schulorganisation. 8
+
+___________
+8
+
+Fassung gemäss LRB vom 24. September 2007, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 5. Oktober 2007).
+
+4
+
+10.1115
 Artikel 11
 
 d) Förderungsunterricht (Art. 2 Abs. 3, Art. 7 Bst. d SchG)
@@ -210,19 +233,7 @@ namentlich bei Sprachen oder bei der Mathematik, nicht zu folgen vermögen, erha
 2 Fremdsprachige Schülerinnen und Schüler erhalten Deutschunterricht,
 soweit sich das als notwendig erweist.
 3 Die Schulleitung bewilligt im Rahmen der verfügbaren Mittel den Förderungsunterricht auf Antrag der Lehrperson oder gestützt auf ein Gutachten
-des Schulpsychologischen Dienstes. Sie hat den Förderungsunterricht zeitlich zu begrenzen. 8
-___________
-7
-
-Fassung gemäss LRB vom 24. September 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 5. Oktober 2007).
-8
-Fassung gemäss LRB vom 23. Januar 2013, in Kraft gesetzt auf den 1. August 2013
-(AB vom 1. Februar 2013).
-
-4
-
-10.1115
+des Schulpsychologischen Dienstes. Sie hat den Förderungsunterricht zeitlich zu begrenzen. 9
 Artikel 12
 
 e) Begabtenförderung (Art. 2 Abs. 3, Art. 7 Bst. d SchG)
@@ -239,9 +250,22 @@ zeitliche Freistellung für eine Teilnahme an inner- und ausserschulischen
 Zusatzangeboten.
 2 Die Schulleitung bewilligt im Rahmen der verfügbaren Mittel entsprechende Gesuche auf Antrag der Eltern und der Lehrperson. Der Erziehungsrat
 legt fest, für welche Massnahmen ein Gutachten des Schulpsychologischen
-Dienstes vorliegen muss. 9
-Artikel 13 10
-Artikel 14 11
+Dienstes vorliegen muss. 10
+
+___________
+9
+
+Fassung gemäss LRB vom 23. Januar 2013, in Kraft gesetzt auf den 1. August 2013
+(AB vom 1. Februar 2013).
+10
+Fassung gemäss LRB vom 23. Januar 2013, in Kraft gesetzt auf den 1. August 2013
+(AB vom 1. Februar 2013).
+
+5
+
+10.1115
+Artikel 13 11
+Artikel 14 12
 
 Schülerzahlen (Art. 4, 28 SchG)
 
@@ -249,8 +273,9 @@ Schülerzahlen (Art. 4, 28 SchG)
 
 Abteilung darf auf die Dauer folgende Schülerzahlen nicht überschreiten:
 a) Kindergartenstufe
-22 12
-b) 13 Primarstufe
+22 13
+14
+b) Primarstufe
 - einklassige Abteilungen:
 24
 - zweiklassige Abteilungen:
@@ -264,31 +289,7 @@ c) Sekundarstufe I
 24
 - zweiklassige Abteilungen:
 20
-
-___________
-9
-
-Fassung gemäss LRB vom 23. Januar 2013, in Kraft gesetzt auf den 1. August 2013
-(AB vom 1. Februar 2013).
-10
-Aufgehoben durch LRB vom 24. September 2007, in Kraft gesetzt auf den
-1. Januar 2008 (AB vom 5. Oktober 2007).
-11
-Fassung gemäss LRB vom 24. September 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 5. Oktober 2007).
-12
-Fassung gemäss LRB vom 4. April 2012, in Kraft gesetzt auf den 1. August 2012
-(AB vom 13. April 2012).
-13
-Fassung gemäss LRB vom 25. Mai 2011, in Kraft gesetzt auf den 1. August 2012 (AB
-vom 3. Juni 2011).
-
-5
-
-10.1115
-d)
-
-Besondere Schulabteilungen
+d) Besondere Schulabteilungen
 - Einführungsklassen:
 14
 - Kleinklassen:
@@ -297,8 +298,9 @@ Besondere Schulabteilungen
 14
 2 Über die Tragbarkeit von Abteilungen, die die Höchstzahl überschreiten,
 entscheidet der Erziehungsrat. Er hört vorher die Schulbehörden an.
-3 Für die Schülerzahlen von Fachabteilungen und von Wahlfächern erlässt
-der Erziehungsrat Richtlinien.
+3 Der Erziehungsrat erlässt Richtlinien für die maximale und minimale Zahl
+von Schülerinnen und Schülern von Fachabteilungen, Wahlfächern und für
+Abteilungen mit Integration von Kindergarten und Primarstufe. 15
 4. Kapitel:
 
 SCHULPFLICHT
@@ -314,6 +316,27 @@ tersjahr vollendet, wird mit Beginn des nächsten Schuljahres schulpflichtig.
 
 tern es um ein Jahr in der Schulpflicht zurückstellen, nachdem sie die Kindergartenlehrperson des Kindes angehört haben. Sie haben ihren Entscheid
 dem Schulrat rechtzeitig mitzuteilen.
+___________
+11
+
+Aufgehoben durch LRB vom 24. September 2007, in Kraft gesetzt auf den
+1. Januar 2008 (AB vom 5. Oktober 2007).
+12
+Fassung gemäss LRB vom 24. September 2007, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 5. Oktober 2007).
+13
+Fassung gemäss LRB vom 4. April 2012, in Kraft gesetzt auf den 1. August 2012
+(AB vom 13. April 2012).
+14
+Fassung gemäss LRB vom 25. Mai 2011, in Kraft gesetzt auf den 1. August 2012 (AB
+vom 3. Juni 2011).
+15
+Fassung gemäss LRB vom 20. November 2013, in Kraft gesetzt auf den 1. August 2014
+(AB vom 29. November 2013).
+
+6
+
+10.1115
 Übergangsbestimmung
 Die Gemeinden haben das Schuleintrittsalter nach Absatz 1 spätestens drei Jahre
 nach Rechtskraft dieser Verordnung einzuführen.
@@ -336,19 +359,10 @@ Privatschulunterricht (Art. 6, 22, 59 SchG)
 
 Eltern können ihre Kinder an bewilligten Privatschulen unterrichten
 lassen. Sie teilen das dem Schulrat schriftlich mit.
-2 Der Schulrat entscheidet im Einvernehmen mit der zuständigen Direktion 14 , ob der gewählte Privatschulunterricht im Einzelfall als Erfüllung der
+2 Der Schulrat entscheidet im Einvernehmen mit der zuständigen Direktion 16 , ob der gewählte Privatschulunterricht im Einzelfall als Erfüllung der
 Schulpflicht anerkannt werden kann. Er hat den Besuch von Privatschulunterricht im Einzelfall zu bewilligen.
 3 Die Eltern tragen die Kosten des Privatschulunterrichts, es sei denn, der
 Schulrat habe den Privatschulunterricht als besondere Förderungsmassnahme angeordnet.
-
-___________
-14
-
-6
-
-Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
-
-10.1115
 Artikel 18
 
 Erfüllungsort (Art. 25 SchG)
@@ -378,10 +392,20 @@ Schuljahr (Art. 28 ff. SchG)
 
 Schuljahr beginnt für alle Klassen der Volksschule zwischen Mitte
 August und Mitte September.
-2 Der Erziehungsrat erlässt den Rahmenplan für das Schuljahr und die
+___________
+16
+
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+
+7
+
+10.1115
+2 Der
+
+Erziehungsrat erlässt den Rahmenplan für das Schuljahr und die
 Schulferien.
 3 Gestützt auf den Rahmenplan und nach Rücksprache mit der Lehrerschaft
-legt der Schulrat das Schuljahr und die Schulferien fest. Er teilt seinen Beschluss vor Beginn des neuen Schuljahres der zuständigen Direktion 15 mit.
+legt der Schulrat das Schuljahr und die Schulferien fest. Er teilt seinen Beschluss vor Beginn des neuen Schuljahres der zuständigen Direktion 17 mit.
 Artikel 21
 
 Dauer des Schuljahres (Art. 28 ff. SchG)
@@ -392,7 +416,7 @@ Artikel 22
 Wöchentliche Schulzeit (Art. 28 ff. SchG)
 
 Der Erziehungsrat legt die minimale wöchentliche Schulzeit fest.
-Artikel 23 16
+Artikel 23 18
 
 Unterrichtszeit (Art. 28 ff. SchG)
 
@@ -401,20 +425,7 @@ Unterrichtszeit (Art. 28 ff. SchG)
 Jede Schülerin und jeder Schüler hat Anspruch auf wöchentlich mindestens
 einen schulfreien Nachmittag.
 2 Der Erziehungsrat legt die wöchentliche Unterrichtszeit fest.
-___________
-15
-
-Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
-Fassung gemäss LRB vom 3. September 2008, in Kraft gesetzt auf den 1. August 2009
-(AB vom 19. September 2008).
-16
-
-7
-
-10.1115
-3 Die
-
-Gemeinden regeln die Unterrichtszeit im Kindergarten und auf der
+3 Die Gemeinden regeln die Unterrichtszeit im Kindergarten und auf der
 Primarstufe in Form von Blockzeiten.
 4 Die Blockzeiten umfassen den Vormittag und dauern mindestens vier Lektionen. Der Erziehungsrat erlässt dazu Richtlinien. Er kann in begründeten
 Fällen besondere Regelungen bewilligen.
@@ -438,6 +449,17 @@ Beurlaubung (Art. 28 ff. SchG)
 1 Als Beurlaubung gilt die bewilligte Abwesenheit von der Schule von min-
 
 destens einem Schulhalbtag.
+___________
+17
+
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+Fassung gemäss LRB vom 3. September 2008, in Kraft gesetzt auf den 1. August 2009
+(AB vom 19. September 2008).
+18
+
+8
+
+10.1115
 2 Beurlaubungsgesuche sind zu begründen und den Lehrpersonen frühzei-
 
 tig einzureichen. Jede Lehrperson führt Kontrolle über die Beurlaubungen.
@@ -461,10 +483,7 @@ er für den Religionsunterricht der öffentlich-rechtlich anerkannten Kirchen
 die erforderliche Zeit ein.
 2 Gestützt darauf erstellen die Lehrpersonen die Stundenpläne und unterbreiten sie der Schulleitung. Diese prüft die Stundenpläne. Entsprechen sie
 den schulinternen Vorschriften dieser Verordnung, den darauf gestützten
-8
-
-10.1115
-Vorschriften des Erziehungsrats und den Bildungszielen, genehmigt sie diese. 17
+Vorschriften des Erziehungsrats und den Bildungszielen, genehmigt sie diese. 19
 3 Das Schulinspektorat prüft, ob die von den Lehrpersonen entworfenen
 Stundenpläne mit den Stundentafeln des Erziehungsrates übereinstimmen.
 Stimmen sie nicht überein, ist der Schulrat zu informieren.
@@ -478,42 +497,37 @@ Artikel 28
 
 Lehrmittel (Art. 30 SchG)
 
-1 Die zuständige Direktion 18 betreibt den Lehrmittelverlag, der alle offiziellen
+1 Die zuständige Direktion 20 betreibt den Lehrmittelverlag, der alle offiziellen
 
 Lehrmittel ausliefert. Sie kann diese Aufgabe Dritten übertragen. Allfällige
 Gewinne aus dem Lehrmittelverlag sind ausschliesslich im Interesse der offiziellen Lehrmittel zu verwenden.
-2 Die zuständige Direktion 19 führt ein Verzeichnis der offiziellen Lehrmittel.
-3 Die Schulleitung sorgt dafür, dass die Schulen mit den obligatorischen
-Lehrmitteln ausgerüstet sind. Für das Untergymnasium erfüllt die Schulleitung der Kantonalen Mittelschule diese Aufgabe. 20
-Artikel 28a 21 Betreute Hausaufgabenzeit
+___________
+19
+
+Fassung gemäss LRB vom 23. Januar 2013, in Kraft gesetzt auf den 1. August 2013
+(AB vom 1. Februar 2013).
+20
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+
+9
+
+10.1115
+2 Die zuständige Direktion 21 führt ein Verzeichnis der offiziellen Lehrmittel.
+3 Die
+
+Schulleitung sorgt dafür, dass die Schulen mit den obligatorischen
+Lehrmitteln ausgerüstet sind. Für das Untergymnasium erfüllt die Schulleitung der Kantonalen Mittelschule diese Aufgabe. 22
+
+Artikel 28a 23 Betreute Hausaufgabenzeit
 1 Die Schulen können zur Unterstützung der Schülerinnen und Schüler eine
 
 betreute Hausaufgabenzeit einrichten.
 2 Die Einrichtung bedarf eines Beschlusses des zuständigen Schulträgers.
 3 Die Benutzung des Angebots ist freiwillig und unentgeltlich.
 
-___________
-17
-
-Fassung gemäss LRB vom 23. Januar 2013, in Kraft gesetzt auf den 1. August 2013
-(AB vom 1. Februar 2013).
-18
-Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
-19
-Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
-20
-Fassung gemäss LRB vom 23. Januar 2013, in Kraft gesetzt auf den 1. August 2013
-(AB vom 1. Februar 2013).
-21
-Fassung gemäss LRB vom 26. Oktober 2011, in Kraft gesetzt auf den 1. August 2012
-(AB vom 4. November 2011 und 2. Dezember 2011).
-
-9
-
-10.1115
 6. Kapitel:
 
-SCHULMEDIZINISCHER DIENST 22
+SCHULMEDIZINISCHER DIENST 24
 
 Artikel 29
 
@@ -539,6 +553,23 @@ Verordnung:
 a) den Gesundheitszustand der Schülerinnen und Schüler periodisch zu
 überprüfen, indem er obligatorische Untersuchungen durchführt;
 b) den Impfstatus der Schülerinnen und Schüler zu überprüfen und Impfungen durchzuführen;
+___________
+21
+
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+Fassung gemäss LRB vom 23. Januar 2013, in Kraft gesetzt auf den 1. August 2013
+(AB vom 1. Februar 2013).
+23
+Fassung gemäss LRB vom 26. Oktober 2011, in Kraft gesetzt auf den 1. August 2012
+(AB vom 4. November 2011 und 2. Dezember 2011).
+24
+Fassung gemäss LRB vom 26. Januar 2011, in Kraft gesetzt auf den 1. Januar 2012
+(AB vom 4. Februar 2011).
+22
+
+10
+
+10.1115
 c) die Eltern, Schülerinnen und Schüler, Behörden und die Schulleitungen
 in Fragen der Gesundheit zu beraten;
 d) Massnahmen zur Bekämpfung übertragbarer oder anderer epidemiologisch wichtiger Krankheiten im Auftrag der Kantonsärztin oder des Kantonsarztes zu ergreifen;
@@ -559,15 +590,6 @@ Impfungen
 
 Impfungen durch den Schulmedizinischen Dienst sind freiwillig und dürfen
 nur mit ausdrücklicher Zustimmung der Eltern vorgenommen werden.
-___________
-22
-
-Fassung gemäss LRB vom 26. Januar 2011, in Kraft gesetzt auf den 1. Januar 2012
-(AB vom 4. Februar 2011).
-
-10
-
-10.1115
 Artikel 29d
 
 Schulausschluss und Schliessung der Schule
@@ -597,8 +619,14 @@ in das offizielle Formular eintragen. Die entsprechenden Punkte werden im
 Rahmen der Reihenuntersuchung nicht mehr geprüft.
 4 Das offizielle Formular des Bereichs Schularzt gibt zudem Auskunft über
 den Impfstatus der betroffenen Person.
-5 Die offiziellen Formulare sind vertraulich zu behandeln. Sie dürfen nur
-nach den Regeln des Gesetzes über den Schutz von Personendaten 23 bekannt gegeben werden. Sie werden bei den Eltern aufbewahrt.
+
+11
+
+10.1115
+5 Die
+
+offiziellen Formulare sind vertraulich zu behandeln. Sie dürfen nur
+nach den Regeln des Gesetzes über den Schutz von Personendaten 25 bekannt gegeben werden. Sie werden bei den Eltern aufbewahrt.
 Artikel 29f
 
 Schulmedizinische Kommission
@@ -616,15 +644,6 @@ b) die Aufgaben der Schulmedizinischen Kommission;
 c) den Zeitpunkt, Umfang und Inhalt und die Art und Weise der Durchführung der obligatorischen Untersuchungen;
 d) die Entschädigung der Schulärztinnen und -ärzte, Schulzahnärztinnen
 und -ärzte und weiterer Personen.
-
-___________
-23
-
-RB 2.2511
-
-11
-
-10.1115
 Artikel 29h
 
 Kosten
@@ -648,10 +667,21 @@ Rechte der Eltern (Art. 47 SchG)
 
 Die Eltern haben Anspruch darauf,
 a) vom Schulrat, von der Schulleitung und von den Lehrpersonen alle Informationen zu erhalten, die zur Erfüllung der elterlichen Rechte und
-Pflichten notwendig sind; 24
+Pflichten notwendig sind; 26
 b) über Lernfortschritte und das Arbeits- und Sozialverhalten ihres Kindes
 informiert zu werden;
 c) in die bewerteten Leistungen des Kindes Einblick zu nehmen;
+___________
+25
+
+RB 2.2511
+Fassung gemäss LRB vom 23. Januar 2013, in Kraft gesetzt auf den 1. August 2013
+(AB vom 1. Februar 2013).
+26
+
+12
+
+10.1115
 d) Einzelgespräche mit der Lehrperson führen zu können;
 e) nach Absprache mit der Lehrperson Einblick in den Unterricht zu nehmen;
 f) über Schulversuche und Reformen rechtzeitig informiert zu werden;
@@ -670,15 +700,6 @@ sowie der Lehrperson eine Selbstdispensation vorgängig anzuzeigen
 und für Absenzen unverzüglich den Grund hiefür mitzuteilen;
 c) die gesetzlichen Bestimmungen über das Schulwesen zu befolgen;
 d) mit der Schule und den Schuldiensten zusammenzuarbeiten;
-___________
-24
-
-Fassung gemäss LRB vom 23. Januar 2013, in Kraft gesetzt auf den 1. August 2013
-(AB vom 1. Februar 2013).
-
-12
-
-10.1115
 e) die Zeugnisse ihrer Kinder einzusehen und zu unterzeichnen;
 f) der Einladung der Lehrpersonen zu Beurteilungsgesprächen nachzukommen.
 2. Abschnitt:
@@ -703,6 +724,9 @@ Artikel 33
 Pflichten der Schülerinnen und Schüler (Art. 50 SchG)
 
 Die Schülerinnen und Schüler sind verpflichtet,
+13
+
+10.1115
 a) die obligatorischen Fächer und die selbstgewählten Freifächer sowie die
 obligatorischen Schulanlässe zu besuchen;
 b) aktiv mitzuarbeiten und den Weisungen der Lehrpersonen sowie den
@@ -710,7 +734,7 @@ schulhausinternen Vorschriften nachzukommen;
 c) den Mitschülerinnen und Mitschülern sowie den Lehrpersonen und weiteren im Schulbetrieb tätigen Personen mit Achtung und Wertschätzung
 zu begegnen;
 d) mit fremdem Eigentum sorgfältig umzugehen.
-Artikel 34 25
+Artikel 34 27
 
 Schülerrat
 
@@ -720,17 +744,7 @@ Schülerrat
 Schulrat bzw. der Kreisschulrat ist zuständig, die Einführung eines
 Schülerrats zu beschliessen.
 3 Der Schulrat regelt die Organe, die Organisation, die Aufgaben und Zuständigkeiten in einem Reglement.
-
-___________
-25
-
-Fassung gemäss LRB vom 26. Oktober 2011, in Kraft gesetzt auf den 1. August 2012
-(AB vom 4. November 2011).
-
-13
-
-10.1115
-Artikel 35 26
+Artikel 35 28
 
 Disziplinarmassnahmen (Art. 51 SchG)
 
@@ -752,6 +766,18 @@ a) schriftliche Verwarnung zuhanden der Eltern;
 b) Androhung eines Antrags an den Schulrat, eine weitere Disziplinarmassnahme zu treffen.
 5 Der Schulrat ist für folgende Disziplinarmassnahmen zuständig:
 a) Verweis;
+___________
+27
+
+Fassung gemäss LRB vom 26. Oktober 2011, in Kraft gesetzt auf den 1. August 2012
+(AB vom 4. November 2011).
+28
+Fassung gemäss LRB vom 23. Januar 2013, in Kraft gesetzt auf den 1. August 2013
+(AB vom 1. Februar 2013).
+
+14
+
+10.1115
 b) zeitweiser Ausschluss aus der Schule;
 c) endgültiger Ausschluss aus der Schule.
 6 Die Schulleitung und die Lehrperson treffen die Disziplinarmassnahmen,
@@ -769,29 +795,18 @@ Artikel 36
 Lehrdiplome und Studienabschlüsse (Art. 53 SchG)
 
 Der Erziehungsrat bestimmt, welche Lehrdiplome und Studienabschlüsse
-für den Unterricht an den Kindergärten, den Volksschulen und den Sonder-
-
-___________
-26
-
-Fassung gemäss LRB vom 23. Januar 2013, in Kraft gesetzt auf den 1. August 2013
-(AB vom 1. Februar 2013).
-
-14
-
-10.1115
-schulen im Kanton anerkannt werden. Er berücksichtigt dabei die Bestimmungen des Schulkonkordates 27 .
+für den Unterricht an den Kindergärten, den Volksschulen und den Sonderschulen im Kanton anerkannt werden. Er berücksichtigt dabei die Bestimmungen des Schulkonkordates 29 .
 Artikel 37
 
 Lehrbewilligung (Art. 53 SchG)
 
 1 Lehrpersonen bedürfen einer kantonalen Lehrbewilligung. Die zuständige
 
-Direktion 28 erteilt sie gestützt auf anerkannte Lehrdiplome und Studienabschlüsse.
-2 Die zuständige Direktion 29 kann Lehrpersonen, die kein anerkanntes Lehrdiplom und keinen anerkannten Studienabschluss haben, in begründeten
+Direktion 30 erteilt sie gestützt auf anerkannte Lehrdiplome und Studienabschlüsse.
+2 Die zuständige Direktion 31 kann Lehrpersonen, die kein anerkanntes Lehrdiplom und keinen anerkannten Studienabschluss haben, in begründeten
 Fällen trotzdem eine befristete Lehrbewilligung ausstellen, sofern die Ausbildung und die persönlichen Eigenschaften der Lehrperson Gewähr bieten
 für eine verantwortbare Schulführung.
-Artikel 38 30
+Artikel 38 32
 
 Wahl und Anstellungsverhältnis (Art. 55 SchG)
 
@@ -799,9 +814,28 @@ Wahl und Anstellungsverhältnis (Art. 55 SchG)
 2 Der Schulrat wählt die Lehrpersonen auf Antrag der Schulleitung. Er kann
 
 die Kompetenz für die Anstellung von befristeten Anstellungsverhältnissen
-von bis und mit fünf Monaten (Stellvertretungen) der Schulleitung übertragen. 31
+von bis und mit fünf Monaten (Stellvertretungen) der Schulleitung übertragen. 33
+___________
+29
+
+RB 10.1131
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+32
+Fassung gemäss LRB vom 24. September 2007, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 5. Oktober 2007).
+33
+Fassung gemäss LRB vom 23. Januar 2013, in Kraft gesetzt auf den 1. August 2013
+(AB vom 1. Februar 2013).
+30
+31
+
+15
+
+10.1115
 3 Das Anstellungsverhältnis der Lehrpersonen richtet sich sinngemäss nach
-den Vorschriften der Personalverordnung 32 und deren Ausführungsbestimmungen, soweit die besondere Gesetzgebung oder der Regierungsrat nicht
+
+den Vorschriften der Personalverordnung 34 und deren Ausführungsbestimmungen, soweit die besondere Gesetzgebung oder der Regierungsrat nicht
 ausdrücklich etwas anderes bestimmt.
 4 Der Regierungsrat regelt die Besoldung für:
 a) Personen, die Schulleitungsaufgaben übernehmen;
@@ -809,40 +843,18 @@ b) Fachlehrpersonen mit besonderer Ausbildung wie Lehrpersonen für Musik, Sport
 c) Lehrpersonen der Sonderschulen und Therapiedienste;
 d) zeitlich befristet angestellte Lehrpersonen an den Volksschulen.
 5 Für die Berechnung der Dienstaltersgeschenke im Sinne von Artikel 49
-der Personalverordnung 33 , sind die als Lehrperson im Kanton Uri geleisteten Dienstjahre zu berücksichtigen.
+der Personalverordnung 35 , sind die als Lehrperson im Kanton Uri geleisteten Dienstjahre zu berücksichtigen.
 6 Der Erziehungsrat kann weitere Vorschriften zur Wahl und Anstellung von
 Lehrpersonen erlassen.
-___________
-27
-
-RB 10.1131
-Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
-29
-Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
-30
-Fassung gemäss LRB vom 24. September 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 5. Oktober 2007).
-31
-Fassung gemäss LRB vom 23. Januar 2013, in Kraft gesetzt auf den 1. August 2013
-(AB vom 1. Februar 2013).
-32
-RB 2.4211
-33
-RB 2.4211
-28
-
-15
-
-10.1115
-Artikel 38a 34 Pflichtlektionen
+Artikel 38a 36 Pflichtlektionen
 1 Eine Lektion entspricht einer Zeiteinheit von 45 Minuten pro Woche über
 
 ein ganzes Schuljahr.
 2 Für ein Vollpensum sind pro Schulwoche folgende Lektionen zu leisten:
 
-a) Unterricht im Kindergarten: 27 Lektionen; 35
+a) Unterricht im Kindergarten: 27 Lektionen; 37
 b) Unterricht auf der Primar- und Oberstufe: 29 Lektionen.
-3 Pro Abteilung wird für die Funktion als Klassenlehrperson eine Lektion angerechnet. 36
+3 Pro Abteilung wird für die Funktion als Klassenlehrperson eine Lektion angerechnet. 38
 4 Ab dem 55. Altersjahr wird das Pflichtpensum für Lehrpersonen mit einem
 Vollpensum um zwei und ab dem 60. Altersjahr um eine weitere Lektion reduziert. Bei Lehrpersonen ohne Vollpensum beträgt die anteilsmässige Reduktion ab dem 55. Altersjahr eine Lektion und ab dem 60. Altersjahr zwei
 Lektionen. Die Reduktion wird ab Schuljahresbeginn in jenem Jahr gewährt,
@@ -850,6 +862,25 @@ in dem das Altersjahr erfüllt wird.
 5 Der Regierungsrat regelt auf Antrag des Erziehungsrats, welche Aufgaben
 zu einer Reduktion des Unterrichtspensums führen und wie Überstunden zu
 entschädigen beziehungsweise zu kompensieren sind.
+___________
+34
+
+RB 2.4211
+RB 2.4211
+36
+Eingefügt durch LRB vom 24. September 2007, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 5. Oktober 2007).
+37
+Fassung gemäss LRB vom 25. Mai 2011, in Kraft gesetzt auf den 1. August 2012
+(AB vom 3. Juni 2011).
+38
+Fassung gemäss LRB vom 25. Mai 2011, in Kraft gesetzt auf den 1. August 2012
+(AB vom 3. Juni 2011).
+35
+
+16
+
+10.1115
 Artikel 39
 
 Rechte der Lehrperson (Art. 52 ff. SchG)
@@ -869,21 +900,6 @@ g) im Lehrerteam eine Vertretung zu bestimmen und diese mit beratender
 Stimme zu den Sitzungen des Schulrates zu delegieren;
 h) in wichtigen Angelegenheiten, die die Schule betreffen, direkt oder über
 ihre Berufsorganisation angehört zu werden.
-___________
-34
-
-Eingefügt durch LRB vom 24. September 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 5. Oktober 2007).
-35
-Fassung gemäss LRB vom 25. Mai 2011, in Kraft gesetzt auf den 1. August 2012
-(AB vom 3. Juni 2011).
-36
-Fassung gemäss LRB vom 25. Mai 2011, in Kraft gesetzt auf den 1. August 2012
-(AB vom 3. Juni 2011).
-
-16
-
-10.1115
 Artikel 40
 
 Pflichten der Lehrperson (Art. 52 ff. SchG)
@@ -905,6 +921,10 @@ h) bei der Gestaltung und an der Entwicklung des Schullebens fördernd
 mitzuarbeiten;
 i) sich regelmässig fortzubilden.
 2 Der Erziehungsrat kann dazu nähere Vorschriften erlassen (Amtsauftrag).
+
+17
+
+10.1115
 Artikel 41
 
 Fort- und Weiterbildung (Art. 56 SchG)
@@ -936,28 +956,44 @@ Schulrat (Art. 58 f. SchG)
 1 Die Wahl, Zusammensetzung, Zuständigkeiten und Aufgaben des Schul-
 
 rates richten sich nach der Kantonsverfassung und nach dem Schulgesetz.
-17
-
-10.1115
-2 Das
-
 Schulratspräsidium ist befugt, in dringenden Fällen vorsorgliche
 Massnahmen zu treffen. Seine Verfügungen sind dem Schulrat nachträglich
 zur Genehmigung vorzulegen.
 3 Der Erziehungsrat hat das Recht, das Protokoll des Schulrates einzusehen.
 4 Der Schulrat führt zur Erfüllung seiner Aufsichtspflicht jährlich mindestens
-einen Schulbesuch oder einen entsprechenden Austausch mit den Lehrpersonen durch. 37
+einen Schulbesuch oder einen entsprechenden Austausch mit den Lehrpersonen durch. 39
+2 Das
+
 Artikel 44
 
 Pädagogische Schulleitung (Art. 59 Abs. 1 Bst. c SchG)
 
-1 Der Schulrat wählt eine Schulleitung. 38
-2 Mehrere Gemeinden können gemeinsam eine Schulleitung einsetzen. 39
-40
+1 Der Schulrat wählt eine Schulleitung. 40
+2 Mehrere Gemeinden können gemeinsam eine Schulleitung einsetzen. 41
+42
 
 Übergangsbestimmung
 In Gemeinden mit weniger als neun Schulabteilungen hat der Schulrat die Schulleitung
 spätestens auf den 1. August 2010 einzusetzen.
+
+___________
+39
+
+Fassung gemäss LRB vom 23. Januar 2013, in Kraft gesetzt auf den 1. August 2013
+(AB vom 1. Februar 2013).
+40
+Fassung gemäss LRB vom 14. Juni 2006, in Kraft gesetzt auf den 1. August 2007
+(AB vom 7. Juli 2006).
+41
+Fassung gemäss LRB vom 14. Juni 2006, in Kraft gesetzt auf den 1. August 2007
+(AB vom 7. Juli 2006).
+42
+Eingefügt durch LRB vom 14. Juni 2006, in Kraft gesetzt auf den 1. August 2007
+(AB vom 7. Juli 2006).
+
+18
+
+10.1115
 3 Die Schulleitung trägt die Verantwortung, dass die Schule ihren fachlichen
 
 und erzieherischen Auftrag erfüllt. Sie arbeitet dabei mit dem Schulrat und
@@ -975,34 +1011,15 @@ Regierungsrat (Art. 61 SchG)
 
 Der Regierungsrat erfüllt die Aufgaben, die ihm das Schulgesetz und darauf
 gestützte Erlasse übertragen.
-
-___________
-37
-
-Fassung gemäss LRB vom 23. Januar 2013, in Kraft gesetzt auf den 1. August 2013
-(AB vom 1. Februar 2013).
-38
-Fassung gemäss LRB vom 14. Juni 2006, in Kraft gesetzt auf den 1. August 2007
-(AB vom 7. Juli 2006).
-39
-Fassung gemäss LRB vom 14. Juni 2006, in Kraft gesetzt auf den 1. August 2007
-(AB vom 7. Juli 2006).
-40
-Eingefügt durch LRB vom 14. Juni 2006, in Kraft gesetzt auf den 1. August 2007
-(AB vom 7. Juli 2006).
-
-18
-
-10.1115
 Artikel 46
 
-Zuständige Direktion 41 (Art. 62 SchG)
+Zuständige Direktion 43 (Art. 62 SchG)
 
-1 Die zuständige Direktion 42 leitet und koordiniert das gesamte Schul- und
+1 Die zuständige Direktion 44 leitet und koordiniert das gesamte Schul- und
+
 Bildungswesen des Kantons.
 2 Sie lädt die Schulpräsidentinnen und Schulpräsidenten jährlich zu einer
 Konferenz ein.
-
 Artikel 47
 
 Erziehungsrat
@@ -1027,6 +1044,16 @@ Aufgaben, die ihm Artikel 64 des Schulgesetzes und die besondere Gesetzgebung ü
 a) Rechtserlasse aus dem Gebiet der Schule und der Erziehung für den
 Regierungsrat vorzubereiten und zu prüfen;
 b) das Visitationswesen zu organisieren;
+___________
+43
+44
+
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+
+19
+
+10.1115
 c) Weisungen zu erlassen über die Berichterstattung der Gemeinden und
 der Schulinspektorate an den Kanton;
 d) Wahlvorschläge zuhanden des Regierungsrates für beauftragte Personen und Kommissionen im Schul- und Erziehungsbereich zu begutachten;
@@ -1037,22 +1064,11 @@ zu treffen, die dem Bildungsziel des Schulgesetzes förderlich sind.
 3 Der Erziehungsrat ist befugt, den Schulbehörden und den Lehrpersonen
 allgemeine Weisungen zu erteilen, um einen geordneten Schulbetrieb zu
 gewährleisten.
-
-___________
-41
-42
-
-Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
-Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
-
-19
-
-10.1115
-Artikel 49 43
+Artikel 49 45
 
 Kantonale Schulaufsicht (Art. 65 SchG)
 
-1 Die zuständige Direktion 44
+1 Die zuständige Direktion 46
 
 beaufsichtigt die Einhaltung der gesetzlichen
 Vorgaben durch die Schulen.
@@ -1062,7 +1078,7 @@ im Kanton als Ganzes.
 3 Der Erziehungsrat erlässt nähere Vorschriften. Er hat insbesondere dafür
 zu sorgen, dass der Schulrat, die Schulleitung, die kantonale Schulaufsicht
 und die Eltern in geeigneter Form über das Ergebnis der externen Evaluation informiert werden.
-Artikel 49a 45 Externe Evaluation
+Artikel 49a 47 Externe Evaluation
 1 Die externe Evaluation vermittelt der einzelnen Schule eine systematische,
 
 fachlich fundierte, umfassende Aussensicht ihrer jeweiligen Stärken und
@@ -1070,6 +1086,21 @@ Schwächen, sowie des Entwicklungspotenzials.
 2 Die Schulen werden regelmässig extern evaluiert. Der Kanton bestimmt
 das Verfahren und trägt die Kosten, die ausserhalb der Schulen entstehen.
 3 Der Erziehungsrat erlässt nähere Vorschriften.
+
+___________
+45
+
+Fassung gemäss LRB vom 11. Februar 2009, in Kraft gesetzt auf den 1. August 2010
+(AB vom 20. Februar 2009).
+46
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+47
+Eingefügt durch LRB vom 11. Februar 2009, in Kraft gesetzt auf den 1. August 2010
+(AB vom 20. Februar 2009).
+
+20
+
+10.1115
 10. Kapitel:
 
 RECHTSSCHUTZ
@@ -1090,27 +1121,9 @@ b) Streitigkeiten über behördliche Zuständigkeiten und Aufgaben zwischen
 1. Gemeinderat und Schulrat;
 2. zwei oder mehreren Gemeinden;
 3. Gemeinde und Erziehungsrat;
-4. zuständige Direktion 46 und Erziehungsrat.
-___________
-43
-
-Fassung gemäss LRB vom 11. Februar 2009, in Kraft gesetzt auf den 1. August 2010
-(AB vom 20. Februar 2009).
-Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
-45
-Eingefügt durch LRB vom 11. Februar 2009, in Kraft gesetzt auf den 1. August 2010
-(AB vom 20. Februar 2009).
-46
-Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
-44
-
-20
-
-10.1115
+4. zuständige Direktion 48 und Erziehungsrat.
 2 Der Entscheid des Regierungsrates ist endgültig. Die Bestimmungen der
-
-Verordnung über die Verwaltungsrechtspflege 47 gelten sinngemäss.
-
+Verordnung über die Verwaltungsrechtspflege 49 gelten sinngemäss.
 11. Kapitel:
 
 SCHLUSSBESTIMMUNGEN
@@ -1125,19 +1138,33 @@ Artikel 53
 
 Aufhebung bisherigen Rechts
 
-Die Schulordnung des Kantons Uri vom 21. April 1971 48 wird aufgehoben.
+Die Schulordnung des Kantons Uri vom 21. April 1971 50 wird aufgehoben.
 Artikel 54
 ...
 
 Änderung bisherigen Rechts
 
+51
+
+___________
+48
+
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+RB 2.2345
+50
+RB 10.1111
+51
+Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
 49
 
+21
+
+10.1115
 Artikel 55
 
 Inkrafttreten
 
-Diese Verordnung untersteht dem fakultativen Referendum. Der Regierungsrat bestimmt, wann sie in Kraft tritt 50 . Er kann sie schrittweise in Kraft
+Diese Verordnung untersteht dem fakultativen Referendum. Der Regierungsrat bestimmt, wann sie in Kraft tritt 52 . Er kann sie schrittweise in Kraft
 setzen.
 
 Im Namen des Landrates
@@ -1145,14 +1172,8 @@ Die Präsidentin: Maria Baumann
 Der Kanzleidirektor: Dr. Peter Huber
 
 ___________
-47
+52
 
-RB 2.2345
-RB 10.1111
-49
-Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
-50
 Vom Regierungsrat in Kraft gesetzt auf den 1. August 1998 (AB vom 28. August 1998).
-48
 
-21
+22
