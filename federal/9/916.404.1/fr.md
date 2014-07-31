@@ -4,8 +4,8 @@ sr: "916.404.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/775"
 title: "Ordonnance du 26 octobre 2011 relative à la banque de données sur le trafic des animaux (Ordonnance sur la BDTA)"
 lang: "fr"
-version: "2014-06-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/775/20140611/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-775-20140611-fr-pdf-a.pdf"
+version: "2014-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/775/20140801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-775-20140801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 relative à la banque de données sur le trafic des animaux
 (Ordonnance sur la BDTA)
-du 26 octobre 2011 (Etat le 11 juin 2014)
+du 26 octobre 2011 (Etat le 1er août 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 15a, al. 4, 16 et 53, al. 1, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -64,22 +64,24 @@ c.
 détenteur de l’animal: personne physique ou morale, société de personnes ou
 collectivité de droit public gérant une unité d’élevage pour son propre compte et à ses risques et périls;
 
+d.
+
+unité d’élevage: exploitation au sens de l’art. 6, let. o, de l’ordonnance du
+27 juin 1995 sur les épizooties (OFE)3;
+
 RO 2011 5453
 1
 RS 916.40
 2
 RS 910.1
+3
+RS 916.401
 
 1
 
 916.404.1
 
 Production agricole
-
-d.
-
-unité d’élevage: exploitation au sens de l’art. 6, let. o, de l’ordonnance du
-27 juin 1995 sur les épizooties (OFE)3;
 
 e.
 
@@ -155,22 +157,11 @@ statut «provisoirement OK».6
 informations détaillées comprennent les données suivantes relatives à un
 animal:
 
-3
 4
 5
 6
 
 2
-
-RS 916.401
-Directives de l’Universal Equine Life Number: www.ueln.net
-www.agate.ch
-Introduit par le ch. I de l’O du 15 mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1753).
-
-916.404.1
-
-O sur la BDTA
 
 a.
 
@@ -179,6 +170,15 @@ genre, race, couleur et sexe de l’animal;
 b.
 
 numéro d’identification de la mère et du père de l’animal;
+
+Directives de l’Universal Equine Life Number: www.ueln.net
+www.agate.ch
+Introduit par le ch. I de l’O du 15 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1753).
+
+916.404.1
+
+O sur la BDTA
 
 c.
 
@@ -238,12 +238,6 @@ de sortie sur sol consolidé, avec aire de sortie sur sol non consolidé, déten
 2 L’OFAG transfère les données visées à l’al. 1 à l’exploitant.
 3 Les cantons notifient les données suivantes et leurs modifications à l’exploitant:
 
-7
-8
-9
-10
-11
-
 a.
 
 les résultats des inspections réalisées sur les animaux abattus et la viande
@@ -255,6 +249,16 @@ b.
 concernant les bovins et les unités d’élevage comptant des bovins: le statut
 BVD des animaux et de l’unité d’élevage.
 
+4 Les données visées à l’al. 3, let. b, doivent être communiquées dans la semaine qui
+
+suit l’obtention des résultats des examens de laboratoire.
+
+7
+8
+9
+10
+11
+
 RS 812.212.27
 Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 30 nov. 2012, en vigueur depuis le
 1er janv. 2013 (RO 2012 6859.)
@@ -265,13 +269,9 @@ RS 817.190
 3
 
 916.404.1
+Art. 5
 
 Production agricole
-
-4 Les données visées à l’al. 3, let. b, doivent être communiquées dans la semaine qui
-
-suit l’obtention des résultats des examens de laboratoire.
-Art. 5
 
 Données relatives aux bovins
 
@@ -334,8 +334,8 @@ les coordonnées postales ou bancaires.
 
 2 Lorsque des caprins et des ovins sont abattus, l’abattoir doit notifier à l’exploitant
 
-dans un délai de trois jours ouvrables les données conformément à l’annexe 1, ch.
-4.12
+dans un délai de trois jours ouvrables les données conformément à l’annexe 1,
+ch. 4.12
 Art. 8
 
 Données relatives aux équidés
@@ -344,22 +344,27 @@ Données relatives aux équidés
 
 adresse électronique, leur numéro de téléphone et la langue de correspondance
 souhaitée:
-a.
+
 12
+13
 
 4
 
+a.
+
 le propriétaire d’un équidé;
-Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3999).
-
-916.404.1
-
-O sur la BDTA
 
 b.
 
 la personne qui identifie un équidé, conformément à l’art. 15a, al. 2, OFE13;
+
+Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3999).
+RS 916.401
+
+916.404.1
+
+O sur la BDTA
 
 c.14 la personne qui relève le signalement d’un équidé (art. 15b, al. 1bis ou 15f,
 al. 1 OFE).
@@ -402,23 +407,7 @@ l’exploitant. Elle doit lui fournir le numéro Agate des personnes mandatées.
 communiquer à l’exploitant son nom, son adresse, son adresse électronique, son
 numéro de téléphone et la langue de correspondance souhaitée, ainsi que toute
 modification de ces données.
-
-13
-14
-15
-
-RS 916.401
-Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 30 nov. 2012, en vigueur depuis le
-1er janv. 2013 (RO 2012 6859).
-Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 30 nov. 2012, en vigueur depuis le
-1er janv. 2013 (RO 2012 6859.)
-
-5
-
-916.404.1
 Art. 1016
-
-Production agricole
 
 Données sur les bovins servant à l’application
 de la législation agricole
@@ -426,12 +415,31 @@ de la législation agricole
 1 Chaque année, l’exploitant doit déterminer ou calculer, selon les directives de
 
 l’OFAG, les données suivantes sur la base des données visées à l’art. 5 et les sauvegarder dans la banque de données:
+
+14
+15
+16
+
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 30 nov. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 6859).
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 30 nov. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 6859.)
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3999).
+
+5
+
+916.404.1
+
+Production agricole
+
 a.
 
 l’effectif déterminant des bovins et des buffles d’Asie, par unité d’élevage
 des exploitations à l’année, des exploitations d’estivage et des exploitations
 de pâturages communautaires, calculé conformément aux art. 33 et 34 de
-l’ordonnance du 23 octobre 2013 sur les paiements directs (OPD)17, et la liste de tous les animaux;
+l’ordonnance du 23 octobre 2013 sur les paiements directs (OPD)17, et la
+liste de tous les animaux;
 
 b.
 
@@ -466,25 +474,6 @@ rectification des données qu’elles ont notifiées.
 demandes de rectification des données, conformément à l’annexe 1, ch. 1, let. c à e,
 et ch. 2, let. b et c.
 
-16
-17
-18
-19
-20
-
-6
-
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3999).
-RS 910.13
-RS 910.91
-Abrogé par le ch. I de l’O du 23 oct. 2013, avec effet au 1er janv. 2014 (RO 2013 3999).
-RS 916.401
-
-916.404.1
-
-O sur la BDTA
-
 Section 3
 
 Autorisations d’accès
@@ -505,6 +494,27 @@ les informations détaillées sur l’animal;
 
 c.21 concernant les bovins: le statut BVD, le statut de l’historique et la date de
 naissance d’un animal;
+17
+18
+19
+20
+21
+
+6
+
+RS 910.13
+RS 910.91
+Abrogé par le ch. I de l’O du 23 oct. 2013, avec effet au 1er janv. 2014 (RO 2013 3999).
+RS 916.401
+Nouvelle teneur selon le ch. I de l’O du 15 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1753).
+
+916.404.1
+
+O sur la BDTA
+
+cbis.22 concernant les équidés: leur utilisation prévue au sens des définitions de
+l’art. 3 de l’ordonnance du 18 août 2004 sur les médicaments vétérinaires23;
 d.
 
 concernant des unités d’élevage comprenant des bovins: le statut BVD d’une
@@ -512,14 +522,14 @@ unité d’élevage.
 
 2 30 consultations au maximum par personne et par jour sont possibles conformé-
 
-ment à l’al. 1, let. a, b et d; elles sont gratuites.22
-2bis Les consultations visées à l’al. 1, let. c, sont admises sans restrictions; elles sont
+ment à l’al. 1, let. a, b et d; elles sont gratuites.24
+2bis Les consultations visées à l’al. 1, let. c et cbis, sont admises sans restriction; elles
 
-gratuites.23
-3 Le numéro BDTA de l’unité d’élevage ou le numéro d’identification de l’animal
+sont gratuites.25
+3 Le numéro BDTA de l’unité d’élevage, le numéro d’identification de l’animal ou
 
-servent de code d’accès pour la consultation des données. L’utilisateur se procure
-lui-même ces codes d’accès.
+le numéro de la puce électronique servent de code d’accès pour la consultation des
+données. L’utilisateur se procure lui-même ces codes d’accès.26
 Art. 13
 
 Services administratifs
@@ -533,24 +543,32 @@ fédéral de la statistique, l’Office fédéral pour l’approvisionnement éc
 pays, le Bureau fédéral de la consommation, l’Administration fédérale des douanes
 et l’Institut suisse des produits thérapeutiques sont autorisés à acquérir auprès de
 l’exploitant les données visées aux art. 4 à 8 nécessaires à l’accomplissement de
-leurs tâches et à utiliser ces données.24
+leurs tâches et à utiliser ces données.27
 3 Les services administratifs cantonaux compétents sont autorisés à acquérir auprès
 de l’exploitant les données visées aux art. 4 à 8 nécessaires à l’exécution de la
 législation sur les épizooties, sur la protection des animaux, sur les denrées alimentaires, sur les produits thérapeutiques et sur l’agriculture, et à utiliser ces données.
-4 Pour les services administratifs, le traitement des données est gratuit.25
-21
+4 Pour les services administratifs, le traitement des données est gratuit.28
+
 22
 23
 24
-
 25
 
+26
+27
+
+28
+
+Introduite par le ch. 2 de l’annexe à l’O du 20 juin 2014, en vigueur depuis le
+1er août 2014 (RO 2014 2243).
+RS 812.212.27
 Nouvelle teneur selon le ch. I de l’O du 15 mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1753).
-Nouvelle teneur selon le ch. I de l’O du 15 mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1753).
-Introduit par le ch. I de l’O du 15 mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1753).
+Introduit par le ch. I de l’O du 15 mai 2013 (RO 2013 1753). Nouvelle teneur selon le
+ch. 2 de l’annexe à l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2243).
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 20 juin 2014, en vigueur depuis le
+1er août 2014 (RO 2014 2243).
 Nouvelle teneur selon le ch. I 13 de l’O du 4 sept. 2013 (Réorganisation de la sécurité
 alimentaire et des affaires vétérinaires), en vigueur depuis le 1er janv. 2014
 (RO 2013 3041).
@@ -621,7 +639,7 @@ Services reconnus par l’OFAG comme service émetteur
 du passeport équin
 
 Les services reconnus par l’OFAG comme services émetteurs du passeport équin au
-sens de l’art. 15dbis OFE26 peuvent acquérir les données visées à l’annexe 1, ch. 3,
+sens de l’art. 15dbis OFE29 peuvent acquérir les données visées à l’annexe 1, ch. 3,
 let. a, c, f à i, k et l, auprès de l’exploitant, et les utiliser.
 Art. 16
 
@@ -631,7 +649,7 @@ Personnes ayant droit de consulter les données
 
 ci-après, les acquérir auprès de l’exploitant et les utiliser:
 a.
-26
+29
 
 8
 
@@ -682,7 +700,7 @@ Mandataire
 auprès de l’exploitant les mêmes données que les personnes visées à l’art. 16.
 2 Des émoluments conformes aux taux figurant dans l’annexe, ch. 8, de l’ordon-
 
-nance du 16 juin 2006 relative aux émoluments liés au trafic des animaux27 sont
+nance du 16 juin 2006 relative aux émoluments liés au trafic des animaux30 sont
 perçus pour la consultation et l’acquisition de données.
 Art. 18
 
@@ -706,7 +724,7 @@ pendant des organisations et des entreprises de la production animale, et de la 
 de la viande, ainsi que de ses principaux fournisseurs, et il doit disposer de ses
 propres locaux.
 2 L’exploitant est assujetti à la surveillance de l’OFAG.
-27
+30
 
 RS 916.404.2
 
@@ -735,36 +753,34 @@ données. Les données sont présentées de sorte à exclure toute possibilité 
 être accessible au public.
 6 Il actualise le statut de l’historique de l’animal après chaque notification concer-
 
-nant un bovin. 28
+nant un bovin. 31
 Art. 21
 
 Tâches de l’exploitant relatives à l’exécution
 de la législation agricole
 
-1 Au plus tard 15 jours après l’échéance des périodes de référence visées à l’art. 3629
+1 Au plus tard 15 jours après l’échéance des périodes de référence visées à l’art. 3632
 
-OPD30, l’exploitant met à la disposition du détenteur d’animaux, par voie électronique, une liste de ses bovins et de ses buffles d’Asie, y compris les indications visées
+OPD33, l’exploitant met à la disposition du détenteur d’animaux, par voie électronique, une liste de ses bovins et de ses buffles d’Asie, y compris les indications visées
 à l’art. 10, let. a et b, et les données portant sur le type d’utilisation au sens de
-l’al. 3.31
+l’al. 3.34
 2 Il met les données visées à l’art. 10 à la disposition des services cantonaux compétents, de l’OFAG et de l’Office fédéral de la statistique, conformément aux instructions de l’OFAG.
 3 Concernant les bovins, il définit le type d’utilisation des vaches:
 
-28
-29
-30
 31
+32
+33
+34
 
 10
 
 a.
 
-lors du premier vêlage et lors de l’importation en fonction du type
-d’utilisation de l’unité d’élevage;
+lors du premier vêlage et lors de l’importation en fonction du type d’utilisation de l’unité d’élevage;
 
 b.
 
-lors de l’arrivée de l’animal dans l’exploitation, en fonction du type
-d’utilisation qui était celui de l’animal jusqu’alors.
+lors de l’arrivée de l’animal dans l’exploitation, en fonction du type d’utilisation qui était celui de l’animal jusqu’alors.
 
 Introduit par le ch. I de l’O du 15 mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1753).
@@ -787,12 +803,12 @@ plus.
 
 pratiquant le commerce de viande qui veulent déposer une demande de parts de
 contingents selon l’art. 24b de l’ordonnance du 26 novembre 2003 sur le bétail de
-boucherie (OBB)32 puissent s’enregistrer dans la BDTA et leur communique un
+boucherie (OBB)35 puissent s’enregistrer dans la BDTA et leur communique un
 numéro BDTA. Le nom, le numéro de téléphone et la langue de correspondance
-doivent être communiqués en même temps que la demande.33
+doivent être communiqués en même temps que la demande.36
 6 Il garantit que les demandes de parts de contingent selon l’art. 24b OBB puissent
 
-être déposées dans la BDTA via le portail Internet Agate.34
+être déposées dans la BDTA via le portail Internet Agate.37
 7 Il établit pour chaque période de référence, par permis général d’importation (PGI),
 
 les données suivantes et les transmet à l’OFAG au plus tard le 7 septembre précédant la période contingentaire:
@@ -802,7 +818,7 @@ le nombre d’animaux abattus au sens de l’art. 24a OBB;
 
 b.
 
-le PGI de la personne autorisée, le cas échéant, à utiliser la part du contingent au sens de l’art. 14 de l’ordonnance du 26 octobre 2011 sur les importations agricoles35.36
+le PGI de la personne autorisée, le cas échéant, à utiliser la part du contingent au sens de l’art. 14 de l’ordonnance du 26 octobre 2011 sur les importations agricoles38.39
 
 Art. 22
 
@@ -811,17 +827,17 @@ Tâches de l’exploitant dans le domaine des équidés
 1 L’exploitant attribue à chaque équidé un UELN sur la base de la notification de
 
 naissance. Les exceptions relatives aux organisations étrangères reconnues sont
-réglées à l’art. 15f OFE37.38
+réglées à l’art. 15f OFE40.41
 2 Il transmet au propriétaire et au détenteur de l’animal, suite à la notification de
 naissance, une confirmation d’enregistrement comprenant les indications suivantes:
 
-32
-33
-34
 35
 36
 37
 38
+39
+40
+41
 
 a.
 
@@ -836,11 +852,6 @@ c.
 une indication sur la suite de la procédure en matière de signalement
 (art. 15b, al. 1, OFE), l’identification (art. 15a, al. 1, OFE) et l’établissement
 du passeport équin (art. 15c, al. 1, OFE);
-
-d.
-
-une section réservée au devoir de communication en cas de changement du
-détenteur de l’animal, conformément à l’art. 23 de l’ordonnance du 18 août
 
 RS 916.341
 Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
@@ -857,11 +868,15 @@ Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 30 nov. 2012, en vigueu
 11
 
 916.404.1
+d.
 
 Production agricole
 
-2004 sur les médicaments vétérinaires39 et à la déclaration sanitaire, conformément à l’art. 24 de l’ordonnance du 23 novembre 2005 concernant
-l’abattage d’animaux et le contrôle des viandes (OAbCV)40.
+une section réservée au devoir de communication en cas de changement du
+détenteur de l’animal, conformément à l’art. 23 de l’ordonnance du 18 août
+2004 sur les médicaments vétérinaires42 et à la déclaration sanitaire, conformément à l’art. 24 de l’ordonnance du 23 novembre 2005 concernant
+l’abattage d’animaux et le contrôle des viandes (OAbCV)43.
+
 Art. 23
 
 Mesures en cas de soupçon d’infraction
@@ -898,7 +913,7 @@ détenteurs d’animaux.
 2 Il prépare les passeports des bovins destinés à l’exportation.
 3 Il prépare les passeports équins ou transmet, le cas échéant, les données nécessaires
 
-aux services émetteurs de passeports visés à l’art. 15dbis OFE41.
+aux services émetteurs de passeports visés à l’art. 15dbis OFE44.
 4 En cas de changement de l’utilisation prévue d’un équidé, soit d’animal de rente à
 
 animal de compagnie, il met à la disposition du propriétaire l’autocollant correspondant à coller dans le passeport.
@@ -910,9 +925,9 @@ Prestations supplémentaires
 
 en particulier:
 
-39
-40
-41
+42
+43
+44
 
 12
 
@@ -924,10 +939,6 @@ b.
 
 l’affiliation à des organisations visées à l’art. 14;
 
-c.
-
-le mode de production;
-
 RS 812.212.27
 RS 817.190
 RS 916.401
@@ -935,6 +946,10 @@ RS 916.401
 916.404.1
 
 O sur la BDTA
+
+c.
+
+le mode de production;
 
 d.
 
@@ -968,31 +983,27 @@ Exécution
 3 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires fixe le type
 
 de contrôles à effectuer dans les unités d’élevage par les organes chargés de
-l’exécution de la législation sur les épizooties.42
+l’exécution de la législation sur les épizooties.45
 4 La fréquence et la coordination des contrôles sont régies par l’ordonnance du
 
-23 octobre 2013 sur la coordination des contrôles dans les exploitations agricoles43.44
+23 octobre 2013 sur la coordination des contrôles dans les exploitations agricoles46.47
 4bis Les autorités cantonales compétentes veillent à ce que les données de contrôle
 soient saisies ou transférées dans le système d’information centralisé visé à
 l’art. 165d de la loi du 29 avril 1998 sur l’agriculture et à l’art. 54a de la loi du
-1er juillet 1966 sur les épizooties.45
+1er juillet 1966 sur les épizooties.48
 5 Les cantons peuvent déléguer les contrôles à des services accrédités conformément
 
-à la norme ISO/IEC 1702046 «Critères généraux pour le fonctionnement de différents types d’organismes procédant à l’inspection» et à l’ordonnance du 17 juin
-1996 sur l’accréditation et la désignation47.
-Art. 28
-
-Abrogation et modification du droit en vigueur
-
-L’abrogation et la modification du droit en vigueur sont réglées à l’annexe 2.
-42
-
-43
-44
+à la norme ISO/IEC 1702049 «Critères généraux pour le fonctionnement de différents types d’organismes procédant à l’inspection» et à l’ordonnance du 17 juin
+1996 sur l’accréditation et la désignation50.
 
 45
+
 46
 47
+
+48
+49
+50
 
 Nouvelle teneur selon le ch. I 13 de l’O du 4 sept. 2013 (Réorganisation de la sécurité
 alimentaire et des affaires vétérinaires), en vigueur depuis le 1er janv. 2014
@@ -1010,20 +1021,25 @@ RS 946.512
 13
 
 916.404.1
-Art. 29
+Art. 28
 
 Production agricole
+
+Abrogation et modification du droit en vigueur
+
+L’abrogation et la modification du droit en vigueur sont réglées à l’annexe 2.
+Art. 29
 
 Disposition transitoire
 
 1 Si le propriétaire détient des équidés vivants le 30 novembre 2013 et qu’il n’est
 
 toujours pas enregistré dans la banque de données, il doit se faire enregistrer auprès
-de l’exploitant conformément à l’art. 8, al. 1.48
+de l’exploitant conformément à l’art. 8, al. 1.51
 2 Pour tout équidé vivant le 30 novembre 2013 n’ayant pas encore été enregistré
 
 dans la banque de données, le propriétaire de l’animal est tenu de notifier avant le
-30 novembre 2013 les données suivantes à l’exploitant:49
+30 novembre 2013 les données suivantes à l’exploitant:52
 a.
 
 le numéro Agate du propriétaire;
@@ -1055,7 +1071,7 @@ la race, la robe et le sexe de l’animal;
 h.
 
 l’utilisation prévue (animal de rente, animal de compagnie) conformément à
-l’art. 3 de l’ordonnance du 18 août 2004 sur les médicaments vétérinaires50;
+l’art. 3 de l’ordonnance du 18 août 2004 sur les médicaments vétérinaires53;
 
 i.
 
@@ -1068,7 +1084,7 @@ l’indication si un passeport équin a déjà été établi pour l’équidé.
 3 Si un événement visé à l’annexe 1, ch. 3, doit être notifié, cet équidé doit être
 
 enregistré au préalable.
-Art. 29a51
+Art. 29a54
 
 Disposition transitoire concernant la modification du
 23 octobre 2013
@@ -1081,10 +1097,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2012.
 
-48
-49
-50
 51
+52
+53
+54
 
 14
 
@@ -1100,14 +1116,14 @@ Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 
 
 O sur la BDTA
 
-Annexe 152
+Annexe 155
 (art. 5, 6, 8, 9, 11, 14, 15, 22 et 29)
 
 Données à notifier à l’exploitant
 1. Données relatives aux bovins
 Pour ce qui est des bovins, les données suivantes doivent être notifiées:
 
-52
+55
 
 a.
 
@@ -1150,8 +1166,7 @@ en cas de sortie d’un animal:
 4. la raison de la sortie,
 5. la date de la notification;
 
-Mise à jour selon le ch. II de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3999).
+Mise à jour selon le ch. II de l’O du 23 oct. 2013 (RO 2013 3999).
 
 15
 
@@ -1168,10 +1183,10 @@ en cas d’abattage d’un animal:
 4. la date de l’abattage,
 5. la date de la notification,
 6. le résultat de la taxation neutre de la qualité selon l’art. 3, al. 1, de
-l’ordonnance du 26 novembre 2003 sur le bétail de boucherie53,
+l’ordonnance du 26 novembre 2003 sur le bétail de boucherie56,
 7. le numéro BDTA du requérant dans la mesure où l’abattage doit être
 imputé dans le cadre d’une demande de part de contingent conformément à l’art. 24b de l’ordonnance du 26 novembre 2003 sur le bétail de
-boucherie54;
+boucherie57;
 
 f.
 
@@ -1205,8 +1220,8 @@ en cas de changement du type d’utilisation d’une vache mère:
 Pour ce qui est des porcins, les données suivantes doivent être notifiées:
 a.
 
-53
-54
+56
+57
 
 16
 
@@ -1296,12 +1311,12 @@ la race, la robe et le sexe de l’animal, conformément au passeport
 7. si c’est le cas, la castration, conformément au passeport équin,
 8. la date d’importation,
 9. l’utilisation prévue conformément à l’art. 3 de l’ordonnance du 18 août
-2004 sur les médicaments vétérinaires55:
+2004 sur les médicaments vétérinaires58:
 – animal de rente,
 – animal domestique, conformément au passeport équin,
 10. l’espèce (cheval, âne, mulet, bardot);
 
-55
+58
 
 18
 
@@ -1347,16 +1362,17 @@ h.
 en cas de changement de propriétaire (cessation de propriété):
 1. le numéro Agate du propriétaire précédent,
 2. le numéro Agate du nouveau propriétaire, s’il est connu,
-3. l’UELN de l’animal,
 
 RS 812.212.27
 
 O sur la BDTA
 
+3.
 4.
 
 916.404.1
 
+l’UELN de l’animal,
 la date du changement de propriétaire;
 
 i.
@@ -1455,13 +1471,13 @@ Annexe 2
 Abrogation et modification du droit en vigueur
 I
 L’ordonnance du 23 novembre 2005 concernant la banque de données sur le trafic
-des animaux (ordonnance sur la BDTA)56 est abrogée.
+des animaux (ordonnance sur la BDTA)59 est abrogée.
 II
 Les ordonnances ci-dessous sont modifiées comme suit:
-…57
+…60
 
-56
-57
+59
+60
 
 [RO 2005 5573, 2007 4477 ch. IV 75 4659 6167 annexe ch. 3, 2008 2275 ch. II 2 3579
 5879, 2009 4255 annexe ch. I, 2010 2531]
