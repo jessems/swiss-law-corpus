@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.411"
 title: "Studienordnung für die Bachelorstudiengänge Übersetzen und Kommunikation an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/132809/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/132811/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23660"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Journalismus/Organisationskommunikation geführt.
 Linguistik werden als Vollzeitstudium geführt. Sie können auch im
 Teilzeitstudium besucht werden.
 
-1. 1. 11 - 71
+1. 7. 14 - 85
 
 1
 
@@ -114,8 +114,8 @@ werden. Über den Beizug entscheidet die Studiengangleitung.
 Fachleute eingesetzt. Die Benotung erfolgt einvernehmlich mit den
 prüfenden Dozierenden. Kommt keine Einigung zustande, steht der
 Stichentscheid der oder dem prüfenden Dozierenden zu.
-§ 15. Wer ein Modul nicht besteht, muss alle nicht bestandenen Wiederholung
-Leistungsnachweise des Moduls wiederholen.
+§ 15.5 Wer ein Modul nicht besteht, muss die Leistungsnachweise Wiederholung
+des Moduls nach Massgabe des Anhangs wiederholen.
 
 F. Studienabschluss und Bachelordiplom
 § 16. Das Bachelordiplom wird erteilt, wenn
@@ -133,7 +133,7 @@ a. Bachelor of Arts ZFH in Übersetzen mit Vertiefung in [gewählte
 Vertiefungsrichtung],
 b. Bachelor of Arts ZFH in Kommunikation mit Vertiefung in Journalismus/Organisationskommunikation.
 
-1. 1. 11 - 71
+1. 7. 14 - 85
 
 3
 
@@ -175,13 +175,37 @@ Teilzeitstudierende, die bis Ende Frühlingssemester 2015 das Studium
 nicht abgeschlossen haben, werden für das weitere Studium der vorliegenden Studienordnung unterstellt.3
 3 Die Studiengangleitung regelt die Anrechnung bereits erbrachter
 Leistungen.
-
 1
 
 OS 64, 413. Vom Fachhochschulrat genehmigt am 30. Juni 2009.
 LS 414.252.3.
 3 Fassung gemäss B vom 26. August 2010 (OS 65, 699; ABl 2010, 2118). In Kraft
 seit 1. Januar 2011.
+4 Eingefügt durch B vom 20. März 2014 (OS 69, 285; ABl 2014-04-25). In Kraft
+seit 1. August 2014.
+5 Fassung gemäss B vom 20. März 2014 (OS 69, 285; ABl 2014-04-25). In Kraft
+seit 1. August 2014.
 2
 
 4
+
+Bachelorstudiengänge Übersetzen und Kommunikation
+
+414.253.411
+
+Anhänge4
+zur Studienordnung für die Bachelorstudiengänge
+Übersetzen und Kommunikation an der Zürcher
+Hochschule für Angewandte Wissenschaften
+Die Anhänge zur Studienordnung für die Bachelorstudiengänge Übersetzen und Kommunikation an der Zürcher Hochschule für Angewandte Wissenschaften werden weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen.
+Sie können bei der
+Zürcher Hochschule für Angewandte Wissenschaften
+Ressort Lehre
+Gertrudstrasse 15
+Postfach
+8400 Winterthur
+bezogen oder unter www.zhaw.ch eingesehen werden.
+
+1. 7. 14 - 85
+
+5
