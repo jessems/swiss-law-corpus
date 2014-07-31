@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "215.14"
 title: "Verordnung über die amtliche Schätzung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/105270/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/105279/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20126"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verordnung
 über die amtliche Schätzung
-Vom 3. Dezember 2002 (Stand 1. Januar 2007)
+Vom 3. Dezember 2002 (Stand 1. August 2014)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 3 Abs. 2 des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches für den Kanton Zug vom 17. August 19111),
@@ -24,10 +24,11 @@ beschliesst:
 Geltungsbereich
 1
 Diese Verordnung regelt
-a) die Organisation und das Verfahren der amtlichen Schätzung von Liegenschaftswerten im privaten Rechtsverkehr nach Zivilgesetzbuch und
-bäuerlichem Bodenrecht;
-b) * die Schätzung auf Grund von Verfügungen des Landwirtschaftsamtes
-oder im Auftrag des Grundbuch- und Vermessungsamtes, von Gerichten oder Betreibungsämtern;
+a) * die Grundzüge der Organisation und des Verfahrens der amtlichen
+Schätzung von Liegenschaftswerten im privaten Rechtsverkehr nach
+Zivilgesetzbuch und bäuerlichem Bodenrecht;
+b) * die Schätzung auf Grund von Verfügungen des Landwirtschaftsamts
+oder im Auftrag des Grundbuch- und Vermessungsamts, von Gerichten oder Betreibungsämtern;
 c) die Voraussetzungen, unter denen in Rechtsgebieten, wo das Gesetz
 keine amtliche Schätzung vorsieht, die Schätzungskommission eine
 amtliche Schätzung vornehmen kann.
@@ -35,27 +36,27 @@ amtliche Schätzung vornehmen kann.
 Schätzungsgrundlagen
 1
 Massgebend für die Schätzung nicht-landwirtschaftlicher Liegenschaften
-sind die Bewertungsbestimmungen des Schätzerhandbuches, das von der
-Schweizerischen Vereinigung kantonaler Grundstücksbewertungsexperten
-und der Schätzungsexperten-Kammer des Schweizerischen Verbandes der
-Immobilien-Treuhänder herausgegeben wird. Es gilt die jeweils neueste
-Ausgabe.2)
-
+sind die aktuellen Standesregeln und Vorgaben der Schweizerischen Fachverbände für das Schätzungswesen SEK2) / SVIT3) und SIV4). *
+2
+Für landwirtschaftliche Schätzungen gelten die Bewertungsbestimmungen
+der Verordnung des Bundesrats über das bäuerliche Bodenrecht5).
 1)
 2)
+3)
+4)
+5)
 
 BGS 211.1
-Das Schätzerhandbuch kann beim Sekretariat der Schätzungskommission bezogen werden.
+Schweizerische Schätzungsexperten-Kammer
+Schweizerischer Verband der Immobilienwirtschaft
+Schweizer Immobilienschätzer-Verband
+SR 211.412.110
 
 GS 27, 575
 
 1
 
 215.14
-2
-
-Für landwirtschaftliche Schätzungen gelten die Bewertungsbestimmungen
-der Verordnung des Bundesrats über das bäuerliche Bodenrecht3).
 § 3
 Rechte von Privaten
 1
@@ -72,55 +73,34 @@ Pflichten der Privaten
 1
 Wer eine amtliche Schätzung verlangt, stellt die für die Schätzung nötigen
 Unterlagen wie Miet-, Kauf-, Dienstbarkeitsverträge, Versicherungspolicen
-und dergleichen zur Verfügung. Stehen diese Unterlagen nicht zur Verfügung, stellt die Schätzung auf die Bewertungsbestimmungen des Schätzerhandbuches ab. Vorbehalten bleiben die Bestimmungen über die landwirtschaftlichen Schätzungen.
+und dergleichen zur Verfügung. *
 2
 Den Mitgliedern der Schätzungskommission ist für die Schätzung Zutritt
 zu den Schätzungsobjekten zu gewähren.
 3
 Die Schätzungskosten gehen zu Lasten der Privaten.
 § 5
-Wahl und administrative Zuordnung
+Schätzungskommission *
 1
-Der Regierungsrat wählt auf Amtsdauer die Schätzungskommission mit
-sieben Mitgliedern und bezeichnet aus den Mitgliedern die Präsidentin oder
-den Präsidenten.
+…*
 2
-Als Schätzerinnen oder Schätzer wählbar sind: Immobilien-Schätzer mit
-eidgenössischem Fachausweis oder Berufsleute mit Schätzererfahrung und
-mehrjähriger Berufserfahrung in den Sparten Architektur, Bauplanung, Immobilientreuhand, Landwirtschaft oder Recht.
+Amtliche Schätzungen werden von Mitgliedern der Schätzungskommission gemäss § 61 PBG vorgenommen, die über einen eidgenössischen Fachausweis als Immobilien-Schätzer oder über Schätzererfahrung und mehrjährige Berufserfahrung in den Bereichen Architektur, Bauplanung, Immobilientreuhand, Landwirtschaft oder Recht verfügen. *
 3
-Die Schätzungskommission ist administrativ der Sicherheitsdirektion zugeordnet. Sie erstattet jährlich Bericht über ihre Tätigkeit.
-
-3)
-
-2
-
-SR 211.412.110
-
-215.14
+…*
 § 6
 Anmeldung einer Schätzung
 1
-Wer eine amtliche Schätzung anbegehrt, füllt das Antragsformular aus und
-reicht es zusammen mit den Unterlagen dem Sekretariat der Schätzungskommission ein.
+Wer eine amtliche Schätzung anmelden will, füllt das Antragsformular aus
+und reicht es zusammen mit den Unterlagen dem Sekretariat der Schätzungskommission ein. *
 2
-Die Antragsformulare können beim Sekretariat, bei den Kanzleien der Einwohnergemeinden und bei zugerischen Banken bezogen werden.
-§ 7
-Gesuch um Expertenschätzung
-1
-Wünschen Private eine Schätzung durch eine bestimmte Fachperson, legen
-sie das Gesuch der Anmeldung bei.
+Die Antragsformulare werden auf der Internetseite der Schätzungskommission zur Verfügung gestellt oder können beim Sekretariat bezogen werden. *
+§ 7*
+
 2
-Die Präsidentin oder der Präsident prüft die Qualifikation der beantragten
-Person. Erfüllt diese Person die fachlichen Voraussetzungen, orientiert sie
-die Präsidentin oder der Präsident über die zur Anwendung kommenden
-Grundlagen und die Folgen aus der Amtlicherklärung der Schätzung und
-setzt sie als Expertin oder Experten ein.
-3
-Die Ablehnung einer beantragten Fachperson teilt die Präsidentin oder der
-Präsident den Gesuchstellenden mit. Die eingereichten Unterlagen gehen an
-die Gesuchstellenden zurück. Gegen diesen Entscheid ist kein Rechtsmittel
-möglich.
+
+…
+
+215.14
 § 8
 Erbengemeinschaft
 1
@@ -135,14 +115,8 @@ oder der Präsident eine Expertenschätzung anordnen und je nach Grösse der
 zu schätzenden Liegenschaften und Gewerbe ein oder mehrere Mitglieder
 der Schätzungskommission aufbieten.
 2
-Die Gesuchstellenden oder Betroffenen reichen die für die Schätzung benötigten Unterlagen ein, wie Mietverträge für nichtlandwirtschaftlich genutzte Wohnungen, Planunterlagen von Gebäuden, Flächenverzeichnisse
-und Grundbuchauszüge.
-
+Die Gesuchstellenden oder Betroffenen reichen die für die Schätzung benötigten Unterlagen ein, wie Mietverträge für nichtlandwirtschaftlich genutzte Wohnungen, Planunterlagen von Gebäuden und Flächenverzeichnisse. *
 3
-
-215.14
-3
-
 Fehlen wichtige Unterlagen und Vorakten für eine landwirtschaftliche
 Schätzung, kann die Präsidentin oder der Präsident der Schätzungskommission diese im Einverständnis mit den von der Schätzung Betroffenen oder
 im Weigerungsfalle direkt beim Grundbuch- und Vermessungsamt, beim
@@ -167,9 +141,11 @@ Eine Expertenschätzung kann als amtliche Schätzung eröffnet werden,
 wenn
 a) die Schätzung nach den verbindlichen Grundlagen gemäss § 2 vorgenommen wurde;
 b) den Parteien das rechtliche Gehör gemäss § 3 gewährt wurde;
-c) die Parteien über die Schätzungsmethode orientiert wurden;
-d) und sie dem Eintrag des Schätzungsergebnisses als beschreibendes
-Element gemäss Art. 4 Abs. 4 Bst. b der Grundbuchverordnung1) zustimmen.
+3
+
+215.14
+c) * und die Parteien über die Schätzungsmethode orientiert wurden.
+d) * …
 § 12
 Verifikation und Genehmigung der Schätzung
 1
@@ -178,16 +154,8 @@ ein.
 2
 Die Präsidentin oder der Präsident genehmigt alle Schätzungen und eröffnet diese den Gesuchstellenden als Verfügung mit Rechtsmittelbelehrung.
 3
-Rechtskräftige Schätzungen gehen zur Kenntnis an das Grundbuch- und
-landwirtschaftliche Schätzungen zusätzlich an das Landwirtschaftsamt.
-
-1)
-
-4
-
-SR 211.432.1
-
-215.14
+Rechtskräftige landwirtschaftliche Schätzungen gehen zur Kenntnis an das
+Grundbuch- und an das Landwirtschaftsamt. *
 § 13
 Weitergeltung bisheriger Schätzungen
 1
@@ -217,12 +185,12 @@ Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 3)
 4)
 
+4
+
 Die Änderung wird hier nicht abgedruckt. Sie ist im entsprechenden Erlass aufgeführt.
 Die Änderung wird hier nicht abgedruckt. Sie ist im entsprechenden Erlass aufgeführt.
 GS 10, 89
 GS 10, 267
-
-5
 
 215.14
 
@@ -231,55 +199,205 @@ Beschluss
 03.12.2002
 29.08.2006
 29.08.2006
-
-6
+24.06.2014
+24.06.2014
+24.06.2014
+24.06.2014
+24.06.2014
+24.06.2014
+24.06.2014
+24.06.2014
+24.06.2014
+24.06.2014
+24.06.2014
+24.06.2014
+24.06.2014
+24.06.2014
+24.06.2014
 
 Inkrafttreten
 01.01.2003
 01.01.2007
 01.01.2007
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
 
 Element
 Erlass
 § 1 Abs. 1, b)
 § 9 Abs. 3
+§ 1 Abs. 1, a)
+§ 1 Abs. 1, b)
+§ 2 Abs. 1
+§ 4 Abs. 1
+§5
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 5 Abs. 3
+§ 6 Abs. 1
+§ 6 Abs. 2
+§7
+§ 9 Abs. 2
+§ 11 Abs. 1, c)
+§ 11 Abs. 1, d)
+§ 12 Abs. 3
 
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
 geändert
 
 GS Fundstelle
 GS 27, 575
 GS 28, 771
 GS 28, 771
+GS 2014/030
+GS 2014/030
+GS 2014/030
+GS 2014/030
+GS 2014/030
+GS 2014/030
+GS 2014/030
+GS 2014/030
+GS 2014/030
+GS 2014/030
+GS 2014/030
+GS 2014/030
+GS 2014/030
+GS 2014/030
+GS 2014/030
+
+5
 
 215.14
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 1 Abs. 1, a)
 § 1 Abs. 1, b)
+§ 1 Abs. 1, b)
+§ 2 Abs. 1
+§ 4 Abs. 1
+§5
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 5 Abs. 3
+§ 6 Abs. 1
+§ 6 Abs. 2
+§7
+§ 9 Abs. 2
 § 9 Abs. 3
+§ 11 Abs. 1, c)
+§ 11 Abs. 1, d)
+§ 12 Abs. 3
+
+6
 
 Beschluss
 03.12.2002
+24.06.2014
 29.08.2006
+24.06.2014
+24.06.2014
+24.06.2014
+24.06.2014
+24.06.2014
+24.06.2014
+24.06.2014
+24.06.2014
+24.06.2014
+24.06.2014
+24.06.2014
 29.08.2006
+24.06.2014
+24.06.2014
+24.06.2014
 
 Inkrafttreten
 01.01.2003
+01.08.2014
 01.01.2007
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
 01.01.2007
+01.08.2014
+01.08.2014
+01.08.2014
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
+geändert
+geändert
+Titel geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
 
 GS Fundstelle
 GS 27, 575
+GS 2014/030
 GS 28, 771
+GS 2014/030
+GS 2014/030
+GS 2014/030
+GS 2014/030
+GS 2014/030
+GS 2014/030
+GS 2014/030
+GS 2014/030
+GS 2014/030
+GS 2014/030
+GS 2014/030
 GS 28, 771
-
-7
+GS 2014/030
+GS 2014/030
+GS 2014/030
