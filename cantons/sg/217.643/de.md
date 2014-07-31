@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "217.643"
 title: "Satzung für das Nachdiplomstudium Master of Business Administration der Universität St.Gallen (MBA HSG)"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/217.643/versions/217/show_as_json"
+version: "2014-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/217.643/versions/1735/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14066"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Satzung<br>für das Nachdiplomstudium Master of Business Administration der Universität St.Gallen (MBA HSG)
 
-vom 28.08.2003 (Stand 06.12.2010)
+vom 28.08.2003 (Stand 01.08.2014)
 
 Der Universitätsrat der Universität St.Gallen
 
@@ -27,7 +27,7 @@ als Satzung:[^2]
 
 ###### Art. 1\*
 
-<sup>1</sup> Unter dem Titel «Master of Business Administration (MBA)» besteht an der Universität St.Gallen ein Nachdiplomstudiengang (im Folgenden: MBA-Studium).
+<sup>1</sup> Unter dem Titel «Master of Business Administration (MBA)» besteht an der Universität St.Gallen ein Nachdiplomstudiengang (im Folgenden: MBA-Studium). Das MBA-Studium wird als Vollzeit- und als Teilzeitstudium angeboten.\*
 
 <sup>2</sup> Das MBA-Studium kann in Kooperation mit anderen in- oder ausländischen Universitäten durchgeführt werden.
 
@@ -43,9 +43,9 @@ als Satzung:[^2]
 
 ###### Art. 3\*
 
-<sup>1</sup> Das MBA-Studium dauert als Vollzeitstudium ein Jahr und als Teilzeitstudium zwischen eineinhalb und drei Jahren.
+<sup>1</sup> Das MBA-Studium dauert als Vollzeitstudium wenigstens 12 Monate und als Teilzeitstudium wenigstens 18 Monate.\*
 
-<sup>2</sup> Es findet in Form von Pflicht- und Wahlkursen, Integrationsseminaren und einem MBA-Projekt statt. Anstelle von Integrationsseminaren können auch zusätzliche Wahlkurse absolviert werden. Unterrichtssprache ist Englisch.
+<sup>2</sup> Es findet in Form von Pflicht- und Wahlkursen, Integrationsseminaren und einem MBA-Projekt oder an dessen Stelle einer MBA-Thesis statt. Anstelle von Integrationsseminaren können auch zusätzliche Wahlkurse absolviert werden. Unterrichtssprache ist Englisch, ausgenommen in Sprachkursen.\*
 
 <sup>3</sup> Der Senat erlässt die Studienvorschriften.
 
@@ -56,7 +56,7 @@ als Satzung:[^2]
 <sup>2</sup> Das Diplom erhält, wer:
 
 - a) an allen Pflichtkursen teilgenommen hat;
-- b) ein MBA-Projekt absolviert hat, das angenommen worden ist;
+- b)\* ein MBA-Projekt absolviert hat, das angenommen worden ist, oder an dessen Stelle eine MBA-Thesis verfasst hat, die genehmigt worden ist;
 - c) an allen gemäss Studienvorschriften notwendigen Wahlkursen und einem Integrationsseminar teilgenommen hat;
 - d) die vorgeschriebene Mindestpunktzahl in den Studienleistungen erreicht hat.
 
@@ -76,7 +76,7 @@ als Satzung:[^2]
 
 ###### Art. 6\*
 
-<sup>1</sup> Die Direktion besteht aus zwei Direktoren, dem Academic Director und dem Executive Director. Der Academic Director ist gegenüber dem Executive Director weisungsbefugt.
+<sup>1</sup> Die Direktion besteht aus dem Academic Director. Diesem kann ein Executive Director beigeordnet werden. Der Academic Director entscheidet abschliessend.\*
 
 <sup>2</sup> Der Universitätsrat wählt den Academic Director auf Antrag des Senats. Der Academic Director stammt aus dem Kreis der ordentlichen und ausserordentlichen Professoren der Universität St.Gallen. Der Executive Director wird vom Senat gewählt.
 
@@ -102,7 +102,7 @@ als Satzung:[^2]
 
 <sup>1</sup> Die Direktion bestimmt die Dozierenden. Dozierende für Pflichtkurse stammen in der Regel aus dem Lehrkörper der Universität St.Gallen.
 
-<sup>2</sup> Die Dozierenden sind in den von ihnen betreuten Kursen für die Stoff- und Stundenpläne, für die Durchführung der Prüfungen sowie die Begutachtung der MBA-Projekte zuständig. Sie können der Direktion Antrag auf Beizug von Fachreferenten stellen.
+<sup>2</sup> Die Dozierenden sind in den von ihnen betreuten Kursen für die Stoff- und Stundenpläne, für die Durchführung der Prüfungen sowie die Begutachtung der MBA-Projekte und der MBA-Thesis zuständig. Sie können der Direktion Antrag auf Beizug von Fachreferenten stellen.\*
 
 # (5.) V. Zulassung
 
@@ -111,9 +111,9 @@ als Satzung:[^2]
 <sup>1</sup> Zum MBA-Studium kann zugelassen werden, wer die folgenden Voraussetzungen erfüllt:
 
 - a) abgeschlossenes Studium an einer Fachhochschule oder an einer Universität;
-- b) General Management Admission Test (GMAT), nicht älter als zwei Jahre, mit einem Gesamtergebnis von wenigstens 650 Punkten;
-- c) Test of English as a Foreign Language (TOEFL), mit einem Gesamtergebnis von wenigstens 110 Punkten oder vergleichbarer Nachweis von Englischkenntnissen;
-- d) in der Regel wenigstens vier Jahre Praxiserfahrung;
+- b)\* General Management Admission Test (GMAT) oder vergleichbarer Test;
+- c)\* Test of English as a Foreign Language (TOEFL) oder vergleichbarer Nachweis von ausreichenden Englischkenntnissen;
+- d)\* in der Regel wenigstens zwei Jahre Praxiserfahrung;
 - e) wenigstens zwei persönliche Referenzen aus Fachhochschule, Universität oder Berufspraxis.
 
 <sup>2</sup> Über das Zulassungsverfahren und über die Zulassung im Einzelfall entscheidet die Direktion.
@@ -132,9 +132,9 @@ als Satzung:[^2]
 
 ###### Art. 11
 
-<sup>1</sup> Im Rahmen des Universitätshaushaltes wird für das MBA-Studium eine besondere Rechnung geführt.
+<sup>1</sup> Die Rechnung des MBA-Studiums wird im Rahmen der Rechnung der Executive School (ES-HSG) geführt.\*
 
-<sup>2</sup> Überschüsse oder Fehlbeträge der Jahresrechnung werden auf die neue Rechnung vorgetragen.
+<sup>2</sup> …\*
 
 # (7.) VII. Schlussbestimmung
 
@@ -150,11 +150,22 @@ nGS 38–97
 |---|---|---|---|---|
 | Erlass | Grunderlass | 38–97 | 28.08.2003 | 22.10.2003 |
 | Art. 1 | geändert | 46–5 | 06.12.2010 | *keine Angabe* |
+| Art. 1, Abs. 1 | geändert | 2014-054 | 20.06.2014 | 01.08.2014 |
 | Art. 3 | geändert | 46–5 | 06.12.2010 | *keine Angabe* |
+| Art. 3, Abs. 1 | geändert | 2014-054 | 20.06.2014 | 01.08.2014 |
+| Art. 3, Abs. 2 | geändert | 2014-054 | 20.06.2014 | 01.08.2014 |
 | Art. 4 | geändert | 46–5 | 06.12.2010 | *keine Angabe* |
+| Art. 4, Abs. 2, b) | geändert | 2014-054 | 20.06.2014 | 01.08.2014 |
 | Art. 5 | geändert | 43–93 | 31.03.2008 | *keine Angabe* |
 | Art. 6 | geändert | 46–5 | 06.12.2010 | *keine Angabe* |
+| Art. 6, Abs. 1 | geändert | 2014-054 | 20.06.2014 | 01.08.2014 |
+| Art. 8, Abs. 2 | geändert | 2014-054 | 20.06.2014 | 01.08.2014 |
 | Art. 9 | geändert | 46–5 | 06.12.2010 | *keine Angabe* |
+| Art. 9, Abs. 1, b) | geändert | 2014-054 | 20.06.2014 | 01.08.2014 |
+| Art. 9, Abs. 1, c) | geändert | 2014-054 | 20.06.2014 | 01.08.2014 |
+| Art. 9, Abs. 1, d) | geändert | 2014-054 | 20.06.2014 | 01.08.2014 |
+| Art. 11, Abs. 1 | geändert | 2014-054 | 20.06.2014 | 01.08.2014 |
+| Art. 11, Abs. 2 | aufgehoben | 2014-054 | 20.06.2014 | 01.08.2014 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -167,6 +178,17 @@ nGS 38–97
 | 06.12.2010 | *keine Angabe* | Art. 4 | geändert | 46–5 |
 | 06.12.2010 | *keine Angabe* | Art. 6 | geändert | 46–5 |
 | 06.12.2010 | *keine Angabe* | Art. 9 | geändert | 46–5 |
+| 20.06.2014 | 01.08.2014 | Art. 1, Abs. 1 | geändert | 2014-054 |
+| 20.06.2014 | 01.08.2014 | Art. 3, Abs. 1 | geändert | 2014-054 |
+| 20.06.2014 | 01.08.2014 | Art. 3, Abs. 2 | geändert | 2014-054 |
+| 20.06.2014 | 01.08.2014 | Art. 4, Abs. 2, b) | geändert | 2014-054 |
+| 20.06.2014 | 01.08.2014 | Art. 6, Abs. 1 | geändert | 2014-054 |
+| 20.06.2014 | 01.08.2014 | Art. 8, Abs. 2 | geändert | 2014-054 |
+| 20.06.2014 | 01.08.2014 | Art. 9, Abs. 1, b) | geändert | 2014-054 |
+| 20.06.2014 | 01.08.2014 | Art. 9, Abs. 1, c) | geändert | 2014-054 |
+| 20.06.2014 | 01.08.2014 | Art. 9, Abs. 1, d) | geändert | 2014-054 |
+| 20.06.2014 | 01.08.2014 | Art. 11, Abs. 1 | geändert | 2014-054 |
+| 20.06.2014 | 01.08.2014 | Art. 11, Abs. 2 | aufgehoben | 2014-054 |
 
 [^1]: sGS 217.11.
 [^2]: Von der Regierung genehmigt am 21. Oktober 2003; im Amtsblatt veröffentlicht am 3. November 2003, ABl 2003, 2446; in Vollzug ab 22. Oktober 2003.
