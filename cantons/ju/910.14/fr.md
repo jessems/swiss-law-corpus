@@ -1,123 +1,93 @@
 ---
 jurisdiction: "JU"
 number: "910.14"
-title: "Ordonnance portant application de l'ordonnance fédérale du 4 avril 2001 sur la promotion régionale de la qualité et de la mise en réseau des surfaces de compensation écologique dans l'agriculture"
+title: "Ordonnance relative au versement de contributions à la biodiversité et à la qualité du paysage"
 lang: "fr"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/50812/fr"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/50815/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9605"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-910.14
+Ordonnance relative au versement de contributions à la biodiversité et à la qualité du paysage
 
-Ordonnance
-portant application de l'ordonnance fédérale du 4 avril 2001
-sur la promotion régionale de la qualité et de la mise en
-réseau des surfaces de compensation écologique dans
-l'agriculture
-du 16 septembre 2008
+du 24 juin 2014
 
 Le Gouvernement de la République et Canton du Jura,
-vu l'ordonnance fédérale du 4 avril 2001 sur la promotion régionale de la
-qualité et de la mise en réseau des surfaces de compensation écologique
-dans l'agriculture (Ordonnance sur la qualité écologique, OQE)1),
-vu les articles 23, alinéa 2, et 29, alinéa 1, de la loi du 20 juin 2001 sur le
-développement rural2),
-vu l'article 29 du décret du 20 juin 2001 sur le développement rural3),
+
+vu les articles 61 à 64 de l'ordonnance fédérale du 23 octobre 2013 sur les paiements directs versés dans l'agriculture (Ordonnance sur les paiements directs; OPD)[^1],
+
+vu les articles 23, alinéa 2, et 29, alinéa 1, de la loi du 20 juin 2001 sur le développement rural[^2],
+
+vu l'article 31 du décret du 20 juin 2001 sur le développement rural[^3],
+
 arrête :
 
-Principe
+###### Article premier Principe
 
-Article premier Aux conditions fixées par l'ordonnance sur la qualité
-écologique1), l'Etat verse des contributions à la qualité écologique aux
-exploitants pour les surfaces de compensation écologique d'une qualité
-biologique particulière et pour la mise en réseau de surfaces de compensation
-écologique.
+Aux conditions fixées par l'ordonnance sur les paiements directs[^1], l'Etat verse des contributions aux exploitants pour la réalisation de mesures de mise en réseau (art. 61 OPD) et de promotion de la qualité du paysage (art. 63 OPD).
 
-Terminologie
+###### Art. 2 Terminologie
 
-Art. 2 Les termes utilisés dans la présente ordonnance pour désigner des
-personnes s'appliquent indifféremment aux femmes et aux hommes.
+Les termes utilisés dans la présente ordonnance pour désigner des personnes s'appliquent indifféremment aux femmes et aux hommes.
 
-Compétences
+###### Art. 3 Compétence
 
-Art. 3 L'application de l'ordonnance sur la qualité écologique1) est confiée au
-Service de l'économie rurale et à l'Office de l'environnement.
+Pour l'application de la présente ordonnance, le Service de l'économie rurale assume les tâches qui lui incombent au besoin avec la collaboration de l'Office de l'environnement.
 
-Tâches du
-Service de
-l'économie rurale
+###### Art. 4 Tâches du Service de l'économie rurale
 
-Art. 4 Le Service de l'économie rurale a les attributions suivantes :
-a) gestion administrative, comprenant notamment l'envoi et la réception des
-formulaires d'annonce et l'examen du droit aux contributions;
-b) gestion financière, comprenant notamment l'établissement des budgets et
-des décomptes, la transmission de la demande d'aide financière à l'Office
-fédéral de l'agriculture et le versement des contributions aux bénéficiaires;
-c) examen, sur la base des critères cantonaux, de la conformité à la qualité
-biologique des surfaces annoncées;
-1
+Le Service de l'économie rurale a notamment les attributions suivantes :
 
-910.14
-d) contrôle de la gestion adéquate des surfaces mises au bénéfice des
-contributions.
-Tâches de
-l'Office de
-l'environnement
+- a) gestion administrative, comprenant notamment l'envoi et la réception des formulaires d'annonce, l'examen du droit aux contributions et la conclusion des contrats avec les exploitants;
+- b) gestion financière, comprenant notamment l'établissement des budgets et des décomptes, la transmission de la demande d'aide financière à l'Office fédéral de l'agriculture et le versement des contributions aux bénéficiaires;
+- c) contrôle de la gestion adéquate des surfaces mises au bénéfice des contributions.
 
-Art. 5 L'Office de l'environnement a les attributions suivantes :
+###### Art. 5 Tâches de l'Office de l'environnement
 
-Définition des
-critères
+L'Office de l'environnement a les attributions suivantes :
 
-Art. 6 1 Le Service de l'économie rurale et l'Office de l'environnement
-définissent conjointement les exigences du Canton en matière de qualité
-biologique et de mise en réseau des surfaces de compensation écologique.
+- a) examen des projets de mise en réseau;
+- b) soutien à la planification, à la réalisation et au suivi de ces projets.
 
-a) examen des projets de mise en réseau;
-b) soutien à la planification, à la réalisation et au suivi des projets de mise en
-réseau.
+###### Art. 6 Détermination des projets a) Mise en réseau
 
-2
+<sup>1</sup> Le Service de l'économie rurale et l'Office de l'environnement déterminent conjointement les projets visant à la promotion de la mise en réseau et de l'exploitation appropriée de surfaces de promotion de la biodiversité.
 
-Les exigences du Canton doivent être équivalentes aux exigences
-minimales définies par la législation fédérale.
-Approbation des
-projets
+<sup>2</sup> Ils définissent conjointement les exigences du Canton.
 
-Art. 7 Dans la limite des disponibilités budgétaires, les projets sont
-approuvés lorsqu'ils répondent aux exigences et que leur financement est
-assuré.
+<sup>3</sup> Ces exigences doivent être au moins équivalentes aux exigences minimales définies par la législation fédérale.
 
-Montant des
-contributions
+###### Art. 7 b) Qualité du paysage
 
-Art. 8 1 Le montant des contributions correspond au maximum à celui admis
-par l'ordonnance sur la qualité écologique1).
-2
+<sup>1</sup> Le Service de l'économie rurale détermine les projets de promotion de la qualité du paysage.
 
-Le Service de l'économie rurale et l'Office de l'environnement peuvent
-convenir, conjointement, d'un barème des contributions gradué en fonction de
-l'intérêt et des caractéristiques des surfaces concernées.
+<sup>2</sup> L'acceptation de ces projets par la Confédération est réservée.
 
-Entrée en
-vigueur
+###### Art. 8 Approbation des demandes
 
-Art. 9 La présente ordonnance prend effet le 1er septembre 2008.
-Delémont, le 16 septembre 2008
+Dans la limite des disponibilités budgétaires, les demandes des exploitants sont approuvées lorsqu'elles répondent aux exigences et que leur financement est assuré.
 
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-La présidente : Elisabeth Baume-Schneider
-Le chancelier : Sigismond Jacquod
+###### Art. 9 Montant des contributions
 
-1)
-2)
-3)
+<sup>1</sup> Le montant des contributions correspond au maximum à celui admis par l'ordonnance sur les paiements directs[^1].
 
-RS 910.14
-RSJU 910.1
-RSJU 910.11
+<sup>2</sup> Le Service de l'économie rurale peut convenir d'un barème des contributions gradué en fonction de l'intérêt et des caractéristiques des surfaces concernées.
 
-2
+<sup>3</sup> S'agissant des contributions pour la réalisation de mesures de mise en réseau, ce barème est, le cas échéant, établi conjointement avec l'Office de l'environnement.
+
+###### Art. 10 Abrogation
+
+L'ordonnance du 16 septembre 2008 portant application de l'ordonnance fédérale du 4 avril 2001 sur la promotion régionale de la qualité et de la mise en réseau des surfaces de compensation écologique dans l'agriculture est abrogée.
+
+###### Art. 11 Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er août 2014.
+
+Delémont, le 24 juin 2014
+
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Charles Juillard Le chancelier : Jean-Christophe Kübler
+
+[^1]: RS 910.13
+[^2]: RSJU 910.1
+[^3]: RSJU 910.11
