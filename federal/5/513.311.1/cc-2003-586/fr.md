@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/586"
 title: "Ordonnance du 29 octobre 2003 sur les missions territoriales de l'armée (OMTer)"
 short: "OMTer"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/586/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-586-20040101-fr-pdf-a.pdf"
+version: "2014-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/586/20140801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-586-20140801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,15 @@ sur les missions territoriales de l’armée
 513.311.1
 
 (OMTer)
-du 29 octobre 2003 (Etat le 18 novembre 2003)
+du 29 octobre 2003 (Etat le 1er août 2014)
 
 Le Conseil fédéral suisse,
-vu l’art. 150, al. 1, de la loi du 3 février 1995 sur l’armée1,
-vu l’art. 9 de l’organisation de l’armée du 3 février 19952,
-vu l’art. 3bis, al. 5, de la loi fédérale du 22 juin 1877 sur la police des eaux3,
+vu l’art. 150, al. 1, de la loi fédérale du 3 février 1995 sur l’armée et
+l’administration 1,
+vu l’art. 9, al. 1, de l’ordonnance de l’Assemblée fédérale du 4 octobre 2002 sur
+l’organisation de l’armée2,3
 arrête:
+
 Art. 1
 
 Objet et champ d’application
@@ -49,10 +51,7 @@ b.
 
 les mesures répondant à des impératifs militaires dans le domaine de l’énergie;
 
-c.
-
-le service d’assistance militaire et l’aide dans le domaine des réfugiés.
-
+c.4 le service d’assistance militaire.
 Art. 3
 
 Compétences et coordination
@@ -61,25 +60,29 @@ Compétences et coordination
 
 par les commandants des régions territoriales ainsi que par les membres du service
 auxiliaire territorial dans les états-majors.
-2 Elles sont effectuées, en accord avec les autorités civiles et en tenant compte des
-
-compétences, des besoins de la population et de la précarité des moyens d’existence.
 
 RO 2003 4033
 1
 RS 510.10
 2
-[RO 1995 5341, 1996 208 art. 1 let. c. RO 2003 4027 art. 14]. Voir actuellement
-l'O de l'Ass. féd. du 4 oct. 2002 sur l’organisation de l’armée (RS 513.1).
+RS 513.1
 3
-RS 721.10
+Nouvelle teneur selon le ch. I de l’O du 2 juil. 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2185).
+4
+Nouvelle teneur selon le ch. I de l’O du 2 juil. 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2185).
 
 1
 
 513.311.1
-Art. 4
 
-Organisation de l'armée
+Organisation de l’armée
+
+2 Elles sont effectuées, en accord avec les autorités civiles et en tenant compte des
+
+compétences, des besoins de la population et de la précarité des moyens d’existence.
+Art. 4
 
 Organisation territoriale
 
@@ -116,9 +119,8 @@ Responsabilités dans la conduite et collaboration civilo-militaire
 1 En règle générale, les commandants des régions territoriales conduisent les enga-
 
 gements subsidiaires et coordonnent la collaboration civilo-militaire.
-2
+2 Les états-majors des régions territoriales sont les organes de liaison militaires avec
 
-Les états-majors des régions territoriales sont les organes de liaison militaires avec
 les organes de conduite civils des cantons et les autres offices et organisations dans
 leurs secteurs de compétences.
 Art. 6
@@ -149,22 +151,21 @@ l’approvisionnement économique du pays.
 
 cialisés compétents désignent les ouvrages GBE. L’armée saisit, évalue et catalogue
 ces ouvrages.
-4
+4 Les offices civils demandent au Conseil fédéral la protection des ouvrages GBE
 
-Les offices civils demandent au Conseil fédéral la protection des ouvrages GBE
 catalogués; celui-ci décide de la protection. Le commandement de l’armée ordonne
 la protection.
-5 Les propriétaires et les exploitants d’ouvrages GBE sont responsables des mesures
-
-d’ordre architectural et de la sécurité à l’intérieur de l’enceinte.
 
 2
 
-Missions territoriales
-
-Art. 7
+Missions territoriales de l’armée. O
 
 513.311.1
+
+5 Les propriétaires et les exploitants d’ouvrages GBE sont responsables des mesures
+
+d’ordre architectural et de la sécurité à l’intérieur de l’enceinte.
+Art. 7
 
 Mesures répondant à des impératifs militaires dans le domaine
 de l’énergie
@@ -197,7 +198,7 @@ cution de ces mesures.
 en chef de l’armée la compétence d’abaisser les bassins d’accumulation.
 Art. 8
 
-Service d’assistance militaire et aide dans le domaine des réfugiés
+Service d’assistance militaire5
 
 1 Le service d’assistance militaire s’occupe:
 
@@ -223,33 +224,38 @@ par des organisations internationales.
 commandement de l’armée établit des règlements pour l’exploitation des
 camps.
 
-5 Le service d’assistance militaire peut également accueillir et héberger des civils, si
+5 …6
 
-les moyens des autorités civiles ne suffisent pas.
+5
+6
+
+Nouvelle teneur selon le ch. I de l’O du 2 juil. 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2185).
+Abrogé par le ch. I de l’O du 2 juil. 2014, avec effet au 1er août 2014 (RO 2014 2185).
+
+3
+
+513.311.1
 Art. 9
+
+Organisation de l’armée
 
 Exécution
 
 Le Département fédéral de la défense, de la protection de la population et des sports
 est chargé de l’exécution de la présente ordonnance.
-
-3
-
-513.311.1
 Art. 10
-
-Organisation de l'armée
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 16 novembre 1994 sur les missions territoriales et le service territorial (OSter)4 est abrogée.
+L’ordonnance du 16 novembre 1994 sur les missions territoriales et le service territorial (OSter)7 est abrogée.
 Art. 11
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-4
+7
 
 4
 

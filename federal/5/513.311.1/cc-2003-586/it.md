@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/586"
 title: "Ordinanza del 29 ottobre 2003 concernente i compiti territoriali dell'esercito (OCTer)"
 short: "OCTer"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/586/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-586-20040101-it-pdf-a.pdf"
+version: "2014-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/586/20140801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-586-20140801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,13 @@ concernente i compiti territoriali dell’esercito
 513.311.1
 
 (OCTer)
-del 29 ottobre 2003 (Stato 18 novembre 2003)
+del 29 ottobre 2003 (Stato 1° agosto 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 150 capoverso 1 della legge militare del 3 febbraio 19951;
-visto l’articolo 9 dell’organizzazione dell’esercito del 3 febbraio 19952;
-visto l’articolo 3bis capoverso 5 della legge federale del 22 giugno 18773 sulla
-polizia delle acque,
+visto l’articolo 9 capoverso 1 dell’organizzazione dell’esercito del 4 ottobre 20022,3
 ordina:
+
 Art. 1
 
 Oggetto e campo d’applicazione
@@ -54,10 +53,7 @@ b.
 
 i provvedimenti necessari dal punto di vista militare nel campo dell’economia energetica;
 
-c.
-
-il servizio militare d’assistenza e l’appoggio nel settore dei rifugiati.
-
+c.4 il servizio militare d’assistenza.
 Art. 3
 
 Competenze e coordinamento
@@ -73,16 +69,20 @@ RU 2003 4033
 1
 RS 510.10
 2
-[RU 1995 5341. RU 2003 4027 art. 14]. Vedi ora l'O dell'AF del 4 ott. 2002 sull'organizzazione dell'esercito (RS 513.1).
+RS 513.1
 3
-RS 721.10
+Nuovo testo giusta il n. I dell’O del 2 lug. 2014, in vigore dal 1° ago. 2014
+(RU 2014 2185).
+4
+Nuovo testo giusta il n. I dell’O del 2 lug. 2014, in vigore dal 1° ago. 2014
+(RU 2014 2185).
 
 1
 
 513.311.1
 Art. 4
 
-Organizzazione dell'esercito
+Organizzazione dell’esercito
 
 Organizzazione territoriale
 
@@ -121,9 +121,8 @@ Responsabilità nella condotta e nella collaborazione civile-militare
 1 Di regola, i comandanti delle regioni territoriali conducono gli impieghi sussidiari
 
 e dirigono il coordinamento della cooperazione civile-militare.
-2
+2 Gli stati maggiori delle regioni territoriali sono gli organi di collegamento militari
 
-Gli stati maggiori delle regioni territoriali sono gli organi di collegamento militari
 con gli organi di condotta civili dei Cantoni e con altri uffici e organizzazioni nei
 loro settori di competenza.
 Art. 6
@@ -154,9 +153,8 @@ l’approvvigionamento economico del Paese.
 3 Le autorità civili della Confederazione e dei Cantoni, nonché i servizi specializzati
 
 competenti annunciano le opere AEE. L’esercito rileva, valuta e cataloga tali opere.
-4
+4 Gli uffici civili chiedono la protezione delle opere AEE catalogate al Consiglio
 
-Gli uffici civili chiedono la protezione delle opere AEE catalogate al Consiglio
 federale, il quale decide in merito. Il comando dell’esercito ordina la protezione.
 5 I proprietari e i gestori delle opere AEE sono responsabili delle misure di protezio-
 
@@ -164,7 +162,7 @@ ne di carattere edile e della sicurezza all’interno del perimetro dell’opera
 
 2
 
-Compiti territoriali
+Compiti territoriali dell’esercito. O
 
 Art. 7
 
@@ -201,7 +199,7 @@ te in capo dell’esercito la competenza per l’abbassamento del livello dell�
 bacini di accumulazione.
 Art. 8
 
-Servizio militare d’assistenza e appoggio nel settore dei rifugiati
+Servizio militare d’assistenza5
 
 1 Il servizio militare d’assistenza assiste i:
 
@@ -224,9 +222,8 @@ gestire per alloggiare i differenti gruppi di persone.
 
 sabile per ogni campo.
 4 Il comando dell’esercito emana regolamenti per la gestione dei campi.
-5 Il servizio militare d’assistenza può parimenti accogliere ed alloggiare persone
+5 …6
 
-civili, se i mezzi degli organi civili non sono sufficienti.
 Art. 9
 
 Esecuzione
@@ -237,11 +234,15 @@ Art. 10
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 16 novembre 19944 concernente i compiti territoriali e il servizio
+L’ordinanza del 16 novembre 19947 concernente i compiti territoriali e il servizio
 territoriale (OSTer) è abrogata.
+5
+6
+7
 
-4
-
+Nuovo testo giusta il n. I dell’O del 2 lug. 2014, in vigore dal 1° ago. 2014
+(RU 2014 2185).
+Abrogato dal n. I dell’O del 2 lug. 2014, con effetto dal 1° ago. 2014 (RU 2014 2185).
 [RU 1995 207]
 
 3
@@ -249,7 +250,7 @@ territoriale (OSTer) è abrogata.
 513.311.1
 Art. 11
 
-Organizzazione dell'esercito
+Organizzazione dell’esercito
 
 Entrata in vigore
 
