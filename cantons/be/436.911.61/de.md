@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.911.61"
 title: "Studienreglement für das Masterstudium Stufenerweiterung Sekundarstufe I"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/133621/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/133622/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23826"
 format: "pdf"
 ---
@@ -27,3 +27,5 @@ BAG 13–45, in Kraft am 1. 8. 2011
 Änderungen
 11.6.2013 R
 BAG 13–56, in Kraft am 1. 8. 2013
+6.6.2014 R
+BAG 14–63, in Kraft am 1. 8. 2014
