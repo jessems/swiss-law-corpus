@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/116738/fr"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/116749/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -19,9 +19,30 @@ vu l'article 27 de la loi du 20 janvier 1993 sur le statut du corps enseignant (
 sur proposition de la Direction de l'instruction publique,
 arrête:
 1. Dispositions générales
-Art. 1
-Champ d’application
-La présente ordonnance s’applique aux personnes soumises à la LSE.
+Art. 1 [Teneur du 26. 2. 2014]
+Champ d'application
+1 La présente ordonnance s'applique aux personnes soumises à la LSE.
+2 Elle s'applique aussi
+
+a
+
+aux intervenants et intervenantes externes,
+
+b
+
+aux auxiliaires de classe et
+
+c
+
+aux personnes qui accomplissent des tâches spéciales dans l'intérêt de l'école.
+
+3 La Direction de l'instruction publique décide si certains postes du personnel assistant les membres du corps
+
+enseignant relèvent de la législation sur le statut du corps enseignant ou de la législation sur le personnel.
+4 La décision d'engagement du personnel assistant soumis à la législation sur le statut du corps enseignant peut
+
+préciser que le temps de travail, la réglementation des vacances et les délais de résiliation sont assujettis aux
+dispositions de la législation sur le personnel.
 Art. 1a [Introduit le 8. 4. 2009]
 Dispositions dérogatoires pour certaines écoles
 1 Les conditions d'engagement du personnel de l'Inforama sont soumises à la législation sur le personnel du canton.
@@ -68,18 +89,11 @@ Autorité compétente
 Dans la mesure où la présente ordonnance s’applique à des écoles qui ne sont pas subordonnées à la Direction de
 l’instruction publique, la Direction compétente peut édicter des dispositions divergentes en matière de compétences.
 Art. 3
-Personnel assistant les membres du corps enseignant
-1 La Direction de l’instruction publique décide si certains postes du personnel assistant les membres du corps
 
-enseignant relèvent de la législation relative au statut du corps enseignant ou de la législation sur le personnel.
-2 La décision d’engagement du personnel assistant relevant de la législation relative au statut du corps enseignant
-
-peut préciser que le temps de travail, la réglementation des vacances et les délais de résiliation sont assujettis aux
-dispositions régissant le personnel de l’administration cantonale.
+... [Abrogé le 26. 2. 2014]
 Art. 4
 Dispositions relatives aux membres du corps enseignant
 Sauf en cas de dérogation, les dispositions relatives aux membres du corps enseignant s’appliquent aussi aux autres
-
 personnes visées à l’article 2, alinéa 2 LSE.
 2. Engagement
 2.1 Début et durée de l'engagement
@@ -97,10 +111,11 @@ engagent leurs membres du corps enseignant.
 4 L'Office de l'enseignement secondaire du 2e degré et de la formation professionnelle engage les membres de la
 
 direction d'école qui assument la responsabilité générale des écoles cantonales du degré secondaire II et des écoles
-professionnelles supérieures.
-5 Les directions d'école des écoles cantonales du degré secondaire II et des écoles professionnelles supérieures
+supérieures [Teneur du 26. 2. 2014] .
+5 Les membres des directions d'école qui assument la responsabilité générale des écoles cantonales du degré
 
-engagent les autres membres de la direction d'école et le corps enseignant.
+secondaire II et des écoles supérieures engagent les autres membres des directions d'école et le corps enseignant.
+[Teneur du 26. 2. 2014]
 6 Dans les écoles subventionnées par le canton gérées en vertu de la loi du 14 juin 2005 sur la formation
 
 professionnelle, la formation continue et l'orientation professionnelle (LFOP) [RSB 435.11],
@@ -139,96 +154,49 @@ et la valeur inférieure de cette fourchette ne peut dépasser 12,5.
 2 Dans les établissements du degré secondaire II [Teneur du 10. 1. 2013] et dans les écoles supérieures, il peut être
 
 dérogé à la fourchette visée à l'alinéa 1 avec l'accord écrit du membre du corps enseignant concerné.
+
 Art. 9
-Engagement à durée indéterminée
-1 Les membres du corps enseignant sont engagés pour une durée indéterminée s'ils:
+Diplômes reconnus pour un engagement à durée indéterminée non assorti de conditions [Teneur du 26. 2. 2014]
+1 Les diplômes reconnus au sens de l'article 5, alinéa 1 LSE sont des diplômes ou des brevets d'enseignement
+
+reconnus au niveau suisse ou par le canton de Berne pour le degré d'enseignement considéré. [Teneur du 26. 2. 2014]
+2 Les autorités suivantes décident si une formation correspond à un diplôme reconnu: [Teneur du 26. 2. 2014]
 
 a
 
-sont titulaires d'un diplôme ou d'un brevet d'enseignement reconnu en Suisse pour le degré d'enseignement
-considéré, ou s'ils
+la section compétente de l'Office de l'enseignement supérieur pour les membres du corps enseignant des
+établissements de la scolarité obligatoire ainsi que pour les membres du corps enseignant des écoles
+moyennes cantonales et des écoles professionnelles commerciales,
 
 b
 
-disposent des compétences d'enseignement et des compétences spécialisées nécessaires pour le degré
-d'enseignement considéré.
+la section compétente de l'Office de l'enseignement secondaire du 2e degré et de la formation
+professionnelle pour les membres du corps enseignant des autres écoles professionnelles et des écoles
+supérieures cantonales ou subventionnées par le canton.
 
-2 Les autorités suivantes décident si les membres du corps enseignant disposent des compétences d'enseignement
+3 à 6 ... [Abrogés le 26. 2. 2014]
 
-et des compétences spécialisées nécessaires pour le degré d'enseignement considéré:
-a
-
-la Section des hautes écoles pédagogiques de l'Office de l'enseignement supérieur pour les membres du
-corps enseignant des établissements de la scolarité obligatoire [Teneur du 10. 1. 2013] de la partie
-germanophone du canton, [Teneur du 3. 3. 2010]
-
-b
-
-la Section francophone de l'Office de l'enseignement supérieur pour les membres du corps enseignant des
-établissements de la scolarité obligatoire [Teneur du 10. 1. 2013] de la partie francophone du canton, [Teneur
-du 3. 3. 2010]
-
-c
-
-l'autorité d'engagement pour les membres du corps enseignant des écoles du degré secondaire II [Teneur du
-10. 1. 2013] et des écoles supérieures. [Introduite le 3. 3. 2010]
-
-3 Les membres du corps enseignant disposent des compétences d'enseignement nécessaires pour le degré
-
-d'enseignement considéré lorsqu'ils ont suivi une formation pédagogique et didactique pour ce degré d'enseignement
-ou qu'ils ont à leur actif une activité d'enseignement de cinq ans au moins dans ce degré d'enseignement
-4 Les membres du corps enseignant disposent des compétences spécialisées nécessaires pour le degré
-
-d'enseignement considéré lorsqu'ils ont achevé une formation dans la discipline considérée leur permettant de remplir
-leur mandat.
-5 En outre, pour être engagés de façon définitive dans les établissements du degré secondaire II [Teneur du 10. 1.
-
-2013] et dans les écoles supérieures, les enseignants et enseignantes doivent, en règle générale, satisfaire aux
-
-exigences suisses ou intercantonales en matière de qualifications du corps enseignant.
-6 La Direction de l'instruction publique règle les détails par voie d'ordonnance.
-
-Art. 10
+Art. 10 [Teneur du 26. 2. 2014]
 Engagement à durée déterminée
-1 Les membres du corps enseignant sont engagés pour une durée déterminée si
-
+Les membres du corps enseignant sont engagés pour une durée déterminée si
 a
 
-l'échéance de l'engagement est fixée avec une grande probabilité;
+l'échéance de l'engagement est fixée avec une grande probabilité, ou
 
 b
 
-ils sont engagés en tant qu'intervenant ou intervenante externe; [Teneur du 3. 3. 2010]
+qu'ils sont engagés en tant qu'intervenant ou intervenante externe, pour des remplacements ou en tant
+qu'auxiliaire de classe.
 
-c
-
-ils sont engagés pour des remplacements, ou si
-
-d
-
-les conditions visées à l'article 9 ne sont pas remplies.
-
-2 Les rapports de travail à durée déterminée prennent fin à l'expiration de la durée convenue. Ils peuvent être résiliés
-
-[Teneur du 3. 3. 2010]
-
-a
-
-par l'autorité d'engagement pour des motifs pertinents moyennant un préavis de trois mois pour la fin d'un
-semestre scolaire ou pour de justes motifs avec effet immédiat,
-
-b
-
-par le membre du corps enseignant moyennant un préavis de trois mois pour la fin d'un semestre scolaire ou
-avec effet immédiat pour de justes motifs.
-
-3 La Direction de l'instruction publique fixe par voie d'ordonnance les détails concernant le début, la durée, le
-
-traitement et la fin des engagements pour les intervenants et intervenantes externes ainsi que pour les
-remplacements. [Introduit le 3. 3. 2010]
 Art. 11
 Période probatoire
 La période probatoire est régie par l’article 22 de la loi du 16 septembre 2004 sur le personnel (LPers) [RSB 153.01].
+Art. 11a [Introduit le 26. 2. 2014]
+Conditions d'engagement des intervenants et intervenantes externes, des remplaçants et remplaçantes et des
+auxiliaires de classe
+La Direction de l'instruction publique fixe les modalités dérogeant à la présente ordonnance concernant le début, la
+durée et la fin des engagements des intervenants et intervenantes externes, des remplaçants et remplaçantes et des
+auxiliaires de classe ainsi que leur traitement.
 2.2 Résiliation de l'engagement à la suite d'une réorganisation
 2.2.1 Annonce et examen
 Art. 12
@@ -261,9 +229,10 @@ c
 
 les circonstances de la réorganisation.
 
-3 L'annonce a lieu en règle générale douze mois avant la résiliation prévue des rapports de service.
+3 L'annonce a lieu au plus tard [Teneur du 26. 2. 2014] douze mois avant la résiliation prévue des rapports de service.
 
 Art. 13
+
 Examen
 L’Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation ou l’Office de l’enseignement
 secondaire du 2e degré et de la formation professionnelle examine, sur la base d’une annonce ou d’office, si les
@@ -297,80 +266,69 @@ obligatoire, du conseil et de l’orientation ou l’Office de l’enseignement 
 professionnelle rend une décision à la demande du membre du corps enseignant concerné.
 2.2.2 Placement
 Art. 17
-Service de placement, tâches
-1 Le Secrétariat général de la Direction de l’instruction publique gère le service de placement.
-2 En collaboration avec la direction de l’école, le service de placement conseille et encadre les membres du corps
+Service de placement [Teneur du 26. 2. 2014]
+1 Le Secrétariat général de la Direction de l'instruction publique gère le service de placement.
+2 Il peut déléguer à un service les tâches incombant au service de placement dans la mesure où celles-ci ne sont liées
+
+à aucune compétence décisionnelle. [Teneur du 26. 2. 2014]
+3 ... [Abrogé le 26. 2. 2014]
+
+Art. 17a [Introduit le 26. 2. 2014]
+Tâches
+1 En collaboration avec la direction de l'école, le service de placement conseille et encadre les membres du corps
 
 enseignant qui lui ont été annoncés.
-3 Il aide l’enseignant ou l’enseignante concernée à chercher un poste acceptable dans une institution relevant du
+2 Il soutient l'enseignant ou l'enseignante concernée dans la recherche d'un poste acceptable dans une institution
 
-champ d’application de la LSE ou au sein de l’administration cantonale.
+relevant du champ d'application de la LSE ou au sein de l'administration cantonale.
+3 Il veille à entamer la procédure conduisant à un entretien d'embauche entre l'enseignant ou l'enseignante concernée
 
+et l'autorité d'engagement compétente pour le nouveau poste.
 Art. 18
-Mesures d’accompagnement
-1 Le service de placement peut, d’entente avec l’office compétent et sur demande du membre du corps enseignant
+Mesures d'accompagnement
+1 Le Secrétariat général de la Direction de l'instruction publique [Teneur du 26. 2. 2014] peut, d'entente avec l'office
 
-touché par la réorganisation, financer une partie ou la totalité d’une formation continue afin d’accroître ses chances sur
-le marché du travail.
+compétent et sur demande du membre du corps enseignant touché par la réorganisation, financer une partie ou la
+totalité d'une formation continue afin d'accroître ses chances sur le marché du travail.
 2 Il peut charger des tiers de mettre en place des entraînements à la candidature et des conseils en réinsertion
 
 professionnelle individuels ou de groupe.
-3 D’autres mesures d’accompagnement peuvent être autorisées en cas de besoin.
-4 La Direction de l’instruction publique règle les détails par voie d’ordonnance.
+3 D'autres mesures d'accompagnement peuvent être autorisées en cas de besoin.
+4 La Direction de l'instruction publique règle les détails par voie d'ordonnance.
 
 Art. 19
-Examen et entretien d’embauche
-1 Le service de placement examine si des postes acceptables peuvent être proposés.
-2 Il veille à entamer la procédure conduisant à un entretien d’embauche entre l’enseignant ou l’enseignante concernée
-
-et l’autorité d’engagement compétente pour le nouveau poste.
+... [Abrogé le 26. 2. 2014]
 Art. 20
-Offre d’emploi contraignante
-1 Si l’autorité d’engagement compétente pour le nouveau poste donne son accord pour un engagement, elle soumet
-
-une offre écrite au membre du corps enseignant concerné par la résiliation aussi vite que possible après son accord.
-2 Si le membre du corps enseignant n’accepte pas l’offre dans un délai de cinq jours ouvrés, celle-ci est considérée
-
-comme rejetée.
+... [Abrogé le 26. 2. 2014]
 Art. 21
 Poste acceptable
-1 Un ou plusieurs postes dans une institution relevant du champ d’application de la LSE ou de l’administration
+1 Un ou plusieurs postes [Teneur du 26. 2. 2014] sont considérés comme acceptables, s'ils le sont au sens de l'article
 
-cantonale sont considérés comme acceptables, s’ils le sont au sens de l’article 31 LPers ainsi que des articles 12, 13,
-15 et 17 de l’ordonnance du 20 avril 2005 sur le placement (OPlac) [RSB 153.011.2] .
-2 Enseigner dans un degré d’enseignement supérieur est également considéré comme acceptable.
-3 La réduction de traitement maximale au sens de l’article 13 OPlac est calculée sur la base du salaire brut mensuel
+31 LPers ainsi que des articles 12, 13, 15 et 17 de l'ordonnance du 20 avril 2005 sur le placement (OPlac) [RSB
+153.011.2].
+2 Enseigner dans un degré d'enseignement supérieur est également considéré comme acceptable.
+3 La réduction de traitement maximale au sens de l'article 13 OPlac est calculée sur la base du salaire brut mensuel
 
 moyen des deux dernières années.
 Art. 22
 Délégation des tâches
-Les tâches visées aux articles 19 et 20, alinéa 1 peuvent être déléguées à la direction de l’école actuelle avec son
-accord; la direction justifie par écrit des efforts qu’elle entreprend en matière de placement.
-2.2.3 Collaboration du membre du corps enseignant
+Les tâches visées à l'article 17a [Teneur du 26. 2. 2014] peuvent être déléguées à la direction de l'école actuelle avec
+son accord; la direction justifie par écrit des efforts qu'elle entreprend en matière de placement.
+2.2.3 Obligations du membre du corps enseignant [Teneur du 26. 2. 2014]
 Art. 23
-1 La recherche d’un nouveau poste prime toutes les autres mesures et prétentions. Les membres du corps enseignant
+1 La recherche d'un nouveau poste prime toutes les autres mesures et prétentions. Les membres du corps enseignant
 
-concernés veillent à se montrer coopératifs et actifs pour éviter le chômage.
+concernés veillent à se montrer actifs dans la recherche d'un poste acceptable en vue d'éviter le chômage. [Teneur du
+26. 2. 2014]
 2 Les membres du corps enseignant concernés renseignent régulièrement par écrit le service de placement sur leurs
 
 candidatures.
-2.2.4 Détermination de la faute en droit de prévoyance
+3 Si le membre du corps enseignant n'accepte pas l'offre dans un délai de cinq jours ouvrés, celle-ci est considérée
+
+comme rejetée. [Introduit le 26. 2. 2014]
+2.2.4 ... [Abrogé le 26. 2. 2014]
 Art. 24
-1 Si le membre du corps enseignant concerné n’est pas engagé à un autre poste et qu’il perd au moins 12,5 pour cent
-
-de degré d’occupation, la Direction de l’instruction publique détermine, d’entente avec la Direction des finances, si le
-licenciement est ou non fautif. Ce constat est contraignant pour l’institution de prévoyance sous réserve de la décision
-des instances juridictionnelles LPP.
-2 La détermination du licenciement non fautif doit être précédée d’une prise de position
-
-a
-
-de l’actuelle autorité d’engagement et de la direction d’école,
-
-b
-
-des autorités d’engagement compétentes selon l’article 19, alinéa 2.
-
+... [Abrogé le 26. 2. 2014]
 2.2.5 Droit supplétif
 Art. 25
 L’article 16 OPlac est applicable à titre supplétif.
@@ -384,24 +342,27 @@ représentant chacun 0,75 pour cent du traitement de base.
 2 Le traitement de base est précédé de 50 échelons préliminaires représentant chacun 0,75 pour cent du traitement
 
 de base.
+
 Art. 27 [Teneur du 3. 3. 2010]
 Attribution aux classes de traitement
 L'annexe 1 de la présente ordonnance règle l'attribution des classes de traitement aux catégories d'enseignants et
 enseignantes des différents types d'école, degrés scolaires et domaines d'enseignement.
 Art. 28
 Classement
-1 Le classement des directeurs et directrices des écoles du degré secondaire II [Teneur du 10. 1. 2013] et des écoles
+1 Le classement des membres des directions d'école qui assument la responsabilité généralemembres des directions
 
+d'école et membres du corps enseignant des écoles du degré secondaire II [Teneur du 10. 1. 2013] et des écoles
 supérieures ainsi que l'imputation d'échelons de traitement ou d'échelons préliminaires relève de l'Office de
 l'enseignement secondaire du 2e degré et de la formation professionnelle.
-2 Les écoles du degré secondaire II [Teneur du 10. 1. 2013] et les écoles supérieures, qui gèrent elles-mêmes les
+2 Dans les écoles du degré secondaire II qui gèrent elles-mêmes les traitements, les membres de la direction d'école
 
-traitements, fixent le classement de leurs enseignants et enseignantes ainsi que l'imputation d'échelons de traitement
-ou d'échelons préliminaires dans la décision d'engagement.
+qui assument la responsabilité générale de l'école fixent, dans la décision d'engagement, le classement et l'imputation
+d'échelons de traitement ou d'échelons préliminaires des autres membres de la direction d'école et des enseignants et
+enseignantes. [Teneur du 26. 2. 2014]
 3 La Section du personnel de l'Office des services centralisés de la Direction de l'instruction publique rend les
 
-décisions concernant le classement des autres membres du corps enseignant ainsi que l'imputation des échelons
-préliminaires ou des échelons de traitement.
+décisions concernant le classement des autres membres des directions d'école et membres du corps enseignant
+[Teneur du 26. 2. 2014] ainsi que l'imputation des échelons préliminaires ou des échelons de traitement.
 4 Elle assure aussi l'égalité en matière de classement des directions d'école et du corps enseignant visés aux alinéas
 
 1 et 2. Elle dispose à cette fin d'un droit de consulter les dossiers.
@@ -457,19 +418,17 @@ lorsque la durée de chaque engagement a été de trois semaines au moins; [Tene
 
 b
 
-les autres activités professionnelles sont prises en compte à raison de la moitié de leur durée, à condition
-que le degré d'occupation ait été de 50 pour cent au moins;
+les autres activités professionnelles sont prises en compte à raison de la moitié de leur durée; [Teneur du 26.
+2. 2014]
 
 c
 
-les membres du corps enseignant qui ont interrompu leur activité professionnelle afin de s'acquitter de leurs
-obligations parentales (jusqu'aux 16 ans révolus de l'enfant le plus jeune) voient cette interruption prise en
-compte à raison de 50 pour cent de sa durée.
+les périodes consacrées à l'exécution d'obligations parentales (jusqu'aux 16 ans révolus de l'enfant le plus
+jeune) sont prises en compte à raison de la moitié de leur durée. [Teneur du 26. 2. 2014]
 
-3 Les activités professionnelles exercées dans le domaine dont relève la discipline enseignée peuvent, à la demande
+3 Une autre activité professionnelle peut, à la demande de l'enseignant ou de l'enseignante, être prise en compte sur
 
-de l'enseignant ou de l'enseignante, être prises en compte sur toute leur durée lorsqu'elles constituent une condition
-préalable à l'exercice des compétences d'enseignement dans la discipline considérée.
+toute sa durée si elle a une utilité directe pour l'accomplissement du mandat professionnel. [Teneur du 26. 2. 2014]
 4 L'expérience professionnelle acquise dans le cadre du métier ou en dehors de celui-ci ne peut être prise en compte
 
 plusieurs fois.
@@ -478,8 +437,9 @@ plusieurs fois.
 
 pourcentage correspond l'expérience professionnelle pouvant être prise en compte et publie chaque année un tableau
 à l'appui.
+3.2a Formations continues attestées [Introduit le 26. 2. 2014]
 Art. 31
-Formations continues attestées
+[Titre marginal abrogé le 26. 2. 2014]
 1 Une formation qualifiante complémentaire, menée à terme, peut être honorée par l'imputation d'échelons de
 
 traitement si elle peut être valorisée directement dans l'exercice de la fonction.
@@ -494,78 +454,102 @@ Direction de l'instruction publique rend, à la demande de l'enseignant ou de l'
 l'office compétent, une décision sur l'imputation d'échelons de traitement supplémentaires.
 3.3 Progression individuelle du traitement
 Art. 32
-1 Une progression individuelle du traitement selon l’article 14 LSE se répercute sur les traitements dès le 1er août
+1 Une progression individuelle du traitement selon l'article 14 LSE se répercute sur les traitements dès le 1er août
 
-suivant, à condition que l’enseignant ou l’enseignante concernée ait, à cette date, une année entière de pratique
-supplémentaire à son actif.
-2 Il n’existe pas de droit à des échelons de traitement supplémentaires.
+suivant, à condition que l'enseignant ou l'enseignante concernée ait, à cette date, une année de pratique [Teneur du
+26. 2. 2014] supplémentaire à son actif.
+2 Il n'existe pas de droit à des échelons de traitement supplémentaires.
 
 3.4 Versement du traitement en cas de maladie ou d'accident
 Art. 33
-
 Poursuite du versement du traitement
 1 Pour le corps enseignant engagé à durée déterminée ou indéterminée, le versement du traitement en cas de
 
-maladie ou d’accident est régi par l’article 52 de l’ordonnance du 18 mai 2005 sur le personnel (OPers) [RSB
+maladie ou d'accident est régi par l'article 52 de l'ordonnance du 18 mai 2005 sur le personnel (OPers) [RSB
 153.011.1]. [Teneur du 15. 10. 2008]
 2 ... [Abrogé le 15. 10. 2008]
 3 ... [Abrogé le 15. 10. 2008]
-4 Les remplaçants et les remplaçantes dont l’engagement a été contracté pour plus de trois mois perçoivent
+4 Les remplaçants et les remplaçantes dont l'engagement a été contracté pour plus de trois mois perçoivent
 
-l’intégralité de leur traitement pendant six mois au plus, mais au plus tard jusqu’à la fin de leur engagement.
-5 Les remplaçants et les remplaçantes dont l’engagement a été contracté pour un à trois mois perçoivent l’intégralité
+l'intégralité de leur traitement pendant six mois au plus, mais au plus tard jusqu'à la fin de leur engagement.
+5 Les remplaçants et les remplaçantes dont l'engagement a été contracté pour un à trois mois perçoivent l'intégralité
 
-de leur traitement pendant les vingt jours de travail suivant le début de l’incapacité de travail.
+de leur traitement pendant les vingt jours de travail suivant le début de l'incapacité de travail.
 6 Sont réservées la suspension et la demande de remboursement du traitement si un enseignant ou une enseignante
 
-refuse de se faire examiner par un médecin-conseil ou ne respecte pas son obligation de coopérer selon l’article 35,
-alinéa 5.
+refuse de se faire examiner par un médecin-conseil ou ne respecte pas son obligation de coopérer selon l'article 35a,
+alinéa 4 [Teneur du 26. 2. 2014] .
 Art. 34
 Activité annexe pendant un congé de maladie, d’accident ou de maternité
 Aucune autre activité rémunérée ne peut être exercée pendant un congé octroyé pour cause de maladie, d’accident
+
 ou de maternité. Les activités prescrites par le médecin à des fins thérapeutiques sont réservées; si elles donnent lieu
 à une rétribution, cette rétribution est déduite du traitement.
 Art. 35
-Gestion des absences
+Certificat médical [Teneur du 26. 2. 2014]
 1 Si l'enseignant ou l'enseignante est absente pendant plus de cinq jours pour cause de maladie ou d'accident, un
 
 certificat médical indiquant la durée présumée de l'absence doit être envoyé à la direction d'école au plus tard le
 cinquième jour.
-2 Un certificat médical se prononçant sur la date à laquelle le travail pourra être repris partiellement ou totalement
+2 Lorsque de courtes absences allant de un à cinq jours interviennent à plusieurs reprises, la direction d'école peut
 
-ainsi que sur la nécessité d'engager des mesures visant à faciliter la réintégration dans le processus de travail doit être
-présenté à la direction d'école au plus tard après quatre semaines d'absence. La direction d'école transmet le certificat
-médical au service chargé du versement des traitements. Par la suite, un nouveau certificat médical doit être produit
-tous les deux mois.
-3 Le service de la Direction de l'instruction publique chargé du versement des traitements transmet le certificat et
+exiger le certificat médical plus tôt. [Teneur du 26. 2. 2014]
+3 Si l'absence pour cause de maladie dure plus longtemps, un nouveau certificat médical doit être produit tous les
 
-d'autres informations utiles pour la gestion des absences au service d'écoute et d'orientation du corps enseignant
-germanophone ou francophone. Celui-ci peut soumettre les cas à un médecin-conseil.
-4 En règle générale, le service d'écoute et d'orientation du corps enseignant germanophone ou francophone prend,
+deux mois. L'autorité d'engagement peut exiger la présentation d'un certificat médical précisant la date à laquelle le
+travail pourra être repris partiellement ou totalement ainsi que la nécessité d'engager des mesures visant à faciliter la
+réintégration dans le processus de travail. [Teneur du 26. 2. 2014]
+4 La direction d'école transmet le certificat médical à la Section du personnel de l'Office des services centralisés de la
 
-d'entente avec la direction d'école et l'enseignant ou l'enseignante concernée, des mesures visant à faciliter la
-réintégration de ce dernier ou de cette dernière dans le processus de travail. Dans les établissements du degré
-secondaire II [Teneur du 10. 1. 2013] , la direction d'école peut engager ces mesures, d'entente avec le service d'écoute
-et d'orientation du corps enseignant germanophone ou francophone.
-5 Les enseignants et les enseignantes concernés soutiennent activement les efforts visant la réintégration dans le
+Direction de l'instruction publique. [Teneur du 26. 2. 2014]
+5 ... [Abrogé le 26. 2. 2014]
 
-processus de travail et y collaborent, en particulier en mettant en œ uvre les mesures convenues.
+Art. 35a [Introduit le 26. 2. 2014]
+Absences de longue durée
+1 En cas d'absence de longue durée, le service désigné par la Direction de l'instruction publique prend, d'entente avec
+
+la direction d'école et l'enseignant ou l'enseignante concernée, des mesures visant à faciliter la réintégration de ce
+dernier ou de cette dernière dans le processus de travail. Dans les établissements du degré secondaire II, la direction
+d'école peut engager ces mesures, d'entente avec le service compétent.
+2 La Section du personnel de l'Office des services centralisés de la Direction de l'instruction publique transmet le
+
+certificat et d'autres informations utiles au service désigné par la Direction conformément à l'alinéa 1.
+3 Elle peut exiger que la personne concernée se soumette à l'examen d'un médecin-conseil dans le but de clarifier la
+
+situation.
+4 Les enseignants et les enseignantes concernés soutiennent activement les efforts visant la réintégration dans le
+
+processus de travail et y collaborent, en particulier en mettant en oeuvre les mesures convenues.
 4. Prestations spéciales
 4.1 Allocations et primes
-Art. 36
+Art. 36 [Teneur du 26. 2. 2014]
 Disposition générale
-L’octroi de prestations en nature et d’indemnités communales, d’indemnités de fonction, d’allocations liées au marché
-de l’emploi ou de primes à la performance ou à l’innovation n’est pas autorisé.
+L'octroi de prestations en nature et d'indemnités communales, d'indemnités de fonction, d'allocations liées au marché
+de l'emploi ou de primes à la performance ou à l'innovation n'est pas autorisé. L'article 36a est réservé.
+Art. 36a [Introduit le 26. 2. 2014]
+Allocation de fonction
+1 L'attribution temporaire de tâches supplémentaires aux enseignants et enseignantes du degré secondaire II ou des
+
+écoles supérieures pendant une période de trois mois au moins peut donner lieu au versement d'une allocation de
+fonction unique ou mensuelle.
+2 L'allocation est fixée par les membres de la direction assumant la responsabilité générale de l'école et imputée au
+
+pool destiné aux tâches spéciales.
+3 Elle s'élève à 500 francs par mois au maximum et n'est pas assujettie à la caisse de pension.
+4 Elle est réduite ou supprimée lorsque les conditions de son attribution ont disparu en totalité ou en partie.
+
 Art. 37
 Prime de fidélité
 1 Les membres du corps enseignant ont droit à une prime de fidélité. La prime entière correspond à un congé payé de
 
 onze jours de travail ou à une rémunération équivalente.
-2 En cas de conversion totale, le congé payé équivaut à un 1/24 du nombre de leçons annuelles correspondant au
+2 En cas de conversion totale, le congé payé équivaut à un 1/24 du nombre de leçons annuelles. Il est calculé sur la
 
-degré d’occupation en vigueur à la date où le droit prend naissance. Une conversion partielle intervient
+base du degré d'occupation moyen des cinq dernières années. Une conversion partielle intervient proportionnellement
+au 1/24 des leçons annuelles. [Teneur du 26. 2. 2014]
+3 L'autorité d'engagement décide, sur demande de l'enseignant ou l'enseignante, si la prime de fidélité est octroyée
 
-proportionnellement au 1/24 des leçons annuelles.
+sous forme de congé payé. [Introduit le 26. 2. 2014]
 Art. 38
 Droit supplétif
 Les dispositions de la législation sur le personnel sont applicables aux allocations familiales [Teneur du 17. 9. 2008] ,
@@ -615,11 +599,12 @@ personne concernée. [Teneur du 3. 3. 2010]
 
 d'occupation peut être reporté sur l'année scolaire suivante. La Direction de l'instruction publique peut, dans des cas
 particuliers, autoriser des écarts plus importants. [Teneur du 3. 3. 2010]
-5 Lors d'une résiliation des rapports de travail, le solde du relevé individuel des heures d'enseignement est pris en
+5 Lors d'une résiliation des rapports de travail, le solde, situé dans une fourchette maximale de moins 8 à plus 50 pour
 
-compte dans le dernier traitement. Cette prise en compte se fait sur la base du niveau du salaire atteint au moment où
-prend fin l'engagement. Les soldes négatifs ne sont pas pris en compte dans le dernier traitement lorsque le membre
-du corps enseignant concerné n'en est pas responsable.
+cent de degré d'occupation [Teneur du 26. 2. 2014] est pris en compte dans le dernier traitement. Cette prise en compte
+
+se fait sur la base du niveau du salaire atteint au moment où prend fin l'engagement. Les soldes négatifs ne sont pas
+pris en compte dans le dernier traitement lorsque le membre du corps enseignant concerné n'en est pas responsable.
 6 La Direction de l'instruction publique règle les détails par voie d'ordonnance.
 
 Art. 44
@@ -681,7 +666,6 @@ en tout plus de 50 pour cent [Teneur du 3. 3. 2010] de degré d'occupation.
 5.4 Congé
 5.4.1 Congé payé
 Art. 49
-
 Congés payés de courte durée et autres congés payés
 1 La direction d'école accorde au corps enseignant des congés payés de courte durée dans les cas suivants: [Teneur
 
@@ -689,8 +673,8 @@ du 17. 10. 2012]
 
 a
 
-maladie subite et grave ou décès d'un proche parent: quatre jours ouvrés au maximum, [Teneur du 17. 10.
-2012]
+maladie subite [Teneur du 26. 2. 2014] ou décès d'un proche parent: quatre jours ouvrés au maximum,
+[Teneur du 17. 10. 2012]
 
 b
 
@@ -737,8 +721,9 @@ l'administration cantonale ou d'une institution de prévoyance: deux jours ouvr�
 4 La suppléance doit si possible être réglée au niveau interne de l'école.
 5 L'Office de l'enseignement préscolaire et obligatoire, du conseil et de l'orientation et l'Office de l'enseignement
 
-secondaire du 2e degré et de la formation professionnelle peuvent octroyer d'autres congés payés si ceux-ci
-présentent un intérêt pour l'école. Ils précisent alors à qui incombent les frais de remplacement.
+secondaire du 2e degré et de la formation professionnelle peuvent octroyer d'autres congés payés si ces derniers
+présentent un intérêt pour l'école ou si la personne concernée en a besoin pour achever une formation qui présente un
+intérêt pour le canton. Ils précisent alors à qui incombent les frais de remplacement. [Teneur du 26. 2. 2014]
 Art. 50
 Activités relevant des intérêts majeurs de l'école
 1 Selon les possibilités de l'école, les membres du corps enseignant de l'école obligatoire [Teneur du 10. 1. 2013]
@@ -758,12 +743,12 @@ corps enseignant.
 
 6. Mandat du corps enseignant
 6.1 Enseignement, éducation, conseil et encadrement
+
 Art. 52
 Généralités
 1 Pendant les heures d’enseignement et lors de manifestations scolaires particulières, les membres du corps
 
 enseignant assument la responsabilité des élèves ainsi que des apprenants et apprenantes qui leur sont confiés. Ils
-
 respectent leur personnalité et leur apprennent à agir de manière responsable et autonome.
 2 Dans l’exercice de leur activité, les membres du corps enseignant jouissent d’une liberté conforme aux prescriptions
 
@@ -821,7 +806,6 @@ les formateurs ainsi qu’avec d’autres personnes faisant partie de l’enviro
 qu’avec les autorités cantonales.
 6.3 Formation continue
 Art. 59
-
 Les membres du corps enseignant se perfectionnent pour cultiver et développer leurs connaissances spécialisées,
 leurs compétences pédagogiques et psychologiques, leur savoir-faire en matière de méthodologie et de didactique
 ainsi que leurs compétences humaines, améliorer le travail en équipe et contribuer au développement de l’école en
@@ -842,12 +826,12 @@ dans l'intérêt de l'école tout entière ou de certains membres du corps ensei
 différents volets du mandat du corps enseignant.
 Art. 61
 Obligation de présence
-1 Les directions des écoles enfantines [Teneur du 3. 3. 2010] , des établissements de l'école obligatoire et du degré
+1 Les directions des établissements de l'école obligatoire [Teneur du 26. 2. 2014] et du degré secondaire II [Teneur du
 
-secondaire II [Teneur du 10. 1. 2013] peuvent faire appel aux membres du corps enseignant, en dehors de la période
-d'enseignement, jusqu'à un maximum de cinq [Teneur du 3. 3. 2010] jours ouvrés par année scolaire, pour
-l'organisation des cours et la collaboration au développement de l'enseignement, de l'école et de la qualité ainsi que
-pour la formation continue.
+10. 1. 2013] peuvent faire appel aux membres du corps enseignant, en dehors de la période d'enseignement, jusqu'à
+un maximum de cinq [Teneur du 3. 3. 2010] jours ouvrés par année scolaire, pour l'organisation des cours et la
+
+collaboration au développement de l'enseignement, de l'école et de la qualité ainsi que pour la formation continue.
 2 Elles sont tenues d'informer les membres du corps enseignant de cette obligation de présence au plus tard neuf
 
 mois à l'avance.
@@ -948,13 +932,13 @@ Autorisation obligatoire
 1 Les membres du corps enseignant doivent présenter une demande de congé auprès de la direction d'école pour les
 
 cours de formation continue qui sont fréquentés pendant les heures d'enseignement.
+
 2 Les congés visés à l'alinéa 1 peuvent être accordés pour un total de six jours ouvrés maximum par année au corps
 
 enseignant de l'école obligatoire [Teneur du 10. 1. 2013] .
 3 Aucune autorisation n'est requise pour les cours de formation continue visés à l'alinéa 1 qui sont déclarés
 
 obligatoires par la Direction de l'instruction publique.
-
 7.2.2 Financement
 Art. 71
 Cours de formation continue obligatoires
@@ -996,12 +980,31 @@ Le préavis de la direction d'école doit être joint à la demande.
 
 3 pour des cours de formation continue destinés au collège des enseignants et des enseignantes. [Teneur du 3. 3.
 2010]
-5 Pour les membres du corps enseignant des écoles visées à l'article 2, alinéa 1, lettres d à h LSE qui fréquentent des
+5 Pour les membres du corps enseignant des écoles visées à l'article 2, alinéa 1, lettres e, g et h [Teneur du 26. 2.
 
-manifestations de formation continue pour lesquelles il n'existe aucune convention au sens de l'alinéa 2, les directions
-d'école statuent selon l'intérêt du service sur la prise en charge partielle ou totale des coûts.
+2014] LSE qui fréquentent des manifestations de formation continue pour lesquelles il n'existe aucune convention au
+
+sens de l'alinéa 2, les directions d'école statuent selon l'intérêt du service sur la prise en charge partielle ou totale des
+coûts.
+7.2.2a Obligation de rembourser dans les écoles du degré secondaire II et dans les écoles supérieures
+[Introduit le 26. 2. 2014]
+
+Art. 72a [Introduit le 26. 2. 2014]
+1 Toute personne enseignant dans un établissement visé à l'article 2, alinéa 1, lettres e à h LSE qui reçoit une
+
+contribution de plus de 3000 francs aux coûts d'une formation continue ou se voit accorder un congé payé totalisant
+plus de dix jours ouvrés s'engage par écrit, avant le début de la formation, à rembourser ces dépenses.
+2 Les articles 176 et 178a à 182 OPers s'appliquent par analogie. L'Office des services centralisés de la Direction de
+
+l'instruction publique est compétent pour statuer sur une dispense de l'obligation de rembourser ainsi que sur le calcul
+et la facturation conformément aux articles 181 et 182 OPers.
+3 L'obligation de rembourser naît lorsque l'enseignant ou l'enseignante concernée interrompt sa formation pour des
+
+raisons personnelles ou interrompt son activité d'enseignement dans une école soumise à la législation sur le statut du
+corps enseignant au cours de sa formation ou dans un délai déterminé après celle-ci.
 7.2.3 Congé de formation
 Art. 73
+
 Principe
 1 Les membres du corps enseignant peuvent demander à la Direction de l’instruction publique jusqu’à trois congés de
 
@@ -1023,7 +1026,6 @@ une année à l'avance auprès de la commission compétente pour les congés de 
 
 enseignent dans la partie germanophone du canton soumettent leurs demandes de congé de formation à la section
 compétente de l'Office de l'enseignement secondaire du 2e degré et de la formation professionnelle.
-
 3 La demande de congé est accompagnée du préavis de la direction d'école et de celui de l'autorité d'engagement.
 
 Les autres annexes sont fixées par la commission des congés de formation ou par la section compétente de l'Office de
@@ -1062,6 +1064,7 @@ Remplacement
 
 ont été causés par le corps enseignant de l'école obligatoire [Teneur du 10. 1. 2013] .
 Art. 79
+
 Obligation d’enseigner
 1 Les membres du corps enseignant qui quittent le service de l’école bernoise dans les trois ans qui suivent le congé
 
@@ -1149,6 +1152,7 @@ Art. 83
 4. Indemnités
 Les membres des commissions sont indemnisés selon le tarif en vigueur prévu par l’ordonnance du 2 juillet 1980
 concernant les indemnités journalières et de déplacement des membres de commissions cantonales [ RSB 152.256] .
+
 8. Activités parascolaires
 8.1 Exercice de charges publiques
 Art. 84
@@ -1166,7 +1170,6 @@ l’enseignant ou l’enseignante concernée à la fin de l’année civile.
 
 8.2 Activités annexes
 Art. 85
-
 Principe
 1 Les membres du corps enseignant ne peuvent exercer une activité annexe bénévole ou rémunérée qui porte
 
@@ -1211,6 +1214,7 @@ OPers.
 9. Direction et administration d'école
 9.1 Tâches et compétences
 Art. 89
+
 Direction d'école
 1 La direction d'école est responsable de la direction de l'école ou de l'école enfantine [Teneur du 3. 3. 2010] . Elle
 
@@ -1242,7 +1246,6 @@ Administration d'école
 1 L'administration de l'école accomplit des tâches spéciales dans l'intérêt général de l'école, qui ne font pas partie du
 
 mandat du corps enseignant au sens de l'article 17 LSE.
-
 2 Les détails sont fixés
 
 a
@@ -1327,7 +1330,6 @@ Pool spécial
 La création d'un pool spécial, exprimé en pourcentages de degré d'occupation et destiné à des tâches qui ne peuvent
 pas être attribuées au pool de direction, au pool général ou au pool informatique peut être autorisée pour une durée
 déterminée par:
-
 a
 
 la Direction de l'instruction publique, pour l'école obligatoire [Teneur du 10. 1. 2013] ,
@@ -1372,6 +1374,7 @@ Art. 97
 Les prétentions patrimoniales relèvent de l’Office des services centralisés de la Direction de l’instruction publique.
 11. Dispositions transitoires et finales
 Art. 98
+
 Compétences en matière d’engagement dans les écoles supérieures de commerce rattachées aux écoles de maturité
 Les dispositions actuelles relatives aux compétences en matière d’engagement dans les écoles supérieures de
 commerce rattachées à une école de maturité restent applicables jusqu’à l’entrée en vigueur de la loi du 27 mars 2007
@@ -1387,7 +1390,6 @@ Décharge horaire selon l’ancienne législation
 
 du 8 septembre 1994 sur le statut du corps enseignant (DSE) [Abrogé par la modification du 25. 9. 2005 de la L sur le
 statut du corps enseignant (LSE); RSB 430.250; ROB 07–53] bénéficient jusqu’à la retraite d’une décharge horaire selon
-
 l’ancienne réglementation.
 2 Au surplus, l’article 48, alinéas 2, 3, 4 et 5, est applicable.
 
@@ -1431,6 +1433,7 @@ Les actes législatifs suivants sont modifiés:
 (OO INS) [RSB 152.221.181]:
 2. Ordonnance du 30 janvier 1985 sur les jardins d'enfants (OJE) [Abrogée par O du 10. 1. 2013 sur l'école
 obligatoire (OEO); RSB 432.211.1]:
+
 3. Ordonnance du 4 août 1993 sur l'école obligatoire (OEO) [Abrogée, actuellement O du 10. 1. 2013 sur l'école
 obligatoire (OEO); RSB 432.211.1]:
 4. Ordonnance du 27 novembre 1996 sur les écoles de maturité (OEMa) [Abrogée par O du 7. 11. 2007 sur les
@@ -1445,7 +1448,6 @@ L’ordonnance du 21 décembre 1994 sur le statut du personnel enseignant (OSE; 
 Art. 106
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er août 2007.
-
 Berne, le 28 mars 2007
 Au nom du Conseil-exécutif,
 le président: Luginbühl
@@ -1454,7 +1456,7 @@ Annexe 1 [Teneur du 3. 3. 2010]
 à l'article 27
 Classes de traitement et déduction d'échelons préliminaires en pour cent
 
-Annexe 2 [Teneur du 3. 3. 2010]
+Annexe 2 [Teneur du 26. 2. 2014]
 à l'article 95, alinéa 1
 Classement de la fonction de direction d'école
 a) Direction d'école (responsabilité globale)
@@ -1462,31 +1464,28 @@ Type d'école
 
 Classe de traitement
 
-Ecole du cycle secondaire II de grande dimension et
+Ecole du degré secondaire II de grande dimension et
 écoles supérieures
 
 21
 
-Ecole du cycle secondaire II de moyenne dimension et
+Ecole du degré secondaire II de moyenne dimension et 20
 écoles supérieures
-
-20
-
-Ecole du cycle secondaire II de petite dimension et
+Ecole du degré secondaire II de petite dimension et
 écoles supérieures
 
 19
 
-Ecole du cycle secondaire [Dans les écoles combinant
+Ecole du degré secondaire [Dans les écoles combinant
 
 15
 
-l'école primaire et le cycle secondaire I ou l'école enfantine,
-l'école primaire et le cycle secondaire I, les membres de la
+l'école primaire et le degré secondaire I ou l'école enfantine,
+l'école primaire et le degré secondaire I, les membres de la
 direction sont affectés à la classe de traitement 15. Cette
 disposition s'applique pour autant que les personnes en
 question accomplissent aussi des tâches de direction au
-cycle secondaire I.], [Les titulaires de ces postes doivent
+degré secondaire I.], [Les titulaires de ces postes doivent
 avoir terminé une formation à la direction d'école reconnue
 par l'Office de l'enseignement préscolaire et obligatoire, du
 conseil et de l'orientation de la Direction de l'instruction
@@ -1494,11 +1493,11 @@ publique. Si tel n'est pas le cas, ils subissent une déduction
 de 10 pour cent.]
 
 Ecole primaire [Dans les écoles combinant l'école primaire 12
-et le cycle secondaire I ou l'école enfantine, l'école primaire
-et le cycle secondaire I, les membres de la direction sont
+et le degré secondaire I ou l'école enfantine, l'école primaire
+et ledegré secondaire I, les membres de la direction sont
 affectés à la classe de traitement 15. Cette disposition
 s'applique pour autant que les personnes en question
-accomplissent aussi des tâches de direction au cycle
+accomplissent aussi des tâches de direction au degré
 secondaire I.], [Les titulaires de ces postes doivent avoir
 terminé une formation à la direction d'école reconnue par
 l'Office de l'enseignement préscolaire et obligatoire, du
@@ -1520,12 +1519,12 @@ Ecole enfantine [Dans les écoles combinant l'école
 
 12
 
-primaire et le cycle secondaire I ou l'école enfantine, l'école
-primaire et le cycle secondaire I, les membres de la
+primaire et le degré secondaire I ou l'école enfantine, l'école
+primaire et le degré secondaire I, les membres de la
 direction sont affectés à la classe de traitement 15. Cette
 disposition s'applique pour autant que les personnes en
 question accomplissent aussi des tâches de direction au
-cycle secondaire I.], [Les titulaires de ces postes doivent
+degré secondaire I.], [Les titulaires de ces postes doivent
 avoir terminé une formation à la direction d'école reconnue
 par l'Office de l'enseignement préscolaire et obligatoire, du
 conseil et de l'orientation de la Direction de l'instruction
@@ -1537,52 +1536,67 @@ Type d'école
 
 Classe de traitement
 
-Suppléance de la direction, école du cycle secondaire II 20
-de grande dimension et écoles supérieures
-Suppléance de la direction, école du cycle secondaire II 19
-de moyenne dimension et écoles supérieures
-Suppléance de la direction, école du cycle secondaire II 18
-de petite dimension et écoles supérieures
-Autres fonctions de direction, école du cycle secondaire 19
+Suppléance de la direction, école du degré secondaire
 II de grande dimension et écoles supérieures
-Autres fonctions de direction, école du cycle secondaire 18
+
+20
+
+Suppléance de la direction, école du degré secondaire
 II de moyenne dimension et écoles supérieures
-Autres fonctions de direction, école du cycle secondaire 17
+
+19
+
+Suppléance de la direction, école du degré secondaire
 II de petite dimension et écoles supérieures
+
+18
+
+Autres fonctions de direction, école du degré
+secondaire II de grande dimension et écoles
+supérieures
+
+19
+
+Autres fonctions de direction, école du degré
+secondaire II de moyenne dimension et écoles
+supérieures
+
+18
+
+Autres fonctions de direction, école du degré
+17
+secondaire II de petite dimension et écoles supérieures
 Remarques:
+
 1. ... [Abrogé le 3. 3. 2010]
 2. Les classes de traitement pour les fonctions indiquées sous a) peuvent au plus être sollicitées pour un poste à plein
-
 temps.
 3. Les classes de traitement pour une suppléance de direction d'école peuvent au plus être sollicitées pour un poste à
 plein temps.
-Annexe 3A [Teneur du 3. 3. 2010]
+Annexe 3A [Teneur du 26. 2. 2014]
 à l'article 42, alinéa 2
-Durée d'enseignement dans le cadre du temps de travail annualisé pour des leçons de 45 minutes (jardins
-d'enfants, école obligatoire et cycle secondaire II)
+Durée d'enseignement dans le cadre du temps de travail annualisé pour des leçons de 45 minutes (école
+obligatoire et degré secondaire II)
 Type d'école, degré
-scolaire
-ou domaine
+scolaire ou domaine
 d'enseignement
 
 Nombre de
-semaines
-d'école par année
+semaines d'école
+par année
 
 Nombre de leçons
-hebdomadaires
-pour un degré
-d'occupation de 100%
+Degré d'occupation Remarques
+hebdomadaires pour en pour cent par
+un degré d'occupation leçon hebdomadaire
+de 100%
 
-Degré d'occupation
-en %
-par leçon
-hebdomadaire
-
-Ecole enfantine, école
-obligatoire
-
-39
+Ecole obligatoire (y c. 39
+enseignement
+gymnasial de 9e année
+dans la partie
+germanophone du
+canton [GU9])
 
 28
 
@@ -1660,6 +1674,45 @@ obligatoire
 
 2.8571
 
+Année scolaire de
+préparation
+professionnelle,
+préapprentissage
+(cours théoriques et
+pratiques*)
+
+Année scolaire de
+préparation
+professionnelle (cours
+pratiques*)
+
+* Le programme
+d'enseignement
+obligatoire de 27
+leçons hebdomadaires
+pour 38 semaines
+d'école s'applique
+dans la mesure où le
+mandat défini dans le
+cahier des charges
+individuel est intégral
+(cf. art. 17 LSE).
+
+Durée de la leçon = 60
+minutes
+* Le programme
+d'enseignement
+obligatoire de 36
+leçons hebdomadaires
+pour 38 semaines
+d'école s'applique
+dans la mesure où le
+mandat défini dans le
+cahier des charges
+individuel se limite à
+l'enseignement en
+atelier.
+
 38
 
 36
@@ -1713,31 +1766,6 @@ obligatoire
 45,5
 
 2.1978
-
-Année scolaire de
-préparation
-professionnelle,
-préapprentissage
-(cours théoriques)
-
-Année scolaire de
-préparation
-professionnelle (cours
-pratiques)
-
-Remarques
-
-Durée de la leçon =
-60 minutes
-
-Ecole supérieure de
-commerce, école de
-métiers (cours
-théoriques), école
-professionnelle y
-compris formation
-continue
-professionnelle
 
 39
 
@@ -1804,10 +1832,10 @@ Ecole de maturité
 professionnelle, école
 de culture générale,
 préparation à la
-maturité professionnelle
-dans les écoles
-supérieures de
-commerce
+maturité
+professionnelle dans
+les écoles supérieures
+de commerce
 
 24
 
@@ -1867,11 +1895,23 @@ commerce
 
 3.1746
 
-39
-
 23
 
 4.3478
+
+Ecole supérieure de
+commerce, école de
+métiers (cours
+théoriques), école
+professionnelle y
+compris formation
+continue
+professionnelle
+
+39
+Gymnase (10e à 12e
+année [12e à 14e
+année selon HarmoS])
 
 38
 
@@ -1879,99 +1919,43 @@ commerce
 
 4.2553
 
-Gymnase
-
 Remarques:
 – enseignement professionnel pratique, cf. article 46
-Annexe 3B
+– pour les cours particuliers, le programme d'enseignement obligatoire est augmenté conformément à l'ordonnance de
+Direction.
+Annexe 3B [Teneur du 26. 2. 2014]
 à l'article 42, alinéa 2
 Durée d'enseignement dans le cadre du temps de travail annualisé pour des leçons de 45 minutes (formation
-professionelle supérieure, formation continue)
-Type d'école
+professionnelle supérieure, formation continue)
+Type d'école, degré scolaire ou
+domaine d'enseignement
 
-Nombre de semaines
-d'école par année
+Nombre de leçons par année pour
+un degré d'occupation de 100%
 
-Nombre de leçons par
-année pour un degré
-d'occupation de 100 %
+Ecole supérieure
+855
+Filière d'études postgrades en école
+supérieure.
+Cours préparatoire
 
-Formation professionnelle
-supérieure, formation
-continue
+855–988
 
-46
+Formation continue
 
-805
+855–1064
 
 Remarques
+Si la leçon ne dure pas 45 minutes,
+le nombre de leçons par année est
+ajusté en conséquence.
 
-45
-
-810
-
-44
-
-814
-
-43
-
-817
-
-42
-
-819
-
-41
-
-820
-
-40
-
-820
-
-39
-
-819
-
-38
-
-817
-
-37
-
-814
-
-36
-
-828
-
-35
-
-822,5
-
-34
-
-816
-
-33
-
-825
-
-32
-
-832
-
-31
-
-821,5
-
-30
-
-825
-
-Remarque :
-- pour les cours particuliers, le programme d'enseignement obligatoire est augmenté de trois leçons.
+Remarques :
+– pour les cours préparatoires et la formation continue, l'autorité d'engagement fixe, pour chacune des offres, le
+nombre de leçons dans la fourchette prévue de manière à ce que les offres soient concurrentielles par rapport aux
+offres privées.
+– pour les cours particuliers ou en groupe, le programme d'enseignement obligatoire est augmenté conformément à
+l'ordonnance de Direction.
 Annexe 4
 aux articles 90 à 93
 1. Pool de direction
@@ -2145,3 +2129,45 @@ ROB 12–18; en vigueur dès le 1. 8. 2012
 ROB 12–93 (II.); O sur le personnel (OPers); en vigueur dès le 1. 1. 2013
 10.1.2013 O
 ROB 13–9 (art. 38); O sur l'école obligatoire (OEO); en vigueur dès le 1. 8. 2013
+26.2.2014 O
+ROB 14–31; en vigueur dès le 1. 8. 2014
+
+Dispositions transitoires
+1. Les enseignants et enseignants qui, à l'entrée en vigueur de la modification de l'annexe 1, doivent être
+affectés à une classe de traitement plus élevée sont reclassés d'office.
+2. Pour les enseignants et enseignantes dont le traitement de base subit une réduction trop élevée à l'entrée en
+vigueur de la modification de l'article 29, cette réduction sera d'office revue à la baisse en une ou deux fois et
+au plus tard le 1er août 2016.
+3. Les enseignants et enseignantes dont le traitement de base n'est pas suffisamment réduit à l'entrée en
+vigueur de la modification de l'article 29 bénéficient d'une garantie nominale des droits acquis pendant une
+durée maximale de huit années après l'entrée en vigueur de cette modification. Ils ne bénéficieront de la
+progression individuelle et de la progression générale de leur traitement que lorsque leur classement sera de
+nouveau conforme aux dispositions de l'article 29.
+4. La classe de traitement et les échelons préliminaires attribués sont modifiés pour le mois suivant à la
+demande de l'enseignant ou de l'enseignante si celui-ci ou celle-ci peut se prévaloir d'une expérience
+professionnelle supplémentaire à l'entrée en vigueur de la modification de l'article 30 ou d'une formation
+qualifiante complémentaire à l'entrée en vigueur de l'article 14, alinéa 2 LSE.
+5. Les enseignants et les enseignantes qui, selon l'ancien droit, disposaient des compétences d'enseignement
+et des compétences spécialisées requises pour le degré d'enseignement considéré et qui sont réengagés au
+même degré d'enseignement, ne peuvent voir leur engagement assorti de conditions en rapport avec les
+conditions d'engagement.
+6. Les rapports de travail des enseignants et enseignantes qui ne sont pas titulaires d'un diplôme
+d'enseignement spécialisé mais qui ont été engagés pour une durée indéterminée dans le cadre de la mise
+en oeuvre de l'article 17 de la loi du 19 mars 1992 sur l'école obligatoire sont maintenus sans changement.
+7. Les enseignants et les enseignantes dont les rapports de travail sont résiliés à la suite d'une réorganisation
+avant l'entrée en vigueur de la présente modification sont soumis aux dispositions de l'ancien droit en
+matière d'indemnité de départ.
+Entrée en vigueur
+1. La présente modification entre en vigueur le 1er août 2014. Le chiffre 2 est réservé.
+2. Les modifications ci-après entrent en vigueur le 1er août 2015:
+a
+
+l'article 29, les annexes 1 et 1A ainsi que les chiffres 1 à 3 des dispositions transitoires;
+
+b
+
+les titres 9, 9.2, 9.2a à 9.2c, les articles 90 à 95, l'annexe 4;
+
+c
+
+les chiffres II. 3. (art. 39 OEM) ainsi que II. 4. (art. 46 et 47 OFOP).
