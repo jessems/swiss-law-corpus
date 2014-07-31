@@ -1,445 +1,440 @@
 ---
 jurisdiction: "GR"
 number: "427.200"
-title: "Gesetz über die Pädagogische Hochschule"
+title: "Gesetz über Hochschulen und Forschung"
 lang: "it"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/46987/it"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/46995/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8830"
 format: "pdf"
 ---
 
 427.200
 
-Legge sull'Alta scuola pedagogica (LASP)
-dell'8 dicembre 2004
+Legge sulle scuole universitarie e sulla ricerca (LSUR)
+del 24 ottobre 2012 (stato 1 agosto 2014)
+
 Il Gran Consiglio del Cantone dei Grigioni 1),
-visti gli art. 47 n. 5 e 89 cpv. 3 della Costituzione cantonale 2);
-visto il messaggio del Governo del 21 settembre 2004 3),
+visti gli art. 31 cpv. 1 e 89 cpv. 3 della Costituzione cantonale2),
+visto il messaggio del Governo del 26 giugno 20123),
 decide:
 
-I.
-
-Disposizioni generali
-
+1. Disposizioni generali
 Art. 1
-La presente legge disciplina la gestione ed il finanziamento dell’Alta Oggetto
-scuola pedagogica (Alta scuola).
+Oggetto
+1
+Fatte salve corrispondenti disposizioni di diritto federale, nonché accordi intercantonali, la presente legge disciplina la promozione da parte del Cantone delle scuole
+universitarie, dei centri di ricerca universitari e di altri centri di ricerca.
+2
+Essa costituisce la base giuridica per il finanziamento di corsi preparatori per formazioni nel livello terziario.
 Art. 2
+Scopo
 1
-L’Alta scuola provvede ad una formazione di elevata qualità di inse- Compiti
-gnanti, in particolare anche per le regioni di lingua tedesca, romancia e
-italiana del Cantone.
+Le scuole universitarie e i centri di ricerca sono istituti di insegnamento, ricerca,
+servizi e perfezionamento scientifici.
 2
-Essa fornisce offerte di formazione orientate alla pratica nei settori degli
-studi di diploma e del perfezionamento professionale, come pure offerte
-nei settori della ricerca e dello sviluppo, della formazione di maestri di
-tirocinio, nonché servizi per terzi.
+Essi contribuiscono allo sviluppo sociale ed economico del Cantone e delle sue regioni.
 3
-L’Alta scuola mette a disposizione offerte di formazione che consentono
-di insegnare in altri Cantoni e nel Principato del Liechtenstein.
-4
-Il Governo può demandare altri compiti all’Alta scuola.
+Il Cantone promuove gli insediamenti di scuole universitarie e centri di ricerca utili
+agli interessi del Cantone.
 Art. 3
+Libertà d'insegnamento e di ricerca
 1
-L’ammissione ai singoli cicli di formazione presuppone una formazione Presupposti per
-l’ammissione allo
-preliminare adeguata.
-studio
-2
-Quale comprova valgono di regola:
-1. per la formazione di insegnante di scuola elementare la maturità
-liceale;
+L'insegnamento e la ricerca sono liberi.
+1)
+2)
+3)
 
-1) PGC 2004/2005, 908
-2) CSC 110.100
-3) Pagina 1115
+PGC 2012/2013, 255
+CSC 110.100
+pagina 445
 
-1.1.2009
+* Tabelle con le modifiche in fondo all'atto normativo
 
 1
 
 427.200
+2
 
-Legge sull'Alta scuola pedagogica (LASP)
-2.
-
-per quella di insegnante di scuola dell’infanzia il diploma di una
-scuola media di diploma.
-3
-Il Governo emana disposizioni relative all’ammissione di altre formazioni preliminari, in particolare dal settore della formazione professionale.
-
-Studio, diplomi
-
-Collaborazione
-
-Accordi
-
+La valutazione etica dei mezzi impiegati e la responsabilità per una gestione sostenibile dell'ambiente e delle risorse sono parte integrante dell'attività scientifica.
 Art. 4
+Cooperazioni
 1
-I cicli di studio per insegnanti di scuola dell’infanzia e di scuola elementare durano di regola tre anni. Essi trasmettono conoscenze e competenze
-specifiche, di pratica professionale, educative e culturali e promuovono lo
-sviluppo della personalità.
-2
-Nei cicli di studio, l’Alta scuola offre, in conformità ai regolamenti
-d’esame, diplomi riconosciuti a livello nazionale.
+Le scuole universitarie e i centri di ricerca cooperano nel loro settore con l'econo mia, nonché con organizzazioni e istituzioni del mondo della formazione, della
+scienza e della ricerca nazionali ed estere.
 Art. 5
-Nel quadro della sua competenza, l’Alta scuola collabora con altre istituzioni di formazione e di ricerca e può aderire ad un'associazione di scuole
-universitarie.
+Diritto di proprietà intellettuale
+1
+Fatta eccezione per i diritti d'autore, alle scuole universitarie cantonali spettano tutti i diritti di proprietà intellettuale creata da persone nell'esercizio della loro attività
+presso queste scuole universitarie.
 Art. 6
-Il Governo può stipulare, con altri Cantoni o Stati, nonché con altri enti
-scolastici responsabili di diritto pubblico o privato, accordi sulla
-collaborazione nella formazione o relativamente al raggiungimento di una
-formazione preliminare adeguata allo studio presso l’Alta scuola.
-
-II.
-
-Forma giuridica,
-sede
-
-Mandato di
-prestazioni,
-resoconto
-
+Sfruttamento dei risultati delle ricerche
+1
+Le scuole universitarie e i centri di ricerca mirano allo sfruttamento dei risultati
+delle loro ricerche.
 2
+Nei limiti dei compiti attribuiti loro dalla legge e del loro mandato di prestazioni
+possono partecipare a persone giuridiche di diritto pubblico e privato per lo sfruttamento dei loro diritti di proprietà intellettuale.
+3
+Il Cantone sostiene le scuole universitarie e i centri di ricerca nella creazione di
+spin-off domiciliati nel Cantone e può versare contributi a questo scopo.
 
-Forma giuridica, fornitura di prestazioni e
-organizzazione
-
+2. Scuole universitarie con ente responsabile cantonale
 Art. 7
-L’Alta scuola pedagogica è un’istituzione indipendente di diritto pubblico
-cantonale con sede a Coira.
+Creazione di nuove scuole universitarie
+1
+Il Gran Consiglio decide in merito alla creazione di nuove scuole universitarie con
+ente responsabile cantonale.
+2
+Vanno dimostrati l'inserimento nel paesaggio universitario svizzero, il valore aggiunto per il Cantone e la sua economia, nonché la finanziabilità.
+3
+Le scuole universitarie con ente responsabile cantonale vengono gestite quali istituti autonomi di diritto pubblico.
 Art. 8
+Scuole universitarie esistenti
 1
-Il Governo stabilisce, in un contratto quadro e in un contratto annuale, le
-prestazioni da fornire dall’Alta scuola.
+L'Alta scuola pedagogica dei Grigioni (ASP GR) e la Scuola universitaria per la
+tecnica e l'economia di Coira (UTE Coira) sono scuole universitarie con ente responsabile cantonale.
+
 2
-Nel contratto quadro vengono disciplinati i requisiti per il resoconto.
-Esso deve essere presentato almeno annualmente e comprendere in
-particolare i dati essenziali per la valutazione delle prestazioni,
-dell’efficacia e della qualità.
-
-1.1.2009
-
-Legge sull'Alta scuola pedagogica (LASP)
 
 427.200
-
 Art. 9
+ASP GR
 1
-L’Alta scuola è indipendente nella sua organizzazione e libera nella sua Organizzazione,
-gestione, nella misura in cui ciò sia compatibile con il mandato di presta- gestione
-aziendale e
-zioni.
-contabile
+L'ASP GR provvede alla formazione di insegnanti, tenendo particolarmente conto
+delle esigenze del Cantone e dei Cantoni limitrofi. Propone programmi bachelor in
+pedagogia e può svolgere programmi master.
 2
-Essa tiene una propria contabilità. Il campo d'applicazione della legislazione sulla gestione finanziaria del Cantone dei Grigioni si limita ai principi della legalità, della parsimonia, dell'economicità e dell'efficacia, nonché dell’ordinata presentazione dei conti.
+Essa promuove il perfezionamento professionale di insegnanti di tutti i gradi della
+scuola popolare e la formazione dei docenti di pratica professionale, si occupa di ricerca applicata e sviluppo nel settore della scuola popolare e offre servizi a terzi.
 Art. 10
-Sono organi il Consiglio di scuola universitaria, la direzione scolastica e Organi
-1. Tipi e nomina
-l’ufficio di revisione.
-2
-Il Governo elegge il Consiglio di scuola universitaria, ne nomina la
-presidenza e stabilisce i principi strategici per l’esercizio dell’Alta scuola.
-Esso nomina l’ufficio di revisione.
-3
-Il periodo di carica dei membri del Consiglio di scuola universitaria è di
-quattro anni. I membri possono essere rieletti due volte.
+UTE Coira
 1
-
+L'UTE Coira propone programmi bachelor e master in campo tecnico ed economico.
+2
+Essa promuove il perfezionamento professionale di quadri dell'economia e
+dell'amministrazione, si occupa di ricerca applicata e sviluppo e fornisce servizi per
+terzi.
 Art. 11
+Ammissione
 1
-Il Consiglio di scuola universitaria è composto al massimo da sette mem- 2. Consiglio di
-scuola univerbri. Esso è l’organo supremo.
-sitaria
+L'ammissione ai singoli cicli di studio delle scuole universitarie si conforma alle
+prescrizioni della Confederazione e di accordi intercantonali.
 2
-Il Consiglio di scuola universitaria è competente in particolare per:
-1. la determinazione dei punti chiave nella formazione e nel perfezionamento professionale, nella ricerca e nello sviluppo, nonché
-nell’offerta di servizi; l’approvazione delle linee direttive e dei programmi didattici;
-2. l’inoltro al Governo di richieste per l’emanazione di disposizioni concernenti i requisiti di ammissione, il regolamento di studio e di
-promozione, nonché riguardo alla determinazione delle tasse scolastiche degli studenti;
-3. la nomina e il licenziamento del rettore, degli altri membri della direzione scolastica e dei docenti che esercitano la loro funzione a titolo
-principale; il conferimento del titolo di professore;
-4. l’approvazione del preventivo, del contratto quadro e annuale, del
-rapporto annuale e del conto annuale all’attenzione del Governo;
-5. l’emanazione
-di
-disposizioni
-complementari
-concernenti
-l’organizzazione e l’esercizio, la partecipazione dei collaboratori, le
-ulteriori tasse e l’indennizzo per l’utilizzo di locali, attrezzature e
-materiale.
-6. la vigilanza sulla gestione, il controlling e la garanzia di qualità.
+Su richiesta del consiglio di scuola universitaria, il Governo può emanare restrizioni per l'ammissione a singole scuole universitarie o a singoli cicli di studio.
 3
-Per compiti particolari il Consiglio di scuola universitaria può istituire
-commissioni o chiamare a consulto degli specialisti.
-
-1.1.2009
+In caso di restrizioni per l'ammissione è determinante l'idoneità degli aspiranti studenti. L'idoneità viene appurata prima dell'inizio degli studi tramite una procedura
+stabilita dal consiglio di scuola universitaria e dopo l'inizio degli studi tramite esami
+preliminari.
+Art. 12
+Organi delle scuole universitarie e nomina
+1
+Ogni scuola universitaria dispone di organi propri. Si tratta del consiglio di scuola
+universitaria, comprendente al massimo sette membri, della direzione della scuola
+universitaria e dell'ufficio di revisione.
+2
+Il Governo nomina il consiglio di scuola universitaria e il presidente. Nel fare questo tiene conto degli interessi dell'economia e degli istituti di formazione.
+3
+Il Governo nomina l'ufficio di revisione.
+Art. 13
+Consiglio di scuola universitaria
+1
+In qualità di organo strategico interno alla scuola, il consiglio di scuola universitaria è competente in particolare per:
+a)
+la pianificazione e il controllo del raggiungimento degli obiettivi in relazione
+al mandato di prestazioni conferito dal Governo;
+b)
+l'approvazione del preventivo a destinazione del Governo e la vigilanza sulla
+gestione finanziaria;
 
 3
 
 427.200
+c)
 
-Legge sull'Alta scuola pedagogica (LASP)
-
-3. Direzione
-scolastica
-
-Art. 12
-Fanno parte della direzione scolastica il rettore ed i responsabili delle
-sezioni. La direzione è responsabile della gestione operativa e pedagogica
-dell’Alta scuola. Il rettore rappresenta l'Alta scuola verso l’esterno.
-
-4. Ufficio di
-revisione
-
-Collaboratori
-dell’Alta scuola
-1. Personale
-a) Assunzione 1)
-
-b) Revoca
-dell'autorizzazione all'insegnamento
-
-2. Studenti
-
-Art. 13
-L’ufficio di revisione verifica la gestione contabile e riferisce al Governo e
-al Consiglio di scuola universitaria.
+la determinazione, in forma di regolamento, dell'organizzazione di direzione,
+nonché delle direttive per la presentazione del rapporto e per la gestione della
+qualità;
+d)
+la nomina e la destituzione del rettore, dei membri della direzione della scuola
+universitaria e dei docenti a titolo principale;
+e)
+il conferimento e la revoca del titolo di professore;
+f)
+il regolamento delle procedure legate all'attività della scuola universitaria e la
+determinazione delle tasse di studio entro i limiti della media svizzera;
+g)
+la decisione in merito a spin-off.
+2
+Per compiti particolari, il consiglio di scuola universitaria può istituire commissioni
+o chiamare a consulto degli specialisti.
 Art. 14
+Direzione della scuola universitaria
 1
-Il rapporto d’impiego si conforma all’ordinanza sul rapporto di lavoro
-dei collaboratori del Cantone dei Grigioni 2).
+Della direzione della scuola universitaria fanno parte, oltre al rettore, almeno i responsabili per l'insegnamento e la ricerca.
 2
-Le sue disposizioni valgono per l’Alta scuola allo stesso modo che per il
-Centro di formazione in campo sanitario e sociale.
-Art. 14a 3)
-1
-Il Dipartimento può revocare l'autorizzazione all'insegnamento e
-annotare la revoca nel diploma di insegnante, se manca l'idoneità
-all'insegnamento. In caso di sostanziali modifiche della situazione, il
-Dipartimento può annullare la revoca e rilasciare alla persona interessata
-un diploma di insegnante senza annotazione.
-2
-Il Dipartimento può rendere note alle autorità scolastiche cantonali di
-assunzione la revoca e la nuova concessione dell'autorizzazione
-all'insegnamento e le notifica all'ufficio incaricato della gestione di una
-lista nazionale degli insegnanti ai quali è stata ritirata l'autorizzazione
-all'insegnamento.
-3
-… 4)
+La conduzione operativa delle scuole universitarie avviene ad opera del rettore.
+Questi presiede la direzione della scuola universitaria, ha diritto di impartire istruzioni ai membri della direzione della scuola universitaria e rappresenta la scuola universitaria verso l'esterno.
 Art. 15
+Membri della scuola universitaria
 1
-Per essere ammessi ad un ciclo di formazione gli studenti devono soddisfare i requisiti di ammissione.
+Sono membri della scuola universitaria:
+a)
+la direzione della scuola universitaria;
+b)
+i docenti;
+c)
+gli assistenti, i collaboratori scientifici e i dottorandi;
+d)
+gli studenti e gli uditori;
+e)
+i collaboratori amministrativi e tecnici.
+Art. 16
+Impiego di membri della scuola universitaria
+1
+I rapporti d'impiego si conformano alla legge sul rapporto di lavoro dei collaboratori del Cantone dei Grigioni.
+
+3. Scuole universitarie senza ente responsabile cantonale
+Art. 17
+Autorizzazione d'esercizio
+1
+La costituzione e la gestione di istituti di scuola universitaria senza ente responsa bile cantonale richiedono un'autorizzazione d'esercizio rilasciata dal Governo, se
+vengono conferiti titoli accademici.
 2
-La direzione scolastica può escludere studenti dalla scuola:
-1. in caso di inidoneità alla professione di insegnante;
-1) Testo giusta art. 1 della legge sull'adeguamento di atti normativi all'Accordo
-
-intercantonale sul riconoscimento dei diplomi scolastici e professionali del 25
-aprile 2006, AGS 2006, FUC 2006_1797; entrato in vigore il 1° gen. 2007
-2) Ora legge sul personale, CSC 170.400, e legislazione derivata
-3) Testo giusta art. 1 della legge sull'adeguamento di atti normativi all'Accordo
-intercantonale sul riconoscimento dei diplomi scolastici e professionali del 25
-aprile 2006, AGS 2006, FUC 2006_1797; entrato in vigore il 1° gen. 2007
-4) Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
-AGS 2006, FUC 3409; entrata in vigore il 1° gen. 2007
-
+L'autorizzazione d'esercizio può essere rilasciata se l'istituto dimostra a proprie spese che:
+a)
+è data la garanzia per l'adempimento duraturo dei compiti;
 4
 
-1.1.2009
-
-Legge sull'Alta scuola pedagogica (LASP)
-2.
-
 427.200
+b)
+c)
 
-quale massima misura disciplinare.
+esiste il bisogno di un istituto di questo tipo a livello universitario;
+la formazione offerta corrisponde ai requisiti legali per una formazione universitaria svizzera.
 
-III.
-
-Finanze
-
-Art. 16
-I mezzi finanziari necessari per l'adempimento dei compiti sono costituiti Finanziamento
-soprattutto da:
-1. tasse scolastiche, tasse per i corsi e indennità per prestazioni;
-2. sussidi del Cantone, di altri Cantoni e della Confederazione;
-3. sussidi e donazioni di terzi;
-4. accensione di mutui e crediti.
-Art. 17
-1
-Il Cantone versa all’Alta scuola un sussidio al disavanzo d’esercizio. Sussidio
-Esso può versare il sussidio nell’ambito di un preventivo globale o sotto cantonale,
-accantonamenti e
-forma di forfettarie riferite alle prestazioni.
-riserve
-2
-Il Governo disciplina i dettagli sul preventivo ed il rendiconto, sulle
-spese ed i ricavi computabili, sui contratti quadro e annuali, sul resoconto
-e sulla costituzione e l’utilizzazione di riserve e accantonamenti, nonché
-sul versamento di anticipi.
+4. Centri di ricerca universitari e altri centri di ricerca
 Art. 18
+Attribuzione di un mandato di prestazioni
 1
-Il preventivo, i contratti quadro e annuali, nonché il rapporto annuale ed Vigilanza
-il conto annuale vanno sottoposti al Governo per l’approvazione.
-2
-Il rapporto annuale e il conto annuale vanno resi noti al Gran Consiglio.
+A centri di ricerca universitari e ad altri centri di ricerca, il Governo può attribuire
+un mandato di prestazioni con contributo globale se sono cumulativamente soddisfatte le condizioni seguenti:
+a)
+vi è un interesse cantonale sufficiente;
+b)
+la qualità scientifica è dimostrata;
+c)
+l'ente responsabile dimostra un finanziamento stabile.
+
+5. Organizzazione
 Art. 19
-La responsabilità dell’Alta scuola si conforma alla legislazione cantonale Responsabilità
-sulla responsabilità.
 
-IV.
-
-Rimedi legali
-
-Art. 20 1)
+Mandato di prestazioni
+1. Principio
 1
-Decisioni della direzione scolastica possono essere impugnate presso il Vie legali
-Consiglio di scuola universitaria e le decisioni di quest'ultimo presso il
-Dipartimento.
+In accordo con i competenti organi strategici, i mandati di prestazioni, di norma
+quadriennali, definiscono le condizioni alle quali vengono versati contributi globali.
 2
-Il termine d'impugnazione è di:
-a) dieci giorni in caso di decisioni concernenti la mancata ammissione
-allo studio, nonché concernenti il mancato superamento dell'esame finale;
-1) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
-
-2006, FUC 3409; entrato in vigore il 1° gen. 2007
-1.1.2009
-
+I contributi globali concordati nei mandati di prestazioni vengono versati dal Governo, fatta salva l'approvazione del preventivo da parte del Gran Consiglio.
+3
+L'applicazione della legislazione sulla gestione finanziaria del Cantone si limita ai
+principi della legalità, della parsimonia, dell'economicità e dell'efficacia, nonché
+all'ordinata presentazione dei conti.
+Art. 20
+2. Attribuzione
+1
+Il Governo attribuisce alle scuole universitarie con ente responsabile cantonale un
+mandato di prestazioni con contributo globale.
+2
+Se un istituto di scuola universitaria senza ente responsabile cantonale dispone di
+un'autorizzazione d'esercizio e se vi è un interesse cantonale sufficiente, il Governo
+può attribuire un mandato di prestazioni con contributo globale.
+Art. 21
+Competenza del Governo
+1
+Il Governo è competente per:
+a)
+la determinazione della strategia cantonale in materia di scuole universitarie e
+di ricerca;
+b)
+l'approvazione dei mandati di prestazioni;
+c)
+lo sblocco dei contributi globali annuali, in virtù del credito di preventivo ap provato dal Gran Consiglio;
 5
 
 427.200
+d)
+e)
 
-Legge sull'Alta scuola pedagogica (LASP)
-b) 30 giorni negli altri casi.
-3
-… 1)
-
-Titolo
-
-Art. 21
-1
-Un titolo acquisito in maniera illegale viene revocato dall'istanza che lo
-ha conferito.
-2
-È fatta salva l'azione penale per uso non autorizzato di un titolo protetto.
-
-V.
-Esecuzione
-
-Provvedimenti in
-vista dell’autonomizzazione
-
-Attribuzione del
-patrimonio
-
-Continuazione e
-adeguamento di
-rapporti giuridici
-
-Disposizioni finali
+la determinazione dei criteri per la verifica del raggiungimento degli obiettivi
+di mandati di prestazioni, nonché direttive per l'allestimento del preventivo e
+la presentazione dei conti;
+l'emanazione di disposizioni per le scuole universitarie con ente responsabile
+cantonale che disciplinano la partecipazione, le questioni finanziarie e contabili, la gestione immobiliare, nonché la garanzia della proprietà sugli immobili.
 
 Art. 22
+Presentazione del rapporto al Gran Consiglio
 1
-Il Governo emana le necessarie disposizioni esecutive 2).
-2
-Il Dipartimento può sostenere provvedimenti che servono alla collaborazione e al coordinamento tra le singole istituzioni nel settore delle scuole
-universitarie e nel settore della formazione professionale superiore.
+Il rapporto annuale e il conto annuale delle scuole universitarie cantonali devono
+essere resi noti al Gran Consiglio.
+
+6. Finanziamento
 Art. 23
-Per la data dell’entrata in vigore della presente legge il Governo prende
-tutti i provvedimenti necessari all’autonomizzazione dell’Alta scuola
-pedagogica. Il Governo è autorizzato a intraprendere tutte le azioni legali
-connesse a tale trasformazione.
+Pagamenti di contributi
+1
+I contributi globali da versare sulla base di mandati di prestazioni sono fissati nei
+limiti del preventivo.
+2
+Per il finanziamento di base di istituti di ricerca di importanza nazionale conformemente alla legislazione federale, il Cantone versa un contributo che ammonta al massimo all'80 per cento del contributo della Confederazione.
+3
+Il Cantone può versare ad altri centri di ricerca contributi di al massimo il 50 per
+cento dei costi computabili. Il Governo stabilisce i costi computabili applicando le
+corrispondenti disposizioni del diritto federale.
 Art. 24
+Contributi agli investimenti
 1
-I fondi che al momento dell’entrata in vigore della presente legge
-servono all’esercizio dell’Alta scuola rimangono di proprietà del Cantone
-e vengono messi a disposizione dell’istituzione con contratto a carattere
-obbligatorio.
+Nei limiti delle competenze finanziarie concesse dalla Costituzione cantonale, il
+Cantone può concedere contributi ai costi computabili per nuove costruzioni, ampliamenti o trasformazioni, risanamenti, nonché per attrezzature e infrastrutture di ricerca a ciò associate.
 2
-La mobilia che serve all’Alta scuola pedagogica e le scorte di materiale
-passano a titolo gratuito all’istituzione.
+Il Governo stabilisce i costi computabili.
+3
+Le scuole universitarie e i centri di ricerca partecipano adeguatamente agli investi menti nei limiti delle loro possibilità.
+4
+I contributi edilizi o i contributi per l'acquisto di immobili possono anche essere
+versati in forma di forfetaria.
 Art. 25
-L’Alta scuola rileva i rapporti contrattuali che concernono la Scuola
-universitaria pedagogica.
-2
-Quale datrice di lavoro continua i rapporti di lavoro che concernono la
-Scuola universitaria pedagogica. I rapporti d'impiego devono essere
-adeguati entro un anno dall'entrata in vigore della presente legge.
+Riconoscimento e contributi promozionali
 1
-
-1) Abrogazione giusta art. 19bis n. 2 della legge sulle scuole medie, CSC 425.000,
-
-entrata in vigore il 1° settembre 2008
-2) CSC 427.205
+Il Governo può riconoscere particolari prestazioni scientifiche e versare contributi
+promozionali a eccellenti scienziati o dottorandi grigionesi. Nel fare questo considera anche le esigenze linguistiche e culturali.
 
 6
 
-1.1.2009
+427.200
+Art. 26
+Contributi per la collaborazione
+1
+Il Dipartimento può sostenere misure che favoriscono la collaborazione e il coordinamento delle singole scuole universitarie e dei singoli centri di ricerca con la for mazione professionale superiore e il grado secondario II.
+Art. 27
+Contributi per corsi preparatori
+1
+Il Cantone può versare contributi per corsi preparatori di formazioni nel livello ter ziario. Il Governo stabilisce gli importi nel quadro di mandati di prestazioni.
+2
+Il Cantone si fa carico dei costi che risultano dopo deduzione di eventuali contributi comunali a seguito di accordi di diritto amministrativo.
+Art. 28
+Fonti di reddito
+1
+Le scuole universitarie e i centri di ricerca con un mandato di prestazioni dispongono in particolare delle seguenti fonti di reddito:
+a)
+tasse di studio e per corsi;
+b)
+contributo del Cantone;
+c)
+contributi di altre istituzioni dell'ente pubblico e della Confederazione;
+d)
+contributi e donazioni di terzi;
+e)
+ricavi da offerte di servizi e di perfezionamento.
+Art. 29
+Preventivo
+1
+Ogni scuola universitaria e ogni centro di ricerca con mandato di prestazioni allestisce annualmente un preventivo che contiene il contributo globale cantonale e che
+crea un collegamento con il mandato di prestazioni.
+Art. 30
+Riduzione del contributo globale
+1
+Se gli obiettivi del mandato di prestazioni non vengono raggiunti o non vengono
+pienamente raggiunti, il Governo può trattenere o chiedere il rimborso dell'intero
+contributo globale o di parte di esso.
 
-Legge sull'Alta scuola pedagogica (LASP)
+7. Rimedi legali
+Art. 31
+Vie legali
+1
+Una volta esaurita la procedura di impugnazione interna alla scuola, le seguenti de cisioni delle scuole universitarie con ente responsabile cantonale possono essere impugnate entro dieci giorni tramite ricorso al Tribunale amministrativo:
+a)
+decisioni concernenti la mancata ammissione agli studi;
+b)
+decisioni concernenti l'esclusione durante gli studi;
+c)
+decisioni concernenti il mancato superamento degli studi.
+
+7
+
+427.200
+8. Disposizioni finali
+Art. 32
+Abrogazione del diritto previgente
+1
+Con l'entrata in vigore della presente legge sono abrogati i seguenti atti normativi:
+a)
+legge sull'Alta scuola pedagogica dell'8 dicembre 2004 (CSC 427.200);
+b)
+legge sulla Scuola universitaria per la tecnica e l'economia dell'8 dicembre
+2004 (CSC 427.500).
+2
+Se atti normativi vigenti rimandano a disposizioni che vengono sostituite dalla presente legge, trovano applicazione le corrispondenti disposizioni della presente legge.
+Art. 33
+
+Modifica del diritto previgente1)
+
+Art. 34
+Diritto transitorio
+1
+I procedimenti pendenti al momento dell'entrata in vigore della presente legge ven gono portati a termine secondo il diritto previgente.
+Art. 35
+Referendum ed entrata in vigore
+1
+La presente legge è soggetta a referendum facoltativo Referendum 2).
+2
+Il Governo stabilisce la data dell'entrata in vigore della presente legge 3).
+
+1)
+2)
+3)
+
+8
+
+Le modifiche del diritto previgente non vengono indicate.
+Il termine di referendum è scaduto inutilizzato il 30 gennaio 2013.
+Posta in vigore il 1° agosto 2014 con DG dell'8 luglio 2014.
 
 427.200
 
-3
-Ad ordinanze emanate prima dell'entrata in vigore della presente legge
-così come a procedimenti e rimedi giuridici pendenti si applica per analogia il diritto previgente.
+Tabella modifiche - Secondo decisione
+Decisione
+24.10.2012
 
-Art. 26
-Modifica del
-Le seguenti leggi vengono modificate come segue:
-diritto previgente
-1. Legge sulle scuole dell’infanzia del Cantone dei Grigioni (Legge
-1)
-sulle scuole dell’infanzia) del 17 maggio 1992
-Art. 11 Titolo marginale, nonché capoversi 1 e 2
-Può essere assunto come insegnante chi è in possesso di un diploma
-grigionese, di un diploma riconosciuto a livello nazionale o di un permesso d’insegnamento rilasciato dall’Ufficio.
-2
-Abrogato
-2.
+Entrata in vigore
+01.08.2014
 
-Requisiti di
-assunzione
+Elemento
+atto normativo
 
-Legge per le scuole popolari del Cantone dei Grigioni (Legge scolastica) del 26 novembre 2000 2) (CSC 421.000)
-Art. 32 Titolo marginale, nonché capoversi 1 e 2
-Può essere assunto quale insegnante di scuola elementare chi è in
-possesso del diploma grigionese di insegnante, di un diploma riconosciuto a livello nazionale o di un permesso d’insegnamento rilasciato
-dall’Ufficio.
-2
-Può essere assunto quale insegnante di classe ridotta, di scuola di
-avviamento pratico, di scuola secondaria e quale insegnante
-specializzato chi è in possesso di un diploma riconosciuto a livello
-nazionale o dal Governo o è in possesso di un permesso
-d’insegnamento rilasciato dall’Ufficio.
-1
+Cambiamento
+prima versione
 
-Requisiti di
-assunzione
+Rimando AGS
+-
 
-Art. 27
-Viene abrogata la legge sulla Scuola universitaria pedagogica del 27 Abrogazione del
-diritto previgente
-settembre 1998 3).
-Art. 28
-1
-La presente legge è soggetta a referendum facoltativo.
-2
-Il Governo stabilisce l'entrata in vigore 4) della presente legge.
+9
 
-Referendum ed
-entrata in vigore
+427.200
 
-1) CSC 420.500
-2) CSC 421.000
-3) AGS 2000, 4627, AGS 2004, FUC 1567 e AGS 2005, FUC 2724
-4) Il termine di referendum è scaduto inutilizzato il 23 mar. 2005. Posta in vigore il
+Tabella modifiche - Secondo articolo
+Elemento
+atto normativo
 
-1° gen 2006 con DG del 1° nov. 2005, ad eccezione dell'art. 23. L'art. 23 entra
-in vigore il 1° nov. 2005
-1.1.2009
+10
 
-7
+Decisione
+24.10.2012
+
+Entrata in vigore
+01.08.2014
+
+Cambiamento
+prima versione
+
+Rimando AGS
+-
