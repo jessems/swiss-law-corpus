@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.29"
 title: "Convention collective de travail pour les métiers de la serrurerie et constructions métalliques dans le canton de Genève"
 lang: "fr"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/177337/fr"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/177338/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31592"
 format: "pdf"
 ---
@@ -247,7 +247,7 @@ Art.
 
 Salaires
 
-3.01(1)
+3.01(3)
 Le salaire est payé à l’heure. Il est fixé, au plus tard, après un mois d’essai. Si un accord n’intervient pas, les salaires minimaux indiqués ci-après sont obligatoirement applicables.
 Les salaires minimaux sont fixés comme suit :
 
@@ -268,13 +268,13 @@ l’apprentissage
 après
 l’apprentissage
 
-28,85 F
+29,25 F
 
 Aide-monteur
 
 24,68 F
 
-Les salaires réels sont augmentés de 57 F par mois (pour un travail à temps complet) ou de 0,33 F de l’heure.
+Les salaires réels sont augmentés de 70 F par mois (pour un travail à temps complet) ou de 0,40 F de l’heure.
 Si pour une raison valable un monteur ne pouvait exécuter un travail suffisant, le salaire serait établi par la Commission paritaire en accord avec l’employeur et le travailleur prévue à
 l’article 6.01.
 Le travail à la tâche est interdit. Des dérogations à ce principe peuvent être admises par la Commission paritaire.
@@ -1422,7 +1422,7 @@ Apprentis
 Les apprentis sont soumis à la présente CCT, à l’exception des dispositions suivantes :
 1.
 
-2.(1)
+2.(3)
 
 Texte de la CCT
 Art. 2.05
@@ -1459,36 +1459,36 @@ Retraite anticipée
 
 Rémunération des apprentis
 
-Les salaires d’apprentissage sont augmentés de 2,55% soit :
+Les apprentis sont rémunérés de la manière suivante :
 Apprentis constructeurs métalliques CFC, storistes
 1 re année
 
-800 F / mois
+840 F / mois
 
 2 e année
 
-1 080 F / mois
+1 150 F / mois
 
 3 e année
 
-1 440 F / mois
+1 500 F / mois
 
 4 e année
 
-1 740 F / mois
+1 850 F / mois
 
 Apprentis dessinateurs constructeurs sur métal CFC
 1 re année
 
-650 F / mois
+840 F / mois
 
 2 e année
 
-915 F / mois
+1 150 F / mois
 
 3 e année
 
-1 465 F / mois
+1 500 F / mois
 
 4 e année
 
@@ -1527,12 +1527,15 @@ vigueur
 
 18.05.2011
 24.04.2013
+18.06.2014
 
 01.08.2011
 01.07.2013
+01.08.2014
 
 a. ad 2.04, 4.01d, 4.02 : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de
 fête légale et les jours fériés du 10.05.1844)
 Modifications :
 1. n.t. : 3.01, annexe I/2.
 2. n.t. : 4.06/c; a. : 4.06/b
+3. n.t. : 3.01, annexe I/2.
