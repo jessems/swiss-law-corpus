@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "401.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/236/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/238/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/45"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 401.100
 
 Schulgesetz
-Vom 17. März 1981 (Stand 1. Januar 2014)
+Vom 17. März 1981 (Stand 1. August 2014)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf die §§ 28–35 und 38bis der Kantonsverfassung,
@@ -27,12 +27,13 @@ beschliesst:
 1. Allgemeine Bestimmungen
 § 1
 Geltungsbereich
-1
 Das Schulgesetz regelt das Bildungswesen in den öffentlichen Schulen sowie die
 Aufsicht über die Privatschulen und die private Schulung, soweit schulpflichtige
 Kinder unterrichtet werden. *
 2
 …*
+1
+
 § 1a * Funktions-, Berufs- und Personenbezeichnungen
 1
 Die in diesem Gesetz verwendeten Funktions-, Berufs- und Personenbezeichnungen beziehen sich auf beide Geschlechter.
@@ -150,18 +151,18 @@ Vorzeitige Inkraftsetzung auf den 1. Dezember 2003 mit RRB vom 15. Oktober 2003
 2.2.1. Gemeinsame Bestimmungen
 § 10
 Aufgaben
-1
 Die Volksschule vermittelt allen Schülerinnen und Schülern eine Grundausbildung. *
 2
 Sie legt die Basis für ein von gegenseitiger Achtung geprägtes Zusammenleben.
 Sie fördert die geistigen, emotionalen, körperlichen und sozialen Fähigkeiten und
 Begabungen jedes einzelnen Kinds, unabhängig von seinem sozialen, kulturellen
 und religiösen Hintergrund. *
+1
+
 § 11
 Gliederung
 1
-Die Volksschule gliedert sich in die Primarschule von 5 Jahren und die Oberstufe
-von 4 Jahren. *
+Die Volksschule gliedert sich in den Kindergarten von zwei Jahren, die Primarschule von sechs Jahren und die Oberstufe von drei Jahren. *
 § 12
 Unterricht
 1
@@ -201,19 +202,14 @@ Der Regierungsrat regelt die Einzelheiten zu allen schulischen Laufbahnentscheid
 § 14
 Schülerzahl der Abteilungen
 1
-Die Schülerzahl der Abteilungen soll dem Lehrer die besondere Förderung des
-einzelnen Kindes ermöglichen. Sie wird vom Regierungsrat nach Anhören des Erziehungsrates festgelegt, darf jedoch auf die Dauer an der Primarschule 28, an der
-Oberstufe 25 beziehungsweise an Realschulen von Oberstufenzentren 22 Schüler
-nicht übersteigen. *
+Die Schülerzahl der Abteilungen soll den Lehrpersonen die Förderung des einzelnen Kinds ermöglichen. Sie wird vom Regierungsrat festgelegt, darf jedoch auf die
+Dauer am Kindergarten, an der Primarschule, an der Bezirks- und Sekundarschule je
+25 sowie an der Realschule 22 Schülerinnen und Schüler nicht übersteigen. *
 2
-Für Abteilungen mit mehreren Schülern, die besondere Betreuung erfordern, und
-für mehr als zweiklassige Abteilungen kann das Erziehungsdepartement 1) kleinere
-Schülerzahlen bewilligen.
+Der Regierungsrat kann im Hinblick auf einen pädagogisch sinnvollen und wirtschaftlich effizienten Ressourceneinsatz an den Schulen die minimale Schülerzahl
+der Abteilung regeln. *
 3
-Das Departement Bildung, Kultur und Sport verteilt die Ressourcen für die Einschulungsklassen, Kleinklassen, Werkjahre, Berufswahljahre sowie Integrationsund Berufsfindungsklassen der Volksschule aufgrund der durch den Regierungsrat
-definierten Zuteilungskriterien. Diese umfassen insbesondere die pädagogischen
-Kriterien, die regionale Verteilung der schulischen Angebote und die finanziellen
-Ressourcen. *
+…*
 § 14a * Ressourcenzuteilung
 1
 Die Ressourcenzuteilung erfolgt im Rahmen der vom Grossen Rat im Budget für
@@ -223,22 +219,16 @@ Sie bemisst sich nach den Stundentafeln und den pädagogischen Bedürfnissen der
 jeweiligen Schulstufen und Schultypen, der besonderen Belastungssituation von
 Lehrpersonen und Schulleitungen sowie den sozioökonomischen Strukturen der
 Schulträger.
-
-1)
-
-Heute: Departement Bildung, Kultur und Sport
-
-5
-
-401.100
 3
-
 Der Regierungsrat regelt die Kriterien für die Zuteilung und Verwendung der Ressourcen durch Verordnung. Er legt die Voraussetzungen für den Einsatz von Assistenzen sowie für den Anspruch der Gemeinden mit erheblicher sozialer Belastung
 auf Zusatzlektionen fest.
 4
 Das zuständige Departement kann die Schulträger zur Bildung regionaler Angebote verpflichten, wenn dies für eine pädagogisch sinnvolle und wirtschaftlich effiziente Schulorganisation angezeigt ist, namentlich für Abteilungen mit kritischer Schülerzahlgrösse.
+
+5
+
+401.100
 § 15 * Besondere schulische Bedürfnisse
-1
 Für Kinder, die den Anforderungen einer 1. Primarklasse voraussichtlich noch
 nicht zu genügen vermögen und für die ein Unterricht gemäss Absatz 2 oder eine
 Sonderschulung nicht angezeigt ist, sind Einschulungsklassen zu bilden. *
@@ -262,6 +252,18 @@ tragfähigen Regel-, Einschulungs- oder Kleinklassen gefördert werden. *
 6
 Der Regierungsrat regelt die Einzelheiten, insbesondere die Ressourcenzuteilung
 und die Modalitäten der Unterstützung durch Verordnung. *
+1
+
+§ 15a * Spezialklassen
+1
+Der Regierungsrat kann Gemeinden oder Gemeindeverbänden die Führung von
+regionalen Spezialklassen für Kinder und Jugendliche mit disziplinarischen oder
+sozialen Auffälligkeiten gestatten.
+2
+Die Zuteilung in eine Spezialklasse ist eine vorübergehende Massnahme für Schülerinnen und Schüler, welche die Regelklasse kurzfristig nicht zu tragen vermag.
+3
+Der Regierungsrat regelt die Aufnahme, Schulung und Wiedereingliederung von
+Schülerinnen und Schülern in regionalen Spezialklassen durch Verordnung.
 § 16
 Lehrmittel
 1
@@ -275,7 +277,6 @@ Besondere Einrichtungen *
 1
 Über den lehrplanmässigen Unterricht hinaus können die Gemeinden besondere
 Einrichtungen für den Instrumental- und Gesangsunterricht sowie für schulunterstützende Angebote wie namentlich die Aufgabenhilfe führen. *
-
 6
 
 401.100
@@ -285,6 +286,7 @@ Einrichtungen für den Instrumental- und Gesangsunterricht sowie für schulunter
 
 § 18a * Klassenlehrer
 Die Schulpflege bestimmt für jede Abteilung einen hauptverantwortlichen Klassenlehrer.
+
 1
 
 2.2.1bis. Kindergarten *
@@ -323,22 +325,31 @@ Bildungsziel
 1
 Die Oberstufe baut auf der Primarschule auf. Sie vermittelt eine allgemeine Bildung und vertieft und ergänzt damit die Grundlagen für Urteilsfähigkeit sowie für
 selbstständiges Denken und Handeln. Sie schafft bei allen Schülern die Voraussetzungen zur Aus- und Weiterbildung.
-§ 22 * Organisation
-Die Oberstufe wird in Oberstufenzentren zusammengefasst.
-2
-Ein Oberstufenzentrum umfasst mindestens 8 Abteilungen. Der Regierungsrat
-kann Ausnahmen beschliessen.
-3
-Die einzelnen Schulanlagen umfassen mindestens 4 Oberstufenabteilungen. *
-4
-Die Abteilungen der Oberstufe werden einklassig geführt. Das Departement Bildung, Kultur und Sport kann Ausnahmen beschliessen.
+§ 21a * Schulführung
+Die Abteilungen an der Oberstufe werden einklassig geführt. Das zuständige Departement kann Ausnahmen bewilligen.
 1
 
+§ 22 * Organisation der Sekundar- und Realschulen *
+1
+Die Real- und Sekundarschulen werden in Oberstufenzentren zusammengefasst. *
+2
+Ein Oberstufenzentrum umfasst mindestens sechs Real- und Sekundarschulabteilungen. Der Regierungsrat kann befristete Ausnahmen beschliessen. *
+3
+Die einzelnen Schulanlagen umfassen mindestens drei Oberstufenabteilungen. *
+4
+…*
+§ 22a * Organisation der Bezirksschulen
+1
+Bezirksschulen müssen mindestens sechs Abteilungen umfassen.
+2
+Die einzelnen Schulanlagen müssen mindestens sechs Abteilungen umfassen.
+3
+Bezirksschulen können an Oberstufenzentren geführt werden.
 § 23
 Gliederung; Zusammenarbeit
 1
-Die Oberstufe umfasst die vierjährigen Typen Realschule, Sekundarschule und
-Bezirksschule sowie im vierten Jahr die zusätzlichen Angebote Berufswahljahr,
+Die Oberstufe umfasst die dreijährigen Typen Realschule, Sekundarschule und
+Bezirksschule sowie im dritten Jahr die zusätzlichen Angebote Berufswahljahr,
 Werkjahr sowie Integrations- und Berufsfindungsklasse Volksschule. Der Grosse
 Rat ist befugt, das zusätzliche Angebot zu erweitern. *
 2
@@ -351,29 +362,28 @@ Eintritt, Übertritt
 1
 Die Schüler besuchen den Schultyp, dessen Anforderungen sie erfüllen; für einen
 späteren Übertritt sind die Voraussetzungen zu schaffen.
+
+8
+
+401.100
 § 25
 Realschule
-1
 Die Realschule vermittelt eine breite Grundausbildung und schafft durch ein differenziertes Unterrichtsangebot die Voraussetzungen für eine berufliche Ausbildung.
 2
-Für Schüler mit lückenhaften Vorkenntnissen oder einseitiger Begabung bietet sie
-zusätzlichen Unterricht an.
+…*
 3
 …*
+1
+
 § 26
 Sekundarschule
 1
 Die Sekundarschule vermittelt eine erweiterte Grundausbildung und schafft die
 Voraussetzungen für eine berufliche Ausbildung.
-8
-
-401.100
 2
-3
-
-Für Schüler mit einseitiger Begabung bietet sie zusätzlichen Unterricht an.
 …*
-
+3
+…*
 § 27
 Bezirksschule
 1
@@ -400,7 +410,12 @@ besonderen Bedürfnisse fremdsprachiger Jugendlicher ausgerichtetes Unterrichtsa
 1
 Sonderschulung ist die Förderung und Bildung von Kindern und Jugendlichen mit
 Behinderungen in Sonderkindergärten und Sonderschulen.
+
+9
+
+401.100
 2
+
 Die Sonderschulung umfasst Unterricht, Erziehung, Betreuung, therapeutische
 Massnahmen, Verpflegung, notwendige Transporte sowie Unterkunft bei Schulung
 in einer stationären Einrichtung.
@@ -415,12 +430,8 @@ anstelle des Sonderschulunterrichts Sonderwerkunterricht anbieten.
 Der Regierungsrat legt die Bildungsziele, Unterrichtsinhalte und Voraussetzungen
 der Sonderschulung fest und regelt den Schulbetrieb.
 
-9
-
-401.100
 2.3. Besondere Förder- und Stützmassnahmen *
 § 29 * Arten
-1
 Bei Kleinkindern mit Entwicklungsauffälligkeiten können zur Vorbereitung auf
 den Kindergarten und die Schule pädagogisch-therapeutische Massnahmen durchgeführt werden. Dazu gehört insbesondere die heilpädagogische Früherziehung.
 2
@@ -433,6 +444,8 @@ Regel-, Einschulungs- oder Kleinklassen gefördert werden, stehen Beratungs- und
 Unterstützungsangebote zur Verfügung.
 4
 Der Regierungsrat regelt die Einzelheiten.
+1
+
 § 29a * Angebot und Durchführung
 1
 Die Gemeinden bieten den Sprachheilunterricht an. Der Regierungsrat legt den
@@ -447,6 +460,9 @@ und die Zuweisung durch die Schulpflege voraus.
 Bildungsziel
 1
 Die Mittelschulen führen zur Hochschulreife oder schliessen mit einem eidgenössischen, beziehungsweise kantonalen Fähigkeitsausweis ab.
+10
+
+401.100
 § 31
 Zweiter Bildungsweg
 1
@@ -458,15 +474,10 @@ Die Mittelschulen und die Sonderkurse stehen allen Schülern offen, die sich üb
 die nötige Vorbildung ausweisen und den Anforderungen genügen.
 § 33
 Organisation
+1
 Der Grosse Rat beschliesst über Errichtung und Standort der Mittelschulen; er
 berücksichtigt dabei die Interessen der Regionen.
-1
-
-10
-
-401.100
 2
-
 Er regelt durch Dekret Inhalt und Dauer der Ausbildung sowie die Leitung und den
 Betrieb der Schulen.
 
@@ -493,6 +504,10 @@ Behörden stehen in Kontakt mit ihnen und informieren sie über das Schulgescheh
 3
 Den Eltern steht das Recht zu, eine Elternversammlung zu bilden; ihre Vertreter
 sind von der Schulleitung und den Schulbehörden anzuhören.
+
+11
+
+401.100
 § 36a * Mitwirkungspflichten der Eltern
 1
 Die Eltern beziehungsweise Pflegeeltern müssen die Lehrpersonen oder die Schulleitung über Verhaltensänderungen ihres Kinds oder über Ereignisse, die sich in
@@ -505,9 +520,6 @@ Schulleitung oder einer Lehrperson angeordneten Elternveranstaltungen oder Gespr
 Strafe vorgeladen werden. Folgen die Eltern beziehungsweise Pflegeeltern der Vorladung nicht, spricht die Schulpflege eine Busse aus. Im Wiederholungsfall erstattet
 die Schulpflege von Amtes wegen Strafanzeige bei der Staatsanwaltschaft für die
 Bezirke. Die Eltern beziehungsweise Pflegeeltern sind mit einer Busse von mindestens Fr. 600.– bis höchstens Fr. 1'000.– zu bestrafen. *
-11
-
-401.100
 § 37 * Schulversäumnisse
 1
 Die Eltern beziehungsweise Pflegeeltern sind verantwortlich, dass ihr schulpflichtiges Kind die Schule regelmässig besucht.
@@ -533,11 +545,19 @@ Dadurch wird der Strafbefehl aufgehoben.
 3
 Die Einsprache erhebende Person ist zu einer Verhandlung vor die Schulpflege
 oder ein von ihr bestimmtes Mitglied vorzuladen. Die Schulpflege fällt einen begründeten Entscheid.
+1)
+
+12
+
+SR 210
+
+401.100
 4
+
 Gegen den Strafentscheid kann innert 20 Tagen nach Eröffnung bei der Bezirksgerichtspräsidentin beziehungsweise beim Bezirksgerichtspräsidenten als Einzelrichterin beziehungsweise als Einzelrichter schriftlich Beschwerde zum endgültigen Entscheid erhoben werden.
 5
 Im Übrigen gelten die Vorschriften des Schweizerischen Strafgesetzbuchs vom
-21. Dezember 1937 2). *
+21. Dezember 1937 1). *
 § 38
 Unterrichtsbesuch; Dispensation; Urlaub *
 1
@@ -550,19 +570,8 @@ von einzelnen Lektionen dispensiert werden;
 b) * vom Unterricht für kurze Zeit beurlaubt werden.
 3
 Der Regierungsrat regelt die Einzelheiten in einer Verordnung. *
-1)
-2)
-
-12
-
-SR 210
-SR 311.0
-
-401.100
 4
-
 …*
-
 § 38a * Disziplinarmassnahmen:
 1. Grundsatz
 1
@@ -586,6 +595,13 @@ Ist die Betreuung durch die Eltern beziehungsweise Pflegeeltern im Falle eines
 Ausschlusses gemäss Absatz 1 lit. d und e während der Unterrichtszeit nicht gewährleistet, muss sie von der Schule organisiert werden. Allfällige Betreuungskosten sind von den Eltern zu tragen. Die Wohnortsgemeinde erlässt eine Kostenverfügung. Dagegen kann innert 30 Tagen von der Zustellung an Beschwerde beim Departement Bildung, Kultur und Sport geführt werden. *
 1
 
+1)
+
+SR 311.0
+
+13
+
+401.100
 § 38c * 3. Anordnung durch Schulpflegen
 1
 Die Schulpflegen können folgende Disziplinarmassnahmen anordnen:
@@ -607,20 +623,16 @@ Schulwochen pro Schuljahr;
 g)
 Wegweisung von der Schule nach Vollendung der Schulpflicht.
 § 38d * 4. Anordnung durch das Departement Bildung, Kultur und Sport
-1
 Das Departement Bildung, Kultur und Sport kann auf Antrag der Schulpflege einen befristeten vollständigen oder teilweisen Schulausschluss bis höchstens zwölf
 Schulwochen pro Schuljahr verfügen.
-
-13
-
-401.100
 2
-
 Das Departement Bildung, Kultur und Sport kann auf Antrag der Schulpflege in
 Abstimmung mit der Kindes- und Erwachsenenschutzbehörde beziehungsweise der
 Jugendanwaltschaft eine Schülerin oder einen Schüler für die Dauer eines Verfahrens um Einweisung in ein Erziehungsheim vom Unterrichtsbesuch ausschliessen,
 wenn der ordentliche Schulbetrieb auf andere Weise nicht gewährleistet werden
 kann. *
+1
+
 § 38e * 5. Beschäftigung während des Schulausschlusses; Finanzierung
 1
 Bei einem Schulausschluss gemäss den §§ 38c lit. f und 38d sind die Eltern beziehungsweise Pflegeeltern mit Hilfe der Schulleitung und allenfalls unter Beizug der
@@ -633,11 +645,14 @@ Die Kosten für eine angemessene Beschäftigung tragen die Eltern. Im Falle von
 Schülerinnen und Schülern, die in Einrichtungen der Sonderschulung geschult und
 betreut werden, richtet sich die Finanzierung und Kostenverteilung nach den kantonalen Bestimmungen zur Sonderschulung.
 3
-Die Schulleitung plant rechtzeitig die Wiedereingliederung. Die Wohnortsgemeinde kann die Eltern zur Gewährleistung des schulischen Wiedereinstiegs des
-Kinds verpflichten, an die entstandenen Kosten einen Beitrag von höchstens
+Die Schulleitung plant rechtzeitig die Wiedereingliederung. Die Wohnortsgemeinde kann die Eltern zur Gewährleistung des schulischen Wiedereinstiegs
+des Kinds verpflichten, an die entstandenen Kosten einen Beitrag von höchstens
 Fr. 1'000.– pro Monat zu leisten. Die Wohnortsgemeinde erlässt eine Kostenverfügung. Dagegen kann innert 30 Tagen von der Zustellung an Beschwerde beim Departement Bildung, Kultur und Sport geführt werden. *
 4
 Der Regierungsrat regelt die Einzelheiten zum Schulausschluss.
+14
+
+401.100
 § 38f * 6. Rechtsmittel
 1
 Disziplinarmassnahmen, die von Lehrpersonen an der Volksschule angeordnet
@@ -655,10 +670,6 @@ die Wegweisung von der Schule nach Vollendung der Schulpflicht;
 c)
 der Schulausschluss für die Dauer eines Verfahrens um Einweisung in ein
 Erziehungsheim.
-
-14
-
-401.100
 § 39
 Schülermitsprache
 1
@@ -701,11 +712,16 @@ Lehrerkonferenzen
 …*
 2
 Die Lehrpersonen einer Schule bilden die Lehrerkonferenz. *
+
+15
+
+401.100
 3
+
 Als Vertreter der Lehrerschaft nehmen die Rektoren an den Sitzungen der Schulpflege, beziehungsweise der Aufsichtskommission mit beratender Stimme teil.
+
 § 48
 Kantonalkonferenz
-1
 Die Lehrer aller öffentlichen Schulen des Kantons oder ihre Delegierten bilden die
 Kantonalkonferenz. Sie organisiert und konstituiert sich selbst; ihre Statuten bedürfen der Genehmigung durch das Erziehungsdepartement 1).
 2
@@ -714,14 +730,8 @@ und begutachtet Schulangelegenheiten zuhanden des Erziehungsrates und des Erzieh
 Erziehungsdepartement 1).
 3
 Sie hat das Vorschlagsrecht für die Wahl von vier Mitgliedern des Erziehungsrates.
+1
 
-1)
-
-Heute: Departement Bildung, Kultur und Sport
-
-15
-
-401.100
 § 49 *
 
 …
@@ -745,8 +755,18 @@ d)
 sonst offensichtlich unfähig sind, genügenden Unterricht zu erteilen.
 2
 Das zuständige Departement erlässt eine beschwerdefähige Verfügung, wenn eine
-Weitermeldung gemäss Art. 12bis der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993 1) notwendig erscheint.
+Weitermeldung gemäss Art. 12bis der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993 2) notwendig erscheint.
 § 50b * …
+
+1)
+2)
+
+16
+
+Heute: Departement Bildung, Kultur und Sport
+SAR 400.700
+
+401.100
 § 51
 Aufsicht und Beratung *
 1
@@ -760,18 +780,7 @@ durch das die physische, psychische oder sexuelle Integrität einer anderen Pers
 erheblich beeinträchtigt wurde oder werden sollte, und ist das entsprechende Verfahren abgeschlossen, informiert die frühere Schulleitung nach einem Schulübertritt
 oder Schulwechsel der Schülerin oder des Schülers die nachfolgende Schulleitung
 über die wesentlichen Umstände der Tat.
-
-1
-
-1)
-
-16
-
-SAR 400.700
-
-401.100
 2
-
 In den übrigen Fällen, bei denen eine Schülerin oder ein Schüler ein Verbrechen
 oder Vergehen begangen hat, und das entsprechende Verfahren abgeschlossen ist,
 kann die frühere Schulleitung nach einem Schulübertritt oder Schulwechsel der
@@ -780,6 +789,7 @@ Umstände der Tat informieren, wenn dies im Interesse der Schülerin oder des Sc
 3
 Die Meldung an die nachfolgende Schulleitung gemäss Absatz 1beziehungsweise
 Absatz 2 ist ausgeschlossen, wenn die Tat mehr als drei Jahre zurückliegt.
+1
 
 4. Trägerschaft durch Gemeinde und Private
 4.1. Öffentliche Schulen
@@ -792,7 +802,12 @@ beziehungsweise das Schulgeld für Kinder mit Aufenthalt auf ihrem Gebiet zu üb
 2
 Die Errichtung neuer Schulen und Abteilungen bedarf der Zustimmung des zuständigen Departements; es kann nach Anhören von Gemeinderat und Schulpflege
 die Errichtung neuer und die Aufhebung bisheriger Abteilungen anordnen. *
+
+17
+
+401.100
 3
+
 Gemeinden und Gemeindeverbände, die einen Kindergarten, eine Einschulungsklasse, eine Kleinklasse, eine unterstützte Regelklasse, eine Schule der
 Oberstufe oder eine Sonderschule führen, sind im Rahmen der zulässigen Schülerzahlen der Abteilungen verpflichtet, Kinder aus anderen Gemeinden, in denen keine
 solchen Schulen bestehen, unter den gleichen Voraussetzungen aufzunehmen wie
@@ -804,13 +819,9 @@ Einzelfall, die durch den Schulbesuch entstehen. *
 5
 Schulen der Primarschulstufe können durch Beschluss des Grossen Rates aufgehoben werden, wenn die Schülerzahl dauernd weniger als zwölf beträgt. *
 
-17
-
-401.100
 4.1.2. Gemeinde
 § 53
 Schulbauten, Schuleinrichtungen
-1
 Die Gemeinden beschaffen und unterhalten die für die Volksschule erforderlichen
 Schullokale, Turn- und Spielplätze. *
 2
@@ -828,6 +839,8 @@ c)
 durch Übernahme notwendiger Transportkosten.
 5
 Die Gemeinden stellen die Schulanlagen und -einrichtungen der Erwachsenenbildung zur Verfügung, sofern diese auf gemeinnütziger Grundlage erfolgt.
+1
+
 § 54 *
 
 …
@@ -838,9 +851,11 @@ Kreisschulen durch Beitritt zu einem Kreisschulverband oder durch Abschluss von
 Verträgen.
 1
 
+18
+
+401.100
 4.1.3. Kreisschulen *
 § 56 * Zweck und Organisation
-1
 Zur Errichtung und Führung einer Kreisschule können zwei oder mehrere Gemeinden einen Verband bilden oder einen Vertrag abschliessen.
 2
 Der Kreisschulverband übernimmt für seine Schulen die Rechte und Pflichten der
@@ -848,26 +863,21 @@ beteiligten Gemeinden.
 3
 Für die Errichtung und die Organisation des Kreisschulverbandes gelten sinngemäss die einschlägigen Bestimmungen des Gesetzes über die Einwohnergemeinden
 (Gemeindegesetz) vom 19. Dezember 1978 1). Die Kreisschulpflege tritt an die Stelle des Vorstandes oder sie bildet ein zusätzliches Organ.
-§ 56a * …
-
-1)
-
-18
-
-SAR 171.100
-
-401.100
-§ 57 * Oberstufenzentren
 1
+
+§ 56a * …
+§ 57 * Oberstufenzentren und Bezirksschulen *
 Die Gemeinden einer Region arbeiten zusammen, wenn die organisatorischen
 Rahmenbedingungen dieses Gesetzes einer Gemeinde die eigenständige Errichtung
-und Führung eines Oberstufenzentrums nicht zulassen.
+und Führung eines Oberstufenzentrums und einer Bezirksschule nicht zulassen oder
+wenn eine Zusammenarbeit im Hinblick auf einen lehrplangerechten und wirtschaftlichen Schulbetrieb als erforderlich erscheint. *
 2
 Die Gemeinden, Regionalplanungsverbände und Schulräte der Bezirke planen
-gemeinsam unter Mithilfe des Kantons die Bildung von Schulkreisen für die Oberstufenzentren.
+gemeinsam unter Mithilfe des Kantons die Bildung von Schulkreisen für Oberstufenzentren und Bezirksschulen. *
 3
-Kommt es dabei zu keiner Einigung, legt der Regierungsrat die Schulkreise und
-Standorte fest.
+Kommt es dabei zu keiner Einigung, legt der Regierungsrat die Schulkreise, die
+Standorte und die Art der Zusammenarbeit, namentlich die Zusammenlegung von
+Abteilungen, welche die Mindestschülerzahl unterschreiten, fest. *
 4
 Die betroffenen Gemeinden regeln die Form der Zusammenarbeit unabhängig von
 der Anzahl Abteilungen in einer Gemeinde selbständig. Dabei kann ein Verband
@@ -879,11 +889,19 @@ der Zusammenarbeit bewilligen. *
 Wenn sich die betroffenen Gemeinden nicht über die Form der Zusammenarbeit
 einigen können, kann der Grosse Rat die Bildung eines Verbands und der Regierungsrat den Abschluss eines Vertrags anordnen. Die betroffenen Gemeinden sind
 vorher anzuhören. *
+1
+
 § 57a * Angebote für besondere schulische Bedürfnisse
 1
-Für die Koordination zwischen den Gemeinden im Bereich von besonderen schulischen Bedürfnissen im Sinne von § 15 dieses Gesetzes und von Sonderschulen gilt
-sinngemäss § 57.
+Für die Koordination zwischen den Gemeinden im Bereich von besonderen schulischen Bedürfnissen gemäss § 15, bei der Führung von Spezialklassen gemäss § 15a
+und von Sonderschulen gilt sinngemäss § 57. *
+1)
 
+SAR 171.100
+
+19
+
+401.100
 4.2. Privatschulen und private Schulung *
 § 58 * Bewilligung; Nachweis des genügenden Unterrichts
 1
@@ -896,26 +914,18 @@ einer Privatschule muss vertrauenswürdig sein und Gewähr dafür bieten, dass d
 Schülerinnen und Schüler nicht Einflüssen ausgesetzt werden, die denjenigen Zielen
 der öffentlichen Schulen zuwiderlaufen, die sich aus der Präambel dieses Gesetzes
 ergeben.
-
-1)
-
-SAR 428.500
-
-19
-
-401.100
 3
-
 Bei privater Schulung schulpflichtiger Kinder durch die Eltern, Pflegeeltern oder
 durch eine Drittperson ausserhalb einer Privatschule muss der genügende Unterricht
 nachgewiesen werden. Die Einzelheiten regelt der Regierungsrat.
 § 58a * Aufsicht
-1
 Privatschulen und private Schulung stehen unter staatlicher Aufsicht.
 2
 Bestehen begründete Zweifel, ob die Bewilligungsvoraussetzungen weiterhin erfüllt werden, kann die Bewilligungsbehörde Anordnungen zur Klärung und Behebung von Missständen treffen. Sind die Bewilligungsvoraussetzungen nicht mehr
 oder nicht mehr vollständig erfüllt, kann die Bewilligungsbehörde die notwendigen
 Massnahmen treffen und allenfalls die Bewilligung entziehen.
+1
+
 § 58b * Instrumentalunterricht, Therapien und Schuldienste *
 Schulpflichtige Kinder, die ihren Wohnsitz im Kanton Aargau haben und eine
 Privatschule besuchen oder privat geschult werden, haben zu den gleichen Bedingungen Zugang zum Instrumentalunterricht sowie zu den Therapien und Schuldiensten wie die Kinder an den öffentlichen Schulen. *
@@ -928,12 +938,20 @@ Lehrpersonen, die an Privatschulen im Kanton Aargau schulpflichtige Kinder unter
 Die vom Kanton Aargau angebotenen Weiterbildungskurse stehen den Lehrpersonen an Privatschulen im Kanton Aargau zu denselben Bedingungen zur Verfügung
 wie den Lehrpersonen an den öffentlichen Schulen. Davon ausgenommen sind Kurse, die dem Erwerb einer höheren Qualifikation dienen.
 
+1)
+
+20
+
+SAR 428.500
+
+401.100
 5. Schuldienste
 § 59
 Organisation
-1
 Der Grosse Rat ordnet die Schuldienste und regelt durch Dekret ihren Umfang und
 Betrieb, einschliesslich der Verpflichtungen der Eltern und der Schulträger.
+1
+
 § 60 * Jugendpsychiatrischer Dienst
 1
 Der Kanton sorgt für die Bereitstellung eines Jugendpsychiatrischen Dienstes.
@@ -943,12 +961,7 @@ Der Kanton sorgt für ein genügendes Angebot an Schulpsychologischen Diensten.
 2
 Er kann die Führung der Dienste mittels Leistungsvereinbarungen öffentlichen
 oder privaten Körperschaften übertragen.
-
-20
-
-401.100
 3
-
 Der Regierungsrat legt die Leistungsvereinbarungsperioden, das Kontrollverfahren
 und die Finanzierungsgrundsätze fest.
 § 61 * Berufs-, Studien- und Laufbahnberatung
@@ -976,8 +989,13 @@ Für jede öffentliche und private Schule ist ein Schularzt zu bestellen, der di
 Schulzahnpflege
 1
 Die Schulzahnpflege bezweckt die Erhaltung gesunder Zähne, wobei den vorbeugenden Massnahmen besondere Bedeutung zukommt.
+21
+
+401.100
 2
+
 Die Schulgemeinden sind verpflichtet, die Schulzahnpflege durchzuführen.
+
 § 64
 Lehrmittel
 1
@@ -987,12 +1005,8 @@ Jede Standortgemeinde unterhält für ihre Schule eine Mediothek.
 
 1
 
-21
-
-401.100
 6. Schullasten
 § 66 * Personalaufwand
-1
 Die Beteiligung der Gemeinden und Gemeindeverbände am Personalaufwand der
 Volksschulen bemisst sich nach den von ihnen beanspruchten Stellen und liegt bei
 höchstens 35 % dieses Aufwands. *
@@ -1009,6 +1023,8 @@ Grosse Rat regelt durch Dekret die Einzelheiten.
 5
 Der Kanton zahlt die Löhne der Lehrpersonen und Mitglieder der Schulleitungen
 an den von den Gemeinden und Gemeindeverbänden geführten Volksschulen aus. *
+1
+
 § 67 *
 
 …
@@ -1020,7 +1036,15 @@ Der Kanton kann Gemeinden und Kirchgemeinden Beiträge gewähren an den Aufund A
 ausserschulische Jugendarbeit.
 2
 Die Beitragshöhe beträgt bis 40 % der subventionsberechtigten Ausgaben.
+1)
+
+22
+
+AGS 2004 S. 352; aufgehoben (AGS 2004 S. 354)
+
+401.100
 3
+
 Der Regierungsrat regelt insbesondere die subventionsberechtigten Ausgaben, die
 Förderkriterien und das Verfahren.
 § 68 *
@@ -1029,14 +1053,6 @@ Finanzierung der Sonderschulung und der besonderen Förder- und Stützmassnahmen
 1
 Die Finanzierung und Kostenverteilung der Sonderschulung und der besonderen
 Förder- und Stützmassnahmen regelt das Betreuungsgesetz.
-
-1)
-
-22
-
-AGS 2004 S. 352; aufgehoben (AGS 2004 S. 354)
-
-401.100
 § 68a * Tagesschulen
 1
 Für die zusätzlichen Kosten von Tagesschulen, wie Verpflegung und unterrichtsunabhängige Betreuung, können die Schulträger von den Inhabern der elterlichen
@@ -1066,18 +1082,19 @@ Ein Vertreter der Lehrerschaft nimmt an den Sitzungen mit beratender Stimme teil
 § 71 * Aufgaben
 Die Schulpflege ist verantwortlich für die Führung der Volksschule und beaufsichtigt die private Schulung. Sie trifft alle Entscheidungen, die mit einem ordentlichen
 Rechtsmittel angefochten werden können. *
+1
+
+23
+
+401.100
 2
+
 Die Schulleitung führt die Schule operativ und entlastet die Schulpflege. Sie nimmt
 die interne Qualitätssicherung und -entwicklung wahr und ist der Schulpflege unterstellt.
 3
 Der Regierungsrat regelt die Einzelheiten zur Schulleitung. Er kann für kleine
 Schulen von der Einsetzung einer Schulleitung absehen und die entsprechenden
 Kompetenzen bei der Schulpflege belassen.
-1
-
-23
-
-401.100
 § 72
 Kirchlicher Religionsunterricht
 1
@@ -1118,21 +1135,22 @@ Beschwerderecht
 Gegen Entscheide der Schulpflege kann innert 30 Tagen von der Zustellung an
 Beschwerde beim Schulrat des Bezirks geführt werden.Vorbehalten bleibt die Zuständigkeit der Bezirksgerichtspräsidentin beziehungsweise des Bezirksgerichtspräsidenten gemäss § 37a Abs. 4 sowie die für dieses Verfahren geltenden Fristen. *
 
+24
+
+401.100
 7.2. Schulrat des Bezirks
 § 76
 Zusammensetzung und Wahl
-1
 In jedem Bezirk wird durch Volkswahl ein Schulrat von 7 Mitgliedern bestellt. *
 2
 …*
 3
 Der Rat konstituiert sich selbst. *
-24
 
-401.100
+1
+
 § 77
 Aufgaben
-1
 Der Schulrat des Bezirks überwacht die Volksschule; er begutachtet die Errichtung
 neuer Schulen, nimmt Stellung zur Schulplanung und fördert die Zusammenarbeit
 der Gemeinden. *
@@ -1142,6 +1160,8 @@ Vollzug der Weisungen höherer Instanzen.
 3
 Er entscheidet über Beschwerden gegen Entscheide der Schulpflegen des Bezirks,
 wenn es sich nicht um solche des Strafverfahrens gemäss § 37a handelt. *
+1
+
 § 78 * Beschwerderecht
 1
 Gegen Entscheide des Schulrats des Bezirks kann innert 30 Tagen von der Zustellung an Beschwerde beim Regierungsrat geführt werden; vorbehalten bleibt § 38f
@@ -1150,9 +1170,10 @@ Abs. 2 dieses Gesetzes.
 7.3. Erziehungsrat
 § 79
 Zusammensetzung und Wahl
-1
 Der Erziehungsrat besteht aus 11 Mitgliedern; den Vorsitz führt der Vorsteher des
 Erziehungsdepartementes 1); die übrigen Mitglieder werden vom Grossen Rat gewählt, 4 Mitglieder auf Vorschlag der Kantonalkonferenz.
+1
+
 § 80
 Aufgaben
 1
@@ -1166,6 +1187,13 @@ die Prüfungen in den öffentlichen Schulen;
 b)
 die Schulorganisation, soweit sie nicht dem Regierungsrat oder dem Departement Bildung, Kultur und Sport überlassen ist, insbesondere die Zusammenarbeit zwischen den einzelnen Stufen und Typen;
 c) * das Lehrmittelwesen.
+1)
+
+Heute: Departement Bildung, Kultur und Sport
+
+25
+
+401.100
 § 81
 Genehmigung durch den Regierungsrat
 1
@@ -1173,15 +1201,9 @@ Soweit Beschlüsse und Erlasse des Erziehungsrates eine finanzielle Belastung de
 Kantons oder der Gemeinden zur Folge haben, bedürfen sie der Genehmigung durch
 den Regierungsrat.
 § 82 *
-1)
 
 …
 
-Heute: Departement Bildung, Kultur und Sport
-
-25
-
-401.100
 § 83 *
 
 …
@@ -1198,23 +1220,33 @@ Beschwerde beim Regierungsrat geführt werden.
 7.4. Erziehungsdepartement 1)
 § 86
 Aufgaben
-1
 Das Schul- und Bildungswesen des Kantons untersteht der Leitung des Erziehungsdepartementes 1). Es ist in allen Fragen zuständig, deren Behandlung nicht
 dem Regierungsrat, dem Erziehungsrat oder einer anderen Instanz durch Gesetz
 übertragen ist.
+1
+
 § 86a * Berichterstattung
 Der Regierungsrat erstattet dem Grossen Rat jährlich Bericht über die Anzahl besetzter Stellen des dem Gesetz über die Anstellung von Lehrpersonen (GAL) vom
 17. Dezember 2002 2) unterstellten Personals per Stichtag 1. November.
+
 1
 
 § 87 *
 
+1)
+2)
+
+26
+
 …
 
+Heute: Departement Bildung, Kultur und Sport
+SAR 411.200
+
+401.100
 7.5. Regierungsrat
 § 88
 Zuständigkeit
-1
 Der Regierungsrat übt die Schulaufsicht aus, soweit sie nicht vom Inspektorat
 wahrgenommen wird. *
 2
@@ -1222,19 +1254,11 @@ Der Regierungsrat kann einzelnen Gemeinden Ausnahmen von den Vorschriften
 über die Schulorganisation bewilligen, sofern es im eindeutigen Interesse der Schüler liegt.
 3
 Der Regierungsrat ist ermächtigt, mit anderen Kantonen Verträge über die Aufnahme von Schülern und die Bildung von Kreisschulen in den Grenzgebieten abzuschliessen.
-1)
-2)
+1
 
-26
-
-Heute: Departement Bildung, Kultur und Sport
-SAR 411.200
-
-401.100
 7.6. Grosser Rat
 § 89
 Zuständigkeit
-1
 …*
 2
 Der Grosse Rat kann Schulversuche anordnen und dafür den Rahmen festlegen. *
@@ -1246,23 +1270,19 @@ Er beschliesst über die Errichtung von Schulen, die vom Kanton gemeinsam mit
 anderen Trägern geführt werden. Er kann festlegen, dass von Studierenden dieser
 Schulen mit Wohnsitz im Kanton ein Kostenbeitrag erhoben wird, wenn der Kanton
 selbst für vergleichbare Ausbildungen persönliche Studiengelder vorsieht. Der Grosse Rat setzt den Rahmen fest. *
+1
 
 8. Schluss- und Übergangsbestimmungen
 § 90
 Aufhebung bisherigen Rechts
-1
 Durch dieses Gesetz werden alle ihm widersprechenden Vorschriften aufgehoben,
 insbesondere das Schulgesetz vom 20. November 1940 1) und das Gesetz über den
 Ausschluss der Jesuitenzöglinge von der Maturitäts- und Staatsprüfung vom
 18. Dezember 1845 2).
+1
+
 § 90a * …
 § 90b * …
-§ 90c * Einschulung
-1
-Der Gemeinderat entscheidet auf Antrag der Schulpflege über eine Staffelung der
-Verschiebung des Einschulungsstichtags gemäss § 4 Abs. 2. Die Verschiebung muss
-spätestens bis zum Schuljahresbeginn 2018/19 vollzogen sein.
-
 1)
 2)
 
@@ -1272,7 +1292,17 @@ AGS Bd. 1 S. 87
 27
 
 401.100
+§ 90c * Einschulung
+Der Gemeinderat entscheidet auf Antrag der Schulpflege über eine Staffelung der
+Verschiebung des Einschulungsstichtags gemäss § 4 Abs. 2. Die Verschiebung muss
+spätestens bis zum Schuljahresbeginn 2018/19 vollzogen sein.
+1
 
+§ 90d * Organisation der Bezirksschulen
+1
+Die zum Zeitpunkt des Inkrafttretens von § 22a bestehenden Bezirksschulen mit
+weniger als sechs Abteilungen dürfen längstens acht Jahre weitergeführt werden,
+müssen aber mindestens drei Abteilungen umfassen.
 § 91
 Inkrafttreten
 1
@@ -2135,6 +2165,14 @@ geändert
 01.08.2013
 01.08.2013
 01.08.2013
+01.08.2014
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2014
+01.08.2014
+01.08.2014
 01.08.2013
 01.08.2013
 01.08.2013
@@ -2152,19 +2190,11 @@ geändert
 01.08.2013
 01.08.2013
 01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
 
 § 1 Abs. 2
 § 2 Abs. 1, lit. a)
@@ -2178,10 +2208,14 @@ Titel 2.1.
 §9
 § 10 Abs. 1
 § 10 Abs. 2
+§ 11 Abs. 1
 § 12 Abs. 2
 § 13 Abs. 1
 § 13 Abs. 2
 § 13 Abs. 3
+§ 14 Abs. 1
+§ 14 Abs. 2
+§ 14 Abs. 3
 § 14a
 § 15 Abs. 1
 § 15 Abs. 2
@@ -2199,15 +2233,11 @@ Titel 2.2.1bis.
 § 20 Abs. 1
 § 20 Abs. 2
 § 20 Abs. 3
-§ 28 Abs. 3
-§ 29 Abs. 2
-§ 52 Abs. 1
-§ 52 Abs. 2
-§ 53 Abs. 1
-§ 54
-§ 56a
-§ 58b
-§ 58b Abs. 1
+§ 21a
+§ 22
+§ 22 Abs. 1
+§ 22 Abs. 2
+§ 22 Abs. 3
 
 aufgehoben
 aufgehoben
@@ -2221,10 +2251,14 @@ aufgehoben
 aufgehoben
 geändert
 eingefügt
+geändert
 aufgehoben
 geändert
 geändert
 eingefügt
+geändert
+geändert
+aufgehoben
 eingefügt
 geändert
 geändert
@@ -2242,14 +2276,10 @@ Titel geändert
 geändert
 geändert
 aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
+eingefügt
 Titel geändert
+geändert
+geändert
 geändert
 
 AGS Fundstelle
@@ -2343,13 +2373,52 @@ Beschluss
 08.11.2011
 08.11.2011
 08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
 06.12.2011
 06.12.2011
 08.05.2012
+20.11.2013
+02.07.2014
 
 32
 
 Inkrafttreten
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2013
+01.08.2013
 01.08.2013
 01.08.2013
 01.01.2013
@@ -2365,14 +2434,35 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.08.2014
 01.08.2013
 01.08.2013
 01.08.2013
 01.01.2013
 01.01.2013
 01.01.2014
+01.08.2014
+01.08.2014
 
 Element
+§ 22 Abs. 4
+§ 22a
+§ 23 Abs. 1
+§ 25 Abs. 2
+§ 26 Abs. 2
+§ 28 Abs. 3
+§ 29 Abs. 2
+§ 52 Abs. 1
+§ 52 Abs. 2
+§ 53 Abs. 1
+§ 54
+§ 56a
+§ 57
+§ 57 Abs. 1
+§ 57 Abs. 2
+§ 57 Abs. 3
+§ 58b
+§ 58b Abs. 1
 § 66 Abs. 1
 § 66 Abs. 5
 § 67a
@@ -2388,14 +2478,35 @@ Element
 § 90a
 § 90b
 § 90c
+§ 90d
 § 91 Abs. 2
 § 91 Abs. 3
 § 91 Abs. 4
 § 37 Abs. 3
 § 38d Abs. 2
 § 74 Abs. 1
+§ 15a
+§ 57a Abs. 1
 
 Änderung
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
 geändert
 geändert
 aufgehoben
@@ -2411,11 +2522,14 @@ geändert
 aufgehoben
 aufgehoben
 eingefügt
+eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
 geändert
 geändert
+geändert
+eingefügt
 geändert
 
 AGS Fundstelle
@@ -2437,9 +2551,30 @@ AGS 2012/7-4
 AGS 2012/7-4
 AGS 2012/7-4
 AGS 2012/7-4
+AGS 2012/7-4
+AGS 2012/7-4
+AGS 2012/7-4
+AGS 2012/7-4
+AGS 2012/7-4
+AGS 2012/7-4
+AGS 2012/7-4
+AGS 2012/7-4
+AGS 2012/7-4
+AGS 2012/7-4
+AGS 2012/7-4
+AGS 2012/7-4
+AGS 2012/7-4
+AGS 2012/7-4
+AGS 2012/7-4
+AGS 2012/7-4
+AGS 2012/7-4
+AGS 2012/7-4
+AGS 2012/7-4
 AGS 2012/6-3
 AGS 2012/6-3
 AGS 2013/7-1
+AGS 2014/3-6
+AGS 2014/4-12
 
 401.100
 
@@ -2476,6 +2611,7 @@ Titel 2.1.
 § 10 Abs. 1
 § 10 Abs. 2
 § 11 Abs. 1
+§ 11 Abs. 1
 § 12 Abs. 2
 § 13 Abs. 1
 § 13 Abs. 1
@@ -2483,6 +2619,9 @@ Titel 2.1.
 § 13 Abs. 3
 § 13a
 § 14 Abs. 1
+§ 14 Abs. 1
+§ 14 Abs. 2
+§ 14 Abs. 3
 § 14 Abs. 3
 § 14a
 § 15
@@ -2520,13 +2659,17 @@ Beschluss
 08.11.2011
 17.03.1998
 08.11.2011
+08.11.2011
 01.03.2005
 08.11.2011
 08.11.2011
 08.11.2011
 04.12.2007
 11.01.2000
+08.11.2011
+08.11.2011
 01.03.2005
+08.11.2011
 08.11.2011
 17.03.1998
 
@@ -2562,6 +2705,7 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.1998
+01.08.2014
 01.08.2013
 01.08.2005
 01.08.2013
@@ -2569,7 +2713,10 @@ Inkrafttreten
 01.08.2013
 01.08.2010
 01.01.2003
+01.08.2014
+01.08.2014
 01.08.2005
+01.08.2014
 01.08.2013
 01.10.2000
 
@@ -2605,6 +2752,7 @@ aufgehoben
 geändert
 eingefügt
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -2612,7 +2760,10 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
 eingefügt
+aufgehoben
 eingefügt
 totalrevidiert
 
@@ -2624,6 +2775,7 @@ totalrevidiert
 § 15 Abs. 5
 § 15 Abs. 5
 § 15 Abs. 6
+§ 15a
 § 16 Abs. 3
 § 17
 § 17 Abs. 1
@@ -2631,11 +2783,6 @@ totalrevidiert
 § 18a
 Titel 2.2.1bis.
 § 18b
-§ 18c
-§ 19 Abs. 1
-§ 20
-§ 20
-§ 20 Abs. 1
 
 08.11.2011
 02.05.2006
@@ -2645,6 +2792,7 @@ Titel 2.2.1bis.
 02.05.2006
 08.11.2011
 08.11.2011
+20.11.2013
 02.07.2002
 08.11.2011
 08.11.2011
@@ -2652,11 +2800,6 @@ Titel 2.2.1bis.
 11.01.2000
 08.11.2011
 08.11.2011
-08.11.2011
-08.11.2011
-01.03.2005
-08.11.2011
-08.11.2011
 
 01.08.2013
 01.01.2007
@@ -2666,16 +2809,12 @@ Titel 2.2.1bis.
 01.01.2007
 01.08.2013
 01.08.2013
+01.08.2014
 01.01.2003
 01.08.2013
 01.08.2013
 01.08.1998
 01.01.2003
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2005
 01.08.2013
 01.08.2013
 
@@ -2686,6 +2825,7 @@ geändert
 geändert
 eingefügt
 geändert
+eingefügt
 eingefügt
 eingefügt
 Titel geändert
@@ -2694,11 +2834,6 @@ aufgehoben
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-geändert
-totalrevidiert
-Titel geändert
-geändert
 
 AGS Fundstelle
 AGS 2009 S. 303
@@ -2733,13 +2868,17 @@ AGS 2012/7-4
 AGS 2012/7-4
 AGS 1998 S. 175
 AGS 2012/7-4
+AGS 2012/7-4
 AGS 2005 S. 254
 AGS 2012/7-4
 AGS 2012/7-4
 AGS 2012/7-4
 AGS 2010 S. 39
 AGS 2002 S. 329
+AGS 2012/7-4
+AGS 2012/7-4
 AGS 2005 S. 254
+AGS 2012/7-4
 AGS 2012/7-4
 AGS 1998 S. 175, 2000
 S. 111
@@ -2751,6 +2890,7 @@ AGS 2012/7-4
 AGS 2006 S. 131
 AGS 2012/7-4
 AGS 2012/7-4
+AGS 2014/3-6
 AGS 2002 S. 390
 AGS 2012/7-4
 AGS 2012/7-4
@@ -2758,24 +2898,34 @@ AGS 1998 S. 175
 AGS 2002 S. 329
 AGS 2012/7-4
 AGS 2012/7-4
-AGS 2012/7-4
-AGS 2012/7-4
-AGS 2005 S. 254
-AGS 2012/7-4
-AGS 2012/7-4
 
 33
 
 401.100
 Element
+§ 18c
+§ 19 Abs. 1
+§ 20
+§ 20
+§ 20 Abs. 1
 § 20 Abs. 2
 § 20 Abs. 3
+§ 21a
 § 22
+§ 22
+§ 22 Abs. 1
+§ 22 Abs. 2
 § 22 Abs. 3
+§ 22 Abs. 3
+§ 22 Abs. 4
+§ 22a
+§ 23 Abs. 1
 § 23 Abs. 1
 § 23 Abs. 2
 § 23 Abs. 3
+§ 25 Abs. 2
 § 25 Abs. 3
+§ 26 Abs. 2
 § 26 Abs. 3
 § 27 Abs. 3
 § 27a
@@ -2794,12 +2944,27 @@ Titel 2.5.
 Beschluss
 08.11.2011
 08.11.2011
-11.01.2000
 01.03.2005
+08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
+11.01.2000
+08.11.2011
+08.11.2011
+08.11.2011
+01.03.2005
+08.11.2011
+08.11.2011
+08.11.2011
 17.03.1998
+08.11.2011
 17.03.1998
 11.01.2000
+08.11.2011
 11.01.2000
+08.11.2011
 11.01.2000
 11.01.2000
 17.03.1998
@@ -2818,12 +2983,27 @@ Beschluss
 Inkrafttreten
 01.08.2013
 01.08.2013
-01.01.2003
 01.08.2005
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2014
+01.01.2003
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2005
+01.08.2014
+01.08.2014
+01.08.2014
 01.08.1998
+01.08.2014
 01.08.1998
 01.01.2003
+01.08.2014
 01.01.2003
+01.08.2014
 01.01.2003
 01.01.2003
 01.08.1998
@@ -2840,13 +3020,28 @@ Inkrafttreten
 01.01.2011
 
 Änderung
+eingefügt
+geändert
+totalrevidiert
+Titel geändert
+geändert
 geändert
 aufgehoben
+eingefügt
 totalrevidiert
+Titel geändert
 geändert
 geändert
 geändert
 geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -2913,13 +3108,6 @@ geändert
 § 44
 § 45
 § 46
-§ 47 Abs. 1
-§ 47 Abs. 2
-§ 49
-§ 50
-Titel 3.3.
-§ 50a
-§ 50a
 
 17.03.1998
 01.03.2005
@@ -2943,13 +3131,6 @@ Titel 3.3.
 17.12.2002
 17.12.2002
 17.12.2002
-17.12.2002
-17.12.2002
-17.12.2002
-17.12.2002
-17.12.2002
-04.12.2007
-16.03.2010
 
 01.08.1998
 01.08.2005
@@ -2973,13 +3154,6 @@ Titel 3.3.
 01.01.2005
 01.01.2005
 01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.08.2008
-01.01.2011
 
 Titel geändert
 geändert
@@ -3003,57 +3177,33 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-totalrevidiert
-Titel geändert
-
-§ 50b
-§ 51
-§ 51a
-
-04.12.2007
-17.12.2002
-16.03.2010
-
-01.08.2008
-01.01.2005
-01.01.2011
-
-aufgehoben
-Titel geändert
-eingefügt
-
-§ 52 Abs. 1
-§ 52 Abs. 2
-§ 52 Abs. 3
-
-08.11.2011
-08.11.2011
-17.03.1998
-
-01.08.2013
-01.08.2013
-01.08.1998
-
-geändert
-geändert
-geändert
 
 34
 
 AGS Fundstelle
 AGS 2012/7-4
 AGS 2012/7-4
-AGS 2002 S. 329
 AGS 2005 S. 254
+AGS 2012/7-4
+AGS 2012/7-4
+AGS 2012/7-4
+AGS 2012/7-4
+AGS 2012/7-4
+AGS 2002 S. 329
+AGS 2012/7-4
+AGS 2012/7-4
+AGS 2012/7-4
+AGS 2005 S. 254
+AGS 2012/7-4
+AGS 2012/7-4
+AGS 2012/7-4
 AGS 1998 S. 175
+AGS 2012/7-4
 AGS 1998 S. 175
 AGS 2002 S. 329
+AGS 2012/7-4
 AGS 2002 S. 329
+AGS 2012/7-4
 AGS 2002 S. 329
 AGS 2002 S. 329
 AGS 1998 S. 175
@@ -3098,24 +3248,63 @@ AGS 2004 S. 155
 AGS 2004 S. 155
 AGS 2004 S. 155
 AGS 2004 S. 155
-AGS 2004 S. 155
-AGS 2004 S. 155
-AGS 2004 S. 155
-AGS 2004 S. 155
-AGS 2004 S. 156
-AGS 2008 S. 92
-AGS 2010/5-3, AGS
-2010/5-4
-AGS 2008 S. 92
-AGS 2004 S. 156
-AGS 2010/5-3, AGS
-2010/5-4
-AGS 2012/7-4
-AGS 2012/7-4
-AGS 1998 S. 175
 
 401.100
 Element
+§ 47 Abs. 1
+§ 47 Abs. 2
+§ 49
+§ 50
+Titel 3.3.
+§ 50a
+§ 50a
+
+Beschluss
+17.12.2002
+17.12.2002
+17.12.2002
+17.12.2002
+17.12.2002
+04.12.2007
+16.03.2010
+
+Inkrafttreten
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.08.2008
+01.01.2011
+
+Änderung
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+totalrevidiert
+Titel geändert
+
+§ 50b
+§ 51
+§ 51a
+
+04.12.2007
+17.12.2002
+16.03.2010
+
+01.08.2008
+01.01.2005
+01.01.2011
+
+aufgehoben
+Titel geändert
+eingefügt
+
+§ 52 Abs. 1
+§ 52 Abs. 2
+§ 52 Abs. 3
 § 52 Abs. 4
 § 52 Abs. 5
 § 53 Abs. 1
@@ -3127,10 +3316,15 @@ Titel 4.1.3.
 § 56a
 § 56a
 § 57
+§ 57
+§ 57 Abs. 1
+§ 57 Abs. 2
+§ 57 Abs. 3
 § 57 Abs. 4
 § 57 Abs. 5
 § 57 Abs. 6
 § 57a
+§ 57a Abs. 1
 Titel 4.2.
 § 58
 § 58 Abs. 1
@@ -3163,21 +3357,10 @@ Titel 4.2.
 § 71 Abs. 1
 § 73
 § 73 Abs. 1
-§ 73 Abs. 1
-§ 73 Abs. 2
-§ 73 Abs. 2
-§ 73 Abs. 2bis
-§ 73 Abs. 2bis
-§ 73 Abs. 3
-§ 73 Abs. 3
-§ 73 Abs. 4
-§ 73 Abs. 4
-§ 73 Abs. 5
-§ 73a
-§ 74 Abs. 1
-§ 75 Abs. 1
 
-Beschluss
+08.11.2011
+08.11.2011
+17.03.1998
 17.03.1998
 17.03.1998
 08.11.2011
@@ -3189,10 +3372,15 @@ Beschluss
 22.06.2004
 08.11.2011
 11.01.2000
+08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
 01.03.2005
 01.03.2005
 01.03.2005
 11.01.2000
+02.07.2014
 01.03.2005
 01.03.2005
 02.05.2006
@@ -3225,21 +3413,10 @@ Beschluss
 08.11.2011
 01.03.2005
 02.05.2006
-08.11.2011
-01.03.2005
-08.11.2011
-01.03.2005
-08.11.2011
-02.05.2006
-08.11.2011
-02.05.2006
-08.11.2011
-01.03.2005
-17.12.2002
-08.05.2012
-16.03.2010
 
-Inkrafttreten
+01.08.2013
+01.08.2013
+01.08.1998
 01.08.1998
 01.08.1998
 01.08.2013
@@ -3251,10 +3428,15 @@ Inkrafttreten
 01.03.2005
 01.08.2013
 01.01.2003
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
 01.08.2005
 01.08.2005
 01.08.2005
 01.01.2003
+01.08.2014
 01.08.2005
 01.08.2005
 01.01.2007
@@ -3287,21 +3469,10 @@ Inkrafttreten
 01.08.2013
 01.08.2005
 01.01.2007
-01.08.2013
-01.08.2005
-01.08.2013
-01.08.2005
-01.08.2013
-01.01.2007
-01.08.2013
-01.01.2007
-01.08.2013
-01.08.2005
-01.01.2005
-01.01.2014
-01.01.2011
 
-Änderung
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -3313,10 +3484,15 @@ totalrevidiert
 totalrevidiert
 aufgehoben
 totalrevidiert
+Titel geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 geändert
 totalrevidiert
 geändert
@@ -3348,46 +3524,24 @@ totalrevidiert
 geändert
 geändert
 Titel geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-
-§ 76 Abs. 1
-§ 76 Abs. 2
-§ 76 Abs. 3
-§ 77 Abs. 1
-§ 77 Abs. 3
-
-01.03.2005
-07.03.2000
-01.03.2005
-08.11.2011
-18.03.2008
-
-01.08.2005
-01.07.2000
-01.08.2005
-01.08.2013
-01.01.2009
-
-geändert
-aufgehoben
-geändert
-geändert
 geändert
 
 AGS Fundstelle
+AGS 2004 S. 155
+AGS 2004 S. 155
+AGS 2004 S. 155
+AGS 2004 S. 155
+AGS 2004 S. 156
+AGS 2008 S. 92
+AGS 2010/5-3, AGS
+2010/5-4
+AGS 2008 S. 92
+AGS 2004 S. 156
+AGS 2010/5-3, AGS
+2010/5-4
+AGS 2012/7-4
+AGS 2012/7-4
+AGS 1998 S. 175
 AGS 1998 S. 175
 AGS 1998 S. 175
 AGS 2012/7-4
@@ -3399,10 +3553,15 @@ AGS 2002 S. 329
 AGS 2005 S. 66
 AGS 2012/7-4
 AGS 2002 S. 329
+AGS 2012/7-4
+AGS 2012/7-4
+AGS 2012/7-4
+AGS 2012/7-4
 AGS 2005 S. 254
 AGS 2005 S. 254
 AGS 2005 S. 254
 AGS 2002 S. 329
+AGS 2014/4-12
 AGS 2005 S. 254
 AGS 2005 S. 254
 AGS 2006 S. 132
@@ -3435,39 +3594,96 @@ AGS 2005 S. 254
 AGS 2012/7-4
 AGS 2005 S. 254
 AGS 2006 S. 133
-AGS 2012/7-4
-AGS 2005 S. 254
-AGS 2012/7-4
-AGS 2005 S. 254
-AGS 2012/7-4
-AGS 2006 S. 133
-AGS 2012/7-4
-AGS 2006 S. 133
-AGS 2012/7-4
-AGS 2005 S. 254
-AGS 2004 S. 157
-AGS 2013/7-1
-AGS 2010/5-3, AGS
-2010/5-4
-AGS 2005 S. 254
-AGS 2000 S. 89
-AGS 2005 S. 254
-AGS 2012/7-4
-AGS 2008 S. 416
 
 35
 
 401.100
 Element
-§ 77 Abs. 3
+§ 73 Abs. 1
+§ 73 Abs. 2
+§ 73 Abs. 2
+§ 73 Abs. 2bis
+§ 73 Abs. 2bis
+§ 73 Abs. 3
+§ 73 Abs. 3
+§ 73 Abs. 4
+§ 73 Abs. 4
+§ 73 Abs. 5
+§ 73a
+§ 74 Abs. 1
+§ 75 Abs. 1
 
 Beschluss
+08.11.2011
+01.03.2005
+08.11.2011
+01.03.2005
+08.11.2011
+02.05.2006
+08.11.2011
+02.05.2006
+08.11.2011
+01.03.2005
+17.12.2002
+08.05.2012
 16.03.2010
 
 Inkrafttreten
+01.08.2013
+01.08.2005
+01.08.2013
+01.08.2005
+01.08.2013
+01.01.2007
+01.08.2013
+01.01.2007
+01.08.2013
+01.08.2005
+01.01.2005
+01.01.2014
 01.01.2011
 
 Änderung
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+
+§ 76 Abs. 1
+§ 76 Abs. 2
+§ 76 Abs. 3
+§ 77 Abs. 1
+§ 77 Abs. 3
+§ 77 Abs. 3
+
+01.03.2005
+07.03.2000
+01.03.2005
+08.11.2011
+18.03.2008
+16.03.2010
+
+01.08.2005
+01.07.2000
+01.08.2005
+01.08.2013
+01.01.2009
+01.01.2011
+
+geändert
+aufgehoben
+geändert
+geändert
+geändert
 geändert
 
 § 78
@@ -3487,6 +3703,7 @@ geändert
 § 90b
 § 90b
 § 90c
+§ 90d
 § 91 Abs. 2
 § 91 Abs. 3
 § 91 Abs. 4
@@ -3511,6 +3728,7 @@ geändert
 08.11.2011
 08.11.2011
 08.11.2011
+08.11.2011
 
 01.01.2009
 01.08.2005
@@ -3529,6 +3747,7 @@ geändert
 01.08.2005
 01.08.2013
 01.08.2013
+01.08.2014
 01.08.2013
 01.08.2013
 01.08.2013
@@ -3549,6 +3768,7 @@ eingefügt
 aufgehoben
 eingefügt
 aufgehoben
+eingefügt
 eingefügt
 aufgehoben
 aufgehoben
@@ -3557,6 +3777,25 @@ aufgehoben
 36
 
 AGS Fundstelle
+AGS 2012/7-4
+AGS 2005 S. 254
+AGS 2012/7-4
+AGS 2005 S. 254
+AGS 2012/7-4
+AGS 2006 S. 133
+AGS 2012/7-4
+AGS 2006 S. 133
+AGS 2012/7-4
+AGS 2005 S. 254
+AGS 2004 S. 157
+AGS 2013/7-1
+AGS 2010/5-3, AGS
+2010/5-4
+AGS 2005 S. 254
+AGS 2000 S. 89
+AGS 2005 S. 254
+AGS 2012/7-4
+AGS 2008 S. 416
 AGS 2010/5-3, AGS
 2010/5-4
 AGS 2008 S. 363
@@ -3574,6 +3813,7 @@ AGS 1999 S. 119
 AGS 2005 S. 254
 AGS 2012/7-4
 AGS 2005 S. 254
+AGS 2012/7-4
 AGS 2012/7-4
 AGS 2012/7-4
 AGS 2012/7-4
