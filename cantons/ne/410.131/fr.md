@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.131"
 title: "Loi sur l'enseignement secondaire supérieur"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/53604/fr"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/53606/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10090"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur l'enseignement secondaire supérieur
 
 Etat au
 er
-1 août 2013
+1 août 2014
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 74 et 79 de la Constitution cantonale, du 21 novembre 18581);
@@ -199,27 +199,7 @@ Ses compétences sont définies principalement par le règlement général.
 
 CHAPITRE 3
 Autorités scolaires pour les écoles communales
-Principe
-
-Art. 1017)
-
-Conseil d'Etat
-
-Art. 1118)
-
-Département
-
-Art. 1219)
-
-Commission
-d'école
-
-Art. 1320)
-
-Loi concernant les
-autorités scolaires
-
-Art. 1421)
+Art. 10 à Art. 1417)
 
 CHAPITRE 4
 Année scolaire
@@ -239,63 +219,23 @@ CHAPITRE 5
 Elèves
 Elèves réguliers
 
-Art. 16 Sont admis aux écoles ou sections qui délivrent un baccalauréat ou
-une maturité fédérale:
-a) les élèves d'une école secondaire du canton qui ont achevé avec succès
-leur scolarité dans la section prégymnasiale;
-b) les élèves d'une école secondaire du canton qui ont achevé avec succès
-leur scolarité obligatoire dans la section moderne ou dans la section
-préprofessionnelle et qui ont rempli les conditions particulières fixées par le
-département.
-
-16)
-
-er
-
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-er
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-18)
-er
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-19)
-er
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-20)
-er
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-21)
-er
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-17)
-
-3
-
-410.131
-Art. 17
-
-1
-
-Sont admis aux écoles ou sections qui délivrent un diplôme:
-
-a) les élèves mentionnés à l'article 16;
-b) les élèves d'une école secondaire du canton qui ont achevé avec succès
-leur scolarité dans la section moderne;
-c) les élèves d'une école secondaire du canton qui ont achevé avec succès
-leur scolarité dans la section préprofessionnelle et qui ont rempli les
-conditions particulières fixées par le département.
+Art. 1618) 1Les élèves des écoles du cycle 3 qui ont achevé avec succès leur
+scolarité et qui remplissent les conditions particulières fixées par le
+département sont admis en filière de culture générale, de maturités
+gymnasiale, spécialisée ou professionnelle.
 2
 
 Des classes de raccordement peuvent être organisées pour les élèves qui ne
 remplissent pas ces conditions.
+Art. 1719)
 Elèves admis
 provisoirement et
 examen
 d'admission
 
-Art. 18 1Les élèves issus d'écoles publiques situées hors du canton ou
-d'écoles privées, sont admis provisoirement dans les écoles et sections
-définies aux articles 16 et 17.
+Art. 1820) 1Les élèves issus d'écoles publiques situées hors du canton ou
+d'écoles privées, sont admis provisoirement dans les filières définies à l'article
+16.
 2
 
 Ces élèves peuvent, de plus, être astreints à un examen d'admission.
@@ -308,6 +248,27 @@ des auditeurs.
 
 Elles déterminent les conditions d'admission.
 
+16)
+
+er
+
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+er
+Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+18)
+er
+Teneur selon L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 août 2014
+19)
+er
+Abrogé par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 août 2014
+20)
+er
+Teneur selon L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 août 2014
+17)
+
+3
+
+410.131
 Ecolage
 
 Art. 20 1La fréquentation des écoles mentionnées à l'article 2 est gratuite
@@ -325,14 +286,14 @@ CHAPITRE 6
 Directeurs, personnel enseignant et personnel administratif
 Statut
 
-Art. 2122) Le statut des directeurs d'écoles, du personnel enseignant,
+Art. 2121) Le statut des directeurs d'écoles, du personnel enseignant,
 administratif et technique est déterminé par la loi sur le statut de la fonction
 publique, du 28 juin 1995, et ses règlements d'application.
 
 Personnel
 administratif
 
-Art. 2223)
+Art. 2222)
 
 Titres requis
 
@@ -345,20 +306,9 @@ programme des écoles visées par la présente loi;
 – les diplômes de mathématicien, de physicien ou d'études supérieures en
 sciences naturelles délivrés par une école polytechnique fédérale;
 – les brevets spéciaux.
-22)
-23)
-
-4
-
-er
-
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-er
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-
-410.131
 Toutefois, les brevets spéciaux de langues modernes ne donnent pas le droit
 d'enseigner dans les sections conduisant au baccalauréat ou à la maturité.
+
 Certificat
 d'aptitudes
 pédagogiques
@@ -372,115 +322,43 @@ CHAPITRE 7
 Dispositions financières
 Ecoles cantonales
 
-Art. 2524) L'Etat assume les charges d'investissement, de construction et de
+Art. 2523) L'Etat assume les charges d'investissement, de construction et de
 fonctionnement des écoles.
+Art. 26 à Art. 3424)
 
-Ecoles
-communales
+Plan comptable
 
-Art. 2625)
+Art. 35 Les budgets et les comptes des écoles sont établis selon le plan
+comptable arrêté par l'Etat.
 
-Ecoles
-communales
-Subventionnement des
-traitements
-
-Art. 2726)
-
-Subventionnement Art. 2827)
-du matériel et du
-mobilier
-Ecoles
-Art. 2928)
-supérieures de
-commerce
-(sections diplôme
-et administration)
-Subventionnement Art. 3029)
-des constructions
-a) Règle
-b) Location de
-Art. 3130)
-locaux
-c) Compétences
-
-Art. 31a31)
-
-Limites et
-modalités de
-subventionnement
-Réserve
-
-Art. 3232)
-
-Réduction de la
-subvention
-
-Art. 3434)
-
-Art. 3333)
-
-24)
+21)
 
 er
 
 Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
 er
 Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-26)
+23)
+er
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+24)
 er
 Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-27)
-er
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-28)
-er
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-29)
-er
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-30)
-er
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-31)
-er
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-32)
-er
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-33)
-er
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-34)
-er
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-25)
+22)
 
-5
+4
 
 410.131
-Plan comptable
-
-Art. 35 Les budgets et les comptes des écoles sont établis selon le plan
-comptable arrêté par l'Etat.
-
 Montant des
 écolages
 
-Art. 3635) 1Le Conseil d'Etat fixe le montant des écolages à percevoir pour
+Art. 3625) 1Le Conseil d'Etat fixe le montant des écolages à percevoir pour
 des élèves dont les parents sont domiciliés hors du canton ou à l'étranger.
 2
 
 Sont réservées les conventions avec d'autres cantons.
 
-Frais effectifs
-
-Art. 3736)
-
-Participation des
-parents
-
-Art. 3837)
+Art. 37 et Art. 3826)
 
 CHAPITRE 8
 Dispositions transitoires et finales
@@ -493,14 +371,8 @@ Abrogation
 Art. 40 Sont abrogées, à partir de la mise en vigueur de la présente loi,
 toutes dispositions contraires, notamment les articles:
 3, 3a, 4, alinéa 2, 19, 20, 21, 22, 23, 24, 25, 26, 27, 48, 49, 56a, 58, alinéa 2,
-et 60a de la loi sur l'enseignement secondaire, du 22 avril 191938).
-
-Gymnase du Valde-Travers
-Subvention
-complémentaire
-
-Art. 4139)
-
+et 60a de la loi sur l'enseignement secondaire, du 22 avril 191927).
+Art. 4128)
 Art. 42
 
 1
@@ -513,27 +385,25 @@ Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécuti
 
 Loi promulguée par arrêté du 20 février 1985. L'entrée en vigueur est fixée
 avec effet au 1er janvier 1985.
+
 Disposition transitoire à la modification du 31 août 2004
 Dans l'attente de sa nouvelle affiliation, le personnel administratif et technique
 des écoles soumises à la présente loi demeure affilié à son ancienne institution
 de prévoyance professionnelle, en dérogation à l'article 62 de la loi sur le statut
 de la fonction publique, du 28 juin 1995.
 
-35)
+25)
 
 er
 
 Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
 er
 Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-37)
-er
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-38)
+27)
 RSN 410.131
-39)
+28)
 er
 Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-36)
+26)
 
-6
+5
