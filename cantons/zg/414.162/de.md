@@ -1,10 +1,10 @@
 ---
 jurisdiction: "ZG"
 number: "414.162"
-title: "Absenzenordnung für das Kantonale Gymnasium Menzingen"
+title: "Absenzenordnung für die Kantonsschule Menzingen"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/118786/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/118789/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21542"
 format: "pdf"
 ---
@@ -13,9 +13,8 @@ Kanton Zug
 
 414.162
 
-Absenzenordnung für das Kantonale Gymnasium
-Menzingen
-Vom 7. Juni 2013 (Stand 1. August 2013)
+Absenzenordnung für die Kantonsschule Menzingen *
+Vom 7. Juni 2013 (Stand 1. August 2014)
 
 Die Schulkommission der Kantonalen Mittelschulen des Kantons Zug,
 gestützt auf § 4 Absatz 4 Bestimmung c des Gesetzes über die kantonalen
@@ -26,7 +25,8 @@ beschliesst:
 § 1
 Geltungsbereich
 1
-Diese Absenzenordnung gilt für die Schülerinnen und Schüler des Kantonalen Gymnasiums Menzingen.
+Diese Absenzenordnung gilt für die Schülerinnen und Schüler der
+Kantonsschule Menzingen. *
 § 2
 Pflichten
 1
@@ -42,6 +42,7 @@ Information
 1
 Die Abmeldung erfolgt durch die Schülerin oder den Schüler bzw. die oder
 den Erziehungsberechtigten beim Sekretariat der Schule. Sie hat in der Regel vor Beginn des jeweiligen Unterrichtshalbtages zu erfolgen.
+
 1)
 
 BGS 414.11
@@ -161,7 +162,7 @@ vierzig, fügt die Klassenlehrperson eine Begründung zur hohen Anzahl Absenzen 
 Disziplinarische Massnahmen
 1
 Unentschuldigte Absenzen und weitere Verstösse gegen die Absenzenordnung haben disziplinarische Massnahmen zur Folge. Diese richten sich nach
-der Disziplinarordnung des Kantonalen Gymnasiums Menzingen1).
+der Disziplinarordnung der Kantonsschule Menzingen1). *
 
 6. Schlussbestimmung
 § 15
@@ -180,18 +181,33 @@ BGS 414.161
 Änderungstabelle - Nach Beschluss
 Beschluss
 07.06.2013
+24.06.2014
+24.06.2014
+24.06.2014
 
 Inkrafttreten
 01.08.2013
+01.08.2014
+01.08.2014
+01.08.2014
 
 Element
 Erlass
+Erlasstitel
+§ 1 Abs. 1
+§ 14 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 2013/025
+GS 2014/033
+GS 2014/033
+GS 2014/033
 
 5
 
@@ -200,17 +216,32 @@ GS 2013/025
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Erlasstitel
+§ 1 Abs. 1
+§ 14 Abs. 1
 
 6
 
 Beschluss
 07.06.2013
+24.06.2014
+24.06.2014
+24.06.2014
 
 Inkrafttreten
 01.08.2013
+01.08.2014
+01.08.2014
+01.08.2014
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 2013/025
+GS 2014/033
+GS 2014/033
+GS 2014/033
