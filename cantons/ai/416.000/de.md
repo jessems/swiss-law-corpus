@@ -3,419 +3,316 @@ jurisdiction: "AI"
 number: "416.000"
 title: "Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/4018/de"
+version: "2014-08-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/416.000/versions/1496/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1168"
-format: "pdf"
+format: "lexwork"
 ---
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
-1
 
 416.000
 
 Gesetz über Ausbildungsbeiträge
-vom 26. April 1987 1
+
+vom 26.04.1987 (Stand 01.08.2014)
 
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
-gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, 2
+
+gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, \*
+
 beschliesst:
-I. Sicherung des Zugangs zu ausserkantonalen Ausbildungseinrichtungen 3
 
-Art. 1 4
-1
+# I. Sicherung des Zugangs zu ausserkantonalen Ausbildungseinrichtungen \*
 
-Der Kanton sorgt im Rahmen seiner Möglichkeiten dafür, dass Kantonseinwohner*
-Zugang zu weiterführenden Schulen ausser Kantons erhalten.
+###### Art. 1 \* Zugang zu ausserkantonalen Ausbildungseinrichtungen
 
-2
+<sup>1</sup> Der Kanton sorgt im Rahmen seiner Möglichkeiten dafür, dass Kantonseinwohner[^1] Zugang zu weiterführenden Schulen ausser Kantons erhalten. \*
 
-Die Standeskommission schliesst zu diesem Zweck Vereinbarungen mit den Trägern dieser Schulen ab und kann sich entsprechenden Trägerverbänden anschliessen.
+<sup>2</sup> Die Standeskommission schliesst zu diesem Zweck Vereinbarungen mit den Trägern dieser Schulen ab und kann sich entsprechenden Trägerverbänden anschliessen.
 
-Zugang zu ausserkantonalen
-Ausbildungseinrichtungen
+<sup>3</sup> Der Abschluss solcher Verträge oder der Beitritt zu solchen Verbänden bedarf der Genehmigung des Grossen Rates.
 
-3
+<sup>4</sup> Vorbehalten bleiben die besonderen Bestimmungen über die Volksschulen, das Gymnasium und die Berufsbildung.
 
-Der Abschluss solcher Verträge oder der Beitritt zu solchen Verbänden bedarf der
-Genehmigung des Grossen Rates.
-4
+# II. Stipendien und Studiendarlehen \*
 
-Vorbehalten bleiben die besonderen Bestimmungen über die Volksschulen, das
-Gymnasium und die Berufsbildung.
-II. Stipendien und Studiendarlehen 5
-Art. 2 6
-1
+###### Art. 2 \* Grundsatz Stipendien und Studiendarlehen
 
-Der Kanton leistet nach diesem Gesetz und den sich darauf stützenden Ausführungsbestimmungen Beiträge in Form von nichtrückzahlbaren Stipendien oder rückzahlbaren Studiendarlehen an die Ausbildungs- und Lebenshaltungskosten während der beruflichen Vor-, Aus- und Weiterbildung.
+<sup>1</sup> Der Kanton leistet nach diesem Gesetz und den sich darauf stützenden Ausführungsbestimmungen Beiträge in Form von nichtrückzahlbaren Stipendien oder rückzahlbaren Studiendarlehen an die Ausbildungs- und Lebenshaltungskosten während der beruflichen Vor-, Aus- und Weiterbildung.
 
-1 Mit Revisionen vom 24. April 1994, 25. April 2004, 24. April 2005 und 30. April 2006.
-2 Ingress abgeändert durch LdsgB vom 30. April 2006.
-3 Titel eingefügt durch LdsgB vom 25. April 2004 (Inkrafttreten: 21. Juni 2004).
-4 Eingefügt durch LdsgB vom 25. April 2004 (Inkrafttreten: 21. Juni 2004). Abs. 1 mit Fussnote ergänzt
-durch LdsgB vom 30. April 2006.
-5 Neue Abschnittsnummerierung durch LdsgB vom 25. April 2004 (Inkrafttreten: 21. Juni 2004).
-6 Neue Artikelnummerierung durch LdsgB vom 25. April 2004 (Inkrafttreten: 21. Juni 2004).
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+<sup>2</sup> Die Ausbildungsfinanzierung ist in erster Linie Sache der Eltern, anderer gesetzlich Verpflichteter und des Bewerbers. Ausbildungsbeiträge werden ausgerichtet, soweit die finanzielle Leistungsfähigkeit der genannten Personen nicht ausreicht.
 
-Grundsatz
-Stipendien und
-Studiendarlehen
+###### Art. 3 \* Beitragsberechtigte Ausbildungsgänge
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+<sup>1</sup> Stipendien und/oder Studiendarlehen werden gewährt:
 
-416.000
+- a) für Ausbildungsgänge nach erfüllter allgemeiner Schulpflicht, welche zu einem ersten oder zweiten vom Kanton oder Bund anerkannten Abschluss einer beruflichen Ausbildung führen;
+- b) für Weiterbildungen, die in der Regel das Erreichen einer höheren Stufe in der erlernten Berufsrichtung ermöglichen;
+- c) für Umschulungen, die auf äusseren Umständen, wie Krankheit, Invalidität oder Arbeitslosigkeit beruhen, soweit hierfür die Kosten nicht durch Leistungen der Sozial-, Kranken- oder Unfallversicherung oder durch andere Dritte gedeckt werden.
 
-2
+<sup>2</sup> An eine Zweitausbildung auf gleicher Stufe können Stipendien und Studiendarlehen nur aus wichtigen Gründen gewährt werden.
 
-2
+<sup>3</sup> Für eine dritte Ausbildung können nur Studiendarlehen gewährt werden.
 
-Die Ausbildungsfinanzierung ist in erster Linie Sache der Eltern, anderer gesetzlich
-Verpflichteter und des Bewerbers. Ausbildungsbeiträge werden ausgerichtet, soweit
-die finanzielle Leistungsfähigkeit der genannten Personen nicht ausreicht.
-Art. 3 1
-Beitragsberechtigte Ausbildungsgänge
+<sup>4</sup> An den Besuch von Kursen und Schulen zur beruflichen Fortbildung werden keine Stipendien oder Studiendarlehen gewährt. Als berufliche Fortbildung gilt der Besuch von Schulen und Kursen zum Erhalt und Neuerwerb von Kenntnissen in einer bereits erreichten Berufsstufe.
 
-1
+<sup>5</sup> Beim Besuch einer anerkannten privaten oder öffentlichen Ausbildungsstätte können höchstens jene Beiträge geltend gemacht werden, die beim Besuch der nächstgelegenen öffentlichen Ausbildungsmöglichkeit gewährt würden. Auf die Ausbildungen an Lehranstalten, die aufgrund von Vereinbarungen Schüler aus dem Kanton Appenzell I. Rh. aufnehmen, an Lehrerseminarien und an schweizerischen Hochschulen findet diese Einschränkung keine Anwendung.
 
-Stipendien und/oder Studiendarlehen werden gewährt:
-a) für Ausbildungsgänge nach erfüllter allgemeiner Schulpflicht, welche zu einem
-ersten oder zweiten vom Kanton oder Bund anerkannten Abschluss einer beruflichen Ausbildung führen;
-b) für Weiterbildungen, die in der Regel das Erreichen einer höheren Stufe in der
-erlernten Berufsrichtung ermöglichen;
-c) für Umschulungen, die auf äusseren Umständen, wie Krankheit, Invalidität oder
-Arbeitslosigkeit beruhen, soweit hierfür die Kosten nicht durch Leistungen der
-Sozial-, Kranken- oder Unfallversicherung oder durch andere Dritte gedeckt
-werden.
-2
+<sup>6</sup> Stipendien oder Studiendarlehen werden nur an Ausbildungsgänge von mindestens einem halben Jahr Dauer gewährt.
 
-An eine Zweitausbildung auf gleicher Stufe können Stipendien und Studiendarlehen
-nur aus wichtigen Gründen gewährt werden.
-3
+<sup>7</sup> Ausbildungsgänge der Sekundarstufe l können nicht stipendiert werden.
 
-Für eine dritte Ausbildung können nur Studiendarlehen gewährt werden.
+###### Art. 4 \* Ort der Ausbildung
 
-4
+<sup>1</sup> Eine Vor-, Aus- oder Weiterbildung hat in der Schweiz zu erfolgen. Ausgenommen sind:
 
-An den Besuch von Kursen und Schulen zur beruflichen Fortbildung werden keine
-Stipendien oder Studiendarlehen gewährt. Als berufliche Fortbildung gilt der Besuch
-von Schulen und Kursen zum Erhalt und Neuerwerb von Kenntnissen in einer bereits erreichten Berufsstufe.
-5
+- a) der Besuch von Hochschulen und von anerkannten Priesterseminarien;
+- b) der Besuch von Berufs- und Fachschulen in Fällen, in denen keine gleichwertige oder keine umfassende Aus- oder Weiterbildungsmöglichkeit in der Schweiz besteht oder eine Ausbildung im Ausland aus anderen Gründen gerechtfertigt ist.
 
-Beim Besuch einer anerkannten privaten oder öffentlichen Ausbildungsstätte können höchstens jene Beiträge geltend gemacht werden, die beim Besuch der
-nächstgelegenen öffentlichen Ausbildungsmöglichkeit gewährt würden. Auf die
-Ausbildungen an Lehranstalten, die aufgrund von Vereinbarungen Schüler aus dem
-Kanton Appenzell I. Rh. aufnehmen, an Lehrerseminarien und an schweizerischen
-Hochschulen findet diese Einschränkung keine Anwendung.
-6
+###### Art. 5 \* Beitragsberechtigte Personen
 
-Stipendien oder Studiendarlehen werden nur an Ausbildungsgänge von mindestens
-einem halben Jahr Dauer gewährt.
-7
+<sup>1</sup> Anspruch auf Stipendien und Studiendarlehen haben:
 
-Ausbildungsgänge der Sekundarstufe l können nicht stipendiert werden.
-Art. 4 2
+- a) Schweizerbürger, die im Kanton Appenzell Innerrhoden stipendienrechtlichen Wohnsitz haben;
+- b) im Ausland wohnhafte appenzell-innerrhodische Kantonsbürger, sofern sie sich in der Schweiz ausbilden lassen;
+- c) Ausländer mit Niederlassungs- oder Aufenthaltsbewilligung, wenn sie seit mindestens fünf Jahren ununterbrochen in der Schweiz, davon die letzten zwei Jahre im Kanton Wohnsitz hatten;
+- d) Flüchtlinge und Staatenlose mit schweizerischem Asylrecht und stipendienrechtlichem Wohnsitz im Kanton Appenzell Innerrhoden.
 
-Ort der
-Ausbildung
+<sup>2</sup> Bewerbern, die bei Beginn der Ausbildung das 30. Altersjahr vollendet haben, können nur Studiendarlehen gewährt werden.
 
-Eine Vor-, Aus- oder Weiterbildung hat in der Schweiz zu erfolgen. Ausgenommen
-sind:
-a) der Besuch von Hochschulen und von anerkannten Priesterseminarien;
-b) der Besuch von Berufs- und Fachschulen in Fällen, in denen keine gleichwertige oder keine umfassende Aus- oder Weiterbildungsmöglichkeit in der Schweiz
+###### Art. 6 \* Stipendienrechtlicher Wohnsitz
 
-1 Neue Fassung durch LdsgB vom 24. April 1994 (Inkrafttreten: 1. August 1994). Neue Artikelnummerierung durch LdsgB vom 25. April 2004 (Inkrafttreten: 21. Juni 2004).
-2 Neue Artikelnummerierung durch LdsgB vom 25. April 2004 (Inkrafttreten: 21. Juni 2004).
+<sup>1</sup> Der stipendienrechtliche Wohnsitz eines Bewerbers befindet sich am zivilrechtlichen Wohnsitz der Eltern bzw. des gesetzlichen Vertreters oder am Sitz der zuletzt zuständigen Kindes- und Erwachsenenschutzbehörde. \*
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
-3
+<sup>2</sup> Mündige Bewerber, die nach Abschluss einer Erstausbildung und vor Beginn der neuen Ausbildung während mindestens zwei Jahren ununterbrochen im Kanton wohnhaft sowie aufgrund eigener Berufstätigkeit finanziell unabhängig waren, begründen dadurch den stipendienrechtlichen Wohnsitz im Kanton. Einer Erstausbildung wird eine mindestens vierjährige vollzeitliche Berufstätigkeit gleichgestellt. Als Berufstätigkeit gilt auch die Führung eines Familienhaushaltes. \*
 
-416.000
+<sup>3</sup> Bürger des Kantons Appenzell Innerrhoden, deren Eltern nicht in der Schweiz wohnen oder die elternlos im Ausland wohnen (Auslandschweizer), haben bei einer Ausbildung in der Schweiz stipendienrechtlichen Wohnsitz im Kanton Appenzell Innerrhoden. Sind sie Bürger mehrerer Kantone, so sind sie im Kanton Appenzell Innerrhoden stipendienberechtigt, sofern sie das appenzell-innerrhodische Bürgerrecht zuletzt erworben haben. \*
 
-besteht oder eine Ausbildung im Ausland aus anderen Gründen gerechtfertigt
-ist.
-Art. 5 1
-1
+<sup>4</sup> Für Flüchtlinge und Staatenlose gelten die bundesrechtlichen Vorschriften.
 
-Anspruch auf Stipendien und Studiendarlehen haben:
-a) Schweizerbürger, die im Kanton Appenzell Innerrhoden stipendienrechtlichen
-Wohnsitz haben;
-b) im Ausland wohnhafte appenzell-innerrhodische Kantonsbürger, sofern sie sich
-in der Schweiz ausbilden lassen;
-c) Ausländer mit Niederlassungs- oder Aufenthaltsbewilligung, wenn sie seit mindestens fünf Jahren ununterbrochen in der Schweiz, davon die letzten zwei
-Jahre im Kanton Wohnsitz hatten;
-d) Flüchtlinge und Staatenlose mit schweizerischem Asylrecht und stipendienrechtlichem Wohnsitz im Kanton Appenzell Innerrhoden.
+<sup>5</sup> Ein einmal erworbener stipendienrechtlicher Wohnsitz bleibt bis zur Begründung eines neuen bestehen.
 
-Beitragsberechtigte Personen
+<sup>6</sup> Der stipendienrechtliche Wohnsitz gilt auch für die Ausrichtung von Studiendarlehen.
 
-2
+###### Art. 7 \* Studiendarlehen
 
-Bewerbern, die bei Beginn der Ausbildung das 30. Altersjahr vollendet haben, können nur Studiendarlehen gewährt werden.
-Art. 6 2
-1
+<sup>1</sup> Studiendarlehen können als Ergänzung oder als Ersatz der Stipendien gewährt werden. Rückzahlungen und Verzinsung werden in der Verordnung geregelt.
 
-Der stipendienrechtliche Wohnsitz eines Bewerbers befindet sich am zivilrechtlichen Wohnsitz der Eltern, bzw. des gesetzlichen Vertreters oder am Sitz der zuletzt
-zuständigen Vormundschaftsbehörde.
-2
+<sup>2</sup> Die Umwandlung von Studiendarlehen in Stipendien ist ausgeschlossen.
 
-Mündige Bewerber, die nach Abschluss einer Erstausbildung und vor Beginn der
-neuen Ausbildung während mindestens zwei Jahren ununterbrochen im Kanton
-wohnhaft sowie aufgrund eigener Berufstätigkeit finanziell unabhängig waren, begründen dadurch den stipendienrechtlichen Wohnsitz im Kanton. Einer Erstausbildung wird eine mindestens vierjährige vollzeitliche Berufstätigkeit gleichgestellt. Als
-Berufstätigkeit gilt auch die Führung eines Familienhaushaltes.
-3
+<sup>3</sup> Bei Tod oder Erwerbsunfähigkeit des Darlehensnehmers oder aus anderen wichtigen Gründen kann auf Verzinsung und Rückzahlung teilweise oder ganz verzichtet werden.
 
-Bürger des Kantons Appenzell Innerrhoden, deren Eltern nicht in der Schweiz wohnen oder die elternlos im Ausland wohnen (Auslandschweizer), haben bei einer
-Ausbildung in der Schweiz stipendienrechtlichen Wohnsitz im Kanton Appenzell
-Innerrhoden. Sind sie Bürger mehrerer Kantone, so sind sie im Kanton Appenzell
-Innerrhoden stipendienberechtigt, sofern sie das appenzell-innerrhodische Bürgerrecht zuletzt erworben haben.
-4
+###### Art. 8 \* Berechnungsgrundlagen
 
-Für Flüchtlinge und Staatenlose gelten die bundesrechtlichen Vorschriften.
+<sup>1</sup> Stipendien und Studiendarlehen entsprechen grundsätzlich den anerkannten Ausbildungs- und Lebenshaltungskosten des Bewerbers, abzüglich dessen zumutbare Eigenleistungen, der zumutbaren Leistungen seiner Eltern, seines Ehegatten, seinem eingetragenen Partner oder anderer gesetzlich Verpflichteter sowie Leistungen Dritter. \*
 
-5
+<sup>2</sup> Die zumutbaren Leistungen richten sich nach den Einkommens- und Vermögensverhältnissen.
 
-Ein einmal erworbener stipendienrechtlicher Wohnsitz bleibt bis zur Begründung
-eines neuen bestehen.
+<sup>3</sup> Die Einkommens- und Vermögensverhältnisse der Eltern werden nur teilweise berücksichtigt, wenn der Bewerber:
 
-1 Neue Fassung durch LdsgB vom 24. April 1994 (Inkrafttreten: 1. August 1994). Neue Artikelnummerierung durch LdsgB vom 25. April 2004 (Inkrafttreten: 21. Juni 2004). Abgeändert durch LdsgB vom
-30. April 2006.
-2 Neue Fassung durch LdsgB vom 24. April 1994 (Inkrafttreten: 1. August 1994). Neue Artikelnummerierung durch LdsgB vom 25. April 2004 (Inkrafttreten: 21. Juni 2004). Abgeändert (Abs. 1 - 3) durch
-LdsgB vom 30. April 2006.
+- a) eine erste Ausbildung abgeschlossen hat und mindestens zwei Jahre durch eigene Erwerbstätigkeit finanziell unabhängig war;
+- b) das 25. Altersjahr vollendet und eine erste Ausbildung abgeschlossen hat;
+- c) das 25. Altersjahr vollendet hat und verheiratet ist;
+- d) eine erste Ausbildung abgeschlossen hat und verheiratet ist.
 
-Stipendienrechtlicher Wohnsitz
+<sup>4</sup> Befinden sich beide Ehegatten oder eingetragene Partner in Ausbildung, wird die Beitragsberechtigung für jede Person aufgrund ihrer Verhältnisse, unter Berücksichtigung der finanziellen Verhältnisse ihrer Eltern bzw. der für ihre Ausbildung Pflichtigen festgesetzt. \*
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+<sup>5</sup> Die Stipendien und Studiendarlehen werden für alle Ausbildungsrichtungen nach dem gleichen System errechnet.
 
-416.000
+# III. Schulgelder \*
 
-4
+###### Art. 9 \* Grundsatz Schulgeldbeiträge
 
-6
+<sup>1</sup> Der Kanton leistet nach diesem Gesetz und den sich darauf stützenden Ausführungsbestimmungen Beiträge in Form von Schulgeldern an die Ausbildungskosten während der beruflichen Erstausbildung, sofern die Ausbildungskosten nicht durch ein Stipendium oder Studiendarlehen gedeckt oder durch eine Vereinbarung geregelt sind.
 
-Der stipendienrechtliche Wohnsitz gilt auch für die Ausrichtung von Studiendarlehen.
-Art. 7 1
-Studiendarlehen
+###### Art. 10 \* Beitragsberechtigte Erstausbildung
 
-1
+<sup>1</sup> Als beitragsberechtigte Erstausbildung gilt der Besuch von Schulen oder Lehrgängen nach erfüllter allgemeiner Schulpflicht, ebenso die dazu notwendige schulische oder berufliche Vorbildung, soweit diese für den angestrebten beruflichen Ausbildungsgang verlangt wird.
 
-Studiendarlehen können als Ergänzung oder als Ersatz der Stipendien gewährt
-werden. Rückzahlungen und Verzinsung werden in der Verordnung geregelt.
-2
+<sup>2</sup> Als Erstausbildung gilt auch die Ausbildung an einer weiterführenden Schule, für deren Besuch der Abschluss einer beruflichen Ausbildung Voraussetzung ist.
 
-Die Umwandlung von Studiendarlehen in Stipendien ist ausgeschlossen.
+<sup>3</sup> Auf der Stufe der Primarschule und der Sekundarstufe l werden in der Regel keine Schulgelder bezahlt.
 
-3
+<sup>4</sup> Das Ausbildungsziel und die Ausbildungsstätte müssen vom Kanton anerkannt sein.
 
-Bei Tod oder Erwerbsunfähigkeit des Darlehensnehmers oder aus anderen wichtigen Gründen kann auf Verzinsung und Rückzahlung teilweise oder ganz verzichtet
-werden.
-Art. 8 2
-Berechnungsgrundlagen
+<sup>5</sup> Beitragsberechtigt sind Ausbildungsgänge von mindestens einem halben Jahr.
 
-1
+###### Art. 11 \* Beitragsberechtigte Personen
 
-Stipendien und Studiendarlehen entsprechen grundsätzlich den anerkannten Ausbildungs- und Lebenshaltungskosten des Bewerbers, abzüglich dessen zumutbare
-Eigenleistungen, der zumutbaren Leistungen seiner Eltern, seines Ehegatten, seinem eingetragenen Partner oder anderer gesetzlich Verpflichteter sowie Leistungen
-Dritter.
-2
+<sup>1</sup> Anspruch auf Schuldgeldbeiträge haben Schweizerbürger, welche im Kanton Appenzell I. Rh. Wohnsitz haben, sowie Ausländer mit kantonaler Niederlassungs- oder Aufenthaltsbewilligung.
 
-Die zumutbaren Leistungen richten sich nach den Einkommens- und Vermögensverhältnissen.
-3
+###### Art. 12 \* Erstattung kantonaler Schulgelder an Dritte
 
-Die Einkommens- und Vermögensverhältnisse der Eltern werden nur teilweise berücksichtigt, wenn der Bewerber:
-a) eine erste Ausbildung abgeschlossen hat und mindestens zwei Jahre durch
-eigene Erwerbstätigkeit finanziell unabhängig war;
-b) das 25. Altersjahr vollendet und eine erste Ausbildung abgeschlossen hat;
-c) das 25. Altersjahr vollendet hat und verheiratet ist;
-d) eine erste Ausbildung abgeschlossen hat und verheiratet ist.
-4
+<sup>1</sup> Schulgelder, welche der Kanton aufgrund vertraglicher Verpflichtungen für den Besuch einer ausserkantonalen Ausbildungseinrichtung eines Kantonseinwohners zu bezahlen hat, werden in der Regel vom Kanton geleistet.
 
-Befinden sich beide Ehegatten oder eingetragene Partner in Ausbildung, wird die
-Beitragsberechtigung für jede Person aufgrund ihrer Verhältnisse, unter Berücksichtigung der finanziellen Verhältnisse ihrer Eltern bzw. der für ihre Ausbildung Pflichtigen festgesetzt.
-5
+<sup>2</sup> Kantonseinwohner, welche nach dem erfüllten 40. Altersjahr mit dem Studium an einer solchen Ausbildungseinrichtung beginnen, haben dem Kanton das Schulgeld zurückzuerstatten. \*
 
-Die Stipendien und Studiendarlehen werden für alle Ausbildungsrichtungen nach
-dem gleichen System errechnet.
+<sup>3</sup> Das Nähere regelt der Grosse Rat. \*
 
-1 Bisherige Abs. 2 und 3 aufgehoben, bisherige Abs. 4 und 5 werden neue Abs. 2 und 3 durch LdsgB
-vom 24. April 1994 (Inkrafttreten: 1. August 1994). Neue Artikelnummerierung durch LdsgB vom
-25. April 2004 (Inkrafttreten: 21. Juni 2004).
-2 Neue Artikelnummerierung durch LdsgB vom 25. April 2004 (Inkrafttreten: 21. Juni 2004). Abgeändert
-(Abs. 1 und 4) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
+# IV. Gemeinsame Bestimmungen \*
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
-5
+###### Art. 13 \* Dauer der Beitragsleistung
 
-416.000
+<sup>1</sup> Als ordentliche Ausbildungsdauer gilt die reglementarische Minimaldauer.
 
-III. Schulgelder 1
-Art. 9 2
-Der Kanton leistet nach diesem Gesetz und den sich darauf stützenden Ausführungsbestimmungen Beiträge in Form von Schulgeldern an die Ausbildungskosten
-während der beruflichen Erstausbildung, sofern die Ausbildungskosten nicht durch
-ein Stipendium oder Studiendarlehen gedeckt oder durch eine Vereinbarung geregelt sind.
+<sup>2</sup> In begründeten Fällen können für eine längere Dauer Beiträge gewährt werden.
 
-Grundsatz
-Schulgeldbeiträge
+<sup>3</sup> Muss die Ausbildungsrichtung wegen wichtiger Gründe gewechselt werden, so werden in der Regel auch für die neugewählte Ausbildungsrichtung während der ganzen Dauer Ausbildungsbeiträge gewährt.
 
-Art. 10 3
-1
+<sup>4</sup> Wird die Ausbildungsrichtung ohne wichtige Gründe vor einem Abschluss gewechselt, ist die ordentliche Dauer der zweiten Ausbildung massgebend; die im Rahmen der ersten Ausbildung absolvierte Zeit wird voll angerechnet.
 
-Als beitragsberechtigte Erstausbildung gilt der Besuch von Schulen oder Lehrgängen nach erfüllter allgemeiner Schulpflicht, ebenso die dazu notwendige schulische
-oder berufliche Vorbildung, soweit diese für den angestrebten beruflichen Ausbildungsgang verlangt wird.
+<sup>5</sup> Wer mehr als einmal die Ausbildungsrichtung wechselt, verliert den Anspruch auf Ausbildungsbeiträge.
 
-Beitragsberechtigte Erstausbildung
+<sup>6</sup> Rückwirkend werden keine Ausbildungsbeiträge gewährt.
 
-2
+###### Art. 14 \* Rückerstattung
 
-Als Erstausbildung gilt auch die Ausbildung an einer weiterführenden Schule, für
-deren Besuch der Abschluss einer beruflichen Ausbildung Voraussetzung ist.
-3
+<sup>1</sup> Ausbildungsbeiträge sind mit Zins zurückzuerstatten, wenn der Empfänger
 
-Auf der Stufe der Primarschule und der Sekundarstufe l werden in der Regel keine
-Schulgelder bezahlt.
-4
+- a) die Beiträge durch unwahre Angaben oder Verheimlichung von Tatsachen erwirkt hat oder
+- b) die Beiträge nicht für die im Gesuch genannte Ausbildung verwendet.
 
-Das Ausbildungsziel und die Ausbildungsstätte müssen vom Kanton anerkannt
-sein.
-5
+<sup>2</sup> Beitragsempfänger, die ihre Ausbildung aus eigenem Verschulden aufgeben müssen, können verpflichtet werden, empfangene Stipendien ganz oder teilweise zurückzuerstatten.
 
-Beitragsberechtigt sind Ausbildungsgänge von mindestens einem halben Jahr.
-Art. 11 4
+###### Art. 15 \* Stipendienfonds
 
-Anspruch auf Schuldgeldbeiträge haben Schweizerbürger, welche im Kanton Appenzell I. Rh. Wohnsitz haben, sowie Ausländer mit kantonaler Niederlassungsoder Aufenthaltsbewilligung.
+<sup>1</sup> Freiwillig oder auf behördliche Verfügung zurückerstattete Ausbildungsbeiträge, zweckbestimmte Schenkungen und zweckbestimmte Beiträge aus Stiftungen werden dem Stipendienfonds zugewiesen, über dessen Mittel die Standeskommission zur Finanzierung der Ausbildungsbeiträge verfügt.
 
-Beitragsberechtigte Personen
+###### Art. 16 \* Beitragshöhe
 
-Art. 12 5
-1
+<sup>1</sup> Die Höhe der Ausbildungsbeiträge wird durch den Grossen Rat festgelegt.
 
-Schulgelder, welche der Kanton aufgrund vertraglicher Verpflichtungen für den Besuch einer ausserkantonalen Ausbildungseinrichtung eines Kantonseinwohners zu
-bezahlen hat, werden in der Regel vom Kanton geleistet.
+# V. Weitere Bestimmungen \*
 
-1 Neue Abschnittsnummerierung durch LdsgB vom 25. April 2004 (Inkrafttreten: 21. Juni 2004).
-2 Neue Artikelnummerierung durch LdsgB vom 25. April 2004 (Inkrafttreten: 21. Juni 2004).
-3 Abgeändert (Abs. 2 und 5) und eingefügt (Abs. 3) durch LdsgB vom 24. April 1994 (Inkrafttreten:
-1. August 1994). Neue Artikelnummerierung durch LdsgB vom 25. April 2004 (Inkrafttreten: 21. Juni
-2004).
-4 Abgeändert durch LdsgB vom 24. April 1994 (Inkrafttreten: 1. August 1994). Neue Artikelnummerierung durch LdsgB vom 25. April 2004 (Inkrafttreten: 21. Juni 2004). Abgeändert durch LdsgB vom 30.
-April 2006.
-5 Eingefügt durch LdsgB vom 25. April 2004 (Inkrafttreten: 21. Juni 2004). Abgeändert (Abs. 2 und 3)
-durch LdsgB vom 24. April 2005.
+###### Art. 17 \* Förderung der wissenschaftlichen Lehre und Forschung
 
-Erstattung kantonaler Schulgelder an Dritte
+<sup>1</sup> Der Kanton kann im Rahmen der durch den Grossen Rat bewilligten Kredite die wissenschaftliche Forschung und Lehre fördern.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+###### Art. 18 \* Förderung der Erwachsenenbildung
 
-416.000
+<sup>1</sup> Der Kanton kann im Rahmen der durch den Grossen Rat bewilligten Kredite die Erwachsenenbildung fördern.
 
-6
+# VI. Schlussbestimmungen \*
 
-2
+###### Art. 19 \*
 
-Kantonseinwohner, welche nach dem erfüllten 40. Altersjahr mit dem Studium an
-einer solchen Ausbildungseinrichtung beginnen, haben dem Kanton das Schulgeld
-zurückzuerstatten.
-3
+###### Art. 20 \* Ausführungsbestimmungen
 
-Das Nähere regelt der Grosse Rat.
-IV. Gemeinsame Bestimmungen 1
-Art. 13 2
+<sup>1</sup> Der Grosse Rat erlässt die für dieses Gesetz notwendigen Ausführungsbestimmungen.
 
-Dauer der Beitragsleistung
+###### Art. 21 \* Inkrafttreten
 
-1
-
-Als ordentliche Ausbildungsdauer gilt die reglementarische Minimaldauer.
-
-2
-
-In begründeten Fällen können für eine längere Dauer Beiträge gewährt werden.
-
-3
-
-Muss die Ausbildungsrichtung wegen wichtiger Gründe gewechselt werden, so
-werden in der Regel auch für die neugewählte Ausbildungsrichtung während der
-ganzen Dauer Ausbildungsbeiträge gewährt.
-4
-
-Wird die Ausbildungsrichtung ohne wichtige Gründe vor einem Abschluss gewechselt, ist die ordentliche Dauer der zweiten Ausbildung massgebend; die im Rahmen
-der ersten Ausbildung absolvierte Zeit wird voll angerechnet.
-5
-
-Wer mehr als einmal die Ausbildungsrichtung wechselt, verliert den Anspruch auf
-Ausbildungsbeiträge.
-6
-
-Rückwirkend werden keine Ausbildungsbeiträge gewährt.
-Art. 14 3
-
-Rückerstattung
-
-1
-
-Ausbildungsbeiträge sind mit Zins zurückzuerstatten, wenn der Empfänger
-a) die Beiträge durch unwahre Angaben oder Verheimlichung von Tatsachen erwirkt hat oder
-b) die Beiträge nicht für die im Gesuch genannte Ausbildung verwendet.
-2
-
-Beitragsempfänger, die ihre Ausbildung aus eigenem Verschulden aufgeben müssen, können verpflichtet werden, empfangene Stipendien ganz oder teilweise zurückzuerstatten.
-Art. 15 4
-Stipendienfonds
-
-Freiwillig oder auf behördliche Verfügung zurückerstattete Ausbildungsbeiträge,
-zweckbestimmte Schenkungen und zweckbestimmte Beiträge aus Stiftungen werden dem Stipendienfonds zugewiesen, über dessen Mittel die Standeskommission
-zur Finanzierung der Ausbildungsbeiträge verfügt.
-
-1 Neue Abschnittsnummerierung durch LdsgB vom 25. April 2004 (Inkrafttreten: 21. Juni 2004).
-2 Neue Fassung durch LdsgB vom 24. April 1994 (Inkrafttreten: 1. August 1994). Neue Artikelnummerierung durch LdsgB vom 25. April 2004 (Inkrafttreten: 21. Juni 2004).
-3 Neue Artikelnummerierung durch LdsgB vom 25. April 2004 (Inkrafttreten: 21. Juni 2004).
-4 Neue Artikelnummerierung durch LdsgB vom 25. April 2004 (Inkrafttreten: 21. Juni 2004).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
-7
-
-416.000
-
-Art. 16 1
-Die Höhe der Ausbildungsbeiträge wird durch den Grossen Rat festgelegt.
-
-Beitragshöhe
-
-V. Weitere Bestimmungen 2
-
-Art. 17 3
-Der Kanton kann im Rahmen der durch den Grossen Rat bewilligten Kredite die
-wissenschaftliche Forschung und Lehre fördern.
-Art. 18 4
-Der Kanton kann im Rahmen der durch den Grossen Rat bewilligten Kredite die
-Erwachsenenbildung fördern.
-
-Förderung der
-wissenschaftlichen Lehre und
-Forschung
-Förderung der
-Erwachsenenbildung
-
-VI. Schlussbestimmungen 5
-
-Art. 19 6
-Art. 20 7
-Der Grosse Rat erlässt die für dieses Gesetz notwendigen Ausführungsbestimmungen.
-
-Ausführungsbestimmungen
-
-Art. 21 8
-1
-
-Dieses Gesetz tritt nach Annahme durch die Landsgemeinde in Kraft.
-
-1 Neue Artikelnummerierung durch LdsgB vom 25. April 2004 (Inkrafttreten: 21. Juni 2004).
-2 Abschnitt eingefügt durch LdsgB vom 25. April 2004 (Inkrafttreten: 21. Juni 2004).
-3 Eingefügt durch LdsgB vom 25. April 2004 (Inkrafttreten: 21. Juni 2004).
-4 Eingefügt durch LdsgB vom 25. April 2004 (Inkrafttreten: 21. Juni 2004).
-5 Neue Abschnittsnummerierung durch LdsgB vom 25. April 2004 (Inkrafttreten: 21. Juni 2004).
-6 Neue Artikelnummerierung durch LdsgB vom 25. April 2004 (Inkrafttreten: 21. Juni 2004). Aufgehoben durch LdsgB vom 30. April 2006.
-7 Abgeändert durch LdsgB vom 24. April 1994 (Inkrafttreten: 1. August 1994). Neue Artikelnummerierung durch LdsgB vom 25. April 2004 (Inkrafttreten: 21. Juni 2004).
-8 Neue Artikelnummerierung durch LdsgB vom 25. April 2004 (Inkrafttreten: 21. Juni 2004). Abgeändert
-durch LdsgB vom 30. April 2006.
-
-Inkrafttreten
+<sup>1</sup> Dieses Gesetz tritt nach Annahme durch die Landsgemeinde in Kraft.
+
+cGS -
+
+# Änderungstabelle – Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 26.04.1987 | 26.04.1987 | Erlass | Erstfassung | - |
+| 24.04.1994 | 01.08.1994 | Art. 3 | geändert | - |
+| 24.04.1994 | 01.08.1994 | Art. 5 | geändert | - |
+| 24.04.1994 | 01.08.1994 | Art. 6 | geändert | - |
+| 24.04.1994 | 01.08.1994 | Art. 7 | geändert | - |
+| 24.04.1994 | 01.08.1994 | Art. 10 | geändert | - |
+| 24.04.1994 | 01.08.1994 | Art. 11 | geändert | - |
+| 24.04.1994 | 01.08.1994 | Art. 13 | geändert | - |
+| 24.04.1994 | 01.08.1994 | Art. 20 | geändert | - |
+| 25.04.2004 | 21.06.2004 | Titel I. | eingefügt | - |
+| 25.04.2004 | 21.06.2004 | Art. 1 | eingefügt | - |
+| 25.04.2004 | 21.06.2004 | Titel II. | geändert | - |
+| 25.04.2004 | 21.06.2004 | Art. 2 | geändert | - |
+| 25.04.2004 | 21.06.2004 | Art. 3 | geändert | - |
+| 25.04.2004 | 21.06.2004 | Art. 4 | geändert | - |
+| 25.04.2004 | 21.06.2004 | Art. 5 | geändert | - |
+| 25.04.2004 | 21.06.2004 | Art. 6 | geändert | - |
+| 25.04.2004 | 21.06.2004 | Art. 7 | geändert | - |
+| 25.04.2004 | 21.06.2004 | Art. 8 | geändert | - |
+| 25.04.2004 | 21.06.2004 | Titel III. | geändert | - |
+| 25.04.2004 | 21.06.2004 | Art. 9 | geändert | - |
+| 25.04.2004 | 21.06.2004 | Art. 10 | geändert | - |
+| 25.04.2004 | 21.06.2004 | Art. 11 | geändert | - |
+| 25.04.2004 | 21.06.2004 | Art. 12 | eingefügt | - |
+| 25.04.2004 | 21.06.2004 | Titel IV. | geändert | - |
+| 25.04.2004 | 21.06.2004 | Art. 13 | geändert | - |
+| 25.04.2004 | 21.06.2004 | Art. 14 | geändert | - |
+| 25.04.2004 | 21.06.2004 | Art. 15 | geändert | - |
+| 25.04.2004 | 21.06.2004 | Art. 16 | geändert | - |
+| 25.04.2004 | 21.06.2004 | Titel V. | eingefügt | - |
+| 25.04.2004 | 21.06.2004 | Art. 17 | eingefügt | - |
+| 25.04.2004 | 21.06.2004 | Art. 18 | eingefügt | - |
+| 25.04.2004 | 21.06.2004 | Titel VI. | geändert | - |
+| 25.04.2004 | 21.06.2004 | Art. 19 | geändert | - |
+| 25.04.2004 | 21.06.2004 | Art. 20 | geändert | - |
+| 25.04.2004 | 21.06.2004 | Art. 21 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 12 Abs. 2 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 12 Abs. 3 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Ingress | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 1 Abs. 1 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 5 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 6 Abs. 1 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 6 Abs. 2 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 6 Abs. 3 | geändert | - |
+| 30.04.2006 | 01.01.2007 | Art. 8 Abs. 1 | geändert | - |
+| 30.04.2006 | 01.01.2007 | Art. 8 Abs. 4 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 11 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 19 | aufgehoben | - |
+| 30.04.2006 | 30.04.2006 | Art. 21 | geändert | - |
+| 27.04.2014 | 01.08.2014 | Art. 6 Abs. 1 | geändert | - |
+
+# Änderungstabelle – Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 26.04.1987 | 26.04.1987 | Erstfassung | - |
+| Ingress | 30.04.2006 | 30.04.2006 | geändert | - |
+| Titel I. | 25.04.2004 | 21.06.2004 | eingefügt | - |
+| Art. 1 | 25.04.2004 | 21.06.2004 | eingefügt | - |
+| Art. 1 Abs. 1 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Titel II. | 25.04.2004 | 21.06.2004 | geändert | - |
+| Art. 2 | 25.04.2004 | 21.06.2004 | geändert | - |
+| Art. 3 | 24.04.1994 | 01.08.1994 | geändert | - |
+| Art. 3 | 25.04.2004 | 21.06.2004 | geändert | - |
+| Art. 4 | 25.04.2004 | 21.06.2004 | geändert | - |
+| Art. 5 | 24.04.1994 | 01.08.1994 | geändert | - |
+| Art. 5 | 25.04.2004 | 21.06.2004 | geändert | - |
+| Art. 5 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 6 | 24.04.1994 | 01.08.1994 | geändert | - |
+| Art. 6 | 25.04.2004 | 21.06.2004 | geändert | - |
+| Art. 6 Abs. 1 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 6 Abs. 1 | 27.04.2014 | 01.08.2014 | geändert | - |
+| Art. 6 Abs. 2 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 6 Abs. 3 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 7 | 24.04.1994 | 01.08.1994 | geändert | - |
+| Art. 7 | 25.04.2004 | 21.06.2004 | geändert | - |
+| Art. 8 | 25.04.2004 | 21.06.2004 | geändert | - |
+| Art. 8 Abs. 1 | 30.04.2006 | 01.01.2007 | geändert | - |
+| Art. 8 Abs. 4 | 30.04.2006 | 01.01.2007 | geändert | - |
+| Titel III. | 25.04.2004 | 21.06.2004 | geändert | - |
+| Art. 9 | 25.04.2004 | 21.06.2004 | geändert | - |
+| Art. 10 | 24.04.1994 | 01.08.1994 | geändert | - |
+| Art. 10 | 25.04.2004 | 21.06.2004 | geändert | - |
+| Art. 11 | 24.04.1994 | 01.08.1994 | geändert | - |
+| Art. 11 | 25.04.2004 | 21.06.2004 | geändert | - |
+| Art. 11 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 12 | 25.04.2004 | 21.06.2004 | eingefügt | - |
+| Art. 12 Abs. 2 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 12 Abs. 3 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Titel IV. | 25.04.2004 | 21.06.2004 | geändert | - |
+| Art. 13 | 24.04.1994 | 01.08.1994 | geändert | - |
+| Art. 13 | 25.04.2004 | 21.06.2004 | geändert | - |
+| Art. 14 | 25.04.2004 | 21.06.2004 | geändert | - |
+| Art. 15 | 25.04.2004 | 21.06.2004 | geändert | - |
+| Art. 16 | 25.04.2004 | 21.06.2004 | geändert | - |
+| Titel V. | 25.04.2004 | 21.06.2004 | eingefügt | - |
+| Art. 17 | 25.04.2004 | 21.06.2004 | eingefügt | - |
+| Art. 18 | 25.04.2004 | 21.06.2004 | eingefügt | - |
+| Titel VI. | 25.04.2004 | 21.06.2004 | geändert | - |
+| Art. 19 | 25.04.2004 | 21.06.2004 | geändert | - |
+| Art. 19 | 30.04.2006 | 30.04.2006 | aufgehoben | - |
+| Art. 20 | 24.04.1994 | 01.08.1994 | geändert | - |
+| Art. 20 | 25.04.2004 | 21.06.2004 | geändert | - |
+| Art. 21 | 25.04.2004 | 21.06.2004 | geändert | - |
+| Art. 21 | 30.04.2006 | 30.04.2006 | geändert | - |
+
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
