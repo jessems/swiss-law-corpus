@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "215.15"
 title: "Tarif der Schulgelder und Gebühren der staatlichen Mittelschulen"
 lang: "de"
-version: "2012-02-01"
-source: "https://www.lexfind.ch/tolv/72099/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/72103/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14270"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Tarif
 der Schulgelder und Gebühren der staatlichen Mittelschulen1
-vom 6. Juli 1976 (Stand 1. Februar 2012)
+vom 6. Juli 1976 (Stand 1. August 2014)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -38,7 +38,8 @@ nGS 35–18; X. Nachtrag vom 24. Juni 2003, nGS 38–70; XI. Nachtrag vom 10. Au
 nGS 39–74; XII. Nachtrag vom 21. Juni 2005, nGS 40–57; XIII. Nachtrag vom 10. Januar 2006,
 nGS 41–2; Abschnitt II Ziff. 13 des VI. Nachtrags zur GeschR vom 30. Oktober 2007, nGS
 42–101 (sGS 141.3). Wird nicht mehr angewendet für die Pädagogische Hochschule des
-Kantons St.Gallen; vgl. Art. 17 des Gebührentarifs der Pädagogischen Hochschule des Kantons St.Gallen, sGS 216.13; XIV. Nachtrag vom 22. November 2011, nGS 47–2.
+Kantons St.Gallen; vgl. Art. 17 des Gebührentarifs der Pädagogischen Hochschule des Kantons St.Gallen, sGS 216.13; XIV. Nachtrag vom 22. November 2011, nGS 47–2; XV. Nachtrag
+vom 29. Oktober 2013, nGS 2014-049.
 
 nGS 11– 44
 
@@ -58,7 +59,7 @@ Fr.
 1511
 1612
 
-17 000.–
+18 900.–
 
 Ibis. Schulgeld der Schulgemeinden für den Besuch des Untergymnasiums
 der Kantonsschule am Burggraben St.Gallen13
@@ -67,9 +68,10 @@ Nr.
 Fr.
 
 1bis14	Schulgemeinden bezahlen für Schüler, die sich in ihrem Gebiet
-aufhalten und am 1. Februar das Untergymnasium der Kantonsschule am Burggraben St.Gallen besuchen, jährlich . . . . . . . . . . .
+aufhalten und am 15. November bzw. 15. Mai das Untergymnasium der Kantonsschule am Burggraben St.Gallen besuchen,
+je Semester  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-17 000.–
+9 450.–
 
 II. Gebühren15
 Nr.
@@ -84,7 +86,6 @@ Kandidaten der Kantonsschulen  . . . . . . . . . . . . . . . . . . . . . . . . .
 22117
 22218
 2319
-
 5
 6
 7
@@ -104,7 +105,7 @@ Kandidaten der Kantonsschulen  . . . . . . . . . . . . . . . . . . . . . . . . .
 2
 
 Geändert durch VI. Nachtrag zum GeschR.
-Fassung gemäss XII. Nachtrag.
+Fassung gemäss XV. Nachtrag.
 Aufgehoben durch XII. Nachtrag.
 Aufgehoben durch VI. Nachtrag.
 Aufgehoben durch XII. Nachtrag.
@@ -112,7 +113,7 @@ Aufgehoben durch XII. Nachtrag.
 Aufgehoben durch XI. Nachtrag.
 Aufgehoben durch XII. Nachtrag.
 Fassung gemäss IX. Nachtrag.
-Fassung gemäss XII. Nachtrag.
+Fassung gemäss XV. Nachtrag.
 Geändert durch VI. Nachtrag zum GeschR.
 Aufgehoben durch XII. Nachtrag.
 Aufgehoben durch XII. Nachtrag.
@@ -204,12 +205,17 @@ Schlussbestimmung des XII. Nachtrags vom 21. Juni 200539
 II.
 Nr. 1 dieses Erlasses wird ab 1. August 2006 für Schüler angewendet, die im Schuljahr 2006 / 07 eintreten. Die übrigen Bestimmungen werden ab 1. August 2005 angewendet.
 
+Schlussbestimmung des XV. Nachtrags vom 29. Oktober 201340
+II.
+Nr. 1 dieses Erlasses wird ab 1. August 2014 für Schüler angewendet, die im Schuljahr 2014 / 15 eintreten. Nr. 1bis dieses Erlasses wird ab 1. August 2014 angewendet.
+
 34
 35
 36
 37
 38
 39
+40
 
 4
 
@@ -219,3 +225,4 @@ Fassung gemäss VIII. Nachtrag.
 nGS 10–71 (sGS 215.15).
 Gegenstandslos infolge Zeitablaufs.
 nGS 40–57.
+nGS 2014-049.
