@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "415.100"
 title: "Legge sulle scuole professionali"
 lang: "it"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/123551/it"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/123554/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22229"
 format: "pdf"
 ---
@@ -65,10 +65,10 @@ professioni, scuole o istituti scolastici, comprendenti rappresentanti delle org
 del lavoro.
 Regolamenti
 8
-1Il Consiglio di Stato emana i regolamenti d’applicazione e le regolamentazioni delegate
+1Il Consiglio di Stato emana i regolamenti d’applicazione e le regolamentazioni
 Art. 5
-dal diritto federale in materia di formazione professionale, con facoltà di delega delle proprie
-competenze alle istanze ad esso subordinate.
+delegate dal diritto federale in materia di formazione professionale, con facoltà di delega delle
+proprie competenze alle istanze ad esso subordinate.
 1
 
 Capitolo modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
@@ -97,6 +97,7 @@ modalità d’ammissione, misure disciplinari, materie, opzioni e programmi d’
 modalità di promozione e d’esame possono essere delegati al regolamento interno e ai piani di
 studio elaborati dagli istituti.
 Corsi
+
 9
 
 1Ogni istituto organizza, secondo necessità, con la collaborazione delle organizzazioni
@@ -106,8 +107,8 @@ perfezionamento, di riqualificazione e di reinserimento, adottando ove possibile
 unità capitalizzabili.
 2Presso ogni istituto possono essere organizzati, a tempo pieno o parallelamente a un’attività
 professionale, corsi di pretirocinio, di preparazione o propedeutici, segnatamente in presenza di
-una sufficiente domanda di allievi provenienti da curricoli non coordinati e interessati a conseguire i
-requisiti d’ammissione.
+una sufficiente domanda di allievi provenienti da curricoli non coordinati e interessati a conseguire
+i requisiti d’ammissione.
 
 Calendario
 1Il calendario scolastico si applica alle scuole professionali con le eccezioni dettate da
@@ -147,8 +148,8 @@ Scuole professionali private
 16
 1Il Consiglio di Stato può riconoscere gli esami rispettivamente proporre alla
 Art. 10
-Confederazione il riconoscimento degli esami di scuole private che offrono il conseguimento di titoli
-o di abilitazioni riconosciuti dal Cantone o dalla Confederazione quando lo giustifichino l’utilità
+Confederazione il riconoscimento degli esami di scuole private che offrono il conseguimento di
+titoli o di abilitazioni riconosciuti dal Cantone o dalla Confederazione quando lo giustifichino l’utilità
 8
 
 Art. modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
@@ -223,13 +224,12 @@ c) le scuole medie professionali (SMP) o corsi di preparazione alla maturità pr
 professionale (PAP);
 d) le scuole di musica (SPM) e d’arte, segnatamente il liceo artistico (LA);
 e) le scuole del pretirocinio (SPT).
+2La scuola cantonale di commercio, classificata come scuola media superiore in quanto istituto a
+vocazione liceale che rilascia un attestato di maturità cantonale che consente l’accesso agli studi
+universitari, viene considerata assimilabile alle SMC, nella misura in cui rilascia anche l’attestato
 24
+federale di capacità per impiegati di commercio in base alle vigenti normative federali.
 
-Persona di riferimento
-25
-1Persona di riferimento per le persone in formazione in una scuola professionale di
-Art. 14
-base è il docente di classe.
 17
 
 Nota marginale modificata dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
@@ -246,19 +246,23 @@ Nota marginale modificata dalla L 17.3.2009; in vigore con l’anno scolastico 2
 23
 Art. modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
 24
-Nota marginale modificata dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
-25
-Art. modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
+Cpv. introdotto dalla L 15.4.2014; in vigore dal 1.8.2014 - BU 2014, 312.
 18
 
-2Il docente di classe coordina eventuali provvedimenti all’indirizzo delle persone in formazione con
+25
 
+Persona di riferimento
+26
+1Persona di riferimento per le persone in formazione in una scuola professionale di
+Art. 14
+base è il docente di classe.
+2Il docente di classe coordina eventuali provvedimenti all’indirizzo delle persone in formazione con
 gli altri operatori della formazione, segnatamente con l’ispettore del tirocinio, con il docente di
 sostegno individuale o con il docente mediatore dell’istituto.
-26
+27
 
 Gratuità delle scuole secondarie
-27
+28
 1L’insegnamento è gratuito per gli allievi domiciliati nel Cantone o che sono a tirocinio o
 Art. 15
 fanno pratica presso un’azienda con sede nel Cantone.
@@ -266,36 +270,36 @@ fanno pratica presso un’azienda con sede nel Cantone.
 disposizione dalla scuola sono a carico degli allievi, avuto riguardo che questo sia equilibrato.
 3Per le scuole di cui all’art. 13 lett. b e d il Consiglio di Stato può adottare una tassa di frequenza.
 Delega dell’insegnamento
-28
-per apprendisti
 29
+per apprendisti
+30
 Art. 16
 Il Consiglio di Stato può delegare alle organizzazioni del mondo del lavoro
 l’insegnamento obbligatorio e facoltativo agli apprendisti, segnatamente nell’ambito di corsi
 specializzati intercantonali.
 Scuole professionali di base a tempo pieno
-30
-(SAM e SAA, SMC, SS)
 31
+(SAM e SAA, SMC, SS)
+32
 1
 Art. 17
-Fra la scuola professionale di base a tempo pieno e il rappresentante legale dell’allievo
-è stipulato un regolare contratto di tirocinio o un contratto di formazione.
+Fra la scuola professionale di base a tempo pieno e il rappresentante legale
+dell’allievo è stipulato un regolare contratto di tirocinio o un contratto di formazione.
 2La formazione pratica può comprendere un periodo di attività presso un’azienda idonea,
 concordato tra quest’ultima e la direzione della scuola, oppure presso un’azienda di pratica.
-32
+33
 
 Maturità di diritto cantonale
-33
+34
 Art. 18
 Sono istituite, di diritto cantonale:
 a) la maturità professionale, analoga alla maturità professionale di diritto federale, per le
 professioni non regolate dalla legge federale;
 b) la maturità artistica.
 Ammissione alle SMP e scuole professionali di base
-34
-a tempo pieno
 35
+a tempo pieno
+36
 1Alle SMP, ai curricoli di maturità delle SAM e della SAA, alle SMC e alle scuole
 Art. 19
 specializzate sono ammessi gli allievi con la licenza dalla scuola media che soddisfano le
@@ -304,48 +308,46 @@ devono sottoporsi ad un esame.
 2Impiegati e operai qualificati o persone maggiorenni sono ammessi alle stesse scuole con una
 nota complessiva d’esame finale di tirocinio specifica o, per decisione delle direzioni, sulla base di
 altre loro qualifiche.
-36
+37
 
 Capitolo terzo
 Scuole specializzate superiori
 Elenco delle scuole specializzate
-37
-superiori
 38
-1Nel Cantone sono scuole specializzate superiori:
-Art. 20
+superiori
+25
+
+Nota marginale modificata dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
+Art. modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
+27
+Nota marginale modificata dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
+28
+Art. modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
+29
+Nota marginale modificata dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
+30
+Art. modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
+31
+Nota marginale modificata dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
+32
+Art. modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
+33
+Nota marginale modificata dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
+34
+Art. modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
+35
+Nota marginale modificata dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
+36
+Art. modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
+37
+Capitolo modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
 26
 
-Nota marginale modificata dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
-Art. modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
-28
-Nota marginale modificata dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
-29
-Art. modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
-30
-Nota marginale modificata dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
-31
-Art. modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
-32
-Nota marginale modificata dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
-33
-Art. modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
-34
-Nota marginale modificata dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
-35
-Art. modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
-36
-Capitolo modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
-37
-Nota marginale modificata dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
-38
-Art. modificato dalla L 17.3.2009; in vigore dall’anno scolastico 2009/2010 - BU 2009, 241; precedente
-modifica: BU 2002, 32.
-27
+39
 
-a)
-
-le scuole specializzate superiori di tecnica (SSST), con cicli di formazione e studi postdiploma
+1Nel Cantone sono scuole specializzate superiori:
+Art. 20
+a) le scuole specializzate superiori di tecnica (SSST), con cicli di formazione e studi postdiploma
 segnatamente nelle specializzazioni di:
 1. tecnica delle macchine, elettrotecnica e tecnica aziendale;
 2. edilizia, tecnica degli edifici e chimica e biologia;
@@ -370,106 +372,112 @@ b. tecnica di radiologia medica;
 c. podologia;
 d. tecnica di sala operatoria;
 e) le scuole specializzate superiori di arti e arti applicate, con cicli di formazione e studi
-postdiploma, presso la Scuola superiore d’arte applicata, segnatamente nella specializzazione
-di arte applicata, indirizzi di grafica digitale e disegno industriale.
+postdiploma, presso la Scuola superiore d’arte applicata, segnatamente nella
+specializzazione di arte applicata, indirizzi di grafica digitale e disegno industriale.
 2Nel Cantone sono assimilati alle scuole professionali superiori i centri di formazione per adulti,
 segnatamente:
 a) il Centro di formazione dei formatori, per la formazione degli operatori della formazione
 professionale di base pratica;
-b) il Centro di formazione per enti locali, per la formazione del personale amministrativo negli enti
-locali;
+b) il Centro di formazione per enti locali, per la formazione del personale amministrativo negli
+enti locali;
 c) i Corsi per adulti.
 3Nelle scuole specializzate superiori i corsi possono essere organizzati per la frequenza a tempo
 pieno (TP) o parallela all’esercizio di un’attività professionale (PAP).
-39
+40
 
 Tasse
-40
+41
 Art. 21
 Per la frequenza di scuole specializzate superiori i regolamenti possono prevedere
 tasse scolastiche a parziale copertura dei costi, dedotti i contributi pubblici, e nei limiti concordati
 intercantonalmente.
-41
+42
 
 Capitolo quarto
 Formazione dei docenti delle scuole professionali
-42
+43
 
 Docenti
-43
+44
 1I docenti delle scuole professionali sono di regola abilitati e aggiornati dall’Istituto
 Art. 22
 universitario federale per la formazione professionale.
 2Durante l’abilitazione i docenti sono retribuiti secondo disposizioni del Consiglio di Stato.
-3In caso di cessazione volontaria o per colpa propria dell’insegnamento prima di sei anni dal
-termine dell’abilitazione, può essere chiesto, ai docenti che hanno beneficiato di retribuzione
-durante la medesima, il rimborso delle spese secondo regolamento o accordi preventivi.
-Altre collaborazioni con l’IUFFP
-39
 
-44
+38
 
 Nota marginale modificata dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
+Art. modificato dalla L 17.3.2009; in vigore dall’anno scolastico 2009/2010 - BU 2009, 241; precedente
+modifica: BU 2002, 32.
+40
+Nota marginale modificata dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
+41
 Art. modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241; precedenti
 modifiche: BU 1997, 226 e 326; BU 2002, 32.
-41
-Capitolo modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
 42
-Nota marginale modificata dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
+Capitolo modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
 43
-Art. modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
-44
 Nota marginale modificata dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
-40
+44
+Art. modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
+39
 
+3In caso di cessazione volontaria o per colpa propria dell’insegnamento prima di sei anni dal
+
+termine dell’abilitazione, può essere chiesto, ai docenti che hanno beneficiato di retribuzione
+durante la medesima, il rimborso delle spese secondo regolamento o accordi preventivi.
 45
 
+Altre collaborazioni con l’IUFFP
+46
 1Il Cantone collabora con l’Istituto universitario federale per la formazione professionale
 Art. 23
 nell’ambito della ricerca, di studi e di progetti pilota relativi alle scuole professionali.
 2Il Cantone può affidare all’Istituto compiti di valutazione di innovazioni e di sperimentazioni nella
 scuola.
-46
+47
 
 Capitolo quinto
 Commissioni
 
 Commissione cantonale di
-47
-maturità professionale
 48
-1Il Consiglio di Stato istituisce una Commissione cantonale di maturità professionale.
+maturità professionale
+49
+1
 Art. 24
+Il Consiglio di Stato istituisce una Commissione cantonale di maturità professionale.
 2La Commissione è organo consultivo del Dipartimento per le questioni inerenti alla maturità
 professionale.
-49
+50
 
 Capitolo quintobis
 Rimedi di diritto
 
 Autorità di ricorso
-50
+51
 Art. 24a Per i rimedi di diritto si applica l’articolo 38 della legge sull’orientamento scolastico e
 professionale e sulla formazione professionale continua del 4 febbraio 1998.
-51
+52
 
 Capitolo sesto
 Disposizioni transitorie
-52
+53
 
 Disposizioni transitorie
-53
+54
 Art. 25
 I cicli di studio delle scuole professionali di base e specializzate superiori che hanno
-iniziato secondo il diritto previgente si concludono secondo lo stesso, segnatamente i cicli di studio:
+iniziato secondo il diritto previgente si concludono secondo lo stesso, segnatamente i cicli di
+studio:
 a) delle scuole specializzate superiori;
 b) della scuola superiore per le formazioni sanitarie.
-54
+55
 
 Capitolo settimo
 Disposizioni finali
 Entrata in vigore
-55
+56
 1Trascorso il termine per l’esercizio del diritto di referendum, la presente legge,
 Art. 26
 unitamente al suo allegato di modifica di altre leggi, è pubblicata nel Bollettino ufficiale delle leggi e
@@ -479,27 +487,28 @@ degli atti esecutivi.
 leggi e degli atti esecutivi del Cantone Ticino ed entra in vigore il 1° gennaio 1997.
 
 Pubblicata nel BU 1996, 461.
-
 45
 
+Nota marginale modificata dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
 Art. modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
-Capitolo modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
 47
-Nota marginale modificata dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
+Capitolo modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
 48
-Art. modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
-49
-Capitolo introdotto dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 474.
-50
-Art. introdotto dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 474.
-51
-Capitolo modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
-52
 Nota marginale modificata dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
-53
+49
 Art. modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
-54
+50
+Capitolo introdotto dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 474.
+51
+Art. introdotto dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 474.
+52
 Capitolo modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
+53
+Nota marginale modificata dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
+54
+Art. modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
 55
+Capitolo modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
+56
 Art. modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
 46
