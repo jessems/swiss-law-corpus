@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "131.1"
 title: "Gesetz über die Gemeinden"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/89463/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/89467/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18063"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 131.1
 
 Gesetz über die Gemeinden
-vom 5. Mai 1999 (Stand 1. Januar 2011)
+vom 5. Mai 1999 (Stand 1. August 2014)
 
 1. Geltungsbereich
 § 1
@@ -66,7 +66,8 @@ Wahl der Rechnungsprüfungskommission;
 Genehmigung des Voranschlages und Festsetzung des Steuerfusses;
 9.
 Genehmigung der Jahresrechnung.
-2 Die Gemeindeordnung kann Geschäfte gemäss Absatz 1 Ziffern 6 bis 9 auf das Gemeindeparlament übertragen.
+2 Die Gemeindeordnung kann Geschäfte gemäss Absatz 1 Ziffern 6 bis 9 auf das
+Gemeindeparlament übertragen.
 § 4
 Weitere Zuständigkeiten
 1 Die Gemeindeordnung bestimmt die weiteren Zuständigkeiten der Stimmberechtigten.
@@ -116,7 +117,8 @@ Traktanden
 § 10
 Anträge zu nicht traktandierten Geschäften
 1 Anträge zu nicht traktandierten Geschäften können mit einfachem Mehr der Stimmenden erheblich erklärt werden.
-2 Erheblich erklärte Anträge gehen zur Prüfung und Berichterstattung an die Gemeindebehörde.
+2 Erheblich erklärte Anträge gehen zur Prüfung und Berichterstattung an die
+Gemeindebehörde.
 3 Die Gemeindeordnung bestimmt die Frist, innert der ein Antrag der Abstimmung
 zu unterbreiten ist.
 § 11
@@ -130,8 +132,9 @@ gewähren.
 Abstimmungen und Wahlen
 1 Abstimmungen und Wahlen richten sich nach dem Gesetz über das Stimm- und
 Wahlrecht1)
-2 Für Konsultativabstimmungen ist das Gesetz über das Stimm- und Wahlrecht nicht
-verbindlich.
+2 Die Gemeindebehörde kann zu Angelegenheiten im Kompetenzbereich der
+Gemeinde Konsultativabstimmungen durchführen. Für diese ist das Gesetz über das
+Stimm- und Wahlrecht nicht verbindlich. Der Rechtsmittelweg ist ausgeschlossen. *
 § 13
 Initiative
 1 Die Gemeindeordnung kann vorsehen, dass ein Fünftel oder ein bestimmter kleinerer Teil der Stimmberechtigten den Erlass, die Änderung oder die Aufhebung von
@@ -166,8 +169,8 @@ Stimme und Antragsrecht teil.
 § 16
 Volksabstimmung
 1 Die Gemeindeordnung bestimmt die Beschlüsse des Gemeindeparlamentes, die der
-obligatorischen oder fakultativen Volksabstimmung unterliegen. Der Voranschlag
-ist mindestens der fakultativen Volksabstimmung zu unterstellen.
+obligatorischen oder fakultativen Volksabstimmung unterliegen. Der Voranschlag ist
+mindestens der fakultativen Volksabstimmung zu unterstellen.
 2 Das Begehren um Durchführung einer Volksabstimmung kommt zustande, wenn
 ein Zehntel oder ein in der Gemeindeordnung festgesetzter kleinerer Teil der Stimmberechtigten die Abstimmung verlangt.
 3 Die Gemeindeordnung kann ein Behördenreferendum vorsehen.
@@ -216,14 +219,14 @@ Haushaltführung
 1 Die Gemeindebehörde führt den Gemeindehaushalt.
 § 23
 Rechnungswesen
-1 Der Regierungsrat erlässt Vorschriften über das Rechnungswesen der Gemeinden 1).
+1 Der Regierungsrat erlässt Vorschriften über das Rechnungswesen der Gemeinden 2).
 § 24
 Rechnungsprüfung
 1 Die Prüfung der Jahresrechnung und der Buchhaltung obliegt einer verwaltungsunabhängigen Rechnungsprüfungskommission.
 2 Die Kommission ist berechtigt, die Vorlage der Bücher und Belege und alle Auskünfte zu verlangen, soweit sie dies für eine einwandfreie Prüfung als notwendig erachtet. Sie hat insbesondere Einsicht in die Staatssteuertabelle und die Rückstandsliste, nicht aber in die Steuerakten.
 § 25 *
 
-1)
+2)
 
 …
 
@@ -242,7 +245,8 @@ Organisatorische Verselbständigung
 § 27
 Öffentlich-rechtliche Unternehmen
 1 Die Politischen Gemeinden können Gemeindeaufgaben öffentlich-rechtlichen Körperschaften, Anstalten oder Stiftungen übertragen.
-2 Der Haushalt richtet sich nach den Vorschriften über das Rechnungswesen der Gemeinden1). Das Reglement kann eigene Abschreibungsvorschriften vorsehen.
+2 Der Haushalt richtet sich nach den Vorschriften über das Rechnungswesen der
+Gemeinden1). Das Reglement kann eigene Abschreibungsvorschriften vorsehen.
 § 28
 Privatrechtliche Unternehmen
 1 Die Politischen Gemeinden können Gemeindeaufgaben privatrechtlichen Unternehmen übertragen.
@@ -250,7 +254,7 @@ Privatrechtliche Unternehmen
 § 29
 Vertrag
 1 Die Übertragung von Gemeindeaufgaben auf öffentlich-rechtliche oder privatrechtliche Unternehmen ist in einem Vertrag schriftlich zu regeln.
-2 Bestehende Verhältnisse ohne schriftliche Verträge sind innert fünf Jahren seit Inkrafttreten dieses Gesetzes zu regeln. Kommt innert dieser Frist kein schriftlicher
+2 Bestehende Verhältnisse ohne schriftliche Verträge sind innert fünf Jahren seit In krafttreten dieses Gesetzes zu regeln. Kommt innert dieser Frist kein schriftlicher
 Vertrag zustande, trifft das Departement die notwendigen Anordnungen.
 § 30
 Rückübertragung
@@ -274,13 +278,15 @@ Gesetz über die Gemeinden (GemG)
 
 131.1
 
-Die Wahl der Gemeindebehörden wird nach dem Beschluss der zuständigen kantonalen Instanz, aber vor dem Inkrafttreten der Neubildung, durchgeführt.
+Die Wahl der Gemeindebehörden wird nach dem Beschluss der zuständigen kanto nalen Instanz, aber vor dem Inkrafttreten der Neubildung, durchgeführt.
 2
 
 § 32
 Grenzbereinigungen
 1 Die Gemeindebehörde beschliesst Grenzbereinigungen.
-2 Der Regierungsrat kann Grenzbereinigungen gegen den Willen der beteiligten Gemeinden anordnen, wenn ein öffentliches oder vermessungstechnisches Interesse besteht und keine Gemeinde erheblich benachteiligt wird.
+2 Der Regierungsrat kann Grenzbereinigungen gegen den Willen der beteiligten
+Gemeinden anordnen, wenn ein öffentliches oder vermessungstechnisches Interesse
+besteht und keine Gemeinde erheblich benachteiligt wird.
 § 33
 Gemeindepersonal
 1 Soweit keine kantonalen Regelungen zur Anwendung kommen und die Gemeinden
@@ -309,7 +315,8 @@ Wahrung des Ausstandes;
 Beschlüsse, bei Abstimmungen und Wahlen auch das Ergebnis;
 7.
 bei Gemeindeversammlungen und Parlamentssitzungen den Verhandlungsablauf in summarischer Form sowie die Anträge und Namen der Antragstellenden.
-3 Die Protokolle der Gemeindeversammlung und der öffentlichen Sitzungen des Gemeindeparlamentes stehen den Stimmberechtigten zur Einsicht offen.
+3 Die Protokolle der Gemeindeversammlung und der öffentlichen Sitzungen des
+Gemeindeparlamentes stehen den Stimmberechtigten zur Einsicht offen.
 § 36
 Archiv
 1 Die Gemeinde führt ein Archiv.
@@ -337,7 +344,7 @@ sich an Unternehmen beteiligen.
 § 38
 Pflicht zur Zusammenarbeit
 1 Der Regierungsrat kann Gemeinden zur vertraglichen Zusammenarbeit verpflichten, wenn sonst die Erfüllung einer bestimmten Aufgabe nicht gewährleistet ist.
-2 Der Regierungsrat setzt den Gemeinden Frist zur Ausarbeitung eines Zusammenar beitsvertrages.
+2 Der Regierungsrat setzt den Gemeinden Frist zur Ausarbeitung eines Zusammenarbeitsvertrages.
 3 Kommt innert Frist keine Einigung zustande, trifft der Regierungsrat die notwendigen Anordnungen.
 
 3.2. Zweckverbände
@@ -435,7 +442,9 @@ sind.
 Übereinstimmung mit der Politischen Gemeinde
 1 In jeder Politischen Gemeinde besteht höchstens eine Bürgergemeinde. Diese trägt
 den Namen der Politischen Gemeinde.
-2 Der Bürgergemeinde gehören die in der Politischen Gemeinde wohnhaften Gemeindebürger und Gemeindebürgerinnen an, die das Anteilsrecht am Bürgergut besitzen.
+2 Der Bürgergemeinde gehören die in der Politischen Gemeinde wohnhaften
+Gemeindebürger und Gemeindebürgerinnen an, die das Anteilsrecht am Bürgergut
+besitzen.
 § 48
 Zusammenschluss von Bürgergemeinden
 1 Bestehen in einer Politischen Gemeinde mehrere Bürgergemeinden, haben sich diese zusammenzuschliessen.
@@ -462,8 +471,7 @@ Gesetz über die Gemeinden (GemG)
 
 § 50
 Nutzung des Bürgergutes
-1 Die Verwaltung und Nutzung des Bürgergutes richtet sich nach der Ertragskraft
-unter Wahrung der Substanz.
+1 Die Verwaltung und Nutzung des Bürgergutes richtet sich nach der Ertragskraft unter Wahrung der Substanz.
 2 Die Gemeindeordnung legt die weiteren Grundsätze der Verwaltung und Nutzung
 fest.
 § 51
@@ -487,9 +495,8 @@ Rechtes Rekurs erheben gegen:
 1.
 allgemein verbindliche Erlasse aller Gemeindeorgane;
 2.
-Beschlüsse der obersten Gemeindeorgane im Einzelfall, die keine anfechtbaren Entscheide im Sinne des Gesetzes über die Verwaltungsrechtspflege 1)
-sind.
-2 Im übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspfle ge.
+Beschlüsse der obersten Gemeindeorgane im Einzelfall, die keine anfechtbaren Entscheide im Sinne des Gesetzes über die Verwaltungsrechtspflege 1) sind.
+2 Im übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege.
 § 54
 Aufsichtsrechtliche Massnahmen des Departements
 1 Das Departement eröffnet eine aufsichtsrechtliche Untersuchung aufgrund einer
@@ -516,7 +523,7 @@ ersatzweise Anordnungen treffen.
 
 § 55
 Genehmigungspflicht
-1 Reglemente der Gemeinden bedürfen der Genehmigung, soweit dies in der Verfassung oder einem Gesetz vorgesehen ist.
+1 Reglemente der Gemeinden bedürfen der Genehmigung, soweit dies in der Verfas sung oder einem Gesetz vorgesehen ist.
 2 Genehmigungsbedürftige Reglemente können beim Departement zur Vorprüfung
 eingereicht werden.
 
@@ -574,8 +581,10 @@ Gesetz über die Gemeinden (GemG)
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 § 1a
 § 3 Abs. 1, 7.
+§ 12 Abs. 2
 § 25
 § 58
 § 58a
@@ -583,27 +592,35 @@ Element
 14
 
 Beschluss
+05.05.1999
 07.05.2003
 20.12.2000
+12.02.2014
 31.08.2005
 07.05.2003
 07.05.2003
 
 Inkrafttreten
+01.01.2000
 01.01.2004
 01.01.2002
+01.08.2014
 01.01.2006
 01.01.2004
 01.01.2004
 
 Änderung
+Erstfassung
 eingefügt
 aufgehoben
+geändert
 aufgehoben
 
 Amtsblatt
+ABl. 36/1999
 ABl. 19/2003
 ABl. 1/2001
+ABl. 8/2014
 ABl. 36/2005
 ABl. 19/2003
 ABl. 19/2003
