@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "431.100"
 title: "Regolamento delle borse di studio"
 lang: "it"
-version: "2013-06-21"
-source: "https://www.lexfind.ch/tolv/121119/it"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/121121/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21909"
 format: "pdf"
 ---
@@ -227,7 +227,9 @@ come agli art. 6, 7, 8 e 11.
 4Nel caso di coppie con figli a carico, siano essi coniugati, conviventi o vincolati da un’unione
 domestica registrata, il massimo di cui al cpv. 3 è aumentato di fr. 4’000.–. Per ogni figlio a carico
 è inoltre previsto un supplemento di fr. 4’000.–.
-5L’assegno è versato se risulta di almeno fr. 1’000.–.
+5L’assegno è versato se risulta di almeno fr. 1’000.– per formazioni di grado secondario II e di
+1
+almeno fr. 1’500.– per formazioni di grado terziario.
 Indipendenza dai genitori
 1L’indipendenza economica è riconosciuta al richiedente che cumulativamente:
 Art. 11
@@ -271,11 +273,13 @@ Condizioni
 1L’aiuto finanziario può essere concesso per studi fuori Cantone in presenza di
 Art. 16
 comprovate necessità sportive o artistiche che non possono essere soddisfatte con la frequenza in
+1
+
+Cpv. modificato dal R 13.5.2014; in vigore dall’anno scolastico 2014-2015 - BU 2014, 237.
+
 Ticino e, per gli sportivi d’élite, di un’attestazione rilasciata dalle federazioni sportive sullo statuto
 di sportivo d’élite.
-
 2La Divisione della scuola, per il tramite dell’Ufficio dell’educazione fisica scolastica e la Divisione
-
 della formazione professionale sono competenti per definire la qualifica di sportivo d’élite e per
 accertare la necessità di uno studio fuori Cantone.
 3La Divisione della scuola e la Divisione della formazione professionale sono competenti per
@@ -460,7 +464,7 @@ sull’efficacia delle borse di studio.
 3L’Ufficio, gli istituti e gli organi scolastici cantonali collaborano per informare i possibili richiedenti
 e le loro famiglie.
 Domanda
-1
+2
 1La domanda di borsa di studio è presentata, mediante l’apposito formulario, dal
 Art. 28
 richiedente e dev’essere sottoscritta anche dai suoi genitori, dall’eventuale coniuge, partner
@@ -468,7 +472,7 @@ registrato o partner convivente e altro rappresentante legale. Se il richiedente
 domanda è presentata, in sua vece, dai suoi genitori o da chi detiene l’autorità parentale oppure,
 in caso di tutela, dal tutore.
 
-1
+2
 
 Art. modificato dal R 26.9.2012; in vigore dal 28.9.2012 - BU 2012, 462.
 
@@ -480,9 +484,9 @@ conclusione della formazione non vengono prese in considerazione.
 3Per le formazioni nel Cantone che iniziano nel mese di agosto il termine è prorogato sino al 30
 settembre dell’anno scolastico in corso.
 Allegati, autorizzazioni e
-2
-accertamenti
 3
+accertamenti
+4
 1Alla domanda devono essere allegati l’ultima tassazione fiscale del richiedente, di
 Art. 29
 entrambi i genitori, dell’eventuale coniuge, partner registrato o partner convivente.
@@ -497,7 +501,7 @@ chieste sono ancora insufficienti, la domanda viene respinta, riservato il capov
 4Ove il richiedente fosse oggettivamente impossibilitato a produrre tutta la documentazione e le
 autorizzazioni chieste, l’Ufficio può chiedere le informazioni mancanti all’autorità tributaria. Qualora
 ciò fosse inattuabile o la richiesta risultasse infruttuosa, a titolo eccezionale la decisione può
-4
+5
 essere presa sulla base dei soli dati disponibili.
 5Il richiedente di borsa di studio ha l’obbligo di comunicare all’Ufficio ogni cambiamento negli studi
 o nella condizione economica.
@@ -532,13 +536,13 @@ Una decisione anteriore, cresciuta in giudicato, è sottoposta a riesame qualora
 richiedente sia venuto a conoscenza di fatti nuovi rilevanti che non potevano essere prodotti in
 precedenza.
 Capitolo dodicesimo
-2
+3
 
 Nota marginale modificata dal R 26.9.2012; in vigore dal 28.9.2012 - BU 2012, 462.
 Art. modificato dal R 26.9.2012; in vigore dal 28.9.2012 - BU 2012, 462.
-4
+5
 Cpv. modificato dal R 18.6.2013; in vigore dal 21.6.2013 - BU 2013, 282.
-3
+4
 
 Disposizioni transitorie e finali
 Norma transitoria
