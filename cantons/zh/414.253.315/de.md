@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.315"
 title: "Studienordnung für den Masterstudiengang in Life Sciences des Departements Life Sciences und Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/132903/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/132906/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23678"
 format: "pdf"
 ---
@@ -18,16 +18,16 @@ für den Masterstudiengang in Life Sciences
 des Departements Life Sciences und Facility
 Management an der Zürcher Hochschule
 für Angewandte Wissenschaften
-(vom 14. Mai 2009)1
+(vom 20. März 2014)1, 2
 Die Hochschulleitung,
-gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 20082,
+gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 20083,
 beschliesst:
 
 A. Allgemeine Bestimmungen
-§ 1. 1 Diese Studienordnung* mit Anhang regelt in Ergänzung Gegenstand
-zur Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge
-an der ZHAW vom 29. Januar 2008 (RPO)2 den Masterstudiengang in
-Life Sciences.
+§ 1. 1 Diese Studienordnung* mit Anhang regelt in Ergänzung zur Gegenstand
+Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an
+der ZHAW vom 29. Januar 2008 (RPO)3 den Masterstudiengang in Life
+Sciences.
 2 Der Masterstudiengang wird in Kooperation mit der Berner Fachhochschule (BFH), der Fachhochschule Nordwestschweiz (FHNW)
 sowie der Haute Ecole Spécialisée de la Suisse occidentale (HES-SO)
 durchgeführt.
@@ -35,13 +35,14 @@ durchgeführt.
 genden Modulen, werden in einem Anhang geregelt.
 § 3. 1 Das Masterstudium wird als Vollzeit- und als Teilzeitstu- Studienform
 dium geführt.
-2 Der Regelstudienverlauf entspricht dem Vollzeitstudium, das ein
-jährliches Arbeitspensum von durchschnittlich 60 Credits umfasst.
-
+2 Die Studierenden legen die Abfolge der Module und die Belegung pro Semester im Rahmen des Angebots fest. Die zu besuchenden
+Module werden in einer Studienvereinbarung festgehalten, welche
+durch die Studiengangleitung bewilligt wird.
 * Diese Studienordnung in Kombination mit der Rahmenprüfungsordnung für
-Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften vom 29. Januar 2008 entspricht inhaltlich der Rahmenstudienordnung für den Master of Science in Life Sciences vom 28. März 2008,
-der von den Kooperationspartnern des Masterstudiengangs erarbeitet wurde.
-1. 10. 09 - 66
+Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte
+Wissenschaften vom 29. Januar 2008 entspricht inhaltlich der Rahmenstudienordnung für den Master of Science in Life Sciences vom 15. Mai 2008, der von den
+Kooperationspartnern des Masterstudiengangs erarbeitet wurde.
+1. 7. 14 - 85
 
 1
 
@@ -49,9 +50,7 @@ der von den Kooperationspartnern des Masterstudiengangs erarbeitet wurde.
 
 Masterstudiengang in Life Sciences an der ZHAW
 
-3 Studierende im Teilzeitstudium legen die Abfolge der Module
-und die Belegung pro Semester im Rahmen des Angebots fest.
-4 Ein Wechsel vom Vollzeit- ins Teilzeitstudium und umgekehrt ist
+3 Ein Wechsel vom Vollzeit- ins Teilzeitstudium und umgekehrt ist
 schriftlich bei der Studienleitung zu beantragen.
 
 Studiendauer
@@ -75,13 +74,15 @@ Zulassungsbedingungen
 § 7. 1 Zum Masterstudium wird zugelassen, wer
 a. einen Bachelorabschluss in einer Studienrichtung gemäss Anhang
 erworben und mit dem Grade A, B oder mindestens der Note 5,0
-abgeschlossen hat, oder
+abgeschlossen hat oder
 b. über einen gleichwertigen Hochschulabschluss mit Bewertungen
 gemäss lit. a verfügt.
 2 Die Aufnahme an einer der Hochschulen der Kooperationspartner ist nicht auf eine andere Hochschule oder eine andere Vertiefung
 derselben Hochschule übertragbar.
 
-Eignungsprüfung
+Eignungsprüfung, Auflagen
+und Ergänzungsleistungen
+zur Zulassung
 
 § 8. 1 Studieninteressierte, die die Aufnahmebedingungen nicht
 vollständig, aber weitgehend erfüllen, können eine Eignungsprüfung
@@ -92,7 +93,10 @@ ablegen.
 5 Ist die Eignungsprüfung bestanden, wird während der nächsten
 zwei Jahre ein Studienplatz zur Verfügung gestellt. Danach ist das
 Zulassungsverfahren erneut zu durchlaufen.
-
+6 Bei Bewerberinnen und Bewerbern, die die Aufnahmebedingungen nicht vollständig erfüllen, kann die Vertiefungsleitung in Absprache
+mit der Studiengangleitung zusätzliche Auflagen in der Form von abgestimmten Kompetenznachweisen oder Ergänzungsleistungen für die
+Zulassung in den einzelnen Vertiefungsrichtungen vorsehen. Diese
+müssen spätestens im Verlauf des ersten Studienjahres erfüllt werden.
 2
 
 Masterstudiengang in Life Sciences an der ZHAW
@@ -100,47 +104,39 @@ Masterstudiengang in Life Sciences an der ZHAW
 414.253.315
 
 § 9. 1 Die ZHAW kann im Anhang zusätzliche Zulassungsvoraus- Zusätzliche
-Zulassungssetzungen für die einzelnen Vertiefungsrichtungen vorsehen.
-voraussetzungen
-2 Von fremdsprachigen Kandidatinnen und Kandidaten kann der
+setzungen für die einzelnen Vertiefungsrichtungen vorsehen, die für Zulassungsvoraussetzungen
+alle Bewerberinnen und Bewerber gelten.
+2 Von fremdsprachigen Bewerberinnen und Bewerbern kann der
 Nachweis ausreichender Kenntnis der Unterrichtssprache oder der
 Unterrichtssprachen verlangt werden.
-§ 10. 1 Für die Vertiefungsrichtungen des Masterstudiengangs be- Einschränkung
+§ 10. 1 Für einzelne Vertiefungsrichtungen des Masterstudiengangs Einschränkung
 der Zulassung
-stehen Mindest-Teilnehmerzahlen.
+bestehen Mindest-Teilnehmerzahlen.
 2 Ist die Teilnehmerzahl für eine Vertiefungsrichtung zu gering,
 können Kandidatinnen und Kandidaten zurückgestellt werden.
 
 C. Studium
-§ 11. 1 Das Masterstudium ist modular aufgebaut. Es besteht aus Struktur des
-vier Modulkategorien. Die Kategorien bestehen aus Modulen, die sich Studiums
-a. Allgemein
-in Kurse unterteilen.
-2 Jedem Modul wird eine bestimmte Anzahl Credits zugewiesen.
-Ein Credit entspricht einer durchschnittlichen studentischen Arbeitsleistung von 30 Stunden.
-a.
-b.
-c.
-d.
-
-§ 12. Es bestehen folgende Modulkategorien:
-Allgemeine Grundlagen,
-Erweiterte Theoretische Grundlagen,
-Vertiefungsspezifische Module,
-Master Thesis.
-
-b. Modulkategorien
-
-§ 13. 1 Module können folgenden Modultypen zugeordnet werden: c. Modultypen
+§ 11. Das Masterstudium kann in den folgenden Vertiefungen Vertiefungen
+durchgeführt werden:
+a. Food and Beverage Innovation,
+b. Pharmaceutical Biotechnology,
+c. Chemistry for the Life Sciences oder
+d. Natural Resource Sciences.
+§ 12. Das Masterstudium ist modular aufgebaut. Es bestehen fol- Modulkategorien
+gende Modulkategorien:
+a. Entrepreneurial Skills,
+b. Advanced Life Science Skills,
+c. Specialisation Skills,
+d. Master Thesis.
+§ 13. 1 Module können folgenden Modultypen zugeordnet werden: Modultypen
 a. Pflichtmodule,
 b. Wahlpflichtmodule,
 c. Wahlmodule.
 2 Pflichtmodule sind Module, die für den Abschluss einer bestimmten Vertiefung zwingend besucht werden müssen.
 3 Wahlpflichtmodule sind Module, die in Absprache mit den Betreuenden der Master Thesis aus einer Gruppe von Modulen ausgewählt werden müssen.
-4 Wahlmodule können in den Vertiefungsrichtungen freiwillig belegt
-werden.
+4 Wahlmodule können in den Vertiefungsrichtungen freiwillig belegt werden.
 
-1. 10. 09 - 66
+1. 7. 14 - 85
 
 3
 
@@ -149,51 +145,49 @@ werden.
 Masterstudiengang in Life Sciences an der ZHAW
 
 Überzählige
-Module
-und Credits
+Module und
+Credits
 
 § 14. Überzählige Module und Credits werden nicht berücksichtigt.
 
 Anrechnung
-von Vorkenntnissen
-a. Bei Wechsel
-einer Vertiefungsrichtung
+von
+Vorkenntnissen
 
-§ 15. § 18 RPO gilt auch für den Wechsel einer Vertiefungsrichtung. Noten werden dabei übernommen.
-
-b. Master Thesis
-
-§ 16. Die Master Thesis muss an jener Hochschule verfasst werden, an der die Studierenden eingeschrieben sind. Eine Anrechnung
-ist nicht möglich.
-
-c. Bisherige
-Fachhochschulabschlüsse
-
-§ 17. 1 Studierenden mit einem Fachhochschulabschluss (FH) im
-Bereich der gewählten Vertiefungsrichtung kann eine mindestens
-zweijährige Arbeitserfahrung in einem für das Studienprofil relevanten Bereich mit maximal 30 Credits angerechnet werden.
+§ 15. 1 Studierenden mit einem Fachhochschulabschluss im Bereich der gewählten Vertiefungsrichtung kann eine mindestens zweijährige Arbeitserfahrung in einem für das Studienprofil relevanten
+Bereich mit maximal 30 Credits angerechnet werden.
 2 Der Abschluss eines Nachdiplomstudiums in Life Sciences, Wirtschaft oder einem verwandten Gebiet kann mit maximal 15 Credits
 angerechnet werden.
 
 D. Leistungskontrolle
-Kompetenznachweise
-
-§ 18. Kompetenznachweise werden als Einzel- oder Gruppenarbeiten erbracht. Formen von Kompetenznachweisen können sein:
-a. schriftliche oder mündliche Prüfungen,
-b. schriftliche Arbeiten, Übungen, Fallstudien, Berichte,
-c. Projektarbeiten,
-d. Referate.
-
 Master Thesis
 
-§ 19. 1 Der Masterstudiengang wird mit einer Thesis in der gewählten Vertiefungsrichtung abgeschlossen. Über begründete Ausnahmen
-entscheidet die Studienleitung.
-2 Die Master Thesis ist eine eigenständige Arbeit und muss als Einzelarbeit geleistet werden. Sie besteht aus einem mündlichen und
-einem schriftlichen Teil.
+§ 16. 1 Der Masterstudiengang wird mit einer Thesis in der gewählten Vertiefungsrichtung abgeschlossen. Über begründete Ausnahmen entscheidet die Studienleitung.
+2 Die Master Thesis ist eine eigenständige Arbeit und muss als Einzelarbeit geleistet werden. Sie besteht aus einem mündlichen und einem
+schriftlichen Teil.
 3 Mit der Master Thesis kann bereits bei Antritt des Studiums
 begonnen werden.
-4 Eine ungenügende Master Thesis kann einmal nachgebessert
-werden. Ist die Nachbesserung nicht erfolgreich, kann die Master Thesis einmal wiederholt werden.
+4 Für Leistungsnachweise in der Master Thesis kann eine einmalige
+Nachbesserung erbracht werden, wenn die Gesamtbeurteilung zwischen 3,50 und 3,99 liegt. Für eine erfolgreiche Nachbesserung wird die
+Note 4,00 erteilt. Wurde die Master Thesis mit der Note 3,49 oder
+tiefer bewertet oder wird die nachgebesserte Master Thesis erneut als
+ungenügend beurteilt, muss sie wiederholt werden.
+
+Festlegung der
+Bedingungen
+der Leistungskontrolle
+
+§ 17. 1 Die Studiengangleitung legt die Bedingungen der Kompetenznachweise der Vertiefungen fest:
+a. Specialisation Skills,
+b. Master Thesis.
+2 Der Leitungsausschuss des Kooperationsmasters legt die Bedingungen der Kompetenznachweise für die Entrepreneurial Skills und
+die Advanced Life Science Skills fest.
+
+Bewertung der
+Kompetenznachweise
+
+§ 18. Kompetenznachweise werden durch die Prüfenden oder
+speziell damit beauftragte Personen bewertet.
 
 4
 
@@ -201,19 +195,9 @@ Masterstudiengang in Life Sciences an der ZHAW
 
 414.253.315
 
-§ 20. 1 Die Studienleitung legt die Bedingungen der Kompetenz- Festlegung der
-Bedingungen
-nachweise der Vertiefung fest.
-der Leistungs2 Der Leitungsausschuss des Kooperationsmasters legt die Bedinkontrolle
-gungen der Kompetenznachweise für die Allgemeinen Grundlagen
-und die Erweiterten Theoretischen Grundlagen fest.
-§ 21. Kompetenznachweise werden durch die Prüfenden oder Bewertung
-der Kompetenzspeziell damit beauftragte Personen bewertet.
-nachweise
-
-§ 22. Für die Bewertung von Leistungen der Studierenden sind Bewertungssystem
+§ 19. Für die Bewertung von Leistungen der Studierenden sind Bewertungssystem
 Noten oder ECTS-Grades von A bis F zulässig.
-§ 23. 1 Mündliche Prüfungen finden unter Beizug von Expertin- Expertinnen
+§ 20. 1 Mündliche Prüfungen finden unter Beizug von Expertin- Expertinnen
 und Experten
 nen und Experten statt.
 2 Die Expertinnen und Experten haben Beisitzfunktion und führen
@@ -222,23 +206,31 @@ Prüfung.
 3 Die Bewertung erfolgt einvernehmlich mit den prüfenden Dozierenden.
 4 Kommt keine Einigung zustande, steht der Stichentscheid der
 prüfenden Dozentin oder dem prüfenden Dozenten zu.
-§ 24. Wer ein Modul nicht besteht, muss die Kompetenznach- Wiederholung
-weise des Moduls wiederholen.
-§ 25. 1 Wer mit unredlichen Mitteln für sich oder andere eine Unredlichkeit
-bessere Bewertung zu erreichen versucht, erhält das Prädikat «nicht
-erfüllt» oder den ECTS-Grade F oder die Note 1,0.
-2 Die Prüfenden halten den Vorfall schriftlich fest und melden ihn
-der Studienleitung.
+§ 21. Wer ein Modul nicht besteht, muss die Kompetenznachweise Wiederholung
+des Moduls wiederholen.
 
 E. Studienabschluss und Masterdiplom
-§ 26. Das Masterstudium wird mit dem Titel «Master of Science Titel
+§ 22. Das Masterstudium wird mit dem Titel «Master of Science Titel
 ZFH in Life Sciences mit Vertiefung in
 a. Food and Beverage Innovation,
-b. Pharmazeutischer Biotechnologie,
+b. Pharmaceutical Biotechnology,
 c. Chemistry for the Life Sciences oder
-d. Umwelt und Natürliche Ressourcen» abgeschlossen.
+d. Natural Resource Sciences»
+abgeschlossen.
+§ 23. Das Masterstudium ist erfolgreich abgeschlossen, wenn
+Abschlussa. in den in der Studienvereinbarung geforderten Modulen 90 Credits voraussetzungen
+erworben worden sind,
+b. die Master Thesis mindestens mit der Note 4,00 oder dem Grade E
+bewertet ist.
+§ 24. 1 Nach Abschluss des Masterstudiums wird eine Abschluss- Abschlussbewertung
+note ermittelt. Diese setzt sich wie folgt zusammen:
+a. 30% Entrepreneurial Skills und Advanced Life Science Skills,
+b. 30% Specialisation Skills,
+c. 40% Master Thesis.
+2 Wird auf der Basis der Abschlussbewertung ein ECTS-Grade
+ausgewiesen, ist im Anhang dessen Bedeutung festzulegen.
 
-1. 10. 09 - 66
+1. 7. 14 - 85
 
 5
 
@@ -246,34 +238,47 @@ d. Umwelt und Natürliche Ressourcen» abgeschlossen.
 
 Masterstudiengang in Life Sciences an der ZHAW
 
-Abschlussvoraussetzungen
+F. Schlussbestimmungen
+Aufhebung bisherigen Rechts
 
-§ 27. Das Masterstudium ist erfolgreich abgeschlossen, wenn
-a. in den geforderten Modulen 90 Credits erworben sind,
-b. die Master Thesis als «erfüllt» oder mindestens mit der Note 4,0
-oder dem Grade E bewertet ist.
+§ 25. Diese Studienordnung ersetzt die Studienordnung für den
+Masterstudiengang in Life Sciences des Departements Life Sciences
+und Facility Management an der Zürcher Hochschule für Angewandte
+Wissenschaften vom 14. Mai 2009.
 
-Abschlussbewertung
+Übergangsbestimmungen
 
-§ 28. 1 Nach Abschluss des Masterstudiums wird eine Abschlussnote ermittelt. Diese setzt sich wie folgt zusammen:
-a. 30% Allgemeine und Erweiterte Theoretische Grundlagen,
-b. 30% Vertiefung,
-c. 40% Master Thesis.
-2 Wird auf der Basis der Abschlussbewertung ein ECTS-Grade
-ausgewiesen, ist im Anhang dessen Bedeutung festzulegen.
-
-F. Schlussbestimmung
-Genehmigung
-und
-Inkrafttreten
-
-§ 29. Diese Studienordnung tritt nach der Genehmigung durch
-den Fachhochschulrat am 1. August 2009 in Kraft.
+§ 26. Studierende, die ihr Studium unter der Studienordnung vom
+14. Mai 2009 aufgenommen haben, werden für das weitere Studium
+der vorliegenden Studienordnung unterstellt.
 
 1
-2
+
+OS 69, 278; Begründung siehe ABl 2014-04-25. Vom Fachhochschulrat genehmigt am 15. April 2014.
+2 Inkrafttreten: 1. August 2014.
+3 LS 414.252.3.
 
 6
 
-OS 64, 407. Vom Fachhochschulrat genehmigt am 30. Juni 2009.
-LS 414.252.3.
+Masterstudiengang in Life Sciences an der ZHAW
+
+414.253.315
+
+Anhang
+zur Studienordnung für den Masterstudiengang
+in Life Sciences des Departements Life Sciences und Facility
+Management an der Zürcher Hochschule für Angewandte
+Wissenschaften
+Der Anhang zur Studienordnung für den Masterstudiengang in Life
+Sciences an der Zürcher Hochschule für Angewandte Wissenschaften
+wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+Zürcher Hochschule für Angewandte Wissenschaften
+Ressort Lehre
+Gertrudstrasse 15
+Postfach
+8400 Winterthur
+bezogen oder unter www.zhaw.ch eingesehen werden.
+
+1. 7. 14 - 85
+
+7
