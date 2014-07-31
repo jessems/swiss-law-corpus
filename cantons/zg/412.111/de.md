@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.111"
 title: "Verordnung zum Schulgesetz"
 lang: "de"
-version: "2014-02-08"
-source: "https://bgs.zg.ch/api/de/texts_of_law/412.111/versions/1296/show_as_json"
+version: "2014-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/412.111/versions/1342/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20798"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Schulgesetz \*
 
-Vom 7. Juli 1992 (Stand 8. Februar 2014)
+Vom 7. Juli 1992 (Stand 1. August 2014)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -303,7 +303,7 @@ beschliesst:
 
 <sup>2</sup> Es unterstützt und koordiniert zudem die Aktivitäten bei der Berufswahlvorbereitung durch Zusammenarbeit mit den Erziehungsberechtigten, der Schule und der Wirtschaft. \*
 
-<sup>3</sup> Das Amt für Berufsberatung ist zudem zuständig für die Studienberatung der Schüler des Gymnasiums der Kantonsschule und des kantonalen Gymnasiums Menzingen. \*
+<sup>3</sup> Das Amt für Berufsberatung ist zudem zuständig für die Studienberatung der Schüler des Gymnasiums der Kantonsschule Zug und der Kantonsschule Menzingen. \*
 
 <sup>4</sup> … \*
 
@@ -663,6 +663,7 @@ GS 24, 55
 | 09.07.2013 | 01.08.2013 | § 36 Abs. 2, h) | geändert | GS 2013/038 |
 | 09.07.2013 | 01.08.2013 | § 37 Abs. 2, e1) | eingefügt | GS 2013/038 |
 | 28.01.2014 | 08.02.2014 | § 27 Abs. 3 | aufgehoben | GS 2014/005 |
+| 24.06.2014 | 01.08.2014 | § 19 Abs. 3 | geändert | GS 2014/031 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -759,6 +760,7 @@ GS 24, 55
 | § 19 Abs. 2 | 21.08.2007 | 01.08.2007 | geändert | GS 29, 309 |
 | § 19 Abs. 2 | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
 | § 19 Abs. 3 | 21.08.2007 | 01.08.2007 | geändert | GS 29, 309 |
+| § 19 Abs. 3 | 24.06.2014 | 01.08.2014 | geändert | GS 2014/031 |
 | § 19 Abs. 4 | 21.08.2007 | 01.08.2007 | geändert | GS 29, 309 |
 | § 19 Abs. 4 | 09.07.2013 | 01.08.2013 | aufgehoben | GS 2013/038 |
 | § 20 | 21.08.2007 | 01.08.2007 | aufgehoben | GS 29, 309 |
