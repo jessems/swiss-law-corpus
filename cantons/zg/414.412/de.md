@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.412"
 title: "Verordnung über die Gebühren an der Pädagogischen Hochschule Zug"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/118796/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/118799/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21544"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Verordnung
 über die Gebühren an der Pädagogischen Hochschule Zug
 (PHGeb)
-Vom 9. Juli 2013 (Stand 1. August 2013)
+Vom 9. Juli 2013 (Stand 1. August 2014)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 7 Abs. 3 Bst. d des Gesetzes über die Pädagogische Hochschule Zug vom 28. Februar 2013,
@@ -37,10 +37,11 @@ Die Einschreibegebühr beträgt Fr. 200.–.
 Kursteilnahme
 1
 Die Gebühr für die Teilnahme am Vorbereitungskurs beträgt
-a) für Teilnehmerinnen und Teilnehmer mit Wohnsitz im Kanton Zug
+a) * für Teilnehmerinnen und Teilnehmer mit Wohnsitz im Kanton Zug
 oder in einem Kanton, der Vereinbarungskanton eines regionalen oder
-bilateralen Abkommens ist, Fr. 500.– pro Semester;
-b) für alle übrigen Teilnehmerinnen und Teilnehmer Fr. 500.– pro Semester zuzüglich des Kantonsbeitrags gemäss dem Regionalen Schulabkommen Zentralschweiz.
+bilateralen Abkommens ist, Fr. 500.– pro Kurs;
+b) * für alle übrigen Teilnehmerinnen und Teilnehmer Fr. 500.– pro Kurs
+zuzüglich des Kantonsbeitrags gemäss dem Regionalen Schulabkommen Zentralschweiz.
 
 GS 2013/040
 
@@ -222,37 +223,57 @@ Diese Verordnung tritt am 1. August 2013 in Kraft.
 Änderungstabelle - Nach Beschluss
 Beschluss
 09.07.2013
+01.07.2014
+01.07.2014
 
 6
 
 Inkrafttreten
 01.08.2013
+01.08.2014
+01.08.2014
 
 Element
 Erlass
+§ 3 Abs. 1, a)
+§ 3 Abs. 1, b)
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 GS Fundstelle
 GS 2013/040
+GS 2014/036
+GS 2014/036
 
 414.412
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 3 Abs. 1, a)
+§ 3 Abs. 1, b)
 
 Beschluss
 09.07.2013
+01.07.2014
+01.07.2014
 
 Inkrafttreten
 01.08.2013
+01.08.2014
+01.08.2014
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 GS Fundstelle
 GS 2013/040
+GS 2014/036
+GS 2014/036
 
 7
